@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "732.1.1"
 title: "Gesetz über die Gebäudeversicherung, die Prävention und die Hilfeleistungen bei Brand und Elementarschäden"
 lang: "fr"
-version: "2018-07-01"
-source: "https://www.lexfind.ch/tolv/22706/fr"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/220471/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5170"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 732.1.1
 Loi sur l'assurance immobilière, la prévention et les secours
 en matière de feu et d'éléments naturels (LECAB)
-du 09.09.2016 (version entrée en vigueur le 01.07.2018)
+du 09.09.2016 (version entrée en vigueur le 01.07.2021)
 
 Le Grand Conseil du canton de Fribourg
 Vu la Constitution du canton de Fribourg du 16 mai 2004;
@@ -29,21 +29,21 @@ Objet de la loi
 1
 La présente loi règle l'assurance des bâtiments sis dans le canton de Fribourg contre les dommages causés par le feu ou les éléments naturels.
 2
-Elle règle aussi le statut et l'organisation de l'entité chargée de cette mission ainsi que les tâches de cette dernière en matière de prévention et d'in tervention.
+Elle règle aussi le statut et l'organisation de l'entité chargée de cette mission
+ainsi que les tâches de cette dernière en matière de prévention et d'intervention.
 Art. 2
 Objectif légal
 1
-L'objectif dans ces domaines est la protection des personnes, des animaux
-et des biens ainsi que celle de l'environnement.
+L'objectif dans ces domaines est la protection des personnes, des animaux et
+des biens ainsi que celle de l'environnement.
 Art. 3
 Caractère impératif et réserve d'autres lois
 1
-Les dispositions de la présente loi et de la réglementation d'exécution ont
-un caractère impératif. Il ne peut y être dérogé que dans les cas prévus par
-la législation.
+Les dispositions de la présente loi et de la réglementation d'exécution ont un
+caractère impératif. Il ne peut y être dérogé que dans les cas prévus par la législation.
 2
-Les dispositions d'autres lois, en particulier en matière de construction et
-de protection de l'environnement, sont réservées.
+Les dispositions d'autres lois, en particulier en matière de construction et de
+protection de l'environnement, sont réservées.
 
 1
 
@@ -55,10 +55,9 @@ Assurance immobilière, prévention et secours en matière de feu – L
 
 Organisation
 
-2.1
+2.1 Etablissement cantonal
 2.1.1
 
-Etablissement cantonal
 Généralités
 
 Art. 4
@@ -68,8 +67,8 @@ L'accomplissement des missions définies à l'article 1 est confié à l'Etablis
 Art. 5
 Statut et siège de l'Etablissement
 1
-L'Etablissement est un établissement de droit public autonome. Il est doté
-de la personnalité juridique.
+L'Etablissement est un établissement de droit public autonome. Il est doté de
+la personnalité juridique.
 2
 Il a son siège à Fribourg.
 Art. 6
@@ -79,21 +78,18 @@ Les organes de l'Etablissement sont:
 a) le conseil d'administration;
 b) la direction;
 c) l'organe de révision.
-2.1.2
-
-Conseil d'administration
-
+2.1.2 Conseil d'administration
 Art. 7
 Composition
 1
 Le conseil d'administration est composé de neuf membres. Quatre député-e-s en fonction sont élus par le Grand Conseil. Les autres membres, dont
 trois spécialistes, sont élus par le Conseil d'Etat.
 2
-Le conseiller d'Etat ou la conseillère d'Etat en charge du domaine de la sé curité en est membre d'office et le préside.
+Le conseiller d'Etat ou la conseillère d'Etat en charge du domaine de la sécurité en est membre d'office et le préside.
 Art. 8
 Attributions
 1
-Le conseil d'administration est l'organe supérieur de l'Etablissement. Il ré pond de sa gestion envers le Conseil d'Etat.
+Le conseil d'administration est l'organe supérieur de l'Etablissement. Il répond de sa gestion envers le Conseil d'Etat.
 2
 Il a les attributions suivantes:
 a) il décide de la stratégie et des objectifs à moyen terme;
@@ -106,7 +102,6 @@ Assurance immobilière, prévention et secours en matière de feu – L
 d)
 e)
 f)
-
 g)
 h)
 i)
@@ -119,15 +114,17 @@ k)
 
 il adopte les comptes et le rapport annuels et les transmet au Conseil
 d'Etat pour approbation;
-il fixe les primes et surprimes, la contribution à la prévention, les fran chises et l'éventuelle participation aux excédents;
+il fixe les primes et surprimes, la contribution à la prévention, les franchises et l'éventuelle participation aux excédents;
 il désigne le suppléant ou la suppléante du directeur ou de la directrice
-et approuve l'engagement des collaborateurs et collaboratrices appelés
-à exercer des fonctions supérieures;
+et approuve l'engagement des collaborateurs et collaboratrices appelés à
+exercer des fonctions supérieures;
 il procède aux autres nominations selon le règlement d'exécution;
 il propose l'organe de révision au Conseil d'Etat;
 il prononce les cas d'exclusion de l'assurance;
-il statue sur les réclamations contre les décisions de l'Etablissement;
-il exerce les autres compétences que lui attribuent la législation d'exé cution et les règlements de l'Etablissement.
+il exerce la surveillance du traitement des réclamations et des recours
+contre les décisions de l'Etablissement et, le cas échéant, adresse des
+instructions à la direction;
+il exerce les autres compétences que lui attribuent la législation d'exécution et les règlements de l'Etablissement.
 Direction
 
 Art. 9
@@ -142,13 +139,14 @@ Le directeur ou la directrice est nommé-e par le Conseil d'Etat, sur la proposi
 Art. 11
 Attributions du directeur ou de la directrice
 1
-La conduite opérationnelle de l'Etablissement est de la compétence du di recteur ou de la directrice, qui en assume la responsabilité, notamment à
-l'égard du conseil d'administration.
+La conduite opérationnelle de l'Etablissement est de la compétence du directeur ou de la directrice, qui en assume la responsabilité, notamment à l'égard
+du conseil d'administration.
 Art. 12
 Représentation de l'Etablissement
 1
 L'Etablissement est valablement engagé envers les tiers par la signature à
-deux du directeur ou de la directrice ou de son suppléant ou de sa suppléante et d'un autre membre du conseil de direction.
+deux du directeur ou de la directrice ou de son suppléant ou de sa suppléante
+et d'un autre membre du conseil de direction.
 
 3
 
@@ -177,8 +175,8 @@ Personnel
 Art. 14
 Statut
 1
-Les collaborateurs et collaboratrices de l'Etablissement ont un statut de
-droit public.
+Les collaborateurs et collaboratrices de l'Etablissement ont un statut de droit
+public.
 2
 Les détails du statut sont fixés dans un règlement du personnel, approuvé
 par le Conseil d'Etat.
@@ -188,10 +186,12 @@ Durée de l'engagement
 Les collaborateurs et collaboratrices de l'Etablissement sont engagés en
 règle générale pour une durée indéterminée.
 Art. 16
+
 Rémunération
-1
+
 La rémunération du personnel tient compte de la formation requise pour le
-poste, de l'expérience du collaborateur ou de la collaboratrice, de sa posi tion hiérarchique et des responsabilités qui lui sont confiées.
+poste, de l'expérience du collaborateur ou de la collaboratrice, de sa position
+hiérarchique et des responsabilités qui lui sont confiées.
 2
 Les salaires sont adaptés régulièrement. L'adaptation tient compte du coût
 de la vie, de la durée de l'engagement et de la prestation individuelle de
@@ -201,10 +201,11 @@ Les salaires pour l'ensemble du personnel s'inscrivent dans les minima et
 maxima des salaires alloués au personnel de l'Etat.
 4
 Le conseil d'administration détermine annuellement, sur la proposition du
-directeur ou de la directrice, l'enveloppe financière disponible pour les
-adaptations de salaires.
+directeur ou de la directrice, l'enveloppe financière disponible pour les adaptations de salaires.
 5
-Ces principes sont conceptualisés et modélisés et figurent dans le règle ment du personnel, approuvé par le Conseil d'Etat.
+Ces principes sont conceptualisés et modélisés et figurent dans le règlement
+du personnel, approuvé par le Conseil d'Etat.
+1
 
 4
 
@@ -215,12 +216,12 @@ Assurance immobilière, prévention et secours en matière de feu – L
 Art. 17
 Allocations et autres prestations sociales
 1
-Le personnel de l'Etablissement bénéficie des allocations et autres presta tions sociales usuelles dans l'administration cantonale.
+Le personnel de l'Etablissement bénéficie des allocations et autres prestations sociales usuelles dans l'administration cantonale.
 Art. 18
 Prévoyance professionnelle
 1
-L'Etablissement est affilié pour son personnel à la Caisse de prévoyance
-du personnel de l'Etat, en qualité d'institution externe.
+L'Etablissement est affilié pour son personnel à la Caisse de prévoyance du
+personnel de l'Etat, en qualité d'institution externe.
 Art. 19
 Commission du personnel
 1
@@ -240,21 +241,22 @@ Conseil d'Etat
 Le Conseil d'Etat exerce la haute surveillance de l'Etablissement.
 2
 En particulier:
-a) il édicte la législation d'exécution et approuve les règlements princi paux de l'Etablissement;
-b) il nomme les membres du conseil d'administration selon l'article 7 al.
-1, 3e phr.;
-c) il nomme le directeur ou la directrice, sur la proposition du conseil
-d'administration;
+a) il édicte la législation d'exécution et approuve les règlements principaux
+de l'Etablissement;
+b) il nomme les membres du conseil d'administration selon l'article 7 al. 1,
+3e phr.;
+c) il nomme le directeur ou la directrice, sur la proposition du conseil d'administration;
 d) il désigne l'organe de révision;
 e) il approuve les comptes et le rapport annuels, puis les transmet au
 Grand Conseil pour information;
 f)
-il exerce les autres compétences que lui attribue la loi ou la réglemen tation d'exécution.
+il exerce les autres compétences que lui attribue la loi ou la réglementation d'exécution.
 Art. 22
 Préfet
 1
 Le préfet est, dans son district:
-a) autorité de surveillance dans le domaine de l'organisation de la défense contre les incendies et les éléments naturels;
+a) autorité de surveillance dans le domaine de l'organisation de la défense
+contre les incendies et les éléments naturels;
 b) organe de référence en cas de sinistre;
 5
 
@@ -274,8 +276,8 @@ Commune
 1
 La commune est responsable:
 a) de mettre en œuvre la surveillance, sur son territoire, des tâches qui lui
-incombent en vertu de la loi et de la réglementation d'exécution dans
-le domaine de la défense contre les incendies et les éléments naturels;
+incombent en vertu de la loi et de la réglementation d'exécution dans le
+domaine de la défense contre les incendies et les éléments naturels;
 b) d'adopter les règlements communaux nécessaires;
 c) de procéder aux contrôles des bâtiments et autres installations selon la
 législation d'exécution;
@@ -286,8 +288,8 @@ La commune transmet à l'Etablissement une copie de toutes les décisions
 qu'elle rend dans le domaine de la construction des bâtiments ainsi que dans
 les autres domaines relevant de la compétence de l'Etablissement.
 3
-La commune dénonce au préfet et à l'Etablissement les contraventions et
-les manquements à la présente législation dont elle a connaissance.
+La commune dénonce au préfet et à l'Etablissement les contraventions et les
+manquements à la présente législation dont elle a connaissance.
 3
 3.1
 
@@ -301,8 +303,7 @@ L'Etablissement est financièrement indépendant. Il ne bénéficie d'aucune
 garantie de l'Etat.
 2
 En contrepartie du monopole dont il jouit dans le domaine de l'assurance
-obligatoire des bâtiments, l'Etablissement contribue à la prévention et aux
-secours dans le domaine des risques liés au feu et aux éléments naturels.
+obligatoire des bâtiments, l'Etablissement contribue à la prévention et aux secours dans le domaine des risques liés au feu et aux éléments naturels.
 
 6
 
@@ -313,10 +314,11 @@ Assurance immobilière, prévention et secours en matière de feu – L
 Art. 25
 Exemptions fiscales
 1
-L'Etablissement est exempté des impôts cantonaux et communaux, à l'ex ception:
+L'Etablissement est exempté des impôts cantonaux et communaux, à l'exception:
 a) de la contribution immobilière pour les immeubles non affectés à son
 administration;
-b) des droits de mutation, sous réserve d'éventuelles exonérations prévues par la législation spéciale.
+b) des droits de mutation, sous réserve d'éventuelles exonérations prévues
+par la législation spéciale.
 Art. 26
 Autonomie financière
 1
@@ -325,20 +327,21 @@ couvertures offertes par les communautés de risques auxquelles il participe.
 Art. 27
 Ressources financières
 1
-Les moyens financiers dont dispose l'Etablissement pour assumer ses mis sions sont:
-a) les primes d'assurance et les contributions à la prévention payées par
-les assuré-e-s;
+Les moyens financiers dont dispose l'Etablissement pour assumer ses missions sont:
+a) les primes d'assurance et les contributions à la prévention payées par les
+assuré-e-s;
 b) les contributions à la prévention payées par des tiers;
 c) ses réserves et revenus y afférents;
 d) ses autres revenus.
 Art. 28
 Réserves et provisions
 1
-L'Etablissement doit assumer sa solvabilité à long terme et disposer de réserves et provisions adéquates en fonction de ses engagements, en particulier à l'égard de ses assuré-e-s.
+L'Etablissement doit assumer sa solvabilité à long terme et disposer de réserves et provisions adéquates en fonction de ses engagements, en particulier
+à l'égard de ses assuré-e-s.
 Art. 29
 Réassurance et autres instruments appropriés
 1
-L'Etablissement peut conclure des contrats de réassurance, passer des ac cords avec d'autres assureurs, participer à des communautés de risques et
+L'Etablissement peut conclure des contrats de réassurance, passer des accords avec d'autres assureurs, participer à des communautés de risques et
 émettre des emprunts.
 Art. 30
 Comptes
@@ -355,8 +358,8 @@ Art. 31
 Affectation du résultat
 1
 Si le résultat d'un exercice est favorable et que les réserves aient atteint le
-niveau requis, l'excédent peut, en tout ou partie, être redistribué à l'Etat et
-aux assuré-e-s sous forme de réduction de primes.
+niveau requis, l'excédent peut, en tout ou partie, être redistribué à l'Etat et aux
+assuré-e-s sous forme de réduction de primes.
 3.2
 
 Prime d'assurance et contribution à la prévention
@@ -364,13 +367,12 @@ Prime d'assurance et contribution à la prévention
 Art. 32
 En général
 1
-L'Etablissement perçoit des primes annuelles auprès des propriétaires de
-bâtiments en veillant à une solidarité convenable.
+L'Etablissement perçoit des primes annuelles auprès des propriétaires de bâtiments en veillant à une solidarité convenable.
 2
-Les primes sont composées de la prime d'assurance proprement dite et
-d'une contribution à la prévention.
+Les primes sont composées de la prime d'assurance proprement dite et d'une
+contribution à la prévention.
 3
-La prime et la contribution sont fixées de manière que l'ensemble des re cettes couvre les indemnités après sinistre, les charges liées à l'assurance, la
+La prime et la contribution sont fixées de manière que l'ensemble des recettes couvre les indemnités après sinistre, les charges liées à l'assurance, la
 constitution des réserves ainsi qu'une participation équitable à la prévention
 et à la défense contre les dommages assurés par l'Etablissement.
 Art. 33
@@ -398,56 +400,50 @@ Hypothèque légale
 1
 Le paiement des primes et contributions est garanti par une hypothèque légale (art. 73 de la loi du 10 février 2012 d'application du code civil suisse –
 LACC).
-
+2
+Il en est de même des émoluments et autres prétentions financières de l'Etablissement.
 8
 
 Assurance immobilière, prévention et secours en matière de feu – L
 
 732.1.1
 
-2
-
-Il en est de même des émoluments et autres prétentions financières de
-l'Etablissement.
-3
 En cas de retard dans le paiement des primes, des contributions ou autres
-prétentions financières garanties par hypothèque légale, l'Etablissement en
-informe les créanciers et créancières hypothécaires.
+prétentions financières garanties par hypothèque légale, l'Etablissement en informe les créanciers et créancières hypothécaires.
+3
+
 Art. 37
 Titre de mainlevée et mode de poursuite
 1
-Les décisions de l'Etablissement en matière financière, notamment les fac tures annuelles de prime, constituent des titres de mainlevée définitive au
+Les décisions de l'Etablissement en matière financière, notamment les factures annuelles de prime, constituent des titres de mainlevée définitive au
 sens de l'article 80 de la loi fédérale du 11 avril 1889 sur la poursuite pour
 dettes et la faillite.
 2
-L'Etablissement peut agir selon les modes de poursuite ordinaires ou en
-réalisation de gages.
+L'Etablissement peut agir selon les modes de poursuite ordinaires ou en réalisation de gages.
 Art. 38
 Transfert de propriété
 1
 En cas de transfert de propriété, le nouveau ou la nouvelle propriétaire est
 responsable du paiement des primes et des contributions échues ainsi que de
 la prime et de la contribution pour l'année au cours de laquelle le transfert
-s'effectue, nonobstant un arrangement contraire entre ancien et nouveau
-propriétaires.
+s'effectue, nonobstant un arrangement contraire entre ancien et nouveau propriétaires.
 3.3
 
-Financement de la prévention et de la défense contre les
-dommages
+Financement de la prévention et de la défense contre les dommages
 
 Art. 39
 Principes
 1
-L'Etablissement contribue à la prévention et à la défense contre les dom mages couverts par l'assurance immobilière en offrant divers services, prestations ou subsides aux propriétaires de bâtiments et aux collectivités publiques concernées.
+L'Etablissement contribue à la prévention et à la défense contre les dommages couverts par l'assurance immobilière en offrant divers services, prestations ou subsides aux propriétaires de bâtiments et aux collectivités publiques
+concernées.
 2
-Les engagements de l'Etablissement sont limités aux moyens financiers
-dont il dispose à cet égard.
+Les engagements de l'Etablissement sont limités aux moyens financiers dont
+il dispose à cet égard.
 Art. 40
 Subsides et indemnités financières
 1
-Les subsides ou indemnités octroyés par l'Etablissement s'adressent aux
-propriétaires pour des mesures visant à améliorer la sécurité de leurs bâti ments ou aux collectivités publiques pour la défense contre les incendies et
-les éléments naturels.
+Les subsides ou indemnités octroyés par l'Etablissement s'adressent aux propriétaires pour des mesures visant à améliorer la sécurité de leurs bâtiments
+ou aux collectivités publiques pour la défense contre les incendies et les éléments naturels.
 
 9
 
@@ -464,23 +460,27 @@ Généralités
 Art. 41
 Organisation et rôle de l'Etablissement
 1
-L'Etablissement s'organise de manière à être en mesure d'assumer les
-tâches de prévention qui lui sont confiées dans les domaines des risques liés
-au feu et aux éléments naturels.
+L'Etablissement s'organise de manière à être en mesure d'assumer les tâches
+de prévention qui lui sont confiées dans les domaines des risques liés au feu
+et aux éléments naturels.
 2
 Il est dans ces domaines organe d'exécution cantonal pour les bâtiments et
 les ouvrages et installations qui leur sont liés.
 Art. 42
 Contrôle des bâtiments
 1
-Les bâtiments et les installations qui leur sont liées font l'objet de
-contrôles réguliers.
+Les bâtiments et les installations qui leur sont liées font l'objet de contrôles
+réguliers.
 2
 Dans l'accomplissement de ces tâches, la commune dispose d'un ou d'une
 spécialiste en protection incendie accrédité-e par l'Etablissement.
 3
 La réglementation d'exécution définit les compétences et le rythme des
 contrôles.
+4
+Les communes peuvent, sur la base d'un règlement adopté conformément à
+la législation sur les communes, prélever des émoluments en matière de
+contrôle des bâtiments et autres activités de sécurité au sens de la présente législation.
 4.2
 
 Mesures générales de prévention
@@ -488,21 +488,14 @@ Mesures générales de prévention
 Art. 43
 Pouvoir normatif de l'Etablissement
 1
-Sous réserve des dispositions d'autres lois et concordats, l'Etablissement
-détermine les normes techniques qui s'appliquent à la construction, à l'équipement et à l'utilisation des bâtiments, dans la mesure où elles concernent la
+Sous réserve des dispositions d'autres lois et concordats, l'Etablissement détermine les normes techniques qui s'appliquent à la construction, à l'équipement et à l'utilisation des bâtiments, dans la mesure où elles concernent la
 prévention des risques liés au feu et aux éléments naturels.
 2
-Ces normes sont édictées dans le respect des principes d'efficacité et de
-proportionnalité.
+Ces normes sont édictées dans le respect des principes d'efficacité et de proportionnalité.
 Art. 44
 Dérogations
 1
-L'Etablissement est compétent pour déterminer des mesures complémentaires concernant la prévention des risques liés au feu et aux éléments natu rels ou pour assouplir les mesures, dans des cas exceptionnels.
-Art. 45
-Devoir de diligence
-1
-Chacun et chacune doit observer la prudence nécessaire dans l'utilisation
-de matières, d'appareils et d'installations pouvant constituer un danger d'incendie ou d'explosion.
+L'Etablissement est compétent pour déterminer des mesures complémentaires concernant la prévention des risques liés au feu et aux éléments naturels ou pour assouplir les mesures, dans des cas exceptionnels.
 
 10
 
@@ -510,6 +503,12 @@ Assurance immobilière, prévention et secours en matière de feu – L
 
 732.1.1
 
+Art. 45
+Devoir de diligence
+1
+Chacun et chacune doit observer la prudence nécessaire dans l'utilisation de
+matières, d'appareils et d'installations pouvant constituer un danger d'incendie
+ou d'explosion.
 Art. 46
 Entretien des bâtiments
 1
@@ -518,33 +517,33 @@ de faire maintenir par ses locataires, son bâtiment et ses abords dans un état
 d'entretien et d'ordre qui diminue au maximum les risques liés au feu et aux
 éléments naturels.
 2
-L'inobservation de cette prescription peut entraîner le paiement d'une surprime d'assurance, l'exclusion de l'assurance ou, en cas de sinistre, la réduc tion ou la suppression de toute indemnité.
+L'inobservation de cette prescription peut entraîner le paiement d'une surprime d'assurance, l'exclusion de l'assurance ou, en cas de sinistre, la réduction ou la suppression de toute indemnité.
 Art. 47
 Interdiction de faire du feu
 1
-En cas de danger imminent, l'autorité compétente prononce l'interdiction
-de faire du feu dans les installations défectueuses.
+En cas de danger imminent, l'autorité compétente prononce l'interdiction de
+faire du feu dans les installations défectueuses.
 Art. 48
 Travaux d'amélioration et de consolidation des bâtiments
 1
-A la requête de la commune ou de l'Etablissement, le préfet peut ordonner
-à un ou une propriétaire de bâtiment d'exécuter les travaux d'amélioration et
-de consolidation nécessaires à prévenir les risques liés au feu et aux élé ments naturels ou à garantir l'accès des engins des sapeurs-pompiers.
+A la requête de la commune ou de l'Etablissement, le préfet peut ordonner à
+un ou une propriétaire de bâtiment d'exécuter les travaux d'amélioration et de
+consolidation nécessaires à prévenir les risques liés au feu et aux éléments
+naturels ou à garantir l'accès des engins des sapeurs-pompiers.
 2
-Si, dans le délai convenable fixé par le préfet, le ou la propriétaire n'obtempère pas à l'ordre reçu, la commune peut faire exécuter les travaux aux
-frais du ou de la propriétaire; le paiement en est garanti par une hypothèque
-légale (art. 73 LACC).
+Si, dans le délai convenable fixé par le préfet, le ou la propriétaire n'obtempère pas à l'ordre reçu, la commune peut faire exécuter les travaux aux frais
+du ou de la propriétaire; le paiement en est garanti par une hypothèque légale
+(art. 73 LACC).
 3
 La législation spéciale en matière d'aménagement du territoire et des
 constructions s'applique par analogie.
 4
 Les autres sanctions pénales ou administratives sont réservées.
 4.3
-4.3.1
 
 Prévention contre les incendies
-Construction, équipement et utilisation des bâtiments
 
+4.3.1 Construction, équipement et utilisation des bâtiments
 Art. 49
 Disposition générale
 1
@@ -552,18 +551,17 @@ Les bâtiments sont construits, équipés et utilisés de manière à prévenir 
 risques liés au feu.
 2
 Ils doivent être accessibles aux services de secours.
-Art. 50
-Normes applicables
-1
-La législation d'exécution précise les types de normes qui sont applicables.
-
 11
 
 Assurance immobilière, prévention et secours en matière de feu – L
 
-4.3.2
-
 732.1.1
+
+Art. 50
+Normes applicables
+1
+La législation d'exécution précise les types de normes qui sont applicables.
+4.3.2
 
 Ramonage
 
@@ -578,7 +576,20 @@ Art. 52
 Organisation du ramonage
 1
 L'organisation du ramonage, en particulier la concession, les fréquences et
-les tarifs sont réglés dans la législation d'exécution.
+les tarifs sont réglés par l'Etablissement selon les principes fixés dans la législation d'exécution.
+2
+Le tarif des prestations de contrôle et de ramonage des installations thermiques est uniforme sur l'ensemble du canton de Fribourg. Il est établi
+compte tenu des recommandations techniques en la matière et des salaires de
+la branche ainsi que d'un temps de travail et d'un tarif horaire de référence. Il
+comprend:
+a) une taxe de base servant à couvrir les frais généraux, soit les frais qui ne
+peuvent être directement imputés à chaque objet;
+b) une taxe d'objet, calculée selon un temps forfaitaire imparti pour effectuer le travail en fonction de l'installation thermique;
+c) des cas particuliers tels que les travaux de contrôle ou les nettoyages
+avec produits alcalins.
+3
+Sur la base de ce tarif, les ramoneurs et ramoneuses perçoivent un émolument auprès du ou de la propriétaire de l'installation thermique pour les activités de contrôle et de ramonage de celle-ci. Cette décision est sujette à réclamation dans les trente jours devant le ramoneur ou la ramoneuse, puis peut
+faire l'objet d'un recours au Tribunal cantonal conformément au code de procédure et de juridiction administrative.
 4.3.3
 
 Equipements de protection incendie
@@ -586,28 +597,7 @@ Equipements de protection incendie
 Art. 53
 Compétence générale
 1
-L'Etablissement est compétent pour toutes les questions relatives aux équi pements de protection incendie. Il est également compétent pour les ascen seurs, dans la mesure prévue par la législation.
-2
-Les tâches et les compétences des organes chargés par la législation fédérale du contrôle des installations électriques et des ascenseurs sont réservées.
-Art. 54
-Ascenseurs
-1
-La mise sur le marché ainsi que la transformation et la rénovation importante d'ascenseurs doivent être conformes aux prescriptions de la législation
-fédérale sur la sécurité des produits.
-2
-Le montage de ces installations doit en outre être conforme aux règles
-techniques précisées par l'Etablissement.
-3
-L'Etablissement exige une amélioration de la sécurité des installations
-existantes sous l'angle de la protection incendie.
-4.4
-
-Prévention contre les éléments naturels
-
-Art. 55
-Disposition générale
-1
-Les bâtiments sont construits, équipés et utilisés de manière à offrir une ré sistance optimale contre l'impact des éléments naturels.
+L'Etablissement est compétent pour toutes les questions relatives aux équipements de protection incendie. Il est également compétent pour les ascenseurs, dans la mesure prévue par la législation.
 
 12
 
@@ -615,12 +605,33 @@ Assurance immobilière, prévention et secours en matière de feu – L
 
 732.1.1
 
+Les tâches et les compétences des organes chargés par la législation fédérale
+du contrôle des installations électriques et des ascenseurs sont réservées.
+2
+
+Art. 54
+Ascenseurs
+1
+La mise sur le marché ainsi que la transformation et la rénovation importante d'ascenseurs doivent être conformes aux prescriptions de la législation
+fédérale sur la sécurité des produits.
+2
+Le montage de ces installations doit en outre être conforme aux règles techniques précisées par l'Etablissement.
+3
+L'Etablissement exige une amélioration de la sécurité des installations existantes sous l'angle de la protection incendie.
+4.4
+
+Prévention contre les éléments naturels
+
+Art. 55
+Disposition générale
+1
+Les bâtiments sont construits, équipés et utilisés de manière à offrir une résistance optimale contre l'impact des éléments naturels.
 Art. 56
 Implantation des bâtiments
 1
-L'emplacement sur lequel un bâtiment va être construit doit être à l'abri
-des dangers d'avalanches, de glissements de terrains, d'éboulements de rochers, de chutes de pierres, d'inondations, de hautes eaux et autres éléments
-naturels.
+L'emplacement sur lequel un bâtiment va être construit doit être à l'abri des
+dangers d'avalanches, de glissements de terrains, d'éboulements de rochers,
+de chutes de pierres, d'inondations, de hautes eaux et autres éléments naturels.
 2
 La législation spéciale en matière d'aménagement du territoire et des
 constructions est réservée.
@@ -630,25 +641,29 @@ Sécurité parasismique
 L'Etablissement est le centre de compétence et l'autorité d'exécution sur le
 plan cantonal en ce qui concerne la sécurité parasismique.
 5
-5.1
 
 Défense contre le feu et les éléments naturels
-Service de défense contre l'incendie
 
+5.1 Service de défense contre l'incendie
 Art. 58
 Organisation
 1
 Chaque commune a l'obligation d'organiser, d'instruire et d'entretenir, à ses
 frais, un corps de sapeurs-pompiers.
 2
-Ce service doit pouvoir assurer, en tout temps, une intervention rapide et
-efficace en cas de sinistre.
+Ce service doit pouvoir assurer, en tout temps, une intervention rapide et efficace en cas de sinistre.
+13
+
+Assurance immobilière, prévention et secours en matière de feu – L
+
+732.1.1
+
 Art. 59
 Groupement de communes
 1
 Sur le préavis de l'Etablissement, le préfet peut, sous certaines conditions,
-autoriser ou obliger plusieurs communes à organiser en commun le service
-de défense contre l'incendie.
+autoriser ou obliger plusieurs communes à organiser en commun le service de
+défense contre l'incendie.
 Art. 60
 Centres de renfort – Tâches
 1
@@ -662,26 +677,17 @@ engins spéciaux;
 c) l'intervention sur les routes nationales;
 d) l'intervention lors de sinistres spéciaux, notamment en cas de pollution
 par des hydrocarbures ou d'autres produits.
-
-13
-
-Assurance immobilière, prévention et secours en matière de feu – L
-
-732.1.1
-
 3
-
 Le Conseil d'Etat peut attribuer d'autres tâches aux centres de renfort ou à
 certains d'entre eux.
 Art. 61
 Centres de renfort – Organisation et fonctionnement
 1
-Le Conseil d'Etat désigne, sur le préavis de l'Etablissement, les corps de
-sapeurs-pompiers qui sont chargés de remplir les tâches d'un centre de renfort.
+Le Conseil d'Etat désigne, sur le préavis de l'Etablissement, les corps de sapeurs-pompiers qui sont chargés de remplir les tâches d'un centre de renfort.
 2
 Il règle par voie d'ordonnance l'organisation, l'équipement et le fonctionnement des centres de renfort.
 3
-Il peut déléguer à l'Etablissement la compétence de régler, par des direc tives, l'engagement des centres de renfort ainsi que l'instruction des sapeurspompiers qui leur sont attribués.
+Il peut déléguer à l'Etablissement la compétence de régler, par des directives, l'engagement des centres de renfort ainsi que l'instruction des sapeurspompiers qui leur sont attribués.
 Art. 62
 Centres de renfort – Financement
 1
@@ -689,19 +695,24 @@ L'Etablissement prend en charge les frais d'investissement et les frais de
 fonctionnement qui résultent, pour les communes-siège, de l'accomplissement des tâches de centre de renfort.
 2
 Les communes-siège participent à ces frais, dans la mesure où leurs corps
-de sapeurs-pompiers bénéficient des moyens du centre de renfort dans l'ac complissement de leurs tâches locales. Le Conseil d'Etat règle, par voie
-d'ordonnance, l'application de cette disposition.
+de sapeurs-pompiers bénéficient des moyens du centre de renfort dans l'accomplissement de leurs tâches locales. Le Conseil d'Etat règle, par voie d'ordonnance, l'application de cette disposition.
 3
 Sont réservées les dispositions particulières prévoyant la prise en charge de
 frais par l'Etat, par les communes ou par des tiers.
+
+14
+
+Assurance immobilière, prévention et secours en matière de feu – L
+
+732.1.1
+
 Art. 63
 Règlement communal
 1
-Les communes établissent un règlement sur le service de défense contre
-l'incendie.
+Les communes établissent un règlement sur le service de défense contre l'incendie.
 2
-Ce règlement est soumis à l'approbation du préfet qui demande le préavis
-de l'Etablissement.
+Ce règlement est soumis à l'approbation du préfet qui demande le préavis de
+l'Etablissement.
 Art. 64
 Equipement et matériel
 1
@@ -712,75 +723,67 @@ Mesures spéciales dans les établissements à risque
 1
 Le règlement d'exécution détermine les mesures que les exploitants et exploitantes d'établissements doivent prendre sur le plan du personnel pour assurer une sécurité incendie suffisante lorsque les dangers d'incendie, le taux
 d'occupation ou les dimensions de l'exploitation l'exigent.
-
-14
-
-Assurance immobilière, prévention et secours en matière de feu – L
-
-732.1.1
-
 2
-
-Le préfet est compétent, sur le préavis de l'autorité communale et de l'Eta blissement, pour exiger de ces établissements la création de groupes d'ex tinction ou, si nécessaire, de sapeurs-pompiers d'entreprise. L'Etablissement
-peut aussi obliger les établissements dont l'exploitation présente des dangers
-d'incendie spéciaux à s'affilier à un service de prévention contre l'incendie.
+Le préfet est compétent, sur le préavis de l'autorité communale et de l'Etablissement, pour exiger de ces établissements la création de groupes d'extinction ou, si nécessaire, de sapeurs-pompiers d'entreprise. L'Etablissement peut
+aussi obliger les établissements dont l'exploitation présente des dangers d'incendie spéciaux à s'affilier à un service de prévention contre l'incendie.
 Art. 66
 Service de garde
 1
-Le conseil communal peut organiser des services de surveillance tels que
-piquets en temps d'orage, lors de grandes sécheresses, lors de manifestations
+Le conseil communal peut organiser des services de surveillance tels que piquets en temps d'orage, lors de grandes sécheresses, lors de manifestations
 publiques ou lorsque des circonstances spéciales l'exigent.
 2
-Le préfet peut ordonner ce service de garde durant une période détermi née.
+Le préfet peut ordonner ce service de garde durant une période déterminée.
 3
 Le conseil communal met sur pied le corps de sapeurs-pompiers en cas
 d'inondations, de tremblements de terre, d'éboulements, d'avalanches, de déraillements ou autres catastrophes.
 4
-Le conseil communal et le préfet peuvent aussi réquisitionner des civil -e-s
+Le conseil communal et le préfet peuvent aussi réquisitionner des civil-e-s
 pour porter aide aux sapeurs-pompiers.
 Art. 67
 Instruction des sapeurs-pompiers
 1
 L'instruction des sapeurs-pompiers incombe:
-a) aux commandants et commandantes et aux cadres des corps de sapeurs-pompiers;
+a) aux commandants et commandantes et aux cadres des corps de sapeurspompiers;
 b) à l'Etablissement, avec la collaboration des instructeurs et instructrices
 sapeurs-pompiers.
-2
-Le commandant ou la commandante du corps de sapeurs-pompiers est responsable de l'instruction. Il ou elle établit le programme des exercices et fait
-suivre aux sapeurs-pompiers les cours de formation qui leur sont destinés.
-3
-L'Etablissement dirige l'instruction sur le plan cantonal. Il a pour tâches,
-en particulier:
-a) de définir les objectifs de l'instruction;
-b) de fournir une infrastructure pour la formation et les exercices;
-c) d'assurer le recrutement, la formation et l'encadrement des instructeurs
-et instructrices;
-d) d'organiser les cours cantonaux de formation et d'en fixer les condi tions cadres.
-4
-L'Etablissement est secondé, dans l'accomplissement de ses tâches, par
-une commission dont la composition et les attributions sont fixées dans le
-règlement.
+
 15
 
 Assurance immobilière, prévention et secours en matière de feu – L
 
 732.1.1
 
+Le commandant ou la commandante du corps de sapeurs-pompiers est responsable de l'instruction. Il ou elle établit le programme des exercices et fait
+suivre aux sapeurs-pompiers les cours de formation qui leur sont destinés.
+3
+L'Etablissement dirige l'instruction sur le plan cantonal. Il a pour tâches, en
+particulier:
+a) de définir les objectifs de l'instruction;
+b) de fournir une infrastructure pour la formation et les exercices;
+c) d'assurer le recrutement, la formation et l'encadrement des instructeurs
+et instructrices;
+d) d'organiser les cours cantonaux de formation et d'en fixer les conditions
+cadres.
+4
+L'Etablissement est secondé, dans l'accomplissement de ses tâches, par une
+commission dont la composition et les attributions sont fixées dans le règlement.
+2
+
 Art. 68
 Frais d'extinction
 1
 Les frais de sauvetage, d'extinction et de garde en cas de sinistre sont à la
-charge des communes. Celles-ci ont le droit de réclamer le remboursement
-de leurs frais aux auteur-e-s de l'incendie par malveillance ou négligence
-grave ou à leurs instigateurs ou instigatrices.
+charge des communes. Celles-ci ont le droit de réclamer le remboursement de
+leurs frais aux auteur-e-s de l'incendie par malveillance ou négligence grave
+ou à leurs instigateurs ou instigatrices.
 Art. 69
 Sinistres en dehors de la commune
 1
 Les communes sont tenues de porter secours aux localités voisines s'il s'y
 déclare un incendie important et si leur aide est requise.
 2
-Les communes qui sollicitent les services particuliers d'autres communes
-en supportent les frais.
+Les communes qui sollicitent les services particuliers d'autres communes en
+supportent les frais.
 3
 Les conventions entre communes sont réservées.
 Art. 70
@@ -793,6 +796,13 @@ de défense contre l'incendie par leur incorporation dans le corps de sapeurspom
 Cette obligation peut être imposée à tout homme ou à toute femme ayant
 l'âge de 20 ans révolus et n'ayant pas atteint 52 ans. En cas de nécessité, les
 limites d'âge peuvent être fixées à 18 et 60 ans.
+
+16
+
+Assurance immobilière, prévention et secours en matière de feu – L
+
+732.1.1
+
 Art. 71
 Incorporation
 1
@@ -806,26 +816,21 @@ Nul ne peut exiger son incorporation dans le corps des sapeurs-pompiers.
 Art. 72
 Taxe d'exemption
 1
-Les hommes et les femmes soumis à l'obligation de faire le service et qui
-ne sont pas incorporés dans le corps des sapeurs-pompiers peuvent être soumis au paiement d'une taxe annuelle d'exemption.
+Les hommes et les femmes soumis à l'obligation de faire le service et qui ne
+sont pas incorporés dans le corps des sapeurs-pompiers peuvent être soumis
+au paiement d'une taxe annuelle d'exemption.
 2
 L'assiette et le montant de la taxe ainsi que les catégories de personnes qui
 peuvent en être exemptées sont déterminés par les communes.
 3
 Les dispositions de la loi sur les impôts communaux s'appliquent pour le
 surplus.
-
-16
-
-Assurance immobilière, prévention et secours en matière de feu – L
-
-732.1.1
-
 Art. 73
 Réquisition de véhicules
 1
 Sur réquisition de l'autorité communale, les propriétaires de véhicules de
-tout genre et de chevaux sont tenus de les mettre à la disposition des sa peurs-pompiers en cas de sinistre ou d'exercice. Il leur est alloué une indem nité équitable.
+tout genre et de chevaux sont tenus de les mettre à la disposition des sapeurspompiers en cas de sinistre ou d'exercice. Il leur est alloué une indemnité
+équitable.
 Art. 74
 Réquisition des civil-e-s
 1
@@ -835,29 +840,11 @@ contre l'incendie et les éléments naturels.
 Art. 75
 Assurance des sapeurs-pompiers et des civil-e-s requis
 1
-Chaque commune doit assurer auprès de la Caisse de secours de la Fédéra tion suisse des sapeurs-pompiers tous les membres de son corps de sapeurspompiers contre les conséquences d'accidents survenus ou de maladies
+Chaque commune doit assurer auprès de la Caisse de secours de la Fédération suisse des sapeurs-pompiers tous les membres de son corps de sapeurspompiers contre les conséquences d'accidents survenus ou de maladies
 contractées lors d'exercices, de sinistres et de service de garde.
 2
-L'Etablissement assure contre les accidents les premiers intervenants et intervenantes bénévoles et les civil-e-s appelés à collaborer lors de sinistres
-ou de services de garde.
-3
-L'Etablissement couvre également la responsabilité civile des communes
-résultant de l'activité de leur corps de sapeurs-pompiers, des premiers intervenants et intervenantes bénévoles et des civil-e-s requis, en tant que cette
-responsabilité n'est pas ou n'est qu'insuffisamment couverte par la com mune.
-4
-Les établissements privés assurent eux-mêmes leurs corps de sapeurs-pompiers.
-5.2
-
-Infrastructures de défense contre l'incendie
-
-Art. 76
-1
-Les communes ont l'obligation de prendre les mesures infrastructurelles
-nécessaires pour assurer leur défense contre l'incendie sur l'ensemble de leur
-territoire, à savoir:
-a) par les infrastructures d'eau potable;
-b) par la création et l'entretien de réserves et de prises d'eau en rapport
-avec les objets à défendre.
+L'Etablissement assure contre les accidents les premiers intervenants et intervenantes bénévoles et les civil-e-s appelés à collaborer lors de sinistres ou
+de services de garde.
 
 17
 
@@ -865,9 +852,24 @@ Assurance immobilière, prévention et secours en matière de feu – L
 
 732.1.1
 
-2
+L'Etablissement couvre également la responsabilité civile des communes résultant de l'activité de leur corps de sapeurs-pompiers, des premiers intervenants et intervenantes bénévoles et des civil-e-s requis, en tant que cette responsabilité n'est pas ou n'est qu'insuffisamment couverte par la commune.
+4
+Les établissements privés assurent eux-mêmes leurs corps de sapeurs-pompiers.
+3
 
-Elles adaptent autant que possible leurs infrastructures d'eau potable existantes aux exigences en matière de défense contre l'incendie lorsque des in terventions s'imposent sur ces infrastructures.
+5.2
+
+Infrastructures de défense contre l'incendie
+
+Art. 76
+1
+Les communes ont l'obligation de prendre les mesures infrastructurelles nécessaires pour assurer leur défense contre l'incendie sur l'ensemble de leur
+territoire, à savoir:
+a) par les infrastructures d'eau potable;
+b) par la création et l'entretien de réserves et de prises d'eau en rapport
+avec les objets à défendre.
+2
+Elles adaptent autant que possible leurs infrastructures d'eau potable existantes aux exigences en matière de défense contre l'incendie lorsque des interventions s'imposent sur ces infrastructures.
 6
 
 Assurance immobilière
@@ -885,12 +887,18 @@ L'assurance immobilière fribourgeoise couvre l'ensemble des bâtiments,
 construits ou en construction, sis sur le territoire cantonal contre les risques
 liés au feu et aux éléments naturels.
 2
-Elle est obligatoire et fondée sur le principe de solidarité entre tous les
-propriétaires.
+Elle est obligatoire et fondée sur le principe de solidarité entre tous les propriétaires.
 3
 Tous les bâtiments soumis à l'assurance immobilière obligatoire sont assurés exclusivement auprès de l'Etablissement.
 4
 La législation d'exécution peut prévoir des exceptions à ces principes.
+
+18
+
+Assurance immobilière, prévention et secours en matière de feu – L
+
+732.1.1
+
 Art. 78
 Exclusion de l'assurance
 1
@@ -898,7 +906,7 @@ La législation d'exécution fixe la procédure et les cas d'exclusion de l'assu
 Art. 79
 Rapports avec l'assurance privée – Double assurance
 1
-Dans le domaine de l'assurance immobilière, la double assurance est inter dite.
+Dans le domaine de l'assurance immobilière, la double assurance est interdite.
 2
 En outre, lorsque l'Etablissement décide d'une exclusion totale ou partielle
 d'assurance au sens de l'article 78 ci-dessus, le bâtiment ou risque concerné
@@ -909,26 +917,18 @@ Rapports avec l'assurance privée – Contribution à la prévention
 et aux secours
 1
 Les compagnies d'assurance qui pratiquent dans le canton l'assurance mobilière ou l'assurance immobilière complémentaire contribuent de manière
-équitable au financement de la prévention et des secours assumé par l'Eta blissement.
-
-18
-
-Assurance immobilière, prévention et secours en matière de feu – L
-
-732.1.1
-
+équitable au financement de la prévention et des secours assumé par l'Etablissement.
 2
-
 La contribution se calcule sur la somme totale des valeurs assurées; les
-compagnies communiquent cette somme à l'Etablissement à la fin de
-chaque année.
+compagnies communiquent cette somme à l'Etablissement à la fin de chaque
+année.
 Art. 81
 
 Rapports avec l'assurance privée – Relations assurance immobilière / assurance mobilière
 1
 Les relations entre l'Etat, les assureurs privés et l'Etablissement concernant
-l'assurance immobilière et l'assurance mobilière obligatoires font l'objet
-d'une convention approuvée par le Conseil d'Etat.
+l'assurance immobilière et l'assurance mobilière obligatoires font l'objet d'une
+convention approuvée par le Conseil d'Etat.
 6.1.2
 
 Objet de l'assurance
@@ -940,7 +940,14 @@ L'assurance immobilière englobe le bâtiment et ses parties intégrantes.
 Elle peut s'étendre à d'autres parties ou installations liées au bâtiment. Cependant, la législation d'exécution peut prévoir, dans le cadre de l'assurance
 obligatoire, de ne pas assurer certains biens ou certaines installations liées à
 un type particulier d'exploitation.
+
+19
+
+Assurance immobilière, prévention et secours en matière de feu – L
+
 6.1.3
+
+732.1.1
 
 Risques assurés
 
@@ -948,8 +955,8 @@ Art. 83
 1
 L'assurance immobilière couvre les risques liés au feu et aux éléments naturels, dans la mesure où ils affectent un bâtiment assuré.
 2
-La législation d'exécution précise les contours de ces couvertures, tant
-pour ce qui est des risques assurés que pour ce qui est des risques exclus.
+La législation d'exécution précise les contours de ces couvertures, tant pour
+ce qui est des risques assurés que pour ce qui est des risques exclus.
 6.1.4
 
 Valeurs d'assurance
@@ -961,36 +968,35 @@ Les bâtiments sont en principe assurés à leur valeur à neuf.
 Art. 85
 Dérogations à la valeur à neuf
 1
-Les dérogations au principe de la valeur à neuf sont prévues par le règle ment d'exécution.
-
-19
-
-Assurance immobilière, prévention et secours en matière de feu – L
-
-6.2
+Les dérogations au principe de la valeur à neuf sont prévues par le règlement d'exécution.
+6.2 Estimation de la valeur assurée
 6.2.1
 
-732.1.1
-
-Estimation de la valeur assurée
 Détermination de la valeur assurée
 
 Art. 86
 Principe
 1
-Tout bâtiment soumis à l'assurance immobilière fait l'objet d'une estima tion de sa valeur assurée.
+Tout bâtiment soumis à l'assurance immobilière fait l'objet d'une estimation
+de sa valeur assurée.
 Art. 87
 Assurance provisoire
 1
 Les bâtiments en construction sont provisoirement assurés, sans estimation
-préalable, dès l'octroi du permis de construire. Il en est de même pour des
-travaux de transformation, d'agrandissement, de reconstruction et de pose
-d'installations.
+préalable, dès l'octroi du permis de construire. Il en est de même pour des travaux de transformation, d'agrandissement, de reconstruction et de pose d'installations.
 Art. 88
 Révision des valeurs d'estimation
 1
-Les valeurs d'estimation des bâtiments font l'objet de révisions périodiques, soit lorsque les conditions le justifient.
+Les valeurs d'estimation des bâtiments font l'objet de révisions périodiques,
+soit lorsque les conditions le justifient.
+
+20
+
+Assurance immobilière, prévention et secours en matière de feu – L
+
 6.2.2
+
+732.1.1
 
 Responsabilité et obligations du ou de la propriétaire et de tiers
 
@@ -1003,8 +1009,7 @@ obligations qui en découlent pour lui-même ou elle-même ou pour des tiers.
 Art. 90
 Autorités
 1
-Les autorités transmettent à l'Etablissement les informations qui lui sont
-nécessaires en rapport avec l'accomplissement de ses missions.
+Les autorités transmettent à l'Etablissement les informations qui lui sont nécessaires en rapport avec l'accomplissement de ses missions.
 6.2.3
 
 Organisation de l'estimation
@@ -1015,15 +1020,7 @@ Estimateurs et estimatrices
 L'estimation des bâtiments est le fait de personnes ayant des connaissances
 et de l'expérience dans le domaine de la construction.
 2
-Les règles relatives à la nomination des estimateurs et estimatrices, à la
-durée de leur engagement et à leur rémunération sont précisées dans la législation d'exécution.
-
-20
-
-Assurance immobilière, prévention et secours en matière de feu – L
-
-732.1.1
-
+Les règles relatives à la nomination des estimateurs et estimatrices, à la durée de leur engagement et à leur rémunération sont précisées dans la législation d'exécution.
 Art. 92
 Commissions d'estimation
 1
@@ -1045,11 +1042,17 @@ Décision d'assurance
 1
 Une fois la procédure d'estimation terminée, l'Etablissement rend une décision d'assurance.
 2
-La décision d'estimation ainsi que les dispositions légales et réglementaires relatives à l'assurance immobilière fribourgeoise constituent la base
-de la relation d'assurance entre le ou la propriétaire et l'Etablissement.
+La décision d'estimation ainsi que les dispositions légales et réglementaires
+relatives à l'assurance immobilière fribourgeoise constituent la base de la relation d'assurance entre le ou la propriétaire et l'Etablissement.
 3
 Une fois la décision entrée en force, l'Etablissement établit une police
 constatant les éléments essentiels de l'assurance.
+21
+
+Assurance immobilière, prévention et secours en matière de feu – L
+
+732.1.1
+
 Art. 95
 Début de l'assurance
 1
@@ -1060,7 +1063,7 @@ La législation d'exécution règle les cas particuliers.
 Art. 96
 Couverture provisoire – Début
 1
-Toutefois, le ou la propriétaire bénéficie d'une couverture provisoire d'as surance dès la délivrance du permis de construire par l'autorité compétente.
+Toutefois, le ou la propriétaire bénéficie d'une couverture provisoire d'assurance dès la délivrance du permis de construire par l'autorité compétente.
 Art. 97
 Couverture provisoire – Fin
 1
@@ -1073,20 +1076,11 @@ Fin de l'assurance
 1
 L'assurance prend fin:
 a) avec la démolition ou le dommage total du bâtiment;
-21
-
-Assurance immobilière, prévention et secours en matière de feu – L
-
-b)
-c)
-
+b) en cas d'exclusion totale et définitive de l'assurance, dès la notification
+de la décision d'exclusion;
+c) dès que le bâtiment est achevé et qu'il n'a pas fait l'objet d'une estimation définitive dans les délais.
 6.4
 
-732.1.1
-
-en cas d'exclusion totale et définitive de l'assurance, dès la notification
-de la décision d'exclusion;
-dès que le bâtiment est achevé et qu'il n'a pas fait l'objet d'une estimation définitive dans les délais.
 Primes et surprimes
 
 Art. 99
@@ -1102,45 +1096,41 @@ causé, notamment en raison
 a) de l'activité exercée,
 b) des matériaux entreposés,
 c) de dérogations aux distances légales,
-d) de la zone dans laquelle ils se situent,
-sont grevés d'une surprime qui s'ajoute à la prime de base.
-2
-Le paiement d'une surprime peut également être imposé au ou à la proprié taire d'un bâtiment qui se trouve dans un des cas d'exclusion (art. 78) ou qui
-comprend extérieurement des éléments de construction peu résistants aux
-éléments naturels.
-Art. 101 Durée de l'assujettissement
-1
-La prime et la contribution sont dues dès le 1er janvier de chaque année,
-ou dès le premier jour du trimestre où la nouvelle estimation est entrée en
-vigueur, jusqu'au 31 décembre ou jusqu'à la fin du trimestre où le bâtiment a
-été radié de l'assurance. La créance se prescrit par dix ans.
-Art. 102 Exigibilité des primes
-1
-Le règlement d'exécution détermine le moment à partir duquel les primes
-ou surprimes sont dues.
 
 22
 
 Assurance immobilière, prévention et secours en matière de feu – L
 
-6.5
-6.5.1
-
 732.1.1
 
-Sinistres
+d) de la zone dans laquelle ils se situent,
+sont grevés d'une surprime qui s'ajoute à la prime de base.
+2
+Le paiement d'une surprime peut également être imposé au ou à la propriétaire d'un bâtiment qui se trouve dans un des cas d'exclusion (art. 78) ou qui
+comprend extérieurement des éléments de construction peu résistants aux éléments naturels.
+Art. 101 Durée de l'assujettissement
+1
+La prime et la contribution sont dues dès le 1er janvier de chaque année, ou
+dès le premier jour du trimestre où la nouvelle estimation est entrée en vigueur, jusqu'au 31 décembre ou jusqu'à la fin du trimestre où le bâtiment a
+été radié de l'assurance. La créance se prescrit par dix ans.
+Art. 102 Exigibilité des primes
+1
+Le règlement d'exécution détermine le moment à partir duquel les primes ou
+surprimes sont dues.
+6.5 Sinistres
+6.5.1
+
 Procédure en cas de sinistre
 
 Art. 103 Devoirs du ou de la propriétaire
 1
-Le ou la propriétaire ou son ayant droit doit prendre, à la survenance d'un
-sinistre, diverses mesures mentionnées dans le règlement d'exécution.
+Le ou la propriétaire ou son ayant droit doit prendre, à la survenance d'un sinistre, diverses mesures mentionnées dans le règlement d'exécution.
 2
-Celui ou celle qui ne se conforme pas à ces prescriptions encourt une ré duction, voire une suppression, de ses indemnités.
+Celui ou celle qui ne se conforme pas à ces prescriptions encourt une réduction, voire une suppression, de ses indemnités.
 Art. 104 Enquête – Détermination de la cause du sinistre
 1
 Indépendamment de la procédure pénale, l'Etablissement peut mener sa
-propre enquête afin de déterminer la cause du sinistre et les éventuelles res ponsabilités.
+propre enquête afin de déterminer la cause du sinistre et les éventuelles responsabilités.
 6.5.2
 
 Estimation des dommages
@@ -1149,25 +1139,8 @@ Art. 105 Procédure d'estimation
 1
 L'estimation du dommage est effectuée par l'Etablissement.
 2
-La procédure d'estimation est définie dans les dispositions d'exécution de
-la présente loi.
-Art. 106 Destruction totale ou partielle
-1
-En cas de destruction totale d'un bâtiment, le dommage est calculé sur la
-base de la valeur d'assurance au moment du sinistre, sous déduction de la
-valeur des restes.
-2
-En cas de destruction partielle, l'estimation du dommage peut se fonder à
-la fois sur la valeur d'assurance de la partie détruite, sous déduction de la
-valeur des restes, et sur les devis de reconstruction.
-6.5.3
-
-Fixation de l'indemnité
-
-Art. 107 Principes et généralités
-1
-Au terme de la procédure d'estimation des dommages, l'Etablissement rend
-sa décision d'indemnité, laquelle prend en compte l'ensemble des circons tances et des facteurs de réduction possibles.
+La procédure d'estimation est définie dans les dispositions d'exécution de la
+présente loi.
 
 23
 
@@ -1175,6 +1148,25 @@ Assurance immobilière, prévention et secours en matière de feu – L
 
 732.1.1
 
+Art. 106 Destruction totale ou partielle
+1
+En cas de destruction totale d'un bâtiment, le dommage est calculé sur la
+base de la valeur d'assurance au moment du sinistre, sous déduction de la valeur des restes.
+2
+En cas de destruction partielle, l'estimation du dommage peut se fonder à la
+fois sur la valeur d'assurance de la partie détruite, sous déduction de la valeur
+des restes, et sur les devis de reconstruction.
+6.5.3
+
+Fixation de l'indemnité
+
+Art. 107 Principes et généralités
+1
+Au terme de la procédure d'estimation des dommages, l'Etablissement rend
+sa décision d'indemnité, laquelle prend en compte l'ensemble des circonstances et des facteurs de réduction possibles.
+2
+En cas de sinistre causé par les éléments naturels et en l'absence de facteurs
+de réduction, le procès-verbal de l'estimation du dommage vaut décision d'indemnité. L'Etablissement règle les détails.
 Art. 108 Destruction totale
 1
 Lorsque la destruction du bâtiment est considérée comme totale et que le
@@ -1186,62 +1178,46 @@ Art. 109 Destruction partielle – Principe
 En cas de dommage partiel, l'indemnité correspond à l'estimation du dommage en cas de destruction partielle.
 Art. 110 Destruction partielle – Indemnité de moins-value
 1
-Une indemnité équitable de dépréciation peut être accordée pour des dégâts qui ne peuvent pas être réparés ou dont les frais de réparation sont manifestement disproportionnés, par exemple pour des fissures ou de simples
-défauts esthétiques.
+Une indemnité équitable de dépréciation peut être accordée pour des dégâts
+qui ne peuvent pas être réparés ou dont les frais de réparation sont manifestement disproportionnés, par exemple pour des fissures, ou en cas de dommages esthétiques.
 Art. 111 Supplément pour prestations accessoires
 1
-L'Etablissement ajoute à l'indemnité un supplément pour couvrir les prestations accessoires, notamment les frais de déblaiement et d'évacuation des
-matériaux.
+L'Etablissement ajoute à l'indemnité un supplément pour couvrir les prestations accessoires, notamment les frais de déblaiement et d'évacuation des matériaux.
 2
 Le supplément ne peut dépasser 15 % du montant des dégâts.
-Art. 112 Contravention – Négligence ou imprudence
-1
-L'Etablissement peut réduire l'indemnité si le sinistre a été causé ou aggra vé:
-a) par une contravention aux prescriptions de police relatives aux précau tions contre l'incendie ou autres dommages ou par l'inobservation de
-décisions prises à ce sujet par l'autorité compétente;
-b) par la présence non déclarée, dans le bâtiment ou à ses abords, de ma tières explosives, de matières facilement inflammables ou d'autres ma tières qui ont augmenté le risque assuré et auraient dû entraîner le
-paiement d'une surprime;
-c) par l'exercice non déclaré, dans le bâtiment ou à ses abords, d'une acti vité artisanale, industrielle ou autre qui aurait dû entraîner le paiement
-d'une surprime;
-d) par la violation d'une autre obligation statuée par la loi ou le règlement d'exécution, notamment celles qui concernent le devoir d'annonce et les mesures visant à restreindre le dommage.
-
 24
 
 Assurance immobilière, prévention et secours en matière de feu – L
 
 732.1.1
 
+Art. 112 Contravention – Négligence ou imprudence
+1
+L'Etablissement peut réduire l'indemnité si le sinistre a été causé ou aggravé:
+a) par une contravention aux prescriptions de police relatives aux précautions contre l'incendie ou autres dommages ou par l'inobservation de décisions prises à ce sujet par l'autorité compétente;
+b) par la présence non déclarée, dans le bâtiment ou à ses abords, de matières explosives, de matières facilement inflammables ou d'autres matières qui ont augmenté le risque assuré et auraient dû entraîner le paiement d'une surprime;
+c) par l'exercice non déclaré, dans le bâtiment ou à ses abords, d'une activité artisanale, industrielle ou autre qui aurait dû entraîner le paiement
+d'une surprime;
+d) par la violation d'une autre obligation statuée par la loi ou le règlement
+d'exécution, notamment celles qui concernent le devoir d'annonce et les
+mesures visant à restreindre le dommage.
 2
-
 La réduction n'a lieu qu'en cas de faute intentionnelle, de négligence grave
-ou d'imprudence grave de la part du ou de la propriétaire ou d'un tiers intéressé; le fait des personnes dont ils répondent selon la loi civile leur est éga lement imputable dans la mesure où ils l'ont rendu possible par leur propre
-négligence grave ou imprudence grave.
+ou d'imprudence grave de la part du ou de la propriétaire ou d'un tiers intéressé; le fait des personnes dont ils répondent selon la loi civile leur est égale ment imputable dans la mesure où ils l'ont rendu possible par leur propre négligence grave ou imprudence grave.
 3
 La réduction est proportionnée au degré de gravité de la faute.
 4
-En cas de récidive de l'assuré-e ou des tiers intéressés, l'indemnité peut
-être supprimée.
+En cas de récidive de l'assuré-e ou des tiers intéressés, l'indemnité peut être
+supprimée.
 Art. 113 Manœuvres frauduleuses
 1
 L'Etablissement peut priver de tout ou partie de l'indemnité:
 a) l'assuré-e qui recourt à des manœuvres frauduleuses pour induire l'Etablissement en erreur et obtenir des indemnités plus élevées que celles
 auxquelles il ou elle a droit;
-b) l'assuré-e qui empêche la détermination du dommage et de sa cause,
-notamment en refusant des renseignements ou en modifiant l'état des
+b) l'assuré-e qui empêche la détermination du dommage et de sa cause, notamment en refusant des renseignements ou en modifiant l'état des
 lieux;
 c) l'assuré-e qui prétend bénéficier d'une double assurance pour son bâtiment;
 d) l'assuré-e qui déclare un sinistre après qu'il a été réparé.
-Art. 114 Sinistre intentionnel
-1
-L'assuré-e perd tout droit à l'indemnité si le sinistre a été causé ou aggravé
-par un délit intentionnel dont il ou elle est l'auteur -e, l'instigateur ou l'instigatrice ou le ou la complice.
-2
-Il ou elle peut être poursuivi-e pour le remboursement des indemnités et
-des frais que l'Etablissement doit payer ou qu'il a payés à des tiers. L'Etablissement est subrogé, jusqu'à due concurrence, aux droits des tiers.
-Art. 115 Relation avec la poursuite pénale
-1
-La réduction ou la suppression de l'indemnité s'opère indépendamment du
-sort des poursuites pénales.
 
 25
 
@@ -1249,19 +1225,27 @@ Assurance immobilière, prévention et secours en matière de feu – L
 
 732.1.1
 
+Art. 114 Sinistre intentionnel
+1
+L'assuré-e perd tout droit à l'indemnité si le sinistre a été causé ou aggravé
+par un délit intentionnel dont il ou elle est l'auteur-e, l'instigateur ou l'instigatrice ou le ou la complice.
 2
-
-L'auteur-e, l'instigateur ou l'instigatrice ou le ou la complice d'un délit intentionnel ou d'une négligence grave ou imprudence grave qui a causé ou
-aggravé le sinistre, alors même qu'il ou elle est acquitté-e par le juge pénal
-pour irresponsabilité, ou absence de discernement, ou pour toute autre cause
-légale de non-culpabilité, peut cependant, suivant les circonstances, être déchu-e de tout ou partie du droit à l'indemnité pour les dommages causés à
-son propre bâtiment et être tenu-e au remboursement de tout ou partie des
-indemnités et des frais payés à des tiers.
+Il ou elle peut être poursuivi-e pour le remboursement des indemnités et des
+frais que l'Etablissement doit payer ou qu'il a payés à des tiers. L'Etablissement est subrogé, jusqu'à due concurrence, aux droits des tiers.
+Art. 115 Relation avec la poursuite pénale
+1
+La réduction ou la suppression de l'indemnité s'opère indépendamment du
+sort des poursuites pénales.
+2
+L'auteur-e, l'instigateur ou l'instigatrice ou le ou la complice d'un délit intentionnel ou d'une négligence grave ou imprudence grave qui a causé ou aggravé le sinistre, alors même qu'il ou elle est acquitté-e par le juge pénal pour irresponsabilité, ou absence de discernement, ou pour toute autre cause légale
+de non-culpabilité, peut cependant, suivant les circonstances, être déchu-e de
+tout ou partie du droit à l'indemnité pour les dommages causés à son propre
+bâtiment et être tenu-e au remboursement de tout ou partie des indemnités et
+des frais payés à des tiers.
 Art. 116 Sinistre causé par un tiers
 1
-Si le sinistre a été causé ou aggravé par le fait d'un tiers, l'indemnité est
-versée à l'assuré-e conformément aux dispositions de la présente loi; l'Etablissement est subrogé aux droits de l'assuré-e contre le tiers responsable,
-jusqu'à concurrence de l'indemnité et des frais.
+Si le sinistre a été causé ou aggravé par le fait d'un tiers, l'indemnité est ver sée à l'assuré-e conformément aux dispositions de la présente loi; l'Etablissement est subrogé aux droits de l'assuré-e contre le tiers responsable, jusqu'à
+concurrence de l'indemnité et des frais.
 2
 L'assuré-e répond de tout acte par lequel il est porté atteinte à ce droit de
 l'Etablissement.
@@ -1272,86 +1256,102 @@ légale de la responsabilité.
 4
 L'Etablissement peut se constituer partie plaignante et civile au sens de la
 législation sur la procédure pénale.
+
+26
+
+Assurance immobilière, prévention et secours en matière de feu – L
+
+732.1.1
+
 Art. 117 Tiers intéressés
 1
 Dans les cas où l'indemnité peut être réduite ou supprimée pour l'une des
 causes prévues dans la présente section, les créanciers ou créancières ayant
-sur l'immeuble un droit de gage inscrit au registre foncier touchent néanmoins leur part d'indemnité dans la mesure où ils n'ont pas eux-mêmes cau sé ou aggravé le sinistre en qualité d'auteur-e, de coauteur-e, d'instigateur
-ou d'instigatrice ou de complice, par une faute intentionnelle, une négligence grave ou une imprudence grave et s'ils prouvent que leurs créances ne
-sont pas couvertes par la fortune du ou de la propriétaire.
+sur l'immeuble un droit de gage inscrit au registre foncier touchent néanmoins leur part d'indemnité dans la mesure où ils n'ont pas eux-mêmes causé
+ou aggravé le sinistre en qualité d'auteur-e, de coauteur-e, d'instigateur ou
+d'instigatrice ou de complice, par une faute intentionnelle, une négligence
+grave ou une imprudence grave et s'ils prouvent que leurs créances ne sont
+pas couvertes par la fortune du ou de la propriétaire.
 Art. 118 Décision fixant l'indemnité
 1
 La décision fixant l'indemnité est prise par l'Etablissement.
 2
 Elle est notifiée au ou à la propriétaire et aux tiers intéressés dans les cas
 prévus à l'article 117.
-
-26
-
-Assurance immobilière, prévention et secours en matière de feu – L
-
 6.5.4
-
-732.1.1
 
 Paiement de l'indemnité
 
 Art. 119 Principe
 1
-Aucun versement n'est effectué avant que l'enquête officielle ou l'enquête
-de l'Etablissement n'ait établi la cause du sinistre ou fait constater qu'aucune
+Aucun versement n'est effectué avant que l'enquête officielle ou l'enquête de
+l'Etablissement n'ait établi la cause du sinistre ou fait constater qu'aucune
 faute n'est imputable à l'assuré-e.
 2
 L'indemnité n'est notamment pas échue aussi longtemps:
-a) que l'ayant droit fait l'objet d'une enquête de police ou d'une instruction pénale en raison du sinistre et que la procédure n'est pas terminée;
+a) que l'ayant droit fait l'objet d'une enquête de police ou d'une instruction
+pénale en raison du sinistre et que la procédure n'est pas terminée;
 b) que les réparations ou la reconstruction ne sont pas terminées ou, si le
 bâtiment n'est pas reconstruit, que les ruines n'ont pas été déblayées.
 Art. 120 Intérêts moratoires
 1
-Si le montant de l'indemnité représente plus d'un tiers de la valeur d'assu rance, cette indemnité porte intérêt dès le trente et unième jour qui suit son
+Si le montant de l'indemnité représente plus d'un tiers de la valeur d'assurance, cette indemnité porte intérêt dès le trente et unième jour qui suit son
 exigibilité.
 Art. 121 Ayants droit – Propriétaire
 1
-L'indemnité est versée à la ou aux personnes propriétaires à la date du si nistre, sous réserve des droits des créanciers et créancières gagistes.
+L'indemnité est versée à la ou aux personnes propriétaires à la date du sinistre, sous réserve des droits des créanciers et créancières gagistes.
 2
 L'indemnité est versée entièrement au ou à la propriétaire dans les cas suivants:
 a) si le bâtiment est franc de gages, servitudes et charges;
-b) s'il a été réparé ou reconstruit de telle façon qu'il représente une valeur
-au moins égale à celle qu'il avait avant le sinistre;
-c) si les tiers intéressés donnent leur accord écrit en cas de non-reconstruction, de reconstruction pour une valeur inférieure à la valeur pré cédente ou de reconstruction en un autre endroit.
-3
-A la demande des architectes, ingénieur-e-s, entrepreneurs et entrepreneuses ou artisans et artisanes occupés à la reconstruction ou s'il apparaît
-que le ou la propriétaire n'affectera pas à la remise en état de son bâtiment
-le montant de l'indemnité prévu à cet effet, ce montant est consigné sur un
-compte de construction auprès d'une banque.
-Art. 122 Ayants droit – Tiers intéressés
-1
-Dans les autres cas, l'indemnité sert d'abord à dédommager les tiers inté ressés, selon leur rang, dans la mesure du préjudice que leur cause le fait
-que le bâtiment n'est pas reconstruit ou ne l'est que pour une valeur infé rieure.
+
 27
 
 Assurance immobilière, prévention et secours en matière de feu – L
 
 732.1.1
 
+b)
+
+s'il a été réparé ou reconstruit de telle façon qu'il représente une valeur
+au moins égale à celle qu'il avait avant le sinistre;
+c) si les tiers intéressés donnent leur accord écrit en cas de non-reconstruction, de reconstruction pour une valeur inférieure à la valeur précédente
+ou de reconstruction en un autre endroit.
+3
+A la demande des architectes, ingénieur-e-s, entrepreneurs et entrepreneuses
+ou artisans et artisanes occupés à la reconstruction ou s'il apparaît que le ou la
+propriétaire n'affectera pas à la remise en état de son bâtiment le montant de
+l'indemnité prévu à cet effet, ce montant est consigné sur un compte de
+construction auprès d'une banque.
+Art. 122 Ayants droit – Tiers intéressés
+1
+Dans les autres cas, l'indemnité sert d'abord à dédommager les tiers intéressés, selon leur rang, dans la mesure du préjudice que leur cause le fait que le
+bâtiment n'est pas reconstruit ou ne l'est que pour une valeur inférieure.
 Art. 123 Conditions et moment du paiement
 1
 Suivant l'importance du sinistre, l'Etablissement procédera au versement
-d'acomptes en fonction de l'évolution des travaux de reconstruction ou procédera à des versements sur la base de factures acquittées par le ou la pro priétaire.
+d'acomptes en fonction de l'évolution des travaux de reconstruction ou procédera à des versements sur la base de factures acquittées par le ou la propriétaire.
 2
 Les dispositions d'exécution de la présente loi précisent les moments auxquels les acomptes sont payés et les versements, effectués.
 Art. 124 Non-reconstruction ou reconstruction sur un autre emplacement
 1
 En cas de non-reconstruction ou de reconstruction sur un autre emplacement, l'Etablissement retient, jusqu'à complet déblaiement des restes, une
 fraction de l'indemnité pouvant aller jusqu'à 20 % du dommage. A défaut
-d'exécution dans un délai fixé par l'Etablissement, la commune peut se sub stituer au ou à la propriétaire et faire exécuter les travaux.
+d'exécution dans un délai fixé par l'Etablissement, la commune peut se substituer au ou à la propriétaire et faire exécuter les travaux.
 2
-Le ou la propriétaire perd toute prétention sur la fraction de l'indemnité retenue si les travaux sont exécutés par la commune; la retenue est alors ver sée à cette dernière, jusqu'à concurrence des frais effectifs.
+Le ou la propriétaire perd toute prétention sur la fraction de l'indemnité retenue si les travaux sont exécutés par la commune; la retenue est alors versée à
+cette dernière, jusqu'à concurrence des frais effectifs.
 Art. 125 Prescription
 1
 Toute prétention à indemnité se prescrit par cinq ans dès la date du sinistre.
+
+28
+
+Assurance immobilière, prévention et secours en matière de feu – L
+
 7
 7.1
+
+732.1.1
 
 Dispositions particulières, voies de droit et dispositions pénales
 Dispositions particulières
@@ -1368,20 +1368,13 @@ Art. 127 En général
 1
 Les décisions prises en application de la présente loi sont sujettes à recours
 conformément au code de procédure et de juridiction administrative.
-
-28
-
-Assurance immobilière, prévention et secours en matière de feu – L
-
-732.1.1
-
 Art. 128 Réclamation préalable
 1
-Toutefois, les décisions de la direction et des services sont d'abord sujettes
-à réclamation au sens de l'article 103 du code du 23 mai 1991 de procédure
-et de juridiction administrative (CPJA).
+Toutefois, les décisions de la direction et des services sont d'abord sujettes à
+réclamation au sens de l'article 103 du code du 23 mai 1991 de procédure et
+de juridiction administrative (CPJA).
 2
-L'autorité compétente pour connaître de la réclamation est le conseil d'ad ministration.
+La direction est l'autorité compétente pour traiter des réclamations.
 3
 La procédure de réclamation est régie par l'article 103 al. 3 CPJA.
 7.3
@@ -1393,15 +1386,21 @@ Art. 129 Contraventions
 Est puni-e d'une amende de 50 à 2000 francs celui ou celle qui contrevient
 aux dispositions de la présente loi ou des dispositions d'exécution.
 2
-Est puni-e d'une amende de 50 à 500 francs celui ou celle qui refuse de
-servir dans un corps de sapeurs-pompiers.
+Est puni-e d'une amende de 50 à 500 francs celui ou celle qui refuse de servir dans un corps de sapeurs-pompiers.
 3
 L'instigateur ou l'instigatrice et le ou la complice sont punissables comme
 l'auteur-e de l'infraction.
 Art. 130 Procédure
 1
 L'amende est prononcée par le préfet conformément à la loi sur la justice.
+
+29
+
+Assurance immobilière, prévention et secours en matière de feu – L
+
 8
+
+732.1.1
 
 Dispositions finales
 
@@ -1414,20 +1413,10 @@ b) la loi du 6 mai 1965 sur l'assurance des bâtiments contre l'incendie et
 les autres dommages (RSF 732.1.1).
 Art. 132 Droit transitoire
 1
-Les obligations de l'Etablissement et des propriétaires concernant la sec tion 6 «Assurance immobilière» se règlent d'après le droit sous le régime
-duquel elles ont pris naissance.
+Les obligations de l'Etablissement et des propriétaires concernant la section 6 «Assurance immobilière» se règlent d'après le droit sous le régime duquel elles ont pris naissance.
 2
-Les valeurs d'assurance en vigueur sur la base de la loi antérieure le demeurent jusqu'à une nouvelle estimation; elles font également règle pour
-établir la valeur à neuf.
-
-29
-
-Assurance immobilière, prévention et secours en matière de feu – L
-
-732.1.1
-
+Les valeurs d'assurance en vigueur sur la base de la loi antérieure le demeurent jusqu'à une nouvelle estimation; elles font également règle pour établir la valeur à neuf.
 3
-
 Les éléments d'un bâtiment nouvellement inclus dans l'assurance immobilière le sont au moment de l'estimation, respectivement d'une réestimation.
 Art. 133 Entrée en vigueur et referendum
 1
@@ -1445,45 +1434,124 @@ Date d'entrée en vigueur: 1er juillet 2018 (ACE 07.11.2017).
 732.1.1
 
 Assurance immobilière, prévention et secours en matière de feu – L
-
 Tableau des modifications – Par date d'adoption
 Adoption
 
 Elément touché
 
 09.09.2016
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
 
 Acte
+Art. 8 al. 2, j)
+Art. 42 al. 4
+Art. 52 al. 1
+Art. 52 al. 2
+Art. 52 al. 3
+Art. 107 al. 2
+Art. 110 al. 1
+Art. 128 al. 2
 
 Type de
 modification
 acte de base
+modifié
+introduit
+modifié
+introduit
+introduit
+introduit
+modifié
+modifié
 
 Entrée en
 vigueur
 01.07.2018
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 01.07.2018
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
 
 Source (ROF depuis 2002)
 
 2016_118
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 8 al. 2, j)
+Art. 42 al. 4
+Art. 52 al. 1
+Art. 52 al. 2
+Art. 52 al. 3
+Art. 107 al. 2
+Art. 110 al. 1
+Art. 128 al. 2
 
 Type de
 modification
 acte de base
+modifié
+introduit
+modifié
+introduit
+introduit
+introduit
+modifié
+modifié
 
 Adoption
 09.09.2016
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
+26.03.2021
 
 31
 
 2016_118
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
+2021_044
