@@ -3,265 +3,290 @@ jurisdiction: "VD"
 number: "943.05.1"
 title: "RÈGLEMENT d'application de la loi du 30 mars 2004 sur l'exercice de la prostitution"
 lang: "fr"
-version: "2004-09-01"
-source: "https://www.lexfind.ch/tolv/206845/fr"
+version: "2021-07-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/943.05.1?id=2aaa8ce7-0bf5-4968-b80f-d040a1eaaa70"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22242"
-format: "pdf"
+format: "portal-html"
 ---
 
-Entrée en vigueur dès le 01.09.2004 jusqu'au 30.06.2021 (Actuelle)
-Document généré le : 15.06.2021
-
 RÈGLEMENT
-943.05.1
-d'application de la loi du 30 mars 2004 sur l'exercice de la
-prostitution
+
+d'application de la loi du 30 mars 2004 sur l'exercice de la prostitution
+
 (RLPros)
-du 1 septembre 2004
+
+du 9 juin 2021
+
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
-vu la loi du 30 mars 2004 sur l'exercice de la prostitution [A]
-vu les préavis du Département de la sécurité et de l'environnement, du Département de
-l'économie et du Département de la santé et de l'action sociale
+
+vu la loi du 30 mars 2004 sur l'exercice de la prostitution[^1]
+
+vu le préavis du Département de l'environnement et de la sécurité
+
 arrête
-[A] Loi du 30.03.2004 sur l'exercice de la prostitution (BLV 943.05)
 
-Chapitre I
-Art. 1
+# Titre I But
 
-Définition, but et champ d'application
-But
+###### Art. 1 But
 
-1 Le présent règlement a pour but d'introduire des dispositions d'application de la loi
+<sup>1</sup> Le présent règlement détermine les modalités d'application de la loi du 30 mars 2004 sur l'exercice de la prostitution[^1] (ci-après : LPros).
 
-du 30 mars 2004 sur l'exercice de la prostitution (ci-après : la loi) [A] .
+# Titre II Obligation d'information et d'annonce
 
-[A] Loi du 30.03.2004 sur l'exercice de la prostitution (BLV 943.05)
+###### Art. 2 Modalités générales (art. 4 al. 3 LPros)
 
-Chapitre II
-Art. 2
+<sup>1</sup> Les personnes soumises à l'obligation d'annonce s'inscrivent auprès de la Police cantonale.
 
-Recensement
+<sup>2</sup> Au cours d'un entretien avec les personnes concernées, la Police cantonale leur fait part des informations et recommandations décrites à l'article 4, alinéa 1 LPros[^1].
 
-Recensement (art. 4 de la loi)
+<sup>3</sup> La Police cantonale leur indique la procédure à suivre pour bénéficier des informations prévues par l'article 4, alinéa 2 LPros[^1].
 
-1 Dans le cadre du recensement prévu par la loi [A] , la police cantonale recueille les données suivantes
+<sup>4</sup> Une association, au sens de l'article 21 LPros, ou un service, au sens de l'article 23 LPros[^1], coordonne la communication des informations prévues par l'article 4, alinéa 2 LPros[^1], si nécessaire en collaboration avec d'autres associations ou services.
 
-concernant toute personne exerçant la prostitution :
-a.
+<sup>5</sup> L'association ou le service coordinateur défini par l'alinéa 4 informe la Police cantonale que la personne concernée a bien reçu les informations prévues par l'article 4, alinéa 2 LPros[^1].
 
-identité complète ;
+###### Art. 3 Modalités particulières (art. 4 al. 3 LPros)
 
-b.
+<sup>1</sup> La commission instituée par l'article 18 LPros[^1] définit les modalités particulières de l'obligation d'annonce, notamment la forme ou le contenu de la documentation distribuée ainsi que l'organisation des séances d'information.
 
-photographie ;
+<sup>2</sup> Elle désigne l'association ou le service coordinateur, mentionné à l'article 2, alinéa 4.
 
-c.
+<sup>3</sup> Elle accrédite les autres associations ou services pouvant intervenir au sens de l'article 2, alinéa 4.
 
-lieu où cette personne exerce la prostitution.
+###### Art. 4 Radiation (art. 5, al. 2 LPros)
 
-2 Par identité complète au sens de l'alinéa premier, lettre a ci-dessus, on entend notamment : nom;
+<sup>1</sup> La radiation intervient au plus tard dans un délai de six mois après l'annonce de la cessation d'activité, qui doit être adressée à la police cantonale.
 
-prénoms; nom et prénoms du père; nom de mariage, nom de jeune fille et prénoms la mère; date de
-naissance; lieu de naissance; lieu d'origine ou, pour les étrangers, nationalité et type du titre de séjour
-au sens large; état-civil; profession; domicile.
-1
+<sup>2</sup> Par radiation, on entend la suppression de toute trace, dans le dossier d'une personne établi en application du chapitre II LPros[^1], que cette personne a pratiqué la prostitution, y compris l'annonce de la cessation d'activité et l'acte de radiation eux-mêmes
 
-[A] Loi du 30.03.2004 sur l'exercice de la prostitution (BLV 943.05)
+# Titre III Exercice de la prostitution sur le domaine public, sur des lieux accessibles au public ou exposés à la vue du public
 
-Art. 3
+###### Art. 5 Restrictions (art. 7 LPros)
 
-Radiation (art. 5, al. 2 de la loi)
+<sup>1</sup> Le département en charge de la sécurité peut édicter des directives fixant des restrictions à l'exercice de la prostitution sur le domaine public, sur des lieux accessibles au public ou exposés à la vue du public (art. 7, al. 1 LPros).
 
-1 La radiation intervient dans un délai de six mois après l'annonce de la cessation d'activité, qui doit
+<sup>2</sup> Les municipalités sont notamment compétentes pour établir une liste de lieux spécifiques à leur commune où la prostitution est prohibée ou soumise à des prescriptions particulières (art. 7, al. 2 LPros).
 
-être adressée par écrit à la police cantonale.
+# Titre IV Prostitution de salon
 
-Chapitre III
-Art. 4
+## Chapitre I Procédure d'autorisation
 
-Exercice de la prostitution sur le domaine public, sur des
-lieux accessibles au public ou exposés à la vue du public
+###### Art. 6 Forme et dépôt de la demande
 
-Restrictions (art. 7 de la loi)
+<sup>1</sup> La demande d'autorisation d'exploiter un salon doit être effectuée au moyen du formulaire officiel, qui devra être adressée à la Police cantonale du commerce.
 
-1 Le Département de la sécurité et de l'environnement peut adopter des directives fixant des
+<sup>2</sup> Toute demande doit être adressée au moins 30 jours avant le début ou la reprise de l'activité.
 
-restrictions à l'exercice de la prostitution sur le domaine public, sur des lieux accessibles au public ou
-exposés à la vue du public (art. 7, al. 1 de la loi [A] ).
-2 Les municipalités sont notamment compétentes pour établir une liste de lieux spécifiques à leur
+###### Art. 7 Pièces à produire
 
-commune où la prostitution est prohibée ou soumise à des prescriptions particulières (art. 7, al. 2 de la
-loi).
-[A] Loi du 30.03.2004 sur l'exercice de la prostitution (BLV 943.05)
+<sup>1</sup> Le requérant joint à sa demande d'autorisation les pièces suivantes :
 
-Chapitre IV
-Art. 5
+- a. une copie d'une pièce d'identité pour les ressortissants suisses ;
+- b. une copie de l'autorisation de séjour ou du permis d'établissement pour les ressortissants des Etats membres de l'Union européenne ou de l'Association européenne de libre-échange ;
+- c. une copie du permis d'établissement pour les ressortissants d'autres Etats étrangers ;
+- d. une attestation de domicile ;
+- e. une attestation d'exercice des droits civils ;
+- f. un extrait de casier judiciaire central datant de moins de 3 mois ;
+- g. un extrait du registre des poursuites datant de moins de 3 mois ;
+- h. une copie de tous les contrats de bail de location et de sous-location relatifs aux locaux du salon, y compris les éventuels avenants ;
+- i. une copie du permis communal autorisant l'affectation et l'utilisation des locaux comme salon ;
+- j. lorsque l'exploitant est une personne morale, de droit privé ou de droit public, un extrait du registre du commerce de la société exploitante.
 
-Prostitution de salon
+<sup>2</sup> En l'absence de transmission du permis communal d'utiliser mentionné à l'alinéa 1, la Police cantonale du commerce peut requérir de la municipalité concernée la confirmation que les locaux remplissent les conditions fixées par le cadre légal applicable en matière d'aménagement du territoire et de constructions.
 
-Déclaration (art. 9 de la loi)
+<sup>3</sup> Lorsqu'il s'agit de l'exploitation solidaire d'un salon par plusieurs personnes exerçant la prostitution, les pièces indiquées aux lettres a à g de l'alinéa 2 doivent être fournies par toutes les personnes concernées.
 
-1 La police cantonale du commerce est compétente pour recueillir les déclarations obligatoires des
+###### Art. 8 Demande contenant des erreurs ou incomplète
 
-salons au sens de l'article 9 de la loi [A] .
+<sup>1</sup> Si la demande présente des erreurs ou est incomplète, la Police cantonale du commerce la retourne afin qu'elle soit rectifiée dans un délai donné.
 
-[A] Loi du 30.03.2004 sur l'exercice de la prostitution (BLV 943.05)
+<sup>2</sup> Si ce délai n'est pas respecté, la demande est considérée comme retirée.
 
-Art. 6
+###### Art. 9 Préavis et durée de validité de l'autorisation (art. 9g LPros)
 
-Ouverture d'un salon (art. 11 de la loi)
+<sup>1</sup> Avant de statuer sur une demande d'autorisation, la Police cantonale du commerce sollicite le préavis de la municipalité concernée.
 
-1 La police cantonale du commerce est compétente pour interdire l'ouverture d'un salon au sens de
+<sup>2</sup> L'autorisation est valable cinq ans, elle est renouvelable aux mêmes conditions.
 
-l'article 11 de la loi [A] .
+<sup>3</sup> La Police cantonale du commerce peut établir une autorisation d'une durée de validité plus courte, si les circonstances le justifient.
 
-2 Avant de prononcer l'interdiction d'ouverture d'un salon, elle peut recueillir le préavis d'une autre
+<sup>4</sup> Lorsque le salon cesse son d'activité, la personne responsable informe la Police cantonale du commerce, au plus tard le dernier jour de l'exploitation.
 
-autorité mentionnée à l'article 23, alinéa 1 de la loi.
+###### Art. 10 Conditions de renouvellement de l'autorisation (art. 9g LPros)
 
-[A] Loi du 30.03.2004 sur l'exercice de la prostitution (BLV 943.05)
+<sup>1</sup> L'autorisation est renouvelable sur requête; celle-ci doit être déposée au moins deux mois avant la date d'échéance de l'autorisation. A défaut, la Police cantonale du commerce peut refuser le renouvellement de l'autorisation.
 
-Art. 7
+<sup>2</sup> Les règles et conditions légales prévues pour la demande initiale d'autorisation s'appliquent pour la demande de renouvellement.
 
-Registre du salon (art. 13 de la loi)
+## Chapitre II Dispositions particulières
 
-1 Par registre au sens de l'article 13 de la loi [A] , il faut comprendre tout support de données
+###### Art. 11 Personne responsable de plusieurs salons (art. 9a al. 5 LPros)
 
-(notamment papier ou informatique) contenant la liste constamment tenue à jour des personnes
-exerçant la prostitution dans le salon.
-2 Le registre doit contenir les rubriques suivantes :
+<sup>1</sup> Peut être autorisée à exploiter plusieurs salons la personne qui est en mesure d'établir qu'elle est capable de gérer ceux-ci simultanément.
 
-2
+<sup>2</sup> Lorsqu'une fermeture de salon est prononcée en application des articles 15 ou 16 de la loi ou en cas d'infractions réitérées au cadre légal applicable à la gestion d'un salon, la Police cantonale du commerce peut également restreindre le nombre d'autorisations délivrées à une personne responsable de plusieurs salons.
 
--
+###### Art. 12 Personnes exerçant la prostitution et exploitant solidairement un salon (art. 9a al. 5 LPros)
 
-nom,
+<sup>1</sup> Des personnes pratiquant personnellement la prostitution peuvent exploiter solidairement un salon.
 
--
+<sup>2</sup> Elles produisent, à l'appui de leur demande, la convention qui les lie.
 
-prénom,
+<sup>3</sup> Si les conditions sont remplies, une autorisation est délivrée à chacune des personnes exploitant solidairement le salon.
 
--
+<sup>4</sup> Les titulaires de l'autorisation délivrée en application du présent article sont, en tout temps, solidairement responsables de l'exploitation du salon. Ils répondent notamment du respect des dispositions légales fédérales, cantonales et communales relatives à cette exploitation.
 
-date de naissance,
+###### Art. 13 Personnes morales (art. 9a al. 5 LPros)
 
--
+<sup>1</sup> Si l'exploitant est une personne morale, de droit privé ou de droit public, elle doit désigner une personne responsable au sens de l'article 9a LPros , qui est la personne physique titulaire de l'autorisation.
 
-lieu de naissance,
+<sup>2</sup> La personne responsable doit être en situation de pouvoir exercer ses responsabilités.
 
--
+<sup>3</sup> Au besoin, la Police cantonale du commerce peut exiger la production de preuves.
 
-nationalité,
+###### Art. 14 Présence de la personne responsable du salon (art. 9c al. 3 LPros)
 
--
+<sup>1</sup> Le responsable de salon absent des locaux durant tout ou partie de son exploitation doit être atteignable en tout temps.
 
-domicile,
+###### Art. 15 Registre des contrats de bail (art. 9d al. 2 LPros)
 
--
+<sup>1</sup> Le registre comprend, outre les données fixées par la loi, une copie de tous les baux de location ou de sous-location relatifs au salon, ainsi que copie de tous les avenants y relatifs.
 
-type, numéro, date, lieu de délivrance et durée de validité d'une pièce d'identité,
+###### Art. 16 Mesures de prévention sanitaires et sociales (art. 12 et art. 22 al. 1 LPros)
 
--
+<sup>1</sup> Les associations collaborant avec la Direction générale de la santé ont accès en tout temps aux locaux et aux personnes concernés par la LPros[^1].
 
-date de début d'activité dans le salon,
+###### Art. 17 Registre du salon (art. 13 LPros)
 
--
+<sup>1</sup> Par registre au sens de l'article 13 LPros[^1], il faut comprendre tout support de données (notamment papier ou informatique) contenant la liste constamment tenue à jour des personnes exerçant la prostitution dans le salon.
 
-date de fin d'activité dans le salon.
+<sup>2</sup> Le registre doit contenir les rubriques suivantes :
 
-3 Tout registre doit être conservé au moins dix ans après la date de sa plus récente inscription.
-4 A sa fermeture, tout salon a l'obligation de verser ces registres sous forme papier à la police
+- a. nom,
+- b. prénom,
+- c. date de naissance,
+- d. lieu de naissance,
+- e. nationalité,
+- f. domicile,
+- g. type, numéro, date, lieu de délivrance et durée de validité d'une pièce d'identité,
+- h. date de début d'activité dans le salon,
+- i. date de fin d'activité dans le salon
 
-cantonale du commerce.
+<sup>3</sup> Les données recueillies en application de l'article 13 LPros sont soumises au régime prévu par l'article 5, alinéa 4 LPros[^1].
 
-5 Les données recueillies en application de l'article 13 de la loi sont soumises au régime prévu par
+###### Art. 18 Conditions en matière sanitaire (art. 9b, al. 2, et 9c LPros)
 
-l'article 5, alinéas 3 et 4 de la loi.
+<sup>1</sup> A l'intérieur des salons, des mesures d'hygiène doivent être respectées, notamment :
 
-[A] Loi du 30.03.2004 sur l'exercice de la prostitution (BLV 943.05)
+- a. les locaux doivent être régulièrement entretenus avec un produit nettoyant ;
+- b. les personnes exerçant la prostitution doivent avoir la possibilité de se laver à l'intérieur du salon ;
+- c. des préservatifs doivent être mis, gratuitement ou à un prix ne dépassant pas le prix coûtant, à disposition des personnes exerçant la prostitution et des clients ;
+- d. les personnes exerçant la prostitution doivent avoir à disposition de la literie propre.
+- e. tous les locaux doivent prévoir un système d'aération, naturel ou mécanique.
 
-Art. 8
+<sup>2</sup> Les personnes exerçant la prostitution doivent disposer de zones qui leur sont dédiées, notamment un accès réservé à des installations sanitaire et un local pour prendre des pauses.
 
-Conditions d'hygiène, de sécurité et d'ordre publics (art. 15, al. 1, lettre c. de la loi)
+###### Art. 19 Prohibition des loyers excessifs (art. 16 LPros)
 
-1 A l'intérieur des salons, des mesures d'hygiène doivent être respectées, notamment :
+<sup>1</sup> Est notamment considéré comme une mesure de pression au sens de l'article 16, alinéa 1, lettre b LPros le fait d'imposer aux personnes qui se prostituent un loyer excessif.
 
-a.
+## Chapitre III Emoluments
 
-les locaux, le mobilier et la literie doivent être régulièrement entretenus avec un produit désinfectant;
+###### Art. 20 Principe
 
-b.
+<sup>1</sup> Des émoluments de délivrance et des frais supplémentaires d'intervention sont perçus en contrepartie du travail de l'administration.
 
-les personnes exerçant la prostitution doivent avoir la possibilité de se laver à l'intérieur du salon;
+<sup>2</sup> La Police cantonale du commerce peut dans tous les cas exiger une avance de frais.
 
-c.
+###### Art. 21 Assujettissement
 
-des préservatifs doivent être mis, gratuitement ou à un prix ne dépassant pas le prix coûtant, à
-disposition des personnes exerçant la prostitution et des clients;
+<sup>1</sup> Toute personne qui sollicite de l'administration ou occasionne une prestation ou une décision liée à l'exécution de la loi et de son règlement doit acquitter des émoluments.
 
-d.
+<sup>2</sup> Lorsque plusieurs personnes sont débitrices d'un émolument relatif à une prestation ou à une décision, elles en répondent solidairement, à moins que l'administration ne procède à une répartition différente des frais.
 
-chaque personne active dans le salon doit disposer d'un espace lui permettant d'éviter la
-promiscuité.
+###### Art. 22 Majoration
 
-2 S'agissant de la sécurité et de l'ordre publics, la fermeture immédiate peut être prononcée pour les
+<sup>1</sup> L'administration peut percevoir des émoluments majorés de 50 % au plus pour des prestations ou des décisions :
 
-mêmes motifs que ceux énumérés à l'article 16 de la loi [A] .
+- a. fournies ou arrêtées d'urgence suite à une demande ;
+- b. fournies ou arrêtées en dehors des horaires de travail ordinaires.
 
-[A] Loi du 30.03.2004 sur l'exercice de la prostitution (BLV 943.05)
+###### Art. 23 Echéance
 
-Art. 9
+<sup>1</sup> Les émoluments perçus en application de la loi et du présent règlement sont échus :
 
-Prohibition des loyers excessifs (art. 16 de la loi)
+- a. dès l'entrée en force pour les décisions ;
+- b. dès la facturation pour les prestations.
 
-1 Est notamment considéré comme une mesure de pression au sens de l'article 16, lettre b de la loi [A] le
+<sup>2</sup> Le délai de paiement est de 30 jours à compter de l'échéance. La Police cantonale du commerce peut le prolonger dans des cas particuliers.
 
-fait d'imposer aux personnes qui se prostituent un loyer excessif.
+<sup>3</sup> En cas de non-paiement dans les délais, la Police cantonale du commerce accorde un nouveau délai à la personne assujettie. En cas de non-paiement dans ce délai, la Police cantonale du commerce peut suspendre ou retirer l'autorisation. Est réservée la procédure en matière de poursuite pour dettes.
 
-[A] Loi du 30.03.2004 sur l'exercice de la prostitution (BLV 943.05)
+###### Art. 24 Rappel et frais de sommation
 
-3
+<sup>1</sup> Les rappels de paiement, les sommations et les décisions qui en découlent peuvent donner lieu à la perception de frais. Les frais sont calculés sur la base du barème de l'article 27, appliqué par analogie.
 
-Chapitre V
-Art. 10
+<sup>2</sup> Des intérêts de retard sont dus dès l'échéance mentionnée sur la facture.
 
-Prévention
+###### Art. 25 Prescription
 
-Commission cantonale consultative (art. 18 de la loi)
+<sup>1</sup> Les créances se prescrivent par cinq ans à partir de leur exigibilité.
 
-1 La commission cantonale consultative pluridisciplinaire chargée de coordonner l'intervention des
+<sup>2</sup> La prescription est interrompue par tout acte de procédure faisant valoir la créance auprès de la personne assujettie.
 
-différents acteurs impliqués dans la lutte contre la prostitution contrainte (ci-après : la commission
-cantonale consultative) est soumise au régime prévu par l'arrêté du 19 octobre 1977 sur les
-commissions [B] .
-2 Elle peut notamment comprendre des représentants des autorités mentionnées à l'article 23, alinéa 1
+<sup>3</sup> Un nouveau délai de prescription commence à courir à partir de l'interruption.
 
-de la loi[A] et des associations décrites par l'article 21 de la loi , ainsi que du centre LAVI.
-[A] Loi du 30.03.2004 sur l'exercice de la prostitution (BLV 943.05)
-[B] Arrêté du 19.10.1977 sur les commissions (BLV 172.115.5 )
+###### Art. 26 Emoluments de délivrance, de refus et de renouvellement
 
-Art. 11
+<sup>1</sup> Le montant de l'émolument de délivrance, de refus ou de renouvellement d'une autorisation d'exploiter un salon est de fr. 500.-.
 
-Mesures de prévention et d'encadrement sanitaires et sociales (art. 22 de la loi)
+###### Art. 27 Frais supplémentaires d'intervention
 
-1 Chaque autorité ou association pourvoit à la distribution de documentation ou de matériel de
+<sup>1</sup> Les interventions supplémentaires sollicitées ou occasionnées donnent lieu à la perception d'émoluments.
 
-prévention concernant son domaine respectif.
+<sup>2</sup> Entrent notamment dans la catégorie des interventions supplémentaires les courriers, les convocations, les attestations, les avertissements, les inspections et les décisions.
 
-2 La commission cantonale consultative est informée du contenu du matériel ou de la documentation
+<sup>3</sup> Les émoluments perçus à titre de frais supplémentaires d'intervention sont calculés sur la base de l'échelle suivante :
 
-distribués.
+- a. moins d'une demi-journée de travail : fr. 50.- à fr. 300.-
+- b. une demi-journée de travail : fr. 300.- à fr. 500.-
+- c. une journée de travail : fr. 500.- à fr. 800.-
 
-Chapitre VI
-Art. 12
+###### Art. 28 Exécution forcée
 
-Dispositions finales
+<sup>1</sup> Lorsque la dette reste impayée, une poursuite est introduite.
 
-Exécution et entrée en vigueur
+<sup>2</sup> La Police cantonale du commerce représente le canton tant dans les procédures de recouvrement que dans les procédures associées.
 
-1 Le Département de la sécurité et de l'environnement, le Département de l'économie et le Département
+# Titre V Prévention
 
-de la santé et de l'action sociale sont chargés de l'exécution du présent règlement qui entre en vigueur
-le 1er septembre 2004.
+###### Art. 29 Commission cantonale (art. 18 LPros)
 
-4
+<sup>1</sup> La commission cantonale pluridisciplinaire chargée de coordonner l'application de la LPros (ci-après : la commission) est soumise au régime prévu par l'arrêté du 19 octobre 1977 sur les commissions.
+
+<sup>2</sup> La commission peut notamment comprendre des représentants des autorités mentionnées à l'article 23, alinéa 1 LPros et des associations décrites par l'article 21 LPros[^1], ainsi que d'autres services ou institutions.
+
+<sup>3</sup> La commission définit elle-même sa composition et son fonctionnement, sous réserve de la haute surveillance ou de l'arbitrage du Conseil d'Etat.
+
+###### Art. 30 Mesures de prévention et d'encadrement sanitaires et sociales (art. 22 LPros)
+
+<sup>1</sup> Chaque autorité ou association pourvoit à la distribution de documentation ou de matériel de prévention concernant son domaine respectif.
+
+<sup>2</sup> La commission est informée du contenu du matériel ou de la documentation distribués.
+
+# Titre VI Dispositions finales
+
+###### Art. 31 Délai de mise en conformité (art. 27a LPros)
+
+<sup>1</sup> Les personnes soumises à la LPros[^1] ont un délai au 31 mars 2022 pour s'annoncer, respectivement pour déposer les demandes d'autorisation et se mettre en conformité avec les dispositions de la LPros[^1] introduites par la modification du 1er octobre 2019.
+
+###### Art. 32 Abrogation
+
+<sup>1</sup> Le règlement du 1er septembre 2004 d'application de la loi du 30 mars 2004 sur l'exercice de la prostitution est abrogé[^2].
+
+###### Art. 33 Exécution et entrée en vigueur
+
+<sup>1</sup> Le département en charge de la sécurité, le département en charge de la police cantonale du commerce, le département en charge de la santé et le département en charge de l'action sociale sont chargés de l'exécution du présent règlement, qui entre en vigueur le 1er juillet 2021.
+
+[^1]: Loi du 30.03.2004 sur l'exercice de la prostitution (BLV 943.05)
+[^2]: RÈGLEMENT du 01.09.2004 d'application de la loi du 30 mars 2004 sur l'exercice de la prostitution (BLV 943.05.1)
