@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.35"
 title: "Verordnung über die Massnahmen des Wiederankurbelungsplans zur Bewältigung der Auswirkungen der COVID-19-Epidemie im Zuständigkeitsbereich der Direktion für Erziehung, Kultur und Sport"
 lang: "de"
-version: "2021-01-26"
-source: "https://www.lexfind.ch/tolv/196824/de"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/207631/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33056"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Wiederankurbelungsplans zur Bewältigung der
 Auswirkungen der COVID-19-Epidemie im
 Zuständigkeitsbereich der Direktion für Erziehung, Kultur
 und Sport
-vom 24.11.2020 (Fassung in Kraft getreten am 26.01.2021)
+vom 24.11.2020 (Fassung in Kraft getreten am 01.07.2021)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 25. September 2020 über die gesetzlichen
@@ -403,7 +403,7 @@ Sportarten, in denen sich die Athletinnen und Athleten sowie Trainerinnen
 und Trainer auf höchstem nationalem Niveau bewegen, werden bevorzugt behandelt.
 4
 Die Finanzhilfe deckt maximal 80 % der Verluste im Zusammenhang mit
-der COVID-19-Epidemie und ist auf maximal 200'000 Franken pro Saison
+der COVID-19-Epidemie und ist auf maximal 400'000 Franken pro Saison
 und Sportverein oder -klub beschränkt.
 5
 Keine Finanzhilfe wird gewährt, wenn der Verlust der Saison weniger als
@@ -635,6 +635,7 @@ Beschluss
 26.01.2021
 26.01.2021
 26.01.2021
+28.06.2021
 
 Berührtes Element
 Erlass
@@ -649,6 +650,7 @@ Art. 23 Abs. 1
 Art. 23 Abs. 1, a)
 Art. 23 Abs. 1, b)
 Art. 23 Abs. 2
+Art. 25 Abs. 4
 
 Änderungstyp
 Grunderlass
@@ -663,6 +665,7 @@ geändert
 eingefügt
 eingefügt
 geändert
+geändert
 
 Inkrafttreten
 01.11.2020
@@ -677,6 +680,7 @@ Inkrafttreten
 26.01.2021
 26.01.2021
 26.01.2021
+01.07.2021
 
 Quelle (ASF seit 2002)
 2020_159
@@ -691,6 +695,7 @@ Quelle (ASF seit 2002)
 2021_009
 2021_009
 2021_009
+2021_083
 
 Inkrafttreten
 01.11.2020
@@ -705,6 +710,7 @@ Inkrafttreten
 26.01.2021
 26.01.2021
 26.01.2021
+01.07.2021
 
 Quelle (ASF seit 2002)
 2020_159
@@ -719,6 +725,7 @@ Quelle (ASF seit 2002)
 2021_009
 2021_009
 2021_009
+2021_083
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -734,6 +741,7 @@ Art. 23 Abs. 1
 Art. 23 Abs. 1, a)
 Art. 23 Abs. 1, b)
 Art. 23 Abs. 2
+Art. 25 Abs. 4
 
 Änderungstyp
 Grunderlass
@@ -747,6 +755,7 @@ eingefügt
 geändert
 eingefügt
 eingefügt
+geändert
 geändert
 
 Beschluss
@@ -762,5 +771,6 @@ Beschluss
 26.01.2021
 26.01.2021
 26.01.2021
+28.06.2021
 
 16

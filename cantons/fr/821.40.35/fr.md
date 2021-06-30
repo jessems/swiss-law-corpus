@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.35"
 title: "Verordnung über die Massnahmen des Wiederankurbelungsplans zur Bewältigung der Auswirkungen der COVID-19-Epidemie im Zuständigkeitsbereich der Direktion für Erziehung, Kultur und Sport"
 lang: "fr"
-version: "2021-01-26"
-source: "https://www.lexfind.ch/tolv/196824/fr"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/207631/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33056"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance relative aux mesures du plan de relance pour
 contrer les effets du coronavirus relevant de la Direction de
 l'instruction publique, de la culture et du sport
-du 24.11.2020 (version entrée en vigueur le 26.01.2021)
+du 24.11.2020 (version entrée en vigueur le 01.07.2021)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi fédérale du 25 septembre 2020 sur les bases légales des ordonnances du Conseil fédéral visant à surmonter l'épidémie de COVID-19 (Loi
@@ -415,7 +415,7 @@ d) la politique sportive et le concept du sport de l'Etat.
 Sont davantage favorisées les disciplines sportives dont les athlètes et les
 entraîneurs et entraîneuses évoluent au plus haut niveau national.
 4
-L'aide financière couvre au maximum 80 % des pertes en lien avec l'épidémie de COVID-19 et se monte au maximum à 200'000 francs par saison et
+L'aide financière couvre au maximum 80 % des pertes en lien avec l'épidémie de COVID-19 et se monte au maximum à 400'000 francs par saison et
 par association ou club sportifs.
 9
 
@@ -652,6 +652,7 @@ Elément touché
 26.01.2021
 26.01.2021
 26.01.2021
+28.06.2021
 
 Acte
 Art. 17 al. 1
@@ -665,6 +666,7 @@ Art. 23 al. 1
 Art. 23 al. 1, a)
 Art. 23 al. 1, b)
 Art. 23 al. 2
+Art. 25 al. 4
 
 Type de
 modification
@@ -680,6 +682,7 @@ modifié
 introduit
 introduit
 modifié
+modifié
 
 Entrée en
 vigueur
@@ -695,6 +698,7 @@ vigueur
 26.01.2021
 26.01.2021
 26.01.2021
+01.07.2021
 
 Source (ROF depuis 2002)
 
@@ -712,6 +716,7 @@ vigueur
 26.01.2021
 26.01.2021
 26.01.2021
+01.07.2021
 
 Source (ROF depuis 2002)
 
@@ -727,6 +732,7 @@ Source (ROF depuis 2002)
 2021_009
 2021_009
 2021_009
+2021_083
 
 Tableau des modifications – Par article
 Elément touché
@@ -742,6 +748,7 @@ Art. 23 al. 1
 Art. 23 al. 1, a)
 Art. 23 al. 1, b)
 Art. 23 al. 2
+Art. 25 al. 4
 
 Type de
 modification
@@ -757,6 +764,7 @@ modifié
 introduit
 introduit
 modifié
+modifié
 
 Adoption
 24.11.2020
@@ -771,6 +779,7 @@ Adoption
 26.01.2021
 26.01.2021
 26.01.2021
+28.06.2021
 
 15
 
@@ -786,3 +795,4 @@ Adoption
 2021_009
 2021_009
 2021_009
+2021_083
