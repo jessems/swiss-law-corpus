@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1978/2081_2081_2081"
 title: "Ordinanza dell'11 dicembre 1978 sull'indicazione dei prezzi (OIP)"
 short: "OIP"
 lang: "it"
-version: "2021-04-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/2081_2081_2081/20210427/it/xml/fedlex-data-admin-ch-eli-cc-1978-2081_2081_2081-20210427-it-xml-1.xml"
+version: "2021-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/2081_2081_2081/20210701/it/xml/fedlex-data-admin-ch-eli-cc-1978-2081_2081_2081-20210701-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sull’indicazione dei prezzi
 
 (OIP)**[^1]**
 
-dell’11 dicembre 1978 (Stato 27 aprile 2021) (Stato 27 aprile 2021)
+dell’11 dicembre 1978 (Stato 1° luglio 2021) (Stato 1° luglio 2021)
 
 Il Consiglio federale svizzero,
 
@@ -256,19 +256,26 @@ Oltre al prezzo pagabile effettivamente, devono essere indicati almeno la tariff
 
 <sup>1</sup> Le indicazioni di prezzi devono evidenziare chiaramente la merce e l’unità di vendita o il genere e l’unità delle prestazioni di servizi e le tariffe cui il prezzo si riferisce.
 
-<sup>2</sup> Le merci e le prestazioni di servizi devono essere designate secondo criteri essenziali quali la marca, il tipo, la qualità e le caratteristiche.[^54]
+<sup>2</sup> Le merci e le prestazioni di servizi devono essere designate in modo agevolmente leggibile o distintamente udibile secondo criteri essenziali quali la marca, il tipo, la qualità e le caratteristiche.[^54]
+
+<sup>2bis</sup>
+
+I criteri essenziali devono essere indicati nel materiale pubblicitario. Possono anche essere indicati tramite il riferimento a una fonte digitale se:
+
+- a. il riferimento nel materiale pubblicitario è agevolmente leggibile o distintamente udibile; e
+- b. i criteri essenziali contenuti nella fonte digitale sono immediatamente consultabili, ben visibili e agevolmente leggibili.[^55]
 
 <sup>3</sup> L’indicazione dei prezzi deve corrispondere all’illustrazione o al testo cui si riferisce la merce designata.
 
 <sup>4</sup> Sono riservate prescrizioni più severe applicantisi alla specificazione recata in altri atti legislativi.
 
-###### Art. 15[^55] Indicazione fallace dei prezzi
+###### Art. 15[^56] Indicazione fallace dei prezzi
 
 Le disposizioni concernenti l’indicazione fallace dei prezzi (art. 16 a 18) s’applicano parimente alla pubblicità.
 
 # Capitolo 5: Indicazione fallace di prezzi
 
-###### Art. 16[^56] Indicazione di altri prezzi
+###### Art. 16[^57] Indicazione di altri prezzi
 
 <sup>1</sup>
 
@@ -278,7 +285,7 @@ Oltre al prezzo pagabile effettivamente il fornitore può indicare un prezzo com
 - b. effettivamente offrirà la merce o la prestazione di servizio a questo prezzo con effetto immediato (prezzo di lancio); o
 - c. altri fornitori offrono effettivamente a questo prezzo una parte preponderante delle merci o delle prestazioni di servizi identiche nel settore del mercato che entra in considerazione (confronto con la concorrenza).
 
-<sup>2</sup> In caso di prezzo di lancio o di confronto con la concorrenza, dall’annuncio deve risultare di quale tipo di comparazione dei prezzi si tratta. Su domanda, il fornitore deve rendere verosimile l’adempimento delle condizioni giustificanti l’indicazione di prezzi comparativi secondo il capoverso 1.[^57]
+<sup>2</sup> In caso di prezzo di lancio o di confronto con la concorrenza, dall’annuncio deve risultare di quale tipo di comparazione dei prezzi si tratta. Su domanda, il fornitore deve rendere verosimile l’adempimento delle condizioni giustificanti l’indicazione di prezzi comparativi secondo il capoverso 1.[^58]
 
 <sup>3</sup> Il prezzo comparativo secondo il capoverso 1 lettere a e b può essere indicato durante la metà del periodo in cui è stato o sarà praticato, ma al massimo durante due mesi.
 
@@ -290,17 +297,17 @@ Oltre al prezzo pagabile effettivamente il fornitore può indicare un prezzo com
 
 <sup>1</sup> L’indicazione in cifre di riduzioni di prezzo, abbuoni, vantaggi procurati da campagne di ritiro o di scambio come anche di regali, ecc. è assimilata all’indicazione di altri prezzi all’infuori di quelli pagabili effettivamente.
 
-<sup>2</sup> L’obbligo di indicare i prezzi e di specificare il prodotto e l’unità di vendita si applica, giusta la presente ordinanza, a tali indicazioni. Sono eccettuate le indicazioni concernenti parecchi prodotti di ugual natura, prodotti diversi, gruppi di prodotti o assortimenti, sempre che l’aliquota o l’importo di riduzione siano i medesimi.[^58]
+<sup>2</sup> L’obbligo di indicare i prezzi e di specificare il prodotto e l’unità di vendita si applica, giusta la presente ordinanza, a tali indicazioni. Sono eccettuate le indicazioni concernenti parecchi prodotti di ugual natura, prodotti diversi, gruppi di prodotti o assortimenti, sempre che l’aliquota o l’importo di riduzione siano i medesimi.[^59]
 
-<sup>3</sup> Il capoverso 2 si applica per analogia alle prestazioni di servizio.[^59]
+<sup>3</sup> Il capoverso 2 si applica per analogia alle prestazioni di servizio.[^60]
 
-###### Art. 18[^60] Produttori, importatori e grossisti
+###### Art. 18[^61] Produttori, importatori e grossisti
 
 <sup>1</sup> Le disposizioni sull’indicazione fallace di prezzi si applicano anche ai produttori, agli importatori e ai grossisti.
 
-<sup>2</sup> I produttori, gli importatori e i grossisti possono indicare ai consumatori prezzi o prezzi indicativi o mettere a loro disposizione liste di prezzi, cataloghi di prezzi o simili. Occorre indicare chiaramente se si tratta di prezzi raccomandati non vincolanti. È fatta salva la legislazione federale sui cartelli e altre limitazioni della concorrenza.[^61]
+<sup>2</sup> I produttori, gli importatori e i grossisti possono indicare ai consumatori prezzi o prezzi indicativi o mettere a loro disposizione liste di prezzi, cataloghi di prezzi o simili. Occorre indicare chiaramente se si tratta di prezzi raccomandati non vincolanti. È fatta salva la legislazione federale sui cartelli e altre limitazioni della concorrenza.[^62]
 
-###### Art. 19[^62]
+###### Art. 19[^63]
 
 # Capitolo 6: Responsabilità
 
@@ -310,7 +317,7 @@ L’esercente di fondi di commercio di qualsiasi genere è responsabile dell’i
 
 # Capitolo 7: Disposizioni penali
 
-###### Art. 21[^63]
+###### Art. 21[^64]
 
 Le infrazioni alla presente ordinanza sono perseguite conformemente alle disposizioni della legge federale del 19 dicembre 1986 contro la concorrenza sleale.
 
@@ -322,9 +329,9 @@ Le infrazioni alla presente ordinanza sono perseguite conformemente alle disposi
 
 <sup>2</sup> La procedura è retta dal diritto cantonale.
 
-###### Art. 23[^64] Alta vigilanza della Confederazione
+###### Art. 23[^65] Alta vigilanza della Confederazione
 
-<sup>1</sup> La Confederazione esercita l’alta vigilanza per il tramite della Segreteria di Stato dell’economia (SECO) presso il Dipartimento federale dell’economia, della formazione e della ricerca[^65].
+<sup>1</sup> La Confederazione esercita l’alta vigilanza per il tramite della Segreteria di Stato dell’economia (SECO) presso il Dipartimento federale dell’economia, della formazione e della ricerca[^66].
 
 <sup>2</sup> La SECO può emanare istruzioni all’attenzione dei Cantoni, inviare loro circolari, chiedere loro informazioni e documenti e denunciare infrazioni alle autorità cantonali competenti.
 
@@ -332,15 +339,15 @@ Le infrazioni alla presente ordinanza sono perseguite conformemente alle disposi
 
 ###### Art. 24 Modificazione
 
-...[^66]
+...[^67]
 
 ###### Art. 25 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1979.
 
-# Disposizione transitoria concernente la modifica del 21 gennaio 2004[^67]
+# Disposizione transitoria concernente la modifica del 21 gennaio 2004[^68]
 
-Fino all’entrata in vigore dell’articolo 4 capoverso 1[^68], i contributi anticipati per lo smaltimento che non sono compresi nel prezzo al minuto devono essere indicati separatamente e in modo facilmente leggibile sia in negozio e in vetrina sia nella pubblicità.
+Fino all’entrata in vigore dell’articolo 4 capoverso 1[^69], i contributi anticipati per lo smaltimento che non sono compresi nel prezzo al minuto devono essere indicati separatamente e in modo facilmente leggibile sia in negozio e in vetrina sia nella pubblicità.
 
 [^1]: Nuovo testo giusta il n. I dell’O del 14 dic. 1987, in vigore dal 1° mar. 1988 (RU 1988 241).
 [^2]: RS 241
@@ -395,18 +402,19 @@ Fino all’entrata in vigore dell’articolo 4 capoverso 1[^68], i contributi an
 [^51]: Introdotto dal n. II dell’O del 4 nov. 2009, in vigore dal 1° lug. 2010 (RU 2009 5821).
 [^52]: Nuovo testo giusta il n. II dell’O del 5 nov. 2014, in vigore dal 1° lug. 2015 (RU 2014 4161).
 [^53]: Abrogato dal n. II dell’O del 5 nov. 2014, con effetto dal 1° lug. 2015 (RU 2014 4161).
-[^54]: Nuovo testo giusta il n. I dell’O del 12 ott. 2011, in vigore dal 1° apr. 2012 (RU 2011 4959).
-[^55]: Nuovo testo giusta il n. I dell’O del 14 dic. 1987, in vigore dal 1° mar. 1988 (RU 1988 241).
-[^56]: Nuovo testo giusta il n. I dell’O del 28 apr. 1999, in vigore dal 1° nov. 1999 (RU 1999 1637).
-[^57]: Nuovo testo giusta il n. I dell’O del 12 ott. 2011, in vigore dal 1° apr. 2012 (RU 2011 4959). Correzione del 27 apr. 2021 (RU 2021 245).
-[^58]: Nuovo testo giusta il n. I dell’O del 12 ott. 2011, in vigore dal 1° apr. 2012 (RU 2011 4959).
-[^59]: Introdotto dal n. I dell’O del 14 dic. 1987, in vigore dal 1° mar. 1988 (RU 1988 241).
-[^60]: Nuovo testo giusta il n. I dell’O del 28 apr. 1999, in vigore dal 1° nov. 1999 (RU 1999 1637).
-[^61]: Nuovo testo giusta il n. I dell’O del 12 ott. 2011, in vigore dal 1° apr. 2012 (RU 2011 4959).
-[^62]: Abrogato dal n. I dell’O del 23 ago. 1995, con effetto dal 1° nov. 1995 (RU 1995 4186).
-[^63]: Nuovo testo giusta il n. II dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4161).
-[^64]: Nuovo testo giusta il n. I dell’O del 12 ott. 2011, in vigore dal 1° apr. 2012 (RU 2011 4959).
-[^65]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013.
-[^66]: Le mod. possono essere consultate alla RU 1978 2081.
-[^67]: RU 2004 827
-[^68]: Il 1° giu. 2005.
+[^54]: Nuovo testo giusta il n. I dell’O del 19 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 340).
+[^55]: Introdotto dal n. I dell’O del 19 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 340).
+[^56]: Nuovo testo giusta il n. I dell’O del 14 dic. 1987, in vigore dal 1° mar. 1988 (RU 1988 241).
+[^57]: Nuovo testo giusta il n. I dell’O del 28 apr. 1999, in vigore dal 1° nov. 1999 (RU 1999 1637).
+[^58]: Nuovo testo giusta il n. I dell’O del 12 ott. 2011, in vigore dal 1° apr. 2012 (RU 2011 4959). Correzione del 27 apr. 2021 (RU 2021 245).
+[^59]: Nuovo testo giusta il n. I dell’O del 12 ott. 2011, in vigore dal 1° apr. 2012 (RU 2011 4959).
+[^60]: Introdotto dal n. I dell’O del 14 dic. 1987, in vigore dal 1° mar. 1988 (RU 1988 241).
+[^61]: Nuovo testo giusta il n. I dell’O del 28 apr. 1999, in vigore dal 1° nov. 1999 (RU 1999 1637).
+[^62]: Nuovo testo giusta il n. I dell’O del 12 ott. 2011, in vigore dal 1° apr. 2012 (RU 2011 4959).
+[^63]: Abrogato dal n. I dell’O del 23 ago. 1995, con effetto dal 1° nov. 1995 (RU 1995 4186).
+[^64]: Nuovo testo giusta il n. II dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4161).
+[^65]: Nuovo testo giusta il n. I dell’O del 12 ott. 2011, in vigore dal 1° apr. 2012 (RU 2011 4959).
+[^66]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013.
+[^67]: Le mod. possono essere consultate alla RU 1978 2081.
+[^68]: RU 2004 827
+[^69]: Il 1° giu. 2005.
