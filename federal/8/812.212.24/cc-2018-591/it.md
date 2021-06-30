@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/591"
 title: "Ordinanza del 7 settembre 2018 dell'Istituto svizzero per gli agenti terapeutici concernente l'omologazione semplificata e la procedura di notifica dei medicamenti complementari e fitoterapeutici (Ordinanza sui medicamenti complementari e fitoterapeutici, OMCF)"
 short: "OMCF"
 lang: "it"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/591/20190101/it/xml/fedlex-data-admin-ch-eli-cc-2018-591-20190101-it-xml-1.xml"
+version: "2021-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/591/20210701/it/xml/fedlex-data-admin-ch-eli-cc-2018-591-20210701-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>dell’Istituto svizzero per gli agenti terapeutici <br>concernente
 
 (Ordinanza sui medicamenti complementari e fitoterapeutici, OMCF)
 
-del 7 settembre 2018 (Stato 1° gennaio 2019)
+del 7 settembre 2018 (Stato 1° luglio 2021)
 
 Il Consiglio dell’Istituto svizzero per gli agenti terapeutici (Consiglio dell’Istituto),
 

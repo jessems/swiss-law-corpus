@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/591"
 title: "Verordnung vom 7. September 2018 des Schweizerischen Heilmittelinstituts über die vereinfachte Zulassung und das Meldeverfahren von Komplementär- und Phytoarzneimitteln (Komplementär- und Phytoarzneimittelverordnung, KPAV)"
 short: "KPAV"
 lang: "de"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/591/20190101/de/xml/fedlex-data-admin-ch-eli-cc-2018-591-20190101-de-xml-1.xml"
+version: "2021-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/591/20210701/de/xml/fedlex-data-admin-ch-eli-cc-2018-591-20210701-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>des Schweizerischen Heilmittelinstituts <br>über die vereinfachte
 
 (Komplementär- und Phytoarzneimittelverordnung, KPAV)
 
-vom 7. September 2018 (Stand am 1. Januar 2019)
+vom 7. September 2018 (Stand am 1. Juli 2021)
 
 Der Institutsrat des Schweizerischen Heilmittelinstituts (Institutsrat),
 
@@ -532,7 +532,7 @@ Die Kennzeichnung von Husten- und Halsbonbons sowie Pastillen muss die Angaben n
 
 <sup>1</sup> Die Komplementär- und Phytoarzneimittelverordnung vom 22. Juni 2006[^23] wird aufgehoben.
 
-<sup>2</sup> …[^24]
+<sup>2</sup> ...[^24]
 
 ###### Art. 48 Inkrafttreten
 
@@ -836,7 +836,7 @@ Anhang 10
 [^20]: SR 812.212.22
 [^21]: SR 812.212.22
 [^22]: Berichtigung vom 13. Nov. 2018 (AS 2018 3997).
-[^23]: [AS 2006 3641, 2011 1787]
+[^23]: [AS 2006 3641; 2011 1787]
 [^24]: Die Änderung kann unter AS 2018 3675 konsultiert werden.
 [^25]: SR 812.212.22
 [^26]: SR 812.212.23
