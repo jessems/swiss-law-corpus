@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "153.13"
 title: "Verordnung über den Elternurlaub"
 lang: "de"
-version: "2021-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/153.13/versions/2837/show_as_json"
+version: "2021-07-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/153.13/versions/3131/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3039"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über den Elternurlaub
 
-Vom 11.01.2011 (Stand 01.01.2021)
+Vom 11.01.2011 (Stand 01.07.2021)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -59,6 +59,12 @@ beschliesst:
 - b. wenn die Schwangerschaft mindestens 23 Wochen gedauert hat.
 
 <sup>4</sup> Die Arbeit kann frühestens 8 Wochen nach der Niederkunft wieder aufgenommen werden.
+
+###### § 5a \* Verlängerung des bezahlten Mutterschaftsurlaubs bei längerem Spitalaufenthalt des Neugeborenen
+
+<sup>1</sup> Der bezahlte Mutterschaftsurlaub verlängert sich um die Dauer der Hospitalisierung, maximal aber um 56 Tage, wenn durch ein ärztliches Attest nachgewiesen wird, dass das Neugeborene der Mitarbeiterin unmittelbar nach der Geburt mindestens 2 Wochen hospitalisiert war.
+
+<sup>2</sup> Der Anspruch auf einen verlängerten Mutterschaftsurlaub nach Abs. 1 endet vorzeitig, wenn die Mitarbeiterin eine Erwerbstätigkeit aufnimmt. Die Regelung gilt unabhängig vom Beschäftigungsgrad.
 
 ###### § 6 Lohnanspruch
 
@@ -159,12 +165,14 @@ GS 37.0370
 | 15.12.2020 | 01.01.2021 | § 11 Abs. 2 | geändert | GS 2020.116 |
 | 15.12.2020 | 01.01.2021 | § 11 Abs. 3 | geändert | GS 2020.116 |
 | 15.12.2020 | 01.01.2021 | § 11 Abs. 5 | eingefügt | GS 2020.116 |
+| 16.11.2021 | 01.07.2021 | § 5a | eingefügt | GS 2021.093 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 11.01.2011 | 01.05.2011 | Erstfassung | GS 37.0370 |
+| § 5a | 16.11.2021 | 01.07.2021 | eingefügt | GS 2021.093 |
 | § 11 Abs. 1 | 15.12.2020 | 01.01.2021 | geändert | GS 2020.116 |
 | § 11 Abs. 2 | 15.12.2020 | 01.01.2021 | geändert | GS 2020.116 |
 | § 11 Abs. 3 | 15.12.2020 | 01.01.2021 | geändert | GS 2020.116 |
