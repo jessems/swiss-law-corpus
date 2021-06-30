@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "173.050"
 title: "Gesetz über die Gehälter und die berufliche Vorsorge der Mitglieder des Kantons- und des Verwaltungsgerichts"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/51471/de"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/242133/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9761"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Gesetz über die Gehälter und die berufliche Vorsorge der
 Mitglieder des Kantons- und des Verwaltungsgerichts *
 (GGVG)
-Vom 19. Oktober 2006 (Stand 1. Januar 2017)
+Vom 19. Oktober 2006 (Stand 1. Juli 2021)
 
 Der Grosse Rat des Kantons Graubünden1),
 gestützt auf Art. 31 der Kantonsverfassung2),
@@ -66,14 +66,14 @@ Bestimmungen der kantonalen Personalgesetzgebung vergütet.
 Art. 5
 Berufliche Vorsorge
 1
-Die Gerichtsmitglieder werden für die berufliche Vorsorge bei der Kantonalen Pensionskasse Graubünden (KPG) versichert. *
+Die Gerichtsmitglieder werden für die berufliche Vorsorge bei der Kantonalen
+Pensionskasse Graubünden (KPG) versichert. *
 2
-Die Sparguthaben werden im Zeitpunkt der Alterspensionierung zu Lasten des
-Kantons um 25 Prozent erhöht.
+Die Sparguthaben der ordentlichen Mitglieder des Kantons- und Verwaltungsgerichts werden im Zeitpunkt der Alterspensionierung zu Lasten des Kantons um
+25 Prozent erhöht. *
 3
-Bei Austritt aus der KPG wird die Austrittsleistung erhöht. Der Zuschlag beträgt
-2,5 Prozent für jedes erfüllte Altersjahr ab Alter 50, insgesamt jedoch höchstens
-25 Prozent. Der Zuschlag geht zu Lasten des Kantons.
+Bei Austritt aus der KPG wird die Austrittsleistung der ordentlichen Mitglieder des
+Kantons- und Verwaltungsgerichts erhöht. Der Zuschlag beträgt 2,5 Prozent für jedes erfüllte Altersjahr ab Alter 50, insgesamt jedoch höchstens 25 Prozent. Der Zuschlag geht zu Lasten des Kantons. *
 Art. 6
 Übergangsbestimmungen
 1
@@ -106,13 +106,13 @@ Art. 11 *
 
 …
 
+2
+
+173.050
 Art. 12 *
 
 …
 
-2
-
-173.050
 Art. 13 *
 
 …
@@ -123,18 +123,18 @@ Art. 14 *
 
 Art. 15
 
-1)
+4)
 
 Art. 16
 Referendum und In-Kraft-Treten
 1
-Dieses Gesetz untersteht dem fakultativen Referendum 2).
+Dieses Gesetz untersteht dem fakultativen Referendum5).
 2
-Die Regierung bestimmt den Zeitpunkt des In-Kraft-Tretens 3).
+Die Regierung bestimmt den Zeitpunkt des In-Kraft-Tretens6).
 
-1)
-2)
-3)
+4)
+5)
+6)
 
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 Die Referendumsfrist ist am 24. Januar 2007 unbenutzt abgelaufen.
@@ -158,6 +158,8 @@ Beschluss
 19.10.2006
 19.10.2006
 02.02.2016
+16.02.2021
+16.02.2021
 
 4
 
@@ -174,6 +176,8 @@ Inkrafttreten
 01.01.2009
 01.01.2009
 01.01.2017
+01.07.2021
+01.07.2021
 
 Element
 Erlass
@@ -188,6 +192,8 @@ Art. 12
 Art. 13
 Art. 14
 Erlasstitel
+Art. 5 Abs. 2
+Art. 5 Abs. 3
 
 Änderung
 Erstfassung
@@ -202,9 +208,13 @@ aufgehoben
 aufgehoben
 aufgehoben
 geändert
+geändert
+geändert
 
 AGS Fundstelle
 2016-001
+2021-020
+2021-020
 
 173.050
 
@@ -214,6 +224,8 @@ Erlass
 Erlasstitel
 Art. 1 Abs. 1
 Art. 5 Abs. 1
+Art. 5 Abs. 2
+Art. 5 Abs. 3
 Art. 7
 Art. 8
 Art. 9
@@ -228,6 +240,8 @@ Beschluss
 02.02.2016
 19.10.2006
 19.10.2006
+16.02.2021
+16.02.2021
 19.10.2006
 19.10.2006
 19.10.2006
@@ -242,6 +256,8 @@ Inkrafttreten
 01.01.2017
 01.01.2009
 01.01.2009
+01.07.2021
+01.07.2021
 01.01.2009
 01.01.2009
 01.01.2009
@@ -256,6 +272,8 @@ Erstfassung
 geändert
 geändert
 geändert
+geändert
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
@@ -267,6 +285,8 @@ aufgehoben
 
 AGS Fundstelle
 2016-001
+2021-020
+2021-020
 -
 
 5
