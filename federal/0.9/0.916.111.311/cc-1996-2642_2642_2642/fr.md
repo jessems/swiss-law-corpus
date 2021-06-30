@@ -4,20 +4,20 @@ sr: "0.916.111.311"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642"
 title: "Accord international sur les céréales de 1995"
 lang: "fr"
-version: "2019-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642/20190701/fr/xml/fedlex-data-admin-ch-eli-cc-1996-2642_2642_2642-20190701-fr-xml-1.xml"
+version: "2021-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642/20210701/fr/xml/fedlex-data-admin-ch-eli-cc-1996-2642_2642_2642-20210701-fr-xml-2.xml"
 format: "akn"
 ---
 
 0.916.111.311
 
-RO **1996** 2642; FF **1995**IV 1674
+<sup></sup>RO **1996** 2642; FF **1995** IV 1674
 
 Texte original
 
 Accord international <br>sur les céréales de 1995
 
-(Etat le 1<sup>er</sup> juillet 2019)
+(Etat le 1<sup>er</sup> juillet 2021)
 
 *Préambule*
 
@@ -551,4 +551,4 @@ relative à l’aide alimentaire de 1999
 [^4]: [RO 1986 2049]
 [^5]: RO 1996 2643
 [^6]: RO 1996 2641
-[^7]: Prorogée par les D du Conseil international des céréales des 13/14 juin 2005 jusqu’au 30 juin 2007 (RO 2005 2597), du 11 juin 2007 jusqu’au 30 juin 2009 (RO 2007 3349), du 8 juin 2009 jusqu’au 30 juin 2011 (RO 2009 5385), du 6 juin 2011 jusqu’au 30 juin 2013 (RO 2011 3313), des 10/11 juin 2013 jusqu’au 30 juin 2015 (RO 2013 2313), du 8 juin 2015 jusqu’au 30 juin 2017 (RO 2015 2577), du 5 juin 2017 jusqu’au 30 juin 2019 (RO 2017 3965) et du 10 juin 2019 jusqu’au 30 juin 2021 (RO 2019 3525).
+[^7]: Prorogée par les D du Conseil international des céréales des 13/14 juin 2005 jusqu’au 30 juin 2007 (RO 2005 2597), du 11 juin 2007 jusqu’au 30 juin 2009 (RO 2007 3349), du 8 juin 2009 jusqu’au 30 juin 2011 (RO 2009 5385), du 6 juin 2011 jusqu’au 30 juin 2013 (RO 2011 3313), des 10/11 juin 2013 jusqu’au 30 juin 2015 (RO 2013 2313), du 8 juin 2015 jusqu’au 30 juin 2017 (RO 2015 2577), du 5 juin 2017 jusqu’au 30 juin 2019 (RO 2017 3965), du 10 juin 2019 jusqu’au 30 juin 2021 (RO 2019 3525) et du 7 juin 2021 jusqu’au 30 juin 2023 (RO 2021 557).
