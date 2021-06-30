@@ -1,162 +1,120 @@
 ---
 jurisdiction: "BL"
 number: "814.11"
-title: "Verordnung zum Vollzug des Gesetzes über die Bekämpfung der Schwarzarbeit sowie zum Vollzug des Arbeitsmarktaufsichtsgesetzes"
+title: "Verordnung über die Bekämpfung der Schwarzarbeit"
 lang: "de"
-version: "2014-02-14"
-source: "https://www.lexfind.ch/tolv/14769/de"
+version: "2021-07-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/814.11/versions/2965/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3519"
-format: "pdf"
+format: "lexwork"
 ---
 
-1
-
 814.11
 
-Verordnung
-zum Vollzug des Gesetzes über die Bekämpfung der
-Schwarzarbeit sowie zum Vollzug des
-Arbeitsmarktaufsichtsgesetzes
-Vom 18. März 2014 (Stand 14. Februar 2014)
+Verordnung<br>über die Bekämpfung der Schwarzarbeit
 
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 74 Absatz 2
-der Verfassung des Kantons Basel-Landschaft vom 17. Mai 19841), beschliesst:
-§ 1
-Gegenstand
-1
-Diese Verordnung regelt die Gebühren und Auslagen beim Vollzug des Gesetzes vom 12. Dezember 20132) über die Bekämpfung der Schwarzarbeit
-(GSA) sowie beim Vollzug des Gesetzes vom 12. Dezember 2013 3) über die
-Arbeitsmarktaufsicht und über Entsendungen von Arbeitnehmenden und
-Dienstleistungserbringenden in die Schweiz (AMAG).
-§ 2
-Gebühren und Auslagen beim Vollzug des GSA
-1
-Arbeitgebenden, Arbeitnehmenden und Selbständigerwerbenden, denen
-Schwarzarbeit nachgewiesen ist, werden unabhängig von einem allfälligen
-Strafverfahren folgende Gebühren und Auslagen auferlegt:
-a.
-Für jede geleistete Arbeitsstunde wird eine Gebühr von 150 Franken berechnet. Für angebrochene Stunden wird bis 30 Minuten die Hälfte davon
-berechnet, darüber die volle Gebühr.
-b.
-Für die Verwendung kantonseigener oder privater Personenwagen wird
-eine Grundgebühr von 60 Franken sowie eine Gebühr von 1 Franken pro
-gefahrenen Kilometer berechnet.
-c.
-Für die Herstellung von Fotokopien wird eine Gebühr von 1 Franken pro
-Seite berechnet.
-d.
-Weitere Auslagen, wie insbesondere Reiseentschädigungen, Dolmetscher- und Sachverständigenhonorare oder Post-, Fax- und Telefontaxen,
-werden gemäss Aufwand belastet.
+(VSA)
 
-1) GS 29.276, SGS 100
-2) GS 2014.015, SGS 814
-3) GS 2014.016, SGS 815
+Vom 16.03.2021 (Stand 01.07.2021)
 
-* Änderungstabellen am Schluss des Erlasses
+Der Regierungsrat des Kantons Basel-Landschaft,
 
-GS 2014.025
+gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1] sowie gestützt auf § 20 des Gesetzes über die Bekämpfung der Schwarzarbeit (GSA) vom 5. November 2020[^2],
 
-2
+beschliesst:
 
-814.11
+###### § 1 Strategie
 
-§ 3
-Gebühren und Auslagen beim Vollzug des AMAG
-1
-Für Handlungen der Tripartiten Kommission (TPK) oder des Kantonalen Amtes für Industrie, Gewerbe und Arbeit (KIGA Baselland) im Zusammenhang mit
-einer Betriebskontrolle werden unabhängig von einem allfälligen Strafverfahren
-folgende Gebühren und Auslagen beim kontrollierten Betrieb erhoben, sofern
-bei ihm ein Verstoss gegen die bundesrechtlichen Entsendebestimmungen
-festgestellt wird:
-a.
-Für jede geleistete Arbeitsstunde wird eine Gebühr von 150 Franken berechnet. Für angebrochene Stunden wird bis 30 Minuten die Hälfte davon
-berechnet, darüber hinaus die volle Gebühr.
-b.
-Für die Verwendung kantonseigener oder privater Personenwagen wird
-eine Grundgebühr von 60 Franken sowie eine Gebühr von 1 Franken pro
-Seite berechnet.
-c.
-Für die Herstellung von Fotokopien wird eine Gebühr von 1 Franken pro
-Seite berechnet.
-d.
-Weitere Auslagen, wie insbesondere Reiseentschädigungen, Dolmetscher- und Sachverständigenhonorare oder Post-, Fax- und Telefontaxen,
-werden gemäss Aufwand belastet.
-2
-Als Handlung im Zusammenhang mit einer Betriebskontrolle gilt jede Verrichtung, die geeignet ist, einen Verstoss gegen die bundesrechtlichen Entsendebestimmungen festzustellen oder zu belegen, sowie die Behandlung des Verstosses an den Sitzungen der TPK.
-3
-Das KIGA Baselland erhebt eine Gebühr von 200 bis 2'000 Franken für seine
-Tätigkeit als besonderes Kontrollorgan gemäss Artikel 6 des Bundesgesetzes
-vom 28. September 19561) über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen.
-4
-Das KIGA Baselland erhebt eine Gebühr von 200 bis 2'000 Franken für die
-Auferlegung eines Dienstleistungsverbotes gemäss Artikel 9 Absatz 2 Buchstabe b des Bundesgesetzes vom 8. Oktober 19992) über die flankierenden Massnahmen bei entsandten Arbeitnehmerinnen und Arbeitnehmern und über die
-Kontrolle der in Normalarbeitsverträgen vorgesehenen Mindestlöhne.
-§ 4
-Inkrafttreten
-1
-Diese Verordnung tritt rückwirkend auf den 14. Februar 2014 in Kraft.
+<sup>1</sup> Die Strategie bildet die Grundlage für die Festlegung von Risikobranchen.
 
-1) SR 221.215.311
-2) SR 823.20
+<sup>2</sup> Die Strategie wird periodisch überprüft.
 
-* Änderungstabellen am Schluss des Erlasses
+###### § 2 Risikobranchen
 
-GS 2014.025
+<sup>1</sup> Die Festlegung der Risikobranchen erfolgt jährlich auf der Basis einer Risikoanalyse durch den Regierungsrat in Absprache mit der Tripartiten Kommission Flankierende Massnahmen (TPK FlaM).
 
-814.11
+<sup>2</sup> Die Festlegung der Risikobranchen durch den Regierungsrat erfolgt anhand der aktuellen Allgemeinen Systematik der Wirtschaftszweige (NOGA-Codes).
 
-3
+###### § 3 Berichterstattung
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+<sup>1</sup> Der 2-jährige Berichterstattungsturnus des Regierungsrats an den Landrat beginnt ab dem Jahr des Inkrafttretens des Gesetzes über die Bekämpfung der Schwarzarbeit.
 
-Inkraft seit
+<sup>2</sup> Die Berichterstattung erfolgt in der Regel im 2. Halbjahr des jeweils 2. Jahres.
 
-Element
+###### § 4 Beauftragung von Dritten
 
-Wirkung
+<sup>1</sup> Bei der Ausgestaltung des Inhalts einer Leistungsvereinbarung mit einem Dritten sind die folgenden Grundsätze zu beachten:
 
-Publiziert mit
+- a. Der Regierungsrat legt die sachliche Zuständigkeit eines Dritten anhand der aktuellen Allgemeinen Systematik der Wirtschaftszweige (NOGA-Codes) fest.
+- b. Die dem Kanton Basel-Landschaft vom Bund auferlegten Rahmenbedingungen zur Bekämpfung der Schwarzarbeit werden berücksichtigt.
+- c. Für die Berichterstattung an und die Abrechnung des Kantons Basel-Landschaft mit dem Bund wird die bundesrechtliche Konformität der erforderlichen Angaben durch den Dritten sichergestellt.
 
-18.03.2014
+###### § 5 Aufsicht
 
-14.02.2014
+<sup>1</sup> Der Regierungsrat überträgt die Aufsicht über die Ordnungsmässigkeit der Kontrollen und über die Einhaltung der Leistungsvereinbarung dem Kantonalen Amt für Industrie, Gewerbe und Arbeit (KIGA Baselland).
 
-Erlass
+<sup>2</sup> Der Regierungsrat kann die finanzielle Aufsicht einem hierfür spezialisierten Dritten übertragen.
 
-Erstfassung
+###### § 6 Zwangsmassnahmen und Sanktionen
 
-GS 2014.025
+<sup>1</sup> Eine Verweigerung der Mitwirkung liegt insbesondere vor, wenn:
 
-* Änderungstabellen am Schluss des Erlasses
+- a. der mit der Kontrolle beauftragten Person der Zutritt zur Baustelle oder zum Betrieb verweigert oder in irgendeiner Weise die Kontrolle verunmöglicht wird;
+- b. die Identität von Personen nicht preisgegeben wird;
+- c. wissentlich falsche Auskunft erteilt oder die Auskunft verweigert wird;
+- d. Belege, die für die Abklärung des Sachverhalts benötigt werden, nicht innerhalb der vom Kontrollorgan gesetzten Frist geliefert werden.
 
-GS 2014.025
+<sup>2</sup> Die Aufhebung der Zwangsmassnahme wird vom KIGA Baselland verfügt.
 
-814.11
+<sup>3</sup> Das KIGA Baselland stellt eine Kopie seiner Verfügung folgenden Adressaten zu:
 
-4
+- a. dem mandatierten Kontrollorgan mit Rechtskraft der Verfügung;
+- b. im Falle einer Einstellung der Arbeiten dem mandatierten Kontrollorgan und dem Auftraggeber zeitgleich mit der Eröffnung der Verfügung.
 
-Änderungstabelle - Nach Artikel
-Element
+<sup>4</sup> Die Liste gemäss § 15 Abs. 5 GSA[^3] kann beim KIGA Baselland eingesehen werden.
 
-Beschluss
+###### § 7 Bussen
 
-Inkraft seit
+<sup>1</sup> Die Busse für nachgewiesene Schwarzarbeit beträgt maximal CHF 30'000.–.
 
-Wirkung
+###### § 8 Gebühren des KIGA Baselland
 
-Publiziert mit
+<sup>1</sup> Bei nachgewiesener Schwarzarbeit werden unabhängig von einem allfälligen Strafverfahren Gebühren auferlegt. Die Gebühr beträgt:
 
-Erlass
+- a. für jede geleistete Arbeitsstunde von Inspektorinnen und Inspektoren CHF 150.–; für angebrochene Stunden wird bis 30 Minuten die Hälfte davon berechnet, darüber die volle Gebühr;
+- b. für jede geleistete Arbeitsstunde im Zusammenhang mit administrativen Arbeiten CHF 100.–; für angebrochene Stunden wird bis 30 Minuten die Hälfte davon berechnet, darüber die volle Gebühr;
+- c. für die Verwendung kantonseigener oder privater Personenwagen eine Grundgebühr von CHF 60.– zuzüglich CHF 1.– pro gefahrenen Kilometer;
+- d. für die Herstellung von Fotokopien CHF 1.– pro Seite;
+- e. für weitere Auslagen wie insbesondere Reiseentschädigungen, Dolmetscher- und Sachverständigenhonorare oder Post-, Fax- und Telefontaxen gemäss Aufwand.
 
-18.03.2014
+<sup>2</sup> Die Gebühr kann je nach der Schwere des Verstosses der verantwortlichen Person reduziert werden.
 
-14.02.2014
+<sup>3</sup> Die Gebühr für mutwillig erfolgte Anzeigen bemisst sich nach Abs. 1.
 
-Erstfassung
+<sup>4</sup> Bei einer mandatierten Kontrolltätigkeit stellt das KIGA Baselland dem mandatierten Dritten zeitgleich mit der Rechtskraft der Verfügung eine Kopie seiner Verfügung zu.
 
-GS 2014.025
+###### § 9 Aufwand von beauftragten Dritten
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>1</sup> Zusammen mit der Weiterleitung von Ergebnissen und Verfahrensentscheiden an das KIGA Baselland deklariert ein vom Kanton Basel-Landschaft beauftragter Dritter umgehend die für Kontrollen in seinem Zuständigkeitsbereich aufgewendeten Arbeitsstunden und Auslagen.
 
-GS 2014.025
+<sup>2</sup> Unter Anwendung der in § 8 dieser Verordnung festgelegten Ansätze und Grundsätze werden die Arbeitsstunden und die Auslagen eines beauftragten Dritten vom KIGA Baselland bei nachgewiesener Schwarzarbeit unabhängig von einem allfälligen Strafverfahren weiterverrechnet.
+
+<sup>3</sup> Im Falle von Streitigkeiten zwischen dem Kontrollierten und dem KIGA Baselland holt das KIGA Baselland die Stellungnahme des beauftragten Dritten ein.
+
+GS 2021.029
+
+# Änderungstabelle - Nach Beschlussdatum
+
+| Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| 16.03.2021 | 01.07.2021 | Erlass | Erstfassung | GS 2021.029 |
+
+# Änderungstabelle - Nach Paragraf
+
+| Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| Erlass | 16.03.2021 | 01.07.2021 | Erstfassung | GS 2021.029 |
+
+[^1]: SGS 100
+[^2]: SGS 814
+[^3]: SGS 814
