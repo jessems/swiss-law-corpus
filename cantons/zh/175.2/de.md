@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "175.2"
 title: "Verwaltungsrechtspflegegesetz"
 lang: "de"
-version: "2020-06-01"
-source: "https://www.lexfind.ch/tolv/188470/de"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/207304/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22111"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ Erledigung.
 § 5. 1 Bevor eine Verwaltungsbehörde auf die Behandlung einer Prüfung der
 Sache eintritt, hat sie von Amtes wegen ihre Zuständigkeit zu prüfen. Zuständigkeit34
 
-1. 7. 20 - 109
+1. 7. 21 - 113
 
 1
 
@@ -129,7 +129,7 @@ den Akten zu vermerken und zu begründen.
 ohne Verletzung der zu schützenden Interessen möglich ist. Bei mündlicher Bekanntgabe ist ein Protokoll zu erstellen, das derjenige zu
 unterzeichnen hat, der die Einsicht verlangt.
 
-1. 7. 20 - 109
+1. 7. 21 - 113
 
 3
 
@@ -219,7 +219,7 @@ einer Frist
 ablauf gestelltes Gesuch hin erstreckt werden, wenn ausreichende
 Gründe hiefür dargetan und soweit möglich belegt werden.
 
-1. 7. 20 - 109
+1. 7. 21 - 113
 
 5
 
@@ -311,7 +311,7 @@ gen,
 b. unrechtmässiges Verweigern oder Verzögern einer anfechtbaren
 Anordnung,
 c. Handlungen staatlicher Organe, welche die politische Stimmberechtigung der Bürgerinnen und Bürger oder Volkswahlen oder Volksabstimmungen betreffen (Stimmrechtssachen),
-1. 7. 20 - 109
+1. 7. 21 - 113
 
 7
 
@@ -405,7 +405,7 @@ schutzwürdiges Interesse an deren Aufhebung oder Änderung
 haben,
 b. die Verletzung von Garantien rügen, die ihnen die Kantons- oder
 Bundesverfassung gewährt,
-1. 7. 20 - 109
+1. 7. 21 - 113
 
 9
 
@@ -502,7 +502,7 @@ zu seinem Nachteil abändern.
 
 Allgemeinen
 
-1. 7. 20 - 109
+1. 7. 21 - 113
 
 11
 
@@ -588,7 +588,7 @@ Rekurs anfechtbar.
 3 In dringlichen Fällen kann von einer Zwangsandrohung abgesehen
 werden.
 
-1. 7. 20 - 109
+1. 7. 21 - 113
 
 13
 
@@ -612,6 +612,8 @@ Verwaltungsgerichts
 § 33. 1 Der Kantonsrat wählt die Mitglieder und die Ersatzmitglieder. Mit der Wahl der teilamtlichen Mitglieder legt er deren Beschäftigungsgrad fest. Für die Wahl der Hälfte der Ersatzmitglieder steht dem
 Gericht ein Vorschlagsrecht zu.50
 2 Die Amtsdauer beträgt sechs Jahre.
+3 Das Gesamtgericht gemäss § 39 Abs. 1 kann den Beschäftigungsgrad einzelner Mitglieder mit deren Einverständnis im Rahmen der
+gesamten Stellenprozente verändern. Bei der Ersatzwahl eines betroffenen Mitglieds oder mit dem Ablauf der Amtsdauer erlischt die Veränderung.71
 
 Unvereinbarkeit
 
@@ -640,14 +642,6 @@ unabhängig und nur dem Gesetz unterworfen.
 Personalbestand, die Geschäftslast und die Bearbeitungszeiten der
 Geschäfte, einschliesslich der einzelnen Verfahrensschritte.34
 
-Vorsitz
-und Kanzlei
-
-§ 36. 1 Das Verwaltungsgericht bezeichnet den Präsidenten und
-die erforderlichen Vizepräsidenten jeweils bei Beginn und auf Mitte
-einer Amtsperiode. Präsident und Vizepräsidenten sind in erster Linie
-aus der Zahl der vollamtlichen Richter zu wählen.
-
 14
 
 Für die Offenlegung von Interessenbindungen gilt § 7
@@ -656,8 +650,11 @@ Verwaltungsrechtspflegegesetz (VRG)
 
 175.2
 
+§ 36. 1 Das Verwaltungsgericht bezeichnet den Präsidenten und Vorsitz
+die erforderlichen Vizepräsidenten jeweils bei Beginn und auf Mitte und Kanzlei
+einer Amtsperiode. Präsident und Vizepräsidenten sind in erster Linie
+aus der Zahl der vollamtlichen Richter zu wählen.
 2 Das Verwaltungsgericht stellt den Generalsekretär, dessen Stellvertreter sowie das juristische und administrative Personal an.35
-
 § 37. 1 Der Kantonsrat ordnet die Besoldung der Mitglieder und Besoldung
 die Entschädigung der Ersatzrichter.
 2 . . .36
@@ -685,15 +682,16 @@ d. bei Streitigkeiten betreffend
 4. Massnahmen erstinstanzlicher Gerichte nach § 43 Abs. 1 lit. a–c.
 2 In Fällen von grundsätzlicher Bedeutung kann die Entscheidung
 einer Kammer übertragen werden.
-3 Sind Entscheide des Regierungsrates angefochten, ist die einzelrichterliche Beurteilung in den Fällen von Abs. 1 lit. c und d ausgeschlossen.
 
-1. 7. 20 - 109
+1. 7. 21 - 113
 
 15
 
 175.2
 
 Verwaltungsrechtspflegegesetz (VRG)
+
+3 Sind Entscheide des Regierungsrates angefochten, ist die einzelrichterliche Beurteilung in den Fällen von Abs. 1 lit. c und d ausgeschlossen.
 
 Gesamtgericht
 
@@ -738,10 +736,6 @@ b. Anordnungen des Kantonsrates und seiner Organe, ausgenommen
 1. Anordnungen in personalrechtlichen und administrativen Belangen,
 2. Anordnungen über die Genehmigung der Erteilung des Enteignungsrechts an private Unternehmungen,
 3. Erlasse unterhalb der Stufe des formellen Gesetzes,
-c. Anordnungen anderer oberster kantonaler Gerichte, ausgenommen
-1. Justizverwaltungsakte, die diese Gerichte als einzige Instanz
-getroffen haben,
-2. Erlasse dieser Gerichte.
 
 16
 
@@ -749,10 +743,15 @@ Verwaltungsrechtspflegegesetz (VRG)
 
 175.2
 
+c. Anordnungen anderer oberster kantonaler Gerichte, ausgenommen
+1. Justizverwaltungsakte, die diese Gerichte als einzige Instanz
+getroffen haben,
+2. Erlasse dieser Gerichte.
 § 43.50 1 Die Beschwerde ist unzulässig gegen Entscheide der erst- b. Zuständigkeit
 instanzlichen Zivil- und Strafgerichte, ausgenommen Beschwerden anderer kantonaler Behörden
 betreffend Massnahmen nach
-a. §§ 3–14 des Gewaltschutzgesetzes vom 19. Juni 200614,
+14
+a. §§ 3–14 des Gewaltschutzgesetzes vom 19. Juni 2006 ,
 b. Art. 73–78 des Bundesgesetzes über die Ausländerinnen und Ausländer vom 16. Dezember 200524,
 c. Art. 4–9 des Konkordates über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen vom 15. November 200716.
 2 Mit Beschwerde nach den Bestimmungen dieses Gesetzes können beim Obergericht angefochten werden:
@@ -762,7 +761,7 @@ b. Erlasse des Verwaltungsgerichts.
 § 44.32, 49 1 Die Beschwerde ist unzulässig
 c. Nach dem
 der
-in Stimmrechtssachen gegen erstinstanzliche Anordnungen und Inhalt
+a. in Stimmrechtssachen gegen erstinstanzliche Anordnungen und Inhalt
 Anordnung
 Einspracheentscheide des Regierungsrates,
 b. bei Begnadigungen,
@@ -779,13 +778,8 @@ Abs. 2 GOG11,
 der Kindes- und Erwachsenenschutzkreise.
 e. gegen Anordnungen des Verkehrsrates über die Ausgestaltung
 der Grundversorgung und die Festlegung der übrigen Verkehrsangebote,
-f.
-im Gesundheitsbereich gegen
-1. Leistungsaufträge des Regierungsrates für das Universitätsspital Zürich und das Kantonsspital Winterthur,
-2. Entscheide des Regierungsrates über Leistungsvereinbarungen seiner Direktion mit diesen Spitälern,
-a.
 
-1. 7. 20 - 109
+1. 7. 21 - 113
 
 17
 
@@ -793,6 +787,11 @@ a.
 
 Verwaltungsrechtspflegegesetz (VRG)
 
+f.
+
+im Gesundheitsbereich gegen
+1. Leistungsaufträge des Regierungsrates für das Universitätsspital Zürich und das Kantonsspital Winterthur,
+2. Entscheide des Regierungsrates über Leistungsvereinbarungen seiner Direktion mit diesen Spitälern,
 3. Entscheide des Regierungsrates über Zusammenarbeitsverträge zwischen dem Universitätsspital und der Universität Zürich.
 2 Weitere gesetzliche Regelungen, welche die Beschwerde an das
 Verwaltungsgericht für unzulässig erklären, bleiben vorbehalten.
@@ -837,18 +836,16 @@ Begründung enthalten.
 2 Der angefochtene Entscheid ist beizulegen oder genau zu bezeichnen. Die Beweismittel sollen genau bezeichnet und so weit möglich
 beigelegt werden.
 
-c. Aufschiebende Wirkung
+18
+
+Verwaltungsrechtspflegegesetz (VRG)
 
 § 55.50
 gemäss.
 
-18
-
-Für die aufschiebende Wirkung gilt § 25 Abs. 1–3 sinn-
-
-Verwaltungsrechtspflegegesetz (VRG)
-
 175.2
+
+Für die aufschiebende Wirkung gilt § 25 Abs. 1–3 sinn- c. Aufschiebende Wirkung
 
 § 56. 1 Der Vorsitzende des Verwaltungsgerichtes prüft die einge- Beschwerdehenden Beschwerden und ordnet zur Verbesserung allfälliger Mängel verfahren
 a. Vorprüfung
@@ -877,11 +874,8 @@ Mitglied des Gerichtes übertragen werden. Die Bestimmungen der
 Zivilprozessordnung27 über das Beweisverfahren sind sinngemäss anzuwenden.
 § 61. Sind Beweise erhoben worden, so erhalten die am Be- f. Schlussschwerdeverfahren Beteiligten Gelegenheit, sich hiezu mündlich vor verhandlung
 dem Gericht oder schriftlich zu äussern.
-§ 62. 1 Die Verhandlungen vor Verwaltungsgericht sind öffentlich. g. Öffentlichkeit
-Die Beratungen des Gerichtes finden unter Ausschluss der Parteien
-und der Öffentlichkeit statt.
 
-1. 7. 20 - 109
+1. 7. 21 - 113
 
 19
 
@@ -889,6 +883,11 @@ und der Öffentlichkeit statt.
 
 Verwaltungsrechtspflegegesetz (VRG)
 
+g. Öffentlichkeit
+
+§ 62. 1 Die Verhandlungen vor Verwaltungsgericht sind öffentlich.
+Die Beratungen des Gerichtes finden unter Ausschluss der Parteien
+und der Öffentlichkeit statt.
 2 Das Verwaltungsgericht kann die Öffentlichkeit aus wichtigen
 Gründen von den Verhandlungen ausschliessen.
 
@@ -936,15 +935,16 @@ Streitwert oder dem tatsächlichen Streitinteresse fest. Die Gebühr
 beträgt in der Regel Fr. 500 bis Fr. 50 000.
 2 Im Übrigen richtet sich die Gebührenerhebung nach §§ 13–16
 und nach der Verordnung des Verwaltungsgerichts10.
-3 Bei personalrechtlichen Streitigkeiten mit einem Streitwert bis
-Fr. 30 000 werden keine Gebühren auferlegt. Vorbehalten bleibt die
-Kostenauflage an die unterliegende Partei, wenn sie durch ihre Prozessführung einen unangemessenen Aufwand verursacht hat.
 
 20
 
+175.2
+
 Verwaltungsrechtspflegegesetz (VRG)
 
-175.2
+3 Bei personalrechtlichen Streitigkeiten mit einem Streitwert bis
+Fr. 30 000 werden keine Gebühren auferlegt. Vorbehalten bleibt die
+Kostenauflage an die unterliegende Partei, wenn sie durch ihre Prozessführung einen unangemessenen Aufwand verursacht hat.
 
 § 66.34 Entscheide des Verwaltungsgerichts sind mit Eintritt der e. Vollstreckung
 Rechtskraft vollstreckbar.
@@ -954,7 +954,12 @@ bestehen, sind die Vorschriften über das Verwaltungsverfahren ent- Vorschriften
 a. Verwaltungssprechend anwendbar.
 verfahren
 
-§ 71.53 Die Vorschriften der ZPO27 betreffend die Prozessleitung, b. Zivildas prozessuale Handeln und die Fristen (1. Teil, 9. Titel) sowie die für prozessordnung
+53
+
+27
+
+§ 71.
+Die Vorschriften der ZPO betreffend die Prozessleitung, b. Zivildas prozessuale Handeln und die Fristen (1. Teil, 9. Titel) sowie die für prozessordnung
 den Zivilprozess geltenden Verfahrensbestimmungen des GOG11 (6. Teil,
 1. und 2. Abschnitt) finden ergänzend Anwendung.
 
@@ -976,16 +981,17 @@ entscheiden kann,
 b. Streitigkeiten aus verwaltungsrechtlichen Verträgen, ausgenommen Streitigkeiten aus Arbeitsverhältnissen, die mit öffentlichrechtlichem Vertrag begründet worden sind,
 c. Streitigkeiten aus öffentlichem Recht, wenn ein anderes Gesetz
 deren erstinstanzliche Beurteilung durch ein Gericht vorschreibt.
-§ 82.51, 60 Der Kanton und die Gemeinden können für Streitigkei- Schiedsgericht
-ten aus Verträgen, die Gemeinden verschiedener Kantone abgeschlossen haben, Schiedsgerichte vereinbaren.
-
-1. 7. 20 - 109
+1. 7. 21 - 113
 
 21
 
 175.2
 
 Verwaltungsrechtspflegegesetz (VRG)
+
+Schiedsgericht
+
+§ 82.51, 60 Der Kanton und die Gemeinden können für Streitigkeiten aus Verträgen, die Gemeinden verschiedener Kantone abgeschlossen haben, Schiedsgerichte vereinbaren.
 
 Verfahren
 a. Klageschrift
@@ -1071,7 +1077,7 @@ Finanzen, einen Budgetentwurf sowie einen Bericht über ihre Tätigkeit mit Eins
 § 88.
 son35.
 
-1. 7. 20 - 109
+1. 7. 21 - 113
 
 1
 
@@ -1169,7 +1175,7 @@ tungsdelegation69 der Geschäftsleitung des Kantonsrates Rekurs erho- administra
 Belange
 ben werden.
 
-1. 7. 20 - 109
+1. 7. 21 - 113
 
 25
 
@@ -1274,7 +1280,7 @@ Inkrafttreten: 1. Mai 1960 (OS 40, 593).
 6 LS 161.
 2
 
-1. 7. 20 - 109
+1. 7. 21 - 113
 
 27
 
@@ -1371,7 +1377,7 @@ der Baurekurskommissionen unter das Verwaltungsgericht vom 13. September 2010 (O
 vom 25. Juni 2012 (OS 67, 443; ABl 2011, 2567). In Kraft seit 26. September
 2012.
 
-1. 7. 20 - 109
+1. 7. 21 - 113
 
 29
 
@@ -1406,5 +1412,7 @@ In Kraft seit 1. Januar 2019.
 69 Fassung gemäss Kantonsratsgesetz vom 25. März 2019 (OS 74, 387). In Kraft
 seit 1. Mai 2020.
 70 Fassung gemäss G über die Information und den Datenschutz vom 25. November 2019 (OS 75, 263; ABl 2018-07-13). In Kraft seit 1. Juni 2020.
+71 Eingefügt durch G vom 30. November 2020 (OS 76, 198; ABl 2020-02-28). In
+Kraft seit 1. Juli 2021.
 
 30
