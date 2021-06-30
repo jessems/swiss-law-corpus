@@ -1,27 +1,29 @@
 ---
 jurisdiction: "VS"
 number: "818.120"
-title: "Verordnung über den Schutz der Bevölkerung vor Passivrauchen und das Tabakwerbeverbot"
+title: "Verordnung über den Schutz der Bevölkerung vor Passivrauchen und das Verbot von Werbung für Tabakprodukte, E-Zigaretten, Vaporizer, legalen Cannabis und andere Rauchwaren"
 lang: "fr"
-version: "2014-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/818.120/versions/1077/show_as_json"
+version: "2021-07-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/818.120/versions/2904/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19422"
 format: "lexwork"
 ---
 
 818.120
 
-Ordonnance<br>sur la protection de la population contre la fumée passive et l'interdiction de la publicité pour le tabac
+Ordonnance<br>sur la protection de la population contre la fumée passive et l'interdiction de la publicité pour les produits du tabac, la cigarette électronique, la vaporette, le cannabis légal et autres produits à fumer \*
 
-du 01.04.2009 (état 01.01.2014)
+(Ordonnance fumée passive, OFP)
+
+du 01.04.2009 (état 01.07.2021)
 
 Le Conseil d'Etat du canton du Valais
 
-vu les articles 109 à 113 de la loi sur la santé du 14 février 2008;
+vu les articles 134 à 138 de la loi sur la santé du 12 mars 2020 (LS);
 
 vu la loi fédérale sur la protection contre le tabagisme passif du 3 octobre 2008;
 
-sur la proposition du Département de la santé, des affaires sociales et de l'énergie,
+sur la proposition du département en charge de la santé, \*
 
 ordonne:
 
@@ -29,21 +31,21 @@ ordonne:
 
 ###### Art. 1 Objet et but
 
-<sup>1</sup> La présente ordonnance contient les dispositions d'application de la législation fédérale et cantonale sur la protection de la population contre la fumée passive ainsi que les dispositions d'application de la législation cantonale sur l'interdiction de publicité pour le tabac.
+<sup>1</sup> La présente ordonnance contient les dispositions d'application de la législation fédérale et cantonale sur la protection de la population contre la fumée passive ainsi que les dispositions d'application de la législation cantonale sur l'interdiction de publicité pour les produits du tabac, la cigarette électronique, la vaporette, le cannabis légal et autres produits à fumer. \*
 
-<sup>2</sup> Elle a pour but de protéger la population contre le tabagisme passif ainsi que contre les effets de la publicité pour le tabac.
+<sup>2</sup> Elle a pour but de protéger la population contre la fumée passive ainsi que contre les effets de la publicité pour les produits du tabac, la cigarette électronique, la vaporette, le cannabis légal et autres produits à fumer. \*
 
 ###### Art. 2 Etendue de l'interdiction de fumer
 
-<sup>1</sup> Les lieux fermés publics ou à usage public dans lesquels il est interdit de fumer englobent tous les lieux couverts par un toit et entourés par des murs ou des cloisons, permanents ou provisoires, quelle que soit la nature des matériaux utilisés.
+<sup>1</sup> Les lieux fermés publics ou à usage public dans lesquels il est interdit de fumer du tabac, du cannabis légal et autres produits, de consommer du tabac chauffé et de vapoter englobent tous les lieux couverts par un toit et entourés par des murs ou des cloisons, permanents ou provisoires, quelle que soit la nature des matériaux utilisés. \*
 
 <sup>2</sup> Un lieu est public ou à usage public dès qu'il est accessible à tout un chacun, même si l'accès est payant ou lié à la possession d'une carte de membre.
 
-<sup>3</sup> Les espaces ouverts sur l'extérieur tels que terrasses et patios ne sont pas concernés par l'interdiction de fumer dans la mesure où ils sont physiquement séparés de l'intérieur de l'établissement auquel ils se rattachent.
+<sup>3</sup> Les espaces ouverts sur l'extérieur tels que terrasses et patios ne sont pas concernés par l'interdiction de fumer du tabac, du cannabis légal et autres produits, de consommer du tabac chauffé et de vapoter dans la mesure où ils sont physiquement séparés de l'intérieur de l'établissement auquel ils se rattachent. \*
 
 ###### Art. 3 Exceptions
 
-<sup>1</sup> L'interdiction de fumer ne s'étend pas aux lieux de séjour suivants, destinés prioritairement à un usage privatif:
+<sup>1</sup> L'interdiction de fumer du tabac, du cannabis légal et autres produits, de consommer du tabac chauffé et de vapoter ne s'étend pas aux lieux de séjour suivants, destinés prioritairement à un usage privatif: \*
 
 - a) les chambres d'établissements médico-sociaux et d'autres lieux de soins de longue durée dans lesquels les patients séjournent de manière prolongée et dont ils ne peuvent aisément sortir compte tenu de leur état de santé;
 - b) les chambres d'hôtels, de pensions et d'autres lieux d'hébergement;
@@ -55,7 +57,7 @@ ordonne:
 
 ###### Art. 4 Désignation
 
-<sup>1</sup> Le Conseil d'Etat nomme lors de chaque période administrative une commission consultative (ci-dessous: la commission) chargée de donner un avis sur toutes les questions liées à la protection de la population contre la fumée passive et à l'interdiction de la publicité pour le tabac.
+<sup>1</sup> Le Conseil d'Etat nomme lors de chaque période administrative une commission consultative (ci-dessous: la commission) chargée de donner un avis sur toutes les questions liées à la protection de la population contre la fumée passive et à l'interdiction de la publicité pour les produits du tabac, la cigarette électronique, la vaporette, le cannabis légal et autres produits à fumer. \*
 
 ###### Art. 5 Composition
 
@@ -67,12 +69,12 @@ ordonne:
 
 <sup>1</sup> La commission est chargée de donner un avis à l'autorité compétente notamment sur:
 
-- a) l'interprétation des termes et expressions utilisés dans les articles 109 à 113 LS et dans la présente ordonnance;
+- a) \* l'interprétation des termes et expressions utilisés dans les articles 134 à 138 LS et dans la présente ordonnance;
 - b) les aspects techniques (notamment le système de ventilation et les accès à fermeture automatique) relatifs à l'aménagement des fumoirs;
-- c) les mesures administratives propres à faire cesser un état de fait contraire au droit au sens de l'article 112 alinéa 2 LS;
-- d) toute question ou proposition relative aux dispositions de la législation fédérale et cantonale sur la protection de la population contre la fumée passive ainsi qu'aux dispositions de la législation cantonale sur l'interdiction de publicité pour le tabac.
+- c) \* les mesures administratives propres à faire cesser un état de fait contraire au droit au sens de l'article 156 alinéa 2 LS;
+- d) \* toute question ou proposition relative aux dispositions de la législation fédérale et cantonale sur la protection de la population contre la fumée passive ainsi qu'aux dispositions de la législation fédérale et cantonale sur l'interdiction de publicité pour les produits du tabac, la cigarette électronique, la vaporette, le cannabis légal et autres produits à fumer, y compris la publicité qui atteint les mineurs.
 
-<sup>2</sup> La commission élabore, à l'intention de l'autorité compétente, des directives sur les usages admissibles en ce qui concerne le parrainage de manifestations culturelles ou sportives par des fabricants et commerçants de produits du tabac.
+<sup>2</sup> La commission élabore, à l'intention de l'autorité compétente, des directives sur les usages admissibles en ce qui concerne la publicité pour les produits du tabac, la cigarette électronique, la vaporette, le cannabis légal et autres produits à fumer, ainsi que le parrainage de manifestations culturelles ou sportives par des fabricants et commerçants de produits du tabac, de cigarettes électroniques, de vaporettes, de cannabis légal et d’autres produits à fumer. \*
 
 ###### Art. 7 Fonctionnement
 
@@ -84,7 +86,7 @@ ordonne:
 
 ###### Art. 8 Définition
 
-<sup>1</sup> Un fumoir est un local fermé et doté d'une ventilation suffisante dans lequel il est permis de fumer.
+<sup>1</sup> Un fumoir est un local fermé et doté d'une ventilation suffisante dans lequel il est permis de fumer, de vapoter, de consommer du tabac chauffé, du cannabis légal ou d’autres produits à fumer. \*
 
 <sup>2</sup> Un fumoir doit être clairement désigné comme tel sur la porte d'accès.
 
@@ -97,19 +99,21 @@ ordonne:
 - c) il doit être clairement séparé du reste de l'établissement et être doté d'un système permettant de maintenir la porte d'accès automatiquement fermée;
 - d) \* sa superficie ne doit pas dépasser un tiers de la surface totale de service de l'établissement.
 
-<sup>2</sup> L'établissement qui aménage un fumoir doit l'annoncer par écrit à la commission consultative en exposant les mesures prises pour se conformer au premier alinéa.
+<sup>2</sup> L'établissement qui aménage un fumoir doit l'annoncer par écrit à la commission en exposant les mesures prises pour se conformer au premier alinéa. \*
 
 ###### Art. 10 Destination
 
 <sup>1</sup> Aucune prestation de service impliquant du personnel, comme la fourniture de nourriture, boissons ou autres prestations, ne peut être effectuée dans un fumoir.
 
-<sup>2</sup> L'interdiction de l'alinéa 1 ne vise pas les prestations fournies directement et personnellement par le patron de l'établissement travaillant à titre indépendant, à condition que ces prestations soient offertes aussi dans la partie non fumeur de l'établissement.
+<sup>2</sup> L'interdiction de l'alinéa 1 ne vise pas les prestations fournies directement et personnellement par une personne exerçant, au sein de l’établissement, une fonction dirigeante élevée au sens de l’article 9 de l’ordonnance fédérale 1 relative à la loi sur le travail (OLT 1), à condition que ces prestations soient offertes aussi dans la partie non fumeur de l'établissement. \*
+
+<sup>3</sup> D’autres services (comme par exemple des jeux ou de la musique) ne peuvent être offerts dans le fumoir que s’ils le sont également dans le reste de l'établissement. \*
 
 # 4 Parrainage
 
 ###### Art. 11 Annonce du parrainage
 
-<sup>1</sup> L'organisateur d'une manifestation culturelle ou sportive soutenue financièrement par un fabricant ou un commerçant de produits du tabac annonce le parrainage et ses modalités à la commission.
+<sup>1</sup> L'organisateur d'une manifestation culturelle ou sportive soutenue financièrement par un fabricant ou un commerçant de produits du tabac, de cigarette électronique, de vaporette, de cannabis légal et d’autres produits à fumer annonce le parrainage et ses modalités à la commission. \*
 
 ###### Art. 12 Usages admissibles
 
@@ -123,11 +127,11 @@ ordonne:
 
 ###### Art. 14 Contrôles
 
-<sup>1</sup> La commission consultative propose au département dont relève la santé (ci-après: le département), de cas en cas, les services habilités à contrôler au mieux le respect de la présente ordonnance tels que le Service de la protection des travailleurs et des relations du travail, le Service de la consommation et affaires vétérinaires, le Service du commerce, de l'industrie et du travail, le service de la santé publique, les polices municipales. \*
+<sup>1</sup> La commission propose au département dont relève la santé (ci-après: le département), de cas en cas, les services habilités à contrôler au mieux le respect de la présente ordonnance tels que le Service de la protection des travailleurs et des relations du travail, le Service de la consommation et affaires vétérinaires, le Service du commerce, de l'industrie et du travail, le Service de la santé publique, les polices municipales. \*
 
 <sup>2</sup> Les services compétents peuvent notamment inspecter en tout temps et sans avertissement préalable les lieux assujettis à l'interdiction de fumer et les fumoirs.
 
-<sup>3</sup> Les responsables des établissements publiques ou accessibles au public sont tenus de faciliter l'accès à leur établissement aux personnes chargées de l'application de la présente loi, notamment aux membres des polices communales et cantonale, ainsi qu'aux membres de l'Administration cantonale. \*
+<sup>3</sup> Les responsables des établissements publics ou accessibles au public sont tenus de faciliter l'accès à leur établissement aux personnes chargées de l'application de la présente loi, notamment aux membres des polices communales et cantonale, ainsi qu'aux membres de l'Administration cantonale. \*
 
 ###### Art. 15 Mesures administratives
 
@@ -139,16 +143,18 @@ ordonne:
 
 ###### Art. 16 Sanctions pénales
 
-<sup>1</sup> Est passible d'une amende de 100 à 200 francs la personne qui fume en violation de l'interdiction posée à l'article 109 LS.
+<sup>1</sup> Est passible d'une amende de 100 à 200 francs la personne qui consomme les produits du tabac, la cigarette électronique, la vaporette, le cannabis légal et autres produits à fumer en violation de l'interdiction posée à l'article 134 LS. \*
 
 <sup>2</sup> Est passible d'une amende de 200 à 5'000 francs le responsable du lieu fermé public ou accessible au public: \*
 
-- a) qui tolère qu'une personne fume en violation de l'interdiction posée à l'article 109 LS;
+- a) \* qui tolère qu'une personne consomme les produits du tabac, la cigarette électronique, la vaporette, le cannabis légal et autres produits à fumer en violation de l'interdiction posée à l'article 134 LS;
 - b) qui aménage ou exploite un fumoir ne respectant pas les exigences posées aux articles 8 à 10 de la présente ordonnance.
 
-<sup>3</sup> Est passible d'une amende jusqu'à 20'000 francs la personne physique et/ou la personne morale qui fait de la publicité pour le tabac en violation de l'article 111 LS.
+<sup>3</sup> Est passible d'une amende jusqu'à 20'000 francs la personne physique et/ou la personne morale qui fait de la publicité pour les produits du tabac, la cigarette électronique, la vaporette, le cannabis légal et autres produits à fumer en violation de l'article 136 LS. \*
 
-<sup>4</sup> Pour les sanctions pénales prononcées en vertu des alinéas 1 et 2, la procédure est celle prévue aux articles 34h à 34l de la loi sur la procédure et la juridiction administratives du 6 octobre 1976. L'autorité qui prononce les amendes est le département dont dépend le Service de la santé publique (art. 137 LS). \*
+<sup>4</sup> Pour les sanctions pénales prononcées en vertu des alinéas 1 et 2, la procédure est celle prévue aux articles 34h à 34l LPJA. L'autorité qui prononce les amendes est le département dont dépend le Service de la santé publique (art. 159 LS). \*
+
+<sup>4<sup>bis</sup></sup> Dans les cas clairs, les polices municipales rendent un prononcé pénal administratif sans audition préalable du contrevenant, en la forme d'un mandat de répression sommairement motivé aux conditions de l’article 34j LPJA sur la base des alinéas 1 et 2 du présent article. \*
 
 # 6 Dispositions transitoires et finales
 
@@ -175,17 +181,65 @@ RCV BO/Abl. 17/2009
 | 18.12.2013 | 01.01.2014 | Art. 16 al. 2 | modifié | BO/Abl. 52/2013 |
 | 18.12.2013 | 01.01.2014 | Art. 16 al. 4 | introduit | BO/Abl. 52/2013 |
 | 18.12.2013 | 01.01.2014 | Art. 17 | abrogé | BO/Abl. 52/2013 |
+| 26.05.2021 | 01.07.2021 | Titre de l'acte législatif | modifié | RO/AGS 2021-070 |
+| 26.05.2021 | 01.07.2021 | Préambule | modifié | RO/AGS 2021-070 |
+| 26.05.2021 | 01.07.2021 | Art. 1 al. 1 | modifié | RO/AGS 2021-070 |
+| 26.05.2021 | 01.07.2021 | Art. 1 al. 2 | modifié | RO/AGS 2021-070 |
+| 26.05.2021 | 01.07.2021 | Art. 2 al. 1 | modifié | RO/AGS 2021-070 |
+| 26.05.2021 | 01.07.2021 | Art. 2 al. 3 | modifié | RO/AGS 2021-070 |
+| 26.05.2021 | 01.07.2021 | Art. 3 al. 1 | modifié | RO/AGS 2021-070 |
+| 26.05.2021 | 01.07.2021 | Art. 4 al. 1 | modifié | RO/AGS 2021-070 |
+| 26.05.2021 | 01.07.2021 | Art. 6 al. 1, a) | modifié | RO/AGS 2021-070 |
+| 26.05.2021 | 01.07.2021 | Art. 6 al. 1, c) | modifié | RO/AGS 2021-070 |
+| 26.05.2021 | 01.07.2021 | Art. 6 al. 1, d) | modifié | RO/AGS 2021-070 |
+| 26.05.2021 | 01.07.2021 | Art. 6 al. 2 | modifié | RO/AGS 2021-070 |
+| 26.05.2021 | 01.07.2021 | Art. 8 al. 1 | modifié | RO/AGS 2021-070 |
+| 26.05.2021 | 01.07.2021 | Art. 9 al. 2 | modifié | RO/AGS 2021-070 |
+| 26.05.2021 | 01.07.2021 | Art. 10 al. 2 | modifié | RO/AGS 2021-070 |
+| 26.05.2021 | 01.07.2021 | Art. 10 al. 3 | introduit | RO/AGS 2021-070 |
+| 26.05.2021 | 01.07.2021 | Art. 11 al. 1 | modifié | RO/AGS 2021-070 |
+| 26.05.2021 | 01.07.2021 | Art. 14 al. 1 | modifié | RO/AGS 2021-070 |
+| 26.05.2021 | 01.07.2021 | Art. 14 al. 3 | modifié | RO/AGS 2021-070 |
+| 26.05.2021 | 01.07.2021 | Art. 16 al. 1 | modifié | RO/AGS 2021-070 |
+| 26.05.2021 | 01.07.2021 | Art. 16 al. 2, a) | modifié | RO/AGS 2021-070 |
+| 26.05.2021 | 01.07.2021 | Art. 16 al. 3 | modifié | RO/AGS 2021-070 |
+| 26.05.2021 | 01.07.2021 | Art. 16 al. 4 | modifié | RO/AGS 2021-070 |
+| 26.05.2021 | 01.07.2021 | Art. 16 al. 4<sup>bis</sup> | introduit | RO/AGS 2021-070 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 01.04.2009 | 01.07.2009 | première version | BO/Abl. 17/2009 |
+| Titre de l'acte législatif | 26.05.2021 | 01.07.2021 | modifié | RO/AGS 2021-070 |
+| Préambule | 26.05.2021 | 01.07.2021 | modifié | RO/AGS 2021-070 |
+| Art. 1 al. 1 | 26.05.2021 | 01.07.2021 | modifié | RO/AGS 2021-070 |
+| Art. 1 al. 2 | 26.05.2021 | 01.07.2021 | modifié | RO/AGS 2021-070 |
+| Art. 2 al. 1 | 26.05.2021 | 01.07.2021 | modifié | RO/AGS 2021-070 |
+| Art. 2 al. 3 | 26.05.2021 | 01.07.2021 | modifié | RO/AGS 2021-070 |
+| Art. 3 al. 1 | 26.05.2021 | 01.07.2021 | modifié | RO/AGS 2021-070 |
+| Art. 4 al. 1 | 26.05.2021 | 01.07.2021 | modifié | RO/AGS 2021-070 |
 | Art. 5 al. 1 | 18.12.2013 | 01.01.2014 | modifié | BO/Abl. 52/2013 |
+| Art. 6 al. 1, a) | 26.05.2021 | 01.07.2021 | modifié | RO/AGS 2021-070 |
+| Art. 6 al. 1, c) | 26.05.2021 | 01.07.2021 | modifié | RO/AGS 2021-070 |
+| Art. 6 al. 1, d) | 26.05.2021 | 01.07.2021 | modifié | RO/AGS 2021-070 |
+| Art. 6 al. 2 | 26.05.2021 | 01.07.2021 | modifié | RO/AGS 2021-070 |
+| Art. 8 al. 1 | 26.05.2021 | 01.07.2021 | modifié | RO/AGS 2021-070 |
 | Art. 9 al. 1, d) | 18.12.2013 | 01.01.2014 | modifié | BO/Abl. 52/2013 |
+| Art. 9 al. 2 | 26.05.2021 | 01.07.2021 | modifié | RO/AGS 2021-070 |
+| Art. 10 al. 2 | 26.05.2021 | 01.07.2021 | modifié | RO/AGS 2021-070 |
+| Art. 10 al. 3 | 26.05.2021 | 01.07.2021 | introduit | RO/AGS 2021-070 |
+| Art. 11 al. 1 | 26.05.2021 | 01.07.2021 | modifié | RO/AGS 2021-070 |
 | Art. 14 al. 1 | 18.12.2013 | 01.01.2014 | modifié | BO/Abl. 52/2013 |
+| Art. 14 al. 1 | 26.05.2021 | 01.07.2021 | modifié | RO/AGS 2021-070 |
 | Art. 14 al. 3 | 18.12.2013 | 01.01.2014 | introduit | BO/Abl. 52/2013 |
+| Art. 14 al. 3 | 26.05.2021 | 01.07.2021 | modifié | RO/AGS 2021-070 |
 | Art. 15 al. 3 | 18.12.2013 | 01.01.2014 | introduit | BO/Abl. 52/2013 |
+| Art. 16 al. 1 | 26.05.2021 | 01.07.2021 | modifié | RO/AGS 2021-070 |
 | Art. 16 al. 2 | 18.12.2013 | 01.01.2014 | modifié | BO/Abl. 52/2013 |
+| Art. 16 al. 2, a) | 26.05.2021 | 01.07.2021 | modifié | RO/AGS 2021-070 |
+| Art. 16 al. 3 | 26.05.2021 | 01.07.2021 | modifié | RO/AGS 2021-070 |
 | Art. 16 al. 4 | 18.12.2013 | 01.01.2014 | introduit | BO/Abl. 52/2013 |
+| Art. 16 al. 4 | 26.05.2021 | 01.07.2021 | modifié | RO/AGS 2021-070 |
+| Art. 16 al. 4<sup>bis</sup> | 26.05.2021 | 01.07.2021 | introduit | RO/AGS 2021-070 |
 | Art. 17 | 18.12.2013 | 01.01.2014 | abrogé | BO/Abl. 52/2013 |
