@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "311.415"
 title: "Verordnung über die Ausnahmen der Zulassungseinschränkung zur ärztlichen Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung"
 lang: "de"
-version: "2019-07-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/311.415/versions/2726/show_as_json"
+version: "2021-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/311.415/versions/3008/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1820"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Ausnahmen der Zulassungseinschränkung zur ärztlichen T
 
 (Zulassungsverordnung, ZV)
 
-Vom 21.03.2018 (Stand 01.07.2019)
+Vom 21.03.2018 (Stand 01.07.2021)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -25,7 +25,7 @@ beschliesst:
 
 ###### § 1 Ausnahmen im Einzelfall
 
-<sup>1</sup> In begründeten Einzelfällen kann das Departement Gesundheit und Soziales (DGS) zur Gewährleistung der medizinischen Grundversorgung Fachärztinnen und Fachärzten Allgemeine Innere Medizin, Kinder- und Jugendmedizin sowie Praktischen Ärztinnen und Ärzten eine Ausnahmezulassung zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung erteilen. Die Erteilung der gesundheitspolizeilichen Bewilligung bleibt vorbehalten.
+<sup>1</sup> In begründeten Einzelfällen kann das Departement Gesundheit und Soziales (DGS) zur Gewährleistung der medizinischen Grundversorgung Fachärztinnen und Fachärzten Allgemeine Innere Medizin, Kinder- und Jugendmedizin, Fachärztinnen und Fachärzten für Psychiatrie und Psychotherapie sowie für Kinder- und Jugendpsychiatrie und -psychotherapie sowie Praktischen Ärztinnen und Ärzten eine Ausnahmezulassung zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung erteilen. Die Erteilung der gesundheitspolizeilichen Bewilligung bleibt vorbehalten. \*
 
 <sup>2</sup> Folgende Voraussetzungen müssen dazu kumulativ erfüllt sein:
 
@@ -53,19 +53,19 @@ beschliesst:
 
 <sup>1</sup> Diese Verordnung tritt am 1. Mai 2018 in Kraft und gilt längstens bis zum 30. Juni 2019.
 
-<sup>2</sup> Die Geltungsdauer dieser Verordnung wird bis zum 30. Juni 2021 verlängert. \*
+<sup>2</sup> Die Geltungsdauer dieser Verordnung wird bis zum 30. Juni 2023 verlängert. \*
 
-Aarau, 21. März 2018
+Aarau, 30. Juni 2021
 
 Regierungsrat Aargau
 
 Landammann
 
-Hürzeler
+Attiger
 
-Staatsschreiberin
+Staatsschreiber a.i
 
-Trivigno
+Meier
 
 2018/3-05
 
@@ -75,13 +75,17 @@ Trivigno
 |---|---|---|---|---|
 | 21.03.2018 | 01.05.2018 | Erlass | Erstfassung | 2018/3-05 |
 | 03.04.2019 | 01.07.2019 | § 4 Abs. 2 | eingefügt | 2019/3-07 |
+| 09.06.2021 | 01.07.2021 | § 1 Abs. 1 | geändert | 2021/07-13 |
+| 09.06.2021 | 01.07.2021 | § 4 Abs. 2 | geändert | 2021/07-13 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 21.03.2018 | 01.05.2018 | Erstfassung | 2018/3-05 |
+| § 1 Abs. 1 | 09.06.2021 | 01.07.2021 | geändert | 2021/07-13 |
 | § 4 Abs. 2 | 03.04.2019 | 01.07.2019 | eingefügt | 2019/3-07 |
+| § 4 Abs. 2 | 09.06.2021 | 01.07.2021 | geändert | 2021/07-13 |
 
 [^1]: SR 832.10
 [^2]: SR 832.103
