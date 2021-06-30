@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "800b"
 title: "Verordnung zum Spitalgesetz"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/61560/de"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/207368/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11631"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 800b
 Verordnung
 zum Spitalgesetz
-vom 22. November 2011 (Stand 1. Januar 2019)
+vom 22. November 2011 (Stand 1. Juli 2021)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 6 Absatz 4, 6c Absätze 2 und 3, 6d Absatz 2, 17 Absatz 4 und
@@ -202,13 +202,13 @@ jährlichen Gesamtbetrag der Gemeindebeteiligung ist jeweils die mittlere Wohnbe
 20118 im vorangehenden Jahr. *
 
 3 Kantonale Spitäler
-3.1 Spitalräte
+3.1 Spitalrat der Luzerner Psychiatrie *
 § 13
 
 Wahl und Abberufung
-Der Regierungsrat wählt für die beiden Unternehmen «Luzerner Kantonsspital» und
-«Luzerner Psychiatrie» je einen Spitalrat und aus deren Mitte den Präsidenten oder die
-Präsidentin. Im Übrigen konstituieren sich die Spitalräte selbst.
+Der Regierungsrat wählt für die Luzerner Psychiatrie einen Spitalrat und aus dessen
+Mitte den Präsidenten oder die Präsidentin. Im Übrigen konstituiert sich der Spitalrat
+selbst. *
 1
 
 2
@@ -238,9 +238,8 @@ Die Amtsdauer endet mit deren Ablauf, mit dem Rücktritt, der Abberufung, dem Ve
 Entschädigung
 Die jährliche Grundentschädigung beträgt: *
 a. * für Mitglieder 8500 bis 20 000 Franken;
-b. * für den Präsidenten oder die Präsidentin 20 000 bis 50 000 Franken zuzüglich einer pauschalen Entschädigung für Reisespesen bis maximal 3000 Franken;
-c. * für den Vizepräsidenten oder die Vizepräsidentin des Spitalrates des Luzerner
-Kantonsspitals 22 000 Franken.
+b. * für den Präsidenten oder die Präsidentin 20 000 bis 50 000 Franken zuzüglich einer pauschalen Entschädigung für Reisespesen bis maximal 3000 Franken.
+c. * …
 Die Höhe der Grundentschädigung wird im Wahlakt festgelegt.
 1
 
@@ -312,9 +311,13 @@ Ingress
 Titel 2.3
 § 12a
 § 12a Abs. 2
+Titel 3.1
+§ 13 Abs. 1
 § 15 Abs. 1
 § 15 Abs. 1, a.
 § 15 Abs. 1, b.
+§ 15 Abs. 1, b.
+§ 15 Abs. 1, c.
 § 15 Abs. 1, c.
 § 15 Abs. 2
 § 15 Abs. 2, a.
@@ -327,10 +330,14 @@ Beschlussdatum
 09.01.2018
 09.01.2018
 06.11.2018
+15.06.2021
+15.06.2021
 15.12.2015
 15.12.2015
 15.12.2015
+15.06.2021
 15.12.2015
+15.06.2021
 15.12.2015
 15.12.2015
 15.12.2015
@@ -342,10 +349,14 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 01.01.2019
+01.07.2021
+01.07.2021
 01.01.2016
 01.01.2016
 01.01.2016
+01.07.2021
 01.01.2016
+01.07.2021
 01.01.2016
 01.01.2016
 01.01.2016
@@ -358,9 +369,13 @@ eingefügt
 eingefügt
 geändert
 geändert
+geändert
+geändert
 eingefügt
 eingefügt
+geändert
 eingefügt
+aufgehoben
 geändert
 eingefügt
 eingefügt
@@ -372,10 +387,14 @@ G 2018-007
 G 2018-007
 G 2018-007
 G 2018-065
+G 2021-041
+G 2021-041
 G 2015 371
 G 2015 371
 G 2015 371
+G 2021-041
 G 2015 371
+G 2021-041
 G 2015 371
 G 2015 371
 G 2015 371
@@ -400,6 +419,10 @@ Beschlussdatum
 09.01.2018
 09.01.2018
 06.11.2018
+15.06.2021
+15.06.2021
+15.06.2021
+15.06.2021
 
 Inkrafttreten
 01.01.2012
@@ -415,6 +438,10 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 01.01.2019
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
 
 Element
 Erlass
@@ -430,6 +457,10 @@ Ingress
 Titel 2.3
 § 12a
 § 12a Abs. 2
+Titel 3.1
+§ 13 Abs. 1
+§ 15 Abs. 1, b.
+§ 15 Abs. 1, c.
 
 Änderung
 Erstfassung
@@ -445,6 +476,10 @@ geändert
 eingefügt
 eingefügt
 geändert
+geändert
+geändert
+geändert
+aufgehoben
 
 Fundstelle G
 G 2011 340
@@ -460,3 +495,7 @@ G 2018-007
 G 2018-007
 G 2018-007
 G 2018-065
+G 2021-041
+G 2021-041
+G 2021-041
+G 2021-041
