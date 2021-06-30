@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "311.415"
 title: "Verordnung über die Ausnahmen der Zulassungseinschränkung zur ärztlichen Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung"
 lang: "de"
-version: "2019-07-01"
-source: "https://www.lexfind.ch/tolv/193677/de"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/207293/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1820"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Verordnung
 über die Ausnahmen der Zulassungseinschränkung zur
 ärztlichen Tätigkeit zulasten der obligatorischen
 Krankenpflegeversicherung (Zulassungsverordnung, ZV)
-Vom 21. März 2018 (Stand 1. Juli 2019)
+Vom 21. März 2018 (Stand 1. Juli 2021)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf Art. 55a Abs. 4 des Bundesgesetzes über die Krankenversicherung
@@ -27,14 +27,13 @@ Ausnahmen im Einzelfall
 1
 In begründeten Einzelfällen kann das Departement Gesundheit und Soziales (DGS)
 zur Gewährleistung der medizinischen Grundversorgung Fachärztinnen und
-Fachärzten Allgemeine Innere Medizin, Kinder- und Jugendmedizin sowie Praktischen Ärztinnen und Ärzten eine Ausnahmezulassung zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung erteilen. Die Erteilung der gesundheitspolizeilichen Bewilligung bleibt vorbehalten.
+Fachärzten Allgemeine Innere Medizin, Kinder- und Jugendmedizin, Fachärztinnen
+und Fachärzten für Psychiatrie und Psychotherapie sowie für Kinder- und Jugendpsychiatrie und -psychotherapie sowie Praktischen Ärztinnen und Ärzten eine Ausnahmezulassung zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung erteilen. Die Erteilung der gesundheitspolizeilichen Bewilligung bleibt vorbehalten. *
 2
 Folgende Voraussetzungen müssen dazu kumulativ erfüllt sein:
 a)
 Das Vorliegen eines ausgewiesenen lokalen oder regionalen Bedarfs nach einer Leistungserbringerin oder einem Leistungserbringer der ärztlichen Grundversorgung,
-b)
-Gesuchstellende, die nicht deutscher Muttersprache sind, müssen den Nachweis über Kenntnisse der deutschen Sprache Sprachniveau mindestens C1 gemäss dem Gemeinsamen Europäischen Referenzrahmen für Sprachen (GER)
-erbringen. Dieser Nachweis ist in der Regel in Form eines offiziellen Sprachdiploms zu erbringen,
+
 1)
 2)
 
@@ -47,8 +46,11 @@ SR 832.103
 1
 
 311.415
-c)
+b)
 
+Gesuchstellende, die nicht deutscher Muttersprache sind, müssen den Nachweis über Kenntnisse der deutschen Sprache Sprachniveau mindestens C1 gemäss dem Gemeinsamen Europäischen Referenzrahmen für Sprachen (GER)
+erbringen. Dieser Nachweis ist in der Regel in Form eines offiziellen Sprachdiploms zu erbringen,
+c)
 Gesuchstellende dürfen im Zeitpunkt der Tätigkeitsaufnahme nicht älter als
 60 Jahre alt sein.
 3
@@ -74,15 +76,15 @@ Inkrafttreten
 Diese Verordnung tritt am 1. Mai 2018 in Kraft und gilt längstens bis zum 30. Juni
 2019.
 2
-Die Geltungsdauer dieser Verordnung wird bis zum 30. Juni 2021 verlängert. *
+Die Geltungsdauer dieser Verordnung wird bis zum 30. Juni 2023 verlängert. *
 
-Aarau, 21. März 2018
+Aarau, 30. Juni 2021
 
 Regierungsrat Aargau
 Landammann
-HÜRZELER
-Staatsschreiberin
-TRIVIGNO
+ATTIGER
+Staatsschreiber a.i
+MEIER
 
 2
 
@@ -91,18 +93,28 @@ TRIVIGNO
 Änderungstabelle - Nach Beschluss
 Beschluss
 03.04.2019
+09.06.2021
+09.06.2021
 
 Inkrafttreten
 01.07.2019
+01.07.2021
+01.07.2021
 
 Element
+§ 4 Abs. 2
+§ 1 Abs. 1
 § 4 Abs. 2
 
 Änderung
 eingefügt
+geändert
+geändert
 
 AGS Fundstelle
 2019/3-07
+2021/07-13
+2021/07-13
 
 3
 
@@ -110,18 +122,28 @@ AGS Fundstelle
 
 Änderungstabelle - Nach Paragraph
 Element
+§ 1 Abs. 1
+§ 4 Abs. 2
 § 4 Abs. 2
 
 4
 
 Beschluss
+09.06.2021
 03.04.2019
+09.06.2021
 
 Inkrafttreten
+01.07.2021
 01.07.2019
+01.07.2021
 
 Änderung
+geändert
 eingefügt
+geändert
 
 AGS Fundstelle
+2021/07-13
 2019/3-07
+2021/07-13
