@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "851.11"
 title: "Verordnung zum Sozialhilfegesetz"
 lang: "de"
-version: "2021-04-01"
-source: "https://www.lexfind.ch/tolv/200901/de"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/207311/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21688"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ gesetzes5 unterstellten Heime sind von den Referenten jährlich mindestens einma
 2 Die Sicherheitsdirektion11 meldet dem Bezirksrat die Heime, die
 seiner Aufsicht unterstehen.
 
-1. 4. 21 - 112
+1. 7. 21 - 113
 
 1
 
@@ -132,7 +132,7 @@ ist.
 aufgrund ihrer Ausbildung oder der bisherigen Tätigkeit dafür geeig- Anforderungen
 net sein.
 
-1. 4. 21 - 112
+1. 7. 21 - 113
 
 3
 
@@ -221,7 +221,7 @@ Weisungen
 Auflagen und Weisungen verbunden werden:
 a. Beratung und Betreuung durch eine geeignete Person oder Stelle
 im Sinne der persönlichen Hilfe,
-1. 4. 21 - 112
+1. 7. 21 - 113
 
 5
 
@@ -302,18 +302,17 @@ sorgebehörde ihren Entscheid. Für die Mitteilung gilt § 10 des Verwaltungsrec
 2 In dringenden Fällen wird die Hilfe sofort geleistet.
 § 32. Die Fürsorgebehörde führt für jeden Hilfsfall chronologisch Aktenführung
 geordnete Akten und ein individuelles Konto. Die Sicherheitsdirektion11 regelt die Einzelheiten der Akten- und Rechnungsführung.
-§ 33. Die Fürsorgebehörde überprüft periodisch, mindestens ein- Überprüfung
-mal jährlich, alle hängigen Hilfsfälle.
+§ 32 a.23 1 Mit der Information gemäss § 48 a Abs. 5 oder der An- Observationsordnung gemäss § 48 a Abs. 6 des Sozialhilfegesetzes5 teilt das Sozial- material
+a. Einsicht
+hilfeorgan der betroffenen Person mit, dass sie Anspruch hat, auf
+a. Einsicht in das Observationsmaterial,
+b. Erstellung und Zustellung von Kopien des Observationsmaterials.
+2 Die Einsichtnahme und die Erstellung von Kopien sind unentgeltlich.
+§ 32 b.23 1 Das Sozialhilfeorgan bewahrt das Observationsmaterial b. Aufbis zur Information gemäss § 48 a Abs. 5 oder der Anordnung gemäss bewahrung und
+§ 48 a Abs. 6 des Sozialhilfegesetzes getrennt vom Sozialhilfedossier Vernichtung
+auf.
 
-D. Finanzielle Bestimmungen
-§ 34. 1 Der Ersatz der Kosten nach §§ 42−44 des Gesetzes5 und Kostenersatz
-nach Bundesrecht wird mit schriftlicher Anzeige des Hilfsfalles an die a. Geltendmachung
-zuständige Behörde geltend gemacht.
-2 Die Aufenthaltsgemeinde zeigt den Hilfsfall so bald als möglich,
-die Wohngemeinde innert 30 Tagen seit der Beschlussfassung über die
-Hilfeleistung an. In begründeten Fällen und soweit dies die Bestimmungen über den interkantonalen Kostenersatz zulassen, läuft die
-Frist längstens ein Jahr. Für später gemeldete Unterstützungsfälle besteht kein Anspruch auf Kostenersatz.9
-1. 4. 21 - 112
+1. 7. 21 - 113
 
 7
 
@@ -321,6 +320,24 @@ Frist längstens ein Jahr. Für später gemeldete Unterstützungsfälle besteht 
 
 Verordnung zum Sozialhilfegesetz (SHV)
 
+2 Bei Anordnungen von § 48 a Abs. 6 des Sozialhilfegesetzes wird
+das Observationsmaterial innerhalb von drei Monaten nach Rechtskraft der Anordnung vernichtet. Das Sozialhilfeorgan teilt der betroffenen Person die Vernichtung schriftlich mit.
+
+Überprüfung
+
+§ 33. Die Fürsorgebehörde überprüft periodisch, mindestens einmal jährlich, alle hängigen Hilfsfälle.
+
+D. Finanzielle Bestimmungen
+Kostenersatz
+a. Geltendmachung
+
+§ 34. 1 Der Ersatz der Kosten nach §§ 42−44 des Gesetzes5 und
+nach Bundesrecht wird mit schriftlicher Anzeige des Hilfsfalles an die
+zuständige Behörde geltend gemacht.
+2 Die Aufenthaltsgemeinde zeigt den Hilfsfall so bald als möglich,
+die Wohngemeinde innert 30 Tagen seit der Beschlussfassung über die
+Hilfeleistung an. In begründeten Fällen und soweit dies die Bestimmungen über den interkantonalen Kostenersatz zulassen, läuft die
+Frist längstens ein Jahr. Für später gemeldete Unterstützungsfälle besteht kein Anspruch auf Kostenersatz.9
 3 Nimmt die Wohngemeinde ihre Hilfeleistung nach einem Unterbruch von weniger als einem Jahr wieder auf, ist keine neue Anzeige
 erforderlich.
 4 Vom Kanton zu übernehmende Kosten sind dem Kantonalen
@@ -341,17 +358,20 @@ c. Ersatzpflicht
 des Staates
 
 § 36. 1 Das Kantonale Sozialamt16 entscheidet über die Anerkennung der staatlichen Kostenersatzpflicht.
+
+8
+
+Verordnung zum Sozialhilfegesetz (SHV)
+
+851.11
+
 2 Es kann die Kosten von Hilfeleistungen direkt vergüten, wenn die
 Wohngemeinde des Hilfesuchenden nicht feststeht oder er über keinen Wohnsitz verfügt und die Hilfe ohne Mitwirkung der Aufenthaltsgemeinde geleistet worden ist.9
 
-Staatsbeiträge
-a. Zuständigkeit
-
-§ 37.8 Die Kostenanteile an die wirtschaftliche Hilfe der Gemeinden werden durch das Kantonale Sozialamt16 festgesetzt und ausgerichtet.
-
-b. Anrechenbare Kosten
-
-§ 38. 1 Die beitragsberechtigten Aufwendungen der Gemeinden
+§ 37.8 Die Kostenanteile an die wirtschaftliche Hilfe der Gemein- Staatsbeiträge
+den werden durch das Kantonale Sozialamt16 festgesetzt und ausge- a. Zuständigkeit
+richtet.
+§ 38. 1 Die beitragsberechtigten Aufwendungen der Gemeinden b. Anrechenbare Kosten
 werden aufgrund der abgeschlossenen Gutsrechnung ermittelt.
 2 Anrechenbar sind die nach Abzug der Einnahmen verbleibenden
 Kosten der wirtschaftlichen Hilfe. Abgezogen werden insbesondere
@@ -361,13 +381,6 @@ Dritter zugunsten eines Hilfeempfängers sowie Rückerstattungen.
 oder welche die Gemeinde wegen Nichtbeachtung von Bestimmungen
 über den Kostenersatz tragen muss.9
 § 39.19
-
-8
-
-Verordnung zum Sozialhilfegesetz (SHV)
-
-851.11
-
 § 40. Beitragsgesuche sind dem Kantonalen Sozialamt16 innert c. Beitragssechs Monaten nach Ablauf des Rechnungsjahres einzureichen. Sie gesuch18
 müssen die erforderlichen Angaben und Unterlagen enthalten, deren
 Umfang das Kantonale Sozialamt16 bestimmt. Es kann Einblick in die
@@ -392,21 +405,7 @@ Gesetzes über die Armenfürsorge7 ausgerichtet worden sind, erfolgt Unternach n
 anwendbares
 nicht günstiger ist.
 Recht
-2 Dasselbe gilt im Rekursverfahren für die Beurteilung von Art und
-Mass der Unterstützungen, die noch nach bisherigem Recht festgelegt
-worden sind.
-§ 44. Die nachstehenden Verordnungen werden aufgehoben:
-Aufhebung
-a. die Verordnung zum Gesetz über die Armenfürsorge vom 7. April bisherigen
-Rechts
-1927 / 2. Februar 1928,
-b. die Verordnung über die Armenfürsorge für Kantonsfremde und
-für auswärtige Kantonsbürger vom 1. November 1928,
-c. die Verordnung über Unterstützung armer Kranker und Wöchnerinnen vom 10. November 1928,
-d. die Verordnung zur Einführung des Bundesgesetzes über die Zuständigkeit für die Unterstützung Bedürftiger vom 29. November
-1978.
-
-1. 4. 21 - 112
+1. 7. 21 - 113
 
 9
 
@@ -414,6 +413,22 @@ d. die Verordnung zur Einführung des Bundesgesetzes über die Zuständigkeit f�
 
 Verordnung zum Sozialhilfegesetz (SHV)
 
+2 Dasselbe gilt im Rekursverfahren für die Beurteilung von Art und
+Mass der Unterstützungen, die noch nach bisherigem Recht festgelegt
+worden sind.
+
+Aufhebung
+bisherigen
+Rechts
+
+§ 44. Die nachstehenden Verordnungen werden aufgehoben:
+a. die Verordnung zum Gesetz über die Armenfürsorge vom 7. April
+1927 / 2. Februar 1928,
+b. die Verordnung über die Armenfürsorge für Kantonsfremde und
+für auswärtige Kantonsbürger vom 1. November 1928,
+c. die Verordnung über Unterstützung armer Kranker und Wöchnerinnen vom 10. November 1928,
+d. die Verordnung zur Einführung des Bundesgesetzes über die Zuständigkeit für die Unterstützung Bedürftiger vom 29. November
+1978.
 § 45. Diese Verordnung tritt am 1. Januar 1982 in Kraft.
 
 Inkrafttreten
@@ -433,6 +448,11 @@ der Verordnungsänderung an.
 (OS 66, 904)
 Die Kostenanteile an die wirtschaftliche Hilfe der Gemeinden für
 das Jahr 2011 werden gemäss bisherigem Recht nach dem Finanzkraftindex für das Jahr 2011 bemessen.
+10
+
+Verordnung zum Sozialhilfegesetz (SHV)
+
+851.11
 
 Übergangsbestimmung zur Änderung vom 4. Dezember 2012
 (OS 68, 96)
@@ -443,11 +463,6 @@ der Verordnungsänderung an.
 Übergangsbestimmungen zur Änderung vom 30. September 2015
 (OS 70, 420)
 Die Gemeinden wenden die geänderten Bestimmungen der SKOSRichtlinien spätestens nach vier Monaten ab dem 1. Mai 2016 an.
-10
-
-Verordnung zum Sozialhilfegesetz (SHV)
-
-851.11
 
 Übergangsbestimmungen zur Änderung vom 7. September 2016
 (OS 71, 453)
@@ -461,11 +476,18 @@ vier Monaten nach Inkrafttreten der Verordnungsänderung an.
 (OS 75, 544)
 Die Gemeinden wenden die geänderten Bestimmungen der SKOSRichtlinien spätestens ab dem 1. Mai 2021 an.
 
+1. 7. 21 - 113
+
+11
+
+851.11
+
+Verordnung zum Sozialhilfegesetz (SHV)
+
 Übergangsbestimmungen zur Änderung vom 16. Dezember 2020
 (OS 76, 60)
 Die Gemeinden wenden die Teuerungsanpassung spätestens drei
 Monate nach Inkrafttreten der Verordnungsänderung an.
-
 1
 
 OS 48, 255.
@@ -475,19 +497,7 @@ LS 131.1.
 5 LS 851.1.
 6 SR 851.1.
 7 OS 33, 511; heute aufgehoben.
-2
-
-1. 4. 21 - 112
-
-11
-
-851.11
-
-8
-
-Verordnung zum Sozialhilfegesetz (SHV)
-
-Fassung gemäss RRB vom 19. Dezember 1990 (OS 51, 384). In Kraft seit 1. Januar 1991.
+8 Fassung gemäss RRB vom 19. Dezember 1990 (OS 51, 384). In Kraft seit 1. Januar 1991.
 9 Fassung gemäss RRB vom 11. Februar 1998 (OS 54, 494). In Kraft seit 1. Januar 1998.
 10 Fassung gemäss RRB vom 2. März 2005 (OS 60, 74). In Kraft seit 1. April 2005.
 11 Fassung gemäss RRB vom 15. März 2006 (OS 61, 112; ABl 2006, 348). In Kraft
@@ -514,5 +524,8 @@ In Kraft seit 1. Januar 2013.
 Kraft seit 1. April 2013.
 22 Fassung gemäss RRB vom 16. Dezember 2020 (OS 76, 60; ABl 2020-12-24). In
 Kraft seit 1. April 2021.
+23 Eingefügt durch RRB vom 14. April 2021 (OS 76, 230; ABl 2021-04-23). In
+Kraft seit 1. Juli 2021.
+2
 
 12
