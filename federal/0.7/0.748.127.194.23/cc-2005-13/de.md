@@ -4,8 +4,8 @@ sr: "0.748.127.194.23"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/13"
 title: "Abkommen vom 2. Mai 2001 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Indien über den Luftlinienverkehr (mit Anhang)"
 lang: "de"
-version: "2020-03-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/13/20200311/de/xml/fedlex-data-admin-ch-eli-cc-2005-13-20200311-de-xml-1.xml"
+version: "2021-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/13/20210701/de/xml/fedlex-data-admin-ch-eli-cc-2005-13-20210701-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Abgeschlossen am 2. Mai 2001
 
 In Kraft getreten durch Notenaustausch am 11. Januar 2002
 
-(Stand am 11. März 2020)
+(Stand am 1. Juli 2021)
 
 Da die Schweizerische Eidgenossenschaft <br>und <br>die Republik Indien
 
@@ -344,17 +344,17 @@ Route 3 – Für die von der Schweiz bezeichneten Unternehmen
 (d) Die in Abschnitt I oder Abschnitt II nicht genannten Zwischenlandepunkte und/oder Punkte darüber hinaus können von den bezeichneten Unternehmen jeder Vertragspartei bedient werden, jedoch ohne Verkehrsrechte in 5. Freiheit auszuüben.
 
 [^1]: SR 0.748.0
-[^2]: Fassung gemäss Art. 1 des Prot. vom 11. März 2020, provisorisch angewendet seit 11. März 2020 (AS 2021 521).
-[^3]: Fassung gemäss Art. 2 des Prot. vom 11. März 2020, provisorisch angewendet seit 11. März 2020 (AS 2021 521).
+[^2]: Fassung gemäss Art. 1 des Prot. vom 11. März 2020, in Kraft seit 1. Juli 2021 (AS 2021 521; 2022 271).
+[^3]: Fassung gemäss Art. 2 des Prot. vom 11. März 2020, in Kraft seit 1. Juli 2021 (AS 2021 521; 2022 271).
 [^4]: Dieser Abschnitt des französischen Originaltextes wurde durch Notenaustausch vom 20. März 2003 und 11. Aug. 2004 berichtigt. Die Änd. ist am 11. Aug. 2004 in Kraft getreten. Der Notenaustausch ist in der AS nicht veröffentlicht.
-[^5]: Fassung gemäss Art. 3 des Prot. vom 11. März 2020, provisorisch angewendet seit 11. März 2020 (AS 2021 521).
+[^5]: Fassung gemäss Art. 3 des Prot. vom 11. März 2020, in Kraft seit 1. Juli 2021 (AS 2021 521; 2022 271).
 [^6]: SR 0.748.710.1
 [^7]: SR 0.748.710.2
 [^8]: SR 0.748.710.3
 [^9]: SR 0.748.710.31
-[^10]: Fassung gemäss Art. 4 des Prot. vom 11. März 2020, provisorisch angewendet seit 11. März 2020 (AS 2021 521).
-[^11]: Eingefügt durch Art. 5 des Prot. vom 11. März 2020, provisorisch angewendet seit 11. März 2020 (AS 2021 521).
-[^12]: Fassung gemäss Art. 6 des Prot. vom 11. März 2020, provisorisch angewendet seit 11. März 2020 (AS 2021 521).
+[^10]: Fassung gemäss Art. 4 des Prot. vom 11. März 2020, in Kraft seit 1. Juli 2021 (AS 2021 521; 2022 271).
+[^11]: Eingefügt durch Art. 5 des Prot. vom 11. März 2020, in Kraft seit 1. Juli 2021 (AS 2021 521; 2022 271).
+[^12]: Fassung gemäss Art. 6 des Prot. vom 11. März 2020, in Kraft seit 1. Juli 2021 (AS 2021 521; 2022 271).
 [^13]: Siehe Fussnote 4.
 [^14]: Siehe Fussnote 4.
 [^15]: [AS 1949 1579; 1987 581]

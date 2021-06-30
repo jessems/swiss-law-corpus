@@ -4,8 +4,8 @@ sr: "0.748.127.194.23"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/13"
 title: "Accord du 2 mai 2001 entre le Conseil fédéral suisse et le Gouvernement de la République de l'Inde relatif au trafic aérien de lignes (avec annexe)"
 lang: "fr"
-version: "2020-03-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/13/20200311/fr/xml/fedlex-data-admin-ch-eli-cc-2005-13-20200311-fr-xml-1.xml"
+version: "2021-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/13/20210701/fr/xml/fedlex-data-admin-ch-eli-cc-2005-13-20210701-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Conclu le 2 mai 2001
 
 Entré en vigueur par échange de notes le 11 janvier 2002
 
-(Etat le 11 mars 2020)
+(Etat le 1<sup>er</sup> juillet 2021)
 
 La Confédération suisse <br>et <br>la République de l’Inde,
 
@@ -126,7 +126,7 @@ Chaque Partie contractante peut refuser, révoquer, suspendre ou limiter les aut
 
 <sup>4.</sup>
 
-La capacité offerte pour le transport de passagers, de bagages, de marchandises et d’envois postaux qui seront embarqués ou débarqués aux points sur les routes spécifiées sur le territoire d’Etats qui n’ont pas désigné l’entreprise devra être fixée conformément aux principes généraux selon lesquels cette capacité est adaptée:
+La capacité offerte pour le transport de passagers, de bagages, de marchandises et d’envois postaux qui seront embarqués ou débarqués aux points sur les routes spécifiées sur le territoire d’États qui n’ont pas désigné l’entreprise devra être fixée conformément aux principes généraux selon lesquels cette capacité est adaptée:
 
 - a. à la demande de trafic en provenance et à destination du territoire de la Partie contractante qui a désigné l’entreprise;
 - b. à la demande de trafic des régions traversées par les services convenus, compte tenu des autres prestations de transport fournies par des entreprises d’états compris dans cette région, et
@@ -252,7 +252,7 @@ Chaque Partie contractante pourra, à tout moment, demander des consultations co
 
 <sup>1.</sup> Tout différend survenant à propos de l’interprétation ou de l’application du présent Accord, qui ne pourrait être réglé par la voie de négociations directes ou par la voie diplomatique, sera soumis, à la requête de l’une des Parties contractantes, à un tribunal arbitral[^13].
 
-<sup>2.</sup> Dans un tel cas, chaque Partie contractante désignera un arbitre et les deux arbitres désigneront un président qui sera ressortissant d’un Etat tiers. Si, dans un délai de deux mois après que l’une des Parties contractantes a désigné son arbitre, l’autre Partie contractante ne désigne pas le sien, ou si, au cours du mois suivant la désignation du deuxième arbitre, les deux arbitres ne se mettent pas d’accord sur le choix du président, il sera demandé au président du Conseil de l’Organisation de l’aviation civile internationale de procéder aux désignations nécessaires. Au cas où le président du Conseil serait ressortissant de l’une des Parties contractantes, l’un des vice-présidents du Conseil qui est ressortissant d’un Etat tiers peut être sollicité pour procéder aux nominations nécessaires.
+<sup>2.</sup> Dans un tel cas, chaque Partie contractante désignera un arbitre et les deux arbitres désigneront un président qui sera ressortissant d’un État tiers. Si, dans un délai de deux mois après que l’une des Parties contractantes a désigné son arbitre, l’autre Partie contractante ne désigne pas le sien, ou si, au cours du mois suivant la désignation du deuxième arbitre, les deux arbitres ne se mettent pas d’accord sur le choix du président, il sera demandé au président du Conseil de l’Organisation de l’aviation civile internationale de procéder aux désignations nécessaires. Au cas où le président du Conseil serait ressortissant de l’une des Parties contractantes, l’un des vice-présidents du Conseil qui est ressortissant d’un État tiers peut être sollicité pour procéder aux nominations nécessaires.
 
 <sup>3.</sup> Le tribunal arbitral déterminera sa propre procédure et décidera de la répartition des frais résultant de celle-ci[^14].
 
@@ -264,7 +264,7 @@ Chaque Partie contractante pourra, à tout moment, demander des consultations co
 
 <sup>2.</sup> L’accord prendra fin douze mois après la réception de la notification, à moins que la dénonciation ne soit retirée d’un commun accord avant la fin de cette période.
 
-<sup>3.</sup> A défaut d’accusé de réception de la part de l’autre Partie contractante, la notification sera réputée lui être parvenue quatorze jours après la date à laquelle l’Organisation de l’aviation civile internationale en aura reçu communication.
+<sup>3.</sup> À défaut d’accusé de réception de la part de l’autre Partie contractante, la notification sera réputée lui être parvenue quatorze jours après la date à laquelle l’Organisation de l’aviation civile internationale en aura reçu communication.
 
 ###### Art. 20 Enregistrement auprès de l’Organisation de l’aviation civile <br>internationale
 
@@ -274,7 +274,7 @@ Le présent Accord et tout amendement ultérieur seront enregistrés auprès de 
 
 Le présent Accord sera appliqué provisoirement dès le jour de sa signature et il remplace l’application de l’accord provisoire du 24 juin 1949 relatif aux services aériens[^15] entre les deux Parties contractantes. Il entrera en vigueur lorsque les Parties contractantes se seront notifié l’accomplissement de leurs formalités constitutionnelles qui permettent la conclusion et l’entrée en vigueur des accords internationaux.
 
-A son entrée en vigueur, le présent accord remplacera l’accord provisoire du 24 juin 1949 relatif aux services aériens entre les deux Parties contractantes.
+À son entrée en vigueur, le présent accord remplacera l’accord provisoire du 24 juin 1949 relatif aux services aériens entre les deux Parties contractantes.
 
 *En foi de quoi,* les soussignés, dûment autorisées à cet effet par leurs Gouvernements respectifs, ont signé le présent Accord.
 
@@ -293,7 +293,7 @@ Route 1
 
 | Points d’origine: | Points intermédiaires: | Points de destination: | Points au-delà: |
 |---|---|---|---|
-| Points en Inde | Pakistan, Afghanistan, Oman, Sharjah, Dubai, Abu Dhabi, Qatar, Bahrain, Koweït, Arabie Saoudite, Iran, Irak, Jordanie, Syrie, Liban, Egypte, Israël, Chypre, Grèce, Turquie, Moscou, Bulgarie, Roumanie, Hongrie, Italie, Autriche, France | Genève ou Zurich | Madrid, République tchèque, République slovaque, France, Belgique, Pays-Bas, Allemagne,<br>Norvège, Danemark, Suède, Grande-Bretagne, Irlande, Canada, Etats-Unis d’Amérique, deux points en Amérique du Sud ou Centrale |
+| Points en Inde | Pakistan, Afghanistan, Oman, Sharjah, Dubai, Abu Dhabi, Qatar, Bahrain, Koweït, Arabie Saoudite, Iran, Irak, Jordanie, Syrie, Liban, Égypte, Israël, Chypre, Grèce, Turquie, Moscou, Bulgarie, Roumanie, Hongrie, Italie, Autriche, France | Genève ou Zurich | Madrid, République tchèque, République slovaque, France, Belgique, Pays-Bas, Allemagne,<br>Norvège, Danemark, Suède, Grande-Bretagne, Irlande, Canada, États-Unis d’Amérique, deux points en Amérique du Sud ou Centrale |
 
 Route 2
 
@@ -315,7 +315,7 @@ Route 1
 
 | Points d’origine: | Points intermédiaires: | Points de destination: | Points au-delà: |
 |---|---|---|---|
-| Points en Suisse | Autriche, Italie, Hongrie, Roumanie, Bulgarie, Turquie, Grèce, Chypre, Egypte, Israël, Liban, Syrie,<br>Jordanie, Irak, Iran, Arabie saoudite, Koweït, Bahrain, Afghanistan,<br>Pakistan | Bombay ou Delhi | (a) Myanmar, Thaïlande, Vietnam, Hong Kong, Philippines, deux points en Chine, Séoul, Japon; (b) Myanmar ou Sri Lanka, Indonésie, Nouvelle Guinée, Thaïlande, Australie, Singapore, Malaysie |
+| Points en Suisse | Autriche, Italie, Hongrie, Roumanie, Bulgarie, Turquie, Grèce, Chypre, Égypte, Israël, Liban, Syrie,<br>Jordanie, Irak, Iran, Arabie saoudite, Koweït, Bahrain, Afghanistan,<br>Pakistan | Bombay ou Delhi | (a) Myanmar, Thaïlande, Vietnam, Hong Kong, Philippines, deux points en Chine, Séoul, Japon; (b) Myanmar ou Sri Lanka, Indonésie, Nouvelle Guinée, Thaïlande, Australie, Singapore, Malaysie |
 
 Route 2
 
@@ -340,17 +340,17 @@ Route 3 – Pour les entreprises désignées par la Suisse
 (d) Les entreprises désignées de chaque Partie Contractante peuvent desservir des points intermédiaires et/ou des points au-delà non mentionnés aux Sections I et II à condition qu’il ne soit pas exercé des droits de trafic de 5<sup>e</sup> liberté.
 
 [^1]: RS 0.748.0
-[^2]: Nouvelle teneur selon l’art. 1 du Prot. du 11 mars 2020, appliqué provisoirement dès le 11 mars 2020 (RO 2021 521).
-[^3]: Nouvelle teneur selon l’art. 2 du Prot. du 11 mars 2020, appliqué provisoirement dès le 11 mars 2020 (RO 2021 521).
+[^2]: Nouvelle teneur selon l’art. 1 du Prot. du 11 mars 2020, en vigueur depuis le 1er juil. 2021 (RO 2021 521; 2022 271).
+[^3]: Nouvelle teneur selon l’art. 2 du Prot. du 11 mars 2020, en vigueur depuis le 1er juil. 2021 (RO 2021 521; 2022 271).
 [^4]: Ce paragraphe du texte original français a été rectifié par échange de notes des 20 mars 2003/11 août 2004. La modification est entrée en vigueur le 11 août 2004. L’échange de notes n’est pas publié au RO.
-[^5]: Nouvelle teneur selon l’art. 3 du Prot. du 11 mars 2020, appliqué provisoirement dès le 11 mars 2020 (RO 2021 521).
+[^5]: Nouvelle teneur selon l’art. 3 du Prot. du 11 mars 2020, en vigueur depuis le 1er juil. 2021 (RO 2021 521; 2022 271).
 [^6]: RS 0.748.710.1
 [^7]: RS 0.748.710.2
 [^8]: RS 0.748.710.3
 [^9]: RS 0.748.710.31
-[^10]: Nouvelle teneur selon l’art. 4 du Prot. du 11 mars 2020, appliqué provisoirement dès le 11 mars 2020 (RO 2021 521).
-[^11]: Introduit par l’art. 5 du Prot. du 11 mars 2020, appliqué provisoirement dès le 11 mars 2020 (RO 2021 521).
-[^12]: Nouvelle teneur selon l’art. 6 du Prot. du 11 mars 2020, appliqué provisoirement dès le 11 mars 2020 (RO 2021 521).
+[^10]: Nouvelle teneur selon l’art. 4 du Prot. du 11 mars 2020, en vigueur depuis le 1er juil. 2021 (RO 2021 521; 2022 271).
+[^11]: Introduit par l’art. 5 du Prot. du 11 mars 2020, en vigueur depuis le 1er juil. 2021 (RO 2021 521; 2022 271).
+[^12]: Nouvelle teneur selon l’art. 6 du Prot. du 11 mars 2020, en vigueur depuis le 1er juil. 2021 (RO 2021 521; 2022 271).
 [^13]: Voir la note 4 de bas de page.
 [^14]: Voir la note 4 de bas de page.
 [^15]: [RO 1949 1682; 1987 581]
