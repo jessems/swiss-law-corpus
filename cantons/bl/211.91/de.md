@@ -3,17 +3,19 @@ jurisdiction: "BL"
 number: "211.91"
 title: "Verordnung über das Fundwesen und das Verwertungswesen"
 lang: "de"
-version: "2013-10-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/211.91/versions/1495/show_as_json"
+version: "2021-07-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/211.91/versions/3032/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3742"
 format: "lexwork"
 ---
 
 211.91
 
-Verordnung<br>über das Fundwesen und das Verwertungswesen
+Verordnung<br>über das Fundwesen und das Verwertungswesen \*
 
-Vom 17.07.2007 (Stand 01.10.2013)
+(Vo FuV)
+
+Vom 17.07.2007 (Stand 01.07.2021)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -112,6 +114,8 @@ beschliesst:
 <sup>5</sup> Für die Verwahrung von Gebrauchs- oder Verbrauchsgegenständen ist Absatz 2 anwendbar. \*
 
 <sup>6</sup> Auslagen wie externe Verwahrung, Abklärungen, Expertisen oder andere Beanspruchung Externer werden zusätzlich in Rechnung gestellt.
+
+<sup>7</sup> Die Mehrwertsteuer ist in den Gebühren nicht eingerechnet und wird gegebenenfalls zusätzlich erhoben. \*
 
 ###### § 6 Fundsachen auf öffentlichem Boden
 
@@ -355,12 +359,15 @@ GS 36.0236
 | 20.08.2013 | 01.10.2013 | § 5 Abs. 2<sup>ter</sup> | eingefügt | GS 38.235 |
 | 20.08.2013 | 01.10.2013 | § 7 Abs. 1 | geändert | GS 38.235 |
 | 20.08.2013 | 01.10.2013 | § 7a Abs. 2 | geändert | GS 38.235 |
+| 22.06.2021 | 01.07.2021 | Erlasstitel | geändert | GS 2021.055 |
+| 22.06.2021 | 01.07.2021 | § 5 Abs. 7 | eingefügt | GS 2021.055 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 17.07.2007 | 01.08.2007 | Erstfassung | GS 36.0236 |
+| Erlasstitel | 22.06.2021 | 01.07.2021 | geändert | GS 2021.055 |
 | Ingress | 08.11.2011 | 01.01.2012 | geändert | mit GS 37.681 |
 | § 1 Abs. 1 | 21.04.2009 | 01.07.2009 | geändert | GS 36.1087 |
 | § 1 Abs. 1, Bst. c. | 08.11.2011 | 01.01.2012 | geändert | mit GS 37.681 |
@@ -382,6 +389,7 @@ GS 36.0236
 | § 5 Abs. 3 | 21.04.2009 | 01.07.2009 | geändert | GS 36.1087 |
 | § 5 Abs. 4 <sup>bis</sup> | 21.04.2009 | 01.07.2009 | eingefügt | GS 36.1087 |
 | § 5 Abs. 5 | 21.04.2009 | 01.07.2009 | geändert | GS 36.1087 |
+| § 5 Abs. 7 | 22.06.2021 | 01.07.2021 | eingefügt | GS 2021.055 |
 | § 6 Abs. 2 | 08.11.2011 | 01.01.2012 | geändert | mit GS 37.681 |
 | § 6 Abs. 2 <sup>bis</sup> | 08.11.2011 | 01.01.2012 | geändert | mit GS 37.681 |
 | § 6 Abs. 3 | 08.11.2011 | 01.01.2012 | geändert | mit GS 37.681 |
