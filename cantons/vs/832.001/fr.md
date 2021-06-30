@@ -1,10 +1,10 @@
 ---
 jurisdiction: "VS"
 number: "832.001"
-title: "Ausführungsverordnung, über die Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung"
+title: "Ausführungsverordnung über die Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung"
 lang: "fr"
-version: "2019-07-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/832.001/versions/2543/show_as_json"
+version: "2021-07-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/832.001/versions/2921/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19557"
 format: "lexwork"
 ---
@@ -13,15 +13,15 @@ format: "lexwork"
 
 Ordonnance<br>d'application sur la limitation de l'admission des fournisseurs de prestations à pratiquer à la charge de l'assurance-maladie obligatoire
 
-du 29.06.2019 (état 01.07.2019)
+du 16.06.2021 (état 01.07.2021)
 
 Le Conseil d'Etat du canton du Valais
 
-vu la modification du 14 décembre 2018 de l'article 55a de la loi fédérale sur l'assurance-maladie du 18 mars 1994 (LAMal);
+vu la modification du 19 juin 2020 de l'article 55a de la loi fédérale sur l'assurance-maladie du 18 mars 1994 (LAMal);
 
-vu l'ordonnance du Conseil fédéral sur la limitation de l'admission des fournisseurs de prestations à pratiquer à la charge de l'assurance-maladie obligatoire du 3 juillet 2013 (OLAF), état au 1<sup>er</sup> juillet 2016;
+vu l'ordonnance du Conseil fédéral sur la limitation de l'admission des fournisseurs de prestations à pratiquer à la charge de l'assurance-maladie obligatoire du 3 juillet 2013 (OLAF), état au 1<sup>er</sup> juillet 2019;
 
-vu l'article 91 de la loi sur l'organisation des Conseils et les rapports entre les pouvoirs du 28 mars 1996;
+vu l'article 91 de la loi sur l'organisation des Conseils et les rapports entre les pouvoirs du 28 mars 1996 (LOCRP);
 
 sur la proposition du département en charge de la santé,
 
@@ -35,7 +35,7 @@ ordonne:
 - b) de régler la procédure applicable aux admissions de fournisseurs de prestations soumis au régime général de la limitation;
 - c) de fixer les modalités d'application relatives à l'expiration de l'admission à pratiquer à la charge de l'assurance-maladie obligatoire.
 
-###### Art. 2 Limitation de l'admission à pratiquer à la charge de l'assurance-maladie et exemptions
+###### Art. 2 Limitation de l'admission à pratiquer à la charge de l'assurance-maladie
 
 <sup>1</sup> Les fournisseurs de prestations au sens de l'article 36 LAMal ainsi que les médecins exerçant au sein d'institutions de soins ambulatoires au sens de l'article 36a LAMal sont en principe soumis à la limitation de l'admission à pratiquer à charge de l'assurance-maladie obligatoire.
 
@@ -43,9 +43,9 @@ ordonne:
 
 <sup>3</sup> Le régime fédéral de la limitation ne s'applique toutefois pas aux médecins qui ont exercé pendant au moins trois ans dans un établissement suisse de formation reconnue.
 
-<sup>4</sup> Les médecins qui ont été admis en vertu de l'article 36 LAMal et ont pratiqué dans leur propre cabinet à la charge de l'assurance obligatoire des soins avant l'entrée en vigueur de la modification du 17 juin 2016 de l'article 55a LAMal ne sont pas soumis à la preuve du besoin.
+<sup>4</sup> Les médecins qui ont été admis en vertu de l'article 36 LAMal et ont pratiqué dans leur propre cabinet à la charge de l'assurance obligatoire des soins avant l'entrée en vigueur de la modification du 19 juin 2020 de l'article 55a LAMal ne sont pas soumis à la preuve du besoin.
 
-<sup>5</sup> Les médecins qui ont exercé au sein d'une institution au sens de l'art. 36a avant l'entrée en vigueur de la modification du 17 juin 2016 de l'article 55a LAMal ne sont pas soumis à la preuve du besoin s'ils continuent d'exercer au sein de la même institution.
+<sup>5</sup> Les médecins qui ont exercé au sein d'une institution au sens de l'article 36a avant l'entrée en vigueur de la modification du 19 juin 2020 de l'article 55a LAMal ne sont pas soumis à la preuve du besoin s'ils continuent d'exercer au sein de la même institution.
 
 <sup>6</sup> Les autres catégories de fournisseurs de prestations, notamment les médecins-dentistes et les pharmaciens, sont admises sans limitation à pratiquer à la charge de l'assurance-maladie obligatoire.
 
@@ -80,7 +80,7 @@ ordonne:
 
 <sup>3</sup> Sous réserve de l'article 4 alinéa 2, l'admission est caduque au moment de la cessation d'activité dans le canton.
 
-<sup>4</sup> Les admissions à pratiquer existant avant le 1<sup>er</sup> juillet 2016 sont maintenues dans la mesure où elles en remplissent les conditions.
+<sup>4</sup> Les admissions à pratiquer existant avant le 1<sup>er</sup> juillet 2021 sont maintenues dans la mesure où elles en remplissent les conditions.
 
 ###### Art. 7 Emolument
 
@@ -94,16 +94,16 @@ ordonne:
 
 <sup>1</sup> Le département est chargé de l'exécution de la présente ordonnance.
 
-RCV RO/AGS 2019-064
+RCV RO/AGS 2021-079
 
 # Tableau des modifications par date de décision
 
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
-| 29.06.2019 | 01.07.2019 | Acte législatif | première version | RO/AGS 2019-064 |
+| 16.06.2021 | 01.07.2021 | Acte législatif | première version | RO/AGS 2021-079 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
-| Acte législatif | 29.06.2019 | 01.07.2019 | première version | RO/AGS 2019-064 |
+| Acte législatif | 16.06.2021 | 01.07.2021 | première version | RO/AGS 2021-079 |

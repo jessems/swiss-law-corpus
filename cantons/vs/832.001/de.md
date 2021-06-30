@@ -1,10 +1,10 @@
 ---
 jurisdiction: "VS"
 number: "832.001"
-title: "Ausführungsverordnung, über die Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung"
+title: "Ausführungsverordnung über die Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung"
 lang: "de"
-version: "2019-07-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/832.001/versions/2543/show_as_json"
+version: "2021-07-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/832.001/versions/2921/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19557"
 format: "lexwork"
 ---
@@ -13,13 +13,13 @@ format: "lexwork"
 
 Ausführungsverordnung über die Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung
 
-vom 29.06.2019 (Stand 01.07.2019)
+vom 16.06.2021 (Stand 01.07.2021)
 
 Der Staatsrat des Kantons Wallis
 
-eingesehen die Änderung vom 14. Dezember 2018 des Artikels 55a des Bundesgesetzes über die Krankenpflegeversicherung vom 18. März 1994 (KVG);
+eingesehen die Änderung vom 19. Juni 2020 des Artikels 55a des Bundesgesetzes über die Krankenpflegeversicherung vom 18. März 1994 (KVG);
 
-eingesehen die Verordnung des Bundesrates über die Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung vom 3. Juli 2016 (VEZL), Stand am 1. Juli 2016;
+eingesehen die Verordnung des Bundesrates über die Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung vom 3. Juli 2016 (VEZL), Stand am 1. Juli 2019;
 
 eingesehen den Artikel 91 des Gesetzes über die Organisation der Räte und die Beziehungen zwischen den Gewalten vom 28. März 1996 (GORBG);
 
@@ -35,7 +35,7 @@ verordnet:
 - b) die Festsetzung des Verfahrens, das auf die Zulassungen von Leistungserbringern anwendbar ist, die der allgemeinen Regelung der Einschränkung unterstehen;
 - c) die Bestimmung der Ausführungsmodalitäten im Hinblick auf den Verfall der Zulassung zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung.
 
-###### Art. 2 Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zu Lasten der obligatorischen Krankenpflegever- sicherung und Freistellung
+###### Art. 2 Beschränkung der Zulassung zu Lasten der Krankenkasse
 
 <sup>1</sup> Die Leistungserbringer im Sinne von Artikel 36 KVG sowie die Ärzte, die in Einrichtungen für ambulanten Krankenpflege im Sinne von Artikel 36a KVG tätig sind, unterstehen grundsätzlich der Einschränkung der Zulassung zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung.
 
@@ -43,9 +43,9 @@ verordnet:
 
 <sup>3</sup> Die Bundesregelung der Einschränkung gilt jedoch nicht für Ärzte, die ihre Tätigkeit mindestens drei Jahre lang in einer Schweizer Einrichtung mit anerkannter Weiterbildung ausgeübt haben.
 
-<sup>4</sup> Kein Bedürfnisnachweis ist erforderlich für Ärztinnen und Ärzte, die vor Inkrafttreten der Änderung des Artikels 55a KVG vom 17. Juni 2016 nach Artikel 36 zugelassen und in eigener Praxis zu Lasten der obligatorischen Krankenpflegeversicherung tätig waren.
+<sup>4</sup> Kein Bedürfnisnachweis ist erforderlich für Ärztinnen und Ärzte, die vor Inkrafttreten der Änderung des Artikels 55a KVG vom 19. Juni 2020 nach Artikel 36 zugelassen und in eigener Praxis zu Lasten der obligatorischen Krankenpflegeversicherung tätig waren.
 
-<sup>5</sup> Ärztinnen und Ärzte, die vor Inkrafttreten der Änderung des Artikels 55a KVG vom 17. Juni 2016 ihre Tätigkeit in einer Einrichtung nach Artikel 36a ausgeübt haben, müssen den Bedürfnisnachweis nicht erbringen, wenn sie ihre Tätigkeit in derselben Einrichtung weiter ausüben.
+<sup>5</sup> Ärztinnen und Ärzte, die vor Inkrafttreten der Änderung des Artikels 55a KVG vom 19. Juni 2020 ihre Tätigkeit in einer Einrichtung nach Artikel 36a ausgeübt haben, müssen den Bedürfnisnachweis nicht erbringen, wenn sie ihre Tätigkeit in derselben Einrichtung weiter ausüben.
 
 <sup>6</sup> Die anderen Kategorien von Leistungserbringern, insbesondere die Zahnärzte und die Apotheker, sind ohne Einschränkung zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung zugelassen.
 
@@ -66,7 +66,7 @@ verordnet:
 
 ###### Art. 5 Verfahren
 
-<sup>1</sup> Das Zulassungsgesuch ist über die Dienststelle für Gesundheitswesen beim Departement einzureichen, das sich vergewissert, dass die Bedingungen von Artikel 4 oder 5 erfüllt sind. Das Departement erteilt die Bewilligung für die Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung.
+<sup>1</sup> Das Zulassungsgesuch ist über die Dienststelle für Gesundheitswesen beim Departement einzureichen, das sich vergewissert, dass die Bedingungen der Artikel 4 oder 5 erfüllt sind. Das Departement erteilt die Bewilligung für die Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung.
 
 <sup>2</sup> Im Fall eines Gesuchs um eine ordentliche oder eine Ausnahmezulassung kann die Dienststelle für Gesundheitswesen die Stellungnahme des Walliser Ärzteverbands, der santésuisse und der Patientenorganisationen einholen, die in der Region tätig sind, in der sich der Arzt niederlassen möchte.
 
@@ -80,7 +80,7 @@ verordnet:
 
 <sup>3</sup> Unter Vorbehalt von Artikel 4 Absatz 2 verfällt die Zulassung im Zeitpunkt der Aufgabe der Tätigkeit im Kanton.
 
-<sup>4</sup> Die Zulassungen zur Tätigkeit, die vor dem 1. Juli 2016 bestanden, werden aufrechterhalten.
+<sup>4</sup> Die Zulassungen zur Tätigkeit, die vor dem 1. Juli 2021 bestanden, werden aufrechterhalten.
 
 ###### Art. 7 Gebühr
 
@@ -90,20 +90,20 @@ verordnet:
 
 <sup>1</sup> Die Entscheide, die in Anwendung der vorliegenden Verordnung ergehen, können innert 30 Tagen nach ihrer Eröffnung mittels Beschwerde an das Bundesverwaltungsgericht angefochten werden.
 
-###### Art. 9 Schlussbestimmungen
+###### Art. 9 Schlussbestimmung
 
 <sup>1</sup> Das Departement wird mit dem Vollzug dieser Verordnung beauftragt.
 
-CSW RO/AGS 2019-064
+CSW RO/AGS 2021-079
 
 # Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
-| 29.06.2019 | 01.07.2019 | Erlass | Erstfassung | RO/AGS 2019-064 |
+| 16.06.2021 | 01.07.2021 | Erlass | Erstfassung | RO/AGS 2021-079 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
-| Erlass | 29.06.2019 | 01.07.2019 | Erstfassung | RO/AGS 2019-064 |
+| Erlass | 16.06.2021 | 01.07.2021 | Erstfassung | RO/AGS 2021-079 |
