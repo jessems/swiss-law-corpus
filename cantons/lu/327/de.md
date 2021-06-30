@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "327"
 title: "Verordnung über den Justizvollzug"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/200768/de"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/237037/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10258"
 format: "pdf"
 ---
@@ -13,10 +13,10 @@ Nr. 327
 Verordnung
 über den Justizvollzug
 (JVV)
-vom 24. März 2016 (Stand 1. Januar 2018)
+vom 24. März 2016 (Stand 1. Juli 2021)
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf § 53 des Gesetzes über den Justizvollzug vom 14. September 2015 1,
+gestützt auf § 53 des Gesetzes über den Justizvollzug vom 14. September 20151,
 auf Antrag des Justiz- und Sicherheitsdepartementes,
 beschliesst:
 
@@ -24,7 +24,7 @@ beschliesst:
 § 1
 
 Geltungsbereich
-Die Verordnung regelt die Organisation, die Zuständigkeiten und die Verfahren der unter § 1 des Gesetzes über den Justizvollzug (JVG) vom 14. September 2015 2 aufgeführten Formen des Sanktionenvollzuges im Kanton Luzern.
+Die Verordnung regelt die Organisation, die Zuständigkeiten und die Verfahren der unter § 1 des Gesetzes über den Justizvollzug (JVG) vom 14. September 20152 aufgeführten Formen des Sanktionenvollzuges im Kanton Luzern.
 1
 
 2
@@ -73,33 +73,32 @@ Die Dienststelle Militär, Zivilschutz und Justizvollzug ist mit ihren Abteilung
 
 2
 
-Die Abteilungen der Dienststelle Militär, Zivilschutz und Justizvollzug handeln in ihren Zuständigkeitsbereichen im Namen und nach Weisung der Dienststelle, ausser in den
-in Absatz 3 bis 5 aufgeführten Fällen.
+Die Abteilungen der Dienststelle Militär, Zivilschutz und Justizvollzug handeln in ihren Zuständigkeitsbereichen im Namen und nach Weisung der Dienststelle, ausser in
+den in den Absätzen 4 bis 6 aufgeführten Fällen. *
 3
 
-Die Dienststelle Militär, Zivilschutz und Justizvollzug ist zuständig für den Entscheid
-über Vollzugsöffnungen im Sinn von Artikel 75a des Schweizerischen Strafgesetzbuches
-vom 21. Dezember 1937 (StGB)4 bei Verwahrungen nach Artikel 64 StGB und bei
-lebenslänglichen Freiheitsstrafen.
+…*
+
 4
 
-Sie entscheidet auf Antrag des Arztes oder der Ärztin über die Anordnung der Zwangsmedikation nach § 36 JVG oder der Zwangsernährung nach § 39 JVG.
+Die Dienststelle entscheidet auf Antrag des Arztes oder der Ärztin über die Anordnung
+der Zwangsmedikation nach § 36 JVG oder der Zwangsernährung nach § 39 JVG. *
 5
 
 Sie schliesst mit privaten Vollzugseinrichtungen, denen die Bewilligung zum Vollzug
 von Strafen und Massnahmen erteilt worden ist, Leistungsvereinbarungen im Sinn von
 § 20i des Gesetzes über die Steuerung der Finanzen und Leistungen vom 13. September
-2010 (FLG)5 ab.
+2010 (FLG)4 ab.
 6
 
 Sie ist die kantonale Koordinationsstelle nach dem Bundesgesetz zum Internationalen
-Übereinkommen zum Schutz aller Personen vor dem Verschwindenlassen vom 18. Dezember 20156. *
+Übereinkommen zum Schutz aller Personen vor dem Verschwindenlassen vom 18. Dezember 20155. *
 
 § 4
 
-Aufgabenbereich des Vollzugs- und Bewährungsdienstes
+Vollzugs- und Bewährungsdienst *
 Der Vollzugs- und Bewährungsdienst vollzieht die Strafbefehle und -urteile der Staatsanwaltschaft und der kantonalen Gerichte, soweit das Gesetz über die Organisation der
-Gerichte und Behörden in Zivil-, Straf- und verwaltungsgerichtlichen Verfahren (Justizgesetz) vom 10. Mai 20107 und diese Verordnung die Zuständigkeit nicht einer anderen
+Gerichte und Behörden in Zivil-, Straf- und verwaltungsgerichtlichen Verfahren (Justizgesetz) vom 10. Mai 20106 und diese Verordnung die Zuständigkeit nicht einer anderen
 Dienststelle beziehungsweise das Bundesrecht einer richterlichen Behörde überträgt.
 1
 
@@ -110,12 +109,17 @@ a.
 Freiheitsstrafen und Ersatzfreiheitsstrafen,
 b.
 Verwahrungen,
+c.
+stationäre Massnahmen,
+d.
+ambulante Massnahmen,
+e. * …
+f.
+Bewährungshilfe und Weisungen,
 4
 5
 6
-7
 
-SR 311.0. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 SRL Nr. 600. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 SR 150.2
 SRL Nr. 260
@@ -124,25 +128,21 @@ Nr. 327
 
 3
 
-c.
-d.
-e. *
-f.
 g.
 h.
 
-stationäre Massnahmen,
-ambulante Massnahmen,
-…
-Bewährungshilfe und Weisungen,
 vorzeitig angeordnete Freiheitsstrafen und Massnahmen,
-andere Massnahmen, soweit diese in dieser Verordnung oder einem anderen Erlass
-nicht einer anderen Behörde übertragen sind.
+andere Massnahmen, soweit diese in dieser Verordnung oder einem anderen Erlass nicht einer anderen Behörde übertragen sind.
 2bis
 Er kann im Rahmen des Sanktionenvollzuges technische Geräte, die mit der zu überwachenden Person fest verbunden sind, für die elektronische Überwachung einsetzen. *
+2ter
+
+Er sorgt für die Durchführung der Beratungen über den Umgang mit Gewalt bei
+Wegweisungen (§ 13e Abs. 1 EGZGB7) und der Lernprogramme gegen Gewalt (Art.
+55a Abs. 2 StGB8). Er kann Leistungsvereinbarungen mit Dritten abschliessen. *
 3
 
-Er vollzieht auf dem Rechtshilfeweg im Rahmen der Verordnung zum Strafgesetzbuch und zum Militärstrafgesetz vom 19. September 20068 Strafverfügungen und -urteile sowie Entscheide von Strafbehörden und Strafgerichten anderer Kantone und des
+Er vollzieht auf dem Rechtshilfeweg im Rahmen der Verordnung zum Strafgesetzbuch und zum Militärstrafgesetz vom 19. September 20069 Strafverfügungen und -urteile sowie Entscheide von Strafbehörden und Strafgerichten anderer Kantone und des
 Bundes sowie Strafverfügungen des Auditors und Urteile der Militärgerichte.
 4
 
@@ -153,7 +153,11 @@ Er prüft die gesetzlichen Voraussetzungen zum Vollzug von Amtes wegen.
 Er informiert die ViCLAS-Zentralstelle auf Anfrage hin über den Beginn und das Ende
 einer Freiheitsstrafe oder einer stationären Massnahme im Sinn von § 13 Absatz 3 der
 Interkantonalen Vereinbarung über die computergestützte Zusammenarbeit der Kantone
-bei der Aufklärung von Gewaltdelikten (ViCLAS-Konkordat) vom 2. April 2009 9.
+bei der Aufklärung von Gewaltdelikten (ViCLAS-Konkordat) vom 2. April 200910.
+6
+
+Er vollzieht das Übereinkommen über die Überstellung verurteilter Personen vom 21.
+März 198311 sowie das Zusatzprotokoll12 dazu. *
 
 § 5
 
@@ -161,7 +165,7 @@ Oberstaatsanwaltschaft
 Die Oberstaatsanwaltschaft
 a.
 ist gemäss Bundesgesetz über die Teilung eingezogener Vermögenswerte (TEVG)
-vom 19. März 200410 zuständige Behörde für Stellungnahmen und Informationen
+vom 19. März 200413 zuständige Behörde für Stellungnahmen und Informationen
 zuhanden der Bundesbehörden, für die Geltendmachung von Rückerstattungsansprüchen und für das Einlegen von Rechtsmitteln,
 b.
 schliesst mit privaten Einrichtungen im Jugendstrafbereich, denen die Bewilligung
@@ -175,27 +179,35 @@ Jugendanwaltschaft
 Strafbefehle des Jugendanwalts oder der Jugendanwältin sowie Urteile des Jugendgerichtes und des Kantonsgerichtes im Bereich des Jugendstrafrechts werden von der Jugendanwaltschaft vollzogen.
 1
 
-2
-
-Die Jugendanwaltschaft kann im Rahmen des Vollzuges technische Geräte, die mit der
-jugendlichen Person fest verbunden sind, zur elektronischen Überwachung von Massnahmen und Schutzmassnahmen einsetzen. *
-
+7
 8
 9
 10
+11
+12
+13
 
+SRL Nr. 200
+SR 311.0
 SR 311.01
 SRL Nr. 354
+SR 0.343
+SR 0.343.1
 SR 312.4
 
 4
 
 Nr. 327
 
+2
+
+Die Jugendanwaltschaft kann im Rahmen des Vollzuges technische Geräte, die mit der
+jugendlichen Person fest verbunden sind, zur elektronischen Überwachung von Massnahmen und Schutzmassnahmen einsetzen. *
+
 § 7
 
 Vollzugseinrichtungen
-Freiheitsstrafen und freiheitsentziehende Massnahmen werden in der Regel in den hierfür vorgesehenen Vollzugseinrichtungen des Konkordates der Kantone der Nordwestund Innerschweiz über den Vollzug von Strafen und Massnahmen vom 5. Mai 2006 11
+Freiheitsstrafen und freiheitsentziehende Massnahmen werden in der Regel in den hierfür vorgesehenen Vollzugseinrichtungen des Konkordates der Kantone der Nordwestund Innerschweiz über den Vollzug von Strafen und Massnahmen vom 5. Mai 200614
 (Strafvollzugskonkordat) vollzogen.
 1
 
@@ -210,23 +222,17 @@ Aus wichtigen Gründen kann der Vollzug auch in Vollzugseinrichtungen anderer St
 § 8
 
 Justizvollzugsanstalt Grosshof
-Die Justizvollzugsanstalt Grosshof dient dem Vollzug der
-a.
-Freiheits- und Ersatzfreiheitsstrafen im Normalvollzug,
-b. * Freiheits- und Ersatzfreiheitsstrafen in der Form der Halbgefangenschaft (Art. 77b
-StGB)
+Die Justizvollzugsanstalt Grosshof dient dem Vollzug *
+a. * der Freiheits- und Ersatzfreiheitsstrafen im Normalvollzug,
+b. * …
 c. * …
-d.
-Einschliessungsstrafen gemäss dem Bundesgesetz über das Jugendstrafrecht vom
-20. Juni 200312,
-e.
-Untersuchungs- und Sicherheitshaft,
-f.
-fürsorgerischen Unterbringung gemäss Artikel 426 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 190713,
-g.
-vorläufigen Festnahme,
-h.
-Zwangsmassnahmen im Ausländerrecht.
+d. * der Einschliessungsstrafen gemäss dem Bundesgesetz über das Jugendstrafrecht
+vom 20. Juni 200315,
+e. * der Untersuchungs- und Sicherheitshaft,
+f. * der fürsorgerischen Unterbringung gemäss Artikel 426 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 190716,
+g. * der vorläufigen Festnahme,
+h. * der Zwangsmassnahmen im Ausländerrecht,
+i. * des Arrestes ausserhalb des Militärdienstes gemäss Artikel 192 des Militärstrafgesetzbuches vom 13. Juni 192717.
 2
 Sie kann eine besondere Abteilung für Frauen führen (Art. 377 Abs. 2 StGB).
 1
@@ -234,33 +240,35 @@ Sie kann eine besondere Abteilung für Frauen führen (Art. 377 Abs. 2 StGB).
 3
 
 In die Justizvollzugsanstalt Grosshof können vorübergehend auch zu Freiheitsstrafen
-oder freiheitsentziehenden Massnahmen verurteilte Personen bis zur Überführung in
-eine geeignete Anstalt oder therapeutische Einrichtung eingewiesen werden.
+oder freiheitsentziehenden Massnahmen verurteilte Personen bis zur Überführung in eine geeignete Anstalt oder therapeutische Einrichtung eingewiesen werden.
+
+14
+15
+16
+17
+
+SRL Nr. 325
+SR 311.1
+SR 210
+SR 321.0
+
+Nr. 327
+
+5
 
 § 9
 
 Justizvollzugsanstalt Wauwilermoos
 Die Justizvollzugsanstalt Wauwilermoos dient als offene Anstalt dem Vollzug von
-Freiheits- und Ersatzfreiheitsstrafen im Normalvollzug von männlichen Straftätern, die
-nicht gemeingefährlich sind und bei denen keine Fluchtgefahr besteht.
+Freiheits- und Ersatzfreiheitsstrafen im Normalvollzug von männlichen Straftätern, bei
+denen keine Gefahr besteht, dass sie fliehen, und nicht zu erwarten ist, dass sie weitere
+Straftaten begehen. *
 1
 
 2
 
 Sie kann für den Vollzug von Zwangsmassnahmen im Ausländerrecht eine besondere
 Abteilung führen.
-
-11
-12
-13
-
-SRL Nr. 325
-SR 311.1
-SR 210
-
-Nr. 327
-
-5
 
 § 10
 
@@ -273,12 +281,14 @@ Stunden untergebracht werden, wobei nach 48 Stunden mindestens ein täglicher Sp
 § 11
 
 Private Vollzugseinrichtungen
-Private Vollzugseinrichtungen bedürfen zum Vollzug von Strafen und Massnahmen, soweit das Bundesrecht dies vorsieht, einer Bewilligung des Justiz- und Sicherheitsdepartementes.
+Private Vollzugseinrichtungen bedürfen zum Vollzug von Strafen und Massnahmen,
+soweit das Bundesrecht dies vorsieht, einer Bewilligung des Justiz- und Sicherheitsdepartementes.
 1
 
 2
 
-Sie haben eine Hausordnung zu erlassen, welche dem Justiz- und Sicherheitsdepartement zur Genehmigung vorzulegen ist.
+Sie haben eine Hausordnung zu erlassen, welche der Dienststelle Militär, Zivilschutz
+und Justizvollzug zur Genehmigung vorzulegen ist. *
 
 § 12
 
@@ -303,6 +313,18 @@ des Vollzugs- und Bewährungsdienstes zu einem Strafantritt, zu einem Massnahmen
 Aufenthaltsnachforschung oder zur Verhaftung und polizeilichen Zuführung ausschreiben.
 1
 
+6
+
+Nr. 327
+
+§ 13a *
+
+Polizeiliche Befragung
+Der Vollzugs- und Bewährungsdienst kann die Polizei zur Abklärung der persönlichen
+Verhältnisse mit einer Befragung der verurteilten Person beauftragen, insbesondere
+wenn diese aus dem Ausland überstellt worden ist.
+1
+
 § 14
 
 Pflichten der beschuldigten und der verurteilten Personen
@@ -319,16 +341,10 @@ Nebenkosten die notwendigen Abtretungserklärungen zu unterzeichnen,
 d.
 die mit Urteil, Entscheid oder Verfügung auferlegten Weisungen und Auflagen
 strikte zu befolgen.
-1
-
-6
-
-Nr. 327
-
 2
-
 Sie haften für Schäden, die sie schuldhaft verursachen. Der Kanton haftet subsidiär. Er
 kann auf die beschuldigten und verurteilten Personenzurückgreifen.
+1
 
 2 Bussen, Geldstrafen und Ersatzforderungen
 § 15
@@ -356,6 +372,10 @@ Fall zum Vollzug der Ersatzfreiheitsstrafe dem Vollzugs- und Bewährungsdienst w
 
 Wird die Busse oder Geldstrafe nachträglich bezahlt, entfällt die Ersatzfreiheitsstrafe.
 
+Nr. 327
+
+7
+
 3 Freiheitsstrafen
 3.1 Normalvollzug
 § 17
@@ -367,18 +387,17 @@ sie dem Vollzugsregime des Strafvollzuges.
 
 2
 
-Der Staatsanwalt beziehungsweise der Präsident oder die Präsidentin des zuständigen
-Gerichtes entscheidet über Vollzugsöffnungen und Entlassungen.
+Zieht der Vollzugs- und Bewährungsdienst eine Vollzugsöffnung in Betracht, gibt er
+der Staatsanwaltschaft oder dem Gericht Gelegenheit zur Stellungnahme. *
+3
+
+Der Staatsanwalt oder die Staatsanwältin beziehungsweise der Präsident oder die Präsidentin des zuständigen Gerichtes entscheidet über Entlassungen. *
 
 § 18
 
 Voraussetzungen und Vollzugseinrichtungen
 Die verurteilte Person verbüsst die Freiheitsstrafe im Normalvollzug, sofern die Voraussetzungen für eine andere Vollzugsform nicht erfüllt sind.
 1
-
-Nr. 327
-
-7
 
 2
 
@@ -400,7 +419,8 @@ die Sicherheit dies notwendig macht, ihre Behandlung dies erfordert oder ihre Ei
 2
 
 Die Versetzung in eine andere Vollzugseinrichtung kann unter Angabe der Gründe von
-der Vollzugsbehörde oder auf Antrag der bisherigen Vollzugseinrichtung veranlasst werden.
+der Vollzugsbehörde oder auf Antrag der bisherigen Vollzugseinrichtung veranlasst
+werden.
 
 § 20
 
@@ -411,6 +431,10 @@ Der Vollzugs- und Bewährungsdienst kann im Sinn von Artikel 92 StGB eine Unterb
 2
 
 Die Bewilligung einer Unterbrechung kann mit Auflagen, insbesondere über das Verhalten, über die Beschäftigung, über den Aufenthaltsort oder über die Meldepflicht, sowie mit der Anordnung einer Beaufsichtigung oder Betreuung verbunden werden.
+
+8
+
+Nr. 327
 
 § 21
 
@@ -428,20 +452,15 @@ Der Vollzugs- und Bewährungsdienst prüft auf Gesuch hin, ob für den Vollzug
 von Freiheitsstrafen die Voraussetzungen für eine der folgenden besonderen Vollzugsformen erfüllt sind: *
 a. * Halbgefangenschaft (Art. 77b StGB),
 b. * gemeinnützige Arbeit (Art. 79a StGB),
-1
-
-8
-
-Nr. 327
-
 c. * elektronische Überwachung (Art. 79b StGB).
 2
 Sofern die Voraussetzungen erfüllt sind, legt er im Vollzugsbefehl die Auflagen und
 Bedingungen sowie den zu zahlenden Vollzugskostenanteil fest.
+1
 
-§ 22bis *
+§ 22bis * Richtlinie über die besonderen Vollzugsformen18
+1
 
-Richtlinie über die besonderen Vollzugsformen14
 Die Anordnung und der Vollzug von Halbgefangenschaft, gemeinnütziger Arbeit und
 elektronischer Überwachung richtet sich nach der Richtlinie des Strafvollzugskonkordates der Nordwest- und Innerschweiz betreffend die besonderen Vollzugsformen, insbesondere in Bezug auf
 a.
@@ -463,37 +482,10 @@ h.
 den Abbruch des Vollzuges,
 i.
 die Beendigung des Vollzuges.
-1
 
 § 23 *
 
-…
-
-§ 24
-
-Lohn und Arbeitsentgelt *
-Der während einer besonderen Vollzugsform erzielte Lohn steht der verurteilten Person
-zu. *
-1
-
-2
-
-Ein Arbeitsentgelt im Sinne von Artikel 83 StGB wird nicht erstattet. *
-
-§ 24bis *
-
-Unfallversicherung
-Bei den besonderen Vollzugsformen ist die Versicherung gegen Unfälle Sache der verurteilten Person.
-1
-
-2
-
-Der Kanton versichert die verurteilte Person gegen die Folgen von Unfällen, soweit sie
-nicht bereits über einen ausreichenden Versicherungsschutz verfügt.
-
-3.2.2 … *
-§ 25 *
-14
+18
 
 …
 
@@ -501,9 +493,34 @@ https://www.konkordate.ch/konkordatliche-erlasse-ssed
 
 Nr. 327
 
+9
+
+§ 24
+
+Lohn und Arbeitsentgelt *
+Der während einer besonderen Vollzugsform erzielte Lohn steht der verurteilten Person zu. *
+1
+
+2
+
+Ein Arbeitsentgelt im Sinne von Artikel 83 StGB wird nicht erstattet. *
+
+§ 24bis * Unfallversicherung
+1
+
+Bei den besonderen Vollzugsformen ist die Versicherung gegen Unfälle Sache der verurteilten Person.
+2
+
+Der Kanton versichert die verurteilte Person gegen die Folgen von Unfällen, soweit sie
+nicht bereits über einen ausreichenden Versicherungsschutz verfügt.
+
+3.2.2 … *
+§ 25 *
+
+…
+
 § 26 *
 
-9
 …
 
 3.2.3 … *
@@ -522,19 +539,22 @@ Franken pro Vollzugstag an den Vollzugskosten zu beteiligen. *
 
 Der Vollzugs- und Bewährungsdienst kann den Kostenbeitrag ganz oder teilweise erlassen, wenn die verurteilte Person zur Bezahlung ausserstande ist. Es gelten die Richtlinien des Kantonsgerichtes zum Existenzminimum.
 
-§ 28bis *
-
-Persönliche Aufwendungen beim Vollzug durch gemeinnützige Arbeit
-Die persönlichen Aufwendungen zur Leistung der gemeinnützigen Arbeit, namentlich
-die Auslagen für die Arbeitskleidung, den Arbeitsweg und die Verpflegung, trägt die verurteilte Person.
+§ 28bis * Persönliche Aufwendungen beim Vollzug durch gemeinnützige Arbeit
 1
+
+Die persönlichen Aufwendungen zur Leistung der gemeinnützigen Arbeit, namentlich
+die Auslagen für die Arbeitskleidung, den Arbeitsweg und die Verpflegung, trägt die
+verurteilte Person.
+
+10
+
+Nr. 327
 
 3.3 Arbeitsexternat und Wohn- und Arbeitsexternat
 § 29
 
 Bewilligung
-Der Vollzugs- und Bewährungsdienst entscheidet über die Zulassung zum Arbeits- oder
-zum Wohn- und Arbeitsexternat im Sinn der Artikel 77a und 90 Absatz 2bis StGB.
+Der Vollzugs- und Bewährungsdienst entscheidet über die Zulassung zum Arbeitsoder zum Wohn- und Arbeitsexternat im Sinn der Artikel 77a und 90 Absatz 2bis StGB.
 1
 
 2
@@ -558,23 +578,15 @@ b.
 die verurteilte Person die Bedingungen und Auflagen nicht einhält oder
 c.
 die verurteilte Person die Hausordnung der Vollzugseinrichtung verletzt.
+2
+Die Vollzugseinrichtung meldet dem Vollzugs- und Bewährungsdienst, wenn Widerrufsgründe vorliegen.
 1
 
-10
+§ 30bis * Elektronische Überwachung
+1
 
-Nr. 327
-
-2
-
-Die Vollzugseinrichtung meldet dem Vollzugs- und Bewährungsdienst, wenn Widerrufsgründe vorliegen.
-
-§ 30bis *
-
-Elektronische Überwachung
 Auf Gesuch der verurteilten Person hin kann der Vollzugs- und Bewährungsdienst anstelle des Arbeitsexternates oder des Wohn- und Arbeitsexternates die elektronische
 Überwachung für die Dauer von drei bis zwölf Monaten anordnen.
-1
-
 2
 
 Das Gesuch ist rechtzeitig, mindestens zwei Monate vor dem möglichen Beginn eines
@@ -595,7 +607,11 @@ Kosten mit einem Beitrag von 40 Franken pro Vollzugstag. *
 
 Der Vollzugs- und Bewährungsdienst kann den Kostenbeitrag ganz oder teilweise erlassen, wenn die verurteilte Person zur Bezahlung ausserstande ist. Es gelten die Richtlinien des Kantonsgerichtes zum Existenzminimum.
 
-4…*
+Nr. 327
+
+11
+
+4… *
 § 32 *
 
 …
@@ -619,10 +635,6 @@ Der Vollzugs- und Bewährungsdienst kann den Kostenbeitrag ganz oder teilweise e
 § 37 *
 
 …
-
-Nr. 327
-
-11
 
 5 Massnahmen und Verwahrung
 5.1 Vollzugsbehörde
@@ -649,6 +661,10 @@ Weisung des Kantonsgerichtes und der Oberstaatsanwaltschaft über psychiatrische
 aussagepsychologische Gutachten im Strafverfahren vom 7. Mai 2014 sinngemäss an.
 1
 
+12
+
+Nr. 327
+
 § 40
 
 Beurteilung durch die Fachkommission
@@ -663,14 +679,8 @@ Die antragstellende Behörde stellt der Fachkommission die für die Beurteilung 
 § 41
 
 Rechtliches Gehör
-Bevor über Vollzugsöffnungen entschieden wird, ist der verurteilten Person im Rahmen
-des rechtlichen Gehörs Einsicht in das Gutachten und den Bericht der Fachkommission
-zu gewähren und ihr die Möglichkeit zur Stellungnahme zu geben.
+Bevor über Vollzugsöffnungen entschieden wird, ist der verurteilten Person im Rahmen des rechtlichen Gehörs Einsicht in das Gutachten und den Bericht der Fachkommission zu gewähren und ihr die Möglichkeit zur Stellungnahme zu geben.
 1
-
-12
-
-Nr. 327
 
 5.3 Ambulante Behandlung und Weisungen
 § 42
@@ -697,14 +707,18 @@ Der Vollzugs- und Bewährungsdienst regelt die Durchführung einer ambulanten Be
 
 2
 
-Er sorgt dafür, dass der Vollzug der ambulanten Behandlung in die Vollzugsplanung der
-verurteilten Person aufgenommen wird.
+Er sorgt dafür, dass der Vollzug der ambulanten Behandlung in die Vollzugsplanung
+der verurteilten Person aufgenommen wird.
 
 § 45
 
 Wahl der Fachperson
 Der Vollzugs- und Bewährungsdienst bestimmt die geeignete Fachperson zur Durchführung der angeordneten Therapie.
 1
+
+Nr. 327
+
+13
 
 2
 
@@ -717,10 +731,6 @@ Pflichten der Fachperson
 Die Fachperson ist verpflichtet, eine gesetzmässige und auf Rückfallverhütung ausgerichtete delikt- und problemorientierte Therapie durchzuführen und Weisungen der anordnenden Behörde umzusetzen und deren Einhaltung zu kontrollieren sowie dem
 Vollzugs- und Bewährungsdienst Bericht zu erstatten.
 1
-
-Nr. 327
-
-13
 
 5.4 Gemeinsame Bestimmungen
 § 47
@@ -764,15 +774,22 @@ die Diagnose und die Beschreibung der Therapie, einschliesslich der bearbeiteten
 Problemkreise,
 b.
 Aussagen zu Zuverlässigkeit und Motivation der verurteilten Person,
-c.
-Angaben über die Einhaltung von Weisungen und weiteren Auflagen,
-d.
-Angaben zum Erreichen oder Nichterreichen von Therapiezielen und zu den Veränderungen in den deliktsrelevanten Bereichen,
-e.
-Einschätzung der Legalprognose und Beurteilung des Rückfallrisikos,
-f.
-Empfehlung zur Fortsetzung, zur Änderung oder zum Abbruch der Therapie.
 1
+
+14
+
+Nr. 327
+
+c.
+d.
+
+Angaben über die Einhaltung von Weisungen und weiteren Auflagen,
+Angaben zum Erreichen oder Nichterreichen von Therapiezielen und zu den Veränderungen in den deliktsrelevanten Bereichen,
+Einschätzung der Legalprognose und Beurteilung des Rückfallrisikos,
+Empfehlung zur Fortsetzung, zur Änderung oder zum Abbruch der Therapie.
+
+e.
+f.
 
 § 51
 
@@ -786,10 +803,6 @@ nach der Methode der Fachperson oder nach dem Konzept der Vollzugseinrichtung
 nicht vollzogen werden kann.
 1
 
-14
-
-Nr. 327
-
 2
 
 Der Vollzugs- und Bewährungsdienst überprüft im Fall von Absatz 1b die weiteren
@@ -797,17 +810,16 @@ Vollzugsmöglichkeiten. Andernfalls hebt er die Massnahme oder die Weisung auf.
 
 5.5 Ersatzmassnahmen, andere Massnahmen und
 Schutzmassnahmen *
-§ 51bis *
-
-Überwachung von Ersatzmassnahmen
-Der Vollzugs- und Bewährungsdienst sorgt im Auftrag der Gerichte für die elektronische Überwachung von Ersatzmassnahmen nach Artikel 237 Absatz 3 StPO.
+§ 51bis * Überwachung von Ersatzmassnahmen
 1
+
+Der Vollzugs- und Bewährungsdienst sorgt im Auftrag der Gerichte für die elektronische Überwachung von Ersatzmassnahmen nach Artikel 237 Absatz 3 StPO.
 
 § 52
 
 Landesverweisung
-Das Amt für Migration vollzieht Landesverweisungen nach den Artikeln 66a und 66a bis
-StGB und den Artikeln 49a und 49abis des Militärstrafgesetzes vom 13. Juni 192715.
+Das Amt für Migration vollzieht Landesverweisungen nach den Artikeln 66a und 66abis
+StGB und den Artikeln 49a und 49abis des Militärstrafgesetzes vom 13. Juni 192719.
 1
 
 2
@@ -824,12 +836,19 @@ Tätigkeitsverbote gemäss den Artikeln 67 und 67a StGB,
 b. * Kontakt- und Rayonverbote gemäss Artikel 67b StGB.
 1
 
-§ 53bis *
+19
 
-Kostentragung beim Kontakt- und Rayonverbot
+SR 321.0
+
+Nr. 327
+
+15
+
+§ 53bis * Kostentragung beim Kontakt- und Rayonverbot
+1
+
 Ist ein vom Gericht angeordnetes Kontakt- und Rayonverbot elektronisch überwacht,
 hat sich die betroffene Person mit einem Beitrag von 40 Franken pro Vollzugstag zu beteiligen.
-1
 
 § 54
 
@@ -837,24 +856,15 @@ Fahrverbot
 Das Strassenverkehrsamt vollzieht die gerichtlich verfügten Fahrverbote gemäss Artikel 67e StGB.
 1
 
-§ 54bis *
+§ 54bis * Überwachung von Schutzmassnahmen im Jugendstrafrecht
+1
 
-Überwachung von Schutzmassnahmen im Jugendstrafrecht
 Die Jugendanwaltschaft kann die Einhaltung von Schutzmassnahmen elektronisch
 überwachen, insbesondere
 a.
 bei einem Verbot, einen bestimmten Ort zu verlassen,
 b.
 zur Einhaltung einer Tagesstruktur.
-1
-
-15
-
-SR 321.0
-
-Nr. 327
-
-15
 
 6 Hungerstreik
 § 55
@@ -867,8 +877,7 @@ eine inhaftierte Person aus Protest fastet oder die Aufnahme von Essen und Trink
 2
 
 Der Arzt oder die Ärztin der Vollzugseinrichtung klärt die inhaftierte Person mehrmals
-über die Risiken längeren Fastens auf. Können sich Arzt oder Ärztin und inhaftierte Person nicht klar und sicher verständigen, ist ein Übersetzer oder eine Übersetzerin oder
-eine andere geeignete Hilfsperson beizuziehen.
+über die Risiken längeren Fastens auf. Können sich Arzt oder Ärztin und inhaftierte Person nicht klar und sicher verständigen, ist ein Übersetzer oder eine Übersetzerin oder eine andere geeignete Hilfsperson beizuziehen.
 3
 
 Trotz der geäusserten Absicht der inhaftierten Person zur Nahrungsverweigerung sind
@@ -883,6 +892,10 @@ durch einen zweiten forensischen Psychiater oder eine zweite forensische Psychia
 
 Wird die Urteilsfähigkeit bestätigt, kann die inhaftierte Person in einer Patientenverfügung unterschriftlich bestätigen, dass sie die Zwangsernährung ausdrücklich ablehnt,
 selbst wenn dieses Fasten zum Tod führt.
+
+16
+
+Nr. 327
 
 § 56
 
@@ -908,10 +921,6 @@ die Zahl und das Resultat der vorgenommenen Gewichtskontrollen der inhaftierten 
 Allgemeines
 Der Vollzugs- und Bewährungsdienst nimmt die Aufgaben der Bewährungshilfe gemäss dem Schweizerischen Strafgesetzbuch und den Richtlinien des Strafvollzugskonkordates wahr.
 1
-
-16
-
-Nr. 327
 
 2
 
@@ -940,6 +949,10 @@ Die soziale Betreuung auf freiwilliger Basis ist während des Strafverfahrens un
 Strafvollzuges zu gewährleisten. Bei Personen, die in Vollzugseinrichtungen eingewiesen sind, wird die soziale Betreuung von deren Sozialdienst wahrgenommen, in den übrigen Fällen vom Vollzugs- und Bewährungsdienst.
 1
 
+Nr. 327
+
+17
+
 § 60
 
 Berichterstattung
@@ -963,10 +976,6 @@ in Vollzugseinrichtungen
 
 Unterkunft
 Die eingewiesenen Personen werden in Einzel- oder in Gruppenhaft untergebracht.
-
-Nr. 327
-
-17
 
 2
 
@@ -994,9 +1003,13 @@ Arztes oder der Ärztin der Vollzugseinrichtung (insbesondere bei Diät) gestatt
 
 Persönliche Aussprache
 Jede eingewiesene Person kann sich zu persönlichen Aussprachen beim Direktor oder
-bei der Direktorin der Vollzugseinrichtung, bei den Seelsorgerinnen und Seelsorgern und
-den Mitgliedern der Aufsichtskommission anmelden.
+bei der Direktorin der Vollzugseinrichtung, bei den Seelsorgerinnen und Seelsorgern
+und den Mitgliedern der Aufsichtskommission anmelden.
 1
+
+18
+
+Nr. 327
 
 § 64
 
@@ -1023,11 +1036,8 @@ bestimmt die Höhe des Entgelts anhand der erbrachten Leistung und unter Berück
 3
 
 Die Dienststelle Militär, Zivilschutz und Justizvollzug erlässt unter Berücksichtigung
-der Richtlinien des Strafvollzugskonkordates Vorschriften über die Verwendung des Entgelts währenddes Freiheitsentzuges.
-
-18
-
-Nr. 327
+der Richtlinien des Strafvollzugskonkordates Vorschriften über die Verwendung des
+Entgelts währenddes Freiheitsentzuges.
 
 § 66
 
@@ -1040,14 +1050,13 @@ Weiterbildung gegeben wird (Art. 82 StGB).
 § 67
 
 Versicherung
-Die Vollzugseinrichtung versichert die eingewiesenen Personen gemäss den Richtlinien
-des Strafvollzugskonkordates.
+Die Vollzugseinrichtung versichert die eingewiesenen Personen gemäss den Richtlinien des Strafvollzugskonkordates.
 1
 
 § 68
 
 Ärztlicher Dienst
-Die Leitung der Dienststelle Militär, Zivilschutz und Justizvollzug sorgt in den Justizvollzugsanstalten Wauwilermoos und Grosshof für die ärztliche Betreuung der eingewiesenen Personen.
+Die Dienststelle Militär, Zivilschutz und Justizvollzug sorgt in den Justizvollzugsanstalten Wauwilermoos und Grosshof für die ärztliche Betreuung der eingewiesenen Personen. Sie kann Leistungsvereinbarungen mit Dritten abschliessen. *
 1
 
 § 69
@@ -1058,8 +1067,12 @@ Die Leitung der Vollzugseinrichtung ermöglicht den eingewiesenen Personen die T
 
 2
 
-Die Leitung der Dienststelle Militär, Zivilschutz und Justizvollzug sorgt in den Justizvollzugsanstalten Wauwilermoos und Grosshof für die seelsorgerische Betreuung der
-eingewiesenen Personen.
+Die Dienststelle Militär, Zivilschutz und Justizvollzug sorgt in den Justizvollzugsanstalten Wauwilermoos und Grosshof für die seelsorgerische Betreuung der eingewiesenen Personen. Sie kann Leistungsvereinbarungen mit Dritten abschliessen. *
+
+Nr. 327
+
+19
+
 3
 
 Sie wählt je einen Seelsorger oder eine Seelsorgerin der katholischen sowie der reformierten Konfession, die mit den eingewiesenen Personen frei verkehren können.
@@ -1092,10 +1105,6 @@ Den inhaftierten Personen sind das Telefonieren und das Benützen anderer Kommun
 
 Das Aufzeichnen und Abhören von Telefongesprächen richtet sich nach § 29 JVG.
 
-Nr. 327
-
-19
-
 3
 
 Der Besitz und die Benützung von privaten Mobiltelefonen und Funkrufempfängern
@@ -1116,13 +1125,19 @@ Seelsorgern sowie Sozialarbeiterinnen und Sozialarbeitern in amtlicher oder beru
 Funktion werden in der Regel nicht beaufsichtigt.
 3
 
-Bei jedem Missbrauch des Besuchsrechtes, insbesondere durch unerlaubtes Überreichen oder Entgegennehmen von Briefen, Geld oder Waren aller Art, wird der Besuch abgebrochen. Die Leitung der Vollzugseinrichtung kann Besucherinnen und Besucher einer Kontrolle unterziehen. Sie kann bestimmte Besucherinnen und Besucher von Besuchen ausschliessen.
+Bei jedem Missbrauch des Besuchsrechtes, insbesondere durch unerlaubtes Überreichen oder Entgegennehmen von Briefen, Geld oder Waren aller Art, wird der Besuch
+abgebrochen. Die Leitung der Vollzugseinrichtung kann Besucherinnen und Besucher
+einer Kontrolle unterziehen. Sie kann bestimmte Besucherinnen und Besucher von Besuchen ausschliessen.
 
 § 73
 1
 
 Urlaub
 Es besteht kein Rechtsanspruch auf Urlaub.
+
+20
+
+Nr. 327
 
 2
 
@@ -1150,11 +1165,6 @@ vom Arzt oder von der Ärztin der Vollzugseinrichtung geprüft worden sind.
 3
 
 Die Abgabe wird von einer medizinisch verantwortlichen Fachperson der Vollzugseinrichtung vorbereitet.
-
-20
-
-Nr. 327
-
 4
 
 Medikamente dürfen von Mitarbeiterinnen und Mitarbeitern der Vollzugseinrichtung
@@ -1190,6 +1200,10 @@ Vollzugs- und Bewährungsdienst bei.
 
 Es können weitere Sozialdienste beigezogen werden.
 
+Nr. 327
+
+21
+
 § 78
 
 Wirtschaftliche Sozialhilfe
@@ -1217,26 +1231,21 @@ e.
 den Empfang und Versand von Briefen und Paketen und die Benützung von Telefonen,
 f.
 den Empfang von Besuchen, den Besuchsausgang, die Aussen- sowie Freizeitaktivitäten,
-1
-
-Nr. 327
-
-21
-
 g.
 den Sach- und den Beziehungsurlaub,
 h.
 die Gesundheits- und Sozialbetreuung, Drogen, Alkohol und Medikamente,
 i.
 das Versicherungswesen (Krankheit, Unfall sowie AHV/IV),
-j.
-Arbeit, Aus- und Weiterbildung sowie Entgelt, Frei- und Sperrkonto,
+j. * Arbeit, Aus- und Weiterbildung sowie Entgelt, Frei-, Sperr- und Wiedergutmachungskonten,
 k.
 die Disziplinarmassnahmen,
 l.
 das Austrittsverfahren.
 2
-Die Hausordnungen bedürfen der Genehmigung des Justiz- und Sicherheitsdepartementes.
+Die Hausordnungen bedürfen der Genehmigung der Dienststelle Militär, Zivilschutz
+und Justizvollzug. *
+1
 
 9 Besondere Vorschriften zur Untersuchungs- und
 Sicherheitshaft in der Justizvollzugsanstalt Grosshof
@@ -1250,6 +1259,10 @@ Für Personen in Untersuchungs- oder Sicherheitshaft finden die besonderen Vorsc
 
 Soweit dies durch den Zweck des Untersuchungsverfahrens bedingt ist, kann die
 Staatsanwaltschaft oder das Gericht abweichende Anordnungen treffen.
+
+22
+
+Nr. 327
 
 § 81
 
@@ -1279,10 +1292,6 @@ Personen in Untersuchungs- oder Sicherheitshaft können nicht zur Arbeit verpfli
 werden.
 1
 
-22
-
-Nr. 327
-
 2
 
 Der Bezug von Lesestoff von ausserhalb der Justizvollzugsanstalt Grosshof bedarf der
@@ -1294,12 +1303,22 @@ Urlaub und Erleichterungen
 Über die Gewährung von Urlaub und Erleichterungen für Personen in Untersuchungsoder Sicherheitshaft entscheidet die Staatsanwaltschaft oder das Gericht.
 1
 
+2
+
+Der Vollzugs- und Bewährungsdienst entscheidet über Vollzugsöffnungen für Personen, die sich im Rahmen eines nachträglichen gerichtlichen Verfahrens im Sinn von Artikel 363 ff. StPO in Sicherheitshaft befinden. Zieht er eine Vollzugsöffnung in Betracht,
+gibt er dem Gericht Gelegenheit zur Stellungnahme. Vorbehalten bleibt der Entscheid
+des Gerichtes über eine Entlassung. *
+
 10 Disziplinar- und Beschwerdeordnung
 § 85
 
 Zuständigkeit
 In den Justizvollzugsanstalten des Kantons wie auch in den privaten Vollzugseinrichtungen ist deren Leitung für den Erlass von disziplinarischen Sanktionen zuständig.
 1
+
+Nr. 327
+
+23
 
 § 86
 
@@ -1345,14 +1364,10 @@ in einer leer stehenden Zelle oder in einer Disziplinarzelle vollzogen.
 
 Der Arrest wird in der Disziplinarzelle vollzogen.
 
-Nr. 327
-
-23
-
 § 90
 
 Aufsichtsbeschwerden
-Für Aufsichtsbeschwerden gelten die §§ 180–187 des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 197216.
+Für Aufsichtsbeschwerden gelten die §§ 180–187 des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 197220.
 1
 
 11 Aufsichtskommissionen
@@ -1362,6 +1377,14 @@ Einsetzung und Aufgabe
 Der Regierungsrat wählt für die Justizvollzugsanstalten Grosshof und Wauwilermoos
 je eine Aufsichtskommission sowie deren Präsidentinnen oder Präsidenten.
 1
+
+20
+
+SRL Nr. 40
+
+24
+
+Nr. 327
 
 2
 
@@ -1391,41 +1414,33 @@ Die Leitung der Justizvollzugsanstalt Grosshof beziehungsweise der Justizvollzug
 Im Übrigen konstituieren sich die Aufsichtskommissionen selbst und sie regeln ihre
 Belange in einem Organisationsreglement.
 
-16
-
-SRL Nr. 40
-
-24
-
-Nr. 327
-
 12 Ausbildung des Personals im Sanktionenvollzug
 § 93
 1
 
-Der Regierungsrat fördert im Rahmen der Richtlinien des Strafvollzugskonkordates die
-Aus- und Weiterbildung der im Sanktionenvollzug tätigen Mitarbeiterinnen und Mitarbeiter.
+Die Dienststelle Militär, Zivilschutz und Justizvollzug fördert im Rahmen der Richtlinien des Strafvollzugskonkordates die Aus- und Weiterbildung der im Sanktionenvollzug tätigen Mitarbeiterinnen und Mitarbeiter. *
 
 13 Schlussbestimmungen
-§ 93bis *
+§ 93bis * Übergangsbestimmung der Änderung vom 1. Dezember 2017
+1
 
-Übergangsbestimmung der Änderung vom 1. Dezember 2017
 Der Vollzugs- und Bewährungsdienst sorgt für die Durchführung der gemeinnützigen
 Arbeit, die nach den Artikeln 37 ff. und 107 StGB in der Fassung bis 31. Dezember
 2017 von den Strafbehörden angeordnet worden ist.
-1
-
 2
 
 Er stellt der zuständigen Strafbehörde Antrag, wenn die gemeinnützige Arbeit nicht
 vollzogen werden kann.
 
+Nr. 327
+
 § 94
 1
 
+25
 Aufhebung eines Erlasses
 
-Die Verordnung über den Justizvollzug vom 12. Dezember 200617 wird aufgehoben.
+Die Verordnung über den Justizvollzug vom 12. Dezember 200621 wird aufgehoben.
 
 § 95
 
@@ -1434,23 +1449,43 @@ Die Verordnung tritt, mit Ausnahme von § 52, am 1. Juli 2016 in Kraft. § 52 tr
 am 1. Oktober 2016 in Kraft. Die Verordnung ist zu veröffentlichen.
 1
 
-17
+21
 
 G 2006 422 (SRL Nr. 327)
 
-Nr. 327
+26
 
-25
+Nr. 327
 
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+§ 3 Abs. 2
+§ 3 Abs. 3
+§ 3 Abs. 4
 § 3 Abs. 6
+§4
 § 4 Abs. 2, e.
 § 4 Abs. 2bis
+§ 4 Abs. 2ter
+§ 4 Abs. 6
 § 6 Abs. 2
+§ 8 Abs. 1
+§ 8 Abs. 1, a.
+§ 8 Abs. 1, b.
 § 8 Abs. 1, b.
 § 8 Abs. 1, c.
+§ 8 Abs. 1, d.
+§ 8 Abs. 1, e.
+§ 8 Abs. 1, f.
+§ 8 Abs. 1, g.
+§ 8 Abs. 1, h.
+§ 8 Abs. 1, i.
+§ 9 Abs. 1
+§ 11 Abs. 2
+§ 13a
+§ 17 Abs. 2
+§ 17 Abs. 3
 Titel 3.2
 Titel 3.2.1
 § 22 Abs. 1
@@ -1484,23 +1519,35 @@ Titel 4
 Titel 5.5
 § 51bis
 § 53
-§ 53 Abs. 1, b.
-§ 53bis
-§ 54bis
-§ 93bis
 
 Beschlussdatum
 24.03.2016
+15.06.2021
+15.06.2021
+15.06.2021
 02.11.2016
+15.06.2021
 01.12.2017
 01.12.2017
+15.06.2021
+15.06.2021
 01.12.2017
+15.06.2021
+15.06.2021
 01.12.2017
+15.06.2021
 01.12.2017
-01.12.2017
-01.12.2017
-01.12.2017
-01.12.2017
+15.06.2021
+15.06.2021
+15.06.2021
+15.06.2021
+15.06.2021
+15.06.2021
+15.06.2021
+15.06.2021
+15.06.2021
+15.06.2021
+15.06.2021
 01.12.2017
 01.12.2017
 01.12.2017
@@ -1537,16 +1584,32 @@ Beschlussdatum
 
 Inkrafttreten
 01.07.2016
+01.07.2021
+01.07.2021
+01.07.2021
 01.01.2017
+01.07.2021
 01.01.2018
 01.01.2018
+01.07.2021
+01.07.2021
 01.01.2018
+01.07.2021
+01.07.2021
 01.01.2018
+01.07.2021
 01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
 01.01.2018
 01.01.2018
 01.01.2018
@@ -1583,12 +1646,32 @@ Inkrafttreten
 
 Änderung
 Erstfassung
-eingefügt
+geändert
 aufgehoben
+geändert
+eingefügt
+Titel geändert
+aufgehoben
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 geändert
+geändert
+geändert
 aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
 geändert
 aufgehoben
 geändert
@@ -1622,23 +1705,35 @@ aufgehoben
 geändert
 eingefügt
 Titel geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
 
 Fundstelle G
 G 2016 42
+G 2021-042
+G 2021-042
+G 2021-042
 G 2016-57
+G 2021-042
 G 2017-111
 G 2017-111
+G 2021-042
+G 2021-042
 G 2017-111
+G 2021-042
+G 2021-042
 G 2017-111
+G 2021-042
 G 2017-111
-G 2017-111
-G 2017-111
-G 2017-111
-G 2017-111
+G 2021-042
+G 2021-042
+G 2021-042
+G 2021-042
+G 2021-042
+G 2021-042
+G 2021-042
+G 2021-042
+G 2021-042
+G 2021-042
+G 2021-042
 G 2017-111
 G 2017-111
 G 2017-111
@@ -1673,7 +1768,69 @@ G 2017-111
 G 2017-111
 G 2017-111
 
-26
+Nr. 327
+Element
+§ 53 Abs. 1, b.
+§ 53bis
+§ 54bis
+§ 68 Abs. 1
+§ 69 Abs. 2
+§ 79 Abs. 1, j.
+§ 79 Abs. 2
+§ 84 Abs. 2
+§ 93 Abs. 1
+§ 93bis
+
+27
+Beschlussdatum
+01.12.2017
+01.12.2017
+01.12.2017
+15.06.2021
+15.06.2021
+15.06.2021
+15.06.2021
+15.06.2021
+15.06.2021
+01.12.2017
+
+Inkrafttreten
+01.01.2018
+01.01.2018
+01.01.2018
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.01.2018
+
+Änderung
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+
+Fundstelle G
+G 2017-111
+G 2017-111
+G 2017-111
+G 2021-042
+G 2021-042
+G 2021-042
+G 2021-042
+G 2021-042
+G 2021-042
+G 2017-111
+
+28
 
 Nr. 327
 
@@ -1723,6 +1880,22 @@ Beschlussdatum
 01.12.2017
 01.12.2017
 01.12.2017
+15.06.2021
+15.06.2021
+15.06.2021
+15.06.2021
+15.06.2021
+15.06.2021
+15.06.2021
+15.06.2021
+15.06.2021
+15.06.2021
+15.06.2021
+15.06.2021
+15.06.2021
+15.06.2021
+15.06.2021
+15.06.2021
 
 Inkrafttreten
 01.07.2016
@@ -1769,6 +1942,22 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 01.01.2018
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
 
 Element
 Erlass
@@ -1815,6 +2004,22 @@ Titel 5.5
 § 53bis
 § 54bis
 § 93bis
+§ 3 Abs. 2
+§ 3 Abs. 3
+§ 3 Abs. 4
+§4
+§ 4 Abs. 2ter
+§ 4 Abs. 6
+§ 8 Abs. 1
+§ 8 Abs. 1, a.
+§ 8 Abs. 1, b.
+§ 8 Abs. 1, d.
+§ 8 Abs. 1, e.
+§ 8 Abs. 1, f.
+§ 8 Abs. 1, g.
+§ 8 Abs. 1, h.
+§ 8 Abs. 1, i.
+§ 9 Abs. 1
 
 Änderung
 Erstfassung
@@ -1861,6 +2066,22 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+geändert
+aufgehoben
+geändert
+Titel geändert
+eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
 
 Fundstelle G
 G 2016 42
@@ -1907,3 +2128,81 @@ G 2017-111
 G 2017-111
 G 2017-111
 G 2017-111
+G 2021-042
+G 2021-042
+G 2021-042
+G 2021-042
+G 2021-042
+G 2021-042
+G 2021-042
+G 2021-042
+G 2021-042
+G 2021-042
+G 2021-042
+G 2021-042
+G 2021-042
+G 2021-042
+G 2021-042
+G 2021-042
+
+Nr. 327
+Beschlussdatum
+15.06.2021
+15.06.2021
+15.06.2021
+15.06.2021
+15.06.2021
+15.06.2021
+15.06.2021
+15.06.2021
+15.06.2021
+15.06.2021
+
+29
+Inkrafttreten
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+
+Element
+§ 11 Abs. 2
+§ 13a
+§ 17 Abs. 2
+§ 17 Abs. 3
+§ 68 Abs. 1
+§ 69 Abs. 2
+§ 79 Abs. 1, j.
+§ 79 Abs. 2
+§ 84 Abs. 2
+§ 93 Abs. 1
+
+Änderung
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+
+Fundstelle G
+G 2021-042
+G 2021-042
+G 2021-042
+G 2021-042
+G 2021-042
+G 2021-042
+G 2021-042
+G 2021-042
+G 2021-042
+G 2021-042
