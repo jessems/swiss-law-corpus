@@ -4,8 +4,8 @@ sr: "0.632.316.821"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/605"
 title: "Freihandelsabkommen vom 17. Dezember 2009 zwischen den EFTA-Staaten und der Republik Serbien (mit Anhängen, Prot. und Erkl.)"
 lang: "de"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/605/20200101/de/xml/fedlex-data-admin-ch-eli-cc-2010-605-20200101-de-xml-1.xml"
+version: "2021-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/605/20210701/de/xml/fedlex-data-admin-ch-eli-cc-2010-605-20210701-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Abgeschlossen in Genf am 17. Dezember 2009 <br>Von der Bundesversammlung genehmi
 
 Schweizerische Ratifikationsurkunde hinterlegt am 15. April 2010 <br>Für die Schweiz in Kraft getreten am 1. Oktober 2010
 
-(Stand am 1. Januar 2020)
+(Stand am 1. Juli 2021)
 
 *Präambel*[^2]
 
@@ -695,7 +695,8 @@ Art. 55 Depositar
 |  | Appendix 4A to Protocol B – Text of the invoice declaration |
 |  | Appendix 4B to Protocol B – Text of the invoice declaration EUR-MED |
 |  | Appendix 5 to Protocol B – List of countries or territories participating in the Euro-Mediterranean Partnership based on the Barcelona Declaration |
-| ***Joint Commi******t******tee Decisions*** |  |
+| ***Joint Committee Decisions*** |  |
+| No 2-18 | Amending Annex IV |
 | No 1-18 | Amending Protocol B |
 | No 1-12 | Rules of Procedure |
 
@@ -733,4 +734,4 @@ Art. 55 Depositar
 [^32]: Verweis gemäss Art. 4 des Prot. vom 20. Mai 2015, von der BVers genehmigt am 17. März 2016 und in Kraft für die Schweiz seit 1. Febr. 2017 (AS 2017 455 453; BBl 2016 951).
 [^33]: Für den Zweck dieses Kapitels werden die Begriffe «Vertragspartei» und «Streitpartei» unabhängig davon verwendet, ob zwei oder mehr Vertragsparteien an einer Streitigkeit beteiligt sind.
 [^34]: SR 0.632.20, Anhang 2
-[^35]: Diese Dokumente sind in der AS nicht veröffentlicht (AS 2019 5057). Sie sind nur in englischer Originalsprache verfügbar und können eingesehen werden auf der Internetseite der EFTA unter folgender Adresse: http://www.efta.int/free-trade/free-trade-agreements/serbia/
+[^35]: Diese Dokumente sind in der AS nicht veröffentlicht (AS 2019 5057; 2021 335). Sie sind nur in englischer Originalsprache verfügbar und können eingesehen werden auf der Internetseite der EFTA unter folgender Adresse: www.efta.int/free-trade/free-trade-agreements/serbia/
