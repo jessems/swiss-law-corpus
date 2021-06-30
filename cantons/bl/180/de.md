@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "180"
 title: "Gesetz über die Organisation und die Verwaltung der Gemeinden"
 lang: "de"
-version: "2018-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/180/versions/2059/show_as_json"
+version: "2021-07-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/180/versions/2990/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2956"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Organisation und die Verwaltung der Gemeinden
 
 (Gemeindegesetz)
 
-Vom 28.05.1970 (Stand 01.01.2018)
+Vom 28.05.1970 (Stand 01.07.2021)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -583,7 +583,7 @@ beschliesst:[^2]
 - 5. \* …
 - 6. \* …
 
-<sup>2</sup> Die Gemeinden können nach Massgabe des Polizeigesetzes[^9] Übertretungen von Strassenverkehrsvorschriften im Ordnungsbussenverfahren ahnden. \*
+<sup>2</sup> Die Gemeinden können nach Massgabe des Polizeigesetzes[^9] Übertretungen von Vorschriften im Ordnungsbussenverfahren ahnden. \*
 
 <sup>3</sup> Die Gemeinden können nach Massgabe des Polizeigesetzes eine Gemeindepolizei führen. \*
 
@@ -591,8 +591,10 @@ beschliesst:[^2]
 
 ###### § 44 Öffentliche Ordnung \*
 
-<sup>1</sup> Die Gemeinde schützt die Einwohnerinnen und Einwohner vor Personen, die unangemessen lärmen, sich anstössig benehmen, Unfug treiben, streiten oder in anderer Weise die öffentliche Ordnung stören. \*
+<sup>1</sup> Die Gemeinde: \*
 
+- a. \* schützt die Einwohnerinnen und Einwohner vor Personen, die unangemessen lärmen, sich anstössig benehmen, Unfug treiben, streiten oder in anderer Weise die öffentliche Ordnung stören;
+- b. \* sorgt für die Beseitigung von toten und entlaufenen Tieren auf Strassen (ohne Hochleistungsstrassen).
 - 1. \* …
 - 2. \* …
 - 3. \* …
@@ -2186,7 +2188,7 @@ GS 24.293
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/3925)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/9024)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -2760,6 +2762,11 @@ GS 24.293
 | 28.09.2017 | 01.01.2018 | § 2 Abs. 2 | eingefügt | GS 2017.083 |
 | 28.09.2017 | 01.01.2018 | § 168 Abs. 2 | eingefügt | GS 2017.083 |
 | 28.09.2017 | 01.01.2018 | Anhang 1 | Inhalt geändert | GS 2017.083 |
+| 28.01.2021 | 01.07.2021 | § 42 Abs. 2 | geändert | GS 2021.043 |
+| 28.01.2021 | 01.07.2021 | § 44 Abs. 1 | geändert | GS 2021.043 |
+| 28.01.2021 | 01.07.2021 | § 44 Abs. 1, Bst. a. | eingefügt | GS 2021.043 |
+| 28.01.2021 | 01.07.2021 | § 44 Abs. 1, Bst. b. | eingefügt | GS 2021.043 |
+| 28.01.2021 | 01.07.2021 | Anhang 1 | Inhalt geändert | GS 2021.043 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -2870,12 +2877,16 @@ GS 24.293
 | § 42 Abs. 1, Bst. 6. | 16.01.2014 | 01.01.2015 | aufgehoben | GS 2014.045 |
 | § 42 Abs. 2 | 28.11.1996 | 01.01.1998 | geändert | GS 32.793 |
 | § 42 Abs. 2 | 16.01.2014 | 01.01.2015 | geändert | GS 2014.045 |
+| § 42 Abs. 2 | 28.01.2021 | 01.07.2021 | geändert | GS 2021.043 |
 | § 42 Abs. 3 | 16.01.2014 | 01.01.2015 | eingefügt | GS 2014.045 |
 | § 43 | 16.01.2014 | 01.01.2015 | aufgehoben | GS 2014.045 |
 | § 43 Abs. 1 | 28.11.1996 | 01.01.1998 | geändert | GS 32.793 |
 | § 44 | 28.11.1996 | 01.01.1998 | Titel geändert | GS 32.793 |
 | § 44 | 16.01.2014 | 01.01.2015 | Titel geändert | GS 2014.045 |
 | § 44 Abs. 1 | 16.01.2014 | 01.01.2015 | geändert | GS 2014.045 |
+| § 44 Abs. 1 | 28.01.2021 | 01.07.2021 | geändert | GS 2021.043 |
+| § 44 Abs. 1, Bst. a. | 28.01.2021 | 01.07.2021 | eingefügt | GS 2021.043 |
+| § 44 Abs. 1, Bst. b. | 28.01.2021 | 01.07.2021 | eingefügt | GS 2021.043 |
 | § 44 Abs. 1, Bst. 1. | 16.01.2014 | 01.01.2015 | aufgehoben | GS 2014.045 |
 | § 44 Abs. 1, Bst. 2. | 16.01.2014 | 01.01.2015 | aufgehoben | GS 2014.045 |
 | § 44 Abs. 1, Bst. 3. | 16.01.2014 | 01.01.2015 | aufgehoben | GS 2014.045 |
@@ -3333,6 +3344,7 @@ GS 24.293
 | Anhang 1 | 23.10.2014 | 01.07.2015 | Inhalt geändert | GS 2015.038 |
 | Anhang 1 | 01.06.2017 | 01.01.2018 | Inhalt geändert | GS 2017.041 |
 | Anhang 1 | 28.09.2017 | 01.01.2018 | Inhalt geändert | GS 2017.083 |
+| Anhang 1 | 28.01.2021 | 01.07.2021 | Inhalt geändert | GS 2021.043 |
 
 [^1]: GS 29.276, SGS 100
 [^2]: In der Volksabstimmung vom 27. September 1970 angenommen.
@@ -3342,7 +3354,7 @@ GS 24.293
 [^6]: GS 36.0732, SGS 105
 [^7]: SR 312.0
 [^8]: GS 36.0153, SGS 211
-[^9]: GS 32.778, SGS 700
+[^9]: SGS 700
 [^10]: SR 311.0
 [^11]: GS 32.778, SGS 700
 [^12]: SR 514.54
