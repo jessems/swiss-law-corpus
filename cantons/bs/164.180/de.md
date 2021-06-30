@@ -3,182 +3,153 @@ jurisdiction: "BS"
 number: "164.180"
 title: "Verordnung betreffend Wahl und Organisation der Begutachtungskommission"
 lang: "de"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/186050/de"
+version: "2021-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/164.180/versions/5277/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3497"
-format: "pdf"
+format: "lexwork"
 ---
 
 164.180
 
-Begutachtungskommission: V
+Verordnung betreffend Wahl und Organisation der Begutachtungskommission \*
 
-Verordnung betreffend Wahl und Organisation der
-Begutachtungskommission
-1)
+(BKV)
 
-Vom 12. Dezember 1996 (Stand 1. Juli 2009)
+Vom 12. Dezember 1996 (Stand 1. Juli 2021)
+
 Der Regierungsrat des Kantons Basel-Stadt
-erlässt, gestützt auf § 22 des Beamtengesetzes vom 25. April 1968 2) und §§ 6 und 7 des Lohngesetzes vom 18. Januar 1995 3), folgende Verordnung:
 
-I.
-§ 1 4)
+erlässt, gestützt auf § 22 des Beamtengesetzes vom 25. April 1968[^1] und §§ 6 und 7 des Lohngesetzes vom 18. Januar 1995[^2], folgende Verordnung:
 
-Zusammensetzung der Begutachtungskommission
+# I.
 
-Die Begutachtungskommission ist eine vom Regierungsrat eingesetzte sozialpartnerschaftliche Kommission. Sie besteht aus einem Präsidenten bzw. einer Präsidentin sowie drei Vertreterinnen und Vertretern des Arbeitgebers und drei Vertreterinnen und Vertretern der Arbeitnehmerschaft.
-2
-Der Präsident bzw. die Präsidentin soll eine möglichst unabhängige Persönlichkeit sein. Er bzw. sie
-wird vom Regierungsrat in Absprache mit der Arbeitsgemeinschaft der baselstädtischen Staatspersonalverbände (AGSt) ernannt.
-3
-Sämtliche Mitglieder, die Vertreterinnen und Vertreter der Arbeitnehmerschaft auf Antrag der AGSt,
-werden vom Regierungsrat gewählt.
-4
-Die Amtsdauer beträgt für sämtliche Mitglieder vier Jahre. Die Wiederwahl ist möglich. Die Wahlen
-finden jeweils nach den Regierungsratswahlen statt. Mitglieder, die während der Amtsdauer aus der
-Kommission ausscheiden, sind zu ersetzen.
-1
+###### § 1 \* Zusammensetzung der Begutachtungskommission
 
-§ 2
+<sup>1</sup> Die Begutachtungskommission ist eine vom Regierungsrat eingesetzte sozialpartnerschaftliche Kommission. Sie besteht aus einer Präsidentin oder einem Präsidenten sowie vier Vertreterinnen und Vertretern des Arbeitgebers und vier Vertreterinnen und Vertretern der Arbeitnehmerschaft. \*
 
-Auftrag
+<sup>2</sup> Die Präsidentin oder der Präsident soll eine möglichst unabhängige Persönlichkeit sein. Sie oder er wird vom Regierungsrat in Absprache mit der Arbeitsgemeinschaft der baselstädtischen Staatspersonalverbände (AGSt) ernannt. \*
 
-Die Begutachtungskommission hat den Auftrag, den Regierungsrat bei der Anwendung des Lohngesetzes und dessen Ausführungsbestimmungen zu beraten.
-1
+<sup>3</sup> Sämtliche Mitglieder, die Vertreterinnen und Vertreter der Arbeitnehmerschaft auf Antrag der AGSt, werden vom Regierungsrat gewählt.
 
-§ 3 5)
+<sup>4</sup> Die Amtsdauer beträgt für sämtliche Mitglieder vier Jahre. Die Wiederwahl ist möglich. Die Wahlen finden jeweils nach den Regierungsratswahlen statt. Mitglieder, die während der Amtsdauer aus der Kommission ausscheiden, sind zu ersetzen.
 
-Aufgaben und Kompetenzen
+###### § 2 Auftrag
 
-Die Begutachtungskommission nimmt zuhanden des Regierungsrates Stellung,
-– wenn bei der Einreihung neuer Stellen zwischen dem Antrag des Departementes, der Direktion bzw.
-des Gerichts und der Empfehlung der zuständigen Bewertungsgruppe oder Kadergruppe Uneinigkeit
-besteht,
+<sup>1</sup> Die Begutachtungskommission hat den Auftrag, den Regierungsrat bei der Anwendung des Lohngesetzes und dessen Ausführungsbestimmungen zu beraten.
+
+###### § 3 \* Aufgaben und Kompetenzen
+
+<sup>1</sup> Die Begutachtungskommission nimmt zuhanden des Regierungsrates Stellung,
+
+– wenn bei der Einreihung neuer Stellen zwischen dem Antrag des Departementes, der Direktion bzw. des Gerichts und der Empfehlung der zuständigen Bewertungsgruppe oder Kadergruppe Uneinigkeit besteht,
+
 – wenn gegen die Neueinreihung bestehender Stellen Einsprache erhoben wird,
+
 – wenn gegen die Einreihung einer neuen Stelle gemäss § 6 Lohngesetz Einsprache erhoben wird, sofern die vorgesehene Lohnklasse bei Abschluss des Arbeitsvertrages noch nicht festgestanden hat,
-– wenn eine abweichende Regelung über die Ablieferung von Nebeneinkünften gemäss § 20 des
-Lohngesetzes beantragt wird,
-– wenn der Regierungsrat über die Ablehnung der Durchführung eines Neubewertungsverfahrens zu
-entscheiden hat.
-1
 
-1)
-2)
-3)
-4)
-5)
+– wenn eine abweichende Regelung über die Ablieferung von Nebeneinkünften gemäss § 20 des Lohngesetzes beantragt wird,
 
-Titel in der Fassung des RRB vom 5. 5. 2009 (wirksam seit 1. 7. 2009).
-Das Beamtengesetz wurde aufgehoben. Gültigkeit hat jetzt das Personalgesetz vom 17. 11. 1999 (SG 162.100).
-SG 164.100.
-§ 1 in der Fassung des RRB vom 5. 5. 2009 (wirksam seit 1. 7. 2009).
-§ 3 in der Fassung des RRB vom 18. 12. 2001 (wirksam seit 23. 12. 2001).
+– wenn der Regierungsrat über die Ablehnung der Durchführung eines Neubewertungsverfahrens zu entscheiden hat.
 
-1
+###### § 4 \*
 
-Begutachtungskommission: V
+<sup>1</sup> HR Basel-Stadt (HR BS)[^3] unterbreitet Weiterentwicklungen der Modellumschreibungen der Begutachtungskommission zur Stellungnahme. Diese nimmt in einem Bericht an den Regierungsrat Stellung.
 
-164.180
+###### § 5 \*
 
-§ 4 6)
-HR Basel-Stadt (HR BS) 7) unterbreitet Weiterentwicklungen der Modellumschreibungen der Begutachtungskommission zur Stellungnahme. Diese nimmt in einem Bericht an den Regierungsrat Stellung.
-1
+<sup>1</sup> Die Begutachtungskommission behandelt alle Geschäfte, die der Regierungsrat oder HR BS[^4] ihr zuweisen.
 
-§ 5 8)
-Die Begutachtungskommission behandelt alle Geschäfte, die der Regierungsrat oder HR BS 9) ihr zuweisen.
-1
+###### § 5a \* Vizepräsidium
 
-II. Organisation
-§ 6
+<sup>1</sup> Von der Begutachtungskommission wird eine Vertreterin oder ein Vertreter der Arbeitnehmerschaft zur Vizepräsidentin oder zum Vizepräsidenten gewählt.
 
-Verhandlungsfähigkeit
+<sup>2</sup> Bei Abwesenheit der Präsidentin oder des Präsidenten übernimmt die Vizepräsidentin oder der Vizepräsident die Funktion der Präsidentin bzw. des Präsidenten.
 
-Die Begutachtungskommission ist verhandlungs- und beschlussfähig, wenn neben dem Präsidenten
-bzw. der Präsidentin mindestens vier Mitglieder anwesend sind. Die paritätische Zusammensetzung
-muss an jeder Sitzung gewährleistet sein. 10)
-2
-Stimmberechtigt sind alle sieben Mitglieder der Begutachtungskommission. Bei Stimmengleichheit
-hat der Präsident bzw. die Präsidentin den Stichentscheid.
-3
-Die Verhandlungen und Beschlüsse der Begutachtungskommission sind vertraulich.
-1
+# II. Organisation
 
-§ 7 11)
+###### § 6 Verhandlungsfähigkeit
 
-Entscheidungsgrundlagen
+<sup>1</sup> Die Begutachtungskommission ist verhandlungs- und beschlussfähig, wenn neben der Präsidentin oder dem Präsidenten mindestens vier Mitglieder anwesend sind. Die paritätische Zusammensetzung muss an jeder Sitzung gewährleistet sein. \*
 
-Zu den Geschäften der Begutachtungskommission stellt HR BS 12) die Entscheidunterlagen zusammen.
-1
+<sup>2</sup> Stimmberechtigt sind alle neun Mitglieder der Begutachtungskommission. Bei Stimmengleichheit hat die Präsidentin oder der Präsident bzw. bei deren oder dessen Abwesenheit die Vizepräsidentin oder der Vizepräsident den Stichentscheid. \*
 
-§ 8 13)
-Die Begutachtungskommission ist berechtigt, alle erforderlichen Informationen durch HR BS 14) oder
-direkt zu beschaffen. Insbesondere kann sie Sachverständige beiziehen, eine vorgesetzte Person anhören oder die betroffene Person befragen.
-1
+<sup>3</sup> Die Verhandlungen und Beschlüsse der Begutachtungskommission sind vertraulich.
 
-§ 9
+###### § 7 \* Entscheidungsgrundlagen
 
-Protokoll und Erwägungen
+<sup>1</sup> Zu den Geschäften der Begutachtungskommission stellt HR BS[^5] die Entscheidunterlagen zusammen.
 
-Über jede Sitzung ist ein Protokoll zu führen, welches die Abstimmungsergebnisse enthält.
-Das Sekretariat verfasst die schriftlichen Stellungnahmen der Begutachtungskommission zuhanden
-des Regierungsrates. Die Stellungnahmen sind von der Begutachtungskommission zu genehmigen. 15)
-1
-2
+###### § 8 \*
 
-§ 10 16)
-1
+<sup>1</sup> Die Begutachtungskommission ist berechtigt, alle erforderlichen Informationen durch HR BS[^6] oder direkt zu beschaffen. Insbesondere kann sie Sachverständige beiziehen, eine vorgesetzte Person anhören oder die betroffene Person befragen.
 
-Sekretariat
+###### § 9 Protokoll und Erwägungen
 
-HR BS 17) führt das Sekretariat der Begutachtungskommission.
+<sup>1</sup> Über jede Sitzung ist ein Protokoll zu führen, welches die Abstimmungsergebnisse enthält.
 
-6)
-7)
-8)
-9)
-10)
-11)
-12)
-13)
-14)
-15)
-16)
-17)
+<sup>2</sup> Das Sekretariat verfasst die schriftlichen Stellungnahmen der Begutachtungskommission zuhanden des Regierungsrates. Die Stellungnahmen sind von der Begutachtungskommission zu genehmigen. \*
 
-§ 4 in der Fassung des RRB vom 18. 12. 2001 (wirksam seit 23. 12. 2001).
-Die Bezeichnung der Verwaltungseinheit wurde gemäss § 7 Abs. 3 des Publikationsgesetzes vom 19. Oktober 2016 angepasst; RRB vom 16. 10.
-2018.
-§ 5 in der Fassung des RRB vom 18. 12. 2001 (wirksam seit 23. 12. 2001).
-Die Bezeichnung der Verwaltungseinheit wurde gemäss § 7 Abs. 3 des Publikationsgesetzes vom 19. Oktober 2016 angepasst; RRB vom 16. 10.
-2018.
-§ 6 Abs. 1 in der Fassung des RRB vom 18. 12. 2001 (wirksam seit 23. 12. 2001).
-§ 7 in der Fassung des RRB vom 18. 12. 2001 (wirksam seit 23. 12. 2001).
-Die Bezeichnung der Verwaltungseinheit wurde gemäss § 7 Abs. 3 des Publikationsgesetzes vom 19. Oktober 2016 angepasst; RRB vom 16. 10.
-2018.
-§ 8 in der Fassung des RRB vom 18. 12. 2001 (wirksam seit 23. 12. 2001).
-Die Bezeichnung der Verwaltungseinheit wurde gemäss § 7 Abs. 3 des Publikationsgesetzes vom 19. Oktober 2016 angepasst; RRB vom 16. 10.
-2018.
-§ 9 Abs. 2 in der Fassung des RRB vom 18. 12. 2001 (wirksam seit 23. 12. 2001).
-§ 10 in der Fassung des RRB vom 18. 12. 2001 (wirksam seit 23. 12. 2001).
-Die Bezeichnung der Verwaltungseinheit wurde gemäss § 7 Abs. 3 des Publikationsgesetzes vom 19. Oktober 2016 angepasst; RRB vom 16. 10.
-2018.
+###### § 10 \* Sekretariat
 
-2
+<sup>1</sup> HR BS[^7] führt das Sekretariat der Begutachtungskommission.
 
-Begutachtungskommission: V
+# III. Schlussbestimmungen[^8]
 
-164.180
+###### § 11 \*
 
-III. Schlussbestimmungen 18)
-§ 11 19)
-§ 12 20)
+###### § 12 \*
 
-18)
-19)
-20)
+KB 21.12.1996
 
-Verordnung wirksam seit 22. 12. 1996.
-§ 11 aufgehoben durch RRB vom 5. 5. 2009 (wirksam seit 1. 7. 2009).
-§ 12 aufgehoben durch RRB vom 5. 5. 2009 (wirksam seit 1. 7. 2009).
+# Änderungstabelle - Nach Beschluss
 
-3
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 12.12.1996 | 22.12.1996 | Erlass | Erstfassung | KB 21.12.1996 |
+| 18.12.2001 | 23.12.2001 | § 3 | totalrevidiert | - |
+| 18.12.2001 | 23.12.2001 | § 4 | totalrevidiert | - |
+| 18.12.2001 | 23.12.2001 | § 5 | totalrevidiert | - |
+| 18.12.2001 | 23.12.2001 | § 7 | totalrevidiert | - |
+| 18.12.2001 | 23.12.2001 | § 8 | totalrevidiert | - |
+| 18.12.2001 | 23.12.2001 | § 9 Abs. 2 | geändert | - |
+| 18.12.2001 | 23.12.2001 | § 10 | totalrevidiert | - |
+| 05.05.2009 | 01.07.2009 | § 1 | totalrevidiert | - |
+| 05.05.2009 | 01.07.2009 | § 11 | aufgehoben | - |
+| 05.05.2009 | 01.07.2009 | § 12 | aufgehoben | - |
+| 27.04.2021 | 01.07.2021 | Erlasstitel | geändert | KB 05.05.2021 |
+| 27.04.2021 | 01.07.2021 | § 1 Abs. 1 | geändert | KB 05.05.2021 |
+| 27.04.2021 | 01.07.2021 | § 1 Abs. 2 | geändert | KB 05.05.2021 |
+| 27.04.2021 | 01.07.2021 | § 5a | eingefügt | KB 05.05.2021 |
+| 27.04.2021 | 01.07.2021 | § 6 Abs. 1 | geändert | KB 05.05.2021 |
+| 27.04.2021 | 01.07.2021 | § 6 Abs. 2 | geändert | KB 05.05.2021 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 12.12.1996 | 22.12.1996 | Erstfassung | KB 21.12.1996 |
+| Erlasstitel | 27.04.2021 | 01.07.2021 | geändert | KB 05.05.2021 |
+| § 1 | 05.05.2009 | 01.07.2009 | totalrevidiert | - |
+| § 1 Abs. 1 | 27.04.2021 | 01.07.2021 | geändert | KB 05.05.2021 |
+| § 1 Abs. 2 | 27.04.2021 | 01.07.2021 | geändert | KB 05.05.2021 |
+| § 3 | 18.12.2001 | 23.12.2001 | totalrevidiert | - |
+| § 4 | 18.12.2001 | 23.12.2001 | totalrevidiert | - |
+| § 5 | 18.12.2001 | 23.12.2001 | totalrevidiert | - |
+| § 5a | 27.04.2021 | 01.07.2021 | eingefügt | KB 05.05.2021 |
+| § 6 Abs. 1 | 27.04.2021 | 01.07.2021 | geändert | KB 05.05.2021 |
+| § 6 Abs. 2 | 27.04.2021 | 01.07.2021 | geändert | KB 05.05.2021 |
+| § 7 | 18.12.2001 | 23.12.2001 | totalrevidiert | - |
+| § 8 | 18.12.2001 | 23.12.2001 | totalrevidiert | - |
+| § 9 Abs. 2 | 18.12.2001 | 23.12.2001 | geändert | - |
+| § 10 | 18.12.2001 | 23.12.2001 | totalrevidiert | - |
+| § 11 | 05.05.2009 | 01.07.2009 | aufgehoben | - |
+| § 12 | 05.05.2009 | 01.07.2009 | aufgehoben | - |
+
+[^1]: Das Beamtengesetz wurde aufgehoben. Gültigkeit hat jetzt das Personalgesetz vom 17. 11. 1999 SG 162.100
+[^2]: SG 164.100
+[^3]: Die Bezeichnung der Verwaltungseinheit wurde gemäss § 7 Abs. 3 des Publikationsgesetzes vom 19. Oktober 2016 angepasst; RRB vom 16. 10. 2018.
+[^4]: Die Bezeichnung der Verwaltungseinheit wurde gemäss § 7 Abs. 3 des Publikationsgesetzes vom 19. Oktober 2016 angepasst; RRB vom 16. 10. 2018.
+[^5]: Die Bezeichnung der Verwaltungseinheit wurde gemäss § 7 Abs. 3 des Publikationsgesetzes vom 19. Oktober 2016 angepasst; RRB vom 16. 10. 2018.
+[^6]: Die Bezeichnung der Verwaltungseinheit wurde gemäss § 7 Abs. 3 des Publikationsgesetzes vom 19. Oktober 2016 angepasst; RRB vom 16. 10. 2018.
+[^7]: Die Bezeichnung der Verwaltungseinheit wurde gemäss § 7 Abs. 3 des Publikationsgesetzes vom 19. Oktober 2016 angepasst; RRB vom 16. 10. 2018.
+[^8]: Verordnung wirksam seit 22. 12. 1996.
