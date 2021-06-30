@@ -1,18 +1,18 @@
 ---
 jurisdiction: "FR"
 number: "922.111"
-title: "Verordnung ILFD über die Planung der Jagdsaison 2020"
+title: "Verordnung ILFD über die Planung der Jagd für die Saison 2021"
 lang: "de"
-version: "2020-07-01"
-source: "https://www.lexfind.ch/tolv/189157/de"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/207529/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6648"
 format: "pdf"
 ---
 
 922.111
-Verordnung ILFD über die Planung der Jagdsaison 2020
-(PlanV 2020)
-vom 26.06.2020 (Fassung in Kraft getreten am 01.07.2020)
+Verordnung ILFD über die Planung der Jagd für die Saison
+2021 (PlanV 2021)
+vom 25.06.2021 (Fassung in Kraft getreten am 01.07.2021)
 
 Die Direktion der Institutionen und der Land- und Forstwirtschaft
 gestützt auf das Bundesgesetz vom 20. Juni 1986 über die Jagd und den
@@ -37,13 +37,13 @@ Planung der Jagd
 Art. 1
 1
 Diese Verordnung hat zum Zweck, Kontingente für bestimmte Tierarten
-festzulegen und besondere Vorschriften für die Jagdsaison 2020 zu erlassen.
+festzulegen und besondere Vorschriften für die Jagdsaison 2021 zu erlassen.
 
 1
 
 922.111
 
-Planung der Jagdsaison 2020 – V
+Planung der Jagdsaison 2021 – V
 
 2
 
@@ -65,153 +65,149 @@ Fr. 150.–
 Art. 3
 Rückzahlung
 1
-Wurde ein Gämskitz erlegt, so zahlt das Oberamt, welches das Patent ausgestellt hat, nach Vorweisung einer Bescheinigung der Wildhüterin-Fischereiaufseherin oder des Wildhüters-Fischereiaufsehers einen Betrag von 70 Franken zurück. Wurde der Preiszuschlag nach Artikel 22 Abs. 3 JaG angewendet, so beträgt die Rückerstattung 210 Franken.
-2
-Wurde anstelle einer Geiss ein Gämskitz erlegt, so zahlt das Oberamt, welches das Patent ausgestellt hat, nach Vorweisung einer Bescheinigung der
+Wurde anstelle eines Jährlings ein Gämskitz erlegt, so zahlt das Oberamt,
+welches das Patent ausgestellt hat, nach Vorweisung einer Bescheinigung der
 Wildhüterin-Fischereiaufseherin oder des Wildhüters-Fischereiaufsehers
-einen Betrag von 170 Franken zurück. Wurde der Preiszuschlag nach Artikel
-22 Abs. 3 JaG angewendet, so beträgt die Rückerstattung 510 Franken.
+einen Betrag von 70 Franken zurück. Wurde der Preiszuschlag nach Artikel
+22 Abs. 3 JaG angewendet, so beträgt die Rückerstattung 210 Franken.
+2
+Wurde anstelle eines Bocks oder einer Geiss ein Gämskitz erlegt, so zahlt
+das Oberamt, welches das Patent ausgestellt hat, nach Vorweisung einer Bescheinigung der Wildhüterin-Fischereiaufseherin oder des WildhütersFischereiaufsehers einen Betrag von 170 Franken zurück. Wurde der Preiszuschlag nach Artikel 22 Abs. 3 JaG angewendet, so beträgt die Rückerstattung
+510 Franken.
+3
 Hat die Jägerin oder der Jäger am Ende der Jagdsaison keine Gämse erlegt,
 so zahlt das Oberamt, welches das Patent ausgestellt hat, nach Vorweisung
 einer Bescheinigung der Wildhüterin-Fischereiaufseherin oder des Wildhüters-Fischereiaufsehers die Hälfte des für das Patent entrichteten Preises zurück.
 4
 Das Gesuch um die Rückerstattung nach den Absätzen 1–3 muss bis
-1. März 2021 beim Oberamt eingereicht werden, welches das Patent ausgestellt hat.
+1. März 2022 beim Oberamt eingereicht werden, welches das Patent ausgestellt hat.
 5
 Wurde ein Tier während der Jagd nachweislich von einer Jägerin oder einem Jäger verletzt, so kann die Bescheinigung nach Absatz 3 nicht ausgestellt werden.
 6
 Die Rückzahlung für eine erlegte erwachsene Gämse, die weniger als 16 kg
 wiegt, wird in Artikel 21 Abs. 3 JaV geregelt.
-7
 Im Falle eines irrtümlichen Abschusses wird der Inhaberin oder dem Inhaber des Jagdpatents keine Rückzahlung geschuldet.
-3
+7
 
 2
 
 922.111
 
-Planung der Jagdsaison 2020 – V
+Planung der Jagdsaison 2021 – V
 
 Art. 4
-Irrtümlich erlegte Tiere (Art. 59 und 60 JaV)
-1
-Im Falle eines irrtümlichen Abschusses einer Gämse, die nicht mit dem in
-der Auslosung (Art. 5 Abs. 2) zugeteilten Geschlecht oder der zugeteilten
-Kategorie übereinstimmt, wird die Trophäe beschlagnahmt.
-Art. 5
 Jagdsaison und Teilnahme (Art. 59 und 60 JaV)
 1
-Die Jagd auf die Gämse ist vom 21. September bis am 3. Oktober 2020 sowie an drei zusätzlichen Samstagen (19. September, 10. Oktober und 17. Oktober 2020) erlaubt (Art. 59 JaV).
+Die Jagd auf die Gämse ist vom 20. September bis am 2. Oktober 2021 sowie an drei zusätzlichen Samstagen (18. September, 9. Oktober und 16. Oktober 2021) erlaubt (Art. 59 JaV).
 2
 Das Amt für Wald und Natur (das Amt) bestimmt durch Auslosung die Jägerinnen und Jäger, die an der Jagd auf die Gämse teilnehmen dürfen (Patent
 A). Das Verfahren zur Bestimmung der Jägerinnen und Jäger, die an der
 Spezialjagd nach Artikel 60 JaV teilnehmen dürfen, wird angewendet.
 3
 Der Zeitraum für die Spezialjagd auf die Gämse und das Bezeichnungsverfahren der Teilnehmerinnen und Teilnehmer werden in Artikel 60 JaV festgelegt.
-Art. 6
+4
+Ein Austausch von Kontrollmarken kann nur zwischen Jägerinnen und Jägern erfolgen, die ausgelost wurden. Dieser Austausch muss dem Amt mit
+dem Online-Formular bis spätestens am 20. August 2021 mitgeteilt werden.
+Art. 5
 Abschussquoten
 1
-Die Abschussquoten werden nach Bewirtschaftungsräumen (BWR, Art. 15)
-unter Berücksichtigung der Zählungen, aber auch der Sozialstruktur und des
-Alters des Bestandes festgelegt.
+Die Abschussquoten werden nach Bewirtschaftungsräumen (BWR, Art. 62
+JaV) festgelegt.
 2
 Im BWR 1 gelten folgende Kontingente:
-a) In den für die Jagd offenen Gebieten: 78 Tiere, d. h. 26 Böcke, 26 Geissen und 26 Jungtiere (Kitze und Jährlinge);
+a) In den für die Jagd offenen Gebieten: 63 Tiere, d. h. 21 Böcke, 21 Geissen und 21 Jungtiere (Kitze und Jährlinge);
 b) Kantonales Wildschutzgebiet Raveires (Spezialjagd): 9 Tiere, d. h.
 3 Böcke, 3 Geissen und 3 Jungtiere (Kitze und Jährlinge);
 c) Kantonales Wildschutzgebiet Dents-Vertes (Spezialjagd): 9 Tiere, d. h.
 3 Böcke, 3 Geissen und 3 Jungtiere (Kitze und Jährlinge);
-d) Kantonales Wildschutzgebiet Weisse Fluh–Hohberg (Spezialjagd):
-0 Tiere, d. h. 0 Böcke, 0 Geissen und 0 Jungtiere (Kitze und Jährlinge);
-e) Kantonales Wildschutzgebiet Breccaschlund (Spezialjagd): 6 Tiere,
-d. h. 2 Böcke, 2 Geissen und 2 Jungtiere (Kitze und Jährlinge).
+d) Kantonales Wildschutzgebiet Breccaschlund (Spezialjagd): 3 Tiere,
+d. h. 1 Bock, 1 Geiss und 1 Jungtier (Kitze und Jährlinge).
 3
 Im BWR 2 gelten folgende Kontingente:
 a) In den für die Jagd offenen Gebieten: 69 Tiere, d. h. 23 Böcke, 23 Geissen und 23 Jungtiere (Kitze und Jährlinge);
 b) Kantonales Wildschutzgebiet Dent-du-Chamois (Spezialjagd): 12 Tiere,
 d. h. 4 Böcke, 4 Geissen und 4 Jungtiere (Kitze und Jährlinge).
+4
+Im BWR 3 gelten folgende Kontingente:
+a) In den für die Jagd offenen Gebieten: 27 Tiere, d. h. 9 Böcke, 9 Geissen
+und 9 Jungtiere (Kitze und Jährlinge).
+5
+Im BWR 4 ist die Jagd auf die Gämse nicht gestattet.
 
 3
 
 922.111
 
-Planung der Jagdsaison 2020 – V
+Planung der Jagdsaison 2021 – V
 
-Im BWR 3 gelten folgende Kontingente:
-a) In den für die Jagd offenen Gebieten: 24 Tiere, d. h. 8 Böcke, 8 Geissen
-und 8 Jungtiere (Kitze und Jährlinge);
-5
-Im BWR 4 ist die Jagd auf die Gämse nicht gestattet.
-6
 Im BWR 5 gelten folgende Kontingente:
-a) Surpierre: 3 Tiere, d. h. 1 Bock, 1 Geiss und 1 Jungtier (Kitz oder Jährling);
+a) Surpierre: 4 Tiere, d. h. 1 Bock, 1 Geiss und 2 Jungtiere (Kitze und
+Jährlinge).
 7
 Im BWR 6 gelten folgende Kontingente:
-a) Kantonales Wildschutzgebiet Petite-Sarine: 6 Tiere, d. h. 2 Böcke,
-2 Geissen und 2 Jungtiere (Kitze und Jährlinge).
+a) Kantonales Wildschutzgebiet Petite-Sarine: 7 Tiere, d. h. 2 Böcke,
+2 Geissen und 3 Jungtiere (Kitze und Jährlinge).
 8
 In den BWR 1, 2 und 3 sind nur die Gebirgssektoren (Gebirgsregionen) offen für die Jagd auf die Gämse.
-4
+6
 
-Art. 7
+Art. 6
 Kontrollposten und Zeiten (Art. 77 JaV)
 1
 Die erlegten Gämsen können an folgenden Kontrollposten, Daten und Uhrzeiten gezeigt werden:
-a) Friesmattli, Zollhaus, Depot Strassenwärter: am 19. September 2020
-und vom 21. bis 26. September 2020, von 20.00 bis 21.00 Uhr, nur nach
+a) Friesmattli, Zollhaus, Depot Strassenwärter: am 18. September 2021
+und vom 20. bis 25. September 2021, von 20.00 bis 21.00 Uhr, nur nach
 telefonischer Vereinbarung mit der Wildhüterin-Fischereiaufseherin
 oder dem Wildhüter-Fischereiaufseher der Region;
-b) Saussivue, Depot Strassenwärter, Gruyères: am 19. September 2020
-von 20.00 bis 21.00 Uhr, und vom 21. bis 26. September 2020 von
+b) Saussivue, Depot Strassenwärter, Gruyères: am 18. September 2021
+von 20.00 bis 21.00 Uhr, und vom 20. bis 25. September 2021 von
 13.00 bis 14.00 Uhr und von 20.00 bis 21.00 Uhr;
-c) Vaulruz, Depot Strassenwärter: am 19. September 2020 und vom
-21. bis 26. September 2020, von 20.00 bis 21.00 Uhr.
-Vom 28. September bis 3. Oktober 2020 sowie am 10. und 17. Oktober 2020:
+c) Vaulruz, Depot Strassenwärter: am 18. September 2021 und vom
+20. bis 25. September 2021, von 20.00 bis 21.00 Uhr.
+Vom 27. September bis 2. Oktober 2021 sowie am 9. und 16. Oktober 2021:
 nur nach telefonischer Vereinbarung mit der Wildhüterin-Fischereiaufseherin
 oder dem Wildhüter-Fischereiaufseher der Region.
 2
 Die Jägerinnen und Jäger, die bereits im Jagdgebiet von einer WildhüterinFischereiaufseherin oder einem Wildhüter-Fischereiaufseher kontrolliert wurden, müssen das Tier nicht auf einem Kontrollposten nach Absatz 1 zeigen.
-
-4
-
-922.111
-
-Planung der Jagdsaison 2020 – V
-
 3
 
 Jagd auf das Reh (Art. 61 JaV)
 
-Art. 8
+Art. 7
 Patent
 1
 Das Patent B berechtigt die Inhaberin oder den Inhaber, folgendes Wild zu
 erlegen:
 a) ein männliches Reh von 13 kg oder mehr, ein weibliches Reh von 13 kg
-oder mehr (mit Ausnahme der führenden Rehgeiss) und ein Reh mit einem Gewicht von weniger als 13 kg, wenn die Inhaberin oder der Inhaber für drei Rehe bezahlt hat; die Rehe von 13 kg oder mehr können
+oder mehr (mit Ausnahme der führenden Rehgeiss) und ein Reh mit einem Gewicht von weniger als 13 kg, wenn die Inhaberin oder der Inhaber 400 Franken bezahlt hat; die Rehe von 13 kg oder mehr können
 durch Rehe mit einem Gewicht von weniger als 13 kg ersetzt werden;
-b) ein männliches oder weibliches Reh von 13 kg oder mehr (mit Ausnahme der führenden Rehgeiss) und ein Reh mit einem Gewicht von weniger als 13 kg, wenn die Inhaberin oder der Inhaber lediglich für zwei
-Rehe bezahlt hat; das Reh von 13 kg oder mehr kann durch ein Reh mit
-einem Gewicht von weniger als 13 kg ersetzt werden;
+
+4
+
+922.111
+
+Planung der Jagdsaison 2021 – V
+
+b)
+
+ein männliches oder weibliches Reh von 13 kg oder mehr (mit Ausnahme der führenden Rehgeiss) und ein Reh mit einem Gewicht von weniger als 13 kg, wenn die Inhaberin oder der Inhaber 240 Franken bezahlt
+hat; das Reh von 13 kg oder mehr kann durch ein Reh mit einem
+Gewicht von weniger als 13 kg ersetzt werden;
 c) ein Reh beliebigen Alters und Gewichts (mit Ausnahme der führenden
-Rehgeiss), wenn die Inhaberin oder der Inhaber nur für ein Reh von
-13 kg oder mehr bezahlt hat;
+Rehgeiss), wenn die Inhaberin oder der Inhaber 160 Franken bezahlt
+hat;
 d) ein Reh mit einem Gewicht von weniger als 13 kg, wenn die Inhaberin
-oder der Inhaber nur für ein solches Reh bezahlt hat.
-Art. 9
+oder der Inhaber 80 Franken bezahlt hat.
+2
+Inhaberinnen oder der Inhaber, die 400 Franken bezahlt haben, können ein
+viertes Reh erst dann kaufen, wenn sie alle ihre Kontrollmarken aufgebraucht
+haben. Die Kontrollmarke (ein weibliches Reh von 13 kg oder mehr, mit
+Ausnahme der führenden Rehgeiss, oder ein Reh mit einem Gewicht von weniger als 13 kg) wird durch Auslosung direkt im Jagdgebiet zugeteilt.
+Art. 8
 Jagdsaison
 1
-Die Jagd auf das Reh ist erlaubt vom 21. September bis 17. Oktober 2020,
-ausser dienstags, freitags und sonntags.
-Art. 10
-Verlängerung der Jagdsaison (Art. 56 Abs. 4 JaV)
-1
-Wenn es die Abschusszahlen der ersten vier Jagdwochen zulassen, wird die
-Jagd auf das Reh in bestimmten Sektoren verlängert.
-2
-Um zu erfahren, ob die Jagdsaison verlängert wird und welche Jagdsektoren
-betroffen sind, müssen sich die Jägerinnen und Jäger am Freitag oder Samstag der vierten Jagdwoche über die Telefonnummer T +41 26 305 23 53 informieren.
-Art. 11
+Die Jagd auf das Reh ist vom 20. September bis 16. Oktober 2021 erlaubt.
+Art. 9
 Organisation pro Sektor
 1
 Die Rehe dürfen nur ausserhalb der Gebirgsregionen gemäss Artikel 55 JaV
@@ -219,83 +215,41 @@ erlegt werden.
 2
 Pro Jägerin oder Jäger darf in den gesamten Wildsektoren 0502, 0504,
 0701, 0704, 0705, 0706, 0801, 0802, 1005 und 1503 nur ein Reh erlegt werden.
+3
+Jägerinnen und Jäger, die über vier Kontrollmarken verfügen, müssen das
+vierte Reh in den Wildsektoren 1107, 1108, 1301, 1302, 1305, 1306, 1403,
+1404 oder 1603 erlegen.
+4
+
+Jagd auf den Hirsch (Art. 62 JaV)
+
+Art. 10
+Jagdsaison
+1
+Die Hirschjagd ist erlaubt vom 18. bis 30. Oktober 2021 und vom 6. bis
+20. November 2021 in den BWR 1, 2 und 3.
+2
+Das Amt kann die Jagdsaison um die Dauer vom 22. bis 30. November
+2021 verlängern, sollte das Kontingent nicht erreicht worden sein.
 
 5
 
 922.111
 
-Planung der Jagdsaison 2020 – V
+Planung der Jagdsaison 2021 – V
 
-Jägerinnen und Jäger, die über drei Kontrollmarken verfügen, müssen mindestens eines der drei Rehe in den Wildsektoren 0102, 0104, 0105, 0201,
-0301, 0305, 0401, 0402, 0404, 0405, 0406, 0407, 0602, 0603, 0604, 1101,
-1107, 1108, 1301, 1303, 1306, 1403, 1404, 1601, 1602, 1603, 1604, 1605
-und 1606 erlegen.
-3
-
-4
-
-Jagd auf den Hirsch (Art. 62 JaV)
-
-Art. 12
-Jagdsaison
-1
-Die Hirschjagd ist erlaubt vom 19. bis 31. Oktober 2020 und vom 7. bis
-21. November 2020 in den BWR 1, 2 und 3.
-2
-Im Flachland ist diese Jagd im Oktober an Dienstagen und Freitagen und im
-November an Freitagen nicht gestattet.
-3
-In den Gebirgsregionen ist sie an Freitagen im November nicht gestattet.
-4
-Das Amt kann die Jagdsaison um die Dauer vom 23. bis 30. November
-2020 verlängern, sollte das Kontingent nicht erreicht worden sein.
-Art. 13
-Jagdzeiten
-1
-Bei genügender Sicht ist die Jagd auf den Hirsch während der folgenden
-Zeiten erlaubt:
-a) im Oktober (Sommerzeit):
-von 07.00 bis 20.00 Uhr;
-b) im Oktober (Winterzeit):
-von 06.00 bis 19.00 Uhr;
-c) im November:
-von 06.30 bis 19.00 Uhr.
-Art. 14
+Art. 11
 Jagdkontingente
 1
-Das Kontingent für die Ausübung der Jagd 2020 beträgt 105 Tiere, nämlich:
+Das Kontingent für die Ausübung der Jagd 2021 beträgt 111 Tiere, nämlich:
 a) 15 Hirschstiere;
 b) 20 Spiesser;
-c) 35 Hirschkühe und Schmaltiere;
-d) 35 Kälber.
+c) 38 Hirschkühe und Schmaltiere;
+d) 38 Kälber.
 2
-Die Jägerinnen und Jäger müssen sich täglich über die Erfüllung des Abschussplans informieren. Dazu wird den Jägerinnen und Jägern vom Amt ein
-Telefonbeantworter (T +41 26 305 23 53) zur Verfügung gestellt; er gibt
-Auskunft über den Verlauf der Hirschjagd.
-
-6
-
-922.111
-
-Planung der Jagdsaison 2020 – V
-
-Art. 15
-Bewirtschaftungsräume
-1
-Die Bewirtschaftungsräume nach dem Konzept Wald und Hirsch werden
-wie folgt festgelegt:
-a) Der BWR 1 umfasst die folgenden Wildsektoren: 0202, 0501, 0502,
-0503, 0504, 0505, 0506, 0507, 0508, 0509, 0510, 0511, 0701, 0702,
-0801, 0802, 0803, 0901, 0902, 0903, 0908 und 0909.
-b) Der BWR 2 umfasst die folgenden Wildsektoren: 0703, 0704, 0804,
-0805, 0806, 0904, 0905, 0906, 0907, 1001 und 1005 (rechtes Saaneufer).
-c) Der BWR 3 umfasst die folgenden Wildsektoren: 0705, 0706, 1002,
-1003, 1004, 1005 (linkes Saaneufer), 1501, 1502 und 1503.
-2
-Die Jagd auf den Hirsch in den Wildschutzgebieten ist im Wildschutzgebiet
-Raveires und im Wildschutzgebiet Dent du Chamois unter den Bedingungen
-nach Artikel 25 Abs. 1 Ziff. 6 und 10 gestattet.
-Art. 16
+Zusätzliche Kontrollmarken können erst ab der dritten Jagdwoche erworben
+werden.
+Art. 12
 Kontrollposten und Zeiten (Art. 77 JaV)
 1
 Die erlegten Hirsche können an folgenden Kontrollposten und Zeiten gezeigt werden:
@@ -308,254 +262,53 @@ c) Vaulruz, Depot Strassenwärter: gemäss Absprache mit der WildhüterinFischer
 
 Jagd auf das Wildschwein (Art. 43 und 64–66 JaV)
 
-Art. 17
-Jagd auf das Wildschwein im Gebirge
+Art. 13
+
+Jagd auf das Wildschwein in den Schutzgebieten am Südufer des
+Neuenburgersees
 1
-Vom 1. September bis 31. Dezember 2020 ist die Inhaberin oder der Inhaber des Patents D berechtigt, inner- und ausserhalb des Waldes das Wildschwein ohne Fangzahlbeschränkung in der Ansitz- oder der Treibjagd ohne
-Hund (Treibjagd und Drückjagd) zu jagen; der Kugelschuss mit der Waffe
-mit gezogenem Lauf ist gestattet.
-Art. 18
-Jagd auf das Wildschwein im Flachland
-1
-Das Patent D berechtigt die Inhaberin oder den Inhaber, nach Artikel 64 JaV
-Wildschweine im Flachland zu erlegen.
-7
-
-922.111
-
-Planung der Jagdsaison 2020 – V
-
-Ab 1. September 2020 ist der Kugelschuss mit der Waffe mit gezogenem
-Lauf für die Treibjagd mit und ohne Hund (Treibjagd und Drückjagd) gestattet.
+In den Wildschutzgebieten nach der Verordnung über den Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume (SchutzV) sind Mähungen der Vegetation, welche die für die Kirrung maximal zulässige Fläche von
+25 m² übersteigen, verboten; vorbehalten sind strengere Vorschriften, die bei
+der Zuteilung der Hochsitze durch die Wildhüterin-Fischereiaufseherin oder
+den Wildhüter-Fischereiaufseher oder die Aufseherin oder den Aufseher in
+den Naturschutzgebieten festgelegt werden.
 2
-
-Art. 19
-Jagdzeiten im Flachland und im Gebirge
-1
-Bei genügender Sicht ist die Jagd auf das Wildschwein während der folgenden Zeiten erlaubt:
-a) im September:
-von 06.00 bis 20.30 Uhr;
-b) im Oktober (Sommerzeit):
-von 06.00 bis 20.00 Uhr;
-c) im Oktober (Winterzeit):
-von 06.00 bis 19.00 Uhr;
-d) im November:
-von 06.30 bis 19.00 Uhr;
-e) im Dezember:
-von 07.00 bis 19.00 Uhr;
-f)
-im Januar:
-von 07.00 bis 19.00 Uhr;
-g) im Februar (falls die Jagd auf das Wildschwein im
-Flachland verlängert wird):
-von 07.00 bis 19.00 Uhr.
-Art. 20
-Jagd auf das Wildschwein am Südufer des Neuenburgersees
-1
-In den Wildschutzgebieten «4. Reservat Chevroux–Portalban», «5. Reservat
-Yvonand–Cheyres», «28. Wildschutzgebiet Cheyres», «29. Wildschutzgebiet
-Grèves de La Corbière», «39. Teilschutzgebiet Canada», «40. Teilschutzgebiet Châbles–Estavayer-le-Lac», «41. Teilschutzgebiet Grèves de La Corbière» und «42. Teilschutzgebiet Grèves de La Motte» gemäss Artikel 25 sind
-Mähungen der Vegetation, welche die für die Kirrung maximal zulässige Fläche von 25 m² übersteigen, verboten; vorbehalten sind strengere Vorschriften, die bei der Zuteilung der Hochsitze von der Wildhüterin-Fischereiaufseherin oder vom Wildhüter-Fischereiaufseher oder von der Aufseherin oder
-vom Aufseher in den Naturschutzgebieten festgelegt werden.
-2
-In den Schutzgebieten nach Absatz 1 müssen die Kirrungsflächen und die
-Hochsitze am Ende der Jagdsaison gereinigt werden.
+Die Kirrungsflächen und die Hochsitze müssen am Ende der Jagdsaison gereinigt werden.
 3
-Strafbare Handlungen im Rahmen der Jagd gemäss diesem Artikel können
-mit einem Verbot der Teilnahme an der Auslosung nach Artikel 66 Abs. 6
-JaV während 3 Jahren bestraft werden.
-4
-In den Fällen gemäss den Absätzen 1 und 2 kann die Jägerin oder der Jäger,
-deren oder dessen Name auf dem Hochsitz steht, haftbar gemacht und von
-der Teilnahme an dieser Jagd ausgeschlossen werden.
+Bei Widerhandlungen gegen die Absätze 1 und 2 kann die Jägerin oder der
+Jäger, deren oder dessen Name auf dem Hochsitz steht, haftbar gemacht und
+von der Teilnahme an dieser Jagd ausgeschlossen werden.
 
-8
+6
 
 922.111
 
-Planung der Jagdsaison 2020 – V
+Planung der Jagdsaison 2021 – V
 
-Art. 21
+Im Wasser- und Zugvogelreservat von internationaler Bedeutung (Chevroux-Portalban) dürfen nur die Jägerinnen und Jäger an der Jagd teilnehmen, die dafür ausgelost wurden. Die Zahl der Wildschweine, die erlegt werden dürfen, ist auf 15 Tiere beschränkt.
+4
 
-Jagd auf das Wildschwein in der WZVV-Zone «Greyerzersee bei
-Broc»
-1
-Die Jagd auf das Wildschwein in diesem Schutzgebiet unterliegt den Bestimmungen nach Artikel 22.
-2
-Die vorgängige Anhörung des Bundesamts für Umwelt (BAFU) bleibt vorbehalten.
-Art. 22
+Art. 14
 
 Zeiten für die Jagd ab den Hochsitzen in den Naturschutzgebieten des Südufers des Neuenburgersees
 1
 Die Jagd auf das Wildschwein ab den Hochsitzen in den Naturschutzgebieten des Südufers des Neuenburgersees ist bei genügender Sicht während der
 folgenden Zeiten erlaubt:
-a) im Oktober (Sommerzeit):
-von 06.00 bis 21.00 Uhr;
-b) im Oktober (Winterzeit):
-von 06.00 bis 21.00 Uhr;
-c) im November:
-von 06.30 bis 21.00 Uhr;
-d) im Dezember:
-von 07.00 bis 21.00 Uhr;
-e) im Januar:
-von 07.00 bis 21.00 Uhr.
-Art. 23
+a) eine Stunde vor Sonnenaufgang gemäss den offiziellen Sonnenaufgangszeiten von Bern;
+b) abends bis 21.00 Uhr.
+Art. 15
 Hunde über 45 cm (Art. 43 Abs. 5 JaV)
 1
 Für die Treibjagd auf das Wildschwein sind Hunde mit einer Risthöhe von
 über 45 cm in folgenden Wildsektoren erlaubt: 0104, 0105, 0106, 1101,
 1106, 1107, 1108, 1109, 1401, 1402, 1403, 1404, 1405, 1406, 1301, 1302,
-1303, 1304, 1305 und 1306.
+1303, 1304, 1305 und 1306. Für auf Wildschweine abgerichtete Hunde für
+die Wildschweinjagd gelten keine Grössenbeschränkungen.
 6
-
-Verbot der Jagd auf verwilderte Hauskatzen
-
-Art. 24
-1
-Der Abschluss von verwilderten Hauskatzen ist im Gebirge und in den Sektoren 1101, 1304, 1401 und 1406 verboten.
-7
-
-Jagd in den Wildschutzgebieten
-(Art. 24 JaV, Art. 29 und 36 SchutzV)
-
-Art. 25
-1
-In den Wasser- und Zugvogelreservaten von internationaler und nationaler
-Bedeutung, den kantonalen Wildschutzgebieten im Gebirge, den kantonalen
-Wildschutzgebieten im Flachland und den Teilschutzgebieten, die in Anhang 1 SchutzV definiert werden, ist das Jagdsystem nach folgenden Ziffern
-geregelt:
-9
-
-922.111
-
-Planung der Jagdsaison 2020 – V
-
-—
-3. Reservat Fanel–Chablais-de-Cudrefin–Pointe-de-Marin
-Im neuen Teilgebiet IIIb ist nur die Ansitzjagd auf das Reh sowie das Wildschwein und Raubtiere (Fuchs, Dachs, Steinmarder und verwilderte Hauskatzen) während der Rehjagd und bis 31. Dezember gestattet. Die Jagd mit Hunden ist untersagt.
-—
-4. Reservat Chevroux–Portalban
-In diesem Wildschutzgebiet ist nur die Jagd auf das Wildschwein während
-der Jagdzeiten nach Artikel 22 und in Anwendung von Artikel 66 JaV gestattet.
-—
-5. Reservat Yvonand–Cheyres
-In diesem Reservat ist nur die Jagd auf das Wildschwein während der Jagdzeiten nach Artikel 22 und in Anwendung von Artikel 66 JaV gestattet.
-> Reservat Grandson–Champ Pittet: berührt das Freiburger Gebiet nicht und
-betrifft nur die Inhaber des Jagdpatents F.
-> Reservat Salavaux: berührt das Freiburger Gebiet nicht und betrifft nur die
-Inhaber des Jagdpatents G.
-—
-5a. Reservat Chablais (Murtensee)
-Nur die Ansitzjagd auf das Reh sowie das Wildschwein und Raubtiere
-(Fuchs, Dachs, Steinmarder und verwilderte Hauskatzen) ist während der
-Rehjagd und bis 31. Dezember gestattet. Die Jagd mit Hunden ist untersagt.
-—
-5b. Reservat Greyerzersee bei Broc
-Nur die Ansitzjagd auf das Wildschwein ist während der Jagdzeiten nach Artikel 22 und in Anwendung von Artikel 66 JaV gestattet.
-—
-6. Wildschutzgebiet Raveires
-In diesem Wildschutzgebiet sind nur die Hirsch- und die Gamsjagd in Anwendung der Artikel 23, 60, 62 und 63 JaV gestattet.
-—
-7. Wildschutzgebiet Dents-Vertes
-In diesem Wildschutzgebiet ist die Jagd auf die Gämse unter den Bedingungen nach Abschnitt 3 gestattet.
-10
-
-922.111
-
-Planung der Jagdsaison 2020 – V
-
-—
-8. Wildschutzgebiet Weisse Fluh–Hohberg
-In diesem Wildschutzgebiet ist die Jagd auf die Gämse unter den Bedingungen nach Abschnitt 3 gestattet.
-—
-9. Wildschutzgebiet Breccaschlund
-In diesem Wildschutzgebiet ist die Jagd auf die Gämse unter den Bedingungen nach Abschnitt 3 gestattet.
-—
-10. Wildschutzgebiet Dent-du-Chamois
-In diesem Wildschutzgebiet sind nur die Hirsch- und die Gamsjagd in Anwendung der Artikel 23, 60, 62 und 63 JaV gestattet.
-—
-11. Wildschutzgebiet Freiburg
-In diesem Wildschutzgebiet dürfen die Inhaber des Patents E den Kormoran
-an den Ufern der Saane oberhalb der Einmündung der Aergera und an den
-Ufern der Glane oberhalb ihrer Einmündung in die Saane jagen.
-—
-27a. Wildschutzgebiet Biberakanal
-In diesem Wildschutzgebiet ist die Jagd ab Montag nach dem Eidgenössischen Buss- und Bettag offen.
-—
-28. Wildschutzgebiet Cheyres
-In diesem Wildschutzgebiet ist nur die Jagd auf das Wildschwein während
-der Jagdzeiten nach Artikel 22 und in Anwendung von Artikel 66 JaV gestattet.
-—
-29. Wildschutzgebiet Grèves de La Corbière
-In diesem Wildschutzgebiet ist nur die Jagd auf das Wildschwein während
-der Jagdzeiten nach Artikel 22 und in Anwendung von Artikel 66 JaV gestattet.
-—
-34. Teilschutzgebiet Cousimbert
-
-11
-
-922.111
-
-Planung der Jagdsaison 2020 – V
-
-In diesem Teilschutzgebiet ist die Jagd vom 1. November bis 31. August, mit
-Ausnahme der Jagd auf das Wildschwein, verboten. Ab 1. November dürfen
-für die Jagd auf das Wildschwein Fährtenhunde an der Leine eingesetzt werden. Schweisshunde für die Nachsuche von angeschossenem Wild sind erlaubt. Hundeproben sind verboten.
-—
-35. Teilschutzgebiet Bounavaux
-In diesem Teilschutzgebiet ist die Jagd auf das Murmeltier verboten.
-—
-37. Teilschutzgebiet Vallée de la Trême
-In diesem Teilschutzgebiet ist die Jagd auf Federwild verboten. Vom 1. Dezember bis 31. August ist die Jagd verboten. Hundeproben sind verboten.
-—
-38. Teilschutzgebiet Höllbach
-In diesem Teilschutzgebiet ist nur die Jagd auf das Wildschwein erlaubt. Nur
-Schweisshunde für die Nachsuche von angeschossenem Wild und Fährtenhunde an der Leine sind erlaubt. Hundeproben sind verboten.
-—
-39. Teilschutzgebiet Canada
-In diesem Teilschutzgebiet ist nur die Jagd auf das Wildschwein während der
-Jagdzeiten nach Artikel 22 und in Anwendung von Artikel 66 JaV gestattet.
-Der Einsatz von Jagdhunden ist verboten; ausgenommen sind Schweisshunde
-für die Nachsuche von angeschossenem Wild. Hundeproben sind verboten.
-—
-40. Teilschutzgebiet Châbles–Estavayer-le-Lac
-In diesem Teilschutzgebiet ist nur die Jagd auf das Wildschwein während der
-Jagdzeiten nach Artikel 22 und in Anwendung von Artikel 66 JaV gestattet.
-Der Einsatz von Jagdhunden ist verboten; ausgenommen sind Schweisshunde
-für die Nachsuche von angeschossenem Wild. Ausserhalb der Jagdsaison
-dürfen sich Fährtenhunde nicht im Teilschutzgebiet aufhalten. Hundeproben
-sind verboten.
-—
-41. Teilschutzgebiet Grèves de La Corbière
-
-12
-
-922.111
-
-Planung der Jagdsaison 2020 – V
-
-In diesem Teilschutzgebiet ist nur die Jagd auf das Wildschwein während der
-Jagdzeiten nach Artikel 22 und in Anwendung von Artikel 66 JaV gestattet.
-Der Einsatz von Jagdhunden ist verboten; ausgenommen sind Schweisshunde
-für die Nachsuche von angeschossenem Wild. Ausserhalb dieser Zeiten dürfen sich Fährtenhunde nicht im Teilschutzgebiet aufhalten. Hundeproben sind
-verboten.
-—
-42. Teilschutzgebiet Grèves de La Motte
-In diesem Teilschutzgebiet ist nur die Jagd auf das Wildschwein während der
-Jagdzeiten nach Artikel 22 und in Anwendung von Artikel 66 JaV gestattet.
-Der Einsatz von Jagdhunden ist verboten; ausgenommen sind Schweisshunde
-für die Nachsuche von angeschossenem Wild. Ausserhalb der Jagdsaison
-dürfen sich Fährtenhunde nicht im Teilschutzgebiet aufhalten. Hundeproben
-sind verboten.
-—
-2
-Die Bewilligungen bzw. vorgängigen Anhörungen durch das BAFU nach
-Artikel 9 Abs. 1ter WZVV bleiben vorbehalten.
-8
 
 Verkehr im Jagdgebiet (Art. 27 JaV)
 
-Art. 26
+Art. 16
 Erlaubnis
 1
 Um die Jagd zu fördern, ist der Transport von Jägerinnen und Jägern und erlegten Tieren auf folgendem Abschnitt erlaubt: Gemeinde Ménières, an der
@@ -568,13 +321,13 @@ gültig. Während der Jagdsaison für Reh, Hirsch oder Gämse können für die
 Gebiete, die für die Jagd auf diese Arten offen sind, keine Bewilligungen ausgestellt werden. Die Wildhüterin-Fischereiaufseherin oder der WildhüterFischereiaufseher gibt der Jägerin oder dem Jäger den Ort an, wo sie oder er
 das Fahrzeug parkieren kann.
 
-13
+7
 
 922.111
 
-Planung der Jagdsaison 2020 – V
+Planung der Jagdsaison 2021 – V
 
-Art. 27
+Art. 17
 Tragen von Waffen ausserhalb der Jagdzeit
 1
 Die Jägerin oder der Jäger darf sich mit ungeladener Waffe am Vortag eines
@@ -583,15 +336,30 @@ Am Tag nach dem Jagdtag ist die Rückkehr unter den gleichen Bedingungen
 gestattet.
 2
 Im Übrigen bleibt die Bundesgesetzgebung über Waffen vorbehalten.
+7 Telefonbeantworter
+Art. 18
+Informationen
+1
+Die Jägerinnen und Jäger müssen sich über den Ablauf der Jagd und den
+Stand des Abschussplans über einen Telefonbeantworter per SMS informieren. Dazu muss der folgende Text an die Nummer T +41 79 512 96 21 gesendet werden:
+a) für die Jagd auf die Gämse: PATENT A
+b) für die Jagd auf das Reh: PATENT B
+c) für die Jagd auf den Hirsch: PATENT C
+d) für die Jagd auf das Wildschwein: PATENT D
+e) für die Jagd auf Federwild: PATENT E
+f)
+für die Jagd auf dem Neuenburgersee: PATENT F
+g) für die Jagd auf dem Murtensee: PATENT G
+h) für die Jagd auf den Kormoran: PATENT H
 
-14
+8
 
 922.111
 
-Planung der Jagdsaison 2020 – V
+Planung der Jagdsaison 2021 – V
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
-26.06.2020
+25.06.2021
 
 Berührtes Element
 Erlass
@@ -600,8 +368,8 @@ Erlass
 Grunderlass
 
 Inkrafttreten Quelle (ASF seit 2002)
-01.07.2020
-2020_079
+01.07.2021
+2021_075
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -611,10 +379,10 @@ Erlass
 Grunderlass
 
 Beschluss
-26.06.2020
+25.06.2021
 
-15
+9
 
 Inkrafttreten Quelle (ASF seit 2002)
-01.07.2020
-2020_079
+01.07.2021
+2021_075
