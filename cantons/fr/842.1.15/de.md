@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "842.1.15"
 title: "Verordnung über die Anwendung von Artikel 55a des Bundesgesetzes über die Krankenversicherung"
 lang: "de"
-version: "2019-07-01"
-source: "https://www.lexfind.ch/tolv/25705/de"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/207351/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5668"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 842.1.15
 Verordnung über die Anwendung von Artikel 55a des
 Bundesgesetzes über die Krankenversicherung
-vom 23.08.2016 (Fassung in Kraft getreten am 01.07.2019)
+vom 23.08.2016 (Fassung in Kraft getreten am 01.07.2021)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf Artikel 55a des Bundesgesetzes vom 18. März 1994 über die
@@ -110,9 +110,9 @@ Art. 8
 Inkrafttreten und Geltungsdauer
 1
 Diese Verordnung wird rückwirkend auf den 1. Juli 2016 in Kraft gesetzt
-und ist bis 30. Juni 2019 gültig.
+und ist bis 30. Juni 2023 gültig.
 2
-Die Geltungsdauer dieser Verordnung wird bis 30. Juni 2021 verlängert.
+…
 
 3
 
@@ -124,38 +124,62 @@ Anwendung von Art. 55a des Bundesgesetzes über die Krankenversicherung – V
 Beschluss
 23.08.2016
 12.06.2019
+15.06.2021
+15.06.2021
 
 Berührtes Element
 Erlass
+Art. 8 Abs. 2
+Art. 8 Abs. 1
 Art. 8 Abs. 2
 
 Änderungstyp
 Grunderlass
 eingefügt
+geändert
+aufgehoben
 
-Inkrafttreten Quelle (ASF seit 2002)
+Inkrafttreten
 01.07.2016
-2016_105
 01.07.2019
+01.07.2021
+01.07.2021
+
+Quelle (ASF seit 2002)
+2016_105
 2019_045
+2021_071
+2021_071
+
+Inkrafttreten
+01.07.2016
+01.07.2021
+01.07.2019
+01.07.2021
+
+Quelle (ASF seit 2002)
+2016_105
+2021_071
+2019_045
+2021_071
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 8 Abs. 1
+Art. 8 Abs. 2
 Art. 8 Abs. 2
 
 Änderungstyp
 Grunderlass
+geändert
 eingefügt
+aufgehoben
 
 Beschluss
 23.08.2016
+15.06.2021
 12.06.2019
+15.06.2021
 
 4
-
-Inkrafttreten Quelle (ASF seit 2002)
-01.07.2016
-2016_105
-01.07.2019
-2019_045
