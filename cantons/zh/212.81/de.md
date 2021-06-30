@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "212.81"
 title: "Gesetz über das Sozialversicherungsgericht"
 lang: "de"
-version: "2020-06-01"
-source: "https://zh.odat.ch/cc/212.81-109.html"
+version: "2021-07-01"
+source: "https://zh.odat.ch/cc/212.81-113.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22135"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -69,13 +69,15 @@ Der Kantonsrat kann den Zuständigkeitsbereich des Sozialversicherungsgerichts a
 
 <sup>4</sup> Die Amtsdauer der Mitglieder und der Ersatzmitglieder beträgt sechs Jahre.
 
-<sup>5</sup> Der Kantonsrat regelt die Besoldung der Mitglieder und die Entschädigung der Ersatzmitglieder[^27].
+<sup>5</sup> Das Plenum gemäss § 6 Abs. 1 kann den Beschäftigungsgrad einzelner Mitglieder mit deren Einverständnis im Rahmen der gesamten Stellenprozente verändern. Mit dem Ausscheiden eines betroffenen Mitglieds oder mit dem Ablauf der Amtsdauer erlischt die Veränderung.[^27]
+
+<sup>6</sup> Der Kantonsrat regelt die Besoldung der Mitglieder und die Entschädigung der Ersatzmitglieder[^28].
 
 ###### § 5a[^20] Offenlegung von Interessenbindungen
 
-Für die Offenlegung von Interessenbindungen gilt § 7 GOG[^28].
+Für die Offenlegung von Interessenbindungen gilt § 7 GOG[^29].
 
-###### § 5b[^29] Unvereinbarkeit
+###### § 5b[^30] Unvereinbarkeit
 
 <sup>1</sup> Das Amt eines vollamtlichen Mitglieds des Sozialversicherungsgerichts ist mit einer anderen hauptberuflichen Tätigkeit sowie der berufsmässigen Vertretung dritter Personen vor den Gerichten oder den Verwaltungsbehörden unvereinbar.
 
@@ -83,7 +85,7 @@ Für die Offenlegung von Interessenbindungen gilt § 7 GOG[^28].
 
 <sup>3</sup> Für die Zugehörigkeit zur Verwaltung oder Geschäftsführung einer Handelsgesellschaft oder einer Genossenschaft zu wirtschaftlichen Zwecken ist für die vollamtlichen und teilamtlichen Mitglieder die Bewilligung des Kantonsrates erforderlich.
 
-<sup>4</sup> Im Übrigen gelten die Unvereinbarkeitsbestimmungen des Gesetzes über die politischen Rechte[^30][^31].
+<sup>4</sup> Im Übrigen gelten die Unvereinbarkeitsbestimmungen des Gesetzes über die politischen Rechte[^31][^32].
 
 ###### § 5c[^26] Behandlung von Ausstandsbegehren
 
@@ -160,7 +162,7 @@ Für die Offenlegung von Interessenbindungen gilt § 7 GOG[^28].
 
 Ergänzend finden sinngemäss Anwendung:
 
-- a. § 5 a VRG[^32] zum Ausstand,
+- a. § 5 a VRG[^33] zum Ausstand,
 - b. [^15] Art. 194 und 196 ZPO zur Rechtshilfe.
 
 # C. Verfahren
@@ -169,7 +171,7 @@ Ergänzend finden sinngemäss Anwendung:
 
 <sup>1</sup> Die Einleitung des Verfahrens erfolgt nach den Spezialgesetzen und den nachstehenden Bestimmungen.
 
-<sup>2</sup> Die Anfechtbarkeit von Teil-, Vor- und Zwischenentscheiden richtet sich sinngemäss nach Art. 91–93 des Bundesgerichtsgesetzes vom 17. Juni 2005[^33].
+<sup>2</sup> Die Anfechtbarkeit von Teil-, Vor- und Zwischenentscheiden richtet sich sinngemäss nach Art. 91–93 des Bundesgerichtsgesetzes vom 17. Juni 2005[^34].
 
 <sup>3</sup> Die Berechnung, der Stillstand und die Einhaltung der Fristen sowie die Fristerstreckung, die Säumnisfolgen und die Wiederherstellung der Frist richten sich nach Art. 38–41 ATSG[^4].
 
@@ -283,7 +285,7 @@ Ergänzend finden sinngemäss Anwendung:
 
 - a. die Zivilprozessordnung,
 - b. §§ 121 f., 124
-- f. und 132–136 GOG[^28].
+- f. und 132–136 GOG[^29].
 
 # D. Revision
 
@@ -293,7 +295,7 @@ Gegen rechtskräftige Entscheide des Gerichts kann von den am Verfahren Beteilig
 
 - a. wenn sie neue erhebliche Tatsachen erfahren oder Beweismittel auffinden, die sie im früheren Verfahren nicht beibringen konnten,
 - b. wegen Einwirkung durch Verbrechen oder Vergehen,
-- c. wenn der Europäische Gerichtshof für Menschenrechte oder das Ministerkomitee des Europarates eine Individualbeschwerde wegen Verletzung der Konvention vom 4. November 1950 zum Schutze der Menschenrechte und Grundfreiheiten (EMRK)[^34] und deren Protokolle gutheisst und eine Wiedergutmachung nur durch eine Revision möglich ist.
+- c. wenn der Europäische Gerichtshof für Menschenrechte oder das Ministerkomitee des Europarates eine Individualbeschwerde wegen Verletzung der Konvention vom 4. November 1950 zum Schutze der Menschenrechte und Grundfreiheiten (EMRK)[^35] und deren Protokolle gutheisst und eine Wiedergutmachung nur durch eine Revision möglich ist.
 
 ###### § 30 Frist
 
@@ -319,7 +321,7 @@ Das Revisionsverfahren richtet sich im Übrigen sinngemäss nach der Zivilprozes
 
 <sup>2</sup> Einer Partei, die sich mutwillig oder leichtsinnig verhält, kann in kostenlosen Verfahren jedoch eine Gerichtskostenpauschale auferlegt werden.[^1]
 
-<sup>3</sup> Wenn die Umstände es rechtfertigen, werden in kostenpflichtigen Verfahren keine Kosten auferlegt.[^35]
+<sup>3</sup> Wenn die Umstände es rechtfertigen, werden in kostenpflichtigen Verfahren keine Kosten auferlegt.[^36]
 
 ###### § 33a[^15] Sicherstellung der Gerichtskosten
 
@@ -462,35 +464,11 @@ Die Bestimmungen der Zivilprozessordnung[^18] über die Prozesskosten und die un
 
 Die nachstehenden Gesetze werden wie folgt geändert:
 
-- a. Das
-
-# EG KVG
-
-vom 13. Juni 1999: . . .[^36]
-
-- b. Das
-
-# Gesetz über Kinderzulagen für Arbeitnehmer
-
-vom 8. Juni 1958: . . .[^36]
-
-- c. Das
-
-# Landwirtschaftsgesetz
-
-vom 2. September 1979: . . .[^36]
-
-- d. Das
-
-# Gesetz über die Zusatzleistungen zur eidgenössischen Alters-, Hinterlassenen- und Invalidenversicherung
-
-vom 7. Februar 1971: . . .[^36]
-
-- e. Das
-
-# Gesetz über den Rechtsschutz in Verwaltungssachen
-
-vom 24. Mai 1959: . . .[^36]
+- a. Das EG KVG vom 13. Juni 1999: . . . 32
+- b. Das Gesetz über Kinderzulagen für Arbeitnehmer vom 8. Juni 1958: . . .32
+- c. Das Landwirtschaftsgesetz vom 2. September 1979: . . .32
+- d. Das Gesetz über die Zusatzleistungen zur eidgenössischen Alters-, Hinterlassenen- und Invalidenversicherung vom 7. Februar 1971: . . .32
+- e. Das Gesetz über den Rechtsschutz in Verwaltungssachen vom 24. Mai 1959: . . . 32
 
 # Übergangsbestimmungen zur Änderung vom 30. August 2004
 
@@ -532,17 +510,18 @@ Die Zuständigkeit für die Beurteilung der im Zeitpunkt des Inkrafttretens hän
 [^24]: LS 910.1; heute: Landwirtschaftsgesetz.
 [^25]: Fassung gemäss Einführungsgesetz zum Krankenversicherungsgesetz vom 29. April 2019 (OS 75, 174; ABl 2016-10-07). In Kraft seit 1. April 2020.
 [^26]: Eingefügt durch G vom 30. August 2004 (OS 59, 398). In Kraft seit 1. Januar 2005 (OS 59, 410).
-[^27]: LS 212.83.
-[^28]: LS 211.1.
-[^29]: Eingefügt durch G über die Wahl von teilamtlichen Mitgliedern der Gerichte vom 4. Januar 1999 (OS 56, 43). In Kraft seit 1. März 2000 (OS 56, 56).
-[^30]: LS 161.
-[^31]: Fassung gemäss Gesetz über die politischen Rechte vom 1. September 2003 (OS 58, 289). In Kraft seit 1. Januar 2005 (OS 59, 194).
-[^32]: LS 175.2.
-[^33]: SR 173.110.
-[^34]: SR 0.101.
-[^35]: Eingefügt durch G vom 25. November 2019 (OS 75, 270; ABl 2018-06-01). In Kraft seit 1. Juni 2020.
-[^36]: Text siehe OS 59, 398.
+[^27]: Eingefügt durch G vom 30. November 2020 (OS 76, 198; ABl 2020-02-28). In Kraft seit 1. Juli 2021.
+[^28]: LS 212.83.
+[^29]: LS 211.1.
+[^30]: Eingefügt durch G über die Wahl von teilamtlichen Mitgliedern der Gerichte vom 4. Januar 1999 (OS 56, 43). In Kraft seit 1. März 2000 (OS 56, 56).
+[^31]: LS 161.
+[^32]: Fassung gemäss Gesetz über die politischen Rechte vom 1. September 2003 (OS 58, 289). In Kraft seit 1. Januar 2005 (OS 59, 194).
+[^33]: LS 175.2.
+[^34]: SR 173.110.
+[^35]: SR 0.101.
+[^36]: Eingefügt durch G vom 25. November 2019 (OS 75, 270; ABl 2018-06-01). In Kraft seit 1. Juni 2020.
 [^37]: LS 832.01.
 [^38]: LS 836.1.
-[^39]: Fassung gemäss G über die Anpassung des kantonalen Rechts an das Bundesgesetz über den Allgemeinen Teil des Sozialversicherungsrechts vom 8. Januar 2007 (OS 62, 350; ABl 2006, 836). In Kraft seit 1. Januar 2008.
-[^40]: Eingefügt durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
+[^39]: Text siehe OS 59, 398.
+[^40]: Fassung gemäss G über die Anpassung des kantonalen Rechts an das Bundesgesetz über den Allgemeinen Teil des Sozialversicherungsrechts vom 8. Januar 2007 (OS 62, 350; ABl 2006, 836). In Kraft seit 1. Januar 2008.
+[^41]: Eingefügt durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
