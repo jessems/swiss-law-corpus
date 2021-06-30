@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "153.13"
 title: "Verordnung über den Elternurlaub"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192575/de"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/210518/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3039"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über den Elternurlaub
-Vom 11. Januar 2011 (Stand 1. Januar 2021)
+Vom 11. Januar 2011 (Stand 1. Juli 2021)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 32 Abs. 2 Bst. b und c des Gesetzes vom 25. September 19971)
@@ -87,6 +87,16 @@ b.
 wenn die Schwangerschaft mindestens 23 Wochen gedauert hat.
 4
 Die Arbeit kann frühestens 8 Wochen nach der Niederkunft wieder aufgenommen werden.
+§ 5a *
+
+Verlängerung des bezahlten Mutterschaftsurlaubs bei längerem
+Spitalaufenthalt des Neugeborenen
+1
+Der bezahlte Mutterschaftsurlaub verlängert sich um die Dauer der Hospitalisierung, maximal aber um 56 Tage, wenn durch ein ärztliches Attest nachgewiesen wird, dass das Neugeborene der Mitarbeiterin unmittelbar nach der Geburt mindestens 2 Wochen hospitalisiert war.
+2
+Der Anspruch auf einen verlängerten Mutterschaftsurlaub nach Abs. 1 endet
+vorzeitig, wenn die Mitarbeiterin eine Erwerbstätigkeit aufnimmt. Die Regelung
+gilt unabhängig vom Beschäftigungsgrad.
 § 6
 Lohnanspruch
 1
@@ -94,14 +104,6 @@ Hat die Schwangerschaft bei Arbeitsantritt noch nicht bestanden, hat die Mitarbe
 von 100 % des nach § 7 berechneten Lohnes.
 2
 Hat die Schwangerschaft bei Arbeitsantritt schon bestanden, hat die Mitarbeiterin Anspruch auf 80 % des nach § 7 berechneten Lohnes.
-3
-Wird das Arbeitsverhältnis auf Wunsch der Mitarbeiterin nach Beendigung
-des bezahlten bzw. unbezahlten Mutterschaftsurlaubs nicht für mindestens
-3 Monate fortgesetzt, hat sie einen Anspruch auf 80 % des nach § 7 berechneten Lohnes.
-4
-Wird der Beschäftigungsgrad auf Wunsch der Mitarbeiterin auf einen Zeitpunkt innerhalb von 3 Monaten nach Beendigung des bezahlten bzw. unbezahlten Mutterschaftsurlaubs reduziert, besteht ein Lohnanspruch von 80 %
-des nach § 7 berechneten Lohnes, mindestens aber in Höhe des Lohnes nach
-Reduktion des Beschäftigungsgrades.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -111,6 +113,15 @@ GS 37.0370
 
 153.13
 
+3
+
+Wird das Arbeitsverhältnis auf Wunsch der Mitarbeiterin nach Beendigung
+des bezahlten bzw. unbezahlten Mutterschaftsurlaubs nicht für mindestens
+3 Monate fortgesetzt, hat sie einen Anspruch auf 80 % des nach § 7 berechneten Lohnes.
+4
+Wird der Beschäftigungsgrad auf Wunsch der Mitarbeiterin auf einen Zeitpunkt innerhalb von 3 Monaten nach Beendigung des bezahlten bzw. unbezahlten Mutterschaftsurlaubs reduziert, besteht ein Lohnanspruch von 80 %
+des nach § 7 berechneten Lohnes, mindestens aber in Höhe des Lohnes nach
+Reduktion des Beschäftigungsgrades.
 § 7
 Berechnung und Ausrichtung des Lohnes
 1
@@ -143,6 +154,14 @@ Nach Ablauf des unbezahlten Mutterschaftsurlaubs erhält die Mitarbeiterin im
 Rahmen der betrieblichen Möglichkeiten die gleiche oder eine ähnliche Funktion zugewiesen.
 3
 Es besteht kein Anspruch auf Weiterbeschäftigung nach Reduktion des Beschäftigungsgrades; eine Weiterbeschäftigung erfolgt im Rahmen der betrieblichen Möglichkeiten.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.0370
+
+4
+
+153.13
+
 § 11
 Bezahlter Vaterschaftsurlaub
 1
@@ -154,16 +173,7 @@ Bei einer Mehrlingsgeburt besteht ebenfalls nur ein Anspruch auf 10 Arbeitstage 
 Der Urlaub ist innerhalb von 6 Monaten ab dem Tag der Geburt zu beziehen. *
 4
 Die Urlaubstage können aneinander oder einzeln bezogen werden.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 37.0370
-
-4
-
-153.13
-
 5
-
 Während der Dauer der Lohnfortzahlung fällt die Erwerbsausfallentschädigung des Bundes an den Arbeitgeber. *
 § 12
 Unbezahlter Vaterschaftsurlaub
@@ -198,17 +208,6 @@ des Urlaubs nach sich.
 2
 Der bezahlte Mutterschaftsurlaub wird nicht an die Dauer der Lohnfortzahlung
 bei Krankheit oder Unfall angerechnet.
-§ 15
-Änderung bisherigen Rechts
-1
-Die Verordnung vom 24. März 20091) über die Vergütung während der Ausbildung wird wie folgt geändert: ...2)
-§ 16
-Aufhebung bisherigen Rechts
-1
-Die Verordnung vom 13. Mai 1997 3) über den Schwangerschafts-, Mutterschafts-, Vaterschafts- und Adoptionsurlaub wird aufgehoben.
-1) GS 36.1044, SGS 155.11
-2) GS 37.373
-3) GS 32.816
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -218,10 +217,22 @@ GS 37.0370
 
 153.13
 
+§ 15
+Änderung bisherigen Rechts
+1
+Die Verordnung vom 24. März 20091) über die Vergütung während der Ausbildung wird wie folgt geändert: ...2)
+§ 16
+Aufhebung bisherigen Rechts
+1
+Die Verordnung vom 13. Mai 1997 3) über den Schwangerschafts-, Mutterschafts-, Vaterschafts- und Adoptionsurlaub wird aufgehoben.
 § 17
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. Mai 2011 in Kraft.
+
+1) GS 36.1044, SGS 155.11
+2) GS 37.373
+3) GS 32.816
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -292,6 +303,16 @@ eingefügt
 
 GS 2020.116
 
+16.11.2021
+
+01.07.2021
+
+§ 5a
+
+eingefügt
+
+GS 2021.093
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0370
@@ -320,6 +341,16 @@ Erlass
 Erstfassung
 
 GS 37.0370
+
+§ 5a
+
+16.11.2021
+
+01.07.2021
+
+eingefügt
+
+GS 2021.093
 
 § 11 Abs. 1
 
