@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "805"
 title: "Medizinalberufeverordnung"
 lang: "de"
-version: "2021-02-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/805/versions/3712/show_as_json"
+version: "2021-07-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/805/versions/3753/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11179"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Medizinalberufeverordnung \*
 
 (MbV)
 
-vom 28.04.2009 (Stand 01.02.2021)
+vom 28.04.2009 (Stand 01.07.2021)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -190,6 +190,8 @@ Ausserdem ist die Praxis- oder Betriebsadresse anzugeben.
 
 <sup>3</sup> Erfolgt die Stellvertretung durch eine universitäre Medizinalperson, die im Kanton Luzern bereits eine entsprechende Berufsausübungsbewilligung besitzt, genügt eine Meldung mit den Angaben über die Personalien, den Umfang und die Zeitdauer der Stellvertretung. \*
 
+<sup>4</sup> Die zuständige Dienststelle kann einen Stellvertreter oder eine Stellvertreterin, der oder die die Praxis einer verstorbenen fachlich eigenverantwortlich tätigen universitären Medizinalperson vorübergehend fortführt, bewilligen. \*
+
 ###### § 17 Assistenz \*
 
 <sup>1</sup> Als Assistentinnen und Assistenten gelten Personen, die unter fachlicher Kontrolle einer universitären Medizinalperson mit Berufsausübungsbewilligung in einem Medizinalberuf tätig sind. \*
@@ -204,7 +206,8 @@ Ausserdem ist die Praxis- oder Betriebsadresse anzugeben.
 <sup>3</sup> Die Bewilligung ist befristet: \*
 
 - a. \* bei Ärztinnen und Ärzten, Apothekerinnen und Apothekern sowie Chiropraktorinnen und Chiropraktoren längstens bis zum Erwerb des Weiterbildungstitels,
-- b. bei Zahnärztinnen und Zahnärzten für die nach Artikel 42 der eidgenössischen Verordnung über die Krankenversicherung (KVV) vom 27. Juni 1995[^12] erforderliche zweijährige praktische Weiterbildung nach Erwerb des Diploms oder für die praktische Weiterbildung im Hinblick auf den Erwerb eines eidgenössischen Weiterbildungstitels als Fachzahnarzt oder Fachzahnärztin.
+- b. \* bei Zahnärztinnen und Zahnärzten für die nach Artikel 42 der eidgenössischen Verordnung über die Krankenversicherung (KVV) vom 27. Juni 1995[^12] erforderliche zweijährige praktische Weiterbildung nach Erwerb des Diploms oder für die praktische Weiterbildung im Hinblick auf den Erwerb eines eidgenössischen Weiterbildungstitels als Fachzahnarzt oder Fachzahnärztin,
+- c. \* bei Tierärztinnen und Tierärzten für eine praktische Weiterbildung nach Erwerb des Diploms von maximal zwei Jahren.
 
 <sup>4</sup> Die Bewilligung ist für jeden Assistenten und für jede Assistentin einzeln zu beantragen. Bei einem Vollzeitpensum des Bewilligungsinhabers oder der -inhaberin werden Assistentinnen und Assistenten im Umfang von gesamthaft höchstens 200 Stellenprozenten bewilligt. Die zuständige Dienststelle gemäss § 3 Absatz 1 kann in begründeten Fällen Ausnahmen bewilligen. \*
 
@@ -229,7 +232,7 @@ Beginn und Ende des Praktikums sind der zuständigen Dienststelle gemäss § 3 A
 <sup>1</sup> Eine Betriebsbewilligung der Dienststelle Gesundheit und Sport benötigen ambulante ärztliche, zahnärztliche und chiropraktische Praxen,
 
 - a. in denen mehrere fachlich eigenverantwortlich tätige universitäre Medizinalpersonen eine wirtschaftliche Abrechnungseinheit bilden (Gruppen- und Gemeinschaftspraxen) oder
-- b. die wirtschaftlich nicht den für sie fachlich eigenverantwortlich tätigen universitären Medizinalpersonen persönlich gehören.
+- b. \* die wirtschaftlich nicht der Medizinalperson oder den Medizinalpersonen persönlich gehören, die für die Praxis fachlich eigenverantwortlich tätig sind.
 
 <sup>2</sup> Nicht bewilligungspflichtig sind
 
@@ -357,17 +360,21 @@ G 2009 89
 | § 16 Abs. 2, d. | 23.02.2016 | 01.04.2016 | aufgehoben | G 2016 12 |
 | § 16 Abs. 2, e. | 23.02.2016 | 01.04.2016 | aufgehoben | G 2016 12 |
 | § 16 Abs. 3 | 23.02.2016 | 01.04.2016 | eingefügt | G 2016 12 |
+| § 16 Abs. 4 | 15.06.2021 | 01.07.2021 | eingefügt | G 2021-040 |
 | § 17 | 23.02.2016 | 01.04.2016 | Titel geändert | G 2016 12 |
 | § 17 Abs. 1 | 23.02.2016 | 01.04.2016 | geändert | G 2016 12 |
 | § 17 Abs. 2 | 23.02.2016 | 01.04.2016 | eingefügt | G 2016 12 |
 | § 17 Abs. 2 | 15.10.2019 | 01.11.2019 | geändert | G 2019-047 |
 | § 17 Abs. 3 | 23.02.2016 | 01.04.2016 | eingefügt | G 2016 12 |
 | § 17 Abs. 3, a. | 15.10.2019 | 01.11.2019 | geändert | G 2019-047 |
+| § 17 Abs. 3, b. | 15.06.2021 | 01.07.2021 | geändert | G 2021-040 |
+| § 17 Abs. 3, c. | 15.06.2021 | 01.07.2021 | eingefügt | G 2021-040 |
 | § 17 Abs. 4 | 23.02.2016 | 01.04.2016 | eingefügt | G 2016 12 |
 | § 17 Abs. 5 | 23.02.2016 | 01.04.2016 | eingefügt | G 2016 12 |
 | § 17a | 23.02.2016 | 01.04.2016 | eingefügt | G 2016 12 |
 | Titel 3a | 05.01.2021 | 01.01.2021 | eingefügt | G 2021-005 |
 | § 17b | 05.01.2021 | 01.01.2021 | eingefügt | G 2021-005 |
+| § 17b Abs. 1, b. | 15.06.2021 | 01.07.2021 | geändert | G 2021-040 |
 | § 17c | 05.01.2021 | 01.01.2021 | eingefügt | G 2021-005 |
 | § 17d | 05.01.2021 | 01.01.2021 | eingefügt | G 2021-005 |
 | § 18 Abs. 1, a. | 23.02.2016 | 01.04.2016 | geändert | G 2016 12 |
@@ -466,6 +473,10 @@ G 2009 89
 | 05.01.2021 | 01.01.2021 | § 19 Abs. 2 | geändert | G 2021-005 |
 | 05.01.2021 | 01.01.2021 | § 20 Abs. 1 | geändert | G 2021-005 |
 | 19.01.2021 | 01.02.2021 | § 14 Abs. 1<sup>bis</sup> | geändert | G 2021-010 |
+| 15.06.2021 | 01.07.2021 | § 16 Abs. 4 | eingefügt | G 2021-040 |
+| 15.06.2021 | 01.07.2021 | § 17 Abs. 3, b. | geändert | G 2021-040 |
+| 15.06.2021 | 01.07.2021 | § 17 Abs. 3, c. | eingefügt | G 2021-040 |
+| 15.06.2021 | 01.07.2021 | § 17b Abs. 1, b. | geändert | G 2021-040 |
 
 [^1]: SRL Nr. 800
 [^2]: SRL Nr. 830 (G 2009 113)
