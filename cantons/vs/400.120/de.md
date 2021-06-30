@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "400.120"
 title: "Reglement über die Übernahme der Fahrkosten im öffentlichen Verkehr der Lernenden und Schüler der Sekundarstufe II"
 lang: "de"
-version: "2020-06-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/400.120/versions/2668/show_as_json"
+version: "2021-07-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/400.120/versions/2905/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19527"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>über die Übernahme der Fahrkosten im öffentlichen Verkehr der Lernenden und Schüler der Sekundarstufe II \*
 
-vom 06.06.2012 (Stand 01.06.2020)
+vom 06.06.2012 (Stand 01.07.2021)
 
 Der Staatsrat des Kantons Wallis
 
@@ -38,6 +38,8 @@ beschliesst:[^1]
 <sup>1</sup> Dieses Reglement regelt die Übernahme der Fahrkosten für öffentliche Verkehrsmittel zwischen den Wohn- und den Schulorten der Lernenden und der Schüler der allgemeinbildenden Sekundarstufe II. \*
 
 <sup>1<sup>bis</sup></sup> Der Kursort (Haltestelle des Zielorts) entspricht dem Hauptbahnhof des Ortes, wo die Ausbildung stattfindet. \*
+
+<sup>1<sup>ter</sup></sup> Der Wohnort (Abfahrtshaltestelle) entspricht der Haltestelle, die dem Wohnsitz des Berechtigten am nächsten liegt. \*
 
 <sup>2</sup> Als "Lernender" gilt die Person, die über einen von der zuständigen kantonalen Behörde genehmigten Lehrvertrag verfügt und eine duale oder eine Vollzeitausbildung in den kantonalen Berufsschulen oder in anerkannten Schulen ausserhalb des Kantons macht oder die Bewilligung für eine berufliche Grundbildung ausserhalb des Kantons hat.
 
@@ -106,7 +108,7 @@ beschliesst:[^1]
 
 <sup>1</sup> Die Fahrkosten werden in Form eines Rail-Checks übernommen, der direkt an die Berechtigten versandt wird. Grundsätzlich kann mit dem Rail-Check ein persönliches und nicht-übertragbares Streckenabonnement erworben werden. \*
 
-<sup>1<sup>bis</sup></sup> Die Höhe des Rail-Checks, berechnet vom Transportunternehmen, entspricht im Prinzip der Hälfte des Betrages eines Streckenabonnements 2. Klasse zwischen dem Wohnort und dem Schulort (nächstgelegener Bahnhof). In jedem Fall entspricht der Maximal-Betrag des Rail-Checks dem halben Preis, auf Basis des Alters des Berechtigten, einen Generalabonnements 2. Klasse. Die Differenz des gewählten Abonnements geht zu Lasten der Eltern. \*
+<sup>1<sup>bis</sup></sup> Der Betrag des Rail-Checks, berechnet vom Transportunternehmen, entspricht im Prinzip der Hälfte des Betrages eines Streckenabonnements 2. Klasse zwischen dem Wohnort und dem Schulort (nächstgelegener Bahnhof). In jedem Fall entspricht der Maximal-Betrag des Rail-Checks dem halben Preis, auf Basis des Alters des Berechtigten, eines Generalabonnements 2. Klasse. Die Differenz des gewählten Abonnements geht zu Lasten der Eltern. \*
 
 <sup>1<sup>ter</sup></sup> Für Lernende, die nur einen Tag in der Woche die Schule besuchen oder zwei - drei Mal pro Jahr einen Blockkurs sowie für Studenten, die während der Woche in einem anerkannten und im Wallis gelegenen Internat wohnen, können maximal 13 Mehrfachfahrkarten zum halben Preis mit dem Rail-Check erwerben. Das in diesem Fall notwendige Halbtaxabonnement, das auch für private Zwecke benutzt werden kann, geht zulasten der Eltern und muss beim Kauf der Mehrfachfahrkarten vorgewiesen werden. \*
 
@@ -118,7 +120,7 @@ beschliesst:[^1]
 
 <sup>4</sup> Je nach Art des gewählten Abonnements oder falls Jugendliche aufgrund der beruflichen Tätigkeit, des Generalabonnements der Eltern oder aus anderen Gründen Vergünstigungen auf die Tarife der Transportunternehmen erhalten, muss der Betrag des Rail-Checks nicht vollständig verwendet werden. \*
 
-<sup>5</sup> Für Anspruchsberechtige, die ihren Rail-Check ab dem Monat November des Schuljahres benutzen, für das er ausgestellt wurde, entspricht der Wert des Rail-Checks der Hälfte des monatlichen Streckenabonnements prorata zur Anzahl der verbleibenden Monate bis zum Ende des Schuljahres. \*
+<sup>5</sup> Für Berechtigte, die ihren Rail-Check ab dem Monat November des Schuljahres benutzen, für das er ausgestellt wurde, entspricht der Betrag des Rail-Checks der Hälfte des monatlichen Streckenabonnements prorata zur Anzahl der verbleibenden Monate bis zum Ende des Schuljahres. \*
 
 ###### Art. 8 Ausgabedaten der Rail-Checks
 
@@ -238,6 +240,9 @@ CSW BO/Abl. 24/2012
 | 10.06.2020 | 01.06.2020 | Art. 7 Abs. 1<sup>bis</sup> | geändert | RO/AGS 2020-045 |
 | 10.06.2020 | 01.06.2020 | Art. 7 Abs. 5 | geändert | RO/AGS 2020-045 |
 | 10.06.2020 | 01.06.2020 | Art. 9 Abs. 3 | geändert | RO/AGS 2020-045 |
+| 26.05.2021 | 01.07.2021 | Art. 2 Abs. 1<sup>ter</sup> | eingefügt | RO/AGS 2021-071 |
+| 26.05.2021 | 01.07.2021 | Art. 7 Abs. 1<sup>bis</sup> | geändert | RO/AGS 2021-071 |
+| 26.05.2021 | 01.07.2021 | Art. 7 Abs. 5 | geändert | RO/AGS 2021-071 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -248,6 +253,7 @@ CSW BO/Abl. 24/2012
 | Ingress | 10.06.2020 | 01.06.2020 | geändert | RO/AGS 2020-045 |
 | Art. 2 Abs. 1 | 19.06.2013 | 01.06.2013 | geändert | BO/Abl. 26/2013 |
 | Art. 2 Abs. 1<sup>bis</sup> | 21.06.2017 | 01.06.2017 | eingefügt | BO/Abl. 27/2017 |
+| Art. 2 Abs. 1<sup>ter</sup> | 26.05.2021 | 01.07.2021 | eingefügt | RO/AGS 2021-071 |
 | Art. 2 Abs. 4, g) | 19.06.2013 | 01.06.2013 | geändert | BO/Abl. 26/2013 |
 | Art. 2 Abs. 5, a) | 19.06.2013 | 01.06.2013 | geändert | BO/Abl. 26/2013 |
 | Art. 2 Abs. 5, b) | 19.06.2013 | 01.06.2013 | geändert | BO/Abl. 26/2013 |
@@ -275,6 +281,7 @@ CSW BO/Abl. 24/2012
 | Art. 7 Abs. 1<sup>bis</sup> | 28.05.2014 | 01.06.2014 | geändert | BO/Abl. 23/2014 |
 | Art. 7 Abs. 1<sup>bis</sup> | 22.06.2016 | 01.06.2016 | geändert | BO/Abl. 27/2016 |
 | Art. 7 Abs. 1<sup>bis</sup> | 10.06.2020 | 01.06.2020 | geändert | RO/AGS 2020-045 |
+| Art. 7 Abs. 1<sup>bis</sup> | 26.05.2021 | 01.07.2021 | geändert | RO/AGS 2021-071 |
 | Art. 7 Abs. 1<sup>ter</sup> | 19.06.2013 | 01.06.2013 | eingefügt | BO/Abl. 26/2013 |
 | Art. 7 Abs. 1<sup>ter</sup> | 28.05.2014 | 01.06.2014 | geändert | BO/Abl. 23/2014 |
 | Art. 7 Abs. 2<sup>bis</sup> | 27.05.2015 | 01.06.2015 | eingefügt | BO/Abl. 23/2015 |
@@ -282,6 +289,7 @@ CSW BO/Abl. 24/2012
 | Art. 7 Abs. 5 | 22.06.2016 | 01.06.2016 | eingefügt | BO/Abl. 27/2016 |
 | Art. 7 Abs. 5 | 20.06.2018 | 01.06.2018 | geändert | BO/Abl. 26/2018 |
 | Art. 7 Abs. 5 | 10.06.2020 | 01.06.2020 | geändert | RO/AGS 2020-045 |
+| Art. 7 Abs. 5 | 26.05.2021 | 01.07.2021 | geändert | RO/AGS 2021-071 |
 | Art. 8 Abs. 1 | 19.06.2013 | 01.06.2013 | geändert | BO/Abl. 26/2013 |
 | Art. 8 Abs. 1<sup>bis</sup> | 19.06.2013 | 01.06.2013 | eingefügt | BO/Abl. 26/2013 |
 | Art. 8 Abs. 2 | 19.06.2013 | 01.06.2013 | geändert | BO/Abl. 26/2013 |

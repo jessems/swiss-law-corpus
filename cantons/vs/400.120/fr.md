@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "400.120"
 title: "Reglement über die Übernahme der Fahrkosten im öffentlichen Verkehr der Lernenden und Schüler der Sekundarstufe II"
 lang: "fr"
-version: "2020-06-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/400.120/versions/2668/show_as_json"
+version: "2021-07-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/400.120/versions/2905/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19527"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Règlement<br>concernant les modalités de prise en charge des frais de déplacement en transport public pour les apprentis et étudiants du secondaire du deuxième degré général \*
 
-du 06.06.2012 (état 01.06.2020)
+du 06.06.2012 (état 01.07.2021)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -38,6 +38,8 @@ arrête:[^1]
 <sup>1</sup> Le présent règlement s'applique à la prise en charge des frais de déplacement en transport public entre les lieux de domicile et de cours des apprentis et des étudiants du secondaire du deuxième degré général. \*
 
 <sup>1<sup>bis</sup></sup> Le lieu de cours (l'arrêt de destination) correspond à la gare principale du lieu où se déroule la formation. \*
+
+<sup>1<sup>ter</sup></sup> Le lieu de domicile (l'arrêt de départ) correspond à l'arrêt le plus proche du domicile de l'ayant droit. \*
 
 <sup>2</sup> Un "apprenti" est une personne au bénéfice d'un contrat d'apprentissage approuvé par l'autorité cantonale compétente, suivant une formation duale ou à plein temps dans les écoles professionnelles cantonales ou reconnues hors canton, ou autorisée à suivre une formation professionnelle initiale hors du canton.
 
@@ -118,7 +120,7 @@ arrête:[^1]
 
 <sup>4</sup> Selon le type d'abonnement choisi et pour les jeunes qui bénéficient de réductions sur les tarifs des entreprises de transport de par l'activité professionnelle, la détention d'un abonnement général des parents ou autres, le montant du rail-check peut ne pas être totalement utilisé. \*
 
-<sup>5</sup> Pour les ayants droit qui utilisent leur rail-check à partir du mois de novembre de l’année scolaire pour laquelle il a été émis, la valeur du rail-check correspond à la moitié du prix mensuel de l'abonnement de parcours au prorata du nombre de mois restant jusqu'à la fin de l'année scolaire. \*
+<sup>5</sup> Pour les ayants droit qui utilisent leur rail-check à partir du mois de novembre de l’année scolaire pour laquelle il a été émis, le montant du rail-check correspond à la moitié du prix mensuel de l'abonnement de parcours au prorata du nombre de mois restant jusqu'à la fin de l'année scolaire. \*
 
 ###### Art. 8 Dates d'émission des rail-check
 
@@ -238,6 +240,9 @@ RCV BO/Abl. 24/2012
 | 10.06.2020 | 01.06.2020 | Art. 7 al. 1<sup>bis</sup> | modifié | RO/AGS 2020-045 |
 | 10.06.2020 | 01.06.2020 | Art. 7 al. 5 | modifié | RO/AGS 2020-045 |
 | 10.06.2020 | 01.06.2020 | Art. 9 al. 3 | modifié | RO/AGS 2020-045 |
+| 26.05.2021 | 01.07.2021 | Art. 2 al. 1<sup>ter</sup> | introduit | RO/AGS 2021-071 |
+| 26.05.2021 | 01.07.2021 | Art. 7 al. 1<sup>bis</sup> | modifié | RO/AGS 2021-071 |
+| 26.05.2021 | 01.07.2021 | Art. 7 al. 5 | modifié | RO/AGS 2021-071 |
 
 # Tableau des modifications par disposition
 
@@ -248,6 +253,7 @@ RCV BO/Abl. 24/2012
 | Préambule | 10.06.2020 | 01.06.2020 | modifié | RO/AGS 2020-045 |
 | Art. 2 al. 1 | 19.06.2013 | 01.06.2013 | modifié | BO/Abl. 26/2013 |
 | Art. 2 al. 1<sup>bis</sup> | 21.06.2017 | 01.06.2017 | introduit | BO/Abl. 27/2017 |
+| Art. 2 al. 1<sup>ter</sup> | 26.05.2021 | 01.07.2021 | introduit | RO/AGS 2021-071 |
 | Art. 2 al. 4, g) | 19.06.2013 | 01.06.2013 | modifié | BO/Abl. 26/2013 |
 | Art. 2 al. 5, a) | 19.06.2013 | 01.06.2013 | modifié | BO/Abl. 26/2013 |
 | Art. 2 al. 5, b) | 19.06.2013 | 01.06.2013 | modifié | BO/Abl. 26/2013 |
@@ -275,6 +281,7 @@ RCV BO/Abl. 24/2012
 | Art. 7 al. 1<sup>bis</sup> | 28.05.2014 | 01.06.2014 | modifié | BO/Abl. 23/2014 |
 | Art. 7 al. 1<sup>bis</sup> | 22.06.2016 | 01.06.2016 | modifié | BO/Abl. 27/2016 |
 | Art. 7 al. 1<sup>bis</sup> | 10.06.2020 | 01.06.2020 | modifié | RO/AGS 2020-045 |
+| Art. 7 al. 1<sup>bis</sup> | 26.05.2021 | 01.07.2021 | modifié | RO/AGS 2021-071 |
 | Art. 7 al. 1<sup>ter</sup> | 19.06.2013 | 01.06.2013 | introduit | BO/Abl. 26/2013 |
 | Art. 7 al. 1<sup>ter</sup> | 28.05.2014 | 01.06.2014 | modifié | BO/Abl. 23/2014 |
 | Art. 7 al. 2<sup>bis</sup> | 27.05.2015 | 01.06.2015 | introduit | BO/Abl. 23/2015 |
@@ -282,6 +289,7 @@ RCV BO/Abl. 24/2012
 | Art. 7 al. 5 | 22.06.2016 | 01.06.2016 | introduit | BO/Abl. 27/2016 |
 | Art. 7 al. 5 | 20.06.2018 | 01.06.2018 | modifié | BO/Abl. 26/2018 |
 | Art. 7 al. 5 | 10.06.2020 | 01.06.2020 | modifié | RO/AGS 2020-045 |
+| Art. 7 al. 5 | 26.05.2021 | 01.07.2021 | modifié | RO/AGS 2021-071 |
 | Art. 8 al. 1 | 19.06.2013 | 01.06.2013 | modifié | BO/Abl. 26/2013 |
 | Art. 8 al. 1<sup>bis</sup> | 19.06.2013 | 01.06.2013 | introduit | BO/Abl. 26/2013 |
 | Art. 8 al. 2 | 19.06.2013 | 01.06.2013 | modifié | BO/Abl. 26/2013 |
