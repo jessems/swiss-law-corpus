@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/145"
 title: "Bundesgesetz vom 30. September 2016 über die Aufarbeitung der fürsorgerischen Zwangsmassnahmen und Fremdplatzierungen vor 1981 (AFZFG)"
 short: "AFZFG"
 lang: "de"
-version: "2020-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/145/20201101/de/xml/fedlex-data-admin-ch-eli-cc-2017-145-20201101-de-xml-1.xml"
+version: "2021-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/145/20210701/de/xml/fedlex-data-admin-ch-eli-cc-2017-145-20210701-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über die Aufarbeitung der fürsorgerischen Zwangsmassnahmen und
 
 (AFZFG)
 
-vom 30. September 2016 (Stand am 1. November 2020)
+vom 30. September 2016 (Stand am 1. Juli 2021)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -85,11 +85,11 @@ Für den Solidaritätsbeitrag gilt überdies Folgendes:
 
 - a. Der Beitrag wird steuerrechtlich Genugtuungssummen nach Artikel 24 Buchstabe g des Bundesgesetzes vom 14. Dezember 1990[^3] über die direkte Bundessteuer und nach Artikel 7 Absatz 4 Buchstabe i des Bundesgesetzes vom 14. Dezember 1990[^4] über die Harmonisierung der direkten Steuern der Kantone und Gemeinden gleichgestellt.
 - b. Er wird schuldbetreibungsrechtlich den Genugtuungsleistungen nach Artikel 92 Absatz 1 Ziffer 9 des Bundesgesetzes vom 11. April 1889[^5] über Schuldbetreibung und Konkurs gleichgestellt.
-- c.[^6] Er führt nicht zu einer Reduktion von Leistungen der Sozialhilfe und von Leistungen gemäss dem Bundesgesetz vom 6. Oktober 2006[^7] über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG).
+- c.[^6] Er führt nicht zu einer Reduktion von Leistungen der Sozialhilfe, von Leistungen gemäss dem Bundesgesetz vom 6. Oktober 2006[^7] über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG) sowie von Leistungen gemäss dem Bundesgesetz vom 19. Juni 2020[^8] über Überbrückungsleistungen für ältere Arbeitslose.
 
 ###### Art. 5 Gesuche
 
-<sup>1</sup> Gesuche um Gewährung des Solidaritätsbeitrags sind bei der zuständigen Behörde einzureichen.[^8]
+<sup>1</sup> Gesuche um Gewährung des Solidaritätsbeitrags sind bei der zuständigen Behörde einzureichen.[^9]
 
 <sup>2</sup> Die gesuchstellende Person muss glaubhaft machen, dass sie ein Opfer im Sinne dieses Gesetzes ist. Dazu legt sie dem Gesuch die Akten sowie weitere Unterlagen bei, die geeignet sind, ihre Opfereigenschaft zu belegen.
 
@@ -97,13 +97,13 @@ Für den Solidaritätsbeitrag gilt überdies Folgendes:
 
 <sup>1</sup> Die zuständige Behörde prüft die Gesuche und entscheidet über die Gewährung des Solidaritätsbeitrags.
 
-<sup>2</sup> Sie darf besonders schützenswerte Personendaten nach Artikel 3 Buchstabe c des Bundesgesetzes vom 19. Juni 1992[^9] über den Datenschutz bearbeiten, soweit dies für die Erfüllung ihrer Aufgabe erforderlich ist.
+<sup>2</sup> Sie darf besonders schützenswerte Personendaten nach Artikel 3 Buchstabe c des Bundesgesetzes vom 19. Juni 1992[^10] über den Datenschutz bearbeiten, soweit dies für die Erfüllung ihrer Aufgabe erforderlich ist.
 
 <sup>3</sup> Sie hört vor ihrem Entscheid die beratende Kommission (Art. 18 Abs. 2) an.
 
-<sup>4</sup> ...[^10]
+<sup>4</sup> ...[^11]
 
-###### Art. 7[^11] Betrag und Auszahlung
+###### Art. 7[^12] Betrag und Auszahlung
 
 <sup>1</sup> Der Solidaritätsbeitrag beträgt pro Opfer 25 000 Franken.
 
@@ -115,7 +115,7 @@ Für den Solidaritätsbeitrag gilt überdies Folgendes:
 
 <sup>2</sup> Im Übrigen gelten die allgemeinen Bestimmungen über die Bundesrechtspflege.
 
-###### Art. 9 Finanzierung[^12]
+###### Art. 9 Finanzierung[^13]
 
 <sup>1</sup>
 
@@ -125,14 +125,14 @@ Die Solidaritätsbeiträge werden finanziert durch:
 - b. freiwillige Zuwendungen der Kantone;
 - c. weitere freiwillige Zuwendungen.
 
-<sup>2</sup> ...[^13]
+<sup>2</sup> ...[^14]
 
 <sup>3</sup>
 
 Für Zuwendungen nach Absatz 1 Buchstaben b und c gilt Folgendes:
 
 - a. Sie werden in der Rechnung des Bundes als Ertrag ausgewiesen.
-- b. Sie sind zweckgebunden im Sinne von Artikel 53 des Finanzhaushaltgesetzes vom 7. Oktober 2005[^14].
+- b. Sie sind zweckgebunden im Sinne von Artikel 53 des Finanzhaushaltgesetzes vom 7. Oktober 2005[^15].
 
 # 3. Abschnitt: Archivierung und Akteneinsicht
 
@@ -180,7 +180,7 @@ Während laufender Schutzfrist wird Zugang zu den Akten nur gewährt, wenn eine 
 
 ###### Art. 14
 
-<sup>1</sup> Die Kantone betreiben Anlaufstellen für die Betroffenen. Diese beraten Betroffene und ihre Angehörigen und leisten den Personen, die von der zuständigen Behörde als Opfer anerkannt werden, Soforthilfe sowie längerfristige Hilfe im Sinne von Artikel 2 Buchstaben a und b des Opferhilfegesetzes vom 23. März 2007[^15] (OHG).
+<sup>1</sup> Die Kantone betreiben Anlaufstellen für die Betroffenen. Diese beraten Betroffene und ihre Angehörigen und leisten den Personen, die von der zuständigen Behörde als Opfer anerkannt werden, Soforthilfe sowie längerfristige Hilfe im Sinne von Artikel 2 Buchstaben a und b des Opferhilfegesetzes vom 23. März 2007[^16] (OHG).
 
 <sup>2</sup> Die Anlaufstellen unterstützen Betroffene bei der Vorbereitung und Einreichung ihrer Gesuche um Gewährung des Solidaritätsbeitrags.
 
@@ -234,7 +234,7 @@ Die zuständige Behörde kann weitere Massnahmen im Interesse der Betroffenen er
 Der Bundesrat erlässt die Ausführungsbestimmungen. Dabei regelt er insbesondere die Einzelheiten:
 
 - a. des Gesuchsverfahrens für die Gewährung eines Solidaritätsbeitrags (Art. 5);
-- b.[^16] ...
+- b.[^17] ...
 - c. der Finanzierung und Umsetzung weiterer Massnahmen nach Artikel 17.
 
 # 8. Abschnitt: Schlussbestimmungen
@@ -245,27 +245,27 @@ Forderungen, die ihren Rechtsgrund unmittelbar in einer fürsorgerischen Zwangsm
 
 ###### Art. 21 Aufhebung und Änderung anderer Erlasse
 
-<sup>1</sup> Das Bundesgesetz vom 21. März 2014[^17] über die Rehabilitierung administrativ versorgter Menschen wird aufgehoben.
+<sup>1</sup> Das Bundesgesetz vom 21. März 2014[^18] über die Rehabilitierung administrativ versorgter Menschen wird aufgehoben.
 
-<sup>2</sup> ...[^18]
+<sup>2</sup> ...[^19]
 
-###### Art. 21a[^19] Übergangsbestimmungen zur Änderung vom 20. Dezember 2019
+###### Art. 21a[^20] Übergangsbestimmungen zur Änderung vom 20. Dezember 2019
 
 <sup>1</sup> Artikel 4 Absatz 6 Buchstabe c in der Fassung der Änderung vom 20. Dezember 2019 gilt auch für Solidaritätsbeiträge, die vor dem Inkrafttreten dieser Änderung ausbezahlt worden sind.
 
-<sup>2</sup> Verfügungen über jährliche Ergänzungsleistungen, für deren Berechnung bei der Anrechnung der Einnahmen nach Artikel 11 ELG[^20] ein Solidaritätsbeitrag berücksichtigt worden ist, sind in Abweichung von Artikel 53 Absatz 2 des Bundesgesetzes vom 6. Oktober 2000[^21] über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG) auf Antrag der versicherten Person in Wiedererwägung zu ziehen, falls diese Änderung einen höheren Betrag der jährlichen Ergänzungsleistung zur Folge hat.
+<sup>2</sup> Verfügungen über jährliche Ergänzungsleistungen, für deren Berechnung bei der Anrechnung der Einnahmen nach Artikel 11 ELG[^21] ein Solidaritätsbeitrag berücksichtigt worden ist, sind in Abweichung von Artikel 53 Absatz 2 des Bundesgesetzes vom 6. Oktober 2000[^22] über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG) auf Antrag der versicherten Person in Wiedererwägung zu ziehen, falls diese Änderung einen höheren Betrag der jährlichen Ergänzungsleistung zur Folge hat.
 
 <sup>3</sup> In Abweichung von Artikel 24 ATSG erlischt der Anspruch auf Nachzahlung von Ergänzungsleistungen aufgrund dieser Änderung nicht.
 
-###### Art. 21b[^22] Übergangsbestimmung zur Änderung vom 19. Juni 2020
+###### Art. 21b[^23] Übergangsbestimmung zur Änderung vom 19. Juni 2020
 
-Gesuche, die zwischen dem 1. April 2018 und dem Inkrafttreten der Änderung vom 19. Juni 2020 bei der zuständigen Behörde eingereicht worden sind, gelten als im Zeitpunkt des Inkrafttretens dieser Änderung eingereicht. Dies gilt auch für Gesuche desselben Zeitraums, auf die nicht eingetreten worden ist, weil die Voraussetzungen für eine Wiederherstellung der Frist nach Artikel 24 des Verwaltungsverfahrens-gesetzes vom 20. Dezember 1968[^23] nicht erfüllt waren.
+Gesuche, die zwischen dem 1. April 2018 und dem Inkrafttreten der Änderung vom 19. Juni 2020 bei der zuständigen Behörde eingereicht worden sind, gelten als im Zeitpunkt des Inkrafttretens dieser Änderung eingereicht. Dies gilt auch für Gesuche desselben Zeitraums, auf die nicht eingetreten worden ist, weil die Voraussetzungen für eine Wiederherstellung der Frist nach Artikel 24 des Verwaltungsverfahrens-gesetzes vom 20. Dezember 1968[^24] nicht erfüllt waren.
 
 ###### Art. 22 Referendum und Inkrafttreten
 
 <sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-<sup>2</sup> Es ist im Bundesblatt zu publizieren, sobald die Volksinitiative «Wiedergutmachung für Verdingkinder und Opfer fürsorgerischer Zwangsmassnahmen (Wiedergutmachungsinitiative)» zurückgezogen[^24] oder abgelehnt worden ist.
+<sup>2</sup> Es ist im Bundesblatt zu publizieren, sobald die Volksinitiative «Wiedergutmachung für Verdingkinder und Opfer fürsorgerischer Zwangsmassnahmen (Wiedergutmachungsinitiative)» zurückgezogen[^25] oder abgelehnt worden ist.
 
 <sup>3</sup> Steht zehn Tage nach Ablauf der Referendumsfrist fest, dass gegen das Gesetz kein Referendum zustande gekommen ist, so tritt es am ersten Tag des dritten Monats nach dem Ablauf der Referendumsfrist in Kraft.
 
@@ -273,30 +273,31 @@ Gesuche, die zwischen dem 1. April 2018 und dem Inkrafttreten der Änderung vom 
 
 <sup>5</sup> Kommt das Referendum zustande und wird das Gesetz in der Volksabstimmung angenommen, so tritt es am Tag nach der Erwahrung der Abstimmungsergebnisse in Kraft.
 
-Datum des Inkrafttretens: 1. April 2017[^25]
+Datum des Inkrafttretens: 1. April 2017[^26]
 
 [^1]: SR 101
 [^2]: BBl 2016 101
 [^3]: SR 642.11
 [^4]: SR 642.14
 [^5]: SR 281.1
-[^6]: Fassung gemäss Ziff. I des BG vom 20. Dez. 2019 (Gewährleistung der Ergänzungsleistungen an die Opfer), in Kraft seit 1. Mai 2020 (AS 2020 1267; BBl 2019 8081 8203).
+[^6]: Fassung gemäss Anhang Ziff. 1 des BG vom 19. Juni 2020 über Überbrückungsleistungen für ältere Arbeitslose, in Kraft seit 1. Juli 2021 (AS 2021 373; BBl 2019 8251).
 [^7]: SR 831.30
-[^8]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020 (Streichung der Frist zur Einreichung der Gesuche um Solidaritätsbeiträge), in Kraft seit 1. Nov. 2020 (AS 2020 4175; BBl 2020 1639 1653).
-[^9]: SR 235.1
-[^10]: Aufgehoben durch Ziff. I des BG vom 19. Juni 2020 (Streichung der Frist zur Einreichung der Gesuche um Solidaritätsbeiträge), mit Wirkung seit 1. Nov. 2020 (AS 2020 4175; BBl 2020 1639 1653).
-[^11]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020 (Streichung der Frist zur Einreichung der Gesuche um Solidaritätsbeiträge), in Kraft seit 1. Nov. 2020 (AS 2020 4175; BBl 2020 1639 1653).
+[^8]: SR 837.2
+[^9]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020 (Streichung der Frist zur Einreichung der Gesuche um Solidaritätsbeiträge), in Kraft seit 1. Nov. 2020 (AS 2020 4175; BBl 2020 1639 1653).
+[^10]: SR 235.1
+[^11]: Aufgehoben durch Ziff. I des BG vom 19. Juni 2020 (Streichung der Frist zur Einreichung der Gesuche um Solidaritätsbeiträge), mit Wirkung seit 1. Nov. 2020 (AS 2020 4175; BBl 2020 1639 1653).
 [^12]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020 (Streichung der Frist zur Einreichung der Gesuche um Solidaritätsbeiträge), in Kraft seit 1. Nov. 2020 (AS 2020 4175; BBl 2020 1639 1653).
-[^13]: Aufgehoben durch Ziff. I des BG vom 19. Juni 2020 (Streichung der Frist zur Einreichung der Gesuche um Solidaritätsbeiträge), mit Wirkung seit 1. Nov. 2020 (AS 2020 4175; BBl 2020 1639 1653).
-[^14]: SR 611.0
-[^15]: SR 312.5
-[^16]: Aufgehoben durch Ziff. I des BG vom 19. Juni 2020 (Streichung der Frist zur Einreichung der Gesuche um Solidaritätsbeiträge), mit Wirkung seit 1. Nov. 2020 (AS 2020 4175; BBl 2020 1639 1653).
-[^17]: [AS 2014 2293]
-[^18]: Die Änderung kann unter AS 2017 753 konsultiert werden.
-[^19]: Eingefügt durch Ziff. I des BG vom 20. Dez. 2019 (Gewährleistung der Ergänzungsleistungen an die Opfer), in Kraft seit 1. Mai 2020 (AS 2020 1267; BBl 2019 8081 8203).
-[^20]: SR 831.30
-[^21]: SR 830.1
-[^22]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020 (Streichung der Frist zur Einreichung der Gesuche um Solidaritätsbeiträge), in Kraft seit 1. Nov. 2020 (AS 2020 4175; BBl 2020 1639 1653).
-[^23]: SR 172.021
-[^24]: BBl 2016 7924, 2017 773
-[^25]: Siehe Art. 22 Abs. 3
+[^13]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020 (Streichung der Frist zur Einreichung der Gesuche um Solidaritätsbeiträge), in Kraft seit 1. Nov. 2020 (AS 2020 4175; BBl 2020 1639 1653).
+[^14]: Aufgehoben durch Ziff. I des BG vom 19. Juni 2020 (Streichung der Frist zur Einreichung der Gesuche um Solidaritätsbeiträge), mit Wirkung seit 1. Nov. 2020 (AS 2020 4175; BBl 2020 1639 1653).
+[^15]: SR 611.0
+[^16]: SR 312.5
+[^17]: Aufgehoben durch Ziff. I des BG vom 19. Juni 2020 (Streichung der Frist zur Einreichung der Gesuche um Solidaritätsbeiträge), mit Wirkung seit 1. Nov. 2020 (AS 2020 4175; BBl 2020 1639 1653).
+[^18]: [AS 2014 2293]
+[^19]: Die Änderung kann unter AS 2017 753 konsultiert werden.
+[^20]: Eingefügt durch Ziff. I des BG vom 20. Dez. 2019 (Gewährleistung der Ergänzungsleistungen an die Opfer), in Kraft seit 1. Mai 2020 (AS 2020 1267; BBl 2019 8081 8203).
+[^21]: SR 831.30
+[^22]: SR 830.1
+[^23]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020 (Streichung der Frist zur Einreichung der Gesuche um Solidaritätsbeiträge), in Kraft seit 1. Nov. 2020 (AS 2020 4175; BBl 2020 1639 1653).
+[^24]: SR 172.021
+[^25]: BBl 2016 7924; 2017 773
+[^26]: Siehe Art. 22 Abs. 3
