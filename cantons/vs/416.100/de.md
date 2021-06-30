@@ -1,487 +1,1099 @@
 ---
 jurisdiction: "VS"
 number: "416.100"
-title: "Verordnung über die Ausbildungsbeiträge (Stipendien und Ausbildungsdarlehen)"
+title: "Verordnung über Stipendien und Studiendarlehen"
 lang: "de"
-version: "2020-07-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/416.100/versions/2663/show_as_json"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/207321/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18769"
-format: "lexwork"
+format: "pdf"
 ---
 
 416.100
 
-Verordnung<br>über die Ausbildungsbeiträge (Stipendien und Ausbildungsdarlehen) \*
-
-(VAB)
-
-vom 24.06.2011 (Stand 01.07.2020)
+Verordnung
+über Stipendien und Studiendarlehen
+(VSSD)
+vom 16.06.2021 (Stand 01.07.2021)
 
 Der Staatsrat des Kantons Wallis
+eingesehen Artikel 57 Absatz 2 der Kantonsverfassung;
+eingesehen das Gesetz über Stipendien und Studiendarlehenvom 18. November 2010 (GSSD);
+auf Antrag des für die Bildung zuständigen Departements,
+verordnet 1):
+
+1 Allgemeine Bestimmungen
+Art. 1
+
+Zweck und Anwendungsbereich
+
+Die vorliegende Verordnung regelt die Anwendungsmodalitäten des Gesetzes über Stipendien und Studiendarlehen (GSSD).
+1
+
+Art. 2
+
+Anerkannte Ausbildungen
+
+Personen, die eine im Sinne von Artikel 7 und 8 GSSD anerkannte Ausbildung mit einer Dauer von mindestens einem Semester absolvieren, können
+eine Ausbildungshilfe (nachstehend: Hilfe) erhalten.
+1
+
+Der Besuch einer Klasse der Sekundarstufe I im Sinne von Artikel 7 Absatz 1 Buchstabe b GSSD ist einer nachobligatorischen Ausbildung gleichgestellt
+2
+
+1)
+
+In der vorliegenden Verordnung gilt jede Bezeichnung der Person, des Status oder der
+Funktion in gleicher Weise für Mann und Frau.
+* Änderungstabellen am Schluss des Erlasses
+
+1
+
+416.100
+Die für Stipendien und Studiendarlehen zuständige Dienststelle (nachfolgend: die Dienststelle) führt und aktualisiert:
+3
+
+a)
+b)
+
+die Liste der anerkannten Ausbildungsgänge, die Massnahmen für
+den Übertritt anbieten, und
+die Liste der anerkannten Ausbildungsgänge, die Vorbereitungskurse
+für eine Ausbildung anbieten, unter der Bedingung, dass diese nach
+Abschluss der obligatorischen Schule, der Berufslehre oder der Ausbildung auf Sekundarstufe II beginnen.
+
+Als berufliche Weiterbildungen im Sinne von Artikel 12 Absatz 1 Buchstabe c Ziffer 1 GSSD gelten postgraduale Ausbildungen vom Typ Certificate
+of Advanced Studies (CAS), Diploma of Advanced Studies (DAS) und Master of Advanced Studies (MAS).
+4
+
+Art. 3
+
+Datenerfassung und -verarbeitung
+
+Die Sektion Stipendien und Studiendarlehen (nachfolgend: die Sektion)
+verfügt über die folgenden steuerlichen Daten:
+1
+
+a)
+b)
+c)
+d)
+
+2
+
+Name, Vorname und Nummer des Steuerpflichtigen;
+Art der Besteuerung (Standard- oder Quellenbesteuerung);
+Veranlagungsstatus (provisorisch, ordentlich, definitiv, nach Ermessen, u.s.w.);
+Veranlagungsverfügung oder -protokoll und insbesondere folgende
+Veranlagungsrubriken:
+1.
+Reineinkommen (2400),
+2.
+Vermögen/Total Aktiven (3500),
+3.
+Vermögen in einem anderen Kanton (4200),
+4.
+Vermögen im Ausland (4300),
+5.
+Wert der privaten Gebäude in der Wohngemeinde (2920),
+6.
+Wert der privaten Gebäude ausserhalb der Wohngemeinde
+(2922),
+7.
+Wert der privaten Grundgüter in der Wohngemeinde (2921),
+8.
+Wert der privaten Grundgüter ausserhalb der Wohngemeinde
+(2923),
+9.
+Total der Schulden und Pauschalabzüge (4000),
+10. Beiträge für anerkannte Formen der gebundenen Selbstvorsorge (Säule 3a) des Steuerpflichtigen (2210),
+11. Beiträge für anerkannte Formen der gebundenen Selbstvorsorge (Säule 3a) des Ehegatten (2220),
+
+416.100
+12.
+13.
+14.
+15.
+16.
+17.
+18.
+19.
 
-eingesehen das Gesetz über die Ausbildungsbeiträge vom 18. November 2010;
+Einkommen aus Liegenschaften im Wallis (1110),
+Einkommen aus Liegenschaften gelegen in einem anderen
+Schweizer Kanton (1120),
+Einkommen aus Liegenschaften gelegen im Ausland (1130),
+Unterhaltsbeiträge oder Kapitalabfindung bei Scheidung oder
+Trennung für Ex-Ehegatten (1410),
+Unterhaltsbeiträge oder Kapitalabfindung bei Scheidung oder
+Trennung für Kinder (1420),
+bezahlte Unterhaltsbeiträge oder Renten und dauernde Lasten
+sowie im Kanton nicht steuerpflichtige Einkommen (2531),
+bezogene Kapitalleistungen des Steuerpflichtigen 1 (1010),
+bezogene Kapitalleistungen des Steuerpflichtigen 2 (1020).
 
-auf Antrag des für die Bildung zuständigen Departements, \*
+Sie ist berechtigt, diese Daten ausschliesslich im Rahmen eines Gesuchs
+auf Ausbildungshilfe zu verarbeiten.
+2
 
-verordnet:
+Die in Absatz 1 dieses Artikels erwähnten Daten sind ebenfalls per OnlineKommunikation zugänglich.
+3
 
-# 1 Allgemeine Bestimmungen
+Art. 4
 
-###### Art. 1 Zweck und Anwendungsbereich
+Grenzen des Datenzugriffs
 
-<sup>1</sup> Die vorliegende Verordnung regelt die Anwendungsmodalitäten des Gesetzes über die Ausbildungsbeiträge (GAB).
+Nur die Personen, die ein Gesuch auf Ausbildungshilfe bearbeiten, haben
+Zugriff auf die für die Bearbeitung notwendigen steuerlichen Daten.
+1
 
-###### Art. 2 Gleichbehandlung
+2 Berechnungsmodus
+2.1 Grundsätze
+Art. 5
 
-<sup>1</sup> In der vorliegenden Verordnung gilt jede Bezeichnung der Person, des Statuts oder der Funktion in gleicher Weise für Mann oder Frau.
+Berechnung der Hilfe
 
-###### Art. 3 Anerkannte Ausbildungen
+Die Hilfe wird auf der Grundlage des Budgets der Person in Ausbildung
+berechnet, dieses ergibt sich aus der Differenz zwischen:
+1
 
-<sup>1</sup> Personen, die eine im Sinne der Artikel 7 und 8 des GAB anerkannte Ausbildung mit einer Dauer von mindestens einem Semester absolvieren, können einen Ausbildungsbeitrag erhalten. \*
+a)
 
-# 2 Berechnungsmodus
+b)
 
-###### Art. 4 \* Berechnung des Ausbildungsbeitrags
+den Mitteln der Person in Ausbildung, ihres Ehegatten oder ihres eingetragenen Partners und denen ihrer Eltern oder anderer Personen,
+die gesetzlich zur Finanzierung der Ausbildung verpflichtet sind, sowie
+den Leistungen Dritter, und
+den anerkannten Kosten für die Ausbildung und Lebenshaltung der
+Person in Ausbildung.
 
-<sup>1</sup> Bei der Berechnung des Ausbildungsbeitrags werden folgende Elemente hinzugezogen:
+3
 
-- a) \* die anerkannten Höchstkosten je nach Art der Ausbildung gemäss Anhang 1 der vorliegenden Verordnung. Bei Ausbildungen im Ausland, in dem der Lebensstandard unter jenem in der Schweiz liegt, werden die anerkannten Höchstkosten an die Lebenshaltungskosten am Ausbildungsort angepasst;
-- b) die finanziellen Mittel des Antragstellers, namentlich:
-  -  die persönlichen Einkünfte,
-  -  fünf Prozent des Nettovermögens sowie,
-  -  der Elternbeitrag.
+416.100
+Art. 6
 
-<sup>2</sup> Der Ausbildungsbeitrag errechnet sich gestützt auf die anerkannten Höchstkosten nach Abzug der finanziellen Mittel des Antragstellers.
+Massgebende Steuerveranlagungen
 
-<sup>3</sup> Bei Ausbildungen, für die ein Schulgeld von über 6'000 Franken pro Jahr bezahlt werden muss, werden die in Anhang 1 der vorliegenden Verordnung festgelegten anerkannten Höchstkosten um jenen Anteil erhöht, der 6'000 Franken übersteigt. Dieser Anteil kann nicht höher sein als 5'000 Franken.
+Die finanziellen Mittel der Eltern oder anderer Personen, die gesetzlich zur
+Finanzierung der Ausbildung verpflichtet sind, werden auf der Grundlage
+der Steuerveranlagung ermittelt, die gegenüber dem Beginn des Schuljahres, für das ein Gesuch gestellt wird, 2 Jahre zurückliegt.
+1
 
-###### Art. 5 \* Finanzielle Mittel
+Das Reinvermögen der Person in Ausbildung, ihres Ehegatten oder ihres
+eingetragenen Partners wird auf der Grundlage der Steuerveranlagung ermittelt, die gegenüber dem Beginn des Schuljahres, für das ein Gesuch gestellt wird, ein Jahr zurückliegt.
+2
 
-<sup>1</sup> Zu den finanziellen Mitteln des Antragstellers gehören:
+Bei Veranlagung nach pflichtgemässem Ermessen dient diese als Grundlage für die Berechnung der Hilfe.
+3
 
-- a) die persönlichen Einkünfte, das heisst:
-  -  das Bruttoeinkommen, namentlich Lohn, Nebenverdienste, Renten, Unterhaltsbeiträge und andere Stipendien, die er im gleichen Jahr erhält, für welches er den Antrag stellt. Davon wird eine Franchise von 30 Prozent, mindestens aber 6'000 Franken, abgezogen. Ebenfalls abgezogen wird der Anteil der Person in Ausbildung am Negativsaldo des Familienbudgets, der unter Artikel 7 Absatz 4 der vorliegenden Verordnung definiert ist. Erfüllt ein Antragsteller die Bestimmungen von Artikel 12 der vorliegenden Verordnung, liegt die Mindestfranchise bei 30'000 Franken,
-  -  Falls es sich um einen verheirateten oder in eingetragener Partnerschaft lebenden Antragsteller handelt: das erwirtschaftete Bruttoeinkommen sowie das erwirtschaftete Einkommen seines Partners des Jahres, für das eine Hilfe beantragt wird. Davon wird eine Franchise von 50 Prozent, mindestens aber 12'000 Franken, abgezogen. Ebenfalls abgezogen wird der Anteil der Person in Ausbildung am Negativsaldo des Familienbudgets, der unter Artikel 7 Absatz 4 der vorliegenden Verordnung definiert ist. Erfüllt ein Antragsteller die Bestimmungen von Artikel 12 der vorliegenden Verordnung, liegt die Mindestfranchise bei 45'000 Franken,
-  -  Falls es sich um einen Vollwaisen handelt: das erwirtschaftete Bruttoeinkommen für jenes Jahr, für das eine Hilfe beantragt wird; dies nach Abzug einer Franchise von 30 Prozent, wobei aber mindestens 30'000 Franken abgezogen werden;
-- b) \* fünf Prozent des steuerbaren Nettovermögens, wenn positiv;
-- c) \* der Elternbeitrag, unter Vorbehalt der Bestimmungen in Artikel 12 der vorliegenden Verordnung.
+Wenn die massgebende Steuerveranlagung nicht rechtskräftig ist, wird
+das zu berücksichtigende Einkommen auf Grundlage der ordentlichen oder
+provisorischen Veranlagung, oder, sofern eine solche nicht vorliegt, auf
+Grundlage der letzten rechtskräftigen Veranlagung ermittelt.
+4
 
-<sup>2</sup> Falls die unter Absatz 1 Buchstabe a dieses Artikels beschriebenen persönlichen Einkünfte der Person in Ausbildung negativ sind, beträgt der für die Berechnung des Ausbildungsbeitrags berücksichtigte Wert der persönlichen Einkünfte 0. \*
+Liegt keine Steuerveranlagung vor, werden die Mittel auf Grundlage der
+letzten Einkommensnachweise (Löhne, Renten oder andere) und Vermögensbescheinigungen ermittelt. Bruttoeinkommen werden in Höhe von 80
+Prozent berücksichtigt.
+5
 
-###### Art. 6 \* Massgebendes Einkommen der Eltern
+Bei Steuerveranlagungen aus anderen Kantonen oder Ländern werden
+die für die Berechnung der Hilfe notwendigen Daten, soweit zweckmässig,
+übernommen.
+6
 
-<sup>1</sup> Das massgebende Einkommen der Eltern errechnet sich aus der definitiven Steuerveranlagung, die dem Schuljahr, für das ein Gesuch gestellt wird, zwei Jahre zurückliegt. Dieses setzt sich zusammen aus:
+Art. 7
 
-- a) dem Nettoeinkommen vor den persönlichen Abzügen (Ziffer 2400);
-- b) zuzüglich fünf Prozent des aufgewerteten Nettovermögens, der Beiträge für anerkannte Formen der gebunden Selbstvorsorge (Säule 3a) bis zum für Arbeitnehmer zugelassenen Maximalbetrag, der im Ausland erworbenen Einkommens- und Vermögenswerte sowie des negativen Einkommens aus Liegenschaften;
-- c) abzüglich der Unterhaltsbeiträge, welche gemäss des Familienrechts oder einer Vereinbarung überwiesen wurden, sowie der Kapitalleistungen (Ziffern 1010 und 1020).
+Jährlicher Beitrag einer vollständigen Hilfe
 
-<sup>2</sup> Für Personen mit Quellenbesteuerung entspricht das massgebende Einkommen 80 Prozent des besteuerten Bruttoeinkommens des laufenden Jahres oder des Jahres, für das der Antrag gestellt wird, zuzüglich der 5 Prozent des aufgewerteten Nettovermögens.
+Der jährliche Betrag einer vollständigen Hilfe im Sinne von Artikel 17 Absatz 1 GSSD beläuft sich auf:
+1
 
-<sup>3</sup> Wenn die Eltern nicht im gleichen Haushalt leben und unverheiratet, gerichtlich getrennt oder geschieden sind, wird das massgebende Einkommen der beiden Elternteile separat berechnet.
+a)
+b)
 
-<sup>4</sup> Leistet ein Elternteil gerichtlich festgelegte Unterhaltsbeiträge an den Antragsteller, so wird das Einkommen dieses Elternteils nicht berücksichtigt.
+12’000 Franken für eine Ausbildung auf Sekundarstufe;
+16’000 Franken für eine Ausbildung auf Tertiärstufe.
 
-<sup>5</sup> Vorbehalten bleibt die massgebende Steuerperiode bei Sondergesuchen gemäss Artikel 6b der vorliegenden Verordnung.
+Bei Ausbildungen im Ausland, wo der dortige Lebensstandard unter jenem
+in der Schweiz liegt, wird der jährliche Betrag einer vollständigen Hilfe nach
+Absatz 1 an die Lebenshaltungskosten am Ausbildungsort angepasst.
+2
 
-###### Art. 6a \* Aufgewertetes Brutto- und Nettovermögen
+Bei Gewährung einer Hilfe beträgt der jährliche Mindestbetrag eines Stipendiums oder eines Studiendarlehens 500 Franken.
+3
 
-<sup>1</sup> Das aufgewertete Bruttovermögen errechnet sich aus Ziffer 3500 der Steuerveranlagung zuzüglich des auf 145 Prozent aufgewerteten Steuerwerts der Privatgebäude (Ziffern 2920 und 2922). Die ersten 100'000 Franken für Privatgebäude werden nicht aufgewertet und zum Steuerwert berücksichtigt.
+4
 
-<sup>2</sup> Das aufgewertete Nettovermögen entspricht dem aufgewerteten Bruttovermögen, abzüglich Schulden und Pauschalabzüge (Ziffer 4000).
+416.100
+Art. 8
 
-###### Art. 6b \* Sondergesuche
+Personen in Ausbildung mit Kindern
 
-<sup>1</sup> Begründete Sondergesuche können gestellt werden bei:
+Zum jährlichen Betrag einer vollständigen Hilfe nach Artikel 7 der vorliegenden Verordnung wird für jedes Kind, für das die Person in Ausbildung
+aufkommt, eine Pauschale von 4’000 Franken hinzugerechnet.
+1
 
-- a) Änderungen des Zivilstandes (z.B. ledig, verheiratet, verwitwet, geschieden, gerichtlich getrenntlebend, in eingetragener Partnerschaft);
-- b) Änderungen beim Einkommen von mindestens 30 Prozent während zweier aufeinanderfolgender Jahre.
+Art. 9
 
-###### Art. 7 Elternbeitrag \*
+Zusammensetzung der Hilfe
 
-<sup>1</sup> Die Bedürfnisse der Familie werden durch die im Anhang 2 der vorliegenden Verordnung anerkannten Minimalbedürfnisse definiert, denen ein Zuschlag von 1'800 Franken pro Kind in post-obligatorischer Ausbildung hinzugefügt werden. \*
+Die Zusammensetzung der Hilfe aus Stipendien und Studiendarlehen ist
+in Artikel 12 GSSD festgelegt. Bei Grundausbildungen auf tertiärer Stufe
+entscheidet das Departement über die Zusammensetzung, wobei das Stipendium mindestens 2/3 der Ausbildungshilfe entsprechen muss.
+1
 
-<sup>2</sup> Das verfügbare Einkommen der Eltern ergibt sich aus der Differenz zwischen dem massgebenden Einkommen gemäss Artikel 6 der vorliegenden Verordnung und den unter Absatz 1 dieses Artikels beschriebenen Bedürfnissen der Familie. \*
+Wenn das gemäss Artikel 15 Absatz 1 der vorliegenden Verordnung errechnete aufgewertete Nettovermögen 1'000’000 Franken übersteigt, wird
+die Hilfe für eine Grundausbildung auf tertiärer Stufe zu 2/3 in Form von
+Stipendien und zu 1/3 in Form eines Studiendarlehens ausbezahlt.
+2
 
-<sup>3</sup> Bei einem Überschuss des verfügbaren Einkommens der Eltern wird der Elternbeitrag berechnet, indem dieses Einkommen durch die Anzahl unterhaltspflichtiger Kinder geteilt wird; auf diesen Elternbeitrag kann ein vom Departement festgelegter Koeffizient angewendet werden, der vom verfügbaren Globalbudget abhängt. Ist ein oder sind beide Elternteile wiederverheiratet, wird sein/ihr Elternbeitrag um 50 Prozent reduziert. \*
+Art. 10
 
-<sup>4</sup> Ist das verfügbare Einkommen der Eltern negativ, beträgt der anrechenbare Elternbeitrag 0 und der Anteil der Person in Ausbildung am Negativsaldo des Familienbudgets wird berechnet, indem die absoluten Zahlen dieses Einkommens durch die Anzahl zur Familie gehörenden Personen geteilt werden. Dieser Anteil wird beim Einkommen der Person in Ausbildung in Abzug gebracht. \*
+Partiell unabhängige Berechnung der elterlichen Leistungen
 
-###### Art. 8 Aufteilung des Ausbildungsbeitrags
+Bei Personen in Ausbildung, die die Voraussetzungen nach Artikel 18
+GSSD erfüllen, wird die Hilfe für eine Grundausbildung auf tertiärer Stufe
+zu 2/3 in Form von Stipendien und zu 1/3 in Form eines Studiendarlehens
+gewährt.
+1
 
-<sup>1</sup> Der Ausbildungsbeitrag wird wie folgt gewährt: \*
+Der Elternbeitrag wird in Fällen nach Absatz 1 zu 10 Prozent berücksichtigt.
+2
 
-- a) \* in Form eines Stipendiums; dies beim Besuch des Unterrichts der Sekundarstufe I in einer anderen Sprachregion oder bei einer Sport-Kunst-Ausbildung, beim Besuch von Vorbereitungskursen für eine Ausbildung, sofern diese nach Abschluss der obligatorischen Schulzeit erfolgen sowie bei Berufslehren und dem Besuch der Mittelschule;
-- b) \* in Form eines Stipendiums oder Darlehens für Grundbildungen auf tertiärer Stufe, wobei die Höhe des Stipendiums oder Darlehens von den budgetären Möglichkeiten und den Bestimmungen von Artikel 12 des GAB abhängt;
-- c) \* in Form eines Darlehens; dies namentlich für Ausbildungen, welche die reglementarische Studiendauer um mehr als zwei Semester übersteigen, für berufsbegleitende Weiterbildungen, Fortbildungen, universitäre Zweitausbildungen, postgraduale Ausbildungen wie dem Certificate of Advanced Studies (CAS), dem Diploma of Advanced Studies (DAS) und dem Master of Advanced Studies (MAS), für Doktorate sowie Anwalts- und Notariatspraktika.
+2.2 Familienbudget
+Art. 11
 
-###### Art. 9 Beschränkung der finanziellen Hilfe
+Grundsätze
 
-<sup>1</sup> … \*
+Das Familienbudget dient dazu, die finanzielle Situation der Eltern oder
+der anderen Personen, die gesetzlich zum Unterhalt der Person in Ausbildung verpflichtet sind, unter Berücksichtigung der im selben Haushalt
+lebenden Kinder (Minderjährige oder Personen in nachobligatorischer Ausbildung), für die die Familie aufkommt, zu ermitteln.
+1
 
-<sup>2</sup> Ist das gemäss Artikel 6a Absatz 1 der vorliegenden Verordnung errechnete aufgewertete Bruttovermögen höher als 1'000'000 Franken, wird ein allfälliger Ausbildungsbeitrag für Ausbildungen auf tertiärer Ebene nur in Form eines Darlehens gewährt. \*
+Wenn die Eltern verheiratet sind, in einer eingetragenen Partnerschaft
+leben oder unverheiratet einen gemeinsamen Haushalt führen, wird ein
+gemeinsames Budget erstellt.
+2
 
-<sup>3</sup> Nicht gewährt werden: \*
+5
 
-- a) \* Stipendien unter 500 Franken;
-- b) \* Darlehen unter 1'000 Franken.
+416.100
+Wenn die Eltern nicht in einem gemeinsamen Haushalt leben und nicht
+verheiratet sind oder in einer eingetragenen Partnerschaft leben, sie tatsächlich oder aufgrund eines gerichtlichen Entscheids getrennt leben, sie
+geschieden sind oder wieder geheiratet haben, wird für jeden Elternteil ein
+separates Budget erstellt.
+3
 
-<sup>4</sup> Die vom Staat für sämtliche Ausbildungen eines Antragstellers gewährten Darlehen dürfen zusammengezählt nicht höher sein als 50'000 Franken. \*
+Wenn einer der Elternteile der Person in Ausbildung einen gerichtlich festgesetzten Unterhaltsbeitrag (nachfolgend: Alimente) zahlt, wird für diesen
+Elternteil kein Budget erstellt.
+4
 
-###### Art. 9a \* Dauer des Anspruchs auf einen Beitrag für Doktoranden
+Art. 12
 
-<sup>1</sup> Für Doktoranden liegt die Ausbildungsdauer, während der ein Anspruch auf einen Beitrag besteht, bei maximal drei Jahren.
+Massgebendes Einkommen der Eltern oder anderer Personen,
+die gesetzlich zur Finanzierung der Ausbildung verpflichtet sind
 
-# 3 Besondere Bestimmungen
+Das massgebende Einkommen der Eltern oder anderen Personen, die gesetzlich zur Finanzierung der Ausbildung verpflichtet sind, errechnet sich
+auf Grundlage der massgebenden Steuerveranlagung nach Artikel 6 der
+vorliegenden Verordnung. Es setzt sich zusammen aus:
+1
 
-###### Art. 10 \* Antragsteller mit Kindern
+a)
+b)
 
-<sup>1</sup> Zu den anerkannten Höchstbeträgen unter Anhang 1 der vorliegenden Verordnung wird für jedes Kind, für das der Antragsteller aufkommt, eine Pauschale von 4'000 Franken hinzugefügt.
+c)
 
-###### Art. 11 \* …
+dem Reineinkommen vor den persönlichen Abzügen (Ziffer 2400);
+zuzüglich:
+1.
+5 Prozent des aufgewerteten Nettovermögens,
+2.
+der Beiträge für anerkannte Formen der gebundenen Selbstvorsorge (Säule 3a) bis zu dem für Arbeitnehmer zugelassenen
+Maximalbetrag,
+3.
+des im Ausland erzielten Einkommens, sowie
+4.
+des negativen Einkommens aus Liegenschaften;
+abzüglich:
+1.
+der gemäss dem Familienrecht oder einer Vereinbarung gezahlten Alimente, sowie
+2.
+der erhaltenen Kapitalleistungen (Ziffern 1010 und 1020).
 
-###### Art. 12 Partiell unabhängige Berechnung der elterlichen Leistungen
+Bei Personen mit Quellenbesteuerung entspricht das massgebende Einkommen 80 Prozent des steuerpflichtigen Bruttoeinkommens des Jahres
+der massgebenden Steuerveranlagung, zuzüglich 5 Prozent des aufgewerteten Nettovermögens und der erhaltenen Alimente.
+2
 
-<sup>1</sup> Das Einkommen der Eltern wird unter Vorbehalt von Absatz 3 des vorliegenden Artikels nicht berücksichtigt, falls der Antragsteller zu Beginn seiner neuen Ausbildung folgende kumulativen Bedingungen erfüllt: \*
+Nach Vorlage der massgebenden rechtskräftigen Steuerveranlagung für
+das Ausbildungsjahr werden der Hilfsanspruch und der Betrag der Hilfe
+überprüft und der Entscheid wird gegebenenfalls revidiert.
+3
 
-- a) \* er hat sein 25. Altersjahr abgeschlossen;
-- b) \* er hat eine Erstausbildung absolviert, die ihm die Ausübung eines Berufes ermöglicht;
-- c) \* er war während mindestens zwei Jahren finanziell unabhängig und nicht in einem Studiengang eingeschrieben, der mit einem eidgenössisch oder kantonal anerkannten Diplom abgeschlossen wird.
+Der Hilfsanspruch sowie der Betrag der Hilfe können von Amtes wegen
+überprüft werden, sobald die massgebende Steuerveranlagung rechtskräftig geworden ist.
+4
 
-<sup>2</sup> Erfüllt ein Antragsteller die Bedingungen des obigen Absatzes, wird der Ausbildungsbeitrag zu zwei Dritteln in Form eines Darlehens und zu einem Drittel in Form eines Stipendiums überwiesen. \*
+6
 
-<sup>3</sup> Die Obergrenze des massgebenden Einkommens der Eltern, ab der kein Ausbildungsbeitrag gewährt wird, liegt bei 180'000 Franken. \*
+416.100
+Vorbehalten bleibt die massgebende Steuerperiode bei wesentlichen Änderungen der persönlichen Verhältnisse im Sinne von Artikel 33 der vorliegenden Verordnung.
+5
 
-<sup>4</sup> … \*
+Art. 13
 
-###### Art. 13 \* …
+Kosten zur Deckung der Bedürfnisse der Familie
 
-###### Art. 13a \* Sprachkurse
+Folgende Kosten sind zur Deckung der Bedürfnisse der Familie vorgesehen:
+1
 
-<sup>1</sup> Sprachkurse, für die ein Anspruch auf einen Ausbildungsbeitrag besteht, müssen in der jeweiligen Sprache eine Dauer von mindestens einem Semester à 16 Wochen mit jeweils mindestens 20 Wochenstunden aufweisen. \*
+a)
 
-###### Art. 14 \* Berufsbegleitende Weiterbildungen, postgraduale Ausbildungen und Fortbildungen
+b)
 
-<sup>1</sup> Wer namentlich berufsbegleitende Weiterbildungs-, Wiedereingliederungs- oder Umschulungskurse im Hinblick auf einen Fachausweis oder ein eidgenössisches Diplom/Meisterdiplom, Fortbildungen oder postgraduale Ausbildungen absolviert, hat Anspruch auf einen Ausbildungsbeitrag in Form eines Darlehens.
+c)
 
-<sup>2</sup> Die besuchten Kurse müssen zum Erwerb eines vom für Bildung zuständigen Departement anerkannten Zeugnisses oder Diploms führen. Die Hilfe entspricht den Auslagen des Antragstellers für Taxen oder Einschreibegebühren, Bücher, Schulmaterial oder Werkzeuge, Mahlzeiten, Transporte und für andere in Zusammenhang mit dem Kurs stehende Auslagen; ausgenommen sind allerdings Lohnausfälle. Die Beteiligung des Arbeitgebers an den Kosten einer berufsbegleitenden Weiterbildung wird abgezogen.
+d)
 
-<sup>3</sup> Belaufen sich die unter Absatz 2 des vorliegenden Artikels vorgesehenen Kosten auf weniger als 4'000 Franken, werden keine Beiträge gewährt. Die Obergrenze für Darlehen liegt bei jährlich 16'000 Franken.
+e)
 
-<sup>4</sup> Es wird keine Hilfe gewährt, wenn der Antragsteller während des Jahres, für das er eine Hilfe beantragt, ein Bruttoeinkommen von über 36'000 Franken erzielt. Für verheiratete oder in einer eingetragenen Partnerschaft lebende Antragsteller darf das Bruttoeinkommen des Paares 54'000 Franken nicht übersteigen. Beide Ansätze erhöhen sich für jedes unterhaltsberechtigte Kind um 6'000 Franken.
+f)
 
-###### Art. 15 Rückzahlung von Darlehen und Begleichung der Zinsen
+die Pauschale für den Unterhalt, die sich auf Grundlage der Personenzahl des Haushalts und den Pauschalbeträgen errechnet, die in
+Anhang 1, der integraler Bestandteil der vorliegenden Verordnung bildet, definiert sind. Die Pauschale für den Unterhalt deckt namentlich
+den grundlegenden Bedarf an Nahrung, Kleidung und Freizeit ab;
+die Wohnkosten, die sich auf Grundlage der Personenzahl des Haushalts und den Pauschalbeträgen errechnen, die in Anhang 1, der integraler Bestandteil der vorliegenden Verordnung bildet, definiert sind;
+der Integrationszuschlag in Höhe von 1’200 Franken, der für jedes
+Kind in nachobligatorischer Ausbildung im Familienbudget gewährt
+wird;
+der Ausbildungszuschlag in Höhe von 1’800 Franken, der für jedes
+Kind in nachobligatorischer Ausbildung im Familienbudget gewährt
+wird;
+die Krankenversicherungspauschale für jede Person im Haushalt, die
+in Anhang 1, der integraler Bestandteil der vorliegenden Verordnung
+bildet, definiert ist;
+die Pauschale für sonstige Kosten für jede Person im Haushalt, die
+von dem für die Bildung zuständigen Departement (nachfolgend: das
+Departement) nach Alterskategorie und abhängig von den finanziellen
+Ressourcen des Kantons festgelegt wird.
 
-<sup>1</sup> Die Rückzahlungspflicht für Darlehen beginnt im dritten Jahr nach Abschluss des Studiums. Der Abschluss des Studiums entspricht dem Abschluss der Ausbildung, für welche die Darlehen gewährt wurden; die Ausbildung ist nach Fachbereichen zu betrachten. Wird die Ausbildung länger als ein Jahr unterbrochen, so gilt sie als abgeschlossen, es sei denn, die Unterbrechung ist durch ausserordentliche Umstände gerechtfertigt. \*
+Art. 14
 
-<sup>1<sup>bis</sup></sup> Für Doktorate beträgt die maximale Ausbildungsdauer drei Jahre. Danach wird die Ausbildung als abgeschlossen betrachtet. \*
+Familienbudget
 
-<sup>1<sup>ter</sup></sup> Die Rückerstattung der Darlehen muss innerhalb einer Frist von maximal zehn Jahren erfolgt sein. Sie wird auf der Grundlage einer linearen Rückerstattung über zehn Jahre berechnet, beträgt aber mindestens 3'600 Franken in den ersten drei Jahren und anschliessend mindestens 4'800 Franken. \*
+Das Familienbudget errechnet sich aus der Differenz zwischen dem
+massgebenden Einkommen der Eltern und den Kosten zur Deckung der
+Bedürfnisse der Familie.
+1
 
-<sup>2</sup> Bis zum Beginn der Rückzahlungspflicht werden die Darlehen zinslos gewährt. Ab Beginn der Rückzahlungspflicht gilt ein Zinssatz von drei Prozent. \*
+7
 
-<sup>2<sup>bis</sup></sup> Der in Absatz 2 des vorliegenden Artikels erwähnte Zinssatz ist mit den von den Banken angewandten Zinssätzen für Ausbildungskredite nach Artikel 21 Absatz 3 des GAB zu vergleichen. \*
+416.100
+Weist das Budget einen Mittelüberschuss auf, so wird der Elternbeitrag
+berechnet, indem dieser Überschuss durch die Anzahl der Kinder in
+nachobligatorischer Ausbildung geteilt wird und sodann bei der Berechnung
+des Budgets der Person in Ausbildung berücksichtigt wird. Auf den Elternbeitrag kann ein vom Departement festgelegter Koeffizient angewendet
+werden, der vom verfügbaren Globalbudget abhängt. Ist ein oder sind beide Elternteile wiederverheiratet, wird sein/ihr Elternbeitrag um 50 Prozent
+reduziert.
+2
 
-<sup>3</sup> Der Zins wird am Ende jedes Jahres berechnet und dem Schuldner mitgeteilt. Die aufgelaufenen Zinsen werden jeweils nach Ablauf einer Frist von fünf Jahren nach Beginn der Rückzahlungspflicht aber spätestens nach Ablauf des Darlehensvertrags fällig.
+Wenn das Budget einen Kostenüberschuss aufweist und die Person in
+Ausbildung in das Familienbudget integriert wird, so ist der Elternbeitrag
+gleich null und der Anteil der Person in Ausbildung am Negativsaldo des Familienbudgets wird berechnet, indem der absolute Wert dieses Überschusses durch die Anzahl der zur Familie gehörenden Personen geteilt wird. Der
+Anteil der Person in Ausbildung am Negativsaldo der Familie wird bei der
+Berechnung des Budgets der Person in Ausbildung als Kostenposition herangezogen.
+3
 
-<sup>4</sup> Bei Wiederaufnahme einer Ausbildung können die Monatsraten auf begründetes Gesuch hin ausgesetzt werden. Die Zinsen der sistierten Monatsraten bleiben hingegen fällig. \*
+Art. 15
 
-# 4 Verfahren
+Aufgewertetes Brutto- und Nettovermögen
 
-###### Art. 16 Einreichen der Gesuche
+Das aufgewertete Bruttovermögen basiert auf dem Total der Aktiven (Ziffer 3500), des Vermögens in einem anderen Kanton (Ziffer 4200) und des
+Vermögens im Ausland (Ziffer 4300) der massgebenden Steuerveranlagung, zuzüglich des auf Grundlage eines Koeffizienten von 150 Prozent
+aufgewerteten Steuerwerts der Privatgebäude (Ziffern 2920 und 2922) und
+der privaten Grundgüter (Ziffern 2921 und 2923). Die ersten 100’000 Franken für Privatgebäude und private Grundgüter werden nicht aufgewertet
+und zum Steuerwert berücksichtigt.
+1
 
-<sup>1</sup> Die Gesuche für Ausbildungsbeiträge müssen bei der für die Ausbildungsbeiträge zuständigen Dienststelle über den virtuellen Schalter für Stipendien und Ausbildungsdarlehen oder mittels der offiziellen Formulare für das entsprechende Ausbildungsjahr eingereicht werden. Dabei gelten folgende Fristen: \*
+Das aufgewertete Nettovermögen entspricht dem aufgewerteten Bruttovermögen abzüglich Schulden und Pauschalabzüge (Ziffer 4000).
+2
 
-- a) \* bis 30. November für das Herbstsemester oder für das ganze Schuljahr;
-- b) \* bis 31. März für das Frühlingssemester.
+2.3 Budget der Person in Ausbildung
+Art. 16
+1
 
-<sup>2</sup> Die Gesuche sind jährlich zu erneuern.
+Die finanziellen Mittel der Person in Ausbildung sind:
 
-<sup>3</sup> Je nach Gesuch sind dem Dossier folgende Dokumente beizulegen:
+a)
 
-- a) offizielle Einschreibebestätigung der Schule oder des Institutes;
-- b) Lehrvertrag;
-- c) Finanzierungsplan.
+8
 
-<sup>4</sup> Die Kommission kann andere Belege verlangen und wenn nötig die Meinung eines Experten in Sachen Berufsberatung einholen.
+Finanzielle Mittel der Person in Ausbildung
 
-<sup>5</sup> Die Gesuche werden grundsätzlich in der Reihenfolge ihres Eingangs bearbeitet. \*
+das persönliche Einkommen, das heisst:
+1.
+das Bruttoeinkommen sowie das Einkommen des Ehegatten
+oder eingetragenen Partners, namentlich Lohn, Nebenverdienste, Renten, Unterhaltsbeiträge und andere Stipendien, das während des Ausbildungsjahres, auf welches sich das Hilfegesuch
+bezieht, erzielt wird,
 
-<sup>6</sup> … \*
+416.100
+2.
 
-###### Art. 17 Zustellung der Beschlüsse und Überweisung \*
+b)
 
-<sup>1</sup> Grundsätzlich werden die Entscheide innerhalb von drei Monaten nach Einreichen des vollständigen Gesuchs eröffnet. \*
+von diesem Bruttoeinkommen wird ein Freibetrag in Höhe von
+30 Prozent, mindestens jedoch 6’000 Franken, abgezogen,
+3.
+ist das persönliche Einkommen nach Abzug des Freibetrags negativ, beträgt der für die Berechnung der Hilfe zu berücksichtigende Wert gleich 0;
+5 Prozent des steuerbaren Nettovermögens, wenn es positiv ist. Die
+Berechnung erfolgt auf Grundlage der massgebenden Steuerveranlagung der Person in Ausbildung nach Artikel 6 Absatz 2 der vorliegenden Verordnung.
 
-<sup>2</sup> Der Ausbildungsbeitrag wird der begünstigten Person, ihrem gesetzlichen Vertreter oder ihren Eltern überwiesen. Dies mit Ausnahme der Sozialhilfeempfänger, für welche der Ausbildungsbeitrag der zuständigen sozialen Einrichtung überwiesen werden kann. \*
+Art. 17
 
-###### Art. 18 Schlussbestimmungen
+Elternbeitrag
 
-<sup>1</sup> Die vorliegende Verordnung ersetzt das Reglement zur Berechnung der Stipendien und Ausbildungsdarlehen vom 16. Juni 2000. Sie wird im Amtsblatt veröffentlicht und tritt auf den 1. Juli 2011 in Kraft.
+Der Elternbeitrag bestimmt sich nach Artikel 14 Absätze 2 und 3 der vorliegenden Verordnung und wird zu den finanziellen Mitteln der Person in
+Ausbildung hinzugerechnet.
+1
 
-# A1 Anhang 1 zu den Artikeln 4 und 10
+Art. 18
 
-###### Art. A1-1 \* Anerkannte jährliche Höchstbeträge nach Art der Ausbildung aufgelistet:
+Anerkannte Kosten der Ausbildung
 
-<sup>1</sup> Sekundarstufe I (Orientierungsschule) in einer anderen Sprachregion oder einer Sport-Kunst-Ausbildungsstruktur:
+Die anerkannten Kosten der Ausbildung werden im Budget der Person in
+Ausbildung ermittelt. Zu den anerkannten Kosten der Ausbildung gehören:
+1
 
-| Kosten für die Ausbildung inklusive | Maximal anerkannte Kosten |
-|---|---|
-| Mittagessen zuhause | Fr. 4'000 \* |
-| Mittagessen auswärts | Fr. 6'000 \* |
-| Unterkunft und Verpflegung ausserhalb der Familie im Kanton | Fr. 10'500 |
-| Unterkunft und Verpflegung ausserhalb des Kantons | Fr. 12'000 |
+a)
+b)
+c)
+d)
 
-<sup>2</sup> Sekundarstufe II: allgemeinbildener und berufsbildender Zweig (namentlich Gymnasien, Berufsfachschulen, Handels- und Fachmittelschulen); vorbereitende Schulen (namentlich berufsvorbereitende Schulen):
+Ausbildungskosten;
+Reisekosten;
+zusätzliche Kosten für Mahlzeiten, und
+Kosten für die Unterkunft ausserhalb der Familie, sofern gerechtfertigt.
 
-| Kosten für die Ausbildung inklusive | Maximal anerkannte Kosten |
-|---|---|
-| Mittagessen zuhause | Fr. 4'000 \* |
-| Mittagessen auswärts | Fr. 6'000 \* |
-| Unterkunft und Verpflegung ausserhalb der Familie im Kanton | Fr. 10'500 |
-| Unterkunft und Verpflegung ausserhalb des Kantons | Fr. 12'000 |
+Art. 19
 
-<sup>3</sup> Tertiäre Schulen (namentlich Fachhochschulen, Universitäten, eidg. Technische Hochschulen):
+Ausbildungskosten
 
-| Kosten für die Ausbildung inklusive | Maximal anerkannte Kosten |
-|---|---|
-| Mittagessen zuhause | Fr. 5'000 |
-| Mittagessen auswärts | Fr. 7'500 |
-| Unterkunft und Verpflegung ausserhalb der Familie im Kanton | Fr. 13'500 |
-| Unterkunft und Verpflegung ausserhalb des Kantons | Fr. 16'000 |
+Die für die Berechnung der Hilfe herangezogenen jährlichen Ausbildungskosten werden pauschal festgelegt und belaufen sich, unabhängig vom
+Ausbildungsort, für die Ausbildung auf Sekundarstufe, inklusive der Vorbereitungsklassen für den tertiären Bildungsbereich, auf 2’500 Franken und
+für die Ausbildung auf Tertiärstufe auf 3’000 Franken.
+1
 
-<sup>4</sup> Fernstudium.
+Immatrikulationsgebühren und Anmeldegebühren für Prüfungen sind in
+der Ausbildungspauschale enthalten.
+2
 
-| Kosten für die Ausbildung inklusive | Maximal anerkannte Kosten |
-|---|---|
-| Anerkannte Kosten | Fr. 5'000 |
+Betragen die jährlichen Ausbildungskosten in einer Einrichtung in der
+Schweiz mehr als 6’000 Franken, so werden die jährlichen Ausbildungskosten nach Absatz 1 um den Anteil erhöht, der den Betrag von 6’000 Franken
+übersteigt. Dieser Anteil kann nicht höher als 5’000 Franken sein.
+3
 
-# A2 Anhang 2 zu Artikel 7
+9
 
-###### Art. A2-1 \*
+416.100
+Bei Ausbildungen der tertiären Stufe, die die Bedingungen nach Absatz 3
+erfüllen und für die eine Hilfe gewährt wurde, wird der zusätzliche Kostenanteil nach Absatz 3 in Form eines Studiendarlehens bewilligt.
+4
 
-<sup>1</sup> Anerkannte Minimalbedürfnisse:
+Art. 20
 
-| Anzahl im Haushalt lebender Personen | Anerkannte Minimalbedürfnisse |
-|---|---|
-| 1 | Fr. 38'000 \* |
-| 2 | Fr. 50'000 \* |
-| 3 | Fr. 60'000 \* |
-| 4 | Fr. 69'000 \* |
-| 5 | Fr. 78'000 \* |
-| 6 | Fr. 86'000 \* |
-| 7 | Fr. 94'000 \* |
-| 8 | Fr. 102'000 \* |
-| 9 | Fr. 110'000 \* |
-| 10 | Fr. 118'000 \* |
-| 11 | Fr. 126'000 \* |
-| 12 | Fr. 134'000 \* |
-| 13 | Fr. 142'000 \* |
-| 14 | Fr. 150'000 \* |
-| 15 | Fr. 158'000 \* |
-
-CSW BO/Abl. 27/2011
-
-# Änderungstabelle - Nach Beschluss
-
-| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
-|---|---|---|---|---|
-| 24.06.2011 | 01.07.2011 | Erlass | Erstfassung | BO/Abl. 27/2011 |
-| 20.06.2012 | 01.09.2012 | Art. 8 Abs. 1, b) | geändert | BO/Abl. 27/2012 |
-| 20.06.2012 | 01.09.2012 | Art. A1-1 | totalrevidiert | BO/Abl. 27/2012 |
-| 20.06.2012 | 01.09.2012 | Art. A2-1 | totalrevidiert | BO/Abl. 27/2012 |
-| 19.06.2013 | 01.09.2013 | Art. 8 Abs. 1, b) | geändert | BO/Abl. 26/2013 |
-| 03.09.2014 | 01.08.2014 | Erlasstitel | geändert | BO/Abl. 37/2014 |
-| 03.09.2014 | 01.08.2014 | Art. 3 Abs. 1 | geändert | BO/Abl. 37/2014 |
-| 03.09.2014 | 01.08.2014 | Art. 4 | totalrevidiert | BO/Abl. 37/2014 |
-| 03.09.2014 | 01.08.2014 | Art. 5 | totalrevidiert | BO/Abl. 37/2014 |
-| 03.09.2014 | 01.08.2014 | Art. 6 | totalrevidiert | BO/Abl. 37/2014 |
-| 03.09.2014 | 01.08.2014 | Art. 6a | eingefügt | BO/Abl. 37/2014 |
-| 03.09.2014 | 01.08.2014 | Art. 6b | eingefügt | BO/Abl. 37/2014 |
-| 03.09.2014 | 01.08.2014 | Art. 7 Abs. 1 | geändert | BO/Abl. 37/2014 |
-| 03.09.2014 | 01.08.2014 | Art. 7 Abs. 2 | geändert | BO/Abl. 37/2014 |
-| 03.09.2014 | 01.08.2014 | Art. 7 Abs. 3 | geändert | BO/Abl. 37/2014 |
-| 03.09.2014 | 01.08.2014 | Art. 7 Abs. 4 | eingefügt | BO/Abl. 37/2014 |
-| 03.09.2014 | 01.08.2014 | Art. 8 Abs. 1 | geändert | BO/Abl. 37/2014 |
-| 03.09.2014 | 01.08.2014 | Art. 8 Abs. 1, a) | geändert | BO/Abl. 37/2014 |
-| 03.09.2014 | 01.08.2014 | Art. 8 Abs. 1, b) | geändert | BO/Abl. 37/2014 |
-| 03.09.2014 | 01.08.2014 | Art. 8 Abs. 1, c) | geändert | BO/Abl. 37/2014 |
-| 03.09.2014 | 01.08.2014 | Art. 9 Abs. 1 | aufgehoben | BO/Abl. 37/2014 |
-| 03.09.2014 | 01.08.2014 | Art. 9 Abs. 2 | geändert | BO/Abl. 37/2014 |
-| 03.09.2014 | 01.08.2014 | Art. 9 Abs. 3 | geändert | BO/Abl. 37/2014 |
-| 03.09.2014 | 01.08.2014 | Art. 9 Abs. 3, a) | eingefügt | BO/Abl. 37/2014 |
-| 03.09.2014 | 01.08.2014 | Art. 9 Abs. 3, b) | eingefügt | BO/Abl. 37/2014 |
-| 03.09.2014 | 01.08.2014 | Art. 9 Abs. 4 | eingefügt | BO/Abl. 37/2014 |
-| 03.09.2014 | 01.08.2014 | Art. 9a | eingefügt | BO/Abl. 37/2014 |
-| 03.09.2014 | 01.08.2014 | Art. 10 | totalrevidiert | BO/Abl. 37/2014 |
-| 03.09.2014 | 01.08.2014 | Art. 11 | aufgehoben | BO/Abl. 37/2014 |
-| 03.09.2014 | 01.08.2014 | Art. 12 Abs. 1 | geändert | BO/Abl. 37/2014 |
-| 03.09.2014 | 01.08.2014 | Art. 12 Abs. 1, a) | eingefügt | BO/Abl. 37/2014 |
-| 03.09.2014 | 01.08.2014 | Art. 12 Abs. 1, b) | eingefügt | BO/Abl. 37/2014 |
-| 03.09.2014 | 01.08.2014 | Art. 12 Abs. 1, c) | eingefügt | BO/Abl. 37/2014 |
-| 03.09.2014 | 01.08.2014 | Art. 12 Abs. 2 | geändert | BO/Abl. 37/2014 |
-| 03.09.2014 | 01.08.2014 | Art. 12 Abs. 3 | geändert | BO/Abl. 37/2014 |
-| 03.09.2014 | 01.08.2014 | Art. 12 Abs. 4 | aufgehoben | BO/Abl. 37/2014 |
-| 03.09.2014 | 01.08.2014 | Art. 13 | aufgehoben | BO/Abl. 37/2014 |
-| 03.09.2014 | 01.08.2014 | Art. 13a | eingefügt | BO/Abl. 37/2014 |
-| 03.09.2014 | 01.08.2014 | Art. 14 | totalrevidiert | BO/Abl. 37/2014 |
-| 03.09.2014 | 01.08.2014 | Art. 15 Abs. 1 | geändert | BO/Abl. 37/2014 |
-| 03.09.2014 | 01.08.2014 | Art. 15 Abs. 1<sup>bis</sup> | eingefügt | BO/Abl. 37/2014 |
-| 03.09.2014 | 01.08.2014 | Art. 15 Abs. 1<sup>ter</sup> | eingefügt | BO/Abl. 37/2014 |
-| 03.09.2014 | 01.08.2014 | Art. 15 Abs. 2 | geändert | BO/Abl. 37/2014 |
-| 03.09.2014 | 01.08.2014 | Art. 15 Abs. 2<sup>bis</sup> | eingefügt | BO/Abl. 37/2014 |
-| 03.09.2014 | 01.08.2014 | Art. 15 Abs. 4 | eingefügt | BO/Abl. 37/2014 |
-| 03.09.2014 | 01.08.2014 | Art. 16 Abs. 1 | geändert | BO/Abl. 37/2014 |
-| 03.09.2014 | 01.08.2014 | Art. 16 Abs. 1, a) | geändert | BO/Abl. 37/2014 |
-| 03.09.2014 | 01.08.2014 | Art. 16 Abs. 1, b) | geändert | BO/Abl. 37/2014 |
-| 03.09.2014 | 01.08.2014 | Art. 16 Abs. 5 | geändert | BO/Abl. 37/2014 |
-| 03.09.2014 | 01.08.2014 | Art. 16 Abs. 6 | aufgehoben | BO/Abl. 37/2014 |
-| 03.09.2014 | 01.08.2014 | Art. 17 Abs. 1 | geändert | BO/Abl. 37/2014 |
-| 03.09.2014 | 01.08.2014 | Art. A1-1 | totalrevidiert | BO/Abl. 37/2014 |
-| 03.09.2014 | 01.08.2014 | Art. A2-1 | totalrevidiert | BO/Abl. 37/2014 |
-| 22.06.2016 | 01.07.2016 | Art. A1-1 Abs. 1, Tabelle, "Mittagessen zuhause" / "Maximal anerkannte Kosten" | geändert | BO/Abl. 27/2016 |
-| 22.06.2016 | 01.07.2016 | Art. A1-1 Abs. 1, Tabelle, "Mittagessen auswärts" / "Maximal anerkannte Kosten" | geändert | BO/Abl. 27/2016 |
-| 22.06.2016 | 01.07.2016 | Art. A1-1 Abs. 2, Tabelle, "Mittagessen zuhause" / "Maximal anerkannte Kosten" | geändert | BO/Abl. 27/2016 |
-| 22.06.2016 | 01.07.2016 | Art. A1-1 Abs. 2, Tabelle, "Mittagessen auswärts" / "Maximal anerkannte Kosten" | geändert | BO/Abl. 27/2016 |
-| 23.08.2017 | 01.07.2017 | Art. 4 Abs. 1, a) | geändert | BO/Abl. 35/2017 |
-| 23.08.2017 | 01.07.2017 | Art. 15 Abs. 1 | geändert | BO/Abl. 35/2017 |
-| 23.08.2017 | 01.07.2017 | Art. 15 Abs. 1<sup>bis</sup> | geändert | BO/Abl. 35/2017 |
-| 23.08.2017 | 01.07.2017 | Art. 15 Abs. 1<sup>ter</sup> | geändert | BO/Abl. 35/2017 |
-| 23.08.2017 | 01.07.2017 | Art. 15 Abs. 4 | geändert | BO/Abl. 35/2017 |
-| 23.08.2017 | 01.07.2017 | Art. 16 Abs. 1 | geändert | BO/Abl. 35/2017 |
-| 23.08.2017 | 01.07.2017 | Art. 17 | Titel geändert | BO/Abl. 35/2017 |
-| 23.08.2017 | 01.07.2017 | Art. 17 Abs. 2 | eingefügt | BO/Abl. 35/2017 |
-| 23.08.2017 | 01.07.2017 | Art. A2-1 Abs. 1, Tabelle, "1" / "Anerkannte Minimalbedürfnisse" | geändert | BO/Abl. 35/2017 |
-| 23.08.2017 | 01.07.2017 | Art. A2-1 Abs. 1, Tabelle, "2" / "Anerkannte Minimalbedürfnisse" | geändert | BO/Abl. 35/2017 |
-| 23.08.2017 | 01.07.2017 | Art. A2-1 Abs. 1, Tabelle, "3" / "Anerkannte Minimalbedürfnisse" | geändert | BO/Abl. 35/2017 |
-| 23.08.2017 | 01.07.2017 | Art. A2-1 Abs. 1, Tabelle, "4" / "Anerkannte Minimalbedürfnisse" | geändert | BO/Abl. 35/2017 |
-| 23.08.2017 | 01.07.2017 | Art. A2-1 Abs. 1, Tabelle, "5" / "Anerkannte Minimalbedürfnisse" | geändert | BO/Abl. 35/2017 |
-| 23.08.2017 | 01.07.2017 | Art. A2-1 Abs. 1, Tabelle, "6" / "Anerkannte Minimalbedürfnisse" | geändert | BO/Abl. 35/2017 |
-| 23.08.2017 | 01.07.2017 | Art. A2-1 Abs. 1, Tabelle, "7" / "Anerkannte Minimalbedürfnisse" | geändert | BO/Abl. 35/2017 |
-| 23.08.2017 | 01.07.2017 | Art. A2-1 Abs. 1, Tabelle, "8" / "Anerkannte Minimalbedürfnisse" | geändert | BO/Abl. 35/2017 |
-| 23.08.2017 | 01.07.2017 | Art. A2-1 Abs. 1, Tabelle, "9" / "Anerkannte Minimalbedürfnisse" | geändert | BO/Abl. 35/2017 |
-| 23.08.2017 | 01.07.2017 | Art. A2-1 Abs. 1, Tabelle, "10" / "Anerkannte Minimalbedürfnisse" | geändert | BO/Abl. 35/2017 |
-| 23.08.2017 | 01.07.2017 | Art. A2-1 Abs. 1, Tabelle, "11" / "Anerkannte Minimalbedürfnisse" | geändert | BO/Abl. 35/2017 |
-| 23.08.2017 | 01.07.2017 | Art. A2-1 Abs. 1, Tabelle, "12" / "Anerkannte Minimalbedürfnisse" | geändert | BO/Abl. 35/2017 |
-| 23.08.2017 | 01.07.2017 | Art. A2-1 Abs. 1, Tabelle, "13" / "Anerkannte Minimalbedürfnisse" | geändert | BO/Abl. 35/2017 |
-| 23.08.2017 | 01.07.2017 | Art. A2-1 Abs. 1, Tabelle, "14" / "Anerkannte Minimalbedürfnisse" | geändert | BO/Abl. 35/2017 |
-| 23.08.2017 | 01.07.2017 | Art. A2-1 Abs. 1, Tabelle, "15" / "Anerkannte Minimalbedürfnisse" | geändert | BO/Abl. 35/2017 |
-| 29.05.2019 | 01.07.2019 | Ingress | geändert | RO/AGS 2019-050 |
-| 29.05.2019 | 01.07.2019 | Art. 4 Abs. 1, b), 3. | geändert | RO/AGS 2019-050 |
-| 29.05.2019 | 01.07.2019 | Art. 5 Abs. 1, a), 1. | geändert | RO/AGS 2019-050 |
-| 29.05.2019 | 01.07.2019 | Art. 5 Abs. 1, a), 2. | geändert | RO/AGS 2019-050 |
-| 29.05.2019 | 01.07.2019 | Art. 5 Abs. 1, b) | geändert | RO/AGS 2019-050 |
-| 29.05.2019 | 01.07.2019 | Art. 5 Abs. 1, c) | geändert | RO/AGS 2019-050 |
-| 29.05.2019 | 01.07.2019 | Art. 5 Abs. 2 | eingefügt | RO/AGS 2019-050 |
-| 29.05.2019 | 01.07.2019 | Art. 7 | Titel geändert | RO/AGS 2019-050 |
-| 29.05.2019 | 01.07.2019 | Art. 7 Abs. 1 | geändert | RO/AGS 2019-050 |
-| 29.05.2019 | 01.07.2019 | Art. 7 Abs. 2 | geändert | RO/AGS 2019-050 |
-| 29.05.2019 | 01.07.2019 | Art. 7 Abs. 3 | geändert | RO/AGS 2019-050 |
-| 29.05.2019 | 01.07.2019 | Art. 7 Abs. 4 | geändert | RO/AGS 2019-050 |
-| 29.05.2019 | 01.07.2019 | Art. 12 Abs. 1, c) | geändert | RO/AGS 2019-050 |
-| 29.05.2019 | 01.07.2019 | Art. 13a Abs. 1 | geändert | RO/AGS 2019-050 |
-| 29.05.2019 | 01.07.2019 | Art. 16 Abs. 1 | geändert | RO/AGS 2019-050 |
-| 27.05.2020 | 01.07.2020 | Art. 7 Abs. 3 | geändert | RO/AGS 2020-043 |
-| 27.05.2020 | 01.07.2020 | Art. 9 Abs. 2 | geändert | RO/AGS 2020-043 |
-
-# Änderungstabelle - Nach Artikel
-
-| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
-|---|---|---|---|---|
-| Erlass | 24.06.2011 | 01.07.2011 | Erstfassung | BO/Abl. 27/2011 |
-| Erlasstitel | 03.09.2014 | 01.08.2014 | geändert | BO/Abl. 37/2014 |
-| Ingress | 29.05.2019 | 01.07.2019 | geändert | RO/AGS 2019-050 |
-| Art. 3 Abs. 1 | 03.09.2014 | 01.08.2014 | geändert | BO/Abl. 37/2014 |
-| Art. 4 | 03.09.2014 | 01.08.2014 | totalrevidiert | BO/Abl. 37/2014 |
-| Art. 4 Abs. 1, a) | 23.08.2017 | 01.07.2017 | geändert | BO/Abl. 35/2017 |
-| Art. 4 Abs. 1, b), 3. | 29.05.2019 | 01.07.2019 | geändert | RO/AGS 2019-050 |
-| Art. 5 | 03.09.2014 | 01.08.2014 | totalrevidiert | BO/Abl. 37/2014 |
-| Art. 5 Abs. 1, a), 1. | 29.05.2019 | 01.07.2019 | geändert | RO/AGS 2019-050 |
-| Art. 5 Abs. 1, a), 2. | 29.05.2019 | 01.07.2019 | geändert | RO/AGS 2019-050 |
-| Art. 5 Abs. 1, b) | 29.05.2019 | 01.07.2019 | geändert | RO/AGS 2019-050 |
-| Art. 5 Abs. 1, c) | 29.05.2019 | 01.07.2019 | geändert | RO/AGS 2019-050 |
-| Art. 5 Abs. 2 | 29.05.2019 | 01.07.2019 | eingefügt | RO/AGS 2019-050 |
-| Art. 6 | 03.09.2014 | 01.08.2014 | totalrevidiert | BO/Abl. 37/2014 |
-| Art. 6a | 03.09.2014 | 01.08.2014 | eingefügt | BO/Abl. 37/2014 |
-| Art. 6b | 03.09.2014 | 01.08.2014 | eingefügt | BO/Abl. 37/2014 |
-| Art. 7 | 29.05.2019 | 01.07.2019 | Titel geändert | RO/AGS 2019-050 |
-| Art. 7 Abs. 1 | 03.09.2014 | 01.08.2014 | geändert | BO/Abl. 37/2014 |
-| Art. 7 Abs. 1 | 29.05.2019 | 01.07.2019 | geändert | RO/AGS 2019-050 |
-| Art. 7 Abs. 2 | 03.09.2014 | 01.08.2014 | geändert | BO/Abl. 37/2014 |
-| Art. 7 Abs. 2 | 29.05.2019 | 01.07.2019 | geändert | RO/AGS 2019-050 |
-| Art. 7 Abs. 3 | 03.09.2014 | 01.08.2014 | geändert | BO/Abl. 37/2014 |
-| Art. 7 Abs. 3 | 29.05.2019 | 01.07.2019 | geändert | RO/AGS 2019-050 |
-| Art. 7 Abs. 3 | 27.05.2020 | 01.07.2020 | geändert | RO/AGS 2020-043 |
-| Art. 7 Abs. 4 | 03.09.2014 | 01.08.2014 | eingefügt | BO/Abl. 37/2014 |
-| Art. 7 Abs. 4 | 29.05.2019 | 01.07.2019 | geändert | RO/AGS 2019-050 |
-| Art. 8 Abs. 1 | 03.09.2014 | 01.08.2014 | geändert | BO/Abl. 37/2014 |
-| Art. 8 Abs. 1, a) | 03.09.2014 | 01.08.2014 | geändert | BO/Abl. 37/2014 |
-| Art. 8 Abs. 1, b) | 20.06.2012 | 01.09.2012 | geändert | BO/Abl. 27/2012 |
-| Art. 8 Abs. 1, b) | 19.06.2013 | 01.09.2013 | geändert | BO/Abl. 26/2013 |
-| Art. 8 Abs. 1, b) | 03.09.2014 | 01.08.2014 | geändert | BO/Abl. 37/2014 |
-| Art. 8 Abs. 1, c) | 03.09.2014 | 01.08.2014 | geändert | BO/Abl. 37/2014 |
-| Art. 9 Abs. 1 | 03.09.2014 | 01.08.2014 | aufgehoben | BO/Abl. 37/2014 |
-| Art. 9 Abs. 2 | 03.09.2014 | 01.08.2014 | geändert | BO/Abl. 37/2014 |
-| Art. 9 Abs. 2 | 27.05.2020 | 01.07.2020 | geändert | RO/AGS 2020-043 |
-| Art. 9 Abs. 3 | 03.09.2014 | 01.08.2014 | geändert | BO/Abl. 37/2014 |
-| Art. 9 Abs. 3, a) | 03.09.2014 | 01.08.2014 | eingefügt | BO/Abl. 37/2014 |
-| Art. 9 Abs. 3, b) | 03.09.2014 | 01.08.2014 | eingefügt | BO/Abl. 37/2014 |
-| Art. 9 Abs. 4 | 03.09.2014 | 01.08.2014 | eingefügt | BO/Abl. 37/2014 |
-| Art. 9a | 03.09.2014 | 01.08.2014 | eingefügt | BO/Abl. 37/2014 |
-| Art. 10 | 03.09.2014 | 01.08.2014 | totalrevidiert | BO/Abl. 37/2014 |
-| Art. 11 | 03.09.2014 | 01.08.2014 | aufgehoben | BO/Abl. 37/2014 |
-| Art. 12 Abs. 1 | 03.09.2014 | 01.08.2014 | geändert | BO/Abl. 37/2014 |
-| Art. 12 Abs. 1, a) | 03.09.2014 | 01.08.2014 | eingefügt | BO/Abl. 37/2014 |
-| Art. 12 Abs. 1, b) | 03.09.2014 | 01.08.2014 | eingefügt | BO/Abl. 37/2014 |
-| Art. 12 Abs. 1, c) | 03.09.2014 | 01.08.2014 | eingefügt | BO/Abl. 37/2014 |
-| Art. 12 Abs. 1, c) | 29.05.2019 | 01.07.2019 | geändert | RO/AGS 2019-050 |
-| Art. 12 Abs. 2 | 03.09.2014 | 01.08.2014 | geändert | BO/Abl. 37/2014 |
-| Art. 12 Abs. 3 | 03.09.2014 | 01.08.2014 | geändert | BO/Abl. 37/2014 |
-| Art. 12 Abs. 4 | 03.09.2014 | 01.08.2014 | aufgehoben | BO/Abl. 37/2014 |
-| Art. 13 | 03.09.2014 | 01.08.2014 | aufgehoben | BO/Abl. 37/2014 |
-| Art. 13a | 03.09.2014 | 01.08.2014 | eingefügt | BO/Abl. 37/2014 |
-| Art. 13a Abs. 1 | 29.05.2019 | 01.07.2019 | geändert | RO/AGS 2019-050 |
-| Art. 14 | 03.09.2014 | 01.08.2014 | totalrevidiert | BO/Abl. 37/2014 |
-| Art. 15 Abs. 1 | 03.09.2014 | 01.08.2014 | geändert | BO/Abl. 37/2014 |
-| Art. 15 Abs. 1 | 23.08.2017 | 01.07.2017 | geändert | BO/Abl. 35/2017 |
-| Art. 15 Abs. 1<sup>bis</sup> | 03.09.2014 | 01.08.2014 | eingefügt | BO/Abl. 37/2014 |
-| Art. 15 Abs. 1<sup>bis</sup> | 23.08.2017 | 01.07.2017 | geändert | BO/Abl. 35/2017 |
-| Art. 15 Abs. 1<sup>ter</sup> | 03.09.2014 | 01.08.2014 | eingefügt | BO/Abl. 37/2014 |
-| Art. 15 Abs. 1<sup>ter</sup> | 23.08.2017 | 01.07.2017 | geändert | BO/Abl. 35/2017 |
-| Art. 15 Abs. 2 | 03.09.2014 | 01.08.2014 | geändert | BO/Abl. 37/2014 |
-| Art. 15 Abs. 2<sup>bis</sup> | 03.09.2014 | 01.08.2014 | eingefügt | BO/Abl. 37/2014 |
-| Art. 15 Abs. 4 | 03.09.2014 | 01.08.2014 | eingefügt | BO/Abl. 37/2014 |
-| Art. 15 Abs. 4 | 23.08.2017 | 01.07.2017 | geändert | BO/Abl. 35/2017 |
-| Art. 16 Abs. 1 | 03.09.2014 | 01.08.2014 | geändert | BO/Abl. 37/2014 |
-| Art. 16 Abs. 1 | 23.08.2017 | 01.07.2017 | geändert | BO/Abl. 35/2017 |
-| Art. 16 Abs. 1 | 29.05.2019 | 01.07.2019 | geändert | RO/AGS 2019-050 |
-| Art. 16 Abs. 1, a) | 03.09.2014 | 01.08.2014 | geändert | BO/Abl. 37/2014 |
-| Art. 16 Abs. 1, b) | 03.09.2014 | 01.08.2014 | geändert | BO/Abl. 37/2014 |
-| Art. 16 Abs. 5 | 03.09.2014 | 01.08.2014 | geändert | BO/Abl. 37/2014 |
-| Art. 16 Abs. 6 | 03.09.2014 | 01.08.2014 | aufgehoben | BO/Abl. 37/2014 |
-| Art. 17 | 23.08.2017 | 01.07.2017 | Titel geändert | BO/Abl. 35/2017 |
-| Art. 17 Abs. 1 | 03.09.2014 | 01.08.2014 | geändert | BO/Abl. 37/2014 |
-| Art. 17 Abs. 2 | 23.08.2017 | 01.07.2017 | eingefügt | BO/Abl. 35/2017 |
-| Art. A1-1 | 20.06.2012 | 01.09.2012 | totalrevidiert | BO/Abl. 27/2012 |
-| Art. A1-1 | 03.09.2014 | 01.08.2014 | totalrevidiert | BO/Abl. 37/2014 |
-| Art. A1-1 Abs. 1, Tabelle, "Mittagessen zuhause" / "Maximal anerkannte Kosten" | 22.06.2016 | 01.07.2016 | geändert | BO/Abl. 27/2016 |
-| Art. A1-1 Abs. 1, Tabelle, "Mittagessen auswärts" / "Maximal anerkannte Kosten" | 22.06.2016 | 01.07.2016 | geändert | BO/Abl. 27/2016 |
-| Art. A1-1 Abs. 2, Tabelle, "Mittagessen zuhause" / "Maximal anerkannte Kosten" | 22.06.2016 | 01.07.2016 | geändert | BO/Abl. 27/2016 |
-| Art. A1-1 Abs. 2, Tabelle, "Mittagessen auswärts" / "Maximal anerkannte Kosten" | 22.06.2016 | 01.07.2016 | geändert | BO/Abl. 27/2016 |
-| Art. A2-1 | 20.06.2012 | 01.09.2012 | totalrevidiert | BO/Abl. 27/2012 |
-| Art. A2-1 | 03.09.2014 | 01.08.2014 | totalrevidiert | BO/Abl. 37/2014 |
-| Art. A2-1 Abs. 1, Tabelle, "1" / "Anerkannte Minimalbedürfnisse" | 23.08.2017 | 01.07.2017 | geändert | BO/Abl. 35/2017 |
-| Art. A2-1 Abs. 1, Tabelle, "2" / "Anerkannte Minimalbedürfnisse" | 23.08.2017 | 01.07.2017 | geändert | BO/Abl. 35/2017 |
-| Art. A2-1 Abs. 1, Tabelle, "3" / "Anerkannte Minimalbedürfnisse" | 23.08.2017 | 01.07.2017 | geändert | BO/Abl. 35/2017 |
-| Art. A2-1 Abs. 1, Tabelle, "4" / "Anerkannte Minimalbedürfnisse" | 23.08.2017 | 01.07.2017 | geändert | BO/Abl. 35/2017 |
-| Art. A2-1 Abs. 1, Tabelle, "5" / "Anerkannte Minimalbedürfnisse" | 23.08.2017 | 01.07.2017 | geändert | BO/Abl. 35/2017 |
-| Art. A2-1 Abs. 1, Tabelle, "6" / "Anerkannte Minimalbedürfnisse" | 23.08.2017 | 01.07.2017 | geändert | BO/Abl. 35/2017 |
-| Art. A2-1 Abs. 1, Tabelle, "7" / "Anerkannte Minimalbedürfnisse" | 23.08.2017 | 01.07.2017 | geändert | BO/Abl. 35/2017 |
-| Art. A2-1 Abs. 1, Tabelle, "8" / "Anerkannte Minimalbedürfnisse" | 23.08.2017 | 01.07.2017 | geändert | BO/Abl. 35/2017 |
-| Art. A2-1 Abs. 1, Tabelle, "9" / "Anerkannte Minimalbedürfnisse" | 23.08.2017 | 01.07.2017 | geändert | BO/Abl. 35/2017 |
-| Art. A2-1 Abs. 1, Tabelle, "10" / "Anerkannte Minimalbedürfnisse" | 23.08.2017 | 01.07.2017 | geändert | BO/Abl. 35/2017 |
-| Art. A2-1 Abs. 1, Tabelle, "11" / "Anerkannte Minimalbedürfnisse" | 23.08.2017 | 01.07.2017 | geändert | BO/Abl. 35/2017 |
-| Art. A2-1 Abs. 1, Tabelle, "12" / "Anerkannte Minimalbedürfnisse" | 23.08.2017 | 01.07.2017 | geändert | BO/Abl. 35/2017 |
-| Art. A2-1 Abs. 1, Tabelle, "13" / "Anerkannte Minimalbedürfnisse" | 23.08.2017 | 01.07.2017 | geändert | BO/Abl. 35/2017 |
-| Art. A2-1 Abs. 1, Tabelle, "14" / "Anerkannte Minimalbedürfnisse" | 23.08.2017 | 01.07.2017 | geändert | BO/Abl. 35/2017 |
-| Art. A2-1 Abs. 1, Tabelle, "15" / "Anerkannte Minimalbedürfnisse" | 23.08.2017 | 01.07.2017 | geändert | BO/Abl. 35/2017 |
+Reisekosten
+
+Die Beförderungskosten entsprechen dem Preis des Abonnements für
+den öffentlichen Verkehr in der 2. Klasse zwischen Wohn- und Ausbildungsort, höchstens jedoch dem Preis des Generalabonnements für die betreffende Personenkategorie, wobei dies auch für Ausbildungen im Ausland gilt.
+1
+
+Wenn die Person in Ausbildung aufgrund der Entfernung des Ausbildungsorts ausserhalb der Wohnung ihrer Eltern lebt, so wird der Preis des Generalabonnements des öffentlichen Verkehrs für die betreffende Personenkategorie berücksichtigt.
+2
+
+Öffentliche Subventionen werden von den berücksichtigten Reisekosten
+abgezogen.
+3
+
+Art. 21
+
+Zusätzliche Kosten für Mahlzeiten
+
+Wenn die Person in Ausbildung nicht nach Hause zurückkehren kann, wird
+ein Beitrag an die Kosten des Mittagessens auf Grundlage eines Pauschalbetrags von 2’200 Franken berücksichtigt.
+1
+
+Wenn die Person in Ausbildung ausserhalb der Familie wohnt und ihre Unterhaltskosten im Familienbudget integriert sind, wird zusätzlich ein Betrag
+von 1’400 Franken für die Kosten des Abendessens berücksichtigt.
+2
+
+Art. 22
+
+Wohnkosten
+
+Die Wohnkosten sind durch die Entfernung des Ausbildungsorts gerechtfertigt, wenn der Person eine tägliche Heimfahrt nicht zugemutet werden
+kann und die Wohnung sich in der Nähe des Ausbildungsorts befindet. In
+Ausnahmefällen und bei Vorliegen wichtiger Gründe kann eine Wohnung
+ausserhalb des familiären Wohnsitzes auch dann berücksichtigt werden,
+wenn sie nicht durch die Entfernung des Ausbildungsorts gerechtfertigt ist.
+1
+
+Die Wohnkosten, inklusive Nebenkosten, werden entsprechend den tatsächlichen Kosten (Miete oder hypothekarische Belastung bei Wohnungseigentümern) bis zu den im Anhang 2 der vorliegenden Verordnung definierten Maximalpauschalen, die sich nach der Anzahl der Personen im Haushalt richten, berücksichtigt.
+2
+
+10
+
+416.100
+Art. 23
+
+Kosten zur Deckung des Bedarfs der Person in Ausbildung
+
+Anerkannte Unterhaltskosten sind die Kosten zur Deckung des Bedarfs
+der Person in Ausbildung. Sie werden in das Familienbudget integriert, es
+sei denn, die Person in Ausbildung hat eine eigene Wohnung und erfüllt
+mindestens eine der folgenden Voraussetzungen:
+1
+
+a)
+b)
+c)
+d)
+e)
+f)
+
+ist verheiratet oder lebt in einer eingetragenen Partnerschaft;
+hat unterhaltsberechtigte Kinder;
+ist Waise;
+kann 2 Jahre finanzielle Unabhängigkeit nach einer ersten Ausbildung
+nachweisen;
+kann Probleme innerhalb der Familie (namentlich aufgrund einer Platzierung) nachweisen, oder
+ist mindestens 35 Jahre alt.
+
+Wenn mindestens eine der Voraussetzungen nach Absatz 1 erfüllt ist,
+werden die folgenden Kosten zur Deckung des Bedarfs der Person in Ausbildung im Budget der Person in Ausbildung berücksichtigt:
+2
+
+a)
+
+b)
+c)
+d)
+e)
+
+die Pauschale für den Unterhalt, die sich gemäss der Personenzahl
+des Haushalts und den Pauschalbeträgen errechnet, die in Anhang 2,
+der integraler Bestandteil der vorliegenden Verordnung bildet, definiert sind. Die Pauschale für den Unterhalt deckt namentlich den
+grundlegenden Bedarf an Nahrung, Kleidung und Freizeit ab;
+der Integrationszuschlag von 1’200 Franken pro Person in nachobligatorischer Ausbildung;
+der Ausbildungszuschlag von 1’800 Franken pro Person in nachobligatorischer Ausbildung;
+die Krankenversicherungspauschale, die in Anhang 2, der integraler
+Bestandteil der vorliegenden Verordnung bildet, definiert ist;
+die Pauschale für sonstige Kosten für jede Person im Haushalt, die
+vom Departement nach Alterskategorie und abhängig von den finanziellen Ressourcen des Kantons festgelegt wird.
+
+Art. 24
+
+Anteil der Person in Ausbildung am Negativsaldo der Familie
+
+Der Anteil der Person in Ausbildung am Negativsaldo der Familie wird gemäss Artikel 14 Absatz 3 der vorliegenden Verordnung ermittelt.
+1
+
+11
+
+416.100
+Art. 25
+
+Budget der Person in Ausbildung
+
+Das Budget der Person in Ausbildung ergibt sich aus der Differenz zwischen:
+1
+
+a)
+
+b)
+
+einerseits:
+1.
+den finanziellen Mitteln der Person in Ausbildung, ihres Ehegatten oder ihres eingetragenen Partners, und
+2.
+dem Anteil der Eltern der Person in Ausbildung, dem Anteil
+anderer Personen, die gesetzlich zur Finanzierung der Ausbildung verpflichtet sind, sowie den Leistungen Dritter, und
+andererseits:
+1.
+den anerkannten Kosten der Ausbildung,
+2.
+den anerkannten Kosten für die Lebenshaltung der Person in
+Ausbildung, und
+3.
+dem Anteil der Person in Ausbildung am Negativsaldo der Familie.
+
+2.4 Besondere Ausbildungen
+Art. 26
+
+Sprachkurse oder Sprachaufenthalte
+
+Sprachkurse oder Sprachaufenthalte, für die ein Anspruch auf Hilfe besteht, müssen in der jeweiligen Sprache eine Dauer von mindestens einem
+Semester à 16 Wochen mit jeweils mindestens 20 Wochenstunden aufweisen.
+1
+
+Art. 27
+
+Dauer des Anspruchs auf Hilfe für Doktoranden
+
+Bei Doktoranden beträgt die Ausbildungsdauer, während der ein Anspruch
+auf eine Hilfe besteht, maximal 3 Jahre.
+1
+
+Art. 28
+
+Weiterbildungen, postgraduale Ausbildungen und Fortbildungen
+
+Personen, die Weiterbildungs-, Wiedereingliederungs- oder Umschulungskurse, postgraduale Ausbildungen oder Fortbildungen absolvieren, können
+eine Hilfe in Form eines Studiendarlehens erhalten.
+1
+
+12
+
+416.100
+Die absolvierten Kurse müssen anerkannte Ausbildungen im Sinne von Artikel 2 der vorliegenden Verordnung sein. Die Hilfe entspricht den Auslagen
+der Person in Ausbildung für Taxen oder Einschreibegebühren, Bücher,
+Schulmaterial oder Arbeitsmittel, Mahlzeiten, Transport und für andere in
+Zusammenhang mit dem Kurs stehende Auslagen; mit Ausnahme von
+Lohnausfällen. Die Beteiligung des Arbeitgebers oder Dritter an diesen
+Kosten wird abgezogen.
+2
+
+Belaufen sich die unter Absatz 2 des vorliegenden Artikels vorgesehenen
+Kosten auf weniger als 4’000 Franken, wird keine Hilfe gewährt. Die Obergrenze für gewährte Darlehen liegt bei 16’000 Franken jährlich.
+3
+
+Es wird keine Hilfe gewährt, wenn die Person in Ausbildung während des
+Ausbildungsjahres, für das sie eine Hilfe beantragt, ein Bruttoeinkommen
+von über 40’000 Franken erzielt. Bei verheirateten oder in einer eingetragenen Partnerschaft lebenden Gesuchstellern darf das Bruttoeinkommen des
+Paares 60’000 Franken nicht übersteigen. Beide Ansätze erhöhen sich für
+jedes Kind, für das die Person in Ausbildung aufkommt, um 4’000 Franken.
+4
+
+3 Studiendarlehen
+Art. 29
+
+Rückzahlung der Studiendarlehen
+
+Die Rückzahlungspflicht für Studiendarlehen beginnt im 3. Kalenderjahr
+nach Abschluss des Studiums. Der Abschluss des Studiums ist in Artikel
+21b GSSD geregelt.
+1
+
+Nach der maximal zulässigen 3-jährigen Ausbildungsdauer von Doktoranden wird das Doktorat als beendet betrachtet.
+2
+
+Die Rückzahlung der Studiendarlehen muss innerhalb einer Frist von maximal 10 Jahren erfolgen. Der jährlich zu tilgende Mindestbetrag wird von
+der Dienststelle festgelegt. Er wird auf Grundlage einer linearen Tilgung
+über 10 Jahre berechnet, beträgt aber mindestens 3’600 Franken in den
+ersten 3 Jahren und anschliessend mindestens 4’800 Franken.
+3
+
+Bei Wiederaufnahme einer Ausbildung kann die Rückzahlung der Studiendarlehen auf begründetes Gesuch hin aufgeschoben werden.
+4
+
+13
+
+416.100
+Art. 30
+
+Zinsen für Studiendarlehen
+
+Die Darlehen werden bis zum Beginn der Rückzahlungspflicht gemäss Artikel 21a Absatz 2 GSSD zinslos gewährt. Ab Beginn der Rückzahlungspflicht wird der Zinssatz auf 1,5 Prozent festgesetzt.
+1
+
+Der Zins wird am Ende jedes Kalenderjahres berechnet und der betroffe nen Person in Rechnung gestellt.
+2
+
+Bei Wiederaufnahme einer Ausbildung laufen die Zinsen der Studiendarlehen, deren Rückzahlung ausgesetzt wurde, weiter.
+3
+
+Art. 31
+
+Erlass der Studiendarlehen
+
+Auf Gesuch des Empfängers kann ihm der Restbetrag seiner Studiendarlehen erlassen werden, sofern er eine volle Invalidenrente bezieht oder
+mindestens über 3 zusammenhängende Jahre hinweg bezogen hat.
+1
+
+Bei Tod eines Empfängers von Studiendarlehen können seine Erben den
+Erlass der Restschuld beantragen.
+2
+
+Das Gesuch ist bei der Dienststelle einzureichen, die Entscheidung wird
+vom Departement gefällt.
+3
+
+4 Verfahren
+Art. 32
+
+Einreichen der Gesuche
+
+Die Gesuche für Hilfen müssen ab dem 1. Juli vor Beginn des Ausbildungsjahres, spätestens jedoch innerhalb der nachstehenden Fristen, über
+den virtuellen Schalter für Stipendien und Studiendarlehen oder mittels des
+offiziellen Formulars für das entsprechende Ausbildungsjahr bei der Dienststelle eingereicht werden:
+1
+
+a)
+b)
+
+bis zum 31. Dezember für das gesamte Schuljahr oder für das
+Herbstsemester;
+bis zum 30. April für das Frühlingssemester.
+
+Bei Gesuchen, die über den virtuellen Schalter eingereicht wurden, ist die
+Übermittlung des Hilfegesuchs im System für die Fristwahrung massgebend.
+2
+
+Bei Gesuchen, die mithilfe des Papierformulars eingereicht wurden, ist
+das Datum des Poststempels, respektive das Datum der Abgabe des Formulars am Schalter, für die Fristwahrung massgebend.
+3
+
+14
+
+416.100
+Gesuche, die ausserhalb der in Absatz 1 angegebenen Fristen eingereicht
+wurden, werden nicht berücksichtigt.
+4
+
+5
+
+Die Gesuche müssen jährlich erneuert werden.
+
+Die im virtuellen Schalter oder auf dem offiziellen Formular erwähnten Belege sind zusammen mit dem Gesuch zu übermitteln.
+6
+
+Die Gesuche werden grundsätzlich in der Reihenfolge ihres Eingangs bearbeitet.
+7
+
+Art. 33
+
+Wesentliche Änderung der persönlichen Situation
+
+Bei der Berechnung der Hilfe wird jede wesentliche Änderung der persönlichen Situation zwischen dem 1. Juli und dem 31. Dezember des Jahres,
+für das das Hilfegesuch gestellt wird, berücksichtigt.
+1
+
+2
+
+Wesentliche Änderungen der persönlichen Situation sind:
+
+a)
+b)
+c)
+d)
+e)
+f)
+g)
+
+der Tod eines Elternteils;
+die Heirat, gerichtliche Trennung oder Scheidung mindestens eines
+Elternteils;
+die Geburt eines Kindes der Person in Ausbildung oder ihrer Eltern;
+ein Wechsel der Ausbildung;
+die Berücksichtigung von Kosten für die Unterkunft ausserhalb der
+Familie;
+das Ende der Rahmenfrist der Arbeitslosenversicherung eines Elternteils;
+eine Veränderung des massgebenden Einkommens der Eltern oder
+anderer Personen, die gesetzlich zum Unterhalt der Person in Ausbildung verpflichtet sind, von mindestens 20 Prozent gegenüber dem
+Einkommen gemäss der Steuerveranlagung nach Artikel 6 Absatz 1
+der vorliegenden Verordnung.
+
+Die Kosten der Unterkunft ausserhalb der Familie oder eines Wechsels
+der Ausbildung können auch dann berücksichtigt werden, wenn sie nach
+dem 31. Dezember des Jahres, für das das Hilfegesuch gestellt wird, anfallen.
+3
+
+Wenn das Hilfegesuch für das betreffende Ausbildungsjahr vor dem Eintreten der wesentlichen Änderung der persönlichen Situation bearbeitet
+wurde, kann der Entscheid revidiert werden.
+4
+
+15
+
+416.100
+Art. 34
+
+Zustellung der Entscheide und Auszahlung
+
+Grundsätzlich werden die Entscheide innerhalb von 3 Monaten nach Einreichen des vollständigen Gesuchs zugestellt.
+1
+
+Die Hilfe wird der begünstigten Person, ihrem gesetzlichen Vertreter oder
+ihren Eltern ausbezahlt. Ausgenommen hiervon sind Sozialhilfeempfänger,
+für welche die Hilfe der sozialen Einrichtung überwiesen werden kann, die
+für die jeweilige Person zuständig und Begünstigte einer jährlich erneuerten
+Forderungsabtretung ist.
+2
+
+5 Übergangsbestimmungen
+Art. 35
+
+Übergangsbestimmungen
+
+Vor dem Inkrafttreten der vorliegenden Verordnung gewährte Studiendarlehen unterliegen vorbehaltlich Absatz 2 weiterhin den zum Zeitpunkt ihrer
+Gewährung geltenden Rückzahlungsbedingungen.
+1
+
+Bei Empfängern von Studiendarlehen, deren Rückzahlung vor dem Inkrafttreten der vorliegenden Verordnung noch nicht begonnen hat, und die
+ein Studiendarlehen nach den neuen Bestimmungen vom 1. Juli 2021 erhalten, werden die Zinsen zum Ende jedes Kalenderjahrs berechnet, es sei
+denn, diese Empfänger beantragen, dass die Berechnung zum Ende der
+Rückzahlung erfolgt.
+2
+
+16
+
+416.100
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+16.06.2021
+
+Inkrafttreten
+01.07.2021
+
+Element
+Erlass
+
+Änderung
+Erstfassung
+
+Quelle Publikation
+RO/AGS 2021-078
+
+17
+
+416.100
+
+Änderungstabelle - Nach Artikel
+Element
+Erlass
+
+18
+
+Beschluss
+16.06.2021
+
+Inkrafttreten
+01.07.2021
+
+Änderung
+Erstfassung
+
+Quelle Publikation
+RO/AGS 2021-078
+
+416.100-A1
+
+Anhang 1 zu Artikel 13 Absatz 1 der
+Verordnung über die Ausbildungsbeiträge
+(VSSD)
+(Stand 01.07.2021)
+
+Art. A1-1 Pauschale Lebenshaltungskosten Familienmitglieder
+Anzahl im Haushalt lebende
+Personen
+
+Pauschale Lebenshaltungskosten pro Jahr in CHF
+
+1
+
+11'970
+
+2
+
+18'300
+
+3
+
+22'250
+
+4
+
+25'610
+
+5
+
+28'960
+
+6
+
+31'380
+
+7
+
+33'810
+
+Pro zusätzliche Person:
+
+2'430
+
+Art. A1-2 Maximale Wohnpauschalen Familienmitglieder
+Anzahl im Haushalt lebende
+Personen / Anzahl Zimmer
+
+Maximale Wohnkosten pro
+Jahr in CHF
+
+1 Person / 3 Zimmer
+
+13'730
+
+2 Personen / 3 Zimmer
+
+13'730
+
+3 Personen / 4 Zimmer
+
+16'220
+
+4 Personen / 5 Zimmer
+
+19'320
+
+5 Personen / 6 Zimmer
+
+22'440
+
+Pro zusätzliche Person:
+
+1'200
+1
+
+416.100-A1
+Art. A1-3 Krankenversicherungspauschalen Familienmitglieder
+
+2
+
+Kategorie
+
+Krankenversicherungspauschalen pro Jahr in
+CHF
+
+Eltern
+
+5’340
+
+25 Jahre und älter
+
+5’340
+
+18 bis 25 Jahre
+
+4’130
+
+bis 18 Jahre
+
+1’250
+
+416.100-A2
+
+Anhang 2 zu Artikel 22 Absatz 2 und 23 Absatz
+2
+der
+Verordnung
+über
+die
+Ausbildungsbeiträge (VSSD)
+(Stand 01.07.2021)
+
+Art. A2-1 Pauschale Lebenshaltungskosten der Person in
+Ausbildung
+Anzahl im Haushalt lebende
+Personen
+
+Pauschale Lebenshaltungskosten pro Jahr in CHF
+
+1
+
+11'970
+
+2
+
+18'300
+
+3
+
+22'250
+
+4
+
+25'610
+
+5
+
+28'960
+
+6
+
+31'380
+
+7
+
+33'810
+
+Pro zusätzliche Person:
+
+2'430
+
+Art. A2-2 Maximale Wohnpauschalen der Person in Ausbildung
+Anzahl im Haushalt lebende
+Personen / Anzahl Zimmer
+
+Maximale Wohnkosten pro
+Jahr in CHF
+
+1 Person / 1 Zimmer
+
+8'060.00
+
+2 Personen / 2 Zimmer
+
+11'120.00
+
+3 Personen / 3 Zimmer
+
+13'730.00
+
+4 Personen / 4 Zimmer
+
+16'220.00
+
+5 Personen / 5 Zimmer
+
+19'320.00
+
+1
+
+416.100-A2
+6 Personen / 6 Zimmer
+
+22'440.00
+
+Pro zusätzliche Person:
+
+1'200
+
+Art. A2-3 Krankenversicherungspauschalen der Person in
+Ausbildung
+
+2
+
+Kategorie
+
+Krankenversicherungspauschalen pro Jahr in
+CHF
+
+25 Jahre und älter
+
+5’340
+
+18 bis 25 Jahre
+
+4’130
+
+bis 18 Jahre
+
+1’250
