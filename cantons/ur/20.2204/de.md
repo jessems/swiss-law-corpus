@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "20.2204"
 title: "REGLEMENT über die Zulassung von Leistungserbringern zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung"
 lang: "de"
-version: "2013-10-01"
-source: "https://www.lexfind.ch/tolv/90179/de"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/211233/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18170"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ REGLEMENT
 über die Zulassung von Leistungserbringern zur Tätigkeit zulasten der
 obligatorischen Krankenpflegeversicherung
 (Zulassungsreglement)
-(vom 10. September 20131; Stand am 1. Oktober 2013)
+(vom 10. September 20131; Stand am 1. Juli 2021)
 
 Der Regierungsrat des Kantons Uri,
 gestützt auf die Artikel 2 ff. der Verordnung vom 3. Juli 2013 über die
@@ -81,14 +81,16 @@ Artikel 4
 Inkrafttreten
 
 1 Dieses Reglement tritt am 1. Oktober 2013 in Kraft.
-2 Es gilt während der Geltungsdauer der Zulassungsverordnung.
+2 Es gilt bis zum 30. Juni 2023.6
 
 Im Namen des Regierungsrats
 Der Landammann: Josef Dittli
 Der Kanzleidirektor: Roman Balli
 
-5
-
 SR 832.10
+Fassung gemäss RRB vom 21. Dezember 2021, in Kraft gesetzt auf den 1. Juli 2021 (AB
+vom 24. Dezember 2021).
+5
+6
 
 2
