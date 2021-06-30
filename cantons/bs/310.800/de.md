@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "310.800"
 title: "Verordnung betreffend Ausrichtung von Inkonvenienzentschädigungen für Geburtshilfe und Wochenbettbetreuung"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/310.800/versions/5161/show_as_json"
+version: "2021-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/310.800/versions/5286/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2914"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung betreffend Ausrichtung von Inkonvenienzentschädigungen für Geburtshilfe und Wochenbettbetreuung
 
-Vom 6. Dezember 2011 (Stand 1. Januar 2021)
+Vom 6. Dezember 2011 (Stand 1. Juli 2021)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -35,6 +35,10 @@ beschliesst:
 
 <sup>1</sup> Um Anspruch auf Inkonvenienzentschädigung zu begründen, hat die Wochenbettbetreuung spätestens 96 Stunden nach erfolgter Geburt zu beginnen.
 
+###### § 3 \* Elektronische Abrechnung
+
+<sup>1</sup> Die Inkonvenienzentschädigung ist von den in eigener fachlicher Verantwortung tätigen Geburtshelferinnen und Geburtshelfern, von den ambulanten Einrichtungen der Geburtshilfe oder von den Geburtshäusern direkt bei der entsprechenden kantonalen Stelle elektronisch in Rechnung zu stellen. Diese kann Ausnahmen von der Pflicht zur elektronischen Abrechnung vorsehen. Das Gesundheitsdepartement regelt die Einzelheiten der elektronischen Abrechnung in einem Reglement.
+
 *Schlussbestimmung*
 
 Diese Verordnung ist zu publizieren; sie wird am 1. Januar 2012 wirksam. Auf den gleichen Zeitpunkt wird die Verordnung betreffend Ausrichtung von Inkonvenienzentschädigungen für Hebammen und Wochenbettschwestern vom 19. Februar 2008 aufgehoben.
@@ -51,6 +55,7 @@ KB 10.12.2011
 | 12.01.2021 | 01.01.2021 | § 1 Abs. 1, lit. a) | geändert | KB 16.01.2021 |
 | 12.01.2021 | 01.01.2021 | § 1 Abs. 1, lit. b) | geändert | KB 16.01.2021 |
 | 12.01.2021 | 01.01.2021 | § 1 Abs. 1, lit. c) | geändert | KB 16.01.2021 |
+| 12.01.2021 | 01.07.2021 | § 3 | eingefügt | KB 16.01.2021 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -62,5 +67,6 @@ KB 10.12.2011
 | § 1 Abs. 1, lit. b) | 12.01.2021 | 01.01.2021 | geändert | KB 16.01.2021 |
 | § 1 Abs. 1, lit. c) | 12.01.2021 | 01.01.2021 | geändert | KB 16.01.2021 |
 | § 1 Abs. 2 | 18.02.2020 | 01.03.2020 | eingefügt | KB 22.02.2020 |
+| § 3 | 12.01.2021 | 01.07.2021 | eingefügt | KB 16.01.2021 |
 
 [^1]: SG 300.100.
