@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "961.212"
 title: "Sonderverordnung 2 zur Abfederung der wirtschaftlichen Auswirkungen der COVID-19-Pandemie"
 lang: "de"
-version: "2021-05-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/961.212/versions/2978/show_as_json"
+version: "2021-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/961.212/versions/3010/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32466"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Sonderverordnung 2 zur Abfederung der wirtschaftlichen Auswirkungen der COVID-19
 
 (SonderV 20-2)
 
-Vom 15.04.2020 (Stand 01.05.2021)
+Vom 15.04.2020 (Stand 01.07.2021)
 
 Der Regierungsrat des Kantons Aargau,
 
-gestützt auf § 91 Abs. 4 der Kantonsverfassung und Art. 6 Abs. 1 der Verordnung über die Massnahmen im Kulturbereich gemäss Covid-19-Gesetz (Covid-19-Kulturverordnung) vom 14. Oktober 2020[^1], \*
+gestützt auf § 91 Abs. 4 der Kantonsverfassung, Art. 6 Abs. 1 der Verordnung über die Massnahmen im Kulturbereich gemäss Covid-19-Gesetz (Covid-19-Kulturverordnung) vom 14. Oktober 2020[^1] sowie Art. 14 Abs. 3 der Verordnung über Massnahmen für Publikumsanlässe von überkantonaler Bedeutung im Zusammenhang mit der Covid-19-Epidemie (Covid-19-Verordnung Publikumsanlässe) vom 26. Mai 2021[^2], \*
 
 beschliesst:
 
@@ -35,9 +35,10 @@ beschliesst:
 - d) \* Ausfallentschädigungen und Beiträge an Transformationsprojekte zu Gunsten von aargauischen Kulturunternehmen und Kulturschaffende
 - e) \* …
 - f) \* Entschädigungen im freiwilligen Schulsport,
-- g) \* Härtefallmassnahmen gemäss der Verordnung über Härtefallmassnahmen für Unternehmen in Zusammenhang mit der Covid-19-Epidemie (Covid-19-Härtefallverordnung) vom 25. November 2020[^2],
-- h) \* Solidarbürgschaften gemäss Art. 4 Abs. 2 lit. b Ziff. 5 der Verordnung über Massnahmen im Bereich des professionellen und semiprofessionellen Mannschaftssports zur Abfederung der Folgen der Covid-19-Epidemie (Covid-19-Verordnung Mannschaftssport) vom 4. November 2020[^3],
-- i) \* Beiträge an touristische Angebote mit einer Personenbeförderungskonzession.
+- g) \* Härtefallmassnahmen gemäss der Verordnung über Härtefallmassnahmen für Unternehmen in Zusammenhang mit der Covid-19-Epidemie (Covid-19-Härtefallverordnung) vom 25. November 2020[^3],
+- h) \* Solidarbürgschaften gemäss Art. 4 Abs. 2 lit. b Ziff. 5 der Verordnung über Massnahmen im Bereich des professionellen und semiprofessionellen Mannschaftssports zur Abfederung der Folgen der Covid-19-Epidemie (Covid-19-Verordnung Mannschaftssport) vom 4. November 2020[^4],
+- i) \* Beiträge an touristische Angebote mit einer Personenbeförderungskonzession,
+- j) \* Unterstützung von Veranstaltungsunternehmen (Schutzschirm) gemäss der Covid-19-Verordnung Publikumsanlässe.
 
 <sup>2</sup> Es besteht kein Rechtsanspruch auf Leistungen gemäss dieser Verordnung. Die Ausrichtung von Leistungen erfolgt nur im Rahmen der vorhandenen Mittel und in der Reihenfolge der eingegangenen Gesuche.
 
@@ -67,7 +68,7 @@ beschliesst:
 
 <sup>1</sup> Der Kanton gewährt Unternehmen, welche die Anforderungen des 1. und 2. Abschnitts der Covid-19-Härtefallverordnung erfüllen, auf Gesuch hin Kreditausfallgarantien oder nicht rückzahlbare Beiträge, die den Anforderungen des 3. Abschnitts der Covid-19-Härtefallverordnung entsprechen. \*
 
-<sup>1<sup>bis</sup></sup> In Abweichung zu Art. 5 Covid-19-Härtefallverordnung gewährt der Kanton Härtefallmassnahmen an Unternehmen, deren Umsatzeinbusse im Jahr 2020 im Zusammenhang mit behördlich angeordneten Massnahmen zur Bekämpfung der Covid-19-Epidemie im Vergleich zum durchschnittlichen Jahresumsatz der Jahre 2018 und 2019 25 % oder mehr beträgt. Bei Umsatzrückgängen in den Monaten Januar 2021 bis Juni 2021 kann das Unternehmen für die Berechnung des Umsatzrückgangs anstelle des Jahresumsatzes 2020 den Umsatz der letzten 12 Monate verwenden. Die Höhe der Härtefallmassnahmen berechnet sich nach dem Liquiditätsbedarf des Unternehmens. \*
+<sup>1<sup>bis</sup></sup> In Abweichung zu Art. 5 Covid-19-Härtefallverordnung gewährt der Kanton Härtefallmassnahmen an Unternehmen, deren Umsatzeinbusse im Jahr 2020 im Zusammenhang mit behördlich angeordneten Massnahmen zur Bekämpfung der Covid-19-Epidemie im Vergleich zum durchschnittlichen Jahresumsatz der Jahre 2018 und 2019 25 % oder mehr beträgt. Bei Umsatzrückgängen in den Monaten Januar 2021 bis Juni 2021 kann das Unternehmen für die Berechnung des Umsatzrückgangs anstelle des Jahresumsatzes 2020 den Umsatz einer späteren Periode von 12 Monaten verwenden. Die Höhe der Härtefallmassnahmen berechnet sich nach dem Liquiditätsbedarf des Unternehmens. \*
 
 <sup>1<sup>ter</sup></sup> Bei Umsätzen im Durchschnitt der Jahre 2018 und 2019 von Fr. 50'000.– bis Fr. 100'000.– werden ausschliesslich nicht rückzahlbare Beiträge in der Höhe von maximal 20 % des durchschnittlichen Jahresumsatzes 2018 und 2019 gewährt. \*
 
@@ -79,9 +80,11 @@ beschliesst:
 
 <sup>2</sup> Als gesuchsberechtigte Unternehmen gelten alle Einzelfirmen, Kollektiv- und Kommanditgesellschaften sowie alle juristischen Personen, die vor dem 1. Oktober 2020 gegründet wurden oder sich zu diesem Zeitpunkt nachweislich in Gründung befunden haben und Sitz im Kanton Aargau haben. \*
 
-<sup>3</sup> Gesuche sind bis spätestens 30. Juni 2021 über das elektronische Behördenportal einzureichen. \*
+<sup>2<sup>bis</sup></sup> Bereits gewährte nicht rückzahlbare Beiträge gemäss den §§ 7b–7d werden im Rahmen der Liquiditätsplanung angerechnet, wobei gesamthaft die Höchstgrenzen gemäss den Art. 8 und 8a Covid-19-Härtefallverordnung nicht überschritten werden dürfen. \*
 
-<sup>3<sup>bis</sup></sup> Bei Umsätzen im Durchschnitt der Jahre 2018 und 2019 bis Fr. 200'000.– können im vereinfachten Verfahren ohne Einzelfallprüfung nicht rückzahlbare Beiträge in der Höhe von 10 % des Umsatzes, maximal Fr. 20'000.–, ausgerichtet werden. \*
+<sup>3</sup> Gesuche sind bis spätestens 30. September 2021 über das elektronische Behördenportal einzureichen. \*
+
+<sup>3<sup>bis</sup></sup> Bei Umsätzen im Durchschnitt der Jahre 2018 und 2019 bis Fr. 200'000.– können im vereinfachten Verfahren ohne Einzelfallprüfung nicht rückzahlbare Beiträge in der Höhe von 10 % des Umsatzes, maximal Fr. 20'000.–, ausgerichtet werden. Bereits gewährte nicht rückzahlbare Beiträge gemäss den §§ 7b–7d werden angerechnet, wobei gesamthaft die Höchstgrenzen gemäss den Art. 8 und 8a Covid-19-Härtefallverordnung nicht überschritten werden dürfen. \*
 
 <sup>3<sup>ter</sup></sup> Kann das Unternehmen bei einem normalen Geschäftsgang nach der Covid-19-Pandemie einen Kredit innerhalb von fünf bis sieben Jahren, im Ausnahmefall bis zu zehn Jahren, amortisieren, wird der Liquiditätsbedarf mit einem Kredit gedeckt. Die Möglichkeit der Amortisation wird anhand der Einnahmen und Ausgaben der Jahre 2017 bis 2019 und der aktuellen Verschuldungssituation geprüft. Ist eine Amortisation innerhalb von fünf bis sieben Jahren, im Ausnahmefall bis zu zehn Jahren, nicht möglich, wird der Liquiditätsbedarf mit einem nicht rückzahlbaren Beitrag gedeckt. Eine Kombination von Kredit und nicht rückzahlbarem Beitrag ist möglich, wobei der Kreditanteil so hoch ist, dass dieser innerhalb von fünf bis sieben Jahren, im Ausnahmefall bis zu zehn Jahren, amortisiert werden kann. \*
 
@@ -101,7 +104,7 @@ beschliesst:
 
 <sup>3</sup> Als gesuchsberechtigte Unternehmen gelten alle Einzelfirmen, Kollektiv- und Kommanditgesellschaften sowie alle juristischen Personen, die vor dem 1. Oktober 2020 gegründet wurden oder sich zu diesem Zeitpunkt nachweislich in Gründung befunden haben und Sitz im Kanton Aargau haben. Pro Unternehmen kann ein Gesuch für alle betroffenen Betriebsteile eingereicht werden. \*
 
-<sup>4</sup> Die Fixkostenbeiträge werden für die Dauer der behördlich angeordneten Schliessung ausgerichtet. Der Beitrag pro Tag bemisst sich am branchenüblichen Fixkostenanteil am ausgewiesenen Gesamtaufwand 2019 und beträgt pro Monat maximal Fr. 50'000.–.
+<sup>4</sup> Die Fixkostenbeiträge werden für die Dauer der behördlich angeordneten Schliessung ausgerichtet. Der Beitrag pro Tag bemisst sich am branchenüblichen Fixkostenanteil am ausgewiesenen Gesamtaufwand 2019 und beträgt pro Monat maximal Fr. 50'000.–. Im Zusammenhang mit besonderen Aufwandpositionen kann das Departement Volkswirtschaft und Inneres (DVI) den Fixkostenansatz erhöhen. \*
 
 <sup>5</sup> Das Unternehmen hat gegenüber dem Kanton zu bestätigen, dass es zwischen dem 1. Januar 2019 und dem 31. Dezember 2019 nicht überschuldet war.
 
@@ -113,7 +116,7 @@ beschliesst:
 
 <sup>7<sup>bis</sup></sup> Unternehmen, die einen nicht rückzahlbaren Beitrag gemäss § 7b erhalten haben, können einen nicht rückzahlbaren Beitrag gemäss § 7d sowie eine Kreditausfallgarantie gemäss § 7a beantragen, wenn sie die jeweiligen Voraussetzungen erfüllen. Die Höchstgrenzen gemäss den Art. 8 und 8a Covid-19-Härtefallverordnung dürfen nicht überschritten werden. \*
 
-<sup>8</sup> Gesuche sind bis spätestens 30. Juni 2021 über das elektronische Behördenportal einzureichen. \*
+<sup>8</sup> Gesuche sind bis spätestens 30. September 2021 über das elektronische Behördenportal einzureichen. \*
 
 ###### § 7c \* Härtefallmassnahmen für von geschlossenen Betrieben stark abhängige Unternehmen (Fixkostenbeiträge)
 
@@ -121,7 +124,7 @@ beschliesst:
 
 <sup>2</sup> Als gesuchsberechtigte Unternehmen gelten alle Einzelfirmen, Kollektiv- und Kommanditgesellschaften sowie alle juristischen Personen, die vor dem 1. Oktober 2020 gegründet wurden oder sich zu diesem Zeitpunkt nachweislich in Gründung befunden haben und Sitz im Kanton Aargau haben. Pro Unternehmen kann ein Gesuch für alle betroffenen Betriebsteile eingereicht werden.
 
-<sup>3</sup> Die Fixkostenbeiträge werden für die Dauer der behördlich angeordneten Schliessung der belieferten Betriebe und anteilmässig für jenen Anteil am Gesamtumsatz, der durch Lieferungen an solche Betriebe im Jahr 2019 erzielt wurde, ausgerichtet. Der Beitrag pro Tag bemisst sich am branchenüblichen Fixkostenanteil am ausgewiesenen Gesamtaufwand 2019 und beträgt höchstens 20 % des durchschnittlichen Jahresumsatzes 2018 und 2019, pro Monat maximal Fr. 50'000.–.
+<sup>3</sup> Die Fixkostenbeiträge werden für die Dauer der behördlich angeordneten Schliessung der belieferten Betriebe und anteilmässig für jenen Anteil am Gesamtumsatz, der durch Lieferungen an solche Betriebe im Jahr 2019 erzielt wurde, ausgerichtet. Der Beitrag pro Tag bemisst sich am branchenüblichen Fixkostenanteil am ausgewiesenen Gesamtaufwand 2019 und beträgt höchstens 20 % des durchschnittlichen Jahresumsatzes 2018 und 2019, pro Monat maximal Fr. 50'000.–. Im Zusammenhang mit besonderen Aufwandpositionen kann das DVI den Fixkostenansatz erhöhen. \*
 
 <sup>4</sup> Das Unternehmen hat gegenüber dem Kanton zu belegen, dass es zwischen dem 1. Januar 2019 und dem 31. Dezember 2019 nicht überschuldet war.
 
@@ -133,15 +136,15 @@ beschliesst:
 
 <sup>7</sup> Unternehmen, die einen nicht rückzahlbaren Beitrag gemäss § 7c erhalten haben, können einen nicht rückzahlbaren Beitrag gemäss § 7d sowie eine Kreditausfallgarantie gemäss § 7a beantragen, wenn sie die jeweiligen Voraussetzungen erfüllen. Die Höchstgrenzen gemäss den Art. 8 und 8a Covid-19-Härtefallverordnung dürfen nicht überschritten werden. \*
 
-<sup>8</sup> Gesuche sind bis spätestens 30. Juni 2021 über das elektronische Behördenportal einzureichen.
+<sup>8</sup> Gesuche sind bis spätestens 30. September 2021 über das elektronische Behördenportal einzureichen. \*
 
 ###### § 7d \* Härtefallmassnahmen für Unternehmen mit Umsatzeinbussen ab 40 %
 
-<sup>1</sup> Unternehmen, welche die Anforderungen des 1. und 2. Abschnitts der Covid-19-Härtefallverordnung erfüllen und deren Umsatzeinbusse im Jahr 2020 im Zusammenhang mit behördlich angeordneten Massnahmen zur Bekämpfung der Covid-19-Epidemie im Vergleich zum durchschnittlichen Jahresumsatz der Jahre 2018 und 2019 40 % oder mehr beträgt, können auf Gesuch hin nicht rückzahlbare Beiträge ausgerichtet werden. Bei Umsatzrückgängen in den Monaten Januar 2021 bis Juni 2021 kann das Unternehmen für die Berechnung des Umsatzrückgangs anstelle des Jahresumsatzes 2020 den Umsatz der letzten 12 Monate verwenden.
+<sup>1</sup> Unternehmen, welche die Anforderungen des 1. und 2. Abschnitts der Covid-19-Härtefallverordnung erfüllen und deren Umsatzeinbusse im Jahr 2020 im Zusammenhang mit behördlich angeordneten Massnahmen zur Bekämpfung der Covid-19-Epidemie im Vergleich zum durchschnittlichen Jahresumsatz der Jahre 2018 und 2019 40 % oder mehr beträgt, können auf Gesuch hin nicht rückzahlbare Beiträge ausgerichtet werden. Bei Umsatzrückgängen in den Monaten Januar 2021 bis Juni 2021 kann das Unternehmen für die Berechnung des Umsatzrückgangs anstelle des Jahresumsatzes 2020 den Umsatz einer späteren Periode von 12 Monaten verwenden. \*
 
 <sup>2</sup> Als gesuchsberechtigte Unternehmen gelten alle Einzelfirmen, Kollektiv- und Kommanditgesellschaften sowie alle juristischen Personen, die vor dem 1. Oktober 2020 gegründet wurden oder sich zu diesem Zeitpunkt nachweislich in Gründung befunden haben und Sitz im Kanton Aargau haben.
 
-<sup>3</sup> Die nicht rückzahlbaren Beiträge berechnen sich anhand eines branchenüblichen Anteils an den Fixkosten samt Abschreibungen und anhand der Umsatzeinbusse im Jahr 2020 respektive der letzten 12 Monate gegenüber den Jahren 2018 und 2019. Im Zusammenhang mit besonderen Aufwandpositionen kann das Departement Volkswirtschaft und Inneres (DVI) den Fixkostenansatz erhöhen. \*
+<sup>3</sup> Die nicht rückzahlbaren Beiträge berechnen sich anhand eines branchenüblichen Anteils an den Fixkosten samt Abschreibungen und anhand der Umsatzeinbusse im Jahr 2020 respektive der letzten 12 Monate gegenüber den Jahren 2018 und 2019. Im Zusammenhang mit besonderen Aufwandpositionen kann das DVI den Fixkostenansatz erhöhen. \*
 
 <sup>4</sup> Das Unternehmen hat gegenüber dem Kanton zu belegen, dass es zwischen dem 1. Januar 2019 und dem 31. Dezember 2019 nicht überschuldet war.
 
@@ -155,7 +158,7 @@ beschliesst:
 
 <sup>8</sup> Unternehmen, die einen nicht rückzahlbaren Beitrag gemäss § 7d erhalten haben, können einen nicht rückzahlbaren Beitrag gemäss den §§ 7b und 7c sowie eine Kreditausfallgarantie gemäss § 7a beantragen, wenn sie die Voraussetzungen erfüllen. Die Höchstgrenzen gemäss den Art. 8 und 8a Covid-19-Härtefallverordnung dürfen nicht überschritten werden. \*
 
-<sup>9</sup> Gesuche sind bis spätestens 30. Juni 2021 über das elektronische Behördenportal einzureichen.
+<sup>9</sup> Gesuche sind bis spätestens 30. September 2021 über das elektronische Behördenportal einzureichen. \*
 
 <sup>10</sup> Der Kanton kann gewährte Härtefallmassnahmen zurückfordern, wenn das Unternehmen die Geschäftstätigkeit innerhalb eines Jahres nach Gewährung der Härtefallmassnahmen aufgibt. \*
 
@@ -165,11 +168,15 @@ beschliesst:
 
 <sup>2</sup> Unternehmen mit einem Jahresumsatz über Fr. 5 Mio. und einer Umsatzeinbusse zwischen 25 % und 40 % können eine Härtefallmassnahme gemäss § 7a beantragen, wenn sie nicht behördlich geschlossen sind.
 
+<sup>3</sup> Gesuche sind bis spätestens 30. September 2021 über das elektronische Behördenportal einzureichen. \*
+
 ###### § 7f \* Unternehmen mit klar abgrenzbaren Tätigkeitsbereichen
 
-<sup>1</sup> Die Berücksichtigung einer Spartenrechnung gemäss Art. 2a Covid-19-Härtefallverordnung kann für die Härtefallmassnahme gemäss § 7d beantragt werden. Voraussetzung ist ein Gesamtumsatz im Durchschnitt der Jahre 2018 und 2019 von mindestens Fr. 200'000.–.
+<sup>1</sup> Die Berücksichtigung einer Spartenrechnung gemäss Art. 2a Covid-19-Härtefallverordnung kann für die Härtefallmassnahmen gemäss den §§ 7d und 7f beantragt werden. Voraussetzung ist ein Gesamtumsatz im Durchschnitt der Jahre 2018 und 2019 von mindestens Fr. 200'000.–. \*
 
 <sup>2</sup> Der Nachweis der Spartenrechnung ist mittels den Jahresabschlüssen oder der spartenweise geführten Buchhaltung der Jahre 2018 bis 2020 zu erbringen.
+
+<sup>3</sup> Ist der Gesamtumsatz des Unternehmens im Jahr 2020 nicht tiefer als der durchschnittliche Umsatz der Jahre 2018 und 2019, kann keine Spartenrechnung geltend gemacht werden. \*
 
 ###### § 7g \* Unternehmensgründungen zwischen März und September 2020
 
@@ -177,6 +184,12 @@ beschliesst:
 
 - a) das Unternehmen darf sich am 15. Dezember 2020 nicht in einem Betreibungsverfahren für Sozialversicherungsbeiträge befunden haben, es sei denn, dass zum Zeitpunkt der Einreichung des Gesuchs eine vereinbarte Zahlungsplanung vorliegt oder das Verfahren durch Zahlung abgeschlossen ist,
 - b) das Unternehmen darf zwischen dem Gründungszeitpunkt und dem 31. Dezember 2020 nicht überschuldet sein.
+
+###### § 7h \* Bedingte Gewinnbeteiligung für Unternehmen mit einem Jahresumsatz unter 5 Millionen Franken
+
+<sup>1</sup> Unternehmen, die im Jahr 2021 einen steuerbaren Jahresgewinn gemäss den Artikeln 58–67 des Bundesgesetzes über die direkte Bundessteuer (DBG) vom 14. Dezember 1990[^5] erzielen, haben diesen an den Kanton weiterzuleiten; dies aber höchstens im Umfang des erhaltenen Beitrags.
+
+<sup>2</sup> Für die Berechnung der Gewinnbeteiligung massgeblich ist der steuerbare Jahresgewinn 2021 vor Verlustrechnung gemäss den Artikeln 58–67 DBG. Vom steuerbaren Jahresgewinn abziehbar ist ausschliesslich ein im Geschäftsjahr 2020 entstandener steuerlich massgeblicher Verlust.
 
 ## 2.5 Vollzug
 
@@ -232,7 +245,7 @@ beschliesst:
 
 ###### § 13 Ausfallentschädigungen und Beiträge an Transformationsprojekte gemäss COVID-19-Kulturverordnung \*
 
-<sup>1</sup> Das Departement Bildung, Kultur und Sport (BKS) ist zuständig für die Behandlung von Gesuchen um Ausrichtung von Ausfallentschädigungen und von Finanzhilfen zur Unterstützung von Transformationsprojekten gemäss den Artikeln 6 und 10 der Verordnung über die Massnahmen im Kulturbereich gemäss Covid-19-Gesetz (Covid-19-Kulturverordnung) vom 14. Oktober 2020[^4]. \*
+<sup>1</sup> Das Departement Bildung, Kultur und Sport (BKS) ist zuständig für die Behandlung von Gesuchen um Ausrichtung von Ausfallentschädigungen und von Finanzhilfen zur Unterstützung von Transformationsprojekten gemäss den Artikeln 6 und 10 der Verordnung über die Massnahmen im Kulturbereich gemäss Covid-19-Gesetz (Covid-19-Kulturverordnung) vom 14. Oktober 2020[^6]. \*
 
 # 3<sup>bis</sup>. … \*
 
@@ -250,7 +263,7 @@ beschliesst:
 
 ###### § 13c \* Solidarbürgschaften im Sport
 
-<sup>1</sup> Das BKS kann gemäss Art. 4 Abs. 2 lit. b Ziff. 5 der Verordnung über Massnahmen im Bereich des professionellen und semiprofessionellen Mannschaftssports zur Abfederung der Folgen der Covid-19-Epidemie (Covid-19-Verordnung Mannschaftssport) vom 4. November 2020[^5]) Sicherheiten in Form von Solidarbürgschaften leisten.
+<sup>1</sup> Das BKS kann gemäss Art. 4 Abs. 2 lit. b Ziff. 5 der Verordnung über Massnahmen im Bereich des professionellen und semiprofessionellen Mannschaftssports zur Abfederung der Folgen der Covid-19-Epidemie (Covid-19-Verordnung Mannschaftssport) vom 4. November 2020[^7]) Sicherheiten in Form von Solidarbürgschaften leisten.
 
 # 3<sup>quinquies</sup>. Beiträge an touristische Angebote mit einer Personenbeförderungskonzession \*
 
@@ -266,6 +279,14 @@ beschliesst:
 <sup>3</sup> Der Kanton gewährt finanzielle Beiträge im Umfang der COVID-19-bedingten finanziellen Ausfälle in der Zeit vom 1. März bis 30. September 2020 unter Berücksichtigung der zumutbaren Kosteneinsparungen, der Kurzarbeitsentschädigungen, der anrechenbaren Reserven und eines angemessenen erwarteten Gewinns der nächsten Jahre.
 
 <sup>4</sup> Das DVI entscheidet über die Gesuche.
+
+# 3<sup>sexies</sup>. Unterstützung von Veranstaltungsunternehmen \*
+
+###### § 13e \* Schutzschirm
+
+<sup>1</sup> Der Kanton unterstützt Veranstaltungsunternehmen, welche die Anforderungen gemäss der Covid-19-Verordnung Publikumsanlässe erfüllen, in den von der genannten Verordnung bezeichneten Fällen und unter den dort geregelten Voraussetzungen mit der Übernahme von ungedeckten Kosten im Rahmen des dort festgelegten Kostendachs.
+
+<sup>2</sup> Gesuche für eine Defizitgarantie sind beim BKS einzureichen. Es entscheidet darüber im Anschluss an die epidemienrechtliche Bewilligung der Veranstaltung durch die Kantonsärztin oder den Kantonsarzt.
 
 # 4. Schlussbestimmungen
 
@@ -408,6 +429,26 @@ Trivigno
 | 28.04.2021 | 01.05.2021 | § 7e | eingefügt | 2021/05-01 |
 | 28.04.2021 | 01.05.2021 | § 7f | eingefügt | 2021/05-01 |
 | 28.04.2021 | 01.05.2021 | § 7g | eingefügt | 2021/05-01 |
+| 26.05.2021 | 01.06.2021 | Ingress | geändert | 2021/06-01 |
+| 26.05.2021 | 01.06.2021 | § 1 Abs. 1, lit. i) | geändert | 2021/06-01 |
+| 26.05.2021 | 01.06.2021 | § 1 Abs. 1, lit. j) | eingefügt | 2021/06-01 |
+| 26.05.2021 | 01.06.2021 | Titel 3<sup>sexies</sup>. | eingefügt | 2021/06-01 |
+| 26.05.2021 | 01.06.2021 | § 13e | eingefügt | 2021/06-01 |
+| 30.06.2021 | 01.07.2021 | § 7a Abs. 1<sup>bis</sup> | geändert | 2021/08-02 |
+| 30.06.2021 | 01.07.2021 | § 7a Abs. 2<sup>bis</sup> | eingefügt | 2021/08-02 |
+| 30.06.2021 | 01.07.2021 | § 7a Abs. 3 | geändert | 2021/08-02 |
+| 30.06.2021 | 01.07.2021 | § 7a Abs. 3<sup>bis</sup> | geändert | 2021/08-02 |
+| 30.06.2021 | 01.07.2021 | § 7b Abs. 4 | geändert | 2021/08-02 |
+| 30.06.2021 | 01.07.2021 | § 7b Abs. 8 | geändert | 2021/08-02 |
+| 30.06.2021 | 01.07.2021 | § 7c Abs. 3 | geändert | 2021/08-02 |
+| 30.06.2021 | 01.07.2021 | § 7c Abs. 8 | geändert | 2021/08-02 |
+| 30.06.2021 | 01.07.2021 | § 7d Abs. 1 | geändert | 2021/08-02 |
+| 30.06.2021 | 01.07.2021 | § 7d Abs. 3 | geändert | 2021/08-02 |
+| 30.06.2021 | 01.07.2021 | § 7d Abs. 9 | geändert | 2021/08-02 |
+| 30.06.2021 | 01.07.2021 | § 7e Abs. 3 | eingefügt | 2021/08-02 |
+| 30.06.2021 | 01.07.2021 | § 7f Abs. 1 | geändert | 2021/08-02 |
+| 30.06.2021 | 01.07.2021 | § 7f Abs. 3 | eingefügt | 2021/08-02 |
+| 30.06.2021 | 01.07.2021 | § 7h | eingefügt | 2021/08-02 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -415,6 +456,7 @@ Trivigno
 |---|---|---|---|---|
 | Erlass | 15.04.2020 | 20.04.2020 | Erstfassung | 2020/5-10 |
 | Ingress | 16.12.2020 | 01.12.2020 | geändert | 2020/15-26 |
+| Ingress | 26.05.2021 | 01.06.2021 | geändert | 2021/06-01 |
 | § 1 Abs. 1 | 16.12.2020 | 01.12.2020 | geändert | 2020/15-26 |
 | § 1 Abs. 1, lit. a) | 16.12.2020 | 01.12.2020 | aufgehoben | 2020/15-26 |
 | § 1 Abs. 1, lit. b) | 16.12.2020 | 01.12.2020 | aufgehoben | 2020/15-26 |
@@ -430,6 +472,8 @@ Trivigno
 | § 1 Abs. 1, lit. g) | 16.12.2020 | 01.12.2020 | eingefügt | 2020/15-26 |
 | § 1 Abs. 1, lit. h) | 16.12.2020 | 01.12.2020 | eingefügt | 2020/15-26 |
 | § 1 Abs. 1, lit. i) | 16.12.2020 | 01.12.2020 | eingefügt | 2020/15-26 |
+| § 1 Abs. 1, lit. i) | 26.05.2021 | 01.06.2021 | geändert | 2021/06-01 |
+| § 1 Abs. 1, lit. j) | 26.05.2021 | 01.06.2021 | eingefügt | 2021/06-01 |
 | § 2 | 16.12.2020 | 01.12.2020 | aufgehoben | 2020/15-26 |
 | Titel 2.1 | 16.12.2020 | 01.12.2020 | aufgehoben | 2020/15-26 |
 | § 3 | 16.12.2020 | 01.12.2020 | aufgehoben | 2020/15-26 |
@@ -456,6 +500,7 @@ Trivigno
 | § 7a Abs. 1 | 24.03.2021 | 01.04.2021 | geändert | AGS 2021/03-01 |
 | § 7a Abs. 1<sup>bis</sup> | 23.12.2020 | 24.12.2020 | eingefügt | 2020/16-01 |
 | § 7a Abs. 1<sup>bis</sup> | 24.03.2021 | 01.04.2021 | geändert | AGS 2021/03-01 |
+| § 7a Abs. 1<sup>bis</sup> | 30.06.2021 | 01.07.2021 | geändert | 2021/08-02 |
 | § 7a Abs. 1<sup>ter</sup> | 23.12.2020 | 24.12.2020 | eingefügt | 2020/16-01 |
 | § 7a Abs. 1<sup>ter</sup> | 20.01.2021 | 14.01.2021 | geändert | AGS 2021/01-01 |
 | § 7a Abs. 1<sup>quater</sup> | 20.01.2021 | 14.01.2021 | eingefügt | AGS 2021/01-01 |
@@ -463,8 +508,11 @@ Trivigno
 | § 7a Abs. 1<sup>quinquies</sup> | 28.04.2021 | 01.05.2021 | aufgehoben | 2021/05-01 |
 | § 7a Abs. 1<sup>sexies</sup> | 28.04.2021 | 01.05.2021 | eingefügt | 2021/05-01 |
 | § 7a Abs. 2 | 24.03.2021 | 01.04.2021 | geändert | AGS 2021/03-01 |
+| § 7a Abs. 2<sup>bis</sup> | 30.06.2021 | 01.07.2021 | eingefügt | 2021/08-02 |
 | § 7a Abs. 3 | 24.03.2021 | 01.04.2021 | geändert | AGS 2021/03-01 |
+| § 7a Abs. 3 | 30.06.2021 | 01.07.2021 | geändert | 2021/08-02 |
 | § 7a Abs. 3<sup>bis</sup> | 24.03.2021 | 01.04.2021 | eingefügt | AGS 2021/03-01 |
+| § 7a Abs. 3<sup>bis</sup> | 30.06.2021 | 01.07.2021 | geändert | 2021/08-02 |
 | § 7a Abs. 3<sup>ter</sup> | 28.04.2021 | 01.05.2021 | eingefügt | 2021/05-01 |
 | § 7a Abs. 4 | 28.04.2021 | 01.05.2021 | aufgehoben | 2021/05-01 |
 | § 7a Abs. 6 | 24.03.2021 | 01.04.2021 | geändert | AGS 2021/03-01 |
@@ -472,26 +520,37 @@ Trivigno
 | § 7b | 20.01.2021 | 14.01.2021 | eingefügt | AGS 2021/01-01 |
 | § 7b Abs. 1 | 24.03.2021 | 01.04.2021 | geändert | AGS 2021/03-01 |
 | § 7b Abs. 3 | 24.03.2021 | 01.04.2021 | geändert | AGS 2021/03-01 |
+| § 7b Abs. 4 | 30.06.2021 | 01.07.2021 | geändert | 2021/08-02 |
 | § 7b Abs. 5<sup>bis</sup> | 28.04.2021 | 01.05.2021 | eingefügt | 2021/05-01 |
 | § 7b Abs. 7 | 24.03.2021 | 01.04.2021 | geändert | AGS 2021/03-01 |
 | § 7b Abs. 7 | 28.04.2021 | 01.05.2021 | geändert | 2021/05-01 |
 | § 7b Abs. 7<sup>bis</sup> | 24.03.2021 | 01.04.2021 | eingefügt | AGS 2021/03-01 |
 | § 7b Abs. 7<sup>bis</sup> | 28.04.2021 | 01.05.2021 | geändert | 2021/05-01 |
 | § 7b Abs. 8 | 24.03.2021 | 01.04.2021 | geändert | AGS 2021/03-01 |
+| § 7b Abs. 8 | 30.06.2021 | 01.07.2021 | geändert | 2021/08-02 |
 | § 7c | 24.03.2021 | 01.04.2021 | eingefügt | AGS 2021/03-01 |
+| § 7c Abs. 3 | 30.06.2021 | 01.07.2021 | geändert | 2021/08-02 |
 | § 7c Abs. 4<sup>bis</sup> | 28.04.2021 | 01.05.2021 | eingefügt | 2021/05-01 |
 | § 7c Abs. 6 | 28.04.2021 | 01.05.2021 | geändert | 2021/05-01 |
 | § 7c Abs. 7 | 28.04.2021 | 01.05.2021 | geändert | 2021/05-01 |
+| § 7c Abs. 8 | 30.06.2021 | 01.07.2021 | geändert | 2021/08-02 |
 | § 7d | 24.03.2021 | 01.04.2021 | eingefügt | AGS 2021/03-01 |
+| § 7d Abs. 1 | 30.06.2021 | 01.07.2021 | geändert | 2021/08-02 |
 | § 7d Abs. 3 | 28.04.2021 | 01.05.2021 | geändert | 2021/05-01 |
+| § 7d Abs. 3 | 30.06.2021 | 01.07.2021 | geändert | 2021/08-02 |
 | § 7d Abs. 4<sup>bis</sup> | 28.04.2021 | 01.05.2021 | eingefügt | 2021/05-01 |
 | § 7d Abs. 5 | 28.04.2021 | 01.05.2021 | aufgehoben | 2021/05-01 |
 | § 7d Abs. 7 | 28.04.2021 | 01.05.2021 | geändert | 2021/05-01 |
 | § 7d Abs. 8 | 28.04.2021 | 01.05.2021 | geändert | 2021/05-01 |
+| § 7d Abs. 9 | 30.06.2021 | 01.07.2021 | geändert | 2021/08-02 |
 | § 7d Abs. 10 | 28.04.2021 | 01.05.2021 | eingefügt | 2021/05-01 |
 | § 7e | 28.04.2021 | 01.05.2021 | eingefügt | 2021/05-01 |
+| § 7e Abs. 3 | 30.06.2021 | 01.07.2021 | eingefügt | 2021/08-02 |
 | § 7f | 28.04.2021 | 01.05.2021 | eingefügt | 2021/05-01 |
+| § 7f Abs. 1 | 30.06.2021 | 01.07.2021 | geändert | 2021/08-02 |
+| § 7f Abs. 3 | 30.06.2021 | 01.07.2021 | eingefügt | 2021/08-02 |
 | § 7g | 28.04.2021 | 01.05.2021 | eingefügt | 2021/05-01 |
+| § 7h | 30.06.2021 | 01.07.2021 | eingefügt | 2021/08-02 |
 | § 8 Abs. 1 | 16.12.2020 | 01.12.2020 | geändert | 2020/15-26 |
 | § 8 Abs. 1 | 20.01.2021 | 14.01.2021 | geändert | AGS 2021/01-01 |
 | § 8 Abs. 1 | 24.03.2021 | 01.04.2021 | geändert | AGS 2021/03-01 |
@@ -524,11 +583,15 @@ Trivigno
 | § 13c | 16.12.2020 | 01.12.2020 | eingefügt | 2020/15-26 |
 | Titel 3<sup>quinquies</sup>. | 16.12.2020 | 01.12.2020 | eingefügt | 2020/15-26 |
 | § 13d | 16.12.2020 | 01.12.2020 | eingefügt | 2020/15-26 |
+| Titel 3<sup>sexies</sup>. | 26.05.2021 | 01.06.2021 | eingefügt | 2021/06-01 |
+| § 13e | 26.05.2021 | 01.06.2021 | eingefügt | 2021/06-01 |
 | Anhang 01 | 06.05.2020 | 11.05.2020 | eingefügt | 2020/7-01 |
 | Anhang 01 | 16.12.2020 | 01.12.2020 | aufgehoben | 2020/15-26 |
 
 [^1]: SR 442.15
-[^2]: SR 951.262
-[^3]: SR 415.022
-[^4]: SR 442.15
-[^5]: SR 415.022
+[^2]: SR 818.101.28
+[^3]: SR 951.262
+[^4]: SR 415.022
+[^5]: SR 642.11
+[^6]: SR 442.15
+[^7]: SR 415.022
