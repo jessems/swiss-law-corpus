@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/698"
 title: "Loi fédérale du 13 juin 2008 sur les systèmes d'information de police de la Confédération (LSIP)"
 short: "LSIP"
 lang: "fr"
-version: "2019-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/698/20190301/fr/xml/fedlex-data-admin-ch-eli-cc-2008-698-20190301-fr-xml-1.xml"
+version: "2021-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/698/20210701/fr/xml/fedlex-data-admin-ch-eli-cc-2008-698-20210701-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale <br>sur les systèmes d’information de police de la Confédéra
 
 (LSIP)
 
-du 13 juin 2008 (Etat le 1<sup>er</sup> mars 2019)
+du 13 juin 2008 (Etat le 1<sup>er</sup> juillet 2021)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -358,27 +358,29 @@ Les services suivants ont accès en ligne aux données figurant dans le N-SIS po
 - b<sup>bis</sup>.[^56] SEM, dans l’accomplissement des tâches visées à l’al. 2, let. i;
 - c. offices cantonaux de circulation routière.
 
-<sup>6</sup> Pour autant qu’ils y soient dûment habilités, les utilisateurs peuvent consulter les données du N-SIS par le biais d’une interface commune à d’autres systèmes d’information de police.
+<sup>6</sup> Dès lors que le SRC traite des données du N-SIS, la loi du 28 septembre 2018 sur la protection des données Schengen[^57] est applicable.[^58]
 
-<sup>7</sup> Les données contenues dans le système de recherches informatisées de police et le système d’information central sur la migration prévu à l’art. 1 de la loi fédérale du 20 juin 2003 sur le système d’information commun aux domaines de l’étranger et de l’asile[^57] peuvent, si nécessaire, être transférées dans le N-SIS par une procédure informatisée.
+<sup>7</sup> Pour autant qu’ils y soient dûment habilités, les utilisateurs peuvent consulter les données du N-SIS par le biais d’une interface commune à d’autres systèmes d’information.[^59]
 
-<sup>8</sup>
+<sup>8</sup> Les données contenues dans le système de recherches informatisées de police, dans le système d’identification informatisé des empreintes digitale prévu à l’art. 354 CP et dans le système d’information central sur la migration prévu à l’art. 1 de la loi fédérale du 20 juin 2003 sur le système d’information commun aux domaines des étrangers et de l’asile[^60] peuvent, si nécessaire, être transférées dans le N-SIS par une procédure informatisée.[^61]
+
+<sup>9</sup>
 
 Le Conseil fédéral se fonde sur les accords d’association à Schengen pour régler les points suivants:
 
 - a. l’autorisation d’accès permettant le traitement des différentes catégories de données;
-- b. la durée de conservation et la sécurité des données ainsi que la collaboration avec d’autres autorités fédérales et cantonales;
+- b. la durée de conservation et la sécurité des données ainsi que la collaboration avec d’autres autorités fédérales et les cantons;
 - c. les autorités énumérées à l’al. 4 qui sont autorisées à saisir des catégories de données directement dans le N-SIS;
-- d. les autorités et les catégories de tiers auxquelles des données peuvent être communiquées dans des cas d’espèce;
+- d. les autorités et les tiers auxquelles des données peuvent être communiquées dans des cas d’espèce;
 - e. les droits des personnes concernées, notamment en matière de demandes de renseignements et de consultation, de rectification et de destruction de leurs données;
 - f.
   le devoir d’informer après coup les personnes concernées de la destruction de leur signalement dans le N-SIS conformément à l’al. 4 lorsque les conditions suivantes sont remplies:
   - 1. leur signalement a été saisi dans le N-SIS sans qu’elles aient pu en avoir connaissance,
   - 2. aucun intérêt prépondérant de la poursuite pénale ou de tiers ne s’y oppose,
   - 3. il n’en résulte pas un surcroît de travail disproportionné;
-- g. la responsabilité des organes fédéraux et cantonaux chargés de la protection des données.
+- g. la responsabilité des organes fédéraux et cantonaux chargés de la protection des données.[^62]
 
-<sup>9</sup> S’agissant des droits visés à l’al. 8, let. e et f, l’art. 8 de la présente loi et les art. 63 à 66 LRens[^58] sont réservés.[^59]
+<sup>10</sup> S’agissant des droits visés à l’al. 9, let. e et f, l’art. 8 de la présente loi et les art. 63 à 66 LRens[^63] sont réservés.[^64]
 
 ###### Art. 17 Index national de police
 
@@ -414,11 +416,11 @@ Ont accès en ligne à ces données:
 - e. le Bureau de communication en matière de blanchiment d’argent;
 - f. les autorités cantonales de police;
 - g. le service chargé de l’exploitation du système de recherches informatisées de police;
-- h. l’OFJ, pour l’accomplissement des tâches qui lui incombent en vertu de la loi du 20 mars 1981 sur l’entraide internationale en matière pénale[^60];
+- h. l’OFJ, pour l’accomplissement des tâches qui lui incombent en vertu de la loi du 20 mars 1981 sur l’entraide internationale en matière pénale[^65];
 - i. le Corps des gardes-frontière et le service antifraude douanier;
 - j. la sécurité militaire;
 - k. les autorités de la justice militaire;
-- l. l’autorité chargée d’effectuer les contrôles de sécurité visés à l’art. 21, al. 1, LMSI[^61].
+- l. l’autorité chargée d’effectuer les contrôles de sécurité visés à l’art. 21, al. 1, LMSI[^66].
 
 <sup>5</sup> Le Conseil fédéral est habilité à restreindre l’accès à l’index des utilisateurs mentionnés à l’al. 4. Ces restrictions peuvent porter tant sur les données énumérées à l’al. 3 que sur les systèmes visés à l’al. 1.
 
@@ -445,7 +447,7 @@ Les autorités cantonales décident librement du raccordement de leur système �
 
 <sup>5</sup> Le système contient en outre, séparément des autres données, les données relatives aux affaires des services compétents pour les documents d’identité et la recherche de personnes disparues.
 
-<sup>6</sup> L’accès en ligne à ce système est réservé au personnel de fedpol et à l’OFJ, pour l’accomplissement des tâches qui incombent à ce dernier en vertu de la loi du 20 mars 1981 sur l’entraide pénale internationale[^62].
+<sup>6</sup> L’accès en ligne à ce système est réservé au personnel de fedpol et à l’OFJ, pour l’accomplissement des tâches qui incombent à ce dernier en vertu de la loi du 20 mars 1981 sur l’entraide pénale internationale[^67].
 
 # Section 4 Dispositions finales
 
@@ -475,7 +477,7 @@ La coordination de la présente loi avec d’autres actes législatifs est régl
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 5 décembre 2008[^63]
+Date de l’entrée en vigueur: 5 décembre 2008[^68]
 
 Annexe 1
 
@@ -483,13 +485,13 @@ Annexe 1
 
 # Modification du droit en vigueur
 
-…[^64]
+…[^69]
 
 Annexe 2
 
 (art. 21)
 
-…[^65]
+…[^70]
 
 [^1]: RS 101
 [^2]: FF 2006 4819
@@ -547,12 +549,17 @@ Annexe 2
 [^54]: Nouvelle teneur selon le ch. I 4 de l’O du 12 déc. 2008 sur l’adaptation des disp. légales suite au transfert des unités de renseignements du Service d’analyse et de prévention au DDPS, en vigueur depuis le 1er janv. 2009 (RO 2008 6261).
 [^55]: Nouvelle teneur selon le ch. I 4 de l’O du 12 déc. 2008 sur l’adaptation des disp. légales suite au transfert des unités de renseignements du Service d’analyse et de prévention au DDPS, en vigueur depuis le 1er janv. 2009 (RO 2008 6261).
 [^56]: Introduite par le ch. 3 de l’annexe à la LF du 20 juin 2014 (Violation du devoir de diligence et de l’obligation de communiquer par les entreprises de transport aérien; systèmes d’information), en vigueur depuis le 1er oct. 2015 (RO 2015 3023; FF 2013 2277).
-[^57]: RS 142.51
-[^58]: RS 121
-[^59]: Nouvelle teneur selon le ch. II 7 de l’annexe à la LF du 25 sept. 2015 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
-[^60]: RS 351.1
-[^61]: RS 120
-[^62]: RS 351.1
-[^63]: ACF du 15 oct. 2008
-[^64]: Les mod. peuvent être consultées au RO 2008 4989.
-[^65]: Les disp. de coordination peuvent être consultées au RO 2008 4989.
+[^57]: RS 235.3
+[^58]: Nouvelle teneur selon l’annexe 1 ch. 5 de l’AF du 18 déc. 2020 portant approbation et mise en œuvre des échanges de notes entre la Suisse et l’UE concernant la reprise des bases légales concernant l’établissement, le fonctionnement et l’utilisation du système d’information Schengen (SIS), en vigueur depuis le 1er juil. 2021 (RO 2021 365; FF 2020 3361).
+[^59]: Nouvelle teneur selon l’annexe 1 ch. 5 de l’AF du 18 déc. 2020 portant approbation et mise en œuvre des échanges de notes entre la Suisse et l’UE concernant la reprise des bases légales concernant l’établissement, le fonctionnement et l’utilisation du système d’information Schengen (SIS), en vigueur depuis le 1er juil. 2021 (RO 2021 365; FF 2020 3361).
+[^60]: RS 142.51
+[^61]: Nouvelle teneur selon l’annexe 1 ch. 5 de l’AF du 18 déc. 2020 portant approbation et mise en œuvre des échanges de notes entre la Suisse et l’UE concernant la reprise des bases légales concernant l’établissement, le fonctionnement et l’utilisation du système d’information Schengen (SIS), en vigueur depuis le 1er juil. 2021 (RO 2021 365; FF 2020 3361).
+[^62]: Nouvelle teneur selon l’annexe 1 ch. 5 de l’AF du 18 déc. 2020 portant approbation et mise en œuvre des échanges de notes entre la Suisse et l’UE concernant la reprise des bases légales concernant l’établissement, le fonctionnement et l’utilisation du système d’information Schengen (SIS), en vigueur depuis le 1er juil. 2021 (RO 2021 365; FF 2020 3361).
+[^63]: RS 121
+[^64]: Introduit par l’annexe 1 ch. 5 de l’AF du 18 déc. 2020 portant approbation et mise en œuvre des échanges de notes entre la Suisse et l’UE concernant la reprise des bases légales concernant l’établissement, le fonctionnement et l’utilisation du système d’information Schengen (SIS), en vigueur depuis le 1er juil. 2021 (RO 2021 365; FF 2020 3361).
+[^65]: RS 351.1
+[^66]: RS 120
+[^67]: RS 351.1
+[^68]: ACF du 15 oct. 2008
+[^69]: Les mod. peuvent être consultées au RO 2008 4989.
+[^70]: Les disp. de coordination peuvent être consultées au RO 2008 4989.
