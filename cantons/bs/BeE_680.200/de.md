@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "BeE 680.200"
 title: "Reglement betreffend die ausserschulische Nutzung der Schulanlagen Bettingen"
 lang: "de"
-version: "2020-02-03"
-source: "https://www.lexfind.ch/tolv/186829/de"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/241073/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5270"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ BeE 680.200
 
 Reglement betreffend die ausserschulische Nutzung der Schulanlagen
 Bettingen
-Vom 3. Juni 2019 (Stand 3. Februar 2020)
+Vom 3. Juni 2019 (Stand 1. Juli 2021)
 Der Gemeinderat Bettingen,
 gestützt auf die Gemeindeordnung der Einwohnergemeinde Bettingen vom 26. April 2016 1) und
 das Gesetz über die Verwaltungsgebühren vom 9. März 1972 2),
@@ -134,7 +134,7 @@ Werden mehrere Gesuche für denselben Termin eingereicht, haben ortsansässige V
 
 Verweigerung oder Entzug der Bewilligung
 
-Die Gemeindeverwaltung kann die Bewilligung verweigern oder entschädigungslos entziehen, insbesondere aus betrieblichen Gründen oder bei Verstoss gegen dieses Reglement oder die Nutzungsord nung. Der endgültige Entscheid liegt beim Gemeinderat.
+Die Gemeindeverwaltung kann die Bewilligung verweigern oder entschädigungslos entziehen, insbesondere aus betrieblichen Gründen oder bei Verstoss gegen dieses Reglement oder die Nutzungsordnung. Der endgültige Entscheid liegt beim Gemeinderat.
 2
 Das Gleiche gilt, wenn der Zweck der Nutzung ohne Zustimmung der Gemeindeverwaltung geändert
 wurde oder wenn die Zahlung der Gebühren trotz Mahnung nicht erfolgt.
@@ -203,7 +203,7 @@ Gebührentarif
 Die Gemeindeverwaltung legt die Gebühren gemäss diesem Reglement in einem Gebührentarif fest.
 Der Gemeinderat genehmigt den Gebührentarif. Er wird publiziert.
 3
-Bei Annullierung innerhalb eines Monats vor dem Reservationstermin sind die ganzen Nutzungsgebühren zur Zahlung fällig. 3)
+Bei Annullierung innerhalb eines Monats vor dem Reservationstermin sind die ganzen Nutzungsgebühren zur Zahlung fällig. *
 1
 2
 
@@ -216,6 +216,9 @@ mit Sitz im Kanton Basel-Stadt erfolgt und mindestens 80% der Kinder und Jugendl
 2
 Davon ausgenommen sind die Hauswartsentschädigung und der ausserordentliche Aufwand infolge
 Verschmutzungen oder Änderungen der Bestuhlung.
+3
+Der Gemeinderat entscheidet alle vier Jahre im Rahmen der Strategie über einen allgemeinen Gebührenerlass für ortsansässige Vereine und Einwohnende für Nutzungen zu einem fördernswerten Zweck,
+insbesondere in den Bereichen Bildung, Soziales, Musik und Sport. *
 1
 
 § 15
@@ -223,22 +226,19 @@ Verschmutzungen oder Änderungen der Bestuhlung.
 Gebührenreduktion
 
 Für die Durchführung von Trainings, Kursen und weiteren Veranstaltungen von ortsansässigen Vereinen gemäss § 1 Abs. 3 können die Gebühren reduziert werden.
-2
-Der Gemeinderat kann auf schriftlichen Antrag eine Gebührenreduktion für ausserordentliche Nutzung mit fördernswertem Zweck, insbesondere im Bereich Bildung, Musik und Sport, erlassen. Der
-Gemeinderat entscheidet abschliessend.
 1
-
-3)
-
-Eingefügt am 20. Januar 2020, in Kraft seit 3. Februar 2020 (KB 29.01.2020)
 
 3
 
 Ausserschulische Nutzung der Schulanlagen: Reglement
 
-§ 16
-
 BeE 680.200
+
+Der Gemeinderat kann auf schriftlichen Antrag eine Gebührenreduktion für ausserordentliche Nutzung mit fördernswertem Zweck, insbesondere im Bereich Bildung, Musik und Sport, erlassen. Der
+Gemeinderat entscheidet abschliessend.
+2
+
+§ 16
 
 Gebühren für spezielle Leistungen
 
@@ -263,6 +263,120 @@ Schlussbestimmung
 Dieses Reglement wird publiziert. Es tritt am 1. Juli 2019 in Kraft.
 
 4
+
+BeE 680.200
+
+Ausserschulische Nutzung der Schulanlagen: Reglement
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+03.06.2019
+
+01.07.2019
+
+Erlass
+
+Erstfassung
+
+KB 19.06.2019
+
+20.01.2020
+
+03.02.2020
+
+§ 13 Abs. 3
+
+eingefügt
+
+KB 29.01.2020
+
+20.01.2020
+
+03.02.2020
+
+Anhang 01
+
+eingefügt
+
+KB 29.01.2020
+
+31.05.2021
+
+01.07.2021
+
+§ 14 Abs. 3
+
+eingefügt
+
+KB 05.06.2021
+
+5
+
+BeE 680.200
+
+Ausserschulische Nutzung der Schulanlagen: Reglement
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+03.06.2019
+
+01.07.2019
+
+Erstfassung
+
+KB 19.06.2019
+
+§ 13 Abs. 3
+
+20.01.2020
+
+03.02.2020
+
+eingefügt
+
+KB 29.01.2020
+
+§ 14 Abs. 3
+
+31.05.2021
+
+01.07.2021
+
+eingefügt
+
+KB 05.06.2021
+
+Anhang 01
+
+20.01.2020
+
+03.02.2020
+
+eingefügt
+
+KB 29.01.2020
+
+6
 
 Anhang BeE 680.200
 
