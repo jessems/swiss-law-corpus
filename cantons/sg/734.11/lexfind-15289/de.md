@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "734.11"
 title: "Wasserbauverordnung"
 lang: "de"
-version: "2017-07-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/734.11/versions/2244/show_as_json"
+version: "2021-07-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/734.11/versions/3184/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15289"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Wasserbauverordnung
 
 (WBV)
 
-vom 10.11.2009 (Stand 01.07.2017)
+vom 10.11.2009 (Stand 01.07.2021)
 
 Die Regierung des Kantons St.Gallen
 
@@ -35,15 +35,15 @@ als Verordnung:[^2]
 
 <sup>1</sup> Das Amt für Wasser und Energie ist zuständige Stelle des Kantons, soweit die Gesetzgebung über den Wasserbau nichts anderes bestimmt.\*
 
-<sup>2</sup> Das Baudepartement ist zuständige Stelle des Kantons bei Einsprachen nach Art. 31 des Wasserbaugesetzes vom 17. Mai 2009[^3] sowie bei der Prüfung der Umweltverträglichkeit von Vorhaben an kantonalen Gewässern[^4].\*
+<sup>2</sup> Das Baudepartement ist zuständige Stelle des Kantons bei der Prüfung der Umweltverträglichkeit von Vorhaben an kantonalen Gewässern[^3].\*
 
 ###### Art. 3 Gewässerplan (Art. 4 und 5 WBG)
 
-<sup>1</sup> Die politische Gemeinde reicht der zuständigen Stelle des Kantons den Plan über die Gemeindegewässer auf ihrem Gebiet ein.
+<sup>1</sup> Die politische Gemeinde führt den Gewässerplan bei Genehmigungen von wasserbaulichen Massnahmen für den Hochwasserschutz nach.\*
 
-<sup>2</sup> Liegt zwischen Abschnitten des gleichen Gewässers, die nach Art. 4 des Wasserbaugesetzes vom 17. Mai 2009[^5] als Gemeindegewässer eingeteilt werden, eine Strecke von weniger als 200 Meter, werden die Gewässerabschnitte vereinigt.
+<sup>2</sup> Liegt zwischen Abschnitten des gleichen Gewässers, die nach Art. 4 des Wasserbaugesetzes vom 17. Mai 2009[^4] als Gemeindegewässer eingeteilt werden, eine Strecke von weniger als 200 Meter, werden die Gewässerabschnitte vereinigt.
 
-<sup>3</sup> Die zuständige Stelle des Kantons nimmt zum Plan über die Gemeindegewässer Stellung. Anschliessend legt die politische Gemeinde den Plan fest.
+<sup>3</sup> …\*
 
 # (2.) II. Gewässerunterhalt
 
@@ -51,8 +51,8 @@ als Verordnung:[^2]
 
 <sup>1</sup> Als periodische Pflege der Ufervegetation gelten insbesondere:
 
-- a) Pflege und Ersatz von Bestockungen;
-- b) Pflege und Ausbesserung von Böschungen.
+- a)\* Pflege und Ergänzung von Bestockungen;
+- b)\* Pflege von Böschungen.
 
 ###### Art. 5 b) Entfernen von Böschungswülsten (Art. 9 Abs. 2 Bst. b WBG)
 
@@ -85,18 +85,18 @@ als Verordnung:[^2]
 <sup>1</sup> Die politische Gemeinde:
 
 - a) bestätigt der Gesuchstellerin oder dem Gesuchsteller den Eingang und teilt das Ergebnis der Prüfung der Vollständigkeit des Gesuchs mit;
-- b) leitet das Gesuch nach der Prüfung der Vollständigkeit umgehend dem Amt für Natur, Jagd und Fischerei weiter.
+- b)\* leitet das Gesuch nach der Prüfung der Vollständigkeit innert Wochenfrist seit Gesuchseingang der zuständigen Stelle des Kantons weiter.
 
 ###### Art. 10 c) Prüfung der Unterlagen
 
-<sup>1</sup> Das Amt für Natur, Jagd und Fischerei prüft, ob die Unterhaltsarbeiten:
+<sup>1</sup> Die zuständige Stelle des Kantons:\*
 
-- a) zulässig sind und die Bewilligung für deren Ausführung erteilt werden kann;
-- b) in das vereinfachte oder das ordentliche Planverfahren verwiesen werden.
+- a)\* prüft, ob die Unterhaltsmassnahmen zulässig sind;
+- b)\* eröffnet allfällige notwendige kantonale Bewilligungen oder verweist das Gesuch in das vereinfachte Baubewilligungsverfahren oder das ordentliche Planverfahren.
 
-<sup>2</sup> Es kann für die Prüfung weitere kantonale Dienststellen einbeziehen.
+<sup>2</sup> Sie kann für die Prüfung weitere kantonale Dienststellen einbeziehen.\*
 
-<sup>3</sup> Es teilt das Ergebnis der Gesuchstellerin oder dem Gesuchsteller und der politischen Gemeinde innert 30 Tagen seit Gesuchseingang mit.
+<sup>3</sup> Sie teilt das Ergebnis der Gesuchstellerin oder dem Gesuchsteller und der politischen Gemeinde innert 20 Tagen seit Gesuchseingang mit.\*
 
 # (3.) III. Raumplanerische Massnahmen
 
@@ -117,21 +117,9 @@ als Verordnung:[^2]
 
 <sup>2</sup> Sie lässt die Beitragsberechtigung vom Baudepartement klären.
 
-<sup>3</sup> Die Entschädigung für die Projektleitung durch die zuständige kantonale Stelle beträgt in der Regel 80 Prozent des Honoraransatzes des Schweizerischen Ingenieur- und Architektenvereins. Sie wird vor Beginn der Arbeiten vereinbart.
+<sup>3</sup> Die Entschädigung für die Projektleitung oder die Unterstützung der Bauherrschaft durch die zuständige kantonale Stelle wird vor Beginn der Arbeiten vereinbart.\*
 
-###### Art. 13 Wasserbauprogramm (Art. 19 WBG)\*
-
-<sup>1</sup> Das Mehrjahresprogramm umfasst bedeutende Projekte für Kantonsgewässer.\*
-
-<sup>2</sup> Das Programm enthält für jedes Projekt:
-
-- a) betroffene politische Gemeinde und Ortschaft;
-- b) den betroffenen Gewässerabschnitt;
-- c) die geplanten Massnahmen;
-- d) die Grobkostenschätzung;
-- e)\* die voraussichtliche Höhe der Beiträge des Bundes;
-- f) den voraussichtlichen Baubeginn;
-- g) die Priorität des Projekts.
+###### Art. 13\* …\*
 
 ## (4.2.) 2. Planverfahren
 
@@ -142,15 +130,13 @@ als Verordnung:[^2]
 - a) einen kurzen technischen Bericht;
 - b) Situationsplan, Längs-, Quer- und Gestaltungsprofile.
 
-###### Art. 15 Vereinfachtes Verfahren (Art. 27 WBG)
-
-<sup>1</sup> Ein Projekt ist klein und unbedeutend, wenn es weder hydraulisch noch ökologisch nachteilige Auswirkungen hat und der Kreis der Betroffenen abgegrenzt werden kann.
+###### Art. 15\* …
 
 # (5.) V. Finanzierung
 
 ## (5.1.) 1. Kostentragung
 
-###### Art. 16 Gemeindegewässer und übrige Gewässer (Art. 40 und 41 WBG)
+###### Art. 16 Eigentümerbeitrag bei Gemeindegewässern und übrigen Gewässern (Art. 40 und 41 WBG)\*
 
 <sup>1</sup> Die Beiträge der Eigentümerinnen und Eigentümer der betroffenen Grundstücke, Bauten und Anlagen an die Kosten von Bau und Unterhalt der Gemeindegewässer und der übrigen Gewässer bemessen sich nach:
 
@@ -159,11 +145,18 @@ als Verordnung:[^2]
 - c) der Gefährdungsintensität;
 - d) dem besonderen für einzelne Grundstücke, Bauten und Anlagen zu erwartenden Nutzen.
 
+###### Art. 16a\* Gemeindebeitrag bei Gemeindegewässern (Art. 40 WBG)
+
+<sup>1</sup> Der Beitrag der politischen Gemeinde an die Kosten von Bau und Unterhalt der Gemeindegewässer bemisst sich nach:
+
+- a) dem öffentlichen Interesse, insbesondere anhand der Grösse des Einzugsgebiets, dem Revitalisierungsanteil, der ökologischen Aufwertung, der Ableitung von Meteorwasser aus überbauten Flächen im Einzugsgebiet und speziellen Gefährdungen;
+- b) der Tragbarkeit der Kosten durch die Eigentümerinnen und Eigentümer der betroffenen Grundstücke, Bauten und Anlagen.
+
 ## (5.2.) 2. Kostenverlegung
 
 ###### Art. 17 Durchführung (Art. 43 WBG)
 
-<sup>1</sup> Die politische Gemeinde oder die Perimeterkommission meldet die Bau- und Unterhaltspflicht als Anmerkung im Grundbuch an, sobald der Beitragsplan in Rechtskraft erwachsen ist.
+<sup>1</sup> Die politische Gemeinde oder die Schätzungskommission meldet die Bau- und Unterhaltspflicht als Anmerkung im Grundbuch an, sobald der Beitragsplan in Rechtskraft erwachsen ist.\*
 
 ## (5.3.) 3. Kantonsbeiträge
 
@@ -197,7 +190,7 @@ als Verordnung:[^2]
 
 ###### Art. 21 Bemessung der Kantonsbeiträge (Art. 54 WBG)
 
-<sup>1</sup> Die Bemessung der Kantonsbeiträge richtet sich nach den Kriterien der Bundesgesetzgebung über den Wasserbau.[^6]
+<sup>1</sup> Die Bemessung der Kantonsbeiträge richtet sich nach den Kriterien der Bundesgesetzgebung über den Wasserbau.[^5]
 
 # (6.) VI. Besondere Bestimmungen
 
@@ -207,21 +200,21 @@ als Verordnung:[^2]
 
 # (7.) VII. Schlussbestimmungen
 
-###### Art. 23 [^7]
+###### Art. 23 [^6]
 
-###### Art. 24 [^8]
+###### Art. 24 [^7]
 
 ###### Art. 25 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Der Regierungsbeschluss über die Bezeichnung der zu ständigen Stelle des Staates nach dem Wasserbaugesetz vom 15. Januar 1996[^9] wird aufgehoben.
+<sup>1</sup> Der Regierungsbeschluss über die Bezeichnung der zu ständigen Stelle des Staates nach dem Wasserbaugesetz vom 15. Januar 1996[^8] wird aufgehoben.
 
 ###### Art. 26 Übergangsbestimmungen a) Wasserbau- und Renaturierungsprogamm
 
-<sup>1</sup> Bis zum Erlass des Wasserbau- und Renaturierungsprogramms nach Art. 18 des Wasserbaugesetzes vom 17. Mai 2009[^10] werden die erforderlichen Kredite für Hochwasserschutz- und Renaturierungsmassnahmen jährlich mit dem Voranschlag eingeholt.
+<sup>1</sup> Bis zum Erlass des Wasserbau- und Renaturierungsprogramms nach Art. 18 des Wasserbaugesetzes vom 17. Mai 2009[^9] werden die erforderlichen Kredite für Hochwasserschutz- und Renaturierungsmassnahmen jährlich mit dem Voranschlag eingeholt.
 
 ###### Art. 27 b) bestehende Perimeter
 
-<sup>1</sup> Bestehende Perimeter nach dem Wasserbaugesetz vom 23. März 1969[^11] werden angepasst, wenn sich die Verhältnisse massgeblich geändert haben.
+<sup>1</sup> Bestehende Perimeter nach dem Wasserbaugesetz vom 23. März 1969[^10] werden angepasst, wenn sich die Verhältnisse massgeblich geändert haben.
 
 ###### Art. 28 c) Plan über die Gemeindegewässer
 
@@ -240,9 +233,26 @@ nGS 45–18
 | Erlass | Grunderlass | 45–18 | 10.11.2009 | 01.01.2010 |
 | Art. 2, Abs. 1 | geändert | 2017-043 | 16.05.2017 | 01.07.2017 |
 | Art. 2, Abs. 2 | eingefügt | 2017-043 | 16.05.2017 | 01.07.2017 |
+| Art. 2, Abs. 2 | geändert | 2021-051 | 15.06.2021 | 01.07.2021 |
+| Art. 3, Abs. 1 | geändert | 2021-051 | 15.06.2021 | 01.07.2021 |
+| Art. 3, Abs. 3 | aufgehoben | 2021-051 | 15.06.2021 | 01.07.2021 |
+| Art. 4, Abs. 1, a) | geändert | 2021-051 | 15.06.2021 | 01.07.2021 |
+| Art. 4, Abs. 1, b) | geändert | 2021-051 | 15.06.2021 | 01.07.2021 |
+| Art. 9, Abs. 1, b) | geändert | 2021-051 | 15.06.2021 | 01.07.2021 |
+| Art. 10, Abs. 1 | geändert | 2021-051 | 15.06.2021 | 01.07.2021 |
+| Art. 10, Abs. 1, a) | geändert | 2021-051 | 15.06.2021 | 01.07.2021 |
+| Art. 10, Abs. 1, b) | geändert | 2021-051 | 15.06.2021 | 01.07.2021 |
+| Art. 10, Abs. 2 | geändert | 2021-051 | 15.06.2021 | 01.07.2021 |
+| Art. 10, Abs. 3 | geändert | 2021-051 | 15.06.2021 | 01.07.2021 |
+| Art. 12, Abs. 3 | geändert | 2021-051 | 15.06.2021 | 01.07.2021 |
 | Art. 13 | Artikeltitel geändert | 2017-043 | 16.05.2017 | 01.07.2017 |
+| Art. 13 | aufgehoben | 2021-051 | 15.06.2021 | 01.07.2021 |
 | Art. 13, Abs. 1 | geändert | 2017-043 | 16.05.2017 | 01.07.2017 |
 | Art. 13, Abs. 2, e) | geändert | 2017-043 | 16.05.2017 | 01.07.2017 |
+| Art. 15 | aufgehoben | 2021-051 | 15.06.2021 | 01.07.2021 |
+| Art. 16 | Artikeltitel geändert | 2021-051 | 15.06.2021 | 01.07.2021 |
+| Art. 16a | eingefügt | 2021-051 | 15.06.2021 | 01.07.2021 |
+| Art. 17, Abs. 1 | geändert | 2021-051 | 15.06.2021 | 01.07.2021 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -254,15 +264,31 @@ nGS 45–18
 | 16.05.2017 | 01.07.2017 | Art. 13 | Artikeltitel geändert | 2017-043 |
 | 16.05.2017 | 01.07.2017 | Art. 13, Abs. 1 | geändert | 2017-043 |
 | 16.05.2017 | 01.07.2017 | Art. 13, Abs. 2, e) | geändert | 2017-043 |
+| 15.06.2021 | 01.07.2021 | Art. 2, Abs. 2 | geändert | 2021-051 |
+| 15.06.2021 | 01.07.2021 | Art. 3, Abs. 1 | geändert | 2021-051 |
+| 15.06.2021 | 01.07.2021 | Art. 3, Abs. 3 | aufgehoben | 2021-051 |
+| 15.06.2021 | 01.07.2021 | Art. 4, Abs. 1, a) | geändert | 2021-051 |
+| 15.06.2021 | 01.07.2021 | Art. 4, Abs. 1, b) | geändert | 2021-051 |
+| 15.06.2021 | 01.07.2021 | Art. 9, Abs. 1, b) | geändert | 2021-051 |
+| 15.06.2021 | 01.07.2021 | Art. 10, Abs. 1 | geändert | 2021-051 |
+| 15.06.2021 | 01.07.2021 | Art. 10, Abs. 1, a) | geändert | 2021-051 |
+| 15.06.2021 | 01.07.2021 | Art. 10, Abs. 1, b) | geändert | 2021-051 |
+| 15.06.2021 | 01.07.2021 | Art. 10, Abs. 2 | geändert | 2021-051 |
+| 15.06.2021 | 01.07.2021 | Art. 10, Abs. 3 | geändert | 2021-051 |
+| 15.06.2021 | 01.07.2021 | Art. 12, Abs. 3 | geändert | 2021-051 |
+| 15.06.2021 | 01.07.2021 | Art. 13 | aufgehoben | 2021-051 |
+| 15.06.2021 | 01.07.2021 | Art. 15 | aufgehoben | 2021-051 |
+| 15.06.2021 | 01.07.2021 | Art. 16 | Artikeltitel geändert | 2021-051 |
+| 15.06.2021 | 01.07.2021 | Art. 16a | eingefügt | 2021-051 |
+| 15.06.2021 | 01.07.2021 | Art. 17, Abs. 1 | geändert | 2021-051 |
 
 [^1]: sGS 734.1.
 [^2]: Abgekürzt WBV. Im Amtsblatt veröffentlicht am 23. November 2009, ABl 2009, 3253; in Vollzug ab 1. Januar2010.
-[^3]: sGS 734.1.
-[^4]: Art. 15 f. des Einführungsgesetzes zur eidgenössischen Umweltschutzgesetzgebung, sGS 672.1.
-[^5]: sGS 734.1.
-[^6]: BG über den Wasserbau vom 21. Juni 1991, SR 721.100; eidgV über den Wasserbau vom 2. November 1994, SR 721.100.1.
+[^3]: Art. 15 f. des Einführungsgesetzes zur eidgenössischen Umweltschutzgesetzgebung, sGS 672.1.
+[^4]: sGS 734.1.
+[^5]: BG über den Wasserbau vom 21. Juni 1991, SR 721.100; eidgV über den Wasserbau vom 2. November 1994, SR 721.100.1.
+[^6]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^7]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^8]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^9]: nGS 31–49 (sGS 734.111).
-[^10]: sGS 734.1.
-[^11]: sGS 734.11.
+[^8]: nGS 31–49 (sGS 734.111).
+[^9]: sGS 734.1.
+[^10]: sGS 734.11.
