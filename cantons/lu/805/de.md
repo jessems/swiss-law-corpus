@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "805"
 title: "Medizinalberufeverordnung"
 lang: "de"
-version: "2021-02-01"
-source: "https://www.lexfind.ch/tolv/195147/de"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/207370/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11179"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 805
 Medizinalberufeverordnung *
 (MbV)
-vom 28. April 2009 (Stand 1. Februar 2021)
+vom 28. April 2009 (Stand 1. Juli 2021)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 16 Absatz 1, 17 Absatz 2, 20 Absätze 1c und 2, 21, 22 Absatz 1, 23
@@ -387,6 +387,10 @@ d. * …
 e. * …
 3
 Erfolgt die Stellvertretung durch eine universitäre Medizinalperson, die im Kanton Luzern bereits eine entsprechende Berufsausübungsbewilligung besitzt, genügt eine Meldung mit den Angaben über die Personalien, den Umfang und die Zeitdauer der Stellvertretung. *
+4
+
+Die zuständige Dienststelle kann einen Stellvertreter oder eine Stellvertreterin, der oder
+die die Praxis einer verstorbenen fachlich eigenverantwortlich tätigen universitären Medizinalperson vorübergehend fortführt, bewilligen. *
 
 § 17
 
@@ -412,10 +416,11 @@ Berufsausübung bietet.
 
 Die Bewilligung ist befristet: *
 a. * bei Ärztinnen und Ärzten, Apothekerinnen und Apothekern sowie Chiropraktorinnen und Chiropraktoren längstens bis zum Erwerb des Weiterbildungstitels,
-b.
-bei Zahnärztinnen und Zahnärzten für die nach Artikel 42 der eidgenössischen
+b. * bei Zahnärztinnen und Zahnärzten für die nach Artikel 42 der eidgenössischen
 Verordnung über die Krankenversicherung (KVV) vom 27. Juni 199512 erforderliche zweijährige praktische Weiterbildung nach Erwerb des Diploms oder für die
-praktische Weiterbildung im Hinblick auf den Erwerb eines eidgenössischen Weiterbildungstitels als Fachzahnarzt oder Fachzahnärztin.
+praktische Weiterbildung im Hinblick auf den Erwerb eines eidgenössischen Weiterbildungstitels als Fachzahnarzt oder Fachzahnärztin,
+c. * bei Tierärztinnen und Tierärzten für eine praktische Weiterbildung nach Erwerb
+des Diploms von maximal zwei Jahren.
 4
 Die Bewilligung ist für jeden Assistenten und für jede Assistentin einzeln zu beantragen. Bei einem Vollzeitpensum des Bewilligungsinhabers oder der -inhaberin werden
 Assistentinnen und Assistenten im Umfang von gesamthaft höchstens 200 Stellenprozenten bewilligt. Die zuständige Dienststelle gemäss § 3 Absatz 1 kann in begründeten
@@ -464,8 +469,7 @@ Eine Betriebsbewilligung der Dienststelle Gesundheit und Sport benötigen ambula
 ärztliche, zahnärztliche und chiropraktische Praxen,
 a.
 in denen mehrere fachlich eigenverantwortlich tätige universitäre Medizinalpersonen eine wirtschaftliche Abrechnungseinheit bilden (Gruppen- und Gemeinschaftspraxen) oder
-b.
-die wirtschaftlich nicht den für sie fachlich eigenverantwortlich tätigen universitären Medizinalpersonen persönlich gehören.
+b. * die wirtschaftlich nicht der Medizinalperson oder den Medizinalpersonen persönlich gehören, die für die Praxis fachlich eigenverantwortlich tätig sind.
 2
 Nicht bewilligungspflichtig sind
 a.
@@ -653,12 +657,12 @@ Erlasstitel
 § 16 Abs. 2, d.
 § 16 Abs. 2, e.
 § 16 Abs. 3
+§ 16 Abs. 4
 § 17
 § 17 Abs. 1
 § 17 Abs. 2
 § 17 Abs. 2
 § 17 Abs. 3
-§ 17 Abs. 3, a.
 
 Beschlussdatum
 28.04.2009
@@ -715,12 +719,12 @@ Beschlussdatum
 23.02.2016
 23.02.2016
 23.02.2016
+15.06.2021
 23.02.2016
 23.02.2016
 23.02.2016
 15.10.2019
 23.02.2016
-15.10.2019
 
 Inkrafttreten
 01.06.2009
@@ -777,12 +781,12 @@ Inkrafttreten
 01.04.2016
 01.04.2016
 01.04.2016
+01.07.2021
 01.04.2016
 01.04.2016
 01.04.2016
 01.11.2019
 01.04.2016
-01.11.2019
 
 Änderung
 Erstfassung
@@ -839,12 +843,12 @@ aufgehoben
 aufgehoben
 aufgehoben
 eingefügt
+eingefügt
 Titel geändert
 geändert
 eingefügt
 geändert
 eingefügt
-geändert
 
 Fundstelle G
 G 2009 89
@@ -901,20 +905,24 @@ G 2016 12
 G 2016 12
 G 2016 12
 G 2016 12
+G 2021-040
 G 2016 12
 G 2016 12
 G 2016 12
 G 2019-047
 G 2016 12
-G 2019-047
 
 Nr. 805
 Element
+§ 17 Abs. 3, a.
+§ 17 Abs. 3, b.
+§ 17 Abs. 3, c.
 § 17 Abs. 4
 § 17 Abs. 5
 § 17a
 Titel 3a
 § 17b
+§ 17b Abs. 1, b.
 § 17c
 § 17d
 § 18 Abs. 1, a.
@@ -932,11 +940,15 @@ Titel 3a
 
 13
 Beschlussdatum
+15.10.2019
+15.06.2021
+15.06.2021
 23.02.2016
 23.02.2016
 23.02.2016
 05.01.2021
 05.01.2021
+15.06.2021
 05.01.2021
 05.01.2021
 23.02.2016
@@ -953,11 +965,15 @@ Beschlussdatum
 05.01.2021
 
 Inkrafttreten
+01.11.2019
+01.07.2021
+01.07.2021
 01.04.2016
 01.04.2016
 01.04.2016
 01.01.2021
 01.01.2021
+01.07.2021
 01.01.2021
 01.01.2021
 01.04.2016
@@ -974,11 +990,15 @@ Inkrafttreten
 01.01.2021
 
 Änderung
+geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
 eingefügt
 eingefügt
+eingefügt
+geändert
 eingefügt
 eingefügt
 geändert
@@ -995,11 +1015,15 @@ geändert
 geändert
 
 Fundstelle G
+G 2019-047
+G 2021-040
+G 2021-040
 G 2016 12
 G 2016 12
 G 2016 12
 G 2021-005
 G 2021-005
+G 2021-040
 G 2021-005
 G 2021-005
 G 2016 12
@@ -1351,6 +1375,10 @@ Beschlussdatum
 05.01.2021
 05.01.2021
 19.01.2021
+15.06.2021
+15.06.2021
+15.06.2021
+15.06.2021
 
 15
 Inkrafttreten
@@ -1373,6 +1401,10 @@ Inkrafttreten
 01.01.2021
 01.01.2021
 01.02.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
 
 Element
 § 16 Abs. 1
@@ -1394,6 +1426,10 @@ Titel 3a
 § 19 Abs. 2
 § 20 Abs. 1
 § 14 Abs. 1bis
+§ 16 Abs. 4
+§ 17 Abs. 3, b.
+§ 17 Abs. 3, c.
+§ 17b Abs. 1, b.
 
 Änderung
 geändert
@@ -1414,6 +1450,10 @@ eingefügt
 aufgehoben
 geändert
 geändert
+geändert
+eingefügt
+geändert
+eingefügt
 geändert
 
 Fundstelle G
@@ -1436,3 +1476,7 @@ G 2021-005
 G 2021-005
 G 2021-005
 G 2021-010
+G 2021-040
+G 2021-040
+G 2021-040
+G 2021-040
