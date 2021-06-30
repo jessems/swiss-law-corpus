@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.35"
 title: "Verordnung über die Massnahmen des Wiederankurbelungsplans zur Bewältigung der Auswirkungen der COVID-19-Epidemie im Zuständigkeitsbereich der Direktion für Erziehung, Kultur und Sport"
 lang: "de"
-version: "2021-01-26"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.35/versions/6755/show_as_json"
+version: "2021-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.35/versions/6879/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33056"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Massnahmen des Wiederankurbelungsplans zur Bewältigung der Auswirkungen der COVID-19-Epidemie im Zuständigkeitsbereich der Direktion für Erziehung, Kultur und Sport
 
-vom 24.11.2020 (Fassung in Kraft getreten am 26.01.2021)
+vom 24.11.2020 (Fassung in Kraft getreten am 01.07.2021)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -254,7 +254,7 @@ beschliesst:
 
 <sup>3</sup> Sportarten, in denen sich die Athletinnen und Athleten sowie Trainerinnen und Trainer auf höchstem nationalem Niveau bewegen, werden bevorzugt behandelt.
 
-<sup>4</sup> Die Finanzhilfe deckt maximal 80 % der Verluste im Zusammenhang mit der COVID-19-Epidemie und ist auf maximal 200'000 Franken pro Saison und Sportverein oder ‑klub beschränkt.
+<sup>4</sup> Die Finanzhilfe deckt maximal 80 % der Verluste im Zusammenhang mit der COVID-19-Epidemie und ist auf maximal 400'000 Franken pro Saison und Sportverein oder ‑klub beschränkt.
 
 <sup>5</sup> Keine Finanzhilfe wird gewährt, wenn der Verlust der Saison weniger als 5000 Franken beträgt.
 
@@ -388,6 +388,7 @@ beschliesst:
 | 26.01.2021 | Art. 23 Abs. 1, a) | eingefügt | 26.01.2021 | 2021_009 |
 | 26.01.2021 | Art. 23 Abs. 1, b) | eingefügt | 26.01.2021 | 2021_009 |
 | 26.01.2021 | Art. 23 Abs. 2 | geändert | 26.01.2021 | 2021_009 |
+| 28.06.2021 | Art. 25 Abs. 4 | geändert | 01.07.2021 | 2021_083 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -405,3 +406,4 @@ beschliesst:
 | Art. 23 Abs. 1, a) | eingefügt | 26.01.2021 | 26.01.2021 | 2021_009 |
 | Art. 23 Abs. 1, b) | eingefügt | 26.01.2021 | 26.01.2021 | 2021_009 |
 | Art. 23 Abs. 2 | geändert | 26.01.2021 | 26.01.2021 | 2021_009 |
+| Art. 25 Abs. 4 | geändert | 28.06.2021 | 01.07.2021 | 2021_083 |

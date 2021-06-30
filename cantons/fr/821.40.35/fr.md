@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.35"
 title: "Verordnung über die Massnahmen des Wiederankurbelungsplans zur Bewältigung der Auswirkungen der COVID-19-Epidemie im Zuständigkeitsbereich der Direktion für Erziehung, Kultur und Sport"
 lang: "fr"
-version: "2021-01-26"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.35/versions/6755/show_as_json"
+version: "2021-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.35/versions/6879/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33056"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance relative aux mesures du plan de relance pour contrer les effets du coronavirus relevant de la Direction de l'instruction publique, de la culture et du sport
 
-du 24.11.2020 (version entrée en vigueur le 26.01.2021)
+du 24.11.2020 (version entrée en vigueur le 01.07.2021)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -254,7 +254,7 @@ Arrête:
 
 <sup>3</sup> Sont davantage favorisées les disciplines sportives dont les athlètes et les entraîneurs et entraîneuses évoluent au plus haut niveau national.
 
-<sup>4</sup> L'aide financière couvre au maximum 80 % des pertes en lien avec l'épidémie de COVID-19 et se monte au maximum à 200'000 francs par saison et par association ou club sportifs.
+<sup>4</sup> L'aide financière couvre au maximum 80 % des pertes en lien avec l'épidémie de COVID-19 et se monte au maximum à 400'000 francs par saison et par association ou club sportifs.
 
 <sup>5</sup> Aucune aide financière n'est octroyée si la perte de la saison respective se situe en dessous de 5000 francs.
 
@@ -388,6 +388,7 @@ Arrête:
 | 26.01.2021 | Art. 23 al. 1, a) | introduit | 26.01.2021 | 2021_009 |
 | 26.01.2021 | Art. 23 al. 1, b) | introduit | 26.01.2021 | 2021_009 |
 | 26.01.2021 | Art. 23 al. 2 | modifié | 26.01.2021 | 2021_009 |
+| 28.06.2021 | Art. 25 al. 4 | modifié | 01.07.2021 | 2021_083 |
 
 # Tableau des modifications – Par article
 
@@ -405,3 +406,4 @@ Arrête:
 | Art. 23 al. 1, a) | introduit | 26.01.2021 | 26.01.2021 | 2021_009 |
 | Art. 23 al. 1, b) | introduit | 26.01.2021 | 26.01.2021 | 2021_009 |
 | Art. 23 al. 2 | modifié | 26.01.2021 | 26.01.2021 | 2021_009 |
+| Art. 25 al. 4 | modifié | 28.06.2021 | 01.07.2021 | 2021_083 |
