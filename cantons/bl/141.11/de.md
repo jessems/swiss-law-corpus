@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "141.11"
 title: "Geschäftsordnung des Regierungsrates"
 lang: "de"
-version: "2018-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/141.11/versions/2095/show_as_json"
+version: "2021-07-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/141.11/versions/3021/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3178"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Geschäftsordnung des Regierungsrates
 
-Vom 15.12.1992 (Stand 01.01.2018)
+Vom 15.12.1992 (Stand 01.07.2021)
 
 Der Regierungsrat,
 
@@ -82,6 +82,8 @@ beschliesst:
 ###### § 9 Publikation und Information
 
 <sup>1</sup> Erlasse und Beschlüsse, die gemäss besonderen Vorschriften veröffentlicht werden müssen, sowie Beschlüsse über die Genehmigung von Gemeindebeschlüssen werden von der Landeskanzlei im Amtsblatt publiziert.
+
+<sup>1<sup>bis</sup></sup> Erlasse werden überdies von der Landeskanzlei in der Chronologischen Gesetzessammlung publiziert. \*
 
 <sup>2</sup> Über die Information der Öffentlichkeit und die Beziehungen des Regierungsrates zu den Medien erlässt der Regierungsrat separate Bestimmungen.[^2]
 
@@ -155,6 +157,7 @@ GS 31.157
 | 14.11.2017 | 01.01.2018 | § 13 Abs. 4 | aufgehoben | GS 2017.064 |
 | 19.12.2017 | 01.01.2018 | Ingress | geändert | GS 2017.086 |
 | 19.12.2017 | 01.01.2018 | § 11 Abs. 1 | geändert | GS 2017.086 |
+| 22.06.2021 | 01.07.2021 | § 9 Abs. 1<sup>bis</sup> | eingefügt | GS 2021.051 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -162,6 +165,7 @@ GS 31.157
 |---|---|---|---|---|
 | Erlass | 15.12.1992 | 01.01.1993 | Erstfassung | GS 31.157 |
 | Ingress | 19.12.2017 | 01.01.2018 | geändert | GS 2017.086 |
+| § 9 Abs. 1<sup>bis</sup> | 22.06.2021 | 01.07.2021 | eingefügt | GS 2021.051 |
 | § 11 Abs. 1 | 19.12.2017 | 01.01.2018 | geändert | GS 2017.086 |
 | § 13 | 14.11.2017 | 01.01.2018 | Titel geändert | GS 2017.064 |
 | § 13 Abs. 1 | 14.11.2017 | 01.01.2018 | geändert | GS 2017.064 |
