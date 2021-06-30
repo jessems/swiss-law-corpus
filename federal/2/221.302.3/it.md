@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/534"
 title: "Ordinanza del 22 agosto 2007 sull'abilitazione e la sorveglianza dei revisori (Ordinanza sui revisori, OSRev)"
 short: "OSRev"
 lang: "it"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/534/20200101/it/xml/fedlex-data-admin-ch-eli-cc-2007-534-20200101-it-xml-1.xml"
+version: "2021-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/534/20210701/it/xml/fedlex-data-admin-ch-eli-cc-2007-534-20210701-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sull’abilitazione e la sorveglianza dei revisori
 
 (Ordinanza sui revisori, OSRev)**[^1]**
 
-del 22 agosto 2007 (Stato 1° gennaio 2020)
+del 22 agosto 2007 (Stato 1° luglio 2021)
 
 Il Consiglio federale svizzero,
 
@@ -714,14 +714,15 @@ Allegato 2
 
 - Australia Australian Securities and Investments Commission (ASIC)
 - Austria Abschlussprüferaufsichtsbehörde (APAB)
-- Belgio College van Toezicht op de Bedrijfsrevisoren / Collège de Supervision des Réviseurs d’Entreprises (CTBR/CSRE)
+- Belgio College van Toezicht op de Bedrijfsrevisoren / <br> Collège de Supervision des Réviseurs d’Entreprises (CTBR/CSRE)
 - Bermuda Bermuda Public Accountability Board
 - Brasile Comissão de Valores Mobiliários (CVM)
 - Bulgaria Commission for Public Oversight of Statutory Auditors (CPOSA)
 - Canada Canadian Public Accountability Board (CPAB)
+- Cina China Securities Regulatory Commission (CSRC)
 - Croazia Croatian Audit Public Oversight Committee (APOC)
-- Corea del Sud Financial Services Commission (FSC), Securities and Futures Commission (SFC) und Financial Supervisory Service (FSS)
-- Danimarca Danish Business Authority (DBA),
+- Corea del Sud Financial Services Commission (FSC), Securities and Futures Commission (SFC) e Financial Supervisory Service (FSS)
+- Danimarca Danish Business Authority (DBA)
 - Finlandia Finnish Patent and Registration Office, Auditor Oversight Unit (PRH)
 - Francia Haut Conseil du commissariat aux comptes (H3C)
 - Germania Abschlussprüferaufsichtsstelle (APAS)
@@ -737,7 +738,7 @@ Allegato 2
 - Jersey Jersey Financial Services Commission (JFSC)
 - Lettonia Ministry of Finance, Department of Taxes Administration and Accounting Policy, Audit Oversight Commission
 - Liechtenstein Finanzmarktaufsicht (FMA)
-- Lituania Authority of Audit, Accounting, Property Valuation and Insolvency Management (AAAPVIM)
+- Lituania Authority of Audit, Accounting, Property Valuation and <br> Insolvency Management (AAAPVIM)
 - Lussemburgo Commission de Surveillance du Secteur Financier (CSSF)
 - Malta Ministry of Finance, The Economy & Investment
 - Mauritius Financial Reporting Council (FRC)
@@ -756,9 +757,12 @@ Allegato 2
 - Stati Uniti Public Company Accounting Oversight Board (PCAOB)
 - Sudafrica Independent Regulatory Board for Auditors (IRBA)
 - Svezia Swedish Inspectorate of Auditors
-- Taiwan (Taipei cinese) Financial Supervisory Commission (FSC)
+- Taiwan Financial Supervisory Commission (FSC)
+
+(Taipei cinese)
+
 - Tailandia Securities and Exchange Commission (SEC)
-- Turchia Public Oversight Accounting and Auditing Standards Autho rity (POA) und Capital Markets Board of Turkey (CMB)
+- Turchia Public Oversight Accounting and Auditing Standards Authority (POA) e Capital Markets Board of Turkey (CMB)
 - Ungheria Auditors’ Public Oversight Authority (Ministry for National Economy)
 
 [^1]: RU 2007 4419
