@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "177.111"
 title: "Vollzugsverordnung zum Personalgesetz"
 lang: "de"
-version: "2021-01-01"
-source: "https://zh.odat.ch/cc/177.111-113.html"
+version: "2021-07-01"
+source: "https://zh.odat.ch/cc/177.111-115.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21707"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -754,36 +754,24 @@ Als Lohn im Sinne der Bestimmungen des VI. Abschnitts gelten der Grundlohn zuzü
 | a. bis und mit dem Kalenderjahr, in dem sie das 20. Altersjahr vollenden, sowie den Lernenden | 27 Tage |
 | b. vom Beginn des Kalenderjahres an, in dem sie das 21. Altersjahr vollenden | 25 Tage |
 | c. vom Beginn des Kalenderjahres an, in dem sie das 50. Altersjahr vollenden | 27 Tage |
-| d. vom Beginn des Kalenderjahres an, in dem sie das 60. Altersjahr vollenden | 32 Tage |
-| <sup>2</sup>Der Anspruch nach Abs. 1 bestimmt sich nach dem jeweiligen Beschäftigungsgrad. |  |
+| d. vom Beginn des Kalenderjahres an, in dem sie das 60. Altersjahr vollenden <sup>2</sup>Der Anspruch nach Abs. 1 bestimmt sich nach dem jeweiligen Be | 32 Tage |
 
-###### § 79a[^23] b. Kürzung
+schäftigungsgrad.
 
-<sup>1</sup> Im Eintritts- und Austrittsjahr werden die Ferien im Verhältnis zur Dauer des Arbeitsverhältnisses im betreffenden Kalenderjahr gewährt. Für zu viel bezogene Ferientage im Austrittsjahr bleibt eine Lohnrückforderung vorbehalten.
+*b. Kürzung*
 
-<sup>2</sup> Bei unbezahltem Urlaub wird der Ferienanspruch für jeden vollen Monat der Abwesenheit um einen Zwölftel gekürzt. Bei vollständiger Dienstaussetzung wegen Krankheit und Nichtberufsunfall wird der Ferienanspruch nach Ablauf der ersten drei Monate unabhängig vom Kalenderjahr für jeden weiteren vollen Monat der Abwesenheit um einen Zwölftel gekürzt.
+| § 79 a.<sup>[^23]</sup> <sup>1</sup>Im Eintritts- und Austrittsjahr werden die Ferien im Verhältnis zur Dauer des Arbeitsverhältnisses im betreffenden Kalenderjahr gewährt. Für zu viel bezogene Ferientage im Austrittsjahr bleibt eine Lohnrückforderung vorbehalten. <sup>2</sup>Bei unbezahltem Urlaub wird der Ferienanspruch für jeden vollen Monat der Abwesenheit um einen Zwölftel gekürzt. Bei vollständiger Dienstaussetzung wegen Krankheit und Nichtberufsunfall wird der Ferienanspruch nach Ablauf der ersten drei Monate unabhängig vom Kalenderjahr für jeden weiteren vollen Monat der Abwesenheit um einen Zwölftel gekürzt. <sup>3</sup>Sofern Angestellte während sechs zusammenhängender Monate wieder ihr volles Pensum geleistet haben, werden frühere Dienstaussetzungen wegen Krankheit und Unfall bei einer erneuten Dienstaussetzung für die Ferienkürzung nicht berücksichtigt. <sup>4</sup>Sind die Ferien im laufenden Kalenderjahr bereits bezogen, wird die Ferienkürzung vom Ferienanspruch des folgenden Kalenderjahres abgezogen. § 80.<sup>[^22]</sup> Der Ferienanspruch kann grundsätzlich nur für Angestellte im Stundenlohn mit einer Anstellungsdauer von längstens drei Monaten oder einem Beschäftigungsgrad von unter 40% durch einen Zuschlag zum Stundenlohn berücksichtigt werden. § 81.<sup>[^22]</sup> <sup>1</sup>Der Arbeitgeber bestimmt den Zeitpunkt der Ferien. Er nimmt dabei auf die Wünsche der Angestellten Rücksicht, soweit dies mit den betrieblichen Bedürfnissen vereinbar ist, und sorgt dafür, dass sich Angestellte ohne Anstellung von Aushilfen gegenseitig vertreten. <sup>2</sup>Grundsätzlich sind zwei Ferienwochen pro Jahr zusammenhängend und im laufenden Kalenderjahr zu beziehen. <sup>3</sup>Ferien, die im laufenden Kalenderjahr aus dienstlichen oder triftigen persönlichen Gründen nicht bezogen werden können, sind bis spätestens Mitte des folgenden Kalenderjahres zu beziehen. Der Übertrag von nicht bezogenen Ferien sowie der ausnahmsweise Vorbezug von Ferien bedürfen der Bewilligung der Verwaltungseinheit. § 82. <sup>1</sup>Zusätzliche ganze oder halbe Ruhetage, die in die Ferien fallen, werden nachgewährt, sofern es sich nicht um Samstage oder Sonntage handelt. |
+|---|
 
-<sup>3</sup> Sofern Angestellte während sechs zusammenhängender Monate wieder ihr volles Pensum geleistet haben, werden frühere Dienstaussetzungen wegen Krankheit und Unfall bei einer erneuten Dienstaussetzung für die Ferienkürzung nicht berücksichtigt.
+<sup>2</sup>
 
-<sup>4</sup> Sind die Ferien im laufenden Kalenderjahr bereits bezogen, wird die Ferienkürzung vom Ferienanspruch des folgenden Kalenderjahres abgezogen.
+*Stundenlohn*
 
-###### § 80[^22] Stundenlohn
+*Bezug der Ferien*
 
-Der Ferienanspruch kann grundsätzlich nur für Angestellte im Stundenlohn mit einer Anstellungsdauer von längstens drei Monaten oder einem Beschäftigungsgrad von unter 40% durch einen Zuschlag zum Stundenlohn berücksichtigt werden.
+*Ruhetage, Krankheit, Unfall*
 
-###### § 81[^22] Bezug der Ferien
-
-<sup>1</sup> Der Arbeitgeber bestimmt den Zeitpunkt der Ferien. Er nimmt dabei auf die Wünsche der Angestellten Rücksicht, soweit dies mit den betrieblichen Bedürfnissen vereinbar ist, und sorgt dafür, dass sich Angestellte ohne Anstellung von Aushilfen gegenseitig vertreten.
-
-<sup>2</sup> Grundsätzlich sind zwei Ferienwochen pro Jahr zusammenhängend und im laufenden Kalenderjahr zu beziehen.
-
-<sup>3</sup> Ferien, die im laufenden Kalenderjahr aus dienstlichen oder triftigen persönlichen Gründen nicht bezogen werden können, sind bis spätestens Mitte des folgenden Kalenderjahres zu beziehen. Der Übertrag von nicht bezogenen Ferien sowie der ausnahmsweise Vorbezug von Ferien bedürfen der Bewilligung der Verwaltungseinheit.
-
-###### § 82 Ruhetage, Krankheit, Unfall
-
-<sup>1</sup> Zusätzliche ganze oder halbe Ruhetage, die in die Ferien fallen, werden nachgewährt, sofern es sich nicht um Samstage oder Sonntage handelt.
-
-<sup>2</sup> Krankheits- und Unfalltage während der Ferien, die mit einem ärztlichen Zeugnis belegt sind, werden nicht als Ferien gerechnet.
+Krankheits- und Unfalltage während der Ferien, die mit einem ärztlichen Zeugnis belegt sind, werden nicht als Ferien gerechnet.
 
 ###### § 83 Barabgeltung der Ferien
 
@@ -913,15 +901,15 @@ Für Einsätze im Rahmen friedenserhaltender Aktionen und Guter Dienste des Bund
 
 <sup>1</sup> Die Angestellte hat Anspruch auf einen bezahlten Mutterschaftsurlaub von insgesamt 16 Kalenderwochen, der frühestens zwei Wochen vor dem ärztlich bestimmten Niederkunftstermin beginnt. Muss die Angestellte ihre Tätigkeit wegen schwangerschaftsbedingter Beschwerden früher niederlegen, werden die letzten zwei Wochen der Abwesenheit vor der Niederkunft an den Mutterschaftsurlaub angerechnet.
 
-<sup>2</sup> Beantragt die Angestellte den Aufschub der Mutterschaftsentschädigung wegen längeren Spitalaufenthalts des neugeborenen Kindes im Sinne von Art. 16 c Abs. 2 des Bundesgesetzes über den Erwerbsersatz für Dienstleistende und bei Mutterschaft, verschiebt sich der Beginn des bezahlten Mutterschaftsurlaubes entsprechend. Hat die Angestellte ihren Urlaub bereits zwei Wochen vor der Niederkunft angetreten oder war sie die letzten zwei Wochen vor der Niederkunft wegen schwangerschaftsbedingter Beschwerden abwesend, wird diese Zeit an den Mutterschaftsurlaub angerechnet.
+<sup>2</sup> Bei einem Spitalaufenthalt des Neugeborenen verlängert sich der Mutterschaftsurlaub entsprechend der verlängerten Ausrichtung der Mutterschaftsentschädigung nach der Bundesgesetzgebung über den Erwerbsersatz. Hat die Angestellte ihren Urlaub bereits zwei Wochen vor der Niederkunft angetreten oder war sie die letzten zwei Wochen vor der Niederkunft wegen schwangerschaftsbedingter Beschwerden abwesend, wird diese Zeit an den Mutterschaftsurlaub angerechnet.[^27]
 
 <sup>3</sup> Nach dem Mutterschaftsurlaub kann der Beschäftigungsgrad auf Gesuch der Angestellten unter Wahrung des Urlaubsanspruches reduziert werden, soweit die dienstlichen Verhältnisse es zulassen.
 
 <sup>4</sup> Der Mutter kann zusätzlich unbezahlter Urlaub gewährt werden.
 
-<sup>5</sup> ...[^27]
+<sup>5</sup> ...[^28]
 
-###### § 96a[^28] Vaterschaftsurlaub
+###### § 96a[^29] Vaterschaftsurlaub
 
 <sup>1</sup> Der Angestellte, der im Zeitpunkt der Geburt eines Kindes dessen rechtlicher Vater ist oder innerhalb der auf die Geburt folgenden sechs Monate dessen rechtlicher Vater wird, hat Anspruch auf einen bezahlten Vaterschaftsurlaub von zwei Wochen und auf einen unbezahlten Urlaub von einem Monat.
 
@@ -931,15 +919,13 @@ Für Einsätze im Rahmen friedenserhaltender Aktionen und Guter Dienste des Bund
 
 <sup>4</sup> Die nach den Bestimmungen über den Erwerbsersatz ausgerichtete Entschädigung steht im Umfang des bezahlten Vaterschaftsurlaubs der Staatskasse zu.
 
-###### § 97 Kündigungsschutz, besondere Verhältnisse
+###### § 97[^27] Besondere Verhältnisse
 
-<sup>1</sup> Der Kanton[^1] darf das Arbeitsverhältnis während der Schwangerschaft von Angestellten und in den 16 Wochen nach der Niederkunft nicht kündigen. Die Kündigung während der Probezeit aus andern Gründen bleibt vorbehalten.
+<sup>1</sup> Bei befristeten Arbeitsverhältnissen besteht der Anspruch auf Urlaub bis zum vereinbarten Austrittsdatum, sofern die Anstellungsbehörde nachweist, dass keine Fortsetzung des Arbeitsverhältnisses vorgesehen war.
 
-<sup>2</sup> Bei befristeten Arbeitsverhältnissen besteht der Anspruch auf Urlaub bis zum vereinbarten Austrittsdatum, sofern die Anstellungsbehörde nachweist, dass keine Fortsetzung des Arbeitsverhältnisses vorgesehen war.
+<sup>2</sup> Für weitere Dienstaussetzungen gelten die Bestimmungen über Krankheit. Ergänzend ist für den Schutz der Schwangeren und Mütter das Arbeitsgesetz sinngemäss anwendbar.
 
-<sup>3</sup> Für weitere Dienstaussetzungen gelten die Bestimmungen über Krankheit. Ergänzend ist für den Schutz der Schwangeren und Mütter das Arbeitsgesetz sinngemäss anwendbar.
-
-<sup>4</sup> Für besondere Verhältnisse im Einzelfall kann die Direktion im Einvernehmen mit dem Personalamt oder das zuständige oberste kantonale Gericht eine angemessene Lösung treffen.
+<sup>3</sup> Für besondere Verhältnisse im Einzelfall kann die Direktion im Einvernehmen mit dem Personalamt oder das zuständige oberste kantonale Gericht eine angemessene Lösung treffen.
 
 ###### § 98[^7] Urlaub bei Begründung eines Pflegekind-Verhältnisses
 
@@ -951,7 +937,7 @@ Bei der Begründung eines Pflegekind-Verhältnisses im Hinblick auf eine später
 
 ###### § 99 Lohnfortzahlung
 
-<sup>1</sup> Dienstaussetzungen wegen Krankheit und Unfalls im Sinne des Bundesgesetzes über die Unfallversicherung[^29] werden hinsichtlich der Lohnzahlung gleich behandelt.
+<sup>1</sup> Dienstaussetzungen wegen Krankheit und Unfalls im Sinne des Bundesgesetzes über die Unfallversicherung[^30] werden hinsichtlich der Lohnzahlung gleich behandelt.
 
 <sup>2</sup> Bei ganzer oder teilweiser Arbeitsunfähigkeit wird der Lohn wie folgt ausgerichtet:[^7]
 
@@ -966,7 +952,7 @@ Bei der Begründung eines Pflegekind-Verhältnisses im Hinblick auf eine später
 
 <sup>5</sup> Beim Entscheid ist den Umständen des einzelnen Falles, wie Versicherungsleistungen und Anzahl der Dienstjahre, angemessen Rechnung zu tragen. Taggelder der obligatorischen Unfallversicherung werden angerechnet.
 
-###### § 100[^30] Meldung, Arztzeugnisse
+###### § 100[^31] Meldung, Arztzeugnisse
 
 <sup>1</sup> Können Angestellte wegen Krankheit oder Unfall ihre Arbeit nicht uneingeschränkt ausüben, melden sie dies ihren Vorgesetzten so rasch als möglich.
 
@@ -974,7 +960,7 @@ Bei der Begründung eines Pflegekind-Verhältnisses im Hinblick auf eine später
 
 <sup>3</sup> Dauert die volle oder teilweise Dienstaussetzung länger als einen Monat, reichen die Angestellten jeweils zu Beginn der folgenden Monate oder gemäss besonderer Weisung der Vorgesetzten oder der Personaldienste weitere ärztliche Zeugnisse ein.
 
-<sup>4</sup> ...[^31]
+<sup>4</sup> ...[^32]
 
 ###### § 100a[^1] Case Management
 
@@ -1078,7 +1064,7 @@ Bei der Begründung eines Pflegekind-Verhältnisses im Hinblick auf eine später
 
 ###### § 108 Grundsätze
 
-<sup>1</sup> Bei Arbeitsunfähigkeit wegen Berufsunfalls und Berufskrankheit im Sinne des Bundesgesetzes über die Unfallversicherung[^29] wird den Angestellten während zwölf Monaten der volle Lohn ausgerichtet. Wiederholte Dienstaussetzungen wegen Berufsunfalls werden für die Lohnzahlung nicht zusammengezählt.
+<sup>1</sup> Bei Arbeitsunfähigkeit wegen Berufsunfalls und Berufskrankheit im Sinne des Bundesgesetzes über die Unfallversicherung[^30] wird den Angestellten während zwölf Monaten der volle Lohn ausgerichtet. Wiederholte Dienstaussetzungen wegen Berufsunfalls werden für die Lohnzahlung nicht zusammengezählt.
 
 <sup>2</sup> Vom dreizehnten Monat an wird der Lohn bis zur Wiederaufnahme der Arbeit oder bis zur Auflösung des Arbeitsverhältnisses wegen Invalidität auf 80% reduziert.
 
@@ -1092,7 +1078,7 @@ Bei der Begründung eines Pflegekind-Verhältnisses im Hinblick auf eine später
 
 ###### § 110 Nicht obligatorisch versicherte Personen
 
-Bei Berufsunfällen von Angestellten und Mitgliedern von Behörden im Nebenamt, die nicht nach dem Bundesgesetz über die Unfallversicherung[^29] versichert sind, erbringt der Kanton[^1] die dort vorgesehenen Leistungen, wenn der Nebenerwerb beim Kanton[^1] nicht durch die Unfallversicherung aufgrund des Haupterwerbs versichert ist.
+Bei Berufsunfällen von Angestellten und Mitgliedern von Behörden im Nebenamt, die nicht nach dem Bundesgesetz über die Unfallversicherung[^30] versichert sind, erbringt der Kanton[^1] die dort vorgesehenen Leistungen, wenn der Nebenerwerb beim Kanton[^1] nicht durch die Unfallversicherung aufgrund des Haupterwerbs versichert ist.
 
 ## E. Leistungen im Todesfall
 
@@ -1269,7 +1255,7 @@ Die Direktionen oder die von ihnen hiezu ermächtigten Ämter können, soweit be
 
 ###### § 132 Vergütung für Nacht-, Sonntags- und Schichtdienst, Zeitgutschrift
 
-<sup>1</sup> Für sich aus dem Arbeitsverhältnis ergebende Arbeitsleistungen in der Nacht zwischen 20.00 und 06.00 Uhr sowie an Samstagen und Sonntagen zwischen 06.00 und 20.00 Uhr wird eine Vergütung von Fr. 5.75 pro Stunde ausgerichtet.[^32]
+<sup>1</sup> Für sich aus dem Arbeitsverhältnis ergebende Arbeitsleistungen in der Nacht zwischen 20.00 und 06.00 Uhr sowie an Samstagen und Sonntagen zwischen 06.00 und 20.00 Uhr wird eine Vergütung von Fr. 5.75 pro Stunde ausgerichtet.[^33]
 
 <sup>2</sup> Die Angestellten erhalten für einen Nachtdienst von mindestens acht Stunden zwischen 20.00 und 06.00 Uhr pro geleistete Stunde eine Zeitgutschrift von 20% zur Kompensation.
 
@@ -1283,7 +1269,7 @@ Die Direktionen oder die von ihnen hiezu ermächtigten Ämter können, soweit be
 
 <sup>2</sup> Pikettdienst ist entweder Präsenzzeit am Arbeitsort oder Bereitschaft ausserhalb desselben.
 
-<sup>3</sup> Pikettdienst gilt nicht als Arbeitszeit, wird jedoch mit Fr. 3.00 pro Stunde Präsenzdienst und mit Fr. 1.75 pro Stunde Bereitschaftsdienst vergütet. Dienstleistungen während der Pikettstellung gelten als angeordnete Überzeit, die auszugleichen oder zu vergüten ist.[^32]
+<sup>3</sup> Pikettdienst gilt nicht als Arbeitszeit, wird jedoch mit Fr. 3.00 pro Stunde Präsenzdienst und mit Fr. 1.75 pro Stunde Bereitschaftsdienst vergütet. Dienstleistungen während der Pikettstellung gelten als angeordnete Überzeit, die auszugleichen oder zu vergüten ist.[^33]
 
 ###### § 134 Besondere Verhältnisse
 
@@ -1426,7 +1412,7 @@ Bestehen Zweifel, ob ein geringfügiges Höflichkeitsgeschenk die Unabhängigkei
 
 <sup>2</sup> Wo diese Verordnung im Einzelfall das Einvernehmen mit dem Personalamt vorsieht, wird das Geschäft diesem vorgängig zur Stellungnahme vorgelegt. Bei Uneinigkeit ist nach § 148 Abs. 2 vorzugehen.
 
-<sup>3</sup> Das Personalamt verkehrt mit den Ämtern, namentlich mit den dezentralen Personal- und Zahlstellen, direkt, mit den Direktionen in der Regel über deren Personalbeauftragte. Soweit es seine Aufgaben erfordern, holt es von den Direktionen und Ämtern die notwendigen Informationen ein. Es nimmt Einsicht in die Verfügungen und in die Daten des zentralen Personalinformationssystems.
+<sup>3</sup> Das Personalamt verkehrt mit den Ämtern, namentlich mit den dezentralen Personal- und Zahlstellen, direkt, mit den Direktionen in der Regel über deren Leiterinnen und Leiter Human Resources (HR). Soweit es seine Aufgaben erfordern, holt es von den Direktionen und Ämtern die notwendigen Informationen ein. Es nimmt Einsicht in die Verfügungen und in die Daten des zentralen Personalinformationssystems.[^34]
 
 ###### § 150 b. Aufgaben im Einzelnen
 
@@ -1455,11 +1441,11 @@ Das Personalamt
 
 <sup>5</sup> Die obersten kantonalen Gerichte führen nach denselben Grundsätzen das Personalcontrolling je für ihren Bereich.
 
-###### § 152 Personalbeauftragte der Direktionen, Personaldienste
+###### § 152 Leiterinnen und Leiter HR der Direktionen, Personaldienste
 
-<sup>1</sup> Die Direktionen ordnen die Organisation und Betreuung des Personalwesens in ihrem Bereich. Sie bezeichnen eine ihnen in der Regel direktunterstellte Personalbeauftragte oder einen Personalbeauftragten und regeln deren Aufgaben bei der Zusammenarbeit mit den Organen der Revision sowie des Personalcontrollings.
+<sup>1</sup> Die Direktionen ordnen die Organisation und Betreuung des Personalwesens in ihrem Bereich. Sie bezeichnen eine Leiterin oder einen Leiter HR und regeln deren bzw. dessen Aufgaben bei der Zusammenarbeit mit den Organen der Revision sowie des Personalcontrollings.[^34]
 
-<sup>2</sup> Die oder der Personalbeauftragte
+<sup>2</sup> Die Leiterin oder der Leiter HR[^34]
 
 - a. koordiniert die Personalgeschäfte, bearbeitet sie zusammen mit den Ämtern und deren Personaldiensten und sorgt für den einheitlichen Vollzug des Personalrechts innerhalb der Direktion,
 - b. berät und unterstützt die Ämter und das Personal der Direktion in personellen Fragen,
@@ -1470,7 +1456,7 @@ Das Personalamt
 
 # X. Besondere Bestimmungen für einzelne Personalgruppen
 
-## A. Klinisch tätige Assistenz-, Ober- sowie Spitalärztinnen und -ärzte[^33]
+## A. Klinisch tätige Assistenz-, Ober- sowie Spitalärztinnen und -ärzte[^35]
 
 ###### § 153 Arbeitszeit, Präsenzzeit
 
@@ -1527,7 +1513,7 @@ Betriebsangestellten der Ämter der Baudirektion und der Volkswirtschaftsdirekti
 
 ###### § 161 Aushilfen
 
-<sup>1</sup> Aushilfen sind Angestellte, die ausserhalb des Stellenplans befristet für längstens zwölf Monate angestellt werden. Aushilfen als Ersatz für arbeitsunfähige Angestellte können bis längstens zwei Jahre angestellt werden.[^30]
+<sup>1</sup> Aushilfen sind Angestellte, die ausserhalb des Stellenplans befristet für längstens zwölf Monate angestellt werden. Aushilfen als Ersatz für arbeitsunfähige Angestellte können bis längstens zwei Jahre angestellt werden.[^31]
 
 <sup>2</sup> Die Direktionen, die obersten kantonalen Gerichte oder die von ihnen ermächtigten Amtsstellen können im Rahmen des Budgets Aushilfen anstellen.[^8]
 
@@ -1578,13 +1564,13 @@ Arbeitsverhältnisse, die bei der kantonalen[^1]
 
 Zentral- und Bezirksverwaltung, einschliesslich Universität und Fachhochschulen, den Gerichten und Notariaten vor dem Inkrafttreten dieser Verordnung Bestand hatten, werden ungeachtet des Beschäftigungsgrades für die Berechnung der Dienstjahre mit berücksichtigt.
 
-###### § 168[^31]
+###### § 168[^32]
 
 ###### § 169 Inkrafttreten; Aufhebung bisherigen Rechts
 
 <sup>1</sup> Diese Verordnung tritt am 1. Juli 1999 in Kraft.
 
-<sup>2</sup> Die nachstehenden Verordnungen, Vollziehungsbestimmungen und Beschlüsse werden auf diesen Zeitpunkt aufgehoben: . . .[^34]
+<sup>2</sup> Die nachstehenden Verordnungen, Vollziehungsbestimmungen und Beschlüsse werden auf diesen Zeitpunkt aufgehoben: . . .[^36]
 
 <sup>3</sup> Frühere Weisungen und Richtlinien der Personalkommission gelten bis zum Erlass sie ersetzender Bestimmungen weiter, sofern sie dem Personalgesetz[^11], der Personalverordnung[^5] und dieser Verordnung nicht widersprechen.
 
@@ -1625,7 +1611,7 @@ Betriebsmitarbeiter/in
 
 Tierpflegergehilfe/-gehilfin
 
-# Klasse 5[^35]
+# Klasse 5[^37]
 
 Betriebsangestellte/r
 
@@ -1647,7 +1633,7 @@ Technische/r Angestellte/r
 
 Tierpflegergehilfe/-gehilfin
 
-# Klasse 6[^35]
+# Klasse 6[^37]
 
 Betriebsangestellte/r
 
@@ -1675,7 +1661,7 @@ Tierpflegergehilfe/-gehilfin
 
 Waldarbeiter/in
 
-# Klasse 7[^35]
+# Klasse 7[^37]
 
 Betriebsangestellte/r
 
@@ -1711,7 +1697,7 @@ Waldarbeiter/in
 
 Weibel/in
 
-# Klasse 8[^35][^4]
+# Klasse 8[^37][^4]
 
 Betriebsangestellte/r
 
@@ -1751,7 +1737,7 @@ Waldarbeiter/in
 
 Weibel/in
 
-# Klasse 9[^35][^36]
+# Klasse 9[^37][^38]
 
 Bibliothekar/in
 
@@ -1809,7 +1795,7 @@ Wasserbauarbeiter/in
 
 Weibel/in
 
-# Klasse 10[^35][^36]
+# Klasse 10[^37][^38]
 
 Bibliothekar/in
 
@@ -1871,7 +1857,7 @@ Wasserbauarbeiter/in
 
 Weibel/in
 
-# Klasse 11[^35][^36]
+# Klasse 11[^37][^38]
 
 Bibliothekar/in
 
@@ -1929,7 +1915,7 @@ Verwaltungssekretär/in
 
 Weibel/in
 
-# Klasse 12[^35][^36]
+# Klasse 12[^37][^38]
 
 Aufseher/in
 
@@ -1997,7 +1983,7 @@ Vorarbeiter/in
 
 Weibel/in
 
-# Klasse 13[^35][^36]
+# Klasse 13[^37][^38]
 
 Abteilungstierpfleger/in
 
@@ -2069,7 +2055,7 @@ Verwaltungssekretär/in mbA
 
 Vorarbeiter/in
 
-# Klasse 14[^35][^36]
+# Klasse 14[^37][^38]
 
 Abteilungstierpfleger/in
 
@@ -2157,7 +2143,7 @@ Verwaltungssekretär/in mbA
 
 Vorarbeiter/in
 
-# Klasse 15[^35][^4][^36][^37]
+# Klasse 15[^37][^4][^38][^39]
 
 Aktivierungsfachfrau/-mann HF
 
@@ -2249,7 +2235,7 @@ Verwaltungsassistent/in
 
 Verwaltungssekretär/in mbA
 
-# Klasse 16[^35][^38][^39][^36][^37]
+# Klasse 16[^37][^40][^41][^38][^39]
 
 Adjunkt/in
 
@@ -2375,7 +2361,7 @@ Wissenschaftliche/r Bibliothekar/in
 
 Wissenschaftliche/r Mitarbeiter/in
 
-# Klasse 17[^35][^4][^39][^36]
+# Klasse 17[^37][^4][^41][^38]
 
 Adjunkt/in
 
@@ -2485,7 +2471,7 @@ Wissenschaftliche/r Bibliothekar/in
 
 Wissenschaftliche/r Mitarbeiter/in
 
-# Klasse 18[^35][^4][^39][^36]
+# Klasse 18[^37][^4][^41][^38]
 
 Abteilungschef/in
 
@@ -2585,7 +2571,7 @@ Wissenschaftliche/r Bibliothekar/in
 
 Wissenschaftliche/r Mitarbeiter/in
 
-# Klasse 19[^35][^4][^39][^36]
+# Klasse 19[^37][^4][^41][^38]
 
 Abteilungschef/in
 
@@ -2677,7 +2663,7 @@ Wissenschaftliche/r Bibliothekar/in
 
 Wissenschaftliche/r Mitarbeiter/in
 
-# Klasse 20[^35][^4][^39][^36]
+# Klasse 20[^37][^4][^41][^38]
 
 Abteilungschef/in
 
@@ -2763,7 +2749,7 @@ Wissenschaftliche/r Bibliothekar/in
 
 Wissenschaftliche/r Mitarbeiter/in
 
-# Klasse 21[^35][^4][^36]
+# Klasse 21[^37][^4][^38]
 
 Abteilungschef/in
 
@@ -2837,7 +2823,7 @@ Wissenschaftliche/r Bibliothekar/in mbA
 
 Wissenschaftliche/r Mitarbeiter/in mbA
 
-# Klasse 22[^35][^4][^36]
+# Klasse 22[^37][^4][^38]
 
 Abteilungschef/in
 
@@ -2897,7 +2883,7 @@ Wissenschaftliche/r Bibliothekar/in mbA
 
 Wissenschaftliche/r Mitarbeiter/in mbA
 
-# Klasse 23[^35][^4][^39][^36][^37]
+# Klasse 23[^37][^4][^41][^38][^39]
 
 Abteilungschef/in
 
@@ -2945,7 +2931,7 @@ Wissenschaftliche/r Bibliothekar/in mbA
 
 Wissenschaftliche/r Mitarbeiter/in mbA
 
-# Klasse 24[^35][^4]
+# Klasse 24[^37][^4]
 
 Amtschef/in
 
@@ -2983,7 +2969,7 @@ Statthalter/in
 
 Stellvertretende/r Kanzleichef/in des Baurekursgerichts
 
-# Klasse 25[^35][^4][^39][^37]
+# Klasse 25[^37][^4][^41][^39]
 
 Amtschef/in
 
@@ -3015,7 +3001,7 @@ Stellvertreter/in des/der Generalsekretärs/-sekretärin
 
 Verwaltungsdirektor/in
 
-# Klasse 26[^40][^4][^39]
+# Klasse 26[^42][^4][^41]
 
 Abteilungspräsident/in des Steuerrekursgerichts
 
@@ -3043,7 +3029,7 @@ Stellvertreter/in des/der Generalsekretärs/-sekretärin
 
 Verwaltungsdirektor/in
 
-# Klasse 27[^40][^4][^39]
+# Klasse 27[^42][^4][^41]
 
 Amtschef/in
 
@@ -3077,7 +3063,7 @@ Präsident/in des Bezirksgerichts Zürich
 
 Verwaltungsdirektor/in
 
-# Klasse 29[^35]
+# Klasse 29[^37]
 
 Chef/in des Steueramtes
 
@@ -3087,7 +3073,7 @@ Leitende/r Oberstaatsanwalt/-anwältin
 
 Staatsschreiber/in
 
-# Anhang 2:[^41]
+# Anhang 2:[^43]
 
 # Beträge der Lohnklassen
 
@@ -3187,29 +3173,31 @@ Staatsschreiber/in
 [^24]: Fassung gemäss RRB vom 29. November 2006 (OS 61, 483; ABl 2006, 1696). In Kraft seit 1. Januar 2007.
 [^25]: Fassung gemäss RRB vom 4. Juni 2008 (OS 63, 344; ABl 2008, 913). In Kraft seit 1. Juli 2008.
 [^26]: Aufgehoben durch RRB vom 6. Dezember 2005 (OS 60, 520; ABl 2005, 1550). In Kraft seit 1. Januar 2006.
-[^27]: Aufgehoben durch RRB vom 31. März 2021 (OS 76, 165; ABl 2021-04-09). In Kraft seit 1. Januar 2021.
-[^28]: Eingefügt durch RRB vom 31. März 2021 (OS 76, 165; ABl 2021-04-09). In Kraft seit 1. Januar 2021.
-[^29]: SR 832.20.
-[^30]: Fassung gemäss RRB vom 24. Oktober 2007 (OS 62, 455; ABl 2007, 1984). In Kraft seit 1. April 2008.
-[^31]: Aufgehoben durch RRB vom 23. November 2016 (OS 72, 32; ABl 2016-12-09). In Kraft seit 1. März 2017.
-[^32]: Fassung gemäss RRB vom 10. Dezember 2014 (OS 69, 618; ABl 2014-12-19). In Kraft seit 1. Januar 2015.
-[^33]: Fassung gemäss RRB vom 11. Dezember 2002 (OS 57, 352). In Kraft seit 1. Januar 2003.
-[^34]: Text siehe OS 55, 296.
-[^35]: Fassung gemäss RRB vom 2. Dezember 2009 (OS 65, 1; ABl 2009, 2421). In Kraft seit 1. Juli 2010.
-[^36]: Fassung gemäss RRB vom 4. Oktober 2017 (OS 72, 574; ABl 2017-10-20). In Kraft seit 1. Januar 2018.
-[^37]: Fassung gemäss RRB vom 1. Juli 2020 (OS 75, 405; ABl 2020-07-10). In Kraft seit 1. Oktober 2020.
-[^38]: Fassung gemäss Berichtigung vom 12. März 2010 (OS 65, 155). In Kraft seit 1. Juli 2010.
-[^39]: Fassung gemäss RRB vom 19. August 2015 (OS 70, 357; ABl 2015-08-28). In Kraft seit 1. Januar 2016.
-[^40]: Fassung gemäss RRB vom 8. Dezember 2004 (OS 59, 451). In Kraft seit 1. Januar 2005.
-[^41]: Fassung gemäss RRB vom 30. Oktober 2019 (OS 75, 9; ABl 2019-11-08). In Kraft seit 1. Januar 2020.
-[^42]: Obsolet.
-[^43]: Aufgehoben; OS 48, 389.
-[^44]: LS 432.111; heute: LS 170.61.
-[^45]: Fassung gemäss RRB vom 16. Mai 2001 (OS 56, 607). In Kraft seit 1. Juli 2001.
-[^46]: Fassung gemäss RRB vom 24. Juli 2002 (OS 57, 271). In Kraft seit 1. September 2002.
-[^47]: Eingefügt durch RRB vom 24. Oktober 2007 (OS 62, 455; ABl 2007, 1984). In Kraft seit 1. April 2008.
-[^48]: Fassung gemäss RRB vom 4. Juni 2008 (OS 63, 341; ABl 2008, 905). In Kraft seit 1. Juli 2008.
-[^49]: Fassung gemäss RRB vom 3. Dezember 2008 (OS 63, 665; ABl 2008, 2285). In Kraft seit 1. Januar 2009.
-[^50]: Fassung gemäss RRB vom 17. November 2010 (OS 65, 997; ABl 2010, 2610). In Kraft seit 1. Januar 2011.
-[^51]: Fassung gemäss RRB vom 2. November 2011 (OS 66, 978; ABl 2011, 3236). In Kraft seit 1. Januar 2012.
-[^52]: Fassung gemäss RRB vom 24. Oktober 2018 (OS 74, 2; ABl 2018-10-26). In Kraft seit 1. Januar 2019.
+[^27]: Fassung gemäss RRB vom 1. September 2021 (OS 76, 354; ABl 2021-09-10). In Kraft seit 1. Juli 2021.
+[^28]: Aufgehoben durch RRB vom 31. März 2021 (OS 76, 165; ABl 2021-04-09). In Kraft seit 1. Januar 2021.
+[^29]: Eingefügt durch RRB vom 31. März 2021 (OS 76, 165; ABl 2021-04-09). In Kraft seit 1. Januar 2021.
+[^30]: SR 832.20.
+[^31]: Fassung gemäss RRB vom 24. Oktober 2007 (OS 62, 455; ABl 2007, 1984). In Kraft seit 1. April 2008.
+[^32]: Aufgehoben durch RRB vom 23. November 2016 (OS 72, 32; ABl 2016-12-09). In Kraft seit 1. März 2017.
+[^33]: Fassung gemäss RRB vom 10. Dezember 2014 (OS 69, 618; ABl 2014-12-19). In Kraft seit 1. Januar 2015.
+[^34]: Fassung gemäss RRB vom 25. August 2021 (OS 76, 353; ABl 2021-09-10). In Kraft seit 1. November 2021.
+[^35]: Fassung gemäss RRB vom 11. Dezember 2002 (OS 57, 352). In Kraft seit 1. Januar 2003.
+[^36]: Text siehe OS 55, 296.
+[^37]: Fassung gemäss RRB vom 2. Dezember 2009 (OS 65, 1; ABl 2009, 2421). In Kraft seit 1. Juli 2010.
+[^38]: Fassung gemäss RRB vom 4. Oktober 2017 (OS 72, 574; ABl 2017-10-20). In Kraft seit 1. Januar 2018.
+[^39]: Fassung gemäss RRB vom 1. Juli 2020 (OS 75, 405; ABl 2020-07-10). In Kraft seit 1. Oktober 2020.
+[^40]: Fassung gemäss Berichtigung vom 12. März 2010 (OS 65, 155). In Kraft seit 1. Juli 2010.
+[^41]: Fassung gemäss RRB vom 19. August 2015 (OS 70, 357; ABl 2015-08-28). In Kraft seit 1. Januar 2016.
+[^42]: Fassung gemäss RRB vom 8. Dezember 2004 (OS 59, 451). In Kraft seit 1. Januar 2005.
+[^43]: Fassung gemäss RRB vom 30. Oktober 2019 (OS 75, 9; ABl 2019-11-08). In Kraft seit 1. Januar 2020.
+[^44]: Obsolet.
+[^45]: Aufgehoben; OS 48, 389.
+[^46]: LS 432.111; heute: LS 170.61.
+[^47]: Fassung gemäss RRB vom 16. Mai 2001 (OS 56, 607). In Kraft seit 1. Juli 2001.
+[^48]: Fassung gemäss RRB vom 24. Juli 2002 (OS 57, 271). In Kraft seit 1. September 2002.
+[^49]: Eingefügt durch RRB vom 24. Oktober 2007 (OS 62, 455; ABl 2007, 1984). In Kraft seit 1. April 2008.
+[^50]: Fassung gemäss RRB vom 4. Juni 2008 (OS 63, 341; ABl 2008, 905). In Kraft seit 1. Juli 2008.
+[^51]: Fassung gemäss RRB vom 3. Dezember 2008 (OS 63, 665; ABl 2008, 2285). In Kraft seit 1. Januar 2009.
+[^52]: Fassung gemäss RRB vom 17. November 2010 (OS 65, 997; ABl 2010, 2610). In Kraft seit 1. Januar 2011.
+[^53]: Fassung gemäss RRB vom 2. November 2011 (OS 66, 978; ABl 2011, 3236). In Kraft seit 1. Januar 2012.
+[^54]: Fassung gemäss RRB vom 24. Oktober 2018 (OS 74, 2; ABl 2018-10-26). In Kraft seit 1. Januar 2019.
