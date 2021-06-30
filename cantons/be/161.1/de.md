@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "161.1"
 title: "Gesetz über die Organisation der Gerichtsbehörden und der Staatsanwaltschaft"
 lang: "de"
-version: "2020-11-01"
-source: "https://www.lexfind.ch/tolv/201960/de"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/207275/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22285"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Gesetz
 über die Organisation der Gerichtsbehörden und der Staatsanwaltschaft
 (GSOG)
-vom 11.06.2009 (Stand 01.11.2020)
+vom 11.06.2009 (Stand 01.07.2021)
 
 Der Grosse Rat des Kantons Bern,
 auf Antrag des Regierungsrates,
@@ -1209,11 +1209,7 @@ oder des Präsidenten des Verwaltungsgerichts vorsieht, geht diese an die Präsi
 
 Die Einzelrichterin oder der Einzelrichter kann eine Besetzung nach Artikel 56
 verlangen, wenn die rechtlichen oder tatbeständlichen Verhältnisse es rechtfertigen.
-7
 
-In Streitigkeiten vor dem Schiedsgericht in Sozialversicherungsstreitigkeiten
-genehmigt die oder der neutrale Vorsitzende Vergleiche und behandelt Gesuche und Klagen, die zurückgezogen oder gegenstandslos geworden sind oder
-auf die offensichtlich nicht eingetreten werden kann.
 1)
 2)
 
@@ -1224,6 +1220,12 @@ BSG 122.20
 
 24
 
+7
+
+In Streitigkeiten vor dem Schiedsgericht in Sozialversicherungsstreitigkeiten
+genehmigt die oder der neutrale Vorsitzende Vergleiche und behandelt Gesuche und Klagen, die zurückgezogen oder gegenstandslos geworden sind oder
+auf die offensichtlich nicht eingetreten werden kann. Sie oder er behandelt ferner all jene Geschäfte, bei denen die Parteien übereinstimmend Gutheissung
+beantragen. *
 Art. 58
 Abstimmung
 1
@@ -1266,6 +1268,11 @@ kantonalen Zwangsmassnahmengerichts. Die Wahl erfolgt für drei Jahre; Wiederwah
 
 Die hauptamtlichen Mitglieder des kantonalen Zwangsmassnahmengerichts
 stellen dem Obergericht entsprechenden Antrag. *
+
+25
+
+161.1
+
 Art. 61
 Spruchkörper
 1
@@ -1274,11 +1281,6 @@ Art. 62
 Ersatzmitglieder und Aushilfe
 1
 Das Obergericht bezeichnet die Ersatzmitglieder; diese sind in der Regel Gerichtspräsidentinnen und Gerichtspräsidenten der Region Bern-Mittelland.
-
-25
-
-161.1
-
 2
 
 Die hauptamtlichen Mitglieder des kantonalen Zwangsmassnahmengerichts
@@ -1318,6 +1320,11 @@ Ersatzmitglieder und Aushilfe
 Das Obergericht bezeichnet aus den Reihen der Gerichtspräsidentinnen und
 Gerichtspräsidenten die ordentlichen Ersatzmitglieder und bestimmt bei Bedarf
 und unter Berücksichtigung der Verfahrenssprache im Einzelfall ein ausserordentliches Ersatzmitglied.
+
+161.1
+
+26
+
 2
 
 Die hauptamtlichen Mitglieder des Wirtschaftsstrafgerichts sind zur Aushilfe
@@ -1326,10 +1333,6 @@ als Gerichtspräsidentinnen und Gerichtspräsidenten in erster Linie des Regiona
 
 Im Bedarfsfall verständigen sich die betroffenen Geschäftsleitungen. Kommen
 sie zu keiner Einigung, entscheidet die Geschäftsleitung des Obergerichts.
-
-161.1
-
-26
 
 9.3 Jugendgericht
 Art. 67
@@ -1371,6 +1374,11 @@ Zusammensetzung, Sitz und Gliederung
 1
 Für das ganze Kantonsgebiet besteht eine Steuerrekurskommission. Sie hat
 ihren Sitz in Bern.
+
+27
+
+161.1
+
 2
 
 Sie setzt sich zusammen aus zwei hauptamtlichen Richterinnen und Richtern
@@ -1380,11 +1388,6 @@ als Präsidentin oder Präsident und als Vizepräsidentin oder Vizepräsident so
 Sie gliedert sich in zwei Kammern bestehend je aus einer Vorsitzenden oder
 einem Vorsitzenden sowie einer gleichen Anzahl von Fachrichterinnen und
 Fachrichtern.
-
-27
-
-161.1
-
 Art. 70
 Spruchkörper
 1
@@ -1422,6 +1425,11 @@ Art. 71
 Plenum
 1
 Das Plenum besteht aus den hauptamtlichen Richterinnen und Richtern sowie den Fachrichterinnen und Fachrichtern.
+
+161.1
+
+28
+
 2
 
 Den Vorsitz führt die Präsidentin oder der Präsident, bei deren oder dessen
@@ -1431,11 +1439,6 @@ Abwesenheit die Vizepräsidentin oder der Vizepräsident.
 Zur Beschlussfähigkeit bedarf es der Anwesenheit von mindestens einer
 hauptamtlichen Richterin oder einem hauptamtlichen Richter sowie sechs
 Fachrichterinnen und Fachrichtern.
-
-161.1
-
-28
-
 Art. 72
 Geschäftsleitung
 1
@@ -1479,15 +1482,15 @@ Zusammensetzung
 Für das ganze Kantonsgebiet besteht eine Rekurskommission, die letztinstanzlich über Beschwerden betreffend Administrativmassnahmen gegenüber
 Fahrzeugführerinnen und Fahrzeugführern sowie betreffend das Ergebnis von
 Führerprüfungen und Kontrollfahrten entscheidet.
-2
-
-Sie setzt sich zusammen aus einer Präsidentin oder einem Präsidenten, einer
-Vizepräsidentin oder einem Vizepräsidenten sowie Fachrichterinnen und Fachrichtern.
 
 29
 
 161.1
 
+2
+
+Sie setzt sich zusammen aus einer Präsidentin oder einem Präsidenten, einer
+Vizepräsidentin oder einem Vizepräsidenten sowie Fachrichterinnen und Fachrichtern.
 Art. 75
 Spruchkörper
 1
@@ -1528,6 +1531,11 @@ Art. 78
 Zusammensetzung
 1
 Für das ganze Kantonsgebiet besteht eine Bodenverbesserungskommission.
+
+161.1
+
+30
+
 2
 
 Sie setzt sich zusammen aus einer Präsidentin oder einem Präsidenten, einer
@@ -1535,11 +1543,6 @@ Vizepräsidentin oder einem Vizepräsidenten sowie Fachrichterinnen und Fachrich
 3
 
 Das Verwaltungsgericht kann im Bedarfsfall eine ausserordentliche Präsidentin oder einen ausserordentlichen Präsidenten ernennen.
-
-161.1
-
-30
-
 Art. 79
 Spruchkörper
 1
@@ -1580,20 +1583,19 @@ Der Regierungsrat legt den Sitz des jeweiligen Regionalgerichts fest.
 
 Das Regionalgericht setzt sich aus Gerichtspräsidentinnen und Gerichtspräsidenten, aus Fachrichterinnen und Fachrichtern sowie aus Laienrichterinnen
 und Laienrichtern zusammen.
+1)
+
+BSG 152.01
+
+31
+
+161.1
+
 4
 
 Mit Ausnahme der arbeitsrechtlichen Verfahren nach Artikel 9 des Einführungsgesetzes vom 11. Juni 2009 zur Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordung (EG ZSJ) 2) urteilt es in Zivilsachen
 als Einzelgericht. In Strafsachen urteilt es als Einzelgericht oder als Kollegialgericht.
-1)
-2)
-
-BSG 152.01
-BSG 271.1
-
-31
 5
-
-161.1
 
 Den Vorsitz führt eine Gerichtspräsidentin oder ein Gerichtspräsident.
 
@@ -1631,6 +1633,14 @@ oder der Vorsitzenden der Geschäftsleitung, die leitende Gerichtsschreiberin
 oder den leitenden Gerichtsschreiber sowie die Ressourcenverantwortliche
 oder den Ressourcenverantwortlichen.
 
+2)
+
+BSG 271.1
+
+161.1
+
+32
+
 10.3 Regionale Zwangsmassnahmengerichte
 Art. 83
 1
@@ -1640,11 +1650,6 @@ Zwangsmassnahmenrichter sowie deren Stellvertretung.
 2
 
 Die regionalen Zwangsmassnahmenrichterinnen und Zwangsmassnahmenrichter behandeln die bei den jeweiligen regionalen Staatsanwaltschaften anfallenden Haftsachen und treffen weitere ihnen gesetzlich zugewiesene Entscheide.
-
-161.1
-
-32
-
 3
 
 Sind weder die hauptamtlichen Mitglieder des regionalen Zwangsmassnahmengerichts noch deren Stellvertretung erreichbar, so amtet an ihrer Stelle
@@ -1676,7 +1681,14 @@ Fachrichterinnen und Fachrichter des Regionalgerichts oder der regionalen
 Schlichtungsbehörde der Gerichtsregion Berner Jura-Seeland oder deren Aussenstellen ergänzt werden. *
 2
 
+1)
+
 Sie erfüllt auch die weiteren Aufgaben gemäss Gleichstellungsgesetz.
+SR 151.1
+
+33
+
+161.1
 
 Art. 86
 Geschäftsleiterin oder Geschäftsleiter
@@ -1687,15 +1699,6 @@ zulässig.
 
 Die hauptamtlichen Mitglieder der regionalen Schlichtungsbehörde stellen
 dem Obergericht Antrag. *
-
-1)
-
-SR 151.1
-
-33
-
-161.1
-
 Art. 87
 Aushilfe
 1
@@ -1734,22 +1737,23 @@ b
 der Generalstaatsanwältin oder dem Generalstaatsanwalt,
 zwei Stellvertreterinnen oder Stellvertretern der Generalstaatsanwältin
 oder des Generalstaatsanwalts,
+
+161.1
+
+34
+
 c
-leitenden Staatsanwältinnen und Staatsanwälten,
 d
-Staatsanwältinnen und Staatsanwälten,
 e
+
+leitenden Staatsanwältinnen und Staatsanwälten,
+Staatsanwältinnen und Staatsanwälten,
 der leitenden Jugendanwältin oder dem leitenden Jugendanwalt, die oder
 der gleichzeitig eine regionale Dienststelle leitet,
 f
 Jugendanwältinnen und Jugendanwälten.
 2
 Die beiden Amtssprachen müssen angemessen vertreten sein.
-
-161.1
-
-34
-
 Art. 90
 Generalstaatsanwaltschaft
 1
@@ -1791,6 +1795,11 @@ für Jugendstrafsachen (Jugendanwaltschaft).
 2
 Die Jugendanwaltschaft verfügt über Dienststellen mit Sozialdiensten in den
 vier Gerichtsregionen. Die Dienststelle Berner Jura-Seeland führt eine Aussenstelle im Berner Jura.
+
+35
+
+161.1
+
 Art. 92
 Regionale Staatsanwaltschaften
 1
@@ -1804,13 +1813,7 @@ Berner Jura-Seeland,
 Emmental-Oberaargau,
 Bern-Mittelland,
 Oberland.
-
-35
-
-161.1
-
 2
-
 Die Staatsanwaltschaft Berner Jura-Seeland ist zuständig für das Gebiet der
 Verwaltungsregionen Berner Jura und Seeland, die übrigen regionalen Staatsanwaltschaften sind je zuständig für das Gebiet der gleich bezeichneten Verwaltungsregion.
 3
@@ -1846,17 +1849,14 @@ Die leitende Jugendanwältin oder der leitende Jugendanwalt bezeichnet aus
 dem Kreis der Jugendanwältinnen oder Jugendanwälte die Leiterin oder den
 Leiter der regionalen Dienststellen sowie deren Stellvertretung.
 
+161.1
+
+36
+
 12 Rechtspflege
 Art. 95
 1
 Gegen Verfügungen des Verwaltungsgerichts in Angelegenheiten der Justizverwaltung kann beim Obergericht und gegen solche Verfügungen des Obergerichts und der Generalstaatsanwaltschaft beim Verwaltungsgericht Beschwerde nach den Vorschriften des Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG)1) geführt werden.
-1)
-
-BSG 155.21
-
-161.1
-
-36
 
 13 Übergangs- und Schlussbestimmungen
 Art. 96
@@ -1882,6 +1882,15 @@ Art. 97
 Jugendgerichtsschreiberinnen und Jugendgerichtsschreiber
 1
 Die Jugendgerichtsschreiberinnen und Jugendgerichtsschreiber, die zum Zeitpunkt des Inkrafttretens dieses Gesetzes diese Funktion ausüben, sind als Jugendanwältinnen oder Jugendanwälte wählbar.
+
+1)
+
+BSG 155.21
+
+37
+
+161.1
+
 Art. 98
 Voranschlag für das erste Jahr
 1
@@ -1895,41 +1904,8 @@ Art. 99
 Folgende Erlasse werden geändert:
 1.
 2.
-1)
-2)
-
-Gesetz vom 5. Mai 1980 über die politischen Rechte (GPR)1)
-Gesetz vom 20. Juni 1995 über die Organisation des Regierungsrates
-und der Verwaltung (Organisationsgesetz; OrG) 2)
-Aufgehoben durch G vom 5. 6. 2012 über die politischen Rechte, BSG 141.1
-BSG 152.01
-
-37
-
-161.1
-
 3.
 4.
-
-Datenschutzgesetz vom 19. Februar 1986 (KDSG)1)
-Gesetz vom 28. März 2006 über die Regierungsstatthalterinnen und Regierungsstatthalter (RStG)2)
-Personalgesetz vom 16. September 2004 (PG)3)
-Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG 4)
-Gemeindegesetz vom 16. März 1998 (GG)5)
-Gesetz vom 22. November 1989 über die fürsorgerische Freiheitsentziehung und andere Massnahmen der persönlichen Fürsorge (FFEG) 6)
-Gesetz vom 25. Juni 2003 über den Straf- und Massnahmenvollzug
-(SMVG)7)
-Gesetz vom 26. März 2002 über die Steuerung von Finanzen und Leistungen (FLG)8)
-Gesetz vom 23. November 1999 über die Steuerrekurskommission
-(StRKG)9)
-Gesetz vom 3. Oktober 1965 über die Enteignung 10)
-Kantonales Strassenverkehrsgesetz vom 27. März 2006 (KSVG)11)
-Gesetz vom 16. November 1989 zur Reinhaltung der Luft (Lufthygienegesetz, LHG)12)
-Gesetz vom 6. Juni 2000 betreffend die Einführung der Bundesgesetze
-über die Kranken-, die Unfall- und die Militärversicherung (EG KUMV) 13)
-Gesetz vom 16. Juni 1997 über das Verfahren bei Boden- und Waldverbesserungen (VBWG)14)
-Einführungsgesetz vom 20. Januar 2009 zum Ausländer- und zum Asylgesetz (EG AuG und AsylG)15)
-
 5.
 6.
 7.
@@ -1939,47 +1915,60 @@ Einführungsgesetz vom 20. Januar 2009 zum Ausländer- und zum Asylgesetz (EG Au
 11.
 12.
 13.
-14.
-15.
-16.
-17.
-
 1)
 
-BSG 152.04
-BSG 152.321
+Gesetz vom 5. Mai 1980 über die politischen Rechte (GPR)1)
+Gesetz vom 20. Juni 1995 über die Organisation des Regierungsrates
+und der Verwaltung (Organisationsgesetz; OrG) 2)
+Datenschutzgesetz vom 19. Februar 1986 (KDSG)3)
+Gesetz vom 28. März 2006 über die Regierungsstatthalterinnen und Regierungsstatthalter (RStG)4)
+Personalgesetz vom 16. September 2004 (PG)5)
+Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG 6)
+Gemeindegesetz vom 16. März 1998 (GG)7)
+Gesetz vom 22. November 1989 über die fürsorgerische Freiheitsentziehung und andere Massnahmen der persönlichen Fürsorge (FFEG) 8)
+Gesetz vom 25. Juni 2003 über den Straf- und Massnahmenvollzug
+(SMVG)9)
+Gesetz vom 26. März 2002 über die Steuerung von Finanzen und Leistungen (FLG)10)
+Gesetz vom 23. November 1999 über die Steuerrekurskommission
+(StRKG)11)
+Gesetz vom 3. Oktober 1965 über die Enteignung 12)
+Kantonales Strassenverkehrsgesetz vom 27. März 2006 (KSVG)13)
+
+Aufgehoben durch G vom 5. 6. 2012 über die politischen Rechte, BSG 141.1
+BSG 152.01
 3)
-BSG 153.01
+BSG 152.04
 4)
-BSG 155.21
+BSG 152.321
 5)
-BSG 170.11
+BSG 153.01
 6)
-Aufgehoben durch G vom 1. 2. 2012 über den Kindes- und Erwachsenenschutz , BSG 213.316
+BSG 155.21
 7)
-BSG 341.1
+BSG 170.11
 8)
-BSG 620.0
+Aufgehoben durch G vom 1. 2. 2012 über den Kindes- und Erwachsenenschutz , BSG 213.316
 9)
-BSG 661.611
+BSG 341.1
 10)
-BSG 711.0
+BSG 620.0
 11)
-BSG 761.11
+BSG 661.611
 12)
-BSG 823.1
+BSG 711.0
 13)
-BSG 842.11
-14)
-BSG 913.1
-15)
-BSG 122.20
+BSG 761.11
 2)
 
 161.1
 
 38
 
+14. Gesetz vom 16. November 1989 zur Reinhaltung der Luft (Lufthygienegesetz, LHG)1)
+15. Gesetz vom 6. Juni 2000 betreffend die Einführung der Bundesgesetze
+über die Kranken-, die Unfall- und die Militärversicherung (EG KUMV) 2)
+16. Gesetz vom 16. Juni 1997 über das Verfahren bei Boden- und Waldverbesserungen (VBWG)3)
+17. Einführungsgesetz vom 20. Januar 2009 zum Ausländer- und zum Asylgesetz (EG AuG und AsylG)4)
 Art. 100
 Aufhebung von Erlassen
 1
@@ -1998,6 +1987,16 @@ Inkrafttreten
 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
 
 Bern, 11. Juni 2009
+
+1)
+2)
+3)
+4)
+
+BSG 823.1
+BSG 842.11
+BSG 913.1
+BSG 122.20
 
 Im Namen des Grossen Rates
 Die Präsidentin: Bornoz Flück
@@ -2308,6 +2307,7 @@ Beschluss
 02.09.2020
 02.09.2020
 02.09.2020
+09.09.2020
 
 161.1
 Inkrafttreten
@@ -2338,6 +2338,7 @@ Inkrafttreten
 01.11.2020
 01.11.2020
 01.11.2020
+01.07.2021
 
 Element
 Art. 38 Abs. 2, h
@@ -2367,6 +2368,7 @@ Art. 57 Abs. 2, e
 Art. 7
 Art. 7 Abs. 2
 Art. 18 Abs. 1, l
+Art. 57 Abs. 7
 
 Änderung
 geändert
@@ -2394,6 +2396,7 @@ geändert
 geändert
 geändert
 Titel geändert
+geändert
 geändert
 geändert
 
@@ -2425,6 +2428,7 @@ BAG-Fundstelle
 20-091
 20-091
 20-091
+21-018
 
 161.1
 
@@ -2670,6 +2674,7 @@ Art. 52 Abs. 2, a
 Art. 52 Abs. 2, i
 Art. 57 Abs. 2, b
 Art. 57 Abs. 2, e
+Art. 57 Abs. 7
 Art. 60 Abs. 2
 Art. 62 Abs. 2
 Art. 64 Abs. 2
@@ -2733,6 +2738,7 @@ eingefügt
 20.11.2012
 20.11.2012
 09.12.2019
+09.09.2020
 20.11.2012
 20.11.2012
 20.11.2012
@@ -2751,6 +2757,7 @@ eingefügt
 01.06.2013
 01.06.2013
 01.07.2020
+01.07.2021
 01.06.2013
 01.06.2013
 01.06.2013
@@ -2763,6 +2770,7 @@ eingefügt
 01.06.2013
 
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -2787,6 +2795,7 @@ geändert
 13-23
 13-23
 20-055
+21-018
 13-23
 13-23
 13-23
