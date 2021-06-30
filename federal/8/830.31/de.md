@@ -4,8 +4,8 @@ sr: "830.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/167"
 title: "Verordnung vom 20. März 2020 über Massnahmen bei Erwerbsausfall im Zusammenhang mit dem Coronavirus (Covid-19) (Covid-19-Verordnung Erwerbsausfall)"
 lang: "de"
-version: "2021-05-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/167/20210531/de/xml/fedlex-data-admin-ch-eli-cc-2020-167-20210531-de-xml-1.xml"
+version: "2021-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/167/20210701/de/xml/fedlex-data-admin-ch-eli-cc-2020-167-20210701-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>über Massnahmen bei Erwerbsausfall im Zusammenhang mit dem Coron
 
 (Covid-19-Verordnung Erwerbsausfall)[^1]
 
-vom 20. März 2020 (Stand am 31. Mai 2021)
+vom 20. März 2020 (Stand am 1. Juli 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -121,21 +121,23 @@ Selbstständigerwerbende im Sinne von Artikel 12 ATSG und Personen nach Artikel 
 
 <sup>2bis</sup> Für anspruchsberechtigte Selbstständigerwerbende nach Artikel 2 Absatz 1<sup>bis</sup> Buchstabe b Ziffer 2, Absatz 3 oder 3<sup>bis</sup>, die bereits eine Entschädigung gemäss dieser Verordnung in der bis zum 16. September 2020 geltenden Fassung bezogen haben, bleibt die Berechnungsgrundlage die gleiche.[^34]
 
-<sup>2ter</sup> Für die Bemessung der Entschädigung anspruchsberechtigter Selbstständigerwerbender nach Artikel 2 Absatz 1<sup>bis</sup> Buchstabe b Ziffer 2, Absatz 3, 3<sup>bis</sup> oder 3<sup>quinquies</sup> ist das AHV-pflichtige Erwerbseinkommen des Jahres 2019 massgebend. Sobald die Höhe der Entschädigung festgesetzt wurde, kann sie nicht aufgrund einer aktuelleren Berechnungsgrundlage neu festgesetzt werden.[^35]
+<sup>2ter</sup> Für die Bemessung der Entschädigung anspruchsberechtigter Selbstständigerwerbender nach Artikel 2 Absatz 1<sup>bis</sup> Buchstabe b Ziffer 2, Absatz 3, 3<sup>bis</sup> oder 3<sup>quinquies</sup>, die nicht unter Absatz 2<sup>bis</sup> fallen, ist das AHV-pflichtige Erwerbseinkommen des Jahres 2019 massgebend.[^35]
 
-<sup>2quater</sup> Für die Bemessung der Entschädigung von Arbeitnehmerinnen und Arbeitnehmern im Sinne von Artikel 10 ATSG[^36] ist der durch die behördlich angeordneten Massnahmen zur Bekämpfung der Covid-19-Epidemie entstandene Lohnausfall massgebend. Das Taggeld entspricht 80 Prozent dieses Lohnausfalls.[^37]
+<sup>2ter0</sup> Weist für anspruchsberechtigte Selbstständigerwerbende nach Artikel 2 Absatz 1<sup>bis</sup> Buchstabe b Ziffer 2, Absatz 3, 3<sup>bis</sup> oder 3<sup>quinquies</sup> die Steuerveranlagung 2019 ein höheres Erwerbseinkommen aus als die Berechnungsgrundlage nach Absatz 2<sup>bis</sup> oder 2<sup>ter</sup>, so werden ab dem 1. Juli 2021 künftige Entschädigungen aufgrund der Steuerveranlagung 2019 bemessen.[^36]
 
-<sup>2quinquies</sup> In Abweichung von Absatz 2<sup>quater</sup> ist für die Bemessung der Entschädigung von Anspruchsberechtigten nach Artikel 2 Absatz 3<sup>quater</sup> das AHV-pflichtige Erwerbseinkommen massgebend.[^38]
+<sup>2quater</sup> Für die Bemessung der Entschädigung von Arbeitnehmerinnen und Arbeitnehmern im Sinne von Artikel 10 ATSG[^37] ist der durch die behördlich angeordneten Massnahmen zur Bekämpfung der Covid-19-Epidemie entstandene Lohnausfall massgebend. Das Taggeld entspricht 80 Prozent dieses Lohnausfalls.[^38]
+
+<sup>2quinquies</sup> In Abweichung von Absatz 2<sup>quater</sup> ist für die Bemessung der Entschädigung von Anspruchsberechtigten nach Artikel 2 Absatz 3<sup>quater</sup> das AHV-pflichtige Erwerbseinkommen massgebend.[^39]
 
 <sup>3</sup> Die Entschädigung beträgt höchstens 196 Franken pro Tag.
 
-<sup>4</sup> ...[^39]
+<sup>4</sup> ...[^40]
 
-###### Art. 6[^40] Erlöschen des Anspruchs
+###### Art. 6[^41] Erlöschen des Anspruchs
 
-In Abweichung von Artikel 24 Absatz 1 ATSG[^41] erlischt der Anspruch auf Entschädigung am 31. Dezember 2021.
+In Abweichung von Artikel 24 Absatz 1 ATSG[^42] erlischt der Anspruch auf ausstehende Leistungen am 31. März 2022.
 
-###### Art. 7[^42] Geltendmachung
+###### Art. 7[^43] Geltendmachung
 
 <sup>1</sup> Die Entschädigung ist durch die Leistungsberechtigten geltend zu machen.
 
@@ -144,7 +146,7 @@ In Abweichung von Artikel 24 Absatz 1 ATSG[^41] erlischt der Anspruch auf Entsch
 Personen nach Artikel 2 Absatz 3<sup>bis</sup> haben die Entschädigung wie folgt geltend zu machen:
 
 - a. Sie geben für jeden Monat, für den sie die Entschädigung geltend machen, den Umsatz sowie den durchschnittlichen monatlichen Umsatz der Vergleichsperiode nach Artikel 2 Absatz 3<sup>ter</sup> an.
-- b. Sie legen dar, auf welche behördlich angeordneten Massnahmen zur Bekämpfung der Covid-19-Epidemie die Umsatzeinbusse zurückzuführen ist.[^43]
+- b. Sie legen dar, auf welche behördlich angeordneten Massnahmen zur Bekämpfung der Covid-19-Epidemie die Umsatzeinbusse zurückzuführen ist.[^44]
 
 <sup>2</sup> Bei Lohnfortzahlung des Arbeitgebers kann dieser die Entschädigung geltend machen.
 
@@ -158,13 +160,13 @@ Personen nach Artikel 2 Absatz 3<sup>bis</sup> haben die Entschädigung wie folg
 
 <sup>4</sup> Beziehen beide Elternteile eine Entschädigung, so ist für beide Eltern nur eine Ausgleichskasse zuständig.
 
-<sup>5</sup> Die Entschädigung wird im formlosen Verfahren nach Artikel 51 ATSG[^44] festgesetzt. Dies gilt in Abweichung von Artikel 49 Absatz 1 ATSG auch für erhebliche Entschädigungen.
+<sup>5</sup> Die Entschädigung wird im formlosen Verfahren nach Artikel 51 ATSG[^45] festgesetzt. Dies gilt in Abweichung von Artikel 49 Absatz 1 ATSG auch für erhebliche Entschädigungen.
 
-###### Art. 8a[^45] Periodische Überprüfung
+###### Art. 8a[^46] Periodische Überprüfung
 
 <sup>1</sup> Die Anspruchsvoraussetzungen werden in regelmässigen Zeitabständen überprüft.
 
-<sup>2</sup> Die AHV-Ausgleichskassen können zu diesem Zweck Stichproben selbst vornehmen oder durch externe Sachverständige vornehmen lassen.[^46]
+<sup>2</sup> Die AHV-Ausgleichskassen können zu diesem Zweck Stichproben selbst vornehmen oder durch externe Sachverständige vornehmen lassen.[^47]
 
 ###### Art. 9 Beiträge an Sozialversicherungen
 
@@ -183,23 +185,23 @@ Auf der Entschädigung werden Beiträge bezahlt:
 
 <sup>1</sup> Die Durchführung der Entschädigung erfolgt durch die AHV-Ausgleichskassen.
 
-<sup>2</sup> Die Entschädigung, die bei den Ausgleichskassen anfallenden Durchführungskosten sowie die Kosten für die periodische Überprüfung und für Stichproben werden durch den Bund finanziert.[^47]
+<sup>2</sup> Die Entschädigung, die bei den Ausgleichskassen anfallenden Durchführungskosten sowie die Kosten für die periodische Überprüfung und für Stichproben werden durch den Bund finanziert.[^48]
 
-###### Art. 10a[^48] Aufsicht und Kontrolle
+###### Art. 10a[^49] Aufsicht und Kontrolle
 
 <sup>1</sup> Das Bundesamt für Sozialversicherungen (BSV) überwacht die Durchführung der vorliegenden Verordnung. Die AHV-Ausgleichskassen sowie deren Beauftragte haben dem BSV und weiteren Aufsichtsbehörden die Auskünfte zu erteilen, die diese zur Erfüllung ihrer Aufgabe benötigen.
 
 <sup>2</sup> Die Eidgenössische Finanzkontrolle arbeitet mit dem BSV zusammen, um Risiken zu ermitteln und unrechtmässige Leistungsbezüge zu vermeiden. Sie kann die AHV-Ausgleichskassen gezielt kontrollieren und hat zu diesem Zweck Zugang zu den notwendigen Daten über den Covid-19-Erwerbsersatz.
 
-###### Art. 10b[^49] Statistische Erhebungen
+###### Art. 10b[^50] Statistische Erhebungen
 
 <sup>1</sup> Die AHV-Ausgleichskassen stellen der Zentralen Ausgleichsstelle (ZAS) zum Zweck von statistischen Erhebungen Daten über den Covid-19-Erwerbsersatz zur Verfügung.
 
 <sup>2</sup> Die ZAS übermittelt die Daten zu diesem Zweck dem Bundesamt für Sozialversicherungen.
 
-###### Art. 10c[^50] Übergangsbestimmungen zur Änderung vom 4. November 2020
+###### Art. 10c[^51] Übergangsbestimmungen zur Änderung vom 4. November 2020
 
-<sup>1</sup> In Abweichung von Artikel 24 Absatz 1 ATSG[^51] erlischt der Anspruch auf Entschädigungen, die nach Artikel 2 Absatz 1<sup>bis</sup> Buchstabe a Ziffer 1 oder 2 dieser Verordnung in der bis zum 16. September 2020 geltenden Fassung geschuldet waren, am 30. Juni 2021.
+<sup>1</sup> In Abweichung von Artikel 24 Absatz 1 ATSG[^52] erlischt der Anspruch auf Entschädigungen, die nach Artikel 2 Absatz 1<sup>bis</sup> Buchstabe a Ziffer 1 oder 2 dieser Verordnung in der bis zum 16. September 2020 geltenden Fassung geschuldet waren, am 30. Juni 2021.
 
 <sup>2</sup> In Abweichung von Artikel 24 Absatz 1 ATSG ist der Anspruch auf andere Entschädigungen erloschen, die nach dieser Verordnung in der bis zum 16. September 2020 geltenden Fassung geschuldet waren. Personen, die beim Inkrafttreten der Änderung vom 4. November 2020 Anspruch auf solche Entschädigungen hatten und die nach dieser Verordnung in der ab dem 17. September 2020 geltenden Fassung einen Anspruch auf Entschädigung geltend machen, müssen ein neues Gesuch einreichen.
 
@@ -207,13 +209,15 @@ Auf der Entschädigung werden Beiträge bezahlt:
 
 <sup>1</sup> Diese Verordnung tritt rückwirkend auf den 17. März 2020 in Kraft.
 
-<sup>2</sup> ...[^52]
+<sup>2</sup> ...[^53]
 
-<sup>3</sup> ...[^53]
+<sup>3</sup> ...[^54]
 
-<sup>4</sup> ...[^54]
+<sup>4</sup> ...[^55]
 
-<sup>5</sup> Sie gilt bis zum 30. Juni 2021.[^55]
+<sup>5</sup> ...[^56]
+
+<sup>6</sup> Sie gilt bis zum 31. Dezember 2021.[^57]
 
 [^1]: Ausdruck gemäss Ziff. I 7 der V vom 7. Okt. 2020 über die Abstützung der Covid-19-Verordnungen auf das Covid-19-Gesetz, in Kraft seit 8. Okt. 2020 (AS 2020 3971). Diese Änd. wurde im ganzen Erlass berücksichtigt.
 [^2]: SR 818.102
@@ -234,8 +238,8 @@ Auf der Entschädigung werden Beiträge bezahlt:
 [^17]: Eingefügt durch Ziff. I der V vom 16. April 2020 (AS 2020 1257). Fassung gemäss Ziff. I der V vom 4. Nov. 2020, in Kraft seit 17. Sept. 2020 (AS 2020 4571).
 [^18]: Eingefügt durch Ziff. I der V vom 1. Juli 2020 (AS 2020 2729). Fassung gemäss Ziff. I der V vom 31. März 2021, in Kraft seit 1. April 2021 (AS 2021 183).
 [^19]: SR 818.101.24
-[^20]: Eingefügt durch Anhang der V vom 13. Jan. 2021 (Besonders gefährdete Arbeitnehmerinnen und Arbeitnehmer), in Kraft vom 18. Jan. 2021 bis zum 30. Juni 2021 (AS 2021 5, 109, 167, 218, 296).
-[^21]: Eingefügt durch Anhang der V vom 13. Jan. 2021 (Besonders gefährdete Arbeitnehmerinnen und Arbeitnehmer), in Kraft vom 18. Jan. 2021 bis zum 30. Juni 2021 (AS 2021 5, 109, 167, 218, 296).
+[^20]: Eingefügt durch Anhang der V vom 13. Jan. 2021 (Besonders gefährdete Arbeitnehmerinnen und Arbeitnehmer), in Kraft vom 18. Jan. 2021 bis zum 31. Aug. 2021 (AS 2021 5, 109, 167, 218, 296, 378).
+[^21]: Eingefügt durch Anhang der V vom 13. Jan. 2021 (Besonders gefährdete Arbeitnehmerinnen und Arbeitnehmer), in Kraft vom 18. Jan. 2021 bis zum 31. Aug. 2021 (AS 2021 5, 109, 167, 218, 296, 378).
 [^22]: SR 221.229.1
 [^23]: Fassung gemäss Ziff. I der V vom 4. Nov. 2020, in Kraft seit 17. Sept. 2020 (AS 2020 4571).
 [^24]: Aufgehoben durch Ziff. I der V vom 11. Sept. 2020, mit Wirkung seit 17. Sept. 2020 (AS 2020 3705).
@@ -244,29 +248,31 @@ Auf der Entschädigung werden Beiträge bezahlt:
 [^27]: Fassung gemäss Ziff. I der V vom 4. Nov. 2020, in Kraft seit 17. Sept. 2020 (AS 2020 4571).
 [^28]: Fassung gemäss Ziff. I der V vom 4. Nov. 2020, in Kraft seit 17. Sept. 2020 (AS 2020 4571).
 [^29]: SR 818.101.24
-[^30]: Eingefügt durch Anhang der V vom 13. Jan. 2021 (Besonders gefährdete Arbeitnehmerinnen und Arbeitnehmer), in Kraft vom 18. Jan. 2021 bis zum 30. Juni 2021 (AS 2021 5, 109, 167, 218, 296).
-[^31]: Eingefügt durch Anhang der V vom 13. Jan. 2021 (Besonders gefährdete Arbeitnehmerinnen und Arbeitnehmer), in Kraft vom 18. Jan. 2021 bis zum 30. Juni 2021 (AS 2021 5, 109, 167, 218, 296).
+[^30]: Eingefügt durch Anhang der V vom 13. Jan. 2021 (Besonders gefährdete Arbeitnehmerinnen und Arbeitnehmer), in Kraft vom 18. Jan. 2021 bis zum 31. Aug. 2021 (AS 2021 5, 109, 167, 218, 296, 378).
+[^31]: Eingefügt durch Anhang der V vom 13. Jan. 2021 (Besonders gefährdete Arbeitnehmerinnen und Arbeitnehmer), in Kraft vom 18. Jan. 2021 bis zum 31. Aug. 2021 (AS 2021 5, 109, 167, 218, 296, 378).
 [^32]: SR 834.1
 [^33]: Fassung gemäss Ziff. I der V vom 11. Sept. 2020, in Kraft seit 17. Sept. 2020 (AS 2020 3705).
 [^34]: Eingefügt durch Ziff. I der V vom 11. Sept. 2020 (AS 2020 3705). Fassung gemäss Ziff. I der V vom 4. Nov. 2020, in Kraft seit 17. Sept. 2020 (AS 2020 4571).
-[^35]: Eingefügt durch Ziff. I der V vom 11. Sept. 2020 (AS 2020 3705). Fassung gemäss Anhang der V vom 13. Jan. 2021 (Besonders gefährdete Arbeitnehmerinnen und Arbeitnehmer), in Kraft vom 18. Jan. 2021 bis zum 30. Juni 2021 (AS 2021 5, 109, 167, 218, 296).
-[^36]: SR 830.1
-[^37]: Eingefügt durch Ziff. I der V vom 4. Nov. 2020, in Kraft seit 17. Sept. 2020 (AS 2020 4571).
-[^38]: Eingefügt durch Anhang der V vom 13. Jan. 2021 (Besonders gefährdete Arbeitnehmerinnen und Arbeitnehmer), in Kraft vom 18. Jan. 2021 bis zum 30. Juni 2021 (AS 2021 5, 109, 167, 218, 296).
-[^39]: Aufgehoben durch Ziff. I der V vom 11. Sept. 2020, mit Wirkung seit 17. Sept. 2020 (AS 2020 3705).
-[^40]: Fassung gemäss Ziff. I der V vom 31. März 2021, in Kraft seit 1. April 2021 (AS 2021 183).
-[^41]: SR 830.1
-[^42]: Fassung gemäss Ziff. I der V vom 16. April 2020, in Kraft seit 17. März 2020 (AS 2020 1257).
-[^43]: Eingefügt durch Ziff. I der V vom 4. Nov. 2020, in Kraft seit 17. Sept. 2020 (AS 2020 4571).
-[^44]: SR 830.1
-[^45]: Eingefügt durch Ziff. I der V vom 11. Sept. 2020, in Kraft seit 17. Sept. 2020 (AS 2020 3705).
-[^46]: Eingefügt durch Ziff. I der V vom 4. Nov. 2020, in Kraft seit 17. Sept. 2020 (AS 2020 4571).
-[^47]: Fassung gemäss Ziff. I der V vom 4. Nov. 2020, in Kraft seit 17. Sept. 2020 (AS 2020 4571).
-[^48]: Eingefügt durch Ziff. I der V vom 16. April 2020, in Kraft seit 17. März 2020 (AS 2020 1257).
-[^49]: Eingefügt durch Ziff. I der V vom 11. Sept. 2020 (AS 2020 3705). Fassung gemäss Ziff. I der V vom 4. Nov. 2020, in Kraft seit 17. Sept. 2020 (AS 2020 4571).
-[^50]: Eingefügt durch Ziff. I der V vom 4. Nov. 2020, in Kraft seit 17. Sept. 2020 (AS 2020 4571).
-[^51]: SR 830.1
-[^52]: Aufgehoben durch Ziff. I der V vom 4. Nov. 2020, mit Wirkung seit 17. Sept. 2020 (AS 2020 4571).
-[^53]: Eingefügt durch Ziff. I der V vom 16. April 2020 (AS 2020 1257). Aufgehoben durch Ziff. I der vom 22. April 2020, mit Wirkung seit 23. April 2020 (AS 2020 1335).
-[^54]: Eingefügt durch Ziff. I der V vom 11. Sept. 2020 (AS 2020 3705). Aufgehoben durch Ziff. I der V vom 4. Nov. 2020, mit Wirkung seit 17. Sept. 2020 (AS 2020 4571).
-[^55]: Eingefügt durch Ziff. I der V vom 4. Nov. 2020, in Kraft seit 17. Sept. 2020 (AS 2020 4571).
+[^35]: Eingefügt durch Ziff. I der V vom 11. Sept. 2020 (AS 2020 3705). Fassung gemäss Ziff. I der V vom 18. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 390).
+[^36]: Eingefügt durch Ziff. I der V vom 18. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 390).
+[^37]: SR 830.1
+[^38]: Eingefügt durch Ziff. I der V vom 4. Nov. 2020, in Kraft seit 17. Sept. 2020 (AS 2020 4571).
+[^39]: Eingefügt durch Anhang der V vom 13. Jan. 2021 (Besonders gefährdete Arbeitnehmerinnen und Arbeitnehmer), in Kraft vom 18. Jan. 2021 bis zum 31. Aug. 2021 (AS 2021 5, 109, 167, 218, 296, 378).
+[^40]: Aufgehoben durch Ziff. I der V vom 11. Sept. 2020, mit Wirkung seit 17. Sept. 2020 (AS 2020 3705).
+[^41]: Fassung gemäss Ziff. I der V vom 18. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 390).
+[^42]: SR 830.1
+[^43]: Fassung gemäss Ziff. I der V vom 16. April 2020, in Kraft seit 17. März 2020 (AS 2020 1257).
+[^44]: Eingefügt durch Ziff. I der V vom 4. Nov. 2020, in Kraft seit 17. Sept. 2020 (AS 2020 4571).
+[^45]: SR 830.1
+[^46]: Eingefügt durch Ziff. I der V vom 11. Sept. 2020, in Kraft seit 17. Sept. 2020 (AS 2020 3705).
+[^47]: Eingefügt durch Ziff. I der V vom 4. Nov. 2020, in Kraft seit 17. Sept. 2020 (AS 2020 4571).
+[^48]: Fassung gemäss Ziff. I der V vom 4. Nov. 2020, in Kraft seit 17. Sept. 2020 (AS 2020 4571).
+[^49]: Eingefügt durch Ziff. I der V vom 16. April 2020, in Kraft seit 17. März 2020 (AS 2020 1257).
+[^50]: Eingefügt durch Ziff. I der V vom 11. Sept. 2020 (AS 2020 3705). Fassung gemäss Ziff. I der V vom 4. Nov. 2020, in Kraft seit 17. Sept. 2020 (AS 2020 4571).
+[^51]: Eingefügt durch Ziff. I der V vom 4. Nov. 2020, in Kraft seit 17. Sept. 2020 (AS 2020 4571).
+[^52]: SR 830.1
+[^53]: Aufgehoben durch Ziff. I der V vom 4. Nov. 2020, mit Wirkung seit 17. Sept. 2020 (AS 2020 4571).
+[^54]: Eingefügt durch Ziff. I der V vom 16. April 2020 (AS 2020 1257). Aufgehoben durch Ziff. I der vom 22. April 2020, mit Wirkung seit 23. April 2020 (AS 2020 1335).
+[^55]: Eingefügt durch Ziff. I der V vom 11. Sept. 2020 (AS 2020 3705). Aufgehoben durch Ziff. I der V vom 4. Nov. 2020, mit Wirkung seit 17. Sept. 2020 (AS 2020 4571).
+[^56]: Eingefügt durch Ziff. I der V vom 4. Nov. 2020 (AS 2020 4571). Aufgehoben durch Ziff. I der V vom 18. Juni 2021, mit Wirkung seit 1. Juli 2021 (AS 2021 390).
+[^57]: Eingefügt durch Ziff. I der V vom 18. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 390).
