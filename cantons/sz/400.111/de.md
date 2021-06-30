@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "400.111"
 title: "Vollzugsverordnung zum Planungs- und Baugesetz"
 lang: "de"
-version: "2020-07-01"
-source: "https://www.lexfind.ch/tolv/206627/de"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/219109/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17415"
 format: "pdf-layout"
 ---
@@ -261,7 +261,7 @@ Der Gesuchsteller hat die Realisierbarkeit des Gestaltungsplanes nachzuweisen. D
 
 ###### § 31 Gültigkeit der kantonalen Messweisen
 
-<sup>1</sup> Die im Gesetz geregelten Messweisen sind für den Erlass kommunaler Bauvorschriften verbindlich
+<sup>1</sup> Die im Gesetz geregelten Messweisen sind für den Erlass kommunaler Bauvorschriften verbindlich.
 
 <sup>2</sup> Sieht das Baureglement der Gemeinde weitere Nutzungsmasse wie Firsthöhen usw. vor, sind für deren Messweise kantonal bereits bestimmte Vorgaben (Messpunkte usw.) zu verwenden.
 
@@ -395,9 +395,20 @@ Die Zeit für die Ergänzung von Baugesuchsunterlagen und für Fristerstreckunge
 
 <sup>3</sup> Im Widerspruch ist dem Gesuchsteller mitzuteilen, ob das Bauvorhaben materielle Bauvorschriften verletzt oder in welches andere Verfahren das Bauvorhaben verwiesen wird.
 
-## C. Kantonale Zuständigkeiten[^37]
+## C. Anwendbares Verfahren[^37]
 
-###### § 46[^38] Baugesuche ausserhalb der Bauzonen
+###### § 45a[^38] Luft-Wasser-Wärmepumpen
+
+<sup>1</sup> Die Bewilligungsbehörde erteilt die Bewilligung für Luft-Wasser-Wärmepumpen (LWP) innerhalb der Bauzone im:
+
+- a) vereinfachten oder ordentlichen Verfahren, wenn sich die LWP ausserhalb einer Baute befindet;
+- b) Meldeverfahren, wenn sich die LWP innerhalb einer Baute befindet.
+
+<sup>2</sup> Ausserhalb der Bauzone erteilt die Bewilligungsbehörde die Bewilligung im Meldeverfahren, wenn sich die LWP innerhalb einer umschlossenen Baute befindet. In den übrigen Fällen findet das ordentliche Baubewilligungsverfahren Anwendung.
+
+## D. Kantonale Zuständigkeiten[^39]
+
+###### § 46[^40] Baugesuche ausserhalb der Bauzonen
 
 <sup>1</sup> Die Baugesuchszentrale weist Baugesuche ausserhalb der Bauzonen zur raumplanerischen Beurteilung den zuständigen Ämtern gemäss Anhang dieser Verordnung zu.
 
@@ -405,7 +416,7 @@ Die Zeit für die Ergänzung von Baugesuchsunterlagen und für Fristerstreckunge
 
 <sup>3</sup> Das Amt für Raumentwicklung ist zuständig für alle übrigen Bauvorhaben.
 
-###### § 47[^39] Zustimmung zu Ausnahmen
+###### § 47[^41] Zustimmung zu Ausnahmen
 
 <sup>1</sup> Für die vorgängige Zustimmung zu Ausnahmen im Sinne von § 76 Abs. 3 PBG hat die Gemeinde der Baugesuchszentrale spätestens für die Koordinationssitzung einzureichen:
 
@@ -417,17 +428,17 @@ Die Zeit für die Ergänzung von Baugesuchsunterlagen und für Fristerstreckunge
 
 <sup>3</sup> Zu Ausnahmen vom Waldabstand nimmt das Amt für Wald und Natur, zu den übrigen Ausnahmen das Amt für Raumentwicklung Stellung.
 
-###### § 48[^40] Ausnahmen nach dem Natur- und Heimatschutzgesetz
+###### § 48[^42] Ausnahmen nach dem Natur- und Heimatschutzgesetz
 
 <sup>1</sup> Das Amt für Gewässer ist zuständige Bewilligungsbehörde für die Beseitigung von Ufervegetation an Gewässern.
 
-<sup>2</sup> Es ist überdies zuständig für die Beurteilung von Eingriffen in aquatische Lebensräume nach Art. 18 Abs. 1ter des Bundesgesetzes über den Natur- und Heimatschutz vom 1. Juli 1966.[^41]
+<sup>2</sup> Es ist überdies zuständig für die Beurteilung von Eingriffen in aquatische Lebensräume nach Art. 18 Abs. 1ter des Bundesgesetzes über den Natur- und Heimatschutz vom 1. Juli 1966.[^43]
 
 <sup>3</sup> Im Übrigen beurteilt das Amt für Wald und Natur Gesuche nach Art. 22 NHG.
 
-## D. Bauabnahme[^42]
+## E. Bauabnahme[^44]
 
-###### § 48a[^43]
+###### § 48a[^45]
 
 <sup>1</sup> Die Bauabnahme (§ 88 Abs. 1 PBG) hat innert sechs Monaten nach Bauvollendung stattzufinden.
 
@@ -437,22 +448,22 @@ Die Zeit für die Ergänzung von Baugesuchsunterlagen und für Fristerstreckunge
 
 # VII. Schlussbestimmungen
 
-###### § 49[^44] Übergangsbestimmungen
+###### § 49[^46] Übergangsbestimmungen
 
 <sup>1</sup> Bestehende Reglemente zur Erteilung von Konzessionsverträgen und Konzessionsverträge, die vor dem 26. April 1994 erlassen und vom Regierungsrat noch nicht genehmigt wurden, bleiben bis zu ihrer nachträglichen Genehmigung in Rechtskraft.
 
 <sup>2</sup> Sie sind spätestens innert zwei Jahren nach Inkrafttreten dieser Verordnung dem Regierungsrat zur Genehmigung einzureichen.
 
-###### § 50[^45] Aufhebung von Erlassen
+###### § 50[^47] Aufhebung von Erlassen
 
 Mit dem Inkrafttreten dieser Verordnung werden aufgehoben:
 
-- a) Regierungsratsbeschluss über die Errichtung einer kantonalen Baukontrolle vom 18. September 1972;[^46]
-- b) Verordnung zum Schutz der Seeufer im Kanton Schwyz vom 16. August 1978.[^47]
+- a) Regierungsratsbeschluss über die Errichtung einer kantonalen Baukontrolle vom 18. September 1972;[^48]
+- b) Verordnung zum Schutz der Seeufer im Kanton Schwyz vom 16. August 1978.[^49]
 
-###### § 51[^48] Inkrafttreten
+###### § 51[^50] Inkrafttreten
 
-<sup>1</sup> Diese Verordnung tritt am Januar 1998 in Kraft.[^49]
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 1998 in Kraft.[^51]
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
@@ -460,30 +471,35 @@ Mit dem Inkrafttreten dieser Verordnung werden aufgehoben:
 
 Die beim Inkrafttreten dieser Änderung hängigen kantonalen Nutzungsplanverfahren werden von den neu zuständigen Departementen gemäss § 6 fortgeführt.
 
-# Anhang[^50]
+# Anhang[^52]
 
 Aufteilung der Zuständigkeiten für die Stellungnahme zu Baugesuchen ausserhalb der Bauzonen gemäss § 46, insbesondere zwischen Amt für Landwirtschaft (AFL), Amt für Raumentwicklung (ARE) und Amt für Gewässer
 
 AFL ARE Wohnhaus
 
-- – Landwirtschaftsbetrieb (inklusive Gemüse-, Garten-, Obst- oder x Rebbau) mit Arbeitsaufkommen gemäss Art. 7 BGBB[^51]
-- – Landwirtschaftsbetrieb (inklusive Gemüse-, Garten-, Obst- oder x Rebbau) mit tieferem Arbeitsaufkommen
-
-| – Land verpachtet | x |
+| – Landwirtschaftsbetrieb (inklusive Gemüse-, Garten-, Obst- oder Rebbau) mit Arbeitsaufkommen gemäss Art. 7 BGBB[^53] | x |
 |---|---|
+
+| – Landwirtschaftsbetrieb (inklusive Gemüse-, Garten-, Obst- oder Rebbau) mit tieferem Arbeitsaufkommen | x |
+|---|---|
+| – Land verpachtet | x |
 
 Stall
 
-- – Neubau, Anbau oder Umbau von Stallgebäuden (inklusive Kleintierx ställe)
+| – Neubau, Anbau oder Umbau von Stallgebäuden (inklusive Kleintierställe) | x |
+|---|---|
 
 Zweckänderung
 
-- – Nichtlandwirtschaftliche Gebäude zu landwirtschaftlicher Nutzung x (Wohnraum, Tierhaltung usw.)
-- – Landwirtschaftliche Gebäude zu teilweise nichtlandwirtschaftlicher x Nutzung (innere Aufstockung)
-- – Landwirtschaftliche Gebäude zu vollständig nichtlandwirtschaftlix cher Nutzung
+| – Nichtlandwirtschaftliche Gebäude zu landwirtschaftlicher Nutzung (Wohnraum, Tierhaltung usw.) | x |
+|---|---|
 
-| Weitere Bauten |  |  |
+| – Landwirtschaftliche Gebäude zu teilweise nichtlandwirtschaftlicher Nutzung (innere Aufstockung) | x |
+|---|---|
+
+| – Landwirtschaftliche Gebäude zu vollständig nichtlandwirtschaftlicher Nutzung |  | x |
 |---|---|---|
+| Weitere Bauten |  |  |
 | – Alpgebäude (landwirtschaftliche Nutzung/innere Aufstockung) | x |  |
 | – Alpgebäude (nichtlandwirtschaftliche Nutzung) |  | x |
 | – Remise/Garage (zu Landwirtschaftsbetrieb) | x |  |
@@ -491,32 +507,36 @@ Zweckänderung
 | – Jauchegrube | x |  |
 | – Neue Bauten für innere Aufstockungen (Maststall, Fischzucht) | x |  |
 
-- – Nichtlandwirtschaftliche Bauten (Wohn- und Ferienhäuser, Gewerx bebauten usw.)
-
+| – Nichtlandwirtschaftliche Bauten (Wohn- und Ferienhäuser, Gewerbebauten usw.) | x |
+|---|---|
 | – Bauten und Anlagen im Waldareal | x |
+
+AFL ARE Anlagen
+
+| – Güterwege, Alpwege, Bewirtschaftungswege (landwirtschaftlich bedingt) | x |
 |---|---|
 
-Anlagen
-
-- – Güterwege, Alpwege, Bewirtschaftungswege (landwirtschaftlich bex dingt)
-- – Erschliessungsstrassen für Bauzonen, Militär, Gewerbebetriebe und x nichtlandwirtschaftliche Wohnbauten
-
-| – Bodenveränderungen (eindeutig nichtlandwirtschaftlich) |  | x |
+| – Erschliessungsstrassen für Bauzonen, Militär, Gewerbebetriebe und nichtlandwirtschaftliche Wohnbauten |  | x |
 |---|---|---|
-|  | AFL ARE |  |
+| – Bodenveränderungen (eindeutig nichtlandwirtschaftlich) |  | x |
 | – Bodenveränderungen (übrige) | x |  |
-| – Panzersperren beseitigen: · landwirtschaftliche Nutzung | x |  |
-| · nichtlandwirtschaftliche Nutzung (Lagerplatz usw.) |  | x |
+| – Panzersperren beseitigen: |  |  |
+| • landwirtschaftliche Nutzung | x |  |
+| • nichtlandwirtschaftliche Nutzung (Lagerplatz usw.) |  | x |
 
 Vorabklärungen
 
-- – Im Rahmen der Vorabklärung gilt es, durch gezielte Fragen (Landflächen, Tierhaltung, Beruf usw.) festzustellen, ob es sich um ein landwirtschaftliches oder nichtlandwirtschaftliches Bauvorhaben handelt. Der Gesuchsteller kann somit eindeutig der zuständigen Amtsstelle zugewiesen werden, damit eine effiziente Beratung erfolgen kann.
+- – Im Rahmen der Vorabklärung gilt es, durch gezielte Fragen (Landflächen, Tierhaltung, Beruf usw.) festzustellen, ob es sich um ein landwirtschaftliches oder nichtlandwirtschaftliches Bauvorhaben handelt. Der Gesuchsteller kann somit eindeutig der zuständigen Amtsstelle zugewiesen werden, damit eine effizient Beratung erfolgen kann.
 
-Amt für Eingriffe in Gewässer Gewässer
+Amt für
 
-- – Alle technischen Eingriffe in fliessende Gewässer (Gewässerverbauungen, Renaturieren von Bächen usw.); Anlagen in und an Bächen/x Flüssen; Unterirdische Anlagen in Seen für Wasserentnahmen (Wärmepumpen); Anlagen zur Grundwasserentnahme.
+| Eingriffe in Gewässer | Gewässer |
+|---|---|
+| Alle technischen Eingriffe in fliessende Gewässer | x |
 
-[^1]: GS 19-253 mit Änderungen vom 3. Juli 2001 (mit USG-VV; GS 20-157), vom 7. Januar 2002 (mit VV Aufgaben und Gliederung der Departemente, GS 20-196), vom 23. September 2003 (GS 20-424, vom 21. Dezember 2004 (GS 20-625), vom 18. Juni 2008 (GS 22-19), vom 31. August 2010 (GS 22-113), vom 21. Dezember 2011 (GS 23-24), vom 3. Juni 2020 (RRB Anpassung diverser Erlasse aufgrund der Reorganisation des Umweltdepartements, GS 26-7i) und vom 23. Juni 2020 (Wasserverordnung, GS 26-10a).
+(Gewässerverbauungen, Renaturieren von Bächen usw.); Anlagen in und an Bächen/Flüssen; Unterirdische Anlagen in Seen für Wasserentnahmen (Wärmepumpen); Anlagen zur Grundwasserentnahme.
+
+[^1]: GS 19-253 mit Änderungen vom 3. Juli 2001 (mit USG-VV; GS 20-157), vom 7. Januar 2002 (mit VV Aufgaben und Gliederung der Departemente, GS 20-196), vom 23. September 2003 (GS 20-424, vom 21. Dezember 2004 (GS 20-625), vom 18. Juni 2008 (GS 22-19), vom 31. August 2010 (GS 22-113), vom 21. Dezember 2011 (GS 23-24), vom 3. Juni 2020 (RRB Anpassung diverser Erlasse aufgrund der Reorganisation des Umweltdepartements, GS 26-7i), vom 23. Juni 2020 (Wasserverordnung, GS 26-10a) und vom 1. Juni 2021 (GS 26-49).
 [^2]: Ingress in der Fassung vom 18. Juni 2008.
 [^3]: SRSZ 400.100.
 [^4]: SR 700.
@@ -552,18 +572,20 @@ Amt für Eingriffe in Gewässer Gewässer
 [^34]: Fassung vom 18. Juni 2008.
 [^35]: Neu eingefügt am 18. Juni 2008.
 [^36]: Fassung vom 18. Juni 2008.
-[^37]: Neu eingefügt am 18. Juni 2008.
-[^38]: Abs. 1 und 3 in der Fassung vom 18. Juni 2008; Abs. 2 in der Fassung vom 3. Juni 2020.
-[^39]: Abs. 1 und 2 in der Fassung vom 18. Juni 2008; Abs. 3 in der Fassung vom 3. Juni 2020.
-[^40]: Fassung vom 23. Juni 2020.
-[^41]: SR 451.
-[^42]: Neu eingefügt am 31. August 2010.
-[^43]: Neu eingefügt am 31. August 2010. Abs. 3 in der Fassung vom 21. Dezember 2011.
-[^44]: Fassung vom 18. Juni 2008 (bisheriger § 47 wird zu § 49).
-[^45]: Fassung vom 18. Juni 2008 (bisheriger § 48 wird zu § 50).
-[^46]: GS 16-161.
-[^47]: GS 17-72, 788, 18-124, 256.
-[^48]: Fassung vom 18. Juni 2008 (bisheriger § 49 wird zu § 51).
-[^49]: Änderungen vom 3. Juli 2001 sind am 1. Juli 2001 (Abl 2001 1197), vom 7. Januar 2002 am 1. Januar 2002 (Abl 2002 54), vom 23. September 2003 am 3. Oktober 2003 (Abl 2003 1538), vom 21. Dezember 2004 am 1. Januar 2005 (Abl 2004 2194, vom 18. Juni 2008 am 1. Juli 2008 (Abl 2008 1323), vom 31. August 2010 am 1. Januar 2011 (Abl 2010 2034), vom 21. Dezember 2011 am 1. Januar 2012 (Abl 2011 2739), vom 3. Juni 2020 am 1. Juli 2020 (Abl 2020 1478) und vom 23. Juni 2020 am 1. Juli 2020 (Abl 2020 1606) in Kraft getreten.
-[^50]: Fassung vom 3. Juni 2020.
-[^51]: Bundesgesetz über das bäuerliche Bodenrecht vom 4. Oktober 1991, SR 211.412.11.
+[^37]: Neu eingefügt am 1. Juni 2021.
+[^38]: Neu eingefügt am 1. Juni 2021.
+[^39]: Fassung vom 1. Juni 2021.
+[^40]: Abs. 1 und 3 in der Fassung vom 18. Juni 2008; Abs. 2 in der Fassung vom 3. Juni 2020.
+[^41]: Abs. 1 und 2 in der Fassung vom 18. Juni 2008; Abs. 3 in der Fassung vom 3. Juni 2020.
+[^42]: Fassung vom 23. Juni 2020.
+[^43]: SR 451.
+[^44]: Fassung vom 1. Juni 2021.
+[^45]: Neu eingefügt am 31. August 2010. Abs. 3 in der Fassung vom 21. Dezember 2011.
+[^46]: Fassung vom 18. Juni 2008 (bisheriger § 47 wird zu § 49).
+[^47]: Fassung vom 18. Juni 2008 (bisheriger § 48 wird zu § 50).
+[^48]: GS 16-161.
+[^49]: GS 17-72, 788, 18-124, 256.
+[^50]: Fassung vom 18. Juni 2008 (bisheriger § 49 wird zu § 51).
+[^51]: Änderungen vom 3. Juli 2001 sind am 1. Juli 2001 (Abl 2001 1197), vom 7. Januar 2002 am 1. Januar 2002 (Abl 2002 54), vom 23. September 2003 am 3. Oktober 2003 (Abl 2003 1538), vom 21. Dezember 2004 am 1. Januar 2005 (Abl 2004 2194, vom 18. Juni 2008 am 1. Juli 2008 (Abl 2008 1323), vom 31. August 2010 am 1. Januar 2011 (Abl 2010 2034), vom 21. Dezember 2011 am 1. Januar 2012 (Abl 2011 2739), vom 3. Juni 2020 am 1. Juli 2020 (Abl 2020 1478), vom 23. Juni 2020 am 1. Juli 2020 (Abl 2020 1606) und vom 1. Juni 2021 am 1. Juli 2021 (Abl 2021 1586) in Kraft getreten.
+[^52]: Fassung vom 3. Juni 2020.
+[^53]: Bundesgesetz über das bäuerliche Bodenrecht vom 4. Oktober 1991, SR 211.412.11.
