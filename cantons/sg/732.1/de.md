@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "732.1"
 title: "Strassengesetz"
 lang: "de"
-version: "2017-10-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/732.1/versions/2276/show_as_json"
+version: "2021-07-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/732.1/versions/3227/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16605"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Strassengesetz
 
 (StrG)
 
-vom 12.06.1988 (Stand 01.10.2017)
+vom 12.06.1988 (Stand 01.07.2021)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -132,9 +132,11 @@ als Gesetz:[^5]
 
 ###### Art. 13\* b) Verfahren
 
-<sup>1</sup> Der Kantonsrat erlässt den Kantonsstrassenplan.[^7]
+<sup>1</sup> Der Kantonsrat erlässt den Kantonsstrassenplan.[^7]\*
 
-<sup>2</sup> Für Erlass und Änderung des Gemeindestrassenplans wird das Planverfahren nach diesem Gesetz[^8] sachgemäss durchgeführt. Er bedarf der Genehmigung des zuständigen Departementes.[^9]
+<sup>2</sup> Für Erlass und Änderung des Gemeindestrassenplans wird das Planverfahren nach diesem Gesetz[^8] sachgemäss durchgeführt. Er bedarf der Genehmigung der zuständigen Stelle des Kantons.\*
+
+<sup>3</sup> Die zuständige Stelle des Kantons prüft den Gemeindestrassenplan auf Rechtmässigkeit sowie auf Übereinstimmung mit der kantonalen Richtplanung und der Sachplanung des Bundes.\*
 
 ###### Art. 14 Änderung der Verhältnisse
 
@@ -152,7 +154,7 @@ als Gesetz:[^5]
 
 ###### Art. 16\* Aufsicht
 
-<sup>1</sup> Das zuständige Departement[^10] hat die Aufsicht über die Kantonsstrassen. Es kann Aufsichtsbefugnisse seinen Dienststellen[^11] oder durch Vereinbarung den politischen Gemeinden übertragen.
+<sup>1</sup> Das zuständige Departement[^9] hat die Aufsicht über die Kantonsstrassen. Es kann Aufsichtsbefugnisse seinen Dienststellen[^10] oder durch Vereinbarung den politischen Gemeinden übertragen.
 
 <sup>2</sup> Die zuständige Gemeindebehörde hat die Aufsicht über die Gemeindestrassen.
 
@@ -241,7 +243,7 @@ als Gesetz:[^5]
 <sup>1</sup> Die Konzession kann entzogen werden:
 
 - a) aus den in der Konzession genannten Gründen;
-- b) wenn die Voraussetzungen der Enteignung[^12] erfüllt sind.
+- b) wenn die Voraussetzungen der Enteignung[^11] erfüllt sind.
 
 ###### Art. 27 Eigentum des Berechtigten
 
@@ -306,6 +308,12 @@ als Gesetz:[^5]
 - f) die anerkannten Grundsätze eines umwelt- und siedlungsgerechten Strassenbaus;
 - g) sparsamer Verbrauch des Bodens.
 
+###### Art. 33<sup>bis</sup>\* Anhörung und Mitwirkung
+
+<sup>1</sup> Beim Bau von Strassen werden nach- und nebengeordnete Planungsträger rechtzeitig angehört.
+
+<sup>2</sup> Die für den Planerlass zuständige Behörde sorgt für eine geeignete Mitwirkung der Bevölkerung.
+
 ###### Art. 34\* Kantonsstrassenbau a) Zuständigkeit
 
 <sup>1</sup> Der Bau von Kantonsstrassen obliegt dem Kanton.
@@ -326,7 +334,7 @@ als Gesetz:[^5]
 
 ###### Art. 37\* d) Beschluss über Projekte
 
-<sup>1</sup> Die Regierung beschliesst über Projekte mit einer einmaligen neuen Ausgabe zulasten des Kantons, die den für das fakultative Finanzreferendum massgeblichen Betrag[^13] nicht erreicht.
+<sup>1</sup> Die Regierung beschliesst über Projekte mit einer einmaligen neuen Ausgabe zulasten des Kantons, die den für das fakultative Finanzreferendum massgeblichen Betrag[^12] nicht erreicht.
 
 ###### Art. 38 Gemeindestrassenbau
 
@@ -346,7 +354,7 @@ als Gesetz:[^5]
 
 ###### Art. 39<sup>bis</sup>\* Sondernutzungsplan
 
-<sup>1</sup> Politische Gemeinde und Kanton können anstelle des Planverfahrens nach diesem Erlass einen Sondernutzungsplan nach den Bestimmungen des Planungs- und Baugesetzes vom 5. Juli 2016[^14] erlassen. Das Sondernutzungsplanverfahren kann eingeleitet werden, wenn verschiedene Planungszwecke bestehen.
+<sup>1</sup> Politische Gemeinde und Kanton können anstelle des Planverfahrens nach diesem Erlass einen Sondernutzungsplan nach den Bestimmungen des Planungs- und Baugesetzes vom 5. Juli 2016[^13] erlassen. Das Sondernutzungsplanverfahren kann eingeleitet werden, wenn verschiedene Planungszwecke bestehen.
 
 ###### Art. 40 Projekt
 
@@ -359,7 +367,7 @@ als Gesetz:[^5]
 
 ###### Art. 41 Auflage
 
-<sup>1</sup> Das Projekt wird in der politischen Gemeinde unter Eröffnung einer Einsprachefrist von dreissig Tagen öffentlich aufgelegt.
+<sup>1</sup> Das Projekt wird in der politischen Gemeinde unter Eröffnung einer Einsprachefrist von dreissig Tagen öffentlich aufgelegt. Die öffentliche Auflage wird amtlich bekannt gemacht. Die amtliche Bekanntmachung erfolgt auch im kantonalen Amtsblatt.\*
 
 <sup>2</sup> Wird kein Kostenverlegungsverfahren durchgeführt, so kann bei kleinen und unbedeutenden Projekten auf die öffentliche Auflage verzichtet werden, insbesondere bei:
 
@@ -402,7 +410,7 @@ als Gesetz:[^5]
 
 ###### Art. 46 b) ergänzende Vorschriften
 
-<sup>1</sup> Der Rechtsschutz richtet sich im übrigen nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege.[^15]
+<sup>1</sup> Der Rechtsschutz richtet sich im übrigen nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege.[^14]
 
 ###### Art. 47 Projektänderungen
 
@@ -416,11 +424,11 @@ als Gesetz:[^5]
 
 <sup>1</sup> Private Rechte werden enteignet, wenn diese sonst nicht erworben werden können.
 
-<sup>2</sup> Das Enteignungsgesetz[^16] wird angewendet, soweit dieses Gesetz nichts anderes bestimmt.
+<sup>2</sup> Das Enteignungsgesetz[^15] wird angewendet, soweit dieses Gesetz nichts anderes bestimmt.
 
 ###### Art. 49 b) Schätzungsverfahren
 
-<sup>1</sup> Können sich die Beteiligten über die Entschädigung oder andere Begehren des Enteignungsverfahrens nicht einigen, so kann beim Präsidenten der Schätzungskommission für Enteignungen[^17] die Durchführung des Schätzungsverfahrens[^18] verlangt werden.
+<sup>1</sup> Können sich die Beteiligten über die Entschädigung oder andere Begehren des Enteignungsverfahrens nicht einigen, so kann beim Präsidenten der Schätzungskommission für Enteignungen[^16] die Durchführung des Schätzungsverfahrens[^17] verlangt werden.
 
 <sup>2</sup> Der Präsident eröffnet den Beteiligten eine Frist zur Einreichung der Begehren.
 
@@ -480,7 +488,7 @@ als Gesetz:[^5]
 
 <sup>1</sup> Die anstossenden Grundeigentümer unterhalten die Gemeindestrassen dritter Klasse, wenn diese nicht von der politischen Gemeinde, einer anderen öffentlich-rechtlichen Körperschaft oder Dritten unterhalten werden.
 
-<sup>2</sup> Die Unterhaltspflicht der Grundeigentümer wird als öffentlich-rechtliche Grundlast im Grundbuch angemerkt.[^19]
+<sup>2</sup> Die Unterhaltspflicht der Grundeigentümer wird als öffentlich-rechtliche Grundlast im Grundbuch angemerkt.[^18]
 
 ###### Art. 56 b) Perimeter
 
@@ -552,9 +560,9 @@ als Gesetz:[^5]
 
 <sup>1</sup> Entsteht durch Beanspruchung des Grundeigentums, Beschränkung oder Aufhebung von Zufahrten und Zugängen Schaden, so wird er behoben oder Entschädigung geleistet. Ausgenommen sind verkehrspolizeiliche Anordnungen.
 
-<sup>2</sup> Können sich die Beteiligten über die Entschädigung nicht einigen, so kann beim Präsidenten der Schätzungskommission für Enteignungen[^20] die Durchführung des Schätzungsverfahrens[^21] verlangt werden.
+<sup>2</sup> Können sich die Beteiligten über die Entschädigung nicht einigen, so kann beim Präsidenten der Schätzungskommission für Enteignungen[^19] die Durchführung des Schätzungsverfahrens[^20] verlangt werden.
 
-<sup>3</sup> Die Vorschriften über die Enteignung[^22] werden sachgemäss angewendet.
+<sup>3</sup> Die Vorschriften über die Enteignung[^21] werden sachgemäss angewendet.
 
 ###### Art. 67 f) Einfriedungen
 
@@ -631,7 +639,7 @@ als Gesetz:[^5]
 
 ###### Art. 75\* Ersatz für Fuss- und Wanderwege
 
-<sup>1</sup> Ist für Fuss- und Wanderwege angemessener Ersatz zu schaffen[^23], so trägt die Kosten, in wessen Interesse die Aufhebung erfolgt.
+<sup>1</sup> Ist für Fuss- und Wanderwege angemessener Ersatz zu schaffen[^22], so trägt die Kosten, in wessen Interesse die Aufhebung erfolgt.
 
 <sup>2</sup> Liegt die Aufhebung im öffentlichen Interesse, so werden Kantonsbeiträge nach diesem Gesetz geleistet.
 
@@ -690,7 +698,7 @@ als Gesetz:[^5]
 
 <sup>2</sup> Über Einsprachen entscheidet die zuständige Gemeindebehörde oder die Schätzungskommission, wenn sie dazu ermächtigt ist.
 
-<sup>3</sup> Im übrigen richtet sich der Rechtsschutz nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege.[^24]
+<sup>3</sup> Im übrigen richtet sich der Rechtsschutz nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege.[^23]
 
 ###### Art. 82 Fälligkeit
 
@@ -698,7 +706,7 @@ als Gesetz:[^5]
 
 <sup>2</sup> Die zuständige Gemeindebehörde verfügt die Beiträge und die Zahlungsfrist mit persönlicher Anzeige.
 
-<sup>3</sup> Der Rechtsschutz richtet sich nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege.[^25]
+<sup>3</sup> Der Rechtsschutz richtet sich nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege.[^24]
 
 <sup>4</sup> Die Beiträge sind nach Ablauf der Zahlungsfrist zu verzinsen. Die Erhebung eines Rechtsmittels hemmt den Zinsenlauf nicht.
 
@@ -708,7 +716,7 @@ als Gesetz:[^5]
 
 ###### Art. 84\* Gesetzliches Grundpfandrecht
 
-<sup>1</sup> Für Beiträge besteht ein gesetzliches Grundpfandrecht, das allen eingetragenen Grundpfandrechten im Rang vorgeht.[^26]
+<sup>1</sup> Für Beiträge besteht ein gesetzliches Grundpfandrecht, das allen eingetragenen Grundpfandrechten im Rang vorgeht.[^25]
 
 ###### Art. 85 Nachträgliche Baubeiträge a) Grundsätze
 
@@ -765,7 +773,7 @@ als Gesetz:[^5]
 <sup>1</sup> Der Kanton leistet den politischen Gemeinden werkgebundene Beiträge an die Kosten:
 
 - a) der nach der Bundesgesetzgebung über den Umweltschutz an Strassen oder ersatzweise an Gebäuden erforderlichen Umweltschutzmassnahmen;
-- b)\* von durch den motorisierten Strassenverkehr bedingten Massnahmen zur Erhaltung, Schonung oder Wiederherstellung von Schutzgegenständen nach Art. 115 des Planungs- und Baugesetzes vom 5. Juli 2016[^27].
+- b)\* von durch den motorisierten Strassenverkehr bedingten Massnahmen zur Erhaltung, Schonung oder Wiederherstellung von Schutzgegenständen nach Art. 115 des Planungs- und Baugesetzes vom 5. Juli 2016[^26].
 
 <sup>2</sup> Die Vorschriften des Bundes werden sachgemäss angewendet.
 
@@ -840,15 +848,15 @@ als Gesetz:[^5]
 
 ###### Art. 102<sup>bis</sup>\* b) Baulinien
 
-<sup>1</sup> Erlass und Rechtswirkungen der Baulinien richten sich nach dem Planungs- und Baugesetz vom 5. Juli 2016[^28].\*
+<sup>1</sup> Erlass und Rechtswirkungen der Baulinien richten sich nach dem Planungs- und Baugesetz vom 5. Juli 2016[^27].\*
 
-<sup>2</sup> Die zuständige Stelle des Kantons erlässt Baulinienpläne für Kantonsstrassen. Die Vorschriften des Planungs- und Baugesetzes vom 5. Juli 2016[^29] über den Sondernutzungsplan werden sachgemäss angewendet.\*
+<sup>2</sup> Die zuständige Stelle des Kantons erlässt Baulinienpläne für Kantonsstrassen. Die Vorschriften des Planungs- und Baugesetzes vom 5. Juli 2016[^28] über den Sondernutzungsplan werden sachgemäss angewendet.\*
 
 <sup>3</sup> Für An- und Nebenbauten sowie Anlagen innerhalb der Baulinien kann die zuständige Behörde Ausnahmen bewilligen, wenn keine öffentlichen Interessen entgegenstehen. Sie kann den Bewilligungsnehmer verpflichten, An- und Nebenbauten sowie Anlagen auf Verlangen entschädigungslos zu entfernen, und meldet in diesem Fall die Bewilligung als öffentlich-rechtliche Eigentumsbeschränkung zur Anmerkung im Grundbuch an.
 
 ###### Art. 103\* Planungszone
 
-<sup>1</sup> Erlass und Rechtswirkungen der Planungszone richten sich nach dem Planungs- und Baugesetz vom 5. Juli 2016[^30].\*
+<sup>1</sup> Erlass und Rechtswirkungen der Planungszone richten sich nach dem Planungs- und Baugesetz vom 5. Juli 2016[^29].\*
 
 <sup>2</sup> Die zuständige Stelle des Kantons erlässt Planungszonen für Kantonsstrassen.
 
@@ -864,7 +872,7 @@ als Gesetz:[^5]
 
 ###### Art. 105\* b) Bestandes- und Erweiterungsgarantie
 
-<sup>1</sup> Auf Umbauten, Zweckänderungen und Erweiterungen von Bauten und Anlagen, die den gesetzlichen Strassenabstand nicht einhalten, werden die Bestimmungen des Planungs- und Baugesetzes vom 5. Juli 2016[^31] über die Bestandesgarantie sachgemäss angewendet.\*
+<sup>1</sup> Auf Umbauten, Zweckänderungen und Erweiterungen von Bauten und Anlagen, die den gesetzlichen Strassenabstand nicht einhalten, werden die Bestimmungen des Planungs- und Baugesetzes vom 5. Juli 2016[^30] über die Bestandesgarantie sachgemäss angewendet.\*
 
 ###### Art. 106 c) Lichtraum
 
@@ -894,7 +902,7 @@ als Gesetz:[^5]
 <sup>2</sup> Die zuständige Behörde kann Ausnahmen von Strassenabstandsvorschriften bewilligen, wenn:
 
 - a) weder Verkehrssicherheit noch Strasse beeinträchtigt werden;
-- b)\* Schutzobjekte nach Art. 115 des Planungs- und Baugesetzes vom 5. Juli 2016[^32] zu erhalten sind;
+- b)\* Schutzobjekte nach Art. 115 des Planungs- und Baugesetzes vom 5. Juli 2016[^31] zu erhalten sind;
 - c)\* reduzierte Abstände für Lärmschutzanlagen der Einhaltung der Lärmschutzgesetzgebung dienen.
 
 # (8.) VIII. Schlussbestimmungen
@@ -909,44 +917,44 @@ als Gesetz:[^5]
 - c) Strassen beschädigt oder beeinträchtigt;
 - d) ohne Bewilligung Zufahrten zu Strassen erstellt oder ändert.
 
-###### Art. 110 [^33]
+###### Art. 110 [^32]
 
-###### Art. 111 [^34]
+###### Art. 111 [^33]
 
-###### Art. 112 [^35]
+###### Art. 112 [^34]
 
-###### Art. 113 [^36]
+###### Art. 113 [^35]
 
-###### Art. 114 [^37]
+###### Art. 114 [^36]
 
-###### Art. 115 [^38]
+###### Art. 115 [^37]
 
-###### Art. 116 [^39]
+###### Art. 116 [^38]
 
-###### Art. 117 [^40]
+###### Art. 117 [^39]
 
-###### Art. 118 [^41]
+###### Art. 118 [^40]
 
-###### Art. 119 [^42]
+###### Art. 119 [^41]
 
 ###### Art. 120 Aufhebung bisherigen Rechts
 
 <sup>1</sup> Es werden aufgehoben:
 
-- a) das Gesetz über das Strassenwesen vom 17. März 1930;[^43]
-- b) der Grossratsbeschluss über Interpretation der Art. 1, 6 und 7 des Strassengesetzes (Zuständigkeit zum Entscheid über die Öffentlichkeit eines Weges) vom 25. Februar 1946;[^44]
-- c) das Gesetz über die Finanzierung der Nationalstrassen vom 6. März 1961;[^45]
-- d) das Gesetz zur baupolizeilichen Sicherung des Staatsstrassenausbaues vom 28. März 1949.[^46]
+- a) das Gesetz über das Strassenwesen vom 17. März 1930;[^42]
+- b) der Grossratsbeschluss über Interpretation der Art. 1, 6 und 7 des Strassengesetzes (Zuständigkeit zum Entscheid über die Öffentlichkeit eines Weges) vom 25. Februar 1946;[^43]
+- c) das Gesetz über die Finanzierung der Nationalstrassen vom 6. März 1961;[^44]
+- d) das Gesetz zur baupolizeilichen Sicherung des Staatsstrassenausbaues vom 28. März 1949.[^45]
 
 ###### Art. 121 Übergangsbestimmungen a) Strassenplan
 
-<sup>1</sup> Der Grossratsbeschluss über den Staatsstrassenplan[^47] wird mit diesem Gesetz rechtsgültig.
+<sup>1</sup> Der Grossratsbeschluss über den Staatsstrassenplan[^46] wird mit diesem Gesetz rechtsgültig.
 
 <sup>2</sup> Der Gemeindestrassenplan wird innert zweier Jahre nach Vollzugsbeginn dieses Gesetzes öffentlich aufgelegt. Die Regierung kann die Frist auf Gesuch verlängern.\*
 
 ###### Art. 122 b) vorläufiger Strassenplan
 
-<sup>1</sup> Die politische Gemeinde reicht dem zuständigen Departement[^48] innert sechs Monaten nach Vollzugsbeginn dieses Gesetzes einen vorläufigen Strassenplan zur Genehmigung ein. Das Planverfahren nach diesem Gesetz wird nicht durchgeführt.
+<sup>1</sup> Die politische Gemeinde reicht dem zuständigen Departement[^47] innert sechs Monaten nach Vollzugsbeginn dieses Gesetzes einen vorläufigen Strassenplan zur Genehmigung ein. Das Planverfahren nach diesem Gesetz wird nicht durchgeführt.
 
 <sup>2</sup> Der vorläufige Strassenplan dient als Grundlage für die Ausrichtung der nicht werkgebundenen Beiträge nach diesem Gesetz, bis der Gemeindestrassenplan rechtsgültig ist.
 
@@ -978,13 +986,17 @@ als Gesetz:[^5]
 
 <sup>1</sup> Vor Vollzugsbeginn dieses Gesetzes eingeleitete Verfahren werden nach bisherigem Recht fortgesetzt.
 
+###### Art. 127<sup>bis</sup>\* Übergangsbestimmung des Nachtrags zum Wasserbaugesetz vom 13. April 2021
+
+<sup>1</sup> Auf Strassenbauprojekte, die bei Vollzugsbeginn des Nachtrags zum Wasserbaugesetz vom 13. April 2021[^48] nach Art. 41 des Strassengesetzes vom 12. Juni 1988[^49] bereits öffentlich aufgelegen sind, werden die Verfahrensvorschriften des bisherigen Rechts angewendet.
+
 ###### Art. 128 Vollzugsbeginn
 
 <sup>1</sup> Dieses Gesetz wird ab 1. Januar 1989 angewendet.
 
 ###### Art. 129 Finanzreferendum
 
-<sup>1</sup> Dieses Gesetz untersteht nach Art. 6 des Gesetzes über Referendum und Initiative[^49] dem obligatorischen Finanzreferendum.
+<sup>1</sup> Dieses Gesetz untersteht nach Art. 6 des Gesetzes über Referendum und Initiative[^50] dem obligatorischen Finanzreferendum.
 
 nGS 39–62
 
@@ -1001,12 +1013,17 @@ nGS 39–62
 | Art. 10 | geändert | 39–45 | 08.01.2004 | *keine Angabe* |
 | Art. 12 | geändert | 39–45 | 08.01.2004 | *keine Angabe* |
 | Art. 13 | geändert | 39–45 | 08.01.2004 | *keine Angabe* |
+| Art. 13, Abs. 1 | geändert | 2021-052 | 13.04.2021 | 01.07.2021 |
+| Art. 13, Abs. 2 | geändert | 2021-052 | 13.04.2021 | 01.07.2021 |
+| Art. 13, Abs. 3 | eingefügt | 2021-052 | 13.04.2021 | 01.07.2021 |
 | Art. 16 | geändert | 39–45 | 08.01.2004 | *keine Angabe* |
+| Art. 33<sup>bis</sup> | eingefügt | 2021-052 | 13.04.2021 | 01.07.2021 |
 | Art. 34 | geändert | 43–40 | 23.09.2007 | *keine Angabe* |
 | Art. 36 | geändert | 39–45 | 08.01.2004 | *keine Angabe* |
 | Art. 37 | geändert | 39–45 | 08.01.2004 | *keine Angabe* |
 | Art. 39<sup>bis</sup> | eingefügt | 2017-049 | 05.07.2016 | 01.10.2017 |
 | Art. 40, Abs. 1, b) | geändert | 2017-049 | 05.07.2016 | 01.10.2017 |
+| Art. 41, Abs. 1 | geändert | 2021-052 | 13.04.2021 | 01.07.2021 |
 | Art. 41, Abs. 2, e) | eingefügt | 32–61 | 20.06.1997 | *keine Angabe* |
 | Art. 41, Abs. 2, f) | eingefügt | 32–61 | 20.06.1997 | *keine Angabe* |
 | Art. 43 | geändert | 39–45 | 08.01.2004 | *keine Angabe* |
@@ -1060,6 +1077,7 @@ nGS 39–62
 | Art. 108, Abs. 2, c) | eingefügt | 32–61 | 20.06.1997 | *keine Angabe* |
 | Art. 109 | geändert | 47–142 | 31.01.2012 | 01.01.2013 |
 | Art. 121, Abs. 2 | geändert | 32–61 | 20.06.1997 | *keine Angabe* |
+| Art. 127<sup>bis</sup> | eingefügt | 2021-052 | 13.04.2021 | 01.07.2021 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -1133,6 +1151,12 @@ nGS 39–62
 | 05.07.2016 | 01.10.2017 | Art. 105, Abs. 1 | geändert | 2017-049 |
 | 05.07.2016 | 01.10.2017 | Art. 108, Abs. 2, b) | geändert | 2017-049 |
 | 31.01.2017 | 01.06.2017 | Art. 45, Abs. 3 | geändert | 2017-032 |
+| 13.04.2021 | 01.07.2021 | Art. 13, Abs. 1 | geändert | 2021-052 |
+| 13.04.2021 | 01.07.2021 | Art. 13, Abs. 2 | geändert | 2021-052 |
+| 13.04.2021 | 01.07.2021 | Art. 13, Abs. 3 | eingefügt | 2021-052 |
+| 13.04.2021 | 01.07.2021 | Art. 33<sup>bis</sup> | eingefügt | 2021-052 |
+| 13.04.2021 | 01.07.2021 | Art. 41, Abs. 1 | geändert | 2021-052 |
+| 13.04.2021 | 01.07.2021 | Art. 127<sup>bis</sup> | eingefügt | 2021-052 |
 
 [^1]: ABl 1986, 1585 und 1706.
 [^2]: Aufgehoben, nGS 25-61 (sGS 111.1).
@@ -1140,32 +1164,32 @@ nGS 39–62
 [^4]: SR 704.
 [^5]: Abgekürzt StrG. nGS 23–81. Vom Grossen Rat erlassen am 30. September 1987; in der Volksabstimmung angenommen worden und rechtsgültig geworden am 12. Juni 1988; vom Bundesrat soweit erforderlich genehmigt am 5. September 1988; in Vollzug ab 1. Januar1989.
 [^6]: Siehe GRB über den Staatsstrassenplan, sGS 732.15.
-[^7]: Siehe GRB über den Staatsstrassenplan, sGS 732.15.
+[^7]: Siehe KRB über den Kantonsstrassenplan, sGS 732.15.
 [^8]: Art. 39 ff.
-[^9]: Baudepartement, Art. 25 Bst. a GeschR, sGS 141.3.
-[^10]: Baudepartement, Art. 25 Bst. a GeschR, sGS 141.3.
-[^11]: Tiefbau- und Strassenverwaltung, Art. 1 StrV, sGS 732.11.
-[^12]: Siehe Art. 5 ff. EntG, sGS 735.1.
-[^13]: Fr. 6 000 000.– nach Art. 7<sup>bis</sup> RIG, sGS 125.1.
-[^14]: sGS 731.1.
-[^15]: sGS 951.1.
-[^16]: sGS 735.1.
-[^17]: Siehe Art. 2 ff. EntG, sGS 735.1.
-[^18]: Siehe Art. 34 EntG, sGS 735.1.
-[^19]: Vom Bundesrat am 5. September 1988 genehmigt; siehe Art. 784 Abs. 1 und Art. 962 Abs. 1 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907, SR 210.
-[^20]: Siehe Art. 2 ff. EntG, sGS 735.1.
-[^21]: Siehe Art. 34 EntG, sGS 735.1.
-[^22]: Siehe EntG, sGS 735.1.
-[^23]: Siehe Art. 7 des BG über Fuss- und Wanderwege vom 4. Oktober 1985, SR 704.
+[^9]: Bau- und Umweltdepartement, Art. 25 Bst. a GeschR, sGS 141.3.
+[^10]: Tiefbau- und Strassenverwaltung, Art. 1 StrV, sGS 732.11.
+[^11]: Siehe Art. 5 ff. EntG, sGS 735.1.
+[^12]: Fr. 6 000 000.– nach Art. 7<sup>bis</sup> RIG, sGS 125.1.
+[^13]: sGS 731.1.
+[^14]: sGS 951.1.
+[^15]: sGS 735.1.
+[^16]: Siehe Art. 2 ff. EntG, sGS 735.1.
+[^17]: Siehe Art. 34 EntG, sGS 735.1.
+[^18]: Vom Bundesrat am 5. September 1988 genehmigt; siehe Art. 784 Abs. 1 und Art. 962 Abs. 1 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907, SR 210.
+[^19]: Siehe Art. 2 ff. EntG, sGS 735.1.
+[^20]: Siehe Art. 34 EntG, sGS 735.1.
+[^21]: Siehe EntG, sGS 735.1.
+[^22]: Siehe Art. 7 des BG über Fuss- und Wanderwege vom 4. Oktober 1985, SR 704.
+[^23]: sGS 951.1.
 [^24]: sGS 951.1.
-[^25]: sGS 951.1.
-[^26]: Siehe Art. 836 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907, SR 210.
+[^25]: Siehe Art. 836 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907, SR 210.
+[^26]: sGS 731.1.
 [^27]: sGS 731.1.
 [^28]: sGS 731.1.
 [^29]: sGS 731.1.
 [^30]: sGS 731.1.
 [^31]: sGS 731.1.
-[^32]: sGS 731.1.
+[^32]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^33]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^34]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^35]: Änderungen bisherigen Rechts werden nicht aufgeführt.
@@ -1175,11 +1199,12 @@ nGS 39–62
 [^39]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^40]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^41]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^42]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^43]: sGS 732.1.
-[^44]: sGS 732.11.
-[^45]: sGS 732.3.
-[^46]: sGS 732.5.
-[^47]: sGS 732.15.
-[^48]: Baudepartement, Art. 25 lit. a GeschR, sGS 141.3.
-[^49]: sGS 125.1.
+[^42]: sGS 732.1.
+[^43]: sGS 732.11.
+[^44]: sGS 732.3.
+[^45]: sGS 732.5.
+[^46]: sGS 732.15.
+[^47]: Bau- und Umweltdepartement, Art. 25 Bst. a GeschR, sGS 141.3.
+[^48]: nGS 2021-052.
+[^49]: sGS 732.1.
+[^50]: sGS 125.1.
