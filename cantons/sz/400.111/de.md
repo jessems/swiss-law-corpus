@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "400.111"
 title: "Vollzugsverordnung zum Planungs- und Baugesetz"
 lang: "de"
-version: "2020-07-01"
-source: "https://www.lexfind.ch/tolv/206627/de"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/219109/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17415"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Vollzugsverordnung zum Planungs- und Baugesetz 1
 
 (Vom 2. Dezember 1997)
 
-Der Regierungsrat des Kantons Schwyz,2
+Der Regierungsrat des Kantons Schwyz, 2
 gestützt auf §§ 83 Abs. 3 und 91 des Planungs- und Baugesetzes vom 14. Mai
 1987,3
 beschliesst:
@@ -37,7 +37,8 @@ Begriffe
 
 leitend und sorgt für eine koordinierte Anwendung des massgebenden Rechts,
 namentlich des Planungs- und Baurechts.
-2 Die materielle Koordination ist die Berücksichtigung und inhaltliche Abstimmung der Anwendung aller auf eine raumwirksame Tätigkeit anwendbaren bauund umweltrechtlichen Vorschriften im Rahmen einer umfassenden Interessenabwägung.
+2 Die materielle Koordination ist die Berücksichtigung und inhaltliche Abstimmung
+der Anwendung aller auf eine raumwirksame Tätigkeit anwendbaren bau- und umweltrechtlichen Vorschriften im Rahmen einer umfassenden Interessenabwägung.
 3 Mit der formellen Koordination werden die gleichzeitige Beurteilung durch die
 zuständigen Stellen, die gegenseitige Abstimmung ihrer Stellungnahmen und der
 Erlass eines kantonalen Gesamtentscheids sichergestellt.
@@ -53,7 +54,7 @@ ist die ihm unterstellte Baugesuchszentrale zuständig.
 von Kanton, Bezirken und Gemeinden, die sich mit Planungs- und Baufragen befassen.
 3 Das Volkswirtschaftsdepartement erlässt für alle Planungs- und Baubewilligungsverfahren generelle Weisungen, die für alle Verfahrensbeteiligten verbindlich sind. Im Einzelfall kann das Amt für Raumentwicklung die erforderlichen
 Anordnungen treffen (Art. 25a RPG).
-SRSZ 1.2.2021
+SRSZ 1.2.2022
 
 1
 
@@ -98,10 +99,10 @@ gemäss der Natur- und Heimatschutzgesetzgebung.
 § 7 10
 Das nach § 6 zuständige Departement erarbeitet die Planentwürfe und sorgt für
 die Koordination, indem es namentlich:
-a) verfahrensleitende Anordnungen trifft,
 2
 
 400.111
+a) verfahrensleitende Anordnungen trifft,
 b) umfassende Stellungnahmen einholt, und
 c) für eine inhaltliche Abstimmung sorgt.
 
@@ -149,8 +150,7 @@ rat den Richtplan.
 2 Die zuständige Behörde erarbeitet den Richtplanentwurf und zieht die Versorgungswerke frühzeitig zur Planung bei. Der Entwurf kann dem Amt für Raumentwicklung zur Vorprüfung unterbreitet werden.
 3 Der Richtplanentwurf ist während mindestens 30 Tagen öffentlich bekannt zu
 machen. Jedermann kann sich dazu schriftlich äussern.
-
-SRSZ 1.2.2021
+SRSZ 1.2.2022
 
 3
 
@@ -263,7 +263,7 @@ Land, das im Erschliessungsplan für Anlagen der Groberschliessung bestimmt ist,
 2 Der Gemeinderat kann das Enteignungsrecht auch für solche Anlagen der Groberschliessung ausüben, die gemäss § 38 Abs. 2 PBG von den Grundeigentümern
 auf eigene Kosten durchzuführen sind.
 
-SRSZ 1.2.2021
+SRSZ 1.2.2022
 
 5
 
@@ -323,12 +323,14 @@ Groberschliessungsanlagen
 1 Anlagen der Groberschliessung sind in der Regel ins Eigentum der Gemeinde
 
 oder eines konzessionierten Versorgungswerkes zu übernehmen.
+nicht die Gemeinde, sondern ein Dritter Eigentümer einer Groberschlies-
+
+2 Ist
+
 6
 
 400.111
-2 Ist
-
-nicht die Gemeinde, sondern ein Dritter Eigentümer einer Groberschliessungsanlage, so sind Zuständigkeit, Verfahren und Kostenbeteiligung für deren
+sungsanlage, so sind Zuständigkeit, Verfahren und Kostenbeteiligung für deren
 Ausbau, Unterhalt und Betrieb vertraglich, in einem Reglement oder durch Verfügung festzulegen. Gleichzeitig kann die Übernahme der Anlage durch die Gemeinde vorgesehen werden.
 3 Kommt der Dritte seinen Verpflichtungen nicht zeitgerecht nach, so ist die Gemeinde ermächtigt, anstelle des Dritten den Ausbau vorzunehmen. Sie legt die
 Kostenbeteiligung des Dritten und allenfalls die Bedingungen der Übernahme der
@@ -371,8 +373,8 @@ Gültigkeit der kantonalen Messweisen
 
 1 Die im Gesetz geregelten Messweisen sind für den Erlass kommunaler Bauvor-
 
-schriften verbindlich
-SRSZ 1.2.2021
+schriften verbindlich.
+SRSZ 1.2.2022
 
 7
 
@@ -385,7 +387,6 @@ usw. vor, sind für deren Messweise kantonal bereits bestimmte Vorgaben (Messpun
 Abweichungen von kantonalen Mindestvorschriften
 
 1 Begründete Fälle im Sinne von § 52 Abs. 2 Bst. b PBG liegen namentlich vor,
-
 wenn
 a) bereits bestehende Bauten die kantonalen Mindestvorschriften unterschreiten;
 b) in Dorfkernen die Bildung geschlossener Strassenzüge ermöglicht werden soll.
@@ -393,6 +394,7 @@ b) in Dorfkernen die Bildung geschlossener Strassenzüge ermöglicht werden soll
 Amtsstellen oder Bezirke an.
 3 Der Regierungsrat genehmigt die Abweichungen zusammen mit dem Zonenplan
 und den zugehörigen Vorschriften (§§ 25 und 28 PBG).
+
 § 33
 
 Grenzabstand
@@ -458,7 +460,8 @@ und 23. September) darzustellen.
 C. Ausnahmen ausserhalb der Bauzonen 25
 § 37a 26
 
-Änderung landwirtschaftlicher Wohnbauten und geschützter Bauten
+Änderung landwirtschaftlicher Wohnbauten und geschützter
+­Bauten
 
 1 Im Rahmen des Bundesrechts sind zulässig:
 
@@ -467,8 +470,7 @@ die in ihrer Substanz erhalten sind (Art. 24d Abs. 1 RPG);
 b) die vollständige Zweckänderung von Bauten und Anlagen, die im Kantonalen
 Inventar der geschützten Bauten und Objekte (KIGBO) aufgeführt sind
 (Art. 24d Abs. 2 RPG).
-2 Bewilligungen nach Absatz 1 dürfen nur erteilt werden, wenn die Voraus­
-setzungen gemäss Art. 24d Abs. 3 RPG kumulativ erfüllt sind.
+2 Bewilligungen nach Absatz 1 dürfen nur erteilt werden, wenn die Voraussetzungen gemäss Art. 24d Abs. 3 RPG kumulativ erfüllt sind.
 
 VI. Baubewilligungsverfahren
 A. Ordentliches Verfahren 27
@@ -482,7 +484,7 @@ offiziellen Gesuchsformular bei der Gemeinde einzureichen. Bei anderen Stellen
 eingereichte Gesuche sind unverzüglich an die zuständige Gemeinde weiterzuleiten.
 2 Die Gemeinde prüft die Gesuchsunterlagen auf ihre formelle Vollständigkeit.
 3 Sind die Unterlagen vollständig, publiziert die Gemeinde das Gesuch.
-SRSZ 1.2.2021
+SRSZ 1.2.2022
 
 9
 
@@ -538,6 +540,7 @@ kantonalen Fachinstanzen die kantonale Baubewilligung.
 3 In der kantonalen Baubewilligung werden die Gebühren und Auslagen der kantonalen Stellen gesamthaft festgelegt.
 4 Die Vorteilsabgaben nach der Strassengesetzgebung und der Ausgleich nach der
 Waldgesetzgebung können separat festgelegt werden.
+
 10
 
 400.111
@@ -564,8 +567,21 @@ an den Gesuchsteller, dass dadurch die Widerspruchsfrist gemäss § 75 Abs. 6
 PBG verlängert wird.
 3 Im Widerspruch ist dem Gesuchsteller mitzuteilen, ob das Bauvorhaben materielle Bauvorschriften verletzt oder in welches andere Verfahren das Bauvorhaben
 verwiesen wird.
-C. Kantonale Zuständigkeiten 37
-§ 46 38
+C. Anwendbares Verfahren 37
+§ 45a 38
+
+Luft-Wasser-Wärmepumpen
+
+1 Die Bewilligungsbehörde erteilt die Bewilligung für Luft-Wasser-Wärmepumpen
+
+(LWP) innerhalb der Bauzone im:
+a) vereinfachten oder ordentlichen Verfahren, wenn sich die LWP ausserhalb
+einer Baute befindet;
+b) Meldeverfahren, wenn sich die LWP innerhalb einer Baute befindet.
+2 Ausserhalb der Bauzone erteilt die Bewilligungsbehörde die Bewilligung im Meldeverfahren, wenn sich die LWP innerhalb einer umschlossenen Baute befindet.
+In den übrigen Fällen findet das ordentliche Baubewilligungsverfahren Anwendung.
+D. Kantonale Zuständigkeiten 39
+§ 46 40
 
 Baugesuche ausserhalb der Bauzonen
 
@@ -575,7 +591,12 @@ planerischen Beurteilung den zuständigen Ämtern gemäss Anhang dieser Verordnu
 2 Das Amt für Landwirtschaft ist für landwirtschaftliche Bauvorhaben und das Amt
 für Gewässer für Bauvorhaben in und an fliessenden Gewässern zuständig.
 3 Das Amt für Raumentwicklung ist zuständig für alle übrigen Bauvorhaben.
-§ 47 39
+SRSZ 1.2.2022
+
+11
+
+400.111
+§ 47 41
 
 Zustimmung zu Ausnahmen
 
@@ -588,12 +609,7 @@ c) alle für die Beurteilung erforderlichen Planunterlagen.
 2 Über die Zustimmung wird mit der kantonalen Baubewilligung entschieden.
 3 Zu Ausnahmen vom Waldabstand nimmt das Amt für Wald und Natur, zu den
 übrigen Ausnahmen das Amt für Raumentwicklung Stellung.
-SRSZ 1.2.2021
-
-11
-
-400.111
-§ 48 40
+§ 48 42
 
 Ausnahmen nach dem Natur- und Heimatschutzgesetz
 
@@ -602,17 +618,17 @@ Ausnahmen nach dem Natur- und Heimatschutzgesetz
 von Ufervegetation an Gewässern.
 2 Es ist überdies zuständig für die Beurteilung von Eingriffen in aquatische Le-
 
-bensräume nach Art. 18 Abs. 1ter des Bundesgesetzes über den Natur- und Heimatschutz vom 1. Juli 1966.41
+bensräume nach Art. 18 Abs. 1ter des Bundesgesetzes über den Natur- und Heimatschutz vom 1. Juli 1966.43
 3 Im Übrigen beurteilt das Amt für Wald und Natur Gesuche nach Art. 22 NHG.
-D. Bauabnahme 42
-§ 48a 43
+E. Bauabnahme 44
+§ 48a 45
 1 Die Bauabnahme (§ 88 Abs. 1 PBG) hat innert sechs Monaten nach Bauvollendung stattzufinden.
 2 Die Frist wird mit dem Bezug der Baute ausgelöst.
 3 Die Gemeinden sind für eine koordinierte Bauabnahme besorgt. Sie stellen das
 Protokoll der Schnurgerüstabnahme und der Abnahme nach Bauvollendung umgehend der Baugesuchszentrale zu.
 
 VII. Schlussbestimmungen
-§ 49 44
+§ 49 46
 
 Übergangsbestimmungen
 
@@ -623,98 +639,94 @@ nicht genehmigt wurden, bleiben bis zu ihrer nachträglichen Genehmigung in
 Rechtskraft.
 2 Sie sind spätestens innert zwei Jahren nach Inkrafttreten dieser Verordnung dem
 Regierungsrat zur Genehmigung einzureichen.
-§ 50 45
+§ 50 47
 
 Aufhebung von Erlassen
 
 Mit dem Inkrafttreten dieser Verordnung werden aufgehoben:
 a) Regierungsratsbeschluss über die Errichtung einer kantonalen Baukontrolle
-vom 18. September 1972;46
-b) Verordnung zum Schutz der Seeufer im Kanton Schwyz vom 16. August
-1978.47
-§ 51 48
-
-Inkrafttreten
-
-1 Diese Verordnung tritt am Januar 1998 in Kraft.49
-2 Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
-
+vom 18. September 1972;48
+b) Verordnung zum Schutz der Seeufer im Kanton Schwyz vom 16. August 1978.49
 12
 
 400.111
+§ 51 50
+
+Inkrafttreten
+
+1 Diese Verordnung tritt am 1. Januar 1998 in Kraft.51
+2 Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsamm-
+
+lung aufgenommen.
 Übergangsbestimmung zur Änderung vom 18. Juni 2008
 Die beim Inkrafttreten dieser Änderung hängigen kantonalen Nutzungsplanverfahren werden von den neu zuständigen Departementen gemäss § 6 fortgeführt.
-Anhang 50
+Anhang 52
 Aufteilung der Zuständigkeiten für die Stellungnahme zu Baugesuchen ausserhalb der Bauzonen gemäss § 46, insbesondere zwischen Amt für Landwirtschaft
 (AFL), Amt für Raumentwicklung (ARE) und Amt für Gewässer
-AFL
+AFL ARE
 
 Wohnhaus
-– Landwirtschaftsbetrieb (inklusive Gemüse-, Garten-, Obst- oder
-Rebbau) mit Arbeitsaufkommen gemäss Art. 7 BGBB51
-– Landwirtschaftsbetrieb (inklusive Gemüse-, Garten-, Obst- oder
-Rebbau) mit tieferem Arbeitsaufkommen
+– Landwirtschaftsbetrieb (inklusive Gemüse-, Garten-, Obst- oder Rebbau) mit Arbeitsaufkommen gemäss Art. 7 BGBB53
+– Landwirtschaftsbetrieb (inklusive Gemüse-, Garten-, Obst- oder Rebbau) mit tieferem Arbeitsaufkommen
 – Land verpachtet
 Stall
 – Neubau, Anbau oder Umbau von Stallgebäuden (inklusive Kleintierställe)
 Zweckänderung
-– Nichtlandwirtschaftliche Gebäude zu landwirtschaftlicher Nutzung
+– 
+Nichtlandwirtschaftliche Gebäude zu landwirtschaftlicher Nutzung
 (Wohnraum, Tierhaltung usw.)
 – Landwirtschaftliche Gebäude zu teilweise nichtlandwirtschaftlicher
 Nutzung (innere Aufstockung)
-– Landwirtschaftliche Gebäude zu vollständig nichtlandwirtschaftlicher Nutzung
+– 
+Landwirtschaftliche Gebäude zu vollständig nichtlandwirtschaftlicher Nutzung
 Weitere Bauten
-– Alpgebäude (landwirtschaftliche Nutzung/innere Aufstockung)
-– Alpgebäude (nichtlandwirtschaftliche Nutzung)
-– Remise/Garage (zu Landwirtschaftsbetrieb)
-– Futtersilo
-– Jauchegrube
-– Neue Bauten für innere Aufstockungen (Maststall, Fischzucht)
+– Alpgebäude (landwirtschaftliche Nutzung/innere Aufstockung)
+– Alpgebäude (nichtlandwirtschaftliche Nutzung)
+– Remise/Garage (zu Landwirtschaftsbetrieb)
+– Futtersilo
+– Jauchegrube
+– Neue Bauten für innere Aufstockungen (Maststall, Fischzucht)
 – Nichtlandwirtschaftliche Bauten (Wohn- und Ferienhäuser, Gewerbebauten usw.)
-– Bauten und Anlagen im Waldareal
+– Bauten und Anlagen im Waldareal
+
+SRSZ 1.2.2022
+
+x
+x
+x
+
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+13
+
+400.111
+AFL ARE
+
 Anlagen
 – Güterwege, Alpwege, Bewirtschaftungswege (landwirtschaftlich bedingt)
 – Erschliessungsstrassen für Bauzonen, Militär, Gewerbebetriebe und
 nichtlandwirtschaftliche Wohnbauten
-– Bodenveränderungen (eindeutig nichtlandwirtschaftlich)
-SRSZ 1.2.2021
-
-ARE
-
-x
-x
-x
-
-x
+– Bodenveränderungen (eindeutig nichtlandwirtschaftlich)
+– Bodenveränderungen (übrige)
+– Panzersperren beseitigen:
+• landwirtschaftliche Nutzung
+• nichtlandwirtschaftliche Nutzung (Lagerplatz usw.)
 
 x
 x
 x
-
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-13
-
-400.111
-AFL
-
-– Bodenveränderungen (übrige)
-– Panzersperren beseitigen:
-· landwirtschaftliche Nutzung
-· nichtlandwirtschaftliche Nutzung (Lagerplatz usw.)
-
-ARE
-
 x
 x
 x
@@ -723,22 +735,23 @@ Vorabklärungen
 – Im Rahmen der Vorabklärung gilt es, durch gezielte Fragen (Landflächen, Tierhaltung, Beruf usw.) festzustellen, ob es sich um ein
 landwirtschaftliches oder nichtlandwirtschaftliches Bauvorhaben
 handelt. Der Gesuchsteller kann somit eindeutig der zuständigen
-Amtsstelle zugewiesen werden, damit eine effiziente Beratung erfolgen kann.
-Eingriffe in Gewässer
-– Alle technischen Eingriffe in fliessende Gewässer (Gewässerverbauungen, Renaturieren von Bächen usw.); Anlagen in und an Bächen/
-Flüssen; Unterirdische Anlagen in Seen für Wasserentnahmen (Wärmepumpen); Anlagen zur Grundwasserentnahme.
-
+Amtsstelle zugewiesen werden, damit eine effizient Beratung erfolgen
+kann.
 Amt für
-­Gewässer
 
+Gewässer
+Eingriffe in Gewässer
 x
+Alle technischen Eingriffe in fliessende Gewässer
+(Gewässerverbauungen, Renaturieren von Bächen usw.); Anlagen in
+und an Bächen/Flüssen; Unterirdische Anlagen in Seen für Wasserentnahmen (Wärmepumpen); Anlagen zur Grundwasserentnahme.
 
 1 GS 19-253 mit Änderungen vom 3. Juli 2001 (mit USG-VV; GS 20-157), vom 7. Januar 2002
 
 (mit VV Aufgaben und Gliederung der Departemente, GS 20-196), vom 23. September 2003 (GS
 20-424, vom 21. Dezember 2004 (GS 20-625), vom 18. Juni 2008 (GS 22-19), vom 31. August
-2010 (GS 22-113), vom 21. Dezember 2011 (GS 23-24), vom 3. Juni 2020 (RRB Anpassung diverser Erlasse aufgrund der Reorganisation des Umweltdepartements, GS 26-7i) und vom 23. Juni
-2020 (Wasserverordnung, GS 26-10a).
+2010 (GS 22-113), vom 21. Dezember 2011 (GS 23-24), vom 3. Juni 2020 (RRB Anpassung diverser Erlasse aufgrund der Reorganisation des Umweltdepartements, GS 26-7i), vom 23. Juni
+2020 (Wasserverordnung, GS 26-10a) und vom 1. Juni 2021 (GS 26-49).
 2 Ingress in der Fassung vom 18. Juni 2008.
 3 SRSZ 400.100.
 4 SR 700.
@@ -757,15 +770,15 @@ x
 17 Abs. 3 in der Fassung vom 18. Juni 2008.
 18 Abs. 1 in der Fassung vom 18. Juni 2008.
 19 SRSZ 153.100.
+14
+
+400.111
 20 Fassung vom 18. Juni 2008.
 21 Fassung vom 18. Juni 2008.
 22 Abs. 1, 2 und 3 (neu) in der Fassung vom 18. Juni 2008.
 23 Abs. 2 und 3 in der Fassung vom 18. Juni 2008.
 24 Abs. 3 neu eingefügt am 18. Juni 2008.
 25 Neu eingefügt am 23. September 2003.
-14
-
-400.111
 26 Neu eingefügt am 23. September 2003.
 27 Fassung vom 18. Juni 2008.
 28 Fassung vom 18. Juni 2008 (Abs. 3 neu).
@@ -777,26 +790,29 @@ x
 34 Fassung vom 18. Juni 2008.
 35 Neu eingefügt am 18. Juni 2008.
 36 Fassung vom 18. Juni 2008.
-37 Neu eingefügt am 18. Juni 2008.
-38 Abs. 1 und 3 in der Fassung vom 18. Juni 2008; Abs. 2 in der Fassung vom 3. Juni 2020.
-39 Abs. 1 und 2 in der Fassung vom 18. Juni 2008; Abs. 3 in der Fassung vom 3. Juni 2020.
-40 Fassung vom 23. Juni 2020.
-41 SR 451.
-42 Neu eingefügt am 31. August 2010.
-43 Neu eingefügt am 31. August 2010. Abs. 3 in der Fassung vom 21. Dezember 2011.
-44 Fassung vom 18. Juni 2008 (bisheriger § 47 wird zu § 49).
-45 Fassung vom 18. Juni 2008 (bisheriger § 48 wird zu § 50).
-46 GS 16-161.
-47 GS 17-72, 788, 18-124, 256.
-48 Fassung vom 18. Juni 2008 (bisheriger § 49 wird zu § 51).
-49 Änderungen vom 3. Juli 2001 sind am 1. Juli 2001 (Abl 2001 1197), vom 7. Januar 2002 am
+37 Neu eingefügt am 1. Juni 2021.
+38 Neu eingefügt am 1. Juni 2021.
+39 Fassung vom 1. Juni 2021.
+40 Abs. 1 und 3 in der Fassung vom 18. Juni 2008; Abs. 2 in der Fassung vom 3. Juni 2020.
+41 Abs. 1 und 2 in der Fassung vom 18. Juni 2008; Abs. 3 in der Fassung vom 3. Juni 2020.
+42 Fassung vom 23. Juni 2020.
+43 SR 451.
+44 Fassung vom 1. Juni 2021.
+45 Neu eingefügt am 31. August 2010. Abs. 3 in der Fassung vom 21. Dezember 2011.
+46 Fassung vom 18. Juni 2008 (bisheriger § 47 wird zu § 49).
+47 Fassung vom 18. Juni 2008 (bisheriger § 48 wird zu § 50).
+48 GS 16-161.
+49 GS 17-72, 788, 18-124, 256.
+50 Fassung vom 18. Juni 2008 (bisheriger § 49 wird zu § 51).
+51 Änderungen vom 3. Juli 2001 sind am 1. Juli 2001 (Abl 2001 1197), vom 7. Januar 2002 am
 1. Januar 2002 (Abl 2002 54), vom 23. September 2003 am 3. Oktober 2003 (Abl 2003 1538),
 vom 21. Dezember 2004 am 1. Januar 2005 (Abl 2004 2194, vom 18. Juni 2008 am 1. Juli
 2008 (Abl 2008 1323), vom 31. August 2010 am 1. Januar 2011 (Abl 2010 2034), vom 21. Dezember 2011 am 1. Januar 2012 (Abl 2011 2739), vom 3. Juni 2020 am 1. Juli 2020 (Abl 2020
-1478) und vom 23. Juni 2020 am 1. Juli 2020 (Abl 2020 1606) in Kraft getreten.
-50 Fassung vom 3. Juni 2020.
-51 Bundesgesetz über das bäuerliche Bodenrecht vom 4. Oktober 1991, SR 211.412.11.
+1478), vom 23. Juni 2020 am 1. Juli 2020 (Abl 2020 1606) und vom 1. Juni 2021 am 1. Juli
+2021 (Abl 2021 1586) in Kraft getreten.
+52 Fassung vom 3. Juni 2020.
+53 Bundesgesetz über das bäuerliche Bodenrecht vom 4. Oktober 1991, SR 211.412.11.
 
-SRSZ 1.2.2021
+SRSZ 1.2.2022
 
 15
