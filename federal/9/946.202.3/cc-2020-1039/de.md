@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/1039"
 title: "Verordnung vom 25. November 2020 über die Ausfuhr und Vermittlung von Gütern zur Internet- und Mobilfunküberwachung (VIM)"
 short: "VIM"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/1039/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2020-1039-20210101-de-xml-1.xml"
+version: "2021-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/1039/20210701/de/xml/fedlex-data-admin-ch-eli-cc-2020-1039-20210701-de-xml-9.xml"
 format: "akn"
 ---
 
 946.202.3
 
-Verordnung<br>über die Ausfuhr und Vermittlung von Gütern <br>zur Internet- und Mobilfunküberwachung
+Verordnung<br>über die Ausfuhr und Vermittlung von Gütern zur Internet- und Mobilfunküberwachung
 
 (VIM)
 
-vom 25. November 2020 (Stand am 1. Januar 2021)
+vom 25. November 2020 (Stand am 1. Juli 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -71,18 +71,24 @@ Anhang
 
 # Güter zur Internet- und Mobilfunküberwachung
 
-Als Güter zur Internet- und Mobilfunküberwachung gelten die folgenden Waren und Technologien und die folgende Software, die in Anhang 2 GKV[^6] unter den nachstehenden Exportkontrollnummern (EKN) aufgeführt sind[^7]:
+Als Güter zur Internet- und Mobilfunküberwachung gelten die folgenden in Anhang 2 GKV[^6] unter den nachstehenden Exportkontrollnummern (EKN) aufgeführten Waren, Technologien und Softwareprodukte:
 
-- 1. 4A005, 4D004, 4E001.c, 5A001.f, 5A001.j, 5A004;
-- 2. 5D001, sofern Software zu den EKN 5A001.f und 5A001.j betroffen ist;
-- 3. 5E001, sofern Technologie zu den EKN 5A001.f und 5A001.j. betroffen ist;
-- 4. 5D002, sofern Software zur EKN 5A004 betroffen ist;
-- 5. 5E002, sofern Technologie zur EKN 5A004 betroffen ist.
+- 1. 4A005
+- 2. 4D004
+- 3. 4E001.a, sofern Technologie zu den EKN 4A005 oder 4D004 betroffen ist
+- 4. 4E001.c
+- 5. 5A001.f
+- 6. 5A001.j
+- 7. 5A004
+- 8. 5D001, sofern Software zu den EKN 5A001.f oder 5A001.j betroffen ist
+- 9. 5D001.e
+- 10. 5E001, sofern Technologie zu den EKN 5A001.f oder 5A001.j. betroffen ist
+- 11. 5D002, sofern Software zur EKN 5A004 betroffen ist
+- 12. 5E002, sofern Technologie zur EKN 5A004 betroffen ist
 
 [^1]: SR 946.202
 [^2]: SR 946.202.1
 [^3]: SR 946.202.1
 [^4]: SR 946.202.1
-[^5]: [AS 2015 1527, 2019 1291, 2020 827]
+[^5]: [AS 2015 1527; 2019 1291; 2020 827]
 [^6]: SR 946.202.1
-[^7]: Anhang 2 GKV wird weder in der AS noch in der SR publiziert (Art. 29 GKV). Er kann bestellt werden beim SECO, Ressort Exportkontrollen/Industrieprodukte, Holzikofenweg 36, 3003 Bern, oder eingesehen werden unter www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Industrieprodukte (Dual-Use) und besondere militärische Güter (Licensing) > Rechtliche Grundlagen und Güterlisten (Anhänge).
