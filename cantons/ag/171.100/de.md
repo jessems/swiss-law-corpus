@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "171.100"
 title: "Gesetz über die Einwohnergemeinden"
 lang: "de"
-version: "2019-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/171.100/versions/2659/show_as_json"
+version: "2021-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/171.100/versions/2983/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/816"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Einwohnergemeinden \*
 
 (Gemeindegesetz, GG)
 
-Vom 19.12.1978 (Stand 01.01.2019)
+Vom 19.12.1978 (Stand 01.07.2021)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -418,7 +418,7 @@ beschliesst:
 
 - a) \* sorgt für den Vollzug der von den Gemeindeorganen gefassten Beschlüsse,
 - b) \* erledigt die von den Aufsichtsbehörden erteilten Aufträge,
-- c) \* steht der örtlichen Polizei vor,
+- c) \* …
 - d) \* erlässt in dringlichen Fällen die erforderlichen Anordnungen und erstattet darüber dem Gemeinderat an der nächsten Sitzung Bericht.
 
 <sup>3</sup> … \*
@@ -1695,6 +1695,7 @@ Bd. 10 S. 169
 | 06.03.2018 | 01.01.2019 | § 95a Abs. 2 | eingefügt | 2018/7-03 |
 | 06.03.2018 | 01.01.2019 | § 95e | aufgehoben | 2018/7-03 |
 | 06.03.2018 | 01.01.2019 | § 105 Abs. 1 | geändert | 2018/7-03 |
+| 08.12.2020 | 01.07.2021 | § 45 Abs. 2, lit. c) | aufgehoben | 2021/07-03 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -1767,6 +1768,7 @@ Bd. 10 S. 169
 | § 45 Abs. 2, lit. a) | 21.09.2010 | 01.07.2011 | eingefügt | 2011/3-08 |
 | § 45 Abs. 2, lit. b) | 21.09.2010 | 01.07.2011 | eingefügt | 2011/3-08 |
 | § 45 Abs. 2, lit. c) | 21.09.2010 | 01.07.2011 | eingefügt | 2011/3-08 |
+| § 45 Abs. 2, lit. c) | 08.12.2020 | 01.07.2021 | aufgehoben | 2021/07-03 |
 | § 45 Abs. 2, lit. d) | 21.09.2010 | 01.07.2011 | eingefügt | 2011/3-08 |
 | § 45 Abs. 3 | 21.09.2010 | 01.07.2011 | aufgehoben | 2011/3-08 |
 | § 45 Abs. 4 | 21.09.2010 | 01.07.2011 | aufgehoben | 2011/3-08 |
