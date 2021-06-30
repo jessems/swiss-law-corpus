@@ -4,8 +4,8 @@ sr: "0.451.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/329"
 title: "Convenzione del Consiglio d’Europa del 20 ottobre 2000 sul paesaggio"
 lang: "it"
-version: "2013-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/329/20130601/it/xml/fedlex-data-admin-ch-eli-cc-2013-329-20130601-it-xml-1.xml"
+version: "2021-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/329/20210701/it/xml/fedlex-data-admin-ch-eli-cc-2013-329-20210701-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,13 +13,19 @@ format: "akn"
 
 RU **2013** 1379; FF **2012**7299
 
-Traduzione*[^1]*
+Traduzione
 
-Convenzione europea del paesaggio
+Convenzione <br>del Consiglio d’Europa sul paesaggio**[^1]**
 
-Fatta a Firenze il 20 ottobre 2000<br>Approvata dall’Assemblea federale il 28 settembre 2012[^2]<br>Strumenti di ratifica depositati dalla Svizzera il 22 febbraio 2013<br>Entrata in vigore per la Svizzera il 1° giugno 2013
+Fatta a Firenze il 20 ottobre 2000
 
-(Stato 1° giugno 2013)
+Approvata dall’Assemblea federale il 28 settembre 2012[^2]
+
+Strumenti di ratifica depositati dalla Svizzera il 22 febbraio 2013
+
+Entrata in vigore per la Svizzera il 1° giugno 2013
+
+(Stato 1° luglio 2021)
 
 Preambolo
 
@@ -35,17 +41,21 @@ consapevoli del fatto che il paesaggio coopera all’elaborazione delle culture 
 
 riconoscendo che il paesaggio è in ogni luogo un elemento importante della qualità della vita delle popolazioni: nelle aree urbane e nelle campagne, nei territori degradati, come in quelli di grande qualità, nelle zone considerate eccezionali, come in quelle della vita quotidiana;
 
+consapevoli, in generale, dell’importanza del paesaggio su scala globale come componente essenziale dell’ambiente di vita degli esseri umani;[^3]
+
 osservando che le evoluzioni delle tecniche di produzione agricola, forestale, industriale e pianificazione mineraria e delle prassi in materia di pianificazione territoriale, urbanistica, trasporti, reti, turismo e svaghi e, più generalmente, i cambiamenti economici mondiali continuano, in molti casi, ad accelerare le trasformazioni dei paesaggi;
 
 desiderando soddisfare gli auspici delle popolazioni di godere di un paesaggio di qualità e di svolgere un ruolo attivo nella sua trasformazione;
 
 persuasi che il paesaggio rappresenta un elemento chiave del benessere individuale e sociale, e che la sua salvaguardia, la sua gestione e la sua pianificazione comportano diritti e responsabilità per ciascun individuo;
 
-tenendo presenti i testi giuridici esistenti a livello internazionale nei settori della salvaguardia e della gestione del patrimonio naturale e culturale, della pianificazione territoriale, dell’autonomia locale e della cooperazione transfrontaliera e segnatamente la Convenzione relativa alla conservazione della vita selvatica e dell’ambiente naturale d’Europa (Berna, 19 settembre 1979)[^3], la Convenzione per la salvaguardia del patrimonio architettonico d’Europa (Granada, 3 ottobre 1985)[^4], la Convenzione europea per la tutela del patrimonio archeologico (rivista) (La Valletta, 16 gennaio 1992)[^5], la Convenzione-quadro europea sulla cooperazione transfrontaliera delle collettività o autorità territoriali (Madrid, 21 maggio 1980)[^6] e i suoi protocolli addizionali, la Carta europea dell’autonomia locale (Strasburgo, 15 ottobre 1985)[^7], la Convenzione sulla biodiversità (Rio, 5 giugno 1992)[^8], la Convenzione sulla tutela del patrimonio mondiale, culturale e naturale (Parigi, 16 novembre 1972), e la Convenzione relativa all’accesso all’informazione, alla partecipazione del pubblico al processo decisionale e all’accesso alla giustizia in materia ambientale (Aarhus, 25 giugno 1998)[^9];
+tenendo presenti i testi giuridici esistenti a livello internazionale nei settori della salvaguardia e della gestione del patrimonio naturale e culturale, della pianificazione territoriale, dell’autonomia locale e della cooperazione transfrontaliera e segnatamente la Convenzione relativa alla conservazione della vita selvatica e dell’ambiente naturale d’Europa (Berna, 19 settembre 1979)[^4], la Convenzione per la salvaguardia del patrimonio architettonico d’Europa (Granada, 3 ottobre 1985)[^5], la Convenzione europea per la tutela del patrimonio archeologico (rivista) (La Valletta, 16 gennaio 1992)[^6], la Convenzione-quadro europea sulla cooperazione transfrontaliera delle collettività o autorità territoriali (Madrid, 21 maggio 1980)[^7] e i suoi protocolli addizionali, la Carta europea dell’autonomia locale (Strasburgo, 15 ottobre 1985)[^8], la Convenzione sulla biodiversità (Rio, 5 giugno 1992)[^9], la Convenzione sulla tutela del patrimonio mondiale, culturale e naturale (Parigi, 16 novembre 1972), e la Convenzione relativa all’accesso all’informazione, alla partecipazione del pubblico al processo decisionale e all’accesso alla giustizia in materia ambientale (Aarhus, 25 giugno 1998)[^10];
 
 riconoscendo che la qualità e la diversità dei paesaggi europei costituiscono una risorsa comune per la cui salvaguardia, gestione e pianificazione occorre cooperare;
 
 desiderando istituire un nuovo strumento dedicato esclusivamente alla salvaguardia, alla gestione e alla pianificazione di tutti i paesaggi europei;
+
+auspicando che i valori e i principi enunciati nella Convenzione possano essere applicati anche a Stati non europei che lo desiderino;[^11]
 
 hanno convenuto quanto segue:
 
@@ -66,9 +76,9 @@ Ai fini della presente Convenzione:
 
 Fatte salve le disposizioni dell’articolo 15, la presente Convenzione si applica a tutto il territorio delle Parti e riguarda gli spazi naturali, rurali, urbani e periurbani. Essa comprende i paesaggi terrestri, le acque interne e marine. Concerne sia i paesaggi che possono essere considerati eccezionali, che i paesaggi della vita quotidiana e i paesaggi degradati.
 
-###### Art. 3 Obiettivi
+###### Art. 3[^12] Obiettivi
 
-La presente Convenzione si prefigge lo scopo di promuovere la salvaguardia, la gestione e la pianificazione dei paesaggi e di organizzare la cooperazione europea in questo campo.
+La presente Convenzione si prefigge lo scopo di promuovere la salvaguardia, la gestione e la pianificazione dei paesaggi e di organizzare la cooperazione tra le Parti.
 
 # Capitolo II Provvedimenti nazionali
 
@@ -110,7 +120,7 @@ Mobilitando i soggetti interessati conformemente all’articolo 5 lettera c, e a
   - iii. seguirne le trasformazioni;
 - b. valutare i paesaggi individuati, tenendo conto dei valori specifici che sono loro attribuiti dai soggetti e dalle popolazioni interessate.
 
-<sup>2.</sup> I lavori di individuazione e di valutazione verranno guidati dagli scambi di esperienze e di metodologie organizzati tra le Parti, su scala europea, in applicazione dell’articolo 8 della presente Convenzione.
+<sup>2.</sup> I lavori di identificazione e di qualificazione saranno basati su scambi di esperienze e metodologie organizzati tra le Parti a livello internazionale conformemente all’articolo 8.[^13]
 
 ### D. Obiettivi di qualità paesaggistica
 
@@ -120,7 +130,7 @@ Ogni parte si impegna a stabilire degli obiettivi di qualità paesaggistica rigu
 
 Per attuare le politiche del paesaggio, ogni Parte si impegna ad attivare gli strumenti di intervento volti alla salvaguardia, alla gestione e/o alla pianificazione dei paesaggi.
 
-# Capitolo III Cooperazione europea
+# Capitolo III Cooperazione tra le Parti[^14]
 
 ###### Art. 7 Politiche e programmi internazionali
 
@@ -140,7 +150,7 @@ Le Parti si impegnano ad incoraggiare la cooperazione transfrontaliera a livello
 
 ###### Art. 10 Controllo dell’applicazione della Convenzione
 
-<sup>1.</sup> I competenti Comitati di esperti già istituiti ai sensi dell’articolo 17 dello Statuto del Consiglio d’Europa[^10], sono incaricati dal Comitato dei Ministri del Consiglio d’Europa del controllo dell’applicazione della Convenzione.
+<sup>1.</sup> I competenti Comitati di esperti già istituiti ai sensi dell’articolo 17 dello Statuto del Consiglio d’Europa[^15], sono incaricati dal Comitato dei Ministri del Consiglio d’Europa del controllo dell’applicazione della Convenzione.
 
 <sup>2.</sup> Dopo ogni riunione dei Comitati di esperti, il Segretario Generale del Consiglio d’Europa trasmette un rapporto sui lavori e sul funzionamento della Convenzione al Comitato dei Ministri.
 
@@ -148,7 +158,7 @@ Le Parti si impegnano ad incoraggiare la cooperazione transfrontaliera a livello
 
 ###### Art. 11 Premio del paesaggio del Consiglio d’Europa
 
-<sup>1.</sup> Il Premio del paesaggio del Consiglio d’Europa può essere assegnato alle collettività locali e regionali e ai loro consorzi che, nell’ambito della politica paesaggistica di uno Stato Parte contraente della presente Convenzione, hanno attuato una politica o preso dei provvedimenti volti alla salvaguardia, alla gestione e/o alla pianificazione sostenibile dei loro paesaggi che dimostrino una efficacia durevole e possano in tal modo servire da modello per le altre collettività territoriali europee. Tale riconoscimento potrà ugualmente venir assegnato alle organizzazioni non governative che abbiano dimostrato di fornire un apporto particolarmente rilevante alla salvaguardia, alla gestione o alla pianificazione del paesaggio.
+<sup>1.</sup> Il Premio del paesaggio del Consiglio d’Europa può essere assegnato alle collettività locali e regionali e ai loro consorzi che, nell’ambito della politica paesaggistica di uno Stato Parte contraente della presente Convenzione, hanno attuato una politica o preso provvedimenti volti alla salvaguardia, alla gestione e/o alla pianificazione sostenibile dei loro paesaggi che dimostrano un’efficacia durevole e possono in tal modo servire da modello per le altre collettività territoriali delle Parti. Tale riconoscimento può altresì essere assegnato alle organizzazioni non governative che hanno dimostrato di fornire un apporto particolarmente rilevante alla salvaguardia, alla gestione o alla pianificazione del paesaggio.[^16]
 
 <sup>2.</sup> Le candidature per l’assegnazione del Premio del paesaggio del Consiglio d’Europa saranno trasmesse ai Comitati di Esperti di cui all’articolo 10 dalle Parti. Possono essere candidate delle collettività locali e regionali transfrontaliere, nonché dei raggruppamenti di collettività locali o regionali, purché gestiscano in comune il paesaggio in questione.
 
@@ -172,7 +182,7 @@ Le disposizioni della presente Convenzione non precludono l’applicazione di di
 
 ###### Art. 14 Adesione
 
-<sup>1.</sup> Dal momento dell’entrata in vigore della presente Convenzione, il Comitato dei Ministri del Consiglio d’Europa potrà invitare la Comunità Europea e ogni Stato europeo non membro del Consiglio d’Europa ad aderire alla presente Convenzione, con una decisione presa dalla maggioranza prevista all’articolo 20 lettera d dello Statuto del Consiglio d’Europa[^11], e all’unanimità degli Stati Parti Contraenti aventi il diritto a sedere nel Comitato dei Ministri;
+<sup>1.</sup> Dal momento dell’entrata in vigore della presente Convenzione, il Comitato dei Ministri del Consiglio d’Europa può invitare l’Unione europea e ogni Stato non membro del Consiglio d’Europa ad aderire alla Convenzione, con una decisione presa dalla maggioranza secondo l’articolo 20 lettera d dello Statuto del Consiglio d’Europa, e all’unanimità dagli Stati Parti contraenti aventi il diritto a sedere nel Comitato dei Ministri.[^17]
 
 <sup>2.</sup> Per ogni Stato aderente o per la Comunità Europea in caso di adesione, la presente Convenzione entrerà in vigore il primo giorno del mese successivo allo scadere di un periodo di tre mesi dalla data del deposito dello strumento di adesione presso il Segretario Generale del Consiglio d’Europa.
 
@@ -196,7 +206,7 @@ Le disposizioni della presente Convenzione non precludono l’applicazione di di
 
 <sup>2.</sup> Ogni proposta di emendamento è notificata per scritto al Segretario Generale del Consiglio d’Europa, che a sua volta la trasmette agli Stati membri del Consiglio d’Europa, alle altre Parti contraenti e a ogni Stato europeo non membro che sia stato invitato ad aderire alla presente Convenzione ai sensi dell’articolo 14.
 
-<sup>3.</sup> Ogni proposta di emendamento verrà esaminata dai Comitati di Esperti indicati all’articolo 10 e il testo adottato a maggioranza dei tre quarti dei rappresentanti delle Parti verrà sottoposto al Comitato dei Ministri per l’adozione. Dopo la sua adozione da parte del Comitato dei Ministri secondo la maggioranza prevista all’articolo 20 lettera d dello Statuto del Consiglio d’Europa[^12] e all’unanimità dei rappresentanti degli Stati Parti Contraenti aventi il diritto di partecipare alle riunioni del Comitato dei Ministri, il testo verrà trasmesso alle Parti per l’accettazione.
+<sup>3.</sup> Ogni proposta di emendamento verrà esaminata dai Comitati di Esperti indicati all’articolo 10 e il testo adottato a maggioranza dei tre quarti dei rappresentanti delle Parti verrà sottoposto al Comitato dei Ministri per l’adozione. Dopo la sua adozione da parte del Comitato dei Ministri secondo la maggioranza prevista all’articolo 20 lettera d dello Statuto del Consiglio d’Europa[^18] e all’unanimità dei rappresentanti degli Stati Parti Contraenti aventi il diritto di partecipare alle riunioni del Comitato dei Ministri, il testo verrà trasmesso alle Parti per l’accettazione.
 
 <sup>4.</sup> Ogni emendamento entra in vigore, nei confronti delle Parti che l’abbiano accettato, il primo giorno del mese successivo allo scadere di un periodo di tre mesi dalla data in cui tre Parti Contraenti, membri del Consiglio d’Europa avranno informato il Segretario Generale di averlo accettato. Per qualsiasi altra Parte che l’avrà accettato successivamente, l’emendamento entrerà in vigore il primo giorno del mese successivo allo scadere di un periodo di tre mesi dalla data in cui la detta Parte avrà informato il Segretario Generale di averlo accettato.
 
@@ -231,7 +241,7 @@ Campo d’applicazione il 1° marzo 2013
 | Ceca, Repubblica | 3 giugno | 2004 | 1° ottobre | 2004 |
 | Cipro | 21 giugno | 2006 | 1° ottobre | 2006 |
 | Croazia | 15 gennaio | 2003 | 1° marzo | 2004 |
-| Danimarca<sup>a</sup> | 20 marzo | 2003 | 1° marzo | 2004 |
+| Danimarca <sup>a</sup> | 20 marzo | 2003 | 1° marzo | 2004 |
 | Finlandia | 16 dicembre | 2005 | 1° avril | 2006 |
 | Francia | 17 marzo | 2004 | 1° luglio | 2006 |
 | Georgia | 15 settembre | 2010 | 1° gennaio | 2011 |
@@ -241,38 +251,47 @@ Campo d’applicazione il 1° marzo 2013
 | Lettonia | 5 giugno | 2007 | 1° ottobre | 2007 |
 | Lituania | 13 novembre | 2002 | 1° marzo | 2004 |
 | Lussemburgo | 20 settembre | 2006 | 1° gennaio | 2007 |
-| Macedoina | 18 novembre | 2003 | 1° marzo | 2004 |
+| Macedonia del Nord | 18 novembre | 2003 | 1° marzo | 2004 |
 | Moldova | 14 marzo | 2002 | 1° marzo | 2004 |
 | Montenegro | 22 gennaio | 2009 | 1° maggio | 2009 |
 | Norvegia | 23 ottobre | 2001 | 1° marzo | 2004 |
-| Paesi Bassi<sup>b</sup> | 27 luglio | 2005 | 1° novembre | 2005 |
+| Paesi Bassi <sup>b</sup> | 27 luglio | 2005 | 1° novembre | 2005 |
 | Polonia | 27 settembre | 2004 | 1° gennaio | 2005 |
 | Portogallo | 29 marzo | 2005 | 1° luglio | 2005 |
-| Regno Unito<sup>c</sup> | 21 novembre | 2006 | 1° marzo | 2007 |
+| Regno Unito <sup>c</sup> | 21 novembre | 2006 | 1° marzo | 2007 |
 | Romania | 7 novembre | 2002 | 1° marzo | 2004 |
 | San Marino | 26 novembre | 2003 | 1° marzo | 2004 |
 | Serbia | 28 giugno | 2011 | 1° ottobre | 2011 |
 | Slovacchia | 9 agosto | 2005 | 1° dicembre | 2005 |
 | Slovenia | 25 settembre | 2003 | 1° marzo | 2004 |
 | Spagna | 26 novembre | 2007 | 1° marzo | 2008 |
+
+| Stati partecipanti | Ratifica |  | Entrata in vigore |  |
+|---|---|---|---|---|
 | Svezia | 5 gennaio | 2011 | 1° maggio | 2011 |
 | Svizzera | 22 febbraio | 2013 | 1° giugno | 2013 |
 | Turchia | 13 ottobre | 2003 | 1° marzo | 2004 |
 | Ungheria | 26 ottobre | 2007 | 1° febbraio | 2008 |
 | Ucraina | 10 marzo | 2006 | 1° luglio | 2006 |
-| <sup>a</sup> | La Conv. non si applica alle Isole Faeröer e alla Groenlandia. |  |  |  |
-| <sup>b</sup> | Per il Regno in Europa. |  |  |  |
-| <sup>c</sup> | Applicabile al territorio metropolitano della Gran Bretagna e dell’Irlanda del Nord. |  |  |  |
+| <sup>a</sup> La Conv. non si applica alle Isole Faeröer e alla Groenlandia. |  |  |  |  |
+| <sup>b</sup> Per il Regno in Europa. |  |  |  |  |
+| <sup>c</sup> Applicabile al territorio metropolitano della Gran Bretagna e dell’Irlanda del Nord. |  |  |  |  |
 
-[^1]: Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente Raccolta.
+[^1]: Nuovo testo giusta l’art. 1 del Prot. del 15 giu. 2016, in vigore per la Svizzera dal 1° lug. 2021 (RU 2021 403). Le modifiche del 15 giu. 2016 (RS 0.451.31; RU 2021 403) sono inserite nella presente Convenzione. Queste modifiche sono in vigore solo nei rapporti tra gli Stati che li hanno ratificati. Vedi dunque il loro proprio campo d’applicazione.
 [^2]: RU 2013 1377
-[^3]: RS 0.455
-[^4]: RS 0.440.4
-[^5]: RS 0.440.5
-[^6]: RS 0.131.1
-[^7]: RS 0.102
-[^8]: RS 0.451.43
-[^9]: FF 2012 3841
-[^10]: RS 0.192.030
-[^11]: RS 0.192.030
-[^12]: RS 0.192.030
+[^3]: Par. introdotto dall’art. 2 n. 1 del Prot. del 15 giu. 2016, in vigore per la Svizzera dal 1° lug. 2021 (RU 2021 403).
+[^4]: RS 0.455
+[^5]: RS 0.440.4
+[^6]: RS 0.440.5
+[^7]: RS 0.131.1
+[^8]: RS 0.102
+[^9]: RS 0.451.43
+[^10]: FF 2012 3841
+[^11]: Par. introdotto dall’art. 2 n. 2 del Prot. del 15 giu. 2016, in vigore per la Svizzera dal 1° lug. 2021 (RU 2021 403).
+[^12]: Nuovo testo giusta l’art. 3 del Prot. del 15 giu. 2016, in vigore per la Svizzera dal 1° lug. 2021 (RU 2021 403).
+[^13]: Nuovo testo giusta l’art. 4 del Prot. del 15 giu. 2016, in vigore per la Svizzera dal 1° lug. 2021 (RU 2021 403).
+[^14]: Nuovo testo giusta l’art. 5 del Prot. del 15 giu. 2016, in vigore per la Svizzera dal 1° lug. 2021 (RU 2021 403).
+[^15]: RS 0.192.030
+[^16]: Nuovo testo giusta l’art. 6 del Prot. del 15 giu. 2016, in vigore per la Svizzera dal 1° lug. 2021 (RU 2021 403).
+[^17]: Nuovo testo giusta l’art. 7 del Prot. del 15 giu. 2016, in vigore per la Svizzera dal 1° lug. 2021 (RU 2021 403).
+[^18]: RS 0.192.030
