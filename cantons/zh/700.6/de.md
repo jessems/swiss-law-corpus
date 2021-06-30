@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "700.6"
 title: "Bauverfahrensverordnung"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/193147/de"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/207313/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22982"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ h. Werk- und Lagerplätze in Industriezonen, soweit sie nicht mehr
 als 1/5 der vermarkten Grundstücksfläche belegen,
 44
 
-1. 1. 21 - 111
+1. 7. 21 - 113
 
 1
 
@@ -139,7 +139,7 @@ Höhenkoten, wobei eingetragen sein müssen:
 – die Dachaufbauten und Dacheinschnitte,
 – die Treppen- und Gangbreiten,
 – die Boden- und Fensterflächen sowie die lichten Höhen,
-1. 1. 21 - 111
+1. 7. 21 - 113
 
 3
 
@@ -199,6 +199,8 @@ m.
 
 n.26
 
+o.53
+
 700.6
 
 allfällige weitere nach Spezialgesetzen erforderliche Unterlagen,
@@ -207,7 +209,9 @@ Begründung für allfällige Ausnahmegesuche,
 nachbarliche Zustimmungserklärungen in den vom Gesetz vorgesehenen Fällen,
 schriftlicher Nachweis der Berechtigung zur Einreichung des Baugesuches, wenn die Gesuchstellenden über das Baugrundstück
 nicht alleinverfügungsberechtigt sind,
-aktuelle Fotos des Zustands des Baugrundstücks, der unmittelbaren Umgebung des Bauvorhabens und von bestehenden Bauten und Anlagen.
+aktuelle Fotos des Zustands des Baugrundstücks, der unmittelbaren Umgebung des Bauvorhabens und von bestehenden Bauten und Anlagen,
+Nachweis der Menge des Aushubs gemäss § 2 der Verordnung über
+den Bahntransport von Aushub und Gesteinskörnung vom 3. Februar 20215.
 
 § 6.50 1 Das Baugesuch und die Gesuchsunterlagen können über C. Einreichung
 die elektronische Plattform für Baugesuche eingereicht werden.
@@ -229,16 +233,17 @@ IV.43 Zuständigkeiten und Koordination
 § 7. 1 Die im Anhang zu dieser Verordnung genannten Vorhaben Ergänzungen
 bedürfen neben oder anstelle der baurechtlichen Bewilligung der ört- zur Grundlichen Baubehörde (§ 318 PBG2) der Beurteilung (Bewilligung, Kon- ordnung
 zession oder Genehmigung) anderer, namentlich kantonaler Stellen.
-2 Die besonderen Bestimmungen des Wasser- und Strassenrechts
-über das Verfahren und die Zuständigkeiten bleiben vorbehalten.26
 
-1. 1. 21 - 111
+1. 7. 21 - 113
 
 5
 
 700.6
 
 Bauverfahrensverordnung (BVV)
+
+2 Die besonderen Bestimmungen des Wasser- und Strassenrechts
+über das Verfahren und die Zuständigkeiten bleiben vorbehalten.26
 
 Koordinationspflicht
 
@@ -276,8 +281,6 @@ der kantonalen Leitstelle dem örtlichen Bauamt so rechtzeitig mit, dass
 dieses die Gesuchstellenden innert der Frist von drei Wochen seit der
 Einreichung des Gesuches gesamthaft zu den nötigen Ergänzungen
 auffordern kann. Die nachträglich eingereichten Unterlagen unterliegen erneut der Vorprüfung.21
-4 Die Behandlungsfrist gemäss § 319 PBG2 beginnt mit dem Abschluss der Vorprüfung durch sämtliche Stellen, spätestens mit Ablauf
-der Vorprüfungsfrist von drei Wochen.21
 
 6
 
@@ -285,6 +288,8 @@ Bauverfahrensverordnung (BVV)
 
 700.6
 
+4 Die Behandlungsfrist gemäss § 319 PBG2 beginnt mit dem Abschluss der Vorprüfung durch sämtliche Stellen, spätestens mit Ablauf
+der Vorprüfungsfrist von drei Wochen.21
 5 Ausnahmsweise können ergänzende Unterlagen nachträglich verlangt werden, wenn dies für die Beurteilung des Vorhabens erforderlich und mit den Anforderungen an die öffentliche Auflage (§ 314
 PBG2) vereinbar ist.
 
@@ -310,12 +315,8 @@ werden, wird anstelle des ordentlichen Verfahrens das Anzeigeverfahren angewende
 2 Beim Anzeigeverfahren entfallen die Aussteckung und die öffentliche Bekanntmachung. Die Behandlungsfrist beträgt 30 Tage.50
 3 Die Gesuchstellenden können anstelle des Anzeigeverfahrens die
 Durchführung des ordentlichen Verfahrens verlangen.
-§ 14. Das Anzeigeverfahren findet namentlich Anwendung auf: Voraussetzungen
-a. Vordächer,
-1. Untergeordb.45 Balkone, Nischen, rückspringende und vorspringende Gebäude- nete Bedeutung
-teile,
 
-1. 1. 21 - 111
+1. 7. 21 - 113
 
 7
 
@@ -323,9 +324,13 @@ teile,
 
 Bauverfahrensverordnung (BVV)
 
-c.
+Voraussetzungen
+1. Untergeordnete Bedeutung
 
-Dachkamine und andere kleinere technisch bedingte Dachaufbauten,
+§ 14. Das Anzeigeverfahren findet namentlich Anwendung auf:
+a. Vordächer,
+b.45 Balkone, Nischen, rückspringende und vorspringende Gebäudeteile,
+c. Dachkamine und andere kleinere technisch bedingte Dachaufbauten,
 d. Dachflächenfenster, Dachaufbauten, wie Lukarnen, Gauben und
 dergleichen, sowie Dacheinschnitte, sofern sie zusammen mit den
 bereits bestehenden nicht mehr als 1/20 der betreffenden Dachfläche beanspruchen; ausgenommen sind Vorhaben in Kernzonen
@@ -348,12 +353,13 @@ l.
 offene, nicht gewerbliche Schwimmbäder,
 m.44 Gartenhäuser und Schöpfe gemäss § 18 Abs. 1 der Verordnung
 über die Verschärfung oder die Milderung von Bauvorschriften
-für besondere Bauten und Anlagen vom 26. August 19815, soweit
+für besondere Bauten und Anlagen vom 26. August 19814, soweit
 bewilligungspflichtig (§ 1 lit. a),
 n. Reklameeinrichtungen, soweit bewilligungspflichtig (§ 1 lit. f), ausser in Kernzonen,
 o.45 Mauern und geschlossene Einfriedigungen von nicht mehr als
 1,5 m Höhe ab massgebendem Terrain,
 p. die Unterteilung von Grundstücken gemäss § 309 lit. e PBG2.
+
 2. Interessen
 Dritter
 
@@ -364,7 +370,6 @@ kann.
 2 Das Anzeigeverfahren wird gleichwohl durchgeführt, sofern die
 Gesuchstellenden das Einverständnis der offensichtlich zum Rekurs
 berechtigten Dritten schriftlich nachweisen.
-
 8
 
 Bauverfahrensverordnung (BVV)
@@ -403,7 +408,7 @@ VI.43 Beschleunigte kantonale Beurteilungen20
 bezeichneten Beurteilungen kantonaler Stellen gilt eine abgekürzte BehandlungsBehandlungsfrist von 30 Tagen auch für Vorhaben, die keiner Bewil- frist
 ligung der örtlichen Baubehörde bedürfen oder im ordentlichen Verfahren behandelt werden.
 
-1. 1. 21 - 111
+1. 7. 21 - 113
 
 9
 
@@ -481,7 +486,7 @@ halten.
 2 Das örtliche Bauamt zieht die weiteren Stellen, die Bewilligungen
 zu erteilen hatten, auf ihr Verlangen zu den sie betreffenden Kontrollen bei.
 
-1. 1. 21 - 111
+1. 7. 21 - 113
 
 11
 
@@ -507,9 +512,9 @@ kantonalen Mehranforderungen gemäss § 5 Abs. 1 der Verordnung
 
 OS 54, 435.
 LS 700.1.
-3 LS 700.2.
-4 LS 700.21.
-5 LS 700.22.
+3 LS 700.21.
+4 LS 700.22.
+5 LS 700.5.
 6 LS 704.13.
 7 LS 711.11.
 8 LS 730.1.
@@ -578,7 +583,7 @@ Kraft seit 1. November 2015 (ABl 2015-09-25).
 Kraft seit 1. Juli 2016 (OS 71, 177; ABl 2016-03-18).
 21
 
-1. 1. 21 - 111
+1. 7. 21 - 113
 
 13
 
@@ -602,6 +607,8 @@ Kraft seit 1. Februar 2020.
 51 Aufgehoben durch RRB vom 20. November 2019 (OS 75, 27; ABl 2019-1129). In Kraft seit 1. Februar 2020.
 52 Fassung gemäss RRB vom 2. Dezember 2020 (OS 75, 653; ABl 2020-12-11). In
 Kraft seit 1. Januar 2021.
+53 Eingefügt durch RRB vom 3. Februar 2021 (OS 76, 161; ABl 2021-02-12). In
+Kraft seit 1. Juli 2021.
 
 14
 
@@ -644,7 +651,7 @@ Spalte 5:
 30 Tagen gemäss § 19 BVV gilt, soweit nicht die Behandlung innert der für das ordentliche Verfahren geltenden Fristen angeordnet wird.
 b. Weitere Prüfungen und Bewilligungen aufgrund der Spezialgesetzgebung des Bundes und des Kantons bleiben vorbehalten.
 
-1. 1. 21 - 111
+1. 7. 21 - 113
 
 15
 
@@ -749,7 +756,7 @@ einer überkommunalen Schutzanordnung
 
 1.433
 
-1. 1. 21 - 111
+1. 7. 21 - 113
 
 Zum Entscheid
 zuständige Stelle
@@ -949,7 +956,7 @@ Bodenauftrag, Bodenabtrag oder Bodenverbrauch
 1.8.1 auf mehr als 500 m2 Fläche
 1.8.2
 
-1. 1. 21 - 111
+1. 7. 21 - 113
 
 2
 
@@ -1206,11 +1213,11 @@ mit einer Feuerungswärmeleistung über 70 kW
 und Anlagen für das Verbrennen von Abfällen
 (ausserhalb der Städte Zürich und Winterthur)
 bezüglich ihrer Übereinstimmung mit den Vorschriften über die Luftreinhaltung und bezüglich
-§ 30 a Abs. 2 und § 48 BBV I4
+§ 30 a Abs. 2 und § 48 BBV I3
 4.333 Landwirtschaftliche Tierhaltung (ausserhalb der
 Städte Zürich und Winterthur)
 
-1. 1. 21 - 111
+1. 7. 21 - 113
 
 §
 19
@@ -1246,6 +1253,9 @@ Stelle
 Zum Entscheid
 zuständige Stelle
 
+§
+8
+
 AWA
 (Fachstelle)
 
@@ -1258,8 +1268,34 @@ AWEL
 
 AWA
 
-§
-8
+AWEL
+(Fachstelle)
+AWEL
+(Fachstelle)
+AWEL
+(Fachstelle)
+
+AWEL
+
+AWEL
+
+*
+
+AWEL
+(Fachstelle)
+AWEL
+(Fachstelle)
+AWEL
+(Fachstelle)
+AFM52
+
+AWEL/
+Baudirektion
+AWEL/
+Baudirektion
+AWEL
+
+*
 
 §
 19
@@ -1319,35 +1355,6 @@ Anlagen, die nicht dem Generellen Wasserversorgungsprojekt entsprechen
 AWEL
 
 AWEL
-(Fachstelle)
-AWEL
-(Fachstelle)
-AWEL
-(Fachstelle)
-
-AWEL
-
-AWEL
-
-*
-
-AWEL
-(Fachstelle)
-AWEL
-(Fachstelle)
-AWEL
-(Fachstelle)
-AFM52
-
-AWEL/
-Baudirektion
-AWEL/
-Baudirektion
-AWEL
-
-*
-
-AWEL
 
 *
 
@@ -1397,6 +1404,13 @@ für Flugplätze
 von untergeordneter Bedeutung ausserhalb
 von Flugplätzen nach Aussenlandeverordnung
 vom 14. Mai 201412
+5.1353 Bauvorhaben, die in einem Gebiet mit Pflicht zum
+Bahntransport von Aushub und Gesteinskörnung
+gemäss § 3 der Verordnung über den Bahntransport
+von Aushub und Gesteinskörnung vom 3. Februar
+20215 liegen und bei denen die Menge des gesamthaft
+anfallenden Aushubs 25 000 Festkubikmeter
+übersteigt.
 
 AFM52
 
@@ -1408,7 +1422,12 @@ AFM52
 AFM52/
 (BAZL)
 
-1. 1. 21 - 111
+AWEL
+(Fachstelle)
+
+AWEL
+
+1. 7. 21 - 113
 
 23
 
