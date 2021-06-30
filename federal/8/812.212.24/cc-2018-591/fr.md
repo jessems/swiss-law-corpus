@@ -5,22 +5,22 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/591"
 title: "Ordonnance du 7 septembre 2018 de l'Institut suisse des produits thérapeutiques sur l'autorisation simplifiée et la procédure de déclaration des médicaments complémentaires et des phytomédicaments (Ordonnance sur les médicaments complémentaires et les phytomédicaments, OAMédcophy)"
 short: "OAMédcophy"
 lang: "fr"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/591/20190101/fr/xml/fedlex-data-admin-ch-eli-cc-2018-591-20190101-fr-xml-1.xml"
+version: "2021-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/591/20210701/fr/xml/fedlex-data-admin-ch-eli-cc-2018-591-20210701-fr-xml-6.xml"
 format: "akn"
 ---
 
-812.212.24812.212.24
+812.212.24
 
 Ordonnance<br>de l’Institut suisse des produits thérapeutiques sur l’autorisation simplifiée et la procédure de déclaration des médicaments complémentaires et des phytomédicaments
 
 (Ordonnance sur les médicaments complémentaires <br>et les phytomédicaments, OAMédcophy)
 
-du 7 septembre 2018 (Etat le 1<sup>er</sup> janvier 2019)
+du 7 septembre 2018 (Etat le 1<sup>er</sup> juillet 2021)
 
 Le Conseil de l’Institut suisse des produits thérapeutiques (Conseil de l’institut),
 
-vu les art. 11, al. 4, 14, al. 1, let. a<sup>bis</sup> à c<sup>bis</sup>, 15, al. 2, et 72*a*, al. 1, let. k, <br>de la loi du 15 décembre 2000 sur les produits thérapeutiques (LPTh)[^1],<br>en exécution de la loi fédérale du 6 octobre 1995<br>sur les entraves techniques au commerce[^2],
+vu les art. 11, al. 4, 14, al. 1, let. a<sup>bis</sup> à c<sup>bis</sup>, 15, al. 2, et 72*a*, al. 1, let. k, <br>de la loi du 15 décembre 2000 sur les produits thérapeutiques (LPTh)[^1],<br>en exécution de la loi fédérale du 6 octobre 1995 sur les entraves techniques <br>au commerce[^2],
 
 arrête:
 
@@ -71,7 +71,7 @@ Au sens du chap. 2 de la présente ordonnance, on entend par:
 
 - a. *substances végétales:* plantes, parties de plantes, algues, champignons, lichens entiers, hachés ou coupés, utilisés en l’état, sous forme desséchée ou fraîche, et leurs exsudats n’ayant pas subi de traitements spécifiques;
 - b. *préparations à base de plantes:* préparations obtenues par traitement de substances végétales tel que l’extraction, la distillation, l’expression, le fractionnement, la purification, la concentration ou la fermentation; elles comprennent les substances végétales concassées ou pulvérisées, les teintures, les extraits, les huiles essentielles, les jus pressés et les exsudats traités de substances végétales;
-- c. *«**phytomédicaments à l’usage bien établi»:* phytomédicaments faisant l’objet d’un usage médical en tant que médicament pour l’indication et l’usage revendiqués depuis au moins dix ans dans au moins un pays de l’UE ou de l’AELE et à propos duquel on dispose d’une documentation bibliographique suffisante;
+- c. *«phytomédicaments à l’usage bien établi»:* phytomédicaments faisant l’objet d’un usage médical en tant que médicament pour l’indication et l’usage revendiqués depuis au moins dix ans dans au moins un pays de l’UE ou de l’AELE et à propos duquel on dispose d’une documentation bibliographique suffisante;
 - d. *phytomédicaments d’usage traditionnel:* phytomédicaments utilisés à des fins médicales depuis au moins 30 ans, dont au moins quinze ans dans un pays de l’UE ou de l’AELE.
 
 <sup>3</sup>
@@ -319,7 +319,7 @@ Une demande d’autorisation simplifiée doit être déposée auprès de Swissme
 
 <sup>3</sup> Swissmedic peut exiger que lui soit remis l’ensemble des documents énumérés à l’annexe 2 s’il le juge nécessaire pour des raisons de qualité et de sécurité.
 
-###### Art. 26 Etiquetage et information sur le médicament
+###### Art. 26 Étiquetage et information sur le médicament
 
 <sup>1</sup> L’étiquetage et l’information destinée aux patients de médicaments au sens des art. 24 et 25, al. 2, doivent contenir les données énoncées à l’annexe 2. Il est possible de renoncer à une information sur le médicament destinée aux professionnels (information professionnelle). Swissmedic peut toutefois exiger une information professionnelle dans des cas dûment justifiés.
 
@@ -393,7 +393,7 @@ Pour qu’une substance figure dans la liste SAT selon l’annexe 10, il convien
 - a. qu’une monographie de pharmacopée officielle sur la qualité de la substance est disponible dans une langue officielle ou en anglais, qu’elle remplit les exigences de la Pharmacopée et inclut notamment les contrôles requis pour garantir l’identité, la pureté et, si nécessaire, la teneur en composants pertinents, ou
 - b. qu’une monographie approuvée et publiée par Swissmedic est disponible.
 
-###### Art. 33 Etiquetage des médicaments asiatiques sans indication
+###### Art. 33 Étiquetage des médicaments asiatiques sans indication
 
 <sup>1</sup> L’étiquetage des médicaments asiatiques sans indication doit présenter les données énoncées à l’annexe 1*b* OEMéd[^15].
 
@@ -422,7 +422,7 @@ Pour définir le champ d’application du médicament, il convient de tenir comp
 
 <sup>4</sup> Swissmedic décide quels documents sont acceptés parmi ceux présentés pour l’autorisation.
 
-###### Art. 36 Etiquetage
+###### Art. 36 Étiquetage
 
 <sup>1</sup> L’étiquetage de médicaments au sens de l’art. 35 doit présenter les données énoncées à l’annexe 1 OEMéd[^17] dans la mesure où elles sont applicables.
 
@@ -533,8 +533,6 @@ L’étiquetage des bonbons et pastilles pour la gorge et contre la toux doit pr
 <sup>1</sup> L’ordonnance du 22 juin 2006 sur les médicaments complémentaires et les phytomédicaments[^23] est abrogée.
 
 <sup>2</sup> …[^24]
-
-- [tab]
 
 ###### Art. 48 Entrée en vigueur
 
