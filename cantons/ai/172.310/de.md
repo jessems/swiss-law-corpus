@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "172.310"
 title: "Personalverordnung"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/199311/de"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/207295/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/824"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Appenzell Innerrhoden
 
 Personalverordnung *
 (PeV)
-vom 30. November 1998 (Stand 1. Januar 2021)
+vom 30. November 1998 (Stand 1. Juli 2021)
 Der Grosse Rat des Kantons Appenzell I.Rh.,
 gestützt auf Art. 29 Abs. 1 der Kantonsverfassung vom 24. Wintermonat
 1872, *
@@ -550,6 +550,25 @@ Beeinträchtigung notwendig ist, Anspruch auf einen bezahlten Urlaub,
 höchstens aber drei Tage pro Ereignis und zehn Tage pro Jahr.
 1
 
+Mitarbeitende, deren Kind wegen Krankheit oder Unfall gesundheitlich
+schwer beeinträchtigt ist und deshalb Anspruch auf eine Betreuungsentschädigung gemäss dem Erwerbsersatzgesetz des Bundes haben, haben
+Anspruch auf einen bezahlten Betreuungsurlaub von höchstens 14 Wochen. *
+2
+
+Art. 31b(1) *
+
+Betreuungsurlaub
+
+Mitarbeitende haben für die Zeit, die zur Betreuung eines Familienmitglieds, der Lebenspartnerin oder des Lebenspartners mit gesundheitlicher
+Beeinträchtigung notwendig ist, Anspruch auf einen bezahlten Urlaub,
+höchstens aber drei Tage pro Ereignis und zehn Tage pro Jahr.
+1
+
+Mitarbeitende, deren Kind wegen Krankheit oder Unfall gesundheitlich
+schwer beeinträchtigt ist und die deshalb Anspruch auf eine Betreuungsentschädigung gemäss dem Erwerbsersatzgesetz des Bundes haben, haben
+Anspruch auf einen bezahlten Betreuungsurlaub von höchstens 14 Wochen.
+2
+
 Art. 32
 
 Lohnfortzahlung im Todesfall
@@ -563,6 +582,12 @@ vorhanden, wird für weitere zwei Monate die Rente der Pensionskasse auf
 die Höhe des bisherigen Lohnes ergänzt.
 2
 
+10
+
+Kanton Appenzell Innerrhoden
+
+172.310
+
 Von den Sozialversicherungen ausgerichtete Renten und Leistungen im
 Todesfall werden an die Lohnfortzahlung im Todesfall angerechnet, so dass
 den Angehörigen der Mitarbeitenden höchstens 100% des letzten Lohnes
@@ -573,12 +598,6 @@ Art. 32a * Treueprämie
 Mitarbeitende erhalten nach mindestens zehnjähriger Anstellung eine
 Treueprämie. Das Nähere regelt die Standeskommission.
 1
-
-10
-
-Kanton Appenzell Innerrhoden
-
-172.310
 
 VI. Weitere Ansprüche
 Art. 33 *
@@ -614,6 +633,12 @@ Die berufliche Vorsorge richtet sich nach den Bestimmungen über die
 kantonale Versicherungskasse.
 1
 
+11
+
+172.310
+
+Kanton Appenzell Innerrhoden
+
 VII. Die Beendigung
 Art. 36
 1
@@ -636,12 +661,8 @@ Vorzeitige Pensionierung
 Erreichen des Rücktrittsalters
 Tod
 
-11
-
-172.310
 Art. 37 *
 
-Kanton Appenzell Innerrhoden
 Pensionierung *
 
 Das Anstellungsverhältnis gilt mit Ablauf des Monats, in dem das AHVRentenalter erreicht wird, als aufgelöst. In Ausnahmefällen kann die Standeskommission das Anstellungsverhältnis verlängern.
@@ -679,6 +700,12 @@ längere Kündigungsfristen festlegen. *
 Nach Beendigung der Probezeit ist die Kündigung jeweils auf das Ende eines Monats auszusprechen.
 3
 
+12
+
+Kanton Appenzell Innerrhoden
+
+172.310
+
 VIII. Schlussbestimmungen *
 Art. 39 *
 
@@ -692,12 +719,6 @@ Für besondere Angestelltenkategorien kann sie von der Verordnung abweichendes R
 
 Sie kann diese Befugnisse teilweise oder ganz an öffentlich-rechtliche Anstalten oder Departemente übertragen.
 3
-
-12
-
-Kanton Appenzell Innerrhoden
-
-172.310
 
 Sie kann im Falle von Revisionen der Personalverordnung den Übergang
 regeln.
@@ -726,14 +747,18 @@ Art. 43 *
 
 …
 
+13
+
+172.310
 Art. 44
 
+Kanton Appenzell Innerrhoden
 Inkrafttreten
 
 Diese Verordnung tritt nach Annahme durch den Grossen Rat am 1. Januar 1999 in Kraft.
 1
 
-13
+14
 
 172.310
 
@@ -1060,11 +1085,12 @@ geändert
 
 -
 
-14
+15
 
 172.310
 
 Kanton Appenzell Innerrhoden
+
 Beschluss
 
 Inkrafttreten
@@ -1415,12 +1441,11 @@ geändert
 
 -
 
-15
+16
 
 172.310
 
 Kanton Appenzell Innerrhoden
-
 Beschluss
 
 Inkrafttreten
@@ -1473,6 +1498,26 @@ eingefügt
 
 08.02.2021
 
+01.07.2021
+
+Art. 31b Abs. 2
+
+eingefügt
+
+2021-2
+
+08.02.2021
+
+01.07.2021
+
+Art. 31b(1)
+
+eingefügt
+
+2021-2
+
+08.02.2021
+
 01.01.2021
 
 Art. 37
@@ -1501,7 +1546,7 @@ geändert
 
 2021-2
 
-16
+17
 
 172.310
 
@@ -1828,12 +1873,11 @@ geändert
 
 -
 
-17
+18
 
 172.310
 
 Kanton Appenzell Innerrhoden
-
 Element
 
 Beschluss
@@ -2024,6 +2068,26 @@ eingefügt
 
 2021-2
 
+Art. 31b Abs. 2
+
+08.02.2021
+
+01.07.2021
+
+eingefügt
+
+2021-2
+
+Art. 31b(1)
+
+08.02.2021
+
+01.07.2021
+
+eingefügt
+
+2021-2
+
 Art. 32 Abs. 1
 
 24.10.2016
@@ -2164,6 +2228,22 @@ aufgehoben
 
 -
 
+19
+
+172.310
+
+Kanton Appenzell Innerrhoden
+
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
 Art. 39
 
 24.10.2016
@@ -2183,21 +2263,6 @@ Titel IX.
 geändert
 
 -
-
-18
-
-172.310
-
-Kanton Appenzell Innerrhoden
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-cGS Publikation
 
 Titel IX.
 
@@ -2269,4 +2334,4 @@ aufgehoben
 
 -
 
-19
+20
