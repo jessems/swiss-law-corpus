@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "177.111"
 title: "Vollzugsverordnung zum Personalgesetz"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/208012/de"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/209848/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21707"
 format: "pdf"
 ---
@@ -38,7 +38,7 @@ Mitarbeiterbeurteilung.
 3 Das Obergericht und das Verwaltungsgericht erlassen für ihre
 Bereiche entsprechende Richtlinien.36
 
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 1
 
@@ -128,7 +128,7 @@ stellungsbehörde oder die von ihr bezeichnete Stelle.
 in geschlechtsneutraler Form. Sie enthält gegebenenfalls Hinweise auf
 die Eignung der Stelle für Teilzeitbeschäftigung und für den beruflichen Wiedereinstieg.
 
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 3
 
@@ -215,7 +215,7 @@ b. die Stelle aus organisatorischen oder wirtschaftlichen Gründen durch den
 Kanton42
 aufgehoben wird und eine andere, zumutbare Stelle nicht angeboten werden kann oder abgelehnt wird,
 
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 5
 
@@ -353,7 +353,7 @@ ab 60
 insbesondere Unterstützungspflichten der Angestellten, ihre Arbeitsmarktchancen, ihre finanziellen Verhältnisse und die Umstände des
 Stellenverlusts.
 
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 7
 
@@ -428,7 +428,7 @@ ist, bezahlt er angemessenen Ersatz der den Angestellten erwachsenden Kosten, we
 zur Rückerstattung der Kosten verpflichtet werden.
 4 Diese Bestimmungen sind auch nach der Beendigung des Arbeitsverhältnisses anwendbar.
 
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 9
 
@@ -511,7 +511,7 @@ insbesondere folgende Personendaten bearbeitet werden:
 a. Name, Adresse, Telefonnummer, Geburtsdatum und Zivilstand,
 b. Staatsangehörigkeit, Bürgerort und Niederlassungsstatus ausländischer Staatsangehöriger,
 
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 11
 
@@ -602,7 +602,7 @@ Funktionen der Rechtspflege.
 2 Das Personalamt ordnet die Funktionen den Funktionsbereichen
 
 zu.
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 13
 
@@ -697,7 +697,7 @@ letzten Sonntag ausgerichtet.
 3 Bei Eintritt am ersten Arbeitstag eines Monats wird der Lohn vom
 ersten Kalendertag dieses Monats an, bei Austritt am letzten Arbeitstag eines Monats bis zum letzten Kalendertag dieses Monats ausgerichtet.
 
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 15
 
@@ -793,7 +793,7 @@ Monate vor Fälligkeit erklären, ob die Auszahlung gewünscht wird.
 C. 13. Monatslohn
 § 50. Der 13. Monatslohn wird jeweils im Dezember ausgerichtet. Auszahlung
 
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 17
 
@@ -887,7 +887,7 @@ kommen durch Lohnkürzung oder durch Anrechnung der Taggelder Unfall
 unter die Mindesthöhe gemäss dem massgebenden Bundesrecht und
 dem kantonalen Einführungsrecht fällt.
 
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 19
 
@@ -982,7 +982,7 @@ an die Mittagsverpflegung, insbesondere an Lunch-Checks und die
 Vergünstigungen in Personalrestaurants.
 4 Wenn es im dienstlichen Interesse liegt, können Angestellte Drittpersonen einladen. Es werden die Gesamtkosten vergütet.
 
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 21
 
@@ -1088,7 +1088,7 @@ d. vom Beginn des Kalenderjahres an, in dem sie das
 60. Altersjahr vollenden
 32 Tage
 2 Der Anspruch nach Abs. 1 bestimmt sich nach dem jeweiligen Beschäftigungsgrad.
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 23
 
@@ -1191,7 +1191,7 @@ Hochzeit oder Eintragung der
 Partnerschaft eines eigenen Kindes,
 von Geschwistern, Vater oder Mutter
 
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 25
 
@@ -1335,7 +1335,7 @@ Sinne von Abs. 1 und 2 beschäftigt sind, berücksichtigen, soweit möglich, bei
 kursen werden pro Kalenderjahr höchstens 20 Arbeitstage Urlaub Tätigkeiten
 gewährt. Den Instruktorinnen und Instruktoren sowie für Einsätze in
 Ernstfällen wird die notwendige Zeit gewährt.
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 27
 
@@ -1421,19 +1421,19 @@ Wochen vor dem ärztlich bestimmten Niederkunftstermin beginnt.
 Muss die Angestellte ihre Tätigkeit wegen schwangerschaftsbedingter
 Beschwerden früher niederlegen, werden die letzten zwei Wochen der
 Abwesenheit vor der Niederkunft an den Mutterschaftsurlaub angerechnet.
-2 Beantragt die Angestellte den Aufschub der Mutterschaftsentschädigung wegen längeren Spitalaufenthalts des neugeborenen Kindes im
-Sinne von Art. 16 c Abs. 2 des Bundesgesetzes über den Erwerbsersatz
-für Dienstleistende und bei Mutterschaft, verschiebt sich der Beginn
-des bezahlten Mutterschaftsurlaubes entsprechend. Hat die Angestellte
-ihren Urlaub bereits zwei Wochen vor der Niederkunft angetreten oder
-war sie die letzten zwei Wochen vor der Niederkunft wegen schwangerschaftsbedingter Beschwerden abwesend, wird diese Zeit an den
-Mutterschaftsurlaub angerechnet.
+2 Bei einem Spitalaufenthalt des Neugeborenen verlängert sich der
+Mutterschaftsurlaub entsprechend der verlängerten Ausrichtung der
+Mutterschaftsentschädigung nach der Bundesgesetzgebung über den
+Erwerbsersatz. Hat die Angestellte ihren Urlaub bereits zwei Wochen
+vor der Niederkunft angetreten oder war sie die letzten zwei Wochen
+vor der Niederkunft wegen schwangerschaftsbedingter Beschwerden
+abwesend, wird diese Zeit an den Mutterschaftsurlaub angerechnet.53
 3 Nach dem Mutterschaftsurlaub kann der Beschäftigungsgrad auf
 Gesuch der Angestellten unter Wahrung des Urlaubsanspruches reduziert werden, soweit die dienstlichen Verhältnisse es zulassen.
 4 Der Mutter kann zusätzlich unbezahlter Urlaub gewährt werden.
 5 . . .52
 
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 29
 
@@ -1457,21 +1457,15 @@ Abs. 1 und 2 bezogen wird.
 4 Die nach den Bestimmungen über den Erwerbsersatz ausgerichtete Entschädigung steht im Umfang des bezahlten Vaterschaftsurlaubs
 der Staatskasse zu.
 
-Kündigungsschutz,
-besondere
+Besondere
 Verhältnisse
 
-§ 97. 1 Der Kanton42 darf das Arbeitsverhältnis während der
-Schwangerschaft von Angestellten und in den 16 Wochen nach der
-Niederkunft nicht kündigen. Die Kündigung während der Probezeit
-aus andern Gründen bleibt vorbehalten.
-2 Bei befristeten Arbeitsverhältnissen besteht der Anspruch auf
-Urlaub bis zum vereinbarten Austrittsdatum, sofern die Anstellungsbehörde nachweist, dass keine Fortsetzung des Arbeitsverhältnisses
-vorgesehen war.
-3 Für weitere Dienstaussetzungen gelten die Bestimmungen über
+§ 97.53 1 Bei befristeten Arbeitsverhältnissen besteht der Anspruch
+auf Urlaub bis zum vereinbarten Austrittsdatum, sofern die Anstellungsbehörde nachweist, dass keine Fortsetzung des Arbeitsverhältnisses vorgesehen war.
+2 Für weitere Dienstaussetzungen gelten die Bestimmungen über
 Krankheit. Ergänzend ist für den Schutz der Schwangeren und Mütter
 das Arbeitsgesetz sinngemäss anwendbar.
-4 Für besondere Verhältnisse im Einzelfall kann die Direktion im
+3 Für besondere Verhältnisse im Einzelfall kann die Direktion im
 Einvernehmen mit dem Personalamt oder das zuständige oberste kantonale Gericht eine angemessene Lösung treffen.
 
 Urlaub bei Begründung eines
@@ -1481,18 +1475,23 @@ PflegekindVerhältnisses
 Hinblick auf eine spätere Adoption wird § 96 sinngemäss angewendet.
 Die Direktion, das zuständige oberste kantonale Gericht oder das Notariatsinspektorat legen den Urlaub der Elternteile im Einzelfall fest.
 
+D. Krankheit und Unfall
+1. Allgemeine Bestimmungen
+Lohnfortzahlung
+
+§ 99. 1 Dienstaussetzungen wegen Krankheit und Unfalls im Sinne
+des Bundesgesetzes über die Unfallversicherung10 werden hinsichtlich
+der Lohnzahlung gleich behandelt.
+
 30
 
 Vollzugsverordnung zum Personalgesetz (VVO)
 
 177.111
 
-D. Krankheit und Unfall
-1. Allgemeine Bestimmungen
-§ 99. 1 Dienstaussetzungen wegen Krankheit und Unfalls im Sinne Lohndes Bundesgesetzes über die Unfallversicherung10 werden hinsichtlich fortzahlung
-der Lohnzahlung gleich behandelt.
 2 Bei ganzer oder teilweiser Arbeitsunfähigkeit wird der Lohn wie
 folgt ausgerichtet:20
+
 100%
 
 anschliessend 75%
@@ -1527,8 +1526,13 @@ Personaldienste weitere ärztliche Zeugnisse ein.
 4 . . .43
 § 100 a.42 1 Die kranken oder verunfallten Angestellten und die Case
 Vorgesetzten oder die Personaldienste halten regelmässigen Kontakt. Management
-
-1. 7. 21 - 113
+2 Die Vorgesetzten oder die Personaldienste prüfen ein Case Management, wenn die volle oder teilweise Dienstaussetzung oder die
+Leistungseinbusse voraussichtlich länger als zwei Monate dauert.
+3 Kein Case Management wird durchgeführt, wenn
+a. Mitarbeitende ihre Hauptbeschäftigung bei einem oder mehreren
+anderen Arbeitgebern ausüben oder
+b. die Lohnfortzahlung eingestellt wurde.
+1. 1. 22 - 115
 
 31
 
@@ -1536,12 +1540,6 @@ Vorgesetzten oder die Personaldienste halten regelmässigen Kontakt. Management
 
 Vollzugsverordnung zum Personalgesetz (VVO)
 
-2 Die Vorgesetzten oder die Personaldienste prüfen ein Case Management, wenn die volle oder teilweise Dienstaussetzung oder die
-Leistungseinbusse voraussichtlich länger als zwei Monate dauert.
-3 Kein Case Management wird durchgeführt, wenn
-a. Mitarbeitende ihre Hauptbeschäftigung bei einem oder mehreren
-anderen Arbeitgebern ausüben oder
-b. die Lohnfortzahlung eingestellt wurde.
 4 Lediglich in begründeten Ausnahmefällen wird ein Case Management durchgeführt, wenn
 a. Mitarbeitende kurz vor dem Erreichen der Altersgrenze stehen,
 b. der kumulierte Beschäftigungsgrad beim Kanton kleiner als 25%
@@ -1579,15 +1577,17 @@ bis anderthalb Jahre vor der neuen Dienstaussetzung zurück.
 arbeitsunfähig, wird ihnen der volle Lohn während längstens drei Monaten weiter ausgerichtet. Vorbehalten bleibt die Anrechnung allfälliger
 Taggelder.20
 
+Unfallversicherung
+
+§ 102. 1 Die Versicherungsverträge für die obligatorische Unfallversicherung der nicht bei der SUVA versicherten Angestellten werden von der Finanzdirektion abgeschlossen.
+2 Der Kanton42 übernimmt die Hälfte der Prämien für die Nichtberufsunfallversicherung.
+
 32
 
 Vollzugsverordnung zum Personalgesetz (VVO)
 
 177.111
 
-§ 102. 1 Die Versicherungsverträge für die obligatorische Unfall- Unfallversicherung der nicht bei der SUVA versicherten Angestellten wer- versicherung
-den von der Finanzdirektion abgeschlossen.
-2 Der Kanton42 übernimmt die Hälfte der Prämien für die Nichtberufsunfallversicherung.
 3 Die Finanzdirektion regelt mit einem Kollektiv-Versicherungsvertrag zusätzliche Leistungen zum Obligatorium. Der Beitritt zu dieser Versicherung ist freiwillig. Die Prämien werden von den Angestellten getragen.
 4 Die Betreuung der Unfallversicherung, insbesondere der Verkehr
 mit dem Versicherungsträger, die Koordination mit den Direktionen
@@ -1605,28 +1605,26 @@ informieren sie schriftlich über die notwendige Meldung an ihren
 Krankenversicherer.
 8 Die Ämter und Gerichte sorgen für die korrekte Meldung der
 Unfälle und die Weiterleitung des Unfallscheins an die Versicherungsträger.
-a.
-
-b.
-
-c.
-d.
 
 § 103.42 1 Die Lohnfortzahlung kann gekürzt werden, wenn
 Kürzung
-Lohndie Arbeitsunfähigkeit ganz oder teilweise auf Krankheiten oder der
+Lohna. die Arbeitsunfähigkeit ganz oder teilweise auf Krankheiten oder der
 fortzahlung
 Unfallfolgen zurückgeht, die beim Diensteintritt bereits bestanden
 haben,
-der Unfall oder eine Krankheit von der betroffenen Person absichtlich oder grobfahrlässig herbeigeführt worden oder die Folge einer
+b. der Unfall oder eine Krankheit von der betroffenen Person absichtlich oder grobfahrlässig herbeigeführt worden oder die Folge einer
 ausserberuflich bewusst eingegangenen, besonderen Gefährdung
 ist,
-ärztliche Zeugnisse nicht oder nicht rechtzeitig im Sinne von § 100
+c. ärztliche Zeugnisse nicht oder nicht rechtzeitig im Sinne von § 100
 eingereicht werden,
-die oder der Angestellte die zumutbare Mitwirkung im Rahmen
+d. die oder der Angestellte die zumutbare Mitwirkung im Rahmen
 eines Case Managements gemäss § 100 a verweigert,
+e. die Durchführung einer vertrauensärztlichen Untersuchung verweigert oder verzögert wird.
+2 In solchen Fällen setzt die Direktion im Einvernehmen mit dem
+Personalamt oder das zuständige oberste kantonale Gericht die Höhe
+der Lohnfortzahlung fest.
 
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 33
 
@@ -1634,13 +1632,10 @@ eines Case Managements gemäss § 100 a verweigert,
 
 Vollzugsverordnung zum Personalgesetz (VVO)
 
-e. die Durchführung einer vertrauensärztlichen Untersuchung verweigert oder verzögert wird.
-2 In solchen Fällen setzt die Direktion im Einvernehmen mit dem
-Personalamt oder das zuständige oberste kantonale Gericht die Höhe
-der Lohnfortzahlung fest.
 3 Bei Nichtberufsunfällen, die wegen groben Selbstverschuldens
 oder durch Eingehen einer besonderen Gefährdung eingetreten sind,
 wird die Höhe der Lohnfortzahlung in der Regel im gleichen Verhältnis wie das Taggeld der obligatorischen Unfallversicherung gekürzt.
+
 Anrechnung
 a. Taggelder
 
@@ -1677,13 +1672,13 @@ werden.
 Gesundheitskontrolle
 
 § 107. 1 Die Direktionen können für Angestellte, die eine gesundheitsgefährdende Tätigkeit ausüben, regelmässige Gesundheitskontrollen sowie Austrittsuntersuchungen anordnen.
+2 Angestellten, die sich solchen Kontrollen nicht unterziehen, können die bei Krankheit vorgesehenen Leistungen verweigert werden.
+
 34
 
 Vollzugsverordnung zum Personalgesetz (VVO)
 
 177.111
-
-2 Angestellten, die sich solchen Kontrollen nicht unterziehen, können die bei Krankheit vorgesehenen Leistungen verweigert werden.
 
 2. Besondere Bestimmungen für Berufsunfall und Berufskrankheit
 § 108. 1 Bei Arbeitsunfähigkeit wegen Berufsunfalls und Berufs- Grundsätze
@@ -1714,19 +1709,18 @@ Vorsorgeeinrichtung wird der Lohn auch für die beiden darauf folgenden Monate w
 bis zum Zeitpunkt der vorgesehenen Beendigung.
 2 Für die Bemessung ist der volle Lohn, unabhängig von einer
 vorausgegangenen Kürzung massgebend.
+3 Weitergehende Leistungen für Hinterbliebene von Angestellten,
+die nicht der Vorsorgeeinrichtung angehörten, sowie in anderen Sonderfällen werden im Einzelfall von der Direktion im Einvernehmen mit
+dem Personalamt und vom zuständigen obersten kantonalen Gericht
+festgelegt.
 
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 35
 
 177.111
 
 Vollzugsverordnung zum Personalgesetz (VVO)
-
-3 Weitergehende Leistungen für Hinterbliebene von Angestellten,
-die nicht der Vorsorgeeinrichtung angehörten, sowie in anderen Sonderfällen werden im Einzelfall von der Direktion im Einvernehmen mit
-dem Personalamt und vom zuständigen obersten kantonalen Gericht
-festgelegt.
 
 F. Militär-, Schutz- und Zivildienst
 Obligatorischer
@@ -1772,6 +1766,7 @@ niedriger als die Entschädigung, wird der Betrag der Entschädigung
 ausbezahlt.
 2 Die Angestellten übergeben dem zuständigen Personaldienst die
 zur Geltendmachung des Erwerbsersatzes und von Unterstützungszulagen für Angehörige erforderlichen Unterlagen.
+
 36
 
 Vollzugsverordnung zum Personalgesetz (VVO)
@@ -1810,7 +1805,7 @@ festgesetzt.
 Sonntage fallen, werden nicht nachgewährt. Die gleiche Regelung gilt
 sinngemäss für Ämter, in denen am Samstag oder Sonntag voll oder
 teilweise gearbeitet wird.
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 37
 
@@ -1906,7 +1901,7 @@ werden.
 3 Ist eine Kompensation innerhalb eines Monats aus betrieblichen
 Gründen möglich, gilt Arbeitsleistung gemäss Abs. 1 und 2 nicht als
 Überzeit.
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 39
 
@@ -1998,7 +1993,7 @@ unfreiwilligen Arbeitsverhinderungen zusammen mit dem Lohn weiter ausgerichtet.
 § 133. 1 Die Direktionen, die obersten kantonalen Gerichte, die Pikettdienst
 dazu ermächtigten Ämter, Gerichte und das Notariatsinspektorat können bei besondern dienstlichen Verhältnissen für Angestellte Pikettdienst anordnen.
 
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 41
 
@@ -2082,7 +2077,7 @@ Arbeitszeugnis
 2 Arbeitszeugnisse werden spätestens auf den Zeitpunkt des Austrittes für die jeweils direkt unterstellten Angestellten durch die Vorsteherin oder den Vorsteher einer Direktion oder eines Amtes ausgestellt.
 3 Im Übrigen bestimmen die Direktionen oder die von ihnen ermächtigten Ämter die Zuständigkeiten. Mit dem Ausstellen von Arbeitszeugnissen können insbesondere die Personaldienste beauftragt werden.
 4 Für das Personal der Rechtspflege bestimmen die obersten kantonalen Gerichte die Zuständigkeiten.
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 43
 
@@ -2163,7 +2158,7 @@ jederzeit angeordnet werden:
 a. zur Prüfung der Arbeitsfähigkeit oder
 b. zur Durchführung eines Case Managements.
 
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 45
 
@@ -2252,7 +2247,7 @@ h. sorgt für die angemessene Information und Instruktion der Dienststellen und 
 leistet Öffentlichkeitsarbeit,
 a.
 
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 47
 
@@ -2338,7 +2333,7 @@ Bei Akkordarbeit darf die Arbeitszeit 50 Stunden in der Woche und
 § 157.20 Die wöchentliche Arbeitszeit der landwirtschaftlichen Landwirtschaftliche Angestellte
 Angestellten beträgt im Jahresdurchschnitt höchstens 48 Stunden.
 
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 49
 
@@ -2435,7 +2430,7 @@ Personalgesetz2 und die massgebenden Verordnungen oder eine gleich- Gesetz und
 wertige Übersicht bei Beginn des Arbeitsverhältnisses und informie- Verordnungen
 ren über Änderungen.
 
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 51
 
@@ -2535,7 +2530,7 @@ LS 177.10.
 2005.
 2
 
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 53
 
@@ -2622,8 +2617,10 @@ Kraft seit 1. Januar 2021.
 Kraft seit 1. Januar 2021.
 52 Aufgehoben durch RRB vom 31. März 2021 (OS 76, 165; ABl 2021-04-09). In
 Kraft seit 1. Januar 2021.
+53 Fassung gemäss RRB vom 1. September 2021 (OS 76, 354; ABl 2021-09-10). In
+Kraft seit 1. Juli 2021.
 
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 55
 
@@ -2712,7 +2709,7 @@ Verwaltungsangestellte/r
 Waldarbeiter/in
 Weibel/in
 
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 57
 
@@ -2812,7 +2809,7 @@ Portier mbA
 Strassenwärter/in mbA
 Technische/r Assistent/in
 Therapieassistent/in
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 59
 
@@ -2911,7 +2908,7 @@ Diplomierte/r Pflegefachfrau/-mann Diplomniveau I mbA
 Dokumentalist/in mbA
 Fachfrau/-mann für medizinisch-technische Radiologie HF
 Fachfrau/-mann Operationstechnik HF
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 61
 
@@ -3011,7 +3008,7 @@ Assistenzstaatsanwalt/-anwältin
 Ausbildner/in
 Berufsberater/in
 Bewegungs- und Tanztherapeut/in HF mbA
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 63
 
@@ -3113,7 +3110,7 @@ Leiter/in Operationstechnik
 Leiter/in Therapie
 Logopäde/-pädin
 Notariatsassistent/in
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 65
 
@@ -3213,7 +3210,7 @@ Controller/in
 Feldweibel mbA des Polizeikorps
 Gefängnisverwalter/in
 Gerichtsschreiber/in an einem Bezirksgericht
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 67
 
@@ -3313,7 +3310,7 @@ Controller/in mbA
 Gerichtsschreiber/in mbA an einem obersten kantonalen Gericht
 Gerichtsschreiber/in mbA an einem Rekursgericht
 Habilitierte/r Oberassistent/in
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 69
 
@@ -3412,7 +3409,7 @@ Amtschef/in
 Bezirksrichter/in
 Chef/in Fach- und Rechtsdienst
 Chefrevisor/in
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 71
 
@@ -3494,7 +3491,7 @@ Kommandant/in (Oberst) des Polizeikorps
 Leitende/r Oberstaatsanwalt/-anwältin
 Staatsschreiber/in
 
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 73
 
@@ -4075,7 +4072,7 @@ Beträge der Lohnklassen
 
 Vollzugsverordnung zum Personalgesetz (VVO)
 
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 177.111
 
