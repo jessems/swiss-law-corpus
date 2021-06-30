@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "831.01"
 title: "Règlement d'exécution de la loi sur l'action sociale"
 lang: "fr"
-version: "2017-11-01"
-source: "https://www.lexfind.ch/tolv/57131/fr"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/213405/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10816"
 format: "pdf"
 ---
@@ -18,12 +18,11 @@ Règlement d'exécution
 de la loi sur l'action sociale (RELASoc)1)
 
 Etat au
-er
-1 novembre 2017
+1er juillet 2021
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi fédérale sur la compétence en matière d'assistance des personnes
-dans le besoin (LAS), du 24 juin 19772);
+vu la loi fédérale sur la compétence en matière d'assistance des personnes dans
+le besoin (LAS), du 24 juin 19772);
 vu la loi sur l'action sociale (LASoc), du 25 juin 19963);
 arrête:
 
@@ -32,7 +31,7 @@ Organisation
 Section 1: Autorités cantonales
 Département
 
-Article premier4) Le Département de l'économie et de l'action sociale (ciaprès: le département) est chargé de l'application de la loi sur l'action sociale
+Article premier4) Le Département de l’emploi et de la cohésion sociale (ciaprès: le département) est chargé de l'application de la loi sur l'action sociale
 (LASoc), du 25 juin 1996, et de ses dispositions d'exécution.
 
 Service
@@ -42,48 +41,38 @@ d'exécution du département au sens de l'article 9 LASoc. Pour
 l'accomplissement de ses tâches, il dispose d'un office spécialisé.
 2
 
-Il est l'autorité compétente en matière d'aide sociale lorsque celle-ci incombe
-à l'Etat (art. 21 LASoc).
+Il est l'autorité compétente en matière d'aide sociale lorsque celle-ci incombe à
+l'Etat (art. 21 LASoc).
 3
 
-Il détermine les dépenses nettes de l'aide matérielle, les frais de personnel
-des services sociaux et le financement des programmes d'insertion soumis à la
+Il détermine les dépenses nettes de l'aide matérielle, les frais de personnel des
+services sociaux et le financement des programmes d'insertion soumis à la
 répartition (art. 61ss LASoc) et élabore le plan annuel de répartition entre l'Etat
 et les communes d'une part (art. 65 LASoc), entre les communes d'autre part
 (art. 66 et 67 LASoc).
-3bis
-
 Il établit et gère la facture sociale partagée entre l’Etat et les communes (art.
 12a LASoc).
+3bis
+
 4
 
 Il accomplit les autres tâches que lui confient la loi et le présent règlement,
 notamment en matière de remboursement des prestations d'aide matérielle
 (art. 48, lettre a, LASoc) et de contrat d'insertion.
-
 1)
 
-er
-
-Teneur selon A du 29 mai 2017 (FO 2017 N° 22) avec effet rétroactif au 1 janvier 2017
-o
-FO 1996 N 91
-2)
-RS 851.1
-3)
-RSN 831.0
-4)
-er
-Teneur selon A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006. La
+Teneur selon A du 29 mai 2017 (FO 2017 N° 22) avec effet rétroactif au 1 er janvier 2017
+FO 1996 No 91
+2) RS 851.1
+3) RSN 831.0
+4) Teneur selon A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1er janvier 2006. La
 désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013.
-5)
-er
-Teneur selon A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006 et
-er
-A du 29 mai 2017 (FO 2017 N° 22) avec effet rétroactif au 1 janvier 2017
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+immédiat.
+5) Teneur selon A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1er janvier 2006 et A
+du 29 mai 2017 (FO 2017 N° 22) avec effet rétroactif au 1 er janvier 2017
 
 1
 
@@ -105,14 +94,14 @@ fonctionnement et définissent les compétences respectives du service social et
 de la commission sociale ou du comité s'il y a un syndicat.
 2
 
-Celles qui se regroupent par le biais de syndicats intercommunaux
-s'organisent pour le surplus selon les articles 66ss de la loi sur les communes.
+Celles qui se regroupent par le biais de syndicats intercommunaux s'organisent
+pour le surplus selon les articles 66ss de la loi sur les communes.
 Service social
 a) organisation
 
-Art. 38) 1Les services sociaux communaux ou régionaux doivent être
-organisés de manière à garantir que les personnes dans le besoin bénéficient
-de l'aide sociale prévue par la loi.
+Art. 38) 1Les services sociaux communaux ou régionaux doivent être organisés
+de manière à garantir que les personnes dans le besoin bénéficient de l'aide
+sociale prévue par la loi.
 2
 
 Le service social doit englober un bassin de population de 8000 habitants au
@@ -120,8 +109,8 @@ moins.
 3
 
 Chaque service social dispose du personnel social qualifié nécessaire (art. 14
-LASoc), à raison de deux personnes au moins, et d'une structure
-administrative suffisante.
+LASoc), à raison de deux personnes au moins, et d'une structure administrative
+suffisante.
 4
 
 Est considérée comme qualifiée la personne qui est au bénéfice d'un diplôme
@@ -136,8 +125,8 @@ variation du nombre de dossiers, une différence de 20% en deçà ou au-delà de
 ces valeurs peut être acceptée par le service.
 6
 
-Est considérée comme suffisante une structure administrative correspondant
-à une dotation située entre 50 et 70% de postes administratifs par poste social
+Est considérée comme suffisante une structure administrative correspondant à
+une dotation située entre 50 et 70% de postes administratifs par poste social
 qualifié à plein temps.
 b) compétence
 
@@ -148,28 +137,19 @@ coordination des prestations sociale (LHaCoPS), du 23 février 200510) et les
 soumettent à l'autorité d'aide sociale pour décision.
 2
 
-Ils décident, en cas d'urgence et dans la mesure de leur compétence
-financière, de l'octroi d'une aide limitée et soumettent leur décision à l'autorité
-d'aide sociale pour ratification.
+Ils décident, en cas d'urgence et dans la mesure de leur compétence financière,
+de l'octroi d'une aide limitée et soumettent leur décision à l'autorité d'aide sociale
+pour ratification.
 
 6)
 
-er
-
-Introduit par A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006 et
+Introduit par A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 er janvier 2006 et
 modifié par A du 20 septembre 2017 (FO 2017 N° 38) avec effet immédiat
-7)
-Introduit par A du 20 septembre 2017 (FO 2017 N° 38) avec effet immédiat
-8)
-er
-Teneur selon A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
-9)
-er
-Introduit par A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006 et
-er
-modifié par A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1 janvier 2014
-10)
-RSN 831.4
+7) Introduit par A du 20 septembre 2017 (FO 2017 N° 38) avec effet immédiat
+8) Teneur selon A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 er janvier 2006
+9) Introduit par A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 er janvier 2006 et
+modifié par A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1 er janvier 2014
+10) RSN 831.4
 
 2
 
@@ -178,9 +158,8 @@ Section 3 : Coordination de l'action sociale
 Coordination interdépartementale
 
 Art. 4 La coordination interdépartementale est assurée par le service en
-collaboration avec un groupe de travail composé de représentants des
-services de l'administration cantonale concernés par la politique sociale de
-l'Etat.
+collaboration avec un groupe de travail composé de représentants des services
+de l'administration cantonale concernés par la politique sociale de l'Etat.
 
 Groupe de travail
 a) organisation
@@ -189,8 +168,8 @@ Art. 5 1Le groupe de travail est nommé par le Conseil d'Etat au début de
 chaque période administrative.
 2
 
-Il est présidé par le chef du service et son secrétariat est assuré par le
-service.
+Il est présidé par le chef du service et son secrétariat est assuré par le service.
+
 b) attributions
 
 Art. 611)
@@ -246,26 +225,22 @@ personnalité
 
 Art. 9 1La personne qui sollicite une aide a droit aux attentions et aux égards
 qui conviennent, dans le respect de sa dignité et de sa personnalité.
+2
 
+Toute autorité et tout fonctionnaire, chargés ou non de l'aide sociale, veilleront
+à n'exercer aucune contrainte sur une personne ou son représentant légal dans
+le libre choix de son lieu de résidence ou de travail, notamment en l'incitant à
 11)
 12)
 
-er
-
-Teneur selon A du 18 octobre 2017 (FO 2017 N° 42) avec effet au 1 novembre 2017
-er
-Teneur selon A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
+Teneur selon A du 18 octobre 2017 (FO 2017 N° 42) avec effet au 1 er novembre 2017
+Teneur selon A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1er janvier 2006
 
 3
 
 831.01
-2
-
-Toute autorité et tout fonctionnaire, chargés ou non de l'aide sociale, veilleront
-à n'exercer aucune contrainte sur une personne ou son représentant légal
-dans le libre choix de son lieu de résidence ou de travail, notamment en
-l'incitant à renoncer à s'établir ou en provoquant son départ par intimidation,
-promesses ou octroi de prestations.
+renoncer à s'établir ou en provoquant son départ par intimidation, promesses ou
+octroi de prestations.
 3
 
 Sont réservées les dispositions relatives au séjour et à l'établissement des
@@ -276,9 +251,9 @@ Contrat d'insertion
 Section 1: Projet et contrat13)
 Principe
 
-Art. 10 1L'autorité chargée de l'aide sociale propose la conclusion d'un
-contrat au bénéficiaire, lorsqu'un projet d'insertion correspond à ses besoins et
-à ses aptitudes.
+Art. 10 1L'autorité chargée de l'aide sociale propose la conclusion d'un contrat
+au bénéficiaire, lorsqu'un projet d'insertion correspond à ses besoins et à ses
+aptitudes.
 2
 
 Le bénéficiaire de l'aide sociale peut demander sa participation à un
@@ -293,10 +268,10 @@ Le projet d'insertion est défini en collaboration avec le bénéficiaire.
 
 Il tient compte de la situation personnelle et familiale du bénéficiaire, de sa
 formation professionnelle, de son âge et de son état de santé.
-3
-
 Il prend en considération, autant que possible, les vœux exprimés par le
 bénéficiaire.
+3
+
 Transmission à
 l'autorité
 
@@ -342,30 +317,25 @@ Le contrat est conclu pour une première période de trois mois.
 
 Il peut ensuite être prolongé jusqu'à une année, puis renouvelé selon les
 objectifs du projet.
+Révision
+
 13)
 
-er
-
-Abrogé par A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
-er
-Teneur selon A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
-15)
-er
-Teneur selon A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
+Abrogé par A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 er janvier 2006
+Teneur selon A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 er janvier 2006
+15) Teneur selon A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 er janvier 2006
 14)
 
 4
 
 831.01
-Révision
-
 Art. 16 1L'autorité d'aide sociale réexamine la situation avec le bénéficiaire au
 moins tous les trois mois.
 2
 
 S'il apparaît que le contrat ou certaines de ses clauses ne sont pas ou plus
-adaptés aux circonstances, les parties peuvent, d'un commun accord,
-procéder à leur révision.
+adaptés aux circonstances, les parties peuvent, d'un commun accord, procéder
+à leur révision.
 Devoir
 d'information
 
@@ -420,32 +390,15 @@ informe le service dans les soixante jours qui suivent sa décision.
 
 16)
 
-er
-
-Teneur selon A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
-er
-Abrogé par A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
-18)
-er
-Teneur selon A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
-19)
-er
-Abrogé par A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
-20)
-er
-Abrogé par A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
-21)
-er
-Abrogé par A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
-22)
-er
-Abrogé par A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
-23)
-er
-Abrogé par A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
-24)
-er
-Introduit par A du 29 mai 2017 (FO 2017 N° 22) avec effet rétroactif au 1 janvier 2017
+Teneur selon A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 er janvier 2006
+Abrogé par A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 er janvier 2006
+18) Teneur selon A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 er janvier 2006
+19) Abrogé par A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 er janvier 2006
+20) Abrogé par A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1er janvier 2006
+21) Abrogé par A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 er janvier 2006
+22) Abrogé par A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 er janvier 2006
+23) Abrogé par A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1er janvier 2006
+24) Introduit par A du 29 mai 2017 (FO 2017 N° 22) avec effet rétroactif au 1 er janvier 2017
 17)
 
 5
@@ -459,13 +412,13 @@ Décomptes
 périodiques
 
 Art. 24 1L'autorité d'aide sociale présente au service les décomptes de l'aide
-matérielle accordée dans les soixante jours qui suivent la fin de chaque
-trimestre lorsque toute ou partie de cette aide est remboursée par une autorité
-non neuchâteloise.
+matérielle accordée dans les soixante jours qui suivent la fin de chaque trimestre
+lorsque toute ou partie de cette aide est remboursée par une autorité non
+neuchâteloise.
 2
 
-Dans les autres cas, le décompte doit être présenté dans les soixante jours
-qui suivent la fin de chaque semestre.
+Dans les autres cas, le décompte doit être présenté dans les soixante jours qui
+suivent la fin de chaque semestre.
 
 Section 2: Frais de personnel25)
 Frais de personnel Art. 24a26)
@@ -494,8 +447,8 @@ Les postes ou parts de poste de fonctions dirigeantes ne sont pas pris en
 compte dans le calcul.
 4
 
-Les postes des personnes en formation ne sont pris en compte que pour la
-part du temps de travail effectivement consacrée à la gestion des dossiers.
+Les postes des personnes en formation ne sont pris en compte que pour la part
+du temps de travail effectivement consacrée à la gestion des dossiers.
 Répartition
 
 Art. 24c28) 1Fait l'objet de la répartition entre l'Etat et les communes la somme
@@ -504,8 +457,8 @@ dotation.
 2
 
 Pour le personnel social qualifié, le forfait annuel s'élève à 100.000 francs par
-poste à plein temps. Il est de 80.000 francs pour le personnel administratif et
-de 11.000 francs pour les apprenti-e-s.
+poste à plein temps. Il est de 80.000 francs pour le personnel administratif et de
+11.000 francs pour les apprenti-e-s.
 Modalités
 d'application
 
@@ -519,33 +472,22 @@ Il fixe les données statistiques qui doivent lui être transmises.
 Décompte frais de
 personnel
 
-Art. 25a30) 1Le service adresse aux autorités d’aide sociale en décembre le
-décompte global comprenant, pour l’année en cours, les frais de personnel des
-services sociaux de même que la répartition de ces charges (art. 64ss LASoc).
-
 25)
 
-er
-
-Introduit par A du 29 mai 2017 (FO 2017 N° 22) avec effet rétroactif au 1 janvier 2017
-er
-Introduit par A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
-27)
-er
-Introduit par A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
-28)
-er
-Introduit par A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006 et
-er
-modifié par A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1 janvier 2014
-29)
-er
-Teneur selon A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
+Introduit par A du 29 mai 2017 (FO 2017 N° 22) avec effet rétroactif au 1 er janvier 2017
+Introduit par A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1er janvier 2006
+27) Introduit par A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 er janvier 2006
+28) Introduit par A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 er janvier 2006 et
+modifié par A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1 er janvier 2014
+29) Teneur selon A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 er janvier 2006
 26)
 
 6
 
 831.01
+Art. 25a30) 1Le service adresse aux autorités d’aide sociale en décembre le
+décompte global comprenant, pour l’année en cours, les frais de personnel des
+services sociaux de même que la répartition de ces charges (art. 64ss LASoc).
 2
 
 Le décompte global comprend également le montant de l'ajustement calculé
@@ -573,13 +515,13 @@ a) aide sociale:
 - les charges d’aide matérielle selon la LASoc;
 - les prestations d’assistance selon l’ALAsi ainsi que les autres charges
 découlant de la législation fédérale sur l’asile;
+- les frais d’exécution selon la LPtra;
 b) lutte contre les abus:
-- charges découlant de la lutte contre les abus, notamment selon la
-LASoc, la LAF, la LRACE, la LILAMal et la LEmpl;
+- charges découlant de la lutte contre les abus, notamment selon la LASoc,
+la LAF, la LRACE, la LILAMal et la LEmpl;
 c) programmes d’insertion:
 - charges découlant des mesures d’insertion sociale, socio-professionnelle
-et professionnelle selon la LASoc, la LEmpl, la LCNIP et l’article 59d
-LACI;
+et professionnelle selon la LASoc, la LEmpl, la LCNIP et l’article 59d LACI;
 d) subsides pour l’assurance obligatoire des soins:
 - réduction des primes de l'assurance obligatoire des soins selon la
 LILAMal;
@@ -589,29 +531,21 @@ e) aides à la formation prévues par la LAF;
 f) avances de contributions d’entretien:
 - avances octroyées aux créanciers de contributions d’entretien selon la
 LRACE;
-g) participation du canton prévue par la LACI, selon l’article 92, alinéa 7bis;
-h) indemnités aux organismes du social ambulatoire privé:
 
 30)
 
-er
-
-Introduit par A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006 et
-er
-modifié par A du 29 mai 2017 (FO 2017 N° 22) avec effet rétroactif au 1 janvier 2017
-31)
-er
-Introduit par A du 29 mai 2017 (FO 2017 N° 22) avec effet rétroactif au 1 janvier 2017
-32)
-er
-Introduit par A du 29 mai 2017 (FO 2017 N° 22) avec effet rétroactif au 1 janvier 2017
-33)
-er
-Introduit par A du 29 mai 2017 (FO 2017 N° 22) avec effet rétroactif au 1 janvier 2017
+Introduit par A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 er janvier 2006 et
+modifié par A du 29 mai 2017 (FO 2017 N° 22) avec effet rétroactif au 1 er janvier 2017
+31) Introduit par A du 29 mai 2017 (FO 2017 N° 22) avec effet rétroactif au 1 er janvier 2017
+32) Introduit par A du 29 mai 2017 (FO 2017 N° 22) avec effet rétroactif au 1er janvier 2017
+33) Introduit par A du 29 mai 2017 (FO 2017 N° 22) avec effet rétroactif au 1 er janvier 2017 et
+modifié par A du 6 décembre 2021 (FO 2021 N° 49) avec effet rétroactif au 1 er juillet 2021
 
 7
 
 831.01
+g) participation du canton prévue par la LACI, selon l’article 92, alinéa 7bis;
+h) indemnités aux organismes du social ambulatoire privé:
 - indemnités versées aux organismes du social ambulatoire privé qui sont
 au bénéfice d’un contrat de prestations selon la LASoc. Toute inclusion
 étant soumise au préavis positif du Conseil de la facture sociale;
@@ -620,42 +554,42 @@ i) allocations familiales versées aux personnes sans activité lucrative:
 LILAFam et autres charges y relatives.
 Comptes
 
-Art. 25d34) 1La facturation aux communes de leurs parts à la facture sociale
-est établie par année civile, appelée année de référence.
+Art. 25d34) 1La facturation aux communes de leurs parts à la facture sociale est
+établie par année civile, appelée année de référence.
 2
 
-Les factures transmises aux communes portent sur le solde net des charges
-et revenus de chacun des domaines de la facture sociale.
-3
-
+Les factures transmises aux communes portent sur le solde net des charges et
+revenus de chacun des domaines de la facture sociale.
 Quatre factures sont transmises en cours d’année en mars, juin, septembre et
 décembre. Les montants de ces factures sont déterminés sur la base des
-dépenses effectives, du budget voté par le Grand Conseil et des prévisions
-des comptes de l’année de référence.
-4
+dépenses effectives, du budget voté par le Grand Conseil et des prévisions des
+comptes de l’année de référence.
+3
 
 Un bouclement provisoire de la facture sociale est établi en janvier de l’année
 qui suit l’année de référence sur la base des dépenses effectives au 31
 décembre et des actifs et passifs de régularisation. L’écart entre le bouclement
 provisoire et les montants déjà payés par les communes est régularisé au
 travers d’une cinquième facture adressée aux communes.
-5
+4
 
 Un bouclement définitif est établi au 31 mai de l’année qui suit l’année de
 référence sur la base des dépenses effectives de l’année de référence à cette
 date et d’une évaluation des dossiers encore en cours de traitement. L‘écart
 entre le bouclement définitif et les montants déjà payés par les communes est
 régularisé soit au travers d’une facturation soit par le remboursement du tropperçu.
+5
+
+La part de l’Etat aux charges d’aide matérielle avancées par les communes est
+versée parallèlement à l’envoi de chaque facture.
 6
 
-La part de l’Etat aux charges d’aide matérielle avancées par les communes
-est versée parallèlement à l’envoi de chaque facture.
 Communication
 aux communes
 
-Art. 25e35) 1Durant l’élaboration du budget et lors des bouclements
-provisoires et définitifs, les membres du Conseil de la facture sociale reçoivent
-une information sur les composantes de la facture sociale.
+Art. 25e35) 1Durant l’élaboration du budget et lors des bouclements provisoires
+et définitifs, les membres du Conseil de la facture sociale reçoivent une
+information sur les composantes de la facture sociale.
 2
 
 Le service communique chaque année aux communes les montants
@@ -667,40 +601,31 @@ Art. 25f36) Le Conseil de la facture sociale est consulté pour préavis, lors d
 toute modification significative relative aux programmes d’insertion ou aux
 indemnités aux organismes du social ambulatoire privé.
 
+34)
+
+Introduit par A du 29 mai 2017 (FO 2017 N° 22) avec effet rétroactif au 1er janvier 2017
+Introduit par A du 29 mai 2017 (FO 2017 N° 22) avec effet rétroactif au 1 er janvier 2017
+36) Introduit par A du 29 mai 2017 (FO 2017 N° 22) avec effet rétroactif au 1 er janvier 2017
+35)
+
+8
+
+831.01
 Section 4: Autres dispositions37)
 Cession des droits
 
 Art. 26 1Lorsqu'une aide matérielle est accordée à titre d'avance sur des
 prestations d'assurances sociales, l'autorité d'aide sociale introduit une
 demande de versement de rente en sa faveur.
-34)
-
-er
-
-Introduit par A du 29 mai 2017 (FO 2017 N° 22) avec effet rétroactif au 1 janvier 2017
-er
-Introduit par A du 29 mai 2017 (FO 2017 N° 22) avec effet rétroactif au 1 janvier 2017
-36)
-er
-Introduit par A du 29 mai 2017 (FO 2017 N° 22) avec effet rétroactif au 1 janvier 2017
-37)
-er
-Introduit par A du 29 mai 2017 (FO 2017 N° 22) avec effet rétroactif au 1 janvier 2017
-35)
-
-8
-
-831.01
 2
 
 Lorsque l'aide est accordée par suite d'un événement engageant la
-responsabilité d'un tiers, le bénéficiaire cède ses droits à l'autorité d'aide
-sociale, à concurrence des prestations reçues.
-
+responsabilité d'un tiers, le bénéficiaire cède ses droits à l'autorité d'aide sociale,
+à concurrence des prestations reçues.
 Intérêt
 
-Art. 2738) 1Lorsque l'aide matérielle a été obtenue indûment, l'intérêt de la
-dette à rembourser est calculé au taux de 5% l'an (art. 44 LASoc).
+Art. 2738) 1Lorsque l'aide matérielle a été obtenue indûment, l'intérêt de la dette
+à rembourser est calculé au taux de 5% l'an (art. 44 LASoc).
 2
 
 Abrogé.
@@ -714,8 +639,8 @@ CHAPITRE 5
 Conflits entre communes (art. 72 LASoc)
 Procédure
 
-Art. 29 1La commune qui s'estime lésée adresse au Conseil d'Etat une
-requête motivée.
+Art. 29 1La commune qui s'estime lésée adresse au Conseil d'Etat une requête
+motivée.
 2
 
 Le Conseil d'Etat transmet la requête aux autres communes concernées et
@@ -746,18 +671,14 @@ Le présent règlement entre en vigueur le 1er janvier 1997.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
+37)
+
+Introduit par A du 29 mai 2017 (FO 2017 N° 22) avec effet rétroactif au 1 er janvier 2017
+Teneur selon A du 11 janvier 2016 (FO 2016 N° 2) avec effet au 1er janvier 2016 (les effets de
+l'al. 2 cessent après le 31 décembre 2016), A temporaire du 1er février 2017 (FO 2017 N° 5)
+avec effet au 1er janvier 2017 et A du 29 mai 2017 (FO 2017 N° 22) avec effet rétroactif au 1 er
+janvier 2017
+39) FO 1993 N° 93
 38)
-
-er
-
-Teneur selon A du 11 janvier 2016 (FO 2016 N° 2) avec effet au 1 janvier 2016 (les effets
-er
-de l'al. 2 cessent après le 31 décembre 2016), A temporaire du 1 février 2017 (FO 2017 N°
-er
-5) avec effet au 1 janvier 2017 et A du 29 mai 2017 (FO 2017 N° 22) avec effet rétroactif au
-er
-1 janvier 2017
-39)
-FO 1993 N° 93
 
 9
