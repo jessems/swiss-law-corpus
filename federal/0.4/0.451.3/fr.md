@@ -4,8 +4,8 @@ sr: "0.451.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/329"
 title: "Convention du Conseil de l’Europe du 20 octobre 2000 sur le paysage"
 lang: "fr"
-version: "2013-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/329/20130601/fr/xml/fedlex-data-admin-ch-eli-cc-2013-329-20130601-fr-xml-1.xml"
+version: "2021-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/329/20210701/fr/xml/fedlex-data-admin-ch-eli-cc-2013-329-20210701-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,21 +15,21 @@ RO **2013** 1379; FF **2012** 7641
 
 Texte original
 
-Convention<br>européenne du paysage
+Convention du Conseil de l’Europe sur le paysage**[^1]**
 
 Conclue à Florence le 20 octobre 2000
 
-Approuvée par l’Assemblée fédérale le 28 septembre 2012[^1]
+Approuvée par l’Assemblée fédérale le 28 septembre 2012[^2]
 
 Instrument de ratification déposé par la Suisse le 22 février 2013
 
 Entrée en vigueur pour la Suisse le 1<sup>er</sup> juin 2013
 
-(Etat le 1<sup>er</sup> juin 2013)
+(Etat le 1<sup>er</sup> juillet 2021)
 
 *Préambule*
 
-Les Etats membres du Conseil de l’Europe, signataires de la présente Convention,
+Les États membres du Conseil de l’Europe, signataires de la présente Convention,
 
 considérant que le but du Conseil de l’Europe est de réaliser une union plus étroite entre ses membres, afin de sauvegarder et de promouvoir les idéaux et les principes qui sont leur patrimoine commun, et que ce but est poursuivi en particulier par la conclusion d’accords dans les domaines économique et social;
 
@@ -41,17 +41,21 @@ conscients que le paysage concourt à l’élaboration des cultures locales et q
 
 reconnaissant que le paysage est partout un élément important de la qualité de vie des populations: dans les milieux urbains et dans les campagnes, dans les territoires dégradés comme dans ceux de grande qualité, dans les espaces remarquables comme dans ceux du quotidien;
 
+conscients, de manière générale, de l’importance du paysage à l’échelle mondiale en tant que composante essentielle du cadre de vie des êtres humains;[^3]
+
 notant que les évolutions des techniques de productions agricole, sylvicole, industrielle et minière et des pratiques en matière d’aménagement du territoire, d’urbanisme, de transport, de réseaux, de tourisme et de loisirs, et, plus généralement, les changements économiques mondiaux continuent, dans beaucoup de cas, à accélérer la transformation des paysages;
 
 désirant répondre au souhait du public de jouir de paysages de qualité et de jouer un rôle actif dans leur transformation;
 
 persuadés que le paysage constitue un élément essentiel du bien-être individuel et social, et que sa protection, sa gestion et son aménagement impliquent des droits et des responsabilités pour chacun;
 
-ayant à l’esprit les textes juridiques existant au niveau international dans les domaines de la protection et de la gestion du patrimoine naturel et culturel, de l’aménagement du territoire, de l’autonomie locale et de la coopération transfrontalière, notamment la Convention relative à la conservation de la vie sauvage et du milieu naturel de l’Europe (Berne, 19 septembre 1979)[^2], la Convention pour la sauvegarde du patrimoine architectural de l’Europe (Grenade, 3 octobre 1985)[^3], la Convention européenne pour la protection du patrimoine archéologique (révisée) (La Valette, 16 janvier 1992)[^4], la Convention-cadre européenne sur la coopération transfrontalière des collectivités ou autorités territoriales (Madrid, 21 mai 1980)[^5] et ses protocoles additionnels, la Charte européenne de l’autonomie locale (Strasbourg, 15 octobre 1985)[^6], la Convention sur la diversité biologique (Rio, 5 juin 1992)[^7], la Convention concernant la protection du patrimoine mondial, culturel et naturel (Paris, 16 novembre 1972), et la Convention sur l’accès à l’information, la participation du public au processus décisionnel et l’accès à la justice en matière d’environnement (Aarhus, 25 juin 1998)[^8];
+ayant à l’esprit les textes juridiques existant au niveau international dans les domaines de la protection et de la gestion du patrimoine naturel et culturel, de l’aménagement du territoire, de l’autonomie locale et de la coopération transfrontalière, notamment la Convention relative à la conservation de la vie sauvage et du milieu naturel de l’Europe (Berne, 19 septembre 1979)[^4], la Convention pour la sauvegarde du patrimoine architectural de l’Europe (Grenade, 3 octobre 1985)[^5], la Convention européenne pour la protection du patrimoine archéologique (révisée) (La Valette, 16 janvier 1992)[^6], la Convention-cadre européenne sur la coopération transfrontalière des collectivités ou autorités territoriales (Madrid, 21 mai 1980)[^7] et ses protocoles additionnels, la Charte européenne de l’autonomie locale (Strasbourg, 15 octobre 1985)[^8], la Convention sur la diversité biologique (Rio, 5 juin 1992)[^9], la Convention concernant la protection du patrimoine mondial, culturel et naturel (Paris, 16 novembre 1972), et la Convention sur l’accès à l’information, la participation du public au processus décisionnel et l’accès à la justice en matière d’environnement (Aarhus, 25 juin 1998)[^10];
 
 reconnaissant que la qualité et la diversité des paysages européens constituent une ressource commune pour la protection, la gestion et l’aménagement de laquelle il convient de coopérer;
 
-souhaitant instituer un instrument nouveau consacré exclusivement à la protection, à la gestion et à l’aménagement de tous les paysages européens,
+souhaitant instituer un instrument nouveau consacré exclusivement à la protection, à la gestion et à l’aménagement de tous les paysages européens;
+
+souhaitant que les valeurs et principes énoncés par la Convention puissent également s’appliquer à des États non européens qui le souhaiteraient;[^11]
 
 sont convenus de ce qui suit:
 
@@ -72,9 +76,9 @@ Aux fins de la présente Convention:
 
 Sous réserve des dispositions de l’art. 15, la présente Convention s’applique à tout le territoire des Parties et porte sur les espaces naturels, ruraux, urbains et périurbains. Elle inclut les espaces terrestres, les eaux intérieures et maritimes. Elle concerne, tant les paysages pouvant être considérés comme remarquables, que les paysages du quotidien et les paysages dégradés.
 
-###### Art. 3 Objectifs
+###### Art. 3[^12] Objectifs
 
-La présente Convention a pour objet de promouvoir la protection, la gestion et l’aménagement des paysages, et d’organiser la coopération européenne dans ce domaine.
+La présente Convention a pour objet de promouvoir la protection, la gestion et l’aménagement des paysages, et d’organiser la coopération entre les Parties.
 
 # Chapitre II Mesures nationales
 
@@ -116,7 +120,7 @@ En mobilisant les acteurs concernés conformément à l’art. 5, let. c et en v
   - iii. à en suivre les transformations;
 - b. à qualifier les paysages identifiés en tenant compte des valeurs particulières qui leur sont attribuées par les acteurs et les populations concernés.
 
-<sup>2.</sup> Les travaux d’identification et de qualification seront guidés par des échanges d’expériences et de méthodologies, organisés entre les Parties à l’échelle européenne en application de l’art. 8.
+<sup>2.</sup> Les travaux d’identification et de qualification seront guidés par des échanges d’expériences et de méthodologies, organisés entre les Parties à l’échelle internationale en application de l’article 8.[^13]
 
 ### D. Objectifs de qualité paysagère
 
@@ -126,7 +130,7 @@ Chaque Partie s’engage à formuler des objectifs de qualité paysagère pour l
 
 Pour mettre en œuvre les politiques du paysage, chaque Partie s’engage à mettre en place des moyens d’intervention visant la protection, la gestion et/ou l’aménagement des paysages.
 
-# Chapitre III Coopération européenne
+# Chapitre III Coopération entre les Parties[^14]
 
 ###### Art. 7 Politiques et programmes internationaux
 
@@ -146,7 +150,7 @@ Les Parties s’engagent à encourager la coopération transfrontalière au nive
 
 ###### Art. 10 Suivi de la mise en œuvre de la Convention
 
-<sup>1.</sup> Les Comités d’experts compétents existants, établis en vertu de l’art. 17 du Statut du Conseil de l’Europe[^9], sont chargés par le Comité des Ministres du Conseil de l’Europe, du suivi de la mise en œuvre de la Convention.
+<sup>1.</sup> Les Comités d’experts compétents existants, établis en vertu de l’art. 17 du Statut du Conseil de l’Europe[^15], sont chargés par le Comité des Ministres du Conseil de l’Europe, du suivi de la mise en œuvre de la Convention.
 
 <sup>2.</sup> Après chacune des réunions des Comités d’experts, le Secrétaire Général du Conseil de l’Europe transmet un rapport sur les travaux et le fonctionnement de la Convention au Comité des Ministres.
 
@@ -154,7 +158,7 @@ Les Parties s’engagent à encourager la coopération transfrontalière au nive
 
 ###### Art. 11 Prix du paysage du Conseil de l’Europe
 
-<sup>1.</sup> Peuvent se voir attribuer le Prix du paysage du Conseil de l’Europe les collectivités locales et régionales et leurs groupements qui, dans le cadre de la politique de paysage d’une Partie à la présente Convention, ont mis en œuvre une politique ou des mesures visant la protection, la gestion et/ou l’aménagement durable de leurs paysages, faisant la preuve d’une efficacité durable et pouvant ainsi servir d’exemple aux autres collectivités territoriales européennes. La distinction pourra également être attribuée aux organisations non gouvernementales qui ont fait preuve d’une contribution particulièrement remarquable à la protection, à la gestion ou à l’aménagement du paysage.
+<sup>1.</sup> Peuvent se voir attribuer le Prix du paysage du Conseil de l’Europe les collectivités locales et régionales et leurs groupements qui, dans le cadre de la politique de paysage d’une Partie à la présente Convention, ont mis en œuvre une politique ou des mesures visant la protection, la gestion et/ou l’aménagement durable de leurs paysages, faisant la preuve d’une efficacité durable et pouvant ainsi servir d’exemple aux autres collectivités territoriales des Parties. La distinction pourra également être attribuée aux organisations non gouvernementales qui ont fait preuve d’une contribution particulièrement remarquable à la protection, à la gestion ou à l’aménagement du paysage.[^16]
 
 <sup>2.</sup> Les candidatures au Prix du paysage du Conseil de l’Europe seront transmises aux Comités d’experts visés à l’art. 10 par les Parties. Les collectivités locales et régionales transfrontalières et les regroupements de collectivités locales ou régionales concernés peuvent être candidats, à la condition qu’ils gèrent ensemble le paysage en question.
 
@@ -170,21 +174,21 @@ Les dispositions de la présente Convention ne portent pas atteinte aux disposit
 
 ###### Art. 13 Signature, ratification, entrée en vigueur
 
-<sup>1.</sup> La présente Convention est ouverte à la signature des Etats membres du Conseil de l’Europe. Elle sera soumise à ratification, acceptation ou approbation. Les instruments de ratification, d’acceptation ou d’approbation seront déposés près du Secrétaire Général du Conseil de l’Europe.
+<sup>1.</sup> La présente Convention est ouverte à la signature des États membres du Conseil de l’Europe. Elle sera soumise à ratification, acceptation ou approbation. Les instruments de ratification, d’acceptation ou d’approbation seront déposés près du Secrétaire Général du Conseil de l’Europe.
 
-<sup>2.</sup> La Convention entrera en vigueur le premier jour du mois qui suit l’expiration d’une période de trois mois après la date à laquelle dix Etats membres du Conseil de l’Europe auront exprimé leur consentement à être liés par la Convention conformément aux dispositions du paragraphe précédent.
+<sup>2.</sup> La Convention entrera en vigueur le premier jour du mois qui suit l’expiration d’une période de trois mois après la date à laquelle dix États membres du Conseil de l’Europe auront exprimé leur consentement à être liés par la Convention conformément aux dispositions du paragraphe précédent.
 
 <sup>3.</sup> Pour tout signataire qui exprimera ultérieurement son consentement à être lié par la Convention, celle-ci entrera en vigueur le premier jour du mois qui suit l’expiration d’une période de trois mois après la date de dépôt de l’instrument de ratification, d’acceptation ou d’approbation.
 
 ###### Art. 14 Adhésion
 
-<sup>1.</sup> Après l’entrée en vigueur de la présente Convention, le Comité des Ministres du Conseil de l’Europe pourra inviter la Communauté européenne et tout Etat européen non membre du Conseil de l’Europe à adhérer à la Convention, par une décision prise à la majorité prévue à l’art. 20, let. d du Statut du Conseil de l’Europe[^10], et à l’unanimité des Etats Parties ayant le droit de siéger au Comité des Ministres.
+<sup>1.</sup> Après l’entrée en vigueur de la présente Convention, le Comité des Ministres du Conseil de l’Europe pourra inviter l’Union européenne et tout État non membre du Conseil de l’Europe à adhérer à la Convention, par une décision prise à la majorité prévue à l’article 20.d du Statut du Conseil de l’Europe, et à l’unanimité des États parties ayant le droit de siéger au Comité des Ministres.[^17]
 
-<sup>2.</sup> Pour tout Etat adhérent ou pour la Communauté européenne en cas d’adhésion, la présente Convention entrera en vigueur le premier jour du mois qui suit l’expiration d’une période de trois mois après la date de dépôt de l’instrument d’adhésion près du Secrétaire Général du Conseil de l’Europe.
+<sup>2.</sup> Pour tout État adhérent ou pour la Communauté européenne en cas d’adhésion, la présente Convention entrera en vigueur le premier jour du mois qui suit l’expiration d’une période de trois mois après la date de dépôt de l’instrument d’adhésion près du Secrétaire Général du Conseil de l’Europe.
 
 ###### Art. 15 Application territoriale
 
-<sup>1.</sup> Tout Etat ou la Communauté européenne peuvent, au moment de la signature ou au moment du dépôt de leur instrument de ratification, d’acceptation, d’approbation ou d’adhésion, désigner le ou les territoires auxquels s’appliquera la présente Convention.
+<sup>1.</sup> Tout État ou la Communauté européenne peuvent, au moment de la signature ou au moment du dépôt de leur instrument de ratification, d’acceptation, d’approbation ou d’adhésion, désigner le ou les territoires auxquels s’appliquera la présente Convention.
 
 <sup>2.</sup> Toute Partie peut, à tout moment par la suite, par une déclaration adressée au Secrétaire Général du Conseil de l’Europe, étendre l’application de la présente Convention à tout autre territoire désigné dans la déclaration. La Convention entrera en vigueur à l’égard de ce territoire le premier jour du mois qui suit l’expiration d’une période de trois mois après la date de réception de la déclaration par le Secrétaire Général.
 
@@ -200,15 +204,15 @@ Les dispositions de la présente Convention ne portent pas atteinte aux disposit
 
 <sup>1.</sup> Toute Partie ou les Comités d’experts visés à l’art. 10 peuvent proposer des amendements à la présente Convention.
 
-<sup>2.</sup> Toute proposition d’amendement est notifiée au Secrétaire Général du Conseil de l’Europe qui la communique aux Etats membres du Conseil de l’Europe, aux autres Parties et à chaque Etat européen non membre qui a été invité à adhérer à la présente Convention conformément aux dispositions de l’art. 14.
+<sup>2.</sup> Toute proposition d’amendement est notifiée au Secrétaire Général du Conseil de l’Europe qui la communique aux États membres du Conseil de l’Europe, aux autres Parties et à chaque État européen non membre qui a été invité à adhérer à la présente Convention conformément aux dispositions de l’art. 14.
 
-<sup>3.</sup> Toute proposition d’amendement est examinée par les Comités d’experts visés à l’art. 10 qui soumettent le texte adopté à la majorité des trois quarts des représentants des Parties au Comité des Ministres pour adoption. Après son adoption par le Comité des Ministres à la majorité prévue à l’art. 20, let. d du Statut du Conseil de l’Europe[^11] et à l’unanimité des représentants des Etats Parties ayant le droit de siéger au Comité des Ministres, le texte est transmis aux Parties pour acceptation.
+<sup>3.</sup> Toute proposition d’amendement est examinée par les Comités d’experts visés à l’art. 10 qui soumettent le texte adopté à la majorité des trois quarts des représentants des Parties au Comité des Ministres pour adoption. Après son adoption par le Comité des Ministres à la majorité prévue à l’art. 20, let. d du Statut du Conseil de l’Europe[^18] et à l’unanimité des représentants des États Parties ayant le droit de siéger au Comité des Ministres, le texte est transmis aux Parties pour acceptation.
 
 <sup>4.</sup> Tout amendement entre en vigueur à l’égard des Parties qui l’ont accepté le premier jour du mois qui suit l’expiration d’une période de trois mois après la date à laquelle trois Parties membres du Conseil de l’Europe auront informé le Secrétaire Général qu’elles l’ont accepté. Pour toute autre Partie qui l’aura accepté ultérieurement, l’amendement entrera en vigueur le premier jour du mois qui suit l’expiration d’une période de trois mois après la date à laquelle ladite Partie aura informé le Secrétaire Général de son acceptation.
 
 ###### Art. 18 Notifications
 
-Le Secrétaire Général du Conseil de l’Europe notifiera aux Etats membres du Conseil de l’Europe, à tout Etat ou la Communauté européenne ayant adhéré à la présente Convention:
+Le Secrétaire Général du Conseil de l’Europe notifiera aux États membres du Conseil de l’Europe, à tout État ou la Communauté européenne ayant adhéré à la présente Convention:
 
 - a. toute signature;
 - b. le dépôt de tout instrument de ratification, d’acceptation, d’approbation ou d’adhésion;
@@ -220,7 +224,7 @@ Le Secrétaire Général du Conseil de l’Europe notifiera aux Etats membres du
 
 *En foi de quoi*, les soussignés, dûment autorisés à cet effet, ont signé la présente Convention.
 
-Fait à Florence, le 20 octobre 2000, en français et en anglais, les deux textes faisant également foi, en un seul exemplaire qui sera déposé dans les archives du Conseil de l’Europe. Le Secrétaire Général du Conseil de l’Europe en communiquera copie certifiée conforme à chacun des Etats membres du Conseil de l’Europe ainsi qu’à tout Etat ou à la Communauté européenne invités à adhérer à la présente Convention.
+Fait à Florence, le 20 octobre 2000, en français et en anglais, les deux textes faisant également foi, en un seul exemplaire qui sera déposé dans les archives du Conseil de l’Europe. Le Secrétaire Général du Conseil de l’Europe en communiquera copie certifiée conforme à chacun des États membres du Conseil de l’Europe ainsi qu’à tout État ou à la Communauté européenne invités à adhérer à la présente Convention.
 
 (Suivent les signatures)
 
@@ -230,7 +234,7 @@ er
 
 mars 2013
 
-| Etats parties | Ratification |  | Entrée en vigueur |  |
+| États parties | Ratification |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Andorre | 7 mars | 2012 | 1<sup>er</sup> juillet | 2012 |
 | Arménie | 23 mars | 2004 | 1<sup>er</sup> juillet | 2004 |
@@ -252,7 +256,7 @@ mars 2013
 | Lettonie | 5 juin | 2007 | 1<sup>er</sup> octobre | 2007 |
 | Lituanie | 13 novembre | 2002 | 1<sup>er</sup> mars | 2004 |
 | Luxembourg | 20 septembre | 2006 | 1<sup>er</sup> janvier | 2007 |
-| Macédoine | 18 novembre | 2003 | 1<sup>er</sup> mars | 2004 |
+| Macédoine du Nord | 18 novembre | 2003 | 1<sup>er</sup> mars | 2004 |
 | Moldova | 14 mars | 2002 | 1<sup>er</sup> mars | 2004 |
 | Monténégro | 22 janvier | 2009 | 1<sup>er</sup> mai | 2009 |
 | Norvège | 23 octobre | 2001 | 1<sup>er</sup> mars | 2004 |
@@ -270,18 +274,25 @@ mars 2013
 | Suède | 5 janvier | 2011 | 1<sup>er</sup> mai | 2011 |
 | Turquie | 13 octobre | 2003 | 1<sup>er</sup> mars | 2004 |
 | Ukraine | 10 mars | 2006 | 1<sup>er</sup> juillet | 2006 |
-| <sup>a</sup>La convention ne s’applique pas aux Iles Féroé et au Groënland. |  |  |  |  |
+| <sup>a</sup>La convention ne s’applique pas aux Îles Féroé et au Groënland. |  |  |  |  |
 | <sup>b</sup>Pour le Royaume en Europe |  |  |  |  |
 | <sup>c</sup>Application au territoire métropolitain de Grande-Bretagne et d’Irlande du Nord |  |  |  |  |
 
-[^1]: RO 2013 1377
-[^2]: RS 0.455
-[^3]: RS 0.440.4
-[^4]: RS 0.440.5
-[^5]: RS 0.131.1
-[^6]: RS 0.102
-[^7]: RS 0.451.43
-[^8]: FF 2012 4027
-[^9]: RS 0.192.030
-[^10]: RS 0.192.030
-[^11]: RS 0.192.030
+[^1]: Nouvelle teneur selon l’art. 1 du Prot. du 15 juin 2016, en vigueur pour la Suisse depuis le 1er juil. 2021 (RO 2021 403). Les Am. du 15 juin 2016 (RS 0.451.31; RO 2021 403) ont été insérés dans le Prot. Ces Am. ne régissent que les rapports entre les États les ayant ratifiés. Voir par conséquent leurs champs d’application dans les textes RS cités entre parenthèse.
+[^2]: RO 2013 1377
+[^3]: Par. introduit par l’art. 2 ch. 1 du Prot. du 15 juin 2016, en vigueur pour la Suisse depuis le 1er juil. 2021 (RO 2021 403).
+[^4]: RS 0.455
+[^5]: RS 0.440.4
+[^6]: RS 0.440.5
+[^7]: RS 0.131.1
+[^8]: RS 0.102
+[^9]: RS 0.451.43
+[^10]: FF 2012 4027
+[^11]: Par. introduit par l’art. 2 ch. 2 du Prot. du 15 juin 2016, en vigueur pour la Suisse depuis le 1er juil. 2021 (RO 2021 403).
+[^12]: Nouvelle teneur selon l’art. 3 du Prot. du 15 juin 2016, en vigueur pour la Suisse depuis le 1er juil. 2021 (RO 2021 403).
+[^13]: Nouvelle teneur selon l’art. 4 du Prot. du 15 juin 2016, en vigueur pour la Suisse depuis le 1er juil. 2021 (RO 2021 403).
+[^14]: Nouvelle teneur selon l’art. 5 du Prot. du 15 juin 2016, en vigueur pour la Suisse depuis le 1er juil. 2021 (RO 2021 403).
+[^15]: RS 0.192.030
+[^16]: Nouvelle teneur selon l’art. 6 du Prot. du 15 juin 2016, en vigueur pour la Suisse depuis le 1er juil. 2021 (RO 2021 403).
+[^17]: Nouvelle teneur selon l’art. 7 du Prot. du 15 juin 2016, en vigueur pour la Suisse depuis le 1er juil. 2021 (RO 2021 403).
+[^18]: RS 0.192.030
