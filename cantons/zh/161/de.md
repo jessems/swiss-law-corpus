@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "161"
 title: "Gesetz über die politischen Rechte"
 lang: "de"
-version: "2020-05-01"
-source: "https://www.lexfind.ch/tolv/188694/de"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/207306/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22647"
 format: "pdf"
 ---
@@ -54,7 +54,7 @@ im betreffenden Gemeinwesen politischen Wohnsitz hat,
 von der Ausübung der politischen Rechte auf Bundesebene nicht
 ausgeschlossen ist.
 
-1. 4. 20 - 108
+1. 7. 21 - 113
 
 1
 
@@ -150,7 +150,7 @@ welche Aufgaben des Regierungsrates durch die Direktion wahrgenommen werden.
 § 13.18 Bei der Wahl des Kantonsrates unterstützen die Kreiswahl- Kreiswahlvorsteherschaft
 vorsteherschaften die wahlleitende Behörde.
 
-1. 4. 20 - 108
+1. 7. 21 - 113
 
 3
 
@@ -239,7 +239,7 @@ e. die erforderlichen statistischen Auswertungen vornimmt.
 Verfügung gestellt. Sie sind verpflichtet, es bei allen Urnenwahlen und
 -abstimmungen auf der Ebene des Kantons und der Bezirke zu verwenden.
 
-1. 4. 20 - 108
+1. 7. 21 - 113
 
 5
 
@@ -290,10 +290,13 @@ B. Unvereinbarkeit
 Kanton, in einem Bezirk oder in einer Gemeinde besetzen. Die Unver- a. Organeinbarkeit mit Ämtern des Bundes richtet sich nach der Kantons- funktionen
 verfassung.
 2 Innerhalb der folgenden Gruppen sind unvereinbar:
-25
+46
 a. Mitglied des Kantonsrates, der Oberstaatsanwaltschaft oder der
 Oberjugendanwaltschaft, voll- oder teilamtliches Mitglied eines
-obersten Gerichts,
+obersten Gerichts, Mitglied einer Behörde, die vom Kantonsrat
+gewählt oder deren Wahl von diesem genehmigt wird, Mitglied
+eines Organs, das vom Kantonsrat gewählt oder dessen Wahl von
+diesem genehmigt wird,
 b.16 Mitglied des Bezirksgerichts, der Staatsanwaltschaft, der Jugendanwaltschaft, des Bezirksrates beziehungsweise Statthalterin oder
 Statthalter innerhalb des gleichen Bezirks, ausgenommen Mitglied der Staatsanwaltschaft und Statthalterin oder Statthalter,
 c. Mitglied des Gemeindeparlaments34 und des Gemeindevorstands34,
@@ -312,11 +315,8 @@ c. die kantonale Ombudsperson und die Datenschutzbeauftragte
 oder den Datenschutzbeauftragten gegenüber jedem anderen Amt
 und jeder anderen Anstellung auf der Ebene des Kantons, eines
 Bezirks oder einer Gemeinde,
-d. die Leiterin oder den Leiter der Finanzkontrolle gegenüber jedem
-Amt und jeder andern Anstellung auf der Ebene des Kantons oder
-eines Bezirks.
 
-1. 4. 20 - 108
+1. 7. 21 - 113
 
 7
 
@@ -324,12 +324,14 @@ eines Bezirks.
 
 Gesetz über die politischen Rechte (GPR)
 
+d. die Leiterin oder den Leiter der Finanzkontrolle gegenüber jedem
+Amt und jeder andern Anstellung auf der Ebene des Kantons oder
+eines Bezirks.
 3 Für Ersatzleute und Stellvertretungen gilt dieser Unvereinbarkeitsgrund nicht, ausgenommen für die Stellvertreterin oder den Stellvertreter der Ombudsperson.
-
 c. Rechtsmittelverhältnis
 
 § 27. 1 Innerhalb der folgenden Gruppen sind unvereinbar:
-a. Friedensrichterin oder Friedensrichter, vollamtliches oder teilamtliches Mitglied des Bezirksgerichts oder des Obergerichts,
+a.25 Friedensrichterin oder Friedensrichter, vollamtliches oder teilamtliches Mitglied des Bezirksgerichts oder des Obergerichts,
 b. Mitglied eines Gemeindeorgans, Statthalter beziehungsweise Mitglied des Bezirksrates, vollamtliches oder teilamtliches Mitglied
 des Verwaltungsgerichts,
 c.28 für Bausachen zuständiges Mitglied eines Gemeindeorgans, Mitglied des Baurekursgerichts, vollamtliches oder teilamtliches Mitglied des Verwaltungsgerichts,
@@ -358,21 +360,16 @@ gilt das auch für die Schreiberin oder den Schreiber dieses Organs.
 3 Für die Mitglieder von Gemeindeorganen kann die Gemeindeordnung weitere Unvereinbarkeiten für die Ämter und Anstellungen
 auf allen politischen Ebenen festlegen.
 
-Verfahren
-
-§ 30. 1 Tritt eine Unvereinbarkeit ein, teilt die betroffene Person
-der wahlleitenden Behörde innert fünf Tagen nach Mitteilung der
-Wahl oder nach Eintritt des Unvereinbarkeitsgrundes mit, für welches
-Amt sie sich entschieden hat.
-
-25
-
 8
 
 Gesetz über die politischen Rechte (GPR)
 
 161
 
+§ 30. 1 Tritt eine Unvereinbarkeit ein, teilt die betroffene Person Verfahren
+der wahlleitenden Behörde innert fünf Tagen nach Mitteilung der
+Wahl oder nach Eintritt des Unvereinbarkeitsgrundes mit, für welches
+Amt sie sich entschieden hat.
 2 Ohne solche Erklärung weist die wahlleitende Behörde der betroffenen Person ein Amt in der Reihenfolge der nachfolgenden Kriterien
 zu:
 a. das Amt mit Amtszwang vor jenem ohne Amtszwang,
@@ -382,7 +379,7 @@ c. Entscheid durch das Los.
 C. Amtszwang
 § 31. 1 Für folgende Organe besteht Amtszwang:
 Amtszwang33
-a. Gemeindevorstand, Rechnungsprüfungskommission, Schulpflege
+a.34 Gemeindevorstand, Rechnungsprüfungskommission, Schulpflege
 und Wahlbüro,
 b.25 Beisitzende des Arbeitsgerichts und des Mietgerichts sowie Handelsrichterinnen und Handelsrichter,
 c. Organe von Zweckverbänden.
@@ -396,7 +393,6 @@ c. wer schon während zwei Amtsdauern Mitglied des betreffenden
 Organs war,
 d. wem die Ausübung des Amtes aus andern wichtigen Gründen nicht
 zumutbar ist.
-34
 
 D. Amtsdauer
 § 32. 1 Für die Richterinnen und Richter sowie die Friedensrich- Ordentliche
@@ -405,15 +401,16 @@ die Mitglieder der übrigen Organe vier Jahre.25
 2 Die Amtsdauer beginnt bei Organen mit mehreren Mitgliedern
 mit der Konstituierung des neu gewählten Organs, bei Organen mit
 einem Mitglied mit dem Amtsantritt.
-3 Die Amtsdauer endet mit dem Beginn der Amtsdauer des erneuerten Organs.
 
-1. 4. 20 - 108
+1. 7. 21 - 113
 
 9
 
 161
 
 Gesetz über die politischen Rechte (GPR)
+
+3 Die Amtsdauer endet mit dem Beginn der Amtsdauer des erneuerten Organs.
 
 Konstituierung
 und Amtsantritt
@@ -461,9 +458,6 @@ b. Entscheid
 § 36.18 1 Über die vorzeitige Entlassung entscheidet:
 a. der Kantonsrat bei Mitgliedern des Ständerates, des Kantonsrates
 und des Regierungsrates sowie bei den durch ihn gewählten Organen,
-b.25 der Gemeindevorstand34 bei Mitgliedern des Wahlbüros,
-c. die zuständige Aufsichtsbehörde bei den Mitgliedern der übrigen
-Organe.
 
 10
 
@@ -471,9 +465,11 @@ Gesetz über die politischen Rechte (GPR)
 
 161
 
+b.25 der Gemeindevorstand34 bei Mitgliedern des Wahlbüros,
+c. die zuständige Aufsichtsbehörde bei den Mitgliedern der übrigen
+Organe.
 2 Die entlassene Person bleibt bis zum Amtsantritt der Nachfolgerin oder des Nachfolgers im Amt. Die Entlassungsbehörde kann das
 Ausscheiden auf einen früheren Zeitpunkt hin anordnen.
-
 § 37. 1 Das Mitglied eines Organs kann um Teilentlassung ersu- Teilentlassung
 chen, wenn das Gesetz die Amtstätigkeit im Teilamt zulässt und wenn
 es die dienstlichen Verhältnisse zulassen.
@@ -492,7 +488,8 @@ a. die beiden Mitglieder des Ständerates, die Mitglieder des Kan- Wahlform
 a. Organe des
 tonsrates und des Regierungsrates,
 Kantons und
-b.25 die Statthalterin oder den Statthalter, die Mitglieder und Ersatz- des Bezirks
+25
+b. die Statthalterin oder den Statthalter, die Mitglieder und Ersatz- des Bezirks
 mitglieder des Bezirksrates, die Mitglieder und die Präsidentin
 oder den Präsidenten des Bezirksgerichts, die Beisitzenden des
 Arbeitsgerichts und des Mietgerichts sowie die Staatsanwältinnen
@@ -508,10 +505,8 @@ a. an der Urne:
 Präsident),
 4. Rechnungsprüfungskommission in Versammlungsgemeinden
 (Mitglieder und Präsidentin oder Präsident),
-5. Friedensrichterin oder Friedensrichter,
-6. Bürgerrechtskommission (Mitglieder),
 
-1. 4. 20 - 108
+1. 7. 21 - 113
 
 11
 
@@ -519,6 +514,8 @@ Präsident),
 
 Gesetz über die politischen Rechte (GPR)
 
+5. Friedensrichterin oder Friedensrichter,
+6. Bürgerrechtskommission (Mitglieder),
 b. durch die Gemeindeversammlung oder das Gemeindeparlament,
 sofern die Gemeindeordnung keine Wahl durch den Gemeindevorstand vorsieht: die Mitglieder des Wahlbüros,
 c. durch den Gemeindevorstand, sofern die Gemeindeordnung weder
@@ -556,13 +553,14 @@ Ersatzwahl durchgeführt.
 2 Bei Organen mit mehreren Mitgliedern findet keine Ersatzwahl
 statt, wenn die Erneuerungswahl innert sechs Monaten erfolgt und die
 Funktionsfähigkeit des Organs gewahrt bleibt.
-3 Bei Organen mit einem Mitglied gilt die Ersatzwahl als Erneuerungswahl, wenn sie weniger als sechs Monate vor Beginn des Wahljahres stattfindet.
 
 12
 
 Gesetz über die politischen Rechte (GPR)
 
 161
+
+3 Bei Organen mit einem Mitglied gilt die Ersatzwahl als Erneuerungswahl, wenn sie weniger als sechs Monate vor Beginn des Wahljahres stattfindet.
 
 § 46. 1 Eine Wahl gilt als angenommen, wenn die gewählte Person Wahlannahme
 gegenüber der wahlleitenden Behörde die Wahl nicht innert fünf Tagen und -ablehnung
@@ -597,16 +595,17 @@ tigten des betreffenden Wahlkreises unterzeichnet sein.
 Vertretung
 2 Jede Person kann nur einen Wahlvorschlag unterzeichnen. Die
 Unterzeichnung kann nicht zurückgezogen werden.
-3 Wenn die Unterzeichnenden eines Wahlvorschlages keine zur
-Vertretung ermächtigte Person bezeichnen, gilt die erstunterzeichnende und, wenn diese verhindert ist, die zweitunterzeichnende Person als berechtigt, Vorschläge zurückzuziehen und andere Erklärungen abzugeben.
 
-1. 4. 20 - 108
+1. 7. 21 - 113
 
 13
 
 161
 
 Gesetz über die politischen Rechte (GPR)
+
+3 Wenn die Unterzeichnenden eines Wahlvorschlages keine zur
+Vertretung ermächtigte Person bezeichnen, gilt die erstunterzeichnende und, wenn diese verhindert ist, die zweitunterzeichnende Person als berechtigt, Vorschläge zurückzuziehen und andere Erklärungen abzugeben.
 
 d. Prüfung
 
@@ -649,26 +648,24 @@ werden in folgenden Fällen gedruckte Wahlvorschläge verwendet:
 a. Es sind gleich viele oder weniger Personen vorgeschlagen worden,
 als Stellen zu besetzen sind.
 b. Es sind mindestens zehn Stellen zu besetzen und dabei mehr Personen vorgeschlagen worden, als Stellen zu besetzen sind.
-2 Bei kommunalen Wahlen ist zudem erforderlich, dass die Gemeindeordnung die Wahl mit gedruckten Wahlvorschlägen für dieses
-Organ vorsieht.
 
-b. Verfahren
-
-§ 55 a.20 1 Im Fall von § 55 Abs. 1 lit. a werden die Namen aller
-vorgeschlagenen Personen in alphabetischer Reihenfolge auf einen
-amtlichen Wahlzettel gedruckt.
-2 Im Fall von § 55 Abs. 1 lit. b wird jeder Wahlvorschlag als amtlicher Wahlzettel gedruckt.
 14
 
 Gesetz über die politischen Rechte (GPR)
 
 161
 
+2 Bei kommunalen Wahlen ist zudem erforderlich, dass die Gemeindeordnung die Wahl mit gedruckten Wahlvorschlägen für dieses
+Organ vorsieht.
+
+§ 55 a.20 1 Im Fall von § 55 Abs. 1 lit. a werden die Namen aller b. Verfahren
+vorgeschlagenen Personen in alphabetischer Reihenfolge auf einen
+amtlichen Wahlzettel gedruckt.
+2 Im Fall von § 55 Abs. 1 lit. b wird jeder Wahlvorschlag als amtlicher Wahlzettel gedruckt.
 3 Die vorschlagenden Personen können den Wahlvorschlag mit einer
 kurzen Bezeichnung versehen.
 4 Die Stimmberechtigten erhalten eine Wahlanleitung und, sofern
 mehrere gedruckte Wahlvorschläge vorliegen, einen leeren Wahlzettel.
-
 § 56. Die Verordnung regelt, durch welche Angaben die Namen Ergänzende
 auf den Wahlvorschlägen und den gedruckten Wahlvorschlägen ergänzt Angaben
 werden.
@@ -688,17 +685,8 @@ a. der Nationalratswahl und von kantonalen Abstimmungen,
 b. von eidgenössischen oder kantonalen Abstimmungen einerseits
 und Erneuerungswahlen des Kantonsrates und des Regierungsrates anderseits.
 4 Für zweite Wahlgänge gelten diese Ausschlüsse nicht.
-§ 59.21 1 Der Regierungsrat legt das Datum einer Volksabstim- c. Kantonale
-Abstimmungen
-mung so fest, dass sie innert sieben Monaten durchgeführt wird
-a. ab endgültiger Verabschiedung einer Vorlage durch den Kantonsrat, wenn diese dem obligatorischen Referendum untersteht,
-b. ab Feststellung des Zustandekommens eines fakultativen Referendums.
-c. . . .31
-2 Die Fristvorgaben der §§ 132 und 137 sowie von Art. 37 Abs. 2
-KV5 bleiben vorbehalten.
-3 Liegen zwei einander ausschliessende Vorlagen vor, bringt sie der
-Regierungsrat gleichzeitig zur Abstimmung.
-1. 4. 20 - 108
+
+1. 7. 21 - 113
 
 15
 
@@ -706,6 +694,17 @@ Regierungsrat gleichzeitig zur Abstimmung.
 
 Gesetz über die politischen Rechte (GPR)
 
+c. Kantonale
+Abstimmungen
+
+§ 59.21 1 Der Regierungsrat legt das Datum einer Volksabstimmung so fest, dass sie innert sieben Monaten durchgeführt wird
+a. ab endgültiger Verabschiedung einer Vorlage durch den Kantonsrat, wenn diese dem obligatorischen Referendum untersteht,
+b. ab Feststellung des Zustandekommens eines fakultativen Referendums.
+c. . . .31
+2 Die Fristvorgaben der §§ 132 und 137 sowie von Art. 37 Abs. 2
+KV5 bleiben vorbehalten.
+3 Liegen zwei einander ausschliessende Vorlagen vor, bringt sie der
+Regierungsrat gleichzeitig zur Abstimmung.
 4 Liegen mehr als zwei einander ausschliessende Vorlagen vor, legt
 der Regierungsrat das Abstimmungsverfahren fest. Er stellt dabei
 sicher, dass die Stimmberechtigten ihren Willen eindeutig und unverfälscht ausdrücken können.
@@ -715,13 +714,13 @@ Abstimmungsunterlagen
 a. Bestand
 
 § 60. 1 Wahl- und Abstimmungsunterlagen sind:
-a. die Abstimmungsvorlage mit dem Beleuchtenden Bericht,
-b. die Wahl- und Stimmzettel,
-c. der Stimmrechtsausweis,
-d. die Wahlanleitung,
-e. das Beiblatt,
-f. das verschliessbare Stimmzettelkuvert,
-g. das portofreie Antwortkuvert für die briefliche Stimmabgabe.
+die Abstimmungsvorlage mit dem Beleuchtenden Bericht,
+die Wahl- und Stimmzettel,
+der Stimmrechtsausweis,
+die Wahlanleitung,
+das Beiblatt,
+das verschliessbare Stimmzettelkuvert,
+das portofreie Antwortkuvert für die briefliche Stimmabgabe.
 2 Die wahlleitende Behörde stellt den Gemeinden rechtzeitig und
 in genügender Anzahl die Wahl- und Abstimmungsvorlagen, die Wahlund Stimmzettel, das Beiblatt, die Wahlanleitung und die Beleuchtenden Berichte zur Verfügung.
 
@@ -737,15 +736,14 @@ b. welche der beiden Vorlagen in Kraft treten soll, falls beide Vorlagen mehr zu
 c. Beiblatt21
 
 § 61. 1 Die wahlleitende Behörde kann den Wahl- und Abstimmungsunterlagen ein Beiblatt beilegen, auf dem die Personen aufgeführt sind, die öffentlich zur Wahl vorgeschlagen worden sind.
-2 Für die Wahl eines kommunalen Organs kann die Gemeindeordnung die Abgabe eines Beiblatts vorschreiben, sofern keine gedruckten Wahlvorschläge zum Einsatz gelangen.20
 
-d. Zustellung21
-
-§ 62. 1 Die Gemeinde stellt den Stimmberechtigten die Wahl- und
-Abstimmungsunterlagen mindestens drei Wochen vor dem Wahl- und
-Abstimmungstag zu.
-2 Die Wahl- und Stimmzettel und der Stimmrechtsausweis dürfen
-frühestens vier Wochen vor dem Abstimmungstag zugestellt werden.
+a.
+b.
+c.
+d.
+e.
+f.
+g.
 
 16
 
@@ -753,6 +751,13 @@ Gesetz über die politischen Rechte (GPR)
 
 161
 
+2 Für die Wahl eines kommunalen Organs kann die Gemeindeordnung die Abgabe eines Beiblatts vorschreiben, sofern keine gedruckten Wahlvorschläge zum Einsatz gelangen.20
+
+§ 62. 1 Die Gemeinde stellt den Stimmberechtigten die Wahl- und d. Zustellung21
+Abstimmungsunterlagen mindestens drei Wochen vor dem Wahl- und
+Abstimmungstag zu.
+2 Die Wahl- und Stimmzettel und der Stimmrechtsausweis dürfen
+frühestens vier Wochen vor dem Abstimmungstag zugestellt werden.
 § 63. 1 Die wahlleitende Behörde veröffentlicht die Abstimmungs- e. Veröffentvorlage und den Beleuchtenden Bericht spätestens drei Wochen vor lichung21
 dem Abstimmungstag.
 2 Bei kommunalen Abstimmungen kann sich die Veröffentlichung
@@ -777,15 +782,7 @@ oder sie mit der Formulierung der Minderheitsmeinung gemäss Abs. 1
 lit. b beauftragen.30
 4 Bei kantonalen Vorlagen kann der Kantonsrat überdies den Beleuchtenden Bericht der Genehmigung durch die Geschäftsleitung des
 Kantonsrates unterstellen.
-5 Ehrverletzende, offensichtlich wahrheitswidrige oder zu lange Äusserungen in der Stellungnahme gemäss Abs. 1 lit. c kann die wahlleitende Behörde ändern oder zurückweisen.
-
-C. Stimmabgabe
-§ 65. 1 Für die Stimmabgabe werden die amtlichen Wahl- und Ausfüllen
-des Wahl- und
-Stimmzettel verwendet.
-Stimmzettels
-
-1. 4. 20 - 108
+1. 7. 21 - 113
 
 17
 
@@ -793,6 +790,15 @@ Stimmzettels
 
 Gesetz über die politischen Rechte (GPR)
 
+5 Ehrverletzende, offensichtlich wahrheitswidrige oder zu lange Äusserungen in der Stellungnahme gemäss Abs. 1 lit. c kann die wahlleitende Behörde ändern oder zurückweisen.
+
+C. Stimmabgabe
+Ausfüllen
+des Wahl- und
+Stimmzettels
+
+§ 65. 1 Für die Stimmabgabe werden die amtlichen Wahl- und
+Stimmzettel verwendet.
 2 Der Wahl- oder Stimmzettel muss durch die stimmberechtigte
 Person handschriftlich ausgefüllt oder geändert werden.
 3 Bei einer Abstimmung über zwei einander ausschliessende Vorlagen nach § 60 a Abs. 2 können die Stimmberechtigten jede Abstimmungsfrage unabhängig von der Antwort auf die anderen Fragen
@@ -828,22 +834,20 @@ wird ein weitergehender Nachweis der Identität verlangt. Im Zweifelsfall entsch
 3 Eine stimmberechtigte Person kann höchstens zwei weitere Personen an der Urne vertreten. Die vertretene Person hat sich damit auf
 dem Stimmrechtsausweis schriftlich einverstanden zu erklären.
 
-Briefliche
-Stimmabgabe
-
-§ 69. 1 Bei der brieflichen Stimmabgabe legt die stimmberechtigte Person folgende Unterlagen in das Antwortkuvert:
-a. den Stimmrechtsausweis mit der unterschriebenen Erklärung, brieflich zu stimmen,
-b. das verschlossene Stimmzettelkuvert mit den Wahl- und Stimmzetteln.
-2 Die von der Präsidentin oder dem Präsidenten des Wahlbüros
-bezeichneten Gemeindeangestellten prüfen die Stimmrechtsausweise
-und legen die Stimmzettelkuverts in die Urne.
-
 18
 
 Gesetz über die politischen Rechte (GPR)
 
 161
 
+§ 69. 1 Bei der brieflichen Stimmabgabe legt die stimmberech- Briefliche
+Stimmabgabe
+tigte Person folgende Unterlagen in das Antwortkuvert:
+a. den Stimmrechtsausweis mit der unterschriebenen Erklärung, brieflich zu stimmen,
+b. das verschlossene Stimmzettelkuvert mit den Wahl- und Stimmzetteln.
+2 Die von der Präsidentin oder dem Präsidenten des Wahlbüros
+bezeichneten Gemeindeangestellten prüfen die Stimmrechtsausweise
+und legen die Stimmzettelkuverts in die Urne.
 3 In Fällen vermuteter Ungültigkeit und in Zweifelsfällen übergeben sie die Unterlagen dem Wahlbüro.
 
 D. Auswertung der Wahl- und Stimmzettel
@@ -871,15 +875,8 @@ Wahl- und
 a. sie nicht amtlich sind,
 Stimmzettel
 b. sie nicht abgestempelt sind, sofern bei einer Wahl mehrere Stimmzettel zur Verfügung stehen,
-c. sie ehrverletzende Äusserungen enthalten,
-d. wesentliche Teile fehlen.
-2 Bei der brieflichen Stimmabgabe sind die Wahl- oder Stimmzettel
-zudem ungültig, wenn
-a. der Stimmrechtsausweis nicht beiliegt oder nicht unterschrieben
-ist,
-b. im Antwortkuvert mehr Stimmzettelkuverts als Stimmrechtsausweise liegen,
 
-1. 4. 20 - 108
+1. 7. 21 - 113
 
 19
 
@@ -887,6 +884,13 @@ b. im Antwortkuvert mehr Stimmzettelkuverts als Stimmrechtsausweise liegen,
 
 Gesetz über die politischen Rechte (GPR)
 
+c. sie ehrverletzende Äusserungen enthalten,
+d. wesentliche Teile fehlen.
+2 Bei der brieflichen Stimmabgabe sind die Wahl- oder Stimmzettel
+zudem ungültig, wenn
+a. der Stimmrechtsausweis nicht beiliegt oder nicht unterschrieben
+ist,
+b. im Antwortkuvert mehr Stimmzettelkuverts als Stimmrechtsausweise liegen,
 c. das Stimmzettelkuvert zur gleichen Sache mehrere Wahl- oder
 Stimmzettel unterschiedlichen Inhalts enthält. Lauten sie gleich, ist
 einer von ihnen gültig.
@@ -920,18 +924,19 @@ Zuständigkeit
 
 § 75. 1 Die wahlleitende Behörde ermittelt das Ergebnis der Wahl
 oder Abstimmung.
-2 Als Ergebnis einer Wahl oder Abstimmung gilt der Zusammenzug der Auswertungsergebnisse der Wahlbüros und der Ausgang der
-Wahl oder Abstimmung.
-3 Die wahlleitende Behörde kann die Auswertungsergebnisse der
-Wahlbüros überprüfen und berichtigen. Bei einem knappen Ausgang
-ordnet sie eine Nachzählung an.
-4 Bei kommunalen Wahlen und Abstimmungen kann die wahlleitende Behörde die mit der Ermittlung des Ergebnisses zusammenhängenden Aufgaben dem Wahlbüro übertragen.
 
 20
 
 Gesetz über die politischen Rechte (GPR)
 
 161
+
+2 Als Ergebnis einer Wahl oder Abstimmung gilt der Zusammenzug der Auswertungsergebnisse der Wahlbüros und der Ausgang der
+Wahl oder Abstimmung.
+3 Die wahlleitende Behörde kann die Auswertungsergebnisse der
+Wahlbüros überprüfen und berichtigen. Bei einem knappen Ausgang
+ordnet sie eine Nachzählung an.
+4 Bei kommunalen Wahlen und Abstimmungen kann die wahlleitende Behörde die mit der Ermittlung des Ergebnisses zusammenhängenden Aufgaben dem Wahlbüro übertragen.
 
 § 76. 1 Eine Abstimmungsvorlage ist angenommen, wenn die Abstimmungen
 Zahl der Ja-Stimmen die Zahl der Nein-Stimmen übersteigt.
@@ -958,20 +963,24 @@ Protokoll festgehalten, das von der Präsidentin oder dem Präsidenten
 und von der Sekretärin oder dem Sekretär der wahlleitenden Behörde
 unterzeichnet wird.
 
-F. Abschluss der Wahl oder Abstimmung
-§ 81. 1 Die wahlleitende Behörde teilt den gewählten Personen Mitteilung
-die Wahl unverzüglich mit. Sie weist sie auf die Rechtsmittel und die und VeröffentBestimmungen über die Wahlablehnung und die Unvereinbarkeit hin. lichung
-2 Sie veröffentlicht das Ergebnis der Wahl oder Abstimmung mit
-der entsprechenden Rechtsmittelbelehrung.
-3 Bei kommunalen Wahlen und Abstimmungen kann die wahlleitende Behörde diese Aufgaben dem Wahlbüro übertragen.
-
-1. 4. 20 - 108
+1. 7. 21 - 113
 
 21
 
 161
 
 Gesetz über die politischen Rechte (GPR)
+
+F. Abschluss der Wahl oder Abstimmung
+Mitteilung
+und Veröffentlichung
+
+§ 81. 1 Die wahlleitende Behörde teilt den gewählten Personen
+die Wahl unverzüglich mit. Sie weist sie auf die Rechtsmittel und die
+Bestimmungen über die Wahlablehnung und die Unvereinbarkeit hin.
+2 Sie veröffentlicht das Ergebnis der Wahl oder Abstimmung mit
+der entsprechenden Rechtsmittelbelehrung.
+3 Bei kommunalen Wahlen und Abstimmungen kann die wahlleitende Behörde diese Aufgaben dem Wahlbüro übertragen.
 
 Nichtbesetzung
 eines Amtes
@@ -1013,20 +1022,16 @@ Wahl
 § 84 b.37 1 Die stille Wahl ist ausgeschlossen. Die Stimmberechtigten erhalten einen leeren Wahlzettel.
 2 Es können auch Personen gewählt werden, die im ersten Wahlgang nicht zur Wahl standen.
 3 Entscheidend ist das relative Mehr.
-
-5. Abschnitt: Wahl des Kantonsrates
-Verweis
-
-§ 85. Soweit die nachfolgenden Bestimmungen nichts anderes
-regeln, richtet sich die Wahl des Kantonsrates nach den Bestimmungen
-des 4. Abschnitts dieses Gesetzes.
-
 22
 
 Gesetz über die politischen Rechte (GPR)
 
 161
 
+5. Abschnitt: Wahl des Kantonsrates
+§ 85. Soweit die nachfolgenden Bestimmungen nichts anderes Verweis
+regeln, richtet sich die Wahl des Kantonsrates nach den Bestimmungen
+des 4. Abschnitts dieses Gesetzes.
 § 86. Für die Kantonsratswahlen bestehen folgende Wahlkreise: Wahlkreise
 a. Bestand
 I.
@@ -1073,14 +1078,8 @@ sind, wird durch den Zuteilungs-Divisor geteilt und zur nächstgelegenen ganzen 
 die im betreffenden Wahlkreis zu vergeben sind.
 2 Der Zuteilungs-Divisor wird so festgelegt, dass beim Verfahren
 nach Abs. 1 genau 180 Sitze vergeben werden.
-3 Die Direktion ermittelt die den Wahlkreisen zustehende Zahl von
-Sitzen und veröffentlicht das Ergebnis im Amtsblatt.21
-§ 89. 1 Eine Person darf nur auf einem Wahlvorschlag aller Wahl- Wahlvorschläge
-kreise und dort höchstens zweimal genannt sein.
-a. Inhalt
-2 Die vorgeschlagene Person muss schriftlich bestätigen, die Kandidatur anzunehmen.
 
-1. 4. 20 - 108
+1. 7. 21 - 113
 
 23
 
@@ -1088,6 +1087,14 @@ a. Inhalt
 
 Gesetz über die politischen Rechte (GPR)
 
+3 Die Direktion ermittelt die den Wahlkreisen zustehende Zahl von
+Sitzen und veröffentlicht das Ergebnis im Amtsblatt.21
+
+Wahlvorschläge
+a. Inhalt
+
+§ 89. 1 Eine Person darf nur auf einem Wahlvorschlag aller Wahlkreise und dort höchstens zweimal genannt sein.
+2 Die vorgeschlagene Person muss schriftlich bestätigen, die Kandidatur anzunehmen.
 3 Jeder Wahlvorschlag muss eine Bezeichnung tragen, die nicht
 irreführend sein darf und die sich von der Bezeichnung der anderen
 Vorschläge hinreichend unterscheidet.
@@ -1121,22 +1128,21 @@ Bezeichnung, erhalten dieselbe Listennummer.
 4 Die Vertreterinnen und Vertreter der Wahlvorschläge können bei
 der Losziehung anwesend sein.
 5 Die Direktion teilt den Vertreterinnen und Vertretern der Wahlvorschläge die Listennummer bis zum achten Freitag vor der Wahl mit.
-§ 93.15
-
-b. Listenverbindung
-c. Veröffentlichung
-
-Listenverbindungen sind ausgeschlossen.
-
-§ 94.21 Die Direktion veröffentlicht die Listen im Amtsblatt unter
-Angabe der Listennummern.
 
 24
 
 Gesetz über die politischen Rechte (GPR)
 
+§ 93.15
+
 161
 
+Listenverbindungen sind ausgeschlossen.
+
+b. Listenverbindung
+
+§ 94.21 Die Direktion veröffentlicht die Listen im Amtsblatt unter c. Veröffentlichung
+Angabe der Listennummern.
 § 95.21 Die Kreiswahlvorsteherschaft lässt die Listen unter Be- Wahlunterlagen
 achtung der Vorgaben der Direktion als Wahlzettel drucken. Sie stellt
 sie den Gemeinden zusammen mit der von der Direktion verfassten
@@ -1170,17 +1176,17 @@ als Rest, der massgebenden Stimmen,
 b. unter den massgebenden Stimmen: die Zahl der Stimmen, die jede
 kandidierende Person erhalten hat (Kandidatenstimmen), und die
 Zahl der Zusatzstimmen jeder Liste,
-c. die Summe der Kandidaten- und Zusatzstimmen jeder Liste (Parteistimmen).
-
-1. 4. 20 - 108
+1. 7. 21 - 113
 
 25
 
 161
-Sitzverteilung
-a. Zuständigkeit
 
 Gesetz über die politischen Rechte (GPR)
+
+c. die Summe der Kandidaten- und Zusatzstimmen jeder Liste (Parteistimmen).
+Sitzverteilung
+a. Zuständigkeit
 
 § 101.21 1 Die Sitzverteilung erfolgt durch die Direktion.
 2 Ergeben sich bei der Oberzuteilung oder der Unterzuteilung
@@ -1194,9 +1200,10 @@ b. Listengruppen
 eine Listengruppe.
 2 Besteht eine Liste nur in einem Wahlkreis, bildet sie ebenfalls
 eine Listengruppe.
-3 Eine Listengruppe nimmt an der Sitzverteilung nur teil, wenn
-wenigstens eine ihrer Listen mindestens 5% aller Parteistimmen des
-betreffenden Wahlkreises erhalten hat.34
+3 Eine Listengruppe nimmt an der Sitzverteilung nur teil, wenn entweder47
+a. wenigstens eine ihrer Listen mindestens 5% aller Parteistimmen
+des betreffenden Wahlkreises erhalten hat oder
+b. ihre Listen zusammen mindestens 3% aller Parteistimmen im ganzen Kanton erhalten haben.
 
 c. Oberzuteilung
 auf die Listengruppen
@@ -1223,25 +1230,20 @@ a.28 jeder Wahlkreis die ihm von der Direktion zugewiesene Zahl von
 Sitzen erhält,
 b. jede Listengruppe die ihr gemäss Oberzuteilung zustehende Zahl
 von Sitzen erhält.
-
-e. Sitzverteilung
-innerhalb
-der Listen15
-
-§ 105. 1 Die einer Liste zugewiesenen Sitze werden nach Massgabe der Kandidatenstimmen auf die kandidierenden Personen verteilt. Bei gleicher Stimmenzahl erhält die auf der Liste zuerst genannte
-Person den Sitz.
-
 26
 
 Gesetz über die politischen Rechte (GPR)
 
 161
 
+§ 105. 1 Die einer Liste zugewiesenen Sitze werden nach Mass- e. Sitzverteilung
+gabe der Kandidatenstimmen auf die kandidierenden Personen ver- innerhalb 15
+teilt. Bei gleicher Stimmenzahl erhält die auf der Liste zuerst genannte der Listen
+Person den Sitz.
 2 Die nicht gewählten Personen sind Ersatzleute in der Reihenfolge
 der erzielten Kandidatenstimmen.
 3 Werden einer Liste mehr Sitze zugeteilt, als sie kandidierende
 Personen enthält, gelten die Regeln über die Bezeichnung einer Ersatzperson und über die Nachwahl.
-
 § 106.21 Die Direktion teilt den Gewählten die Wahl mit und ver- Abschluss
 öffentlicht die Wahlergebnisse (§ 81).
 a. Mitteilung
@@ -1270,11 +1272,7 @@ ihrer Vereidigung.
 § 110. 1 Für die Wahl der Zürcher Mitglieder des Nationalrates Nationalrat
 sind die Wahlvorschläge bis spätestens am elften Donnerstag vor dem
 Wahltag (73. Tag) der Direktion einzureichen.
-2 Die Listennummern werden gemäss § 92 verteilt, wobei bei der
-Vertretung der Listen im Rat und bei der Vertretungsstärke nur die
-Zürcher Mitglieder des Rates berücksichtigt werden.
-
-1. 4. 20 - 108
+1. 7. 21 - 113
 
 27
 
@@ -1282,6 +1280,9 @@ Zürcher Mitglieder des Rates berücksichtigt werden.
 
 Gesetz über die politischen Rechte (GPR)
 
+2 Die Listennummern werden gemäss § 92 verteilt, wobei bei der
+Vertretung der Listen im Rat und bei der Vertretungsstärke nur die
+Zürcher Mitglieder des Rates berücksichtigt werden.
 3 Für die Zustellung der Wahlzettel an die Stimmberechtigten gilt
 die Mindestfrist des Bundesrechts.
 
@@ -1293,7 +1294,7 @@ sinngemäss zur Anwendung.
 3 Bildet das Gemeindegebiet einen einzigen Wahlkreis, kommt
 § 104 nicht zur Anwendung.33
 4 Ist das Gemeindegebiet in mehrere Wahlkreise eingeteilt, kann
-die Gemeindeordnung vom Quorum gemäss § 102 Abs. 3 abweichen.33
+die Gemeindeordnung von den Quoren gemäss § 102 Abs. 3 abweichen.47
 § 112.26
 § 113.43
 § 114.19
@@ -1320,7 +1321,6 @@ Abs. 1 KV5.21
 2 Enthält eine Initiative Begehren verschiedener Art, müssen diese
 einen hinreichenden inneren Zusammenhang aufweisen. Vorbehalten
 bleiben Initiativen auf Gesamtrevision der Kantonsverfassung5.
-
 28
 
 Gesetz über die politischen Rechte (GPR)
@@ -1358,7 +1358,7 @@ Amtsblatt.
 2 Mit der Veröffentlichung beginnt die Frist zur Einreichung der
 Unterschriften gemäss Art. 27 KV5.
 
-1. 4. 20 - 108
+1. 7. 21 - 113
 
 29
 
@@ -1437,7 +1437,7 @@ beschlossen hat, einen Gegenvorschlag ausarbeiten zu lassen,
 b. innert 30 Monaten nach Einreichung der Initiative in den übrigen
 Fällen.
 
-1. 4. 20 - 108
+1. 7. 21 - 113
 
 31
 
@@ -1528,7 +1528,7 @@ des Kantonsrates in schriftlicher Form begründen.
 Initiativkomitee
 2 Die vorberatende Kommission kann eine Vertretung des Initiativkomitees zur Begründung der Initiative anhören. Sie kann der Vertretung einen allfälligen Gegenvorschlag zur Stellungnahme unterbreiten.44
 
-1. 4. 20 - 108
+1. 7. 21 - 113
 
 33
 
@@ -1634,7 +1634,7 @@ Unterschriftensammlung fälscht oder sich bei der Unterschriftensammlung bestech
 2 Die Unterzeichnung der Unterschriftenliste richtet sich nach den
 entsprechenden Bestimmungen über die Volksinitiative.
 
-1. 4. 20 - 108
+1. 7. 21 - 113
 
 35
 
@@ -1726,7 +1726,7 @@ Gemeindevorstand, an die Stelle des Kantonsrates das Gemeindeparlament.
 b. An die Stelle des Amtsblattes tritt das Publikationsorgan der
 Gemeinde.
 
-1. 4. 20 - 108
+1. 7. 21 - 113
 
 37
 
@@ -1821,7 +1821,7 @@ Stelle des Kantonsrates das Gemeindeparlament.
 b. An die Stelle des Kantonsratsreferendums tritt das Parlamentsreferendum.
 c. An die Stelle eines Kantonsratsbeschlusses tritt ein Beschluss des
 Gemeindeparlaments.
-1. 4. 20 - 108
+1. 7. 21 - 113
 
 39
 
@@ -1920,7 +1920,7 @@ Das Gesetz über das katholische Kirchenwesen vom 7. Juli 1963: . . .13
 Das Gerichtsverfassungsgesetz vom 13. Juni 1976: . . .13
 Das Landwirtschaftsgesetz vom 2. September 1979: . . .13
 
-1. 4. 20 - 108
+1. 7. 21 - 113
 
 41
 
@@ -1942,6 +1942,12 @@ Vorlage beschlossen, so gilt für das Referendum das bisherige Recht.
 2 In den übrigen Fällen entscheidet der Regierungsrat über den
 Zeitpunkt des Inkrafttretens.
 
+Übergangsbestimmung zur Änderung vom 30. November 2020
+(OS 76, 191)
+Im Zeitpunkt des Inkrafttretens der Änderung vom 30. November
+2020 gewählte Mitglieder von Behörden oder Organen können wiedergewählt werden, auch wenn eine Unvereinbarkeit gemäss § 25 Abs. 2
+lit. a vorliegt.
+
 1
 
 OS 58, 289.
@@ -1949,14 +1955,6 @@ In Kraft seit 1. Januar 2005 (OS 59, 194). Vom Bund genehmigt am 5. Dezember 200
 3 ABl 2002, 1507.
 4 ABl 2003, 517.
 5 LS 101.
-6 LS 131.1.
-7 LS 175.2.
-8 LS 182.1.
-9 SR 101.
-10 SR 161.1.
-11 SR 195.1.
-12 SR 311.0.
-13 Text siehe OS 58, 289.
 2
 
 42
@@ -1965,9 +1963,17 @@ Gesetz über die politischen Rechte (GPR)
 
 161
 
-14
+6
 
-Eingefügt durch G vom 17. November 2003 (OS 59, 69). In Kraft seit 1. Januar
+LS 131.1.
+LS 175.2.
+8 LS 182.1.
+9 SR 101.
+10 SR 161.1.
+11 SR 195.1.
+12 SR 311.0.
+13 Text siehe OS 58, 289.
+14 Eingefügt durch G vom 17. November 2003 (OS 59, 69). In Kraft seit 1. Januar
 2005 (OS 59, 194).
 15 Fassung gemäss G vom 17. November 2003 (OS 59, 69). In Kraft seit 1. Januar
 2005 (OS 59, 194).
@@ -1997,7 +2003,18 @@ Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 568; ABl 2009,
 1489). In Kraft seit 1. Januar 2011.
 27 Eingefügt durch G über die Unterstellung der Steuerrekurskommissionen und
 der Baurekurskommissionen unter das Verwaltungsgericht vom 13. September 2010 (OS 65, 953; ABl 2010, 266). In Kraft seit 1. Januar 2011.
-28 Fassung gemäss G über die Unterstellung der Steuerrekurskommissionen und
+7
+
+1. 7. 21 - 113
+
+43
+
+161
+28
+
+Gesetz über die politischen Rechte (GPR)
+
+Fassung gemäss G über die Unterstellung der Steuerrekurskommissionen und
 der Baurekurskommissionen unter das Verwaltungsgericht vom 13. September 2010 (OS 65, 953; ABl 2010, 266). In Kraft seit 1. Januar 2011.
 29 Fassung gemäss Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht
 vom 25. Juni 2012 (OS 67, 443; ABl 2011, 2567). In Kraft seit 1. Januar 2013.
@@ -2005,17 +2022,7 @@ vom 25. Juni 2012 (OS 67, 443; ABl 2011, 2567). In Kraft seit 1. Januar 2013.
 seit 1. Mai 2013.
 31 Aufgehoben durch G vom 23. April 2012 (OS 68, 133; ABl 2011, 3157). In
 Kraft seit 1. Mai 2013.
-
-1. 4. 20 - 108
-
-43
-
-161
-32
-
-Gesetz über die politischen Rechte (GPR)
-
-Nummerierung gemäss G vom 23. April 2012 (OS 68, 133; ABl 2011, 3157). In
+32 Nummerierung gemäss G vom 23. April 2012 (OS 68, 133; ABl 2011, 3157). In
 Kraft seit 1. Mai 2013.
 33 Eingefügt durch Gemeindegesetz vom 20. April 2015 (OS 72, 183; ABl 201304-19). In Kraft seit 1. Januar 2018.
 34 Fassung gemäss Gemeindegesetz vom 20. April 2015 (OS 72, 183; ABl 201304-19). In Kraft seit 1. Januar 2018.
@@ -2038,5 +2045,9 @@ Kraft seit 1. April 2018.
 seit 1. Mai 2020.
 45 Fassung gemäss Kantonsratsgesetz vom 25. März 2019 (OS 74, 387). In Kraft
 seit 1. Mai 2020.
+46 Fassung gemäss G vom 30. November 2020 (OS 76, 191; ABl 2018-06-29). In
+Kraft seit 1. Juli 2021.
+47 Fassung gemäss G vom 30. November 2020 (OS 76, 193; ABl 2018-07-13). In
+Kraft seit 1. Juli 2021.
 
 44
