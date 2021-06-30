@@ -1,354 +1,669 @@
 ---
 jurisdiction: "NE"
 number: "931.1"
-title: "Loi sur les mines et les carrières"
+title: "Loi sur l’utilisation du sous-sol"
 lang: "fr"
-version: "2014-08-01"
-source: "https://www.lexfind.ch/tolv/59444/fr"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/207738/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11251"
 format: "pdf"
 ---
 
 931.1
-22
-mai
-1935
+26
+janvier
+2021
 
 Loi
-sur les mines et les carrières (LMiCa)1)
+sur l’utilisation du sous-sol (LUSS)
 
-Etat au
-er
-1 août 2014
+État au
+1er juillet 2021
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
-vu l'article 664 du code civil suisse2);
-sur la proposition du Conseil d'Etat,
-décrète:
+vu le Code civil suisse, du 10 décembre 19071) ;
+sur la proposition du Conseil d'État, du 23 octobre 2018 ;
+sur la proposition de la commission temporaire Exploitation durable du sous-sol,
+du 16 décembre 2020,
+décrète :
 
 TITRE PREMIER
-Des mines
-Article premier Sont propriété de l'Etat et ne peuvent être exploités que par
-l'Etat ou par ceux auxquels il en aura octroyé la concession les gisements de:
-1. minerais métallifères;
-2. houilles, lignites et tous autres combustibles fossiles, à l'exception de la
-tourbe; graphite, asphalte, bitume, pétrole et autres huiles minérales;
-3. soufre et arsenic, natifs ou combinés; alun et sels solubles à base de
-métaux;
-4. sel gemme et autres sels associés dans le même gisement, ainsi que les
-sources d'eau salée, d'eau thermale et minérale;
-5. matières rares et précieuses.
-Art. 2 Toute personne, fût-ce même le propriétaire du terrain, qui se propose
-de faire la recherche de mines doit, pour être au bénéfice des dispositions des
-articles 8 et 9 ci-après, avoir obtenu préalablement du Conseil d'Etat un permis
-de recherches.
-Art. 3 1Le permis de recherches est accordé pour une ou plusieurs
-substances; il n'en peut être délivré plusieurs simultanément pour la même
-substance dans le même périmètre.
+Dispositions générales
+But
+
+Article premier La loi a pour but de permettre et de fixer les conditions d'une
+utilisation du sous-sol conforme au développement durable et respectueuse de
+l’environnement ainsi que des ressources en eau.
+
+Objet
+
+Art. 2 La loi régit l’utilisation du sous-sol, détermine les biens qui sont la
+propriété de l’État dont l’exploitation est soumise à un monopole et règle les
+procédures applicables.
+
+Champ
+d’application
+
+Art. 3
+
+La loi s’applique à toute forme d’utilisation du sous-sol.
+
+1
+
 2
 
-Le permis n'est valable que pour le temps et le périmètre qui y sont
-déterminés. Ses limites et sa durée peuvent être étendues ultérieurement
-suivant les circonstances.
+Sont notamment visés :
+
+a) l’exploitation de matières premières ;
+b) la géothermie profonde ;
+c) le stockage souterrain de fluides ou de gaz par injection directe depuis la
+surface ;
+d) la prospection et l’exploration.
+La législation en matière de protection de l’environnement, des eaux ainsi que
+des constructions est réservée.
 3
 
-Il fixe les conditions à observer par le porteur du permis et l'astreint, en
-particulier, à fournir, avant le commencement de chaque exploration, les
-sûretés nécessaires pour la réparation du dommage qui serait causé au
-propriétaire du sol. A défaut d'une entente amiable entre les intéressés, la loi
-sur l'expropriation pour cause d'utilité publique3) est applicable.
-1)
+Définitions
 
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45)
-RLN I 641
-2)
-RS 210
-3)
-RSN 710; actuellement L du 26 janvier 1987
+Art. 4 Au sens de la présente loi, on entend par :
+a) le sous-sol : le sol souterrain au-delà de la profondeur utile à l'exercice de la
+propriété privée ;
+b) l’utilisation : toutes les activités telles que la prospection, l’exploration,
+l’exploitation et l’extraction ;
+
+FO 2021 No 7
+1) RS 210
 
 1
 
 931.1
-Art. 4 Le permis de recherches ne donne pas, sans le consentement formel
-du propriétaire, le droit de faire des travaux d'exploration dans les enclos
-murés, cours ou jardins attenant aux habitations, ni dans d'autres terrains lui
-appartenant à une distance moindre de 50 mètres desdites clôtures et
-habitations.
-Art. 5 1Le permis cesse d'être valable si les recherches n'ont pas été
-entreprises dans le délai fixé.
+c) la prospection : la recherche d’informations sur un terrain, par des méthodes
+non-invasives (indirectes) et invasives (directes) ainsi que des démarches
+documentaires ;
+d) l’exploration : l’ensemble de techniques de prospection qui ont recours aux
+méthodes invasives telles que les forages ou sondages physiques ;
+e) l’exploitation : les activités qui font usage du sol ou du sous-sol relatives à
+une ressource extraite, y compris le stockage ou, cas échéant, un premier
+traitement ou une première étape de distribution ;
+f) l’extraction : les actions destinées à extraire concrètement une ressource du
+milieu naturel dans lequel elle est disponible, sous forme de volumes de
+matières ou d’énergie ;
+g) les matières premières : les ressources de matière non renouvelable ;
+h) l’énergie géothermique : l’énergie de la chaleur de la terre stockée sous la
+surface terrestre ;
+i) la géothermie profonde : l'exploitation de l’énergie géothermique à plus de
+400 mètres de profondeur, permettant de produire chaleur et électricité grâce
+à de hautes températures.
+Utilisations
+prohibées
+
+Art. 5 La prospection et l’exploitation de gisements d’hydrocarbures sont
+interdites.
+
+Propriété et
+monopole
+
+Art. 6 1Le sous-sol, son utilisation aux fins de stockage de fluides ou de gaz,
+ses matières premières et l’énergie géothermique profonde sont la propriété de
+l’État.
 2
 
-Il peut être retiré si l'explorateur n'observe pas les conditions qui ont été
-fixées.
-Art. 6 Le permis ne peut être transféré sans l'autorisation du Conseil d'Etat.
-Art. 74) 1Afin de constater sa découverte, l'inventeur dépose au Département
-du développement territorial et de l'environnement (ci-après: le département)
-un échantillon de la substance, avec l'indication du lieu où elle a été trouvée.
-2
+Leur exploitation est soumise à un monopole qui peut être concédé à un tiers.
 
-La découverte date du jour de ce dépôt.
+Permis d’étude
 
-Art. 8 1La préférence pour la concession d'une mine appartient au porteur du
-permis qui a fait constater sa découverte.
-2
+Art. 7 La prospection est soumise à un permis d’étude, y compris pour le
+propriétaire du bien-fonds concerné.
 
-Si, dans les trois mois qui suivent cette constatation, l'inventeur n'a pas
-demandé de concession, il est déchu du droit de préférence, à moins qu'il n'ait
-obtenu du Conseil d'Etat une prolongation de ce délai.
-Art. 9 1Le droit de préférence consiste dans le droit d'obtenir, à conditions
-égales, la concession de la mine, si cette concession est accordée.
-2
+Concession
 
-Il se converti en un droit à une indemnité réglée par le Grand Conseil et
-comprenant, outre le remboursement des frais des recherches, une équitable
-rémunération, si l'Etat entend se réserver l'exploitation de la mine ou s'il la
-concède à des tiers qui consentiraient des conditions plus avantageuses. Dans
-ce dernier cas, l'indemnité est due par le concessionnaire.
-Art. 10 Toute demande de concession de mines doit être adressée au
-Conseil d'Etat.
-Art. 11 Le demandeur de concession doit justifier des facultés nécessaires
-pour entreprendre et conduire les travaux, ainsi que pour satisfaire aux
-redevances et indemnités qui lui seront imposées par l'acte de concession.
-Art. 125) 1La demande demeure déposée, avec toutes les pièces, pendant au
-moins soixante jours au département, où chacun pourra en prendre
-connaissance.
-2
-
-Ce dépôt est publié par trois insertions dans la Feuille officielle.
-
-4)
-
-5)
+Art. 8 1L'exploitation des biens propriété de l'État est soumise à concession, y
+compris pour le propriétaire du bien-fonds concerné.
+Un site ne peut être l’objet que d’une concession.
 
 2
-
-La désignation du département a été adaptée en application de l'article 2 de la L portant
-modification de la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale, du
-er
-25 juin 2013 (FO 2013 N° 27), avec effet au 1 août 2013.
-Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
-
-931.1
 3
 
-Ceux qui se croiraient fondés à s'opposer à la demande de concession
-devront exposer leurs motifs par écrit au département dans ledit délai de
-soixante jours.
-4
-
-Les demandes en concurrence seront reçues jusqu'à l'expiration du même
-délai.
-Art. 13 Le Conseil d'Etat peut faire procéder à une expertise sur toute
-question que soulève la demande de concession.
-Art. 14 1Les frais de publicité et d'étude de la demande de concession sont à
-la charge du demandeur.
-2
-
-Ce dernier peut être requis de fournir au préalable des garanties suffisantes
-pour en assurer le paiement, sous peine d'être considéré comme renonçant à
-sa demande.
-Art. 15 1Le Grand Conseil, sur le rapport du Conseil d'Etat, statue sur les
-demandes de concession. Il fixe la durée et les conditions de la concession.
-2
-
-Les règles suivantes forment le droit commun en matière de concession de
-mines et sont applicables à tout concessionnaire.
-Art. 16 La concession ne peut être transférée sans autorisation du Grand
-Conseil.
-Art. 17 Tout concessionnaire est tenu d'avoir, en cette qualité et pour les
-affaires de la concession, un domicile dans le canton entraînant attribution de
-for.
-Art. 18 La cession des immeubles et des droits immobiliers nécessaires à
-l'exploitation des mines doit s'opérer de la manière prescrite par la législation
-sur l'expropriation pour cause d'utilité publique.
-Art. 19 1La mine doit être ouverte et exploitée conformément aux règles de
-l'art et aux dispositions établies pour la protection des personnes et des
-propriétés.
-2
-
-Le concessionnaire est tenu de se conformer aux règlements qui seront
-élaborés et aux ordres spéciaux qui pourraient lui être donnés par le Conseil
-d'Etat.
-Art. 20 Aucune excavation souterraine ne peut être ouverte ou poursuivie à
-une distance horizontale de moins de 50 mètres des voies de communication,
-cours d'eau et bâtiments, avant que les fonctionnaires chargés de l'inspection
-des mines aient prescrit les mesures qui pourraient être nécessaires pour
-prévenir tout dommage.
-Art. 21 Le Conseil d'Etat a toujours le droit d'interdire l'exploitation dans les
-parties de la mine où elle ne pourrait se faire sans compromettre la sécurité
-publique, la sûreté des ouvriers, la conservation des voies de communication,
-la solidité des bâtiments, l'usage des sources nécessaires à l'alimentation des
-
-3
-
-931.1
-villes, villages, hameaux et établissements publics, ou la conservation de la
-mine elle-même.
-Art. 22 1Lorsque l'exploitation normale de la mine ne compromettrait que
-quelques habitations ou établissements particuliers ou leurs dépendances
-immédiates, le Conseil d'Etat décidera souverainement eu égard à
-l'importance relative des intérêts en conflit, s'il y a lieu d'interdire cette
-exploitation ou d'obliger le concessionnaire à requérir l'expropriation préalable
-desdits bâtiments ou établissements et de leurs dépendances.
-2
-
-Les parties seront entendues.
-
-Art. 23 Le concessionnaire est tenu d'indemniser les tiers de tout dommage
-causé directement ou indirectement par les travaux auxquels l'autorise
-l'exploitation régulière de la mine.
-Art. 24 1Dans le cas de mines voisines, un des concessionnaires peut être
-autorisé par le Conseil d'Etat , à défaut d'entente entre les intéressés, et ceuxci entendus, à exécuter dans les autres mines tous les travaux de secours,
-distincts de ceux desdites mines, destinés à faciliter l'aérage, l'épuisement et le
-sortage.
-2
-
-Ces travaux sont considérés comme des dépendances de la mine pour le
-service de laquelle ils auront été exécutés.
-3
-
-Un concessionnaire de mines peut être également autorisé, dans les mêmes
-conditions, à mettre ses travaux en communication avec ceux des mines
-voisines, pour le service de l'aérage, de l'épuisement ou pour la sortie des
-ouvriers en cas de danger.
-Art. 25 1Toutes les fois qu'une exploitation est abandonnée, pour quelque
-cause que ce soit, déchéance, renonciation volontaire, épuisement de la mine
-ou expiration de la concession, le concessionnaire est tenu d'exécuter, s'il y a
-lieu, tous les travaux de consolidation nécessaires pour assurer la stabilité
-parfaite de la superficie et des terrains environnants.
-2
-
-Faute par lui d'obtempérer à l'invitation qui lui est faite à cet égard, lesdits
-travaux sont exécutés à ses frais, sur l'ordre du Conseil d'Etat.
-Art. 26 1La concession s'éteint de plein droit si la mine n'est pas mise en
-exploitation dans le délai de deux ans dès la date de l'acte de concession ou
-cesse d'être exploitée pendant deux année consécutives.
-2
-
-Le concessionnaire pourra, dans les six mois dès l'expiration des délais cidevant, demander au Grand Conseil d'être relevé de cette péremption s'il
-justifie que son inaction a été causée par des circonstances de force majeure.
-Art. 27 La déchéance de la concession sera prononcée par le Grand Conseil
-si le concessionnaire contrevient gravement aux prescriptions de la présente
-loi ou aux clauses de la concession.
-Art. 28 1La concession s'éteint par l'expiration du temps pour lequel elle a été
-accordée. Elle peut être renouvelée.
-
-4
-
-931.1
-2
-
-Le renouvellement de la concession a lieu suivant la procédure fixée pour
-l'octroi de la concession primitive.
-3
-
-Si le renouvellement est refusé, soit parce que l'Etat entend se réserver
-l'exploitation de la mine, soit parce qu'il la concède à des tiers qui
-consentiraient des conditions plus avantageuse, l'ancien concessionnaire a
-droit à une indemnité équitable représentant la valeur des ouvrages encore
-utiles.
-Art. 296) 1Tous les objets d'histoire naturelle ainsi que les antiquités,
-monnaies, médailles, armes, etc., trouvés dans les travaux de recherches ou
-d'exploitation des mines, demeurent la propriété de l'Etat.
-2
-
-Le département sera informé chaque fois qu'une trouvaille de ce genre aura
-été faite.
+Une concession ne peut porter que sur une seule activité.
 
 TITRE II
-Des carrières en galerie
-Art. 307) Les matériaux qui ne sont pas compris dans la régale des mines
-appartiennent au propriétaire du sol et peuvent être exploités librement par luimême ou de son consentement, sous réserve des dispositions de la loi sur
-l'extraction de matériaux, du 31 janvier 1991.
-Art. 31 1Nul ne peut entreprendre l'exploitation de carrière en galerie sans en
-avoir obtenu préalablement l'autorisation du Conseil d'Etat.
+Conditions d'utilisation
+CHAPITRE PREMIER
+Conditions et dispositions communes à la prospection et à
+l'exploitation
+Conditions
+personnelles
+
+Art. 9 Le requérant d'un permis d'étude ou d'une concession doit remplir les
+conditions suivantes :
+a) être une personne physique ou morale ou une collectivité publique
+neuchâteloise ;
+b) être solvable ;
+
 2
 
-A la demande d'autorisation sera joint un profil géologique des terrains
-intéressés par l'exploitation, ainsi qu'un exposé des travaux projetés.
+931.1
+c) être à même d'offrir, avant la prospection ou l'exploitation, les sûretés
+nécessaires pour garantir la réparation de tout dommage causé au sous-sol,
+au propriétaire du fonds concerné, à l'environnement ou aux ressources en
+eaux ;
+d) avoir son domicile ou son siège dans le canton de Neuchâtel ;
+e) disposer de moyens suffisants et adéquats pour parvenir au terme de la
+prospection ;
+f) disposer des aptitudes techniques pour mener les travaux dans le respect
+des règles de l’art ;
+g) avoir conclu et produit une assurance responsabilité civile couvrant les
+dommages causés à autrui. Cette assurance doit couvrir toute la durée du
+permis et de la concession ;
+h) remettre régulièrement à l’État un rapport sur les données géologiques et
+hydrologiques et leur interprétation. Le Conseil d’État fixe la fréquence de la
+remise du rapport ;
+i) être à même de financer la remise en état du site et l’évacuation des déchets
+si la prospection n’aboutit pas à une concession.
+Conditions
+matérielles
+
+Art. 10 1L'utilisation requise ne doit en aucun cas porter atteinte à
+l'environnement ou aux ressources en eaux.
+2
+
+Les prescriptions en matière d'aménagement du territoire, de protection de la
+nature et du paysage, de protection de l’environnement et des eaux, de police
+sanitaire, d'agriculture, de construction et d'énergie doivent être respectées.
+L’utilisation doit permettre une remise en état du site en cas de cessation des
+activités.
 3
 
-Le Conseil d'Etat pourra toujours, si les renseignements fournis ne lui
-paraissent pas suffisants, faire procéder à une expertise aux frais du
-propriétaire.
-4
+Contenu de la
+demande
 
-L'autorisation sera refusée si l'exploitation ne peut se faire sans péril pour les
-ouvriers, pour la stabilité des terrains environnants ou pour la conservation des
-sources servant à l'alimentation publique.
-Art. 328) 1Le Conseil d'Etat fait contrôler par les fonctionnaires chargés de
-l'inspection des mines l'exploitation des carrières en galerie, dans le but
-d'assurer la sécurité de leur personnel, du domaine public ou des propriétés
-voisines, et de vérifier si les exploitants ne commettent pas des empiétements
-au-delà du périmètre qu'ils ont le droit d'exploiter.
+Art. 11
+
+1
+
+La demande de permis d'étude ou de concession :
+
+a) décrit le périmètre, la durée et les méthodes de prospection, respectivement
+d'exploitation ;
+b) décrit l'exploitation envisagée ;
+c) démontre les moyens mis en œuvre pour éviter de porter atteinte à
+l'environnement et aux ressources en eau et pour remettre le site en état ;
+d) est accompagnée de l'accord écrit des propriétaires fonciers concernés s'ils
+ne sont pas requérants.
 2
 
-Le département fait dresser et tenir constamment à jour, aux frais des
-propriétaires, un plan de chacune des exploitations.
-Art. 339) Les propriétaires de carrières en galerie sont tenus de prendre
-toutes les mesures de sécurité prescrites par le département et, s'ils tardent ou
+La demande de concession se réfère en plus au rapport de prospection.
 
-6)
-7)
-8)
-9)
+3
 
-Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
-Teneur selon L du 31 janvier 1991 (RLN XVI 3)
-Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
-er
-Teneur selon L du 27 juin 1979, avec effet au 1 juillet 1980 (RLN VI 356) et L du 25 janvier
-2005 (FO 2005 N° 10) avec effet au 31 mai 2005
+Le requérant adresse sa demande écrite et motivée au Conseil d'État.
+
+Devoir
+d’information
+
+Art. 12 1Le titulaire d’un permis d’étude ou d’une concession informe
+immédiatement les autorités compétentes de la découverte :
+a) de toute trouvaille archéologique ;
+b) de toute matière première autre que celle objet du permis ou de la
+concession ;
+c) d’une nappe phréatique ;
+d) d’une formation karstique importante.
+
+3
+
+931.1
+Ce devoir d’information s’applique même si la découverte va au-delà du
+périmètre de prospection ou d’exploitation.
+2
+
+CHAPITRE 2
+Prospection
+Prospection
+préalable
+
+Art. 13
+
+1
+
+Toute exploitation du sous-sol doit être précédée d'une prospection.
+
+2
+
+Le but de la prospection est d'établir si la nature du sous-sol se prête à
+l'exploitation envisagée, de recenser les biens à protéger et les moyens à mettre
+en œuvre à cet effet.
+Activité soumise à
+permis d'étude
+
+Art. 14 Un permis d'étude est nécessaire pour la prospection du sous-sol.
+
+Permis d'étude
+
+Art. 15 1Le permis d'étude est octroyé par le Conseil d'État si les conditions
+personnelles et matérielles définies par la loi sont remplies.
+2
+
+Il peut être assorti de charges et d'autres conditions. Ses limites et sa durée
+peuvent être modifiées ultérieurement suivant les circonstances.
+3
+
+Il est personnel et ne peut être transféré sans l'autorisation du Conseil d'État.
+
+Caducité et retrait
+
+Art. 16 1Le permis d'étude devient caduc si la prospection ne débute pas dans
+les délais fixés ou s'il n'a pas été prolongé à son échéance.
+2
+
+Le Conseil d'État peut le retirer si le titulaire n'en respecte pas la teneur ou les
+conditions.
+Procédure
+
+Art. 17 1Le département désigné par le Conseil d'État (ci-après : le
+département) transmet la demande aux services cantonaux et aux communes
+concernés pour préavis.
+2
+
+À l'issue de l'examen du dossier, le département établit un préavis de synthèse
+à l'attention du Conseil d'État.
+3
+
+Le Conseil d'État statue sur la demande par voie de décision. En cas d'octroi,
+il statue également sur le montant et la nature des sûretés à déposer.
+Droits du titulaire
+
+Art. 18 Le titulaire d'un permis d'étude a le droit de prospecter le sous-sol aux
+conditions définies par le permis.
+
+Dépôt des sûretés
+et contrôle
+
+Art. 19 1Le titulaire d'un permis d'étude dépose les sûretés nécessaires avant
+le début de la prospection.
+Le service désigné par le Conseil d’État contrôle pendant la prospection que
+les conditions du permis d'étude sont respectées.
+2
+
+Dépôt du rapport
+de prospection
+
+Art. 20 1À l'issue de la prospection, le titulaire du permis dépose auprès du
+Conseil d'État un rapport de prospection qui :
+a) décrit les matières premières trouvées et la nature du sous-sol ;
+b) analyse les potentialités d'exploitation de matières premières, de géothermie
+profonde ou de stockage ;
+c) indique les biens à protéger en vue d'une exploitation ;
+
+4
+
+931.1
+d) évalue les risques environnementaux.
+2
+
+Le dépôt du rapport crée en faveur du titulaire du permis un droit de préférence.
+
+3
+
+Les résultats issus de la prospection et des analyses du sous-sol sont à mettre
+à disposition de l’autorité cantonale. Elle peut utiliser les connaissances qui en
+découlent dans l’exercice de ses tâches.
+Le canton répertorie l’emplacement et le déroulement des forages et des
+sondages géophysiques effectués ainsi que les résultats obtenus.
+4
+
+Droit de
+préférence
+
+Art. 21 1Le droit de préférence consiste à privilégier la personne qui dépose un
+rapport de prospection en cas de demande d’un tiers relative à l'octroi d'une
+concession sur le site prospecté.
+2
+
+Le droit de préférence se limite aux exploitations potentielles expressément
+relatées dans le rapport.
+3
+
+Si, dans les douze mois qui suivent le dépôt du rapport de prospection, le
+titulaire du permis d'étude n'a pas demandé de concession, il est déchu du droit
+de préférence, sous réserve d'une prolongation de ce délai par le Conseil d'État.
+Réserve de l'État
+
+Art. 22 1L'État peut se réserver l'exploitation du sous-sol prospecté ou la
+concéder à des tiers qui consentiraient des conditions plus avantageuses.
+2
+
+Le droit de préférence est alors converti en un droit au remboursement des frais
+réels de prospection, majoré de 10% au maximum.
+3
+
+Si l'État concède l'exploitation à un tiers, l'indemnité visée à l'alinéa 2 ci-dessus
+est due par ce dernier.
+
+CHAPITRE 3
+L'exploitation du sous-sol
+Section 1 : procédure d'octroi de la concession
+Activités soumises
+à concession
+
+Art. 23 1Une concession est nécessaire pour toute exploitation du sous-sol et
+notamment le stockage, l'extraction de matières premières, la géothermie
+profonde et les carrières en galerie.
+2
+
+L'exploitation de l'énergie géothermique, quelle que soit sa profondeur, à partir
+d'une puissance totale de 1 méga Watt (MW) est également soumise à
+concession.
+Consultation et
+publication
+
+Art. 24 1Le dossier de demande de concession est déposé auprès du
+département où chacun peut le consulter durant 60 jours.
+2
+
+Le département informe les communes concernées du dépôt et le rend public
+par trois insertions dans la Feuille officielle.
+Expertise, frais et
+garanties
+
+Art. 25 1Le Conseil d'État peut faire procéder à une expertise sur toute
+question que soulève la demande de concession.
+2
+
+Les frais de publicité, d'expertise et d'étude de la demande de concession sont
+à la charge du demandeur.
+Oppositions
 
 5
 
 931.1
-se refusent à les exécuter, le département pourra leur interdire l'exploitation et
-faire faire à leur frais les travaux nécessaires.
-Art. 34 Les dispositions des articles 20, 21, 24 et 25 sont applicables par
-analogie aux carrières en galerie.
-
-TITRE IIA
-Moratoire en matière de forages10)
-Art. 34a11) 1Dans le cadre de permis de recherche ou d'octroi de concessions,
-aucun forage destiné à la recherche ou à l'extraction d'hydrocarbures n'est
-autorisé avant le 30 juin 2024.
+Art. 26 1Pendant le délai de publication, les oppositions aux demandes de
+concessions sont adressées, par écrit et motivées, au département.
 2
 
-Par hydrocarbures, on entend le pétrole et le gaz naturel sous toutes les
-formes dans lesquelles ils peuvent être présents dans le sol.
+La procédure d'opposition est gratuite.
+
+3
+
+Pour toute demande de concession publiée entre le 7 juillet et le 25 juillet, le
+délai d'opposition échoit le 24 septembre. Le délai n'est pas suspendu pendant
+les vacances judiciaires prévues par la législation sur la procédure
+administrative.
+Compétitions
+
+Art. 27 1En cas de compétition entre deux ou plusieurs requérants ou entre un
+requérant et un opposant qui présente une demande dans le délai d'opposition,
+le département, toutes publications faites, cherche à concilier les intérêts
+contradictoires.
+S'il n'y parvient pas et en cas d’octroi, il donne la préférence au requérant qui
+sert le mieux les intérêts généraux et utilise le sous-sol de manière optimale.
+2
+
+Décision et
+conditions d'octroi
+
+Art. 28 1Après consultation du Grand Conseil, le Conseil d'État, statue sur les
+demandes de concession et les oppositions par voie de décision.
+2
+
+Une concession peut être accordée aux conditions cumulatives suivantes :
+
+a) les conditions personnelles et matérielles définies par la loi doivent être
+remplies ;
+b) le sous-sol se prête à l'utilisation sollicitée ;
+c) aucun intérêt public ou privé prépondérant ne s'oppose à l'utilisation
+sollicitée.
+Le Conseil d’État fixe dans l’acte de concession la durée de celle-ci, la
+redevance et son montant ainsi que les charges et autres conditions relatives
+notamment :
+3
+
+a) à la responsabilité pour les risques particuliers du projet ;
+b) à la remise en état du site à l’échéance de la concession et à l’évacuation
+des déchets ;
+c) à la garantie du financement des mesures de la lettre précédente, dans les
+10 ans qui suivent l’échéance de la concession.
+Concession
+
+Art. 29
+
+1
+
+La concession est établie une fois la décision d'octroi entrée en force.
+
+2
+
+Elle est personnelle et ne peut être transférée sans l'autorisation du Conseil
+d'État.
+
+Section 2 : droits et obligations du concessionnaire
+Droit d'exploiter
+
+Art. 30 Le concessionnaire a le droit d'exploiter le sous-sol aux conditions
+définies par la concession.
+
+Ouvrages et
+travaux
+
+Art. 31 1Le concessionnaire exécute les ouvrages et les travaux selon les
+plans approuvés.
+2
+
+Il ne peut les modifier sans l'autorisation préalable de l'autorité concédante.
+
+3
+
+Il les exploite dans le respect des règles de l'art et des dispositions établies pour
+la protection des personnes et des biens.
+6
+
+931.1
+4
+
+Il se conforme aux ordres des autorités compétentes habilitées à contrôler
+régulièrement l'exploitation.
+Suspension de
+l’exploitation
+
+Art. 32 Le Conseil d'État a toujours le droit d'interdire l'exploitation si sa
+sécurité est compromise ou si elle compromet celle des personnes et des biens,
+de l'environnement, de la faune et de la nature ou des ressources en eaux.
+
+Dommage aux
+tiers
+
+Art. 33 Le concessionnaire est tenu d'indemniser les tiers de tout dommage
+causé par l'exploitation ou les travaux qui en découlent.
+
+Équipement
+commun
+
+Art. 34 En cas d'exploitations voisines, le Conseil d'État peut, après avoir
+entendu les concessionnaires, décider de les contraindre à exploiter des
+équipements en commun, dans un but d'utilisation rationnelle du sous-sol.
+
+Section 3 : fin de la concession et renouvellement
+Extinction de la
+concession
+
+Art. 35 1La concession s'éteint de plein droit si l'exploitation du sous-sol ne
+débute pas dans le délai de deux ans dès la date de l'acte de concession ou
+cesse pendant deux années consécutives.
+2
+
+Le concessionnaire pourra, dans les six mois dès l'expiration des délais cidevant, demander au Conseil d'État d'être relevé de cette péremption s'il justifie
+que son inaction a été causée par des circonstances de force majeure.
+Déchéance
+
+Art. 36 Le Conseil d'État prononce la déchéance de la concession si le
+concessionnaire contrevient aux lois ou aux clauses de la concession.
+
+Expiration et
+renouvellement
+
+Art. 37 1La concession s'éteint par l'expiration du temps pour lequel elle a été
+accordée. Elle peut être renouvelée.
+2
+
+La procédure d'octroi de la concession s'applique au renouvellement.
+
+3
+
+Si le renouvellement est refusé, soit parce que l'État entend se réserver
+l'exploitation, soit parce qu'il la concède à des tiers qui consentiraient des
+conditions plus avantageuses, l'ancien concessionnaire a droit à une indemnité
+équitable représentant la valeur des ouvrages encore utiles.
+
+CHAPITRE 4
+Dispositions spéciales relatives aux ressources et matières
+premières non-soumises à monopole
+Principe
+
+Art. 38 Les ressources et matières premières non-soumises à concession
+appartiennent au propriétaire du sol qui peut les exploiter, dans les limites de la
+législation sur l'extraction de matériaux, sur la protection de l'environnement et
+sur la protection de l'eau.
+
+Autorisation
+
+Art. 39 1À défaut d'autorisation prévue par d'autres lois, l'exploitation des
+ressources et matières premières non-soumises à concession est soumise à
+autorisation du Conseil d'État.
+2
+
+Le requérant joint à sa demande un profil géologique des terrains intéressés
+par l'exploitation, ainsi qu'un exposé des travaux projetés.
+
+7
+
+931.1
+3
+
+Le Conseil d'État pourra toujours, si les renseignements fournis ne lui
+paraissent pas suffisants, faire procéder à une expertise aux frais du
+propriétaire.
+Conditions
+matérielles
+
+Art. 40 L'autorisation est délivrée si l'exploitation :
+a) respecte les conditions prévues à l'article 10 ci-dessus ;
+b) garantit la sécurité du personnel ainsi que la stabilité des terrains
+environnants.
+
+Décision
+
+Art. 41 Le Conseil d'État rend une décision qui porte notamment sur l'activité
+autorisée. Il fixe les conditions et charges relatives à l'exploitation, sa sécurité,
+son périmètre et sa durée.
+
+Contrôles et plans
+
+Art. 42 1Le Conseil d'État est habilité à faire contrôler que l'exploitation des
+ressources et matières premières non-soumises à concession est conforme à
+l'autorisation délivrée et respecte les conditions matérielles.
+Le bénéficiaire de l’autorisation tient à jour un plan de son exploitation que le
+département peut consulter en tout temps.
+2
 
 TITRE III
-Sanction pénale et clause abrogatoire
-Art. 3512) Celui qui, intentionnellement ou par négligence, aura contrevenu à
-la présente loi ou à ses dispositions d'exécution, sera passible de l'amende
-jusqu'à 40.000 francs.
-Art. 36 Sont abrogés:
-1. la loi du 19 juin 1867 concernant l'exercice du droit régalien sur les mines
-d'asphalte, sous réserve des droits acquis par le concessionnaire actuel;
-2. le décret du 19 novembre 1897 concernant la surveillance et le contrôle de
-l'exploitation des mines d'asphalte et des carrières en galerie;
-3. l'article 5, alinéa 2, de la loi du 21 avril 1913, sur l'expropriation pour cause
-d'utilité publique.
-Art. 37 Le Conseil d'Etat est chargé de pourvoir, s'il y a lieu, après les
-formalités du référendum, à la promulgation et à l'exécution de la présente loi.
-Disposition transitoire à la modification du 30 avril 201413)
-L'article 34a est applicable à tous les permis de recherche délivrés et à toutes
-les concessions existantes au moment de son entrée en vigueur.
+Dispositions finales
+CHAPITRE PREMIER
+Procédure et voies de droit
+Procédure
 
-Loi promulguée par le Conseil d'Etat le 9 juillet 1935, avec effet immédiat.
+Art. 43 La procédure est régie par la loi sur la procédure et la juridiction
+administratives (LPJA), du 27 juin 19792).
 
-10)
+Recours
 
-er
+Art. 44 Les décisions du Conseil d'État, du département et des services
+peuvent faire l'objet d'un recours auprès du Tribunal cantonal.
 
-Introduit par L du 30 avril 2014 (FO 2014 N° 20) avec effet au 1 août 2014
-er
-Introduit par L du 30 avril 2014 (FO 2014 N° 20) avec effet au 1 août 2014
-12)
-Teneur selon L du 20 mars 1972 et L du 2 novembre 2010 (FO 2010 N° 45)
-13)
-FO 2014 N° 20
-11)
+Action de droit
+administratif
 
-6
+Art. 45 Font l'objet d'une action de droit administratif devant le Tribunal
+cantonal les contestations :
+a) s'élevant entre concessionnaires ou entre l'État et un concessionnaire
+relativement aux droits et aux obligations découlant des concessions ;
+b) relatives aux indemnités prévues aux articles 22 et 37 ci-dessus.
+
+CHAPITRE 2
+Sanctions pénales
+Contraventions
+
+Art. 46 1À moins qu'elles ne soient réprimées par la législation fédérale ou par
+d'autres textes de droit cantonal, les infractions à la présente loi et à ses
+dispositions d'exécution sont punies de l'amende d'un montant maximum de
+40’000 francs.
+2
+
+La tentative et la complicité sont punissables.
+
+2)
+
+8
+
+RSN 152.130
+
+931.1
+Communication
+
+Art. 47 1Toute décision prise par une autorité pénale du canton en vertu de la
+présente loi ou de ses dispositions d'exécution doit être communiquée au
+département.
+2
+
+Si le département le demande, le dossier doit lui être soumis.
+
+CHAPITRE 3
+Dispositions d'exécution, modification du droit en vigueur et
+promulgation
+Dispositions
+d'exécution
+
+Art. 48 Le Conseil d'État arrête les dispositions nécessaires à l'exécution de la
+présente loi.
+
+Modifications du
+droit en vigueur
+
+Art. 49 1La loi sur les mines et carrières (LMiCa), du 22 mai 19353), est
+abrogée.
+2
+
+La loi sur l'utilisation du domaine public (LDUP), du 22 mars 19964), est modifiée
+comme suit :
+Article premier, al. 2
+2
+
+Est réservée la législation concernant l'utilisation du sous-sol, les
+concessions sur l’usage de l’eau, les concessions sur les grèves des lacs
+et cours d'eau faisant partie du domaine de l'État, celle concernant le
+camping et le caravaning sur le domaine public de l'État, ainsi que celle
+relative au stationnement des communautés nomades.
+Promulgation
+
+Art. 50
+
+1
+
+La présente loi est soumise au référendum facultatif.
+
+Le Conseil d’État pourvoit, s’il y a lieu, à la promulgation et à l’exécution de la
+présente loi.
+2
+
+3
+
+Il fixe la date de son entrée en vigueur.
+
+Loi promulguée par le Conseil d'État le 24 mars 2021.
+L’entrée en vigueur est fixée avec effet au 1er juillet 2021.
+
+3)
+4)
+
+RLN I 641
+RSN 727.0
+
+9
