@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/594"
 title: "Ordinanza del 6 novembre 2002 concernente la legge sul credito al consumo (OLCC)"
 short: "OLCC"
 lang: "it"
-version: "2019-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/594/20190401/it/xml/fedlex-data-admin-ch-eli-cc-2002-594-20190401-it-xml-1.xml"
+version: "2021-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/594/20210701/it/xml/fedlex-data-admin-ch-eli-cc-2002-594-20210701-it-xml-9.xml"
 format: "akn"
 ---
 
@@ -16,33 +16,40 @@ Ordinanza<br>concernente la legge sul credito al consumo
 
 (OLCC)
 
-del 6 novembre 2002 (Stato 1° aprile 2019) (Stato 1° aprile 2019)
+del 6 novembre 2002 (Stato 1° luglio 2021)
 
 Il Consiglio federale svizzero,
 
-visti gli articoli 14, 23 capoverso 3 e 40 capoverso 3 della legge federale del<br>23 marzo 2001[^1] sul credito al consumo (LCC),
+visti gli articoli 14, 23 capoverso 3 e 40 capoverso 3 della legge federale <br>del 23 marzo 2001[^1] sul credito al consumo (LCC); <br>visti gli articoli 8 capoversi 1 e 4, nonché 47 capoverso 2 della legge federale <br>del 21 marzo 1997[^2] sull’organizzazione del Governo e dell’Amministrazione,[^3]
 
 ordina:
 
 # Sezione 1: Tasso d’interesse massimo
 
-###### Art. 1[^2]
+###### Art. 1[^4]
 
-<sup>1</sup> Il valore massimo del tasso d’interesse di cui all’articolo 9 capoverso 2 lettera b LCC (tasso d’interesse massimo) è ottenuto aggiungendo 10 punti percentuali al Libor a tre mesi calcolato dalla Banca nazionale; il valore risultante è arrotondato per difetto o per eccesso secondo le regole dell’arrotondamento commerciale. Il tasso d’interesse massimo ammonta almeno al 10 per cento.
+<sup>1</sup>
 
-<sup>2</sup> Per crediti sotto forma di anticipo su conto corrente e carte di credito o carte-cliente con opzione di credito, al Libor a tre mesi sono aggiunti 12 punti percentuali. In questi casi il tasso d’interesse massimo ammonta almeno al 12 per cento.
+Il valore massimo del tasso d’interesse di cui all’articolo 9 capoverso 2 lettera b LCC (tasso d’interesse massimo) è ottenuto aggiungendo:
 
-<sup>3</sup> Il Dipartimento federale di giustizia e polizia adegua annualmente il tasso d’interesse massimo.[^3]
+- a. al Saron composto a tre mesi (SAR3MC);
+- b. un supplemento di 10 punti percentuali.
+
+<sup>2</sup> Il valore risultante secondo il capoverso 1 è arrotondato per difetto o per eccesso secondo le regole dell’arrotondamento commerciale. Il tasso d’interesse massimo ammonta almeno al 10 per cento.
+
+<sup>3</sup> Per crediti sotto forma di anticipo su conto corrente e carte di credito o carte-cliente con opzione di credito, al SAR3MC sono aggiunti 12 punti percentuali. In questi casi il tasso d’interesse massimo ammonta almeno al 12 per cento.
+
+<sup>4</sup> Il Dipartimento federale di giustizia e polizia verifica almeno una volta all’anno il tasso d’interesse massimo e se necessario lo adegua.
 
 # Sezione 2: Centrale d’informazione per il credito al consumo
 
 ###### Art. 2 Organizzazione
 
-<sup>1</sup> La Centrale d’informazione per il credito al consumo prevista nell’articolo 23 capoverso 1 LCC (Centrale d’informazione) può avvalersi di terzi per adempiere i propri compiti, purché si tratti di un’assistenza di natura tecnica, in particolare dell’approntamento delle infrastrutture necessarie.[^4]
+<sup>1</sup> La Centrale d’informazione per il credito al consumo prevista nell’articolo 23 capoverso 1 LCC (Centrale d’informazione) può avvalersi di terzi per adempiere i propri compiti, purché si tratti di un’assistenza di natura tecnica, in particolare dell’approntamento delle infrastrutture necessarie.[^5]
 
 <sup>2</sup> Essa è responsabile del comportamento dei terzi di cui si è avvalsa.
 
-###### Art. 3[^5] Sistema d’informazione sui crediti al consumo
+###### Art. 3[^6] Sistema d’informazione sui crediti al consumo
 
 <sup>1</sup> La Centrale d’informazione gestisce un sistema d’informazione sui crediti al consumo. Nell’allegato sono elencati i dati personali contenuti nel sistema d’informazione e le categorie di persone legittimate ad accedervi nonché sono fissati l’estensione dell’accesso e il diritto al trattamento dei dati.
 
@@ -51,6 +58,23 @@ ordina:
 <sup>3</sup> Nel sistema d’informazione possono essere messi a disposizione soltanto i dati personali di cui i creditori professionali e gli intermediari di crediti partecipativi necessitano per l’esame della capacità creditizia ai sensi degli articoli 28–30 LCC. I dati personali possono essere trattati soltanto a tal fine.
 
 <sup>4</sup> La Centrale d’informazione è responsabile del sistema d’informazione. Essa tiene un elenco dei creditori e degli intermediari di crediti partecipativi legittimati ad avvalersi della procedura di richiamo e l’aggiorna costantemente. L’elenco è a disposizione del pubblico.
+
+###### Art. 3a[^7] Vigilanza
+
+<sup>1</sup> L’Ufficio federale di giustizia esercita la vigilanza sulla Centrale d’informazione.
+
+<sup>2</sup>
+
+Ha in particolare le seguenti competenze:
+
+- a. approvare gli statuti della Centrale d’informazione (art. 23 cpv. 2 LCC);
+- b. emanare istruzioni e raccomandazioni destinate alla Centrale d’informazione;
+- c. approvare il rapporto d’attività annuale della Centrale d’informazione;
+- d. svolgere ispezioni presso la Centrale d’informazione.
+
+<sup>3</sup> Redige un piano per l’esercizio della sua vigilanza.
+
+<sup>4</sup> Collabora con l’Incaricato federale della protezione dei dati e della trasparenza per quanto concerne gli obblighi di vigilanza di quest’ultimo secondo il diritto in materia di protezione dei dati (art. 23 cpv. 4 LCC).
 
 # Sezione 3: Condizioni di rilascio dell’autorizzazione alla concessione e alla mediazione di crediti
 
@@ -68,18 +92,18 @@ ordina:
 
 <sup>2</sup> Se il richiedente è una persona fisica, il suo patrimonio netto sostituisce il capitale proprio.
 
-###### Art. 6[^6] Requisiti professionali
+###### Art. 6[^8] Requisiti professionali
 
 <sup>1</sup>
 
 Chi intende esercitare l’attività di creditore deve disporre:
 
-- a. di una formazione commerciale di base ai sensi della legge federale del 13 dicembre 2002[^7] sulla formazione professionale o una formazione equivalente; e
+- a. di una formazione commerciale di base ai sensi della legge federale del 13 dicembre 2002[^9] sulla formazione professionale o una formazione equivalente; e
 - b. di almeno tre anni di esperienza professionale nel campo dei servizi finanziari.
 
 <sup>2</sup> Chi intende esercitare l’attività d’intermediario di credito deve disporre di almeno tre anni di esperienza professionale nel campo dei servizi finanziari o in un altro campo paragonabile.
 
-###### Art. 7[^8] Assicurazione di responsabilità civile professionale e altre garanzie equiparate
+###### Art. 7[^10] Assicurazione di responsabilità civile professionale e altre garanzie equiparate
 
 <sup>1</sup> Chi intende concedere crediti od operare quale intermediario di crediti al consumo deve comprovare di disporre di un’assicurazione di responsabilità civile professionale adeguata per la durata dell’autorizzazione o di una garanzia equiparata.
 
@@ -92,7 +116,7 @@ Le seguenti garanzie sono equiparate a un’assicurazione di responsabilità civ
 
 <sup>3</sup> La banca o l’istituto assicurativo deve disporre della necessaria autorizzazione rilasciata dalla competente autorità svizzera di vigilanza.
 
-###### Art. 7a[^9] Ammontare della garanzia
+###### Art. 7a[^11] Ammontare della garanzia
 
 <sup>1</sup>
 
@@ -112,7 +136,7 @@ L’importo depositato sul conto bancario bloccato deve ammontare a:
 - b. 10 000 franchi per la mediazione di crediti al consumo;
 - c. 100 000 franchi per la mediazione di crediti al consumo partecipativi.
 
-###### Art. 7b[^10] Chiusura del conto bloccato
+###### Art. 7b[^12] Chiusura del conto bloccato
 
 <sup>1</sup>
 
@@ -134,7 +158,7 @@ L’autorizzazione è revocata se:
 - a. è stata rilasciata in base a indicazioni false;
 - b. le condizioni di rilascio non sono più soddisfatte.
 
-###### Art. 8a[^11] Domande di persone giuridiche
+###### Art. 8a[^13] Domande di persone giuridiche
 
 Se l’autorizzazione a esercitare l’attività di creditore o di intermediario di crediti al consumo è rilasciata a una persona giuridica, le persone responsabili della concessione o della mediazione del credito devono disporre dei necessari requisiti personali e professionali.
 
@@ -144,17 +168,17 @@ Se l’autorizzazione a esercitare l’attività di creditore o di intermediario
 
 L’autorizzazione per la concessione e la mediazione di crediti a titolo professionale rilasciata prima dell’entrata in vigore della presente ordinanza scade al più tardi il 31 dicembre 2005.
 
-###### Art. 9a[^12] Disposizione transitoria
+###### Art. 9a[^14] Disposizione transitoria
 
 In caso di modifica del tasso d’interesse massimo, per i contratti stipulati prima dell’entrata in vigore della modifica vale il tasso d’interesse massimo precedente.
 
-###### Art. 9b[^13] Disposizione transitoria della modifica del 30 novembre 2018
+###### Art. 9b[^15] Disposizione transitoria della modifica del 30 novembre 2018
 
 Entro tre mesi dall’entrata in vigore della modifica del 30 novembre 2018, l’intermediario di crediti partecipativi deve notificare alla Centrale d’informazione i contratti di credito al consumo in corso conclusi tramite la sua mediazione.
 
 ###### Art. 10 Diritto previgente: abrogazione
 
-L’ordinanza del 23 aprile 1975[^14] concernente il pagamento iniziale e la durata del contratto nella vendita a pagamento rateale è abrogata.
+L’ordinanza del 23 aprile 1975[^16] concernente il pagamento iniziale e la durata del contratto nella vendita a pagamento rateale è abrogata.
 
 ###### Art. 11 Entrata in vigore
 
@@ -188,30 +212,40 @@ Estensione dell’accesso
 
 | Persone autorizzate ad accedere<br>Dati personali | IKO | C1 | C2 |
 |---|---|---|---|
-| I. Crediti in contanti, contratti di pagamento rateale e facilitazioni finanziarie analoghe |  |  |  |
-| *1.**Dopo la conclusione del contratto:*– Dati essenziali del consumatore– Forma di credito: crediti in contanti, contratti di pagamento rateale, facilitazioni finanziarie analoghe– Inizio del contratto– Numero di rate– Importo lordo del credito, compresi gli interessi e le spese pattuite contrattualmente– Scadenza del contratto (se pattuita contrattualmente)– Ammontare delle rate (se pattuito contrattualmente) | b b b b b b b | b b b b b b b | a a a a a a a |
-| *2.**In**caso**di mora:*– Dati essenziali del consumatore– Inizio del contratto– Importo del credito– Notifica della mora– Data di notifica della mora | b b b b b | b b b b b | a a a a a |
+| I. Crediti in contanti, contratti di pagamento rateale e <br>facilitazioni finanziarie analoghe |  |  |  |
+| *1.* *Dopo la conclusione del contratto:* |  |  |  |
+| – Dati essenziali del consumatore– Forma di credito: crediti in contanti, contratti di pagamento rateale, facilitazioni finanziarie analoghe– Inizio del contratto– Numero di rate– Importo lordo del credito, compresi gli interessi e le spese pattuite contrattualmente– Scadenza del contratto (se pattuita contrattualmente)– Ammontare delle rate (se pattuito contrattualmente) | b b b b b b b | b b b b b b b | a a a a a a a |
+| *2.* *In**caso**di mora:* |  |  |  |
+| – Dati essenziali del consumatore– Inizio del contratto– Importo del credito– Notifica della mora– Data di notifica della mora | b b b b b | b b b b b | a a a a a |
 | II. Contratti di leasing |  |  |  |
-| *1.**Dopo la conclusione del contratto:*– Dati essenziali del consumatore– Forma di credito: leasing– Inizio del contratto– Numero di rate– Ammontare totale del leasing (calcolato in funzione della durata del contratto convenuta, senza valore residuo)– Scadenza del contratto– Ammontare delle rate mensili del leasing (senza eventuali importi versati al momento della conclusione del contratto) | b b b b b b b | b b b b b b b | a a a a a a a |
-| *2.**In caso di mora:*– Dati essenziali del consumatore– Inizio del contratto– Importo del credito– Notifica della mora– Data di notifica della mora | b b b b b | b b b b b | a a a a a |
-| III. Conti connessi a carte di credito o a carte-cliente con opzione di credito |  |  |  |
-| *1.**Prima notifica:*– Dati essenziali del consumatore– Forma di credito: tipo di carta– Inizio del contratto– Data dell’obbligo di notifica per importi non rimborsati (giorno determinante del saldo)– Importo non rimborsato (saldo) | b b b b b | b b b b b | a a a a a |
-| *2.**Notifica ulteriore:*– Importo non rimborsato (saldo)– Data (giorno determinante) della notifica ulteriore | b b | b b | a a |
+| *1.* *Dopo la conclusione del contratto:* |  |  |  |
+| – Dati essenziali del consumatore– Forma di credito: leasing– Inizio del contratto– Numero di rate– Ammontare totale del leasing (calcolato in funzione della durata del contratto convenuta, senza valore residuo)– Scadenza del contratto– Ammontare delle rate mensili del leasing (senza eventuali importi versati al momento della conclusione del contratto) | b b b b b b b | b b b b b b b | a a a a a a a |
+| *2.* *In caso di mora:* |  |  |  |
+| – Dati essenziali del consumatore– Inizio del contratto– Importo del credito– Notifica della mora– Data di notifica della mora | b b b b b | b b b b b | a a a a a |
+| III. Conti connessi a carte di credito o a carte-cliente con <br>opzione di credito |  |  |  |
+| *1.* *Prima notifica:* |  |  |  |
+| – Dati essenziali del consumatore– Forma di credito: tipo di carta– Inizio del contratto– Data dell’obbligo di notifica per importi non rimborsati (giorno determinante del saldo)– Importo non rimborsato (saldo) | b b b b b | b b b b b | a a a a a |
+| *2.* *Notifica ulteriore:* |  |  |  |
+| – Importo non rimborsato (saldo)– Data (giorno determinante) della notifica ulteriore | b b | b b | a a |
 | IV. Crediti sotto forma di anticipo su conto corrente |  |  |  |
-| *1.**Prima notifica:*– Dati essenziali del consumatore– Forma di credito: credito sotto forma di anticipo su conto corrente– Data di riferimento del credito– Data dell’obbligo di notifica per l’importo non rimborsato (giorno determinante del saldo)– Importo non rimborsato (saldo) | b b b b b | b b b b b | a a a a a |
-| *2.**Notifica ulteriore:*– Importo non rimborsato (saldo)– Data (giorno determinante) della notifica ulteriore | b b | b b | a a |
+| *1.* *Prima notifica:* |  |  |  |
+| – Dati essenziali del consumatore– Forma di credito: credito sotto forma di anticipo su conto corrente– Data di riferimento del credito– Data dell’obbligo di notifica per l’importo non rimborsato (giorno determinante del saldo)– Importo non rimborsato (saldo) | b b b b b | b b b b b | a a a a a |
+| *2.* *Notifica ulteriore:* |  |  |  |
+| – Importo non rimborsato (saldo)– Data (giorno determinante) della notifica ulteriore | b b | b b | a a |
 
 [^1]: RS 221.214.1
-[^2]: Nuovo testo giusta il n. I dell’O dell’11 dic. 2015, in vigore dal 1° lug. 2016 (RU 2016 273).
-[^3]: Il tasso d’interesse massimo ammonta, dal 1° gen. 2019 al 31 dic. 2019 al 10 per cento per i crediti in contanti, il contratto di credito per il finanzimento dell’acquisto di beni o servizi e il contratto di leasing e al 12 per cento per il credito sotto forma di anticipo su conto corrente o su conto connesso a carte di credito o carte‑cliente con opzione di credito (art. 1 dell’O del DFGP del 7 nov. 2018 sul tasso d’interesse massimo per i crediti al consumo; RU 2018 4581).
-[^4]: Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° mar. 2006 (RU 2006 95).
-[^5]: Nuovo testo giusta il n. II 2 dell’O del 30 nov. 2018, in vigore dal 1° apr. 2019 (RU 2018 5229).
-[^6]: Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° mar. 2006 (RU 2006 95).
-[^7]: RS 412.10
+[^2]: RS 172.010
+[^3]: Nuovo testo giusta il n. I dell’O del 19 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 319).
+[^4]: Nuovo testo giusta il n. I dell’O del 19 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 319).
+[^5]: Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° mar. 2006 (RU 2006 95).
+[^6]: Nuovo testo giusta il n. II 2 dell’O del 30 nov. 2018, in vigore dal 1° apr. 2019 (RU 2018 5229).
+[^7]: Introdotto dal n. I dell’O del 19 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 319).
 [^8]: Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° mar. 2006 (RU 2006 95).
-[^9]: Introdotto dal n. I dell’O del 23 nov. 2005 (RU 2006 95). Nuovo testo giusta il n. II 2 dell’O del 30 nov. 2018, in vigore dal 1° apr. 2019 (RU 2018 5229).
-[^10]: Introdotto dal n. I dell’O del 23 nov. 2005, in vigore dal 1° mar. 2006 (RU 2006 95).
-[^11]: Introdotto dal n. I dell’O del 23 nov. 2005, in vigore dal 1° mar. 2006 (RU 2006 95).
-[^12]: Introdotto dal n. I dell’O dell’11 dic. 2015, in vigore dal 1° lug. 2016 (RU 2016 273).
-[^13]: Introdotto dal n. II 2 dell’O del 30 nov. 2018, in vigore dal 1° apr. 2019 (RU 2018 5229).
-[^14]: [RU 1975 711]
+[^9]: RS 412.10
+[^10]: Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° mar. 2006 (RU 2006 95).
+[^11]: Introdotto dal n. I dell’O del 23 nov. 2005 (RU 2006 95). Nuovo testo giusta il n. II 2 dell’O del 30 nov. 2018, in vigore dal 1° apr. 2019 (RU 2018 5229).
+[^12]: Introdotto dal n. I dell’O del 23 nov. 2005, in vigore dal 1° mar. 2006 (RU 2006 95).
+[^13]: Introdotto dal n. I dell’O del 23 nov. 2005, in vigore dal 1° mar. 2006 (RU 2006 95).
+[^14]: Introdotto dal n. I dell’O dell’11 dic. 2015, in vigore dal 1° lug. 2016 (RU 2016 273).
+[^15]: Introdotto dal n. II 2 dell’O del 30 nov. 2018, in vigore dal 1° apr. 2019 (RU 2018 5229).
+[^16]: [RU 1975 711]
