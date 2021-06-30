@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "182.15"
 title: "Entschädigungsreglement der Römisch-katholischen Körperschaft des Kantons Zürich"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/193126/de"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/207309/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23707"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Entschädigungsreglement, ER
 Entschädigungsreglement
 der Römisch-katholischen Körperschaft
 des Kantons Zürich
-(Entschädigungsreglement, ER)5
+(Entschädigungsreglement, ER)6
 (vom 1. Oktober 2009)1
 Die Synode,
 nach Einsichtnahme in Antrag und Bericht von Synodenbüro und
@@ -45,7 +45,7 @@ a. für Sitzungen bis zu 2 Stunden Dauer
 b. für Sitzungen bis 4 Stunden
 (Halbtagessitzungen der Synode)
 
-1. 1. 21 - 111
+1. 7. 21 - 113
 
 Sitzungsgeld
 
@@ -61,7 +61,7 @@ Entschädigungsreglement, ER
 c. für Sitzungen über 4 Stunden
 (Ganztagessitzungen der Synode)
 Fr. 250
-d.3 für die Teilnahme an Fraktionssitzungen
+d.4 für die Teilnahme an Fraktionssitzungen
 Fr. 150
 2 Für die Berechnung der Sitzungsdauer ist das Protokoll massgebend.
 3 Für offizielle Verpflichtungen erhält die Präsidentin oder der
@@ -95,7 +95,7 @@ Kommissionen wird eine Verpflegungspauschale von Fr. 10 ausgerichtet.
 
 IT-Entschädigung
 
-Art. 6 a6 Für die Bereitstellung der IT-Infrastruktur wird den Synodalen eine jährliche Entschädigung von Fr. 250 ausgerichtet.
+Art. 6 a7 Für die Bereitstellung der IT-Infrastruktur wird den Synodalen eine jährliche Entschädigung von Fr. 250 ausgerichtet.
 
 Weitere Spesen
 
@@ -131,8 +131,8 @@ lagen ein freier Kredit von Fr. 1000 pro Jahr zur Verfügung.
 
 Kommissionen
 
-B. Synodalrat und Kommissionen5
-I. Entschädigung Synodalrat4
+B. Synodalrat und Kommissionen6
+I. Entschädigung Synodalrat5
 Art. 12 Die Präsidentin oder der Präsident erhält eine Jahresent- Präsidentin
 schädigung in der Höhe von 55% der Lohnklasse 25, Leistungsstufe 12, oder Präsident
 gemäss Anstellungsordnung.
@@ -145,7 +145,7 @@ tungsstufe 12, gemäss Anstellungsordnung.
 Art. 15 Der Spesenersatz der Mitglieder des Synodalrates richtet Spesenersatz
 sich sinngemäss nach den Bestimmungen der Anstellungsordnung.
 
-1. 1. 21 - 111
+1. 7. 21 - 113
 
 3
 
@@ -153,26 +153,43 @@ sich sinngemäss nach den Bestimmungen der Anstellungsordnung.
 
 Entschädigungsreglement, ER
 
-II. Entschädigung Kommissionen4
-Grundentschädigung
+II. Entschädigung Kommissionen5
+Präsidentin
+oder Präsident
+der Aufsichtskommission
+über Kirchgemeinden und
+Zweckverbände
 
-Art. 15 a4 Den Mitgliedern der Aufsichtskommission über Kirchgemeinden und Zweckverbände wird folgende Grundentschädigung
-ausgerichtet:
-a. für die Mitglieder Fr. 3000 pro Jahr,
-b. für die Vizepräsidentin oder den Vizepräsidenten Fr. 4500 pro Jahr,
-c. für die Präsidentin oder den Präsidenten Fr. 6000 pro Jahr.
+Art. 15 a9 1 Die Entschädigung der Präsidentin oder des Präsidenten bemisst sich nach dem zeitlichen Jahresaufwand. Grundlage für die
+Bemessung ist die Lohnklasse 21, Leistungsstufe 12, gemäss Anstellungsordnung3.
+2 Die Auszahlung erfolgt monatlich gemäss dem Arbeitsrapport.
 
-Entschädigung
-für Visitationen
-und Sitzungen
+Vizepräsidentinnen oder Vizepräsidenten
+der Aufsichtskommission
+über Kirchgemeinden und
+Zweckverbände
 
-Art. 15 b4 Die Entschädigung für die Mitglieder der Aufsichtskommission über Kirchgemeinden und Zweckverbände für Visitationen und Sitzungen beträgt:
-a. für Visitationen pauschal Fr. 240,
-b. für Sitzungen Fr. 60 pro Stunde.
+Art. 15 b9 1 Die Entschädigung der Vizepräsidentinnen oder Vizepräsidenten bemisst sich nach dem zeitlichen Jahresaufwand. Grundlage für die Bemessung ist die Lohnklasse 20, Leistungsstufe 12, gemäss
+Anstellungsordnung.
+2 Die Auszahlung erfolgt monatlich gemäss dem Arbeitsrapport.
+
+Mitglieder der
+Aufsichtskommission
+über Kirchgemeinden und
+Zweckverbände
+
+Art. 15 c9 1 Die Entschädigung der Mitglieder bemisst sich nach
+dem zeitlichen Jahresaufwand. Grundlage für die Bemessung ist die
+Lohnklasse 19, Leistungsstufe 12, gemäss Anstellungsordnung.
+2 Die Auszahlung erfolgt monatlich gemäss dem Arbeitsrapport.
 
 Spesenersatz
+der Mitglieder
+der Aufsichtskommission
+über Kirchgemeinden und
+Zweckverbände
 
-Art. 15 c4 Der Spesenersatz richtet sich sinngemäss nach den Bestimmungen der Anstellungsordnung.
+Art. 15 d8 Der Spesensatz richtet sich sinngemäss nach den Bestimmungen der Anstellungsordnung.
 
 C. Rekurskommission
 Präsidentin
@@ -189,20 +206,19 @@ dem zeitlichen Jahresaufwand. Grundlage für die Bemessung ist die
 Lohnklasse 23, Leistungsstufe 12 gemäss Anstellungsordnung.
 2 Die Auszahlung erfolgt monatlich gemäss dem Arbeitsrapport.
 
-Spesenersatz
-
-Art. 18 Der Spesenersatz der Mitglieder der Rekurskommission
-richtet sich sinngemäss nach den Bestimmungen der Anstellungsordnung.
-
-Inkrafttreten
-
-Art. 19 Dieses Reglement tritt auf den 1. Januar 2010 in Kraft.
-
 4
 
 Entschädigungsreglement, ER
 
 182.15
+
+Art. 18 Der Spesenersatz der Mitglieder der Rekurskommission Spesenersatz
+richtet sich sinngemäss nach den Bestimmungen der Anstellungsordnung.
+Art. 19
+
+Dieses Reglement tritt auf den 1. Januar 2010 in Kraft.
+
+Inkrafttreten
 
 Art. 20 Für den Synodalrat beträgt die Jahresentschädigung ab Übergangsdem 1. Januar 2010 bis zum Ende der Amtsdauer 2007–2011 anteils- bestimmungen
 mässig 90% der Ansätze gemäss Art. 12, 13 und 14 dieses Reglementes.
@@ -211,15 +227,20 @@ mässig 90% der Ansätze gemäss Art. 12, 13 und 14 dieses Reglementes.
 
 OS 64, 811.
 LS 182.10.
-3 Fassung gemäss Berichtigung vom 2. Juli 2010 (OS 65, 479).
-4 Eingefügt durch B vom 12. April 2018 (OS 73, 197; ABl 2018-05-04). In Kraft
+3 LS 182.41.
+4 Fassung gemäss Berichtigung vom 2. Juli 2010 (OS 65, 479).
+5 Eingefügt durch B vom 12. April 2018 (OS 73, 197; ABl 2018-05-04). In Kraft
 seit 1. Juli 2018.
-5 Fassung gemäss B vom 12. April 2018 (OS 73, 197; ABl 2018-05-04). In Kraft
+6 Fassung gemäss B vom 12. April 2018 (OS 73, 197; ABl 2018-05-04). In Kraft
 seit 1. Juli 2018.
-6 Eingefügt durch B vom 10. September 2020 (OS 75, 479; ABl 2020-09-25). In
+7 Eingefügt durch B vom 10. September 2020 (OS 75, 479; ABl 2020-09-25). In
 Kraft seit 1. Januar 2021.
+8 Eingefügt durch B vom 15. April 2021 (OS 76, 195; ABl 2021-04-30). In Kraft
+seit 1. Juli 2021.
+9 Fassung gemäss B vom 15. April 2021 (OS 76, 195; ABl 2021-04-30). In Kraft
+seit 1. Juli 2021.
 2
 
-1. 1. 21 - 111
+1. 7. 21 - 113
 
 5
