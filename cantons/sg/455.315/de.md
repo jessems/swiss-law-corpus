@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "455.315"
 title: "Verordnung über den Sport-Toto-Fonds"
 lang: "de"
-version: "2020-07-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/455.315/versions/2987/show_as_json"
+version: "2021-07-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/455.315/versions/3210/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16836"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über den Sport-Toto-Fonds
 
-vom 08.04.2008 (Stand 01.07.2020)
+vom 08.04.2008 (Stand 01.07.2021)
 
 Die Regierung des Kantons St.Gallen
 
@@ -58,7 +58,7 @@ als Verordnung:[^2]
 
 <sup>3</sup> Betriebsbeiträge können an Anlagen von überregionaler Bedeutung geleistet werden.
 
-<sup>4</sup> Das Bildungsdepartement kann zur Überbrückung oder Abwendung einer durch höhere Gewalt drohenden Zahlungsunfähigkeit Verbänden und Vereinen nach Art. 1 Abs. 1 Bst. b dieses Erlasses zinslose Darlehen oder für den Nachwuchsbereich A-fonds-perdu-Beiträge aus dem Sport-Toto-Fonds gewähren. Die Regierung bemisst den zur Verfügung stehenden Betrag.\*
+<sup>4</sup> Das Bildungsdepartement kann zur Überbrückung oder Abwendung einer durch höhere Gewalt drohenden Zahlungsunfähigkeit Verbänden und Vereinen nach Art. 1 Abs. 1 Bst. b dieses Erlasses zinslose Darlehen aus dem Sport-Toto-Fonds gewähren. Die Regierung bemisst den zur Verfügung stehenden Betrag.\*
 
 ###### Art. 4 Ausschluss
 
@@ -156,6 +156,7 @@ nGS 43–152
 | Art. 3, Abs. 2, c<sup>ter</sup>) | eingefügt | 2014-018 | 05.11.2013 | 01.01.2014 |
 | Art. 3, Abs. 4 | eingefügt | 2020-022 | 07.04.2020 | 08.04.2020 |
 | Art. 3, Abs. 4 | geändert | 2020-055 | 30.06.2020 | 01.07.2020 |
+| Art. 3, Abs. 4 | geändert | --- | 30.06.2020 | 01.07.2021 |
 | Art. 4, Abs. 1, d) | geändert | 2014-018 | 05.11.2013 | 01.01.2014 |
 | Art. 4, Abs. 1, d) | geändert | 2019-059 | 03.09.2019 | 01.09.2019 |
 | Art. 4, Abs. 1, d<sup>bis</sup>) | eingefügt | 2014-018 | 05.11.2013 | 01.01.2014 |
@@ -173,6 +174,7 @@ nGS 43–152
 | 03.09.2019 | 01.09.2019 | Art. 4, Abs. 1, d) | geändert | 2019-059 |
 | 07.04.2020 | 08.04.2020 | Art. 3, Abs. 4 | eingefügt | 2020-022 |
 | 30.06.2020 | 01.07.2020 | Art. 3, Abs. 4 | geändert | 2020-055 |
+| 30.06.2020 | 01.07.2021 | Art. 3, Abs. 4 | geändert | --- |
 
 [^1]: sGS 455.31.
 [^2]: In Vollzug ab 1. Januar 2009.
