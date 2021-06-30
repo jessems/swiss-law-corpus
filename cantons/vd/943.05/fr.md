@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "943.05"
 title: "LOI sur l'exercice de la prostitution"
 lang: "fr"
-version: "2016-07-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/1556e62f-e5f5-4ed4-9fea-4b5473d84bf8/html"
+version: "2021-07-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/943.05?id=cb55efbe-c772-4244-8200-c54c6106f8f4"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32160"
 format: "portal-html"
 ---
@@ -19,9 +19,9 @@ du 30 mars 2004
 
 LE GRAND CONSEIL DU CANTON DE VAUD
 
-vu les articles 189, 193, 195 et 199 du Code pénal suisse du 21 décembre 1937
+vu les articles 189, 193, 195 et 199 du Code pénal suisse du 21 décembre 1937[^1]
 
-vu la loi du 29 mai 1985 sur la santé publique[^1]
+vu la loi du 29 mai 1985 sur la santé publique[^2]
 
 vu le projet de loi présenté par le Conseil d'Etat
 
@@ -45,15 +45,25 @@ décrète
 
 <sup>1</sup> Les dispositions suivantes sont applicables sous réserve des compétences déléguées aux communes.
 
-<sup>2</sup> Sont également réservées les dispositions de droit fédéral et cantonal concernant notamment l'aide aux victimes[^2][^3] et la santé publique[^1] .
+<sup>2</sup> Sont également réservées les dispositions de droit fédéral et cantonal concernant notamment l'aide aux victimes[^3][^4] et la santé publique[^2] .
 
-# Chapitre II Recensement[^4]
+# Chapitre II Obligation d'information et d'annonce[^5]
 
-###### Art. 4 Principe[^5]
+###### Art. 4 Principe[^6]
 
-<sup>1</sup> La police cantonale procède à un recensement des personnes exerçant la prostitution. L'annonce volontaire et personnelle est possible en tout temps.
+<sup>1</sup> Toute personne exerçant ou qui souhaite exercer la prostitution ou la profession d'escorte s'annonce personnellement, en principe avant le début de son activité, à la Police cantonale. La personne reçoit à cette occasion des informations juridiques (droits et devoirs) ainsi que des recommandations permettant de limiter les risques liés à l'exercice de la prostitution. La Police cantonale s'assure, de même, qu'il n'est pas porté atteinte à la liberté d'action des personnes qui se prostituent et les informe que leurs papiers d'identité ne peuvent leur être retirés ou séquestrés autrement qu'en application de la législation applicable.
 
-<sup>2</sup> Si la personne est mineure, la Police cantonale informe le ou les détenteurs de l'autorité parentale et procède à un signalement simultanément à l'autorité de protection de l'enfant et au service en charge de la protection des mineurs.
+<sup>2</sup> L'annonce est reconnue complète lorsque la personne a reçu les informations dispensées par les services, respectivement les associations, au sens des articles 21 et 23 de la présente loi.
+
+<sup>3</sup> Le Conseil d'Etat fixe, par voie réglementaire, les modalités générales de mise en oeuvre du présent article, notamment les données relevées lors de l'annonce. Il peut déléguer la définition de modalités particulières à la commission instituée par l'article 18 de la présente loi.
+
+<sup>4</sup> La Police cantonale recueille les données suivantes concernant toute personne exerçant la prostitution :
+
+- a. identité ;
+- b. photographie ;
+- c. lieu où cette personne exerce la prostitution.
+
+<sup>5</sup> Par identité au sens de l'alinéa premier, lettre a ci-dessus, on entend : nom ; prénoms ; nom et prénoms du père ; nom de mariage, nom de jeune fille et prénoms de la mère ; date et lieu de naissance ; état-civil ; domicile.
 
 ###### Art. 5 Modalités
 
@@ -61,9 +71,13 @@ décrète
 
 <sup>2</sup> La personne concernée peut annoncer qu'elle cesse toute activité liée à la prostitution. Le dossier et les données la concernant sont alors radiés.
 
-<sup>3</sup> La personne concernée peut en tout temps consulter son dossier. Pour le surplus, la loi sur les dossiers de police judiciaire[^6] est applicable à ces documents en ce qui concerne leur conservation et leur destruction.
+<sup>3</sup> La personne concernée peut en tout temps consulter son dossier. Pour le surplus, la loi sur les dossiers de police judiciaire[^7] est applicable à ces documents en ce qui concerne leur conservation et leur destruction.
 
 <sup>4</sup> Les données récoltées en vertu de la présente loi ne sont utilisables que dans le cadre de l'accomplissement des buts de la présente loi.
+
+###### Art. 5a Mineurs[^8]
+
+<sup>1</sup> Si la personne est mineure, la Police cantonale informe le ou les détenteurs de l'autorité parentale et procède à un signalement simultanément à l'autorité de protection de l'enfant et au service en charge de la protection des mineurs.
 
 # Chapitre III Exercice de la prostitution sur le domaine public, sur des lieux accessibles au public ou exposés à la vue du public
 
@@ -77,7 +91,7 @@ décrète
 
 <sup>2</sup> Dans les limites de la présente loi, les municipalités sont compétentes pour édicter des restrictions à l'exercice de la prostitution sur le domaine public, sur des lieux accessibles au public ou exposés à la vue du public.
 
-# Chapitre IV Prostitution de salon[^7]
+# Chapitre IV Autorisation d'exploiter un salon[^9]
 
 ###### Art. 8 Définition
 
@@ -85,11 +99,80 @@ décrète
 
 <sup>2</sup> Ces lieux, quels qu'ils soient, sont qualifiés de salons par la présente loi.
 
-<sup>3</sup> Les établissements au sens de la loi du 26 mars 2002 sur les auberges et débits de boissons[^8] qui sont fréquentés par des personnes exerçant la prostitution sont considérés comme des salons au sens de la présente loi et ne peuvent pas être mis au bénéfice d'une licence ou autorisation simple d'établissement.
+<sup>3</sup> Les établissements au sens de la loi du 26 mars 2002 sur les auberges et débits de boissons[^10] qui sont fréquentés par des personnes exerçant la prostitution sont considérés comme des salons au sens de la présente loi et ne peuvent pas être mis au bénéfice d'une licence ou autorisation simple d'établissement.
 
-###### Art. 9 Déclaration[^9]
+###### Art. 9 Principe[^11]
 
-<sup>1</sup> Tout salon doit faire l'objet d'une déclaration à l'autorité compétente. Dite déclaration précise le lieu et les horaires de l'exploitation ainsi que, le cas échéant, le nombre de personnes occupées.
+<sup>1</sup> L'exploitation d'un salon au sens de la présente loi nécessite l'obtention préalable auprès de la Police cantonale du commerce d'une autorisation.
+
+<sup>2</sup> L'autorisation est délivrée à la personne responsable du salon.
+
+###### Art. 9a Responsable de salon[^12]
+
+<sup>1</sup> Tout salon est pourvu d'une personne responsable.
+
+<sup>2</sup> La personne responsable de salon répond en fait et en droit de la direction du salon, qu'il assure en toute indépendance.
+
+<sup>3</sup> La personne responsable d'un salon exploité par une personne morale doit détenir un pouvoir décisionnel déterminant au sein de celle-ci.
+
+<sup>4</sup> Est notamment considérée comme ayant un pouvoir décisionnel déterminant toute personne inscrite au registre du commerce en qualité d'administrateur d'une société anonyme, ou comme associé gérant au sein d'une société à responsabilité limitée.
+
+<sup>5</sup> Le Conseil d'Etat fixe, par voie réglementaire, les conditions auxquelles une personne peut être responsable de plusieurs salons, celles auxquelles plusieurs personnes exerçant la prostitution peuvent exploiter solidairement un salon et celles auxquelles une personne morale de droit public peut exploiter un salon.
+
+###### Art. 9b Conditions d'octroi[^13]
+
+<sup>1</sup> L'autorisation d'exploiter un salon ne peut être accordée que si la personne responsable :
+
+- a. est de nationalité suisse ou remplit les conditions nécessaires à l'exercice d'une activité indépendante en Suisse ;
+- b. est domicilié en Suisse ;
+- c. a l'exercice des droits civils ;
+- d. offre, par ses antécédents et son comportement, toute garantie d'honorabilité et de solvabilité concernant la sphère d'activité envisagée ;
+- e. n'est pas sous le coup d'une interdiction de présence dans les salons au sens de l'article 17 de la présente loi.
+
+<sup>2</sup> L'autorisation d'exploiter un salon ne peut être accordée que si les locaux répondent aux exigences en matière de police des constructions, de protection de l'environnement, de police du feu ainsi qu'en matière sanitaire et d'hygiène.
+
+###### Art. 9c Obligations de la personne responsable de salon En général[^14]
+
+<sup>1</sup> La personne responsable du salon a notamment l'obligation :
+
+- a. de garantir que les conditions d'exercice de la prostitution y sont conformes à la législation, soit notamment :
+  - 1. qu'il n'est pas porté atteinte à la liberté d'action des personnes qui se prostituent,
+  - 2. que celles-ci ont accès aux informations nécessaires au sens de l'article 4 de la présente loi,
+  - 3. qu'elles ne sont pas victimes de menaces, de violences ou de pressions ou que l'on ne profite pas de leur détresse ou de leur dépendance pour les déterminer à se livrer à un acte sexuel ou d'ordre sexuel ;
+- b. de connaître l'identité des personnes y exerçant la prostitution ;
+- c. de s'assurer qu'aucune infraction ne se commet dans le salon et notamment qu'aucun mineur ne s'y trouve ;
+- d. d'y empêcher toute atteinte à l'ordre, à la tranquillité et à la salubrité publics ;
+- e. de distribuer gratuitement aux personnes qui y exercent la prostitution le matériel de prévention élaboré par les autorités et associations mentionnées par la présente loi ;
+- f. de mettre gratuitement à disposition dans ses locaux, les moyens permettant d'éviter la propagation d'infections sexuellement transmissibles ;
+- g. de collaborer aux mesures de prévention et d'encadrement sanitaires et sociales prévues par la présente loi et par son règlement d'application.
+
+<sup>2</sup> Il tient le registre défini par la présente loi.
+
+<sup>3</sup> Le Conseil d'Etat définit les modalités de présence de la personne responsable.
+
+###### Art. 9d Obligations de la personne responsable de salon En matière de bail[^15]
+
+<sup>1</sup> La personne responsable du salon ne peut librement louer ou sous-louer les locaux du salon qu'à des personnes annoncées comme exerçant la prostitution et aux fins de permettre à ces dernières d'exercer personnellement la prostitution. Tout autre type de location ou sous-location est soumis à l'accord préalable de la Police cantonale du commerce, qui s'assurera qu'il n'en découle pas des risques au regard des objectifs prévus par la présente loi.
+
+<sup>2</sup> La personne responsable du salon doit tenir un registre des contrats de bail qu'il a conclus, indiquant notamment l'identité du locataire, la date de début et d'échéance, le préavis de résiliation et le loyer. Le Conseil d'Etat peut préciser, par voie réglementaire, le contenu de ce registre.
+
+###### Art. 9e Début de l'exploitation[^16]
+
+<sup>1</sup> Un salon ne peut être exploité qu'à partir du moment où l'autorisation est délivrée à l'intéressé. La Police cantonale du commerce veille à ce que le salon ne soit pas ouvert ou exploité auparavant. Elle peut déléguer cette compétence à la Police cantonale, la Municipalité ou la Police communale selon convention établie entre le Conseil d'Etat et la Commune concernée.
+
+###### Art. 9f Nature de l'autorisation[^17]
+
+<sup>1</sup> L'autorisation est personnelle et incessible.
+
+<sup>2</sup> Toute forme de prêt ou de location de l'autorisation est prohibée.
+
+###### Art. 9g Validité, durée et renouvellement[^18]
+
+<sup>1</sup> Le Conseil d'Etat fixe, par voie réglementaire, la durée générale de validité des autorisations de salons et les conditions de renouvellement.
+
+###### Art. 9h Création, transformation, changement d'affectation[^19]
+
+<sup>1</sup> Toute création, transformation ou changement d'affectation d'un salon est soumise à l'autorisation spéciale de la Police cantonale du commerce. Les dispositions de la loi sur l'aménagement du territoire et les constructions sont réservées.
 
 ###### Art. 10 Protection des données
 
@@ -117,27 +200,43 @@ décrète
 
 <sup>1</sup> Dans les limites de la présente loi, les municipalités sont compétentes pour édicter des restrictions à l'exercice de la prostitution de salon.
 
-###### Art. 15 Fermeture d'un salon[^10] – a) immédiate
+###### Art. 15 Fermeture urgente d'un salon[^20]
 
-<sup>1</sup> La police cantonale peut procéder immédiatement à la fermeture d'un salon, pour trois mois au moins, lorsque celui-ci :
+<sup>1</sup> La Police cantonale ou la Police cantonale du commerce ordonne immédiatement la fermeture d'un salon :
 
-- a. n'a pas été annoncé;
-- b. a fait l'objet d'une annonce concernant des informations manifestement erronées sur le lieu, les horaires d'exploitation ou les personnes qui y exercent;
-- c. n'offre pas des conditions satisfaisantes, notamment en matière d'hygiène, de sécurité et d'ordre public. Un règlement d'application de la présente loi[^11] fixe ces conditions;
-- d. ne bénéficie pas de l'accord écrit du propriétaire ou des copropriétaires de l'immeuble pour exercer cette activité.
+- a. exploité sans autorisation ;
+- b. dont la personne responsable ne remplit pas ou ne remplit plus les conditions d'octroi de l'autorisation d'exploiter, lorsqu'un motif de retrait de cette autorisation est réalisé ou lorsque la personne responsable viole ses obligations telles que prévues ou rappelées par la présente loi et par son règlement d'application ;
+- c. dont l'autorisation repose sur des informations manifestement erronées sur la personne responsable, le lieu, les horaires d'exploitation ou les personnes qui y exercent ;
+- d. dont les locaux ne répondent pas ou plus aux conditions d'octroi de l'autorisation telles que définies par la présente loi et par son règlement d'application ;
+- e. qui, sans autorisation, a été transformé ou dont l'affectation a été modifiée ou l'exploitation transférée dans de nouveaux locaux.
 
-<sup>2</sup> Après qu'il a été procédé à la fermeture, le cas doit être transmis de suite à la police cantonale du commerce comme objet de sa compétence.
+<sup>2</sup> Dans les cas où la Police cantonale procède à la fermeture, elle transmet de suite le cas à la Police cantonale du commerce comme objet de sa compétence.
 
-###### Art. 16 b) définitive[^12]
+###### Art. 16 Fermeture définitive d'un salon[^21]
 
-<sup>1</sup> La police cantonale du commerce peut prononcer la fermeture définitive d'un salon :
+<sup>1</sup> La Police cantonale du commerce ordonne la fermeture définitive d'un salon lorsqu'un ou plusieurs des motifs suivants est réalisé :
 
 - a. lorsque, dans celui-ci, se produit une atteinte majeure à l'ordre, à la tranquillité et à la salubrité publics, la commission d'un crime, de délits ou de contraventions répétés, des violations réitérées de la législation, ou lorsque s'y trouve un mineur;
 - b. lorsque, dans celui-ci, les conditions d'exercice de la prostitution ne sont pas conformes à la législation, soit notamment lorsqu'il y est porté atteinte à la liberté d'action des personnes qui se prostituent, si celles-ci sont privées de leurs pièces d'identité, si elles sont victimes de menaces, de violences, de brigandage, d'usure ou de pressions ou si l'on profite de leur détresse ou de leur dépendance pour les déterminer à se livrer à un acte d'ordre sexuel.
+- c. lorsque les circonstances ayant motivé la fermeture urgente du salon perdurent.
 
-###### Art. 17 Interdiction de fréquenter les salons[^13]
+<sup>2</sup> La fermeture définitive est possible même sans fermeture urgente préalable.
 
-<sup>1</sup> Si la responsabilité d'un motif prévu aux articles 15 et 16 de la présente loi peut être attribuée en particulier à une ou plusieurs personnes, il est prononcé à leur encontre une interdiction de fréquenter les salons.
+###### Art. 16a Retrait de l'autorisation d'exploiter un salon[^22]
+
+<sup>1</sup> La Police cantonale du commerce retire l'autorisation d'exploiter un salon lorsqu'un motif prévu à l'article 16 de la présente loi est réalisé.
+
+###### Art. 16b Annulation de l'autorisation[^23]
+
+<sup>1</sup> La Police cantonale du commerce annule une autorisation, soit à la demande écrite de son titulaire, soit d'office, lorsqu'elle n'est pas ou plus effectivement utilisée.
+
+###### Art.16c Changement de personne responsable[^24]
+
+<sup>1</sup> Une personne souhaitant tre responsable d'un salon ne peut débuter son activité qu'une fois l'autorisation accordée par la Police cantonale du commerce.
+
+###### Art. 17 Interdiction de présence dans les salons[^25]
+
+<sup>1</sup> Si la responsabilité d'un motif prévu aux articles 15 ou 16 de la présente loi peut être attribuée en particulier à une ou plusieurs personnes, il est prononcé à leur encontre une interdiction de présence dans les salons.
 
 <sup>2</sup> La police cantonale du commerce fixera selon les circonstances la durée de cette interdiction; cependant elle sera :
 
@@ -150,15 +249,27 @@ décrète
 
 <sup>5</sup> Lorsqu'une interdiction a été prononcée pour une longue période, elle peut être levée conditionnellement à l'échéance d'au moins douze mois, si l'on peut admettre que la mesure a atteint son but.
 
+# Chapitre IVbis Agences d'escorte[^26]
+
+###### Art. 17a[^27]
+
+<sup>1</sup> Est réputée agence d'escorte au sens de la présente loi toute personne ou entreprise qui, contre rémunération, met en contact des clients potentiels avec des personnes qui exercent la prostitution.
+
+<sup>2</sup> Les dispositions du chapitre IV de la présente loi s'appliquent aux agences d'escorte, notamment en ce qui concerne le régime d'autorisation et l'obligation de tenir un registre.
+
 # Chapitre V Prévention
 
-###### Art. 18 Coordination[^14]
+###### Art. 18 Coordination[^28]
 
-<sup>1</sup> L'Etat veille à coordonner l'intervention des différents acteurs impliqués dans la lutte contre la prostitution contrainte, notamment par la création d'une commission cantonale consultative pluridisciplinaire chargée de la coordonner.
+<sup>1</sup> L'Etat veille à coordonner l'intervention des différents acteurs impliqués dans la réalisation des buts de la présente loi, notamment par la création d'une commission cantonale pluridisciplinaire chargée de coordonner son application.
+
+<sup>2</sup> A cet effet, la commission peut proposer au Conseil d'Etat de nouvelles dispositions ou lui adresser des recommandations concernant les améliorations à apporter aux règles existantes. Elle peut informer les administrés sur les questions liées à l'application de celles-ci. Elle procède à l'évaluation permanente de la présente loi.
+
+<sup>3</sup> La commission définit la formation obligatoire destinée aux professionnels impliqués dans l'application de la loi.
 
 ###### Art. 19 Aide aux victimes
 
-<sup>1</sup> L'autorité compétente organise l'aide aux victimes des délits commis en infraction des articles 195 ou 196 du code pénal suisse du 21 décembre 1937 . Elle leur accorde la protection nécessaire contre toute nouvelle atteinte à leur dignité.
+<sup>1</sup> L'autorité compétente organise l'aide aux victimes des délits commis en infraction des articles 195 ou 196 du code pénal suisse du 21 décembre 1937[^1] . Elle leur accorde la protection nécessaire contre toute nouvelle atteinte à leur dignité.
 
 <sup>2</sup> Lorsque les victimes coopèrent activement avec la justice, en qualité de plaignantes ou de témoins, et se mettent ainsi en situation de grand danger, se plaçant en situation de détresse, l'autorité sollicite à leur attention une autorisation de séjour auprès de la Confédération ou, si elles le souhaitent, leur accorde une aide au départ. La décision de la Confédération demeure réservée.
 
@@ -176,9 +287,17 @@ décrète
 
 ###### Art. 22 Mesures de prévention et d'encadrement sanitaires et sociales
 
-<sup>1</sup> Les mesures de prévention et d'encadrement sanitaires et sociales sont prises par les services concernés, notamment par le Service de la santé publique en application de la loi sur la santé publique[^1] , en collaboration avec les associations.
+<sup>1</sup> Les mesures de prévention et d'encadrement sanitaires et sociales sont prises par les services concernés, notamment par le Service de la santé publique en application de la loi sur la santé publique[^2] , en collaboration avec les associations.
 
 <sup>2</sup> Elles consistent, entre autres, en l'octroi de subventions aux associations mentionnées à l'article 21 de la présente loi.
+
+###### Art. 22a Subvention spéciale[^29]
+
+<sup>1</sup> Le département dont relève la santé publique octroie une subvention spéciale, aux associations désignées comme compétentes pour dispenser les informations prévues à l'article 4, alinéa 1, de la présente loi, en couverture des frais occasionnés par cette activité.
+
+<sup>2</sup> Les modalités d'octroi et le montant de la subvention sont fixés dans une convention conclue entre l'association concernée et le département en charge de la santé publique, à défaut par une décision de ce département.
+
+<sup>3</sup> Sont réservées les subventions octroyées en sus conformément à l'article 22, alinéa 2 de la présente loi.
 
 # Chapitre VI Dispositions diverses
 
@@ -194,6 +313,10 @@ décrète
 
 <sup>5</sup> Les autorités compétentes au sens de la présente loi se communiquent tout fait pouvant entraîner une mesure administrative ainsi que toute autre décision prise en application de la présente loi.
 
+###### Art. 23a Effet suspensif[^30]
+
+<sup>1</sup> Les sanctions administratives prises en application de la présente loi sont directement exécutoires. Les recours n'ont pas d'effet suspensif, sauf décision contraire de l'autorité de recours, sur requête de la partie recourante.
+
 ###### Art. 24 Emoluments et frais perçus par : – a) l'Etat
 
 <sup>1</sup> Le Conseil d'Etat fixe dans un règlement les émoluments perçus pour tout acte ou décision de l'autorité pris en application de la présente loi.
@@ -204,36 +327,61 @@ décrète
 
 <sup>1</sup> Les communes peuvent percevoir des émoluments et frais dans les limites de leurs compétences.
 
-###### Art. 26 Infractions à la présente loi et à ses dispositions d'application[^15]
+###### Art. 26 Infractions à la présente loi et à ses dispositions d'application[^31]
 
-<sup>1</sup> Est passible des peines prévues par l'article 199 du code pénal suisse du 21 décembre 1937 celui qui :
+<sup>1</sup> Est passible des peines prévues par l'article 199 du code pénal suisse du 21 décembre 1937[^1] celui qui :
 
 - a. exploite un salon au sens de l'article 8 de la présente loi sans respecter les conditions légales et réglementaires ;
-- b. contrevient aux articles 7, 9, 13, 14, 15, 16, 17, 24 et 25 de la présente loi.
+- b. contrevient aux articles 4, 7, 9 à 9h, 13, 14, 15, 16, 17, 17a, 24 et 25 de la présente loi.
 
 # Chapitre VII Dispositions finales
 
-###### Art. 27 Exécution et entrée en vigueur[^16]
+###### Art. 27 Exécution et entrée en vigueur[^32]
 
 <sup>1</sup> Sous réserves des dispositions constitutionnelles, la présente loi entre en vigueur le 1er septembre 2004.
 
 <sup>2</sup> Le Conseil d'Etat est chargé de son exécution. Il en publiera le texte conformément à l'article 84, alinéa 1, lettre a) de la Constitution cantonale et la mettra en vigueur, par voie d'arrêté, conformément à l'alinéa ci-dessus.
 
-[^1]: Loi du 29.05.1985 sur la santé publique (BLV 800.01)
-[^2]: Loi fédérale du 23.03.2007 sur l'aide aux victimes d'infractions (RS 312.5)
-[^3]: Loi du 24.02.2009 d'application de la loi fédérale du 23.03.2007 sur l'aide aux victimes d'infractions ( BLV 312.41)
-[^4]: Historique: Modif. 3 du 01.10.2019 (Modification ; entrée en vigueur au 01.07.2021)
-[^5]: Historique: Modif. 1 du 05.03.2013 (Introduction Al. 2; entrée en vigueur au 01.05.2013) / Modif. 2 du 01.03.2016 (Modification Al. 2; entrée en vigueur au 01.07.2016) / Modif. 3 du 01.10.2019 (Modification Al. 1-2; entrée en vigueur au 01.07.2021; Introduction Al. 3-5; entrée en vigueur au 01.07.2021; Introduction Art. 5a; entrée en vigueur au 01.07.2021; Introduction Art. 9, Al. 2; entrée en vigueur au 01.07.2021; Introduction Art. 9a; entrée en vigueur au 01.07.2021; Introduction Art. 9b; entrée en vigueur au 01.07.2021; Introduction Art. 9c; entrée en vigueur au 01.07.2021; Introduction Art. 9d; entrée en vigueur au 01.07.2021; Introduction Art. 9e; entrée en vigueur au 01.07.2021; Introduction Art. 9f; entrée en vigueur au 01.07.2021; Introduction Art. 9g; entrée en vigueur au 01.07.2021; Introduction Art. 9h; entrée en vigueur au 01.07.2021; Introduction Art. 15, Al. 1, e; entrée en vigueur au 01.07.2021; Introduction Art. 16, Al. 1, c; entrée en vigueur au 01.07.2021; Introduction Art. 16, Al. 2; entrée en vigueur au 01.07.2021; Introduction Art. 16a; entrée en vigueur au 01.07.2021; Introduction Art. 16b; entrée en vigueur au 01.07.2021; Introduction Art. 17a; entrée en vigueur au 01.07.2021; Introduction Art. 18, Al. 2-3; entrée en vigueur au 01.07.2021; Introduction Art. 22a; entrée en vigueur au 01.07.2021; Introduction Art. 23a; entrée en vigueur au 01.07.2021; Introduction Art. 27, Al. 3; entrée en vigueur au 01.07.2021; Introduction Art. 27a; entrée en vigueur au 01.07.2021; Introduction Art.16c; entrée en vigueur au 01.07.2021)
-[^6]: Loi du 01.12.1980 sur les dossiers de police judiciaire (BLV 133.17)
-[^7]: Historique: Modif. 3 du 01.10.2019 (Modification ; entrée en vigueur au 01.07.2021)
-[^8]: Loi du 26.03.2002 sur les auberges et les débits de boissons ( BLV 935.31)
-[^9]: Historique: Modif. 3 du 01.10.2019 (Introduction Art. 4, Al. 3-5; entrée en vigueur au 01.07.2021; Introduction Art. 5a; entrée en vigueur au 01.07.2021; Modification tArt; entrée en vigueur au 01.07.2021; Modification Al. 1; entrée en vigueur au 01.07.2021; Introduction Al. 2; entrée en vigueur au 01.07.2021; Introduction Art. 9a; entrée en vigueur au 01.07.2021; Introduction Art. 9b; entrée en vigueur au 01.07.2021; Introduction Art. 9c; entrée en vigueur au 01.07.2021; Introduction Art. 9d; entrée en vigueur au 01.07.2021; Introduction Art. 9e; entrée en vigueur au 01.07.2021; Introduction Art. 9f; entrée en vigueur au 01.07.2021; Introduction Art. 9g; entrée en vigueur au 01.07.2021; Introduction Art. 9h; entrée en vigueur au 01.07.2021; Introduction Art. 15, Al. 1, e; entrée en vigueur au 01.07.2021; Introduction Art. 16, Al. 1, c; entrée en vigueur au 01.07.2021; Introduction Art. 16, Al. 2; entrée en vigueur au 01.07.2021; Introduction Art. 16a; entrée en vigueur au 01.07.2021; Introduction Art. 16b; entrée en vigueur au 01.07.2021; Introduction Art. 17a; entrée en vigueur au 01.07.2021; Introduction Art. 18, Al. 2-3; entrée en vigueur au 01.07.2021; Introduction Art. 22a; entrée en vigueur au 01.07.2021; Introduction Art. 23a; entrée en vigueur au 01.07.2021; Introduction Art. 27, Al. 3; entrée en vigueur au 01.07.2021; Introduction Art. 27a; entrée en vigueur au 01.07.2021; Introduction Art.16c; entrée en vigueur au 01.07.2021)
-[^10]: Historique: Modif. 3 du 01.10.2019 (Introduction Art. 4, Al. 3-5; entrée en vigueur au 01.07.2021; Introduction Art. 5a; entrée en vigueur au 01.07.2021; Introduction Art. 9, Al. 2; entrée en vigueur au 01.07.2021; Introduction Art. 9a; entrée en vigueur au 01.07.2021; Introduction Art. 9b; entrée en vigueur au 01.07.2021; Introduction Art. 9c; entrée en vigueur au 01.07.2021; Introduction Art. 9d; entrée en vigueur au 01.07.2021; Introduction Art. 9e; entrée en vigueur au 01.07.2021; Introduction Art. 9f; entrée en vigueur au 01.07.2021; Introduction Art. 9g; entrée en vigueur au 01.07.2021; Introduction Art. 9h; entrée en vigueur au 01.07.2021; Modification tArt; entrée en vigueur au 01.07.2021; Modification Al. 1; entrée en vigueur au 01.07.2021; Modification Al. 1, a-d; entrée en vigueur au 01.07.2021; Introduction Al. 1, e; entrée en vigueur au 01.07.2021; Modification Al. 2; entrée en vigueur au 01.07.2021; Introduction Art. 16, Al. 1, c; entrée en vigueur au 01.07.2021; Introduction Art. 16, Al. 2; entrée en vigueur au 01.07.2021; Introduction Art. 16a; entrée en vigueur au 01.07.2021; Introduction Art. 16b; entrée en vigueur au 01.07.2021; Introduction Art. 17a; entrée en vigueur au 01.07.2021; Introduction Art. 18, Al. 2-3; entrée en vigueur au 01.07.2021; Introduction Art. 22a; entrée en vigueur au 01.07.2021; Introduction Art. 23a; entrée en vigueur au 01.07.2021; Introduction Art. 27, Al. 3; entrée en vigueur au 01.07.2021; Introduction Art. 27a; entrée en vigueur au 01.07.2021; Introduction Art.16c; entrée en vigueur au 01.07.2021)
-[^11]: RÈGLEMENT du 01.09.2004 d'application de la loi du 30 mars 2004 sur l'exercice de la prostitution (BLV 943.05.1)
-[^12]: Historique: Modif. 3 du 01.10.2019 (Introduction Art. 4, Al. 3-5; entrée en vigueur au 01.07.2021; Introduction Art. 5a; entrée en vigueur au 01.07.2021; Introduction Art. 9, Al. 2; entrée en vigueur au 01.07.2021; Introduction Art. 9a; entrée en vigueur au 01.07.2021; Introduction Art. 9b; entrée en vigueur au 01.07.2021; Introduction Art. 9c; entrée en vigueur au 01.07.2021; Introduction Art. 9d; entrée en vigueur au 01.07.2021; Introduction Art. 9e; entrée en vigueur au 01.07.2021; Introduction Art. 9f; entrée en vigueur au 01.07.2021; Introduction Art. 9g; entrée en vigueur au 01.07.2021; Introduction Art. 9h; entrée en vigueur au 01.07.2021; Introduction Art. 15, Al. 1, e; entrée en vigueur au 01.07.2021; Modification tArt; entrée en vigueur au 01.07.2021; Modification Al. 1; entrée en vigueur au 01.07.2021; Introduction Al. 1, c; entrée en vigueur au 01.07.2021; Introduction Al. 2; entrée en vigueur au 01.07.2021; Introduction Art. 16a; entrée en vigueur au 01.07.2021; Introduction Art. 16b; entrée en vigueur au 01.07.2021; Introduction Art. 17a; entrée en vigueur au 01.07.2021; Introduction Art. 18, Al. 2-3; entrée en vigueur au 01.07.2021; Introduction Art. 22a; entrée en vigueur au 01.07.2021; Introduction Art. 23a; entrée en vigueur au 01.07.2021; Introduction Art. 27, Al. 3; entrée en vigueur au 01.07.2021; Introduction Art. 27a; entrée en vigueur au 01.07.2021; Introduction Art.16c; entrée en vigueur au 01.07.2021)
-[^13]: Historique: Modif. 3 du 01.10.2019 (Introduction Art. 4, Al. 3-5; entrée en vigueur au 01.07.2021; Introduction Art. 5a; entrée en vigueur au 01.07.2021; Introduction Art. 9, Al. 2; entrée en vigueur au 01.07.2021; Introduction Art. 9a; entrée en vigueur au 01.07.2021; Introduction Art. 9b; entrée en vigueur au 01.07.2021; Introduction Art. 9c; entrée en vigueur au 01.07.2021; Introduction Art. 9d; entrée en vigueur au 01.07.2021; Introduction Art. 9e; entrée en vigueur au 01.07.2021; Introduction Art. 9f; entrée en vigueur au 01.07.2021; Introduction Art. 9g; entrée en vigueur au 01.07.2021; Introduction Art. 9h; entrée en vigueur au 01.07.2021; Introduction Art. 15, Al. 1, e; entrée en vigueur au 01.07.2021; Introduction Art. 16, Al. 1, c; entrée en vigueur au 01.07.2021; Introduction Art. 16, Al. 2; entrée en vigueur au 01.07.2021; Introduction Art. 16a; entrée en vigueur au 01.07.2021; Introduction Art. 16b; entrée en vigueur au 01.07.2021; Modification tArt; entrée en vigueur au 01.07.2021; Modification Al. 1; entrée en vigueur au 01.07.2021; Introduction Art. 17a; entrée en vigueur au 01.07.2021; Introduction Art. 18, Al. 2-3; entrée en vigueur au 01.07.2021; Introduction Art. 22a; entrée en vigueur au 01.07.2021; Introduction Art. 23a; entrée en vigueur au 01.07.2021; Introduction Art. 27, Al. 3; entrée en vigueur au 01.07.2021; Introduction Art. 27a; entrée en vigueur au 01.07.2021; Introduction Art.16c; entrée en vigueur au 01.07.2021)
-[^14]: Historique: Modif. 3 du 01.10.2019 (Introduction Art. 4, Al. 3-5; entrée en vigueur au 01.07.2021; Introduction Art. 5a; entrée en vigueur au 01.07.2021; Introduction Art. 9, Al. 2; entrée en vigueur au 01.07.2021; Introduction Art. 9a; entrée en vigueur au 01.07.2021; Introduction Art. 9b; entrée en vigueur au 01.07.2021; Introduction Art. 9c; entrée en vigueur au 01.07.2021; Introduction Art. 9d; entrée en vigueur au 01.07.2021; Introduction Art. 9e; entrée en vigueur au 01.07.2021; Introduction Art. 9f; entrée en vigueur au 01.07.2021; Introduction Art. 9g; entrée en vigueur au 01.07.2021; Introduction Art. 9h; entrée en vigueur au 01.07.2021; Introduction Art. 15, Al. 1, e; entrée en vigueur au 01.07.2021; Introduction Art. 16, Al. 1, c; entrée en vigueur au 01.07.2021; Introduction Art. 16, Al. 2; entrée en vigueur au 01.07.2021; Introduction Art. 16a; entrée en vigueur au 01.07.2021; Introduction Art. 16b; entrée en vigueur au 01.07.2021; Introduction Art. 17a; entrée en vigueur au 01.07.2021; Modification Al. 1; entrée en vigueur au 01.07.2021; Introduction Al. 2-3; entrée en vigueur au 01.07.2021; Introduction Art. 22a; entrée en vigueur au 01.07.2021; Introduction Art. 23a; entrée en vigueur au 01.07.2021; Introduction Art. 27, Al. 3; entrée en vigueur au 01.07.2021; Introduction Art. 27a; entrée en vigueur au 01.07.2021; Introduction Art.16c; entrée en vigueur au 01.07.2021)
-[^15]: Historique: Modif. 3 du 01.10.2019 (Introduction Art. 4, Al. 3-5; entrée en vigueur au 01.07.2021; Introduction Art. 5a; entrée en vigueur au 01.07.2021; Introduction Art. 9, Al. 2; entrée en vigueur au 01.07.2021; Introduction Art. 9a; entrée en vigueur au 01.07.2021; Introduction Art. 9b; entrée en vigueur au 01.07.2021; Introduction Art. 9c; entrée en vigueur au 01.07.2021; Introduction Art. 9d; entrée en vigueur au 01.07.2021; Introduction Art. 9e; entrée en vigueur au 01.07.2021; Introduction Art. 9f; entrée en vigueur au 01.07.2021; Introduction Art. 9g; entrée en vigueur au 01.07.2021; Introduction Art. 9h; entrée en vigueur au 01.07.2021; Introduction Art. 15, Al. 1, e; entrée en vigueur au 01.07.2021; Introduction Art. 16, Al. 1, c; entrée en vigueur au 01.07.2021; Introduction Art. 16, Al. 2; entrée en vigueur au 01.07.2021; Introduction Art. 16a; entrée en vigueur au 01.07.2021; Introduction Art. 16b; entrée en vigueur au 01.07.2021; Introduction Art. 17a; entrée en vigueur au 01.07.2021; Introduction Art. 18, Al. 2-3; entrée en vigueur au 01.07.2021; Introduction Art. 22a; entrée en vigueur au 01.07.2021; Introduction Art. 23a; entrée en vigueur au 01.07.2021; Modification Al. 1, b; entrée en vigueur au 01.07.2021; Introduction Art. 27, Al. 3; entrée en vigueur au 01.07.2021; Introduction Art. 27a; entrée en vigueur au 01.07.2021; Introduction Art.16c; entrée en vigueur au 01.07.2021)
-[^16]: Historique: Modif. 3 du 01.10.2019 (Introduction Art. 4, Al. 3-5; entrée en vigueur au 01.07.2021; Introduction Art. 5a; entrée en vigueur au 01.07.2021; Introduction Art. 9, Al. 2; entrée en vigueur au 01.07.2021; Introduction Art. 9a; entrée en vigueur au 01.07.2021; Introduction Art. 9b; entrée en vigueur au 01.07.2021; Introduction Art. 9c; entrée en vigueur au 01.07.2021; Introduction Art. 9d; entrée en vigueur au 01.07.2021; Introduction Art. 9e; entrée en vigueur au 01.07.2021; Introduction Art. 9f; entrée en vigueur au 01.07.2021; Introduction Art. 9g; entrée en vigueur au 01.07.2021; Introduction Art. 9h; entrée en vigueur au 01.07.2021; Introduction Art. 15, Al. 1, e; entrée en vigueur au 01.07.2021; Introduction Art. 16, Al. 1, c; entrée en vigueur au 01.07.2021; Introduction Art. 16, Al. 2; entrée en vigueur au 01.07.2021; Introduction Art. 16a; entrée en vigueur au 01.07.2021; Introduction Art. 16b; entrée en vigueur au 01.07.2021; Introduction Art. 17a; entrée en vigueur au 01.07.2021; Introduction Art. 18, Al. 2-3; entrée en vigueur au 01.07.2021; Introduction Art. 22a; entrée en vigueur au 01.07.2021; Introduction Art. 23a; entrée en vigueur au 01.07.2021; Modification tArt; entrée en vigueur au 01.07.2021; Introduction Al. 3; entrée en vigueur au 01.07.2021; Introduction Art. 27a; entrée en vigueur au 01.07.2021; Introduction Art.16c; entrée en vigueur au 01.07.2021)
-[^17]: Code pénal suisse du 21.12.1937, RS 311.0
-[^18]: Voir loi du 29.05.1985 sur la santé publique (BLV 800.01)
+<sup>3</sup> Le Conseil d'Etat fixe la date d'entrée en vigueur des modifications de la présente loi.
+
+###### Art. 27a Délai de mise en conformité[^33]
+
+<sup>1</sup> Le Conseil d'Etat fixe le délai imposable aux personnes soumises à la présente loi, à partir de l'entrée en vigueur de ses modifications, pour qu'elles se conforment à ses nouvelles dispositions, notamment aux obligations et autorisations prévues.
+
+<sup>2</sup> Les personnes exerçant la prostitution qui se sont déjà annoncées personnellement à la police cantonale avant la date d'entrée en vigueur de l'obligation prévue par l'article 4, alinéa 2 de la présente loi sont dispensées de le faire à nouveau.
+
+[^1]: Code pénal suisse du 21.12.1937, RS 311.0
+[^2]: Loi du 29.05.1985 sur la santé publique (BLV 800.01)
+[^3]: Loi fédérale du 23.03.2007 sur l'aide aux victimes d'infractions (RS 312.5)
+[^4]: Loi du 24.02.2009 d'application de la loi fédérale du 23.03.2007 sur l'aide aux victimes d'infractions ( BLV 312.41)
+[^5]: Historique: Modif. 3 du 01.10.2019 (Modification ; entrée en vigueur au 01.07.2021)
+[^6]: Historique: Modif. 1 du 05.03.2013 (Introduction Al. 2; entrée en vigueur au 01.05.2013) / Modif. 2 du 01.03.2016 (Modification Al. 2; entrée en vigueur au 01.07.2016) / Modif. 3 du 01.10.2019 (Modification Al. 1-2; entrée en vigueur au 01.07.2021; Introduction Al. 3-5; entrée en vigueur au 01.07.2021)
+[^7]: Loi du 01.12.1980 sur les dossiers de police judiciaire (BLV 133.17)
+[^8]: Historique: Modif. 3 du 01.10.2019 (Introduction tArt; entrée en vigueur au 01.07.2021; Introduction Al. 1; entrée en vigueur au 01.07.2021; Introduction Art. 5a; entrée en vigueur au 01.07.2021)
+[^9]: Historique: Modif. 3 du 01.10.2019 (Modification ; entrée en vigueur au 01.07.2021)
+[^10]: Loi du 26.03.2002 sur les auberges et les débits de boissons ( BLV 935.31)
+[^11]: Historique: Modif. 3 du 01.10.2019 (Modification tArt; entrée en vigueur au 01.07.2021; Modification Al. 1; entrée en vigueur au 01.07.2021; Introduction Al. 2; entrée en vigueur au 01.07.2021)
+[^12]: Historique: Modif. 3 du 01.10.2019 (Introduction tArt; entrée en vigueur au 01.07.2021; Introduction Al. 1-5; entrée en vigueur au 01.07.2021; Introduction Art. 9a; entrée en vigueur au 01.07.2021)
+[^13]: Historique: Modif. 3 du 01.10.2019 (Introduction tArt; entrée en vigueur au 01.07.2021; Introduction Al. 1-2; entrée en vigueur au 01.07.2021; Introduction Art. 9b; entrée en vigueur au 01.07.2021)
+[^14]: Historique: Modif. 3 du 01.10.2019 (Introduction tArt; entrée en vigueur au 01.07.2021; Introduction Al. 1-3; entrée en vigueur au 01.07.2021; Introduction Art. 9c; entrée en vigueur au 01.07.2021)
+[^15]: Historique: Modif. 3 du 01.10.2019 (Introduction Art. 9d; entrée en vigueur au 01.07.2021)
+[^16]: Historique: Modif. 3 du 01.10.2019 (Introduction Art. 9e; entrée en vigueur au 01.07.2021)
+[^17]: Historique: Modif. 3 du 01.10.2019 (Introduction tArt; entrée en vigueur au 01.07.2021; Introduction Al. 1-2; entrée en vigueur au 01.07.2021; Introduction Art. 9f; entrée en vigueur au 01.07.2021)
+[^18]: Historique: Modif. 3 du 01.10.2019 (Introduction tArt; entrée en vigueur au 01.07.2021; Introduction Al. 1; entrée en vigueur au 01.07.2021; Introduction Art. 9g; entrée en vigueur au 01.07.2021)
+[^19]: Historique: Modif. 3 du 01.10.2019 (Introduction Art. 9h; entrée en vigueur au 01.07.2021)
+[^20]: Historique: Modif. 3 du 01.10.2019 (Modification tArt; entrée en vigueur au 01.07.2021; Modification Al. 1; entrée en vigueur au 01.07.2021; Modification Al. 1, a-d; entrée en vigueur au 01.07.2021; Introduction Al. 1, e; entrée en vigueur au 01.07.2021; Modification Al. 2; entrée en vigueur au 01.07.2021)
+[^21]: Historique: Modif. 3 du 01.10.2019 (Modification tArt; entrée en vigueur au 01.07.2021; Modification Al. 1; entrée en vigueur au 01.07.2021; Introduction Al. 1, c; entrée en vigueur au 01.07.2021; Introduction Al. 2; entrée en vigueur au 01.07.2021)
+[^22]: Historique: Modif. 3 du 01.10.2019 (Introduction tArt; entrée en vigueur au 01.07.2021; Introduction Al. 1; entrée en vigueur au 01.07.2021; Introduction Art. 16a; entrée en vigueur au 01.07.2021)
+[^23]: Historique: Modif. 3 du 01.10.2019 (Introduction Art. 16b; entrée en vigueur au 01.07.2021)
+[^24]: Historique: Modif. 3 du 01.10.2019 (Introduction Art.16c; entrée en vigueur au 01.07.2021)
+[^25]: Historique: Modif. 3 du 01.10.2019 (Modification tArt; entrée en vigueur au 01.07.2021; Modification Al. 1; entrée en vigueur au 01.07.2021)
+[^26]: Historique: Modif. 3 du 01.10.2019 (Introduction ; entrée en vigueur au 01.07.2021)
+[^27]: Historique: Modif. 3 du 01.10.2019 (Introduction Art. 17a; entrée en vigueur au 01.07.2021)
+[^28]: Historique: Modif. 3 du 01.10.2019 (Modification Al. 1; entrée en vigueur au 01.07.2021; Introduction Al. 2-3; entrée en vigueur au 01.07.2021)
+[^29]: Historique: Modif. 3 du 01.10.2019 (Introduction tArt; entrée en vigueur au 01.07.2021; Introduction Al. 1-3; entrée en vigueur au 01.07.2021; Introduction Art. 22a; entrée en vigueur au 01.07.2021)
+[^30]: Historique: Modif. 3 du 01.10.2019 (Introduction tArt; entrée en vigueur au 01.07.2021; Introduction Al. 1; entrée en vigueur au 01.07.2021; Introduction Art. 23a; entrée en vigueur au 01.07.2021)
+[^31]: Historique: Modif. 3 du 01.10.2019 (Modification Al. 1, b; entrée en vigueur au 01.07.2021)
+[^32]: Historique: Modif. 3 du 01.10.2019 (Modification tArt; entrée en vigueur au 01.07.2021; Introduction Al. 3; entrée en vigueur au 01.07.2021)
+[^33]: Historique: Modif. 3 du 01.10.2019 (Introduction tArt; entrée en vigueur au 01.07.2021; Introduction Al. 1-2; entrée en vigueur au 01.07.2021; Introduction Art. 27a; entrée en vigueur au 01.07.2021)
+[^34]: Voir loi du 29.05.1985 sur la santé publique (BLV 800.01)
+[^35]: RÈGLEMENT du 01.09.2004 d'application de la loi du 30 mars 2004 sur l'exercice de la prostitution (BLV 943.05.1)
