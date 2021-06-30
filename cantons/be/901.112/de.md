@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "901.112"
 title: "Kantonale Verordnung über Härtefallmassnahmen für Unternehmen im Zusammenhang mit der Covid-19-Epidemie"
 lang: "de"
-version: "2021-05-06"
-source: "https://www.lexfind.ch/tolv/206505/de"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/207615/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33096"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Kantonale Verordnung über Härtefallmassnahmen für Unternehmen im
 Zusammenhang mit der Covid-19-Epidemie (Kantonale
 Härtefallverordnung)
-vom 18.12.2020 (Stand 06.05.2021)
+vom 18.12.2020 (Stand 01.07.2021)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 12 des Bundesgesetzes vom 25. September 2020 über die
@@ -217,8 +217,8 @@ es keinen Anspruch auf bestehende oder zukünftige branchenspezifische
 Covid-19-Finanzhilfen des Bundes namentlich in den Bereichen Kultur,
 Sport, öffentlicher Verkehr oder Medien hat,
 c * sein Umsatz in zwölf aufeinanderfolgenden Monaten im Zeitraum vom 1.
-Januar 2020 bis zur Gesuchseinreichung in Zusammenhang mit behördlich angeordneten Massnahmen zur Bekämpfung der Covid-19-Epidemie
-unter 60 Prozent des Umsatzes gemäss Artikel 3 liegt.
+Januar 2020 bis zum 30. Juni 2021 in Zusammenhang mit behördlich
+angeordneten Massnahmen zur Bekämpfung der Covid-19-Epidemie unter 60 Prozent des Umsatzes gemäss Artikel 3 liegt.
 2a
 Besonders betroffene Unternehmen gemäss Artikel 4a müssen die nachfolgenden Nachweise nicht erbringen: *
 a * kleine Unternehmen: Absatz 2 Buchstaben a und c,
@@ -287,26 +287,25 @@ nach den im Zeitraum der gewählten Periode gemäss Artikel 9 Absatz 2 Buchstabe
 1a
 
 Die Sofortunterstützung für besonders betroffene kleine Unternehmen bemisst sich nach den in zwölf aufeinanderfolgenden Monaten im Zeitraum vom
-1. Januar 2020 bis zur Gesuchseinreichung angefallenen Fixkosten gemäss
-Artikel 4 sowie der Dauer der angeordneten Schliessung gemäss Artikel 4a und
-beträgt höchstens 20 Prozent des Umsatzes gemäss Artikel 3 und höchstens
-eine Million Franken pro Unternehmen. *
+1. Januar 2020 bis zum 30. Juni 2021 angefallenen Fixkosten gemäss Artikel 4
+sowie der Dauer der angeordneten Schliessung gemäss Artikel 4a und beträgt
+höchstens 20 Prozent des Umsatzes gemäss Artikel 3 und höchstens eine Million Franken pro Unternehmen. *
 1b
 
 Kleine Unternehmen, die kumulativ Sofortunterstützung gemäss den Absätzen 1 und 1a beantragen, müssen die Periode gemäss Artikel 9 Absatz 2 Buchstabe c sowie die Fixkosten gemäss Absatz 1a auf den Zeitraum von 1. Januar
 2020 bis 31. Dezember 2020 festlegen. *
+1c
+
+Die Sofortunterstützung gemäss Absatz 1 erhöht sich um 50 Prozent, wenn
+die Umsatzeinbusse mehr als 70 Prozent beträgt. Die Höchstgrenze beträgt 30
+Prozent des Umsatzes gemäss Artikel 3 und höchstens 1.5 Millionen Franken
+pro Unternehmen. *
 2
-
-Die Sofortunterstützung kann in mehreren Tranchen ausgerichtet werden. *
-
-3
-
-Sind die angefallenen Fixkosten gemäss den Absätzen 1 bis 1b nicht durch
-doppelte Buchhaltung oder anderweitig belegbar, kann die Sofortunterstützung
-in Form einer Pauschale ausgerichtet werden. *
 
 1)
 2)
+
+Die Sofortunterstützung kann in mehreren Tranchen ausgerichtet werden. *
 
 BSG 155.21
 BSG 641.1
@@ -315,6 +314,14 @@ BSG 641.1
 
 901.112
 
+3
+
+Sind die angefallenen Fixkosten gemäss den Absätzen 1 bis 1b nicht durch
+doppelte Buchhaltung oder anderweitig belegbar, kann die Sofortunterstützung
+in Form einer Pauschale ausgerichtet werden. *
+4
+
+Bei Wiederaufnahmen auf Gesuch hin kann die Berechnung der Unterstützung durch pauschale Ansätze erfolgen. *
 Art. 12a * Sofortunterstützung für grosse Unternehmen
 1
 Die Sofortunterstützung für grosse Unternehmen
@@ -331,10 +338,14 @@ Januar bis Juni 2021 hinzuzählen, die nicht in die Berechnung gemäss Artikel 9
 Absatz 2 Buchstabe c eingeflossen sind; dabei bemisst sich der Umsatzrückgang im Vergleich zu den entsprechenden Perioden des massgebenden Umsatzes.
 3
 
-Der Fixkostenanteil berechnet sich nach der Formel: Anrechenbare Fixkosten
-geteilt durch den massgebenden Umsatz. Er beläuft sich jedoch höchstens auf
-die pauschalen Fixkostenanteile gemäss Artikel 8b Absätze 3 und 5 der eidgenössischen Verordnung vom 25. November 2020 über Härtefallmassnahmen
-für Unternehmen im Zusammenhang mit der Covid-19-Epidemie (Covid-19Härtefallverordnung)1).
+Für grosse Unternehmen mit bis zu 70 Prozent Umsatzeinbusse berechnet
+sich der Fixkostenanteil nach der Formel: Anrechenbare Fixkosten geteilt durch
+den massgebenden Umsatz. Er beläuft sich jedoch höchstens auf die pauschalen Fixkostenanteile gemäss Artikel 8b Absätze 3 und 5 der eidgenössischen
+Verordnung vom 25. November 2020 über Härtefallmassnahmen für Unternehmen im Zusammenhang mit der Covid-19-Epidemie (Covid-19-Härtefallverordnung)1). *
+3a
+
+Für grosse Unternehmen mit mehr als 70 Prozent Umsatzeinbusse gelten die
+pauschalen Fixkostenanteile gemäss Artikel 8b Absätze 3 und 5 Covid-19-Härtefallverordnung. *
 4
 
 Die Sofortunterstützung ist begrenzt auf 20 Prozent des massgebenden Umsatzes gemäss Artikel 3 und fünf Millionen Franken.
@@ -343,28 +354,30 @@ Die Sofortunterstützung ist begrenzt auf 20 Prozent des massgebenden Umsatzes g
 Sie ist begrenzt auf 30 Prozent des massgebenden Umsatzes gemäss Artikel
 3 und zehn Millionen Franken, wenn
 a
-b
 
 1)
 
 der Umsatz des Unternehmens im Vergleich zum massgebenden Umsatz
 um mehr als 70 Prozent zurückgegangen ist oder
-seit dem 1. März 2020 neues liquiditätswirksames Eigenkapital im Umfang von mindestens 40 Prozent des fünf Millionen Franken übersteigenden Beitrags in Form von Bareinlagen in das Unternehmen eingebracht
-wird.
-
 SR 951.262
 
 901.112
 
 8
 
+b
+
+seit dem 1. März 2020 neues liquiditätswirksames Eigenkapital im Umfang von mindestens 40 Prozent des fünf Millionen Franken übersteigenden Beitrags in Form von Bareinlagen in das Unternehmen eingebracht
+wird.
+6
+Bei Wiederaufnahmen auf Gesuch hin kann die Berechnung der Unterstützung durch pauschale Ansätze erfolgen. *
 Art. 12b *
 
 Massgebliche Basis für die bedingte Gewinnbeteiligung bei
 grossen Unternehmen
 1
 Für die Berechnung der bedingten Gewinnbeteiligung gemäss Artikel 12 Absatz 1septies Covid-19-Gesetz massgebend ist der steuerbare Jahresgewinn
-2021 vor Verlustverrechnung gemäss den Artikeln 58 bis 67 des Bundesgesetzes vom 14. Dezember 1990 über die direkte Bundessteuer (DBG) 2). Vom steuerbaren Jahresgewinn abziehbar ist ausschliesslich ein im Geschäftsjahr 2020
+2021 vor Verlustverrechnung gemäss den Artikeln 58 bis 67 des Bundesgesetzes vom 14. Dezember 1990 über die direkte Bundessteuer (DBG) 1). Vom steuerbaren Jahresgewinn abziehbar ist ausschliesslich ein im Geschäftsjahr 2020
 entstandener steuerlich massgebender Verlust.
 Art. 12c * Einzufordernde Belege für grosse Unternehmen
 1
@@ -387,6 +400,34 @@ den geltend gemachten Umsatzrückgang.
 2
 Unterliegen sie der Revisionspflicht, so müssen die revidierten Fassungen der
 Jahresrechnungen eingereicht werden.
+Art. 12d * Ergänzende Unterstützung
+1
+Die zuständige Stelle kann die Unterstützung mit den Mitteln der Bundesratsreserve über die Beschränkungen gemäss den Artikeln 9 Absatz 2 Buchstabe
+b, 12 Absätze 1,1a und 1c sowie 12a Absätze 4 und 5 hinaus ergänzen,
+wenn das Unternehmen Anspruch auf eine Sofortunterstützung gemäss Artikel
+12 oder 12a hat und
+a
+1)
+
+es oder seine Branche überdurchschnittlich betroffen ist oder
+SR 642.11
+
+9
+
+901.112
+
+b
+
+seine ergänzende Unterstützung im volkswirtschaftlichen Interesse des
+Kantons liegt.
+2
+Hat ein Unternehmen bereits eine branchenspezifische Covid-19-Finanzhilfe
+des Bundes erhalten, so ist dieser Betrag von der ergänzenden Unterstützung
+nach diesem Artikel abzuziehen.
+3
+
+Es besteht kein Rechtsanspruch auf ergänzende Unterstützung.
+
 Art. 13 *
 
 …
@@ -406,15 +447,6 @@ Gesuchseinreichung
 1
 Das gesuchstellende Unternehmen hat sein Gesuch elektronisch auf dem von
 der zuständigen Stelle vorgegebenen Verfahrensweg einzureichen.
-
-2)
-
-SR 642.11
-
-9
-
-901.112
-
 2
 
 Gesuche für Sofortunterstützung sind bis zum 31. August 2021 einzureichen.
@@ -437,6 +469,11 @@ Bund und Kantonen Daten zum betreffenden Unternehmen einholen.
 2
 
 Die zuständige Stelle und beauftragte Dritte sind befugt, den Amtsstellen gemäss Absatz 1 Daten bekannt zu geben, soweit dies zur Erfüllung der Aufgaben nach dieser Verordnung erforderlich ist.
+
+901.112
+
+10
+
 Art. 17
 Rechtspflege
 1
@@ -467,13 +504,6 @@ Ausserordentliche Veröffentlichung
 1
 Diese Verordnung ist in Anwendung der Artikel 7 und 8 des Publikationsgesetzes vom 18. Januar 1993 (PuG) 1) amtlich zu veröffentlichen (ausserordentliche
 Veröffentlichung).
-1)
-
-BSG 103.1
-
-901.112
-
-10
 
 T1 Übergangsbestimmung der Änderung vom 15.01.2021 *
 Art. T1-1 *
@@ -492,6 +522,13 @@ Art. T3-1 *
 1
 Bei Inkrafttreten dieser Änderung hängige Gesuche sind nach neuem Recht
 zu behandeln.
+1)
+
+BSG 103.1
+
+11
+
+901.112
 
 T4 Übergangsbestimmung der Änderung vom 07.04.2021 *
 Art. T4-1 *
@@ -505,15 +542,21 @@ Art. T5-1 *
 Bei Inkrafttreten dieser Änderung hängige Gesuche sind nach neuem Recht
 zu behandeln.
 
+T6 Übergangsbestimmung der Änderung vom 30.06.2021 *
+Art. T6-1 *
+1
+Bei Inkrafttreten dieser Änderung hängige Gesuche sind nach neuem Recht
+zu behandeln.
+
 Bern, 18. Dezember 2020
 
 Im Namen des Regierungsrates
 Der Präsident: Schnegg
 Der Staatsschreiber: Auer
 
-11
-
 901.112
+
+12
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -736,9 +779,9 @@ geändert
 21-003
 21-011
 
-901.112
+13
 
-12
+901.112
 
 Beschluss
 03.02.2021
@@ -975,7 +1018,7 @@ geändert
 21-041
 21-041
 
-13
+901.112
 Beschluss
 05.05.2021
 05.05.2021
@@ -993,8 +1036,18 @@ Beschluss
 05.05.2021
 05.05.2021
 05.05.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
 
-901.112
+14
 Inkrafttreten
 06.05.2021
 06.05.2021
@@ -1012,6 +1065,16 @@ Inkrafttreten
 06.05.2021
 06.05.2021
 06.05.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
 
 Element
 Art. 5 Abs. 1, c
@@ -1030,6 +1093,16 @@ Art. 12c
 Art. 15 Abs. 2
 Titel T5
 Art. T5-1
+Art. 9 Abs. 2, c
+Art. 12 Abs. 1a
+Art. 12 Abs. 1c
+Art. 12 Abs. 4
+Art. 12a Abs. 3
+Art. 12a Abs. 3a
+Art. 12a Abs. 6
+Art. 12d
+Titel T6
+Art. T6-1
 
 Änderung
 geändert
@@ -1046,6 +1119,16 @@ eingefügt
 eingefügt
 eingefügt
 geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 
@@ -1066,10 +1149,20 @@ BAG-Fundstelle
 21-041
 21-041
 21-041
+21-055
+21-055
+21-055
+21-055
+21-055
+21-055
+21-055
+21-055
+21-055
+21-055
+
+15
 
 901.112
-
-14
 
 Änderungstabelle - nach Artikel
 Element
@@ -1292,7 +1385,7 @@ BAG-Fundstelle
 21-003
 21-003
 
-15
+901.112
 Element
 Art. 7 Abs. 2, d
 Art. 8
@@ -1303,6 +1396,7 @@ Art. 9 Abs. 1
 Art. 9 Abs. 2
 Art. 9 Abs. 2, a
 Art. 9 Abs. 2, b
+Art. 9 Abs. 2, c
 Art. 9 Abs. 2, c
 Art. 9 Abs. 2a
 Art. 9 Abs. 2a
@@ -1330,17 +1424,16 @@ Art. 12 Abs. 1
 Art. 12 Abs. 1a
 Art. 12 Abs. 1a
 Art. 12 Abs. 1a
+Art. 12 Abs. 1a
 Art. 12 Abs. 1b
 Art. 12 Abs. 1b
+Art. 12 Abs. 1c
 Art. 12 Abs. 2
 Art. 12 Abs. 3
+Art. 12 Abs. 4
 Art. 12a
-Art. 12b
-Art. 12c
-Art. 13
-Art. 13 Abs. 1
 
-901.112
+16
 Beschluss
 15.01.2021
 07.04.2021
@@ -1352,6 +1445,7 @@ Beschluss
 15.01.2021
 15.01.2021
 15.01.2021
+30.06.2021
 15.01.2021
 05.05.2021
 05.05.2021
@@ -1370,6 +1464,7 @@ Inkrafttreten
 18.01.2021
 18.01.2021
 18.01.2021
+01.07.2021
 18.01.2021
 06.05.2021
 06.05.2021
@@ -1384,6 +1479,7 @@ aufgehoben
 geändert
 geändert
 aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -1406,6 +1502,7 @@ BAG-Fundstelle
 21-003
 21-003
 21-003
+21-055
 21-003
 21-041
 21-041
@@ -1444,15 +1541,14 @@ aufgehoben
 15.01.2021
 07.04.2021
 05.05.2021
+30.06.2021
 15.01.2021
 05.05.2021
+30.06.2021
 05.05.2021
 07.04.2021
+30.06.2021
 05.05.2021
-05.05.2021
-05.05.2021
-07.04.2021
-15.01.2021
 
 18.01.2021
 18.01.2021
@@ -1469,15 +1565,14 @@ aufgehoben
 18.01.2021
 08.04.2021
 06.05.2021
+01.07.2021
 18.01.2021
 06.05.2021
+01.07.2021
 06.05.2021
 08.04.2021
+01.07.2021
 06.05.2021
-06.05.2021
-06.05.2021
-08.04.2021
-18.01.2021
 
 geändert
 eingefügt
@@ -1494,15 +1589,14 @@ geändert
 eingefügt
 geändert
 geändert
-eingefügt
-geändert
 geändert
 eingefügt
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
 geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
 
 21-003
 21-003
@@ -1519,18 +1613,25 @@ geändert
 21-003
 21-031
 21-041
+21-055
 21-003
 21-041
+21-055
 21-041
 21-031
+21-055
 21-041
-21-041
-21-041
-21-031
-21-003
 
-901.112
+17
 Element
+Art. 12a Abs. 3
+Art. 12a Abs. 3a
+Art. 12a Abs. 6
+Art. 12b
+Art. 12c
+Art. 12d
+Art. 13
+Art. 13 Abs. 1
 Art. 15 Abs. 2
 Art. 15 Abs. 2
 Art. 15 Abs. 3
@@ -1547,9 +1648,19 @@ Titel T4
 Art. T4-1
 Titel T5
 Art. T5-1
+Titel T6
+Art. T6-1
 
-16
+901.112
 Beschluss
+30.06.2021
+30.06.2021
+30.06.2021
+05.05.2021
+05.05.2021
+30.06.2021
+07.04.2021
+15.01.2021
 15.01.2021
 05.05.2021
 15.01.2021
@@ -1566,8 +1677,18 @@ Beschluss
 07.04.2021
 05.05.2021
 05.05.2021
+30.06.2021
+30.06.2021
 
 Inkrafttreten
+01.07.2021
+01.07.2021
+01.07.2021
+06.05.2021
+06.05.2021
+01.07.2021
+08.04.2021
+18.01.2021
 18.01.2021
 06.05.2021
 18.01.2021
@@ -1584,8 +1705,18 @@ Inkrafttreten
 08.04.2021
 06.05.2021
 06.05.2021
+01.07.2021
+01.07.2021
 
 Änderung
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -1602,8 +1733,18 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+eingefügt
+eingefügt
 
 BAG-Fundstelle
+21-055
+21-055
+21-055
+21-041
+21-041
+21-055
+21-031
+21-003
 21-003
 21-041
 21-003
@@ -1620,3 +1761,5 @@ BAG-Fundstelle
 21-031
 21-041
 21-041
+21-055
+21-055

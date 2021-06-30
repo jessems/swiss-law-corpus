@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "901.112"
 title: "Kantonale Verordnung über Härtefallmassnahmen für Unternehmen im Zusammenhang mit der Covid-19-Epidemie"
 lang: "fr"
-version: "2021-05-06"
-source: "https://www.lexfind.ch/tolv/206505/fr"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/207615/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33096"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Ordonnance
 cantonale concernant les mesures destinées aux entreprises pour les cas
 de rigueur en lien avec l'épidémie de COVID-19 (Ordonnance cantonale
 sur les cas de rigueur)
-du 18.12.2020 (état au 06.05.2021)
+du 18.12.2020 (état au 01.07.2021)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 12 de la loi fédérale du 25 septembre 2020 sur les bases légales
@@ -228,7 +228,9 @@ b * qu'elle n'a pas droit aux aides financières actuelles ou futures au titre d
 COVID-19 accordées spécifiquement par la Confédération, notamment
 aux domaines de la culture, du sport, des transports publics ou des médias;
 c * que son chiffre d'affaires sur douze mois consécutifs entre le 1 er janvier
-2020 et le dépôt de la demande est inférieur à 60 pour cent du chiffre d'affaires au sens de l'article 3 en raison des mesures ordonnées par les autorités aux fins de la lutte contre l’épidémie de COVID-19.
+2020 et le 30 juin 2021 est inférieur à 60 pour cent du chiffre d'affaires au
+sens de l'article 3 en raison des mesures ordonnées par les autorités aux
+fins de la lutte contre l’épidémie de COVID-19.
 2a
 Les entreprises particulièrement touchées au sens de l'article 4a ne sont pas
 tenues d'apporter les preuves suivantes: *
@@ -304,21 +306,17 @@ conformément à l'article 9, alinéa 2, lettre c dépassent les 40 pour cent es
 que selon la perte de chiffre d'affaires exprimée en pourcentage. *
 1a
 
-Plafonné à 20 pour cent du chiffre d'affaires au sens de l'article 3 et à un mil lion de francs par entreprise, le soutien immédiat accordé aux petites entreprises particulièrement touchées est calculé selon les coûts fixes visés à l'article 4 échus durant la période de douze mois consécutifs comprise entre le 1 er
-janvier 2020 et le dépôt de la demande ainsi que selon la durée de la cessation
-d'activité imposée visée à l'article 4a. *
+Plafonné à 20 pour cent du chiffre d'affaires au sens de l'article 3 et à un mil lion de francs par entreprise, le soutien immédiat accordé aux petites entreprises particulièrement touchées est calculé selon les coûts fixes visés à l'article 4 échus durant la période de douze mois consécutifs comprise entre le
+1er janvier 2020 et le 30 juin 2021 ainsi que selon la durée de la cessation d'activité imposée visée à l'article 4a. *
 1b
 
 Les petites entreprises qui demandent un soutien immédiat en vertu à la fois
 de l'alinéa 1 et de l'alinéa 1a doivent retenir comme période au sens de l'article
 9, alinéa 2, lettre c celle allant du 1 er janvier 2020 au 31 décembre 2020 et faire
 valoir les coûts fixes visés à l'alinéa 1a échus durant cette période. *
-2
 
 1)
 2)
-
-Le soutien immédiat peut être versé en plusieurs tranches. *
 
 RSB 155.21
 RSB 641.1
@@ -327,11 +325,24 @@ RSB 641.1
 
 901.112
 
+1c
+
+Le soutien immédiat visé à l'alinéa 1 augmente de 50 pour cent lorsque les
+pertes de chiffre d'affaires dépassent les 70 pour cent. Le plafond est de
+30 pour cent du chiffre d'affaires au sens de l'article 3 et de 1,5 million de
+francs par entreprise. *
+2
+
+Le soutien immédiat peut être versé en plusieurs tranches. *
+
 3
 
 Si les coûts fixes échus visés aux alinéas 1 à 1b ne peuvent être établis par
 une comptabilité en partie double ou un autre moyen, le soutien immédiat peut
 être versé sous forme de forfait. *
+4
+
+En cas de révision opérée sur demande, le calcul du soutien peut être effectué sur la base de taux forfaitaires. *
 Art. 12a * Soutien immédiat pour les grandes entreprises
 1
 Le soutien immédiat accordé aux grandes entreprises
@@ -349,24 +360,20 @@ calcul visé à l'article 9, alinéa 2, lettre c; le recul du chiffre d'affaires
 calculé par rapport aux périodes correspondantes du chiffre d'affaires déterminant.
 3
 
-La part de coûts fixes est calculée selon la formule suivante: coûts fixes imputables divisés par le chiffre d'affaires déterminant. Elle n'excédera toutefois pas
-les parts de coûts fixes forfaitaires visées à l'article 8b, alinéas 3 et 5 de l'or donnance fédérale du 25 novembre 2020 concernant les mesures pour les cas
-de rigueur destinées aux entreprises en lien avec l’épidémie de COVID-19 (ordonnance COVID-19 cas de rigueur)1).
-4
+Pour les grandes entreprises dont la perte de chiffre d'affaires va jusqu'à
+70 pour cent, la part de coûts fixes est calculée selon la formule suivante: coûts
+fixes imputables divisés par le chiffre d'affaires déterminant. Elle n'excédera
+toutefois pas les parts de coûts fixes forfaitaires visées à l'article 8b, alinéas 3
+et 5 de l'ordonnance fédérale du 25 novembre 2020 concernant les mesures
+pour les cas de rigueur destinées aux entreprises en lien avec l’épidémie de
+COVID-19 (ordonnance COVID-19 cas de rigueur)1). *
+3a
 
-Le soutien immédiat est plafonné à 20 pour cent du chiffre d'affaires déterminant au sens de l'article 3 et à cinq millions de francs.
-5
-
-Il est plafonné à 30 pour cent du chiffre d'affaires déterminant au sens de l'article 3 et à dix millions de francs
-a
-b
+Pour les grandes entreprises dont la perte de chiffre d'affaires dépasse
+70 pour cent, les parts de coûts fixes forfaitaires s'appliquent conformément à
+l'article 8b, alinéas 3 et 5 de l'ordonnance COVID-19 cas de rigueur. *
 
 1)
-
-si le chiffre d’affaires de l’entreprise a reculé de plus de 70 pour cent par
-rapport au chiffre d’affaires déterminant ou
-si, depuis le 1er mars 2020, de nouveaux fonds propres ayant une incidence sur les liquidités sont apportés à l’entreprise sous forme d’espèces
-à hauteur d’au moins 40 pour cent de la contribution dépassant cinq millions de francs.
 
 RS 951.262
 
@@ -374,12 +381,27 @@ RS 951.262
 
 8
 
+4
+
+Le soutien immédiat est plafonné à 20 pour cent du chiffre d'affaires déterminant au sens de l'article 3 et à cinq millions de francs.
+5
+
+Il est plafonné à 30 pour cent du chiffre d'affaires déterminant au sens de l'article 3 et à dix millions de francs
+a
+
+si le chiffre d’affaires de l’entreprise a reculé de plus de 70 pour cent par
+rapport au chiffre d’affaires déterminant ou
+b
+si, depuis le 1er mars 2020, de nouveaux fonds propres ayant une incidence sur les liquidités sont apportés à l’entreprise sous forme d’espèces
+à hauteur d’au moins 40 pour cent de la contribution dépassant cinq millions de francs.
+6
+En cas de révision opérée sur demande, le calcul du soutien peut être effectué sur la base de taux forfaitaires. *
 Art. 12b *
 
 Base déterminante pour la participation conditionnelle aux bénéfices pour les grandes entreprises
 1
 Le bénéfice annuel imposable de 2021 avant compensation des pertes au
-sens des articles 58 à 67 de la loi fédérale du 14 décembre 1990 sur l’impôt fédéral direct (LIFD)2) est déterminant pour calculer la participation conditionnelle
+sens des articles 58 à 67 de la loi fédérale du 14 décembre 1990 sur l’impôt fédéral direct (LIFD)1) est déterminant pour calculer la participation conditionnelle
 aux bénéfices visée à l’article 12, alinéa 1 septies de la loi COVID-19. Seule une
 perte subie au cours de l’exercice 2020 déterminante sur le plan fiscal peut
 être déduite du bénéfice annuel imposable.
@@ -403,6 +425,30 @@ d’affaires.
 2
 Les entreprises assujetties à l'obligation de révision doivent fournir les
 comptes annuels révisés.
+
+1)
+
+RS 642.11
+
+9
+
+901.112
+
+Art. 12d * Soutien complémentaire
+1
+Le service compétent peut compléter le soutien grâce aux moyens de la réserve du Conseil fédéral, au-delà des restrictions visées aux articles 9, alinéa 2, lettre b, 12, alinéas 1, 1a et 1c ainsi que 12a, alinéas 4 et 5, si l'entreprise a droit à un soutien immédiat conformément aux articles 12 ou 12a et
+a
+b
+
+que l'entreprise ou sa branche est plus touchée que la moyenne ou
+qu'il est dans l'intérêt économique du canton d'accorder un soutien complémentaire à cette entreprise.
+2
+Si une entreprise a déjà reçu des aides financières au titre du COVID-19 accordées spécifiquement par la Confédération à son domaine, alors ce montant
+doit être déduit du soutien complémentaire visé au présent article.
+3
+
+La présente ordonnance ne confère aucun droit à l'obtention d'un soutien
+complémentaire.
 Art. 13 *
 
 …
@@ -422,14 +468,6 @@ Dépôt des demandes
 1
 L'entreprise requérante doit déposer sa demande par voie électronique selon
 la procédure définie par le service compétent.
-2)
-
-RS 642.11
-
-9
-
-901.112
-
 2
 
 Les demandes de soutien immédiat doivent être déposées d'ici au 31 août
@@ -441,6 +479,10 @@ Les demandes de soutien immédiat doivent être déposées d'ici au 31 août
 4
 
 Les demandes déposées après expiration du délai ne sont pas recevables.
+
+901.112
+
+10
 
 Art. 16
 Communication des données
@@ -477,15 +519,19 @@ La présente ordonnance entre en vigueur le 18 décembre 2020.
 
 La validité de la présente ordonnance est limitée au 31 décembre 2021.
 
-901.112
-
-10
-
 Art. 19
 Publication extraordinaire
 1
 La présente ordonnance est publiée en application des articles 7 et 8 de la loi
 du 18 janvier 1993 sur les publications officielles (LPO) 1) (publication extraordinaire).
+
+1)
+
+RSB 103.1
+
+11
+
+901.112
 
 T1 Disposition transitoire de la modification du 15.01.2021 *
 Art. T1-1 *
@@ -517,14 +563,14 @@ Art. T5-1 *
 Les demandes pendantes à l'entrée en vigueur de la présente modification
 sont traitées selon le nouveau droit.
 
-1)
+T6 Disposition transitoire de la modification du 30.06.2021 *
+Art. T6-1 *
+1
+Les demandes pendantes à l'entrée en vigueur de la présente modification
+sont traitées selon le nouveau droit.
 
-RSB 103.1
-
-11
 Berne, le 18 décembre 2020
 
-901.112
 Au nom du Conseil-exécutif,
 le président: Schnegg
 le chancelier: Auer
@@ -1004,6 +1050,16 @@ Décision
 05.05.2021
 05.05.2021
 05.05.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
 
 14
 Entrée en vigueur
@@ -1022,6 +1078,16 @@ Entrée en vigueur
 06.05.2021
 06.05.2021
 06.05.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
 
 Elément
 
@@ -1044,6 +1110,16 @@ Art. 12c
 Art. 15 al. 2
 Titre T5
 Art. T5-1
+Art. 9 al. 2, c
+Art. 12 al. 1a
+Art. 12 al. 1c
+Art. 12 al. 4
+Art. 12a al. 3
+Art. 12a al. 3a
+Art. 12a al. 6
+Art. 12d
+Titre T6
+Art. T6-1
 
 modifié
 modifié
@@ -1060,6 +1136,16 @@ introduit
 modifié
 introduit
 introduit
+modifié
+modifié
+introduit
+introduit
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
 
 21-041
 21-041
@@ -1076,6 +1162,16 @@ introduit
 21-041
 21-041
 21-041
+21-055
+21-055
+21-055
+21-055
+21-055
+21-055
+21-055
+21-055
+21-055
+21-055
 
 15
 
@@ -1320,6 +1416,7 @@ Art. 9 al. 2
 Art. 9 al. 2, a
 Art. 9 al. 2, b
 Art. 9 al. 2, c
+Art. 9 al. 2, c
 Art. 9 al. 2a
 Art. 9 al. 2a
 Art. 9 al. 2a, a
@@ -1343,16 +1440,15 @@ Art. 12 al. 1
 Art. 12 al. 1a
 Art. 12 al. 1a
 Art. 12 al. 1a
+Art. 12 al. 1a
 Art. 12 al. 1b
 Art. 12 al. 1b
+Art. 12 al. 1c
 Art. 12 al. 2
 Art. 12 al. 3
+Art. 12 al. 4
 Art. 12a
-Art. 12b
-Art. 12c
-Art. 13
-Art. 13 al. 1
-Art. 15 al. 2
+Art. 12a al. 3
 
 15.01.2021
 15.01.2021
@@ -1365,6 +1461,7 @@ Art. 15 al. 2
 15.01.2021
 15.01.2021
 15.01.2021
+30.06.2021
 15.01.2021
 05.05.2021
 05.05.2021
@@ -1388,16 +1485,15 @@ Art. 15 al. 2
 15.01.2021
 07.04.2021
 05.05.2021
+30.06.2021
 15.01.2021
 05.05.2021
+30.06.2021
 05.05.2021
 07.04.2021
+30.06.2021
 05.05.2021
-05.05.2021
-05.05.2021
-07.04.2021
-15.01.2021
-15.01.2021
+30.06.2021
 
 Entrée en vigueur
 18.01.2021
@@ -1411,6 +1507,7 @@ Entrée en vigueur
 18.01.2021
 18.01.2021
 18.01.2021
+01.07.2021
 18.01.2021
 06.05.2021
 06.05.2021
@@ -1434,16 +1531,15 @@ Entrée en vigueur
 18.01.2021
 08.04.2021
 06.05.2021
+01.07.2021
 18.01.2021
 06.05.2021
+01.07.2021
 06.05.2021
 08.04.2021
+01.07.2021
 06.05.2021
-06.05.2021
-06.05.2021
-08.04.2021
-18.01.2021
-18.01.2021
+01.07.2021
 
 Modification
 
@@ -1456,6 +1552,7 @@ abrogé
 modifié
 modifié
 abrogé
+modifié
 modifié
 modifié
 modifié
@@ -1483,15 +1580,14 @@ modifié
 introduit
 modifié
 modifié
-introduit
-modifié
 modifié
 introduit
-introduit
-introduit
-introduit
-abrogé
 modifié
+introduit
+modifié
+introduit
+introduit
+introduit
 modifié
 
 21-003
@@ -1505,6 +1601,7 @@ modifié
 21-003
 21-003
 21-003
+21-055
 21-003
 21-041
 21-041
@@ -1528,16 +1625,15 @@ modifié
 21-003
 21-031
 21-041
+21-055
 21-003
 21-041
+21-055
 21-041
 21-031
+21-055
 21-041
-21-041
-21-041
-21-031
-21-003
-21-003
+21-055
 
 17
 
@@ -1547,6 +1643,14 @@ Elément
 
 Décision
 
+Art. 12a al. 3a
+Art. 12a al. 6
+Art. 12b
+Art. 12c
+Art. 12d
+Art. 13
+Art. 13 al. 1
+Art. 15 al. 2
 Art. 15 al. 2
 Art. 15 al. 3
 Art. 15 al. 3
@@ -1562,7 +1666,17 @@ Titre T4
 Art. T4-1
 Titre T5
 Art. T5-1
+Titre T6
+Art. T6-1
 
+30.06.2021
+30.06.2021
+05.05.2021
+05.05.2021
+30.06.2021
+07.04.2021
+15.01.2021
+15.01.2021
 05.05.2021
 15.01.2021
 07.04.2021
@@ -1578,8 +1692,18 @@ Art. T5-1
 07.04.2021
 05.05.2021
 05.05.2021
+30.06.2021
+30.06.2021
 
 Entrée en vigueur
+01.07.2021
+01.07.2021
+06.05.2021
+06.05.2021
+01.07.2021
+08.04.2021
+18.01.2021
+18.01.2021
 06.05.2021
 18.01.2021
 08.04.2021
@@ -1595,11 +1719,21 @@ Entrée en vigueur
 08.04.2021
 06.05.2021
 06.05.2021
+01.07.2021
+01.07.2021
 
 Modification
 
 Référence ROB
 
+introduit
+introduit
+introduit
+introduit
+introduit
+abrogé
+modifié
+modifié
 modifié
 modifié
 abrogé
@@ -1615,7 +1749,17 @@ introduit
 introduit
 introduit
 introduit
+introduit
+introduit
 
+21-055
+21-055
+21-041
+21-041
+21-055
+21-031
+21-003
+21-003
 21-041
 21-003
 21-031
@@ -1631,3 +1775,5 @@ introduit
 21-031
 21-041
 21-041
+21-055
+21-055
