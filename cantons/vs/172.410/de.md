@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.410"
 title: "Verordnung über die Besoldung der Angestellten des Staates Wallis"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/194800/de"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/207404/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32190"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Besoldung der Angestellten des
 Staates Wallis *
-vom 10.07.1997 (Stand 01.01.2021)
+vom 10.07.1997 (Stand 01.07.2021)
 
 Der Staatsrat des Kantons Wallis
 eingesehen Artikel 57 der Kantonsverfassung;
@@ -1171,6 +1171,42 @@ Unfälle eines oder mehrerer Angehöriger auftreten sollten. *
 
 …*
 
+Art. 37b * Urlaub für die Betreuung eines Kindes, das aufgrund einer
+Krankheit oder eines Unfalls schwer beeinträchtigt ist
+Hat der Arbeitnehmer Anspruch auf eine Betreuungsentschädigung im
+Sinne von Artikel 16n bis 16s EOG, weil sein Kind wegen Krankheit oder
+Unfall gesundheitlich schwer beeinträchtigt ist, so hat er Anspruch auf einen
+Betreuungsurlaub von höchstens vierzehn Wochen.
+1
+
+Der Betreuungsurlaub ist innerhalb einer Rahmenfrist von 18 Monaten zu
+beziehen. Die Rahmenfrist beginnt mit dem Tag, für den das erste Taggeld
+bezahlt wird.
+2
+
+Wenn beide Elternteile arbeiten, hat jeder Anspruch auf einen Betreuungsurlaub von bis zu sieben Wochen. Sie können vereinbaren, den Urlaub auf
+andere Weise zu teilen.
+3
+
+Der Urlaub kann auf einmal oder tageweise bezogen werden, wobei die
+Organisation der Einheit zu berücksichtigen ist.
+4
+
+Die Entschädigung der Ausgleichskasse gehört dem Arbeitgeber, welcher
+weiterhin den vollen Lohn auszahlt.
+5
+
+Stellt die Ausgleichskasse fest, dass der Arbeitnehmer die Voraussetzungen für die Gewährung von Betreuungsgeld im Sinne der Artikel 16n bis
+16s EOG nicht erfüllt, so gilt der Urlaub, den er genommen hätte, als unbezahlter Urlaub oder als Kompensation von seinem Stundenguthaben, Ferienbezug und/oder Treueurlaub.
+6
+
+7
+
+22
+
+Es gelten die Artikel 16n bis 16s EOG.
+
+172.410
 Art. 37c * Beerdigung eines Mitarbeiters oder eines engen Familienmitglieds eines Mitarbeiters
 Bei der Beerdigung eines Mitarbeiters oder eines engen Familienangehörigen eines Mitarbeiters entscheidet der Dienstchef welche Mitarbeiter teilnehmen dürfen. In diesem Fall können die tatsächliche Dauer der Beerdigung und die Reisezeit unabhängig vom Zeitpunkt der Abdankungsfeier
 verbucht werden, höchstens jedoch bis zur normalen Arbeitszeit (8 Std. 24
@@ -1204,9 +1240,6 @@ Ist der Anspruch von zehn Tagen erschöpft, so werden allfällige zusätzliche A
 Wenn ersichtlich ist, dass das öffentliche Amt ein beachtliches Arbeitsvolumen erfordert, wird eine angemessene Herabsetzung des Beschäftigungsgrades mit einer entsprechenden Kürzung der Besoldung vorgenommen. *
 5
 
-22
-
-172.410
 Der Staatsrat regelt die Einzelheiten zur Anwendung der vorstehenden
 Bestimmungen in Richtlinien. *
 6
@@ -1217,6 +1250,9 @@ oder an einem Vorstand teilnimmt, werden die geleisteten Arbeitsstunden
 als Arbeitszeit angerechnet. *
 1
 
+23
+
+172.410
 Der Staatsrat gewährt den Präsidenten von Personalverbänden und ihren
 Stellvertretern bezahlte Urlaube bis zu maximal fünf Tagen pro Jahr, und
 den anderen Vorstandsmitglieder der Personalverbände, welche dem Verband angeschlossen sind, bis zu maximal drei Tagen.
@@ -1260,16 +1296,12 @@ Der Dienstchef ist zuständig für die Gewährung folgender Sonderurlaube
 
 a)
 b)
+c)
 
 Beteiligung an einem Ausbildungskurs auf kantonaler oder nationaler
 Ebene;
 Durchführung einer Inspektion des Materials und der Einrichtungen
 für den Feuerschutz, die vom Staat angeordnet wurde;
-23
-
-172.410
-c)
-
 Beteiligung an einem kommunalen Feuerwehrkurs, der durch die
 Wohnsitzgemeinde des Betroffenen organisiert wird.
 
@@ -1280,6 +1312,9 @@ entlöhnt wird, kann keinen Sonderurlaub beziehen.
 Für andere Aktivitäten und die Beteiligung an einer örtlichen Feuerwehrkommission muss ein Urlaub auf Kosten der Ferien beantragt werden, wobei den Anforderungen der Dienststelle Rechnung getragen werden muss.
 3
 
+24
+
+172.410
 Art. 41
 1
 
@@ -1308,9 +1343,6 @@ Für den Antragssteller sind die Artikel 2 fortfolgende des Gesetzes betref fend
 Während seines unbezahlten Urlaubs muss der Angestellte alle notwendigen Schritte zur Deckung der Sozialversicherungen unternehmen (Unfallversicherung, ev. Berufsvorsorgeversicherung, usw.). *
 5
 
-24
-
-172.410
 Art. 41a * Elternurlaub
 Die Angestellten, Eltern von Kindern zwischen 0 und 12 Jahren haben
 einen Anspruch auf einen unbezahlten Elternurlaub von maximal zehn Tagen pro Jahr (prorata temporis).
@@ -1320,6 +1352,9 @@ Während dieser Zeitspanne übernimmt der Arbeitgeber die Bezahlung der
 ordentlichen Beiträge an die berufliche Vorsorge (Arbeitgeber- und Arbeitnehmerbeiträge) für die Dauer des unbezahlten Urlaubs. *
 2
 
+25
+
+172.410
 Art. 42 *
 
 Anerkennung der Diensttreue und Pensionierung
@@ -1368,9 +1403,6 @@ ab dem 4. Jahr
 
 13 1/2 Monate
 
-25
-
-172.410
 Für Angestellte, welche für eine befristete Dauer von einem Jahr oder weniger angestellt sind, entspricht die Besoldung bei Krankheit der Hälfte der
 gesamten Anstellungsdauer gemäss Anstellungsentscheid.
 2
@@ -1384,6 +1416,9 @@ Bei Ausrichtung von IV-Renten mit rückwirkendem Charakter kann der
 Staat Wallis die Auszahlung dieser Renten verlangen, wenn er in der fraglichen Periode eine Besoldung geleistet hat.
 2
 
+26
+
+172.410
 Art. 42e * Verzicht auf eine Stelle mit Wiederaufnahme einer untergeordneten Stelle
 Im Rahmen der beruflichen Mobilität hat der Angestellte die Möglichkeit,
 frühestens ab Beginn des flexiblen Rentenalters, beziehungsweise 2 Jahre
@@ -1417,9 +1452,6 @@ Stelle verbundenen Bedingungen in Kraft.
 Diese Massnahme kann mit den in Artikel 26 dieser Verordnung vorgesehenen Massnahmen kombiniert werden.
 6
 
-26
-
-172.410
 Art. 42d * Mitgliedschaft bei der Vorsorgeeinrichtung
 Die Versicherung für die Leistungen der Altersvorsorge beginnt am 1. Januar des auf den 21. Geburtstag folgenden Jahres.
 1
@@ -1428,6 +1460,9 @@ Die Beitrittspflicht besteht, wenn der Jahreslohn den Mindestlohn gemäss
 Artikel 2 (BVG) übersteigt. Es gelten die Bestimmungen des Grundreglements der PKWAL.
 2
 
+27
+
+172.410
 8 Übergangs- und Schlussbestimmungen
 Art. 43
 
@@ -1467,9 +1502,6 @@ Staates Wallis vom 22. Dezember 1982; und
 das Ausführungsreglement betreffend die Leistungsprämie vom 26.
 Juni 1991.
 
-27
-
-172.410
 Art. 44
 
 Besondere Bestimmungen
@@ -2901,6 +2933,7 @@ Inkrafttreten
 23.12.2020
 23.12.2020
 23.12.2020
+23.12.2020
 
 01.01.2021
 01.01.2021
@@ -2908,6 +2941,7 @@ Inkrafttreten
 01.01.2021
 01.01.2021
 01.01.2021
+01.07.2021
 01.01.2021
 
 34
@@ -2933,6 +2967,7 @@ Art. 37 Abs. 2
 Art. 37a
 Art. 37a Abs. 1
 Art. 37a Abs. 2
+Art. 37b
 Art. 37c
 
 Änderung
@@ -2972,7 +3007,9 @@ Titel geändert
 geändert
 aufgehoben
 eingefügt
+eingefügt
 
+RO/AGS 2020-129
 RO/AGS 2020-129
 RO/AGS 2020-129
 RO/AGS 2020-129
@@ -4095,6 +4132,7 @@ Art. 37a Abs. 1
 Art. 37a Abs. 1
 Art. 37a Abs. 2
 Art. 37a Abs. 2
+Art. 37b
 Art. 37c
 Art. 38 Abs. 1
 Art. 38 Abs. 1
@@ -4114,7 +4152,6 @@ Art. 39 Abs. 1, b)
 Art. 39 Abs. 1, c)
 Art. 39 Abs. 2
 Art. 39 Abs. 2
-Art. 39 Abs. 3
 Art. 39 Abs. 3
 
 Beschluss
@@ -4220,6 +4257,7 @@ RO/AGS 2020-129
 22.06.2011
 23.12.2020
 23.12.2020
+23.12.2020
 27.09.2000
 22.06.2011
 27.09.2000
@@ -4239,7 +4277,6 @@ RO/AGS 2020-129
 24.01.2007
 22.06.2011
 24.01.2007
-22.06.2011
 
 01.01.2021
 01.01.2021
@@ -4255,6 +4292,7 @@ RO/AGS 2020-129
 01.01.2021
 01.07.2011
 01.01.2021
+01.07.2021
 01.01.2021
 13.10.2000
 01.07.2011
@@ -4275,7 +4313,6 @@ RO/AGS 2020-129
 01.01.2007
 01.07.2011
 01.01.2007
-01.07.2011
 
 geändert
 eingefügt
@@ -4291,6 +4328,7 @@ geändert
 geändert
 geändert
 aufgehoben
+eingefügt
 eingefügt
 geändert
 geändert
@@ -4311,7 +4349,6 @@ geändert
 geändert
 geändert
 eingefügt
-aufgehoben
 
 RO/AGS 2020-129
 RO/AGS 2020-129
@@ -4328,6 +4365,7 @@ RO/AGS 2020-129
 BO/Abl. 26/2011
 RO/AGS 2020-129
 RO/AGS 2020-129
+RO/AGS 2020-129
 BO/Abl. 41/2000
 BO/Abl. 26/2011
 BO/Abl. 41/2000
@@ -4347,12 +4385,12 @@ BO/Abl. 26/2011
 BO/Abl. 6/2007
 BO/Abl. 26/2011
 BO/Abl. 6/2007
-BO/Abl. 26/2011
 
 39
 
 172.410
 Element
+Art. 39 Abs. 3
 Art. 40
 Art. 41 Abs. 1
 Art. 41 Abs. 1
@@ -4379,6 +4417,7 @@ Art. 43 Abs. 4
 
 Beschluss
 22.06.2011
+22.06.2011
 29.06.2005
 22.06.2011
 22.06.2011
@@ -4402,6 +4441,7 @@ Beschluss
 
 Inkrafttreten
 01.07.2011
+01.07.2011
 01.08.2005
 01.07.2011
 01.07.2011
@@ -4424,6 +4464,7 @@ Inkrafttreten
 01.01.2008
 
 Änderung
+aufgehoben
 totalrevidiert
 geändert
 geändert
@@ -4447,6 +4488,7 @@ eingefügt
 aufgehoben
 
 Quelle Publikation
+BO/Abl. 26/2011
 BO/Abl. 26/2011
 BO/Abl. 30/2005
 BO/Abl. 26/2011

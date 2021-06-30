@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.410"
 title: "Verordnung über die Besoldung der Angestellten des Staates Wallis"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/194800/fr"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/207404/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32190"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 concernant le traitement des employés de
 l'Etat du Valais *
-du 10.07.1997 (état 01.01.2021)
+du 10.07.1997 (état 01.07.2021)
 
 Le Conseil d'Etat du canton du Valais
 vu l'article 57 de la Constitution cantonale;
@@ -1205,6 +1205,39 @@ d'un ou des proches devaient se présenter au cours d'une même année. *
 …*
 
 172.410
+Art. 37b * Congé pour la prise en charge d'un enfant gravement atteint
+dans sa santé en raison d'une maladie ou d'un accident
+Si l'employé a droit à une allocation de prise en charge au sens des articles 16n à 16s LAPG parce que son enfant est gravement atteint dans sa
+santé en raison d'une maladie ou d'un accident, il a droit à un congé de
+prise en charge de quatorze semaines au plus.
+1
+
+Le congé de prise en charge doit être pris dans un délai-cadre de 18
+mois. Le délai-cadre commence à courir le jour pour lequel la première indemnité journalière est versée.
+2
+
+Si les deux parents travaillent, chacun a droit à un congé de prise en
+charge de sept semaines au plus. Ils peuvent convenir de se partager le
+congé de manière différente.
+3
+
+Le congé peut être pris en une fois ou sous la forme de journées en tenant compte dans la mesure du possible de l'organisation de l'entité.
+4
+
+L'indemnité de la caisse de compensation appartient à l'employeur qui
+poursuit le versement du traitement dans sa totalité.
+5
+
+Si la caisse de compensation décide que le collaborateur ne remplit pas
+les conditions de l'octroi d'une allocation de prise en charge au sens des articles 16n à 16s LAPG, le congé qu'il aurait pris est considéré comme un
+congé non payé, voire comme une compensation de ses soldes horaires, la
+prise de vacances et/ou de congés fidélité.
+6
+
+7
+
+Les articles 16n à 16s LAPG s'appliquent.
+
 Art. 37c * Enterrement d'un collègue de service ou d'un membre de la famille proche d'un collègue de service
 Lors de l’enterrement d'un collègue de service ou d'un membre de la famille proche de ce dernier, le chef de service est responsable de désigner
 les employés qui s'y rendront. Dans ce cas, la durée effective de l'enterre ment ainsi que le temps de déplacement peuvent être comptabilisés quelle
@@ -1216,6 +1249,9 @@ d'un collègue de service, le temps s'y référant sera décompté de son solde
 du temps de travail mobile.
 2
 
+23
+
+172.410
 Art. 38
 
 Charge publique
@@ -1253,9 +1289,6 @@ travail mis en place par l'Etat du Valais et qu'il participe en qualité de repr
 sont considérées comme temps de travail. *
 1
 
-23
-
-172.410
 Le Conseil d'Etat accorde des congés payés jusqu`à cinq jours au maximum par année aux présidents des associations de personnel et à leurs
 remplaçants et jusqu'à trois jours au maximum pour les autres membres
 des comités des associations de personnel affiliées à la Fédération.
@@ -1267,6 +1300,9 @@ Les heures de travail effectuées par les délégués participant à des assembl
 Les services sont responsables du décompte et du contrôle des jours attribués (prorata temporis) à leurs employés.
 4
 
+24
+
+172.410
 Art. 39
 
 Jeunesse et Sport
@@ -1315,9 +1351,6 @@ doivent faire l’objet d’une demande de congé ordinaire, à faire valoir sur
 vacances, en tenant compte des besoins et des exigences du service.
 3
 
-24
-
-172.410
 Art. 41
 1
 
@@ -1325,6 +1358,9 @@ Congés non payés
 
 L’Etat du Valais soutient l’octroi de congés non payés. *
 
+25
+
+172.410
 En vue de favoriser la conciliation entre la vie professionnelle et la vie fa miliale, les employés ont le droit de bénéficier d’un congé non payé (pro
 rata temporis), après un congé maternité, d’adoption ou de paternité. Pour
 ces types de congé non payé, l’Etat du Valais prend à sa charge les cotisations ordinaires liées à la prévoyance professionnelle (part employé et employeur) pour la durée du congé non payé, mais au maximum pendant 3
@@ -1367,9 +1403,6 @@ La reconnaissance de la fidélité des collaborateurs en activité ou mis au
 bénéfice de la retraite fait l’objet d’une ordonnance spécifique. *
 1
 
-25
-
-172.410
 2
 
 …*
@@ -1378,6 +1411,9 @@ bénéfice de la retraite fait l’objet d’une ordonnance spécifique. *
 
 …*
 
+26
+
+172.410
 Art. 42a * Indemnités pour chef de service
 Les indemnités de nuit, dimanche, jours fériés et service de piquet des
 chefs de service/directeurs d’établissement/commandant de la Police cantonale doivent être validées par le Conseil d’Etat.
@@ -1400,7 +1436,7 @@ pendant la 1er année
 
 6 mois
 
-pendant la 2e année
+pendant la 2 année
 
 8 mois
 
@@ -1412,6 +1448,7 @@ pendant la 3 année
 
 13 1/2 mois
 
+e
 e
 
 e
@@ -1430,7 +1467,7 @@ En cas d’attribution des rentes de l’AI avec effet rétroactif l’Etat du V
 peut exiger le versement de ces rentes dans la mesure où il a servi un traitement durant la période concernée.
 2
 
-26
+27
 
 172.410
 Art. 42e * Renoncement à un poste avec reprise d’un poste de niveau inférieur
@@ -1469,7 +1506,7 @@ L’assurance pour les prestations de retraite débute le 1er janvier de l’ann
 L’obligation d’affiliation est fondée lorsque le traitement annuel est supérieur au salaire minimum selon l’article 2 LPP. Les dispositions du règlement de base de CPVAL s’appliquent.
 2
 
-27
+28
 
 172.410
 8 Dispositions transitoires et finales
@@ -1521,11 +1558,11 @@ Le Conseil d'Etat peut prévoir, pour certains services spécifiques, des dispos
 Art. 45
 1
 
-28
-
 Entrée en vigueur
 
 La présente ordonnance sera publiée au Bulletin officiel.
+
+29
 
 172.410
 Elle entre en vigueur au 1er janvier 1998, à l'exception des articles 14 à 23
@@ -1533,7 +1570,7 @@ concernant le correctif, l'augmentation progressive liée à la prestation, la
 prime de performance, et les paliers d'attente, pour lesquels l'entrée en vigueur est fixée au 1er janvier 1999.
 2
 
-29
+30
 
 172.410
 
@@ -1739,8 +1776,6 @@ Art. 12 al. 1, b)
 Art. 12 al. 1, c)
 Art. 12 al. 1, d)
 
-30
-
 modifié
 modifié
 introduit
@@ -1804,6 +1839,8 @@ BO/Abl. 49/2006
 BO/Abl. 49/2006
 BO/Abl. 49/2006
 BO/Abl. 49/2006
+
+31
 
 172.410
 Décision
@@ -2058,6 +2095,8 @@ introduit
 modifié
 modifié
 
+32
+
 BO/Abl. 49/2006
 BO/Abl. 49/2006
 BO/Abl. 49/2006
@@ -2093,8 +2132,6 @@ BO/Abl. 17/2008
 BO/Abl. 17/2008
 BO/Abl. 26/2008
 BO/Abl. 26/2008
-
-31
 
 172.410
 Décision
@@ -2127,6 +2164,12 @@ vigueur
 01.01.2011
 01.01.2011
 01.07.2011
+
+Elément
+
+Modification
+
+Source publication
 
 22.06.2011
 22.06.2011
@@ -2162,6 +2205,83 @@ Art. 4 al. 2
 Art. 4 al. 3
 Art. 4 al. 4
 Art. 5a
+
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
+
+BO/Abl. 26/2008
+BO/Abl. 52/2010
+BO/Abl. 52/2010
+BO/Abl. 52/2010
+BO/Abl. 52/2010
+BO/Abl. 52/2010
+BO/Abl. 52/2010
+BO/Abl. 52/2010
+BO/Abl. 52/2010
+BO/Abl. 52/2010
+BO/Abl. 52/2010
+BO/Abl. 52/2010
+BO/Abl. 26/2011
+
+modifié
+titre modifié
+introduit
+introduit
+introduit
+révisé
+totalement
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+abrogé
+
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
 
 22.06.2011
 22.06.2011
@@ -2268,124 +2388,42 @@ Art. 24 al. 5
 Art. 24 al. 6
 Art. 25 al. 3
 
-32
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
 
-Elément
-
-Modification
-
-Source publication
-
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-modifié
-introduit
-introduit
-introduit
-introduit
-modifié
-modifié
-
-BO/Abl. 26/2008
-BO/Abl. 52/2010
-BO/Abl. 52/2010
-BO/Abl. 52/2010
-BO/Abl. 52/2010
-BO/Abl. 52/2010
-BO/Abl. 52/2010
-BO/Abl. 52/2010
-BO/Abl. 52/2010
-BO/Abl. 52/2010
-BO/Abl. 52/2010
-BO/Abl. 52/2010
-BO/Abl. 26/2011
-
-modifié
-titre modifié
-introduit
-introduit
-introduit
-révisé
-totalement
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-abrogé
-
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
+33
 
 172.410
 Décision
@@ -2591,42 +2629,42 @@ personnel des
 pénitentiaires et de
 la police cantonale"
 
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
+34
 
-33
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
 
 172.410
 Décision
@@ -2881,44 +2919,44 @@ modifié
 modifié
 modifié
 
-34
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
 
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-RO/AGS 2020-011
-RO/AGS 2020-011
-RO/AGS 2020-011
-RO/AGS 2020-011
-RO/AGS 2020-011
-RO/AGS 2020-011
-RO/AGS 2020-011
-RO/AGS 2020-011
-RO/AGS 2020-011
-RO/AGS 2020-011
-RO/AGS 2020-011
-RO/AGS 2020-011
-RO/AGS 2020-011
-RO/AGS 2020-011
-RO/AGS 2020-011
-RO/AGS 2020-011
-RO/AGS 2020-011
+35
 
 172.410
 Décision
@@ -2936,6 +2974,7 @@ vigueur
 18.12.2019
 18.12.2019
 18.12.2019
+23.12.2020
 23.12.2020
 23.12.2020
 23.12.2020
@@ -2976,7 +3015,10 @@ vigueur
 01.01.2021
 01.01.2021
 01.01.2021
+01.07.2021
 01.01.2021
+
+36
 
 Elément
 
@@ -3016,6 +3058,7 @@ Art. 37 al. 2
 Art. 37a
 Art. 37a al. 1
 Art. 37a al. 2
+Art. 37b
 Art. 37c
 
 abrogé
@@ -3047,6 +3090,7 @@ titre modifié
 modifié
 abrogé
 introduit
+introduit
 
 RO/AGS 2020-011
 RO/AGS 2020-011
@@ -3071,8 +3115,7 @@ RO/AGS 2020-129
 RO/AGS 2020-129
 RO/AGS 2020-129
 RO/AGS 2020-129
-
-35
+RO/AGS 2020-129
 
 172.410
 
@@ -3236,8 +3279,6 @@ Art. 12 al. 2
 01.01.2007
 01.01.2007
 
-36
-
 Modification
 
 Source publication
@@ -3342,6 +3383,8 @@ BO/Abl. 49/2006
 BO/Abl. 49/2006
 BO/Abl. 49/2006
 BO/Abl. 49/2006
+
+37
 
 172.410
 Elément
@@ -3597,6 +3640,8 @@ modifié
 introduit
 modifié
 
+38
+
 BO/Abl. 49/2006
 BO/Abl. 26/2011
 BO/Abl. 26/2011
@@ -3631,8 +3676,6 @@ BO/Abl. 17/2008
 BO/Abl. 26/2011
 BO/Abl. 17/2008
 BO/Abl. 26/2011
-
-37
 
 172.410
 Elément
@@ -3655,6 +3698,59 @@ vigueur
 01.07.2011
 01.07.2005
 01.07.2011
+
+Modification
+
+Source publication
+BO/Abl. 28/2005
+BO/Abl. 26/2011
+BO/Abl. 28/2005
+BO/Abl. 26/2011
+
+01.01.2020
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2020
+01.07.2011
+01.01.2020
+01.07.2011
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.09.2020
+01.07.2011
+01.01.2000
+
+introduit
+modifié
+introduit
+révisé
+totalement
+modifié
+introduit
+introduit
+introduit
+introduit
+modifié
+introduit
+introduit
+titre modifié
+modifié
+modifié
+abrogé
+introduit
+modifié
+modifié
+introduit
+introduit
+modifié
+modifié
 
 Art. 25b al. 2
 Art. 25c
@@ -3757,61 +3853,6 @@ Art. 29 al. 4
 22.12.2010
 22.12.2010
 22.12.2010
-
-38
-
-Modification
-
-Source publication
-BO/Abl. 28/2005
-BO/Abl. 26/2011
-BO/Abl. 28/2005
-BO/Abl. 26/2011
-
-01.01.2020
-01.07.2011
-01.07.2011
-01.07.2011
-01.07.2011
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2020
-01.07.2011
-01.01.2020
-01.07.2011
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.09.2020
-01.07.2011
-01.01.2000
-
-introduit
-modifié
-introduit
-révisé
-totalement
-modifié
-introduit
-introduit
-introduit
-introduit
-modifié
-introduit
-introduit
-titre modifié
-modifié
-modifié
-abrogé
-introduit
-modifié
-modifié
-introduit
-introduit
-modifié
-modifié
 
 24.08.2001
 01.01.2005
@@ -3926,6 +3967,8 @@ BO/Abl. 52/2010
 BO/Abl. 52/2010
 BO/Abl. 52/2010
 
+39
+
 172.410
 Elément
 
@@ -3980,6 +4023,69 @@ vigueur
 01.07.2011
 01.07.2011
 01.07.2011
+
+Art. 32 al. 1
+Art. 32a
+Art. 32a al. 1
+Art. 32c
+Art. 33
+
+18.12.2019
+22.06.2011
+18.12.2019
+22.06.2011
+22.06.2011
+
+01.01.2020
+01.07.2011
+01.01.2020
+01.07.2011
+01.07.2011
+
+Art. 33a
+Art. 33b
+Art. 34 al. 1
+Art. 35
+Art. 35
+Art. 35 al. 1
+Art. 35 al. 2, b)
+Art. 35 al. 2, d)
+Titre 7
+Titre 7
+Art. 36 al. 1
+Art. 36 al. 1,
+Tableau, "jusqu'à
+44 ans"
+Art. 36 al. 1,
+Tableau, "de 45 à
+49 ans"
+Art. 36 al. 1,
+Tableau, "dès 50
+ans"
+Art. 36 al. 1,
+Tableau, "dès 57
+ans,
+respectivement 55
+ans pour le
+personnel des
+établissements
+pénitentiaires et de
+la police cantonale"
+
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+18.12.2019
+22.06.2011
+22.06.2011
+22.06.2011
+24.08.2005
+22.06.2011
+22.06.2011
+22.06.2011
+
+40
 
 Modification
 
@@ -4048,66 +4154,6 @@ modifié
 modifié
 introduit
 
-Art. 32 al. 1
-Art. 32a
-Art. 32a al. 1
-Art. 32c
-Art. 33
-
-18.12.2019
-22.06.2011
-18.12.2019
-22.06.2011
-22.06.2011
-
-01.01.2020
-01.07.2011
-01.01.2020
-01.07.2011
-01.07.2011
-
-Art. 33a
-Art. 33b
-Art. 34 al. 1
-Art. 35
-Art. 35
-Art. 35 al. 1
-Art. 35 al. 2, b)
-Art. 35 al. 2, d)
-Titre 7
-Titre 7
-Art. 36 al. 1
-Art. 36 al. 1,
-Tableau, "jusqu'à
-44 ans"
-Art. 36 al. 1,
-Tableau, "de 45 à
-49 ans"
-Art. 36 al. 1,
-Tableau, "dès 50
-ans"
-Art. 36 al. 1,
-Tableau, "dès 57
-ans,
-respectivement 55
-ans pour le
-personnel des
-établissements
-pénitentiaires et de
-la police cantonale"
-
-22.06.2011
-22.06.2011
-22.06.2011
-22.06.2011
-18.12.2019
-22.06.2011
-22.06.2011
-22.06.2011
-24.08.2005
-22.06.2011
-22.06.2011
-22.06.2011
 22.06.2011
 
 01.01.2012
@@ -4150,12 +4196,20 @@ BO/Abl. 26/2011
 BO/Abl. 26/2011
 BO/Abl. 26/2011
 
-39
-
 172.410
 Elément
 
 Décision
+
+Modification
+
+Source publication
+
+18.12.2019
+
+Entrée en
+vigueur
+01.01.2020
 
 Art. 36 al. 1,
 Tableau, "dès 57
@@ -4204,6 +4258,7 @@ Art. 37a al. 1
 Art. 37a al. 1
 Art. 37a al. 2
 Art. 37a al. 2
+Art. 37b
 Art. 37c
 Art. 38 al. 1
 Art. 38 al. 1
@@ -4211,19 +4266,6 @@ Art. 38 al. 2
 Art. 38 al. 3
 Art. 38 al. 4
 Art. 38 al. 5
-Art. 38 al. 5
-
-40
-
-Modification
-
-Source publication
-
-18.12.2019
-
-Entrée en
-vigueur
-01.01.2020
 
 renommé
 
@@ -4268,13 +4310,13 @@ RO/AGS 2020-011
 22.06.2011
 23.12.2020
 23.12.2020
+23.12.2020
 27.09.2000
 22.06.2011
 27.09.2000
 27.09.2000
 27.09.2000
 27.09.2000
-22.06.2011
 
 01.07.2011
 01.07.2011
@@ -4314,6 +4356,7 @@ RO/AGS 2020-011
 01.01.2021
 01.07.2011
 01.01.2021
+01.07.2021
 01.01.2021
 13.10.2000
 01.07.2011
@@ -4321,7 +4364,6 @@ RO/AGS 2020-011
 13.10.2000
 13.10.2000
 13.10.2000
-01.07.2011
 
 modifié
 modifié
@@ -4362,13 +4404,13 @@ modifié
 modifié
 abrogé
 introduit
+introduit
 modifié
 modifié
 modifié
 introduit
 introduit
 introduit
-modifié
 
 BO/Abl. 26/2011
 BO/Abl. 26/2011
@@ -4409,29 +4451,34 @@ RO/AGS 2020-129
 BO/Abl. 26/2011
 RO/AGS 2020-129
 RO/AGS 2020-129
+RO/AGS 2020-129
 BO/Abl. 41/2000
 BO/Abl. 26/2011
 BO/Abl. 41/2000
 BO/Abl. 41/2000
 BO/Abl. 41/2000
 BO/Abl. 41/2000
-BO/Abl. 26/2011
+
+41
 
 172.410
 Elément
 
 Décision
 
+Art. 38 al. 5
 Art. 38 al. 6
 Art. 38a
 Art. 38a
 
+22.06.2011
 27.09.2000
 27.09.2000
 22.06.2011
 
 Entrée en
 vigueur
+01.07.2011
 13.10.2000
 13.10.2000
 01.07.2011
@@ -4538,10 +4585,13 @@ Art. 43 al. 4
 01.01.2020
 01.01.2008
 
+42
+
 Modification
 
 Source publication
 
+modifié
 introduit
 introduit
 révisé
@@ -4580,6 +4630,7 @@ introduit
 introduit
 abrogé
 
+BO/Abl. 26/2011
 BO/Abl. 41/2000
 BO/Abl. 41/2000
 BO/Abl. 26/2011
@@ -4614,5 +4665,3 @@ BO/Abl. 26/2011
 RO/AGS 2020-011
 RO/AGS 2020-011
 BO/Abl. 49/2006
-
-41
