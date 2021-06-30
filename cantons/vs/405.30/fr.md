@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "405.30"
 title: "Verordnung über die Besoldung des Personals der obligatorischen Schulzeit und der allgemeinen Mittelschule und Berufsfachschule"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/194802/fr"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/207405/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32194"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ scolarité obligatoire et de l'enseignement
 secondaire du deuxième degré général et
 professionnel
 (OTSO)
-du 20.06.2012 (état 01.01.2021)
+du 20.06.2012 (état 01.07.2021)
 
 Le Conseil d'Etat du canton du Valais
 vu l’article 57 de la Constitution du canton du Valais;
@@ -938,6 +938,41 @@ année scolaire peut être accordé à un enseignant au cas où plusieurs maladi
 d’une même année scolaire.
 1
 
+Art. 36b * Congé pour la prise en charge d’un enfant gravement atteint
+dans sa santé en raison d’une maladie ou d’un accident
+Si le personnel enseignant a droit à une allocation de prise en charge au
+sens des articles 16n à 16s LAPG parce que son enfant est gravement at teint dans sa santé en raison d’une maladie ou d’un accident, il a droit à un
+congé de prise en charge de quatorze semaines au plus.
+1
+
+Le congé de prise en charge doit être pris dans un délai-cadre de 18
+mois. Le délai-cadre commence à courir le jour pour lequel la première indemnité journalière est versée.
+2
+
+Si les deux parents travaillent, chacun a droit à un congé de prise en
+charge de sept semaines au plus. Ils peuvent convenir de se partager le
+congé de manière différente.
+3
+
+Le congé peut être pris en une fois ou sous la forme de journées en tenant compte dans la mesure du possible de l’organisation scolaire.
+4
+
+18
+
+405.30
+L’indemnité de la caisse de compensation appartient à l’employeur qui
+poursuit le versement du traitement dans sa totalité.
+5
+
+Si la caisse de compensation décide que le personnel enseignant ne remplit pas les conditions de l’octroi d’une allocation de prise en charge au
+sens des articles 16n à 16s LAPG, le congé qu’il aurait pris est considéré
+comme un congé non payé.
+6
+
+7
+
+Les articles 16n à 16s LAPG s’appliquent.
+
 Art. 37
 
 Enterrement d'un collègue de l'école ou d'un membre de la famille proche d'un collègue de l'école
@@ -956,9 +991,6 @@ scolaire pour les degrés de la scolarité obligatoire et postobligatoire) pour
 trois ans.
 1
 
-18
-
-405.30
 Art. 39
 
 Rétribution des remplaçants
@@ -978,6 +1010,9 @@ L’enseignant qui, pendant une année scolaire, assure 19 semaines et plus
 de remplacements mais qui ne remplit pas la condition de l’unité de remplacement bénéficie d'une part d'expérience l'année suivante. Il est responsable de déposer une requête de reconnaissance.
 4
 
+19
+
+405.30
 Art. 40
 
 Traitement des remplaçants en cas de maladie, d'accident ou
@@ -1022,9 +1057,6 @@ Les remplaçants, quel que soit le taux et la durée du remplacement, bénéfici
 du congé de maternité. Sont applicables au surplus les dispositions de l'article 19 de la présente ordonnance.
 2
 
-19
-
-405.30
 Art. 42
 
 Allocation de maternité pour les remplaçantes
@@ -1038,6 +1070,9 @@ Lorsque le traitement n'est plus versé, le solde éventuel de l'allocation de
 maternité est perçu directement par la remplaçante.
 2
 
+20
+
+405.30
 Art. 43
 
 Réduction du temps d'enseignement pour tâches spéciales
@@ -1075,9 +1110,6 @@ L’ordonnance concernant les directions d’école (scolarité obligatoire et
 postobligatoire) arrête, au regard de critères, la répartition des périodes.
 5
 
-20
-
-405.30
 Art. 44
 
 Réduction du temps d'enseignement pour les enseignants en
@@ -1096,6 +1128,9 @@ Les indemnités allouées sont calculées selon le barème figurant dans le
 Règlement sur les indemnités de déplacement.
 3
 
+21
+
+405.30
 5 Temps de travail
 Art. 45
 
@@ -1116,9 +1151,6 @@ tâches entre tous les enseignants.
 Le cahier des charges, spécifique à chaque degré d’enseignement, détaille les tâches diverses et incompressibles.
 4
 
-21
-
-405.30
 Art. 46
 
 Durée du travail pour les conseillers pédagogiques et les inspecteurs
@@ -1146,8 +1178,11 @@ Le maître de l'enseignement primaire ou secondaire, ainsi que les directeurs av
 
 2
 
+22
+
 Les cas particuliers sont du ressort du Département.
 
+405.30
 Art. 48
 
 Traitement du chargé de cours par période *
@@ -1168,9 +1203,6 @@ Les tarifs des périodes de remplacement sont définis dans l'annexe de la
 présente ordonnance.
 1
 
-22
-
-405.30
 S'il dispose des titres et diplômes requis pour l’enseignement qu’il dispense, le remplaçant perçoit un traitement correspondant aux 90 pour cent
 de la classe de traitement usuelle (y compris la part du 13e salaire, parts
 d'expérience et droit aux vacances) attribuée à un enseignant diplômé engagé à l'année. Dans le cas contraire, le traitement d'un remplaçant non diplômé correspond aux 60 pour cent de la classe de traitement usuelle attribuée à un enseignant diplômé engagé à l'année.
@@ -1191,6 +1223,9 @@ Art. 50 *
 
 …
 
+23
+
+405.30
 7 Enseignement secondaire du premier degré
 Art. 51
 
@@ -1211,9 +1246,6 @@ compétent décide si ces périodes de décharge leur sont partiellement ou
 totalement rétribuées.
 3
 
-23
-
-405.30
 Les maîtres du cycle d'orientation engagés pour un programme à temps
 partiel, mais régulier pendant toute l'année scolaire, sont rétribués sur la
 base de leur traitement pour les périodes de remplacement effectuées
@@ -1233,8 +1265,11 @@ l’enseignement secondaire du deuxième degré général et professionnel du
 
 Art. 52 *
 
+24
+
 …
 
+405.30
 8 Enseignement secondaire du deuxième degré
 Art. 53
 
@@ -1261,9 +1296,6 @@ secondaire II professionnel ne sont pas soumis à la classe d'attente prévue
 la formation professionnelle est prévu.
 3
 
-24
-
-405.30
 Art. 54
 
 Remplaçants
@@ -1283,6 +1315,9 @@ payées aux remplaçants. Dans les cas particuliers, à la demande de la directi
 l'orientation professionnelle décide si ces périodes de décharge sont partiellement ou totalement rétribuées.
 3
 
+25
+
+405.30
 Les enseignants des écoles secondaires du deuxième degré engagés
 pour un programme à temps partiel, mais régulier pendant toute l'année
 scolaire, sont rétribués sur la base de leur traitement pour les périodes de
@@ -1312,9 +1347,6 @@ Art. 56 *
 
 …
 
-25
-
-405.30
 9 Dispositions finales et transitoires
 Art. 57
 
@@ -1332,6 +1364,9 @@ pas l'objet d'ordonnances, de règlements ou de décisions spécifiques, sont
 applicables par analogie les dispositions de la loi sur le traitement du personnel de l’Etat du Valais du 12 novembre 1982 et l’ordonnance y relative.
 1
 
+26
+
+405.30
 Art. 59
 
 Litiges
@@ -1353,7 +1388,7 @@ La présente ordonnance entre en vigueur le 1er septembre 2012.
 Elle abroge l’ordonnance concernant le traitement du personnel enseignant des écoles primaires, du cycle d’orientation et des écoles secondaires du deuxième degré du 30 septembre 1983.
 2
 
-26
+27
 
 405.30
 
@@ -1574,6 +1609,8 @@ modifié
 modifié
 modifié
 
+28
+
 BO/Abl. 13/2016,
 8/2015
 RO/AGS 2020-011
@@ -1623,8 +1660,6 @@ RO/AGS 2020-011
 RO/AGS 2020-011
 RO/AGS 2020-011
 
-27
-
 405.30
 Décision
 18.12.2019
@@ -1656,8 +1691,7 @@ Décision
 23.12.2020
 23.12.2020
 23.12.2020
-
-28
+23.12.2020
 
 Entrée en
 vigueur
@@ -1688,6 +1722,7 @@ vigueur
 01.01.2021
 01.01.2021
 01.01.2021
+01.07.2021
 01.01.2021
 01.01.2021
 
@@ -1724,6 +1759,7 @@ Art. 36 al. 1, e)
 Art. 36 al. 2
 Art. 36 al. 3
 Art. 36a
+Art. 36b
 Art. 48
 Art. 59 al. 1
 
@@ -1753,6 +1789,7 @@ modifié
 introduit
 abrogé
 modifié
+introduit
 introduit
 titre modifié
 modifié
@@ -1786,6 +1823,9 @@ RO/AGS 2020-129
 RO/AGS 2020-129
 RO/AGS 2020-129
 RO/AGS 2020-129
+RO/AGS 2020-129
+
+29
 
 405.30
 
@@ -1949,6 +1989,8 @@ Art. 33 al. 3
 01.01.2020
 01.01.2020
 
+30
+
 Modification
 
 Source publication
@@ -2054,43 +2096,10 @@ RO/AGS 2020-011
 RO/AGS 2020-011
 RO/AGS 2020-011
 
-29
-
 405.30
 Elément
 
 Décision
-
-Art. 34 al. 1
-Art. 34 al. 6
-Art. 34a
-Art. 35 al. 1, b)
-Art. 35 al. 1, c)
-Art. 36 al. 1, a), 1.
-Art. 36 al. 1, b)
-Art. 36 al. 1, b), 1.
-Art. 36 al. 1, c)
-Art. 36 al. 1, c), 1.
-Art. 36 al. 1, c), 2.
-Art. 36 al. 1, c), 3.
-Art. 36 al. 1, d)
-Art. 36 al. 1, e)
-Art. 36 al. 2
-Art. 36 al. 3
-Art. 36a
-Art. 45 al. 1
-Art. 46 al. 1, c)
-Art. 46 al. 1, d)
-Art. 48
-Art. 50
-Art. 50 al. 1
-Art. 52
-Art. 55
-Art. 56
-Art. 57 al. 1
-Art. 59 al. 1
-
-30
 
 Modification
 
@@ -2101,6 +2110,7 @@ Source publication
 18.12.2019
 18.12.2019
 18.12.2019
+23.12.2020
 23.12.2020
 23.12.2020
 23.12.2020
@@ -2139,12 +2149,38 @@ vigueur
 01.01.2021
 01.01.2021
 01.01.2021
+01.07.2021
 01.01.2020
 01.01.2020
 01.01.2020
 01.01.2021
 01.01.2020
 01.08.2015
+
+Art. 34 al. 1
+Art. 34 al. 6
+Art. 34a
+Art. 35 al. 1, b)
+Art. 35 al. 1, c)
+Art. 36 al. 1, a), 1.
+Art. 36 al. 1, b)
+Art. 36 al. 1, b), 1.
+Art. 36 al. 1, c)
+Art. 36 al. 1, c), 1.
+Art. 36 al. 1, c), 2.
+Art. 36 al. 1, c), 3.
+Art. 36 al. 1, d)
+Art. 36 al. 1, e)
+Art. 36 al. 2
+Art. 36 al. 3
+Art. 36a
+Art. 36b
+Art. 45 al. 1
+Art. 46 al. 1, c)
+Art. 46 al. 1, d)
+Art. 48
+Art. 50
+Art. 50 al. 1
 
 modifié
 modifié
@@ -2162,6 +2198,7 @@ modifié
 introduit
 abrogé
 modifié
+introduit
 introduit
 modifié
 modifié
@@ -2205,6 +2242,7 @@ RO/AGS 2020-129
 RO/AGS 2020-129
 RO/AGS 2020-129
 RO/AGS 2020-129
+RO/AGS 2020-129
 RO/AGS 2020-011
 RO/AGS 2020-011
 RO/AGS 2020-011
@@ -2217,3 +2255,11 @@ RO/AGS 2020-011
 RO/AGS 2020-011
 RO/AGS 2020-011
 RO/AGS 2020-129
+
+Art. 52
+Art. 55
+Art. 56
+Art. 57 al. 1
+Art. 59 al. 1
+
+31

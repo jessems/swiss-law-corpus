@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "405.30"
 title: "Verordnung über die Besoldung des Personals der obligatorischen Schulzeit und der allgemeinen Mittelschule und Berufsfachschule"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/194802/de"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/207405/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32194"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Verordnung
 obligatorischen Schulzeit und der allgemeinen
 Mittelschule und Berufsfachschule
 (VBOS)
-vom 20.06.2012 (Stand 01.01.2021)
+vom 20.06.2012 (Stand 01.07.2021)
 
 Der Staatsrat des Kantons Wallis
 eingesehen Artikel 57 der Kantonsverfassung;
@@ -930,6 +930,41 @@ Angehörigen maximal zweimal das Wochenpensum pro Schuljahr bewilligt
 werden.
 1
 
+Art. 36b * Urlaub für die Betreuung eines Kindes, das aufgrund einer
+Krankheit oder eines Unfalls schwer erkrankt ist
+Hat die Lehrperson Anspruch auf eine Betreuungsentschädigung im Sinne
+von Artikel 16n bis 16s EOG, weil ihr Kind wegen Krankheit oder Unfall gesundheitlich schwer beeinträchtigt ist, so hat sie Anspruch auf einen Betreuungsurlaub von höchstens vierzehn Wochen.
+1
+
+Der Betreuungsurlaub ist innerhalb einer Rahmenfrist von 18 Monaten zu
+beziehen. Die Rahmenfrist beginnt mit dem Tag, für den das erste Taggeld
+bezogen wird.
+2
+
+Wenn beide Elternteile arbeiten, hat jeder Anspruch auf einen Betreuungsurlaub von bis zu sieben Wochen. Sie können vereinbaren, den Urlaub auf
+andere Weise zu teilen.
+3
+
+Der Urlaub kann auf einmal oder tageweise bezogen werden, wobei die
+Schulorganisation so weit wie möglich zu berücksichtigen ist.
+4
+
+Die Entschädigung der Ausgleichskasse gehört dem Arbeitgeber, welcher
+weiterhin den vollen Lohn auszahlt.
+5
+
+Stellt die Ausgleichskasse fest, dass die Lehrperson die Voraussetzungen
+für die Gewährung von Betreuungsgeld im Sinne der Artikel 16n bis 16s
+EOG nicht erfüllt, so gilt der Urlaub, den sie genommen hätte, als unbezahlter Urlaub.
+6
+
+7
+
+Es gelten die Artikel 16n bis 16s EOG.
+
+19
+
+405.30
 Art. 37
 
 Beerdigung eines Arbeitskollegen oder eines nahen Familienangehörigen eines Arbeitskollegen
@@ -969,9 +1004,6 @@ Stellvertretungen handelt, erhält im Folgejahr einen Erfahrungsanteil. Sie ist
 dafür verantwortlich, einen Antrag auf Anerkennung einzureichen.
 4
 
-19
-
-405.30
 Art. 40
 
 Besoldung der Stellvertreter bei Krankheit, Unfall oder obligatorischem Militärdienst
@@ -998,6 +1030,9 @@ bis 38 effektive Schulwochen
 
 acht Wochen
 
+20
+
+405.30
 Bei einem Unfall wird dem Stellvertreter keine Besoldung entrichtet, sofern er über eine obligatorische Unfallversicherung verfügt; er erhält aber
 direkt die Leistungen der Versicherung.
 2
@@ -1028,9 +1063,6 @@ Wird die Besoldung nicht mehr ausbezahlt, so ist ein eventueller Saldo
 der Mutterschaftsentschädigung direkt durch die Lehrperson einzufordern.
 2
 
-20
-
-405.30
 Art. 43
 
 Reduktion der Unterrichtszeit für Spezialaufgaben
@@ -1053,6 +1085,9 @@ eine Ausbildung, von der die Kollegen profitieren;
 eine Unterstützung für Projekte, die vom Departement validiert wurden;
 ein Engagement für ein vom Departement erteiltes Mandat.
 
+21
+
+405.30
 Die Entschädigung (Zeit oder Spesen) für Aufgaben, die nicht im Pflichtenheft enthalten sind, wird entweder in der Leistungsvereinbarung (bürgernahe Aufgaben für die obligatorische Schulzeit) oder in Weisungen des Departements gestützt auf die Bestimmungen über das Personal des Kantons
 Wallis geregelt.
 2
@@ -1086,9 +1121,6 @@ Die Entschädigungen werden gemäss der Tabelle im Spesenreglement
 berechnet.
 3
 
-21
-
-405.30
 5 Arbeitszeit
 Art. 45
 
@@ -1099,6 +1131,9 @@ und deren Beschäftigungsgrad in Prozent ausgedrückt wird (namentlich Anstellun
 Durchschnitt 42 Stunden. *
 1
 
+22
+
+405.30
 Die Aufgaben im Zusammenhang mit den Bereichen "Zusammenarbeit
 und diverse Ausgaben" sowie "Weiterbildung" liegen in der Verantwortung
 der Lehrperson. Als Vorgesetzter überwacht der Schuldirektor die Erfüllung
@@ -1141,11 +1176,8 @@ Vollamt haben keinen Anspruch auf eine Entschädigung für geleistete Stellvertr
 
 2
 
-22
-
 In Sonderfällen entscheidet das Departement.
 
-405.30
 Art. 48
 
 Besoldung der Lehrbeaufragten nach Lektionen *
@@ -1157,6 +1189,9 @@ Weiter gelten die Bestimmungen von Artikel 40 bis 42 der vorliegenden
 Verordnung.
 2
 
+23
+
+405.30
 6 Primarschulunterricht
 Art. 49
 
@@ -1189,9 +1224,6 @@ Art. 50 *
 
 …
 
-23
-
-405.30
 7 Sekundarstufe I
 Art. 51
 
@@ -1208,6 +1240,9 @@ nicht diplomierten Lehrperson entspricht 60 Prozent jener Besoldungsklasse, die 
 wird.
 2
 
+24
+
+405.30
 Im Prinzip wird die Lektionenentlastung (Klassenlehrer, ausserschulische
 und kulturelle Tätigkeiten usw.), die einer zu vertretenden Lehrperson bewilligt wurde, dem Stellvertreter nicht bezahlt. In Sonderfällen kann die zuständige Dienststelle auf Gesuch der Direktion entscheiden, ob diese Unterrichtslektionen zur Entlastung teilweise oder vollständig entschädigt werden.
 3
@@ -1227,11 +1262,8 @@ am Ende der Stellvertretung.
 
 Art. 52 *
 
-24
-
 …
 
-405.30
 8 Mittelschul- und Berufsschulunterricht
 Art. 53
 
@@ -1248,6 +1280,9 @@ eingestuft. Ihnen wird eine Frist von drei Jahren gewährt, um die Anforderungen
 kann die Anstellungsbehörde diese Frist neu einschätzen.
 2
 
+25
+
+405.30
 Lehrpersonen, die über ein Diplom für die Mittelschule verfügen aber an
 der Berufsfachschule unterrichten, werden nicht wie im obigen Absatz erwähnt in eine Warteklasse eingestuft. Um die Anforderungen für den Unterricht an der Berufsfachschule zu erfüllen, ist eine Frist von zwei Jahren vorgesehen.
 3
@@ -1274,9 +1309,6 @@ auf Gesuch der Direktion entscheiden, ob diese Unterrichtslektionen zur
 Entlastung teilweise oder vollständig entschädigt werden.
 3
 
-25
-
-405.30
 Die Lehrpersonen der Sekundarstufe II, die für ein regelmässiges Teilpensum während des ganzen Schuljahres angestellt sind, werden für jene Unterrichtslektionen, die sie als Stellvertretung an ihrer Schule erteilen, gemäss ihrer Besoldung entlöhnt. Beträgt ihr Wochenprogramm aber 20 oder
 mehr Unterrichtslektionen, erhalten sie für die ersten sechs Unterrichtslektionen eines Semesters keine Entschädigung. Beträgt ihr Wochenprogramm zwölf oder mehr, jedoch weniger als 20 Unterrichtslektionen, erhalten sie für die ersten drei Unterrichtslektionen eines Semesters keine Entschädigung.
 4
@@ -1289,6 +1321,9 @@ September 2011 vorgesehene Besoldung. Die definitive Abrechnung erfolgt
 am Ende der Stellvertretung.
 5
 
+26
+
+405.30
 Die Schuldirektion hat bei Abwesenheit von Lehrpersonen, die in einer getrennten Klasse unterrichten, von Fall zu Fall über die Notwendigkeit einer
 Stellvertretung oder die Möglichkeit einer Zusammenlegung ohne Stellvertretung zu entscheiden.
 6
@@ -1319,9 +1354,6 @@ der Beamten und Angestellten des Staates Wallis vom 12. November 1982
 sowie die entsprechende Verordnung sinngemäss anwendbar.
 1
 
-26
-
-405.30
 Art. 59
 
 Streitigkeiten
@@ -1675,12 +1707,14 @@ Inkrafttreten
 23.12.2020
 23.12.2020
 23.12.2020
+23.12.2020
 
 01.01.2021
 01.01.2021
 01.01.2021
 01.01.2021
 01.01.2021
+01.07.2021
 01.01.2021
 01.01.2021
 
@@ -1715,6 +1749,7 @@ Art. 36 Abs. 1, e)
 Art. 36 Abs. 2
 Art. 36 Abs. 3
 Art. 36a
+Art. 36b
 Art. 48
 Art. 59 Abs. 1
 
@@ -1775,9 +1810,11 @@ eingefügt
 aufgehoben
 geändert
 eingefügt
+eingefügt
 Titel geändert
 geändert
 
+RO/AGS 2020-129
 RO/AGS 2020-129
 RO/AGS 2020-129
 RO/AGS 2020-129
@@ -2080,6 +2117,7 @@ Art. 36 Abs. 1, e)
 Art. 36 Abs. 2
 Art. 36 Abs. 3
 Art. 36a
+Art. 36b
 Art. 45 Abs. 1
 Art. 46 Abs. 1, c)
 Art. 46 Abs. 1, d)
@@ -2156,6 +2194,7 @@ RO/AGS 2020-129
 23.12.2020
 23.12.2020
 23.12.2020
+23.12.2020
 18.12.2019
 18.12.2019
 18.12.2019
@@ -2168,6 +2207,7 @@ RO/AGS 2020-129
 01.01.2021
 01.01.2021
 01.01.2021
+01.07.2021
 01.01.2020
 01.01.2020
 01.01.2020
@@ -2179,6 +2219,7 @@ geändert
 eingefügt
 aufgehoben
 geändert
+eingefügt
 eingefügt
 geändert
 geändert
@@ -2211,6 +2252,7 @@ aufgehoben
 geändert
 geändert
 
+RO/AGS 2020-129
 RO/AGS 2020-129
 RO/AGS 2020-129
 RO/AGS 2020-129
