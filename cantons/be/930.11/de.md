@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "930.11"
 title: "Verordnung über Handel und Gewerbe"
 lang: "de"
-version: "2021-04-01"
-source: "https://www.lexfind.ch/tolv/202031/de"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/207281/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19529"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über Handel und Gewerbe (HGV)
-vom 24.01.2007 (Stand 01.04.2021)
+vom 24.01.2007 (Stand 01.07.2021)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 39 des Bundesgesetzes vom 23. März 2001 über den
@@ -155,8 +155,9 @@ BSG 930.1
 38. Wilderswil und
 39. Zweisimmen.
 
-3 Beschränkungen des Handels mit Tabak und mit alkoholischen
-Getränken
+3 Beschränkungen des Handels mit Tabakprodukten, pflanzlichen
+Rauchprodukten, elektronischen Zigaretten und alkoholischen
+Getränken *
 Art. 6
 Öffentliche Gebäude
 1
@@ -177,11 +178,13 @@ Schaufensterauslagen
 1
 Das Bekleben der Schaufenster mit Plakaten gilt nicht als Schaufensterauslage gemäss Artikel 15 Absatz 3 Buchstabe b HGG.
 Art. 9
-Verkauf von Tabak
+
+Verkauf und Abgabe von Tabakprodukten, pflanzlichen Rauchprodukten und elektronischen Zigaretten *
 1
 Am Verkaufspunkt ist ein gut sichtbares Schild anzubringen, auf dem in gut
 lesbarer Schrift darauf hingewiesen wird, dass der Verkauf und die Abgabe von
-Tabak an Kinder und Jugendliche unter 18 Jahren verboten sind.
+Tabakprodukten, pflanzlichen Rauchprodukten und elektronischen Zigaretten
+an Kinder und Jugendliche unter 18 Jahren verboten sind. *
 
 4…*
 Art. 10–14 *
@@ -205,11 +208,7 @@ Art. 14b * Höchstzinssatz
 1
 Der Zinssatz für die Darlehensgewährung darf den Höchstzinssatz gemäss Artikel 1 der eidgenössischen Verordnung vom 6. November 2002 zum
 Konsumkreditgesetz (VKKG)1) und der Verordnung des EJPD über den Höchstzinssatz für Konsumkredite2) nicht übersteigen.
-Art. 14c * Kosten im Allgemeinen
-1
-Mit dem Zinssatz gemäss Artikel 14b Absatz 1 sind unter Vorbehalt von Artikel
-14d sämtliche laufenden Kosten der Pfandleiherin oder des Pfandleihers, insbesondere jene für die Aufbewahrung, den Unterhalt und die Versicherung des
-Pfandgegenstands, abgedeckt.
+
 1)
 2)
 
@@ -220,6 +219,11 @@ SR 221.214.111
 
 930.11
 
+Art. 14c * Kosten im Allgemeinen
+1
+Mit dem Zinssatz gemäss Artikel 14b Absatz 1 sind unter Vorbehalt von Artikel
+14d sämtliche laufenden Kosten der Pfandleiherin oder des Pfandleihers, insbesondere jene für die Aufbewahrung, den Unterhalt und die Versicherung des
+Pfandgegenstands, abgedeckt.
 2
 
 Verwertungskosten dürfen im Falle eines Mehrerlöses zusätzlich verrechnet
@@ -370,9 +374,16 @@ diese spätestens ab dem 1. Juli 2019 gelten.
 BSG 155.21
 
 930.11
-Bern, 24. Januar 2007
 
 8
+
+T2 Übergangsbestimmung der Änderung vom 19.05.2021 *
+Art. T2-1 *
+1
+Die Schilder gemäss Artikel 9 sind bis zum 1. Januar 2022 anzupassen.
+
+Bern, 24. Januar 2007
+
 Im Namen des Regierungsrates
 Der Präsident: Luginbühl
 Der Staatsschreiber: Nuspliger
@@ -421,6 +432,10 @@ Beschluss
 17.02.2021
 17.02.2021
 17.02.2021
+19.05.2021
+19.05.2021
+19.05.2021
+19.05.2021
 
 Inkrafttreten
 01.01.2007
@@ -461,6 +476,10 @@ Inkrafttreten
 01.04.2021
 01.04.2021
 01.04.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
 
 Element
 Erlass
@@ -501,6 +520,10 @@ Art. 15 Abs. 1
 Art. 15a Abs. 1
 Art. 16 Abs. 2
 Art. 17 Abs. 1
+Titel 3
+Art. 9
+Art. 9 Abs. 1
+Titel T2
 
 Änderung
 Erstfassung
@@ -541,6 +564,10 @@ geändert
 geändert
 geändert
 geändert
+geändert
+Titel geändert
+geändert
+eingefügt
 
 BAG-Fundstelle
 07-29
@@ -581,10 +608,31 @@ BAG-Fundstelle
 21-017
 21-017
 21-017
+21-045
+21-045
+21-045
+21-045
 
 930.11
+Beschluss
+19.05.2021
 
 10
+Inkrafttreten
+01.07.2021
+
+Element
+Art. T2-1
+
+Änderung
+eingefügt
+
+BAG-Fundstelle
+21-045
+
+11
+
+930.11
 
 Änderungstabelle - nach Artikel
 Element
@@ -594,6 +642,9 @@ Art. 1 Abs. 1
 Art. 1 Abs. 1, a
 Art. 1 Abs. 1, b
 Art. 5 Abs. 1, 31.
+Titel 3
+Art. 9
+Art. 9 Abs. 1
 Titel 4
 Art. 10
 Art. 11
@@ -626,6 +677,7 @@ Art. 16 Abs. 2
 Art. 17 Abs. 1
 Titel T1
 Art. T1-1
+Titel T2
 
 Beschluss
 24.01.2007
@@ -634,6 +686,9 @@ Beschluss
 04.11.2015
 04.11.2015
 21.05.2008
+19.05.2021
+19.05.2021
+19.05.2021
 04.11.2015
 04.11.2015
 04.11.2015
@@ -666,6 +721,7 @@ Beschluss
 17.02.2021
 14.11.2018
 14.11.2018
+19.05.2021
 
 Inkrafttreten
 01.01.2007
@@ -674,6 +730,9 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.08.2008
+01.07.2021
+01.07.2021
+01.07.2021
 01.01.2016
 01.01.2016
 01.01.2016
@@ -706,6 +765,7 @@ Inkrafttreten
 01.04.2021
 01.01.2019
 01.01.2019
+01.07.2021
 
 Änderung
 Erstfassung
@@ -714,6 +774,9 @@ geändert
 eingefügt
 eingefügt
 geändert
+geändert
+Titel geändert
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
@@ -744,6 +807,7 @@ eingefügt
 geändert
 geändert
 geändert
+eingefügt
 eingefügt
 eingefügt
 
@@ -754,6 +818,9 @@ BAG-Fundstelle
 15-93
 15-93
 08-62
+21-045
+21-045
+21-045
 15-93
 15-93
 15-93
@@ -786,3 +853,21 @@ BAG-Fundstelle
 21-017
 18-085
 18-085
+21-045
+
+930.11
+Element
+Art. T2-1
+
+12
+Beschluss
+19.05.2021
+
+Inkrafttreten
+01.07.2021
+
+Änderung
+eingefügt
+
+BAG-Fundstelle
+21-045
