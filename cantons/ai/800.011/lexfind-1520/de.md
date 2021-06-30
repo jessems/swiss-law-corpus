@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "800.011"
 title: "Standeskommissionsbeschluss über die Pflegefinanzierung"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/193635/de"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/207606/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1520"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Appenzell Innerrhoden
 Standeskommissionsbeschluss über die
 Pflegefinanzierung *
 (StKB Pflegefinanzierung)
-vom 30. November 2010 (Stand 1. Januar 2020)
+vom 30. November 2010 (Stand 1. Juli 2021)
 Die Standeskommission des Kantons Appenzell I. Rh.,
 gestützt auf Art. 38b Abs. 1 des Gesundheitsgesetzes vom 26. April 1998
 sowie Art. 12b bis e der Verordnung zum Gesundheitsgesetz vom 27. März
@@ -265,6 +265,16 @@ eingefügt
 
 2019-48
 
+06.07.2021
+
+01.07.2021
+
+Anhang 1
+
+Inhalt geändert
+
+2021-16
+
 4
 
 800.011
@@ -382,6 +392,16 @@ eingefügt
 
 2019-48
 
+Anhang 1
+
+06.07.2021
+
+01.07.2021
+
+Inhalt geändert
+
+2021-16
+
 5
 
 800.011-A1
@@ -389,7 +409,7 @@ eingefügt
 Kanton Appenzell Innerrhoden
 
 Anhang: Kantonale Pflegetarife gemäss Art. 2
-(Stand 1. Januar 2021)
+(Stand 1. Juli 2021)
 
 Art. A-1
 
@@ -676,5 +696,12 @@ KVG)
 23.00
 
 150.00
+
+Art. A-4
+
+Pflegetarife für spezialisierte stationäre Pflegeleistungen
+
+Die anrechenbaren Pflegekosten nach Art. A-3 werden für die intensivere
+Pflege für Menschen in der letzten Lebensphase, sofern dafür ein Leistungsauftrag besteht, um Fr. 66.00 pro Tag erhöht.
 
 2
