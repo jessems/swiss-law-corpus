@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "172.310"
 title: "Personalverordnung"
 lang: "de"
-version: "2021-01-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/172.310/versions/1902/show_as_json"
+version: "2021-07-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/172.310/versions/2018/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/824"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Personalverordnung \*
 
 (PeV)
 
-vom 30.11.1998 (Stand 01.01.2021)
+vom 30.11.1998 (Stand 01.07.2021)
 
 Der Grosse Rat des Kantons Appenzell I.Rh.,
 
@@ -279,6 +279,8 @@ jeweils innert 12 aufeinanderfolgender Monate.
 
 <sup>1</sup> Mitarbeitende haben für die Zeit, die zur Betreuung eines Familienmitglieds, der Lebenspartnerin oder des Lebenspartners mit gesundheitlicher Beeinträchtigung notwendig ist, Anspruch auf einen bezahlten Urlaub, höchstens aber drei Tage pro Ereignis und zehn Tage pro Jahr.
 
+<sup>2</sup> Mitarbeitende, deren Kind wegen Krankheit oder Unfall gesundheitlich schwer beeinträchtigt ist und deshalb Anspruch auf eine Betreuungsentschädigung gemäss dem Erwerbsersatzgesetz des Bundes haben, haben Anspruch auf einen bezahlten Betreuungsurlaub von höchstens 14 Wochen. \*
+
 ###### Art. 32 Lohnfortzahlung im Todesfall
 
 <sup>1</sup> Im Todesfall von Mitarbeitenden besteht für den Sterbemonat Anspruch auf die volle Besoldung. \*
@@ -451,6 +453,7 @@ cGS -
 | 24.10.2016 | 01.01.2017 | Art. 40 | geändert | - |
 | 08.02.2021 | 01.01.2021 | Art. 31a Abs. 1 | geändert | 2021-2 |
 | 08.02.2021 | 01.01.2021 | Art. 31b | eingefügt | 2021-2 |
+| 08.02.2021 | 01.07.2021 | Art. 31b Abs. 2 | eingefügt | 2021-2 |
 | 08.02.2021 | 01.01.2021 | Art. 37 | Titel geändert | 2021-2 |
 | 08.02.2021 | 01.01.2021 | Art. 37 Abs. 2 | geändert | 2021-2 |
 | 08.02.2021 | 01.01.2021 | Art. 37 Abs. 3 | geändert | 2021-2 |
@@ -508,6 +511,7 @@ cGS -
 | Art. 31a | 24.10.2016 | 01.01.2017 | eingefügt | - |
 | Art. 31a Abs. 1 | 08.02.2021 | 01.01.2021 | geändert | 2021-2 |
 | Art. 31b | 08.02.2021 | 01.01.2021 | eingefügt | 2021-2 |
+| Art. 31b Abs. 2 | 08.02.2021 | 01.07.2021 | eingefügt | 2021-2 |
 | Art. 32 Abs. 1 | 24.10.2016 | 01.01.2017 | geändert | - |
 | Art. 32 Abs. 3 | 24.10.2016 | 01.01.2017 | geändert | - |
 | Art. 32a | 24.10.2016 | 01.01.2017 | eingefügt | - |
