@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "481"
 title: "Strassenverkehrsgesetz Basel-Landschaft"
 lang: "de"
-version: "2012-09-01"
-source: "https://www.lexfind.ch/tolv/16784/de"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/252268/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3878"
 format: "pdf"
 ---
@@ -14,8 +14,7 @@ format: "pdf"
 1
 
 Strassenverkehrsgesetz Basel-Landschaft (SVG BL)
-Vom 3. Mai 2012 (Stand 1. September 2012)
-
+Vom 3. Mai 2012 (Stand 1. Juli 2021)
 Der Landrat des Kantons Basel-Landschaft, gestützt auf Artikel 106 Absätze 2
 und 3 des Bundesgesetzes vom 19. Dezember 19581) über den Strassenverkehr und § 63 Absatz 1 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19842), beschliesst:3)
@@ -32,7 +31,8 @@ Die Sicherheitsdirektion vollzieht das Strassenverkehrsrecht von Bund und
 Kanton, soweit gesetzlich nichts anderes bestimmt ist, und übt die Aufsicht
 über den Strassenverkehr aus.
 2
-Schreibt das Bundesrecht eine vom Kanton zu bezeichnende Behörde als Beschwerdeinstanz vor, ist dies der Regierungsrat.
+Schreibt das Bundesrecht eine vom Kanton zu bezeichnende Behörde als
+Beschwerdeinstanz vor, ist dies der Regierungsrat.
 § 3
 Kantonale Zuständigkeiten
 1
@@ -60,17 +60,16 @@ GS 37.1009
 
 481
 
-2
-
 Die dem Kanton übertragenen Aufgaben beim Vollzug der bundesrechtlichen
 Bestimmungen über Gefahrengutbeauftragte für die Beförderung gefährlicher
 Güter auf Strasse, Schiene und Gewässern werden von der Bau- und Umweltschutzdirektion erfüllt.
+2
+
 § 4
 Kommunale Zuständigkeiten
 1
-Auf Gemeindestrassen entscheidet die Gemeinde über Verkehrsanordnungen
-und Verkehrsbeschränkungen sowie über die Anbringung von Signalen und
-Markierungen; sie orientiert die Polizei Basel-Landschaft über ihre Entscheide.
+Auf Gemeindestrassen entscheidet die Gemeinde über Verkehrsanordnungen und Verkehrsbeschränkungen sowie über die Anbringung von Signalen
+und Markierungen; sie orientiert die Polizei Basel-Landschaft über ihre Entscheide.
 2
 Vorbehalten bleiben § 3 Absatz 1 Buchstaben b und c.
 3
@@ -84,6 +83,12 @@ Fussgängerstreifen,
 d.
 Markierungen für den fahrenden Verkehr (Mittelmarkierungen).
 
+1bis Einspracheverfahren Administrativmassnahmen *
+§ 4a *
+Rechtsmittel Administrativmassnahmen
+1
+Gegen strassenverkehrsrechtliche Verwarnungen gemäss Strassenverkehrsgesetz4) kann im Sinne des Verwaltungsverfahrensgesetzes5) Einsprache erhoben werden.
+
 2 Strassenverkehrsvorschriften
 2.1 Allgemeine Vorschriften
 § 5
@@ -92,10 +97,22 @@ Reinigung, Reparatur und Wartung auf öffentlichem Grund
 Das Reinigen, Reparieren und Warten von Fahrzeugen auf öffentlichem
 Grund ist verboten.
 2
-In Notfällen dürfen Reparaturen an Fahrzeugen auf öffentlichem Grund vorgenommen werden, falls der Schaden sofort behoben werden kann und die Umwelt nicht gefährdet wird.
+In Notfällen dürfen Reparaturen an Fahrzeugen auf öffentlichem Grund vorgenommen werden, falls der Schaden sofort behoben werden kann und die
+Umwelt nicht gefährdet wird.
 3
 Bei Defekten, die nicht sofort behoben werden können, ist das Fahrzeug vom
 öffentlichen Grund zu entfernen.
+4) SVG; SR 741.01
+5) SGS 175
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.1009
+
+3
+
+481
+
 § 6
 Raupenfahrzeuge
 1
@@ -108,16 +125,7 @@ Fahrzeuge ohne Kontrollschilder
 Die Sicherheitsdirektion kann in besonderen Fällen das Abstellen von
 Motorfahrzeugen und Anhängern ohne Kontrollschilder auf öffentlichen
 Strassen und Parkplätzen für eine beschränkte Zeit bewilligen.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 37.1009
-
-3
-
-481
-
 2
-
 Handelt es sich um Gemeindestrassen und -parkplätze, ist vorgängig die Zustimmung der Gemeinde einzuholen.
 § 8
 Schwere Motorwagen und Anhänger
@@ -131,8 +139,7 @@ Bewilligungspflicht für Dauerparkieren
 1
 Das regelmässige Parkieren von Fahrzeugen über Nacht an gleicher Stelle
 auf öffentlichen Strassen und Plätzen der Gemeinde und des Kantons kann
-von der Gemeinde unter Bewilligungspflicht gestellt werden; sie kann dafür
-eine Gebühr erheben.
+von der Gemeinde unter Bewilligungspflicht gestellt werden; sie kann dafür eine Gebühr erheben.
 2
 In der Bewilligung ist darauf hinzuweisen, dass Parkierfelder auf Kantonsstrassen vom Kanton gesperrt werden können und dies entschädigungslos zu
 dulden ist, wenn die Parkierfelder als Ersatzflächen beim Strassenbau, bei
@@ -147,7 +154,15 @@ entfernen, sofern die Halterin oder der Halter innert nützlicher Frist nicht au
 Zuständig für die Entfernung von vorschriftswidrig parkierten und von verkehrsbehindernden oder -gefährdenden Fahrzeugen ist die Polizei Basel-Landschaft; werden Fahrzeuge in Absprache mit der Polizei Basel-Landschaft durch
 die Gemeinde entfernt, erhebt diese die Aufwandgebühr und Auslagen gemäss
 Absatz 5.
-3
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.1009
+
+4
+
+481
+
 Zuständig für die Entfernung von herrenlosen Fahrzeugen, die weder vorschriftswidrig parkiert sind noch den Verkehr behindern oder gefährden, obliegt
 der Eigentümerschaft der öffentlichen Strasse, auf der sie sich befinden.
 4
@@ -159,14 +174,7 @@ gestellt.
 6
 Nach sechs Monaten können nicht abgeholte Fahrzeuge verwertet werden;
 der Erlös wird mit den entstandenen Gebühren und Auslagen verrechnet.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 37.1009
-
-4
-
-481
+3
 
 § 11
 Parkierungserleichterungen
@@ -200,12 +208,6 @@ a.
 gegen das Verbot der Reinigung, Reparatur und Wartung von Fahrzeugen auf öffentlichem Grund gemäss § 5 Absatz 1 verstösst,
 b.
 gegen das Verbot der Beförderung von Raupenfahrzeugen mit einem ungeeigneten Transportfahrzeug gemäss § 6 verstösst,
-c.
-gegen das Parkierungsverbot für schwere Motorwagen und Anhänger
-ausserhalb von besonders gekennzeichneten Parkplätzen gemäss
-§ 8 Absatz 1 verstösst,
-wird mit Busse bestraft.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.1009
@@ -213,6 +215,13 @@ GS 37.1009
 5
 
 481
+
+c.
+
+gegen das Parkierungsverbot für schwere Motorwagen und Anhänger
+ausserhalb von besonders gekennzeichneten Parkplätzen gemäss
+§ 8 Absatz 1 verstösst,
+wird mit Busse bestraft.
 
 3 Besondere Bestimmungen
 § 14
@@ -226,8 +235,7 @@ Die Höhe der Sonderabgabe richtet sich nach der Anzahl Ziffern auf dem
 Wunschkontrollschild und kann bis zu 5'000 Fr. betragen; der Regierungsrat
 legt die Ansätze fest.
 4
-Die Zuteilung kann auch durch Versteigerung an meistbietende Personen
-ohne Begrenzung der Abgabenhöhe erfolgen.
+Die Zuteilung kann auch durch Versteigerung an meistbietende Personen ohne Begrenzung der Abgabenhöhe erfolgen.
 § 15
 Online-Zugriff auf Daten der Fahrzeugzulassung
 1
@@ -248,11 +256,6 @@ Kontrolle der Online-Zugriffe, Entzug der Zugriffsberechtigung
 1
 Die Motorfahrzeugkontrolle überprüft stichprobenweise, ob der Online-Datenbezug bestimmungsgemäss erfolgt. Sie teilt die Ergebnisse der Aufsichtsstelle
 Datenschutz mit.
-2
-Bei konkreten Hinweisen auf einen Missbrauch kann die Motorfahrzeugkontrolle externe Fachleute beiziehen. Wird einer Organisation gemäss § 15 Absatz 1 Buchstabe b ein missbräuchlicher Datenbezug nachgewiesen, trägt diese die Kosten für den Beizug externer Fachleute.
-3
-Bei Missbrauch der Systeme und Daten kann die Online-Zugriffsberechtigung
-entzogen werden.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.1009
@@ -260,19 +263,25 @@ GS 37.1009
 481
 
 6
-4 Schlussbestimmungen
 
+Bei konkreten Hinweisen auf einen Missbrauch kann die Motorfahrzeugkontrolle externe Fachleute beiziehen. Wird einer Organisation gemäss § 15 Absatz 1 Buchstabe b ein missbräuchlicher Datenbezug nachgewiesen, trägt diese die Kosten für den Beizug externer Fachleute.
+3
+Bei Missbrauch der Systeme und Daten kann die Online-Zugriffsberechtigung
+entzogen werden.
+2
+
+4 Schlussbestimmungen
 § 17
 Aufhebung bisherigen Rechts
 1
-Die Verordnung vom 4. April 19681) zum Bundesgesetz über den Strassenverkehr wird aufgehoben.
+Die Verordnung vom 4. April 1968 6) zum Bundesgesetz über den Strassenverkehr wird aufgehoben.
 § 18
 Inkrafttreten
 1
-Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes 2).
+Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes7).
 
-1) GS 23.665, SGS 481.1
-2) Vom Regierungsrat am 14. August 2012 auf den 1. September 2012 in Kraft gesetzt.
+6) GS 23.665, SGS 481.1
+7) Vom Regierungsrat am 14. August 2012 auf den 1. September 2012 in Kraft gesetzt.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -282,8 +291,8 @@ GS 37.1009
 
 7
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -302,6 +311,36 @@ Erlass
 Erstfassung
 
 GS 37.1009
+
+28.01.2021
+
+01.07.2021
+
+Titel 1bis
+
+eingefügt
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 4a
+
+eingefügt
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+Anhang 1
+
+Name und Inhalt geändert
+
+GS 2021.043
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -311,10 +350,10 @@ GS 37.1009
 
 8
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Paragraf
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -331,6 +370,36 @@ Erlass
 Erstfassung
 
 GS 37.1009
+
+Titel 1bis
+
+28.01.2021
+
+01.07.2021
+
+eingefügt
+
+GS 2021.043
+
+§ 4a
+
+28.01.2021
+
+01.07.2021
+
+eingefügt
+
+GS 2021.043
+
+Anhang 1
+
+28.01.2021
+
+01.07.2021
+
+Name und Inhalt geändert
+
+GS 2021.043
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -348,21 +417,29 @@ GS-Nr.
 
 37.1009
 
-Erlassdatum 3. Mai 2012 (LRV 2012-004)
+Erlassdatum
+
+03.05.2012 (2012/004, Erlass SVG BL)
+
 In Kraft seit
 
-1. September 2012
+01.09.2012
 
 > Übersicht Systematische Gesetzessammlung des Kantons BL
 www.bl.ch
-Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung),
-woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden
-sind. > Mehr
+Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst
+weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an
+den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
 Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
 Datum
 
 GS-Nr.
 
-In Kraft seit
+In Kraft seit Bemerkungen
 
-Bemerkungen
+28.01.2021
+
+2021.043
+
+01.07.2021 2020/399, div. Revisionen PolG (Ausbildung,
+Anbieter etc.)
