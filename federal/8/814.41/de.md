@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1987/338_338_338"
 title: "Lärmschutz-Verordnung vom 15. Dezember 1986 (LSV)"
 short: "LSV"
 lang: "de"
-version: "2019-05-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/338_338_338/20190507/de/xml/fedlex-data-admin-ch-eli-cc-1987-338_338_338-20190507-de-xml-1.xml"
+version: "2021-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/338_338_338/20210701/de/xml/fedlex-data-admin-ch-eli-cc-1987-338_338_338-20210701-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Lärmschutz-Verordnung
 
 (LSV)
 
-vom 15. Dezember 1986 (Stand am 7. Mai 2019)
+vom 15. Dezember 1986 (Stand am 1. Juli 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -48,7 +48,7 @@ Sie regelt nicht:
 - a. den Schutz gegen Lärm, der in einem Betriebsareal erzeugt wird, soweit er auf Betriebsgebäude und zugehörige Wohnungen innerhalb dieses Areals einwirkt;
 - b. den Schutz gegen Infra- und Ultraschall.
 
-<sup>4</sup> …[^2]
+<sup>4</sup> ...[^2]
 
 ###### Art. 2 Begriffe
 
@@ -317,7 +317,7 @@ Der Bund gewährt Beiträge für Sanierungen und Schallschutzmassnahmen an beste
 
 <sup>2</sup> Die Beiträge nach Absatz 1 Buchstabe a sind Bestandteil der Globalbeiträge gemäss Artikel 13 MinVG. Die Beiträge nach Absatz 1 Buchstabe b werden global für die in Programmvereinbarungen mit den Kantonen festgelegten Strecken gewährt.
 
-<sup>3</sup> Die Gewährung der Beiträge ist bis zum 31. Dezember 2022 befristet.[^20]
+<sup>3</sup> ...[^20]
 
 ###### Art. 22 Gesuch
 
@@ -404,7 +404,7 @@ Aufgehoben
 
 <sup>1</sup> Neue Bauzonen für Gebäude mit lärmempfindlichen Räumen und neue nicht überbaubare Zonen mit erhöhtem Lärmschutzbedürfnis dürfen nur in Gebieten ausgeschieden werden, in denen die Lärmimmissionen die Planungswerte nicht überschreiten oder in denen diese Werte durch planerische, gestalterische oder bauliche Massnahmen eingehalten werden können.
 
-<sup>2</sup> …[^23]
+<sup>2</sup> ...[^23]
 
 ###### Art. 30[^24] Erschliessung von Bauzonen
 
@@ -489,7 +489,7 @@ Sie berücksichtigt dabei die Zu- oder Abnahme der Lärmimmissionen, die zu erwa
 - a. der Errichtung, Änderung oder Sanierung ortsfester Anlagen, insbesondere wenn entsprechende Projekte im Zeitpunkt der Ermittlung bereits bewilligt oder öffentlich aufgelegt worden sind; und
 - b. der Errichtung, der Änderung oder dem Abbruch anderer Bauten, wenn die Projekte im Zeitpunkt der Ermittlung bereits öffentlich aufgelegt sind.
 
-<sup>3</sup> …[^31]
+<sup>3</sup> ...[^31]
 
 ###### Art. 37[^32] Lärmbelastungskataster
 
@@ -589,7 +589,7 @@ In Nutzungszonen nach Artikel 14 ff. des Raumplanungsgesetzes vom 22. Juni 1979[
 
 <sup>3</sup> Bis zur Zuordnung bestimmen die Kantone die Empfindlichkeitsstufen im Einzelfall nach Artikel 43.
 
-<sup>4</sup> …[^41]
+<sup>4</sup> ...[^41]
 
 # 8. Kapitel: Schlussbestimmungen
 
@@ -731,7 +731,7 @@ Die Belastungsgrenzwerte nach Ziffer 2 gelten für Strassenverkehrslärm. Dazu g
 
 <sup>1</sup> Der Beurteilungspegel Lr für Strassenverkehrslärm wird aus den Teilbeurteilungspegeln des Motorfahrzeuglärms (Lr1) und des Bahnlärms (Lr2) wie folgt berechnet:
 
-Lr = 10 ⋅ log (10<sup>0,1 Lr1</sup> +10<sup>0,1 Lr2</sup>)
+[Bild]
 
 <sup>2</sup> Der Teilbeurteilungspegel Lr1 ist die Summe des von Motorfahrzeugen verursachten A-bewerteten Mittelungspegels Leq,m und der Pegelkorrektur K1:
 
@@ -823,7 +823,7 @@ Anhang 4
 
 <sup>1</sup> Der Beurteilungspegel Lr für Eisenbahnlärm wird aus den Teilbeurteilungspegeln für Fahrlärm (Lr1) und Rangierlärm (Lr2) wie folgt berechnet:
 
-Lr = 10 ⋅ log (10<sup>01,</sup> <sup>⋅</sup> <sup>Lr1</sup> + 10<sup>01,</sup> <sup>⋅</sup> <sup>Lr2</sup>)
+[Bild]
 
 <sup>2</sup> Der Teilbeurteilungspegel Lr1 ist die Summe des vom Fahrbetrieb verursachten A‑bewerteten Mittelungspegels Leq,f und der Pegelkorrektur K1:
 
@@ -1297,7 +1297,7 @@ Anhang 9
 
 Der Beurteilungspegel Lr für den Schiesslärm von militärischen Waffen-, Schiess- und Übungsplätzen wird aus den Schallereignispegeln LAE1 und LAE2 sowie den Pegelkorrekturen K1 und K2 wie folgt berechnet:
 
-L<sub>r</sub> =10 **<sup>.</sup>**log(10<sup>0.</sup> <sup>1</sup><sup>.</sup><sup>L</sup> <sup>AE1</sup> +10<sup>0.</sup> <sup>1</sup><sup>.</sup><sup>(L</sup> <sup>AE2</sup> <sup>+K1)</sup> ) – 10 **<sup>.</sup>**log(T) + K2
+[Bild]
 
 Dabei bedeutet:
 
@@ -1338,7 +1338,7 @@ K2 15
 [^17]: Fassung gemäss Ziff. I 14 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan. 2008 (AS 2007 5823).
 [^18]: Fassung gemäss Ziff. I der V vom 21. Febr. 2018, in Kraft seit 1. April 2018 (AS 2018 965).
 [^19]: SR 725.116.2
-[^20]: Eingefügt durch Ziff. I der V vom 21. Febr. 2018, in Kraft seit 1. April 2018 (AS 2018 965).
+[^20]: Eingefügt durch Ziff. I der V vom 21. Febr. 2018 (AS 2018 965). Aufgehoben durch Ziff. I der V vom 12. Mai 2021, mit Wirkung seit 1. Juli 2021 (AS 2021 293).
 [^21]: Fassung gemäss Ziff. I der V vom 21. Febr. 2018, in Kraft seit 1. April 2018 (AS 2018 965).
 [^22]: SR 616.1
 [^23]: Aufgehoben durch Ziff. I der V vom 16. Juni 1997, mit Wirkung seit 1. Aug. 1997 (AS 1997 1588).
