@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1982/846_846_846"
 title: "Federal Act of 20 March 1981 on International Mutual Assistance in Criminal Matters (Mutual Assistance Act, IMAC)"
 short: "IMAC"
 lang: "en"
-version: "2021-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/846_846_846/20210601/en/xml/fedlex-data-admin-ch-eli-cc-1982-846_846_846-20210601-en-xml-1.xml"
+version: "2021-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/846_846_846/20210701/en/xml/fedlex-data-admin-ch-eli-cc-1982-846_846_846-20210701-en-xml-3.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act <br>on International Mutual Assistance in Criminal Matters
 
 (Mutual Assistance Act, IMAC)
 
-of 20 March 1981 (Status as of 1 June 2021)
+of 20 March 1981 (Status as of 1 July 2021)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -1152,9 +1152,117 @@ The rights provided for in paragraph 1 may be limited only:
 
 When the executing authority determines that the request is completely or partially executed, it shall issue a ruling giving reasons on whether mutual assistance is granted and to what extent.
 
-### Section 3[^127] Appeal
+###### Art. 80d<sup>bis</sup>[^127] Early transmission of information and evidence
 
-###### Art. 80e[^128] Appeal against the ruling of the executing authority
+<sup>1</sup>
+
+The competent cantonal or federal authority may by way of exception order the early transmission of information or evidence gathered before the final ruling is issued:
+
+- a. if foreign investigations in cases relating to organised crime or terrorism would be made disproportionately difficult without this mutual assistance measure, in particular where there is a risk of collusion or in order to safeguard the confidentiality of the proceedings; or
+- b. in order to avert a serious and immediate danger, and in particular the commission of a terrorist offence.
+
+<sup>2</sup> The information or evidence concerned must be connected with the prevention or the prosecution of an extraditable criminal offence.
+
+<sup>3</sup> Early transmission may be ordered with or without a request being received. If it is ordered in the absence of a request, the competent cantonal or federal authority shall transmit only the non-personal data required to assess the position, subject to receiving the undertakings specified in paragraph 4.
+
+<sup>4</sup>
+
+Early transmission is conditional on the requesting authority providing an undertaking in advance that:
+
+- a. the information or evidence will be used solely to assist with investigations, and under no circumstances for the purpose of requesting, justifying or issuing a final decision;
+- b. it will inform the competent cantonal or federal authority as soon as the foreign proceedings permit that the person concerned may be notified of the early transmission under Article 80*m* so that he or she can respond before the final ruling is issued;
+- c. it will remove the information or evidence obtained through early transmission from the files for the foreign proceedings if mutual assistance is refused.
+
+<sup>5</sup> Notification of the person concerned shall be deferred.
+
+<sup>6</sup> Notice of the interim ruling in accordance with paragraph 1 shall be given to the Federal Office without delay and before the early transmission. It is not in itself contestable.
+
+### Section 2a[^128] Joint Investigation Team
+
+###### Art. 80d<sup>ter</sup> Appointment of a joint investigation team
+
+<sup>1</sup> The cantonal or federal mutual assistance authority may for a specific purpose and in consultation with the competent foreign judicial authority appoint a joint investigation team (JIT) to conduct or support the conduct of a criminal investigation in a state participating in the JIT.
+
+<sup>2</sup> A JIT may in particular be appointed in a difficult or complex criminal investigation that involves one or more other states and which requires considerable resources as well as coordinated and concerted action.
+
+<sup>3</sup> It may only be appointed if a request for mutual assistance has been submitted by a judicial authority.
+
+<sup>4</sup> The JIT must be appointed for a limited duration. The appointment may be extended as required.
+
+<sup>5</sup> The competent authority shall designate the persons responsible and the members of the JIT for its state. The JIT may call on the services of experts and auxiliary personnel as required.
+
+<sup>6</sup> Notice of the act of appointment shall be given to the Federal Office in writing.
+
+###### Art. 80d<sup>quater</sup> Applicable law
+
+The JIT’s activities are governed by the law of the state in which the investigation is conducted.
+
+###### Art. 80d<sup>quinquies</sup> Accountability
+
+The representative of the criminal or mutual assistance authority in whose state an investigative measure is carried out is responsible for that investigative measure.
+
+###### Art. 80d<sup>sexies</sup> Status in relation to criminal and civil liability
+
+The foreign person responsible and the foreign members of the JIT, as well as the foreign experts and auxiliary personnel under Article 80*d*<sup>ter</sup> paragraph 5 are deemed equivalent to the Swiss person responsible and the Swiss members of the JIT during an operation on Swiss national territory in relation to any offences committed against them or that they themselves commit. They are also deemed equivalent to them in relation to any injury, loss or damage that they cause during their operation.
+
+###### Art. 80d<sup>septies</sup> Access to documents, information and evidence
+
+<sup>1</sup>
+
+The persons responsible and members of the JIT shall have access to:
+
+- a. documents and information that are related to the relevant criminal investigation;
+- b. evidence that has been gathered in the course of the relevant criminal investigation.
+
+<sup>2</sup> They shall be denied access to documents, information and evidence if a decision to that effect has been taken by a person responsible for the JIT or by a criminal or mutual assistance authority. The foregoing also applies if the documents, information or evidence were obtained before the JIT was appointed.
+
+<sup>3</sup> The experts and auxiliary personnel under Article 80*d*<sup>ter</sup> paragraph 5 shall have access only to documents, information and evidence that are required for them to fulfil the tasks assigned to them.
+
+###### Art. 80d<sup>octies</sup> Early transmission
+
+The early transmission of documents, information and evidence that are to located on Swiss sovereign territory is governed by Article 80*d*<sup>bis</sup>.
+
+###### Art. 80d<sup>novies</sup> Confidentiality and data protection
+
+<sup>1</sup> The confidentiality of the information, including the confidentiality of the investigation, must be preserved.
+
+<sup>2</sup> The protection of personal data is governed by the law of the state in which the investigative measure is carried out.
+
+###### Art. 80d<sup>decies</sup> Dealings with the media
+
+If the bodies normally competent to do so in the judicial authorities concerned intend to issue a press release, the Swiss criminal or mutual assistance authority and its foreign partner authority shall discuss the content beforehand.
+
+###### Art. 80d<sup>undecies</sup> Costs
+
+<sup>1</sup> The costs of the investigative activities shall be borne by the state in which the act concerned is carried out.
+
+<sup>2</sup> The costs related to time spent in the other country, travel and accommodation for the persons responsible and the other members of the JIT shall be borne by their own country.
+
+<sup>3</sup> The rooms and the technical resources required to conduct the investigative activities, such as office space, communication media or special equipment, shall be provided by the state in which the activity concerned is carried out.
+
+###### Art. 80d<sup>duodecies</sup> Act of appointment
+
+<sup>1</sup>
+
+The act of appointment must include the following information:
+
+- a. the purpose of the JIT;
+- b. the names of the Swiss and the foreign criminal or mutual assistance authorities;
+- c. the names of the persons responsible for each state participating in the JIT and the names of the other members of the JIT and their functions;
+- d. the criminal investigation, including the factual circumstances, that is the subject matter of the criminal investigation, and the offences under investigation;
+- e. the states on whose territory the JIT will conduct investigations in accordance with the relevant national law;
+- f. the duration for which the JIT is appointed, with the date on which this period ends;
+- g. the names of any experts and auxiliary personnel who are not members of the JIT, in particular of those who come from other services or administrative units in the participating states, as well as the names of any experts and auxiliary personnel from Eurojust and Europol;
+- h. the procedure for dealings with the media;
+- i. the arrangements for bearing the costs of the criminal investigation and investigative activities;
+- j. the arrangements for bearing the costs of time spent in the other country, travel and accommodation for the persons responsible, the other members of the JIT and the experts and auxiliary personnel;
+- k. the technical resources required to conduct the operations.
+
+<sup>2</sup> The act of appointment may be amended if the investigations so require. In particular, further members may be added to the JIT or the time limit may be extended.
+
+### Section 3[^129] Appeal
+
+###### Art. 80e[^130] Appeal against the ruling of the executing authority
 
 <sup>1</sup> The ruling of the executing cantonal or federal authority on the conclusion of the mutual assistance proceedings together with the preceding interim rulings shall be subject to appeal to the Appeals Chamber of the Federal Criminal Court.
 
@@ -1167,7 +1275,7 @@ Interim rulings preceding the final ruling may be appealed against separately pr
 
 <sup>3</sup> Article 80*l* paragraphs 2 and 3 applies by analogy.
 
-###### Art. 80fand 80g[^129]
+###### Art. 80fand 80g[^131]
 
 ###### Art. 80h Right of appeal
 
@@ -1185,7 +1293,7 @@ The appeal may be filed to challenge:
 - a. a violation of federal law, including excessive use or abuse of discretion;
 - b. the inadmissible or manifestly incorrect application of foreign law in the cases under Article 65.
 
-<sup>2</sup> ...[^130]
+<sup>2</sup> ...[^132]
 
 ###### Art. 80k Deadline for appeal
 
@@ -1193,13 +1301,13 @@ The deadline for appeal against the final ruling shall be 30 days, or ten days i
 
 ###### Art. 80l Suspensive effect
 
-<sup>1</sup> Only appeals against the final ruling or any other ruling authorising the transmission of classified information or the handing over of objects or assets to a foreign State shall have suspensive effect.[^131]
+<sup>1</sup> Only appeals against the final ruling or any other ruling authorising the transmission of classified information or the handing over of objects or assets to a foreign State shall have suspensive effect.[^133]
 
 <sup>2</sup> An interim ruling preceding the final ruling may be executed immediately.
 
-<sup>3</sup> The Appeals Chamber of the Federal Criminal Court may grant suspensive effect to an interim ruling in accordance with paragraph 2 if the person entitled shows probable cause that immediate and irreparable prejudice as defined in Article 80*e*, paragraph 2 may result.[^132]
+<sup>3</sup> The Appeals Chamber of the Federal Criminal Court may grant suspensive effect to an interim ruling in accordance with paragraph 2 if the person entitled shows probable cause that immediate and irreparable prejudice as defined in Article 80*e*, paragraph 2 may result.[^134]
 
-### Section 4[^133] Special Provisions
+### Section 4[^135] Special Provisions
 
 ###### Art. 80m Notification of rulings
 
@@ -1214,7 +1322,7 @@ The executing authority and the appellate authority shall give notice of their r
 
 ###### Art. 80n Right to inform
 
-<sup>1</sup> Holders of documents have the right to inform their clients of the existence of the request and of all the facts relating thereto unless the competent authority has, as an exception, expressly prohibited this and made reference to Article 292 of the Swiss Criminal Code[^134] and the penalties that it carries.
+<sup>1</sup> Holders of documents have the right to inform their clients of the existence of the request and of all the facts relating thereto unless the competent authority has, as an exception, expressly prohibited this and made reference to Article 292 of the Swiss Criminal Code[^136] and the penalties that it carries.
 
 <sup>2</sup> The person entitled who intervenes in pending proceedings may no longer challenge rulings that have become legally enforceable.
 
@@ -1234,7 +1342,7 @@ The executing authority and the appellate authority shall give notice of their r
 
 <sup>3</sup> The Federal Office shall examine if the response of the requesting State satisfies the conditions set.
 
-<sup>4</sup> The ruling of the Federal Office is subject to an appeal to the Appeals Chamber of the Federal Criminal Court within ten days of its notice being given in writing. The decision of the Appeals Chamber is final.[^135]
+<sup>4</sup> The ruling of the Federal Office is subject to an appeal to the Appeals Chamber of the Federal Criminal Court within ten days of its notice being given in writing. The decision of the Appeals Chamber is final.[^137]
 
 ###### Art. 80q Costs
 
@@ -1243,7 +1351,7 @@ The requesting State shall be charged for:
 - a. the remuneration of experts;
 - b. the return of objects or assets for the purpose of restitution to the person entitled.
 
-###### Art. 8–84[^136]
+###### Art. 81–84[^138]
 
 # Part Four Transfer of Proceedings
 
@@ -1263,7 +1371,7 @@ At the request of the State in which the offence was committed, Switzerland may 
 
 <sup>2</sup> A foreign national who is habitually resident in Switzerland may also be prosecuted in Switzerland if his extradition cannot be justified and prosecution in Switzerland seems appropriate with regard to his personal situation and social rehabilitation.
 
-<sup>3</sup> These provisions do not apply if the offence is subject to Swiss jurisdiction on the basis of another provision.[^137]
+<sup>3</sup> These provisions do not apply if the offence is subject to Swiss jurisdiction on the basis of another provision.[^139]
 
 ###### Art. 86 Applicable law
 
@@ -1273,13 +1381,13 @@ At the request of the State in which the offence was committed, Switzerland may 
 
 <sup>3</sup> Proceedings in the absence of the defendant are not permitted.
 
-###### Art. 87[^138] Jurisdiction
+###### Art. 87[^140] Jurisdiction
 
-If Swiss jurisdiction is not yet established, it shall be determined in accordance with Article 32 CrimPC[^139].
+If Swiss jurisdiction is not yet established, it shall be determined in accordance with Article 32 CrimPC[^141].
 
 ### Section 2 Transfer to Foreign States
 
-###### Art. 88[^140] Conditions
+###### Art. 88[^142] Conditions
 
 Another State may be requested to prosecute an offence subject to Swiss jurisdiction if its laws allow the prosecution and judicial punishment of the offence and if:
 
@@ -1295,7 +1403,7 @@ If another State prosecutes the offence, the Swiss authorities may not take furt
 - a. unless the requested State has given notice that it is not in a position to conclude the prosecution; or
 - b. if, according to the decision made in the requested State, the conditions of Article 5 letter a or b are met.
 
-<sup>2</sup> The effect of the time limitation provisions under Swiss law is suspended provided the proceedings including enforcement of the sentence are ongoing in the requested State.[^141]
+<sup>2</sup> The effect of the time limitation provisions under Swiss law is suspended provided the proceedings including enforcement of the sentence are ongoing in the requested State.[^143]
 
 <sup>3</sup> If the defendant was extradited to the requested State for other offences, this State need not observe the conditions of extradition in accordance with Article 38 provided it grants the request for prosecution.
 
@@ -1323,7 +1431,7 @@ Any investigative measure carried out by the authorities of the requesting State
 
 <sup>1</sup> The costs of the proceedings set by the requesting State shall be added to the costs of the proceedings in Switzerland and collected. They are not refunded to the requesting State.
 
-<sup>2</sup> The cantons shall have a right of disposal over any fines paid and, subject to the provisions of the Federal Act of 19 March 2004[^142] on the Division of Forfeited Assets, over forfeited objects.[^143]
+<sup>2</sup> The cantons shall have a right of disposal over any fines paid and, subject to the provisions of the Federal Act of 19 March 2004[^144] on the Division of Forfeited Assets, over forfeited objects.[^145]
 
 <sup>3</sup> The requested State shall be notified of the costs of the proceedings incurred in Switzerland if the requested State takes over the prosecution. Their reimbursement shall not be requested.
 
@@ -1345,7 +1453,7 @@ Final and enforceable criminal judgments from another State may be enforced at t
 
 <sup>2</sup> Sentences imposed abroad shall be executed provided they do not exceed the maximum penalty provided by Swiss law for a corresponding offence. Sentences that remain below the minimum penalty according to Swiss law may be executed.
 
-<sup>3</sup> …[^144]
+<sup>3</sup> …[^146]
 
 <sup>4</sup> Fines as well as costs arising from proceedings under Article 63 may also be enforced if the convicted person is habitually resident abroad but has assets at his disposal in Switzerland and if the requesting State grants reciprocity.
 
@@ -1355,7 +1463,7 @@ Final and enforceable criminal judgments from another State may be enforced at t
 
 The order permitting enforcement (exequatur) may not be issued if:
 
-- a.[^145] the conviction took place at a time when, under Swiss law, the prosecution would have been time barred;
+- a.[^147] the conviction took place at a time when, under Swiss law, the prosecution would have been time barred;
 - b. the sentence would have been time barred under Swiss law if a Swiss authority had imposed it at the same time; or
 - c. the offence is also subject to Swiss jurisdiction and no sentence could be imposed under Swiss law for other reasons.
 
@@ -1400,7 +1508,7 @@ Another State may be requested to enforce a Swiss criminal judgment if:
 
 <sup>1</sup> The convicted person who is detained in Switzerland may only be transferred with a view to enforcement of the judgment under Article 100 if he agrees and if the requested State is expected to accept the conditions set by the Federal Office.
 
-<sup>2</sup> The convicted person may be transferred without his consent if an international agreement ratified by Switzerland so provides. In this case the conditions and effects of the transfer are regulated exclusively by the said international agreement.[^146]
+<sup>2</sup> The convicted person may be transferred without his consent if an international agreement ratified by Switzerland so provides. In this case the conditions and effects of the transfer are regulated exclusively by the said international agreement.[^148]
 
 ###### Art. 102 Effects of transfer
 
@@ -1430,9 +1538,9 @@ In addition to the documents specified in Article 28 paragraph 3, the following 
 
 ### Section 2 Procedure of Exequatur
 
-###### Art. 105[^147] Competent judge
+###### Art. 105[^149] Competent judge
 
-The competent court under Article 32 CrimPC[^148] shall inform the convicted person of the applicable procedure, hear him on the matter, as well as his counsel, and decide on enforcement.
+The competent court under Article 32 CrimPC[^150] shall inform the convicted person of the applicable procedure, hear him on the matter, as well as his counsel, and decide on enforcement.
 
 ###### Art. 106 Declaration of exequatur
 
@@ -1460,23 +1568,23 @@ In addition to the costs for the execution of the sentence, the costs of exequat
 
 ###### Art. 109 Repeal and amendment of current law
 
-<sup>1</sup> The Federal Act of 22 January 1892[^149] on Extradition to Foreign States is hereby repealed.
+<sup>1</sup> The Federal Act of 22 January 1892[^151] on Extradition to Foreign States is hereby repealed.
 
-<sup>2</sup> <sup>–</sup><sup>3</sup> ...[^150]
+<sup>2</sup> <sup>–</sup><sup>3</sup> ...[^152]
 
 ###### Art. 110 Transitional provisions
 
-<sup>1</sup> Extradition proceedings which are pending on the commencement of this Act shall be completed in accordance with the procedural provisions of the Federal Act of 22 January 1892[^151] on Extradition to Foreign States.
+<sup>1</sup> Extradition proceedings which are pending on the commencement of this Act shall be completed in accordance with the procedural provisions of the Federal Act of 22 January 1892[^153] on Extradition to Foreign States.
 
 <sup>2</sup> The prosecution and the enforcement of decisions in accordance with Parts Four and Five of this Act may be taken over only if the offence to which the request refers was committed after the commencement of this Act.
 
-<sup>3</sup> Requests for extradition or other assistance in relation to offences which under Article 75<sup>bis</sup> of the Swiss Criminal Code[^152] or Article 56<sup>bis</sup> of the Military Criminal Code[^153] are not subject to a time limit may be granted by the Federal Council even if, on the date that these provisions come into force, the prosecution or the penalty is time barred.
+<sup>3</sup> Requests for extradition or other assistance in relation to offences which under Article 75<sup>bis</sup> of the Swiss Criminal Code[^154] or Article 56<sup>bis</sup> of the Military Criminal Code[^155] are not subject to a time limit may be granted by the Federal Council even if, on the date that these provisions come into force, the prosecution or the penalty is time barred.
 
-###### Art. 110a[^154] Transitional provision for the amendment of 4 October 1996
+###### Art. 110a[^156] Transitional provision for the amendment of 4 October 1996
 
 The provisions of the amendment of 4 October 1996 to this Act apply to all proceedings pending when such provisions come into force.
 
-###### Art. 110b[^155] Transitional provision for the amendment of 17 June 2005
+###### Art. 110b[^157] Transitional provision for the amendment of 17 June 2005
 
 The previous law applies to appeal proceedings against rulings issued by the court of first instance before this amendment comes into force.
 
@@ -1492,10 +1600,10 @@ The previous law applies to appeal proceedings against rulings issued by the cou
 
 <sup>2</sup> The Federal Council shall determine the commencement date.
 
-Commencement date: 1 January 1983[^156]
+Commencement date: 1 January 1983[^158]
 
 [^1]: SR 101
-[^2]: Amended by No I of the FA of 18 Dec. 2020, in force since 1 June 2021 (AS 2021 233; BBl 2019 7413).
+[^2]: Amended by No I of the FA of 18 Dec. 2020, in force since 1 June 2021 (AS 2021 233; BBl 2019 7413). 351.1
 [^3]: BBl 1976 II 444
 [^4]: Amended by Art. 59 No 1 of the FA of 22 June 2001 on Cooperation with the International Criminal Court, in force since 1 July 2002 (AS 2002 1493; BBl 2001 391).
 [^5]: Repealed by No I of the FA of 4 Oct. 1996, with effect from 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
@@ -1620,33 +1728,35 @@ Commencement date: 1 January 1983[^156]
 [^124]: Amended by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
 [^125]: SR 312.0
 [^126]: Second sentence Amended by Annex 1 No II 13 of the Criminal Procedure Code of 5 Oct. 2007, in force since 1 Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-[^127]: Amended by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
-[^128]: Amended by Annex No 30 of the FA of 17 June 2005 on the Federal Administrative Court, in force since 1 Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-[^129]: Repealed by Annex No 30 of the FA of 17 June 2005 on the Federal Administrative Court, with effect from 1 Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-[^130]: Repealed by Annex No 30 of the FA of 17 June 2005 on the Federal Administrative Court, with effect from 1 Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-[^131]: Amended by Annex No 30 of the FA of 17 June 2005 on the Federal Administrative Court, in force since 1 Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-[^132]: Amended by Annex No 30 of the FA of 17 June 2005 on the Federal Administrative Court, in force since 1 Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-[^133]: Inserted by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
-[^134]: SR 311.0
-[^135]: Amended by Annex No 30 of the FA of 17 June 2005 on the Federal Administrative Court, in force since 1 Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-[^136]: Repealed by No I of the FA of 4 Oct. 1996, with effect from 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
-[^137]: Amended by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
-[^138]: Amended by Annex 1 No II 13 of the Criminal Procedure Code of 5 Oct. 2007, in force since 1 Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-[^139]: SR 312.0
-[^140]: Amended by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
-[^141]: The suspension of the effects of the time limitation provisions has been abolished by Art. 97 ff. of the Swiss Criminal Code (SR 311.0) and time limits for execution have been replaced by an extension of the regular time limit (AS 2006 3459; BBl 1999 1979).
-[^142]: SR 312.4
-[^143]: Amended by Annex No 2 of the FA of 19 March 2004 on the Division of Forfeited Assets, in force since 1 August 2004 (AS 2004 3503; BBl 2002 441).
-[^144]: Repealed by No I of the FA of 4 Oct. 1996, with effect from 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
-[^145]: The amendment in accordance with Art. 97 ff. of the Swiss Criminal Code (SR 311.0) contains a limitation system (AS 2006 3459; BBl 1999 1979).
-[^146]: Inserted by art. 2 of the FD of 19 Dec. 2003, in force since 1 Oct. 2004 (AS 2004 4161 4162; BBl 2002 4340).
-[^147]: Amended by Annex 1 No II 13 of the Criminal Procedure Code of 5 Oct. 2007, in force since 1 Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-[^148]: SR 312.0
-[^149]: [BS 3 509]
-[^150]: The amendments may be consulted under AS 1982 846.
+[^127]: Inserted by Annex No II 5 of the FedD of 25 Sept. 2020 on the Approval and Implementation of the Council of Europe Convention on the Prevention of Terrorism and its Additional Protocol and the Strengthening of Criminal Justice Instruments for combating Terrorism and Organised Crime, in force since 1 July 2021 (AS 2021 360; BBl 2018 6427).
+[^128]: Inserted by Annex No II 5 of the FedD of 25 Sept. 2020 on the Approval and Implementation of the Council of Europe Convention on the Prevention of Terrorism and its Additional Protocol and the Strengthening of Criminal Justice Instruments for combating Terrorism and Organised Crime, in force since 1 July 2021 (AS 2021 360; BBl 2018 6427).
+[^129]: Amended by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
+[^130]: Amended by Annex No 30 of the FA of 17 June 2005 on the Federal Administrative Court, in force since 1 Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+[^131]: Repealed by Annex No 30 of the FA of 17 June 2005 on the Federal Administrative Court, with effect from 1 Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+[^132]: Repealed by Annex No 30 of the FA of 17 June 2005 on the Federal Administrative Court, with effect from 1 Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+[^133]: Amended by Annex No 30 of the FA of 17 June 2005 on the Federal Administrative Court, in force since 1 Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+[^134]: Amended by Annex No 30 of the FA of 17 June 2005 on the Federal Administrative Court, in force since 1 Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+[^135]: Inserted by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
+[^136]: SR 311.0
+[^137]: Amended by Annex No 30 of the FA of 17 June 2005 on the Federal Administrative Court, in force since 1 Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+[^138]: Repealed by No I of the FA of 4 Oct. 1996, with effect from 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
+[^139]: Amended by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
+[^140]: Amended by Annex 1 No II 13 of the Criminal Procedure Code of 5 Oct. 2007, in force since 1 Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^141]: SR 312.0
+[^142]: Amended by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
+[^143]: The suspension of the effects of the time limitation provisions has been abolished by Art. 97 ff. of the Swiss Criminal Code (SR 311.0) and time limits for execution have been replaced by an extension of the regular time limit (AS 2006 3459; BBl 1999 1979).
+[^144]: SR 312.4
+[^145]: Amended by Annex No 2 of the FA of 19 March 2004 on the Division of Forfeited Assets, in force since 1 August 2004 (AS 2004 3503; BBl 2002 441).
+[^146]: Repealed by No I of the FA of 4 Oct. 1996, with effect from 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
+[^147]: The amendment in accordance with Art. 97 ff. of the Swiss Criminal Code (SR 311.0) contains a limitation system (AS 2006 3459; BBl 1999 1979).
+[^148]: Inserted by art. 2 of the FD of 19 Dec. 2003, in force since 1 Oct. 2004 (AS 2004 4161 4162; BBl 2002 4340).
+[^149]: Amended by Annex 1 No II 13 of the Criminal Procedure Code of 5 Oct. 2007, in force since 1 Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^150]: SR 312.0
 [^151]: [BS 3 509]
-[^152]: SR 311.0. Presently Art. 101 Swiss Criminal Code (AS 2006 3459).
-[^153]: SR 321.0. Presently Art. 59 of the Military penal code (AS 2006 3389).
-[^154]: Inserted by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
-[^155]: Inserted by Annex No 30 of the FA of 17 June 2005 on the Federal Administrative Court, in force since 1 Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-[^156]: FCD of 24 Feb. 1982.
+[^152]: The amendments may be consulted under AS 1982 846.
+[^153]: [BS 3 509]
+[^154]: SR 311.0. Presently Art. 101 Swiss Criminal Code (AS 2006 3459).
+[^155]: SR 321.0. Presently Art. 59 of the Military penal code (AS 2006 3389).
+[^156]: Inserted by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
+[^157]: Inserted by Annex No 30 of the FA of 17 June 2005 on the Federal Administrative Court, in force since 1 Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+[^158]: FCD of 24 Feb. 1982.

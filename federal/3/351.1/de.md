@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1982/846_846_846"
 title: "Bundesgesetz vom 20. März 1981 über internationale Rechtshilfe in Strafsachen (Rechtshilfegesetz, IRSG)"
 short: "IRSG"
 lang: "de"
-version: "2021-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/846_846_846/20210601/de/xml/fedlex-data-admin-ch-eli-cc-1982-846_846_846-20210601-de-xml-1.xml"
+version: "2021-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/846_846_846/20210701/de/xml/fedlex-data-admin-ch-eli-cc-1982-846_846_846-20210701-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz <br>über internationale Rechtshilfe in Strafsachen
 
 (Rechtshilfegesetz, IRSG)
 
-vom 20. März 1981 (Stand am 1. Juni 2021)
+vom 20. März 1981 (Stand am 1. Juli 2021)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -1151,9 +1151,117 @@ Die Rechte nach Absatz 1 können nur eingeschränkt werden:
 
 Erachtet die ausführende Behörde das Ersuchen als ganz oder teilweise erledigt, so erlässt sie eine begründete Verfügung über die Gewährung und den Umfang der Rechtshilfe.
 
-### 3. Abschnitt:[^127] Beschwerde
+###### Art. 80d<sup>bis</sup>[^127] Vorzeitige Übermittlung von Informationen und Beweismitteln
 
-###### Art. 80e[^128] Beschwerde gegen Verfügungen der ausführenden Behörde
+<sup>1</sup>
+
+Die zuständige kantonale oder eidgenössische Behörde kann ausnahmsweise vor dem Erlass der Schlussverfügung die vorzeitige Übermittlung von Informationen oder erhobenen Beweismitteln verfügen:
+
+- a. wenn die ausländischen Ermittlungen in Fällen von organisierter Kriminalität oder Terrorismus ohne diese Rechtshilfemassnahme unverhältnismässig erschwert würden, insbesondere bei Kollusionsgefahr oder zu wahrender Vertraulichkeit des Verfahrens; oder
+- b. um eine schwere und unmittelbare Gefahr, insbesondere die Begehung einer terroristischen Straftat, abzuwehren.
+
+<sup>2</sup> Die betreffenden Informationen oder Beweismittel müssen im Zusammenhang mit der Verhinderung oder der Verfolgung einer auslieferungsfähigen strafbaren Handlung stehen.
+
+<sup>3</sup> Die vorzeitige Übermittlung kann unaufgefordert oder auf Ersuchen erfolgen. Findet sie unaufgefordert statt, so übermittelt die zuständige kantonale oder eidgenössische Behörde nur die zur Lagebeurteilung notwendigen nicht personenbezogenen Daten, bis sie die in Absatz 4 vorgesehenen Garantien erhalten hat.
+
+<sup>4</sup>
+
+Die vorzeitige Übermittlung setzt voraus, dass sich die ersuchende Behörde vorgängig verpflichtet:
+
+- a. die Informationen oder Beweismittel nur zu Ermittlungszwecken, keinesfalls aber zum Zweck des Beantragens, Begründens oder Aussprechens eines Endentscheids zu verwenden;
+- b. die zuständige kantonale oder eidgenössische Behörde, sobald es das ausländische Verfahren erlaubt, darüber zu informieren, dass die vorzeitige Übermittlung der betroffenen Person nach Artikel 80*m* zur Kenntnis gebracht werden kann, damit diese vor dem Erlass der Schlussverfügung Stellung nehmen kann;
+- c. die durch die vorzeitige Übermittlung erlangten Informationen oder Beweismittel aus den Akten des ausländischen Verfahrens zu entfernen, wenn die Rechtshilfe verweigert wird.
+
+<sup>5</sup> Die Mitteilung an die betroffene Person wird aufgeschoben.
+
+<sup>6</sup> Die nach Absatz 1 vorgesehene Zwischenverfügung wird dem Bundesamt unverzüglich und vor der vorzeitigen Übermittlung mitgeteilt. Sie ist nicht selbstständig anfechtbar.
+
+### 2a. Abschnitt:[^128] Gemeinsame Ermittlungsgruppe
+
+###### Art. 80d<sup>ter</sup> Einsetzung der gemeinsamen Ermittlungsgruppe
+
+<sup>1</sup> Die kantonale oder eidgenössische Rechtshilfebehörde kann zur Verfolgung eines bestimmten Zwecks in Absprache mit der zuständigen ausländischen Justizbehörde eine gemeinsame Ermittlungsgruppe (GEG) einsetzen, die in einem an der GEG teilnehmenden Staat eine Strafuntersuchung durchführt oder die Durchführung unterstützt.
+
+<sup>2</sup> Eine GEG kann insbesondere im Rahmen einer schwierigen oder komplexen Strafuntersuchung eingesetzt werden, die einen oder mehrere andere Staaten betrifft und erhebliche Mittel sowie koordiniertes und konzertiertes Handeln erfordert.
+
+<sup>3</sup> Sie kann ausschliesslich eingesetzt werden, wenn ein Rechtshilfeersuchen einer Justizbehörde vorliegt.
+
+<sup>4</sup> Die Einsatzdauer der GEG ist zu befristen. Der Einsatz kann bei Bedarf verlängert werden.
+
+<sup>5</sup> Die zuständige Behörde legt für ihren Staat den Verantwortlichen und die Mitglieder der GEG fest. Die GEG kann bei Bedarf Experten und Hilfspersonen beiziehen.
+
+<sup>6</sup> Der Einsetzungsakt wird dem Bundesamt in schriftlicher Form zur Kenntnis gebracht.
+
+###### Art. 80d<sup>quater</sup> Massgebliches Recht
+
+Die Tätigkeit der GEG richtet sich nach dem Recht des Staates, in dem die Untersuchung durchgeführt wird.
+
+###### Art. 80d<sup>quinquies</sup> Verantwortlichkeit
+
+Für die einzelnen Untersuchungshandlungen ist jeweils der Vertreter der Straf- oder Rechtshilfebehörde verantwortlich, in deren Staat die Untersuchungshandlung durchgeführt wird.
+
+###### Art. 80d<sup>sexies</sup> Straf- und haftungsrechtliche Stellung
+
+Der ausländische Verantwortliche und die ausländischen Mitglieder der GEG sowie die ausländischen Experten und Hilfspersonen nach Artikel 80*d*<sup>ter</sup> Absatz 5 sind während eines Einsatzes auf Schweizer Staatsgebiet in Bezug auf allfällige Straftaten, die gegen sie begangen werden oder die sie selbst begehen, dem Schweizer Verantwortlichen und den Schweizer Mitgliedern der GEG gleichgestellt. Sie sind ihnen ebenfalls gleichgestellt in Bezug auf allfällige Schäden, die sie während ihres Einsatzes verursachen.
+
+###### Art. 80d<sup>septies</sup> Zugang zu Unterlagen, Informationen und Beweismitteln
+
+<sup>1</sup>
+
+Die Verantwortlichen und Mitglieder der GEG haben Zugang zu:
+
+- a. Unterlagen und Informationen, die mit der betreffenden Strafuntersuchung zusammenhängen;
+- b. Beweismitteln, die im Rahmen der betreffenden Strafuntersuchung erhoben wurden.
+
+<sup>2</sup> Sie haben keinen Zugang zu Unterlagen, Informationen und Beweismitteln, sofern ein entsprechender Entscheid eines Verantwortlichen der GEG oder einer Straf- oder Rechtshilfebehörde vorliegt. Dies gilt auch, wenn die Unterlagen, Informationen oder Beweismittel vor der Einsetzung der GEG erhoben wurden.
+
+<sup>3</sup> Die Experten und Hilfspersonen nach Artikel 80*d*<sup>ter</sup> Absatz 5 haben nur Zugang zu Unterlagen, Informationen und Beweismitteln, die für die Erfüllung der ihnen übertragenen Aufgaben notwendig sind.
+
+###### Art. 80d<sup>octies</sup> Vorzeitige Übermittlung
+
+Die vorzeitige Übermittlung von Unterlagen, Informationen und Beweismitteln, die sich im Hoheitsgebiet der Schweiz befinden, richtet sich nach Artikel 80*d*<sup>bis</sup>.
+
+###### Art. 80d<sup>novies</sup> Vertraulichkeit und Datenschutz
+
+<sup>1</sup> Die Vertraulichkeit der Informationen, einschliesslich des Untersuchungsgeheimnisses, muss gewahrt werden.
+
+<sup>2</sup> Der Schutz von Personendaten richtet sich nach dem Recht des Staates, in dem die Untersuchungshandlung durchgeführt wird.
+
+###### Art. 80d<sup>decies</sup> Medienkontakte
+
+Beabsichtigen die üblicherweise für eine Medienmitteilung zuständigen Stellen der betroffenen Justizbehörden, eine Mitteilung zu veröffentlichen, so sprechen sich die schweizerische Straf- oder Rechtshilfebehörde und die ausländische Partnerbehörde über den Inhalt vorgängig ab.
+
+###### Art. 80d<sup>undecies</sup> Kostentragung
+
+<sup>1</sup> Die Kosten der Untersuchungshandlungen werden von dem Staat getragen, in dem die jeweilige Handlung durchgeführt wird.
+
+<sup>2</sup> Die Kosten für Aufenthalt, Unterkunft und Reisen der Verantwortlichen und der weiteren Mitglieder der GEG werden vom jeweiligen Herkunftsstaat getragen.
+
+<sup>3</sup> Die Räumlichkeiten und die technischen Mittel zur Durchführung der Untersuchungshandlungen, wie Büros, Kommunikationsmittel oder besondere Gerätschaften, werden von dem Staat zur Verfügung gestellt, in dem die jeweilige Handlung durchgeführt wird.
+
+###### Art. 80d<sup>duodecies</sup> Einsetzungsakt
+
+<sup>1</sup>
+
+Der Einsetzungsakt muss folgende Angaben enthalten:
+
+- a. den Zweck der GEG;
+- b. die Namen der schweizerischen und der ausländischen Straf- oder Rechtshilfebehörde;
+- c. den Namen des Verantwortlichen für jeden an der GEG teilnehmenden Staat sowie die Namen der weiteren Mitglieder der GEG und deren Funktionen;
+- d. die Strafuntersuchung, einschliesslich der Sachverhalte, die Gegenstand der Strafuntersuchung sind, sowie der verfolgten Straftaten;
+- e. die Staaten, auf deren Gebiet die GEG gemäss dem jeweiligen nationalen Recht ermittelt;
+- f. die Dauer der GEG mit dem Datum der Befristung;
+- g. die Namen allfälliger Experten und Hilfspersonen, die nicht Mitglied der GEG sind, namentlich von solchen, die aus anderen Diensten oder Verwaltungseinheiten der teilnehmenden Staaten stammen, sowie die Namen allfälliger Experten und Hilfspersonen von Eurojust und Europol;
+- h. das Vorgehen bei Kontakten mit Medien;
+- i. die Kostentragung für die Strafuntersuchung und Untersuchungshandlungen;
+- j. die Kostentragung für Aufenthalt, Unterkunft und Reisen der Verantwortlichen, der weiteren Mitglieder der GEG sowie der Experten und Hilfspersonen;
+- k. die technischen Mittel, die zur Durchführung der Einsätze erforderlich sind.
+
+<sup>2</sup> Der Einsetzungsakt kann angepasst werden, wenn die Ermittlungen dies erfordern. Insbesondere können der GEG weitere Mitglieder hinzugefügt werden oder kann die Befristung verlängert werden.
+
+### 3. Abschnitt:[^129] Beschwerde
+
+###### Art. 80e[^130] Beschwerde gegen Verfügungen der ausführenden Behörde
 
 <sup>1</sup> Die Verfügung der ausführenden kantonalen Behörde oder der ausführenden Bundesbehörde, mit der das Rechtshilfeverfahren abgeschlossen wird, unterliegt zusammen mit den vorangehenden Zwischenverfügungen der Beschwerde an die Beschwerdekammer des Bundesstrafgerichts.
 
@@ -1166,7 +1274,7 @@ Der Schlussverfügung vorangehende Zwischenverfügungen können selbständig ang
 
 <sup>3</sup> Artikel 80*l* Absätze 2 und 3 gelten sinngemäss.
 
-###### Art. 80f und 80g[^129]
+###### Art. 80f und 80g[^131]
 
 ###### Art. 80h Beschwerdelegitimation
 
@@ -1184,7 +1292,7 @@ Mit Beschwerde kann gerügt werden:
 - a. die Verletzung von Bundesrecht, einschliesslich Überschreitung oder Missbrauch des Ermessens;
 - b. die unzulässige oder offensichtlich unrichtige Anwendung ausländischen Rechts in den Fällen nach Artikel 65.
 
-<sup>2</sup> ...[^130]
+<sup>2</sup> ...[^132]
 
 ###### Art. 80k Beschwerdefrist
 
@@ -1192,13 +1300,13 @@ Die Beschwerdefrist gegen die Schlussverfügung beträgt 30 Tage, gegen eine Zwi
 
 ###### Art. 80l Aufschiebende Wirkung
 
-<sup>1</sup> Aufschiebende Wirkung haben nur Beschwerden gegen die Schlussverfügung oder Beschwerden gegen jede andere Verfügung, welche die Übermittlung von Auskünften aus dem Geheimbereich oder die Herausgabe von Gegenständen oder Vermögenswerten an das Ausland bewilligt.[^131]
+<sup>1</sup> Aufschiebende Wirkung haben nur Beschwerden gegen die Schlussverfügung oder Beschwerden gegen jede andere Verfügung, welche die Übermittlung von Auskünften aus dem Geheimbereich oder die Herausgabe von Gegenständen oder Vermögenswerten an das Ausland bewilligt.[^133]
 
 <sup>2</sup> Jede der Schlussverfügung vorangehende Zwischenverfügung ist sofort vollstreckbar.
 
-<sup>3</sup> Die Beschwerdekammer des Bundesstrafgerichts kann der Beschwerde gegen eine Zwischenverfügung nach Absatz 2 die aufschiebende Wirkung erteilen, wenn der Berechtigte einen unmittelbaren und nicht wieder gutzumachenden Nachteil gemäss Artikel 80*e*Absatz 2 glaubhaft macht.[^132]
+<sup>3</sup> Die Beschwerdekammer des Bundesstrafgerichts kann der Beschwerde gegen eine Zwischenverfügung nach Absatz 2 die aufschiebende Wirkung erteilen, wenn der Berechtigte einen unmittelbaren und nicht wieder gutzumachenden Nachteil gemäss Artikel 80*e*Absatz 2 glaubhaft macht.[^134]
 
-### 4. Abschnitt:[^133] Besondere Bestimmungen
+### 4. Abschnitt:[^135] Besondere Bestimmungen
 
 ###### Art. 80m Zustellung von Verfügungen
 
@@ -1213,7 +1321,7 @@ Die ausführende Behörde und die Rechtsmittelinstanz stellen ihre Verfügungen 
 
 ###### Art. 80n Informationsrecht
 
-<sup>1</sup> Der Inhaber von Schriftstücken ist berechtigt, seinen Mandanten über das Vorliegen eines Ersuchens und alle in diesem Zusammenhang stehenden Tatsachen zu informieren, sofern die zuständige Behörde dies nicht ausnahmsweise unter Hinweis auf Artikel 292 des Strafgesetzbuches[^134] und dessen Strafandrohung ausdrücklich untersagt hat.
+<sup>1</sup> Der Inhaber von Schriftstücken ist berechtigt, seinen Mandanten über das Vorliegen eines Ersuchens und alle in diesem Zusammenhang stehenden Tatsachen zu informieren, sofern die zuständige Behörde dies nicht ausnahmsweise unter Hinweis auf Artikel 292 des Strafgesetzbuches[^136] und dessen Strafandrohung ausdrücklich untersagt hat.
 
 <sup>2</sup> Tritt der Berechtigte in ein hängiges Verfahren ein, so kann er eine rechtskräftige Schlussverfügung nicht mehr anfechten.
 
@@ -1233,7 +1341,7 @@ Die ausführende Behörde und die Rechtsmittelinstanz stellen ihre Verfügungen 
 
 <sup>3</sup> Das Bundesamt prüft, ob die Antwort des ersuchenden Staates den verlangten Auflagen genügt.
 
-<sup>4</sup> Die Verfügung des Bundesamtes kann innert zehn Tagen ab der schriftlichen Mitteilung mit Beschwerde bei der Beschwerdekammer des Bundesstrafgerichts angefochten werden. Der Entscheid der Beschwerdekammer ist endgültig.[^135]
+<sup>4</sup> Die Verfügung des Bundesamtes kann innert zehn Tagen ab der schriftlichen Mitteilung mit Beschwerde bei der Beschwerdekammer des Bundesstrafgerichts angefochten werden. Der Entscheid der Beschwerdekammer ist endgültig.[^137]
 
 ###### Art. 80q Kosten
 
@@ -1242,7 +1350,7 @@ Dem ersuchenden Staat werden die Kosten berechnet für:
 - a. Sachverständige;
 - b. die Herausgabe von Gegenständen oder Vermögenswerten zur Rückerstattung an den Berechtigten.
 
-###### Art. 81–84[^136]
+###### Art. 81–84[^138]
 
 # Vierter Teil: Stellvertretende Strafverfolgung
 
@@ -1262,7 +1370,7 @@ Wegen einer im Ausland begangenen Tat kann die Schweiz auf Ersuchen des Tatortst
 
 <sup>2</sup> Die Strafverfolgung eines Ausländers, der seinen gewöhnlichen Aufenthalt in der Schweiz hat, kann auch dann übernommen werden, wenn seine Auslieferung sich nicht rechtfertigen lässt und die Übernahme der Verfolgung im Hinblick auf seine persönlichen Verhältnisse und seine soziale Wiedereingliederung angezeigt erscheint.
 
-<sup>3</sup> Diese Bestimmungen gelten nicht, wenn die Tat aufgrund einer anderen Vorschrift der schweizerischen Gerichtsbarkeit unterworfen ist.[^137]
+<sup>3</sup> Diese Bestimmungen gelten nicht, wenn die Tat aufgrund einer anderen Vorschrift der schweizerischen Gerichtsbarkeit unterworfen ist.[^139]
 
 ###### Art. 86 Anwendbares Recht
 
@@ -1272,13 +1380,13 @@ Wegen einer im Ausland begangenen Tat kann die Schweiz auf Ersuchen des Tatortst
 
 <sup>3</sup> Ein Abwesenheitsverfahren ist unzulässig.
 
-###### Art. 87[^138] Gerichtsstand
+###### Art. 87[^140] Gerichtsstand
 
-Ist nicht bereits ein schweizerischer Gerichtsstand begründet, so wird er nach Artikel 32 StPO[^139] bestimmt.
+Ist nicht bereits ein schweizerischer Gerichtsstand begründet, so wird er nach Artikel 32 StPO[^141] bestimmt.
 
 ### 2. Abschnitt: Übertragung an das Ausland
 
-###### Art. 88[^140] Voraussetzungen
+###### Art. 88[^142] Voraussetzungen
 
 Ein anderer Staat kann um Übernahme der Strafverfolgung wegen einer der schweizerischen Gerichtsbarkeit unterworfenen Tat ersucht werden, wenn seine Gesetzgebung die Verfolgung und die gerichtliche Ahndung der Tat zulässt und wenn:
 
@@ -1294,7 +1402,7 @@ Ein anderer Staat kann um Übernahme der Strafverfolgung wegen einer der schweiz
 - a. solange der ersuchte Staat nicht mitgeteilt hat, dass er nicht in der Lage sei, das Strafverfahren zu Ende zu führen; oder
 - b. wenn aufgrund des in diesem Staat ergangenen Entscheides die Voraussetzungen nach Artikel 5 Buchstabe a oder b erfüllt sind.
 
-<sup>2</sup> Die Verjährung nach schweizerischem Recht ruht, solange im ersuchten Staat das Verfahren, einschliesslich des Strafvollzuges, hängig ist.[^141]
+<sup>2</sup> Die Verjährung nach schweizerischem Recht ruht, solange im ersuchten Staat das Verfahren, einschliesslich des Strafvollzuges, hängig ist.[^143]
 
 <sup>3</sup> Wurde der Verfolgte wegen anderer Taten an den ersuchten Staat ausgeliefert, so braucht dieser die Auslieferungsbedingungen nach Artikel 38 nicht zu beachten, soweit er dem Ersuchen um Strafverfolgung entspricht.
 
@@ -1322,7 +1430,7 @@ Jede von den Behörden des ersuchenden Staates nach dessen Recht durchgeführte 
 
 <sup>1</sup> Die vom ersuchenden Staat festgesetzten Verfahrenskosten werden zu den Kosten des Verfahrens in der Schweiz geschlagen und eingefordert. Sie werden dem ersuchenden Staat nicht erstattet.
 
-<sup>2</sup> Die Kantone verfügen über bezahlte Geldbussen und, unter Vorbehalt der Bestimmungen des Bundesgesetzes vom 19. März 2004[^142] über die Teilung eingezogener Vermögenswerte, über eingezogene Gegenstände.[^143]
+<sup>2</sup> Die Kantone verfügen über bezahlte Geldbussen und, unter Vorbehalt der Bestimmungen des Bundesgesetzes vom 19. März 2004[^144] über die Teilung eingezogener Vermögenswerte, über eingezogene Gegenstände.[^145]
 
 <sup>3</sup> Dem ersuchten Staat werden, wenn er die Verfolgung übernimmt, die in der Schweiz aufgelaufenen Verfahrenskosten gemeldet. Ihre Erstattung wird nicht verlangt.
 
@@ -1344,7 +1452,7 @@ Rechtskräftige und vollstreckbare Strafentscheide eines andern Staates können 
 
 <sup>2</sup> Im Ausland verhängte Sanktionen werden vollzogen, soweit sie das Höchstmass der im schweizerischen Recht für eine entsprechende Tat vorgesehenen Strafe nicht übersteigen. Sanktionen, die unter dem schweizerischen Strafrahmen bleiben, dürfen vollzogen werden.
 
-<sup>3</sup> ...[^144]
+<sup>3</sup> ...[^146]
 
 <sup>4</sup> Bussen sowie Kosten aus Verfahren nach Artikel 63 können auch vollstreckt werden, wenn der Verurteilte seinen gewöhnlichen Aufenthalt im Ausland hat, in der Schweiz aber über Vermögenswerte verfügt und wenn der ersuchende Staat Gegenrecht hält.
 
@@ -1354,7 +1462,7 @@ Rechtskräftige und vollstreckbare Strafentscheide eines andern Staates können 
 
 Die Vollstreckbarerklärung (Exequatur) ist unzulässig, wenn:
 
-- a.[^145] die Verurteilung in einem Zeitpunkt erfolgte, in dem bei Anwendung schweizerischen Rechts die Strafverfolgung absolut verjährt gewesen wäre;
+- a.[^147] die Verurteilung in einem Zeitpunkt erfolgte, in dem bei Anwendung schweizerischen Rechts die Strafverfolgung absolut verjährt gewesen wäre;
 - b. die Sanktion nach schweizerischem Recht verjährt wäre, sofern ein schweizerische Behörde sie im gleichen Zeitpunkt ausgesprochen hätte; oder
 - c. die Tat auch der schweizerischen Gerichtsbarkeit unterworfen ist und nach schweizerischem Recht aus andern Gründen keine Sanktion verhängt werden könnte.
 
@@ -1399,7 +1507,7 @@ Ein anderer Staat kann um Übernahme der Vollstreckung eines schweizerischen Str
 
 <sup>1</sup> Der Verurteilte, der in der Schweiz in Haft ist, darf zur Vollstreckung nach Artikel 100 nur zugeführt werden, wenn er zustimmt und zu erwarten ist, dass der ersuchte Staat die vom Bundesamt festgelegten Bedingungen beachtet.
 
-<sup>2</sup> Der Verurteilte darf ohne seine Zustimmung zugeführt werden, wenn eine von der Schweiz ratifizierte internationale Vereinbarung dies vorsieht. In diesem Fall richten sich die Voraussetzungen und Wirkungen der Zuführung ausschliesslich nach der internationalen Vereinbarung.[^146]
+<sup>2</sup> Der Verurteilte darf ohne seine Zustimmung zugeführt werden, wenn eine von der Schweiz ratifizierte internationale Vereinbarung dies vorsieht. In diesem Fall richten sich die Voraussetzungen und Wirkungen der Zuführung ausschliesslich nach der internationalen Vereinbarung.[^148]
 
 ###### Art. 102 Wirkungen der Übertragung
 
@@ -1429,9 +1537,9 @@ Ausser den Unterlagen nach Artikel 28 Absatz 3 sind einem Ersuchen beizufügen:
 
 ### 2. Abschnitt: Exequaturverfahren
 
-###### Art. 105[^147] Zuständiger Richter
+###### Art. 105[^149] Zuständiger Richter
 
-Der nach Artikel 32 StPO[^148] zuständige Richter unterrichtet den Verurteilten über das Verfahren, hört ihn und seinen Rechtsbeistand zur Sache an und entscheidet über die Vollstreckung.
+Der nach Artikel 32 StPO[^150] zuständige Richter unterrichtet den Verurteilten über das Verfahren, hört ihn und seinen Rechtsbeistand zur Sache an und entscheidet über die Vollstreckung.
 
 ###### Art. 106 Vollstreckbarerklärung
 
@@ -1459,23 +1567,23 @@ Neben den Kosten für den Vollzug der Sanktion gelten auch jene für das Exequat
 
 ###### Art. 109 Aufhebung und Änderung bisherigen Rechts
 
-<sup>1</sup> Das Bundesgesetz vom 22. Januar 1892[^149] betreffend die Auslieferung gegenüber dem Auslande wird aufgehoben.
+<sup>1</sup> Das Bundesgesetz vom 22. Januar 1892[^151] betreffend die Auslieferung gegenüber dem Auslande wird aufgehoben.
 
-- [tab] <sup>2</sup><sup>–</sup><sup>3</sup> ...[^150]
+- [tab] <sup>2</sup><sup>–</sup><sup>3</sup> ...[^152]
 
 ###### Art. 110 Übergangsbestimmungen
 
-<sup>1</sup> Die beim Inkrafttreten dieses Gesetzes hängigen Auslieferungsverfahren werden nach den Verfahrensvorschriften des Bundesgesetzes vom 22. Januar 1892[^151] betreffend die Auslieferung gegenüber dem Auslande zu Ende geführt.
+<sup>1</sup> Die beim Inkrafttreten dieses Gesetzes hängigen Auslieferungsverfahren werden nach den Verfahrensvorschriften des Bundesgesetzes vom 22. Januar 1892[^153] betreffend die Auslieferung gegenüber dem Auslande zu Ende geführt.
 
 <sup>2</sup> Die Strafverfolgung und die Vollstreckung von Strafentscheiden nach dem vierten und fünften Teil dieses Gesetzes kann nur übernommen werden, wenn die Tat, auf die sich das Ersuchen bezieht, nach dem Inkrafttreten dieses Gesetzes begangen worden ist.
 
-<sup>3</sup> Ersuchen um Auslieferung oder andere Rechtshilfe wegen Taten, deren Verjährung nach Artikel 75<sup>bis</sup> des Strafgesetzbuches[^152] oder Artikel 56<sup>bis</sup> des Militärstrafgesetzes[^153] ausgeschlossen ist, kann der Bundesrat auch dann entsprechen, wenn im Zeitpunkt des Inkrafttretens dieser Bestimmungen die Strafverfolgung oder die Strafe bereits verjährt war.
+<sup>3</sup> Ersuchen um Auslieferung oder andere Rechtshilfe wegen Taten, deren Verjährung nach Artikel 75<sup>bis</sup> des Strafgesetzbuches[^154] oder Artikel 56<sup>bis</sup> des Militärstrafgesetzes[^155] ausgeschlossen ist, kann der Bundesrat auch dann entsprechen, wenn im Zeitpunkt des Inkrafttretens dieser Bestimmungen die Strafverfolgung oder die Strafe bereits verjährt war.
 
-###### Art. 110a[^154] Übergangsbestimmung zur Änderung vom 4. Oktober 1996
+###### Art. 110a[^156] Übergangsbestimmung zur Änderung vom 4. Oktober 1996
 
 Die Bestimmungen der Änderung vom 4. Oktober 1996 dieses Gesetzes gelten für alle Verfahren, die bei deren Inkrafttreten hängig sind.
 
-###### Art. 110b[^155] Übergangsbestimmung zur Änderung vom 17. Juni 2005
+###### Art. 110b[^157] Übergangsbestimmung zur Änderung vom 17. Juni 2005
 
 Beschwerdeverfahren gegen Verfügungen, die in erster Instanz vor dem Inkrafttreten dieser Änderung getroffen worden sind, richten sich nach dem bisherigen Recht.
 
@@ -1491,7 +1599,7 @@ Beschwerdeverfahren gegen Verfügungen, die in erster Instanz vor dem Inkrafttre
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 1983[^156]
+Datum des Inkrafttretens: 1. Januar 1983[^158]
 
 [^1]: SR 101
 [^2]: Fassung gemäss Ziff. I des BG vom 18. Dez. 2020, in Kraft seit 1. Juni 2021 (AS 2021 233; BBl 2019 7413).
@@ -1619,33 +1727,35 @@ Datum des Inkrafttretens: 1. Januar 1983[^156]
 [^124]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997 114; BBl 1995 III 1).
 [^125]: SR 312.0
 [^126]: Fassung des zweiten Satzes gemäss Anhang 1 Ziff. II 13 der Strafprozessordnung vom 5. Okt. 2007, in Kraft seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-[^127]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997 114; BBl 1995 III 1).
-[^128]: Fassung gemäss Anhang Ziff. 30 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-[^129]: Aufgehoben durch Anhang Ziff. 30 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-[^130]: Aufgehoben durch Anhang Ziff. 30 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-[^131]: Fassung gemäss Anhang Ziff. 30 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-[^132]: Fassung gemäss Anhang Ziff. 30 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-[^133]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997 114; BBl 1995 III 1).
-[^134]: SR 311.0
-[^135]: Fassung gemäss Anhang Ziff. 30 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-[^136]: Aufgehoben durch Ziff. I des BG vom 4. Okt. 1996, mit Wirkung seit 1. Febr. 1997 (AS 1997 114; BBl 1995 III 1).
-[^137]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997 114; BBl 1995 III 1).
-[^138]: Fassung gemäss Anhang 1 Ziff. II 13 der Strafprozessordnung vom 5. Okt. 2007, in Kraft seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-[^139]: SR 312.0
-[^140]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997 114; BBl 1995 III 1).
-[^141]: Das Ruhen der Verjährung ist mit Art. 97 ff. StGB (SR 311.0) aufgehoben und wird bei der Vollstreckungsverjährung durch eine Verlängerung der ordentlichen Frist ersetzt (AS 2006 3459; BBl 1999 1979).
-[^142]: SR 312.4
-[^143]: Fassung gemäss Anhang Ziff. 2 des BG vom 19. März 2004 über die Teilung eingezogener Vermögenswerte, in Kraft seit 1. Aug. 2004 (AS 2004 3503; BBl 2002 441).
-[^144]: Aufgehoben durch Ziff. I des BG vom 4. Okt. 1996, mit Wirkung seit 1. Febr. 1997 (AS 1997 114; BBl 1995 III 1).
-[^145]: Die Fassung von Art. 97 ff. StGB (SR 311.0) enthält ein neues Verjährungssystem (AS 2006 3459; BBl 1999 1979).
-[^146]: Eingefügt durch Art. 2 des BB vom 19. Dez. 2003, in Kraft seit 1. Okt. 2004 (AS 2004 4161; BBl 2002 4340).
-[^147]: Fassung gemäss Anhang 1 Ziff. II 13 der Strafprozessordnung vom 5. Okt. 2007, in Kraft seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-[^148]: SR 312.0
-[^149]: [BS 3 509]
-[^150]: Die Änderungen können unter AS 1982 846 konsultiert werden.
+[^127]: Eingefügt durch Anhang Ziff. II 5 des BB vom 25. Sept. 2020 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats zur Verhütung des Terrorismus mit dem dazugehörigen Zusatzprotokoll sowie über die Verstärkung des strafrechtlichen Instrumentariums gegen Terrorismus und organisierte Kriminalität, in Kraft seit 1. Juli 2021 (AS 2021 360; BBl 2018 6427).
+[^128]: Eingefügt durch Anhang Ziff. II 5 des BB vom 25. Sept. 2020 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats zur Verhütung des Terrorismus mit dem dazugehörigen Zusatzprotokoll sowie über die Verstärkung des strafrechtlichen Instrumentariums gegen Terrorismus und organisierte Kriminalität, in Kraft seit 1. Juli 2021 (AS 2021 360; BBl 2018 6427).
+[^129]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997 114; BBl 1995 III 1).
+[^130]: Fassung gemäss Anhang Ziff. 30 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+[^131]: Aufgehoben durch Anhang Ziff. 30 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+[^132]: Aufgehoben durch Anhang Ziff. 30 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+[^133]: Fassung gemäss Anhang Ziff. 30 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+[^134]: Fassung gemäss Anhang Ziff. 30 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+[^135]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997 114; BBl 1995 III 1).
+[^136]: SR 311.0
+[^137]: Fassung gemäss Anhang Ziff. 30 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+[^138]: Aufgehoben durch Ziff. I des BG vom 4. Okt. 1996, mit Wirkung seit 1. Febr. 1997 (AS 1997 114; BBl 1995 III 1).
+[^139]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997 114; BBl 1995 III 1).
+[^140]: Fassung gemäss Anhang 1 Ziff. II 13 der Strafprozessordnung vom 5. Okt. 2007, in Kraft seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^141]: SR 312.0
+[^142]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997 114; BBl 1995 III 1).
+[^143]: Das Ruhen der Verjährung ist mit Art. 97 ff. StGB (SR 311.0) aufgehoben und wird bei der Vollstreckungsverjährung durch eine Verlängerung der ordentlichen Frist ersetzt (AS 2006 3459; BBl 1999 1979).
+[^144]: SR 312.4
+[^145]: Fassung gemäss Anhang Ziff. 2 des BG vom 19. März 2004 über die Teilung eingezogener Vermögenswerte, in Kraft seit 1. Aug. 2004 (AS 2004 3503; BBl 2002 441).
+[^146]: Aufgehoben durch Ziff. I des BG vom 4. Okt. 1996, mit Wirkung seit 1. Febr. 1997 (AS 1997 114; BBl 1995 III 1).
+[^147]: Die Fassung von Art. 97 ff. StGB (SR 311.0) enthält ein neues Verjährungssystem (AS 2006 3459; BBl 1999 1979).
+[^148]: Eingefügt durch Art. 2 des BB vom 19. Dez. 2003, in Kraft seit 1. Okt. 2004 (AS 2004 4161; BBl 2002 4340).
+[^149]: Fassung gemäss Anhang 1 Ziff. II 13 der Strafprozessordnung vom 5. Okt. 2007, in Kraft seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^150]: SR 312.0
 [^151]: [BS 3 509]
-[^152]: SR 311.0. Entspricht heute Art. 101 StGB (AS 2006 3459).
-[^153]: SR 321.0. Entspricht heute Art. 59 MStG (AS 2006 3389).
-[^154]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997 114; BBl 1995 III 1).
-[^155]: Eingefügt durch Anhang Ziff. 30 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-[^156]: BRB vom 24. Febr. 1982
+[^152]: Die Änderungen können unter AS 1982 846 konsultiert werden.
+[^153]: [BS 3 509]
+[^154]: SR 311.0. Entspricht heute Art. 101 StGB (AS 2006 3459).
+[^155]: SR 321.0. Entspricht heute Art. 59 MStG (AS 2006 3389).
+[^156]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997 114; BBl 1995 III 1).
+[^157]: Eingefügt durch Anhang Ziff. 30 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+[^158]: BRB vom 24. Febr. 1982

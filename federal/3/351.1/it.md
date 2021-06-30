@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1982/846_846_846"
 title: "Legge federale del 20 marzo 1981 sull'assistenza internazionale in materia penale (Assistenza in materia penale, AIMP)"
 short: "AIMP"
 lang: "it"
-version: "2021-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/846_846_846/20210601/it/xml/fedlex-data-admin-ch-eli-cc-1982-846_846_846-20210601-it-xml-1.xml"
+version: "2021-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/846_846_846/20210701/it/xml/fedlex-data-admin-ch-eli-cc-1982-846_846_846-20210701-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sull’assistenza internazionale in materia penale
 
 (Assistenza in materia penale, AIMP)
 
-del 20 marzo 1981 (Stato 1° giugno 2021)
+del 20 marzo 1981 (Stato 1° luglio 2021)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -1151,9 +1151,117 @@ I diritti giusta il capoverso 1 possono essere limitati soltanto nei seguenti ca
 
 L’autorità d’esecuzione, qualora ritenga ultimato il disbrigo parziale o totale della domanda, emana una decisione motivata concernente la concessione e la portata dell’assistenza giudiziaria.
 
-### Sezione 3:[^126] Ricorso
+###### Art. 80d<sup>bis</sup>[^126] Trasmissione anticipata di informazioni e mezzi di prova
 
-###### Art. 80e[^127] Ricorso contro le decisioni dell’autorità d’esecuzione
+<sup>1</sup>
+
+Prima di emanare la decisione di chiusura, la competente autorità cantonale o federale può disporre eccezionalmente la trasmissione anticipata di informazioni o mezzi di prova raccolti:
+
+- a. se senza questa misura di assistenza giudiziaria le indagini all’estero in casi di criminalità organizzata o terrorismo risulterebbero eccessivamente difficili, in particolare per il rischio di collusione o perché la natura confidenziale del procedimento deve essere tutelata; o
+- b. per evitare un pericolo serio e immediato, in particolare la commissione di un atto terroristico.
+
+<sup>2</sup> Le informazioni o i mezzi di prova devono essere in relazione con la prevenzione o il perseguimento di un reato che può dar luogo a estradizione.
+
+<sup>3</sup> La trasmissione anticipata può essere spontanea o su domanda. Se è spontanea, l’autorità federale o cantonale competente trasmette soltanto i dati non personali necessari alla valutazione della situazione, fino a quando non avrà ottenuto le garanzie di cui al capoverso 4.
+
+<sup>4</sup>
+
+La trasmissione anticipata presuppone che l’autorità richiedente si impegni previamente a:
+
+- a. utilizzare le informazioni o i mezzi di prova soltanto per fini investigativi, ma in nessun caso per chiedere, motivare o pronunciare una decisione finale;
+- b. informare la competente autorità cantonale o federale, non appena lo permette il procedimento all’estero, che la trasmissione anticipata può essere resa nota all’interessato secondo l’articolo 80*m*, affinché possa prendere posizione prima che venga emanata la decisione di chiusura;
+- c. eliminare dagli atti del procedimento all’estero le informazioni o i mezzi di prova ottenuti mediante trasmissione anticipata, se l’assistenza giudiziaria è negata.
+
+<sup>5</sup> La comunicazione all’interessato è rimandata.
+
+<sup>6</sup> La decisione incidentale secondo il capoverso 1 è comunicata senza indugio all’Ufficio federale prima della trasmissione anticipata. Non è impugnabile a titolo indipendente.
+
+### Sezione 2a:[^127] Squadra investigativa comune
+
+###### Art. 80d<sup>ter</sup> Costituzione della squadra investigativa comune
+
+<sup>1</sup> L’autorità cantonale o federale di assistenza giudiziaria può costituire per uno scopo determinato, d’intesa con la competente autorità giudiziaria straniera, una squadra investigativa comune (SInC), incaricata di svolgere o sostenere lo svolgimento di un’istruzione penale in uno Stato parte alla SInC.
+
+<sup>2</sup> Una SInC può essere costituita in particolare nel quadro di un’istruzione penale difficile o complessa che riguarda uno o più altri Stati e richiede l’impiego di mezzi ingenti nonché un’azione coordinata e concertata.
+
+<sup>3</sup> Può essere costituita soltanto in presenza di una domanda di assistenza di un’autorità giudiziaria.
+
+<sup>4</sup> L’impiego della SInC è limitato nel tempo. Se necessario può essere prorogato.
+
+<sup>5</sup> L’autorità competente nomina il responsabile e i membri della SInC per il proprio Stato. Se necessario, la SInC può far capo a esperti e ausiliari.
+
+<sup>6</sup> L’atto di costituzione è comunicato all’Ufficio federale in forma scritta.
+
+###### Art. 80d<sup>quater</sup> Diritto applicabile
+
+L’attività della SInC è retta dal diritto dello Stato nel quale si svolge l’istruzione.
+
+###### Art. 80d<sup>quinquies</sup> Responsabilità
+
+Il rappresentante dell’autorità penale o dell’autorità preposta all’assistenza giudiziaria dello Stato nel quale si svolgono gli atti d’istruzione si assume la responsabilità per questi ultimi.
+
+###### Art. 80d<sup>sexies</sup> Responsabilità penale e civile
+
+Durante gli interventi sul territorio svizzero, il responsabile e i membri stranieri della SInC nonché gli esperti e gli ausiliari stranieri di cui all’articolo 80*d*<sup>ter</sup> capoverso 5 sono equiparati al responsabile e ai membri svizzeri della SInC per quanto concerne i reati commessi da loro o nei loro confronti. Sono loro equiparati anche per quanto concerne gli eventuali danni che causano durante il loro intervento.
+
+###### Art. 80d<sup>septies</sup> Accesso a documenti, informazioni e mezzi di prova
+
+<sup>1</sup>
+
+I responsabili e i membri della SInC hanno accesso:
+
+- a. ai documenti e alle informazioni in relazione con l’istruzione penale in questione;
+- b. ai mezzi di prova raccolti nel quadro dell’istruzione penale in questione.
+
+<sup>2</sup> Non hanno accesso a documenti, informazioni e mezzi di prova se così disposto da un responsabile della SInC, da un’autorità penale o da un’autorità preposta all’assistenza giudiziaria. Lo stesso vale nel caso in cui i documenti, le informazioni o i mezzi di prova sono stati raccolti prima della costituzione della SInC.
+
+<sup>3</sup> Gli esperti e gli ausiliari di cui all’articolo 80*d*<sup>ter</sup> capoverso 5 hanno accesso soltanto ai documenti, alle informazioni e ai mezzi di prova necessari all’adempimento dei loro compiti.
+
+###### Art. 80d<sup>octies</sup> Trasmissione anticipata
+
+La trasmissione anticipata di documenti, informazioni e mezzi di prova che si trovano sul territorio svizzero è retta dall’articolo 80*d*<sup>bis</sup>.
+
+###### Art. 80d<sup>novies</sup> Confidenzialità e protezione dei dati
+
+<sup>1</sup> La confidenzialità delle informazioni, compreso il segreto istruttorio, è garantita.
+
+<sup>2</sup> La protezione dei dati personali è retta dal diritto dello Stato nel quale si svolge l’atto d’istruzione.
+
+###### Art. 80d<sup>decies</sup> Contatti con i media
+
+L’autorità penale o l’autorità preposta all’assistenza giudiziaria svizzera e la sua omologa straniera si accordano previamente sul contenuto dei comunicati stampa che i competenti servizi delle autorità giudiziarie coinvolte intendono pubblicare.
+
+###### Art. 80d<sup>undecies</sup> Assunzione delle spese
+
+<sup>1</sup> Le spese per gli atti d’istruzione sono assunte dallo Stato nel quale si svolge il rispettivo atto.
+
+<sup>2</sup> Le spese per il soggiorno, l’alloggio e i viaggi dei responsabili e dei membri della SInC sono assunte dal rispettivo Stato di provenienza.
+
+<sup>3</sup> I locali e i mezzi tecnici necessari per svolgere gli atti d’istruzione, quali gli uffici, i mezzi di comunicazione o le attrezzature speciali, sono messi a disposizione dallo Stato nel quale si svolge il rispettivo atto.
+
+###### Art. 80d<sup>duodecies</sup> Atto di costituzione
+
+<sup>1</sup>
+
+L’atto di costituzione indica:
+
+- a. lo scopo della SInC;
+- b. i nomi dell’autorità penale o dell’autorità preposta all’assistenza giudiziaria svizzera ed estera;
+- c. i nomi e le funzioni del responsabile e degli altri membri della SInC di ciascuno Stato che partecipa alla SInC;
+- d. l’istruzione penale, compresi i fatti oggetto dell’istruzione penale e i reati perseguiti;
+- e. gli Stati sul cui territorio la SInC investiga secondo il relativo diritto nazionale;
+- f. la durata dell’impiego della SInC e la data del suo scioglimento;
+- g. i nomi di eventuali esperti e ausiliari che non sono membri della SInC, segnatamente coloro che provengono da altri servizi o unità amministrative degli Stati partecipanti e i nomi di eventuali esperti e ausiliari di Eurojust ed Europol;
+- h. la prassi nei contatti con i media;
+- i. l’assunzione delle spese per l’istruzione penale e per gli atti d’istruzione;
+- j. l’assunzione delle spese per il soggiorno, l’alloggio e i viaggi dei responsabili, degli altri membri della SInC nonché degli esperti e ausiliari;
+- k. i mezzi tecnici necessari per svolgere gli interventi.
+
+<sup>2</sup> Se le indagini lo richiedono, l’atto di costituzione può essere adeguato. È possibile, in particolare, aggiungere membri alla SInC o prorogare la durata del suo impiego.
+
+### Sezione 3:[^128] Ricorso
+
+###### Art. 80e[^129] Ricorso contro le decisioni dell’autorità d’esecuzione
 
 <sup>1</sup> La decisione dell’autorità cantonale o federale d’esecuzione relativa alla chiusura della procedura d’assistenza giudiziaria può essere impugnata, congiuntamente alle decisioni incidentali anteriori, con ricorso alla Corte dei reclami penali del Tribunale penale federale.
 
@@ -1166,7 +1274,7 @@ Le decisioni incidentali anteriori alla decisione di chiusura possono essere imp
 
 <sup>3</sup> Si applica per analogia l’articolo 80*l*capoversi 2 e 3.
 
-###### Art. 80f e 80g[^128]
+###### Art. 80f e 80g[^130]
 
 ###### Art. 80h Diritto di ricorrere
 
@@ -1184,7 +1292,7 @@ Il ricorrente può far valere:
 - a. la violazione del diritto federale, compreso l’eccesso o l’abuso del potere di apprezzamento;
 - b. l’applicazione inammissibile o manifestamente inesatta del diritto straniero nei casi di cui all’articolo 65.
 
-<sup>2</sup> …[^129]
+<sup>2</sup> …[^131]
 
 ###### Art. 80k Termine di ricorso
 
@@ -1192,13 +1300,13 @@ Il termine di ricorso contro la decisione finale è di trenta giorni o, se si tr
 
 ###### Art. 80l Effetto sospensivo
 
-<sup>1</sup> Hanno effetto sospensivo soltanto i ricorsi contro la decisione finale o contro qualsiasi altra decisione che autorizza la trasmissione all’estero di informazioni inerenti alla sfera segreta personale o la consegna di oggetti o di beni.[^130]
+<sup>1</sup> Hanno effetto sospensivo soltanto i ricorsi contro la decisione finale o contro qualsiasi altra decisione che autorizza la trasmissione all’estero di informazioni inerenti alla sfera segreta personale o la consegna di oggetti o di beni.[^132]
 
 <sup>2</sup> Ogni decisione incidentale anteriore alla decisione finale è immediatamente esecutiva.
 
-<sup>3</sup> La Corte dei reclami penali del Tribunale penale federale può accordare l’effetto sospensivo al ricorso contro una decisione incidentale secondo il capoverso 2 se l’avente diritto rende verosimile che essa gli arreca un pregiudizio immediato e irreparabile ai sensi dell’articolo 80*e*capoverso 2.[^131]
+<sup>3</sup> La Corte dei reclami penali del Tribunale penale federale può accordare l’effetto sospensivo al ricorso contro una decisione incidentale secondo il capoverso 2 se l’avente diritto rende verosimile che essa gli arreca un pregiudizio immediato e irreparabile ai sensi dell’articolo 80*e*capoverso 2.[^133]
 
-### Sezione 4:[^132] Disposizioni speciali
+### Sezione 4:[^134] Disposizioni speciali
 
 ###### Art. 80m Notificazione di decisioni
 
@@ -1213,7 +1321,7 @@ L’autorità d’esecuzione e l’autorità di ricorso notificano le loro decis
 
 ###### Art. 80n Diritto d’informazione
 
-<sup>1</sup> Il detentore di documenti ha il diritto d’informare il suo mandante dell’esistenza di una domanda e di tutti i fatti a essa connessi, se l’autorità competente non l’ha esplicitamente vietato, a titolo eccezionale, comminandogli le sanzioni penali di cui all’articolo 292 del Codice penale[^133].
+<sup>1</sup> Il detentore di documenti ha il diritto d’informare il suo mandante dell’esistenza di una domanda e di tutti i fatti a essa connessi, se l’autorità competente non l’ha esplicitamente vietato, a titolo eccezionale, comminandogli le sanzioni penali di cui all’articolo 292 del Codice penale[^135].
 
 <sup>2</sup> Se entra nel merito di un procedimento pendente, l’avente diritto non può più impugnare le precedenti decisioni finali passate in giudicato.
 
@@ -1233,7 +1341,7 @@ L’autorità d’esecuzione e l’autorità di ricorso notificano le loro decis
 
 <sup>3</sup> L’Ufficio federale esamina se la risposta dello Stato richiedente soddisfa gli oneri richiesti.
 
-<sup>4</sup> La decisione dell’Ufficio federale può essere impugnata entro dieci giorni dalla sua comunicazione scritta con ricorso alla Corte dei reclami penali del Tribunale penale federale. La decisione della Corte dei reclami penali è definitiva.[^134]
+<sup>4</sup> La decisione dell’Ufficio federale può essere impugnata entro dieci giorni dalla sua comunicazione scritta con ricorso alla Corte dei reclami penali del Tribunale penale federale. La decisione della Corte dei reclami penali è definitiva.[^136]
 
 ###### Art. 80q Spese
 
@@ -1242,7 +1350,7 @@ Allo Stato richiedente sono accollate le spese per:
 - a. i periti;
 - b. la consegna di oggetti e di beni a scopo di restituzione agli aventi diritto.
 
-###### Art. 81 a 84[^135]
+###### Art. 81 a 84[^137]
 
 # Parte quarta: Perseguimento penale in via sostitutiva
 
@@ -1262,7 +1370,7 @@ A domanda e in sostituzione dello Stato in cui il reato è stato commesso la Svi
 
 <sup>2</sup> Il perseguimento penale di uno straniero dimorante abitualmente in Svizzera può essere assunto anche se l’estradizione non si giustifica e l’assunzione del perseguimento sembra opportuna riguardo alle condizioni personali e al reinserimento sociale di costui.
 
-<sup>3</sup> Queste disposizioni non sono applicabili se, in base a un’altra prescrizione, il reato sottostà alla giurisdizione svizzera.[^136]
+<sup>3</sup> Queste disposizioni non sono applicabili se, in base a un’altra prescrizione, il reato sottostà alla giurisdizione svizzera.[^138]
 
 ###### Art. 86 Diritto applicabile
 
@@ -1272,9 +1380,9 @@ A domanda e in sostituzione dello Stato in cui il reato è stato commesso la Svi
 
 <sup>3</sup> Il procedimento contumaciale è inammissibile.
 
-###### Art. 87[^137] Foro
+###### Art. 87[^139] Foro
 
-Se non già altrimenti costituito, il foro svizzero è stabilito giusta l’articolo 32 CPP[^138].
+Se non già altrimenti costituito, il foro svizzero è stabilito giusta l’articolo 32 CPP[^140].
 
 ### Sezione 2: Delega all’estero
 
@@ -1294,7 +1402,7 @@ Se uno Stato estero assume il perseguimento penale, le autorità svizzere non po
 - a. fintanto che lo Stato richiesto non abbia comunicato di non essere in grado di portare a termine il procedimento, o
 - b. se, in base a una decisione presa in questo Stato, sono adempiute le condizioni di cui all’articolo 5 lettera a o b.
 
-<sup>2</sup> La prescrizione secondo il diritto svizzero è sospesa per tutta la durata del procedimento nello Stato richiesto, inclusa l’esecuzione penale.[^139]
+<sup>2</sup> La prescrizione secondo il diritto svizzero è sospesa per tutta la durata del procedimento nello Stato richiesto, inclusa l’esecuzione penale.[^141]
 
 <sup>3</sup> Se la persona perseguita gli è stata estradata per altri fatti, lo Stato richiesto, nella misura in cui dà seguito alla domanda di perseguimento penale, non è tenuto ad osservare le condizioni d’estradizione giusta l’articolo 38.
 
@@ -1322,7 +1430,7 @@ Nel procedimento penale, gli atti d’istruzione eseguiti dalle autorità dello 
 
 <sup>1</sup> Le spese procedurali stabilite dallo Stato richiedente sono aggiunte a quelle del procedimento in Svizzera e riscosse. Esse non sono rimborsate allo Stato richiedente.
 
-<sup>2</sup> I Cantoni dispongono circa il ricavo delle multe e, fatta salva l’applicazione della legge federale del 19 marzo 2004[^140] sulla ripartizione dei valori patrimoniali confiscati, circa gli oggetti confiscati.[^141]
+<sup>2</sup> I Cantoni dispongono circa il ricavo delle multe e, fatta salva l’applicazione della legge federale del 19 marzo 2004[^142] sulla ripartizione dei valori patrimoniali confiscati, circa gli oggetti confiscati.[^143]
 
 <sup>3</sup> Lo Stato richiesto, se assume il perseguimento, è informato delle spese procedurali occorse in Svizzera fino a tale momento. Queste spese non sono ripetute.
 
@@ -1344,7 +1452,7 @@ Le decisioni penali definitive e esecutive di uno Stato estero possono a sua dom
 
 <sup>2</sup> Le sanzioni inflitte all’estero vengono eseguite in quanto non eccedano il massimo previsto dal diritto svizzero per un reato dello stesso genere. Le sanzioni che non raggiungono il minimo previsto dal diritto svizzero possono essere eseguite.
 
-<sup>3</sup> …[^142]
+<sup>3</sup> …[^144]
 
 <sup>4</sup> Se lo Stato richiedente concede la reciprocità, le multe, come anche le spese dei procedimenti di cui all’articolo 63, possono essere riscosse anche se il condannato dimora abitualmente all’estero, purché disponga di beni in Svizzera.
 
@@ -1354,7 +1462,7 @@ Le decisioni penali definitive e esecutive di uno Stato estero possono a sua dom
 
 La dichiarazione di esecutività (exequatur) è inammissibile se:
 
-- a.[^143] la condanna è stata pronunciata in un momento in cui, applicando il diritto svizzero, l’azione penale sarebbe già caduta in prescrizione assoluta;
+- a.[^145] la condanna è stata pronunciata in un momento in cui, applicando il diritto svizzero, l’azione penale sarebbe già caduta in prescrizione assoluta;
 - b. la sanzione sarebbe prescritta secondo il diritto svizzero qualora un’autorità svizzera l’avesse pronunciata nello stesso momento; o
 - c. il fatto sottostà parimente alla giurisdizione svizzera e, secondo il diritto svizzero, per altri motivi non potrebbe essere inflitta una sanzione.
 
@@ -1399,7 +1507,7 @@ Si può chiedere a uno Stato estero di assumere l’esecuzione di una decisione 
 
 <sup>1</sup> Il condannato incarcerato in Svizzera può essere consegnato per l’esecuzione secondo l’articolo 100 soltanto se vi acconsente e se vi è motivo di credere che lo Stato richiesto osserverà le condizioni stabilite dall’Ufficio federale.
 
-<sup>2</sup> Se un accordo internazionale ratificato dalla Svizzera lo prevede, il condannato può essere consegnato senza il suo consenso. In questo caso, le condizioni e gli effetti della consegna sono retti esclusivamente dall’accordo.[^144]
+<sup>2</sup> Se un accordo internazionale ratificato dalla Svizzera lo prevede, il condannato può essere consegnato senza il suo consenso. In questo caso, le condizioni e gli effetti della consegna sono retti esclusivamente dall’accordo.[^146]
 
 ###### Art. 102 Effetti della delega
 
@@ -1429,9 +1537,9 @@ Oltre ai documenti di cui all’articolo 28 capoverso 3, alla domanda devono ess
 
 ### Sezione 2: Procedura d’exequatur
 
-###### Art. 105[^145] Giudice competente
+###### Art. 105[^147] Giudice competente
 
-Il giudice competente secondo l’articolo 32 CPP[^146] informa il condannato sulla procedura, lo sente sull’affare in presenza del patrocinatore e decide dell’esecuzione.
+Il giudice competente secondo l’articolo 32 CPP[^148] informa il condannato sulla procedura, lo sente sull’affare in presenza del patrocinatore e decide dell’esecuzione.
 
 ###### Art. 106 Dichiarazione di esecutività
 
@@ -1459,23 +1567,23 @@ Oltre a quelle per l’esecuzione della sanzione sono spese a tenore dell’arti
 
 ###### Art. 109 Abrogazione e modifica del diritto in vigore
 
-<sup>1</sup> La legge federale del 22 gennaio 1892[^147] sull’estradizione agli Stati stranieri è abrogata.
+<sup>1</sup> La legge federale del 22 gennaio 1892[^149] sull’estradizione agli Stati stranieri è abrogata.
 
-<sup>2</sup> e<sup>3</sup> …[^148]
+<sup>2</sup> e<sup>3</sup> …[^150]
 
 ###### Art. 110 Disposizioni transitorie
 
-<sup>1</sup> I procedimenti d’estradizione pendenti al momento dell’entrata in vigore della presente legge sono ultimati secondo le disposizioni procedurali della legge federale del 22 gennaio 1892[^149] sull’estradizione agli Stati stranieri.
+<sup>1</sup> I procedimenti d’estradizione pendenti al momento dell’entrata in vigore della presente legge sono ultimati secondo le disposizioni procedurali della legge federale del 22 gennaio 1892[^151] sull’estradizione agli Stati stranieri.
 
 <sup>2</sup> Il perseguimento penale e l’esecuzione di decisioni penali giusta le parti quarta e quinta possono essere assunti soltanto se il reato cui si riferisce la domanda è stato commesso dopo l’entrata in vigore della presente legge.
 
-<sup>3</sup> Il Consiglio federale può dar seguito a una domanda di estradizione o d’altra assistenza a cagione di reati imprescrittibili giusta gli articoli 75<sup>bis</sup>del Codice penale svizzero[^150] o 56<sup>bis</sup> del Codice penale militare[^151] anche se l’azione penale o la pena erano già prescritte all’entrata in vigore di queste disposizioni.[^152]
+<sup>3</sup> Il Consiglio federale può dar seguito a una domanda di estradizione o d’altra assistenza a cagione di reati imprescrittibili giusta gli articoli 75<sup>bis</sup>del Codice penale svizzero[^152] o 56<sup>bis</sup> del Codice penale militare[^153] anche se l’azione penale o la pena erano già prescritte all’entrata in vigore di queste disposizioni.[^154]
 
-###### Art. 110a[^153] Disposizione transitoria relativa alla modifica del 4 ottobre 1996
+###### Art. 110a[^155] Disposizione transitoria relativa alla modifica del 4 ottobre 1996
 
 Le disposizioni della presente legge nel tenore modificato il 4 ottobre 1996 si applicano a tutte le procedure pendenti al momento dell’entrata in vigore.
 
-###### Art. 110b[^154] Disposizione transitoria relativa alla modifica del 17 giugno 2005
+###### Art. 110b[^156] Disposizione transitoria relativa alla modifica del 17 giugno 2005
 
 Alle procedure di ricorso contro le decisioni di prima istanza emanate prima dell’entrata in vigore della modifica della presente legge del 17 giugno 2005 si applica il diritto anteriore.
 
@@ -1491,7 +1599,7 @@ Alle procedure di ricorso contro le decisioni di prima istanza emanate prima del
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 1983[^155]
+Data dell’entrata in vigore: 1° gennaio 1983[^157]
 
 [^1]: RS 101
 [^2]: Nuovo testo giusta il n. I della LF del 18 dic. 2020, in vigore dal 1° giu. 2021 (RU 2021 233; FF 2019 6095).
@@ -1618,33 +1726,35 @@ Data dell’entrata in vigore: 1° gennaio 1983[^155]
 [^123]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
 [^124]: RS 312.0
 [^125]: Nuovo testo del per. giusta l’all. n. II 13 del Codice di procedura penale del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
-[^126]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
-[^127]: Nuovo testo giusta l’all. n. 30 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-[^128]: Abrogati dall’all. n. 30 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-[^129]: Abrogato dall’all. n. 30 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-[^130]: Nuovo testo giusta l’all. n. 30 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-[^131]: Nuovo testo giusta l’all. n. 30 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-[^132]: Introdotta dal n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
-[^133]: RS 311.0
-[^134]: Nuovo testo giusta l’all. n. 30 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-[^135]: Abrogati dal n. I della LF del 4 ott. 1996, con effetto dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
-[^136]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
-[^137]: Nuovo testo giusta l’all. n. II 13 del Codice di procedura penale del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
-[^138]: RS 312.0
-[^139]: La sospensione della prescrizione è abrogata dagli art. 97 seg. CP (RS 311.0) e sostituita in caso di prescrizione della pena da una prolungazione del termine ordinario (RU 2006 3459; FF 1999 1669).
-[^140]: RS 312.4
-[^141]: Nuovo testo giusta l’all. n. 2 della LF del 19 mar. 2004 sulla ripartizione dei valori patrimoniali confiscati, in vigore dal 1° ago. 2004 (RU 2004 3503; FF 2002 389).
-[^142]: Abrogato dal n. I della LF del 4 ott. 1996, con effetto dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
-[^143]: In merito alla prescrizione cfr. ora gli art. 97 segg. CP (RS 311.0; RU 2006 3459; FF 1999 1669).
-[^144]: Introdotto dall’art. 2 del DF del 19 dic. 2003, in vigore dal 1° ott. 2004 (RU 2004 4161; FF 2002 3864).
-[^145]: Nuovo testo giusta l’all. n. II 13 del Codice di procedura penale del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
-[^146]: RS 312.0
-[^147]: [CS 3 481]
-[^148]: Le mod. possono essere consultate alla RU 1982 846.
+[^126]: Introdotto dall’all. n. II 5 del DF del 25 set. 2020 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa per la prevenzione del terrorismo e il relativo Protocollo addizionale e potenzia il dispositivo penale contro il terrorismo e la criminalità organizzata, in vigore dal 1° lug. 2021 (RU 2021 360; FF 2018 5439).
+[^127]: Introdotta dall’all. n. II 5 del DF del 25 set. 2020 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa per la prevenzione del terrorismo e il relativo Protocollo addizionale e potenzia il dispositivo penale contro il terrorismo e la criminalità organizzata, in vigore dal 1° lug. 2021 (RU 2021 360; FF 2018 5439).
+[^128]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
+[^129]: Nuovo testo giusta l’all. n. 30 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+[^130]: Abrogati dall’all. n. 30 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+[^131]: Abrogato dall’all. n. 30 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+[^132]: Nuovo testo giusta l’all. n. 30 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+[^133]: Nuovo testo giusta l’all. n. 30 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+[^134]: Introdotta dal n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
+[^135]: RS 311.0
+[^136]: Nuovo testo giusta l’all. n. 30 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+[^137]: Abrogati dal n. I della LF del 4 ott. 1996, con effetto dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
+[^138]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
+[^139]: Nuovo testo giusta l’all. n. II 13 del Codice di procedura penale del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
+[^140]: RS 312.0
+[^141]: La sospensione della prescrizione è abrogata dagli art. 97 seg. CP (RS 311.0) e sostituita in caso di prescrizione della pena da una prolungazione del termine ordinario (RU 2006 3459; FF 1999 1669).
+[^142]: RS 312.4
+[^143]: Nuovo testo giusta l’all. n. 2 della LF del 19 mar. 2004 sulla ripartizione dei valori patrimoniali confiscati, in vigore dal 1° ago. 2004 (RU 2004 3503; FF 2002 389).
+[^144]: Abrogato dal n. I della LF del 4 ott. 1996, con effetto dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
+[^145]: In merito alla prescrizione cfr. ora gli art. 97 segg. CP (RS 311.0; RU 2006 3459; FF 1999 1669).
+[^146]: Introdotto dall’art. 2 del DF del 19 dic. 2003, in vigore dal 1° ott. 2004 (RU 2004 4161; FF 2002 3864).
+[^147]: Nuovo testo giusta l’all. n. II 13 del Codice di procedura penale del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
+[^148]: RS 312.0
 [^149]: [CS 3 481]
-[^150]: RS 311.0. Corrisponde attualmente all’art. 101 CP (RU 2006 3459).
-[^151]: RS 321.0. Corrisponde attualmente all’art. 59 CPM (RU 2006 3389).
-[^152]: Corrisponde ora all’art. 101 CP (RS 311.0; RU 2006 3459).
-[^153]: Introdotto dal n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997(RU 1997 114; FF 1995 III 1).
-[^154]: Introdotto dall’all. n. 30 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-[^155]: DCF del 24 feb. 1982.
+[^150]: Le mod. possono essere consultate alla RU 1982 846.
+[^151]: [CS 3 481]
+[^152]: RS 311.0. Corrisponde attualmente all’art. 101 CP (RU 2006 3459).
+[^153]: RS 321.0. Corrisponde attualmente all’art. 59 CPM (RU 2006 3389).
+[^154]: Corrisponde ora all’art. 101 CP (RS 311.0; RU 2006 3459).
+[^155]: Introdotto dal n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997(RU 1997 114; FF 1995 III 1).
+[^156]: Introdotto dall’all. n. 30 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+[^157]: DCF del 24 feb. 1982.
