@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "550.1"
 title: "Polizeigesetz"
 lang: "de"
-version: "2020-06-01"
-source: "https://www.lexfind.ch/tolv/188475/de"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/207303/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23646"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ c. Abwehr von unmittelbar drohenden Gefahren für Menschen,
 Tiere, Umwelt und Gegenstände sowie zur Beseitigung entsprechender Störungen.
 3 Stellt sie dabei strafbare Handlungen fest, ermittelt sie nach
 Art. 306 f. StPO13.18
-1. 7. 20 - 109
+1. 7. 21 - 113
 
 1
 
@@ -140,7 +140,7 @@ a. die Gefahr nur durch sofortigen Einsatz unmittelbaren Zwangs
 abgewendet werden kann oder
 b. es offensichtlich ist, dass der Einsatz unmittelbaren Zwangs bevorsteht.
 
-1. 7. 20 - 109
+1. 7. 21 - 113
 
 3
 
@@ -226,7 +226,7 @@ erheblichen Schwierigkeiten vorgenommen werden können oder wenn
 zweifelhaft ist, ob die Angaben richtig oder die Ausweis- und Bewilligungspapiere echt sind.
 4 Die Beherbergungsbetriebe führen eine Gästekontrolle und stellen Meldescheine aus. Diese sind der Polizei zum Zweck der Identitätsfeststellung zur Verfügung zu stellen.21
 
-1. 7. 20 - 109
+1. 7. 21 - 113
 
 5
 
@@ -315,7 +315,7 @@ behörde (KESB) angeordneten Aufsicht entzieht,
 Personen
 b. an Orten aufhält, wo ihr eine Gefahr für ihre körperliche, sexuelle
 oder psychische Integrität droht.
-1. 7. 20 - 109
+1. 7. 21 - 113
 
 7
 
@@ -406,7 +406,7 @@ und der Abschluss von Scheingeschäften und Testkäufen.
 Legende ausstatten. Herstellung, Veränderung und Gebrauch von amtlichen Dokumenten wie Pässe, Identitätskarten und Führerausweise
 bedürfen der Genehmigung durch das Zwangsmassnahmengericht.
 
-1. 7. 20 - 109
+1. 7. 21 - 113
 
 9
 
@@ -492,7 +492,7 @@ vorgenommen, es sei denn, die Massnahme ertrage keinen Aufschub.
 3 Für weitergehende körperliche Untersuchungen beauftragt die
 Polizei eine Ärztin oder einen Arzt oder anderes medizinisches Fachpersonal.
 
-1. 7. 20 - 109
+1. 7. 21 - 113
 
 11
 
@@ -579,7 +579,7 @@ Kostenersatz
 In dringenden Fällen kann von der Androhung abgesehen werden.
 2 Die Rückgabe kann von der Zahlung der Kosten abhängig gemacht werden.
 
-1. 7. 20 - 109
+1. 7. 21 - 113
 
 13
 
@@ -661,7 +661,7 @@ Hilfskräfte eine persönliche Haftung zur Folge, so werden sie gemäss
 § 28 des Haftungsgesetzes vom 14. September 19694 wie bei Einsätzen
 im Kanton Zürich schadlos gehalten.
 
-1. 7. 20 - 109
+1. 7. 21 - 113
 
 15
 
@@ -683,8 +683,12 @@ vom 12. Februar 2007 (IDG)5.
 
 Information
 
-§ 51 a.18 Die Polizei ist befugt, im öffentlichen Interesse und im
+§ 51 a.18 1 Die Polizei ist befugt, im öffentlichen Interesse und im
 Rahmen ihrer Zuständigkeit die Bevölkerung und Betroffene zu informieren, sofern keine überwiegenden schützenswerten Interessen Privater oder des Gemeinwesens entgegenstehen.
+2 Informiert sie die Bevölkerung, gibt sie das Alter, das Geschlecht
+und die Staatsangehörigkeit der Täterinnen und Täter, Tatverdächtigen
+und Opfer bekannt, sofern keine Gründe des Persönlichkeitsschutzes
+dagegen sprechen oder die Gefahr besteht, dass die Personen identifiziert werden können.29
 
 Datenbearbeitung
 
@@ -701,18 +705,16 @@ bekannt geben.28
 5 Öffentliche Organe geben der Polizei Personendaten, einschliesslich besonderer Personendaten, im Rahmen ihrer Verpflichtungen zur
 Leistung von Amts- und Rechtshilfe sowie überdies unter den Voraussetzungen von §§ 16 und 17 IDG bekannt.
 
-Schutz von
-Audio- und
-Bildmaterial
-
-§ 52 a.18 Ergreift die Polizei technische Überwachungsmassnahmen, trifft sie Vorkehrungen im Sinne von § 7 IDG, um die missbräuchliche Verwendung von Audio- und Bildmaterial auszuschliessen.
-
 16
 
 Polizeigesetz (PolG)
 
 550.1
 
+§ 52 a.18 Ergreift die Polizei technische Überwachungsmassnah- Schutz von
+men, trifft sie Vorkehrungen im Sinne von § 7 IDG, um die missbräuch- Audio- und
+Bildmaterial
+liche Verwendung von Audio- und Bildmaterial auszuschliessen.
 § 53. 1 Aufzeichnungen von Telefongesprächen mit Einsatzzent- Löschen von
 ralen der Polizei werden spätestens nach einem Jahr gelöscht, wenn sie Aufzeichnungen
 nicht zur Beweisführung oder zum Zweck der Personennachforschung
@@ -741,17 +743,18 @@ vom Regierungsrat festgesetzten Aufbewahrungsvorschriften.
 § 54 a.18 1 Die Strafbehörden teilen der Polizei zur Nachführung Nachführung
 der polizeilichen Datenbearbeitungssysteme Freisprüche sowie Ein- von Datenstellungen und Nichtanhandnahmen von Strafverfahren innert 14 Tagen systemen
 seit Eintritt der Rechtskraft mit.
-2 Die oder der Beauftragte für den Datenschutz überwacht die Aktualität und die Nachführung der in den Datenbearbeitungssystemen
-gespeicherten Daten in der Regel alle zwei Jahre und aus besonderem
-Anlass.
 
-1. 7. 20 - 109
+1. 7. 21 - 113
 
 17
 
 550.1
 
 Polizeigesetz (PolG)
+
+2 Die oder der Beauftragte für den Datenschutz überwacht die Aktualität und die Nachführung der in den Datenbearbeitungssystemen
+gespeicherten Daten in der Regel alle zwei Jahre und aus besonderem
+Anlass.
 
 ViCLASDatenbank
 
@@ -790,17 +793,15 @@ Schaden entsteht, leistet der Staat nach Billigkeit Ersatz.
 2 Der Staat leistet keinen Ersatz, wenn die geschädigte Person die
 polizeiliche Tätigkeit verursacht hat oder wenn sie ein grobes Verschulden an der Entstehung des Schadens trifft.
 
-Schadenersatz
-bei Hilfeleistungen Privater
-
-§ 57. Wenn Private der Polizei bei der Ausübung einer dienstlichen Verrichtung Hilfe leisten und dabei Schaden erleiden oder
-verursachen, leistet der Staat nach Billigkeit Ersatz.
-
 18
 
 Polizeigesetz (PolG)
 
 550.1
+
+§ 57. Wenn Private der Polizei bei der Ausübung einer dienst- Schadenersatz
+lichen Verrichtung Hilfe leisten und dabei Schaden erleiden oder bei Hilfeleistungen Privater
+verursachen, leistet der Staat nach Billigkeit Ersatz.
 
 B. Kostenersatz
 § 58. 1 Die Polizei kann Kostenersatz verlangen
@@ -830,12 +831,8 @@ a. Türsteherdiensten,
 b. Bewachungs- und Überwachungsdiensten,
 c. Schutzdiensten für Personen und Güter mit erhöhter Gefährdung,
 d. Sicherheitstransporten von Personen, Gütern und Wertsachen.
-2 Nicht darunter fallen Kontroll-, Aufsichts- und Verkehrsdienste
-von untergeordneter Bedeutung, namentlich Ticketkontrollen, Kassadienste, Besucherleitdienste und Besucherbetreuungsdienste.
-§ 59 b.26 1 Natürliche und juristische Personen, die gewerbsmässig BewilligungsSicherheitsdienstleistungen erbringen (Sicherheitsunternehmen), benö- pflicht
-tigen eine Betriebsbewilligung des Kantons.
 
-1. 7. 20 - 109
+1. 7. 21 - 113
 
 19
 
@@ -843,6 +840,13 @@ tigen eine Betriebsbewilligung des Kantons.
 
 Polizeigesetz (PolG)
 
+2 Nicht darunter fallen Kontroll-, Aufsichts- und Verkehrsdienste
+von untergeordneter Bedeutung, namentlich Ticketkontrollen, Kassadienste, Besucherleitdienste und Besucherbetreuungsdienste.
+
+Bewilligungspflicht
+
+§ 59 b.26 1 Natürliche und juristische Personen, die gewerbsmässig
+Sicherheitsdienstleistungen erbringen (Sicherheitsunternehmen), benötigen eine Betriebsbewilligung des Kantons.
 2 Sicherheitsunternehmen, die über eine Bewilligung eines anderen
 Kantons verfügen, sind von der Bewilligungspflicht ausgenommen.
 
@@ -876,19 +880,15 @@ b. Sie sind handlungsfähig.
 c. Es erscheint keine Verurteilung wegen eines Verbrechens oder
 Vergehens in ihrem Strafregisterauszug für Privatpersonen.
 
-Aus- und
-Weiterbildung
-
-§ 59 e.22 Die Sicherheitsunternehmen stellen sicher, dass die für
-sie tätigen Personen, die Sicherheitsdienstleistungen erbringen, über
-eine den Aufgaben entsprechende praktische und theoretische Ausbildung verfügen und sich regelmässig weiterbilden.
-
 20
 
 Polizeigesetz (PolG)
 
 550.1
 
+§ 59 e.22 Die Sicherheitsunternehmen stellen sicher, dass die für Aus- und
+sie tätigen Personen, die Sicherheitsdienstleistungen erbringen, über Weiterbildung
+eine den Aufgaben entsprechende praktische und theoretische Ausbildung verfügen und sich regelmässig weiterbilden.
 § 59 f.22 Sicherheitsunternehmen und ihre Angestellten sind ver- Verhaltenspflichten der
 pflichtet,
 Sicherheitsa. der Polizei Auskunft über getroffene und geplante Massnahmen zu unternehmen
@@ -922,19 +922,20 @@ behörde
 mit den erteilten Bewilligungen wird veröffentlicht.
 3 Sie kann den Sicherheitsunternehmen auf Ersuchen Auskunft erteilen, ob über die Person, die das Unternehmen anzustellen gedenkt,
 ein Berufsverbot verfügt wurde.
-§ 59 j.22 1 Mit Busse wird bestraft, wer
-Strafa. ohne Bewilligung Sicherheitsdienstleistungen erbringt, für die eine bestimmungen
-Bewilligung gemäss § 59 b Abs. 1 erforderlich ist,
-b. gegen §§ 59 d oder 59 e verstösst,
 
-1. 7. 20 - 109
+1. 7. 21 - 113
 
 21
 
 550.1
+Strafbestimmungen
 
 Polizeigesetz (PolG)
 
+§ 59 j.22 1 Mit Busse wird bestraft, wer
+a. ohne Bewilligung Sicherheitsdienstleistungen erbringt, für die eine
+Bewilligung gemäss § 59 b Abs. 1 erforderlich ist,
+b. gegen §§ 59 d oder 59 e verstösst,
 c. in schwerwiegender Weise Verhaltenspflichten gemäss § 59 f verletzt.
 2 Fahrlässigkeit, Versuch und Gehilfenschaft sind strafbar.
 
@@ -968,10 +969,6 @@ Inkrafttreten: 1. Juli 2009.
 6 LS 177.10.
 7 LS 211.1.
 8 Aufgehoben.
-9 LS 351.
-10 LS 551.1.
-11 LS 551.104.
-12 SR 311.0.
 2
 
 22
@@ -980,10 +977,14 @@ Polizeigesetz (PolG)
 
 550.1
 
-13
+9
 
-SR 312.0.
-SR 362.0.
+LS 351.
+LS 551.1.
+11 LS 551.104.
+12 SR 311.0.
+13 SR 312.0.
+14 SR 362.0.
 15 Text siehe OS 64, 324.
 16 Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation
 und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 585; ABl 2009, 1489).
@@ -1010,8 +1011,10 @@ seit 1. April 2018.
 2019.
 27 Eingefügt durch G über die Information und den Datenschutz vom 25. November 2019 (OS 75, 263; ABl 2018-07-13). In Kraft seit 1. Juni 2020.
 28 Fassung gemäss G über die Information und den Datenschutz vom 25. November 2019 (OS 75, 263; ABl 2018-07-13). In Kraft seit 1. Juni 2020.
-14
+29 Eingefügt durch G vom 9. März 2020 (OS 76, 231; ABl 2020-02-28). In Kraft
+seit 1. Juli 2021.
+10
 
-1. 7. 20 - 109
+1. 7. 21 - 113
 
 23
