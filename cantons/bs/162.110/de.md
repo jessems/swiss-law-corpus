@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "162.110"
 title: "Verordnung zum Personalgesetz"
 lang: "de"
-version: "2021-04-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/162.110/versions/5224/show_as_json"
+version: "2021-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/162.110/versions/5291/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3437"
 format: "lexwork"
 ---
@@ -13,7 +13,9 @@ format: "lexwork"
 
 Verordnung zum Personalgesetz \*
 
-Vom 27. Juni 2000 (Stand 1. April 2021)
+(VPG)
+
+Vom 27. Juni 2000 (Stand 1. Juli 2021)
 
 Der Regierungsrat des Kantons Basel Stadt,
 
@@ -29,6 +31,7 @@ erlässt folgende Verordnung:
 
 - a) Anstellung
 - b) Nebenämter
+- b<sup>bis</sup>) \* Rechte und Pflichten aus dem Arbeitsverhältnis
 - c) Massnahmen
 - d) Bewährungsfrist
 - d<sup>bis</sup>) \* Kündigung
@@ -96,6 +99,16 @@ erlässt folgende Verordnung:
 ###### § 8 Ansprüche bei Ausscheiden aus dem Nebenamt
 
 <sup>1</sup> Mit dem Ausscheiden aus dem Nebenamt erlischt der Anspruch auf Leistungen des Kantons. Insbesondere besteht kein Anspruch auf eine Abfindung.
+
+# C<sup>bis</sup> Rechte und Pflichten aus dem Arbeitsverhältnis \*
+
+###### § 8a \* Reduktion des Beschäftigungsgrads nach Geburt oder Adoption eines Kindes
+
+<sup>1</sup> Mitarbeitende haben ab der Geburt oder Adoption eines Kindes auf Gesuch hin Anspruch auf eine Reduktion des Beschäftigungsgrads in ihrer Funktion um höchstens 20 Prozent. Der Beschäftigungsgrad darf dabei nicht unter 60 Prozent fallen. Eine allfällige Reduktion gemäss § 5 der Verordnung über den Schwangerschafts- und Mutterschaftsurlaub wird angerechnet. In gegenseitigem Einvernehmen kann eine weitergehende Reduktion vereinbart werden.
+
+<sup>2</sup> Der Anspruch auf Reduktion des Beschäftigungsgrads ist innerhalb von neun Monaten nach der Geburt oder der Adoption eines Kindes geltend zu machen.
+
+<sup>3</sup> Die Umsetzung erfolgt spätestens drei Monate nach Gesuchseingang per Anfang des darauffolgenden Monats.
 
 ###### § 8b \* Arbeitskleidung
 
@@ -278,7 +291,6 @@ KB 08.07.2000
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 27.06.2000 | 01.07.2000 | Erlass | Erstfassung | KB 08.07.2000 |
-| 11.12.2007 | 16.12.2007 | Erlasstitel | geändert | - |
 | 11.12.2007 | 16.12.2007 | § 1 | totalrevidiert | - |
 | 11.12.2007 | 16.12.2007 | § 4 Abs. 1, lit. d) | aufgehoben | - |
 | 11.12.2007 | 16.12.2007 | § 9 | totalrevidiert | - |
@@ -286,6 +298,10 @@ KB 08.07.2000
 | 11.12.2007 | 16.12.2007 | § 19 Abs. 2 | geändert | - |
 | 24.11.2009 | 29.11.2009 | § 16 | totalrevidiert | - |
 | 28.06.2016 | 01.07.2016 | § 4 Abs. 1, lit. c) | geändert | KB 02.07.2016 |
+| 24.11.2020 | 01.07.2021 | Erlasstitel | geändert | KB 28.11.2020 |
+| 24.11.2020 | 01.07.2021 | § 1 Abs. 1, lit. b<sup>bis</sup>) | eingefügt | KB 28.11.2020 |
+| 24.11.2020 | 01.07.2021 | Titel C<sup>bis</sup> | eingefügt | KB 28.11.2020 |
+| 24.11.2020 | 01.07.2021 | § 8a | eingefügt | KB 28.11.2020 |
 | 30.03.2021 | 01.04.2021 | § 1 Abs. 1, lit. d<sup>bis</sup>) | eingefügt | KB 03.04.2021 |
 | 30.03.2021 | 01.04.2021 | § 3 Abs. 1 | geändert | KB 03.04.2021 |
 | 30.03.2021 | 01.04.2021 | § 3 Abs. 1, lit. a) | aufgehoben | KB 03.04.2021 |
@@ -305,8 +321,9 @@ KB 08.07.2000
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 27.06.2000 | 01.07.2000 | Erstfassung | KB 08.07.2000 |
-| Erlasstitel | 11.12.2007 | 16.12.2007 | geändert | - |
+| Erlasstitel | 24.11.2020 | 01.07.2021 | geändert | KB 28.11.2020 |
 | § 1 | 11.12.2007 | 16.12.2007 | totalrevidiert | - |
+| § 1 Abs. 1, lit. b<sup>bis</sup>) | 24.11.2020 | 01.07.2021 | eingefügt | KB 28.11.2020 |
 | § 1 Abs. 1, lit. d<sup>bis</sup>) | 30.03.2021 | 01.04.2021 | eingefügt | KB 03.04.2021 |
 | § 3 Abs. 1 | 30.03.2021 | 01.04.2021 | geändert | KB 03.04.2021 |
 | § 3 Abs. 1, lit. a) | 30.03.2021 | 01.04.2021 | aufgehoben | KB 03.04.2021 |
@@ -315,6 +332,8 @@ KB 08.07.2000
 | § 4 Abs. 1, lit. d) | 11.12.2007 | 16.12.2007 | aufgehoben | - |
 | § 4a | 30.03.2021 | 01.04.2021 | eingefügt | KB 03.04.2021 |
 | § 4b | 30.03.2021 | 01.04.2021 | eingefügt | KB 03.04.2021 |
+| Titel C<sup>bis</sup> | 24.11.2020 | 01.07.2021 | eingefügt | KB 28.11.2020 |
+| § 8a | 24.11.2020 | 01.07.2021 | eingefügt | KB 28.11.2020 |
 | § 8b | 30.03.2021 | 01.04.2021 | eingefügt | KB 03.04.2021 |
 | § 8c | 30.03.2021 | 01.04.2021 | eingefügt | KB 03.04.2021 |
 | § 9 | 11.12.2007 | 16.12.2007 | totalrevidiert | - |
@@ -327,6 +346,6 @@ KB 08.07.2000
 | § 19 Abs. 2 | 11.12.2007 | 16.12.2007 | geändert | - |
 | § 21 Abs. 1 | 30.03.2021 | 01.04.2021 | geändert | KB 03.04.2021 |
 
-[^1]: SG 162.100.
+[^1]: SG 162.100
 [^2]: § 12 redaktionell berichtigt.
 [^3]: Publiziert am 8. 7. 2000.
