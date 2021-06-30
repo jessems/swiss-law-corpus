@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1987/338_338_338"
 title: "Ordinanza del 15 dicembre 1986 contro l'inquinamento fonico (OIF)"
 short: "OIF"
 lang: "it"
-version: "2019-05-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/338_338_338/20190507/it/xml/fedlex-data-admin-ch-eli-cc-1987-338_338_338-20190507-it-xml-1.xml"
+version: "2021-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/338_338_338/20210701/it/xml/fedlex-data-admin-ch-eli-cc-1987-338_338_338-20210701-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>contro l’inquinamento fonico
 
 (OIF)
 
-del 15 dicembre 1986 (Stato 7 maggio 2019) (Stato 7 maggio 2019)
+del 15 dicembre 1986 (Stato 1° luglio 2021)
 
 Il Consiglio federale svizzero,
 
@@ -317,7 +317,7 @@ La Confederazione accorda sussidi per risanamenti e provvedimenti d’isolamento
 
 <sup>2</sup> I sussidi di cui al capoverso 1 lettera a sono parte integrante dei sussidi globali secondo l’articolo 13 LUMin, mentre i sussidi di cui al capoverso 1 lettera b sono accordati globalmente per i tratti fissati negli accordi programmatici con i Cantoni.
 
-<sup>3</sup> I sussidi sono accordati fino al 31 dicembre 2022.[^20]
+<sup>3</sup> ...[^20]
 
 ###### Art. 22 Domanda
 
@@ -731,7 +731,7 @@ Allegato 3
 
 <sup>1</sup> Il livello di valutazione del rumore Lr del traffico stradale è calcolato a partire dai livelli di valutazione parziali del rumore dei veicoli a motore (Lr1) e del rumore dei treni (Lr2) con la formula seguente:
 
-Lr = 10 ⋅ log (10<sup>0,1</sup><sup>⋅</sup><sup>Lr1</sup> + 10<sup>0,1</sup><sup>⋅</sup><sup>Lr2</sup>)
+[Bild]
 
 <sup>2</sup> Il livello di valutazione parziale Lr1 è la somma del livello energetico medio Leq,m, ponderato A, prodotto dai veicoli a motore e della correzione del livello K1:
 
@@ -823,7 +823,7 @@ Allegato 4
 
 <sup>1</sup> Il livello di valutazione del rumore Lr dei treni è calcolato a partire dai livelli di valutazione parziali del rumore della circolazione dei treni (Lr1) e del rumore dell’esercizio di manovra (Lr2) con la formula seguente:
 
-Lr = 10 ⋅ log (10<sup>01,</sup> <sup>⋅</sup> <sup>Lr1</sup> + 10<sup>01,</sup> <sup>⋅</sup> <sup>Lr2</sup>)
+[Bild]
 
 <sup>2</sup> Il livello di valutazione parziale Lr1 è la somma del livello energetico medio Leq,f, ponderato A, prodotto dalla circolazione dei treni e della correzione del livello K1:
 
@@ -1295,7 +1295,7 @@ Allegato 9
 
 Il livello di valutazione Lr del rumore del tiro sulle piazze d’armi, di tiro e d’esercizio militari è calcolato a partire dai livelli dei fenomeni sonori L<sub>AE1</sub> e L<sub>AE2</sub> nonché dalle correzioni del livello K1 e K2 con la formula seguente:
 
-L<sub>r</sub> =10 **<sup>.</sup>**log(10<sup>0.</sup> <sup>1</sup><sup>.</sup><sup>L</sup> <sup>AE1</sup> +10<sup>0.</sup> <sup>1</sup><sup>.</sup><sup>(L</sup> <sup>AE2</sup> <sup>+K1)</sup> ) – 10 **<sup>.</sup>**log(T) + K2
+[Bild]
 
 Dove:
 
@@ -1336,7 +1336,7 @@ K2 15
 [^17]: Nuovo testo giusta il n. I 14 dell’O del 7 nov. 2007 sulla Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, in vigore dal 1° gen. 2008 (RU 2007 5823).
 [^18]: Nuovo testo giusta il n. I dell’O del 21 feb. 2018, in vigore dal 1° apr. 2018 (RU 2018 965).
 [^19]: RS 725.116.2
-[^20]: Introdotto dal n. I dell’O del 21 feb. 2018, in vigore dal 1° apr. 2018 (RU 2018 965).
+[^20]: Introdotto dal n. I dell’O del 21 feb. 2018 (RU 2018 965). Abrogato dal n. I dell’O del 12 mag. 2021, con effetto dal 1° lug. 2021 (RU 2021 293).
 [^21]: Nuovo testo giusta il n. I dell’O del 21 feb. 2018, in vigore dal 1° apr. 2018 (RU 2018 965).
 [^22]: RS 616.1
 [^23]: Abrogato dal n. I dell’O del 16 giu. 1997, con effetto dal 1° ago. 1997 (RU 1997 1588).
@@ -1359,7 +1359,7 @@ K2 15
 [^40]: Nuovo testo giusta il n. IV 31 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, in vigore dal 1° gen. 2008 (RU 2007 4477).
 [^41]: Abrogato dal n. I dell’O del 27 giu. 1995, con effetto dal 1° ago. 1995 (RU 1995 3694).
 [^42]: Nuovo testo giusta il n. II 14 dell’O del 2 feb. 2000 relativa alla LF sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000 (RU 2000 703).
-[^43]: Introdotta dal n. 9 dell’all. 2 all’O del 21 mag. 2008 sulla geoinformazione, in vigore dal 1° lug. 2008 (RU 2008 2809).
+[^43]: Introdotta dall’all. 2 n. 9 dell’O del 21 mag. 2008 sulla geoinformazione, in vigore dal 1° lug. 2008 (RU 2008 2809).
 [^44]: RS 742.101
 [^45]: RS 748.0
 [^46]: RS 734.0
@@ -1367,7 +1367,7 @@ K2 15
 [^48]: Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3223).
 [^49]: Introdotto dal n. I dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3223).
 [^50]: Introdotto dal n. I dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3223).
-[^51]: Nuovo testo giusta il n. 9 dell’all. 2 all’O del 21 mag. 2008 sulla geoinformazione, in vigore dal 1° lug. 2008 (RU 2008 2809).
+[^51]: Nuovo testo giusta l’all. 2 n. 9 dell’O del 21 mag. 2008 sulla geoinformazione, in vigore dal 1° lug. 2008 (RU 2008 2809).
 [^52]: RS 510.620
 [^53]: Nuovo testo giusta il n. I dell’O del 23 ago. 2006, in vigore dal 1° nov. 2006 (RU 2006 3693).
 [^54]: Abrogato dal n. I dell’O del 30 giu. 2010, con effetto dal 1° ago. 2010 (RU 2010 3223).

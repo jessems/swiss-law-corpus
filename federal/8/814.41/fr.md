@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1987/338_338_338"
 title: "Ordonnance du 15 décembre 1986 sur la protection contre le bruit (OPB)"
 short: "OPB"
 lang: "fr"
-version: "2019-05-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/338_338_338/20190507/fr/xml/fedlex-data-admin-ch-eli-cc-1987-338_338_338-20190507-fr-xml-1.xml"
+version: "2021-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/338_338_338/20210701/fr/xml/fedlex-data-admin-ch-eli-cc-1987-338_338_338-20210701-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>sur la protection contre le bruit
 
 (OPB)
 
-du 15 décembre 1986 (Etat le 7 mai 2019)
+du 15 décembre 1986 (Etat le 1<sup>er</sup> juillet 2021)
 
 Le Conseil fédéral suisse,
 
@@ -317,7 +317,7 @@ La Confédération alloue des subventions en faveur de l’assainissement et des
 
 <sup>2</sup> Les subventions visées à l’al. 1, let. a, font partie des contributions globales prévues à l’art. 13 LUMin. Les subventions visées à l’al. 1, let. b, sont octroyées globalement pour les tronçons définis dans les conventions-programmes conclues avec les cantons.
 
-<sup>3</sup> Les subventions sont accordées jusqu’au 31 décembre 2022.[^20]
+<sup>3</sup> ...[^20]
 
 ###### Art. 22 Demande
 
@@ -731,7 +731,7 @@ Les valeurs limites d’exposition selon le ch. 2 s’appliquent au bruit du tra
 
 <sup>1</sup> Le niveau d’évaluation Lr pour le bruit du trafic routier se calcule à partir des niveaux d’évaluation partiels du bruit des véhicules à moteur (Lr<sub>1</sub>) et du bruit des chemins de fer (Lr<sub>2</sub>):
 
-Lr = 10 ⋅ log (10<sup>0,1</sup><sup>⋅</sup><sup>Lr</sup><sub>1</sub> + 10<sup>0,1</sup><sup>⋅</sup><sup>Lr</sup><sub>2</sub>)
+[Bild]
 
 <sup>2</sup> Le niveau d’évaluation partiel Lr<sub>1</sub> est la somme du niveau moyen Leq,m, pondéré A, engendré par les véhicules à moteur, et de la correction de niveau K<sub>1</sub>:
 
@@ -822,7 +822,7 @@ Annexe 4
 
 <sup>1</sup> Le niveau d’évaluation Lr pour le bruit des chemins de fer se calcule à partir des niveaux d’évaluation partiels du bruit de la circulation des trains (Lr1) et du bruit des manoeuvres (Lr2):
 
-Lr = 10 ⋅ log (10<sup>01,</sup> <sup>⋅</sup> <sup>Lr1</sup> + 10<sup>01,</sup> <sup>⋅</sup> <sup>Lr2</sup>)
+[Bild]
 
 <sup>2</sup> Le niveau d’évaluation partiel Lr1 est la somme du niveau moyen Leq,f, pondéré A, engendré par la circulation des trains, et de la correction de niveau K1:
 
@@ -1289,7 +1289,7 @@ Annexe 9
 
 Le niveau d’évaluation Lr pour le bruit de tir des places d’armes, de tir et d’exercice militaires se calcule à partir des niveaux de bruit de l’événement acoustique L<sub>AE1</sub> et L<sub>AE2</sub> ainsi que des corrections de niveau K1 et K2, comme suit:
 
-L<sub>r</sub> =10 **<sup>.</sup>**log(10<sup>0.</sup> <sup>1</sup><sup>.</sup><sup>L</sup> <sup>AE1</sup> +10<sup>0.</sup> <sup>1</sup><sup>.</sup><sup>(L</sup> <sup>AE2</sup> <sup>+K1)</sup> ) – 10 **<sup>.</sup>**log(T) + K2
+[Bild]
 
 Définitions:
 
@@ -1325,7 +1325,7 @@ Définitions:
 [^17]: Nouvelle teneur selon le ch. I 14 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
 [^18]: Nouvelle teneur selon le ch. I de l’O du 21 fév. 2018, en vigueur depuis le 1er avr. 2018 (RO 2018 965).
 [^19]: RS 725.116.2
-[^20]: Introduit par le ch. I de l’O du 21 fév. 2018, en vigueur depuis le 1er avr. 2018 (RO 2018 965).
+[^20]: Introduit par le ch. I de l’O du 21 fév. 2018 (RO 2018 965). Abrogé par le ch.I de l’O du 12 mai 2021, avec effet au 1er juillet 2021 (RO 2021 293).
 [^21]: Nouvelle teneur selon le ch. I de l’O du 21 fév. 2018, en vigueur depuis le 1er avr. 2018 (RO 2018 965).
 [^22]: RS 616.1
 [^23]: Abrogé par le ch. I de l’O du 16 juin 1997, avec effet au 1er août 1997 (RO 1997 1588).

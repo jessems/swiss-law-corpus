@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1987/338_338_338"
 title: "Noise Abatement Ordinance of 15 December 1986 (NAO)"
 short: "NAO"
 lang: "en"
-version: "2019-05-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/338_338_338/20190507/en/xml/fedlex-data-admin-ch-eli-cc-1987-338_338_338-20190507-en-xml-1.xml"
+version: "2021-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/338_338_338/20210701/en/xml/fedlex-data-admin-ch-eli-cc-1987-338_338_338-20210701-en-xml-5.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Noise Abatement Ordinance
 
 (NAO)
 
-of 15 December 1986 (Status as of 7 May 2019)
+of 15 December 1986 (Status as of 1 July 2021)
 
 The Swiss Federal Council,
 
@@ -319,7 +319,7 @@ The Confederation shall grant subsidies for improvements and soundproofing measu
 
 <sup>2</sup> The subsidies granted under paragraph 1 letter a form part of the global payments according to Article 13 MinOA. The payments under paragraph 1 letter b are granted globally for the road sections defined with the cantons in programme agreements.
 
-<sup>3</sup> The subsidies shall be granted until 31 December 2022.[^20]
+<sup>3</sup> ...[^20]
 
 ###### Art. 22 Application
 
@@ -847,9 +847,8 @@ Lr2 = Leq,r + K2
 
 <sup>4</sup> Vehicle operations and shunting are determined:
 
-from the timetable and operating data for existing railway installations;
-
-from operational forecasts for railway installations which are to be built or modified.
+- [tab] a. from the timetable and operating data for existing railway installations;
+- [tab] b. from operational forecasts for railway installations which are to be built or modified.
 
 ### 33 Level Corrections
 
@@ -1084,19 +1083,17 @@ ti = Ti/B
 
 <sup>2</sup> The level correction K2 takes account of the audibility of the tonality content of the noise at the point of exposure and is equal to:
 
-| a. for non-audible tonality content | 0 |
-|---|---|
-| b. for weakly audible tonality content | 2 |
-| c. for clearly audible tonality content | 4 |
-| d. for strongly audible tonality content | 6. |
+- a. for non-audible tonality content 0
+- b. for weakly audible tonality content 2
+- c. for clearly audible tonality content 4
+- d. for strongly audible tonality content 6.
 
 <sup>3</sup> The level correction K3 takes account of the audibility of the pulse content of the noise at the point of exposure and is equal to:
 
-| a. for non-audible pulse content | 0 |
-|---|---|
-| b. for weakly audible pulse content | 2 |
-| c. for clearly audible pulse content | 4 |
-| d. for strongly audible pulse content | 6. |
+- a. for non-audible pulse content 0
+- b. for weakly audible pulse content 2
+- c. for clearly audible pulse content 4
+- d. for strongly audible pulse content 6.
 
 Annex 7
 
@@ -1130,7 +1127,7 @@ Annex 7
 | III | 60 | 65 | 75 |
 | IV | 65 | 70 | 80 |
 
-For noise from public installations according to Number 1 paragraph 4, at which, for weapons in categories a or b, the level correction Ki < –15, no alarm values apply. For such installations, no soundproofing measures under Article 15 are required. The level correction Ki is calculated as specified in Number 321.
+For noise from public installations according to Number 1 paragraph 3[^59], at which, for weapons in categories a or b, the level correction Ki < –15, no alarm values apply. For such installations, no soundproofing measures under Article 15 are required. The level correction Ki is calculated as specified in Number 321.
 
 ## 3 Determination of rating sound level
 
@@ -1335,7 +1332,7 @@ Where:
 [^17]: Amended by No I 14 of the O of 7 Nov. 2007 on the New System of Fiscal Equalisation and Division of Tasks between the Confederation and the Cantons, in force since 1 Jan. 2008 (AS 2007 5823).
 [^18]: Amended by No I of the O of 21 Feb. 2018, in force since 1 April 2018 (AS 2018 965).
 [^19]: SR 725.116.2
-[^20]: Inserted by No I of the O of 21 Feb. 2018, in force since 1 April 2018 (AS 2018 965).
+[^20]: Inserted by No I of the O of 21 Feb. 2018 (AS 2018 965). Repealed by No I of the O of 12 May 2021, with effect from 1 July 2021 (AS 2021 293).
 [^21]: Amended by No I of the O of 21 Feb. 2018, in force since 1 April 2018 (AS 2018 965).
 [^22]: SR 616.1
 [^23]: Repealed by No I of the O of 16 June 1997, with effect from 1 Aug. 1997 (AS 1997 1588).
@@ -1374,3 +1371,4 @@ Where:
 [^56]: Repealed by No IV 31 of the O of 22 August 2007 on the Formal Revision of Federal Legislation, with effect from 1 Jan. 2008 (AS 2007 4477).
 [^57]: SR 941.210
 [^58]: SR 510.10
+[^59]: The reference was amended on 1 Aug. 2010 pursuant to Art. 12 para. 2 of the Publications Act of 18 June 2004 (SR 170.512).
