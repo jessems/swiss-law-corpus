@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.141.1"
 title: "Direktionsverordnung über die Delegation von Befugnissen der Sicherheitsdirektion"
 lang: "de"
-version: "2020-10-01"
-source: "https://www.lexfind.ch/tolv/191178/de"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/242672/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23690"
 format: "pdf"
 ---
@@ -16,17 +16,17 @@ format: "pdf"
 Direktionsverordnung
 über die Delegation von Befugnissen der Sicherheitsdirektion * (DelDV
 SID)
-vom 28.02.2011 (Stand 01.10.2020)
+vom 28.02.2011 (Stand 01.07.2021)
 
 Die Polizei- und Militärdirektion des Kantons Bern,
 gestützt auf Artikel 19 Absatz 2 des Personalgesetzes vom 16. September
-2004 (PG)1), Artikel 2 Absatz 2 und Artikel 14 Absatz 1 Buchstabe b der Personalverordnung vom 18. Mai 2005 (PV) 2), Artikel 78 Absatz 2 des Gesetzes vom
+2004 (PG)1), Artikel 2 Absatz 2 und Artikel 14 Absatz 1 Buchstabe b der Personalverordnung vom 18. Mai 2005 (PV)2), Artikel 78 Absatz 2 des Gesetzes vom
 26. März 2002 über die Steuerung von Finanzen und Leistungen (FLG) 3), Artikel 153 Absatz 1 der Verordnung vom 3. September 2003 über die Steuerung
 von Finanzen und Leistungen (FLV)4), Artikel 21 Absatz 2, Artikel 25 Absatz 4
 und Artikel 43 Absatz 1 des Gesetzes vom 20. Juni 1995 über die Organisation
-des Regierungsrates und der Verwaltung (OrG) 5) sowie Artikel 5 Absatz 2 der
+des Regierungsrates und der Verwaltung (OrG)5) sowie Artikel 5 Absatz 2 der
 Verordnung vom 18. Oktober 1995 über die Organisation und die Aufgaben der
-Sicherheitsdirektion (Organisationsverordnung SID, OrV SID) 6), *
+Sicherheitsdirektion (Organisationsverordnung SID, OrV SID)6), *
 beschliesst:
 
 1 Gegenstand
@@ -91,12 +91,9 @@ Im Verhinderungsfall kommen die Befugnisse den jeweiligen Stellvertreterinnen un
 Art. 5
 2.2 Strassenverkehrs- und Schifffahrtsamt *
 1
-Die Vorsteherin oder der Vorsteher des Strassenverkehrs- und Schifffahrtsamt
-(SVSA) ist zuständig für die Anstellung der Kadermitarbeiterinnen und -mitarbeiter ab Stufe Bereichsleiterin oder Bereichsleiter. Im Verhinderungsfall kommt
-die Befugnis der Stellvertreterin oder dem Stellvertreter zu. Die Anstellung der
-übrigen Mitarbeiterinnen und Mitarbeiter der Organisationseinheit erfolgt durch
-die Personalverantwortlichen des zentralen Personaldienstes, in Absprache mit
-den Linienvorgesetzten der betroffenen Abteilungen.
+Die Vorsteherin oder der Vorsteher des Strassenverkehrs- und Schifffahrtsamt (SVSA) ist zuständig für die Anstellung der Kadermitarbeiterinnen und mitarbeiter ab Stufe Bereichsleiterin oder Bereichsleiter. Im Verhinderungsfall
+kommt die Befugnis der Stellvertreterin oder dem Stellvertreter zu. Die Anstellung der übrigen Mitarbeiterinnen und Mitarbeiter der Organisationseinheit erfolgt durch die Personalverantwortlichen des zentralen Personaldienstes, in
+Absprache mit den Linienvorgesetzten der betroffenen Abteilungen.
 2
 
 Die Kündigung von Anstellungsverhältnissen erfolgt durch die Amtsvorsteherin oder den Amtsvorsteher. Im Verhinderungsfall kommt die Befugnis der Stellvertreterin oder dem Stellvertreter zu.
@@ -128,33 +125,27 @@ Weitere personalrechtliche Bewilligungen und Anordnungen
 Die Befugnis zur Erteilung der folgenden personalrechtlichen Bewilligungen
 und Anordnungen folgt der Zuständigkeit für die Begründung von Arbeitsverhältnissen, unter Vorbehalt der Absätze 2 bis 7: *
 a
-b*
-c
-d
-e
-f*
-g*
-
-h
-i*
-k*
 
 Festlegung des Ortes der tatsächlichen Erbringung der Arbeitsleistung
 (Art. 8 Abs 2 PV),
-…
+b* …
+c
 Umwandlung der Treueprämie in Entgelt (Art. 99 Abs. 1 PV),
+d
 Bewilligung höherer Leistungen für Verpflegung und Unterkunft (Art. 107
 PV),
+e
 Bewilligung zur dienstlichen Benützung von privaten Motorfahrzeugen
 (Art. 113 Abs. 1 PV),
-Anordnung von Pikettdienst (Art. 84a ff. PV),
-Anordnung einer Abweichung vom ordentlichen Arbeitszeitrahmen (Art.
+f * Anordnung von Pikettdienst (Art. 84a ff. PV),
+g * Anordnung einer Abweichung vom ordentlichen Arbeitszeitrahmen (Art.
 125 PV) und vom Jahresarbeitszeitmodell (Art. 136a Abs. 1 und 2 sowie
 Art. 136b PV) sowie Treffen von speziellen Regelungen gemäss Artikel
 126 Absatz 3 PV),
+h
 Bewilligung von bezahltem Kurzurlaub (Art. 156 Abs. 1 und 4 PV),
-Bewilligung von unbezahltem Urlaub (Art. 157 Abs. 1 PV),
-Bewilligung von Urlaub für den Besuch von externen Weiterbildungsveranstaltungen (Art. 175 Abs. 2 PV),
+i * Bewilligung von unbezahltem Urlaub (Art. 157 Abs. 1 PV),
+k * Bewilligung von Urlaub für den Besuch von externen Weiterbildungsveranstaltungen (Art. 175 Abs. 2 PV),
 
 152.221.141.1
 
@@ -199,8 +190,8 @@ Abteilungsleiterinnen und Abteilungsleiter der Kaderstufe 4 erteilt. *
 7
 
 Die personalrechtlichen Bewilligungen gemäss Absatz 1 Buchstabe m, n und
-o werden im Generalsekretariat in Absprache mit dem Personaldienst durch die
-jeweiligen Vorgesetzten erteilt. *
+o werden im Generalsekretariat in Absprache mit dem Personaldienst durch
+die jeweiligen Vorgesetzten erteilt. *
 
 5
 
@@ -286,8 +277,8 @@ Art. 13a * 5. ABEV *
 1
 Die Ausgabenbefugnisse der Vorsteherin oder des Vorstehers des Amts für
 Bevölkerungsdienste (ABEV) werden für Ausgaben bis zu 10'000 Franken an
-die Vorsteherinnen und Vorsteher der Abteilungen sowie an die Leiterinnen und
-Leiter der Ressourcenbereiche entsprechend der ihnen übertragenen Aufgabenbereiche delegiert. *
+die Vorsteherinnen und Vorsteher der Abteilungen sowie an die Leiterinnen
+und Leiter der Ressourcenbereiche entsprechend der ihnen übertragenen Aufgabenbereiche delegiert. *
 2
 
 Vorbehalten bleibt in Fällen gemäss Absatz 1 die vorgängige Zustimmung zu
@@ -310,8 +301,7 @@ Art. 15 *
 
 …
 
-4 Sonstige Entscheid- und Verfügungsbefugnisse oder
--zuständigkeiten
+4 Sonstige Entscheid- und Verfügungsbefugnisse oder zuständigkeiten
 Art. 16
 Grundsatz
 1
@@ -335,14 +325,15 @@ Im Verhinderungsfall vertritt die Leiterin oder der Leiter Rechtsdienst die stel
 Im Bereich Verwaltungsjustiz und in Staatshaftungssachen ist die Leiterin
 oder der Leiter Rechtsdienst zuständig für Vernehmlassungen, Abschreibungsverfügungen und selbstständig anfechtbare Zwischenverfügungen und -entscheide sowie für Entscheide betreffend unentgeltliche Rechtspflege, soweit
 nicht im Hauptentscheid darüber befunden wird. Im Verhinderungsfall kommen
-die Befugnisse der Stellvertreterin oder dem Stellvertreter zu. Zuständig für
-prozessleitende Verfügungen sind die wissenschaftlichen Mitarbeiterinnen und
-Mitarbeiter des Rechtsdienstes. *
+die Befugnisse der ordentlichen Stellvertreterin oder dem ordentlichen Stellvertreter zu. Zuständig für prozessleitende Verfügungen sind die wissenschaftlichen Mitarbeiterinnen und Mitarbeiter des Rechtsdienstes. *
 
 152.221.141.1
 
 8
 
+4
+
+Die Leiterin oder der Leiter Fonds und Bewilligungen ist zuständig für die Bewilligung von Kleinspielen gemäss der Geldspielgesetzgebung, bei einer Verhinderung die ordentliche Stellvertreterin oder der ordentliche Stellvertreter. *
 Art. 18
 SVSA
 1
@@ -358,54 +349,42 @@ Kantonspolizei
 Wo in der Spezialgesetzgebung die Kantonspolizei als entscheid- und verfügungszuständig bezeichnet wird, wird diese Zuständigkeit von der Polizeikommandantin, vom Polizeikommandanten, von der stellvertretenden Polizeikommandantin oder vom stellvertretenden Polizeikommandanten wahrgenommen.
 Vorbehalten bleiben spezielle Zuständigkeiten im gerichtspolizeilichen Bereich
 gemäss der Schweizerischen Strafprozessordnung vom 5. Oktober 2007
-(Strafprozessordnung, StPO)1) sowie die nachfolgend aufgelisteten Fälle: *
-a*
-
-b*
-c*
-
-d*
-
-1)
-2)
-3)
-4)
-
-Einziehung und Beschlagnahme von Waffen sowie Rückführung der beschlagnahmten Waffen (Art. 1 bis 3 der Verordnung vom 15. Dezember
+(Strafprozessordnung, StPO)7) sowie die nachfolgend aufgelisteten Fälle: *
+a * Einziehung und Beschlagnahme von Waffen sowie Rückführung der beschlagnahmten Waffen (Art. 1 bis 3 der Verordnung vom 15. Dezember
 2004 über den Vollzug des eidgenössischen Waffenrechts [Kantonale
-Waffenverordnung, KWV]2)): Mitarbeiterin oder Mitarbeiter des Fachbereichs Waffen, Sprengstoff und Gewerbe (WSG), Kriminalabteilung,
-Erteilung und Entzug eines Waffenscheins (Art. 1 KWV): Mitarbeiterin
+Waffenverordnung, KWV]8)): Mitarbeiterin oder Mitarbeiter des Fachbereichs Waffen, Sprengstoff und Gewerbe (WSG), Kriminalabteilung,
+b * Erteilung und Entzug eines Waffenscheins (Art. 1 KWV): Mitarbeiterin
 oder Mitarbeiter des Fachbereichs WSG, Kriminalabteilung,
-Erteilung und Entzug von Erwerbsscheinen für Sprengmittel (Art. 1 und 3
-der Verordnung vom 15. Dezember 2004 zum Bundesgesetz über explosionsgefährliche Stoffe [Kantonale Sprengstoffverordnung, KSprstV] 3)):
+c * Erteilung und Entzug von Erwerbsscheinen für Sprengmittel (Art. 1 und 3
+der Verordnung vom 15. Dezember 2004 zum Bundesgesetz über explosionsgefährliche Stoffe [Kantonale Sprengstoffverordnung, KSprstV]9)):
 Mitarbeiterin oder Mitarbeiter des Fachbereichs WSG, Kriminalabteilung,
-Sicherstellung von Fahrzeugen (Art. 7 der Strassenverkehrsverordnung
-vom 20. Oktober 2004 [StrVV]4)): Chefin oder Chef des Fachbereichs Verkehr der Abteilung Verkehr, Umwelt und Prävention,
+d * Sicherstellung von Fahrzeugen (Art. 7 der Strassenverkehrsverordnung
+vom 20. Oktober 2004 [StrVV]10)): Chefin oder Chef des Fachbereichs
+Verkehr der Abteilung Verkehr, Umwelt und Prävention,
+7)
 
 SR 312.0
 BSG 943.511.1
+9)
 BSG 943.521
+10)
 BSG 761.111
+8)
 
 9
 
 152.221.141.1
 
-e*
-
-Sicherstellung von anderen Gegenständen (Art. 101 des Polizeigesetzes
-vom 10. Februar 2019 [PolG]1)): alle Mitarbeiterinnen und Mitarbeiter der
+e * Sicherstellung von anderen Gegenständen (Art. 101 des Polizeigesetzes
+vom 10. Februar 2019 [PolG]11)): alle Mitarbeiterinnen und Mitarbeiter der
 Regionalpolizeien, der Kriminalabteilung und der Abteilung Verkehr, Umwelt und Prävention,
-f * Bewilligungen gemäss Artikel 67 der eidgenössischen Signalisationsverordnung vom 5. September 1979 (SSV)2): Chefin oder Chef des Fachbereichs Verkehr der Abteilung Verkehr, Umwelt und Prävention.
+f * Bewilligungen gemäss Artikel 67 der eidgenössischen Signalisationsverordnung vom 5. September 1979 (SSV) 12): Chefin oder Chef des Fachbereichs Verkehr der Abteilung Verkehr, Umwelt und Prävention.
 2
 In den nachfolgenden Fällen wird die Verfügungszuständigkeit der betreffenden Abteilung der Kantonspolizei übertragen, wobei die Polizeikommandantin
 oder der Polizeikommandant in einem Dienstbefehl festlegt, welche Mitarbeiterinnen und Mitarbeiter mit Polizeifunktion innerhalb der jeweiligen Abteilung zur
 Unterzeichnung ermächtigt sind: *
-a*
-b*
-
-Wegweisungs- und Fernhalteverfügung gemäss Artikel 83 PolG,
-Rayonverfügung gemäss Artikel 2 Absatz 1 Buchstabe a der Einführungsverordnung vom 14. Oktober 2009 zum Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen3),
+a * Wegweisungs- und Fernhalteverfügung gemäss Artikel 83 PolG,
+b * Rayonverfügung gemäss Artikel 2 Absatz 1 Buchstabe a der Einführungsverordnung vom 14. Oktober 2009 zum Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen13),
 c * Meldeauflage gemäss Artikel 2 Absatz 1 Buchstabe b der Einführungsverordnung zum Konkordat über Massnahmen gegen Gewalt anlässlich von
 Sportveranstaltungen,
 d * Polizeigewahrsam gemäss Artikel 2 Absatz 1 Buchstabe c der Einführungsverordnung zum Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen,
@@ -416,16 +395,16 @@ Im Verhinderungsfall kommen die Befugnisse gemäss Absatz 1 und 2 den jeweiligen
 Art. 20
 BSM
 1
-Wo in der Spezialgesetzgebung das BSM oder die zuständige kantonale Mili tärbehörde als entscheid- und verfügungszuständig bezeichnet wird, wird diese
+Wo in der Spezialgesetzgebung das BSM oder die zuständige kantonale Militärbehörde als entscheid- und verfügungszuständig bezeichnet wird, wird diese
 Zuständigkeit grundsätzlich der betroffenen Abteilung übertragen. Im Bereich
 Wehrpflichtersatz wird die Befugnis zum Erlass von Entscheiden und Verfügungen auf Stufe Fachbereich delegiert. Die Kreiskommandantin oder der Kreiskommandant bzw. deren oder dessen Stellvertretung sind berechtigt, Entscheide und Verfügungen in ihrem Zuständigkeitsbereich und im Bereich der Disziplinarstrafen zu erlassen. *
-1)
-2)
-3)
+11)
 
 BSG 551.1
 SR 741.21)
+13)
 BSG 551.212
+12)
 
 152.221.141.1
 
@@ -972,6 +951,8 @@ Beschluss
 26.08.2020
 26.08.2020
 26.08.2020
+04.05.2021
+04.05.2021
 
 14
 Inkrafttreten
@@ -999,6 +980,8 @@ Inkrafttreten
 01.10.2020
 01.10.2020
 01.10.2020
+01.07.2021
+01.07.2021
 
 Element
 Art. 13 Abs. 2
@@ -1025,6 +1008,8 @@ Art. 20a
 Art. 20a Abs. 1
 Art. 20a Abs. 3
 Art. 21 Abs. 1
+Art. 17 Abs. 3
+Art. 17 Abs. 4
 
 Änderung
 geändert
@@ -1051,6 +1036,8 @@ Titel geändert
 geändert
 geändert
 geändert
+geändert
+eingefügt
 
 BAG-Fundstelle
 20-085
@@ -1077,6 +1064,8 @@ BAG-Fundstelle
 20-085
 20-085
 20-085
+21-042
+21-042
 
 15
 
@@ -1338,6 +1327,8 @@ Art. 16 Abs. 1
 Art. 17 Abs. 1
 Art. 17 Abs. 2
 Art. 17 Abs. 3
+Art. 17 Abs. 3
+Art. 17 Abs. 4
 Art. 19 Abs. 1
 Art. 19 Abs. 1
 Art. 19 Abs. 1
@@ -1348,8 +1339,6 @@ Art. 19 Abs. 1, b
 Art. 19 Abs. 1, b
 Art. 19 Abs. 1, c
 Art. 19 Abs. 1, c
-Art. 19 Abs. 1, d
-Art. 19 Abs. 1, d
 
 16
 Beschluss
@@ -1386,6 +1375,8 @@ Beschluss
 26.08.2020
 06.12.2013
 06.12.2013
+04.05.2021
+04.05.2021
 06.12.2013
 16.11.2016
 26.08.2020
@@ -1396,8 +1387,6 @@ Beschluss
 26.08.2020
 16.11.2016
 26.08.2020
-06.12.2013
-16.11.2016
 
 Inkrafttreten
 01.10.2020
@@ -1433,6 +1422,8 @@ Inkrafttreten
 01.10.2020
 01.02.2014
 01.02.2014
+01.07.2021
+01.07.2021
 01.02.2014
 01.01.2017
 01.10.2020
@@ -1443,8 +1434,6 @@ Inkrafttreten
 01.10.2020
 01.01.2017
 01.10.2020
-01.02.2014
-01.01.2017
 
 Änderung
 eingefügt
@@ -1481,7 +1470,7 @@ geändert
 geändert
 eingefügt
 geändert
-geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -1527,6 +1516,8 @@ BAG-Fundstelle
 20-085
 14-12
 14-12
+21-042
+21-042
 14-12
 16-085
 20-085
@@ -1537,14 +1528,14 @@ BAG-Fundstelle
 20-085
 16-085
 20-085
-14-12
-16-085
 
 17
 
 152.221.141.1
 
 Element
+Art. 19 Abs. 1, d
+Art. 19 Abs. 1, d
 Art. 19 Abs. 1, d
 Art. 19 Abs. 1, e
 Art. 19 Abs. 1, e
@@ -1569,6 +1560,8 @@ Anhang 1
 Anhang 1
 
 Beschluss
+06.12.2013
+16.11.2016
 26.08.2020
 06.12.2013
 16.11.2016
@@ -1593,6 +1586,8 @@ Beschluss
 16.11.2016
 
 Inkrafttreten
+01.02.2014
+01.01.2017
 01.10.2020
 01.02.2014
 01.01.2017
@@ -1638,6 +1633,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 eingefügt
 Titel geändert
 geändert
@@ -1649,6 +1646,8 @@ geändert
 eingefügt
 
 BAG-Fundstelle
+14-12
+16-085
 20-085
 14-12
 16-085
