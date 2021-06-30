@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "851.11"
 title: "Verordnung zum Sozialhilfegesetz"
 lang: "de"
-version: "2021-04-01"
-source: "https://zh.odat.ch/cc/851.11-112.html"
+version: "2021-07-01"
+source: "https://zh.odat.ch/cc/851.11-113.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21688"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -240,6 +240,21 @@ Werden Anordnungen nicht befolgt und wurde vorgängig oder wird in der Folge sch
 
 Die Fürsorgebehörde führt für jeden Hilfsfall chronologisch geordnete Akten und ein individuelles Konto. Die Sicherheitsdirektion[^6] regelt die Einzelheiten der Akten- und Rechnungsführung.
 
+###### § 32a[^16] Observationsmaterial – a. Einsicht
+
+<sup>1</sup> Mit der Information gemäss § 48 a Abs. 5 oder der Anordnung gemäss § 48 a Abs. 6 des Sozialhilfegesetzes[^4] teilt das Sozialhilfeorgan der betroffenen Person mit, dass sie Anspruch hat, auf
+
+- a. Einsicht in das Observationsmaterial,
+- b. Erstellung und Zustellung von Kopien des Observationsmaterials.
+
+<sup>2</sup> Die Einsichtnahme und die Erstellung von Kopien sind unentgeltlich.
+
+###### § 32b[^16] b. Aufbewahrung und Vernichtung
+
+<sup>1</sup> Das Sozialhilfeorgan bewahrt das Observationsmaterial bis zur Information gemäss § 48 a Abs. 5 oder der Anordnung gemäss § 48 a Abs. 6 des Sozialhilfegesetzes getrennt vom Sozialhilfedossier auf.
+
+<sup>2</sup> Bei Anordnungen von § 48 a Abs. 6 des Sozialhilfegesetzes wird das Observationsmaterial innerhalb von drei Monaten nach Rechtskraft der Anordnung vernichtet. Das Sozialhilfeorgan teilt der betroffenen Person die Vernichtung schriftlich mit.
+
 ###### § 33 Überprüfung
 
 Die Fürsorgebehörde überprüft periodisch, mindestens einmal jährlich, alle hängigen Hilfsfälle.
@@ -258,9 +273,9 @@ Die Fürsorgebehörde überprüft periodisch, mindestens einmal jährlich, alle 
 
 ###### § 35 b. Einsprache nach Bundesrecht
 
-<sup>1</sup> Erachtet eine Gemeinde die Voraussetzungen zur Einsprache im Sinne von Art. 33 des Bundesgesetzes über die Zuständigkeit für die Unterstützung Bedürftiger[^16] für gegeben, teilt sie dies dem Kantonalen Sozialamt[^8] innert zehn Tagen seit Empfang der Anzeige, der Abrechnung oder des Begehrens auf Richtigstellung unter Angabe der Gründe schriftlich mit.
+<sup>1</sup> Erachtet eine Gemeinde die Voraussetzungen zur Einsprache im Sinne von Art. 33 des Bundesgesetzes über die Zuständigkeit für die Unterstützung Bedürftiger[^17] für gegeben, teilt sie dies dem Kantonalen Sozialamt[^8] innert zehn Tagen seit Empfang der Anzeige, der Abrechnung oder des Begehrens auf Richtigstellung unter Angabe der Gründe schriftlich mit.
 
-<sup>2</sup> Das gleiche gilt sinngemäss für Abweisungsbeschluss und Beschwerde nach Art. 34 des Bundesgesetzes[^16].
+<sup>2</sup> Das gleiche gilt sinngemäss für Abweisungsbeschluss und Beschwerde nach Art. 34 des Bundesgesetzes[^17].
 
 ###### § 36 c. Ersatzpflicht des Staates
 
@@ -268,7 +283,7 @@ Die Fürsorgebehörde überprüft periodisch, mindestens einmal jährlich, alle 
 
 <sup>2</sup> Es kann die Kosten von Hilfeleistungen direkt vergüten, wenn die Wohngemeinde des Hilfesuchenden nicht feststeht oder er über keinen Wohnsitz verfügt und die Hilfe ohne Mitwirkung der Aufenthaltsgemeinde geleistet worden ist.[^5]
 
-###### § 37[^17] Staatsbeiträge – a. Zuständigkeit
+###### § 37[^18] Staatsbeiträge – a. Zuständigkeit
 
 Die Kostenanteile an die wirtschaftliche Hilfe der Gemeinden werden durch das Kantonale Sozialamt[^8] festgesetzt und ausgerichtet.
 
@@ -280,7 +295,7 @@ Die Kostenanteile an die wirtschaftliche Hilfe der Gemeinden werden durch das Ka
 
 <sup>3</sup> Nicht angerechnet werden Kosten, die Asylsuchende betreffen oder welche die Gemeinde wegen Nichtbeachtung von Bestimmungen über den Kostenersatz tragen muss.[^5]
 
-###### § 39[^18]
+###### § 39[^19]
 
 ###### § 40 c. Beitragsgesuch
 
@@ -300,7 +315,7 @@ Bestreitet eine Gemeinde, dass die Hilfepflicht oder Kostentragung für wirtscha
 
 ###### § 43 Bisherige Unterstützungen; anwendbares Recht
 
-<sup>1</sup> Die Rückerstattung von Unterstützungen, die aufgrund des Gesetzes über die Armenfürsorge[^19] ausgerichtet worden sind, erfolgt nach neuem Recht, sofern das bisherige Recht für den Betroffenen nicht günstiger ist.
+<sup>1</sup> Die Rückerstattung von Unterstützungen, die aufgrund des Gesetzes über die Armenfürsorge[^20] ausgerichtet worden sind, erfolgt nach neuem Recht, sofern das bisherige Recht für den Betroffenen nicht günstiger ist.
 
 <sup>2</sup> Dasselbe gilt im Rekursverfahren für die Beurteilung von Art und Mass der Unterstützungen, die noch nach bisherigem Recht festgelegt worden sind.
 
@@ -388,10 +403,11 @@ Die Gemeinden wenden die Teuerungsanpassung spätestens drei Monate nach Inkraft
 [^13]: Fassung gemäss RRB vom 16. Dezember 2020 (OS 76, 60; ABl 2020-12-24). In Kraft seit 1. April 2021.
 [^14]: Fassung gemäss RRB vom 2. März 2005 (OS 60, 74). In Kraft seit 1. April 2005.
 [^15]: LS 175.2.
-[^16]: SR 851.1.
-[^17]: Fassung gemäss RRB vom 19. Dezember 1990 (OS 51, 384). In Kraft seit 1. Januar 1991.
-[^18]: Aufgehoben durch RRB vom 5. Oktober 2011 (OS 66, 904; ABl 2011, 2886). In Kraft seit 1. Januar 2012.
-[^19]: OS 33, 511; heute aufgehoben.
-[^20]: Fassung gemäss RRB vom 25. Mai 2011 (OS 66, 495; ABl 2011, 1728). In Kraft seit 1. August 2011.
-[^21]: Fassung gemäss RRB vom 5. Oktober 2011 (OS 66, 904; ABl 2011, 2886). In Kraft seit 1. Januar 2012.
-[^22]: Fassung gemäss RRB vom 4. Dezember 2012 (OS 68, 96; ABl 2012-12-14). In Kraft seit 1. April 2013.
+[^16]: Eingefügt durch RRB vom 14. April 2021 (OS 76, 230; ABl 2021-04-23). In Kraft seit 1. Juli 2021.
+[^17]: SR 851.1.
+[^18]: Fassung gemäss RRB vom 19. Dezember 1990 (OS 51, 384). In Kraft seit 1. Januar 1991.
+[^19]: Aufgehoben durch RRB vom 5. Oktober 2011 (OS 66, 904; ABl 2011, 2886). In Kraft seit 1. Januar 2012.
+[^20]: OS 33, 511; heute aufgehoben.
+[^21]: Fassung gemäss RRB vom 25. Mai 2011 (OS 66, 495; ABl 2011, 1728). In Kraft seit 1. August 2011.
+[^22]: Fassung gemäss RRB vom 5. Oktober 2011 (OS 66, 904; ABl 2011, 2886). In Kraft seit 1. Januar 2012.
+[^23]: Fassung gemäss RRB vom 4. Dezember 2012 (OS 68, 96; ABl 2012-12-14). In Kraft seit 1. April 2013.
