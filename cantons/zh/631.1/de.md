@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "631.1"
 title: "Steuergesetz"
 lang: "de"
-version: "2021-01-01"
-source: "https://zh.odat.ch/cc/631.1-111.html"
+version: "2021-07-01"
+source: "https://zh.odat.ch/cc/631.1-113.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23108"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -846,7 +846,7 @@ Gegenstand der Gewinnsteuer ist der Reingewinn.
 
 <sup>1</sup> Zum geschäftsmässig begründeten Aufwand gehört auch der Abzug für Eigenfinanzierung. Der Abzug entspricht dem kalkulatorischen Zins auf dem Sicherheitseigenkapital.
 
-<sup>2</sup> Das Sicherheitseigenkapital entspricht dem Teil des in der Schweiz steuerbaren Eigenkapitals vor einer Ermässigung nach § 81a, der das für die Geschäftstätigkeit langfristig benötigte Eigenkapital übersteigt. Es wird mittels Eigenkapitalunterlegungssätzen berechnet, die nach dem Risiko der Kategorie der Aktiven abgestuft sind.
+<sup>2</sup> Das Sicherheitseigenkapital entspricht dem Teil des in der Schweiz steuerbaren Eigenkapitals vor einer Ermässigung nach § 81 a, der das für die Geschäftstätigkeit langfristig benötigte Eigenkapital übersteigt. Es wird mittels Eigenkapitalunterlegungssätzen berechnet, die nach dem Risiko der Kategorie der Aktiven abgestuft sind.
 
 <sup>3</sup> Ausgeschlossen ist ein kalkulatorischer Zins auf:
 
@@ -1334,11 +1334,13 @@ Der Kantonsrat bestimmt den Sitz des Steuerrekursgerichts (StRG).
 
 <sup>3</sup> Als Mitglied oder Ersatzmitglied ist wählbar, wer im Kanton Zürich stimmberechtigt ist.
 
+<sup>4</sup> Das Steuerrekursgericht kann den Beschäftigungsgrad einzelner Mitglieder des Steuerrekursgerichts mit deren Einverständnis im Rahmen der gesamten Stellenprozente verändern. Mit dem Ausscheiden eines betroffenen Mitglieds oder mit dem Ablauf der Amtsdauer erlischt die Veränderung.[^72]
+
 ###### § 113a[^71] III. Unvereinbarkeit; Offenlegung von Interessenbindungen
 
 <sup>1</sup> Das Amt eines Mitglieds des Steuerrekursgerichts ist mit der berufsmässigen Vertretung Dritter vor dem Steuerrekursgericht und dem Verwaltungsgericht unvereinbar.
 
-<sup>2</sup> Für die Offenlegung von Interessenbindungen gilt § 7 des Gesetzes über die Gerichts- und Behördenorganisation im Zivil- und Strafprozess vom 10. Mai 2010[^72] sinngemäss.
+<sup>2</sup> Für die Offenlegung von Interessenbindungen gilt § 7 des Gesetzes über die Gerichts- und Behördenorganisation im Zivil- und Strafprozess vom 10. Mai 2010[^73] sinngemäss.
 
 ###### § 114[^71] IV. Besetzung
 
@@ -1355,7 +1357,7 @@ Der Kantonsrat bestimmt den Sitz des Steuerrekursgerichts (StRG).
 
 ###### § 115[^71] V. Verfahren
 
-Die Bestimmungen über die Verfahrensgrundsätze gelten sinngemäss auch für das Verfahren vor Steuerrekursgericht. Ergänzend gelten die Bestimmungen des Verwaltungsrechtspflegegesetzes vom 24. Mai 1959[^73] über den Rekurs.
+Die Bestimmungen über die Verfahrensgrundsätze gelten sinngemäss auch für das Verfahren vor Steuerrekursgericht. Ergänzend gelten die Bestimmungen des Verwaltungsrechtspflegegesetzes vom 24. Mai 1959[^74] über den Rekurs.
 
 ###### § 116[^71] VI. Unabhängigkeit und Aufsicht
 
@@ -1376,7 +1378,7 @@ Das Verwaltungsgericht regelt nach Anhörung des Steuerrekursgerichts durch Vero
 - a. die Organisation und den Geschäftsgang,
 - b. die Gebühren, Kosten und Entschädigungen.
 
-###### § 118a[^74] IX. Geschäftsordnung
+###### § 118a[^75] IX. Geschäftsordnung
 
 <sup>1</sup> Das Steuerrekursgericht erlässt eine Geschäftsordnung.
 
@@ -1384,7 +1386,7 @@ Das Verwaltungsgericht regelt nach Anhörung des Steuerrekursgerichts durch Vero
 
 ### C. Allgemeine Verfahrensgrundsätze
 
-###### § 119[^75] I. Amtspflichten – 1. Ausstand
+###### § 119[^76] I. Amtspflichten – 1. Ausstand
 
 <sup>1</sup> Wer beim Vollzug dieses Gesetzes in einer Sache zu entscheiden oder an einer Verfügung oder Entscheidung in massgeblicher Stellung mitzuwirken hat, ist verpflichtet, in Ausstand zu treten, wenn er
 
@@ -1397,7 +1399,7 @@ Das Verwaltungsgericht regelt nach Anhörung des Steuerrekursgerichts durch Vero
 
 <sup>3</sup> Ist der Ausstand streitig, entscheidet darüber die Amtsleitung des kantonalen Steueramtes, bei Mitgliedern einer Kollegialbehörde die Kollegialbehörde unter Ausschluss des betreffenden Mitglieds.
 
-<sup>4</sup> Der Entscheid kann nach den Vorschriften des Verwaltungsrechtspflegegesetzes vom 24. Mai 1959[^73] mit Rekurs und Beschwerde angefochten werden.
+<sup>4</sup> Der Entscheid kann nach den Vorschriften des Verwaltungsrechtspflegegesetzes vom 24. Mai 1959[^74] mit Rekurs und Beschwerde angefochten werden.
 
 ###### § 120 2. Amtsgeheimnis
 
@@ -1411,11 +1413,11 @@ Das Verwaltungsgericht regelt nach Anhörung des Steuerrekursgerichts durch Vero
 
 <sup>2</sup> Diese Bestimmungen finden keine Anwendung auf die Notare in ihrer Tätigkeit als Urkundspersonen, die Behörden und das Personal der Kantonalbank sowie der Sparkassen und Banken von Gemeinden und die staatlichen Sparkassenkontrolleure.
 
-###### § 122[^75] 4. Steuerausweise
+###### § 122[^76] 4. Steuerausweise
 
 <sup>1</sup> Die Gemeindesteuerämter stellen gegen Gebühr Ausweise über das steuerbare Einkommen und Vermögen, den steuerbaren Reingewinn und das steuerbare Kapital gemäss letzter rechtskräftiger Einschätzung oder aufgrund der letzten Steuererklärung aus. Ausnahmsweise können auch Ausweise über frühere Einschätzungen ausgestellt werden.
 
-<sup>2</sup> Die Bestimmungen des Gesetzes über die Information und den Datenschutz[^76][^77] bleiben vorbehalten.
+<sup>2</sup> Die Bestimmungen des Gesetzes über die Information und den Datenschutz[^77][^78] bleiben vorbehalten.
 
 <sup>3</sup> Sind die Daten im Steuerregister gesperrt, kann ein Steuerausweis nur ausgestellt werden, wenn die gesuchstellende Person glaubhaft macht, dass die Sperrung sie in der Verfolgung eigener Rechte gegenüber dem Steuerpflichtigen behindert. Das Begehren ist dem Steuerpflichtigen zur Stellungnahme zu unterbreiten.
 
@@ -1447,7 +1449,7 @@ Die vom Steuerpflichtigen angebotenen Beweise werden abgenommen, soweit sie geei
 
 ###### § 126 3. Mitteilung von Entscheiden
 
-<sup>1</sup> Entscheide werden den Beteiligten mit Begründung schriftlich mitgeteilt. Bei Einschätzungsentscheiden werden die Abweichungen von der Steuererklärung bekannt gegeben.[^78]
+<sup>1</sup> Entscheide werden den Beteiligten mit Begründung schriftlich mitgeteilt. Bei Einschätzungsentscheiden werden die Abweichungen von der Steuererklärung bekannt gegeben.[^79]
 
 <sup>2</sup> Ist die Einsprache, der Rekurs oder die Beschwerde zulässig, werden im Entscheid die Art des Rechtsmittels, die Behörde, bei welcher das Rechtsmittel einzureichen ist, und die Frist für die Ergreifung des Rechtsmittels angegeben.
 
@@ -1525,7 +1527,7 @@ Die vom Steuerpflichtigen angebotenen Beweise werden abgenommen, soweit sie geei
 - c. Verzeichnisse über sämtliche Wertschriften, Forderungen und Schulden,
 - d. Bescheinigungen über geleistete Beiträge an Einrichtungen der beruflichen Vorsorge und an die ihr gleichgestellten anderen Vorsorgeformen, sofern diese nicht mit dem Lohnausweis bescheinigt sind.
 
-<sup>2</sup> Natürliche Personen mit Einkommen aus selbstständiger Erwerbstätigkeit und juristische Personen müssen der Steuererklärung beilegen:[^79]
+<sup>2</sup> Natürliche Personen mit Einkommen aus selbstständiger Erwerbstätigkeit und juristische Personen müssen der Steuererklärung beilegen:[^80]
 
 - a. die unterzeichneten Jahresrechnungen (Bilanzen, Erfolgsrechnungen) der Steuerperiode oder
 - b. bei vereinfachter Buchführung nach Art. 957 Abs. 2 OR[^59]: Aufstellungen über Einnahmen und Ausgaben, über Vermögenslage sowie über Privatentnahmen und -einlagen der Steuerperiode.
@@ -1536,7 +1538,7 @@ Die vom Steuerpflichtigen angebotenen Beweise werden abgenommen, soweit sie geei
 
 <sup>2</sup> Er muss auf Verlangen der Steuerbehörde insbesondere mündlich oder schriftlich Auskunft erteilen und Geschäftsbücher, Belege und weitere Bescheinigungen sowie Urkunden über den Geschäftsverkehr vorlegen.
 
-<sup>3</sup> Natürliche Personen mit Einkommen aus selbstständiger Erwerbstätigkeit und juristische Personen müssen Urkunden und sonstige Belege, die mit ihrer Tätigkeit in Zusammenhang stehen, während zehn Jahren aufbewahren. Die Art und Weise der Führung und der Aufbewahrung richtet sich nach Art. 957–958 f OR[^59].[^79]
+<sup>3</sup> Natürliche Personen mit Einkommen aus selbstständiger Erwerbstätigkeit und juristische Personen müssen Urkunden und sonstige Belege, die mit ihrer Tätigkeit in Zusammenhang stehen, während zehn Jahren aufbewahren. Die Art und Weise der Führung und der Aufbewahrung richtet sich nach Art. 957–958 f OR[^59].[^80]
 
 <sup>4</sup> Die kollektiven Kapitalanlagen mit direktem Grundbesitz müssen für jede Steuerperiode eine Bescheinigung über alle Verhältnisse einreichen, die für die Besteuerung des Grundbesitzes und dessen Erträge massgeblich sind.[^9]
 
@@ -1664,7 +1666,7 @@ Gegen einen Entscheid über die Quellensteuer können der Steuerpflichtige, der 
 
 Der Entscheid wird den Parteien schriftlich mitgeteilt. Er enthält die Besetzung des Steuerrekursgerichts, eine Begründung, das Dispositiv und eine Rechtsmittelbelehrung.
 
-###### § 150a[^74] 5. Vereinfachtes Verfahren
+###### § 150a[^75] 5. Vereinfachtes Verfahren
 
 <sup>1</sup> Bei offensichtlich unbegründeten und offensichtlich begründeten Rechtsmitteln kann bei Einstimmigkeit auf dem Zirkulationsweg entschieden werden.
 
@@ -1672,7 +1674,7 @@ Der Entscheid wird den Parteien schriftlich mitgeteilt. Er enthält die Besetzun
 
 <sup>3</sup> Über Rekurse, die durch Rückzug oder Anerkennung erledigt werden oder gegenstandslos geworden sind, kann ohne Begründung entschieden werden, wenn den Verfahrensbeteiligten angezeigt wird, dass sie innert zehn Tagen seit der Mitteilung schriftlich eine Begründung verlangen können; die Rechtsmittelfrist beginnt mit Zustellung des begründeten Entscheids zu laufen.
 
-###### § 150b[^74] 6. Gerichtsgebühr
+###### § 150b[^75] 6. Gerichtsgebühr
 
 <sup>1</sup> Das Steuerrekursgericht legt die Gerichtsgebühr nach seinem Zeitaufwand, nach der Schwierigkeit des Falls und nach dem Streitwert oder dem tatsächlichen Streitinteresse fest.
 
@@ -1688,7 +1690,7 @@ Der Entscheid wird den Parteien schriftlich mitgeteilt. Er enthält die Besetzun
 
 ###### § 152 8. Parteientschädigung
 
-Für die Zusprechung einer Parteientschädigung gilt das Verwaltungsrechtspflegegesetz[^73] sinngemäss.
+Für die Zusprechung einer Parteientschädigung gilt das Verwaltungsrechtspflegegesetz[^74] sinngemäss.
 
 ###### § 153 II. Beschwerdeverfahren vor Verwaltungsgericht
 
@@ -1702,7 +1704,7 @@ Für die Zusprechung einer Parteientschädigung gilt das Verwaltungsrechtspflege
 
 ###### § 154 III. Beschwerde an das Bundesgericht
 
-<sup>1</sup> Gegen den Entscheid des Verwaltungsgerichts können der Steuerpflichtige, das kantonale Steueramt, die Gemeinde und die Eidgenössische Steuerverwaltung Beschwerde beim Bundesgericht erheben.[^75]
+<sup>1</sup> Gegen den Entscheid des Verwaltungsgerichts können der Steuerpflichtige, das kantonale Steueramt, die Gemeinde und die Eidgenössische Steuerverwaltung Beschwerde beim Bundesgericht erheben.[^76]
 
 <sup>2</sup> Im Verfahren bei Erhebung der Quellensteuer steht das Beschwerderecht auch dem Schuldner der steuerbaren Leistung zu.
 
@@ -1761,7 +1763,7 @@ Das Revisionsbegehren muss innert 90 Tagen nach Entdeckung des Revisionsgrundes,
 
 <sup>2</sup> Das Recht, die Nachsteuer festzusetzen, erlischt 15 Jahre nach Ablauf der Steuerperiode, auf die sie sich bezieht.
 
-###### § 162[^75] 3. Verfahren
+###### § 162[^76] 3. Verfahren
 
 <sup>1</sup> Die Einleitung des Nachsteuerverfahrens wird dem Steuerpflichtigen unter Angabe des Grundes schriftlich mitgeteilt. Ist die Einleitung eines Strafverfahrens wegen Steuerhinterziehung möglich, wird er bei der Einleitung eines Nachsteuerverfahrens darauf hingewiesen.
 
@@ -1896,7 +1898,7 @@ Der Regierungsrat legt den Zinsfuss fest. Er bestimmt zudem, inwieweit auf Zinse
 
 <sup>2</sup> Zahlungserleichterungen werden widerrufen, wenn ihre Voraussetzungen wegfallen oder wenn die Bedingungen, an die sie geknüpft sind, nicht erfüllt werden.
 
-###### § 178[^75] VI. Einsprache und Rekurs
+###### § 178[^76] VI. Einsprache und Rekurs
 
 <sup>1</sup> Gegen die Schlussrechnung oder den Entscheid über eine Zahlungserleichterung kann beim Gemeindesteueramt Einsprache, gegen den Einspracheentscheid Rekurs beim kantonalen Steueramt erhoben werden. Gegen den Entscheid des kantonalen Steueramtes kann Beschwerde beim Verwaltungsgericht erhoben werden.
 
@@ -1933,9 +1935,9 @@ Der Regierungsrat legt den Zinsfuss fest. Er bestimmt zudem, inwieweit auf Zinse
 
 ###### § 182 II. Arrest
 
-<sup>1</sup> Die Sicherstellungsverfügung gilt als Arrestbefehl nach Art. 274 des Bundesgesetzes über Schuldbetreibung und Konkurs[^80]. Der Arrest wird durch das zuständige Betreibungsamt vollzogen.
+<sup>1</sup> Die Sicherstellungsverfügung gilt als Arrestbefehl nach Art. 274 des Bundesgesetzes über Schuldbetreibung und Konkurs[^81]. Der Arrest wird durch das zuständige Betreibungsamt vollzogen.
 
-<sup>2</sup> Die Einsprache gegen den Arrestbefehl nach Art. 278 des Bundesgesetzes über Schuldbetreibung und Konkurs[^80] ist nicht zulässig.
+<sup>2</sup> Die Einsprache gegen den Arrestbefehl nach Art. 278 des Bundesgesetzes über Schuldbetreibung und Konkurs[^81] ist nicht zulässig.
 
 ### C. Steuererlass
 
@@ -1951,13 +1953,13 @@ Steuerpflichtigen, deren Leistungsfähigkeit durch besondere Verhältnisse, wie 
 
 <sup>3</sup> Der Entscheid ist dem Steuerpflichtigen und, wenn Steuererlass gewährt wird, dem kantonalen Steueramt mitzuteilen.
 
-###### § 185[^75] 2. Rekurs
+###### § 185[^76] 2. Rekurs
 
 <sup>1</sup> Gegen den Entscheid der Gemeinde können der Steuerpflichtige und das kantonale Steueramt innert 30 Tagen nach Zustellung Rekurs bei der Finanzdirektion erheben. Dem kantonalen Steueramt steht das Recht zur Rekurserhebung nur zu, sofern die erlassenen Steuern einen vom Regierungsrat zu bestimmenden Betrag übersteigen. Gegen den Entscheid der Finanzdirektion können der Steuerpflichtige und die Gemeinde innert 30 Tagen nach Zustellung Beschwerde beim Verwaltungsgericht erheben.
 
 <sup>2</sup> Die Bestimmungen über das Rekurs- und Beschwerdeverfahren bei Einschätzungen für die Staatssteuern gelten sinngemäss.
 
-###### § 186[^81]
+###### § 186[^82]
 
 # Zweiter Teil: Gemeindesteuern
 
@@ -2075,7 +2077,7 @@ Die Personalsteuer beträgt Fr. 24.
 
 ### A. Allgemeine Bestimmungen
 
-###### § 205[^82] I. Steuerarten
+###### § 205[^83] I. Steuerarten
 
 Die politischen Gemeinden erheben eine Grundstückgewinnsteuer.
 
@@ -2122,7 +2124,7 @@ Gegen den Einspracheentscheid kann der Steuerpflichtige Rekurs beim Steuerrekurs
 
 Gegen den Entscheid des Steuerrekursgerichts[^71] können der Steuerpflichtige und die Gemeinde Beschwerde beim Verwaltungsgericht erheben. Die Bestimmungen über das Beschwerdeverfahren vor Verwaltungsgericht bei Einschätzungen für die Staatssteuern gelten sinngemäss.
 
-###### § 214[^75] 3. Beschwerde an das Bundesgericht
+###### § 214[^76] 3. Beschwerde an das Bundesgericht
 
 Das Recht, eine Beschwerde über einen Grundstückgewinnsteuerentscheid des Verwaltungsgerichts beim Bundesgericht zu erheben, steht dem Steuerpflichtigen, der Gemeinde, dem kantonalen Steueramt und der Eidgenössischen Steuerverwaltung zu.
 
@@ -2150,7 +2152,7 @@ Das Recht, eine Beschwerde über einen Grundstückgewinnsteuerentscheid des Verw
 - c. Landumlegungen zwecks Güterzusammenlegung, Quartierplanung, Grenzbereinigung, Abrundung landwirtschaftlicher Heimwesen sowie bei Landumlegungen im Enteignungsverfahren oder angesichts drohender Enteignung,
 - d. [^20] Umstrukturierungen im Sinne der §§ 19 Abs. 1 sowie 67 Abs. 1 und 3. Vorbehalten bleibt eine nachträgliche Erhebung der Grundstückgewinnsteuer im Nachsteuerverfahren nach den §§ 160–162 in Verbindung mit § 206, wenn die Voraussetzungen gemäss §§ 19 Abs. 2 sowie 67 Abs. 2 und 4 erfüllt sind,
 - e. und
-- f. . . .[^83]
+- f. . . .[^84]
 - g. [^6] vollständiger oder teilweiser Veräusserung eines zum betriebsnotwendigen Anlagevermögen gehörenden Grundstücks, soweit der Erlös innert angemessener Frist zum Erwerb oder zur Verbesserung eines zum betriebsnotwendigen Anlagevermögen gehörenden Ersatzgrundstücks in der Schweiz verwendet wird,
 - h. [^6] vollständiger oder teilweiser Veräusserung eines land- oder forstwirtschaftlichen Grundstücks, soweit der Erlös innert angemessener Frist zum Erwerb eines selbst bewirtschafteten Ersatzgrundstücks oder zur Verbesserung der eigenen, selbst bewirtschafteten land- oder forstwirtschaftlichen Grundstücke in der Schweiz verwendet wird,
 - i. [^6] Veräusserung einer dauernd und ausschliesslich selbst genutzten Wohnliegenschaft (Einfamilienhaus oder Eigentumswohnung), soweit der Erlös innert angemessener Frist zum Erwerb oder zum Bau einer gleichgenutzten Ersatzliegenschaft in der Schweiz verwendet wird.
@@ -2165,7 +2167,7 @@ Von der Grundstückgewinnsteuer befreit sind nur Gewinne bei Handänderungen an 
 
 - a. des Bundes und seiner Anstalten nach Massgabe des Bundesrechts,
 - b. des Kantons und seiner Anstalten, der zürcherischen Gemeinden und ihrer Anstalten sowie der Zweckverbände von Gemeinden im Sinn des Gemeinderechts, sofern die Grundstücke unmittelbar öffentlichen oder gemeinnützigen Zwecken oder Kultuszwecken gedient haben,
-- c. [^84][^48] von ausländischen Staaten im Rahmen von § 61 lit. j,
+- c. [^85][^48] von ausländischen Staaten im Rahmen von § 61 lit. j,
 - d. [^26] der vom Bund konzessionierten Verkehrs- und Infrastrukturunternehmen gemäss § 61 lit. l, insoweit die Gewinne in einem Zeitraum anfielen, während dessen die Grundstücke eine notwendige Beziehung zur konzessionierten Tätigkeit hatten.
 
 ###### § 219 IV. Steuerobjekt – 1. Grundstückgewinn
@@ -2197,7 +2199,7 @@ Von der Grundstückgewinnsteuer befreit sind nur Gewinne bei Handänderungen an 
 - c. übliche Mäklerprovisionen und Insertionskosten für Erwerb und Veräusserung,
 - d. mit der Handänderung verbundene Abgaben,
 - e. Baukreditzinsen bei Liegenschaften im Geschäftsvermögen,
-- f. [^85] der geleistete Mehrwertausgleich für Planungsvorteile.
+- f. [^86] der geleistete Mehrwertausgleich für Planungsvorteile.
 
 <sup>2</sup> Natürliche und juristische Personen, welche mit Liegenschaften handeln, können weitere mit der Liegenschaft zusammenhängende Aufwendungen geltend machen, soweit sie auf deren Berücksichtigung bei der Einkommens- oder Gewinnsteuer ausdrücklich verzichtet haben.
 
@@ -2219,7 +2221,7 @@ Werden zu verschiedenen Zeiten erworbene Grundstücke oder Anteile an solchen zu
 
 <sup>3</sup> Verluste aus Teilveräusserungen können nach vollständiger Veräusserung des Grundstücks den Anlagekosten der mit Gewinn veräusserten Parzellen anteilmässig zugerechnet werden.
 
-###### § 224a[^86] 7. Anrechnung von Geschäftsverlusten
+###### § 224a[^87] 7. Anrechnung von Geschäftsverlusten
 
 <sup>1</sup> Schliesst das Geschäftsjahr, in dem ein Grundstückgewinn auf einem zum Geschäftsvermögen gehörenden Grundstück erzielt wurde, mit einem Verlust ab, der bei der Einkommens- oder Gewinnsteuer in der massgebenden Steuerperiode nicht verrechnet werden kann, so kann dieser vom steuerbaren Grundstückgewinn abgezogen werden.
 
@@ -2280,7 +2282,7 @@ Der Steuerpflichtige hat dem Gemeindesteueramt innert 30 Tagen nach der Handänd
 
 ### C. Handänderungssteuer
 
-§§ 227–233.[^87]
+§§ 227–233.[^88]
 
 # Dritter Teil: Steuerstrafrecht
 
@@ -2339,7 +2341,7 @@ Wer einer Pflicht, die ihm nach den Bestimmungen dieses Gesetzes oder nach einer
 - a. die Widerhandlung keiner Steuerbehörde bekannt ist und
 - b. die Person die Behörden bei der Berichtigung des Inventars vorbehaltlos unterstützt.
 
-###### § 239[^88]
+###### § 239[^89]
 
 ###### § 240 6. Steuerhinterziehung von Ehegatten
 
@@ -2368,8 +2370,8 @@ Wer einer Pflicht, die ihm nach den Bestimmungen dieses Gesetzes oder nach einer
 <sup>2</sup> Die straflose Selbstanzeige kann auch eingereicht werden
 
 - a. nach einer Änderung der Firma oder einer Verlegung des Sitzes innerhalb der Schweiz,
-- b. nach einer Umwandlung nach den Art. 53–68 des Fusionsgesetzes vom 3. Oktober 2003 (FusG)[^89] durch die neue juristische Person für die vor der Umwandlung begangenen Steuerhinterziehungen,
-- c. nach einer Absorption (Art. 3 Abs. 1 Bst. a FusG[^89]) oder Abspaltung (Art. 29 Bst. b FusG[^89]) durch die weiterbestehende juristische Person für die vor der Absorption oder Abspaltung begangenen Steuerhinterziehungen.
+- b. nach einer Umwandlung nach den Art. 53–68 des Fusionsgesetzes vom 3. Oktober 2003 (FusG)[^90] durch die neue juristische Person für die vor der Umwandlung begangenen Steuerhinterziehungen,
+- c. nach einer Absorption (Art. 3 Abs. 1 Bst. a FusG[^90]) oder Abspaltung (Art. 29 Bst. b FusG[^90]) durch die weiterbestehende juristische Person für die vor der Absorption oder Abspaltung begangenen Steuerhinterziehungen.
 
 <sup>3</sup> Die straflose Selbstanzeige muss von den Organen oder Vertretern der juristischen Person eingereicht werden. Von einer Strafverfolgung gegen diese Organe oder Vertreter wird abgesehen und ihre Solidarhaftung entfällt.
 
@@ -2379,7 +2381,7 @@ Wer einer Pflicht, die ihm nach den Bestimmungen dieses Gesetzes oder nach einer
 
 <sup>6</sup> Nach Beendigung der Steuerpflicht einer juristischen Person in der Schweiz kann keine Selbstanzeige mehr eingereicht werden.
 
-###### § 242[^79] IV. Verjährung der Strafverfolgung
+###### § 242[^80] IV. Verjährung der Strafverfolgung
 
 <sup>1</sup> Die Strafverfolgung wegen Verletzung von Verfahrenspflichten verjährt drei Jahre und diejenige wegen versuchter Steuerhinterziehung sechs Jahre nach dem rechtskräftigen Abschluss des Verfahrens, in dem die Verfahrenspflichten verletzt oder die Steuern zu hinterziehen versucht wurden.
 
@@ -2398,7 +2400,7 @@ Wer einer Pflicht, die ihm nach den Bestimmungen dieses Gesetzes oder nach einer
 
 ###### § 244 b. Eröffnung des Verfahrens
 
-<sup>1</sup> Die Einleitung des Strafverfahrens wegen Steuerhinterziehung wird dem Angeschuldigten unter Angabe des Anfangsverdachts schriftlich eröffnet. Der Angeschuldigte wird auf sein Recht hingewiesen, die Aussage und seine Mitwirkung zu verweigern.[^75]
+<sup>1</sup> Die Einleitung des Strafverfahrens wegen Steuerhinterziehung wird dem Angeschuldigten unter Angabe des Anfangsverdachts schriftlich eröffnet. Der Angeschuldigte wird auf sein Recht hingewiesen, die Aussage und seine Mitwirkung zu verweigern.[^76]
 
 <sup>2</sup> Die Einleitung des Strafverfahrens wegen Verletzung von Verfahrenspflichten kann direkt durch Erlass eines Strafbescheids erfolgen.
 
@@ -2408,7 +2410,7 @@ Wer einer Pflicht, die ihm nach den Bestimmungen dieses Gesetzes oder nach einer
 
 <sup>2</sup> Handelt es sich beim Gegenstand des Strafverfahrens nicht um einen Bagatellfall und bietet dieser in tatsächlicher oder rechtlicher Hinsicht Schwierigkeiten, denen der Angeschuldigte nicht gewachsen ist, wird diesem auf sein Begehren hin ein amtlicher Verteidiger bestellt, wenn er nicht über die Mittel zur Bezahlung eines Verteidigers verfügt.
 
-<sup>3</sup> Über das Begehren um Bestellung eines amtlichen Verteidigers entscheidet bis zum Eingang eines allfälligen Begehrens um gerichtliche Beurteilung die Finanzdirektion. Nach Eingang eines solchen Begehrens obliegt der Entscheid dem Verwaltungsgericht.[^75]
+<sup>3</sup> Über das Begehren um Bestellung eines amtlichen Verteidigers entscheidet bis zum Eingang eines allfälligen Begehrens um gerichtliche Beurteilung die Finanzdirektion. Nach Eingang eines solchen Begehrens obliegt der Entscheid dem Verwaltungsgericht.[^76]
 
 ###### § 246 d. Dolmetscher
 
@@ -2422,7 +2424,7 @@ Kann der Angeschuldigte dem Strafverfahren wegen Steuerhinterziehung nicht folge
 
 <sup>1</sup> Das kantonale Steueramt oder das Gemeindesteueramt untersucht den Sachverhalt. Insbesondere können der Angeschuldigte befragt und Zeugen einvernommen werden.
 
-<sup>2</sup> Beweismittel aus einem Nachsteuerverfahren dürfen in einem Strafverfahren wegen Steuerhinterziehung nur dann verwendet werden, wenn sie weder unter Androhung einer Einschätzung nach pflichtgemässem Ermessen im Sinne von § 139 Abs. 2 noch unter Androhung einer Busse wegen Verletzung von Verfahrenspflichten beschafft wurden.[^90]
+<sup>2</sup> Beweismittel aus einem Nachsteuerverfahren dürfen in einem Strafverfahren wegen Steuerhinterziehung nur dann verwendet werden, wenn sie weder unter Androhung einer Einschätzung nach pflichtgemässem Ermessen im Sinne von § 139 Abs. 2 noch unter Androhung einer Busse wegen Verletzung von Verfahrenspflichten beschafft wurden.[^91]
 
 <sup>3</sup> Der Angeschuldigte kann in die Akten Einsicht nehmen, sobald dies ohne Gefährdung des Untersuchungszwecks möglich ist. Im Übrigen gelten die im ordentlichen Einschätzungsverfahren anwendbaren Bestimmungen über die Verfahrensrechte des Steuerpflichtigen und die Mitwirkungspflichten von Drittpersonen und Amtsstellen sinngemäss.
 
@@ -2442,11 +2444,11 @@ Kann der Angeschuldigte dem Strafverfahren wegen Steuerhinterziehung nicht folge
 
 ###### § 251 i. Strafbescheid
 
-<sup>1</sup> Der Strafbescheid wird schriftlich erlassen; er nennt den Angeschuldigten, die Tat, die massgebliche Strafbestimmung, die Beweismittel, die Strafe und weist auf das Recht auf Einspracheerhebung hin. Zudem werden Kosten berechnet.[^75]
+<sup>1</sup> Der Strafbescheid wird schriftlich erlassen; er nennt den Angeschuldigten, die Tat, die massgebliche Strafbestimmung, die Beweismittel, die Strafe und weist auf das Recht auf Einspracheerhebung hin. Zudem werden Kosten berechnet.[^76]
 
 <sup>2</sup> Der Strafbescheid ist kurz zu begründen.
 
-###### § 251a[^90] j. Einsprache
+###### § 251a[^91] j. Einsprache
 
 <sup>1</sup> Gegen den Strafbescheid können der Angeschuldigte und die Gemeinde innert 30 Tagen nach Zustellung beim kantonalen Steueramt schriftlich Einsprache erheben. Die Gemeinde kann auch gegen eine Einstellungsverfügung Einsprache erheben.
 
@@ -2458,7 +2460,7 @@ Kann der Angeschuldigte dem Strafverfahren wegen Steuerhinterziehung nicht folge
 
 <sup>5</sup> Wird innert Frist keine Einsprache erhoben oder wird diese zurückgezogen, entspricht der Strafbescheid oder die Einstellungsverfügung einem rechtskräftigen Urteil.
 
-###### § 252[^75] 2. Gerichtliche Beurteilung durch das Verwaltungsgericht – a. Begehren um gerichtliche Beurteilung
+###### § 252[^76] 2. Gerichtliche Beurteilung durch das Verwaltungsgericht – a. Begehren um gerichtliche Beurteilung
 
 <sup>1</sup> Der Angeschuldigte und die Gemeinde können innert 30 Tagen nach Zustellung des Einspracheentscheides beim kantonalen Steueramt schriftlich Beurteilung durch das Verwaltungsgericht verlangen.
 
@@ -2474,7 +2476,7 @@ Kann der Angeschuldigte dem Strafverfahren wegen Steuerhinterziehung nicht folge
 
 <sup>1</sup> Das Begehren um gerichtliche Beurteilung wird mit den Akten unverzüglich an das Verwaltungsgericht überwiesen.
 
-<sup>2</sup> Als Anklage gilt:[^75]
+<sup>2</sup> Als Anklage gilt:[^76]
 
 - a. der Einspracheentscheid,
 - b. das Begehren, wenn es von der Gemeinde gestellt und damit eine Bestrafung oder eine höhere Strafe beantragt wird.
@@ -2497,7 +2499,7 @@ Kann der Angeschuldigte dem Strafverfahren wegen Steuerhinterziehung nicht folge
 
 ###### § 256 e. Erscheinungspflicht des Angeschuldigten
 
-<sup>1</sup> Der Angeschuldigte hat persönlich vor dem Verwaltungsgericht zu erscheinen. Das Verwaltungsgericht kann das persönliche Erscheinen aus wichtigen Gründen erlassen.[^75]
+<sup>1</sup> Der Angeschuldigte hat persönlich vor dem Verwaltungsgericht zu erscheinen. Das Verwaltungsgericht kann das persönliche Erscheinen aus wichtigen Gründen erlassen.[^76]
 
 <sup>2</sup> Bleibt der Angeschuldigte der Verhandlung fern, ohne dass ihm das persönliche Erscheinen erlassen worden ist, wird Rückzug seines Begehrens um gerichtliche Beurteilung angenommen.
 
@@ -2507,7 +2509,7 @@ Kann der Angeschuldigte dem Strafverfahren wegen Steuerhinterziehung nicht folge
 
 Soweit die vorstehenden Bestimmungen nichts anderes vorschreiben, gelten die Bestimmungen über das Rekursverfahren bei Einschätzungen für die Staatssteuern sinngemäss.
 
-###### § 258[^75] 3. Beschwerde an das Bundesgericht
+###### § 258[^76] 3. Beschwerde an das Bundesgericht
 
 Gegen den Entscheid des Verwaltungsgerichts können der Verurteilte, die Gemeinde, das kantonale Steueramt und die Eidgenössische Steuerverwaltung Beschwerde beim Bundesgericht erheben.
 
@@ -2521,13 +2523,13 @@ Werden der Strafbescheid oder die Einstellungsverfügung nur hinsichtlich der Ko
 
 <sup>2</sup> Alle übrigen Bussen werden durch das kantonale Steueramt bezogen und fallen in die Staatskasse.
 
-<sup>3</sup> Die Bestimmungen über den Steuerbezug und den Steuererlass für die Staatssteuern gelten sinngemäss.[^75]
+<sup>3</sup> Die Bestimmungen über den Steuerbezug und den Steuererlass für die Staatssteuern gelten sinngemäss.[^76]
 
 ## B. Steuervergehen
 
 ###### § 261 I. Steuerbetrug
 
-<sup>1</sup> Wer zum Zweck der Steuerhinterziehung im Sinn von §§ 235–237 gefälschte, verfälschte oder inhaltlich unwahre Urkunden wie Geschäftsbücher, Bilanzen, Erfolgsrechnungen oder Lohnausweise und andere Bescheinigungen Dritter zur Täuschung gebraucht, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft. Eine bedingte Strafe kann mit Busse bis zu Fr. 10 000 verbunden werden.[^79]
+<sup>1</sup> Wer zum Zweck der Steuerhinterziehung im Sinn von §§ 235–237 gefälschte, verfälschte oder inhaltlich unwahre Urkunden wie Geschäftsbücher, Bilanzen, Erfolgsrechnungen oder Lohnausweise und andere Bescheinigungen Dritter zur Täuschung gebraucht, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft. Eine bedingte Strafe kann mit Busse bis zu Fr. 10 000 verbunden werden.[^80]
 
 <sup>2</sup> Die Bestrafung wegen Steuerhinterziehung bleibt vorbehalten.
 
@@ -2535,7 +2537,7 @@ Werden der Strafbescheid oder die Einstellungsverfügung nur hinsichtlich der Ko
 
 ###### § 262 II. Veruntreuung von Quellensteuern
 
-<sup>1</sup> Wer zum Steuerabzug an der Quelle verpflichtet ist und abgezogene Steuern zu seinem oder eines andern Nutzen verwendet, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft. Eine bedingte Strafe kann mit Busse bis zu Fr. 10 000 verbunden werden.[^79]
+<sup>1</sup> Wer zum Steuerabzug an der Quelle verpflichtet ist und abgezogene Steuern zu seinem oder eines andern Nutzen verwendet, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft. Eine bedingte Strafe kann mit Busse bis zu Fr. 10 000 verbunden werden.[^80]
 
 <sup>2</sup> Werden Quellensteuern im Geschäftsbereich einer juristischen Person, eines Personenunternehmens, einer Körperschaft oder Anstalt des öffentlichen Rechts veruntreut, ist Abs. 1 auf die Personen anwendbar, die für sie gehandelt haben oder hätten handeln sollen.
 
@@ -2545,9 +2547,9 @@ Werden der Strafbescheid oder die Einstellungsverfügung nur hinsichtlich der Ko
 
 <sup>1</sup> Das Verfahren richtet sich nach der Strafprozessordnung.
 
-<sup>2</sup> Letztinstanzliche Entscheide unterliegen der Beschwerde in Strafsachen an das Bundesgericht.[^75]
+<sup>2</sup> Letztinstanzliche Entscheide unterliegen der Beschwerde in Strafsachen an das Bundesgericht.[^76]
 
-###### § 264[^79] IV. Verjährung der Strafverfolgung
+###### § 264[^80] IV. Verjährung der Strafverfolgung
 
 <sup>1</sup> Die Strafverfolgung der Steuervergehen verjährt 15 Jahre, nachdem der Täter die letzte strafbare Handlung ausgeführt hat.
 
@@ -2561,7 +2563,7 @@ Der Regierungsrat erlässt die zur Ausführung dieses Gesetzes erforderlichen Ve
 
 ###### § 266 II. Änderung oder Kündigung des Konkordates über den Ausschluss von Steuerabkommen
 
-Der Regierungsrat ist ermächtigt, mit Genehmigung des Kantonsrates Änderungen des Konkordates über den Ausschluss von Steuerabkommen vom 10. Dezember 1948[^91] zuzustimmen oder dieses Konkordat zu kündigen.
+Der Regierungsrat ist ermächtigt, mit Genehmigung des Kantonsrates Änderungen des Konkordates über den Ausschluss von Steuerabkommen vom 10. Dezember 1948[^92] zuzustimmen oder dieses Konkordat zu kündigen.
 
 ###### § 267 III. Mitwirkung kantonaler Behörden
 
@@ -2587,7 +2589,7 @@ Mit dem Inkrafttreten dieses Gesetzes wird das Steuergesetz vom 8. Juli 1951 auf
 
 ###### § 271 4. Renten aus obligatorischer Unfallversicherung
 
-Renten aufgrund des Bundesgesetzes über die Unfallversicherung für Nichtberufsunfälle[^92], die vor dem 1. Januar 1986 eintraten, werden zu drei Fünfteln besteuert, wenn die Rente ausschliesslich aus eigenen Mitteln erworben worden ist; ist sie teilweise, mindestens aber zu 20 Prozent aus eigenen Mitteln erworben worden, wird sie zu vier Fünfteln besteuert.
+Renten aufgrund des Bundesgesetzes über die Unfallversicherung für Nichtberufsunfälle[^93], die vor dem 1. Januar 1986 eintraten, werden zu drei Fünfteln besteuert, wenn die Rente ausschliesslich aus eigenen Mitteln erworben worden ist; ist sie teilweise, mindestens aber zu 20 Prozent aus eigenen Mitteln erworben worden, wird sie zu vier Fünfteln besteuert.
 
 ###### § 272 5. Beiträge an Einrichtungen der beruflichen Vorsorge für den Einkauf von Beitragsjahren
 
@@ -2633,7 +2635,7 @@ Die Einkommens- und Vermögenssteuern für die Steuerperiode 1999 (Übergangsper
 
 <sup>4</sup> Im Übrigen gelten jedoch die §§ 71, 76 und 82.
 
-###### § 279[^93]
+###### § 279[^94]
 
 ###### § 280 9. Einsprache- und Rechtsmittelverfahren
 
@@ -2647,7 +2649,7 @@ Die Einkommens- und Vermögenssteuern für die Steuerperiode 1999 (Übergangsper
 
 Das Verfahren und die Zuständigkeiten für den Steuerbezug, einschliesslich der Festsetzung der Steuertarife und der Sozialabzüge, in den Steuerjahren bis und mit 1998 richten sich vollumfänglich nach dem alten Recht.
 
-###### § 282[^81]
+###### § 282[^82]
 
 ###### § 282a[^12] 12. Kapitalversicherungen mit Einmalprämie
 
@@ -2663,11 +2665,11 @@ Auszahlungen aus rückkaufsfähigen Kapitalversicherungen mit Einmalprämie werd
 
 <sup>4</sup> Werden Beteiligungen gemäss § 72, die vor dem 1. Januar 1997 zu Gewinnsteuerwerten in eine nach den §§ 73 und 74 besteuerte Kapitalgesellschaft oder Genossenschaft gelangt sind, innert zehn Jahren veräussert oder aufgewertet, wird eine Jahressteuer von 6 Prozent des Kapital- oder Aufwertungsgewinnes erhoben. Auf diesem Gewinn werden keine Abzüge gewährt.
 
-###### § 283[^94]
+###### § 283[^95]
 
 ###### § 284 VI. Änderung bisherigen Rechts
 
-Das EG zum ZGB vom 2. April 1911[^95] wird wie folgt geändert: . . .
+Das EG zum ZGB vom 2. April 1911[^96] wird wie folgt geändert: . . .
 
 ###### § 285 VII. Inkrafttreten des neuen Gesetzes
 
@@ -2729,7 +2731,7 @@ Die Ausgabe von Gratisaktien, Gratisnennwerterhöhungen und dergleichen werden b
 
 <sup>4</sup> Abschreibungen auf stillen Reserven einschliesslich des selbst geschaffenen Mehrwerts, die bei Ende der Besteuerung nach §§ 73 oder 74 bisherigen Rechts aufgedeckt wurden, werden in die Berechnung der Entlastungsbegrenzung nach § 65 c einbezogen.
 
-###### § 3[^96] Unterstützung besonders betroffener Gemeinden
+###### § 3[^97] Unterstützung besonders betroffener Gemeinden
 
 <sup>1</sup> Der Kanton unterstützt die von der Änderung von § 71 besonders betroffenen politischen Gemeinden im Jahr des Inkrafttretens dieser Änderung und in den drei folgenden Jahren mit jährlich insgesamt 20 Millionen Franken.
 
@@ -2743,7 +2745,7 @@ Die Ausgabe von Gratisaktien, Gratisnennwerterhöhungen und dergleichen werden b
 
 <sup>6</sup> Der Kanton überweist die Unterstützungsleistung den besonders betroffenen Gemeinden per Ende November des betreffenden Jahres.
 
-###### § 4[^96] Unterstützung der Landeskirchen
+###### § 4[^97] Unterstützung der Landeskirchen
 
 <sup>1</sup> Der Kanton überweist der Evangelisch-reformierten Landeskirche des Kantons Zürich, der Römisch-katholischen Körperschaft des Kantons Zürich sowie der Christkatholischen Kirchgemeinde Zürich im Jahr des Inkrafttretens der Änderung von § 71 und in den folgenden vier Jahren jährlich per Ende November insgesamt 5 Millionen Franken.
 
@@ -2820,36 +2822,37 @@ Die Ausgabe von Gratisaktien, Gratisnennwerterhöhungen und dergleichen werden b
 [^69]: Eingefügt durch G vom 4. Juli 2011 (OS 66, 834; ABl 2010, 1940). In Kraft seit 1. Januar 2012.
 [^70]: Fassung gemäss G vom 4. Juli 2011 (OS 66, 834; ABl 2010, 1940). In Kraft seit 1. Januar 2012.
 [^71]: Fassung gemäss G über die Unterstellung der Steuerrekurskommissionen und der Baurekurskommissionen unter das Verwaltungsgericht vom 13. September 2010 (OS 65, 953; ABl 2010, 266). In Kraft seit 1. Januar 2011.
-[^72]: LS 211.1.
-[^73]: LS 175.2.
-[^74]: Eingefügt durch G über die Unterstellung der Steuerrekurskommissionen und der Baurekurskommissionen unter das Verwaltungsgericht vom 13. September 2010 (OS 65, 953; ABl 2010, 266). In Kraft seit 1. Januar 2011.
-[^75]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
-[^76]: LS 170.4.
-[^77]: Fassung gemäss G über die Information und den Datenschutz vom 12. Februar 2007 (OS 62, 121; ABl 2005, 1283). In Kraft seit 1. Oktober 2008 (OS 63, 317).
-[^78]: Fassung gemäss G vom 25. April 2005 (OS 60, 319; ABl 2004, 810). In Kraft seit 1. Juli 2006.
-[^79]: Fassung gemäss G vom 4. April 2016 (OS 71, 443; ABl 2015-05-15). In Kraft seit 1. Januar 2017.
-[^80]: SR 281.1.
-[^81]: Aufgehoben durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
-[^82]: Fassung gemäss G vom 30. November 2003 (OS 59, 51; ABl 2003, 2122). In Kraft seit 1. Januar 2005 (OS 59, 52).
-[^83]: Aufgehoben durch G vom 27. Juni 2005 (OS 60, 349; ABl 2005, 233). In Kraft seit 1. Januar 2006.
-[^84]: Fassung gemäss G über die anerkannten jüdischen Gemeinden vom 9. Juli 2007 (OS 62, 476; ABl 2006, 634). In Kraft seit 1. Januar 2008.
-[^85]: Eingefügt durch Mehrwertausgleichsgesetz vom 28. Oktober 2019 (OS 75, 626; ABl 2018-02-16). In Kraft seit 1. Januar 2021.
-[^86]: Eingefügt durch G vom 23. Oktober 2017 (OS 73, 583; ABl 2015-01-09). In Kraft seit 1. Januar 2019.
-[^87]: Aufgehoben durch G vom 30. November 2003 (OS 59, 51; ABl 2003, 2122). In Kraft seit 1. Januar 2005 (OS 59, 52).
-[^88]: Aufgehoben durch G vom 5. November 2007 (OS 63, 65; ABl 2007, 14). In Kraft seit 1. Januar 2008.
-[^89]: SR 221.301.
-[^90]: Eingefügt durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
-[^91]: LS 671.1.
-[^92]: SR 832.20.
-[^93]: Aufgehoben durch G vom 23. Oktober 2017 (OS 73, 583; ABl 2015-01-09). In Kraft seit 1. Januar 2019.
-[^94]: Aufgehoben durch G vom 17. September 2012 (OS 68, 46; ABl 2011, 3254). In Kraft seit 1. Januar 2013.
-[^95]: LS 230.
-[^96]: Eingefügt durch G vom 1. April 2019 (OS 74, 535; ABl 2018-09-28). In Kraft seit 1. Januar 2021.
-[^97]: Eingefügt durch G vom 9. Juli 2007 (OS 63, 7; ABl 2007, 465). In Kraft seit 1. Januar 2008.
-[^98]: Fassung gemäss G vom 7. Juni 2010 (OS 65, 632; ABl 2009, 716). In Kraft seit 1. Januar 2011.
-[^99]: Fassung gemäss G vom 17. September 2012 (OS 68, 44; ABl 2012-07-06). In Kraft seit 1. Januar 2013.
-[^100]: Eingefügt durch G vom 9. Dezember 2013 (OS 69, 296; ABl 2013-02-08). In Kraft seit 1. Januar 2015.
-[^101]: Fassung gemäss G vom 9. Dezember 2013 (OS 69, 296; ABl 2013-02-08). In Kraft seit 1. Januar 2015.
-[^102]: Fassung gemäss G vom 20. Oktober 2014 (OS 70, 94; ABl 2014-03-21). In Kraft seit 1. Januar 2016.
-[^103]: Fassung gemäss G vom 8. Dezember 2014 (OS 70, 249; ABl 2014-06-06). In Kraft seit 1. Januar 2016.
-[^104]: Fassung gemäss G vom 12. Dezember 2016 (OS 72, 421; ABl 2017-04-21). In Kraft seit 1. Januar 2018.
+[^72]: Eingefügt durch G vom 30. November 2020 (OS 76, 198; ABl 2020-02-28). In Kraft seit 1. Juli 2021.
+[^73]: LS 211.1.
+[^74]: LS 175.2.
+[^75]: Eingefügt durch G über die Unterstellung der Steuerrekurskommissionen und der Baurekurskommissionen unter das Verwaltungsgericht vom 13. September 2010 (OS 65, 953; ABl 2010, 266). In Kraft seit 1. Januar 2011.
+[^76]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
+[^77]: LS 170.4.
+[^78]: Fassung gemäss G über die Information und den Datenschutz vom 12. Februar 2007 (OS 62, 121; ABl 2005, 1283). In Kraft seit 1. Oktober 2008 (OS 63, 317).
+[^79]: Fassung gemäss G vom 25. April 2005 (OS 60, 319; ABl 2004, 810). In Kraft seit 1. Juli 2006.
+[^80]: Fassung gemäss G vom 4. April 2016 (OS 71, 443; ABl 2015-05-15). In Kraft seit 1. Januar 2017.
+[^81]: SR 281.1.
+[^82]: Aufgehoben durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
+[^83]: Fassung gemäss G vom 30. November 2003 (OS 59, 51; ABl 2003, 2122). In Kraft seit 1. Januar 2005 (OS 59, 52).
+[^84]: Aufgehoben durch G vom 27. Juni 2005 (OS 60, 349; ABl 2005, 233). In Kraft seit 1. Januar 2006.
+[^85]: Fassung gemäss G über die anerkannten jüdischen Gemeinden vom 9. Juli 2007 (OS 62, 476; ABl 2006, 634). In Kraft seit 1. Januar 2008.
+[^86]: Eingefügt durch Mehrwertausgleichsgesetz vom 28. Oktober 2019 (OS 75, 626; ABl 2018-02-16). In Kraft seit 1. Januar 2021.
+[^87]: Eingefügt durch G vom 23. Oktober 2017 (OS 73, 583; ABl 2015-01-09). In Kraft seit 1. Januar 2019.
+[^88]: Aufgehoben durch G vom 30. November 2003 (OS 59, 51; ABl 2003, 2122). In Kraft seit 1. Januar 2005 (OS 59, 52).
+[^89]: Aufgehoben durch G vom 5. November 2007 (OS 63, 65; ABl 2007, 14). In Kraft seit 1. Januar 2008.
+[^90]: SR 221.301.
+[^91]: Eingefügt durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
+[^92]: LS 671.1.
+[^93]: SR 832.20.
+[^94]: Aufgehoben durch G vom 23. Oktober 2017 (OS 73, 583; ABl 2015-01-09). In Kraft seit 1. Januar 2019.
+[^95]: Aufgehoben durch G vom 17. September 2012 (OS 68, 46; ABl 2011, 3254). In Kraft seit 1. Januar 2013.
+[^96]: LS 230.
+[^97]: Eingefügt durch G vom 1. April 2019 (OS 74, 535; ABl 2018-09-28). In Kraft seit 1. Januar 2021.
+[^98]: Eingefügt durch G vom 9. Juli 2007 (OS 63, 7; ABl 2007, 465). In Kraft seit 1. Januar 2008.
+[^99]: Fassung gemäss G vom 7. Juni 2010 (OS 65, 632; ABl 2009, 716). In Kraft seit 1. Januar 2011.
+[^100]: Fassung gemäss G vom 17. September 2012 (OS 68, 44; ABl 2012-07-06). In Kraft seit 1. Januar 2013.
+[^101]: Eingefügt durch G vom 9. Dezember 2013 (OS 69, 296; ABl 2013-02-08). In Kraft seit 1. Januar 2015.
+[^102]: Fassung gemäss G vom 9. Dezember 2013 (OS 69, 296; ABl 2013-02-08). In Kraft seit 1. Januar 2015.
+[^103]: Fassung gemäss G vom 20. Oktober 2014 (OS 70, 94; ABl 2014-03-21). In Kraft seit 1. Januar 2016.
+[^104]: Fassung gemäss G vom 8. Dezember 2014 (OS 70, 249; ABl 2014-06-06). In Kraft seit 1. Januar 2016.
+[^105]: Fassung gemäss G vom 12. Dezember 2016 (OS 72, 421; ABl 2017-04-21). In Kraft seit 1. Januar 2018.
