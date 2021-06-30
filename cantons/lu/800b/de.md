@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "800b"
 title: "Verordnung zum Spitalgesetz"
 lang: "de"
-version: "2019-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/800b/versions/3333/show_as_json"
+version: "2021-07-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/800b/versions/3761/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11631"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Spitalgesetz
 
-vom 22.11.2011 (Stand 01.01.2019)
+vom 22.11.2011 (Stand 01.07.2021)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -110,11 +110,11 @@ beschliesst:
 
 # 3 Kantonale Spitäler
 
-## 3.1 Spitalräte
+## 3.1 Spitalrat der Luzerner Psychiatrie \*
 
 ###### § 13 Wahl und Abberufung
 
-<sup>1</sup> Der Regierungsrat wählt für die beiden Unternehmen «Luzerner Kantonsspital» und «Luzerner Psychiatrie» je einen Spitalrat und aus deren Mitte den Präsidenten oder die Präsidentin. Im Übrigen konstituieren sich die Spitalräte selbst.
+<sup>1</sup> Der Regierungsrat wählt für die Luzerner Psychiatrie einen Spitalrat und aus dessen Mitte den Präsidenten oder die Präsidentin. Im Übrigen konstituiert sich der Spitalrat selbst. \*
 
 <sup>2</sup> Aus wichtigen Gründen kann der Regierungsrat einzelne Mitglieder oder den ganzen Spitalrat vorzeitig abberufen.
 
@@ -129,8 +129,8 @@ beschliesst:
 <sup>1</sup> Die jährliche Grundentschädigung beträgt: \*
 
 - a. \* für Mitglieder 8500 bis 20 000 Franken;
-- b. \* für den Präsidenten oder die Präsidentin 20 000 bis 50 000 Franken zuzüglich einer pauschalen Entschädigung für Reisespesen bis maximal 3000 Franken;
-- c. \* für den Vizepräsidenten oder die Vizepräsidentin des Spitalrates des Luzerner Kantonsspitals 22 000 Franken.
+- b. \* für den Präsidenten oder die Präsidentin 20 000 bis 50 000 Franken zuzüglich einer pauschalen Entschädigung für Reisespesen bis maximal 3000 Franken.
+- c. \* …
 
 Die Höhe der Grundentschädigung wird im Wahlakt festgelegt.
 
@@ -178,10 +178,14 @@ G 2011 340
 | Titel 2.3 | 09.01.2018 | 01.01.2018 | eingefügt | G 2018-007 |
 | § 12a | 09.01.2018 | 01.01.2018 | eingefügt | G 2018-007 |
 | § 12a Abs. 2 | 06.11.2018 | 01.01.2019 | geändert | G 2018-065 |
+| Titel 3.1 | 15.06.2021 | 01.07.2021 | geändert | G 2021-041 |
+| § 13 Abs. 1 | 15.06.2021 | 01.07.2021 | geändert | G 2021-041 |
 | § 15 Abs. 1 | 15.12.2015 | 01.01.2016 | geändert | G 2015 371 |
 | § 15 Abs. 1, a. | 15.12.2015 | 01.01.2016 | eingefügt | G 2015 371 |
 | § 15 Abs. 1, b. | 15.12.2015 | 01.01.2016 | eingefügt | G 2015 371 |
+| § 15 Abs. 1, b. | 15.06.2021 | 01.07.2021 | geändert | G 2021-041 |
 | § 15 Abs. 1, c. | 15.12.2015 | 01.01.2016 | eingefügt | G 2015 371 |
+| § 15 Abs. 1, c. | 15.06.2021 | 01.07.2021 | aufgehoben | G 2021-041 |
 | § 15 Abs. 2 | 15.12.2015 | 01.01.2016 | geändert | G 2015 371 |
 | § 15 Abs. 2, a. | 15.12.2015 | 01.01.2016 | eingefügt | G 2015 371 |
 | § 15 Abs. 2, b. | 15.12.2015 | 01.01.2016 | eingefügt | G 2015 371 |
@@ -204,6 +208,10 @@ G 2011 340
 | 09.01.2018 | 01.01.2018 | Titel 2.3 | eingefügt | G 2018-007 |
 | 09.01.2018 | 01.01.2018 | § 12a | eingefügt | G 2018-007 |
 | 06.11.2018 | 01.01.2019 | § 12a Abs. 2 | geändert | G 2018-065 |
+| 15.06.2021 | 01.07.2021 | Titel 3.1 | geändert | G 2021-041 |
+| 15.06.2021 | 01.07.2021 | § 13 Abs. 1 | geändert | G 2021-041 |
+| 15.06.2021 | 01.07.2021 | § 15 Abs. 1, b. | geändert | G 2021-041 |
+| 15.06.2021 | 01.07.2021 | § 15 Abs. 1, c. | aufgehoben | G 2021-041 |
 
 [^1]: SRL Nr. 800a
 [^2]: Gemäss Änderung der SRL Nr. 37 vom 28. Oktober 2014, in Kraft seit dem 1. Januar 2015 (G 2014 369), wurde in den §§ 1, 6 und 12 die Bezeichnung «Dienststelle Gesundheit» durch «Dienststelle Gesundheit und Sport» ersetzt.
