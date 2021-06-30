@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "622.1"
 title: "Gesetz über die Finanzkontrolle"
 lang: "de"
-version: "2014-09-01"
-source: "https://www.lexfind.ch/tolv/110695/de"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/207284/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20654"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Gesetz
 über die Finanzkontrolle (Kantonales Finanzkontrollgesetz, KFKG)
-vom 01.12.1999 (Stand 01.09.2014)
+vom 01.12.1999 (Stand 01.07.2021)
 
 Der Grosse Rat des Kantons Bern,
 auf Antrag des Regierungsrates,
@@ -433,12 +433,12 @@ Werden die im Prüfungsbericht erwähnten Beanstandungen bestritten oder
 die festgestellten Mängel innert der angesetzten Frist nicht behoben, so entscheidet der Regierungsrat auf Antrag der Finanzkontrolle über die notwendigen Massnahmen. Der Entscheid des Regierungsrates wird der geprüften Stelle und der Finanzkontrolle mitgeteilt.
 2
 
-Das Verfahren vor dem Regierungsrat wird von der Justiz-, Gemeinde- und
-Kirchendirektion instruiert. Betrifft die Beanstandung die Justiz-, Gemeindeund Kirchendirektion, erfolgt die Instruktion durch die Staatskanzlei. Das Verfahren richtet sich sinngemäss nach den Vorschriften des Gesetzes vom 23.
-Mai 1989 über die Verwaltungsrechtspflege (VRPG1)). *
+Das Verfahren vor dem Regierungsrat wird von der Direktion für Inneres und
+Justiz instruiert. Betrifft die Beanstandung die Direktion für Inneres und Justiz,
+erfolgt die Instruktion durch die Staatskanzlei. Das Verfahren richtet sich sinngemäss nach den Vorschriften des Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG1)). *
 3
 
-Ist die Finanzkontrolle mit der Erledigung durch den Regierungsrat nicht einverstanden, unterbreitet sie dessen Entscheid mit ihrer Stellungnahme und ihrem Antrag der Finanzkommission oder der Geschäftsprüfungskommission ,
+Ist die Finanzkontrolle mit der Erledigung durch den Regierungsrat nicht einverstanden, unterbreitet sie dessen Entscheid mit ihrer Stellungnahme und ihrem Antrag der Finanzkommission oder der Geschäftsprüfungskommission,
 wenn diese eine Sonderprüfung angeordnet hat. *
 
 7.3 Öffentlichkeit
@@ -494,7 +494,7 @@ Folgende Erlasse werden geändert:
 Gesetz vom 8. November 1988 über den Grossen Rat (Grossratsgesetz;
 GRG)1)
 Gesetz vom 20. Juni 1995 über die Organisation des Regierungsrates
-und der Verwaltung (Organisationsgesetz, OrG)2)
+und der Verwaltung (Organisationsgesetz, OrG) 2)
 Gesetz vom 10. November 1987 über den Finanzhaushalt (Finanzhaushaltgesetz, FHG)3)
 Einführungsgesetz vom 23. Juni 1993 zum Bundesgesetz über die Altersund Hinterlassenenversicherung (EG AHVG)4)
 Einführungsgesetz vom 23. Juni 1993 zum Bundesgesetz über die Invalidenversicherung (EG IVG)5)
@@ -804,6 +804,8 @@ Beschluss
 17.03.2014
 17.03.2014
 17.03.2014
+07.04.2021
+07.04.2021
 
 622.1
 Inkrafttreten
@@ -831,6 +833,8 @@ Inkrafttreten
 01.09.2014
 01.09.2014
 01.09.2014
+01.07.2021
+01.07.2021
 
 Element
 Art. 10 Abs. 3
@@ -857,6 +861,8 @@ Art. 21
 Art. 22
 Art. 24
 Art. 28 Abs. 2, d
+Art. 27 Abs. 2
+Art. 27 Abs. 3
 
 Änderung
 geändert
@@ -878,6 +884,8 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -909,6 +917,8 @@ BAG-Fundstelle
 14-71
 14-71
 14-71
+21-033
+21-033
 
 622.1
 
@@ -1153,6 +1163,8 @@ Art. 24 Abs. 7
 Art. 24 Abs. 8
 Art. 27 Abs. 2
 Art. 27 Abs. 2
+Art. 27 Abs. 2
+Art. 27 Abs. 3
 Art. 27 Abs. 3
 Art. 27 Abs. 3
 Art. 27 Abs. 3
@@ -1180,9 +1192,11 @@ Beschluss
 09.02.2004
 09.02.2004
 04.06.2007
+07.04.2021
 04.06.2007
 19.01.2009
 04.06.2013
+07.04.2021
 04.06.2007
 04.06.2007
 17.03.2014
@@ -1206,9 +1220,11 @@ Inkrafttreten
 01.09.2004
 01.09.2004
 01.01.2008
+01.07.2021
 01.01.2008
 01.06.2010
 01.06.2014
+01.07.2021
 01.01.2008
 01.01.2008
 01.09.2014
@@ -1232,7 +1248,9 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -1258,9 +1276,11 @@ BAG-Fundstelle
 04-48
 04-48
 07-137
+21-033
 07-137
 09-86
 13-86
+21-033
 07-137
 07-137
 14-71
