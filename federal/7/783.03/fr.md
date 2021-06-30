@@ -4,8 +4,8 @@ sr: "783.03"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/348"
 title: "Ordonnance du 20 mai 2020 sur des mesures transitoires en faveur de la presse écrite en lien avec le coronavirus (COVID-19) (Ordonnance COVID-19 la presse écrite)"
 lang: "fr"
-version: "2020-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/348/20201201/fr/xml/fedlex-data-admin-ch-eli-cc-2020-348-20201201-fr-xml-1.xml"
+version: "2021-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/348/20210701/fr/xml/fedlex-data-admin-ch-eli-cc-2020-348-20210701-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance <br>sur des mesures transitoires en faveur de la presse écrite <br>e
 
 (Ordonnance COVID-19 presse écrite)
 
-du 20 mai 2020 (Etat le 1<sup>er</sup> décembre 2020)
+du 20 mai 2020 (Etat le 1<sup>er</sup> juillet 2021)
 
 Le Conseil fédéral suisse,
 
@@ -45,16 +45,16 @@ Jusqu’au 30 novembre 2020, la Confédération verse les contributions uniques 
 
 <sup>1bis</sup>
 
-Du 1<sup>er</sup> décembre 2020 au 30 juin 2021, elle verse les contributions uniques de soutien suivantes en faveur des quotidiens et hebdomadaires en abonnement:
+Du 1<sup>er</sup> décembre 2020 au 31 décembre 2021, elle verse les contributions uniques de soutien suivantes en faveur des quotidiens et hebdomadaires en abonnement:[^6]
 
 - a. 14,585 millions de francs en faveur des journaux visés à l’art. 2, let. a;
-- b. 5,835 millions de francs en faveur des journaux visés à l’art. 2, let b.[^6]
+- b. 5,835 millions de francs en faveur des journaux visés à l’art. 2, let b.[^7]
 
-<sup>1ter</sup> Si la présente ordonnance cesse de produire effet avant le 30 juin 2021, les montants prévus à l’al. 1<sup>bis</sup> sont réduits *pro rata temporis*.[^7]
+<sup>1ter</sup> Si la présente ordonnance cesse de produire effet avant le 31 décembre 2021, les montants figurant à l’al. 1<sup>bis</sup> sont réduits *pro rata temporis*.[^8]
 
-<sup>2</sup> Les contributions sont accordées en vue du financement de mesures transitoires temporaires et indépendamment du rabais pour la distribution visé à l’art. 16, al. 4, let. a, LPO[^8].
+<sup>2</sup> Les contributions sont accordées en vue du financement de mesures transitoires temporaires et indépendamment du rabais pour la distribution visé à l’art. 16, al. 4, let. a, LPO[^9].
 
-<sup>3</sup> Elles ne sont versées que si l’éditeur concerné s’engage par écrit vis-à-vis de l’Office fédéral de la communication (OFCOM) à ne pas verser de dividendes pour les exercices 2020 et 2021.[^9]
+<sup>3</sup> Elles ne sont versées que si l’éditeur concerné s’engage par écrit vis-à-vis de l’Office fédéral de la communication (OFCOM) à ne pas verser de dividendes pour les exercices 2020 et 2021.[^10]
 
 ###### Art. 4 Mesures transitoires
 
@@ -74,7 +74,7 @@ Du 1<sup>er</sup> décembre 2020 au 30 juin 2021, elle verse les contributions u
 
 <sup>3</sup> L’OFCOM annonce à La Poste Suisse les titres ayant droit à un soutien au sens de l’art. 2.
 
-<sup>4</sup> La Poste Suisse annonce à l’OFCOM les coûts selon l’art. 4 pour la distribution régulière des journaux visés à l’art. 2. L’éventuel rabais pour la distribution selon l’art. 16, al. 4, let. a, LPO[^10], doit être indiqué séparément.
+<sup>4</sup> La Poste Suisse annonce à l’OFCOM les coûts selon l’art. 4 pour la distribution régulière des journaux visés à l’art. 2. L’éventuel rabais pour la distribution selon l’art. 16, al. 4, let. a, LPO[^11], doit être indiqué séparément.
 
 <sup>5</sup> L’OFCOM verse à La Poste Suisse les contributions visées dans la présente ordonnance. La Poste Suisse crédite ces contributions aux éditeurs des journaux visés à l’art. 2 sur la prochaine facture.
 
@@ -90,16 +90,20 @@ Du 1<sup>er</sup> décembre 2020 au 30 juin 2021, elle verse les contributions u
 
 <sup>2</sup> Elle a effet pendant six mois à compter de la date de l’entrée en vigueur.
 
-<sup>3</sup> La durée de validité de la présente ordonnance est prolongée jusqu’au 30 juin 2021.[^11]
+<sup>3</sup> La durée de validité de la présente ordonnance est prolongée jusqu’au 30 juin 2021.[^12]
+
+<sup>4</sup> La durée de validité de la présente ordonnance est prolongée jusqu’au 31 décembre 2021.[^13]
 
 [^1]: RS 818.102
 [^2]: Nouvelle teneur selon le ch. I 4 de l’O du 7 oct. 2020 inscrivant les ordonnances COVID-19 dans le cadre légal de la loi COVID-19, en vigueur depuis le 8 oct. 2020 (RO 2020 3971).
 [^3]: RS 783.0
 [^4]: RS 783.01
 [^5]: Nouvelle teneur selon le ch. I de l’O du 11 nov. 2020, en vigueur depuis le 1er déc. 2020 (RO 2020 4671).
-[^6]: Introduit par le ch. I de l’O du 11 nov. 2020, en vigueur depuis le 1er déc. 2020 (RO 2020 4671).
+[^6]: Nouvelle teneur selon le ch. I de l’O du 30 juin 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 409).
 [^7]: Introduit par le ch. I de l’O du 11 nov. 2020, en vigueur depuis le 1er déc. 2020 (RO 2020 4671).
-[^8]: RS 783.0
-[^9]: Nouvelle teneur selon le ch. I de l’O du 11 nov. 2020, en vigueur depuis le 1er déc. 2020 (RO 2020 4671).
-[^10]: RS 783.0
-[^11]: Introduit par le ch. I de l’O du 11 nov. 2020, en vigueur depuis le 1er déc. 2020 (RO 2020 4671).
+[^8]: Introduit par le ch. I de l’O du 11 nov. 2020 (RO 2020 4671). Nouvelle teneur selon le ch. I de l’O du 30 juin 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 409).
+[^9]: RS 783.0
+[^10]: Nouvelle teneur selon le ch. I de l’O du 11 nov. 2020, en vigueur depuis le 1er déc. 2020 (RO 2020 4671).
+[^11]: RS 783.0
+[^12]: Introduit par le ch. I de l’O du 11 nov. 2020, en vigueur depuis le 1er déc. 2020 (RO 2020 4671).
+[^13]: Introduit par le ch. I de l’O du 30 juin 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 409).

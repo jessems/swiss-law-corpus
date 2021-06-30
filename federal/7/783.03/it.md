@@ -4,8 +4,8 @@ sr: "783.03"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/348"
 title: "Ordinanza del 20 maggio 2020 concernente misure transitorie a favore dei media stampati legate al coronavirus (COVID-19) (Ordinanza COVID-19 media stampati)"
 lang: "it"
-version: "2020-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/348/20201201/it/xml/fedlex-data-admin-ch-eli-cc-2020-348-20201201-it-xml-1.xml"
+version: "2021-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/348/20210701/it/xml/fedlex-data-admin-ch-eli-cc-2020-348-20210701-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>concernente misure transitorie a favore dei media stampati legate a
 
 (Ordinanza COVID-19 media stampati)
 
-del 20 maggio 2020 (Stato 1° dicembre 2020) (Stato 1° dicembre 2020)
+del 20 maggio 2020 (Stato 1° luglio 2021)
 
 Il Consiglio federale svizzero,
 
@@ -45,16 +45,16 @@ Fino al 30 novembre 2020 la Confederazione versa i seguenti contributi unici a s
 
 <sup>1bis</sup>
 
-Dal 1° dicembre 2020 al 30 giugno 2021 versa i seguenti contributi unici a sostegno dei quotidiani e dei settimanali in abbonamento:
+Dal 1° dicembre 2020 al 31 dicembre 2021 versa i seguenti contributi unici a sostegno dei quotidiani e dei settimanali in abbonamento:[^6]
 
 - a. 14,585 milioni di franchi per i giornali di cui all’articolo 2 lettera a;
-- b. 5,835 milioni di franchi per i giornali di cui all’articolo 2 lettera b.[^6]
+- b. 5,835 milioni di franchi per i giornali di cui all’articolo 2 lettera b.[^7]
 
-<sup>1ter</sup> Se la presente ordinanza è abrogata prima del 30 giugno 2021, gli importi di cui al capoverso 1<sup>bis</sup> sono ridotti *pro rata temporis*.[^7]
+<sup>1ter</sup> Se la presente ordinanza è abrogata prima del 31 dicembre 2021, gli importi di cui al capoverso 1<sup>bis</sup> sono ridotti *pro rata temporis*.[^8]
 
-<sup>2</sup> I contributi sono versati per il finanziamento di misure transitorie temporanee e sono indipendenti dalla riduzione per la distribuzione secondo l’articolo 16 capoverso 4 lettera a LPO[^8].
+<sup>2</sup> I contributi sono versati per il finanziamento di misure transitorie temporanee e sono indipendenti dalla riduzione per la distribuzione secondo l’articolo 16 capoverso 4 lettera a LPO[^9].
 
-<sup>3</sup> Sono versati unicamente se gli editori in questione si impegnano per scritto nei confronti dell’Ufficio federale delle comunicazioni (UFCOM) a non versare dividendi per gli esercizi 2020 e 2021.[^9]
+<sup>3</sup> Sono versati unicamente se gli editori in questione si impegnano per scritto nei confronti dell’Ufficio federale delle comunicazioni (UFCOM) a non versare dividendi per gli esercizi 2020 e 2021.[^10]
 
 ###### Art. 4 Misure transitorie
 
@@ -74,7 +74,7 @@ Dal 1° dicembre 2020 al 30 giugno 2021 versa i seguenti contributi unici a sost
 
 <sup>3</sup> L’UFCOM segnala alla Posta Svizzera le testate di cui all’articolo 2 aventi diritto al sostegno.
 
-<sup>4</sup> La Posta Svizzera segnala all’UFCOM i costi di cui all’articolo 4 sostenuti per la distribuzione regolare dei giornali di cui all’articolo 2. Un’eventuale riduzione per la distribuzione secondo l’articolo 16 capoverso 4 lettera a LPO[^10] va documentata separatamente.
+<sup>4</sup> La Posta Svizzera segnala all’UFCOM i costi di cui all’articolo 4 sostenuti per la distribuzione regolare dei giornali di cui all’articolo 2. Un’eventuale riduzione per la distribuzione secondo l’articolo 16 capoverso 4 lettera a LPO[^11] va documentata separatamente.
 
 <sup>5</sup> L’UFCOM versa alla Posta Svizzera i contributi conformemente alla presente ordinanza. La Posta Svizzera accredita tali contributi agli editori dei giornali di cui all'articolo 2 sulla fattura successiva.
 
@@ -90,16 +90,20 @@ Dal 1° dicembre 2020 al 30 giugno 2021 versa i seguenti contributi unici a sost
 
 <sup>2</sup> Si applica per un periodo di sei mesi dalla data d’entrata in vigore.
 
-<sup>3</sup> La durata di validità della presente ordinanza è prorogata sino al 30 giugno 2021.[^11]
+<sup>3</sup> La durata di validità della presente ordinanza è prorogata sino al 30 giugno 2021.[^12]
+
+<sup>4</sup> La durata di validità della presente ordinanza è prorogata sino al 31 dicembre 2021.[^13]
 
 [^1]: RS 818.102
 [^2]: Nuovo testo giusta il n. I 4 dell’O del 7 ott. 2020 sul rimando delle ordinanze COVID-19 alla legge COVID-19, in vigore dall’8 ott. 2020 (RU 2020 3971).
 [^3]: RS 783.0
 [^4]: RS 783.01
 [^5]: Nuovo testo giusta il n. I dell’O dell’11 nov. 2020, in vigore dal 1° dic. 2020 (RU 2020 4671).
-[^6]: Introdotto dal n. I dell’O dell’11 nov. 2020, in vigore dal 1° dic. 2020 (RU 2020 4671).
+[^6]: Nuovo testo giusta il n. I dell’O del 30 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 409).
 [^7]: Introdotto dal n. I dell’O dell’11 nov. 2020, in vigore dal 1° dic. 2020 (RU 2020 4671).
-[^8]: RS 783.0
-[^9]: Nuovo testo giusta il n. I dell’O dell’11 nov. 2020, in vigore dal 1° dic. 2020 (RU 2020 4671).
-[^10]: RS 783.0
-[^11]: Introdotto dal n. I dell’O dell’11 nov. 2020, in vigore dal 1° dic. 2020 (RU 2020 4671).
+[^8]: Introdotto dal n. I dell’O dell’11 nov. 2020 (RU 2020 4671). Nuovo testo giusta il n. I dell’O del 30 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 409).
+[^9]: RS 783.0
+[^10]: Nuovo testo giusta il n. I dell’O dell’11 nov. 2020, in vigore dal 1° dic. 2020 (RU 2020 4671).
+[^11]: RS 783.0
+[^12]: Introdotto dal n. I dell’O dell’11 nov. 2020, in vigore dal 1° dic. 2020 (RU 2020 4671).
+[^13]: Introdotto dal n. I dell’O del 30 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 409).
