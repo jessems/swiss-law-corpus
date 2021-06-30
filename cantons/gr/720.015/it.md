@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "720.015"
 title: "Ausführungsbestimmungen zur Steuergesetzgebung"
 lang: "it"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/199162/it"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/211235/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8081"
 format: "pdf"
 ---
@@ -13,15 +13,9 @@ format: "pdf"
 
 Disposizioni esecutive della legislazione sulle imposte
 (DELIG)
-del 27 novembre 2007 (stato 1 gennaio 2021)
+del 27 novembre 2007 (stato 1 luglio 2021)
 
 emanate dal Governo il 27 novembre 2007
-
-* Tabelle con le modifiche in fondo all'atto normativo
-
-1
-
-720.015
 visti l'art. 182 cpv. 4 della legge federale del 14 dicembre 1990 sull'imposta federale
 diretta (LIFD)1), nonché l'art. 72 cpv. 3 della legge federale del 14 dicembre 1990
 sull'armonizzazione delle imposte dirette dei Cantoni e dei Comuni (LAID) 2), nonché l'art. 73 cpv. 1 della legge federale del 13 ottobre 1965 sull'imposta preventiva
@@ -37,9 +31,29 @@ Art. 1
 In caso di contribuenti tassati separatamente con autorità parentale congiunta, i fattori fiscali del figlio ai sensi dell'articolo 10 capoverso 5 LIG7) vengono assegnati al
 titolare dell'autorità parentale a cui viene concesso lo sgravio conformemente all'articolo 39 capoverso 3 LIG.
 Art. 1a *
+1)
+2)
+3)
+4)
+5)
+6)
+7)
 
 …
 
+RS 642.11
+RS 642.14
+RS 642.21
+RS 672.201
+RS 672.933.61
+CSC 110.100
+CSC 720.000
+
+* Tabelle con le modifiche in fondo all'atto normativo
+
+1
+
+720.015
 Art. 2
 2. Unioni di persone *
 1
@@ -50,30 +64,6 @@ Art. 2a *
 1
 L'importo minimo conformemente all'articolo 15 capoverso 1 lettera a LIG corrisponde a quello dell'articolo 14 capoverso 3 lettera a LIFD9).
 
-1)
-2)
-3)
-4)
-5)
-6)
-7)
-8)
-9)
-
-2
-
-RS 642.11
-RS 642.14
-RS 642.21
-RS 672.201
-RS 672.933.61
-CSC 110.100
-CSC 720.000
-CSC 720.000
-RS 642.11 La disposizione dell'art. 14 LIFD entra in vigore con effetto al 1° gennaio 2016;
-cfr. FF 2012 7295
-
-720.015
 1.2. IMPOSTA SUL REDDITO
 Art. 3
 
@@ -109,7 +99,18 @@ Art. 6
 b) Persone aventi diritto
 1
 La deduzione per sottoutilizzazione può essere concessa unicamente a quei contribuenti che dispongono involontariamente di un immobile troppo grande.
+8)
+9)
+
 2
+
+CSC 720.000
+RS 642.11 La disposizione dell'art. 14 LIFD entra in vigore con effetto al 1° gennaio 2016;
+cfr. FF 2012 7295
+
+720.015
+2
+
 Chiunque acquista un immobile con una pluralità di locali e lo abita da solo o con
 il suo partner, non può far valere la pretesa di una deduzione per sottoutilizzazione.
 3
@@ -121,10 +122,6 @@ c) Spese di conseguimento
 La deduzione per sottoutilizzazione non porta a una riduzione degli interessi passi vi detraibili.
 2
 Le spese effettive per la manutenzione dell'immobile vengono ridotte proporzionalmente. Per il calcolo delle spese forfettarie per la manutenzione si parte dal rimanente valore locativo proprio.
-
-3
-
-720.015
 Art. 8
 d) Calcolo
 1
@@ -136,7 +133,7 @@ utilizzati.
 La deduzione per sottoutilizzazione va calcolata sulla base del valore locativo dei
 locali d'abitazione senza il garage.
 3
-La deduzione per sottoutilizzazione può essere concessa soltanto se il valore locativo proprio è effettivamente tassato. Qualora il valore locativo proprio sia neutraliz zato tramite la deduzione di interessi passivi e di spese di manutenzione, non può essere fatta valere la pretesa di una deduzione per sottoutilizzazione.
+La deduzione per sottoutilizzazione può essere concessa soltanto se il valore locativo proprio è effettivamente tassato. Qualora il valore locativo proprio sia neutralizzato tramite la deduzione di interessi passivi e di spese di manutenzione, non può essere fatta valere la pretesa di una deduzione per sottoutilizzazione.
 4
 Di regola la deduzione per sottoutilizzazione deve essere calcolata secondo la se guente formula: Deduzione = (valore locativo senza garage x numero dei locali inutilizzati) / (numero dei locali + 2 o 3 [locali accessori]). In linea di massima per appartamenti si applica il fattore 2, per case monofamiliari il fattore 3.
 Art. 9
@@ -152,6 +149,10 @@ Art. 10 *
 1
 In caso di una sostanza imponibile inferiore a 600 000 franchi il valore locativo
 proprio imponibile può ammontare al massimo al 30 per cento delle entrate in contanti.
+
+3
+
+720.015
 Art. 10a *
 
 4. Spese supplementari necessarie per il vitto e l'alloggio
@@ -166,14 +167,14 @@ b)
 1600 franchi all'anno, se per ridurre il prezzo del vitto il datore di lavoro fornisce facilitazioni.
 2
 Le deduzioni indicate nel capoverso 1 valgono anche per il lavoro a turni o notturno.
-3
-Per le spese supplementari legate al vitto fuori casa, in caso di soggiorno fuori domicilio possono essere effettuate le seguenti deduzioni:
 
 4
 
 720.015
-a)
+3
 
+Per le spese supplementari legate al vitto fuori casa, in caso di soggiorno fuori domicilio possono essere effettuate le seguenti deduzioni:
+a)
 15 franchi per pasto principale o 30 franchi per ogni giorno lavorativo, in caso
 di soggiorno fuori domicilio durante tutto l'anno 6400 franchi all'anno;
 b)
@@ -206,6 +207,12 @@ vendite che secondo l'articolo 1 capoverso 2 lettere d ed e LGD non sottostanno 
 Dalle singole vincite ai giochi in denaro che non sono esentate dall’imposta confor memente al capoverso 1 è dedotto il 5 per cento, ma al massimo 5000 franchi, a titolo di costi delle poste giocate. Dalle singole vincite ai giochi da casinò in linea di cui
 al capoverso 1 lettera b sono dedotte le poste prelevate durante l'anno fiscale dal
 conto in linea del giocatore, ma al massimo 25 000 franchi.
+Art. 10c *
+
+6. Prestazioni transitorie per i disoccupati anziani
+(art. 30 cpv. 1 lett. o LIG)
+1
+Sono esenti da imposta i proventi in base alla legge federale sulle prestazioni transitorie per i disoccupati anziani2).
 Art. 11
 6. Gettoni di presenza (art. 31 cpv. 2 LIG) *
 1
@@ -214,23 +221,24 @@ Per attività accessorie nell'interesse della collettività, a decorrere dal per
 a)
 i gettoni di presenza e le entrate analoghe di complessivamente 1000 franchi
 per anno civile sono esenti da imposte;
-b)
-per importi superiori fa stato il 50 per cento, tuttavia al massimo 1000 franchi
-quale spesa di conseguimento forfettaria. Spese di conseguimento superiori
-devono essere comprovate nell'insieme.
-Art. 11a *
-
 1)
-
-7. Ammortamenti e accantonamenti *
+2)
 
 RS 935.51
+RS 837.2
 
 5
 
 720.015
-1
+b)
 
+per importi superiori fa stato il 50 per cento, tuttavia al massimo 1000 franchi
+quale spesa di conseguimento forfettaria. Spese di conseguimento superiori
+devono essere comprovate nell'insieme.
+
+Art. 11a *
+7. Ammortamenti e accantonamenti *
+1
 Gli ammortamenti di cui all'articolo 32 capoverso 1 lettera a e all'articolo 81 capoverso 1 lettera b LIG, nonché gli accantonamenti di cui all'articolo 32 capoverso 1
 lettera b e all'articolo 81 capoverso 1 lettera c LIG vengono disciplinati negli allegati
 al presente atto normativo.
@@ -546,7 +554,7 @@ Su richiesta delle persone assoggettate all'imposta alla fonte che versano alime
 di cui all'articolo 36 capoverso 1 lettera c LIG e a cui si applica il tariffario A, B, C o
 H, al fine di attenuare i casi di rigore nel calcolo dell'imposta alla fonte l'autorità fiscale può riconoscere deduzioni per i figli al massimo fino all'ammontare degli ali menti.
 2
-Se nell'applicare uno di questi tariffari sono stati presi in considerazione gli alimen ti, la tassazione ordinaria ulteriore è effettuata soltanto se la persona assoggettata
+Se nell'applicare uno di questi tariffari sono stati presi in considerazione gli alimenti, la tassazione ordinaria ulteriore è effettuata soltanto se la persona assoggettata
 all'imposta alla fonte ne fa richiesta. In caso di richiesta di tassazione ordinaria ulteriore, questa è effettuata fino al termine dell'assoggettamento all'imposta alla fonte.
 Art. 29
 4. Passaggio dall'imposizione alla fonte alla tassazione ordinaria *
@@ -872,6 +880,7 @@ La prima rata dell'imposta sul reddito e sulla sostanza per il rispettivo anno f
 deve essere pagata a fine febbraio dell'anno successivo all'anno fiscale.
 2
 La seconda rata dell'imposta sul reddito e sulla sostanza per il rispettivo anno fisca le deve essere pagata a fine aprile dell'anno successivo all'anno fiscale.
+
 18
 
 720.015
@@ -910,7 +919,7 @@ Per i beneficiari di prestazioni complementari ai sensi della legge federale sul
 prestazioni complementari all'assicurazione per la vecchiaia, i superstiti e l'invalidità1), nonché per i beneficiari di prestazioni ai sensi dell'articolo 1 della legge cantonale sull'assistenza alle persone nel bisogno 2) può essere emanata su richiesta una
 tassazione zero, se la sostanza determinante ammonta a meno di 25 000 franchi (persone sole), rispettivamente 40 000 franchi (coniugati). *
 2
-La sostanza determinante si compone dalla sostanza netta più la differenza tra il va lore fiscale degli immobili e il loro valore venale secondo l'ultima valutazione ufficiale. *
+La sostanza determinante si compone dalla sostanza netta più la differenza tra il valore fiscale degli immobili e il loro valore venale secondo l'ultima valutazione ufficiale. *
 3
 Con la richiesta secondo il capoverso 1, il contribuente rinuncia a far valere il suo
 diritto all'imposta preventiva.
@@ -1011,7 +1020,7 @@ sono allacciati al sistema di tassazione elettronico (EVA). *
 Per il rilevamento preliminare manuale il comune riceve 7 franchi per ogni caso.
 L'indennità non viene versata in aggiunta all'indennità per la tassazione.
 3
-Il rilevamento preliminare effettuato tramite codici a barre o scanner non viene in dennizzato.
+Il rilevamento preliminare effettuato tramite codici a barre o scanner non viene indennizzato.
 Art. 59
 c) Tassazione da parte del comune (art. 171 cpv. 1 LIG)
 1
@@ -1195,7 +1204,7 @@ aumentate, spese di formazione e perfezionamento professionali, comprese spese d
 riqualificazione, interessi passivi, contributi di mantenimento, contributi alla previdenza vincolata, spese per malattia e infortunio, spese per invalidità, nonché spese
 per la custodia dei figli.
 2
-Non viene eseguita alcuna correzione della tariffa per contribuenti con una tassazione ordinaria ulteriore.
+Non viene eseguita alcuna correzione della tariffa per contribuenti con una tassa zione ordinaria ulteriore.
 3
 Per il resto, per la procedura l'articolo 42 fa stato per analogia.
 Art. 70
@@ -2159,18 +2168,23 @@ Rimando AGS
 720.015
 Decisione
 09.02.2021
+21.12.2021
 
 Entrata in vigore
 01.01.2021
+01.07.2021
 
 Elemento
 Art. 69c
+Art. 10c
 
 Cambiamento
+introduzione
 introduzione
 
 Rimando AGS
 2021-008
+2021-053
 
 29
 
@@ -2190,6 +2204,7 @@ Art. 4
 Art. 10
 Art. 10a
 Art. 10b
+Art. 10c
 Art. 11
 Art. 11
 Art. 11a
@@ -2238,7 +2253,6 @@ Art. 26 cpv. 3
 Art. 26 cpv. 4
 Art. 26 cpv. 5
 Art. 26 cpv. 6
-Art. 26 cpv. 7
 
 30
 
@@ -2255,6 +2269,7 @@ Decisione
 15.10.2013
 15.02.2016
 11.12.2018
+21.12.2021
 15.02.2016
 11.12.2018
 15.02.2016
@@ -2303,7 +2318,6 @@ Decisione
 09.02.2021
 09.02.2021
 09.02.2021
-09.02.2021
 
 Entrata in vigore
 01.01.2008
@@ -2318,6 +2332,7 @@ Entrata in vigore
 01.01.2014
 01.01.2016
 01.01.2019
+01.07.2021
 01.01.2016
 01.01.2019
 01.01.2016
@@ -2366,7 +2381,6 @@ Entrata in vigore
 01.01.2021
 01.01.2021
 01.01.2021
-01.01.2021
 
 Cambiamento
 prima versione
@@ -2381,6 +2395,7 @@ abrogazione
 revisione totale
 introduzione
 introduzione
+introduzione
 modifica titolo
 modifica titolo
 introduzione
@@ -2429,7 +2444,6 @@ abrogazione
 abrogazione
 abrogazione
 introduzione
-introduzione
 
 Rimando AGS
 2020-010
@@ -2441,6 +2455,7 @@ Rimando AGS
 2021-008
 2016-002
 2018-019
+2021-053
 2016-002
 2018-019
 2016-002
@@ -2459,7 +2474,6 @@ Rimando AGS
 2018-019
 2021-008
 2018-019
-2021-008
 2021-008
 2021-008
 2021-008
@@ -2484,6 +2498,7 @@ Rimando AGS
 
 720.015
 Elemento
+Art. 26 cpv. 7
 Art. 27
 Art. 27 cpv. 1
 Art. 27 cpv. 1, a)
@@ -2549,9 +2564,9 @@ Art. 41 cpv. 5
 Art. 41 cpv. 5
 Art. 41a
 Art. 41b
-Art. 42
 
 Decisione
+09.02.2021
 09.02.2021
 15.02.2016
 15.02.2016
@@ -2617,9 +2632,9 @@ Decisione
 09.02.2021
 09.02.2021
 09.02.2021
-15.10.2013
 
 Entrata in vigore
+01.01.2021
 01.01.2021
 01.01.2016
 01.01.2016
@@ -2685,9 +2700,9 @@ Entrata in vigore
 01.01.2021
 01.01.2021
 01.01.2021
-01.01.2014
 
 Cambiamento
+introduzione
 abrogazione
 modifica
 modifica
@@ -2753,31 +2768,11 @@ introduzione
 abrogazione
 introduzione
 introduzione
-revisione totale
 
 Rimando AGS
 2021-008
+2021-008
 2016-002
-2016-002
-2021-008
-2021-008
-2021-008
-2021-008
-2021-008
-2021-008
-2021-008
-2021-008
-2021-008
-2021-008
-2021-008
-2021-008
-2021-008
-2021-008
-2021-008
-2021-008
-2021-008
-2021-008
-2021-008
 2016-002
 2021-008
 2021-008
@@ -2798,6 +2793,7 @@ Rimando AGS
 2021-008
 2021-008
 2021-008
+2016-002
 2021-008
 2021-008
 2021-008
@@ -2805,12 +2801,31 @@ Rimando AGS
 2021-008
 2021-008
 2021-008
--
+2021-008
+2021-008
+2021-008
+2021-008
+2021-008
+2021-008
+2021-008
+2021-008
+2021-008
+2021-008
+2021-008
+2021-008
+2021-008
+2021-008
+2021-008
+2021-008
+2021-008
+2021-008
+2021-008
 
 31
 
 720.015
 Elemento
+Art. 42
 Art. 42
 Art. 42 cpv. 1
 Art. 42 cpv. 1, a)
@@ -2876,11 +2891,11 @@ Art. 69
 Art. 69a
 Art. 69b
 Art. 69c
-Allegato 1
 
 32
 
 Decisione
+15.10.2013
 09.02.2021
 09.02.2021
 09.02.2021
@@ -2946,9 +2961,9 @@ Decisione
 22.12.2009
 22.12.2009
 09.02.2021
-15.02.2016
 
 Entrata in vigore
+01.01.2014
 01.01.2021
 01.01.2021
 01.01.2021
@@ -3014,9 +3029,9 @@ Entrata in vigore
 01.01.2010
 01.01.2010
 01.01.2021
-01.01.2016
 
 Cambiamento
+revisione totale
 modifica titolo
 modifica
 introduzione
@@ -3079,7 +3094,6 @@ abrogazione
 abrogazione
 abrogazione
 modifica titolo
-introduzione
 introduzione
 introduzione
 introduzione
@@ -3117,22 +3131,26 @@ Rimando AGS
 2020-010
 2020-010
 2021-008
-2016-002
 
 720.015
 Elemento
+Allegato 1
 Allegato 2
 
 Decisione
 15.02.2016
+15.02.2016
 
 Entrata in vigore
+01.01.2016
 01.01.2016
 
 Cambiamento
 introduzione
+introduzione
 
 Rimando AGS
+2016-002
 2016-002
 
 33
