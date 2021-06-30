@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "180"
 title: "Gesetz über die Organisation und die Verwaltung der Gemeinden"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/11362/de"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/221980/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2956"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Gesetz
 über die Organisation und die Verwaltung der Gemeinden
 (Gemeindegesetz)
-Vom 28. Mai 1970 (Stand 1. Januar 2018)
+Vom 28. Mai 1970 (Stand 1. Juli 2021)
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf § 45 Absatz 1 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841), *
@@ -54,17 +54,16 @@ Wirkungskreises, bei dem das kantonale Recht den Gemeinden eine erhebliche Entsc
 
 GS 24.293
 
+2
+
 180
 
-2
 2 Allgemeine Bestimmungen über die Gemeindeorganisation
 2.1 Die Gesamtheit der Stimmberechtigten
-
 § 4
 Oberstes Organ
 1
-Oberstes Organ der Gemeinde ist die Gesamtheit der in den Angelegenheiten
-der Gemeinde Stimmberechtigten.
+Oberstes Organ der Gemeinde ist die Gesamtheit der in den Angelegenheiten der Gemeinde Stimmberechtigten.
 2
 Die Stimmberechtigten entscheiden an der Gemeindeversammlung oder
 durch Abstimmung an der Urne.
@@ -108,8 +107,9 @@ GS 24.293
 § 7*
 Geltung
 1
-Die Bestimmungen über die Gemeindebehörden und über die Behördemitglieder gelten für alle kollegial zusammengesetzten Organe der Gemeinde und deren Mitglieder sowie für alle kollegial zusammengesetzten, interkommunalen
-Organe und deren Mitglieder, soweit nicht durch das Gesetz ausdrücklich et was anderes bestimmt wird.
+Die Bestimmungen über die Gemeindebehörden und über die Behördemitglieder gelten für alle kollegial zusammengesetzten Organe der Gemeinde und
+deren Mitglieder sowie für alle kollegial zusammengesetzten, interkommunalen
+Organe und deren Mitglieder, soweit nicht durch das Gesetz ausdrücklich etwas anderes bestimmt wird.
 § 8
 Wählbarkeit
 1
@@ -191,7 +191,7 @@ Ersatzwahl innert nützlicher Frist.
 Haftung
 1
 Die Haftung der Gemeindebehörden richtet sich nach dem Haftungsgesetz
-vom 24. April 20081).
+vom 24. April 20083).
 2
 ... *
 § 15
@@ -202,9 +202,9 @@ Gemeindebehörde in disziplinarrechtlicher Hinsicht einer Aufsichtsinstanz.
 2
 Die Aufsichtsinstanz überprüft die Amtsführung einzelner Behördemitglieder
 oder des Gesamtkollegiums, wenn diese Gegenstand einer Beschwerde bildet
-oder wenn aufgrund eigener Wahrnehmungen Zweifel an der ordnungsgemäs sen Amtsführung entstehen.
+oder wenn aufgrund eigener Wahrnehmungen Zweifel an der ordnungsgemässen Amtsführung entstehen.
 
-1) GS 36.0732, SGS 105
+3) GS 36.0732, SGS 105
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -236,8 +236,7 @@ Konstituierung
 1
 Soweit nicht besondere Vorschriften bestehen, konstituieren sich die Gemeindebehörden selbst.
 2
-Durch Gemeindereglement wird bestimmt, ob die Protokolle durch ein Mitglied
-der Behörde oder durch Gemeindeangestellte zu führen sind. *
+Durch Gemeindereglement wird bestimmt, ob die Protokolle durch ein Mitglied der Behörde oder durch Gemeindeangestellte zu führen sind. *
 3
 Jede Gemeindebehörde regelt die in ihrem Bereich notwendigen Stellvertretungen selbständig. *
 § 17
@@ -283,8 +282,8 @@ dies beschliesst.
 Bei Stimmengleichheit gibt der oder die Vorsitzende den Stichentscheid.
 § 19b * Wahlen
 1
-Wahlen sind in der Regel offen. Wird ein Antrag auf geheime Wahl gestellt, so
-ist ihm stattzugeben, wenn 1/4 der anwesenden Mitglieder dies beschliesst.
+Wahlen sind in der Regel offen. Wird ein Antrag auf geheime Wahl gestellt,
+so ist ihm stattzugeben, wenn 1/4 der anwesenden Mitglieder dies beschliesst.
 Vorbehalten bleibt § 118 Absatz 2.
 2
 Wahlen sind nach dem Mehrheitswahlverfahren durchzuführen. Für die Ermittlung des Ergebnisses, die Nachwahl und die Ersatzwahl gelten die
@@ -373,7 +372,7 @@ GS 24.293
 
 8
 
-Für die Lehrerinnen und Lehrer gelten die Bestimmungen des Bildungsgesetzes1), des Personalgesetzes2) und der sich auf diese Gesetze stützenden Erlasse. *
+Für die Lehrerinnen und Lehrer gelten die Bestimmungen des Bildungsgesetzes4), des Personalgesetzes5) und der sich auf diese Gesetze stützenden Erlasse. *
 3
 
 § 26a * Personalreglement
@@ -395,7 +394,7 @@ Die Gemeinden erlassen ein Personalreglement.
 Haftung
 1
 Die Haftung der Gemeindeangestellten richtet sich nach dem Haftungsgesetz
-vom 24. April 20083).
+vom 24. April 20086).
 § 31
 Schweige- und Ausstandspflicht
 1
@@ -419,9 +418,9 @@ die Gemeindeangestellten.
 Personen gemäss Absatz 1, die die Schweigepflicht verletzen, werden mit
 Haft oder Busse bis zu CHF 10'000 bestraft.
 
-1) GS 34.0637, SGS 640
-2) GS 32.1008, SGS 150
-3) GS 36.0732, SGS 105
+4) GS 34.0637, SGS 640
+5) GS 32.1008, SGS 150
+6) GS 36.0732, SGS 105
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -431,7 +430,7 @@ GS 24.293
 
 9
 
-Das Strafverfahren richtet sich nach der Schweizerischen Strafprozessordnung4). *
+Das Strafverfahren richtet sich nach der Schweizerischen Strafprozessordnung7). *
 3
 
 2. 3 *
@@ -475,7 +474,7 @@ die vormals gemeindeeigenen und untersteht denselben Bestimmungen.
 1
 Die Einwohnergemeinden bestellen die Kindes- und Erwachsenenschutzbehörde durch Vertrag.
 
-4) SR 312.0
+7) SR 312.0
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -522,7 +521,7 @@ c. * unterstehen nicht den §§ 21, 30, 31 Absatz 1, 32 und 32a.
 5
 Mitarbeitende der kommunalen Sozialdienste dürfen in der Regel in Fällen, in
 denen sie von der Kindes- und Erwachsenenschutzbehörde mit Abklärungen
-im Sinne von § 62 Absatz 3 Gesetz über die Einführung des Zivilgesetzbuches1) beauftragt wurden, nicht als Mandatsträger bzw. Mandatsträgerin ernannt werden.
+im Sinne von § 62 Absatz 3 Gesetz über die Einführung des Zivilgesetzbuches8) beauftragt wurden, nicht als Mandatsträger bzw. Mandatsträgerin ernannt werden.
 6
 Ist die Berufsbeistandschaft in der Kindes- und Erwachsenenbehörde eingegliedert, besteht die Aufgabe der Mitarbeitenden der Berufsbeistandschaft ausschliesslich in der Führung von Mandaten.
 2
@@ -535,7 +534,7 @@ ausserkantonalem Recht stehen.
 2
 Ausserkantonale Gemeinden dürfen Zweckverbänden beitreten, die unter
 basellandschaftlichem Recht stehen.
-1) GS 36.0153, SGS 211
+8) GS 36.0153, SGS 211
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -569,7 +568,8 @@ Statuten deren Aufgaben sowie dasjenige Organ, das den Zweckverband vertritt.
 § 34f *
 Verordnungskompetenz
 1
-In den Statuten kann der Zweckverband ermächtigt werden, ausführende Verordnungen zu bestimmten Sachgebieten zu erlassen.
+In den Statuten kann der Zweckverband ermächtigt werden, ausführende
+Verordnungen zu bestimmten Sachgebieten zu erlassen.
 2
 Im Falle von Gebührenverordnungen bezeichnen die Statuten die gebührenpflichtigen Leistungen, den Kreis der gebührenpflichtigen Personen sowie den
 Gebührenrahmen.
@@ -602,8 +602,7 @@ hat er mit geeigneten Massnahmen sicherzustellen, dass diese die Schweigepflicht
 Der Erlass von Verfügungen kann nicht an Dritte übertragen werden.
 § 34k * Rechnungsprüfung
 1
-Der Zweckverband bestellt eine Rechnungsprüfungskommission. Die Statuten
-regeln die Mitgliederzahl und das Wahlorgan.
+Der Zweckverband bestellt eine Rechnungsprüfungskommission. Die Statuten regeln die Mitgliederzahl und das Wahlorgan.
 2
 Die Rechnungsprüfungskommission prüft die gesamte Rechnungslegung des
 Zweckverbandes. Ihre Aufgaben und Befugnisse richten sich nach den §§ 99
@@ -901,7 +900,6 @@ die Kehrichtbeseitigung,
 die Wasserversorgung,
 7.
 die Abwasserbeseitigung.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 24.293
@@ -921,8 +919,8 @@ Die Gemeinden stellen die öffentliche Ordnung nach Massgabe von § 44 sicher. *
 5. * …
 6. * …
 2
-Die Gemeinden können nach Massgabe des Polizeigesetzes 1) Übertretungen
-von Strassenverkehrsvorschriften im Ordnungsbussenverfahren ahnden. *
+Die Gemeinden können nach Massgabe des Polizeigesetzes 9) Übertretungen
+von Vorschriften im Ordnungsbussenverfahren ahnden. *
 3
 Die Gemeinden können nach Massgabe des Polizeigesetzes eine Gemeindepolizei führen. *
 § 43 *
@@ -932,9 +930,11 @@ Die Gemeinden können nach Massgabe des Polizeigesetzes eine Gemeindepolizei fü
 § 44
 Öffentliche Ordnung *
 1
-Die Gemeinde schützt die Einwohnerinnen und Einwohner vor Personen, die
-unangemessen lärmen, sich anstössig benehmen, Unfug treiben, streiten oder
-in anderer Weise die öffentliche Ordnung stören. *
+Die Gemeinde: *
+a. * schützt die Einwohnerinnen und Einwohner vor Personen, die unangemessen lärmen, sich anstössig benehmen, Unfug treiben, streiten oder in
+anderer Weise die öffentliche Ordnung stören;
+b. * sorgt für die Beseitigung von toten und entlaufenen Tieren auf Strassen
+(ohne Hochleistungsstrassen).
 1. * …
 2. * …
 3. * …
@@ -943,14 +943,15 @@ in anderer Weise die öffentliche Ordnung stören. *
 Sie kann zur Wahrung der öffentlichen Ordnung (Absatz 1) sowie zur Verhinderung von Straftaten und zur Beweismittelsicherung für die Strafverfolgungsbehörden: *
 a. * einen Patrouillendienst mit den Kompetenzen gemäss den Absätzen 3
 und 4 betreiben,
-b. * den öffentlichen Raum nach Massgabe der Polizeigesetzgebung mit Videokameras überwachen.
+*
+b.
+den öffentlichen Raum nach Massgabe der Polizeigesetzgebung mit Videokameras überwachen.
 3
 Die Personen, die mit der Wahrung der öffentlichen Ordnung betraut sind: *
 a. * fordern auf, ermahnen, vermitteln, schlichten und regeln;
 b. * sind befugt, Privatgrundstücke zu betreten;
-c. * sind befugt, die Bekanntgabe der Identität störender Personen zu verlangen und im Weigerungsfalle die Straffolgen von Art. 292 des Strafgesetzbuches2) anzudrohen;
-1) GS 32.778, SGS 700
-2) SR 311.0
+
+9) SGS 700
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -960,20 +961,17 @@ GS 24.293
 
 180
 
-d. *
+c. *
 
-können gegen störende Personen, deren Verhalten als strafbar erscheint,
+sind befugt, die Bekanntgabe der Identität störender Personen zu verlangen und im Weigerungsfalle die Straffolgen von Art. 292 des Strafgesetzbuches10) anzudrohen;
+d. * können gegen störende Personen, deren Verhalten als strafbar erscheint,
 Strafanzeige bei der kantonalen Strafverfolgungsbehörde oder beim
 Gemeinderat einreichen;
-*
-e.
-können uniformiert werden; die Uniform muss sich deutlich von derjenigen der Polizei Basel-Landschaft unterscheiden;
-*
-f.
-können aus den in § 41 Absatz 1 Buchstaben a und b Polizeigesetz 1) umschriebenen Gründen zum Selbst- und Drittschutz mit folgenden Waffen
-und Geräten ausgestattet werden:
+e. * können uniformiert werden; die Uniform muss sich deutlich von derjenigen der Polizei Basel-Landschaft unterscheiden;
+f. * können aus den in § 41 Absatz 1 Buchstaben a und b Polizeigesetz11)
+umschriebenen Gründen zum Selbst- und Drittschutz mit folgenden Waffen und Geräten ausgestattet werden:
 1.
-Schlagstöcke (Art. 4 Absatz 1 Buchstabe d Waffengesetz2));
+Schlagstöcke (Art. 4 Absatz 1 Buchstabe d Waffengesetz12));
 2.
 Geräte, die nicht unter das Waffengesetz fallen (Pfefferspray usw.).
 4
@@ -1004,9 +1002,9 @@ Gemeindereglemente *
 Die Einwohnergemeinde erlässt die für die Erfüllung ihrer Aufgaben notwendigen oder zweckdienlichen Reglemente.
 2
 Die Reglemente enthalten alle grundlegenden und wichtigen Bestimmungen. *
-
-1) GS 32.778, SGS 700
-2) SR 514.54
+10) SR 311.0
+11) GS 32.778, SGS 700
+12) SR 514.54
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1016,18 +1014,16 @@ GS 24.293
 
 180
 
-§ 46a *
-
-Bussen und Ersatzfreiheitsstrafen sowie gemeinnützige
-Arbeit *
+§ 46a * Bussen und Ersatzfreiheitsstrafen sowie gemeinnützige Arbeit *
 1
-Reglemente können für Übertretungen ihrer Vorschriften folgende Strafen vorsehen: *
+Reglemente können für Übertretungen ihrer Vorschriften folgende Strafen
+vorsehen: *
 a. * Bussen bis maximal CHF 5'000;
 b. * Ersatzfreiheitsstrafen von maximal 50 Tagen für den Fall der Nichtbezahlung der Busse;
 c. * gemeinnützige Arbeit bis 200 Stunden anstelle der ausgesprochenen
 Busse, sofern der oder die Betroffene zustimmt.
 2
-Bei Übertretungen durch Jugendliche sind die Art. 21 bis 24 Jugendstrafgesetz1) sinngemäss anwendbar, wobei: *
+Bei Übertretungen durch Jugendliche sind die Art. 21 bis 24 Jugendstrafgesetz13) sinngemäss anwendbar, wobei: *
 a. * die maximale Bussenhöhe CHF 500 und
 b. * die maximale,persönliche Leistung 5 Tage beträgt.
 3
@@ -1052,7 +1048,7 @@ Sie führen eine Internetseite. Sie publizieren darauf dauernd: *
 a. * die Gemeindeerlasse;
 b. * die Verträge mit reglementswesentlichem Inhalt.
 
-1) SR 311.1
+13) SR 311.1
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1076,8 +1072,8 @@ Erlass der Gemeindeordnung;
 2.
 Erlass der Gemeindereglemente sowie der zugehörigen Pläne;
 3. * Festsetzung der Vergütungen an die Behördemitglieder;
-4. * Beschlussfassung über Grenzänderungen sowie Grenzbereinigungen von
-mehr als insgesamt 60 Aren;
+4. * Beschlussfassung über Grenzänderungen sowie Grenzbereinigungen
+von mehr als insgesamt 60 Aren;
 4bis. * Kenntnisnahme des Aufgaben- und Finanzplanes;
 5. * Beschlussfassung über das Budget;
 6.
@@ -1097,7 +1093,8 @@ zugunsten oder zulasten der Gemeinde;
 14. * ...
 14bis. *
 Genehmigung von Verträgen mit reglementswesentlichem Inhalt;
-14ter. * Genehmigung von Verträgen mit anderen Gemeinden über die Einsetzung gemeinsamer Amtsstellen, gemeinsamer, ständiger, beratender
+14ter. *
+Genehmigung von Verträgen mit anderen Gemeinden über die Einsetzung gemeinsamer Amtsstellen, gemeinsamer, ständiger, beratender
 Kommissionen, gemeinsamer Behörden oder Kindes- und Erwachsenenschutzbehörden;
 14quater. *
 Genehmigung der Statuten von Zweckverbänden und Anstalten;
@@ -1112,8 +1109,9 @@ GS 24.293
 
 180
 
-17. * Gemeindebegehren gemäss § 49 Absatz 1 der Kantonsverfassung 1);
-17bis. * Auftrag an den Gemeinderat zur Aufnahme von Verhandlungen über den
+17. * Gemeindebegehren gemäss § 49 Absatz 1 der Kantonsverfassung 14);
+17bis. *
+Auftrag an den Gemeinderat zur Aufnahme von Verhandlungen über den
 Zusammenschluss mit einer anderen Einwohnergemeinde;
 18. * Vertrag über den Zusammenschluss mit einer anderen Einwohnergemeinde sowie Genehmigung der Nebenfolgenverträge;
 19. * Beschlussfassung über die Aufteilung oder die Erweiterung der
@@ -1154,7 +1152,7 @@ Ein Beschluss der Gemeindeversammlung wird der Urnenabstimmung unterstellt, wenn
 Stimmberechtigten genügen 500 Unterschriften.
 2
 Das Begehren ist innert 30 Tagen seit der Beschlussfassung einzureichen.
-1) GS 29.276, SGS 100
+14) GS 29.276, SGS 100
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1170,7 +1168,7 @@ Steuerfuss;
 b.
 Wahlen;
 c.
-Gemeindebegehren gemäss § 49 Absatz 1 der Kantonsverfassung1);
+Gemeindebegehren gemäss § 49 Absatz 1 der Kantonsverfassung15);
 d.
 Ablehnungsbeschlüsse;
 e.
@@ -1208,7 +1206,7 @@ Gegenvorschlag zur Einführungsinitiative zur Beschlussfassung zu unterbreiten.
 Der Gegenvorschlag muss formuliert sein und enthält einen ausgearbeiteten
 Vorschlag zur Änderung der Gemeindeordnung.
 
-1) GS 29.276, SGS 100
+15) GS 29.276, SGS 100
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1370,8 +1368,8 @@ Gemeindeversammlung zur Einsicht offen. *
 § 60
 Genehmigung des Protokolls
 1
-Vor der Behandlung der übrigen Geschäfte lässt der Versammlungsleiter oder
-die Versammlungsleiterin das Protokoll der letzten Gemeindeversammlung genehmigen. *
+Vor der Behandlung der übrigen Geschäfte lässt der Versammlungsleiter
+oder die Versammlungsleiterin das Protokoll der letzten Gemeindeversammlung genehmigen. *
 2
 Die Gemeindeversammlung beschliesst, wie das Protokoll den Stimmberechtigten vor der Genehmigung zur Kenntnis gebracht wird.
 3
@@ -1410,7 +1408,7 @@ unmittelbar nach dem Mehrheitsantrag begründet werden. *
 § 63
 Eintretensdebatte
 1
-Es steht jedem bzw. jeder Stimmberechtigten frei, einen Antrag auf Nicht-Eintreten zu stellen. Vorbehalten bleibt § 68 Absatz 4bis. *
+Es steht jedem bzw. jeder Stimmberechtigten frei, einen Antrag auf Nicht-Ein treten zu stellen. Vorbehalten bleibt § 68 Absatz 4bis. *
 2
 Wird von dieser Möglichkeit Gebrauch gemacht, so wird zunächst über das
 Eintreten diskutiert und abgestimmt.
@@ -1418,9 +1416,9 @@ Eintreten diskutiert und abgestimmt.
 Beratung der Vorlage
 1
 Beschliesst die Versammlung Eintreten auf die Vorlage oder ist das Eintreten
-unbestritten, so eröffnet der Versammlungsleiter oder die Versammlungsleiterin
-die freie Beratung. Diese ist unter Vorbehalt von Absatz 2 fortzusetzen, bis niemand mehr das Wort verlangt. Liegt kein weiteres Wortbegehren vor, so erklärt
-der Versammlungsleiter oder die Versammlungsleiterin die Diskussion für geschlossen. *
+unbestritten, so eröffnet der Versammlungsleiter oder die Versammlungsleiterin die freie Beratung. Diese ist unter Vorbehalt von Absatz 2 fortzusetzen, bis
+niemand mehr das Wort verlangt. Liegt kein weiteres Wortbegehren vor, so erklärt der Versammlungsleiter oder die Versammlungsleiterin die Diskussion für
+geschlossen. *
 2
 Über einen Antrag auf Schluss der Diskussion ist ohne weitere Beratung
 abzustimmen, nachdem der Versammlungsleiter oder die Versammlungsleiterin noch einmal Gelegenheit gegeben hat, sich zum Wort zu melden. Wer das
@@ -1468,7 +1466,7 @@ Abstimmungsfolge
 Stehen sich mehrere Änderungsanträge gegenüber, so bestimmt der Versammlungsleiter oder die Versammlungsleiterin die Abstimmungsfolge. Wird
 die Anordnung bestritten, so entscheidet die Gemeindeversammlung. *
 2
-Die Änderungsanträge sind vor dem bereinigten Hauptantrag ins Mehr zu set zen. Als Hauptantrag gilt der Antrag des Gemeinderates oder, sofern der Anstoss von den Stimmberechtigten kommt, derjenige der Antragsteller und Antragstellerinnen. *
+Die Änderungsanträge sind vor dem bereinigten Hauptantrag ins Mehr zu setzen. Als Hauptantrag gilt der Antrag des Gemeinderates oder, sofern der Anstoss von den Stimmberechtigten kommt, derjenige der Antragsteller und Antragstellerinnen. *
 § 67a * Schlussabstimmung an der Urne
 1
 Die Gemeindeordnung kann vorsehen, dass 1/3 der anwesenden Stimmberechtigten beschliessen kann, dass die Schlussabstimmung über die Vorlage
@@ -1496,7 +1494,7 @@ Wahlen von Kontrollorganen.
 § 67c * Wahlverfahren
 1
 Wahlen sind nach dem Mehrheitswahlverfahren durchzuführen. Für die Ermittlung des Ergebnisses, die Nachwahl und die Ersatzwahl gelten die
-§§ 28, 29 bzw. 31 des Gesetzes über die politischen Rechte1). Eine Nachwahl
+§§ 28, 29 bzw. 31 des Gesetzes über die politischen Rechte 16). Eine Nachwahl
 findet sofort statt.
 2
 Bei Stimmengleichheit wird die Wahl durch das Los entschieden. Dieses wird
@@ -1516,9 +1514,7 @@ oder die Versammlungsleiterin die Versammlung hievon in Kenntnis. *
 Der Gemeinderat arbeitet eine Vorlage über die Anträge aus. Er kann auch
 vorerst auf eine Vorlage verzichten und die Anträge an der folgenden Gemeindeversammlung zur Erheblicherklärung unterbreiten. *
 4bis
-Beim Geschäft über die Erheblicherklärung sind Anträge auf Nicht-Eintreten,
-auf Verschieben, auf Rückweisung an den Gemeinderat oder auf Überweisung
-an eine Kommission unzulässig. *
+Beim Geschäft über die Erheblicherklärung sind Anträge auf Nicht-Eintreten, auf Verschieben, auf Rückweisung an den Gemeinderat oder auf Überweisung an eine Kommission unzulässig. *
 5
 Er unterbreitet die Vorlage über die Anträge oder über die erheblich erklärten
 Anträge innerhalb eines halben Jahres der Gemeindeversammlung zur Beschlussfassung. Die Vorlage ist so rechtzeitig zu unterbreiten, dass ihr Zweck
@@ -1526,7 +1522,7 @@ nicht vereitelt wird. *
 6
 Er kann zu jedem Antrag einen Gegenvorschlag unterbreiten. *
 
-1) GS 27.820, SGS 120
+16) GS 27.820, SGS 120
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1585,8 +1581,8 @@ GS 24.293
 
 30
 
-Er ist zur Kündigung interkommunaler Verpflichtungen zuständig, sofern diese
-keine andere Regelung treffen oder sofern sich im Einzelfall nicht die Gemeindeversammlung als zuständig erklärt.
+Er ist zur Kündigung interkommunaler Verpflichtungen zuständig, sofern diese keine andere Regelung treffen oder sofern sich im Einzelfall nicht die
+Gemeindeversammlung als zuständig erklärt.
 2
 
 § 70b * Strafkompetenz, Ersatzvornahme *
@@ -1601,8 +1597,7 @@ gleichen Verfahrensbestimmungen wie für den Gemeinderat. *
 Der Gemeinderat oder der Ausschuss gemäss Absatz 2 kann in einer separaten Verfügung die Herstellung des rechtmässigen Zustandes auf Kosten der
 verurteilten Person anordnen. *
 4
-Der Gemeinderat oder der Ausschuss gemäss Absatz 2 kann Urteilsgebühren
-bis CHF 200 auferlegen. *
+Der Gemeinderat oder der Ausschuss gemäss Absatz 2 kann Urteilsgebühren bis CHF 200 auferlegen. *
 5
 Die Bestimmungen des Ordnungsbussenverfahrens bleiben vorbehalten. *
 § 71
@@ -1661,9 +1656,8 @@ oder einzelne Amtsstellen ermächtigt werden, bestimmte Verfügungen, ausgenomme
 Gegen diese Verfügungen kann beim Gemeinderat innert 10 Tagen Beschwerde erhoben werden. Besondere Rechtsmittelverfahren bleiben vorbehalten. *
 § 77a * Beizug Dritter
 1
-Der Gemeinderat kann zur Erfüllung von Aufgaben Dritte beiziehen. Dabei hat
-er mit geeigneten Massnahmen sicherzustellen, dass diese die Schweigepflicht
-einhalten.
+Der Gemeinderat kann zur Erfüllung von Aufgaben Dritte beiziehen. Dabei
+hat er mit geeigneten Massnahmen sicherzustellen, dass diese die Schweigepflicht einhalten.
 2
 Der Erlass von Verfügungen kann nicht an Dritte übertragen werden. Vorbehalten bleibt Absatz 3.
 3
@@ -1697,8 +1691,9 @@ GS 24.293
 180
 
 Die Strafe wird in der Regel vom oder von der Vorsitzenden an der Sitzung
-mündlich eröffnet. Abwesenden wird der schriftliche Strafbefehl entweder durch
-einen Gemeindeangestellten oder eine Gemeindeangestellte oder durch eingeschriebenen Brief zugestellt. In jedem Falle ist eine Rechtsmittelbelehrung erforderlich. *
+mündlich eröffnet. Abwesenden wird der schriftliche Strafbefehl entweder
+durch einen Gemeindeangestellten oder eine Gemeindeangestellte oder durch
+eingeschriebenen Brief zugestellt. In jedem Falle ist eine Rechtsmittelbelehrung erforderlich. *
 3bis
 …*
 4
@@ -1710,7 +1705,7 @@ Bei Strafverfahren gegen Jugendliche sind die Grundsätze von Art. 4 JStPO
 zu beachten. *
 7
 Bestimmt dieses Gesetz nichts anderes, sind sowohl für Erwachsene als
-auch für Jugendliche die Vorschriften betreffend das Übertretungsstrafverfahren (Art. 357 StPO1)) sinngemäss anwendbar. *
+auch für Jugendliche die Vorschriften betreffend das Übertretungsstrafverfahren (Art. 357 StPO17)) sinngemäss anwendbar. *
 3
 
 § 81a * Bussenanerkennungsverfahren
@@ -1725,13 +1720,13 @@ findet keine Anhörung statt, und die Bussenverfügung wird definitiv und
 rechtskräftig.
 4
 Wird die Busse samt den Urteilsgebühren nicht oder nicht vollständig innert
-der gesetzten Frist bezahlt oder wird sie bestritten, fällt die provisorische Bussenverfügung dahin, und es ist das Verfahren gemäss § 81 durchzuführen.
+der gesetzten Frist bezahlt oder wird sie bestritten, fällt die provisorische Bus senverfügung dahin, und es ist das Verfahren gemäss § 81 durchzuführen.
 § 81b * Vollzug der Gemeindestrafen
 1
 Die Gemeinden nehmen den Busseneinzug selbst vor.
 2
 Für den Vollzug von Ersatzfreiheitsstrafen beauftragt der Gemeinderat die
-Vollzugsbehörde gemäss Strafvollzugsgesetz 2), wobei die Vollzugskosten zu
+Vollzugsbehörde gemäss Strafvollzugsgesetz18), wobei die Vollzugskosten zu
 Lasten der Gemeinde gehen.
 3
 Den Vollzug von gemeinnütziger Arbeit kann die Gemeinde:
@@ -1743,8 +1738,8 @@ Gemeinde übertragen.
 4
 Der Vollzug der persönlichen Leistung bei Jugendlichen obliegt der Gemeinde.
 
-1) SR 312.0
-2) GS 35.1092, SGS 261
+17) SR 312.0
+18) GS 35.1092, SGS 261
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1759,7 +1754,8 @@ GS 24.293
 Übertretungen von Gemeindereglementen können mit einer Ordnungsbusse
 geahndet werden, wenn sie samt Bussenbetrag in einem Reglement bezeichnet sind.
 2
-Voraussetzungen und Verfahren richten sich sinngemäss nach dem Ordnungsbussengesetz1) und der Ordnungsbussenverordnung2), soweit dieses Gesetz keine anderslautenden Bestimmungen enthält.
+Voraussetzungen und Verfahren richten sich sinngemäss nach dem Ordnungsbussengesetz19) und der Ordnungsbussenverordnung20), soweit dieses
+Gesetz keine anderslautenden Bestimmungen enthält.
 3
 Die Gemeinden bezeichnen als Mitarbeitende, die ermächtigt sind, Ordnungsbussenzu erheben:
 a.
@@ -1774,7 +1770,8 @@ zu legitimieren. Die Gemeinden sorgen für die notwendige Ausbildung.
 Einsprache, gerichtliche Beurteilung, Berufung *
 1
 Gegen den Strafbefehl des Gemeinderats (§ 46a und § 83a) kann innert
-10 Tagen seit Zustellung Einsprache beim Gemeinderat erhoben werden; dieser entscheidet unter sinngemässer Anwendung der Art. 354 ff. StPO3), ob er: *
+10 Tagen seit Zustellung Einsprache beim Gemeinderat erhoben werden; dieser entscheidet unter sinngemässer Anwendung der Art. 354 ff. StPO21), ob
+er: *
 a. * am Strafbefehl festhält und die Akten an das Strafgerichtspräsidium oder
 Jugendgerichtspräsidium überweist;
 b. * das Verfahren einstellt;
@@ -1793,9 +1790,9 @@ Vollzug der Ersatzfreiheitsstrafe an. *
 1bis
 …*
 
-1) SR 741.03
-2) SR 741.031
-3) SR 312.0
+19) SR 741.03
+20) SR 741.031
+21) SR 312.0
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1813,7 +1810,9 @@ a. * die Zahlungsfrist bis zu 24 Monate zu verlängern oder
 b. * die Busse zu reduzieren oder
 c. * gemeinnützige Arbeit anzuordnen.
 Soweit der oder die Verurteilte die Busse trotz verlängerter Zahlungsfrist oder
-Reduktion nicht bezahlt oder die gemeinnützige Arbeit trotz Mahnung nicht leis tet, ordnet das Strafgerichtspräsidium den Vollzug der Ersatzfreiheitsstrafe an.
+Reduktion nicht bezahlt oder die gemeinnützige Arbeit trotz Mahnung nicht
+leistet, ordnet das Strafgerichtspräsidium den Vollzug der Ersatzfreiheitsstrafe
+an.
 2
 
 § 83a * Gemeinnützige Arbeit
@@ -1848,7 +1847,6 @@ bzw. die Gemeindepräsidentin vor allem die folgenden Aufgaben: *
 1.
 Leiten der Gemeindeversammlungen, sofern nicht das Amt eines separaten Gemeindeversammlungspräsidiums eingeführt ist, sowie Leiten der
 Gemeinderatssitzungen;
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 24.293
@@ -1937,7 +1935,7 @@ Aufsichtsinstanz über die Schulräte ist die Bildungs-, Kultur- und Sportdirekt
 Sozialhilfebehörde
 1
 Hinsichtlich der Zusammensetzung und der Aufgaben der Sozialhilfebehörde
-gelten die Bestimmungen des Sozialhilfegesetzes 1).
+gelten die Bestimmungen des Sozialhilfegesetzes22).
 § 93 *
 
 …
@@ -1957,7 +1955,7 @@ Zahl der Mitglieder. Ein Mitglied muss dem Gemeinderat angehören. *
 3
 Aufsichtsinstanz über die Bewilligungsbehörde ist der Regierungsrat.
 
-1) GS 34.0143, SGS 850
+22) GS 34.0143, SGS 850
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -2172,7 +2170,7 @@ GS 24.293
 
 41
 
-Der Regierungsrat kann mit Bezug auf die Besorgung des Kanzleiwesens nähere Vorschriften erlassen1).
+Der Regierungsrat kann mit Bezug auf die Besorgung des Kanzleiwesens nähere Vorschriften erlassen23).
 3
 Durch Vereinbarung mit der Bürgergemeinde kann der Gemeindeschreiber
 bzw. die Gemeindeschreiberin mit der Schriftführung für die Bürgergemeinde
@@ -2219,7 +2217,7 @@ Mitglieder des Gemeinderates nicht dem Einwohnerrat angehören.
 Befugnisse
 1
 Der Einwohnerrat hat die Befugnisse, die bei der ordentlichen Gemeindeorganisation der Gemeindeversammlung zustehen. *
-1) Instruktion vom 10. Dezember 1884 (SGS 180.10).
+23) Instruktion vom 10. Dezember 1884 (SGS 180.10).
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -2291,7 +2289,7 @@ c.
 d.
 e.
 
-Gemeindebegehren gemäss § 49 Absatz 1 der Kantonsverfassung1);
+Gemeindebegehren gemäss § 49 Absatz 1 der Kantonsverfassung24);
 Beschlüsse, die sich aus der Oberaufsicht über die Verwaltung ergeben;
 dringliche Beschlüsse, sofern mindestens 2/3 der anwesenden, jedenfalls
 aber die Hälfte sämtlicher Mitglieder des Einwohnerrates dem Referendumsausschluss zustimmen;
@@ -2320,7 +2318,8 @@ Die Gemeinden können durch die Gemeindeordnung den Prozentsatz gemäss Absatz 1
 Das formulierte Begehren enthält einen ausgearbeiteten Vorschlag. Dieser
 unterliegt in Form und Inhalt unverändert der Beschlussfassung.
 4
-Mit dem nichtformulierten Begehren wird dem Einwohnerrat beantragt, im Sinne des Begehrens zu beschliessen.
+Mit dem nichtformulierten Begehren wird dem Einwohnerrat beantragt, im
+Sinne des Begehrens zu beschliessen.
 § 123 * Behandlung der Initiative
 1
 Formulierte und nichtformulierte Begehren unterliegen der Urnenabstimmung
@@ -2332,7 +2331,7 @@ Einreichung der Urnenabstimmung zu unterstellen. Der Einwohnerrat kann jedem Beg
 Hat das Volk einem nichtformulierten Begehren Folge gegeben, so hat der
 Einwohnerrat innert 1 Jahr im Sinne des Begehrens zu beschliessen. Für diesen Beschluss bleiben das obligatorische und das fakultative Referendum vorbehalten.
 
-1) GS 29.276, SGS 100
+24) GS 29.276, SGS 100
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -2399,7 +2398,7 @@ den Gemeinderat.
 
 Mitwirkung des Gemeinderates bei der Behandlung von Geschäften
 1
-Dem Gemeinderat steht die Vorbereitung der in die Zuständigkeit des Ein wohnerrates fallenden Geschäfte zu, soweit sich diese nicht auf die Oberaufsicht über die Gemeindeverwaltung oder auf interne Angelegenheiten des Einwohnerrates beziehen. Er stellt Antrag.
+Dem Gemeinderat steht die Vorbereitung der in die Zuständigkeit des Einwohnerrates fallenden Geschäfte zu, soweit sich diese nicht auf die Oberaufsicht über die Gemeindeverwaltung oder auf interne Angelegenheiten des Einwohnerrates beziehen. Er stellt Antrag.
 2
 Der Gemeinderat ist verpflichtet, Aufträge des Einwohnerrates, die sich auf
 die Vorbereitung von Geschäften beziehen, auszuführen und Fragen aus der
@@ -2452,7 +2451,8 @@ Zuordnung zu den Einwohnergemeinden
 Jede Bürgergemeinde ist einer Einwohnergemeinde zugeordnet. *
 2
 Im weiteren besteht die Bürgergemeinde Basel-Olsberg. Sie ist der
-Einwohnergemeinde Arisdorf zugeordnet, solange sie sich nicht mit einer anderen als der Bürgergemeinde Arisdorf zusammenschliesst. *
+Einwohnergemeinde Arisdorf zugeordnet, solange sie sich nicht mit einer
+anderen als der Bürgergemeinde Arisdorf zusammenschliesst. *
 3
 Der Bürgergemeinde kommt keine Gebietshoheit zu.
 § 134 * Vereinigung mit der Einwohnergemeinde
@@ -2464,7 +2464,7 @@ Die Vereinigung bedarf der Genehmigung des Regierungsrates.
 § 134a * Zusammenschluss
 1
 2 oder mehrere Bürgergemeinden können sich durch Vertrag zu einer neuen
-Bürgergemeinde zusammenschliessen, sofern die Einwohnergemeinden, denen sie zugeordnet sind, sich zu einer neuen Einwohnergemeinde zusammen schliessen.
+Bürgergemeinde zusammenschliessen, sofern die Einwohnergemeinden, denen sie zugeordnet sind, sich zu einer neuen Einwohnergemeinde zusammenschliessen.
 2
 Auf den Zeitpunkt des Zusammenschlusses hin:
 a.
@@ -2496,7 +2496,7 @@ Stimmberechtigung und Steuerpflicht
 ... *
 2
 Wird eine Bürgersteuer erhoben, so sind die im Kanton wohnhaften Bürger
-und Bürgerinnen steuerpflichtig, die ein steuerbares Einkommen oder Vermögen haben. Ausserhalb des Kantons wohnhafte Bürger und Bürgerinnen unterliegen der Bürgersteuer, wenn sie im Kanton Grundeigentum haben oder Inha ber bzw. Inhaberin oder Teilhaber bzw. Teilhaberin von Geschäftsniederlassungen sind. *
+und Bürgerinnen steuerpflichtig, die ein steuerbares Einkommen oder Vermögen haben. Ausserhalb des Kantons wohnhafte Bürger und Bürgerinnen unterliegen der Bürgersteuer, wenn sie im Kanton Grundeigentum haben oder Inhaber bzw. Inhaberin oder Teilhaber bzw. Teilhaberin von Geschäftsniederlassungen sind. *
 § 135a * Burgergemeinden
 1
 Im Verwaltungsbezirk Laufen bestehen neben den Bürgergemeinden die Burgergemeinden Laufen-Stadt, Laufen-Vorstadt und Grellingen.
@@ -2698,15 +2698,15 @@ eine genaue und zuverlässige Buchführung zu gewährleisten und die Einhaltung 
 § 151
 Gemeindesteuern
 1
-Die Gemeinden können Steuern nach Massgabe der einschlägigen gesetzlichen Vorschriften 1) erheben.
+Die Gemeinden können Steuern nach Massgabe der einschlägigen gesetzlichen Vorschriften25) erheben.
 § 152 * Gebühren und weitere Abgaben
 1
 Die Gemeinden können Gebühren und weitere Abgaben erheben.
 2
 Die Gebühren und weiteren Abgaben werden durch Reglement festgesetzt.
 3
-Sie können im Rahmen der bundesgerichtlichen Delegationsgrundsätze durch
-Verordnung festgesetzt werden.
+Sie können im Rahmen der bundesgerichtlichen Delegationsgrundsätze
+durch Verordnung festgesetzt werden.
 § 153
 Sonderbeiträge
 1
@@ -2715,8 +2715,7 @@ Teil der Gemeindeangehörigen nicht oder nur in geringem Masse zugute kommen, k�
 § 154
 Übrige Gemeindemittel
 1
-Den Gemeinden stehen alle weiteren Mittel zur Verfügung, die ihnen aufgrund
-der Gesetzgebung zustehen oder durch wirtschaftliche Tätigkeit zufliessen.
+Den Gemeinden stehen alle weiteren Mittel zur Verfügung, die ihnen aufgrund der Gesetzgebung zustehen oder durch wirtschaftliche Tätigkeit zufliessen.
 § 155
 Finanzausgleich und Staatsbeiträge
 1
@@ -2728,7 +2727,7 @@ Massgabe der Gesetzgebung bleiben vorbehalten.
 Die Gemeinden haben für ihre im übertragenen Wirkungskreis gemachten
 Aufwendungen nur einen besonderen Entschädigungsanspruch, wenn dies
 ausdrücklich in dem die Aufgabe übertragenden Erlass vorgesehen ist.
-1) Steuer- und Finanzgesetz vom 7. Februar 1974 (GS 25.427, SGS 331); in Kraft seit 1. Januar 1975.
+25) Steuer- und Finanzgesetz vom 7. Februar 1974 (GS 25.427, SGS 331); in Kraft seit 1. Januar 1975.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -2741,8 +2740,7 @@ GS 24.293
 § 156
 Fremde Mittel
 1
-Die Gemeinden können für die Befriedigung ihrer Finanzbedürfnisse Darlehen
-aufnehmen.
+Die Gemeinden können für die Befriedigung ihrer Finanzbedürfnisse Darlehen aufnehmen.
 2
 ... *
 5.2 Mittelverwendung *
@@ -2816,7 +2814,8 @@ Der Gemeinderat stellt das Budget für das kommende Rechnungsjahr auf.
 Dieses ist von der Rechnungsprüfungskommission zu begutachten und vor
 Jahresende der Gemeindeversammlung, dem Einwohnerrat oder der Bürgergemeindeversammlung vorzulegen. *
 2
-An derselben Versammlung oder Sitzung ist auch der Steuerfuss der Gemeinde für das kommende Rechnungsjahr zu beschliessen.
+An derselben Versammlung oder Sitzung ist auch der Steuerfuss der
+Gemeinde für das kommende Rechnungsjahr zu beschliessen.
 3
 Das Budget mit dem Antrag zum Steuerfuss ist zusammen mit den Erläuterungen des Gemeinderates und dem Bericht der Rechnungsprüfungskommission spätestens 10 Tage vor der Beratung den Stimmberechtigten zuzustellen
 oder für sie zur Abholung bereitzuhalten. Auch bei der ausserordentlichen
@@ -2935,7 +2934,7 @@ Beschränkung oder Aufhebung der Selbstverwaltung gemäss den gesetzlichen Besti
 4 * Kürzung oder Verweigerung des Finanzausgleichs.
 Derselben Aufsicht unterstehen auch die Zweckverbände und die Burgerkorporationen.
 2
-In dem nicht in den Autonomiebereich fallenden Teil des übertragenen Wirkungskreises steht den zuständigen Organen des Kantons das allgemeine
+In dem nicht in den Autonomiebereich fallenden Teil des übertragenen Wir kungskreises steht den zuständigen Organen des Kantons das allgemeine
 Weisungsrecht zu. *
 
 * Änderungstabellen am Schluss des Erlasses
@@ -3037,7 +3036,7 @@ Haftungsrechts bleiben vorbehalten. *
 7 Das Verfahren vor den Gemeindebehörden *
 § 171a * Anwendbare Bestimmungen
 1
-Die Bestimmungen des Verwaltungsverfahrensgesetzes vom 13. Juni 1988 1)
+Die Bestimmungen des Verwaltungsverfahrensgesetzes vom 13. Juni 1988 26)
 gelten sinngemäss wie folgt:
 a.
 für den Erlass von Verfügungen durch Behörden und Organe der
@@ -3048,7 +3047,7 @@ für die innerkommunale Anfechtung von Verfügungen: § 27 Absatz 1 Buchstabe a 
 sowie §§ 33 bis 38;
 c.
 für besondere innerkommunale Verwaltungsverfahren: §§ 39 bis 44.
-1) GS 29.677, SGS 175
+26) GS 29.677, SGS 175
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -3130,10 +3129,10 @@ Sofern ein Reglement es vorsieht, kann die erstinstanzliche Verfügung mit einer
 Für den Vollzug ist die Gemeinde zuständig. Soweit notwendig, ist die Polizei
 Basel-Landschaft der Gemeinde dabei ohne Kostenverrechnung behilflich. *
 3
-Für den Vollzug gelten § 45 Absatz 1 sowie § 46 Absätze 1 und 2 des Verwaltungsverfahrensgesetzes vom 13. Juni 19881) sinngemäss. *
+Für den Vollzug gelten § 45 Absatz 1 sowie § 46 Absätze 1 und 2 des Verwaltungsverfahrensgesetzes vom 13. Juni 198827) sinngemäss. *
 4
-Bei Verfügungen, die nicht zur Geldzahlung oder Sicherheitsleistung verpflichten, lässt die Behörde bei Verzug des oder der Pflichtigen den durch die Verfügung angeordneten Zustand durch einen Dritten auf Kosten des Pflichtigen
-herstellen (Ersatzvornahme). *
+Bei Verfügungen, die nicht zur Geldzahlung oder Sicherheitsleistung verpflichten, lässt die Behörde bei Verzug des oder der Pflichtigen den durch die
+Verfügung angeordneten Zustand durch einen Dritten auf Kosten des Pflichtigen herstellen (Ersatzvornahme). *
 
 8 Das Beschwerdeverfahren *
 § 172
@@ -3144,7 +3143,7 @@ der Organe der Gemeinden, der Zweckverbände und der Burgerkorporationen
 können durch Beschwerde angefochten werden. *
 2
 Im weiteren ist die Beschwerde zulässig, wenn die Rechte der Stimmberechtigten in irgend einer Weise missachtet werden.
-1) GS 29.677, SGS 175
+27) GS 29.677, SGS 175
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -3162,7 +3161,7 @@ letztinstanzliche Entscheid der Beschwerde. *
 
 § 172a * Kosten der Beschwerdeverfahren
 1
-Das Beschwerdeverfahren ist unter Vorbehalt von § 20 Absatz 2 des Verwaltungsverfahrensgesetzes vom 13. Juni 19881) kostenlos bei:
+Das Beschwerdeverfahren ist unter Vorbehalt von § 20 Absatz 2 des Verwaltungsverfahrensgesetzes vom 13. Juni 198828) kostenlos bei:
 a.
 Beschwerden gegen Erlasse und Entscheide der Gemeindeversammlung
 oder des Einwohnerrates,
@@ -3197,12 +3196,12 @@ der Regierungsrat,
 3.
 bei den übrigen Beschwerden die Aufsichtsinstanz (§ 15), sofern die Gesetzgebung nicht ein besonderes Beschwerdeverfahren vorsieht.
 2
-Wo der Regierungsrat Aufsichtsinstanz ist, kann er die Beschwerdebeurteilung der Direktion des Innern 2) oder der sachlich zuständigen Direktion übertragen.
+Wo der Regierungsrat Aufsichtsinstanz ist, kann er die Beschwerdebeurteilung der Direktion des Innern29) oder der sachlich zuständigen Direktion übertragen.
 3
 Ist die Gemeindeversammlung Aufsichtsinstanz, so entscheidet der Regierungsrat oder die von ihm beauftragte Direktion über die Beschwerde.
 
-1) GS 29.677, SGS 175
-2) Heute: Volkswirtschafts- und Gesundheitsdirektion.
+28) GS 29.677, SGS 175
+29) Heute: Volkswirtschafts- und Gesundheitsdirektion.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -3275,40 +3274,40 @@ grundsätzlichen Gemeindebeschlüssen über die neue Organisation angemessene Re
 § 179
 Änderung des EG zum ZGB
 1
-Das Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches vom 30. Mai 19111) wird wie folgt geändert: ... 2)
+Das Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches vom 30. Mai 191130) wird wie folgt geändert: ...31)
 § 180
 Änderung des EG zum StGB
 1
-§ 75 des Gesetzes betreffend die Einführung des Schweizerischen Strafgesetzbuches vom 30. Oktober 1941 wird wie folgt geändert: ... 3)
+§ 75 des Gesetzes betreffend die Einführung des Schweizerischen Strafgesetzbuches vom 30. Oktober 1941 wird wie folgt geändert: ...32)
 § 181
 Änderung des Organisationsgesetzes
 1
-§ 47 Absatz 3 des Gesetzes über die Organisation der Staats- und Bezirks verwaltung und das Verfahren vor den Verwaltungsbehörden des Kantons und
-der Bezirke vom 28. April 1958 erhält folgenden neuen Wortlaut: ... 4)
+§ 47 Absatz 3 des Gesetzes über die Organisation der Staats- und Bezirksverwaltung und das Verfahren vor den Verwaltungsbehörden des Kantons und
+der Bezirke vom 28. April 1958 erhält folgenden neuen Wortlaut: ... 33)
 § 182
 Änderung des Wahlgesetzes
 1
-Das Gesetz über die Wahlen und Abstimmungen (Wahlgesetz) vom 26. November 19595) wird wie folgt geändert: ... 6)
+Das Gesetz über die Wahlen und Abstimmungen (Wahlgesetz) vom 26. November 195934) wird wie folgt geändert: ...35)
 § 182a * Änderung des Gesetzes über die politischen Rechte
 1
-Das Gesetz vom 7. September 1981 7) über die politischen Rechte wird wie
-folgt geändert: ...8)
+Das Gesetz vom 7. September 1981 36) über die politischen Rechte wird wie
+folgt geändert: ...37)
 § 182b * Änderung des Verwaltungsorganisationsgesetzes
 1
-Das Gesetz vom 6. Juni 19839) über die Organisation des Regierungsrates
+Das Gesetz vom 6. Juni 1983 38) über die Organisation des Regierungsrates
 und der kantonalen Verwaltung (Verwaltungsorganisationsgesetz) wird wie
-folgt geändert: ...10)
+folgt geändert: ...39)
 
-1) SGS 211: §§ 19, 20 und 133
-2) SGS 211: §§ 19, 20 und 133
-3) SGS 241
-4) GS 24.337, aufgehoben (GS 28.444) mit Wirkung ab 1. Januar 1984.
-5) GS 21.674, aufgehoben (GS 27.840) mit Wirkung ab 1. Juli 1982.
-6) §§ 9, 33,34 und 77 (GS 24.337).
-7) GS 27.820, SGS 120, 30.763
-8) GS 32.285
-9) GS 28.436, SGS 140
-10) GS 32.285
+30) SGS 211: §§ 19, 20 und 133
+31) SGS 211: §§ 19, 20 und 133
+32) SGS 241
+33) GS 24.337, aufgehoben (GS 28.444) mit Wirkung ab 1. Januar 1984.
+34) GS 21.674, aufgehoben (GS 27.840) mit Wirkung ab 1. Juli 1982.
+35) §§ 9, 33,34 und 77 (GS 24.337).
+36) GS 27.820, SGS 120, 30.763
+37) GS 32.285
+38) GS 28.436, SGS 140
+39) GS 32.285
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -3320,48 +3319,48 @@ GS 24.293
 
 § 182c * Änderung des Verwaltungsverfahrensgesetzes
 1
-Das Verwaltungsverfahrensgesetz vom 13. Juni 1988 1) wird wie folgt geändert: ...2)
+Das Verwaltungsverfahrensgesetz vom 13. Juni 1988 40) wird wie folgt geändert: ...41)
 § 182d * Änderung des EG ZGB
 1
-Das Gesetz vom 30. Mai 1911 3) über die Einführung des Zivilgesetzbuches
-(EG ZGB) wird wie folgt geändert: ... 4)
+Das Gesetz vom 30. Mai 1911 42) über die Einführung des Zivilgesetzbuches
+(EG ZGB) wird wie folgt geändert: ...43)
 § 182e * Änderung des Schulgesetzes
 1
-Das Schulgesetz vom 26. April 19795) wird wie folgt geändert: ... 6)
+Das Schulgesetz vom 26. April 197944) wird wie folgt geändert: ...45)
 § 182f * Änderung des Feuerschutzgesetzes
 1
-Das Gesetz vom 12. Januar 19817) über den Feuerschutz wird wie folgt geändert: ...8)
+Das Gesetz vom 12. Januar 1981 46) über den Feuerschutz wird wie folgt geändert: ...47)
 § 182g * Änderung des Fürsorgegesetzes
 1
-Das Fürsorgegesetz vom 6. Mai 19749) wird wie folgt geändert: ... 10)
+Das Fürsorgegesetz vom 6. Mai 197448) wird wie folgt geändert: ...49)
 § 182h * Änderung des Bürgerrechtsgesetzes
 1
-Das Bürgerrechtsgesetz vom 21. Januar 199311) wird wie folgt geändert: ... 12)
+Das Bürgerrechtsgesetz vom 21. Januar 199350) wird wie folgt geändert: ...51)
 § 182i * Änderung des Datenschutzgesetzes
 1
-Das Gesetz vom 7. März 1991 13) über den Schutz von Personendaten (Datenschutzgesetz) wird wie folgt geändert: ... 14)
+Das Gesetz vom 7. März 199152) über den Schutz von Personendaten (Datenschutzgesetz) wird wie folgt geändert: ...53)
 § 183
 Stimm- und Wahlrecht der Frauen
 1
 § 2 des Gesetzes über die Wahlen und Abstimmungen (Wahlgesetz) vom 26.
-November 195915) erhält folgenden 2. Absatz: ...16)
+November 195954) erhält folgenden 2. Absatz: ...55)
 
-1) GS 29.677, SGS 175
-2) GS 32.285
-3) SGS 211, GS 16.104
-4) GS 32.285
-5) SGS 640, GS 27.169
-6) GS 32.286
-7) GS 27.704, SGS 761
-8) GS 32.286
-9) SGS 851, GS 25.568
-10) GS 32.286
-11) GS 31.262, SGS 110
-12) GS 32.286
-13) SGS 162, GS 30.625
-14) GS 32.287
-15) GS 21.674, aufgehoben (GS 27.840) mit Wirkung ab 1. Juli 1982.
-16) GS 24.338
+40) GS 29.677, SGS 175
+41) GS 32.285
+42) SGS 211, GS 16.104
+43) GS 32.285
+44) SGS 640, GS 27.169
+45) GS 32.286
+46) GS 27.704, SGS 761
+47) GS 32.286
+48) SGS 851, GS 25.568
+49) GS 32.286
+50) GS 31.262, SGS 110
+51) GS 32.286
+52) SGS 162, GS 30.625
+53) GS 32.287
+54) GS 21.674, aufgehoben (GS 27.840) mit Wirkung ab 1. Juli 1982.
+55) GS 24.338
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -3372,7 +3371,7 @@ GS 24.293
 180
 
 § 3 des Gesetzes über die Wählbarkeit in Behörden und Beamtungen vom 4.
-April 19681) wird aufgehoben.
+April 196856) wird aufgehoben.
 2
 
 § 184
@@ -3388,7 +3387,7 @@ Solange nicht eine Bürgergemeinde Birsfelden geschaffen ist, übernimmt die
 Einwohnergemeinde deren Aufgaben.
 2
 Die Einwohnergemeinden Benken und Biel können sich durch zustimmenden
-Urnenentscheid in beiden Gemeinden jederzeit zu einer einzigen Einwohnergemeinde vereinigen2), ohne dass hiefür eine kantonale Volksabstimmung erforderlich ist. Solange sie getrennt sind, bilden sie nur eine Bürgergemeinde.
+Urnenentscheid in beiden Gemeinden jederzeit zu einer einzigen Einwohnergemeinde vereinigen57), ohne dass hiefür eine kantonale Volksabstimmung erforderlich ist. Solange sie getrennt sind, bilden sie nur eine Bürgergemeinde.
 3
 Die Bürgergemeinde Basel-Olsberg kann sich mit einer anderen basellandschaftlichen Bürgergemeinde zusammenschliessen, wenn dies je 2/3 der Stimmenden an der Urne beschliessen. *
 4
@@ -3402,34 +3401,35 @@ betroffen sind, erst mit Ablauf deren Amtsperiode.
 § 186
 Aufhebung bisherigen Rechts
 1
-Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes sind alle mit ihm in Wi derspruch stehenden Bestimmungen aufgehoben, insbesondere
+Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes sind alle mit ihm in Widerspruch stehenden Bestimmungen aufgehoben, insbesondere
 1.
 das Gesetz betreffend die Organisation und Verwaltung der Gemeinden
-vom 14. März 18813), mit Ausnahme der §§ 92–1124)
-1) GS 23.701, aufgehoben (27.840) mit Wirkung ab 1. Juli 1982.
-2) Die Vereinigung zur Einwohnergemeinde Biel-Benken erfolgte durch Volksabstimmungen am 15. November 1970 mit
+vom 14. März 188158), mit Ausnahme der §§ 92–11259)
+56) GS 23.701, aufgehoben (27.840) mit Wirkung ab 1. Juli 1982.
+57) Die Vereinigung zur Einwohnergemeinde Biel-Benken erfolgte durch Volksabstimmungen am 15. November 1970 mit
 Wirkung ab 1. Januar 1972.
-3) GS 11.535
-4) Aufgehoben (GS 24.748) mit Wirkung ab 1. Juli 1972.
+58) GS 11.535
+59) Aufgehoben (GS 24.748) mit Wirkung ab 1. Juli 1972.
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 24.293
 
+65
+
 180
 
-65
 2.
 
 §§ 74 und 75 Absatz 4 des Gesetzes betreffend die Einführung des
-Schweizerischen Strafgesetzbuches vom 30. Oktober 1941 1)
+Schweizerischen Strafgesetzbuches vom 30. Oktober 1941 60)
 3.
 § 82 des Gesetzes über die Organisation der Staats- und Bezirksverwaltung und das Verfahren vor den Verwaltungsbehörden des Kantons und
-der Bezirke vom 28. April 19582)
+der Bezirke vom 28. April 195861)
 4.
-§§ 7, 21 und 44 Absatz 1 des Gesetzes über die Wahlen und Abstimmun gen vom 26. November 19593)
+§§ 7, 21 und 44 Absatz 1 des Gesetzes über die Wahlen und Abstimmungen vom 26. November 195962)
 5.
-der Regierungsratsbeschluss betreffend die Verwaltung der Bürgergemeinde Olsberg vom 17. Februar 18834).
+der Regierungsratsbeschluss betreffend die Verwaltung der Bürgergemeinde Olsberg vom 17. Februar 188363).
 2
 Wird in anderen Erlassen auf Bestimmungen hingewiesen, die durch dieses
 Gesetz aufgehoben werden, so sind diese Hinweise auf die entsprechenden
@@ -3438,20 +3438,14 @@ Bestimmungen dieses Gesetzes zu beziehen.
 Inkrafttreten
 1
 Das Gesetz unterliegt der Volksabstimmung und tritt durch Beschluss des
-Landrates in Kraft.5)
+Landrates in Kraft.64)
 
-1)
-2)
-3)
-4)
-5)
-
-GS 18.592; SGS 241
-GS 21.303
-GS 21.674, aufgehoben (GS 27.840) mit Wirkung ab 1. Juli 1982.
-GS 12.296
-Durch LRB vom 19. Oktober 1970 wie folgt in Kraft gesetzt: 1. Die Bestimmung über die Einführung des Frauenstimm rechts, die Übergangsbestimmung betreffend die Gemeinden Benken und Biel sowie die Bestimmungen über die
-Gemeindeordnung, soweit sie sich auf den Inhalt, die Ausarbeitung, die Beschlussfassung und die Genehmigung bezie hen, treten am 1. November 1970 in Kraft. - 2. Die Neuwahlen für die Amtsperiode 1972–1975 erfolgen nach den Bestim mungen des neuen Gemeindegesetzes. - 3. Im übrigen tritt das Gesetz am 1. Januar 1972 in Kraft.
+60) GS 18.592; SGS 241
+61) GS 21.303
+62) GS 21.674, aufgehoben (GS 27.840) mit Wirkung ab 1. Juli 1982.
+63) GS 12.296
+64) Durch LRB vom 19. Oktober 1970 wie folgt in Kraft gesetzt: 1. Die Bestimmung über die Einführung des Frauenstimm rechts, die Übergangsbestimmung betreffend die Gemeinden Benken und Biel sowie die Bestimmungen über die
+Gemeindeordnung, soweit sie sich auf den Inhalt, die Ausarbeitung, die Beschlussfassung und die Genehmigung beziehen, treten am 1. November 1970 in Kraft. - 2. Die Neuwahlen für die Amtsperiode 1972–1975 erfolgen nach den Bestim mungen des neuen Gemeindegesetzes. - 3. Im übrigen tritt das Gesetz am 1. Januar 1972 in Kraft.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -3461,8 +3455,8 @@ GS 24.293
 
 66
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -3859,7 +3853,7 @@ GS 24.293
 180
 
 67
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -4286,7 +4280,7 @@ GS 24.293
 180
 
 68
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -4713,7 +4707,7 @@ GS 24.293
 180
 
 69
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -5140,7 +5134,7 @@ GS 24.293
 180
 
 70
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -5234,12 +5228,13 @@ GS 32.266
 
 01.01.1996
 
-Titel 4.3.2.1 Bürgerrat und Bürgergemeindepräsident bzw.
+Titel 4.3.2.1 Bürgerrat und Bürgergemeindepräsident
 
 geändert
 
 GS 32.266
 
+bzw.
 12.06.1995
 
 01.01.1996
@@ -5550,6 +5545,23 @@ totalrevidiert
 
 GS 32.266
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 24.293
+
+180
+
+71
+Beschlussdatum
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
 12.06.1995
 
 01.01.1996
@@ -5559,23 +5571,6 @@ GS 32.266
 totalrevidiert
 
 GS 32.266
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 24.293
-
-180
-
-71
-Beschluss
-
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
 
 12.06.1995
 
@@ -5977,6 +5972,23 @@ eingefügt
 
 GS 34.1211
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 24.293
+
+180
+
+72
+Beschlussdatum
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
 19.06.2003
 
 01.01.2004
@@ -5986,23 +5998,6 @@ GS 34.1211
 totalrevidiert
 
 GS 34.1211
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 24.293
-
-180
-
-72
-Beschluss
-
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
 
 19.06.2003
 
@@ -6404,6 +6399,23 @@ geändert
 
 GS 34.1211
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 24.293
+
+180
+
+73
+Beschlussdatum
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
 19.06.2003
 
 01.01.2004
@@ -6413,23 +6425,6 @@ GS 34.1211
 geändert
 
 GS 34.1211
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 24.293
-
-180
-
-73
-Beschluss
-
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
 
 19.06.2003
 
@@ -6831,6 +6826,23 @@ totalrevidiert
 
 GS 36.737
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 24.293
+
+180
+
+74
+Beschlussdatum
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
 24.04.2008
 
 01.09.2008
@@ -6840,23 +6852,6 @@ GS 36.737
 geändert
 
 GS 36.737
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 24.293
-
-180
-
-74
-Beschluss
-
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
 
 12.03.2009
 
@@ -6916,7 +6911,7 @@ GS 37.270
 
 geändert
 
-wg. GS
+wg. GS 37.1165
 
 22.09.2011
 
@@ -7258,8 +7253,6 @@ geändert
 
 GS 37.749
 
-37.1165
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 24.293
@@ -7267,7 +7260,7 @@ GS 24.293
 180
 
 75
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -7694,7 +7687,7 @@ GS 24.293
 180
 
 76
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -8121,7 +8114,7 @@ GS 24.293
 180
 
 77
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -8467,10 +8460,11 @@ GS 2014.045
 
 Anhang 1
 
-Name und Inhalt geändert
+Name und Inhalt geän-
 
 GS 2014.045
 
+dert
 23.10.2014
 
 01.07.2015
@@ -8531,6 +8525,23 @@ geändert
 
 GS 2015.038
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 24.293
+
+180
+
+78
+Beschlussdatum
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
 23.10.2014
 
 01.07.2015
@@ -8540,23 +8551,6 @@ GS 2015.038
 geändert
 
 GS 2015.038
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 24.293
-
-180
-
-78
-Beschluss
-
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
 
 23.10.2014
 
@@ -8958,6 +8952,23 @@ eingefügt
 
 GS 2017.041
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 24.293
+
+180
+
+79
+Beschlussdatum
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
 01.06.2017
 
 01.01.2018
@@ -8967,23 +8978,6 @@ GS 2017.041
 eingefügt
 
 GS 2017.041
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 24.293
-
-180
-
-79
-Beschluss
-
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
 
 01.06.2017
 
@@ -9375,6 +9369,16 @@ Inhalt geändert
 
 GS 2017.083
 
+28.01.2021
+
+01.07.2021
+
+§ 42 Abs. 2
+
+geändert
+
+GS 2021.043
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 24.293
@@ -9382,11 +9386,68 @@ GS 24.293
 180
 
 80
+Beschlussdatum
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+28.01.2021
+
+01.07.2021
+
+§ 44 Abs. 1
+
+geändert
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 44 Abs. 1, lit. a.
+
+eingefügt
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 44 Abs. 1, lit. b.
+
+eingefügt
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2021.043
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 24.293
+
+180
+
+81
 
 Änderungstabelle - Nach Artikel
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -9780,10 +9841,10 @@ GS 24.293
 
 180
 
-81
+82
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -10207,10 +10268,10 @@ GS 24.293
 
 180
 
-82
+83
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -10478,6 +10539,16 @@ geändert
 
 GS 2014.045
 
+§ 42 Abs. 2
+
+28.01.2021
+
+01.07.2021
+
+geändert
+
+GS 2021.043
+
 § 42 Abs. 3
 
 16.01.2014
@@ -10538,6 +10609,36 @@ geändert
 
 GS 2014.045
 
+§ 44 Abs. 1
+
+28.01.2021
+
+01.07.2021
+
+geändert
+
+GS 2021.043
+
+§ 44 Abs. 1, lit. a.
+
+28.01.2021
+
+01.07.2021
+
+eingefügt
+
+GS 2021.043
+
+§ 44 Abs. 1, lit. b.
+
+28.01.2021
+
+01.07.2021
+
+eingefügt
+
+GS 2021.043
+
 § 44 Abs. 1, lit. 1.
 
 16.01.2014
@@ -10588,6 +10689,23 @@ geändert
 
 GS 2014.045
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 24.293
+
+180
+
+84
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 44 Abs. 2, lit. a.
 
 16.01.2014
@@ -10627,23 +10745,6 @@ GS 2014.045
 eingefügt
 
 GS 2014.045
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 24.293
-
-180
-
-83
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 44 Abs. 3, lit. b.
 
@@ -11015,6 +11116,23 @@ geändert
 
 GS 32.266
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 24.293
+
+180
+
+85
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 47 Abs. 1, lit. 2.
 
 12.06.1995
@@ -11054,23 +11172,6 @@ GS 32.266
 geändert
 
 GS 37.749
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 24.293
-
-180
-
-84
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 47 Abs. 1, lit. 5.
 
@@ -11162,7 +11263,7 @@ aufgehoben
 
 GS 37.749
 
-§ 47 Abs. 1, lit. 14 bis.
+§ 47 Abs. 1, lit. 14bis.
 
 19.06.2003
 
@@ -11172,7 +11273,7 @@ eingefügt
 
 GS 34.1211
 
-§ 47 Abs. 1, lit. 14 ter.
+§ 47 Abs. 1, lit. 14ter.
 
 08.03.2012
 
@@ -11182,7 +11283,7 @@ geändert
 
 wg. GS 37.893
 
-§ 47 Abs. 1, lit. 14 quater.
+§ 47 Abs. 1, lit. 14quater.
 
 19.06.2003
 
@@ -11222,7 +11323,7 @@ geändert
 
 GS 32.266
 
-§ 47 Abs. 1, lit. 17 bis.
+§ 47 Abs. 1, lit. 17bis.
 
 22.09.2011
 
@@ -11442,6 +11543,23 @@ eingefügt
 
 GS 32.266
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 24.293
+
+180
+
+86
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 49b
 
 01.06.2017
@@ -11481,23 +11599,6 @@ GS 2017.041
 geändert
 
 GS 2017.041
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 24.293
-
-180
-
-85
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 49b Abs. 3
 
@@ -11869,6 +11970,23 @@ geändert
 
 GS 32.266
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 24.293
+
+180
+
+87
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 61 Abs. 2
 
 12.06.1995
@@ -11908,23 +12026,6 @@ GS 32.266
 geändert
 
 GS 32.266
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 24.293
-
-180
-
-86
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 63 Abs. 1
 
@@ -12296,6 +12397,23 @@ geändert
 
 GS 2017.041
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 24.293
+
+180
+
+88
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 71 Abs. 2
 
 19.06.2003
@@ -12335,23 +12453,6 @@ GS 2014.045
 Titel geändert
 
 GS 32.793
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 24.293
-
-180
-
-87
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 73
 
@@ -12723,6 +12824,23 @@ eingefügt
 
 GS 37.270
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 24.293
+
+180
+
+89
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 82 Abs. 2
 
 16.01.2014
@@ -12762,23 +12880,6 @@ GS 35.1085
 Titel geändert
 
 GS 2014.045
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 24.293
-
-180
-
-88
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 83 Abs. 1
 
@@ -13150,6 +13251,23 @@ eingefügt
 
 wg. GS 37.893
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 24.293
+
+180
+
+90
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 99 Abs. 1bis
 
 12.06.1995
@@ -13189,23 +13307,6 @@ GS 32.266
 geändert
 
 GS 34.1211
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 24.293
-
-180
-
-89
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 100 Abs. 3
 
@@ -13577,6 +13678,23 @@ geändert
 
 GS 32.266
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 24.293
+
+180
+
+91
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 118 Abs. 2
 
 19.06.2003
@@ -13616,23 +13734,6 @@ GS 32.266
 geändert
 
 GS 32.266
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 24.293
-
-180
-
-90
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 120 Abs. 1
 
@@ -13964,7 +14065,7 @@ geändert
 
 GS 32.266
 
-Titel 4.3.2.1 Bürgerrat und Bürgergemeindepräsident bzw.
+Titel 4.3.2.1 Bürgerrat und Bürgergemeindepräsident
 
 12.06.1995
 
@@ -13993,6 +14094,25 @@ GS 32.266
 geändert
 
 GS 37.749
+
+bzw.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 24.293
+
+180
+
+92
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
 
 § 145 Abs. 2
 
@@ -14043,23 +14163,6 @@ GS 32.266
 geändert
 
 GS 32.266
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 24.293
-
-180
-
-91
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 146 Abs. 3
 
@@ -14421,6 +14524,23 @@ totalrevidiert
 
 GS 32.266
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 24.293
+
+180
+
+93
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 161 Abs. 1
 
 22.09.2011
@@ -14470,23 +14590,6 @@ GS 37.749
 geändert
 
 GS 2017.041
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 24.293
-
-180
-
-92
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 162
 
@@ -14848,6 +14951,23 @@ aufgehoben
 
 GS 34.1211
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 24.293
+
+180
+
+94
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 171e
 
 19.06.2003
@@ -14897,23 +15017,6 @@ GS 34.1211
 aufgehoben
 
 GS 34.1211
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 24.293
-
-180
-
-93
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 171k
 
@@ -15261,9 +15364,28 @@ Anhang 1
 
 01.01.2015
 
-Name und Inhalt geändert
+Name und Inhalt geän-
 
 GS 2014.045
+
+dert
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 24.293
+
+180
+
+95
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
 
 Anhang 1
 
@@ -15295,13 +15417,24 @@ Inhalt geändert
 
 GS 2017.083
 
+Anhang 1
+
+28.01.2021
+
+01.07.2021
+
+Inhalt geändert
+
+GS 2021.043
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 24.293
 
 Erlasstitel
 
-Gesetz über die Organisation und die Verwaltung der Gemeinden (Gemeindegesetz)
+Gesetz über die Organisation und die Verwaltung der Gemeinden
+(Gemeindegesetz)
 
 SGS-Nr.
 
@@ -15311,103 +15444,88 @@ GS-Nr.
 
 24.293
 
-Erlassdatum 28. Mai 1970
+Erlassdatum 28.05.1970 (Entwurf Gemeindegesetz)
 In Kraft seit
 
-1. Januar 1972
+01.01.1972
 
 > Übersicht Systematische Gesetzessammlung des Kantons BL
-Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung),
-woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden
-sind. > Mehr
+Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst
+weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an
+den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
 Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
 Datum
 
 GS-Nr.
 
-In Kraft seit
+In Kraft seit Bemerkungen
 
-Bemerkungen
+28.01.2021
+
+2021.043
+
+01.07.2021 2020/399, div. Revisionen PolG (Ausbildung,
+Anbieter etc.)
 
 28.09.2017
 
 2017.083
 
-01.01.2018
-
-LRV 2017-007
+01.01.2018 2017/007 LRV
 
 01.06.2017
 
 2017.041
 
-01.01.2018
-
-LRV 2015-068 / 2016-136
+01.01.2018 2015/068 / 2016/136 LRV
 
 23.10.2014
 
 2015.038
 
-01.07.2015
-
-LRV 2014-113
+01.07.2015 2014/113 LRV
 
 16.01.2014
 
 2014.045
 
-01.01.2015
-
-LRV 2012-227
+01.01.2015 2012/227 LRV
 
 22.03.2012
 
 37.1081
 
-01.01.2014
-
-wg. Entlastungspaket 12/15
+01.01.2014 wg. Entlastungspaket 12/15
 
 08.03.2012
 
 37.893
 
-01.01.2013
-
-wg. Kindesschutz; EG ZGB
+01.01.2013 wg. Kindesschutz; EG ZGB
 
 22.09.2011
 
 37.749
 
-01.01.2012
-
-wg. Gemeindefusion
+01.01.2012 wg. Gemeindefusion
 
 10.02.2011
 
 37.1165
 
-01.01.2013
-
-wg. G Informations- und Datenschutz
+01.01.2013 wg. G Informations- und Datenschutz
 
 23.09.2010
 
-37.266
+37.270
 
-01.01.2011
-
-mit EG JStPO
+01.01.2011 mit EG JStPO
 
 12.03.2009
 
-37.85
+37.103
 
-01.01.2011
-
-mit EG StPO
+01.01.2011 mit EG StPO
 
 24.04.2008
 
@@ -15419,73 +15537,55 @@ mit EG StPO
 
 35.937
 
-01.08.2006
-
-LRV 2005-312
+01.08.2006 2005/312 LRV
 
 21.04.2005
 
 35.1085
 
-01.01.2007
-
-LRV 2004-236
+01.01.2007 2004/236 LRV
 
 10.06.2004
 
 35.302
 
-01.01.2005
-
-LRV 2004-001
+01.01.2005 2004/001 LRV
 
 06.06.2002
 
 34.666
 
-01.08.2003
-
-LRV 2001-105
+01.08.2003 2001/105 LRV
 
 07.02.2002
 
 34.511
 
-01.01.2003
-
-LRV 1999-182
+01.01.2003 1999/182 LRV
 
 21.06.2001
 
 34.155
 
-01.01.2002
-
-LRV 2000-092
+01.01.2002 2000/092 LRV
 
 22.02.2001
 
 34.186
 
-01.04.2002
-
-LRV 2000-090
+01.04.2002 2000/090 LRV
 
 19.06.2003
 
 34.1211
 
-01.01.2004
-
-LRV 2003-084
+01.01.2004 2003/084 LRV
 
 05.06.2003
 
 34.1133
 
-01.08.2003
-
-LRV 2002-223
+01.08.2003 2002/223 LRV
 
 03.06.1999
 
@@ -15497,7 +15597,7 @@ LRV 2002-223
 
 33.336
 
-01.01.1999
+01.01.1999 1993/308 LRV
 
 28.11.1996
 
@@ -15509,58 +15609,57 @@ LRV 2002-223
 
 32.266
 
-01.01.1996
-
-Traktandum 5
+01.01.1996 Traktandum 5
 
 16.12.1993
 
 31.867
 
-01.01.1995
-
-Tr. 2 (LRV 1991-124)
+01.01.1995 Tr. 2 (1991/124) LRV
 
 13.06.1988
 
 29.690
 
-01.01.1989
-
-LRV 1986-119
+01.01.1989 1986/119/119a, Verwaltungsverfahrensgesetz
 
 06.06.1983
 
 31.470
 
-01.01.1994
+01.01.1994 82/26, 83/26A, Aufnahme Bezirk Laufen in Kanton BL
 
-wg. G Verwaltungsorganisation
+06.06.1983
+
+31.470
+
+01.01.1994 81/83/83a, G Verwaltungsorganisation
 
 23.06.1982
 
 28.153
 
-01.01.1983
+01.01.1983 80/126/126a, Aufgaben-/Lastenverteilung Kanton-Gemeinden
 
 07.09.1981
 
 27.840
 
-01.07.1982
+01.07.1982 80/26/26a/26b,
+und Wahlrecht
 
 26.04.1979
 
 27.202
 
-14.04.1980
+14.04.1980 931/931a, Schulgesetz
 
 27.10.1977
 
 26.717
 
-01.01.1979
+01.01.1979 221/221a, Gesetz über die öffentliche Beurkundung
 
-LRV 1993-308
+Neuordnung
 
-LRV 1980-026
+Abstimmungs-
