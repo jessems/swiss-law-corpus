@@ -1,10 +1,10 @@
 ---
 jurisdiction: "SH"
 number: "935.501"
-title: "Verordnung zum Gesetz über die Spielautomaten, die Spiellokale und die Kursaalabgabe vom 21. Januar 2002"
+title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über Geldspiele vom 8. März 2021"
 lang: "de"
-version: "2002-08-01"
-source: "https://www.lexfind.ch/tolv/74045/de"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/207435/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14655"
 format: "pdf"
 ---
@@ -12,119 +12,158 @@ format: "pdf"
 935.501
 
 Verordnung
-zum Gesetz über die Spielautomaten, die
-Spiellokale und die Kursaalabgabe vom 21.
-Januar 2002 (Spielbetriebsverordnung; SpBV)
-vom 30. Juli 2002
+zum Einführungsgesetz zum Bundesgesetz
+über Geldspiele vom 8. März 2021
+(Verordnung EG BGS)
+vom 15. Juni 2021
 
 Der Regierungsrat des Kantons Schaffhausen,
-in Ausführung von Art. 4 Abs. 3, Art. 5 Abs. 1, Art. 12 Abs. 3 und
-Art. 17 des Gesetzes über die Spielautomaten, die Spiellokale und
-die Kursaalabgabe vom 21. Januar 2002 1) ,
+in Ausführung von Art. 5 Abs. 2, Art. 8, Art. 13 Abs. 3, Art. 18 Abs. 3
+und Art. 21 des Einführungsgesetzes zum Bundesgesetz über Geldspiele vom 8. März 2021 1),
 verordnet:
-§
 
+A. Vollzug
+§1
 1
-
-Der Vollzug der Gesetzgebung über die Spielautomaten, die Spiel- Vollzug
-lokale und die Kursaalabgabe obliegt, soweit er nicht durch Gesetz
-oder Verordnung einer anderen Behörde übertragen ist, dem Departement des Innern.
-§
-
+Das Departement des Innern ist, soweit nicht durch Gesetz oder Vollzug
+Verordnung eine andere Behörde als zuständig bezeichnet wird,
+Vollzugsbehörde im Bereich des EG BGS.
 2
-Das Gesuch für eine Bewilligung im Sinne von Art. 7 ff. des Ge- Bewilligungssetzes ist bei Spielautomaten spätestens 14 Tage vor Inbetrieb- verfahren
-nahme und bei Neu- oder Wiedereröffnung eines Spiellokals spätestens 1 Monat vor Betriebsstart beim Sekretariat des Departements des Innern mit den notwendigen Unterlagen einzureichen.
-2
-Der Austausch von Geschicklichkeits- und Geldspielautomaten ist
-bewilligungspflichtig.
+Im Bereich der Spiellokale ist das Interkantonale Labor für die Erteilung der Bewilligungen zuständig.
 3
-Der Austausch von Unterhaltungsgeräten ist meldepflichtig.
-1
+Das Sekretariat des Departements des Innern ist kantonale Aufsichts- und Vollzugsbehörde für Kleinspiele.
 
-§ 3
-Zur Frage des Standortes von neuen Spiellokalen holt das Sekreta- Standort neuer
-riat des Departements des Innern die Stellungnahme des Gemein- Spiellokale
-derates ein.
-§ 4
-Bei Geschicklichkeitsautomaten beträgt der maximale Einsatz pro Maximaleinsatz
-Spiel zwei Franken.
+B. Kleinspiele
+§2
+Gesuche um eine Bewilligung für die Durchführung von Kleinspielen Bewilligung für
+sind spätestens drei Monate vor deren geplanter Durchführung beim Kleinspiele
+Sekretariat des Departements des Innern mit den notwendigen Unterlagen einzureichen.
 
-Amtsblatt 2002, S. 1203.
+Amtsblatt 2021, S. 1209
 Schaffhauser Rechtsbuch 1997
 
-1/2003
+1/2022
 
 1
 
 935.501
 
+Verordnung EG BGS
+
+Information der
+Gemeinde
+
+§3
+Die Gemeinde, in welcher ein Kleinspiel durchgeführt werden soll,
+ist über die Erteilung einer Bewilligung für die Durchführung eines
+Kleinspiels zu informieren.
+
+C. Spiellokale
+
+Bewilligung für
+Spiellokale
+
+§4
+Gesuche gestützt auf Art. 14 EG BGS sind spätestens einen Monat
+vor der geplanten Neu- oder Wiedereröffnung eines Spiellokals beim
+Interkantonalen Labor mit den notwendigen Unterlagen einzureichen.
+
+Standort neuer
+Spiellokale
+
+§5
+Zur Frage des Standortes von neuen Spiellokalen holt das Interkantonale Labor die Stellungnahme des Gemeinderates ein.
+
 Öffnungszeiten
 der Spiellokale
 
-Spielbetriebsverordnung; SpBV
+§6
+Die Spiellokale dürfen von 10 Uhr bis Wirtschaftsschluss 2) geöffnet
+sein; an hohen Feiertagen sind sie geschlossen zu halten 3).
 
-§ 5
-2)
-Die Spiellokale dürfen von 10 Uhr bis Wirtschaftsschluss geöffnet
-sein; an hohen Feiertagen sind sie geschlossen zu halten 3) .
-§
+Aufsicht in
+Spiellokalen
 
-Aufsicht
+§7
+Der Betriebsleiter bzw. die Betriebsleiterin des Spiellokals ist verantwortlich für die Aufsicht im Spiellokal.
 
-6
-Der Betriebsleiter ist verantwortlich für die Aufsicht.
+D. Abgaben
+
+Abgaben für
+Geschicklichkeitsspielautomaten und
+Spiellokale
+
 2
-Der Betriebsleiter ist verpflichtet, Personen, von denen er aufgrund eigener Wahrnehmung oder aufgrund Meldungen Dritter
-weiss oder annehmen muss, dass sie überschuldet sind oder ihren
-finanziellen Verpflichtungen nicht nachkommen, eine Spielsperre
-zu verhängen und bei Spiellokalen den Zutritt zu verbieten.
+
+§8
 1
-
-§
-
-Abgaben
-
-Spielbankenabgabe
-
-Anteil der
-Gemeinden
-
-7
-Das Sekretariat des Departements des Innern stellt jeweils vor
-Jahresende für das folgende Jahr Rechnung.
+Das Interkantonale Labor stellt jeweils vor Jahresende für das folgende Jahr Rechnung für Geschicklichkeitsspielautomaten und
+Spiellokale.
 2
-Erfolgt die Inbetriebnahme eines Automaten während des Jahres,
-wird innert eines Monates pro rata Rechnung gestellt. Massgebend
-für die Pro-rata-Rückerstattung ist der Zeitpunkt der schriftlichen
-Meldung der Ausserbetriebsetzung des Automaten an das Sekretariat des Departements des Innern.
-1
+Erfolgt die Inbetriebnahme eines Automaten oder eines Spiellokals
+während des Jahres, wird innert eines Monates pro rata Rechnung
+gestellt.
+3
+Bei der Ausserbetriebsetzung eines Geschicklichkeitsspielautomaten oder der Aufgabe des Betriebs eines Spiellokals während des
+Jahres erfolgt eine Prorata-Rückerstattung, wobei für diese der Zeit-
 
-§ 8
-Das Sekretariat des Departements des Innern fordert jährlich beim
+Schaffhauser Rechtsbuch 1997
+
+Verordnung EG BGS
+
+935.501
+
+punkt der Ausserbetriebsetzung bzw. der Betriebsaufgabe entscheidend ist. Bei späterer Mitteilung an das Sekretariat des Departements des Innern wird auf den Zeitpunkt der Mitteilung abgestellt.
+§9
+Das Sekretariat des Departements des Innern fordert jährlich beim Spielbankenabgabe
 Bund die kantonale Spielbankenabgabe ein.
-§ 9
-Über den Anteil der Gemeinden an den Abgaben erstellt das Sekretariat des Departements des Innern jährlich eine Abrechnung zuhanden der Gemeinden und der Finanzverwaltung.
-§
+§ 10
+Über den Anteil der Gemeinden an Spielbankenabgaben erstellt das Anteil der GeSekretariat des Departements des Innern jährlich eine Abrechnung meinden
+zuhanden der Gemeinden und der Finanzverwaltung.
 
-In-Kraft-Treten
+E. Verwendung des kantonalen Anteils am
+Swisslos-Gewinn
+§ 11
+Die Verwendung des kantonalen Anteils am Reingewinn der Swiss- Verwendung
+los und das Verfahren für die Ausrichtung von Beiträgen aus diesen des kantonalen
+Erträgen richten sich nach der Lotteriegewinnfonds-Verordnung 4) Anteils am
+Swisslos-Geund der Swisslos-Sportfonds-Verordnung 5).
+winn
 
-10
-Diese Verordnung tritt am 1. August 2002 in Kraft.
-2
-Sie ist im Amtsblatt zu veröffentlichen 4) und in die kantonale Gesetzessammlung aufzunehmen.
+F.
+
+Schlussbestimmungen
+
+§ 12
+Mit dem Inkrafttreten dieser Verordnung wird aufgehoben:
+Aufhebung bis- die Verordnung zum Gesetz über die Spielautomaten, die Spiel- herigen Rechts
+lokale und die Kursaalabgabe (Spielbetriebsverordnung; SpBV) vom
+21. Januar 2002 (SHR 935.501).
+§ 13
 1
+Diese Verordnung tritt am 1. Juli 2021 in Kraft.
+Inkrafttreten
+2
+Sie ist im Amtsblatt zu veröffentlichen 6) und in die kantonale Gesetzessammlung aufzunehmen.
+
+Schaffhauser Rechtsbuch 1997
+
+1/2022
+
+3
+
+935.501
+
+Verordnung EG BGS
 
 Fussnoten:
-1)
-2)
-3)
-4)
+1) SHR 935.500.
+2) SHR 935.100, Art. 19.
+3) SHR 900.200, Art. 2.
+4) SHR 935.521.
+5) SHR 415.101.
+6) Amtsblatt 2021, S. 1209.
 
-2
-
-SHR 935.500
-SHR 935.100, Art. 53
-SHR 900.200, Art. 2
-Amtsblatt 2002, S. 1203.
+4
 
 Schaffhauser Rechtsbuch 1997
