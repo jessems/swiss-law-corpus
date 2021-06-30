@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "806a"
 title: "Psychotherapeutenverordnung"
 lang: "de"
-version: "2020-04-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/806a/versions/3558/show_as_json"
+version: "2021-07-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/806a/versions/3755/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11723"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Psychotherapeutenverordnung
 
-vom 16.04.2013 (Stand 01.04.2020)
+vom 16.04.2013 (Stand 01.07.2021)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -38,10 +38,12 @@ beschliesst:
 
 <sup>2</sup> Sie ist insbesondere zuständig für
 
-- a. Entscheide im Zusammenhang mit der Bewilligung sowie der Führung einer Zweigpraxis,
+- a. \* Entscheide im Zusammenhang mit der Bewilligung,
 - b. die Publikation der erteilten Bewilligungen, der Entzüge oder des anderweitigen Erlöschens von Bewilligungen gemäss § 21 des Gesundheitsgesetzes vom 13. September 2005[^3],
 - c. die Befreiung von psychologischen Psychotherapeutinnen und Psychotherapeuten vom Berufsgeheimnis im Sinn von Artikel 321 Ziffer 2 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937[^4],
 - d. die Meldung der Erteilung, der Verweigerung und jeder Änderung der Bewilligung an das Eidgenössische Departement des Innern.
+
+<sup>3</sup> Sie entscheidet zudem auch über die Befreiung von bewilligungsfrei tätigen Psychologinnen und Psychologen vom Berufsgeheimnis im Sinn von Artikel 321 Ziffer 2 des Schweizerischen Strafgesetzbuches[^5]. \*
 
 # 2 Bewilligungs- und Meldepflicht
 
@@ -53,7 +55,7 @@ beschliesst:
 
 ###### § 4 Bewilligungsvoraussetzungen
 
-<sup>1</sup> Eine Bewilligung zur fachlich eigenverantwortlichen Ausübung der psychologischen Psychotherapie wird an Gesuchstellende erteilt, welche die Voraussetzungen gemäss Artikel 24 des Bundesgesetzes über die Psychologieberufe (Psychologieberufegesetz, PsyG) vom 18. März 2011[^5] erfüllen. \*
+<sup>1</sup> Eine Bewilligung zur fachlich eigenverantwortlichen Ausübung der psychologischen Psychotherapie wird an Gesuchstellende erteilt, welche die Voraussetzungen gemäss Artikel 24 des Bundesgesetzes über die Psychologieberufe (Psychologieberufegesetz, PsyG) vom 18. März 2011[^6] erfüllen. \*
 
 ###### § 5 Bewilligungsgesuch
 
@@ -71,7 +73,7 @@ Soweit bekannt, ist die Praxis- oder Betriebsadresse anzugeben.
 
 <sup>1</sup> Inhaberinnen und Inhaber einer Bewilligung eines anderen Kantons, welche die psychologische Psychotherapie während längstens 90 Tagen pro Kalenderjahr im Kanton Luzern in eigener fachlicher Verantwortung ausüben wollen, haben dies bei der Dienststelle Gesundheit und Sport schriftlich zu melden. Mit der Meldung ist die Kopie der Berufsausübungsbewilligung des anderen Kantons und eine Unbedenklichkeitsbescheinigung der Behörde einzureichen, welche diese Bewilligung erteilt hat. \*
 
-<sup>2</sup> Angehörige ausländischer Staaten, die aufgrund staatsvertraglicher Bestimmungen während längstens 90 Tagen pro Kalenderjahr die psychologische Psychotherapie in der Schweiz ohne Bewilligung in eigener fachlicher Verantwortung ausüben dürfen, müssen sich gemäss dem Verfahren melden, das im Bundesgesetz über die Meldepflicht und die Nachprüfung der Berufsqualifikationen von Dienstleistungserbringerinnen und -erbringern in reglementierten Berufen vom 14. Dezember 2012[^6] festgelegt ist. \*
+<sup>2</sup> Angehörige ausländischer Staaten, die aufgrund staatsvertraglicher Bestimmungen während längstens 90 Tagen pro Kalenderjahr die psychologische Psychotherapie in der Schweiz ohne Bewilligung in eigener fachlicher Verantwortung ausüben dürfen, müssen sich gemäss dem Verfahren melden, das im Bundesgesetz über die Meldepflicht und die Nachprüfung der Berufsqualifikationen von Dienstleistungserbringerinnen und -erbringern in reglementierten Berufen vom 14. Dezember 2012[^7] festgelegt ist. \*
 
 <sup>3</sup> Dienstleistungserbringerinnen und -erbringer nach den Absätzen 1 und 2 dürfen ihren Beruf erst ausüben, wenn die Dienststelle Gesundheit und Sport die Erfüllung der entsprechenden Voraussetzungen bestätigt hat. Die Dienststelle trägt die Meldung in das Register der Psychologieberufe ein.
 
@@ -93,7 +95,7 @@ Soweit bekannt, ist die Praxis- oder Betriebsadresse anzugeben.
 
 <sup>1</sup> Der Bewilligungsinhaber oder die Bewilligungsinhaberin hat über seine oder ihre Berufstätigkeit Aufzeichnungen zu machen. Diese müssen das Datum, den Namen des Patienten oder der Patientin, die Art des Leidens und die ausgeführte Behandlung sowie gegebenenfalls Angaben des überweisenden Arztes oder der überweisenden Ärztin enthalten.
 
-<sup>2</sup> Die Aufzeichnungen sind mindestens zehn Jahre aufzubewahren.
+<sup>2</sup> Die Aufzeichnungen sind mindestens zwanzig Jahre aufzubewahren. \*
 
 ###### § 10 Berufsbezeichnungen und Titel
 
@@ -113,11 +115,11 @@ Soweit bekannt, ist die Praxis- oder Betriebsadresse anzugeben.
 
 <sup>2</sup> Sonderbewilligungen nach bisherigem Recht erlöschen mit dem Inkrafttreten dieser Verordnung.
 
-###### § 13 Änderung eines Erlasses[^7]
+###### § 13 Änderung eines Erlasses[^8]
 
 ###### § 14 Aufhebung eines Erlasses
 
-<sup>1</sup> Die Psychotherapeutenverordnung vom 9. Dezember 2008[^8] wird aufgehoben.
+<sup>1</sup> Die Psychotherapeutenverordnung vom 9. Dezember 2008[^9] wird aufgehoben.
 
 ###### § 15 Inkrafttreten
 
@@ -132,6 +134,8 @@ G 2013 164
 | Erlass | 16.04.2013 | 01.04.2013 | Erstfassung | G 2013 164 |
 | § 1 Abs. 1, b. | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
 | § 2 Abs. 1 | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
+| § 2 Abs. 2, a. | 15.06.2021 | 01.07.2021 | geändert | G 2021-040 |
+| § 2 Abs. 3 | 15.06.2021 | 01.07.2021 | eingefügt | G 2021-040 |
 | § 3 Abs. 1 | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
 | § 3 Abs. 2 | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
 | § 4 Abs. 1 | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
@@ -142,6 +146,7 @@ G 2013 164
 | § 6 Abs. 1 | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
 | § 6 Abs. 2 | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
 | § 8 Abs. 1 | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
+| § 9 Abs. 2 | 15.06.2021 | 01.07.2021 | geändert | G 2021-040 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -160,12 +165,16 @@ G 2013 164
 | 03.03.2020 | 01.04.2020 | § 6 Abs. 1 | geändert | G 2020-015 |
 | 03.03.2020 | 01.04.2020 | § 6 Abs. 2 | geändert | G 2020-015 |
 | 03.03.2020 | 01.04.2020 | § 8 Abs. 1 | geändert | G 2020-015 |
+| 15.06.2021 | 01.07.2021 | § 2 Abs. 2, a. | geändert | G 2021-040 |
+| 15.06.2021 | 01.07.2021 | § 2 Abs. 3 | eingefügt | G 2021-040 |
+| 15.06.2021 | 01.07.2021 | § 9 Abs. 2 | geändert | G 2021-040 |
 
 [^1]: SRL Nr. 800
 [^2]: Gemäss Änderung der SRL Nr. 37 vom 28. Oktober 2014, in Kraft seit dem 1. Januar 2015 (G 2014 369), wurde in den §§ 2, 5, 6 und 8 die Bezeichnung «Dienststelle Gesundheit» durch «Dienststelle Gesundheit und Sport» ersetzt.
 [^3]: SRL Nr. 800. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^4]: SR 311.0
-[^5]: SR 935.81. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^6]: SR 935.01
-[^7]: Gemäss Sammelerlass LexWork XML vom 3. März 2015 (G 2015 91) wurde diese Bestimmung betreffend Fremdänderungen aus dem Erlass entfernt.
-[^8]: G 2008 458 (SRL Nr. 806a)
+[^5]: SR 311.0
+[^6]: SR 935.81. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^7]: SR 935.01
+[^8]: Gemäss Sammelerlass LexWork XML vom 3. März 2015 (G 2015 91) wurde diese Bestimmung betreffend Fremdänderungen aus dem Erlass entfernt.
+[^9]: G 2008 458 (SRL Nr. 806a)
