@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "851.1"
 title: "Sozialhilfegesetz"
 lang: "de"
-version: "2020-07-01"
-source: "https://zh.odat.ch/cc/851.1-109.html"
+version: "2021-07-01"
+source: "https://zh.odat.ch/cc/851.1-113.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23022"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -445,7 +445,7 @@ Der Kanton leistet den Gemeinden einen Kostenanteil von 4% an die beitragsberech
 
 <sup>4</sup> Beiträge nach diesem Gesetz sind ausgeschlossen, wenn eine andere kantonale Rechtsgrundlage für Beitragsleistungen besteht.
 
-# G. Schweigepflicht, Informationen und Auskünfte[^16]
+# G. Schweigepflicht, Informationen, Auskünfte und Observation[^28]
 
 ###### § 47[^16] Schweigepflicht
 
@@ -464,11 +464,11 @@ Die Fürsorgebehörde und die mit der Durchführung der öffentlichen Sozialhilf
 
 <sup>1</sup> Die Verwaltungsbehörden des Kantons und seiner Gemeinden sowie die mit der Erfüllung öffentlicher Aufgaben betrauten Organisationen und Personen sind verpflichtet, den Sozialhilfeorganen von sich aus mitzuteilen, wenn nach Wahrnehmungen in ihrer amtlichen Tätigkeit ein konkreter und für den Fall erheblicher Verdacht auf unrechtmässige Erwirkung von Sozialhilfeleistungen besteht. Die Gerichte und Notariate sowie die Ombudsstellen und Datenschutzbeauftragten von Kanton und Gemeinden sind unter den gleichen Voraussetzungen ermächtigt, den Sozialhilfeorganen von sich aus Mitteilung zu machen.
 
-<sup>2</sup> Die für das Fürsorgewesen zuständige Direktion leitet bei ihr eingegangene Informationen an die Fürsorgebehörde oder an die nach Art. 29 des Bundesgesetzes über die Zuständigkeit für die Unterstützung Bedürftiger vom 24. Juni 1977[^28] zuständige kantonale Amtsstelle weiter.
+<sup>2</sup> Die für das Fürsorgewesen zuständige Direktion leitet bei ihr eingegangene Informationen an die Fürsorgebehörde oder an die nach Art. 29 des Bundesgesetzes über die Zuständigkeit für die Unterstützung Bedürftiger vom 24. Juni 1977[^29] zuständige kantonale Amtsstelle weiter.
 
 <sup>3</sup> Vorbehalten bleiben bundesrechtliche Schweigepflichten.
 
-###### § 47c[^29] Informationen unter Sozialhilfeorganen
+###### § 47c[^30] Informationen unter Sozialhilfeorganen
 
 <sup>1</sup> Die im Einzelfall betroffenen Sozialhilfeorgane informieren sich gegenseitig über
 
@@ -509,19 +509,41 @@ Im Rahmen der Interinstitutionellen Zusammenarbeit sind die Sozialhilfeorgane er
 
 <sup>4</sup> Vorbehalten bleiben bundesrechtliche Schweigepflichten.
 
-# H. Strafbestimmungen[^30]
+###### § 48a[^31] Observation
 
-###### § 48a[^30] Strafbestimmung
+<sup>1</sup> Die Sozialhilfeorgane können die betroffene Person zur Überprüfung und Klärung der Verhältnisse verdeckt observieren und dabei technische Hilfsmittel zur Bildaufzeichnung einsetzen, wenn ein Mitglied des Bezirksrates die Observation genehmigt hat und:
+
+- a. aufgrund konkreter Anhaltspunkte anzunehmen ist, dass die betroffene Person Leistungen nach diesem Gesetz unrechtmässig erwirkt, und
+- b. die Abklärungen sonst aussichtslos wären oder unverhältnismässig erschwert würden.
+
+<sup>2</sup> Die betroffene Person darf nur observiert werden, wenn sie sich:
+
+- a. an einem allgemein zugänglichen Ort befindet oder
+- b. an einem Ort befindet, der von einem allgemein zugänglichen Ort aus frei einsehbar ist.
+
+<sup>3</sup> Die Sozialhilfeorgane können Spezialistinnen und Spezialisten mit der Observation beauftragen. Diese unterstehen der gleichen Sorgfalts- und Schweigepflicht wie die auftraggebenden Sozialhilfeorgane.
+
+<sup>4</sup> Eine Observation darf an höchstens 20 Tagen innerhalb von sechs Monaten ab dem ersten Observationstag stattfinden. Sie kann innerhalb dieses Zeitraums einmalig um höchstens zehn Observationstage verlängert werden, wenn hinreichende Gründe dafür bestehen. Eine erneute Observation kann angeordnet werden, wenn sich neue konkrete Anhaltspunkte ergeben.
+
+<sup>5</sup> Die Sozialhilfeorgane informieren die betroffene Person nachträglich und vor dem Erlass der Anordnung über die Leistung über den Grund, die Art, die Dauer und die Ergebnisse der erfolgten Observation und geben ihr Gelegenheit zur Stellungnahme.
+
+<sup>6</sup> Können die Anhaltspunkte gemäss Abs. 1 lit. a durch die Observation nicht bestätigt werden, erlassen die Sozialhilfeorgane eine Anordnung über den Grund, die Art, die Dauer und die Ergebnisse der erfolgten Observation.
+
+<sup>7</sup> Der Regierungsrat regelt das Verfahren zur Einsichtnahme der betroffenen Person in das Observationsmaterial und die Aufbewahrung und Vernichtung des Observationsmaterials.
+
+# H. Strafbestimmungen[^32]
+
+###### § 48b[^32][^33] Strafbestimmung
 
 <sup>1</sup> Wer für sich oder andere durch unwahre oder unvollständige Angaben, durch Verschweigen von veränderten Verhältnissen oder in anderer Weise Leistungen nach diesem Gesetz unrechtmässig erwirkt, wird mit Busse bestraft.
 
 <sup>2</sup> Die Untersuchung und Beurteilung von Widerhandlungen obliegt den Statthalterämtern.[^18]
 
-# I. Schlussbestimmungen[^31]
+# I. Schlussbestimmungen[^34]
 
 ###### § 49 Änderung bisherigen Rechts
 
-Die nachstehenden Gesetze werden wie folgt geändert: . . .[^32]
+Die nachstehenden Gesetze werden wie folgt geändert: . . .[^35]
 
 ###### § 50 Übergangsbestimmungen – a. Bisher Unterstützte
 
@@ -553,7 +575,7 @@ Gemeinden, die bisher die Armenfürsorge gemeinsam besorgt haben, regeln ihren Z
 
 <sup>1</sup> Dieses Gesetz untersteht der Volksabstimmung.
 
-<sup>2</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^33].
+<sup>2</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^36].
 
 <sup>3</sup> Auf den gleichen Zeitpunkt wird das Gesetz über die Armenfürsorge vom 23. Oktober 1927 aufgehoben.
 
@@ -590,11 +612,14 @@ Die Informationen nach §§ 47 a–47 d sowie die Auskünfte auf Ersuchen nach �
 [^25]: Fassung gemäss Gesetz vom 4. Dezember 1994 (OS 53, 43). In Kraft seit 1. Februar 1995 (OS 53, 45).
 [^26]: Fassung gemäss Finanzausgleichsgesetz vom 12. Juli 2010 (OS 66, 747; ABl 2009, 172). In Kraft seit 1. Januar 2012.
 [^27]: LS 855.2.
-[^28]: SR 851.1.
-[^29]: Fassung gemäss G vom 13. Januar 2020 (OS 75, 337; ABl 2019-04-12). In Kraft seit 1. Juli 2020.
-[^30]: Eingefügt durch G vom 6. Februar 2006 (OS 62, 265). In Kraft seit 1. Januar 2008.
-[^31]: Fassung gemäss G vom 6. Februar 2006 (OS 62, 265). In Kraft seit 1. Januar 2008.
-[^32]: Text siehe OS 48, 204.
-[^33]: In Kraft seit 1. Januar 1982 (OS 48, 264).
-[^34]: Formale Anpassung der Marginalien gemäss G vom 12. Juli 2010 (OS 66, 839; ABl 2009, 1834). In Kraft seit 1. Januar 2012.
-[^35]: Aufgehoben durch G vom 3. April 2017 (OS 73, 8; ABl 2016-10-07). In Kraft seit 1. März 2018.
+[^28]: Fassung gemäss G vom 15. Juni 2020 (OS 76, 228; ABl 2019-09-20). In Kraft seit 1. Juli 2021.
+[^29]: SR 851.1.
+[^30]: Fassung gemäss G vom 13. Januar 2020 (OS 75, 337; ABl 2019-04-12). In Kraft seit 1. Juli 2020.
+[^31]: Eingefügt durch G vom 15. Juni 2020 (OS 76, 228; ABl 2019-09-20). In Kraft seit 1. Juli 2021.
+[^32]: Eingefügt durch G vom 6. Februar 2006 (OS 62, 265). In Kraft seit 1. Januar 2008.
+[^33]: Nummerierung gemäss G vom 15. Juni 2020 (OS 76, 228; ABl 2019-09-20). In Kraft seit 1. Juli 2021.
+[^34]: Fassung gemäss G vom 6. Februar 2006 (OS 62, 265). In Kraft seit 1. Januar 2008.
+[^35]: Text siehe OS 48, 204.
+[^36]: In Kraft seit 1. Januar 1982 (OS 48, 264).
+[^37]: Formale Anpassung der Marginalien gemäss G vom 12. Juli 2010 (OS 66, 839; ABl 2009, 1834). In Kraft seit 1. Januar 2012.
+[^38]: Aufgehoben durch G vom 3. April 2017 (OS 73, 8; ABl 2016-10-07). In Kraft seit 1. März 2018.
