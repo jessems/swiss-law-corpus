@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "154.214"
 title: "Verordnung über die Arbeitszeit"
 lang: "de"
-version: "2021-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/154.214/versions/2201/show_as_json"
+version: "2021-07-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/154.214/versions/2241/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20547"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Arbeitszeit
 
 (Arbeitszeitverordnung)
 
-Vom 4. Oktober 2011 (Stand 1. Januar 2021)
+Vom 4. Oktober 2011 (Stand 1. Juli 2021)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -205,7 +205,8 @@ beschliesst:
 
 - a) obligatorische Dienstleistungen und Beförderungsdienste;
 - b) Mutterschaftsurlaub;
-- c) Vaterschaftsurlaub.
+- c) \* Vaterschaftsurlaub;
+- d) \* Betreuungsurlaub.
 
 ###### § 21 Bezug
 
@@ -249,6 +250,20 @@ beschliesst:
 <sup>2</sup> Der Vaterschaftsurlaub muss innert sechs Monaten nach der Geburt des Kindes bezogen werden.
 
 <sup>3</sup> Er kann wochen- oder tageweise bezogen werden.
+
+###### § 24b \* Urlaub für die Betreuung eines gesundheitlich schwer beeinträchtigten Kindes
+
+<sup>1</sup> Hat die Mitarbeiterin oder der Mitarbeiter Anspruch auf eine Betreuungsentschädigung nach den Art. 16n–16s EOG[^2], weil ihr oder sein Kind wegen Krankheit oder Unfall gesundheitlich schwer beeinträchtigt ist, so hat sie oder er Anspruch auf einen bezahlten Betreuungsurlaub von höchstens 14 Wochen.
+
+<sup>2</sup> Der Betreuungsurlaub ist innerhalb einer Rahmenfrist von 18 Monaten zu beziehen. Die Rahmenfrist beginnt mit dem Tag, für den das erste Taggeld bezogen wird.
+
+<sup>3</sup> Haben beide Eltern Anspruch auf die Betreuungsentschädigung, so hat jeder Elternteil Anspruch auf einen Betreuungsurlaub von höchstens sieben Wochen. Sie können eine abweichende Aufteilung des Urlaubs wählen.
+
+<sup>4</sup> Der Urlaub kann am Stück oder tageweise bezogen werden.
+
+<sup>5</sup> Die vorgesetzte Stelle ist über die Modalitäten des Urlaubsbezugs sowie über Änderungen unverzüglich zu informieren.
+
+<sup>6</sup> Nach Ablauf der Probezeit darf der Kanton das Arbeitsverhältnis nicht kündigen, solange der Anspruch auf Betreuungsurlaub besteht, längstens aber während sechs Monaten ab dem Tag, an dem die Rahmenfrist zu laufen beginnt. Die Kündigung, die während dieser Sperrfrist erklärt wird, ist nichtig; ist dagegen die Kündigung vor Beginn einer solchen Frist erfolgt, aber die Kündigungsfrist bis dahin noch nicht abgelaufen, so wird deren Ablauf unterbrochen und erst nach Beendigung der Sperrfrist fortgesetzt.
 
 ###### § 25 Bewilligung von Urlaub
 
@@ -300,8 +315,11 @@ GS 31, 301
 | 26.08.2014 | 01.01.2015 | § 3 Abs. 3 | geändert | GS 2014/047 |
 | 15.12.2020 | 01.01.2021 | § 20 Abs. 4 | geändert | GS 2020/088 |
 | 15.12.2020 | 01.01.2021 | § 20 Abs. 5 | eingefügt | GS 2020/088 |
+| 15.12.2020 | 01.07.2021 | § 20 Abs. 5, c) | geändert | GS 2021/032 |
+| 15.12.2020 | 01.07.2021 | § 20 Abs. 5, d) | eingefügt | GS 2021/032 |
 | 15.12.2020 | 01.01.2021 | § 24 Abs. 1, g) | aufgehoben | GS 2020/088 |
 | 15.12.2020 | 01.01.2021 | § 24a | eingefügt | GS 2020/088 |
+| 15.12.2020 | 01.07.2021 | § 24b | eingefügt | GS 2020/088 |
 | 15.12.2020 | 01.01.2021 | § 25 Abs. 1 | geändert | GS 2020/088 |
 | 15.12.2020 | 01.01.2021 | Titel 9. | aufgehoben | GS 2020/088 |
 | 15.12.2020 | 01.01.2021 | § 29 | aufgehoben | GS 2020/088 |
@@ -316,8 +334,11 @@ GS 31, 301
 | § 3 Abs. 3 | 26.08.2014 | 01.01.2015 | geändert | GS 2014/047 |
 | § 20 Abs. 4 | 15.12.2020 | 01.01.2021 | geändert | GS 2020/088 |
 | § 20 Abs. 5 | 15.12.2020 | 01.01.2021 | eingefügt | GS 2020/088 |
+| § 20 Abs. 5, c) | 15.12.2020 | 01.07.2021 | geändert | GS 2021/032 |
+| § 20 Abs. 5, d) | 15.12.2020 | 01.07.2021 | eingefügt | GS 2021/032 |
 | § 24 Abs. 1, g) | 15.12.2020 | 01.01.2021 | aufgehoben | GS 2020/088 |
 | § 24a | 15.12.2020 | 01.01.2021 | eingefügt | GS 2020/088 |
+| § 24b | 15.12.2020 | 01.07.2021 | eingefügt | GS 2020/088 |
 | § 25 Abs. 1 | 15.12.2020 | 01.01.2021 | geändert | GS 2020/088 |
 | Titel 9. | 15.12.2020 | 01.01.2021 | aufgehoben | GS 2020/088 |
 | § 29 | 15.12.2020 | 01.01.2021 | aufgehoben | GS 2020/088 |
@@ -325,3 +346,4 @@ GS 31, 301
 | § 31 | 15.12.2020 | 01.01.2021 | aufgehoben | GS 2020/088 |
 
 [^1]: BGS 154.21
+[^2]: SR 834.1
