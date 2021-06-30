@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "806"
 title: "Gesundheitsberufeverordnung"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/193610/de"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/207369/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11176"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 806
 Gesundheitsberufeverordnung *
 (GbV)
-vom 28. April 2009 (Stand 1. Januar 2021)
+vom 28. April 2009 (Stand 1. Juli 2021)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 16 Absatz 1, 17 Absatz 2, 20 Absätze 1c und 2, 21, 22 Absatz 1, 23
@@ -113,11 +113,10 @@ Nr. 806
 Inhaberinnen und Inhaber einer Bewilligung gemäss dem Gesundheitsberufegesetz
 des Bundes eines anderen Kantons, die ihren Gesundheitsberuf während längstens 90
 Tagen pro Kalenderjahr im Kanton Luzern in eigener fachlicher Verantwortung ausüben
-wollen, haben dies der Dienststelle Gesundheit und Sport schriftlich zu melden. Mit der
+wollen, haben dies der nach § 11 zuständigen Dienststelle schriftlich zu melden. Mit der
 Meldung ist die Kopie der Berufsausübungsbewilligung des anderen Kantons und eine
 Unbedenklichkeitsbescheinigung der Behörde einzureichen, welche diese Bewilligung
-erteilt hat. Sie dürfen ihren Beruf erst ausüben, wenn die Dienststelle Gesundheit und
-Sport die Erfüllung der entsprechenden Voraussetzungen bestätigt hat. *
+erteilt hat. Sie dürfen ihren Beruf erst ausüben, wenn die zuständige Dienststelle die Erfüllung der entsprechenden Voraussetzungen bestätigt hat. *
 4
 
 Angehörige ausländischer Staaten, die aufgrund staatsvertraglicher Bestimmungen
@@ -259,7 +258,7 @@ n. * Rettungssanitäter oder -sanitäterin,
 o. * Zahntechniker oder -technikerin,
 p. * Naturheilpraktiker oder -praktikerin.
 1bis
-Eine Berufsausübungsbewilligung des Veterinärdienstes benötigt, wer die Naturheilpraktik und die Physiotherapie bei Tieren fachlich eigenverantwortlich ausübt. *
+Eine Berufsausübungsbewilligung des Veterinärdienstes benötigt, wer die Akupunktur und die Physiotherapie bei Tieren fachlich eigenverantwortlich ausübt. *
 1
 
 1ter
@@ -674,6 +673,11 @@ Nr. 806
 
 13
 
+2
+
+Die Dienststelle Gesundheit und Sport kann Osteopathinnen und Osteopathen mit den
+entsprechenden Fachkenntnissen die Anwendung der Dry-Needling-Methode bewilligen. *
+
 2.12 Pflegefachmann oder -fachfrau *
 § 36
 
@@ -717,6 +721,10 @@ c. * …
 …*
 1
 
+14
+
+Nr. 806
+
 § 39
 
 Tätigkeitsbereich
@@ -729,10 +737,6 @@ Verordnung über Leistungen in der obligatorischen Krankenpflegeversicherung dur
 Die Dienststelle Gesundheit und Sport kann Physiotherapeutinnen und -therapeuten
 mit den entsprechenden Fachkenntnissen die Anwendung der Dry-Needling-Methode
 bewilligen. *
-
-14
-
-Nr. 806
 
 2.13a Tierphysiotherapeut oder -therapeutin *
 § 39a *
@@ -756,9 +760,13 @@ a. * wer das eidgenössische Fähigkeitszeugnis als Podologe oder als Podologin 
 einen vom Schweizerischen Roten Kreuz als gleichwertig anerkannten ausländischen Fähigkeitsausweis erworben hat und eine zweijährige praktische Tätigkeit
 bei einem Podologen oder einer Podologin mit Berufsausübungsbewilligung nachweist oder
 b. * wer über den eidgenössischen Fähigkeitsausweis als «diplomierter Podologe HF»
-oder als «diplomierte Podologin HF» oder einen vom Schweizerischen Roten
-Kreuz als gleichwertig anerkannten ausländischen Fähigkeitsausweis verfügt.
+oder als «diplomierte Podologin HF», ein vom Schweizerischen Podologen-Verband anerkanntes Diplom oder einen vom Schweizerischen Roten Kreuz als
+gleichwertig anerkannten ausländischen Fähigkeitsausweis verfügt.
 1
+
+Nr. 806
+
+15
 
 § 41
 
@@ -779,16 +787,9 @@ c.
 komplementäre Leistungen bei chirurgischen und physiotherapeutischen Behandlungen des Bewegungsapparates.
 3
 Chirurgische Eingriffe sind untersagt.
-
-Nr. 806
-
-15
-
 4
 
-Das selbständige Erbringen von Leistungen für Risikogruppen, das Erstellen von fachlich komplexen Behandlungsplänen und die Interpretation von fachlich komplexen ärztlichen Diagnosen und Verordnungen ist Bewilligungsinhaberinnen und -inhabern vorbehalten, welche über den eidgenössischen Fähigkeitsausweis als diplomierter Podologe
-HF oder als diplomierte Podologin HF oder einen vom Schweizerischen Roten Kreuz als
-gleichwertig anerkannten ausländischen Fähigkeitsausweis verfügen. Der Begriff «Risikogruppen» richtet sich nach der Definition der Risikogruppen des Schweizerischen Podologen-Verbands. *
+Das selbständige Erbringen von Leistungen für Risikogruppen, das Erstellen von fachlich komplexen Behandlungsplänen und die Interpretation von fachlich komplexen ärztlichen Diagnosen und Verordnungen ist Bewilligungsinhaberinnen und -inhabern vorbehalten, welche die Anforderungen gemäss § 40 Absatz 1b erfüllen. Der Begriff «Risikogruppen» richtet sich nach der Definition der Risikogruppen des Schweizerischen Podologen-Verbands. *
 
 2.15 Rettungssanitäter oder -sanitäterin *
 § 42
@@ -819,14 +820,16 @@ Tätigkeitsbereich
 Die Bewilligung berechtigt dazu,
 a.
 unter Aufsicht und Verantwortung eines Arztes oder einer Ärztin an Notfallpatientinnen und -patienten präklinische nichtärztliche und ärztlich delegierte Rettungsmassnahmen durchzuführen,
-b.
-im Rahmen der Berufsausübung diejenigen Arzneimittel anzuwenden, die von der
-Dienststelle Gesundheit und Sport bezeichnet werden.
 1
 
 16
 
 Nr. 806
+
+b.
+
+im Rahmen der Berufsausübung diejenigen Arzneimittel anzuwenden, die von der
+Dienststelle Gesundheit und Sport bezeichnet werden.
 
 2.16 Zahntechniker oder -technikerin
 § 44
@@ -877,18 +880,18 @@ c.
 Traditioneller Chinesischer Medizin (TCM)
 1.
 Schwerpunkte in Akupunktur/Tuina, Akupunktur oder Tuina,
-2.
-Schwerpunkt in Chinesischer Arzneitherapie,
-d.
-Traditioneller Europäischer Naturheilkunde (TEN).
-Dem eidgenössischen Diplom gleichgestellt ist ein vom Schweizerischen Roten Kreuz
-als gleichwertig anerkannter ausländischer Bildungsabschluss.
 1
 
 Nr. 806
 
 17
 
+2.
+Schwerpunkt in Chinesischer Arzneitherapie,
+d.
+Traditioneller Europäischer Naturheilkunde (TEN).
+Dem eidgenössischen Diplom gleichgestellt ist ein vom Schweizerischen Roten Kreuz
+als gleichwertig anerkannter ausländischer Bildungsabschluss.
 2
 
 Die Bewilligung wird für die Fachrichtung mit dem allfälligen Fachrichtungsschwerpunkt erteilt, in der das Diplom erworben oder die Anerkennung erteilt wurde.
@@ -1135,6 +1138,7 @@ Erlasstitel
 § 3 Abs. 1
 § 3 Abs. 1
 § 3 Abs. 3bis
+§ 3 Abs. 3bis
 § 3 Abs. 4
 § 3 Abs. 4
 § 3 Abs. 4
@@ -1165,6 +1169,7 @@ Erlasstitel
 § 11 Abs. 1, p.
 § 11 Abs. 1bis
 § 11 Abs. 1bis
+§ 11 Abs. 1bis
 § 11 Abs. 1ter
 § 11 Abs. 2
 § 11 Abs. 3
@@ -1183,8 +1188,6 @@ Titel 2.2
 § 13 Abs. 1, b.
 § 13 Abs. 2
 § 14 Abs. 1
-§ 14 Abs. 2
-§ 15
 
 Beschlussdatum
 28.04.2009
@@ -1197,6 +1200,7 @@ Beschlussdatum
 17.11.2015
 03.03.2020
 03.03.2020
+15.06.2021
 29.10.2013
 17.11.2015
 03.03.2020
@@ -1227,6 +1231,7 @@ Beschlussdatum
 05.01.2021
 17.11.2015
 05.01.2021
+15.06.2021
 17.11.2015
 17.11.2015
 03.03.2020
@@ -1245,8 +1250,6 @@ Beschlussdatum
 03.03.2020
 03.03.2020
 03.03.2020
-03.03.2020
-16.04.2013
 
 Inkrafttreten
 01.06.2009
@@ -1259,6 +1262,7 @@ Inkrafttreten
 01.01.2016
 01.04.2020
 01.04.2020
+01.07.2021
 01.12.2013
 01.01.2016
 01.04.2020
@@ -1289,6 +1293,7 @@ Inkrafttreten
 01.01.2021
 01.01.2016
 01.01.2021
+01.07.2021
 01.01.2016
 01.01.2016
 01.04.2020
@@ -1307,8 +1312,6 @@ Inkrafttreten
 01.04.2020
 01.04.2020
 01.04.2020
-01.04.2020
-01.05.2013
 
 Änderung
 Erstfassung
@@ -1321,6 +1324,7 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
 eingefügt
 geändert
 geändert
@@ -1351,6 +1355,7 @@ geändert
 eingefügt
 eingefügt
 geändert
+geändert
 eingefügt
 geändert
 eingefügt
@@ -1369,8 +1374,6 @@ geändert
 geändert
 aufgehoben
 aufgehoben
-geändert
-geändert
 
 Fundstelle G
 G 2009 97
@@ -1383,6 +1386,7 @@ G 2020-015
 G 2015 334
 G 2020-015
 G 2020-015
+G 2021-040
 G 2013 570
 G 2015 334
 G 2020-015
@@ -1413,6 +1417,7 @@ G 2021-005
 G 2021-005
 G 2015 334
 G 2021-005
+G 2021-040
 G 2015 334
 G 2015 334
 G 2020-015
@@ -1431,11 +1436,11 @@ G 2011 398
 G 2020-015
 G 2020-015
 G 2020-015
-G 2020-015
-G 2013 162
 
 Nr. 806
 Element
+§ 14 Abs. 2
+§ 15
 § 15 Abs. 1
 Titel 2.5
 § 21 Abs. 1
@@ -1471,6 +1476,7 @@ Titel 2.10a
 § 34 Abs. 1
 § 34 Abs. 1, a.
 § 34 Abs. 1, b.
+§ 35 Abs. 2
 Titel 2.12
 § 36 Abs. 1
 § 36 Abs. 1, a.
@@ -1498,12 +1504,11 @@ Titel 2.13a
 § 40 Abs. 1, a.
 § 40 Abs. 1, a.
 § 40 Abs. 1, b.
-§ 40 Abs. 1, b.
-§ 41 Abs. 4
-Titel 2.15
 
 23
 Beschlussdatum
+03.03.2020
+16.04.2013
 03.03.2020
 03.03.2020
 03.03.2020
@@ -1539,6 +1544,7 @@ Beschlussdatum
 03.03.2020
 03.03.2020
 03.03.2020
+15.06.2021
 05.01.2021
 03.03.2020
 03.03.2020
@@ -1566,11 +1572,10 @@ Beschlussdatum
 17.11.2015
 03.03.2020
 17.11.2015
-03.03.2020
-17.11.2015
-17.11.2015
 
 Inkrafttreten
+01.04.2020
+01.05.2013
 01.04.2020
 01.04.2020
 01.04.2020
@@ -1606,6 +1611,7 @@ Inkrafttreten
 01.04.2020
 01.04.2020
 01.04.2020
+01.07.2021
 01.01.2021
 01.04.2020
 01.04.2020
@@ -1633,9 +1639,6 @@ Inkrafttreten
 01.01.2016
 01.04.2020
 01.01.2016
-01.04.2020
-01.01.2016
-01.01.2016
 
 Änderung
 geändert
@@ -1643,6 +1646,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
@@ -1673,6 +1678,7 @@ eingefügt
 geändert
 eingefügt
 eingefügt
+eingefügt
 geändert
 geändert
 geändert
@@ -1700,11 +1706,10 @@ geändert
 eingefügt
 geändert
 eingefügt
-geändert
-eingefügt
-geändert
 
 Fundstelle G
+G 2020-015
+G 2013 162
 G 2020-015
 G 2020-015
 G 2020-015
@@ -1740,6 +1745,7 @@ G 2020-015
 G 2020-015
 G 2020-015
 G 2020-015
+G 2021-040
 G 2021-005
 G 2020-015
 G 2020-015
@@ -1767,12 +1773,14 @@ G 2015 334
 G 2015 334
 G 2020-015
 G 2015 334
-G 2020-015
-G 2015 334
-G 2015 334
 
 24
 Element
+§ 40 Abs. 1, b.
+§ 40 Abs. 1, b.
+§ 41 Abs. 4
+§ 41 Abs. 4
+Titel 2.15
 Titel 2.15
 § 42 Abs. 2
 § 42 Abs. 2
@@ -1801,6 +1809,11 @@ Titel 2a.2
 
 Nr. 806
 Beschlussdatum
+03.03.2020
+15.06.2021
+17.11.2015
+15.06.2021
+17.11.2015
 05.01.2021
 17.11.2015
 05.01.2021
@@ -1828,6 +1841,11 @@ Beschlussdatum
 05.01.2021
 
 Inkrafttreten
+01.04.2020
+01.07.2021
+01.01.2016
+01.07.2021
+01.01.2016
 01.01.2021
 01.01.2016
 01.01.2021
@@ -1857,6 +1875,11 @@ Inkrafttreten
 Änderung
 geändert
 geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
 aufgehoben
 eingefügt
 aufgehoben
@@ -1882,6 +1905,11 @@ geändert
 eingefügt
 
 Fundstelle G
+G 2020-015
+G 2021-040
+G 2015 334
+G 2021-040
+G 2015 334
 G 2021-005
 G 2015 334
 G 2021-005
@@ -2587,6 +2615,11 @@ Beschlussdatum
 05.01.2021
 05.01.2021
 05.01.2021
+15.06.2021
+15.06.2021
+15.06.2021
+15.06.2021
+15.06.2021
 
 27
 Inkrafttreten
@@ -2615,6 +2648,11 @@ Inkrafttreten
 01.01.2021
 01.01.2021
 01.01.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
 
 Element
 § 27 Abs. 2
@@ -2642,6 +2680,11 @@ Titel 2a.2
 § 45j
 § 46 Abs. 1
 § 47a
+§ 3 Abs. 3bis
+§ 11 Abs. 1bis
+§ 35 Abs. 2
+§ 40 Abs. 1, b.
+§ 41 Abs. 4
 
 Änderung
 aufgehoben
@@ -2669,6 +2712,11 @@ eingefügt
 eingefügt
 geändert
 eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
 
 Fundstelle G
 G 2021-005
@@ -2696,3 +2744,8 @@ G 2021-005
 G 2021-005
 G 2021-005
 G 2021-005
+G 2021-040
+G 2021-040
+G 2021-040
+G 2021-040
+G 2021-040
