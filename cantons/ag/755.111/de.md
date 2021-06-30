@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "755.111"
 title: "Verordnung über die Steuern, Abgaben und Gebühren im Strassenverkehr"
 lang: "de"
-version: "2015-03-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/755.111/versions/2073/show_as_json"
+version: "2021-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/755.111/versions/2999/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/119"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Steuern, Abgaben und Gebühren im Strassenverkehr
 
-Vom 05.11.1984 (Stand 01.03.2015)
+Vom 05.11.1984 (Stand 01.07.2021)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -384,9 +384,7 @@ beschliesst:
 
 <sup>1</sup> Die Gebühr für Zeit raubende Auskünfte kann bis Fr. 200.– betragen.
 
-###### § 32 \* Verkehrsgutachten
-
-<sup>1</sup> Die Kosten der Polizei für Verkehrsgutachten werden nach dem Aufwand berechnet. Die Berechnung erfolgt nach dem Stundenansatz gemäss § 2d Abs. 1 der Verordnung über die von der Kantonspolizei zu beziehenden Gebühren vom 24. April 1996[^7].
+###### § 32 \* …
 
 ###### § 32a \* Versandkosten
 
@@ -412,15 +410,15 @@ beschliesst:
 
 ###### § 34 Tagesbesteuerung
 
-<sup>1</sup> Die Verkehrssteuer wird nach der Zahl der Tage der Verkehrszulassung bemessen. Davon ausgenommen sind die Verkehrssteuern mit dem Zusatz «pauschal».[^8]
+<sup>1</sup> Die Verkehrssteuer wird nach der Zahl der Tage der Verkehrszulassung bemessen. Davon ausgenommen sind die Verkehrssteuern mit dem Zusatz «pauschal».[^7]
 
 ###### § 35 Beendigung der Steuerpflicht bei der Tagesbesteuerung
 
-<sup>1</sup> Setzt der Halter sein Fahrzeug ausser Verkehr, so hat er die Verkehrssteuer noch für den Tag zu entrichten, an dem er die Kontrollschilder zurückgibt.[^9]
+<sup>1</sup> Setzt der Halter sein Fahrzeug ausser Verkehr, so hat er die Verkehrssteuer noch für den Tag zu entrichten, an dem er die Kontrollschilder zurückgibt.[^8]
 
-<sup>2</sup> Erfolgt die Rückgabe der Kontrollschilder am Ende des Kalenderjahres bis am 5. Januar, so sind für diese Tage unter Vorbehalt von Absatz 3 keine Verkehrssteuern zu entrichten.[^10]
+<sup>2</sup> Erfolgt die Rückgabe der Kontrollschilder am Ende des Kalenderjahres bis am 5. Januar, so sind für diese Tage unter Vorbehalt von Absatz 3 keine Verkehrssteuern zu entrichten.[^9]
 
-<sup>3</sup> Bei der vorzeitigen Rückgabe der Kontrollschilder ist die Verkehrssteuer für mindestens 15 Tage zu entrichten.[^11]
+<sup>3</sup> Bei der vorzeitigen Rückgabe der Kontrollschilder ist die Verkehrssteuer für mindestens 15 Tage zu entrichten.[^10]
 
 ###### § 36 Auf- und Abrundung
 
@@ -454,7 +452,7 @@ beschliesst:
 
 ###### § 40 \* Pauschale Schwerverkehrsabgabe des Bundes
 
-<sup>1</sup> Der Bezug der pauschalen Schwerverkehrsabgabe des Bundes gemäss Verordnung über eine leistungsabhängige Schwerverkehrsabgabe (Schwerverkehrsabgabeverordnung, SVAV) vom 6. März 2000[^12] richtet sich nach den Bestimmungen dieser Verordnung.
+<sup>1</sup> Der Bezug der pauschalen Schwerverkehrsabgabe des Bundes gemäss Verordnung über eine leistungsabhängige Schwerverkehrsabgabe (Schwerverkehrsabgabeverordnung, SVAV) vom 6. März 2000[^11] richtet sich nach den Bestimmungen dieser Verordnung.
 
 <sup>2</sup> Die Zahlungsfrist für die pauschale Jahresschwerverkehrsabgabe läuft längstens bis zum 30. April. Sie kann ausnahmsweise aus wichtigen Gründen erstreckt werden.
 
@@ -470,7 +468,7 @@ beschliesst:
 
 ###### § 42 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Verordnung über die Steuern und Gebühren im Strassenverkehr vom 5. Dezember 1977[^13] ist aufgehoben.
+<sup>1</sup> Die Verordnung über die Steuern und Gebühren im Strassenverkehr vom 5. Dezember 1977[^12] ist aufgehoben.
 
 ###### § 43 Inkrafttreten
 
@@ -569,6 +567,7 @@ Bd. 11 S. 413
 | 11.11.2009 | 01.01.2010 | § 32a | eingefügt | 2009 S. 475 |
 | 19.05.2010 | 19.05.2010 | § 14 Abs. 1, lit. f) | aufgehoben | 2010 S. 197 |
 | 21.01.2015 | 01.03.2015 | § 25 Abs. 1 | geändert | 2015/1-08 |
+| 26.05.2021 | 01.07.2021 | § 32 | aufgehoben | 2021/07-12 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -641,6 +640,7 @@ Bd. 11 S. 413
 | § 29 | 04.09.2002 | 01.01.2003 | aufgehoben | 2002 S. 302 |
 | § 30 | 21.11.2001 | 01.01.2002 | totalrevidiert | 2001 S. 273 |
 | § 32 | 11.11.2009 | 01.01.2010 | totalrevidiert | 2009 S. 475 |
+| § 32 | 26.05.2021 | 01.07.2021 | aufgehoben | 2021/07-12 |
 | § 32a | 11.11.2009 | 01.01.2010 | eingefügt | 2009 S. 475 |
 | § 32b | 21.11.2001 | 01.01.2002 | eingefügt | 2001 S. 273 |
 | § 33 Abs. 1 | 20.11.1996 | 01.01.1997 | aufgehoben | 1996 S. 389 |
@@ -654,10 +654,9 @@ Bd. 11 S. 413
 [^4]: Verordnung über den Vollzug des Strassenverkehrsrechtes (Strassenverkehrsverordnung) vom 12. November 1984 (SAR 991.111)
 [^5]: Verordnung über die Zulassung von Personen und Fahrzeugen zum Strassenverkehr vom 27. Oktober 1976 (SR 741.51)
 [^6]: SR 741.11
-[^7]: SAR 661.135
+[^7]: Inkrafttreten: 1. Januar 1986
 [^8]: Inkrafttreten: 1. Januar 1986
 [^9]: Inkrafttreten: 1. Januar 1986
 [^10]: Inkrafttreten: 1. Januar 1986
-[^11]: Inkrafttreten: 1. Januar 1986
-[^12]: SR 641.811
-[^13]: AGS Bd. 9 S. 474; Bd. 10 S. 261; Bd. 11 S. 73
+[^11]: SR 641.811
+[^12]: AGS Bd. 9 S. 474; Bd. 10 S. 261; Bd. 11 S. 73
