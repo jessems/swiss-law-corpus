@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.210"
 title: "Volksschulgesetz"
 lang: "fr"
-version: "2020-07-01"
-source: "https://www.lexfind.ch/tolv/202046/fr"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/207285/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21173"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 sur l'école obligatoire (LEO)
-du 19.03.1992 (état au 01.07.2020)
+du 19.03.1992 (état au 01.07.2021)
 
 Le Grand Conseil du canton de Berne,
 vu l'article 87 de la Constitution du canton de Berne 1),
@@ -1109,7 +1109,7 @@ Les installations scolaires et les équipements sportifs scolaires doivent pouvo
 en est faite soit appropriée.
 5
 
-Il est interdit de fumer dans les bâtiments scolaires. *
+…*
 
 Art. 48a * Secrétariat scolaire
 1
@@ -4231,6 +4231,7 @@ Décision
 29.01.2020
 29.01.2020
 29.01.2020
+07.03.2021
 
 432.210
 Entrée en vigueur
@@ -4276,6 +4277,7 @@ Entrée en vigueur
 01.03.2020
 01.03.2020
 01.03.2020
+01.07.2021
 
 Elément
 
@@ -4325,6 +4327,7 @@ Art. 67a al. 1
 Art. 71 al. 1
 Art. 72 al. 2
 Art. 74 al. 2
+Art. 48 al. 5
 
 modifié
 modifié
@@ -4368,6 +4371,7 @@ modifié
 modifié
 modifié
 modifié
+abrogé
 
 20-015
 20-015
@@ -4411,6 +4415,7 @@ modifié
 20-015
 20-015
 20-015
+21-044
 
 432.210
 
@@ -5617,6 +5622,7 @@ Art. 48 al. 2
 Art. 48 al. 2
 Art. 48 al. 3
 Art. 48 al. 5
+Art. 48 al. 5
 Art. 48a
 Titre 9.1
 Art. 49
@@ -5639,7 +5645,6 @@ Art. 49a1
 Art. 49a2
 Art. 49a2 al. 2, a
 Art. 49a2 al. 3
-Titre 9a
 
 21.03.2012
 27.03.2007
@@ -5662,6 +5667,7 @@ Titre 9a
 29.01.2008
 05.09.2001
 29.01.2008
+07.03.2021
 21.03.2012
 29.03.2018
 29.01.2008
@@ -5684,7 +5690,6 @@ Titre 9a
 29.03.2018
 29.01.2020
 29.01.2020
-29.01.2008
 
 Entrée en vigueur
 01.08.2013
@@ -5708,6 +5713,7 @@ Entrée en vigueur
 01.08.2008
 01.01.2002
 01.08.2008
+01.07.2021
 01.08.2013
 01.01.2019
 01.08.2008
@@ -5730,7 +5736,6 @@ Entrée en vigueur
 01.01.2019
 01.03.2020
 01.03.2020
-01.08.2008
 
 Modification
 
@@ -5757,6 +5762,7 @@ modifié
 modifié
 modifié
 introduit
+abrogé
 introduit
 introduit
 titre modifié
@@ -5779,7 +5785,6 @@ introduit
 introduit
 modifié
 modifié
-introduit
 
 12-61
 08-7
@@ -5802,6 +5807,7 @@ introduit
 08-75
 02-22
 08-75
+21-044
 12-61
 18-064
 08-75
@@ -5824,7 +5830,6 @@ introduit
 18-064
 20-015
 20-015
-08-75
 
 432.210
 
@@ -5834,6 +5839,7 @@ Elément
 
 Décision
 
+Titre 9a
 Art. 49b
 Art. 49c
 Art. 49d
@@ -5877,8 +5883,8 @@ Art. 52a
 Art. 53
 Art. 53 al. 1
 Art. 53 al. 1
-Art. 54
 
+29.01.2008
 29.01.2008
 29.01.2008
 29.01.2008
@@ -5922,9 +5928,9 @@ Art. 54
 29.01.2008
 29.01.2008
 29.01.2020
-29.01.2008
 
 Entrée en vigueur
+01.08.2008
 01.08.2008
 01.08.2008
 01.08.2008
@@ -5968,7 +5974,6 @@ Entrée en vigueur
 01.08.2008
 01.08.2008
 01.03.2020
-01.08.2008
 
 Modification
 
@@ -5977,48 +5982,49 @@ Référence ROB
 introduit
 introduit
 introduit
-modifié
-introduit
-introduit
-modifié
-introduit
-modifié
-modifié
-introduit
-introduit
-modifié
-modifié
-introduit
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-titre modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-introduit
 introduit
 modifié
 introduit
 introduit
 modifié
+introduit
+modifié
+modifié
+introduit
+introduit
+modifié
+modifié
+introduit
+modifié
+introduit
 modifié
 modifié
 modifié
-titre modifié
+modifié
+modifié
 introduit
 titre modifié
 modifié
 modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
 titre modifié
+introduit
+titre modifié
+modifié
+modifié
 
+08-75
 08-75
 08-75
 08-75
@@ -6062,7 +6068,6 @@ titre modifié
 08-75
 08-75
 20-015
-08-75
 
 59
 
@@ -6072,6 +6077,7 @@ Elément
 
 Décision
 
+Art. 54
 Art. 54
 Art. 54 al. 1
 Art. 54 al. 2
@@ -6115,8 +6121,8 @@ Art. 61 al. 6
 Art. 61 al. 7
 Art. 61 al. 7, d
 Art. 61a
-Art. 61a
 
+29.01.2008
 21.03.2012
 29.01.2008
 29.01.2008
@@ -6160,9 +6166,9 @@ Art. 61a
 05.09.2001
 21.03.2012
 16.06.1997
-11.06.2009
 
 Entrée en vigueur
+01.08.2008
 01.08.2013
 01.08.2008
 01.08.2008
@@ -6206,13 +6212,13 @@ Entrée en vigueur
 01.01.2002
 01.08.2013
 01.01.1998
-01.01.2011
 
 Modification
 
 Référence ROB
 
 titre modifié
+titre modifié
 modifié
 introduit
 modifié
@@ -6255,8 +6261,8 @@ abrogé
 introduit
 abrogé
 introduit
-titre modifié
 
+08-75
 12-61
 08-75
 08-75
@@ -6300,7 +6306,6 @@ titre modifié
 02-22
 12-61
 97-137
-09-148
 
 432.210
 
@@ -6314,6 +6319,7 @@ Modification
 
 Référence ROB
 
+11.06.2009
 25.09.2005
 11.06.2009
 21.03.2012
@@ -6357,6 +6363,7 @@ Référence ROB
 21.03.2012
 
 Entrée en vigueur
+01.01.2011
 01.08.2007
 01.01.2011
 01.08.2013
@@ -6399,6 +6406,7 @@ Entrée en vigueur
 01.08.2013
 01.08.2013
 
+Art. 61a
 Art. 61a al. 1
 Art. 61a al. 1
 Art. 62 al. 1
@@ -6441,6 +6449,7 @@ Art. 67a al. 1
 Art. 69 al. 1
 Art. 69 al. 2
 
+titre modifié
 modifié
 modifié
 modifié
@@ -6484,14 +6493,12 @@ modifié
 modifié
 
 14.12.2004
-29.01.2008
 
 01.01.2007
-01.08.2008
 
 modifié
-modifié
 
+09-148
 07-53
 09-148
 12-61
@@ -6534,9 +6541,7 @@ modifié
 12-61
 Kindergartenoder Schuljahres
 06-129
-08-75
 
-Art. 70 al. 1
 Art. 70 al. 1
 
 61
@@ -6547,6 +6552,7 @@ Elément
 
 Décision
 
+Art. 70 al. 1
 Art. 71
 Art. 71 al. 1
 Art. 71a
@@ -6591,6 +6597,7 @@ Titre T3
 Art. T3-1
 
 29.01.2008
+29.01.2008
 29.01.2020
 29.01.2008
 21.03.2012
@@ -6634,6 +6641,7 @@ Art. T3-1
 21.03.2012
 
 Entrée en vigueur
+01.08.2008
 01.08.2008
 01.03.2020
 01.08.2008
@@ -6683,6 +6691,7 @@ Référence ROB
 
 modifié
 modifié
+modifié
 introduit
 modifié
 modifié
@@ -6724,6 +6733,7 @@ introduit
 introduit
 introduit
 
+08-75
 08-75
 20-015
 08-75
