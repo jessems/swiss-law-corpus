@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1952/823_843_839"
 title: "Bundesgesetz vom 20. Juni 1952 über die Familienzulagen in der Landwirtschaft (FLG)"
 short: "FLG"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/823_843_839/20210101/de/xml/fedlex-data-admin-ch-eli-cc-1952-823_843_839-20210101-de-xml-4.xml"
+version: "2021-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/823_843_839/20210701/de/xml/fedlex-data-admin-ch-eli-cc-1952-823_843_839-20210701-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz <br>über die Familienzulagen in der Landwirtschaft
 
 (FLG)**[^1]**
 
-vom 20. Juni 1952 (Stand am 1. Januar 2021)
+vom 20. Juni 1952 (Stand am 1. Juli 2021)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -127,7 +127,7 @@ Die folgenden Bestimmungen des FamZG mit ihren Abweichungen vom ATSG[^31] gelten
 
 <sup>3</sup> Nebenberufliche selbstständigerwerbende Landwirte und Älpler haben nur für die Zeit der Tätigkeit im landwirtschaftlichen Betrieb oder auf der Alp Anspruch auf Familienzulagen.[^36]
 
-<sup>4</sup> Während des Mutterschaftsurlaubs nach Artikel 329*f* des Obligationenrechts (OR)[^37] und des Vaterschaftsurlaubs nach Artikel 329*g* OR besteht weiterhin Anspruch auf die Familienzulagen.[^38]
+<sup>4</sup> Während des Mutterschaftsurlaubs nach Artikel 329*f* des Obligationenrechts (OR)[^37], des Vaterschaftsurlaubs nach Artikel 329*g* OR und des Betreuungsurlaubs nach Artikel 329*i* OR besteht weiterhin Anspruch auf die Familienzulagen.[^38]
 
 ###### Art. 11 und 12[^39]
 
@@ -282,7 +282,7 @@ Die Kantone können in Ergänzung zu diesem Gesetz höhere und andere Zulagen fe
 [^35]: Fassung gemäss Anhang Ziff. 2 des Familienzulagengesetzes vom 24. März 2006, in Kraft seit 1. Jan. 2009 (AS 2008 131; BBl 1999 3220, 2000 4784, 2004 6887 6941).
 [^36]: Fassung gemäss Anhang Ziff. 2 des Familienzulagengesetzes vom 24. März 2006, in Kraft seit 1. Jan. 2009 (AS 2008 131; BBl 1999 3220, 2000 4784, 2004 6887 6941).
 [^37]: SR 220
-[^38]: Eingefügt durch Anhang Ziff. 4 des BG vom 3. Okt. 2003 (AS 2005 1429; BBl 2002 7522, 2003 1112 2923). Fassung gemäss Anhang Ziff. 4 des BG vom 27. Sept. 2019, in Kraft seit 1. Jan. 2021 (AS 2020 4689; BBl 2019 3405 3851).
+[^38]: Eingefügt durch Anhang Ziff. 4 des BG vom 3. Okt. 2003 (AS 2005 1429; BBl 2002 7522, 2003 1112 2923). Fassung gemäss Ziff. II 5 des BG vom 20. Dez. 2019 über die Verbesserung der Vereinbarkeit von Erwerbstätigkeit und Angehörigenbetreuung, in Kraft seit 1. Juli 2021 (AS 2020 4525; BBl 2019 4103).
 [^39]: Aufgehoben durch Anhang Ziff. 15 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, mit Wirkung seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
 [^40]: SR 831.10
 [^41]: SR 830.1
