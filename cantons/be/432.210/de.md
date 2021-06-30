@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.210"
 title: "Volksschulgesetz"
 lang: "de"
-version: "2020-07-01"
-source: "https://www.lexfind.ch/tolv/202046/de"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/207285/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21173"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 432.210
 
 Volksschulgesetz (VSG)
-vom 19.03.1992 (Stand 01.07.2020)
+vom 19.03.1992 (Stand 01.07.2021)
 
 Der Grosse Rat des Kantons Bern,
 gestützt auf Artikel 87 der Staatsverfassung1),
@@ -1047,7 +1047,7 @@ Zur Sicherstellung des Unterrichts erlässt der Regierungsrat Minimalvorschrifte
 Schul- und Schulsportanlagen sind in angemessener Weise auch für ausserschulische Zwecke zur Verfügung zu stellen.
 5
 
-Die Schulgebäude sind rauchfrei. *
+…*
 
 Art. 48a * Schulsekretariat
 1
@@ -4132,6 +4132,7 @@ Inkrafttreten
 29.01.2020
 29.01.2020
 29.01.2020
+07.03.2021
 
 01.03.2020
 01.03.2020
@@ -4155,6 +4156,7 @@ Inkrafttreten
 01.03.2020
 01.03.2020
 01.03.2020
+01.07.2021
 
 Element
 Art. 14c Abs. 3
@@ -4192,6 +4194,7 @@ Art. 67a Abs. 1
 Art. 71 Abs. 1
 Art. 72 Abs. 2
 Art. 74 Abs. 2
+Art. 48 Abs. 5
 
 Änderung
 geändert
@@ -4243,6 +4246,7 @@ geändert
 geändert
 geändert
 geändert
+aufgehoben
 
 20-015
 20-015
@@ -4266,6 +4270,7 @@ geändert
 20-015
 20-015
 20-015
+21-044
 
 49
 
@@ -5458,6 +5463,7 @@ Art. 48 Abs. 2
 Art. 48 Abs. 2
 Art. 48 Abs. 3
 Art. 48 Abs. 5
+Art. 48 Abs. 5
 Art. 48a
 Titel 9.1
 Art. 49
@@ -5486,7 +5492,6 @@ Art. 49b
 Art. 49c
 Art. 49d
 Art. 49d Abs. 1
-Art. 49e
 
 54
 Beschluss
@@ -5506,6 +5511,7 @@ Beschluss
 29.01.2008
 05.09.2001
 29.01.2008
+07.03.2021
 21.03.2012
 29.03.2018
 29.01.2008
@@ -5545,6 +5551,7 @@ Inkrafttreten
 01.08.2008
 01.01.2002
 01.08.2008
+01.07.2021
 01.08.2013
 01.01.2019
 01.08.2008
@@ -5584,6 +5591,7 @@ geändert
 geändert
 geändert
 eingefügt
+aufgehoben
 eingefügt
 eingefügt
 Titel geändert
@@ -5623,6 +5631,7 @@ BAG-Fundstelle
 08-75
 02-22
 08-75
+21-044
 12-61
 18-064
 08-75
@@ -5651,7 +5660,6 @@ BAG-Fundstelle
 29.01.2008
 29.01.2008
 21.03.2012
-29.01.2008
 
 01.03.2020
 01.08.2008
@@ -5659,7 +5667,6 @@ BAG-Fundstelle
 01.08.2008
 01.08.2008
 01.08.2013
-01.08.2008
 
 geändert
 eingefügt
@@ -5667,7 +5674,6 @@ eingefügt
 eingefügt
 eingefügt
 geändert
-eingefügt
 
 20-015
 08-75
@@ -5675,10 +5681,10 @@ eingefügt
 08-75
 08-75
 12-61
-08-75
 
 55
 Element
+Art. 49e
 Art. 49f
 Art. 49f Abs. 2
 Art. 49g
@@ -5723,10 +5729,10 @@ Art. 54 Abs. 1
 Art. 54 Abs. 2
 Art. 54 Abs. 2
 Art. 55
-Art. 56 Abs. 1
 
 432.210
 Beschluss
+29.01.2008
 29.01.2008
 29.01.2020
 29.01.2008
@@ -5771,9 +5777,9 @@ Beschluss
 29.01.2008
 21.03.2012
 08.09.2004
-29.01.2020
 
 Inkrafttreten
+01.08.2008
 01.08.2008
 01.03.2020
 01.08.2008
@@ -5818,9 +5824,9 @@ Inkrafttreten
 01.08.2008
 01.08.2013
 01.09.2005
-01.03.2020
 
 Änderung
+eingefügt
 eingefügt
 geändert
 eingefügt
@@ -5865,9 +5871,9 @@ geändert
 eingefügt
 geändert
 aufgehoben
-geändert
 
 BAG-Fundstelle
+08-75
 08-75
 20-015
 08-75
@@ -5912,10 +5918,10 @@ BAG-Fundstelle
 08-75
 12-61
 05-65
-20-015
 
 432.210
 Element
+Art. 56 Abs. 1
 Art. 56 Abs. 2
 Art. 56 Abs. 3
 Art. 56 Abs. 4
@@ -5960,10 +5966,10 @@ Art. 61a Abs. 1
 Art. 62 Abs. 1
 Art. 62 Abs. 2
 Art. 62 Abs. 3
-Art. 62 Abs. 3
 
 56
 Beschluss
+29.01.2020
 29.01.2020
 29.01.2020
 29.01.2020
@@ -5992,6 +5998,7 @@ Inkrafttreten
 01.03.2020
 01.03.2020
 01.03.2020
+01.03.2020
 01.01.1998
 01.08.2002
 01.08.2013
@@ -6017,6 +6024,7 @@ Inkrafttreten
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 geändert
 geändert
@@ -6039,6 +6047,7 @@ eingefügt
 geändert
 
 BAG-Fundstelle
+20-015
 20-015
 20-015
 20-015
@@ -6083,7 +6092,6 @@ BAG-Fundstelle
 21.03.2012
 21.03.2012
 16.06.1997
-05.09.2001
 
 01.01.2002
 01.01.2002
@@ -6105,7 +6113,6 @@ BAG-Fundstelle
 01.08.2013
 01.08.2013
 01.01.1998
-01.08.2002
 
 eingefügt
 eingefügt
@@ -6127,7 +6134,6 @@ geändert
 geändert
 geändert
 aufgehoben
-geändert
 
 02-22
 02-22
@@ -6149,13 +6155,13 @@ geändert
 12-61
 12-61
 97-137
-02-22
 
 57
 
 432.210
 
 Element
+Art. 62 Abs. 3
 Art. 64 Abs. 1
 Art. 65
 Art. 65 Abs. 1
@@ -6193,6 +6199,7 @@ Art. 69 Abs. 1
 Art. 69 Abs. 2
 
 Beschluss
+05.09.2001
 21.03.2012
 29.01.2008
 21.03.2012
@@ -6230,6 +6237,7 @@ Beschluss
 21.03.2012
 
 Inkrafttreten
+01.08.2002
 01.08.2013
 01.08.2008
 01.08.2013
@@ -6267,6 +6275,7 @@ Inkrafttreten
 01.08.2013
 
 Änderung
+geändert
 geändert
 geändert
 geändert
@@ -6311,7 +6320,6 @@ Art. 71a
 Art. 71a Abs. 1, a
 Art. 71a Abs. 1, d
 Art. 71b
-Titel 13
 
 14.12.2004
 29.01.2008
@@ -6320,7 +6328,6 @@ Titel 13
 29.01.2008
 21.03.2012
 21.03.2012
-29.01.2008
 29.01.2008
 
 01.01.2007
@@ -6331,7 +6338,6 @@ Titel 13
 01.08.2013
 01.08.2013
 01.08.2008
-01.08.2008
 
 geändert
 geändert
@@ -6341,9 +6347,9 @@ eingefügt
 geändert
 geändert
 eingefügt
-geändert
 
 BAG-Fundstelle
+02-22
 12-61
 08-75
 12-61
@@ -6387,10 +6393,10 @@ Kindergartenoder Schuljahres
 12-61
 12-61
 08-75
-08-75
 
 432.210
 Element
+Titel 13
 Art. 72
 Art. 72 Abs. 1
 Art. 72 Abs. 2
@@ -6432,6 +6438,7 @@ Beschluss
 29.01.2008
 29.01.2008
 29.01.2008
+29.01.2008
 29.01.2020
 05.09.2001
 21.03.2012
@@ -6469,6 +6476,7 @@ Inkrafttreten
 01.08.2008
 01.08.2008
 01.08.2008
+01.08.2008
 01.03.2020
 01.08.2002
 01.08.2013
@@ -6503,6 +6511,7 @@ Inkrafttreten
 01.08.2013
 
 Änderung
+geändert
 Titel geändert
 geändert
 geändert
@@ -6540,6 +6549,7 @@ eingefügt
 eingefügt
 
 BAG-Fundstelle
+08-75
 08-75
 08-75
 08-75
