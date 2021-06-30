@@ -1,27 +1,29 @@
 ---
 jurisdiction: "VS"
 number: "818.120"
-title: "Verordnung über den Schutz der Bevölkerung vor Passivrauchen und das Tabakwerbeverbot"
+title: "Verordnung über den Schutz der Bevölkerung vor Passivrauchen und das Verbot von Werbung für Tabakprodukte, E-Zigaretten, Vaporizer, legalen Cannabis und andere Rauchwaren"
 lang: "de"
-version: "2014-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/818.120/versions/1077/show_as_json"
+version: "2021-07-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/818.120/versions/2904/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19422"
 format: "lexwork"
 ---
 
 818.120
 
-Verordnung<br>über den Schutz der Bevölkerung vor Passivrauchen und das Tabakwerbeverbot
+Verordnung<br>über den Schutz der Bevölkerung vor Passivrauchen und das Verbot von Werbung für Tabakprodukte, E-Zigaretten, Vaporizer, legalen Cannabis und andere Rauchwaren \*
 
-vom 01.04.2009 (Stand 01.01.2014)
+(Verordnung Passivrauchen, PRV)
+
+vom 01.04.2009 (Stand 01.07.2021)
 
 Der Staatsrat des Kantons Wallis
 
-eingesehen die Artikel 109 bis 113 des Gesundheitsgesetzes vom 14. Februar 2008;
+eingesehen die Artikel 134 bis 138 des Gesundheitsgesetzes vom 12. März 2020 (GG);
 
 eingesehen das Bundesgesetz zum Schutz vor Passivrauchen vom 3. Oktober 2008;
 
-auf Antrag des Departements für Gesundheit, Sozialwesen und Energie,
+auf Antrag des für die Gesundheit zuständigen Departements, \*
 
 verordnet:
 
@@ -29,21 +31,21 @@ verordnet:
 
 ###### Art. 1 Ziel und Gegenstand
 
-<sup>1</sup> Die vorliegende Verordnung enthält die Ausführungsbestimmungen der eidgenössischen und der kantonalen Gesetzgebung über den Schutz der Bevölkerung vor Passivrauchen sowie die Ausführungsbestimmungen der kantonalen Gesetzgebung über das Tabakwerbeverbot.
+<sup>1</sup> Die vorliegende Verordnung enthält die Ausführungsbestimmungen der eidgenössischen und der kantonalen Gesetzgebung über den Schutz der Bevölkerung vor Passivrauchen sowie die Ausführungsbestimmungen der kantonalen Gesetzgebung über das Verbot der Werbung für Tabakprodukte, E-Zigaretten, Vaporizer, legalen Cannabis und andere Rauchwaren. \*
 
-<sup>2</sup> Sie bezweckt den Schutz der Bevölkerung vor Passivrauchen sowie vor den Auswirkungen der Tabakwerbung.
+<sup>2</sup> Sie bezweckt den Schutz der Bevölkerung vor Passivrauchen sowie vor den Auswirkungen der Werbung für Tabakprodukte, E-Zigaretten, Vaporizer, legalen Cannabis und andere Rauchwaren. \*
 
 ###### Art. 2 Umfang des Rauchverbots
 
-<sup>1</sup> Die geschlossenen öffentlichen oder öffentlich zugänglichen Räume, in denen das Rauchen verboten ist, umfassen sämtliche mit einem Dach bedeckten und von einer Mauer umgebenen oder von fixen oder provisorischen Trennwänden abgeteilten Räume, unabhängig von der Art der verwendeten Materialien.
+<sup>1</sup> Die geschlossenen öffentlichen oder öffentlich zugänglichen Räume, in denen es verboten ist,Tabak, legalen Cannabis und andere Produkte zu rauchen, erhitzten Tabak zu konsumieren und zu dampfen, umfassen sämtliche mit einem Dach bedeckten und von einer Mauer umgebenen oder von fixen oder provisorischen Trennwänden abgeteilten Räume, unabhängig von der Art der verwendeten Materialien. \*
 
 <sup>2</sup> Ein Raum gilt als öffentlich oder als öffentlich zugänglich, sobald er jedem zugänglich ist, auch wenn der Zutritt kostenpflichtig oder an den Besitz einer Mitgliederkarte gebunden ist.
 
-<sup>3</sup> Gegen aussen hin offene Räume wie Terrassen und Innenhöfe sind dem Rauchverbot nicht unterworfen, sofern sie räumlich vom Inneren der Anstalt, der sie zugehören, abgetrennt sind.
+<sup>3</sup> Gegen aussen hin offene Räume wie Terrassen und Innenhöfe sind vom Verbot, Tabak, legalen Cannabis und anderen Produkte zu rauchen, erhitzten Tabak zu konsumieren und zu dampfen, nicht betroffen, sofern sie räumlich vom Inneren der Einrichtung, zu der sie gehören, abgetrennt sind. \*
 
 ###### Art. 3 Ausnahmen
 
-<sup>1</sup> Das Rauchverbot erstreckt sich nicht über die folgenden Aufenthaltsorte, die vorrangig zum privaten Nutzen bestimmt sind:
+<sup>1</sup> Das Verbot, Tabak, legalen Cannabis und anderen Produkte zu rauchen, erhitzten Tabak zu konsumieren und zu dampfen, erstreckt sich nicht über die folgenden Aufenthaltsorte, die vorrangig zum privaten Nutzen bestimmt sind: \*
 
 - a) Zimmer in Alters- und Pflegeheimen und in anderen Stätten zur Langzeitpflege, in welchen die Patienten sich länger aufhalten und welche sie aufgrund ihres Gesundheitszustandes nicht ohne weiteres verlassen können;
 - b) Zimmer von Hotels, Pensionen und anderen Beherbergungsstätten;
@@ -55,7 +57,7 @@ verordnet:
 
 ###### Art. 4 Bezeichnung
 
-<sup>1</sup> Anlässlich jeder Amtsperiode ernennt der Staatsrat eine Konsultativkommission (nachstehend: die Kommission), die damit beauftragt wird, zu allen Fragen im Zusammenhang mit dem Schutz der Bevölkerung vor Passivrauchen und dem Tabakwerbeverbot eine Meinung abzugeben.
+<sup>1</sup> Anlässlich jeder Amtsperiode ernennt der Staatsrat eine Konsultativkommission (nachstehend: die Kommission), die damit beauftragt wird, zu allen Fragen im Zusammenhang mit dem Schutz der Bevölkerung vor Passivrauchen und dem Verbot der Werbung für Tabakprodukte, E-Zigaretten, Vaporizer, legalen Cannabis und andere Rauchwaren eine Meinung abzugeben. \*
 
 ###### Art. 5 Zusammensetzung
 
@@ -67,12 +69,12 @@ verordnet:
 
 <sup>1</sup> Die Kommission ist beauftragt, der zuständigen Behörde eine Meinung abzugeben:
 
-- a) zur Interpretation der in Artikeln 109 bis 113 GG und in der vorliegenden Verordnung verwendeten Begriffe und Ausdrücke;
+- a) \* zur Interpretation der in Artikeln 134 bis 138 GG und in der vorliegenden Verordnung verwendeten Begriffe und Ausdrücke;
 - b) zu den technischen Aspekten (insbesondere zum Ventilationssystem und den Zugängen mit automatischer Schliessung) betreffend die Einrichtung der Raucherräume;
-- c) zu den geeigneten administrativen Massnahmen zur Beseitigung eines rechtswidrigen Zustandes gemäss Artikel 112 Absatz 2 GG;
-- d) zu jeder Frage oder jedem Vorschlag betreffend die Bestimmungen der eidgenössischen und der kantonalen Gesetzgebung zum Schutz der Bevölkerung vor Passivrauchen sowie die Bestimmungen der kantonalen Gesetzgebung zum Tabakwerbeverbot.
+- c) \* zu den geeigneten administrativen Massnahmen zur Beseitigung eines rechtswidrigen Zustandes gemäss Artikel 156 Absatz 2 GG;
+- d) \* zu jeder Frage oder jedem Vorschlag betreffend die Bestimmungen der eidgenössischen und der kantonalen Gesetzgebung zum Schutz der Bevölkerung vor Passivrauchen sowie die Bestimmungen der eidgenössischen und kantonalen Gesetzgebung zum Verbot der Werbung für Tabakprodukte, E-Zigaretten, Vaporizer, legalen Cannabis und andere Rauchwaren, einschliesslich der Werbung, die Minderjährige erreicht.
 
-<sup>2</sup> Die Kommission erarbeitet Weisungen zuhanden der zuständigen Behörde über das zulässige Sponsoring von Kultur- oder Sportveranstaltungen durch Hersteller oder Händler von Tabakprodukten.
+<sup>2</sup> Die Kommission erarbeitet Weisungen zuhanden der zuständigen Behörde über die zulässige Werbung für Tabakprodukte, E-Zigaretten, Vaporizer, legalen Cannabis und andere Rauchwaren sowie das zulässige Sponsoring von Kultur- oder Sportveranstaltungen durch Hersteller oder Händler von Tabakprodukte, E-Zigaretten, Vaporizer, legalen Cannabis und anderen Rauchwaren. \*
 
 ###### Art. 7 Funktionsweise
 
@@ -84,7 +86,7 @@ verordnet:
 
 ###### Art. 8 Definition
 
-<sup>1</sup> Ein Raucherraum ist ein geschlossener und genügend belüfteter Raum, in welchem das Rauchen erlaubt ist.
+<sup>1</sup> Ein Raucherraum ist ein geschlossener und genügend belüfteter Raum, in welchem es erlaubt ist, zu rauchen, zu dampfen, legalen Cannabis oder andere Rauchprodukte zu konsumieren. \*
 
 <sup>2</sup> Ein Raucherraum muss an seiner Eingangstüre deutlich als solcher bezeichnet sein.
 
@@ -97,19 +99,21 @@ verordnet:
 - c) er muss klar vom Rest der Anstalt oder des Betriebs abgetrennt und mit einem automatischen System zur Schliessung der Zugangstüre ausgestattet sein;
 - d) \* die Fläche soll einen Drittel der Gesamtfläche der Ausschankräume des Betriebs nicht übersteigen.
 
-<sup>2</sup> Die Anstalt oder der Betrieb, welche/r einen Raucherraum einrichtet, muss die Konsultativkommission schriftlich darüber informieren und die Massnahmen darlegen, die zur Erfüllung der Bedingungen aus Absatz 1 getroffen wurden.
+<sup>2</sup> Die Anstalt oder der Betrieb, welche/r einen Raucherraum einrichtet, muss die Kommission schriftlich darüber informieren und die Massnahmen darlegen, die zur Erfüllung der Bedingungen aus Absatz 1 getroffen wurden. \*
 
 ###### Art. 10 Bestimmung
 
 <sup>1</sup> In einem Raucherraum dürfen keine Speisen und Getränke serviert werden und keine anderen Dienstleistungen erbracht werden, welche die Anwesenheit von Personal erfordern.
 
-<sup>2</sup> Das Verbot aus Absatz 1 bezieht sich nicht auf Dienstleistungen, die direkt und persönlich vom selbstständig erwerbenden Betriebsinhaber erbracht werden, unter der Bedingung, dass diese Dienstleistungen auch im Nichtraucher-Teil der Anstalt oder des Betriebs angeboten werden.
+<sup>2</sup> Das Verbot aus Absatz 1 bezieht sich nicht auf Dienstleistungen, die direkt und persönlich von einer Person, die im Betrieb eine leitende Stellung im Sinne des Artikels 9 der Bundesverordnung 1 zum Arbeitsgesetz (ArGV 1) innehat, erbracht werden, unter der Bedingung, dass diese Dienstleistungen auch im Nichtraucher-Teil der Anstalt oder des Betriebs angeboten werden. \*
+
+<sup>3</sup> Andere Dienstleistungen (z. B. Spiele, Musik) dürfen im Rauchenbereich nur dann angeboten werden, wenn sie auch im Rest der Einrichtung angeboten werden. \*
 
 # 4 Sponsoring
 
 ###### Art. 11 Meldung des Sponsorings
 
-<sup>1</sup> Der Organisator einer Kultur- oder Sportveranstaltung, die finanziell von einem Hersteller oder Händler von Tabakwaren unterstützt wird, meldet das Sponsoring und dessen Modalitäten der Kommission.
+<sup>1</sup> Der Organisator einer Kultur- oder Sportveranstaltung, die finanziell von einem Hersteller oder Händler von Tabakprodukte, E-Zigaretten, Vaporizer, legalen Cannabis und andere Rauchwaren unterstützt wird, meldet das Sponsoring und dessen Modalitäten der Kommission. \*
 
 ###### Art. 12 Zulässiges Sponsoring
 
@@ -123,7 +127,7 @@ verordnet:
 
 ###### Art. 14 Kontrollen
 
-<sup>1</sup> Die Konsultativkommission schlägt dem Departement, das für das Gesundheitswesen zuständig ist (nachstehend: das Departement), von Fall zu Fall die Dienststellen vor, die berechtigt sind, das Einhalten der vorliegenden Verordnung aufs Beste zu kontrollieren, wie die Dienststelle für Arbeitnehmerschutz und Arbeitsverhältnisse, die Dienststelle für Verbraucherschutz und Veterinärwesen, die Dienststelle für Handel, Industrie und Arbeit, die Dienststelle für Gesundheitswesen, die Gemeindepolizeien. \*
+<sup>1</sup> Die Kommission schlägt dem Departement, das für das Gesundheitswesen zuständig ist (nachstehend: das Departement), von Fall zu Fall die Dienststellen vor, die berechtigt sind, das Einhalten der vorliegenden Verordnung aufs Beste zu kontrollieren, wie die Dienststelle für Arbeitnehmerschutz und Arbeitsverhältnisse, die Dienststelle für Verbraucherschutz und Veterinärwesen, die Dienststelle für Handel, Industrie und Arbeit, die Dienststelle für Gesundheitswesen, die Gemeindepolizeien. \*
 
 <sup>2</sup> Die zuständigen Dienststellen können insbesondere die dem Rauchverbot unterworfenen Orte und die Raucherräume jederzeit und ohne Voranmeldung kontrollieren.
 
@@ -139,16 +143,18 @@ verordnet:
 
 ###### Art. 16 Strafmassnahmen
 
-<sup>1</sup> Mit einer Busse von 100 bis 200 Franken wird bestraft, wer in Verletzung des in Artikel 109 GG gestellten Verbots raucht.
+<sup>1</sup> Mit einer Busse von 100 bis 200 Franken wird bestraft, wer in Verletzung des in Artikel 134 GG gestellten Verbots Tabakprodukte, E-Zigaretten, Vaporizer, legalen Cannabis und andere Rauchprodukte konsumiert. \*
 
 <sup>2</sup> Mit einer Busse von 200 bis 5'000 Franken wird der Verantwortliche des geschlossenen öffentlichen oder öffentlich zugänglichen Raumes bestraft, wenn: \*
 
-- a) er toleriert, dass jemand in Verletzung des in Artikel 109 GG gestellten Verbots raucht;
+- a) \* er toleriert, dass jemand in Verletzung des in Artikel 134 GG gestellten Verbots Tabakprodukte, E-Zigaretten, Vaporizer, legalen Cannabis und andere Rauchprodukte konsumiert;
 - b) er einen Raucherraum einrichtet oder betreibt, ohne den in den Artikeln 8 bis 10 der vorliegenden Verordnung gestellten Anforderungen nachzukommen.
 
-<sup>3</sup> Mit einer Busse bis zu 20'000 Franken wird jede natürliche und/oder juristische Person bestraft, die in Verletzung des Artikels 111 GG Tabakwerbung macht.
+<sup>3</sup> Mit einer Busse bis zu 20'000 Franken wird jede natürliche und/oder juristische Person bestraft, die in Verletzung des Artikels 136 GG Werbung für Tabakprodukte, E-Zigaretten, Vaporizer, legalen Cannabis und andere Rauchwaren macht. \*
 
-<sup>4</sup> Bei strafrechtlichen Sanktionen aufgrund der Absätze 1 und 2 ist das Verfahren jenes, welches in den Artikeln 34h bis 34l des Gesetzes über das Verwaltungsverfahren und die Verwaltungsrechtspflege vom 6. Oktober 1976 vorgesehen ist. Die Behörde, die die Bussen ausspricht, ist das Departement, das für das Gesundheitswesen zuständig ist (Art. 137 GG). \*
+<sup>4</sup> Bei strafrechtlichen Sanktionen aufgrund der Absätze 1 und 2 ist das Verfahren jenes, welches in den Artikeln 34h bis 34l VVRG vorgesehen ist. Die Behörde, die die Bussen ausspricht, ist das Departement, das für das Gesundheitswesen zuständig ist (Art. 159 GG). \*
+
+<sup>4<sup>bis</sup></sup> In klaren Fällen erlässt die Gemeindepolizei ohne vorherige Anhörung des Beschuldigten einen administrativen Strafentscheid in Form eines summarisch begründeten Strafbescheids gemäss Artikel 34j VVRG auf der Grundlage der Absätze 1 und 2 des vorliegenden Artikels. \*
 
 # 6 Übergangs- und Schlussbestimmungen
 
@@ -175,17 +181,65 @@ CSW BO/Abl. 17/2009
 | 18.12.2013 | 01.01.2014 | Art. 16 Abs. 2 | geändert | BO/Abl. 52/2013 |
 | 18.12.2013 | 01.01.2014 | Art. 16 Abs. 4 | eingefügt | BO/Abl. 52/2013 |
 | 18.12.2013 | 01.01.2014 | Art. 17 | aufgehoben | BO/Abl. 52/2013 |
+| 26.05.2021 | 01.07.2021 | Erlasstitel | geändert | RO/AGS 2021-070 |
+| 26.05.2021 | 01.07.2021 | Ingress | geändert | RO/AGS 2021-070 |
+| 26.05.2021 | 01.07.2021 | Art. 1 Abs. 1 | geändert | RO/AGS 2021-070 |
+| 26.05.2021 | 01.07.2021 | Art. 1 Abs. 2 | geändert | RO/AGS 2021-070 |
+| 26.05.2021 | 01.07.2021 | Art. 2 Abs. 1 | geändert | RO/AGS 2021-070 |
+| 26.05.2021 | 01.07.2021 | Art. 2 Abs. 3 | geändert | RO/AGS 2021-070 |
+| 26.05.2021 | 01.07.2021 | Art. 3 Abs. 1 | geändert | RO/AGS 2021-070 |
+| 26.05.2021 | 01.07.2021 | Art. 4 Abs. 1 | geändert | RO/AGS 2021-070 |
+| 26.05.2021 | 01.07.2021 | Art. 6 Abs. 1, a) | geändert | RO/AGS 2021-070 |
+| 26.05.2021 | 01.07.2021 | Art. 6 Abs. 1, c) | geändert | RO/AGS 2021-070 |
+| 26.05.2021 | 01.07.2021 | Art. 6 Abs. 1, d) | geändert | RO/AGS 2021-070 |
+| 26.05.2021 | 01.07.2021 | Art. 6 Abs. 2 | geändert | RO/AGS 2021-070 |
+| 26.05.2021 | 01.07.2021 | Art. 8 Abs. 1 | geändert | RO/AGS 2021-070 |
+| 26.05.2021 | 01.07.2021 | Art. 9 Abs. 2 | geändert | RO/AGS 2021-070 |
+| 26.05.2021 | 01.07.2021 | Art. 10 Abs. 2 | geändert | RO/AGS 2021-070 |
+| 26.05.2021 | 01.07.2021 | Art. 10 Abs. 3 | eingefügt | RO/AGS 2021-070 |
+| 26.05.2021 | 01.07.2021 | Art. 11 Abs. 1 | geändert | RO/AGS 2021-070 |
+| 26.05.2021 | 01.07.2021 | Art. 14 Abs. 1 | geändert | RO/AGS 2021-070 |
+| 26.05.2021 | 01.07.2021 | Art. 14 Abs. 3 | geändert | RO/AGS 2021-070 |
+| 26.05.2021 | 01.07.2021 | Art. 16 Abs. 1 | geändert | RO/AGS 2021-070 |
+| 26.05.2021 | 01.07.2021 | Art. 16 Abs. 2, a) | geändert | RO/AGS 2021-070 |
+| 26.05.2021 | 01.07.2021 | Art. 16 Abs. 3 | geändert | RO/AGS 2021-070 |
+| 26.05.2021 | 01.07.2021 | Art. 16 Abs. 4 | geändert | RO/AGS 2021-070 |
+| 26.05.2021 | 01.07.2021 | Art. 16 Abs. 4<sup>bis</sup> | eingefügt | RO/AGS 2021-070 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 01.04.2009 | 01.07.2009 | Erstfassung | BO/Abl. 17/2009 |
+| Erlasstitel | 26.05.2021 | 01.07.2021 | geändert | RO/AGS 2021-070 |
+| Ingress | 26.05.2021 | 01.07.2021 | geändert | RO/AGS 2021-070 |
+| Art. 1 Abs. 1 | 26.05.2021 | 01.07.2021 | geändert | RO/AGS 2021-070 |
+| Art. 1 Abs. 2 | 26.05.2021 | 01.07.2021 | geändert | RO/AGS 2021-070 |
+| Art. 2 Abs. 1 | 26.05.2021 | 01.07.2021 | geändert | RO/AGS 2021-070 |
+| Art. 2 Abs. 3 | 26.05.2021 | 01.07.2021 | geändert | RO/AGS 2021-070 |
+| Art. 3 Abs. 1 | 26.05.2021 | 01.07.2021 | geändert | RO/AGS 2021-070 |
+| Art. 4 Abs. 1 | 26.05.2021 | 01.07.2021 | geändert | RO/AGS 2021-070 |
 | Art. 5 Abs. 1 | 18.12.2013 | 01.01.2014 | geändert | BO/Abl. 52/2013 |
+| Art. 6 Abs. 1, a) | 26.05.2021 | 01.07.2021 | geändert | RO/AGS 2021-070 |
+| Art. 6 Abs. 1, c) | 26.05.2021 | 01.07.2021 | geändert | RO/AGS 2021-070 |
+| Art. 6 Abs. 1, d) | 26.05.2021 | 01.07.2021 | geändert | RO/AGS 2021-070 |
+| Art. 6 Abs. 2 | 26.05.2021 | 01.07.2021 | geändert | RO/AGS 2021-070 |
+| Art. 8 Abs. 1 | 26.05.2021 | 01.07.2021 | geändert | RO/AGS 2021-070 |
 | Art. 9 Abs. 1, d) | 18.12.2013 | 01.01.2014 | geändert | BO/Abl. 52/2013 |
+| Art. 9 Abs. 2 | 26.05.2021 | 01.07.2021 | geändert | RO/AGS 2021-070 |
+| Art. 10 Abs. 2 | 26.05.2021 | 01.07.2021 | geändert | RO/AGS 2021-070 |
+| Art. 10 Abs. 3 | 26.05.2021 | 01.07.2021 | eingefügt | RO/AGS 2021-070 |
+| Art. 11 Abs. 1 | 26.05.2021 | 01.07.2021 | geändert | RO/AGS 2021-070 |
 | Art. 14 Abs. 1 | 18.12.2013 | 01.01.2014 | geändert | BO/Abl. 52/2013 |
+| Art. 14 Abs. 1 | 26.05.2021 | 01.07.2021 | geändert | RO/AGS 2021-070 |
 | Art. 14 Abs. 3 | 18.12.2013 | 01.01.2014 | eingefügt | BO/Abl. 52/2013 |
+| Art. 14 Abs. 3 | 26.05.2021 | 01.07.2021 | geändert | RO/AGS 2021-070 |
 | Art. 15 Abs. 3 | 18.12.2013 | 01.01.2014 | eingefügt | BO/Abl. 52/2013 |
+| Art. 16 Abs. 1 | 26.05.2021 | 01.07.2021 | geändert | RO/AGS 2021-070 |
 | Art. 16 Abs. 2 | 18.12.2013 | 01.01.2014 | geändert | BO/Abl. 52/2013 |
+| Art. 16 Abs. 2, a) | 26.05.2021 | 01.07.2021 | geändert | RO/AGS 2021-070 |
+| Art. 16 Abs. 3 | 26.05.2021 | 01.07.2021 | geändert | RO/AGS 2021-070 |
 | Art. 16 Abs. 4 | 18.12.2013 | 01.01.2014 | eingefügt | BO/Abl. 52/2013 |
+| Art. 16 Abs. 4 | 26.05.2021 | 01.07.2021 | geändert | RO/AGS 2021-070 |
+| Art. 16 Abs. 4<sup>bis</sup> | 26.05.2021 | 01.07.2021 | eingefügt | RO/AGS 2021-070 |
 | Art. 17 | 18.12.2013 | 01.01.2014 | aufgehoben | BO/Abl. 52/2013 |
