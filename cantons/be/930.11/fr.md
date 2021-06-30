@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "930.11"
 title: "Verordnung über Handel und Gewerbe"
 lang: "fr"
-version: "2021-04-01"
-source: "https://www.lexfind.ch/tolv/202031/fr"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/207281/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19529"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur le commerce et l'industrie (OCI)
-du 24.01.2007 (état au 01.04.2021)
+du 24.01.2007 (état au 01.07.2021)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 39 de la loi fédérale du 23 mars 2001 sur le crédit à la consomma tion (LCC)1), l’article 18, alinéa 1 de la loi fédérale du 17 décembre 2010 sur les
@@ -154,7 +154,9 @@ Gsteig,
 38. Wilderswil et
 39. Zweisimmen.
 
-3 Restrictions au commerce du tabac et des boissons alcoolisées
+3 Restrictions au commerce des produits du tabac, des produits à
+fumer à base de plantes, des cigarettes électroniques et des
+boissons alcoolisées *
 Art. 6
 Bâtiments publics
 1
@@ -174,11 +176,13 @@ Etalages
 1
 Les affiches collées sur les vitrines ne sont pas considérées comme des étalages au sens de l’article 15, alinéa 3, lettre b LCI.
 Art. 9
-Vente de tabac
+
+Vente et remise de produits du tabac, de produits à fumer à base
+de plantes et de cigarettes électroniques *
 1
 Un panneau doit être placé en évidence dans les points de vente et attirer
 l’attention, par des caractères très lisibles, sur le fait que la remise et la vente
-de tabac aux enfants et aux jeunes de moins de 18 ans sont interdites.
+aux enfants et aux jeunes de moins de 18 ans de produits du tabac, de pro duits à fumer à base de plantes et de cigarettes électroniques sont interdites. *
 
 4…*
 Art. 10–14 *
@@ -384,6 +388,12 @@ b
 s'ils satisfont aux dispositions des articles 14b à 14e et
 s'ils sont appliqués au plus tard à compter du 1er juillet 2019.
 
+T2 Disposition transitoire de la modification du 19.05.2021 *
+Art. T2-1 *
+1
+Les panneaux visés à l'article 9 doivent avoir été adaptés d'ici au 1er janvier
+2022.
+
 Berne, le 24 janvier 2007
 
 Au nom du Conseil-exécutif,
@@ -434,6 +444,9 @@ Décision
 17.02.2021
 17.02.2021
 17.02.2021
+19.05.2021
+19.05.2021
+19.05.2021
 
 Entrée en vigueur
 01.01.2007
@@ -474,6 +487,9 @@ Entrée en vigueur
 01.04.2021
 01.04.2021
 01.04.2021
+01.07.2021
+01.07.2021
+01.07.2021
 
 Elément
 
@@ -519,6 +535,9 @@ Art. 15 al. 1
 Art. 15a al. 1
 Art. 16 al. 2
 Art. 17 al. 1
+Titre 3
+Art. 9
+Art. 9 al. 1
 
 première version
 modifié
@@ -557,6 +576,9 @@ introduit
 modifié
 modifié
 modifié
+modifié
+modifié
+titre modifié
 modifié
 
 07-29
@@ -597,10 +619,38 @@ modifié
 21-017
 21-017
 21-017
+21-045
+21-045
+21-045
 
 930.11
+Décision
+19.05.2021
+19.05.2021
 
 10
+Entrée en vigueur
+01.07.2021
+01.07.2021
+
+Elément
+
+Modification
+
+Référence ROB
+
+Titre T2
+Art. T2-1
+
+introduit
+introduit
+
+21-045
+21-045
+
+11
+
+930.11
 
 Tableau des modifications par disposition
 Elément
@@ -613,6 +663,9 @@ Art. 1 al. 1
 Art. 1 al. 1, a
 Art. 1 al. 1, b
 Art. 5 al. 1, 31.
+Titre 3
+Art. 9
+Art. 9 al. 1
 Titre 4
 Art. 10
 Art. 11
@@ -652,6 +705,9 @@ Art. T1-1
 04.11.2015
 04.11.2015
 21.05.2008
+19.05.2021
+19.05.2021
+19.05.2021
 04.11.2015
 04.11.2015
 04.11.2015
@@ -692,6 +748,9 @@ Entrée en vigueur
 01.01.2016
 01.01.2016
 01.08.2008
+01.07.2021
+01.07.2021
+01.07.2021
 01.01.2016
 01.01.2016
 01.01.2016
@@ -735,6 +794,9 @@ modifié
 introduit
 introduit
 modifié
+modifié
+titre modifié
+modifié
 abrogé
 abrogé
 abrogé
@@ -774,6 +836,9 @@ introduit
 15-93
 15-93
 08-62
+21-045
+21-045
+21-045
 15-93
 15-93
 15-93
@@ -806,3 +871,31 @@ introduit
 21-017
 18-085
 18-085
+
+930.11
+
+12
+
+Elément
+
+Décision
+
+Titre T2
+Art. T2-1
+
+19.05.2021
+19.05.2021
+
+Entrée en vigueur
+01.07.2021
+01.07.2021
+
+Modification
+
+Référence ROB
+
+introduit
+introduit
+
+21-045
+21-045
