@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "851.1"
 title: "Sozialhilfegesetz"
 lang: "de"
-version: "2020-07-01"
-source: "https://www.lexfind.ch/tolv/189012/de"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/207315/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23022"
 format: "pdf"
 ---
@@ -48,7 +48,7 @@ tion der Hilfeempfänger in die Gesellschaft dienen.
 Sozialhilfeleistungen in besonderen Vereinbarungen fest.
 3 Bei der Bemessung und Ausgestaltung der Sozialhilfe berücksichtigen sie die Arbeits- und weiteren Gegenleistungen angemessen.
 
-1. 7. 20 - 109
+1. 7. 21 - 113
 
 1
 
@@ -141,7 +141,7 @@ a. Gewährleistung der persönlichen Hilfe,
 b. Durchführung der wirtschaftlichen Hilfe,
 c. Berichterstattung an die Oberbehörden,
 
-1. 7. 20 - 109
+1. 7. 21 - 113
 
 b. Aufgaben
 
@@ -232,7 +232,7 @@ persönliche Förderung und Ausbildung zu ermöglichen.
 4 Während einer Ausbildung auf Tertiärstufe werden nur in Ausnahmefällen wirtschaftliche Hilfe gewährt und ausbildungsbedingte Kosten übernommen.32
 § 15 a.34 1 Bei der Berechnung des sozialen Existenzminimums wer- b. Krankenden die Prämien für die obligatorische Krankenpflegeversicherung ab- versicherungszüglich der Prämienverbilligung nach Art. 65 Abs. 1 des Bundesgesetzes prämien
 vom 18. März 1994 über die Krankenversicherung6 als Auslagen eingesetzt.
-1. 7. 20 - 109
+1. 7. 21 - 113
 
 5
 
@@ -316,7 +316,7 @@ vermögensrechtliche Ansprüche gegenüber Dritten bis zur Höhe der
 empfangenen Leistungen an die Fürsorgebehörde abtritt, soweit eine
 Abtretung zulässig ist.
 
-1. 7. 20 - 109
+1. 7. 21 - 113
 
 7
 
@@ -413,7 +413,7 @@ oder teilweise zurückgefordert werden, wenn
 a. der Hilfeempfänger rückwirkend Leistungen von Sozial- oder Privatversicherungen oder von haftpflichtigen oder anderen Dritten
 erhält, entsprechend der Höhe der in der gleichen Zeitspanne ausgerichteten wirtschaftlichen Hilfe,
 
-1. 7. 20 - 109
+1. 7. 21 - 113
 
 9
 
@@ -510,7 +510,7 @@ d. an seinem Aufenthaltsort in den übrigen Fällen.
 4 Erhält das minderjährige Kind einen eigenen Wohnsitz, so wird
 ihm für die Regelung der Kostenersatzpflicht des Kantons die bisherige Wohnsitzdauer angerechnet.
 
-1. 7. 20 - 109
+1. 7. 21 - 113
 
 11
 
@@ -597,7 +597,7 @@ Invalideneinrichtungen für erwachsene Personen3.22
 4 Beiträge nach diesem Gesetz sind ausgeschlossen, wenn eine
 andere kantonale Rechtsgrundlage für Beitragsleistungen besteht.
 
-G. Schweigepflicht, Informationen und Auskünfte25
+G. Schweigepflicht, Informationen, Auskünfte und Observation37
 § 47.25 Die Fürsorgebehörde und die mit der Durchführung der Schweigepflicht
 öffentlichen Sozialhilfe betrauten Organe und Personen (Sozialhilfeorgane) sind unter Vorbehalt der nachfolgenden Bestimmungen zur
 Verschwiegenheit über ihre Wahrnehmungen verpflichtet.
@@ -611,7 +611,7 @@ Ausländerbehörde wesentlich sind.
 2 Die Sozialhilfeorgane können andere Tatsachen, die für das ausländerrechtliche Bewilligungsverfahren bedeutsam sein können, der
 zuständigen Ausländerbehörde unaufgefordert melden.
 
-1. 7. 20 - 109
+1. 7. 21 - 113
 
 13
 
@@ -690,14 +690,20 @@ d. Arbeitgeber des Hilfesuchenden und der mit ihm in einer Hausgemeinschaft lebe
 Notariate sowie die Ombudsstellen und Datenschutzbeauftragten von
 Kanton und Gemeinden. Diese sind berechtigt, Auskünfte zu erteilen.
 4 Vorbehalten bleiben bundesrechtliche Schweigepflichten.
+§ 48 a.36 1 Die Sozialhilfeorgane können die betroffene Person zur Observation
+Überprüfung und Klärung der Verhältnisse verdeckt observieren und
+dabei technische Hilfsmittel zur Bildaufzeichnung einsetzen, wenn ein
+Mitglied des Bezirksrates die Observation genehmigt hat und:
+a. aufgrund konkreter Anhaltspunkte anzunehmen ist, dass die betroffene Person Leistungen nach diesem Gesetz unrechtmässig erwirkt,
+und
+b. die Abklärungen sonst aussichtslos wären oder unverhältnismässig
+erschwert würden.
+2 Die betroffene Person darf nur observiert werden, wenn sie sich:
+a. an einem allgemein zugänglichen Ort befindet oder
+b. an einem Ort befindet, der von einem allgemein zugänglichen Ort
+aus frei einsehbar ist.
 
-H. Strafbestimmungen17
-§ 48 a.17 1 Wer für sich oder andere durch unwahre oder unvoll- Strafständige Angaben, durch Verschweigen von veränderten Verhältnis- bestimmung
-sen oder in anderer Weise Leistungen nach diesem Gesetz unrechtmässig erwirkt, wird mit Busse bestraft.
-2 Die Untersuchung und Beurteilung von Widerhandlungen obliegt
-den Statthalterämtern.16
-
-1. 7. 20 - 109
+1. 7. 21 - 113
 
 15
 
@@ -705,42 +711,57 @@ den Statthalterämtern.16
 
 Sozialhilfegesetz (SHG)
 
-I. Schlussbestimmungen18
-Änderung bisherigen Rechts
+3 Die Sozialhilfeorgane können Spezialistinnen und Spezialisten mit
+der Observation beauftragen. Diese unterstehen der gleichen Sorgfaltsund Schweigepflicht wie die auftraggebenden Sozialhilfeorgane.
+4 Eine Observation darf an höchstens 20 Tagen innerhalb von sechs
+Monaten ab dem ersten Observationstag stattfinden. Sie kann innerhalb
+dieses Zeitraums einmalig um höchstens zehn Observationstage verlängert werden, wenn hinreichende Gründe dafür bestehen. Eine erneute
+Observation kann angeordnet werden, wenn sich neue konkrete Anhaltspunkte ergeben.
+5 Die Sozialhilfeorgane informieren die betroffene Person nachträglich und vor dem Erlass der Anordnung über die Leistung über den
+Grund, die Art, die Dauer und die Ergebnisse der erfolgten Observation und geben ihr Gelegenheit zur Stellungnahme.
+6 Können die Anhaltspunkte gemäss Abs. 1 lit. a durch die Observation nicht bestätigt werden, erlassen die Sozialhilfeorgane eine Anordnung über den Grund, die Art, die Dauer und die Ergebnisse der
+erfolgten Observation.
+7 Der Regierungsrat regelt das Verfahren zur Einsichtnahme der
+betroffenen Person in das Observationsmaterial und die Aufbewahrung
+und Vernichtung des Observationsmaterials.
 
+H. Strafbestimmungen17
+Strafbestimmung
+
+§ 48 b.17, 38 1 Wer für sich oder andere durch unwahre oder unvollständige Angaben, durch Verschweigen von veränderten Verhältnissen
+oder in anderer Weise Leistungen nach diesem Gesetz unrechtmässig
+erwirkt, wird mit Busse bestraft.
+2 Die Untersuchung und Beurteilung von Widerhandlungen obliegt
+den Statthalterämtern.16
+
+I. Schlussbestimmungen18
 § 49. Die nachstehenden Gesetze werden wie folgt geändert: . . .11
 
-Übergangsbestimmungen
-a. Bisher
-Unterstützte
+Änderung bisherigen Rechts
 
-§ 50. 1 Mit dem Inkrafttreten dieses Gesetzes gehen die Hilfepflicht und die Kostentragung für wirtschaftliche Hilfe an bisher unterstützte Personen auf das nach neuem Recht zuständige Gemeinwesen
+16
+
+Sozialhilfegesetz (SHG)
+
+851.1
+
+§ 50. 1 Mit dem Inkrafttreten dieses Gesetzes gehen die Hilfe- Übergangspflicht und die Kostentragung für wirtschaftliche Hilfe an bisher unter- bestimmungen
+stützte Personen auf das nach neuem Recht zuständige Gemeinwesen a. Bisher
+Unterstützte
 über.
 2 Für Heim-, Spital- und Anstaltsinsassen sowie für Familienpfleglinge, die nach neuem Recht keinen Wohnsitz begründen, werden die
 Kosten jedoch weiterhin von der bisher unterstützungspflichtigen
 Gemeinde getragen.
-
-b. Persönliche
+§ 51. Die Leistung persönlicher Hilfe muss zwei Jahre nach b. Persönliche
 Hilfe
-
-§ 51. Die Leistung persönlicher Hilfe muss zwei Jahre nach
 Inkrafttreten dieses Gesetzes sichergestellt sein.
-
-c. Armengut
-
-§ 52. Das Armengut ist innert fünf Jahren in das allgemeine
+§ 52. Das Armengut ist innert fünf Jahren in das allgemeine c. Armengut
 Gemeindegut überzuführen.
-
-d. Armenverbände
-
-§ 53. Gemeinden, die bisher die Armenfürsorge gemeinsam besorgt haben, regeln ihren Zusammenschluss, sofern sie ihn für die
+§ 53. Gemeinden, die bisher die Armenfürsorge gemeinsam be- d. Armensorgt haben, regeln ihren Zusammenschluss, sofern sie ihn für die verbände
 öffentliche Sozialhilfe beibehalten wollen, innert zweier Jahre durch
 öffentlichrechtlichen Vertrag. Der Vertrag bedarf der Genehmigung
 durch den Regierungsrat.
-
-e. Staatsbeiträge
-
-§ 54. 1 Staatsbeiträge an die Kosten wirtschaftlicher Hilfe werden
+§ 54. 1 Staatsbeiträge an die Kosten wirtschaftlicher Hilfe werden e. Staatsbeiträge
 nach neuem Recht erstmals für die Aufwendungen des Rechnungsjahres geleistet, in dem dieses Gesetz in Kraft tritt.
 2 An den Bau von Heimen und andern Einrichtungen gemäss § 46,
 die vor Inkrafttreten dieses Gesetzes in Betrieb genommen worden
@@ -749,18 +770,18 @@ vor diesem Zeitpunkt begonnen haben, werden keine Staatsbeiträge
 geleistet.
 3 Staatsbeiträge an freiwillige Armenpflegen werden letztmals für
 die Aufwendungen des dem Inkrafttreten dieses Gesetzes vorangegangenen Rechnungsjahres geleistet.
-
-Inkrafttreten
-
 § 55. 1 Dieses Gesetz untersteht der Volksabstimmung.
+Inkrafttreten
 2 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens10.
 3 Auf den gleichen Zeitpunkt wird das Gesetz über die Armenfürsorge vom 23. Oktober 1927 aufgehoben.
 
-16
+1. 7. 21 - 113
 
-Sozialhilfegesetz (SHG)
+17
 
 851.1
+
+Sozialhilfegesetz (SHG)
 
 Übergangsbestimmung zur Änderung vom 12. Juli 2010 (OS 66, 839)
 Die Informationen nach §§ 47 a–47 d sowie die Auskünfte auf Ersuchen nach § 48 können sich auch auf Sachverhalte beziehen, die sich
@@ -804,15 +825,13 @@ Kraft seit 1. Januar 2008.
 2009, 172). In Kraft seit 1. Januar 2012.
 2
 
-1. 7. 20 - 109
+18
 
-17
+Sozialhilfegesetz (SHG)
 
 851.1
 
 24
-
-Sozialhilfegesetz (SHG)
 
 Eingefügt durch G vom 12. Juli 2010 (OS 66, 839; ABl 2009, 1834). In Kraft
 seit 1. Januar 2012.
@@ -837,5 +856,12 @@ seit 1. April 2020.
 29. April 2019 (OS 75, 174; ABl 2016-10-07). In Kraft seit 1. April 2020.
 35 Fassung gemäss G vom 13. Januar 2020 (OS 75, 337; ABl 2019-04-12). In Kraft
 seit 1. Juli 2020.
+36 Eingefügt durch G vom 15. Juni 2020 (OS 76, 228; ABl 2019-09-20). In Kraft
+seit 1. Juli 2021.
+37 Fassung gemäss G vom 15. Juni 2020 (OS 76, 228; ABl 2019-09-20). In Kraft
+seit 1. Juli 2021.
+38 Nummerierung gemäss G vom 15. Juni 2020 (OS 76, 228; ABl 2019-09-20). In
+Kraft seit 1. Juli 2021.
+1. 7. 21 - 113
 
-18
+19
