@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "751.1"
 title: "Gesetz über die Gewässernutzung"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/751.1/versions/1155/show_as_json"
+version: "2021-07-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/751.1/versions/3253/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16332"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Gewässernutzung
 
 (GNG)
 
-vom 05.12.1960 (Stand 17.05.2009)
+vom 05.12.1960 (Stand 01.07.2021)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -40,10 +40,10 @@ als Gesetz:[^5]
 <sup>1</sup> Öffentliche Gewässer sind:
 
 - 1. die Seen, Flüsse und Bäche,
-- 2. die Grundwasserströme und Grundwasserbecken mit einer mittleren Ergiebigkeit von mehr als 300 Minutenlitern,
-- 3. die Quellen von der mittleren Ergiebigkeit eines Baches oder Flusses, d. h. von mehr als 600 Minutenlitern.
+- 2.\* die Grundwasserströme und Grundwasserbecken mit einer mittleren Ergiebigkeit von mehr als 300 Litern pro Minute,
+- 3.\* die Quellen von der mittleren Ergiebigkeit eines Baches oder Flusses, d. h. von mehr als 600 Litern pro Minute.
 
-<sup>2</sup> Das zuständige Departement entscheidet, ob ein öffentliches Gewässer vorliegt.\*
+<sup>2</sup> Die zuständige Stelle des Staates entscheidet, ob ein ober- oder unterirdisches Gewässer im Sinn von Abs. 1 dieser Bestimmung vorliegt.\*
 
 ###### Art. 3 Strandboden
 
@@ -466,7 +466,10 @@ nGS 1, 521
 |---|---|---|---|---|
 | Erlass | Grunderlass | 1, 521 | 05.12.1960 | 01.01.1961 |
 | Ingress | geändert | 3, 477 | 16.05.1965 | *keine Angabe* |
+| Art. 2, Abs. 1, 2. | geändert | 2021-052 | 13.04.2021 | 01.07.2021 |
+| Art. 2, Abs. 1, 3. | geändert | 2021-052 | 13.04.2021 | 01.07.2021 |
 | Art. 2, Abs. 2 | geändert | 31–27 | 09.11.1995 | *keine Angabe* |
+| Art. 2, Abs. 2 | geändert | 2021-052 | 13.04.2021 | 01.07.2021 |
 | Art. 5 | geändert | 44–116 | 17.05.2009 | *keine Angabe* |
 | Art. 6, Abs. 2 | geändert | 32–22 | 11.04.1996 | *keine Angabe* |
 | Art. 6, Abs. 3 | eingefügt | 32–22 | 11.04.1996 | *keine Angabe* |
@@ -591,6 +594,9 @@ nGS 1, 521
 | 21.11.2006 | *keine Angabe* | Art. 48 | geändert | 42–30 |
 | 17.05.2009 | *keine Angabe* | Art. 5 | geändert | 44–116 |
 | 17.05.2009 | *keine Angabe* | Art. 9 | geändert | 44–116 |
+| 13.04.2021 | 01.07.2021 | Art. 2, Abs. 1, 2. | geändert | 2021-052 |
+| 13.04.2021 | 01.07.2021 | Art. 2, Abs. 1, 3. | geändert | 2021-052 |
+| 13.04.2021 | 01.07.2021 | Art. 2, Abs. 2 | geändert | 2021-052 |
 
 [^1]: ABl 1959, 301.
 [^2]: Aufgehoben; nGS 25–61 (sGS 111.1).
@@ -610,17 +616,17 @@ nGS 1, 521
 [^16]: Art. 8 der VV zum G über die Gewässernutzung, sGS 751.11.
 [^17]: Art. 43 Abs. 1 des BG über die Nutzbarmachung der Wasserkräfte (Wasserrechtsgesetz) vom 22. Dezember 1916, SR 721.80.
 [^18]: BG über die Nutzbarmachung der Wasserkräfte (Wasserrechtsgesetz) vom 22. Dezember 1916, SR 721.80.
-[^19]: Baudepartement; siehe Art. 25 lit. d GeschR, sGS 141.3.
+[^19]: Bau- und Umweltdepartement; siehe Art. 25 Bst. d GeschR, sGS 141.3.
 [^20]: Art. 60 des BG über die Nutzbarmachung der Wasserkräfte (Wasserrechtsgesetz) vom 22. Dezember 1916, SR 721.80.
 [^21]: Art. 60 Abs. 3 des BG über die Nutzbarmachung der Wasserkräfte (Wasserrechtsgesetz) vom 22. Dezember 1916, SR 721.80.
-[^22]: Baudepartement; siehe Art. 25 lit. d GeschR, sGS 141.3.
+[^22]: Bau- und Umweltdepartement; siehe Art. 25 Bst. d GeschR, sGS 141.3.
 [^23]: Geändert durch III. NG zum VRP.
-[^24]: Baudepartement; siehe Art. 25 lit. d GeschR, sGS 141.3.
+[^24]: Bau- und Umweltdepartement; siehe Art. 25 Bst. d GeschR, sGS 141.3.
 [^25]: Art. 47 Abs. 1 Ziff. 1 dieses G.
 [^26]: Art. 41 des BG über die Nutzbarmachung der Wasserkräfte (Wasserrechtsgesetz) vom 22. Dezember 1916, SR 721.80.
-[^27]: Baudepartement; siehe Art. 25 lit. d GeschR, sGS 141.3.
+[^27]: Bau- und Umweltdepartement; siehe Art. 25 lit. d GeschR, sGS 141.3.
 [^28]: BG über die Nutzbarmachung der Wasserkräfte (Wasserrechtsgesetz) vom 22. Dezember 1916, SR 721.80.
-[^29]: Baudepartement; siehe Art. 25 lit. d GeschR, sGS 141.3.
+[^29]: Bau- und Umweltdepartement; siehe Art. 25 lit. d GeschR, sGS 141.3.
 [^30]: Art. 63 des BG über die Nutzbarmachung der Wasserkräfte (Wasserrechtsgesetz) vom 22. Dezember 1916, SR 721.80.
 [^31]: Art. 67 des BG über die Nutzbarmachung der Wasserkräfte (Wasserrechtsgesetz) vom 22. Dezember 1916, SR 721.80.
 [^32]: BG über die Nutzbarmachung der Wasserkräfte (Wasserrechtsgesetz) vom 22. Dezember 1916, SR 721.80.
