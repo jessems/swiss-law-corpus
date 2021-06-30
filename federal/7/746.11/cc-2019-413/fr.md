@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/413"
 title: "Ordonnance du 26 juin 2019 sur les installations de transport par conduites de combustibles ou de carburants liquides ou gazeux (Ordonnance sur les installations de transport par conduites, OITC)"
 short: "OITC"
 lang: "fr"
-version: "2019-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/413/20190801/fr/xml/fedlex-data-admin-ch-eli-cc-2019-413-20190801-fr-xml-1.xml"
+version: "2021-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/413/20210701/fr/xml/fedlex-data-admin-ch-eli-cc-2019-413-20210701-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les installations de transport par conduites<br>de combustible
 
 (Ordonnance sur les installations de transport par conduites, OITC)
 
-du 26 juin 2019 (Etat le 1<sup>er</sup> août 2019)
+du 26 juin 2019 (Etat le 1<sup>er</sup> juillet 2021)
 
 Le Conseil fédéral suisse,
 
@@ -279,7 +279,7 @@ Les documents suivants doivent être joints à la demande:
 
 <sup>1</sup> Une fois que la mise en place ou la modification de l’installation de transport par conduites est terminée, l’entreprise adresse à l’OFEN une demande d’autorisation de mise en exploitation de tout ou partie de l’installation.
 
-<sup>2</sup> La demande doit être accompagnée d’une confirmation que les services d’intervention compétents ont été informés des plans d’intervention visés à l’art. 58 OSITC[^6] ou d’éventuelles modifications de ces plans.
+<sup>2</sup> La demande doit être accompagnée d’une confirmation que les services d’intervention compétents ont été informés de la mise en place ou de la modification de l’installation de transport par conduites.[^6]
 
 <sup>3</sup> L’OFEN délivre l’autorisation s’il existe une autorisation générale d’exploiter, si les exigences figurant à l’art. 30, al. 2, let. a et b, LITC sont remplies et si la réception technique visée à l’art. 22 a été effectuée avec succès. Il ordonne en outre les modifications à apporter au règlement d’exploitation conformément à l’art. 26.
 
@@ -316,8 +316,8 @@ Il comprend notamment les informations suivantes sur l’exploitation de l’ins
 - b. l’exploitation et la maintenance des stations et des différentes parties de la conduite;
 - c. le cahier des charges pour le contrôle et l’entretien des stations et des conduites;
 - d. l’information des propriétaires fonciers et des communes concernés;
-- e. l’organisation de la réparation des dommages et les plans d’intervention;
-- f. le programme de réduction des dommages;
+- e.[^7] l’organisation de la réparation des dommages;
+- f. [^8] ...
 - g. le déroulement des travaux de construction effectués par des tiers;
 - h. la liste du matériel de réparation.
 
@@ -432,7 +432,7 @@ Est punissable au sens de l’art. 45 LITC:
 
 ###### Art. 35 Abrogation d’un autre acte
 
-L’ordonnance du 2 février 2000 sur les installations de transport par conduites[^7] est abrogée.
+L’ordonnance du 2 février 2000 sur les installations de transport par conduites[^9] est abrogée.
 
 ###### Art. 36 Modification d’autres actes
 
@@ -460,13 +460,15 @@ Annexe
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^8]
+…[^10]
 
 [^1]: RS 746.1
 [^2]: RS 746.12
 [^3]: RS 814.012
 [^4]: RS 746.12
 [^5]: RS 746.12
-[^6]: RS 746.12
-[^7]: [RO 2000 746, 2006 4889 annexe 2 ch. 4, 2008 2745 annexe ch. 4, 2013 749 ch. III, 2015 4791 annexe ch. 1]
-[^8]: Les mod. peuvent être consultées au RO 2019 2205.
+[^6]: Nouvelle teneur selon l’annexe 2 ch. 3 de l’O du 4 juin 2021 concernant les prescriptions de sécurité pour les installations de transport par conduites, en vigueur depuis le 1er juil. 2021 (RO 2021 348).
+[^7]: Nouvelle teneur selon l’annexe 2 ch. 3 de l’O du 4 juin 2021 concernant les prescriptions de sécurité pour les installations de transport par conduites, en vigueur depuis le 1er juil. 2021 (RO 2021 348).
+[^8]: Abrogée par l’annexe 2 ch. 3 de l’O du 4 juin 2021 concernant les prescriptions de sécurité pour les installations de transport par conduites, avec effet au 1er juil. 2021 (RO 2021 348).
+[^9]: [RO 2000 746, 2006 4889 annexe 2 ch. 4, 2008 2745 annexe ch. 4, 2013 749 ch. III, 2015 4791 annexe ch. 1]
+[^10]: Les mod. peuvent être consultées au RO 2019 2205.
