@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "327"
 title: "Verordnung über den Justizvollzug"
 lang: "de"
-version: "2018-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/327/versions/3725/show_as_json"
+version: "2021-07-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/327/versions/3760/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10258"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über den Justizvollzug
 
 (JVV)
 
-vom 24.03.2016 (Stand 01.01.2018)
+vom 24.03.2016 (Stand 01.07.2021)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -46,19 +46,19 @@ beschliesst:
 
 <sup>1</sup> Die Dienststelle Militär, Zivilschutz und Justizvollzug ist mit ihren Abteilungen Justizvollzugsanstalt Grosshof, Justizvollzugsanstalt Wauwilermoos und Vollzugs- und Bewährungsdienst zuständig für den Justizvollzug.
 
-<sup>2</sup> Die Abteilungen der Dienststelle Militär, Zivilschutz und Justizvollzug handeln in ihren Zuständigkeitsbereichen im Namen und nach Weisung der Dienststelle, ausser in den in Absatz 3 bis 5 aufgeführten Fällen.
+<sup>2</sup> Die Abteilungen der Dienststelle Militär, Zivilschutz und Justizvollzug handeln in ihren Zuständigkeitsbereichen im Namen und nach Weisung der Dienststelle, ausser in den in den Absätzen 4 bis 6 aufgeführten Fällen. \*
 
-<sup>3</sup> Die Dienststelle Militär, Zivilschutz und Justizvollzug ist zuständig für den Entscheid über Vollzugsöffnungen im Sinn von Artikel 75a des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937 (StGB)[^4] bei Verwahrungen nach Artikel 64 StGB und bei lebenslänglichen Freiheitsstrafen.
+<sup>3</sup> … \*
 
-<sup>4</sup> Sie entscheidet auf Antrag des Arztes oder der Ärztin über die Anordnung der Zwangsmedikation nach § 36 JVG oder der Zwangsernährung nach § 39 JVG.
+<sup>4</sup> Die Dienststelle entscheidet auf Antrag des Arztes oder der Ärztin über die Anordnung der Zwangsmedikation nach § 36 JVG oder der Zwangsernährung nach § 39 JVG. \*
 
-<sup>5</sup> Sie schliesst mit privaten Vollzugseinrichtungen, denen die Bewilligung zum Vollzug von Strafen und Massnahmen erteilt worden ist, Leistungsvereinbarungen im Sinn von § 20i des Gesetzes über die Steuerung der Finanzen und Leistungen vom 13. September 2010 (FLG)[^5] ab.
+<sup>5</sup> Sie schliesst mit privaten Vollzugseinrichtungen, denen die Bewilligung zum Vollzug von Strafen und Massnahmen erteilt worden ist, Leistungsvereinbarungen im Sinn von § 20i des Gesetzes über die Steuerung der Finanzen und Leistungen vom 13. September 2010 (FLG)[^4] ab.
 
-<sup>6</sup> Sie ist die kantonale Koordinationsstelle nach dem Bundesgesetz zum Internationalen Übereinkommen zum Schutz aller Personen vor dem Verschwindenlassen vom 18. Dezember 2015[^6]. \*
+<sup>6</sup> Sie ist die kantonale Koordinationsstelle nach dem Bundesgesetz zum Internationalen Übereinkommen zum Schutz aller Personen vor dem Verschwindenlassen vom 18. Dezember 2015[^5]. \*
 
-###### § 4 Aufgabenbereich des Vollzugs- und Bewährungsdienstes
+###### § 4 Vollzugs- und Bewährungsdienst \*
 
-<sup>1</sup> Der Vollzugs- und Bewährungsdienst vollzieht die Strafbefehle und -urteile der Staatsanwaltschaft und der kantonalen Gerichte, soweit das Gesetz über die Organisation der Gerichte und Behörden in Zivil-, Straf- und verwaltungsgerichtlichen Verfahren (Justizgesetz) vom 10. Mai 2010[^7] und diese Verordnung die Zuständigkeit nicht einer anderen Dienststelle beziehungsweise das Bundesrecht einer richterlichen Behörde überträgt.
+<sup>1</sup> Der Vollzugs- und Bewährungsdienst vollzieht die Strafbefehle und -urteile der Staatsanwaltschaft und der kantonalen Gerichte, soweit das Gesetz über die Organisation der Gerichte und Behörden in Zivil-, Straf- und verwaltungsgerichtlichen Verfahren (Justizgesetz) vom 10. Mai 2010[^6] und diese Verordnung die Zuständigkeit nicht einer anderen Dienststelle beziehungsweise das Bundesrecht einer richterlichen Behörde überträgt.
 
 <sup>2</sup> Er vollzieht namentlich Strafbefehle und -urteile betreffend
 
@@ -73,17 +73,21 @@ beschliesst:
 
 <sup>2<sup>bis</sup></sup> Er kann im Rahmen des Sanktionenvollzuges technische Geräte, die mit der zu überwachenden Person fest verbunden sind, für die elektronische Überwachung einsetzen. \*
 
-<sup>3</sup> Er vollzieht auf dem Rechtshilfeweg im Rahmen der Verordnung zum Strafgesetz- buch und zum Militärstrafgesetz vom 19. September 2006[^8] Strafverfügungen und -urteile sowie Entscheide von Strafbehörden und Strafgerichten anderer Kantone und des Bundes sowie Strafverfügungen des Auditors und Urteile der Militärgerichte.
+<sup>2<sup>ter</sup></sup> Er sorgt für die Durchführung der Beratungen über den Umgang mit Gewalt bei Wegweisungen (§ 13e Abs. 1 EGZGB[^7]) und der Lernprogramme gegen Gewalt (Art. 55a Abs. 2 StGB[^8]). Er kann Leistungsvereinbarungen mit Dritten abschliessen. \*
+
+<sup>3</sup> Er vollzieht auf dem Rechtshilfeweg im Rahmen der Verordnung zum Strafgesetz- buch und zum Militärstrafgesetz vom 19. September 2006[^9] Strafverfügungen und -urteile sowie Entscheide von Strafbehörden und Strafgerichten anderer Kantone und des Bundes sowie Strafverfügungen des Auditors und Urteile der Militärgerichte.
 
 <sup>4</sup> Er prüft die gesetzlichen Voraussetzungen zum Vollzug von Amtes wegen.
 
-<sup>5</sup> Er informiert die ViCLAS-Zentralstelle auf Anfrage hin über den Beginn und das Ende einer Freiheitsstrafe oder einer stationären Massnahme im Sinn von § 13 Absatz 3 der Interkantonalen Vereinbarung über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten (ViCLAS-Konkordat) vom 2. April 2009[^9].
+<sup>5</sup> Er informiert die ViCLAS-Zentralstelle auf Anfrage hin über den Beginn und das Ende einer Freiheitsstrafe oder einer stationären Massnahme im Sinn von § 13 Absatz 3 der Interkantonalen Vereinbarung über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten (ViCLAS-Konkordat) vom 2. April 2009[^10].
+
+<sup>6</sup> Er vollzieht das Übereinkommen über die Überstellung verurteilter Personen vom 21. März 1983[^11] sowie das Zusatzprotokoll[^12] dazu. \*
 
 ###### § 5 Oberstaatsanwaltschaft
 
 <sup>1</sup> Die Oberstaatsanwaltschaft
 
-- a. ist gemäss Bundesgesetz über die Teilung eingezogener Vermögenswerte (TEVG) vom 19. März 2004[^10] zuständige Behörde für Stellungnahmen und Informationen zuhanden der Bundesbehörden, für die Geltendmachung von Rückerstattungsansprüchen und für das Einlegen von Rechtsmitteln,
+- a. ist gemäss Bundesgesetz über die Teilung eingezogener Vermögenswerte (TEVG) vom 19. März 2004[^13] zuständige Behörde für Stellungnahmen und Informationen zuhanden der Bundesbehörden, für die Geltendmachung von Rückerstattungsansprüchen und für das Einlegen von Rechtsmitteln,
 - b. schliesst mit privaten Einrichtungen im Jugendstrafbereich, denen die Bewilligung zum Vollzug von Schutzmassnahmen erteilt worden ist, Leistungsvereinbarungen im Sinn von § 20i FLG ab.
 
 ###### § 6 Jugendanwaltschaft
@@ -94,7 +98,7 @@ beschliesst:
 
 ###### § 7 Vollzugseinrichtungen
 
-<sup>1</sup> Freiheitsstrafen und freiheitsentziehende Massnahmen werden in der Regel in den hierfür vorgesehenen Vollzugseinrichtungen des Konkordates der Kantone der Nordwest- und Innerschweiz über den Vollzug von Strafen und Massnahmen vom 5. Mai 2006[^11] (Strafvollzugskonkordat) vollzogen.
+<sup>1</sup> Freiheitsstrafen und freiheitsentziehende Massnahmen werden in der Regel in den hierfür vorgesehenen Vollzugseinrichtungen des Konkordates der Kantone der Nordwest- und Innerschweiz über den Vollzug von Strafen und Massnahmen vom 5. Mai 2006[^14] (Strafvollzugskonkordat) vollzogen.
 
 <sup>2</sup> Sie können auch in anderen Vollzugseinrichtungen vollzogen werden, wenn die Art der Sanktion und das Bundesrecht dies zulassen.
 
@@ -102,16 +106,17 @@ beschliesst:
 
 ###### § 8 Justizvollzugsanstalt Grosshof
 
-<sup>1</sup> Die Justizvollzugsanstalt Grosshof dient dem Vollzug der
+<sup>1</sup> Die Justizvollzugsanstalt Grosshof dient dem Vollzug \*
 
-- a. Freiheits- und Ersatzfreiheitsstrafen im Normalvollzug,
-- b. \* Freiheits- und Ersatzfreiheitsstrafen in der Form der Halbgefangenschaft (Art. 77b StGB)
+- a. \* der Freiheits- und Ersatzfreiheitsstrafen im Normalvollzug,
+- b. \* …
 - c. \* …
-- d. Einschliessungsstrafen gemäss dem Bundesgesetz über das Jugendstrafrecht vom 20. Juni 2003[^12],
-- e. Untersuchungs- und Sicherheitshaft,
-- f. fürsorgerischen Unterbringung gemäss Artikel 426 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907[^13],
-- g. vorläufigen Festnahme,
-- h. Zwangsmassnahmen im Ausländerrecht.
+- d. \* der Einschliessungsstrafen gemäss dem Bundesgesetz über das Jugendstrafrecht vom 20. Juni 2003[^15],
+- e. \* der Untersuchungs- und Sicherheitshaft,
+- f. \* der fürsorgerischen Unterbringung gemäss Artikel 426 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907[^16],
+- g. \* der vorläufigen Festnahme,
+- h. \* der Zwangsmassnahmen im Ausländerrecht,
+- i. \* des Arrestes ausserhalb des Militärdienstes gemäss Artikel 192 des Militärstrafgesetzbuches vom 13. Juni 1927[^17].
 
 <sup>2</sup> Sie kann eine besondere Abteilung für Frauen führen (Art. 377 Abs. 2 StGB).
 
@@ -119,7 +124,7 @@ beschliesst:
 
 ###### § 9 Justizvollzugsanstalt Wauwilermoos
 
-<sup>1</sup> Die Justizvollzugsanstalt Wauwilermoos dient als offene Anstalt dem Vollzug von Freiheits- und Ersatzfreiheitsstrafen im Normalvollzug von männlichen Straftätern, die nicht gemeingefährlich sind und bei denen keine Fluchtgefahr besteht.
+<sup>1</sup> Die Justizvollzugsanstalt Wauwilermoos dient als offene Anstalt dem Vollzug von Freiheits- und Ersatzfreiheitsstrafen im Normalvollzug von männlichen Straftätern, bei denen keine Gefahr besteht, dass sie fliehen, und nicht zu erwarten ist, dass sie weitere Straftaten begehen. \*
 
 <sup>2</sup> Sie kann für den Vollzug von Zwangsmassnahmen im Ausländerrecht eine besondere Abteilung führen.
 
@@ -131,7 +136,7 @@ beschliesst:
 
 <sup>1</sup> Private Vollzugseinrichtungen bedürfen zum Vollzug von Strafen und Massnahmen, soweit das Bundesrecht dies vorsieht, einer Bewilligung des Justiz- und Sicherheitsdepartementes.
 
-<sup>2</sup> Sie haben eine Hausordnung zu erlassen, welche dem Justiz- und Sicherheitsdepartement zur Genehmigung vorzulegen ist.
+<sup>2</sup> Sie haben eine Hausordnung zu erlassen, welche der Dienststelle Militär, Zivilschutz und Justizvollzug zur Genehmigung vorzulegen ist. \*
 
 ###### § 12 Besondere Aufgaben von Vollzugseinrichtungen
 
@@ -144,6 +149,10 @@ beschliesst:
 ###### § 13 Aufenthaltsnachforschung und polizeiliche Zuführung
 
 <sup>1</sup> Ist eine verurteilte Person unbekannten Aufenthaltes oder leistet sie einer Aufforderung des Vollzugs- und Bewährungsdienstes zu einem Strafantritt, zu einem Massnahmenantritt, zu einer Besprechung, zu einer Abstinenzkontrolle, zu einer Medikamenteneinnahme oder zu einer angeordneten Betreuung keine Folge, kann dieser Dienst die Person zur Aufenthaltsnachforschung oder zur Verhaftung und polizeilichen Zuführung ausschreiben.
+
+###### § 13a \* Polizeiliche Befragung
+
+<sup>1</sup> Der Vollzugs- und Bewährungsdienst kann die Polizei zur Abklärung der persönlichen Verhältnisse mit einer Befragung der verurteilten Person beauftragen, insbesondere wenn diese aus dem Ausland überstellt worden ist.
 
 ###### § 14 Pflichten der beschuldigten und der verurteilten Personen
 
@@ -178,7 +187,9 @@ beschliesst:
 
 <sup>1</sup> Ist einer beschuldigten Person der vorzeitige Strafantritt bewilligt worden, untersteht sie dem Vollzugsregime des Strafvollzuges.
 
-<sup>2</sup> Der Staatsanwalt beziehungsweise der Präsident oder die Präsidentin des zuständigen Gerichtes entscheidet über Vollzugsöffnungen und Entlassungen.
+<sup>2</sup> Zieht der Vollzugs- und Bewährungsdienst eine Vollzugsöffnung in Betracht, gibt er der Staatsanwaltschaft oder dem Gericht Gelegenheit zur Stellungnahme. \*
+
+<sup>3</sup> Der Staatsanwalt oder die Staatsanwältin beziehungsweise der Präsident oder die Präsidentin des zuständigen Gerichtes entscheidet über Entlassungen. \*
 
 ###### § 18 Voraussetzungen und Vollzugseinrichtungen
 
@@ -216,7 +227,7 @@ beschliesst:
 
 <sup>2</sup> Sofern die Voraussetzungen erfüllt sind, legt er im Vollzugsbefehl die Auflagen und Bedingungen sowie den zu zahlenden Vollzugskostenanteil fest.
 
-###### § 22<sup>bis</sup> \* Richtlinie über die besonderen Vollzugsformen[^14]
+###### § 22<sup>bis</sup> \* Richtlinie über die besonderen Vollzugsformen[^18]
 
 <sup>1</sup> Die Anordnung und der Vollzug von Halbgefangenschaft, gemeinnütziger Arbeit und elektronischer Überwachung richtet sich nach der Richtlinie des Strafvollzugskonkordates der Nordwest- und Innerschweiz betreffend die besonderen Vollzugsformen, insbesondere in Bezug auf
 
@@ -420,7 +431,7 @@ nicht vollzogen werden kann.
 
 ###### § 52 Landesverweisung
 
-<sup>1</sup> Das Amt für Migration vollzieht Landesverweisungen nach den Artikeln 66a und 66a<sup>bis</sup> StGB und den Artikeln 49a und 49a<sup>bis</sup> des Militärstrafgesetzes vom 13. Juni 1927[^15].
+<sup>1</sup> Das Amt für Migration vollzieht Landesverweisungen nach den Artikeln 66a und 66a<sup>bis</sup> StGB und den Artikeln 49a und 49a<sup>bis</sup> des Militärstrafgesetzes vom 13. Juni 1927[^19].
 
 <sup>2</sup> Der Vollzugs- und Bewährungsdienst teilt dem Amt für Migration den Zeitpunkt der bedingten oder endgültigen Entlassung aus dem Sanktionenvollzug rechtzeitig mit.
 
@@ -543,13 +554,13 @@ nicht vollzogen werden kann.
 
 ###### § 68 Ärztlicher Dienst
 
-<sup>1</sup> Die Leitung der Dienststelle Militär, Zivilschutz und Justizvollzug sorgt in den Justizvollzugsanstalten Wauwilermoos und Grosshof für die ärztliche Betreuung der eingewiesenen Personen.
+<sup>1</sup> Die Dienststelle Militär, Zivilschutz und Justizvollzug sorgt in den Justizvollzugsanstalten Wauwilermoos und Grosshof für die ärztliche Betreuung der eingewiesenen Personen. Sie kann Leistungsvereinbarungen mit Dritten abschliessen. \*
 
 ###### § 69 Seelsorge
 
 <sup>1</sup> Die Leitung der Vollzugseinrichtung ermöglicht den eingewiesenen Personen die Teilnahme an anstaltsinternen Gottesdiensten und anderen anstaltsinternen religiösen Feiern.
 
-<sup>2</sup> Die Leitung der Dienststelle Militär, Zivilschutz und Justizvollzug sorgt in den Justizvollzugsanstalten Wauwilermoos und Grosshof für die seelsorgerische Betreuung der eingewiesenen Personen.
+<sup>2</sup> Die Dienststelle Militär, Zivilschutz und Justizvollzug sorgt in den Justizvollzugsanstalten Wauwilermoos und Grosshof für die seelsorgerische Betreuung der eingewiesenen Personen. Sie kann Leistungsvereinbarungen mit Dritten abschliessen. \*
 
 <sup>3</sup> Sie wählt je einen Seelsorger oder eine Seelsorgerin der katholischen sowie der reformierten Konfession, die mit den eingewiesenen Personen frei verkehren können.
 
@@ -634,11 +645,11 @@ nicht vollzogen werden kann.
 - g. den Sach- und den Beziehungsurlaub,
 - h. die Gesundheits- und Sozialbetreuung, Drogen, Alkohol und Medikamente,
 - i. das Versicherungswesen (Krankheit, Unfall sowie AHV/IV),
-- j. Arbeit, Aus- und Weiterbildung sowie Entgelt, Frei- und Sperrkonto,
+- j. \* Arbeit, Aus- und Weiterbildung sowie Entgelt, Frei-, Sperr- und Wiedergutmachungskonten,
 - k. die Disziplinarmassnahmen,
 - l. das Austrittsverfahren.
 
-<sup>2</sup> Die Hausordnungen bedürfen der Genehmigung des Justiz- und Sicherheitsdepartementes.
+<sup>2</sup> Die Hausordnungen bedürfen der Genehmigung der Dienststelle Militär, Zivilschutz und Justizvollzug. \*
 
 # 9 Besondere Vorschriften zur Untersuchungs- und Sicherheitshaft in der Justizvollzugsanstalt Grosshof
 
@@ -669,6 +680,8 @@ nicht vollzogen werden kann.
 ###### § 84 Urlaub und Erleichterungen
 
 <sup>1</sup> Über die Gewährung von Urlaub und Erleichterungen für Personen in Untersuchungs- oder Sicherheitshaft entscheidet die Staatsanwaltschaft oder das Gericht.
+
+<sup>2</sup> Der Vollzugs- und Bewährungsdienst entscheidet über Vollzugsöffnungen für Personen, die sich im Rahmen eines nachträglichen gerichtlichen Verfahrens im Sinn von Artikel 363 ff. StPO in Sicherheitshaft befinden. Zieht er eine Vollzugsöffnung in Betracht, gibt er dem Gericht Gelegenheit zur Stellungnahme. Vorbehalten bleibt der Entscheid des Gerichtes über eine Entlassung. \*
 
 # 10 Disziplinar- und Beschwerdeordnung
 
@@ -702,7 +715,7 @@ nicht vollzogen werden kann.
 
 ###### § 90 Aufsichtsbeschwerden
 
-<sup>1</sup> Für Aufsichtsbeschwerden gelten die §§ 180–187 des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^16].
+<sup>1</sup> Für Aufsichtsbeschwerden gelten die §§ 180–187 des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^20].
 
 # 11 Aufsichtskommissionen
 
@@ -728,7 +741,7 @@ nicht vollzogen werden kann.
 
 ###### § 93
 
-<sup>1</sup> Der Regierungsrat fördert im Rahmen der Richtlinien des Strafvollzugskonkordates die Aus- und Weiterbildung der im Sanktionenvollzug tätigen Mitarbeiterinnen und Mitarbeiter.
+<sup>1</sup> Die Dienststelle Militär, Zivilschutz und Justizvollzug fördert im Rahmen der Richtlinien des Strafvollzugskonkordates die Aus- und Weiterbildung der im Sanktionenvollzug tätigen Mitarbeiterinnen und Mitarbeiter. \*
 
 # 13 Schlussbestimmungen
 
@@ -740,7 +753,7 @@ nicht vollzogen werden kann.
 
 ###### § 94 Aufhebung eines Erlasses
 
-<sup>1</sup> Die Verordnung über den Justizvollzug vom 12. Dezember 2006[^17] wird aufgehoben.
+<sup>1</sup> Die Verordnung über den Justizvollzug vom 12. Dezember 2006[^21] wird aufgehoben.
 
 ###### § 95 Inkrafttreten
 
@@ -753,12 +766,32 @@ G 2016 42
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 24.03.2016 | 01.07.2016 | Erstfassung | G 2016 42 |
+| § 3 Abs. 2 | 15.06.2021 | 01.07.2021 | geändert | G 2021-042 |
+| § 3 Abs. 3 | 15.06.2021 | 01.07.2021 | aufgehoben | G 2021-042 |
+| § 3 Abs. 4 | 15.06.2021 | 01.07.2021 | geändert | G 2021-042 |
 | § 3 Abs. 6 | 02.11.2016 | 01.01.2017 | eingefügt | G 2016-57 |
+| § 4 | 15.06.2021 | 01.07.2021 | Titel geändert | G 2021-042 |
 | § 4 Abs. 2, e. | 01.12.2017 | 01.01.2018 | aufgehoben | G 2017-111 |
 | § 4 Abs. 2<sup>bis</sup> | 01.12.2017 | 01.01.2018 | eingefügt | G 2017-111 |
+| § 4 Abs. 2<sup>ter</sup> | 15.06.2021 | 01.07.2021 | eingefügt | G 2021-042 |
+| § 4 Abs. 6 | 15.06.2021 | 01.07.2021 | eingefügt | G 2021-042 |
 | § 6 Abs. 2 | 01.12.2017 | 01.01.2018 | eingefügt | G 2017-111 |
+| § 8 Abs. 1 | 15.06.2021 | 01.07.2021 | geändert | G 2021-042 |
+| § 8 Abs. 1, a. | 15.06.2021 | 01.07.2021 | geändert | G 2021-042 |
 | § 8 Abs. 1, b. | 01.12.2017 | 01.01.2018 | geändert | G 2017-111 |
+| § 8 Abs. 1, b. | 15.06.2021 | 01.07.2021 | aufgehoben | G 2021-042 |
 | § 8 Abs. 1, c. | 01.12.2017 | 01.01.2018 | aufgehoben | G 2017-111 |
+| § 8 Abs. 1, d. | 15.06.2021 | 01.07.2021 | geändert | G 2021-042 |
+| § 8 Abs. 1, e. | 15.06.2021 | 01.07.2021 | geändert | G 2021-042 |
+| § 8 Abs. 1, f. | 15.06.2021 | 01.07.2021 | geändert | G 2021-042 |
+| § 8 Abs. 1, g. | 15.06.2021 | 01.07.2021 | geändert | G 2021-042 |
+| § 8 Abs. 1, h. | 15.06.2021 | 01.07.2021 | geändert | G 2021-042 |
+| § 8 Abs. 1, i. | 15.06.2021 | 01.07.2021 | eingefügt | G 2021-042 |
+| § 9 Abs. 1 | 15.06.2021 | 01.07.2021 | geändert | G 2021-042 |
+| § 11 Abs. 2 | 15.06.2021 | 01.07.2021 | geändert | G 2021-042 |
+| § 13a | 15.06.2021 | 01.07.2021 | eingefügt | G 2021-042 |
+| § 17 Abs. 2 | 15.06.2021 | 01.07.2021 | geändert | G 2021-042 |
+| § 17 Abs. 3 | 15.06.2021 | 01.07.2021 | eingefügt | G 2021-042 |
 | Titel 3.2 | 01.12.2017 | 01.01.2018 | geändert | G 2017-111 |
 | Titel 3.2.1 | 01.12.2017 | 01.01.2018 | aufgehoben | G 2017-111 |
 | § 22 Abs. 1 | 01.12.2017 | 01.01.2018 | geändert | G 2017-111 |
@@ -795,6 +828,12 @@ G 2016 42
 | § 53 Abs. 1, b. | 01.12.2017 | 01.01.2018 | geändert | G 2017-111 |
 | § 53<sup>bis</sup> | 01.12.2017 | 01.01.2018 | eingefügt | G 2017-111 |
 | § 54<sup>bis</sup> | 01.12.2017 | 01.01.2018 | eingefügt | G 2017-111 |
+| § 68 Abs. 1 | 15.06.2021 | 01.07.2021 | geändert | G 2021-042 |
+| § 69 Abs. 2 | 15.06.2021 | 01.07.2021 | geändert | G 2021-042 |
+| § 79 Abs. 1, j. | 15.06.2021 | 01.07.2021 | geändert | G 2021-042 |
+| § 79 Abs. 2 | 15.06.2021 | 01.07.2021 | geändert | G 2021-042 |
+| § 84 Abs. 2 | 15.06.2021 | 01.07.2021 | eingefügt | G 2021-042 |
+| § 93 Abs. 1 | 15.06.2021 | 01.07.2021 | geändert | G 2021-042 |
 | § 93<sup>bis</sup> | 01.12.2017 | 01.01.2018 | eingefügt | G 2017-111 |
 
 # Änderungstabelle - nach Beschlussdatum
@@ -845,21 +884,51 @@ G 2016 42
 | 01.12.2017 | 01.01.2018 | § 53<sup>bis</sup> | eingefügt | G 2017-111 |
 | 01.12.2017 | 01.01.2018 | § 54<sup>bis</sup> | eingefügt | G 2017-111 |
 | 01.12.2017 | 01.01.2018 | § 93<sup>bis</sup> | eingefügt | G 2017-111 |
+| 15.06.2021 | 01.07.2021 | § 3 Abs. 2 | geändert | G 2021-042 |
+| 15.06.2021 | 01.07.2021 | § 3 Abs. 3 | aufgehoben | G 2021-042 |
+| 15.06.2021 | 01.07.2021 | § 3 Abs. 4 | geändert | G 2021-042 |
+| 15.06.2021 | 01.07.2021 | § 4 | Titel geändert | G 2021-042 |
+| 15.06.2021 | 01.07.2021 | § 4 Abs. 2<sup>ter</sup> | eingefügt | G 2021-042 |
+| 15.06.2021 | 01.07.2021 | § 4 Abs. 6 | eingefügt | G 2021-042 |
+| 15.06.2021 | 01.07.2021 | § 8 Abs. 1 | geändert | G 2021-042 |
+| 15.06.2021 | 01.07.2021 | § 8 Abs. 1, a. | geändert | G 2021-042 |
+| 15.06.2021 | 01.07.2021 | § 8 Abs. 1, b. | aufgehoben | G 2021-042 |
+| 15.06.2021 | 01.07.2021 | § 8 Abs. 1, d. | geändert | G 2021-042 |
+| 15.06.2021 | 01.07.2021 | § 8 Abs. 1, e. | geändert | G 2021-042 |
+| 15.06.2021 | 01.07.2021 | § 8 Abs. 1, f. | geändert | G 2021-042 |
+| 15.06.2021 | 01.07.2021 | § 8 Abs. 1, g. | geändert | G 2021-042 |
+| 15.06.2021 | 01.07.2021 | § 8 Abs. 1, h. | geändert | G 2021-042 |
+| 15.06.2021 | 01.07.2021 | § 8 Abs. 1, i. | eingefügt | G 2021-042 |
+| 15.06.2021 | 01.07.2021 | § 9 Abs. 1 | geändert | G 2021-042 |
+| 15.06.2021 | 01.07.2021 | § 11 Abs. 2 | geändert | G 2021-042 |
+| 15.06.2021 | 01.07.2021 | § 13a | eingefügt | G 2021-042 |
+| 15.06.2021 | 01.07.2021 | § 17 Abs. 2 | geändert | G 2021-042 |
+| 15.06.2021 | 01.07.2021 | § 17 Abs. 3 | eingefügt | G 2021-042 |
+| 15.06.2021 | 01.07.2021 | § 68 Abs. 1 | geändert | G 2021-042 |
+| 15.06.2021 | 01.07.2021 | § 69 Abs. 2 | geändert | G 2021-042 |
+| 15.06.2021 | 01.07.2021 | § 79 Abs. 1, j. | geändert | G 2021-042 |
+| 15.06.2021 | 01.07.2021 | § 79 Abs. 2 | geändert | G 2021-042 |
+| 15.06.2021 | 01.07.2021 | § 84 Abs. 2 | eingefügt | G 2021-042 |
+| 15.06.2021 | 01.07.2021 | § 93 Abs. 1 | geändert | G 2021-042 |
 
 [^1]: G 2016 21 (SRL Nr. 305)
 [^2]: SRL Nr. 305. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^3]: SR 312.0. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^4]: SR 311.0. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^5]: SRL Nr. 600. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^6]: SR 150.2
-[^7]: SRL Nr. 260
-[^8]: SR 311.01
-[^9]: SRL Nr. 354
-[^10]: SR 312.4
-[^11]: SRL Nr. 325
-[^12]: SR 311.1
-[^13]: SR 210
-[^14]: https://www.konkordate.ch/konkordatliche-erlasse-ssed
-[^15]: SR 321.0
-[^16]: SRL Nr. 40
-[^17]: G 2006 422 (SRL Nr. 327)
+[^4]: SRL Nr. 600. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^5]: SR 150.2
+[^6]: SRL Nr. 260
+[^7]: SRL Nr. 200
+[^8]: SR 311.0
+[^9]: SR 311.01
+[^10]: SRL Nr. 354
+[^11]: SR 0.343
+[^12]: SR 0.343.1
+[^13]: SR 312.4
+[^14]: SRL Nr. 325
+[^15]: SR 311.1
+[^16]: SR 210
+[^17]: SR 321.0
+[^18]: https://www.konkordate.ch/konkordatliche-erlasse-ssed
+[^19]: SR 321.0
+[^20]: SRL Nr. 40
+[^21]: G 2006 422 (SRL Nr. 327)
