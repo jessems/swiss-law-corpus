@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "132.15"
 title: "LOI sur le découpage territorial"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/199321/fr"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/209136/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23776"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2021 jusqu'au 30.06.2021 (Actuelle)
-Document généré le : 16.02.2021
+Entrée en vigueur dès le 01.07.2021 jusqu'au 31.12.2021 (Actuelle)
+Document généré le : 05.10.2021
 
 LOI
 sur le découpage territorial
@@ -68,13 +68,14 @@ Modifié par la loi du 09.06.2015 entrée en vigueur le 01.01.2017
 
 Art. 4
 
-District du Gros-de-Vaud 3, 4
+District du Gros-de-Vaud 3, 4, 13
 
-1 Le district du Gros-de-Vaud comprend les communes de : Assens, Bercher, Bettens, Bioley-Orjulaz,
+1 Le district du Gros-de-Vaud comprend les communes de : Assens, Bercher, Bettens, Bottens, Boulens,
 
-Bottens, Boulens, Bournens, Boussens, Bretigny-sur-Morrens, Cugy, Daillens, Echallens, Essertines-surYverdon, Etagnières, Fey, Froideville, Goumoëns, Jorat-Menthue, Lussery-Villars, Mex, Montanaire,
-Montilliez, Morrens, Ogens, Oppens, Oulens-sous-Echallens, Pailly, Penthalaz, Penthaz, Penthéréaz,
-Poliez-Pittet, Rueyres, Saint-Barthélemy, Sullens, Villars-le-Terroir, Vuarrens et Vufflens-la-Ville.
+Bournens, Boussens, Bretigny-sur-Morrens, Cugy, Daillens, Echallens, Essertines-sur-Yverdon,
+Etagnières, Fey, Froideville, Goumoëns, Jorat-Menthue, Lussery-Villars, Mex, Montanaire, Montilliez,
+Morrens, Ogens, Oppens, Oulens-sous-Echallens, Pailly, Penthalaz, Penthaz, Penthéréaz, Poliez-Pittet,
+Rueyres, Saint-Barthélemy, Sullens, Villars-le-Terroir, Vuarrens et Vufflens-la-Ville.
 2 Le chef-lieu du district est Echallens.
 
 Art. 5
@@ -111,34 +112,34 @@ Chexbres, Essertes, Forel (Lavaux), Jorat-Mézières, Lutry, Maracon, Montprevey
 Puidoux, Pully, Rivaz, Saint-Saphorin (Lavaux), Savigny et Servion.
 2 Le chef-lieu du district est Bourg-en-Lavaux.
 
-3
-4
-5
-9
-1
-7
-
 Modifié par la loi du 07.06.2011 entrée en vigueur le 01.07.2011
 Modifié par la loi du 12.06.2012 entrée en vigueur le 01.01.2013
+13 Modifié par la loi du 17.11.2020 entrée en vigueur le 01.07.2021
+5
 Modifié par la loi du 20.11.2012 entrée en vigueur le 01.07.2013
+9
 Modifié par la loi du 31.05.2016 entrée en vigueur le 01.01.2017
+1
 Modifié par la loi du 02.02.2010 entrée en vigueur le 01.07.2011
+7
 Modifié par la loi du 09.06.2015 entrée en vigueur le 01.07.2016
+3
+4
 
 2
 
 Art. 8
 
-District de Morges 2, 3, 11
+District de Morges 2, 3, 11, 12
 
-1 Le district de Morges comprend les communes de : Aclens, Allaman, Apples, Aubonne, Ballens,
+1 Le district de Morges comprend les communes de : Aclens, Allaman, Aubonne, Ballens, Berolle, Bière,
 
-Berolle, Bière, Bougy-Villars, Bremblens, Buchillon, Bussy-Chardonney, La Chaux (Cossonay)
-Chavannes-le-Veyron, Chevilly, Chigny, Clarmont, Cossonay, Cottens, Cuarnens, Denens, Denges, Dizy,
-Echandens, Echichens, Eclépens, Etoy, Féchy, Ferreyres, Gimel, Gollion, Grancy, L'Isle, Lavigny, Lonay,
-Lully, Lussy-sur-Morges, Mauraz, Moiry, Mollens, Mont-la-Ville, Montricher, Morges, Orny, Pampigny,
-Pompaples, Préverenges, Reverolle, Romanel-sur-Morges, Saint-Livres, Saint-Oyens, Saint-Prex, La
-Sarraz, Saubraz, Senarclens, Sévery, Tolochenaz, Vaux-sur-Morges, Villars-sous-Yens, Vufflens-leChâteau, Vullierens et Yens.
+Bougy-Villars, Bremblens, Buchillon, La Chaux (Cossonay), Chavannes-le-Veyron, Chevilly, Chigny,
+Clarmont, Cossonay, Cuarnens, Denens, Denges, Dizy, Echandens, Echichens, Eclépens, Etoy, Féchy,
+Ferreyres, Gimel, Gollion, Grancy, Hautemorges, L'Isle, Lavigny, Lonay, Lully, Lussy-sur-Morges, Mauraz,
+Moiry, Mollens, Mont-la-Ville, Montricher, Morges, Orny, Pompaples, Préverenges, Romanel-sur-Morges,
+Saint-Livres, Saint-Oyens, Saint-Prex, La Sarraz, Saubraz, Senarclens, Tolochenaz, Vaux-sur-Morges,
+Villars-sous-Yens, Vufflens-le-Château, Vullierens et Yens.
 2 Le chef-lieu du district est Morges.
 
 Art. 9
@@ -186,6 +187,7 @@ une frontière commune avec les limites de ce district.
 Modifié par la loi du 02.02.2010 entrée en vigueur le 01.07.2011
 Modifié par la loi du 07.06.2011 entrée en vigueur le 01.07.2011
 11 Modifié par la loi du 22.09.2020 entrée en vigueur le 01.01.2021
+12 Modifié par la loi du 22.09.2020 entrée en vigueur le 01.07.2021
 6
 Modifié par la loi du 14.01.2014 entrée en vigueur le 01.05.2014
 10 Modifié par la loi du 22.09.2020 entrée en vigueur le 01.01.2021
