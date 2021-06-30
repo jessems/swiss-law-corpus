@@ -4,8 +4,8 @@ sr: "916.511"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/116"
 title: "Verordnung des BLW vom 16. Februar 2016 über die Länderlisten nach der Landwirtschaftlichen Deklarationsverordnung (LDV-Länderlisten)"
 lang: "de"
-version: "2016-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/116/20160801/de/xml/fedlex-data-admin-ch-eli-cc-2016-116-20160801-de-xml-1.xml"
+version: "2021-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/116/20210701/de/xml/fedlex-data-admin-ch-eli-cc-2016-116-20210701-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des BLW<br>über die Länderlisten nach der Landwirtschaftlichen Dekl
 
 (LDV-Länderlisten)
 
-vom 16. Februar 2016 (Stand am 1. August 2016)
+vom 16. Februar 2016 (Stand am 1. Juli 2021)
 
 Das Bundesamt für Landwirtschaft (BLW),
 
@@ -75,6 +75,7 @@ Anhang 1
 | 14. Thailand | Rind, Schwein, Hausgeflügel | Hormonelle Stoffe |
 | 15. Uruguay | Rind, Schaf, Ziege | Hormonelle und nichthormonelle Stoffe |
 | [tab] | Pferd, Schwein, Hausgeflügel | Hormonelle Stoffe |
+| [tab]16. USA | Rind, Pferd, Schaf, Ziege, Schwein, Hausgeflügel, Hauskaninchen, Zucht-Schalenwild aus<br>biologischer Produktion | Hormonelle und nicht-<br>hormonelle Stoffe in der biologischen Produktion |
 
 Anhang 2
 
@@ -95,5 +96,5 @@ Anhang 3
 | 1. BelgienBulgarienDänemarkDeutschlandEstlandFinnlandFrankreichGriechenlandGrossbritannienIrlandItalienKroatienLettlandLitauenLuxemburgMaltaNiederlandeÖsterreichPolenPortugalRumänienSchwedenSlowakeiSlowenienSpanienTschechische RepublikUngarnZypern | Haushuhn (*Gallus gallus domesticus*) in biologischer Produktion | Anhang 1 Tabelle 9 der Tierschutzverordnung vom 23. April 2008[^3] |
 
 [^1]: SR 916.51
-[^2]: [AS 2003 5499, 2004 2977 3533 3647 4547, 2005 5653, 2006 65, 2007 229, 2008 335, 2011 2175]
+[^2]: [AS 2003 5499; 2004 2977, 3533, 3647, 4547; 2005 5653; 2006 65; 2007 229; 2008 335; 2011 2175]
 [^3]: SR 455.1
