@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.131"
 title: "Verordnung über die Organisation und die Aufgaben der Direktion für Inneres und Justiz"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/201956/fr"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/207418/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22728"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur l'organisation et les tâches de la Direction de l'intérieur et de la
 justice * (Ordonnance d'organisation DIJ, OO DIJ)
-du 18.10.1995 (état au 01.01.2020)
+du 18.10.1995 (état au 01.07.2021)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 21, alinéa 1b, 25, alinéa 2a, 25a, alinéa 2 et 50, alinéa 1, lettre b
@@ -106,7 +106,7 @@ Les unités administratives décentralisées suivantes sont constituées: *
 
 a
 offices des poursuites et des faillites,
-b * bureaux du registre foncier.
+b * bureau cantonal et bureaux régionaux du registre foncier.
 c* …
 4
 Les préfectures ainsi que les autorités de protection de l’enfant et de l’adulte
@@ -267,25 +267,25 @@ s'occupe, dans son domaine d'activité, de la planification des tâches et
 des ressources, de leur exécution et des rapports y relatifs.
 
 Art. 10
-
-Office des services et des ressources (OSR)
-1. Prestations propres à la Direction *
+Office des services et des ressources (OSR) *
 1
 L'Office des services et des ressources soutient les offices, le Secrétariat général et l’administration décentralisée dans les domaines *
 a*
 b*
 c*
+d*
 
 des finances et de la comptabilité,
 des technologies de l’information et de la communication (TIC),
 du personnel,
+de l’infrastructure, de la logistique, de la sécurité et des achats.
 
 152.221.131
 
 6
 
-d * de l’infrastructure, de la logistique, de la sécurité et des achats.
 2
+
 Il est compétent dans son domaine d’activité pour le controlling de la Direction, de ses offices ainsi que de l’administration décentralisée. *
 3
 
@@ -297,9 +297,9 @@ Le règlement de la Direction de l’intérieur et de la justice peut déléguer
 tâches à d’autres unités administratives ou transférer à l’Office des services et
 des ressources d’autres prestations propres à la Direction. *
 Art. 11 *
-2. Notariat *
-1
-L’Office des services et des ressources encadre l’activité des notaires et prépare la législation relevant de ce domaine. *
+
+…*
+
 Art. 12
 
 Office des affaires communales et de l'organisation du territoire
@@ -315,8 +315,10 @@ e*
 f*
 g*
 h*
+i
 
 1)
+2)
 
 coordonne les affaires communales dans l’administration cantonale et
 s’occupe des affaires concernant l’organisation des communes, les réformes communales, les finances communales, le droit communal et la
@@ -333,21 +335,21 @@ du territoire;
 assume le secrétariat de la Commission de protection des sites et du paysage;
 accomplit les tâches dans le domaine des parcs d’importance nationale et
 du patrimoine naturel mondial, pour autant qu’elles ne soient pas attribuées à une autre unité administrative;
+prépare la législation dans son domaine;2)
 
 RS 700
+Anciennes lettres h à k
 
 7
 
 152.221.131
 
-i
 k
 
-prépare la législation dans son domaine;2)
 s'occupe, dans son domaine d'activité, de la planification des tâches et
-des ressources, de leur exécution et des rapports y relatifs; 3)
+des ressources, de leur exécution et des rapports y relatifs; 1)
 prépare les propositions relatives aux procédures prioritaires au sens de
-l’article 2a de la loi de coordination du 21 mars 1994 (LCoord) 4) présentées au Conseil-exécutif.5)
+l’article 2a de la loi de coordination du 21 mars 1994 (LCoord) 2) présentées au Conseil-exécutif.3)
 
 l*
 
@@ -359,7 +361,7 @@ a
 
 promeut les institutions et coordonne les activités de l'aide à la jeunesse
 et à la famille, qu'elle soit publique ou privée, collabore à cet effet avec
-d'autres organisations et assure l'aide à la jeunesse conformément à l'article 317 CCS6);
+d'autres organisations et assure l'aide à la jeunesse conformément à l'article 317 CCS4);
 b
 exerce la haute surveillance sur le placement d'enfants;
 c * est l’autorité délivrant les autorisations et assurant la surveillance dans le
@@ -379,13 +381,13 @@ g * accomplit les tâches relevant de la surveillance des autorités de protecti
 g1 * assure le controlling du respect, par les autorités de protection de l'enfant
 et de l'adulte, de la convention de prestations et peut notamment réaliser
 un audit à cet égard;
+g2 * soutient le Directoire des autorités de protection de l'enfant et de l'adulte,
+de même que son comité, en les conseillant;
+1)
 2)
 3)
 4)
-5)
-6)
 
-Anciennes lettres h à k
 Anciennes lettres h à k
 RSB 724.1
 Anciennes lettres h à k
@@ -395,9 +397,8 @@ RS 210
 
 8
 
-g2 * soutient le Directoire des autorités de protection de l'enfant et de l'adulte,
-de même que son comité, en les conseillant;
 h
+
 exerce la surveillance sur l'aide au recouvrement et l'avance de contributions d'entretien pour enfants;
 i
 transmet les requêtes relatives à la convention sur le recouvrement des
@@ -441,6 +442,7 @@ d'autres Directions;
 g
 s'occupe, dans son domaine d'activité, de la planification des tâches et
 des ressources, de leur exécution et des rapports y relatifs;
+h* …
 1)
 
 RSB 153.01
@@ -449,10 +451,8 @@ RSB 153.01
 
 152.221.131
 
-h*
 i*
 
-…
 représente le Conseil-exécutif ou la Direction dans les affaires qui sont du
 ressort de celle-ci devant les autorités de justice administrative et les tribunaux aux niveaux cantonal et fédéral;
 fournit une assistance juridique aux offices pour autant que cette activité
@@ -472,23 +472,23 @@ Office des assurances sociales (OAS) *
 L'Office des assurances sociales *
 a–c *
 …
-d
-met en œuvre le régime de l'assurance-maladie obligatoire selon l'article
-6 de la loi fédérale du 18 mars 1994 sur l'assurance-maladie (LAMal) [RS
-832.10] et la réduction des primes des caisses-maladie selon l'article 65
-LAMal;1)
+d * met en œuvre le régime de l'assurance-maladie obligatoire selon l'article
+6 de la loi fédérale du 18 mars 1994 sur l'assurance-maladie (LAMal) 1) et
+la réduction des primes des caisses-maladie selon l'article 65 LAMal; 2)
 e* …
 f
-prépare les affaires relevant des assurances sociales à l'intention de la Direction;2)
+prépare les affaires relevant des assurances sociales à l'intention de la Direction;3)
 g
-prépare la législation dans son domaine;3)
+prépare la législation dans son domaine;4)
 h
 s'occupe, dans son domaine d'activité, de la planification des tâches et
-des ressources, de leur exécution et des rapports y relatifs; 4)
+des ressources, de leur exécution et des rapports y relatifs; 5)
 i * exécute les tâches du canton dans les domaines de l'assurance-vieillesse
-et survivants (AVS), de l'assurance-invalidité (AI), des prestations complémentaires à l'AVS et à l'AI ainsi que des allocations familiales dans l'agri culture pour autant que la législation ne confie pas ces tâches à la Caisse
-de compensation du canton de Berne ou à l'Office AI du canton de Berne,
-et met à disposition les moyens destinés à indemniser la Caisse de compensation du canton de Berne pour les tâches qui lui sont déléguées; 5)
+et survivants (AVS), de l'assurance-invalidité (AI), des prestations complémentaires à l'AVS et à l'AI, des prestations transitoires pour les chômeurs
+âgés et des allocations familiales dans l'agriculture pour autant que la législation ne confie pas ces tâches à la Caisse de compensation du canton
+de Berne ou à l'Office AI du canton de Berne, et met à disposition les
+moyens destinés à indemniser la Caisse de compensation du canton de
+Berne pour les tâches qui lui sont déléguées;6)
 k * mène la procédure de compensation des charges entre les caisses de
 compensation pour allocations familiales.
 
@@ -497,7 +497,9 @@ compensation pour allocations familiales.
 3)
 4)
 5)
+6)
 
+RS 832.10
 Ancienne lettre c
 Anciennes lettres e à h
 Anciennes lettres e à h
@@ -598,9 +600,15 @@ d * sept chefs et cheffes d'office,
 e–g *
 …
 1a
-Elle compte quatre présidents ou présidentes des directoires de l’administration décentralisée. *
-2
+Elle compte *
+a*
 
+un président ou une présidente pour chacun des directoires des offices
+des poursuites et des faillites, des autorités de protection de l'enfant et de
+l'adulte et des préfectures,
+b * un directeur exécutif ou une directrice exécutive du bureau cantonal du
+registre foncier.
+2
 Le règlement de la Direction énumère les autres postes de cadre.
 
 6 Dispositions finales
@@ -613,21 +621,23 @@ Entrée en vigueur
 1
 La présente ordonnance entre en vigueur le 1er janvier 1996.
 
-Berne, 18 octobre 1995
-
 2)
 3)
 
 RS 291
 RS 210
 
+152.221.131
+Berne, 18 octobre 1995
+
+12
 Au nom du Conseil-exécutif,
 la présidente: Schaer
 le chancelier: Nuspliger
 
-152.221.131
+13
 
-12
+152.221.131
 
 Tableau des modifications par date de décision
 Décision
@@ -848,10 +858,10 @@ modifié
 12-97
 12-97
 
-13
+152.221.131
 Décision
 
-152.221.131
+14
 Elément
 
 Modification
@@ -1082,7 +1092,7 @@ introduit
 18-081
 19-062
 
-152.221.131
+15
 Décision
 23.10.2019
 23.10.2019
@@ -1129,7 +1139,7 @@ Décision
 23.10.2019
 23.10.2019
 
-14
+152.221.131
 Entrée en vigueur
 01.01.2020
 01.01.2020
@@ -1317,7 +1327,7 @@ introduit
 19-062
 19-062
 
-15
+152.221.131
 Décision
 23.10.2019
 23.10.2019
@@ -1348,8 +1358,17 @@ Décision
 23.10.2019
 23.10.2019
 23.10.2019
+24.03.2021
+24.03.2021
+24.03.2021
+24.03.2021
+24.03.2021
+24.03.2021
+24.03.2021
+24.03.2021
+24.03.2021
 
-152.221.131
+16
 Entrée en vigueur
 01.01.2020
 01.01.2020
@@ -1380,6 +1399,15 @@ Entrée en vigueur
 01.01.2020
 01.01.2020
 01.01.2020
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
 
 Elément
 
@@ -1416,6 +1444,15 @@ Art. 17 al. 1, d
 Art. 17 al. 1, g
 Art. 17 al. 1a
 Annexe 1
+Art. 16 al. 1, d
+Art. 16 al. 1, i
+Art. 3 al. 3, b
+Art. 10
+Art. 11
+Art. 17 al. 1a
+Art. 17 al. 1a, a
+Art. 17 al. 1a, b
+Annexe 1
 
 introduit
 introduit
@@ -1445,6 +1482,15 @@ modifié
 modifié
 abrogé
 modifié
+Contenu modifié
+modifié
+modifié
+modifié
+titre modifié
+abrogé
+modifié
+introduit
+introduit
 Contenu modifié
 
 19-062
@@ -1476,10 +1522,19 @@ Contenu modifié
 19-062
 19-062
 19-062
+21-027
+21-027
+21-028
+21-028
+21-028
+21-028
+21-028
+21-028
+21-028
+
+17
 
 152.221.131
-
-16
 
 Tableau des modifications par disposition
 Elément
@@ -1533,10 +1588,10 @@ Art. 3 al. 1, g
 Art. 3 al. 3
 Art. 3 al. 3
 Art. 3 al. 3, b
+Art. 3 al. 3, b
 Art. 3 al. 3, c
 Art. 3 al. 4
 Art. 3 al. 5
-Art. 4 al. 1
 
 première version
 modifié
@@ -1578,10 +1633,10 @@ modifié
 14.10.2009
 23.10.2019
 23.10.2019
+24.03.2021
 23.10.2019
 24.10.2012
 14.10.2009
-23.10.2019
 
 01.01.2020
 01.01.2020
@@ -1617,10 +1672,10 @@ modifié
 01.01.2010
 01.01.2020
 01.01.2020
+01.07.2021
 01.01.2020
 01.01.2013
 01.01.2010
-01.01.2020
 
 modifié
 modifié
@@ -1656,10 +1711,10 @@ introduit
 modifié
 modifié
 modifié
-abrogé
 modifié
 abrogé
 modifié
+abrogé
 
 19-062
 19-062
@@ -1695,19 +1750,20 @@ modifié
 09-119
 19-062
 19-062
+21-028
 19-062
 12-97
 09-119
-19-062
-
-17
 
 152.221.131
+
+18
 
 Elément
 
 Décision
 
+Art. 4 al. 1
 Art. 4 al. 1, b
 Art. 4 al. 1, c
 Art. 4 al. 2
@@ -1742,6 +1798,7 @@ Art. 9 al. 2, d
 Art. 9 al. 2, e
 Art. 9 al. 2, f
 Art. 10
+Art. 10
 Art. 10 al. 1
 Art. 10 al. 1
 Art. 10 al. 1, a
@@ -1750,9 +1807,8 @@ Art. 10 al. 1, c
 Art. 10 al. 1, d
 Art. 10 al. 2
 Art. 10 al. 3
-Art. 10 al. 4
-Art. 11
 
+23.10.2019
 23.10.2019
 26.10.2011
 23.10.2019
@@ -1787,6 +1843,7 @@ Art. 11
 23.10.2019
 23.10.2019
 23.10.2019
+24.03.2021
 08.11.2017
 23.10.2019
 23.10.2019
@@ -1795,10 +1852,9 @@ Art. 11
 23.10.2019
 23.10.2019
 23.10.2019
-23.10.2019
-19.02.2014
 
 Entrée en vigueur
+01.01.2020
 01.01.2020
 01.01.2012
 01.01.2020
@@ -1833,6 +1889,7 @@ Entrée en vigueur
 01.01.2020
 01.01.2020
 01.01.2020
+01.07.2021
 01.01.2018
 01.01.2020
 01.01.2020
@@ -1841,14 +1898,13 @@ Entrée en vigueur
 01.01.2020
 01.01.2020
 01.01.2020
-01.01.2020
-01.03.2014
 
 Modification
 
 Référence ROB
 
 modifié
+modifié
 introduit
 modifié
 modifié
@@ -1882,6 +1938,7 @@ modifié
 modifié
 introduit
 titre modifié
+titre modifié
 modifié
 modifié
 introduit
@@ -1890,9 +1947,8 @@ introduit
 introduit
 modifié
 introduit
-introduit
-modifié
 
+19-062
 19-062
 11-129
 19-062
@@ -1927,6 +1983,7 @@ modifié
 19-062
 19-062
 19-062
+21-028
 17-053
 19-062
 19-062
@@ -1935,17 +1992,18 @@ modifié
 19-062
 19-062
 19-062
-19-062
-14-28
+
+19
 
 152.221.131
-
-18
 
 Elément
 
 Décision
 
+Art. 10 al. 4
+Art. 11
+Art. 11
 Art. 11
 Art. 11 al. 1
 Art. 11 al. 1, a
@@ -1987,11 +2045,11 @@ Art. 14 al. 1, b
 Art. 14 al. 1, b
 Art. 14 al. 1, b1
 Art. 14 al. 1, b1
-Art. 14 al. 1, e
-Art. 14 al. 1, h
-Art. 14 al. 1, i
 
 23.10.2019
+19.02.2014
+23.10.2019
+24.03.2021
 23.10.2019
 08.11.2017
 23.10.2019
@@ -2032,12 +2090,12 @@ Art. 14 al. 1, i
 08.11.2017
 08.11.2017
 23.10.2019
-23.10.2019
-18.10.2000
-08.11.2017
 
 Entrée en vigueur
 01.01.2020
+01.03.2014
+01.01.2020
+01.07.2021
 01.01.2020
 01.01.2018
 01.01.2020
@@ -2078,60 +2136,60 @@ Entrée en vigueur
 01.01.2018
 01.01.2018
 01.01.2020
-01.01.2020
-01.01.2001
-01.01.2018
 
 Modification
 
 Référence ROB
 
-titre modifié
-modifié
-abrogé
-abrogé
-abrogé
-abrogé
-modifié
-abrogé
-abrogé
-modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
+introduit
 modifié
 titre modifié
-titre modifié
-modifié
-modifié
-modifié
-modifié
 abrogé
-modifié
-modifié
-introduit
-introduit
 modifié
 abrogé
 abrogé
 abrogé
-introduit
-introduit
+abrogé
+modifié
+abrogé
+abrogé
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 titre modifié
 titre modifié
 modifié
 modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+introduit
 introduit
 modifié
 abrogé
 abrogé
+abrogé
 introduit
+introduit
+modifié
+titre modifié
+titre modifié
+modifié
+modifié
+introduit
+modifié
 
 19-062
+14-28
+19-062
+21-028
 19-062
 17-053
 19-062
@@ -2172,18 +2230,18 @@ introduit
 17-053
 17-053
 19-062
-19-062
-00-90
-17-053
-
-19
 
 152.221.131
+
+20
 
 Elément
 
 Décision
 
+Art. 14 al. 1, e
+Art. 14 al. 1, h
+Art. 14 al. 1, i
 Art. 14 al. 1, i
 Art. 14 al. 1, k
 Art. 14 al. 1, k
@@ -2195,7 +2253,9 @@ Art. 16 al. 1
 Art. 16 al. 1, a
 Art. 16 al. 1, b
 Art. 16 al. 1, c
+Art. 16 al. 1, d
 Art. 16 al. 1, e
+Art. 16 al. 1, i
 Art. 16 al. 1, i
 Art. 16 al. 1, k
 Art. 16a
@@ -2209,9 +2269,15 @@ Art. 17 al. 1, f
 Art. 17 al. 1, g
 Art. 17 al. 1a
 Art. 17 al. 1a
+Art. 17 al. 1a
+Art. 17 al. 1a, a
+Art. 17 al. 1a, b
 Annexe 1
 Annexe 1
 
+23.10.2019
+18.10.2000
+08.11.2017
 23.10.2019
 08.11.2017
 23.10.2019
@@ -2223,8 +2289,10 @@ Annexe 1
 26.10.2011
 26.10.2011
 26.10.2011
+24.03.2021
 26.10.2011
 14.11.2018
+24.03.2021
 14.11.2018
 23.10.2019
 23.10.2019
@@ -2237,10 +2305,16 @@ Annexe 1
 23.10.2019
 08.11.2017
 23.10.2019
+24.03.2021
+24.03.2021
+24.03.2021
 26.10.2011
 08.11.2017
 
 Entrée en vigueur
+01.01.2020
+01.01.2001
+01.01.2018
 01.01.2020
 01.01.2018
 01.01.2020
@@ -2252,8 +2326,10 @@ Entrée en vigueur
 01.01.2012
 01.01.2012
 01.01.2012
+01.07.2021
 01.01.2012
 01.01.2019
+01.07.2021
 01.01.2019
 01.01.2020
 01.01.2020
@@ -2266,19 +2342,28 @@ Entrée en vigueur
 01.01.2020
 01.01.2018
 01.01.2020
+01.07.2021
+01.07.2021
+01.07.2021
 01.01.2012
 01.01.2018
 
 Annexe 1
+Annexe 1
 
 23.10.2019
+24.03.2021
 
 01.01.2020
+01.07.2021
 
 Modification
 
 Référence ROB
 
+abrogé
+abrogé
+introduit
 modifié
 introduit
 modifié
@@ -2290,7 +2375,9 @@ modifié
 abrogé
 abrogé
 abrogé
+modifié
 abrogé
+modifié
 modifié
 introduit
 introduit
@@ -2304,11 +2391,18 @@ abrogé
 abrogé
 introduit
 modifié
+modifié
+introduit
+introduit
 Contenu modifié
 Titre et contenu
 modifiés
 Contenu modifié
+Contenu modifié
 
+19-062
+00-90
+17-053
 19-062
 17-053
 19-062
@@ -2320,8 +2414,10 @@ Contenu modifié
 11-129
 11-129
 11-129
+21-027
 11-129
 18-081
+21-027
 18-081
 19-062
 19-062
@@ -2334,16 +2430,20 @@ Contenu modifié
 19-062
 17-053
 19-062
+21-028
+21-028
+21-028
 11-129
 17-053
 19-062
+21-028
 
 1
 
 152.221.131-A1
 
 Annexe 1 à l’article 3
-(état: 01.01.2020)
+(état: 01.07.2021)
 
 DIRECTION DE L INTERIEUR ET DE LA JUSTICE
 Organigramme
@@ -2357,7 +2457,6 @@ Secrétariat général (SG DIJ)
 
 Délégué ou déléguée aux affaires
 ecclésiastiques et religieuses (DAER)
-
 Office des services et des ressources
 (OSR)
 Office des affaires communales et de
@@ -2372,7 +2471,7 @@ Offices des poursuites et des faillites*
 Office de l information géographique
 (OIG)
 
-Bureaux du registre foncier*
+Bureau cantonal du registre foncier*
 
 Office du registre du commerce (ORC)
 
@@ -2384,7 +2483,6 @@ Autorités de protection de l enfant et de
 l adulte*
 
 subordonnés
-
 rattachés administrativement
 
 *
