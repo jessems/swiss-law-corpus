@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/389"
 title: "Ordonnance du 21 mai 2008 sur la géoinformation (OGéo)"
 short: "OGéo"
 lang: "fr"
-version: "2021-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20210301/fr/xml/fedlex-data-admin-ch-eli-cc-2008-389-20210301-fr-xml-1.xml"
+version: "2021-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20210701/fr/xml/fedlex-data-admin-ch-eli-cc-2008-389-20210701-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la géoinformation
 
 (OGéo)
 
-du 21 mai 2008 (Etat le 1<sup>er</sup> mars 2021)
+du 21 mai 2008 (Etat le 1<sup>er</sup> juillet 2021)
 
 Le Conseil fédéral suisse,
 
@@ -592,7 +592,7 @@ Annexe 1
 |---|---|---|---|---|---|---|---|
 | Convention pour la protection du patrimoine mondial culturel et naturel (UNESCO sites naturels) | RS *0.451.41* | OFEV |  |  | A | X | 1 |
 | Convention relative aux zones humides d’importance internationale, particulièrement comme habitats des oiseaux d’eau (Convention de Ramsar) | RS *0.451.45* | OFEV |  |  | A | X | 2 |
-| Convention des Alpes | RS 0.700.1 | ARE |  |  | A | X | 3 |
+| Convention des Alpes | RS *0.700.1* | ARE |  |  | A | X | 3 |
 | Cartes conformes au droit de la navigation aérienne (Cartes et plans aéronautiques) | RS *0.748.0* art. 37 RS *510.626.1* art. 10 | swisstopo [OFAC] |  |  | A |  | 4 |
 | Données aéronautiques | RS *0.748.0* art. 37, annexes 4, 11, 14 et 15 | OFAC |  |  | A |  | 5 |
 | Registre foncier: désignation de l’immeuble, descriptif de l’immeuble, propriétaire, forme de propriété, date d’acquisition | RS *210* art. 949*a*, al. 3, 970, al. 2 RS *211.432.1* art. 26, al. 1, let. a, 27 | Cantons [OFJ] |  |  | A |  | 7 |
@@ -678,7 +678,7 @@ Annexe 1
 | Lieux des accidents de la circulation routière | RS 741.57 | OFROU |  |  | B |  | 95 |
 | Zones réservées des installations ferroviaires | RS *742.101*art. 18*n* | OFT |  | X | A | X | 96 |
 | Alignements des installations ferroviaires | RS *742.101*art. 18*q* | OFT |  | X | A | X | 97 |
-| Réseau ferré et arrêts des transports publics | RS *510.625* art. 28 RS *742.120*[^30]*<br>*art. 4 RS *745.1* art. 13 al. 2 | OFT |  |  | A | X | 98 |
+| Réseau ferré et arrêts des transports publics | RS *510.625* art. 28 RS *742.120*[^30] *<br>*art. 4 RS *745.1* art. 13 al. 2 | OFT |  |  | A | X | 98 |
 | Installations à câbles à concession fédérale | RS *743.011* art. 10 | OFT |  |  | A | X | 99 |
 | Restrictions pour la navigation intérieure | RS *747.201* art. 3 | Cantons [OFT] |  |  | A | X | 100 |
 | Plan sectoriel des transports Partie infrastructure des voies navigables | RS *747.219.1* art. 5 RS *700.1* art. 14 ss | OFT [ARE] |  |  | A | X | 101 |
@@ -792,6 +792,10 @@ Annexe 1
 | Installations électriques d’une tension nominale supérieure à 36 kV | RS *734.0* art. 26*a* | Exploitants de réseaux [OFEN] |  |  | A | X | 219 |
 | Cartes d’inondation concernant les barrages sous surveillance de la Confédération | RS *721.101*art. 2, 3, al. 2, 10, 22, 24 RS *721.101.1* art. 25, al. 1, let. a | Exploitants de réseaux [OFEN] |  |  | B |  | 220 |
 | Installations de production d’électricité | RS *730.0*art. 56, al. 1, let. h RS *730.01* art. 69*a* | OFEN |  |  | A | X | 221 |
+| Installations de transport par conduites | RS *746.12* art. 45 | Exploitant d’installation [OFEN] |  |  | A | X | 222 |
+| Installations de transport par conduites: périmètres de protection | RS *746.12* art. 44 | Exploitant d’installation [OFEN] |  |  | A | X | 223 |
+| Emplacement et périmètres de protection des installations de transport par conduites – domaine des installations militaires | RS *746.12* art. 44, 45 | DDPS [OFEN] |  |  | B |  | 224 |
+| Emplacement et périmètres de protection des installations de transport par conduites – domaine des installations militaires protégées au sens de la loi fédérale concernant la protection des ouvrages militaires | RS *510.518*<br>art. 1 RS *746.12* <br>art. 44, 45 | DDPS [OFEN] |  |  | C |  | 225 |
 
 Annexe 2
 

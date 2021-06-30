@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/389"
 title: "Ordinanza del 21 maggio 2008 sulla geoinformazione (OGI)"
 short: "OGI"
 lang: "it"
-version: "2021-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20210301/it/xml/fedlex-data-admin-ch-eli-cc-2008-389-20210301-it-xml-1.xml"
+version: "2021-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20210701/it/xml/fedlex-data-admin-ch-eli-cc-2008-389-20210701-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla geoinformazione
 
 (OGI)
 
-del 21 maggio 2008 (Stato 1° marzo 2021) (Stato 1° marzo 2021)
+del 21 maggio 2008 (Stato 1° luglio 2021)
 
 Il Consiglio federale svizzero,
 
@@ -795,6 +795,10 @@ Allegato 1
 | Impianti elettrici con una tensione nominale superiore a 36 kV | RS *734.0* art. 26*a* | Gestori degli impianti<br>[UFE] |  |  | A | X | 219 |
 | Mappe di inondazione per impianti di accumulazione sottoposti a vigilanza federale | RS *721.101* <br>art. 2, 3 <br>cpv. 2, 10, 22, 24 RS *721.101.1* art. 25 cpv. 1 lett. a | Gestori degli impianti [UFE] |  |  | B |  | 220 |
 | Impianti di produzione dell’elettricità | RS *730.0*art. 56 cpv. 1 lett. h RS *730.01* art. 69*a* | UFE |  |  | A | X | 221 |
+| Impianti di trasporto in condotta | RS *746.12* art. 45 | Esercente [UFE] |  |  | A | X | 222 |
+| Impianti di trasporto in condotta: perimetri di protezione | RS *746.12* art. 44 | Esercente [UFE] |  |  | A | X | 223 |
+| Posizione e perimetri di protezione degli impianti di trasporto in condotta nel settore delle opere militari | RS *746.12* art. 44, 45 | DDPS [UFE] |  |  | B |  | 224 |
+| Posizione e perimetri di protezione degli impianti di trasporto in condotta nel settore delle opere militari protette ai sensi della legge federale concernente la protezione delle opere militari | RS *510.518*art. 1 RS *746.12* art. 44, 45 | DDPS [UFE] |  |  | C |  | 225 |
 
 Allegato 2
 
