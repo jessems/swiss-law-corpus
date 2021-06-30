@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "866"
 title: "Gesetz über die Verbilligung von Prämien der Krankenversicherung"
 lang: "de"
-version: "2020-07-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/866/versions/3592/show_as_json"
+version: "2021-07-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/866/versions/3757/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11023"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Verbilligung von Prämien der Krankenversicherung
 
 (Prämienverbilligungsgesetz)
 
-vom 24.01.1995 (Stand 01.07.2020)
+vom 24.01.1995 (Stand 01.07.2021)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -81,7 +81,7 @@ beschliesst:
 
 <sup>2</sup> Personen, die gemeinsam besteuert werden, haben einen Gesamtanspruch auf Prämienverbilligung, der bei getrennter Auszahlung nach Anzahl der berechtigten Personen aufgeteilt wird. Eine Teilzahlung darf in keinem Fall die anrechenbare Prämie der berechtigten Person übersteigen.
 
-<sup>3</sup> Massgebend sind die persönlichen und familiären Verhältnisse am 1. Januar des Jahres, für welches Prämienverbilligung beansprucht wird. Für Personen, die aus dem Ausland zuziehen, sind die persönlichen und familiären Verhältnisse im Zeitpunkt des Zuzuges massgebend. Vorbehalten bleibt § 8a. \*
+<sup>3</sup> Massgebend sind die persönlichen und familiären Verhältnisse am 1. November des Jahres vor dem Jahr, für das Prämienverbilligung beansprucht wird. Für Personen, die aus dem Ausland zuziehen, sind die persönlichen und familiären Verhältnisse im Zeitpunkt des Zuzuges massgebend. Vorbehalten bleibt § 8a. \*
 
 ###### § 6 \* Anrechenbare Prämien
 
@@ -122,7 +122,7 @@ Davon abzuziehen sind die krankheits-, unfall- und behinderungsbedingten Kosten 
 
 <sup>1</sup> Der Anspruch von Personen, die an der Quelle besteuert werden, wird aufgrund von 75 Prozent des der Quellensteuer zugrundeliegenden Einkommens berechnet.
 
-<sup>2</sup> Personen, die Ergänzungsleistungen zur AHV/IV beziehen, haben Anspruch auf Verbilligung der vollen Durchschnittsprämie gemäss dem Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung vom 6. Oktober 2006[^6], sofern die Voraussetzungen von § 5 Absätze 1 und 3 erfüllt sind. Für das Verfahren gelten sinngemäss die Bestimmungen über die Ergänzungsleistungen. Die §§ 12, 13 Absatz 1, 14, 15 und 17 Absatz 1 finden keine Anwendung. \*
+<sup>2</sup> Personen, die Ergänzungsleistungen zur AHV/IV beziehen, haben Anspruch auf Verbilligung der Prämien gemäss dem Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG) vom 6. Oktober 2006[^6]. Für das Verfahren gelten sinngemäss die Bestimmungen über die Ergänzungsleistungen. Die §§ 12, 13 Absatz 1, 14, 15 und 17 Absatz 1 finden keine Anwendung. \*
 
 <sup>3</sup> Personen, die wirtschaftliche Sozialhilfe gemäss den §§ 27 Absatz 1, 53 Absatz 1 oder 54 Absatz 1 des Sozialhilfegesetzes vom 16. März 2015[^7] beziehen und deren Anspruch auf Prämienverbilligung von Bundesrechts wegen nicht sistiert ist, haben vorbehältlich § 7 Absatz 7 Anspruch auf Verbilligung der vollen Richtprämie. Der Anspruch besteht auch rückwirkend für die Zeit, für die die versicherte Person gestützt auf Artikel 64a Absatz 2 KVG betrieben wurde. Die §§ 12, 13 Absatz 1, 14 und 15 finden keine Anwendung. Diese Regelung gilt nicht für hilfebedürftige vorläufig aufgenommene Personen und für hilfebedürftige vorläufig aufgenommene Flüchtlinge, soweit die Kosten für die wirtschaftliche Sozialhilfe vom Bund übernommen werden. \*
 
@@ -130,13 +130,13 @@ Davon abzuziehen sind die krankheits-, unfall- und behinderungsbedingten Kosten 
 
 ###### § 8a \* Änderung der Verhältnisse
 
-<sup>1</sup> Haben sich die persönlichen, die familiären oder die wirtschaftlichen Verhältnisse seit dem 1. Januar des Jahres, für das Prämienverbilligung beansprucht wird, wesentlich geändert, wird die Prämienverbilligung auf begründetes Gesuch oder allenfalls von Amtes wegen angepasst.
+<sup>1</sup> Haben sich die persönlichen, die familiären oder die wirtschaftlichen Verhältnisse seit dem 1. November des Jahres vor dem Jahr, für das Prämienverbilligung beansprucht wird, wesentlich geändert, wird die Prämienverbilligung auf begründetes Gesuch oder allenfalls von Amtes wegen angepasst. \*
 
 <sup>2</sup> Das Gesuch um Erhöhung der Prämienverbilligung ist spätestens am letzten Tag des Jahres einzureichen, für das eine Änderung der Verhältnisse geltend gemacht wird. Wird die Frist nicht eingehalten, wird die Änderung erst ab dem Jahr berücksichtigt, in dem das Gesuch eingereicht wurde. \*
 
 ###### § 9 Kontrolle der obligatorischen Krankenversicherung
 
-<sup>1</sup> Die Organe der Prämienverbilligung kontrollieren in Zusammenarbeit mit den Einwohnerkontrollen die Erfassung der nach Bundesrecht obligatorisch zu versichernden Personen.
+<sup>1</sup> Die Organe der Prämienverbilligung kontrollieren in Zusammenarbeit mit den Einwohnerkontrollen die Erfassung der nach Bundesrecht obligatorisch zu versichernden Personen. Die zuständige Dienststelle meldet dem Sozialversicherungszentrum, wenn sie einem Ausländer oder einer Ausländerin eine Grenzgängerbewilligung erteilt hat. \*
 
 <sup>2</sup> Das Sozialversicherungszentrum kann mit Krankenversicherern besondere Vereinbarungen treffen, um eine einfache Kontrolle zu gewährleisten. \*
 
@@ -183,7 +183,10 @@ Davon abzuziehen sind die krankheits-, unfall- und behinderungsbedingten Kosten 
 <sup>3</sup> Die Krankenversicherer haben dem Sozialversicherungszentrum folgende Daten mitzuteilen: \*
 
 - a. die bundesrechtlich vorgeschriebenen Daten,
-- b. die Prämien der Krankenpflege-Grundversicherung, die für versicherte Personen mit Wohnsitz im Kanton geschuldet sind.
+- b. \* die Prämien der Krankenpflege-Grundversicherung, die für versicherte Personen mit Wohnsitz im Kanton geschuldet sind,
+- c. \* den Beginn und das Ende des Versicherungsverhältnisses.
+
+<sup>3<sup>bis</sup></sup> Die Krankenversicherer teilen dem Sozialversicherungszentrum die Daten nach Absatz 3 auf Anfrage im Einzelfall mit. Zum Abgleich der Datenbestände übermitteln sie dem Sozialversicherungszentrum auf Anfrage auch den gesamten Versichertenbestand. \*
 
 <sup>4</sup> Alle Personen, die mit der Durchführung dieses Gesetzes betraut sind, haben über ihre Wahrnehmungen Verschwiegenheit zu bewahren. Artikel 33 des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts ist anwendbar. \*
 
@@ -215,9 +218,9 @@ Davon abzuziehen sind die krankheits-, unfall- und behinderungsbedingten Kosten 
 
 ###### § 20 \* Auszahlung und Verzinsung
 
-<sup>1</sup> Ist gegen die Verfügung gemäss § 17 Absatz 1 keine Einsprache erhoben worden oder ist eine Verfügung in Rechtskraft erwachsen, veranlasst das Sozialversicherungszentrum die Auszahlung der Prämienverbilligung an den jeweiligen Krankenversicherer. \*
+<sup>1</sup> Die Auszahlung der Prämienverbilligung erfolgt bargeldlos an den jeweiligen Krankenversicherer. Der Regierungsrat kann die Auszahlung geringfügiger Beiträge ausschliessen. \*
 
-<sup>2</sup> Die Auszahlung erfolgt bargeldlos. Der Regierungsrat kann die Auszahlung geringfügiger Beträge ausschliessen.
+<sup>2</sup> … \*
 
 <sup>3</sup> Auf Leistungen, die nach diesem Gesetz ausgerichtet werden, sind weder Vergütungs- noch Verzugszinsen geschuldet.
 
@@ -276,6 +279,12 @@ Davon abzuziehen sind die krankheits-, unfall- und behinderungsbedingten Kosten 
 
 <sup>2</sup> Die Beiträge des Kantons und der Gemeinden gemäss § 10 Absatz 1<sup>bis</sup> für das Jahr 2021 haben mindestens den Beiträgen für das Jahr 2020 zu entsprechen.
 
+###### § 25c \* Übergangsbestimmung zur Änderung vom 25. Januar 2021
+
+<sup>1</sup> Für den Anspruch auf Prämienverbilligung für das Jahr 2021 sind die persönlichen und familiären Verhältnisse am 1. Januar 2021 massgebend.
+
+<sup>2</sup> Die Prämienverbilligung für das Jahr 2021 wird auf begründetes Gesuch oder allenfalls von Amtes wegen angepasst, wenn sich die persönlichen, die familiären oder die wirtschaftlichen Verhältnisse seit dem 1. Januar 2021 wesentlich geändert haben.
+
 ###### § 26 Inkrafttreten
 
 <sup>1</sup> Das Gesetz tritt unter Vorbehalt der Genehmigung des Bundes am 1. April 1995 in Kraft[^13]. Es unterliegt dem fakultativen Referendum[^14].
@@ -301,6 +310,7 @@ K 1995 217 | G 1995 72
 | § 4 Abs. 2, c. | 28.01.2013 | 01.07.2013 | aufgehoben | G 2013 149 |
 | § 4 Abs. 3 | 10.09.2018 | 01.01.2019 | aufgehoben | G 2018-066 |
 | § 5 Abs. 3 | 28.01.2013 | 01.07.2013 | geändert | G 2013 149 |
+| § 5 Abs. 3 | 21.10.2019 | 01.07.2021 | geändert | G 2020-007 |
 | § 6 | 28.01.2013 | 01.07.2013 | geändert | G 2013 149 |
 | § 6 Abs. 1 | 21.10.2019 | 01.07.2020 | geändert | G 2020-007 |
 | § 7 | 28.01.2013 | 01.07.2013 | geändert | G 2013 149 |
@@ -313,10 +323,13 @@ K 1995 217 | G 1995 72
 | § 7 Abs. 2<sup>ter</sup> | 21.10.2019 | 01.07.2020 | eingefügt | G 2020-007 |
 | § 7 Abs. 3 | 21.10.2019 | 01.07.2020 | geändert | G 2020-007 |
 | § 8 Abs. 2 | 28.01.2013 | 01.07.2013 | geändert | G 2013 149 |
+| § 8 Abs. 2 | 21.10.2019 | 01.07.2021 | geändert | G 2020-007 |
 | § 8 Abs. 3 | 28.01.2013 | 01.07.2013 | geändert | G 2013 149 |
 | § 8 Abs. 3 | 16.03.2015 | 01.01.2016 | geändert | G 2015 253 |
 | § 8a | 19.06.2006 | 01.01.2007 | eingefügt | G 2006 201 |
+| § 8a Abs. 1 | 21.10.2019 | 01.07.2021 | geändert | G 2020-007 |
 | § 8a Abs. 2 | 28.01.2013 | 01.07.2013 | eingefügt | G 2013 149 |
+| § 9 Abs. 1 | 21.10.2019 | 01.07.2021 | geändert | G 2020-007 |
 | § 9 Abs. 2 | 10.09.2018 | 01.01.2019 | geändert | G 2018-066 |
 | § 10 Abs. 1 | 10.09.2007 | 01.01.2008 | geändert | G 2007 342 |
 | § 10 Abs. 1 | 18.02.2019 | 01.01.2020 | geändert | G 2019-017 |
@@ -331,6 +344,9 @@ K 1995 217 | G 1995 72
 | § 12 Abs. 1 | 10.09.2018 | 01.01.2019 | geändert | G 2018-066 |
 | § 13 Abs. 3 | 28.01.2013 | 01.07.2013 | geändert | G 2013 149 |
 | § 13 Abs. 3 | 10.09.2018 | 01.01.2019 | geändert | G 2018-066 |
+| § 13 Abs. 3, b. | 21.10.2019 | 01.07.2021 | geändert | G 2020-007 |
+| § 13 Abs. 3, c. | 21.10.2019 | 01.07.2021 | eingefügt | G 2020-007 |
+| § 13 Abs. 3<sup>bis</sup> | 21.10.2019 | 01.07.2021 | eingefügt | G 2020-007 |
 | § 13 Abs. 4 | 28.01.2013 | 01.07.2013 | eingefügt | G 2013 149 |
 | § 14 | 28.01.2013 | 01.07.2013 | geändert | G 2013 149 |
 | § 14 Abs. 1 | 10.09.2018 | 01.01.2019 | geändert | G 2018-066 |
@@ -347,6 +363,8 @@ K 1995 217 | G 1995 72
 | § 19 | 28.01.2013 | 01.07.2013 | aufgehoben | G 2013 149 |
 | § 20 | 28.01.2013 | 01.07.2013 | geändert | G 2013 149 |
 | § 20 Abs. 1 | 10.09.2018 | 01.01.2019 | geändert | G 2018-066 |
+| § 20 Abs. 1 | 21.10.2019 | 01.07.2021 | geändert | G 2020-007 |
+| § 20 Abs. 2 | 21.10.2019 | 01.07.2021 | aufgehoben | G 2020-007 |
 | § 20 Abs. 4 | 10.09.2018 | 01.01.2019 | geändert | G 2018-066 |
 | § 20 Abs. 5 | 10.09.2018 | 01.01.2019 | geändert | G 2018-066 |
 | § 21 Abs. 1 | 28.01.2013 | 01.07.2013 | geändert | G 2013 149 |
@@ -357,6 +375,7 @@ K 1995 217 | G 1995 72
 | § 23 Abs. 2 | 11.09.2006 | 01.01.2007 | geändert | G 2006 277 |
 | § 25a | 28.01.2013 | 01.07.2013 | eingefügt | G 2013 149 |
 | § 25b | 21.10.2019 | 01.07.2020 | eingefügt | G 2020-007 |
+| § 25c | 21.10.2019 | 01.07.2021 | eingefügt | G 2020-007 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -421,6 +440,7 @@ K 1995 217 | G 1995 72
 | 10.09.2018 | 01.01.2019 | § 21 Abs. 1 | geändert | G 2018-066 |
 | 10.09.2018 | 01.01.2019 | § 21 Abs. 2 | geändert | G 2018-066 |
 | 18.02.2019 | 01.01.2020 | § 10 Abs. 1 | geändert | G 2019-017 |
+| 21.10.2019 | 01.07.2021 | § 5 Abs. 3 | geändert | G 2020-007 |
 | 21.10.2019 | 01.07.2020 | § 6 Abs. 1 | geändert | G 2020-007 |
 | 21.10.2019 | 01.07.2020 | § 7 Abs. 1 | geändert | G 2020-007 |
 | 21.10.2019 | 01.07.2020 | § 7 Abs. 1<sup>bis</sup> | eingefügt | G 2020-007 |
@@ -430,9 +450,18 @@ K 1995 217 | G 1995 72
 | 21.10.2019 | 01.07.2020 | § 7 Abs. 2, e. | geändert | G 2020-007 |
 | 21.10.2019 | 01.07.2020 | § 7 Abs. 2<sup>ter</sup> | eingefügt | G 2020-007 |
 | 21.10.2019 | 01.07.2020 | § 7 Abs. 3 | geändert | G 2020-007 |
+| 21.10.2019 | 01.07.2021 | § 8 Abs. 2 | geändert | G 2020-007 |
+| 21.10.2019 | 01.07.2021 | § 8a Abs. 1 | geändert | G 2020-007 |
+| 21.10.2019 | 01.07.2021 | § 9 Abs. 1 | geändert | G 2020-007 |
 | 21.10.2019 | 01.07.2020 | § 10 Abs. 1<sup>bis</sup> | eingefügt | G 2020-007 |
 | 21.10.2019 | 01.07.2020 | § 10 Abs. 3<sup>bis</sup> | eingefügt | G 2020-007 |
+| 21.10.2019 | 01.07.2021 | § 13 Abs. 3, b. | geändert | G 2020-007 |
+| 21.10.2019 | 01.07.2021 | § 13 Abs. 3, c. | eingefügt | G 2020-007 |
+| 21.10.2019 | 01.07.2021 | § 13 Abs. 3<sup>bis</sup> | eingefügt | G 2020-007 |
+| 21.10.2019 | 01.07.2021 | § 20 Abs. 1 | geändert | G 2020-007 |
+| 21.10.2019 | 01.07.2021 | § 20 Abs. 2 | aufgehoben | G 2020-007 |
 | 21.10.2019 | 01.07.2020 | § 25b | eingefügt | G 2020-007 |
+| 21.10.2019 | 01.07.2021 | § 25c | eingefügt | G 2020-007 |
 
 [^1]: GR 1994 1201
 [^2]: SRL Nr. 880
