@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "866.1.11"
 title: "Reglement über die Beschäftigung und den Arbeitsmarkt"
 lang: "de"
-version: "2020-11-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/866.1.11/versions/6604/show_as_json"
+version: "2021-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/866.1.11/versions/6881/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5067"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über die Beschäftigung und den Arbeitsmarkt
 
 (BAMR)
 
-vom 02.07.2012 (Fassung in Kraft getreten am 01.11.2020)
+vom 02.07.2012 (Fassung in Kraft getreten am 01.07.2021)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -133,13 +133,7 @@ beschliesst:
 
 <sup>4</sup> Gemäss Bundesrecht gibt das Amt den stellensuchenden Personen die Informationen zur Arbeitslosenversicherung. Es lädt die stellensuchende Person spätestens fünfzehn Tage nach ihrer Anmeldung zu einem Beratungsgespräch ein.
 
-###### Art. 13 Anmeldung der Stellensuchenden (Art. 32 BAMG) durch die Gemeinden
-
-<sup>1</sup> Gemeinden mit einer Bevölkerung von mehr als 5000 Einwohnerinnen und Einwohnern und die Bezirkshauptorte des Kantons können die Befugnis für die Anmeldung der stellensuchenden Personen behalten. Sie setzen das Amt darüber in Kenntnis.
-
-<sup>2</sup> Das Gemeindearbeitsamt füllt gemeinsam mit der stellensuchenden Person die Formulare aus, die benötigt werden, um sich arbeitslos zu melden. Es ist zuständig für die Überprüfung des Wohnsitzes und meldet dem zuständigen RAV alle Änderungen.
-
-<sup>3</sup> Für alle weiteren Informationen zur Arbeitslosensituation der stellensuchenden Person übergibt das Gemeindearbeitsamt ihr die Adresse des zuständigen RAV und die Adressen der Arbeitslosenkassen im Kanton.
+###### Art. 13 …
 
 ###### Art. 14 Abmeldeverfahren (Art. 32 BAMG)
 
@@ -674,6 +668,7 @@ beschliesst:
 | 22.09.2020 | Art. 32a | eingefügt | 01.11.2020 | 2020_115 |
 | 22.09.2020 | Art. 38 Abs. 2 | geändert | 01.11.2020 | 2020_115 |
 | 22.09.2020 | Abschnitt A1 | geändert | 01.11.2020 | 2020_115 |
+| 28.06.2021 | Art. 13 | aufgehoben | 01.07.2021 | 2021_085 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -692,6 +687,7 @@ beschliesst:
 | Art. 12 | Titel geändert | 22.09.2020 | 01.11.2020 | 2020_115 |
 | Art. 12 Abs. 1 | geändert | 22.09.2020 | 01.11.2020 | 2020_115 |
 | Art. 12 Abs. 4 | geändert | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 13 | aufgehoben | 28.06.2021 | 01.07.2021 | 2021_085 |
 | Art. 13 Abs. 2 | geändert | 22.09.2020 | 01.11.2020 | 2020_115 |
 | Art. 13 Abs. 3 | geändert | 22.09.2020 | 01.11.2020 | 2020_115 |
 | Art. 14 Abs. 1 | geändert | 22.09.2020 | 01.11.2020 | 2020_115 |
