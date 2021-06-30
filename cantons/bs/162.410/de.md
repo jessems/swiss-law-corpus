@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "162.410"
 title: "Verordnung betreffend Ferien und Urlaub der Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/162.410/versions/5087/show_as_json"
+version: "2021-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/162.410/versions/5290/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4337"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung betreffend Ferien und Urlaub der Mitarbeiterinnen und Mitarbeiter des
 
 (Ferien- und Urlaubsverordnung, FUV)
 
-Vom 6. Juli 2004 (Stand 1. Januar 2021)
+Vom 6. Juli 2004 (Stand 1. Juli 2021)
 
 Der Regierungsrat des Kantons Basel-Stadt
 
@@ -173,6 +173,18 @@ beschliesst:
 
 <sup>3</sup> In begründeten Fällen kann die Anstellungsbehörde ausnahmsweise von der Mitarbeiterin bzw. dem Mitarbeiter einen Nachweis für den Urlaubsgrund verlangen. \*
 
+###### § 18<sup>bis</sup> \* Bezahlter Urlaub für die Betreuung eines wegen Krankheit oder Unfall gesundheitlich schwer beeinträchtigten Kindes
+
+<sup>1</sup> Den Mitarbeitenden wird für die Betreuung ihres wegen Krankheit oder Unfall gesundheitlich schwer beeinträchtigten minderjährigen Kindes bezahlter Urlaub gewährt, soweit sie für diese Periode Anspruch auf eine Betreuungsentschädigung gemäss Art. 16n-16s des Erwerbsersatzgesetzes haben.
+
+<sup>2</sup> Der Betreuungsurlaub dauert höchstens 14 Wochen und ist innerhalb einer Rahmenfrist von 18 Monaten zu beziehen. Die Rahmenfrist beginnt mit dem Tag, für den das erste Taggeld bezogen wird.
+
+<sup>3</sup> Stehen beide Eltern in einem Arbeitsverhältnis, so hat jeder Elternteil Anspruch auf einen Betreuungsurlaub von sieben Wochen. Die Eltern können eine davon abweichende Aufteilung des Urlaubs vereinbaren.
+
+<sup>4</sup> Der Urlaub kann am Stück oder tageweise bezogen werden.
+
+<sup>5</sup> Die oder der Vorgesetzte ist über die Modalitäten des Urlaubsbezugs sowie über Änderungen unverzüglich zu informieren.
+
 ###### § 18a \* Adoptionsurlaub
 
 <sup>1</sup> Bei Aufnahme eines Kindes im Hinblick auf eine spätere Adoption haben Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt Anspruch auf bezahlten Urlaub im Umfang von acht Wochen, sofern das Adoptivkind bisher nicht im selben Haushalt lebte und nicht älter ist als 5 Jahre.
@@ -264,6 +276,7 @@ KB 10.07.2004
 | 22.12.2015 | 01.01.2016 | § 20 Abs. 5 | geändert | KB 30.12.2015 |
 | 15.12.2020 | 01.01.2021 | Erlasstitel | geändert | KB 19.12.2020 |
 | 15.12.2020 | 01.01.2021 | § 18 Abs. 1, lit. 4. | geändert | KB 19.12.2020 |
+| 22.06.2021 | 01.07.2021 | § 18<sup>bis</sup> | eingefügt | KB 26.06.2021 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -282,6 +295,7 @@ KB 10.07.2004
 | § 18 Abs. 1, lit. 5. | 05.07.2011 | 10.07.2011 | geändert | - |
 | § 18 Abs. 2 | 11.07.2006 | 10.12.2006 | geändert | - |
 | § 18 Abs. 3 | 05.07.2011 | 10.07.2011 | eingefügt | - |
+| § 18<sup>bis</sup> | 22.06.2021 | 01.07.2021 | eingefügt | KB 26.06.2021 |
 | § 18a | 02.06.2009 | 07.06.2009 | eingefügt | - |
 | § 20 Abs. 4 | 02.09.2008 | 01.01.2008 | eingefügt | - |
 | § 20 Abs. 4 | 22.12.2015 | 01.01.2016 | geändert | KB 30.12.2015 |
