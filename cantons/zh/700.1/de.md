@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "700.1"
 title: "Planungs- und Baugesetz"
 lang: "de"
-version: "2019-11-01"
-source: "https://www.lexfind.ch/tolv/130519/de"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/207308/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23183"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ kommunalen Erlasse.
 3 Als ausführende Verfügungen gelten alle andern Gesetzesanwendungen.
 4 . . .58
 
-1. 1. 20 - 107
+1. 7. 21 - 113
 
 1
 
@@ -134,7 +134,7 @@ lagen und die Ziele der räumlichen Entwicklung ihres Gebietes und
 behandeln die Vorlagen zu den regionalen Richtplänen aufgrund von
 Initiativen, von Anträgen ihres Vorstandes oder von Aufträgen der
 zuständigen Direktion33.
-1. 1. 20 - 107
+1. 7. 21 - 113
 
 3
 
@@ -221,7 +221,7 @@ b. Verkehrsplan,
 c. Versorgungsplan,
 d. Plan der öffentlichen Bauten und Anlagen.
 
-1. 1. 20 - 107
+1. 7. 21 - 113
 
 5
 
@@ -315,7 +315,7 @@ e. das Gesundheitswesen,
 f. die Erholung und den Sport.
 §§ 27−29.25
 
-1. 1. 20 - 107
+1. 7. 21 - 113
 
 7
 
@@ -396,7 +396,7 @@ Staat heimzuschlagen.
 2 Beiden Parteien steht dabei das Ausdehnungsrecht nach dem
 Gesetz betreffend die Abtretung von Privatrechten8 zu.
 
-1. 1. 20 - 107
+1. 7. 21 - 113
 
 9
 
@@ -478,7 +478,7 @@ nicht von Waldareal erfasste Gemeindebann rechtsverbindlich in Bauzonen, Erholun
 3 Ferner können ergänzende Landwirtschaftszonen, namentlich im
 Siedlungsgebiet, festgesetzt werden.26
 
-1. 1. 20 - 107
+1. 7. 21 - 113
 
 11
 
@@ -570,7 +570,7 @@ orientieren sich an den Investitionskosten, den laufenden Kosten, den
 Rückstellungen für Erneuerung, den Abschreibungen und einer angemessenen Rendite. Die Mietzinse sind dauerhaft zu sichern. Der Regierungsrat regelt die Einzelheiten in der Verordnung.
 3 Die Gemeinden erlassen Bestimmungen zur angemessenen Belegung der Wohnräume.
 
-1. 1. 20 - 107
+1. 7. 21 - 113
 
 13
 
@@ -656,7 +656,7 @@ auszuscheiden, die für die Erholung der Bevölkerung nötig sind.
 die ein Natur- und Heimatschutzobjekt bewahren oder der Trennung
 und Gliederung der Bauzonen dienen.
 
-1. 1. 20 - 107
+1. 7. 21 - 113
 
 15
 
@@ -736,7 +736,7 @@ a. Beziehung zum Ortsbild sowie zur baulichen und landschaftlichen
 Umgebung,
 b. kubische Gliederung und architektonischer Ausdruck der Gebäude,
 
-1. 1. 20 - 107
+1. 7. 21 - 113
 
 17
 
@@ -825,7 +825,7 @@ Grundlage nur erteilt werden, wenn die entsprechende Überbauung
 des ganzen Gebiets oder näher zu umschreibender Teilgebiete rechtlich gesichert ist.
 3 Wird auf die eingeräumte Überbauungsmöglichkeit verzichtet,
 finden die Vorschriften der allgemeinen Bau- und Zonenordnung Anwendung.
-1. 1. 20 - 107
+1. 7. 21 - 113
 
 19
 
@@ -909,7 +909,7 @@ anderer Planungsträger voraus, sind diese rechtzeitig anzuhören.
 unter den gleichen Voraussetzungen kann er diese Pflicht räumlich
 oder sachlich beschränken.
 
-1. 1. 20 - 107
+1. 7. 21 - 113
 
 21
 
@@ -999,7 +999,7 @@ tungen und Industriegeleise beziehen sich auf die projizierte Fassadenlinie.
 2 Vorspringende Gebäudeteile müssen entschädigungslos beseitigt
 werden, sobald die Ausführung des Werks oder der Anlage, wofür die
 Baulinie festgesetzt worden ist, dies erfordert.
-1. 1. 20 - 107
+1. 7. 21 - 113
 
 23
 
@@ -1088,7 +1088,7 @@ Ausbau nicht mehr vorsieht.
 E. Ski- und Schlittellinien
 § 111. 1 Die Ski- und Schlittellinien dienen der Sicherung von Ski- Zweck
 und Schlittelabfahrten.
-1. 1. 20 - 107
+1. 7. 21 - 113
 
 25
 
@@ -1181,7 +1181,7 @@ Eintritt seiner Rechtskraft nicht der entsprechende Richtplan ergänzt
 und ein Werkplan festgesetzt oder das Enteignungsverfahren eingeleitet wird.
 2 . . .25
 
-1. 1. 20 - 107
+1. 7. 21 - 113
 
 27
 
@@ -1271,7 +1271,7 @@ aufgestellt.
 2 Für die Durchführung der Quartierplanverfahren kann der Gemeindevorstand57 eine Quartierplankommission bestellen, der auch ausserhalb der Gemeinde wohnhafte Sachverständige angehören können.
 §§ 131−136.25
 
-1. 1. 20 - 107
+1. 7. 21 - 113
 
 29
 
@@ -1359,7 +1359,7 @@ Gemeinwesen
 dem entsprechenden Werkträger zugeteilt.
 I. Verkehrsund Versorgungsflächen
 
-1. 1. 20 - 107
+1. 7. 21 - 113
 
 31
 
@@ -1442,7 +1442,7 @@ gereicht werden.
 Vorprüfung
 3 Die Vorprüfung erfolgt innert zwei Monaten.
 
-1. 1. 20 - 107
+1. 7. 21 - 113
 
 33
 
@@ -1537,7 +1537,7 @@ Vorschriften und keine öffentlichen Interessen verletzt werden.
 für die Planausarbeitung gebunden. Der von ihnen aufgestellte Quartierplan bedarf der Zustimmung aller Grundeigentümer des Beizugsgebiets. Werden damit beschränkte dingliche Rechte Dritter geändert,
 ist auch deren Zustimmung nötig.
 4 Auf Begehren eines Beteiligten oder nach Ablauf einer angesetzten Frist führt der Gemeindevorstand57 das Verfahren unter Berücksichtigung der Vorarbeiten fort.
-1. 1. 20 - 107
+1. 7. 21 - 113
 
 35
 
@@ -1630,7 +1630,7 @@ Baukosten von den Gesuchstellern vorgeschossen worden sind. Die
 Eigentümer überbauter Grundstücke sind für die entsprechende Fläche
 zur sofortigen Beteiligung an den Kosten verpflichtet.
 
-1. 1. 20 - 107
+1. 7. 21 - 113
 
 37
 
@@ -1718,7 +1718,7 @@ oder angemessene Abschlagszahlungen verlangen.
 3 Die Schlussabrechnung ist schriftlich mitzuteilen.
 4 Schuldner ist der jeweilige Eigentümer des Grundstücks.
 
-1. 1. 20 - 107
+1. 7. 21 - 113
 
 39
 
@@ -1809,7 +1809,7 @@ gelten die Bestimmungen über den Gestaltungsplan und über den amtlichen Quarti
 oder durch den Gemeindevorstand57 von Amtes wegen eingeleitet.
 § 191. 1 Die Gesamterneuerung bezweckt eine Neuüberbauung C. Gegenstand
 des erfassten Gebiets; sie kann nur angeordnet werden, wenn eine Teilerneuerung keine günstige Gesamtwirkung erwarten lässt.
-1. 1. 20 - 107
+1. 7. 21 - 113
 
 41
 
@@ -1899,7 +1899,7 @@ werden, an der der Heimschlagende beteiligt ist.
 auf eine Auseinandersetzung über die Heimschlagsentschädigung in
 die Rechtsstellung des Heimschlagenden ein.
 
-1. 1. 20 - 107
+1. 7. 21 - 113
 
 43
 
@@ -1984,7 +1984,7 @@ wird.
 fahren und mit gleichen Rechtswirkungen auch ohne Inventarisierung Inventar
 angeordnet werden.
 
-1. 1. 20 - 107
+1. 7. 21 - 113
 
 45
 
@@ -2066,7 +2066,7 @@ Natur- und Heimatschutzes im Rahmen des Budgets.
 3 In besonderen Fällen kann der Regierungsrat Gemeinden zusätzlich Subventionen bis zu 30% der beitragsberechtigten Ausgaben
 gewähren.
 
-1. 1. 20 - 107
+1. 7. 21 - 113
 
 47
 
@@ -2156,7 +2156,7 @@ tungen und Betriebsflächen darf nicht in einer nach den Umständen
 übermässigen Weise auf die Umwelt eingewirkt werden.
 3 Schärfere oder mildere planungsrechtliche Vorschriften, insbesondere für industrielle und gewerbliche Betriebe, bleiben vorbehalten.
 
-1. 1. 20 - 107
+1. 7. 21 - 113
 
 49
 
@@ -2238,33 +2238,59 @@ rechtzeitig schriftlich mitzuteilen.
 3 Das Gemeinwesen hat auf seine Kosten Anpassungen oder Verlegungen vorzunehmen, wenn Änderungen am Grundstück oder an
 Bauten und Anlagen es gebieten und keine wichtigen öffentlichen
 Interessen beeinträchtigt werden.
+§ 232 a.62 1 Die zuständige Direktion legt im Baubewilligungsver- G. Bahnfahren die Pflicht zum Bahntransport von Aushub und Gesteinskör- transport von
+Aushub und
+nung fest, wenn
+Gesteinsa. die Baustelle in einem Gebiet mit Pflicht zum Bahntransport liegt körnung
+und
+b. grosse Mengen Aushub und Gesteinskörnung transportiert werden.
+2 Erfüllt der Bauherr die ihm auferlegte Pflicht nicht, erhebt die zuständige Direktion eine Ersatzabgabe.
+3 Die Ersatzabgabe beträgt Fr. 20 bis Fr. 50 pro Tonne Aushub und
+Gesteinskörnung. Bei der Festlegung werden die Kosten des Bahntransports berücksichtigt.
+4 Der Regierungsrat legt fest:
+a. die Gebiete, in welchen die Pflicht zum Bahntransport von Aushub
+und Gesteinskörnung besteht,
+b. die Menge Aushub und Gesteinskörnung, ab welcher die Pflicht zum
+Bahntransport besteht,
+c. die Höhe der Ersatzabgabe.
+5 Er legt die Gebiete und die Mengen so fest, dass der im Richtplan
+vorgesehene Anteil der Bahntransporte erreicht wird.
 
-B. Grundanforderungen an Bauten und Anlagen
-§ 233. 1 Bauten und Anlagen dürfen nur auf Grundstücken erstellt A. Baureife
-werden, die baureif sind oder deren Baureife auf die Fertigstellung I. Grundsatz
-oder, wo die Verhältnisse es erfordern, bereits auf den Baubeginn hin
-gesichert ist.
-2 Diese Vorschrift gilt auch für Umbauten oder Nutzungsänderungen, durch die von den bisherigen Verhältnissen wesentlich abgewichen
-wird.
-§ 234.27 Baureif ist ein Grundstück, wenn es erschlossen ist und II. Begriff
-wenn durch die bauliche Massnahme keine noch fehlende oder durch
-den Gemeindevorstand57 beantragte planungsrechtliche Festlegung
-nachteilig beeinflusst wird.
-§ 235.27 Planungsrechtliche Festlegungen, deren Fehlen einem III. PlanungsBauvorhaben entgegengehalten wird, sind innert längstens drei Jahren rechtliche
-im
-zu erlassen. Nach Ablauf dieser Frist darf die fehlende planungsrecht- Baureife
-Besonderen
-liche Baureife nur noch geltend gemacht werden, soweit die rechtzeitig
-erlassene Festlegung wegen Rechtsmitteln noch nicht in Kraft gesetzt
-werden kann.
-
-1. 1. 20 - 107
+1. 7. 21 - 113
 
 51
 
 700.1
 
 Planungs- und Baugesetz (PBG)
+
+B. Grundanforderungen an Bauten und Anlagen
+A. Baureife
+I. Grundsatz
+
+§ 233. 1 Bauten und Anlagen dürfen nur auf Grundstücken erstellt
+werden, die baureif sind oder deren Baureife auf die Fertigstellung
+oder, wo die Verhältnisse es erfordern, bereits auf den Baubeginn hin
+gesichert ist.
+2 Diese Vorschrift gilt auch für Umbauten oder Nutzungsänderungen, durch die von den bisherigen Verhältnissen wesentlich abgewichen
+wird.
+
+II. Begriff
+
+§ 234.27 Baureif ist ein Grundstück, wenn es erschlossen ist und
+wenn durch die bauliche Massnahme keine noch fehlende oder durch
+den Gemeindevorstand57 beantragte planungsrechtliche Festlegung
+nachteilig beeinflusst wird.
+
+III. Planungsrechtliche
+Baureife im
+Besonderen
+
+§ 235.27 Planungsrechtliche Festlegungen, deren Fehlen einem
+Bauvorhaben entgegengehalten wird, sind innert längstens drei Jahren
+zu erlassen. Nach Ablauf dieser Frist darf die fehlende planungsrechtliche Baureife nur noch geltend gemacht werden, soweit die rechtzeitig
+erlassene Festlegung wegen Rechtsmitteln noch nicht in Kraft gesetzt
+werden kann.
 
 IV. Erschliessung
 1. Im
@@ -2286,6 +2312,13 @@ Besonderen
 und der Benützer. Bei grösseren Überbauungen muss überdies die Erreichbarkeit mit dem öffentlichen Verkehr gewährleistet sein. Bei Bauten und Anlagen mit grossem Güterverkehr sind Gleisanschlüsse zu
 verlangen, wo dies technisch möglich und zumutbar ist.27
 2 Zufahrten sollen für jedermann verkehrssicher sein. Der Regierungsrat erlässt über die Anforderungen Normalien7.27
+
+52
+
+Planungs- und Baugesetz (PBG)
+
+700.1
+
 3 Wo ein Bedürfnis besteht, die Verhältnisse es gestatten und es wirtschaftlich zumutbar ist, insbesondere bei grösseren Überbauungen, soll
 der Fussgänger- vom Fahrverkehr getrennt werden, und es kann, sofern
 das öffentliche Interesse entgegenstehende private Interessen wesentlich überwiegt, der Fahrverkehr unter den Boden gewiesen oder die
@@ -2294,27 +2327,17 @@ das öffentliche Interesse entgegenstehende private Interessen wesentlich überw
 örtlichen Baubehörde weder tatsächlich noch rechtlich verändert oder
 aufgehoben werden; diese Beschränkung ist im Grundbuch anzumerken.
 
-B. Gestaltung
-
-§ 238. 1 Bauten, Anlagen und Umschwung sind für sich und in
+§ 238. 1 Bauten, Anlagen und Umschwung sind für sich und in B. Gestaltung
 ihrem Zusammenhang mit der baulichen und landschaftlichen Umgebung im ganzen und in ihren einzelnen Teilen so zu gestalten, dass
 eine befriedigende Gesamtwirkung erreicht wird; diese Anforderung
 gilt auch für Materialien und Farben.
 2 Auf Objekte des Natur- und Heimatschutzes ist besondere Rücksicht zu nehmen; sie dürfen auch durch Nutzungsänderungen und Unterhaltsarbeiten nicht beeinträchtigt werden, für die keine baurechtliche Bewilligung nötig ist.
-
-52
-
-Planungs- und Baugesetz (PBG)
-
-700.1
-
 3 Wo die Verhältnisse es zulassen, kann mit der baurechtlichen
 Bewilligung verlangt werden, dass vorhandene Bäume bestehen bleiben, neue Bäume und Sträucher gepflanzt sowie Vorgärten und andere
 geeignete Teile des Gebäudeumschwungs als Grünfläche erhalten oder
 hergerichtet werden.27
 4 Sorgfältig in Dach- und Fassadenfläche integrierte Solaranlagen
 werden bewilligt, sofern nicht überwiegende öffentliche Interessen entgegenstehen.46
-
 § 239. 1 Bauten und Anlagen müssen nach Fundation, Konstruk- C. Sonstige
 tion und Material den anerkannten Regeln der Baukunde entspre- Beschaffenheit
 chen. Sie dürfen weder bei ihrer Erstellung noch durch ihren Bestand
@@ -2327,26 +2350,29 @@ im Hinblick auf eine einwandfreie Entsorgung zweckmässig zu trennen.28
 Wohn- und Arbeitshygiene sowie des Brandschutzes genügen. Im Hinblick auf einen möglichst geringen Energieverbrauch sind Bauten und
 Anlagen ausreichend zu isolieren sowie Ausstattungen und Ausrüstungen fachgerecht zu erstellen und zu betreiben.20
 4 . . .49
-§ 239 a.47 1 Öffentlich zugängliche Bauten und Anlagen im Sinne D. Behindertenvon Art. 3 Bst. a des Behindertengleichstellungsgesetzes vom 13. De- gerechtes Bauen
-zember 2002 (BehiG)10 und Art. 2 Bst. c der Behindertengleichstellungs- I. Neu- und
-verordnung vom 19. November 200311 sind so zu gestalten, dass sie auch Umbauten
-Im
-für Menschen mit Behinderungen nach Art. 2 Abs. 1 BehiG zugänglich 1.
-Allgemeinen
-und benützbar sind.
-2 Bei Wohngebäuden mit mehr als acht Wohneinheiten müssen alle
-Einheiten für Menschen mit Behinderungen zugänglich sein. Das Innere der einzelnen Wohneinheiten muss an die Bedürfnisse von Menschen mit Behinderungen anpassbar sein.
-3 Gebäude mit mehr als 50 Arbeitsplätzen oder mit mehr als 1000 m2
-Geschossfläche, die einer arbeitsplatzintensiven Nutzung dient, müssen für Menschen mit Behinderungen zugänglich und im Innern an
-deren Bedürfnisse anpassbar sein.
-
-1. 1. 20 - 107
+1. 7. 21 - 113
 
 53
 
 700.1
 
 Planungs- und Baugesetz (PBG)
+
+D. Behindertengerechtes Bauen
+I. Neu- und
+Umbauten
+1. Im
+Allgemeinen
+
+§ 239 a.47 1 Öffentlich zugängliche Bauten und Anlagen im Sinne
+von Art. 3 Bst. a des Behindertengleichstellungsgesetzes vom 13. Dezember 2002 (BehiG)10 und Art. 2 Bst. c der Behindertengleichstellungsverordnung vom 19. November 200311 sind so zu gestalten, dass sie auch
+für Menschen mit Behinderungen nach Art. 2 Abs. 1 BehiG zugänglich
+und benützbar sind.
+2 Bei Wohngebäuden mit mehr als acht Wohneinheiten müssen alle
+Einheiten für Menschen mit Behinderungen zugänglich sein. Das Innere der einzelnen Wohneinheiten muss an die Bedürfnisse von Menschen mit Behinderungen anpassbar sein.
+3 Gebäude mit mehr als 50 Arbeitsplätzen oder mit mehr als 1000 m2
+Geschossfläche, die einer arbeitsplatzintensiven Nutzung dient, müssen für Menschen mit Behinderungen zugänglich und im Innern an
+deren Bedürfnisse anpassbar sein.
 
 2. Wohngebäude mit
 fünf bis acht
@@ -2383,11 +2409,14 @@ Der Regierungsrat bezeichnet die massgebenden Regelwerke.
 wenn deren Kosten 5% des Gebäudeversicherungswertes des vor dem
 Umbau bewerteten Gebäudes übersteigen.
 
-E.48 Verkehrssicherheit
-I. Allgemein
+54
 
-§ 240. 1 Durch Bauten, Anlagen, Bepflanzungen und sonstige
-Grundstücknutzungen dürfen weder der Verkehr behindert oder gefährdet noch der Bestand und die Sicherheit des Strassenkörpers
+Planungs- und Baugesetz (PBG)
+
+700.1
+
+§ 240. 1 Durch Bauten, Anlagen, Bepflanzungen und sonstige E.48 VerkehrsGrundstücknutzungen dürfen weder der Verkehr behindert oder ge- sicherheit
+fährdet noch der Bestand und die Sicherheit des Strassenkörpers I. Allgemein
 beeinträchtigt werden.
 2 Im Zusammenhang mit Bauten und Anlagen, die ungewöhnlich
 starken Verkehr auslösen, können auf Kosten des Bauherrn besondere
@@ -2395,23 +2424,11 @@ Vorkehren zur Gewährleistung der Verkehrssicherheit angeordnet
 werden.
 3 Verkehrserschliessungen im Bereich wichtiger öffentlicher Strassen haben nach Möglichkeit rückwärtig oder durch Zusammenfassung
 mehrerer Ausfahrten zu erfolgen.
-
-II. Durchgangsstrassen
+§ 241. 1 Bei Strassen für den grossen Durchgangsverkehr kann der II. DurchgangsRegierungsrat, in den Städten Zürich und Winterthur für städtische strassen
 im Besonderen
-
-§ 241. 1 Bei Strassen für den grossen Durchgangsverkehr kann der
-Regierungsrat, in den Städten Zürich und Winterthur für städtische
 Strassen der Stadtrat, den seitlichen Zutritt allgemein untersagen.
-
-54
-
-Planungs- und Baugesetz (PBG)
-
-700.1
-
 2 Das anordnende Gemeinwesen hat eine für die Grundstücknutzung unerlässliche Ersatzzufahrt zu schaffen, die in ihrer Benützbarkeit der bisherigen Zufahrt, jedoch höchstens der erlaubten Grundstücknutzung entsprechen muss; es steht ihm zu diesem Zweck das
 Enteignungsrecht zu.
-
 § 242.27 1 Die Bau- und Zonenordnung legt die Zahl der Abstell- F.48 Fahrzeugplätze für Verkehrsmittel, insbesondere für Motorfahrzeuge, fest, die abstellplätze
 nach den örtlichen Verhältnissen, nach dem Angebot des öffentlichen I. Zahl
 Verkehrs sowie nach Ausnützung und Nutzweise des Grundstücks für
@@ -2427,17 +2444,8 @@ b. bei allgemeinen baulichen Änderungen, die einen erheblichen Teil
 der Baute oder Anlage erfassen oder durch die eine wesentlich andere Nutzung als bisher ermöglicht wird,
 c. bei Nutzungsänderungen, die voraussichtlich wesentlich andere
 Verkehrsbedürfnisse schaffen.
-2 Bei bestehenden Bauten und Anlagen kann ohne Zusammenhang
-mit Änderungen die Schaffung oder Aufhebung von Abstellplätzen verlangt werden, wenn der bisherige Zustand regelmässig Verkehrsstörungen oder andere Übelstände bewirkt oder wenn die Beschäftigtenparkplätze die festgesetzte Gesamtzahl erheblich überschreiten. Die
-Verpflichtung muss nach den Umständen technisch und wirtschaftlich
-zumutbar sein.
-§ 244. 1 Die Abstellplätze müssen auf dem Baugrundstück oder III. Lage und
-Gestaltung27
-in nützlicher Entfernung davon liegen.
-2 Sie müssen auch unter Berücksichtigung eines künftigen Strassenausbaus verkehrssicher angelegt sein; in Strassenabstandsbereichen dürfen Pflichtplätze nur liegen, wenn die spätere Verlegung auf Kosten
-des Pflichtigen möglich ist und rechtlich gesichert wird.
 
-1. 1. 20 - 107
+1. 7. 21 - 113
 
 55
 
@@ -2445,6 +2453,18 @@ des Pflichtigen möglich ist und rechtlich gesichert wird.
 
 Planungs- und Baugesetz (PBG)
 
+2 Bei bestehenden Bauten und Anlagen kann ohne Zusammenhang
+mit Änderungen die Schaffung oder Aufhebung von Abstellplätzen verlangt werden, wenn der bisherige Zustand regelmässig Verkehrsstörungen oder andere Übelstände bewirkt oder wenn die Beschäftigtenparkplätze die festgesetzte Gesamtzahl erheblich überschreiten. Die
+Verpflichtung muss nach den Umständen technisch und wirtschaftlich
+zumutbar sein.
+
+III. Lage und
+Gestaltung27
+
+§ 244. 1 Die Abstellplätze müssen auf dem Baugrundstück oder
+in nützlicher Entfernung davon liegen.
+2 Sie müssen auch unter Berücksichtigung eines künftigen Strassenausbaus verkehrssicher angelegt sein; in Strassenabstandsbereichen dürfen Pflichtplätze nur liegen, wenn die spätere Verlegung auf Kosten
+des Pflichtigen möglich ist und rechtlich gesichert wird.
 3 Eine angemessene Anzahl Abstellplätze ist an leicht zugänglicher
 Lage für Besucher vorzusehen. Die nicht für Besucher vorgesehenen
 Plätze müssen unterirdisch angelegt oder überdeckt werden, wenn
@@ -2470,6 +2490,12 @@ und Höhe
 nützlicher Frist nicht möglich, hat der Grundeigentümer, der kraft
 behördlicher Feststellung keine oder nur eine herabgesetzte Zahl eigener Abstellplätze schaffen muss oder darf, der Gemeinde eine angemessene Abgabe zu leisten.
 2 Keine Abgabe ist zu entrichten, soweit das Fehlen von Abstellplätzen auf die behördliche Aufhebung privater Parkierungsmöglichkeiten zurückzuführen ist.
+56
+
+Planungs- und Baugesetz (PBG)
+
+700.1
+
 3 Die Höhe der Abgabe richtet sich nach den durchschnittlichen
 Kosten privater Plätze im entsprechenden Gebiet und danach, ob die
 privaten Plätze nach den Umständen offen oder gedeckt angelegt werden könnten oder müssten; zu berücksichtigen sind ferner Wertverluste,
@@ -2477,12 +2503,6 @@ die für das pflichtige Grundstück ohne angemessene Abstellmöglichkeiten entst
 die mutmasslichen Einnahmen des Gemeinwesens.
 4 Streitigkeiten über die Abgabepflicht werden im Verfahren nach
 dem Gesetz betreffend die Abtretung von Privatrechten8 entschieden.
-
-56
-
-Planungs- und Baugesetz (PBG)
-
-700.1
 
 § 247. 1 Die Gemeinden haben die Abgaben in einen Fonds zu 2. Pflichten der
 legen, der nur zur Schaffung von Parkraum in nützlicher Entfernung Gemeinden
@@ -2507,17 +2527,17 @@ sengebiets in geeigneter Grösse und Lage Abstellplätze für das Abfuhrgut zu s
 Kehrichtbehälter erstellt werden.
 3 Die Gemeinden können weitere Bestimmungen über Einrichtungen für die zweckmässige Abfallbeseitigung und die Kompostierung
 aufstellen.26
-4 Bei neuen und bestehenden Bauten und Anlagen, die Sonderabfälle oder grosse Mengen an Abfall verursachen, wie Warenhäuser
-und Einkaufszentren, sind Sammeleinrichtungen zu erstellen und zu
-betreiben, die auch Kunden zur Verfügung stehen.26
-
-1. 1. 20 - 107
+1. 7. 21 - 113
 
 57
 
 700.1
 
 Planungs- und Baugesetz (PBG)
+
+4 Bei neuen und bestehenden Bauten und Anlagen, die Sonderabfälle oder grosse Mengen an Abfall verursachen, wie Warenhäuser
+und Einkaufszentren, sind Sammeleinrichtungen zu erstellen und zu
+betreiben, die auch Kunden zur Verfügung stehen.26
 
 C. Die zulässigen baulichen Grundstücknutzungen
 I. Die Grundregeln
@@ -2556,15 +2576,14 @@ unbeachtlich.55
 bei der rechtlichen Beurteilung einer Baute oder Anlage auf dem
 Nachbargrundstück nicht berücksichtigt.
 
-II. Die Nutzungsziffern
-§ 254.56, 59
-
 58
 
 Planungs- und Baugesetz (PBG)
 
 700.1
 
+II. Die Nutzungsziffern
+§ 254.56, 59
 § 255.55, 59 1 Die Ausnützungsziffer ist das Verhältnis der anrechen- A. Ausnützungsziffer
 baren Geschossfläche zur anrechenbaren Grundstücksfläche.
 2 Für die Ausnützungsziffer anrechenbar sind alle dem Wohnen,
@@ -2591,17 +2610,19 @@ fläche.
 2 Als Bauvolumen über dem massgebenden Terrain gilt das Volumen des Baukörpers in seinen Aussenmassen.
 3 Die Volumen offener Gebäudeteile, die weniger als zur Hälfte
 durch Abschlüsse umgrenzt sind, werden nicht angerechnet.
-4 Wird die Konstruktionsstärke der Fassade und des Dachs aufgrund der Wärmedämmung grösser als 35 cm, ist sie nur bis zu diesem
-Mass zu berücksichtigen.
 
-1. 1. 20 - 107
+1. 7. 21 - 113
 
 59
 
 700.1
-E. Anrechenbare Grundstücksfläche
 
 Planungs- und Baugesetz (PBG)
+
+4 Wird die Konstruktionsstärke der Fassade und des Dachs aufgrund der Wärmedämmung grösser als 35 cm, ist sie nur bis zu diesem
+Mass zu berücksichtigen.
+
+E. Anrechenbare Grundstücksfläche
 
 § 259.55, 59 1 Zur anrechenbaren Grundstücksfläche gehören die
 in der entsprechenden Bauzone liegenden Grundstücksflächen bzw.
@@ -2639,7 +2660,6 @@ Anlagen.
 Länge 2 m tief in den Abstandsbereich hineinragen.27
 4 Im Übrigen gelten für Bauten und Anlagen im Abstandsbereich
 die Vorschriften des Forstpolizeirechts.
-§ 263.24
 
 60
 
@@ -2647,6 +2667,7 @@ Planungs- und Baugesetz (PBG)
 
 700.1
 
+§ 263.24
 § 264. 1 Der Abstand von Gebäuden gegenüber Verkehrsanlagen D. Abstand von
 wird in erster Linie durch die bestehenden oder voraussichtlich nöti- Verkehrsanlagen
 gen Verkehrsbaulinien bestimmt.
@@ -2679,7 +2700,7 @@ keine Öffnungen gegen Nachbargrundstücke aufweisen, keinen Abstandsvorschrifte
 vorgeschrieben oder erlaubt ist, die im Abstand von 3,5 m parallel zur Gebäude
 Grenze verlaufende Linie nicht überschreiten.
 
-1. 1. 20 - 107
+1. 7. 21 - 113
 
 61
 
@@ -2767,7 +2788,7 @@ Berechnung
 behalt der Bestimmungen über die Hochhäuser 25 m.
 I. Grundsatz
 
-1. 1. 20 - 107
+1. 7. 21 - 113
 
 63
 
@@ -2859,7 +2880,7 @@ fassaden27
 2 Der Nachbar kann mangels abweichender privatrechtlicher Regelung solche Öffnungen seinerseits verbauen, es sei denn, das bisherige
 Recht habe einen Anspruch auf deren Fortbestand gegeben.
 
-1. 1. 20 - 107
+1. 7. 21 - 113
 
 65
 
@@ -2940,7 +2961,7 @@ terungen, Feuchtigkeit, schädliche Temperatureinflüsse und Brand- und Ausrüst
 gefahr fachgerecht zu schützen.
 2 Die Räume und Raumgruppen müssen zweckentsprechend ausgerüstet sein, insbesondere auch mit sanitären Einrichtungen.
 
-1. 1. 20 - 107
+1. 7. 21 - 113
 
 67
 
@@ -3029,7 +3050,7 @@ baurechtliche Bedeutung zukommt,
 c.27 den Abbruch von Gebäuden in Kernzonen,
 d.27 Anlagen, Ausstattungen und Ausrüstungen,
 
-1. 1. 20 - 107
+1. 7. 21 - 113
 
 69
 
@@ -3115,7 +3136,7 @@ weiteren Instanzen, die eine baurechtliche Bewilligung zu erteilen
 haben, von solchen Begehren samt den darin vorgebrachten Einwendungen Kenntnis.
 3 Ein Einspracheverfahren wird nicht durchgeführt.30
 
-1. 1. 20 - 107
+1. 7. 21 - 113
 
 71
 
@@ -3209,7 +3230,7 @@ E. Vereinfachtes Verfahren
 die Änderung bereits bewilligter Projekte kann durch die Verordnung Delegation
 das Bewilligungsverfahren vereinfacht oder durch ein Anzeigeverfahren ersetzt werden, wenn nach den Umständen keine Interessen von
 Nachbarn oder des Natur- und Heimatschutzes berührt werden können.
-1. 1. 20 - 107
+1. 7. 21 - 113
 
 73
 
@@ -3301,7 +3322,7 @@ a. über Rekurse, die offensichtlich unzulässig, zurückgezogen oder
 sonstwie gegenstandslos geworden sind,
 b. in Fällen, in denen der Streitwert Fr. 20 000 nicht übersteigt.
 
-1. 1. 20 - 107
+1. 7. 21 - 113
 
 75
 
@@ -3400,7 +3421,7 @@ entscheiden sie innert sieben Monaten.
 § 339 b.50 Schadenersatzansprüche wegen rechtsmissbräuchlicher F. Schadenersatz
 und treuwidriger Erhebung eines Rechtsmittels sind nach dem jeweiligen Verfahrensrecht geltend zu machen.
 
-1. 1. 20 - 107
+1. 7. 21 - 113
 
 77
 
@@ -3504,7 +3525,7 @@ B. Ausnahmen
 meinden bleiben längstens bis zum Ablauf der Frist für die Einführung Gemeinderecht
 des neuen Rechts in Kraft.
 
-1. 1. 20 - 107
+1. 7. 21 - 113
 
 79
 
@@ -3609,10 +3630,11 @@ b. die Staatsbeiträge an nachgeordnete Planungen,
 c. die Einzelheiten der Quartierplangestaltung und des Quartierplanverfahrens,
 d. die nähere Umschreibung der Begriffe und Inhalte der baurechtlichen Institute sowie über die Mess- und Berechnungsweisen,
 e. die Verschärfung oder Milderung der Bauvorschriften für besondere Bauten und Anlagen,
-f. die Ausführung von Bauarbeiten,
+f.
+die Ausführung von Bauarbeiten,
 g. die Inanspruchnahme öffentlichen staatlichen Grundes für private
 Zwecke,
-1. 1. 20 - 107
+1. 7. 21 - 113
 
 81
 
@@ -3620,17 +3642,22 @@ Zwecke,
 
 Planungs- und Baugesetz (PBG)
 
-h. die technischen und übrigen Anforderungen an Bauten, Anlagen,
-Ausstattungen und Ausrüstungen sowie die erforderliche Zahl von
-Fahrzeugabstellplätzen,
-i. die Anforderungen an die Verkehrssicherheit und die Sicherheit
+h.
+
+die technischen und übrigen Anforderungen an Bauten, Anlagen,
+Ausstattungen und Ausrüstungen sowie die erforderliche Zahl
+von Fahrzeugabstellplätzen,
+i.
+die Anforderungen an die Verkehrssicherheit und die Sicherheit
 von Strassenkörpern,
 k. den Abstand von Mauern, Einfriedigungen und Pflanzungen von
 Strassen,
-l. das baurechtliche Verfahren,
+l.
+das baurechtliche Verfahren,
 m. die kommunalen Erholungsflächen,
 n. den Natur- und Heimatschutz,
-o. den preisgünstigen Wohnraum.
+o. den preisgünstigen Wohnraum,
+p.62 den Bahntransport von Aushub und Gesteinskörnung7.
 2 Die Bestimmungen über die in lit. d, e, k, m, n und o genannten
 Sachverhalte bedürfen der Genehmigung durch den Kantonsrat.
 Richtlinien und
@@ -3687,7 +3714,7 @@ kommissionen
 2 Der Lohn und die übrigen Anstellungsbedingungen richten sich
 nach bisherigem Recht.
 
-1. 1. 20 - 107
+1. 7. 21 - 113
 
 83
 
@@ -3774,7 +3801,7 @@ In Kraft seit 1. Januar 1998 (OS 54, 290).
 seit 1. März 2003 (OS 58, 13).
 11
 
-1. 1. 20 - 107
+1. 7. 21 - 113
 
 85
 
@@ -3845,8 +3872,10 @@ In Kraft seit 1. März 2017.
 Kraft seit 1. November 2019.
 61 Fassung gemäss G vom 28. Oktober 2013 (OS 74, 547; ABl 2013-06-21). In
 Kraft seit 1. November 2019.
+62 Eingefügt durch G vom 31. August 2020 (OS 76, 156; ABl 2019-04-12). In Kraft
+seit 1. Juli 2021.
 
-1. 1. 20 - 107
+1. 7. 21 - 113
 
 87
 
@@ -3937,7 +3966,7 @@ der Gebäude; Lage, Zweckbestimmung, Umfang und Gestaltung der
 Freiflächen; Wohnlichkeit und Wohnhygiene; Versorgungs- und Entsorgungslösung; Art und Grad der Ausrüstung.27
 3 Arealüberbauungen können auch bereits überbaute Grundstücke
 umfassen, wenn die Überbauung als ganzes den Anforderungen genügt.27
-1. 1. 20 - 107
+1. 7. 21 - 113
 
 89
 
@@ -4031,7 +4060,7 @@ ziffer
 gleichmässiger Aufteilung der gesamten zulässigen Ausnützung auf die
 zulässige Vollgeschosszahl ergäbe.27
 
-1. 1. 20 - 107
+1. 7. 21 - 113
 
 91
 
@@ -4121,7 +4150,7 @@ schen bestimmt sind und deren grösste Höhe 4 m, bei Schrägdächern I. Besonde
 5 m, nicht übersteigt, in einem Abstand von 3,5 m von andern Gebäu- Gebäude
 den errichtet werden.
 
-1. 1. 20 - 107
+1. 7. 21 - 113
 
 93
 
@@ -4212,7 +4241,7 @@ Ebenen durchstossen.
 § 304. 1 Die lichte Mindesthöhe von Räumen, ausser solchen in Raumhöhe
 Einfamilienhäusern und bei vergleichbaren Wohnungsarten, beträgt
 2,4 m; in Kernzonen genügen 2,3 m.27
-1. 1. 20 - 107
+1. 7. 21 - 113
 
 95
 
