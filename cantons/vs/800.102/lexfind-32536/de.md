@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "800.102"
 title: "Verordnung über die Ombudsstelle für das Gesundheitswesen und die sozialen Institutionen"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/188030/de"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/207318/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32536"
 format: "pdf"
 ---
@@ -15,50 +15,27 @@ Verordnung
 über die Ombudsstelle für das
 Gesundheitswesen und die sozialen
 Institutionen
-vom 23.08.2017 (Stand 01.01.2018)
+vom 12.05.2021 (Stand 01.07.2021)
 
 Der Staatsrat des Kantons Wallis
-eingesehen das Kapitel 3 des Gesundheitsgesetzes vom 14. Februar 2008
-über die Beziehungen zwischen den Patienten und den Gesundheitsfachpersonen sowie den Krankenanstalten und -institutionen;
+eingesehen den Artikel 15 des Gesundheitsgesetzes vom 12. März 2020
+(GG);
 eingesehen das Gesetz über die Eingliederung behinderter Menschen vom
 31. Januar 1991;
-auf Antrag des Departementes für Gesundheit, Soziales und Kultur,
+auf Antrag des für die Gesundheit zuständigen Departements,
 verordnet:
 
-1 Allgemeine Bestimmungen
+1 Anwendungsbereich
 Art. 1
 
-Zweck
+Gegenstand
 
-Die vorliegende Verordnung sieht die Schaffung einer Ombudsstelle im
-Gesundheitswesen und der sozialen Institutionen (nachstehend: Ombudsstelle) vor, die der Walliser Bevölkerung zur Verfügung gestellt wird und die
-unabhängig von der Verwaltung und gegebenenfalls anonyme Anliegen,
-Beanstandungen oder Meldungen über Missstände im Bereich des Gesundheitswesens oder bezüglich der Betreuung in sozialen Institutionen annimmt, Auskünfte erteilt und gegebenenfalls Mediationen vermittelt.
+Die vorliegende Verordnung präzisiert die Zuständigkeiten, die Aufgaben
+und die Organisation der Ombudsstelle sowie die Verfahrensregeln.
 1
 
-Art. 2
-
-Gegenstand und Geltungsbereich
-
-Die vorliegende Verordnung präzisiert die Verantwortlichkeiten sowie die
-Aufgaben der Ombudsstelle sowie wie die Organisation ihrer Tätigkeiten.
-1
-
-* Änderungstabellen am Schluss des Erlasses
-
-1
-
-800.102
 2 Ombudsstelle
-Art. 3
-
-Ernennung
-
-Der Staatsrat ernennt auf Vorschlag des für das Gesundheitswesen zuständige Departements (nachfolgend: das Departement) jeweils zu Beginn
-jeder Verwaltungsperiode für vier Jahre einen Ombudsmann oder eine Ombudsfrau.
-1
-
-Art. 4
+Art. 2
 
 Organisation
 
@@ -66,150 +43,142 @@ Die Ombudsstelle organisiert sich eigenständig und muss frei zugänglich
 sein.
 1
 
-Der Staatsrat kann auf Vorschlag der verantwortlichen Person der Ombudsstelle einen oder mehrere Stellvertreter ernennen.
+Das für das Gesundheitswesen zuständige Departement (nachfolgend:
+das Departement) kann auf Vorschlag der Ombudsstelle einen oder mehrere Stellvertreter(innen) ernennen.
 2
 
-3
+* Änderungstabellen am Schluss des Erlasses
 
-Die Ombudsstelle kann externe Experten oder Beauftrage heranziehen.
-
-Art. 5
 1
 
-Die Ombudsstelle hat folgende Aufgaben und Kompetenzen:
+800.102
+Die Ombudsstelle kann ausserdem externe Expert(inn)en oder Beauftragte heranziehen.
+3
+
+Art. 3
+1
+
+Die Ombudsstelle hat folgende Zuständigkeiten und Aufgaben:
 
 a)
 
 b)
+
 c)
 
-2
-
-Aufgaben und Kompetenzen
-
-sie nimmt Anliegen, Beschwerden und/oder Meldungen über Missstände zu einem Spital oder einer anderen Gesundheitseinrichtung
-(inklusive interkantonales Spital Riviera-Chablais unter Berücksichtigung der einschlägigen Bestimmungen) sowie sozialen Institutionen
-im Wallis entgegen und/oder zu Mitarbeitenden einer dieser Einrichtungen sowie im Wallis tätigen Gesundheitsfachpersonen;
-sie beantwortet Anfragen, erteilt Auskunft und informiert über die verschiedenen Vorgehen und verweist auf geeignete Ansprechpartner;
-sie kann, wenn sie dies für erforderlich hält, unbeschadet von Artikel
-10 eine Mediation vorschlagen:
-1.
-bei einer Auseinandersetzung mit einer Gesundheitsfachperson,
-2.
-bei einer Auseinandersetzung oder einer Meldung über einen
-Missstand in Zusammenhang mit einer Behandlung in einer Gesundheitseinrichtung (inklusive interkantonales Spital RivieraChablais unter Berücksichtigung der einschlägigen Bestimmungen) oder einer sozialen Institution im Wallis und/oder Mitarbeitenden in einer dieser Einrichtungen;
-
-800.102
 d)
 
 e)
 
 f)
 
-sie nimmt ebenfalls anonym vorgebrachte Anliegen und Beschwerden
-im Sinne von Buchstabe a entgegen (whistleblowing) und übergibt
-diese, wenn genügend stichhaltige Beweise vorliegen an die Behörden, die sie für zuständig hält;
-sie kann dem Departement Empfehlungen abgeben, wie eine Wiederholung von ähnlichen Problemen vermieden werden kann und/oder
-gesetzliche Anpassungen empfehlen;
+Zuständigkeiten und Aufgaben
+
+sie nimmt Anliegen, Beschwerden und/oder Meldungen in Bezug auf
+Missstände in Gesundheitseinrichtungen (einschliesslich des interkantonalen Spitals Riviera-Chablais unter Berücksichtigung der einschlägigen Bestimmungen) und in sozialen Institutionen im Wallis sowie in
+Bezug auf Mitarbeitende dieser Einrichtungen und im Wallis tätige
+Gesundheitsfachpersonen entgegen;
+sie beantwortet Anfragen, erteilt Auskünfte und informiert über die
+verschiedenen Verfahren und verweist dazu gegebenenfalls auf geeignete Ansprechpartner;
+sie kann, wenn sie dies für angemessen hält, unbeschadet von Artikel
+8 eine Mediation vorschlagen:
+1.
+bei einer Auseinandersetzung mit einer Gesundheitsfachperson,
+2.
+bei einer Auseinandersetzung über einen Missstand in Zusammenhang mit einer Behandlung in einer Gesundheitseinrichtung
+(einschliesslich des interkantonalen Spitals Riviera-Chablais unter Berücksichtigung der einschlägigen Bestimmungen) oder in
+einer sozialen Institution im Wallis oder über Mitarbeitende einer
+dieser Einrichtungen;
+sie nimmt anonym vorgebrachte Anliegen und Beschwerden im Sinne
+von Buchstabe a entgegen (whistleblowing) und übergibt diese, wenn
+genügend stichhaltige Beweise vorliegen, an die Behörden, die sie für
+zuständig hält;
+sie kann dem Departement Empfehlungen abgeben, wie eine Wiederholung von ähnlichen Problemen vermieden werden kann, oder gesetzliche Anpassungen empfehlen;
 sie erstellt für das Departement einen Jahresbericht.
 
-Art. 6
+Art. 4
 
 Anrufung
 
-Die Ombudsstelle nimmt Mitteilungen entgegen von natürlichen Personen,
-unter anderem Patientinnen und Patienten und Mitarbeitenden von Gesundheitseinrichtungen oder sozialen Institutionen.
+Die Ombudsstelle nimmt Mitteilungen von natürlichen Personen, unter
+anderem Patientinnen und Patienten und Mitarbeitenden von Gesundheitseinrichtungen oder sozialen Institutionen, entgegen.
 1
 
 Die Ombudsstelle nimmt keine Mitteilungen von Rechtsvertretern entgegen, die im Namen einer Drittperson tätig sind.
 2
 
+2
+
+800.102
 Die Ombudsstelle kann keine Beschwerden entgegennehmen, die sich
-ausschliesslich auf Rechnungen oder Honorarabgeltungen beziehen.
+ausschliesslich auf Rechnungen oder Honorarbeträge beziehen.
 3
 
-Die Ombudsstelle kann nicht angerufen werden, beziehungsweise verliert
-ihre Zuständigkeit im Falle eines laufenden gerichtlichen oder administrativen Verfahrens zur gleichen Problematik.
+Im Falle eines laufenden gerichtlichen oder administrativen Verfahrens zur
+gleichen Problematik kann die Ombudsstelle nicht angerufen werden beziehungsweise verliert ihre Zuständigkeit.
 4
 
-Art. 7
+Art. 5
 
 Geheimhaltungspflicht
 
-Die Ombudsstelle ist zur Geheimhaltung über alles verpflichtet, was ihr im
-Rahmen der Ausübung ihrer Tätigkeiten zugetragen wird.
+Die Ombudsstelle, ihr(e) Stellvertreter oder Stellvertreterin(en), die externen Experten und die Beauftragten, die sie heranzieht, sind zur Geheimhaltung über alles verpflichtet, was ihnen im Rahmen der Ausübung ihrer Tätigkeiten zugetragen wird.
 1
 
-Sie holt die vorgängige schriftliche Einwilligung bei der Person ein, die
-sich an sie wendet, wenn sie Auskünfte bei Dritten einholt und dabei persönliche Angaben über die betroffene Person weitergegeben werden.
+Die Ombudsstelle holt die vorgängige schriftliche Einwilligung der Person
+ein, die sich an sie wendet, wenn sie Auskünfte bei Dritten einholt und dabei personenbezogene Daten der betroffenen Person weitergegeben werden.
 2
 
-Die Ombudsstelle kann nicht dazu aufgerufen werden, über den Inhalt der
-Mediation vor einer anderen Behörde Zeugnis abzulegen oder Auskünfte zu
-erteilen.
+Die Ombudsstelle kann nicht dazu aufgerufen werden, über den Inhalt einer Mediation vor einer anderen Behörde Zeugnis abzulegen oder Auskünfte zu erteilen.
 3
 
-Vorbehalten bleiben die Rechte und Pflichten gewisser Behörden, die in
+Vorbehalten bleiben die Rechte und Pflichten bestimmter Behörden, die in
 der kantonalen und eidgenössischen Gesetzgebung vorgesehen sind.
 4
 
-3
-
-800.102
-Art. 8
+Art. 6
 
 Haftung und Regress
 
-Die Verantwortlichkeit der Ombudsstelle wird geregelt im kantonalen Gesetz über die Verantwortlichkeit der öffentlichen Gemeinwesen und ihrer
-Amtsträger vom 10. Mai 1978.
+Die Verantwortlichkeit der Ombudsstelle wird im kantonalen Gesetz über
+die Verantwortlichkeit der öffentlichen Gemeinwesen und ihrer Amtsträger
+geregelt.
 1
 
 Das Rückgriffsrecht des Kantons auf die Schadenverursacher wird durch
 dasselbe Gesetz geregelt.
 2
 
-Art. 9
-
-Pflichtenheft und Finanzierungsbestimmungen
-
-Das Departement legt das Pflichtenheft und die Finanzierungsbestimmungen der Ombudsstelle fest.
-1
-
 3 Mediation
-Art. 10
+Art. 8
 
-Prinzipien
+Grundsätze
 
-Jede Person die sich in einer Auseinandersetzung gemäss Artikel 5 befindet, kann bei der Ombudsstelle feine Mediation verlangen.
+Alle Personen, die sich in einer Auseinandersetzung gemäss Artikel 3 befinden, können bei der Ombudsstelle eine Mediation verlangen.
 1
 
-Ist der Patient oder die Patientin verstorben, können die Angehörigen aufgrund einer Auseinandersetzung, die sie in Verbindung mit dem Todesfall
-mit einer Gesundheitsfachperson und/oder einer Gesundheitseinrichtung
-haben, eine Mediation verlangen.
+Die Mediation zielt auf die Wiederherstellung des Dialogs zwischen den
+Beteiligten ab und soll ihnen bei der Suche nach einer Einigung helfen.
 2
 
-Der Zweck der Mediation besteht in der Wiederherstellung des Dialogs
-zwischen den Beteiligten und in der Hilfe bei der Suche nach einer Einigung.
 3
 
+800.102
 Die Unabhängigkeit und Unparteilichkeit der Ombudsstelle sind
-gewährleistet. Bestehen Gründe für einen Zweifel an der Unparteilichkeit
+gewährleistet. Bestehen Gründe für einen Zweifel an der Unparteilichkeit,
 muss sie von sich aus oder auf Verlangen einer Partei in den Ausstand treten.
-4
+3
 
 Parteien, die mit der Mediation einverstanden waren, können sich nicht
 vor einer anderen Behörde auf das berufen, was während der Mediation
 gesagt wurde.
-5
-
-6
-
 4
 
-Analog gilt Artikel 6 Absätze 2 bis 4.
+5
 
-800.102
-Art. 11
+Analog gelten die Absätze 2 bis 4 von Artikel 6.
+
+Art. 9
 
 Ablauf einer Mediation
 
@@ -221,7 +190,8 @@ lädt die Ombudsstelle zu einer gemeinsamen Sitzung ein und unterstützt
 sie bei der Suche nach einer gegenseitig annehmbaren Lösung ihrer Auseinandersetzung.
 2
 
-Die Parteien erscheinen persönlich. Sie können nicht von einem Rechtsvertreter begleitet werden, wohl aber von einer angehörigen Person.
+Die Parteien erscheinen persönlich. Sie können grundsätzlich nicht von einem Rechtsvertreter begleitet werden, wohl aber von einer angehörigen
+Person.
 3
 
 Zur Klärung der Sachverhalte kann die Ombudsstelle nötigenfalls mit Zustimmung beider Parteien das Patientendossier einsehen.
@@ -235,7 +205,7 @@ abzubrechen.
 
 Die Mediation ist für beide Parteien unentgeltlich.
 
-Art. 12
+Art. 10
 
 Abschluss der Mediation
 
@@ -247,35 +217,26 @@ Gelingt es der Ombudsstelle nicht, die Auseinandersetzung zu lösen,
 können.
 2
 
-4 Schlussbestimmungen
-Art. 13
+4
+
+800.102
+4 Schlussbestimmung
+Art. 11
 Das Departement ist für den Vollzug der vorliegenden Verordnung zuständig.
 1
 
 5
 
 800.102
-T1 Übergangsbestimmungen
-Art. T1-1
-Mit Inkrafttreten der vorliegenden Verordnung werden die vom Staatsrat
-ernannten Mediatorinnen und Mediatoren für den Rest der Verwaltungsperiode, für die sie gewählt wurden, zu Beauftragten der Ombudsstelle im
-Sinne von Artikel 4 Absatz 3.
-1
-
-Sie führen laufende Verfahren gemäss den alten Bestimmungen weiter
-und erhalten gegebenenfalls neue Mandate von der Ombudsstelle.
-2
-
-6
-
-800.102
 
 Änderungstabelle - Nach Beschluss
 Beschluss
-23.08.2017
+12.05.2021
+
+6
 
 Inkrafttreten
-01.01.2018
+01.07.2021
 
 Element
 Erlass
@@ -284,9 +245,7 @@ Erlass
 Erstfassung
 
 Quelle Publikation
-BO/Abl. 47/2017
-
-7
+RO/AGS 2021-066
 
 800.102
 
@@ -294,16 +253,16 @@ BO/Abl. 47/2017
 Element
 Erlass
 
-8
-
 Beschluss
-23.08.2017
+12.05.2021
 
 Inkrafttreten
-01.01.2018
+01.07.2021
 
 Änderung
 Erstfassung
 
 Quelle Publikation
-BO/Abl. 47/2017
+RO/AGS 2021-066
+
+7
