@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "405.30"
 title: "Verordnung über die Besoldung des Personals der obligatorischen Schulzeit und der allgemeinen Mittelschule und Berufsfachschule"
 lang: "de"
-version: "2021-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/405.30/versions/2835/show_as_json"
+version: "2021-07-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/405.30/versions/2837/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32194"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Besoldung des Personals der obligatorischen Schulzeit un
 
 (VBOS)
 
-vom 20.06.2012 (Stand 01.01.2021)
+vom 20.06.2012 (Stand 01.07.2021)
 
 Der Staatsrat des Kantons Wallis
 
@@ -434,6 +434,22 @@ Diese Herabsetzung gilt für das gesamte Schuljahr.
 
 <sup>1</sup> Bei Krankheit oder Unfall eines Familienangehörigen oder Partners hat der Dienstchef die Kompetenz, um einen Urlaub von maximal einmal das Wochenpensum für den einen und gleichen Fall von Krankheit oder Unfall zu bewilligen. Diese Anzahl Tage wird je nach Bedarf und Schwere der Krankheit oder des Unfalls festgelegt. Einer Lehrperson können jedoch auch bei mehreren Krankheiten oder Unfällen von einem oder mehreren Angehörigen maximal zweimal das Wochenpensum pro Schuljahr bewilligt werden.
 
+###### Art. 36b \* Urlaub für die Betreuung eines Kindes, das aufgrund einer Krankheit oder eines Unfalls schwer erkrankt ist
+
+<sup>1</sup> Hat die Lehrperson Anspruch auf eine Betreuungsentschädigung im Sinne von Artikel 16n bis 16s EOG, weil ihr Kind wegen Krankheit oder Unfall gesundheitlich schwer beeinträchtigt ist, so hat sie Anspruch auf einen Betreuungsurlaub von höchstens vierzehn Wochen.
+
+<sup>2</sup> Der Betreuungsurlaub ist innerhalb einer Rahmenfrist von 18 Monaten zu beziehen. Die Rahmenfrist beginnt mit dem Tag, für den das erste Taggeld bezogen wird.
+
+<sup>3</sup> Wenn beide Elternteile arbeiten, hat jeder Anspruch auf einen Betreuungsurlaub von bis zu sieben Wochen. Sie können vereinbaren, den Urlaub auf andere Weise zu teilen.
+
+<sup>4</sup> Der Urlaub kann auf einmal oder tageweise bezogen werden, wobei die Schulorganisation so weit wie möglich zu berücksichtigen ist.
+
+<sup>5</sup> Die Entschädigung der Ausgleichskasse gehört dem Arbeitgeber, welcher weiterhin den vollen Lohn auszahlt.
+
+<sup>6</sup> Stellt die Ausgleichskasse fest, dass die Lehrperson die Voraussetzungen für die Gewährung von Betreuungsgeld im Sinne der Artikel 16n bis 16s EOG nicht erfüllt, so gilt der Urlaub, den sie genommen hätte, als unbezahlter Urlaub.
+
+<sup>7</sup> Es gelten die Artikel 16n bis 16s EOG.
+
 ###### Art. 37 Beerdigung eines Arbeitskollegen oder eines nahen Familienangehörigen eines Arbeitskollegen
 
 <sup>1</sup> Bei der Beerdigung eines Arbeitskollegen oder eines nahen Familienangehörigen eines Arbeitskollegen ist die Schuldirektion dafür verantwortlich, das Personal zu bezeichnen, das an der Beerdigung teilnimmt, wobei der Schulbetrieb nicht beeinträchtigt werden darf.
@@ -696,6 +712,7 @@ CSW BO/Abl. 27/2012
 | 23.12.2020 | 01.01.2021 | Art. 36 Abs. 2 | aufgehoben | RO/AGS 2020-129 |
 | 23.12.2020 | 01.01.2021 | Art. 36 Abs. 3 | geändert | RO/AGS 2020-129 |
 | 23.12.2020 | 01.01.2021 | Art. 36a | eingefügt | RO/AGS 2020-129 |
+| 23.12.2020 | 01.07.2021 | Art. 36b | eingefügt | RO/AGS 2020-129 |
 | 23.12.2020 | 01.01.2021 | Art. 48 | Titel geändert | RO/AGS 2020-129 |
 | 23.12.2020 | 01.01.2021 | Art. 59 Abs. 1 | geändert | RO/AGS 2020-129 |
 
@@ -769,6 +786,7 @@ CSW BO/Abl. 27/2012
 | Art. 36 Abs. 2 | 23.12.2020 | 01.01.2021 | aufgehoben | RO/AGS 2020-129 |
 | Art. 36 Abs. 3 | 23.12.2020 | 01.01.2021 | geändert | RO/AGS 2020-129 |
 | Art. 36a | 23.12.2020 | 01.01.2021 | eingefügt | RO/AGS 2020-129 |
+| Art. 36b | 23.12.2020 | 01.07.2021 | eingefügt | RO/AGS 2020-129 |
 | Art. 45 Abs. 1 | 18.12.2019 | 01.01.2020 | geändert | RO/AGS 2020-011 |
 | Art. 46 Abs. 1, c) | 18.12.2019 | 01.01.2020 | geändert | RO/AGS 2020-011 |
 | Art. 46 Abs. 1, d) | 18.12.2019 | 01.01.2020 | geändert | RO/AGS 2020-011 |
