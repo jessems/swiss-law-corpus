@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "732.1.11"
 title: "Reglement über die Gebäudeversicherung, die Prävention und die Hilfeleistungen bei Brand und Elementarschäden"
 lang: "de"
-version: "2018-07-01"
-source: "https://www.lexfind.ch/tolv/26721/de"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/207526/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5814"
 format: "pdf"
 ---
@@ -13,11 +13,10 @@ format: "pdf"
 Reglement über die Gebäudeversicherung, die Prävention
 und die Hilfeleistungen bei Brand und Elementarschäden
 (KGVR)
-vom 18.06.2018 (Fassung in Kraft getreten am 01.07.2018)
+vom 18.06.2018 (Fassung in Kraft getreten am 01.07.2021)
 
 Der Staatsrat des Kantons Freiburg
-gestützt auf Artikel 21 des Gesetzes vom 9. September 2016 über die Ge bäudeversicherung, die Prävention und die Hilfeleistungen bei Brand und
-Elementarschäden (das Gesetz);
+gestützt auf Artikel 21 des Gesetzes vom 9. September 2016 über die Gebäudeversicherung, die Prävention und die Hilfeleistungen bei Brand und Elementarschäden (das Gesetz);
 auf Antrag der Sicherheits- und Justizdirektion,
 
 beschliesst:
@@ -58,36 +57,34 @@ Art. 5
 Übermittlung der Jahresrechnung und des Berichts an den
 Grossen Rat
 1
-Die Jahresrechnung und der jährliche Geschäftsbericht werden dem
-Grossen Rat zur Kenntnisnahme übermittelt.
+Die Jahresrechnung und der jährliche Geschäftsbericht werden dem Grossen
+Rat zur Kenntnisnahme übermittelt.
 Art. 6
 Ernennungen innerhalb der Direktion
 1
-Die Stellvertreterin oder der Stellvertreter der Direktorin oder des Direktors der KVG wird vom Verwaltungsrat auf Vorschlag der Direktorin oder
-des Direktors ernannt.
+Die Stellvertreterin oder der Stellvertreter der Direktorin oder des Direktors
+der KVG wird vom Verwaltungsrat auf Vorschlag der Direktorin oder des
+Direktors ernannt.
 2
 Der Verwaltungsrat genehmigt die Zusammensetzung des Direktionsrats
 und die Ernennung dessen Mitglieder.
 Art. 7
 Kompetenzen des Direktionsrats und der Kader
 1
-Die Befugnisse und Kompetenzen des Direktionsrats und der übrigen Kader werden im allgemeinen Organisationsreglement der KGV festgelegt.
+Die Befugnisse und Kompetenzen des Direktionsrats und der übrigen Kader
+werden im allgemeinen Organisationsreglement der KGV festgelegt.
 Art. 8
 Übertragung von Kompetenzen
 1
-Die Übertragung von Kompetenzen und weitere Vertretungsbefugnisse
-werden im allgemeinen Organisationsreglement der KGV festgelegt.
-1.2
-
-Staatsrat
-
+Die Übertragung von Kompetenzen und weitere Vertretungsbefugnisse werden im allgemeinen Organisationsreglement der KGV festgelegt.
+1.2 Staatsrat
 Art. 9
 1
 Neben den im Gesetz festgelegten Befugnissen hat der Staatsrat folgende
 Zuständigkeiten:
 a) allenfalls Festlegung des Betrags des versicherten Kapitals, auf dem
-eine Gesellschaft, die Brandschutzversicherung im Kanton anbietet,
-den gesetzmässigen Beitrag entrichten muss;
+eine Gesellschaft, die Brandschutzversicherung im Kanton anbietet, den
+gesetzmässigen Beitrag entrichten muss;
 b) Schlichtung in Streitfällen über die Vereinbarung zwischen der KGV
 und den Privatversicherern.
 2
@@ -99,7 +96,8 @@ Allgemeines
 Art. 10
 Gebühren
 1
-Die KGV kann für ihre Leistungen gemäss den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege Gebühren und Spesen erheben.
+Die KGV kann für ihre Leistungen gemäss den Bestimmungen des Gesetzes
+über die Verwaltungsrechtspflege Gebühren und Spesen erheben.
 
 2
 
@@ -121,7 +119,8 @@ Leistungen der KGV.
 Art. 12
 Zielwert der Reserven
 1
-Der Zielwert der Reserven muss regelmässig vom Verwaltungsrat überprüft werden, um insbesondere Folgendes zu berücksichtigen:
+Der Zielwert der Reserven muss regelmässig vom Verwaltungsrat überprüft
+werden, um insbesondere Folgendes zu berücksichtigen:
 a) die Entwicklung des Kapitals und der versicherten Risiken;
 b) die Deckung durch die Rückversicherung;
 c) die Risiken in Zusammenhang mit Vermögens- und Immobilienanlagen.
@@ -139,9 +138,10 @@ Art. 15
 Schwankungsfonds
 1
 Die KGV äufnet einen Fonds, um die Schwankungen beim Bedarf in den
-Bereichen Prävention und Hilfeleistungen aufzufangen.
+Bereichen Prävention und Hilfeleistungen aufzufangen. Sie kann auch andere
+Schwankungsfonds für einen oder mehrere spezifische Bereiche der Prävention und der Hilfeleistungen einrichten.
 2
-Sie bildet auch Wertschwankungsreserven für die Geld- und Immobilien anlagen.
+Sie bildet auch Wertschwankungsreserven für die Geld- und Immobilienanlagen.
 3
 Der Verwaltungsrat entscheidet über die Äufnung und Verwendung dieser
 Fonds.
@@ -150,28 +150,25 @@ Kompetenzen und Modalitäten
 1
 Der Entscheid, einen Teil des Gewinns zur Prämiensenkung zu verwenden,
 obliegt dem Verwaltungsrat, der die diesbezüglichen Modalitäten bestimmt.
-
 3
 
 Gebäudeversicherung, Prävention und Hilfeleistungen bei Brand – R
 
 732.1.11
 
-2
-
 Dieser Entscheid erfolgt zum Zeitpunkt der Genehmigung des Jahresbudgets.
 3
 Die Senkung erfolgt ausschliesslich auf der Grundprämie bei der nächsten
-jährlichen Prämienrechnung und wird der- oder demjenigen gewährt, die
-oder der zu jenem Zeitpunkt Eigentümerin oder Eigentümer ist.
-2.2
+jährlichen Prämienrechnung und wird der- oder demjenigen gewährt, die oder
+der zu jenem Zeitpunkt Eigentümerin oder Eigentümer ist.
+2
 
-Höhe des Präventionsbeitrags
-
+2.2 Beitragssatz für Prävention, Brandbekämpfung und
+Hilfeleistungen
 Art. 17
 1
-Der maximale Anteil des Präventionsbeitrags darf nicht mehr als 30 % der
-Netto-Versicherungsprämie (Grundprämie und Zuschlagsprämien) betragen.
+Der maximale Beitragssatz für Prävention, Brandbekämpfung und Hilfeleistungen darf nicht dauerhaft mehr als 30 % der Netto-Versicherungsprämie
+(Grundprämie und Zuschlagsprämien) betragen.
 2.3
 
 Finanzierung der Prävention und der Schadensbekämpfung
@@ -189,8 +186,8 @@ Neben den spezifischen Massnahmen nach den nachfolgenden Abschnitten
 a) eine Kompetenz- und Beratungsstelle für Gebäudesicherheit bei Brand
 und Naturgefahren;
 b) Ausbildungen in diesen Bereichen;
-c) ein Kompetenzzentrum im Bereich der Prävention gegen Brand und
-für weitere Aufgaben der Feuerwehr.
+c) ein Kompetenzzentrum im Bereich der Prävention gegen Brand und für
+weitere Aufgaben der Feuerwehr.
 Art. 20
 Subventionen an Hauseigentümerinnen und Hauseigentümer
 1
@@ -211,18 +208,17 @@ Gebäudeversicherung, Prävention und Hilfeleistungen bei Brand – R
 Art. 21
 Entschädigungen an die öffentlichen Körperschaften
 1
-Die KGV trägt oder subventioniert die Kosten der Feuerwehrausbildung
-auf kantonaler Ebene.
+Die KGV trägt oder subventioniert die Kosten der Feuerwehrausbildung auf
+kantonaler Ebene.
 2
-Sie zahlt den Gemeinden Entschädigungen für die Aufgaben, die sie im
-Zusammenhang mit der Prävention gegen Brand und Naturgefahren übernehmen.
+Sie zahlt den Gemeinden Entschädigungen für die Aufgaben, die sie im Zusammenhang mit der Prävention gegen Brand und Naturgefahren übernehmen.
 3
-Anstatt Entschädigungen zu zahlen, kann sie direkt die notwendigen Geräte und Ausrüstungen bereitstellen.
+Anstatt Entschädigungen zu zahlen, kann sie direkt die notwendigen Geräte
+und Ausrüstungen bereitstellen.
 Art. 22
 Weitere Verpflichtungen
 1
-Ferner kann die KGV bestimmte Studien, Massnahmen und Aktionen in
-ihren Kompetenzbereichen unterstützen.
+Ferner kann die KGV bestimmte Studien, Massnahmen und Aktionen in ihren Kompetenzbereichen unterstützen.
 3
 3.1
 
@@ -236,18 +232,21 @@ Die KGV ist das Kompetenzzentrum im Bereich der Prävention gegen
 Brand und Naturgefahren, die Gebäude betreffen können.
 2
 Sie ist die kantonale Behörde für Brandschutz gemäss den eidgenössischen
-Brandschutzvorschriften und dem interkantonalen Konkordat. Dazu sorgt
-sie für die Einhaltung der Brandschutzvorschriften und prüft, ob die Konzepte und Nachweise zum Brandschutz vollständig, verständlich und glaubwürdig sind.
+Brandschutzvorschriften und dem interkantonalen Konkordat. Dazu sorgt sie
+für die Einhaltung der Brandschutzvorschriften und prüft, ob die Konzepte
+und Nachweise zum Brandschutz vollständig, verständlich und glaubwürdig
+sind.
 3
 Ihre Tätigkeit erfasst folgende Bereiche:
-a) Erstellen von Gutachten in den Bereichen Raumplanung und Bauwesen gemäss der entsprechenden Gesetzgebung;
+a) Erstellen von Gutachten in den Bereichen Raumplanung und Bauwesen
+gemäss der entsprechenden Gesetzgebung;
 b) Kontrolle der Gebäude, Infrastrukturen und Anlagen gemäss den diesbezüglich festgelegten Regeln;
 c) Beratungstätigkeit zugunsten der Hauseigentümerinnen und Hauseigentümer, der Behörden und beteiligter Drittpersonen;
-d) Ausbildungstätigkeit für Personen, die in ihren Kompetenzbereichen
-tätig sind;
+d) Ausbildungstätigkeit für Personen, die in ihren Kompetenzbereichen tätig sind;
 e) Information der spezifischen Zielgruppen oder der Bevölkerung allgemein;
 f)
-Untersuchungen von Brandfällen, wenn die Brandursache im Zusam menhang mit ihren Kompetenzbereichen steht;
+
+Untersuchungen von Brandfällen, wenn die Brandursache im Zusammenhang mit ihren Kompetenzbereichen steht;
 5
 
 Gebäudeversicherung, Prävention und Hilfeleistungen bei Brand – R
@@ -263,14 +262,14 @@ die Hauseigentümerinnen und Hauseigentümer und an die betroffenen
 Die KGV ist zuständig für die Organisation des Kaminfegerwesens im
 Kanton Freiburg.
 5
-In ihren Kompetenzbereichen ist die KGV die Zertifizierungs- und Akkre ditierungsbehörde für Personen und Unternehmen.
+In ihren Kompetenzbereichen ist die KGV die Zertifizierungs- und Akkreditierungsbehörde für Personen und Unternehmen.
 6
 Die Einzelheiten und die Organisation der Prävention werden in einem besonderen Reglement festgelegt.
 Art. 24
 Gutachten in den Bereichen Raumplanung und Bauwesen
 1
-Die KGV ist sowohl auf kantonaler als auch auf kommunaler Ebene die
-zuständige Behörde für Gutachten in ihren Kompetenzbereichen für sämtli che Baubewilligungsverfahren.
+Die KGV ist sowohl auf kantonaler als auch auf kommunaler Ebene die zuständige Behörde für Gutachten in ihren Kompetenzbereichen für sämtliche
+Baubewilligungsverfahren.
 2
 Gleiches gilt für erforderliche Gutachten im Rahmen von Raumplanungsmassnahmen oder im Fall von Gebäuden oder Anlagen, die gemäss Bundesgesetzgebung nicht den kantonalen Verfahren unterstellt sind.
 Art. 25
@@ -306,8 +305,7 @@ Art. 27
 Zuständige Behörden
 1
 Die Gemeinde ist die zuständige Behörde für die Sicherheit der Gebäude.
-Subsidiär kann die Oberamtsperson Massnahmen veranlassen, die in der
-Baugesetzgebung vorgesehen sind.
+Subsidiär kann die Oberamtsperson Massnahmen veranlassen, die in der Baugesetzgebung vorgesehen sind.
 2
 Die KGV unterstützt die Gemeinden fachlich, indem sie die Kontrolle der
 Gebäude durchführt, die ein erhöhtes Risiko für Personen darstellen.
@@ -328,8 +326,7 @@ Art. 28
 
 Kommunale Brandschutzfachfrau / kommunaler Brandschutzfachmann
 1
-Die KGV ist zuständig für die Akkreditierung der Personen, die als kommunale Brandschutzfachfrauen und kommunale Brandschutzfachmänner
-anerkannt sind.
+Die KGV ist zuständig für die Akkreditierung der Personen, die als kommunale Brandschutzfachfrauen und kommunale Brandschutzfachmänner anerkannt sind.
 2
 Die KGV legt die Dauer, das Gebiet und die Akkreditierungsvoraussetzungen für die kommunalen Fachpersonen Brandschutz fest, insbesondere auf
 der Grundlage einer Kompetenzprüfung, einer Grundausbildung und der
@@ -347,9 +344,8 @@ Die KGV regelt die Einzelheiten.
 Art. 30
 Festgestellte Mängel
 1
-Wenn bei den Kontrollen schwerwiegende Mängel festgestellt werden,
-wird die zuständige Behörde sofort benachrichtigt, damit sie unverzüglich
-die erforderlichen Massnahmen ergreifen kann.
+Wenn bei den Kontrollen schwerwiegende Mängel festgestellt werden, wird
+die zuständige Behörde sofort benachrichtigt, damit sie unverzüglich die erforderlichen Massnahmen ergreifen kann.
 
 7
 
@@ -357,12 +353,14 @@ Gebäudeversicherung, Prävention und Hilfeleistungen bei Brand – R
 
 732.1.11
 
+Bei anderen Mängeln muss die Eigentümerin oder der Eigentümer sie innerhalb der von der Gemeinde oder subsidiär von der Oberamtsperson gesetzten
+Frist beheben. Diese wird entsprechend dem Risiko, dem Umfang und der
+Dringlichkeit der notwendigen Arbeiten festgelegt.
+3
+Eine erneute Kontrolle findet nach Abschluss der Arbeiten oder nach Ablauf der gesetzten Frist statt. Die Behörde kann ausgehend von einer Konformitätserklärung, die von der Eigentümerin oder vom Eigentümer umfassend
+dokumentiert ist, darauf verzichten.
 2
 
-Bei anderen Mängeln muss die Eigentümerin oder der Eigentümer sie innerhalb der von der Gemeinde oder subsidiär von der Oberamtsperson gesetzten Frist beheben. Diese wird entsprechend dem Risiko, dem Umfang
-und der Dringlichkeit der notwendigen Arbeiten festgelegt.
-3
-Eine erneute Kontrolle findet nach Abschluss der Arbeiten oder nach Ablauf der gesetzten Frist statt. Die Behörde kann ausgehend von einer Konformitätserklärung, die von der Eigentümerin oder vom Eigentümer umfassend dokumentiert ist, darauf verzichten.
 Art. 31
 Weitere Pflichten der berechtigten Personen
 1
@@ -382,21 +380,19 @@ Allgemeine Präventionsmassnahmen
 Art. 32
 Vorsichtsmassnahmen
 1
-Jede Person muss mit Wärme, Elektrizität und anderen Energiearten, insbesondere mit Feuer und offenen Flammen, sowie mit feuergefährlichen
-Stoffen und Waren vorsichtig umgehen. Energieverbrauchende Maschinen,
-Installationen und Apparate müssen so gelagert, eingerichtet und benützt
-werden, dass Brände und Explosionen vermieden werden.
+Jede Person muss mit Wärme, Elektrizität und anderen Energiearten, insbesondere mit Feuer und offenen Flammen, sowie mit feuergefährlichen Stoffen und Waren vorsichtig umgehen. Energieverbrauchende Maschinen, Installationen und Apparate müssen so gelagert, eingerichtet und benützt werden, dass Brände und Explosionen vermieden werden.
 2
 Heissarbeiten wie Schweissen, Löten oder funkenerzeugende Schleif- und
 Schneidarbeiten dürfen nur unter Wahrung der erforderlichen Sicherheitsvorkehrungen ausgeführt werden.
 3
 Für die Sorgfaltspflicht, die jede Person sowohl privat als auch in ihrer
-beruflichen Tätigkeit einzuhalten hat, gelten die Brandschutznormen, die
-von den einschlägigen Stellen in diesem Bereich erlassen werden.
+beruflichen Tätigkeit einzuhalten hat, gelten die Brandschutznormen, die von
+den einschlägigen Stellen in diesem Bereich erlassen werden.
 4
 Insbesondere sind unter Androhung der im Gesetz vorgesehenen Strafen
 verboten:
-a) das Anzünden von Feuer jeglicher Art und Feuerwerk oder beweglicher Feuerstellen in der Nähe von leicht brennbaren Stoffen;
+a) das Anzünden von Feuer jeglicher Art und Feuerwerk oder beweglicher
+Feuerstellen in der Nähe von leicht brennbaren Stoffen;
 
 8
 
@@ -408,14 +404,14 @@ b)
 
 das Lagern von leicht brennbaren Stoffen und Waren in der Nähe von
 Gebäuden oder an Fassaden;
-c) das Lagern von eingebrachtem Heu ohne die vorgeschriebenen
-Kontrollen;
+c) das Lagern von eingebrachtem Heu ohne die vorgeschriebenen Kontrollen;
 d) das Hantieren mit feuergefährlichen Stoffen und Waren in der Nähe eines Feuers und wärme- oder funkenerzeugender Einrichtungen;
 e) das Übergiessen von Feuer mit brennbaren Flüssigkeiten;
 f)
 das Rauchen und der Umgang mit ungeschützten Flammen in Kellern,
 Estrichen, Scheunen, Ställen und an anderen Orten, wo feuer- und explosionsgefährliche Stoffe und Waren vorhanden sind;
-g) das Aufbewahren von Feuerzeugen, Streichhölzern, Feuerwerksartikeln oder anderen ähnlichen Gegenständen ohne Aufsicht oder Verhal tensmassregeln in Reichweite von Kindern oder urteilsunfähigen Personen;
+g) das Aufbewahren von Feuerzeugen, Streichhölzern, Feuerwerksartikeln
+oder anderen ähnlichen Gegenständen ohne Aufsicht oder Verhaltensmassregeln in Reichweite von Kindern oder urteilsunfähigen Personen;
 h) das Benützen und das Belassen unter Spannung von elektrischen Installationen und Apparaten mit offensichtlichen Mängeln;
 i)
 das unbeaufsichtigte Erhitzen von Ölen, Fetten und ähnlichen Stoffen;
@@ -427,14 +423,15 @@ Unkrautvernichtung mittels Abflammgerät;
 l)
 das Aufbewahren von gefährlichen Stoffen, Asche, Putzlappen, Putzfäden in brennbaren und unverschlossenen Behältern und in brandgefährdeten Räumen.
 5
-Eigentümer- und Nutzerschaft von Bauten und Anlagen müssen alle notwendigen Massnahmen bei der Organisation und beim Personal ergreifen,
-um einen ausreichenden Brandschutz zu gewährleisten. Sie sind dafür verantwortlich, dass Einrichtungen für den Brandschutz und die Brandbekämpfung sowie haustechnische Anlagen bestimmungsgemäss in Stand gehalten
-und jederzeit betriebsbereit sind.
+Eigentümer- und Nutzerschaft von Bauten und Anlagen müssen alle notwendigen Massnahmen bei der Organisation und beim Personal ergreifen, um
+einen ausreichenden Brandschutz zu gewährleisten. Sie sind dafür verantwortlich, dass Einrichtungen für den Brandschutz und die Brandbekämpfung
+sowie haustechnische Anlagen bestimmungsgemäss in Stand gehalten und jederzeit betriebsbereit sind.
 6
 Bei Arbeiten an Bauten und Anlagen müssen alle Beteiligten geeignete
 Massnahmen treffen, um gegen die durch den Bauvorgang erhöhte Brandund Explosionsgefahr wirksam vorzubeugen.
 7
-Jede Person, die einen Brand oder dessen Vorzeichen entdeckt, muss unverzüglich die gefährdeten Personen warnen, die Notfallnummer (118) wählen und die Feuerwehr verständigen.
+Jede Person, die einen Brand oder dessen Vorzeichen entdeckt, muss unverzüglich die gefährdeten Personen warnen, die Notfallnummer (118) wählen
+und die Feuerwehr verständigen.
 
 9
 
@@ -445,19 +442,20 @@ Gebäudeversicherung, Prävention und Hilfeleistungen bei Brand – R
 Art. 33
 Feuerungsverbot
 1
-Im Falle drohender Gefahr durch defekte Installationen, gefährliche provi sorische Installationen, Feuerungsanlagen in Räumen, in denen leicht brennbare Stoffe und Waren gelagert werden, oder Kamine in schlechtem Zustand
+Im Falle drohender Gefahr durch defekte Installationen, gefährliche provisorische Installationen, Feuerungsanlagen in Räumen, in denen leicht brennbare Stoffe und Waren gelagert werden, oder Kamine in schlechtem Zustand
 spricht die Gemeinde ein Feuerungsverbot aus.
 2
-Besteht eine unmittelbare Gefahr, so kann die Vertreterin oder der Vertreter der Gemeinde oder der KGV vor Ort ein unverzügliches Feuerungsverbot anordnen. Dieses Verbot wird so bald wie möglich gemäss gewohntem
-Verfahren bestätigt.
+Besteht eine unmittelbare Gefahr, so kann die Vertreterin oder der Vertreter
+der Gemeinde oder der KGV vor Ort ein unverzügliches Feuerungsverbot anordnen. Dieses Verbot wird so bald wie möglich gemäss gewohntem Verfahren bestätigt.
 Art. 34
 Mitteilung des Entscheids
 1
 Die Eigentümerin oder der Eigentümer des Gebäudes wird direkt über den
 Entscheid und die Folgen der Nichtbeachtung, das heisst einen möglichen
-Versicherungsausschluss, die Kürzung oder Streichung jeglicher Entschädi gung im Schadenfall, informiert.
+Versicherungsausschluss, die Kürzung oder Streichung jeglicher Entschädigung im Schadenfall, informiert.
 2
-Die Oberamtsperson und die KGV werden umgehend über diesen Entscheid informiert.
+Die Oberamtsperson und die KGV werden umgehend über diesen Entscheid
+informiert.
 Art. 35
 Aufhebung des Verbots
 1
@@ -474,15 +472,17 @@ Bau, Ausstattung und Nutzung der Gebäude
 Art. 36
 Technische Normen
 1
-Die geltenden Normen der Fachorgane für Bau und Prävention gegen
-Brände und Naturgefahren und die Richtlinien und Erläuterungen der KGV
-gelten für den Bau, die Ausstattung und die Nutzung der Gebäude.
+Die geltenden Normen der Fachorgane für Bau und Prävention gegen Brände und Naturgefahren und die Richtlinien und Erläuterungen der KGV gelten
+für den Bau, die Ausstattung und die Nutzung der Gebäude.
 2
 Mit ihnen werden insbesondere Anforderungen zu folgenden Punkten festgelegt:
 a) Personensicherheit;
 b) Lage und Erreichbarkeit der Gebäude;
-c) Baustoffe, Bauteile und Tragwerke;
-d) Brandabschnitte;
+c)
+d)
+
+Baustoffe, Bauteile und Tragwerke;
+Brandabschnitte;
 10
 
 Gebäudeversicherung, Prävention und Hilfeleistungen bei Brand – R
@@ -507,18 +507,13 @@ Art. 37
 Bestimmung und Veröffentlichung
 1
 Die KGV führt die Liste der geltenden Normen laufend nach und sorgt dafür, dass sie einsehbar sind.
-3.3.2
-
-Kaminfegerwesen
-
+3.3.2 Kaminfegerwesen
 Art. 38
 Organisation der Kaminreinigung und Aufsicht
 1
-Die detaillierte Organisation und die Aufsicht über die Kaminreinigung
-liegen in der Zuständigkeit der KGV; die Vorschriften und Grundsätze der
-Artikel 39–47 dieses Reglements bleiben vorbehalten.
+Die detaillierte Organisation und die Aufsicht über die Kaminreinigung liegen in der Zuständigkeit der KGV; die Vorschriften und Grundsätze der Artikel 39–47 dieses Reglements bleiben vorbehalten.
 2
-Bei Bedarf konsultiert die KGV die anderen betroffenen Stellen des Staa tes.
+Bei Bedarf konsultiert die KGV die anderen betroffenen Stellen des Staates.
 Art. 39
 Umfang der Kaminreinigungsdienstleistung
 1
@@ -527,8 +522,7 @@ Stand der Technik.
 Art. 40
 Häufigkeit der Kaminreinigung
 1
-Die Häufigkeit der Kaminreinigung wird gemäss den technischen Richtlinien, insbesondere der Vereinigung kantonaler Feuerversicherungen (VKF),
-festgelegt.
+Die Häufigkeit der Kaminreinigung wird gemäss den technischen Empfehlungen festgelegt. Sie richtet sich insbesondere nach der Art der Wärmeanlage und nach dem verwendeten Brennstoff.
 2
 Die Häufigkeit wird in einem besonderen Reglement festgelegt.
 Art. 41
@@ -537,21 +531,19 @@ Zuteilung der Konzession
 Für die Zuteilung einer Konzession und eines Kaminfegerkreises muss das
 ersuchende Unternehmen:
 a) von einer Inhaberin oder einem Inhaber eines eidgenössischen Meisterdiploms oder eines gleichwertigen Diploms geführt werden;
-b) seinen Sitz im Kanton Freiburg haben und seine Tätigkeit tatsächlich
-dort ausüben;
+b) …
+c) über das notwendige qualifizierte Personal verfügen und in der Lage
+sein, Lernende auszubilden;
 11
 
 Gebäudeversicherung, Prävention und Hilfeleistungen bei Brand – R
 
 732.1.11
 
-c)
-
-über das notwendige qualifizierte Personal verfügen und in der Lage
-sein, Lernende auszubilden;
 d) die übrigen, von der KGV festgelegten Voraussetzungen erfüllen.
 2
-Die Konzession wird vom Verwaltungsrat, auf Stellungnahme der Direkti on der KGV, die zuvor das Amt für Umwelt anhört, erteilt.
+Die Konzession wird vom Verwaltungsrat, auf Stellungnahme der Direktion
+der KGV, die zuvor das Amt für Umwelt anhört, erteilt.
 3
 Das Verfahren für die Erteilung der Konzession wird von der KGV auf der
 Grundlage einer öffentlichen Ausschreibung gemäss dem diesbezüglichen
@@ -561,12 +553,13 @@ Dauer der Konzession
 1
 Die Konzession wird jeweils für fünf Jahre erteilt.
 2
-Ihre Wirkung erlischt vollständig am Ende des Monats, in dem die Inhabe rin oder der Inhaber des Unternehmens Anspruch auf eine Altersrente gemäss dem Bundesgesetz über die Alters- und Hinterlassenenversicherung erhält.
+Ihre Wirkung erlischt vollständig am Ende des Monats, in dem die Inhaberin oder der Inhaber des Unternehmens Anspruch auf eine Altersrente gemäss
+dem Bundesgesetz über die Alters- und Hinterlassenenversicherung erhält.
 Art. 43
 Verlängerung der Konzession
 1
 Auf Stellungnahme der Direktion der KGV und des Amts für Umwelt kann
-die Konzession jeweils um maximal fünf Jahre verlängert werden.
+die Konzession nach einem erneuten Erteilungsverfahren jeweils um maximal fünf Jahre verlängert werden.
 2
 Zusätzlich zur Einhaltung der Erteilungskriterien kann die Konzession nur
 verlängert werden, wenn die Anforderungen zur Qualitätssicherung gemäss
@@ -598,23 +591,31 @@ Gebäudeversicherung, Prävention und Hilfeleistungen bei Brand – R
 Art. 46
 Kaminfegertarif
 1
-Die Kosten der verschiedenen Kaminreinigungsleistungen sind in allen
-Kreisen einheitlich.
+Die Kosten der verschiedenen Kaminreinigungsleistungen werden unter Berücksichtigung der technischen Empfehlungen und der branchenüblichen
+Löhne festgelegt.
 2
-Der Tarif der Leistungen umfasst:
-a) eine Grundtaxe zur Deckung der allgemeinen Kosten, das heisst der
-Kosten, die nicht direkt jedem einzelnen Objekt zugeschrieben werden
-können;
-b) eine Objekttaxe gemäss einer Zeitpauschale, die für die Ausführung
-der Arbeit veranschlagt wird;
-c) Spezialfälle.
+Stundenansatz (ohne MWST) für die Berechnung der Grundtaxe, der Objekttaxe und des Tarifs nach Zeitaufwand:
+a) Kaminfegermeister/in, Gesellen
+Fr. 72.– bis 88.–
+b) Lernende (nur für die Arbeit nach tatsächlichem Zeitaufwand)
+Fr. 25.– bis 30.–
+c) …
+2a
+Die Grundtaxe entspricht 17 Arbeitsminuten gemäss dem Stundenansatz
+des Kaminfegermeisters. Bei Mehrfamilienhäusern mit Einzelfeuerungen, die
+im gleichen Arbeitsgang gereinigt werden, entspricht die Grundtaxe 5 Minuten pro Wohnung, mindestens aber 17 Minuten pro Gebäude.
+2b
+Zusätzliche Arbeiten sind fakultativ und nicht tarifiert. Die Mehrkosten für
+die alkalische Heizkesselreinigung (zeitlicher Mehraufwand, Material) dürfen
+50 % der Kosten einer ordentlichen, mechanischen Reinigung ohne Grundtaxe nicht überschreiten.
 3
-Der Tarif wird in einem Reglement der KGV festgelegt.
+Der Tarif wird im Spezialreglement festgelegt.
 Art. 47
 Kaminfegermeisterverband des Kantons Freiburg
 1
 Der Kaminfegermeisterverband des Kantons Freiburg nimmt eine Informationsfunktion gegenüber der Öffentlichkeit wahr und vermittelt im
-Streitfall zwischen Eigentümerinnen und Eigentümern und Kaminfegerinnen und Kaminfegern.
+Streitfall zwischen Eigentümerinnen und Eigentümern und Kaminfegerinnen
+und Kaminfegern.
 2
 Der Verband sorgt ferner auch für Vertretung für alle Aufgaben der Kaminfegerinnen und Kaminfeger, falls eine Kaminfegerin oder ein Kaminfeger
 verhindert ist.
@@ -624,16 +625,9 @@ Brandschutztechnische Einrichtungen
 
 Art. 48
 
-Zulassung für technische Brandschutzanlagen – Zugelassene
-Person oder Unternehmung
+Zulassung für technische Brandschutzanlagen – Zugelassene Person oder Unternehmung
 1
-Die KGV bestimmt die Arten technischer Anlagen, die eine Installations zulassung erfordern, und die Voraussetzungen für die Erteilung der Zulassung.
-2
-Die KGV ist die zuständige Behörde für die Erteilung von Zulassungen an
-Personen oder Unternehmungen, die auf dem Gebiet des Kantons Freiburg
-technische Brandschutzanlagen ganz oder teilweise installieren, umbauen,
-verändern, reparieren oder warten möchten; die Anerkennung durch die
-VKF bleibt vorbehalten.
+Die KGV bestimmt die Arten technischer Anlagen, die eine Installationszulassung erfordern, und die Voraussetzungen für die Erteilung der Zulassung.
 
 13
 
@@ -641,14 +635,20 @@ Gebäudeversicherung, Prävention und Hilfeleistungen bei Brand – R
 
 732.1.11
 
+Die KGV ist die zuständige Behörde für die Erteilung von Zulassungen an
+Personen oder Unternehmungen, die auf dem Gebiet des Kantons Freiburg
+technische Brandschutzanlagen ganz oder teilweise installieren, umbauen,
+verändern, reparieren oder warten möchten; die Anerkennung durch die VKF
+bleibt vorbehalten.
+2
+
 Art. 49
 
 Zulassung für technische Brandschutzanlagen – Zulassungsvoraussetzungen
 1
-Für eine Installationszulassung muss die Person oder die Unternehmung
-folgende Voraussetzungen erfüllen:
-a) Inhaberin eines Fähigkeitszeugnisses im Baubereich sein oder über
-eine gleichwertige Ausbildung verfügen;
+Für eine Installationszulassung muss die Person oder die Unternehmung folgende Voraussetzungen erfüllen:
+a) Inhaberin eines Fähigkeitszeugnisses im Baubereich sein oder über eine
+gleichwertige Ausbildung verfügen;
 b) erfolgreich eine Ausbildung im Zusammenhang mit der von der KGV
 anerkannten technischen Anlage absolviert haben;
 c) die im Kanton geltenden Brandschutzvorschriften kennen;
@@ -668,7 +668,8 @@ Zulassung
 Die Zulassung kann alle vier Jahre erneuert werden.
 2
 Jede Erneuerung der Zulassung ist an folgende Voraussetzungen gebunden:
-a) die Teilnahme an einer anerkannten Weiterbildung in einem Rhythmus, der in einem besonderen Reglement festgelegt wird;
+a) die Teilnahme an einer anerkannten Weiterbildung in einem Rhythmus,
+der in einem besonderen Reglement festgelegt wird;
 b) die Qualität der Leistungen.
 Art. 52
 
@@ -678,27 +679,28 @@ Die Zulassung kann von der KGV entzogen werden, wenn die Umstände
 dies rechtfertigen, namentlich wenn die Inhaberin oder der Inhaber der Zulassung:
 a) eine der Voraussetzungen nach Artikel 49 dieses Reglements nicht
 mehr erfüllt;
-b) fachliche Unfähigkeit oder schwerwiegende oder wiederholte Nachlässigkeit zeigt;
-c) sich weigert oder häufig vergisst, die Dokumentation über die technische Brandschutzanlage zu übermitteln;
 
 14
 
 Gebäudeversicherung, Prävention und Hilfeleistungen bei Brand – R
 
+b)
+c)
 d)
 
 e)
 
 732.1.11
 
-ihre oder seine technischen Fachkenntnisse nicht auf dem neusten
-Stand hält, insbesondere indem er oder sie nicht an den Weiterbildungen teilnimmt;
-die Weisungen der KGV zu ihrer oder seiner Tätigkeit nicht respek tiert.
+fachliche Unfähigkeit oder schwerwiegende oder wiederholte Nachlässigkeit zeigt;
+sich weigert oder häufig vergisst, die Dokumentation über die technische Brandschutzanlage zu übermitteln;
+ihre oder seine technischen Fachkenntnisse nicht auf dem neusten Stand
+hält, insbesondere indem er oder sie nicht an den Weiterbildungen teilnimmt;
+die Weisungen der KGV zu ihrer oder seiner Tätigkeit nicht respektiert.
 
 Art. 53
 
-Zulassung für technische Brandschutzanlagen – Folgen einer
-Installation ohne Zulassung
+Zulassung für technische Brandschutzanlagen – Folgen einer Installation ohne Zulassung
 1
 Die KGV subventioniert keine Anlagen, die von einer Person oder einem
 Unternehmen ohne Zulassung installiert, umgebaut, verändert, repariert und
@@ -712,7 +714,7 @@ Vorprüfung und Kontrollen der technischen Brandschutzanlagen
 1
 Gemäss den einschlägigen Richtlinien muss die Eigentümerin oder der
 Eigentümer, ihre oder seine bevollmächtigte Person oder die Installateurin
-oder der Installateur der KGV jegliches Anlagenprojekt vor dessen Umset zung unterbreiten.
+oder der Installateur der KGV jegliches Anlagenprojekt vor dessen Umsetzung unterbreiten.
 2
 Die KGV kann Kontrollen von Anlagen während oder nach der Installation
 durchführen oder durchführen lassen.
@@ -729,19 +731,16 @@ deren Inbetriebnahme oder später.
 2
 Nach Abschluss von Montage- und Auswechselarbeiten reicht die Installateurin oder der Installateur der Gemeinde und der KGV ein:
 a) eine Konformitätserklärung gemäss Artikel 166 des Raumplanungsund Baugesetzes vom 2. Dezember 2008;
-b) eine Kopie der Konformitätserklärung gemäss Bundesrecht.
-
 15
 
 Gebäudeversicherung, Prävention und Hilfeleistungen bei Brand – R
 
 732.1.11
 
+b) eine Kopie der Konformitätserklärung gemäss Bundesrecht.
 3
-
-Wenn die Gemeinde oder die KGV anlässlich einer Kontrolle feststellt,
-dass die Anlage Gefahren aufweist oder die Sicherheitsvorgaben nicht mehr
-erfüllt, muss die zuständige Behörde verständigt werden.
+Wenn die Gemeinde oder die KGV anlässlich einer Kontrolle feststellt, dass
+die Anlage Gefahren aufweist oder die Sicherheitsvorgaben nicht mehr erfüllt, muss die zuständige Behörde verständigt werden.
 3.4
 
 Prävention gegen Elementarschäden
@@ -752,7 +751,7 @@ Schutzziele
 Die KGV legt die Schutzziele für jede einzelne Naturgefahr gemäss deren
 Schadenspotenzial fest.
 2
-Aufgrund dieser Schutzziele fordert die KGV die notwendigen Präventi onsmassnahmen.
+Aufgrund dieser Schutzziele fordert die KGV die notwendigen Präventionsmassnahmen.
 Art. 57
 Präventionsmassnahmen
 1
@@ -760,8 +759,8 @@ Die KGV kann Schutzmassnahmen verlangen beim Bau, beim Umbau und
 bei der Erweiterung eines Gebäudes, das einer Naturgefahr ausgesetzt ist,
 wenn das Risiko erwiesen ist.
 2
-Wenn ein bereits erbautes Gebäude renoviert, umgebaut oder erweitert
-wird, müssen die von der KGV geforderten Präventionsmassnahmen verhältnismässig sein.
+Wenn ein bereits erbautes Gebäude renoviert, umgebaut oder erweitert wird,
+müssen die von der KGV geforderten Präventionsmassnahmen verhältnismässig sein.
 Art. 58
 Erdbebensicherheit
 1
@@ -772,11 +771,10 @@ Tragwerksnormen des Schweizerischen Ingenieur- und Architektenvereins
 (SIA) einhält.
 2
 Baugesuche für Werke, die einen erhöhten Schutz erfordern, müssen ein
-Erdbebenkonzept enthalten; bei Baugesuchen, die einen wesentlichen Umbau eines solchen Werks zum Gegenstand haben, ist eine Evaluation der
-Erdbebensicherheit erforderlich.
+Erdbebenkonzept enthalten; bei Baugesuchen, die einen wesentlichen Umbau
+eines solchen Werks zum Gegenstand haben, ist eine Evaluation der Erdbebensicherheit erforderlich.
 3
-Nach Abschluss der Bauarbeiten eines Werks, das einen erhöhten Schutz
-erfordert, muss der KGV ein Konformitätsnachweis für Erdbebensicherheit
+Nach Abschluss der Bauarbeiten eines Werks, das einen erhöhten Schutz erfordert, muss der KGV ein Konformitätsnachweis für Erdbebensicherheit
 eingereicht werden.
 4
 Die KGV legt das Verfahren und die erforderlichen Dokumente fest.
@@ -785,12 +783,9 @@ Die KGV legt das Verfahren und die erforderlichen Dokumente fest.
 
 Gebäudeversicherung, Prävention und Hilfeleistungen bei Brand – R
 
-4
-
 732.1.11
 
-Bekämpfung von Brand und Elementarschäden
-
+4 Bekämpfung von Brand und Elementarschäden
 Art. 59
 Organisation
 1
@@ -809,7 +804,8 @@ in einer Vereinbarung zwischen der KGV und der Kantonspolizei festgelegt.
 Art. 61
 Alarme – Individuelle Mobilisierung
 1
-Jede und jeder Angehörige der Feuerwehr muss über ein Telekommunika tionsmittel verfügen, über das sie oder er von der Einsatz- und Alarmzentrale mobilisiert werden kann.
+Jede und jeder Angehörige der Feuerwehr muss über ein Telekommunikationsmittel verfügen, über das sie oder er von der Einsatz- und Alarmzentrale
+mobilisiert werden kann.
 2
 Die Kommandantin oder der Kommandant oder die von ihr oder ihm bezeichnete Offiziersperson muss jederzeit erreichbar sein.
 Art. 62
@@ -828,8 +824,8 @@ Vor dem Dienstantritt füllt jede und jeder Angehörige der Feuerwehr einen
 medizinischen Fragebogen zu ihrer oder seiner Diensttauglichkeit aus. Sie
 oder er kann einer ärztlichen Untersuchung unterzogen werden.
 2
-Die Atemschutzgeräteträgerinnen und -träger werden vorgängig ärztlich
-untersucht. Diese Untersuchungen werden periodisch wiederholt und können Leistungstests umfassen.
+Die Atemschutzgeräteträgerinnen und -träger werden vorgängig ärztlich untersucht. Diese Untersuchungen werden periodisch wiederholt und können
+Leistungstests umfassen.
 
 17
 
@@ -837,9 +833,9 @@ Gebäudeversicherung, Prävention und Hilfeleistungen bei Brand – R
 
 732.1.11
 
+Die KGV bestimmt das Nähere in Richtlinien, die im Rahmen der Empfehlungen der Feuerwehr Koordination Schweiz erlassen werden.
 3
 
-Die KGV bestimmt das Nähere in Richtlinien, die im Rahmen der Empfehlungen der Feuerwehr Koordination Schweiz erlassen werden.
 Art. 64
 Doppelte Einteilung
 1
@@ -849,14 +845,14 @@ Freiwilliger in dasjenige ihrer oder seines Arbeitsorts eingeteilt werden.
 Diese zweite Einteilung bedarf der Zustimmung des Gemeinderats der
 Wohngemeinde.
 3
-Die betreffenden Feuerwehrkommandanten regeln die Einzelheiten im
-Rahmen von Richtlinien der KGV.
+Die betreffenden Feuerwehrkommandanten regeln die Einzelheiten im Rahmen von Richtlinien der KGV.
 Art. 65
 Kaderbeförderungsbedingungen
 1
 Die Beförderung zu den verschiedenen Graden erfolgt unter folgenden Bedingungen:
 a) Unteroffiziersperson: Besuch von Kaderkursen;
-b) Offiziersperson: Besuch von Kursen für Unteroffiziere und erfolgreiche Absolvierung eines kantonalen Offizierskurses;
+b) Offiziersperson: Besuch von Kursen für Unteroffiziere und erfolgreiche
+Absolvierung eines kantonalen Offizierskurses;
 c) Kommandantin oder Kommandant: erfolgreicher Besuch der unter den
 Buchstaben a und b erwähnten Kurse und Absolvierung eines kantonalen Kommandantenkurses.
 2
@@ -869,13 +865,14 @@ eines Stützpunktes wahrnimmt.
 Art. 66
 Ernennung der Kommandantin oder des Kommandanten
 1
-Die Kommandantin oder der Kommandant wird vom Gemeinderat ernannt. Diese Ernennung kann nur im Einvernehmen mit der Oberamtsperson und der KGV erfolgen. Die Kommandantin oder der Kommandant wird
-von der Oberamtsperson vereidigt.
+Die Kommandantin oder der Kommandant wird vom Gemeinderat ernannt.
+Diese Ernennung kann nur im Einvernehmen mit der Oberamtsperson und
+der KGV erfolgen. Die Kommandantin oder der Kommandant wird von der
+Oberamtsperson vereidigt.
 Art. 67
 Ernennung des Kaders
 1
-Die Subalternoffiziersleute werden auf Vorschlag des Stabes und nach
-Stellungnahme der Feuerkommission vom Gemeinderat ernannt.
+Die Subalternoffiziersleute werden auf Vorschlag des Stabes und nach Stellungnahme der Feuerkommission vom Gemeinderat ernannt.
 2
 Die Unteroffiziersleute werden vom Stab ernannt.
 18
@@ -896,16 +893,18 @@ Für Hilfegesuche ausserhalb der Gemeinde finden die von der KGV aufgestellten A
 Erfordert ein Brandfall den Einsatz der benachbarten Orte, so wird das
 Kommando des ganzen Einsatzes von der Kommandantin oder vom Kommandanten des Ortes, in dem sich der Brand befindet, geführt.
 5
-Sie oder er kann eine andere Kommandantin oder einen anderen Komman danten eines anwesenden Korps zur Führung des Einsatzes beiziehen.
+Sie oder er kann eine andere Kommandantin oder einen anderen Kommandanten eines anwesenden Korps zur Führung des Einsatzes beiziehen.
 6
-Verträge und Abmachungen zwischen Gemeinden für die erste Hilfe blei ben vorbehalten.
+Verträge und Abmachungen zwischen Gemeinden für die erste Hilfe bleiben vorbehalten.
 7
-Die Kommandantin oder der Kommandant sorgt dafür, dass die Beiträge
-an die Hilfskasse des Schweizerischen Feuerwehrvereins fristgemäss bezahlt werden.
+Die Kommandantin oder der Kommandant sorgt dafür, dass die Beiträge an
+die Hilfskasse des Schweizerischen Feuerwehrvereins fristgemäss bezahlt
+werden.
 8
 Sie oder er meldet fristgerecht Krankheiten und Unfälle, die sich während
-des befohlenen Dienstes ereigneten, der Präsidentin oder dem Präsidenten
-der erwähnten Kasse, bzw. der KGV, wenn es sich um Zivilpersonen handelt, die freiwillig oder nach Aufgebot Hilfe leisteten.
+des befohlenen Dienstes ereigneten, der Präsidentin oder dem Präsidenten der
+erwähnten Kasse, bzw. der KGV, wenn es sich um Zivilpersonen handelt, die
+freiwillig oder nach Aufgebot Hilfe leisteten.
 Art. 69
 Polizeidienst
 1
@@ -940,27 +939,30 @@ Art. 72
 Organisation der Ausbildung – Kantonale Kommission
 1
 Die Kantonale Ausbildungskommission berät das kantonale Feuerwehrinspektorat im Bereich der Ausbildung und nimmt Stellung zu Projekten, die
-mit der Ausbildung zusammenhängen. Sie beteiligt sich durch ihre Fachkommission an der Erarbeitung und Umsetzung von Konzepten, Weisungen
-und Programmen im Bereich der Ausbildung.
+mit der Ausbildung zusammenhängen. Sie beteiligt sich durch ihre Fachkommission an der Erarbeitung und Umsetzung von Konzepten, Weisungen und
+Programmen im Bereich der Ausbildung.
 2
 Der Kantonalen Ausbildungskommission gehören an:
 a) die kantonale Feuerwehrinspektorin oder der kantonale Feuerinspektor
 als Präsidentin oder Präsident;
-b) die stellvertretende kantonale Feuerwehrinspektorin oder der stellver tretende kantonale Feuerwehrinspektor als Vizepräsidentin oder Vizepräsident;
+b) die stellvertretende kantonale Feuerwehrinspektorin oder der stellvertretende kantonale Feuerwehrinspektor als Vizepräsidentin oder Vizepräsident;
 c) die Präsidentinnen oder Präsidenten der Bezirkskommissionen;
-d) zwei Kommandantinnen oder Kommandanten von Feuerwehrkorps,
-die von den Feuerwehrkommandantinnen oder -kommandanten bezeichnet werden;
+d) zwei Kommandantinnen oder Kommandanten von Feuerwehrkorps, die
+von den Feuerwehrkommandantinnen oder -kommandanten bezeichnet
+werden;
 e) zwei Kommandantinnen oder Kommandanten von Stützpunkten, die
-von den Stützpunktkommandantinnen oder -kommandanten bezeichnet werden;
+von den Stützpunktkommandantinnen oder -kommandanten bezeichnet
+werden;
 f)
 eine Vertreterin oder ein Vertreter des Freiburger Feuerwehrverbandes,
 die oder der von diesem Verband bezeichnet wird.
 3
-Die Kantonale Ausbildungskommission verfügt über eine Fachkommission, der folgende Personen angehören: die stellvertretende kantonale Feuerwehrinspektorin oder der stellvertretende kantonale Feuerwehrinspektor als
+Die Kantonale Ausbildungskommission verfügt über eine Fachkommission,
+der folgende Personen angehören: die stellvertretende kantonale Feuerwehrinspektorin oder der stellvertretende kantonale Feuerwehrinspektor als
 Präsidentin oder Präsident und vier Ausbildungsspezialistinnen oder -spezialisten, die von der Kommission bezeichnet werden.
 4
-Die Amtsdauer der Mitglieder der Kantonalen Ausbildungskommission
-und der Fachkommission beträgt vier Jahre.
+Die Amtsdauer der Mitglieder der Kantonalen Ausbildungskommission und
+der Fachkommission beträgt vier Jahre.
 
 20
 
@@ -976,11 +978,12 @@ kontrolliert die Ausbildung in den Feuerwehrkorps und organisiert die regionalen
 2
 Die Bezirkskommission setzt sich aus den Feuerwehrinstruktorinnen
 und -instruktoren zusammen, die im Bezirk tätig sind. Das Präsidium wird
-von einem ihrer Mitglieder wahrgenommen, das auf Antrag der Kommission und nach Stellungnahme der Oberamtsperson für 4 Jahre von der kantonalen Feuerwehrinspektorin oder vom kantonalen Feuerwehrinspektor bezeichnet wird.
+von einem ihrer Mitglieder wahrgenommen, das auf Antrag der Kommission
+und nach Stellungnahme der Oberamtsperson für 4 Jahre von der kantonalen
+Feuerwehrinspektorin oder vom kantonalen Feuerwehrinspektor bezeichnet
+wird.
 3
-Die Bezirkskommission erstattet dem kantonalen Feuerwehrinspektorat
-Bericht. Sie unterrichtet die Oberamtsperson über ihre Tätigkeit und ihre
-Feststellungen.
+Die Bezirkskommission erstattet dem kantonalen Feuerwehrinspektorat Bericht. Sie unterrichtet die Oberamtsperson über ihre Tätigkeit und ihre Feststellungen.
 Art. 74
 Obligatorische Übungen
 1
@@ -991,7 +994,8 @@ Zudem werden besondere Übungen für die Kader, die Atemgeräteträgerinnen und 
 Zu diesen von der Kommandantin oder vom Kommandanten angeordneten
 Übungen kommt eine jährliche Einsatzübung ohne Vorankündigung, die von
 der Bezirkskommission angeordnet wird. Auf die Anordnung einer solchen
-Übung kann verzichtet werden, wenn ein Korps im Verlauf des Jahres bereits für einen Schadenfall zum Einsatz gekommen ist.
+Übung kann verzichtet werden, wenn ein Korps im Verlauf des Jahres bereits
+für einen Schadenfall zum Einsatz gekommen ist.
 Art. 75
 Obligatorische Kurse und Übungen
 1
@@ -1063,9 +1067,9 @@ Gebäudeversicherung, Prävention und Hilfeleistungen bei Brand – R
 
 732.1.11
 
+Der Gemeinderat ist hierfür und für das richtige Funktionieren der Einrichtungen verantwortlich. Werden die Wasserreserven als ungenügend befunden, so ordnet die KGV im Einvernehmen mit der Oberamtsperson die notwendigen Massnahmen an.
 2
 
-Der Gemeinderat ist hierfür und für das richtige Funktionieren der Einrich tungen verantwortlich. Werden die Wasserreserven als ungenügend befunden, so ordnet die KGV im Einvernehmen mit der Oberamtsperson die notwendigen Massnahmen an.
 Art. 83
 Kontrollen
 1
@@ -1077,24 +1081,23 @@ Inspektion der Feuerwehrkorps
 Die Inspektion hat zum Zweck zu überprüfen, ob das Feuerwehrkorps imstande ist, seine Aufgaben zu erfüllen.
 2
 Sie erstreckt sich auf die Organisation und die Führung des Korps, auf das
-Ausbildungsniveau seiner Mitglieder sowie auf den Zustand der persönlichen Ausrüstung, des Materials, der Geräte und der Räume. Sie umfasst
-eine Einsatzübung.
+Ausbildungsniveau seiner Mitglieder sowie auf den Zustand der persönlichen
+Ausrüstung, des Materials, der Geräte und der Räume. Sie umfasst eine Einsatzübung.
 3
-Sie wird unter der Leitung der Oberamtsperson und im Beisein einer Ver treterin oder eines Vertreters der Gemeindebehörde von Instruktorinnen oder
-Instruktoren durchgeführt.
+Sie wird unter der Leitung der Oberamtsperson und im Beisein einer Vertreterin oder eines Vertreters der Gemeindebehörde von Instruktorinnen oder Instruktoren durchgeführt.
 4
 Der Inspektionsbericht wird an die Oberamtsperson gerichtet. Diese nimmt
-davon Kenntnis und übermittelt ihn, gegebenenfalls mit ihren Weisungen,
-der Gemeindebehörde; die KGV erhält eine Kopie.
+davon Kenntnis und übermittelt ihn, gegebenenfalls mit ihren Weisungen, der
+Gemeindebehörde; die KGV erhält eine Kopie.
 5
 Die KGV bestimmt die Häufigkeit der Inspektionen und kann sie eingehender regeln.
 Art. 85
 Richtlinien der KGV
 1
-Die KGV kann die Anwendung von Normen, Richtlinien und Empfehlungen der Feuerwehr Koordination Schweiz zu operativen und technischen
-Fragen vorschreiben.
+Die KGV kann die Anwendung von Normen, Richtlinien und Empfehlungen der Feuerwehr Koordination Schweiz zu operativen und technischen Fragen vorschreiben.
 2
-Sie kann in den Fällen nach Gesetz oder nach diesem Reglement Richtlinien erlassen.
+Sie kann in den Fällen nach Gesetz oder nach diesem Reglement Richtlinien
+erlassen.
 3
 Sie hört vorgängig die Gemeinden und die Oberamtspersonen an.
 
@@ -1117,13 +1120,12 @@ Obligatorische Gebäudeversicherung
 Art. 86
 Ausnahmen von der obligatorischen Versicherung
 1
-Nicht im Rahmen der obligatorischen Gebäudeversicherung versichert
-sind:
+Nicht im Rahmen der obligatorischen Gebäudeversicherung versichert sind:
 a) Gebäude, deren Wert den von der KGV festgelegten Schwellenwert
 nicht erreicht;
-b) die Stadtmauern und die dazugehörenden Türme, sofern diese nicht
-verwendet werden;
-c) Tiefbauwerke wie Brücken, Staumauern, Rückhaltebecken und vergleichbare Bauten, selbst wenn diese teilweise oder vollständig gedeckt sind;
+b) die Stadtmauern und die dazugehörenden Türme, sofern diese nicht verwendet werden;
+c) Tiefbauwerke wie Brücken, Staumauern, Rückhaltebecken und vergleichbare Bauten, selbst wenn diese teilweise oder vollständig gedeckt
+sind;
 d) leichte Bauten provisorischer oder temporärer Natur wie Baracken,
 Fest- und Ausstellungshallen, nicht feste Bauten wie Traglufthallen,
 Bauten mit Plastikbedachungen;
@@ -1131,12 +1133,12 @@ e) Camping-Häuser, Wohnmobile, bewohnbare Container und vergleichbare Anlagen.
 Art. 87
 Ausschluss von der Versicherung
 1
-Die KGV kann vollständig, teilweise oder aufgrund eines Spezialrisikos
-von der obligatorischen Gebäudeversicherung ausschliessen:
+Die KGV kann vollständig, teilweise oder aufgrund eines Spezialrisikos von
+der obligatorischen Gebäudeversicherung ausschliessen:
 a) Gebäude, deren Eigentümerin oder Eigentümer sich weigert, den geltenden Vorschriften über Gebäudesicherheit und Prävention von Brand
 und Naturgefahren nachzukommen;
 b) Gebäude, die durch Naturgefahren beschädigt worden sind oder nach
-vollständiger Zerstörung durch solche Gefahren wiederaufgebaut worden sind, wenn die Eigentümerin oder der Eigentümer die von der zu ständigen Behörde angeordneten Anweisungen zur Vermeidung eines
+vollständiger Zerstörung durch solche Gefahren wiederaufgebaut worden sind, wenn die Eigentümerin oder der Eigentümer die von der zuständigen Behörde angeordneten Anweisungen zur Vermeidung eines
 neuen Schadenfalls nicht befolgt;
 c) Gebäude, die sich in einem Zustand der Verwahrlosung oder des fortgeschrittenen Zerfalls befinden.
 2
@@ -1151,18 +1153,17 @@ Gebäudeversicherung, Prävention und Hilfeleistungen bei Brand – R
 Art. 88
 Ausschlussverfahren
 1
-Jeder Ausschlussentscheid wird der Eigentümerin oder dem Eigentümer
-mit einer Meldung und einer darauffolgenden Mahnung angekündigt, mit
-der Festlegung einer angemessenen Frist zur Behebung der festgestellten
-Mängel und der Information über die Gefahr einer Zuschlagsprämie oder
-des Ausschlusses von der Versicherung.
+Jeder Ausschlussentscheid wird der Eigentümerin oder dem Eigentümer mit
+einer Meldung und einer darauffolgenden Mahnung angekündigt, mit der
+Festlegung einer angemessenen Frist zur Behebung der festgestellten Mängel
+und der Information über die Gefahr einer Zuschlagsprämie oder des Ausschlusses von der Versicherung.
 2
 Die KGV legt die Einzelheiten des Verfahrens fest.
 Art. 89
 Meldung an Dritte
 1
-Während des Ausschlussverfahrens werden die beteiligten Drittpersonen
-ab dem Zeitpunkt der Mahnung informiert.
+Während des Ausschlussverfahrens werden die beteiligten Drittpersonen ab
+dem Zeitpunkt der Mahnung informiert.
 2
 Als beteiligte Drittpersonen gelten Personen, die zum Zeitpunkt des Schadenereignisses Nutzniesser eines Pfandrechts, einer Dienstbarkeit, einer
 Grundlast, einer Nutzniessung, eines Wohnrechts oder einer Veräusserungsbeschränkung, die im Grundbuch eingetragen wurden, sind.
@@ -1170,12 +1171,12 @@ Art. 90
 
 Versicherung der nicht gedeckten Risiken und Zusatzversicherung
 1
-Gebäude oder Risiken, die nicht von der KGV gedeckt werden, können
-von Dritten versichert werden; ausgenommen sind Fälle von Doppelversicherung oder Versicherungsausschluss.
+Gebäude oder Risiken, die nicht von der KGV gedeckt werden, können von
+Dritten versichert werden; ausgenommen sind Fälle von Doppelversicherung
+oder Versicherungsausschluss.
 2
 Gleichermassen können Privatversicherungen Zusatzdeckungen zu denjenigen der obligatorischen Versicherung anbieten.
 Art. 91
-
 Festlegung der Höhe des Beitrags zu Prävention und Intervention
 1
 Die Höhe des Beitrags zu Prävention und Intervention wird in Absprache
@@ -1191,7 +1192,10 @@ Objekt der Versicherung
 Art. 92
 Begriffsdefinition Gebäude
 1
-Als Gebäude gilt jedes aus Bautätigkeit hervorgegangene Immobilienobjekt, einschliesslich seiner wesentlichen Bauteile, das mit einem Dach gedeckt ist, dessen Räume die Unterbringung von Menschen, Tieren oder Sachen bezwecken und das als dauerhafte Anlage erbaut worden ist.
+Als Gebäude gilt jedes aus Bautätigkeit hervorgegangene Immobilienobjekt,
+einschliesslich seiner wesentlichen Bauteile, das mit einem Dach gedeckt ist,
+dessen Räume die Unterbringung von Menschen, Tieren oder Sachen bezwecken und das als dauerhafte Anlage erbaut worden ist.
+
 25
 
 Gebäudeversicherung, Prävention und Hilfeleistungen bei Brand – R
@@ -1212,14 +1216,12 @@ e) spezielle Verbauungen zur Festigung unterhalb des Erdbodens, die in
 keiner Weise durch Brand, Elementargefahren oder durch Löscheinsätze beschädigt werden können;
 f)
 mit dem Gebäude verbundene Rechte;
-g) baubewilligungspflichtige Gebäude und Gebäudeteile, für die keine
-entsprechende Baubewilligung vorliegt.
+g) baubewilligungspflichtige Gebäude und Gebäudeteile, für die keine entsprechende Baubewilligung vorliegt.
 Art. 94
 Nutzungsbedingte Abgrenzungen
 1
-Für Gebäude mit industrieller, geschäftlicher, gewerblicher oder landwirtschaftlicher Nutzung, die sich aus Bauwerken, die zur Gebäudestruktur gehören, und aus Anlagen, die dem Betrieb dienen, zusammensetzen, umfasst
-die Gebäudeversicherung die Teile, die ausschliesslich oder wesentlich zur
-Gebäudestruktur gehören.
+Für Gebäude mit industrieller, geschäftlicher, gewerblicher oder landwirtschaftlicher Nutzung, die sich aus Bauwerken, die zur Gebäudestruktur gehören, und aus Anlagen, die dem Betrieb dienen, zusammensetzen, umfasst die
+Gebäudeversicherung die Teile, die ausschliesslich oder wesentlich zur Gebäudestruktur gehören.
 2
 Die KGV regelt die Einzelheiten in einem besonderen Reglement und in
 den Abgrenzungsregeln.
@@ -1236,8 +1238,7 @@ Versicherte Risiken
 Art. 96
 Von Feuer verursachte Schäden
 1
-Von Feuer verursachte Schäden sind nur gedeckt, wenn sie das Ergebnis
-einer plötzlichen und unvorhersehbaren Einwirkung sind.
+Von Feuer verursachte Schäden sind nur gedeckt, wenn sie das Ergebnis einer plötzlichen und unvorhersehbaren Einwirkung sind.
 
 26
 
@@ -1245,10 +1246,7 @@ Gebäudeversicherung, Prävention und Hilfeleistungen bei Brand – R
 
 732.1.11
 
-2
-
-Die Gebäudeversicherung deckt Schäden an Gebäuden, die verursacht
-wurden von:
+Die Gebäudeversicherung deckt Schäden an Gebäuden, die verursacht wurden von:
 a) Feuer;
 b) Rauch;
 c) Hitze;
@@ -1260,16 +1258,16 @@ Abstürzen von Flugzeugen oder ihrer Fracht, sofern keine Dritten verpflichtet o
 Nicht von der Gebäudeversicherung gedeckt sind:
 a) Schäden, die auf eine zweckmässige oder allgemein übliche Nutzung
 zurückgehen;
-b) Schäden, die an elektrischen Installationen durch den Strom selbst
-verursacht werden, und Schäden, die auf das normale Funktionieren
-von Schutzvorrichtungen wie Sicherungen zurückzuführen sind.
+b) Schäden, die an elektrischen Installationen durch den Strom selbst verursacht werden, und Schäden, die auf das normale Funktionieren von
+Schutzvorrichtungen wie Sicherungen zurückzuführen sind.
+2
+
 Art. 97
 Von Naturgefahren verursachte Schäden
 1
 Von Naturgefahren verursachte Schäden sind nur gedeckt, wenn sie das Ergebnis einer plötzlichen und unvorhersehbaren Einwirkung sind.
 2
-Die Gebäudeversicherung deckt Schäden an Gebäuden, die verursacht
-wurden von:
+Die Gebäudeversicherung deckt Schäden an Gebäuden, die verursacht wurden von:
 a) Sturmwind;
 b) Hagel;
 c) Hochwasser und Überschwemmungen;
@@ -1301,12 +1299,11 @@ oder künstlich aufgeschichteter Erdmassen;
 c) mangelhafter Konstruktion oder ungenügendem Unterhalt des Gebäudes;
 d) fehlerhaften Fundamenten oder Fundamentsisolationen;
 e) Grundwasser oder Kanalisationsrückstau, ungeachtet der Ursache;
-anderslautende Vereinbarungen mit den Privatversicherern bleiben
-vorbehalten;
+anderslautende Vereinbarungen mit den Privatversicherern bleiben vorbehalten;
 f)
-kontinuierlichen natürlichen Einflüssen, ohne äussere Einwirkung einer ausserordentlichen Gewalt;
-g) Einsickern von Wasser, kapillar aufsteigender Feuchtigkeit oder
-Feuchtigkeit;
+kontinuierlichen natürlichen Einflüssen, ohne äussere Einwirkung einer
+ausserordentlichen Gewalt;
+g) Einsickern von Wasser, kapillar aufsteigender Feuchtigkeit oder Feuchtigkeit;
 h) Eindringen von Wasser durch Dächer, Wände, Türen, Fenster und
 Dachluken.
 4
@@ -1315,10 +1312,10 @@ die Eigentümerin oder der Eigentümer durch zumutbare, von der KGV geforderte S
 Art. 98
 Folgeschäden
 1
-Bei all diesen versicherten Risiken sind auch Schäden an Gebäuden oder
-an anderen Elementen der Liegenschaft gedeckt, die durch Massnahmen
-verursacht wurden, die ergriffen wurden, um das Schadenereignis zu bekämpfen, seine Ausbreitung aufzuhalten oder Unfälle zu verhüten, sowie
-Ausgaben, welche getätigt wurden, um unversehrte Gebäudeteile zu bewahren und dadurch einen grösseren Schaden zu verhindern.
+Bei all diesen versicherten Risiken sind auch Schäden an Gebäuden oder an
+anderen Elementen der Liegenschaft gedeckt, die durch Massnahmen verursacht wurden, die ergriffen wurden, um das Schadenereignis zu bekämpfen,
+seine Ausbreitung aufzuhalten oder Unfälle zu verhüten, sowie Ausgaben,
+welche getätigt wurden, um unversehrte Gebäudeteile zu bewahren und dadurch einen grösseren Schaden zu verhindern.
 2
 Die KGV kommt für diese Ausgaben nur innerhalb der normalen Zeit auf,
 die objektiv notwendig ist, um den Teil, der das Gebäude schützen soll, in
@@ -1365,10 +1362,11 @@ g) die ideellen Werte wie künstlerischer, historischer oder Antiquitätswert
 und Liebhaberwert.
 Art. 101 Zeitwert – Definition
 1
-Der Zeitwert entspricht dem Neuwert des Gebäudes abzüglich der geschätzten Wertverminderung infolge mangelnden Unterhalts, Alter, Abnützung oder anderer Gründe.
+Der Zeitwert entspricht dem Neuwert des Gebäudes abzüglich der geschätzten Wertverminderung infolge mangelnden Unterhalts, Alter, Abnützung
+oder anderer Gründe.
 Art. 102 Zeitwert – Anwendung
 1
-Wenn ein versichertes Objekt insgesamt oder in bestimmten Teilen erheb lich entwertet ist, wird nur sein Zeitwert berücksichtigt.
+Wenn ein versichertes Objekt insgesamt oder in bestimmten Teilen erheblich entwertet ist, wird nur sein Zeitwert berücksichtigt.
 2
 Der Zeitwert gilt insbesondere, wenn ein Gebäude:
 a) insgesamt veraltet oder schlecht unterhalten ist, so dass sein Wert
@@ -1376,6 +1374,7 @@ höchstens 70 % seines tatsächlichen oder vermuteten Neuwerts beträgt;
 b) in bestimmten Teilen veraltet oder schlecht unterhalten ist, so dass der
 Wert dieser Teile höchstens 70 % ihres eigentlichen Neuwerts beträgt
 und vorausgesetzt, dass sie mehr als 10 % des Gebäudewerts betragen;
+
 29
 
 Gebäudeversicherung, Prävention und Hilfeleistungen bei Brand – R
@@ -1393,10 +1392,9 @@ Art. 103 Abbruchwert
 1
 Der Versicherungswert abbruchreifer Gebäude gemäss Artikel 136 dieses
 Reglements entspricht dem Verkehrswert der wiederverwendbaren Baumaterialien, abzüglich der Kosten für deren Abbruch und Transport.
-5.2
+5.2 Schätzung des Versicherungswerts
 5.2.1
 
-Schätzung des Versicherungswerts
 Bestimmung des Versicherungswerts
 
 Art. 104 Schätzungsmethode für Versicherungswerte
@@ -1414,32 +1412,33 @@ Wenn der Baupreisindex sich signifikant verändert, werden die Versicherungswert
 Der Wert der Gebäude, die zum Zeitwert oder zum Abbruchwert versichert
 sind, wird nicht an den Index angepasst.
 3
-Im Schadenfall wird der Wert der Gebäudeteile, die zum Zeitwert oder
-zum Abbruchwert versichert sind, nicht an den Index angepasst.
+Im Schadenfall wird der Wert der Gebäudeteile, die zum Zeitwert oder zum
+Abbruchwert versichert sind, nicht an den Index angepasst.
 4
 Die KGV regelt die Einzelheiten.
 Art. 106 Häufigkeit der Revisionen
 1
-Neben der allgemeinen Indexierung muss der Versicherungswert eines jeden Gebäudes gemäss dem ordentlichen Schätzungsverfahren mindestens
-alle 15 Jahre revidiert werden. Dieses Intervall kann für bestimmte Gebäudekategorien kürzer sein.
-2
+Neben der allgemeinen Indexierung muss der Versicherungswert eines jeden Gebäudes gemäss dem ordentlichen Schätzungsverfahren mindestens alle
+15 Jahre revidiert werden. Dieses Intervall kann für bestimmte Gebäudekategorien kürzer sein.
 Ferner wird der Wert eines Gebäudes revidiert, wenn seine Eigentümerin
 oder sein Eigentümer dies verlangt.
+2
+
 30
 
 Gebäudeversicherung, Prävention und Hilfeleistungen bei Brand – R
 
 732.1.11
 
-3
-
 Wenn der Wert eines Gebäudes offensichtlich nicht mehr angemessen ist –
 insbesondere im Fall von Überversicherung oder Unterversicherung –, kann
 die KGV eine neue Schätzung vornehmen.
+3
+
 5.2.2
 
-Verantwortung und Pflichten der Eigentümerin oder des
-Eigentümers und Dritter
+Verantwortung und Pflichten der Eigentümerin oder des Eigentümers
+und Dritter
 
 Art. 107
 
@@ -1458,21 +1457,22 @@ Art. 108
 Pflichten der Eigentümerin oder des Eigentümers bei späterer
 Änderung
 1
-Die Eigentümerin oder der Eigentümer muss anschliessend alle Änderungen (Arbeiten, neue Anlagen, neue Nutzung), welche die Versicherungsdeckung oder die Prämie ändern können, melden.
+Die Eigentümerin oder der Eigentümer muss anschliessend alle Änderungen
+(Arbeiten, neue Anlagen, neue Nutzung), welche die Versicherungsdeckung
+oder die Prämie ändern können, melden.
 2
-Bei Nichteinhaltung dieser Vorschrift kann die Entschädigung im Schaden fall gekürzt oder je nach Umständen sogar gestrichen werden.
+Bei Nichteinhaltung dieser Vorschrift kann die Entschädigung im Schadenfall gekürzt oder je nach Umständen sogar gestrichen werden.
 Art. 109 Mehrere Eigentümerinnen oder Eigentümer
 1
 Wenn mehrere Personen Eigentümer des Gebäudes sind, müssen sie einen
 Vertreter für die Abwicklung der Geschäfte mit der KGV bestimmen.
 Art. 110 Von Amtes wegen übermittelte Informationen
 1
-Wenn eine Baubewilligung erteilt wird, übermittelt die zuständige Behörde der KGV unverzüglich eine Kopie davon.
+Wenn eine Baubewilligung erteilt wird, übermittelt die zuständige Behörde
+der KGV unverzüglich eine Kopie davon.
 2
-Stellt eine Behörde an einem Gebäude oder dessen Umschwung einen
-Mangel fest, der einen von der Gebäudeversicherung gedeckten Schaden
-verursachen oder verschlimmern könnte, so muss sie unverzüglich die KGV
-darüber informieren.
+Stellt eine Behörde an einem Gebäude oder dessen Umschwung einen Mangel fest, der einen von der Gebäudeversicherung gedeckten Schaden verursachen oder verschlimmern könnte, so muss sie unverzüglich die KGV darüber
+informieren.
 
 31
 
@@ -1480,14 +1480,13 @@ Gebäudeversicherung, Prävention und Hilfeleistungen bei Brand – R
 
 732.1.11
 
+Die Grundbuchverwalterinnen und -verwalter teilen der KGV unverzüglich,
+jedoch spätestens innerhalb von vier Wochen nach Hinterlegung der Urkunde, jeglichen Eigentümerwechsel von Gebäuden mit.
+4
+Die Strafverfolgungsbehörden übermitteln der KGV die Polizeirapporte und
+Strafbefehle, die im Rahmen von Verfahren zu einem Schadenereignis in Zusammenhang mit den Aufgaben der KGV ausgestellt worden sind.
 3
 
-Die Grundbuchverwalterinnen und -verwalter teilen der KGV unverzüglich, jedoch spätestens innerhalb von vier Wochen nach Hinterlegung der
-Urkunde, jeglichen Eigentümerwechsel von Gebäuden mit.
-4
-Die Strafverfolgungsbehörden übermitteln der KGV die Polizeirapporte
-und Strafbefehle, die im Rahmen von Verfahren zu einem Schadenereignis
-in Zusammenhang mit den Aufgaben der KGV ausgestellt worden sind.
 Art. 111 Auf Anfrage übermittelte Informationen
 1
 Auf Anfrage der KGV übermittelt die zuständige Behörde folgende Dokumente:
@@ -1501,14 +1500,16 @@ Organisation der Schätzung
 
 Art. 112 Schätzerinnen und Schätzer
 1
-Die KGV ernennt die Schätzerinnen und Schätzer aufgrund ihrer Kenntnisse und Erfahrung im Bereich des Bauwesens, aber auch so, dass die verschiedenen Regionen und die beiden Amtssprachen je nach Bedarf ausge wogen vertreten sind.
+Die KGV ernennt die Schätzerinnen und Schätzer aufgrund ihrer Kenntnisse
+und Erfahrung im Bereich des Bauwesens, aber auch so, dass die verschiedenen Regionen und die beiden Amtssprachen je nach Bedarf ausgewogen vertreten sind.
 2
 Die Vergütung der Schätzerinnen und Schätzer berücksichtigt ihre Verantwortung und die Zeit, die sie zur Ausübung ihres Mandats aufwenden.
 3
 Sie sind grundsätzlich nicht Angestellte der KGV und üben ihre Tätigkeit
 nicht in Vollzeit aus.
 4
-Die Schätzerinnen und Schätzer sind nicht dem Gesetz betreffend die Dauer der öffentlichen Nebenämter unterstellt.
+Die Schätzerinnen und Schätzer sind nicht dem Gesetz betreffend die Dauer
+der öffentlichen Nebenämter unterstellt.
 5
 Die KGV regelt die Umsetzung dieser Elemente und weitere Aspekte zum
 Auftragsvertrag in einem besonderen Reglement.
@@ -1518,8 +1519,8 @@ Jede Schätzungskommission ist nach dem gleichen Modell organisiert.
 2
 Die Schätzungskommissionen haben folgende Zuständigkeiten:
 a) Sie führen in ihrer jeweiligen Region die vorgesehenen Schätzungen
-der Gebäude und der Schadenfälle gemäss Gebäudeversicherung
-durch.
+der Gebäude und der Schadenfälle gemäss Gebäudeversicherung durch.
+
 32
 
 Gebäudeversicherung, Prävention und Hilfeleistungen bei Brand – R
@@ -1531,7 +1532,7 @@ b)
 Sie leisten auf Antrag der KGV den anderen Schätzungskommissionen
 Unterstützung.
 3
-Die KGV regelt die Umsetzung dieser Elemente und weitere Organisati onsaspekte in einem besonderen Reglement.
+Die KGV regelt die Umsetzung dieser Elemente und weitere Organisationsaspekte in einem besonderen Reglement.
 5.2.4
 
 Schätzungsverfahren
@@ -1551,11 +1552,11 @@ a) für ein neues Gebäude, sobald es fertiggestellt ist;
 b) für ein umgebautes oder erweitertes Gebäude, sobald die Arbeiten abgeschlossen sind;
 c) für ein Gebäude, dessen Versicherungswert nicht mehr dem früher geschätzten Wert entspricht, so bald wie möglich.
 2
-Ein Gebäude gilt als fertig erstellt, sobald es gemäss seiner Zweckbestim mung benützt werden kann.
+Ein Gebäude gilt als fertig erstellt, sobald es gemäss seiner Zweckbestimmung benützt werden kann.
 Art. 116 Zusammensetzung des Schätzungsorgans
 1
-Grundsätzlich wird die Schätzung jeweils von zwei Schätzerinnen oder
-Schätzern durchgeführt.
+Die Schätzung wird grundsätzlich von jeweils einer Schätzerin oder einem
+Schätzer durchgeführt.
 2
 Die KGV regelt die Einzelheiten und Ausnahmen.
 Art. 117
@@ -1563,8 +1564,8 @@ Art. 117
 Verstoss der Eigentümerin oder des Eigentümers und amtliche
 Schätzung
 1
-Im Fall einer Nichtbeantwortung der Schätzungsanfrage durch die Eigentümerin oder den Eigentümer oder die vertretende Person und bei unbegrün deter Abwesenheit bei der Schätzung können die damit verbundenen Kosten
-ihr oder ihm angelastet werden.
+Im Fall einer Nichtbeantwortung der Schätzungsanfrage durch die Eigentümerin oder den Eigentümer oder die vertretende Person und bei unbegründeter Abwesenheit bei der Schätzung können die damit verbundenen Kosten ihr
+oder ihm angelastet werden.
 
 33
 
@@ -1572,22 +1573,20 @@ Gebäudeversicherung, Prävention und Hilfeleistungen bei Brand – R
 
 732.1.11
 
+Falls notwendig, nimmt die Kommission anhand der Feststellungen oder
+Elemente, über die sie verfügt, eine amtliche Schätzung des Objekts vor. Eine
+Kopie des Protokolls wird der Eigentümerin oder dem Eigentümer per Post
+zugestellt. Die damit verbundenen Kosten können ihr oder ihm angelastet
+werden.
 2
 
-Falls notwendig, nimmt die Kommission anhand der Feststellungen oder
-Elemente, über die sie verfügt, eine amtliche Schätzung des Objekts vor.
-Eine Kopie des Protokolls wird der Eigentümerin oder dem Eigentümer per
-Post zugestellt. Die damit verbundenen Kosten können ihr oder ihm angelastet werden.
 Art. 118 Schätzung auf Anfrage
 1
-Die KGV kann eine Schätzungsanfrage ablehnen, wenn diese nicht gerechtfertigt ist, insbesondere wenn keine der Situationen nach Artikel 115
-dieses Reglements vorliegt.
+Die KGV kann eine Schätzungsanfrage ablehnen, wenn diese nicht gerechtfertigt ist, insbesondere wenn keine der Situationen nach Artikel 115 dieses
+Reglements vorliegt.
 2
 Bei nicht gerechtfertigter Schätzung lastet die KGV die Kosten der Eigentümerin oder dem Eigentümer an.
-5.3
-
-Beginn und Ende der Versicherung
-
+5.3 Beginn und Ende der Versicherung
 Art. 119 Versicherungspolice und Stempelabgabe
 1
 Die Versicherungspolice wird der oder dem Versicherten kostenlos zugestellt.
@@ -1596,7 +1595,9 @@ Die Stempelabgabe geht zulasten der oder des Versicherten und wird ihr
 oder ihm zusammen mit der Versicherungsprämie in Rechnung gestellt.
 Art. 120 Beginn der Versicherung: Sonderfall
 1
-In Fällen einer amtlichen Schätzung beginnt die Versicherung ab Erstel lung des Schätzungsprotokolls, wobei die Eigentümerin oder der Eigentümer kein Recht hat, vorher Bemerkungen einzureichen.
+In Fällen einer amtlichen Schätzung beginnt die Versicherung ab Erstellung
+des Schätzungsprotokolls, wobei die Eigentümerin oder der Eigentümer kein
+Recht hat, vorher Bemerkungen einzureichen.
 Art. 121 Provisorische Deckung: Sonderfall
 1
 Wenn die Eigentümerin oder der Eigentümer Arbeiten vornimmt, die keine
@@ -1604,15 +1605,18 @@ Baubewilligung erfordern, geniesst sie oder er ebenfalls die provisorische
 Deckung, sofern sie oder er die besagten Arbeiten der KGV meldet. Diese
 Meldung muss schriftlich erfolgen.
 2
-Die provisorische Deckung wird erst ab Eingang der Meldung bei der
-KGV wirksam.
+Die provisorische Deckung wird erst ab Eingang der Meldung bei der KGV
+wirksam.
 5.4
 
 Prämien und Zuschlagsprämien
 
-Art. 122 Gebäudeklassen
-1
+Art. 122
+
+Gebäudeklassen
+
 Die Gebäude werden gemäss den Brandrisiken, welche die Art der verwendeten Baustoffe aufweisen, in Versicherungsklassen unterteilt.
+1
 
 34
 
@@ -1620,37 +1624,33 @@ Gebäudeversicherung, Prävention und Hilfeleistungen bei Brand – R
 
 732.1.11
 
-2
-
-Zur ersten Prämienklasse gehören die Gebäude, bei denen die Fassaden,
-die innere Struktur und die Bedachung vollständig aus feuerbeständigem
-Material erstellt sind.
+Zur ersten Prämienklasse gehören die Gebäude, bei denen die Fassaden, die
+innere Struktur und die Bedachung vollständig aus feuer- oder hitzebeständigem Material erstellt sind.
 3
 Zur zweiten Prämienklasse gehören:
 a) Gebäude, bei denen die Fassaden und die Bedachung feuerbeständig
-sind, aber die innere Struktur nicht vollständig aus feuerbeständigem
-Material besteht;
+sind, aber die innere Struktur nicht vollständig aus feuer- oder hitzebeständigem Material besteht;
 b) Gebäude mit gemischten Fassaden und mit Bedachung, die vollständig
-aus feuerbeständigem Material gebaut wurde.
+aus feuer- oder hitzebeständigem Material gebaut wurde.
 4
 Zur dritten Prämienklasse gehören:
-a) Gebäude mit Fassaden, gleichgültig aus welchem Material, und mit
-teilweise oder vollständig brennbarer Bedachung;
+a) Gebäude mit Fassaden, gleichgültig aus welchem Material, und mit teilweise oder vollständig brennbarer Bedachung;
 b) Gebäude mit brennbaren Fassaden, gleich welcher Bedachungsart.
 5
 Die KGV beschliesst die Einzelheiten dieser Einreihung.
+2
+
 Art. 123 Höhe der Prämie während der Arbeiten
 1
-Die Versicherungsprämie und der Präventionsbeitrag zur Deckung des Risikos während der Bau- oder Umbauarbeiten berechnen sich anhand der
-Differenz zwischen dem alten und dem neuen Versicherungswert; sie entsprechen 60 % derjenigen, die für einen Zeitraum, welcher der Dauer der
-Arbeiten entspricht, geschuldet würden.
+Die Versicherungsprämie und der Präventionsbeitrag zur Deckung des Risikos während der Bau- oder Umbauarbeiten berechnen sich anhand der Differenz zwischen dem alten und dem neuen Versicherungswert; sie entsprechen
+60 % derjenigen, die für einen Zeitraum, welcher der Dauer der Arbeiten entspricht, geschuldet würden.
 Art. 124 Gebäude im Bau oder im Umbau
 1
-Für Gebäude, die sich im Bau oder in grösserem Umbau befinden, wird
-die Prämie beziehungsweise die Zuschlagsprämie ab Beginn der Arbeiten
-geschuldet.
+Für Gebäude, die sich im Bau oder in grösserem Umbau befinden, wird die
+Prämie beziehungsweise die Zuschlagsprämie ab Beginn der Arbeiten geschuldet.
 2
-Es obliegt der Eigentümerin oder dem Eigentümer, den Beginn der Arbei ten schriftlich zu melden. Andernfalls wird ihr oder ihm die Prämie ab Zustellung der Baubewilligung abgezogen.
+Es obliegt der Eigentümerin oder dem Eigentümer, den Beginn der Arbeiten
+schriftlich zu melden. Andernfalls wird ihr oder ihm die Prämie ab Zustellung der Baubewilligung abgezogen.
 Art. 125 Dauer der Prämienpflicht
 1
 Die Zuschlagsprämie aufgrund der Erhöhung einer Gefahr ist ab dem Zeitpunkt der tatsächlichen Gefahrenerhöhung geschuldet.
@@ -1665,12 +1665,11 @@ des Gebäudes geschuldet.
 
 Gebäudeversicherung, Prävention und Hilfeleistungen bei Brand – R
 
-5.5
-5.5.1
-
 732.1.11
 
-Schadenfälle
+5.5 Schadenfälle
+5.5.1
+
 Vorgehen im Schadenfall
 
 Art. 126 Meldepflicht
@@ -1678,36 +1677,38 @@ Art. 126 Meldepflicht
 Die Eigentümerin oder der Eigentümer ist verpflichtet, den Schaden der
 KGV unverzüglich nach dessen Eintritt zu melden. Falls notwendig informiert die KGV die betroffenen Behörden.
 2
-Die Eigentümerin oder der Eigentümer, die oder der den Schaden erst später feststellen konnte, hat diesen unverzüglich, spätestens jedoch innerhalb
-von zwei Jahren nach dem mutmasslichen Zeitpunkt des Schadenereignisses
-zu melden.
+Die Eigentümerin oder der Eigentümer, die oder der den Schaden erst später
+feststellen konnte, hat diesen unverzüglich, spätestens jedoch innerhalb von
+zwei Jahren nach dem mutmasslichen Zeitpunkt des Schadenereignisses zu
+melden.
 3
-Schäden, die nach ihrer Behebung gemeldet wurden, werden in keiner
-Form entschädigt; die Massnahmen nach Artikel 127 dieses Reglements
-bleiben vorbehalten.
+Schäden, die nach ihrer Behebung gemeldet wurden, werden in keiner Form
+entschädigt; die Massnahmen nach Artikel 127 dieses Reglements bleiben
+vorbehalten.
 Art. 127 Massnahmen zur Begrenzung des Schadens
 1
 Die Eigentümerin oder der Eigentümer des beschädigten Gebäudes ergreift
 unverzüglich und in eigener Verantwortung sämtliche nützlichen Massnahmen, um den Notruf zu verständigen, den Schaden zu begrenzen und die öffentliche Sicherheit zu gewährleisten.
 2
 Die KGV erstattet der Eigentümerin oder dem Eigentümer des Gebäudes
-die Kosten für die Begrenzung des Schadens – sofern sie nicht offensicht lich unangemessen erscheinen –, selbst wenn die ergriffenen Massnahmen
-nicht die erhoffte Wirkung erzielt haben.
+die Kosten für die Begrenzung des Schadens – sofern sie nicht offensichtlich
+unangemessen erscheinen –, selbst wenn die ergriffenen Massnahmen nicht
+die erhoffte Wirkung erzielt haben.
 Art. 128 Erhaltende Massnahmen
 1
-Die Eigentümerin oder der Eigentümer ist verpflichtet, der KGV die von
-ihr oder ihm vorgesehenen Arbeiten zum Erhalt und zum Schutz zu melden,
-bevor sie oder er diese ausführt.
+Die Eigentümerin oder der Eigentümer ist verpflichtet, der KGV die von ihr
+oder ihm vorgesehenen Arbeiten zum Erhalt und zum Schutz zu melden, bevor sie oder er diese ausführt.
 2
-Die KGV kann Massnahmen, die zum Erhalt der unversehrten Gebäudetei le notwendig sind, anordnen.
+Die KGV kann Massnahmen, die zum Erhalt der unversehrten Gebäudeteile
+notwendig sind, anordnen.
 3
 Die Ausgaben für Massnahmen, die zum Erhalt der unversehrten Gebäudeteile notwendig sind, werden von der KGV übernommen.
 Art. 129 Änderungsverbot
 1
 Vor der Feststellung und endgültigen Bewertung des Schadens oder ohne
 die Bewilligung der KGV darf am beschädigten Gebäude keine Änderung
-vorgenommen werden; die notwendigen oder angeordneten Massnahmen
-für Sicherheit und Erhalt bleiben vorbehalten.
+vorgenommen werden; die notwendigen oder angeordneten Massnahmen für
+Sicherheit und Erhalt bleiben vorbehalten.
 36
 
 Gebäudeversicherung, Prävention und Hilfeleistungen bei Brand – R
@@ -1736,15 +1737,14 @@ Art. 132 Wert der Überreste
 Der Wert der Überreste entspricht dem Wert der Gebäudeteile oder Anlagen, die im Rahmen eines Wiederaufbaus verwertet werden können.
 Art. 133 Totalzerstörung
 1
-Der Schaden wird als total im Sinne von Artikel 106 Abs. 1 des Gesetzes
-erachtet, wenn die Zerstörung allgemein mehr als drei Viertel des Versicherungswerts des Gebäudes umfasst.
+Der Schaden wird als total im Sinne von Artikel 106 Abs. 1 des Gesetzes erachtet, wenn die Zerstörung allgemein mehr als drei Viertel des Versicherungswerts des Gebäudes umfasst.
 Art. 134 Teilzerstörung
 1
 Die Schätzung des zerstörten Gebäudeteils wird in Prozenten des indexierten Versicherungswerts berechnet, sobald sie mehr als 10 % des Versicherungswerts beträgt.
 2
-Ein Schaden gilt als geringfügig, wenn er im Allgemeinen weniger als 10
-% des Versicherungswerts beträgt. In diesem Fall wird die Entschädigung
-auf der Grundlage von Kostenvoranschlägen festgelegt.
+Ein Schaden gilt als geringfügig, wenn er im Allgemeinen weniger als 10 %
+des Versicherungswerts beträgt. In diesem Fall wird die Entschädigung auf
+der Grundlage von Kostenvoranschlägen festgelegt.
 Art. 135 Gebäude im Bau sowie im Umbau oder in Renovation
 1
 Für im Bau befindliche Gebäude wird der Schaden auf der Grundlage des
@@ -1756,15 +1756,13 @@ Gebäudeversicherung, Prävention und Hilfeleistungen bei Brand – R
 
 732.1.11
 
+Für im Umbau oder in Renovation befindliche Gebäude erhöht sich der
+Schadensbetrag – das heisst der um die vor dem Schadenereignis ausgeführten Abbrucharbeiten bereinigte Versicherungswert – entsprechend dem Schaden, der an den ausgeführten Arbeiten seit Beginn des Umbaus oder der Renovation entstanden ist.
 2
 
-Für im Umbau oder in Renovation befindliche Gebäude erhöht sich der
-Schadensbetrag – das heisst der um die vor dem Schadenereignis ausgeführ ten Abbrucharbeiten bereinigte Versicherungswert – entsprechend dem
-Schaden, der an den ausgeführten Arbeiten seit Beginn des Umbaus oder der
-Renovation entstanden ist.
 Art. 136 Abbruchreife Gebäude
 1
-Für abbruchreife Gebäude beschränkt sich die Erstattung auf den Abbruch wert im Fall von Totalschaden, selbst wenn das Gebäude wiederaufgebaut
+Für abbruchreife Gebäude beschränkt sich die Erstattung auf den Abbruchwert im Fall von Totalschaden, selbst wenn das Gebäude wiederaufgebaut
 wird.
 2
 Im Fall von Teilschäden an solchen Objekten erstattet die KGV die Kosten
@@ -1772,8 +1770,9 @@ einer behelfsmässigen Reparatur zur Verbesserung der Sicherheit. Selbst im
 Fall von Mehrfachschäden innerhalb kurzer Zeit kann die Erstattung dieser
 Kosten den Abbruchwert nicht übersteigen.
 3
-Ein Gebäude gilt als abbruchreif, wenn objektive Gründe, wie der Gebäu dezustand, oder subjektive Gründe, wie die von der Eigentümerin oder vom
-Eigentümer geplante Verwendung, darauf hindeuten, dass es für den Abbruch bestimmt ist.
+Ein Gebäude gilt als abbruchreif, wenn objektive Gründe, wie der Gebäudezustand, oder subjektive Gründe, wie die von der Eigentümerin oder vom
+Eigentümer geplante Verwendung, darauf hindeuten, dass es für den Abbruch
+bestimmt ist.
 Art. 137 Neuer Schadenfall
 1
 Wenn ein neuer Schadenfall in einem Gebäude eintritt, bevor die Schäden
@@ -1783,11 +1782,10 @@ Art. 138 Schätzungsprotokoll des Schadens
 1
 Die KGV erstellt ein Schätzungsprotokoll der festgestellten Schäden.
 2
-Die KGV stellt das Schätzungsprotokoll der Eigentümerin oder dem
-Eigentümer zu.
+Die KGV stellt das Schätzungsprotokoll der Eigentümerin oder dem Eigentümer zu.
 3
-Die Eigentümerin oder der Eigentümer verfügt über eine Frist, um ihre
-oder seine allfälligen Bemerkungen einzureichen.
+Die Eigentümerin oder der Eigentümer verfügt über eine Frist, um ihre oder
+seine allfälligen Bemerkungen einzureichen.
 5.5.3
 
 Festlegung der Entschädigung
@@ -1806,7 +1804,7 @@ Gebäudeversicherung, Prävention und Hilfeleistungen bei Brand – R
 
 Art. 140 Definition des ästhetischen Schadens
 1
-Der Schaden an einem Gebäude gilt als ästhetisch, wenn er die Gebrauch stauglichkeit des Gebäudes nicht beeinträchtigt.
+Der Schaden an einem Gebäude gilt als ästhetisch, wenn er die Gebrauchstauglichkeit des Gebäudes nicht beeinträchtigt.
 Art. 141 Entschädigung für Wertminderung
 1
 Die Wertminderungsentschädigung berechnet sich auf der Grundlage folgender Kriterien:
@@ -1815,8 +1813,7 @@ b) Wahrnehmbarkeit des beschädigten Gebäudeteils;
 c) Alter des beschädigten Gebäudeteils;
 d) Verhältnismässigkeit der Behebungskosten im Verhältnis zu den vorangehenden Kriterien.
 2
-Die bezahlte Wertminderungsentschädigung wird von der neuen Entschä digung im Falle eines erneuten Schadenereignisses innerhalb von 10 Jahren
-abgezogen.
+Die bezahlte Wertminderungsentschädigung wird von der neuen Entschädigung im Falle eines erneuten Schadenereignisses innerhalb von 10 Jahren abgezogen.
 Art. 142 Zusätzliche Leistungen
 1
 Als Zusatzleistungen im Sinne von Artikel 111 des Gesetzes gelten:
@@ -1830,9 +1827,9 @@ verändern oder zu schützen, um die versicherten Güter zu reparieren
 oder zu ersetzen.
 2
 Nicht als zusätzliche Leistungen gelten die Kosten zur Begrenzung des
-Schadens, die Schutzmassnahmen und die Rettungskosten gemäss den
-Massnahmen in den Artikeln 127 und 128 dieses Reglements; sie werden
-daher von der KGV gesondert übernommen, sofern ihre Höhe verhältnismässig und wirtschaftlich ist.
+Schadens, die Schutzmassnahmen und die Rettungskosten gemäss den Massnahmen in den Artikeln 127 und 128 dieses Reglements; sie werden daher
+von der KGV gesondert übernommen, sofern ihre Höhe verhältnismässig und
+wirtschaftlich ist.
 
 39
 
@@ -1842,13 +1839,12 @@ Gebäudeversicherung, Prävention und Hilfeleistungen bei Brand – R
 
 Art. 143 Beteiligte Drittperson: Besonderheiten
 1
-Die Definition von Vermögen gemäss Artikel 117 des Gesetzes umfasst
-alle beweglichen und unbeweglichen Güter, die der Eigentümerin oder dem
+Die Definition von Vermögen gemäss Artikel 117 des Gesetzes umfasst alle
+beweglichen und unbeweglichen Güter, die der Eigentümerin oder dem
 Eigentümer gehören.
 2
-Um ihren Anteil der Entschädigung zu erhalten, müssen die Pfandgläubi gerinnen und Pfandgläubiger den erlittenen Schaden beweisen. Der Entschädigungsanteil, der ihnen gemäss Artikel 117 des Gesetzes ausbezahlt
-wird, entspricht der Differenz zwischen dem Pfandwert der von der KGV
-versicherten Güter und dem Wert des Gebäudes nach dem Schadenereignis.
+Um ihren Anteil der Entschädigung zu erhalten, müssen die Pfandgläubigerinnen und Pfandgläubiger den erlittenen Schaden beweisen. Der Entschädigungsanteil, der ihnen gemäss Artikel 117 des Gesetzes ausbezahlt wird, entspricht der Differenz zwischen dem Pfandwert der von der KGV versicherten
+Güter und dem Wert des Gebäudes nach dem Schadenereignis.
 Art. 144 Über- und Unterversicherung
 1
 Im Fall einer Versicherung zum Neuwert, darf die Entschädigung 150 %
@@ -1867,25 +1863,21 @@ dem mindestens gleich grossen Gebäudevolumen wiederaufgebaut, so kann
 die Entschädigung gekürzt werden.
 2
 Erfolgt der Wiederaufbau des Gebäudes aufgrund eines öffentlichen Interesses (Sicherheit, Sanität, Stadtplanung usw.), des öffentlichen Rechts oder
-zwingender Rationalisierung an einem anderen Ort, so kann die KGV von
-einer Kürzung der Entschädigung absehen.
+zwingender Rationalisierung an einem anderen Ort, so kann die KGV von einer Kürzung der Entschädigung absehen.
 Art. 146 Nicht-Wiederaufbau
 1
-Wird das betroffene Gebäude nicht wiederaufgebaut, so entspricht die Entschädigung dem Zeitwert des Gebäudes zum Zeitpunkt des Schadenereig nisses, unter Vorbehalt des Abbruchwerts. Die Entschädigung darf die Versicherungssumme gemäss Versicherungspolice nicht übersteigen.
+Wird das betroffene Gebäude nicht wiederaufgebaut, so entspricht die Entschädigung dem Zeitwert des Gebäudes zum Zeitpunkt des Schadenereignisses, unter Vorbehalt des Abbruchwerts. Die Entschädigung darf die Versicherungssumme gemäss Versicherungspolice nicht übersteigen.
 2
-Wenn die Eigentümerin oder der Eigentümer sich anders besinnt und innerhalb von zwei Jahren nach dem Schadenereignis beschliesst, wiederauf zubauen, hat sie oder er Anrecht auf Auszahlung der Entschädigung gemäss
-den Bestimmungen dieses 5. Abschnitts.
+Wenn die Eigentümerin oder der Eigentümer sich anders besinnt und innerhalb von zwei Jahren nach dem Schadenereignis beschliesst, wiederaufzubauen, hat sie oder er Anrecht auf Auszahlung der Entschädigung gemäss den
+Bestimmungen dieses 5. Abschnitts.
 
 40
 
 Gebäudeversicherung, Prävention und Hilfeleistungen bei Brand – R
 
-5.5.4
-
 732.1.11
 
-Zahlung der Entschädigung
-
+5.5.4 Zahlung der Entschädigung
 Art. 147 Franchise
 1
 Von Naturgefahren verursachte Schäden sind von der Versicherung nur zu
@@ -1903,7 +1895,7 @@ c) das letzte Drittel, wenn das Gebäude vollständig wiederaufgebaut und
 neu geschätzt worden ist.
 3
 Bei Teilzerstörung wird die Entschädigung in drei Raten bezahlt, die dem
-Fortschritt der Arbeiten entsprechen, ausser wenn die Schätzung des Schadens aufgrund von Voranschlägen gemacht worden ist und die Entschädi gung demzufolge ratenweise auf Vorweisen der Rechnungen bezahlt wird.
+Fortschritt der Arbeiten entsprechen, ausser wenn die Schätzung des Schadens aufgrund von Voranschlägen gemacht worden ist und die Entschädigung demzufolge ratenweise auf Vorweisen der Rechnungen bezahlt wird.
 Art. 149
 
 Meldung der Beendigung der Arbeiten und Überprüfung –
@@ -1915,9 +1907,9 @@ Art. 150
 Meldung der Beendigung der Arbeiten und Überprüfung – Bei
 Schäden, die aufgrund eines Kostenvoranschlags geschätzt wurden
 1
-Sind die Schäden von geringem Ausmass, so legt die Eigentümerin oder
-der Eigentümer der Meldung die Rechnungen der durchgeführten Arbeiten
-bei. Die KGV kann die Arbeiten überprüfen lassen.
+Sind die Schäden von geringem Ausmass, so legt die Eigentümerin oder der
+Eigentümer der Meldung die Rechnungen der durchgeführten Arbeiten bei.
+Die KGV kann die Arbeiten überprüfen lassen.
 2
 Auf den Rechnungen werden ausschliesslich die Kosten bezahlt, die notwendig sind, um die Räumlichkeiten wieder in einen Qualitätszustand, der
 demjenigen vor dem Schadenereignis entspricht, zu versetzen, ohne die
@@ -1939,17 +1931,19 @@ und ob das Gebäude wieder in einen Zustand, der mindestens dem Wert vor
 dem Schadenereignis entspricht, versetzt worden ist.
 Art. 152 Verjährung der Entschädigung
 1
-Nach Ablauf der fünfjährigen Frist ab dem Zeitpunkt des Schadenereignisses wird gemäss Artikel 125 des Gesetzes keine Entschädigung mehr bezahlt; ausserordentliche Umstände bleiben vorbehalten.
-6
-
-Schlussbestimmungen
-
+Nach Ablauf der fünfjährigen Frist ab dem Zeitpunkt des Schadenereignisses wird gemäss Artikel 125 des Gesetzes keine Entschädigung mehr bezahlt;
+ausserordentliche Umstände bleiben vorbehalten.
+6 Schlussbestimmungen
 Art. 153 Übergangsrecht
 1
 Die Gemeinden verfügen über eine Frist von 2 Jahren, um eine Kandidatin
 oder einen Kandidaten zur Akkreditierung als kommunale Brandschutzfachfrau oder kommunalen Brandschutzfachmann vorzuschlagen.
 2
 Die KGV regelt die Einzelheiten.
+Art. 153a Übergangsrecht – Brandbekämpfung und Hilfeleistungen
+1
+Die KGV kann zur Finanzierung der nötigen Massnahmen für die Umsetzung der Gesetzgebung über die Brandbekämpfung und die Hilfeleistungen
+einen besonderen Fonds äufnen.
 Art. 154 Aufhebung bisherigen Rechts
 1
 Es werden aufgehoben:
@@ -1962,18 +1956,16 @@ c) der Beschluss vom 29. Dezember 1967 betreffend Beitragsleistungen
 der Kantonalen Gebäudeversicherung an die Kosten für die Feuerschutz- und Feuerbekämpfungsmassnahmen (SGF 731.0.22);
 d) die Verordnung vom 28. Juni 2005 zur Festlegung von Anzahl und
 Ausdehnung der Kaminfegerkreise (SGF 731.1.41);
-e) der Beschluss vom 10. Dezember 1996 über den Kaminfegertarif
-(SGF 731.1.46);
-f)
-die Ausführungsverordnung vom 14. November 1966 zum Gesetz vom
-6. Mai 1965 über die Versicherung der Gebäude gegen Brand und
-andere Schäden (SGF 732.1.11);
-g) die Verordnung vom 5. Dezember 2017 über den Ansatz der Prämien
-und der Zuschlagsprämien der Gebäudeversicherung für 2018 (SGF
-732.1.21);
+e) der Beschluss vom 10. Dezember 1996 über den Kaminfegertarif (SGF
+731.1.46);
+
 42
 
 Gebäudeversicherung, Prävention und Hilfeleistungen bei Brand – R
+
+f)
+
+g)
 
 h)
 
@@ -1981,9 +1973,14 @@ i)
 
 732.1.11
 
+die Ausführungsverordnung vom 14. November 1966 zum Gesetz vom
+6. Mai 1965 über die Versicherung der Gebäude gegen Brand und andere Schäden (SGF 732.1.11);
+die Verordnung vom 5. Dezember 2017 über den Ansatz der Prämien
+und der Zuschlagsprämien der Gebäudeversicherung für 2018 (SGF
+732.1.21);
 der Beschluss vom 19. Oktober 1971 betreffend die Ansätze der Zuschlagsprämien der Brandversicherung für Spezialrisiken, für 1971
 (SGF 732.1.22);
-die Verordnung vom 5. Dezember 2017 über den mittleren Baukosten index der Gebäudeversicherung für 2018 (SGF 732.1.25).
+die Verordnung vom 5. Dezember 2017 über den mittleren Baukostenindex der Gebäudeversicherung für 2018 (SGF 732.1.25).
 
 Art. 155 Inkrafttreten
 1
@@ -1998,29 +1995,239 @@ Gebäudeversicherung, Prävention und Hilfeleistungen bei Brand – R
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 18.06.2018
+21.06.2021
+21.06.2021
+21.06.2021
+21.06.2021
+21.06.2021
+21.06.2021
+21.06.2021
+21.06.2021
+21.06.2021
+21.06.2021
+21.06.2021
+21.06.2021
+21.06.2021
+21.06.2021
+21.06.2021
+21.06.2021
+21.06.2021
+21.06.2021
+21.06.2021
+21.06.2021
 
 Berührtes Element
 Erlass
+Art. 15 Abs. 1
+Abschnitt 2.2
+Art. 17 Abs. 1
+Art. 40 Abs. 1
+Art. 40 Abs. 2
+Art. 41 Abs. 1, b)
+Art. 43 Abs. 1
+Art. 46 Abs. 1
+Art. 46 Abs. 2
+Art. 46 Abs. 2, a)
+Art. 46 Abs. 2, b)
+Art. 46 Abs. 2, c)
+Art. 46 Abs. 2a
+Art. 46 Abs. 2b
+Art. 46 Abs. 3
+Art. 116 Abs. 1
+Art. 122 Abs. 2
+Art. 122 Abs. 3, a)
+Art. 122 Abs. 3, b)
+Art. 153a
 
 Änderungstyp
 Grunderlass
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
 
-Inkrafttreten Quelle (ASF seit 2002)
+Inkrafttreten
 01.07.2018
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+
+Quelle (ASF seit 2002)
 2018_041
+2021_073
+2021_073
+2021_073
+2021_073
+2021_073
+2021_073
+2021_073
+2021_073
+2021_073
+2021_073
+2021_073
+2021_073
+2021_073
+2021_073
+2021_073
+2021_073
+2021_073
+2021_073
+2021_073
+2021_073
+
+Inkrafttreten
+01.07.2018
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+
+Quelle (ASF seit 2002)
+2018_041
+2021_073
+2021_073
+2021_073
+2021_073
+2021_073
+2021_073
+2021_073
+2021_073
+2021_073
+2021_073
+2021_073
+2021_073
+2021_073
+2021_073
+2021_073
+2021_073
+2021_073
+2021_073
+2021_073
+2021_073
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 15 Abs. 1
+Abschnitt 2.2
+Art. 17 Abs. 1
+Art. 40 Abs. 1
+Art. 40 Abs. 2
+Art. 41 Abs. 1, b)
+Art. 43 Abs. 1
+Art. 46 Abs. 1
+Art. 46 Abs. 2
+Art. 46 Abs. 2, a)
+Art. 46 Abs. 2, b)
+Art. 46 Abs. 2, c)
+Art. 46 Abs. 2a
+Art. 46 Abs. 2b
+Art. 46 Abs. 3
+Art. 116 Abs. 1
+Art. 122 Abs. 2
+Art. 122 Abs. 3, a)
+Art. 122 Abs. 3, b)
+Art. 153a
 
 Änderungstyp
 Grunderlass
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
 
 Beschluss
 18.06.2018
+21.06.2021
+21.06.2021
+21.06.2021
+21.06.2021
+21.06.2021
+21.06.2021
+21.06.2021
+21.06.2021
+21.06.2021
+21.06.2021
+21.06.2021
+21.06.2021
+21.06.2021
+21.06.2021
+21.06.2021
+21.06.2021
+21.06.2021
+21.06.2021
+21.06.2021
+21.06.2021
 
 44
 
-Inkrafttreten Quelle (ASF seit 2002)
-01.07.2018
-2018_041
+Gebäudeversicherung, Prävention und Hilfeleistungen bei Brand – R
+
+45
+
+732.1.11
