@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/834"
 title: "Règlement du 20 novembre 2006 du Tribunal fédéral (RTF)"
 short: "RTF"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/834/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2006-834-20210101-fr-xml-1.xml"
+version: "2021-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/834/20210701/fr/xml/fedlex-data-admin-ch-eli-cc-2006-834-20210701-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Règlement<br>du Tribunal fédéral
 
 (RTF)
 
-du 20 novembre 2006 (Etat le 1<sup>er</sup> janvier 2021)
+du 20 novembre 2006 (Etat le 1<sup>er</sup> juillet 2021)
 
 Le Tribunal fédéral,
 
@@ -271,9 +271,11 @@ Le Tribunal fédéral se compose des sept cours suivantes:
 
 <sup>5</sup> <sup></sup>Aucune cour ne peut compter plus d’un juge de langue italienne.[^13]
 
-###### Art. 27 Organisation (art. 18 LTF)
+###### Art. 27[^14] Organisation (art. 18 LTF)
 
-Les cours s’organisent elles-mêmes pour autant que la LTF ou le présent règlement n’en disposent pas autrement.
+<sup>1</sup> Les cours s’organisent elles-mêmes pour autant que la LTF ou le présent règlement n’en disposent autrement.
+
+<sup>2</sup> Avec l’accord de la cour et celui du juge concerné, le président de la cour peut confier à ce dernier le traitement de matières déterminées en qualité de président de la composition (juge présidant).
 
 ###### Art. 28 Transferts et vacances (art. 18 LTF)
 
@@ -304,13 +306,13 @@ La première Cour de droit public traite les recours en matière de droit public
 - d. entraide judiciaire internationale en matière pénale;
 - e. circulation routière;
 - f. droit de cité;
-- g.[^14] …
+- g.[^15] …
 
 <sup>2</sup>
 
 Pour autant que le litige ne puisse pas être rattaché à un autre domaine du droit, la première Cour de droit public traite les recours en matière de droit public et les recours constitutionnels subsidiaires qui relèvent des droits fondamentaux suivants:
 
-- a. égalité de traitement (art. 8 de la Constitution fédérale, Cst.[^15]);
+- a. égalité de traitement (art. 8 de la Constitution fédérale, Cst.[^16]);
 - b. protection contre l’arbitraire et protection de la bonne foi (art. 9 Cst.);
 - c. droit à la vie et à la liberté personnelle (art. 10 Cst.);
 - d. protection de la sphère privée, droit au mariage et à la famille, liberté d’opinion et d’information, liberté des médias (art. 13, 14, 16 et 17 Cst.);
@@ -318,7 +320,7 @@ Pour autant que le litige ne puisse pas être rattaché à un autre domaine du d
 - f. garantie de la propriété (art. 26 Cst.);
 - g. garanties générales de procédure, garantie de l’accès au juge, garanties de procédure judiciaire, privation de liberté (art. 29 à 31 Cst.).
 
-<sup>3</sup> La première Cour de droit public traite les recours en matière pénale contre les décisions incidentes relevant de la procédure pénale.[^16]
+<sup>3</sup> La première Cour de droit public traite les recours en matière pénale contre les décisions incidentes relevant de la procédure pénale.[^17]
 
 <sup>4</sup> Elle traite, par voie d’action, les conflits de compétence entre autorités fédérales et autorités cantonales (art. 120, al. 1, let. a, LTF) ainsi que les contestations de droit public entre Confédération et cantons ou entre cantons (art. 120, al. 1, let. b, LTF).
 
@@ -358,7 +360,7 @@ La deuxième Cour de droit public traite les recours en matière de droit public
 
 Pour autant que le litige ne puisse pas être attribué à un autre domaine du droit, la deuxième Cour de droit public traite les recours en matière de droit public et les recours constitutionnels subsidiaires relatifs aux droits fondamentaux suivants:
 
-- a. protection des enfants et des jeunes (art. 11 Cst.[^17]);
+- a. protection des enfants et des jeunes (art. 11 Cst.[^18]);
 - b. liberté de conscience et de croyance (art. 15 Cst.);
 - c. liberté de la langue (art. 18 Cst.);
 - d. droit à un enseignement de base (art. 19 Cst.);
@@ -367,7 +369,7 @@ Pour autant que le litige ne puisse pas être attribué à un autre domaine du d
 - g. liberté économique (art. 27 Cst.);
 - h. liberté syndicale (art. 28 Cst.).
 
-<sup>3</sup> La deuxième Cour de droit public traite par voie d’action les prétentions portant sur des dommages-intérêts ou sur une indemnité à titre de réparation morale résultant de l’activité officielle de personnes visées à l’art. 1, al. 1, let. a à c, de la loi du 14 mars 1958 sur la responsabilité[^18] (art. 120, al. 1, let. c, LTF).
+<sup>3</sup> La deuxième Cour de droit public traite par voie d’action les prétentions portant sur des dommages-intérêts ou sur une indemnité à titre de réparation morale résultant de l’activité officielle de personnes visées à l’art. 1, al. 1, let. a à c, de la loi du 14 mars 1958 sur la responsabilité[^19] (art. 120, al. 1, let. c, LTF).
 
 ###### Art. 31 Première Cour de droit civil (art. 22 LTF)
 
@@ -381,10 +383,10 @@ La première Cour de droit civil traite les recours en matière civile et les re
 - d. responsabilité de l’État pour les activités médicales;
 - e. droit privé de la concurrence;
 - f. propriété intellectuelle;
-- g.[^19] arbitrage international;
+- g.[^20] arbitrage international;
 - h. tenue des registres et décisions sur la reconnaissance et l’exécution de décisions ainsi que sur l’entraide en matière civile selon l’art. 72, al. 2, let. b, ch.1 et 2, LTF dans les domaines prévus aux let. a à g ci-dessus.
 
-<sup>2</sup> La première Cour de droit civil traite, par voie d’action, les contestations de droit civil entre Confédération et cantons ou entre cantons (art. 120, al. 1, let. b, LTF) ainsi que dans ses domaines de compétence les recours en matière de droit public contre des actes normatifs cantonaux (art. 82, let. b, LTF) et les recours contre les sentences arbitrales selon l’art. 389 du code de procédure civile (CPC)[^20].[^21]
+<sup>2</sup> La première Cour de droit civil traite, par voie d’action, les contestations de droit civil entre Confédération et cantons ou entre cantons (art. 120, al. 1, let. b, LTF) ainsi que dans ses domaines de compétence les recours en matière de droit public contre des actes normatifs cantonaux (art. 82, let. b, LTF) et les recours contre les sentences arbitrales selon l’art. 389 du code de procédure civile (CPC)[^21].[^22]
 
 ###### Art. 32 Deuxième Cour de droit civil (art. 22 LTF)
 
@@ -402,28 +404,28 @@ La deuxième Cour de droit civil traite les recours en matière civile et les re
 - c. poursuite pour dettes et faillite;
 - d. tenue des registres et décisions sur la reconnaissance et l’exécution de décisions ainsi que sur l’entraide en matière civile selon l’art. 72, al. 2, let. b, LTF dans les domaines prévus aux let. a à c ci-dessus.
 
-<sup>2</sup> La deuxième Cour de droit civil traite, par voie d’action, les contestations de droit civil entre Confédération et cantons ou entre cantons (art. 120, al. 1, let. b, LTF) ainsi que dans ses domaines de compétence les recours en matière de droit public contre des actes normatifs cantonaux (art. 82, let. b, LTF) et les recours contre les sentences arbitrales selon l’art. 389 CPC[^22].[^23]
+<sup>2</sup> La deuxième Cour de droit civil traite, par voie d’action, les contestations de droit civil entre Confédération et cantons ou entre cantons (art. 120, al. 1, let. b, LTF) ainsi que dans ses domaines de compétence les recours en matière de droit public contre des actes normatifs cantonaux (art. 82, let. b, LTF) et les recours contre les sentences arbitrales selon l’art. 389 CPC[^23].[^24]
 
 ###### Art. 33 Cour de droit pénal (art. 22 LTF)
 
-La Cour de droit pénal traite les recours en matière pénale ainsi que les recours en matière de droit public et les recours constitutionnels subsidiaires en matière pénaledans les domaines suivants:[^24]
+La Cour de droit pénal traite les recours en matière pénale ainsi que les recours en matière de droit public et les recours constitutionnels subsidiaires en matière pénaledans les domaines suivants:[^25]
 
 - a. droit pénal matériel (y compris l’exécution des peines et des mesures);
 - b. procédure pénale (sauf les recours contre les décisions incidentes relevant de la procédure pénale);
-- c.[^25] les décisions finales en matière pénale (y compris les ordonnances de non-entrée en matière ou de classement de la procédure).
+- c.[^26] les décisions finales en matière pénale (y compris les ordonnances de non-entrée en matière ou de classement de la procédure).
 
 ###### Art. 34 Première Cour de droit social (art. 22 LTF)
 
 La première Cour de droit social traite les recours en matière de droit public et les recours constitutionnels subsidiaires dans les domaines suivants:
 
 - a. assurance-invalidité;
-- b.[^26] assurance-accidents;
-- c.[^27] assurance-chômage;
-- d.[^28] assurance sociale cantonale;
-- e.[^29] allocations familiales;
-- f.[^30] aide sociale et aide dans des situations de détresse selon l’art. 12 Cst.[^31];
-- g.[^32] assurance militaire;
-- h.[^33] personnel du secteur public.
+- b.[^27] assurance-accidents;
+- c.[^28] assurance-chômage;
+- d.[^29] assurance sociale cantonale;
+- e.[^30] allocations familiales;
+- f.[^31] aide sociale et aide dans des situations de détresse selon l’art. 12 Cst.[^32];
+- g.[^33] assurance militaire;
+- h.[^34] personnel du secteur public.
 
 ###### Art. 35 Deuxième Cour de droit social (art. 22 LTF)
 
@@ -433,8 +435,8 @@ La deuxième Cour de droit social traite les recours en matière de droit public
 - b. assurance-invalidité;
 - c. allocations pour perte de gain (y compris maternité);
 - d. assurance-maladie;
-- e. prévoyance professionnelle (art. 73 et 74 de la LF du 25 juin 1982 sur la prévoyance professionnelle, vieillesse, survivants et invalidité[^34]);
-- f.[^35] prestations complémentaires.
+- e. prévoyance professionnelle (art. 73 et 74 de la LF du 25 juin 1982 sur la prévoyance professionnelle, vieillesse, survivants et invalidité[^35]);
+- f.[^36] prestations complémentaires.
 
 ### Section 3 Délimitation des compétences et collaboration
 
@@ -446,7 +448,7 @@ La deuxième Cour de droit social traite les recours en matière de droit public
 
 <sup>3</sup> En cas de divergences de vues entre les cours, le président du Tribunal fédéral tranche.
 
-<sup>4</sup> …[^36]
+<sup>4</sup> …[^37]
 
 ###### Art. 37 Cours réunies (art. 23 LTF)
 
@@ -497,11 +499,11 @@ Les greffiers peuvent exprimer leur voix consultative:
 
 ###### Art. 40 Composition des cours appelées à statuer (art. 20 et 22 LTF)
 
-<sup>1</sup> La cour appelée à statuer est constituée par le président de la cour compétente.
+<sup>1</sup> La cour appelée à statuer est constituée par le président de la cour compétente ou par le juge présidant au sens de l’art. 27, al. 2, du présent règlement.[^38]
 
 <sup>2</sup>
 
-Il tient compte, en plus des dispositions légales impératives, notamment des critères et circonstances suivants:
+Le président de la cour ou le juge présidant tiennent compte, en plus des dispositions légales impératives, notamment des critères et circonstances suivants:[^39]
 
 - a. équilibre de la charge de travail des juges; à cet égard, le surcroît de travail résultant d’autres fonctions est pris en considération (par exemple la présidence du Tribunal fédéral);
 - b. langue; la langue du juge rapporteur doit si possible correspondre à celle du procès;
@@ -510,19 +512,19 @@ Il tient compte, en plus des dispositions légales impératives, notamment des c
 - e. participation d’un juge à des décisions antérieures dans la même matière;
 - f. absences dues notamment à la maladie, aux vacances, etc.
 
-<sup>3</sup> …[^37]
+<sup>3</sup> Lorsque la cour statue à cinq juges, elle est présidée par le président de la cour. L’art. 19, al. 2, LTF est réservé.[^40]
 
 <sup>4</sup> En règle générale, la cour appelée à statuer tranche les affaires connexes.
 
 <sup>5</sup> Si un membre d’une cour doit siéger dans une autre cour, le président de celle-ci le désigne après l’avoir entendu, cela en accord avec le président de la cour à laquelle il appartient.
 
-###### Art. 41[^38] Arrêts de principe de la deuxième Cour de droit social (art. 13, 18, al. 3, et 20, al. 2, LTF)
+###### Art. 41[^41] Arrêts de principe de la deuxième Cour de droit social (art. 13, 18, al. 3, et 20, al. 2, LTF)
 
 <sup>1</sup> Un membre de la première Cour de droit social est appelé à siéger, par rotation, dans les affaires de principe de la deuxième Cour de droit social.
 
 <sup>2</sup> Cette rotation suit l’ordre d’ancienneté et inclut tous les membres de la cour.
 
-###### Art. 42[^39] Transparence et contrôle de la composition de la cour appelée à statuer
+###### Art. 42[^42] Transparence et contrôle de la composition de la cour appelée à statuer
 
 <sup>1</sup> Chaque année, la Commission administrative établit, sur la base des indications obtenues auprès des cours, un rapport à l’intention de la Cour plénière sur le respect de l’art. 40 du présent règlement.
 
@@ -573,13 +575,13 @@ Les arrêts portent les signatures:
 
 <sup>3</sup> Les dispositifs portent la signature du greffier.
 
-<sup>4</sup> En cas de notification électronique, les arrêts et les dispositifs ainsi que les ordonnances qui sont cosignés par le greffier portent la signature électronique du greffier.[^40]
+<sup>4</sup> En cas de notification électronique, les arrêts et les dispositifs ainsi que les ordonnances qui sont cosignés par le greffier portent la signature électronique du greffier.[^43]
 
-<sup>5</sup> Les autres ordonnances et la correspondance adressées sur mandat du président de la cour ou du juge instructeur peuvent porter la signature manuscrite et électronique du personnel de la chancellerie.[^41]
+<sup>5</sup> Les autres ordonnances et la correspondance adressées sur mandat du président de la cour ou du juge instructeur peuvent porter la signature manuscrite et électronique du personnel de la chancellerie.[^44]
 
-<sup>6</sup> En cas d’empêchement d’un juge, le doyen de fonction de la cour qui est présent signe; en cas d’empêchement du greffier, son remplaçant signe.[^42]
+<sup>6</sup> En cas d’empêchement d’un juge, le doyen de fonction de la cour qui est présent signe; en cas d’empêchement du greffier, son remplaçant signe.[^45]
 
-<sup>7</sup> Lorsqu’une affaire compte au moins 20 parties à la procédure, les arrêts, les dispositifs et les ordonnances qui doivent être cosignés par le greffier peuvent être notifiés au moyen d’une copie légalisée par lui. L’original est signé conformément aux al. 2, 3 et 6 et archivé au Tribunal fédéral.[^43]
+<sup>7</sup> Lorsqu’une affaire compte au moins 20 parties à la procédure, les arrêts, les dispositifs et les ordonnances qui doivent être cosignés par le greffier peuvent être notifiés au moyen d’une copie légalisée par lui. L’original est signé conformément aux al. 2, 3 et 6 et archivé au Tribunal fédéral.[^46]
 
 ###### Art. 48 Tenue (art. 59 LTF)
 
@@ -603,7 +605,7 @@ Relèvent notamment de sa compétence:
 - d. la sécurité;
 - e. l’établissement de directives et de règles uniformes pour le traitement et la conservation des dossiers;
 - f. les publications du Tribunal, l’information et les relations avec le public selon le règlement correspondant, ainsi que l’organisation de manifestations;
-- g. les décisions relatives au personnel prévues dans l’ordonnance du 27 août 2001 sur le personnel du Tribunal fédéral[^44], ainsi que la préparation des décisions relatives au personnel relevant de la compétence de la Commission administrative;
+- g. les décisions relatives au personnel prévues dans l’ordonnance du 27 août 2001 sur le personnel du Tribunal fédéral[^47], ainsi que la préparation des décisions relatives au personnel relevant de la compétence de la Commission administrative;
 - h. la légalisation des signatures, des arrêts et des copies, ainsi que des extraits de procès-verbaux et de dossiers;
 - i. toutes les autres affaires que lui attribuent les ordonnances ou les règlements ou que les organes de direction lui confient.
 
@@ -631,26 +633,26 @@ Le secrétaire général et les cadres sont responsables de la surveillance du p
 
 ## Chapitre 2 Commission de recours
 
-###### Art. 54 Composition (art. 28, al. 2, LTF)[^45]
+###### Art. 54 Composition (art. 28, al. 2, LTF)[^48]
 
 <sup>1</sup> La Commission de recours se compose de trois juges ordinaires.
 
-<sup>2</sup> …[^46]
+<sup>2</sup> …[^49]
 
 <sup>3</sup> Le juge le plus ancien dans la fonction préside la Commission.
 
-###### Art. 55 Compétence (art. 13 et 28, al. 2, LTF)[^47]
+###### Art. 55 Compétence (art. 13 et 28, al. 2, LTF)[^50]
 
 La Commission de recours statue sur les litiges prévus aux dispositions suivantes:
 
-- a.[^48] art. 10, al. 2, 2<sup>e</sup> phrase du règlement du 31 mars 2006 sur les émoluments administratifs du Tribunal fédéral[^49] et contre les autres décisions du Secrétariat général en matière de recouvrement.
+- a.[^51] art. 10, al. 2, 2<sup>e</sup> phrase du règlement du 31 mars 2006 sur les émoluments administratifs du Tribunal fédéral[^52] et contre les autres décisions du Secrétariat général en matière de recouvrement.
 - b. art. 28 LTF et art. 64 du présent règlement relatif à la transparence dans l’administration;
-- c. art. 16 de l’ordonnance du 27 septembre 1997 du Tribunal fédéral portant application de la loi fédérale sur l’archivage[^50];
-- d. art. 15[^51] des directives du 6 novembre 2006 concernant la chronique de l’activité judiciaire du Tribunal fédéral[^52].
+- c. art. 16 de l’ordonnance du 27 septembre 1997 du Tribunal fédéral portant application de la loi fédérale sur l’archivage[^53];
+- d. art. 15[^54] des directives du 6 novembre 2006 concernant la chronique de l’activité judiciaire du Tribunal fédéral[^55].
 
 ###### Art. 56 Procédure (art. 13 LTF)
 
-La procédure de recours est régie par les dispositions de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^53] (art. 1, al. 2, let. b, et 44 ss).
+La procédure de recours est régie par les dispositions de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^56] (art. 1, al. 2, let. b, et 44 ss).
 
 # Titre 4 Information
 
@@ -710,7 +712,7 @@ La personne chargée de la communication et des relations avec les médias conse
 
 ###### Art. 64 Principe de la transparence (art. 28 LTF)
 
-<sup>1</sup> Le service compétent pour établir un document officiel administratif peut en autoriser l’accès conformément à la loi du 17 décembre 2004 sur la transparence[^54].
+<sup>1</sup> Le service compétent pour établir un document officiel administratif peut en autoriser l’accès conformément à la loi du 17 décembre 2004 sur la transparence[^57].
 
 <sup>2</sup> En règle générale, il est répondu oralement aux demandes orales et par écrit aux demandes écrites.
 
@@ -718,13 +720,13 @@ La personne chargée de la communication et des relations avec les médias conse
 
 <sup>4</sup> Il n’y a pas de procédure de conciliation.
 
-<sup>5</sup> Le secrétariat général se prononce sur une demande écrite par une décision soumise à recours au sens de l’art. 5 de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^55].
+<sup>5</sup> Le secrétariat général se prononce sur une demande écrite par une décision soumise à recours au sens de l’art. 5 de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^58].
 
 <sup>6</sup> L’autorité de recours est la Commission de recours du Tribunal fédéral. Sa décision est définitive.
 
-<sup>7</sup> Le conseiller au sens de l’art. 20 de l’ordonnance du 24 mai 2006 sur la transparence[^56] est la personne chargée de la protection des données du Tribunal fédéral. Elle est également compétente pour la rédaction du rapport.
+<sup>7</sup> Le conseiller au sens de l’art. 20 de l’ordonnance du 24 mai 2006 sur la transparence[^59] est la personne chargée de la protection des données du Tribunal fédéral. Elle est également compétente pour la rédaction du rapport.
 
-<sup>8</sup> Les émoluments sont fixés conformément au règlement du 31 mars 2006 sur les émoluments administratifs du Tribunal fédéral [^57]. Lorsque celui-ci ne contient pas de dispositions topiques, les émoluments sont fixés selon le tarif des émoluments de l’annexe 1 de l’ordonnance sur la transparence.
+<sup>8</sup> Les émoluments sont fixés conformément au règlement du 31 mars 2006 sur les émoluments administratifs du Tribunal fédéral [^60]. Lorsque celui-ci ne contient pas de dispositions topiques, les émoluments sont fixés selon le tarif des émoluments de l’annexe 1 de l’ordonnance sur la transparence.
 
 <sup>9</sup> Pour le surplus, l’ordonnance du 24 mai 2006 sur la transparence est applicable par analogie.
 
@@ -734,10 +736,10 @@ La personne chargée de la communication et des relations avec les médias conse
 
 Les règlements suivants sont abrogés:
 
-- 1. Règlement du 14 décembre 1978 du Tribunal fédéral[^58];
-- 2. Règlement du 16 novembre 1999 du Tribunal fédéral des assurances[^59];
-- 3. Règlement du 22 février 1993 sur les activités accessoires des membres du Tribunal fédéral[^60];
-- 4. Règlement du 16 mars 1993 sur les activités accessoires des membres du Tribunal fédéral des assurances[^61]<sup>.</sup>
+- 1. Règlement du 14 décembre 1978 du Tribunal fédéral[^61];
+- 2. Règlement du 16 novembre 1999 du Tribunal fédéral des assurances[^62];
+- 3. Règlement du 22 février 1993 sur les activités accessoires des membres du Tribunal fédéral[^63];
+- 4. Règlement du 16 mars 1993 sur les activités accessoires des membres du Tribunal fédéral des assurances[^64]<sup>.</sup>
 
 ###### Art. 66 Dispositions transitoires
 
@@ -762,51 +764,54 @@ Le présent règlement entre en vigueur le 1<sup>er</sup> janvier 2007.
 [^11]: Nouvelle teneur selon le ch. I de l’O du TF du 12 oct. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4967).
 [^12]: Nouvelle teneur selon le ch. I de l’O du TF du 24 nov. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6415).
 [^13]: Introduit par le ch. I de l’O du TF du 24 nov. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6415).
-[^14]: Abrogée par le ch. I de l’O du TF du 24 nov. 2008, avec effet au 1er janv. 2009 (RO 2008 6415).
-[^15]: RS 101
-[^16]: Nouvelle teneur selon le ch. I de l’O du TF du 8 oct. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6977).
-[^17]: RS101
-[^18]: RS 170.32
-[^19]: Nouvelle teneur selon le ch. I de l’O du TF du 9 déc. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6387).
-[^20]: RS 272
-[^21]: Nouvelle teneur selon le ch. I de l’O du TF du 9 déc. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6387).
-[^22]: RS 272
-[^23]: Nouvelle teneur selon le ch. I de l’O du TF du 9 déc. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6387).
+[^14]: Nouvelle teneur selon le ch. I de l’O du TF du 6 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 327).
+[^15]: Abrogée par le ch. I de l’O du TF du 24 nov. 2008, avec effet au 1er janv. 2009 (RO 2008 6415).
+[^16]: RS 101
+[^17]: Nouvelle teneur selon le ch. I de l’O du TF du 8 oct. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6977).
+[^18]: RS101
+[^19]: RS 170.32
+[^20]: Nouvelle teneur selon le ch. I de l’O du TF du 9 déc. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6387).
+[^21]: RS 272
+[^22]: Nouvelle teneur selon le ch. I de l’O du TF du 9 déc. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6387).
+[^23]: RS 272
 [^24]: Nouvelle teneur selon le ch. I de l’O du TF du 9 déc. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6387).
-[^25]: Nouvelle teneur selon le ch. I de l’O du TF du 8 oct. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6977).
-[^26]: Nouvelle teneur selon le ch. I de l’O du TF du 24 nov. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6415).
+[^25]: Nouvelle teneur selon le ch. I de l’O du TF du 9 déc. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6387).
+[^26]: Nouvelle teneur selon le ch. I de l’O du TF du 8 oct. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6977).
 [^27]: Nouvelle teneur selon le ch. I de l’O du TF du 24 nov. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6415).
 [^28]: Nouvelle teneur selon le ch. I de l’O du TF du 24 nov. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6415).
 [^29]: Nouvelle teneur selon le ch. I de l’O du TF du 24 nov. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6415).
 [^30]: Nouvelle teneur selon le ch. I de l’O du TF du 24 nov. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6415).
-[^31]: RS 101
-[^32]: Nouvelle teneur selon le ch. I de l’O du TF du 24 nov. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6415).
+[^31]: Nouvelle teneur selon le ch. I de l’O du TF du 24 nov. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6415).
+[^32]: RS 101
 [^33]: Nouvelle teneur selon le ch. I de l’O du TF du 24 nov. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6415).
-[^34]: RS 831.40
-[^35]: Introduite par le ch. I de l’O du TF du 24 nov. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6415).
-[^36]: Abrogé par le ch. I de l’O du TF du 24 nov. 2008, avec effet au 1er janv. 2009 (RO 2008 6415).
-[^37]: Abrogé par le ch. I de l’O du TF du 4 mars 2013, avec effet au 1er mai 2013 (RO 2013 1043).
-[^38]: Nouvelle teneur selon le ch. I de l’O du TF du 12 oct. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4967).
-[^39]: Nouvelle teneur selon le ch. I de l’O du TF du 24 nov. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6415).
-[^40]: Introduit par le ch. I de l’O du TF du 9 déc. 2010 (RO 2010 6387). Nouvelle teneur selon le ch. I du RTF du 3 juil. 2012, en vigueur depuis le 3 juil. 2012 (RO 2012 3945).
-[^41]: Introduit par le ch. I du RTF du 3 juil. 2012, en vigueur depuis le 3 juil. 2012 (RO 2012 3945).
-[^42]: Anciennement al. 4.
-[^43]: Introduit par le ch. I de l’O du TF du 27 nov. 2017, en vigueur depuis le 1er fév. 2018 (RO 2018 47).
-[^44]: RS 172.220.114
-[^45]: Nouvelle teneur selon le ch. I de l’O du TF du 24 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 2461).
-[^46]: Abrogé par le ch. I de l’O du TF du 24 juin 2013, avec effet au 1er juil. 2013 (RO 2013 2461).
-[^47]: Nouvelle teneur selon le ch. I de l’O du TF du 24 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 2461).
+[^34]: Nouvelle teneur selon le ch. I de l’O du TF du 24 nov. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6415).
+[^35]: RS 831.40
+[^36]: Introduite par le ch. I de l’O du TF du 24 nov. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6415).
+[^37]: Abrogé par le ch. I de l’O du TF du 24 nov. 2008, avec effet au 1er janv. 2009 (RO 2008 6415).
+[^38]: Nouvelle teneur selon le ch. I de l’O du TF du 6 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 327).
+[^39]: Nouvelle teneur selon le ch. I de l’O du TF du 6 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 327).
+[^40]: Nouvelle teneur selon le ch. I de l’O du TF du 6 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 327).
+[^41]: Nouvelle teneur selon le ch. I de l’O du TF du 12 oct. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4967).
+[^42]: Nouvelle teneur selon le ch. I de l’O du TF du 24 nov. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6415).
+[^43]: Introduit par le ch. I de l’O du TF du 9 déc. 2010 (RO 2010 6387). Nouvelle teneur selon le ch. I du RTF du 3 juil. 2012, en vigueur depuis le 3 juil. 2012 (RO 2012 3945).
+[^44]: Introduit par le ch. I du RTF du 3 juil. 2012, en vigueur depuis le 3 juil. 2012 (RO 2012 3945).
+[^45]: Anciennement al. 4.
+[^46]: Introduit par le ch. I de l’O du TF du 27 nov. 2017, en vigueur depuis le 1er fév. 2018 (RO 2018 47).
+[^47]: RS 172.220.114
 [^48]: Nouvelle teneur selon le ch. I de l’O du TF du 24 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 2461).
-[^49]: RS 173.110.210.2
-[^50]: RS 152.21
-[^51]: Le renvoi a été adapté en application de l’art. 12 al. 2 de la loi du 18 juin 2004 sur les publications officielles (RS 170.512).
-[^52]: RS 173.110.133
-[^53]: RS 172.021
-[^54]: RS 152.3
-[^55]: RS 172.021
-[^56]: RS 152.31
-[^57]: RS 173.110.210.2
-[^58]: [RO 1979 46, 1991 378, 1993 3165, 1994 80 294, 2000 2191, 2001 3258 art. 88 ch. 1, 2004 2343, 2005 483, 2006 2343]
-[^59]: [RO 1999 3019, 2001 965 3287 art. 13]
-[^60]: [RO 1993 1352]
-[^61]: [RO 1993 1355]
+[^49]: Abrogé par le ch. I de l’O du TF du 24 juin 2013, avec effet au 1er juil. 2013 (RO 2013 2461).
+[^50]: Nouvelle teneur selon le ch. I de l’O du TF du 24 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 2461).
+[^51]: Nouvelle teneur selon le ch. I de l’O du TF du 24 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 2461).
+[^52]: RS 173.110.210.2
+[^53]: RS 152.21
+[^54]: Le renvoi a été adapté en application de l’art. 12 al. 2 de la loi du 18 juin 2004 sur les publications officielles (RS 170.512).
+[^55]: RS 173.110.133
+[^56]: RS 172.021
+[^57]: RS 152.3
+[^58]: RS 172.021
+[^59]: RS 152.31
+[^60]: RS 173.110.210.2
+[^61]: [RO 1979 46, 1991 378, 1993 3165, 1994 80 294, 2000 2191, 2001 3258 art. 88 ch. 1, 2004 2343, 2005 483, 2006 2343]
+[^62]: [RO 1999 3019, 2001 965 3287 art. 13]
+[^63]: [RO 1993 1352]
+[^64]: [RO 1993 1355]

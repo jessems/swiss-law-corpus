@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/834"
 title: "Reglement vom 20. November 2006 für das Bundesgericht (BGerR)"
 short: "BGerR"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/834/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2006-834-20210101-de-xml-1.xml"
+version: "2021-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/834/20210701/de/xml/fedlex-data-admin-ch-eli-cc-2006-834-20210701-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Reglement<br>für das Bundesgericht
 
 (BGerR)
 
-vom 20. November 2006 (Stand am 1. Januar 2021)
+vom 20. November 2006 (Stand am 1. Juli 2021)
 
 Das Bundesgericht,
 
@@ -271,9 +271,11 @@ Das Bundesgericht besteht aus folgenden sieben Abteilungen:
 
 <sup>5</sup> Einer Abteilung wird nicht mehr als ein italienischsprachiger Richter oder eine italienischsprachige Richterin zugeteilt.[^11]
 
-###### Art. 27 Organisation (Art. 18 BGG)
+###### Art. 27[^12] Organisation (Art. 18 und 19 BGG)
 
-Die Abteilungen organisieren sich selbst, soweit die Organisation nicht durch das BGG und durch dieses Reglement vorgegeben ist.
+<sup>1</sup> Die Abteilungen organisieren sich selbst, soweit die Organisation nicht durch das BGG und durch dieses Reglement vorgegeben ist.
+
+<sup>2</sup> Der Präsident oder die Präsidentin der Abteilung kann im Einverständnis mit der Abteilung und dem betroffenen Richter oder der betroffenen Richterin diesem oder dieser die Behandlung von bestimmten Materien in der Eigenschaft als Vorsitzender oder Vorsitzende des Spruchkörpers (präsidierendes Mitglied) übertragen.
 
 ###### Art. 28 Umteilungen und Vakanzen (Art. 18 BGG)
 
@@ -304,13 +306,13 @@ Die Erste öffentlich-rechtliche Abteilung behandelt die Beschwerden in öffentl
 - d. internationale Rechtshilfe in Strafsachen;
 - e. Strassenverkehr;
 - f. Bürgerrecht.
-- g.[^12] ...
+- g.[^13] ...
 
 <sup>2</sup>
 
 Sofern die Streitsache keinem anderen Rechtsgebiet zugeordnet werden kann, behandelt die Erste öffentlich-rechtliche Abteilung die Beschwerden in öffentlich-rechtlichen Angelegenheiten und subsidiären Verfassungsbeschwerden, die folgende Grundrechte betreffen:
 
-- a. Rechtsgleichheit (Art. 8 der Bundesverfassung, BV[^13]);
+- a. Rechtsgleichheit (Art. 8 der Bundesverfassung, BV[^14]);
 - b. Schutz vor Willkür und Wahrung von Treu und Glauben (Art. 9 BV);
 - c. Recht auf Leben und persönliche Freiheit (Art. 10 BV);
 - d. Schutz der Privatsphäre, Recht auf Ehe und Familie, Meinungs- und Informationsfreiheit, Medienfreiheit (Art. 13, 14, 16 und 17 BV);
@@ -318,7 +320,7 @@ Sofern die Streitsache keinem anderen Rechtsgebiet zugeordnet werden kann, behan
 - f. die Eigentumsgarantie (Art. 26 BV);
 - g. Allgemeine Verfahrensgarantien, Rechtsweggarantie, gerichtliche Verfahren, Freiheitsentzug (Art. 29–31 BV).
 
-<sup>3</sup> Die Erste öffentlich-rechtliche Abteilung behandelt Beschwerden in Strafsachen gegen strafprozessuale Zwischenentscheide.[^14]
+<sup>3</sup> Die Erste öffentlich-rechtliche Abteilung behandelt Beschwerden in Strafsachen gegen strafprozessuale Zwischenentscheide.[^15]
 
 <sup>4</sup> Sie behandelt auf Klage Kompetenzkonflikte zwischen Bundesbehörden und kantonalen Behörden (Art. 120 Abs. 1 Bst. a BGG) sowie die öffentlich-rechtlichen Streitigkeiten zwischen Bund und Kantonen oder zwischen Kantonen (Art. 120 Abs. 1 Bst. b BGG).
 
@@ -358,7 +360,7 @@ Die Zweite öffentlich-rechtliche Abteilung behandelt die Beschwerden in öffent
 
 Sofern die Streitsache keinem anderen Rechtsgebiet zugeordnet werden kann, behandelt die Zweite öffentlich-rechtliche Abteilung die Beschwerden in öffentlich-rechtlichen Angelegenheiten und subsidiären Verfassungsbeschwerden, die folgende Grundrechte betreffen:
 
-- a. Schutz der Kinder und Jugendlichen (Art. 11 BV[^15]);
+- a. Schutz der Kinder und Jugendlichen (Art. 11 BV[^16]);
 - b. Glaubens- und Gewissensfreiheit (Art. 15 BV);
 - c. Sprachenfreiheit (Art. 18 BV);
 - d. Anspruch auf Grundschulunterricht (Art. 19 BV);
@@ -367,7 +369,7 @@ Sofern die Streitsache keinem anderen Rechtsgebiet zugeordnet werden kann, behan
 - g. Wirtschaftsfreiheit (Art. 27 BV);
 - h. Koalitionsfreiheit (Art. 28 BV).
 
-<sup>3</sup> Die Zweite öffentlich-rechtliche Abteilung behandelt auf Klage Ansprüche auf Schadenersatz und Genugtuung aus der Amtstätigkeit von Personen im Sinne von Artikel 1 Absatz 1 Buchstaben a–c des Verantwortlichkeitsgesetzes vom 14. März 1958[^16] (Art. 120 Abs. 1 Bst. c BGG).
+<sup>3</sup> Die Zweite öffentlich-rechtliche Abteilung behandelt auf Klage Ansprüche auf Schadenersatz und Genugtuung aus der Amtstätigkeit von Personen im Sinne von Artikel 1 Absatz 1 Buchstaben a–c des Verantwortlichkeitsgesetzes vom 14. März 1958[^17] (Art. 120 Abs. 1 Bst. c BGG).
 
 ###### Art. 31 Erste zivilrechtliche Abteilung (Art. 22 BGG)
 
@@ -381,10 +383,10 @@ Die Erste zivilrechtliche Abteilung behandelt die Beschwerden in Zivilsachen und
 - d. medizinische Staatshaftung;
 - e. privates Wettbewerbsrecht;
 - f. Immaterialgüterrecht;
-- g.[^17] internationale Schiedsgerichtsbarkeit;
+- g.[^18] internationale Schiedsgerichtsbarkeit;
 - h. Registersachen und Entscheide über die Anerkennung und Vollstreckung von Entscheiden sowie über die Rechtshilfe in Zivilsachen gemäss Artikel 72 Absatz 2 Buchstabe b Ziffern 1 und 2 BGG in den Rechtsgebieten nach den Buchstaben a–g.
 
-<sup>2</sup> Die Erste zivilrechtliche Abteilung behandelt auf Klage die zivilrechtlichen Streitigkeiten zwischen Bund und Kantonen oder zwischen Kantonen (Art. 120 Abs. 1 Bst. b BGG) sowie in ihrem sachlichen Zuständigkeitsbereich Beschwerden in öffentlich-rechtlichen Angelegenheiten gegen kantonale Erlasse (Art. 82 Bst. b BGG) und Beschwerden gegen Schiedssprüche gemäss Artikel 389 der Zivilprozessordnung[^18] (ZPO).[^19]
+<sup>2</sup> Die Erste zivilrechtliche Abteilung behandelt auf Klage die zivilrechtlichen Streitigkeiten zwischen Bund und Kantonen oder zwischen Kantonen (Art. 120 Abs. 1 Bst. b BGG) sowie in ihrem sachlichen Zuständigkeitsbereich Beschwerden in öffentlich-rechtlichen Angelegenheiten gegen kantonale Erlasse (Art. 82 Bst. b BGG) und Beschwerden gegen Schiedssprüche gemäss Artikel 389 der Zivilprozessordnung[^19] (ZPO).[^20]
 
 ###### Art. 32 Zweite zivilrechtliche Abteilung (Art. 22 BGG)
 
@@ -402,28 +404,28 @@ Die Zweite zivilrechtliche Abteilung behandelt die Beschwerden in Zivilsachen un
 - c. Schuldbetreibung und Konkurs;
 - d. Registersachen und Entscheide über die Anerkennung und Vollstreckung von Entscheiden sowie über die Rechtshilfe in Zivilsachen gemäss Artikel 72 Absatz 2 Buchstabe b BGG in den Rechtsgebieten nach Buchstaben a und c dieses Absatzes.
 
-<sup>2</sup> Die Zweite zivilrechtliche Abteilung behandelt auf Klage die zivilrechtlichen Streitigkeiten zwischen Bund und Kantonen oder zwischen Kantonen (Art. 120 Abs. 1 Bst. b BGG) sowie in ihrem sachlichen Zuständigkeitsbereich Beschwerden in öffentlich-rechtlichen Angelegenheiten gegen kantonale Erlasse (Art. 82 Bst. b BGG) und Beschwerden gegen Schiedssprüche gemäss Artikel 389 ZPO[^20].[^21]
+<sup>2</sup> Die Zweite zivilrechtliche Abteilung behandelt auf Klage die zivilrechtlichen Streitigkeiten zwischen Bund und Kantonen oder zwischen Kantonen (Art. 120 Abs. 1 Bst. b BGG) sowie in ihrem sachlichen Zuständigkeitsbereich Beschwerden in öffentlich-rechtlichen Angelegenheiten gegen kantonale Erlasse (Art. 82 Bst. b BGG) und Beschwerden gegen Schiedssprüche gemäss Artikel 389 ZPO[^21].[^22]
 
 ###### Art. 33 Strafrechtliche Abteilung (Art. 22 BGG)
 
-Die Strafrechtliche Abteilung behandelt die Beschwerden in Strafsachen sowie Beschwerden in öffentlich-rechtlichen Angelegenheiten und subsidiäre Verfassungsbeschwerden in Strafsachen betreffend:[^22]
+Die Strafrechtliche Abteilung behandelt die Beschwerden in Strafsachen sowie Beschwerden in öffentlich-rechtlichen Angelegenheiten und subsidiäre Verfassungsbeschwerden in Strafsachen betreffend:[^23]
 
 - a. materielles Strafrecht (einschliesslich Straf- und Massnahmenvollzug);
 - b. Strafprozessrecht (ohne die Beschwerden gegen strafprozessuale Zwischenentscheide);
-- c.[^23] strafprozessuale Beschwerden gegen Endentscheide (einschliesslich Nichtanhandnahmeverfügungen und Verfahrenseinstellungen).
+- c.[^24] strafprozessuale Beschwerden gegen Endentscheide (einschliesslich Nichtanhandnahmeverfügungen und Verfahrenseinstellungen).
 
 ###### Art. 34 Erste sozialrechtliche Abteilung (Art. 22 BGG)
 
 Die Erste sozialrechtliche Abteilung behandelt die Beschwerden in öffentlich-rechtlichen Angelegenheiten und die subsidiären Verfassungsbeschwerden, die folgende Rechtsgebiete betreffen:
 
 - a. Invalidenversicherung;
-- b.[^24] Unfallversicherung;
-- c.[^25] Arbeitslosenversicherung;
-- d.[^26] kantonale Sozialversicherung;
-- e.[^27] Familienzulagen;
-- f.[^28] Sozialhilfe und Hilfe in Notlagen gemäss Art. 12 BV[^29];
-- g.[^30] Militärversicherung;
-- h.[^31] Personal im öffentlichen Dienst.
+- b.[^25] Unfallversicherung;
+- c.[^26] Arbeitslosenversicherung;
+- d.[^27] kantonale Sozialversicherung;
+- e.[^28] Familienzulagen;
+- f.[^29] Sozialhilfe und Hilfe in Notlagen gemäss Art. 12 BV[^30];
+- g.[^31] Militärversicherung;
+- h.[^32] Personal im öffentlichen Dienst.
 
 ###### Art. 35 Zweite sozialrechtliche Abteilung (Art. 22 BGG)
 
@@ -433,8 +435,8 @@ Die Zweite sozialrechtliche Abteilung behandelt die Beschwerden in öffentlichre
 - b. Invalidenversicherung;
 - c. Erwerbsersatzordnung (einschliesslich Mutterschaft);
 - d. Krankenversicherung;
-- e. berufliche Vorsorge (Art. 73 und 74 des BG vom 25. Juni 1982[^32] über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge);
-- f.[^33] Ergänzungsleistungen.
+- e. berufliche Vorsorge (Art. 73 und 74 des BG vom 25. Juni 1982[^33] über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge);
+- f.[^34] Ergänzungsleistungen.
 
 ### 3. Abschnitt: Abgrenzung und Zusammenarbeit
 
@@ -446,13 +448,13 @@ Die Zweite sozialrechtliche Abteilung behandelt die Beschwerden in öffentlichre
 
 <sup>3</sup> Bei Meinungsverschiedenheit zwischen Abteilungen entscheidet der Präsident oder die Präsidentin des Bundesgerichts.
 
-<sup>4</sup> ...[^34]
+<sup>4</sup> ...[^35]
 
 ###### Art. 37 Vereinigte Abteilungen (Art. 23 BGG)
 
 <sup>1</sup> Der oder die Vorsitzende der Präsidentenkonferenz präsidiert die vereinigten Abteilungen.
 
-<sup>2</sup> Er oder sie bezeichnet ein Mitglied der Präsidentenkonferenz, das einen Bericht über die zu entscheidende Rechtsfrage erstellt. Er oder sie kann weitere Berichterstatter oder Berichterstatterinnen bezeichnen.[^35]
+<sup>2</sup> Er oder sie bezeichnet ein Mitglied der Präsidentenkonferenz, das einen Bericht über die zu entscheidende Rechtsfrage erstellt. Er oder sie kann weitere Berichterstatter oder Berichterstatterinnen bezeichnen.[^36]
 
 <sup>3</sup> Stimmenthaltung ist in den vereinigten Abteilungen nicht zulässig. Der oder die Vorsitzende stimmt mit, wenn er oder sie einer beteiligten Abteilung angehört.
 
@@ -497,11 +499,11 @@ Die Gerichtsschreiber und Gerichtsschreiberinnen können ihre beratende Stimme a
 
 ###### Art. 40 Bildung der Spruchkörper (Art. 20 und 22 BGG)
 
-<sup>1</sup> Der Spruchkörper wird vom Präsidenten oder der Präsidentin der zuständigen Abteilung gebildet.
+<sup>1</sup> Der Spruchkörper wird vom Präsidenten oder der Präsidentin der zuständigen Abteilung oder durch das präsidierende Mitglied im Sinne von Artikel 27 Absatz 2 dieses Reglements gebildet.[^37]
 
 <sup>2</sup>
 
-Er oder sie berücksichtigt neben den zwingenden gesetzlichen Bestimmungen namentlich folgende Kriterien und Umstände:
+Der Präsident oder die Präsidentin oder das präsidierende Mitglied berücksichtigt neben den zwingenden Bestimmungen namentlich folgende Kriterien und Umstände:[^38]
 
 - a. Ausgewogenheit der Belastung der Richter und Richterinnen; dabei ist den funktionsbedingten Zusatzbelastungen (z. B. Bundesgerichtspräsidium) Rechnung zu tragen;
 - b. Sprache; dabei soll soweit möglich die Muttersprache des Referenten oder der Referentin der Verfahrenssprache entsprechen;
@@ -510,19 +512,19 @@ Er oder sie berücksichtigt neben den zwingenden gesetzlichen Bestimmungen namen
 - e. Mitwirkung an früheren Entscheiden im gleichen Sachgebiet;
 - f. Abwesenheiten, insbesondere Krankheit, Ferien usw.
 
-<sup>3</sup> ...[^36]
+<sup>3</sup> Entscheidet die Abteilung in Fünferbesetzung, so hat der Präsident oder die Präsidentin der Abteilung den Vorsitz. Artikel 19 Absatz 2 BGG bleibt vorbehalten.[^39]
 
 <sup>4</sup> Konnexe Fälle werden in der Regel vom gleichen Spruchkörper beurteilt.
 
 <sup>5</sup> Hat ein Mitglied einer anderen Abteilung mitzuwirken, so bezeichnet der Präsident oder die Präsidentin der urteilenden Abteilung dieses Mitglied nach dessen Anhörung und im Einverständnis mit dem Präsidenten oder der Präsidenten der Abteilung, der es angehört.
 
-###### Art. 41[^37] Grundsatzentscheide der Zweiten sozialrechtlichen Abteilung (Art. 13, 18 Abs. 3 und 20 Abs. 2 BGG)
+###### Art. 41[^40] Grundsatzentscheide der Zweiten sozialrechtlichen Abteilung (Art. 13, 18 Abs. 3 und 20 Abs. 2 BGG)
 
 <sup>1</sup> An den Grundsatzentscheiden der Zweiten sozialrechtlichen Abteilung wirkt im Turnus ein Mitglied der Ersten sozialrechtlichen Abteilung mit.
 
 <sup>2</sup> Dieser Turnus folgt der Anciennität und schliesst alle Mitglieder der Abteilung ein.
 
-###### Art. 42[^38] Transparenz und Kontrolle der Bildung der Spruchkörper (Art. 13 BGG)
+###### Art. 42[^41] Transparenz und Kontrolle der Bildung der Spruchkörper (Art. 13 BGG)
 
 <sup>1</sup> Die Verwaltungskommission erstattet dem Gesamtgericht gestützt auf die Angaben der Abteilungen jährlich einen Bericht über die Einhaltung von Artikel 40 dieses Reglements.
 
@@ -573,13 +575,13 @@ Urteile werden unterschrieben:
 
 <sup>3</sup> Urteilsdispositive werden vom Gerichtsschreiber oder von der Gerichtsschreiberin unterschrieben.
 
-<sup>4</sup> Werden die Urteile und Urteilsdispositive sowie die Verfügungen, die vom Gerichtsschreiber bzw. der Gerichtsschreiberin mitunterzeichnet werden, elektronisch mitgeteilt, signiert er bzw. sie die elektronische Fassung.[^39]
+<sup>4</sup> Werden die Urteile und Urteilsdispositive sowie die Verfügungen, die vom Gerichtsschreiber bzw. der Gerichtsschreiberin mitunterzeichnet werden, elektronisch mitgeteilt, signiert er bzw. sie die elektronische Fassung.[^42]
 
-<sup>5</sup> Andere Verfügungen und Korrespondenz können im Auftrag des Abteilungspräsidiums oder des Instruktionsrichters bzw. der Instruktionsrichterin vom Kanzleipersonal unterzeichnet und elektronisch signiert werden.[^40]
+<sup>5</sup> Andere Verfügungen und Korrespondenz können im Auftrag des Abteilungspräsidiums oder des Instruktionsrichters bzw. der Instruktionsrichterin vom Kanzleipersonal unterzeichnet und elektronisch signiert werden.[^43]
 
-<sup>6</sup> Bei Verhinderung unterzeichnen das anwesende amtsälteste Mitglied des Spruchkörpers und der vertretungsberechtigte Gerichtsschreiber oder die vertretungsberechtigte Gerichtsschreiberin.[^41]
+<sup>6</sup> Bei Verhinderung unterzeichnen das anwesende amtsälteste Mitglied des Spruchkörpers und der vertretungsberechtigte Gerichtsschreiber oder die vertretungsberechtigte Gerichtsschreiberin.[^44]
 
-<sup>7</sup> Zählt ein Fall mindestens zwanzig Verfahrensbeteiligte, so können Urteile, Urteilsdispositive und die Verfügungen, die vom Gerichtsschreiber oder von der Gerichtsschreiberin mitzuunterzeichnen sind, in Form einer vom Gerichtsschreiber oder von der Gerichtsschreiberin beglaubigten Ausfertigung zugestellt werden. Das Original wird gemäss den Absätzen 2, 3 und 6 unterschrieben und am Bundesgericht archiviert.[^42]
+<sup>7</sup> Zählt ein Fall mindestens zwanzig Verfahrensbeteiligte, so können Urteile, Urteilsdispositive und die Verfügungen, die vom Gerichtsschreiber oder von der Gerichtsschreiberin mitzuunterzeichnen sind, in Form einer vom Gerichtsschreiber oder von der Gerichtsschreiberin beglaubigten Ausfertigung zugestellt werden. Das Original wird gemäss den Absätzen 2, 3 und 6 unterschrieben und am Bundesgericht archiviert.[^45]
 
 ###### Art. 48 Kleidung (Art. 59 BGG)
 
@@ -603,7 +605,7 @@ Er oder sie ist namentlich zuständig für:
 - d. die Sicherheit;
 - e. den Erlass von Weisungen und einheitlichen Regeln für die Anlage und Ablage der Akten;
 - f. das Publikationswesen, die Information und die Öffentlichkeitsarbeit gemäss dem Informationsreglement sowie gesellschaftliche Anlässe;
-- g. die Personalentscheidungen gemäss der Personalverordnung des Bundesgerichts vom 27. August 2001[^43] sowie für die Vorbereitung der in die Kompetenz der Verwaltungskommission fallenden Personalentscheidungen;
+- g. die Personalentscheidungen gemäss der Personalverordnung des Bundesgerichts vom 27. August 2001[^46] sowie für die Vorbereitung der in die Kompetenz der Verwaltungskommission fallenden Personalentscheidungen;
 - h. die Beglaubigung von Unterschriften, Urteilen und Kopien sowie von Auszügen aus Protokollen und Akten;
 - i. sämtliche weiteren Geschäfte, die ihm oder ihr durch Verordnung oder Reglement oder von den Leitungsorganen zugewiesen werden.
 
@@ -631,26 +633,26 @@ Der Generalsekretär oder die Generalsekretärin und die leitenden Angestellten 
 
 ## 2. Kapitel: Rekurskommission
 
-###### Art. 54 Zusammensetzung (Art. 28 Abs. 2 BGG)[^44]
+###### Art. 54 Zusammensetzung (Art. 28 Abs. 2 BGG)[^47]
 
 <sup>1</sup> Die Rekurskommission besteht aus drei ordentlichen Richtern oder Richterinnen.
 
-<sup>2</sup> ...[^45]
+<sup>2</sup> ...[^48]
 
 <sup>3</sup> Den Vorsitz führt der Richter oder die Richterin mit dem höchsten Amtsalter.
 
-###### Art. 55 Zuständigkeit (Art. 13 und 28 Abs. 2 BGG)[^46]
+###### Art. 55 Zuständigkeit (Art. 13 und 28 Abs. 2 BGG)[^49]
 
 Die Rekurskommission beurteilt Streitigkeiten nach folgenden Bestimmungen:
 
-- a.[^47] Artikel 10 Absatz 2 zweiter Satz des Reglements vom 31. März 2006[^48] über die Verwaltungsgebühren des Bundesgerichts; sie beurteilt auch Streitigkeiten betreffend andere Verfügungen des Generalsekretariats über den Kosteneinzug;
+- a.[^50] Artikel 10 Absatz 2 zweiter Satz des Reglements vom 31. März 2006[^51] über die Verwaltungsgebühren des Bundesgerichts; sie beurteilt auch Streitigkeiten betreffend andere Verfügungen des Generalsekretariats über den Kosteneinzug;
 - b. Artikel 28 BGG und Artikel 64 dieses Reglements betreffend das Öffentlichkeitsprinzip in der Verwaltung;
-- c. Artikel 16 der Verordnung des Bundesgerichts vom 27. September 1997[^49] zum Archivierungsgesetz;
-- d. Artikel 15[^50] der Richtlinien vom 6. November 2006[^51] betreffend die Gerichtsberichterstattung am Bundesgericht.
+- c. Artikel 16 der Verordnung des Bundesgerichts vom 27. September 1997[^52] zum Archivierungsgesetz;
+- d. Artikel 15[^53] der Richtlinien vom 6. November 2006[^54] betreffend die Gerichtsberichterstattung am Bundesgericht.
 
 ###### Art. 56 Verfahren (Art. 13 BGG)
 
-Das Beschwerdeverfahren richtet sich nach den Vorschriften des Bundesgesetzes vom 20. Dezember 1968[^52] über das Verwaltungsverfahren (Art. 1 Abs. 2 Bst. b und Art. 44 ff.).
+Das Beschwerdeverfahren richtet sich nach den Vorschriften des Bundesgesetzes vom 20. Dezember 1968[^55] über das Verwaltungsverfahren (Art. 1 Abs. 2 Bst. b und Art. 44 ff.).
 
 # 4. Titel: Information
 
@@ -710,7 +712,7 @@ Der oder die Kommunikations- und Medienbeauftragte berät und unterstützt das P
 
 ###### Art. 64 Öffentlichkeitsprinzip (Art. 28 BGG)
 
-<sup>1</sup> Der für ein amtliches Verwaltungsdokument zuständige Dienst kann für dieses Dokument Zugang nach dem Öffentlichkeitsgesetz vom 17. Dezember 2004[^53] gewähren.
+<sup>1</sup> Der für ein amtliches Verwaltungsdokument zuständige Dienst kann für dieses Dokument Zugang nach dem Öffentlichkeitsgesetz vom 17. Dezember 2004[^56] gewähren.
 
 <sup>2</sup> In der Regel werden mündliche Gesuche mündlich, schriftliche Gesuche schriftlich beantwortet.
 
@@ -718,13 +720,13 @@ Der oder die Kommunikations- und Medienbeauftragte berät und unterstützt das P
 
 <sup>4</sup> Es wird kein Schlichtungsverfahren durchgeführt.
 
-<sup>5</sup> Die Stellungnahme des Generalsekretariats zu schriftlichen Gesuchen ergeht in Form einer beschwerdefähigen Verfügung nach Artikel 5 des Bundesgesetzes vom 20. Dezember 1968[^54] über das Verwaltungsverfahren.
+<sup>5</sup> Die Stellungnahme des Generalsekretariats zu schriftlichen Gesuchen ergeht in Form einer beschwerdefähigen Verfügung nach Artikel 5 des Bundesgesetzes vom 20. Dezember 1968[^57] über das Verwaltungsverfahren.
 
 <sup>6</sup> Beschwerdeinstanz ist die Rekurskommission des Bundesgerichts. Ihr Entscheid ist endgültig.
 
-<sup>7</sup> Berater oder Beraterin im Sinne von Artikel 20 der Öffentlichkeitsverordnung vom 24. Mai 2006[^55] ist der oder die Datenschutzbeauftragte des Bundesgerichts. Der Berater oder die Beraterin ist auch für die Berichterstattung zuständig.
+<sup>7</sup> Berater oder Beraterin im Sinne von Artikel 20 der Öffentlichkeitsverordnung vom 24. Mai 2006[^58] ist der oder die Datenschutzbeauftragte des Bundesgerichts. Der Berater oder die Beraterin ist auch für die Berichterstattung zuständig.
 
-<sup>8</sup> Für die Gebührenerhebung gelten die Bestimmungen des Reglements vom 31. März 2006[^56] über die Verwaltungsgebühren des Bundesgerichts. Soweit dieses keine Bestimmung enthält, richten sich die Gebühren nach dem Gebührentarif in Anhang 1 der Öffentlichkeitsverordnung vom 24. Mai 2006.
+<sup>8</sup> Für die Gebührenerhebung gelten die Bestimmungen des Reglements vom 31. März 2006[^59] über die Verwaltungsgebühren des Bundesgerichts. Soweit dieses keine Bestimmung enthält, richten sich die Gebühren nach dem Gebührentarif in Anhang 1 der Öffentlichkeitsverordnung vom 24. Mai 2006.
 
 <sup>9</sup> Im Übrigen ist die Öffentlichkeitsverordnung vom 24. Mai 2006 sinngemäss anwendbar.
 
@@ -734,10 +736,10 @@ Der oder die Kommunikations- und Medienbeauftragte berät und unterstützt das P
 
 Folgende Reglemente werden aufgehoben:
 
-- 1. Reglement vom 14. Dezember 1978[^57] für das Schweizerische Bundesgericht;
-- 2. Reglement vom 16. November 1999[^58] für das Eidgenössische Versicherungsgericht;
-- 3. Reglement vom 22. Februar 1993[^59] über die Nebenbeschäftigungen der Mitglieder des Bundesgerichts;
-- 4. Reglement vom 16. März 1993[^60] über die Nebenbeschäftigungen der Mitglieder des Eidgenössischen Versicherungsgerichts.
+- 1. Reglement vom 14. Dezember 1978[^60] für das Schweizerische Bundesgericht;
+- 2. Reglement vom 16. November 1999[^61] für das Eidgenössische Versicherungsgericht;
+- 3. Reglement vom 22. Februar 1993[^62] über die Nebenbeschäftigungen der Mitglieder des Bundesgerichts;
+- 4. Reglement vom 16. März 1993[^63] über die Nebenbeschäftigungen der Mitglieder des Eidgenössischen Versicherungsgerichts.
 
 ###### Art. 66 Übergangsbestimmungen
 
@@ -760,52 +762,55 @@ Dieses Reglement tritt am 1. Januar 2007 in Kraft.
 [^9]: Fassung gemäss Ziff. I der V des BGer vom 12. Okt. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4967).
 [^10]: Fassung gemäss Ziff. I der V des BGer vom 24. Nov. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 6415).
 [^11]: Eingefügt durch Ziff. I der V des BGer vom 24. Nov. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 6415).
-[^12]: Aufgehoben durch Ziff. I der V des BGer vom 24. Nov. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 6415).
-[^13]: SR 101
-[^14]: Fassung gemäss Ziff. I der V des BGer vom 8. Okt. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6977).
-[^15]: SR 101
-[^16]: SR 170.32
-[^17]: Fassung gemäss Ziff. I der V des BGer vom 9. Dez. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6387).
-[^18]: SR 272
-[^19]: Fassung gemäss Ziff. I der V des BGer vom 9. Dez. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6387).
-[^20]: SR 272
-[^21]: Fassung gemäss Ziff. I der V des BGer vom 9. Dez. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6387).
+[^12]: Fassung gemäss Ziff. I der V des BGer vom 6. Mai 2021, in Kraft seit 1. Juli 2021 (AS 2021 327).
+[^13]: Aufgehoben durch Ziff. I der V des BGer vom 24. Nov. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 6415).
+[^14]: SR 101
+[^15]: Fassung gemäss Ziff. I der V des BGer vom 8. Okt. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6977).
+[^16]: SR 101
+[^17]: SR 170.32
+[^18]: Fassung gemäss Ziff. I der V des BGer vom 9. Dez. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6387).
+[^19]: SR 272
+[^20]: Fassung gemäss Ziff. I der V des BGer vom 9. Dez. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6387).
+[^21]: SR 272
 [^22]: Fassung gemäss Ziff. I der V des BGer vom 9. Dez. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6387).
-[^23]: Fassung gemäss Ziff. I der V des BGer vom 8. Okt. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6977).
-[^24]: Fassung gemäss Ziff. I der V des BGer vom 24. Nov. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 6415).
+[^23]: Fassung gemäss Ziff. I der V des BGer vom 9. Dez. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6387).
+[^24]: Fassung gemäss Ziff. I der V des BGer vom 8. Okt. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6977).
 [^25]: Fassung gemäss Ziff. I der V des BGer vom 24. Nov. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 6415).
 [^26]: Fassung gemäss Ziff. I der V des BGer vom 24. Nov. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 6415).
 [^27]: Fassung gemäss Ziff. I der V des BGer vom 24. Nov. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 6415).
 [^28]: Fassung gemäss Ziff. I der V des BGer vom 24. Nov. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 6415).
-[^29]: SR 101
-[^30]: Fassung gemäss Ziff. I der V des BGer vom 24. Nov. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 6415).
+[^29]: Fassung gemäss Ziff. I der V des BGer vom 24. Nov. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 6415).
+[^30]: SR 101
 [^31]: Fassung gemäss Ziff. I der V des BGer vom 24. Nov. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 6415).
-[^32]: SR 831.40
-[^33]: Eingefügt durch Ziff. I der V des BGer vom 24. Nov. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 6415).
-[^34]: Aufgehoben durch Ziff. I der V des BGer vom 24. Nov. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 6415).
-[^35]: AS 2007 33
-[^36]: Aufgehoben durch Ziff. I der V des BGer vom 4. März 2013, mit Wirkung seit 1. Mai 2013 (AS 2013 1043).
-[^37]: Fassung gemäss Ziff. I der V des BGer vom 12. Okt. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4967).
-[^38]: Fassung gemäss Ziff. I der V des BGer vom 24. Nov. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 6415).
-[^39]: Eingefügt durch Ziff. I der V des BGer vom 9. Dez. 2010 (AS 2010 6387). Fassung gemäss Ziff. I der V des BGer vom 3. Juli 2012, in Kraft seit 3. Juli 2012 (AS 2012 3945).
-[^40]: Eingefügt durch Ziff. I der V des BGer vom 3. Juli 2012, in Kraft seit 3. Juli 2012 (AS 2012 3945).
-[^41]: Ursprünglich Abs. 4.
-[^42]: Eingefügt durch Ziff. I der V des BGer vom 27. Nov. 2017, in Kraft seit 1. Febr. 2018 (AS 2018 47).
-[^43]: SR 172.220.114
-[^44]: Fassung gemäss Ziff. I der V des BGer vom 24. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 2461).
-[^45]: Aufgehoben durch Ziff. I der V des BGer vom 24. Juni 2013, mit Wirkung seit 1. Juli 2013 (AS 2013 2461).
-[^46]: Fassung gemäss Ziff. I der V des BGer vom 24. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 2461).
+[^32]: Fassung gemäss Ziff. I der V des BGer vom 24. Nov. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 6415).
+[^33]: SR 831.40
+[^34]: Eingefügt durch Ziff. I der V des BGer vom 24. Nov. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 6415).
+[^35]: Aufgehoben durch Ziff. I der V des BGer vom 24. Nov. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 6415).
+[^36]: AS 2007 33
+[^37]: Fassung gemäss Ziff. I der V des BGer vom 6. Mai 2021, in Kraft seit 1. Juli 2021 (AS 2021 327).
+[^38]: Fassung gemäss Ziff. I der V des BGer vom 6. Mai 2021, in Kraft seit 1. Juli 2021 (AS 2021 327).
+[^39]: Fassung gemäss Ziff. I der V des BGer vom 6. Mai 2021, in Kraft seit 1. Juli 2021 (AS 2021 327).
+[^40]: Fassung gemäss Ziff. I der V des BGer vom 12. Okt. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4967).
+[^41]: Fassung gemäss Ziff. I der V des BGer vom 24. Nov. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 6415).
+[^42]: Eingefügt durch Ziff. I der V des BGer vom 9. Dez. 2010 (AS 2010 6387). Fassung gemäss Ziff. I der V des BGer vom 3. Juli 2012, in Kraft seit 3. Juli 2012 (AS 2012 3945).
+[^43]: Eingefügt durch Ziff. I der V des BGer vom 3. Juli 2012, in Kraft seit 3. Juli 2012 (AS 2012 3945).
+[^44]: Ursprünglich Abs. 4.
+[^45]: Eingefügt durch Ziff. I der V des BGer vom 27. Nov. 2017, in Kraft seit 1. Febr. 2018 (AS 2018 47).
+[^46]: SR 172.220.114
 [^47]: Fassung gemäss Ziff. I der V des BGer vom 24. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 2461).
-[^48]: SR 173.110.210.2
-[^49]: SR 152.21
-[^50]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 der Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) angepasst.
-[^51]: SR 173.110.133
-[^52]: SR 172.021
-[^53]: SR152.3
-[^54]: SR 172.021
-[^55]: SR 152.31
-[^56]: SR 173.110.210.2
-[^57]: [AS 1979 46, 1991 378, 1993 3165, 1994 294, 2000 2191, 2001 3258 Art. 88 Ziff. 1, 2004 2343, 2005 483]
-[^58]: [AS 1999 3019, 2001 965 3287 Art. 13]
-[^59]: [AS 1993 1352]
-[^60]: [AS 1993 1355]
+[^48]: Aufgehoben durch Ziff. I der V des BGer vom 24. Juni 2013, mit Wirkung seit 1. Juli 2013 (AS 2013 2461).
+[^49]: Fassung gemäss Ziff. I der V des BGer vom 24. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 2461).
+[^50]: Fassung gemäss Ziff. I der V des BGer vom 24. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 2461).
+[^51]: SR 173.110.210.2
+[^52]: SR 152.21
+[^53]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 der Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) angepasst.
+[^54]: SR 173.110.133
+[^55]: SR 172.021
+[^56]: SR152.3
+[^57]: SR 172.021
+[^58]: SR 152.31
+[^59]: SR 173.110.210.2
+[^60]: [AS 1979 46, 1991 378, 1993 3165, 1994 294, 2000 2191, 2001 3258 Art. 88 Ziff. 1, 2004 2343, 2005 483]
+[^61]: [AS 1999 3019, 2001 965 3287 Art. 13]
+[^62]: [AS 1993 1352]
+[^63]: [AS 1993 1355]
