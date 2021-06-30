@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/594"
 title: "Verordnung vom 6. November 2002 zum Konsumkreditgesetz (VKKG)"
 short: "VKKG"
 lang: "de"
-version: "2019-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/594/20190401/de/xml/fedlex-data-admin-ch-eli-cc-2002-594-20190401-de-xml-1.xml"
+version: "2021-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/594/20210701/de/xml/fedlex-data-admin-ch-eli-cc-2002-594-20210701-de-xml-9.xml"
 format: "akn"
 ---
 
@@ -16,33 +16,40 @@ Verordnung <br>zum Konsumkreditgesetz
 
 (VKKG)
 
-vom 6. November 2002 (Stand am 1. April 2019)
+vom 6. November 2002 (Stand am 1. Juli 2021)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf die Artikel 14, 23 Absatz 3 und 40 Absatz 3 des Bundesgesetzes vom 23. März 2001[^1] über den Konsumkredit (KKG),
+gestützt auf die Artikel 14, 23 Absatz 3 und 40 Absatz 3 des Bundesgesetzes <br>vom 23. März 2001[^1] über den Konsumkredit (KKG) <br>und auf die Artikel 8 Absätze 1 und 4 sowie 47 Absatz 2 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^2],[^3]
 
 verordnet:
 
 # 1. Abschnitt: Höchstzinssatz
 
-###### Art. 1[^2]
+###### Art. 1[^4]
 
-<sup>1</sup> Der Höchstwert für den Zinssatz nach Artikel 9 Absatz 2 Buchstabe b KKG (Höchstzinssatz) setzt sich zusammen aus dem von der Nationalbank ermittelten Dreimonatslibor und einem Zuschlag von 10 Prozentpunkten; dabei wird der so ermittelte Wert gemäss den kaufmännischen Rundungsregeln auf die nächstliegende ganze Zahl auf- oder abgerundet. Der Höchstzinssatz beträgt mindestens 10 Prozent.
+<sup>1</sup>
 
-<sup>2</sup> Für Überziehungskredite auf laufendem Konto und Kredit- und Kundenkarten mit Kreditoption beträgt der Zuschlag auf den Dreimonatslibor 12 Prozentpunkte. Der Höchstzinssatz beträgt für diese Fälle mindestens 12 Prozent.
+Der Höchstwert für den Zinssatz nach Artikel 9 Absatz 2 Buchstabe b KKG (Höchstzinssatz) setzt sich zusammen aus:
 
-<sup>3</sup> Das Eidgenössische Justiz- und Polizeidepartement legt den Höchstzinssatz jährlich fest.[^3]
+- a. dem über 3 Monate aufgezinsten Saron (SAR3MC); und
+- b. einem Zuschlag von 10 Prozentpunkten.
+
+<sup>2</sup> Der nach Absatz 1 ermittelte Wert wird gemäss den kaufmännischen Rundungsregeln auf die nächstliegende ganze Zahl auf- oder abgerundet. Der Höchstzinssatz beträgt mindestens 10 Prozent.
+
+<sup>3</sup> Für Überziehungskredite auf laufendem Konto und Kredit- und Kundenkarten mit Kreditoption beträgt der Zuschlag auf den SAR3MC 12 Prozentpunkte. Der Höchstzinssatz beträgt für diese Fälle mindestens 12 Prozent.
+
+<sup>4</sup> Das Eidgenössische Justiz- und Polizeidepartement überprüft den Höchstzinssatz mindestens einmal jährlich und legt ihn bei Bedarf neu fest.
 
 # 2. Abschnitt: Informationsstelle für Konsumkredit
 
 ###### Art. 2 Organisation
 
-<sup>1</sup> Die Informationsstelle für Konsumkredit nach Artikel 23 Absatz 1 KKG (Informationsstelle) darf Dritte zur Erfüllung ihrer Aufgaben beiziehen, soweit es sich dabei um technische Unterstützung, namentlich um die Bereitstellung der nötigen Infrastruktur, handelt.[^4]
+<sup>1</sup> Die Informationsstelle für Konsumkredit nach Artikel 23 Absatz 1 KKG (Informationsstelle) darf Dritte zur Erfüllung ihrer Aufgaben beiziehen, soweit es sich dabei um technische Unterstützung, namentlich um die Bereitstellung der nötigen Infrastruktur, handelt.[^5]
 
 <sup>2</sup> Sie bleibt für das Verhalten der beigezogenen Dritten verantwortlich.
 
-###### Art. 3[^5] Informationssystem über Konsumkredite
+###### Art. 3[^6] Informationssystem über Konsumkredite
 
 <sup>1</sup> Die Informationsstelle führt ein Informationssystem über Konsumkredite. Im Anhang werden die im Informationssystem enthaltenen Personendaten und die Kategorien der Berechtigung aufgeführt sowie der Umfang des Zugriffs und die Berechtigung zur Datenbearbeitung festgelegt.
 
@@ -51,6 +58,23 @@ verordnet:
 <sup>3</sup> Im Informationssystem dürfen nur Personendaten zur Verfügung gestellt werden, die die gewerbsmässig tätigen Kreditgeberinnen und die Schwarmkredit-Vermittlerinnen für die Kreditfähigkeitsprüfung nach den Artikeln 28−30 KKG benötigen. Die Personendaten dürfen nur für diesen Zweck bearbeitet werden.
 
 <sup>4</sup> Die Informationsstelle ist verantwortlich für das Informationssystem. Sie führt eine Liste der zum Abrufverfahren zugelassenen Kreditgeberinnen und Schwarmkredit-Vermittlerinnen und hält sie auf dem neusten Stand. Die Liste ist allgemein zugänglich.
+
+###### Art. 3a[^7] Aufsicht
+
+<sup>1</sup> Das Bundesamt für Justiz übt die Aufsicht über die Informationsstelle aus.
+
+<sup>2</sup>
+
+Es hat insbesondere folgende Befugnisse:
+
+- a. Genehmigung der Statuten der Informationsstelle (Art. 23 Abs. 2 KKG);
+- b. Erlass von Weisungen und Empfehlungen an die Informationsstelle;
+- c. jährliche Abnahme des Rechenschaftsberichts der Informationsstelle;
+- d. Durchführung von Inspektionen bei der Informationsstelle.
+
+<sup>3</sup> Es erstellt ein schriftliches Aufsichtskonzept über die Ausübung seiner Aufsicht.
+
+<sup>4</sup> Es arbeitet mit dem Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten zusammen, soweit dessen datenschutzrechtliche Aufsichtspflichten betroffen sind (Art. 23 Abs. 4 KKG).
 
 # 3. Abschnitt: Bewilligungsvoraussetzungen für Kreditgewährung und <br>Kreditvermittlung
 
@@ -68,18 +92,18 @@ verordnet:
 
 <sup>2</sup> Handelt es sich bei der Gesuchstellerin um eine natürliche Person, so tritt an die Stelle des Eigenkapitals ihr Nettovermögen.
 
-###### Art. 6[^6] Fachliche Voraussetzungen
+###### Art. 6[^8] Fachliche Voraussetzungen
 
 <sup>1</sup>
 
 Wer als Kreditgeberin tätig sein will, muss:
 
-- a. über eine kaufmännische Grundbildung nach dem Berufsbildungsgesetz vom 13. Dezember 2002[^7] oder eine gleichwertige Ausbildung verfügen; und
+- a. über eine kaufmännische Grundbildung nach dem Berufsbildungsgesetz vom 13. Dezember 2002[^9] oder eine gleichwertige Ausbildung verfügen; und
 - b. sich über eine mindestens dreijährige Berufspraxis im Bereich Finanzdienstleistungen ausweisen.
 
 <sup>2</sup> Wer als Kreditvermittlerin tätig sein will, muss sich über eine mindestens dreijährige Berufspraxis im Bereich Finanzdienstleistungen oder in einem vergleichbaren Bereich ausweisen.
 
-###### Art. 7[^8] Berufshaftpflichtversicherung und gleichgestellte Sicherheiten
+###### Art. 7[^10] Berufshaftpflichtversicherung und gleichgestellte Sicherheiten
 
 <sup>1</sup> Wer Konsumkredite gewähren oder vermitteln will, muss den Nachweis dafür erbringen, dass er oder sie für die Dauer der Bewilligung über eine ausreichende Berufshaftpflichtversicherung oder eine gleichgestellte Sicherheit verfügt.
 
@@ -92,7 +116,7 @@ Folgende Sicherheiten sind der Berufshaftpflichtversicherung gleichgestellt:
 
 <sup>3</sup> Die Bank oder das Versicherungsunternehmen muss über die nötige Zulassung der zuständigen schweizerischen Aufsichtsbehörde verfügen.
 
-###### Art. 7a[^9] Umfang der Sicherheit
+###### Art. 7a[^11] Umfang der Sicherheit
 
 <sup>1</sup>
 
@@ -112,7 +136,7 @@ Der auf einem Sperrkonto liegende Betrag muss folgende Höhe erreichen:
 - b. 10 000 Franken für die Vermittlung von Konsumkrediten;
 - c. 100 000 Franken für die Schwarmkredit-Vermittlung von Konsumkrediten.
 
-###### Art. 7b[^10] Auflösung des Sperrkontos
+###### Art. 7b[^12] Auflösung des Sperrkontos
 
 <sup>1</sup>
 
@@ -134,7 +158,7 @@ Die Bewilligung wird entzogen, wenn:
 - a. sie mit falschen Angaben erschlichen worden ist;
 - b. die Bewilligungsvoraussetzungen nicht mehr erfüllt werden.
 
-###### Art. 8a[^11] Gesuche juristischer Personen
+###### Art. 8a[^13] Gesuche juristischer Personen
 
 Soll die Bewilligung, Konsumkredite gewerbsmässig zu vermitteln oder zu gewähren, einer juristischen Person erteilt werden, so müssen sich die für die Kreditgewährung oder Kreditvermittlung verantwortlichen Personen über die nötigen persönlichen und fachlichen Voraussetzungen ausweisen.
 
@@ -144,17 +168,17 @@ Soll die Bewilligung, Konsumkredite gewerbsmässig zu vermitteln oder zu gewähr
 
 Eine vor Inkrafttreten dieser Verordnung erteilte Bewilligung für die gewerbsmässige Kreditgewährung oder Kreditvermittlung fällt spätestens am 31. Dezember 2005 dahin.
 
-###### Art. 9a[^12] Übergangsbestimmung
+###### Art. 9a[^14] Übergangsbestimmung
 
 Ändert der Höchstzinssatz, so gilt für Verträge, die vor Inkrafttreten der Änderung abgeschlossen wurden, der bisherige Höchstzinssatz.
 
-###### Art. 9b[^13] Übergangsbestimmung zur Änderung vom 30. November 2018
+###### Art. 9b[^15] Übergangsbestimmung zur Änderung vom 30. November 2018
 
 Laufende, unter Mitwirkung einer Schwarmkredit-Vermittlerin zustande gekommene Konsumkreditverträge sind von dieser innert einer Frist von drei Monaten ab Inkrafttreten dieser Verordnung vom 30. November 2018 der Informationsstelle zu melden.
 
 ###### Art. 10 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 23. April 1975[^14] über die Mindestanzahlung und die Höchstdauer beim Abzahlungsvertrag wird aufgehoben.
+Die Verordnung vom 23. April 1975[^16] über die Mindestanzahlung und die Höchstdauer beim Abzahlungsvertrag wird aufgehoben.
 
 ###### Art. 11 Inkrafttreten
 
@@ -180,79 +204,48 @@ Adresse (Strasse mit Hausnummer, Postleitzahl, Wohnort)
 
 Umfang des Zugriffs
 
-a: ansehen
-
-b: bearbeiten (ansehen, eintragen, korrigieren, löschen)
-
-IKO Informationsstelle für Konsumkredit
-
+- a: ansehen
+- b: bearbeiten (ansehen, eintragen, korrigieren, löschen)
+- IKO Informationsstelle für Konsumkredit
 - K1 gewerbsmässig tätige Kreditgeberin und Schwarmkredit-Vermittlerin, die einen Konsumkredit gewährt bzw. gewährt hat oder vermittelt bzw. vermittelt hat
 - K2 gewerbsmässig tätige Kreditgeberin und Schwarmkredit-Vermittlerin, die zur Prüfung der Kreditfähigkeit Informationen über bestehende Konsumkredite einer Konsumentin oder eines Konsumenten abfragt
 
 | Zugriffsberechtigte Personendaten | IKO | K1 | K2 |
 |---|---|---|---|
-| I. Bei Barkrediten, Teilzahlungsverträgen und ähnlichen Finanzierungshilfen |  |  |  |
-| *1.**nach Vertragsabschluss:* | [tab] | [tab] | [tab] |
-| – Grunddaten der Konsumentin oder des Konsumenten | b | b | a |
-| – Kreditart: Barkredit, Teilzahlungsvertrag, ähnliche Finanzierungshilfe | b | b | a |
-| – Vertragsbeginn | b | b | a |
-| – Anzahl Raten | b | b | a |
-| – Bruttobetrag des Kredits inklusive vertraglich vereinbarte Zinsen und Kosten | b | b | a |
-| – Vertragsende (soweit vertraglich vereinbart) | b | b | a |
-| – Höhe der Tilgungsraten (soweit vertraglich vereinbart) | b | b | a |
-| *2.**bei Verzug:* | [tab] | [tab] | [tab] |
-| – Grunddaten der Konsumentin oder des Konsumenten | b | b | a |
-| – Vertragsbeginn | b | b | a |
-| – Kreditbetrag | b | b | a |
-| – Verzugsmeldung | b | b | a |
-| – Datum der Verzugsmeldung | b | b | a |
+| I. Bei Barkrediten, Teilzahlungsverträgen <br>und ähnlichen Finanzierungshilfen |  |  |  |
+| *1.* *nach Vertragsabschluss:* | [tab] | [tab] | [tab] |
+| – Grunddaten der Konsumentin oder des Konsumenten– Kreditart: Barkredit, Teilzahlungsvertrag, ähnliche <br>Finanzierungshilfe– Vertragsbeginn– Anzahl Raten– Bruttobetrag des Kredits inklusive vertraglich vereinbarte Zinsen und Kosten– Vertragsende (soweit vertraglich vereinbart)– Höhe der Tilgungsraten (soweit vertraglich vereinbart) | b b b b b b b | b b b b b b b | a a a a a a a |
+| *2.* *bei Verzug:* | [tab] | [tab] | [tab] |
+| – Grunddaten der Konsumentin oder des Konsumenten– Vertragsbeginn– Kreditbetrag– Verzugsmeldung– Datum der Verzugsmeldung | b b b b b | b b b b b | a a a a a |
 | II Bei Leasingverträgen |  |  |  |
-| *1.**nach Vertragsabschluss:* | [tab] | [tab] | [tab] |
-| – Grunddaten der Konsumentin oder des Konsumenten | b | b | a |
-| – Kreditart: Leasing | b | b | a |
-| – Vertragsbeginn | b | b | a |
-| – Anzahl Raten | b | b | a |
-| – Höhe der Leasingverpflichtung (berechnet auf die vereinbarte Vertragsdauer, ohne Restwert) | b | b | a |
-| – Vertragsende | b | b | a |
-| – Höhe der monatlichen Leasingraten (ohne allfällige bei Vertragsabschluss geleistete Beträge) | b | b | a |
-| *2.**bei Verzug:* | [tab] | [tab] | [tab] |
-| – Grunddaten der Konsumentin oder des Konsumenten | b | b | a |
-| – Vertragsbeginn | b | b | a |
-| – Kreditbetrag | b | b | a |
-| – Verzugsmeldung | b | b | a |
-| – Datum der Verzugsmeldung | b | b | a |
-| III. Bei Kredit- und Kundenkartenkonti, die mit einer Kreditoption verbunden sind |  |  |  |
-| *1.**Erstmeldung:* | [tab] | [tab] | [tab] |
-| – Grunddaten der Konsumentin oder des Konsumenten | b | b | a |
-| – Kreditart: Kartenengagement | b | b | a |
-| – Vertragsbeginn | b | b | a |
-| – Datum Meldepflicht für ausstehenden Kreditbetrag (Stichtag Saldo) | b | b | a |
-| – Ausstehender Kreditbetrag (Saldo) | b | b | a |
-| *2.**Nachmeldung:* | [tab] | [tab] | [tab] |
-| – Ausstehender Kreditbetrag (Saldo) | b | b | a |
-| – Datum (Stichtag) Nachmeldung | b | b | a |
+| *1.* *nach Vertragsabschluss:* | [tab] | [tab] | [tab] |
+| – Grunddaten der Konsumentin oder des Konsumenten– Kreditart: Leasing– Vertragsbeginn– Anzahl Raten– Höhe der Leasingverpflichtung (berechnet auf die <br>vereinbarte Vertragsdauer, ohne Restwert)– Vertragsende– Höhe der monatlichen Leasingraten (ohne allfällige bei <br>Vertragsabschluss geleistete Beträge) | b b b b b b b | b b b b b b b | a a a a a a a |
+| *2.* *bei Verzug:* | [tab] | [tab] | [tab] |
+| – Grunddaten der Konsumentin oder des Konsumenten– Vertragsbeginn– Kreditbetrag– Verzugsmeldung– Datum der Verzugsmeldung | b b b b b | b b b b b | a a a a a |
+| III. Bei Kredit- und Kundenkartenkonti, die mit einer <br>Kreditoption verbunden sind |  |  |  |
+| *1.* *Erstmeldung:* | [tab] | [tab] | [tab] |
+| – Grunddaten der Konsumentin oder des Konsumenten– Kreditart: Kartenengagement– Vertragsbeginn– Datum Meldepflicht für ausstehenden Kreditbetrag <br>(Stichtag Saldo)– Ausstehender Kreditbetrag (Saldo) | b b b b b | b b b b b | a a a a a |
+| *2.* *Nachmeldung:* | [tab] | [tab] | [tab] |
+| – Ausstehender Kreditbetrag (Saldo) – Datum (Stichtag) Nachmeldung | b b | b b | a a |
 | IV. Bei Überziehungskrediten auf laufendem Konto |  |  |  |
-| *1.**Erstmeldung:* | [tab] | [tab] | [tab] |
-| – Grunddaten der Konsumentin oder des Konsumenten | b | b | a |
-| – Kreditart: Überziehungskredit | b | b | a |
-| – Referenzdatum des Kredits | b | b | a |
-| – Datum Meldepflicht für ausstehenden Kreditbetrag (Stichtag Saldo) | b | b | a |
-| – Ausstehender Kreditbetrag (Saldo) | b | b | a |
-| *2.**Nachmeldung:* | [tab] | [tab] | [tab] |
-| – Ausstehender Kreditbetrag (Saldo) | b | b | a |
-| – Datum (Stichtag) Nachmeldung | b | b | a |
+| *1.* *Erstmeldung:* | [tab] | [tab] | [tab] |
+| – Grunddaten der Konsumentin oder des Konsumenten– Kreditart: Überziehungskredit– Referenzdatum des Kredits– Datum Meldepflicht für ausstehenden Kreditbetrag <br>(Stichtag Saldo)– Ausstehender Kreditbetrag (Saldo) | b b b b b | b b b b b | a a a a a |
+| *2.* *Nachmeldung:* | [tab] | [tab] | [tab] |
+| – Ausstehender Kreditbetrag (Saldo)– Datum (Stichtag) Nachmeldung | b b | b b | a a |
 
 [^1]: SR 221.214.1
-[^2]: Fassung gemäss Ziff. I der V vom 11. Dez. 2015, in Kraft seit 1. Juli 2016 (AS 2016 273).
-[^3]: Der Höchstzinssatz beträgt vom 1. Jan. 2019 bis zum 31. Dez. 2019 für Barkredite, Verträge zur Finanzierung des Erwerbs von Waren oder Dienstleistungen und Leasingverträge 10 Prozent sowie für Überziehungskredite auf laufendem Konto und Kredit- und Kundenkarten mit Kreditoption 12 Prozent (Art. 1 der V des EJPD vom 7. Nov. 2018 über den Höchstzinssatz für Konsumkredite; AS 2018 4581).
-[^4]: Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. März 2006 (AS 2006 95).
-[^5]: Fassung gemäss Ziff. II 2 der V vom 30. Nov. 2018, in Kraft seit 1. April 2019 (AS 2018 5229).
-[^6]: Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. März 2006 (AS 2006 95).
-[^7]: SR 412.10
+[^2]: SR 172.010
+[^3]: Fassung gemäss Ziff. I der V vom 19. Mai 2021, in Kraft seit 1. Juli 2021 (AS 2021 319).
+[^4]: Fassung gemäss Ziff. I der V vom 19. Mai 2021, in Kraft seit 1. Juli 2021 (AS 2021 319).
+[^5]: Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. März 2006 (AS 2006 95).
+[^6]: Fassung gemäss Ziff. II 2 der V vom 30. Nov. 2018, in Kraft seit 1. April 2019 (AS 2018 5229).
+[^7]: Eingefügt durch Ziff. I der V vom 19. Mai 2021, in Kraft seit 1. Juli 2021 (AS 2021 319).
 [^8]: Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. März 2006 (AS 2006 95).
-[^9]: Eingefügt durch Ziff. I der V vom 23. Nov. 2005 (AS 2006 95). Fassung gemäss Ziff. II 2 der V vom 30. Nov. 2018, in Kraft seit 1. April 2019 (AS 2018 5229).
-[^10]: Eingefügt durch Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. März 2006 (AS 2006 95).
-[^11]: Eingefügt durch Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. März 2006 (AS 2006 95).
-[^12]: Eingefügt durch Ziff. I der V vom 11. Dez. 2015, in Kraft seit 1. Juli 2016 (AS 2016 273).
-[^13]: Eingefügt durch Ziff. II 2 der V vom 30. Nov. 2018, in Kraft seit 1. April 2019 (AS 2018 5229).
-[^14]: [AS 1975 711]
+[^9]: SR 412.10
+[^10]: Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. März 2006 (AS 2006 95).
+[^11]: Eingefügt durch Ziff. I der V vom 23. Nov. 2005 (AS 2006 95). Fassung gemäss Ziff. II 2 der V vom 30. Nov. 2018, in Kraft seit 1. April 2019 (AS 2018 5229).
+[^12]: Eingefügt durch Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. März 2006 (AS 2006 95).
+[^13]: Eingefügt durch Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. März 2006 (AS 2006 95).
+[^14]: Eingefügt durch Ziff. I der V vom 11. Dez. 2015, in Kraft seit 1. Juli 2016 (AS 2016 273).
+[^15]: Eingefügt durch Ziff. II 2 der V vom 30. Nov. 2018, in Kraft seit 1. April 2019 (AS 2018 5229).
+[^16]: [AS 1975 711]

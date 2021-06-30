@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/594"
 title: "Ordonnance du 6 novembre 2002 relative à la loi fédérale sur le crédit à la consommation (OLCC)"
 short: "OLCC"
 lang: "fr"
-version: "2019-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/594/20190401/fr/xml/fedlex-data-admin-ch-eli-cc-2002-594-20190401-fr-xml-1.xml"
+version: "2021-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/594/20210701/fr/xml/fedlex-data-admin-ch-eli-cc-2002-594-20210701-fr-xml-9.xml"
 format: "akn"
 ---
 
@@ -16,33 +16,40 @@ Ordonnance<br>relative à la loi fédérale sur le crédit à la consommation
 
 (OLCC)
 
-du 6 novembre 2002 (Etat le 1<sup>er</sup> avril 2019)
+du 6 novembre 2002 (État le 1<sup>er</sup> juillet 2021)
 
 Le Conseil fédéral,
 
-vu les art. 14, 23, al. 3, et 40, al. 3, de la loi fédérale du 23 mars 2001 sur le crédit à la consommation (LCC)[^1],
+vu les art. 14, 23, al. 3, et 40, al. 3, de la loi fédérale du 23 mars 2001 sur le crédit <br>à la consommation (LCC)[^1], <br>vu les art. 8, al. 1 et 4, et 47, al. 2, de la loi du 21 mars 1997 sur l’organisation <br>du gouvernement et de l’administration[^2],[^3]
 
 arrête:
 
 # Section 1 Taux d’intérêt maximum
 
-###### Art. 1[^2]
+###### Art. 1[^4]
 
-<sup>1</sup> La valeur maximale du taux d’intérêt prévu à l’art. 9, al. 2, let. b, LCC (taux d’intérêt maximum) s’obtient en additionnant le libor à trois mois établi par la Banque nationale et un supplément de dix points de pourcentage; le taux établi de la sorte est arrondi au nombre entier le plus proche conformément aux règles de l’arrondi commercial. Le taux d’intérêt maximum est d’au moins 10 %.
+<sup>1</sup>
 
-<sup>2</sup> Pour les crédits par découvert sur compte courant et pour les cartes de crédit et les cartes de client liées à une option de crédit, le supplément sur le libor à trois mois est de 12 points de pourcentage. Le taux d’intérêt maximum dans ces cas est d’au moins 12 %.
+La valeur maximale du taux d’intérêt prévu à l’art. 9, al. 2, let. b, LCC (taux d’intérêt maximum) s’obtient en additionnant:
 
-<sup>3</sup> Le Département fédéral de justice et police détermine le taux d’intérêt maximum chaque année.[^3]
+- a. le Saron composé à trois mois (SAR3MC), et
+- b. un supplément de 10 points de pourcentage.
+
+<sup>2</sup> Le taux établi conformément à l’al. 1 est arrondi au nombre entier le plus proche conformément aux règles de l’arrondi commercial. Le taux d’intérêt maximum est d’au moins 10 %.
+
+<sup>3</sup> Pour les crédits par découvert sur compte courtant et pour les cartes de crédit et les cartes de client liées à une option de crédit, le supplément sur le SAR3MC est de 12 points de pourcentage. Le taux d’intérêt maximum dans ces cas est d’au moins 12 %.
+
+<sup>4</sup> Le Département fédéral de justice et police réexamine le taux d’intérêt maximum au moins une fois par année et l’adapte si nécessaire.
 
 # Section 2 Centre de renseignements sur le crédit à la consommation
 
 ###### Art. 2 Organisation
 
-<sup>1</sup> Le centre de renseignements sur le crédit à la consommation au sens de l’art. 23, al. 1, LCC (centre de renseignements) peut faire appel à des tiers pour collaborer à l’exécution de ses tâches dans la mesure où leur aide reste de nature technique, en vue notamment de mettre en place l’infrastructure nécessaire.[^4]
+<sup>1</sup> Le centre de renseignements sur le crédit à la consommation au sens de l’art. 23, al. 1, LCC (centre de renseignements) peut faire appel à des tiers pour collaborer à l’exécution de ses tâches dans la mesure où leur aide reste de nature technique, en vue notamment de mettre en place l’infrastructure nécessaire.[^5]
 
 <sup>2</sup> Il répond du comportement des tiers auxquels il a fait appel.
 
-###### Art. 3[^5] Système d’information sur les crédits à la consommation
+###### Art. 3[^6] Système d’information sur les crédits à la consommation
 
 <sup>1</sup> Le centre de renseignements gère un système d’information sur les crédits à la consommation. L’annexe énumère les données personnelles contenues dans le système d’information et les catégories de personnes autorisées à y accéder, et fixe l’étendue de l’accès et le droit de traiter les données.
 
@@ -51,6 +58,23 @@ arrête:
 <sup>3</sup> Seules les données personnelles dont les prêteurs agissant par métier et les courtiers en crédit participatif ont besoin pour examiner la capacité de contracter un crédit selon les art. 28 à 30 LCC peuvent être mises à disposition dans le système d’information. Les données personnelles ne peuvent être traitées que dans ce but.
 
 <sup>4</sup> Le centre de renseignements est responsable du système d’information. Il tient une liste des prêteurs et des courtiers en crédit participatif autorisés à accéder à la procédure d’appel, et la met régulièrement à jour. La liste est accessible à tous.
+
+###### Art. 3a[^7] Surveillance
+
+<sup>1</sup> L’Office fédéral de la justice exerce la surveillance sur le centre de renseignements.
+
+<sup>2</sup>
+
+Il a notamment les compétences suivantes:
+
+- a. approuver les statuts du centre de renseignements (art. 23, al. 2, LCC);
+- b. édicter des directives et émettre des recommandations à l’intention du centre de renseignements;
+- c. approuver le rapport annuel du centre de renseignements;
+- d. réaliser des inspections auprès du centre de renseignements.
+
+<sup>3</sup> Il rédige un modèle de surveillance dans lequel il décrit le mode d’exercice de cette dernière.
+
+<sup>4</sup> Il collabore avec le Préposé fédéral à la protection des données et à la transparence pour ce qui relève de ses devoirs de surveillance en matière de protection des données (art. 23, al. 4, LCC).
 
 # Section 3 Conditions de l’autorisation d’exercer l’activité d’octroi de crédits et de courtage en crédit
 
@@ -68,18 +92,18 @@ arrête:
 
 <sup>2</sup> Lorsque le requérant est une personne physique, sa fortune nette remplace les fonds propres.
 
-###### Art. 6[^6] Conditions d’ordre professionnel
+###### Art. 6[^8] Conditions d’ordre professionnel
 
 <sup>1</sup>
 
 Quiconque veut exercer l’activité de prêteur:
 
-- a. doit disposer d’une formation commerciale de base conformément à la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^7] ou d’une formation équivalente, et
+- a. doit disposer d’une formation commerciale de base conformément à la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^9] ou d’une formation équivalente, et
 - b. doit justifier d’une expérience professionnelle de trois années au moins dans le domaine des services financiers.
 
 <sup>2</sup> Quiconque veut exercer l’activité de courtier en crédit doit justifier d’une expérience professionnelle de trois années au moins dans le domaine des services financiers ou dans un domaine comparable.
 
-###### Art. 7[^8] Assurance responsabilité civile professionnelle et sûretés équivalentes
+###### Art. 7[^10] Assurance responsabilité civile professionnelle et sûretés équivalentes
 
 <sup>1</sup> Quiconque veut exercer les activités d’octroi de crédits ou de courtage en crédit doit justifier, pour la durée de l’autorisation, d’une assurance responsabilité civile professionnelle suffisante ou d’une sûreté équivalente.
 
@@ -92,7 +116,7 @@ Les sûretés suivantes sont assimilées à une assurance responsabilité civile
 
 <sup>3</sup> La banque ou l’établissement d’assurance doit être admis par l’autorité de surveillance compétente en Suisse.
 
-###### Art. 7a[^9] Etendue de la sûreté
+###### Art. 7a[^11] Étendue de la sûreté
 
 <sup>1</sup>
 
@@ -112,7 +136,7 @@ Le montant déposé sur un compte bloqué s’élève à:
 - b. 10 000 francs pour le courtage en crédit;
 - c. 100 000 francs pour le courtage en crédit participatif.
 
-###### Art. 7b[^10] Libération du compte bloqué
+###### Art. 7b[^12] Libération du compte bloqué
 
 <sup>1</sup>
 
@@ -134,7 +158,7 @@ L’autorisation est retirée si:
 - a. elle a été octroyée sur la base de fausses indications;
 - b. les conditions d’octroi ne sont plus remplies.
 
-###### Art. 8a[^11] Requêtes de personnes morales
+###### Art. 8a[^13] Requêtes de personnes morales
 
 Si l’autorisation d’exercer l’octroi de crédits ou le courtage en crédit à titre professionnel est à accorder à une personne morale, les personnes responsables de l’octroi de crédits ou du courtage en crédit doivent justifier des conditions requises sur les plans personnel et professionnel.
 
@@ -144,17 +168,17 @@ Si l’autorisation d’exercer l’octroi de crédits ou le courtage en crédit
 
 Toute autorisation d’exercer, par métier, les activités d’octroi de crédits ou de courtage en crédit accordée avant l’entrée en vigueur de la présente ordonnance échoit au plus tard le 31 décembre 2005.
 
-###### Art. 9a[^12] Disposition transitoire
+###### Art. 9a[^14] Disposition transitoire
 
 En cas de modification du taux d’intérêt maximum, les contrats conclus avant l’entrée en vigueur de la modification sont régis par l’ancien droit.
 
-###### Art. 9b[^13] Disposition transitoire relative à la modification du 30 novembre 2018
+###### Art. 9b[^15] Disposition transitoire relative à la modification du 30 novembre 2018
 
 Les contrats de crédit à la consommation en cours qui ont été conclus par l’intermédiaire d’un courtier en crédit participatif doivent être annoncés par ce dernier au centre de renseignements dans un délai de trois mois à compter de l’entrée en vigueur de la modification du 30 novembre 2018.
 
 ###### Art. 10 Abrogation du droit en vigueur
 
-L’ordonnance du 23 avril 1975[^14] concernant le versement initial minimum et la durée maximum du contrat en matière de vente par acomptes est abrogée.
+L’ordonnance du 23 avril 1975[^16] concernant le versement initial minimum et la durée maximum du contrat en matière de vente par acomptes est abrogée.
 
 ###### Art. 11 Entrée en vigueur
 
@@ -178,7 +202,7 @@ Date de naissance (jour, mois, année),
 
 Adresse (rue et numéro, numéro postal, lieu de résidence)
 
-Etendue de l’accès
+Étendue de l’accès
 
 - a: consulter
 - b: traiter (consulter, introduire, corriger, effacer)
@@ -240,16 +264,18 @@ Etendue de l’accès
 | – Date (jour préfixé) de la demande ultérieure | b | b | a |
 
 [^1]: RS 221.214.1
-[^2]: Nouvelle teneur selon le ch. I de l’O du 11 déc. 2015, en vigueur depuis le 1er juil. 2016 (RO 2016 273).
-[^3]: Le taux d’intérêt maximal s’élève, du 1er janv. 2019 au 31 déc. 2019 à 10 % pour les crédits au comptant, les contrats portant sur le financement de biens ou de services et les contrats de leasing et à 12 % pour les crédits consentis sous la forme d’une avance sur compte courant ou sur compte lié à une carte de crédit ou à une carte de client avec une option de crédit (art. 1 de l’O du DFJP du 7 nov. 2018 sur le taux d’intérêt maximal pour les crédits à la consommation; RO 2018 4581).
-[^4]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1er mars 2006 (RO 2006 95).
-[^5]: Nouvelle teneur selon le ch. II 2 de l’O du 30 nov. 2018, en vigueur depuis le 1er avr. 2019 (RO 2018 5229).
-[^6]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1er mars 2006 (RO 2006 95).
-[^7]: RS 412.10
+[^2]: RS 172.010
+[^3]: Nouvelle teneur selon le ch. I de l’O du 19 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 319).
+[^4]: Nouvelle teneur selon le ch. I de l’O du 19 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 319).
+[^5]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1er mars 2006 (RO 2006 95).
+[^6]: Nouvelle teneur selon le ch. II 2 de l’O du 30 nov. 2018, en vigueur depuis le 1er avr. 2019 (RO 2018 5229).
+[^7]: Introduit par le ch. I de l’O du 19 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 319).
 [^8]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1er mars 2006 (RO 2006 95).
-[^9]: Introduit par le ch. I de l’O du 23 nov. 2005 (RO 2006 95). Nouvelle teneur selon le ch. II 2 de l’O du 30 nov. 2018, en vigueur depuis le 1er avr. 2019 (RO 2018 5229).
-[^10]: Introduit par le ch. I de l’O du 23 nov. 2005 (RO 2006 95). Nouvelle teneur selon le ch. II 2 de l’O du 30 nov. 2018, en vigueur depuis le 1er avr. 2019 (RO 2018 5229).
-[^11]: Introduit par le ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1er mars 2006 (RO 2006 95).
-[^12]: Introduit par le ch. I de l’O du 11 déc. 2015, en vigueur depuis le 1er juil. 2016 (RO 2016 273).
-[^13]: Introduit par le ch. II 2 de l’O du 30 nov. 2018, en vigueur depuis le 1er avr. 2019 (RO 2018 5229).
-[^14]: [RO 1975 711]
+[^9]: RS 412.10
+[^10]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1er mars 2006 (RO 2006 95).
+[^11]: Introduit par le ch. I de l’O du 23 nov. 2005 (RO 2006 95). Nouvelle teneur selon le ch. II 2 de l’O du 30 nov. 2018, en vigueur depuis le 1er avr. 2019 (RO 2018 5229).
+[^12]: Introduit par le ch. I de l’O du 23 nov. 2005 (RO 2006 95). Nouvelle teneur selon le ch. II 2 de l’O du 30 nov. 2018, en vigueur depuis le 1er avr. 2019 (RO 2018 5229).
+[^13]: Introduit par le ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1er mars 2006 (RO 2006 95).
+[^14]: Introduit par le ch. I de l’O du 11 déc. 2015, en vigueur depuis le 1er juil. 2016 (RO 2016 273).
+[^15]: Introduit par le ch. II 2 de l’O du 30 nov. 2018, en vigueur depuis le 1er avr. 2019 (RO 2018 5229).
+[^16]: [RO 1975 711]
