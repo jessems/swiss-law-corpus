@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/797_797_797"
 title: "Lescha federala dals 25 da zercladur 1982 davart il provediment professiunal per vegls, survivents ed invaliditad (LPP)"
 short: "LPP"
 lang: "rm"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/797_797_797/20210101/rm/xml/fedlex-data-admin-ch-eli-cc-1983-797_797_797-20210101-rm-xml-1.xml"
+version: "2021-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/797_797_797/20210701/rm/xml/fedlex-data-admin-ch-eli-cc-1983-797_797_797-20210701-rm-xml-1.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Lescha federala <br>davart il provediment professiunal per vegls, survivents ed 
 
 (LPP)
 
-dals 25 da zercladur 1982 (versiun dals 1. da schaner 2021)
+dals 25 da zercladur 1982 (versiun dals 1. da fanadur 2021)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -88,7 +88,7 @@ La segunda part da questa lescha cuntegna prescripziuns minimalas.
 
 <sup>2</sup> Sch’il salari coordinà importa main che 3585 francs[^17] per onn, sto el vegnir arrundà sin questa summa.[^18]
 
-<sup>3</sup> Sch’il salari annual sa reducescha temporarmain pervia da malsogna, accident, dischoccupaziun, maternitad, paternitad u per motivs sumegliants, resta il salari coordinà vertent en vigur almain uschè ditg, sco quai ch’il patrun è obligà da pajar il salari tenor l’artitgel 324*a* dal Dretg d’obligaziuns (DO)[^19] u almain per la durada d’in congedi da maternitad tenor l’artitgel 329*f* DO u d’in congedi da paternitad tenor l’artitgel 329*g* DO.[^20] La persuna assicurada po dentant pretender ch’il salari coordinà vegnia reducì.[^21]
+<sup>3</sup> Sch’il salari annual sa reducescha temporarmain pervia da malsogna, accident, dischoccupaziun, maternitad, paternitad u per motivs sumegliants, resta il salari coordinà vertent en vigur almain uschè ditg, sco quai ch’il patrun fiss obligà da pajar il salari tenor l’artitgel 324*a* dal Dretg d’obligaziuns (DO)[^19] u almain per la durada d’in congedi da maternitad tenor l’artitgel 329*f* DO, d’in congedi da paternitad tenor l’artitgel 329*g* DO u d’in congedi per tgirar in uffant tenor l’artitgel 329*i*.[^20] La persuna assicurada po dentant pretender ch’il salari coordinà vegnia reducì.[^21]
 
 ###### Art. 9 Adattaziun a la AVS
 
@@ -1921,7 +1921,7 @@ Agiunta
 [^17]: Import tenor l’art. 5 da l’O dals 18 d’avr. 1984 davart il provediment professiunal per vegls, survivents ed invaliditad en la versiun da la midada dals 14 d’oct. 2020, en vigur dapi il 1. da schan. 2021 (AS 2020 4621).
 [^18]: Versiun tenor la cifra I da la LF dals 3 d’oct. 2003 (1. revisiun da la LPP), en vigur dapi il 1. da schan. 2005 (AS 2004 1677; BBl 2000 2637).
 [^19]: SR 220
-[^20]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 27 da sett. 2019, en vigur dapi il 1. da schan. 2021 (AS 2020 4689; BBl 2019 3405 3851).
+[^20]: Versiun tenor la cifra II 2 da la LF dals 20 da dec. 2019 davart la meglieraziun da la cumpatibilitad da l’activitad da gudogn cun la tgira da confamigliars, en vigur dapi il 1. da fan. 2021 (AS 2020 4525; BBl 2019 4103).
 [^21]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 3 d’oct. 2003, en vigur dapi il 1. da fan. 2005 (AS 2005 1429; BBl 2002 7522, 2003 1112 2923).
 [^22]: Versiun tenor l’art. 117a da la LF dals 25 da zer. 1982 davart l’assicuranza cunter la dischoccupaziun, en vigur dapi il 1. da fan. 1997 (AS 1982 2184; BBl 1980 III 489).
 [^23]: Versiun tenor la cifra I da la LF dals 19 da mars 2010 (refurma structurala), en vigur dapi il 1. da schan. 2012 (AS 2011 3393; BBl 2007 5669).
@@ -1942,15 +1942,15 @@ Agiunta
 [^38]: Dapi il 1. da schan. 2005: vegliadetgna da renta 64 per dunnas (art. 62a al. 2 lit. a da l’O dals 18 d’avr. 1984 davart il provediment professiunal per vegls, survivents ed invaliditad en la versiun da la midada dals 18 d’avust 2004 – AS 2004 4279 4653).
 [^39]: Versiun tenor la cifra I da la LF dals 3 d’oct. 2003 (1. revisiun da la LPP), en vigur dapi il 1. da schan. 2005 (AS 2004 1677; BBl 2000 2637).
 [^40]: Integrà tras la cifra 4 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunal en cas da divorzi), en vigur dapi il 1. da schan. 2017 (AS 2016 2313; BBl 2013 4887).
-[^41]: Integrà tras la cifra 4 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunalen cas da divorzi), en vigur dapi il 1. da schan. 2017 (AS 2016 2313; BBl 2013 4887).
+[^41]: Integrà tras la cifra 4 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunal en cas da divorzi), en vigur dapi il 1. da schan. 2017 (AS 2016 2313; BBl 2013 4887).
 [^42]: SR 831.42
-[^43]: Integrà tras la cifra 4 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunalen cas da divorzi), en vigur dapi il 1. da schan. 2017 (AS 2016 2313; BBl 2013 4887).
+[^43]: Integrà tras la cifra 4 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunal en cas da divorzi), en vigur dapi il 1. da schan. 2017 (AS 2016 2313; BBl 2013 4887).
 [^44]: Guardar er las disposiziuns transitoricas da la midada dals 17 da dec. 2010 a la fin da quest text.
-[^45]: Integrà tras la cifra 4 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunalen cas da divorzi), en vigur dapi il 1. da schan. 2017 (AS 2016 2313; BBl 2013 4887).
+[^45]: Integrà tras la cifra 4 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunal en cas da divorzi), en vigur dapi il 1. da schan. 2017 (AS 2016 2313; BBl 2013 4887).
 [^46]: Versiun tenor la cifra I da la LF dals 3 d’oct. 2003 (1. revisiun da la LPP), en vigur dapi il 1. da schan. 2005 (AS 2004 1677; BBl 2000 2637). Guardar er las disposiziuns transitoricas da la midada dals 3 d’oct. 2003 a la fin da quest decret.
 [^47]: Dapi il 1. da schan. 2005 per dunnas: onn da vegliadetgna 55–64 (art. 62a al. 2 lit. b da l’O dals 18 d’avr. 1984 davart il provediment professiunal per vegls, survivents ed invaliditad en la versiun da la midada dals 18 d’avust 2004 – AS 2004 4279 4653).
 [^48]: SR 210
-[^49]: Integrà tras la cifra 4 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunalen cas da divorzi), en vigur dapi il 1. da schan. 2017 (AS 2016 2313; BBl 2013 4887).
+[^49]: Integrà tras la cifra 4 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunal en cas da divorzi), en vigur dapi il 1. da schan. 2017 (AS 2016 2313; BBl 2013 4887).
 [^50]: Versiun tenor la cifra I da la LF dals 3 d’oct. 2003 (1. revisiun da la LPP), en vigur dapi il 1. da schan. 2005 (AS 2004 1677; BBl 2000 2637).
 [^51]: SR 830.1
 [^52]: Versiun tenor la cifra I da la LF dals 3 d’oct. 2003 (1. revisiun da la LPP), en vigur dapi il 1. da schan. 2005 (AS 2004 1677; BBl 2000 2637).
@@ -1959,8 +1959,8 @@ Agiunta
 [^55]: Oz: art. 19, 19a e 20.
 [^56]: Versiun tenor la cifra I da la LF dals 3 d’oct. 2003 (1. revisiun da la LPP), en vigur dapi il 1. da schan. 2005 (AS 2004 1677; BBl 2000 2637). Guardar er las disposiziuns transitoricas da la midada dals 3 d’oct. 2003 a la fin da quest decret.
 [^57]: SR 210
-[^58]: Integrà tras la cifra 4 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunalen cas da divorzi), en vigur dapi il 1. da schan. 2017 (AS 2016 2313; BBl 2013 4887).
-[^59]: Integrà tras la cifra 4 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunalen cas da divorzi), en vigur dapi il 1. da schan. 2017 (AS 2016 2313; BBl 2013 4887).
+[^58]: Integrà tras la cifra 4 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunal en cas da divorzi), en vigur dapi il 1. da schan. 2017 (AS 2016 2313; BBl 2013 4887).
+[^59]: Integrà tras la cifra 4 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunal en cas da divorzi), en vigur dapi il 1. da schan. 2017 (AS 2016 2313; BBl 2013 4887).
 [^60]: Versiun tenor la cifra I da la LF dals 3 d’oct. 2003 (1. revisiun da la LPP), en vigur dapi il 1. da schan. 2005 (AS 2004 1677; BBl 2000 2637).
 [^61]: Versiun tenor la cifra I da la LF dals 3 d’oct. 2003 (1. revisiun da la LPP), en vigur dapi il 1. da schan. 2005 (AS 2004 1677; BBl 2000 2637).
 [^62]: Integrà tras la cifra I da la LF dals 3 d’oct. 2003 (1. revisiun da la LPP), en vigur dapi il 1. da schan. 2005 (AS 2004 1677; BBl 2000 2637).
@@ -1969,9 +1969,9 @@ Agiunta
 [^65]: Versiun tenor la cifra I da la LF dals 3 d’oct. 2003 (1. revisiun da la LPP), en vigur dapi il 1. da schan. 2005 (AS 2004 1677; BBl 2000 2637). Guardar er las disposiziuns transitoricas da la midada dals 3 d’oct. 2003 a la fin da quest decret.
 [^66]: Dapi il 1. da schan. 2005: vegliadetgna da renta 64 per dunnas (art. 62a al. 2 lit. c da l’O dals 18 d’avr. 1984 davart il provediment professiunal per vegls, survivents ed invaliditad en la versiun da la midada dals 18 d’avust 2004 – AS 2004 4279 4653).
 [^67]: SR 210
-[^68]: Integrà tras la cifra 4 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunalen cas da divorzi), en vigur dapi il 1. da schan. 2017 (AS 2016 2313; BBl 2013 4887).
+[^68]: Integrà tras la cifra 4 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunal en cas da divorzi), en vigur dapi il 1. da schan. 2017 (AS 2016 2313; BBl 2013 4887).
 [^69]: SR 210
-[^70]: Integrà tras la cifra 4 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunalen cas da divorzi), en vigur dapi il 1. da schan. 2017 (AS 2016 2313; BBl 2013 4887).
+[^70]: Integrà tras la cifra 4 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunal en cas da divorzi), en vigur dapi il 1. da schan. 2017 (AS 2016 2313; BBl 2013 4887).
 [^71]: SR 831.20. Oz: art. 28 al. 1 e 29 al. 1−3 LAI.
 [^72]: Versiun tenor la cifra II 3 da la LF dals 9 d’oct. 1986 (2. revisiun da la AI), en vigur dapi il 1. da schan. 1988 (AS 1987 447; BBl 1985 I 17).
 [^73]: Versiun tenor la cifra 6 da l’agiunta da la LF dals 18 da mars 2011 (6. revisiun da la AI, emprim pachet da mesiras), en vigur dapi il 1. da schan. 2012 (AS 2011 5659; BBl 2010 1817). Guardar er la disposiziun finala da la midada dals 18 da mars 2011 a la fin da quest text.
@@ -1990,13 +1990,13 @@ Agiunta
 [^86]: SR 831.42
 [^87]: SR 220
 [^88]: Expressiun tenor la cifra I 6 da la LF dals 20 da dec. 2019 davart la meglieraziun da la cumpatibilitad da l’activitad da gudogn cun la tgira da confamigliars, en vigur dapi il 1. da schan. 2021 (AS 2020 4525; BBl 2019 4103). Questa midada è vegnida resguardada en l’entir decret.
-[^89]: Versiun tenor la cifra 4 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunalen cas da divorzi), en vigur dapi il 1. da schan. 2017 (AS 2016 2313; BBl 2013 4887).
+[^89]: Versiun tenor la cifra 4 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunal en cas da divorzi), en vigur dapi il 1. da schan. 2017 (AS 2016 2313; BBl 2013 4887).
 [^90]: SR 210
 [^91]: SR 272
 [^92]: SR 831.42
-[^93]: Versiun tenor la cifra 4 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunalen cas da divorzi), en vigur dapi il 1. da schan. 2017 (AS 2016 2313; BBl 2013 4887).
+[^93]: Versiun tenor la cifra 4 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunal en cas da divorzi), en vigur dapi il 1. da schan. 2017 (AS 2016 2313; BBl 2013 4887).
 [^94]: Versiun tenor la cifra II 2 da la LF dals 22 da mars 2019 (refurma da las prestaziuns supplementaras), en vigur dapi il 1. da schan. 2021 (AS 2020 585; BBl 2016 7465).
-[^95]: Versiun tenor la cifra 4 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunalen cas da divorzi), en vigur dapi il 1. da schan. 2017 (AS 2016 2313; BBl 2013 4887).
+[^95]: Versiun tenor la cifra 4 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunal en cas da divorzi), en vigur dapi il 1. da schan. 2017 (AS 2016 2313; BBl 2013 4887).
 [^96]: Versiun tenor la cifra II 2 da la LF dals 22 da mars 2019 (refurma da las prestaziuns supplementaras), en vigur dapi il 1. da schan. 2021 (AS 2020 585; BBl 2016 7465).
 [^97]: Versiun tenor la cifra II 2 da la LF dals 22 da mars 2019 (refurma da las prestaziuns supplementaras), en vigur dapi il 1. da schan. 2021 (AS 2020 585; BBl 2016 7465).
 [^98]: Integrà tras la cifra I da la LF dals 18 da zer. 2004, en vigur dapi il 1. da schan. 2005 (AS 2004 4635; BBl 2003 6399).
@@ -2019,8 +2019,8 @@ Agiunta
 [^115]: Integrà tras la cifra I da la LF dals 18 da zer. 2004, en vigur dapi il 1. da schan. 2005 (AS 2004 4635; BBl 2003 6399).
 [^116]: Versiun tenor la cifra I da la LF dals 3 d’oct. 2003 (1. revisiun da la LPP), en vigur dapi il 1. da schan. 2005 (AS 2004 1677; BBl 2000 2637).
 [^117]: L’art. 13a era previs en la 11. revisiun da la AVS dals 3 d’oct. 2003, ch’è vegnida refusada en la votaziun dal pievel dals 16 da matg 2004 (guardar BBl 2004 3943).
-[^118]: Abolì tras la cifra 4 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunalen cas da divorzi), cun effect dapi il 1. da schan. 2017 (AS 2016 2313; BBl 2013 4887).
-[^119]: Integrà tras la cifra 4 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunalen cas da divorzi), en vigur dapi il 1. da schan. 2017 (AS 2016 2313; BBl 2013 4887).
+[^118]: Abolì tras la cifra 4 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunal en cas da divorzi), cun effect dapi il 1. da schan. 2017 (AS 2016 2313; BBl 2013 4887).
+[^119]: Integrà tras la cifra 4 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunal en cas da divorzi), en vigur dapi il 1. da schan. 2017 (AS 2016 2313; BBl 2013 4887).
 [^120]: Versiun da la segunda frasa tenor la cifra I da la LF dals 17 da dec. 1993 davart la promoziun da la proprietad d’abitaziuns cun meds dal provediment professiunal, en vigur dapi il 1. da schan. 1995 (AS 1994 2372; BBl 1992 VI 237).
 [^121]: Abolì tras la cifra I da la LF dals 17 da dec. 1993 davart la promoziun da la proprietad d’abitaziuns cun meds dal provediment professiunal, cun effect dapi il 1. da schan. 1995 (AS 1994 2372; BBl 1992 VI 237).
 [^122]: Versiun tenor la cifra I da la LF dals 3 d’oct. 2003 (1. revisiun da la LPP), en vigur dapi il 1. da schan. 2005 (AS 2004 1677; BBl 2000 2637).
@@ -2040,10 +2040,10 @@ Agiunta
 [^136]: Versiun tenor la cifra I da la LF dals 17 da dec. 2010 (finanziaziun da las instituziuns da provediment da corporaziuns da dretg public), en vigur dapi il 1. da schan. 2012 (AS 2011 3385; BBl 2008 8411).
 [^137]: Versiun tenor la cifra I da la LF dals 11 da dec. 2009 (mesiras per facilitar a lavurants pli vegls da sa participar al martgà da lavur), en vigur dapi il 1. da schan. 2011 (AS 2010 4427; BBl 2007 5669).
 [^138]: La cifra 2 è obsoleta, cunquai che la 11. revisiun da la AVS dals 3 d’oct. 2003 (BBl 2004 3943) ha fatg naufragi.
-[^139]: Integrà tras la cifra 4 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunalen cas da divorzi), en vigur dapi il 1. da schan. 2017 (AS 2016 2313; BBl 2013 4887).
+[^139]: Integrà tras la cifra 4 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunal en cas da divorzi), en vigur dapi il 1. da schan. 2017 (AS 2016 2313; BBl 2013 4887).
 [^140]: Oriundamain: cifra 3a. Integrà tras la cifra 6 da l’agiunta da la LF dals 18 da mars 2011 (6. revisiun da la AI, emprim pachet da mesiras) (AS 2011 5659; BBl 2010 1817).
 [^141]: Versiun tenor la cifra I da la LF dals 18 da zer. 2004, en vigur dapi il 1. da schan. 2005 (AS 2004 4635; BBl 2003 6399).
-[^142]: Integrà tras la cifra 4 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunalen cas da divorzi), en vigur dapi il 1. da schan. 2017 (AS 2016 2313; BBl 2013 4887).
+[^142]: Integrà tras la cifra 4 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunal en cas da divorzi), en vigur dapi il 1. da schan. 2017 (AS 2016 2313; BBl 2013 4887).
 [^143]: Integrà tras la cifra II 2 da la LF dals 22 da mars 2019 (refurma da las prestaziuns supplementaras), en vigur dapi il 1. da schan. 2021 (AS 2020 585; BBl 2016 7465).
 [^144]: Oriundamain: cifra 6a. Integrà tras la cifra 9 da l’agiunta da la LF dals 23 da zer. 2006 (nov numer d’assicuranza da la AVS), en vigur dapi il 1. da dec. 2007 (AS 2007 5259; BBl 2006 501).
 [^145]: Versiun tenor la cifra I da la LF dals 19 da mars 2010 (refurma structurala), en vigur dapi il 1. da schan. 2012 (AS 2011 3393; BBl 2007 5669).
@@ -2089,7 +2089,7 @@ Agiunta
 [^185]: Integrà tras la cifra I da la LF dals 20 da dec. 2006 (midada da l'instituziun da provediment), en vigur dapi il 1. da matg 2007 (AS 2007 1803; BBl 2005 5941 5953).
 [^186]: Integrà tras la cifra I da la LF dals 19 da mars 2010 (refurma structurala), en vigur dapi il 1. da schan. 2012 (AS 2011 3393; BBl 2007 5669).
 [^187]: SR 210
-[^188]: Versiun tenor la cifra 4 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunalen cas da divorzi), en vigur dapi il 1. da schan. 2017 (AS 2016 2313; BBl 2013 4887).
+[^188]: Versiun tenor la cifra 4 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunal en cas da divorzi), en vigur dapi il 1. da schan. 2017 (AS 2016 2313; BBl 2013 4887).
 [^189]: Oriundamain: segund titel.
 [^190]: SR 172.021
 [^191]: Versiun tenor la cifra I da la LF dals 21 da zer. 1996, en vigur dapi il 1. da schan. 1997 (AS 1996 3067; BBl 1996 I 564 580). Guardar er las disposiziuns transitoricas da questa midada a la fin dal text.
@@ -2109,15 +2109,15 @@ Agiunta
 [^205]: Versiun tenor la cifra I da la LF dals 21 da zer. 1996, en vigur dapi il 1. da fan. 1998 (AS 1996 3067, 1998 1573; BBl 1996 I 564 580).
 [^206]: Integrà tras la cifra II 1 da la LF dals 18 da dec. 1998, en vigur dapi il 1. da matg 1999 (AS 1999 1384; BBl 1998 5569).
 [^207]: Integrà tras la cifra I da la LF dals 3 d’oct. 2003 (1. revisiun da la LPP), en vigur dapi il 1. da schan. 2005 (AS 2004 1677; BBl 2000 2637).
-[^208]: Integrà tras la cifra 4 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunalen cas da divorzi), en vigur dapi il 1. da schan. 2017 (AS 2016 2313; BBl 2013 4887).
+[^208]: Integrà tras la cifra 4 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunal en cas da divorzi), en vigur dapi il 1. da schan. 2017 (AS 2016 2313; BBl 2013 4887).
 [^209]: Integrà tras l’art. 117a da la LF dals 25 da zer. 1982 davart l’assicuranza cunter la dischoccupaziun, en vigur dapi il 1. da fan. 1997 (AS 1982 2184; BBl 1980 III 489).
-[^210]: Integrà tras la cifra 4 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunalen cas da divorzi), en vigur dapi il 1. da schan. 2017 (AS 2016 2313; BBl 2013 4887).
+[^210]: Integrà tras la cifra 4 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunal en cas da divorzi), en vigur dapi il 1. da schan. 2017 (AS 2016 2313; BBl 2013 4887).
 [^211]: SR 281.1
 [^212]: Integrà tras la cifra I da la LF dals 3 d’oct. 2003 (1. revisiun da la LPP), en vigur dapi il 1. da schan. 2005 (AS 2004 1677; BBl 2000 2637).
 [^213]: SR 831.42
 [^214]: Integrà tras la cifra 3 da l’agiunta da la LF dals 17 da dec. 1993 davart la libra circulaziun, en vigur dapi il 1. da schan. 1995 (AS 1994 2386; BBl 1992 III 533).
 [^215]: Integrà tras la cifra I da la LF dals 20 da dec. 2006 (midada da l'instituziun da provediment), en vigur dapi il 1. da matg 2007 (AS 2007 1803; BBl 2005 5941 5953).
-[^216]: Integrà tras la cifra 4 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunalen cas da divorzi), en vigur dapi il 1. da schan. 2017 (AS 2016 2313; BBl 2013 4887).
+[^216]: Integrà tras la cifra 4 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunal en cas da divorzi), en vigur dapi il 1. da schan. 2017 (AS 2016 2313; BBl 2013 4887).
 [^217]: Integrà tras la cifra I da la LF dals 25 da sett. 2020, en vigur dals 26 da sett. 2020 fin ils 25 da sett. 2023 (AS 2020 3845; BBl 2020 6343).
 [^218]: Oriundamain: terz titel. Versiun tenor la cifra I da la LF dals 19 da mars 2010 (refurma structurala), en vigur dapi il 1. da schan. 2012 (AS 2011 3393; BBl 2007 5669).
 [^219]: Integrà tras la cifra I da la LF dals 19 da mars 2010 (refurma structurala), en vigur dapi il 1. da schan. 2012 (AS 2011 3393; BBl 2007 5669).
@@ -2129,7 +2129,7 @@ Agiunta
 [^225]: Versiun tenor la cifra I da la LF dals 3 d’oct. 2003 (1. revisiun da la LPP), en vigur dapi il 1. d’avr. 2004 (AS 2004 1677; BBl 2000 2637).
 [^226]: Integrà tras la cifra I da la LF dals 3 d’oct. 2003 (1. revisiun da la LPP), en vigur dapi il 1. d’avr. 2004 (AS 2004 1677; BBl 2000 2637).
 [^227]: SR 210
-[^228]: Versiun tenor la cifra 4 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunalen cas da divorzi), en vigur dapi il 1. da schan. 2017 (AS 2016 2313; BBl 2013 4887).
+[^228]: Versiun tenor la cifra 4 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunal en cas da divorzi), en vigur dapi il 1. da schan. 2017 (AS 2016 2313; BBl 2013 4887).
 [^229]: Integrà tras la cifra 10 da l’agiunta da la Lescha da fusiun dals 3 d’oct. 2003, en vigur dapi il 1. da fan. 2004 (AS 2004 2617; BBl 2000 4337).
 [^230]: Integrà tras la cifra I da la LF dals 19 da mars 2010 (refurma structurala), en vigur dapi il 1. da schan. 2012 (AS 2011 3393; BBl 2007 5669).
 [^231]: Abolì tras la cifra I da la LF dals 19 da mars 2010 (refurma structurala), cun effect dapi il 1. da schan. 2012 (AS 2011 3393; BBl 2007 5669).
