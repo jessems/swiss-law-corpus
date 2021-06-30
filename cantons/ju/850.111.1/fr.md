@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "850.111.1"
 title: "Arrêté fixant les normes applicables en matière d'aide sociale"
 lang: "fr"
-version: "2017-03-01"
-source: "https://www.lexfind.ch/tolv/49275/fr"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/207437/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9297"
 format: "pdf"
 ---
@@ -71,27 +71,27 @@ Francs
 
 1 personne
 
-986.-
+997.-
 
 2 personnes
 
-1'509.-
+1'525.-
 
 3 personnes
 
-1'834.-
+1'854.-
 
 4 personnes
 
-2'110.-
+2'134.-
 
 5 personnes
 
-2'386.-
+2'413.-
 
 par personne supplémentaire
 
-200.-
+202.-
 
 3 Pour les jeunes adultes qui ne participent pas à une formation initiale, qui
 
@@ -627,9 +627,10 @@ protection de l'enfant et de l'adulte, en vigueur depuis le 1er janvier 2013 (RS
 8) Nouvelle teneur selon le ch. I de l'arrêté du 17 novembre 2015, en vigueur depuis le
 1er janvier 2016
 9) RSJU 831.301
-10) Nouvelle teneur selon le ch. I de l'arrêté du 20 décembre 2016, en vigueur depuis le
-1er mars 2017
-11) Introduit par le ch. I de l'arrêté du 20 décembre 2016, en vigueur depuis le 1er mars 2017
+10) Nouveaux montants selon le ch. I de l'arrêté du 20 décembre 2016, en vigueur depuis le
+1er mars 2017. Nouveaux montants selon le ch. I de l'arrêté du 27 avril 2021, en vigueur
+depuis le 1er juillet 2021.
+11) Introduit par le ch. I de l'arrêté du 20 décembre 2016, en vigueur depuis le 1 er mars 2017
 12) Abrogé par le ch. I de l'arrêté du 20 décembre 2016, en vigueur depuis le 1er mars 2017
 2)
 
