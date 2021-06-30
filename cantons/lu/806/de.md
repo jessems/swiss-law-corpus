@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "806"
 title: "Gesundheitsberufeverordnung"
 lang: "de"
-version: "2021-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/806/versions/3706/show_as_json"
+version: "2021-07-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/806/versions/3754/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11176"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesundheitsberufeverordnung \*
 
 (GbV)
 
-vom 28.04.2009 (Stand 01.01.2021)
+vom 28.04.2009 (Stand 01.07.2021)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -52,7 +52,7 @@ beschliesst:
 
 <sup>3</sup> Sie haben bei anderen festgestellten Krankheiten, die einer ärztlichen, zahnärztlichen oder tierärztlichen Behandlung bedürfen, die Personen, die sie aufsuchen, an einen Arzt oder eine Ärztin, an einen Zahnarzt oder eine Zahnärztin oder einen Tierarzt oder eine Tierärztin zu verweisen.
 
-<sup>3<sup>bis</sup></sup> Inhaberinnen und Inhaber einer Bewilligung gemäss dem Gesundheitsberufegesetz des Bundes eines anderen Kantons, die ihren Gesundheitsberuf während längstens 90 Tagen pro Kalenderjahr im Kanton Luzern in eigener fachlicher Verantwortung ausüben wollen, haben dies der Dienststelle Gesundheit und Sport schriftlich zu melden. Mit der Meldung ist die Kopie der Berufsausübungsbewilligung des anderen Kantons und eine Unbedenklichkeitsbescheinigung der Behörde einzureichen, welche diese Bewilligung erteilt hat. Sie dürfen ihren Beruf erst ausüben, wenn die Dienststelle Gesundheit und Sport die Erfüllung der entsprechenden Voraussetzungen bestätigt hat. \*
+<sup>3<sup>bis</sup></sup> Inhaberinnen und Inhaber einer Bewilligung gemäss dem Gesundheitsberufegesetz des Bundes eines anderen Kantons, die ihren Gesundheitsberuf während längstens 90 Tagen pro Kalenderjahr im Kanton Luzern in eigener fachlicher Verantwortung ausüben wollen, haben dies der nach § 11 zuständigen Dienststelle schriftlich zu melden. Mit der Meldung ist die Kopie der Berufsausübungsbewilligung des anderen Kantons und eine Unbedenklichkeitsbescheinigung der Behörde einzureichen, welche diese Bewilligung erteilt hat. Sie dürfen ihren Beruf erst ausüben, wenn die zuständige Dienststelle die Erfüllung der entsprechenden Voraussetzungen bestätigt hat. \*
 
 <sup>4</sup> Angehörige ausländischer Staaten, die aufgrund staatsvertraglicher Bestimmungen während längstens 90 Tagen pro Kalenderjahr einen anderen bewilligungspflichtigen Beruf im Gesundheitswesen in der Schweiz ohne Bewilligung fachlich eigenverantwortlich ausüben dürfen, müssen sich gemäss dem Verfahren melden, das im Bundesgesetz über die Meldepflicht und die Nachprüfung der Berufsqualifikationen von Dienstleistungserbringerinnen und -erbringern in reglementierten Berufen vom 14. Dezember 2012[^9] festgelegt ist. Sie dürfen ihren Beruf erst ausüben, wenn die nach § 11 zuständige Dienststelle die Erfüllung der entsprechenden Voraussetzungen bestätigt hat. \*
 
@@ -128,7 +128,7 @@ beschliesst:
 - o. \* Zahntechniker oder -technikerin,
 - p. \* Naturheilpraktiker oder -praktikerin.
 
-<sup>1<sup>bis</sup></sup> Eine Berufsausübungsbewilligung des Veterinärdienstes benötigt, wer die Naturheilpraktik und die Physiotherapie bei Tieren fachlich eigenverantwortlich ausübt. \*
+<sup>1<sup>bis</sup></sup> Eine Berufsausübungsbewilligung des Veterinärdienstes benötigt, wer die Akupunktur und die Physiotherapie bei Tieren fachlich eigenverantwortlich ausübt. \*
 
 <sup>1<sup>ter</sup></sup> Die Beschäftigung von Berufsleuten gemäss den Absätzen 1 und 1<sup>bis</sup> unter fachlicher Kontrolle bedarf keiner Bewilligung. Der Bewilligungsinhaber oder die Bewilligungsinhaberin sorgt für eine den Fähigkeiten des Assistenten oder der Assistentin angemessene fachliche Kontrolle. Er oder sie hat in der Regel anwesend zu sein. \*
 
@@ -359,6 +359,8 @@ Ausserdem ist die Praxis- oder Betriebsadresse anzugeben.
 
 <sup>1</sup> Die Bewilligung berechtigt dazu, osteopathische Diagnosen zu stellen sowie Patientinnen und Patienten im Fachgebiet selbständig oder auf ärztliche Überweisung hin zu behandeln.
 
+<sup>2</sup> Die Dienststelle Gesundheit und Sport kann Osteopathinnen und Osteopathen mit den entsprechenden Fachkenntnissen die Anwendung der Dry-Needling-Methode bewilligen. \*
+
 ## 2.12 Pflegefachmann oder -fachfrau \*
 
 ###### § 36 Bewilligungsvoraussetzungen
@@ -413,7 +415,7 @@ Ausserdem ist die Praxis- oder Betriebsadresse anzugeben.
 <sup>1</sup> Eine Bewilligung als Podologe oder Podologin erhält, \*
 
 - a. \* wer das eidgenössische Fähigkeitszeugnis als Podologe oder als Podologin oder einen vom Schweizerischen Roten Kreuz als gleichwertig anerkannten ausländischen Fähigkeitsausweis erworben hat und eine zweijährige praktische Tätigkeit bei einem Podologen oder einer Podologin mit Berufsausübungsbewilligung nachweist oder
-- b. \* wer über den eidgenössischen Fähigkeitsausweis als «diplomierter Podologe HF» oder als «diplomierte Podologin HF» oder einen vom Schweizerischen Roten Kreuz als gleichwertig anerkannten ausländischen Fähigkeitsausweis verfügt.
+- b. \* wer über den eidgenössischen Fähigkeitsausweis als «diplomierter Podologe HF» oder als «diplomierte Podologin HF», ein vom Schweizerischen Podologen-Verband anerkanntes Diplom oder einen vom Schweizerischen Roten Kreuz als gleichwertig anerkannten ausländischen Fähigkeitsausweis verfügt.
 
 ###### § 41 Tätigkeitsbereich
 
@@ -427,7 +429,7 @@ Ausserdem ist die Praxis- oder Betriebsadresse anzugeben.
 
 <sup>3</sup> Chirurgische Eingriffe sind untersagt.
 
-<sup>4</sup> Das selbständige Erbringen von Leistungen für Risikogruppen, das Erstellen von fachlich komplexen Behandlungsplänen und die Interpretation von fachlich komplexen ärztlichen Diagnosen und Verordnungen ist Bewilligungsinhaberinnen und -inhabern vorbehalten, welche über den eidgenössischen Fähigkeitsausweis als diplomierter Podologe HF oder als diplomierte Podologin HF oder einen vom Schweizerischen Roten Kreuz als gleichwertig anerkannten ausländischen Fähigkeitsausweis verfügen. Der Begriff «Risikogruppen» richtet sich nach der Definition der Risikogruppen des Schweizerischen Podologen-Verbands. \*
+<sup>4</sup> Das selbständige Erbringen von Leistungen für Risikogruppen, das Erstellen von fachlich komplexen Behandlungsplänen und die Interpretation von fachlich komplexen ärztlichen Diagnosen und Verordnungen ist Bewilligungsinhaberinnen und -inhabern vorbehalten, welche die Anforderungen gemäss § 40 Absatz 1b erfüllen. Der Begriff «Risikogruppen» richtet sich nach der Definition der Risikogruppen des Schweizerischen Podologen-Verbands. \*
 
 ## 2.15 Rettungssanitäter oder -sanitäterin \*
 
@@ -621,6 +623,7 @@ G 2009 97
 | § 3 Abs. 1 | 17.11.2015 | 01.01.2016 | geändert | G 2015 334 |
 | § 3 Abs. 1 | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
 | § 3 Abs. 3<sup>bis</sup> | 03.03.2020 | 01.04.2020 | eingefügt | G 2020-015 |
+| § 3 Abs. 3<sup>bis</sup> | 15.06.2021 | 01.07.2021 | geändert | G 2021-040 |
 | § 3 Abs. 4 | 29.10.2013 | 01.12.2013 | eingefügt | G 2013 570 |
 | § 3 Abs. 4 | 17.11.2015 | 01.01.2016 | geändert | G 2015 334 |
 | § 3 Abs. 4 | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
@@ -651,6 +654,7 @@ G 2009 97
 | § 11 Abs. 1, p. | 05.01.2021 | 01.01.2021 | eingefügt | G 2021-005 |
 | § 11 Abs. 1<sup>bis</sup> | 17.11.2015 | 01.01.2016 | eingefügt | G 2015 334 |
 | § 11 Abs. 1<sup>bis</sup> | 05.01.2021 | 01.01.2021 | geändert | G 2021-005 |
+| § 11 Abs. 1<sup>bis</sup> | 15.06.2021 | 01.07.2021 | geändert | G 2021-040 |
 | § 11 Abs. 1<sup>ter</sup> | 17.11.2015 | 01.01.2016 | eingefügt | G 2015 334 |
 | § 11 Abs. 2 | 17.11.2015 | 01.01.2016 | geändert | G 2015 334 |
 | § 11 Abs. 3 | 03.03.2020 | 01.04.2020 | eingefügt | G 2020-015 |
@@ -706,6 +710,7 @@ G 2009 97
 | § 34 Abs. 1 | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
 | § 34 Abs. 1, a. | 03.03.2020 | 01.04.2020 | eingefügt | G 2020-015 |
 | § 34 Abs. 1, b. | 03.03.2020 | 01.04.2020 | eingefügt | G 2020-015 |
+| § 35 Abs. 2 | 15.06.2021 | 01.07.2021 | eingefügt | G 2021-040 |
 | Titel 2.12 | 05.01.2021 | 01.01.2021 | geändert | G 2021-005 |
 | § 36 Abs. 1 | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
 | § 36 Abs. 1, a. | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
@@ -734,7 +739,9 @@ G 2009 97
 | § 40 Abs. 1, a. | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
 | § 40 Abs. 1, b. | 17.11.2015 | 01.01.2016 | eingefügt | G 2015 334 |
 | § 40 Abs. 1, b. | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
+| § 40 Abs. 1, b. | 15.06.2021 | 01.07.2021 | geändert | G 2021-040 |
 | § 41 Abs. 4 | 17.11.2015 | 01.01.2016 | eingefügt | G 2015 334 |
+| § 41 Abs. 4 | 15.06.2021 | 01.07.2021 | geändert | G 2021-040 |
 | Titel 2.15 | 17.11.2015 | 01.01.2016 | geändert | G 2015 334 |
 | Titel 2.15 | 05.01.2021 | 01.01.2021 | geändert | G 2021-005 |
 | § 42 Abs. 2 | 17.11.2015 | 01.01.2016 | geändert | G 2015 334 |
@@ -916,6 +923,11 @@ G 2009 97
 | 05.01.2021 | 01.01.2021 | § 45j | eingefügt | G 2021-005 |
 | 05.01.2021 | 01.01.2021 | § 46 Abs. 1 | geändert | G 2021-005 |
 | 05.01.2021 | 01.01.2021 | § 47a | eingefügt | G 2021-005 |
+| 15.06.2021 | 01.07.2021 | § 3 Abs. 3<sup>bis</sup> | geändert | G 2021-040 |
+| 15.06.2021 | 01.07.2021 | § 11 Abs. 1<sup>bis</sup> | geändert | G 2021-040 |
+| 15.06.2021 | 01.07.2021 | § 35 Abs. 2 | eingefügt | G 2021-040 |
+| 15.06.2021 | 01.07.2021 | § 40 Abs. 1, b. | geändert | G 2021-040 |
+| 15.06.2021 | 01.07.2021 | § 41 Abs. 4 | geändert | G 2021-040 |
 
 [^1]: SRL Nr. 800
 [^2]: SRL Nr. 800. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
