@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.0.81"
 title: "Verordnung über die schulärztliche Betreuung"
 lang: "de"
-version: "2019-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.0.81/versions/6486/show_as_json"
+version: "2021-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.0.81/versions/6771/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5384"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die schulärztliche Betreuung
 
-vom 17.04.2018 (Fassung in Kraft getreten am 01.07.2019)
+vom 17.04.2018 (Fassung in Kraft getreten am 01.07.2021)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -90,7 +90,7 @@ beschliesst:
 
 ###### Art. 8 Übergangsrecht
 
-<sup>1</sup> Diese Verordnung wird von den Gemeinden innerhalb von drei Jahren nach Inkrafttreten umgesetzt.
+<sup>1</sup> Diese Verordnung wird von den Gemeinden innerhalb von fünf Jahren nach Inkrafttreten umgesetzt.
 
 ###### Art. 9 Änderung bisherigen Rechts
 
@@ -116,9 +116,11 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 17.04.2018 | Erlass | Grunderlass | 01.07.2019 | 2018_025 |
+| 08.02.2021 | Art. 8 Abs. 1 | geändert | 01.07.2021 | 2021_016 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 17.04.2018 | 01.07.2019 | 2018_025 |
+| Art. 8 Abs. 1 | geändert | 08.02.2021 | 01.07.2021 | 2021_016 |
