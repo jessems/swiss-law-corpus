@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "180.111"
 title: "Verordnung über die Arbeitsverhältnisse des Staatspersonals"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192496/de"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/220604/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14497"
 format: "pdf"
 ---
@@ -58,7 +58,6 @@ Schaffhauser Rechtsbuch 1997
 180.111
 
 Personalverordnung
-
 b) Lernende gemäss dem Bundesgesetz über die Berufsbildung
 und weitere in Ausbildung oder in einem Praktikum stehende
 Personen;
@@ -73,6 +72,7 @@ regelt die Anstellungsbefugnis.
 4
 Der Regierungsrat kann in begründeten Fällen weitere Arbeitsverhältnisse dem Obligationenrecht unterstellen.
 § 3
+
 Subsidiäre
 Geltung des
 Obligationenrechtes
@@ -245,10 +245,10 @@ e) die Dauer der Probezeit;
 f) den Beschäftigungsgrad;
 g) den Lohn;
 h) die Kündigungsfristen.
-2 Rechte und Pflichten richten sich im Übrigen nach dem kantonalen Recht.
-3 Lohnänderungen richten sich nach den einschlägigen Bestimmungen und werden ohne formelle Anpassung des Vertrages in
+3 Rechte und Pflichten richten sich im Übrigen nach dem kantonalen Recht.
+4 Lohnänderungen richten sich nach den einschlägigen Bestimmungen und werden ohne formelle Anpassung des Vertrages in
 der jeweiligen Lohnabrechnung berücksichtigt.
-4
+5
 Bei der Anstellung haben die Mitarbeiterinnen und Mitarbeiter Anspruch auf Abgabe der grundlegenden personalrechtlichen Erlasse.
 1
 
@@ -259,14 +259,13 @@ drei Monaten.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2006
+1/2023
 
 5
 
 180.111
 
 Personalverordnung
-
 In begründeten Fällen kann im Arbeitsvertrag auf eine Probezeit
 verzichtet werden, eine kürzere oder eine längere Probezeit bis zu
 sechs Monaten vereinbart werden.
@@ -366,7 +365,6 @@ Schaffhauser Rechtsbuch 1997
 180.111
 
 Personalverordnung
-
 ein schriftliches Gesuch zuhanden der Kasse einzureichen. Bei einer Pensionierung invaliditätshalber leitet die Anstellungsbehörde
 im Einvernehmen mit dem zuständigen Personaldienst das Gesuch
 mit einem Antrag und mit einem Arztzeugnis an die Kasse weiter.
@@ -378,6 +376,7 @@ mit dem zuständigen Personaldienst der Pensionskasse Antrag.
 4 Das Arbeitsverhältnis endet ohne Kündigung im Ausmass, in dem
 die Voraussetzungen für eine Invalidenrente der Pensionskasse erfüllt sind.
 § 17
+
 Vorzeitige
 Pensionierung
 
@@ -559,7 +558,6 @@ Schaffhauser Rechtsbuch 1997
 180.111
 
 Personalverordnung
-
 2 Die Vorgesetzten bestimmen über das weitere Vorgehen. Sie
 sprechen sich nötigenfalls mit dem zuständigen Personaldienst ab.
 
@@ -607,10 +605,10 @@ Schaffhauser Rechtsbuch 1997
 180.111
 
 Personalverordnung
-
 lungsbehörde ist, wird die Bewilligung durch die Departementsvorsteherin oder den Departementsvorsteher im Einvernehmen mit
 dem zuständigen Personaldienst erteilt. 2)
 § 30
+
 Für die vermögensrechtliche Verantwortung der Mitarbeiterinnen Vermögensrechtliche
 und Mitarbeiter gelten die Vorschriften des Haftungsgesetzes.
 Verantwortung
@@ -741,14 +739,13 @@ Jahresgrundlohn über Fr. 130'000.-- haben grundsätzlich keinen
 
 Schaffhauser Rechtsbuch 1997
 
-1/2021
+1/2022
 
 15
 
 180.111
 
 Personalverordnung
-
 Anspruch auf Kompensation oder Entschädigung von Überstunden.
 Im Einverständnis mit der vorgesetzten Stelle kann eine Kompensation durch Ersatzfreizeit im möglichen Rahmen erfolgen. Sofern
 in besonderen Fällen regelmässig oder während längerer Zeit
@@ -756,6 +753,7 @@ in besonderen Fällen regelmässig oder während längerer Zeit
 5 Die von teilzeitbeschäftigten Mitarbeiterinnen und Mitarbeitern geleistete Mehrarbeit bis zu einem vollen Arbeitspensum gibt keinen
 Anspruch auf Überstundenentschädigung.
 § 35
+
 Ferienanspruch
 
 Der jährliche Ferienanspruch der vollamtlichen Mitarbeiterinnen
@@ -784,8 +782,7 @@ Ferien anteilmässig berechnet.
 2 Ordnungsgemäss durch ärztliches Zeugnis gemeldete Krankheit
 oder Unfall unterbricht die Ferien, wenn der Erholungszweck vereitelt wird.
 3 Übersteigt die Abwesenheit infolge von Militärdienst oder anderen
-Dienstleistungen, bezahltem Urlaub (ausgenommen Schwangerschafts- bzw. Mutterschaftsurlaub sowie Vaterschaftsurlaub),
-Krankheit, Unfall oder Schwangerschaft im Kalenderjahr drei Mona-
+Dienstleistungen, bezahltem Urlaub (ausgenommen Schwangerschafts- bzw. Mutterschaftsurlaub sowie Vaterschaftsurlaub, Betreuungsurlaub für gesundheitlich schwer beeinträchtigte Kinder),
 
 Schaffhauser Rechtsbuch 1997
 
@@ -793,8 +790,8 @@ Personalverordnung
 
 180.111
 
-te oder dauert sie zusammenhängend mehr als drei Monate, so reduziert sich der Ferienanspruch für jeden weiteren ganzen Monat
-Abwesenheit um je einen Zwölftel. 16)
+Krankheit, Unfall oder Schwangerschaft im Kalenderjahr drei Monate oder dauert sie zusammenhängend mehr als drei Monate, so reduziert sich der Ferienanspruch für jeden weiteren ganzen Monat
+Abwesenheit um je einen Zwölftel. 19)
 § 37
 Eine finanzielle Abgeltung der Ferien ist nur möglich, wenn die Finanzielle
 für
@@ -806,9 +803,11 @@ zuviel
 desfall, werden Ferien nicht abgegolten.
 bezogener
 2)
-2 Der Ferienanspruch ist mit der Lohnzahlung bei Krankheit oder Ferien
+2
+Der Ferienanspruch ist mit der Lohnzahlung bei Krankheit oder Ferien
 Unfall vollumfänglich abgegolten, wenn im Anschluss an die Lohnzahlung das Arbeitsverhältnis aus diesen Gründen aufgelöst wird.
-3 Zuviel bezogene Ferien werden auf das Ende des Arbeitsverhältnisses mit dem Lohn verrechnet. 3)
+3
+Zuviel bezogene Ferien werden auf das Ende des Arbeitsverhältnisses mit dem Lohn verrechnet. 3)
 1
 
 § 38
@@ -837,14 +836,13 @@ c) die Krankenanstalten.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2021
+1/2022
 
 17
 
 180.111
 
 Personalverordnung
-
 3 Durch den Urlaub erfährt das Arbeitsverhältnis keinen Unterbruch.
 Den Personaldiensten ist die Dauer des Urlaubs mitzuteilen. Während eines unbezahlten Urlaubes ruhen die gegenseitigen Pflichten
 aus dem Arbeitsverhältnis.
@@ -921,11 +919,10 @@ im Arbeitsverhältnis zum Kanton stehenden
 Mitglieder der Personalkommission im
 Zusammenhang mit dieser Tätigkeit;
 bis zu 3 Tage im Jahr
-k) Erkrankung und Pflegebedürftigkeit eines
-eigenen Kindes, sofern die Betreuung nicht
-anderweitig sichergestellt werden kann
-bis zu 3 Tage im Jahr
-2 Fallen diese Ereignisse in die Zeit von Krankheit, Unfall oder Urlaub, besteht kein Anspruch auf ausserordentlichen Urlaub.
+k) 19) notwendiger Betreuung eines Familienmitglieds, der Lebenspartnerin oder des Lebenspartners mit gesundheitlicher Beeinträchtigung
+höchstens 3 Tage pro Ereignis und 10 Tage pro Jahr
+2
+Fallen diese Ereignisse in die Zeit von Krankheit, Unfall oder Urlaub, besteht kein Anspruch auf ausserordentlichen Urlaub.
 3 Bei ausserordentlichen persönlichen Ereignissen kann die Dienststellenleiterin oder der Dienststellenleiter zudem maximal drei Tage
 Urlaub im Jahr gewähren.
 4 Erfolgt der Umzug gemäss Abs. 1 lit. f an einem Samstag, so
@@ -936,7 +933,7 @@ wird durch die Departementsvorsteherin oder den Departementsvorsteher gewährt.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2021
+1/2022
 
 19
 
@@ -1008,7 +1005,7 @@ mehr bzw. nur im Ausmass der erbrachten Arbeit. Wird das Arbeitsverhältnis bei 
 2 für das neue Pensum.
 
 § 43
-1 Für die Berechnung der Lohnzahlung bei Krankheit und Unfall ist Berechnung,
+Für die Berechnung der Lohnzahlung bei Krankheit und Unfall ist Berechnung,
 von
 die tägliche Soll-Arbeitszeit, bei Mitarbeiterinnen und Mitarbeitern Anrechnung
 Leistungen,
@@ -1029,20 +1026,20 @@ b) die Mitarbeiterin oder der Mitarbeiter den Unfall oder die Krankheit, welche 
 5
 Ist ein Dritter für die Krankheit oder den Unfall der Mitarbeiterin
 oder dem Mitarbeiter gegenüber schadenersatzpflichtig, so geht
-der Anspruch der geschädigten Person bis zur Höhe der erbrach-
+der Anspruch der geschädigten Person bis zur Höhe der erbrach1
 
 Schaffhauser Rechtsbuch 1997
 
-1/2021
+1/2022
 
 21
 
 180.111
 
 Personalverordnung
-
 ten Leistungen an den Kanton über. Die Mitarbeiterin oder der Mitarbeiter hat bei der Geltendmachung der Forderung mitzuwirken.
 § 44
+
 Lohnzahlung
 bei Schwangerschaft und
 Mutterschaft
@@ -1054,24 +1051,24 @@ hat. Hat das Arbeitsverhältnis weniger als neun Monate gedauert,
 besteht Anspruch auf zwei Monate Lohnzahlung und Leistungen im
 Ausmass der Mutterschaftsentschädigung gemäss EO. Die Berechnung der Leistungen richtet sich nach § 43 bzw. der EO. Der
 Arbeitgeber bevorschusst die Taggeldleistungen der EO. Diese fallen dem Arbeitgeber zu. 2)
+1bis Bei Hospitalisierung des Neugeborenen verlängert sich der Mutterschaftsurlaub um die verlängerte Dauer der Ausrichtung der
+Mutterschaftsentschädigung gemäss EO. 20)
 2 Der bezahlte Schwangerschafts- bzw. Mutterschaftsurlaub beginnt zwei Wochen vor dem Tag der Niederkunft. Die Vorgesetzte
 oder der Vorgesetzte kann der Mitarbeiterin ausnahmsweise gestatten, bis längstens zur Niederkunft zu arbeiten. Die Krankenanstalten und das Erziehungsdepartement für Lehrpersonen legen
 den Beginn des bezahlten Schwangerschafts- bzw. Mutterschaftsurlaubes in eigener Kompetenz fest.16)
-3 Freie Tage, die in die Zeit des Schwangerschafts- bzw. Mutterschaftsurlaubes fallen, können nicht nachbezogen werden.
+3
+Freie Tage, die in die Zeit des Schwangerschafts- bzw. Mutterschaftsurlaubes fallen, können nicht nachbezogen werden.
 4 Das Arbeitsverhältnis kann von der Mitarbeiterin unter Einhaltung
 der ordentlichen Kündigungsfrist auf das Ende des bezahlten Urlaubes aufgelöst werden.
-5 Bei Wiederaufnahme der Arbeit vor Ablauf des bezahlten
+5
+Bei Wiederaufnahme der Arbeit vor Ablauf des bezahlten
 Schwangerschafts- bzw. Mutterschaftsurlaubes erlischt von diesem
 Zeitpunkt an der Anspruch auf die Lohnfortzahlung gemäss Abs. 1.
 Ausgenommen bleiben kurze, freiwillige bezahlte Einsätze im Interesse des Arbeitgebers.
-1
 
-§ 44a 18)
 Vaterschaftsurlaub
 
-22
-
-1 Der Mitarbeiter, welcher im Zeitpunkt der Geburt eines Kindes
+Der Mitarbeiter, welcher im Zeitpunkt der Geburt eines Kindes
 dessen rechtlicher Vater ist oder dies innerhalb der folgenden
 sechs Monate wird, hat Anspruch auf einen bezahlten Urlaub von
 zwei Wochen (10 Arbeitstage).
@@ -1079,8 +1076,14 @@ zwei Wochen (10 Arbeitstage).
 Der Vaterschaftsurlaub muss innert sechs Monaten nach der Geburt des Kindes bezogen werden. Er kann wochen- oder tageweise
 bezogen werden. Ein nicht bezogener Vaterschaftsurlaub verfällt
 entschädigungslos.
-3 Nach Möglichkeit ist der Vaterschaftsurlaub bis zum Austritt des
-Arbeitsverhältnisses zu beziehen. Es erfolgt keine Verlängerung
+
+1
+
+§ 44a 18)
+
+22
+
+1
 
 Schaffhauser Rechtsbuch 1997
 
@@ -1088,9 +1091,29 @@ Personalverordnung
 
 180.111
 
+3 Nach Möglichkeit ist der Vaterschaftsurlaub bis zum Austritt des
+Arbeitsverhältnisses zu beziehen. Es erfolgt keine Verlängerung
 des Arbeitsverhältnisses um nicht bezogene Vaterschaftsurlaubstage und es werden auch keine Urlaubstage ausbezahlt.
-4
-Taggeldleistungen der EO fallen dem Arbeitgeber zu.
+4 Taggeldleistungen der EO fallen dem Arbeitgeber zu.
+
+§ 44b 20)
+Hat die Mitarbeiterin oder der Mitarbeiter Anspruch auf eine Be- Urlaub für die
+eines
+treuungsentschädigung nach den Art. 16i-16m EOG, weil ihr oder Betreuung
+wegen Kranksein Kind wegen Krankheit oder Unfall gesundheitlich schwer be- heit oder Unfall
+einträchtigt ist, so hat sie oder er Anspruch auf einen bezahlten Be- gesundheitlich
+schwer beeintreuungsurlaub von höchstens 14 Wochen.
+trächtigten
+2 Der Betreuungsurlaub ist innerhalb einer Rahmenfrist von 18 Mo- Kindes
+naten zu beziehen. Die Rahmenfrist beginnt mit dem Tag, für den
+das erste Taggeld bezogen wird.
+3 Sind beide Eltern Arbeitnehmende, so hat jeder Elternteil Anspruch auf einen Betreuungsurlaub von höchstens sieben Wochen.
+Sie können eine abweichende Aufteilung des Urlaubs wählen.
+4 Der Urlaub kann am Stück oder tageweise bezogen werden.
+5 Der Arbeitgeber ist über die Modalitäten des Urlaubsbezuges sowie über Änderungen unverzüglich zu informieren.
+6 Taggeldleistungen der EO fallen dem Arbeitgeber zu.
+1
+
 § 45
 Während des obligatorischen Militärdienstes wird der volle Lohn Lohnzahlung
 während Militärausgerichtet. Vorbehalten bleibt § 46.
@@ -1098,30 +1121,17 @@ und anderen
 2 Als obligatorischer Militärdienst gilt jede Dienstleistung, zu wel- Dienstpflichten
 cher der Mitarbeiter auf Grund des Bundesrechtes verpflichtet werden kann, einschliesslich Kaderschulen und Beförderungsdienste.
 Dem Militärdienst gleichstellt sind der Zivildienst, der Zivilschutzdienst und der Feuerwehrdienst.
-3
-Mitarbeiterinnen, die in der Armee, im Rotkreuzdienst oder im Zivilschutz Dienst leisten, haben ebenfalls Anspruch auf den vollen
+3 Mitarbeiterinnen, die in der Armee, im Rotkreuzdienst oder im Zivilschutz Dienst leisten, haben ebenfalls Anspruch auf den vollen
 Lohn.
 4 Bei gleichwertigen Einsätzen im Dienst der Allgemeinheit, insbesondere bei Rettungs- oder Hilfsdiensten (Bevölkerungsschutz),
 auch im Ausland, können die vorstehenden Bestimmungen sinngemäss angewendet werden.
-5 Die Erwerbsausfallentschädigung fällt bis zur Höhe der Lohnzahlung an den Arbeitgeber.
+5
+Die Erwerbsausfallentschädigung fällt bis zur Höhe der Lohnzahlung an den Arbeitgeber.
 1
-
-§ 46
-Die während der Rekrutenschule, dem Zivildienst und während Voraussetzung
-der Beförderungsdienste vorgesehenen Lohnanteile werden nur für Lohnzahlung
-gewährt, wenn sich die Mitarbeiterin oder der Mitarbeiter unterschriftlich verpflichtet, mindestens während der doppelten Zeit des
-geleisteten Militärdienstes im bisherigen Arbeitsverhältnis zu bleiben. Erfolgt der Austritt aus dem Staatsdienst vorzeitig, so ist der
-Lohn anteilmässig zurückzuerstatten. Der Arbeitgeber ist berechtigt, den noch geschuldeten Bezug mit dem Lohnguthaben zu verrechnen.
-2 Für freiwillige Dienstleistungen (Militärdienst, Zivilschutz, J+SKurse, ausserschulische Jugendarbeit, Eidg. JungschützenleiterKurse usw.) können das zuständige Departement bzw. die Staatskanzlei im Einvernehmen mit dem Personalamt, die Gerichte sowie
-die Anstalten bis zu zehn Tagen bezahlten und darüber hinaus unbezahlten Urlaub pro Jahr gewähren. Bei unbezahltem Urlaub erhält die beurlaubte Person die volle Erwerbsausfallentschädigung.
-3
-Die Mitarbeiterinnen und Mitarbeiter sind verpflichtet, Dauer und
-Art des bevorstehenden Militär-, Zivil- oder Zivilschutzdienstes der
-vorgesetzten Stelle frühzeitig zu melden. Diese ist dafür verant1
 
 Schaffhauser Rechtsbuch 1997
 
-1/2021
+1/2022
 
 23
 
@@ -1129,30 +1139,55 @@ Schaffhauser Rechtsbuch 1997
 
 Personalverordnung
 
-wortlich, dass die Meldekarte für den Erwerbsersatz an die zuständige Abrechnungsstelle weitergeleitet wird.
+Voraussetzung
+für Lohnzahlung
+
+Die während der Rekrutenschule, dem Zivildienst und während
+der Beförderungsdienste vorgesehenen Lohnanteile werden nur
+gewährt, wenn sich die Mitarbeiterin oder der Mitarbeiter unterschriftlich verpflichtet, mindestens während der doppelten Zeit des
+geleisteten Militärdienstes im bisherigen Arbeitsverhältnis zu bleiben. Erfolgt der Austritt aus dem Staatsdienst vorzeitig, so ist der
+Lohn anteilmässig zurückzuerstatten. Der Arbeitgeber ist berechtigt, den noch geschuldeten Bezug mit dem Lohnguthaben zu verrechnen.
+2
+Für freiwillige Dienstleistungen (Militärdienst, Zivilschutz, J+SKurse, ausserschulische Jugendarbeit, Eidg. JungschützenleiterKurse usw.) können das zuständige Departement bzw. die Staatskanzlei im Einvernehmen mit dem Personalamt, die Gerichte sowie
+die Anstalten bis zu zehn Tagen bezahlten und darüber hinaus unbezahlten Urlaub pro Jahr gewähren. Bei unbezahltem Urlaub erhält die beurlaubte Person die volle Erwerbsausfallentschädigung.
+3
+Die Mitarbeiterinnen und Mitarbeiter sind verpflichtet, Dauer und
+Art des bevorstehenden Militär-, Zivil- oder Zivilschutzdienstes der
+vorgesetzten Stelle frühzeitig zu melden. Diese ist dafür verantwortlich, dass die Meldekarte für den Erwerbsersatz an die zuständige Abrechnungsstelle weitergeleitet wird.
+
+§ 46
+1
+
 § 47
 Unfallversicherung
 
+24
+
 Das Finanzdepartement schliesst zur Durchführung der obligatorischen Unfallversicherung der Mitarbeiterinnen und Mitarbeiter einen Vertrag mit einem anerkannten Versicherer ab, soweit die Versicherung nicht der Schweizerischen Unfallversicherungsanstalt
 unterliegt.
-2 Es kann Zusatzversicherungen abschliessen oder anbieten.
+2
+Es kann Zusatzversicherungen abschliessen oder anbieten.
 3 Die Mitarbeiterinnen und Mitarbeiter tragen die Hälfte der Prämien
 für die Nichtberufsunfallversicherung gemäss dem jeweils tiefsten
 Ansatz der eingesetzten Versicherer. 12)
-4 Vorbehalten bleiben besondere Regelungen in den Krankenanstalten mit Zustimmung des Regierungsrates.
+4
+Vorbehalten bleiben besondere Regelungen in den Krankenanstalten mit Zustimmung des Regierungsrates.
 1
+
+Schaffhauser Rechtsbuch 1997
+
+180.111
+
+Personalverordnung
 
 6. Abschnitt:
 
 Weiterbildung
 
 § 48
-Förderung der
+Die Vorgesetzten aller Stufen sowie die Mitarbeiterinnen und Mit- Förderung der
 Weiterbildung
-
-24
-
-Die Vorgesetzten aller Stufen sowie die Mitarbeiterinnen und Mitarbeiter sind für die berufliche Weiterbildung verantwortlich.
+arbeiter sind für die berufliche Weiterbildung verantwortlich.
 2 Das Personalamt sowie die Anstalten veröffentlichen regelmässig
 Weiterbildungsangebote.
 3 Liegt die Weiterbildung im Interesse des Arbeitgebers, hat die
@@ -1165,15 +1200,8 @@ Arbeitgebers an der Weiterbildung der Mitarbeiterin oder des Mitarbeiters. Folge
 von Arbeitgeber und Mitarbeiterin oder
 Mitarbeiter;
 - Interessengrad 3: Weiterbildung im vorwiegend oder ausschliesslich privaten Interesse der Mitarbeiterin oder des Mitarbeiters.
-4
-Der Besuch von externen Weiterbildungsveranstaltungen während der Arbeitszeit ist von der dafür zuständigen Vorgesetzten oder dem Vorgesetzten zu bewilligen.
+4 Der Besuch von externen Weiterbildungsveranstaltungen während der Arbeitszeit ist von der dafür zuständigen Vorgesetzten oder dem Vorgesetzten zu bewilligen.
 1
-
-Schaffhauser Rechtsbuch 1997
-
-180.111
-
-Personalverordnung
 
 § 49
 Die Übernahme der Kosten wird nach folgendem Schema be- Kostenübernahme
@@ -1193,6 +1221,12 @@ Interessengrad:
 bis zu
 bis zu
 
+unbezahlter
+Urlaub
+2 Über die Höhe der Kostenbeteiligung entscheidet die Dienststelle
+im Einvernehmen mit dem Personaldienst.
+3 Soweit eine Rückzahlung in Frage kommt und nichts anderes geregelt ist, dürfen Zahlungen erst erfolgen, wenn die DienststellenleiSchaffhauser Rechtsbuch 1997
+
 100 %
 100 %
 
@@ -1201,16 +1235,22 @@ bis zu
 50 %
 100 %
 
-unbezahlter
-Urlaub
-2
-Über die Höhe der Kostenbeteiligung entscheidet die Dienststelle
-im Einvernehmen mit dem Personaldienst.
-3 Soweit eine Rückzahlung in Frage kommt und nichts anderes geregelt ist, dürfen Zahlungen erst erfolgen, wenn die Dienststellenleiterin oder der Dienststellenleiter mit der Mitarbeiterin oder dem Mitarbeiter und im Einvernehmen mit dem Personaldienst eine schriftliche Vereinbarung geschlossen hat. Diese enthält die Einzelheiten
+1/2022
+
+25
+
+180.111
+
+Personalverordnung
+terin oder der Dienststellenleiter mit der Mitarbeiterin oder dem Mitarbeiter und im Einvernehmen mit dem Personaldienst eine schriftliche Vereinbarung geschlossen hat. Diese enthält die Einzelheiten
 der Weiterbildung oder des Urlaubs sowie einer allfälligen Rückzahlung.
 § 50
-Übersteigt der Beitrag des Arbeitgebers an die Kosten der Wei- Rückzahlungsterbildung (Kurs- und Reisekosten, Kosten für Unterkunft und Ver- pflicht
-pflegung) Fr. 4'000.-- oder werden während des Urlaubs Lohn und
+
+Rückzahlungspflicht
+
+26
+
+Übersteigt der Beitrag des Arbeitgebers an die Kosten der Weiterbildung (Kurs- und Reisekosten, Kosten für Unterkunft und Verpflegung) Fr. 4'000.-- oder werden während des Urlaubs Lohn und
 Arbeitgeberbeiträge an Sozialversicherungen einschliesslich Pensionskasse bezahlt, so ist die Mitarbeiterin oder der Mitarbeiter unter den nachfolgenden Voraussetzungen zur Rückzahlung verpflichtet.
 2
 Die Rückzahlungspflicht entsteht, wenn die Mitarbeiterin oder der
@@ -1222,47 +1262,38 @@ Staatsdienst verlässt, nachdem eine im überwiegenden Interesse
 des Arbeitgebers liegende Weiterbildung mit formellem Abschluss
 nicht bestanden wurde. Vorbehalten bleibt Abs. 3.
 3 Der Arbeitgeber kann die bereits geleisteten und noch entstehenden Kosten zurückfordern, wenn die Mitarbeiterin oder der Mitarbeiter ohne stichhaltige Gründe die Weiterbildung abbricht oder
-1
-
-Schaffhauser Rechtsbuch 1997
-
-1/2021
-
-25
-
-180.111
-
-Personalverordnung
-
 nicht zu Prüfungen antritt oder wenn eine Weiterbildung mit einem
 formellen Abschluss nicht bestanden wird, weil die zumutbaren Anstrengungen nicht unternommen wurden.
 4 Die Zweijahresfrist gemäss Abs. 2 kann ausnahmsweise verlängert werden. Die Fristverlängerung muss in der schriftlichen Vereinbarung enthalten sein.
 5 Vorbehalten bleiben besondere Regelungen des Regierungsrates
 sowie der Krankenanstalten mit Zustimmung der Departementsvorsteherin oder des Departementsvorstehers.
+1
+
+Schaffhauser Rechtsbuch 1997
+
+180.111
+
+Personalverordnung
 
 7. Abschnitt:
 
 Schlussbestimmungen
 
 § 51
-Übergangsbestimmung
-
-Diese Verordnung und die weiteren Ausführungsbestimmungen
-zum Personalgesetz vom 3. Mai 2004 finden Anwendung auf die im
+1 Diese Verordnung und die weiteren Ausführungsbestimmungen
+Übergangszum Personalgesetz vom 3. Mai 2004 finden Anwendung auf die im bestimmung
 Zeitpunkt des In-Kraft-Tretens bestehenden Arbeitsverhältnisse,
 soweit sie nicht bereits nach altem Recht gekündigt worden sind
 oder etwas anderes geregelt ist.
-1
 
 § 52
 In-Kraft-Treten
-
 Diese Verordnung tritt am 1. Januar 2005 in Kraft.
 Alle mit ihr in Widerspruch stehenden Bestimmungen sind aufgehoben.
-3 Sie ersetzt insbesondere die gleichlautende Verordnung vom 24.
+3
+Sie ersetzt insbesondere die gleichlautende Verordnung vom 24.
 Februar 1987. ... 4)
-4
-Vom neuen Recht redaktionell abweichende personalrechtliche
+4 Vom neuen Recht redaktionell abweichende personalrechtliche
 Bestimmungen und Bezeichnungen in weiteren Erlassen sind bis
 zu einer allfälligen Anpassung im Sinne des neuen Rechtes auszulegen.
 5 Diese Verordnung ist im Amtsblatt zu veröffentlichen 1) und in die
@@ -1278,15 +1309,6 @@ am 1. November 2005 (Amtsblatt 2005, S. 1259).
 1. November 2005 (Amtsblatt 2005, S. 1259).
 4) Aufgehoben durch RRB vom 27. September 2005, in Kraft getreten
 am 1. November 2005 (Amtsblatt 2005, S. 1259).
-
-26
-
-Schaffhauser Rechtsbuch 1997
-
-Personalverordnung
-
-180.111
-
 5) Fassung gemäss RRB vom 28. November 2006, in Kraft getreten am
 1. Januar 2007 (Amtsblatt 2006, S. 1641).
 6) Fassung gemäss RRB vom 5. Dezember 2006, in Kraft getreten am
@@ -1297,6 +1319,16 @@ Personalverordnung
 1. Januar 2011 (Amtsblatt 2010, S. 1755).
 9) Eingefügt durch RRB vom 31. August 2010, in Kraft getreten am
 1. Januar 2011 (Amtsblatt 2010, S. 1755).
+
+Schaffhauser Rechtsbuch 1997
+
+1/2022
+
+27
+
+180.111
+
+Personalverordnung
 10) Eingefügt durch RRB vom 31. August 2010, in Kraft getreten am
 1. Januar 2011 (Amtsblatt 2010, S. 1755). Für Urlaube gemäss §
 39a werden die bisherigen Dienstjahre angerechnet. Ein Bezug im
@@ -1317,9 +1349,11 @@ ersten Jahr nach Inkrafttreten kann nicht garantiert werden.
 1. Januar 2021 (Amtsblatt 2020, S. 2167).
 18) Eingefügt durch RRB vom 8. Dezember 2020, in Kraft getreten am
 1. Januar 2021 (Amtsblatt 2020, S. 2167).
+19) Fassung gemäss RRB vom 22. Juni 2021, in Kraft getreten am
+1. Juli 2021 (Amtsblatt 2021, S. 1214).
+20) Eingefügt durch RRB vom 22. Juni 2021, in Kraft getreten am 1. Juli
+2021 (Amtsblatt 2021, S. 1214).
+
+28
 
 Schaffhauser Rechtsbuch 1997
-
-1/2021
-
-27
