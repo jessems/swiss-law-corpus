@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "772.530"
 title: "Gebührentarif der IWB Industrielle Werke Basel betreffend Gas"
 lang: "de"
-version: "2018-10-01"
-source: "https://www.lexfind.ch/tolv/186233/de"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/207340/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3635"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Gebührentarif der IWB Industrielle Werke Basel betreffend Gas
 
 1)
 
-Vom 6. September 2010 (Stand 1. Oktober 2018)
+Vom 6. September 2010 (Stand 1. Juli 2021)
 Der Verwaltungsrat der IWB Industrielle Werke Basel,
 gestützt auf § 10 Abs. 2 lit. h und § 23 Abs. 1 lit. b des Gesetzes über die Industriellen Werke Basel
 (IWB-Gesetz) vom 11. Februar 2009 2),
@@ -31,15 +31,19 @@ nicht aber für die Raumheizung einsetzen, gilt ein Kleinbezugstarif nach Massga
 2
 Der Energiepreis besteht aus einem Einheitspreis pro bezogene Kilowattstunde und einem festen
 Grundpreis pro Zähler. Es gilt:
-a) 3) Einheitspreis = 21,60 Rp./kWh, zuzüglich der jeweils geltenden CO 2-Abgabe gemäss Bundesgesetz über die Reduktion der CO2-Emissionen (CO2-Gesetz) vom 23. Dezember 2011.
-4)
-b) Grundpreis = CHF 45/Jahr.
+a) 3)
+Einheitspreis = 18,60 Rp./kWh, zuzüglich der jeweils geltenden CO 2-Abgabe gemäss
+Bundesgesetz über die Reduktion der CO 2-Emissionen (CO2-Gesetz) vom 23. Dezember
+2011;
+b) 4)
+Grundpreis = 60 Fr./Jahr.
 1
 
 Der Einheitspreis reduziert sich um 0,4 Rp./kWh, falls vom Wahlrecht gemäss § 2 bis Abs. 1 lit. b) Gebrauch gemacht wird. 5)
 a)
 …
-b) …
+b)
+…
 3
 
 § 2
@@ -52,13 +56,19 @@ der folgenden Absätze 2 und 3. Vorbehalten bleibt die Verrechnung nach § 3.
 2
 Der Energiepreis ist abhängig von der Jahresarbeit in Kilowattstunden. Er besteht aus einem Einheitspreis pro bezogene Kilowattstunde und einem Grundpreis, der sich nach der Netzbelastung der
 angeschlossenen Apparate richtet. Es gilt: 6)
-a) 7) Einheitspreis 0 bis < 99'999 kWh/Jahr = 6,85 Rp./kWh, zuzüglich der jeweils geltenden CO 2Abgabe gemäss Bundesgesetz über die Reduktion der CO 2-Emissionen vom 23. Dezember
-2011.
-b) 8) Grundpreis 0 bis < 99'999 kWh/Jahr = CHF 11,50/kW/Jahr, im Minimum CHF 180/Jahr.
-c) 9) Einheitspreis 100'000 bis 499'999 kWh/Jahr = 6,70 Rp./kWh, zuzüglich der jeweils geltenden
-CO2-Abgabe gemäss Bundesgesetz über die Reduktion der CO 2-Emissionen vom 23. Dezember 2011.
-d) 10) Grundpreis 100'000 bis 499'999 kWh /Jahr = CHF 13,50/kW/Jahr, im Minimum CHF 675/
-Jahr.
+a) 7)
+Einheitspreis 0 bis < 99'999 kWh/Jahr = 6,65 Rp./kWh, zuzüglich der jeweils geltenden
+CO2-Abgabe gemäss Bundesgesetz über die Reduktion der CO2-Emissionen vom 23. Dezember 2011;
+8)
+b)
+Grundpreis 0 bis < 99'999 kWh/Jahr = 11,50 Fr./kW/Jahr, im Minimum 180 Fr./Jahr;
+c) 9)
+Einheitspreis 100'000 bis 499'999 kWh/Jahr = 6,30 Rp./kWh, zuzüglich der jeweils geltenden CO2-Abgabe gemäss Bundesgesetz über die Reduktion der CO 2-Emissionen vom
+23. Dezember 2011;
+10)
+d)
+Grundpreis 100'000 bis 499'999 kWh /Jahr = 15,50 Fr./kW/Jahr, im Minimum 900 Fr./
+Jahr;
 1
 
 1)
@@ -74,30 +84,34 @@ Jahr.
 
 Vom Regierungsrat genehmigt am 26. 10. 2010.
 SG 772.300.
-Fassung vom 20. Juni 2018, in Kraft seit 1. Oktober 2018 (KB 01.09.2018. Übergangsbestimmung siehe Anhang 2)
-Fassung vom 20. Juni 2018, in Kraft seit 1. Oktober 2018 (KB 01.09.2018. Übergangsbestimmung siehe Anhang 2)
+Fassung vom 11. Februar 2021, in Kraft seit 1. Juli 2021 (KB 23.06.2021)
+Fassung vom 11. Februar 2021, in Kraft seit 1. Juli 2021 (KB 23.06.2021)
 Fassung vom 24. Juni 2016, wirksam seit 1. Oktober 2016 (KB 10.09.2016)
 Fassung vom 20. Juni 2018, in Kraft seit 1. Oktober 2018 (KB 01.09.2018. Übergangsbestimmung siehe Anhang 2)
-Fassung vom 20. Juni 2018, in Kraft seit 1. Oktober 2018 (KB 01.09.2018. Übergangsbestimmung siehe Anhang 2)
-Fassung vom 20. Juni 2018, in Kraft seit 1. Oktober 2018 (KB 01.09.2018. Übergangsbestimmung siehe Anhang 2)
-Eingefügt am 20. Juni 2018, in Kraft seit 1. Oktober 2018 (KB 01.09.2018. Übergangsbestimmung siehe Anhang 2)
-Eingefügt am 20. Juni 2018, in Kraft seit 1. Oktober 2018 (KB 01.09.2018. Übergangsbestimmung siehe Anhang 2)
+Fassung vom 11. Februar 2021, in Kraft seit 1. Juli 2021 (KB 23.06.2021)
+Fassung vom 11. Februar 2021, in Kraft seit 1. Juli 2021 (KB 23.06.2021)
+Fassung vom 11. Februar 2021, in Kraft seit 1. Juli 2021 (KB 23.06.2021)
+Fassung vom 11. Februar 2021, in Kraft seit 1. Juli 2021 (KB 23.06.2021)
 
 1
 
 Gas: Gebührentarif
 
+e) 11)
+
+f) 12)
+
 772.530
 
-e) 11) Einheitspreis ab 500'000 kWh/Jahr = 6,50 Rp./kWh, zuzüglich der jeweils geltenden CO 2Abgabe gemäss Bundesgesetz über die Reduktion der CO 2-Emissionen vom 23. Dezember
-2011.
-12)
-f)
-Grundpreis ab 500'000 kWh/Jahr = CHF 16,00/kW/Jahr, im Minimum CHF 1'596/Jahr.
+Einheitspreis ab 500'000 kWh/Jahr = 6,00 Rp./kWh, zuzüglich der jeweils geltenden
+CO2-Abgabe gemäss Bundesgesetz über die Reduktion der CO2-Emissionen vom 23. Dezember 2011;
+Grundpreis ab 500'000 kWh/Jahr = 17,50 Fr./kW/Jahr, im Minimum 2'160 Fr./Jahr.
+
 Der Einheitspreis reduziert sich um 0,4 Rp./kWh, falls vom Wahlrecht gemäss § 2 bis Abs. 1 lit. b) Gebrauch gemacht wird. 13)
 a)
 …
-b) …
+b)
+…
 3
 
 § 2bis 14)
@@ -105,13 +119,17 @@ b) …
 Lieferung, Wahlrecht und Abrechnung
 
 Für die Lieferung und Abrechnung von Erdgas an Kundinnen und Kunden mit Kleinbezugstarif gemäss § 1 oder allgemeinem Gastarif gemäss § 2 gilt:
-a) 15) Die IWB liefert ab 1. Oktober 2016 standardmässig Erdgas mit einem Biogasanteil von 5%.
-b) 16) Die Benützerinnen und Benützer haben das Recht, die Lieferung von Erdgas ohne Biogasanteil zu beantragen (Wahlrecht). Ein entsprechender Antrag kann jederzeit mit einer Frist von
-4 Wochen für die folgende Abrechnungsperiode gestellt werden. Der Antrag hat schriftlich
-zu erfolgen.
+a) 15)
+Die IWB liefert ab 1. Oktober 2016 standardmässig Erdgas mit einem Biogasanteil von
+5%.
+b) 16)
+Die Benützerinnen und Benützer haben das Recht, die Lieferung von Erdgas ohne Biogasanteil zu beantragen (Wahlrecht). Ein entsprechender Antrag kann jederzeit mit einer
+Frist von 4 Wochen für die folgende Abrechnungsperiode gestellt werden. Der Antrag hat
+schriftlich zu erfolgen.
 c)
 Die Abrechnung erfolgt in der Regel jährlich.
-d) Zusätzlich sind Akontozahlungen zu leisten.
+d)
+Zusätzlich sind Akontozahlungen zu leisten.
 1
 
 § 3
@@ -157,8 +175,8 @@ Es wird zusätzlich eine Konzessionsgebühr gemäss § 30 Abs. 3 IWB-Gesetz erho
 19)
 20)
 
-Eingefügt am 20. Juni 2018, in Kraft seit 1. Oktober 2018 (KB 01.09.2018. Übergangsbestimmung siehe Anhang 2)
-Eingefügt am 20. Juni 2018, in Kraft seit 1. Oktober 2018 (KB 01.09.2018. Übergangsbestimmung siehe Anhang 2)
+Fassung vom 11. Februar 2021, in Kraft seit 1. Juli 2021 (KB 23.06.2021)
+Fassung vom 11. Februar 2021, in Kraft seit 1. Juli 2021 (KB 23.06.2021)
 § 2 Abs. 3: Ziff. IV des VR-Beschlusses der IWB vom 24. 6. 2016 enthält folgende Übergangsbestimmung: Dieser Tarif sowie die Bestimmungen gemäss § 1 Abs. 3 und § 2 Abs. 3 sind beginnend mit der Abrechnungsperiode, die auf den Rechnungsmonat September 2016 folgt, anzu wenden.
 § 2bis eingefügt durch VR-Beschluss der IWB vom 1. 3. 2015 (wirksam seit 1. 4. 2015, publiziert am 9. 4. 2015). Ziff. II dieses Beschlusses ent hält folgende Übergangsbestimmung: Dieser Tarif ist beginnend mit der Abrechnungsperiode, die auf den Rechnungsmonat März 2015 folgt, an zuwenden. Die Bestimmungen gemäss § 1 Abs. 3 und § 2 Abs. 3 gelten ab Beginn der Abrechnungsperiode, die auf den Rechnungsmonat April
 2015 folgt.
@@ -177,50 +195,65 @@ Gas: Gebührentarif
 
 772.530
 
+Die Tarifzuteilung erfolgt einmal jährlich jeweils zum 1. Oktober eines Jahres aufgrund der Werte im
+vorangegangenen Bezugsjahr. Das Bezugsjahr umfasst den Zeitraum vom 1. Oktober eines Jahres bis
+zum 30. September des Folgejahres. 21)
+8
+Bei fehlenden Messwerten oder bei Unterjährigkeit wird für die Berechnung des massgeblichen
+Jahresverbrauchs der effektiv an der Verbrauchsstätte abgelesene Gasverbrauch auf 12 Monate hochgerechnet. 22)
+9
+Neue Verbrauchsstätten werden für das jeweils laufende Jahr vorläufig anhand der installierten Leis tung einem Tarif zugewiesen. Die definitive Tarifzuteilung für das neue Bezugsjahr erfolgt im darauffolgenden Oktober. 23)
+10
+Wechselt die Verbrauchsstätte die Vertragspartnerin bzw. den Vertragspartner, so übernimmt die
+neue Vertragspartnerin bzw. der neue Vertragspartner den Tarif der Vorgängerin bzw. des Vorgängers
+bis zur nächsten Jahresverbrauchsanalyse und der entsprechenden Tarifzuteilung. Bei Verbrauchsstätten mit einer stark von der Norm abweichenden Bezugscharakteristik und fehlender Übereinstimmung
+mit der Tarifzuteilung kann eine Zuteilung in den richtigen Tarif unabhängig der Jahresverbrauchsanalyse erfolgen. 24)
+7
+
 Übergangs- und Schlussbestimmungen
 Dieser Tarif ist beginnend mit der Abrechnungsperiode, die auf den Rechnungsmonat September 2010
 folgt, anzuwenden.
-Der Gebührentarif ist zu publizieren. Er wird per 1. Oktober 2010 wirksam. 21)
+Der Gebührentarif ist zu publizieren. Er wird per 1. Oktober 2010 wirksam. 25)
 
 21)
+22)
+23)
+24)
+25)
 
+Eingefügt am 11. Februar 2021, in Kraft seit 1. Juli 2021 (KB 23.06.2021)
+Eingefügt am 11. Februar 2021, in Kraft seit 1. Juli 2021 (KB 23.06.2021)
+Eingefügt am 11. Februar 2021, in Kraft seit 1. Juli 2021 (KB 23.06.2021)
+Eingefügt am 11. Februar 2021, in Kraft seit 1. Juli 2021 (KB 23.06.2021)
 Publiziert am 30. 10. 2010.
 
 3
 
+Anhang 1 772.530
+
 Gas: Gebührentarif
 
-772.530
-
-Anhang 1
-
-Anhang 11)
-Gebührentarif der IWB Industrielle Werke Basel betreffend
-Gas
+Anhang 1 1)
+Gebührentarif der IWB Industrielle Werke Basel betreffend Gas
 Es gelten folgende Netzentgelte:
-
 1. Netzentgelte für Kundinnen und Kunden ohne Leistungsmessung:
-Zone
-1
-
 Jahresarbeit
 von [kWh]
 
 bis [kWh]
 
 Grundpreis
-CHF/a
+Fr./a
 
-Arbeitspreis
-Rp./KWh
+1
 
 0
 
 4’999
 
-45
+60
 
-4,29
+4,92
 
 2
 
@@ -230,7 +263,7 @@ Rp./KWh
 
 180
 
-1,59
+2,52
 
 3
 
@@ -238,9 +271,9 @@ Rp./KWh
 
 499‘999
 
-675
+900
 
-1,09
+1,80
 
 4
 
@@ -248,21 +281,22 @@ Rp./KWh
 
 ∞
 
-1’596
+2’160
 
-0,91
+1,55
 
-2. Netzentgelte für Kundinnen und Kunden mit Leistungsmessung:
 Zone
 
+Arbeitspreis Rp./KWh
+
+2. Netzentgelte für Kundinnen und Kunden mit Leistungsmessung:
 Leistung
-von [kWh]
+von [kW]
 
-bis [kWh]
+bis [kW]
 
-Zonenpreis Vorzonenentgelt
-CHF/kW
-CHF/a
+Zonenpreis
+Fr./kW
 
 1
 
@@ -270,7 +304,7 @@ CHF/a
 
 550
 
-16,00
+25,00
 
 0
 
@@ -280,9 +314,9 @@ CHF/a
 
 1’500
 
-12,70
+18,70
 
-8’800
+13’750
 
 3
 
@@ -290,9 +324,9 @@ CHF/a
 
 5’000
 
-9,40
+12,70
 
-20’865
+31’750
 
 4
 
@@ -300,9 +334,9 @@ CHF/a
 
 25’000
 
-6,20
+8,30
 
-53’765
+75’965
 
 5
 
@@ -310,111 +344,107 @@ CHF/a
 
 200’000
 
-4,90
+7,00
 
-177’765
+241’965
+
+Vorzonenentgelt
+Fr./a
+
+Zone
 
 Jahresarbeit
+
+Vorzonenentgelt
+Fr./a
+
 von [kWh]
 
 bis [kWh]
 
-1
+Zonenpreis
+Rp./kWh
 
 1
 
-1'000’000
+1
 
-0,42
+1’000’000
+
+0,71
 
 0
 
 2
 
-1'000’001
+1’000’001
 
-3'000’000
+3’000’000
 
-0,34
+0,53
 
-4’200
+7’100
 
 3
 
-3'000’001
+3’000’001
 
-10'000’000
+10’000’000
 
-0,27
+0,35
 
-11’000
+17’700
 
 4
 
-10'000’001
+10’000’001
 
-50'000’000
+50’000’000
 
-0,19
+0,22
 
-29’900
+42’200
 
 5
 
-50'000’001 500'000’000
+50’000’001
 
-0,14
+500’000’000
 
-105’900
+0,18
+
+130’200
 
 Zone
 
-1)
+1) Anhang in der Fassung des VR-Beschlusses der IWB vom 11. 2. 2021 (in Kraft seit 1. 7. 2021).
 
-Zonenpreis Vorzonenentgelt
-Rp./kWh
-CHF/a
-
-Anhang in der Fassung des VR-Beschlusses der IWB vom 20. 6. 2018 (in Kraft
-seit 1. 10. 2018, publiziert am 1. 9. 2018).
 1
 
 Gas: Gebührentarif
 
-Anhang 2
-
-772.530
+Anhang 2 772.530
 
 Anhang 2
-Übergangsbestimmung aus Abschnitt II des VR-Beschlusses vom
-31. 8. 2012 (wirksam seit 1. 10. 2012) betreffend § 2 Abs. 2 lit. a und b,
-§ 4 Abs. 5, Anhang:
-Dieser Tarif ist beginnend mit der Abrechnungsperiode, die auf den Rechnungsmonat September 2012 folgt, anzuwenden.
+Übergangsbestimmung aus Abschnitt II des VR-Beschlusses vom 31. 8. 2012 (wirksam seit 1. 10. 2012)
+betreffend § 2 Abs. 2 lit. a und b, § 4 Abs. 5, Anhang:
+Dieser Tarif ist beginnend mit der Abrechnungsperiode, die auf den Rechnungsmonat September 2012
+folgt, anzuwenden.
+Übergangsbestimmung aus Abschnitt II des VR-Beschlusses vom 5. 12. 2014 (wirksam seit 1. 1. 2015)
+betreffend § 1 Abs. 2 lit. a und b, § 2 Abs. 2 lit. a und b, § 4 Abs. 4:
+Dieser Tarif ist beginnend mit der Abrechnungsperiode, die auf den Rechnungsmonat Dezember 2014
+folgt, anzuwenden.
+Übergangsbestimmung aus Abschnitt II des VR-Beschlusses vom 1. 3. 2015 (wirksam seit 1. 4. 2015)
+betreffend § 1 Abs. 2 lit. a sowie Abs. 3 lit. a und b, § 2 Abs. 2 lit. a und Abs. 3, § 2bis:
+Dieser Tarif ist beginnend mit der Abrechnungsperiode, die auf den Rechnungsmonat März 2015 folgt,
+anzuwenden. Die Bestimmungen gemäss § 1 Abs. 3 und § 2 Abs. 3 gelten ab Beginn der Abrechnungsperiode, die auf den Rechnungsmonat April 2015 folgt.
+Übergangsbestimmung aus Abschnitt IV des VR-Beschlusses vom 24. 6. 2016 (wirksam seit
+1. 10. 2016) betreffend § 1 Abs. 2 lit. a sowie Abs. 3, § 2 Abs. 2 lit. a und Abs. 3, § 2bis Abs. 1 lit. a
+und b:
+Dieser Tarif sowie die Bestimmungen gemäss § 1 Abs. 3 und § 2 Abs. 3 sind beginnend mit der Abrechnungsperiode, die auf den Rechnungsmonat September 2016 folgt, anzuwenden.
 
-Übergangsbestimmung aus Abschnitt II des VR-Beschlusses vom
-5. 12. 2014 (wirksam seit 1. 1. 2015) betreffend § 1 Abs. 2 lit. a und b,
-§ 2 Abs. 2 lit. a und b, § 4 Abs. 4:
-Dieser Tarif ist beginnend mit der Abrechnungsperiode, die auf den Rechnungsmonat Dezember 2014 folgt, anzuwenden.
-
-Übergangsbestimmung aus Abschnitt II des VR-Beschlusses vom
-1. 3. 2015 (wirksam seit 1. 4. 2015) betreffend § 1 Abs. 2 lit. a sowie
-Abs. 3 lit. a und b, § 2 Abs. 2 lit. a und Abs. 3, § 2bis:
-Dieser Tarif ist beginnend mit der Abrechnungsperiode, die auf den Rechnungsmonat März 2015 folgt, anzuwenden. Die Bestimmungen gemäss
-§ 1 Abs. 3 und § 2 Abs. 3 gelten ab Beginn der Abrechnungsperiode, die
-auf den Rechnungsmonat April 2015 folgt.
-
-Übergangsbestimmung aus Abschnitt IV des VR-Beschlusses vom
-24. 6. 2016 (wirksam seit 1. 10. 2016) betreffend § 1 Abs. 2 lit. a sowie
-Abs. 3, § 2 Abs. 2 lit. a und Abs. 3, § 2bis Abs. 1 lit. a und b:
-Dieser Tarif sowie die Bestimmungen gemäss § 1 Abs. 3 und § 2 Abs. 3
-sind beginnend mit der Abrechnungsperiode, die auf den Rechnungsmonat
-September 2016 folgt, anzuwenden.
-
-Übergangsbestimmung aus Abschnitt IV des VR-Beschlusses vom
-20. 6. 2018 (in Kraft seit 1. 10. 2018) betreffend § 1 Abs. 2 lit. a und b,
-§ 2 Abs. 2 lit. a bis f, § 3 Abs. 1, Anhang 1:
-Dieser Tarif sowie die Bestimmungen gemäss § 1 Abs. 3 und § 2 Abs. 3
-sind beginnend mit der Abrechnungsperiode, die auf den Rechnungsmonat
-September 2018 folgt, anzuwenden.
+Übergangsbestimmung aus Abschnitt IV des VR-Beschlusses vom 20. 6. 2018 (in Kraft seit 1. 10. 2018)
+betreffend § 1 Abs. 2 lit. a und b, § 2 Abs. 2 lit. a bis f, § 3 Abs. 1, Anhang 1:
+Dieser Tarif sowie die Bestimmungen gemäss § 1 Abs. 3 und § 2 Abs. 3 sind beginnend mit der Abrechnungsperiode, die auf den Rechnungsmonat September 2018 folgt, anzuwenden.
 
 1
