@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/797_797_797"
 title: "Bundesgesetz vom 25. Juni 1982 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG)"
 short: "BVG"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/797_797_797/20210101/de/xml/fedlex-data-admin-ch-eli-cc-1983-797_797_797-20210101-de-xml-1.xml"
+version: "2021-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/797_797_797/20210701/de/xml/fedlex-data-admin-ch-eli-cc-1983-797_797_797-20210701-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz <br>über die berufliche Alters-, Hinterlassenen- <br>und Invaliden
 
 (BVG)
 
-vom 25. Juni 1982 (Stand am 1. Januar 2021)
+vom 25. Juni 1982 (Stand am 1. Juli 2021)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -86,7 +86,7 @@ Der zweite Teil dieses Gesetzes enthält Mindestvorschriften.
 
 <sup>2</sup> Beträgt der koordinierte Lohn weniger als 3585 Franken[^17] im Jahr, so muss er auf diesen Betrag aufgerundet werden.[^18]
 
-<sup>3</sup> Sinkt der Jahreslohn vorübergehend wegen Krankheit, Unfall, Arbeitslosigkeit, Mutterschaft, Vaterschaft oder aus ähnlichen Gründen, so behält der bisherige koordinierte Lohn mindestens so lange Gültigkeit, als die Lohnfortzahlungspflicht des Arbeitgebers nach Artikel 324*a* des Obligationenrechts (OR)[^19] bestehen würde oder ein Mutterschaftsurlaub nach Artikel 329*f* OR oder ein Vaterschaftsurlaub nach Artikel 329*g* OR dauert.[^20] Die versicherte Person kann jedoch die Herabsetzung des koordinierten Lohnes verlangen.[^21]
+<sup>3</sup> Sinkt der Jahreslohn vorübergehend wegen Krankheit, Unfall, Arbeitslosigkeit, Mutterschaft, Vaterschaft oder aus ähnlichen Gründen, so behält der bisherige koordinierte Lohn mindestens so lange Gültigkeit, als die Lohnfortzahlungspflicht des Arbeitgebers nach Artikel 324*a* des Obligationenrechts (OR)[^19] bestehen würde oder ein Mutterschaftsurlaub nach Artikel 329*f* OR, ein Vaterschaftsurlaub nach Artikel 329*g* OR oder ein Betreuungsurlaub nach Artikel 329*i* OR dauert.[^20] Die versicherte Person kann jedoch die Herabsetzung des koordinierten Lohnes verlangen.[^21]
 
 ###### Art. 9 Anpassung an die AHV
 
@@ -1919,7 +1919,7 @@ Anhang
 [^17]: Betrag gemäss Art. 5 der V vom 18. April 1984 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge in der Fassung der Änd. vom 14. Okt. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4621).
 [^18]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2003 (1. BVG-Revision), in Kraft seit 1. Jan. 2005 (AS 2004 1677; BBl 2000 2637).
 [^19]: SR 220
-[^20]: Fassung gemäss Anhang Ziff. 2 des BG vom 27. Sept. 2019, in Kraft seit 1. Jan. 2021 (AS 2020 4689; BBl 2019 3405 3851).
+[^20]: Fassung gemäss Ziff. II 2 des BG vom 20. Dez. 2019 über die Verbesserung der Vereinbarkeit von Erwerbstätigkeit und Angehörigenbetreuung, in Kraft seit 1. Juli 2021 (AS 2020 4525; BBl 2019 4103).
 [^21]: Fassung gemäss Anhang Ziff. 2 des BG vom 3. Okt. 2003, in Kraft seit 1. Juli 2005 (AS 2005 1429; BBl 2002 7522, 2003 1112 2923).
 [^22]: Fassung gemäss Art. 117a des Arbeitslosenversicherungsgesetzes vom 26. Juni 1982, in Kraft seit 1. Juli 1997 (AS 1982 2184; BBl 1980 III 489).
 [^23]: Fassung gemäss Ziff. I des BG vom 19. März 2010 (Strukturreform), in Kraft seit 1. Jan. 2012 (AS 2011 3393; BBl 2007 5669).
