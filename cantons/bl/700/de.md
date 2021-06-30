@@ -3,48 +3,67 @@ jurisdiction: "BL"
 number: "700"
 title: "Polizeigesetz"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/15507/de"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/207324/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3636"
 format: "pdf"
 ---
 
-1
-
 700
 
+1
+
 Polizeigesetz (PolG)
-Vom 28. November 1996 (Stand 1. Januar 2018)
+Vom 28. November 1996 (Stand 1. Juli 2021)
 Der Landrat des Kantons Basel-Landschaft beschliesst: 1)
 
 1 Geltungsbereich, Allgemeiner Auftrag und Aufgaben
 § 1
 Geltungsbereich
 1
-Dieses Gesetz regelt:
-a. * die Tätigkeit der Polizei Basel-Landschaft im Bereich der Gefahrenabwehr;
-b. * die Zusammenarbeit der Polizei Basel-Landschaft mit den Organen der
-Gemeinden, anderer Kantone, des Bundes und mit den Behörden des
-Auslands;
-c. * die Zuständigkeiten der Gemeinden in den Bereichen öffentliche Ordnung, Ordnungsbussen im Strassenverkehr sowie Gemeindepolizei;
-d. * die Grundzüge des Dienstrechts, soweit nicht das Personalrecht gilt;
-e. * den Rechtsschutz gegenüber dringlichen Massnahmen der Polizei BaselLandschaft;
-f. * die Videoüberwachung und den Datenabgleich durch die Polizei BaselLandschaft;
-g. * die Vermisstensuche;
-h. * die Auftragserfüllung, die Dienstaufsicht und die Oberaufsicht durch die
-kantonalen Behörden im Bereich des präventiven Bundesstaatsschutzes;
-i. * die polizeilichen Kompetenzen ausserhalb der Polizei Basel-Landschaft;
-j. * die Rechte und Pflichten Privater;
-k. * die Vollzugshilfe durch die Polizei Basel-Landschaft;
-l. * den Schadenersatz, den Kostenersatz, die Gebühren und das Inkasso.
+…*
+1bis
+Die Polizei Basel-Landschaft sorgt für die Aufrechterhaltung der öffentlichen
+Sicherheit und Ordnung im Dienste der Bevölkerung und Behörden. *
 2
-Vorbehalten bleiben die polizeirechtlichen Bestimmungen in anderen Gesetzen.
+Die Aufgaben der Gemeinden richten sich nach Kapitel 2bis. *
+2bis
+Für Private, die Sicherheitsdienstleistungen erbringen, gelten die Bestimmungen des Kapitels 10. *
 3
 Für die Tätigkeit der Polizei Basel-Landschaft im Bereich der Strafverfolgung
 gilt die Schweizerische Strafprozessordnung2) *
+§ 2*
 
-1) In der Volksabstimmung vom 2. März 1997 angenommen.
-2) SR 312.0
+…
+
+§ 3
+Aufgaben der Polizei Basel-Landschaft *
+1
+Die Polizei Basel-Landschaft erfüllt folgende Aufgaben: *
+a. * Sie ergreift Massnahmen, um unmittelbar drohende Gefahren für die öffentliche Sicherheit und Ordnung sowie für Mensch, Tier und Umwelt
+abzuwehren und eingetretene Störungen zu beseitigen;
+*
+b.
+sie trifft Vorkehrungen zur Erkennung, Verhinderung und Bekämpfung
+von Straftaten;
+*
+c.
+sie hilft Menschen, die unmittelbar an Leib und Leben bedroht oder
+anderweitig in Not sind;
+*
+d.
+sie wirkt mit bei der Strafverfolgung nach den Vorschriften der Schweizerischen Strafprozessordnung3);
+e. * sie erhebt Ordnungsbussen gemäss dem Ordnungsbussengesetz 4);
+
+1)
+2)
+3)
+4)
+
+In der Volksabstimmung vom 2. März 1997 angenommen.
+SR 312.0
+SR 312.0
+SR 314.1
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -54,29 +73,8 @@ GS 32.778
 
 700
 
-§ 2
-Allgemeiner Auftrag
-1
-Die Polizei sorgt für die Aufrechterhaltung der öffentlichen Sicherheit und Ordnung.
-2
-Sie steht im Dienste der Bevölkerung und der Behörden.
-§ 3
-Aufgaben der Polizei Basel-Landschaft *
-1
-Die Polizei Basel-Landschaft erfüllt folgende Aufgaben: *
-a. * Sie ergreift Massnahmen, um unmittelbar drohende Gefahren für die öffentliche Sicherheit und Ordnung sowie für Mensch, Tier und Umwelt
-abzuwehren und eingetretene Störungen zu beseitigen;
-b. * sie trifft Vorkehrungen zur Erkennung, Verhinderung und Bekämpfung
-von Straftaten;
-c. * sie hilft Menschen, die unmittelbar an Leib und Leben bedroht oder
-anderweitig in Not sind;
-d. * sie wirkt mit bei der Strafverfolgung nach den Vorschriften der Schweizerischen Strafprozessordnung2);
-*
-e.
-sie erhebt Ordnungsbussen gemäss dem Ordnungsbussengesetz 3) sowie
-dem Betäubungsmittelgesetz4);
-*
-f.
+f. *
+
 sie leistet den Verwaltungs- und Gerichtsbehörden Amts- und Vollzugshilfe, soweit die polizeiliche Mithilfe durch die Rechtsordnung vorgesehen
 oder zu deren Durchsetzung erforderlich ist;
 *
@@ -106,20 +104,8 @@ a.
 das Ordnungsbussenwesen im Strassenverkehr (§§ 7-7d);
 b.
 das Gemeindepolizeiwesen (§§ 7e-7j).
-2) SR 312.0
-3) SR 741.03
-4) SR 812.121
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.778
-
-700
-
-3
-2 Zusammenarbeit mit Gemeinden, Kantonen, Bund und mit dem
-Ausland
-
+2 Zusammenarbeit mit Gemeinden, Kantonen, Bund und mit dem Ausland
 § 4
 Grundsatz
 1
@@ -135,6 +121,15 @@ abgeschlossen und verlängert werden, wenn bei der Polizei Basel-Landschaft
 genügend Ressourcen vorhanden sind.
 3
 Die Gemeinden oder Zweckverbände müssen die vollen Kosten abgelten.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.778
+
+3
+
+700
+
 § 5
 Kantonsüberschreitender Polizeieinsatz
 1
@@ -159,7 +154,22 @@ sein Ersuchen hin Polizeikräfte zur Verfügung stellen, die Kosten.
 6
 Vorbehalten bleiben staatsvertragliche Vereinbarungen zwischen den Kantonen.
 
+2bis Zuständigkeiten der Gemeinden *
+2bis.1 Öffentliche Ordnung *
+§ 6
+Öffentliche Ordnung *
+1
+Die Aufgaben der Gemeinden zur Wahrung der öffentlichen Ordnung richten
+sich nach dem Gemeindegesetz2). *
+2
+Die Gemeinde leitet Meldungen wegen Beeinträchtigung oder Gefährdung
+der öffentlichen Sicherheit an die Polizei Basel-Landschaft weiter. *
+3
+Die Polizei Basel-Landschaft leitet Meldungen wegen Störung der öffentlichen
+Ordnung an die entsprechende Gemeinde weiter. *
+
 1) GS 36.732, SGS 105
+2) GS 24.293, SGS 180
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -169,19 +179,6 @@ GS 32.778
 
 700
 
-2bis Zuständigkeiten der Gemeinden *
-2bis.1 Öffentliche Ordnung *
-§ 6
-Öffentliche Ordnung *
-1
-Die Aufgaben der Gemeinden zur Wahrung der öffentlichen Ordnung richten
-sich nach dem Gemeindegesetz 1). *
-2
-Die Gemeinde leitet Meldungen wegen Beeinträchtigung oder Gefährdung der
-öffentlichen Sicherheit an die Polizei Basel-Landschaft weiter. *
-3
-Die Polizei Basel-Landschaft leitet Meldungen wegen Störung der öffentlichen
-Ordnung an die entsprechende Gemeinde weiter. *
 2bis.2 Ordnungsbussen im Strassenverkehr *
 § 7
 Übertragung *
@@ -209,8 +206,28 @@ verfügen.
 2
 Die Ordnungsbussenkompetenz gemäss § 7 Buchstabe b setzt voraus, dass
 die Gemeinde anerkannte Kontrollgeräte einsetzt und diese sachgerecht bedienen lässt.
-
-1) GS 24.293, SGS 180
+§ 7b *
+Mittel
+1
+Die Gemeinde uniformiert Personen, welche die Ordnungsbussenkompetenz
+vollziehen, wobei der Regierungsrat für den ruhenden Verkehr und für ländliche Verhältnisse Ausnahmen vorsehen kann. *
+2
+Die Uniform muss sich deutlich von derjenigen der Polizei Basel-Landschaft
+unterscheiden.
+3
+Die Gemeinde kann Personen gemäss Absatz 1 zum Selbst- und Drittschutz
+mit folgenden Waffen und Geräten ausstatten:
+a.
+Schlagstöcke (Artikel 4 Absatz 1 Buchstabe d Waffengesetz1));
+b.
+Geräte, die nicht unter das Waffengesetz fallen (Pfefferspray usw.).
+4
+Der Einsatz von Waffen und Geräten ist aus den in § 41 Absatz 1 Buchstaben a und b umschriebenen Gründen zulässig.
+§ 7c *
+Behördenbegriff
+1
+Die Gemeinde wählt den Behördenbegriff frei, jedoch ohne den Wortbestandteil «Polizei».
+1) SR 514.54
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -220,27 +237,6 @@ GS 32.778
 
 700
 
-§ 7b *
-Mittel
-1
-Die Gemeinde uniformiert Personen, welche die Ordnungsbussenkompetenz
-vollziehen, wobei der Regierungsrat für den ruhenden Verkehr und für ländliche Verhältnisse Ausnahmen vorsehen kann (Artikel 4 Absatz 2 des Ordnungsbussengesetzes1)).
-2
-Die Uniform muss sich deutlich von derjenigen der Polizei Basel-Landschaft
-unterscheiden.
-3
-Die Gemeinde kann Personen gemäss Absatz 1 zum Selbst- und Drittschutz
-mit folgenden Waffen und Geräten ausstatten:
-a.
-Schlagstöcke (Artikel 4 Absatz 1 Buchstabe d Waffengesetz2));
-b.
-Geräte, die nicht unter das Waffengesetz fallen (Pfefferspray usw.).
-4
-Der Einsatz von Waffen und Geräten ist aus den in § 41 Absatz 1 Buchstaben a und b umschriebenen Gründen zulässig.
-§ 7c *
-Behördenbegriff
-1
-Die Gemeinde wählt den Behördenbegriff frei, jedoch ohne den Wortbestandteil «Polizei».
 § 7d *
 Kostentragung, Bussenerträge
 1
@@ -267,28 +263,13 @@ eine Gemeindepolizei zu führen.
 Die Gemeindepolizei ist zuständig für:
 a.
 die Wahrung der öffentlichen Ordnung gemäss § 6;
-1) SR 741.03
-2) SR 514.54
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.778
-
-6
-
-700
-
 b.
-c.
-
 das Ordnungsbussenwesen gemäss §§ 7-7e;
-Kontrolle des fahrenden Verkehrs hinsichtlich der Übertretung von
-Strassenverkehrsvorschriften, die im Ordnungsbussenverfahren geahndet werden:
+c. * die Kontrolle des fahrenden Verkehrs hinsichtlich der Widerhandlung gegen Strassenverkehrsvorschriften, die im Ordnungsbussenverfahren geahndet werden:
 1.
 auf Gemeindestrassen mit oder ohne Einsatz technischer Geräte;
-2.
-innerorts auf Kantonsstrassen ohne Einsatz technischer Geräte.
-
+2. * innerorts auf Kantonsstrassen ohne Einsatz technischer Geräte;
+d. * die Ahndung des unbefugten Konsums von Betäubungsmitteln des Wirkungstyps Cannabis im Ordnungsbussenverfahren (Ziff. 8001 der Bussenliste 2 der Ordnungsbussenverordnung 1)).
 § 7g *
 Voraussetzungen
 1
@@ -301,6 +282,16 @@ besitzt;
 b.
 die Voraussetzungen für die Erhebung von Ordnungsbussen erfüllt sind
 (§ 7a).
+1) SR 314.11
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.778
+
+6
+
+700
+
 § 7h *
 Mittel
 1
@@ -316,9 +307,8 @@ Der Waffeneinsatz richtet sich nach § 41 Absatz 1 Buchstaben a und b.
 § 7i *
 Polizeiliche Kompetenzen
 1
-Zur Kontrolle des fahrenden Verkehrs im Ordnungsbussenverfahren sowie
-zur Durchsetzung der öffentlichen Ordnung (§ 7f Absatz 2 Buchstaben a und c)
-kann die Gemeindepolizei folgende polizeilichen Massnahmen ergreifen:
+Zur Durchführung des Ordnungsbussenverfahrens sowie zur Durchsetzung
+der öffentlichen Ordnung (§ 7f Abs. 2) kann die Gemeindepolizei folgende polizeilichen Massnahmen ergreifen: *
 a.
 Anhaltungen (§ 21a);
 b.
@@ -337,6 +327,21 @@ Kostentragung, Bussenerträge
 Die Gemeinde trägt die Kosten der Gemeindepolizei.
 2
 Für die Bussenerträge gilt § 7d Absätze 2 und 3.
+§ 7k *
+Verzeigung, Koordination
+1
+Die Gemeindepolizei verzeigt fehlbare Personen, deren Verkehrsregelverletzungen nicht unter das Ordnungsbussenrecht fallen, bei der Strafverfolgungsbehörde.
+2
+Die Gemeindepolizei und die Polizei Basel-Landschaft koordinieren ihre Einsätze gegenseitig.
+
+2ter Ordnungsbussen, Kompetenzordnung *
+§ 7l *
+Ordnungsbussenkompetenzen des Kantons
+1
+Die Polizei Basel-Landschaft kann alle Übertretungen gemäss der Ordnungsbussenverordnung1) ahnden.
+
+1) SR 314.11
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.778
@@ -344,13 +349,24 @@ GS 32.778
 700
 
 7
-
-§ 7k *
-Verzeigung, Koordination
-1
-Die Gemeindepolizei verzeigt fehlbare Personen, deren Verkehrsregelverletzungen nicht unter das Ordnungsbussenrecht fallen, bei der Strafverfolgungsbehörde.
 2
-Die Gemeindepolizei und die Polizei Basel-Landschaft koordinieren ihre Einsätze gegenseitig.
+
+Folgende Behörden können Übertretungen gemäss der Bussenliste der Ordnungsbussenverordnung1) ahnden:
+Behörde
+Bereich
+2)
+Amt für Migration und Bürgerrecht
+Ausländer- und Integrationsgesetz
+3)
+Amt für Migration und Bürgerrecht
+Asylgesetz
+Amt für Industrie, Gewerbe und Arbeit (KIGA Baselland) Bundesgesetz über unlauteren Wettbe4)
+werb
+
+Bussenziffern
+Bussenliste 2, Kapitel I.
+Bussenliste 2, Kapitel II.
+Bussenliste 2, Kapitel III.
 
 3 Dienstrechtliche Bestimmungen
 § 8*
@@ -363,34 +379,38 @@ Zusammensetzung der Polizei Basel-Landschaft
 Die Polizei Basel-Landschaft besteht aus:
 a.
 Polizisten und Polizistinnen;
-b.
-Polizeiaspiranten und Polizeiaspirantinnen;
+b. * Polizeiaspiranten und Polizeiaspirantinnen (noch nicht erfolgreich absolvierte Prüfung Einsatzfähigkeit, PEF);
+bbis. * Polizeianwärter und Polizeianwärterinnen (bestandene Prüfung Einsatzfähigkeit, PEF, jedoch Berufsprüfung als Polizistin oder Polizist noch nicht
+erfolgreich absolviert);
 c.
 Sicherheitsassistenten und Sicherheitsassistentinnen;
 d.
 weiteren Mitarbeitern und Mitarbeiterinnen.
 2
-Die Polizisten und Polizistinnen sowie die Sicherheitsassistenten und Sicherheitsassistentinnen verfügen über die zur Erfüllung ihrer Aufgaben notwendigen polizeilichen Befugnisse.
+Über polizeiliche Befugnisse verfügen: *
+a. * Polizisten und Polizistinnen;
+b. * Polizeianwärter und Polizeianwärterinnen;
+c. * Sicherheitsassistenten und Sicherheitsassistentinnen.
 3
 Die weiteren Mitarbeiter und Mitarbeiterinnen sind in einem polizeilichen Teilbereich tätig, ohne polizeiliche Befugnisse zu haben. Ausnahmsweise kann der
 Regierungsrat weiteren Mitarbeitern oder Mitarbeiterinnen polizeiliche Befugnisse erteilen.
 4
-Polizeiaspirant ist, wer die Polizeischule absolviert.
+…*
 § 10
-Aufnahme in die Polizeischule
+Aufnahme in die Ausbildung zum Polizisten oder zur Polizistin *
 1
-In die Polizeischule kann aufgenommen werden, wer *
+Zur Ausbildung zum Polizisten oder zur Polizistin kann aufgenommen werden, wer: *
 a. * das Schweizer Bürgerrecht besitzt;
 b. * handlungsfähig ist;
-c. * eine mindestens 3-jährige Berufslehre mit eidgenössischem Fähigkeitsausweis oder eine gleichwertige Ausbildung abgeschlossen hat;
-*
-d.
-über gute mündliche und schriftliche Deutschkenntnisse verfügt sowie
-Kenntnis mindestens einer Fremdsprache aufweist;
-*
-e.
-einen guten Leumund besitzt;
-f. * eine den Anforderungen genügende physische und psychische Leistungsfähigkeit aufweist;
+1)
+2)
+3)
+4)
+
+SR 314.11
+SR 142.20
+SR 142.31
+SR 241
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -400,25 +420,38 @@ GS 32.778
 
 700
 
-g. *
+c. *
 
-im Besitz eines gültigen Führerausweises der Kategorie B (Artikel 3 Verkehrszulassungsverordnung1)) ist;
+eine mindestens 3-jährige Berufslehre mit eidgenössischem Fähigkeitsausweis oder eine gleichwertige Ausbildung abgeschlossen hat;
+d. * über gute mündliche und schriftliche Deutschkenntnisse verfügt sowie
+Kenntnis mindestens einer Fremdsprache aufweist;
+e. * einen guten Leumund besitzt;
+f. * eine den Anforderungen genügende physische und psychische Leistungsfähigkeit aufweist;
+g. * im Besitz eines gültigen Führerausweises der Kategorie B (Artikel 3 Verkehrszulassungsverordnung1)) ist;
 *
 h.
 die Aufnahmeprüfung besteht.
 2
-Ausnahmsweise kann aus wichtigen dienstlichen Gründen auf das Erfordernis
-des Schweizer Bürgerrechts verzichtet werden. *
+Ausnahmsweise kann aus wichtigen dienstlichen Gründen auf das Erfordernis des Schweizer Bürgerrechts verzichtet werden. *
 § 11 *
-Entlassung und Austritt aus der Polizeischule
+
+Entlassung und Austritt während der Ausbildung zum Polizisten oder zur Polizistin *
 1
-Die Sicherheitsdirektion kann Polizeiaspiranten und Polizeiaspirantinnen bei
-Pflichtverletzungen oder bei ungenügenden Leistungen auf das Ende des der
-Kündigung folgenden Monats entlassen. Bei groben Pflichtverletzungen ist die
-sofortige Entlassung möglich.
+Bei Pflichtverletzungen oder bei ungenügenden Leistungen während der Ausbildung zum Polizisten oder zur Polizistin kann die Sicherheitsdirektion eine
+Kündigung auf das Ende des folgenden Monats verfügen. Bei groben Pflichtverletzungen ist die sofortige Entlassung möglich. *
 2
-Polizeiaspiranten und Polizeiaspirantinnen können nach Rücksprache mit der
-Sicherheitsdirektion aus der Polizeischule austreten.
+Mitarbeitende können nach Rücksprache mit der Sicherheitsdirektion aus der
+Ausbildung zum Polizisten oder zur Polizistin austreten. *
+§ 11a *
+
+Rückerstattung von Ausbildungskosten zum Polizisten oder
+zur Polizistin
+1
+Der Regierungsrat kann die Rückerstattung eines Teils der Ausbildungskosten fordern, wenn:
+a.
+Mitarbeitende aus der Ausbildung zum Polizisten oder zur Polizistin austreten oder entlassen werden;
+b.
+Mitarbeitende innert 2 Jahren seit Abschluss der Ausbildung zum Polizisten oder zur Polizistin das Dienstverhältnis beenden.
 § 12 *
 Voraussetzungen für die Aufnahme in den Polizeidienst
 1
@@ -432,31 +465,25 @@ Personen mit besonderen Fachkenntnissen können auch ohne die Absolvierung der B
 …*
 4
 …*
-§ 13
-Rückerstattung von Ausbildungskosten
-1
-Der Regierungsrat kann die Rückerstattung eines Teils der Ausbildungskosten fordern, wenn:
-a.
-der Polizeiaspirant oder die Polizeiaspirantin aus der Polizeischule austritt
-oder entlassen wird;
-b.
-der oder die Polizeiangehörige das Dienstverhältnis bei der Polizei BaselLandschaft innerhalb von 3 Jahren seit Abschluss der Polizeischule beendet.
-§ 14
-Uniform und Bewaffnung
-1
-Der Polizeidienst wird uniformiert und bewaffnet geleistet.
-2
-Der Leiter oder die Leiterin der Polizei Basel-Landschaft bestimmt die Ausnahmen. *
-
 1) SR 741.51
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.778
 
-9
-
 700
+
+9
+§ 13 *
+
+…
+
+§ 14
+Uniform und Bewaffnung
+1
+Der Polizeidienst wird uniformiert und bewaffnet geleistet.
+2
+Der Leiter oder die Leiterin der Polizei Basel-Landschaft bestimmt die Ausnahmen. *
 
 4 Grundsätze des polizeilichen Handelns
 § 15
@@ -466,18 +493,7 @@ Die Polizei Basel-Landschaft erfüllt ihre Aufgaben unter Beachtung der Gesetzm�
 2
 Von mehreren geeigneten Massnahmen hat die Polizei Basel-Landschaft diejenige zu treffen, welche die einzelnen Personen und die Allgemeinheit voraussichtlich am wenigsten beeinträchtigt. *
 2bis
-Die Polizei Basel-Landschaft ist befugt, in der Ausübung hoheitlichen Handelns ohne besondere Warnsignale Widerhandlungen gegen das Strassenverkehrsgesetz1) zu begehen, namentlich: *
-a.
-bei Verfolgungsfahrten;
-b.
-bei Nachfahrmessungen;
-c.
-bei Observationen;
-d.
-aus taktischen Gründen (Anfahrt zu Tatort von Geiselnahmen, Einbrüchen, Raubüberfällen, zur Beweissicherung, zur Deeskalation, zum
-Schutz Dritter usw.);
-e.
-zur Lärmvermeidung bei nächtlichen Einsätzen.
+…*
 3
 Eine Massnahme darf nicht zu einem Nachteil führen, der zum angestrebten
 Erfolg erkennbar in keinem Verhältnis steht.
@@ -490,13 +506,17 @@ einer unmittelbar drohenden, erheblichen Gefährdung der öffentlichen Sicherhei
 § 16a * Besondere Schutzmassnahmen
 1
 Nach dem rechtskräftigen Abschluss oder ausserhalb von Strafverfahren ist
-die Polizei Basel-Landschaft zuständig für Schutzmassnahmen im Sinne Artikel 156 StPO2). Die zu schützenden Personen können insbesondere mit einer
-Legende im Sinne von Artikel 288 Absatz 1 StPO3) und den dafür notwendigen
+die Polizei Basel-Landschaft zuständig für Schutzmassnahmen im Sinne Artikel 156 StPO1). Die zu schützenden Personen können insbesondere mit einer
+Legende im Sinne von Artikel 288 Absatz 1 StPO2) und den dafür notwendigen
 Urkunden ausgestattet werden. *
-
-1) SR 741.01
+§ 17
+Störerprinzip
+1
+Polizeiliches Handeln richtet sich gegen diejenige Person, die unmittelbar die
+öffentliche Sicherheit oder Ordnung stört, gefährdet oder die für das Verhalten
+einer dritten Person verantwortlich ist, welches zu einer Störung oder Gefährdung führt.
+1) SR 312.0
 2) SR 312.0
-3) SR 312.0
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -505,14 +525,8 @@ GS 32.778
 700
 
 10
-
-§ 17
-Störerprinzip
-1
-Polizeiliches Handeln richtet sich gegen diejenige Person, die unmittelbar die
-öffentliche Sicherheit oder Ordnung stört, gefährdet oder die für das Verhalten
-einer dritten Person verantwortlich ist, welches zu einer Störung oder Gefähr dung führt.
 2
+
 Geht eine Störung oder Gefährdung der öffentlichen Sicherheit und Ordnung
 unmittelbar von einem Tier oder einer Sache aus, richtet sich das polizeiliche
 Handeln gegen diejenige Person, die als Eigentümer oder Eigentümerin oder
@@ -532,13 +546,13 @@ Verletzung höherwertiger Pflichten in Anspruch genommen werden können.
 Pflichten ausser Dienst
 1
 Polizisten und Polizistinnen haben auch ausser Dienst einzugreifen, soweit es
-ihnen zumutbar und zum Schutz bedeutender Rechtsgüter wie Leib, Leben und
-Freiheit geboten ist. *
+ihnen zumutbar und zum Schutz bedeutender Rechtsgüter wie Leib, Leben
+und Freiheit geboten ist. *
 § 19
 Information der Bevölkerung
 1
-Die Polizei Basel-Landschaft informiert im Rahmen ihrer Zuständigkeit die Bevölkerung, wenn öffentliche Interessen dies gebieten und nicht überwiegende,
-schützenswerte, private Interessen entgegenstehen. *
+Die Polizei Basel-Landschaft informiert im Rahmen ihrer Zuständigkeit die
+Bevölkerung, wenn öffentliche Interessen dies gebieten und nicht überwiegende, schützenswerte, private Interessen entgegenstehen. *
 
 5 Legitimation, polizeiliche Massnahmen, polizeilicher Zwang und
 Rechtsschutz
@@ -549,6 +563,10 @@ Legitimation
 Die Polizeiuniform gilt in der Regel als Ausweis für polizeiliches Handeln. Auf
 Verlangen legitimieren sich die Polizistinnen und Polizisten zusätzlich mit ihrem
 Polizeiausweis. *
+2
+Polizisten und Polizistinnen in Zivil legitimieren sich vor jeder Amtshandlung
+mit ihrem Polizeiausweis, sofern es die Umstände zulassen. *
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.778
@@ -556,10 +574,6 @@ GS 32.778
 11
 
 700
-
-Polizisten und Polizistinnen in Zivil legitimieren sich vor jeder Amtshandlung
-mit ihrem Polizeiausweis, sofern es die Umstände zulassen. *
-2
 
 5.2 Polizeiliche Massnahmen
 § 21
@@ -575,14 +589,17 @@ die Schweizerische Strafprozessordnung1). *
 …*
 § 21a * Polizeiliche Anhaltung aus weiteren Gründen
 1
-Die Polizei Basel-Landschaft kann zur Abwendung einer Gefahr, zur Durchsetzung der Rechtsordnung oder – unter den Voraussetzungen von § 3 Absatz 2 – zum Schutz privater Rechte eine Person anhalten und, wenn nötig, auf
-den Polizeiposten bringen, um:
+Die Polizei Basel-Landschaft kann zur Abwendung einer Gefahr, zur Durchsetzung der Rechtsordnung oder – unter den Voraussetzungen von § 3 Abs. 2
+– zum Schutz privater Rechte eine Person anhalten, um: *
 a.
 ihre Identität festzustellen;
 b.
 sie kurz zu befragen;
 c.
 abzuklären, ob nach ihr oder nach Gegenständen, die sich in ihrem Gewahrsam befinden, gefahndet wird.
+1bis
+Die angehaltene Person kann zur Durchführung der Abklärungen auf den
+Polizeiposten gebracht werden, falls sich dies als erforderlich erweist, insbesondere wenn die Abklärungen nicht vor Ort durchgeführt werden können. *
 2
 Sie kann die angehaltene Person verpflichten:
 a.
@@ -621,6 +638,8 @@ GS 32.778
 
 700
 
+2
+
 Die Polizei Basel-Landschaft kann solche Massnahmen vornehmen: *
 a.
 wenn die Feststellung der Identität auf andere Weise nicht oder nur unter
@@ -632,18 +651,16 @@ c.
 wenn andere Gesetze erkennungsdienstliche Massnahmen vorsehen.
 3
 Für die Entnahme eines Wangenschleimhautabstrichs und die Erstellung eines DNA-Profils gilt die Schweizerische Strafprozessordnung 1) und das DNAProfil-Gesetz2). *
-2
-
 § 23a * Ausschreibung von Personen und Sachen
 1
-Die Polizei Basel-Landschaft kann Personen und Sachen in Fahndungsregis tern ausschreiben.
+Die Polizei Basel-Landschaft kann Personen und Sachen in Fahndungsregistern ausschreiben.
 2
 Die Ausschreibung darf aus allen im Bundesrecht für das betreffende Fahndungsregister vorgesehenen Möglichkeiten erfolgen.
 § 23b * Ausschreibung in der Öffentlichkeit
 1
 Die Polizei Basel-Landschaft kann die Öffentlichkeit in gedruckter oder elektronischer Form zur Mithilfe bei der Suche nach Personen oder Sachen auffordern und dabei Bild- und Tonmaterial einsetzen, wenn
 a.
-eine Person aus einer Einrichtung entwichen ist, in der sie sich aus straf rechtlichen oder fürsorgerischen Gründen aufzuhalten hat oder
+eine Person aus einer Einrichtung entwichen ist, in der sie sich aus strafrechtlichen oder fürsorgerischen Gründen aufzuhalten hat oder
 b.
 der Aufenthalt einer Person unbekannt ist und dringende Anhaltspunkte
 für eine schwere Gefährdung ihrer Gesundheit oder ihres Lebens bestehen oder
@@ -698,6 +715,10 @@ b.
 Einsätze zur Wiederherstellung oder Aufrechterhaltung der öffentlichen
 Sicherheit und Ordnung, insbesondere durch Polizeikräfte, Feuerwehr
 oder Rettungsdienste, behindern;
+bis *
+b
+gegenüber Beteiligten von Unfällen und Verbrechen Rücksicht auf deren
+Persönlichkeitsrechte zu nehmen haben;
 *
 c.
 die Polizei Basel-Landschaft an der Durchsetzung vollstreckbarer Anordnungen hindern.
@@ -716,10 +737,6 @@ verbunden mit der Androhung der Straffolgen gemäss Artikel 292 des Schweizerisc
 Schwerwiegend ist der Fall namentlich, wenn eine Person:
 a.
 Dritte in ihrer körperlichen Integrität verletzt;
-b.
-gefährliche Gegenstände oder Waffen mit sich führt;
-c.
-an einer gewalttätigen Auseinandersetzung aktiv teilnimmt;
 1) SR 311.0
 
 * Änderungstabellen am Schluss des Erlasses
@@ -730,6 +747,10 @@ GS 32.778
 
 700
 
+b.
+gefährliche Gegenstände oder Waffen mit sich führt;
+c.
+an einer gewalttätigen Auseinandersetzung aktiv teilnimmt;
 d.
 wiederholt weggewiesen werden muss.
 4
@@ -752,7 +773,8 @@ Die Polizei Basel-Landschaft informiert die weggewiesene Person über adäquate 
 
 Polizeiliche Schutzmassnahmen (Wegweisung, Betretungsund Kontaktverbot) bei häuslicher Gewalt und anderen Gefährdungen *
 1
-Gefährdet eine Person jemanden oder droht sie mit einer ernsthaften Gefährdung, kann die Polizei Basel-Landschaft: *
+Gefährdet eine Person jemanden, droht sie mit einer ernsthaften Gefährdung,
+belästigt sie jemanden oder stellt sie jemandem nach, kann die Polizei BaselLandschaft: *
 a.
 sie aus der Wohnung oder dem Haus wegweisen;
 b.
@@ -770,14 +792,7 @@ gemäss Absatz 1 kontrollieren. Zur Kontrolle können auch technische Überwachu
 1
 Die Polizei Basel-Landschaft informiert die Parteien schriftlich über Beratungsangebote und über die Möglichkeit, gerichtliche Schutzmassnahmen zu
 verlangen. *
-2
-Die Polizei Basel-Landschaft übermittelt die Adresse der gefährdeten sowie
-der weggewiesenen Person umgehend von Amtes wegen: *
-a. * inklusive Sachverhaltsinformationen an die Staatsanwaltschaft oder die
-Jugendanwaltschaft und
-*
-b.
-an die zuständigen Beratungsstellen.
+
 2) SR 311.0
 
 * Änderungstabellen am Schluss des Erlasses
@@ -788,15 +803,21 @@ GS 32.778
 
 700
 
+2
+
+Die Polizei Basel-Landschaft übermittelt die Adresse der gefährdeten sowie
+der weggewiesenen Person umgehend von Amtes wegen: *
+a. * inklusive Sachverhaltsinformationen an die Staatsanwaltschaft oder die
+Jugendanwaltschaft und
+b. * an die zuständigen Beratungsstellen.
+2bis
 Die Beratungsstellen informieren die Interventionsstelle gegen häusliche
 Gewalt. *
 3
 Sind Minderjährige oder unter Massnahmen des Erwachsenenschutzes stehende Personen betroffen oder kommen Massnahmen des Kindes- oder Erwachsenenschutzes in Betracht, macht die Polizei Basel-Landschaft unverzüglich Meldung an die zuständige Kindes- und Erwachsenenschutzbehörde. *
-2bis
-
 § 26c * Verlängerung der polizeilichen Schutzmassnahmen *
 1
-Hat die gefährdete Person innert 10 Tagen seit der Anordnung von polizeilichen Schutzmassnahmen gemäss § 26a beim zuständigen Gericht um Anordnung von Schutzmassnahmen gemäss Schweizerischem Zivilgesetzbuch 1) ersucht, verlängern sich die Massnahmen gemäss § 26a automatisch bis zum
+Hat die gefährdete Person innert 10 Tagen seit der Anordnung von polizeilichen Schutzmassnahmen gemäss § 26a beim zuständigen Gericht um Anordnung von Schutzmassnahmen gemäss Schweizerischem Zivilgesetzbuch 2) ersucht, verlängern sich die Massnahmen gemäss § 26a automatisch bis zum
 vollstreckbaren Entscheid des Gerichts, längstens jedoch um 14 Tage. *
 2
 Das Gericht setzt die Parteien und die Polizei Basel-Landschaft unverzüglich
@@ -819,10 +840,8 @@ die sich dem Vollzug einer Freiheitsstrafe oder einer anderen freiheitsentziehen
 c.
 soweit dies zur Sicherstellung des Vollzugs einer durch die zuständige Instanz angeordneten Wegweisung, Ausweisung, Landesverweisung oder
 Auslieferungshaft notwendig ist;
-d. * die in Fällen der häuslichen Gewalt andere Personen ernsthaft gefährden
-oder diesen mit einer ernsthaften Gefährdung drohen. Es kann gleichzeitig eine Massnahme gemäss § 26a verfügt werden. Die Polizei BaselLandschaft übermittelt die Adresse der betroffenen Person an die Behörden gemäss § 26b Absatz 2.
 
-1) SR 210
+2) SR 210
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -832,13 +851,20 @@ GS 32.778
 
 700
 
+d. *
+
+die in Fällen der häuslichen Gewalt andere Personen ernsthaft gefährden
+oder diesen mit einer ernsthaften Gefährdung drohen. Es kann gleichzeitig eine Massnahme gemäss § 26a verfügt werden. Die Polizei BaselLandschaft übermittelt die Adresse der betroffenen Person an die Behörden gemäss § 26b Absatz 2.
+2
 Die festgehaltene Person hat Anspruch auf:
 a.
 unverzügliche und verständliche Unterrichtung über die Gründe ihrer
 Festnahme und über ihre Rechte;
 b.
 Benachrichtigung einer Person ihres Vertrauens in der Schweiz;
-c. * ...
+*
+c.
+...
 3
 ... *
 4
@@ -848,8 +874,6 @@ Entfällt der Grund für den Gewahrsam, spätestens aber nach 24 Stunden,
 muss die Polizei Basel-Landschaft die festgehaltene Person in jedem Fall aus
 dem Polizeigewahrsam entlassen, sofern die Fortdauer des Freiheitsentzuges
 nicht aufgrund eines anderen Gesetzes angeordnet worden ist. *
-2
-
 § 27a * Polizeigewahrsam bei Gewalt an Sportveranstaltungen
 1
 Der Polizeigewahrsam für gewalttätige Personen anlässlich von Sportveranstaltungen richtet sich nach dem Konkordat vom 15. November 2007 1) über
@@ -870,18 +894,9 @@ Gegen den Entscheid des Präsidiums des Zwangsmassnahmengerichts kann
 beim Kantonsgericht, Abteilung Verfassungs- und Verwaltungsrecht, Beschwerde erhoben werden. *
 7
 ... *
-§ 28
 
-Anordnung von Blut-, Urin- und weiteren Untersuchungen bei
-Strassenverkehrskontrollen *
-1
-Die Zuständigkeit für die Anordnung von Blut-, Urin- und weiteren Untersuchungen bei Strassenverkehrskontrollen richtet sich nach der Schweizerischen
-Strafprozessordnung3). *
-2
-…*
 1) GS 36.1298, SGS 702.14
 2) GS 36.1299, SGS 702.14
-3) SR 312.0, Art. 198
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -891,6 +906,15 @@ GS 32.778
 
 700
 
+§ 28
+
+Anordnung von Blut-, Urin- und weiteren Untersuchungen bei
+Strassenverkehrskontrollen *
+1
+Die Zuständigkeit für die Anordnung von Blut-, Urin- und weiteren Untersuchungen bei Strassenverkehrskontrollen richtet sich nach der Schweizerischen
+Strafprozessordnung3). *
+2
+…*
 § 29
 Durchsuchung von Personen
 1
@@ -910,13 +934,13 @@ Die Durchsuchung ist von einer Person gleichen Geschlechts oder von einem
 Arzt oder einer Ärztin vorzunehmen, es sei denn, diese Massnahme ertrage
 keinen Aufschub.
 3
-Die Entkleidung der betroffenen Person ist nur soweit zulässig, als dies für die
-Durchsuchung unbedingt erforderlich ist. Sie ist von einer Person gleichen Geschlechts oder von einem Arzt oder einer Ärztin vorzunehmen. Menschenwürde und Schamgefühl sind zu achten.
+Die Entkleidung der betroffenen Person ist nur soweit zulässig, als dies für
+die Durchsuchung unbedingt erforderlich ist. Sie ist von einer Person gleichen
+Geschlechts oder von einem Arzt oder einer Ärztin vorzunehmen. Menschenwürde und Schamgefühl sind zu achten.
 § 30
 Durchsuchung von beweglichen Sachen
 1
-Die Polizei Basel-Landschaft kann Fahrzeuge und andere bewegliche Sachen
-durchsuchen, wenn: *
+Die Polizei Basel-Landschaft kann Fahrzeuge und andere bewegliche Sachen durchsuchen, wenn: *
 a. * sie sich im Gewahrsam einer Person befinden, die gemäss § 29 durchsucht werden darf;
 b.
 der dringende Verdacht besteht, dass sich in ihnen eine Person befindet,
@@ -926,15 +950,8 @@ c.
 der dringende Verdacht besteht, dass sich in ihnen ein Gegenstand befindet, der sichergestellt werden darf.
 2
 Die Durchsuchung wird soweit möglich in Anwesenheit jener Person durchgeführt, welche die Sachherrschaft ausübt. Ist sie abwesend, so muss ein Vertreter oder eine Vertreterin oder ein Zeuge oder eine Zeugin beigezogen werden.
-§ 31
 
-Betreten und Durchsuchen von nicht-öffentlichen Grundstücken und Räumen
-1
-Die Polizei Basel-Landschaft darf nicht-öffentliche Grundstücke und Räume
-ohne Einwilligung der berechtigten Person betreten und durchsuchen, soweit
-es zur Abwehr einer unmittelbar drohenden Gefahr erforderlich ist. *
-2
-§ 30 Absatz 2 gilt sinngemäss.
+3) SR 312.0, Art. 198
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -944,6 +961,15 @@ GS 32.778
 
 700
 
+§ 31
+
+Betreten und Durchsuchen von nicht-öffentlichen Grundstücken und Räumen
+1
+Die Polizei Basel-Landschaft darf nicht-öffentliche Grundstücke und Räume
+ohne Einwilligung der berechtigten Person betreten und durchsuchen, soweit
+es zur Abwehr einer unmittelbar drohenden Gefahr erforderlich ist. *
+2
+§ 30 Absatz 2 gilt sinngemäss.
 § 32
 Voraussetzungen der Sicherstellung von Sachen
 1
@@ -991,12 +1017,6 @@ Sache an die berechtigte Person herauszugeben.
 Erheben mehrere Personen Anspruch auf die herauszugebende Sache oder
 ist die Berechtigung sonst zweifelhaft, gewährt die Polizei Basel-Landschaft
 den Ansprecherinnen und Ansprechern eine Frist zur Erwirkung eines richterlichen Entscheids auf Herausgabe. *
-3
-Nach unbenutztem Ablauf der Frist wird die Verwahrung aufgehoben und die
-Sache jener Person zurückgegeben, bei der sie sichergestellt worden ist.
-4
-Sind die Sachen verwertet worden, so ist der Erlös herauszugeben.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.778
@@ -1005,6 +1025,12 @@ GS 32.778
 
 700
 
+3
+
+Nach unbenutztem Ablauf der Frist wird die Verwahrung aufgehoben und die
+Sache jener Person zurückgegeben, bei der sie sichergestellt worden ist.
+4
+Sind die Sachen verwertet worden, so ist der Erlös herauszugeben.
 § 35
 
 Kosten der Sicherstellung, Verwahrung, Verwertung und Entsorgung
@@ -1021,7 +1047,7 @@ Präventive Observation; Begriff, Anordnung, Genehmigung
 und Voraussetzungen *
 1
 Als präventive Observation gilt das planmässig angelegte Beobachten von
-Personen oder Personenkreisen zu präventiven Zwecken oder zur Gefahrenabwehr, wobei Bild- und Tonaufnahmen gemacht werden können. *
+Personen oder Personenkreisen zur Verhinderung von Straftaten oder zur Gefahrenabwehr, wobei Bild- und Tonaufnahmen gemacht werden können. *
 2
 Betrifft die präventive Observation nicht-öffentliche Vorgänge, gelten die Bestimmungen der Strafprozessordnung über den Einsatz technischer Überwachungsgeräte sinngemäss. *
 3
@@ -1045,12 +1071,6 @@ die Schwere der Straftat, der vorzubeugen ist, diese Massnahme rechtfertigt und
 b.
 andere Massnahmen erfolglos geblieben sind oder weniger eingreifende
 Massnahmen wahrscheinlich nicht ausreichen.
-§ 37
-Aktenmässige Erfassung, Mitteilungspflicht, Beschwerde *
-1
-Die wesentlichen Aspekte der präventiven Observation, insbesondere deren
-Dauer, der observierte Personenkreis und die dabei gemachten Feststellungen
-werden aktenmässig erfasst. *
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1060,14 +1080,28 @@ GS 32.778
 
 700
 
-Die betroffenen Personen sind über die Massnahme der präventiven Observation zu unterrichten, sobald dies ohne Gefährdung des Zwecks der Mass nahme geschehen kann. *
+§ 37
+Aktenmässige Erfassung, Mitteilungspflicht, Beschwerde *
+1
+Die wesentlichen Aspekte der präventiven Observation, insbesondere deren
+Dauer, der observierte Personenkreis und die dabei gemachten Feststellungen
+werden aktenmässig erfasst. *
+2
+Die betroffenen Personen sind über die Massnahme der präventiven Observation zu unterrichten, sobald dies ohne Gefährdung des Zwecks der Massnahme geschehen kann. *
 3
 Der Verzicht auf die Mitteilung ist vom Präsidium des Zwangsmassnahmengerichts zu genehmigen. *
 4
 Gegen die durchgeführte präventive Observation kann innert 10 Tagen seit
 Eröffnung der Mitteilung Beschwerde beim Kantonsgericht (Abteilung Verfassungs- und Verwaltungsrecht) erhoben werden. *
+§ 37bis * Standortermittlung von Personen und Sachen
+1
+Die Polizei Basel-Landschaft kann zur Verhinderung von Straftaten nach
+Art. 269 der Schweizerischen Strafprozessordnung 1) technische Überwachungsgeräte zur Feststellung des Standorts von Personen oder Sachen einsetzen.
 2
-
+Für die Polizei Basel-Landschaft gelten die für die Staatsanwaltschaft im
+Strafprozess geltenden Vorschriften gemäss den Art. 280 f. der Schweizerischen Strafprozessordnung2) sinngemäss.
+3
+Gegen die Standortermittlung kann innert 10 Tagen seit Eröffnung der Mitteilung Beschwerde beim Kantonsgericht (Abteilung Verfassungs- und Verwaltungsrecht) erhoben werden.
 § 37a * Präventive verdeckte Fahndung
 1
 Zur Erkennung und Verhinderung von Verbrechen und Vergehen können
@@ -1084,9 +1118,20 @@ wird in den Verfahrensakten und bei Einvernahmen offen gelegt.
 1
 Ein polizeilicher Einsatzleiter kann eine verdeckte Fahndung anordnen, wenn:
 a.
-hinreichende Anzeichen bestehen, dass es zu Verbrechen oder Vergehen
-kommen könnte sowie
+hinreichende Anzeichen bestehen, dass es zu Verbrechen oder Vergehen kommen könnte sowie
+1) SR 312.0
+2) SR 312.0
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.778
+
+21
+
+700
+
 b.
+
 andere Massnahmen erfolglos geblieben sind oder die Prävention sonst
 aussichtslos wäre oder unverhältnismässig erschwert würde.
 2
@@ -1102,17 +1147,6 @@ Registrierung
 1
 Die Polizei Basel-Landschaft kann Personen, Fahrzeuge, Wasserfahrzeuge,
 Luftfahrzeuge und Container im Sinne von Artikel 33 und 34 der N-SIS-Verordnung1) zwecks verdeckter Registrierung und gezielter Kontrolle ausschreiben.
-
-1) SR 362.0
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.778
-
-21
-
-700
-
 § 37d * Auswertung von Gästedaten der Beherbergungsbetriebe
 1
 Die Polizei Basel-Landschaft kann von den Beherbergungsbetrieben die Einsichtnahme in die Gästedaten gemäss Gastgewerbegesetz 2) oder deren Übermittlung verlangen:
@@ -1128,7 +1162,7 @@ zur Identifizierung von Unfallopfern.
 § 38
 Unmittelbarer Zwang
 1
-Die Polizei Basel-Landschaft kann zur Erfüllung ihrer Aufgaben und im Rah men der Verhältnismässigkeit unmittelbaren Zwang gegen Personen oder Sachen anwenden und geeignete Hilfsmittel einsetzen. *
+Die Polizei Basel-Landschaft kann zur Erfüllung ihrer Aufgaben und im Rahmen der Verhältnismässigkeit unmittelbaren Zwang gegen Personen oder Sachen anwenden und geeignete Hilfsmittel einsetzen. *
 2
 Soweit es die Umstände zulassen, ist die Anwendung unmittelbaren Zwangs
 vorher anzudrohen.
@@ -1138,6 +1172,18 @@ Hilfeleistung
 Werden bei der Anwendung von unmittelbarem Zwang Personen verletzt, ist
 diesen, sofern es die Umstände zulassen, unmittelbar Beistand zu leisten und
 medizinische Hilfe zu verschaffen.
+
+1) SR 362.0
+2) GS 34.1331, SGS 540
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.778
+
+22
+
+700
+
 § 40
 Fesselung
 1
@@ -1158,25 +1204,16 @@ angegriffen wird;
 b.
 andere Personen mit einem gefährlichen Angriff unmittelbar bedroht oder
 gefährlich angegriffen werden;
-2) GS 34.1331, SGS 540
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.778
-
-22
-
-700
-
 c.
-
 polizeiliche Aufgaben nicht anders als durch Schusswaffengebrauch erfüllt werden können, insbesondere:
 1.
 wenn Personen, die ein schweres Verbrechen begangen haben
 oder eines solchen dringend verdächtigt sind, sich der Festnahme
 oder einem bereits angeordneten Freiheitsentzug durch Flucht zu
 entziehen versuchen;
-2. * wenn die Polizistin oder der Polizist aufgrund erhaltener Informationen oder eigener Feststellungen annehmen muss, dass Personen
+*
+2.
+wenn die Polizistin oder der Polizist aufgrund erhaltener Informationen oder eigener Feststellungen annehmen muss, dass Personen
 für andere eine unmittelbar drohende Gefahr für Leib und Leben
 darstellen und sich diese der Festnahme oder einem bereits angeordneten Freiheitsentzug durch Flucht zu entziehen versuchen;
 3.
@@ -1194,7 +1231,16 @@ bleibt oder die Umstände die Wirkung eines Warnrufes vereiteln.
 Überdies ist ein Warnschuss nur dann zulässig, wenn die Voraussetzungen
 auch für einen gezielten Schusswaffengebrauch gegeben sind und wenn Dritte
 nicht ernsthaft gefährdet werden.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.778
+
+700
+
+23
 5.4 Rechtsschutz
+
 § 42
 Beschwerde beim Regierungsrat
 1
@@ -1204,7 +1250,7 @@ polizeilicher Rechtsgüter sofort und ohne vorherige Anhörung vollzogen werden 
 Der Lauf der Beschwerdefrist und die Beschwerdeerhebung haben keine aufschiebende Wirkung.
 3
 Die Bestimmungen des Verwaltungsverfahrensgesetzes gelten sinngemäss.
-§ 42a * Beschwerde beim Bezirksgerichtspräsidium
+§ 42a * Beschwerde beim Zivilkreisgerichtspräsidium *
 1
 Die mit einer Massnahme gemäss § 26a belegte Person kann innert 5 Tagen
 seit Eröffnung der Verfügung beim Zivilkreisgerichtspräsidium schriftlich und
@@ -1213,14 +1259,7 @@ begründet Beschwerde erheben. *
 Die Beschwerde ist beim Zivilkreisgerichtspräsidium einzureichen, in dessen
 Bezirk die mit der Wegweisung und dem Betretungsverbot belegte Wohnung
 oder das Haus liegt. *
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.778
-
-700
-
-23
-
+3
 Der Lauf der Beschwerdefrist und die Beschwerdeerhebung haben keine aufschiebende Wirkung.
 4
 Hat das Gericht über Schutzmassnahmen entschieden, treten diese anstelle
@@ -1235,7 +1274,6 @@ Das Zivilkreisgerichtspräsidium entscheidet über die Beschwerde innert
 3 Arbeitstagen seit deren Eingang. Der Entscheid ist endgültig. *
 7
 Die Bestimmungen des Gesetzes über die Verfassungs- und Verwaltungsprozessordnung1) gelten sinngemäss.
-3
 
 6 Videoüberwachung und Datenabgleich *
 § 43
@@ -1243,6 +1281,16 @@ Die Bestimmungen des Gesetzes über die Verfassungs- und Verwaltungsprozessordnu
 …*
 
 Grundsatz
+
+1) GS 31.847, SGS 271
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.778
+
+700
+
+24
 
 § 43a * Zugriff auf das kantonale Personenregister
 1
@@ -1259,10 +1307,50 @@ d.
 um im Ereignisfall klären zu können, wie viele Personen in einer Liegenschaft gemeldet sind.
 2
 Die Abfrageberechtigungen im Einzelnen regelt die Verordnung gemäss
-§ 14 Absatz 3 des Anmeldungs- und Registergesetzes (ARG) 2).
+§ 14 Absatz 3 des Anmeldungs- und Registergesetzes (ARG) 1).
 § 44 *
 
 …*
+
+§ 44a * Datenaustausch
+1
+Sachdaten, Personendaten, einschliesslich besondere Personendaten im
+Sinne des Informations- und Datenschutzgesetzes 2), können zur Gefahrenabwehr, zur Verhinderung von Straftaten, zur Aufklärung von Tatzusammenhängen und zur Gewährleistung der Verkehrssicherheit wie folgt ausgetauscht
+werden:
+a.
+Öffentliche Organe von Kanton und Gemeinden im Sinne von § 3 Abs. 1
+des Informations- und Datenschutzgesetzes 3) sind verpflichtet, der Polizei
+Basel-Landschaft Auskunft zu geben; vorbehalten sind gesetzliche Geheimhaltungspflichten.
+b.
+Die Bekanntgabe von Sach- und Personendaten der Polizei Basel-Landschaft an öffentliche Organe von Bund, Kantonen und Gemeinden richtet
+sich nach § 18 ff. des Informations- und Datenschutzgesetzes4).
+2
+Der Datenaustausch nach Abs. 1 darf im Abrufverfahren erfolgen; für jedes
+Abrufverfahren sind die Zugriffsberechtigungen und Modalitäten festzulegen.
+§ 44b * Bundesamt für Zoll und Grenzsicherheit, Funkverkehr
+1
+Die Polizei Basel-Landschaft kann den Funkverkehr gegenüber dem Bundesamt für Zoll und Grenzsicherheit öffnen.
+2
+Die Öffnung ist auf das für die gegenseitige Aufgabenerfüllung Notwendige zu
+beschränken.
+
+1)
+2)
+3)
+4)
+
+GS 36.752, SGS 111
+SGS 162
+SGS 162
+SGS 162
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.778
+
+25
+
+700
 
 § 45
 Aufbewahrung
@@ -1271,20 +1359,9 @@ Der Regierungsrat erlässt Bestimmungen über die Aufbewahrungsdauer von
 Personendaten bei der Polizei Basel-Landschaft. *
 2
 ... *
-1) GS 31.847, SGS 271
-2) GS 36.752, SGS 111
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.778
-
-24
-
-700
-
 § 45a * ViCLAS-Konkordat, Zuständigkeiten
 1
-Das Zwangsmassnahmengericht ist zuständig für die Verlängerung der Löschungsfrist in Fällen erheblicher Wiederholungsgefahr (Artikel 13 Absatz 1 Buchstabe b ViCLAS-Konkordat3)).
+Das Zwangsmassnahmengericht ist zuständig für die Verlängerung der Löschungsfrist in Fällen erheblicher Wiederholungsgefahr (Artikel 13 Absatz 1 Buchstabe b ViCLAS-Konkordat1)).
 2
 Zuständig für die Meldung an die ViCLAS-Zentralstelle (Artikel 13 Absatz 3
 ViCLAS-Konkordat) sind:
@@ -1297,14 +1374,45 @@ c.
 die Polizei Basel-Landschaft beziehungsweise die Staatsanwaltschaft bezüglich definitiver Ausräumung eines Verdachts (Artikel 13 Absatz 1 Buchstabe e ViCLAS-Konkordat).
 § 45b * Polizeiliche Überwachung des öffentlichen Raums
 1
-Die Polizei Basel-Landschaft kann bei oder im Zusammenhang mit öffentlichen Veranstaltungen und Kundgebungen allgemein und nicht allgemein zugängliche öffentliche Orte mit technischen Geräten offen überwachen und, soweit notwendig, Bild- und Tonaufnahmen machen, wenn konkrete Anhaltspunkte die Annahme rechtfertigen, es könne zu strafbaren Handlungen gegen Personen, Tiere und Sachen oder zu erheblicher Gefährdung der öffentlichen Sicherheit kommen.
+Die Polizei Basel-Landschaft kann, angeordnet durch eine Polizeioffizierin
+oder einen Polizeioffizier, bei oder im Zusammenhang mit öffentlichen Veranstaltungen und Kundgebungen sowie bei Polizeieinsätzen, bei denen keine milderen Massnahmen mit verhältnismässigem Aufwand durchführbar sind, allgemein und nicht allgemein zugängliche öffentliche Orte mit technischen Geräten
+offen überwachen, wenn konkrete Anhaltspunkte die Annahme rechtfertigen,
+es könne zu strafbaren Handlungen gegen Personen, Tiere und Sachen oder
+zu erheblicher Gefährdung der öffentlichen Sicherheit kommen. *
+1bis
+Die Polizei Basel-Landschaft kann Bild- und Tonaufnahmen machen, die
+eine Personenidentifikation zulassen. *
+1ter
+Die technischen Geräte können fest installiert oder auf Polizeifahrzeugen
+sowie an Fluggeräten montiert oder als mobile Geräte mitgeführt werden. *
 2
-Die Aufzeichnungen sind sofort auszuwerten.
+…*
 3
-Die Aufzeichnungen dürfen ausschliesslich weiter bearbeitet werden, wenn
-strafbare Handlungen begangen worden sind, und sind zu vernichten, sobald
-feststeht, dass sie für die Strafverfolgung oder die Gefahrenabwehr nicht mehr
-benötigt werden.
+Die Aufzeichnungen dürfen ausschliesslich zur Verhinderung und Ahndung
+von Verbrechen und Vergehen sowie der Durchsetzung von zivilrechtlichen
+Ansprüchen der Opfer bearbeitet werden. *
+
+1) GS 37.521, SGS 700.14
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.778
+
+26
+
+700
+
+4
+
+Die Aufzeichnungen sind zu löschen: *
+a.
+sobald feststeht, dass sie für die Strafverfolgung oder die Gefahrenabwehr nicht mehr benötigt werden;
+b.
+in jedem Fall, wenn innert der Fristen gemäss § 45e Abs. 3 keine Weitergabe zur strafrechtlichen Verfolgung oder zur Verfolgung zivilrechtlicher
+Ansprüche ansteht.
+5
+Die Öffentlichkeit ist nach Möglichkeit auf die Überwachung aufmerksam zu
+machen. *
 § 45c *
 
 Nicht personenbezogene Videoüberwachung des öffentlichen
@@ -1313,21 +1421,7 @@ Raums
 Öffentliche Orte können mit Videokameras überwacht werden, die eine Personenidentifikation nicht zulassen.
 2
 Der Einsatz von Videoüberwachung ohne Personenidentifikation ist voraussetzungslos möglich.
-
-3) GS 37.521, SGS 700.14
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.778
-
-25
-
-700
-
-§ 45d *
-
-Personenbezogene Videoüberwachung des öffentlichen
-Raums
+§ 45d * Personenbezogene Videoüberwachung des öffentlichen Raums
 1
 Die Direktionen, die Landeskanzlei, das Kantonsgericht, die selbständigen
 Verwaltungsbetriebe sowie die Gemeinden können - zum Schutz von Angestellten oder von Objekten und in ihrem jeweiligen Verantwortlichkeitsbereich eine örtlich begrenzte Überwachung allgemein und nicht allgemein zugänglicher öffentlicher Orte mit Videokameras anordnen, welche die Personenidentifikation zulassen.
@@ -1355,8 +1449,36 @@ f.
 Beauftragung einer klar bestimmten und geringen Anzahl von Mitarbeitenden mit der Auswertung, Speicherung und Vernichtung der Videoaufzeichnungen;
 g.
 regelmässige Überprüfung der Datenschutzbestimmungen;
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.778
+
+27
+
+700
+
 h.
+
 Regelung des physischen und elektronischen Zugangs zu den Videoaufzeichnungsdaten, Kopien und Ausdrucken.
+
+§ 45dbis * Körperkameras
+1
+Die Polizei Basel-Landschaft und die Gemeindepolizeien können Körperkameras einsetzen.
+2
+Der Einsatz von Körperkameras bezweckt die Verhinderung und Dokumentation gewalttätiger oder verbaler Übergriffe durch Privatpersonen oder Polizeiangehörige.
+3
+Ein Polizeieinsatz wird aufgezeichnet, wenn:
+a.
+eine betroffene Privatperson dies verlangt;
+b.
+die Polizei von einer bevorstehenden Eskalation ausgeht.
+4
+Die Aufzeichnung erfolgt offen und wird nach Möglichkeit angekündigt.
+5
+Die Herausgabe, Information und Aufbewahrung der Videoaufzeichnungen
+richtet sich nach § 45e.
+6
+Der Regierungsrat regelt das Nähere in einer Verordnung.
 § 45e *
 
 Herausgabe, Information und Aufbewahrung der Videoaufzeichnungen
@@ -1372,23 +1494,21 @@ Betriebsreglement festgelegten Einsatzzweck spätestens nach Ablauf folgender Au
 a.
 Übertretungen sowie Sachbeschädigungen an öffentlichen Einrichtungen:
 30 Tage;
+b.
+Verbrechen und Vergehen, ausgenommen Sachbeschädigungen an öffentlichen Einrichtungen: 365 Tage;
+c.
+bei gemischter Nutzung gilt eine Aufbewahrungsfrist von 365 Tagen, jedoch findet nach 30 Tagen keine Auswertung für Delikte nach Buchstabe a mehr statt;
+d.
+laufen polizeiliche Ermittlungen, so stehen die Fristen gemäss Buchstaben a-c still, bis die Staatsanwaltschaft oder dieJugendanwaltschaft über
+die Beschlagnahme der betreffenden Videosequenz entschieden hat.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.778
 
-26
-
 700
 
-b.
-
-Verbrechen und Vergehen, ausgenommen Sachbeschädigungen an öffentlichen Einrichtungen: 365 Tage;
-bei gemischter Nutzung gilt eine Aufbewahrungsfrist von 365 Tagen, jedoch findet nach 30 Tagen keine Auswertung für Delikte nach Buchstabe a mehr statt;
-laufen polizeiliche Ermittlungen, so stehen die Fristen gemäss Buchstaben a-c still, bis die Staatsanwaltschaft oder dieJugendanwaltschaft über
-die Beschlagnahme der betreffenden Videosequenz entschieden hat.
-
-c.
-d.
+28
 
 § 45f *
 Automatische Fahrzeugfahndung und Verkehrsüberwachung
@@ -1401,42 +1521,62 @@ mit polizeilichen Personen- und Sachfahndungsregistern;
 b.
 mit durch die Polizei Basel-Landschaft erstellten Listen von Kontrollschildern von Fahrzeugen, deren Halterinnen oder Halter der Führerausweis
 entzogen oder verweigert worden ist;
-c.
-mit konkreten Fahndungsaufträgen der Polizei Basel-Landschaft.
+c. * mit Fahndungsaufträgen der Polizei Basel-Landschaft.
 3
 Die automatisch erfassten Daten werden wie folgt gelöscht:
-a.
-sofort in den Fällen ohne Übereinstimmung mit einer Datenbank;
+a. * sofort in den Fällen von Abs. 2 Bst. a und b;
+abis. * ansonsten nach den Bestimmungen über die Löschung von Videoaufzeichnungen (§ 45e Abs. 3);
 b.
 im Falle einer Übereinstimmung mit einer Datenbank gemäss den Bestimmungen des betreffenden Verwaltungs- oder Strafverfahrens.
+4
+Beim Einsatz für Fahndungsaufträge (Abs. 2 Bst. c) sind für die Polizei BaselLandschaft die für die Staatsanwaltschaft im Strafprozess geltenden Vorschriften gemäss den Art. 280 f. der Schweizerischen Strafprozessordnung1) sinngemäss anwendbar. *
 § 45g * Nationaler Polizeiindex
 1
-Die Polizei Basel-Landschaft schliesst ihre Informationssysteme an den Nationalen Polizeiindex1) an.
+Die Polizei Basel-Landschaft schliesst ihre Informationssysteme an den Nationalen Polizeiindex2) an.
 2
-Der Umfang der erfassten Daten richtet sich nach Artikel 17 Absatz 3 BPI2).
+Der Umfang der erfassten Daten richtet sich nach Artikel 17 Absatz 3 BPI3).
 
-7 Vermisstensuche *
+7 Überwachung des Fernmeldeverkehrs (Vermisstensuche, Fahndung
+nach verurteilten Personen) *
 § 45h * Überwachung des Fernmeldeverkehrs zur Vermisstensuche
 1
-Für die Suche und Rettung vermisster Personen ausserhalb eines Strafverfahrens kann die Polizei Basel-Landschaft die Überwachung des Fernmeldeverkehrs (Teilnehmeridentifikation und Verkehrsdaten) gemäss BÜPF 3) anordnen.
+Für die Suche und Rettung vermisster Personen ausserhalb eines Strafverfahrens kann die Polizei Basel-Landschaft die Überwachung des Fernmeldeverkehrs (Teilnehmeridentifikation und Verkehrsdaten) gemäss BÜPF 4) anordnen.
 2
 Die Anordnung der Überwachung des Fernmeldeverkehrs ist nachträglich
 durch das Präsidium des Zwangsmassnahmengerichts zu genehmigen.
-1) SR 361, Art. 17
-2) SR 361
-3) SR 780.1
+
+1)
+2)
+3)
+4)
+
+SR 312.0
+SR 361, Art. 17
+SR 361
+SR 780.1
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.778
 
-27
-
 700
+
+29
+3
 
 Gegen den Entscheid des Präsidiums des Zwangsmassnahmengerichts kann
 beim Kantonsgericht, Abteilung Verfassungs- und Verwaltungsrecht, Beschwerde erhoben werden.
+§ 45i *
+
+Überwachung des Fernmeldeverkehrs zur Fahndung nach verurteilten Personen
+1
+Zuständig für die Anordnung der Überwachung des Post- und Fernmeldeverkehrs zur Fahndung nach verurteilten Personen (Art. 36 und 37 BÜPF1)) ist die
+Polizei Basel-Landschaft.
+2
+Die Anordnung ist nachträglich durch das Präsidium des Zwangsmassnahmengerichts zu genehmigen.
 3
+Gegen den Entscheid des Präsidiums des Zwangsmassnahmengerichts kann
+beim Kantonsgericht, Abteilung Verfassungs- und Verwaltungsrecht, Beschwerde erhoben werden.
 
 8 Präventiver Bundesstaatsschutz
 § 46
@@ -1449,7 +1589,7 @@ Die Erfüllung von Aufgaben im Bereich des präventiven Bundesstaatsschutzes ric
 Dienstaufsicht und Oberaufsicht *
 1
 Die Dienstaufsicht richtet sich nach dem Bundesgesetz über Massnahmen
-zur Wahrung der inneren Sicherheit1). *
+zur Wahrung der inneren Sicherheit2). *
 2
 Die Geschäftsprüfungskommission des Landrats nimmt die Oberaufsicht im
 Rahmen des Bundesrechts wahr. *
@@ -1462,6 +1602,17 @@ werden, wenn und soweit dies zur Erfüllung ihrer Aufgaben nötig ist und in ein
 2
 Die Mitarbeitenden müssen über die für ihren Auftrag, ihre Befugnisse und
 ihre Bewaffnung notwendige Ausbildung aufweisen und werden namentlich beauftragt.
+1) SR 780.1
+2) SR 120
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.778
+
+30
+
+700
+
 § 47b * Personal im Gefängnis
 1
 Die Mitarbeitenden in den Gefängnissen verfügen zur Erfüllung ihrer Aufgaben über folgende Befugnisse:
@@ -1473,21 +1624,9 @@ c.
 Sicherstellung von beweglichen Sachen (§ 32);
 d.
 Anwendung von Zwang (§§ 38-41).
-
-1) SR 120
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.778
-
-28
-
-700
-
 § 47c * Eingangskontrolle Gebäude
 1
-Die Mitarbeitenden der Eingangskontrolle zu Gebäuden der Gerichte verfügen
-zur Gewährleistung der Sicherheit über folgende Befugnisse:
+Die Mitarbeitenden der Eingangskontrolle zu Gebäuden der Gerichte verfügen zur Gewährleistung der Sicherheit über folgende Befugnisse:
 a.
 Durchsuchung von Personen (§ 29);
 b.
@@ -1513,6 +1652,15 @@ Die für das Bedrohungsmanagement zuständige Stelle trifft eine Einschätzung b
 allfälliger zu treffender Massnahmen.
 3
 Der Regierungsrat regelt die Einzelheiten.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.778
+
+31
+
+700
+
 § 47e *
 
 Abklärung der Gefährdungslage, Gefährderansprache, Ermahnung
@@ -1526,17 +1674,7 @@ betreffend notwendige Massnahmen treffen;
 b.
 die dafür notwendigen Daten einschliesslich besonderer Personendaten
 erheben und diese mit den relevanten Stellen austauschen;
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.778
-
-29
-
-700
-
 c.
-
 die gefährdende Person auf ihr Verhalten ansprechen («Gefährderansprache») und sie über das gesetzeskonforme Verhalten sowie die Folgen der Missachtung informieren («Ermahnung»).
 2
 Die für das Bedrohungsmanagement zuständige Stelle kann die gefährdende
@@ -1569,16 +1707,6 @@ Datenbekanntgabe
 Die für das Bedrohungsmanagement zuständige Stelle kann Daten von gefährdenden Personen an gefährdete Personen sowie an Behörden und Private
 weitergeben, wenn dies zur Abwehr oder Verhütung einer ernsthaften Gefahr
 erforderlich und geeignet ist.
-2
-Behörden nach § 3 Abs. 1 des Informations- und Datenschutzgesetzes 1) sowie Medizinalpersonen im Sinne von § 22 des Gesundheitsgesetzes 2) dürfen
-der für das Bedrohungsmanagement zuständigen Stelle Meldungen betreffend
-gefährdende Personen erstatten.
-3
-Die Datenweitergabe nach Absatz 1 wird der gefährdenden Person mitgeteilt,
-soweit und solange dadurch nicht die Erfüllung der gesetzlichen Aufgabe ernsthaft gefährdet wird.
-
-1) GS 37.1165, SGS 162
-2) GS 36.0808, SGS 901
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1586,7 +1714,16 @@ GS 32.778
 
 700
 
-30
+32
+
+Behörden nach § 3 Abs. 1 des Informations- und Datenschutzgesetzes 1) sowie Medizinalpersonen im Sinne von § 22 des Gesundheitsgesetzes2) dürfen
+der für das Bedrohungsmanagement zuständigen Stelle Meldungen betreffend
+gefährdende Personen erstatten.
+3
+Die Datenweitergabe nach Absatz 1 wird der gefährdenden Person mitgeteilt,
+soweit und solange dadurch nicht die Erfüllung der gesetzlichen Aufgabe ernsthaft gefährdet wird.
+2
+
 10 Rechte und Pflichten Privater
 § 48 *
 
@@ -1609,131 +1746,24 @@ GS 32.778
 In diesem Gesetz gelten als
 a.
 Sicherheitsdienstleistungen folgende Tätigkeiten, unter Vorbehalt von Absatz 2:
-1.
-Kontroll- und Aufsichtsdienste, namentlich Zutrittskontrollen einschliesslich Türsteherdienst, Sicherheits-Assistenzdienste (StewardDienste), Absperrdienste sowie Fahrzeug- und Effektenkontrollen;
-2.
-Verkehrsdienste, namentlich Verkehrsregelung auf Strassen und
-Plätzen sowie Kontrolle des ruhenden Verkehrs;
-3.
-Bewachungs- und Überwachungsdienste, namentlich Werkschutz,
-Rondendienste, Hundeführerdienste und Aufsichtsdienste;
-4.
-Schutzdienste für Personen und Güter mit erhöhter Gefährdung, namentlich Ordnungsdienste, Interventionsdienste sowie bewaffneter
-Objekt- und Personenschutz;
-5.
-Assistenzdienste für Behörden, namentlich Patrouillen im öffentlichen Bereich und Weibeldienste;
-6.
-Sicherheitstransporte von Personen, Gütern oder Wertsachen, namentlich Häftlingstransporte und Werttransporte;
-7.
-Ermittlungsdienste, namentlich Observationen, Detektivtätigkeiten
-und Diebstahlkontrollen;
-8.
-Zentralendienste, namentlich Betrieb von Alarm-, Einsatz- und Sicherheitszentralen;
+1. * Türsteherdienste;
+2. * …
+3. * Bewachungs- und Überwachungsdienste;
+4. * Schutzdienste für Personen und Güter mit erhöhter Gefährdung;
+5. * …
+6. * Sicherheitstransporte von Personen, Gütern oder Wertsachen;
+7. * Detektivtätigkeiten;
+8. * …
+9. * Effektenkontrollen bei Anlässen;
+10. * Patrouillendienste im öffentlichen Raum.
+*
 b.
-Sicherheitsangestellte Personen, die Sicherheitsdienstleistungen erbringen;
-c.
-Sicherheitsunternehmen natürliche und juristische Personen, die Sicherheitsdienstleistungen anbieten und erbringen lassen.
-2
-Nicht als Sicherheitsdienstleistungen gelten Kontroll-, Aufsichts- und Verkehrsdienste von untergeordneter Bedeutung, namentlich Ticketkontrollen,
-Kassadienste, Besucherleitdienste und Besucherbetreuungsdienste. Der Regierungsrat kann weitere Ausnahmen vorsehen.
-* Änderungstabellen am Schluss des Erlasses
+…
+c. * …
 
-GS 32.778
+1) GS 37.1165, SGS 162
+2) GS 36.0808, SGS 901
 
-31
-
-700
-
-§ 51b * Bewilligungspflicht
-1
-Eine Bewilligung der Polizei Basel-Landschaft ist erforderlich für:
-a.
-Sicherheitsangestellte;
-b.
-das Führen eines Sicherheitsunternehmens oder einer Zweigniederlassung;
-c.
-den Betrieb eines Sicherheitsunternehmens oder einer Zweigniederlassung;
-d.
-den Einsatz von Diensthunden.
-2
-Personen, die selbständig Sicherheitsdienstleistungen für Dritte anbieten und
-erbringen, bedürfen Bewilligungen nach Absatz 1 Buchstaben a und c.
-3
-Der Regierungsrat kann die Bewilligungspflicht ausschliessen für Sicherheitsangestellte, die Sicherheitsdienstleistungen nicht für Dritte, sondern ausschliesslich für das sie beschäftigende Unternehmen oder die sie beschäftigende Privatperson erbringen.
-§ 51c * Ausnahmen von der Bewilligungspflicht
-1
-Vorbehalten ist die bewilligungsfreie Tätigkeit aufgrund der Freizügigkeitsregeln des Bundesgesetzes vom 6. Oktober 19951) über den Binnenmarkt sowie
-des Abkommens vom 21. Juni 19992) zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit.
-§ 51d * Bewilligungsvoraussetzungen
-1
-Eine Bewilligung als Sicherheitsangestellte erhält eine Person, wenn:
-a.
-sie Schweizer Staatsangehörige, Staatsangehörige eines Mitgliedstaates
-der Europäischen Union oder der Europäischen Freihandelsassoziation
-oder seit mindestens 2 Jahren Inhaberin einer Niederlassungs- oder Aufenthaltsbewilligung ist;
-b.
-sie handlungsfähig ist;
-c.
-sie die theoretische Grundausbildung für private Sicherheitsangestellte
-erfolgreich absolviert hat;
-d.
-keine im Strafregisterauszug erscheinende Verurteilung wegen eines Verbrechens oder Vergehens vorliegt;
-e.
-sie mit Blick auf ihr Vorleben und ihr Verhalten für diese Tätigkeit als geeignet erscheint.
-
-1) SR 943.02
-2) SR 0.142.112.681
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.778
-
-32
-
-700
-
-Einer Person wird bewilligt, ein Sicherheitsunternehmen oder eine Zweigniederlassung zu führen, wenn sie:
-a.
-Schweizer Staatsangehörige, Staatsangehörige eines Mitgliedstaats der
-Europäischen Union oder der Europäischen Freihandelsassoziation oder
-Inhaberin einer Niederlassungsbewilligung ist;
-b.
-die Voraussetzungen von Absatz 1 Buchstaben b-e erfüllt;
-c.
-die theoretische Grundausbildung zum Führen eines Sicherheitsunternehmens erfolgreich absolviert hat.
-3
-Einem Sicherheitsunternehmen bzw. einer Zweigniederlassung wird die
-Betriebsbewilligung erteilt, wenn:
-a.
-eine Betriebshaftpflichtversicherung mit einer Deckungssumme von mindestens CHF 3 Millionen besteht;
-b.
-gewährleistet ist, dass die Sicherheitsangestellten für die ihnen übertragenen Aufgaben hinreichend ausgebildet sind und regelmässig weitergebildet werden.
-2
-
-§ 51e * Bewilligung für den Einsatz von Diensthunden
-1
-Einer Person wird bewilligt, bei der Ausübung von Sicherheitsdienstleistungen
-einen Diensthund einzusetzen, wenn sie und der Hund dazu ausgebildet sind.
-2
-Der Regierungsrat regelt die entsprechenden Prüfungen.
-3
-In anderem Zusammenhang erteilte Befähigungsbescheinigungen und Bewilligungen werden berücksichtigt, soweit sie geeignet sind, die nach Absatz 1 erforderliche Ausbildung nachzuweisen.
-§ 51f *
-Verfahren, Beizug Branchenorganisationen
-1
-Die Polizei Basel-Landschaft kann sich für die Bewilligungserteilung
-administrativ durch Branchenorganisationen unterstützen lassen.
-§ 51g * Legitimationsausweis; Gültigkeitsdauer
-1
-Mit Erteilung der Bewilligung wird der gesuchstellenden Person ein amtlicher
-Legitimationsausweis ausgehändigt. Beim Herstellungsprozess des Legitimationsausweises kann sich die Polizei Basel-Landschaft administrativ durch Branchenorganisationen unterstützen lassen.
-2
-Die Bewilligungen sind 3 Jahre gültig. Auf Gesuch werden sie erneuert, sofern die Bedingungen von § 51d und § 51e erfüllt sind.
-§ 51h * Kontrolle
-1
-Die Polizei Basel-Landschaft überwacht die Einhaltung der Vorschriften.
-2
-Sie kann dazu in den Räumlichkeiten des Unternehmens oder der Zweigniederlassung oder an den Einsatzorten Kontrollen vornehmen.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.778
@@ -1742,40 +1772,92 @@ GS 32.778
 
 700
 
-§ 51i *
-Unmittelbarer Zwang
-1
-Sicherheitsangestellte sowie Geschäftsführerinnen und Geschäftsführer beachten bei der Ausübung ihrer Tätigkeiten das staatliche Gewaltmonopol.
 2
-Sie dürfen nur in folgenden Fällen und unter Beachtung des Verhältnismässigkeitsprinzips unmittelbaren Zwang anwenden:
-a.
-rechtfertigende Notwehr und rechtfertigender Notstand nach Artikel 15
-und 17 des Schweizerischen Strafgesetzbuchs vom 21. Dezember 1937 1);
-b.
-Selbsthilfe nach Artikel 52 Absatz 3 des Schweizerischen Obligationenrechts vom 30. März 19112);
-c.
-Ausübung des Hausrechts;
-d.
-vorläufige Festnahme nach Artikel 218 der Schweizerischen Strafprozessordnung vom 5. Oktober 20073);
-e.
-ausdrückliche oder stillschweigende Zustimmung der Betroffenen zu Eingriffen, wie etwa Fahrzeug- und Effektenkontrolle oder Körperdurchsuchungen bei Grossanlässen;
-f.
-Eingriffe von untergeordneter Bedeutung bei der Wahrnehmung übertragener Staatsaufgaben.
-§ 51j *
-Ausbildung
+
+Nicht darunter fallen Kontroll-, Aufsichts- und Verkehrsdienste von untergeordneter Bedeutung, namentlich Ticketkontrollen, Kassadienste, Besucherleitdienste und Besucherbetreuungsdienste. *
+§ 51b * Bewilligungspflicht
 1
-Sicherheitsangestellte dürfen Sicherheitsdienstleistungen nur dann ausüben,
-wenn sie:
-a.
-für die von ihnen zu erfüllenden Aufgaben theoretisch und praktisch ausreichend ausgebildet sind;
-b.
-regelmässig weitergebildet werden.
+Natürliche und juristische Personen, die gewerbsmässig Sicherheitsdienstleistungen erbringen (Sicherheitsunternehmen), benötigen eine Betriebsbewilligung des Kantons. *
+a. * …
+b. * …
+c. * …
+d. * …
 2
-Die Sicherheitsunternehmen sorgen für die Aus- und Weiterbildung ihrer
-Angestellten nach Absatz 1. Sie dürfen Angestellte nur dann für Sicherheitsdienstleistungen einsetzen, wenn diese die Voraussetzungen nach Absatz 1
-erfüllen.
+Sicherheitsunternehmen, die über eine Bewilligung eines anderen Kantons
+verfügen, sind von der Bewilligungspflicht ausgenommen. *
 3
-Für den Einsatz von Diensthunden gelten Absatz 1 und 2 sinngemäss.
+Ausländische Sicherheitsunternehmen, die sich auf das Freizügigkeitsabkommen1) mit der EU berufen können, sind von der Bewilligungspflicht ausgenommen. *
+§ 51c * Ausnahmen von der Bewilligungspflicht
+1
+Interne Werkschutzdienste sind von der Bewilligungspflicht ausgenommen. *
+2
+Unerheblich ist die Organisationsstruktur (interne Sicherheitsabteilung,
+Dienstleistung durch Tochter- oder Drittunternehmen usw.). *
+3
+Die Befreiung gilt nicht für Betriebe der Gastronomie, des Unterhaltungs-,
+Freizeit- und Sportbereichs, bei temporären Veranstaltungen und anderen
+Betrieben und Anlässen mit grösserem Publikumsverkehr und erhöhtem Konfliktpotenzial. *
+§ 51d * Bewilligungsvoraussetzungen
+1
+…*
+2
+…*
+3
+Sicherheitsunternehmen wird eine Bewilligung erteilt, wenn die gesuchstellende beziehungsweise bei juristischen Personen die geschäftsführende Person
+nachweist, dass: *
+a. * …
+b. * …
+c. * sie Schweizer Staatsangehörige, Staatsangehörige eines Mitgliedstaats
+der Europäischen Union oder der Europäischen Freihandelsassoziation
+oder Inhaberin einer Niederlassungsbewilligung ist und Wohnsitz in der
+Schweiz hat;
+1) SR 0.142.112.681, Abkommen vom 21. Juni 1999 zwischen der Schweizerischen Eidgenossenschaft einerseits und der
+Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.778
+
+700
+
+34
+d. *
+
+keine Verurteilung wegen eines Verbrechens oder Vergehens in ihrem
+Strafregisterauszug erscheint;
+e. * gegen sie keine Verlustscheine bestehen;
+f. * sie über eine Betriebshaftpflichtversicherung mit einer Deckungssumme
+von mindestens CHF 3 Mio. verfügt.
+4
+Die Sicherheitsunternehmen sorgen dafür, dass: *
+a.
+Angestellte, die Sicherheitsdienstleistungen erbringen, die Voraussetzungen nach Abs. 3 Bst. c und d erfüllen;
+b.
+eine angemessene Aus- und Weiterbildung gewährleistet ist.
+§ 51e *
+
+…
+
+§ 51f *
+
+…
+
+§ 51g *
+
+…
+
+§ 51h *
+
+…
+
+§ 51i *
+
+…
+
+§ 51j *
+
+…
+
 § 51k * Pflichten im Kontakt mit der Polizei Basel-Landschaft
 1
 Bewilligungsinhaberinnen und Bewilligungsinhaber:
@@ -1783,103 +1865,60 @@ a.
 melden der Polizei Basel-Landschaft die Gefährdung oder Verletzung bedeutsamer Rechtsgüter, sofern dies ein Einschreiten der Polizei BaselLandschaft erfordert;
 b.
 erteilen der Polizei Basel-Landschaft auf Verlangen Auskunft über getroffene und geplante Einsatzmassnahmen;
+c.
+dürfen Handlungen der Polizei Basel-Landschaft und anderer Behörden
+nicht behindern; bei gemeinsamen Einsätzen mit ihnen sind sie zur Zusammenarbeit verpflichtet;
+d.
+bewahren über ihre Wahrnehmungen aus den Tätigkeitsbereichen der
+Polizei Basel-Landschaft Stillschweigen;
+e.
+übergeben der Polizei Basel-Landschaft strafrechtlich relevante Gegenstände, die sie sichergestellt haben.
+§ 51l *
+1
+…*
 
-1) SR 311.0
-2) SR 220
-3) SR 312.0
+Äussere Erscheinung *
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.778
 
-34
-
 700
 
-c.
-
-dürfen Handlungen der Polizei Basel-Landschaft und anderer Behörden
-nicht behindern; bei gemeinsamen Einsätzen mit ihnen sind sie zur Zusammenarbeit verpflichtet;
-bewahren über ihre Wahrnehmungen aus den Tätigkeitsbereichen der
-Polizei Basel-Landschaft Stillschweigen;
-übergeben der Polizei Basel-Landschaft strafrechtlich relevante Gegenstände, die sie sichergestellt haben.
-
-d.
-e.
-
-§ 51l *
-Legitimation und äussere Erscheinung
-1
-Sicherheitsangestellte sowie Geschäftsführerinnen und Geschäftsführer weisen ihren Legitimationsausweis auf Verlangen vor:
-a.
-der Polizei Basel-Landschaft, anderen Behörden sowie Auftraggebern der
-Sicherheitsdienstleistung;
-b.
-Privaten, mit denen sie in Kontakt treten.
+35
 2
-Sicherheitsangestellte müssen ihren Ausweis nicht vorweisen, wenn dies mit
-Blick auf die konkret erbrachte Sicherheitsdienstleistung nicht praktikabel ist
-oder wenn dadurch ihre Sicherheit gefährdet wird. Sicherheitsangestellte und
-Sicherheitsunternehmen gewährleisten für solche Fälle, dass die Angestellten
-einfach und zuverlässig identifiziert werden können.
-3
+
+…*
 Die Erscheinung von Sicherheitsunternehmen und ihrer Angestellten in der
-Öffentlichkeit darf zu keiner Verwechslung mit staatlichen Behörden und Institutionen Anlass geben. Insbesondere:
-a.
-müssen sich die Uniformen und Fahrzeuge der Sicherheitsunternehmen
-deutlich von jenen der Polizei unterscheiden;
-b.
-dürfen sich die Sicherheitsunternehmen und ihre Angestellten nicht mit
-«Polizei» oder ähnlichen Ausdrücken dieses Wortstammes wie zum Beispiel «politas», «police», «policy» oder «Privatpolizei» bezeichnen.
+Öffentlichkeit darf zu keiner Verwechslung mit staatlichen Behörden und Institutionen Anlass geben. *
+a. * …
+b. * …
 4
-Werbung von Sicherheitsunternehmen, die das Sicherheitsgefühl der Bevölkerung wesentlich beeinträchtigen kann, ist untersagt.
-§ 51m * Bewaffnung und Ausrüstung
-1
-Waffen dürfen nur für den Schutzdienst für Personen und Güter mit erhöhter
-Gefährdung sowie für Sicherheitstransporte von Personen, Gütern und Wertsachen getragen werden. Zudem sind die Bestimmungen des Waffenrechts des
-Bundes und der Kantone zu beachten.
+…*
+3
+
+§ 51m *
+
+…
+
 § 51n * Datenaustausch mit anderen Kantonen
 1
 Die Polizei Basel-Landschaft ist befugt, die Daten im Zusammenhang mit den
 Bewilligungserteilungen beziehungsweise von Abweisungen mit anderen
 Kantonen und deren Konkordatsbehörden auszutauschen.
+§ 51o *
 
-* Änderungstabellen am Schluss des Erlasses
+…
 
-GS 32.778
+§ 51p *
 
-35
+…
 
-700
-
-§ 51o * Branchenorganisationen
+§ 51q * Sanktionen *
 1
-Die Polizei Basel-Landschaft kann einer Branchenorganisation mit deren Zustimmung und gegen kostendeckende Entschädigung folgende Aufgaben übertragen:
-a.
-Anbieten der theoretischen Grundausbildung nach § 51d Absatz 1 Buchstabe c und Absatz 2 Buchstabe c einschliesslich Durchführung der Prüfungen;
-b.
-Entlastung der Behörden beim Bewilligungsverfahren;
-c.
-Entlastung der Behörden bei der Herstellung von Legitimationsausweisen.
-§ 51p * Übertretungen
-1
-Mit Busse nicht unter CHF 500 wird bestraft, wer ohne Bewilligung Tätigkeiten
-nach §§ 51a ff. ausübt, für die eine Bewilligung erforderlich ist.
+Sind die Voraussetzungen für die Erteilung einer Bewilligung nicht mehr er füllt, wird sie entzogen.
 2
-Mit Busse nicht unter CHF 200 wird bestraft, wer in schwerwiegender Weise
-gegen §§ 51i-51m verstösst.
-3
-Die Bestimmungen des Schweizerischen Strafgesetzbuchs vom 21. Dezember 19371) betreffend die Übertretungen sind anwendbar.
-4
-Fahrlässigkeit, Versuch und Gehilfenschaft sind strafbar. Nicht strafbar ist die
-fahrlässige Zuwiderhandlung gegen § 51k Buchstabe a.
-§ 51q * Weitere Sanktionen
-1
-Sind die Voraussetzungen für die Erteilung einer Bewilligung nicht mehr erfüllt, wird sie entzogen.
-2
-Verstösst eine Person gegen §§ 51i-51m, wird ihr ein Verweis erteilt oder eine
-Busse bis CHF 200 gegen sie verhängt. In schwerwiegenden Fällen wird die
-Bewilligung sistiert oder entzogen. Eine Busse nach § 51p Absatz 2 bleibt vorbehalten.
+In schwerwiegenden Fällen wird die Bewilligung sistiert oder entzogen. *
 § 52
 Übertragung von polizeilichen Aufgaben an Private *
 1
@@ -1893,7 +1932,9 @@ Umfang, Rechte und Pflichten richten sich nach §§ 51b ff. sowie den allfällig
 4
 Die Aufsicht, insbesondere über die Einhaltung der Grundrechte, verbleibt
 beim Kanton oder der Gemeinde. *
-1) SR 311.0
+§ 52a * Anbindung von Alarmanlagen
+1
+Alarmsysteme, welche die Polizei Basel-Landschaft direkt alarmieren, bedürfen einer Bewilligung durch diese.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1903,10 +1944,8 @@ GS 32.778
 
 700
 
-§ 52a * Anbindung von Alarmanlagen
-1
-Alarmsysteme, welche die Polizei Basel-Landschaft direkt alarmieren, bedürfen einer Bewilligung durch diese.
 2
+
 Eine Bewilligung wird erteilt, sofern dies im öffentlichen Interesse liegt und
 eine besondere Gefährdung besteht, für die Überwachung von:
 a.
@@ -1915,6 +1954,16 @@ b.
 Kundenbereichen auf öffentlichem oder privatem Areal;
 c.
 weiteren, von der Polizei Basel-Landschaft definierten Bereichen.
+§ 52b * Bewilligungspflicht für Veranstaltungen
+1
+Die Polizei Basel-Landschaft kann Veranstaltungen auf öffentlichem oder privatem Grund mit Auflagen versehen oder verbieten, wenn erhebliche Sicherheitsprobleme zu erwarten sind, welche mit den normalen polizeilichen Mitteln
+nicht zu bewältigen sind, sowie:
+a.
+eine Gefahr für Leib und Leben droht; oder
+b.
+mit grossem Sachschaden zu rechnen ist; oder
+c.
+umfangreiche verkehrspolizeiliche Massnahmen erforderlich sind.
 
 11 Vollzugshilfe
 § 53
@@ -1940,15 +1989,9 @@ Vollzugshilfe darf nur soweit geleistet werden, als sie erforderlich ist.
 Schadenersatz bei Hilfeleistung Dritter
 1
 Der Kanton ersetzt Personen, die den Polizeiorganen bei der Erfüllung ihrer
-Aufgaben Hilfe geleistet haben, den Schaden, den sie bei der Hilfeleistung erlit ten haben.
+Aufgaben Hilfe geleistet haben, den Schaden, den sie bei der Hilfeleistung er litten haben.
 2
 Der Kanton nimmt auf Dritte, die für den Schaden haften, Rückgriff.
-3
-Keinen Schadenersatz erhalten jene Personen, die den Weisungen der Polizeiorgane zuwider gehandelt haben.
-§ 55
-Kostenersatz
-1
-Die Einsätze der Polizei Basel-Landschaft sind grundsätzlich unentgeltlich. *
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.778
@@ -1957,6 +2000,14 @@ GS 32.778
 
 700
 
+3
+
+Keinen Schadenersatz erhalten jene Personen, die den Weisungen der Polizeiorgane zuwider gehandelt haben.
+§ 55
+Kostenersatz
+1
+Die Einsätze der Polizei Basel-Landschaft sind grundsätzlich unentgeltlich. *
+2
 Kostenersatz für Einsätze der Polizei Basel-Landschaft kann verlangt werden,
 wenn dieses oder ein anderes Gesetz es ausdrücklich vorsehen. *
 3
@@ -1965,12 +2016,12 @@ a. * von der Veranstalterin oder dem Veranstalter gemäss § 55a;
 b. * vom Verursacher oder von der Verursacherin ausserordentlicher Aufwendungen, die bei einem anderen Polizeieinsatz entstehen, namentlich
 wenn er vorsätzlich oder grobfahrlässig verursacht worden ist oder wenn
 er in überwiegend privatem Interesse erfolgt ist;
-c. * bei durchgeführtem Polizeigewahrsam gemäss § 55c;
+*
+c.
+bei durchgeführtem Polizeigewahrsam gemäss § 55c;
 d. * bei einem Polizeieinsatz aufgrund eines Fehlalarms einer privaten Alarmanlage.
 4
 Die Polizei Basel-Landschaft legt den Kostenersatz fest, soweit nicht im Strafverfahren über die Kosten entschieden wird. *
-2
-
 § 55a * Kostenersatz bei Veranstaltungen
 1
 Veranstalterinnen und Veranstalter sind verpflichtet, diejenigen Vollkosten zu
@@ -1999,16 +2050,16 @@ die Kosten vorgängig zu berechnen.
 Keine Kosten werden erhoben bei:
 a.
 Versammlungen und Kundgebungen zur Ausübung von Grundrechten;
-b.
-Veranstaltungen des Brauchtums.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.778
 
-38
-
 700
+
+38
+b.
+
+Veranstaltungen des Brauchtums.
 
 § 55b * Gebühren
 1
@@ -2025,8 +2076,7 @@ d.
 besondere Administrativaufwendungen wie Mahnungen, Kopien, polizeiliche Verfügungszustellung bei Nichtabholung, polizeilichen Einzug des
 Führerausweises oder der Kontrollschilder usw.
 2
-Die Polizei Basel-Landschaft macht eine Kostenaufstellung für Aufwendungen
-im Zusammenhang mit Strafverfahren und leitet sie der Staatsanwaltschaft
+Die Polizei Basel-Landschaft macht eine Kostenaufstellung für Aufwendungen im Zusammenhang mit Strafverfahren und leitet sie der Staatsanwaltschaft
 oder der Jugendanwaltschaft weiter.
 3
 Nach Ablauf der Zahlungsfrist von 30 Tagen wird ein Verzugszins gemäss
@@ -2051,7 +2101,6 @@ Weitergeltung bestehender Bewilligungen
 1
 Bewilligungen für die privaten Sicherheitsdienstleistungen nach §§ 51a ff., die
 vor Inkrafttreten der Änderung vom 16. Januar 2014 ausgestellt wurden, bleiben während längstens 2 Jahren gültig.
-
 1) SR 312.0
 
 * Änderungstabellen am Schluss des Erlasses
@@ -2065,8 +2114,8 @@ GS 32.778
 
 Änderung des Gesetzes über die Organisation und die Verwaltung der Gemeinden (Gemeindegesetz)
 1
-Das Gesetz vom 28. Mai 19702) über die Organisation und die Verwaltung der
-Gemeinden) wird wie folgt geändert: ... 3)
+Das Gesetz vom 28. Mai 19701) über die Organisation und die Verwaltung der
+Gemeinden) wird wie folgt geändert: ... 2)
 § 57
 Änderung des Gesetzes betreffend die Strafprozessordnung
 1
@@ -2075,20 +2124,20 @@ Gesetz
 vom
 30.
 Oktober
-19414)
+1941 3)
 betreffend
 die
-Strafprozessordnung(StPO) wird wie folgt geändert: ... 5)
+Strafprozessordnung(StPO) wird wie folgt geändert: ... 4)
 § 58
 Inkrafttreten
 1
-Der Regierungsrat bestimmt das Inkrafttreten 6) dieses Gesetzes.
+Der Regierungsrat bestimmt das Inkrafttreten 5) dieses Gesetzes.
 
+1)
 2)
 3)
 4)
 5)
-6)
 
 GS 24.293, SGS 180
 GS 32.793
@@ -4817,6 +4866,246 @@ Inhalt geändert
 
 GS 2017.072
 
+28.01.2021
+
+01.07.2021
+
+§ 1 Abs. 1
+
+aufgehoben
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 1 Abs. 1bis
+
+eingefügt
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 1 Abs. 2
+
+geändert
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 1 Abs. 2bis
+
+eingefügt
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§2
+
+aufgehoben
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 3 Abs. 1, lit. e.
+
+geändert
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 7b Abs. 1
+
+geändert
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 7f Abs. 2, lit. c.
+
+geändert
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 7f Abs. 2, lit. c., 2.
+
+geändert
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 7f Abs. 2, lit. d.
+
+eingefügt
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 7i Abs. 1
+
+geändert
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+Titel 2ter
+
+eingefügt
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 7l
+
+eingefügt
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 9 Abs. 1, lit. b.
+
+geändert
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 9 Abs. 1, lit. bbis.
+
+eingefügt
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 9 Abs. 2
+
+geändert
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 9 Abs. 2, lit. a.
+
+eingefügt
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 9 Abs. 2, lit. b.
+
+eingefügt
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 9 Abs. 2, lit. c.
+
+eingefügt
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 9 Abs. 4
+
+aufgehoben
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 10
+
+Titel geändert
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 10 Abs. 1
+
+geändert
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 11
+
+Titel geändert
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 11 Abs. 1
+
+geändert
+
+GS 2021.043
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.778
@@ -4824,6 +5113,840 @@ GS 32.778
 700
 
 47
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+28.01.2021
+
+01.07.2021
+
+§ 11 Abs. 2
+
+geändert
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 11a
+
+eingefügt
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 13
+
+aufgehoben
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 15 Abs. 2bis
+
+aufgehoben
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 21a Abs. 1
+
+geändert
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 21a Abs. 1bis
+
+eingefügt
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 26 Abs. 1, lit. bbis
+
+eingefügt
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 26a Abs. 1
+
+geändert
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 36 Abs. 1
+
+geändert
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 37bis
+
+eingefügt
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 42a
+
+Titel geändert
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 44a
+
+eingefügt
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 44b
+
+eingefügt
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 45b Abs. 1
+
+geändert
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 45b Abs. 1bis
+
+eingefügt
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 45b Abs. 1ter
+
+eingefügt
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 45b Abs. 2
+
+aufgehoben
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 45b Abs. 3
+
+geändert
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 45b Abs. 4
+
+eingefügt
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 45b Abs. 5
+
+eingefügt
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 45dbis
+
+eingefügt
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 45f Abs. 2, lit. c.
+
+geändert
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 45f Abs. 3, lit. a.
+
+geändert
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 45f Abs. 3, lit. abis.
+
+eingefügt
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 45f Abs. 4
+
+eingefügt
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+Titel 7
+
+geändert
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 45i
+
+eingefügt
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 51a Abs. 1, lit. a., 1.
+
+geändert
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 51a Abs. 1, lit. a., 2.
+
+aufgehoben
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 51a Abs. 1, lit. a., 3.
+
+geändert
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 51a Abs. 1, lit. a., 4.
+
+geändert
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 51a Abs. 1, lit. a., 5.
+
+aufgehoben
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 51a Abs. 1, lit. a., 6.
+
+geändert
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 51a Abs. 1, lit. a., 7.
+
+geändert
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 51a Abs. 1, lit. a., 8.
+
+aufgehoben
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 51a Abs. 1, lit. a., 9.
+
+eingefügt
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 51a Abs. 1, lit. a., 10.
+
+eingefügt
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 51a Abs. 1, lit. b.
+
+aufgehoben
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 51a Abs. 1, lit. c.
+
+aufgehoben
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 51a Abs. 2
+
+geändert
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 51b Abs. 1
+
+geändert
+
+GS 2021.043
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.778
+
+700
+
+48
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+28.01.2021
+
+01.07.2021
+
+§ 51b Abs. 1, lit. a.
+
+aufgehoben
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 51b Abs. 1, lit. b.
+
+aufgehoben
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 51b Abs. 1, lit. c.
+
+aufgehoben
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 51b Abs. 1, lit. d.
+
+aufgehoben
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 51b Abs. 2
+
+geändert
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 51b Abs. 3
+
+geändert
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 51c Abs. 1
+
+geändert
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 51c Abs. 2
+
+eingefügt
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 51c Abs. 3
+
+eingefügt
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 51d Abs. 1
+
+aufgehoben
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 51d Abs. 2
+
+aufgehoben
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 51d Abs. 3
+
+geändert
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 51d Abs. 3, lit. a.
+
+aufgehoben
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 51d Abs. 3, lit. b.
+
+aufgehoben
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 51d Abs. 3, lit. c.
+
+eingefügt
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 51d Abs. 3, lit. d.
+
+eingefügt
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 51d Abs. 3, lit. e.
+
+eingefügt
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 51d Abs. 3, lit. f.
+
+eingefügt
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 51d Abs. 4
+
+eingefügt
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 51e
+
+aufgehoben
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 51f
+
+aufgehoben
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 51g
+
+aufgehoben
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 51h
+
+aufgehoben
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 51i
+
+aufgehoben
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 51j
+
+aufgehoben
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 51l
+
+Titel geändert
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 51l Abs. 1
+
+aufgehoben
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 51l Abs. 2
+
+aufgehoben
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 51l Abs. 3
+
+geändert
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 51l Abs. 3, lit. a.
+
+aufgehoben
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 51l Abs. 3, lit. b.
+
+aufgehoben
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 51l Abs. 4
+
+aufgehoben
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 51m
+
+aufgehoben
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 51o
+
+aufgehoben
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 51p
+
+aufgehoben
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 51q
+
+Titel geändert
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 51q Abs. 2
+
+geändert
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+§ 52b
+
+eingefügt
+
+GS 2021.043
+
+28.01.2021
+
+01.07.2021
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2021.043
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.778
+
+700
+
+49
 
 Änderungstabelle - Nach Artikel
 Element
@@ -4845,6 +5968,16 @@ Erlass
 Erstfassung
 
 GS 32.778
+
+§ 1 Abs. 1
+
+28.01.2021
+
+01.07.2021
+
+aufgehoben
+
+GS 2021.043
 
 § 1 Abs. 1, lit. a.
 
@@ -4966,6 +6099,36 @@ eingefügt
 
 GS 2014.045
 
+§ 1 Abs. 1bis
+
+28.01.2021
+
+01.07.2021
+
+eingefügt
+
+GS 2021.043
+
+§ 1 Abs. 2
+
+28.01.2021
+
+01.07.2021
+
+geändert
+
+GS 2021.043
+
+§ 1 Abs. 2bis
+
+28.01.2021
+
+01.07.2021
+
+eingefügt
+
+GS 2021.043
+
 § 1 Abs. 3
 
 12.03.2009
@@ -4985,6 +6148,16 @@ GS 37.85
 geändert
 
 GS 2014.045
+
+§2
+
+28.01.2021
+
+01.07.2021
+
+aufgehoben
+
+GS 2021.043
 
 §3
 
@@ -5076,6 +6249,16 @@ geändert
 
 GS 2014.045
 
+§ 3 Abs. 1, lit. e.
+
+28.01.2021
+
+01.07.2021
+
+geändert
+
+GS 2021.043
+
 § 3 Abs. 1, lit. f.
 
 16.01.2014
@@ -5156,6 +6339,23 @@ geändert
 
 GS 2014.045
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.778
+
+700
+
+50
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 5 Abs. 4
 
 24.04.2008
@@ -5215,23 +6415,6 @@ GS 2014.045
 geändert
 
 GS 2014.045
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.778
-
-700
-
-48
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 6 Abs. 2
 
@@ -5343,6 +6526,16 @@ eingefügt
 
 GS 2014.045
 
+§ 7b Abs. 1
+
+28.01.2021
+
+01.07.2021
+
+geändert
+
+GS 2021.043
+
 § 7c
 
 16.01.2014
@@ -5393,6 +6586,36 @@ eingefügt
 
 GS 2014.045
 
+§ 7f Abs. 2, lit. c.
+
+28.01.2021
+
+01.07.2021
+
+geändert
+
+GS 2021.043
+
+§ 7f Abs. 2, lit. c., 2.
+
+28.01.2021
+
+01.07.2021
+
+geändert
+
+GS 2021.043
+
+§ 7f Abs. 2, lit. d.
+
+28.01.2021
+
+01.07.2021
+
+eingefügt
+
+GS 2021.043
+
 § 7g
 
 16.01.2014
@@ -5423,6 +6646,16 @@ eingefügt
 
 GS 2014.045
 
+§ 7i Abs. 1
+
+28.01.2021
+
+01.07.2021
+
+geändert
+
+GS 2021.043
+
 § 7j
 
 16.01.2014
@@ -5442,6 +6675,26 @@ GS 2014.045
 eingefügt
 
 GS 2014.045
+
+Titel 2ter
+
+28.01.2021
+
+01.07.2021
+
+eingefügt
+
+GS 2021.043
+
+§ 7l
+
+28.01.2021
+
+01.07.2021
+
+eingefügt
+
+GS 2021.043
 
 §8
 
@@ -5463,6 +6716,103 @@ totalrevidiert
 
 GS 2014.045
 
+§ 9 Abs. 1, lit. b.
+
+28.01.2021
+
+01.07.2021
+
+geändert
+
+GS 2021.043
+
+§ 9 Abs. 1, lit. bbis.
+
+28.01.2021
+
+01.07.2021
+
+eingefügt
+
+GS 2021.043
+
+§ 9 Abs. 2
+
+28.01.2021
+
+01.07.2021
+
+geändert
+
+GS 2021.043
+
+§ 9 Abs. 2, lit. a.
+
+28.01.2021
+
+01.07.2021
+
+eingefügt
+
+GS 2021.043
+
+§ 9 Abs. 2, lit. b.
+
+28.01.2021
+
+01.07.2021
+
+eingefügt
+
+GS 2021.043
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.778
+
+700
+
+51
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+§ 9 Abs. 2, lit. c.
+
+28.01.2021
+
+01.07.2021
+
+eingefügt
+
+GS 2021.043
+
+§ 9 Abs. 4
+
+28.01.2021
+
+01.07.2021
+
+aufgehoben
+
+GS 2021.043
+
+§ 10
+
+28.01.2021
+
+01.07.2021
+
+Titel geändert
+
+GS 2021.043
+
 § 10 Abs. 1
 
 08.03.2012
@@ -5482,6 +6832,16 @@ wg. GS 37.893
 geändert
 
 GS 2014.045
+
+§ 10 Abs. 1
+
+28.01.2021
+
+01.07.2021
+
+geändert
+
+GS 2021.043
 
 § 10 Abs. 1, lit. a.
 
@@ -5593,6 +6953,46 @@ totalrevidiert
 
 GS 37.276
 
+§ 11
+
+28.01.2021
+
+01.07.2021
+
+Titel geändert
+
+GS 2021.043
+
+§ 11 Abs. 1
+
+28.01.2021
+
+01.07.2021
+
+geändert
+
+GS 2021.043
+
+§ 11 Abs. 2
+
+28.01.2021
+
+01.07.2021
+
+geändert
+
+GS 2021.043
+
+§ 11a
+
+28.01.2021
+
+01.07.2021
+
+eingefügt
+
+GS 2021.043
+
 § 12
 
 25.09.1997
@@ -5643,23 +7043,6 @@ geändert
 
 GS 2014.045
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.778
-
-700
-
-49
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
 § 12 Abs. 3
 
 08.03.2012
@@ -5689,6 +7072,16 @@ GS 2014.045
 aufgehoben
 
 GS 2014.045
+
+§ 13
+
+28.01.2021
+
+01.07.2021
+
+aufgehoben
+
+GS 2021.043
 
 § 14 Abs. 2
 
@@ -5729,6 +7122,16 @@ GS 2014.045
 eingefügt
 
 GS 2014.045
+
+§ 15 Abs. 2bis
+
+28.01.2021
+
+01.07.2021
+
+aufgehoben
+
+GS 2021.043
 
 § 16 Abs. 1
 
@@ -5789,6 +7192,23 @@ GS 2014.045
 geändert
 
 GS 2014.045
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.778
+
+700
+
+52
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
 
 § 20 Abs. 2
 
@@ -5859,6 +7279,26 @@ GS 2014.045
 eingefügt
 
 GS 2014.045
+
+§ 21a Abs. 1
+
+28.01.2021
+
+01.07.2021
+
+geändert
+
+GS 2021.043
+
+§ 21a Abs. 1bis
+
+28.01.2021
+
+01.07.2021
+
+eingefügt
+
+GS 2021.043
 
 § 22 Abs. 1
 
@@ -5970,6 +7410,16 @@ geändert
 
 GS 2014.045
 
+§ 26 Abs. 1, lit. bbis
+
+28.01.2021
+
+01.07.2021
+
+eingefügt
+
+GS 2021.043
+
 § 26 Abs. 1, lit. c.
 
 16.01.2014
@@ -6020,6 +7470,16 @@ geändert
 
 GS 2014.045
 
+§ 26a Abs. 1
+
+28.01.2021
+
+01.07.2021
+
+geändert
+
+GS 2021.043
+
 § 26a Abs. 2
 
 16.01.2014
@@ -6069,23 +7529,6 @@ GS 35.885
 geändert
 
 GS 2014.045
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.778
-
-700
-
-50
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 26b Abs. 2
 
@@ -6176,6 +7619,23 @@ GS 2014.045
 geändert
 
 GS 2014.045
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.778
+
+700
+
+53
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
 
 § 26c Abs. 2
 
@@ -6467,6 +7927,16 @@ geändert
 
 GS 2014.045
 
+§ 36 Abs. 1
+
+28.01.2021
+
+01.07.2021
+
+geändert
+
+GS 2021.043
+
 § 36 Abs. 2
 
 16.01.2014
@@ -6496,23 +7966,6 @@ GS 37.85
 geändert
 
 GS 2014.045
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.778
-
-700
-
-51
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 36 Abs. 4
 
@@ -6593,6 +8046,33 @@ GS 37.85
 eingefügt
 
 GS 2014.045
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.778
+
+700
+
+54
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+§ 37bis
+
+28.01.2021
+
+01.07.2021
+
+eingefügt
+
+GS 2021.043
 
 § 37a
 
@@ -6714,6 +8194,16 @@ eingefügt
 
 GS 35.885
 
+§ 42a
+
+28.01.2021
+
+01.07.2021
+
+Titel geändert
+
+GS 2021.043
+
 § 42a Abs. 1
 
 16.01.2014
@@ -6814,6 +8304,26 @@ geändert
 
 wg. GS 37.1165
 
+§ 44a
+
+28.01.2021
+
+01.07.2021
+
+eingefügt
+
+GS 2021.043
+
+§ 44b
+
+28.01.2021
+
+01.07.2021
+
+eingefügt
+
+GS 2021.043
+
 § 45 Abs. 1
 
 16.01.2014
@@ -6854,6 +8364,76 @@ eingefügt
 
 GS 2014.045
 
+§ 45b Abs. 1
+
+28.01.2021
+
+01.07.2021
+
+geändert
+
+GS 2021.043
+
+§ 45b Abs. 1bis
+
+28.01.2021
+
+01.07.2021
+
+eingefügt
+
+GS 2021.043
+
+§ 45b Abs. 1ter
+
+28.01.2021
+
+01.07.2021
+
+eingefügt
+
+GS 2021.043
+
+§ 45b Abs. 2
+
+28.01.2021
+
+01.07.2021
+
+aufgehoben
+
+GS 2021.043
+
+§ 45b Abs. 3
+
+28.01.2021
+
+01.07.2021
+
+geändert
+
+GS 2021.043
+
+§ 45b Abs. 4
+
+28.01.2021
+
+01.07.2021
+
+eingefügt
+
+GS 2021.043
+
+§ 45b Abs. 5
+
+28.01.2021
+
+01.07.2021
+
+eingefügt
+
+GS 2021.043
+
 § 45c
 
 16.01.2014
@@ -6874,6 +8454,16 @@ eingefügt
 
 GS 2014.045
 
+§ 45dbis
+
+28.01.2021
+
+01.07.2021
+
+eingefügt
+
+GS 2021.043
+
 § 45e
 
 16.01.2014
@@ -6884,6 +8474,23 @@ eingefügt
 
 GS 2014.045
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.778
+
+700
+
+55
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 45f
 
 16.01.2014
@@ -6893,6 +8500,46 @@ GS 2014.045
 eingefügt
 
 GS 2014.045
+
+§ 45f Abs. 2, lit. c.
+
+28.01.2021
+
+01.07.2021
+
+geändert
+
+GS 2021.043
+
+§ 45f Abs. 3, lit. a.
+
+28.01.2021
+
+01.07.2021
+
+geändert
+
+GS 2021.043
+
+§ 45f Abs. 3, lit. abis.
+
+28.01.2021
+
+01.07.2021
+
+eingefügt
+
+GS 2021.043
+
+§ 45f Abs. 4
+
+28.01.2021
+
+01.07.2021
+
+eingefügt
+
+GS 2021.043
 
 § 45g
 
@@ -6914,6 +8561,16 @@ eingefügt
 
 GS 2014.045
 
+Titel 7
+
+28.01.2021
+
+01.07.2021
+
+geändert
+
+GS 2021.043
+
 § 45h
 
 16.01.2014
@@ -6924,22 +8581,15 @@ eingefügt
 
 GS 2014.045
 
-* Änderungstabellen am Schluss des Erlasses
+§ 45i
 
-GS 32.778
+28.01.2021
 
-700
+01.07.2021
 
-52
-Element
+eingefügt
 
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
+GS 2021.043
 
 § 46 Abs. 2
 
@@ -7111,6 +8761,136 @@ eingefügt
 
 GS 2014.045
 
+§ 51a Abs. 1, lit. a., 1.
+
+28.01.2021
+
+01.07.2021
+
+geändert
+
+GS 2021.043
+
+§ 51a Abs. 1, lit. a., 2.
+
+28.01.2021
+
+01.07.2021
+
+aufgehoben
+
+GS 2021.043
+
+§ 51a Abs. 1, lit. a., 3.
+
+28.01.2021
+
+01.07.2021
+
+geändert
+
+GS 2021.043
+
+§ 51a Abs. 1, lit. a., 4.
+
+28.01.2021
+
+01.07.2021
+
+geändert
+
+GS 2021.043
+
+§ 51a Abs. 1, lit. a., 5.
+
+28.01.2021
+
+01.07.2021
+
+aufgehoben
+
+GS 2021.043
+
+§ 51a Abs. 1, lit. a., 6.
+
+28.01.2021
+
+01.07.2021
+
+geändert
+
+GS 2021.043
+
+§ 51a Abs. 1, lit. a., 7.
+
+28.01.2021
+
+01.07.2021
+
+geändert
+
+GS 2021.043
+
+§ 51a Abs. 1, lit. a., 8.
+
+28.01.2021
+
+01.07.2021
+
+aufgehoben
+
+GS 2021.043
+
+§ 51a Abs. 1, lit. a., 9.
+
+28.01.2021
+
+01.07.2021
+
+eingefügt
+
+GS 2021.043
+
+§ 51a Abs. 1, lit. a., 10.
+
+28.01.2021
+
+01.07.2021
+
+eingefügt
+
+GS 2021.043
+
+§ 51a Abs. 1, lit. b.
+
+28.01.2021
+
+01.07.2021
+
+aufgehoben
+
+GS 2021.043
+
+§ 51a Abs. 1, lit. c.
+
+28.01.2021
+
+01.07.2021
+
+aufgehoben
+
+GS 2021.043
+
+§ 51a Abs. 2
+
+28.01.2021
+
+01.07.2021
+
+geändert
+
+GS 2021.043
+
 § 51b
 
 16.01.2014
@@ -7120,6 +8900,93 @@ GS 2014.045
 eingefügt
 
 GS 2014.045
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.778
+
+700
+
+56
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+§ 51b Abs. 1
+
+28.01.2021
+
+01.07.2021
+
+geändert
+
+GS 2021.043
+
+§ 51b Abs. 1, lit. a.
+
+28.01.2021
+
+01.07.2021
+
+aufgehoben
+
+GS 2021.043
+
+§ 51b Abs. 1, lit. b.
+
+28.01.2021
+
+01.07.2021
+
+aufgehoben
+
+GS 2021.043
+
+§ 51b Abs. 1, lit. c.
+
+28.01.2021
+
+01.07.2021
+
+aufgehoben
+
+GS 2021.043
+
+§ 51b Abs. 1, lit. d.
+
+28.01.2021
+
+01.07.2021
+
+aufgehoben
+
+GS 2021.043
+
+§ 51b Abs. 2
+
+28.01.2021
+
+01.07.2021
+
+geändert
+
+GS 2021.043
+
+§ 51b Abs. 3
+
+28.01.2021
+
+01.07.2021
+
+geändert
+
+GS 2021.043
 
 § 51c
 
@@ -7131,6 +8998,36 @@ eingefügt
 
 GS 2014.045
 
+§ 51c Abs. 1
+
+28.01.2021
+
+01.07.2021
+
+geändert
+
+GS 2021.043
+
+§ 51c Abs. 2
+
+28.01.2021
+
+01.07.2021
+
+eingefügt
+
+GS 2021.043
+
+§ 51c Abs. 3
+
+28.01.2021
+
+01.07.2021
+
+eingefügt
+
+GS 2021.043
+
 § 51d
 
 16.01.2014
@@ -7140,6 +9037,106 @@ GS 2014.045
 eingefügt
 
 GS 2014.045
+
+§ 51d Abs. 1
+
+28.01.2021
+
+01.07.2021
+
+aufgehoben
+
+GS 2021.043
+
+§ 51d Abs. 2
+
+28.01.2021
+
+01.07.2021
+
+aufgehoben
+
+GS 2021.043
+
+§ 51d Abs. 3
+
+28.01.2021
+
+01.07.2021
+
+geändert
+
+GS 2021.043
+
+§ 51d Abs. 3, lit. a.
+
+28.01.2021
+
+01.07.2021
+
+aufgehoben
+
+GS 2021.043
+
+§ 51d Abs. 3, lit. b.
+
+28.01.2021
+
+01.07.2021
+
+aufgehoben
+
+GS 2021.043
+
+§ 51d Abs. 3, lit. c.
+
+28.01.2021
+
+01.07.2021
+
+eingefügt
+
+GS 2021.043
+
+§ 51d Abs. 3, lit. d.
+
+28.01.2021
+
+01.07.2021
+
+eingefügt
+
+GS 2021.043
+
+§ 51d Abs. 3, lit. e.
+
+28.01.2021
+
+01.07.2021
+
+eingefügt
+
+GS 2021.043
+
+§ 51d Abs. 3, lit. f.
+
+28.01.2021
+
+01.07.2021
+
+eingefügt
+
+GS 2021.043
+
+§ 51d Abs. 4
+
+28.01.2021
+
+01.07.2021
+
+eingefügt
+
+GS 2021.043
 
 § 51e
 
@@ -7151,6 +9148,16 @@ eingefügt
 
 GS 2014.045
 
+§ 51e
+
+28.01.2021
+
+01.07.2021
+
+aufgehoben
+
+GS 2021.043
+
 § 51f
 
 16.01.2014
@@ -7160,6 +9167,16 @@ GS 2014.045
 eingefügt
 
 GS 2014.045
+
+§ 51f
+
+28.01.2021
+
+01.07.2021
+
+aufgehoben
+
+GS 2021.043
 
 § 51g
 
@@ -7171,6 +9188,16 @@ eingefügt
 
 GS 2014.045
 
+§ 51g
+
+28.01.2021
+
+01.07.2021
+
+aufgehoben
+
+GS 2021.043
+
 § 51h
 
 16.01.2014
@@ -7180,6 +9207,16 @@ GS 2014.045
 eingefügt
 
 GS 2014.045
+
+§ 51h
+
+28.01.2021
+
+01.07.2021
+
+aufgehoben
+
+GS 2021.043
 
 § 51i
 
@@ -7191,6 +9228,16 @@ eingefügt
 
 GS 2014.045
 
+§ 51i
+
+28.01.2021
+
+01.07.2021
+
+aufgehoben
+
+GS 2021.043
+
 § 51j
 
 16.01.2014
@@ -7200,6 +9247,16 @@ GS 2014.045
 eingefügt
 
 GS 2014.045
+
+§ 51j
+
+28.01.2021
+
+01.07.2021
+
+aufgehoben
+
+GS 2021.043
 
 § 51k
 
@@ -7221,6 +9278,93 @@ eingefügt
 
 GS 2014.045
 
+§ 51l
+
+28.01.2021
+
+01.07.2021
+
+Titel geändert
+
+GS 2021.043
+
+§ 51l Abs. 1
+
+28.01.2021
+
+01.07.2021
+
+aufgehoben
+
+GS 2021.043
+
+§ 51l Abs. 2
+
+28.01.2021
+
+01.07.2021
+
+aufgehoben
+
+GS 2021.043
+
+§ 51l Abs. 3
+
+28.01.2021
+
+01.07.2021
+
+geändert
+
+GS 2021.043
+
+§ 51l Abs. 3, lit. a.
+
+28.01.2021
+
+01.07.2021
+
+aufgehoben
+
+GS 2021.043
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.778
+
+700
+
+57
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+§ 51l Abs. 3, lit. b.
+
+28.01.2021
+
+01.07.2021
+
+aufgehoben
+
+GS 2021.043
+
+§ 51l Abs. 4
+
+28.01.2021
+
+01.07.2021
+
+aufgehoben
+
+GS 2021.043
+
 § 51m
 
 16.01.2014
@@ -7230,6 +9374,16 @@ GS 2014.045
 eingefügt
 
 GS 2014.045
+
+§ 51m
+
+28.01.2021
+
+01.07.2021
+
+aufgehoben
+
+GS 2021.043
 
 § 51n
 
@@ -7251,7 +9405,37 @@ eingefügt
 
 GS 2014.045
 
+§ 51o
+
+28.01.2021
+
+01.07.2021
+
+aufgehoben
+
+GS 2021.043
+
 § 51p
+
+16.01.2014
+
+01.01.2015
+
+eingefügt
+
+GS 2014.045
+
+§ 51p
+
+28.01.2021
+
+01.07.2021
+
+aufgehoben
+
+GS 2021.043
+
+§ 51q
 
 16.01.2014
 
@@ -7263,13 +9447,23 @@ GS 2014.045
 
 § 51q
 
-16.01.2014
+28.01.2021
 
-01.01.2015
+01.07.2021
 
-eingefügt
+Titel geändert
 
-GS 2014.045
+GS 2021.043
+
+§ 51q Abs. 2
+
+28.01.2021
+
+01.07.2021
+
+geändert
+
+GS 2021.043
 
 § 52
 
@@ -7331,6 +9525,16 @@ eingefügt
 
 GS 2014.045
 
+§ 52b
+
+28.01.2021
+
+01.07.2021
+
+eingefügt
+
+GS 2021.043
+
 § 53 Abs. 1
 
 16.01.2014
@@ -7350,23 +9554,6 @@ GS 2014.045
 geändert
 
 GS 37.85
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.778
-
-700
-
-53
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 Titel 12
 
@@ -7538,6 +9725,16 @@ Inhalt geändert
 
 GS 2017.072
 
+Anhang 1
+
+28.01.2021
+
+01.07.2021
+
+Inhalt geändert
+
+GS 2021.043
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.778
@@ -7554,131 +9751,118 @@ GS-Nr.
 
 32.778
 
-Erlassdatum 28. November 1996 (LRV 1995-180)
+Erlassdatum
+
+28.11.1996 (1995/180, Erlass Polizeigesetz)
+
 In Kraft seit
 
-1. Januar 1998
+01.01.1998
 
 > Übersicht Systematische Gesetzessammlung des Kantons BL
-Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung),
-woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden
-sind. > Mehr
+Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst
+weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an
+den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
 Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
 Datum
 
 GS-Nr.
 
-In Kraft seit
+In Kraft seit Bemerkungen
 
-Bemerkungen
+28.01.2021
+
+2021.043
+
+01.07.2021 2020/399, div. Revisionen PolG (Ausbildung,
+Anbieter etc.)
+
+14.01.2020
+
+2020.xxx
+
+01.01.202x 2020/477, Anpassung an europ. Datenschutzrecht
 
 28.09.2017
 
 2017.072
 
-01.01.2018
-
-LRV 2016-324
+01.01.2018 2016/324, Bedrohungsmanagement, Entbindung Schweigepflicht
 
 16.01.2014
 
 2014.045
 
-01.01.2015
-15.06.2014
-
-LRV 2012-227; Inkraftsetzung zweigeteilt
+01.01.2015 2012/227, Abgrenzung Aufgaben Kanton / Ge15.06.2014 meinden; gestaffeltes Inkrafttreten
 
 08.03.2012
 
 37.893
 
-01.01.2013
-
-wg. Kindesschutz; EG ZGB
+01.01.2013 2011/295, Rev. EG ZGB betr. Kindes-/Erwachsenenschutzrecht
 
 03.03.2011
 
 37.528
 
-01.07.2011
-
-wg. VICLAS-Konkordat
+01.07.2011 2010/224, Beitritt VICLAS-Konkordat
 
 10.02.2011
 
 37.1165
 
-01.01.2013
-
-wg. G Informations- und Datenschutz
+01.01.2013 2010/199, Erlass IDG
 
 23.09.2010
 
 37.276
 
-01.01.2011
-
-wg. Gewalt bei Sportanlässen
-
-12.03.2009
-
-37.85
-
-01.01.2011
-
-mit EG StPO
+01.01.2011 2010/177, Überprüfungsbehörde betr. Polizeigewahrsam für Gewalt bei Sportveranstaltungen
 
 24.09.2009
 
 36.1305
 
-01.01.2010
+01.01.2010 2008/264, Beitritt Hooligankonkordat
 
-wg. Gewalt bei Sportanlässen
+12.03.2009
+
+37.85
+
+01.01.2011 2008/148, Vereinheitlichung Strafprozessrecht
 
 24.04.2008
 
 36.738
 
-01.09.2008
-
-LRV 2007-082
+01.09.2008 2007/082, Totalrevision Verantwortlichkeitsgesetz
 
 16.11.2006
 
 36.214
 
-01.08.2007
-
-LRV 2005-052
+01.08.2007 2005/052, Totalrevision EG ZGB
 
 11.05.2006
 
 35.948
 
-01.10.2006
-
-LRV 2005-193
+01.10.2006 2005/193, Archivierungsgesetz
 
 20.10.2005
 
 35.885
 
-01.07.2006
+01.07.2006 2005/090, Wegweisung, Betretungsverbot etc.
 
 22.02.2001
 
 34.211
 
-01.04.2002
-
-LRV 2000-090
+01.04.2002 2000/090, Weiterführung Gerichtsreform
 
 25.09.1997
 
 32.1008
 
-01.04.1998
-
-LRV 1996-177
+01.04.1998 1996/177, Revision Beamtengesetz
