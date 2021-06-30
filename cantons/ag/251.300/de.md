@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "251.300"
 title: "Einführungsgesetz zur Schweizerischen Jugendstrafprozessordnung"
 lang: "de"
-version: "2017-03-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/251.300/versions/2361/show_as_json"
+version: "2021-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/251.300/versions/3618/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1525"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zur Schweizerischen Jugendstrafprozessordnung
 
 (EG JStPO)
 
-Vom 16.03.2010 (Stand 01.03.2017)
+Vom 16.03.2010 (Stand 01.07.2021)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -176,6 +176,12 @@ beschliesst:
 
 <sup>2</sup> Arrest und Sicherungsmassnahme dürfen nur von der Leitung der Einrichtung oder der Anstalt beziehungsweise deren Stellvertretung angeordnet werden. Die Anordnung anderer Disziplinarstrafen oder -massnahmen kann an andere Mitarbeitende der Einrichtung oder der Anstalt delegiert werden. \*
 
+# 4<sup>bis</sup> Bearbeitung von Personendaten \*
+
+###### § 18a \* Datenbearbeitungs- und Informationssysteme
+
+<sup>1</sup> § 55d EG StPO gilt auch für die Jugendanwaltschaft.
+
 # 5. Übergangs- und Schlussbestimmungen
 
 ###### § 19 Publikation und Inkrafttreten
@@ -213,6 +219,8 @@ Inkrafttreten: 1. Januar 2011[^4]
 | 13.12.2016 | 01.03.2017 | § 18 Abs. 1 | geändert | 2017/1-06 |
 | 13.12.2016 | 01.03.2017 | § 18 Abs. 1<sup>bis</sup> | eingefügt | 2017/1-06 |
 | 13.12.2016 | 01.03.2017 | § 18 Abs. 2 | geändert | 2017/1-06 |
+| 08.12.2020 | 01.07.2021 | Titel 4<sup>bis</sup> | eingefügt | 2021/07-03 |
+| 08.12.2020 | 01.07.2021 | § 18a | eingefügt | 2021/07-03 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -227,6 +235,8 @@ Inkrafttreten: 1. Januar 2011[^4]
 | § 18 Abs. 1 | 13.12.2016 | 01.03.2017 | geändert | 2017/1-06 |
 | § 18 Abs. 1<sup>bis</sup> | 13.12.2016 | 01.03.2017 | eingefügt | 2017/1-06 |
 | § 18 Abs. 2 | 13.12.2016 | 01.03.2017 | geändert | 2017/1-06 |
+| Titel 4<sup>bis</sup> | 08.12.2020 | 01.07.2021 | eingefügt | 2021/07-03 |
+| § 18a | 08.12.2020 | 01.07.2021 | eingefügt | 2021/07-03 |
 
 [^1]: SAR 251.200
 [^2]: SR 312.1
