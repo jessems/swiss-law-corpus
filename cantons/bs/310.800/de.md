@@ -3,68 +3,70 @@ jurisdiction: "BS"
 number: "310.800"
 title: "Verordnung betreffend Ausrichtung von Inkonvenienzentschädigungen für Geburtshilfe und Wochenbettbetreuung"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/194270/de"
+version: "2021-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/310.800/versions/5286/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2914"
-format: "pdf"
+format: "lexwork"
 ---
-
-Geburtshilfe und Wochenbettbetreuung, Entschädigung: Verordnung
 
 310.800
 
-Verordnung betreffend Ausrichtung von Inkonvenienzentschädigungen für
-Geburtshilfe und Wochenbettbetreuung
-Vom 6. Dezember 2011 (Stand 1. Januar 2021)
+Verordnung betreffend Ausrichtung von Inkonvenienzentschädigungen für Geburtshilfe und Wochenbettbetreuung
+
+Vom 6. Dezember 2011 (Stand 1. Juli 2021)
+
 Der Regierungsrat des Kantons Basel-Stadt,
-gestützt auf § 52 des Gesundheitsgesetzes (GesG) vom 21. September 2011 1),
+
+gestützt auf § 52 des Gesundheitsgesetzes (GesG) vom 21. September 2011[^1],
+
 beschliesst:
-§ 1
 
-Inkonvenienzentschädigung
+###### § 1 Inkonvenienzentschädigung
 
-An in eigener fachlicher Verantwortung tätige Geburtshelferinnen und Geburtshelfer, an ambulante
-Einrichtungen der Geburtshilfe oder an Geburtshäuser wird für die Erbringung von ambulanten Leistungen eine Inkonvenienzentschädigung ausgerichtet: 2)
-a) 3)
-für eine Hausgeburt mit Wochenbettbetreuung:
-CHF 650;
-4)
-b)
-für eine Hausgeburt ohne Wochenbettbetreuung:
-CHF 325;
-c) 5)
-für eine Wochenbettbetreuung:
-CHF 325.
-1
+<sup>1</sup> An in eigener fachlicher Verantwortung tätige Geburtshelferinnen und Geburtshelfer, an ambulante Einrichtungen der Geburtshilfe oder an Geburtshäuser wird für die Erbringung von ambulanten Leistungen eine Inkonvenienzentschädigung ausgerichtet: \*
 
-2
+- a) \* für eine Hausgeburt mit Wochenbettbetreuung:
+- b) \* für eine Hausgeburt ohne Wochenbettbetreuung:
+- c) \* für eine Wochenbettbetreuung:
 
-Ausgenommen sind in einer Anstellung tätige Geburtshelferinnen und Geburtshelfer. 6)
+<sup>2</sup> Ausgenommen sind in einer Anstellung tätige Geburtshelferinnen und Geburtshelfer. \*
 
-§ 2
+###### § 2 Wochenbettbetreuung
 
-Wochenbettbetreuung
+<sup>1</sup> Um Anspruch auf Inkonvenienzentschädigung zu begründen, hat die Wochenbettbetreuung spätestens 96 Stunden nach erfolgter Geburt zu beginnen.
 
-Um Anspruch auf Inkonvenienzentschädigung zu begründen, hat die Wochenbettbetreuung spätestens 96 Stunden nach erfolgter Geburt zu beginnen.
-1
+###### § 3 \* Elektronische Abrechnung
 
-Schlussbestimmung
-Diese Verordnung ist zu publizieren; sie wird am 1. Januar 2012 wirksam. Auf den gleichen Zeitpunkt
-wird die Verordnung betreffend Ausrichtung von Inkonvenienzentschädigungen für Hebammen und
-Wochenbettschwestern vom 19. Februar 2008 aufgehoben.
+<sup>1</sup> Die Inkonvenienzentschädigung ist von den in eigener fachlicher Verantwortung tätigen Geburtshelferinnen und Geburtshelfern, von den ambulanten Einrichtungen der Geburtshilfe oder von den Geburtshäusern direkt bei der entsprechenden kantonalen Stelle elektronisch in Rechnung zu stellen. Diese kann Ausnahmen von der Pflicht zur elektronischen Abrechnung vorsehen. Das Gesundheitsdepartement regelt die Einzelheiten der elektronischen Abrechnung in einem Reglement.
 
-1)
-2)
-3)
-4)
-5)
-6)
+*Schlussbestimmung*
 
-SG 300.100.
-Fassung vom 18. Februar 2020, in Kraft seit 1. März 2020 (KB 22.02.2020)
-Fassung vom 12. Januar 2021, in Kraft seit 1. Januar 2021 (KB 16.01.2021)
-Fassung vom 12. Januar 2021, in Kraft seit 1. Januar 2021 (KB 16.01.2021)
-Fassung vom 12. Januar 2021, in Kraft seit 1. Januar 2021 (KB 16.01.2021)
-Eingefügt am 18. Februar 2020, in Kraft seit 1. März 2020 (KB 22.02.2020)
+Diese Verordnung ist zu publizieren; sie wird am 1. Januar 2012 wirksam. Auf den gleichen Zeitpunkt wird die Verordnung betreffend Ausrichtung von Inkonvenienzentschädigungen für Hebammen und Wochenbettschwestern vom 19. Februar 2008 aufgehoben.
 
-1
+KB 10.12.2011
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 06.12.2011 | 01.01.2012 | Erlass | Erstfassung | KB 10.12.2011 |
+| 18.02.2020 | 01.03.2020 | § 1 Abs. 1 | geändert | KB 22.02.2020 |
+| 18.02.2020 | 01.03.2020 | § 1 Abs. 2 | eingefügt | KB 22.02.2020 |
+| 12.01.2021 | 01.01.2021 | § 1 Abs. 1, lit. a) | geändert | KB 16.01.2021 |
+| 12.01.2021 | 01.01.2021 | § 1 Abs. 1, lit. b) | geändert | KB 16.01.2021 |
+| 12.01.2021 | 01.01.2021 | § 1 Abs. 1, lit. c) | geändert | KB 16.01.2021 |
+| 12.01.2021 | 01.07.2021 | § 3 | eingefügt | KB 16.01.2021 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 06.12.2011 | 01.01.2012 | Erstfassung | KB 10.12.2011 |
+| § 1 Abs. 1 | 18.02.2020 | 01.03.2020 | geändert | KB 22.02.2020 |
+| § 1 Abs. 1, lit. a) | 12.01.2021 | 01.01.2021 | geändert | KB 16.01.2021 |
+| § 1 Abs. 1, lit. b) | 12.01.2021 | 01.01.2021 | geändert | KB 16.01.2021 |
+| § 1 Abs. 1, lit. c) | 12.01.2021 | 01.01.2021 | geändert | KB 16.01.2021 |
+| § 1 Abs. 2 | 18.02.2020 | 01.03.2020 | eingefügt | KB 22.02.2020 |
+| § 3 | 12.01.2021 | 01.07.2021 | eingefügt | KB 16.01.2021 |
+
+[^1]: SG 300.100.
