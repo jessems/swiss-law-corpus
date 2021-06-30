@@ -3,303 +3,233 @@ jurisdiction: "BS"
 number: "162.420"
 title: "Verordnung über den Schwangerschafts- und Mutterschaftsurlaub"
 lang: "de"
-version: "2015-10-25"
-source: "https://www.lexfind.ch/tolv/186035/de"
+version: "2021-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/162.420/versions/5775/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4409"
-format: "pdf"
+format: "lexwork"
 ---
 
-Schwangerschafts- und Mutterschaftsurlaub: Verordnung
-
 162.420
 
-Verordnung über den Schwangerschafts- und Mutterschaftsurlaub
-Vom 13. Oktober 1987 (Stand 25. Oktober 2015)
+Verordnung über den Schwangerschafts- und Mutterschaftsurlaub \*
+
+(SMUV)
+
+Vom 13. Oktober 1987 (Stand 1. Juli 2021)
+
 Der Regierungsrat des Kantons Basel-Stadt,
-gestützt auf den § 13 Abs. 2 des Personalgesetzes vom 17. November 1999 1), 2)
+
+gestützt auf den § 13 Abs. 2 des Personalgesetzes vom 17. November 1999[^1], \*
+
 beschliesst:
-§ 1
 
-Geltungsbereich
+###### § 1 Geltungsbereich
 
-Diese Verordnung gilt für alle Mitarbeiterinnen, die in einem Anstellungsverhältnis zum Kanton Basel-Stadt stehen, sofern das Anstellungsverhältnis bis zum Antritt des Schwangerschaftsurlaubes mehr
-als drei Monate gedauert hat oder für mehr als drei Monate eingegangen wurde. 3)
-2
-Als Mitarbeiterinnen gelten auch Mitarbeiterinnen auf Durchgangspositionen, Schülerinnen, Lehrlinge, Praktikantinnen oder Volontärinnen. 4)
-3
-Dauerte das Anstellungsverhältnis bis zum Antritt des Schwangerschaftsurlaubes weniger als drei
-Monate oder wurde für weniger als drei Monate eingegangen, so finden die Leistungsvoraussetzungen
-des Erwerbsersatzgesetzes Anwendung. Der Lohnanspruch reduziert sich auf 80%. 5)
-4
-Bei befristeten Arbeitsverhältnissen endet der Lohnanspruch mit Ablauf der Befristung. 6)
-1
+<sup>1</sup> Diese Verordnung gilt für alle Mitarbeiterinnen, die in einem Anstellungsverhältnis zum Kanton Basel-Stadt stehen, sofern das Anstellungsverhältnis bis zum Antritt des Schwangerschaftsurlaubes mehr als drei Monate gedauert hat oder für mehr als drei Monate eingegangen wurde. \*
 
-§ 2
+<sup>2</sup> Als Mitarbeiterinnen gelten auch Mitarbeiterinnen auf Durchgangspositionen, Schülerinnen, Lehrlinge, Praktikantinnen oder Volontärinnen. \*
 
-Dauer
+<sup>3</sup> Dauerte das Anstellungsverhältnis bis zum Antritt des Schwangerschaftsurlaubes weniger als drei Monate oder wurde für weniger als drei Monate eingegangen, so finden die Leistungsvoraussetzungen des Erwerbsersatzgesetzes Anwendung. Der Lohnanspruch reduziert sich auf 80%. \*
 
-Der Mitarbeiterin wird auf die Niederkunft hin ein bezahlter Schwangerschafts- und Mutterschaftsurlaub von sechzehn Wochen gewährt. Der Schwangerschaftsurlaub beginnt frühestens zwei Wochen
-vor der voraussichtlichen Niederkunft. Der Mutterschaftsurlaub dauert mindestens vierzehn Wochen.
-Er kann – unter Verzicht auf einen Schwangerschaftsurlaub – höchstens sechzehn Wochen nach der
-Niederkunft dauern. 7)
-2
-Die individuelle Regelung des Schwangerschafts- und/oder Mutterschaftsurlaubes ist spätestens vier
-Monate vor der voraussichtlichen Niederkunft mit dem Vorgesetzten bzw. der Vorgesetzten und dem
-Personalchef bzw. der Personalchefin schriftlich zu vereinbaren. Über den voraussichtlichen Termin
-der Niederkunft ist ein Arztzeugnis vorzulegen. 8)
-3
-Der Anspruch auf bezahlten Mutterschaftsurlaub entsteht: 9)
-a)
-wenn das Kind lebensfähig geboren wird; oder
-1
+<sup>4</sup> Bei befristeten Arbeitsverhältnissen endet der Lohnanspruch mit Ablauf der Befristung. \*
 
-1)
-2)
-3)
-4)
-5)
+###### § 2 Dauer
 
-6)
+<sup>1</sup> Der Mitarbeiterin wird auf die Niederkunft hin ein bezahlter Schwangerschafts- und Mutterschaftsurlaub von 16 Wochen gewährt. Der Schwangerschaftsurlaub beginnt frühestens zwei Wochen vor der voraussichtlichen Niederkunft. Der Mutterschaftsurlaub dauert mindestens 14 Wochen. Er kann – unter Verzicht auf einen Schwangerschaftsurlaub – höchstens 16 Wochen nach der Niederkunft und bei einer Verlängerung gemäss § 2a höchstens 24 Wochen dauern. \*
 
-7)
+<sup>2</sup> Die individuelle Regelung des Schwangerschafts- und/oder Mutterschaftsurlaubs ist spätestens vier Monate vor der voraussichtlichen Niederkunft mit der Vorgesetzten bzw. dem Vorgesetzten und der Personalchefin bzw. dem Personalchef schriftlich zu vereinbaren. Über den voraussichtlichen Termin der Niederkunft ist ein Arztzeugnis vorzulegen. \*
 
-8)
-9)
+<sup>3</sup> Der Anspruch auf bezahlten Mutterschaftsurlaub entsteht: \*
 
-SG 162.100.
-Ingress in der Fassung des RRB vom 6. 6. 2000 (wirksam seit 1. 7. 2000).
-§ 1 Abs. 1 in der Fassung des RRB vom 6. 6. 2000 (wirksam seit 1. 7. 2000).
-§ 1 Abs. 2 in der Fassung des RRB vom 6. 6. 2000 (wirksam seit 1. 7. 2000).
-§ 1 Abs. 3 beigefügt durch RRB vom 22. 3. 2005 (wirksam seit 26. 3. 2005, publiziert am 31. 3. 2005). Abschnitt II des RRB enthält folgende
-Übergangsbestimmung: Individuelle Vereinbarungen betreffend Bezug des Schwangerschafts- und/oder Mutterschaftsurlaubes zwischen der
-bzw. den Vorgesetzten bzw. dezentralen Personalverantwortlichen und der schwangeren Mitarbeiterin, die vor dem 26. März 2005 getroffen
-wurden, gehen den Bestimmungen der vorliegenden Verordnungsänderung vor. Der Schwangerschafts- und Mutterschaftsurlaub von insgesamt
-16 Wochen kann dadurch aber nicht verlängert werden.
-§ 1 Abs. 4 beigefügt durch RRB vom 22. 3. 2005 (wirksam seit 26. 3. 2005, publiziert am 31. 3. 2005). Abschnitt II des RRB enthält folgende
-Übergangsbestimmung: Individuelle Vereinbarungen betreffend Bezug des Schwangerschafts- und/oder Mutterschaftsurlaubes zwischen der
-bzw. den Vorgesetzten bzw. dezentralen Personalverantwortlichen und der schwangeren Mitarbeiterin, die vor dem 26. März 2005 getroffen
-wurden, gehen den Bestimmungen der vorliegenden Verordnungsänderung vor. Der Schwangerschafts- und Mutterschaftsurlaub von insgesamt
-16 Wochen kann dadurch aber nicht verlängert werden.
-§ 2 Abs. 1 in der Fassung des RRB vom 22. 3. 2005 (wirksam seit 26. 3. 2005, publiziert am 31. 3. 2005). Abschnitt II dieses RRB enthält fol gende Übergangsbestimmung: Individuelle Vereinbarungen betreffend Bezug des Schwangerschafts- und/oder Mutterschaftsurlaubes zwischen
-der bzw. den Vorgesetzten bzw. dezentralen Personalverantwortlichen und der schwangeren Mitarbeiterin, die vor dem 26. März 2005 getroffen
-wurden, gehen den Bestimmungen der vorliegenden Verordnungsänderung vor. Der Schwangerschafts- und Mutterschaftsurlaub von insgesamt
-16 Wochen kann dadurch aber nicht verlängert werden.
-§ 2 Abs. 2 in der Fassung des RRB vom 23. 7. 1991 (wirksam seit 28. 7. 1991).
-§ 2 Abs. 3 in der Fassung des RRB vom 22. 3. 2005 (wirksam seit 26. 3. 2005, publiziert am 31. 3. 2005). Abschnitt II dieses RRB enthält fol gende Übergangsbestimmung: Individuelle Vereinbarungen betreffend Bezug des Schwangerschafts- und/oder Mutterschaftsurlaubes zwischen
-der bzw. den Vorgesetzten bzw. dezentralen Personalverantwortlichen und der schwangeren Mitarbeiterin, die vor dem 26. März 2005 getroffen
-wurden, gehen den Bestimmungen der vorliegenden Verordnungsänderung vor. Der Schwangerschafts- und Mutterschaftsurlaub von insgesamt
-16 Wochen kann dadurch aber nicht verlängert werden.
+- a) wenn das Kind lebensfähig geboren wird; oder
+- b) wenn die Schwangerschaft mindestens 23 Wochen gedauert hat.
 
-1
+Eine verspätete Geburt zieht keine Kürzung des vereinbarten Mutterschaftsurlaubs nach sich.
 
-Schwangerschafts- und Mutterschaftsurlaub: Verordnung
+<sup>4</sup> Krankheit oder Unfall nach Antritt des Mutterschaftsurlaubs verlängert den Urlaub nicht. \*
 
-b)
+<sup>5</sup> Mitarbeiterinnen, die sich für einen Schwangerschaftsurlaub entscheiden und krank werden oder verunfallen, haben Anspruch auf Verlängerung des Mutterschaftsurlaubs im Ausmass der ärztlich bescheinigten Absenz in den letzten zwei Wochen vor der Niederkunft. \*
 
-162.420
+<sup>6</sup> Wird das Arbeitsverhältnis von der Mitarbeiterin auf den Niederkunftstermin hin aufgelöst bzw. auf deren Wunsch nach dem Mutterschaftsurlaub nicht für mindestens zwölf Wochen fortgesetzt, wird ein bezahlter Urlaub von insgesamt vierzehn Wochen gewährt. Dieser beginnt am Tag der Niederkunft. Der Anspruch auf bezahlten Schwangerschaftsurlaub entfällt. \*
 
-wenn die Schwangerschaft mindestens 23 Wochen gedauert hat.
+<sup>7</sup> Die Gewährung von bezahltem Schwangerschafts- und Mutterschaftsurlaub hat keine Kürzung des Ferienanspruchs zur Folge.
 
-Eine verspätete Geburt zieht keine Kürzung des vereinbarten Mutterschaftsurlaubes nach sich.
-4
-Krankheit oder Unfall nach Antritt des Mutterschaftsurlaubs verlängert den Urlaub nicht. 10)
-5
-Mitarbeiterinnen, die sich für einen Schwangerschaftsurlaub entscheiden und krank werden oder verunfallen, haben Anspruch auf Verlängerung des Mutterschaftsurlaubs im Ausmass der ärztlich bescheinigten Absenz in den letzten zwei Wochen vor der Niederkunft. 11)
-6
-Wird das Arbeitsverhältnis von der Mitarbeiterin auf den Niederkunftstermin hin aufgelöst bzw. auf
-deren Wunsch nach dem Mutterschaftsurlaub nicht für mindestens zwölf Wochen fortgesetzt, wird ein
-bezahlter Urlaub von insgesamt vierzehn Wochen gewährt. Dieser beginnt am Tag der Niederkunft.
-Der Anspruch auf bezahlten Schwangerschaftsurlaub entfällt. 12)
-7
-Die Gewährung von bezahltem Schwangerschafts- und Mutterschaftsurlaub hat keine Kürzung des
-Ferienanspruchs zur Folge.
-§ 2a 13)
-1
+###### § 2a \* Verlängerung des bezahlten Mutterschaftsurlaubs bei längerem Spitalaufenthalt des Neugeborenen \*
 
-Aufschub des bezahlten Mutterschaftsurlaubes bei längerem Spitalaufenthalt des Neugeborenen
+<sup>1</sup> Bei einem Spitalaufenthalt des Neugeborenen verlängert sich der Mutterschaftsurlaub (gleich wie die Ausrichtung der Mutterschaftsentschädigung gemäss Art. 16c Abs. 3 des Erwerbsersatzgesetzes) um die Dauer der Hospitalisierung, höchstens aber um acht Wochen, sofern: \*
 
-Der Beginn des bezahlten Mutterschaftsurlaubes wird aufgeschoben, wenn:
-a)
-die Mutter einen schriftlichen Antrag stellt und
-b) durch ein Arztzeugnis nachgewiesen wird, dass das Neugeborene kurz nach der Geburt mindestens drei Wochen im Spital verbleiben muss.
+- a) \* das Neugeborene unmittelbar nach der Geburt ununterbrochen während mindestens zwei Wochen im Spital verweilt und
+- b) \* der Nachweis vorliegt, dass die Mitarbeiterin vor der Niederkunft bereits beschlossen hatte, ihre Erwerbstätigkeit nach Ende des Mutterschaftsurlaubs fortzusetzen.
 
-Der Aufschub beginnt mit dem Tag der Geburt und endet am Tag, an welchem das Neugeborene zur
-Mutter zurückkehrt oder stirbt.
-2
+<sup>2</sup> Der mindestens zweiwöchige Aufenthalt des Neugeborenen im Spital sowie die effektive Dauer des Spitalaufenthalts des Neugeborenen sind mit ärztlichem Attest zu belegen. \*
 
-§ 2b 14)
+###### § 2b \* Ende des Anspruchs bei Wiederaufnahme der Arbeit
 
-Ende des Anspruchs bei Wiederaufnahme der Arbeit
+<sup>1</sup> Der Anspruch auf Entschädigung endet vorzeitig am Tag der Wiederaufnahme einer Erwerbstätigkeit, unabhängig vom Beschäftigungsgrad. \*
 
-Der Anspruch auf Entschädigung endet spätestens 16 Wochen nach seinem Beginn. Er endet vorzeitig am Tag der Wiederaufnahme einer Erwerbstätigkeit, unabhängig vom Beschäftigungsgrad.
-1
+###### § 3 \* Stillurlaub
 
-§ 3 15)
+###### § 4 Sicherung des Arbeitsplatzes
 
-Stillurlaub
+<sup>1</sup> Für die Zeit eines bezahlten Schwangerschafts- und Mutterschaftsurlaubs sowie eines aufgrund einer ärztlichen Bescheinigung bewilligten längeren Urlaubs wird der Mitarbeiterin der bisherige Arbeitsplatz im Rahmen der betrieblichen Möglichkeiten garantiert.
 
-§ 4
+###### § 5 Änderung des Beschäftigungsgrades
 
-Sicherung des Arbeitsplatzes
+<sup>1</sup> Unter Berücksichtigung der betrieblichen Verhältnisse kann auf Gesuch der Mitarbeiterin für die Zeit der Schwangerschaft der bisherige Beschäftigungsgrad, unter entsprechender Kürzung des Lohnes, reduziert werden. \*
 
-Für die Zeit eines bezahlten Schwangerschafts- und Mutterschaftsurlaubs sowie eines aufgrund einer
-ärztlichen Bescheinigung bewilligten längeren Urlaubs wird der Mitarbeiterin der bisherige Arbeitsplatz im Rahmen der betrieblichen Möglichkeiten garantiert.
-1
+###### § 6 Lohnanspruch
 
-§ 5
+<sup>1</sup> Für die gesamte Dauer des bezahlten Schwangerschafts- und Mutterschaftsurlaubs erhält die Mitarbeiterin unter Vorbehalt von § 7 den vollumfänglichen Lohn. \*
 
-Änderung des Beschäftigungsgrades
+<sup>2</sup> Wird das Arbeitsverhältnis von der Mitarbeiterin auf die Niederkunft hin aufgelöst bzw. nach dem Mutterschaftsurlaub nicht für mindestens zwölf Wochen wieder aufgenommen, so reduziert sich der Lohnanspruch auf vierzehn Wochen ab Niederkunft. \*
 
-Unter Berücksichtigung der betrieblichen Verhältnisse kann auf Gesuch der Mitarbeiterin sowohl für
-die Zeit der Schwangerschaft als auch für die Zeit nach dem Mutterschaftsurlaub der bisherige Be schäftigungsgrad, unter entsprechender Kürzung des Lohnes, reduziert werden.
-1
+<sup>3</sup> Der Lohn, welcher über die 14 Wochen Mutterschaftsurlaub gemäss Abs. 2 hinausgeht, steht unter dem Vorbehalt der Rückforderung bzw. Verrechnung mit Lohnguthaben per Austritt, wenn die Mitarbeiterin die Arbeit nach dem Mutterschaftsurlaub nicht für mindestens zwölf Wochen wieder aufnimmt. \*
 
-10)
-11)
-12)
-13)
+<sup>4</sup> Der für die Dauer des verlängerten Mutterschaftsurlaubs gemäss § 2a geschuldete Lohn ist von der Reduktion des Lohnanspruchs gemäss Abs. 2 nicht betroffen. \*
 
-14)
+###### § 7 \* Berechnung des Lohnes \*
 
-15)
+<sup>1</sup> … \*
 
-§ 2 Abs. 4 in der Fassung des RRB vom 5. 7. 2011 (wirksam seit 10. 7. 2011).
-§ 2 Abs. 5 in der Fassung des RRB vom 5. 7. 2011 (wirksam seit 10. 7. 2011).
-§ 2 Abs. 6 in der Fassung des RRB vom 3. 1. 2006 (wirksam seit 1. 7. 2005, publiziert am 18. 1. 2006).
-§ 2a beigefügt durch RRB vom 22. 3. 2005 (wirksam seit 26. 3. 2005, publiziert am 31. 3. 2005). Abschn. II dieses RRB enthält folgende Übergangsbestimmung: Individuelle Vereinbarungen betreffend Bezug des Schwangerschafts- und/oder Mutterschaftsurlaubes zwischen der bzw. den
-Vorgesetzten bzw. dezentralen Personalverantwortlichen und der schwangeren Mitarbeiterin, die vor dem 26. März 2005 getroffen wurden, gehen den Bestimmungen der vorliegenden Verordnungsänderung vor. Der Schwangerschafts- und Mutterschaftsurlaub von insgesamt 16 Wochen
-kann dadurch aber nicht verlängert werden.
-§ 2b beigefügt durch RRB vom 22. 3. 2005 (wirksam seit 26. 3. 2005, publiziert am 31. 3. 2005). Abschn. II dieses RRB enthält folgende Über gangsbestimmung: Individuelle Vereinbarungen betreffend Bezug des Schwangerschafts- und/oder Mutterschaftsurlaubes zwischen der bzw. den
-Vorgesetzten bzw. dezentralen Personalverantwortlichen und der schwangeren Mitarbeiterin, die vor dem 26. März 2005 getroffen wurden, gehen den Bestimmungen der vorliegenden Verordnungsänderung vor. Der Schwangerschafts- und Mutterschaftsurlaub von insgesamt 16 Wochen
-kann dadurch aber nicht verlängert werden.
-§ 3 aufgehoben durch RRB vom 5. 7. 2011 (wirksam seit 10. 7. 2011).
+<sup>2</sup> Bei wechselndem Beschäftigungsgrad vor Antritt des Schwangerschafts-bzw. des Mutterschaftsurlaubs ist der Durchschnitt der sechs zuvor bezogenen Monatslöhne, zuzüglich Sozialzulagen, für die Berechnung des Lohnanspruches massgebend.
 
-2
+###### § 7a \* Stillzeit
 
-Schwangerschafts- und Mutterschaftsurlaub: Verordnung
+<sup>1</sup> Nimmt die Mitarbeiterin ihre Tätigkeit wieder auf, ist ihr während des ersten Lebensjahres des Kindes für das Stillen oder für das Abpumpen von Milch erforderliche Zeit freizugeben. Davon wird als bezahlte Arbeitszeit angerechnet: \*
 
-§ 6
+- a. \* bei einer täglichen Arbeitszeit von bis zu 4.2 Stunden:
+- b. \* bei einer täglichen Arbeitszeit von mehr als 4.2 Stunden:
+- c. \* bei einer täglichen Arbeitszeit von mehr als 7 Stunden:
 
-162.420
+<sup>2</sup> Die Anrechnung der Arbeitszeit erfolgt unabhängig davon, ob die Mitarbeiterin den Arbeitsplatz verlässt. \*
 
-Lohnanspruch
+<sup>3</sup> Die Mitarbeiterin darf mit der Stillzeit keine positive Gleitzeit generieren. \*
 
-Für die gesamte Dauer des bezahlten Schwangerschafts- und Mutterschaftsurlaubs erhält die Mitarbeiterin unter Vorbehalt von § 7 den vollumfänglichen Lohn. 16)
-2
-Wird das Arbeitsverhältnis von der Mitarbeiterin auf die Niederkunft hin aufgelöst bzw. nach dem
-Mutterschaftsurlaub nicht für mindestens zwölf Wochen wieder aufgenommen, so reduziert sich der
-Lohnanspruch auf vierzehn Wochen ab Niederkunft. 17)
-1
+<sup>4</sup> Schwangere Frauen und stillende Mütter dürfen nicht über die vereinbarte ordentliche Dauer der täglichen Arbeit hinaus beschäftigt werden, jedoch keinesfalls über 9 Stunden hinaus. \*
 
-§ 7 18)
+###### § 7b \* …
 
-Berechnung und Ausrichtung des Lohnes
+###### § 7c \* …
 
-Der Lohn, welcher über die vierzehn Wochen Mutterschaftsurlaub hinausgeht, steht unter dem Vor behalt der Rückforderung bzw. der Verrechnung mit Lohnguthaben per Austritt, wenn die Mitarbeiterin die Arbeit nach dem Mutterschaftsurlaub nicht für mindestens zwölf Wochen wieder aufnimmt.
-2
-Bei wechselndem Beschäftigungsgrad vor Antritt des Schwangerschafts-bzw. des Mutterschaftsurlaubs ist der Durchschnitt der sechs zuvor bezogenen Monatslöhne, zuzüglich Sozialzulagen, für die
-Berechnung des Lohnanspruches massgebend.
-1
+###### § 8 \* Schlussbestimmung
 
-§ 7a 19)
+<sup>1</sup> Dieser Verordnung bleiben die Bestimmungen der Verordnung betreffend Ferien und Urlaub der Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt vorbehalten.
 
-Stillzeit
+###### § 9 Aufhebung und Änderung bisherigen Rechts
 
-Nimmt die Mitarbeiterin ihre Tätigkeit wieder auf, ist ihr während des ersten Lebensjahres des Kindes für das Stillen oder für das Abpumpen von Milch erforderliche Zeit freizugeben. Davon wird als
-bezahlte Arbeitszeit angerechnet: 20)
-a. 21) bei einer täglichen Arbeitszeit von bis zu 4.2 Stunden:
-30 Minuten
-b. 22) bei einer täglichen Arbeitszeit von mehr als 4.2 Stunden:
-60 Minuten
-23)
-c.
-bei einer täglichen Arbeitszeit von mehr als 7 Stunden:
-90 Minuten
-1
+<sup>1</sup> ...[^2]
 
-Die Anrechnung der Arbeitszeit erfolgt unabhängig davon, ob die Mitarbeiterin den Arbeitsplatz verlässt. 24)
-3
-Die Mitarbeiterin darf mit der Stillzeit keine positive Gleitzeit generieren. 25)
-4
-Schwangere Frauen und stillende Mütter dürfen nicht über die vereinbarte ordentliche Dauer der täglichen Arbeit hinaus beschäftigt werden, jedoch keinesfalls über 9 Stunden hinaus. 26)
-2
+<sup>2</sup> ...[^3]
 
-§ 7b 27)
-
-Stillen am Arbeitsort
-
-§ 7c 28)
-
-Stillen ausserhalb des Arbeitsortes
-
-§ 8 29)
-
-Schlussbestimmung
-
-Dieser Verordnung bleiben die Bestimmungen der Verordnung betreffend Ferien und Urlaub der
-Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt vorbehalten.
-1
-
-16)
-
-17)
-18)
-19)
-20)
-21)
-22)
-23)
-24)
-25)
-26)
-27)
-28)
-29)
-
-§ 6 Abs. 1 in der Fassung des RRB vom 22. 3. 2005 (wirksam seit 26. 3. 2005, publiziert am 31. 3. 2005). Abschn. II dieses RRB enthält folgen de Übergangsbestimmung: Individuelle Vereinbarungen betreffend Bezug des Schwangerschafts- und/oder Mutterschaftsurlaubes zwischen der
-bzw. den Vorgesetzten bzw. dezentralen Personalverantwortlichen und der schwangeren Mitarbeiterin, die vor dem 26. März 2005 getroffen
-wurden, gehen den Bestimmungen der vorliegenden Verordnungsänderung vor. Der Schwangerschafts- und Mutterschaftsurlaub von insgesamt
-16 Wochen kann dadurch aber nicht verlängert werden.
-§ 6 Abs. 2 in der Fassung des RRB vom 3. 1. 2006 (wirksam seit 1. 7. 2005, publiziert am 18. 1. 2006).
-§ 7 in der Fassung des RRB vom 3. 1. 2006 (wirksam seit 1. 7. 2005, publiziert am 18. 1. 2006).
-§ 7a eingefügt durch RRB vom 5. 7. 2011 (wirksam seit 10. 7. 2011).
-Fassung vom 20. Oktober 2015, wirksam seit 25. Oktober 2015 (KB 24.10.2015)
-Eingefügt am 20. Oktober 2015, wirksam seit 25. Oktober 2015 (KB 24.10.2015)
-Eingefügt am 20. Oktober 2015, wirksam seit 25. Oktober 2015 (KB 24.10.2015)
-Eingefügt am 20. Oktober 2015, wirksam seit 25. Oktober 2015 (KB 24.10.2015)
-Eingefügt am 20. Oktober 2015, wirksam seit 25. Oktober 2015 (KB 24.10.2015)
-Eingefügt am 20. Oktober 2015, wirksam seit 25. Oktober 2015 (KB 24.10.2015)
-Eingefügt am 20. Oktober 2015, wirksam seit 25. Oktober 2015 (KB 24.10.2015)
-Aufgehoben am 20. Oktober 2015, wirksam seit 25. Oktober 2015 (KB 24.10.2015)
-Aufgehoben am 20. Oktober 2015, wirksam seit 25. Oktober 2015 (KB 24.10.2015)
-§ 8 in der Fassung des RRB vom 6. 6. 2000 (wirksam seit 1. 7. 2000).
-
-3
-
-Schwangerschafts- und Mutterschaftsurlaub: Verordnung
-
-§ 9
-
-162.420
-
-Aufhebung und Änderung bisherigen Rechts
-
-... 30)
-... 31)
-3
-Der Regierungsratsbeschluss Nr. 2338 vom 12. Juli 1977 über den Schwangerschaftsurlaub 32) wird
-aufgehoben.
-1
-2
+<sup>3</sup> Der Regierungsratsbeschluss Nr. 2338 vom 12. Juli 1977 über den Schwangerschaftsurlaub[^4] wird aufgehoben.
 
 Diese Verordnung ist zu publizieren; sie wird auf den 1. November 1987 wirksam.
 
-30)
-31)
-32)
+KB 17.10.1987
 
-§ 9 Abs. 1: Die Änderung wird hier nicht abgedruckt.
-§ 9 Abs. 2: Die Änderung wird hier nicht abgedruckt.
-Nicht publiziert.
+# Änderungstabelle - Nach Beschluss
 
-4
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 13.10.1987 | 01.11.1987 | Erlass | Erstfassung | KB 17.10.1987 |
+| 23.07.1991 | 28.07.1991 | § 2 Abs. 2 | geändert | - |
+| 06.06.2000 | 01.07.2000 | Ingress | geändert | - |
+| 06.06.2000 | 01.07.2000 | § 1 Abs. 1 | geändert | - |
+| 06.06.2000 | 01.07.2000 | § 1 Abs. 2 | geändert | - |
+| 06.06.2000 | 01.07.2000 | § 8 | totalrevidiert | - |
+| 22.03.2005 | 26.03.2005 | § 1 Abs. 3 | geändert | - |
+| 22.03.2005 | 26.03.2005 | § 1 Abs. 4 | geändert | - |
+| 22.03.2005 | 26.03.2005 | § 2 Abs. 1 | geändert | - |
+| 22.03.2005 | 26.03.2005 | § 2 Abs. 3 | geändert | - |
+| 22.03.2005 | 26.03.2005 | § 2a | eingefügt | - |
+| 22.03.2005 | 26.03.2005 | § 2b | eingefügt | - |
+| 22.03.2005 | 26.03.2005 | § 6 Abs. 1 | geändert | - |
+| 03.01.2006 | 01.07.2005 | § 2 Abs. 6 | geändert | - |
+| 03.01.2006 | 01.07.2005 | § 6 Abs. 2 | geändert | - |
+| 03.01.2006 | 01.07.2005 | § 7 | totalrevidiert | - |
+| 05.07.2011 | 10.07.2011 | § 2 Abs. 4 | geändert | - |
+| 05.07.2011 | 10.07.2011 | § 2 Abs. 5 | geändert | - |
+| 05.07.2011 | 10.07.2011 | § 3 | aufgehoben | - |
+| 05.07.2011 | 10.07.2011 | § 7a | eingefügt | - |
+| 05.07.2011 | 10.07.2011 | § 7b | eingefügt | - |
+| 05.07.2011 | 10.07.2011 | § 7c | eingefügt | - |
+| 20.10.2015 | 25.10.2015 | § 7a Abs. 1 | geändert | KB 24.10.2015 |
+| 20.10.2015 | 25.10.2015 | § 7a Abs. 1, lit. a. | eingefügt | KB 24.10.2015 |
+| 20.10.2015 | 25.10.2015 | § 7a Abs. 1, lit. b. | eingefügt | KB 24.10.2015 |
+| 20.10.2015 | 25.10.2015 | § 7a Abs. 1, lit. c. | eingefügt | KB 24.10.2015 |
+| 20.10.2015 | 25.10.2015 | § 7a Abs. 2 | eingefügt | KB 24.10.2015 |
+| 20.10.2015 | 25.10.2015 | § 7a Abs. 3 | eingefügt | KB 24.10.2015 |
+| 20.10.2015 | 25.10.2015 | § 7a Abs. 4 | eingefügt | KB 24.10.2015 |
+| 20.10.2015 | 25.10.2015 | § 7b | aufgehoben | KB 24.10.2015 |
+| 20.10.2015 | 25.10.2015 | § 7c | aufgehoben | KB 24.10.2015 |
+| 24.11.2020 | 01.07.2021 | Erlasstitel | geändert | KB 28.11.2020 |
+| 24.11.2020 | 01.07.2021 | § 5 Abs. 1 | geändert | KB 28.11.2020 |
+| 22.06.2021 | 01.07.2021 | § 2 Abs. 1 | geändert | KB 26.06.2021 |
+| 22.06.2021 | 01.07.2021 | § 2 Abs. 2 | geändert | KB 26.06.2021 |
+| 22.06.2021 | 01.07.2021 | § 2 Abs. 3 | geändert | KB 26.06.2021 |
+| 22.06.2021 | 01.07.2021 | § 2a | Titel geändert | KB 26.06.2021 |
+| 22.06.2021 | 01.07.2021 | § 2a Abs. 1 | geändert | KB 26.06.2021 |
+| 22.06.2021 | 01.07.2021 | § 2a Abs. 1, lit. a) | geändert | KB 26.06.2021 |
+| 22.06.2021 | 01.07.2021 | § 2a Abs. 1, lit. b) | geändert | KB 26.06.2021 |
+| 22.06.2021 | 01.07.2021 | § 2a Abs. 2 | geändert | KB 26.06.2021 |
+| 22.06.2021 | 01.07.2021 | § 2b Abs. 1 | geändert | KB 26.06.2021 |
+| 22.06.2021 | 01.07.2021 | § 6 Abs. 3 | eingefügt | KB 26.06.2021 |
+| 22.06.2021 | 01.07.2021 | § 6 Abs. 4 | eingefügt | KB 26.06.2021 |
+| 22.06.2021 | 01.07.2021 | § 7 | Titel geändert | KB 26.06.2021 |
+| 22.06.2021 | 01.07.2021 | § 7 Abs. 1 | aufgehoben | KB 26.06.2021 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 13.10.1987 | 01.11.1987 | Erstfassung | KB 17.10.1987 |
+| Erlasstitel | 24.11.2020 | 01.07.2021 | geändert | KB 28.11.2020 |
+| Ingress | 06.06.2000 | 01.07.2000 | geändert | - |
+| § 1 Abs. 1 | 06.06.2000 | 01.07.2000 | geändert | - |
+| § 1 Abs. 2 | 06.06.2000 | 01.07.2000 | geändert | - |
+| § 1 Abs. 3 | 22.03.2005 | 26.03.2005 | geändert | - |
+| § 1 Abs. 4 | 22.03.2005 | 26.03.2005 | geändert | - |
+| § 2 Abs. 1 | 22.03.2005 | 26.03.2005 | geändert | - |
+| § 2 Abs. 1 | 22.06.2021 | 01.07.2021 | geändert | KB 26.06.2021 |
+| § 2 Abs. 2 | 23.07.1991 | 28.07.1991 | geändert | - |
+| § 2 Abs. 2 | 22.06.2021 | 01.07.2021 | geändert | KB 26.06.2021 |
+| § 2 Abs. 3 | 22.03.2005 | 26.03.2005 | geändert | - |
+| § 2 Abs. 3 | 22.06.2021 | 01.07.2021 | geändert | KB 26.06.2021 |
+| § 2 Abs. 4 | 05.07.2011 | 10.07.2011 | geändert | - |
+| § 2 Abs. 5 | 05.07.2011 | 10.07.2011 | geändert | - |
+| § 2 Abs. 6 | 03.01.2006 | 01.07.2005 | geändert | - |
+| § 2a | 22.03.2005 | 26.03.2005 | eingefügt | - |
+| § 2a | 22.06.2021 | 01.07.2021 | Titel geändert | KB 26.06.2021 |
+| § 2a Abs. 1 | 22.06.2021 | 01.07.2021 | geändert | KB 26.06.2021 |
+| § 2a Abs. 1, lit. a) | 22.06.2021 | 01.07.2021 | geändert | KB 26.06.2021 |
+| § 2a Abs. 1, lit. b) | 22.06.2021 | 01.07.2021 | geändert | KB 26.06.2021 |
+| § 2a Abs. 2 | 22.06.2021 | 01.07.2021 | geändert | KB 26.06.2021 |
+| § 2b | 22.03.2005 | 26.03.2005 | eingefügt | - |
+| § 2b Abs. 1 | 22.06.2021 | 01.07.2021 | geändert | KB 26.06.2021 |
+| § 3 | 05.07.2011 | 10.07.2011 | aufgehoben | - |
+| § 5 Abs. 1 | 24.11.2020 | 01.07.2021 | geändert | KB 28.11.2020 |
+| § 6 Abs. 1 | 22.03.2005 | 26.03.2005 | geändert | - |
+| § 6 Abs. 2 | 03.01.2006 | 01.07.2005 | geändert | - |
+| § 6 Abs. 3 | 22.06.2021 | 01.07.2021 | eingefügt | KB 26.06.2021 |
+| § 6 Abs. 4 | 22.06.2021 | 01.07.2021 | eingefügt | KB 26.06.2021 |
+| § 7 | 03.01.2006 | 01.07.2005 | totalrevidiert | - |
+| § 7 | 22.06.2021 | 01.07.2021 | Titel geändert | KB 26.06.2021 |
+| § 7 Abs. 1 | 22.06.2021 | 01.07.2021 | aufgehoben | KB 26.06.2021 |
+| § 7a | 05.07.2011 | 10.07.2011 | eingefügt | - |
+| § 7a Abs. 1 | 20.10.2015 | 25.10.2015 | geändert | KB 24.10.2015 |
+| § 7a Abs. 1, lit. a. | 20.10.2015 | 25.10.2015 | eingefügt | KB 24.10.2015 |
+| § 7a Abs. 1, lit. b. | 20.10.2015 | 25.10.2015 | eingefügt | KB 24.10.2015 |
+| § 7a Abs. 1, lit. c. | 20.10.2015 | 25.10.2015 | eingefügt | KB 24.10.2015 |
+| § 7a Abs. 2 | 20.10.2015 | 25.10.2015 | eingefügt | KB 24.10.2015 |
+| § 7a Abs. 3 | 20.10.2015 | 25.10.2015 | eingefügt | KB 24.10.2015 |
+| § 7a Abs. 4 | 20.10.2015 | 25.10.2015 | eingefügt | KB 24.10.2015 |
+| § 7b | 05.07.2011 | 10.07.2011 | eingefügt | - |
+| § 7b | 20.10.2015 | 25.10.2015 | aufgehoben | KB 24.10.2015 |
+| § 7c | 05.07.2011 | 10.07.2011 | eingefügt | - |
+| § 7c | 20.10.2015 | 25.10.2015 | aufgehoben | KB 24.10.2015 |
+| § 8 | 06.06.2000 | 01.07.2000 | totalrevidiert | - |
+
+[^1]: SG 162.100
+[^2]: § 9 Abs. 1: Die Änderung wird hier nicht abgedruckt.
+[^3]: § 9 Abs. 2: Die Änderung wird hier nicht abgedruckt.
+[^4]: Nicht publiziert.
