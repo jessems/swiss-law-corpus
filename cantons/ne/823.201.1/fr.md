@@ -1,327 +1,153 @@
 ---
 jurisdiction: "NE"
 number: "823.201.1"
-title: "Arrêté fixant les limites financières et les montants d'aide des mesures d'intégration professionnelle"
+title: "Arrêté fixant les limites financières et les montants d’aide des mesures d’intégration professionnelles"
 lang: "fr"
-version: "2021-04-01"
-source: "https://www.lexfind.ch/tolv/206458/fr"
+version: "2021-07-01"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/823.201.1.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10043"
-format: "pdf"
+format: "portal-html"
 ---
 
-823.201.1
-20
-décembre
-2006
-
-Arrêté
-fixant les limites financières et les montants d'aide des
-mesures d'intégration professionnelle (AMIP)
-
-Etat au
-1er avril 2021
-
-Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi sur l'emploi et l'assurance-chômage (LEmpl), du 25 mai 20041);
-vu le règlement concernant les mesures d’intégration professionnelle (RMIP),
-du 20 décembre 20062);
-sur la proposition du conseiller d'Etat, chef du Département de l'économie,
-arrête:
-
-CHAPITRE PREMIER
-Mesures en faveur des demandeurs d’emploi
-Section 1: Subventionnement des placements en programmes d’emplois
-temporaires pour demandeurs d’emploi3)
-Article premier à 104)
-Limites de frais de
-déplacement et de
-repas
-
-Art. 115) 1A moins qu’un trajet à pieds ne soit plus efficient, le bénéficiaire d’une
-mesure d’intégration professionnelle peut bénéficier du remboursement, par le
-service de l'emploi, des frais de déplacement destinés à rejoindre le lieu de la
-mesure d’intégration professionnelle, sur la base de ses dépenses effectives,
-selon les modalités suivantes:
-a) sous réserve de la lettre b, le remboursement se fait, dans la limite du tarif
-des transports publics le plus économique (Onde verte ou tarifs CFF);
-b) lorsque les horaires de la mesure d’intégration professionnelle sont
-incompatibles avec les horaires des transports publics, ou lorsque le lieu de
-domicile ou le lieu de travail n'est pas desservi par les transports publics, le
-remboursement se fait en fonction du nombre de kilomètres parcourus, à
-raison de 0,65 francs le kilomètre.
-2
-
-Un montant de 10 francs par repas, mais au maximum de 200 francs par mois,
-est alloué pour les repas qui ne peuvent être pris à domicile lorsque la mesure
-d’intégration professionnelle s’étend sur des journées complètes. Lorsque la
-mesure d’intégration professionnelle dispose d'une cantine, les frais de repas
-sont payés directement au prestataire.
-FO 2006 No98
-1) RSN 813.10
-2) RSN 823.201
-3) Teneur selon A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1 er janvier 2014 et A du
-21 septembre 2016 (FO 2016 N° 38) avec effet immédiat
-4) Abrogés par A du 21 septembre 2016 (FO 2016 N° 38) avec effet immédiat
-5) Teneur selon A du 21 septembre 2016 (FO 2016 N° 38) avec effet immédiat et A du 17 mars
-2021 (FO 2021 N° 11) avec effet au 1er avril 2021
-
-1
-
-823.201.1
-Temps partiel
-
-Art. 126) Une réduction proportionnelle des montants prévus par l’article 11 est
-opérée pour les emplois à temps partiel.
-Art. 137)
-
-Section 2: Subventionnement d'emplois temporaires, de stages en
-entreprise, de stages professionnels dans les administrations cantonales
-et communales (art. 60 et 64a LACI8)) et de semestres de motivation à
-l'attention des jeunes demandeurs d'emploi9)
-Rémunération
-
-Art. 1410) 1La rémunération mensuelle brute versée au bénéficiaire d'un emploi
-temporaire, de stages en entreprise, de stages professionnels dans les
-administrations cantonales et communales (art. 60 et 64a LACI), ou de
-semestres de motivation est déterminée conformément à celle versée au
-bénéficiaire de la même mesure dans le cadre de l'assurance-chômage
-fédérale.
-2
-
-Pour les stages en entreprises privées, l'employeur prend à sa charge au moins
-25% de la rémunération11). Le service de l'emploi règle la procédure par voie de
-directive.
-3
-
-Les articles 11 et 12 sont également applicables par analogie.
-
-Section 3: Subventionnement de mesures de formation au sens de
-l’article 43, alinéa 1, lettres c et d LEmpl et prestations en faveur des
-organisateurs12)
-Montant de l’aide
-
-Art. 1513) 1Le bénéficiaire qui fréquente une mesure de formation au sens de
-l’article 43, alinéa 1, lettres c et d LEmpl, avec l’assentiment de l’autorité
-compétente, peut obtenir la prise en charge des frais d’écolage.
-L’article 11 est applicable par analogie.
-
-2
-
-Section 4: Allocations de formation cantonales (AFOC)
-Montant des
-allocations
-
-Art. 1614) 1L’employeur verse au requérant un salaire effectif composé du
-salaire d’apprenti et du montant des allocations de formation cantonales. Il paie
-les cotisations sociales afférentes au salaire effectif et déduit de la somme
-versée au requérant la part à la charge de ce dernier.
-2
-
-Le salaire d'apprenti est fixé conformément aux articles 64a LACI et 90a
-OACI15).
-
-6)
-
-Teneur selon A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1 er janvier 2014 et A du
-21 septembre 2016 (FO 2016 N° 38) avec effet immédiat
-7) Abrogé par A du 21 septembre 2016 (FO 2016 N° 38) avec effet immédiat
-8) RS 837.0
-9) Teneur selon A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1 er janvier 2014
-10) Teneur selon A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1 er janvier 2014 et A du
-21 septembre 2016 (FO 2016 N° 38) avec effet immédiat
-11) SECO, Circulaire MMT de janvier 2013
-12) Teneur selon A du 21 septembre 2016 (FO 2016 N° 38) avec effet immédiat
-13) Teneur selon A du 21 septembre 2016 (FO 2016 N° 38) avec effet immédiat
-14) Teneur selon A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1er janvier 2014
-15) RS 837.02
-
-2
-
-823.201.1
-Les allocations de formation cantonales sont versées à l’employeur. Elles
-correspondent à la différence entre le salaire effectif et un montant maximum
-fixé par le Conseil fédéral pour l’allocation de formation fédérale.
-3
-
-Section 5: Aide en cas d'insolvabilité de l'employeur
-Art. 1716)
-
-CHAPITRE 2
-Mesures en faveur des employeurs
-Section 1: Allocations d'intégration professionnelle (AIP)
-Montant de
-l’allocation
-
-Art. 18 1Le montant de l’allocation versée à l’employeur engageant des
-demandeurs d’emploi difficiles à placer est de 60% du salaire mensuel brut, mais
-au maximum 2.600 francs par mois.
-2
-
-Cette allocation est versée au maximum douze fois par an. En cas de
-versement d’un treizième salaire, elle peut être allouée 13 fois par an.
-Rémunération
-conforme
-1. CCT ou CTT
-
-Art. 19 Cette contribution est versée pour autant que le salaire octroyé par
-l’employeur s’élève au moins au minimum prévu par une convention collective
-de travail, une convention d'entreprise ou un contrat-type de travail applicable à
-la branche ou à l'entreprise concernée.
-
-2. Salaire d’usage
-
-Art. 20 1Si l'employeur n'est pas soumis à une convention collective de travail
-ou à une convention d'entreprise et qu'aucun contrat-type de travail fixant un
-salaire minimum n'est édicté dans la branche d'activité concernée, le salaire
-d'usage prévu aux alinéas 2, 3 et 4 est applicable.
-2
-
-Le salaire d'usage correspond aux salaires versés dans une branche d'activité
-et une région particulières selon les usages locaux. Il tiendra compte de
-l'expérience professionnelle acquise précédemment et pourra être déterminé
-selon la méthode de l'équation des salaires (développée par l'Observatoire
-Genevois du Marché du Travail) basée sur l'enquête suisse sur les salaires
-(ESS) de l'Office fédéral de la statistique.
-3
-
-Dans tous les cas, il ne pourra être inférieur aux montants suivants (base:
-douze salaires par année):
-a) Personnel faiblement ou non qualifié
-Fr.
-...........................................................................
-b) Personnel qualifié (niveau CFC 3 ou 4 ans ou
-équivalent)
-Fr.
-...........................................................................
-
-3200.– par mois
-
-3600.– par mois
-
-4
-
-De surcroît, la rémunération doit en principe être au minimum équivalente à
-l'indemnité de chômage de la personne concernée.
-
-Section 2: Allocation d'encadrement en entreprise (AEE)
-Montant de
-l’allocation
-16)
-
-Abrogé par A du 14 décembre 2011 (FO 2011 N° 50) avec effet au 1 er janvier 2012
-
-3
-
-823.201.1
-Art. 21 1Une allocation d’un montant de 5.000 francs est versée au début de
-chaque trimestre, à titre de soutien aux frais d'encadrement, à l’employeur qui
-engage au minimum trois demandeurs d’emploi bénéficiant d’AIP.
-Pour trois demandeurs d’emploi supplémentaires engagés, la subvention est
-augmentée de 5.000 francs jusqu'à un maximum de 15.000 francs par trimestre.
-2
-
-Section 3: Encouragement à l'engagement de demandeurs d’emploi âgés
-Durée et montant
-de la contribution
-
-Art. 22 1Le montant de la contribution accordée à l’employeur engageant un
-demandeur d'emploi âgé correspond à la part patronale des cotisations versées
-par l’employeur à la prévoyance professionnelle conformément au règlement de
-la caisse de pension en faveur du demandeur d’emploi engagé.
-2
+19 mai 2021
 
-La contribution peut être accordée pour une durée de:
+Arrêté<br>fixant les limites financières et les montants d’aide des mesures d’intégration professionnelles (AMIP)
 
-a) douze mois si la personne engagée a entre 50 et 54 ans;
-b) dix-huit mois si la personne engagée a entre 55 et 59 ans;
-c) vingt-quatre mois si la personne engagée a plus de 60 ans.
-3
+[^1]
 
-Le montant de la contribution ne peut toutefois excéder 520 francs par mois.
+État au<br>1<sup>er</sup> juillet 2021
 
-4
+Le Conseil d’État de la République et Canton de Neuchâtel,
 
-Les articles 19 et 20, alinéas 1, 2 et 4, sont au surplus applicables.
+vu la loi sur l’emploi et l’assurance-chômage (LEmpl), du 25 mai 2004[^2] ;
 
-Section 4: Mesures de perfectionnement pour les travailleurs actifs
-faiblement qualifiés
-Participation aux
-frais de formation
+vu le règlement concernant les mesures d’intégration professionnelles (RMIP), du 1<sup>er</sup> juillet 2021[^3] ;
 
-Art. 23 Le montant de la participation aux frais de formation tient compte des
-honoraires des formateurs ainsi que des coûts des infrastructures et matériels
-didactiques nécessaires à l'organisation de la formation, à l'exception des
-moyens mis à disposition par l'employeur.
+sur la proposition du conseiller d'État, chef du Département de l’économie et de l’action sociale,
 
-Participation aux
-charges salariales
+arrête :
 
-Art. 24 1Le montant de la participation ne peut excéder le 50% des charges
-salariales supportées par l'employeur pour les jours durant lesquels le travailleur
-participe à la formation.
-2
+# CHAPITRE PREMIER Champ d’application
 
-Dans des cas particuliers, le département peut décider de porter la participation
-figurant au premier alinéa à 75% afin de soutenir notamment des manifestations
-visant à promouvoir la formation continue.
-Critères pour la
-Art. 25 1Le montant de la participation est déterminé en tenant compte:
-fixation du montant
-de la participation a) du degré de fragilité de la situation professionnelle de la personne prenant
+###### Article premier Buts
 
-part à la formation;
-b) du degré d'adéquation de la formation aux attentes du marché du travail;
-c) de la participation qui peut être raisonnablement attendue de la part de
-l'employeur et du travailleur.
-2
+Le présent règlement définit les prestations financières versées au titre des mesures cantonales d’intégration professionnelle (ci-après : mesure) ainsi que la notion de rémunération conforme et précise les sanctions prononcées en application du règlement concernant les mesures d’intégration professionnelle (ci-après : RMIP).
 
-Les articles 19 et 20, alinéas 1 et 2, sont applicables par analogie.
+# CHAPITRE 2 Mesures de base et mesures professionnelles et techniques
 
-CHAPITRE 3
-Dispositions finales
-Disposition
-transitoire
+###### Art. 2 Financement de la mesure – 1. Coûts de la formation
 
-4
+<sup>1</sup> Le financement de la mesure comprend la prise en charge des frais d’écolage, des autres frais nécessaires au suivi de la formation et, cas échéant, des frais d’examen.
 
-Art. 26 1Les demandes en cours lors de l'entrée en vigueur du présent arrêté
-sont soumises au nouveau droit.
+<sup>2</sup> Les mesures collectives sont financées par le service de l’emploi (ci-après : le service) dans le cadre des subventions accordées aux organisateurs.
 
-823.201.1
-2
+<sup>3</sup> Concernant les mesures individuelles, le service paie les coûts directement à l’organisateur de la mesure, sauf si le bénéficiaire s’en est déjà acquitté. Dans ce cas, le service rembourse le montant au bénéficiaire sur remise de la facture correspondante dûment acquittée.
 
-Sous réserve des alinéas 3 et 4, les décisions d'octroi rendues en application
-de l'ancien droit restent en vigueur jusqu'à leur échéance.
-3
+###### Art. 3 2. Frais de déplacement et de repas
 
-Les prolongations et renouvellements des prestations sont accordés selon les
-conditions du nouveau droit.
-4
+<sup>1</sup> Le service participe sur une base forfaitaire aux frais de déplacement et de repas s’ils correspondent à des dépenses effectives et nécessaires au suivi de la mesure.
 
-Les prestations accordées en application de l'ancien droit sans limite de durée
-font l'objet d'une révision en regard du nouveau droit.
-Abrogation
+<sup>2</sup> Si la mesure se déroule dans le canton, le forfait est déterminé en fonction du nombre de jours et du lieu de la mesure, selon les tarifs les plus avantageux, les zones tarifaires établies par la Communauté tarifaire neuchâteloise ONDE VERTE et, cas échéant, les frais de repas. Le service fixe les montants des différents forfaits par voie de directive.
 
-Art. 27 L’arrêté fixant les limites financières et les montants d'aide des
-mesures de crise, du 20 janvier 199917), est abrogé.
+<sup>3</sup> Si la mesure se déroule dans un autre canton, les frais de déplacement sont remboursés sur la base des frais effectifs en transports publics. Les frais de repas sont pris en charge à concurrence 10 francs par jour de fréquentation de la mesure et au maximum 200 francs par mois.
 
-Exécution, entrée
-en vigueur et
-publication
+<sup>4</sup> Dans tous les cas, lorsqu’il n’y a pas de moyens de transport public ou lorsque leur utilisation n’est pas raisonnablement exigible au sens de l’article 85, alinéa 2 OACI, le recours à un véhicule privé peut être autorisé. Le remboursement se fait sur la base de la distance parcourue et s’élève à 65 centimes par kilomètre. Les frais de repas sont pris en charge conformément à l’alinéa 3.
 
-Art. 28
+###### Art. 4 3. Séjours linguistiques
 
-1
+<sup>1</sup> Concernant les séjours linguistiques, la contribution financière cantonale couvre les frais mentionnés à l’article 2, alinéa 1 et ceux relatifs à la conclusion d’une assurance annulation.
 
-Le présent arrêté entre en vigueur le 1er janvier 2007.
+<sup>2</sup> Les frais d’hébergement, de subsistance et de transport, à l’exception des déplacements en Suisse qui sont remboursés conformément à l’article 3, sont intégralement à la charge de la personne.
 
-2
+# CHAPITRE 3 Mesures d’emploi
 
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
+###### Art. 5 Art. 21, al. 1, let. a RMIP – 1. Montant de la contribution
 
-17)
+Le montant de la contribution versée à l’employeur est de 60% du salaire mensuel brut treizième salaire inclus, mais au maximum de 2'600 francs par mois pendant douze mois au plus.
 
-FO 1999 N° 7
+###### Art. 6 2. Détermination de la rémunération conforme (art. 10 RMIP)
 
-5
+<sup>1</sup> Si l’employeur n'est pas soumis à une convention collective de travail et qu'aucun contrat-type de travail fixant un salaire minimum n'est édicté dans la branche d'activité concernée, la rémunération conforme aux usages professionnels et locaux (ci-après : salaire d’usage) est définie aux alinéas 2 et 3.
+
+<sup>2</sup> Le salaire d'usage se détermine sur la base des pratiques relatives aux emplois similaires dans une branche d'activité et tient compte de l'expérience professionnelle. Il peut être déterminé sur la base de l'enquête suisse sur les salaires (ESS) de l'Office fédéral de la statistique ou d’autres outils de calcul de référence.
+
+<sup>3</sup> La rémunération proposée ne pourra être inférieure au salaire minimum neuchâtelois au sens de l’article 32d de la loi sur l’emploi et l’assurance-chômage (LEmpl), du 25 mai 2004 et en principe au montant de l’indemnité de chômage de la personne concernée.
+
+###### Art. 7 Art. 21, al. 1, let. b RMIP
+
+<sup>1</sup> Le montant de la contribution versée à l’employeur correspond à la part patronale des cotisations versées par l’employeur à la prévoyance professionnelle concernant la personne engagée conformément au règlement de la caisse de pension de l’entreprise.
+
+<sup>2</sup> La contribution est accordée pour une durée de :
+
+- a) douze mois si la personne engagée a entre 50 et 54 ans ;
+- b) dix-huit mois si la personne engagée a entre 55 et 59 ans ;
+- c) vingt-quatre mois si la personne engagée a plus de 60 ans.
+
+<sup>3</sup> Le montant de la contribution ne peut toutefois excéder 520 francs par mois.
+
+<sup>4</sup> L’article 6 est applicable.
+
+###### Art. 8 Art. 21, al. 1, let. c RMIP
+
+<sup>1</sup> Le montant de la contribution versée à l’employeur correspond à la différence entre le salaire effectif et le montant maximum fixé par le Conseil fédéral pour l’allocation de formation fédérale au sens de la loi fédérale sur l'assurance-chômage obligatoire et l'indemnité en cas d'insolvabilité (LACI), du 25 juin 1982[^4].
+
+<sup>2</sup> Les articles 66c LACI et 90a OACI[^5] sont applicables par analogie.
+
+###### Art. 9 Art. 21, al. 1, let. d RMIP
+
+<sup>1</sup> Le montant de la contribution versée à l’employeur correspond à tout ou partie des frais de formation visés à l’article 2, à l’exception des frais relatifs au matériel habituellement mis à disposition dans l’entreprise par l’employeur.
+
+<sup>2</sup> L’office du marché du travail (ci-après : l’OMAT) détermine la participation aux frais de formation en fonction de la situation professionnelle de la personne, de l’adéquation de la formation aux attentes du marché du travail et de l’effort qui peut être raisonnablement attendu de la part de l’employeur et du travailleur.
+
+<sup>3</sup> L’article 6 est applicable.
+
+###### Art. 10 Art. 22, al. 1, let. a, c et d RMIP
+
+<sup>1</sup> La personne demandeuse d’emploi qui participe à un programme d’activation et de coaching pour trouver un emploi ou à un cours visant à élaborer un projet d’activité indépendante a droit au financement de la mesure au sens de l’article 2 et à la prise en charge de ses frais de déplacement et de repas au sens et selon les modalités de l’article 3.
+
+<sup>2</sup> La personne demandeuse d’emploi qui participe à un stage d’essai auprès d’un employeur dans le cadre de pourparlers précontractuels a droit à la prise en charge de ses frais de déplacement et de repas au sens et selon les modalités de l’article 3.
+
+###### Art. 11 Art. 22, al. 1, let. b RMIP
+
+La personne demandeuse d’emploi qui accepte un emploi en dehors de la région de son domicile a droit à la prise en charge de ses frais de déplacement et de repas quotidiens au sens et selon les modalités de l’article 3, sur présentation des justificatifs, pendant une durée de trois mois à compter du moment où les rapports de travail débutent, afin de compenser le désavantage financier lié à la distance.
+
+# CHAPITRE 4 Sanctions
+
+###### Art. 12 Art. 29, al. 1, 3 et 4 RMIP
+
+<sup>1</sup> Le montant du remboursement au sens de l’article 29, alinéa 3 RMIP ne peut excéder 10% des coûts de la formation, visés à l’article 2, mais au maximum 1'000 francs. L’alinéa 2 est réservé.
+
+<sup>2</sup> Le taux maximum peut être porté à 30%, mais au maximum 3'000 francs en cas de récidive.
+
+# CHAPITRE 5 Dispositions finales
+
+###### Art. 13 Dispositions transitoires
+
+<sup>1</sup> Les demandes en cours lors de l'entrée en vigueur du présent arrêté sont soumises au nouveau droit.
+
+<sup>2</sup> Sous réserve des alinéas 3 et 4, les décisions d'octroi rendues en application de l'ancien droit restent en vigueur jusqu'à leur échéance.
+
+<sup>3</sup> Les prolongations et renouvellements des prestations sont accordés selon les conditions du nouveau droit.
+
+<sup>4</sup> Les prestations accordées en application de l'ancien droit sans limite de durée font l'objet d'une révision en regard du nouveau droit.
+
+###### Art. 14 Abrogation
+
+Sont abrogés :
+
+- l’arrêté fixant les limites financières et les montants d'aide des mesures d'intégration professionnelle (AMIP), du 20 décembre 2006[^6] ;
+- l’arrêté concernant les stages professionnels dans l'administration cantonale et les administrations communales, du 16 mars 2011[^7].
+
+###### Art. 15 Exécution, entrée en vigueur et publication
+
+<sup>1</sup> Le présent arrêté entre en vigueur le 1<sup>er</sup> juillet 2021.
+
+<sup>2</sup> Il sera publié dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
+
+[^1]: FO 2021 No 20
+[^2]: RSN 813.10
+[^3]: RSN 823.201
+[^4]: RS 837.0
+[^5]: RS 837.02
+[^6]: FO 2006 N° 98
+[^7]: FO 2011 N° 11
