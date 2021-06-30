@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "539c"
 title: "Statut der Universität Luzern"
 lang: "de"
-version: "2021-05-01"
-source: "https://www.lexfind.ch/tolv/206353/de"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/207699/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9909"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 539c
 Statut
 der Universität Luzern
-vom 12. Dezember 2001 (Stand 1. Mai 2021)
+vom 12. Dezember 2001 (Stand 1. Juli 2021)
 
 Der Universitätsrat der Universität Luzern,
 gestützt auf § 16 Absatz 1d des Universitätsgesetzes vom 17. Januar 2000 1,
@@ -664,32 +664,10 @@ Jahren nicht überschreiten. *
 
 12
 
-Nr. 539c
-
 § 23a *
 
-Forschungskommission SNF
-Die Forschungskommission des Schweizerischen Nationalfonds an der Universität Luzern (Forschungskommission SNF) ist für die Zusprache von Forschungsstipendien an
-angehende Forscherinnen und Forscher der Universität Luzern zuständig.
-1
-
-2
-
-Sie nimmt Stellung zu den aus der Universität Luzern beim Schweizerischen Nationalfonds eingereichten Gesuchen für Forschungsstipendien an fortgeschrittene Forscherinnen und Forscher.
-3
-
-Die Forschungskommission SNF besteht aus mindestens zwölf Mitgliedern, wobei die
-Fakultäten angemessen vertreten sind. Sie setzt sich ausschliesslich aus Vertreterinnen
-und Vertretern des professoralen Lehrkörpers zusammen. *
-4
-
-Der Senat wählt die Mitglieder der Forschungskommission SNF auf Vorschlag der Fakultäten für eine Amtsdauer von zwei Jahren. Wiederwahl ist möglich. Die gesamte
-Amtszeit eines Mitgliedes der Forschungskommission SNF darf die Dauer von acht
-Jahren nicht überschreiten. *
-5
-
-Die zuständige Prorektorin oder der zuständige Prorektor leitet die Forschungskommission SNF. Vorbehalten bleibt die Bestätigung durch den Nationalen Forschungsrat des
-Schweizerischen Nationalfonds. *
+Nr. 539c
+…
 
 § 24
 
@@ -718,10 +696,6 @@ Chancengleichheit als Querschnittaufgabe im Sinne der Qualitätsentwicklung in a
 Aufgabenbereichen der Universität. *
 1
 
-Nr. 539c
-
-13
-
 2
 
 Die Gleichstellungskommission besteht aus mindestens sechs Mitgliedern, wobei die
@@ -736,6 +710,10 @@ Rektors auf eine Amtsdauer von zwei Jahren. Eine Wiederwahl ist möglich; die ge
 Amtszeit eines Mitglieds der Gleichstellungskommission darf die Dauer von acht Jahren
 nicht überschreiten. Für die Mitglieder von Amtes wegen gemäss Absatz 2 gilt keine
 Amtszeitbeschränkung. *
+
+Nr. 539c
+
+13
 
 2.3a Ombuds- und Meldestelle *
 § 25a *
@@ -765,11 +743,6 @@ für Hinweise betreffend vermutete oder tatsächliche Regelverstösse und Unrege
 2
 
 Die Meldestelle wird vom Universitätsrat auf Antrag der Präsidentin oder des Präsidenten gewählt. Die Amtsdauer beträgt vier Jahre. Wiederwahl ist möglich.
-
-14
-
-Nr. 539c
-
 3
 
 Meldungen können schriftlich, telefonisch oder in elektronischer Form unterbreitet
@@ -786,6 +759,10 @@ Die Meldestelle legt der Präsidentin oder dem Präsidenten des Universitätsrat
 
 Einzelheiten zu den Zuständigkeiten und zum Verfahren regelt die Rektorin oder der
 Rektor in einer Richtlinie.
+
+14
+
+Nr. 539c
 
 2.4 Bibliothek *
 § 26
@@ -817,14 +794,7 @@ Titularprofessorinnen und -professoren: sie haben sich während längerer Zeit i
 Lehre und Forschung in besonderer Weise verdient gemacht, sie nehmen einen
 Lehr- und Forschungsauftrag wahr oder sind als Lehr- und Forschungsbeauftragte
 angestellt,
-1
-
-Nr. 539c
-
-15
-
 d.
-
 Gastprofessorinnen und -professoren: sie haben als amtierende oder ehemalige
 Professorinnen und Professoren anderer universitärer Hochschulen einen Lehroder Forschungsauftrag an der Universität Luzern; ist ihre Verbindung mit der
 Universität Luzern auf längere Frist angelegt, so werden sie als ständige Gastprofessorinnen oder Gastprofessoren ernannt,
@@ -838,7 +808,14 @@ für eine akademische Lehr- und Forschungstätigkeit; ihre Anstellung kann mit e
 g.
 Honorarprofessorinnen und -professoren: sie haben sich durch hervorragende
 Leistungen um ein Wissenschaftsgebiet verdient gemacht.
+1
+
+Nr. 539c
+
+15
+
 2
+
 Die ordentlichen und die ausserordentlichen Professorinnen und Professoren sind
 grundsätzlich zur Mitarbeit in den Organen der Universität Luzern und zur Übernahme
 von weiteren Aufgaben der Universität Luzern verpflichtet.
@@ -870,10 +847,6 @@ Lehrbeauftragte beteiligen sich im Rahmen eines befristeten oder unbefristeten L
 oder mit den zuständigen Instituts- und Seminarleitungen an der Lehre.
 1
 
-16
-
-Nr. 539c
-
 2
 
 Forschungsbeauftragte betreiben im Rahmen eines befristeten oder unbefristeten Forschungsauftrags eigenverantwortlich Forschung in dem mit der Fakultät vereinbarten
@@ -896,6 +869,11 @@ Hinblick auf die Promotion oder Habilitation eigene Forschungsarbeit.
 3
 
 Wissenschaftliche Assistentinnen und Assistenten mit Promotion führen die Bezeichnung wissenschaftliche Oberassistentin beziehungsweise wissenschaftlicher Oberassistent.
+
+16
+
+Nr. 539c
+
 4
 
 Zeitlich unbefristet angestellte wissenschaftliche Mitarbeiterinnen und Mitarbeiter
@@ -934,10 +912,6 @@ Die Immatrikulation hat spätestens einen Monat nach Semesterbeginn zu erfolgen.
 
 Die Rektorin oder der Rektor entscheidet in besonderen Härtefällen.
 
-Nr. 539c
-
-17
-
 § 32 *
 
 Exmatrikulation
@@ -955,6 +929,10 @@ Mobilitätsstudierende
 Mobilitätsstudierende sind Personen, die an einer anderen in- oder ausländischen Universität immatrikuliert und im Rahmen eines gesamtschweizerisch oder international anerkannten Austauschprogramms oder einer Partnerschaftsvereinbarung der Universität
 Luzern mit einer anderen Universität für Gastsemester an der Universität Luzern eingeschrieben sind.
 1
+
+Nr. 539c
+
+17
 
 2
 
@@ -991,10 +969,6 @@ Gastnebenfachstudierende
 Gastnebenfachstudierende sind Personen, die an einer anderen schweizerischen Universität ihr Hauptfachstudium und an der Universität Luzern ihr Nebenfachstudium absolvieren.
 1
 
-18
-
-Nr. 539c
-
 2
 
 Sie bleiben an ihrer Herkunftsuniversität immatrikuliert und bezahlen dort ihre Studiengebühren.
@@ -1014,6 +988,10 @@ Herkunftsuniversität, eine begrenzte Anzahl Lehrveranstaltungen an der Universi
 
 Studierende für ergänzende Lehrveranstaltungen haben in den besuchten Fächern Anspruch auf Leistungskontrollen, insbesondere Credit-Prüfungen, nicht jedoch auf die
 Ausstellung von Abschlusszeugnissen.
+
+18
+
+Nr. 539c
 
 § 35 *
 
@@ -1049,10 +1027,6 @@ oder die Exmatrikulation für ein oder mehrere Semester oder die dauernde Exmatr
 Zuständig für die Anordnung von Massnahmen ist die Rektorin oder der Rektor. Die
 Fakultäten können entsprechend Antrag stellen.
 
-Nr. 539c
-
-19
-
 3.3 Administratives und technisches Personal
 § 37 *
 1
@@ -1067,6 +1041,10 @@ Personalführung und -entwicklung
 Die Universität fördert die partnerschaftliche und leistungsorientierte Zusammenarbeit
 und Führung sowie die Personalführung und -entwicklung auf allen Stufen.
 1
+
+Nr. 539c
+
+19
 
 § 39 *
 
@@ -1096,10 +1074,6 @@ weiteren Organisationseinheiten in Gleichstellungsfragen.
 
 Der Senat legt Grundsätze für die Gleichstellung der Geschlechter fest.
 
-20
-
-Nr. 539c
-
 § 39a *
 
 Gleichstellung von Behinderten
@@ -1127,6 +1101,10 @@ Benutzung von wissenschaftlichen Einrichtungen
 Die Universitätsangehörigen haben nach Massgabe der jeweiligen Benutzungsordnungen Anspruch auf die Benutzung der Einrichtungen der Universität Luzern.
 1
 
+20
+
+Nr. 539c
+
 § 42
 
 Soziale und kulturelle Einrichtungen
@@ -1145,11 +1123,6 @@ In der Forschung hat die Universität Luzern die Aufgabe, die wissenschaftlichen
 2
 
 Im Rahmen der Forschung sollen interdisziplinäre, inner- und interuniversitäre beziehungsweise hochschulübergreifende Forschungspartnerschaften gefördert und eine entsprechende Forschungszusammenarbeit angestrebt werden.
-
-Nr. 539c
-
-21
-
 3
 
 Die Forscherinnen und Forscher beachten bei ihrer Arbeit die Würde des Menschen
@@ -1185,7 +1158,11 @@ oder deren Arbeiten mitverwendet werden, genannt werden.
 Die Angehörigen der Universität Luzern sind verpflichtet, der Zentral- und Hochschulbibliothek Luzern von jedem selbständigen wissenschaftlichen Werk, das sie während
 ihrer Tätigkeit an der Universität veröffentlichen, unmittelbar nach dessen Publikation
 unentgeltlich drei Exemplare abzugeben. Für Promotionsarbeiten sind die Bestimmungen der jeweiligen Promotionsordnungen zu berücksichtigen.
+
+Nr. 539c
 4
+
+21
 
 Diese Bestimmung gilt für alle Publikationsmedien sinngemäss.
 
@@ -1204,10 +1181,7 @@ Die Fakultäten unterstützen die Studierenden mit Wegleitungen oder Richtlinien
 Aufbau und bei der Gestaltung der Studiengänge.
 1
 
-22
 2
-
-Nr. 539c
 
 Sie sorgen für die Beratung der Studierenden in Fragen ihrer Studien.
 
@@ -1240,6 +1214,10 @@ Angehörigen des wissenschaftlichen Universitätspersonals. *
 Das in der Lehre tätige wissenschaftliche Universitätspersonal ist verpflichtet, sich
 hochschuldidaktisch weiterzubilden.
 
+22
+
+Nr. 539c
+
 4.2.2 Lehrveranstaltungen
 § 51
 
@@ -1261,10 +1239,6 @@ Das Angebot an Lehrveranstaltungen ermöglicht den Studierenden, die für den St
 Lehrveranstaltungen
 Die für die Studiengänge verantwortlichen Organisationseinheiten der Universität Luzern entscheiden über die zweckmässige Verteilung der Lehrveranstaltungen.
 1
-
-Nr. 539c
-
-23
 
 2
 
@@ -1291,6 +1265,10 @@ anderen schweizerischen Universitäten festgesetzt.
 2
 
 Besondere Veranstaltungen können auch in der lehrveranstaltungsfreien Zeit durchgeführt werden.
+
+Nr. 539c
+
+23
 
 5 Drittmittel und Eigenfinanzierung
 § 55
@@ -1324,10 +1302,6 @@ zu ihrer Finanzierung bei.
 
 Der Universitätsrat erlässt Richtlinien betreffend den Umgang mit Drittmitteln.
 
-24
-
-Nr. 539c
-
 6 Urheberrecht
 § 57
 1
@@ -1337,6 +1311,10 @@ Werks Nettoeinnahmen von mehr als 30 000 Franken pro Werk erzielt, ist das Unive
 2
 
 Die an der Schaffung eines urheberrechtlich geschützten Werks beteiligten Mitarbeiterinnen und Mitarbeiter sind angemessen an den entsprechenden Nettoeinnahmen zu beteiligen.
+
+24
+
+Nr. 539c
 
 7 Schlussbestimmungen
 § 58
@@ -1368,29 +1346,24 @@ Die Änderung vom 22. Oktober 2020 betreffend die Prorektorate (§ 12 Absatz 5) 
 per sofort in Kraft, die Änderung zu den extern getragenen Instituten (§ 21a) am 1. November 2020 und die anderen Änderungen am Tag des Stellenantritts der Universitätsmanagerin oder des Universitätsmanagers.
 1
 
-3
-4
-
-SRL Nr. 539
-G 1996 210 (SRL Nr. 540)
-
-Nr. 539c
-
 § 60
 
-25
 Inkrafttreten
 
 Das Statut tritt rückwirkend auf den 1. Oktober 2001 in Kraft. 5 Es ist zu veröffentlichen.
 1
 
+3
+4
 5
 
+SRL Nr. 539
+G 1996 210 (SRL Nr. 540)
 Vom Senat genehmigt am 28. Oktober 2002.
 
-26
-
 Nr. 539c
+
+25
 
 Änderungstabelle - nach Paragraf
 Element
@@ -1703,7 +1676,7 @@ G 2013 196
 G 2014 403
 G 2020-081
 
-Nr. 539c
+26
 Element
 § 18
 Titel 2.2.1a
@@ -1719,6 +1692,7 @@ Titel 2.2.1a
 § 23 Abs. 2
 § 23 Abs. 3
 § 23 Abs. 3
+§ 23a
 § 23a
 § 23a Abs. 3
 § 23a Abs. 3
@@ -1767,7 +1741,7 @@ Titel 2.4
 § 50 Abs. 1
 § 59a
 
-27
+Nr. 539c
 Beschlussdatum
 22.02.2013
 27.03.2019
@@ -1784,6 +1758,7 @@ Beschlussdatum
 18.01.2017
 27.03.2019
 21.09.2005
+23.06.2021
 22.02.2013
 18.01.2017
 18.01.2017
@@ -1847,6 +1822,7 @@ Inkrafttreten
 01.03.2017
 01.08.2019
 01.10.2005
+01.07.2021
 01.08.2013
 01.03.2017
 01.03.2017
@@ -1910,6 +1886,7 @@ geändert
 geändert
 geändert
 eingefügt
+aufgehoben
 geändert
 geändert
 geändert
@@ -1973,6 +1950,7 @@ G 2020-081
 G 2017-015
 G 2019-013
 G 2005 319
+G 2021-045
 G 2013 196
 G 2017-015
 G 2017-015
@@ -2019,10 +1997,10 @@ G 2013 196
 G 2013 196
 G 2013 196
 G 2020-081
-
-28
 
 Nr. 539c
+
+27
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -2335,7 +2313,7 @@ G 2017-015
 G 2017-015
 G 2017-015
 
-Nr. 539c
+28
 Beschlussdatum
 18.01.2017
 18.01.2017
@@ -2398,8 +2376,9 @@ Beschlussdatum
 22.10.2020
 24.03.2021
 24.03.2021
+23.06.2021
 
-29
+Nr. 539c
 Inkrafttreten
 01.03.2017
 01.03.2017
@@ -2462,6 +2441,7 @@ Inkrafttreten
 01.05.2021
 01.05.2021
 01.05.2021
+01.07.2021
 
 Element
 § 14a Abs. 3
@@ -2525,6 +2505,7 @@ Titel 2.2.1a
 § 59a
 Titel 2.3a
 § 25b
+§ 23a
 
 Änderung
 aufgehoben
@@ -2588,6 +2569,7 @@ geändert
 eingefügt
 geändert
 eingefügt
+aufgehoben
 
 Fundstelle G
 G 2017-015
@@ -2651,3 +2633,4 @@ G 2020-081
 G 2020-081
 G 2021-029
 G 2021-029
+G 2021-045
