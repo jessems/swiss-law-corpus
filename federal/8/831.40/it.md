@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/797_797_797"
 title: "Legge federale del 25 giugno 1982 sulla previdenza professionale per la vecchiaia, i superstiti e l'invalidità (LPP)"
 short: "LPP"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/797_797_797/20210101/it/xml/fedlex-data-admin-ch-eli-cc-1983-797_797_797-20210101-it-xml-1.xml"
+version: "2021-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/797_797_797/20210701/it/xml/fedlex-data-admin-ch-eli-cc-1983-797_797_797-20210701-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sulla previdenza professionale per la vecchiaia,<br>i supersti
 
 (LPP)
 
-del 25 giugno 1982 (Stato 1° gennaio 2021)
+del 25 giugno 1982 (Stato 1° luglio 2021) (Stato 1° luglio 2021)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -86,7 +86,7 @@ La parte seconda della presente legge stabilisce esigenze minime.
 
 <sup>2</sup> Se ammonta a meno di 3585 franchi[^17] all’anno, il salario coordinato dev’essere arrotondato a tale importo.[^18]
 
-<sup>3</sup> Quando il salario annuo diminuisce temporaneamente per malattia, infortunio, disoccupazione, maternità, paternità o motivi analoghi, il salario coordinato vigente permane valido almeno fintanto che sussista l’obbligo del datore di lavoro di pagare il salario giusta l’articolo 324*a*del Codice delle obbligazioni (CO)[^19] oppure almeno per la durata del congedo di maternità giusta l’articolo 329*f*CO o del congedo di paternità giusta l’articolo 329*g* CO.[^20] L’assicurato può tuttavia chiedere la riduzione del salario coordinato.[^21]
+<sup>3</sup> Quando il salario annuo diminuisce temporaneamente per malattia, infortunio, disoccupazione, maternità, paternità o motivi analoghi, il salario coordinato vigente permane valido almeno fintanto che sussista l’obbligo del datore di lavoro di pagare il salario giusta l’articolo 324*a* del Codice delle obbligazioni (CO)[^19] oppure almeno per la durata del congedo di maternità giusta l’articolo 329*f* CO, del congedo di paternità giusta l’articolo 329*g* CO o del congedo di assistenza giusta l’articolo 329*i* CO.[^20] L’assicurato può tuttavia chiedere la riduzione del salario coordinato.[^21]
 
 ###### Art. 9 Adattamento all’AVS
 
@@ -344,7 +344,7 @@ Per istituto di previdenza ai sensi della presente sezione s’intende l’istit
 
 ###### Art. 30b Costituzione in pegno
 
-L’assicurato può costituire in pegno il diritto alle prestazioni di previdenza o un importo a concorrenza della sua prestazione di libero passaggio conformemente all’articolo 331*d*del CO[^87] [^88].
+L’assicurato può costituire in pegno il diritto alle prestazioni di previdenza o un importo a concorrenza della sua prestazione di libero passaggio conformemente all’articolo 331*d*CO[^87] [^88].
 
 ###### Art. 30c Prelievo anticipato
 
@@ -447,7 +447,7 @@ Fanno parte della generazione d’entrata le persone che, al momento in cui entr
 
 <sup>2</sup> La previdenza può essere mantenuta al livello del precedente guadagno assicurato al più tardi fino al raggiungimento dell’età ordinaria di pensionamento stabilita dal regolamento.
 
-<sup>3</sup> La parità dei contributi di cui all’articolo 66 capoverso 1 della presente legge e all’articolo 331 capoverso 3 del CO[^102] non è applicabile ai contributi destinati al mantenimento della previdenza al livello del precedente guadagno assicurato. Il regolamento può prevedere contributi del datore di lavoro destinati al mantenimento della previdenza al livello del precedente guadagno assicurato soltanto con il consenso del datore di lavoro.
+<sup>3</sup> La parità dei contributi di cui all’articolo 66 capoverso 1 della presente legge e all’articolo 331 capoverso 3 CO[^102] non è applicabile ai contributi destinati al mantenimento della previdenza al livello del precedente guadagno assicurato. Il regolamento può prevedere contributi del datore di lavoro destinati al mantenimento della previdenza al livello del precedente guadagno assicurato soltanto con il consenso del datore di lavoro.
 
 ###### Art. 33b Esercizio di un’attività lucrativa dopo il raggiungimento dell’età ordinaria di pensionamento
 
@@ -549,7 +549,7 @@ Di regola, le rendite sono pagate mese per mese. Per il mese in cui il diritto s
 
 <sup>1</sup> I diritti alle prestazioni non si prescrivono purché gli assicurati non abbiano lasciato l’istituto di previdenza all’insorgere dell’evento assicurato.
 
-<sup>2</sup> I crediti che riguardano contributi o prestazioni periodici si prescrivono in cinque anni, gli altri in dieci anni. Gli articoli 129–142 del CO[^122] sono applicabili.
+<sup>2</sup> I crediti che riguardano contributi o prestazioni periodici si prescrivono in cinque anni, gli altri in dieci anni. Gli articoli 129–142 CO[^122] sono applicabili.
 
 <sup>3</sup> Dopo dieci anni dall’età ordinaria di pensionamento (art. 13), gli averi depositati su conti o polizze di libero passaggio conformemente all’articolo 10 dell’ordinanza del 3 ottobre 1994[^123] sul libero passaggio sono trasferiti al fondo di garanzia LPP; il fondo li impiega per finanziare l’Ufficio centrale del 2° pilastro.
 
@@ -752,7 +752,7 @@ Adempie i compiti intrasmissibili e inalienabili seguenti:
 
 <sup>4</sup> Stabilisce un’indennità adeguata per la partecipazione dei suoi membri a sedute e corsi di formazione.
 
-<sup>5</sup> Negli istituti di previdenza che rivestono la forma della società cooperativa i compiti di cui ai capoversi 1–4 possono essere assunti dall’amministrazione, purché non si tratti di poteri intrasmissibili dell’assemblea generale secondo l’articolo 879 del CO[^160].
+<sup>5</sup> Negli istituti di previdenza che rivestono la forma della società cooperativa i compiti di cui ai capoversi 1–4 possono essere assunti dall’amministrazione, purché non si tratti di poteri intrasmissibili dell’assemblea generale secondo l’articolo 879 CO[^160].
 
 <sup>6</sup> È fatto salvo l’articolo 50 capoverso 2, secondo periodo.
 
@@ -780,7 +780,7 @@ Adempie i compiti intrasmissibili e inalienabili seguenti:
 
 <sup>3</sup> Qualsiasi organo di un istituto di previdenza tenuto a risarcire un danno deve informare gli altri organi tenuti a esercitare il regresso. Il termine di prescrizione di cinque anni per l’esercizio del diritto di regresso secondo il presente capoverso decorre dal momento in cui il danno è risarcito.
 
-<sup>4</sup> Per la responsabilità dell’ufficio di revisione si applica per analogia l’articolo 755 del CO[^167].[^168]
+<sup>4</sup> Per la responsabilità dell’ufficio di revisione si applica per analogia l’articolo 755 CO[^167].[^168]
 
 ###### Art. 52a[^169] Verifica
 
@@ -1875,7 +1875,7 @@ Entro due anni dall’entrata in vigore della presente modifica, l’organo supr
 
 ## b.[^365] Forma giuridica degli istituti di previdenza
 
-Gli istituti di previdenza registrati che al momento dell’entrata in vigore della presente modifica rivestono la forma della società cooperativa possono proseguire la loro attività sotto questa forma fino al loro scioglimento o alla loro trasformazione in una fondazione. A questi istituti si applicano a titolo sussidiario le disposizioni sulla società cooperativa di cui agli articoli 828–926 del CO[^366].
+Gli istituti di previdenza registrati che al momento dell’entrata in vigore della presente modifica rivestono la forma della società cooperativa possono proseguire la loro attività sotto questa forma fino al loro scioglimento o alla loro trasformazione in una fondazione. A questi istituti si applicano a titolo sussidiario le disposizioni sulla società cooperativa di cui agli articoli 828–926 CO[^366].
 
 ## c. Grado di copertura insufficiente
 
@@ -1918,8 +1918,8 @@ Allegato
 [^17]: Nuovo importo giusta l’art. 5 dell’O del 18 apr. 1984 sulla previdenza professionale per la vecchiaia, nel testo della mod. del 14 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4621).
 [^18]: Nuovo testo giusta il n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° gen. 2005 (RU 2004 1677; FF 2000 2341).
 [^19]: RS 220
-[^20]: Nuovo testo giusta l’all. n. 2 della LF del 27 set. 2019, in vigore dal 1° gen. 2021 (RU 2020 4689; FF 2019 2815 3191).
-[^21]: Nuovo testo giusta l’all. n. 2 della LF del 3 ott. 2003, in vigore dal 1° lug. 2005 (RU 2005 1429; FF 2002 6713, 2003 1014 2529)
+[^20]: Nuovo testo giusta il n. II 2 della LF del 20 dic. 2019 concernente il miglioramento della conciliabilità tra attività lucrativa e assistenza ai familiari, in vigore dal 1° gen. 2021 (RU 2020 4525; FF 2019 3381).
+[^21]: Nuovo testo giusta l’all. n. 2 della LF del 3 ott. 2003, in vigore dal 1° lug. 2005 (RU 2005 1429; FF 2002 6713, 2003 1014 2529).
 [^22]: Nuovo testo giusta l’art. 117a della LF del 25 giu. 1982 sull’assicurazione contro la disoccupazione, in vigore dal 1° lug. 1997 (RU 1982 2184; FF 1980 III 469).
 [^23]: Nuovo testo giusta il n. I della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
 [^24]: Nuovo testo giusta il n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° gen. 2005 (RU 2004 1677; FF 2000 2341).
@@ -1986,7 +1986,7 @@ Allegato
 [^85]: Introdotta dal n. I della LF del 17 dic. 1993 sulla promozione della proprietà d’abitazioni mediante i fondi della previdenza professionale, in vigore dal 1° gen. 1995 (RU 1994 2372 2378; FF 1992 VI 209).
 [^86]: RS 831.42
 [^87]: RS 220
-[^88]: Nuova espr. giusta il n. I 6 della LF del 20 dic. 2019 concernente il miglioramento della conciliabilità tra attività lucrativa e assistenza ai familiari, in vigore dal 1° gen. 2020 (RU 2020 4525; FF 2019 3381). Di detta mod. è tenuto conto in tutto il presente testo.
+[^88]: Nuova espr. giusta il n. I 6 della LF del 20 dic. 2019 concernente il miglioramento della conciliabilità tra attività lucrativa e assistenza ai familiari, in vigore dal 1° gen. 2021 (RU 2020 4525; FF 2019 3381). Di detta mod. é tenuto conto in tutto il presente testo.
 [^89]: Nuovo testo giusta l’all. n. 4 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
 [^90]: RS 210
 [^91]: RS 272

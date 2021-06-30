@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/797_797_797"
 title: "Loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité (LPP)"
 short: "LPP"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/797_797_797/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-1983-797_797_797-20210101-fr-xml-1.xml"
+version: "2021-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/797_797_797/20210701/fr/xml/fedlex-data-admin-ch-eli-cc-1983-797_797_797-20210701-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur la prévoyance professionnelle vieillesse, survivants et i
 
 (LPP)
 
-du 25 juin 1982 (Etat le 1<sup>er</sup> janvier 2021)
+du 25 juin 1982 (Etat le 1<sup>er</sup> juillet 2021)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -86,7 +86,7 @@ La deuxième partie de la présente loi fixe des exigences minimales.
 
 <sup>2</sup> Si le salaire coordonné n’atteint pas 3585 francs[^17] par an, il est arrondi à ce montant.[^18]
 
-<sup>3</sup> Si le salaire diminue temporairement par suite de maladie, d’accident, de chômage, de maternité, de paternité ou d’autres circonstances semblables, le salaire coordonné est maintenu au moins pour la durée de l’obligation légale de l’employeur de verser le salaire selon l’art. 324*a* du code des obligations (CO)[^19], du congé de maternité au sens de l’art. 329*f* CO ou du congé de paternité au sens de l’art. 329*g* CO.[^20] La personne assurée peut toutefois demander la réduction du salaire coordonné.[^21]
+<sup>3</sup> Si le salaire annuel diminue temporairement par suite de maladie, d’accident, de chômage, de maternité, de paternité ou d’autres circonstances semblables, le salaire coordonné est maintenu au moins pour la durée de l’obligation légale de l’employeur de verser le salaire selon l’art. 324*a* du code des obligations (CO)[^19], du congé de maternité au sens de l’art. 329*f* CO, du congé de paternité au sens de l’art. 329*g* CO ou du congé de prise en charge au sens de l’art. 329*i* CO.[^20] La personne assurée peut toutefois demander la réduction du salaire coordonné.[^21]
 
 ###### Art. 9 Adaptation à l’AVS
 
@@ -1927,7 +1927,7 @@ Annexe
 [^17]: Montant selon l’art. 5 de l’O du 18 avr. 1984 sur la prévoyance professionnelle vieillesse, survivants et invalidité, dans la teneur de la mod. du 14 oct. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4621).
 [^18]: Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le 1er janv. 2005 (RO 2004 1677; FF 2000 2495).
 [^19]: RS 220
-[^20]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 27 sept. 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 4689; FF 2019 3309 3743).
+[^20]: Nouvelle teneur selon le ch. II 2 de la LF du 20 déc. 2019 sur l’amélioration de la conciliation entre activité professionnelle et prise en charge de proches, en vigueur depuis le 1er juil. 2021 (RO 2020 4525; FF 2019 3941).
 [^21]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 3 oct. 2003, en vigueur depuis le 1er juil. 2005 (RO 2005 1429; FF 2002 6998, 2003 1032 2595).
 [^22]: Nouvelle teneur selon l’art. 117a de la L du 25 juin 1982 sur l’assurance-chômage, en vigueur depuis le 1er juil. 1997 (RO 1982 2184; FF 1980 III 485).
 [^23]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010 (Réforme structurelle), en vigueur depuis le 1er janv. 2012 (RO 2011 3393; FF 2007 5381).
