@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "221.200"
 title: "Einführungsgesetz zur Schweizerischen Zivilprozessordnung"
 lang: "de"
-version: "2020-04-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/221.200/versions/2814/show_as_json"
+version: "2021-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/221.200/versions/2984/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1510"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zur Schweizerischen Zivilprozessordnung
 
 (EG ZPO)
 
-Vom 23.03.2010 (Stand 01.04.2020)
+Vom 23.03.2010 (Stand 01.07.2021)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -230,6 +230,10 @@ beschliesst:
 
 <sup>3</sup> Verzichtet das Gericht entgegen dem Wunsch des Kindes auf die Anhörung, eröffnet es dies dem urteilsfähigen Kind in einem Entscheid.
 
+###### § 21b \* Mitteilung an Dritte
+
+<sup>1</sup> Das Gericht kann den rechtskräftigen Entscheid der sachverständigen Person zustellen, die im Rahmen des Verfahrens ein Gutachten gemäss den Art. 183–189 ZPO erstattet hat.
+
 # 4. Kosten und Inkasso
 
 ###### § 22 Unentgeltliche Rechtspflege und Nachzahlung
@@ -328,6 +332,7 @@ Inkrafttreten: 1. Januar 2011[^16]
 | 17.09.2019 | 01.04.2020 | § 6 Abs. 1, lit. d) | aufgehoben | 2020/1-06 |
 | 17.09.2019 | 01.04.2020 | § 6 Abs. 1, lit. e) | geändert | 2020/1-06 |
 | 17.09.2019 | 01.04.2020 | § 6 Abs. 1, lit. f) | aufgehoben | 2020/1-06 |
+| 08.12.2020 | 01.07.2021 | § 21b | eingefügt | 2021/07-03 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -368,6 +373,7 @@ Inkrafttreten: 1. Januar 2011[^16]
 | § 19 Abs. 1, lit. e) | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 19 Abs. 1, lit. f) | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/5-02 |
 | § 21a | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-03 |
+| § 21b | 08.12.2020 | 01.07.2021 | eingefügt | 2021/07-03 |
 
 [^1]: SR 272
 [^2]: SR 210
