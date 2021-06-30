@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "832.05.1"
 title: "ARRÊTÉ sur la limitation de l'admission des fournisseurs de prestations à pratiquer à la charge de l'assurance-maladie obligatoire"
 lang: "fr"
-version: "2019-07-01"
-source: "https://www.lexfind.ch/tolv/183865/fr"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/230700/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19233"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.07.2019 (Actuelle)
-Document généré le : 22.02.2020
+Entrée en vigueur dès le 01.07.2021 jusqu'au 30.06.2023 (Actuelle)
+Document généré le : 27.06.2023
 
 ARRÊTÉ
 832.05.1
@@ -24,10 +24,8 @@ vu l'ordonnance du 3 juillet 2013 sur la limitation de l'admission des fournisse
 prestations à pratiquer à la charge de l'assurance-maladie obligatoire (OLAF) telle que
 modifiée le 26 juin 2016[B]
 vu le préavis du Département de la santé et de l'action sociale (ci-après : le département)
-
 arrête
 [A] Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
-
 [B] Ordonnance du 03.07.2013 sur la limitation de l’admission des fournisseurs de prestations à
 
 pratiquer à la charge de l’assurance-maladie obligatoire (RS 832.103)
@@ -42,23 +40,22 @@ la limitation de l'admission des médecins à pratiquer à la charge de l'assura
 
 Art. 2
 
-Principe
+Principe 2
 
 1 Les médecins visés à l'article 36 LAMal[A] , les médecins qui exercent au sein des institutions de soins
 
 ambulatoires au sens de l'article 36a LAMal ainsi que dans le domaine ambulatoire des hôpitaux visé à
 l'article 39 LAMal sont soumis à la limitation de l'admission à pratiquer à charge de l'assurancemaladie obligatoire.
+2 Le département augmente de manière adéquate les limites fixées à l'annexe 1 de l'OLAF, dans sa
 
-2 Le département augmente de manière adéquate les limites fixées à l'annexe 1 de l'OLAF[B] . A cet effet,
-
-le département prend en compte l'ensemble des consultations ambulatoires effectuées au sein des
-hôpitaux visés à l'article 39 LAMal afin de déterminer le nombre de médecins qui exercent dans ce
-domaine.
+version du 15 mai 2019. A cet effet, le département prend en compte l'ensemble des consultations
+ambulatoires effectuées au sein des hôpitaux visés à l'article 39 LAMal afin de déterminer le nombre de
+médecins qui exercent dans ce domaine.
 [A] Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
 
-[B] Ordonnance du 03.07.2013 sur la limitation de l’admission des fournisseurs de prestations à
+2
 
-pratiquer à la charge de l’assurance-maladie obligatoire (RS 832.103)
+Modifié par le arrêté du 22.12.2021 entré en vigueur le 01.07.2021
 
 1
 
@@ -95,11 +92,11 @@ motifs particuliers de recherches et de formations.
 
 Art. 5
 
-Transmission de la demande
+Transmission de la demande 2
 
-1 Le requérant qui entend se prévaloir d'une admission particulière au sens de l'article 4 s'adresse au
+1 Le requérant qui entend se prévaloir d'une admission particulière au sens de l'article 4 adresse sa
 
-département par l'intermédiaire du Service de la santé publique (ci-après : le service).
+demande au département par le service en charge de la santé (ci-après : le service).
 
 2 Le requérant transmet au service une demande motivée ainsi que toutes les informations utiles au
 
@@ -107,16 +104,11 @@ traitement de celle-ci.
 
 Art. 6
 
-Instruction
+Instruction 2
 
 1 Avant de se prononcer, le département demande le préavis du service qui examine les demandes,
 
-après consultation des partenaires concernés, notamment en vertu des critères mentionnés à
-l'article 5 OLAF[B] .
-
-[B] Ordonnance du 03.07.2013 sur la limitation de l’admission des fournisseurs de prestations à
-
-pratiquer à la charge de l’assurance-maladie obligatoire (RS 832.103)
+après consultation des partenaires concernés.
 
 Art. 7
 
@@ -133,18 +125,19 @@ professionnelle ou pour une période donnée.
 
 2
 
+Modifié par le arrêté du 22.12.2021 entré en vigueur le 01.07.2021
+
+2
+
 Art. 8
 
-Emolument
+Émolument 2
 
 1 L'octroi d'une autorisation de pratiquer à charge de l'assurance-maladie obligatoire donne lieu à la
 
-perception d'un émolument de CHF 565.-.
-
-2 L'examen d'une demande d'exception au sens de l'article 4 donne lieu à la perception d'un émolument
-
-de CHF 300.-. Cas échéant, ce montant est imputé sur l'émolument perçu pour l'octroi de l'autorisation
-conformément à l'alinéa 1er.
+perception d'un émolument, conformément à l'article 4g alinéa 1 lettre g du Règlement du 8 janvier
+2001 fixant les émoluments en matière administrative (Re-Adm).
+2 ...
 
 Art. 9
 
@@ -193,14 +186,16 @@ la charge de l'assurance-maladie est abrogé.
 
 Art. 12
 
-Entrée en vigueur 1
+Entrée en vigueur 1, 2
 
 1 Le Département de la santé et de l'action sociale est chargé de l'exécution du présent arrêté qui entre
 
-en vigueur le 1er avril 2018 et échoit le 30 juin 2021.
+en vigueur le 1er avril 2018 et échoit au plus tard le 30 juin 2023.
 
+2
 1
 
+Modifié par le arrêté du 22.12.2021 entré en vigueur le 01.07.2021
 Modifié par le arrêté du 12.06.2019 entré en vigueur le 01.07.2019
 
 3
