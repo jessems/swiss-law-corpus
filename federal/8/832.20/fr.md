@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1982/1676_1676_1676"
 title: "Loi fédérale du 20 mars 1981 sur l'assurance-accidents (LAA)"
 short: "LAA"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1676_1676_1676/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-1982-1676_1676_1676-20210101-fr-xml-1.xml"
+version: "2021-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1676_1676_1676/20210701/fr/xml/fedlex-data-admin-ch-eli-cc-1982-1676_1676_1676-20210701-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale <br>sur l’assurance-accidents
 
 (LAA)
 
-du 20 mars 1981 (Etat le 1<sup>er</sup> janvier 2021)
+du 20 mars 1981 (Etat le 1<sup>er</sup> juillet 2021)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -206,7 +206,7 @@ Lorsque le Conseil fédéral fixe le montant maximal du gain assuré au sens de 
 
 <sup>2</sup> Le droit à l’indemnité journalière naît le troisième jour qui suit celui de l’accident. Il s’éteint dès que l’assuré a recouvré sa pleine capacité de travail, dès qu’une rente est versée ou dès que l’assuré décède.
 
-<sup>3</sup> L’indemnité journalière de l’assurance-accidents n’est pas allouée s’il existe un droit à une indemnité journalière de l’assurance-invalidité ou à une allocation de maternité ou de paternité selon la loi du 25 septembre 1952 sur les allocations pour perte de gain[^35].[^36]
+<sup>3</sup> L’indemnité journalière de l’assurance-accidents n’est pas allouée s’il existe un droit à une indemnité journalière de l’assurance-invalidité ou à une allocation de maternité, de paternité ou de prise en charge selon la loi du 25 septembre 1952 sur les allocations pour perte de gain[^35].[^36]
 
 <sup>4</sup> L’indemnité journalière est versée aux personnes au chômage nonobstant les délais d’attente (art. 18, al. 1, LACI[^37]) ou les jours de suspension (art. 30 LACI).[^38]
 
@@ -1381,7 +1381,7 @@ Annexe
 [^33]: RS 830.1
 [^34]: Nouvelle teneur selon l’annexe ch. 12 de la LF du 6 oct. 2000 sur la partie générale du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
 [^35]: RS 834.1
-[^36]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 27 sept. 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 4689; FF 2019 3309 3743).
+[^36]: Nouvelle teneur selon le ch. II 3 de la LF du 20 déc. 2019 sur l’amélioration de la conciliation entre activité professionnelle et prise en charge de proches, en vigueur depuis le 1er juil. 2021 (RO 2020 4525; FF 2019 3941).
 [^37]: RS 837.0
 [^38]: Introduit par le ch. I de la LF du 25 sept. 2015 (Assurance-accidents et prévention des accidents), en vigueur depuis le 1er janv. 2017 (RO 2016 4375; FF 2008 4877, 2014 7691).
 [^39]: RS 830.1
