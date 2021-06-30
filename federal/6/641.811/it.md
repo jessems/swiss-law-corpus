@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/192"
 title: "Ordinanza del 6 marzo 2000 concernente una tassa sul traffico pesante commisurata alle prestazioni (Ordinanza sul traffico pesante, OTTP)"
 short: "OTTP"
 lang: "it"
-version: "2019-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/192/20190201/it/xml/fedlex-data-admin-ch-eli-cc-2000-192-20190201-it-xml-1.xml"
+version: "2021-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/192/20210701/it/xml/fedlex-data-admin-ch-eli-cc-2000-192-20210701-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente una tassa sul traffico pesante <br>commisurata alle pre
 
 (Ordinanza sul traffico pesante, OTTP)
 
-del 6 marzo 2000 (Stato 1° febbraio 2019) (Stato 1° febbraio 2019)
+del 6 marzo 2000 (Stato 1° luglio 2021) (Stato 1° luglio 2021)
 
 Il Consiglio federale svizzero,
 
@@ -87,6 +87,9 @@ Sono esentati dall’obbligo della tassa:[^5]
 | a.[^19] nel caso di autoveicoli pesanti per il trasporto di persone, di automobili pesanti nonché di rimorchi abitabili e per il trasporto di persone ciascuno d’un peso totale eccedente 3,5 t | 650 |
 | b. nel caso di autobus e autosnodati d’un peso totale eccedente 3,5 t ma non superiore a 8,5 t | <br>2200 |
 | c.[^20] nel caso di autobus e autosnodati d’un peso totale eccedente 8,5 t ma non superiore a 19,5 t | 3300 |
+
+|  | franchi |
+|---|---|
 | d.[^21] nel caso di autobus e autosnodati d’un peso totale eccedente 19,5 t ma non superiore a 26 t | 4400 |
 | e. nel caso di autobus e autosnodati d’un peso totale eccedente 26 t | 5000 |
 | f. per 100 kg peso totale, nel caso di carri con motore, trattori e veicoli a motore per il trasporto di cose che non oltrepassano la velocità massima di 45 km/h | <br><br>11 |
@@ -174,7 +177,7 @@ In relazione alle corse iniziali e finali nel TCNA, il Dipartimento federale del
 
 ###### Art. 11 Trasporti di legname greggio
 
-<sup>1</sup> Per i veicoli con i quali viene trasportato esclusivamente legname greggio la tassa ammonta al 75 per cento delle aliquote di cui agli articoli 4 capoversi 1 lettera f e 2 lettere a e b, 14 capoverso 1 e 14*a* capoverso 1.[^29]
+<sup>1</sup> Per i veicoli con i quali viene trasportato esclusivamente legname greggio la tassa ammonta al 75 per cento delle aliquote di cui agli articoli 4 capoversi 1 lettera f e 2 lettere a e b e 14 capoverso 1.[^29]
 
 <sup>2</sup> Per i veicoli che non trasportano esclusivamente legname greggio l’AFD concede, su richiesta, una restituzione di franchi 2,10 per m<sup>3</sup> di legname greggio trasportato. L’importo della restituzione può ammontare al massimo al 25 per cento dell’importo complessivo della tassa riscossa per veicolo e periodo.
 
@@ -189,7 +192,7 @@ Per i veicoli di cui al capoverso 2 il DFF disciplina:
 
 ###### Art. 12[^30] Trasporti di latte alla rinfusa e di animali da reddito
 
-Per i seguenti veicoli la tassa ammonta al 75 per cento delle aliquote di cui agli articoli 14 capoverso 1 e 14*a* capoverso 1:
+Per i seguenti veicoli la tassa ammonta al 75 per cento delle aliquote di cui al articolo 14 capoverso 1:[^31]
 
 - a. veicoli per il trasporto di latte con i quali viene trasportato esclusivamente latte alla rinfusa;
 - b. veicoli per il trasporto di bestiame, ad eccezione di quelli per il trasporto di cavalli, utilizzati esclusivamente per il trasporto di animali da reddito.
@@ -200,14 +203,14 @@ Per i seguenti veicoli la tassa ammonta al 75 per cento delle aliquote di cui ag
 
 L’agevolazione di cui all’articolo 11 capoverso 1 o all’articolo 12 viene concessa soltanto se il detentore:
 
-- a. chiede tale agevolazione presso l’AFD[^31] all’atto di ogni messa in circolazione del veicolo; e
+- a. chiede tale agevolazione presso l’AFD[^32] all’atto di ogni messa in circolazione del veicolo; e
 - b. si impegna a utilizzare il veicolo esclusivamente per gli scopi menzionati nell’articolo 11 capoverso 1 o nell’articolo 12.
 
 <sup>2</sup> Il detentore deve conservare per cinque anni tutti i documenti e giustificativi rilevanti per l’agevolazione. Deve comprovare all’AFD, su richiesta della stessa, il rispetto dell’impegno di cui al capoverso 1 lettera b.
 
 <sup>3</sup> Se constata che il veicolo non è stato utilizzato debitamente, l’AFD revoca l’agevolazione.
 
-# Capitolo 3: Peso determinante e tariffa[^32]
+# Capitolo 3: Peso determinante e tariffa[^33]
 
 ###### Art. 13 Peso determinante
 
@@ -223,18 +226,18 @@ L’agevolazione di cui all’articolo 11 capoverso 1 o all’articolo 12 viene 
 
 <sup>6</sup> Se l’autoveicolo è esentato dall’obbligo di montare un apparecchio di rilevazione giusta l’articolo 15 capoverso 5, farà stato il peso massimo autorizzato del convoglio.
 
-<sup>7</sup> Se il peso determinante calcolato secondo i capoversi 1–6 oltrepassa il peso effettivo massimo autorizzato (art. 67 ONC[^33]) oppure il peso totale massimo autorizzato secondo la licenza di circolazione o il peso massimo autorizzato del convoglio secondo la licenza di circolazione (art. 7 cpv. 4 e 6 OETV[^34]), fa stato il peso inferiore di questi ultimi due.[^35]
+<sup>7</sup> Se il peso determinante calcolato secondo i capoversi 1–6 oltrepassa il peso effettivo massimo autorizzato (art. 67 ONC[^34]) oppure il peso totale massimo autorizzato secondo la licenza di circolazione o il peso massimo autorizzato del convoglio secondo la licenza di circolazione (art. 7 cpv. 4 e 6 OETV[^35]), fa stato il peso inferiore di questi ultimi due.[^36]
 
-<sup>8</sup> Il peso determinante è al massimo di 40 t.[^36]
+<sup>8</sup> Il peso determinante è al massimo di 40 t.[^37]
 
-###### Art. 13a[^37] Peso determinante di combinazioni di due veicoli esteri con apparecchio di rilevazione interoperabile
+###### Art. 13a[^38] Peso determinante di combinazioni di due veicoli esteri con apparecchio di rilevazione interoperabile
 
 Per le combinazioni di due veicoli esteri equipaggiati con un apparecchio di rilevazione interoperabile secondo l’articolo 26*a* è determinante il peso seguente:
 
 - a. il peso massimo autorizzato del convoglio, se al momento della dichiarazione del peso determinante non viene indicato il peso totale del rimorchio;
 - b. il peso secondo l’articolo 13 capoverso 3 o 4, se al momento della dichiarazione del peso determinante viene indicato il peso totale del rimorchio.
 
-###### Art. 14 Tariffa applicabile ai veicoli assoggettati alla tassa[^38]
+###### Art. 14 Tariffa applicabile ai veicoli assoggettati alla tassa[^39]
 
 <sup>1</sup>
 
@@ -242,17 +245,13 @@ Per i veicoli assoggettati, la tassa per chilometro percorso e per tonnellata de
 
 - a. 3,10 centesimi per la categoria di tassa 1;
 - b. 2,69 centesimi per la categoria di tassa 2;
-- c. 2,28 centesimi per la categoria di tassa 3.[^39]
+- c. 2,28 centesimi per la categoria di tassa 3.[^40]
 
-<sup>2</sup> Per l’assegnazione alle categorie di tassa fa stato l’allegato 1. Se non può essere comprovata l’appartenenza d’un veicolo alla categoria di tassa[^40] 2 o 3, si applicherà la categoria di tassa 1.
+<sup>2</sup> Per l’assegnazione alle categorie di tassa fa stato l’allegato 1. Se non può essere comprovata l’appartenenza d’un veicolo alla categoria di tassa[^41] 2 o 3, si applicherà la categoria di tassa 1.
 
-<sup>3</sup> I veicoli assegnati alla categoria di tassa 3 rimangono classificati in questa categoria per almeno sette anni. Il termine decorre a contare dal momento in cui, conformemente agli allegati 2 e 5 OETV[^41] e all’ordinanza del 19 giugno 1995[^42] concernente le esigenze tecniche per gli autoveicoli di trasporto e i loro rimorchi, la rispettiva categoria di norme sulle emissioni diventa obbligatoria per la prima messa in circolazione di veicoli nuovi.[^43]
+<sup>3</sup> I veicoli assegnati alla categoria di tassa 3 rimangono classificati in questa categoria per almeno sette anni. Il termine decorre a contare dal momento in cui, conformemente agli allegati 2 e 5 OETV[^42] e all’ordinanza del 19 giugno 1995[^43] concernente le esigenze tecniche per gli autoveicoli di trasporto e i loro rimorchi, la rispettiva categoria di norme sulle emissioni diventa obbligatoria per la prima messa in circolazione di veicoli nuovi.[^44]
 
-###### Art. 14a[^44] Sconto per i veicoli equipaggiati a posteriori con un sistema di filtro antiparticolato
-
-<sup>1</sup> Per gli autoveicoli pesanti e quelli leggeri delle categorie di norme sulle emissioni EURO II / EURO 2 ed EURO III / EURO 3, comprovatamente equipaggiati a posteriori con un sistema di filtro antiparticolato e che soddisfano inoltre i requisiti di cui allʼallegato 1*a*, la tassa per chilometro percorso e per tonnellata determinante ammonta a 2,79 centesimi.[^45]
-
-<sup>2</sup> L’AFD può controllare il rispetto del valore limite di emissione di particolato nei veicoli di cui al capoverso 1.
+###### Art. 14a[^45]
 
 ###### Art. 14b[^46]
 
@@ -322,7 +321,7 @@ Il DFF disciplina:
 
 <sup>2</sup> In caso di funzionamento difettoso o di guasto il detentore del veicolo deve far riparare o sostituire senza indugio l’apparecchio da un’officina di montaggio.[^59]
 
-<sup>3</sup> Se si sospetta una disfunzione dell’apparecchio bisogna farlo verificare da un’officina di montaggio. [^60]
+<sup>3</sup> Se si sospetta una disfunzione dell’apparecchio bisogna farlo verificare da un’officina di montaggio.[^60]
 
 <sup>4</sup> Se l’apparecchio di misurazione difettoso non viene riparato entro il termine fissato dall’AFD, l’autorità d’esecuzione cantonale revoca la licenza di circolazione e le targhe di controllo del rispettivo veicolo. Le targhe intercambiabili possono essere utilizzate ulteriormente per i veicoli non toccati dal provvedimento.
 
@@ -904,33 +903,38 @@ I regolamenti UNECE possono essere consultati e ottenuti presso lʼufficio indic
 
 - – EURO I / EURO 1, EURO 0 o precedenti
 - – EURO II / EURO 2
+-
+  Le prescrizioni determinanti sui gas di scarico sono elencate di seguito:
+  - – Direttiva 88/77/CEE nella versione della direttiva 91/542/CEE, valori limite fissati alla riga B o nella versione della direttiva 96/1/CE
+  - – Direttiva 70/220/CEE nella versione della direttiva 96/69/CE
+  - – Regolamento UNECE n. 49, emendamento 02, valori limite fissati alla riga B
+  - – Regolamento UNECE n. 83, emendamento 04
 - – EURO III / EURO 3
 -
   Le prescrizioni determinanti sui gas di scarico sono elencate di seguito:
-  - – Norma A (OEA 2<sup>[^117]</sup> dall’1.10.1993) con i seguenti valori limite: CO ≤ 4,0 / HC ≤ 1,1 / NOx ≤ 7,0 g/kWh particolato ≤ 0,15 / particolato ≤ 0,25 g/kWh per motori ≤ 0,7 l/cil. e > 3000/min
-  - – Direttiva 88/77/CEE nella versione della direttiva 91/542/CEE, valori limite fissati alla riga B o nella versione della direttiva 96/1/CE
-  - – Direttiva 70/220/CEE nella versione della direttiva 96/69/CE
   - – Direttiva 88/77/CEE nella versione della direttiva 1999/96/CE, valori limite fissati alla riga A o nella versione della direttiva 2001/27/CE, valori limite fissati alla riga A (compresi motori a gas)
   - – Direttiva 70/220/CEE nella versione della direttiva 98/69/CE, valori limite fissati alla riga A
-  - – Regolamento UNECE n. 49, emendamento 02, valori limite fissati alla riga B
-  - – Regolamento UNECE n. 83, emendamento 04
   - – Regolamento UNECE n. 49, emendamento 03, valori limite fissati alla riga A o emendamento 04, valori limite fissati alla riga A (compresi motori a gas)
   - – Regolamento UNECE n. 83, emendamento 05, valori limite fissati alla riga A
-- La categoria di tassa 1 è valida per i veicoli che non adempiono i criteri delle categorie di tassa 2 e 3.
-
-### 1.2 Categoria di tassa 2
-
 - – EURO IV / EURO 4
+- Le prescrizioni determinanti sui gas di scarico sono elencate di seguito:
+- – Direttiva 88/77/CEE nella versione della direttiva 1999/96/CE, valori limite fissati alla riga B1 o nella versione della direttiva 2001/27/CE, valori limite fissati alla riga B1 (compresi motori a gas)
+- – Direttiva 70/220/CEE nella versione della direttiva 98/69/CE, valori limite fissati alla riga B
+- – Direttiva 2005/55/CE nella versione della direttiva 2005/78/CE, valori limite fissati alla riga B1 o nella versione della direttiva 2006/51/CE, valori limite fissati alla riga B1
+- – Regolamento UNECE n. 49, emendamento 03, valori limite fissati alla riga B1 o emendamento 04, valori limite fissati alla riga B1 (compresi motori a gas) o emendamento 05, valori limite fissati alla riga B1
+- – Regolamento UNECE n. 83, emendamento 05, valori limite fissati alla riga B
 - – EURO V / EURO 5
 -
   Le prescrizioni determinanti sui gas di scarico sono elencate di seguito:
-  - – Direttiva 88/77/CEE nella versione della direttiva 1999/96/CE, valori limite fissati alla riga B1 e seguenti o nella versione della direttiva 2001/27/CE, valori limite fissati alla riga B1 (compresi motori a gas) e seguenti
-  - – Direttiva 70/220/CEE nella versione della direttiva 98/69/CE, valori limite fissati alla riga B
-  - – Direttiva 2005/55/CE nella versione originale
+  - – Direttiva 88/77/CEE nella versione della direttiva 1999/96/CE, valori limite fissati alla riga B2 e seguenti o nella versione della direttiva 2001/27/CE, valori limite fissati alla riga B2 (compresi motori a gas) e seguenti
+  - – Direttiva 2005/55/CE nella versione della direttiva 2005/78/CE, valori limite fissati alla riga B2 e seguenti o nella versione della direttiva 2006/51/CE, valori limite fissati alla riga B2 e seguenti
   - – Regolamento (CE) n. 715/2007 nella versione del regolamento (CE) n. 692/2008, valori limite fissati nella tabella 1
-  - – Regolamento UNECE n. 49, emendamento 03, valori limite fissati alla riga B1 e seguenti o emendamento 04, valori limite fissati alla riga B1 (compresi motori a gas) o emendamento 05, valori limite fissati alla riga B1
-  - – Regolamento UNECE n. 83, emendamento 05, valori limite fissati alla riga B
+  - – Regolamento UNECE n. 49, emendamento 03, valori limite fissati alla riga B2 e seguenti o emendamento 04, valori limite fissati alla riga B2 e seguenti (compresi motori a gas) o emendamento 05, valori limite fissati alla riga B2 e seguenti (compresi motori a gas)
   - – Regolamento UNECE n. 83, emendamento 06
+
+### 1.2 Categoria di tassa 2
+
+- [tab] –
 
 ### 1.3 Categoria di tassa 3
 
@@ -941,7 +945,6 @@ I regolamenti UNECE possono essere consultati e ottenuti presso lʼufficio indic
   - – Regolamento (CE) n. 715/2007 nella versione del regolamento (CE) n. 692/2008, valori limite fissati nella tabella 2
   - – Regolamento UNECE n. 49, emendamento 06
   - – Regolamento UNECE n. 83, emendamento 07
-- La categoria di norme sulle emissioni EURO VI / EURO 6 rimane classificata nella categoria di tassa 3 almeno fino al 31 dicembre 2020.
 
 ## 2 Autoveicoli leggeri (peso totale 3≤ 3,5 t)
 
@@ -949,32 +952,38 @@ I regolamenti UNECE possono essere consultati e ottenuti presso lʼufficio indic
 
 - – EURO I / EURO 1, EURO 0 o precedenti
 - – EURO II / EURO 2
-- – EURO III / EURO 3
 -
   Le prescrizioni determinanti sui gas di scarico sono elencate di seguito:
   - – Direttiva 70/220/CEE nella versione della direttiva 96/69/CE
   - – Direttiva 88/77/CEE nella versione della direttiva 91/542/CEE, valori limite fissati alla riga B o nella versione della direttiva 96/1/CE
   - – Regolamento UNECE n. 83, emendamento 04
   - – Regolamento UNECE n. 49, emendamento 02, valori limite fissati alla riga B
+- – EURO III / EURO 3
+-
+  Le prescrizioni determinanti sui gas di scarico sono elencate di seguito:
   - – Direttiva 70/220/CEE nella versione della direttiva 98/69/CE, valori limite fissati alla riga A
   - – Direttiva 88/77/CEE nella versione della direttiva 1999/96/CE, valori limite fissati alla riga A o nella versione della direttiva 2001/27/CE, valori limite fissati alla riga A
-  - – Regolamento UNECE n. 83, emendamento 05, valori limite fissati alla riga A
   - – Regolamento UNECE n. 49, emendamento 03, valori limite fissati alla riga A o emendamento 04, valori limite fissati alla riga A
-- La categoria di tassa 1 è valida per i veicoli che non adempiono i criteri delle categorie di tassa 2 e 3.
-
-### 2.2 Categoria di tassa 2
-
+  - – Regolamento UNECE n. 83, emendamento 05, valori limite fissati alla riga A
 - – EURO IV / EURO 4
+- Le prescrizioni determinanti sui gas di scarico sono elencate di seguito:
+- – Direttiva 70/220/CEE nella versione della direttiva 98/69/CE, valori limite fissati alla riga B
+- – Direttiva 88/77/CEE nella versione della direttiva 1999/96/CE, valori limite fissati alla riga B1 o nella versione della direttiva 2001/27/CE, valori limite fissati alla riga B1
+- – Direttiva 2005/55/CE nella versione della direttiva 2005/78/CE, valori limite fissati alla riga B1 o nella versione della direttiva 2006/51/CE, valori limite fissati alla riga B1
+- – Regolamento UNECE n. 83, emendamento 05, valori limite fissati alla riga B
+- – Regolamento UNECE n. 49, emendamento 03, valori limite fissati alla riga B1 o emendamento 04, valori limite fissati alla riga B1 o emendamento 05, valori limite fissati alla riga B1
 - – EURO V / EURO 5
 -
   Le prescrizioni determinanti sui gas di scarico sono elencate di seguito:
-  - – Direttiva 70/220/CEE nella versione della direttiva 98/69/CE, valori limite fissati alla riga B
-  - – Direttiva 88/77/CEE nella versione della direttiva 1999/96/CE, valori limite fissati alla riga B1 e seguenti o nella versione della direttiva 2001/27/CE, valori limite fissati alla riga B1 e seguenti
-  - – Direttiva 2005/55/CE nella versione originale
   - – Regolamento (CE) n. 715/2007 nella versione del regolamento (CE) n. 692/2008, valori limite fissati nella tabella 1
-  - – Regolamento UNECE n. 83, emendamento 05, valori limite fissati alla riga B
+  - – Direttiva 88/77/CEE nella versione della direttiva 1999/96/CE, valori limite fissati alla riga B2 e seguenti o nella versione della direttiva 2001/27/CE, valori limite fissati alla riga B2 e seguenti
+  - – Direttiva 2005/55/CE nella versione della direttiva 2005/78/CE, valori limite fissati alla riga B2 e seguenti o nella versione della direttiva 2006/51/CE, valori limite fissati alla riga B2 e seguenti
   - – Regolamento UNECE n. 83, emendamento 06
-  - – Regolamento UNECE n. 49, emendamento 03, valori limite fissati alla riga B1 e seguenti o emendamento 04, valori limite fissati alla riga B1 e seguenti o emendamento 05, valori limite fissati alla riga B1
+  - – Regolamento UNECE n. 49, emendamento 03, valori limite fissati alla riga B2 e seguenti o emendamento 04, valori limite fissati alla riga B2 e seguenti o emendamento 05, valori limite fissati alla riga B2 e seguenti
+
+### 2.2 Categoria di tassa 2
+
+- [tab] –
 
 ### 2.3 Categoria di tassa 3
 
@@ -986,21 +995,7 @@ I regolamenti UNECE possono essere consultati e ottenuti presso lʼufficio indic
   - – Regolamento UNECE n. 83, emendamento 07
   - – Regolamento UNECE n. 49, emendamento 06
 
-- La categoria di norme sulle emissioni EURO VI / EURO 6 rimane classificata nella categoria di tassa 3 almeno fino al 31 dicembre 2020.
-
 Allegato 1a
-
-(art. 14*a*)
-
-# Requisiti per gli autoveicoli equipaggiati a posteriori con un sistema di filtro antiparticolato
-
-Affinché possa essere concesso lo sconto ai sensi dell’articolo 14*a*, devono essere adempiute le seguenti condizioni:
-
-- a. gli autoveicoli devono soddisfare i requisiti relativi alle categorie di norme sulle emissioni EURO II / EURO 2 o EURO III / EURO 3 secondo l’allegato 1;
-- b. negli autoveicoli svizzeri delle categorie di norme sulle emissioni EURO II / EURO 2 ed EURO III / EURO 3, il sistema di filtro antiparticolato montato a posteriori deve raggiungere almeno il valore limite per il particolato degli autoveicoli della categoria di norme EURO IV / EURO 4.
-- Occorre inoltre tenere conto dell’elenco dei filtri[^118] dell’Ufficio federale dell’ambiente e del promemoria dell’Ufficio federale delle strade concernente l’equipaggiamento a posteriori di filtri antiparticolati[^119].
-- Il sistema di filtro antiparticolato montato sugli autoveicoli esteri delle categorie di norme sulle emissioni EURO II / EURO 2 ed EURO III / EURO 3 deve raggiungere lo stesso livello di riduzione delle emissioni di particolato degli autoveicoli svizzeri;
-- c. occorre comprovare che il sistema di filtro antiparticolato soddisfa i requisiti di cui alla lettera b. La prova è fornita mediante un’iscrizione nella licenza di circolazione o nel certificato di immatricolazione oppure tramite un’attestazione equivalente rilasciata dalle autorità per la messa in circolazione. La prova deve essere trasportata all’interno dell’autoveicolo.
 
 Allegato 2
 
@@ -1166,28 +1161,28 @@ Modello di calcolo per la quota rimanente (76,5 %)
 [^21]: Nuovo testo giusta il n. II dell’O del 5 apr. 2017, in vigore dal 7 mag. 2017 (RU 2017 2649).
 [^22]: Nuovo testo giusta il n. I dell’O del 12 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 4695).
 [^23]: Nuovo testo giusta il n. I dell’O del 12 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 4695).
-[^24]: Nuovo testo giusta il n. II 2 dell’all. all’O del 25 mag. 2016 sul trasporto di merci, in vigore dal 1° gen. 2017 (RU 2016 1859).
+[^24]: Nuovo testo giusta l’all. n. II 2 dell’O del 25 mag. 2016 sul trasporto di merci, in vigore dal 1° gen. 2017 (RU 2016 1859).
 [^25]: Introdotto dal n. I dell’O del 15 set. 2004, in vigore dal 1° gen. 2005 (RU 2004 4525).
-[^26]: Abrogato dal n. II 2 dell’all. all’O del 25 mag. 2016 sul trasporto di merci, con effetto dal 1° gen. 2017 (RU 2016 1859).
+[^26]: Abrogato dall’all. n. II 2 dell’O del 25 mag. 2016 sul trasporto di merci, con effetto dal 1° gen. 2017 (RU 2016 1859).
 [^27]: Nuovo testo giusta il n. I dell’O del 27 gen. 2016, in vigore dal 1° mar. 2016 (RU 2016 513).
 [^28]: Nuovo testo giusta il n. I dell’O del 27 gen. 2016, in vigore dal 1° mar. 2016 (RU 2016 513).
-[^29]: Nuovo testo giusta il n. I dell’O del 9 mar. 2018, in vigore dal 1° mag. 2018 (RU 2018 1521).
+[^29]: Nuovo testo giusta il n. I dell’O del 20 gen. 2021, in vigore dal 1° lug. 2021 (RU 2021 55).
 [^30]: Nuovo testo giusta il n. I dell’O del 9 mar. 2018, in vigore dal 1° mag. 2018 (RU 2018 1521).
-[^31]: Nuova espr. giusta il n. I dell’O del 9 mar. 2018, in vigore dal 1° mag. 2018 (RU 2018 1521). Di detta mod. é tenuto conto in tutto il presente testo.
-[^32]: Nuovo testo giusta il n. I dell’O del 27 gen. 2016, in vigore dal 1° mar. 2016 (RU 2016 513).
-[^33]: RS 741.11
-[^34]: RS 741.41
-[^35]: Nuovo testo giusta il n. I dell’O del 27 gen. 2016, in vigore dal 1° mar. 2016 (RU 2016 513).
-[^36]: Introdotto dal n. I dell’O del 27 gen. 2016, in vigore dal 1° mar. 2016 (RU 2016 513).
-[^37]: Introdotto dal n. I dell’O del 9 mar. 2018, in vigore dal 1° mag. 2018 (RU 2018 1521).
-[^38]: Nuovo testo giusta il n. I dell’O del 1° giu. 2012, in vigore dal 1° lug. 2012 (RU 2012 3423).
+[^31]: Nuovo testo giusta il n. I dell’O del 20 gen. 2021, in vigore dal 1° lug. 2021 (RU 2021 55).
+[^32]: Nuova espr. giusta il n. I dell’O del 9 mar. 2018, in vigore dal 1° mag. 2018 (RU 2018 1521). Di detta mod. é tenuto conto in tutto il presente testo.
+[^33]: Nuovo testo giusta il n. I dell’O del 27 gen. 2016, in vigore dal 1° mar. 2016 (RU 2016 513).
+[^34]: RS 741.11
+[^35]: RS 741.41
+[^36]: Nuovo testo giusta il n. I dell’O del 27 gen. 2016, in vigore dal 1° mar. 2016 (RU 2016 513).
+[^37]: Introdotto dal n. I dell’O del 27 gen. 2016, in vigore dal 1° mar. 2016 (RU 2016 513).
+[^38]: Introdotto dal n. I dell’O del 9 mar. 2018, in vigore dal 1° mag. 2018 (RU 2018 1521).
 [^39]: Nuovo testo giusta il n. I dell’O del 1° giu. 2012, in vigore dal 1° lug. 2012 (RU 2012 3423).
-[^40]: Nuova espr. giusta il n. I dell’O del 23 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5947).
-[^41]: RS 741.41
-[^42]: RS 741.412
-[^43]: Introdotto dal n. I dell’O del 1° giu. 2012, in vigore dal 1° lug. 2012 (RU 2012 3423).
-[^44]: Introdotto dal n. I dell’O del 23 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5947).
-[^45]: Nuovo testo giusta il n. I dell’O del 23 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3275).
+[^40]: Nuovo testo giusta il n. I dell’O del 1° giu. 2012, in vigore dal 1° lug. 2012 (RU 2012 3423).
+[^41]: Nuova espr. giusta il n. I dell’O del 23 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5947).
+[^42]: RS 741.41
+[^43]: RS 741.412
+[^44]: Introdotto dal n. I dell’O del 1° giu. 2012, in vigore dal 1° lug. 2012 (RU 2012 3423).
+[^45]: Introdotto dal n. I dell’O del 23 nov. 2011 (RU 2011 5947). Abrogato dal n. I dell’O del 20 gen. 2021, con effetto dal 1° lug. 2021 (RU 2021 55).
 [^46]: Introdotto dal n. I dell’O del 1° giu. 2012 (RU 2012 3423). Abrogato dal n. I dell’O del 23 set. 2016, con effetto dal 1° gen. 2017 (RU 2016 3275).
 [^47]: Nuovo testo giusta il n. I dell’O del 9 mar. 2018, in vigore dal 1° mag. 2018 (RU 2018 1521).
 [^48]: Nuovo testo giusta il n. I dell’O del 27 gen. 2016, in vigore dal 1° mar. 2016 (RU 2016 513).
@@ -1234,7 +1229,7 @@ Modello di calcolo per la quota rimanente (76,5 %)
 [^89]: Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6789).
 [^90]: Nuovo testo giusta il n. I dell’O del 19 ago. 2009, in vigore dal 1° gen. 2010 (RU 2009 4333).
 [^91]: Nuovo testo giusta il n. I dell’O del 19 ago. 2009, in vigore dal 1° gen. 2010 (RU 2009 4333).
-[^92]: Introdotto dal il n. I dell’O del 12 set. 2007 (RU 2007 4695). Abrogato dal n. I dell’O del 22 nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 6789).
+[^92]: Introdotto dal n. I dell’O del 12 set. 2007 (RU 2007 4695). Abrogato dal n. I dell’O del 22 nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 6789).
 [^93]: Nuovo testo giusta il n. I dell’O del 19 ago. 2009, in vigore dal 1° gen. 2010 (RU 2009 4333).
 [^94]: Nuovo testo giusta il n. I dell’O del 19 ago. 2009, in vigore dal 1° gen. 2010 (RU 2009 4333).
 [^95]: RS 725.116.21
@@ -1256,9 +1251,6 @@ Modello di calcolo per la quota rimanente (76,5 %)
 [^111]: Le mod. possono essere consultate alla RU 2000 1170.
 [^112]: Nuovo testo giusta il n. I dell’O del 15 set. 2004, in vigore dal 1° gen. 2005 (RU 2004 4525).
 [^113]: Abrogato dal n. I dell’O del 15 set. 2004, con effetto dal 1° gen. 2005 (RU 2004 4525).
-[^114]: Introdotto dal il n. I dell’O del 12 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 4695, 2008 769).
+[^114]: Introdotto dal n. I dell’O del 12 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 4695, 2008 769).
 [^115]: Introdotto dal n. I dell’O del 7 mar. 2008, in vigore dal 1° gen. 2008 (RU 2008 769 1653).
 [^116]: RS 741.41
-[^117]: O del 22 ott. 1986 sui gas di scarico degli autoveicoli pesanti (RU 1986 1866, 1987 223, 1989 496, 1993 240, 1994 167, 1995 4425).
-[^118]: www.bafu.admin.ch/partikelfilterliste/index.html?lang=it.
-[^119]: Merkblatt betreffend den nachträglichen Einbau von Partikelfiltern del 4 apr. 2006.
