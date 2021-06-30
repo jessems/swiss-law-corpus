@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "II A/3/3"
 title: "Verordnung über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2021-06-01"
-source: "https://www.lexfind.ch/tolv/206721/de"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/207355/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7458"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ II A/3/3
 Verordnung über die Organisation des Regierungsrates
 und der Verwaltung
 (Regierungs- und Verwaltungsorganisationsverordnung; RVOV)
-Vom 21. März 2006 (Stand 1. Juni 2021)
+Vom 21. März 2006 (Stand 1. Juli 2021)
 
 Der Regierungsrat,
 gestützt auf Artikel 99 Buchstabe b der Kantonsverfassung 1) sowie Artikel 30 Absatz 2 des Gesetzes vom 2. Mai 2004 über die Organisation des
@@ -1244,12 +1244,14 @@ Zivilstandsamt
 e.
 Hauptabteilung Staats- und Jugendanwaltschaft (gemäss
 Art. 25 Abs. 1 RVOG administrativ zugewiesen)
-1.
-Abteilung Allgemeines
-2.
-Abteilung Verkehr und Übertretungen
-3.
-Abteilung Jugend
+1. *
+Abteilung Staats- und Jugendanwaltschaft
+2.–3. *
+……
+0.1. *
+Kanzlei
+0.2. *
+Fachstelle Administrativmassnahmen
 f.
 Kantonale Sachversicherung (gemäss Art. 25 Abs. 3 RVOG
 administrativ zugewiesen)
@@ -2021,6 +2023,56 @@ eingefügt
 
 SBE 2021 13
 
+11.05.2021
+
+01.07.2021
+
+Art. A2-6 Abs. 1, e., 1.
+
+geändert
+
+SBE 2021 14
+
+11.05.2021
+
+01.07.2021
+
+Art. A2-6 Abs. 1, e., 2.
+
+aufgehoben
+
+SBE 2021 14
+
+11.05.2021
+
+01.07.2021
+
+Art. A2-6 Abs. 1, e., 3.
+
+aufgehoben
+
+SBE 2021 14
+
+11.05.2021
+
+01.07.2021
+
+Art. A2-6 Abs. 1, e., 0.1.
+
+eingefügt
+
+SBE 2021 14
+
+11.05.2021
+
+01.07.2021
+
+Art. A2-6 Abs. 1, e., 0.2.
+
+eingefügt
+
+SBE 2021 14
+
 21
 
 II A/3/3
@@ -2759,6 +2811,56 @@ eingefügt
 
 SBE 2018 51
 
+Art. A2-6 Abs. 1, e., 1.
+
+11.05.2021
+
+01.07.2021
+
+geändert
+
+SBE 2021 14
+
+Art. A2-6 Abs. 1, e., 2.
+
+11.05.2021
+
+01.07.2021
+
+aufgehoben
+
+SBE 2021 14
+
+Art. A2-6 Abs. 1, e., 3.
+
+11.05.2021
+
+01.07.2021
+
+aufgehoben
+
+SBE 2021 14
+
+Art. A2-6 Abs. 1, e., 0.1.
+
+11.05.2021
+
+01.07.2021
+
+eingefügt
+
+SBE 2021 14
+
+Art. A2-6 Abs. 1, e., 0.2.
+
+11.05.2021
+
+01.07.2021
+
+eingefügt
+
+SBE 2021 14
+
 Art. A2-6 Abs. 1, f., 0.3.
 
 05.11.2013
@@ -2780,3 +2882,7 @@ geändert
 SBE 2013 42
 
 23
+
+II A/3/3
+
+24
