@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "153.113"
 title: "Verordnung über die Delegation von Kompetenzen des Regierungsrats"
 lang: "de"
-version: "2021-04-30"
-source: "https://www.lexfind.ch/tolv/206319/de"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/244057/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1674"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Delegation von Kompetenzen des Regierungsrats
 (Delegationsverordnung, DelV)
-Vom 10. April 2013 (Stand 30. April 2021)
+Vom 10. April 2013 (Stand 1. Juli 2021)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 13 Abs. 2 und 27 des Gesetzes über die Organisation des Regierungsrates und der kantonalen Verwaltung (Organisationsgesetz) vom 26. März
@@ -24,7 +24,8 @@ beschliesst:
 1. Kompetenz zur Behandlung erstinstanzlicher Angelegenheiten
 § 1
 Zuständigkeit des Departements Volkswirtschaft und Inneres
-1 Das Departement Volkswirtschaft und Inneres ist zuständig für
+1
+Das Departement Volkswirtschaft und Inneres ist zuständig für
 a)
 die Genehmigung der Gemeindeordnungen,
 b)
@@ -39,9 +40,6 @@ e) * …
 f) * …
 g)
 die Aufsicht über die Grundbuchämter,
-h)
-die Anstellung und die Entlassung von Staatsanwältinnen und -anwälten, einschliesslich der Stellvertretungen der Leitungen der Staatsanwaltschaften für
-die Bezirke und der kantonalen Staatsanwaltschaft, sowie von Jugendanwältinnen und -anwälten,
 
 1)
 2)
@@ -50,13 +48,15 @@ SAR 153.100
 SAR 271.200
 
 * Änderungstabellen am Schluss des Erlasses
-2013/3-19
 
 1
 
 153.113
-i)
+h)
 
+die Anstellung und die Entlassung von Staatsanwältinnen und -anwälten, einschliesslich der Stellvertretungen der Leitungen der Staatsanwaltschaften für
+die Bezirke und der kantonalen Staatsanwaltschaft, sowie von Jugendanwältinnen und -anwälten,
+i)
 den Erlass administrativer Weisungen betreffend die Amtsführung der Staatsanwaltschaften und der Jugendanwaltschaft,
 j)
 die Kontrolle des Geschäftsgangs der Staatsanwaltschaften und der Jugendanwaltschaft,
@@ -64,18 +64,17 @@ k)
 das Behandeln von Aufsichtsbeschwerden betreffend die Amtsführung der
 Staatsanwaltschaften und der Jugendanwaltschaft,
 l)
-die Anordnung von Disziplinarmassnahmen gegenüber den vom Regierungsrat
-angestellten Staatsanwältinnen und -anwälten, einschliesslich der Stellvertretungen der Leitungen der Staatsanwaltschaften für die Bezirke und der kantonalen Staatsanwaltschaft, beziehungsweise Jugendanwältinnen und -anwälten,
-m) die Wahl der Mitglieder der Schlichtungsstelle für Gleichstellungsfragen sowie
-der Mitglieder der Schlichtungsbehörden für Miete und Pacht,
+die Anordnung von Disziplinarmassnahmen gegenüber den vom Regierungsrat angestellten Staatsanwältinnen und -anwälten, einschliesslich der Stellvertretungen der Leitungen der Staatsanwaltschaften für die Bezirke und der
+kantonalen Staatsanwaltschaft, beziehungsweise Jugendanwältinnen und anwälten,
+m) die Wahl der Mitglieder der Schlichtungsstelle für Gleichstellungsfragen sowie der Mitglieder der Schlichtungsbehörden für Miete und Pacht,
 n)
 die Vertretung des Kantons in der Konkordatsbehörde der interkantonalen Polizeischule Hitzkirch (IPH), bezüglich der Abnahme der Jahresrechnung der
 IPH im Einvernehmen mit dem Departement Finanzen und Ressourcen,
-o) * die Vertretung von 50 % der Stimmen des Kantons an der Generalversammlung
-der Hightech Zentrum Aargau AG, der innovAARE AG und der VIACAR AG.
+o) * die Vertretung von 50 % der Stimmen des Kantons an der Generalversammlung der Hightech Zentrum Aargau AG, der innovAARE AG und der VIACAR AG.
 § 2
 Zuständigkeit des Departements Bildung, Kultur und Sport
-1 Das Departement Bildung, Kultur und Sport ist zuständig für
+1
+Das Departement Bildung, Kultur und Sport ist zuständig für
 a)
 den Entscheid über die Ausrichtung von Kantonsbeiträgen an Heime und Einrichtungen sozialer Art,
 b)
@@ -87,30 +86,28 @@ die Vertretung des Kantons im Hochschulrat der Interkantonalen Hochschule
 für Heilpädagogik Zürich (HfH), bezüglich der Abnahme der Jahresrechnung
 der HfH im Einvernehmen mit dem Departement Finanzen und Ressourcen,
 d)
-die Vertretung von 50 % der Stimmen des Kantons an der Generalversammlung
-der Schulverlag Plus AG,
+die Vertretung von 50 % der Stimmen des Kantons an der Generalversammlung der Schulverlag Plus AG,
 dbis) * die Vertretung des Kantons an der Genossenschafter-Versammlung der Swisslos Interkantonale Landeslotterie Genossenschaft
 e)
-den Entscheid über die Ausleihe des Silberschatzes aus dem Römermuseum an
-Dritte unter Vorbehalt von § 33 Abs. 1 der Verordnung zum Kulturgesetz
-(VKG) vom 4. November 2009 1) sowie den Entscheid über die Anfertigung
+den Entscheid über die Ausleihe des Silberschatzes aus dem Römermuseum
+an Dritte unter Vorbehalt von § 33 Abs. 1 der Verordnung zum Kulturgesetz
+(VKG) vom 4. November 2009 3) sowie den Entscheid über die Anfertigung
 von Repliken einzelner Teile des Silberschatzes zu Verkaufszwecken,
-f)
-die Erteilung von Ausnahmebewilligungen gemäss § 22 Abs. 2 des Schulgesetzes vom 17. März 1981 2),
-g) * …
-
-1)
-2)
+3)
 
 2
 
 SAR 495.211
-SAR 401.100
 
 153.113
+f)
+
+die Erteilung von Ausnahmebewilligungen gemäss § 22 Abs. 2 des Schulgesetzes vom 17. März 1981 4),
+g) * …
 § 3
 Zuständigkeit des Departements Finanzen und Ressourcen
-1 Das Departement Finanzen und Ressourcen ist zuständig für
+1
+Das Departement Finanzen und Ressourcen ist zuständig für
 a)
 die Vertretung des Kantons an Eigentümerversammlungen, soweit diese nicht
 anderweitig delegiert ist,
@@ -118,199 +115,213 @@ b)
 die Genehmigung von Projektkostenabrechnungen von Bauprojekten im Bereich Hochbau.
 § 4
 Zuständigkeit des Departements Gesundheit und Soziales
-1 Das Departement Gesundheit und Soziales ist zuständig für
+1
+Das Departement Gesundheit und Soziales ist zuständig für
 a)
-die Vertretung von 50 % der Stimmen des Kantons an den Generalversammlungen der Kantonsspital Aarau AG, der Kantonsspital Baden AG und der Psychiatrischen Dienste Aargau AG,
+die Vertretung von 50 % der Stimmen des Kantons an den Generalversammlungen der Kantonsspital Aarau AG, der Kantonsspital Baden AG und der
+Psychiatrischen Dienste Aargau AG,
 b)
-die Genehmigung von Tarifverträgen gemäss Art. 46 Abs. 4 des Bundesgesetzes über die Krankenversicherung (KVG) vom 18. März 1994 1); dagegen kann
-Beschwerde beim Bundesverwaltungsgericht geführt werden (Art. 53 KVG).
-Vorbehalten bleibt die Zuständigkeit des Regierungsrats für die übrigen, vom
-KVG der Genehmigungsbehörde übertragenen Aufgaben.
+die Genehmigung von Tarifverträgen gemäss Art. 46 Abs. 4 des Bundesgesetzes über die Krankenversicherung (KVG) vom 18. März 1994 5); dagegen
+kann Beschwerde beim Bundesverwaltungsgericht geführt werden (Art. 53
+KVG). Vorbehalten bleibt die Zuständigkeit des Regierungsrats für die übrigen, vom KVG der Genehmigungsbehörde übertragenen Aufgaben.
 § 5
 Zuständigkeit des Departements Bau, Verkehr und Umwelt
-1 Das Departement Bau, Verkehr und Umwelt ist zuständig für
+1
+Das Departement Bau, Verkehr und Umwelt ist zuständig für
 a)
 die Genehmigung von Abrechnungen über die Verkehrsinfrastruktur des Aufgabenbereichs 640 (Spezialfinanzierung Strassenrechnung),
 b)
-Entscheide gemäss § 8 des Gesetzes über den Hochwasserschutz, die Entwässerung und die Bodenverbesserungen im Gebiet der Reussebene (Reusstalgesetz) vom 15. Oktober 1969 2),
+Entscheide gemäss § 8 des Gesetzes über den Hochwasserschutz, die Entwässerung und die Bodenverbesserungen im Gebiet der Reussebene (Reusstalgesetz) vom 15. Oktober 1969 6),
 c)
 Beiträge an Dritte gemäss den §§ 16 und 19 des Dekrets über den Natur- und
-Landschaftsschutz (NLD) vom 26. Februar 1985 3),
-d)
-die Zusicherung von Beiträgen an Dritte gemäss § 7 des Dekrets zum Schutze
-des Landschaftsbildes der Lägern und des Geissberges (Lägernschutzdekret)
-vom 13. Dezember 1977 4), § 10 des Dekrets über den Schutz der Reuss und
-ihrer Ufer unterhalb Bremgarten (Reussuferschutzdekret, RUD) vom 17. März
-1966 5), § 11 des Dekrets zum Schutze der Hallwilerseelandschaft (Hallwilerseeschutzdekret) vom 13. Mai 1986 6) und § 13 des Dekrets über den Schutz
-des Mündungsgebietes Aare–Reuss–Limmat (Wasserschlossdekret, WSD)
-vom 28. Februar 1989 7) bis zu einer Höhe von Fr. 10'000.–,
+Landschaftsschutz (NLD) vom 26. Februar 1985 7),
 
-1)
-2)
-3)
 4)
 5)
 6)
 7)
 
+SAR 401.100
 SR 832.10
 SAR 761.600
 SAR 785.110
-SAR 787.320
-SAR 761.520
-SAR 787.350
-SAR 761.530
 
 3
 
 153.113
-e)
+d)
 
+die Zusicherung von Beiträgen an Dritte gemäss § 7 des Dekrets zum Schutze
+des Landschaftsbildes der Lägern und des Geissberges (Lägernschutzdekret)
+vom 13. Dezember 1977 8), § 10 des Dekrets über den Schutz der Reuss und
+ihrer Ufer unterhalb Bremgarten (Reussuferschutzdekret, RUD) vom 17. März
+1966 9), § 11 des Dekrets zum Schutze der Hallwilerseelandschaft (Hallwilerseeschutzdekret) vom 13. Mai 1986 10) und § 13 des Dekrets über den Schutz
+des Mündungsgebietes Aare–Reuss–Limmat (Wasserschlossdekret, WSD)
+vom 28. Februar 1989 11) bis zu einer Höhe von Fr. 10'000.–,
+e)
 den Beschluss über Ausgaben für Einzelmassnahmen technischer Natur zu
 Gunsten des öffentlichen Verkehrs bis zum Betrag von Fr. 500'000.–,
 f)
 die Bestimmung der Präsidentin oder des Präsidenten der Kommission für
 Landschafts- und Ortsbildschutz,
 g)
-die Bewilligung von Verpflichtungskrediten bis Fr. 3 Mio. für Strassenbauvorhaben (Projektierung und Vorbereitung, Realisierung) und Unterhaltsmassnahmen im Sinne der Strassengesetzgebung; vorbehalten bleibt die Zuständigkeit
-des Grossen Rats gemäss § 2 des Gesetzes für die National- und Kantonsstrassen und ihre Finanzierung (Strassengesetz, StrG) vom 17. März 1969 1),
+die Bewilligung von Verpflichtungskrediten bis Fr. 3 Mio. für Strassenbauvorhaben (Projektierung und Vorbereitung, Realisierung) und Unterhaltsmassnahmen im Sinne der Strassengesetzgebung; vorbehalten bleibt die Zuständigkeit des Grossen Rats gemäss § 10 Abs. 1 des Gesetzes über das kantonale
+Strassenwesen (Strassengesetz, StrG) vom 15. Juni 2021 12),
 h) * die Vertretung von 50 % der Stimmen des Kantons an den Generalversammlungen der AEW Energie AG und der Axpo Holding AG,
 i)
 die Vertretung des Kantons im A-Welle-Rat des Tarifverbunds A-Welle, bezüglich der Abnahme der Jahresrechnung des Tarifverbunds A-Welle im Einvernehmen mit dem Departement Finanzen und Ressourcen,
 j) * die Vertretung des Kantons in der Konsortialversammlung der Sondermülldeponie Kölliken, bezüglich der Abnahme der Jahresrechnung der Sondermülldeponie Kölliken im Einvernehmen mit dem Departement Finanzen und Ressourcen,
-k) * den Entscheid über die Ausrichtung von Beiträgen aus der kantonalen Spezialfinanzierung Mehrwertabgabe gemäss § 28f des Gesetzes über Raumentwicklung und Bauwesen (Baugesetz, BauG) vom 19. Januar 1993 2).
+k) * den Entscheid über die Ausrichtung von Beiträgen aus der kantonalen Spezialfinanzierung Mehrwertabgabe gemäss § 28f des Gesetzes über Raumentwicklung und Bauwesen (Baugesetz, BauG) vom 19. Januar 1993 13).
 § 6
 Weitere Zuständigkeiten
-1 Das sachzuständige Departement wählt Mitglieder in bestehende regierungsrätliche
-Kommissionen mit beratender Funktion und setzt Kommissionen gemäss § 34 Abs. 3
-des Organisationsgesetzes ein.
-2 Das sachzuständige Departement kann mit Zustimmung der Staatskanzlei Beiträge
+1
+Das sachzuständige Departement wählt Mitglieder in bestehende regierungsrätliche
+Kommissionen mit beratender Funktion und setzt Kommissionen gemäss § 34
+Abs. 3 des Organisationsgesetzes ein.
+2
+Das sachzuständige Departement kann mit Zustimmung der Staatskanzlei Beiträge
 zulasten der Kompetenzsumme des Regierungsrats bis zum Betrag von Fr. 20'000.–
 gewähren.
-3 Die Staatskanzlei ist zuständig für die Bewilligung zur vorzeitigen Urnenöffnung
-gemäss § 20 Abs. 4 des Gesetzes über die politischen Rechte (GPR) vom 10. März
-1992 3).
-4 Der Kantonale Führungsstab (KFS) ist zuständig für das Stellen von Hilfsbegehren
-für militärische Katastrophenhilfe an die Armee.
-§ 7
-Uneinigkeit bei zustimmungsbedürftigen Geschäften
-1 Können sich die Departemente bei den zustimmungsbedürftigen Geschäften nicht
-einigen, entscheidet der Regierungsrat.
 
-1)
-2)
-3)
+8)
+
+SAR 787.320
+SAR 761.520
+10)
+SAR 787.350
+11)
+SAR 761.530
+12)
+SAR 751.200
+13)
+SAR 713.100
+9)
 
 4
 
-SAR 751.100
-SAR 713.100
-SAR 131.100
-
 153.113
+3
+
+Die Staatskanzlei ist zuständig für die Bewilligung zur vorzeitigen Urnenöffnung
+gemäss § 20 Abs. 4 des Gesetzes über die politischen Rechte (GPR) vom 10. März
+1992 14).
+4
+Der Kantonale Führungsstab (KFS) ist zuständig für das Stellen von Hilfsbegehren
+für militärische Katastrophenhilfe an die Armee.
+§ 7
+Uneinigkeit bei zustimmungsbedürftigen Geschäften
+1
+Können sich die Departemente bei den zustimmungsbedürftigen Geschäften nicht
+einigen, entscheidet der Regierungsrat.
 § 8
 Behandlung von Aufsichtsanzeigen
-1 Das Departement behandelt Aufsichtsanzeigen, die sich gegen Ämter und Abteilungen eines Departements beziehungsweise gegen untergeordnete Organisationseinheiten richten, in seinem Zuständigkeitsbereich. Ist die Aufsichtsanzeige an mehrere Mitglieder des Regierungsrats gerichtet, sorgt das sachzuständige Departement für die
-Koordination der Beantwortung und stellt den betroffenen Regierungsratsmitgliedern
-das Antwortschreiben in Kopie zu.
+1
+Das Departement behandelt Aufsichtsanzeigen, die sich gegen Ämter und Abteilungen eines Departements beziehungsweise gegen untergeordnete Organisationseinheiten richten, in seinem Zuständigkeitsbereich. Ist die Aufsichtsanzeige an mehrere Mitglieder des Regierungsrats gerichtet, sorgt das sachzuständige Departement
+für die Koordination der Beantwortung und stellt den betroffenen Regierungsratsmitgliedern das Antwortschreiben in Kopie zu.
 
 2. Kompetenz zur Beurteilung von Einwendungen und
 Beschwerden
 § 9
 Allgemeines
-1 In den nachfolgenden Fällen (§§ 10–13) delegiert der Regierungsrat seine Kompetenz zur Beurteilung von Einwendungen und Beschwerden an die Departemente.
-2 Wo der angefochtene Entscheid auf einer verbindlichen Weisung oder einem Teilentscheid eines Departements beruht und sich ein Beschwerdeantrag dagegen richtet,
-bleibt es bei der Zuständigkeit des Regierungsrats.
-3 Soweit die Departemente nachfolgend erstinstanzlich zuständig sind, verzichtet der
+1
+In den nachfolgenden Fällen (§§ 10–13) delegiert der Regierungsrat seine Kompetenz zur Beurteilung von Einwendungen und Beschwerden an die Departemente.
+2
+Wo der angefochtene Entscheid auf einer verbindlichen Weisung oder einem Teilentscheid eines Departements beruht und sich ein Beschwerdeantrag dagegen richtet, bleibt es bei der Zuständigkeit des Regierungsrats.
+3
+Soweit die Departemente nachfolgend erstinstanzlich zuständig sind, verzichtet der
 Regierungsrat auf seine Entscheidkompetenz als Beschwerdeinstanz.
 § 10
 Zuständigkeit des Departements Volkswirtschaft und Inneres
-1 Das Departement Volkswirtschaft und Inneres ist zuständig für
-a)
-Verwaltungs- und Gemeindebeschwerden gemäss § 109 des Gesetzes über die
-Einwohnergemeinden (Gemeindegesetz) vom 19. Dezember 1978 1),
-b)
-Beschwerden gegen die von den Gemeinden festgelegten Gebühren gemäss
-§ 17 des Dekrets über Gebühren für Amtshandlungen der Gemeinden (Gemeindegebührendekret, GGebD) vom 28. Oktober 1975 2),
-c)
-Beschwerden gegen Verfügungen der Grundbuchämter,
-d)
-Beschwerden gegen Verfügungen des Strassenverkehrsamts,
-e) * …
+1
+Das Departement Volkswirtschaft und Inneres ist zuständig für
+a) * Verwaltungs- und Gemeindebeschwerden gemäss § 109 des Gesetzes über die
+Einwohnergemeinden (Gemeindegesetz) vom 19. Dezember 1978 15), ausgenommen Beschwerden gegen polizeiliche Massnahmen und polizeilichen
+Zwang gemäss dem Gesetz über die Gewährleistung der öffentlichen Sicherheit (Polizeigesetz PolG) vom 6. Dezember 2005 16),
+14)
 
-1)
-2)
-
+SAR 131.100
 SAR 171.100
-SAR 661.710
+16)
+SAR 531.200
+15)
 
 5
 
 153.113
+b)
+c) *
+d) *
+e) *
 f)
-g)
+g) *
+h) *
 
-h)
-
-Stimmrechtsbeschwerden sowie Wahl- und Abstimmungsbeschwerden gemäss
-§ 71 Abs. 2 GPR,
-Beschwerden gegen Verfügungen und erstinstanzliche Entscheide des Amts für
-Justizvollzug sowie der Jugendanwaltschaft als Vollzugsbehörde gemäss § 102
-Abs. 2 der Verordnung über den Vollzug von Strafen und Massnahmen (Strafvollzugsverordnung, SMV) vom 9. Juli 2003 1),
-Beschwerden gegen Verfügungen des Amts für Wirtschaft und Arbeit (AWA)
+Beschwerden gegen die von den Gemeinden festgelegten Gebühren gemäss
+§ 17 des Dekrets über Gebühren für Amtshandlungen der Gemeinden
+(Gemeindegebührendekret, GGebD) vom 28. Oktober 1975 17),
+Beschwerden gegen Entscheide der Grundbuchämter,
+Beschwerden gegen Entscheide des Strassenverkehrsamts,
+…
+Stimmrechtsbeschwerden sowie Wahl- und Abstimmungsbeschwerden gemäss § 71 Abs. 2 GPR,
+Beschwerden gegen erstinstanzliche Entscheide des Amts für Justizvollzug
+gemäss § 3 Abs. 1 und 2 der Verordnung über den Vollzug von Strafen und
+Massnahmen (Strafvollzugsverordnung, SMV) vom 23. September 2020 18),
+Beschwerden gegen Entscheide des Amts für Wirtschaft und Arbeit (AWA)
 im Bereich Industrie- und Gewerbeaufsicht, die nicht gestützt auf die Unfallversicherungsgesetzgebung ergangen sind.
 
 § 11
 Zuständigkeit des Departements Bildung, Kultur und Sport
-1 Das Departement Bildung, Kultur und Sport ist zuständig für *
-a) * Beschwerden gegen Entscheide der Schulleitungen der Mittelschulen sowie der
-Aargauischen Maturitätsschule für Erwachsene und der Promotionskonferenzen der Mittelschulen,
+1
+Das Departement Bildung, Kultur und Sport ist zuständig für *
+a) * Beschwerden gegen Entscheide der Schulleitungen der Mittelschulen sowie
+der Aargauischen Maturitätsschule für Erwachsene und der Promotionskonferenzen der Mittelschulen,
 b) * …
-c) * Beschwerden gegen Verfügungen und Entscheide der Leistungserbringenden
-gemäss § 17 Abs. 2 der Verordnung über die Schuldienste (V Schuldienste)
-vom 3. Mai 2017 2).
+c) * Beschwerden gegen Entscheide der Leistungserbringenden gemäss § 17
+Abs. 2 der Verordnung über die Schuldienste (V Schuldienste) vom 3. Mai
+2017 19).
 § 12
 Zuständigkeit des Departements Gesundheit und Soziales
-1 Das Departement Gesundheit und Soziales ist zuständig für
-a)
-Beschwerden gegen Verfügungen und Entscheide der Gemeindebehörden, der
-Amtsärztinnen und -ärzte und Amtstierärztinnen und -ärzte im Vollzugsbereich
-der kantonalen Gesundheitsgesetzgebung,
-b)
-Beschwerden gegen Verfügungen und Entscheide der Gemeindebehörden und
-des kantonalen Veterinärdienstes im Vollzugsbereich der Hundegesetzgebung,
+1
+Das Departement Gesundheit und Soziales ist zuständig für
+a) * Beschwerden gegen Entscheide der Gemeindebehörden, der Amtsärztinnen
+und -ärzte und Amtstierärztinnen und -ärzte im Vollzugsbereich der kantonalen Gesundheitsgesetzgebung,
+b) * Beschwerden gegen Entscheide der Gemeindebehörden und des kantonalen
+Veterinärdienstes im Vollzugsbereich der Hundegesetzgebung,
 c) * …
-d)
-Beschwerden gegen Verfügungen des Kantonalen Sozialdienstes gemäss § 39
-Abs. 1 lit. a–f der Sozialhilfe- und Präventionsverordnung (SPV) vom 28. August 2002 3),
+d) * Beschwerden gegen Entscheide des Kantonalen Sozialdienstes gemäss § 39
+Abs. 1 lit. a–f der Sozialhilfe- und Präventionsverordnung (SPV) vom 28. August 2002 20),
 e)
-Beschwerden gegen Entscheide des kantonalen Veterinärdienstes im Vollzugsbereich der Tierschutzgesetzgebung,
+Beschwerden gegen Entscheide des kantonalen Veterinärdienstes im
+Vollzugsbereich der Tierschutzgesetzgebung,
 
-1)
-2)
-3)
+17)
+
+SAR 661.710
+SAR 253.112
+19)
+SAR 405.112
+20)
+SAR 851.211
+18)
 
 6
-
-SAR 253.111
-SAR 405.112
-SAR 851.211
 
 153.113
 f) *
 
 Beschwerden gegen Entscheide der Gemeinden in nicht vermögensrechtlichen
 Streitigkeiten im Bereich der Bevölkerungs- und Zivilschutzgesetzgebung,
-g) * Beschwerden gegen Verfügungen und Entscheide der Kantonschemikerin beziehungsweise des Kantonschemikers und der Kantonstierärztin beziehungsweise des Kantonstierarztes im Vollzugsbereich der Gesetzgebung betreffend
-Lebensmittel und Gebrauchsgegenstände und damit zusammenhängender
-Rechtsgebiete,
+g) * Beschwerden gegen Entscheide der Kantonschemikerin beziehungsweise des
+Kantonschemikers und der Kantonstierärztin beziehungsweise des Kantonstierarztes im Vollzugsbereich der Gesetzgebung betreffend Lebensmittel und
+Gebrauchsgegenstände und damit zusammenhängender Rechtsgebiete,
 h) * Beschwerden gegen Entscheide letztinstanzlicher kommunaler Behörden, der
 Wirteprüfungskommission und des Amts für Verbraucherschutz (AVS) im
 Vollzugsbereich der kantonalen Gesetzgebung über das Gastgewerbe und den
 Kleinhandel mit alkoholhaltigen Getränken.
 § 13
 Zuständigkeit des Departements Bau, Verkehr und Umwelt
-1 Das Departement Bau, Verkehr und Umwelt ist zuständig für
+1
+Das Departement Bau, Verkehr und Umwelt ist zuständig für
 a)
 Beschwerden gegen Entscheide der Gemeinderäte
 1.
@@ -320,15 +331,17 @@ Wasserversorgung,
 2.
 in Anwendung der Gewässerschutzgesetzgebung,
 3.
-über Strassenverkehrsreklamen gemäss § 3 des Gesetzes über den Vollzug des Strassenverkehrsrechtes vom 6. März 1984 1),
+über Strassenverkehrsreklamen gemäss § 3 des Gesetzes über den
+Vollzug des Strassenverkehrsrechtes vom 6. März 1984 21),
 4.
 über Verkehrsbeschränkungen und -anordnungen,
 b)
-den Entscheid über Einwendungen und bereinigte Strassenbauprojekte für Kantonsstrassen mit Baukosten bis zu Fr. 1 Mio. sowie den Entscheid über Einwendungen und bereinigte Wasserbauprojekte mit Baukosten bis zu Fr. 1 Mio.; der
-Regierungsrat bleibt zuständig, sofern in Fällen der gleichzeitigen Erteilung des
-Enteignungsrechts die betroffenen Grundeigentümerinnen und Grundeigentümer Einwendungen gegen die Enteignung vorgebracht haben,
-c)
-Beschwerden gegen Verfügungen der Kreisforstämter im Vollzugsbereich der
+den Entscheid über Einwendungen und bereinigte Strassenbauprojekte für
+Kantonsstrassen mit Baukosten bis zu Fr. 1 Mio. sowie den Entscheid über
+Einwendungen und bereinigte Wasserbauprojekte mit Baukosten bis zu
+Fr. 1 Mio.; der Regierungsrat bleibt zuständig, sofern in Fällen der gleichzeitigen Erteilung des Enteignungsrechts die betroffenen Grundeigentümerinnen
+und Grundeigentümer Einwendungen gegen die Enteignung vorgebracht haben,
+c) * Beschwerden gegen Entscheide der Kreisforstämter im Vollzugsbereich der
 Waldgesetzgebung über
 1.
 Bestand und Umfang eines Verbots oder die Pflicht zur Einholung einer
@@ -337,26 +350,26 @@ Bewilligung,
 Erteilung, Verweigerung, Entzug oder Änderung einer Bewilligung.
 § 14
 Instruktion und Entscheidfällung in nicht delegierten Bereichen
-1 Die Departemente instruieren Einwendungen, Einsprachen sowie Beschwerden gegen Entscheide von untergeordneten Behörden, Ämtern und unselbständigen Anstalten zuhanden des Regierungsrats.
-
-1)
+1
+Die Departemente instruieren Einwendungen, Einsprachen sowie Beschwerden gegen Entscheide von untergeordneten Behörden, Ämtern und unselbständigen Anstalten zuhanden des Regierungsrats.
+2
+Folgende Entscheide sind an die Departemente delegiert:
+a)
+Erklärung des Verzichts auf den Entscheid, wenn die Beschwerdeführenden
+einer Sprungbeschwerde zustimmen,
+21)
 
 SAR 991.100
 
 7
 
 153.113
-2 Folgende Entscheide sind an die Departemente delegiert:
-
-a)
 b)
 c)
 d)
 e)
-
 f)
 
-Erklärung des Verzichts auf den Entscheid, wenn die Beschwerdeführenden einer Sprungbeschwerde zustimmen,
 Fällung eines Nichteintretensentscheids bei Nichtbezahlung des Kostenvorschusses,
 Erteilung der Zustimmung zur Wiedererwägung,
 Fällung eines Teil- oder Zwischenentscheids,
@@ -367,32 +380,40 @@ Festlegung der Höhe der Parteikosten.
 3. Weitere Bestimmungen
 § 15
 Rückdelegation delegierter Angelegenheiten
-1 In begründeten Einzelfällen, namentlich bei besonderer politischer Tragweite, bei
-besonderer Bedeutung oder in Fällen mit grosser präjudizierender Wirkung, kann eine
-delegierte Angelegenheit dem Regierungsrat zum Entscheid unterbreitet werden. Die
-Verfahrensinstruktion erfolgt durch das sachzuständige Departement.
-2 Ist die Departementsleitung in einer Angelegenheit vorbefasst, fällt der Regierungsrat den Entscheid. Die Verfahrensinstruktion erfolgt durch den Rechtsdienst des Regierungsrats.
+1
+In begründeten Einzelfällen, namentlich bei besonderer politischer Tragweite, bei
+besonderer Bedeutung oder in Fällen mit grosser präjudizierender Wirkung, kann eine delegierte Angelegenheit dem Regierungsrat zum Entscheid unterbreitet werden.
+Die Verfahrensinstruktion erfolgt durch das sachzuständige Departement.
+2
+Ist die Departementsleitung in einer Angelegenheit vorbefasst, fällt der Regierungsrat den Entscheid. Die Verfahrensinstruktion erfolgt durch den Rechtsdienst
+des Regierungsrats.
 § 16
 Erstatten von Vernehmlassungen an Rechtsmittelinstanzen
-1 Das sachzuständige Departement erstattet Vernehmlassungen an Rechtsmittelinstanzen, wenn es das jeweilige Verfahren instruiert hat beziehungsweise wenn es
-den vorgängigen Entscheid gefällt und der Regierungsrat diesen Entscheid im Rechtsmittelverfahren geschützt hat.
-2 § 15 Abs. 1 gilt sinngemäss.
+1
+Das sachzuständige Departement erstattet Vernehmlassungen an Rechtsmittelinstanzen, wenn es das jeweilige Verfahren instruiert hat beziehungsweise wenn es
+den vorgängigen Entscheid gefällt und der Regierungsrat diesen Entscheid im
+Rechtsmittelverfahren geschützt hat.
+2
+§ 15 Abs. 1 gilt sinngemäss.
 § 16a * Mehrwertabgabeverfahren gemäss Baugesetz *
-1 Das Departement Bau, Verkehr und Umwelt, oder nach Rücksprache mit diesem das
-Departement Finanzen und Ressourcen, vertritt den Regierungsrat in Verfahren betreffend die Mehrwertabgabe gemäss Baugesetz. Beide Departemente sind namentlich
-ermächtigt, in diesen Verfahren Rechtsmittel zu ergreifen, sie zurückzuziehen und
-Vergleiche abzuschliessen. *
+1
+Das Departement Bau, Verkehr und Umwelt, oder nach Rücksprache mit diesem
+das Departement Finanzen und Ressourcen, vertritt den Regierungsrat in Verfahren
+betreffend die Mehrwertabgabe gemäss Baugesetz. Beide Departemente sind namentlich ermächtigt, in diesen Verfahren Rechtsmittel zu ergreifen, sie zurückzuziehen und Vergleiche abzuschliessen. *
+
+4. Übergangs- und Schlussbestimmungen
+§ 17
+Übergangsbestimmung
+1
+Im Zeitpunkt des Inkrafttretens hängige Verfahren werden nach der bisherigen Zuständigkeitsordnung zu Ende geführt.
 
 8
 
 153.113
-4. Übergangs- und Schlussbestimmungen
-§ 17
-Übergangsbestimmung
-1 Im Zeitpunkt des Inkrafttretens hängige Verfahren werden nach der bisherigen Zuständigkeitsordnung zu Ende geführt.
 § 18
 Inkrafttreten
-1 Diese Verordnung tritt am 1. August 2013 in Kraft.
+1
+Diese Verordnung tritt am 1. August 2013 in Kraft.
 
 Aarau, 10. April 2013
 
@@ -405,8 +426,10 @@ GRÜNENFELDER
 9
 
 153.113
+
 Änderungstabelle - Nach Beschluss
 Beschluss
+10.04.2013
 10.04.2013
 10.04.2013
 10.04.2013
@@ -431,13 +454,25 @@ Beschluss
 26.06.2019
 15.01.2020
 15.01.2020
+23.09.2020
+23.09.2020
+23.09.2020
+23.09.2020
+23.09.2020
+23.09.2020
+23.09.2020
+23.09.2020
+23.09.2020
+23.09.2020
 11.11.2020
 17.03.2021
 17.03.2021
+26.05.2021
 
 10
 
 Inkrafttreten
+01.08.2013
 01.01.2014
 01.01.2014
 01.01.2014
@@ -462,11 +497,23 @@ Inkrafttreten
 01.04.2020
 01.03.2020
 01.03.2020
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 01.01.2019
 30.04.2021
 30.04.2021
+01.07.2021
 
 Element
+Erlass
 § 2 Abs. 1, lit. g)
 § 11 Abs. 1
 § 11 Abs. 1, lit. a)
@@ -491,11 +538,23 @@ Element
 § 1 Abs. 1, lit. f)
 § 5 Abs. 1, lit. j)
 § 5 Abs. 1, lit. k)
+§ 10 Abs. 1, lit. c)
+§ 10 Abs. 1, lit. d)
+§ 10 Abs. 1, lit. g)
+§ 10 Abs. 1, lit. h)
+§ 11 Abs. 1, lit. c)
+§ 12 Abs. 1, lit. a)
+§ 12 Abs. 1, lit. b)
+§ 12 Abs. 1, lit. d)
+§ 12 Abs. 1, lit. g)
+§ 13 Abs. 1, lit. c)
 § 2 Abs. 1, lit. dbis)
 § 16a
 § 16a Abs. 1
+§ 10 Abs. 1, lit. a)
 
 Änderung
+Erstfassung
 eingefügt
 geändert
 eingefügt
@@ -520,11 +579,23 @@ geändert
 aufgehoben
 geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
 Titel geändert
 geändert
+geändert
 
 AGS Fundstelle
+2013/3-19
 2013/7-06
 2013/7-06
 2013/7-06
@@ -549,13 +620,26 @@ AGS Fundstelle
 2020/1-03
 2020/1-10
 2020/1-10
+2020/15-13
+2020/15-13
+2020/15-13
+2020/15-13
+2020/15-13
+2020/15-13
+2020/15-13
+2020/15-13
+2020/15-13
+2020/15-13
 2020/15-24
 2021/04-06
 2021/04-06
+2021/07-12
 
 153.113
+
 Änderungstabelle - Nach Paragraph
 Element
+Erlass
 § 1 Abs. 1, lit. bbis)
 § 1 Abs. 1, lit. e)
 § 1 Abs. 1, lit. f)
@@ -566,7 +650,12 @@ Element
 § 5 Abs. 1, lit. h)
 § 5 Abs. 1, lit. j)
 § 5 Abs. 1, lit. k)
+§ 10 Abs. 1, lit. a)
+§ 10 Abs. 1, lit. c)
+§ 10 Abs. 1, lit. d)
 § 10 Abs. 1, lit. e)
+§ 10 Abs. 1, lit. g)
+§ 10 Abs. 1, lit. h)
 § 11 Abs. 1
 § 11 Abs. 1, lit. a)
 § 11 Abs. 1, lit. a)
@@ -574,17 +663,24 @@ Element
 § 11 Abs. 1, lit. b)
 § 11 Abs. 1, lit. b)
 § 11 Abs. 1, lit. c)
+§ 11 Abs. 1, lit. c)
+§ 12 Abs. 1, lit. a)
+§ 12 Abs. 1, lit. b)
 § 12 Abs. 1, lit. c)
 § 12 Abs. 1, lit. c)
+§ 12 Abs. 1, lit. d)
 § 12 Abs. 1, lit. f)
 § 12 Abs. 1, lit. g)
 § 12 Abs. 1, lit. g)
+§ 12 Abs. 1, lit. g)
 § 12 Abs. 1, lit. h)
+§ 13 Abs. 1, lit. c)
 § 16a
 § 16a
 § 16a Abs. 1
 
 Beschluss
+10.04.2013
 05.09.2018
 27.09.2017
 26.06.2019
@@ -595,7 +691,12 @@ Beschluss
 29.08.2018
 15.01.2020
 15.01.2020
+26.05.2021
+23.09.2020
+23.09.2020
 17.01.2018
+23.09.2020
+23.09.2020
 10.04.2013
 10.04.2013
 15.05.2019
@@ -603,17 +704,24 @@ Beschluss
 03.05.2017
 27.09.2017
 03.05.2017
+23.09.2020
+23.09.2020
+23.09.2020
 10.04.2013
 27.09.2017
+23.09.2020
 17.05.2017
 17.05.2017
 17.01.2018
+23.09.2020
 17.01.2018
+23.09.2020
 15.03.2017
 17.03.2021
 17.03.2021
 
 Inkrafttreten
+01.08.2013
 01.01.2019
 01.01.2018
 01.04.2020
@@ -624,7 +732,12 @@ Inkrafttreten
 01.11.2018
 01.03.2020
 01.03.2020
+01.07.2021
+01.01.2021
+01.01.2021
 01.03.2018
+01.01.2021
+01.01.2021
 01.01.2014
 01.01.2014
 01.02.2020
@@ -632,17 +745,24 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 01.01.2018
+01.01.2021
+01.01.2021
+01.01.2021
 01.01.2014
 01.01.2018
+01.01.2021
 01.07.2017
 01.07.2017
 01.03.2018
+01.01.2021
 01.03.2018
+01.01.2021
 01.05.2017
 30.04.2021
 30.04.2021
 
 Änderung
+Erstfassung
 eingefügt
 aufgehoben
 aufgehoben
@@ -653,25 +773,37 @@ aufgehoben
 geändert
 geändert
 eingefügt
-aufgehoben
 geändert
-eingefügt
 geändert
-eingefügt
-geändert
-aufgehoben
-eingefügt
 geändert
 aufgehoben
 geändert
+geändert
+geändert
 eingefügt
 geändert
 eingefügt
+geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
 eingefügt
 Titel geändert
 geändert
 
 AGS Fundstelle
+2013/3-19
 2018/6-08
 2017/9-15
 2020/1-03
@@ -682,7 +814,12 @@ AGS Fundstelle
 2018/6-06
 2020/1-10
 2020/1-10
+2021/07-12
+2020/15-13
+2020/15-13
 2018/1-11
+2020/15-13
+2020/15-13
 2013/7-06
 2013/7-06
 2019/3-16
@@ -690,12 +827,18 @@ AGS Fundstelle
 2017/8-03
 2017/9-15
 2017/8-03
+2020/15-13
+2020/15-13
+2020/15-13
 2013/7-06
 2017/9-15
+2020/15-13
 2017/5-29
 2017/5-29
 2018/1-11
+2020/15-13
 2018/1-11
+2020/15-13
 2017/4-09
 2021/04-06
 2021/04-06
