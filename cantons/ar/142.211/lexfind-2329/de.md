@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "142.211"
 title: "Besoldungsverordnung"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/8474/de"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/211131/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2329"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Besoldungsverordnung
 (BVO)
-vom 30. Oktober 2006 (Stand 1. Januar 2017)
+vom 30. Oktober 2006 (Stand 1. Juli 2021)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
 gestützt auf Art. 74 der Verfassung des Kantons Appenzell A.Rh. vom 30.
@@ -83,8 +83,8 @@ Allgemeine Bestimmungen
 1
 
 Die Lohntabelle im Anhang 1 mit den minimalen und maximalen Werten einer Gehaltsklasse und den zugeordneten Funktionswerten ist ein integrierter
-Bestandteil der Verordnung. Die Gehaltsklassen beinhalten Jahreslöhne. Die
-Lohntabelle wird bei generellen Lohnanpassungen entsprechend nachgeführt.
+Bestandteil der Verordnung. Die Gehaltsklassen beinhalten Jahreslöhne.
+Die Lohntabelle wird bei generellen Lohnanpassungen entsprechend nachgeführt.
 2
 
 Jede Stelle wird mittels einer Funktionsbewertung einer Gehaltsklasse zugeordnet (funktionelle Lohnbestimmung). Der Lohn innerhalb der bestimmten Gehaltsklasse wird aufgrund der individuellen Lohnbestimmung festgelegt.
@@ -244,9 +244,9 @@ c) *
 
 Präsenzdienst liegt vor, wenn Angestellte bei Abruf sofort am Arbeitsplatz zur Verfügung zu stehen und sich darum in unmittelbarer Nähe
 des Arbeitsplatzes aufzuhalten haben.
-Bereitschaftsdienst liegt vor, wenn sich Angestellte auf Abruf bereit zu
-halten haben, um innert einer vorgegebenen Frist am Arbeitsplatz zu
-erscheinen und die Arbeit aufzunehmen.
+Bereitschaftsdienst liegt vor, wenn sich Angestellte auf Abruf bereit
+zu halten haben, um innert einer vorgegebenen Frist am Arbeitsplatz
+zu erscheinen und die Arbeit aufzunehmen.
 Bei Abruf der Arbeitsleistung während des Pikettdienstes wird für die
 nun beginnende Arbeitszeit keine Pikettdienst-Entschädigung oder
 keine Pikettdienst-Zeitgutschrift mehr gewährt.
@@ -260,11 +260,7 @@ Arbeitszeit vorsehen. *
 
 Angestellte, die aufgrund des Arbeitsvertrages zeitverschoben, in Schicht
 oder an Samstagen, Sonn- und Feiertagen arbeiten, erhalten keine Entschädigung, wenn sie bereits im Lohn berücksichtigt ist.
-4
-
-…*
-
-5
+4–5
 
 …*
 
@@ -274,18 +270,13 @@ Zusätzliche Dienste: Funktionszulagen
 
 1
 
-Mit der Übernahme einer zeitlich befristeten Zusatzfunktion kann die Anstellungsbehörde einer oder einem Angestellten eine Zulage von bis zu 15 %
-des Lohnes gewähren, solange die Zusatzfunktion ausgeübt wird. *
+Mit der Übernahme einer zeitlich befristeten Zusatzfunktion kann die Anstellungsbehörde einer oder einem Angestellten eine Zulage von bis zu 15
+% des Lohnes gewähren, solange die Zusatzfunktion ausgeübt wird. *
 2
 
 Die Ausführungsvorschriften können monatliche Pauschalen festlegen. *
 
-5
-
-142.211
 Art. 11
-
-Ausserrhodische Gesetzessammlung
 
 Ausserfamiliäre Kinderbetreuung
 
@@ -295,14 +286,21 @@ Angestellte mit einem oder mehreren Kindern, für die sie die elterliche Sorge n
 im Hinblick auf eine Adoption besteht, erhalten unter folgenden Voraussetzungen eine Zulage von Fr. 200.-- pro Monat und Kind bis zum 12. Altersjahr
 für die ausserfamiliäre Kinderbetreuung:
 a)
+
+Der Beschäftigungsgrad beträgt mindestens die Hälfte eines vollen
+Pensums;
+
+5
+
+142.211
 b)
 
 c)
 d)
 e)
 
-Der Beschäftigungsgrad beträgt mindestens die Hälfte eines vollen
-Pensums;
+Ausserrhodische Gesetzessammlung
+
 die Betreuung eines Kindes während der Arbeitszeit kann nicht
 anders sichergestellt werden als durch eine ausserfamiliäre Kinderbetreuung;
 die Betreuung erfolgt durch eine dazu spezialisierte Einrichtung oder
@@ -337,32 +335,33 @@ auswärtige Übernachtung werden die effektiven Kosten eines Mittelklassehotels 
 oder teurer ist.
 4
 
-6
-
 Spesenrechnungen sind durch die vorgesetzte Stelle zu visieren.
-
-Ausserrhodische Gesetzessammlung
 
 IV. Weitere Leistungen
 Art. 13
+1
 
-142.211
 (1.4.)
 
 Anerkennungsprämien
 
-1
-
 Der Gesamtbetrag für Anerkennungsprämien darf 0.5 % der gesamten
 Lohnsumme nicht übersteigen. *
+
+6
+
+Ausserrhodische Gesetzessammlung
+
+142.211
+
 2
 
 Der Regierungsrat bestimmt jährlich den Betrag, welcher der Kantonskanzlei, den Departementen und den Gerichten für die Ausrichtung von Anerkennungsprämien zur Verfügung gestellt wird. Die selbständigen Anstalten und
 Betriebe regeln die Zuständigkeit für die Ausrichtung von Anerkennungsprämien. *
 3
 
-Über die Ausrichtung der Anerkennungsprämie an einzelne Angestellte entscheidet die Anstellungsbehörde. Die Prämie beträgt maximal Fr. 3 000.- pro
-Jahr und Person. *
+Über die Ausrichtung der Anerkennungsprämie an einzelne Angestellte
+entscheidet die Anstellungsbehörde. Die Prämie beträgt maximal Fr. 3 000.pro Jahr und Person. *
 Art. 14
 1
 
@@ -387,17 +386,10 @@ Leistungen pro rata temporis gewährt.
 
 …*
 
-7
-
-142.211
-
-Ausserrhodische Gesetzessammlung
-
 2. Abschnitt: Besondere Bestimmungen
+I. Besondere Funktionen
 
 (2.)
-
-I. Besondere Funktionen
 
 (2.1.)
 
@@ -420,15 +412,17 @@ Klasse 20
 Klasse 18
 Klasse 19
 
+7
+
+142.211
+
+Ausserrhodische Gesetzessammlung
+
 …*
 
 (2.2.)
 
-Art. 16 *
-
-…
-
-Art. 17 *
+Art. 16–17 *
 
 …
 
@@ -448,7 +442,6 @@ b)
 c)
 
 d)
-8
 
 Kategorie A: Lehrende mit akademischer und pädagogischer Ausbildung, diplomierte Lehrende an Berufsschulen und Lehrende für Bildnerisches Gestalten, Musik und Sport, die Klassenunterricht erteilen
 und eine anerkannte pädagogische Ausbildung für die Sekundarstufe
@@ -458,10 +451,6 @@ eine entsprechende pädagogische Ausbildung verfügen.
 Kategorie C: Lehrende mit Lehrbefähigung für die Sekundarstufe I,
 Lehrende mit Fachhochschul- und pädagogischer Ausbildung, Lehrende mit Meisterprüfung bzw. höherer Fachprüfung und pädagogischer Ausbildung und Lehrende, welche Einzelunterricht erteilen.
 Kategorie D: alle übrigen Lehrenden
-
-Ausserrhodische Gesetzessammlung
-
-142.211
 
 2
 
@@ -488,6 +477,13 @@ D
 90 %
 
 Ab dem 11. Dienstjahr: Gehaltsklasse 15 (Minima und Maxima der Gehaltsklassen werden entsprechend gesenkt)
+
+8
+
+Ausserrhodische Gesetzessammlung
+
+142.211
+
 3
 
 Die individuelle Lohnbestimmung richtet sich sinngemäss nach Art. 5. Der
@@ -516,22 +512,10 @@ Fachpersonen mit einem von der Erziehungsdirektorenkonferenz (EDK)
 anerkannten oder einem von ihr äquivalent beurteilten Diplomabschluss werden ohne Funktionsbewertung wie folgt in die Gehaltsklassen eingeteilt
 (funktionelle Lohnbestimmung):
 a)
-1)
-2)
-
-1. – 10. Dienstjahr zu 90 % der Gehaltsklasse 11
-
-bGS 411.0
-bGS 413.12
-
-9
-
-142.211
 b)
 2
 
-Ausserrhodische Gesetzessammlung
-
+1. – 10. Dienstjahr zu 90 % der Gehaltsklasse 11
 11. – 20. Dienstjahr zu 90 % der Gehaltsklasse 14
 
 Im Weiteren ist Art. 18 anwendbar.
@@ -540,15 +524,36 @@ IV. Kantonspolizei
 Art. 20
 1
 
-(2.4.)
+2)
 
 Lohnbestimmung für Polizeiangehörige
 
 Die Polizeiangehörigen werden in folgende Gehaltsklassen eingeteilt:
 
 a)
+abis) *
 b)
 c)
+1)
+
+(2.4.)
+
+Aspirantin/Aspirant
+Polizistin/Polizist in Ausbildung
+Polizistin/Polizist
+Gefreite
+
+Klasse 4
+Klasse 5
+Klasse 6
+Klasse 7
+
+bGS 411.0
+bGS 413.12
+
+9
+
+142.211
 d)
 e) *
 f)
@@ -556,12 +561,8 @@ g)
 h)
 i)
 
-Aspirantin/Aspirant
-Klasse 4
-Polizistin/Polizist
-Klasse 6
-Gefreite
-Klasse 7
+Ausserrhodische Gesetzessammlung
+
 Korporalin/Korporal
 Klasse 8
 Wachtmeisterin/Wachtmeister
@@ -579,30 +580,25 @@ Klasse 19
 Bei einem Wechsel in eine Funktion, die einem tieferen Dienstgrad entspricht, ist der Lohn nach der entsprechenden Gehaltsklasse neu zu bestimmen. In der Regel ist damit keine Änderung im Dienstgrad verbunden.
 
 …*
-Art. 21 *
 
 (3.)
+
+Art. 21 *
 
 …
 
 4. Abschnitt: Schlussbestimmungen
 Art. 22
-1
 
 (4.)
 
 Aufhebung bisherigen Rechts
 
+1
+
 Mit dem Inkrafttreten dieser Verordnung werden alle ihr widersprechenden
 Erlasse, Bestimmungen, Regelungen, Vereinbarungen und Abmachungen
 aufgehoben.
-
-10
-
-Ausserrhodische Gesetzessammlung
-
-142.211
-
 2
 
 Insbesondere wird die Verordnung über Taggelder und Spesen1) aufgehoben.
@@ -613,10 +609,26 @@ Insbesondere werden geändert:2)
 a)
 b)
 
+1)
+
 Verordnung zum Polizeigesetz3)
 Verordnung über die Anstellungsbedingungen der Chef- und Leitenden Ärzte an den kantonalen Spitälern4)
 
+bGS 142.251 (lf. Nr. 337)
+Die Änderungen wurden in den betreffenden Erlassen eingefügt.
+3)
+bGS 521.11
+4)
+bGS 812.111.2
+2)
+
+10
+
+Ausserrhodische Gesetzessammlung
+
 Art. 23
+
+142.211
 
 Überführung der bestehenden Besoldungen
 
@@ -646,23 +658,16 @@ dieser Verordnung bestimmt. Die Lohntabelle wird bei generellen Lohnanpassungen 
 Die Löhne 2009 werden bei der Überführung ins neue Besoldungssystem
 gemäss Anhang 1 auf den 1. August 2010 garantiert.
 Art. 25
-1
 
 Inkrafttreten
 
+1
+
 Die Verordnung tritt gleichzeitig mit dem Personalgesetz in Kraft.5)
 
-1)
-
-bGS 142.251 (lf. Nr. 337)
-Die Änderungen wurden in den betreffenden Erlassen eingefügt.
-3)
-bGS 521.11
-4)
-bGS 812.111.2
 5)
+
 1. Januar 2008 (RRB vom 20. November 2007; Abl. 2007, S. 1207)
-2)
 
 11
 
@@ -720,6 +725,7 @@ Beschluss
 26.09.2016
 26.09.2016
 26.09.2016
+29.03.2021
 
 12
 
@@ -772,6 +778,7 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2017
+01.07.2021
 
 Element
 Art. 9 Abs. 1
@@ -822,6 +829,7 @@ Art. 17
 Art. 20 Abs. 1, e)
 Titel 3.
 Art. 21
+Art. 20 Abs. 1, abis)
 
 Änderung
 geändert
@@ -872,6 +880,7 @@ aufgehoben
 geändert
 aufgehoben
 aufgehoben
+eingefügt
 
 Lf. Nr. / Abl.
 1136
@@ -922,6 +931,7 @@ Lf. Nr. / Abl.
 1319 / 2016, S. 1318
 1319 / 2016, S. 1318
 1319 / 2016, S. 1318
+1427 / 01.04.2021
 
 Ausserrhodische Gesetzessammlung
 
@@ -974,6 +984,7 @@ Art. 16
 Art. 17
 Art. 18 Abs. 2
 Art. 18 Abs. 3
+Art. 20 Abs. 1, abis)
 Art. 20 Abs. 1, e)
 Titel 3.
 Art. 21
@@ -1024,6 +1035,7 @@ Beschluss
 26.09.2016
 24.03.2014
 24.03.2014
+29.03.2021
 26.09.2016
 26.09.2016
 26.09.2016
@@ -1074,6 +1086,7 @@ Inkrafttreten
 01.01.2017
 01.01.2015
 01.01.2015
+01.07.2021
 01.01.2017
 01.01.2017
 01.01.2017
@@ -1124,6 +1137,7 @@ aufgehoben
 aufgehoben
 geändert
 geändert
+eingefügt
 geändert
 aufgehoben
 aufgehoben
@@ -1174,6 +1188,7 @@ Lf. Nr. / Abl.
 1319 / 2016, S. 1318
 1272 / 2014, S. 367
 1272 / 2014, S. 367
+1427 / 01.04.2021
 1319 / 2016, S. 1318
 1319 / 2016, S. 1318
 1319 / 2016, S. 1318
@@ -1182,10 +1197,16 @@ Lf. Nr. / Abl.
 
 142.211
 
+14
+
+Ausserrhodische Gesetzessammlung
+
+142.211
+
 Anhang 1
 
-Lohntabelle 2020
-(Löhne 2020; mit genereller Erhöhung)
+Lohntabelle 2022
+(Löhne 2022; ohne generelle Erhöhung)
 
 Jahresgehalt
 
@@ -1603,7 +1624,7 @@ ab 748
 
 4'905
 
-Genehmigt gemäss RRB-2019-565 vom 17. Dezember 2019
+Gemäss RRB-2021-548 vom 14. Dezember 2021
 
 "OIBOH
 
@@ -1815,10 +1836,9 @@ Total
 
 Anhang 3
 
-Lohntabelle für kantonale Lehrende für das Jahr 2020
+Lohntabelle für kantonale Lehrende für das Jahr 2022
 Diese Tabelle beinhaltet die Besoldung gemäss Art. 14 Abs. 1 der Weisungen über die Kriterien zur individuellen
 Lohnbestimmung für Lehrende an kantonalen Schulen vom 26. Mai 2010 (bGS 142.211.3).
-
 Die Besoldung (Jahres-Bruttogehalt inkl. 13. Monatslohn) beträgt:
 Laufbahnstufe
 
@@ -2039,4 +2059,4 @@ Kategorie D
 
 40
 
-Gemäss RRB-2019-565 vom 17. Dezember 2019
+Gemäss RRB-2021-548 vom 14. Dezember 2021
