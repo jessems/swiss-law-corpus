@@ -3,184 +3,110 @@ jurisdiction: "GR"
 number: "545.270"
 title: "Verordnung zum Einführungsgesetz zur Arbeitsvermittlung und Arbeitslosenversicherung"
 lang: "rm"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/44643/rm"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/263168/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8297"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-545.270
+Ordinaziun tar la lescha introductiva tar l'intermediaziun da lavur e tar l'assicuranza cunter la dischoccupaziun \* (OtLItLIL/LADI)
 
-Ordinaziun tar la lescha introductiva tar l'intermediaziun
-da lavur e tar l'assicuranza cunter la dischoccupaziun
-dals 30-06-2009 (versiun dals 01-01-2010)
+dals 30-06-2009 (versiun dals 01-07-2021)
 
-sa basond sin l'art. 45 da la constituziun chantunala1)
+sa basond sin l'art. 45 da la constituziun chantunala[^1]
+
 relaschada da la regenza ils 30 da zercladur 2009
 
-1. Intermediaziun publica da lavur
-Art. 1
-Uffizi chantunal
-1
-L'uffizi per industria, mastergn e lavur (UCIML) è l'uffizi chantunal en il senn da la
-legislaziun federala.
-Art. 2
-Intermediaziun da lavur
-1
-La partiziun "intermediaziun da lavur" exequescha las incumbensas previsas en
-l'artitgel 85 alinea 1 literas a, c, f e k da la lescha federala davart l'assicuranza
-obligatorica cunter la dischoccupaziun e davart l'indemnisaziun per insolvenza
-(LADI)2).
-2
-Per quest intent endrizza il UCIML sis centers regiunals per intermediaziun da
-lavur (CIL), numnadamain a Cuira, a Tusaun, a Glion, a Grono, a Tavau ed a
-Samedan.
-3
-L'emprima annunzia sco er la consegna dal formular "indicaziuns da la persuna
-assicurada" vegnan fatgas tar l'uffizi communal da lavur.
-Art. 3
-Cassa da dischoccupaziun
-1
-La partiziun "cassa da dischoccupaziun" exequescha las incumbensas ch'èn
-previsas en l'artitgel 81 LADI3).
+# 1. Intermediaziun publica da lavur
 
-1)
-2)
-3)
+###### Art. 1 Uffizi \*
 
-DG 110.100
-CS 837.0
-CS 837.0
+<sup>1</sup> L'Uffizi da lavur (ULAV) è l'uffizi cumpetent en il senn da la lescha. \*
 
-* tabellas da las modificaziuns a la fin dal relasch
+###### Art. 2 Centers regiunals per intermediaziun da lavur \*
 
-1
+<sup>1</sup> … \*
 
-545.270
-Art. 4
-Mesiras per il martgà da lavur
-1
-La partiziun "mesiras per il martgà da lavur" dal UCIML exequescha las
-incumbensas previsas en l'artitgel 85 alinea 1 literas h e j LADI 1). Plinavant
-exequescha ella las cumpetenzas en il senn da l'artitgel 85 alinea 1 litera i en
-cumbinaziun cun l'artitgel 59 litera c alinea 2 LADI.
-Art. 5
-Cundiziuns da lavur
-1
-La partiziun "cundiziuns da lavur" exequescha las cumpetenzas en il senn da
-l'artitgel 36 alinea 4 e da l'artitgel 45 alinea 4 LADI2).
-Art. 6
-Servetsch giuridic
-1
-Il servetsch giuridic exequescha las incumbensas previsas en l'artitgel 85 alinea 1
-literas b, d, e e g LADI3).
-2
-Il servetsch giuridic decida davart protestas cunter las disposiziuns che questas
-partiziuns han relaschà sin basa da la LADI.
+<sup>2</sup> Il ULAV maina sis centers regiunals per intermediaziun da lavur (CIL), numnadamain a Cuira, a Tusaun, a Glion, a Roveredo, a Tavau ed a Samedan. \*
 
-2. Intermediaziun privata da lavur ed emprest da persunal
-Art. 7
-Permissiun
-1
-Per conceder e per retrair permissiuns per l'intermediaziun privata da lavur e per
-l'emprest da persunal è cumpetent il UCIML.
-2
-Il UCIML ha da tut temp il dretg da controllar, sche las premissas per conceder ina
-permissiun èn avant maun tar las interpresas privatas d'intermediaziun da lavur e
-d'emprest da persunal.
-Art. 8
-Cauziun
-1
-Cauziuns tenor l'artitgel 14 da la lescha federala davart l'intermediaziun da lavur e
-l'emprest da persunal (LIL) 4) ston vegnir deponidas tar l'administraziun da finanzas
-dal Grischun.
-2
-Las cauziuns en daner contant vegnan tschainsidas tenor l'artitgel 47 alinea 3 da
-l'ordinaziun davart las finanzas dal chantun Grischun 5).
+<sup>3</sup> L'emprima annunzia per l'intermediaziun da lavur vegn fatga tar il CIL. \*
 
-1)
-2)
-3)
-4)
-5)
+###### Art. 3 \*…
 
-2
+###### Art. 4 \*…
 
-CS 837.0
-CS 837.0
-CS 837.0
-CS 823.11
-DG 710.110
+###### Art. 5 \*…
 
-545.270
-Art. 9
-Obligaziun d'annunzia da las patrunas e dals patruns
-1
-Las annunzias da las patrunas e dals patruns davart relaschadas da lavurantas e da
-lavurants e davart serradas da manaschis sco er per la statistica dal martgà da lavur,
-che ston vegnir fatgas tenor las prescripziuns federalas, ston vegnir inoltradas al
-UCIML.
-2
-En temps cun ina dischoccupaziun considerabla po la regenza introducir
-l'obligaziun d'annunziar tut las plazzas libras.
+###### Art. 6 \*…
 
-3. Disposiziuns finalas
-Art. 10
-Aboliziun dal dretg vertent, entrada en vigur
-1
-Questa ordinaziun remplazza las disposiziuns executivas dals 19 da favrer 2002 3)
-ed entra en vigur 4) – suenter l'approvaziun tras la confederaziun 5) – cun la lescha
-introductiva tar l'intermediaziun da lavur e tar l'assicuranza cunter la
-dischoccupaziun6).
+# 2. … \*
 
-3)
-4)
-5)
-6)
+###### Art. 7 Examinaziun da las premissas per la permissiun \*
 
-CUL 2002, FUC 693
-1. da schaner 2010
-approvada da la confederaziun ils 28 d'avust 2009
-DG 545.100
+<sup>1</sup> … \*
 
-3
+<sup>2</sup> Il ULAV ha da tut temp il dretg da controllar, sche las premissas per conceder ina permissiun èn avant maun tar las interpresas privatas d'intermediaziun da lavur e d'emprest da persunal.
 
-545.270
+###### Art. 8 \*…
+
+###### Art. 9 Obligaziun d'annunzia da las patrunas e dals patruns
+
+<sup>1</sup> Las annunzias da las patrunas e dals patruns davart relaschadas da lavurantas e da lavurants e davart serradas da manaschis sco er per la statistica dal martgà da lavur, che ston vegnir fatgas tenor las prescripziuns federalas, ston vegnir inoltradas al ULAV.
+
+<sup>2</sup> Sche las premissas tenor il dretg federal èn ademplidas, po la Regenza dumandar il Cussegl federal d'introducir l'obligaziun d'annunziar plazzas libras sin il territori dal chantun. \*
+
+# 3. Disposiziuns finalas
+
+###### Art. 10 Aboliziun dal dretg vertent, entrada en vigur
+
+<sup>1</sup> Questa ordinaziun remplazza las disposiziuns executivas dals 19 da favrer 2002[^2] ed entra en vigur[^3] – suenter l'approvaziun tras la confederaziun[^4] – cun la lescha introductiva tar l'intermediaziun da lavur e tar l'assicuranza cunter la dischoccupaziun[^5].
 
 Tabella da las modificaziuns - tenor conclus
-Conclus
-30-06-2009
 
-4
-
-Entrada en vigur
-01-01-2010
-
-Element
-relasch
-
-Modificaziun
-emprima versiun
-
-Publicaziun en la CUL
--
-
-545.270
+| Conclus | Entrada en vigur | Element | Modificaziun | Publicaziun en la CUL |
+|---|---|---|---|---|
+| 30-06-2009 | 01-01-2010 | relasch | emprima versiun | - |
+| 16-03-2021 | 01-07-2021 | titel dal relasch | midada | 2021-018 |
+| 16-03-2021 | 01-07-2021 | Art. 1 | midada dal titel | 2021-018 |
+| 16-03-2021 | 01-07-2021 | Art. 1 al. 1 | midada | 2021-018 |
+| 16-03-2021 | 01-07-2021 | Art. 2 | midada dal titel | 2021-018 |
+| 16-03-2021 | 01-07-2021 | Art. 2 al. 1 | aboliziun | 2021-018 |
+| 16-03-2021 | 01-07-2021 | Art. 2 al. 2 | midada | 2021-018 |
+| 16-03-2021 | 01-07-2021 | Art. 2 al. 3 | midada | 2021-018 |
+| 16-03-2021 | 01-07-2021 | Art. 3 | aboliziun | 2021-018 |
+| 16-03-2021 | 01-07-2021 | Art. 4 | aboliziun | 2021-018 |
+| 16-03-2021 | 01-07-2021 | Art. 5 | aboliziun | 2021-018 |
+| 16-03-2021 | 01-07-2021 | Art. 6 | aboliziun | 2021-018 |
+| 16-03-2021 | 01-07-2021 | Titel 2. | aboliziun | 2021-018 |
+| 16-03-2021 | 01-07-2021 | Art. 7 | midada dal titel | 2021-018 |
+| 16-03-2021 | 01-07-2021 | Art. 7 al. 1 | aboliziun | 2021-018 |
+| 16-03-2021 | 01-07-2021 | Art. 8 | aboliziun | 2021-018 |
+| 16-03-2021 | 01-07-2021 | Art. 9 al. 2 | midada | 2021-018 |
 
 Tabella da las modificaziuns - tenor element
-Element
-relasch
 
-Conclus
-30-06-2009
+| Element | Conclus | Entrada en vigur | Modificaziun | Publicaziun en la CUL |
+|---|---|---|---|---|
+| relasch | 30-06-2009 | 01-01-2010 | emprima versiun | - |
+| titel dal relasch | 16-03-2021 | 01-07-2021 | midada | 2021-018 |
+| Art. 1 | 16-03-2021 | 01-07-2021 | midada dal titel | 2021-018 |
+| Art. 1 al. 1 | 16-03-2021 | 01-07-2021 | midada | 2021-018 |
+| Art. 2 | 16-03-2021 | 01-07-2021 | midada dal titel | 2021-018 |
+| Art. 2 al. 1 | 16-03-2021 | 01-07-2021 | aboliziun | 2021-018 |
+| Art. 2 al. 2 | 16-03-2021 | 01-07-2021 | midada | 2021-018 |
+| Art. 2 al. 3 | 16-03-2021 | 01-07-2021 | midada | 2021-018 |
+| Art. 3 | 16-03-2021 | 01-07-2021 | aboliziun | 2021-018 |
+| Art. 4 | 16-03-2021 | 01-07-2021 | aboliziun | 2021-018 |
+| Art. 5 | 16-03-2021 | 01-07-2021 | aboliziun | 2021-018 |
+| Art. 6 | 16-03-2021 | 01-07-2021 | aboliziun | 2021-018 |
+| Titel 2. | 16-03-2021 | 01-07-2021 | aboliziun | 2021-018 |
+| Art. 7 | 16-03-2021 | 01-07-2021 | midada dal titel | 2021-018 |
+| Art. 7 al. 1 | 16-03-2021 | 01-07-2021 | aboliziun | 2021-018 |
+| Art. 8 | 16-03-2021 | 01-07-2021 | aboliziun | 2021-018 |
+| Art. 9 al. 2 | 16-03-2021 | 01-07-2021 | midada | 2021-018 |
 
-Entrada en vigur
-01-01-2010
-
-Modificaziun
-emprima versiun
-
-Publicaziun en la CUL
--
-
-5
+[^1]: DG 110.100
+[^2]: CUL 2002, FUC 693
+[^3]: 1. da schaner 2010
+[^4]: approvada da la confederaziun ils 28 d'avust 2009
+[^5]: DG 545.100
