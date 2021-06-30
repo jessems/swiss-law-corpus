@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "836.01"
 title: "LOI d'application de la loi fédérale sur les allocations familiales et sur des prestations cantonales en faveur de la famille"
 lang: "fr"
-version: "2020-08-01"
-source: "https://www.lexfind.ch/tolv/211283/fr"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/214808/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20447"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.08.2020 (Actuelle)
-Document généré le : 01.01.2022
+Entrée en vigueur dès le 01.07.2021 (Actuelle)
+Document généré le : 15.03.2022
 
 LOI
 836.01
@@ -436,7 +436,7 @@ Art. 20
 
 Allocation en cas de maternité ou d'adoption
 
-Femmes salariées ou indépendantes 2
+Femmes salariées ou indépendantes 2, 8
 
 1 Les femmes salariées ou indépendantes, domiciliées depuis 9 mois au moins dans le canton, ont droit
 
@@ -462,23 +462,28 @@ reprise de l'activité lucrative avant la fin des 98 jours, le droit aux prestat
 de l'enfant pour adoption, le droit peut être ouvert au père. Le versement des prestations peut
 concerner une période précédant l'autorisation citée à l'alinéa 1, lettre b). Le règlement[G] fixe les
 modalités.
-3 La disposition de l'article 16c, alinéa 2 LAPG s'applique par analogie en cas de report du droit.
+3 Les dispositions de l'article 16c, alinéa 3 et 4 LAPG s'appliquent par analogie en cas d'hospitalisation
+
+du nouveau-né.
+
 3bis Le montant de l'allocation est calculée selon les modalités prévues par la LAPG, applicable par
 
 analogie.
 
 2
+8
 
 Modifié par la loi du 11.12.2012 entrée en vigueur le 01.01.2013
+Modifié par la loi du 14.12.2021 entrée en vigueur le 01.07.2021
 
 7
 
-4 Si, malgré l'obtention des allocations de maternité fédérales selon la LAPG ou cantonales selon
+4 Si, malgré l'obtention des allocations de maternité ou de paternité fédérales selon la LAPG ou
 
-l'alinéa 1, le revenu familial net est inférieur aux limites fixées par la loi sur les prestations
-complémentaires AVS/AI (ci-après : PC AVS/AI)[K] , il peut être accordé une allocation complémentaire
-durant 6 mois. Cette allocation s'élève au moins au montant de l'allocation prévue pour les
-femmes sans activité lucrative.
+cantonales selon l'alinéa 1, le revenu familial net est inférieur aux limites fixées par la loi sur les
+prestations complémentaires AVS/AI (ci-après : PC AVS/AI), il peut être accordé une allocation
+complémentaire durant 6 mois. Cette allocation s'élève au moins au montant de l'allocation prévue
+pour les femmes sans activité lucrative.
 5 Dans des cas d'exception, l'allocation au sens de l'alinéa 4 peut être accordée au père lorsqu'il subit
 
 lui-même une perte de gain non compensée par des prestations d'assurance. Le Conseil d'Etat règle les
@@ -492,7 +497,6 @@ familliales et sur des prestations cantonales en faveur de la famille ( BLV 836.
 
 maternité (RS 834.1)
 [J] Ordonnance du 31.10.2007 sur les allocations familiales (RS 836.21)
-[K] Loi fédérale du 06.10.2006 sur les prestations complémentaires à l'AVS et à l'AI (RS 831.30)
 
 Art. 21
 
@@ -559,9 +563,9 @@ tâches principales d'examiner les requêtes, de décider et d'octroyer les allo
 
 Art. 23
 
-Subsidiarité
+Subsidiarité 8
 
-1 L'allocation au sens de l'article 20 est subsidiaire aux indemnités :
+1 L'allocation au sens des articles 20 et 21 est subsidiaire aux indemnités :
 
 a.
 
@@ -587,6 +591,11 @@ f.
 
 aux prestations versées par les employeurs.
 
+g.
+
+aux allocations au sens des articles 16b à 16s LAPG. Le Conseil d'Etat règle les modalités de la
+coordination.
+
 2 Les règles de surindemnisation de la LPGA [C] sont applicables par analogie.
 
 [C] Loi fédérale du 06.10.2000 sur la partie générale du droit des assurances sociales (RS 830.1)
@@ -605,17 +614,19 @@ restitution est de nature à la mettre dans une situation difficile.
 
 notification de la décision de restitution.
 
-4 Le droit de demander la restitution de l'allocation se prescrit par une année à compter du moment où
-
-la CCAF a eu connaissance du fait, mais au plus tard par cinq ans après le paiement des allocations.
-
 1
+8
 2
 
 Modifié par la loi du 09.11.2010 entrée en vigueur le 01.01.2013
+Modifié par la loi du 14.12.2021 entrée en vigueur le 01.07.2021
 Modifié par la loi du 11.12.2012 entrée en vigueur le 01.01.2013
 
 9
+
+4 Le droit de demander la restitution de l'allocation se prescrit par une année à compter du moment où
+
+la CCAF a eu connaissance du fait, mais au plus tard par cinq ans après le paiement des allocations.
 
 5 Si le droit de demander la restitution naît d'un acte punissable pour lequel la loi pénale prévoit un délai
 
@@ -645,7 +656,7 @@ Art. 25
 Allocations en faveur des familles s'occupant d'un mineur
 handicapé à domicile
 
-Nature et but
+Nature et but 8
 
 1 Les allocations en faveur des familles s'occupant d'un mineur handicapé à domicile sont destinées à
 
@@ -655,12 +666,18 @@ afin d'aider et soutenir un enfant handicapé.
 
 être versées lorsque le parent qui aide ou soutient l'enfant handicapé n'exerce pas une activité lucrative
 mais qu'il rend vraisemblable qu'il en aurait exercé une si l'enfant avait été en bonne santé.
+3 Les allocations cantonales sont subsidiaires aux allocations versées sur la base des articles 16nss
+
+LAPG.
 
 Art. 26
 
 Genres et montants 4
 
 1 Ces allocations se composent de :
+
+8
+4
 
 a.
 
@@ -673,6 +690,12 @@ b.
 un montant mensuel variable, déterminé en fonction de l'intensité de l'assistance prodiguée par le
 parent. Ce montant ne peut excéder 16% du montant maximal de la rente mensuelle de vieillesse au
 sens de l'article 34 de la loi fédérale du 20 décembre 1946 sur l'assurance-vieillesse et survivants[D].
+
+Modifié par la loi du 14.12.2021 entrée en vigueur le 01.07.2021
+Modifié par la loi du 13.12.2017 entrée en vigueur le 01.01.2018
+
+10
+
 [D] Loi fédérale du 20.12.1946 sur l’assurance-vieillesse et survivants (RS 831.10)
 
 Art. 27
@@ -682,13 +705,6 @@ Adaptation du montant
 1 Le Conseil d'Etat [G] adapte le montant de l'allocation fixe et le montant maximum de l'allocation
 
 variable selon les règles fixées par la LAFam [A] pour les montants minimaux des allocations familiales.
-
-4
-
-Modifié par la loi du 13.12.2017 entrée en vigueur le 01.01.2018
-
-10
-
 [A] Loi fédérale du 24.03.2006 sur les allocations familiales (RS 836.2)
 [G] Règlement du 29.10.2008 concernant la loi d'application de la loi fédérale sur les allocations
 
@@ -743,6 +759,14 @@ d'aide à la formation et au logement cantonales vaudoises (BLV 850.03)
 
 survivants et invalidité (RS 831.30)
 
+1
+5
+
+Modifié par la loi du 09.11.2010 entrée en vigueur le 01.01.2013
+Modifié par la loi du 11.12.2018 entrée en vigueur le 01.03.2019
+
+11
+
 Art. 29
 
 Organe d'exécution
@@ -754,14 +778,6 @@ mineur handicapé à domicile.
 2 Il examine les requêtes, décide et octroie les allocations. Il fournit un rapport annuel soumis à
 
 l'approbation du Conseil d'Etat.
-
-1
-5
-
-Modifié par la loi du 09.11.2010 entrée en vigueur le 01.01.2013
-Modifié par la loi du 11.12.2018 entrée en vigueur le 01.03.2019
-
-11
 
 3 Lorsqu'il statue sur une requête d'une famille où le parent qui soutient l'enfant handicapé n'exerçait
 
@@ -819,17 +835,17 @@ Financement
 
 s'occupant d'un mineur handicapé à domicile sont inscrites au budget de l'Etat.
 
-2 La répartition des dépenses et revenus entre Etat et communes, engagés à ce titre, s'effectue selon
-
-les principes établis dans la loi sur l'organisation et le financement de la politique sociale [H] .
-
-[H] Loi du 24.11.2003 sur l'organisation et le financement de la politique sociale (BLV 850.01)
-
 2
 
 Modifié par la loi du 11.12.2012 entrée en vigueur le 01.01.2013
 
 12
+
+2 La répartition des dépenses et revenus entre Etat et communes, engagés à ce titre, s'effectue selon
+
+les principes établis dans la loi sur l'organisation et le financement de la politique sociale [H] .
+
+[H] Loi du 24.11.2003 sur l'organisation et le financement de la politique sociale (BLV 850.01)
 
 Chapitre IV
 Art. 31
