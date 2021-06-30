@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/408_408_408"
 title: "Ordinanza del 16 gennaio 1991 sul collocamento e il personale a prestito (Ordinanza sul collocamento, OC)"
 short: "OC"
 lang: "it"
-version: "2018-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/408_408_408/20180701/it/xml/fedlex-data-admin-ch-eli-cc-1991-408_408_408-20180701-it-xml-1.xml"
+version: "2021-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/408_408_408/20210701/it/xml/fedlex-data-admin-ch-eli-cc-1991-408_408_408-20210701-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sul collocamento e il personale a prestito
 
 (Ordinanza sul collocamento; OC)
 
-del 16 gennaio 1991 (Stato 1° luglio 2018)
+del 16 gennaio 1991 (Stato 1° luglio 2021)
 
 Il Consiglio federale svizzero,
 
@@ -604,28 +604,30 @@ Il contratto di lavoro deve essere generalmente concluso prima dell’entrata in
 
 ## Sezione 1: Compiti delle autorità preposte al mercato del lavoro[^45]
 
-###### Art. 51 Registrazione delle domande d’impiego e dei posti vacanti (art. 24 LC)
+###### Art. 51[^46] Annuncio delle persone in cerca d’impiego e registrazione dei posti vacanti (art. 24 LC)
 
-<sup>1</sup> Le autorità preposte al mercato del lavoro registrano secondo criteri uniformi le persone in cerca d’impiego che si presentano e i posti vacanti annunciati.
+<sup>1</sup> Alla procedura di annuncio delle persone in cerca d’impiego che intendono beneficiare delle prestazioni del servizio pubblico di collocamento si applicano per analogia gli articoli 19, 20 e 20*a* dell’ordinanza del 31 agosto 1983[^47] sull’assicurazione contro la disoccupazione.
 
-<sup>2</sup> La SECO fissa questi criteri d’intesa con le competenti autorità cantonali.
+<sup>2</sup> Le autorità preposte al mercato del lavoro registrano i posti vacanti annunciati secondo criteri uniformi sulla piattaforma del servizio pubblico di collocamento (art. 35 cpv. 1 lett. b LC).
 
-<sup>3</sup> Le autorità preposte al mercato del lavoro mettono a concorso i posti vacanti in modo che siano aperti a candidati di ambo i sessi. Sono possibili deroghe unicamente nei casi in cui la legge lo preveda o se l’attività in questione può essere svolta solo da una persona di un determinato sesso.
+<sup>3</sup> L’ufficio di compensazione dell’assicurazione contro la disoccupazione fissa questi criteri d’intesa con le competenti autorità cantonali.
+
+<sup>4</sup> Le autorità preposte al mercato del lavoro provvedono affinché il contenuto degli annunci dei posti vacanti non sia discriminatorio.
 
 ###### Art. 52 Consulenza delle persone in cerca d’impiego (art. 24 LC)
 
-I servizi pubblici competenti si assicurano che, in caso di necessità:[^46]
+I servizi pubblici competenti si assicurano che, in caso di necessità:[^48]
 
 - a. si accertino le attitudini e le inclinazioni delle persone in cerca d’impiego;
 - b. si informino le persone in cerca d’impiego in merito alle possibilità di perfezionamento e di riqualificazione.
 
-## Sezione 2: Obbligo dei datori di lavoro di annunciare i licenziamenti e le chiusure d’impresa (art. 29 LC)[^47]
+## Sezione 2: Obbligo dei datori di lavoro di annunciare i licenziamenti e le chiusure d’impresa (art. 29 LC)[^49]
 
-###### Art. 53 ...[^48]
+###### Art. 53 ...[^50]
 
 <sup>1</sup> Il datore di lavoro ha l’obbligo di dichiarare i licenziamenti e le chiusure d’impresa che riguardano almeno dieci lavoratori.
 
-<sup>2</sup> Laddove la dimensione e le strutture del mercato del lavoro locale lo richiedano, i Cantoni possono diminuire a sei il numero dei lavoratori per cui è richiesto l’obbligo di annunciare i licenziamenti o le chiusure d’impresa.[^49]
+<sup>2</sup> Laddove la dimensione e le strutture del mercato del lavoro locale lo richiedano, i Cantoni possono diminuire a sei il numero dei lavoratori per cui è richiesto l’obbligo di annunciare i licenziamenti o le chiusure d’impresa.[^51]
 
 <sup>3</sup>
 
@@ -634,17 +636,17 @@ Il datore di lavoro sottoposto a tale obbligo deve comunicare al servizio pubbli
 - a. il numero, il sesso e l’origine (svizzera o estera) dei lavoratori interessati;
 - b. i motivi della chiusura;
 - c. il settore al quale appartiene l’impresa che licenzia i lavoratori;
-- d. il momento a partire dal quale entra in vigore la disdetta (mese di riferimento o data ulteriore).[^50]
+- d. il momento a partire dal quale entra in vigore la disdetta (mese di riferimento o data ulteriore).[^52]
 
-## Sezione 3:[^51] Obbligo di annunciare i posti vacanti in caso di tasso di disoccupazione superiore alla media
+## Sezione 3:[^53] Obbligo di annunciare i posti vacanti in caso di tasso di disoccupazione superiore alla media
 
 ###### Art. 53a Valore soglia ed elenco delle professioni interessate (art. 21a cpv. 3 LStrI)
 
-<sup>1</sup> L’obbligo di annunciare i posti vacanti di cui all’articolo 21*a* capoverso 3 LStrI si applica ai generi di professioni nei quali il tasso di disoccupazione nazionale raggiunge o supera il valore soglia del 5 per cento. Il valore soglia è considerato raggiunto o superato se in media il tasso di disoccupazione lo raggiunge o lo supera nel quarto trimestre dell’anno precedente e nei primi tre trimestri dell’anno in corso.[^52]
+<sup>1</sup> L’obbligo di annunciare i posti vacanti di cui all’articolo 21*a* capoverso 3 LStrI si applica ai generi di professioni nei quali il tasso di disoccupazione nazionale raggiunge o supera il valore soglia del 5 per cento. Il valore soglia è considerato raggiunto o superato se in media il tasso di disoccupazione lo raggiunge o lo supera nel quarto trimestre dell’anno precedente e nei primi tre trimestri dell’anno in corso.[^54]
 
 <sup>2</sup> Il calcolo del tasso di disoccupazione si basa sulla statistica del mercato del lavoro della SECO. Il tasso di disoccupazione risulta dal quoziente tra il numero dei disoccupati registrati presso il servizio pubblico di collocamento e il numero delle persone che svolgono un’attività lucrativa.
 
-<sup>3</sup> Ogni anno, nel quarto trimestre, il Dipartimento federale dell’economia, della formazione e della ricerca fissa per l’anno successivo i generi di professioni nei quali il tasso di disoccupazione nazionale raggiunge o supera il valore soglia.[^53]
+<sup>3</sup> Ogni anno, nel quarto trimestre, il Dipartimento federale dell’economia, della formazione e della ricerca fissa per l’anno successivo i generi di professioni nei quali il tasso di disoccupazione nazionale raggiunge o supera il valore soglia.[^55]
 
 ###### Art. 53b Annuncio dei posti vacanti e limitazione dell’informazione (art. 21a cpv. 3 LStrI)
 
@@ -666,13 +668,14 @@ f. tipo di rapporto di lavoro: a tempo determinato o indeterminato;
 
 g. indirizzo di contatto;
 
-h. nome dell’impresa.
+- h.[^56] nome del datore di lavoro;
+- i.[^57] per i prestatori, nome dell’impresa acquisitrice.
 
-<sup>3</sup> L’annuncio deve essere effettuato tramite la piattaforma internet del servizio pubblico di collocamento, telefonicamente o tramite un colloquio personale.
+<sup>3</sup> ...[^58]
 
 <sup>4</sup> Il servizio pubblico di collocamento conferma la ricezione degli annunci.
 
-<sup>5</sup> Il datore di lavoro può pubblicare in altro modo i posti vacanti che è tenuto ad annunciare secondo il capoverso 1 solo dopo cinque giorni lavorativi dalla ricezione della conferma.
+<sup>5</sup> I datori di lavoro possono pubblicare in altro modo i posti vacanti che sono tenuti ad annunciare secondo il capoverso 1 solo dopo cinque giorni lavorativi dalla pubblicazione sulla piattaforma del servizio pubblico di collocamento.[^59]
 
 <sup>6</sup> Durante questi cinque giorni lavorativi hanno accesso alle informazioni sui posti vacanti annunciati soltanto i collaboratori del servizio pubblico di collocamento e le persone in cerca d’impiego ivi registrate.
 
@@ -708,7 +711,7 @@ Oltre all’eccezione di cui all’articolo 21*a* capoverso 5 LStrI, i posti vac
 
 <sup>3</sup> L’obbligo di annunciare i posti vacanti è limitato di volta in volta a un anno.
 
-## Sezione 4: Formazione e collaborazione[^54]
+## Sezione 4: Formazione e collaborazione[^60]
 
 ###### Art. 54 Formazione (art. 31 cpv. 4 LC)
 
@@ -716,31 +719,31 @@ Oltre all’eccezione di cui all’articolo 21*a* capoverso 5 LStrI, i posti vac
 
 <sup>2</sup> La SECO può finanziare in parte o interamente questi corsi. Le spese per i progetti sono pure computabili come spese di corso.
 
-###### Art. 55[^55]
+###### Art. 55[^61]
 
 ###### Art. 56 Collaborazione delle autorità preposte al mercato del lavoro con altri servizi pubblici (art 33 cpv. 1 e 3 LC)
 
-<sup>1</sup> Tutti i servizi pubblici attivi nell’ambito del collocamento coordinano le loro attività con quelle delle autorità preposte al mercato del lavoro. In particolare, essi fanno in modo di iscrivere anche presso il servizio pubblico competente, come persone in cerca d’impiego, tutti i disoccupati atti al collocamento e che desiderano essere collocati.[^56]
+<sup>1</sup> Tutti i servizi pubblici attivi nell’ambito del collocamento coordinano le loro attività con quelle delle autorità preposte al mercato del lavoro. In particolare, essi fanno in modo di iscrivere anche presso il servizio pubblico competente, come persone in cerca d’impiego, tutti i disoccupati atti al collocamento e che desiderano essere collocati.[^62]
 
-<sup>2</sup> Il servizio pubblico competente stabilisce, in collaborazione con gli altri servizi pubblici interessati, se il disoccupato è collocabile. I conflitti relativi alla competenza delle autorità preposte al mercato del lavoro o degli organi dell’assicurazione invalidità sono sottoposti per decisione ai competenti uffici federali.[^57]
+<sup>2</sup> Il servizio pubblico competente stabilisce, in collaborazione con gli altri servizi pubblici interessati, se il disoccupato è collocabile. I conflitti relativi alla competenza delle autorità preposte al mercato del lavoro o degli organi dell’assicurazione invalidità sono sottoposti per decisione ai competenti uffici federali.[^63]
 
 <sup>3</sup> I servizi pubblici cantonali che si occupano di collocamento organizzano la propria collaborazione d’intesa con i competenti uffici federali.
 
-## Sezione 5: Trattamento dei dati e rapporto[^58]
+## Sezione 5: Trattamento dei dati e rapporto[^64]
 
-###### Art. 57[^59] Comunicazione di dati (art. 34a LC)
+###### Art. 57[^65] Comunicazione di dati (art. 34a LC)
 
 Le autorità preposte al mercato del lavoro possono comunicare alle persone in cerca di lavoro i posti vacanti annunciati dai datori di lavoro anche senza l’espresso consenso di questi ultimi.
 
-###### Art. 57a[^60] Spese di comunicazione e di pubblicazione dei dati (art. 34a LC)
+###### Art. 57a[^66] Spese di comunicazione e di pubblicazione dei dati (art. 34a LC)
 
-<sup>1</sup> Nei casi di cui all’articolo 34*a* capoverso 4 LC, è riscosso un emolumento se la comunicazione dei dati richiede numerose copie o altre riproduzioni o ricerche particolari. L’ammontare dell’emolumento corrisponde agli importi fissati negli articoli 14 e 16 dell’ordinanza del 10 settembre 1969[^61] sulle tasse e spese nella procedura amministrativa.
+<sup>1</sup> Nei casi di cui all’articolo 34*a* capoverso 4 LC è riscosso un emolumento se la comunicazione dei dati richiede numerose copie o altre riproduzioni o ricerche particolari. Si applicano le disposizioni dell’ordinanza generale sugli emolumenti dell’8 settembre 2004[^67].[^68]
 
 <sup>2</sup> Per le pubblicazioni di cui all’articolo 34*a* capoverso 3 LC, è riscosso un emolumento a copertura delle spese.
 
 <sup>3</sup> L’emolumento può essere ridotto o condonato in caso di indigenza dell’assoggettato o per altri gravi motivi.
 
-###### Art. 58[^62] Diritto della persona interessata a essere informata (art. 34a, 34b e 35 LC)
+###### Art. 58[^69] Diritto della persona interessata a essere informata (art. 34a, 34b e 35 LC)
 
 <sup>1</sup>
 
@@ -762,7 +765,7 @@ La persona interessata può esigere dai servizi che trattano i dati che:
 
 <sup>4</sup> Qualsiasi correzione, aggiunta o distruzione di dati deve essere annunciata ai servizi ai quali questi dati sono stati comunicati, nonché ad altri servizi se la persona interessata lo desidera.
 
-###### Art. 58a[^63] Comunicazione dei dati a collocatori privati (art. 35a cpv. 2 LC)
+###### Art. 58a[^70] Comunicazione dei dati a collocatori privati (art. 35a cpv. 2 LC)
 
 I dati del sistema d'informazione di cui all'articolo 33*a* capoverso 2 LC non possono essere comunicati ai collocatori privati.
 
@@ -772,7 +775,7 @@ I dati del sistema d'informazione di cui all'articolo 33*a* capoverso 2 LC non p
 
 <sup>2</sup> Gli uffici del lavoro trasmettono i risultati delle loro rilevazioni alla SECO, il quale si assicura che tale operazione avvenga in modo uniforme e pubblica i risultati.
 
-###### Art. 59a[^64] Elenco delle imprese private di collocamento e di fornitura di personale a prestito autorizzate (art. 35b LC)
+###### Art. 59a[^71] Elenco delle imprese private di collocamento e di fornitura di personale a prestito autorizzate (art. 35b LC)
 
 Ad eccezione dei dati di cui all’articolo 35*b* capoverso 2 LC, l’elenco può essere reso accessibile al pubblico su Internet o in forma stampata.
 
@@ -787,7 +790,7 @@ Gli uffici cantonali del lavoro fanno rapporto alla SECO:
 
 <sup>2</sup> La SECO pubblica direttive riguardanti la presentazione di questi rapporti.
 
-###### Art. 61[^65]
+###### Art. 61[^72]
 
 # Capitolo 4: Disposizioni finali
 
@@ -795,11 +798,11 @@ Gli uffici cantonali del lavoro fanno rapporto alla SECO:
 
 La SECO vigila sull’esecuzione della presente ordinanza.
 
-###### Art. 63[^66] Disposizione transitoria della modifica dell’8 dicembre 2017
+###### Art. 63[^73] Disposizione transitoria della modifica dell’8 dicembre 2017
 
 In deroga all’articolo 53*a* capoverso 1, dal 1° luglio 2018 al 31 dicembre 2019 l’obbligo di annunciare i posti vacanti di cui all’articolo 21*a* capoverso 3 LStrI si applica ai generi di professioni nei quali il tasso di disoccupazione nazionale raggiunge o supera il valore soglia dell’8 per cento.
 
-###### Art. 63a[^67] Disposizione transitoria della modifica del 23 maggio 2018
+###### Art. 63a[^74] Disposizione transitoria della modifica del 23 maggio 2018
 
 In deroga all’articolo 53*a* capoverso 3, i generi di professioni nei quali il tasso di disoccupazione nazionale raggiunge o supera il valore soglia di cui all’articolo 53*a* capoverso 1 sono fissati, per il periodo dal 1° luglio 2018 al 31 dicembre 2019, nel secondo trimestre 2018.
 
@@ -846,31 +849,38 @@ La presente ordinanza entra in vigore il 1° luglio 1991.
 [^37]: Introdotto dal n. I dell’O del 20 ott. 1999, in vigore dal 1° dic. 1999 (RU 1999 2711).
 [^38]: Introdotto dal n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 5321).
 [^39]: RS 220
-[^40]: Introdotto dal n.1 dell’all. all’O del 9 dic. 2005, in vigore dal 1° apr. 2006 (RU 2006 965).
-[^41]: Introdotto dal n.1 dell’all. all’O del 9 dic. 2005, in vigore dal 1° apr. 2006 (RU 2006 965).
-[^42]: Introdotto dal n.1 dell’all. all’O del 9 dic. 2005, in vigore dal 1° apr. 2006 (RU 2006 965).
+[^40]: Introdotto dall’all. n. 1 dell’O del 9 dic. 2005, in vigore dal 1° apr. 2006 (RU 2006 965).
+[^41]: Introdotto dall’all. n. 1 dell’O del 9 dic. 2005, in vigore dal 1° apr. 2006 (RU 2006 965).
+[^42]: Introdotto dall’all. n. 1 dell’O del 9 dic. 2005, in vigore dal 1° apr. 2006 (RU 2006 965).
 [^43]: RS 221.215.311
-[^44]: Introdotto dal n.1 dell’all. all’O del 9 dic. 2005, in vigore dal 1° apr. 2006 (RU 2006 965).
+[^44]: Introdotto dall’all. n. 1 dell’O del 9 dic. 2005, in vigore dal 1° apr. 2006 (RU 2006 965).
 [^45]: Introdotto dal n. I dell’O dell’8 dic. 2017, in vigore dal 1° lug. 2018 (RU 2018 841).
-[^46]: Nuovo testo giusta il n. I dell’O del 20 ott. 1999, in vigore dal 1° dic. 1999 (RU 1999 2711).
-[^47]: Introdotto dal n. I dell’O dell’8 dic. 2017, in vigore dal 1° lug. 2018 (RU 2018 841).
-[^48]: Abrogata dal n. I dell’O dell’8 dic. 2017, con effetto dal 1° lug. 2018 (RU 2018 841).
-[^49]: Nuovo testo giusta il n. I dell’O del 20 ott. 1999, in vigore dal 1° dic. 1999 (RU 1999 2711).
-[^50]: Nuovo testo giusta il n. I dell’O del 20 ott. 1999, in vigore dal 1° dic. 1999 (RU 1999 2711).
-[^51]: Introdotta dal n. I dell’O dell’8 dic. 2017, in vigore dal 1° lug. 2018 (RU 2018 841).
-[^52]: Nuovo testo giusta il n. I dell’O del 23 mag. 2018, in vigore dal 1° lug. 2018 (RU 2018 2285).
-[^53]: Introdotto dal n. I dell’O del 23 mag. 2018, in vigore dal 1° lug. 2018 (RU 2018 2285).
-[^54]: Introdotto dal n. I dell’O dell’8 dic. 2017, in vigore dal 1° lug. 2018 (RU 2018 841).
-[^55]: Abrogato dal n. I dell’O dell’8 dic. 2017, con effetto dal 1° lug. 2018 (RU 2018 841).
-[^56]: Nuovo testo giusta il n. I dell’O del 20 ott. 1999, in vigore dal 1° dic. 1999 (RU 1999 2711).
-[^57]: Nuovo testo giusta il n. I dell’O del 20 ott. 1999, in vigore dal 1° dic. 1999 (RU 1999 2711).
-[^58]: Introdotto dal n. I dell’O dell’8 dic. 2017, in vigore dal 1° lug. 2018 (RU 2018 841).
-[^59]: Nuovo testo giusta il n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2903).
-[^60]: Introdotto dal n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2903).
-[^61]: RS 172.041.0
-[^62]: Nuovo testo giusta il n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2903).
-[^63]: Introdotto dal n. I dell’O dell’8 dic. 2017, in vigore dal 1° lug. 2018 (RU 2018 841).
-[^64]: Introdotto dal n. I dell’O del 20 ott. 1999 (RU 1999 2711). Nuovo testo giusta il n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2903).
-[^65]: Abrogato dal n. I dell’O del 9 dic. 2005, con effetto dal 15 gen. 2006 (RU 2006 5).
-[^66]: Nuovo testo giusta il n. I dell’O dell’8 dic. 2017, in vigore dal 1° lug. 2018 (RU 2018 841).
-[^67]: Introdotto dal n. I dell’O del 23 mag. 2018, in vigore dal 1° lug. 2018 (RU 2018 2285).
+[^46]: Nuovo testo giusta l’all. dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
+[^47]: RS 837.02
+[^48]: Nuovo testo giusta il n. I dell’O del 20 ott. 1999, in vigore dal 1° dic. 1999 (RU 1999 2711).
+[^49]: Introdotto dal n. I dell’O dell’8 dic. 2017, in vigore dal 1° lug. 2018 (RU 2018 841).
+[^50]: Abrogata dal n. I dell’O dell’8 dic. 2017, con effetto dal 1° lug. 2018 (RU 2018 841).
+[^51]: Nuovo testo giusta il n. I dell’O del 20 ott. 1999, in vigore dal 1° dic. 1999 (RU 1999 2711).
+[^52]: Nuovo testo giusta il n. I dell’O del 20 ott. 1999, in vigore dal 1° dic. 1999 (RU 1999 2711).
+[^53]: Introdotta dal n. I dell’O dell’8 dic. 2017, in vigore dal 1° lug. 2018 (RU 2018 841).
+[^54]: Nuovo testo giusta il n. I dell’O del 23 mag. 2018, in vigore dal 1° lug. 2018 (RU 2018 2285).
+[^55]: Introdotto dal n. I dell’O del 23 mag. 2018, in vigore dal 1° lug. 2018 (RU 2018 2285).
+[^56]: Nuovo testo giusta l’all. dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
+[^57]: Introdotta dall’all. dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
+[^58]: Abrogato dall’all. dell’O del 26 mag. 2021, con effetto dal 1° lug. 2021 (RU 2021 339).
+[^59]: Nuovo testo giusta l’all. dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
+[^60]: Introdotto dal n. I dell’O dell’8 dic. 2017, in vigore dal 1° lug. 2018 (RU 2018 841).
+[^61]: Abrogato dal n. I dell’O dell’8 dic. 2017, con effetto dal 1° lug. 2018 (RU 2018 841).
+[^62]: Nuovo testo giusta il n. I dell’O del 20 ott. 1999, in vigore dal 1° dic. 1999 (RU 1999 2711).
+[^63]: Nuovo testo giusta il n. I dell’O del 20 ott. 1999, in vigore dal 1° dic. 1999 (RU 1999 2711).
+[^64]: Introdotto dal n. I dell’O dell’8 dic. 2017, in vigore dal 1° lug. 2018 (RU 2018 841).
+[^65]: Nuovo testo giusta il n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2903).
+[^66]: Introdotto dal n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2903).
+[^67]: RS 172.041.1
+[^68]: Nuovo testo giusta l’all. dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
+[^69]: Nuovo testo giusta il n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2903).
+[^70]: Introdotto dal n. I dell’O dell’8 dic. 2017, in vigore dal 1° lug. 2018 (RU 2018 841).
+[^71]: Introdotto dal n. I dell’O del 20 ott. 1999 (RU 1999 2711). Nuovo testo giusta il n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2903).
+[^72]: Abrogato dal n. I dell’O del 9 dic. 2005, con effetto dal 15 gen. 2006 (RU 2006 5).
+[^73]: Nuovo testo giusta il n. I dell’O dell’8 dic. 2017, in vigore dal 1° lug. 2018 (RU 2018 841).
+[^74]: Introdotto dal n. I dell’O del 23 mag. 2018, in vigore dal 1° lug. 2018 (RU 2018 2285).

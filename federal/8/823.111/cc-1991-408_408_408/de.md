@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/408_408_408"
 title: "Verordnung vom 16. Januar 1991 über die Arbeitsvermittlung und den Personalverleih (Arbeitsvermittlungsverordnung, AVV)"
 short: "AVV"
 lang: "de"
-version: "2018-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/408_408_408/20180701/de/xml/fedlex-data-admin-ch-eli-cc-1991-408_408_408-20180701-de-xml-1.xml"
+version: "2021-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/408_408_408/20210701/de/xml/fedlex-data-admin-ch-eli-cc-1991-408_408_408-20210701-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Verordnung<br>über die Arbeitsvermittlung<br>und den Personalverleih
 
 (Arbeitsvermittlungsverordnung, AVV)
 
-vom 16. Januar 1991 (Stand am 1. Juli 2018)
+vom 16. Januar 1991 (Stand am 1. Juli 2021)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf Artikel 41 Absatz 1 des Arbeitsvermittlungsgesetzes vom 6. Oktober 1989[^1] (AVG)<br>und auf Artikel 21*a* Absätze 1 und 6 des Ausländer- und Integrationsgesetzes vom 16. Dezember 2005[^2] (AIG)[^3],[^4]
+gestützt auf Artikel 41 Absatz 1 des Arbeitsvermittlungsgesetzes vom 6. Oktober 1989[^1] (AVG) <br>und auf Artikel 21*a* Absätze 1 und 6 des Ausländer- und Integrationsgesetzes vom 16. Dezember 2005[^2] (AIG)[^3],[^4]
 
 verordnet:
 
@@ -243,7 +243,7 @@ Der Stellensuchende, der nach Abschluss des Arbeitsvertrages die Bewilligung zur
 
 <sup>2</sup> Im Einzelfall kann der Stellensuchende sich durch schriftliche Abrede verpflichten, mehr als die Hälfte der entstandenen Auslagen und der nachgewiesenen Aufwendungen des Vermittlers zu bezahlen. Die dadurch bewirkte Belastung des Stellensuchenden darf den Betrag der zulässigen Vermittlungsprovision nicht überschreiten.
 
-## 5. Abschnitt: Vermittlung von Personen für künstlerische und ähnliche<br>Darbietungen
+## 5. Abschnitt: Vermittlung von Personen für künstlerische und ähnliche <br>Darbietungen
 
 ###### Art. 22 Vermittlungsvertrag (Art. 8 Abs. 1 AVG)
 
@@ -604,28 +604,30 @@ Der schriftliche Verleihvertrag muss grundsätzlich vor der Arbeitsaufnahme vorl
 
 ## 1. Abschnitt: Aufgaben der Arbeitsmarktbehörden[^45]
 
-###### Art. 51 Erfassung von Stellensuchenden und offenen Stellen (Art. 24 AVG)
+###### Art. 51[^46] Anmeldung von Stellensuchenden und Speicherung offener Stellen (Art. 24 AVG)
 
-<sup>1</sup> Die Arbeitsmarktbehörden erfassen die sich meldenden Stellensuchenden und die gemeldeten offenen Stellen nach einheitlichen Kriterien.
+<sup>1</sup> Für das Anmeldeverfahren von Stellensuchenden, die Leistungen der öffentlichen Arbeitsvermittlung in Anspruch nehmen wollen, gelten die Artikel 19, 20 und 20*a* der Arbeitslosenversicherungsverordnung vom 31. August 1983[^47] sinngemäss.
 
-<sup>2</sup> Das SECO legt die Kriterien im Einvernehmen mit den zuständigen kantonalen Behörden fest.
+<sup>2</sup> Die Arbeitsmarktbehörden speichern die gemeldeten offenen Stellen nach einheitlichen Kriterien auf der Plattform der öffentlichen Arbeitsvermittlung (Art. 35 Abs. 1 Bst. b AVG).
 
-<sup>3</sup> Die Arbeitsmarktbehörden schreiben offene Stellen für Angehörige beider Geschlechter zur Besetzung aus. Ausnahmen sind in gesetzlich begründeten Fällen oder bei Tätigkeiten zulässig, die nur durch eine Person bestimmten Geschlechts ausgeführt werden können.
+<sup>3</sup> Die Ausgleichsstelle der Arbeitslosenversicherung legt die Kriterien im Einvernehmen mit den zuständigen kantonalen Behörden fest.
+
+<sup>4</sup> Die Arbeitsmarktbehörden stellen sicher, dass die publizierten offenen Stellen keinen diskriminierenden Inhalt haben.
 
 ###### Art. 52 Beratung von Stellensuchenden (Art. 24 AVG)
 
-Die zuständigen Amtsstellen stellen sicher, dass bei Bedarf:[^46]
+Die zuständigen Amtsstellen stellen sicher, dass bei Bedarf:[^48]
 
 - a. Eignungen und Neigungen eines Stellensuchenden abgeklärt werden;
 - b. Stellensuchende bezüglich Weiterbildungs- und Umschulungsmöglichkeiten beraten werden.
 
-## 2. Abschnitt: Meldepflicht der Arbeitgeber bei Entlassungen und Betriebsschliessungen (Art. 29 AVG)[^47]
+## 2. Abschnitt: Meldepflicht der Arbeitgeber bei Entlassungen und Betriebsschliessungen (Art. 29 AVG)[^49]
 
-###### Art. 53 …[^48]
+###### Art. 53 ...[^50]
 
 <sup>1</sup> Der Arbeitgeber ist meldepflichtig, wenn die Entlassungen oder eine Betriebsschliessung mindestens zehn Arbeitnehmer betreffen.
 
-<sup>2</sup> Wo die Grösse oder die Strukturen des regionalen Arbeitsmarktes es verlangen, können die Kantone die Meldepflicht auf Entlassungen oder Betriebsschliessungen ausdehnen, die mindestens sechs Arbeitnehmer betreffen.[^49]
+<sup>2</sup> Wo die Grösse oder die Strukturen des regionalen Arbeitsmarktes es verlangen, können die Kantone die Meldepflicht auf Entlassungen oder Betriebsschliessungen ausdehnen, die mindestens sechs Arbeitnehmer betreffen.[^51]
 
 <sup>3</sup>
 
@@ -634,17 +636,17 @@ Der meldepflichtige Arbeitgeber muss der zuständigen Amtsstelle folgende Angabe
 - a. Anzahl, Geschlecht und Herkunft (Schweiz oder Ausland) der betroffenen Arbeitnehmer;
 - b. den Grund der Betriebsschliessung;
 - c. bei Entlassungen den Arbeitsbereich der betroffenen Arbeitnehmer;
-- d. den Zeitpunkt der Wirksamkeit der ausgesprochenen Kündigungen (im Berichtsmonat oder auf einen späteren Zeitpunkt).[^50]
+- d. den Zeitpunkt der Wirksamkeit der ausgesprochenen Kündigungen (im Berichtsmonat oder auf einen späteren Zeitpunkt).[^52]
 
-## 3. Abschnitt:[^51] Stellenmeldepflicht bei über dem Durchschnitt liegender Arbeitslosigkeit
+## 3. Abschnitt:[^53] Stellenmeldepflicht bei über dem Durchschnitt liegender Arbeitslosigkeit
 
 ###### Art. 53a Schwellenwert und Liste der betroffenen Berufe (Art. 21a Abs. 3 AIG)
 
-<sup>1</sup> Die Stellenmeldepflicht nach Artikel 21*a* Absatz 3 AIG gilt in denjenigen Berufsarten, in denen die gesamtschweizerische Arbeitslosenquote den Schwellenwert von 5 Prozent erreicht oder überschreitet. Der Schwellenwert gilt als erreicht oder überschritten, wenn die Arbeitslosenquote ihn im Durchschnitt des vierten Quartals des Vorjahres und der ersten drei Quartale des laufenden Jahres erreicht oder überschritten hat.[^52]
+<sup>1</sup> Die Stellenmeldepflicht nach Artikel 21*a* Absatz 3 AIG gilt in denjenigen Berufsarten, in denen die gesamtschweizerische Arbeitslosenquote den Schwellenwert von 5 Prozent erreicht oder überschreitet. Der Schwellenwert gilt als erreicht oder überschritten, wenn die Arbeitslosenquote ihn im Durchschnitt des vierten Quartals des Vorjahres und der ersten drei Quartale des laufenden Jahres erreicht oder überschritten hat.[^54]
 
 <sup>2</sup> Die Berechnung der Arbeitslosenquote basiert auf der Arbeitsmarktstatistik des SECO. Die Arbeitslosenquote errechnet sich aus dem Quotienten aus der Anzahl der bei der öffentlichen Arbeitsvermittlung registrierten Arbeitslosen und der Anzahl der Erwerbstätigen.
 
-<sup>3</sup> Die Berufsarten, in denen die gesamtschweizerische Arbeitslosenquote den Schwellenwert erreicht oder überschreitet, werden vom Eidgenössischen Departement für Wirtschaft, Bildung und Forschung jährlich im vierten Quartal für das Folgejahr festgelegt.[^53]
+<sup>3</sup> Die Berufsarten, in denen die gesamtschweizerische Arbeitslosenquote den Schwellenwert erreicht oder überschreitet, werden vom Eidgenössischen Departement für Wirtschaft, Bildung und Forschung jährlich im vierten Quartal für das Folgejahr festgelegt.[^55]
 
 ###### Art. 53b Stellenmeldung und Informationsbeschränkung (Art. 21a Abs. 3 AIG)
 
@@ -661,13 +663,14 @@ Sie müssen die folgenden Angaben übermitteln:
 - e. Datum des Stellenantritts;
 - f. Art des Arbeitsverhältnisses: befristet oder unbefristet;
 - g. Kontaktadresse;
-- h. Name des Unternehmens.
+- h.[^56] Name des Arbeitgebers;
+- i.[^57] bei Personalverleihern: Name des Einsatzbetriebs.
 
-<sup>3</sup> Die Meldung muss über die Internetplattform der öffentlichen Arbeitsvermittlung, telefonisch oder durch persönliche Vorsprache erfolgen.
+<sup>3</sup> ...[^58]
 
 <sup>4</sup> Die öffentliche Arbeitsvermittlung bestätigt den Eingang der Meldungen.
 
-<sup>5</sup> Der Arbeitgeber darf die Stellen, die er nach Absatz 1 melden muss, frühestens nach Ablauf von fünf Arbeitstagen nach Erhalt der Bestätigung anderweitig ausschreiben.
+<sup>5</sup> Die Arbeitgeber dürfen die Stellen, die sie nach Absatz 1 melden müssen, frühestens nach Ablauf von fünf Arbeitstagen nach der Publikation auf der Plattform der öffentlichen Arbeitsvermittlung anderweitig ausschreiben.[^59]
 
 <sup>6</sup> Zugriff auf die gemeldeten Stelleninformationen haben während fünf Arbeitstagen einzig die Mitarbeitenden der öffentlichen Arbeitsvermittlung sowie Personen, die bei der öffentlichen Arbeitsvermittlung als Stellensuchende angemeldet sind.
 
@@ -703,7 +706,7 @@ Zusätzlich zur Ausnahme nach Artikel 21*a* Absatz 5 AIG müssen offene Stellen 
 
 <sup>3</sup> Die Stellenmeldepflicht wird jeweils auf ein Jahr befristet.
 
-## 4. Abschnitt: Ausbildung und Zusammenarbeit[^54]
+## 4. Abschnitt: Ausbildung und Zusammenarbeit[^60]
 
 ###### Art. 54 Ausbildung (Art. 31 Abs. 4 AVG)
 
@@ -711,31 +714,31 @@ Zusätzlich zur Ausnahme nach Artikel 21*a* Absatz 5 AIG müssen offene Stellen 
 
 <sup>2</sup> Das SECO kann entsprechende Kurse ganz oder teilweise finanzieren. Als Kurskosten gelten auch Auslagen für die Projektierung der Kurse.
 
-###### Art. 55[^55]
+###### Art. 55[^61]
 
 ###### Art. 56 Zusammenarbeit der Arbeitsmarktbehörden mit anderen Amtsstellen (Art. 33 Abs. 1 und 3 AVG)
 
-<sup>1</sup> Alle auf dem Gebiet der Arbeitsvermittlung tätigen Amtsstellen koordinieren ihre Tätigkeit mit den Arbeitsmarktbehörden. Insbesondere wirken sie darauf hin, dass sich auf dem Arbeitsmarkt vermittlungsfähige und vermittlungswillige Arbeitslose auch bei der dafür zuständigen Amtsstelle melden.[^56]
+<sup>1</sup> Alle auf dem Gebiet der Arbeitsvermittlung tätigen Amtsstellen koordinieren ihre Tätigkeit mit den Arbeitsmarktbehörden. Insbesondere wirken sie darauf hin, dass sich auf dem Arbeitsmarkt vermittlungsfähige und vermittlungswillige Arbeitslose auch bei der dafür zuständigen Amtsstelle melden.[^62]
 
-<sup>2</sup> Die zuständige Amtsstelle entscheidet über die Vermittlungsfähigkeit in Zusammenwirkung mit den andern Amtsstellen. Konflikte betreffend die Zuständigkeit der Arbeitsmarktbehörden oder der Organe der Invalidenversicherung werden den zuständigen Bundesämtern zum Entscheid unterbreitet.[^57]
+<sup>2</sup> Die zuständige Amtsstelle entscheidet über die Vermittlungsfähigkeit in Zusammenwirkung mit den andern Amtsstellen. Konflikte betreffend die Zuständigkeit der Arbeitsmarktbehörden oder der Organe der Invalidenversicherung werden den zuständigen Bundesämtern zum Entscheid unterbreitet.[^63]
 
 <sup>3</sup> Die kantonalen Amtsstellen, welche in der Arbeitsvermittlung tätig sind, organisieren ihre Zusammenarbeit im Einvernehmen mit den entsprechenden Bundesämtern.
 
-## 5. Abschnitt: Datenbearbeitung und Berichterstattung[^58]
+## 5. Abschnitt: Datenbearbeitung und Berichterstattung[^64]
 
-###### Art. 57[^59] Datenbekanntgabe (Art. 34a AVG)
+###### Art. 57[^65] Datenbekanntgabe (Art. 34a AVG)
 
 Die Arbeitsmarktbehörden dürfen Stellensuchenden von Arbeitgebern gemeldete offene Stellen auch ohne deren ausdrückliche Einwilligung bekannt geben.
 
-###### Art. 57a[^60] Kosten der Bekanntgabe und Publikation von Daten (Art. 34a AVG)
+###### Art. 57a[^66] Kosten der Bekanntgabe und Publikation von Daten (Art. 34a AVG)
 
-<sup>1</sup> In den Fällen nach Artikel 34*a* Absatz 4 AVG wird eine Gebühr erhoben, wenn die Datenbekanntgabe zahlreiche Kopien oder andere Vervielfältigungen oder besondere Nachforschungen erfordert. Die Höhe dieser Gebühr entspricht den in den Artikeln 14 und 16 der Verordnung vom 10. September 1969[^61] über Kosten und Entschädigungen im Verwaltungsverfahren festgesetzten Beträgen.
+<sup>1</sup> In den Fällen nach Artikel 34*a* Absatz 4 AVG wird eine Gebühr erhoben, wenn die Datenbekanntgabe zahlreiche Kopien oder andere Vervielfältigungen oder besondere Nachforschungen erfordert. Es gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^67].[^68]
 
 <sup>2</sup> Für Publikationen nach Artikel 34*a* Absatz 3 AVG wird eine kostendeckende Gebühr erhoben.
 
 <sup>3</sup> Die Gebühr kann wegen Bedürftigkeit der gebührenpflichtigen Person oder aus anderen wichtigen Gründen ermässigt oder erlassen werden.
 
-###### Art. 58[^62] Auskunftsrecht der betroffenen Person (Art. 34a, 34b und 35 AVG)
+###### Art. 58[^69] Auskunftsrecht der betroffenen Person (Art. 34a, 34b und 35 AVG)
 
 <sup>1</sup>
 
@@ -757,7 +760,7 @@ Eine betroffene Person kann von den Stellen, welche die Daten bearbeiten, verlan
 
 <sup>4</sup> Eine Berichtigung, Ergänzung oder Vernichtung von Daten ist auch denjenigen Stellen mitzuteilen, an welche die Daten weitergegeben werden, sowie weiteren Stellen, wenn es die betroffene Person wünscht.
 
-###### Art. 58a[^63] Datenbekanntgabe an private Arbeitsvermittler (Art. 35a Abs. 2 AVG)
+###### Art. 58a[^70] Datenbekanntgabe an private Arbeitsvermittler (Art. 35a Abs. 2 AVG)
 
 Den privaten Arbeitsvermittlern dürfen aus dem Informationssystem keine Daten im Sinne von Artikel 33*a* Absatz 2 AVG zur Verfügung gestellt werden.
 
@@ -767,7 +770,7 @@ Den privaten Arbeitsvermittlern dürfen aus dem Informationssystem keine Daten i
 
 <sup>2</sup> Die kantonalen Arbeitsämter leiten die Resultate an das SECO weiter. Dieses stellt ein einheitliches Vorgehen sicher und publiziert die Resultate.
 
-###### Art. 59a[^64] Verzeichnis der bewilligten, privaten Vermittlungs- und<br>Verleihbetriebe (Art. 35b AVG)
+###### Art. 59a[^71] Verzeichnis der bewilligten, privaten Vermittlungs- und <br>Verleihbetriebe (Art. 35b AVG)
 
 Mit Ausnahme der Daten nach Artikel 35*b* Absatz 2 AVG kann das Verzeichnis der Öffentlichkeit über Internet oder als Druckerzeugnis bekannt gegeben werden.
 
@@ -782,7 +785,7 @@ Die kantonalen Arbeitsämter berichten dem SECO:
 
 <sup>2</sup> Das SECO erlässt Richtlinien über die Berichterstattung.
 
-###### Art. 61[^65]
+###### Art. 61[^72]
 
 # 4. Kapitel: Schlussbestimmungen
 
@@ -790,11 +793,11 @@ Die kantonalen Arbeitsämter berichten dem SECO:
 
 Das SECO beaufsichtigt den Vollzug dieser Verordnung.
 
-###### Art. 63[^66] Übergangsbestimmung zur Änderung vom 8. Dezember 2017
+###### Art. 63[^73] Übergangsbestimmung zur Änderung vom 8. Dezember 2017
 
 Vom 1. Juli 2018 bis zum 31. Dezember 2019 gilt abweichend von Artikel 53*a* Absatz 1 die Stellenmeldepflicht nach Artikel 21*a* Absatz 3 AIG in denjenigen Berufsarten, in denen die gesamtschweizerische Arbeitslosenquote den Schwellenwert von 8 Prozent erreicht oder überschreitet.
 
-###### Art. 63a[^67] Übergangsbestimmung zur Änderung vom 23. Mai 2018
+###### Art. 63a[^74] Übergangsbestimmung zur Änderung vom 23. Mai 2018
 
 Die Berufsarten, in denen die gesamtschweizerische Arbeitslosenquote den Schwellenwert nach Artikel 53*a* Absatz 1 erreicht oder überschreitet, werden für die Dauer vom 1. Juli 2018 bis zum 31. Dezember 2019 in Abweichung von Artikel 53*a* Absatz 3 im zweiten Quartal 2018 festgelegt.
 
@@ -847,25 +850,32 @@ Diese Verordnung tritt am 1. Juli 1991 in Kraft.
 [^43]: SR 221.215.311
 [^44]: Eingefügt durch Anhang Ziff. 1 der V vom 9. Dez. 2005, in Kraft seit 1. April 2006 (AS 2006 965).
 [^45]: Eingefügt durch Ziff. I der V vom 8. Dez. 2017, in Kraft seit 1. Juli 2018 (AS 2018 841).
-[^46]: Fassung gemäss Ziff. I der V vom 20. Okt. 1999, in Kraft seit 1. Dez. 1999 (AS 1999 2711).
-[^47]: Eingefügt durch Ziff. I der V vom 8. Dez. 2017, in Kraft seit 1. Juli 2018 (AS 2018 841).
-[^48]: Aufgehoben durch Ziff. I der V vom 8. Dez. 2017, mit Wirkung seit 1. Juli 2018 (AS 2018 841).
-[^49]: Fassung gemäss Ziff. I der V vom 20. Okt. 1999, in Kraft seit 1. Dez. 1999 (AS 1999 2711).
-[^50]: Fassung gemäss Ziff. I der V vom 20. Okt. 1999, in Kraft seit 1. Dez. 1999 (AS 1999 2711).
-[^51]: Eingefügt durch Ziff. I der V vom 8. Dez. 2017, in Kraft seit 1. Juli 2018 (AS 2018 841 1387).
-[^52]: Fassung gemäss Ziff. I der V vom 23. Mai 2018, in Kraft seit 1. Juli 2018 (AS 2018 2285).
-[^53]: Eingefügt durch Ziff. I der V vom 23. Mai 2018, in Kraft seit 1. Juli 2018 (AS 2018 2285).
-[^54]: Eingefügt durch Ziff. I der V vom 8. Dez. 2017, in Kraft seit 1. Juli 2018 (AS 2018 841).
-[^55]: Aufgehoben durch Ziff. I der V vom 8. Dez. 2017, mit Wirkung seit 1. Juli 2018 (AS 2018 841).
-[^56]: Fassung gemäss Ziff. I der V vom 20. Okt. 1999, in Kraft seit 1. Dez. 1999 (AS 1999 2711).
-[^57]: Fassung gemäss Ziff. I der V vom 20. Okt. 1999, in Kraft seit 1. Dez. 1999 (AS 1999 2711).
-[^58]: Eingefügt durch Ziff. I der V vom 8. Dez. 2017, in Kraft seit 1. Juli 2018 (AS 2018 841).
-[^59]: Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2903).
-[^60]: Eingefügt durch Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2903).
-[^61]: SR 172.041.0
-[^62]: Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2903).
-[^63]: Eingefügt durch Ziff. I der V vom 8. Dez. 2017, in Kraft seit 1. Juli 2018 (AS 2018 841).
-[^64]: Eingefügt durch Ziff. I der V vom 20. Okt. 1999 (AS 1999 2711). Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2903).
-[^65]: Aufgehoben durch Ziff. I der V vom 9. Dez. 2005, mit Wirkung seit 15. Jan. 2006 (AS 2006 5).
-[^66]: Fassung gemäss Ziff. I der V des vom 8. Dez. 2017, in Kraft seit 1. Juli 2018 (AS 2018 841).
-[^67]: Eingefügt durch Ziff. I der V vom 23. Mai 2018, in Kraft seit 1. Juli 2018 (AS 2018 2285).
+[^46]: Fassung gemäss Anhang der V vom 26. Mai 2021, in Kraft seit 1. Juli 2021 (AS 2021 339).
+[^47]: SR 837.02
+[^48]: Fassung gemäss Ziff. I der V vom 20. Okt. 1999, in Kraft seit 1. Dez. 1999 (AS 1999 2711).
+[^49]: Eingefügt durch Ziff. I der V vom 8. Dez. 2017, in Kraft seit 1. Juli 2018 (AS 2018 841).
+[^50]: Aufgehoben durch Ziff. I der V vom 8. Dez. 2017, mit Wirkung seit 1. Juli 2018 (AS 2018 841).
+[^51]: Fassung gemäss Ziff. I der V vom 20. Okt. 1999, in Kraft seit 1. Dez. 1999 (AS 1999 2711).
+[^52]: Fassung gemäss Ziff. I der V vom 20. Okt. 1999, in Kraft seit 1. Dez. 1999 (AS 1999 2711).
+[^53]: Eingefügt durch Ziff. I der V vom 8. Dez. 2017, in Kraft seit 1. Juli 2018 (AS 2018 841 1387).
+[^54]: Fassung gemäss Ziff. I der V vom 23. Mai 2018, in Kraft seit 1. Juli 2018 (AS 2018 2285).
+[^55]: Eingefügt durch Ziff. I der V vom 23. Mai 2018, in Kraft seit 1. Juli 2018 (AS 2018 2285).
+[^56]: Fassung gemäss Anhang der V vom 26. Mai 2021, in Kraft seit 1. Juli 2021 (AS 2021 339).
+[^57]: Eingefügt durch Anhang der V vom 26. Mai 2021, in Kraft seit 1. Juli 2021 (AS 2021 339).
+[^58]: Aufgehoben durch Anhang der V vom 26. Mai 2021, mit Wirkung seit 1. Juli 2021 (AS 2021 339).
+[^59]: Fassung gemäss Anhang der V vom 26. Mai 2021, in Kraft seit 1. Juli 2021 (AS 2021 339).
+[^60]: Eingefügt durch Ziff. I der V vom 8. Dez. 2017, in Kraft seit 1. Juli 2018 (AS 2018 841).
+[^61]: Aufgehoben durch Ziff. I der V vom 8. Dez. 2017, mit Wirkung seit 1. Juli 2018 (AS 2018 841).
+[^62]: Fassung gemäss Ziff. I der V vom 20. Okt. 1999, in Kraft seit 1. Dez. 1999 (AS 1999 2711).
+[^63]: Fassung gemäss Ziff. I der V vom 20. Okt. 1999, in Kraft seit 1. Dez. 1999 (AS 1999 2711).
+[^64]: Eingefügt durch Ziff. I der V vom 8. Dez. 2017, in Kraft seit 1. Juli 2018 (AS 2018 841).
+[^65]: Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2903).
+[^66]: Eingefügt durch Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2903).
+[^67]: SR 172.041.1
+[^68]: Fassung gemäss Anhang der V vom 26. Mai 2021, in Kraft seit 1. Juli 2021 (AS 2021 339).
+[^69]: Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2903).
+[^70]: Eingefügt durch Ziff. I der V vom 8. Dez. 2017, in Kraft seit 1. Juli 2018 (AS 2018 841).
+[^71]: Eingefügt durch Ziff. I der V vom 20. Okt. 1999 (AS 1999 2711). Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2903).
+[^72]: Aufgehoben durch Ziff. I der V vom 9. Dez. 2005, mit Wirkung seit 15. Jan. 2006 (AS 2006 5).
+[^73]: Fassung gemäss Ziff. I der V des vom 8. Dez. 2017, in Kraft seit 1. Juli 2018 (AS 2018 841).
+[^74]: Eingefügt durch Ziff. I der V vom 23. Mai 2018, in Kraft seit 1. Juli 2018 (AS 2018 2285).
