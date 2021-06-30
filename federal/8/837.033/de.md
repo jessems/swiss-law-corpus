@@ -4,8 +4,8 @@ sr: "837.033"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/169"
 title: "Verordnung vom 20. März 2020 über Massnahmen im Bereich der Arbeitslosenversicherung im Zusammenhang mit dem Coronavirus (Covid-19) (Covid-19-Verordnung Arbeitslosenversicherung)"
 lang: "de"
-version: "2021-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/169/20210401/de/xml/fedlex-data-admin-ch-eli-cc-2020-169-20210401-de-xml-1.xml"
+version: "2021-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/169/20210701/de/xml/fedlex-data-admin-ch-eli-cc-2020-169-20210701-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>über Massnahmen im Bereich der Arbeitslosenversicherung im Zusam
 
 (Covid-19-Verordnung Arbeitslosenversicherung)**[^1]**
 
-vom 20. März 2020 (Stand am 1. April 2021)
+vom 20. März 2020 (Stand am 1. Juli 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -27,11 +27,11 @@ verordnet:
 
 ###### Art. 3[^5]
 
-In Abweichung von den Artikeln 32 Absatz 2 und 37 Buchstabe b des Arbeitslosenversicherungsgesetzes vom 25. Juni 1982<sup>[^6]</sup> (AVIG) wird keine Karenzzeit vom anrechenbaren Arbeitsausfall abgezogen.
+###### Art. 4[^6]
 
-###### Art. 4[^7]
+<sup>1</sup> In Abweichung von Artikel 33 Absatz 1 Buchstabe e AVIG<sup>[^7]</sup> ist ein Arbeitsausfall anrechenbar, soweit er Personen betrifft, die in einem Arbeitsverhältnis auf bestimmte Dauer oder in einem Lehrverhältnis stehen.
 
-<sup>1</sup> In Abweichung von Artikel 33 Absatz 1 Buchstabe e AVIG<sup>[^8]</sup> ist ein Arbeitsausfall anrechenbar, soweit er Personen betrifft, die in einem Arbeitsverhältnis auf bestimmte Dauer oder in einem Lehrverhältnis stehen.
+<sup>1bis</sup> Personen, die in einem Arbeitsverhältnis auf bestimmte Dauer stehen, haben Anspruch auf Kurzarbeitsentschädigung, wenn behördlich angeordnete Massnahmen die vollständige Arbeitsaufnahme im Betrieb verhindern.[^8]
 
 <sup>2</sup>
 
@@ -65,31 +65,36 @@ In Abweichung von Artikel 38 Absatz 3 Buchstaben b und c AVIG[^11] reicht der Ar
 
 ###### Art. 8f[^19]
 
-<sup>1</sup> In Abweichung von den Artikeln 31 Absatz 3 Buchstabe a und 33 Absatz 1 Buchstabe b AVIG[^20] haben Arbeitnehmerinnen und Arbeitnehmer auf Abruf, deren Beschäftigungsgrad starken Schwankungen unterliegt (mehr als 20 %), ebenfalls Anspruch auf Kurzarbeitsentschädigung, sofern sie seit mindestens 6 Monaten unbefristet in dem Unternehmen arbeiten, das Kurzarbeit anmeldet.
+<sup>1</sup>
+
+In Abweichung von den Artikeln 31 Absatz 3 Buchstabe a und 33 Absatz 1 Buchstabe b AVIG[^20] haben Arbeitnehmerinnen und Arbeitnehmer auf Abruf, deren Beschäftigungsgrad starken Schwankungen unterliegt (mehr als 20 %), ebenfalls Anspruch auf Kurzarbeitsentschädigung, sofern:
+
+- a. sie seit mindestens 6 Monaten unbefristet in dem Unternehmen arbeiten, das Kurzarbeit anmeldet; und
+- b. behördlich angeordnete Massnahmen die vollständige Arbeitsaufnahme im Betrieb verhindern.[^21]
 
 <sup>2</sup> Der Arbeitsausfall wird auf der Basis der letzten 6 oder 12 Monate vor Beginn der Kurzarbeit für die betroffene Arbeitnehmerin auf Abruf oder den betroffenen Arbeitnehmer auf Abruf berechnet; der für die Arbeitnehmerin oder den Arbeitnehmer günstigste Arbeitsausfall wird berücksichtigt.
 
-<sup>3</sup> Artikel 57 der Arbeitslosenversicherungsverordnung vom 31. August 1983[^21] ist auf Arbeitnehmerinnen und Arbeitnehmer auf Abruf, deren Beschäftigungsgrad starken Schwankungen unterliegt, nicht anwendbar.
+<sup>3</sup> Artikel 57 der Arbeitslosenversicherungsverordnung vom 31. August 1983[^22] ist auf Arbeitnehmerinnen und Arbeitnehmer auf Abruf, deren Beschäftigungsgrad starken Schwankungen unterliegt, nicht anwendbar.
 
-###### Art. 8g[^22]
+###### Art. 8g[^23]
 
-<sup>1</sup> In Abweichung von Artikel 35 Absatz 1<sup>bis</sup>AVIG[^23] darf der Arbeitsausfall von über 85 Prozent der normalen betrieblichen Arbeitszeit zwischen dem 1. März 2020 und dem 31. März 2021 vier Abrechnungsperioden überschreiten.
+<sup>1</sup> In Abweichung von Artikel 35 Absatz 1<sup>bis</sup>AVIG[^24] darf der Arbeitsausfall von über 85 Prozent der normalen betrieblichen Arbeitszeit zwischen dem 1. März 2020 und dem 31. März 2021 vier Abrechnungsperioden überschreiten.
 
 <sup>2</sup> Die Abrechnungsperioden für Kurzarbeitsentschädigung, für die zwischen dem 1. März 2020 und dem 31. März 2021 der Arbeitsausfall von 85 Prozent der betrieblichen Arbeitszeit überschritten wurde, werden für die Berechnung des Anspruchs von vier Abrechnungsperioden nach Artikel 35 Absatz 1<sup>bis</sup> AVIG ab 1. April 2021 nicht berücksichtigt.
 
-###### Art. 8h[^24]
+###### Art. 8h[^25]
 
-###### Art. 8i[^25]
+###### Art. 8i[^26]
 
-<sup>1</sup> In Abweichung von den Artikeln 34 Absatz 2 und 38 Absatz 3 Buchstabe b AVIG[^26] wird der anrechenbare Verdienstausfall im summarischen Verfahren berechnet, und die Kurzarbeitsentschädigung wird als Pauschale ausgerichtet.[^27]
+<sup>1</sup> In Abweichung von den Artikeln 34 Absatz 2 und 38 Absatz 3 Buchstabe b AVIG[^27] wird der anrechenbare Verdienstausfall im summarischen Verfahren berechnet, und die Kurzarbeitsentschädigung wird als Pauschale ausgerichtet.[^28]
 
 <sup>2</sup> Der prozentuale wirtschaftlich bedingte Arbeitsausfall bestimmt sich aus dem Verhältnis der Summe wirtschaftlich bedingter Ausfallstunden der von Kurzarbeit betroffenen Personen zur Summe der Sollstunden aller anspruchsberechtigten Personen.
 
 <sup>3</sup> Der anrechenbare Verdienstausfall entspricht dem Anteil des wirtschaftlich bedingten Arbeitsausfalls an der Summe der massgebenden Verdienste aller anspruchsberechtigen Personen.
 
-<sup>4</sup> Weist der Betrieb tiefe Einkommen nach Artikel 17*a* Buchstabe a Ziffern 1 und 2 des Covid-19-Gesetzes vom 25. September 2020 aus, so wird der anrechenbare Verdienstausfall im summarischen Verfahren für jede Einkommenskategorie einzeln berechnet.[^28]
+<sup>4</sup> Weist der Betrieb tiefe Einkommen nach Artikel 17*a* Buchstabe a Ziffern 1 und 2 des Covid-19-Gesetzes vom 25. September 2020 aus, so wird der anrechenbare Verdienstausfall im summarischen Verfahren für jede Einkommenskategorie einzeln berechnet.[^29]
 
-###### Art. 8j[^29]
+###### Art. 8j[^30]
 
 <sup>1</sup> Ein Betrieb der Kurzarbeit angemeldet hat, kann für Berufsbildnerinnen und Berufsbildner, die für die Ausbildung von Lernenden zuständig sind, Kurzarbeitsentschädigung beantragen.
 
@@ -99,38 +104,50 @@ In Abweichung von Artikel 38 Absatz 3 Buchstaben b und c AVIG[^11] reicht der Ar
 
 <sup>4</sup> Soweit der Betrieb Kurzarbeitsentschädigung für die nicht für die Ausbildung von Lernenden aufgewendete Arbeitszeit beantragt, ist der Nachweis eines anrechenbaren Arbeitsausfalls zu erbringen.
 
-###### Art. 9[^30]
+###### Art. 8k[^31]
 
-<sup>1</sup> Diese Verordnung einschliesslich ihrer bisherigen Änderungen[^31] gilt rückwirkend seit dem 1. März 2020.
+Die Höchstdauer der Kurzarbeitsentschädigung wird um zwölf Abrechnungsperioden verlängert.
+
+###### Art. 9[^32]
+
+<sup>1</sup> Diese Verordnung einschliesslich ihrer bisherigen Änderungen[^33] gilt rückwirkend seit dem 1. März 2020.
 
 <sup>2</sup> Sie gilt mit Ausnahme von Artikel 8 bis zum 31. August 2020.
 
-<sup>3</sup> Die Geltungsdauer dieser Verordnung wird unter Vorbehalt von Absatz 4 bis zum 31. Dezember 2022 verlängert.[^32]
+<sup>3</sup> Die Geltungsdauer dieser Verordnung wird unter Vorbehalt von Absatz 4 bis zum 31. Dezember 2022 verlängert.[^34]
 
-<sup>3bis</sup> Die Geltungsdauer dieser Verordnung wird unter Vorbehalt der Absätze 4<sup>bis</sup>–7 bis zum 31. Dezember 2023 verlängert.[^33]
+<sup>3bis</sup> Die Geltungsdauer dieser Verordnung wird unter Vorbehalt der Absätze 4<sup>bis</sup>–7 bis zum 31. Dezember 2023 verlängert.[^35]
 
-<sup>4</sup> Die Geltungsdauer der Artikel 7 und 8*i* wird bis zum 31. Dezember 2020 verlängert.[^34]
+<sup>4</sup> Die Geltungsdauer der Artikel 7 und 8*i* wird bis zum 31. Dezember 2020 verlängert.[^36]
 
-<sup>4bis</sup> Die Geltungsdauer nach Absatz 4 wird bis zum 31. März 2021 verlängert.[^35]
+<sup>4bis</sup> Die Geltungsdauer nach Absatz 4 wird bis zum 31. März 2021 verlängert.[^37]
 
-<sup>4</sup> <sup>ter</sup> Die Geltungsdauer nach den Absätzen 4 und 4<sup>bis</sup> wird bis zum 30. Juni 2021 verlängert.[^36]
+<sup>4</sup> <sup>ter</sup> Die Geltungsdauer nach den Absätzen 4 und 4<sup>bis</sup> wird bis zum 30. Juni 2021 verlängert.[^38]
 
-<sup>5</sup> Artikel 8*f*gilt bis zum 30. Juni 2021.[^37]
+<sup>4quater</sup> Die Geltungsdauer nach den Absätzen 4–4<sup>ter</sup> wird bis zum 30. September 2021 verlängert.[^39]
 
-<sup>6</sup> Artikel 3 gilt bis zum 31. März 2021.[^38]
+<sup>5</sup> Artikel 8*f*gilt bis zum 30. Juni 2021.[^40]
 
-<sup>6bis</sup> Die Geltungsdauer nach Absatz 6 wird bis zum 30. Juni 2021 verlängert.[^39]
+<sup>5bis</sup> Die Geltungsdauer nach Absatz 5 wird bis zum 30. September 2021 verlängert.[^41]
 
-<sup>7</sup> Artikel 4 gilt bis zum 30. Juni 2021.[^40]
+<sup>6</sup> Artikel 3 gilt bis zum 31. März 2021.[^42]
+
+<sup>6bis</sup> Die Geltungsdauer nach Absatz 6 wird bis zum 30. Juni 2021 verlängert.[^43]
+
+<sup>7</sup> Artikel 4 gilt bis zum 30. Juni 2021.[^44]
+
+<sup>7bis</sup> Die Geltungsdauer nach Absatz 7 wird bis zum 30. September 2021 verlängert.[^45]
+
+<sup>8</sup> Artikel 8*k* gilt bis zum 28. Februar 2022.[^46]
 
 [^1]: Ausdruck gemäss Ziff. I 8 der V vom 7. Okt. 2020 über die Abstützung der Covid-19-Verordnungen auf das Covid-19-Gesetz, in Kraft seit 8. Okt. 2020 (AS 2020 3971). Diese Änd. wurde im ganzen Erlass berücksichtigt.
 [^2]: SR 818.102
 [^3]: Fassung gemäss Ziff. I 8 der V vom 7. Okt. 2020 über die Abstützung der Covid-19-Verordnungen auf das Covid-19-Gesetz, in Kraft seit 8. Okt. 2020 (AS 2020 3971).
 [^4]: Aufgehoben durch Ziff. I der V vom 20. Mai 2020, mit Wirkung seit 1. Juni 2020 (AS 2020 1777).
-[^5]: Fassung gemäss Ziff. I der V vom 20. Jan. 2021, in Kraft seit 1. Sept. 2020 (AS 2021 16).
-[^6]: SR 837.0
-[^7]: Fassung gemäss Ziff. I der V vom 20. Jan. 2021, in Kraft seit 21. Jan. 2021 (AS 2021 16).
-[^8]: SR 837.0
+[^5]: Fassung gemäss Ziff. I der V vom 20. Jan. 2021, in Kraft seit 1. Sept. 2020 (AS 2021 16). Siehe Art. 9 Abs. 6 und 6bis.
+[^6]: Fassung gemäss Ziff. I der V vom 20. Jan. 2021, in Kraft seit 21. Jan. 2021 (AS 2021 16).
+[^7]: SR 837.0
+[^8]: Eingefügt durch Ziff. I der V vom 23. Juni 2021 (Erhöhung der Höchstdauer für den Bezug von Kurzarbeitsentschädigung und Verlängerung der Geltungsdauer weiterer Massnahmen), in Kraft seit 1. Juli 2021 (AS 2021 382).
 [^9]: Aufgehoben durch Ziff. I der V vom 20. Mai 2020, mit Wirkung seit 1. Juni 2020 (AS 2020 1777).
 [^10]: Aufgehoben durch Ziff. I der V vom 12. Aug. 2020, mit Wirkung seit 1. Sept. 2020 (AS 2020 3569).
 [^11]: SR 837.0
@@ -143,23 +160,29 @@ In Abweichung von Artikel 38 Absatz 3 Buchstaben b und c AVIG[^11] reicht der Ar
 [^18]: Eingefügt durch Ziff. I der V vom 25. März 2020 (AS 2020 1075). Aufgehoben durch Ziff. I der V vom 12. Aug. 2020, mit Wirkung seit 1. Sept. 2020 (AS 2020 3569).
 [^19]: Eingefügt durch Ziff. I 1 der V vom 8. April 2020 über ergänzende Massnahmen im Zusammenhang mit dem Coronavirus im Bereich der Arbeitslosenversicherung (AS 2020 1201). Fassung gemäss Ziff. I der V vom 28. Okt. 2020, in Kraft seit 1. Sept. 2020 (AS 2020 4517).
 [^20]: SR 837.0
-[^21]: SR 837.02
-[^22]: Eingefügt durch Ziff. I 1 der V vom 8. April 2020 über ergänzende Massnahmen im Zusammenhang mit dem Coronavirus im Bereich der Arbeitslosenversicherung (AS 2020 1201). Fassung gemäss Ziff. I der V vom 20. Jan. 2021, in Kraft seit 1. Sept. 2020 (AS 2021 16).
-[^23]: SR 837.0
-[^24]: Eingefügt durch Ziff. I 1 der V vom 8. April 2020 über ergänzende Massnahmen im Zusammenhang mit dem Coronavirus im Bereich der Arbeitslosenversicherung (AS 2020 1201). Aufgehoben durch Ziff. I der V vom 12. Aug. 2020, mit Wirkung seit 1. Sept. 2020 (AS 2020 3569).
-[^25]: Eingefügt durch Ziff. I 1 der V vom 8. April 2020 über ergänzende Massnahmen im Zusammenhang mit dem Coronavirus im Bereich der Arbeitslosenversicherung, in Kraft vom 9. April 2020 bis zum 31. Dez. 2020 (AS 2020 1201 3569).
-[^26]: SR 837.0
-[^27]: Fassung gemäss Ziff. I der V vom 20. Jan. 2021, in Kraft seit 21. Jan. 2021 (AS 2021 16).
-[^28]: Eingefügt durch Ziff. I der V vom 20. Jan. 2021, in Kraft seit 21. Jan. 2021 (AS 2021 16).
-[^29]: Eingefügt durch Ziff. I der V vom 12. Aug. 2020, in Kraft seit 1. Sept. 2020 (AS 2020 3569).
-[^30]: Fassung gemäss Ziff. I 1 der V vom 8. April 2020 über ergänzende Massnahmen im Zusammenhang mit dem Coronavirus im Bereich der Arbeitslosenversicherung, in Kraft vom 9. April 2020 (AS 2020 1201).
-[^31]: AS 2020 877 1075 1201
-[^32]: Eingefügt durch Ziff. I der V vom 12. Aug. 2020, in Kraft seit 1. Sept. 2020 (AS 2020 3569).
-[^33]: Eingefügt durch Ziff. I der V vom 20. Jan. 2021, in Kraft seit 21. Jan. 2021 (AS 2021 16).
+[^21]: Fassung gemäss Ziff. I der V vom 23. Juni 2021 (Erhöhung der Höchstdauer für den Bezug von Kurzarbeitsentschädigung und Verlängerung der Geltungsdauer weiterer Massnahmen), in Kraft seit 1. Juli 2021 (AS 2021 382).
+[^22]: SR 837.02
+[^23]: Eingefügt durch Ziff. I 1 der V vom 8. April 2020 über ergänzende Massnahmen im Zusammenhang mit dem Coronavirus im Bereich der Arbeitslosenversicherung (AS 2020 1201). Fassung gemäss Ziff. I der V vom 20. Jan. 2021, in Kraft seit 1. Sept. 2020 (AS 2021 16).
+[^24]: SR 837.0
+[^25]: Eingefügt durch Ziff. I 1 der V vom 8. April 2020 über ergänzende Massnahmen im Zusammenhang mit dem Coronavirus im Bereich der Arbeitslosenversicherung (AS 2020 1201). Aufgehoben durch Ziff. I der V vom 12. Aug. 2020, mit Wirkung seit 1. Sept. 2020 (AS 2020 3569).
+[^26]: Eingefügt durch Ziff. I 1 der V vom 8. April 2020 über ergänzende Massnahmen im Zusammenhang mit dem Coronavirus im Bereich der Arbeitslosenversicherung, in Kraft vom 9. April 2020 bis zum 31. Dez. 2020 (AS 2020 1201 3569).
+[^27]: SR 837.0
+[^28]: Fassung gemäss Ziff. I der V vom 20. Jan. 2021, in Kraft seit 21. Jan. 2021 (AS 2021 16).
+[^29]: Eingefügt durch Ziff. I der V vom 20. Jan. 2021, in Kraft seit 21. Jan. 2021 (AS 2021 16).
+[^30]: Eingefügt durch Ziff. I der V vom 12. Aug. 2020, in Kraft seit 1. Sept. 2020 (AS 2020 3569).
+[^31]: Eingefügt durch Ziff. I der V vom 23. Juni 2021 (Erhöhung der Höchstdauer für den Bezug von Kurzarbeitsentschädigung und Verlängerung der Geltungsdauer weiterer Massnahmen), in Kraft seit 1. Juli 2021 (AS 2021 382).
+[^32]: Fassung gemäss Ziff. I 1 der V vom 8. April 2020 über ergänzende Massnahmen im Zusammenhang mit dem Coronavirus im Bereich der Arbeitslosenversicherung, in Kraft vom 9. April 2020 (AS 2020 1201).
+[^33]: AS 2020 877 1075 1201
 [^34]: Eingefügt durch Ziff. I der V vom 12. Aug. 2020, in Kraft seit 1. Sept. 2020 (AS 2020 3569).
-[^35]: Eingefügt durch Ziff. I der V vom 18. Dez. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6449).
-[^36]: Eingefügt durch Ziff. I der V vom 19. März 2021 (Verlängerung des vereinfachten Verfahrens und der Aufhebung der Karenzzeit), in Kraft seit 1. April 2021 (AS 2021 169).
-[^37]: Eingefügt durch Ziff. I der V vom 28. Okt. 2020, in Kraft seit 1. Sept. 2020 (AS 2020 4517).
-[^38]: Eingefügt durch Ziff. I der V vom 20. Jan. 2021, in Kraft seit 21. Jan. 2021 (AS 2021 16).
-[^39]: Eingefügt durch Ziff. I der V vom 19. März 2021 (Verlängerung des vereinfachten Verfahrens und der Aufhebung der Karenzzeit), in Kraft seit 1. April 2021 (AS 2021 169).
-[^40]: Eingefügt durch Ziff. I der V vom 20. Jan. 2021, in Kraft seit 21. Jan. 2021 (AS 2021 16).
+[^35]: Eingefügt durch Ziff. I der V vom 20. Jan. 2021, in Kraft seit 21. Jan. 2021 (AS 2021 16).
+[^36]: Eingefügt durch Ziff. I der V vom 12. Aug. 2020, in Kraft seit 1. Sept. 2020 (AS 2020 3569).
+[^37]: Eingefügt durch Ziff. I der V vom 18. Dez. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6449).
+[^38]: Eingefügt durch Ziff. I der V vom 19. März 2021 (Verlängerung des vereinfachten Verfahrens und der Aufhebung der Karenzzeit), in Kraft seit 1. April 2021 (AS 2021 169).
+[^39]: Eingefügt durch Ziff. I der V vom 23. Juni 2021 (Erhöhung der Höchstdauer für den Bezug von Kurzarbeitsentschädigung und Verlängerung der Geltungsdauer weiterer Massnahmen), in Kraft seit 1. Juli 2021 (AS 2021 382).
+[^40]: Eingefügt durch Ziff. I der V vom 28. Okt. 2020, in Kraft seit 1. Sept. 2020 (AS 2020 4517).
+[^41]: Eingefügt durch Ziff. I der V vom 23. Juni 2021 (Erhöhung der Höchstdauer für den Bezug von Kurzarbeitsentschädigung und Verlängerung der Geltungsdauer weiterer Massnahmen), in Kraft seit 1. Juli 2021 (AS 2021 382).
+[^42]: Eingefügt durch Ziff. I der V vom 20. Jan. 2021, in Kraft seit 21. Jan. 2021 (AS 2021 16).
+[^43]: Eingefügt durch Ziff. I der V vom 19. März 2021 (Verlängerung des vereinfachten Verfahrens und der Aufhebung der Karenzzeit), in Kraft seit 1. April 2021 (AS 2021 169).
+[^44]: Eingefügt durch Ziff. I der V vom 20. Jan. 2021, in Kraft seit 21. Jan. 2021 (AS 2021 16).
+[^45]: Eingefügt durch Ziff. I der V vom 23. Juni 2021 (Erhöhung der Höchstdauer für den Bezug von Kurzarbeitsentschädigung und Verlängerung der Geltungsdauer weiterer Massnahmen), in Kraft seit 1. Juli 2021 (AS 2021 382).
+[^46]: Eingefügt durch Ziff. I der V vom 23. Juni 2021 (Erhöhung der Höchstdauer für den Bezug von Kurzarbeitsentschädigung und Verlängerung der Geltungsdauer weiterer Massnahmen), in Kraft seit 1. Juli 2021 (AS 2021 382).
