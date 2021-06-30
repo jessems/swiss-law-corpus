@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328"
 title: "Bundesgesetz vom 18. März 1994 über die Krankenversicherung (KVG)"
 short: "KVG"
 lang: "de"
-version: "2021-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328/20210401/de/xml/fedlex-data-admin-ch-eli-cc-1995-1328_1328_1328-20210401-de-xml-1.xml"
+version: "2021-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328/20210701/de/xml/fedlex-data-admin-ch-eli-cc-1995-1328_1328_1328-20210701-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz <br>über die Krankenversicherung
 
 (KVG)
 
-vom 18. März 1994 (Stand am 1. April 2021) (Stand am 1. April 2021)
+vom 18. März 1994 (Stand am 1. Juli 2021) (Stand am 1. Juli 2021)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -690,7 +690,7 @@ Nach Anhören der zuständigen Kommissionen und unter Berücksichtigung der Grun
 - a.
   erlässt das Departement:
   - 1. eine Liste der Analysen mit Tarif,
-  - 2. eine Liste der in der Rezeptur verwendeten Präparate, Wirk- und Hilfsstoffe mit Tarif; dieser umfasst auch die Leistungen des Apothekers oder der Apothekerin,
+  - 2. eine Liste der in der Rezeptur verwendeten Präparate, Wirk- und Hilfsstoffe mit Tarif; dieser umfasst auch die Leistungen des Apothekers <br> oder der Apothekerin,
   - 3. Bestimmungen über die Leistungspflicht und den Umfang der Vergütung bei Mitteln und Gegenständen, die der Untersuchung oder Behandlung dienen;
 - b. erstellt das Bundesamt eine Liste der pharmazeutischen Spezialitäten und konfektionierten Arzneimittel mit Preisen (Spezialitätenliste). Diese hat auch die mit den Originalpräparaten austauschbaren preisgünstigeren Generika zu enthalten.
 
@@ -736,22 +736,32 @@ Zuständig ist:
 - b. das Departement bezüglich der Tarife oder Preise nach Artikel 52 Absatz 1 Buchstabe a Ziffern 1 und 2 sowie Buchstabe b;
 - c. die Kantonsregierung bezüglich der von ihr genehmigten Tarifverträge nach Artikel 46 Absatz 4.
 
-###### Art. 55a[^145] Einschränkung der Zulassung zur Tätigkeit zulasten der Krankenversicherung
+###### Art. 55a[^145] Beschränkung der Anzahl Ärzte und Ärztinnen, <br>die im ambulanten Bereich Leistungen erbringen
 
 <sup>1</sup>
 
-Der Bundesrat kann die Zulassung von folgenden Personen zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung von einem Bedürfnis abhängig machen:
+Die Kantone beschränken in einem oder mehreren medizinischen Fachgebieten oder in bestimmten Regionen die Anzahl der Ärzte und Ärztinnen, die im ambulanten Bereich zulasten der obligatorischen Krankenpflegeversicherung Leistungen erbringen. Wenn ein Kanton die Anzahl Ärzte und Ärztinnen beschränkt, dann sieht er vor:
 
-- a. Ärztinnen und Ärzte nach Artikel 36, ob sie nun ihre Tätigkeit selbstständig oder unselbstständig ausüben;
-- b. Ärztinnen und Ärzte, die ihre Tätigkeit in Einrichtungen nach Artikel 36a oder im ambulanten Bereich von Spitälern nach Artikel 39 ausüben.
+- a. dass Ärzte und Ärztinnen nur zugelassen werden, solange die entsprechende Höchstzahl nicht erreicht ist;
+- b.
+  dass die Anzahl folgender Ärzte und Ärztinnen auf die entsprechende Höchstzahl beschränkt ist:
+  - 1. Ärzte und Ärztinnen, die ihre Tätigkeit im ambulanten Bereich eines Spitals ausüben,
+  - 2. Ärzte und Ärztinnen, die ihre Tätigkeit in einer Einrichtung nach Artikel 35 Absatz 2 Buchstabe n ausüben.
 
-<sup>2</sup> Kein Bedürfnisnachweis ist erforderlich für Personen, welche mindestens drei Jahre an einer anerkannten schweizerischen Weiterbildungsstätte gearbeitet haben.
+<sup>2</sup> Der Bundesrat legt die Kriterien und die methodischen Grundsätze für die Festlegung der Höchstzahlen fest. Dabei berücksichtigt er insbesondere die interkantonalen Patientenströme, die Versorgungsregionen und die generelle Entwicklung des Beschäftigungsgrades der Ärzte und Ärztinnen.
 
-<sup>3</sup> Der Bundesrat legt die Kriterien fest, die für den Bedürfnisnachweis massgeblich sind; vorgängig hört er die Kantone sowie die Verbände der Leistungserbringer, der Versicherer sowie der Patientinnen und Patienten an.
+<sup>3</sup> Vor der Festlegung der Höchstzahlen hört der Kanton die Verbände der Leistungserbringer, der Versicherer und der Versicherten an. Er koordiniert sich bei der Festlegung der Höchstzahlen mit den anderen Kantonen.
 
-<sup>4</sup> Die Kantone bestimmen die Personen nach Absatz 1. Sie können deren Zulassung an Bedingungen knüpfen.
+<sup>4</sup> Die Leistungserbringer und deren Verbände sowie die Versicherer und deren Verbände geben den zuständigen kantonalen Behörden auf Anfrage kostenlos die Daten bekannt, die zusätzlich zu den nach Artikel 59*a* erhobenen Daten zur Festlegung der Höchstzahlen erforderlich sind.
 
-<sup>5</sup> Eine Zulassung verfällt, wenn nicht innert einer bestimmten Frist von ihr Gebrauch gemacht wird, ausser wenn die Frist aus berechtigten Gründen wie Krankheit, Mutterschaft oder Weiterbildung nicht eingehalten werden kann. Der Bundesrat legt die Frist fest.
+<sup>5</sup>
+
+Werden in einem Kanton die Zulassungen beschränkt, so können folgende Ärzte und Ärztinnen weiterhin tätig sein:
+
+- a. Ärzte und Ärztinnen, die vor Inkrafttreten der Höchstzahlen zugelassen wurden und im ambulanten Bereich Leistungen zulasten der obligatorischen Krankenpflegeversicherung erbracht haben;
+- b. Ärzte und Ärztinnen, die ihre Tätigkeit im ambulanten Bereich eines Spitals oder in einer Einrichtung nach Artikel 35 Absatz 2 Buchstabe n vor Inkrafttreten der Höchstzahlen ausgeübt haben, sofern sie ihre Tätigkeit im ambulanten Bereich des gleichen Spitals oder in der gleichen Einrichtung weiter ausüben.
+
+<sup>6</sup> Steigen die jährlichen Kosten je versicherte Person in einem Fachgebiet in einem Kanton mehr als die jährlichen Kosten der anderen Fachgebiete im selben Kanton oder mehr als die jährlichen Kosten des gesamtschweizerischen Durchschnitts im betroffenen Fachgebiet an, so kann der Kanton vorsehen, dass kein Arzt und keine Ärztin im betroffenen Fachgebiet eine Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung neu aufnehmen kann.
 
 ### 6. Abschnitt: Kontrolle der Wirtschaftlichkeit und der Qualität der Leistungen
 
@@ -1570,20 +1580,22 @@ Die Kantone setzen das in Artikel 65 Absatz 1<sup>bis</sup> festgelegte System d
 
 # Übergangsbestimmungen zur Änderung vom 14. Dezember 2018 (Verlängerung der Einschränkung der Zulassung zur Tätigkeit zulasten der Krankenversicherung)[^313]
 
-<sup>1</sup> Kein Bedürfnisnachweis ist erforderlich für Ärztinnen und Ärzte, die vor Inkrafttreten der Änderung vom 14. Dezember 2018 nach Artikel 36 zugelassen wurden und in eigener Praxis zulasten der obligatorischen Krankenpflegeversicherung tätig waren.
-
-<sup>2</sup> Ärztinnen und Ärzte, die vor Inkrafttreten dieser Änderung ihre Tätigkeit in einer Einrichtung nach Artikel 36*a* oder im ambulanten Bereich eines Spitals nach Artikel 39 ausgeübt haben, müssen den Bedürfnisnachweis nicht erbringen, wenn sie ihre Tätigkeit in der gleichen Einrichtung oder im ambulanten Bereich des gleichen Spitals weiter ausüben.
-
 # Übergangsbestimmung zur Änderung vom 21. Juni 2019[^314]
 
 Die Verbände der Leistungserbringer und der Versicherer müssen dem Bundesrat die Verträge über die Qualitätsentwicklung erstmalig ein Jahr nach Inkrafttreten der Änderung vom 21. Juni 2019 zur Genehmigung einreichen.
+
+# Übergangsbestimmungen zur Änderung vom 19. Juni 2020[^315]
+
+<sup>1</sup> Die kantonalen Regelungen zur Einschränkung der Zulassung zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung sind innerhalb von zwei Jahren nach Inkrafttreten der Änderung 19. Juni 2020 anzupassen. Bis die kantonale Regelung angepasst ist, längstens aber während zweier Jahre, gilt für die Zulassung zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung im jeweiligen Kanton das bisherige Recht.
+
+<sup>2</sup> ...[^316]
 
 Anhang
 
 # Aufhebung und Änderung von Bundesgesetzen
 
-- 1. Das Bundesgesetz vom 13. Juni 1911[^315] über die Krankenversicherung wird aufgehoben.
-- 2.‒6. ...[^316]
+- 1. Das Bundesgesetz vom 13. Juni 1911[^317] über die Krankenversicherung wird aufgehoben.
+- 2.‒6. ...[^318]
 
 [^1]: [BS 1 3]. Dieser Bestimmung entspricht Artikel 117 der Bundesverfassung vom 18. April 1999 (SR 101).
 [^2]: Fassung gemäss Ziff. I 9 des BG vom 8. Okt. 1999, in Kraft seit 1. Juni 2002 (AS 2002 701; BBl 1999 6128).
@@ -1729,7 +1741,7 @@ Anhang
 [^142]: Fassung gemäss Ziff. I des BG vom 21. Dez. 2007 (Spitalfinanzierung), in Kraft seit 1. Jan. 2009 (AS 2008 2049; BBl 2004 5551).
 [^143]: SR 173.32
 [^144]: SR 172.021
-[^145]: Eingefügt durch Ziff. I des BG vom 24. März 2000 (AS 2000 2305; BBl 1999 793). Fassung gemäss Ziff. I des BG vom 14. Dez. 2018, in Kraft vom 1. Juli 2019 bis zum 30. Juni 2021 (AS 2019 1211; BBl 2018 6357 6741). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
+[^145]: Eingefügt durch Ziff. I des BG vom 24. März 2000 (AS 2000 2305; BBl 1999 793). Fassung gemäss Ziff. I des BG vom 19. Juni 2020 (Zulassung von Leistungserbringern), in Kraft seit 1. Juli 2021 (AS 2021 413; BBl 2018 3125).
 [^146]: Eingefügt durch Anhang Ziff. 4 des BG vom 18. März 2016, in Kraft seit 1. Jan. 2020 (AS 2017 2745, 2019 1393; BBl 2013 1).
 [^147]: Eingefügt durch Ziff. I des BG vom 23. Dez. 2011, in Kraft seit 1. Jan. 2013 (AS 2012 4087; BBl 2011 2519 2529). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
 [^148]: SR 830.1
@@ -1899,5 +1911,7 @@ Anhang
 [^312]: AS 2018 1843; BBl 2016 7213 7943
 [^313]: AS 2019 1211; BBl 2018 6357 6741. In Kraft bis 30. Juni 2021.
 [^314]: AS 2021 151; BBl 2016 257
-[^315]: [BS 8 281; AS 1959 858, 1964 965, 1968 64, 1971 1465 II Art. 6 Ziff. 2, 1977 2249 Ziff. I 611, 1978 1836 Anhang Ziff. 4, 1982 196 1676 Anhang Ziff. 1 2184 Art. 114, 1990 1091, 1991 362 Ziff. II 412, 1992 288 Anhang Ziff. 37, 1995 511]
-[^316]: Die Änderungen können unter AS 1995 1328 konsultiert werden.
+[^315]: AS 2021 413; BBl 2018 3125
+[^316]: Tritt am 1. Jan. 2022 in Kraft (AS 2021 413).
+[^317]: [BS 8 281; AS 1959 858, 1964 965, 1968 64, 1971 1465 II Art. 6 Ziff. 2, 1977 2249 Ziff. I 611, 1978 1836 Anhang Ziff. 4, 1982 196 1676 Anhang Ziff. 1 2184 Art. 114, 1990 1091, 1991 362 Ziff. II 412, 1992 288 Anhang Ziff. 37, 1995 511]
+[^318]: Die Änderungen können unter AS 1995 1328 konsultiert werden.

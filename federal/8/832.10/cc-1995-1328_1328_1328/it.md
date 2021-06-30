@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328"
 title: "Legge federale del 18 marzo 1994 sull'assicurazione malattie (LAMal)"
 short: "LAMal"
 lang: "it"
-version: "2021-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328/20210401/it/xml/fedlex-data-admin-ch-eli-cc-1995-1328_1328_1328-20210401-it-xml-1.xml"
+version: "2021-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328/20210701/it/xml/fedlex-data-admin-ch-eli-cc-1995-1328_1328_1328-20210701-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale <br>sull’assicurazione malattie
 
 (LAMal)
 
-del 18 marzo 1994 (Stato 1° aprile 2021) (Stato 1° aprile 2021)
+del 18 marzo 1994 (Stato 1° luglio 2021)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -81,7 +81,7 @@ Può estendere l’obbligo d’assicurazione a persone non aventi il domicilio i
 
 Le persone tenute ad assicurarsi possono scegliere liberamente tra gli assicuratori che dispongono di un’autorizzazione all’esercizio dell’assicurazione sociale malattie conformemente alla LVAMal[^19].
 
-###### Art. 4a[^20] Scelta dell’assicuratore per i familiari tenuti ad assicurarsie residenti in uno Stato membro dell’Unione europea[^21], in Islanda o in Norvegia
+###### Art. 4a[^20] Scelta dell’assicuratore per i familiari tenuti ad assicurarsi e residenti in uno Stato membro dell’Unione europea[^21], in Islanda o in Norvegia
 
 Sono assicurati presso lo stesso assicuratore:
 
@@ -110,7 +110,7 @@ Sono assicurati presso lo stesso assicuratore:
 I Cantoni informano circa l’obbligo di assicurazione:
 
 - a. le persone che risiedono in uno Stato membro dell’Unione europea, in Islanda o in Norvegia e che sono tenute ad assicurarsi in virtù di un’attività lucrativa esercitata in Svizzera;
-- b. le persone che risiedono in uno Stato membro delll’Unione europea, in Islanda o in Norvegia e che sono tenute ad assicurarsi poiché percepiscono una prestazione dell’assicurazione svizzera contro la disoccupazione;
+- b. le persone che risiedono in uno Stato membro dell’Unione europea, in Islanda o in Norvegia e che sono tenute ad assicurarsi poiché percepiscono una prestazione dell’assicurazione svizzera contro la disoccupazione;
 - c. le persone tenute ad assicurarsi poiché percepiscono una rendita svizzera e che trasferiscono la loro residenza in uno Stato membro dell’Unione europea, in Islanda o in Norvegia.[^24]
 
 <sup>2</sup> L’informazione secondo il capoverso 1 vale automaticamente per i familiari residenti in uno Stato membro dell’Unione europea, in Islanda o in Norvegia.[^25]
@@ -736,22 +736,32 @@ La procedura di ricorso è retta dalla legge del 17 giugno 2005[^143] sul Tribun
 - b. il Dipartimento, per le tariffe e i prezzi di cui all’articolo 52 capoverso 1 lettera a numeri 1 e 2 nonché lettera b;
 - c. il governo cantonale, per le convenzioni tariffali da esso approvate giusta l’articolo 46 capoverso 4.
 
-###### Art. 55a[^145] Limitazione dell’autorizzazione a esercitare a carico dell’assicurazione malattie
+###### Art. 55a[^145] Limitazione del numero di medici che forniscono prestazioni nel settore ambulatoriale
 
 <sup>1</sup>
 
-Il Consiglio federale può far dipendere dall’esistenza di un bisogno l’autorizzazione a esercitare a carico dell’assicurazione obbligatoria delle cure medico-sanitarie delle persone seguenti:
+I Cantoni limitano, in uno o più campi di specializzazione medica o in determinate regioni, il numero di medici che forniscono prestazioni nel settore ambulatoriale a carico dell’assicurazione obbligatoria delle cure medico-sanitarie. Il Cantone che limita il numero di medici prevede che:
 
-- a. i medici di cui all’articolo 36 che esercitano un’attività dipendente o indipendente;
-- b. i medici che esercitano in istituti di cui all’articolo 36*a* o nel settore ambulatoriale degli ospedali di cui all’articolo 39.
+- a. i medici siano autorizzati soltanto fino al raggiungimento del relativo numero massimo;
+- b.
+  il numero massimo sia applicato soltanto ai seguenti medici:
+  - 1. medici che esercitano nel settore ambulatoriale di un ospedale,
+  - 2. medici che esercitano in istituti di cui all’articolo 35 capoverso 2 lettera n.
 
-<sup>2</sup> Non è subordinata all’esistenza di un bisogno l’autorizzazione delle persone che hanno esercitato per almeno tre anni in un centro svizzero di perfezionamento riconosciuto.
+<sup>2</sup> Il Consiglio federale fissa i criteri e i principi metodologici per determinare i numeri massimi. Tiene conto in particolare dei flussi di pazienti tra Cantoni e delle regioni di erogazione dei servizi sanitari, nonché dell’evoluzione generale dei tassi d’occupazione dei medici.
 
-<sup>3</sup> Il Consiglio federale fissa i criteri che permettono di stabilire l’esistenza di un bisogno dopo aver sentito i Cantoni, le federazioni dei fornitori di prestazioni, le federazioni degli assicuratori e le associazioni dei pazienti.
+<sup>3</sup> Prima di determinare i numeri massimi il Cantone sente le federazioni dei fornitori di prestazioni, degli assicuratori e degli assicurati. Per determinare i numeri massimi si coordina con gli altri Cantoni.
 
-<sup>4</sup> I Cantoni designano le persone di cui al capoverso 1. Possono subordinare la loro autorizzazione a condizioni.
+<sup>4</sup> I fornitori di prestazioni, gli assicuratori e le loro rispettive federazioni comunicano gratuitamente alle autorità cantonali competenti che li richiedono i dati necessari a determinare i numeri massimi, oltre ai dati rilevati secondo l’articolo 59*a*.
 
-<sup>5</sup> L’autorizzazione decade se il suo titolare non la utilizza entro un dato termine, salvo in caso di motivi giustificati quali malattia, maternità o perfezionamento. Il Consiglio federale fissa il termine applicabile.
+<sup>5</sup>
+
+In caso di limitazione delle autorizzazioni in un Cantone, possono continuare a esercitare i medici:
+
+- a. che sono stati autorizzati e hanno fornito prestazioni nel settore ambulatoriale a carico dell’assicurazione obbligatoria delle cure medico-sanitarie prima dell’entrata in vigore dei numeri massimi;
+- b. che esercitavano nel settore ambulatoriale di un ospedale o in un istituto di cui all’articolo 35 capoverso 2 lettera n prima dell’entrata in vigore dei numeri massimi, se continuano a esercitare la propria attività nel settore ambulatoriale dello stesso ospedale o nello stesso istituto.
+
+<sup>6</sup> Se in un Cantone i costi annui per assicurato in un campo di specializzazione aumentano più dei costi annui degli altri campi di specializzazione di tale Cantone o più della media nazionale dei costi annui nel campo di specializzazione interessato, il Cantone può prevedere che non siano più rilasciate nuove autorizzazioni a esercitare a carico dell’assicurazione obbligatoria delle cure medico-sanitarie in questo campo di specializzazione.
 
 ### Sezione 6: Controllo dell’economicità e della qualità delle prestazioni
 
@@ -1245,7 +1255,7 @@ Il diritto di regresso secondo l’articolo 72 LPGA[^215] si applica per analogi
 
 ###### Art. 82[^222] Assistenza amministrativa e giudiziaria particolare
 
-In deroga all’articolo 33 LPGA[^223], su richiesta, gli assicuratori forniscono gratuitamente alle autorità competenti le informazioni e i documenti necessari per: [^224]
+In deroga all’articolo 33 LPGA[^223], su richiesta, gli assicuratori forniscono gratuitamente alle autorità competenti le informazioni e i documenti necessari per:[^224]
 
 - a.[^225] esercitare il diritto di regresso sancito dall’articolo 79*a*;
 - b. stabilire la riduzione dei premi.
@@ -1570,38 +1580,40 @@ I Cantoni attuano il sistema di riduzione dei premi per i minorenni previsto nel
 
 # Disposizioni transitorie della modifica del 14 dicembre 2018<br>(Proroga della limitazione dell’autorizzazione a esercitare a carico dell’assicurazione malattie)[^313]
 
-<sup>1</sup> Non è subordinata all’esistenza di un bisogno l’autorizzazione dei medici che sono stati autorizzati secondo l’articolo 36 e hanno esercitato nel proprio studio a carico dell’assicurazione obbligatoria delle cure medico-sanitarie prima dell’entrata in vigore della modifica del 14 dicembre 2018.
-
-<sup>2</sup> Non è subordinata all’esistenza di un bisogno l’autorizzazione dei medici che hanno esercitato in un istituto di cui all’articolo 36*a* o nel settore ambulatoriale di un ospedale di cui all’articolo 39 prima dell’entrata in vigore della presente modifica, sempreché continuino a esercitare nello stesso istituto o nel settore ambulatoriale dello stesso ospedale.
-
 # Disposizione transitoria della modifica del 21 giugno 2019[^314]
 
 Le federazioni dei fornitori di prestazioni e degli assicuratori sottopongono al Consiglio federale per approvazione le convenzioni sulla qualità la prima volta un anno dopo l’entrata in vigore della modifica del 21 giugno 2019.
+
+# Disposizioni transitorie della modifica del 19 giugno 2020[^315]
+
+<sup>1</sup> Le normative cantonali in materia di limitazione delle autorizzazioni a esercitare a carico dell’assicurazione obbligatoria delle cure medico-sanitarie devono essere adeguate entro due anni dall’entrata in vigore della presente modifica. Fintanto che le normative cantonali non sono adeguate, ma al massimo per due anni, l’autorizzazione a esercitare a carico dell’assicurazione obbligatoria delle cure medico-sanitarie è disciplinata secondo il diritto anteriore.
+
+<sup>2</sup> ...[^316]
 
 Allegato
 
 # Abrogazione e modifica di leggi federali
 
-## 1. La legge federale del 13 giugno 1911[^315] sull’assicurazione contro le malattie è abrogata.
+## 1. La legge federale del 13 giugno 1911[^317] sull’assicurazione contro le malattie è abrogata.
 
 ## 2. a 6.
 
-...[^316]
+...[^318]
 
 [^1]: [CS 1 3]. Questa disp. corrisponde all’art. 117 della Cost. del 18 apr. 1999 (RS 101).
 [^2]: Nuovo testo giusta il n. I della LF del 24 mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 2305; FF 1999 687).
 [^3]: FF 1992 I 65
-[^4]: Nuovo testo giusta l’all. n. 11 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
+[^4]: Nuovo testo giusta l’all. n. 11 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178, 766, 1994 V 897; 1999 3896).
 [^5]: RS 830.1
 [^6]: RS 832.12
 [^7]: Nuovo testo giusta l’all. n. 2 della L del 26 set. 2014 sulla vigilanza sull’assicurazione malattie, in vigore dal 1° gen. 2016 (RU 2015 5137; FF 2012 1623).
 [^8]: Nuovo testo giusta il n. I dell’O dell’AF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3472; FF 2002 715).
-[^9]: Introdotto dall’all. n. 11 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
+[^9]: Introdotto dall’all. n. 11 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178, 766, 1994 V 897; 1999 3896).
 [^10]: RS 830.1
-[^11]: Abrogato dall’all. n. 11 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, con effetto dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
+[^11]: Abrogato dall’all. n. 11 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, con effetto dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178, 766, 1994 V 897; 1999 3896).
 [^12]: RS 192.12
 [^13]: Nuovo testo giusta l’all. n. II 11 della LF del 22 giu. 2007 sullo Stato ospite, in vigore dal 1° gen. 2008 (RU 2007 6637; FF 2006 7359).
-[^14]: Nuovo testo giusta l’all. n. 11 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
+[^14]: Nuovo testo giusta l’all. n. 11 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178, 766, 1994 V 897; 1999 3896).
 [^15]: RS 830.1
 [^16]: RS 833.1
 [^17]: Introdotto dal n. I della LF del 24 mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 2305; FF 1999 687).
@@ -1715,7 +1727,7 @@ Allegato
 [^125]: Introdotto dal n. I della LF del 23 dic. 2011, in vigore dal 1° gen. 2013 (RU 2012 4085; FF 2011 6559 6567).
 [^126]: Introdotto dall’art. 86 n. 3 della L del 28 set. 2012 sulle epidemie, in vigore dal 1° gen. 2016 (RU 2015 1435; FF 2011 283).
 [^127]: Nuovo testo giusta il n. I della LF del 21 dic. 2007 (Finanziamento ospedaliero), in vigore dal 1° gen. 2009 (RU 2008 2049; FF 2004 4903).
-[^128]: Nuovo testo giusta il n. I della LF del 21 dic. 2007 (Finanziamento ospedaliero), in vigore dal 1° gen. 2009 (RU 2008 2049; FF 2004 4903).Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
+[^128]: Nuovo testo giusta il n. I della LF del 21 dic. 2007 (Finanziamento ospedaliero), in vigore dal 1° gen. 2009 (RU 2008 2049; FF 2004 4903). Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
 [^129]: Nuovo testo giusta il n. I 3 della LF del 13 giu. 2008 concernente il nuovo ordinamento del finanziamento delle cure, in vigore dal 1° gen. 2011 (RU 2009 3517 6847 n. I; FF 2005 1839).
 [^130]: Vedi anche il cpv. 1 delle disp. fin. della mod. del 22 ott. 2008 dell’O sull’assicurazione malattie (RS 832.102).
 [^131]: Introdotto dal n. I della LF del 21 dic. 2007 (Finanziamento ospedaliero), in vigore dal 1° gen. 2009 (RU 2008 2049; FF 2004 4903). Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
@@ -1732,7 +1744,7 @@ Allegato
 [^142]: Nuovo testo giusta il n. I della LF del 21 dic. 2007 (Finanziamento ospedaliero), in vigore dal 1° gen. 2009 (RU 2008 2049; FF 2004 4903).
 [^143]: RS 173.32
 [^144]: RS 172.021
-[^145]: Introdotto dal n. I della LF del 24 mar. 2000 (RU 2000 2305; FF 1999 687). Nuovo testo giusta il n. I della LF del 14 dic. 2018, in vigore dal 1° lug. 2019 (RU 2019 1211; FF 2018 5389 5691). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+[^145]: Introdotto dal n. I della LF del 24 mar. 2000 (RU 2000 2305; FF 1999 687). Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Autorizzazione dei fornitori di prestazioni), in vigore dal 1° lug. 2021 (RU 2021 413; FF 2018 2635).
 [^146]: Introdotto dall’all. n. 4 della LF del 18 mar. 2016, in vigore dal 1° gen. 2020 (RU 2017 2745, 2019 1393; FF 2013 1).
 [^147]: Introdotto dal n. I della LF del 23 dic. 2011, in vigore dal 1° gen. 2013 (RU 2012 4087; FF 2011 2301 2311). Vedi anche la disp. trans. di detta mod. alla fine del presente testo.
 [^148]: RS 830.1
@@ -1796,7 +1808,7 @@ Allegato
 [^206]: Introdotto dall’all. n. 11 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
 [^207]: RS 830.1
 [^208]: Nuovo testo giusta l’all. n. 11 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
-[^209]: Abrogato dall’all. n. 11 della L del 26 set. 2014 sulla vigilanza sull’assicurazione malattie, con effetto dal 1° gen. 2016 (RU 2015 5137; FF 2012 1623).
+[^209]: Abrogato dall’all. n. 2 della L del 26 set. 2014 sulla vigilanza sull’assicurazione malattie, con effetto dal 1° gen. 2016 (RU 2015 5137; FF 2012 1623).
 [^210]: Ora: art. 61 cpv. 2 e 5
 [^211]: Nuovo testo giusta l’all. n. 11 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
 [^212]: RS 830.1
@@ -1830,12 +1842,12 @@ Allegato
 [^240]: RS 642.11
 [^241]: RS 431.01
 [^242]: Nuovo testo giusta il n. I della LF del 21 dic. 2007 (Finanziamento ospedaliero), in vigore dal 1° gen. 2009 (RU 2008 2049; FF 2004 4903).
-[^243]: Introdotta dall’all. n. 11 della LF del 23 dic. 2011 (RU 2012 3745; FF 2007 4613; 2010 6923). Nuovo testo giusta l’all. n. II 17 della LF del 25 set. 2015 sulle attività informative, in vigore dal 1° set. 2017 (RU 2017 4095; FF 2014 1885).
+[^243]: Introdotta dall’all. n. 11 della LF del 23 dic. 2011 (RU 2012 3745; FF 2007 4613, 2010 6923). Nuovo testo giusta l’all. n. II 17 della LF del 25 set. 2015 sulle attività informative, in vigore dal 1° set. 2017 (RU 2017 4095; FF 2014 1885).
 [^244]: RS 121
 [^245]: RS 281.1
 [^246]: Introdotto dall’all. n. 28 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
 [^247]: RS 210
-[^248]: Introdotto dall’all. n. 11 della LF del 23 dic. 2011 (RU 2012 3745; FF 2007 4613; 2010 6923). Abrogato dall’all. n. II 17 della lla LF del 25 set. 2015 sulle attività informative, con effetto dal 1° set. 2017 (RU 2017 4095; FF 2014 1885).
+[^248]: Introdotto dall’all. n. 11 della LF del 23 dic. 2011 (RU 2012 3745; FF 2007 4613, 2010 6923). Abrogato dall’all. n. II 17 della LF del 25 set. 2015 sulle attività informative, con effetto dal 1° set. 2017 (RU 2017 4095; FF 2014 1885).
 [^249]: Nuovo testo giusta il n. I dell’O dell’AF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3453; FF 2002 715).
 [^250]: Abrogato dal n. I dell’O dell’AF del 21 giu. 2002, con effetto dal 1° gen. 2003 (RU 2002 3453; FF 2002 715).
 [^251]: Nuovo testo giusta il n. I dell’O dell’AF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3453; FF 2002 715).
@@ -1843,35 +1855,35 @@ Allegato
 [^253]: Nuovo testo giusta il n. I dell’O dell’AF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3453; FF 2002 715).
 [^254]: Introdotto dal n. I della LF del 21 dic. 2007 (Compensazione dei rischi), in vigore dal 1° gen. 2012 (RU 2009 4755; FF 2004 4903).
 [^255]: RS 235.11
-[^256]: Nuovo testo giusta l’all. n. 11 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178, 766, 1994 V 897; 1999 3896).
+[^256]: Nuovo testo giusta l’all. n. 11 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
 [^257]: RS 830.1
-[^258]: Nuovo testo giusta l’all. n. 11 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178, 766, 1994 V 897; 1999 3896).
+[^258]: Nuovo testo giusta l’all. n. 11 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
 [^259]: RS 830.1
-[^260]: Nuovo testo giusta l’all. n. 11 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178, 766, 1994 V 897; 1999 3896).
-[^261]: Abrogato dall’all. n. 11 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, con effetto dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178, 766, 1994 V 897; 1999 3896).
-[^262]: Abrogato dall’all. n. 110 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197, 1069; FF 2001 3764).
-[^263]: Introdotto dal n. I della LF del 6 ott. 2000 (RU 2002 858; FF 2000 3537). Nuovo testo giusta l’all. n. 110 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197, 1069; FF 2001 3764).
+[^260]: Nuovo testo giusta l’all. n. 11 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
+[^261]: Abrogato dall’all. n. 11 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, con effetto dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
+[^262]: Abrogato dall’all. n. 110 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+[^263]: Introdotto dal n. I della LF del 6 ott. 2000 (RU 2002 858; FF 2000 3537). Nuovo testo giusta l’all. n. 110 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
 [^264]: RS 830.1
 [^265]: Introdotto dal n. I della LF del 21 dic. 2007 (Finanziamento ospedaliero), in vigore dal 1° gen. 2009 (RU 2008 2049; FF 2004 4903).
-[^266]: Nuovo testo giusta l’all. n. 110 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197, 1069; FF 2001 3764).
+[^266]: Nuovo testo giusta l’all. n. 110 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
 [^267]: RS 173.110
 [^268]: RS 311.0
 [^269]: Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669).
 [^270]: Abrogata dall’all. n. 2 della L del 26 set. 2014 sulla vigilanza sull’assicurazione malattie, con effetto dal 1° gen. 2016 (RU 2015 5137; FF 2012 1623).
 [^271]: Introdotta dall’all. n. II 8 della LF del 15 dic. 2000 sugli agenti terapeutici, in vigore dal 1° gen. 2002 (RU 2001 2790; FF 1999 2959).
 [^272]: RS 830.1
-[^273]: Introdotto dall’all. n. 4 della LF del 18 mar. 2016, in vigore dal 1° gen. 2020 (RU 2017 2745; 2019 1393; FF 2013 1).
+[^273]: Introdotto dall’all. n. 4 della LF del 18 mar. 2016, in vigore dal 1° gen. 2020 (RU 2017 2745, 2019 1393; FF 2013 1).
 [^274]: Abrogato dall’all. n. 2 della L del 26 set. 2014 sulla vigilanza sull’assicurazione malattie, con effetto dal 1° gen. 2016 (RU 2015 5137; FF 2012 1623).
 [^275]: Introdotto dal n. I della LF del 24 mar. 2000 (RU 2000 2305; FF 1999 687). Abrogato dall’all. n. 2 della L del 26 set. 2014 sulla vigilanza sull’assicurazione malattie, con effetto dal 1° gen. 2016 (RU 2015 5137; FF 2012 1623).
 [^276]: Abrogato dall’all. n. 2 della L del 26 set. 2014 sulla vigilanza sull’assicurazione malattie, con effetto dal 1° gen. 2016 (RU 2015 5137; FF 2012 1623).
-[^277]: Abrogato dall’all. n. 11 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, con effetto dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178, 766, 1994 V 897; 1999 3896).
+[^277]: Abrogato dall’all. n. 11 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, con effetto dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
 [^278]: Introdotto dal n. I 9 della LF dell’8 ott. 1999 concernente l’Acc. tra la Confederazione Svizzera da una parte e la CE ed i suoi Stati membri dall’altra, sulla libera circolazione delle persone, in vigore dal 1° giu. 2002 (RU 2002 701; FF 1999 5092).
 [^279]: Nuovo testo giusta il n. I della LF del 30 set. 2016 (Adeguamento delle disposizioni con pertinenza internazionale), in vigore dal 1° gen. 2018 (RU 2017 6717; FF 2016 1).
 [^280]: RS 0.142.112.681
 [^281]: Regolamento (CE) n. 883/2004 del Parlamento europeo e del Consiglio, del 29 aprile 2004, relativo al coordinamento dei sistemi di sicurezza sociale (RS 0.831.109.268.1).
 [^282]: Regolamento (CE) n. 987/2009 del Parlamento europeo e del Consiglio, del 16 settembre 2009, che stabilisce le modalità di applicazione del regolamento (CE) n. 883/2004 relativo al coordinamento dei sistemi di sicurezza sociale (RS 0.831.109.268.11).
 [^283]: Regolamento (CEE) n. 1408/71 del Consiglio, del 14 giugno 1971, relativo all’applicazione dei regimi di sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si spostano all’interno della Comunità; nella versione in vigore dell’Accordo sulla libera circolazione delle persone (RU 2004 121, 2008 4219 4273, 2009 4831) e della Convenzione AELS riveduta.
-[^284]: Regolamento (CEE) n. 574/72 del Consiglio, del 21 marzo 1972, che stabilisce le modalità di applicazione del regolamento (CEE) n. 1408/71 relativo all’applicazione dei regimi di sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si spostano all’interno della Comunità; nella versione in vigore dell’Accordo sulla libera circolazione delle persone (RU 2005 3909; 2008 4273; 2009 621, 4845) e della Convenzione AELS riveduta.
+[^284]: Regolamento (CEE) n. 574/72 del Consiglio, del 21 marzo 1972, che stabilisce le modalità di applicazione del regolamento (CEE) n. 1408/71 relativo all’applicazione dei regimi di sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si spostano all’interno della Comunità; nella versione in vigore dell’Accordo sulla libera circolazione delle persone (RU 2005 3909, 2008 4273, 2009 621 4845) e della Convenzione AELS riveduta.
 [^285]: RS 0.632.31
 [^286]: Originario tit. 6.
 [^287]: [CS 8 273]
@@ -1880,27 +1892,29 @@ Allegato
 [^290]: Nuovo testo del per. giusta l’all. n. 12 della LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
 [^291]: Abrogato dal n. II 43 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
 [^292]: Vedi attualmente la LF del 17 dic. 2004 (RS 961.01).
-[^293]: Introdotto dal n. I della LF del 24 mar. 2000 (RU 2000 2305; FF 1999 687). Abrogato dal n. I 3 della LF del 13 giu. 2008 concernente il nuovo ordinamento del finanziamento delle cure, con effetto dal 1° gen. 2011 (RU 2009 3517, 6847 n. I; FF 2005 1839).
+[^293]: Introdotto dal n. I della LF del 24 mar. 2000 (RU 2000 2305; FF 1999 687). Abrogato n. I 3 della LF del 13 giu. 2008 concernente il nuovo ordinamento del finanziamento delle cure, con effetto dal 1° gen. 2011 (RU 2009 3517 6847 n. I; FF 2005 1839).
 [^294]: Abrogato dal n. I della LF del 21 dic. 2007 (Compensazione dei rischi), con effetto dal 1° gen. 2012 (RU 2009 4755; FF 2004 4903).
 [^295]: Introdotto dal n. I della LF del 16 dic. 2006, in vigore dal 1° gen. 2007 (RU 2006 4823; FF 2002 6087).
 [^296]: Nuovo testo giusta il n. I della LF del 21 mar. 2014 (Correzione dei premi), in vigore dal 1° gen. 2015 al 31 dic. 2017 (RU 2014 2463; FF 2012 1605).
 [^297]: Introdotti dal n. I della LF del 21 mar. 2014 (Correzione dei premi), in vigore dal 1° gen. 2015 al 31 dic. 2017 (RU 2014 2463; FF 2012 1605).
 [^298]: Art. 1 dell’O del 12 apr. 1995 (RU 1995 1367).
 [^299]: RU 2000 2305; FF 1999 687
-[^300]: RU 2004 4375; FF 2004 3803. Abrogata dal n. I della LF del 20 dic. 2006 (Tariffe delle cure), con effetto dal 21 dic. 2006 (RU 2006 5767; 2007 385; FF 2006 6925, 6933).
-[^301]: RU 2005 3587; FF 2004 3869. Abrogata dal n. I della LF del 17 mar. 2017, con effetto dal 1° gen. 2019 (RU 2018 1843; FF 2016 FF 2016 6479, 7149).
-[^302]: RU 2006 5767, 2007 385; FF 2006 6925, 6933. In vigore fino al 31 dic. 2008.
+[^300]: RU 2004 4375; FF 2004 3803. Abrogata dal n. I della LF del 20 dic. 2006 (Tariffe delle cure), con effetto dal 21 dic. 2006 (RU 2006 5767, 2007 385; FF 2006 6925 6933).
+[^301]: RU 2005 3587; FF 2004 3869. Abrogata dal n. I della LF del 17 mar. 2017, con effetto dal 1° gen. 2019 (RU 2018 1843; FF 2016 FF 2016 6479 7149).
+[^302]: RU 2006 5767, 2007 385; FF 2006 6925 6933. In vigore fino al 31 dic. 2008.
 [^303]: RU 2008 2049; FF 2004 4903
-[^304]: RU 2009 4755; FF 2004 4903. Abrogate dal n. I della LF del 21 mar. 2014, con effetto dal 1° gen. 2017 (RU 2014 3345; FF 2013 6733, 7221).
-[^305]: RU 2009 3517, 6847 n. I; FF 2005 1839
-[^306]: RU 2009 5265; FF 2009 2867, 2877. In vigore fino al 31 dic. 2011.
-[^307]: RU 2011 3523; FF 2009 5757, 5771
-[^308]: RU 2012 4087; FF 2011 2301, 2311
+[^304]: RU 2009 4755; FF 2004 4903. Abrogate dal n. I della LF del 21 mar. 2014, con effetto dal 1° gen. 2017 (RU 2014 3345; FF 2013 6733 7221).
+[^305]: RU 2009 3517 6847 n. I; FF 2005 1839
+[^306]: RU 2009 5265; FF 2009 2867 2877. In vigore fino al 31 dic. 2011.
+[^307]: RU 2011 3523; FF 2009 5757 5771
+[^308]: RU 2012 4087; FF 2011 2301 2311
 [^309]: RU 2013 2065; FF 2012 8289. In vigore fino al 30 giu. 2016.
 [^310]: RU 2017 2201; FF 2013 4559
-[^311]: RU 2016 2265; FF 2016 3099, 3109. In vigore fino al 30 giu. 2019.
-[^312]: RU 2018 1843; FF 2016 6479, 7149
-[^313]: RU 2019 1211; FF 2018 5389, 5691. In vigore fino al 30 giu. 2021.
+[^311]: RU 2016 2265; FF 2016 3099 3109. In vigore fino al 30 giu. 2019.
+[^312]: RU 2018 1843; FF 2016 6479 7149
+[^313]: RU 2019 1211; FF 2018 5389 5691. In vigore fino dal 30 giu. 2021 al 30 giu. 2021.
 [^314]: RU 2021 151; FF 2016 201
-[^315]: [CS 8 273; RU 1959 876; 1964 981; 1968 65; 1971 1461 n. II art. 6 n. 2;1977 2249 n. I 611; 1978 1836 all. n. 4; 1982 196, 1676 all. n. 1, 2184 art. 114;1990 1091; 1991 362 n. II 412; 1992 288 all. n. 37; 1995 511]
-[^316]: Le mod. possono essere consultate alla RU 1995 1328. In vigore fino al 30 giu. 2016.
+[^315]: RU 2021 413; FF 2018 2635
+[^316]: In vigore dal 1° gen. 2022 (RU 2021 413; FF 2018 2635).
+[^317]: [CS 8 273; RU 1959 876, 1964 981, 1968 65, 1971 1461 n. II art. 6 n. 2,1977 2249 n. I 611, 1978 1836 all. n. 4, 1982 196 1676 all. n. 1 2184 art. 114,1990 1091, 1991 362 n. II 412, 1992 288 all. n. 37, 1995 511]
+[^318]: Le mod. possono essere consultate alla RU 1995 1328. In vigore fino al 30 giu. 2016.
