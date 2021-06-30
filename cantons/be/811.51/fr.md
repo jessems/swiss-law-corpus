@@ -3,201 +3,124 @@ jurisdiction: "BE"
 number: "811.51"
 title: "Gesetz zum Schutz vor Passivrauchen"
 lang: "fr"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/132257/fr"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/253810/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23555"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Loi sur la protection contre le tabagisme passif (LPTP)
 
-811.51
-
-Loi
-sur la protection contre le tabagisme passif (LPTP)
-du 10.09.2008 (état au 01.07.2009)
+du 10.09.2008 (état au 01.07.2021)
 
 Le Grand Conseil du canton de Berne,
-en application des articles 31, alinéa 3 et 41, alinéa 1 de la Constitution du
-canton de Berne1),
+
+en application des articles 31, alinéa 3 et 41, alinéa 1 de la Constitution du canton de Berne[^1],
+
 sur proposition du Conseil-exécutif,
+
 arrête:
-Art. 1
-Objectif d’effet
-1
-La population doit être protégée des effets nocifs du tabagisme passif.
-Art. 2
-Champ d’application
-1
-Il est interdit de fumer dans les espaces intérieurs accessibles au public,
-notamment dans
-a
-b
 
-les cabinets médicaux, les foyers et les hôpitaux,
-les commerces de vente, les centres commerciaux et les entreprises de
-service,
-c
-les cinémas, les salles de concert, les musées et les théâtres,
-d
-les salles de réunion,
-e
-les établissements de formation et les écoles,
-f
-les installations sportives et les stades,
-g
-les bâtiments administratifs.
-2
-Il est permis de fumer en plein air et dans les fumoirs (lieux clos équipés d’un
-système de ventilation distinct).
-3
+###### Art. 1 Objectif d’effet et notions \*
 
-La législation sur l’hôtellerie et la restauration s’applique à la fumée dans les
-établissements d’hôtellerie et de restauration.
-4
+<sup>1</sup> La population doit être protégée des effets nocifs du tabagisme passif.
 
-La protection des travailleurs et des travailleuses est régie par la législation
-fédérale sur le travail.
+<sup>2</sup> Fumer consiste à consommer des produits du tabac ou des produits à fumer à base de plantes au moyen d’un processus de combustion. \*
 
-1)
+<sup>3</sup> La consommation de produits du tabac chauffés et de cigarettes électroniques au sens de l’article 14c, alinéa 3 de la loi du 4 novembre 1992 sur le commerce et l’industrie (LCI)[^2] est assimilée au fait de fumer. \*
 
-RSB 101.1
-* Tableaux des modifications à la fin du document
-09-26
+###### Art. 2 Champ d’application
 
-811.51
+<sup>1</sup> Il est interdit de fumer dans les espaces intérieurs accessibles au public, notamment dans
 
-2
+- a les cabinets médicaux, les foyers et les hôpitaux,
+- b les commerces de vente, les centres commerciaux et les entreprises de service,
+- c les cinémas, les salles de concert, les musées et les théâtres,
+- d les salles de réunion,
+- e les établissements de formation et les écoles,
+- f les installations sportives et les stades,
+- g les bâtiments administratifs.
 
-Art. 3
-Mise en œuvre
-1
-Les personnes responsables d’espaces intérieurs accessibles au public ainsi
-que les employés et autres auxiliaires instruits par elles mettent en œuvre
-l’interdiction de fumer
-a
-b
-c
-d
+<sup>2</sup> Il est permis de fumer en plein air et dans les fumoirs (lieux clos équipés d’un système de ventilation distinct).
 
-en aménageant ces espaces intérieurs de sorte qu’ils soient exempts de
-fumée;
-en signalant l’interdiction de fumer, par exemple par des affichettes;
-en enjoignant aux usagers de ne pas fumer;
-en excluant, le cas échéant, les personnes qui ne respectent pas
-l’interdiction.
+<sup>3</sup> La législation sur l’hôtellerie et la restauration s’applique au fait de fumer dans les établissements d’hôtellerie et de restauration. \*
 
-Art. 4
-Exécution
-1
-Les communes contrôlent le respect de l’interdiction de fumer.
-Art. 5
-Dispositions pénales
-1
-Tout fumeur ou toute fumeuse qui ne respecte pas l’interdiction de fumer sera
-punie d’une amende de 40 francs à 2000 francs.
-2
+<sup>4</sup> La protection des travailleurs et des travailleuses est régie par la législation fédérale sur le travail.
 
-Quiconque ne s’acquitte pas de ses obligations telles qu’énoncées à l’article 3
-sera puni d’une amende de 200 francs à 20'000 francs.
-3
+###### Art. 3 Mise en œuvre
 
-Tous les jugements pénaux rendus en vertu de la présente législation doivent
-être communiqués à la commune et au service compétent de la Direction de
-l’économie publique.
-Art. 6
-Dispositions d’exécution
-1
-Le Conseil-exécutif édicte les dispositions d'exécution.
-Art. 7
-Procédure et protection juridique
-1
-Les décisions des communes peuvent faire l’objet d’un recours auprès de la
-Direction de l’économie publique.
-2
+<sup>1</sup> Les personnes responsables d’espaces intérieurs accessibles au public ainsi que les employés et autres auxiliaires instruits par elles mettent en œuvre l’interdiction de fumer
 
-Au surplus, la loi du 23 mai 1989 sur la procédure et la juridiction
-administratives (LPJA)1) est applicable à la procédure et à la protection
-juridique.
-Art. 8
-Modification d’un acte législatif
-1
-La loi du 11 novembre 1993 sur l’hôtellerie et la restauration (LHR) 2) est
-modifiée comme suit:
-1)
-2)
+- a en aménageant ces espaces intérieurs de sorte qu’ils soient exempts de fumée;
+- b en signalant l’interdiction de fumer, par exemple par des affichettes;
+- c en enjoignant aux usagers de ne pas fumer;
+- d en excluant, le cas échéant, les personnes qui ne respectent pas l’interdiction.
 
-RSB 155.21
-RSB 935.11
+###### Art. 4 Exécution
 
-3
+<sup>1</sup> Les communes contrôlent le respect de l’interdiction de fumer.
 
-811.51
+###### Art. 5 Dispositions pénales
 
-Art. 9
-Entrée en vigueur
-1
-Le Conseil-exécutif fixe la date d’entrée en vigueur de la présente loi.
-2
+<sup>1</sup> Toute personne qui ne respecte pas l’interdiction de fumer sera punie d’une amende de 40 francs à 2000 francs. \*
 
-Il abroge la présente loi ainsi que les modifications de la LHR s’y rapportant
-au moment où des dispositions fédérales correspondantes entreront en
-vigueur.
+<sup>2</sup> Quiconque ne s’acquitte pas de ses obligations telles qu’énoncées à l’article 3 sera puni d’une amende de 200 francs à 20'000 francs.
 
-Berne, le 10 septembre 2008
+<sup>3</sup> Tous les jugements pénaux rendus en vertu de la présente législation doivent être communiqués à la commune et au service compétent de la Direction de l’économie, de l’énergie et de l’environnement. \*
 
-Au nom du Grand Conseil,
-la présidente: Loosli-Amstutz
-le vice-chancelier: Krähenbühl
+###### Art. 6 Dispositions d’exécution
 
-ACE n° 191 du 11 février 2009:
-Entrée en vigueur le 1er juillet 2009
+<sup>1</sup> Le Conseil-exécutif édicte les dispositions d'exécution.
 
-811.51
+###### Art. 7 Procédure et protection juridique
 
-4
+<sup>1</sup> Les décisions des communes peuvent faire l’objet d’un recours auprès de la Direction de l’économie, de l’énergie et de l’environnement. \*
+
+<sup>2</sup> Au surplus, la loi du 23 mai 1989 sur la procédure et la juridiction administratives (LPJA)[^3] est applicable à la procédure et à la protection juridique. \*
+
+###### Art. 8 Modification d’un acte législatif
+
+<sup>1</sup> La loi du 11 novembre 1993 sur l’hôtellerie et la restauration (LHR)[^4] est modifiée comme suit:
+
+###### Art. 9 Entrée en vigueur
+
+<sup>1</sup> Le Conseil-exécutif fixe la date d’entrée en vigueur de la présente loi.
+
+<sup>2</sup> Il abroge la présente loi ainsi que les modifications de la LHR s’y rapportant au moment où des dispositions fédérales correspondantes entreront en vigueur.
+
+Berne, le 10 septembre 2008 Au nom du Grand Conseil, la présidente: Loosli-Amstutz le vice-chancelier: Krähenbühl
+
+ACE n° 191 du 11 février 2009: Entrée en vigueur le 1<sup>er</sup> juillet 2009
 
 Tableau des modifications par date de décision
-Décision
-10.09.2008
 
-Entrée en
-vigueur
-01.07.2009
-
-Elément
-
-Modification
-
-Référence ROB
-
-Texte législatif
-
-première version
-
-09-26
-
-5
-
-811.51
+| Décision | Entrée en vigueur | Elément | Modification | Référence ROB |
+|---|---|---|---|---|
+| 10.09.2008 | 01.07.2009 | Texte législatif | première version | 09-26 |
+| 07.03.2021 | 01.07.2021 | Art. 1 | titre modifié | 21-044 |
+| 07.03.2021 | 01.07.2021 | Art. 1 al. 2 | introduit | 21-044 |
+| 07.03.2021 | 01.07.2021 | Art. 1 al. 3 | introduit | 21-044 |
+| 07.03.2021 | 01.07.2021 | Art. 2 al. 3 | modifié | 21-044 |
+| 07.03.2021 | 01.07.2021 | Art. 5 al. 1 | modifié | 21-044 |
+| 07.03.2021 | 01.07.2021 | Art. 5 al. 3 | modifié | 21-044 |
+| 07.03.2021 | 01.07.2021 | Art. 7 al. 1 | modifié | 21-044 |
+| 07.03.2021 | 01.07.2021 | Art. 7 al. 2 | modifié | 21-044 |
 
 Tableau des modifications par disposition
-Elément
 
-Décision
+| Elément | Décision | Entrée en vigueur | Modification | Référence ROB |
+|---|---|---|---|---|
+| Texte législatif | 10.09.2008 | 01.07.2009 | première version | 09-26 |
+| Art. 1 | 07.03.2021 | 01.07.2021 | titre modifié | 21-044 |
+| Art. 1 al. 2 | 07.03.2021 | 01.07.2021 | introduit | 21-044 |
+| Art. 1 al. 3 | 07.03.2021 | 01.07.2021 | introduit | 21-044 |
+| Art. 2 al. 3 | 07.03.2021 | 01.07.2021 | modifié | 21-044 |
+| Art. 5 al. 1 | 07.03.2021 | 01.07.2021 | modifié | 21-044 |
+| Art. 5 al. 3 | 07.03.2021 | 01.07.2021 | modifié | 21-044 |
+| Art. 7 al. 1 | 07.03.2021 | 01.07.2021 | modifié | 21-044 |
+| Art. 7 al. 2 | 07.03.2021 | 01.07.2021 | modifié | 21-044 |
 
-Texte législatif
-
-10.09.2008
-
-Entrée en
-vigueur
-01.07.2009
-
-Modification
-
-Référence ROB
-
-première version
-
-09-26
+[^1]: RSB 101.1
+[^2]: RSB 930.1
+[^3]: RSB 155.21
+[^4]: RSB 935.11

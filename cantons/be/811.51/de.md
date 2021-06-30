@@ -3,183 +3,124 @@ jurisdiction: "BE"
 number: "811.51"
 title: "Gesetz zum Schutz vor Passivrauchen"
 lang: "de"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/132257/de"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/253810/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23555"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Gesetz zum Schutz vor Passivrauchen (SchPG)
 
-811.51
-
-Gesetz
-zum Schutz vor Passivrauchen (SchPG)
-vom 10.09.2008 (Stand 01.07.2009)
+vom 10.09.2008 (Stand 01.07.2021)
 
 Der Grosse Rat des Kantons Bern,
-in Ausführung von Artikel 31 Absatz 3 und 41 Absatz 1 der Kantonsverfassung1),
+
+in Ausführung von Artikel 31 Absatz 3 und 41 Absatz 1 der Kantonsverfassung[^1],
+
 auf Antrag des Regierungsrates,
+
 beschliesst:
-Art. 1
-Wirkungsziel
-1
-Die Bevölkerung wird vor den schädlichen Auswirkungen des Passivrauchens
-geschützt.
-Art. 2
-Geltungsbereich
-1
-In öffentlich zugänglichen Innenräumen ist das Rauchen verboten, insbesondere in
-a
-b
-c
-d
-e
-f
-g
 
-Arztpraxen, Heimen und Spitälern,
-Verkaufsgeschäften, Einkaufszentren und Dienstleistungsbetrieben,
-Kinos, Konzertsälen, Museen und Theatern,
-Versammlungslokalen,
-Bildungsstätten und Schulen,
-Sportanlagen und Stadien,
-Verwaltungsgebäuden.
-2
-Im Freien und in Fumoirs (abgeschlossene Räume mit einer eigenen Lüftung)
-bleibt das Rauchen gestattet.
-3
+###### Art. 1 Wirkungsziel und Begriffe \*
 
-Für das Rauchen in Gastgewerbebetrieben gilt die Gastgewerbegesetzgebung.
-4
+<sup>1</sup> Die Bevölkerung wird vor den schädlichen Auswirkungen des Passivrauchens geschützt.
 
-Der Schutz der Arbeitnehmerinnen und Arbeitnehmer richtet sich nach der
-eidgenössischen Arbeitsgesetzgebung.
+<sup>2</sup> Als Rauchen gilt der Konsum von Tabakprodukten und pflanzlichen Rauchprodukten mittels eines Verbrennungsprozesses. \*
 
-1)
+<sup>3</sup> Dem Rauchen gleichgestellt ist der Konsum von erhitzten Tabakprodukten und elektronischen Zigaretten im Sinne von Artikel 14c Absatz 3 des Gesetzes vom 4. November 1992 über Handel und Gewerbe (HGG)[^2]. \*
 
-BSG 101.1
-* Änderungstabellen am Schluss des Erlasses
-09-26
+###### Art. 2 Geltungsbereich
 
-811.51
+<sup>1</sup> In öffentlich zugänglichen Innenräumen ist das Rauchen verboten, insbesondere in
 
-2
+- a Arztpraxen, Heimen und Spitälern,
+- b Verkaufsgeschäften, Einkaufszentren und Dienstleistungsbetrieben,
+- c Kinos, Konzertsälen, Museen und Theatern,
+- d Versammlungslokalen,
+- e Bildungsstätten und Schulen,
+- f Sportanlagen und Stadien,
+- g Verwaltungsgebäuden.
 
-Art. 3
-Umsetzung
-1
-Die für öffentlich zugängliche Innenräume verantwortlichen Personen sowie
-die von ihnen instruierten Angestellten und weiteren Hilfspersonen setzen das
-Rauchverbot um, indem sie
-a
-b
-c
-d
+<sup>2</sup> Im Freien und in Fumoirs (abgeschlossene Räume mit einer eigenen Lüftung) bleibt das Rauchen gestattet.
 
-die Innenräume rauchfrei einrichten,
-über das Rauchverbot informieren, beispielsweise mit Verbotstafeln,
-Benutzerinnen und Benutzer anhalten, das Rauchen zu unterlassen,
-nötigenfalls Personen wegweisen, die das Verbot missachten.
+<sup>3</sup> Für das Rauchen in Gastgewerbebetrieben gilt die Gastgewerbegesetzgebung. \*
 
-Art. 4
-Vollzug
-1
-Die Gemeinden kontrollieren die Einhaltung des Rauchverbots.
-Art. 5
-Strafbestimmungen
-1
-Mit Busse von 40 Franken bis 2000 Franken wird bestraft, wer als Raucherin
-oder Raucher das Rauchverbot missachtet.
-2
+<sup>4</sup> Der Schutz der Arbeitnehmerinnen und Arbeitnehmer richtet sich nach der eidgenössischen Arbeitsgesetzgebung.
 
-Mit Busse von 200 Franken bis 20'000 Franken wird bestraft, wer seinen
-Pflichten gemäss Artikel 3 nicht nachkommt.
-3
+###### Art. 3 Umsetzung
 
-Der Gemeinde und der zuständigen Stelle der Volkswirtschaftsdirektion sind
-alle gestützt auf die vorliegende Gesetzgebung ausgefällte Strafurteile mitzuteilen.
-Art. 6
-Ausführungsbestimmungen
-1
-Der Regierungsrat erlässt die Ausführungsbestimmungen.
-Art. 7
-Verfahren und Rechtsschutz
-1
-Verfügungen der Gemeinden unterliegen der Beschwerde an die Volkswirtschaftsdirektion.
-2
+<sup>1</sup> Die für öffentlich zugängliche Innenräume verantwortlichen Personen sowie die von ihnen instruierten Angestellten und weiteren Hilfspersonen setzen das Rauchverbot um, indem sie
 
-Im Übrigen gilt für das Verfahren und den Rechtsschutz das Gesetz vom 23.
-Mai 1989 über die Verwaltungsrechtspflege (VRPG1)).
-Art. 8
-Änderungen eines Erlasses
-1
-Das Gastgewerbegesetz vom 11. November 1993 (GGG 2)) wird wie folgt geändert:
-Art. 9
-Inkrafttreten
-1
-Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
-1)
-2)
+- a die Innenräume rauchfrei einrichten,
+- b über das Rauchverbot informieren, beispielsweise mit Verbotstafeln,
+- c Benutzerinnen und Benutzer anhalten, das Rauchen zu unterlassen,
+- d nötigenfalls Personen wegweisen, die das Verbot missachten.
 
-BSG 155.21
-BSG 935.11
+###### Art. 4 Vollzug
 
-3
+<sup>1</sup> Die Gemeinden kontrollieren die Einhaltung des Rauchverbots.
 
-811.51
+###### Art. 5 Strafbestimmungen
 
-2
+<sup>1</sup> Mit Busse von 40 Franken bis 2000 Franken wird bestraft, wer als Raucherin oder Raucher das Rauchverbot missachtet. \*
 
-Er setzt dieses Gesetz sowie die mit diesem Gesetz zusammenhängenden
-Änderungen des GGG auf den Zeitpunkt ausser Kraft, auf den entsprechende
-Bundesvorschriften in Kraft gesetzt werden.
+<sup>2</sup> Mit Busse von 200 Franken bis 20'000 Franken wird bestraft, wer seinen Pflichten gemäss Artikel 3 nicht nachkommt.
 
-Bern, 10. September 2008
+<sup>3</sup> Der Gemeinde und der zuständigen Stelle der Wirtschafts-, Energie- und Umweltdirektion sind alle gestützt auf die vorliegende Gesetzgebung ausgefällten Strafurteile mitzuteilen. \*
 
-Im Namen des Grossen Rates
-Die Präsidentin: Loosli-Amstutz
-Der Vizestaatsschreiber: Krähenbühl
+###### Art. 6 Ausführungsbestimmungen
 
-RRB Nr.191 vom 11. Februar 2009:
-Inkraftsetzung auf den 1. Juli 2009
+<sup>1</sup> Der Regierungsrat erlässt die Ausführungsbestimmungen.
 
-811.51
+###### Art. 7 Verfahren und Rechtsschutz
 
-4
+<sup>1</sup> Verfügungen der Gemeinden unterliegen der Beschwerde an die Wirtschafts-, Energie- und Umweltdirektion. \*
+
+<sup>2</sup> Im Übrigen gilt für das Verfahren und den Rechtsschutz das Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG)[^3]. \*
+
+###### Art. 8 Änderungen eines Erlasses
+
+<sup>1</sup> Das Gastgewerbegesetz vom 11. November 1993 (GGG[^4]) wird wie folgt geändert:
+
+###### Art. 9 Inkrafttreten
+
+<sup>1</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
+
+<sup>2</sup> Er setzt dieses Gesetz sowie die mit diesem Gesetz zusammenhängenden Änderungen des GGG auf den Zeitpunkt ausser Kraft, auf den entsprechende Bundesvorschriften in Kraft gesetzt werden.
+
+Bern, 10. September 2008 Im Namen des Grossen Rates Die Präsidentin: Loosli-Amstutz Der Vizestaatsschreiber: Krähenbühl
+
+RRB Nr.191 vom 11. Februar 2009: Inkraftsetzung auf den 1. Juli 2009
 
 Änderungstabelle - nach Beschluss
-Beschluss
-10.09.2008
 
-Inkrafttreten
-01.07.2009
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-BAG-Fundstelle
-09-26
-
-5
-
-811.51
+| Beschluss | Inkrafttreten | Element | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| 10.09.2008 | 01.07.2009 | Erlass | Erstfassung | 09-26 |
+| 07.03.2021 | 01.07.2021 | Art. 1 | Titel geändert | 21-044 |
+| 07.03.2021 | 01.07.2021 | Art. 1 Abs. 2 | eingefügt | 21-044 |
+| 07.03.2021 | 01.07.2021 | Art. 1 Abs. 3 | eingefügt | 21-044 |
+| 07.03.2021 | 01.07.2021 | Art. 2 Abs. 3 | geändert | 21-044 |
+| 07.03.2021 | 01.07.2021 | Art. 5 Abs. 1 | geändert | 21-044 |
+| 07.03.2021 | 01.07.2021 | Art. 5 Abs. 3 | geändert | 21-044 |
+| 07.03.2021 | 01.07.2021 | Art. 7 Abs. 1 | geändert | 21-044 |
+| 07.03.2021 | 01.07.2021 | Art. 7 Abs. 2 | geändert | 21-044 |
 
 Änderungstabelle - nach Artikel
-Element
-Erlass
 
-Beschluss
-10.09.2008
+| Element | Beschluss | Inkrafttreten | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| Erlass | 10.09.2008 | 01.07.2009 | Erstfassung | 09-26 |
+| Art. 1 | 07.03.2021 | 01.07.2021 | Titel geändert | 21-044 |
+| Art. 1 Abs. 2 | 07.03.2021 | 01.07.2021 | eingefügt | 21-044 |
+| Art. 1 Abs. 3 | 07.03.2021 | 01.07.2021 | eingefügt | 21-044 |
+| Art. 2 Abs. 3 | 07.03.2021 | 01.07.2021 | geändert | 21-044 |
+| Art. 5 Abs. 1 | 07.03.2021 | 01.07.2021 | geändert | 21-044 |
+| Art. 5 Abs. 3 | 07.03.2021 | 01.07.2021 | geändert | 21-044 |
+| Art. 7 Abs. 1 | 07.03.2021 | 01.07.2021 | geändert | 21-044 |
+| Art. 7 Abs. 2 | 07.03.2021 | 01.07.2021 | geändert | 21-044 |
 
-Inkrafttreten
-01.07.2009
-
-Änderung
-Erstfassung
-
-BAG-Fundstelle
-09-26
+[^1]: BSG 101.1
+[^2]: BSG 930.1
+[^3]: BSG 155.21
+[^4]: BSG 935.11
