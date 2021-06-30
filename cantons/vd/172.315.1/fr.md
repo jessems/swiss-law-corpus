@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "172.315.1"
 title: "RÈGLEMENT relatif à la classification des fonctions"
 lang: "fr"
-version: "2018-07-01"
-source: "https://www.lexfind.ch/tolv/210330/fr"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/214061/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24199"
 format: "pdf"
 ---
 
 Entrée en vigueur dès le 01.07.2021 (Actuelle)
-Document généré le : 12.11.2021
+Document généré le : 24.02.2022
 
 RÈGLEMENT
 relatif à la classification des fonctions
@@ -108,9 +108,24 @@ Convention)
 
 Grille des fonctions
 
-ne
+Grille des fonctions
 
-1
+C
+at
+é
+D go
+om ri
+e
+B a in
+ra e
+nc
+G h
+ro e
+u
+C pe
+h
+
+DIRH / SPEV
 
 2
 
@@ -148,21 +163,9 @@ ne
 
 aî
 
-C
-at
-é
-D go
-om ri
-e
-B a in
-ra e
-n
-G ch
-ro e
-u
-Ch p e
+ne
 
-Annexe 2
+1
 
 1 PRESTATIONS A LA POPULATION
 1 SECURITE
@@ -224,6 +227,8 @@ Encadrement de détenus
 
 2 Conduite
 
+Version 09.2021
+
 Secteur
 
 112
@@ -234,9 +239,24 @@ Domaine
 
 1/11
 
-ne
+Grille des fonctions
 
-1
+C
+at
+é
+D go
+om ri
+e
+B a in
+ra e
+nc
+G h
+ro e
+u
+C pe
+h
+
+DIRH / SPEV
 
 2
 
@@ -274,21 +294,9 @@ ne
 
 aî
 
-C
-at
-é
-D go
-om ri
-e
-B a in
-ra e
-n
-G ch
-ro e
-u
-Ch p e
+ne
 
-Annexe 2
+1
 
 3 Inspection et protection
 1 Traitement
@@ -351,13 +359,30 @@ Procureur général adjoint
 
 Préfet
 
+Version 09.2021
+
 139
 
 2/11
 
-ne
+Grille des fonctions
 
-1
+C
+at
+é
+D go
+om ri
+e
+B a in
+ra e
+nc
+G h
+ro e
+u
+C pe
+h
+
+DIRH / SPEV
 
 2
 
@@ -395,21 +420,9 @@ ne
 
 aî
 
-C
-at
-é
-D go
-om ri
-e
-B a in
-ra e
-n
-G ch
-ro e
-u
-Ch p e
+ne
 
-Annexe 2
+1
 
 3 ENSEIGNEMENT - RECHERCHE - BIBLIOTHEQUE ET DOCUMENTATION
 1 Enseignement
@@ -490,6 +503,8 @@ Constitution de fond documentaire
 
 2 Conduite
 
+Version 09.2021
+
 Equipe
 
 174
@@ -501,11 +516,27 @@ Secteur
 Domaine
 
 176
+
 3/11
 
-ne
+Grille des fonctions
 
-1
+C
+at
+é
+D go
+om ri
+e
+B a in
+ra e
+nc
+G h
+ro e
+u
+C pe
+h
+
+DIRH / SPEV
 
 2
 
@@ -543,21 +574,9 @@ ne
 
 aî
 
-C
-at
-é
-D go
-om ri
-e
-B a in
-ra e
-n
-G ch
-ro e
-u
-Ch p e
+ne
 
-Annexe 2
+1
 
 4 INTERVENTIONS ET SOUTIENS EDUCATIFS, PSYCHOLOGIQUE ET SOCIAL - INSERTION PROFESSIONNELLE
 1 Accueil de l'enfance
@@ -622,13 +641,30 @@ Conseil
 
 Secteur
 
+Version 09.2021
+
 212
 
 4/11
 
-ne
+Grille des fonctions
 
-1
+C
+at
+é
+D go
+om ri
+e
+B a in
+ra e
+nc
+G h
+ro e
+u
+C pe
+h
+
+DIRH / SPEV
 
 2
 
@@ -666,21 +702,9 @@ ne
 
 aî
 
-C
-at
-é
-D go
-om ri
-e
-B a in
-ra e
-n
-G ch
-ro e
-u
-Ch p e
+ne
 
-Annexe 2
+1
 
 5 SANTE - LABORATOIRES
 1 Soins, réhabilitation et diagnostic
@@ -762,6 +786,8 @@ Profil expert
 
 4 Conduite
 
+Version 09.2021
+
 Equipe
 
 238
@@ -779,9 +805,24 @@ Domaine
 241
 5/11
 
-ne
+Grille des fonctions
 
-1
+C
+at
+é
+D go
+om ri
+e
+B a in
+ra e
+nc
+G h
+ro e
+u
+C pe
+h
+
+DIRH / SPEV
 
 2
 
@@ -819,21 +860,9 @@ ne
 
 aî
 
-C
-at
-é
-D go
-om ri
-e
-B a in
-ra e
-n
-G ch
-ro e
-u
-Ch p e
+ne
 
-Annexe 2
+1
 
 6 TERRITOIRE - ENVIRONNEMENT - PATRIMOINE
 1 Entretien, construction et exploitation
@@ -906,6 +935,8 @@ Profil expert
 
 3 Conduite
 
+Version 09.2021
+
 Domaine
 
 275
@@ -916,9 +947,24 @@ Musées et archives
 
 6/11
 
-ne
+Grille des fonctions
 
-1
+C
+at
+é
+D go
+om ri
+e
+B a in
+ra e
+nc
+G h
+ro e
+u
+C pe
+h
+
+DIRH / SPEV
 
 2
 
@@ -956,21 +1002,9 @@ ne
 
 aî
 
-C
-at
-é
-D go
-om ri
-e
-B a in
-ra e
-n
-G ch
-ro e
-u
-Ch p e
+ne
 
-Annexe 2
+1
 
 7 FISCALITE - POURSUITES ET FAILLITES - ETAT CIVIL
 1 Fiscalité
@@ -1038,18 +1072,6 @@ Secteur
 
 1
 
-2
-
-1
-
-2
-
-1
-
-2
-
-1
-
 Traitement
 
 2
@@ -1063,6 +1085,10 @@ Traitement
 3 Etat civil
 1
 
+1
+
+1
+
 Traitement
 
 2
@@ -1070,6 +1096,12 @@ Traitement
 Conduite
 
 Traitement
+
+2
+
+2
+
+Version 09.2021
 
 Secteur
 
@@ -1079,9 +1111,24 @@ Secteur
 
 7/11
 
-ne
+Grille des fonctions
 
-1
+C
+at
+é
+D go
+om ri
+e
+B a in
+ra e
+nc
+G h
+ro e
+u
+C pe
+h
+
+DIRH / SPEV
 
 2
 
@@ -1119,21 +1166,9 @@ ne
 
 aî
 
-C
-at
-é
-D go
-om ri
-e
-B a in
-ra e
-n
-G ch
-ro e
-u
-Ch p e
+ne
 
-Annexe 2
+1
 
 2 SUPPORT INTERNE
 1 LOGISTIQUE
@@ -1174,6 +1209,8 @@ Conciergerie
 
 6 Conduite
 
+Version 09.2021
+
 Equipe
 
 307
@@ -1188,9 +1225,24 @@ Secteur
 
 8/11
 
-ne
+Grille des fonctions
 
-1
+C
+at
+é
+D go
+om ri
+e
+B a in
+ra e
+nc
+G h
+ro e
+u
+C pe
+h
+
+DIRH / SPEV
 
 2
 
@@ -1228,21 +1280,9 @@ ne
 
 aî
 
-C
-at
-é
-D go
-om ri
-e
-B a in
-ra e
-n
-G ch
-ro e
-u
-Ch p e
+ne
 
-Annexe 2
+1
 
 2 TECHNOLOGIES DE L'INFORMATION
 1 Informatique
@@ -1301,6 +1341,8 @@ Domaine
 2 Communication
 1 Médias
 
+Version 09.2021
+
 Travaux techniques
 
 331
@@ -1315,9 +1357,24 @@ Conception
 
 9/11
 
-ne
+Grille des fonctions
 
-1
+C
+at
+é
+D go
+om ri
+e
+B a in
+ra e
+nc
+G h
+ro e
+u
+C pe
+h
+
+DIRH / SPEV
 
 2
 
@@ -1355,21 +1412,9 @@ ne
 
 aî
 
-C
-at
-é
-D go
-om ri
-e
-B a in
-ra e
-n
-G ch
-ro e
-u
-Ch p e
+ne
 
-Annexe 2
+1
 
 3 ADMINISTRATION GENERALE - GESTION, CONSEIL ET CONTROLE
 1 Administration générale
@@ -1438,13 +1483,30 @@ Profil expert
 
 Domaine
 
+Version 09.2021
+
 363
 
 10/11
 
-ne
+Grille des fonctions
 
-1
+C
+at
+é
+D go
+om ri
+e
+B a in
+ra e
+nc
+G h
+ro e
+u
+C pe
+h
+
+DIRH / SPEV
 
 2
 
@@ -1482,26 +1544,16 @@ ne
 
 aî
 
-C
-at
-é
-D go
-om ri
-e
-B a in
-ra e
-n
-G ch
-ro e
-u
-Ch p e
+ne
 
-Annexe 2
+1
 
 3 CADRES DIRIGEANTS
 1 DIRECTION GENERALE
 1 Direction générale
 1 Management
+
+Version 09.2021
 
 Profil cadre de direction
 
