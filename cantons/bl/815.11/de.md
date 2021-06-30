@@ -1,285 +1,126 @@
 ---
 jurisdiction: "BL"
 number: "815.11"
-title: "Verordnung zum Bundesgesetz über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer"
+title: "Verordnung über die flankierenden Massnahmen im Arbeitsmarkt"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/14764/de"
+version: "2021-07-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/815.11/versions/2966/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3518"
-format: "pdf"
+format: "lexwork"
 ---
 
 815.11
 
-1
-Erlasstitel
+Verordnung<br>über die flankierenden Massnahmen im Arbeitsmarkt
 
-Verordnung
-zum Bundesgesetz über die in die Schweiz entsandten
-Arbeitnehmerinnen und Arbeitnehmer (VEntsG)
+(FLAMAV)
 
-SGS-Nr.
+Vom 16.03.2021 (Stand 01.07.2021)
 
-815.11
+Der Regierungsrat des Kantons Basel-Landschaft,
 
-GS-Nr.
+gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1] sowie gestützt auf § 20 des Gesetzes über die flankierenden Massnahmen im Arbeitsmarkt (FLAMAG) vom 5. November 2020[^2],
 
-35.0042
+beschliesst:
 
-Erlass-Datum
+###### § 1 Berichterstattung
 
-17. Februar 2004
+<sup>1</sup> Der 2-jährige Berichterstattungsturnus des Regierungsrats an den Landrat beginnt ab dem Jahr des Inkrafttretens des Gesetzes über die flankierenden Massnahmen im Arbeitsmarkt.
 
-In Kraft seit
+<sup>2</sup> Die Berichterstattung erfolgt in der Regel im 2. Halbjahr des jeweils 2. Jahres.
 
-1. Februar 2004
+###### § 2 Zusammensetzung der Tripartiten Kommission Flankierende Massnahmen (TPK FlaM)
 
-Inkrafttreten der
-letzten Änderung
+<sup>1</sup> Auf Antrag oder von Amtes wegen entscheidet der Regierungsrat nach Anhörung der für den Kanton Basel-Landschaft repräsentativen Arbeitnehmenden- und Arbeitgebendenorganisationen, welche Organisationen in der TPK FlaM einsitzberechtigt sind.
 
-1. Januar 2009
+<sup>2</sup> Als repräsentativ gelten Dachverbände von Arbeitnehmenden- und Arbeitgebendenorganisationen, in denen eine grösstmögliche Anzahl an Arbeitnehmenden und Arbeitgebenden des kantonalen Arbeitsmarktes organisiert sind.
 
-Verordnung
-zum Bundesgesetz über die in die Schweiz entsandten
-Arbeitnehmerinnen und Arbeitnehmer (VEntsG)
-Vom 17. Februar 2004
+<sup>3</sup> Entsprechend dem Kernauftrag der TPK FlaM soll bei Vorschlägen der einsitzberechtigten Organisationen zur Mitgliederwahl nach Möglichkeit darauf geachtet werden, dass die Vertretungen Branchen repräsentieren, welche keine allgemeinverbindlichen Bestimmungen von Gesamtarbeitsverträgen aufweisen.
 
-GS 35.0042
+###### § 3 Zwangsmassnahmen und Sanktionen
 
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 74 Absatz 2 der
-Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984 1 , beschliesst:
+<sup>1</sup> Eine Verweigerung der Mitwirkung liegt insbesondere vor, wenn:
 
-Übersicht Systematische Gesetzessammlung des Kantons Basel-Landschaft
-A.
+- a. der mit der Kontrolle beauftragten Person der Zutritt zur Baustelle oder zum Betrieb verweigert oder in irgendeiner Weise die Kontrolle verunmöglicht wird;
+- b. die Identität von Personen nicht preisgegeben wird;
+- c. wissentlich falsche Auskunft erteilt oder die Auskunft verweigert wird;
+- d. Belege, die für die Abklärung des Sachverhalts benötigt werden, nicht innerhalb der vom Kontrollorgan gesetzten Frist geliefert werden.
 
-Allgem eines
+<sup>2</sup> Die Aufhebung der Zwangsmassnahme wird vom Kantonalen Amt für Industrie, Gewerbe und Arbeit (KIGA Baselland) verfügt.
 
-§1
-Geltungsbereich
-Diese Verordnung regelt den Vollzug der Artikel 360a ff. des Bundesgesetzes
-vom 30. März 1911 2 betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht; OR), des Bundesgesetzes vom
-8. Oktober 1999 3 über die in die Schweiz entsandten Arbeitnehmerinnen und
-Arbeitnehmer (EntsG) sowie den Vollzug der Bundesverordnung vom 21. Mai
-20034 über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer
-(EntsV).
-§2
-Zuständigkeiten
-1
-Die Kompetenz zum Erlass, zur Änderung oder Aufhebung von Normalarbeitsverträgen mit Mindestlöhnen gemäss den Artikeln 360a ff. OR obliegt dem
-Regierungsrat.
-2
-Über die Höhe und die Modalitäten des Entschädigungsanspruchs gemäss
-Artikel 9 EntsV entscheidet die Volkswirtschafts- und Sanitätsdirektion. Das
-Kantonale Amt für Industrie, Gewerbe und Arbeit (KIGA) kann von den antragstellenden Paritätischen Kommissionen Aufschluss über deren zweckmässige
-Organisation sowie weitere sachdienliche Unterlagen verlangen.
-3
-Im Streitfall gemäss Artikel 360b Absatz 5 OR entscheidet die Volkswirtschaftsund Sanitätsdirektion.
-4
-In allen Fällen, in denen das kantonale Recht keine andere Behörde als zuständig erklärt, wird das KIGA als zuständige kantonale Behörde eingesetzt.
-1
-2
-3
-4
+<sup>3</sup> Das KIGA Baselland stellt eine Kopie seiner Verfügung folgenden Adressaten zu:
 
-GS 29.276, SGS 100
-SR 220
-SR 823.20
-SR 823.201
+- a. der zuständigen paritätischen Kommission oder den von ihr eingesetzten Kontrollorganen mit Rechtskraft der Verfügung;
+- b. im Falle einer Einstellung der Arbeiten der zuständigen paritätischen Kommission oder den von ihr eingesetzten Kontrollorganen und dem Auftraggeber zeitgleich mit der Eröffnung der Verfügung.
 
-82 - 1.1.2009
+<sup>4</sup> Die Liste gemäss § 12 Abs. 5 FLAMAG[^3] kann beim KIGA Baselland eingesehen werden.
 
-815.11
+###### § 4 Gebühren
 
-2
-B.
+<sup>1</sup> Für Handlungen des KIGA Baselland im Zusammenhang mit einer Kontrolle werden unabhängig von einem allfälligen Strafverfahren Gebühren beim kontrollierten Betrieb erhoben, sofern bei ihm ein Verstoss gegen die bundesrechtlichen Entsendebestimmungen festgestellt wird. Die Gebühr beträgt:
 
-Tripartite Kommission Flankierende Massnahmen (TPK)
+- a. für jede geleistete Arbeitsstunde von Inspektorinnen und Inspektoren CHF 150.–; für angebrochene Stunden wird bis 30 Minuten die Hälfte davon berechnet, darüber die volle Gebühr;
+- b. für jede geleistete Arbeitsstunde im Zusammenhang mit administrativen Arbeiten CHF 100.–; für angebrochene Stunden wird bis 30 Minuten die Hälfte davon berechnet, darüber die volle Gebühr;
+- c. für die Verwendung kantonseigener oder privater Personenwagen eine Grundgebühr von CHF 60.– zuzüglich CHF 1.– pro gefahrenen Kilometer;
+- d. für die Herstellung von Fotokopien CHF 1.– pro Seite;
+- e. für weitere Auslagen wie insbesondere Reiseentschädigungen, Dolmetscher- und Sachverständigenhonorare oder Post-, Fax- und Telefontaxen gemäss Aufwand.
 
-815.11
+<sup>2</sup> Als Handlung im Zusammenhang mit einer Kontrolle gilt jede Verrichtung, die geeignet ist, einen Verstoss gegen die bundesrechtlichen Entsendebestimmungen festzustellen oder zu belegen, sowie die Behandlung des Verstosses an den Sitzungen der TPK FlaM.
 
-3
+<sup>3</sup> Die Gebühr kann je nach der Schwere des Verstosses der verantwortlichen Person reduziert werden.
 
-§7
-Aufgaben
-Die TPK erfüllt die ihr vom Bundesrecht zugewiesenen Aufgaben.
-2
-...1
-3
-Der Regierungsrat kann der TPK weitere Aufgaben zuweisen, sofern diese in
-einem sachlichen Zusammenhang mit den vom Bundesrecht zugewiesenen
-Aufgaben stehen.
-1
+<sup>4</sup> Das KIGA Baselland stellt der zuständigen paritätischen Kommission oder den von ihr eingesetzten Kontrollorganen mit Rechtskraft der Verfügung eine Kopie seiner Verfügung zu.
 
-§3
-Mitglieder
-1
-Die TPK des Kantons Basel-Landschaft umfasst insgesamt 12 Mitglieder und
-besteht aus:
-a. je vier Vertreterinnen oder Vertretern der Arbeitgebenden- und Arbeitnehmendenorganisationen;
-b. drei Vertreterinnen oder Vertretern des Kantons;
-c. einer Vertreterin oder einem Vertreter der Gemeinden.
-2
+###### § 5 Abgeltung von weiteren Leistungen
 
-Unter den drei Vertreterinnen oder Vertretern des Kantons ist die Vorsteherin
-oder der Vorsteher des KIGA.
-3
-Die Vorsteherin oder der Vorsteher des KIGA präsidiert die TPK.
-§4
-Amtsperiode
-Die Amtsperiode der TPK dauert vier Jahre und beginnt jeweils am 1. April.
+<sup>1</sup> Bei den weiteren Aufgaben zum Schutz der Arbeits- und Lohnbedingungen handelt es sich um Sonderleistungen für den Kanton Basel-Landschaft insbesondere im Präventionsbereich wie beispielsweise zusätzliche Beratungsangebote, Präsenz an Gewerbeveranstaltungen, Aufklärungskampagnen oder besondere Analysen betreffend den Arbeitsmarkt.
 
-§8
-Übertragung von Aufgaben
-Die TPK kann ihre Kompetenzen zur Durchführung von Lohnkontrollen, statistischen Erhebungen und anderen Abklärungen an einen aus ihren Mitgliedern zu
-bildenden Ausschuss, an das KIGA oder an Dritte übertragen.
-§9
-Beizug von externen Sachverständigen
-Die TPK kann für die Erfüllung ihrer Aufgaben externe Sachverständige beiziehen und diesen Aufträge erteilen.
-§ 10
-Aktuariat
-Der TPK wird ein Aktuariat beigegeben, das vom KIGA geführt wird. Es besteht
-aus einer Aktuarin oder einem Aktuar und einer stellvertretenden Aktuarin oder
-einem stellvertretenden Aktuar sowie bei Bedarf aus weiteren Personen.
+<sup>2</sup> Diese Sonderleistungen fallen nicht unter den regulären Vollzug eines Gesamtarbeitsvertrags.
 
-§5
-Besetzung
-1
-Nach Anhörung der für den Kanton repräsentativen Arbeitgebenden- und
-Arbeitnehmendenorganisationen sowie des Verbandes Basellandschaftlicher
-Gemeinden entscheidet der Regierungsrat, welche Organisationen in der TPK
-einsitzberechtigt sind.
-2
-Innert einer vom Regierungsrat festzusetzenden Frist können die einsitzberechtigten Organisationen und der Verband Basellandschaftlicher Gemeinden
-einen oder mehrere Wahlvorschläge für ihre Vertretung einreichen.
-3
-Nach Ablauf der Frist für die Einreichung von Wahlvorschlägen wählt der
-Regierungsrat die Mitglieder für eine Amtsperiode oder - im Falle einer Ersatzwahl - für den Rest einer Amtsperiode. Die Wiederwahl ist unbeschränkt möglich.
-4
-Auf Antrag oder von Amtes wegen und nach Anhörung der für den Kanton
-repräsentativen Arbeitgebenden- und Arbeitnehmendenorganisationen sowie des
-Verbandes Basellandschaftlicher Gemeinden kann der Regierungsrat die einsitzberechtigten Organisationen für die nächste Amtsperiode neu bestimmen.
-Entsprechende Anträge müssen spätestens ein Jahr vor Beginn der nächsten
-Amtsperiode beim Regierungsrat eingereicht werden.
+###### § 6 Aufsicht
 
-§ 11
-Sitzungen
-Das Präsidium legt die Sitzungstermine einvernehmlich fest und bestimmt die
-Traktanden. Pro Jahr findet mindestens eine Sitzung statt.
-2
-Die Mitglieder sind verpflichtet, an den Sitzungen persönlich teilzunehmen.
-3
-Die Aktuarin oder der Aktuar nimmt mit beratender Stimme an den Sitzungen
-teil.
+<sup>1</sup> Der Regierungsrat überträgt die Aufsicht über die Ordnungsmässigkeit der Kontrollen und über die Einhaltung der Leistungsvereinbarung dem KIGA Baselland.
 
-§6
-Konstituierung
-1
-Die TPK konstituiert sich selbst.
-2
-Sie erlässt ein Reglement, das insbesondere die Einzelheiten ihrer Organisation
-sowie die Kompetenzen ihrer Mitglieder regelt.
-3
-Das Reglement bedarf der Genehmigung der Volkswirtschafts- und Sanitätsdirektion.
+<sup>2</sup> Der Regierungsrat kann die finanzielle Aufsicht einem hierfür spezialisierten Dritten übertragen.
 
-§ 13
-Vergütung
-Die Vertreterinnen und Vertreter der Arbeitgebenden- und Arbeitnehmendenorganisationen werden vom Kanton vergütet.
+###### § 7 Scheindomizile
 
-1
+<sup>1</sup> Ein Scheindomizil im Sinne von § 4 Abs. 1 Bst. b des Gesetzes[^4] liegt insbesondere vor, wenn:
 
-§ 12
-Beschlüsse
-Die TPK ist beschlussfähig, wenn mindestens je zwei Vertreterinnen oder
-Vertreter der Arbeitgebenden- und Arbeitnehmendenorganisationen sowie zwei
-Vertreterinnen oder Vertreter von Kanton oder Gemeinden anwesend sind.
-2
-Bei Abstimmungen entscheidet das einfache Mehr der Stimmenden. Bei Stimmengleichheit entscheidet das Präsidium.
-1
+- a. der dauerhafte Charakter einer Niederlassung in der Schweiz fehlt;
+- b. keine aktive und reelle Geschäftstätigkeit ausgeübt wird;
+- c. die Geschäftstätigkeit in der Schweiz und die dafür genutzte Infrastruktur nicht dem Zweck gemäss Handelsregistereintrag entspricht;
+- d. bei der Schweizer Niederlassung kein Weisungsrecht über die ausländischen Arbeitnehmenden besteht.
 
-1
+<sup>2</sup> Eine aktive und reelle Geschäftstätigkeit gemäss Abs. 1 Bst. b liegt insbesondere nicht vor, wenn vor Ort mehrere der folgenden Kriterien erfüllt sind:
 
-Aufgehoben am 2. Dezember 2008 (GS 36.845), mit Wirkung ab 1. Januar 2009.
+- a. Es sind keine eigenen Räumlichkeiten vorhanden (nur Briefkastensitz).
+- b. Es mangelt an der Erreichbarkeit, dem Kundenservice sowie der Geschäftsführung.
+- c. Eigenes Werkzeug, eigene Maschinen sowie Firmenfahrzeuge, welche in der Schweiz eingelöst sind, fehlen.
+- d. Auf Verträge wird kein Schweizer Recht angewendet.
+- e. Getrennte Zeiterfassungs- und Lohnabrechnungen oder Meldung und Abrechnung der Quellensteuer und Sozialversicherungen in der Schweiz bei Doppelanstellung fehlen.
 
-82 - 1.1.2009
+<sup>3</sup> Die TPK FlaM macht periodisch eine Bestandesaufnahme zur Evaluierung von ausländischen Betrieben, welche zur Umgehung von entsenderechtlichen Bestimmungen in der Schweiz ein Scheindomizil eröffnet haben.
 
-815.11
+<sup>4</sup> Die TPK FlaM kann für diese Aufgabe, insbesondere im Bauhaupt- und Baunebengewerbe, einen geeigneten Dritten beiziehen und dabei eine sozialpartnerschaftliche Organisation berücksichtigen. Die Aufgabenübertragung erfolgt in Form einer Leistungsvereinbarung.
 
-4
+<sup>5</sup> Die TPK FlaM, die paritätische Kommission oder das von ihr beauftragte Kontrollorgan kann bei Verdacht auf Scheindomizilnahme eine koordinierte Überprüfung des Betriebs verlangen. Sämtliche involvierten Institutionen melden dem Kontrollorgan innert 1 Monat sämtliche zum Betrieb bekannten Daten.
 
-§ 14
-Gebühren und Auslagen1
-Für Handlungen der TPK oder des KIGA im Zusammenhang mit einer Betriebskontrolle werden unabhängig von einem allfälligen Strafverfahren folgende
-Gebühren und Auslagen beim kontrollierten Betrieb erhoben, sofern bei ihm ein
-Verstoss gegen die bundesrechtlichen Entsendebestimmungen festgestellt wird:2
-a. Für jede geleistete Arbeitsstunde wird eine Gebühr von 150 Fr. berechnet.3
-Für angebrochene Stunden wird bis 30 Minuten die Hälfte davon berechnet,
-darüber hinaus die volle Gebühr.
-b. Für die Verwendung kantonseigener oder privater Personenwagen wird eine
-Grundgebühr von 60 Fr. sowie eine Gebühr von 1 Fr. pro gefahrenem km
-berechnet.
-c. Für die Herstellung von Fotokopien wird eine Gebühr von 1 Fr. pro Seite
-berechnet.
-d. Weitere Auslagen, wie insbesondere Reiseentschädigungen, Dolmetscherund Sachverständigenhonorare oder Post-, Fax- und Telefontaxen, werden
-gemäss Aufwand belastet.
+GS 2021.030
 
-1
+# Änderungstabelle - Nach Beschlussdatum
 
-815.11
+| Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| 16.03.2021 | 01.07.2021 | Erlass | Erstfassung | GS 2021.030 |
 
-5
+# Änderungstabelle - Nach Paragraf
 
-§ 17
-Änderung bisherigen Rechts
-Die Verordnung vom 13. August 1991 1 über die Vergütung für besondere
-Kommissionstätigkeit wird wie folgt geändert: ...2
-2
-Die Verordnung vom 18. Dezember 20013 über die Schaffung einer Koordinationsstelle zur Bekämpfung der Schwarzarbeit wird wie folgt geändert :...4
-1
+| Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| Erlass | 16.03.2021 | 01.07.2021 | Erstfassung | GS 2021.030 |
 
-§ 18
-Inkrafttreten
-Diese Verordnung tritt rückwirkend auf den 1. Februar 2004 in Kraft.
-
-2
-
-Als Handlung im Zusammenhang mit einer Betriebskontrolle gilt jede Verrichtung, die geeignet ist, einen Verstoss gegen die bundesrechtlichen Entsendebestimmungen festzustellen oder zu belegen, sowie die Behandlung des Verstosses an den Sitzungen der TPK.
-3
-Das KIGA erhebt eine Gebühr von 200 bis 2'000 Fr. für seine Tätigkeit als
-besonderes Kontrollorgan gemäss Artikel 6 des Bundesgesetzes vom 28. September 1956 4 über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen.
-4
-Das KIGA erhebt eine Gebühr von 200 bis 2'000 Fr. für die Auferlegung eines
-Dienstleistungsverbots gemäss Artikel 9 Absatz 2 Buchstabe b EntsG.
-§ 15
-Administrative Zuordnung
-Die TPK ist administrativ der Volkswirtschafts- und Sanitätsdirektion zugeordnet.
-
-C.
-
-Schlussbestimmungen
-
-§ 16
-Übergangsbestimmung
-Die Mitglieder der TPK werden erstmals auf den 1. April 2004 für die bis zum 31.
-März 2006 laufende erste Amtsperiode gewählt.
-
-1
-2
-3
-4
-
-Fassung vom 2. Dezember 2008 (GS 36.845), in Kraft seit 1. Januar 2009.
-Fassung vom 2. Dezember 2008 (GS 36.845), in Kraft seit 1. Januar 2009.
-Fassung vom 2. Dezember 2008 (GS 36.845), in Kraft seit 1. Januar 2009.
-SR 221.215.311
-
-1
-2
-3
-4
-
-GS 30.617, SGS 158.13
-GS 35.46
-GS 34.390, SGS 814.11
-GS 35.46
-
-82 - 1.1.2009
+[^1]: SGS 100
+[^2]: SGS 815
+[^3]: SGS 815
+[^4]: SGS 815
