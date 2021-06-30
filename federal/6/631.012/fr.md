@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordonnance du DFF du 4 avril 2007 sur les marchandises bénéficiant d'allégements douaniers selon leur emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OADou"
 lang: "fr"
-version: "2021-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20210601/fr/xml/fedlex-data-admin-ch-eli-cc-2007-252-20210601-fr-xml-1.xml"
+version: "2021-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20210701/fr/xml/fedlex-data-admin-ch-eli-cc-2007-252-20210701-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFF<br>sur les marchandises bénéficiant d’allégements douanie
 
 (Ordonnance sur les allégements douaniers, OADou)
 
-du 4 avril 2007 (Etat le 1<sup>er</sup> juin 2021)
+du 4 avril 2007 (Etat le 1<sup>er</sup> juillet 2021)
 
 Le Département fédéral des finances (DFF),
 
@@ -364,7 +364,7 @@ Annexe 1
 | 1001. 19 29 | Froment (blé) dur Remarque: L’allégement douanier est octroyé si, en moyenne, au cours d’un trimestre civil, au moins 64 % de produits de la mouture sont extraits du blé dur et utilisés conformément à l’engagement d’emploi. | pour la fabrication de boulgour | 6.37 |
 | 1001. 19 29 | Froment (blé) dur Remarque: L’allégement douanier est octroyé si, en moyenne, au cours d’un trimestre civil, au moins 64 % de produits de la mouture sont extraits du blé dur et utilisés conformément à l’engagement d’emploi. | pour la fabrication de blé dur précuit | 5.28 |
 | 1001. 19 39 | Froment (blé) dur Remarque: L’allégement douanier est octroyé si, en moyenne, au cours d’un trimestre civil, au moins 64 % de produits de la mouture sont extraits du blé dur et utilisés conformément à l’engagement d’emploi. | pour la fabrication d’enzymes pour les fourrages | exempt |
-| 1001. 99 29 | Froment (blé) tendre Remarque: Le régime de faveur est accordé si 55 % de farine est extraite du froment et transformée en amidon. | pour la fabrication d’amidon | ––.10 |
+| 1001. 99 29 | Froment (blé) tendre Remarque: Le régime de faveur est accordé si 55 % de farine est extraite <br>du froment et transformée en amidon. | pour la fabrication <br>d’amidon | ––.10 |
 | 1001. 99 29 | Froment (blé) tendre | pour la fabrication de succédanés de café | 2.— |
 | 1001. 99 29 | Froment (blé) tendre | pour la fabrication de farine de gonflement | 2.— |
 | 1001. 99 29 | Froment (blé) tendre | pour la fabrication, par extrusion, de succédanés de chapelure soufflés ou de liant/farce du numéro du tarif 1904.1090 | 2.— |
@@ -379,10 +379,10 @@ Annexe 1
 | 1008. 10 29 | Sarrasin | pour la fabrication de denrées alimentaires avec résidus pour l’affouragement | 2.–– |
 | 1008. 29 29 | Millet | pour la fabrication de denrées alimentaires avec résidus pour l’affouragement | exempt |
 | 1008. 30 20 | Alpiste | pour la fabrication de denrées alimentaires avec résidus pour l’affouragement | 2.–– |
-| 1008. 40 29 | Fonio (*Digitaria spp.*) | pour la fabrication de<br>denrées alimentaires avec résidus pour <br>l’affouragement | 2.50 |
-| 1008. 50 29 | Quinoa (*Chenopodium quinoa*) | pour la fabrication de<br>denrées alimentaires avec résidus pour <br>l’affouragement | 2.50 |
+| 1008. 40 29 | Fonio (*Digitaria spp.*) | pour la fabrication de<br>denrées alimentaires avec résidus pour <br>l’affouragement | 3.–– |
+| 1008. 50 29 | Quinoa (*Chenopodium quinoa*) | pour la fabrication de<br>denrées alimentaires avec résidus pour <br>l’affouragement | 3.–– |
 | 1008. 60 39 | Triticale | pour la fabrication de<br>denrées alimentaires avec résidus pour <br>l’affouragement | 4.50 |
-| 1008. 90 27 | Autres céréales | pour la fabrication de<br>denrées alimentaires avec résidus pour <br>l’affouragement | [tab]2.50 |
+| 1008. 90 27 | Autres céréales | pour la fabrication de<br>denrées alimentaires avec résidus pour <br>l’affouragement | 3.–– |
 | 1102. 20 10 | Farine de maïs | pour l’alimentation humaine sans résidus pour l’affouragement | 20.— |
 | 1102. 90 51 | Farine de riz | pour l’alimentation humaine sans résidus pour l’affouragement | 20.— |
 | 1102. 90 61 | Farines d’autres céréales | pour l’alimentation humaine sans résidus pour l’affouragement | 20.— |
