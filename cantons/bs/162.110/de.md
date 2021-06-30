@@ -3,27 +3,25 @@ jurisdiction: "BS"
 number: "162.110"
 title: "Verordnung zum Personalgesetz"
 lang: "de"
-version: "2021-04-01"
-source: "https://www.lexfind.ch/tolv/202081/de"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/250265/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3437"
 format: "pdf"
 ---
 
+Verordnung zum Personalgesetz
+
 162.110
 
-Verordnung zum Personalgesetz
-
-Verordnung zum Personalgesetz
-
-1)
-
-Vom 27. Juni 2000 (Stand 1. April 2021)
+Verordnung zum Personalgesetz *
+(VPG)
+Vom 27. Juni 2000 (Stand 1. Juli 2021)
 Der Regierungsrat des Kantons Basel Stadt,
-gestützt auf § 3 des Personalgesetzes vom 17. November 1999 2),
+gestützt auf § 3 des Personalgesetzes vom 17. November 1999 1),
 erlässt folgende Verordnung:
 
 A. Allgemeine Bestimmungen
-§ 1 3)
+§ 1*
 1
 
 Gegenstand und Geltungsbereich
@@ -33,12 +31,14 @@ a)
 Anstellung
 b)
 Nebenämter
+bis
+b )*
+Rechte und Pflichten aus dem Arbeitsverhältnis
 c)
 Massnahmen
 d)
 Bewährungsfrist
-bis 4)
-d )
+dbis) *
 Kündigung
 e)
 Abfindung
@@ -54,11 +54,10 @@ B. Die Anstellung
 
 Anstellungsbehörden
 
-Der Regierungsrat ist Anstellungsbehörde für alle einer Departementsvorsteherin oder einem Depar tementsvorsteher direkt unterstellten Funktionen sowie der Vizestaatsschreiberin oder des Vizestaatsschreibers. 5)
-a) 6)
+Der Regierungsrat ist Anstellungsbehörde für alle einer Departementsvorsteherin oder einem Departementsvorsteher direkt unterstellten Funktionen sowie der Vizestaatsschreiberin oder des Vizestaatsschreibers. *
+a) *
 …
-7)
-b)
+b) *
 …
 1
 
@@ -66,13 +65,6 @@ b)
 1
 
 1)
-2)
-3)
-4)
-5)
-6)
-7)
-8)
 
 Schweizer Bürgerrecht
 
@@ -82,28 +74,21 @@ Sachbearbeiterinnen / Sachbearbeiter des Bürgerrechtsdienstes
 b)
 Funktionen des Militärs Basel-Stadt, welche Disziplinargewalt gegenüber Angehörigen
 der Armee auszuüben haben
-8)
-c)
+c) *
 Funktionen des Bevölkerungsschutzes Basel-Stadt, welche die Überweisungen mit Antrag an die Staatsanwaltschaft vornehmen und/oder im Instruktionsbereich tätig sind
-Titel in der Fassung des RRB vom 11. 12. 2007 (wirksam seit 16. 12. 2007).
-SG 162.100.
-§ 1 in der Fassung des RRB vom 11. 12. 2007 (wirksam seit 16. 12. 2007).
-Eingefügt am 30. März 2021, in Kraft seit 1. April 2021 (KB 03.04.2021)
-Fassung vom 30. März 2021, in Kraft seit 1. April 2021 (KB 03.04.2021)
-Aufgehoben am 30. März 2021, in Kraft seit 1. April 2021 (KB 03.04.2021)
-Aufgehoben am 30. März 2021, in Kraft seit 1. April 2021 (KB 03.04.2021)
-Fassung vom 28. Juni 2016, wirksam seit 1. Juli 2016 (KB 02.07.2016)
+d) *
+...
+
+SG 162.100
 
 1
 
 Verordnung zum Personalgesetz
 
-d) 9)
-§ 4a 10)
+§ 4a *
 
 162.110
 
-...
 Probezeit bei verwaltungsinternem Stellenwechsel
 
 Bei einem Stellenwechsel innerhalb der kantonalen Verwaltung kann im Anstellungsvertrag eine Probezeit vereinbart werden:
@@ -120,7 +105,7 @@ angestellt werden.
 
 Für die Probezeit nach Abs. 1 lit. a gelten die Kündigungsfristen gemäss § 28 des Personalgesetzes.
 
-§ 4b 11)
+§ 4b *
 
 Probezeit nach Eingliederungsmassnahmen
 
@@ -168,24 +153,32 @@ oder eine strafbare Handlung im Sinne von § 30 Abs. 2 lit. e des Personalgesetz
 
 Ansprüche bei Ausscheiden aus dem Nebenamt
 
-Mit dem Ausscheiden aus dem Nebenamt erlischt der Anspruch auf Leistungen des Kantons. Insbe sondere besteht kein Anspruch auf eine Abfindung.
+Mit dem Ausscheiden aus dem Nebenamt erlischt der Anspruch auf Leistungen des Kantons. Insbesondere besteht kein Anspruch auf eine Abfindung.
 1
 
-9)
-10)
-11)
+Cbis Rechte und Pflichten aus dem Arbeitsverhältnis *
+§ 8a *
 
-§ 4 lit. d) aufgehoben durch RRB vom 11. 12. 2007 (wirksam seit 16. 12. 2007).
-Eingefügt am 30. März 2021, in Kraft seit 1. April 2021 (KB 03.04.2021)
-Eingefügt am 30. März 2021, in Kraft seit 1. April 2021 (KB 03.04.2021)
+Reduktion des Beschäftigungsgrads nach Geburt oder Adoption eines Kindes
+
+Mitarbeitende haben ab der Geburt oder Adoption eines Kindes auf Gesuch hin Anspruch auf eine
+Reduktion des Beschäftigungsgrads in ihrer Funktion um höchstens 20 Prozent. Der Beschäftigungsgrad darf dabei nicht unter 60 Prozent fallen. Eine allfällige Reduktion gemäss § 5 der Verordnung
+über den Schwangerschafts- und Mutterschaftsurlaub wird angerechnet. In gegenseitigem Einvernehmen kann eine weitergehende Reduktion vereinbart werden.
+1
 
 2
 
 Verordnung zum Personalgesetz
 
-§ 8b 12)
-
 162.110
+
+Der Anspruch auf Reduktion des Beschäftigungsgrads ist innerhalb von neun Monaten nach der Geburt oder der Adoption eines Kindes geltend zu machen.
+3
+Die Umsetzung erfolgt spätestens drei Monate nach Gesuchseingang per Anfang des darauffolgenden
+Monats.
+2
+
+§ 8b *
 
 Arbeitskleidung
 
@@ -209,7 +202,7 @@ Die Dienststellen können für ihre Bereiche ergänzende Regelungen erlassen. Di
 Genehmigung durch die Departementsvorsteherin oder den Departementsvorsteher.
 3
 
-§ 8c 13)
+§ 8c *
 
 Kostenvorschuss für Anwaltskosten
 
@@ -231,40 +224,31 @@ wenn und soweit dieser und allfällige Leistungen Dritter zusammen die entstande
 
 D. Massnahmen
 I. Allgemeine Vorschriften
-§ 9 14)
+§ 9*
 
 Geltungsbereich
 
 Diese Bestimmungen regeln die Anordnung von Massnahmen gemäss § 24 Abs. 2 des Personalgesetzes, vorsorgliche Massnahmen nach § 25 Abs. 1 des Personalgesetzes sowie Kündigungen und fristlose Auflösungen von Arbeitsverhältnissen, welche besonderen qualifizierten Formvorschriften unterliegen.
 1
 
+3
+
+Verordnung zum Personalgesetz
+
 § 10
+
+162.110
 
 Rechtliches Gehör
 
 Bevor Massnahmen angeordnet werden, ist der betroffenen Mitarbeiterin bzw. dem betroffenen Mitarbeiter Gelegenheit zur Stellungnahme zu geben.
 2
 Die Mitarbeiterin bzw. der Mitarbeiter hat das Recht, Einblick in die Verfahrensakten zu nehmen.
-1
-
-12)
-13)
-14)
-
-Eingefügt am 30. März 2021, in Kraft seit 1. April 2021 (KB 03.04.2021)
-Eingefügt am 30. März 2021, in Kraft seit 1. April 2021 (KB 03.04.2021)
-§ 9 in der Fassung des RRB vom 11. 12. 2007 (wirksam seit 16. 12. 2007).
-
 3
-
-Verordnung zum Personalgesetz
-
-162.110
-
 Die Mitarbeiterin bzw. der Mitarbeiter kann eine Vertrauensperson beiziehen.
-Bei unaufschiebbaren vorsorglichen Massnahmen sind die vorstehenden Rechte spätestens nach An ordnung der vorsorglichen Massnahme zu gewähren.
-3
 4
+Bei unaufschiebbaren vorsorglichen Massnahmen sind die vorstehenden Rechte spätestens nach Anordnung der vorsorglichen Massnahme zu gewähren.
+1
 
 § 11
 
@@ -280,12 +264,10 @@ II. Massnahmen gemäss § 24 des Personalgesetzes
 
 Frist bei Kürzung des Lohnanspruches
 
-Führt eine Änderung des Aufgabengebietes zu einer Kürzung des Lohnanspruches, ist für die
-Wirksamkeit der Lohnkürzung die Kündigungsfrist einzuhalten. Bei befristeten Arbeitsverhältnissen
-ist eine dreimonatige Frist einzuhalten.
+Führt eine Änderung des Aufgabengebietes zu einer Kürzung des Lohnanspruches, ist für die Wirksamkeit der Lohnkürzung die Kündigungsfrist einzuhalten. Bei befristeten Arbeitsverhältnissen ist eine dreimonatige Frist einzuhalten.
 1
 
-15)
+2)
 
 III. Vorsorgliche Massnahmen gemäss § 25 des Personalgesetzes
 § 13
@@ -311,11 +293,11 @@ wenn unmittelbar Gefahr für Leib, Leben oder für Sachgüter besteht.
 4
 Bei unaufschiebbaren vorsorglichen Massnahmen ist nicht die vorsorgliche Massnahme der vorgesetzten Person, sondern erst der Genehmigungsbeschluss der Anstellungsbehörde anfechtbar.
 5
-Ein Rekurs gegen eine vorsorgliche Massnahme hat keine aufschiebende Wirkung. 16)
+Ein Rekurs gegen eine vorsorgliche Massnahme hat keine aufschiebende Wirkung. *
 2
 
-IV. Versetzung nach § 12 Abs. 3 des Personalgesetzes 17)
-§ 13a 18)
+IV. Versetzung nach § 12 Abs. 3 des Personalgesetzes *
+§ 13a *
 
 Betriebliches Erfordernis
 
@@ -327,26 +309,22 @@ wegen eines vollständigen oder teilweisen Entfalls der gemäss Stellenbeschreib
 c)
 wegen einer Veränderung des Anforderungsprofils der Stelle durch neue Vorschriften
 oder neue Aufgaben;
-d)
-wegen eines gestörten Betriebsklimas, welches die Sicherstellung des geordneten
-Vollzugs der Aufgaben beeinträchtigt.
 1
 
-15)
-16)
-17)
-18)
+2)
 
 § 12 redaktionell berichtigt.
-§ 13 Abs. 5 beigefügt durch RRB vom 11. 12. 2007 (wirksam seit 16. 12. 2007).
-Eingefügt am 30. März 2021, in Kraft seit 1. April 2021 (KB 03.04.2021)
-Eingefügt am 30. März 2021, in Kraft seit 1. April 2021 (KB 03.04.2021)
 
 4
 
 Verordnung zum Personalgesetz
 
+d)
+
 162.110
+
+wegen eines gestörten Betriebsklimas, welches die Sicherstellung des geordneten
+Vollzugs der Aufgaben beeinträchtigt.
 
 E. Bewährungsfrist
 § 14
@@ -368,8 +346,8 @@ nachfolgenden Rekursverfahrens gegen eine Kündigung oder eine rekursfähige Mas
 von § 24 Abs. 2 oder § 25 des Personalgesetzes geltend gemacht werden.
 1
 
-Ebis. Kündigung 19)
-§ 15a 20)
+Ebis. Kündigung *
+§ 15a *
 
 Keine aufschiebende Wirkung
 
@@ -379,7 +357,7 @@ keine aufschiebende Wirkung zu.
 1
 
 F. Abfindung
-§ 16 21)
+§ 16 *
 Die Abfindung wird von der Anstellungsbehörde nach Massgabe der vom Regierungsrat mit Beschluss vom 13. Januar 2004 festgelegten Richttabelle und nach den Umständen des Einzelfalles fest gelegt.
 2
 Insgesamt darf höchstens der doppelte Betrag des gemäss Richttabelle ermittelten Werts als Abfin dung festgelegt werden.
@@ -414,21 +392,13 @@ bzw. dem Präsidenten sowie je einer Vertretung der Arbeitgeber- und der Arbeitn
 müssen jeweils beide Geschlechter vertreten sein.
 1
 
-19)
-20)
-21)
-
-Eingefügt am 30. März 2021, in Kraft seit 1. April 2021 (KB 03.04.2021)
-Eingefügt am 30. März 2021, in Kraft seit 1. April 2021 (KB 03.04.2021)
-§ 16 in der Fassung des RRB vom 24. 11. 2009 (wirksam seit 29. 11. 2009).
-
 5
 
 Verordnung zum Personalgesetz
 
 162.110
 
-Die Personalrekurskommission hört die Parteien an. Über jede Verhandlung wird ein Protokoll geführt. 22)
+Die Personalrekurskommission hört die Parteien an. Über jede Verhandlung wird ein Protokoll geführt. *
 2
 
 § 20
@@ -444,7 +414,7 @@ Entzug oder Wiederherstellung der aufschiebenden Wirkung
 
 Die Präsidentin bzw. der Präsident der Personalrekurskommission kann auf Antrag einer Partei die
 aufschiebende Wirkung des Rekurses entziehen bzw. die von der Anstellungsbehörde oder gemäss
-dieser Verordnung entzogene aufschiebende Wirkung wieder herstellen. 23)
+dieser Verordnung entzogene aufschiebende Wirkung wieder herstellen. *
 1
 
 § 22
@@ -500,12 +470,6 @@ Mitarbeiterinnen und Mitarbeiter, die gemäss § 9 des Beamtengesetzes definitiv
 wenn sich das Arbeitsverhältnis in einem wesentlichen Punkt ändert.
 1
 
-22)
-23)
-
-§ 19: Abs. 2 aufgehoben durch RRB vom 11. 12. 2007 (wirksam seit 16. 12. 2007); dadurch wurde der bisherige Abs. 3 zu Abs. 2.
-Fassung vom 30. März 2021, in Kraft seit 1. April 2021 (KB 03.04.2021)
-
 6
 
 Verordnung zum Personalgesetz
@@ -517,10 +481,556 @@ Regelung gewährleistet worden ist und diese günstigere Regelung nicht in Wider
 3
 
 Schlussbestimmung
-Diese Verordnung ist zu publizieren; sie wird am 1. Juli 2000 wirksam. 24)
+Diese Verordnung ist zu publizieren; sie wird am 1. Juli 2000 wirksam. 3)
 
-24)
+3)
 
 Publiziert am 8. 7. 2000.
 
 7
+
+162.110
+
+Verordnung zum Personalgesetz
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+27.06.2000
+
+01.07.2000
+
+Erlass
+
+Erstfassung
+
+KB 08.07.2000
+
+11.12.2007
+
+16.12.2007
+
+§1
+
+totalrevidiert
+
+-
+
+11.12.2007
+
+16.12.2007
+
+§ 4 Abs. 1, lit. d)
+
+aufgehoben
+
+-
+
+11.12.2007
+
+16.12.2007
+
+§9
+
+totalrevidiert
+
+-
+
+11.12.2007
+
+16.12.2007
+
+§ 13 Abs. 5
+
+eingefügt
+
+-
+
+11.12.2007
+
+16.12.2007
+
+§ 19 Abs. 2
+
+geändert
+
+-
+
+24.11.2009
+
+29.11.2009
+
+§ 16
+
+totalrevidiert
+
+-
+
+28.06.2016
+
+01.07.2016
+
+§ 4 Abs. 1, lit. c)
+
+geändert
+
+KB 02.07.2016
+
+24.11.2020
+
+01.07.2021
+
+Erlasstitel
+
+geändert
+
+KB 28.11.2020
+
+24.11.2020
+
+01.07.2021
+
+§ 1 Abs. 1, lit. bbis)
+
+eingefügt
+
+KB 28.11.2020
+
+24.11.2020
+
+01.07.2021
+
+Titel C
+
+eingefügt
+
+KB 28.11.2020
+
+24.11.2020
+
+01.07.2021
+
+§ 8a
+
+eingefügt
+
+KB 28.11.2020
+
+30.03.2021
+
+01.04.2021
+
+§ 1 Abs. 1, lit. d )
+
+eingefügt
+
+KB 03.04.2021
+
+30.03.2021
+
+01.04.2021
+
+§ 3 Abs. 1
+
+geändert
+
+KB 03.04.2021
+
+30.03.2021
+
+01.04.2021
+
+§ 3 Abs. 1, lit. a)
+
+aufgehoben
+
+KB 03.04.2021
+
+30.03.2021
+
+01.04.2021
+
+§ 3 Abs. 1, lit. b)
+
+aufgehoben
+
+KB 03.04.2021
+
+30.03.2021
+
+01.04.2021
+
+§ 4a
+
+eingefügt
+
+KB 03.04.2021
+
+30.03.2021
+
+01.04.2021
+
+§ 4b
+
+eingefügt
+
+KB 03.04.2021
+
+30.03.2021
+
+01.04.2021
+
+§ 8b
+
+eingefügt
+
+KB 03.04.2021
+
+30.03.2021
+
+01.04.2021
+
+§ 8c
+
+eingefügt
+
+KB 03.04.2021
+
+30.03.2021
+
+01.04.2021
+
+Titel IV.
+
+eingefügt
+
+KB 03.04.2021
+
+30.03.2021
+
+01.04.2021
+
+§ 13a
+
+eingefügt
+
+KB 03.04.2021
+
+30.03.2021
+
+01.04.2021
+
+Titel E .
+
+eingefügt
+
+KB 03.04.2021
+
+30.03.2021
+
+01.04.2021
+
+§ 15a
+
+eingefügt
+
+KB 03.04.2021
+
+30.03.2021
+
+01.04.2021
+
+§ 21 Abs. 1
+
+geändert
+
+KB 03.04.2021
+
+bis
+
+bis
+
+bis
+
+8
+
+162.110
+
+Verordnung zum Personalgesetz
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+27.06.2000
+
+01.07.2000
+
+Erstfassung
+
+KB 08.07.2000
+
+Erlasstitel
+
+24.11.2020
+
+01.07.2021
+
+geändert
+
+KB 28.11.2020
+
+§1
+
+11.12.2007
+
+16.12.2007
+
+totalrevidiert
+
+-
+
+§ 1 Abs. 1, lit. bbis)
+
+24.11.2020
+
+01.07.2021
+
+eingefügt
+
+KB 28.11.2020
+
+§ 1 Abs. 1, lit. d )
+
+30.03.2021
+
+01.04.2021
+
+eingefügt
+
+KB 03.04.2021
+
+§ 3 Abs. 1
+
+30.03.2021
+
+01.04.2021
+
+geändert
+
+KB 03.04.2021
+
+§ 3 Abs. 1, lit. a)
+
+30.03.2021
+
+01.04.2021
+
+aufgehoben
+
+KB 03.04.2021
+
+§ 3 Abs. 1, lit. b)
+
+30.03.2021
+
+01.04.2021
+
+aufgehoben
+
+KB 03.04.2021
+
+§ 4 Abs. 1, lit. c)
+
+28.06.2016
+
+01.07.2016
+
+geändert
+
+KB 02.07.2016
+
+§ 4 Abs. 1, lit. d)
+
+11.12.2007
+
+16.12.2007
+
+aufgehoben
+
+-
+
+§ 4a
+
+30.03.2021
+
+01.04.2021
+
+eingefügt
+
+KB 03.04.2021
+
+§ 4b
+
+30.03.2021
+
+01.04.2021
+
+eingefügt
+
+KB 03.04.2021
+
+bis
+
+Titel C
+
+24.11.2020
+
+01.07.2021
+
+eingefügt
+
+KB 28.11.2020
+
+§ 8a
+
+24.11.2020
+
+01.07.2021
+
+eingefügt
+
+KB 28.11.2020
+
+§ 8b
+
+30.03.2021
+
+01.04.2021
+
+eingefügt
+
+KB 03.04.2021
+
+§ 8c
+
+30.03.2021
+
+01.04.2021
+
+eingefügt
+
+KB 03.04.2021
+
+§9
+
+11.12.2007
+
+16.12.2007
+
+totalrevidiert
+
+-
+
+§ 13 Abs. 5
+
+11.12.2007
+
+16.12.2007
+
+eingefügt
+
+-
+
+Titel IV.
+
+30.03.2021
+
+01.04.2021
+
+eingefügt
+
+KB 03.04.2021
+
+§ 13a
+
+30.03.2021
+
+01.04.2021
+
+eingefügt
+
+KB 03.04.2021
+
+Titel E .
+
+30.03.2021
+
+01.04.2021
+
+eingefügt
+
+KB 03.04.2021
+
+§ 15a
+
+30.03.2021
+
+01.04.2021
+
+eingefügt
+
+KB 03.04.2021
+
+§ 16
+
+24.11.2009
+
+29.11.2009
+
+totalrevidiert
+
+-
+
+§ 19 Abs. 2
+
+11.12.2007
+
+16.12.2007
+
+geändert
+
+-
+
+§ 21 Abs. 1
+
+30.03.2021
+
+01.04.2021
+
+geändert
+
+KB 03.04.2021
+
+bis
+
+bis
+
+9
