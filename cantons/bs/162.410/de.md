@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "162.410"
 title: "Verordnung betreffend Ferien und Urlaub der Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192621/de"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/207347/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4337"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Mitarbeiter des Kantons Basel-Stadt
 (Ferien- und Urlaubsverordnung, FUV)
 1)
 
-Vom 6. Juli 2004 (Stand 1. Januar 2021)
+Vom 6. Juli 2004 (Stand 1. Juli 2021)
 Der Regierungsrat des Kantons Basel-Stadt
 beschliesst:
 
@@ -340,9 +340,27 @@ Fassung vom 15. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 19.12.2020)
 
 Ferien- und Urlaubsverordnung
 
-§ 18a 13)
+§ 18bis 13)
 
 162.410
+
+Bezahlter Urlaub für die Betreuung eines wegen Krankheit oder Unfall gesundheitlich
+schwer beeinträchtigten Kindes
+
+Den Mitarbeitenden wird für die Betreuung ihres wegen Krankheit oder Unfall gesundheitlich schwer
+beeinträchtigten minderjährigen Kindes bezahlter Urlaub gewährt, soweit sie für diese Periode Anspruch auf eine Betreuungsentschädigung gemäss Art. 16n-16s des Erwerbsersatzgesetzes haben.
+2
+Der Betreuungsurlaub dauert höchstens 14 Wochen und ist innerhalb einer Rahmenfrist von 18 Monaten zu beziehen. Die Rahmenfrist beginnt mit dem Tag, für den das erste Taggeld bezogen wird.
+3
+Stehen beide Eltern in einem Arbeitsverhältnis, so hat jeder Elternteil Anspruch auf einen Betreu ungsurlaub von sieben Wochen. Die Eltern können eine davon abweichende Aufteilung des Urlaubs
+vereinbaren.
+4
+Der Urlaub kann am Stück oder tageweise bezogen werden.
+5
+Die oder der Vorgesetzte ist über die Modalitäten des Urlaubsbezugs sowie über Änderungen unverzüglich zu informieren.
+1
+
+§ 18a 14)
 
 Adoptionsurlaub
 
@@ -376,18 +394,33 @@ Mitarbeiterin bzw. der betroffene Mitarbeiter über die pensionskassenrechtliche
 4
 Bei unbezahltem Urlaub bis zu 30 Tagen Dauer wird der Pensionskassenbeitrag des Arbeitgebers
 weiterhin von diesem übernommen, wobei die in den letzten 12 Monaten vor Urlaubsbeginn bereits
-bezogenen unbezahlten Urlaubstage angerechnet werden. Der Pensionskassenbeitrag der Arbeitnehmenden ist durch diese zu übernehmen. 14)
+bezogenen unbezahlten Urlaubstage angerechnet werden. Der Pensionskassenbeitrag der Arbeitnehmenden ist durch diese zu übernehmen. 15)
+1
+
+13)
+14)
+15)
+
+Eingefügt am 22. Juni 2021, in Kraft seit 1. Juli 2021 (KB 26.06.2021)
+§ 18a eingefügt durch RRB vom 2. 6. 2009 (wirkam seit 7. 6. 2009).
+Fassung vom 22. Dezember 2015, wirksam seit 1. Januar 2016 (KB 30.12.2015)
+
 5
+
+Ferien- und Urlaubsverordnung
+
+162.410
+
 Dauert der Urlaub länger als 30 Tage, so steht der Mitarbeiterin bzw. dem Mitarbeiter bezüglich der
 Pensionskassenversicherung das Wahlrecht zu, für die Dauer des unbezahlten Urlaubs bzw. im Maximum für 12 Monate entweder die Vollversicherung unter Übernahme sowohl der Beiträge der Arbeitnehmenden als auch des Arbeitgebers für die Dauer des gesamten unbezahlten Urlaubs weiterzuführen
 oder aber nur eine Risikoversicherung für Tod und Invalidität unter Übernahme des Risikobeitrags abzuschliessen. Die Weiterversicherung setzt voraus, dass die Mitarbeiterin oder der Mitarbeiter bei der
-Schweizerischen Unfallversicherungsanstalt (SUVA) für die Dauer des unbezahlten Urlaubs, im Maximum aber für 180 Tage, eine Abredeversicherung abgeschlossen hat. 15)
+Schweizerischen Unfallversicherungsanstalt (SUVA) für die Dauer des unbezahlten Urlaubs, im Maximum aber für 180 Tage, eine Abredeversicherung abgeschlossen hat. 16)
 6
 Unbezahlter Urlaub kann erst bewilligt werden, wenn vorgängig allfällige Ferienrestanzen bezogen
-und Überstundenguthaben kompensiert worden sind. 16)
-1
+und Überstundenguthaben kompensiert worden sind. 17)
+5
 
-§ 20a 17)
+§ 20a 18)
 
 Vorbezug des 13. Monatslohnes während unbezahltem Urlaub
 
@@ -396,25 +429,7 @@ Unbefristet angestellte Mitarbeiterinnen und Mitarbeiter können nach Ablauf der
 Bei einem vorzeitigen Austritt findet eine Verrechnung mit der letzten Lohnzahlung statt.
 1
 
-13)
-14)
-15)
-16)
-17)
-
-§ 18a eingefügt durch RRB vom 2. 6. 2009 (wirkam seit 7. 6. 2009).
-Fassung vom 22. Dezember 2015, wirksam seit 1. Januar 2016 (KB 30.12.2015)
-Fassung vom 22. Dezember 2015, wirksam seit 1. Januar 2016 (KB 30.12.2015)
-§ 20 Abs. 6 beigefügt durch RRB vom 5. 7. 2011 (wirksam seit 10. 7. 2011).
-§ 20a eingefügt durch RRB vom 5. 7. 2011 (wirksam seit 10. 7. 2011).
-
-5
-
-Ferien- und Urlaubsverordnung
-
-§ 20b 18)
-
-162.410
+§ 20b 19)
 
 Unbezahlte Elternzeit
 
@@ -456,8 +471,14 @@ Urlaub der Beamten und Angestellten des Kantons Basel-Stadt vom 15. September 19
 
 Diese Verordnung ist zu publizieren; sie wird auf den 1. Januar 2005 wirksam.
 
+16)
+17)
 18)
+19)
 
+Fassung vom 22. Dezember 2015, wirksam seit 1. Januar 2016 (KB 30.12.2015)
+§ 20 Abs. 6 beigefügt durch RRB vom 5. 7. 2011 (wirksam seit 10. 7. 2011).
+§ 20a eingefügt durch RRB vom 5. 7. 2011 (wirksam seit 10. 7. 2011).
 § 20b eingefügt durch RRB vom 5. 7. 2011 (wirksam seit 10. 7. 2011).
 
 6
