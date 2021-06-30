@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "311.1"
 title: "Gesetz über das kantonale Strafrecht"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/119983/fr"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/207288/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21722"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 sur le droit pénal cantonal (LDPén)
-du 09.04.2009 (état au 01.01.2020)
+du 09.04.2009 (état au 01.07.2021)
 
 Le Grand Conseil du canton de Berne,
 vu l’article 335, alinéa 1 du Code pénal suisse (CPS)1),
@@ -143,15 +143,10 @@ b
 aura dérangé autrui par du tapage nocturne, ou
 se sera conduit de manière inconvenante en public.
 
-Art. 13
-Remise de substances engendrant la dépendance à des jeunes
-1
-Quiconque aura remis des spiritueux ou du tabac à une personne de moins
-de 18 ans alors qu’il n’a pas l’autorité parentale sera puni de l’amende.
-2
+Art. 13 *
 
-Quiconque aura remis des boissons alcoolisées à une personne de moins de
-16 ans alors qu’il n’a pas l’autorité parentale sera puni de l’amende.
+…
+
 Art. 14
 Fausse alarme
 1
@@ -163,17 +158,17 @@ Refus d’indiquer son nom
 Quiconque, sur réquisition justifiée, aura refusé d’indiquer son nom ou son
 adresse de domicile ou son adresse de contact, ou aura fourni de fausses réponses à une autorité ou à un de ses organes qui se légitimait dûment sera
 puni d’une amende de 1000 francs au plus. *
-
-311.1
-
-4
-
 Art. 16
 Endommagement de publications
 1
 Quiconque, par malveillance, aura enlevé, lacéré, altéré ou souillé des avis
 officiels affichés publiquement ou des placards licitement affichés sera puni
 d’une amende de 1000 francs au plus.
+
+311.1
+
+4
+
 Art. 17
 Mise en danger par des animaux
 1
@@ -216,18 +211,15 @@ Abrogation d’un acte législatif
 1
 La loi du 6 octobre 1940 sur l’introduction du Code pénal suisse (LiCPS)
 (RSB 311.1) est abrogée.
-
-5
-
-311.1
-
 Art. 22
 Entrée en vigueur
 1
 Le Conseil-exécutif fixe la date d’entrée en vigueur de la présente loi.
 
+5
 Berne, le 9 avril 2009
 
+311.1
 Au nom du Grand Conseil,
 la présidente: Loosli-Amstutz
 le vice-chancelier: Krähenbühl
@@ -243,10 +235,12 @@ Tableau des modifications par date de décision
 Décision
 09.04.2009
 10.02.2019
+07.03.2021
 
 Entrée en vigueur
 01.01.2011
 01.01.2020
+01.07.2021
 
 Elément
 
@@ -256,12 +250,15 @@ Référence ROB
 
 Texte législatif
 Art. 15 al. 1
+Art. 13
 
 première version
 modifié
+abrogé
 
 10-57
 19-077
+21-044
 
 7
 
@@ -273,13 +270,16 @@ Elément
 Décision
 
 Texte législatif
+Art. 13
 Art. 15 al. 1
 
 09.04.2009
+07.03.2021
 10.02.2019
 
 Entrée en vigueur
 01.01.2011
+01.07.2021
 01.01.2020
 
 Modification
@@ -287,7 +287,9 @@ Modification
 Référence ROB
 
 première version
+abrogé
 modifié
 
 10-57
+21-044
 19-077
