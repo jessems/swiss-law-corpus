@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "916.351"
 title: "Standeskommissionsbeschluss über die Benutzung der Marke «Appenzeller Milch»"
 lang: "de"
-version: "2014-09-16"
-source: "https://ai.clex.ch/api/de/texts_of_law/916.351/versions/1393/show_as_json"
+version: "2021-07-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/916.351/versions/2095/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/870"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Standeskommissionsbeschluss über die Benutzung der Marke «Appenzeller Milch»
 
-vom 08.01.2002 (Stand 16.09.2014)
+vom 08.01.2002 (Stand 01.07.2021)
 
 Die Standeskommission des Kantons Appenzell I.Rh.
 
@@ -64,27 +64,35 @@ beschliesst:
 
 <sup>1</sup> Die Benutzungsberechtigten dürfen während der Vertragsdauer nur mit Bewilligung des Departementes andere Marken mit der Ursprungsbezeichnung «Appenzeller Milch» oder ähnliche Marken verwenden.
 
-###### Art. 9 Herkunft / Rückverfolgbarkeit
+###### Art. 9 Herkunft, Rückverfolgbarkeit und Berichterstattung \*
 
 <sup>1</sup> Die Marke bietet dem Konsumenten Gewähr dafür, dass sie nur für Produkte verwendet wird, deren Milch von in den Kantonen Appenzell I.Rh. und Appenzell A.Rh. gehaltenen Kühen stammt.
 
 <sup>2</sup> Der Benutzungsberechtigte ist dafür verantwortlich, dass die Milch im veredelten Produkt bis zum Produzenten zurückverfolgt werden kann.
 
+<sup>3</sup> Der Benutzungsberechtigte meldet dem Departement bis spätestens Ende Februar die verarbeiteten Milchmengen des vergangenen Kalenderjahres inklusive den bezahlten Produzentenpreisen für folgende Sortimente: \*
+
+- a) Biomilch mit Siloproduktion
+- b) Biomilch silofrei
+- c) Konventionelle Milch mit Siloproduktion
+- d) Konventionelle Milch silofrei
+- e) Alpmilch
+
 ###### Art. 10 Qualität
 
-<sup>1</sup> Die Marke garantiert qualitativ hochwertige Milch, welche bestimmte Werte (Fett, Eiweiss etc.) einhält und in definierten Verfahren bearbeitet wird. \*
+<sup>1</sup> Der Benutzungsberechtigte sorgt dafür, dass nur qualitativ hochwertige Milch verarbeitet wird. \*
 
-<sup>2</sup> Die Milch muss Gehaltswerte an Fett und Eiweiss von mindestens 7,3% aufweisen.
+<sup>2</sup> Die Anforderungen über die tierfreundliche Stallhaltung oder den regelmässigen Auslauf ins Freie sind bei den produzierenden Milchkühen einzuhalten. \*
 
-<sup>3</sup> Die produzierenden Kühe sind art- und tierschutzgerecht zu halten. Die Tiere müssen mindestens 150 Tage pro Jahr geweidet und zusätzlich ausserhalb der Weidezeit jeden zweiten Tag ins Freie gelassen werden.
+<sup>3</sup> … \*
 
-<sup>4</sup> Futtermittel dürfen keine genveränderten Organismen enthalten.
+<sup>4</sup> … \*
 
-<sup>5</sup> Alle Behandlungen der Tiere dürfen nur auf tierärztliche Anordnung getätigt werden und sind im Medikamentenjournal einzutragen.
+<sup>5</sup> … \*
 
-<sup>6</sup> Die einschlägigen Hygienebestimmungen der Verordnung über die Hygiene bei der Milchproduktion (VHyMP) sind einzuhalten. Bei den Keimzahlen gilt ein um 50% und bei den Zellzahlen ein um 15% tieferer Grenzwert als der vom MIBD vorgeschriebene. \*
+<sup>6</sup> … \*
 
-<sup>7</sup> Der Benutzungsberechtigte hat gegenüber dem Departement eine umfassende Auskunftspflicht. Er ist insbesondere verpflichtet, dem Departement jederzeit Zugang zu den Warenvorräten, Produktionsräumen, Büchern etc. zu gewähren. \*
+<sup>7</sup> … \*
 
 ###### Art. 11 \* Sanktionen
 
@@ -127,6 +135,15 @@ cGS -
 | 30.08.2005 | 30.08.2005 | Art. 12 | geändert | - |
 | 30.08.2005 | 30.08.2005 | Art. 14 | aufgehoben | - |
 | 16.09.2014 | 16.09.2014 | Art. 10 Abs. 6 | geändert | - |
+| 22.06.2021 | 01.07.2021 | Art. 9 | Titel geändert | 2021-15 |
+| 22.06.2021 | 01.07.2021 | Art. 9 Abs. 3 | eingefügt | 2021-15 |
+| 22.06.2021 | 01.07.2021 | Art. 10 Abs. 1 | geändert | 2021-15 |
+| 22.06.2021 | 01.07.2021 | Art. 10 Abs. 2 | geändert | 2021-15 |
+| 22.06.2021 | 01.07.2021 | Art. 10 Abs. 3 | aufgehoben | 2021-15 |
+| 22.06.2021 | 01.07.2021 | Art. 10 Abs. 4 | aufgehoben | 2021-15 |
+| 22.06.2021 | 01.07.2021 | Art. 10 Abs. 5 | aufgehoben | 2021-15 |
+| 22.06.2021 | 01.07.2021 | Art. 10 Abs. 6 | aufgehoben | 2021-15 |
+| 22.06.2021 | 01.07.2021 | Art. 10 Abs. 7 | aufgehoben | 2021-15 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -137,11 +154,20 @@ cGS -
 | Art. 4 Abs. 1, c) | 30.08.2005 | 30.08.2005 | geändert | - |
 | Art. 4 Abs. 2 | 30.08.2005 | 30.08.2005 | geändert | - |
 | Art. 5 Abs. 3 | 30.08.2005 | 30.08.2005 | geändert | - |
+| Art. 9 | 22.06.2021 | 01.07.2021 | Titel geändert | 2021-15 |
+| Art. 9 Abs. 3 | 22.06.2021 | 01.07.2021 | eingefügt | 2021-15 |
 | Art. 10 Abs. 1 | 30.08.2005 | 30.08.2005 | geändert | - |
+| Art. 10 Abs. 1 | 22.06.2021 | 01.07.2021 | geändert | 2021-15 |
+| Art. 10 Abs. 2 | 22.06.2021 | 01.07.2021 | geändert | 2021-15 |
+| Art. 10 Abs. 3 | 22.06.2021 | 01.07.2021 | aufgehoben | 2021-15 |
+| Art. 10 Abs. 4 | 22.06.2021 | 01.07.2021 | aufgehoben | 2021-15 |
+| Art. 10 Abs. 5 | 22.06.2021 | 01.07.2021 | aufgehoben | 2021-15 |
 | Art. 10 Abs. 6 | 18.03.2003 | 18.03.2003 | geändert | - |
 | Art. 10 Abs. 6 | 30.08.2005 | 30.08.2005 | geändert | - |
 | Art. 10 Abs. 6 | 16.09.2014 | 16.09.2014 | geändert | - |
+| Art. 10 Abs. 6 | 22.06.2021 | 01.07.2021 | aufgehoben | 2021-15 |
 | Art. 10 Abs. 7 | 30.08.2005 | 30.08.2005 | geändert | - |
+| Art. 10 Abs. 7 | 22.06.2021 | 01.07.2021 | aufgehoben | 2021-15 |
 | Art. 11 | 30.08.2005 | 30.08.2005 | geändert | - |
 | Art. 12 | 30.08.2005 | 30.08.2005 | geändert | - |
 | Art. 14 | 30.08.2005 | 30.08.2005 | aufgehoben | - |
