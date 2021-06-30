@@ -1,10 +1,10 @@
 ---
 jurisdiction: "VS"
 number: "832.001"
-title: "Ausführungsverordnung, über die Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung"
+title: "Ausführungsverordnung über die Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung"
 lang: "de"
-version: "2019-07-01"
-source: "https://www.lexfind.ch/tolv/100175/de"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/244031/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19557"
 format: "pdf"
 ---
@@ -16,18 +16,15 @@ Einschränkung der Zulassung von
 Leistungserbringern zur Tätigkeit zu Lasten
 der obligatorischen
 Krankenpflegeversicherung
-vom 29.06.2019 (Stand 01.07.2019)
+vom 16.06.2021 (Stand 01.07.2021)
 
 Der Staatsrat des Kantons Wallis
-eingesehen die Änderung vom 14. Dezember 2018 des Artikels 55a des
-Bundesgesetzes über die Krankenpflegeversicherung vom 18. März 1994
-(KVG);
+eingesehen die Änderung vom 19. Juni 2020 des Artikels 55a des Bundesgesetzes über die Krankenpflegeversicherung vom 18. März 1994 (KVG);
 eingesehen die Verordnung des Bundesrates über die Einschränkung der
-Zulassung von Leistungserbringern zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung vom 3. Juli 2016 (VEZL), Stand am 1.
-Juli 2016;
-eingesehen den Artikel 91 des Gesetzes über die Organisation der Räte
-und die Beziehungen zwischen den Gewalten vom 28. März 1996
-(GORBG);
+Zulassung von Leistungserbringern zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung vom 3. Juli 2016 (VEZL), Stand am 1. Juli
+2019;
+eingesehen den Artikel 91 des Gesetzes über die Organisation der Räte und
+die Beziehungen zwischen den Gewalten vom 28. März 1996 (GORBG);
 auf Antrag des für die Gesundheit zuständigen Departements,
 verordnet:
 Art. 1
@@ -44,8 +41,7 @@ b)
 c)
 
 die Festlegung der Kategorien von Leistungserbringern, deren Zulassung zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung nicht eingeschränkt ist;
-die Festsetzung des Verfahrens, das auf die Zulassungen von Leistungserbringern anwendbar ist, die der allgemeinen Regelung der
-Einschränkung unterstehen;
+die Festsetzung des Verfahrens, das auf die Zulassungen von Leistungserbringern anwendbar ist, die der allgemeinen Regelung der Einschränkung unterstehen;
 die Bestimmung der Ausführungsmodalitäten im Hinblick auf den Verfall der Zulassung zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung.
 
 * Änderungstabellen am Schluss des Erlasses
@@ -55,7 +51,7 @@ die Bestimmung der Ausführungsmodalitäten im Hinblick auf den Verfall der Zula
 832.001
 Art. 2
 
-Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zu Lasten der obligatorischen Krankenpflegever- sicherung und Freistellung
+Beschränkung der Zulassung zu Lasten der Krankenkasse
 
 Die Leistungserbringer im Sinne von Artikel 36 KVG sowie die Ärzte, die in
 Einrichtungen für ambulanten Krankenpflege im Sinne von Artikel 36a KVG
@@ -65,20 +61,18 @@ Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung.
 
 Die Bundesregelung der Einschränkung gilt jedoch nicht für die folgenden
 Fachgebiete: Allgemeine Innere Medizin, Kinder- und Jugendmedizin,
-Psychiatrie und Psychotherapie, Kinder- und Jugendpsychiatrie und
--psychotherapie (Art. 3 Bst. a VEZL i.V. m. Anhang 1).
+Psychiatrie und Psychotherapie, Kinder- und Jugendpsychiatrie und psychotherapie (Art. 3 Bst. a VEZL i.V. m. Anhang 1).
 2
 
 Die Bundesregelung der Einschränkung gilt jedoch nicht für Ärzte, die ihre
 Tätigkeit mindestens drei Jahre lang in einer Schweizer Einrichtung mit anerkannter Weiterbildung ausgeübt haben.
 3
 
-Kein Bedürfnisnachweis ist erforderlich für Ärztinnen und Ärzte, die vor Inkrafttreten der Änderung des Artikels 55a KVG vom 17. Juni 2016 nach Artikel 36 zugelassen und in eigener Praxis zu Lasten der obligatorischen
-Krankenpflegeversicherung tätig waren.
+Kein Bedürfnisnachweis ist erforderlich für Ärztinnen und Ärzte, die vor Inkrafttreten der Änderung des Artikels 55a KVG vom 19. Juni 2020 nach Artikel 36 zugelassen und in eigener Praxis zu Lasten der obligatorischen Krankenpflegeversicherung tätig waren.
 4
 
 Ärztinnen und Ärzte, die vor Inkrafttreten der Änderung des Artikels 55a
-KVG vom 17. Juni 2016 ihre Tätigkeit in einer Einrichtung nach Artikel 36a
+KVG vom 19. Juni 2020 ihre Tätigkeit in einer Einrichtung nach Artikel 36a
 ausgeübt haben, müssen den Bedürfnisnachweis nicht erbringen, wenn sie
 ihre Tätigkeit in derselben Einrichtung weiter ausüben.
 5
@@ -94,7 +88,8 @@ Informationspflicht
 Die uneingeschränkt zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung zugelassenen Ärzte sind verpflichtet, das Departement
 für Gesundheit, Soziales und Kultur (im Folgenden: das Departement) über
 die Dienststelle für Gesundheitswesen zu informieren, wenn sie vorhaben,
-ihren Beruf selbständig und auf ihre eigene Rechnung auszuüben. Dasselbe gilt auch, wenn sie ihre Tätigkeit einstellen.
+ihren Beruf selbständig und auf ihre eigene Rechnung auszuüben. Dasselbe
+gilt auch, wenn sie ihre Tätigkeit einstellen.
 1
 
 Der Arzt, der beantragt, aufgrund des Bundesrechts von der Zulassungsbeschränkung ausgenommen zu werden, muss das Departement über alle
@@ -116,12 +111,12 @@ b)
 
 einen Arzt ersetzt, der seine selbständig und auf eigene Rechnung
 ausgeübte Tätigkeit aufgibt, oder
-von einem Spital angestellt wird, das auf der Spitalliste des Kantons
-im Sinne von Artikel 39 KVG steht, und über eine Stellung verfügt, die
-ihm eine Tätigkeit in der Privatpraxis erlaubt.
+von einem Spital angestellt wird, das auf der Spitalliste des Kantons im
+Sinne von Artikel 39 KVG steht, und über eine Stellung verfügt, die ihm
+eine Tätigkeit in der Privatpraxis erlaubt.
 
-Die Ärzte, die ihre selbständige Tätigkeit aufgegeben haben (Praxisübergabe), bleiben im Rahmen ihrer begrenzten verbleibenden Tätigkeit nach
-den vom Departement festgelegten Modalitäten zugelassen.
+Die Ärzte, die ihre selbständige Tätigkeit aufgegeben haben (Praxisübergabe), bleiben im Rahmen ihrer begrenzten verbleibenden Tätigkeit nach den
+vom Departement festgelegten Modalitäten zugelassen.
 2
 
 Art. 5
@@ -129,18 +124,17 @@ Art. 5
 Verfahren
 
 Das Zulassungsgesuch ist über die Dienststelle für Gesundheitswesen
-beim Departement einzureichen, das sich vergewissert, dass die Bedingungen von Artikel 4 oder 5 erfüllt sind. Das Departement erteilt die Bewilligung
+beim Departement einzureichen, das sich vergewissert, dass die Bedingungen der Artikel 4 oder 5 erfüllt sind. Das Departement erteilt die Bewilligung
 für die Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung.
 1
 
 Im Fall eines Gesuchs um eine ordentliche oder eine Ausnahmezulassung
-kann die Dienststelle für Gesundheitswesen die Stellungnahme des Walliser Ärzteverbands, der santésuisse und der Patientenorganisationen einholen, die in der Region tätig sind, in der sich der Arzt niederlassen möchte.
+kann die Dienststelle für Gesundheitswesen die Stellungnahme des Walliser
+Ärzteverbands, der santésuisse und der Patientenorganisationen einholen,
+die in der Region tätig sind, in der sich der Arzt niederlassen möchte.
 2
 
-Das Departement teilt santésuisse regelmässig sämtliche positiven und
-negativen Entscheide mit, die aufgrund der vorliegenden Verordnung ausgesprochen werden. Ihrerseits übermittelt santésuisse dem Departement
-regelmässig die Liste der Ärzte, denen eine Zahlstellenregister-Nummer
-(ZSR-Nummer) von santésuisse erteilt wurde.
+Das Departement teilt santésuisse regelmässig sämtliche positiven und negativen Entscheide mit, die aufgrund der vorliegenden Verordnung ausgesprochen werden. Ihrerseits übermittelt santésuisse dem Departement regelmässig die Liste der Ärzte, denen eine Zahlstellenregister-Nummer (ZSRNummer) von santésuisse erteilt wurde.
 3
 
 Art. 6
@@ -167,15 +161,16 @@ Unter Vorbehalt von Artikel 4 Absatz 2 verfällt die Zulassung im Zeitpunkt
 der Aufgabe der Tätigkeit im Kanton.
 3
 
-Die Zulassungen zur Tätigkeit, die vor dem 1. Juli 2016 bestanden, werden aufrechterhalten.
+Die Zulassungen zur Tätigkeit, die vor dem 1. Juli 2021 bestanden, werden
+aufrechterhalten.
 4
 
 Art. 7
 
 Gebühr
 
-Für die Erteilung einer Bewilligung zur Ausübung zu Lasten der obligatorischen Krankenpflegeversicherung erhebt das Departement eine Gebühr
-von 500 Franken.
+Für die Erteilung einer Bewilligung zur Ausübung zu Lasten der obligatorischen Krankenpflegeversicherung erhebt das Departement eine Gebühr von
+500 Franken.
 1
 
 Art. 8
@@ -192,7 +187,7 @@ Art. 9
 
 4
 
-Schlussbestimmungen
+Schlussbestimmung
 
 Das Departement wird mit dem Vollzug dieser Verordnung beauftragt.
 
@@ -200,10 +195,10 @@ Das Departement wird mit dem Vollzug dieser Verordnung beauftragt.
 
 Änderungstabelle - Nach Beschluss
 Beschluss
-29.06.2019
+16.06.2021
 
 Inkrafttreten
-01.07.2019
+01.07.2021
 
 Element
 Erlass
@@ -212,7 +207,7 @@ Erlass
 Erstfassung
 
 Quelle Publikation
-RO/AGS 2019-064
+RO/AGS 2021-079
 
 5
 
@@ -225,13 +220,13 @@ Erlass
 6
 
 Beschluss
-29.06.2019
+16.06.2021
 
 Inkrafttreten
-01.07.2019
+01.07.2021
 
 Änderung
 Erstfassung
 
 Quelle Publikation
-RO/AGS 2019-064
+RO/AGS 2021-079

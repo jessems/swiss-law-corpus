@@ -1,10 +1,10 @@
 ---
 jurisdiction: "VS"
 number: "832.001"
-title: "Ausführungsverordnung, über die Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung"
+title: "Ausführungsverordnung über die Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung"
 lang: "fr"
-version: "2019-07-01"
-source: "https://www.lexfind.ch/tolv/100175/fr"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/244031/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19557"
 format: "pdf"
 ---
@@ -15,14 +15,13 @@ Ordonnance
 d'application sur la limitation de l'admission
 des fournisseurs de prestations à pratiquer à
 la charge de l'assurance-maladie obligatoire
-du 29.06.2019 (état 01.07.2019)
+du 16.06.2021 (état 01.07.2021)
 
 Le Conseil d'Etat du canton du Valais
-vu la modification du 14 décembre 2018 de l'article 55a de la loi fédérale
-sur l'assurance-maladie du 18 mars 1994 (LAMal);
-vu l'ordonnance du Conseil fédéral sur la limitation de l'admission des fournisseurs de prestations à pratiquer à la charge de l'assurance-maladie obligatoire du 3 juillet 2013 (OLAF), état au 1er juillet 2016;
+vu la modification du 19 juin 2020 de l'article 55a de la loi fédérale sur l'assurance-maladie du 18 mars 1994 (LAMal);
+vu l'ordonnance du Conseil fédéral sur la limitation de l'admission des fournisseurs de prestations à pratiquer à la charge de l'assurance-maladie obligatoire du 3 juillet 2013 (OLAF), état au 1er juillet 2019;
 vu l'article 91 de la loi sur l'organisation des Conseils et les rapports entre
-les pouvoirs du 28 mars 1996;
+les pouvoirs du 28 mars 1996 (LOCRP);
 sur la proposition du département en charge de la santé,
 ordonne:
 Art. 1
@@ -50,7 +49,7 @@ de fixer les modalités d'application relatives à l'expiration de l'admission �
 832.001
 Art. 2
 
-Limitation de l'admission à pratiquer à la charge de l'assurance-maladie et exemptions
+Limitation de l'admission à pratiquer à la charge de l'assurancemaladie
 
 Les fournisseurs de prestations au sens de l'article 36 LAMal ainsi que les
 médecins exerçant au sein d'institutions de soins ambulatoires au sens de
@@ -58,22 +57,25 @@ l'article 36a LAMal sont en principe soumis à la limitation de l'admission à
 pratiquer à charge de l'assurance-maladie obligatoire.
 1
 
-Le régime fédéral de la limitation ne s'applique toutefois pas aux domaines de spécialité suivants: Médecine interne générale, Pédiatrie, Psychiatrie et psychothérapie, Psychiatrie et psychothérapie d'enfants et d'adolescents (art. 3 ch. a OLAF en relation avec l’annexe 1).
+Le régime fédéral de la limitation ne s'applique toutefois pas aux domaines
+de spécialité suivants: Médecine interne générale, Pédiatrie, Psychiatrie et
+psychothérapie, Psychiatrie et psychothérapie d'enfants et d'adolescents
+(art. 3 ch. a OLAF en relation avec l’annexe 1).
 2
 
-Le régime fédéral de la limitation ne s'applique toutefois pas aux médecins qui ont exercé pendant au moins trois ans dans un établissement
-suisse de formation reconnue.
+Le régime fédéral de la limitation ne s'applique toutefois pas aux médecins
+qui ont exercé pendant au moins trois ans dans un établissement suisse de
+formation reconnue.
 3
 
-Les médecins qui ont été admis en vertu de l'article 36 LAMal et ont prati qué dans leur propre cabinet à la charge de l'assurance obligatoire des
-soins avant l'entrée en vigueur de la modification du 17 juin 2016 de l'article
+Les médecins qui ont été admis en vertu de l'article 36 LAMal et ont pratiqué dans leur propre cabinet à la charge de l'assurance obligatoire des
+soins avant l'entrée en vigueur de la modification du 19 juin 2020 de l'article
 55a LAMal ne sont pas soumis à la preuve du besoin.
 4
 
-Les médecins qui ont exercé au sein d'une institution au sens de l'art. 36a
-avant l'entrée en vigueur de la modification du 17 juin 2016 de l'article 55a
-LAMal ne sont pas soumis à la preuve du besoin s'ils continuent d'exercer
-au sein de la même institution.
+Les médecins qui ont exercé au sein d'une institution au sens de l'article
+36a avant l'entrée en vigueur de la modification du 19 juin 2020 de l'article
+55a LAMal ne sont pas soumis à la preuve du besoin s'ils continuent d'exer cer au sein de la même institution.
 5
 
 Les autres catégories de fournisseurs de prestations, notamment les médecins-dentistes et les pharmaciens, sont admises sans limitation à pratiquer à la charge de l'assurance-maladie obligatoire.
@@ -83,15 +85,15 @@ Art. 3
 
 Devoir d'information
 
-Les médecins admis sans limitation à pratiquer à la charge de l'assurance-maladie obligatoire sont tenus d'informer le Département de la santé,
-des affaires sociales et de la culture (ci-après: le département), par l'intermédiaire du Service de la santé publique, lorsqu'ils entendent exercer leur
-profession à titre indépendant et à leur propre compte. Il en va de même
-lorsqu'ils cessent leur activité.
+Les médecins admis sans limitation à pratiquer à la charge de l'assurancemaladie obligatoire sont tenus d'informer le Département de la santé, des affaires sociales et de la culture (ci-après: le département), par l'intermédiaire
+du Service de la santé publique, lorsqu'ils entendent exercer leur profession
+à titre indépendant et à leur propre compte. Il en va de même lorsqu'ils
+cessent leur activité.
 1
 
 Le médecin qui demande à être exclu de la limitation d'admission en vertu
-du droit fédéral doit informer le département de tous les titres postgrades
-qui lui ont été octroyés par l'autorité compétente suisse ou étrangère. Si les
+du droit fédéral doit informer le département de tous les titres postgrades qui
+lui ont été octroyés par l'autorité compétente suisse ou étrangère. Si les
 conditions d'exception sont remplies, le département le confirme par écrit.
 2
 
@@ -102,7 +104,8 @@ Art. 4
 
 Admission ordinaire
 
-Un médecin peut être autorisé à pratiquer à charge de l'assurance-maladie obligatoire à condition:
+Un médecin peut être autorisé à pratiquer à charge de l'assurance-maladie
+obligatoire à condition:
 1
 
 a)
@@ -110,11 +113,12 @@ b)
 
 de remplacer un médecin qui cesse son activité à titre indépendant et
 à son propre compte, ou
-d'être engagé par un hôpital figurant sur la liste des hôpitaux du canton au sens de l'article 39 LAMal avec un statut lui permettant d'avoir
-une activité privée en cabinet.
+d'être engagé par un hôpital figurant sur la liste des hôpitaux du canton
+au sens de l'article 39 LAMal avec un statut lui permettant d'avoir une
+activité privée en cabinet.
 
-Les médecins ayant cessé leur activité à titre indépendant (remise de cabinet) restent admis dans le cadre de leur activité résiduelle limitée, selon
-les modalités fixées par le département.
+Les médecins ayant cessé leur activité à titre indépendant (remise de cabinet) restent admis dans le cadre de leur activité résiduelle limitée, selon les
+modalités fixées par le département.
 2
 
 Art. 5
@@ -140,24 +144,23 @@ Art. 6
 Expiration des admissions et dispositions transitoires
 
 L'admission est caduque lorsque le médecin n'en fait pas usage, en pratiquant à la charge de l'assurance-maladie obligatoire, dans un délai de
-douze mois après sa délivrance. Est notamment considéré comme ayant
-fait usage de son admission le médecin qui a obtenu un numéro de registre
-de code-créancier (numéro RCC) auprès de santésuisse.
+douze mois après sa délivrance. Est notamment considéré comme ayant fait
+usage de son admission le médecin qui a obtenu un numéro de registre de
+code-créancier (numéro RCC) auprès de santésuisse.
 1
 
 Si, dans des cas particuliers, le délai ne peut pas être respecté pour de
-justes motifs, en particulier en raison de maladie, de maternité ou de formation post graduée, le département peut, sur demande écrite et motivée,
-prolonger ce délai.
+justes motifs, en particulier en raison de maladie, de maternité ou de formation post graduée, le département peut, sur demande écrite et motivée, prolonger ce délai.
 2
 
 3
 
 832.001
-Sous réserve de l'article 4 alinéa 2, l'admission est caduque au moment
-de la cessation d'activité dans le canton.
+Sous réserve de l'article 4 alinéa 2, l'admission est caduque au moment de
+la cessation d'activité dans le canton.
 3
 
-Les admissions à pratiquer existant avant le 1er juillet 2016 sont maintenues dans la mesure où elles en remplissent les conditions.
+Les admissions à pratiquer existant avant le 1 er juillet 2021 sont maintenues dans la mesure où elles en remplissent les conditions.
 4
 
 Art. 7
@@ -189,25 +192,20 @@ Le département est chargé de l'exécution de la présente ordonnance.
 832.001
 
 Tableau des modifications par date de décision
-Décision
-29.06.2019
+Adoption
+16.06.2021
 
-Entrée en
-vigueur
-01.07.2019
+Entrée en vigueur
+01.07.2021
 
 Elément
-
-Modification
-
-Source publication
-
 Acte législatif
 
-première
-version
+Modification
+première version
 
-RO/AGS 2019-064
+Source publication
+RO/AGS 2021-079
 
 5
 
@@ -215,24 +213,18 @@ RO/AGS 2019-064
 
 Tableau des modifications par disposition
 Elément
-
-Décision
-
 Acte législatif
-
-29.06.2019
 
 6
 
-Entrée en
-vigueur
-01.07.2019
+Adoption
+16.06.2021
+
+Entrée en vigueur
+01.07.2021
 
 Modification
+première version
 
 Source publication
-
-première
-version
-
-RO/AGS 2019-064
+RO/AGS 2021-079
