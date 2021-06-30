@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "182.51"
 title: "Reglement über Organisation und Verfahren der Rekurskommission der Römisch-katholischen Körperschaft des Kantons Zürich"
 lang: "de"
-version: "2018-01-01"
-source: "https://zh.odat.ch/cc/182.51-099.html"
+version: "2021-07-01"
+source: "https://zh.odat.ch/cc/182.51-113.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23708"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -46,11 +46,11 @@ Die Synode beschliesst:
 
 <sup>2</sup> Sie gibt sich eine Geschäftsordnung.
 
-###### § 5 Sekretariat (Art. 52 KO)
+###### § 5[^4] Sekretariat (Art. 52 KO)
 
-<sup>1</sup> Die Rekurskommission verfügt über ein Sekretariat.
+<sup>1</sup> Die Rekurskommission kann ein juristisches Sekretariat bestellen.
 
-<sup>2</sup> Sie bestellt dieses mit mindestens einer Juristischen Sekretärin oder einem Juristischen Sekretär.
+<sup>2</sup> 9 ...
 
 <sup>3</sup> Die Juristische Sekretärin oder der Juristische Sekretär nimmt an den Verhandlungen der Rekurskommission mit beratender Stimme teil.
 
@@ -72,11 +72,11 @@ Der Sitz der Rekurskommission befindet sich in Zürich.
 
 <sup>1</sup> Auf das Rekursverfahren finden die Bestimmungen der Kirchenordnung Anwendung.[^2]
 
-<sup>2</sup> Die Revision von erstinstanzlichen Anordnungen und von Entscheiden der Rekurskommission richtet sich nach den Bestimmungen des kantonalen Verwaltungsrechtspflegegesetzes[^4] über die Revision.
+<sup>2</sup> Die Revision von erstinstanzlichen Anordnungen und von Entscheiden der Rekurskommission richtet sich nach den Bestimmungen des kantonalen Verwaltungsrechtspflegegesetzes[^5] über die Revision.
 
 ###### § 10 Zuständigkeit bei Rekursen
 
-<sup>1</sup> Die Zuständigkeit der Rekurskommission richtet sich nach Art. 47 KO[^5].[^2]
+<sup>1</sup> Die Zuständigkeit der Rekurskommission richtet sich nach Art. 47 KO[^6].[^2]
 
 <sup>2</sup> Wird gleichzeitig der staatliche Rechtsweg wegen Verletzung unmittelbar anwendbaren staatlichen Rechts beschritten, regelt sie das Vorgehen mit der zuständigen staatlichen Instanz in einem Meinungsaustausch.
 
@@ -124,21 +124,18 @@ Die Rekurskommission kann auf Beschluss der Synode mit der Untersuchung von Sach
 
 ###### § 16
 
-Das Reglement tritt am 1. Januar 2010 zusammen mit dem kantonalen Kirchengesetz und der Kirchenordnung in Kraft. Vorbehalten bleiben die Zuständigkeit der Bezirksräte für die Aufsicht und Rechtsprechung bis am 30. Juni 2011 gemäss § 29 Abs. 1 VO zum KiG[^6] und zum GjG[^7].
+Das Reglement tritt am 1. Januar 2010 zusammen mit dem kantonalen Kirchengesetz und der Kirchenordnung in Kraft. Vorbehalten bleiben die Zuständigkeit der Bezirksräte für die Aufsicht und Rechtsprechung bis am 30. Juni 2011 gemäss § 29 Abs. 1 VO zum KiG[^7] und zum GjG[^8].
 
 # 6. Übergangsbestimmungen
 
-###### § 17
-
-Die im Zeitpunkt des Inkrafttretens hängigen Aufsichts- und Rechtsmittelverfahren führt die bisher zuständige Instanz zu Ende (§ 28 und 29 Abs. 2 VO zum KiG[^8] und zum GjG[^5]).
+###### § 17[^9]
 
 [^1]: OS 64, 852.
 [^2]: Fassung gemäss B vom 29. Juni 2017 (OS 72, 458; ABl 2017-07-21). In Kraft seit 1. Januar 2018.
 [^3]: Aufgehoben durch B vom 29. Juni 2017 (OS 72, 458; ABl 2017-07-21). In Kraft seit 1. Januar 2018.
-[^4]: LS 175.2.
-[^5]: LS 182.10.
-[^6]: LS 180.11.
-[^7]: LS 184.1.
-[^8]: LS 180.1.
-[^9]: LS 131.1.
-[^10]: LS 161.
+[^4]: Fassung gemäss B vom 15. April 2021 (OS 76, 197; ABl 2021-04-30). In Kraft seit 1. Juli 2021.
+[^5]: LS 175.2.
+[^6]: LS 182.10.
+[^7]: LS 180.11.
+[^8]: LS 184.1.
+[^9]: Aufgehoben durch B vom 15. April 2021 (OS 76, 197; ABl 2021-04-30). In Kraft seit 1. Juli 2021.
