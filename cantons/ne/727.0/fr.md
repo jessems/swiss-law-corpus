@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "727.0"
 title: "Loi sur l'utilisation du domaine public"
 lang: "fr"
-version: "2018-04-01"
-source: "https://www.lexfind.ch/tolv/56673/fr"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/207733/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10718"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Loi
 sur l'utilisation du domaine public (LUDP)1)
 
 Etat au
-er
-1 avril 2018
+1er juillet 2021
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 24 août 1994, et d'une commission
@@ -33,10 +32,11 @@ domaine public cantonal et communal, en vue d'y créer des constructions, des
 ouvrages ou des installations temporaires ou permanents.
 2
 
-Est réservée la législation concernant les concessions sur l’usage de l’eau, les
-concessions sur les grèves des lacs et cours d'eau faisant partie du domaine
-de l'Etat, celle concernant le camping et le caravaning sur le domaine public de
-l'Etat, ainsi que celle relative au stationnement des communautés nomades.
+Est réservée la législation concernant l'utilisation du sous-sol, les concessions
+sur l’usage de l’eau, les concessions sur les grèves des lacs et cours d'eau
+faisant partie du domaine de l'Etat, celle concernant le camping et le caravaning
+sur le domaine public de l'Etat, ainsi que celle relative au stationnement des
+communautés nomades.
 Principe
 
 Art. 2 1L'utilisation privative (usage particulier) du domaine public est soumise
@@ -72,8 +72,8 @@ de constructions ou d'installations, doit faire l'objet d'une concession.
 b) compétence
 
 Art. 5 La concession sur le domaine public cantonal est délivrée par le
-département désigné par le Conseil d'Etat, sur le domaine public communal,
-par le Conseil communal.
+département désigné par le Conseil d'Etat, sur le domaine public communal, par
+le Conseil communal.
 
 c) convention
 
@@ -81,28 +81,19 @@ Art. 6 La concession fait l'objet d'une convention qui en fixe le prix, la duré
 ainsi que les droits et les obligations respectifs des parties.
 
 d) contentieux
-
-Art. 73) Les litiges entre concessionnaire et concédant relatifs aux droits et
-obligations découlant de la concession sont soumis, par voie d'action, au
 1)
 
-er
-
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-o
-FO 1996 N 26
-2)
-er
-Teneur selon L du 2 octobre 2012 (RSN 805.10; FO 2012 N° 41) avec effet au 1 juin 2015
-er
-et L du 20 février 2018 (RSN 727.2;FO 2018 N° 10) avec effet au 1 avril 2018
-3)
-er
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
+FO 1996 No 26
+2) Teneur selon L du 2 octobre 2012 (RSN 805.10; FO 2012 N° 41) avec effet au 1er juin 2015, L
+du 20 février 2018 (RSN 727.2; FO 2018 N° 10) avec effet au 1er avril 2018 et L du 26 janvier
+2021 (RSN 931.1; FO 2021 N° 7)
 
 1
 
 727.0
+Art. 73) Les litiges entre concessionnaire et concédant relatifs aux droits et
+obligations découlant de la concession sont soumis, par voie d'action, au
 Tribunal cantonal, conformément à la loi sur la procédure et la juridiction
 administratives (LPJA), du 27 juin 19794).
 Autorisation
@@ -124,8 +115,7 @@ département, celles du département au Tribunal cantonal, conformément à la
 LPJA.
 c) émoluments
 
-Art. 10 L'autorité peut percevoir un émolument d'utilisation du domaine
-public.
+Art. 10 L'autorité peut percevoir un émolument d'utilisation du domaine public.
 
 Exclusion de la
 prescription
@@ -141,12 +131,12 @@ Art. 13 La présente loi est soumise au référendum facultatif.
 
 Promulgation
 
-Art. 14 1Le Conseil d'Etat pourvoit, s'il y a lieu, à la promulgation et à
-l'exécution de la présente loi.
+Art. 14 1Le Conseil d'Etat pourvoit, s'il y a lieu, à la promulgation et à l'exécution
+de la présente loi.
 
-Art. 12 Les demandes d'autorisation ou de concession d'utilisation du
-domaine public pendantes au moment de l'entrée en vigueur de la présente loi
-seront traitées selon le nouveau droit.
+Art. 12 Les demandes d'autorisation ou de concession d'utilisation du domaine
+public pendantes au moment de l'entrée en vigueur de la présente loi seront
+traitées selon le nouveau droit.
 
 2
 
@@ -155,11 +145,12 @@ Il fixe la date de son entrée en vigueur.
 Loi promulguée par le Conseil d'Etat le 16 octobre 1996.
 L'entrée en vigueur est fixée avec effet au 1er janvier 1997.
 
+3)
 4)
 5)
 
 2
 
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 er janvier 2011
 RSN 152.130
-er
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 er janvier 2011
