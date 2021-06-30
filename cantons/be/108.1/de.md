@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "108.1"
 title: "Gesetz über die Archivierung"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/132481/de"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/207278/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23598"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Gesetz
 über die Archivierung (ArchG)
-vom 31.03.2009 (Stand 01.01.2010)
+vom 31.03.2009 (Stand 01.07.2021)
 
 Der Grosse Rat des Kantons Bern,
 auf Antrag des Regierungsrates,
@@ -169,7 +169,7 @@ der dezentralen kantonalen Verwaltung,
 der Gemeinden, ihrer Anstalten und von Körperschaften, die dem
 Gemeindegesetz unterstellt sind.
 2
-Er kann diese Befugnis ganz oder teilweise der Justiz-, Gemeinde- und Kirchendirektion übertragen.
+Er kann diese Befugnis ganz oder teilweise der Direktion für Inneres und Justiz übertragen. *
 Art. 12
 Archivführung der Gerichte
 1
@@ -387,7 +387,7 @@ die Archivierung von Unterlagen,
 den Umgang mit elektronischen Unterlagen,
 die Aufgaben und die Organisation des Staatsarchivs,
 die Archivführung der kantonalen Verwaltung,
-die Archivierung von Unterlagen durch Private, soweit ihnen öffentlich-rechtliche Aufgaben übertragen sind,
+die Archivierung von Unterlagen durch Private, soweit ihnen öffentlichrechtliche Aufgaben übertragen sind,
 die Zugangsbeschränkungen zu Archivgut im Sinne von Artikel 21,
 
 108.1
@@ -439,18 +439,23 @@ BSG 170.11
 Änderungstabelle - nach Beschluss
 Beschluss
 31.03.2009
+07.04.2021
 
 Inkrafttreten
 01.01.2010
+01.07.2021
 
 Element
 Erlass
+Art. 11 Abs. 2
 
 Änderung
 Erstfassung
+geändert
 
 BAG-Fundstelle
 09-146
+21-033
 
 108.1
 
@@ -459,15 +464,20 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 11 Abs. 2
 
 Beschluss
 31.03.2009
+07.04.2021
 
 Inkrafttreten
 01.01.2010
+01.07.2021
 
 Änderung
 Erstfassung
+geändert
 
 BAG-Fundstelle
 09-146
+21-033
