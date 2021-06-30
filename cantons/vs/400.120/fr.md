@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "400.120"
 title: "Reglement über die Übernahme der Fahrkosten im öffentlichen Verkehr der Lernenden und Schüler der Sekundarstufe II"
 lang: "fr"
-version: "2020-06-01"
-source: "https://www.lexfind.ch/tolv/188745/fr"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/207320/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19527"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ concernant les modalités de prise en charge
 des frais de déplacement en transport public
 pour les apprentis et étudiants du secondaire
 du deuxième degré général *
-du 06.06.2012 (état 01.06.2020)
+du 06.06.2012 (état 01.07.2021)
 
 Le Conseil d'Etat du canton du Valais
 vu l’article 57 de la Constitution du canton du Valais du 8 mars 1907;
@@ -54,6 +54,10 @@ Dans le présent règlement, toute désignation de personne ou de statut vise in
 Le lieu de cours (l'arrêt de destination) correspond à la gare principale
 du lieu où se déroule la formation. *
 1bis
+
+Le lieu de domicile (l'arrêt de départ) correspond à l'arrêt le plus proche
+du domicile de l'ayant droit. *
+1ter
 
 Un "apprenti" est une personne au bénéfice d'un contrat d'apprentissage
 approuvé par l'autorité cantonale compétente, suivant une formation duale
@@ -100,13 +104,14 @@ b) * les étudiants autorisés par le Département en charge de la formation
 c) * les étudiants autorisés par le Département en charge de la formation
 à effectuer un échange linguistique d'au moins six mois dans une
 école publique hors canton.
-Les frais de déplacement en transports publics pour se rendre sur le lieu
-de travail ou de stage (maturité spécialisée "social" MS So, maturité spécialisée "santé" MS Sa, maturité professionnelle "économies et services" MPE ou autres) ne sont pas pris en compte. *
-6
 
 2
 
 400.120
+Les frais de déplacement en transports publics pour se rendre sur le lieu
+de travail ou de stage (maturité spécialisée "social" MS So, maturité spécialisée "santé" MS Sa, maturité professionnelle "économies et services" MPE ou autres) ne sont pas pris en compte. *
+6
+
 Pour les apprentis qui effectuent la maturité professionnelle intégrée (avec
 des lieux de cours différents), les frais de déplacement en transport public
 correspondent au trajet entre le lieu de domicile et le lieu de cours le plus
@@ -154,13 +159,13 @@ l'article 3 lettre b du présent règlement. La date de référence pour le
 contrôle des données est le 31 mars de l'année en cours. *
 3
 
+3
+
+400.120
 4
 
 …*
 
-3
-
-400.120
 Le responsable rail-check vérifie que les apprentis et les étudiants figurant
 sur les listes remplissent la condition d'octroi prévue à l'article 3 lettre c du
 présent règlement. Il émet les bons (ci-après: rail-check) en collaboration
@@ -247,7 +252,7 @@ réductions sur les tarifs des entreprises de transport de par l'activité profe
 montant du rail-check peut ne pas être totalement utilisé. *
 4
 
-Pour les ayants droit qui utilisent leur rail-check à partir du mois de novembre de l’année scolaire pour laquelle il a été émis, la valeur du railcheck correspond à la moitié du prix mensuel de l'abonnement de parcours
+Pour les ayants droit qui utilisent leur rail-check à partir du mois de novembre de l’année scolaire pour laquelle il a été émis, le montant du railcheck correspond à la moitié du prix mensuel de l'abonnement de parcours
 au prorata du nombre de mois restant jusqu'à la fin de l'année scolaire. *
 5
 
@@ -664,6 +669,9 @@ Décision
 10.06.2020
 10.06.2020
 10.06.2020
+26.05.2021
+26.05.2021
+26.05.2021
 
 Entrée en
 vigueur
@@ -681,6 +689,9 @@ vigueur
 01.06.2020
 01.06.2020
 01.06.2020
+01.07.2021
+01.07.2021
+01.07.2021
 
 Elément
 
@@ -702,6 +713,9 @@ Art. 4 al. 4
 Art. 7 al. 1bis
 Art. 7 al. 5
 Art. 9 al. 3
+Art. 2 al. 1ter
+Art. 7 al. 1bis
+Art. 7 al. 5
 
 modifié
 modifié
@@ -715,6 +729,9 @@ modifié
 modifié
 abrogé
 modifié
+modifié
+modifié
+introduit
 modifié
 modifié
 
@@ -732,6 +749,9 @@ RO/AGS 2020-045
 RO/AGS 2020-045
 RO/AGS 2020-045
 RO/AGS 2020-045
+RO/AGS 2021-071
+RO/AGS 2021-071
+RO/AGS 2021-071
 
 9
 
@@ -755,6 +775,7 @@ législatif
 Préambule
 Art. 2 al. 1
 Art. 2 al. 1bis
+Art. 2 al. 1ter
 Art. 2 al. 4, g)
 Art. 2 al. 5, a)
 Art. 2 al. 5, b)
@@ -785,6 +806,7 @@ Art. 6
 10.06.2020
 19.06.2013
 21.06.2017
+26.05.2021
 19.06.2013
 19.06.2013
 19.06.2013
@@ -811,6 +833,7 @@ Art. 6
 01.06.2020
 01.06.2013
 01.06.2017
+01.07.2021
 01.06.2013
 01.06.2013
 01.06.2013
@@ -839,10 +862,12 @@ Art. 7 al. 1bis
 Art. 7 al. 1bis
 Art. 7 al. 1bis
 Art. 7 al. 1bis
+Art. 7 al. 1bis
 Art. 7 al. 1ter
 Art. 7 al. 1ter
 Art. 7 al. 2bis
 Art. 7 al. 4
+Art. 7 al. 5
 Art. 7 al. 5
 Art. 7 al. 5
 Art. 7 al. 5
@@ -851,15 +876,13 @@ Art. 8 al. 1bis
 Art. 8 al. 2
 Art. 8 al. 3
 Art. 8 al. 3
-Art. 9 al. 1
-Art. 9 al. 1
-Art. 9 al. 2
 
 19.06.2013
 19.06.2013
 28.05.2014
 22.06.2016
 10.06.2020
+26.05.2021
 19.06.2013
 28.05.2014
 27.05.2015
@@ -867,20 +890,19 @@ Art. 9 al. 2
 22.06.2016
 20.06.2018
 10.06.2020
+26.05.2021
 19.06.2013
 19.06.2013
 19.06.2013
 19.06.2013
 21.06.2017
-19.06.2013
-28.05.2014
-19.06.2013
 
 01.06.2013
 01.06.2013
 01.06.2014
 01.06.2016
 01.06.2020
+01.07.2021
 01.06.2013
 01.06.2014
 01.06.2015
@@ -888,14 +910,12 @@ Art. 9 al. 2
 01.06.2016
 01.06.2018
 01.06.2020
+01.07.2021
 01.06.2013
 01.06.2013
 01.06.2013
 01.06.2013
 01.06.2017
-01.06.2013
-01.06.2014
-01.06.2013
 
 10
 
@@ -911,6 +931,7 @@ BO/Abl. 24/2012
 
 modifié
 modifié
+introduit
 introduit
 modifié
 modifié
@@ -940,18 +961,17 @@ introduit
 modifié
 modifié
 modifié
-introduit
 modifié
 introduit
 modifié
 introduit
 modifié
-modifié
-modifié
 introduit
 modifié
 modifié
 modifié
+modifié
+introduit
 modifié
 modifié
 modifié
@@ -959,6 +979,7 @@ modifié
 RO/AGS 2020-045
 BO/Abl. 26/2013
 BO/Abl. 27/2017
+RO/AGS 2021-071
 BO/Abl. 26/2013
 BO/Abl. 26/2013
 BO/Abl. 26/2013
@@ -989,6 +1010,7 @@ BO/Abl. 26/2013
 BO/Abl. 23/2014
 BO/Abl. 27/2016
 RO/AGS 2020-045
+RO/AGS 2021-071
 BO/Abl. 26/2013
 BO/Abl. 23/2014
 BO/Abl. 23/2015
@@ -996,21 +1018,22 @@ BO/Abl. 26/2013
 BO/Abl. 27/2016
 BO/Abl. 26/2018
 RO/AGS 2020-045
+RO/AGS 2021-071
 BO/Abl. 26/2013
 BO/Abl. 26/2013
 BO/Abl. 26/2013
 BO/Abl. 26/2013
 BO/Abl. 27/2017
-BO/Abl. 26/2013
-BO/Abl. 23/2014
-BO/Abl. 26/2013
 
 400.120
 Elément
 
 Décision
 
+Art. 9 al. 1
+Art. 9 al. 1
 Art. 9 al. 2
+Art. 9 al. 2bis
 Art. 9 al. 2ter
 Art. 9 al. 3
 Art. 9 al. 3
@@ -1024,8 +1047,9 @@ Art. 11 al. 2
 Art. 11 al. 3
 Art. 12
 
-bis
-
+19.06.2013
+28.05.2014
+19.06.2013
 19.06.2013
 27.05.2015
 19.06.2013
@@ -1042,6 +1066,9 @@ bis
 
 Entrée en
 vigueur
+01.06.2013
+01.06.2014
+01.06.2013
 01.06.2013
 01.06.2015
 01.06.2013
@@ -1060,6 +1087,9 @@ Modification
 
 Source publication
 
+modifié
+modifié
+modifié
 introduit
 introduit
 modifié
@@ -1075,6 +1105,9 @@ introduit
 révisé
 totalement
 
+BO/Abl. 26/2013
+BO/Abl. 23/2014
+BO/Abl. 26/2013
 BO/Abl. 26/2013
 BO/Abl. 23/2015
 BO/Abl. 26/2013
