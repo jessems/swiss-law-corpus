@@ -4,8 +4,8 @@ sr: "916.511"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/116"
 title: "Ordonnance de l'OFAG du 16 février 2016 concernant les listes des pays selon l'ordonnance agricole sur la déclaration (Listes des pays OAgrD)"
 lang: "fr"
-version: "2016-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/116/20160801/fr/xml/fedlex-data-admin-ch-eli-cc-2016-116-20160801-fr-xml-1.xml"
+version: "2021-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/116/20210701/fr/xml/fedlex-data-admin-ch-eli-cc-2016-116-20210701-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance de l’OFAG<br>concernant les listes des pays selon l’ordonnance ag
 
 (Listes des pays OAgrD)
 
-du 16 février 2016 (Etat le 1<sup>er</sup> août 2016)
+du 16 février 2016 (Etat le 1<sup>er</sup> juillet 2021)
 
 L’Office fédéral de l’agriculture (OFAG),
 
@@ -75,6 +75,7 @@ Annexe 1
 | 14. Uruguay | bovins, moutons, chèvres | substances hormonales et non hormonales |
 | [tab] | chevaux, porcs, volaille domestique | substances hormonales |
 | 15. Zimbabwe | bovins, chevaux, moutons, chèvres, porcs, volaille domestique, lapins domestiques, gibier d’élevage à onglons | substances hormonales |
+| [tab]16. États-Unis | bovins, chevaux, moutons, chèvres, porcs, volaille domestique, lapins domestiques, gibier d’élevage <br>à onglon, issus de production biologique | substances hormonales et non hormonales <br>dans la production biologique |
 
 Annexe 2
 
