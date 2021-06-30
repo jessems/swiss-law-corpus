@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1959/827_857_845"
 title: "Bundesgesetz vom 19. Juni 1959 über die Invalidenversicherung (IVG)"
 short: "IVG"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/827_857_845/20210101/de/xml/fedlex-data-admin-ch-eli-cc-1959-827_857_845-20210101-de-xml-1.xml"
+version: "2021-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/827_857_845/20210701/de/xml/fedlex-data-admin-ch-eli-cc-1959-827_857_845-20210701-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz <br>über die Invalidenversicherung
 
 (IVG)**[^1]**
 
-vom 19. Juni 1959 (Stand am 1. Januar 2021)
+vom 19. Juni 1959 (Stand am 1. Juli 2021)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -971,11 +971,15 @@ Der Bundesrat kann dem Bundesamt Aufgaben der Durchführung übertragen in den B
 
 <sup>4</sup> Die Übertragung von Aufgaben nach kantonalem Recht auf eine kantonale IV‑Stelle bedarf der Genehmigung des Eidgenössischen Departements des Innern. Die Genehmigung kann an Bedingungen geknüpft und mit Auflagen verbunden werden.
 
+<sup>5</sup> Die Kantone können Aufgaben nach Bundesrecht auf eine kantonale IV-Stelle übertragen. Die Übertragung bedarf der Genehmigung des Eidgenössischen Departements des Innern; diese kann an Bedingungen geknüpft und mit Auflagen verbunden werden.[^263]
+
+<sup>6</sup> Die Kantone können Aufgaben kantonaler IV-Stellen nach Artikel 57 Absatz 1 einschliesslich der Kompetenz zum Erlass von Verfügungen auf öffentliche Institutionen nach Artikel 68<sup>bis</sup> Absatz 1 übertragen. Die Übertragung bedarf der Genehmigung des Eidgenössischen Departements des Innern; diese kann an Bedingungen geknüpft und mit Auflagen verbunden werden.[^264]
+
 ###### Art. 55 Zuständigkeit
 
-<sup>1</sup> Zuständig ist in der Regel die IV-Stelle, in deren Kantonsgebiet der Versicherte im Zeitpunkt der Anmeldung seinen Wohnsitz hat.[^263] Der Bundesrat ordnet die Zuständigkeit in Sonderfällen.
+<sup>1</sup> Zuständig ist in der Regel die IV-Stelle, in deren Kantonsgebiet der Versicherte im Zeitpunkt der Anmeldung seinen Wohnsitz hat.[^265] Der Bundesrat ordnet die Zuständigkeit in Sonderfällen.
 
-<sup>2</sup> Der Bundesrat kann Vorschriften über die Erledigung von Streitigkeiten bezüglich der örtlichen Zuständigkeit erlassen und dabei von Artikel 35 ATSG[^264] abweichen.[^265]
+<sup>2</sup> Der Bundesrat kann Vorschriften über die Erledigung von Streitigkeiten bezüglich der örtlichen Zuständigkeit erlassen und dabei von Artikel 35 ATSG[^266] abweichen.[^267]
 
 ###### Art. 56 IV-Stelle des Bundes
 
@@ -992,82 +996,82 @@ Die IV-Stellen haben insbesondere folgende Aufgaben:
 - c. die Abklärung der versicherungsmässigen Voraussetzungen;
 - d. die Abklärung der Eingliederungsfähigkeit der versicherten Person, die Berufsberatung und die Arbeitsvermittlung;
 - e. die Bestimmung und Überwachung der Eingliederungsmassnahmen sowie die notwendige Begleitung der versicherten Person während der Massnahmen;
-- f.[^266] die Bemessung der Invalidität, der Hilflosigkeit und der von der versicherten Person benötigten Hilfeleistungen;
+- f.[^268] die Bemessung der Invalidität, der Hilflosigkeit und der von der versicherten Person benötigten Hilfeleistungen;
 - g. den Erlass der Verfügungen über die Leistungen der Invalidenversicherung;
 - h. die Öffentlichkeitsarbeit;
-- i.[^267] die Koordination der medizinischen Massnahmen mit dem Kranken- und Unfallversicherer.[^268]
+- i.[^269] die Koordination der medizinischen Massnahmen mit dem Kranken- und Unfallversicherer.[^270]
 
 <sup>2</sup> Der Bundesrat kann ihnen weitere Aufgaben zuweisen.
 
-<sup>3</sup> Bis zum Erlass einer Verfügung entscheiden die IV-Stellen, welche Abklärungen massgebend und notwendig sind.[^269]
+<sup>3</sup> Bis zum Erlass einer Verfügung entscheiden die IV-Stellen, welche Abklärungen massgebend und notwendig sind.[^271]
 
-###### Art. 57a[^270] Vorbescheid
+###### Art. 57a[^272] Vorbescheid
 
-<sup>1</sup> Die IV-Stelle teilt der versicherten Person den vorgesehenen Endentscheid über ein Leistungsbegehren, den Entzug oder die Herabsetzung einer bisher gewährten Leistung sowie den vorgesehenen Entscheid über die vorsorgliche Einstellung von Leistungen mittels Vorbescheid mit.[^271] Die versicherte Person hat Anspruch auf rechtliches Gehör im Sinne von Artikel 42 ATSG<sup>[^272]</sup>.
+<sup>1</sup> Die IV-Stelle teilt der versicherten Person den vorgesehenen Endentscheid über ein Leistungsbegehren, den Entzug oder die Herabsetzung einer bisher gewährten Leistung sowie den vorgesehenen Entscheid über die vorsorgliche Einstellung von Leistungen mittels Vorbescheid mit.[^273] Die versicherte Person hat Anspruch auf rechtliches Gehör im Sinne von Artikel 42 ATSG<sup>[^274]</sup>.
 
 <sup>2</sup> Berührt der vorgesehene Entscheid die Leistungspflicht eines anderen Versicherungsträgers, so hört die IV-Stelle diesen vor Erlass der Verfügung an.
 
-<sup>3</sup> Die Parteien können innerhalb einer Frist von 30 Tagen Einwände zum Vorbescheid vorbringen.[^273]
+<sup>3</sup> Die Parteien können innerhalb einer Frist von 30 Tagen Einwände zum Vorbescheid vorbringen.[^275]
 
-###### Art. 58[^274] Leistungszusprache ohne Verfügung
+###### Art. 58[^276] Leistungszusprache ohne Verfügung
 
-Der Bundesrat kann anordnen, dass in Abweichung von Artikel 49 Absatz 1 ATSG[^275] auch für bestimmte erhebliche Leistungen das formlose Verfahren nach Artikel 51 ATSG zur Anwendung kommt.
+Der Bundesrat kann anordnen, dass in Abweichung von Artikel 49 Absatz 1 ATSG[^277] auch für bestimmte erhebliche Leistungen das formlose Verfahren nach Artikel 51 ATSG zur Anwendung kommt.
 
-###### Art. 59 Organisation und Verfahren, regionale ärztliche Dienste[^276]
+###### Art. 59 Organisation und Verfahren, regionale ärztliche Dienste[^278]
 
-<sup>1</sup> Die IV-Stellen haben sich so zu organisieren, dass sie ihre Aufgaben nach Artikel 57 unter Einhaltung der gesetzlichen Vorschriften und der Weisungen des Bundes fachgerecht und effizient durchführen können.[^277]
+<sup>1</sup> Die IV-Stellen haben sich so zu organisieren, dass sie ihre Aufgaben nach Artikel 57 unter Einhaltung der gesetzlichen Vorschriften und der Weisungen des Bundes fachgerecht und effizient durchführen können.[^279]
 
-<sup>2</sup> Sie richten interdisziplinär zusammengesetzte regionale ärztliche Dienste ein. Der Bundesrat legt die Regionen nach Anhörung der Kantone fest.[^278]
+<sup>2</sup> Sie richten interdisziplinär zusammengesetzte regionale ärztliche Dienste ein. Der Bundesrat legt die Regionen nach Anhörung der Kantone fest.[^280]
 
-<sup>2bis</sup> Die regionalen ärztlichen Dienste stehen den IV-Stellen zur Beurteilung der medizinischen Voraussetzungen des Leistungsanspruchs zur Verfügung. Sie setzen die für die Invalidenversicherung nach Artikel 6 ATSG[^279] massgebende funktionelle Leistungsfähigkeit der Versicherten fest, eine zumutbare Erwerbstätigkeit oder Tätigkeit im Aufgabenbereich auszuüben. Sie sind in ihrem medizinischen Sachentscheid im Einzelfall unabhängig.[^280]
+<sup>2bis</sup> Die regionalen ärztlichen Dienste stehen den IV-Stellen zur Beurteilung der medizinischen Voraussetzungen des Leistungsanspruchs zur Verfügung. Sie setzen die für die Invalidenversicherung nach Artikel 6 ATSG[^281] massgebende funktionelle Leistungsfähigkeit der Versicherten fest, eine zumutbare Erwerbstätigkeit oder Tätigkeit im Aufgabenbereich auszuüben. Sie sind in ihrem medizinischen Sachentscheid im Einzelfall unabhängig.[^282]
 
-<sup>3</sup> Die IV-Stellen können Spezialisten der privaten Invalidenhilfe, Experten, medizinische und berufliche Abklärungsstellen, Fachstellen für die Integration von Ausländerinnen und Ausländern, Vermittlungsstellen für interkulturelles Übersetzen sowie Dienste anderer Sozialversicherungsträger beiziehen.[^281]
+<sup>3</sup> Die IV-Stellen können Spezialisten der privaten Invalidenhilfe, Experten, medizinische und berufliche Abklärungsstellen, Fachstellen für die Integration von Ausländerinnen und Ausländern, Vermittlungsstellen für interkulturelles Übersetzen sowie Dienste anderer Sozialversicherungsträger beiziehen.[^283]
 
-<sup>4</sup> Die IV-Stellen können mit anderen Versicherungsträgern und den Organen der öffentlichen Sozialhilfe Vereinbarungen über den Beizug der regionalen ärztlichen Dienste abschliessen.[^282]
+<sup>4</sup> Die IV-Stellen können mit anderen Versicherungsträgern und den Organen der öffentlichen Sozialhilfe Vereinbarungen über den Beizug der regionalen ärztlichen Dienste abschliessen.[^284]
 
-<sup>5</sup> Zur Bekämpfung des ungerechtfertigten Leistungsbezugs können die IV-Stellen Spezialisten beiziehen.[^283]
+<sup>5</sup> Zur Bekämpfung des ungerechtfertigten Leistungsbezugs können die IV-Stellen Spezialisten beiziehen.[^285]
 
-<sup>6</sup> Die IV-Stellen berücksichtigen im Rahmen ihrer Leistungen die sprachlichen, sozialen und kulturellen Besonderheiten der Versicherten, ohne dass diese einen Rechtsanspruch auf eine besondere Leistung ableiten können.[^284]
+<sup>6</sup> Die IV-Stellen berücksichtigen im Rahmen ihrer Leistungen die sprachlichen, sozialen und kulturellen Besonderheiten der Versicherten, ohne dass diese einen Rechtsanspruch auf eine besondere Leistung ableiten können.[^286]
 
-###### Art. 59a[^285] Haftung
+###### Art. 59a[^287] Haftung
 
-Ersatzforderungen nach Artikel 78 ATSG[^286] sind bei der IV-Stelle geltend zu machen; diese entscheidet darüber durch Verfügung.
+Ersatzforderungen nach Artikel 78 ATSG[^288] sind bei der IV-Stelle geltend zu machen; diese entscheidet darüber durch Verfügung.
 
-###### Art. 59b[^287] Rechnungsrevisionen
+###### Art. 59b[^289] Rechnungsrevisionen
 
-Die Rechnungsführung der IV-Stellen wird im Rahmen der Revision der für die IV-Stellen zuständigen Ausgleichskassen nach Artikel 68 Absatz 1 AHVG[^288] durch externe, unabhängige, spezialisierte und vom Bundesamt zugelassene Revisionsstellen geprüft. Das Bundesamt ist befugt, notwendige ergänzende Revisionen selbst vorzunehmen oder durch die Zentrale Ausgleichsstelle oder eine externe Revisionsstelle durchführen zu lassen.
+Die Rechnungsführung der IV-Stellen wird im Rahmen der Revision der für die IV-Stellen zuständigen Ausgleichskassen nach Artikel 68 Absatz 1 AHVG[^290] durch externe, unabhängige, spezialisierte und vom Bundesamt zugelassene Revisionsstellen geprüft. Das Bundesamt ist befugt, notwendige ergänzende Revisionen selbst vorzunehmen oder durch die Zentrale Ausgleichsstelle oder eine externe Revisionsstelle durchführen zu lassen.
 
-### B.[^289] Die Ausgleichskassen
+### B.[^291] Die Ausgleichskassen
 
 ###### Art. 60 Aufgaben
 
 <sup>1</sup>
 
-Die Ausgleichskassen der Alters- und Hinterlassenenversicherung haben insbesondere folgende Aufgaben:[^290]
+Die Ausgleichskassen der Alters- und Hinterlassenenversicherung haben insbesondere folgende Aufgaben:[^292]
 
 - a. die Mitwirkung bei der Abklärung der versicherungsmässigen Voraussetzungen;
-- b.[^291] die Berechnung der Renten, Taggelder, Einarbeitungszuschüsse und Entschädigungen für Betreuungskosten;
-- c.[^292] die Auszahlung der Renten, Taggelder, Einarbeitungszuschüsse, Entschädigungen für Betreuungskosten sowie, für Volljährige, die Auszahlung der Hilflosenentschädigungen.
+- b.[^293] die Berechnung der Renten, Taggelder, Einarbeitungszuschüsse und Entschädigungen für Betreuungskosten;
+- c.[^294] die Auszahlung der Renten, Taggelder, Einarbeitungszuschüsse, Entschädigungen für Betreuungskosten sowie, für Volljährige, die Auszahlung der Hilflosenentschädigungen.
 
 <sup>2</sup> Im Übrigen ist Artikel 63 AHVG sinngemäss anwendbar.
 
-<sup>3</sup> Der Bundesrat kann Vorschriften über die Erledigung von Streitigkeiten bezüglich der örtlichen Zuständigkeit erlassen und dabei von Artikel 35 ATSG[^293] abweichen.[^294]
+<sup>3</sup> Der Bundesrat kann Vorschriften über die Erledigung von Streitigkeiten bezüglich der örtlichen Zuständigkeit erlassen und dabei von Artikel 35 ATSG[^295] abweichen.[^296]
 
 ###### Art. 61 Zusammenarbeit
 
 Der Bundesrat regelt die Zusammenarbeit zwischen den IV-Stellen und den Organen der Alters- und Hinterlassenenversicherung.
 
-###### Art. 62–63[^295]
+###### Art. 62–63[^297]
 
-### C.[^296] Die Aufsicht des Bundes
+### C.[^298] Die Aufsicht des Bundes
 
-###### Art. 64[^297] Grundsatz
+###### Art. 64[^299] Grundsatz
 
-<sup>1</sup> Der Bund überwacht den Vollzug dieses Gesetzes durch die IV-Stellen und sorgt für dessen einheitliche Anwendung. Artikel 72 AHVG[^298] ist sinngemäss anwendbar.
+<sup>1</sup> Der Bund überwacht den Vollzug dieses Gesetzes durch die IV-Stellen und sorgt für dessen einheitliche Anwendung. Artikel 72 AHVG[^300] ist sinngemäss anwendbar.
 
 <sup>2</sup> Für die Aufsicht über die Organe der AHV beim Vollzug dieses Gesetzes finden die Vorschriften des AHVG sinngemäss Anwendung.
 
-###### Art. 64a[^299] Aufsicht durch das Bundesamt
+###### Art. 64a[^301] Aufsicht durch das Bundesamt
 
 <sup>1</sup>
 
@@ -1079,50 +1083,50 @@ Das Bundesamt übt die fachliche Aufsicht über die IV-Stellen und über die reg
 
 <sup>2</sup> Das Bundesamt übt die administrative Aufsicht über die IV-Stellen einschliesslich der regionalen ärztlichen Dienste aus. Es gibt insbesondere Kriterien vor, um die Wirksamkeit, Qualität und Einheitlichkeit der Erfüllung der Aufgaben nach den Artikeln 57 und 59 Absatz 2<sup>bis</sup> zu gewährleisten, und überprüft die Einhaltung dieser Kriterien.
 
-###### Art. 65[^300] Eidgenössische AHV/IV-Kommission
+###### Art. 65[^302] Eidgenössische AHV/IV-Kommission
 
-Die Eidgenössische Kommission für die Alters‑, Hinterlassenen- und Invalidenversicherung ist im Rahmen von Artikel 73 AHVG[^301] auch für Grundsatzfragen der Invalidenversicherung zuständig. Sie umfasst auch Vertreter der Behinderten und der Invalidenhilfe.
+Die Eidgenössische Kommission für die Alters‑, Hinterlassenen- und Invalidenversicherung ist im Rahmen von Artikel 73 AHVG[^303] auch für Grundsatzfragen der Invalidenversicherung zuständig. Sie umfasst auch Vertreter der Behinderten und der Invalidenhilfe.
 
-### D.[^302] Verschiedene Bestimmungen
+### D.[^304] Verschiedene Bestimmungen
 
-###### Art. 66[^303] Anwendbare Bestimmungen des AHVG
+###### Art. 66[^305] Anwendbare Bestimmungen des AHVG
 
-Soweit dieses Gesetz nichts Abweichendes bestimmt, finden die Vorschriften des AHVG[^304] sinngemäss Anwendung auf die Informationssysteme, die Bearbeitung von Personendaten, die Arbeitgeber, die Ausgleichskassen, den Abrechnungs- und Zahlungsverkehr, die Buchführung, die Kassenrevisionen und Arbeitgeberkontrollen, die Deckung der Verwaltungskosten, die Kostenübernahme und Posttaxen, die Zentrale Ausgleichsstelle und die Versichertennummer.[^305] Die Haftung für Schäden richtet sich nach Artikel 78 ATSG[^306] und sinngemäss nach den Artikeln 52, 70 und 71*a* AHVG.
+Soweit dieses Gesetz nichts Abweichendes bestimmt, finden die Vorschriften des AHVG[^306] sinngemäss Anwendung auf die Informationssysteme, die Bearbeitung von Personendaten, die Arbeitgeber, die Ausgleichskassen, den Abrechnungs- und Zahlungsverkehr, die Buchführung, die Kassenrevisionen und Arbeitgeberkontrollen, die Deckung der Verwaltungskosten, die Kostenübernahme und Posttaxen, die Zentrale Ausgleichsstelle und die Versichertennummer.[^307] Die Haftung für Schäden richtet sich nach Artikel 78 ATSG[^308] und sinngemäss nach den Artikeln 52, 70 und 71*a* AHVG.
 
-###### Art. 66a[^307] Datenbekanntgabe
+###### Art. 66a[^309] Datenbekanntgabe
 
 <sup>1</sup>
 
-Sofern kein überwiegendes Privatinteresse entgegensteht, dürfen Organe, die mit der Durchführung sowie der Kontrolle oder der Beaufsichtigung der Durchführung dieses Gesetzes betraut sind, Daten in Abweichung von der Schweigepflicht nach Artikel 33 ATSG[^308] bekannt geben:
+Sofern kein überwiegendes Privatinteresse entgegensteht, dürfen Organe, die mit der Durchführung sowie der Kontrolle oder der Beaufsichtigung der Durchführung dieses Gesetzes betraut sind, Daten in Abweichung von der Schweigepflicht nach Artikel 33 ATSG[^310] bekannt geben:
 
 - a. Steuerbehörden, wenn die Daten sich auf die Ausrichtung von IV-Renten beziehen und für die Anwendung der Steuergesetze erforderlich sind;
-- b. den mit der Durchführung des Bundesgesetzes vom 12. Juni 1959[^309] über den Wehrpflichtersatz betrauten Behörden, nach Artikel 24 des genannten Gesetzes;
-- c.[^310] dem Nachrichtendienst des Bundes (NDB) oder den Sicherheitsorganen der Kantone zuhanden des NDB, wenn eine konkrete Bedrohung der inneren oder äusseren Sicherheit nach Artikel 19 Absatz 2 des Nachrichtendienstgesetzes vom 25. September 2015[^311] gegeben ist;
-- d.[^312] der Zentralen Ausgleichsstelle (Art. 71 AHVG[^313]), wenn medizinische Daten zum Zweck der Erfassung und Bearbeitung von Leistungsanträgen sowie deren Weiterleitung ins Ausland aufgrund von zwischenstaatlichen Vereinbarungen nötig sind.
+- b. den mit der Durchführung des Bundesgesetzes vom 12. Juni 1959[^311] über den Wehrpflichtersatz betrauten Behörden, nach Artikel 24 des genannten Gesetzes;
+- c.[^312] dem Nachrichtendienst des Bundes (NDB) oder den Sicherheitsorganen der Kantone zuhanden des NDB, wenn eine konkrete Bedrohung der inneren oder äusseren Sicherheit nach Artikel 19 Absatz 2 des Nachrichtendienstgesetzes vom 25. September 2015[^313] gegeben ist;
+- d.[^314] der Zentralen Ausgleichsstelle (Art. 71 AHVG[^315]), wenn medizinische Daten zum Zweck der Erfassung und Bearbeitung von Leistungsanträgen sowie deren Weiterleitung ins Ausland aufgrund von zwischenstaatlichen Vereinbarungen nötig sind.
 
-<sup>2</sup> Im Übrigen ist Artikel 50*a* AHVG[^314] mit seinen Abweichungen vom ATSG sinngemäss anwendbar.
+<sup>2</sup> Im Übrigen ist Artikel 50*a* AHVG[^316] mit seinen Abweichungen vom ATSG sinngemäss anwendbar.
 
-###### Art. 66b[^315] Abrufverfahren
+###### Art. 66b[^317] Abrufverfahren
 
-<sup>1</sup> Die Zentrale Ausgleichsstelle (Art. 71 AHVG[^316]) führt ein Register der Bezüger und Bezügerinnen von Sachleistungen sowie ein Verzeichnis der diese Leistungen betreffenden Rechnungen. Das Register und das Verzeichnis dienen dazu, die Kosten dieser Leistungen zu vergüten.
+<sup>1</sup> Die Zentrale Ausgleichsstelle (Art. 71 AHVG[^318]) führt ein Register der Bezüger und Bezügerinnen von Sachleistungen sowie ein Verzeichnis der diese Leistungen betreffenden Rechnungen. Das Register und das Verzeichnis dienen dazu, die Kosten dieser Leistungen zu vergüten.
 
 <sup>2</sup> Dieses Register und dieses Verzeichnis sind den IV-Stellen, den Ausgleichskassen und dem zuständigen Bundesamt durch Abrufverfahren für diejenigen Daten zugänglich, die für die Erfüllung der ihnen durch dieses Gesetz und das AHVG übertragenen Aufgaben erforderlich sind.
 
-<sup>2bis</sup> Die Zentrale Ausgleichsstelle führt ein Informationssystem zur Feststellung der aufgrund von zwischenstaatlichen Vereinbarungen vorgesehenen Leistungen. Das Informationssystem dient der Erfassung und Bearbeitung von Leistungsanträgen durch die zuständigen IV-Stellen und Ausgleichskassen.[^317]
+<sup>2bis</sup> Die Zentrale Ausgleichsstelle führt ein Informationssystem zur Feststellung der aufgrund von zwischenstaatlichen Vereinbarungen vorgesehenen Leistungen. Das Informationssystem dient der Erfassung und Bearbeitung von Leistungsanträgen durch die zuständigen IV-Stellen und Ausgleichskassen.[^319]
 
-<sup>2ter</sup> Das Informationssystem ist den IV-Stellen und den Ausgleichskassen durch Abrufverfahren für diejenigen Daten zugänglich, die für die Erfüllung der ihnen durch dieses Gesetz, das AHVG und zwischenstaatliche Vereinbarungen übertragenen Aufgaben erforderlich sind.[^318]
+<sup>2ter</sup> Das Informationssystem ist den IV-Stellen und den Ausgleichskassen durch Abrufverfahren für diejenigen Daten zugänglich, die für die Erfüllung der ihnen durch dieses Gesetz, das AHVG und zwischenstaatliche Vereinbarungen übertragenen Aufgaben erforderlich sind.[^320]
 
 <sup>3</sup> Der Bundesrat regelt die Verantwortung für den Datenschutz, die zu erfassenden Daten und deren Aufbewahrungsfristen, den Zugriff auf die Daten, die Zusammenarbeit zwischen den Benützern und Benützerinnen sowie die Datensicherheit.
 
-###### Art. 66c[^319] Leistungsfähigkeit zum Führen von Motorfahrzeugen[^320]
+###### Art. 66c[^321] Leistungsfähigkeit zum Führen von Motorfahrzeugen[^322]
 
-<sup>1</sup> Zweifelt die IV-Stelle, dass die versicherte Person über die körperliche oder geistige Leistungsfähigkeit verfügt, die zum sicheren Führen von Motorfahrzeugen oder von Schiffen oder zum sicheren Ausüben eines nautischen Dienstes an Bord eines Schiffes notwendig ist, so kann sie die versicherte Person der zuständigen kantonalen Behörde (Art. 22 des Strassenverkehrsgesetzes vom 19. Dez. 1958[^321] und Art. 17*b* Abs. 4 des BG vom 3. Okt. 1975[^322] über die Binnenschifffahrt) melden.[^323]
+<sup>1</sup> Zweifelt die IV-Stelle, dass die versicherte Person über die körperliche oder geistige Leistungsfähigkeit verfügt, die zum sicheren Führen von Motorfahrzeugen oder von Schiffen oder zum sicheren Ausüben eines nautischen Dienstes an Bord eines Schiffes notwendig ist, so kann sie die versicherte Person der zuständigen kantonalen Behörde (Art. 22 des Strassenverkehrsgesetzes vom 19. Dez. 1958[^323] und Art. 17*b* Abs. 4 des BG vom 3. Okt. 1975[^324] über die Binnenschifffahrt) melden.[^325]
 
 <sup>2</sup> Die IV-Stelle informiert die versicherte Person über diese Meldung.
 
 <sup>3</sup> Auf Anfrage stellt die IV-Stelle der kantonalen Behörde die entsprechenden Unterlagen im Einzelfall zu.
 
-###### Art. 67[^324] Kostenvergütung
+###### Art. 67[^326] Kostenvergütung
 
 <sup>1</sup>
 
@@ -1133,7 +1137,7 @@ Die Versicherung vergütet folgende Kosten:
 
 <sup>2</sup> Das Eidgenössische Departement des Innern bestimmt die anrechenbaren Kosten des Bundesamtes.
 
-###### Art. 68[^325] Wissenschaftliche Auswertungen
+###### Art. 68[^327] Wissenschaftliche Auswertungen
 
 <sup>1</sup>
 
@@ -1146,23 +1150,23 @@ Der Bund erstellt wissenschaftliche Auswertungen über die Umsetzung dieses Gese
 
 <sup>2</sup> Die Versicherung vergütet dem Bund die Kosten, die sich aus der Erfüllung der Aufgaben nach Absatz 1 ergeben.
 
-###### Art. 68<sup>bis</sup>[^326] Interinstitutionelle Zusammenarbeit
+###### Art. 68<sup>bis</sup>[^328] Interinstitutionelle Zusammenarbeit
 
 <sup>1</sup>
 
 Um Versicherten, die zur Früherfassung gemeldet sind oder sich bei der IV‑Stelle zum Leistungsbezug angemeldet haben und deren Erwerbsfähigkeit untersucht wird, den Zugang zu den geeigneten Eingliederungsmassnahmen der Invalidenversicherung, der Arbeitslosenversicherung oder der Kantone zu erleichtern, arbeiten die IV-Stellen eng zusammen mit:
 
 - a. Versicherungsträgern und Durchführungsorganen der Sozialversicherungen;
-- b. privaten Versicherungseinrichtungen, die dem Versicherungsaufsichtsgesetz vom 17. Dezember 2004[^327] unterstehen;
-- c. Einrichtungen der beruflichen Vorsorge, die dem Freizügigkeitsgesetz vom 17. Dezember 1993[^328] unterstehen;
+- b. privaten Versicherungseinrichtungen, die dem Versicherungsaufsichtsgesetz vom 17. Dezember 2004[^329] unterstehen;
+- c. Einrichtungen der beruflichen Vorsorge, die dem Freizügigkeitsgesetz vom 17. Dezember 1993[^330] unterstehen;
 - d. kantonalen Durchführungsstellen, die für die Förderung der beruflichen Eingliederung zuständig sind;
 - e. Durchführungsorganen der kantonalen Sozialhilfegesetze;
-- e<sup>bis</sup>.[^329] öffentlichen und privaten Durchführungsorganen der Asyl-, Ausländer- und Integrationsgesetzgebung;
+- e<sup>bis</sup>.[^331] öffentlichen und privaten Durchführungsorganen der Asyl-, Ausländer- und Integrationsgesetzgebung;
 - f. anderen öffentlichen und privaten Institutionen, die für die Eingliederung der Versicherten wichtig sind.
 
 <sup>2</sup>
 
-Die IV-Stellen, die Versicherungsträger und die Durchführungsorgane der Sozialversicherungen sind gegenseitig von der Schweigepflicht (Art. 33 ATSG[^330]) entbunden, sofern:
+Die IV-Stellen, die Versicherungsträger und die Durchführungsorgane der Sozialversicherungen sind gegenseitig von der Schweigepflicht (Art. 33 ATSG[^332]) entbunden, sofern:
 
 - a. die betroffenen Versicherungsträger und Durchführungsorgane der Sozialversicherungen jeweils über eine entsprechende formellgesetzliche Grundlage verfügen;
 - b. kein überwiegendes Privatinteresse entgegensteht; und
@@ -1173,27 +1177,27 @@ Die IV-Stellen, die Versicherungsträger und die Durchführungsorgane der Sozial
 
 <sup>3</sup> Die Schweigepflicht der IV-Stellen entfällt unter den Voraussetzungen von Absatz 2 Buchstaben b und c auch gegenüber Einrichtungen, kantonalen Durchführungsstellen und Institutionen nach Absatz 1 Buchstaben b–f, sofern diese jeweils über eine formellgesetzliche Grundlage verfügen und den IV-Stellen Gegenrecht gewähren.
 
-<sup>4</sup> Der Datenaustausch nach den Absätzen 2 und 3 darf in Abweichung von Artikel 32 ATSG und Artikel 50*a* Absatz 1 AHVG[^331] im Einzelfall auch mündlich erfolgen. Die betroffene Person ist anschliessend über den erfolgten Datenaustausch und dessen Inhalt zu informieren.
+<sup>4</sup> Der Datenaustausch nach den Absätzen 2 und 3 darf in Abweichung von Artikel 32 ATSG und Artikel 50*a* Absatz 1 AHVG[^333] im Einzelfall auch mündlich erfolgen. Die betroffene Person ist anschliessend über den erfolgten Datenaustausch und dessen Inhalt zu informieren.
 
 <sup>5</sup> Erlässt eine IV-Stelle eine Verfügung, welche den Leistungsbereich einer Einrichtung oder kantonalen Durchführungsstelle nach Absatz 1 Buchstaben b–f berührt, so hat sie diesen eine Kopie der Verfügung zuzustellen.
 
-###### Art. 68<sup>ter</sup>[^332] Gesamtschweizerische Information über die <br>Versicherungsleistungen
+###### Art. 68<sup>ter</sup>[^334] Gesamtschweizerische Information über die <br>Versicherungsleistungen
 
 <sup>1</sup> Der Bund sorgt für eine allgemeine, gesamtschweizerische Information über die Leistungen der Versicherung. Der Bundesrat erlässt die notwendigen Bestimmungen über die Art und Weise der Information.
 
 <sup>2</sup> Die Versicherung vergütet dem Bund die Kosten, die sich aus der Erfüllung der Aufgaben nach Absatz 1 ergeben.
 
-###### Art. 68<sup>quater</sup>[^333] Pilotversuche
+###### Art. 68<sup>quater</sup>[^335] Pilotversuche
 
-<sup>1</sup> Das Bundesamt kann zum Zweck der Eingliederung befristete Pilotversuche bewilligen, die von den Bestimmungen dieses Gesetzes abweichen können[^334]. Es hört vorgängig die Eidgenössische Kommission für die Alters-, Hinterlassenen- und Invalidenversicherung an.
+<sup>1</sup> Das Bundesamt kann zum Zweck der Eingliederung befristete Pilotversuche bewilligen, die von den Bestimmungen dieses Gesetzes abweichen können[^336]. Es hört vorgängig die Eidgenössische Kommission für die Alters-, Hinterlassenen- und Invalidenversicherung an.
 
 <sup>2</sup> Es kann die Bewilligung für Pilotversuche, die sich bewährt haben, um höchstens vier Jahre verlängern.
 
 <sup>3</sup> Für die Finanzierung können Mittel der Versicherung herangezogen werden.
 
-###### Art. 68<sup>quinquies</sup>[^335] Haftung für Schäden bei einem Arbeitsversuch
+###### Art. 68<sup>quinquies</sup>[^337] Haftung für Schäden bei einem Arbeitsversuch
 
-<sup>1</sup> Schädigt eine versicherte Person während eines Arbeitsversuchs nach Artikel 18*a* den Einsatzbetrieb und kann dieser in sinngemässer Anwendung von Artikel 321*e* OR[^336] einen Schadenersatz beanspruchen, so haftet die Invalidenversicherung für den Schaden.
+<sup>1</sup> Schädigt eine versicherte Person während eines Arbeitsversuchs nach Artikel 18*a* den Einsatzbetrieb und kann dieser in sinngemässer Anwendung von Artikel 321*e* OR[^338] einen Schadenersatz beanspruchen, so haftet die Invalidenversicherung für den Schaden.
 
 <sup>2</sup> Schädigt die versicherte Person während eines Arbeitsversuchs einen Dritten, so haftet der Einsatzbetrieb wie für das Verhalten seiner Arbeitnehmerinnen und Arbeitnehmer. Er kann auf die Invalidenversicherung Rückgriff nehmen, sofern die versicherte Person bei sinngemässer Anwendung von Artikel 321*e* OR ersatzpflichtig würde.
 
@@ -1210,87 +1214,87 @@ Die zuständige IV-Stelle entscheidet durch Verfügung über:
 
 ## Fünfter Abschnitt: Die Rechtspflege- und Strafbestimmungen
 
-###### Art. 69[^337] Besonderheiten der Rechtspflege
+###### Art. 69[^339] Besonderheiten der Rechtspflege
 
 <sup>1</sup>
 
-In Abweichung von den Artikeln 52 und 58 ATSG[^338] sind die nachstehenden Verfügungen wie folgt anfechtbar:
+In Abweichung von den Artikeln 52 und 58 ATSG[^340] sind die nachstehenden Verfügungen wie folgt anfechtbar:
 
 - a. Verfügungen der kantonalen IV-Stellen: direkt vor dem Versicherungsgericht am Ort der IV-Stelle;
-- b.[^339] Verfügungen der IV-Stelle für Versicherte im Ausland: direkt beim Bundesverwaltungsgericht.[^340]
+- b.[^341] Verfügungen der IV-Stelle für Versicherte im Ausland: direkt beim Bundesverwaltungsgericht.[^342]
 
-<sup>1bis</sup> Das Beschwerdeverfahren bei Streitigkeiten über IV-Leistungen vor dem kantonalen Versicherungsgericht ist kostenpflichtig.[^341] Die Kosten werden nach dem Verfahrensaufwand und unabhängig vom Streitwert im Rahmen von 200–1000 Franken festgelegt.[^342]
+<sup>1bis</sup> Das Beschwerdeverfahren bei Streitigkeiten über IV-Leistungen vor dem kantonalen Versicherungsgericht ist kostenpflichtig.[^343] Die Kosten werden nach dem Verfahrensaufwand und unabhängig vom Streitwert im Rahmen von 200–1000 Franken festgelegt.[^344]
 
-<sup>2</sup> Absatz 1<sup>bis</sup> sowie Artikel 85<sup>bis</sup> Absatz 3 AHVG[^343] gelten sinngemäss für das Verfahren vor dem Bundesverwaltungsgericht.[^344]
+<sup>2</sup> Absatz 1<sup>bis</sup> sowie Artikel 85<sup>bis</sup> Absatz 3 AHVG[^345] gelten sinngemäss für das Verfahren vor dem Bundesverwaltungsgericht.[^346]
 
-<sup>3</sup> Gegen Entscheide der kantonalen Schiedsgerichte nach Artikel 27<sup>bis</sup> kann nach Massgabe des Bundesgerichtsgesetzes vom 17. Juni 2005[^345] beim Bundesgericht Beschwerde geführt werden.[^346]
+<sup>3</sup> Gegen Entscheide der kantonalen Schiedsgerichte nach Artikel 27<sup>bis</sup> kann nach Massgabe des Bundesgerichtsgesetzes vom 17. Juni 2005[^347] beim Bundesgericht Beschwerde geführt werden.[^348]
 
 ###### Art. 70 Strafbestimmungen
 
-Die Artikel 87–91 AHVG[^347] finden Anwendung auf Personen, die in einer in diesen Bestimmungen umschriebenen Weise die Vorschriften der Invalidenversicherung verletzen.
+Die Artikel 87–91 AHVG[^349] finden Anwendung auf Personen, die in einer in diesen Bestimmungen umschriebenen Weise die Vorschriften der Invalidenversicherung verletzen.
 
 # Zweiter Teil: Die Förderung der Invalidenhilfe
 
 ## I. ...
 
-###### Art. 71[^348]
+###### Art. 71[^350]
 
 ## II. Die Beiträge an Institutionen
 
-###### Art. 72[^349]
+###### Art. 72[^351]
 
-###### Art. 73[^350]
+###### Art. 73[^352]
 
-###### Art. 74 Organisationen der privaten Invalidenhilfe[^351]
+###### Art. 74 Organisationen der privaten Invalidenhilfe[^353]
 
 <sup>1</sup>
 
-Die Versicherung gewährt den sprachregional oder national tätigen Dachorganisationen der privaten Invalidenfachhilfe oder Invalidenselbsthilfe Beiträge, insbesondere an die Kosten der Durchführung folgender Aufgaben:[^352]
+Die Versicherung gewährt den sprachregional oder national tätigen Dachorganisationen der privaten Invalidenfachhilfe oder Invalidenselbsthilfe Beiträge, insbesondere an die Kosten der Durchführung folgender Aufgaben:[^354]
 
 - a. Beratung und Betreuung Invalider;
 - b. Beratung der Angehörigen Invalider;
 - c. Kurse zur Ertüchtigung Invalider;
-- d. ...[^353]
+- d. ...[^355]
 
-<sup>2</sup> Die Beiträge werden weiterhin ausgerichtet, wenn die betroffenen Invaliden das Rentenalter der AHV erreichen.[^354]
+<sup>2</sup> Die Beiträge werden weiterhin ausgerichtet, wenn die betroffenen Invaliden das Rentenalter der AHV erreichen.[^356]
 
 ###### Art. 75 Gemeinsame Bestimmungen
 
-<sup>1</sup> Der Bundesrat setzt die Höchstgrenzen der Beiträge nach Artikel 74 fest.[^355] Er kann deren Ausrichtung von weiteren Voraussetzungen abhängig machen oder mit Auflagen verbinden. Das Bundesamt regelt die Berechnung der Beiträge und die Einzelheiten der Anspruchsvoraussetzungen.[^356]
+<sup>1</sup> Der Bundesrat setzt die Höchstgrenzen der Beiträge nach Artikel 74 fest.[^357] Er kann deren Ausrichtung von weiteren Voraussetzungen abhängig machen oder mit Auflagen verbinden. Das Bundesamt regelt die Berechnung der Beiträge und die Einzelheiten der Anspruchsvoraussetzungen.[^358]
 
-<sup>2</sup> Soweit auf Grund anderer Bundesgesetze Beiträge an Aufwendungen im Sinne von Artikel 74 gewährt werden, entfällt ein Anspruch auf Beiträge der Versicherung.[^357]
+<sup>2</sup> Soweit auf Grund anderer Bundesgesetze Beiträge an Aufwendungen im Sinne von Artikel 74 gewährt werden, entfällt ein Anspruch auf Beiträge der Versicherung.[^359]
 
-###### Art. 75<sup>bis</sup>[^358]
+###### Art. 75<sup>bis</sup>[^360]
 
 ## III. ...
 
-###### Art. 76[^359]
+###### Art. 76[^361]
 
 # Dritter Teil: Die Finanzierung
 
-## Erster Abschnitt: Die Aufbringung der Mittel[^360]
+## Erster Abschnitt: Die Aufbringung der Mittel[^362]
 
-###### Art. 77 Grundsatz[^361]
+###### Art. 77 Grundsatz[^363]
 
 <sup>1</sup>
 
-Die aufgrund dieses Gesetzes zu erbringenden Leistungen werden finanziert durch:[^362]
+Die aufgrund dieses Gesetzes zu erbringenden Leistungen werden finanziert durch:[^364]
 
 - a. die Beiträge der Versicherten und der Arbeitgeber gemäss den Artikeln 2 und 3;
-- b.[^363] die Beiträge des Bundes;
-- [tab] b<sup>bis</sup>.[^364] Einnahmen, die sich aus der für die Versicherung bestimmten Anhebung der Mehrwertsteuersätze ergeben;
-- c.[^365] die Vermögenserträge des Ausgleichsfonds der Invalidenversicherung nach Artikel 79;
-- d.[^366] die Einnahmen aus dem Rückgriff auf haftpflichtige Dritte.
+- b.[^365] die Beiträge des Bundes;
+- [tab] b<sup>bis</sup>.[^366] Einnahmen, die sich aus der für die Versicherung bestimmten Anhebung der Mehrwertsteuersätze ergeben;
+- c.[^367] die Vermögenserträge des Ausgleichsfonds der Invalidenversicherung nach Artikel 79;
+- d.[^368] die Einnahmen aus dem Rückgriff auf haftpflichtige Dritte.
 
-<sup>2</sup> Die Hilflosenentschädigung und die ausserordentlichen Renten werden ausschliesslich durch den Bund finanziert.[^367]
+<sup>2</sup> Die Hilflosenentschädigung und die ausserordentlichen Renten werden ausschliesslich durch den Bund finanziert.[^369]
 
-###### Art. 78[^368] Bundesbeitrag
+###### Art. 78[^370] Bundesbeitrag
 
-<sup>1</sup> Der Ausgangswert des Bundesbeitrages beläuft sich auf 37,7 Prozent des arithmetischen Mittels der um 1,6 Prozent gekürzten Ausgaben der Versicherung in den Jahren 2010 und 2011.[^369]
+<sup>1</sup> Der Ausgangswert des Bundesbeitrages beläuft sich auf 37,7 Prozent des arithmetischen Mittels der um 1,6 Prozent gekürzten Ausgaben der Versicherung in den Jahren 2010 und 2011.[^371]
 
 <sup>2</sup> Der Ausgangswert wird jährlich an die abdiskontierte Veränderungsrate der Mehrwertsteuereinnahmen angepasst. Die Mehrwertsteuereinnahmen werden um allfällige Änderungen der Steuersätze und der Bemessungsgrundlage bereinigt.
 
-<sup>3</sup> Der Diskontierungsfaktor entspricht der Entwicklung des Quotienten aus dem jährlich zu ermittelnden Index nach Artikel 33<sup>ter</sup> Absatz 2 AHVG[^370] und dem vom Bundesamt für Statistik ermittelten Lohnindex ab 2011.
+<sup>3</sup> Der Diskontierungsfaktor entspricht der Entwicklung des Quotienten aus dem jährlich zu ermittelnden Index nach Artikel 33<sup>ter</sup> Absatz 2 AHVG[^372] und dem vom Bundesamt für Statistik ermittelten Lohnindex ab 2011.
 
 <sup>4</sup> Der Bundesbeitrag entspricht dem nach den Absätzen 2 und 3 berechneten Betrag; davon werden die Beiträge an die Hilflosenentschädigung und an die ausserordentlichen Renten nach Artikel 77 Absatz 2 abgezogen.
 
@@ -1298,42 +1302,42 @@ Die aufgrund dieses Gesetzes zu erbringenden Leistungen werden finanziert durch:
 
 <sup>6</sup> Artikel 104 AHVG ist sinngemäss anwendbar.
 
-###### Art. 78<sup>bis</sup>[^371]
+###### Art. 78<sup>bis</sup>[^373]
 
-## Zweiter Abschnitt: Der Ausgleichsfonds der Invalidenversicherung[^372]
+## Zweiter Abschnitt: Der Ausgleichsfonds der Invalidenversicherung[^374]
 
-###### Art. 79[^373] Bildung
+###### Art. 79[^375] Bildung
 
-<sup>1</sup> Unter der Bezeichnung «Ausgleichsfonds der Invalidenversicherung» (IV-Ausgleichsfonds) wird ein Fonds gebildet, dem alle Einnahmen nach Artikel 77 gutgeschrieben und alle Ausgaben nach den Artikeln 4–51, 66–68<sup>quater</sup> und 73–75 dieses Gesetzes sowie die Ausgaben aufgrund des Regresses nach den Artikeln 72–75 ATSG[^374] belastet werden.
+<sup>1</sup> Unter der Bezeichnung «Ausgleichsfonds der Invalidenversicherung» (IV-Ausgleichsfonds) wird ein Fonds gebildet, dem alle Einnahmen nach Artikel 77 gutgeschrieben und alle Ausgaben nach den Artikeln 4–51, 66–68<sup>quater</sup> und 73–75 dieses Gesetzes sowie die Ausgaben aufgrund des Regresses nach den Artikeln 72–75 ATSG[^376] belastet werden.
 
 <sup>2</sup> Der Bestand der flüssigen Mittel und der Anlagen des Ausgleichsfonds darf in der Regel nicht unter 50 Prozent einer Jahresausgabe sinken.
 
-###### Art. 79a[^375] Verwaltung
+###### Art. 79a[^377] Verwaltung
 
-Die Verwaltung des IV-Ausgleichsfonds richtet sich nach dem Ausgleichsfondsgesetz vom 16. Juni 2017[^376].
+Die Verwaltung des IV-Ausgleichsfonds richtet sich nach dem Ausgleichsfondsgesetz vom 16. Juni 2017[^378].
 
-## Dritter Abschnitt: Die Überwachung des finanziellen Gleichgewichts[^377]
+## Dritter Abschnitt: Die Überwachung des finanziellen Gleichgewichts[^379]
 
-###### Art. 80[^378] ...[^379]
+###### Art. 80[^380] ...[^381]
 
-Die Bestimmungen des AHVG[^380] betreffend die Überwachung des finanziellen Gleichgewichts sind sinngemäss anwendbar.
+Die Bestimmungen des AHVG[^382] betreffend die Überwachung des finanziellen Gleichgewichts sind sinngemäss anwendbar.
 
-# Vierter Teil:[^381] Verhältnis zum europäischen Recht
+# Vierter Teil:[^383] Verhältnis zum europäischen Recht
 
-###### Art. 80a[^382]
+###### Art. 80a[^384]
 
 <sup>1</sup>
 
-In Bezug auf Personen, für die die Rechtsvorschriften der sozialen Sicherheit der Schweiz oder eines oder mehrerer EU-Mitgliedstaaten gelten oder galten und die Staatsangehörige der Schweiz oder eines EU-Mitgliedstaates sind, auf Flüchtlinge oder Staatenlose mit Wohnort in der Schweiz oder einem EU-Mitgliedstaat sowie auf die Familienangehörigen und Hinterlassenen dieser Personen sind auf die Leistungen im Geltungsbereich des vorliegenden Gesetzes folgende Erlasse in der für die Schweiz verbindlichen Fassung von Anhang II, Abschnitt A, des Abkommens vom 21. Juni 1999[^383] zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit (Freizügigkeitsabkommen) anwendbar:
+In Bezug auf Personen, für die die Rechtsvorschriften der sozialen Sicherheit der Schweiz oder eines oder mehrerer EU-Mitgliedstaaten gelten oder galten und die Staatsangehörige der Schweiz oder eines EU-Mitgliedstaates sind, auf Flüchtlinge oder Staatenlose mit Wohnort in der Schweiz oder einem EU-Mitgliedstaat sowie auf die Familienangehörigen und Hinterlassenen dieser Personen sind auf die Leistungen im Geltungsbereich des vorliegenden Gesetzes folgende Erlasse in der für die Schweiz verbindlichen Fassung von Anhang II, Abschnitt A, des Abkommens vom 21. Juni 1999[^385] zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit (Freizügigkeitsabkommen) anwendbar:
 
-- a. Verordnung (EG) Nr. 883/2004[^384];
-- b. Verordnung (EG) Nr. 987/2009[^385];
-- c. Verordnung (EWG) Nr. 1408/71[^386];
-- d. Verordnung (EWG) Nr. 574/72[^387].
+- a. Verordnung (EG) Nr. 883/2004[^386];
+- b. Verordnung (EG) Nr. 987/2009[^387];
+- c. Verordnung (EWG) Nr. 1408/71[^388];
+- d. Verordnung (EWG) Nr. 574/72[^389].
 
 <sup>2</sup>
 
-In Bezug auf Personen, für die die Rechtsvorschriften der sozialen Sicherheit der Schweiz, Islands, Norwegens oder Liechtensteins gelten oder galten und die Staatsangehörige der Schweiz, Islands, Norwegens oder Liechtensteins sind oder die als Flüchtlinge oder Staatenlose Wohnort in der Schweiz oder auf dem Gebiet Islands, Norwegens oder Liechtensteins haben, sowie auf die Familienangehörigen und Hinterlassenen dieser Personen sind auf die Leistungen im Geltungsbereich des vorliegenden Gesetzes folgende Erlasse in der für die Schweiz verbindlichen Fassung von Anlage 2 zu Anhang K des Übereinkommens vom 4. Januar 1960<sup>[^388]</sup> zur Errichtung der Europäischen Freihandelsassoziation (EFTA-Übereinkommen) anwendbar:
+In Bezug auf Personen, für die die Rechtsvorschriften der sozialen Sicherheit der Schweiz, Islands, Norwegens oder Liechtensteins gelten oder galten und die Staatsangehörige der Schweiz, Islands, Norwegens oder Liechtensteins sind oder die als Flüchtlinge oder Staatenlose Wohnort in der Schweiz oder auf dem Gebiet Islands, Norwegens oder Liechtensteins haben, sowie auf die Familienangehörigen und Hinterlassenen dieser Personen sind auf die Leistungen im Geltungsbereich des vorliegenden Gesetzes folgende Erlasse in der für die Schweiz verbindlichen Fassung von Anlage 2 zu Anhang K des Übereinkommens vom 4. Januar 1960<sup>[^390]</sup> zur Errichtung der Europäischen Freihandelsassoziation (EFTA-Übereinkommen) anwendbar:
 
 - a. Verordnung (EG) Nr. 883/2004;
 - b. Verordnung (EG) Nr. 987/2009;
@@ -1344,69 +1348,69 @@ In Bezug auf Personen, für die die Rechtsvorschriften der sozialen Sicherheit d
 
 <sup>4</sup> Die Ausdrücke «Mitgliedstaaten der Europäischen Union», «Mitgliedstaaten der Europäischen Gemeinschaft», «Staaten der Europäischen Union» und «Staaten der Europäischen Gemeinschaft» im vorliegenden Gesetz bezeichnen die Staaten, für die das Freizügigkeitsabkommen gilt.
 
-# Fünfter Teil:[^389] Schluss- und Übergangsbestimmungen
+# Fünfter Teil:[^391] Schluss- und Übergangsbestimmungen
 
-###### Art. 81[^390]
+###### Art. 81[^392]
 
-###### Art. 82[^391]
+###### Art. 82[^393]
 
 ###### Art. 83
 
-<sup>1</sup> ...[^392]
+<sup>1</sup> ...[^394]
 
-<sup>2</sup> ...[^393]
+<sup>2</sup> ...[^395]
 
-###### Art. 84[^394]
+###### Art. 84[^396]
 
 ###### Art. 85 Übergangsbestimmung
 
 <sup>1</sup> Vor dem Inkrafttreten dieses Gesetzes invalid gewordene Personen sind nach Massgabe der gesetzlichen Bestimmungen anspruchsberechtigt. Dabei wird angenommen, die Invalidität sei im Zeitpunkt des Inkrafttretens dieses Gesetzes eingetreten.
 
-<sup>2–3</sup> ...[^395]
+<sup>2–3</sup> ...[^397]
 
 ###### Art. 86 Inkrafttreten und Vollzug
 
 <sup>1</sup> Der Bundesrat bestimmt das Inkrafttreten. Er ist befugt, alle Massnahmen für die rechtzeitige Einführung der Versicherung zu treffen.
 
-<sup>2</sup> Der Bundesrat ist mit dem Vollzug beauftragt und erlässt die hiezu erforderlichen Verordnungen. Er kann die Kompetenz zum Erlass solcher Bestimmungen an das Bundesamt weiterdelegieren.[^396]
+<sup>2</sup> Der Bundesrat ist mit dem Vollzug beauftragt und erlässt die hiezu erforderlichen Verordnungen. Er kann die Kompetenz zum Erlass solcher Bestimmungen an das Bundesamt weiterdelegieren.[^398]
 
-Datum des Inkrafttretens: [^397] 1. Jan. 1960
+Datum des Inkrafttretens: [^399] 1. Jan. 1960
 
 Art. 27 Abs. 1 und 2, 53–59, 60 Abs. 2, 62, 64, 66, 67 Abs. 1, 81, 84: 15. Oktober 1959
 
-# Schlussbestimmungen der Änderung vom 24. Juni 1977[^398] <br>(9. AHV-Revision)
+# Schlussbestimmungen der Änderung vom 24. Juni 1977[^400] <br>(9. AHV-Revision)
 
 ## a. ...
 
-## b. ...[^399]
+## b. ...[^401]
 
 ## c. ...
 
-## d. ...[^400]
+## d. ...[^402]
 
-## e.[^401] Haftung der Versicherung und Anwendung des Rückgriffs auf <br>haftpflichtige Dritte
+## e.[^403] Haftung der Versicherung und Anwendung des Rückgriffs auf <br>haftpflichtige Dritte
 
-Artikel 11 IVG und die Artikel 72–75 ATSG[^402] gelten für Fälle, in denen das ersatzbegründende Ereignis nach dem Inkrafttreten dieser Bestimmungen eingetreten ist.
+Artikel 11 IVG und die Artikel 72–75 ATSG[^404] gelten für Fälle, in denen das ersatzbegründende Ereignis nach dem Inkrafttreten dieser Bestimmungen eingetreten ist.
 
-## f. ...[^403]
+## f. ...[^405]
 
-# Schlussbestimmungen der Änderung vom 9. Oktober 1986[^404] <br>(2. IV-Revision)
+# Schlussbestimmungen der Änderung vom 9. Oktober 1986[^406] <br>(2. IV-Revision)
 
 <sup>1</sup> Die neue Fassung von Artikel 28 gilt mit folgenden Einschränkungen von ihrem Inkrafttreten an auch für laufende Invalidenrenten.
 
 <sup>2</sup> Renten, die auf einem Invaliditätsgrad von weniger als 40 Prozent beruhen, sind innert eines Jahres seit dem Inkrafttreten dieses Gesetzes in Revision zu ziehen (Art. 41 IVG). Ergibt die Revision einen Invaliditätsgrad von mindestens 33<sup>1</sup>/<sub>3</sub> Prozent, so wird der Betrag der bisherigen Rente weiterhin ausgerichtet, solange die Voraussetzungen des Härtefalls erfüllt sind.
 
-<sup>3</sup> ...[^405]
+<sup>3</sup> ...[^407]
 
-# Schlussbestimmungen der Änderung vom 22. März 1991[^406] <br>(3. IV-Revision)
+# Schlussbestimmungen der Änderung vom 22. März 1991[^408] <br>(3. IV-Revision)
 
 <sup>1</sup> Die Kantone verwirklichen die neue Organisation innert drei Jahren nach Inkrafttreten dieses Gesetzes.
 
 <sup>2</sup> Sie unterbreiten ihre Erlasse und Vereinbarungen über die neue Organisation dem Bund spätestens zwei Jahre nach Inkrafttreten dieses Gesetzes zur Genehmigung.
 
-# Schlussbestimmungen der Änderung vom 7. Oktober 1994[^407] <br>(10. AHV-Revision)
+# Schlussbestimmungen der Änderung vom 7. Oktober 1994[^409] <br>(10. AHV-Revision)
 
-<sup>1</sup> Die Buchstaben c Absätze 1–9, f Absatz 2 und g Absatz 1 der Übergangsbestimmungen zum AHVG[^408] gelten sinngemäss.
+<sup>1</sup> Die Buchstaben c Absätze 1–9, f Absatz 2 und g Absatz 1 der Übergangsbestimmungen zum AHVG[^410] gelten sinngemäss.
 
 <sup>2</sup> ...
 
@@ -1414,11 +1418,11 @@ Artikel 11 IVG und die Artikel 72–75 ATSG[^402] gelten für Fälle, in denen d
 
 <sup>4</sup> Die Übergangsbestimmungen zu Artikel 18 Absatz 2 AHVG sind sinngemäss anwendbar.
 
-# Schlussbestimmungen der Änderung vom 23. Juni 2000[^409]
+# Schlussbestimmungen der Änderung vom 23. Juni 2000[^411]
 
-<sup>1</sup> Schweizer Bürger, die in einem Mitgliedstaat der Europäischen Gemeinschaft leben und bei Inkrafttreten dieses Gesetzes der freiwilligen Versicherung angehören, können ihr während höchstens sechs aufeinander folgenden Jahren ab dem Zeitpunkt des Inkrafttretens dieses Gesetzes weiterhin angeschlossen bleiben. Diejenigen Personen, die das 50. Altersjahr bei Inkrafttreten dieses Gesetzes bereits vollendet haben, können die Versicherung bis zum Eintritt des ordentlichen Rentenalters weiterführen.[^410]
+<sup>1</sup> Schweizer Bürger, die in einem Mitgliedstaat der Europäischen Gemeinschaft leben und bei Inkrafttreten dieses Gesetzes der freiwilligen Versicherung angehören, können ihr während höchstens sechs aufeinander folgenden Jahren ab dem Zeitpunkt des Inkrafttretens dieses Gesetzes weiterhin angeschlossen bleiben. Diejenigen Personen, die das 50. Altersjahr bei Inkrafttreten dieses Gesetzes bereits vollendet haben, können die Versicherung bis zum Eintritt des ordentlichen Rentenalters weiterführen.[^412]
 
-<sup>2</sup> Schweizer Bürger, die in einem Staat ausserhalb der Europäischen Gemeinschaft leben und zum Zeitpunkt des Inkrafttretens dieses Gesetzes der freiwilligen Versicherung angehören, können so lange versichert bleiben, als sie die Versicherungsbedingungen erfüllen.[^411]
+<sup>2</sup> Schweizer Bürger, die in einem Staat ausserhalb der Europäischen Gemeinschaft leben und zum Zeitpunkt des Inkrafttretens dieses Gesetzes der freiwilligen Versicherung angehören, können so lange versichert bleiben, als sie die Versicherungsbedingungen erfüllen.[^413]
 
 <sup>3</sup> Personen, welche im Zeitpunkt der Entstehung des Rentenanspruchs der freiwilligen Versicherung angehören, haben auch dann einen Anspruch auf eine Invalidenrente, wenn ihnen auf Grund von Artikel 6 Absatz 1<sup>bis</sup> keine Rente zustünde.
 
@@ -1426,13 +1430,13 @@ Artikel 11 IVG und die Artikel 72–75 ATSG[^402] gelten für Fälle, in denen d
 
 <sup>5</sup> Laufende Fürsorgeleistungen für invalide schweizerische Staatsangehörige im Ausland werden auch nach dem Inkrafttreten des vorliegenden Gesetzes in der Höhe des bisherigen Betrages ausgerichtet, solange sie die einkommensmässigen Voraussetzungen dafür erfüllen.
 
-# Schlussbestimmungen der Änderung vom 14. Dezember 2001[^412]
+# Schlussbestimmungen der Änderung vom 14. Dezember 2001[^414]
 
-<sup>1</sup> Personen, die in Island, Liechtenstein oder Norwegen leben und bei Inkrafttreten des Bundesgesetzes betreffend die Bestimmungen über die Personenfreizügigkeit im Abkommen vom 21. Juni 2001[^413] zur Änderung des Übereinkommens zur Errichtung der Europäischen Freihandelsassoziation der freiwilligen Versicherung angehören, können ihr während höchstens sechs aufeinander folgenden Jahren ab dem Zeitpunkt des Inkrafttretens der Änderung vom 14. Dezember 2001 weiterhin angeschlossen bleiben. Personen, die das 50. Altersjahr bei Inkrafttreten dieser Änderung bereits vollendet haben, können die Versicherung bis zu ihrem Eintritt in das ordentliche Rentenalter weiterführen.
+<sup>1</sup> Personen, die in Island, Liechtenstein oder Norwegen leben und bei Inkrafttreten des Bundesgesetzes betreffend die Bestimmungen über die Personenfreizügigkeit im Abkommen vom 21. Juni 2001[^415] zur Änderung des Übereinkommens zur Errichtung der Europäischen Freihandelsassoziation der freiwilligen Versicherung angehören, können ihr während höchstens sechs aufeinander folgenden Jahren ab dem Zeitpunkt des Inkrafttretens der Änderung vom 14. Dezember 2001 weiterhin angeschlossen bleiben. Personen, die das 50. Altersjahr bei Inkrafttreten dieser Änderung bereits vollendet haben, können die Versicherung bis zu ihrem Eintritt in das ordentliche Rentenalter weiterführen.
 
 <sup>2</sup> Laufende Fürsorgeleistungen an schweizerische Staatsangehörige in Island, Liechtenstein oder Norwegen werden auch nach dem Inkrafttreten der Änderung vom 14. Dezember 2001 im bisherigen Betrag ausgerichtet, solange die einkommensmässigen Voraussetzungen dafür erfüllt sind.
 
-# Schlussbestimmungen der Änderung vom 21. März 2003 <br>(4. IV-Revision)[^414]
+# Schlussbestimmungen der Änderung vom 21. März 2003 <br>(4. IV-Revision)[^416]
 
 ## a. Erhöhung der Hilflosenentschädigungen; Überführung der Pflegebeiträge für hilflose Minderjährige und der Beiträge an die Kosten der Hauspflege in die Hilflosenentschädigung
 
@@ -1465,7 +1469,7 @@ Die neuen Bestimmungen sind auch anwendbar auf die Taggelder für Eingliederungs
 
 <sup>2</sup> Hat die rentenberechtigte Person im Monat vor dem Inkrafttreten dieser Gesetzesänderung keinen Anspruch auf eine jährliche Ergänzungsleistung, dann wird die halbe Rente der Invalidenversicherung weiterhin ausgerichtet, solange die folgenden Voraussetzungen erfüllt sind:
 
-- a. Der Wohnsitz und der gewöhnliche Aufenthalt (Art. 13 ATSG[^415]) befinden sich in der Schweiz. Diese Voraussetzung ist auch von Angehörigen zu erfüllen, für die eine Leistung beansprucht wird.
+- a. Der Wohnsitz und der gewöhnliche Aufenthalt (Art. 13 ATSG[^417]) befinden sich in der Schweiz. Diese Voraussetzung ist auch von Angehörigen zu erfüllen, für die eine Leistung beansprucht wird.
 - b. Der Invaliditätsgrad beträgt mindestens 40, aber weniger als 50 Prozent.
 - c. Die wirtschaftliche Voraussetzung des Härtefalles nach bisherigem Recht ist erfüllt.
 - d. Die Viertelsrente und die jährliche Ergänzungsleistung sind zusammen niedriger als die halbe Rente.
@@ -1474,13 +1478,13 @@ Die neuen Bestimmungen sind auch anwendbar auf die Taggelder für Eingliederungs
 
 <sup>4</sup> Zuständig für die Prüfung des Härtefalles und die Auszahlung der Renten nach den Absätzen 2 und 3 ist die Ausgleichskasse des Wohnsitzkantons der rentenberechtigten Person. Der Bundesrat regelt die weiteren Einzelheiten des Verfahrens.
 
-## e. ...[^416]
+## e. ...[^418]
 
 ## f. Besitzstandswahrung bei laufenden ganzen Renten
 
 Laufende ganze Renten bei einem Invaliditätsgrad von mindestens 66<sup>2</sup>/3 Prozent werden nach dem Inkrafttreten dieser Gesetzesänderung für alle jene Rentenbezügerinnen und Rentenbezüger weitergeführt, welche zu diesem Zeitpunkt das 50. Altersjahr zurückgelegt haben. Alle anderen ganzen Renten bei einem Invaliditätsgrad unter 70 Prozent werden innerhalb eines Jahres nach dem Inkrafttreten dieser Gesetzesänderung einer Revision unterzogen.
 
-# Schlussbestimmungen der Änderung vom 16. Dezember 2005 <br>(Massnahmen zur Verfahrensstraffung)[^417]
+# Schlussbestimmungen der Änderung vom 16. Dezember 2005 <br>(Massnahmen zur Verfahrensstraffung)[^419]
 
 Bisheriges Recht gilt für die im Zeitpunkt des Inkrafttretens der Änderung vom 16. Dezember 2005:
 
@@ -1488,15 +1492,15 @@ Bisheriges Recht gilt für die im Zeitpunkt des Inkrafttretens der Änderung vom
 - b. bei der IV-Stelle hängigen Einsprachen;
 - c. beim kantonalen oder Eidgenössischen Versicherungsgericht oder bei der Eidgenössischen Rekurskommission für AHV- und IV-Angelegenheiten hängigen Beschwerden.
 
-# Schlussbestimmung der Änderung vom 6. Oktober 2006 <br>(5. IV-Revision)[^418]
+# Schlussbestimmung der Änderung vom 6. Oktober 2006 <br>(5. IV-Revision)[^420]
 
 *Besitzstandswahrung bei Taggeldern für laufende Eingliederungsmassna**h**men*
 
 Das nach bisherigem Recht entrichtete Taggeld wird bis zum Abschluss der Eingliederungsmassnahmen, die nach bisherigem Recht gewährt wurden, weiter entrichtet. Werden unmittelbar im Anschluss an eine nach bisherigem Recht gewährte Eingliederungsmassnahme weitere Eingliederungsmassnahmen verfügt, so wird das nach bisherigem Recht entrichtete Taggeld bis zum Abschluss dieser zusätzlichen Massnahmen weiter entrichtet.
 
-# Übergangsbestimmungen zur Änderung vom 6. Oktober 2006[^419]
+# Übergangsbestimmungen zur Änderung vom 6. Oktober 2006[^421]
 
-<sup>1</sup> Werden Bauten vor Ablauf von 25 Jahren seit der letzten Zahlung von Beiträgen nach dem bisherigen Artikel 73 zweckentfremdet oder auf eine nicht gemeinnützige Rechtsträgerschaft übertragen, so sind die Beiträge dem Ausgleichsfonds gemäss Artikel 107 AHVG[^420] zu Gunsten der Rechnung der Invalidenversicherung zurückzuerstatten.
+<sup>1</sup> Werden Bauten vor Ablauf von 25 Jahren seit der letzten Zahlung von Beiträgen nach dem bisherigen Artikel 73 zweckentfremdet oder auf eine nicht gemeinnützige Rechtsträgerschaft übertragen, so sind die Beiträge dem Ausgleichsfonds gemäss Artikel 107 AHVG[^422] zu Gunsten der Rechnung der Invalidenversicherung zurückzuerstatten.
 
 <sup>2</sup> Der zurückzuerstattende Betrag vermindert sich pro Jahr bestimmungsgemässer Verwendung um vier Prozent.
 
@@ -1505,15 +1509,15 @@ Das nach bisherigem Recht entrichtete Taggeld wird bis zum Abschluss der Einglie
 <sup>4</sup> Die Zahlungen, die nach Inkrafttreten der Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA) aufgrund bisherigen Rechts zulasten der Sonderrechnung nach Artikel 79 Absatz 2 nachschüssig zu erbringen sind, werden im ersten Jahr nach Inkrafttreten dieser Änderung wie folgt abgegolten:
 
 - a. vom Bund durch einen A-fonds-perdu-Beitrag zugunsten der Sonderrechnung im Betrag von 981 Millionen Franken;
-- b. von den Kantonen durch A-fonds-perdu-Beiträge zugunsten der Sonderrechnung im Gesamtbetrag von 490 Millionen Franken.[^421]
+- b. von den Kantonen durch A-fonds-perdu-Beiträge zugunsten der Sonderrechnung im Gesamtbetrag von 490 Millionen Franken.[^423]
 
-<sup>5</sup> Die nach Absatz 4 Buchstabe a abgegoltenen Leistungen sind vom Beitrag des Bundes nach Artikel 78 Absatz 1 ausgeschlossen. Die Gesamtbeträge nach Absatz 4 Buchstabe b werden im Anhang auf die einzelnen Kantone aufgeschlüsselt.[^422]
+<sup>5</sup> Die nach Absatz 4 Buchstabe a abgegoltenen Leistungen sind vom Beitrag des Bundes nach Artikel 78 Absatz 1 ausgeschlossen. Die Gesamtbeträge nach Absatz 4 Buchstabe b werden im Anhang auf die einzelnen Kantone aufgeschlüsselt.[^424]
 
-# Schlussbestimmungen der Änderung vom 18. März 2011 <br>(6. IV-Revision, erstes Massnahmenpaket)[^423]
+# Schlussbestimmungen der Änderung vom 18. März 2011 <br>(6. IV-Revision, erstes Massnahmenpaket)[^425]
 
 ## a. Überprüfung der Renten, die bei pathogenetisch-ätiologisch unklaren <br>syndromalen Beschwerdebildern ohne nachweisbare organische Grundlage gesprochen wurden
 
-<sup>1</sup> Renten, die bei pathogenetisch-ätiologisch unklaren syndromalen Beschwerdebildern ohne nachweisbare organische Grundlage gesprochen wurden, werden innerhalb von drei Jahren nach Inkrafttreten dieser Änderung überprüft. Sind die Voraussetzungen nach Artikel 7 ATSG[^424] nicht erfüllt, so wird die Rente herabgesetzt oder aufgehoben, auch wenn die Voraussetzungen von Artikel 17 Absatz 1 ATSG nicht erfüllt sind.
+<sup>1</sup> Renten, die bei pathogenetisch-ätiologisch unklaren syndromalen Beschwerdebildern ohne nachweisbare organische Grundlage gesprochen wurden, werden innerhalb von drei Jahren nach Inkrafttreten dieser Änderung überprüft. Sind die Voraussetzungen nach Artikel 7 ATSG[^426] nicht erfüllt, so wird die Rente herabgesetzt oder aufgehoben, auch wenn die Voraussetzungen von Artikel 17 Absatz 1 ATSG nicht erfüllt sind.
 
 <sup>2</sup> Wird die Rente herabgesetzt oder aufgehoben, so hat die Bezügerin oder der Bezüger Anspruch auf Massnahmen zur Wiedereingliederung nach Artikel 8*a*. Ein Anspruch auf eine Übergangsleistung nach Artikel 32 Absatz 1 Buchstabe c entsteht dadurch nicht.
 
@@ -1521,11 +1525,11 @@ Das nach bisherigem Recht entrichtete Taggeld wird bis zum Abschluss der Einglie
 
 <sup>4</sup> Absatz 1 findet keine Anwendung auf Personen, die im Zeitpunkt des Inkrafttretens dieser Änderung das 55. Altersjahr zurückgelegt haben oder im Zeitpunkt, in dem die Überprüfung eingeleitet wird, seit mehr als 15 Jahren eine Rente der Invalidenversicherung beziehen.
 
-<sup>5</sup> Änderungen von IV-Rentenansprüchen nach den Absätzen 1–4 bewirken weder eine Anpassung der Rentenansprüche nach dem UVG[^425] (Komplementärrente) noch andere Ausgleichsansprüche der Versicherten.
+<sup>5</sup> Änderungen von IV-Rentenansprüchen nach den Absätzen 1–4 bewirken weder eine Anpassung der Rentenansprüche nach dem UVG[^427] (Komplementärrente) noch andere Ausgleichsansprüche der Versicherten.
 
 ## b. Teilnehmerinnen und Teilnehmer am Pilotversuch «Assistenzbudget»
 
-<sup>1</sup> Versicherte, die im Monat vor Inkrafttreten dieser Änderung Anspruch auf Leistungen nach der Verordnung vom 10. Juni 2005[^426] über den Pilotversuch «Assistenzbudget» hatten und die Voraussetzungen nach Artikel 42<sup>quater</sup> erfüllen, haben Anspruch auf einen Assistenzbeitrag, ohne ihn geltend machen zu müssen.
+<sup>1</sup> Versicherte, die im Monat vor Inkrafttreten dieser Änderung Anspruch auf Leistungen nach der Verordnung vom 10. Juni 2005[^428] über den Pilotversuch «Assistenzbudget» hatten und die Voraussetzungen nach Artikel 42<sup>quater</sup> erfüllen, haben Anspruch auf einen Assistenzbeitrag, ohne ihn geltend machen zu müssen.
 
 <sup>2</sup> Sie erhalten die Leistungen nach der genannten Verordnung, bis die IV-Stelle den Umfang des Assistenzbeitrags nach Artikel 42<sup>sexies</sup> verfügt hat, längstens jedoch während zwölf Monaten nach Inkrafttreten dieser Änderung.
 
@@ -1537,7 +1541,7 @@ Anhang
 
 Leistungen 2005 gemäss definitiver Abrechnung der Beträge der Kantone an die IV für 2005 in Millionen Franken
 
-Finanzkraft gemäss Verordnung vom 9. November 2005[^427] über die Festsetzung der Finanzkraft der Kantone für die Jahre 2006 und 2007
+Finanzkraft gemäss Verordnung vom 9. November 2005[^429] über die Festsetzung der Finanzkraft der Kantone für die Jahre 2006 und 2007
 
 |  | Berechnung des Verteilschlüssels | Leistungen <br>der Kantone <br>(in Franken) |  |  |  |  |
 |---|---|---|---|---|---|---|
@@ -1833,168 +1837,170 @@ Finanzkraft gemäss Verordnung vom 9. November 2005[^427] über die Festsetzung 
 [^260]: Fassung gemäss Ziff. I des BG vom 18. März 2011 (6. IV-Revision, erstes Massnahmenpaket), in Kraft seit 1. Jan. 2012 (AS 2011 5659; BBl 2010 1817).
 [^261]: Fassung gemäss Ziff. I des BG vom 22. März 1991 (3. IV-Revision), in Kraft seit 1. Jan. 1992 (AS 1991 2377; BBl 1988 II 1333).
 [^262]: Fassung gemäss Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit 1. Jan. 2008 (AS 2007 5129; BBl 2005 4459).
-[^263]: Fassung gemäss Anhang Ziff. 3 des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft seit 1. Jan. 1997 (AS 1996 2466; BBl 1990 II 1).
-[^264]: SR 830.1
-[^265]: Eingefügt durch Anhang Ziff. 8 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-[^266]: Fassung gemäss Ziff. I des BG vom 18. März 2011 (6. IV-Revision, erstes Massnahmenpaket), in Kraft seit 1. Jan. 2012 (AS 2011 5659; BBl 2010 1817).
-[^267]: Eingefügt durch Ziff. I des BG vom 18. März 2011 (6. IV-Revision, erstes Massnahmenpaket), in Kraft seit 1. Jan. 2012 (AS 2011 5659; BBl 2010 1817).
-[^268]: Fassung gemäss Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit 1. Jan. 2008 (AS 2007 5129; BBl 2005 4459).
-[^269]: Eingefügt durch Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit 1. Jan. 2008 (AS 2007 5129; BBl 2005 4459).
-[^270]: Eingefügt durch Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Juli 2006 (AS 2006 2003; BBl 2005 3079).
-[^271]: Fassung gemäss Anhang Ziff. 2 des BG vom 21. Juni 2019, in Kraft seit 1. Jan. 2021 (AS 2020 5137; BBl 2018 1607).
-[^272]: SR 830.1
-[^273]: Eingefügt durch Anhang Ziff. 2 des BG vom 21. Juni 2019, in Kraft seit 1. Jan. 2021 (AS 2020 5137; BBl 2018 1607).
-[^274]: Fassung gemäss Anhang Ziff. 8 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-[^275]: SR 830.1
-[^276]: Fassung gemäss Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit 1. Jan. 2008 (AS 2007 5129; BBl 2005 4459).
-[^277]: Fassung gemäss Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit 1. Jan. 2008 (AS 2007 5129; BBl 2005 4459).
+[^263]: Eingefügt durch Anhang Ziff. 2 des BG vom 19. Juni 2020, in Kraft seit 1. Juli 2021 (AS 2021 338; BBl 2019 4413).
+[^264]: Eingefügt durch Anhang Ziff. 2 des BG vom 19. Juni 2020, in Kraft seit 1. Juli 2021 (AS 2021 338; BBl 2019 4413).
+[^265]: Fassung gemäss Anhang Ziff. 3 des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft seit 1. Jan. 1997 (AS 1996 2466; BBl 1990 II 1).
+[^266]: SR 830.1
+[^267]: Eingefügt durch Anhang Ziff. 8 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
+[^268]: Fassung gemäss Ziff. I des BG vom 18. März 2011 (6. IV-Revision, erstes Massnahmenpaket), in Kraft seit 1. Jan. 2012 (AS 2011 5659; BBl 2010 1817).
+[^269]: Eingefügt durch Ziff. I des BG vom 18. März 2011 (6. IV-Revision, erstes Massnahmenpaket), in Kraft seit 1. Jan. 2012 (AS 2011 5659; BBl 2010 1817).
+[^270]: Fassung gemäss Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit 1. Jan. 2008 (AS 2007 5129; BBl 2005 4459).
+[^271]: Eingefügt durch Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit 1. Jan. 2008 (AS 2007 5129; BBl 2005 4459).
+[^272]: Eingefügt durch Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Juli 2006 (AS 2006 2003; BBl 2005 3079).
+[^273]: Fassung gemäss Anhang Ziff. 2 des BG vom 21. Juni 2019, in Kraft seit 1. Jan. 2021 (AS 2020 5137; BBl 2018 1607).
+[^274]: SR 830.1
+[^275]: Eingefügt durch Anhang Ziff. 2 des BG vom 21. Juni 2019, in Kraft seit 1. Jan. 2021 (AS 2020 5137; BBl 2018 1607).
+[^276]: Fassung gemäss Anhang Ziff. 8 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
+[^277]: SR 830.1
 [^278]: Fassung gemäss Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit 1. Jan. 2008 (AS 2007 5129; BBl 2005 4459).
-[^279]: SR 830.1
-[^280]: Eingefügt durch Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit 1. Jan. 2008 (AS 2007 5129; BBl 2005 4459).
-[^281]: Eingefügt durch Ziff. I des BG vom 21. März 2003 (4. IV-Revision) (AS 2003 3837; BBl 2001 3205). Fassung gemäss Anhang Ziff. 4 des BG vom 16. Dez. 2016 (Integration), in Kraft seit 1. Jan. 2019 (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821).
+[^279]: Fassung gemäss Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit 1. Jan. 2008 (AS 2007 5129; BBl 2005 4459).
+[^280]: Fassung gemäss Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit 1. Jan. 2008 (AS 2007 5129; BBl 2005 4459).
+[^281]: SR 830.1
 [^282]: Eingefügt durch Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit 1. Jan. 2008 (AS 2007 5129; BBl 2005 4459).
-[^283]: Eingefügt durch Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit 1. Jan. 2008 (AS 2007 5129; BBl 2005 4459).
-[^284]: Eingefügt durch Anhang Ziff. 4 des BG vom 16. Dez. 2016 (Integration), in Kraft seit 1. Jan. 2019 (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821).
-[^285]: Eingefügt durch Anhang Ziff. 8 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-[^286]: SR 830.1
-[^287]: Eingefügt durch Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit 1. Jan. 2008 (AS 2007 5129; BBl 2005 4459).
-[^288]: SR 831.10
-[^289]: Fassung gemäss Ziff. I des BG vom 22. März 1991 (3. IV-Revision), in Kraft seit 1. Jan. 1992 (AS 1991 2377; BBl 1988 II 1333).
-[^290]: Fassung gemäss Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit 1. Jan. 2008 (AS 2007 5129; BBl 2005 4459).
-[^291]: Fassung gemäss Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit 1. Jan. 2008 (AS 2007 5129; BBl 2005 4459).
+[^283]: Eingefügt durch Ziff. I des BG vom 21. März 2003 (4. IV-Revision) (AS 2003 3837; BBl 2001 3205). Fassung gemäss Anhang Ziff. 4 des BG vom 16. Dez. 2016 (Integration), in Kraft seit 1. Jan. 2019 (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821).
+[^284]: Eingefügt durch Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit 1. Jan. 2008 (AS 2007 5129; BBl 2005 4459).
+[^285]: Eingefügt durch Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit 1. Jan. 2008 (AS 2007 5129; BBl 2005 4459).
+[^286]: Eingefügt durch Anhang Ziff. 4 des BG vom 16. Dez. 2016 (Integration), in Kraft seit 1. Jan. 2019 (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821).
+[^287]: Eingefügt durch Anhang Ziff. 8 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
+[^288]: SR 830.1
+[^289]: Eingefügt durch Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit 1. Jan. 2008 (AS 2007 5129; BBl 2005 4459).
+[^290]: SR 831.10
+[^291]: Fassung gemäss Ziff. I des BG vom 22. März 1991 (3. IV-Revision), in Kraft seit 1. Jan. 1992 (AS 1991 2377; BBl 1988 II 1333).
 [^292]: Fassung gemäss Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit 1. Jan. 2008 (AS 2007 5129; BBl 2005 4459).
-[^293]: SR 830.1
-[^294]: Eingefügt durch Anhang Ziff. 8 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-[^295]: Aufgehoben durch Ziff. I des BG vom 22. März 1991 (3. IV-Revision), mit Wirkung seit 1. Jan. 1992 (AS 1991 2377; BBl 1988 II 1333). Dies gilt auch für den ursprünglichen Bst. C.
-[^296]: Ursprünglich Bst. D.
-[^297]: Fassung gemäss Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit 1. Jan. 2008 (AS 2007 5129; BBl 2005 4459).
-[^298]: SR 831.10
-[^299]: Eingefügt durch Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit 1. Jan. 2008 (AS 2007 5129; BBl 2005 4459).
-[^300]: Fassung gemäss Ziff. I des BG vom 9. Okt. 1986, in Kraft seit 1. Jan. 1988 (AS 1987 447; BBl 1985 I 17).
-[^301]: SR 831.10
-[^302]: Ursprünglich Bst. E.
-[^303]: Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3453; BBl 2002 803).
-[^304]: SR 831.10
-[^305]: Fassung gemäss Anhang Ziff. 2 des BG vom 21. Juni 2019, in Kraft seit 1. Jan. 2021 (AS 2020 5137; BBl 2018 1607).
-[^306]: SR 830.1
-[^307]: Eingefügt durch Ziff. I des BG vom 23. Juni 2000 (AS 2000 2685; BBl 1999 4983). Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3453; BBl 2002 803).
+[^293]: Fassung gemäss Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit 1. Jan. 2008 (AS 2007 5129; BBl 2005 4459).
+[^294]: Fassung gemäss Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit 1. Jan. 2008 (AS 2007 5129; BBl 2005 4459).
+[^295]: SR 830.1
+[^296]: Eingefügt durch Anhang Ziff. 8 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
+[^297]: Aufgehoben durch Ziff. I des BG vom 22. März 1991 (3. IV-Revision), mit Wirkung seit 1. Jan. 1992 (AS 1991 2377; BBl 1988 II 1333). Dies gilt auch für den ursprünglichen Bst. C.
+[^298]: Ursprünglich Bst. D.
+[^299]: Fassung gemäss Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit 1. Jan. 2008 (AS 2007 5129; BBl 2005 4459).
+[^300]: SR 831.10
+[^301]: Eingefügt durch Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit 1. Jan. 2008 (AS 2007 5129; BBl 2005 4459).
+[^302]: Fassung gemäss Ziff. I des BG vom 9. Okt. 1986, in Kraft seit 1. Jan. 1988 (AS 1987 447; BBl 1985 I 17).
+[^303]: SR 831.10
+[^304]: Ursprünglich Bst. E.
+[^305]: Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3453; BBl 2002 803).
+[^306]: SR 831.10
+[^307]: Fassung gemäss Anhang Ziff. 2 des BG vom 21. Juni 2019, in Kraft seit 1. Jan. 2021 (AS 2020 5137; BBl 2018 1607).
 [^308]: SR 830.1
-[^309]: SR 661
-[^310]: Eingefügt durch Anhang Ziff. 9 des BG vom 23. Dez. 2011 (AS 2012 3745; BBl 2007 5037, 2010 7841). Fassung gemäss Anhang Ziff. II 15 des Nachrichtendienstgesetzes vom 25. Sept. 2015, in Kraft seit 1. Sept. 2017 (AS 2017 4095; BBl 2014 2105).
-[^311]: SR 121
-[^312]: Eingefügt durch Anhang Ziff. 2 des BG vom 21. Juni 2019, in Kraft seit 1. Jan. 2021 (AS 2020 5137; BBl 2018 1607).
-[^313]: SR 831.10
-[^314]: SR 831.10
-[^315]: Eingefügt durch Ziff. I des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2685; BBl 1999 4983).
+[^309]: Eingefügt durch Ziff. I des BG vom 23. Juni 2000 (AS 2000 2685; BBl 1999 4983). Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3453; BBl 2002 803).
+[^310]: SR 830.1
+[^311]: SR 661
+[^312]: Eingefügt durch Anhang Ziff. 9 des BG vom 23. Dez. 2011 (AS 2012 3745; BBl 2007 5037, 2010 7841). Fassung gemäss Anhang Ziff. II 15 des Nachrichtendienstgesetzes vom 25. Sept. 2015, in Kraft seit 1. Sept. 2017 (AS 2017 4095; BBl 2014 2105).
+[^313]: SR 121
+[^314]: Eingefügt durch Anhang Ziff. 2 des BG vom 21. Juni 2019, in Kraft seit 1. Jan. 2021 (AS 2020 5137; BBl 2018 1607).
+[^315]: SR 831.10
 [^316]: SR 831.10
-[^317]: Eingefügt durch Anhang Ziff. 2 des BG vom 21. Juni 2019, in Kraft seit 1. Jan. 2021 (AS 2020 5137; BBl 2018 1607).
-[^318]: Eingefügt durch Anhang Ziff. 2 des BG vom 21. Juni 2019, in Kraft seit 1. Jan. 2021 (AS 2020 5137; BBl 2018 1607).
-[^319]: Eingefügt durch Ziff. I des BG vom 18. März 2011 (6. IV-Revision, erstes Massnahmenpaket), in Kraft seit 1. Jan. 2012 (AS 2011 5659; BBl 2010 1817).
-[^320]: AS 2012 3129
-[^321]: SR 741.01
-[^322]: SR 747.201
-[^323]: Fassung gemäss Ziff. II 2 des BG vom 17. März 2017, in Kraft seit 1. Jan. 2020 (AS 2019 1749; BBl 2016 6435).
-[^324]: Fassung gemäss Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit 1. Jan. 2008 (AS 2007 5129; BBl 2005 4459).
-[^325]: Fassung gemäss Ziff. I des BG vom 21. März 2003 (4. IV-Revision), in Kraft seit 1. Jan. 2004 (AS 2003 3837; BBl 2001 3205).
-[^326]: Eingefügt durch Ziff. I des BG vom 21. März 2003 (4. IV-Revision) (AS 2003 3837; BBl 2001 3205). Fassung gemäss Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit 1. Jan. 2008 (AS 2007 5129; BBl 2005 4459).
-[^327]: SR 961.01
-[^328]: SR 831.42
-[^329]: Eingefügt durch Anhang Ziff. 4 des BG vom 16. Dez. 2016 (Integration), in Kraft seit 1. Jan. 2019 (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821).
-[^330]: SR 830.1
-[^331]: SR 831.10
-[^332]: Eingefügt durch Ziff. I des BG vom 21. März 2003 (4. IV-Revision), in Kraft seit 1. Jan. 2004 (AS 2003 3837; BBl 2001 3205).
-[^333]: Eingefügt durch Ziff. I des BG vom 21. März 2003 (4. IV-Revision) (AS 2003 3837; BBl 2001 3205). Fassung gemäss Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit 1. Juli 2007 (AS 2007 5129; BBl 2005 4459).
-[^334]: Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG – SR 171.10).
-[^335]: Eingefügt durch Ziff. I des BG vom 18. März 2011 (6. IV-Revision, erstes Massnahmenpaket), in Kraft seit 1. Jan. 2012 (AS 2011 5659; BBl 2010 1817).
-[^336]: SR 220
-[^337]: Fassung gemäss Anhang Ziff. 8 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-[^338]: SR 830.1
-[^339]: Fassung gemäss Ziff. IV 2 des BG vom 16. Dez. 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2003; BBl 2005 3079).
-[^340]: Fassung gemäss Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Juli 2006 (AS 2006 2003; BBl 2005 3079).
-[^341]: Fassung gemäss Anhang Ziff. 2 des BG vom 21. Juni 2019, in Kraft seit 1. Jan. 2021 (AS 2020 5137; BBl 2018 1607).
-[^342]: Eingefügt durch Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Juli 2006 (AS 2006 2003; BBl 2005 3079).
-[^343]: SR 831.10
-[^344]: Fassung gemäss Ziff. IV 2 des BG vom 16. Dez. 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2003; BBl 2005 3079).
-[^345]: SR 173.110
-[^346]: Eingefügt durch Ziff. I des BG vom 21. März 2003 (4. IV-Revision) (AS 2003 3837; BBl 2001 3205). Fassung gemäss Ziff. II 40 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, in Kraft seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
-[^347]: SR 831.10
-[^348]: Aufgehoben gemäss Ziff. I des BG vom 22. März 1991 (3. IV-Revision), mit Wirkung seit 1. Jan. 1992 (AS 1991 2377; BBl 1988 II 1333).
-[^349]: Aufgehoben durch Ziff. I des BG vom 9. Okt. 1986, mit Wirkung seit 1. Jan. 1988 (AS 1987 447; BBl 1985 I 17).
-[^350]: Aufgehoben durch Ziff. II 25 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), mit Wirkung seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029). Siehe auch die UeB dieser Änd. am Ende dieses Textes.
-[^351]: Fassung gemäss Ziff. II 25 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
-[^352]: Fassung gemäss Ziff. II 25 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
-[^353]: Aufgehoben durch Ziff. II 25 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), mit Wirkung seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
-[^354]: Eingefügt durch Ziff. 1 des BG vom 9. Okt. 1986, in Kraft seit 1. Juli 1987 (AS 1987 447; BBl 1985 I 17).
-[^355]: Fassung gemäss Ziff. II 25 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
-[^356]: Fassung gemäss Ziff. I des BG vom 21. März 2003 (4. IV-Revision), in Kraft seit 1. Jan. 2004 (AS 2003 3837; BBl 2001 3205).
+[^317]: Eingefügt durch Ziff. I des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2685; BBl 1999 4983).
+[^318]: SR 831.10
+[^319]: Eingefügt durch Anhang Ziff. 2 des BG vom 21. Juni 2019, in Kraft seit 1. Jan. 2021 (AS 2020 5137; BBl 2018 1607).
+[^320]: Eingefügt durch Anhang Ziff. 2 des BG vom 21. Juni 2019, in Kraft seit 1. Jan. 2021 (AS 2020 5137; BBl 2018 1607).
+[^321]: Eingefügt durch Ziff. I des BG vom 18. März 2011 (6. IV-Revision, erstes Massnahmenpaket), in Kraft seit 1. Jan. 2012 (AS 2011 5659; BBl 2010 1817).
+[^322]: AS 2012 3129
+[^323]: SR 741.01
+[^324]: SR 747.201
+[^325]: Fassung gemäss Ziff. II 2 des BG vom 17. März 2017, in Kraft seit 1. Jan. 2020 (AS 2019 1749; BBl 2016 6435).
+[^326]: Fassung gemäss Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit 1. Jan. 2008 (AS 2007 5129; BBl 2005 4459).
+[^327]: Fassung gemäss Ziff. I des BG vom 21. März 2003 (4. IV-Revision), in Kraft seit 1. Jan. 2004 (AS 2003 3837; BBl 2001 3205).
+[^328]: Eingefügt durch Ziff. I des BG vom 21. März 2003 (4. IV-Revision) (AS 2003 3837; BBl 2001 3205). Fassung gemäss Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit 1. Jan. 2008 (AS 2007 5129; BBl 2005 4459).
+[^329]: SR 961.01
+[^330]: SR 831.42
+[^331]: Eingefügt durch Anhang Ziff. 4 des BG vom 16. Dez. 2016 (Integration), in Kraft seit 1. Jan. 2019 (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821).
+[^332]: SR 830.1
+[^333]: SR 831.10
+[^334]: Eingefügt durch Ziff. I des BG vom 21. März 2003 (4. IV-Revision), in Kraft seit 1. Jan. 2004 (AS 2003 3837; BBl 2001 3205).
+[^335]: Eingefügt durch Ziff. I des BG vom 21. März 2003 (4. IV-Revision) (AS 2003 3837; BBl 2001 3205). Fassung gemäss Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit 1. Juli 2007 (AS 2007 5129; BBl 2005 4459).
+[^336]: Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG – SR 171.10).
+[^337]: Eingefügt durch Ziff. I des BG vom 18. März 2011 (6. IV-Revision, erstes Massnahmenpaket), in Kraft seit 1. Jan. 2012 (AS 2011 5659; BBl 2010 1817).
+[^338]: SR 220
+[^339]: Fassung gemäss Anhang Ziff. 8 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
+[^340]: SR 830.1
+[^341]: Fassung gemäss Ziff. IV 2 des BG vom 16. Dez. 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2003; BBl 2005 3079).
+[^342]: Fassung gemäss Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Juli 2006 (AS 2006 2003; BBl 2005 3079).
+[^343]: Fassung gemäss Anhang Ziff. 2 des BG vom 21. Juni 2019, in Kraft seit 1. Jan. 2021 (AS 2020 5137; BBl 2018 1607).
+[^344]: Eingefügt durch Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Juli 2006 (AS 2006 2003; BBl 2005 3079).
+[^345]: SR 831.10
+[^346]: Fassung gemäss Ziff. IV 2 des BG vom 16. Dez. 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2003; BBl 2005 3079).
+[^347]: SR 173.110
+[^348]: Eingefügt durch Ziff. I des BG vom 21. März 2003 (4. IV-Revision) (AS 2003 3837; BBl 2001 3205). Fassung gemäss Ziff. II 40 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, in Kraft seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
+[^349]: SR 831.10
+[^350]: Aufgehoben gemäss Ziff. I des BG vom 22. März 1991 (3. IV-Revision), mit Wirkung seit 1. Jan. 1992 (AS 1991 2377; BBl 1988 II 1333).
+[^351]: Aufgehoben durch Ziff. I des BG vom 9. Okt. 1986, mit Wirkung seit 1. Jan. 1988 (AS 1987 447; BBl 1985 I 17).
+[^352]: Aufgehoben durch Ziff. II 25 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), mit Wirkung seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029). Siehe auch die UeB dieser Änd. am Ende dieses Textes.
+[^353]: Fassung gemäss Ziff. II 25 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+[^354]: Fassung gemäss Ziff. II 25 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+[^355]: Aufgehoben durch Ziff. II 25 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), mit Wirkung seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+[^356]: Eingefügt durch Ziff. 1 des BG vom 9. Okt. 1986, in Kraft seit 1. Juli 1987 (AS 1987 447; BBl 1985 I 17).
 [^357]: Fassung gemäss Ziff. II 25 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
-[^358]: Eingefügt durch Anhang Ziff. 8 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523). Aufgehoben durch Anhang Ziff. 108 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^359]: Aufgehoben durch Anhang Ziff. 1 des BG vom 23. Juni 2000, mit Wirkung seit 1. Jan. 2001 (AS 2000 2677; BBl 1999 4983).
-[^360]: Eingefügt durch Anhang Ziff. 1 des BG vom 13. Juni 2008 über die Sanierung der Invalidenversicherung, in Kraft seit 1. Jan. 2011 (AS 2010 3835; BBl 2005 4623).
-[^361]: Fassung gemäss Anhang Ziff. 1 des BG vom 13. Juni 2008 über die Sanierung der Invalidenversicherung, in Kraft seit 1. Jan. 2011 (AS 2010 3835; BBl 2005 4623).
-[^362]: Fassung gemäss Anhang Ziff. II 5 des Ausgleichsfondsgesetzes vom 16. Juni 2017, in Kraft seit 1. Jan. 2019 (AS 2017 7563; BBl 2016 311).
-[^363]: Fassung gemäss Ziff. II 25 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
-[^364]: Eingefügt durch Ziff. I des BG vom 21. März 2003 (4. IV-Revision), in Kraft seit 1. Jan. 2004 (AS 2003 3837; BBl 2001 3205).
-[^365]: Eingefügt durch Anhang Ziff. II 1 des BG vom 24. Juni 1977 (9. AHV-Revision) (AS 1978 391; BBl 1976 III 1). Fassung gemäss Anhang Ziff. II 5 des Ausgleichsfondsgesetzes vom 16. Juni 2017, in Kraft seit 1. Jan. 2019 (AS 2017 7563; BBl 2016 311).
-[^366]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1986 (AS 1985 2002 2004; BBl 1981 III 737).
-[^367]: Fassung gemäss Ziff. I des BG vom 18. März 2011 (6. IV-Revision, erstes Massnahmenpaket), in Kraft seit 1. Jan. 2012 (AS 2011 5659; BBl 2010 1817).
-[^368]: Fassung gemäss Ziff. I des BG vom 18. März 2011 (6. IV-Revision, erstes Massnahmenpaket), in Kraft seit 1. Jan. 2014, Abs. 4 zweiter Teilsatz seit 1. Jan. 2012 (AS 2011 5659; BBl 2010 1817).
-[^369]: Fassung gemäss Ziff. I 12 des BG vom 17. März 2017 über das Stabilisierungsprogramm 2017–2019, in Kraft seit 1. Jan. 2018 (AS 2017 5205; BBl 2016 4691).
-[^370]: SR 831.10
-[^371]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984 (AS 1985 2002; BBl 1981 III 737). Aufgehoben durch Ziff. II 25 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), mit Wirkung seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
-[^372]: Eingefügt durch Anhang Ziff. 1 des BG vom 13. Juni 2008 über die Sanierung der Invalidenversicherung, in Kraft seit 1. Jan. 2011 (AS 2010 3835; BBl 2005 4623).
-[^373]: Fassung gemäss Anhang Ziff. II 5 des Ausgleichsfondsgesetzes vom 16. Juni 2017, in Kraft seit 1. Jan. 2019 (AS 2017 7563; BBl 2016 311).
-[^374]: SR 830.1
-[^375]: Eingefügt durch Anhang Ziff. 1 des BG vom 13. Juni 2008 über die Sanierung der Invalidenversicherung (AS 2010 3835; BBl 2005 4623). Fassung gemäss Anhang Ziff. II 5 des Ausgleichsfondsgesetzes vom 16. Juni 2017, in Kraft seit 1. Jan. 2019 (AS 2017 7563; BBl 2016 311).
-[^376]: SR 830.2
-[^377]: Eingefügt durch Anhang Ziff. 1 des BG vom 13. Juni 2008 über die Sanierung der Invalidenversicherung, in Kraft seit 1. Jan. 2011 (AS 2010 3835; BBl 2005 4623).
-[^378]: Fassung gemäss Ziff. I des BG vom 9. Okt. 1986, in Kraft seit 1. Jan. 1988 (AS 1987 447; BBl 1985 I 17).
-[^379]: Aufgehoben durch Anhang Ziff. 1 des BG vom 13. Juni 2008 über die Sanierung der Invalidenversicherung, mit Wirkung seit 1. Jan. 2011 (AS 2010 3835; BBl 2005 4623).
-[^380]: SR 831.10
-[^381]: Eingefügt durch Ziff. I 5 des BG vom 8. Okt. 1999 zum Abk. zwischen der Schweizerischen Eidgenossenschaft einerseits und der EG sowie ihren Mitgliedstaaten andererseits über die Freizügigkeit, in Kraft seit 1. Juni 2002 (AS 2002 701 722; BBl 1999 6128).
-[^382]: Fassung gemäss Anhang Ziff. 2 des BB vom 17. Juni 2016 (Ausdehnung des Freizügigkeitsabkommens auf die Republik Kroatien), in Kraft seit 1. Jan. 2017 (AS 2016 5233; BBl 2016 2223).
-[^383]: SR 0.142.112.681
-[^384]: Verordnung (EG) Nr. 883/2004 des Europäischen Parlaments und des Rates vom 29. April 2004 zur Koordinierung der Systeme der sozialen Sicherheit (SR 0.831.109.268.1).
-[^385]: Verordnung (EG) Nr. 987/2009 des Europäischen Parlaments und des Rates vom 16. September 2009 zur Festlegung der Modalitäten für die Durchführung der Verordnung (EG) Nr. 883/2004 über die Koordinierung der Systeme der sozialen Sicherheit (SR 0.831.109.268.11).
-[^386]: Verordnung (EWG) Nr. 1408/71 des Rates vom 14. Juni 1971 zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbstständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern; in der jeweils gültigen Fassung des Freizügigkeitsabkommens (AS 2004 121, 2008 4219 4273, 2009 4831) bzw. des revidierten EFTA-Übereinkommens.
-[^387]: Verordnung (EWG) Nr. 574/72 des Rates vom 21. März 1972 über die Durchführung der Verordnung (EWG) Nr. 1408/71 zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbstständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern; in der jeweils gültigen Fassung des Freizügigkeitsabkommens (AS 2005 3909, 2008 4273, 2009 621 4845) bzw. des revidierten EFTA-Übereinkommens.
-[^388]: SR 0.632.31
-[^389]: Ursprünglich Vierter Teil.
-[^390]: Aufgehoben durch Anhang Ziff. 8 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, mit Wirkung seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-[^391]: Aufgehoben durch Ziff. II 40 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
-[^392]: Aufgehoben durch Anhang Ziff. 14 des BG vom 16. Dez. 1994, mit Wirkung seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^393]: Aufgehoben durch Ziff. I des BG vom 9. Okt. 1986, mit Wirkung seit 1. Jan. 1988 (AS 1987 447; BBl 1985 I 17).
-[^394]: Aufgehoben durch Ziff. II 410 des BG vom 15. Dez. 1989 über die Genehmigung kantonaler Erlasse durch den Bund, mit Wirkung seit 1. Jan. 1991 (AS 1991 362; BBl 1988 II 1333).
+[^358]: Fassung gemäss Ziff. I des BG vom 21. März 2003 (4. IV-Revision), in Kraft seit 1. Jan. 2004 (AS 2003 3837; BBl 2001 3205).
+[^359]: Fassung gemäss Ziff. II 25 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+[^360]: Eingefügt durch Anhang Ziff. 8 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523). Aufgehoben durch Anhang Ziff. 108 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^361]: Aufgehoben durch Anhang Ziff. 1 des BG vom 23. Juni 2000, mit Wirkung seit 1. Jan. 2001 (AS 2000 2677; BBl 1999 4983).
+[^362]: Eingefügt durch Anhang Ziff. 1 des BG vom 13. Juni 2008 über die Sanierung der Invalidenversicherung, in Kraft seit 1. Jan. 2011 (AS 2010 3835; BBl 2005 4623).
+[^363]: Fassung gemäss Anhang Ziff. 1 des BG vom 13. Juni 2008 über die Sanierung der Invalidenversicherung, in Kraft seit 1. Jan. 2011 (AS 2010 3835; BBl 2005 4623).
+[^364]: Fassung gemäss Anhang Ziff. II 5 des Ausgleichsfondsgesetzes vom 16. Juni 2017, in Kraft seit 1. Jan. 2019 (AS 2017 7563; BBl 2016 311).
+[^365]: Fassung gemäss Ziff. II 25 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+[^366]: Eingefügt durch Ziff. I des BG vom 21. März 2003 (4. IV-Revision), in Kraft seit 1. Jan. 2004 (AS 2003 3837; BBl 2001 3205).
+[^367]: Eingefügt durch Anhang Ziff. II 1 des BG vom 24. Juni 1977 (9. AHV-Revision) (AS 1978 391; BBl 1976 III 1). Fassung gemäss Anhang Ziff. II 5 des Ausgleichsfondsgesetzes vom 16. Juni 2017, in Kraft seit 1. Jan. 2019 (AS 2017 7563; BBl 2016 311).
+[^368]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1986 (AS 1985 2002 2004; BBl 1981 III 737).
+[^369]: Fassung gemäss Ziff. I des BG vom 18. März 2011 (6. IV-Revision, erstes Massnahmenpaket), in Kraft seit 1. Jan. 2012 (AS 2011 5659; BBl 2010 1817).
+[^370]: Fassung gemäss Ziff. I des BG vom 18. März 2011 (6. IV-Revision, erstes Massnahmenpaket), in Kraft seit 1. Jan. 2014, Abs. 4 zweiter Teilsatz seit 1. Jan. 2012 (AS 2011 5659; BBl 2010 1817).
+[^371]: Fassung gemäss Ziff. I 12 des BG vom 17. März 2017 über das Stabilisierungsprogramm 2017–2019, in Kraft seit 1. Jan. 2018 (AS 2017 5205; BBl 2016 4691).
+[^372]: SR 831.10
+[^373]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984 (AS 1985 2002; BBl 1981 III 737). Aufgehoben durch Ziff. II 25 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), mit Wirkung seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+[^374]: Eingefügt durch Anhang Ziff. 1 des BG vom 13. Juni 2008 über die Sanierung der Invalidenversicherung, in Kraft seit 1. Jan. 2011 (AS 2010 3835; BBl 2005 4623).
+[^375]: Fassung gemäss Anhang Ziff. II 5 des Ausgleichsfondsgesetzes vom 16. Juni 2017, in Kraft seit 1. Jan. 2019 (AS 2017 7563; BBl 2016 311).
+[^376]: SR 830.1
+[^377]: Eingefügt durch Anhang Ziff. 1 des BG vom 13. Juni 2008 über die Sanierung der Invalidenversicherung (AS 2010 3835; BBl 2005 4623). Fassung gemäss Anhang Ziff. II 5 des Ausgleichsfondsgesetzes vom 16. Juni 2017, in Kraft seit 1. Jan. 2019 (AS 2017 7563; BBl 2016 311).
+[^378]: SR 830.2
+[^379]: Eingefügt durch Anhang Ziff. 1 des BG vom 13. Juni 2008 über die Sanierung der Invalidenversicherung, in Kraft seit 1. Jan. 2011 (AS 2010 3835; BBl 2005 4623).
+[^380]: Fassung gemäss Ziff. I des BG vom 9. Okt. 1986, in Kraft seit 1. Jan. 1988 (AS 1987 447; BBl 1985 I 17).
+[^381]: Aufgehoben durch Anhang Ziff. 1 des BG vom 13. Juni 2008 über die Sanierung der Invalidenversicherung, mit Wirkung seit 1. Jan. 2011 (AS 2010 3835; BBl 2005 4623).
+[^382]: SR 831.10
+[^383]: Eingefügt durch Ziff. I 5 des BG vom 8. Okt. 1999 zum Abk. zwischen der Schweizerischen Eidgenossenschaft einerseits und der EG sowie ihren Mitgliedstaaten andererseits über die Freizügigkeit, in Kraft seit 1. Juni 2002 (AS 2002 701 722; BBl 1999 6128).
+[^384]: Fassung gemäss Anhang Ziff. 2 des BB vom 17. Juni 2016 (Ausdehnung des Freizügigkeitsabkommens auf die Republik Kroatien), in Kraft seit 1. Jan. 2017 (AS 2016 5233; BBl 2016 2223).
+[^385]: SR 0.142.112.681
+[^386]: Verordnung (EG) Nr. 883/2004 des Europäischen Parlaments und des Rates vom 29. April 2004 zur Koordinierung der Systeme der sozialen Sicherheit (SR 0.831.109.268.1).
+[^387]: Verordnung (EG) Nr. 987/2009 des Europäischen Parlaments und des Rates vom 16. September 2009 zur Festlegung der Modalitäten für die Durchführung der Verordnung (EG) Nr. 883/2004 über die Koordinierung der Systeme der sozialen Sicherheit (SR 0.831.109.268.11).
+[^388]: Verordnung (EWG) Nr. 1408/71 des Rates vom 14. Juni 1971 zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbstständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern; in der jeweils gültigen Fassung des Freizügigkeitsabkommens (AS 2004 121, 2008 4219 4273, 2009 4831) bzw. des revidierten EFTA-Übereinkommens.
+[^389]: Verordnung (EWG) Nr. 574/72 des Rates vom 21. März 1972 über die Durchführung der Verordnung (EWG) Nr. 1408/71 zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbstständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern; in der jeweils gültigen Fassung des Freizügigkeitsabkommens (AS 2005 3909, 2008 4273, 2009 621 4845) bzw. des revidierten EFTA-Übereinkommens.
+[^390]: SR 0.632.31
+[^391]: Ursprünglich Vierter Teil.
+[^392]: Aufgehoben durch Anhang Ziff. 8 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, mit Wirkung seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
+[^393]: Aufgehoben durch Ziff. II 40 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
+[^394]: Aufgehoben durch Anhang Ziff. 14 des BG vom 16. Dez. 1994, mit Wirkung seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^395]: Aufgehoben durch Ziff. I des BG vom 9. Okt. 1986, mit Wirkung seit 1. Jan. 1988 (AS 1987 447; BBl 1985 I 17).
-[^396]: Zweiter Satz eingefügt durch Ziff. I des BG vom 21. März 2003 (4. IV-Revision), in Kraft seit 1. Jan. 2004 (AS 2003 3837; BBl 2001 3205).
-[^397]: BRB vom 28. Sept. 1959
-[^398]: AS 1978 391 III 2; BBl 1976 III 1
-[^399]: Aufgehoben durch Ziff. II 40 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
-[^400]: Aufgehoben durch Ziff. II 40 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
-[^401]: Fassung gemäss Anhang Ziff. 8 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-[^402]: SR 830.1
-[^403]: Aufgehoben durch Ziff. II 40 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
-[^404]: AS 1987 447 III; BBl 1985 I 17
+[^396]: Aufgehoben durch Ziff. II 410 des BG vom 15. Dez. 1989 über die Genehmigung kantonaler Erlasse durch den Bund, mit Wirkung seit 1. Jan. 1991 (AS 1991 362; BBl 1988 II 1333).
+[^397]: Aufgehoben durch Ziff. I des BG vom 9. Okt. 1986, mit Wirkung seit 1. Jan. 1988 (AS 1987 447; BBl 1985 I 17).
+[^398]: Zweiter Satz eingefügt durch Ziff. I des BG vom 21. März 2003 (4. IV-Revision), in Kraft seit 1. Jan. 2004 (AS 2003 3837; BBl 2001 3205).
+[^399]: BRB vom 28. Sept. 1959
+[^400]: AS 1978 391 III 2; BBl 1976 III 1
+[^401]: Aufgehoben durch Ziff. II 40 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
+[^402]: Aufgehoben durch Ziff. II 40 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
+[^403]: Fassung gemäss Anhang Ziff. 8 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
+[^404]: SR 830.1
 [^405]: Aufgehoben durch Ziff. II 40 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
-[^406]: AS 1991 2377 III; BBl 1988 II 1333
-[^407]: AS 1996 2466 Ziff. II 2; BBl 1990 II 1
-[^408]: SR 831.10
-[^409]: AS 2000 2677 2684 Anhang Ziff. 1; BBl 1999 4983
-[^410]: In Kraft seit 1. April 2001.
-[^411]: In Kraft seit 1. April 2001.
-[^412]: AS 2002 685; BBl 2001 4963
-[^413]: SR 0.632.31
-[^414]: AS 2003 3837 Ziff. II; BBl 2001 3205
-[^415]: SR 830.1
-[^416]: Aufgehoben durch Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), mit Wirkung seit 1. Jan. 2008 (AS 2007 5129; BBl 2005 4459).
-[^417]: AS 2006 2003 Ziff. II; BBl 2005 3079
-[^418]: AS 2007 5129; BBl 2005 4459
-[^419]: AS 2007 5779; BBl 2005 6029
-[^420]: SR 831.10
-[^421]: Fassung gemäss Ziff. I 5 des BG vom 22. Juni 2007 über die Änd. von Erlassen im Rahmen des Übergangs zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan. 2008 (AS 2007 5953; BBl 2007 645).
-[^422]: Eingefügt durch Ziff. I 5 des BG vom 22. Juni 2007 über die Änd. von Erlassen im Rahmen des Übergangs zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan. 2008 (AS 2007 5953; BBl 2007 645).
-[^423]: AS 2011 5659; BBl 2010 1817
-[^424]: SR 830.1
-[^425]: SR 832.20
-[^426]: [AS 2005 3529, 2008 129, 2009 3171]
-[^427]: SR 613.11
+[^406]: AS 1987 447 III; BBl 1985 I 17
+[^407]: Aufgehoben durch Ziff. II 40 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
+[^408]: AS 1991 2377 III; BBl 1988 II 1333
+[^409]: AS 1996 2466 Ziff. II 2; BBl 1990 II 1
+[^410]: SR 831.10
+[^411]: AS 2000 2677 2684 Anhang Ziff. 1; BBl 1999 4983
+[^412]: In Kraft seit 1. April 2001.
+[^413]: In Kraft seit 1. April 2001.
+[^414]: AS 2002 685; BBl 2001 4963
+[^415]: SR 0.632.31
+[^416]: AS 2003 3837 Ziff. II; BBl 2001 3205
+[^417]: SR 830.1
+[^418]: Aufgehoben durch Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), mit Wirkung seit 1. Jan. 2008 (AS 2007 5129; BBl 2005 4459).
+[^419]: AS 2006 2003 Ziff. II; BBl 2005 3079
+[^420]: AS 2007 5129; BBl 2005 4459
+[^421]: AS 2007 5779; BBl 2005 6029
+[^422]: SR 831.10
+[^423]: Fassung gemäss Ziff. I 5 des BG vom 22. Juni 2007 über die Änd. von Erlassen im Rahmen des Übergangs zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan. 2008 (AS 2007 5953; BBl 2007 645).
+[^424]: Eingefügt durch Ziff. I 5 des BG vom 22. Juni 2007 über die Änd. von Erlassen im Rahmen des Übergangs zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan. 2008 (AS 2007 5953; BBl 2007 645).
+[^425]: AS 2011 5659; BBl 2010 1817
+[^426]: SR 830.1
+[^427]: SR 832.20
+[^428]: [AS 2005 3529, 2008 129, 2009 3171]
+[^429]: SR 613.11

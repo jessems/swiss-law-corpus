@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1959/827_857_845"
 title: "Legge federale del 19 giugno 1959 sull’assicurazione per l’invalidità (LAI)"
 short: "LAI"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/827_857_845/20210101/it/xml/fedlex-data-admin-ch-eli-cc-1959-827_857_845-20210101-it-xml-1.xml"
+version: "2021-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/827_857_845/20210701/it/xml/fedlex-data-admin-ch-eli-cc-1959-827_857_845-20210701-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Legge federale<br>su l’assicurazione per l’invalidità
 
-(LAI)**[^1]**
+(LAI)[^1]
 
-del 19 giugno 1959 (Stato 1° gennaio 2021) (Stato 1° gennaio 2021)
+del 19 giugno 1959 (Stato 1° luglio 2021)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -971,17 +971,21 @@ Il Consiglio federale può delegare all’Ufficio federale compiti d’esecuzion
 
 <sup>4</sup> La delega di compiti previsti dal diritto cantonale a un ufficio AI cantonale sottostà all’approvazione del Dipartimento federale dell’interno. L’autorizzazione può essere vincolata a condizioni e oneri.
 
-###### Art. 55[^268] Competenza
+<sup>5</sup> I Cantoni possono delegare compiti previsti dal diritto federale a un ufficio AI cantonale. La delega sottostà all’approvazione del DFI; può essere vincolata a condizioni e oneri.[^268]
+
+<sup>6</sup> I Cantoni possono delegare compiti degli uffici AI cantonali di cui all’articolo 57 capoverso 1, inclusa la competenza di emanare decisioni, alle istituzioni pubbliche di cui all’articolo 68<sup>bis</sup> capoverso 1. La delega sottostà all’approvazione del DFI; può essere vincolata a condizioni e oneri.[^269]
+
+###### Art. 55[^270] Competenza
 
 <sup>1</sup> Per principio, l’ufficio AI competente è quello del Cantone di domicilio dell’assicurato al momento della richiesta delle prestazioni. Il Consiglio federale stabilisce la competenza nei casi speciali.
 
-<sup>2</sup> Il Consiglio federale può emanare prescrizioni nell’ambito della composizione delle controversie riguardo alla competenza territoriale e derogare in tale contesto all’articolo 35 LPGA[^269].[^270]
+<sup>2</sup> Il Consiglio federale può emanare prescrizioni nell’ambito della composizione delle controversie riguardo alla competenza territoriale e derogare in tale contesto all’articolo 35 LPGA[^271].[^272]
 
-###### Art. 56[^271] Ufficio AI della Confederazione
+###### Art. 56[^273] Ufficio AI della Confederazione
 
 Il Consiglio federale istituisce un ufficio AI per gli assicurati residenti all’estero.
 
-###### Art. 57[^272] Compiti
+###### Art. 57[^274] Compiti
 
 <sup>1</sup>
 
@@ -992,84 +996,84 @@ Gli uffici AI hanno in particolare i seguenti compiti:
 - c accertare le condizioni assicurative;
 - d. accertare le possibilità di integrazione dell’assicurato, provvedere all’orientamento professionale e al collocamento;
 - e. determinare i provvedimenti d’integrazione, sorvegliarne l’attuazione e offrire all’assicurato l’accompagnamento necessario durante l’esecuzione dei provvedimenti;
-- f.[^273] valutare l’invalidità, la grande invalidità e le prestazioni d’aiuto di cui l’assicurato ha bisogno;
+- f.[^275] valutare l’invalidità, la grande invalidità e le prestazioni d’aiuto di cui l’assicurato ha bisogno;
 - g. emanare le decisioni sulle prestazioni dell’assicurazione per l’invalidità;
 - h. informare il pubblico;
-- i.[^274] coordinare i provvedimenti sanitari con l’assicuratore malattia e l’assicuratore infortuni. [^275]
+- i.[^276] coordinare i provvedimenti sanitari con l’assicuratore malattia e l’assicuratore infortuni. [^277]
 
 <sup>2</sup> Il Consiglio federale può affidare loro ulteriori compiti.
 
-<sup>3</sup> Fino all’emanazione di una decisione, gli uffici AI stabiliscono quali accertamenti sono determinanti e necessari.[^276]
+<sup>3</sup> Fino all’emanazione di una decisione, gli uffici AI stabiliscono quali accertamenti sono determinanti e necessari.[^278]
 
-###### Art. 57a[^277] Preavviso
+###### Art. 57a[^279] Preavviso
 
-<sup>1</sup> L’ufficio AI comunica all’assicurato, per mezzo di un preavviso, la decisione prevista in merito alla domanda di prestazione o alla soppressione o riduzione della prestazione già assegnata, nonché la decisione prevista in merito alla sospensione cautelare delle prestazioni.[^278] L’assicurato ha il diritto di essere sentito conformemente all’articolo 42 LPGA[^279].
+<sup>1</sup> L’ufficio AI comunica all’assicurato, per mezzo di un preavviso, la decisione prevista in merito alla domanda di prestazione o alla soppressione o riduzione della prestazione già assegnata, nonché la decisione prevista in merito alla sospensione cautelare delle prestazioni.[^280] L’assicurato ha il diritto di essere sentito conformemente all’articolo 42 LPGA[^281].
 
 <sup>2</sup> Se la decisione prevista concerne l’obbligo di prestazione di un altro assicuratore, l’ufficio AI sente quest’altro assicuratore prima di emanare la decisione.
 
-<sup>3</sup> Le parti possono presentare le loro obiezioni in merito al preavviso entro 30 giorni.[^280]
+<sup>3</sup> Le parti possono presentare le loro obiezioni in merito al preavviso entro 30 giorni.[^282]
 
-###### Art. 58[^281] Assegnazione di prestazioni senza decisione
+###### Art. 58[^283] Assegnazione di prestazioni senza decisione
 
-Il Consiglio federale può ordinare che, in deroga all’articolo 49 capoverso 1 LPGA[^282], la procedura semplificata di cui all’articolo 51 LPGA sia applicabile anche per determinate prestazioni rilevanti.
+Il Consiglio federale può ordinare che, in deroga all’articolo 49 capoverso 1 LPGA[^284], la procedura semplificata di cui all’articolo 51 LPGA sia applicabile anche per determinate prestazioni rilevanti.
 
-###### Art. 59[^283] Organizzazione e procedura, servizi medici regionali[^284]
+###### Art. 59[^285] Organizzazione e procedura, servizi medici regionali[^286]
 
-<sup>1</sup> Gli uffici AI si organizzano in modo da garantire che i compiti elencati nell’articolo 57 siano eseguiti con professionalità ed efficienza nel rispetto delle prescrizioni legali e delle istruzioni della Confederazione.[^285]
+<sup>1</sup> Gli uffici AI si organizzano in modo da garantire che i compiti elencati nell’articolo 57 siano eseguiti con professionalità ed efficienza nel rispetto delle prescrizioni legali e delle istruzioni della Confederazione.[^287]
 
-<sup>2</sup> Gli uffici AI approntano servizi medici regionali interdisciplinari. Il Consiglio federale stabilisce le regioni dopo aver consultato i Cantoni.[^286]
+<sup>2</sup> Gli uffici AI approntano servizi medici regionali interdisciplinari. Il Consiglio federale stabilisce le regioni dopo aver consultato i Cantoni.[^288]
 
-<sup>2bis</sup> I servizi medici regionali sono a disposizione degli uffici AI per valutare le condizioni mediche del diritto alle prestazioni. Essi stabiliscono la capacità funzionale dell’assicurato, determinante per l’AI secondo l’articolo 6 LPGA[^287], di esercitare un’attività lucrativa o di svolgere le mansioni consuete in una misura ragionevolmente esigibile. Sono indipendenti per quanto concerne le decisioni in ambito medico nei singoli casi.[^288]
+<sup>2bis</sup> I servizi medici regionali sono a disposizione degli uffici AI per valutare le condizioni mediche del diritto alle prestazioni. Essi stabiliscono la capacità funzionale dell’assicurato, determinante per l’AI secondo l’articolo 6 LPGA[^289], di esercitare un’attività lucrativa o di svolgere le mansioni consuete in una misura ragionevolmente esigibile. Sono indipendenti per quanto concerne le decisioni in ambito medico nei singoli casi.[^290]
 
-<sup>3</sup> Gli uffici AI possono far capo a specialisti dell’aiuto privato agli invalidi, ad esperti, a centri d’osservazione medica e professionale, a servizi specializzati nell’integrazione degli stranieri, a servizi d’interpretariato interculturale, nonché a servizi di altre istituzioni preposte alle assicurazioni sociali.[^289]
+<sup>3</sup> Gli uffici AI possono far capo a specialisti dell’aiuto privato agli invalidi, ad esperti, a centri d’osservazione medica e professionale, a servizi specializzati nell’integrazione degli stranieri, a servizi d’interpretariato interculturale, nonché a servizi di altre istituzioni preposte alle assicurazioni sociali.[^291]
 
-<sup>4</sup> Gli uffici AI possono concludere con altri assicuratori e con gli organi dell’aiuto sociale pubblico convenzioni relative alla possibilità di far capo ai servizi medici regionali.[^290]
+<sup>4</sup> Gli uffici AI possono concludere con altri assicuratori e con gli organi dell’aiuto sociale pubblico convenzioni relative alla possibilità di far capo ai servizi medici regionali.[^292]
 
-<sup>5</sup> Per lottare contro la riscossione indebita delle prestazioni gli uffici AI possono far capo a specialisti.[^291]
+<sup>5</sup> Per lottare contro la riscossione indebita delle prestazioni gli uffici AI possono far capo a specialisti.[^293]
 
-<sup>6</sup> Nell’erogare le loro prestazioni, gli uffici AI tengono conto delle peculiarità linguistiche, sociali e culturali degli assicurati, senza che per questi ultimi ne derivi il diritto a una prestazione particolare.[^292]
+<sup>6</sup> Nell’erogare le loro prestazioni, gli uffici AI tengono conto delle peculiarità linguistiche, sociali e culturali degli assicurati, senza che per questi ultimi ne derivi il diritto a una prestazione particolare.[^294]
 
-###### Art. 59a[^293] Responsabilità
+###### Art. 59a[^295] Responsabilità
 
-Le pretese di risarcimento di cui all’articolo 78 LPGA[^294] devono essere fatte valere presso l’ufficio AI; quest’ultimo statuisce mediante decisione.
+Le pretese di risarcimento di cui all’articolo 78 LPGA[^296] devono essere fatte valere presso l’ufficio AI; quest’ultimo statuisce mediante decisione.
 
-###### Art. 59b[^295] Revisione dei conti
+###### Art. 59b[^297] Revisione dei conti
 
-La gestione contabile degli uffici AI è verificata, nell’ambito della revisione delle casse di compensazione competenti per gli uffici AI secondo l’articolo 68 capoverso 1 LAVS[^296], da uffici di revisione esterni indipendenti, specializzati e riconosciuti dall’Ufficio federale. Quest’ultimo può procedere direttamente alle necessarie revisioni complementari o farle effettuare dall’Ufficio centrale di compensazione o da un ufficio di revisione esterno.
+La gestione contabile degli uffici AI è verificata, nell’ambito della revisione delle casse di compensazione competenti per gli uffici AI secondo l’articolo 68 capoverso 1 LAVS[^298], da uffici di revisione esterni indipendenti, specializzati e riconosciuti dall’Ufficio federale. Quest’ultimo può procedere direttamente alle necessarie revisioni complementari o farle effettuare dall’Ufficio centrale di compensazione o da un ufficio di revisione esterno.
 
-### B.[^297] Le casse di compensazione
+### B.[^299] Le casse di compensazione
 
-###### Art. 60[^298] Compiti
+###### Art. 60[^300] Compiti
 
 <sup>1</sup>
 
 I compiti delle casse di compensazione sono in particolare i seguenti:
 
 - a. collaborare all’accertamento dei presupposti assicurativi;
-- b.[^299] calcolare l’importo delle rendite, delle indennità giornaliere, degli assegni per il periodo d’introduzione e degli assegni per spese di custodia e d’assistenza;
-- c.[^300] versare le rendite, le indennità giornaliere, gli assegni per il periodo d’introduzione, gli assegni per spese di custodia e d’assistenza e, per quanto riguarda gli assicurati maggiorenni, gli assegni per grandi invalidi.
+- b.[^301] calcolare l’importo delle rendite, delle indennità giornaliere, degli assegni per il periodo d’introduzione e degli assegni per spese di custodia e d’assistenza;
+- c.[^302] versare le rendite, le indennità giornaliere, gli assegni per il periodo d’introduzione, gli assegni per spese di custodia e d’assistenza e, per quanto riguarda gli assicurati maggiorenni, gli assegni per grandi invalidi.
 
-<sup>2</sup> Per altro, l’articolo 63 della LAVS[^301] si applica per analogia.
+<sup>2</sup> Per altro, l’articolo 63 della LAVS[^303] si applica per analogia.
 
-<sup>3</sup> Il Consiglio federale può emanare prescrizioni sulla composizione delle controversie in materia di competenza territoriale e derogare all’articolo 35 LPGA[^302].[^303]
+<sup>3</sup> Il Consiglio federale può emanare prescrizioni sulla composizione delle controversie in materia di competenza territoriale e derogare all’articolo 35 LPGA[^304].[^305]
 
-###### Art. 61[^304] Collaborazione
+###### Art. 61[^306] Collaborazione
 
 Il Consiglio federale disciplina la collaborazione tra gli uffici AI e gli organi dell’AVS.
 
-...[^305]
+...[^307]
 
-###### Art. 62 e 63[^306]
+###### Art. 62 e 63[^308]
 
-### C.[^307] La vigilanza della Confederazione
+### C.[^309] La vigilanza della Confederazione
 
-###### Art. 64[^308] Principio
+###### Art. 64[^310] Principio
 
-<sup>1</sup> La Confederazione sorveglia l’esecuzione della presente legge da parte degli uffici AI e provvede a un’applicazione uniforme. L’articolo 72 LAVS[^309] si applica per analogia.
+<sup>1</sup> La Confederazione sorveglia l’esecuzione della presente legge da parte degli uffici AI e provvede a un’applicazione uniforme. L’articolo 72 LAVS[^311] si applica per analogia.
 
 <sup>2</sup> Per la vigilanza sugli organi dell’AVS nell’esecuzione della presente legge, le prescrizioni della LAVS si applicano per analogia.
 
-###### Art. 64a[^310] Vigilanza da parte dell’Ufficio federale
+###### Art. 64a[^312] Vigilanza da parte dell’Ufficio federale
 
 <sup>1</sup>
 
@@ -1081,50 +1085,50 @@ L’Ufficio federale esercita la vigilanza materiale sugli uffici AI e sui servi
 
 <sup>2</sup> L’Ufficio federale esercita la vigilanza amministrativa sugli uffici AI, inclusi i servizi medici regionali. Stabilisce in particolare criteri per garantire l’efficacia, la qualità e l’uniformità dell’adempimento dei compiti di cui agli articoli 57 e 59 capoverso 2<sup>bis</sup> e controlla il rispetto di questi criteri.
 
-###### Art. 65[^311] Commissione federale dell’AVS/AI
+###### Art. 65[^313] Commissione federale dell’AVS/AI
 
-La Commissione federale dell’assicurazione per la vecchiaia, i superstiti e l’invalidità tratta, nei limiti dell’articolo 73 della LAVS[^312], anche le questioni fondamentali dell’assicurazione per l’invalidità. Essa comprende anche rappresentanti degli andicappati e dell’aiuto agli invalidi.
+La Commissione federale dell’assicurazione per la vecchiaia, i superstiti e l’invalidità tratta, nei limiti dell’articolo 73 della LAVS[^314], anche le questioni fondamentali dell’assicurazione per l’invalidità. Essa comprende anche rappresentanti degli andicappati e dell’aiuto agli invalidi.
 
-### D. Disposizioni varie[^313]
+### D. Disposizioni varie[^315]
 
-###### Art. 66[^314] Disposizioni applicabili della LAVS
+###### Art. 66[^316] Disposizioni applicabili della LAVS
 
-Per quanto la presente legge non vi deroghi, sono applicabili per analogia le disposizioni della LAVS[^315] concernenti i sistemi d’informazione, il trattamento di dati personali, i datori di lavoro, le casse di compensazione, il regolamento dei conti e dei pagamenti, la contabilità, la revisione delle casse e il controllo dei datori di lavoro, la copertura delle spese amministrative, l’assunzione dei costi e le tasse postali, l’Ufficio centrale di compensazione e il numero d’assicurato.[^316] La responsabilità per danni è disciplinata secondo l’articolo 78 LPGA[^317] e per analogia secondo gli articoli 52, 70 e 71*a* LAVS.
+Per quanto la presente legge non vi deroghi, sono applicabili per analogia le disposizioni della LAVS[^317] concernenti i sistemi d’informazione, il trattamento di dati personali, i datori di lavoro, le casse di compensazione, il regolamento dei conti e dei pagamenti, la contabilità, la revisione delle casse e il controllo dei datori di lavoro, la copertura delle spese amministrative, l’assunzione dei costi e le tasse postali, l’Ufficio centrale di compensazione e il numero d’assicurato.[^318] La responsabilità per danni è disciplinata secondo l’articolo 78 LPGA[^319] e per analogia secondo gli articoli 52, 70 e 71*a* LAVS.
 
-###### Art. 66a[^318] Comunicazione di dati
+###### Art. 66a[^320] Comunicazione di dati
 
 <sup>1</sup>
 
-Purché nessun interesse privato preponderante vi si opponga, gli organi incaricati di applicare la presente legge, nonché di controllarne o sorvegliarne l’esecuzione possono comunicare i dati, in deroga all’articolo 33 LPGA[^319]:
+Purché nessun interesse privato preponderante vi si opponga, gli organi incaricati di applicare la presente legge, nonché di controllarne o sorvegliarne l’esecuzione possono comunicare i dati, in deroga all’articolo 33 LPGA[^321]:
 
 - a. alle autorità fiscali, qualora si riferiscano al versamento di rendite AI e tali autorità ne necessitino per l’applicazione delle leggi in materia fiscale;
-- b. alle autorità preposte all’esecuzione della legge federale del 12 giugno 1959[^320] sulla tassa d’esenzione dall’obbligo militare, secondo l’articolo 24 di detta legge;
-- c.[^321] al Servizio delle attività informative della Confederazione (SIC) o agli organi di sicurezza dei Cantoni a destinazione del SIC, qualora sussista una minaccia concreta per la sicurezza interna o esterna secondo l’articolo 19 capoverso 2 della legge federale del 25 settembre 2015[^322] sulle attività informative;
-- d.[^323] all’Ufficio centrale di compensazione (art. 71 LAVS[^324]), qualora siano necessari dati medici per la registrazione e il trattamento di richieste di prestazioni e per la trasmissione di queste ultime all’estero in virtù di convenzioni internazionali.
+- b. alle autorità preposte all’esecuzione della legge federale del 12 giugno 1959[^322] sulla tassa d’esenzione dall’obbligo militare, secondo l’articolo 24 di detta legge;
+- c.[^323] al Servizio delle attività informative della Confederazione (SIC) o agli organi di sicurezza dei Cantoni a destinazione del SIC, qualora sussista una minaccia concreta per la sicurezza interna o esterna secondo l’articolo 19 capoverso 2 della legge federale del 25 settembre 2015[^324] sulle attività informative;
+- d.[^325] all’Ufficio centrale di compensazione (art. 71 LAVS[^326]), qualora siano necessari dati medici per la registrazione e il trattamento di richieste di prestazioni e per la trasmissione di queste ultime all’estero in virtù di convenzioni internazionali.
 
-<sup>2</sup> Per il resto è applicabile per analogia l’articolo 50*a* LAVS[^325], incluse le deroghe alla LPGA.
+<sup>2</sup> Per il resto è applicabile per analogia l’articolo 50*a* LAVS[^327], incluse le deroghe alla LPGA.
 
-###### Art. 66b[^326] Procedura di richiamo
+###### Art. 66b[^328] Procedura di richiamo
 
-<sup>1</sup> L’Ufficio centrale di compensazione (art. 71 LAVS[^327]) tiene un registro dei beneficiari di prestazioni in natura nonché un elenco dei conti relativi a tali prestazioni. Il registro e l’elenco servono a indennizzare i costi di tali prestazioni.
+<sup>1</sup> L’Ufficio centrale di compensazione (art. 71 LAVS[^329]) tiene un registro dei beneficiari di prestazioni in natura nonché un elenco dei conti relativi a tali prestazioni. Il registro e l’elenco servono a indennizzare i costi di tali prestazioni.
 
 <sup>2</sup> Gli uffici dell’AI, le casse di compensazione e l’ufficio federale competente possono accedere, mediante procedura di richiamo, al registro e all’elenco summenzionati, per i dati necessari all’adempimento dei compiti conferiti loro dalla presente legge e dalla legge sull’assicurazione per la vecchiaia e per i superstiti.
 
-<sup>2bis</sup> L’Ufficio centrale di compensazione gestisce un sistema d’informazione destinato alla determinazione delle prestazioni previste in virtù di convenzioni internazionali. Il sistema d’informazione consente agli uffici AI e alle casse di compensazione competenti di registrare e trattare le richieste di prestazioni.[^328]
+<sup>2bis</sup> L’Ufficio centrale di compensazione gestisce un sistema d’informazione destinato alla determinazione delle prestazioni previste in virtù di convenzioni internazionali. Il sistema d’informazione consente agli uffici AI e alle casse di compensazione competenti di registrare e trattare le richieste di prestazioni.[^330]
 
-<sup>2ter</sup> Gli uffici AI e le casse di compensazione possono, mediante procedura di richiamo, accedere al sistema d’informazione per i dati necessari all’adempimento dei compiti conferiti loro dalla presente legge, dalla LAVS e da convenzioni internazionali.[^329]
+<sup>2ter</sup> Gli uffici AI e le casse di compensazione possono, mediante procedura di richiamo, accedere al sistema d’informazione per i dati necessari all’adempimento dei compiti conferiti loro dalla presente legge, dalla LAVS e da convenzioni internazionali.[^331]
 
 <sup>3</sup> Il Consiglio federale disciplina la responsabilità per la protezione dei dati, i dati da raccogliere e i termini di conservazione, l’accesso ai dati, la collaborazione fra utenti nonché la sicurezza dei dati.
 
-###### Art. 66c[^330] Capacità di condurre un veicolo a motore
+###### Art. 66c[^332] Capacità di condurre un veicolo a motore
 
-<sup>1</sup> Se ha dubbi quanto alla capacità fisica o psichica dell’assicurato di condurre con sicurezza un veicolo a motore o un natante o di esercitare con sicurezza un servizio nautico a bordo di un natante, l’ufficio AI può comunicare all’autorità cantonale competente l’identità dell’assicurato (art. 22 della LF del 19 dic. 1958[^331] sulla circolazione stradale e art. 17*b* cpv. 4 della LF del 3 ott. 1975[^332] sulla navigazione interna).[^333]
+<sup>1</sup> Se ha dubbi quanto alla capacità fisica o psichica dell’assicurato di condurre con sicurezza un veicolo a motore o un natante o di esercitare con sicurezza un servizio nautico a bordo di un natante, l’ufficio AI può comunicare all’autorità cantonale competente l’identità dell’assicurato (art. 22 della LF del 19 dic. 1958[^333] sulla circolazione stradale e art. 17*b* cpv. 4 della LF del 3 ott. 1975[^334] sulla navigazione interna).[^335]
 
 <sup>2</sup> L’ufficio AI informa l’assicurato di tale comunicazione.
 
 <sup>3</sup> In singoli casi, l’ufficio AI consegna su richiesta all’autorità cantonale la documentazione pertinente.
 
-###### Art. 67[^334] Rimborso delle spese
+###### Art. 67[^336] Rimborso delle spese
 
 <sup>1</sup>
 
@@ -1135,7 +1139,7 @@ L’assicurazione rimborsa le seguenti spese:
 
 <sup>2</sup> Il Dipartimento federale dell’interno determina le spese computabili dell’Ufficio federale.
 
-###### Art. 68[^335] Analisi scientifiche e informazione, rimborso delle spese
+###### Art. 68[^337] Analisi scientifiche e informazione, rimborso delle spese
 
 <sup>1</sup>
 
@@ -1148,23 +1152,23 @@ La Confederazione svolge o fa effettuare analisi scientifiche sull’attuazione 
 
 <sup>2</sup> L’assicurazione rimborsa alla Confederazione le spese derivanti dall’adempimento dei compiti di cui al capoverso 1.
 
-###### Art. 68<sup>bis</sup>[^336] Collaborazione interistituzionale
+###### Art. 68<sup>bis</sup>[^338] Collaborazione interistituzionale
 
 <sup>1</sup>
 
 Al fine di agevolare, per gli assicurati che sono stati oggetto di una comunicazione in vista del rilevamento tempestivo o che hanno presentato una domanda di prestazioni presso un ufficio AI e la cui capacità al guadagno è sottoposta ad accertamento, l’accesso ai provvedimenti d’integrazione appropriati previsti dall’assicurazione per l’invalidità, dall’assicurazione contro la disoccupazione o dai Cantoni, gli uffici AI collaborano strettamente con:
 
 - a. gli assicuratori e gli organi d’esecuzione delle assicurazioni sociali;
-- b. gli istituti d’assicurazione privati che sottostanno alla legge del 17 dicembre 2004[^337] sulla sorveglianza degli assicuratori;
-- c. gli istituti della previdenza professionale che sottostanno alla legge del 17 dicembre 1993[^338] sul libero passaggio;
+- b. gli istituti d’assicurazione privati che sottostanno alla legge del 17 dicembre 2004[^339] sulla sorveglianza degli assicuratori;
+- c. gli istituti della previdenza professionale che sottostanno alla legge del 17 dicembre 1993[^340] sul libero passaggio;
 - d. gli organi d’esecuzione cantonali competenti per la promozione dell’integrazione professionale;
 - e. gli organi d’esecuzione delle leggi cantonali in materia di aiuto sociale;
-- e<sup>bis</sup>.[^339] gli organi d’esecuzione pubblici e privati della legislazione sull’asilo, sugli stranieri e sull’integrazione;
+- e<sup>bis</sup>.[^341] gli organi d’esecuzione pubblici e privati della legislazione sull’asilo, sugli stranieri e sull’integrazione;
 - f. altre istituzioni pubbliche e private importanti per l’integrazione degli assicurati.
 
 <sup>2</sup>
 
-Gli uffici AI, gli assicuratori e gli organi d’esecuzione delle assicurazioni sociali sono svincolati reciprocamente dall’obbligo del segreto (art. 33 LPGA[^340]), a condizione che:
+Gli uffici AI, gli assicuratori e gli organi d’esecuzione delle assicurazioni sociali sono svincolati reciprocamente dall’obbligo del segreto (art. 33 LPGA[^342]), a condizione che:
 
 - a. una base legale formale svincoli da questo obbligo gli assicuratori e gli organi d’esecuzione delle assicurazioni sociali;
 - b. nessun interesse privato preponderante vi si opponga; e
@@ -1175,27 +1179,27 @@ Gli uffici AI, gli assicuratori e gli organi d’esecuzione delle assicurazioni 
 
 <sup>3</sup> L’obbligo del segreto per gli uffici AI decade, alle condizioni di cui al capoverso 2 lettere b e c, anche nei confronti delle istituzioni e degli organi d’esecuzione cantonali menzionati nel capoverso 1 lettere b–f, purché una base legale formale li svincoli da questo obbligo ed essi accordino la reciprocità agli uffici AI.
 
-<sup>4</sup> In deroga all’articolo 32 LPGA e all’articolo 50*a* capoverso 1 LAVS[^341], lo scambio di dati secondo i capoversi 2 e 3 può avvenire anche oralmente secondo i casi. La persona interessata dev’essere successivamente informata dello scambio di dati e del loro contenuto.
+<sup>4</sup> In deroga all’articolo 32 LPGA e all’articolo 50*a* capoverso 1 LAVS[^343], lo scambio di dati secondo i capoversi 2 e 3 può avvenire anche oralmente secondo i casi. La persona interessata dev’essere successivamente informata dello scambio di dati e del loro contenuto.
 
 <sup>5</sup> Se emana una decisione che rientra nel settore di prestazioni di un’istituzione o di un organo d’esecuzione cantonale di cui al capoverso 1 lettera b–f, l’ufficio AI è tenuto a fornirne loro una copia.
 
-###### Art. 68<sup>ter</sup>[^342] Informazione nazionale sulle prestazioni dell’assicurazione
+###### Art. 68<sup>ter</sup>[^344] Informazione nazionale sulle prestazioni dell’assicurazione
 
 <sup>1</sup> La Confederazione provvede a un’informazione generale a livello nazionale sulle prestazioni dell’assicurazione. Il Consiglio federale emana le necessarie disposizioni sulle modalità dell’informazione.
 
 <sup>2</sup> L’assicurazione rimborsa alla Confederazione le spese derivanti dall’adempimento dei compiti di cui al capoverso 1.
 
-###### Art. 68<sup>quater</sup>[^343] Progetti pilota
+###### Art. 68<sup>quater</sup>[^345] Progetti pilota
 
-<sup>1</sup> Ai fini dell’integrazione, l’Ufficio federale può autorizzare progetti pilota di durata limitata che possono derogare[^344] alle disposizioni della presente legge. Sente dapprima la Commissione federale dell’AVS/AI.
+<sup>1</sup> Ai fini dell’integrazione, l’Ufficio federale può autorizzare progetti pilota di durata limitata che possono derogare[^346] alle disposizioni della presente legge. Sente dapprima la Commissione federale dell’AVS/AI.
 
 <sup>2</sup> L’Ufficio federale può protrarre per quattro anni al massimo l’autorizzazione per progetti pilota che hanno dato buoni risultati.
 
 <sup>3</sup> Il finanziamento può avvenire mediante fondi dell’assicurazione.
 
-###### Art. 68<sup>q</sup> <sup>uinquie</sup><sup>s</sup>[^345]Responsabilità per danni durante il lavoro a titolo di prova
+###### Art. 68<sup>q</sup> <sup>uinquie</sup><sup>s</sup>[^347]Responsabilità per danni durante il lavoro a titolo di prova
 
-<sup>1</sup> Se l’assicurato cagiona un danno all’impresa durante il lavoro a titolo di prova secondo l’articolo 18*a*e l’impresa può far valere il diritto al risarcimento del danno in applicazione, per analogia, dell’articolo 321*e* CO[^346], l’assicurazione per l’invalidità risponde del danno.
+<sup>1</sup> Se l’assicurato cagiona un danno all’impresa durante il lavoro a titolo di prova secondo l’articolo 18*a*e l’impresa può far valere il diritto al risarcimento del danno in applicazione, per analogia, dell’articolo 321*e* CO[^348], l’assicurazione per l’invalidità risponde del danno.
 
 <sup>2</sup> Se l’assicurato cagiona un danno a terzi durante il lavoro a titolo di prova, l’impresa risponde del danno così come risponde del comportamento dei suoi lavoratori. Essa può esercitare il regresso contro l’assicurazione per l’invalidità, sempre che l’assicurato sia tenuto a risarcire il danno in applicazione, per analogia, dell’articolo 321*e* CO.
 
@@ -1212,87 +1216,87 @@ L’ufficio AI competente si pronuncia mediante decisione:
 
 ## Capo quinto: Il contenzioso e le disposizioni penali
 
-###### Art. 69[^347] Rimedi giuridici: disposizioni particolari
+###### Art. 69[^349] Rimedi giuridici: disposizioni particolari
 
 <sup>1</sup>
 
-In deroga agli articoli 52 e 58 LPGA[^348]:
+In deroga agli articoli 52 e 58 LPGA[^350]:
 
 - a. le decisioni degli uffici AI cantonali sono impugnabili direttamente dinanzi al tribunale delle assicurazioni del luogo dell’ufficio AI;
-- b.[^349] le decisioni dell’Ufficio AI per gli assicurati residenti all’estero sono impugnabili direttamente dinanzi al Tribunale amministrativo federale.[^350]
+- b.[^351] le decisioni dell’Ufficio AI per gli assicurati residenti all’estero sono impugnabili direttamente dinanzi al Tribunale amministrativo federale.[^352]
 
-<sup>1bis</sup> La procedura di ricorso dinanzi al tribunale cantonale delle assicurazioni in caso di controversie relative a prestazioni dell’AI è soggetta a spese.[^351] L’entità delle spese è determinata fra 200 e 1000 franchi in funzione delle spese di procedura e senza riguardo al valore litigioso.[^352]
+<sup>1bis</sup> La procedura di ricorso dinanzi al tribunale cantonale delle assicurazioni in caso di controversie relative a prestazioni dell’AI è soggetta a spese.[^353] L’entità delle spese è determinata fra 200 e 1000 franchi in funzione delle spese di procedura e senza riguardo al valore litigioso.[^354]
 
-<sup>2</sup> Il capoverso 1<sup>bis</sup> e l’articolo 85<sup>bis</sup> capoverso 3 LAVS[^353] si applicano per analogia ai procedimenti dinanzi al Tribunale amministrativo federale.[^354]
+<sup>2</sup> Il capoverso 1<sup>bis</sup> e l’articolo 85<sup>bis</sup> capoverso 3 LAVS[^355] si applicano per analogia ai procedimenti dinanzi al Tribunale amministrativo federale.[^356]
 
-<sup>3</sup> Le decisioni dei tribunali arbitrali cantonali secondo l’articolo 27<sup>bis</sup> possono essere impugnate con ricorso al Tribunale federale conformemente alla legge federale del 17 giugno 2005[^355] sul Tribunale federale.[^356]
+<sup>3</sup> Le decisioni dei tribunali arbitrali cantonali secondo l’articolo 27<sup>bis</sup> possono essere impugnate con ricorso al Tribunale federale conformemente alla legge federale del 17 giugno 2005[^357] sul Tribunale federale.[^358]
 
 ###### Art. 70 Disposizioni penali
 
-Gli articoli 87 a 91 della LAVS[^357] sono applicabili alle persone che violano le disposizioni della presente legge in uno dei modi indicati in detti articoli.
+Gli articoli 87 a 91 della LAVS[^359] sono applicabili alle persone che violano le disposizioni della presente legge in uno dei modi indicati in detti articoli.
 
 # Parte seconda: Il promovimento dell’aiuto agli invalidi
 
 ## I. ...
 
-###### Art. 71[^358]
+###### Art. 71[^360]
 
 ## II. I sussidi alle istituzioni
 
-###### Art. 72[^359]
+###### Art. 72[^361]
 
-###### Art. 73[^360]
+###### Art. 73[^362]
 
-###### Art. 74 Organizzazioni private d’aiuto agli invalidi[^361]
+###### Art. 74 Organizzazioni private d’aiuto agli invalidi[^363]
 
 <sup>1</sup>
 
-L’assicurazione assegna sussidi alle associazioni centrali, attive a livello di regione linguistica o a livello nazionale, delle organizzazioni private dell’aiuto specializzato agli invalidi o di mutua assistenza, in particolare per le spese causate dall’adempimento dei compiti seguenti:[^362]
+L’assicurazione assegna sussidi alle associazioni centrali, attive a livello di regione linguistica o a livello nazionale, delle organizzazioni private dell’aiuto specializzato agli invalidi o di mutua assistenza, in particolare per le spese causate dall’adempimento dei compiti seguenti:[^364]
 
 - a. consulenza e assistenza per gli invalidi;
 - b. consulenza per i congiunti degli invalidi;
 - c. organizzazione di corsi destinati a sviluppare le attitudini degli invalidi;
-- d.[^363] ...
+- d.[^365] ...
 
-<sup>2</sup> I sussidi continuano ad essere versati se gli invalidi interessati raggiungono l’età che dà diritto alla rendita AVS.[^364]
+<sup>2</sup> I sussidi continuano ad essere versati se gli invalidi interessati raggiungono l’età che dà diritto alla rendita AVS.[^366]
 
 ###### Art. 75 Disposizioni comuni
 
-<sup>1</sup> Il Consiglio federale stabilisce i limiti massimi dei sussidi previsti dall’articolo 74.[^365] Può subordinare il versamento dei sussidi ad altre condizioni o a oneri. L’Ufficio federale disciplina il calcolo dei sussidi e i dettagli concernenti le condizioni del diritto al sussidio.[^366]
+<sup>1</sup> Il Consiglio federale stabilisce i limiti massimi dei sussidi previsti dall’articolo 74.[^367] Può subordinare il versamento dei sussidi ad altre condizioni o a oneri. L’Ufficio federale disciplina il calcolo dei sussidi e i dettagli concernenti le condizioni del diritto al sussidio.[^368]
 
-<sup>2</sup> Il diritto ai sussidi dell’assicurazione decade per quanto le spese che li giustificano, conformemente all’articolo 74, siano già sussidiate in virtù di altre leggi federali.[^367]
+<sup>2</sup> Il diritto ai sussidi dell’assicurazione decade per quanto le spese che li giustificano, conformemente all’articolo 74, siano già sussidiate in virtù di altre leggi federali.[^369]
 
-###### Art. 75<sup>bis</sup>[^368]
+###### Art. 75<sup>bis</sup>[^370]
 
 ## III. ...
 
-###### Art. 76[^369]
+###### Art. 76[^371]
 
 # Parte terza: Il finanziamento
 
-## Sezione 1: Cespiti[^370]
+## Sezione 1: Cespiti[^372]
 
-###### Art. 77 Principio[^371]
+###### Art. 77 Principio[^373]
 
 <sup>1</sup>
 
 I mezzi finanziari occorrenti per le prestazioni a norma della presente legge sono forniti:
 
 - a. dai contributi degli assicurati e dei datori di lavoro conformemente agli articoli 2 e 3;
-- b.[^372] dai contributi della Confederazione;
-- [tab] b<sup>bis</sup>.[^373] dalle entrate che risultano per l’assicurazione dall’aumento, a suo favore, dell’aliquota dell’imposta sul valore aggiunto;
-- c.[^374] dai redditi del patrimonio del Fondo di compensazione dell’assicurazione invalidità secondo l’articolo 79;
-- d.[^375] dalle entrate del regresso contro i terzi responsabili.
+- b.[^374] dai contributi della Confederazione;
+- [tab] b<sup>bis</sup>.[^375] dalle entrate che risultano per l’assicurazione dall’aumento, a suo favore, dell’aliquota dell’imposta sul valore aggiunto;
+- c.[^376] dai redditi del patrimonio del Fondo di compensazione dell’assicurazione invalidità secondo l’articolo 79;
+- d.[^377] dalle entrate del regresso contro i terzi responsabili.
 
-<sup>2</sup> L’assegno per grandi invalidi e le rendite straordinarie sono finanziati esclusivamente dalla Confederazione.[^376]
+<sup>2</sup> L’assegno per grandi invalidi e le rendite straordinarie sono finanziati esclusivamente dalla Confederazione.[^378]
 
-###### Art. 78[^377] Contributo della Confederazione
+###### Art. 78[^379] Contributo della Confederazione
 
-<sup>1</sup> Il valore iniziale del contributo della Confederazione ammonta al 37,7 per cento della media aritmetica delle uscite dell’assicurazione negli anni 2010 e 2011 dopo deduzione dell’1,6 per cento.[^378]
+<sup>1</sup> Il valore iniziale del contributo della Confederazione ammonta al 37,7 per cento della media aritmetica delle uscite dell’assicurazione negli anni 2010 e 2011 dopo deduzione dell’1,6 per cento.[^380]
 
 <sup>2</sup> Ogni anno il valore iniziale è adeguato al tasso di variazione degli introiti dell’imposta sul valore aggiunto; al tasso di variazione è applicato un fattore di sconto. Il valore degli introiti dell’imposta è rettificato in funzione di eventuali modifiche dell’aliquota d’imposta e della base di calcolo.
 
-<sup>3</sup> Il fattore di sconto corrisponde all’andamento del quoziente tra l’indice ai sensi dell’articolo 33<sup>ter</sup> capoverso 2 LAVS[^379], da calcolare ogni anno, e l’indice dei salari calcolato dall’Ufficio federale di statistica a partire dal 2011.
+<sup>3</sup> Il fattore di sconto corrisponde all’andamento del quoziente tra l’indice ai sensi dell’articolo 33<sup>ter</sup> capoverso 2 LAVS[^381], da calcolare ogni anno, e l’indice dei salari calcolato dall’Ufficio federale di statistica a partire dal 2011.
 
 <sup>4</sup> Il contributo della Confederazione è calcolato secondo i capoversi 2 e 3; da questo importo sono dedotti i contributi all’assegno per grandi invalidi e alle rendite straordinarie secondo l’articolo 77 capoverso 2.
 
@@ -1300,42 +1304,42 @@ I mezzi finanziari occorrenti per le prestazioni a norma della presente legge so
 
 <sup>6</sup> L’articolo 104 LAVS è applicabile per analogia.
 
-###### Art. 78<sup>bis</sup>[^380]
+###### Art. 78<sup>bis</sup>[^382]
 
-## Sezione 2: Fondo di compensazione dell’assicurazione invalidità[^381]
+## Sezione 2: Fondo di compensazione dell’assicurazione invalidità[^383]
 
-###### Art. 79[^382] Costituzione
+###### Art. 79[^384] Costituzione
 
-<sup>1</sup> Sotto la designazione «Fondo di compensazione dell’assicurazione invalidità» (Fondo di compensazione AI), è costituito un fondo cui vanno accreditate tutte le entrate di cui all’articolo 77 e addebitate tutte le uscite di cui agli articoli 4–51, <br>66–68<sup>quater</sup> e 73–75 della presente legge nonché le uscite fondate su regressi secondo gli articoli 72–75 LPGA[^383].
+<sup>1</sup> Sotto la designazione «Fondo di compensazione dell’assicurazione invalidità» (Fondo di compensazione AI), è costituito un fondo cui vanno accreditate tutte le entrate di cui all’articolo 77 e addebitate tutte le uscite di cui agli articoli 4–51, <br>66–68<sup>quater</sup> e 73–75 della presente legge nonché le uscite fondate su regressi secondo gli articoli 72–75 LPGA[^385].
 
 <sup>2</sup> Le liquidità e gli investimenti del Fondo di compensazione AI non devono, di regola, scendere sotto un importo pari al 50 per cento delle uscite di un anno.
 
-###### Art. 79a[^384] Amministrazione
+###### Art. 79a[^386] Amministrazione
 
-L’amministrazione del Fondo di compensazione AI è retta dalla legge del 16 giugno 2017[^385] sui fondi di compensazione.
+L’amministrazione del Fondo di compensazione AI è retta dalla legge del 16 giugno 2017[^387] sui fondi di compensazione.
 
-## Sezione 3: Vigilanza sull’equilibrio finanziario[^386]
+## Sezione 3: Vigilanza sull’equilibrio finanziario[^388]
 
-###### Art. 80[^387] ...[^388]
+###### Art. 80[^389] ...[^390]
 
-Le disposizioni della LAVS[^389] concernenti la vigilanza sull’equilibrio finanziario sono applicabili per analogia.
+Le disposizioni della LAVS[^391] concernenti la vigilanza sull’equilibrio finanziario sono applicabili per analogia.
 
-# Parte quarta:[^390] Relazione con il diritto europeo
+# Parte quarta:[^392] Relazione con il diritto europeo
 
-###### Art. 80a[^391]
+###### Art. 80a[^393]
 
 <sup>1</sup>
 
-Ai cittadini svizzeri o di uno Stato membro dell’Unione europea che sono o sono stati soggetti alla legislazione in materia di sicurezza sociale della Svizzera o di uno o più Stati membri dell’Unione europea, ai rifugiati o agli apolidi residenti in Svizzera o in uno Stato membro dell’Unione europea, nonché ai familiari e ai superstiti di queste persone, in merito alle prestazioni che rientrano nel campo d’applicazione della presente legge, si applicano i seguenti atti normativi nella versione vincolante per la Svizzera dell’allegato II sezione A dell’Accordo del 21 giugno 1999[^392] tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone (Accordo sulla libera circolazione delle persone):
+Ai cittadini svizzeri o di uno Stato membro dell’Unione europea che sono o sono stati soggetti alla legislazione in materia di sicurezza sociale della Svizzera o di uno o più Stati membri dell’Unione europea, ai rifugiati o agli apolidi residenti in Svizzera o in uno Stato membro dell’Unione europea, nonché ai familiari e ai superstiti di queste persone, in merito alle prestazioni che rientrano nel campo d’applicazione della presente legge, si applicano i seguenti atti normativi nella versione vincolante per la Svizzera dell’allegato II sezione A dell’Accordo del 21 giugno 1999[^394] tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone (Accordo sulla libera circolazione delle persone):
 
-- a. regolamento (CE) n. 883/2004[^393];
-- b. regolamento (CE) n. 987/2009[^394];
-- c. regolamento (CEE) n. 1408/71[^395];
-- d. regolamento (CEE) n. 574/72[^396].
+- a. regolamento (CE) n. 883/2004[^395];
+- b. regolamento (CE) n. 987/2009[^396];
+- c. regolamento (CEE) n. 1408/71[^397];
+- d. regolamento (CEE) n. 574/72[^398].
 
 <sup>2</sup>
 
-Ai cittadini svizzeri, islandesi, norvegesi o del Principato del Liechtenstein che sono o sono stati soggetti alla legislazione in materia di sicurezza sociale della Svizzera, dell’Islanda, della Norvegia o del Principato del Liechtenstein, agli apolidi o ai rifugiati residenti in Svizzera o nel territorio dell’Islanda, della Norvegia o del Principato del Liechtenstein, nonché ai familiari e ai superstiti di queste persone, in merito alle prestazioni che rientrano nel campo d’applicazione della presente legge, si applicano i seguenti atti normativi nella versione vincolante per la Svizzera dell’allegato K appendice 2 della Convenzione del 4 gennaio 1960[^397] istitutiva dell’Associazione europea di libero scambio (Convenzione AELS):
+Ai cittadini svizzeri, islandesi, norvegesi o del Principato del Liechtenstein che sono o sono stati soggetti alla legislazione in materia di sicurezza sociale della Svizzera, dell’Islanda, della Norvegia o del Principato del Liechtenstein, agli apolidi o ai rifugiati residenti in Svizzera o nel territorio dell’Islanda, della Norvegia o del Principato del Liechtenstein, nonché ai familiari e ai superstiti di queste persone, in merito alle prestazioni che rientrano nel campo d’applicazione della presente legge, si applicano i seguenti atti normativi nella versione vincolante per la Svizzera dell’allegato K appendice 2 della Convenzione del 4 gennaio 1960[^399] istitutiva dell’Associazione europea di libero scambio (Convenzione AELS):
 
 - a. regolamento (CE) n. 883/2004;
 - b. regolamento (CE) n. 987/2009;
@@ -1346,69 +1350,69 @@ Ai cittadini svizzeri, islandesi, norvegesi o del Principato del Liechtenstein c
 
 <sup>4</sup> Nella presente legge le espressioni «Stati membri dell’Unione europea», «Stati membri della Comunità europea», «Stati dell’Unione europea» e «Stati della Comunità europea» designano gli Stati cui si applica l’Accordo sulla libera circolazione delle persone.
 
-# Parte quinta:[^398] Disposizioni finali e transitorie
+# Parte quinta:[^400] Disposizioni finali e transitorie
 
-###### Art. 81[^399]
+###### Art. 81[^401]
 
-###### Art. 82[^400]
+###### Art. 82[^402]
 
 ###### Art. 83
 
-<sup>1</sup> ...[^401]
+<sup>1</sup> ...[^403]
 
-<sup>2</sup> ...[^402]
+<sup>2</sup> ...[^404]
 
-###### Art. 84[^403]
+###### Art. 84[^405]
 
 ###### Art. 85 Disposizione transitoria
 
 <sup>1</sup> Le persone già invalide prima dell’entrata in vigore della presente legge sono legittimate alle prestazioni conformemente a questa. A tale scopo, è ammesso che l’invalidità si sia manifestata al momento dell’entrata in vigore della presente legge.
 
-<sup>2</sup> e <sup>3</sup> ...[^404]
+<sup>2</sup> e <sup>3</sup> ...[^406]
 
 ###### Art. 86 Entrata in vigore ed esecuzione
 
 <sup>1</sup> Il Consiglio federale stabilisce l’entrata in vigore. Esso è autorizzato a prendere tutte le misure per l’attuazione tempestiva dell’assicurazione.
 
-<sup>2</sup> Il Consiglio federale è incaricato di eseguire la presente legge e di emanare le necessarie disposizioni. Può delegare la competenza di emanare tali disposizioni all’Ufficio federale.[^405]
+<sup>2</sup> Il Consiglio federale è incaricato di eseguire la presente legge e di emanare le necessarie disposizioni. Può delegare la competenza di emanare tali disposizioni all’Ufficio federale.[^407]
 
-Data dell’entrata in vigore:[^406] 1° gennaio 1960
+Data dell’entrata in vigore:[^408] 1° gennaio 1960
 
 Art. 27 cpv. 1 e 2, 53 a 59, 60 cpv. 2, 62, 64, 66,67 cpv. 1, 81, 84: 15 ottobre 1959
 
-# Disposizioni finali della modifica del 24 giugno 1977[^407] <br>(9<sup>a</sup> revisione dell’AVS)
+# Disposizioni finali della modifica del 24 giugno 1977[^409] <br>(9<sup>a</sup> revisione dell’AVS)
 
 ## a. ...
 
-## b.[^408]...
+## b.[^410]...
 
 ## c. ...
 
-## d.[^409] ...
+## d.[^411] ...
 
 ## e. Responsabilità dell’assicurazione e regresso nei confronti dei terzi responsabili
 
-L’articolo 11 LAI e gli articoli 72–75 LPGA[^410] si applicano ai casi in cui l’evento che motiva il risarcimento si è verificato dopo l’entrata in vigore delle presenti disposizioni.[^411]
+L’articolo 11 LAI e gli articoli 72–75 LPGA[^412] si applicano ai casi in cui l’evento che motiva il risarcimento si è verificato dopo l’entrata in vigore delle presenti disposizioni.[^413]
 
-## f.[^412]...
+## f.[^414]...
 
-# Disposizioni finali della modifica del 9 ottobre 1986[^413]<br>(2<sup>a</sup> revisione dell’AI)
+# Disposizioni finali della modifica del 9 ottobre 1986[^415]<br>(2<sup>a</sup> revisione dell’AI)
 
 <sup>1</sup> Dalla sua entrata in vigore, il nuovo articolo 28 è applicabile anche alle rendite d’invalidità in corso, con le restrizioni seguenti.
 
 <sup>2</sup> Le rendite assegnate in base a un grado d’invalidità inferiore al 40 per cento devono essere rivedute (art. 41 LAI) entro un anno dall’entrata in vigore della presente legge. Se la revisione rileva un grado d’invalidità del 33 <sup>1</sup>/<sub>3</sub> per cento almeno, l’importo della rendita in corso è mantenuto fintanto che siano adempiuti i presupposti per i casi di rigore.
 
-<sup>3</sup> ...[^414]
+<sup>3</sup> ...[^416]
 
-# Disposizioni finali della modifica del 22 marzo 1991[^415]<br>(3<sup>a</sup> revisione dell’AI)
+# Disposizioni finali della modifica del 22 marzo 1991[^417]<br>(3<sup>a</sup> revisione dell’AI)
 
 <sup>1</sup> I Cantoni devono attuare la nuova organizzazione entro tre anni dall’entrata in vigore della presente legge.
 
 <sup>2</sup> I decreti cantonali e gli accordi intercantonali relativi alla riorganizzazione vanno sottoposti per approvazione alla Confederazione, al più tardi entro due anni dall’entrata in vigore della presente legge.
 
-# Disposizioni finali della modifica del 7 ottobre 1994[^416]<br>(10<sup>a</sup> revisione dell’AVS)
+# Disposizioni finali della modifica del 7 ottobre 1994[^418]<br>(10<sup>a</sup> revisione dell’AVS)
 
-<sup>1</sup> Le lettere c capoversi 1–9, f capoverso 2 e g capoverso 1 delle disposizioni transitorie relative alla LAVS[^417] si applicano per analogia.
+<sup>1</sup> Le lettere c capoversi 1–9, f capoverso 2 e g capoverso 1 delle disposizioni transitorie relative alla LAVS[^419] si applicano per analogia.
 
 <sup>2</sup> ...
 
@@ -1416,11 +1420,11 @@ L’articolo 11 LAI e gli articoli 72–75 LPGA[^410] si applicano ai casi in cu
 
 <sup>4</sup> Le disposizioni transitorie dell’articolo 18 capoverso 2 della LAVS si applicano per analogia.
 
-# Disposizioni finali della modifica del 23 giugno 2000[^418]
+# Disposizioni finali della modifica del 23 giugno 2000[^420]
 
-<sup>1</sup> I cittadini svizzeri che vivono in uno Stato membro della Comunità europea e sono assicurati facoltativamente all’entrata in vigore della presente legge possono restarlo durante sei anni consecutivi al massimo a contare dall’entrata in vigore della presente legge. Quelli di loro che hanno già compiuto il 50° anno di età al momento dell’entrata in vigore della presente legge possono restare assicurati fino all’età legale del pensionamento.[^419]
+<sup>1</sup> I cittadini svizzeri che vivono in uno Stato membro della Comunità europea e sono assicurati facoltativamente all’entrata in vigore della presente legge possono restarlo durante sei anni consecutivi al massimo a contare dall’entrata in vigore della presente legge. Quelli di loro che hanno già compiuto il 50° anno di età al momento dell’entrata in vigore della presente legge possono restare assicurati fino all’età legale del pensionamento.[^421]
 
-<sup>2</sup> I cittadini svizzeri che vivono in uno Stato al di fuori della Comunità europea e sono assicurati facoltativamente al momento dell’entrata in vigore della presente legge possono restarlo finché adempiono le condizioni d’assicurazione.[^420]
+<sup>2</sup> I cittadini svizzeri che vivono in uno Stato al di fuori della Comunità europea e sono assicurati facoltativamente al momento dell’entrata in vigore della presente legge possono restarlo finché adempiono le condizioni d’assicurazione.[^422]
 
 <sup>3</sup> Le persone che, al momento della nascita del diritto alla rendita, sono sottoposte all’assicurazione facoltativa hanno diritto a una rendita d’invalidità anche se non spettasse loro una rendita conformemente all’articolo 6 capoverso 1<sup>bis</sup>.
 
@@ -1428,13 +1432,13 @@ L’articolo 11 LAI e gli articoli 72–75 LPGA[^410] si applicano ai casi in cu
 
 <sup>5</sup> Le prestazioni assistenziali attualmente versate agli Svizzeri all’estero invalidi continuano a esserlo dopo l’entrata in vigore della presente legge fino a concorrenza dell’ammontare ricevuto finora, fintantoché essi adempiono le condizioni in materia di reddito.
 
-# Disposizioni finali della modifica del 14 dicembre 2001 [^421]
+# Disposizioni finali della modifica del 14 dicembre 2001 [^423]
 
-<sup>1</sup> Le persone assoggettate all’assicurazione facoltativa al momento dell’entrata in vigore della legge federale relativa alle disposizioni concernenti la libera circolazione delle persone dell’Accordo del 21 giugno 2001[^422] di emendamento della Convenzione del 4 gennaio 1960 istitutiva dell’Associazione europea di libero scambio (AELS) che risiedono in Islanda, nel Liechtenstein o in Norvegia possono rimanere assoggettate a detta assicurazione durante sei anni consecutivi al massimo a decorrere dall’entrata in vigore della modifica del 14 dicembre 2001. Chi ha già compiuto 50 anni al momento dell’entrata in vigore di detta modifica può rimanere assicurato fino all’età legale di pensionamento.
+<sup>1</sup> Le persone assoggettate all’assicurazione facoltativa al momento dell’entrata in vigore della legge federale relativa alle disposizioni concernenti la libera circolazione delle persone dell’Accordo del 21 giugno 2001[^424] di emendamento della Convenzione del 4 gennaio 1960 istitutiva dell’Associazione europea di libero scambio (AELS) che risiedono in Islanda, nel Liechtenstein o in Norvegia possono rimanere assoggettate a detta assicurazione durante sei anni consecutivi al massimo a decorrere dall’entrata in vigore della modifica del 14 dicembre 2001. Chi ha già compiuto 50 anni al momento dell’entrata in vigore di detta modifica può rimanere assicurato fino all’età legale di pensionamento.
 
 <sup>2</sup> Le prestazioni assistenziali attualmente versate ai cittadini svizzeri che vivono in Islanda, nel Liechtenstein o in Norvegia continueranno ad esserlo anche dopo l’entrata in vigore della modifica del 14 dicembre 2001 a concorrenza dell’importo che ricevevano fino a quel momento, fintanto che adempieranno le condizioni in materia di redditi.
 
-# Disposizioni finali della modifica del 21 marzo 2003[^423] <br>(4<sup>a</sup> revisione dell’AI)
+# Disposizioni finali della modifica del 21 marzo 2003[^425] <br>(4<sup>a</sup> revisione dell’AI)
 
 ## a. Aumento degli assegni per grandi invalidi; trasferimento dei sussidi di assistenza per minorenni e dei contributi alle spese per le cure a domicilio nell’assegno per grandi invalidi
 
@@ -1468,7 +1472,7 @@ Le nuove disposizioni sono applicabili anche alle indennità giornaliere per i p
 
 <sup>2</sup> Se l’avente diritto a una rendita non ha diritto a una prestazione complementare annua nel corso del mese precedente l’entrata in vigore della presente modifica di legge, la mezza rendita dell’assicurazione per l’invalidità continua ad essere versata fino a quando le seguenti condizioni sono adempiute:
 
-- a. il domicilio e la dimora abituale (art. 13 LPGA[^424]) si trovano in Svizzera. Questa condizione deve essere adempiuta anche dai familiari per i quali è pretesa una prestazione;
+- a. il domicilio e la dimora abituale (art. 13 LPGA[^426]) si trovano in Svizzera. Questa condizione deve essere adempiuta anche dai familiari per i quali è pretesa una prestazione;
 - b. il grado di invalidità è pari almeno al 40 per cento, ma inferiore al 50 per cento;
 - c. la condizione economica necessaria per determinare il caso di rigore secondo il diritto anteriore è adempiuta;
 - d. il quarto di rendita e la prestazione complementare annua assommano a un importo inferiore alla mezza rendita.
@@ -1477,13 +1481,13 @@ Le nuove disposizioni sono applicabili anche alle indennità giornaliere per i p
 
 <sup>4</sup> La cassa di compensazione del Cantone di domicilio dell’avente diritto a una rendita è competente per l’esame del caso di rigore e il versamento delle rendite secondo i capoversi 2 e 3. Il Consiglio federale disciplina gli altri dettagli della procedura.
 
-## e. ...[^425]
+## e. ...[^427]
 
 ## f. Garanzia dei diritti acquisiti riguardo alle rendite intere correnti
 
 Le rendite intere correnti versate per un grado d’invalidità del 66<sup>2</sup>/<sub>3</sub> per cento almeno continuano ad essere assegnate anche dopo l’entrata in vigore della 4<sup>a</sup> revisione dell’AI a tutti i beneficiari che in quel momento hanno già compiuto 50 anni. Tutte le altre rendite intere per un grado di invalidità inferiore al 70 per cento devono essere rivedute entro un anno dall’entrata in vigore della 4<sup>a</sup> revisione dell’AI.
 
-# Disposizioni finali della modifica del 16 dicembre 2005 <br>(misure per la semplificazione della procedura)[^426]
+# Disposizioni finali della modifica del 16 dicembre 2005 <br>(misure per la semplificazione della procedura)[^428]
 
 Il diritto previgente si applica:
 
@@ -1491,15 +1495,15 @@ Il diritto previgente si applica:
 - b. alle opposizioni pendenti presso l’Ufficio AI al momento dell’entrata in vigore della modifica del 16 dicembre 2005;
 - c. ai ricorsi pendenti presso il tribunale cantonale o federale delle assicurazioni o la Commissione federale di ricorso in materia di AVS e AI al momento dell’entrata in vigore della modifica del 16 dicembre 2005.
 
-# Disposizione transitoria della modifica del 6 ottobre 2006<br>(5<sup>a</sup> revisione dell’AI)[^427]
+# Disposizione transitoria della modifica del 6 ottobre 2006<br>(5<sup>a</sup> revisione dell’AI)[^429]
 
 *Garanzia dei diritti acquisiti per le indennità giornaliere versate per i provvedimenti d’integrazione in corso*
 
 Le indennità giornaliere versate secondo il diritto anteriore per i provvedimenti d’integrazione accordati secondo il diritto anteriore continueranno a essere versate sino alla conclusione di tali provvedimenti. Se altri provvedimenti d’integrazione sono accordati immediatamente dopo la conclusione dei provvedimenti d’integrazione accordati secondo il diritto anteriore, le indennità giornaliere versate secondo il diritto anteriore continueranno a essere versate sino alla conclusione di questi provvedimenti supplementari.
 
-# Disposizione transitoria relativa alla modifica del 6 ottobre 2006[^428]
+# Disposizione transitoria relativa alla modifica del 6 ottobre 2006[^430]
 
-<sup>1</sup> Se, prima che siano trascorsi 25 anni dall’ultimo pagamento di contributi secondo il previgente articolo 73, le costruzioni sono distolte dallo scopo cui erano destinate o sono trasferite a un soggetto giuridico che non è di utilità pubblica i contributi devono essere restituiti al Fondo di compensazione secondo l’articolo 107 LAVS[^429] a favore del conto dell’assicurazione invalidità.
+<sup>1</sup> Se, prima che siano trascorsi 25 anni dall’ultimo pagamento di contributi secondo il previgente articolo 73, le costruzioni sono distolte dallo scopo cui erano destinate o sono trasferite a un soggetto giuridico che non è di utilità pubblica i contributi devono essere restituiti al Fondo di compensazione secondo l’articolo 107 LAVS[^431] a favore del conto dell’assicurazione invalidità.
 
 <sup>2</sup> L’importo da rimborsare è diminuito del quattro per cento per ogni anno di utilizzazione conforme alla destinazione prevista.
 
@@ -1508,15 +1512,15 @@ Le indennità giornaliere versate secondo il diritto anteriore per i provvedimen
 <sup>4</sup> I pagamenti che, dopo l’entrata in vigore della nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni (NPC), devono essere effettuati posticipatamente in virtù del diritto anteriore a carico del conto separato di cui all’articolo 79 capoverso 2 sono finanziati durante il primo anno a contare dall’entrata in vigore della presente legge come segue:
 
 - a. dalla Confederazione con un contributo a fondo perso di 981 milioni di franchi sul conto separato;
-- b. dai Cantoni con un contributo complessivo a fondo perso di 490 milioni di franchi sul conto separato.[^430]
+- b. dai Cantoni con un contributo complessivo a fondo perso di 490 milioni di franchi sul conto separato.[^432]
 
-<sup>5</sup> Le prestazioni finanziate secondo il capoverso 4 lettera a sono escluse dal contributo della Confederazione di cui all’articolo 78 capoverso 1. Nell’allegato gli importi complessivi di cui al capoverso 4 lettera b sono suddivisi per singolo Cantone.[^431]
+<sup>5</sup> Le prestazioni finanziate secondo il capoverso 4 lettera a sono escluse dal contributo della Confederazione di cui all’articolo 78 capoverso 1. Nell’allegato gli importi complessivi di cui al capoverso 4 lettera b sono suddivisi per singolo Cantone.[^433]
 
-# Disposizioni finali della modifica del 18 marzo 2011<br>(6<sup>a</sup> revisione AI, primo pacchetto di misure)[^432]
+# Disposizioni finali della modifica del 18 marzo 2011<br>(6<sup>a</sup> revisione AI, primo pacchetto di misure)[^434]
 
 ## a. Riesame delle rendite assegnate sulla base di una sindrome senza patogenesi o eziologia chiare e senza causa organica comprovata
 
-<sup>1</sup> Le rendite assegnate sulla base di una sindrome senza patogenesi o eziologia chiare e senza causa organica comprovata sono riesaminate entro tre anni dall’entrata in vigore della presente modifica. Se le condizioni di cui all’articolo 7 LPGA[^433] non sono soddisfatte, la rendita è ridotta o soppressa, anche qualora le condizioni di cui all’articolo 17 capoverso 1 LPGA non siano adempiute.
+<sup>1</sup> Le rendite assegnate sulla base di una sindrome senza patogenesi o eziologia chiare e senza causa organica comprovata sono riesaminate entro tre anni dall’entrata in vigore della presente modifica. Se le condizioni di cui all’articolo 7 LPGA[^435] non sono soddisfatte, la rendita è ridotta o soppressa, anche qualora le condizioni di cui all’articolo 17 capoverso 1 LPGA non siano adempiute.
 
 <sup>2</sup> L’assicurato la cui rendita è ridotta o soppressa ha diritto ai provvedimenti di reintegrazione di cui all’articolo 8*a*. Questo diritto non comporta il diritto alla prestazione transitoria secondo l’articolo 32 capoverso 1 lettera c.
 
@@ -1524,11 +1528,11 @@ Le indennità giornaliere versate secondo il diritto anteriore per i provvedimen
 
 <sup>4</sup> Il capoverso 1 non si applica a coloro che al momento dell’entrata in vigore della presente modifica hanno compiuto 55 anni o che al momento in cui è avviata la procedura di riesame percepiscono una rendita dell’assicurazione per l’invalidità da oltre 15 anni.
 
-<sup>5</sup> Le modifiche di diritti alla rendita AI secondo i capoversi 1‒4 non comportano un adeguamento del diritto alla rendita secondo la LAINF[^434] (rendita complementare), né conferiscono altri diritti di compensazione agli assicurati.
+<sup>5</sup> Le modifiche di diritti alla rendita AI secondo i capoversi 1‒4 non comportano un adeguamento del diritto alla rendita secondo la LAINF[^436] (rendita complementare), né conferiscono altri diritti di compensazione agli assicurati.
 
 ## b. Partecipanti al progetto pilota «Budget di assistenza»
 
-<sup>1</sup> Gli assicurati che nel mese precedente all’entrata in vigore della presente modifica avevano diritto alle prestazioni previste dall’ordinanza del 10 giugno 2005[^435] concernente il progetto pilota «Budget di assistenza» e che adempiono le condizioni di cui all’articolo 42<sup>quater</sup> hanno diritto al contributo per l’assistenza senza doverne fare richiesta.
+<sup>1</sup> Gli assicurati che nel mese precedente all’entrata in vigore della presente modifica avevano diritto alle prestazioni previste dall’ordinanza del 10 giugno 2005[^437] concernente il progetto pilota «Budget di assistenza» e che adempiono le condizioni di cui all’articolo 42<sup>quater</sup> hanno diritto al contributo per l’assistenza senza doverne fare richiesta.
 
 <sup>2</sup> Tali assicurati ricevono le prestazioni di cui all’ordinanza anzidetta sino al momento in cui l’ufficio AI determina l’entità del diritto al contributo per l’assistenza conformemente all’articolo 42<sup>sexies</sup>, ma al massimo durante 12 mesi a contare dall’entrata in vigore della presente modifica.
 
@@ -1538,7 +1542,7 @@ Allegato
 
 Prestazioni 2005 secondo il calcolo definitivo dei contributi dei Cantoni all’AI per il 2005 in milioni di franchi
 
-Capacità finanziaria secondo l’ordinanza del 9 novembre 2005[^436] che stabilisce la capacità finanziaria dei Cantoni per gli anni 2006 e 2007
+Capacità finanziaria secondo l’ordinanza del 9 novembre 2005[^438] che stabilisce la capacità finanziaria dei Cantoni per gli anni 2006 e 2007
 
 |  | Calcolo della chiave di ripartizione | Prestazioni<br>dei Cantoni <br>(in franchi) |  |  |  |  |
 |---|---|---|---|---|---|---|
@@ -1839,172 +1843,174 @@ Capacità finanziaria secondo l’ordinanza del 9 novembre 2005[^436] che stabil
 [^265]: Nuovo testo giusta il n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
 [^266]: Nuovo testo giusta il n. I della LF del 22 mar. 1991 (3a revisione dell’AI), in vigore dal 1° gen. 1992 (RU 1991 2377; FF 1988 II 1149).
 [^267]: Nuovo testo giusta il n. I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
-[^268]: Nuovo testo giusta il n. I della LF del 22 mar. 1991 (3a revisione dell’AI), in vigore dal 1° gen. 1992 (RU 1991 2377; FF 1988 II 1149).
-[^269]: RS 830.1
-[^270]: Introdotto dall’all. n. 8 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
-[^271]: Nuovo testo giusta il n. I della LF del 22 mar. 1991 (3a revisione dell’AI), in vigore dal 1° gen. 1992 (RU 1991 2377; FF 1988 II 1149).
-[^272]: Nuovo testo giusta il n. I della LF del 22 mar. 1991 (3a revisione dell’AI), in vigore dal 1° gen. 1992 (RU 1991 2377; FF 1988 II 1149).
-[^273]: Nuovo testo giusta il n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
-[^274]: Introdotta dal n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
-[^275]: Nuovo testo giusta il n. I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
-[^276]: Introdotto dal n. I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129 548; FF 2005 3989).
-[^277]: Introdotto dal n. I della LF del 16 dic. 2005, in vigore dal 1° lug. 2006 (RU 2006 2003; FF 2005 2751).
-[^278]: Nuovo testo giusta l’all. n. 2 della LF del 21 giu. 2019, in vigore dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
-[^279]: RS 830.1
-[^280]: Introdotto dall’all. n. 2 della LF del 21 giu. 2019, in vigore dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
-[^281]: Nuovo testo giusta l’all. n. 8 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
-[^282]: RS 830.1
-[^283]: Nuovo testo giusta il n. I della LF del 22 mar. 1991 (3a revisione dell’AI), in vigore dal 1° gen. 1992 (RU 1991 2377; FF 1988 II 1149).
-[^284]: Nuovo testo giusta il n. I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
-[^285]: Nuovo testo giusta il n. I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+[^268]: Introdotto dall’all. n. 2 della LF del 19 giu. 2020, in vigore dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
+[^269]: Introdotto dall’all. n. 2 della LF del 19 giu. 2020, in vigore dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
+[^270]: Nuovo testo giusta il n. I della LF del 22 mar. 1991 (3a revisione dell’AI), in vigore dal 1° gen. 1992 (RU 1991 2377; FF 1988 II 1149).
+[^271]: RS 830.1
+[^272]: Introdotto dall’all. n. 8 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
+[^273]: Nuovo testo giusta il n. I della LF del 22 mar. 1991 (3a revisione dell’AI), in vigore dal 1° gen. 1992 (RU 1991 2377; FF 1988 II 1149).
+[^274]: Nuovo testo giusta il n. I della LF del 22 mar. 1991 (3a revisione dell’AI), in vigore dal 1° gen. 1992 (RU 1991 2377; FF 1988 II 1149).
+[^275]: Nuovo testo giusta il n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
+[^276]: Introdotta dal n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
+[^277]: Nuovo testo giusta il n. I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+[^278]: Introdotto dal n. I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129 548; FF 2005 3989).
+[^279]: Introdotto dal n. I della LF del 16 dic. 2005, in vigore dal 1° lug. 2006 (RU 2006 2003; FF 2005 2751).
+[^280]: Nuovo testo giusta l’all. n. 2 della LF del 21 giu. 2019, in vigore dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
+[^281]: RS 830.1
+[^282]: Introdotto dall’all. n. 2 della LF del 21 giu. 2019, in vigore dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
+[^283]: Nuovo testo giusta l’all. n. 8 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
+[^284]: RS 830.1
+[^285]: Nuovo testo giusta il n. I della LF del 22 mar. 1991 (3a revisione dell’AI), in vigore dal 1° gen. 1992 (RU 1991 2377; FF 1988 II 1149).
 [^286]: Nuovo testo giusta il n. I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
-[^287]: RS 830.1
-[^288]: Introdotto dal n. I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
-[^289]: Introdotto dal n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI) (RU 2003 3837; FF 2001 2851). Nuovo testo giusta l’all. n. 4 della LF del 16 dic. 2016 (Integrazione), in vigore dal 1° gen. 2019 (RU 2017 6521, 2018 3171; FF 2013 2045, 2016 2471).
+[^287]: Nuovo testo giusta il n. I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+[^288]: Nuovo testo giusta il n. I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+[^289]: RS 830.1
 [^290]: Introdotto dal n. I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
-[^291]: Introdotto dal n. I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
-[^292]: Introdotto dall’all. n. 4 della LF del 16 dic. 2016 (Integrazione), in vigore dal 1° gen. 2019 (RU 2017 6521, 2018 3171; FF 2013 2045, 2016 2471).
-[^293]: Introdotto dall’all. n. 8 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
-[^294]: RS 830.1
-[^295]: Introdotto dal n. I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
-[^296]: RS 831.10
-[^297]: Precedeva l’art. 55. Nuovo testo giusta il n. I della LF del 22 mar. 1991 (3a revisione dell’AI), in vigore dal 1° gen. 1992 (RU 1991 2377; FF 1988 II 1149).
-[^298]: Nuovo testo giusta il n. I della LF del 22 mar. 1991 (3a revisione dell’AI), in vigore dal 1° gen. 1992 (RU 1991 2377; FF 1988 II 1149).
-[^299]: Nuovo testo giusta il n. I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
-[^300]: Nuovo testo giusta il n. I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
-[^301]: RS 831.10
-[^302]: RS 830.1
-[^303]: Introdotto dall’all. n. 8 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
-[^304]: Nuovo testo giusta il n. I della LF del 22 mar. 1991 (3a revisione dell’AI), in vigore dal 1° gen. 1992 (RU 1991 2377; FF 1988 II 1149).
-[^305]: Tit. abrogato dal n. I della LF del 22 mar. 1991 (3a revisione dell’AI), con effetto dal 1° gen. 1992 (RU 1991 2377; FF 1988 II 1149).
-[^306]: Abrogati dal n. I della LF del 22 mar. 1991 (3a revisione dell’AI), con effetto dal 1° gen. 1992 (RU 1991 2377; FF 1988 II 1149).
-[^307]: Originaria lett. D.
-[^308]: Nuovo testo giusta il n. I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
-[^309]: RS 831.10
-[^310]: Introdotto dal n. I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
-[^311]: Nuovo testo giusta il n. I della LF del 9 ott. 1986, in vigore dal 1° gen. 1988 (RU 1987 447; FF 1985 I 17).
-[^312]: RS 831.10
-[^313]: Originaria lett. E. Nuovo testo giusta il n. I della LF del 22 mar. 1991 (3a revisione dell’AI), in vigore dal 1° gen. 1992 (RU 1991 2377; FF 1988 II 1149).
-[^314]: Nuovo testo giusta il n. I dell’O dell’AF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3453; FF 2002 715).
-[^315]: RS 831.10
-[^316]: Nuovo testo giusta l’all. n. 2 della LF del 21 giu. 2019, in vigore dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
-[^317]: RS 830.1
-[^318]: Introdotto dal n. I della LF del 23 giu. 2000 (RU 2000 2685; FF 2000 205). Nuovo testo giusta il n. I dell’O dell’AF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3453; FF 2002 715).
+[^291]: Introdotto dal n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI) (RU 2003 3837; FF 2001 2851). Nuovo testo giusta l’all. n. 4 della LF del 16 dic. 2016 (Integrazione), in vigore dal 1° gen. 2019 (RU 2017 6521, 2018 3171; FF 2013 2045, 2016 2471).
+[^292]: Introdotto dal n. I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+[^293]: Introdotto dal n. I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+[^294]: Introdotto dall’all. n. 4 della LF del 16 dic. 2016 (Integrazione), in vigore dal 1° gen. 2019 (RU 2017 6521, 2018 3171; FF 2013 2045, 2016 2471).
+[^295]: Introdotto dall’all. n. 8 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
+[^296]: RS 830.1
+[^297]: Introdotto dal n. I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+[^298]: RS 831.10
+[^299]: Precedeva l’art. 55. Nuovo testo giusta il n. I della LF del 22 mar. 1991 (3a revisione dell’AI), in vigore dal 1° gen. 1992 (RU 1991 2377; FF 1988 II 1149).
+[^300]: Nuovo testo giusta il n. I della LF del 22 mar. 1991 (3a revisione dell’AI), in vigore dal 1° gen. 1992 (RU 1991 2377; FF 1988 II 1149).
+[^301]: Nuovo testo giusta il n. I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+[^302]: Nuovo testo giusta il n. I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+[^303]: RS 831.10
+[^304]: RS 830.1
+[^305]: Introdotto dall’all. n. 8 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
+[^306]: Nuovo testo giusta il n. I della LF del 22 mar. 1991 (3a revisione dell’AI), in vigore dal 1° gen. 1992 (RU 1991 2377; FF 1988 II 1149).
+[^307]: Tit. abrogato dal n. I della LF del 22 mar. 1991 (3a revisione dell’AI), con effetto dal 1° gen. 1992 (RU 1991 2377; FF 1988 II 1149).
+[^308]: Abrogati dal n. I della LF del 22 mar. 1991 (3a revisione dell’AI), con effetto dal 1° gen. 1992 (RU 1991 2377; FF 1988 II 1149).
+[^309]: Originaria lett. D.
+[^310]: Nuovo testo giusta il n. I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+[^311]: RS 831.10
+[^312]: Introdotto dal n. I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+[^313]: Nuovo testo giusta il n. I della LF del 9 ott. 1986, in vigore dal 1° gen. 1988 (RU 1987 447; FF 1985 I 17).
+[^314]: RS 831.10
+[^315]: Originaria lett. E. Nuovo testo giusta il n. I della LF del 22 mar. 1991 (3a revisione dell’AI), in vigore dal 1° gen. 1992 (RU 1991 2377; FF 1988 II 1149).
+[^316]: Nuovo testo giusta il n. I dell’O dell’AF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3453; FF 2002 715).
+[^317]: RS 831.10
+[^318]: Nuovo testo giusta l’all. n. 2 della LF del 21 giu. 2019, in vigore dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
 [^319]: RS 830.1
-[^320]: RS 661
-[^321]: Introdotta dall’all. n. 9 della LF del 23 dic. 2011 (RU 2012 3745; FF 2007 4613, 2010 6923). Nuovo testo giusta l’all. n. II 15 della LF del 25 set. 2015 sulle attività informative, in vigore dal 1° set. 2017 (RU 2017 4095; FF 2014 1885).
-[^322]: RS 121
-[^323]: Introdotta dall’all. n. 2 della LF del 21 giu. 2019, in vigore dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
-[^324]: RS 831.10
-[^325]: RS 831.10
-[^326]: Introdotto dal n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 2685; FF 2000 205).
+[^320]: Introdotto dal n. I della LF del 23 giu. 2000 (RU 2000 2685; FF 2000 205). Nuovo testo giusta il n. I dell’O dell’AF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3453; FF 2002 715).
+[^321]: RS 830.1
+[^322]: RS 661
+[^323]: Introdotta dall’all. n. 9 della LF del 23 dic. 2011 (RU 2012 3745; FF 2007 4613, 2010 6923). Nuovo testo giusta l’all. n. II 15 della LF del 25 set. 2015 sulle attività informative, in vigore dal 1° set. 2017 (RU 2017 4095; FF 2014 1885).
+[^324]: RS 121
+[^325]: Introdotta dall’all. n. 2 della LF del 21 giu. 2019, in vigore dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
+[^326]: RS 831.10
 [^327]: RS 831.10
-[^328]: Introdotto dall’all. n. 2 della LF del 21 giu. 2019, in vigore dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
-[^329]: Introdotto dall’all. n. 2 della LF del 21 giu. 2019, in vigore dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
-[^330]: Introdotto dal n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659, 2012 3129; FF 2010 1603).
-[^331]: RS 741.01
-[^332]: RS 747.201
-[^333]: Nuovo testo giusta il n. II 2 della LF del 17 mar. 2017, in vigore dal 1° gen. 2020 (RU 2019 1749; FF 2016 5811).
-[^334]: Nuovo testo giusta il n. I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
-[^335]: Nuovo testo giusta il n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI), in vigore dal 1° gen. 2004 (RU 2003 3837; FF 2001 2851).
-[^336]: Introdotto dal n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI) (RU 2003 3837; FF 2001 2851). Nuovo testo giusta il n. I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
-[^337]: RS 961.01
-[^338]: RS 831.42
-[^339]: Introdotta dall’all. n. 4 della LF del 16 dic. 2016 (Integrazione), in vigore dal 1° gen. 2019 (RU 2017 6521, 2018 3171; FF 2013 2045, 2016 2471).
-[^340]: RS 830.1
-[^341]: RS 831.10
-[^342]: Introdotto dal n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI), in vigore dal 1° gen. 2004 (RU 2003 3837; FF 2001 2851).
-[^343]: Introdotto dal n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI) (RU 2003 3837; FF 2001 2851). Nuovo testo giusta il n. I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° lug. 2007 (RU 2007 5129; FF 2005 3989).
-[^344]: Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl – RS 171.10).
-[^345]: Introdotto dal n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
-[^346]: RS 220
-[^347]: Nuovo testo giusta l’all. n. 8 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
-[^348]: RS 830.1
-[^349]: Nuovo testo giusta il n. IV 2 della LF del 16 dic. 2005, in vigore dal 1° gen. 2007 (RU 2006 2003; FF 2005 2751).
-[^350]: Nuovo testo giusta il n. I della LF del 16 dic. 2005, in vigore dal 1° lug. 2006 (RU 2006 2003; FF 2005 2751).
-[^351]: Nuovo testo giusta l’all. n. 2 della LF del 21 giu. 2019, in vigore dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
-[^352]: Introdotto dal n. I della LF del 16 dic. 2005, in vigore dal 1° lug. 2006 (RU 2006 2003; FF 2005 2751).
-[^353]: RS 831.10
-[^354]: Nuovo testo giusta il n. IV 2 della LF del 16 dic. 2005, in vigore dal 1° gen. 2007 (RU 2006 2003; FF 2005 2751).
-[^355]: RS 173.110
-[^356]: Introdotto dal n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI) (RU 2003 3837; FF 2001 2851). Nuovo testo giusta il n. II 40 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, in vigore dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-[^357]: RS 831.10
-[^358]: Abrogato dal n. I della LF del 22 mar. 1991 (3a revisione dell’AI), con effetto dal 1° gen. 1992 (RU 1991 2377; FF 1988 II 1149).
-[^359]: Abrogato dal n. I della LF del 9 ott. 1986, con effetto dal 1° gen. 1988 (RU 1987 447; FF 1985 I 17).
-[^360]: Abrogato dal n. II 25 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
-[^361]: Nuovo testo giusta il n. II 25 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
-[^362]: Nuovo testo giusta il n. II 25 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
-[^363]: Abrogata dal n. II 25 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
-[^364]: Introdotto dal n. I della LF del 9 ott. 1986, in vigore dal 1° lug. 1987 (RU 1987 447; FF 1985 I 17). Vedi anche il cpv. 2 delle disp. fin. mod. 21 gen. 1987 OAI (RS 831.201).
-[^365]: Nuovo testo giusta il n. II 25 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
-[^366]: Nuovo testo giusta il n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI), in vigore dal 1° gen. 2004 (RU 2003 3837; FF 2001 2851).
+[^328]: Introdotto dal n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 2685; FF 2000 205).
+[^329]: RS 831.10
+[^330]: Introdotto dall’all. n. 2 della LF del 21 giu. 2019, in vigore dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
+[^331]: Introdotto dall’all. n. 2 della LF del 21 giu. 2019, in vigore dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
+[^332]: Introdotto dal n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659, 2012 3129; FF 2010 1603).
+[^333]: RS 741.01
+[^334]: RS 747.201
+[^335]: Nuovo testo giusta il n. II 2 della LF del 17 mar. 2017, in vigore dal 1° gen. 2020 (RU 2019 1749; FF 2016 5811).
+[^336]: Nuovo testo giusta il n. I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+[^337]: Nuovo testo giusta il n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI), in vigore dal 1° gen. 2004 (RU 2003 3837; FF 2001 2851).
+[^338]: Introdotto dal n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI) (RU 2003 3837; FF 2001 2851). Nuovo testo giusta il n. I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+[^339]: RS 961.01
+[^340]: RS 831.42
+[^341]: Introdotta dall’all. n. 4 della LF del 16 dic. 2016 (Integrazione), in vigore dal 1° gen. 2019 (RU 2017 6521, 2018 3171; FF 2013 2045, 2016 2471).
+[^342]: RS 830.1
+[^343]: RS 831.10
+[^344]: Introdotto dal n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI), in vigore dal 1° gen. 2004 (RU 2003 3837; FF 2001 2851).
+[^345]: Introdotto dal n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI) (RU 2003 3837; FF 2001 2851). Nuovo testo giusta il n. I della LF del 6 ott. 2006 (¶5a revisione dell’AI), in vigore dal 1° lug. 2007 (RU 2007 5129; FF 2005 3989).
+[^346]: Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl – RS 171.10).
+[^347]: Introdotto dal n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
+[^348]: RS 220
+[^349]: Nuovo testo giusta l’all. n. 8 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
+[^350]: RS 830.1
+[^351]: Nuovo testo giusta il n. IV 2 della LF del 16 dic. 2005, in vigore dal 1° gen. 2007 (RU 2006 2003; FF 2005 2751).
+[^352]: Nuovo testo giusta il n. I della LF del 16 dic. 2005, in vigore dal 1° lug. 2006 (RU 2006 2003; FF 2005 2751).
+[^353]: Nuovo testo giusta l’all. n. 2 della LF del 21 giu. 2019, in vigore dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
+[^354]: Introdotto dal n. I della LF del 16 dic. 2005, in vigore dal 1° lug. 2006 (RU 2006 2003; FF 2005 2751).
+[^355]: RS 831.10
+[^356]: Nuovo testo giusta il n. IV 2 della LF del 16 dic. 2005, in vigore dal 1° gen. 2007 (RU 2006 2003; FF 2005 2751).
+[^357]: RS 173.110
+[^358]: Introdotto dal n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI) (RU 2003 3837; FF 2001 2851). Nuovo testo giusta il n. II 40 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, in vigore dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[^359]: RS 831.10
+[^360]: Abrogato dal n. I della LF del 22 mar. 1991 (3a revisione dell’AI), con effetto dal 1° gen. 1992 (RU 1991 2377; FF 1988 II 1149).
+[^361]: Abrogato dal n. I della LF del 9 ott. 1986, con effetto dal 1° gen. 1988 (RU 1987 447; FF 1985 I 17).
+[^362]: Abrogato dal n. II 25 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+[^363]: Nuovo testo giusta il n. II 25 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+[^364]: Nuovo testo giusta il n. II 25 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+[^365]: Abrogata dal n. II 25 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+[^366]: Introdotto dal n. I della LF del 9 ott. 1986, in vigore dal 1° lug. 1987 (RU 1987 447; FF 1985 I 17). Vedi anche il cpv. 2 delle disp. fin. mod. 21 gen. 1987 OAI (RS 831.201).
 [^367]: Nuovo testo giusta il n. II 25 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
-[^368]: Introdotto dall’all. n. 8 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896). Abrogato dall’all. n. 108 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-[^369]: Abrogato dall’all. n. 1 della LF del 23 giu. 2000, con effetto dal 1° gen. 2001 (RU 2000 2677; FF 1999 4303).
-[^370]: Introdotto dall’all. n. 1 della LF del 13 giu. 2008 sul risanamento dell’assicurazione invalidità, in vigore dal 1° gen. 2011 (RU 2010 3835; FF 2005 3989).
-[^371]: Nuovo testo giusta dall’all. n. 1 della LF del 13 giu. 2008 sul risanamento dell’assicurazione invalidità, in vigore dal 1° gen. 2011 (RU 2010 3835; FF 2005 3989).
-[^372]: Nuovo testo giusta il n. II 25 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
-[^373]: Introdotta dal n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI), in vigore dal 1° gen. 2004 (RU 2003 3837; FF 2001 2851).
-[^374]: Introdotta dal n. II 1 della LF del 24 giu. 1977 (9a revisione dell’AVS) (RU 1978 391; FF 1976 III 1). Nuovo testo giusta l’all. n. II 15 della LF del 16 giu. 2017 sui fondi di compensazione, in vigore dal 1° gen. 2019 (RU 2017 7563; FF 2016 255).
-[^375]: Introdotta dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1986 (RU 1985 2002; FF 1981 III 677).
-[^376]: Nuovo testo giusta il n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
-[^377]: Nuovo testo giusta il n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2014 (RU 2011 5659; FF 2010 1603). Il cpv. 4 è entrato in vigore il 1° gen. 2012.
-[^378]: Nuovo testo giusta il n. I 12 della LF del 17 mar. 2017 sul programma di stabilizzazione 2017–2019, in vigore dal 1° gen. 2018 (RU 2017 5205; FF 2016 4135).
-[^379]: RS 831.10
-[^380]: Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1986 (RU 1985 2002; FF 1981 III 677). Abrogato dal n. II 25 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
-[^381]: Introdotto dall’all. n. 1 della LF del 13 giu. 2008 sul risanamento dell’assicurazione invalidità, in vigore dal 1° gen. 2011 (RU 2010 3835; FF 2005 3989).
-[^382]: Nuovo testo giusta l’all. n. II 5della LF del 16 giu. 2017 sui fondi di compensazione, in vigore dal 1° gen. 2019 (RU 2017 7563; FF 2016 255).
-[^383]: RS 830.1
-[^384]: Introdotto dall’all. n. 1 della LF del 13 giu. 2008 sul risanamento dell’assicurazione invalidità (RU 2010 3835; FF 2005 3989). Nuovo testo giusta l’all. n. II 5 della LF del 16 giu. 2017 sui fondi di compensazione, in vigore dal 1° gen. 2019 (RU 2017 7563; FF 2016 255).
-[^385]: RS 830.2
-[^386]: Introdotto dall’all. n. 1 della LF del 13 giu. 2008 sul risanamento dell’assicurazione invalidità, in vigore dal 1° gen. 2011 (RU 2010 3835; FF 2005 3989).
-[^387]: Nuovo testo giusta il n. I della LF del 9 ott. 1986, in vigore dal 1° gen. 1988 (RU 1987 447; FF 1985 I 17).
-[^388]: Abrogata dall’all. n. 1 della LF del 13 giu. 2008 sul risanamento dell’assicurazione invalidità, con effetto dal 1° gen. 2011 (RU 2010 3835; FF 2005 3989).
-[^389]: RS 831.10
-[^390]: Introdotta dal n. I 5 della LF dell’8 ott. 1999 concernente l’Acc. tra la Confederazione Svizzera da una parte e la CE ed i suoi Stati membri dall’altra, sulla libera circolazione delle persone, in vigore dal 1° giu. 2002 (RU 2002 701; FF 1999 5092).
-[^391]: Nuovo testo giusta l’all. n. 2 del DF del 17 giu. 2016 (estensione alla Croazia dell’Accordo sulla libera circolazione delle persone), in vigore dal 1° gen. 2017 (RU 2016 5233; FF 2016 1899).
-[^392]: RS 0.142.112.681
-[^393]: Regolamento (CE) n. 883/2004 del Parlamento europeo e del Consiglio, del 29 aprile 2004, relativo al coordinamento dei sistemi di sicurezza sociale (RS 0.831.109.268.1).
-[^394]: Regolamento (CE) n. 987/2009 del Parlamento europeo e del Consiglio, del 16 settembre 2009, che stabilisce le modalità di applicazione del regolamento (CE) n. 883/2004 relativo al coordinamento dei sistemi di sicurezza sociale (RS 0.831.109.268.11).
-[^395]: Regolamento (CEE) n. 1408/71 del Consiglio, del 14 giugno 1971, relativo all’applicazione dei regimi di sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si spostano all’interno della Comunità; nella versione in vigore dell’Accordo sulla libera circolazione delle persone (RU 2004 121, 2008 4219 4273, 2009 4831) e della Convenzione AELS riveduta.
-[^396]: Regolamento (CEE) n. 574/72 del Consiglio, del 21 marzo 1972, che stabilisce le modalità di applicazione del regolamento (CEE) n. 1408/71 relativo all’applicazione dei regimi di sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si spostano all’interno della Comunità; nella versione in vigore dell’Accordo sulla libera circolazione delle persone (RU 2005 3909, 2008 4273, 2009 621 4845) e della Convenzione AELS riveduta.
-[^397]: RS 0.632.31
-[^398]: Originaria parte quarta.
-[^399]: Abrogato dall’all. n. 8 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, con effetto dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
-[^400]: Abrogato dal n. II 40 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-[^401]: Abrogato dall’all. n. 14 della LF del 16 dic. 1994, con effetto dal 1° gen. 1997 (RU 1995 1227; FF 1991 III 1).
-[^402]: Abrogato dal n. I della LF del 9 ott. 1986, con effetto dal 1° gen. 1988 (RU 1987 447; FF 1985 I 17).
-[^403]: Abrogato dal n. II 410 della LF del 15 dic. 1989 concernente l’approvazione di atti legislativi dei Cantoni da parte della Confederazione, con effetto dal 1° feb. 1991 (RU 1991 362; FF 1988 II 1149).
-[^404]: Abrogati dal n. I della LF del 9 ott. 1986, con effetto dal 1° gen. 1988 (RU 1987 447; FF 1985 I 17).
-[^405]: Per. introdotto dal n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI), in vigore dal 1° gen. 2004 (RU 2003 3837; FF 2001 2851).
-[^406]: DCF del 28 set. 1959
-[^407]: RU 1978 391 III 2; FF 1976 III 1
-[^408]: Abrogata dal n. II 40 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-[^409]: Abrogata dal n. II 40 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-[^410]: RS 830.1
-[^411]: Nuovo testo giusta l’all. n. 8 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
-[^412]: Abrogata dal n. II 40 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-[^413]: RU 1987 447 III; FF 1985 I 17
-[^414]: Abrogato dal n. II 40 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-[^415]: RU 1991 2377 III; FF 1988 II 1149
-[^416]: RU 1996 II 1 2466; FF 1990 II 1
-[^417]: RS 831.10
-[^418]: RU 2000 2677 all. n.1; FF 1999 4303
-[^419]: In vigore dal 1° apr. 2000.
-[^420]: In vigore dal 1° apr. 2000.
-[^421]: RU 2002 685; FF 2001 4435
-[^422]: RS 0.632.31
-[^423]: RU 2003 3837 n. II; FF 2001 2851
-[^424]: RS 830.1
-[^425]: Abrogata dal n. I della LF del 6 ott. 2006 (¶5a revisione dell’AI), con effetto dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
-[^426]: RU 2006 2003 n. II; FF 2005 2751
-[^427]: RU 2007 5129; FF 2005 3989
-[^428]: RU 2007 5779; FF 2005 5349
-[^429]: RS 831.10
-[^430]: Nuovo testo giusta il n. I 5 della LF del 22 giu. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5953; FF 2007 607).
-[^431]: Introdotto dal n. I 5 della LF del 22 giu. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5953; FF 2007 607).
-[^432]: RU 2011 5659; FF 2010 1603
-[^433]: RS 830.1
-[^434]: RS 832.20
-[^435]: [RU 2005 3529, 2008 129, 2009 3171]
-[^436]: RS 613.11
+[^368]: Nuovo testo giusta il n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI), in vigore dal 1° gen. 2004 (RU 2003 3837; FF 2001 2851).
+[^369]: Nuovo testo giusta il n. II 25 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+[^370]: Introdotto dall’all. n. 8 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896). Abrogato dall’all. n. 108 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+[^371]: Abrogato dall’all. n. 1 della LF del 23 giu. 2000, con effetto dal 1° gen. 2001 (RU 2000 2677; FF 1999 4303).
+[^372]: Introdotto dall’all. n. 1 della LF del 13 giu. 2008 sul risanamento dell’assicurazione invalidità, in vigore dal 1° gen. 2011 (RU 2010 3835; FF 2005 3989).
+[^373]: Nuovo testo giusta dall’all. n. 1 della LF del 13 giu. 2008 sul risanamento dell’assicurazione invalidità, in vigore dal 1° gen. 2011 (RU 2010 3835; FF 2005 3989).
+[^374]: Nuovo testo giusta il n. II 25 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+[^375]: Introdotta dal n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI), in vigore dal 1° gen. 2004 (RU 2003 3837; FF 2001 2851).
+[^376]: Introdotta dal n. II 1 della LF del 24 giu. 1977 (9a revisione dell’AVS) (RU 1978 391; FF 1976 III 1). Nuovo testo giusta l’all. n. II 15 della LF del 16 giu. 2017 sui fondi di compensazione, in vigore dal 1° gen. 2019 (RU 2017 7563; FF 2016 255).
+[^377]: Introdotta dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1986 (RU 1985 2002; FF 1981 III 677).
+[^378]: Nuovo testo giusta il n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
+[^379]: Nuovo testo giusta il n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2014 (RU 2011 5659; FF 2010 1603). Il cpv. 4 è entrato in vigore il 1° gen. 2012.
+[^380]: Nuovo testo giusta il n. I 12 della LF del 17 mar. 2017 sul programma di stabilizzazione 2017–2019, in vigore dal 1° gen. 2018 (RU 2017 5205; FF 2016 4135).
+[^381]: RS 831.10
+[^382]: Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1986 (RU 1985 2002; FF 1981 III 677). Abrogato dal n. II 25 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+[^383]: Introdotto dall’all. n. 1 della LF del 13 giu. 2008 sul risanamento dell’assicurazione invalidità, in vigore dal 1° gen. 2011 (RU 2010 3835; FF 2005 3989).
+[^384]: Nuovo testo giusta l’all. n. II 5della LF del 16 giu. 2017 sui fondi di compensazione, in vigore dal 1° gen. 2019 (RU 2017 7563; FF 2016 255).
+[^385]: RS 830.1
+[^386]: Introdotto dall’all. n. 1 della LF del 13 giu. 2008 sul risanamento dell’assicurazione invalidità (RU 2010 3835; FF 2005 3989). Nuovo testo giusta l’all. n. II 5 della LF del 16 giu. 2017 sui fondi di compensazione, in vigore dal 1° gen. 2019 (RU 2017 7563; FF 2016 255).
+[^387]: RS 830.2
+[^388]: Introdotto dall’all. n. 1 della LF del 13 giu. 2008 sul risanamento dell’assicurazione invalidità, in vigore dal 1° gen. 2011 (RU 2010 3835; FF 2005 3989).
+[^389]: Nuovo testo giusta il n. I della LF del 9 ott. 1986, in vigore dal 1° gen. 1988 (RU 1987 447; FF 1985 I 17).
+[^390]: Abrogata dall’all. n. 1 della LF del 13 giu. 2008 sul risanamento dell’assicurazione invalidità, con effetto dal 1° gen. 2011 (RU 2010 3835; FF 2005 3989).
+[^391]: RS 831.10
+[^392]: Introdotta dal n. I 5 della LF dell’8 ott. 1999 concernente l’Acc. tra la Confederazione Svizzera da una parte e la CE ed i suoi Stati membri dall’altra, sulla libera circolazione delle persone, in vigore dal 1° giu. 2002 (RU 2002 701; FF 1999 5092).
+[^393]: Nuovo testo giusta l’all. n. 2 del DF del 17 giu. 2016 (estensione alla Croazia dell’Accordo sulla libera circolazione delle persone), in vigore dal 1° gen. 2017 (RU 2016 5233; FF 2016 1899).
+[^394]: RS 0.142.112.681
+[^395]: Regolamento (CE) n. 883/2004 del Parlamento europeo e del Consiglio, del 29 aprile 2004, relativo al coordinamento dei sistemi di sicurezza sociale (RS 0.831.109.268.1).
+[^396]: Regolamento (CE) n. 987/2009 del Parlamento europeo e del Consiglio, del 16 settembre 2009, che stabilisce le modalità di applicazione del regolamento (CE) n. 883/2004 relativo al coordinamento dei sistemi di sicurezza sociale (RS 0.831.109.268.11).
+[^397]: Regolamento (CEE) n. 1408/71 del Consiglio, del 14 giugno 1971, relativo all’applicazione dei regimi di sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si spostano all’interno della Comunità; nella versione in vigore dell’Accordo sulla libera circolazione delle persone (RU 2004 121, 2008 4219 4273, 2009 4831) e della Convenzione AELS riveduta.
+[^398]: Regolamento (CEE) n. 574/72 del Consiglio, del 21 marzo 1972, che stabilisce le modalità di applicazione del regolamento (CEE) n. 1408/71 relativo all’applicazione dei regimi di sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si spostano all’interno della Comunità; nella versione in vigore dell’Accordo sulla libera circolazione delle persone (RU 2005 3909, 2008 4273, 2009 621 4845) e della Convenzione AELS riveduta.
+[^399]: RS 0.632.31
+[^400]: Originaria parte quarta.
+[^401]: Abrogato dall’all. n. 8 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, con effetto dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
+[^402]: Abrogato dal n. II 40 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[^403]: Abrogato dall’all. n. 14 della LF del 16 dic. 1994, con effetto dal 1° gen. 1997 (RU 1995 1227; FF 1991 III 1).
+[^404]: Abrogato dal n. I della LF del 9 ott. 1986, con effetto dal 1° gen. 1988 (RU 1987 447; FF 1985 I 17).
+[^405]: Abrogato dal n. II 410 della LF del 15 dic. 1989 concernente l’approvazione di atti legislativi dei Cantoni da parte della Confederazione, con effetto dal 1° feb. 1991 (RU 1991 362; FF 1988 II 1149).
+[^406]: Abrogati dal n. I della LF del 9 ott. 1986, con effetto dal 1° gen. 1988 (RU 1987 447; FF 1985 I 17).
+[^407]: Per. introdotto dal n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI), in vigore dal 1° gen. 2004 (RU 2003 3837; FF 2001 2851).
+[^408]: DCF del 28 set. 1959
+[^409]: RU 1978 391 III 2; FF 1976 III 1
+[^410]: Abrogata dal n. II 40 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[^411]: Abrogata dal n. II 40 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[^412]: RS 830.1
+[^413]: Nuovo testo giusta l’all. n. 8 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
+[^414]: Abrogata dal n. II 40 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[^415]: RU 1987 447 III; FF 1985 I 17
+[^416]: Abrogato dal n. II 40 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[^417]: RU 1991 2377 III; FF 1988 II 1149
+[^418]: RU 1996 II 1 2466; FF 1990 II 1
+[^419]: RS 831.10
+[^420]: RU 2000 2677 all. n.1; FF 1999 4303
+[^421]: In vigore dal 1° apr. 2000.
+[^422]: In vigore dal 1° apr. 2000.
+[^423]: RU 2002 685; FF 2001 4435
+[^424]: RS 0.632.31
+[^425]: RU 2003 3837 n. II; FF 2001 2851
+[^426]: RS 830.1
+[^427]: Abrogata dal n. I della LF del 6 ott. 2006 (¶5a revisione dell’AI), con effetto dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+[^428]: RU 2006 2003 n. II; FF 2005 2751
+[^429]: RU 2007 5129; FF 2005 3989
+[^430]: RU 2007 5779; FF 2005 5349
+[^431]: RS 831.10
+[^432]: Nuovo testo giusta il n. I 5 della LF del 22 giu. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5953; FF 2007 607).
+[^433]: Introdotto dal n. I 5 della LF del 22 giu. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5953; FF 2007 607).
+[^434]: RU 2011 5659; FF 2010 1603
+[^435]: RS 830.1
+[^436]: RS 832.20
+[^437]: [RU 2005 3529, 2008 129, 2009 3171]
+[^438]: RS 613.11
