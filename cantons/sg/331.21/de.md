@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "331.21"
 title: "Verordnung über die Pflegefinanzierung"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/199181/de"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/207642/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16956"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Verordnung
 über die Pflegefinanzierung
-vom 14. Dezember 2010 (Stand 1. Januar 2021)
+vom 14. Dezember 2010 (Stand 1. Juli 2021)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -31,19 +31,40 @@ Art. 1
 Geltungsbereich
 
 Die Bestimmungen des Gesetzes über die Pflegefinanzierung vom 13. Februar
-20113 und dieses Erlasses über die Finanzierung der stationären Pflege gelten für
-Pflegeheime sowie für zugelassene Tages- und Nachtstrukturen.
+20113 und dieses Erlasses über die Finanzierung der stationären Pflege gelten
+für Leistungserbringer gemäss Art. 2 Abs. 1 Bst. a und b des Gesetzes über die Pflegefinanzierung vom 13. Februar 20114.*
 1
 
+Art. 4a bis Art. 10 sowie Art. 11 bis Art. 13 dieses Erlasses gelten nicht für Leistungserbringer, die als beitragsberechtigte Einrichtung nach Art. 14 des Gesetzes
+über die soziale Sicherung und Integration von Menschen mit Behinderung vom
+7. August 20125 anerkannt sind.*
+2
+
 Art. 2
+1
+
+1
+2
+3
+4
+5
+6
 
 Pflegekosten
 a) Höchstansätze
 
-Die Höchstansätze der Pflegekosten betragen: 4
+Die Höchstansätze der Pflegekosten betragen: 6
 
-1
+sGS 331.2.
+Im Amtsblatt veröffentlicht am 3. Januar 2011, ABl 2011, 21 ff.; in Vollzug ab 1. Januar 2011.
+sGS 331.2.
+sGS 331.2.
+sGS 381.4.
+Art. 6 des Gesetzes über die Pflegefinanzierung, sGS 331.2.
 
+nGS 46–8
+
+331.21
 Pflegestufe
 
 1
@@ -51,15 +72,17 @@ Pflegestufe
 3
 4
 5
-1
-2
-3
-4
-5
+6
+7
+8
+9
+10
+11
+12
 
 Pflegebedarf in Franken je Tag Produkte auf
 Minuten
-der MiGeL5 in
+der MiGeL7 in
 Franken je
 Tag*
 bis 20
@@ -77,38 +100,6 @@ bis 20
 81–100
 113.–*
 1.50
-
-Gesamt Franken je Tag*
-14.–*
-39.–*
-64.–*
-89.50*
-114.50*
-
-sGS 331.2.
-Im Amtsblatt veröffentlicht am 3. Januar 2011, ABl 2011, 21 ff.; in Vollzug ab 1. Januar 2011.
-sGS 331.2.
-Art. 6 des Gesetzes über die Pflegefinanzierung, sGS 331.2.
-Mittel- und Gegenstände-Liste des Bundesamtes für Gesundheit.
-
-nGS 46–8
-
-331.21
-Pflegestufe
-
-6
-7
-8
-9
-10
-11
-12
-
-Pflegebedarf in Franken je Tag Produkte auf
-Minuten
-der MiGeL in
-Franken je
-Tag*
 101–120
 138.–*
 1.50
@@ -132,6 +123,11 @@ Tag*
 2.50
 
 Gesamt Franken je Tag*
+14.–*
+39.–*
+64.–*
+89.50*
+114.50*
 139.50*
 165.50*
 190.50*
@@ -141,7 +137,7 @@ Gesamt Franken je Tag*
 290.50*
 
 Die Höchstansätze der Pflegekosten nach Abs. 1 dieser Bestimmung werden für
-Einrichtungen, die auf der Pflegeheimliste6 als Sterbehospiz aufgeführt sind, jeweils um Fr. 66.– je Tag erhöht.*
+Einrichtungen, die auf der Pflegeheimliste8 als Sterbehospiz aufgeführt sind, jeweils um Fr. 66.– je Tag erhöht.*
 2
 
 Art. 3
@@ -166,6 +162,16 @@ b) legt die Harmonisierungstabelle fest, wenn keine Vereinbarung zustande
 kommt.
 2
 
+7
+8
+
+2
+
+Mittel- und Gegenstände-Liste des Bundesamtes für Gesundheit.
+Anhang zum Regierungsbeschluss über die Pflegeheimliste vom 20. Dezember 2011, sGS
+381.181.
+
+331.21
 Art. 4a*
 
 Durchführung
@@ -173,29 +179,17 @@ a) Heimeintritt
 
 Der Leistungserbringer verlangt bei erstmaligem Heimeintritt einer versicherten
 Person die Einreichung der:
-a) Wohnsitzbescheinigung nach Art. 4 Abs. 2 des Gesetzes über die Pflegefinanzierung vom 13. Februar 20117; oder
+a) Wohnsitzbescheinigung nach Art. 4 Abs. 2 des Gesetzes über die Pflegefinanzierung vom 13. Februar 20119; oder
 b) Kostengutsprache der zuständigen Stelle des Wohnsitzkantons nach Art. 7 des
-Gesetzes über die Pflegefinanzierung vom 13. Februar 2011 8.
+Gesetzes über die Pflegefinanzierung vom 13. Februar 2011 10.
 1
 
-6
-7
-8
-
-2
-
-Anhang zum Regierungsbeschluss über die Pflegeheimliste vom 20. Dezember 2011, sGS
-381.181.
-sGS 331.2.
-sGS 331.2.
-
-331.21
 Art. 5
 
 abis) Antrag der versicherten Person*
 
 Die versicherte Person reicht der Sozialversicherungsanstalt den Antrag auf
-Rückerstattung der Pflegekosten nach Art. 10 Abs. 2 des Gesetzes über die Pflegefinanzierung vom 13. Februar 20119 ein.
+Rückerstattung der Pflegekosten nach Art. 10 Abs. 2 des Gesetzes über die Pflegefinanzierung vom 13. Februar 201111 ein.
 1
 
 Die Sozialversicherungsanstalt und die AHV-Zweigstellen können beim Leistungserbringer die Unterlagen nach Art. 4 a dieses Erlasses einholen.*
@@ -208,7 +202,7 @@ ater) Mitteilungspflicht der Sozialversicherungsanstalt
 
 Die Sozialversicherungsanstalt teilt der politischen Gemeinde bei Feststellung der
 Zuständigkeit nach Art. 10b Abs. 2 des Gesetzes über die Pflegefinanzierung vom
-13. Februar 201110 folgende Angaben über die versicherte Person mit:
+13. Februar 201112 folgende Angaben über die versicherte Person mit:
 a) Name, Vorname und Geburtsdatum;
 b) Datum des Heimeintritts;
 c) zivilrechtlicher Wohnsitz vor Heimeintritt;
@@ -220,10 +214,25 @@ Art. 5b*
 2. Angaben über die zuständige politische Gemeinde
 
 Die Sozialversicherungsanstalt teilt der versicherten Person bei der Rückerstattung der Pflegekosten nach Art. 10 Abs. 2 des Gesetzes über die Pflegefinanzierung
-vom 13. Februar 201111 die bei Erstellung der Abrechnung als zuständig geltende
+vom 13. Februar 201113 die bei Erstellung der Abrechnung als zuständig geltende
 politische Gemeinde mit.
 1
 
+9
+10
+11
+12
+13
+
+sGS 331.2.
+sGS 331.2.
+sGS 331.2.
+sGS 331.2.
+sGS 331.2.
+
+3
+
+331.21
 Art. 6
 
 b) Meldepflicht
@@ -242,22 +251,9 @@ c) Zahlungsverkehr
 Das Departement des Innern leistet der Sozialversicherungsanstalt monatlich
 vorschüssig Akontozahlungen im Umfang des mutmasslichen Monatsbedarfs an
 Pflegekosten nach Art. 10 Abs. 2 des Gesetzes über die Pflegefinanzierung vom
-13. Februar 201112.
+13. Februar 201114.
 1
 
-9
-10
-11
-12
-
-sGS 331.2.
-sGS 331.2.
-sGS 331.2.
-sGS 331.2.
-
-3
-
-331.21
 Die Sozialversicherungsanstalt reicht dem Departement des Innern bis 31. Januar
 des Folgejahres die Jahresabrechnung über die an die Leistungserbringer erstatteten Pflegekostenbeiträge ein. Die Jahresabrechnung enthält wenigstens folgende
 Angaben über die erstatteten Pflegekostenbeiträge:*
@@ -289,6 +285,13 @@ b)* stellt den politischen Gemeinden ihren Kostenanteil am Verwaltungsaufwand
 in Rechnung.
 2
 
+14
+
+4
+
+sGS 331.2.
+
+331.21
 Die Sozialversicherungsanstalt reicht dem Departement des Innern bis 31. Januar
 des Folgejahres die Jahresabrechnung des tatsächlichen Verwaltungsaufwands
 ein.*
@@ -311,9 +314,6 @@ a) Gestaltung
 Die Leistungserbringer weisen die Pflegekosten jährlich aufgrund einer Kostenrechnung aus.
 1
 
-4
-
-331.21
 Sie wenden für die Führung und den Ausweis der Kostenrechnung die Richtlinien im Handbuch «Kostenrechnung und Leistungsstatistik für Alters- und Pflegeheime» der Koordinationsgruppe Langzeitpflege Schweiz (KGL) an.
 2
 
@@ -331,15 +331,44 @@ a) Umlageschlüssel;
 b) Umlagen in Franken;
 c) Kostenstellenrechnung;
 d) Kostenträgerrechnung;
-e) Taxordnung;
+e)* gültige Taxordnung des erfassten Rechnungszeitraums;
 f) verrechnete Pflegetage je Pflegestufe;
 g) Personalschlüssel;
-h) Anzahl Bewohnende per Ende Jahr sowie Anzahl der Ein- und Austritte während des Jahres.
+h)* Anzahl Bewohnende per Ende Jahr sowie Anzahl der Ein- und Austritte während des Jahres;
+i)* Erfolgsrechnung;
+j)* Bilanz;
+k)* einen Bericht der zuständigen Kontrollstelle;
+l)* Anlagebuchhaltung.
 1
+
+2
+
+Das Amt für Soziales kann weitere Unterlagen verlangen.*
+
+5
+
+331.21
+Art. 10a*
+
+c) besondere Bestimmungen für Leistungserbringer nach Art. 14 des
+Gesetzes über die soziale Sicherung und Integration von Menschen mit
+Behinderung
+
+Leistungserbringer, die als beitragsberechtigte Einrichtungen nach Art. 14 des
+Gesetzes über die soziale Sicherung und Integration von Menschen mit Behinderung vom 7. August 201215 anerkannt sind, weisen die Pflegekosten jährlich aufgrund einer Kostenrechnung aus.
+1
+
+Sie wenden für die Führung und den Ausweis der Kostenrechnung die nach Art.
+44 der Verordnung über die soziale Sicherung und Integration von Menschen mit
+Behinderung vom 11. Dezember 201216 durch das Departement des Innern erlassenen Richtlinien an.
+2
+
+Sie reichen dem Amt für Soziales bis 31. März des Folgejahres die Unterlagen gemäss Art. 27 der Verordnung über die soziale Sicherung und Integration von
+Menschen mit Behinderung vom 11. Dezember 201217 ein.
+3
 
 II. Ambulante Pflege
 Art. 11
-1
 
 (2.)
 
@@ -347,6 +376,9 @@ Pflegekosten
 a) Höchstansätze
 
 Die Höchstansätze der Pflegekosten betragen:
+
+1
+
 Massnahmen
 Abklärung und Beratung
 Untersuchung und Behandlung
@@ -368,9 +400,6 @@ Ausgenommen sind Organisationen der Hilfe und Pflege zu Hause, die auf ein
 Fachgebiet spezialisiert sind, und freiberuflich tätige Pflegefachpersonen.
 2
 
-5
-
-331.21
 Art. 13
 
 Rechnungstellung
@@ -378,14 +407,26 @@ Rechnungstellung
 Die Leistungserbringer stellen der politischen Gemeinde die von dieser zu tragenden Pflegekosten in Rechnung.
 1
 
+15
+16
+17
+
+6
+
+sGS 381.4.
+sGS 381.41.
+sGS 381.41.
+
+331.21
+
 III. Schlussbestimmungen
 Art. 14
 
-13
+18
 
 Art. 15
 
-14
+19
 
 Art. 16
 
@@ -394,31 +435,33 @@ Aufhebung bisherigen Rechts
 (3.)
 
 Der Regierungsbeschluss über den Kantonsanteil für Leistungen der Akut- und
-Übergangspflege vom 30. März 201015 wird aufgehoben.
+Übergangspflege vom 30. März 201020 wird aufgehoben.
 1
 
 Art. 17
 1
 
+Vollzugsbeginn
+
 Dieser Erlass wird ab 1. Januar 2011 angewendet.
 
-13
-14
-15
-
-6
-
-Vollzugsbeginn
+18
+19
+20
 
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 nGS 45–72 (sGS 331.20).
+
+7
 
 331.21
 
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Art. 1, Abs. 1
+Art. 1, Abs. 2
 Art. 2, Abs. 1, Tabelle,
 "1" / "Franken je Tag"
 Art. 2, Abs. 1, Tabelle,
@@ -460,22 +503,31 @@ Art. 2, Abs. 1, Tabelle,
 Tag"
 Art. 2, Abs. 1, Tabelle,
 "8" / "Franken je Tag"
-Art. 2, Abs. 1, Tabelle,
-"8" / "Gesamt Franken je
-Tag"
+
+8
 
 Änderungstyp
 Grunderlass
 geändert
+eingefügt
+geändert
 
 nGS-Fundstelle
 46–8
+2021-043
+2021-043
 2018-041
 
-Erlassdatum Vollzugsbeginn
+Erlassdatum
 14.12.2010
+25.05.2021
+25.05.2021
+03.04.2018
+
+Vollzugsbeginn
 01.01.2011
-03.04.2018
+01.07.2021
+01.07.2021
 01.01.2019
 
 eingefügt
@@ -605,19 +657,12 @@ geändert
 03.04.2018
 
 01.01.2019
-
-geändert
-
-2018-041
-
-03.04.2018
-
-01.01.2019
-
-7
 
 331.21
 Bestimmung
+Art. 2, Abs. 1, Tabelle,
+"8" / "Gesamt Franken je
+Tag"
 Art. 2, Abs. 1, Tabelle,
 "9" / "Franken je Tag"
 Art. 2, Abs. 1, Tabelle,
@@ -659,8 +704,7 @@ Art. 8, Abs. 2, a)
 Art. 8, Abs. 2, b)
 Art. 8, Abs. 3
 Art. 8a
-
-8
+Art. 10, Abs. 1, e)
 
 Änderungstyp
 geändert
@@ -670,6 +714,14 @@ nGS-Fundstelle
 
 Erlassdatum Vollzugsbeginn
 03.04.2018
+01.01.2019
+
+geändert
+
+2018-041
+
+03.04.2018
+
 01.01.2019
 
 geändert
@@ -749,6 +801,7 @@ eingefügt
 eingefügt
 geändert
 eingefügt
+geändert
 
 2018-041
 2014–029
@@ -805,6 +858,7 @@ eingefügt
 2014–029
 2014–029
 2014–029
+2021-043
 
 17.12.2013
 09.02.2021
@@ -813,6 +867,7 @@ eingefügt
 17.12.2013
 17.12.2013
 17.12.2013
+25.05.2021
 
 01.01.2014
 01.01.2021
@@ -821,8 +876,101 @@ eingefügt
 01.01.2014
 01.01.2014
 01.01.2014
+01.07.2021
+
+9
 
 331.21
+Bestimmung
+Art. 10, Abs. 1, h)
+Art. 10, Abs. 1, i)
+Art. 10, Abs. 1, j)
+Art. 10, Abs. 1, k)
+Art. 10, Abs. 1, l)
+Art. 10, Abs. 2
+Art. 10a
+
+Änderungstyp
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+nGS-Fundstelle
+2021-043
+2021-043
+2021-043
+2021-043
+2021-043
+2021-043
+2021-043
+
+Erlassdatum
+25.05.2021
+25.05.2021
+25.05.2021
+25.05.2021
+25.05.2021
+25.05.2021
+25.05.2021
+
+Vollzugsbeginn
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+
+Änderungstyp
+Grunderlass
+eingefügt
+Artikeltitel geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+Artikeltitel geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+
+nGS-Fundstelle
+46–8
+2014–029
+2014–029
+
+eingefügt
+
+2018-020
+
+geändert
+
+2018-041
+
+geändert
+
+2018-041
+
+geändert
+
+2018-041
+
+geändert
+
+2018-041
+
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
 14.12.2010
@@ -902,26 +1050,6 @@ Art. 8
 
 01.01.2019
 
-03.04.2018
-
-01.01.2019
-
-03.04.2018
-
-01.01.2019
-
-03.04.2018
-
-01.01.2019
-
-03.04.2018
-
-01.01.2019
-
-03.04.2018
-
-01.01.2019
-
 Art. 8, Abs. 1bis
 Art. 8, Abs. 2
 Art. 8, Abs. 2, a)
@@ -942,83 +1070,8 @@ Art. 2, Abs. 1, Tabelle,
 Art. 2, Abs. 1, Tabelle,
 "2" / "Gesamt Franken je
 Tag"
-Art. 2, Abs. 1, Tabelle,
-"3" / "Franken je Tag"
-Art. 2, Abs. 1, Tabelle,
-"3" / "Gesamt Franken je
-Tag"
-Art. 2, Abs. 1, Tabelle,
-"4" / "Franken je Tag"
-Art. 2, Abs. 1, Tabelle,
-"4" / "Gesamt Franken je
-Tag"
-Art. 2, Abs. 1, Tabelle,
-"5" / "Franken je Tag"
 
-Änderungstyp
-Grunderlass
-eingefügt
-Artikeltitel geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-Artikeltitel geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-
-nGS-Fundstelle
-46–8
-2014–029
-2014–029
-
-eingefügt
-
-2018-020
-
-geändert
-
-2018-041
-
-geändert
-
-2018-041
-
-geändert
-
-2018-041
-
-geändert
-
-2018-041
-
-geändert
-
-2018-041
-
-geändert
-
-2018-041
-
-geändert
-
-2018-041
-
-geändert
-
-2018-041
-
-geändert
-
-2018-041
+10
 
 2014–029
 2014–029
@@ -1035,11 +1088,31 @@ geändert
 2014–029
 2014–029
 2018-020
-
-9
 
 331.21
 Erlassdatum Vollzugsbeginn Bestimmung
+03.04.2018
+01.01.2019
+Art. 2, Abs. 1, Tabelle,
+"3" / "Franken je Tag"
+03.04.2018
+01.01.2019
+Art. 2, Abs. 1, Tabelle,
+"3" / "Gesamt Franken je
+Tag"
+03.04.2018
+01.01.2019
+Art. 2, Abs. 1, Tabelle,
+"4" / "Franken je Tag"
+03.04.2018
+01.01.2019
+Art. 2, Abs. 1, Tabelle,
+"4" / "Gesamt Franken je
+Tag"
+03.04.2018
+01.01.2019
+Art. 2, Abs. 1, Tabelle,
+"5" / "Franken je Tag"
 03.04.2018
 01.01.2019
 Art. 2, Abs. 1, Tabelle,
@@ -1108,23 +1181,6 @@ Art. 2, Abs. 1, Tabelle,
 Art. 2, Abs. 1, Tabelle,
 "12" / "Gesamt Franken
 je Tag"
-03.04.2018
-01.07.2018
-Art. 2, Abs. 2
-09.02.2021
-01.01.2021
-Art. 6, Abs. 2
-09.02.2021
-01.01.2021
-Art. 7, Abs. 2
-09.02.2021
-01.01.2021
-Art. 7, Abs. 3
-09.02.2021
-01.01.2021
-Art. 8, Abs. 1bis
-
-10
 
 Änderungstyp
 geändert
@@ -1188,14 +1244,112 @@ geändert
 
 2018-041
 
+geändert
+
+2018-041
+
+geändert
+
+2018-041
+
+geändert
+
+2018-041
+
+geändert
+
+2018-041
+
+geändert
+
+2018-041
+
+11
+
+331.21
+Erlassdatum
+03.04.2018
+09.02.2021
+09.02.2021
+09.02.2021
+09.02.2021
+25.05.2021
+25.05.2021
+25.05.2021
+25.05.2021
+25.05.2021
+25.05.2021
+25.05.2021
+25.05.2021
+25.05.2021
+25.05.2021
+
+12
+
+Vollzugsbeginn
+01.07.2018
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+
+Bestimmung
+Art. 2, Abs. 2
+Art. 6, Abs. 2
+Art. 7, Abs. 2
+Art. 7, Abs. 3
+Art. 8, Abs. 1bis
+Art. 1, Abs. 1
+Art. 1, Abs. 2
+Art. 10, Abs. 1, e)
+Art. 10, Abs. 1, h)
+Art. 10, Abs. 1, i)
+Art. 10, Abs. 1, j)
+Art. 10, Abs. 1, k)
+Art. 10, Abs. 1, l)
+Art. 10, Abs. 2
+Art. 10a
+
+Änderungstyp
 eingefügt
 aufgehoben
 geändert
 geändert
 geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
+nGS-Fundstelle
 2018-041
 2021-010
 2021-010
 2021-010
 2021-010
+2021-043
+2021-043
+2021-043
+2021-043
+2021-043
+2021-043
+2021-043
+2021-043
+2021-043
+2021-043
