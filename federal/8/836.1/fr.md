@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1952/823_843_839"
 title: "Loi fédérale du 20 juin 1952 sur les allocations familiales dans l'agriculture (LFA)"
 short: "LFA"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/823_843_839/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-1952-823_843_839-20210101-fr-xml-4.xml"
+version: "2021-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/823_843_839/20210701/fr/xml/fedlex-data-admin-ch-eli-cc-1952-823_843_839-20210701-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur les allocations familiales dans l’agriculture
 
 (LFA)**[^1]**
 
-du 20 juin 1952 (Etat le 1<sup>er</sup> janvier 2021)
+du 20 juin 1952 (Etat le 1<sup>er</sup> juillet 2021)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -127,9 +127,9 @@ Les dispositions suivantes de la LAFam sont applicables par analogie, même si e
 
 <sup>3</sup> Les agriculteurs indépendants qui exercent leur activité à titre accessoire ainsi que les exploitants d’alpages n’ont droit aux allocations familiales que pour le temps qu’ils consacrent à l’exploitation de leur domaine agricole ou de l’alpage.[^35]
 
-<sup>4</sup> Le droit aux allocations familiales est maintenu durant le congé de maternité au sens de l’art. 329*f* du code des obligations (CO)[^36] et de paternité au sens de l’art. 329*g* CO.[^37]
+<sup>4</sup> Le droit aux allocations familiales est maintenu durant le congé de maternité au sens de l’art. 329*f* du code des obligations (CO)[^36], le congé de paternité au sens de l’art. 329*g* CO et le congé de prise en charge au sens de l’art. 329*i* CO.[^37]
 
-###### Art. 11 et 12[^38]
+###### Art. 11et 12[^38]
 
 # II. Organisation
 
@@ -281,7 +281,7 @@ En complément de la présente loi, les cantons peuvent fixer des allocations pl
 [^34]: Nouvelle teneur selon le ch. 2 de l’annexe à la L du 24 mars 2006 sur les allocations familiales, en vigueur depuis le 1er janv. 2009 (RO 2008 131;FF 1999 2942, 2000 4422, 2004 6459 6513).
 [^35]: Nouvelle teneur selon le ch. 2 de l’annexe à la L du 24 mars 2006 sur les allocations familiales, en vigueur depuis le 1er janv. 2009 (RO 2008 131;FF 1999 2942, 2000 4422, 2004 6459 6513).
 [^36]: RS 220
-[^37]: Introduit par le ch. 4 de l’annexe à la LF du 3 oct. 2003 (RO 2005 1429; FF 2002 6998, 2003 1032 2595). Nouvelle teneur selon l’annexe ch. 4 de la LF du 27 sept. 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 4689; FF 2019 3309 3743).
+[^37]: Introduit par le ch. 4 de l’annexe à la LF du 3 oct. 2003 (RO 2005 1429; FF 2002 6998, 2003 1032 2595). Nouvelle teneur selon le ch. II 5 de la LF du 20 déc. 2019 sur l’amélioration de la conciliation entre activité professionnelle et prise en charge de proches, en vigueur depuis le 1er juil. 2021 (RO 2020 4525; FF 2019 3941).
 [^38]: Abrogés par le ch. 15 de l’annexe à la LF du 6 oct. 2000 sur la LPGA, avec effet au 1er janv. 2003 (RO 2002 3371;FF 1991 II 181 888, 1994 V 897, 1999 4168).
 [^39]: RS 831.10
 [^40]: RS 830.1
