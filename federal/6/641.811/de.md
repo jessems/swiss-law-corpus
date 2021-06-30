@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/192"
 title: "Verordnung vom 6. März 2000 über eine leistungsabhängige Schwerverkehrsabgabe (Schwerverkehrsabgabeverordnung, SVAV)"
 short: "SVAV"
 lang: "de"
-version: "2019-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/192/20190201/de/xml/fedlex-data-admin-ch-eli-cc-2000-192-20190201-de-xml-1.xml"
+version: "2021-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/192/20210701/de/xml/fedlex-data-admin-ch-eli-cc-2000-192-20210701-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über eine leistungsabhängige Schwerverkehrsabgabe
 
 (Schwerverkehrsabgabeverordnung, SVAV)
 
-vom 6. März 2000 (Stand am 1. Februar 2019)
+vom 6. März 2000 (Stand am 1. Juli 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -88,6 +88,7 @@ Von der Abgabepflicht ausgenommen sind:[^5]
 | b. Gesellschaftswagen und Gelenkbusse mit einem Gesamtgewicht von über 3,5 t bis höchstens 8,5 t | 2200 |
 | c.[^20] Gesellschaftswagen und Gelenkbusse mit einem Gesamtgewicht von über 8,5 t bis höchstens 19,5 t | 3300 |
 | d.[^21] Gesellschaftswagen und Gelenkbusse mit einem Gesamtgewicht von über 19,5 t bis höchstens 26 t | 4400 |
+|  | Franken |
 | e. Gesellschaftswagen und Gelenkbusse mit einem Gesamtgewicht von über 26 t | 5000 |
 | f. Motorkarren, Traktoren, Motorfahrzeuge für den Sachentransport mit einer Höchstgeschwindigkeitbis 45 km/h pro 100 kg Gesamtgewicht | 11 |
 | g. Motorfahrzeuge des Schausteller- und Zirkusgewerbes, die ausschliesslich Schausteller- oder Zirkusmaterial transportieren oder der Abgabe nicht unterliegende Anhänger ziehen, pro 100 kg Gesamtgewicht | <br><br><br>8.[^22] |
@@ -161,7 +162,7 @@ Fahrzeuge, die der Abgabe unterliegen, haben die von der EZV bezeichneten Grenz�
 
 <sup>1</sup> Fahrten im Vor- und Nachlauf des UKV sind solche, die von Strassenfahrzeugen mit Ladebehältern (Container, Wechselaufbauten) oder mit Sattelanhängern zwischen dem Verlade- oder Entladeort und einem Umschlagsbahnhof oder Rheinhafen ausgeführt werden, ohne dass das Ladegut beim Übergang vom einen zum anderen Verkehrsträger das Transportgefäss wechselt.
 
-<sup>2</sup> …[^28]
+<sup>2</sup> ...[^28]
 
 ###### Art. 10[^29] Fahrten im UKV: Pflichten und Verfahren
 
@@ -174,7 +175,7 @@ Das Eidgenössische Finanzdepartement (EFD) regelt im Zusammenhang mit den Fahrt
 
 ###### Art. 11 Transport von Rohholz
 
-<sup>1</sup> Für Fahrzeuge, mit denen ausschliesslich Rohholz transportiert wird, beträgt die Abgabe 75 Prozent der Ansätze nach den Artikeln 4 Absätze 1 Buchstabe f und 2 Buchstabe a und b, 14 Absatz 1 und 14*a* Absatz 1.[^31]
+<sup>1</sup> Für Fahrzeuge, mit denen ausschliesslich Rohholz transportiert wird, beträgt die Abgabe 75 Prozent der Ansätze nach den Artikeln 4 Absätze 1 Buchstabe f und 2 Buchstaben a und b sowie 14 Absatz 1.[^31]
 
 <sup>2</sup> Für Fahrzeuge, mit denen nicht ausschliesslich Rohholz transportiert wird, gewährt die EZV auf Antrag eine Rückerstattung von 2.10 Franken pro m<sup>3</sup> transportiertes Rohholz. Der Rückerstattungsbetrag darf höchstens 25 Prozent der gesamten Abgabe pro Fahrzeug und Periode betragen.
 
@@ -189,7 +190,7 @@ Das EFD regelt für Fahrzeuge nach Absatz 2:
 
 ###### Art. 12[^32] Transporte von offener Milch und landwirtschaftlichen Nutztieren
 
-Für die folgenden Fahrzeuge beträgt die Abgabe 75 Prozent der Ansätze nach den Artikeln 14 Absatz 1 und 14*a* Absatz 1:
+Für die folgenden Fahrzeuge beträgt die Abgabe 75 Prozent der Ansätze nach Artikel 14 Absatz 1:[^33]
 
 - a. Milch-Transportfahrzeuge, mit denen ausschliesslich offene Milch transportiert wird;
 - b. Viehtransportfahrzeuge, ausgenommen Pferdetransportfahrzeuge, mit denen ausschliesslich landwirtschaftliche Nutztiere transportiert werden.
@@ -200,14 +201,14 @@ Für die folgenden Fahrzeuge beträgt die Abgabe 75 Prozent der Ansätze nach de
 
 Die Vergünstigung nach Artikel 11 Absatz 1 oder Artikel 12 wird nur gewährt, wenn die Halterin oder der Halter:
 
-- a. die Vergünstigung bei jeder Inverkehrsetzung des Fahrzeugs bei der EZV[^33] beantragt; und
+- a. die Vergünstigung bei jeder Inverkehrsetzung des Fahrzeugs bei der EZV[^34] beantragt; und
 - b. sich verpflichtet, das Fahrzeug ausschliesslich für den in Artikel 11 Absatz 1 oder Artikel 12 genannten Zweck zu verwenden.
 
 <sup>2</sup> Die Halterin oder der Halter muss sämtliche für die Vergünstigung wesentlichen Unterlagen und Belege während fünf Jahren aufbewahren. Sie oder er muss der EZV auf deren Verlangen die Einhaltung der Verpflichtung nach Absatz 1 Buchstabe b nachweisen.
 
 <sup>3</sup> Stellt die EZV fest, dass das Fahrzeug nicht pflichtgemäss verwendet wird, so entzieht sie die Vergünstigung.
 
-# 3. Kapitel: Massgebendes Gewicht und Tarif[^34]
+# 3. Kapitel: Massgebendes Gewicht und Tarif[^35]
 
 ###### Art. 13 Massgebendes Gewicht
 
@@ -223,18 +224,18 @@ Die Vergünstigung nach Artikel 11 Absatz 1 oder Artikel 12 wird nur gewährt, w
 
 <sup>6</sup> Bei Motorfahrzeugen, die nach Artikel 15 Absatz 5 vom Erfassungsgeräteobligatorium ausgenommen sind, ist das höchstzulässige Gesamtzugsgewicht massgebend.
 
-<sup>7</sup> Überschreitet das nach den Absätzen 1–6 berechnete massgebende Gewicht das höchstzulässige Betriebsgewicht (Art. 67 VRV[^35]) oder das nach Fahrzeugausweis höchstzulässige Gesamt- oder Gesamtzugsgewicht (Art. 7 Abs. 4 und 6 VTS[^36]), so ist das tiefere der beiden letztgenannten Gewichte massgebend.[^37]
+<sup>7</sup> Überschreitet das nach den Absätzen 1–6 berechnete massgebende Gewicht das höchstzulässige Betriebsgewicht (Art. 67 VRV[^36]) oder das nach Fahrzeugausweis höchstzulässige Gesamt- oder Gesamtzugsgewicht (Art. 7 Abs. 4 und 6 VTS[^37]), so ist das tiefere der beiden letztgenannten Gewichte massgebend.[^38]
 
-<sup>8</sup> Das massgebende Gewicht beträgt höchstens 40 t.[^38]
+<sup>8</sup> Das massgebende Gewicht beträgt höchstens 40 t.[^39]
 
-###### Art. 13a[^39] Massgebendes Gewicht von Kombinationen zweier ausländischer Fahrzeuge mit interoperablem Erfassungsgerät
+###### Art. 13a[^40] Massgebendes Gewicht von Kombinationen zweier ausländischer Fahrzeuge mit interoperablem Erfassungsgerät
 
 Bei Kombinationen zweier ausländischer Fahrzeuge, die nach Artikel 26*a* mit einem interoperablen Erfassungsgerät ausgerüstet sind, ist folgendes Gewicht massgebend:
 
 - a. das höchstzulässige Gesamtzugsgewicht, wenn bei der Deklaration des massgebenden Gewichts das Gesamtgewicht des Anhängers nicht angegeben wird;
 - b. das Gewicht nach Artikel 13 Absatz 3 beziehungsweise Absatz 4, wenn bei der Deklaration des massgebenden Gewichts das Gesamtgewicht des Anhängers angegeben wird.
 
-###### Art. 14 Tarif für Fahrzeuge, die der leistungsabhängigen Abgabe unterliegen[^40]
+###### Art. 14 Tarif für Fahrzeuge, die der leistungsabhängigen Abgabe unterliegen[^41]
 
 <sup>1</sup>
 
@@ -242,17 +243,13 @@ Für Fahrzeuge, die der leistungsabhängigen Abgabe unterliegen, beträgt die Ab
 
 - a. 3,10 Rappen für die Abgabekategorie 1;
 - b. 2,69 Rappen für die Abgabekategorie 2;
-- c. 2,28 Rappen für die Abgabekategorie 3.[^41]
+- c. 2,28 Rappen für die Abgabekategorie 3.[^42]
 
 <sup>2</sup> Für die Einteilung in die Abgabekategorien ist Anhang 1 massgebend. Kann die Zugehörigkeit eines Fahrzeugs zur Abgabekategorie 2 oder 3 nicht nachgewiesen werden, so ist die Abgabekategorie 1 anwendbar.
 
-<sup>3</sup> Fahrzeuge, die der Abgabekategorie 3 zugeteilt werden, bleiben während mindestens sieben Jahren in dieser Abgabekategorie eingereiht. Die Frist beginnt mit dem Zeitpunkt, in dem die jeweilige Emissionsklasse für die erste Inverkehrsetzung von Neufahrzeugen gemäss den Anhängen 2 und 5 VTS[^42] sowie der Verordnung vom 19. Juni 1995[^43] über technische Anforderungen an Transportmotorwagen und deren Anhänger obligatorisch wird.[^44]
+<sup>3</sup> Fahrzeuge, die der Abgabekategorie 3 zugeteilt werden, bleiben während mindestens sieben Jahren in dieser Abgabekategorie eingereiht. Die Frist beginnt mit dem Zeitpunkt, in dem die jeweilige Emissionsklasse für die erste Inverkehrsetzung von Neufahrzeugen gemäss den Anhängen 2 und 5 VTS[^43] sowie der Verordnung vom 19. Juni 1995[^44] über technische Anforderungen an Transportmotorwagen und deren Anhänger obligatorisch wird.[^45]
 
-###### Art. 14a[^45] Rabatt für mit Partikelfiltersystem nachgerüstete Fahrzeuge
-
-<sup>1</sup> Für schwere und leichte Motorwagen der Emissionsklassen EURO II/EURO 2 und EURO III/EURO 3, die nachweislich mit einem Partikelfiltersystem nachgerüstet worden sind und zusätzlich die Anforderungen nach Anhang 1*a* erfüllen, beträgt die Abgabe pro gefahrenen Kilometer und Tonne massgebendes Gewicht 2,79 Rappen.[^46]
-
-<sup>2</sup> Die EZV kann die Einhaltung des Partikelgrenzwertes bei Fahrzeugen nach Absatz 1 überprüfen.
+###### Art. 14a[^46]
 
 ###### Art. 14b[^47]
 
@@ -275,7 +272,7 @@ Mit dem Erfassungsgerät sind auf Kosten der Halterin oder des Halters folgende 
 
 <sup>5</sup> Die EZV kann weitere Motorfahrzeuge vom Erfassungsgeräteobligatorium ausnehmen.
 
-<sup>6</sup> und <sup>7</sup> …[^52]
+<sup>6</sup> und <sup>7</sup> ...[^52]
 
 ###### Art. 15a[^53] Kostenlose Abgabe des Erfassungsgeräts
 
@@ -295,7 +292,7 @@ Mit dem Erfassungsgerät sind auf Kosten der Halterin oder des Halters folgende 
 
 <sup>3</sup> Die Halterin oder der Halter muss das Erfassungsgerät mit einer von der EZV abgegebenen Chipkarte initialisieren oder initialisieren lassen.
 
-<sup>4</sup> …[^57]
+<sup>4</sup> ...[^57]
 
 <sup>5</sup> Wird ein der Einbaupflicht unterliegendes Motorfahrzeug nicht mit einem Erfassungsgerät ausgerüstet, so verweigert die kantonale Vollzugsbehörde die Zulassung des betreffenden Motorfahrzeugs.
 
@@ -379,7 +376,7 @@ Die Fahrzeugführerin oder der Fahrzeugführer muss bei der korrekten Ermittlung
 
 <sup>3</sup> Bei der Ausserverkehrsetzung des Fahrzeugs endet die Abgabeperiode am Tag der Annullierung des Fahrzeugausweises.
 
-<sup>4</sup> …[^66]
+<sup>4</sup> ...[^66]
 
 ###### Art. 25[^67] Bezug der Abgabe
 
@@ -502,7 +499,7 @@ Die EZV stellt dem EETS-Anbieter die Summe aller Abgaben in Rechnung, die für d
 
 <sup>2</sup> Wird während des Aufenthalts im Inland ein Anhänger an-, ab- oder umgekuppelt, so ist dies vor der Weiterfahrt auf dem entsprechenden Aufzeichnungsformular zu deklarieren. Als Bemessungsgrundlage gilt das höchste während des Aufenthalts im Inland erreichte Gesamtgewicht der Fahrzeugkombination.
 
-<sup>3</sup> …[^75]
+<sup>3</sup> ...[^75]
 
 ###### Art. 29 Bezug der Abgabe
 
@@ -653,7 +650,7 @@ Als Reinertrag gilt der Ertrag nach Abzug der Aufwandentschädigung nach Artikel
 
 <sup>3</sup> Die verbleibenden 76,5 Prozent des Kantonsanteils werden nach dem Verteilungsschlüssel in Artikel 40 auf alle Kantone verteilt.[^92]
 
-<sup>4</sup> …[^93]
+<sup>4</sup> ...[^93]
 
 ###### Art. 39 Verteilung auf Kantone mit Berg- und Randgebieten
 
@@ -815,7 +812,7 @@ Für die Behandlung von Erlassgesuchen sind zuständig:
 
 - a. die kantonalen Vollzugsbehörden für die von ihnen veranlagten Fahrzeuge;
 - b.[^108] die EZV für die von ihr veranlagten inländischen und ausländischen Fahrzeuge;
-- c.[^109] …
+- c.[^109] ...
 
 <sup>3</sup> Es können nur rechtskräftig festgesetzte Abgabenbeträge erlassen werden.
 
@@ -860,7 +857,7 @@ Es werden aufgehoben:
 
 ###### Art. 59 Änderung bisherigen Rechts
 
-…[^112]
+...[^112]
 
 ## 5. Abschnitt: Übergangsbestimmungen
 
@@ -894,7 +891,7 @@ Anhang 1
 
 # Abgabekategorien
 
-Die vollständigen Titel und Fundstellen der Rechtsvorschriften der EU sowie die Titel der UNECE-Reglemente und ihre Ergänzungen sind in Anhang 2 VTS[^117] aufgelistet.
+Die vollständigen Titel und Fundstellen der Rechtsvorschriften der EU, die in Kraft sind, sowie die Titel der UNECE-Reglemente und ihre Ergänzungen sind in Anhang 2 VTS[^117] aufgelistet.
 
 Die Stelle, bei der die UNECE-Reglemente eingesehen und bezogen werden können, ist in Artikel 3*a* Absatz 2 VTS genannt.
 
@@ -904,44 +901,49 @@ Die Stelle, bei der die UNECE-Reglemente eingesehen und bezogen werden können, 
 
 - – EURO I / EURO 1, EURO 0 oder vorher
 - – EURO II / EURO 2
-- – EURO III / EURO 3
 -
-  Die massgebenden Abgasvorschriften sind nachfolgend aufgelistet:
-  - – Norm A (FAV 2[^118] ab 1.10.1993) mit nachstehenden Grenzwerten: CO ≤ 4,0 / HC ≤ 1,1 / NOx ≤ 7,0 g/kWh / Partikel ≤ 0,15 / Partikel ≤ 0,25 g/kWh für Motoren ≤ 0,7 l/Zyl. und > 3000/min
+  Die folgenden Abgasvorschriften sind massgebend:
   - – Richtlinie 88/77/EWG in der Fassung der Richtlinie 91/542/EWG Grenzwerte Zeile B oder in der Fassung der Richtlinie 96/1/EG
   - – Richtlinie 70/220/EWG in der Fassung der Richtlinie 96/69/EG
-  - – Richtlinie 88/77/EWG in der Fassung der Richtlinie 1999/96/EG Grenzwerte Zeile A oder in der Fassung der Richtlinie 2001/27/EG Grenzwerte Zeile A (inkl. Gasmotoren)
-  - – Richtlinie 70/220/EWG in der Fassung der Richtlinie 98/69/EG Grenzwerte Zeile A
   - – UNECE-Reglement Nr. 49 Änderung 02 Grenzwerte Zeile B
   - – UNECE-Reglement Nr. 83 Änderung 04
+- – EURO III / EURO 3
+-
+  Die folgenden Abgasvorschriften sind massgebend:
+  - – Richtlinie 88/77/EWG in der Fassung der Richtlinie 1999/96/EG Grenzwerte Zeile A oder in der Fassung der Richtlinie 2001/27/EG Grenzwerte Zeile A (inkl. Gasmotoren)
+  - – Richtlinie 70/220/EWG in der Fassung der Richtlinie 98/69/EG Grenzwerte Zeile A
   - – UNECE-Reglement Nr. 49 Änderung 03 Grenzwerte Zeile A oder Änderung 04 Grenzwerte Zeile A (inkl. Gasmotoren)
   - – UNECE-Reglement Nr. 83 Änderung 05 Grenzwerte Zeile A
-- Die Abgabekategorie 1 gilt für Fahrzeuge, die weder die Kriterien der Abgabekategorie 2 noch diejenigen der Abgabekategorie 3 erfüllen.
+- – EURO IV / EURO 4
+-
+  Die folgenden Abgasvorschriften sind massgebend:
+  - – Richtlinie 88/77/EWG in der Fassung der Richtlinie 1999/96/EG Grenzwerte Zeile B1 oder in der Fassung der Richtlinie 2001/27/EG Grenzwerte Zeile B1 (inkl. Gasmotoren)
+  - – Richtlinie 70/220/EWG in der Fassung der Richtlinie 98/69/EG Grenzwerte Zeile B
+  - – Richtlinie 2005/55/EG in der Fassung der Richtlinie 2005/78/EG Grenzwerte Zeile B1 oder in der Fassung der Richtlinie 2006/51/EG Grenzwerte Zeile B1
+  - – UNECE-Reglement Nr. 49 Änderung 03 Grenzwerte Zeile B1 oder Änderung 04 Grenzwerte Zeile B1 (inkl. Gasmotoren) oder Änderung 05 Grenzwerte Zeile B1
+  - – UNECE-Reglement Nr. 83 Änderung 05 Grenzwerte Zeile B
+- – EURO V / EURO 5
+-
+  Die folgenden Abgasvorschriften sind massgebend:
+  - – Richtlinie 88/77/EWG in der Fassung der Richtlinie 1999/96/EG Grenzwerte Zeile B2 und folgende oder in der Fassung der Richtlinie 2001/27/EG Grenzwerte Zeile B2 und folgende (inkl. Gasmotoren)
+  - – Richtlinie 2005/55/EG in der Fassung der Richtlinie 2005/78/EG Grenzwerte Zeile B2 und folgende oder in der Fassung der Richtlinie 2006/51/EG Grenzwerte Zeile B2 und folgende
+  - – Verordnung (EG) Nr. 715/2007 in der Fassung der Verordnung (EG) Nr. 692/2008 Grenzwerte Tabelle 1
+  - – UNECE-Reglement Nr. 49 Änderung 03 Grenzwerte Zeile B2 und folgende oder Änderung 04 Grenzwerte Zeile B2 und folgende (inkl. Gasmotoren) oder Änderung 05 Grenzwerte Zeile B2 und folgende (inkl. Gasmotoren)
+  - – UNECE-Reglement Nr. 83 Änderung 06
 
 ### 1.2 Abgabekategorie 2
 
-- – EURO IV / EURO 4
-- – EURO V / EURO 5
--
-  Die massgebenden Abgasvorschriften sind nachfolgend aufgelistet:
-  - – Richtlinie 88/77/EWG in der Fassung der Richtlinie 1999/96/EG Grenzwerte Zeile B1 und folgende oder in der Fassung der Richtlinie 2001/27/EG Grenzwerte Zeile B1 (inkl. Gasmotoren) und folgende
-  - – Richtlinie 70/220/EWG in der Fassung der Richtlinie 98/69/EG Grenzwerte Zeile B
-  - – Richtlinie 2005/55/EG in der ursprünglichen Fassung
-  - – Verordnung (EG) Nr. 715/2007 in der Fassung der Verordnung (EG) Nr. 692/2008 Grenzwerte Tabelle 1
-  - – UNECE-Reglement Nr. 49 Änderung 03 Grenzwerte Zeile B1 und folgende oder Änderung 04 Grenzwerte Zeile B1 (inkl. Gasmotoren) oder Änderung 05 Grenzwerte Zeile B1
-  - – UNECE-Reglement Nr. 83 Änderung 05 Grenzwerte Zeile B
-  - – UNECE-Reglement Nr. 83 Änderung 06
+- [tab] –
 
 ### 1.3 Abgabekategorie 3
 
 - – EURO VI / EURO 6 oder später
 -
-  Die massgebenden Abgasvorschriften sind nachfolgend aufgelistet:
+  Die folgenden Abgasvorschriften sind massgebend:
   - – Verordnung (EG) Nr. 595/2009 in der Fassung der Verordnung (EU) Nr. 582/2011
   - – Verordnung (EG) Nr. 715/2007 in der Fassung der Verordnung (EG) Nr. 692/2008 Grenzwerte Tabelle 2
   - – UNECE-Reglement Nr. 49 Änderung 06
   - – UNECE-Reglement Nr. 83 Änderung 07
-- Die Emissionsklasse EURO VI / EURO 6 bleibt mindestens bis 31. Dezember 2020 in der Abgabekategorie 3 eingereiht.
 
 ## 2 Leichte Motorwagen (Gesamtgewicht 3≤ 3,5 t)
 
@@ -949,57 +951,51 @@ Die Stelle, bei der die UNECE-Reglemente eingesehen und bezogen werden können, 
 
 - – EURO I / EURO 1, EURO 0 oder vorher
 - – EURO II / EURO 2
-- – EURO III / EURO 3
 -
-  Die massgebenden Abgasvorschriften sind nachfolgend aufgelistet:
+  Die folgenden Abgasvorschriften sind massgebend:
   - – Richtlinie 70/220/EWG in der Fassung der Richtlinie 96/69/EG
   - – Richtlinie 88/77/EWG in der Fassung der Richtlinie 91/542/EWG Grenzwerte Zeile B oder in der Fassung der Richtlinie 96/1/EG
   - – UNECE-Reglement Nr. 83 Änderung 04
   - – UNECE-Reglement Nr. 49 Änderung 02 Grenzwerte Zeile B
+- – EURO III / EURO 3
+-
+  Die folgenden Abgasvorschriften sind massgebend:
   - – Richtlinie 70/220/EWG in der Fassung der Richtlinie 98/69/EG Grenzwerte Zeile A
   - – Richtlinie 88/77/EWG in der Fassung der Richtlinie 1999/96/EG Grenzwerte Zeile A oder in der Fassung der Richtlinie 2001/27/EG Grenzwerte Zeile A
-  - – UNECE-Reglement Nr. 83 Änderung 05 Grenzwerte Zeile A
   - – UNECE-Reglement Nr. 49 Änderung 03 Grenzwerte Zeile A oder Änderung 04 Grenzwerte Zeile A
-- Die Abgabekategorie 1 gilt für Fahrzeuge, die weder die Kriterien der Abgabekategorie 2 noch diejenigen der Abgabekategorie 3 erfüllen.
+  - – UNECE-Reglement Nr. 83 Änderung 05 Grenzwerte Zeile A
+- – EURO IV / EURO 4
+-
+  Die folgenden Abgasvorschriften sind massgebend:
+  - – Richtlinie 70/220/EWG in der Fassung der Richtlinie 98/69/EG Grenzwerte Zeile B
+  - – Richtlinie 88/77/EWG in der Fassung der Richtlinie 1999/96/EG Grenzwerte Zeile B1 oder in der Fassung der Richtlinie 2001/27/EG Grenzwerte Zeile B1
+  - – Richtlinie 2005/55/EG in der Fassung der Richtlinie 2005/78/EG Grenzwerte Zeile B1 oder in der Fassung der Richtlinie 2006/51/EG Grenzwerte Zeile B1
+  - – UNECE-Reglement Nr. 83 Änderung 05 Grenzwerte Zeile B
+  - – UNECE-Reglement Nr. 49 Änderung 03 Grenzwerte Zeile B1 oder Änderung 04 Grenzwerte Zeile B1 oder Änderung 05 Grenzwerte Zeile B1
+- – EURO V / EURO 5
+-
+  Die folgenden Abgasvorschriften sind massgebend:
+  - – Verordnung (EG) Nr. 715/2007 in der Fassung der Verordnung (EG) Nr. 692/2008 Grenzwerte Tabelle 1
+  - – Richtlinie 88/77/EWG in der Fassung der Richtlinie 1999/96/EG Grenzwerte Zeile B2 und folgende oder in der Fassung der Richtlinie 2001/27/EG Grenzwerte Zeile B2 und folgende
+  - – Richtlinie 2005/55/EG in der Fassung der Richtlinie 2005/78/EG Grenzwerte Zeile B2 und folgende oder in der Fassung der Richtlinie 2006/51/EG Grenzwerte Zeile B2 und folgende
+  - – UNECE-Reglement Nr. 83 Änderung 06
+  - – UNECE-Reglement Nr. 49 Änderung 03 Grenzwerte Zeile B2 und folgende oder Änderung 04 Grenzwerte Zeile B2 und folgende oder Änderung 05 Grenzwerte Zeile B2 und folgende
 
 ### 2.2 Abgabekategorie 2
 
-- – EURO IV / EURO 4
-- – EURO V / EURO 5
--
-  Die massgebenden Abgasvorschriften sind nachfolgend aufgelistet:
-  - – Richtlinie 70/220/EWG in der Fassung der Richtlinie 98/69/EG Grenzwerte Zeile B
-  - – Richtlinie 88/77/EWG in der Fassung der Richtlinie 1999/96/EG Grenzwerte Zeile B1 und folgende oder in der Fassung der Richtlinie 2001/27/EG Grenzwerte Zeile B1 und folgende
-  - – Richtlinie 2005/55/EG in der ursprünglichen Fassung
-  - – Verordnung (EG) Nr. 715/2007 in der Fassung der Verordnung (EG) Nr. 692/2008 Grenzwerte Tabelle 1
-  - – UNECE-Reglement Nr. 83 Änderung 05 Grenzwerte Zeile B
-  - – UNECE-Reglement Nr. 83 Änderung 06
-  - – UNECE-Reglement Nr. 49 Änderung 03 Grenzwerte Zeile B1 und folgende oder Änderung 04 Grenzwerte Zeile B1 und folgende oder Änderung 05 Grenzwerte Zeile B1
+- [tab] –
 
 ### 2.3 Abgabekategorie 3
 
 - – EURO VI / EURO 6 oder später
 -
-  Die massgebenden Abgasvorschriften sind nachfolgend aufgelistet:
+  Die folgenden Abgasvorschriften sind massgebend:
   - – Verordnung (EG) Nr. 715/2007 in der Fassung der Verordnung (EG) Nr. 692/2008 Grenzwerte Tabelle 2
   - – Verordnung (EG) Nr. 595/2009 in der Fassung der Verordnung (EU) Nr. 582/2011
   - – UNECE-Reglement Nr. 83 Änderung 07
   - – UNECE-Reglement Nr. 49 Änderung 06
-- Die Emissionsklasse EURO VI / EURO 6 bleibt mindestens bis 31. Dezember 2020 in der Abgabekategorie 3 eingeteilt.
 
 Anhang 1a
-
-(Art. 14*a*)
-
-# Anforderungen an Motorwagen, die mit Partikelfiltersystem nachgerüstet worden sind
-
-Damit der Rabatt nach Artikel 14*a* gewährt wird, müssen folgende Voraussetzungen erfüllt sein:
-
-- a. Die Motorwagen müssen die Voraussetzungen der Emissionsklassen EURO II / EURO 2 oder EURO III / EURO 3 nach Anhang 1 erfüllen.
-- b. Bei inländischen Motorwagen der Emissionsklassen EURO II / EURO 2 und EURO III / EURO 3 muss das nachträglich eingebaute Partikelfiltersystem mindestens die Partikelgrenzwerte von Motorwagen der Emissionsklasse EURO IV / EURO 4 erreichen.
-- Zudem sind die Filterliste[^119] des Bundesamts für Umwelt und das Merkblatt des Bundesamts für Strassen betreffend den nachträglichen Einbau von Partikelfiltern[^120] zu berücksichtigen.
-- Bei ausländischen Motorwagen der Emissionsklassen EURO II / EURO 2 und EURO III / EURO 3 muss das eingebaute Partikelfiltersystem dasselbe Niveau der Partikelminderung wie bei inländischen Motorwagen erreichen.
-- c. Es ist nachzuweisen, dass das Partikelfiltersystem die Anforderungen nach Buchstabe b erfüllt. Der Nachweis wird erbracht durch einen entsprechenden Eintrag im Fahrzeugausweis oder in der Zulassungsbescheinigung beziehungsweise durch eine andere gleichwertige, von den nationalen Verkehrszulassungsbehörden ausgestellte Bestätigung. Der Nachweis ist im Motorfahrzeug mitzuführen.
 
 Anhang 2
 
@@ -1172,22 +1168,22 @@ Berechnungsmodell für den verbleibenden Anteil (76,5 %)
 [^28]: Aufgehoben durch Anhang Ziff. II 2 der Gütertransportverordnung vom 25. Mai 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 1859).
 [^29]: Fassung gemäss Ziff. I der V vom 27. Jan. 2016, in Kraft seit 1. März 2016 (AS 2016 513).
 [^30]: Fassung gemäss Ziff. I der V vom 27. Jan. 2016, in Kraft seit 1. März 2016 (AS 2016 513).
-[^31]: Fassung gemäss Ziff. I der V vom 9. März 2018, in Kraft seit 1. Mai 2018 (AS 2018 1521).
+[^31]: Fassung gemäss Ziff. I der V vom 20. Jan. 2021, in Kraft seit 1. Juli 2021 (AS 2021 55).
 [^32]: Fassung gemäss Ziff. I der V vom 9. März 2018, in Kraft seit 1. Mai 2018 (AS 2018 1521).
-[^33]: Ausdruck gemäss Ziff. I der V vom 9. März 2018, in Kraft seit 1. Mai 2018 (AS 2018 1521). Die Änderung wurde im ganzen Text berücksichtigt.
-[^34]: Fassung gemäss Ziff. I der V vom 27. Jan. 2016, in Kraft seit 1. März 2016 (AS 2016 513).
-[^35]: SR 741.11
-[^36]: SR 741.41
-[^37]: Fassung gemäss Ziff. I der V vom 27. Jan. 2016, in Kraft seit 1. März 2016 (AS 2016 513).
-[^38]: Eingefügt durch Ziff. I der V vom 27. Jan. 2016, in Kraft seit 1. März 2016 (AS 2016 513).
-[^39]: Eingefügt durch Ziff. I der V vom 9. März 2018, in Kraft seit 1. Mai 2018 (AS 2018 1521).
-[^40]: Fassung gemäss Ziff. I der V vom 1. Juni 2012, in Kraft seit 1. Juli 2012 (AS 2012 3423).
+[^33]: Fassung gemäss Ziff. I der V vom 20. Jan. 2021, in Kraft seit 1. Juli 2021 (AS 2021 55).
+[^34]: Ausdruck gemäss Ziff. I der V vom 9. März 2018, in Kraft seit 1. Mai 2018 (AS 2018 1521). Die Änderung wurde im ganzen Text berücksichtigt.
+[^35]: Fassung gemäss Ziff. I der V vom 27. Jan. 2016, in Kraft seit 1. März 2016 (AS 2016 513).
+[^36]: SR 741.11
+[^37]: SR 741.41
+[^38]: Fassung gemäss Ziff. I der V vom 27. Jan. 2016, in Kraft seit 1. März 2016 (AS 2016 513).
+[^39]: Eingefügt durch Ziff. I der V vom 27. Jan. 2016, in Kraft seit 1. März 2016 (AS 2016 513).
+[^40]: Eingefügt durch Ziff. I der V vom 9. März 2018, in Kraft seit 1. Mai 2018 (AS 2018 1521).
 [^41]: Fassung gemäss Ziff. I der V vom 1. Juni 2012, in Kraft seit 1. Juli 2012 (AS 2012 3423).
-[^42]: SR 741.41
-[^43]: SR 741.412
-[^44]: Eingefügt durch Ziff. I der V vom 1. Juni 2012, in Kraft seit 1. Juli 2012 (AS 2012 3423).
-[^45]: Eingefügt durch Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5947).
-[^46]: Fassung gemäss Ziff. I der V vom 23. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3275).
+[^42]: Fassung gemäss Ziff. I der V vom 1. Juni 2012, in Kraft seit 1. Juli 2012 (AS 2012 3423).
+[^43]: SR 741.41
+[^44]: SR 741.412
+[^45]: Eingefügt durch Ziff. I der V vom 1. Juni 2012, in Kraft seit 1. Juli 2012 (AS 2012 3423).
+[^46]: Eingefügt durch Ziff. I der V vom 23. Nov. 2011 (AS 2011 5947). Aufgehoben durch Ziff. I der V vom 20. Jan. 2021, mit Wirkung seit 1. Juli 2021 (AS 2021 55).
 [^47]: Eingefügt durch Ziff. I der V vom 1. Juni 2012 (AS 2012 3423). Aufgehoben durch Ziff. I der V vom 23. Sept. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 3275).
 [^48]: Fassung gemäss Ziff. I der V vom 9. März 2018, in Kraft seit 1. Mai 2018 (AS 2018 1521).
 [^49]: Fassung gemäss Ziff. I der V vom 27. Jan. 2016, in Kraft seit 1. März 2016 (AS 2016 513).
@@ -1259,6 +1255,3 @@ Berechnungsmodell für den verbleibenden Anteil (76,5 %)
 [^115]: Eingefügt durch Ziff. I der V vom 12. Sept. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 4695).
 [^116]: Eingefügt durch Ziff I der V vom 7. März 2008, in Kraft seit 1. April 2008 (AS 2008 769 1653).
 [^117]: SR 741.41
-[^118]: Verordnung vom 22. Okt. 1986 über die Abgasemissionen schwerer Motorwagen (AS 1986 1866, 1987 223, 1989 496, 1993 240, 1994 167, 1995 4425)
-[^119]: www.bafu.admin.ch/partikelfilterliste/index.html
-[^120]: Merkblatt betreffend den nachträglichen Einbau von Partikelfiltern vom 4. April 2006.
