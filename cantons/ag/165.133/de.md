@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "165.133"
 title: "Verordnung zum Einreihungsplan"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/193659/de"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/244009/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1542"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 zum Einreihungsplan (VEP)
-Vom 8. Juni 2011 (Stand 1. Januar 2018)
+Vom 8. Juni 2011 (Stand 1. Juli 2021)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 5 Abs. 4 des Dekrets über die Löhne des kantonalen Personals (Lohndekret) vom 30. November 1999 1)
@@ -58,8 +58,8 @@ Lohnstufe 16-18
 Lohnstufe 17-20
 13. Generalsekretär(in)
 Lohnstufe 20-20
-14. Staatsschreiber(in)
-Lohnstufe 22-22
+14. * Staatsschreiber(in)
+Lohnstufe 21-21
 b)
 Leitungsfunktionen auf der Sekundarstufe II und an höheren Fachschulen
 1.
@@ -73,7 +73,6 @@ Lohnstufe 18-18
 SAR 165.130
 
 * Änderungstabellen am Schluss des Erlasses
-2011/4-03
 
 1
 
@@ -206,7 +205,7 @@ Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. Sep
 sich bringen, treten am 1. Januar 2012 in Kraft.
 2
 Lohnkürzungen können die Departemente, die Staatskanzlei und die Justizbehörden mit der Gewährung des Besitzstands gemäss § 5a des Dekrets über die Löhne
-des kantonalen Personals (Lohndekret) vom 30. November 1999 1) abmildern.
+des kantonalen Personals (Lohndekret) vom 30. November 1999 2) abmildern.
 
 Aarau, 8. Juni 2011
 
@@ -216,7 +215,7 @@ DR. HOFMANN
 Staatsschreiber
 DR. GRÜNENFELDER
 
-1)
+2)
 
 SAR 165.130
 
@@ -226,56 +225,76 @@ SAR 165.130
 
 Änderungstabelle - Nach Beschluss
 Beschluss
+08.06.2011
 27.06.2012
 27.06.2012
 27.09.2017
+26.05.2021
 
 4
 
 Inkrafttreten
+01.09.2011
 01.01.2013
 01.01.2013
 01.01.2018
+01.07.2021
 
 Element
+Erlass
 § 1 Abs. 1, lit. e), 3.
 § 1 Abs. 1, lit. e), 4.
 § 1 Abs. 1, lit. e), 2.
+§ 1 Abs. 1, lit. a), 14.
 
 Änderung
+Erstfassung
 eingefügt
 eingefügt
 geändert
+geändert
 
 AGS Fundstelle
+2011/4-03
 2012/5-09
 2012/5-09
 2017/9-15
+2021/12-19
 
 165.133
 
 Änderungstabelle - Nach Paragraph
 Element
+Erlass
+§ 1 Abs. 1, lit. a), 14.
 § 1 Abs. 1, lit. e), 2.
 § 1 Abs. 1, lit. e), 3.
 § 1 Abs. 1, lit. e), 4.
 
 Beschluss
+08.06.2011
+26.05.2021
 27.09.2017
 27.06.2012
 27.06.2012
 
 Inkrafttreten
+01.09.2011
+01.07.2021
 01.01.2018
 01.01.2013
 01.01.2013
 
 Änderung
+Erstfassung
+geändert
 geändert
 eingefügt
 eingefügt
 
 AGS Fundstelle
+2011/4-03
+2021/12-19
 2017/9-15
 2012/5-09
 2012/5-09
