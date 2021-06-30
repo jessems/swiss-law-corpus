@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "BaB 162.100"
 title: "Ordnung betreffend die Anstellungsverhältnisse bei der Bürgergemeinde der Stadt Basel"
 lang: "de"
-version: "2017-09-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BaB%20162.100/versions/4212/show_as_json"
+version: "2021-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BaB%20162.100/versions/5310/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5113"
 format: "lexwork"
 ---
@@ -13,13 +13,13 @@ BaB 162.100
 
 Ordnung betreffend die Anstellungsverhältnisse bei der Bürgergemeinde der Stadt Basel
 
-(Anstellungsordnung)
+(Anstellungsordnung, AO[^1])
 
-Vom 28. April 1998 (Stand 1. September 2017)
+Vom 28. April 1998 (Stand 1. Juli 2021)
 
 Der Bürgergemeinderat der Stadt Basel erlässt,
 
-gestützt auf § 9 Abs. 1 Ziff. 6 des Gemeindegesetzes vom 17. Oktober 1984[^1] und § 11 Ziff. 7 der Gemeindeordnung der Bürgergemeinde der Stadt Basel vom 22. Oktober 1985[^2], die folgende Ordnung:
+gestützt auf § 9 Abs. 1 Ziff. 6 des Gemeindegesetzes vom 17. Oktober 1984[^2] und § 11 Ziff. 7 der Gemeindeordnung der Bürgergemeinde der Stadt Basel vom 22. Oktober 1985[^3], die folgende Ordnung:
 
 ###### § 1 \* Geltungsbereich
 
@@ -141,6 +141,12 @@ gestützt auf § 9 Abs. 1 Ziff. 6 des Gemeindegesetzes vom 17. Oktober 1984[^1] 
 <sup>1</sup> Bei Mutterschaft besteht Anspruch auf einen bezahlten Schwangerschafts- und Mutterschaftsurlaub, dessen Dauer sechzehn Wochen beträgt. \*
 
 <sup>2</sup> Es besteht Anspruch auf einen bezahlten Vaterschaftsurlaub innerhalb des ersten Lebensjahres des Kindes oder innerhalb des ersten Jahres der Adoption. Im gleichen Rahmen gewährt die Bürgergemeinde einen bezahlten Adoptionsurlaub. Der Bürgerrat legt die Anzahl Tage und die Dauer fest. \*
+
+###### § 17a \* Betreuungsurlaub
+
+<sup>1</sup> Der Mitarbeiterin oder dem Mitarbeiter wird ein bezahlter Betreuungsurlaub von maximal 14 Wochen gewährt, wenn ihr oder sein minderjähriges Kind wegen Krankheit oder Unfall gesundheitlich schwer beeinträchtigt ist.
+
+<sup>2</sup> Die Anspruchsvoraussetzungen bestimmen sich nach den massgebenden Bestimmungen des Bundesgesetzes über den Erwerbsersatz für Dienstleistende, bei Mutterschaft und bei Vaterschaft (Erwerbsersatzgesetz, EOG) vom 25. September 1952.
 
 ###### § 18 Bezahlte Absenzen \*
 
@@ -266,6 +272,7 @@ KB 06.05.1998
 | 28.03.2017 | 01.09.2017 | § 21 Abs. 3 | geändert | KB 24.05.2017 |
 | 28.03.2017 | 01.09.2017 | § 21 Abs. 4 | eingefügt | KB 24.05.2017 |
 | 28.03.2017 | 01.09.2017 | § 22 | Titel geändert | KB 24.05.2017 |
+| 22.06.2021 | 01.07.2021 | § 17a | eingefügt | KB 31.07.2021 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -302,6 +309,7 @@ KB 06.05.1998
 | § 17 | 16.09.2008 | 01.01.2009 | Titel geändert | - |
 | § 17 Abs. 1 | 14.06.2005 | 01.07.2005 | geändert | - |
 | § 17 Abs. 2 | 16.09.2008 | 01.01.2009 | eingefügt | - |
+| § 17a | 22.06.2021 | 01.07.2021 | eingefügt | KB 31.07.2021 |
 | § 18 | 16.09.2008 | 01.01.2009 | Titel geändert | - |
 | § 21 Abs. 1 | 28.03.2017 | 01.09.2017 | geändert | KB 24.05.2017 |
 | § 21 Abs. 2 | 28.03.2017 | 01.09.2017 | geändert | KB 24.05.2017 |
@@ -314,5 +322,6 @@ KB 06.05.1998
 | § 24 Abs. 1 | 16.09.2008 | 01.01.2009 | geändert | - |
 | § 27 | 16.09.2008 | 01.01.2009 | totalrevidiert | - |
 
-[^1]: SG 170.100.
-[^2]: BaB 111.100.
+[^1]: Fassung vom 22. Juni 2021, in Kraft seit 1. Juli 2021 (KB 31.07.2021)
+[^2]: SG 170.100.
+[^3]: BaB 111.100.
