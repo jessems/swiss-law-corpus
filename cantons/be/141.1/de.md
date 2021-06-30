@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "141.1"
 title: "Gesetz über die politischen Rechte"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/201944/de"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/207287/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22992"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Gesetz
 über die politischen Rechte (PRG)
-vom 05.06.2012 (Stand 01.01.2021)
+vom 05.06.2012 (Stand 01.07.2021)
 
 Der Grosse Rat des Kantons Bern,
 in Ausführung von Artikel 55 bis 63 sowie Artikel 73 und 85 der Kantonsverfassung1) und gestützt auf Artikel 6, Artikel 7 Absatz 1, 2 und 4, Artikel 8 Absatz 1,
@@ -914,13 +914,14 @@ Wer vor Ablauf der Amtsdauer von seinem Amt zurücktreten will, erklärt den
 Rücktritt schriftlich
 a
 b
-c
+c*
 d
 
 der Grossratspräsidentin oder dem Grossratspräsidenten zuhanden des
 Regierungsrates bei Mitgliedern des Grossen Rates,
 der Regierungspräsidentin oder dem Regierungspräsidenten bei Mitgliedern des Regierungsrates und bei bernischen Mitgliedern des Ständerates,
-der Justiz-, Gemeinde- und Kirchendirektion bei Regierungsstatthalterinnen und Regierungsstatthaltern,
+der Direktion für Inneres und Justiz bei Regierungsstatthalterinnen und
+Regierungsstatthaltern,
 der Staatskanzlei bei Mitgliedern des Bernjurassischen Rates.
 
 5.2 Verhältniswahlen (Proporzwahlen)
@@ -2860,6 +2861,10 @@ Inkrafttreten
 
 01.01.2021
 
+07.04.2021
+
+01.07.2021
+
 Element
 Art. 111 Abs. 1
 Art. 111 Abs. 1a
@@ -2887,6 +2892,7 @@ Art. A2-1 Abs. 1,
 26
 Art. A2-1 Abs. 1,
 39
+Art. 58 Abs. 2, c
 
 Änderung
 geändert
@@ -2942,6 +2948,10 @@ aufgehoben
 
 20-140
 
+geändert
+
+21-033
+
 141.1
 
 54
@@ -2966,6 +2976,7 @@ Art. 47 Abs. 2
 Art. 48 Abs. 3
 Art. 49 Abs. 2
 Art. 54 Abs. 4
+Art. 58 Abs. 2, c
 Art. 66 Abs. 5
 Art. 69
 Art. 73 Abs. 1
@@ -2989,7 +3000,6 @@ Art. 150 Abs. 1
 Art. 151
 Art. 151 Abs. 1
 Art. 152 Abs. 1
-Titel T1
 
 Beschluss
 05.06.2012
@@ -3010,7 +3020,7 @@ Beschluss
 19.11.2018
 19.11.2018
 19.11.2018
-19.11.2018
+07.04.2021
 19.11.2018
 19.11.2018
 19.11.2018
@@ -3054,7 +3064,7 @@ Inkrafttreten
 01.07.2019
 01.07.2019
 01.07.2019
-01.07.2019
+01.07.2021
 01.07.2019
 01.07.2019
 01.07.2019
@@ -3098,21 +3108,22 @@ geändert
 geändert
 aufgehoben
 eingefügt
-eingefügt
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-Titel geändert
 geändert
 eingefügt
 aufgehoben
 geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+Titel geändert
+geändert
+eingefügt
+aufgehoben
+geändert
 eingefügt
 geändert
 Titel geändert
@@ -3121,7 +3132,6 @@ geändert
 Titel geändert
 geändert
 geändert
-eingefügt
 
 BAG-Fundstelle
 13-68
@@ -3142,7 +3152,7 @@ BAG-Fundstelle
 19-035
 19-035
 19-035
-19-035
+21-033
 19-035
 19-035
 19-035
@@ -3169,6 +3179,7 @@ BAG-Fundstelle
 
 55
 Element
+Titel T1
 Art. T1-1
 Art. A1-1 Abs. 1,
 11
@@ -3199,17 +3210,21 @@ Art. A2-1 Abs. 1,
 141.1
 Beschluss
 19.11.2018
+19.11.2018
 28.11.2018
 
 Inkrafttreten
+01.07.2019
 01.07.2019
 01.01.2019
 
 Änderung
 eingefügt
+eingefügt
 aufgehoben
 
 BAG-Fundstelle
+19-035
 19-035
 18-100
 

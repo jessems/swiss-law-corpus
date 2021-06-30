@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "141.1"
 title: "Gesetz über die politischen Rechte"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/201944/fr"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/207287/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22992"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 sur les droits politiques (LDP)
-du 05.06.2012 (état au 01.01.2021)
+du 05.06.2012 (état au 01.07.2021)
 
 Le Grand Conseil du canton de Berne,
 en application des articles 55 à 63, 73 et 85 de la Constitution cantonale 1) et vu
@@ -927,13 +927,13 @@ L’élu ou l’élue qui entend démissionner avant la fin de la mandature adre
 une déclaration écrite
 a
 b
-c
+c*
 d
 
 au président ou à la présidente du Grand Conseil à l’intention du Conseilexécutif s’il ou elle est membre du Grand Conseil;
 au président ou à la présidente du gouvernement s’il ou elle est membre
 de celui-ci ou du Conseil des Etats;
-à la Direction de la justice, des affaires communales et des affaires ecclésiastiques s’il est préfet ou si elle est préfète;
+à la Direction de l’intérieur et de la justice s’il est préfet ou si elle est préfète;
 à la Chancellerie d’Etat s’il ou elle est membre du Conseil du Jura bernois.
 
 141.1
@@ -2861,11 +2861,13 @@ Entrée en vigueur
 06.11.2019
 06.11.2019
 16.12.2020
+07.04.2021
 
 01.01.2020
 01.01.2020
 01.01.2020
 01.01.2021
+01.07.2021
 
 Elément
 
@@ -2889,6 +2891,7 @@ Art. A2-1 al. 1, 18
 Art. A2-1 al. 1, 23
 Art. A2-1 al. 1, 26
 Art. A2-1 al. 1, 39
+Art. 58 al. 2, c
 
 modifié
 titre modifié
@@ -2918,11 +2921,13 @@ abrogé
 abrogé
 abrogé
 abrogé
+modifié
 
 19-067
 19-067
 19-067
 20-140
+21-033
 
 141.1
 
@@ -2951,6 +2956,7 @@ Art. 47 al. 2
 Art. 48 al. 3
 Art. 49 al. 2
 Art. 54 al. 4
+Art. 58 al. 2, c
 Art. 66 al. 5
 Art. 69
 Art. 73 al. 1
@@ -2973,7 +2979,6 @@ Art. 149 al. 2
 Art. 150 al. 1
 Art. 151
 Art. 151 al. 1
-Art. 152 al. 1
 
 05.06.2012
 19.11.2018
@@ -2993,7 +2998,7 @@ Art. 152 al. 1
 19.11.2018
 19.11.2018
 19.11.2018
-19.11.2018
+07.04.2021
 19.11.2018
 19.11.2018
 19.11.2018
@@ -3036,7 +3041,7 @@ Entrée en vigueur
 01.07.2019
 01.07.2019
 01.07.2019
-01.07.2019
+01.07.2021
 01.07.2019
 01.07.2019
 01.07.2019
@@ -3082,28 +3087,28 @@ modifié
 modifié
 abrogé
 introduit
-introduit
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-modifié
-titre modifié
 modifié
 introduit
 abrogé
 modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+titre modifié
+modifié
+introduit
+abrogé
+modifié
 introduit
 modifié
 titre modifié
 modifié
 modifié
 titre modifié
-modifié
 modifié
 
 13-68
@@ -3124,7 +3129,7 @@ modifié
 19-035
 19-035
 19-035
-19-035
+21-033
 19-035
 19-035
 19-035
@@ -3162,6 +3167,7 @@ Référence ROB
 
 19.11.2018
 19.11.2018
+19.11.2018
 28.11.2018
 05.06.2012
 05.06.2012
@@ -3170,11 +3176,13 @@ Référence ROB
 Entrée en vigueur
 01.07.2019
 01.07.2019
+01.07.2019
 01.01.2019
 01.11.2013
 01.11.2013
 01.01.2020
 
+Art. 152 al. 1
 Titre T1
 Art. T1-1
 Art. A1-1 al. 1, 11
@@ -3192,6 +3200,7 @@ Art. A2-1 al. 1, 39
 Art. A2-1 al. 1, 41
 Art. A2-1 al. 1, 43
 
+modifié
 introduit
 introduit
 abrogé
@@ -3199,6 +3208,7 @@ abrogé
 abrogé
 introduit
 
+19-035
 19-035
 19-035
 18-100
