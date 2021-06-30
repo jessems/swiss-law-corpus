@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "108.111"
 title: "Verordnung über die Archivierung"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/132496/de"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/242217/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23600"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Archivierung (ArchV)
-vom 04.11.2009 (Stand 01.01.2017)
+vom 04.11.2009 (Stand 01.07.2021)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 9 Absatz 2, 11, 15 Absatz 2 und 27 des Gesetzes vom 31.
@@ -37,19 +37,16 @@ die Aufbewahrung von Unterlagen von Privaten, soweit diese ihnen übertragene ö
 c
 die Aufgaben und die Benützung der Bestände des Staatsarchivs.
 2
-Die Justiz-, Gemeinde- und Kirchendirektion regelt durch Verordnung die Archivführung
-a
+Die Direktion für Inneres und Justiz regelt durch Verordnung die Archivführung *
+a * der dezentralen Verwaltung der Direktion für Inneres und Justiz,
 b
-
-der dezentralen Verwaltung der Justiz-, Gemeinde- und Kirchendirektion,
 der Gemeinden, ihrer Anstalten und von Körperschaften, die dem
 Gemeindegesetz vom 16. März 1998 (GG)2) unterstellt sind.
-
 Art. 2
 Beteiligung an interkantonalen Institutionen
 1
 Der Regierungsrat sorgt dafür, dass interkantonale Institutionen, an denen er
-beteiligt ist, archivrechtliche Normen im Sinn des Gesetzes über die Archivie rung beachten, insbesondere indem er bei der Schaffung solcher Institutionen
+beteiligt ist, archivrechtliche Normen im Sinn des Gesetzes über die Archivierung beachten, insbesondere indem er bei der Schaffung solcher Institutionen
 oder bei der Änderung ihrer Rechtsgrundlagen Bestimmungen im Sinn des Gesetzes über die Archivierung beantragt für Anbietungspflicht, Recht auf Benützung und Rechte der betroffenen Personen.
 1)
 
@@ -75,13 +72,18 @@ a
 b
 
 Struktur (Gliederung, Layout, Format usw.),
-Verarbeitungskontext (Personen, beteiligte Stellen, Ausgabegeräte, Transaktionen usw.),
+Verarbeitungskontext (Personen, beteiligte
+Transaktionen usw.),
 c
 Angaben zum Inhalt.
 3
 Unterlagen aus elektronischen Systemen sind
 a
 b
+
+Stellen,
+
+Ausgabegeräte,
 
 Unterlagen, welche als Zwischen-, Neben- oder Endprodukte elektronischer Verarbeitungsprozesse erzeugt werden und in digitaler oder analoger Form vorliegen können,
 Unterlagen, die ausschliesslich in digitaler Form zugänglich und nur mittels elektronischer Hilfsmittel lesbar sind (digitale Unterlagen).
@@ -146,7 +148,7 @@ die gesetzlichen und administrativen Aufbewahrungsfristen,
 für anbietepflichtige Behörden die Bewertung der Unterlagen durch das
 Staatsarchiv.
 3
-Die Systematik für die Ordnung der Unterlagen bildet in der Regel die Aufga benbereiche der Behörde ab. Die Systematik soll möglichst einfach, eindeutig
+Die Systematik für die Ordnung der Unterlagen bildet in der Regel die Aufgabenbereiche der Behörde ab. Die Systematik soll möglichst einfach, eindeutig
 und sachgerecht sein.
 Art. 7
 Registratur
@@ -218,9 +220,7 @@ und Aufbewahrung ihrer Unterlagen und Findmittel durch Direktionsverordnung.
 Art. 13
 Koordination mit dem Staatsarchiv
 1
-Die anbietepflichtigen Behörden sprechen sich bei der Anlage der Archivpläne
-und Findmittel mit dem Staatsarchiv ab, so dass diese später im Staatsarchiv
-möglichst unverändert übernommen und für das Auffinden der zugehörigen Unterlagen weiterverwendet werden können.
+Die anbietepflichtigen Behörden sprechen sich bei der Anlage der Archivpläne und Findmittel mit dem Staatsarchiv ab, so dass diese später im Staatsarchiv möglichst unverändert übernommen und für das Auffinden der zugehörigen Unterlagen weiterverwendet werden können.
 
 5
 
@@ -299,8 +299,8 @@ Die anbietepflichtigen Behörden sind für die Überführung des Archivguts vera
 Das Staatsarchiv erstellt einen Ablieferungsbericht über die abgelieferten Unterlagen. Dieser dient der abliefernden Behörde als Quittung.
 5
 
-Es erlässt Weisungen über die Einzelheiten der Anbietepflicht und der Ablieferung. Weisungen über die elektronische Archivierung werden in Absprache mit
-dem Amt für Informatik und Organisation erlassen.
+Es erlässt Weisungen über die Einzelheiten der Anbietepflicht und der Ablieferung. Weisungen über die elektronische Archivierung werden in Absprache
+mit dem Amt für Informatik und Organisation erlassen.
 
 4 Aufgaben des Staatsarchivs
 Art. 18
@@ -318,23 +318,22 @@ seiner Möglichkeiten in ihren Forschungen.
 4
 
 Aufträge für Nachforschungen nimmt es nur von der Staatskanzlei, dem Regierungsrat und dem Grossen Rat entgegen.
+
+7
+
+108.111
+
 Art. 19
 Archivierung von elektronischen Unterlagen
 1
 Das Staatsarchiv führt ein zentrales Archiv für die dauernde Archivierung von
 elektronischen Unterlagen. Es wird vom Amt für Informatik und Organisation
 beraten.
-
-7
-
-108.111
-
 Art. 20
 Fachaufsicht
 1
 Das Staatsarchiv beaufsichtigt die historische Abteilung der Gemeindearchive
-sowie die Archive der dezentralen kantonalen Verwaltung der Justiz-,
-Gemeinde- und Kirchendirektion in Zusammenarbeit mit dieser Direktion.
+sowie die Archive der dezentralen kantonalen Verwaltung der Direktion für Inneres und Justiz in Zusammenarbeit mit dieser Direktion. *
 2
 
 Es ist das kantonale Fachorgan für die Gemeindeaufsicht in Archivsachen.
@@ -367,6 +366,11 @@ Einsichtnahme zur Verfügung stehen.
 
 Von der Bekanntgabe im Internet ist abzusehen, wenn Berechtigte ein entgegenstehendes, überwiegendes privates oder öffentliches Interesse glaubhaft
 machen.
+
+108.111
+
+8
+
 Art. 24
 
 Beschränkung der Einsichtnahme aus konservatorischen Gründen
@@ -374,11 +378,6 @@ Beschränkung der Einsichtnahme aus konservatorischen Gründen
 Das Staatsarchiv kann die Einsichtnahme in bestimmte Kategorien von Archivgut oder in einzelne Unterlagen beschränken oder verweigern, wenn das
 betroffene Archivgut wegen seines Alters und seiner Beschaffenheit nicht oder
 nur unter besonderen Schutzmassnahmen vorgeführt werden kann.
-
-108.111
-
-8
-
 Art. 25
 
 Beschränkung der Einsichtnahme wegen unverhältnismässigen
@@ -396,7 +395,7 @@ Art. 26
 Bekanntgabe von Daten aus Kirchenbüchern
 1
 Das Staatsarchiv ist ermächtigt, Privaten Daten aus Kirchenbüchern bekannt
-zu geben (Art. 11 des Datenschutzgesetzes vom 19. Februar 1986 [KDSG] 1)).
+zu geben (Art. 11 des Datenschutzgesetzes vom 19. Februar 1986 [KDSG]3)).
 Sie können auch Kopien der Kirchenbücher erwerben.
 Art. 27
 Ausleihe
@@ -404,8 +403,7 @@ Ausleihe
 Das Staatsarchiv kann Archivgut an Behörden der Kantonsverwaltung ausleihen.
 2
 
-Zum Zwecke wissenschaftlicher Forschung kann es Archivgut auch an andere
-Archive ausleihen, sofern diese für eine sachgemässe Behandlung Garantie
+Zum Zwecke wissenschaftlicher Forschung kann es Archivgut auch an andere Archive ausleihen, sofern diese für eine sachgemässe Behandlung Garantie
 bieten.
 3
 
@@ -415,11 +413,21 @@ a
 b
 c
 
+3)
+
 keine konservatorischen Bedenken bestehen,
 am Ausstellungsort die erforderliche Sicherheit garantiert wird und
 der angestrebte Zweck nicht mit Hilfe von Kopien und dergleichen erreicht
 werden kann.
+
+BSG 152.04
+
+9
+
+108.111
+
 4
+
 Historisch besonders wertvolle Unterlagen, wie Ratsmanuale, Protokolle, Urbare, Bücher wichtiger Bandserien, Urkunden, Pläne, Register, werden in der
 Regel nicht ausgeliehen. Ausnahmen können in besonderen Fällen gewährt
 werden, namentlich für Ausstellungen von erheblicher Bedeutung.
@@ -428,15 +436,6 @@ Veröffentlichungen
 1
 Bei der Publikation von Archivgut aus den Beständen des Staatsarchivs ist
 ein Hinweis auf die Herkunft (Staatsarchiv des Kantons Bern) anzubringen.
-
-1)
-
-BSG 152.04
-
-9
-
-108.111
-
 Art. 29
 Reproduktionen
 1
@@ -465,23 +464,20 @@ Benützerinnen und Benützer, die dem Benützungsreglement oder den Weisungen de
 können durch die Staatsarchivarin bzw. den Staatsarchivar von der weiteren
 Benützung ausgeschlossen werden.
 
+108.111
+
+10
+
 6. Übergangs- und Schlussbestimmungen
 Art. 32
 Übergangsbestimmung
 1
 Für die Archivierung der Unterlagen der erstinstanzlichen Gerichte und der
 Untersuchungsrichterämter bleiben die Bestimmungen der Verordnung vom 6.
-August 1943 über die Bezirksarchive 1) bis zum Inkrafttreten der in Artikel 12
+August 1943 über die Bezirksarchive4) bis zum Inkrafttreten der in Artikel 12
 ArchG vorgesehenen Reglemente des Obergerichts und der Generalstaatsanwaltschaft anwendbar.
-
-1)
-
-BSG 421.211
-
-108.111
 Art. 33
 
-10
 Änderung von Erlassen
 
 1
@@ -489,8 +485,8 @@ Art. 33
 1.
 2.
 
-Verordnung vom 18. Oktober 1995 über die Organisation und die Aufgaben der Staatskanzlei (Organisationsverordnung STA, OrV STA)2):
-Gemeindeverordnung vom 16. Dezember 1998 (GV) 3):
+Verordnung vom 18. Oktober 1995 über die Organisation und die Aufgaben der Staatskanzlei (Organisationsverordnung STA, OrV STA)5):
+Gemeindeverordnung vom 16. Dezember 1998 (GV)6):
 
 Art. 34
 Aufhebung von Erlassen
@@ -510,9 +506,11 @@ Diese Verordnung tritt am 1. Januar 2010 in Kraft.
 
 Bern, 4. November 2009
 
-2)
-3)
+4)
+5)
+6)
 
+BSG 421.211
 BSG 152.211
 BSG 170.111
 
@@ -530,23 +528,35 @@ Beschluss
 19.02.2014
 09.11.2016
 09.11.2016
+07.04.2021
+07.04.2021
+07.04.2021
 
 Inkrafttreten
 01.01.2010
 01.06.2014
 01.01.2017
 01.01.2017
+01.07.2021
+01.07.2021
+01.07.2021
 
 Element
 Erlass
 Art. 11 Abs. 1
 Art. 21
 Art. 21 Abs. 1
+Art. 1 Abs. 2
+Art. 1 Abs. 2, a
+Art. 20 Abs. 1
 
 Änderung
 Erstfassung
 aufgehoben
 Titel geändert
+geändert
+geändert
+geändert
 geändert
 
 BAG-Fundstelle
@@ -554,6 +564,9 @@ BAG-Fundstelle
 14-28
 16-074
 16-074
+21-033
+21-033
+21-033
 
 108.111
 
@@ -562,30 +575,45 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 1 Abs. 2
+Art. 1 Abs. 2, a
 Art. 11 Abs. 1
+Art. 20 Abs. 1
 Art. 21
 Art. 21 Abs. 1
 
 Beschluss
 04.11.2009
+07.04.2021
+07.04.2021
 19.02.2014
+07.04.2021
 09.11.2016
 09.11.2016
 
 Inkrafttreten
 01.01.2010
+01.07.2021
+01.07.2021
 01.06.2014
+01.07.2021
 01.01.2017
 01.01.2017
 
 Änderung
 Erstfassung
+geändert
+geändert
 aufgehoben
+geändert
 Titel geändert
 geändert
 
 BAG-Fundstelle
 09-137
+21-033
+21-033
 14-28
+21-033
 16-074
 16-074
