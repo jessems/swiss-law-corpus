@@ -4,8 +4,8 @@ sr: "0.632.316.821"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/605"
 title: "Accord de libre-échange du 17 décembre 2009 entre les Etats de l'AELE et la République de Serbie (avec annexes, prot. et décl.)"
 lang: "fr"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/605/20200101/fr/xml/fedlex-data-admin-ch-eli-cc-2010-605-20200101-fr-xml-1.xml"
+version: "2021-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/605/20210701/fr/xml/fedlex-data-admin-ch-eli-cc-2010-605-20210701-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification suisse déposé le 15 avril 2010
 
 Entré en vigueur pour la Suisse le 1<sup>er</sup> octobre 2010
 
-(Etat le 1<sup>er</sup> janvier 2020)
+(Etat le 1<sup>er</sup> juillet 2021)
 
 *Préambule*[^2]
 
@@ -713,7 +713,13 @@ Appendix 4B to Protocol B – Text of the invoice declaration EUR-MED
 
 Appendix 5 to Protocol B – List of countries or territories participating in the Euro-Mediterranean Partnership based on the Barcelona Declaration
 
-***Joint committee***Decision No 1-12 - Rules of Procedure
+***Joint committee***
+
+Decision No 1-12 - Rules of Procedure
+
+Decision No 2-18 Amending Annex IV
+
+Decision No 1-18 Amending Protocol B
 
 [^1]: Art. 1 al. 1 let. a de l’AF du 15 mars 2010 (RO 2010 4135)
 [^2]: Nouvelle teneur selon l’art. 1 du Prot. du 20 mai 2015, approuvé par l’Ass. féd. le 17 mars 2016, en vigueur pour la Suisse depuis le 1er fév. 2017 (RO 2017 455 453; FF 2016 727).
@@ -750,4 +756,4 @@ Appendix 5 to Protocol B – List of countries or territories participating in t
 [^33]: Nouvelle référence selon l’art. 4 du Prot. du 20 mai 2015, approuvé par l’Ass. féd. le 17 mars 2016, en vigueur pour la Suisse depuis le 1er fév. 2017 (RO 2017 455 453; FF 2016 727).
 [^34]: Aux fins du présent chapitre, les termes «Partie» et «partie au différend» sont utilisés indépendamment de savoir si deux ou plusieurs Parties sont impliquées dans le différend.
 [^35]: RS 0.632.20, Annexe 2
-[^36]: Ces documents ne sont pas publiés au RO (RO 2019 5057). Ils ne sont disponibles qu’en anglais. Consultation sur le site Internet du Secrétariat de l’AELE: www.efta.int/free-trade/Free-Trade-Agreement/Serbia.
+[^36]: Ces documents ne sont pas publiés au RO (RO 2019 5057; 2021 335). Ils peuvent être obtenus en version originale anglaise auprès de l’Office fédéral des constructions et de la logistique, Diffusions publications, 3003 Berne, et sont disponibles sur le site Internet du Secrétariat de l’AELE: www.efta.int/free-trade/Free-Trade-Agreement/Serbia.
