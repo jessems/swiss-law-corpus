@@ -4,8 +4,8 @@ sr: "361.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/23"
 title: "Ordonnance du 6 décembre 2013 sur le traitement des données signalétiques biométriques"
 lang: "fr"
-version: "2021-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/23/20210401/fr/xml/fedlex-data-admin-ch-eli-cc-2014-23-20210401-fr-xml-1.xml"
+version: "2021-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/23/20210701/fr/xml/fedlex-data-admin-ch-eli-cc-2014-23-20210701-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance<br>sur le traitement des données signalétiques biométriques
 
-du 6 décembre 2013 (Etat le 1<sup>er</sup> avril 2021)
+du 6 décembre 2013 (Etat le 1<sup>er</sup> juillet 2021)
 
 Le Conseil fédéral suisse,
 
@@ -52,13 +52,14 @@ Les services compétents de fedpol traitent des données signalétiques lorsqu�
 - d. comparaison des données signalétiques qui leur sont fournies avec celles qui sont contenues dans leurs propres fichiers;
 - e. communication du résultat de la comparaison à l’autorité requérante, à d’autres autorités de poursuite pénale enquêtant sur la même personne ainsi qu’à d’autres autorités devant connaître l’identité de la personne concernée pour accomplir leurs tâches légales;
 - f. établissement de statistiques sur les résultats;
-- g. mise à disposition des données dactyloscopiques existantes aux autorités mentionnées à l’art. 4 dans la mesure où elles ont demandé ces données dans le cas d’espèce et que ces données sont indispensables à l’accomplissement de leurs tâches.
+- g. mise à disposition des données dactyloscopiques existantes aux autorités mentionnées à l’art. 4 dans la mesure où elles ont demandé ces données dans le cas d’espèce et que ces données sont indispensables à l’accomplissement de leurs tâches;
+- h.[^5] transmission automatisée des données signalétiques biométriques à la partie nationale du Système d’information Schengen (N-SIS).
 
-<sup>2</sup> Les services compétents selon l’al. 1 doivent être accrédités conformément à la norme ISO/IEC 17025[^5].
+<sup>2</sup> Les services compétents selon l’al. 1 doivent être accrédités conformément à la norme ISO/IEC 17025[^6].
 
-###### Art. 3a[^6] Compétence du SEM
+###### Art. 3a[^7] Compétence du SEM
 
-Le SEM peut livrer les données signalétiques biométriques de manière automatisée à la partie nationale du Système d’information Schengen (N-SIS) à partir d’AFIS et du système d’information central sur la migration (SYMIC) du SEM, lors de signalements aux fins de non admission et d’interdiction de séjour.
+Lors de signalements aux fins de non-admission et d’interdiction de séjour, le SEM peut livrer de manière automatisée au N-SIS les empreintes digitales et les images faciales à partir du AFIS. La personne concernée est informée de l’utilisation de ces données conformément à l’art. 14 de la loi fédérale du 19 juin 1992 sur la protection des données (LPD)[^8].
 
 ###### Art. 4 Autorités requérantes
 
@@ -67,7 +68,7 @@ Le SEM peut livrer les données signalétiques biométriques de manière automat
 Les autorités suivantes peuvent faire comparer des données signalétiques biométriques par le service chargé de la gestion d’AFIS:
 
 - a. les services de fedpol chargés de tâches de police judiciaire au niveau fédéral et de coopération policière internationale;
-- b.[^7] les services du SEM chargés de l’identification des requérants d’asile et des personnes à protéger, de l’examen des conditions d’entrée et des procédures relevant du droit des étrangers;
+- b.[^9] les services du SEM chargés de l’identification des requérants d’asile et des personnes à protéger, de l’examen des conditions d’entrée et des procédures relevant du droit des étrangers;
 - c. le service de l’Office fédéral de la justice chargé de l’entraide judiciaire internationale;
 - d. les services de l’Administration fédérale des douanes chargés de l’identification de personnes;
 - e. les représentations suisses à l’étranger chargées de délivrer des visas;
@@ -79,13 +80,13 @@ Les autorités suivantes peuvent faire comparer des données signalétiques biom
 
 ###### Art. 5 Droits des personnes concernées
 
-<sup>1</sup> Les droits des personnes concernées, notamment le droit d’être renseigné et le droit à la rectification ou à la destruction de données, sont régis par la loi fédérale du 19 juin 1992 sur la protection des données (LPD)[^8].
+<sup>1</sup> Les droits des personnes concernées, notamment le droit d’être renseigné et le droit à la rectification ou à la destruction de données, sont régis par la LPD[^10].[^11]
 
 <sup>2</sup> Si une personne concernée veut faire valoir son droit, elle doit justifier de son identité et déposer une demande écrite à fedpol.
 
 ###### Art. 6 Archivage des données
 
-La remise des données du système d’information aux Archives fédérales est régie par l’art. 21 LPD[^9] et par la loi fédérale du 26 juin 1998 sur l’archivage[^10].
+La remise des données du système d’information aux Archives fédérales est régie par l’art. 21 LPD[^12] et par la loi fédérale du 26 juin 1998 sur l’archivage[^13].
 
 # Section 2 AFIS
 
@@ -107,7 +108,7 @@ Sont enregistrées dans AFIS après comparaison:
 
 - a.
   les données signalétiques biométriques saisies:
-  - 1. aux fins de l’établissement de l’identité de personnes durant la procédure préliminaire conformément au code de procédure pénale[^11],
+  - 1. aux fins de l’établissement de l’identité de personnes durant la procédure préliminaire conformément au code de procédure pénale[^14],
   - 2. dans le cadre d’investigations visant à élucider une infraction, ou
   - 3. par des autorités policières suisses ou étrangères dans le cadre de l’assistance administrative internationale;
 - b.
@@ -154,14 +155,14 @@ Des données pseudonymisées peuvent être traitées à des fins de planificatio
 
 La sécurité des données est garantie par:
 
-- a. l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^12];
-- b.[^13] l’ordonnance du 27 mai 2020 sur les cyberrisques[^14].
+- a. l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^15];
+- b.[^16] l’ordonnance du 27 mai 2020 sur les cyberrisques[^17].
 
 # Section 3 Traitement des données dans d’autres systèmes d’information
 
 ###### Art. 15
 
-<sup>1</sup> Le numéro de contrôle du processus, ainsi que les données personnelles correspondantes ou les données relatives au cas, sont traités dans IPAS ou dans le SYMIC.[^15]
+<sup>1</sup> Le numéro de contrôle du processus, ainsi que les données personnelles correspondantes ou les données relatives au cas, sont traités dans IPAS ou dans le SYMIC.[^18]
 
 <sup>2</sup> Le service chargé de la gestion d’AFIS relie le numéro de contrôle du processus aux autres données personnelles ou relatives à une trace contenues dans IPAS ou dans le SYMIC.
 
@@ -225,13 +226,13 @@ Le service chargé de la gestion d’AFIS efface les données signalétiques bio
 - d. un an après le non-lieu;
 - e. cinq ans après l’expiration du délai d’épreuve lorsqu’il s’agit d’une peine assortie du sursis ou du sursis partiel;
 - f. cinq ans après le paiement d’une amende ou d’une peine pécuniaire, après la cessation d’un travail d’intérêt général ou après l’exécution d’une peine de substitution;
-- g. cinq ans après une réprimande, la fin d’une prestation personnelle ou le paiement d’une amende au sens des art. 22 à 24 du droit pénal des mineurs du 20 juin 2003 (DPMin)[^16];
+- g. cinq ans après une réprimande, la fin d’une prestation personnelle ou le paiement d’une amende au sens des art. 22 à 24 du droit pénal des mineurs du 20 juin 2003 (DPMin)[^19];
 - h. cinq ans après l’expiration du délai d’épreuve en cas de sursis à l’exécution d’une amende, d’une prestation personnelle ou d’une privation de liberté au sens de l’art. 35 DPMin;
 - i. cinq ans après l’exécution d’une mesure de protection au sens des art. 12 à 14 DPMin;
 - j. dix ans après l’exécution d’une privation de liberté au sens de l’art. 25 DPMin;
 - k. dix ans après la cessation d’un placement au sens de l’art. 15 DPMin;
-- l.[^17] dix ans après la fin d’une interdiction d’exercer une activité au sens de l’art. 67 du code pénal, de l’art. 50 du code pénal militaire du 13 juin 1927 (CPM)[^18] ou de l’art. 16*a*, al. 1, DPMin;
-- m.[^19] dix ans après la fin d’une interdiction de contact ou d’une interdiction géographique au sens de l’art. 67*b* du code pénal, de l’art. 50*b* CPM ou de l’art. 16*a*, al. 2, DPMin.
+- l.[^20] dix ans après la fin d’une interdiction d’exercer une activité au sens de l’art. 67 du code pénal, de l’art. 50 du code pénal militaire du 13 juin 1927 (CPM)[^21] ou de l’art. 16*a*, al. 1, DPMin;
+- m.[^22] dix ans après la fin d’une interdiction de contact ou d’une interdiction géographique au sens de l’art. 67*b* du code pénal, de l’art. 50*b* CPM ou de l’art. 16*a*, al. 2, DPMin.
 
 <sup>2</sup> Dans les cas visés à l’al. 1, let. c et d, les données ne sont pas effacées lorsque l’acquittement ou le non-lieu a été décidé pour cause d’irresponsabilité de l’auteur.
 
@@ -242,7 +243,7 @@ Toutes les données qui n’ont pas été effacées en vertu de l’al. 1 sont e
 - a. 30 ans après la saisie signalétique;
 - b. en cas de matériel signalétique étranger, 30 ans après sa saisie dans IPAS.
 
-<sup>4</sup> Lorsque la personne purge une peine privative de liberté, est internée, se voit appliquer une mesure thérapeutique ou a été expulsée au sens de l’art. 66*a* ou 66*a*<sup>bis</sup> du code pénal[^20] ou 49*a* ou 49*a*<sup>bis</sup> du code pénal militaire du 13 juin 1927[^21], fedpol efface ses données 20 ans après la libération de la peine privative de liberté ou de l’internement, ou après la fin de la mesure thérapeutique en question ou de la durée d’expulsion.[^22]
+<sup>4</sup> Lorsque la personne purge une peine privative de liberté, est internée, se voit appliquer une mesure thérapeutique ou a été expulsée au sens de l’art. 66*a* ou 66*a*<sup>bis</sup> du code pénal[^23] ou 49*a* ou 49*a*<sup>bis</sup> du code pénal militaire du 13 juin 1927[^24], fedpol efface ses données 20 ans après la libération de la peine privative de liberté ou de l’internement, ou après la fin de la mesure thérapeutique en question ou de la durée d’expulsion.[^25]
 
 ###### Art. 18 Détails de l’effacement
 
@@ -290,13 +291,13 @@ Les autorités suivantes avertissent le service chargé de la gestion d’AFIS l
 
 ###### Art. 23 Traitement des communications d’effacement
 
-Le service chargé de la gestion d’AFIS efface conformément à la communication prévue à l’art. 22 les données dans le système IPAS en vertu de l’art. 9 de l’ordonnance IPAS du 15 octobre 2008[^23]. Parallèlement, il fait effacer les données signalétiques biométriques dans AFIS.
+Le service chargé de la gestion d’AFIS efface conformément à la communication prévue à l’art. 22 les données dans le système IPAS en vertu de l’art. 9 de l’ordonnance IPAS du 15 octobre 2008[^26]. Parallèlement, il fait effacer les données signalétiques biométriques dans AFIS.
 
 # Section 6 Dispositions finales
 
 ###### Art. 24 Abrogation d’un autre acte
 
-L’ordonnance du 21 novembre 2001 sur le traitement des données signalétiques biométriques[^24] est abrogée.
+L’ordonnance du 21 novembre 2001 sur le traitement des données signalétiques biométriques[^27] est abrogée.
 
 ###### Art. 25 Modification d’autres actes
 
@@ -320,30 +321,33 @@ Annexe
 
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
 
-…[^25]
+…[^28]
 
 [^1]: RS 311.0
 [^2]: Nouvelle teneur selon le ch. I 2 de l’O du 3 avr. 2019 sur la livraison de données biométriques et sur les accès dans le domaine migratoire au N-SIS, en vigueur depuis le 6 mai 2019 (RO 2019 1257).
 [^3]: RS 142.201
 [^4]: RS 631.01
-[^5]: ISO/IEC 17025: 2005 Exigences générales concernant la compétence des laboratoires d’étalonnages et d’essais. La norme peut être consultée gratuitement auprès de fedpol ou obtenue auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
-[^6]: Introduit par le ch. I 2 de l’O du 3 avr. 2019 sur la livraison de données biométriques et sur les accès dans le domaine migratoire au N-SIS, en vigueur depuis le 6 mai 2019 (RO 2019 1257).
-[^7]: Nouvelle teneur selon le ch. I 2 de l’O du 3 avr. 2019 sur la livraison de données biométriques et sur les accès dans le domaine migratoire au N-SIS, en vigueur depuis le 6 mai 2019 (RO 2019 1257).
+[^5]: Introduite par le ch. III de l’O du 11 juin 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 368).
+[^6]: ISO/IEC 17025: 2005 Exigences générales concernant la compétence des laboratoires d’étalonnages et d’essais. La norme peut être consultée gratuitement auprès de fedpol ou obtenue auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
+[^7]: Introduit par le ch. I 2 de l’O du 3 avr. 2019 sur la livraison de données biométriques et sur les accès dans le domaine migratoire au N-SIS, en vigueur depuis le 6 mai 2019 (RO 2019 1257). Nouvelle teneur selon le ch. III de l’O du 11 juin 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 368).
 [^8]: RS 235.1
-[^9]: RS 235.1
-[^10]: RS 152.1
-[^11]: RS 312.0
-[^12]: RS 235.11
-[^13]: Nouvelle teneur selon l’annexe ch. 20 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
-[^14]: RS 120.73
-[^15]: Nouvelle teneur selon le ch. I 2 de l’O du 3 avr. 2019 sur la livraison de données biométriques et sur les accès dans le domaine migratoire au N-SIS, en vigueur depuis le 6 mai 2019 (RO 2019 1257).
-[^16]: RS 311.1
-[^17]: Introduite par le ch. I de l’O du 28 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4479).
-[^18]: RS 321.0
-[^19]: Introduite par le ch. I de l’O du 28 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4479).
-[^20]: RS 311.0
+[^9]: Nouvelle teneur selon le ch. I 2 de l’O du 3 avr. 2019 sur la livraison de données biométriques et sur les accès dans le domaine migratoire au N-SIS, en vigueur depuis le 6 mai 2019 (RO 2019 1257).
+[^10]: RS 235.1
+[^11]: Nouvelle teneur selon le ch. III de l’O du 11 juin 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 368).
+[^12]: RS 235.1
+[^13]: RS 152.1
+[^14]: RS 312.0
+[^15]: RS 235.11
+[^16]: Nouvelle teneur selon l’annexe ch. 20 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
+[^17]: RS 120.73
+[^18]: Nouvelle teneur selon le ch. I 2 de l’O du 3 avr. 2019 sur la livraison de données biométriques et sur les accès dans le domaine migratoire au N-SIS, en vigueur depuis le 6 mai 2019 (RO 2019 1257).
+[^19]: RS 311.1
+[^20]: Introduite par le ch. I de l’O du 28 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4479).
 [^21]: RS 321.0
-[^22]: Nouvelle teneur selon le ch. I 12 de l’O du 1er fév. 2017 sur la mise en oeuvre de l’expulsion pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
-[^23]: RS 361.2
-[^24]: [RO 2002 171, 2004 2577 4813 annexe ch. 11, 2006 957 1945 annexe 3 ch. 7, 2008 4943 I 13]
-[^25]: Les mod. peuvent être consultées au RO 2014 163.
+[^22]: Introduite par le ch. I de l’O du 28 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4479).
+[^23]: RS 311.0
+[^24]: RS 321.0
+[^25]: Nouvelle teneur selon le ch. I 12 de l’O du 1er fév. 2017 sur la mise en oeuvre de l’expulsion pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
+[^26]: RS 361.2
+[^27]: [RO 2002 171, 2004 2577 4813 annexe ch. 11, 2006 957 1945 annexe 3 ch. 7, 2008 4943 I 13]
+[^28]: Les mod. peuvent être consultées au RO 2014 163.
