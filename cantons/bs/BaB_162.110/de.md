@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "BaB 162.110"
 title: "Reglement zur Anstellungsordnung"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/206493/de"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/207966/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5129"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Anstellungsordnung: Reglement
 BaB 162.110
 
 Reglement zur Anstellungsordnung
-Vom 12. Januar 1999 (Stand 1. Januar 2021)
+Vom 12. Januar 1999 (Stand 1. Juli 2021)
 Der Bürgerrat der Stadt Basel erlässt in Ausführung von § 28 der Ordnung betreffend die Anstellungsverhältnisse bei der Bürgergemeinde der Stadt Basel (Anstellungsordnung, AO) vom 28. April
 1998 1) folgendes Reglement:
 
@@ -480,7 +480,7 @@ Vom jährlichen Ferienanspruch kann jeweils höchstens eine Woche als Ferienguth
 
 § 26 43)
 
-Kürzung bei langer Abwesenheit infolge Krankheit, Unfall, Schwangerschaft/Mutterschaft, Militär, Zivildienst
+Kürzung bei langer Abwesenheit 44)
 
 Bei einer Abwesenheit bis zu einem Monat innerhalb eines Kalenderjahres wird der Ferienanspruch
 nicht gekürzt.
@@ -490,9 +490,11 @@ Feriendauer für jeden vollen Monat um ein Zwölftel.
 3
 Es bleibt jedoch ein jährlicher Ferienanspruch von mindestens einer Woche erhalten.
 4
-Die Ferien werden nicht gekürzt, wenn eine Mitarbeiterin wegen Schwangerschaft bis zu drei Monaten an der Arbeitsleistung verhindert ist und für die Zeit, in welcher sie die Mutterschaftsentschädi gung im Sinne des Erwerbsersatzgesetzes bezogen hat.
-5
-Bei teilweiser Arbeitsunfähigkeit können die Ferien nur im Umfang des vertraglich festgelegten Pensums bezogen werden.
+Die Ferien werden nicht gekürzt: 45)
+a) 46)
+wenn eine Mitarbeiterin wegen Schwangerschaft bis zu drei Monaten an der Arbeitsleistung verhindert ist und für die Zeit, in welcher sie die Mutterschaftsentschädigung im
+Sinn des Bundesgesetzes über den Erwerbsersatz für Dienstleistende, bei Mutterschaft
+und bei Vaterschaft (Erwerbsersatzgesetz, EOG) vom 25. September 1952 bezogen hat;
 1
 
 37)
@@ -502,6 +504,9 @@ Bei teilweiser Arbeitsunfähigkeit können die Ferien nur im Umfang des vertragl
 41)
 42)
 43)
+44)
+45)
+46)
 
 § 23 Titel in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
 § 23 Abs. 1 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
@@ -510,14 +515,27 @@ Bei teilweiser Arbeitsunfähigkeit können die Ferien nur im Umfang des vertragl
 § 25 Abs. 1 aufgehoben durch BB vom 18. 12. 2001 (wirksam seit 1. 1. 2002, publiziert am 26. 1. 2002); dadurch wurden die bisherigen Abs. 2 4 zu Abs. 1 - 3.
 § 25 Abs. 4 beigefügt durch BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
 § 26 samt Titel in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
+Fassung vom 4. Mai 2021, in Kraft seit 1. Juli 2021 (KB 31.07.2021)
+Fassung vom 4. Mai 2021, in Kraft seit 1. Juli 2021 (KB 31.07.2021)
+Eingefügt am 4. Mai 2021, in Kraft seit 1. Juli 2021 (KB 31.07.2021)
 
 6
 
 Anstellungsordnung: Reglement
 
+b) 47)
+c) 48)
+
 BaB 162.110
 
-11. Schwangerschafts- und Mutterschaftsurlaub (§ 17 AO)
+für die Zeit, in welcher ein Vater eine Vaterschaftsentschädigung im Sinn des Erwerbsersatzgesetzes bezogen hat;
+für die Zeit, in welcher eine Mitarbeiterin oder ein Mitarbeiter eine Betreuungsentschädigung im Sinn des Erwerbsersatzgesetzes bezogen hat.
+
+Bei teilweiser Arbeitsunfähigkeit können die Ferien nur im Umfang des vertraglich festgelegten Pensums bezogen werden.
+5
+
+11. Schwangerschafts- und Mutterschaftsurlaub, Betreuungsurlaub (§§ 17 und § 17a
+AO) 49)
 § 27
 
 Grundsatz
@@ -533,12 +551,12 @@ Bezahlter Urlaub
 
 Der Mitarbeiterin wird auf die Niederkunft hin Schwangerschafts- und Mutterschaftsurlaub von 16
 Wochen gewährt. Der Mutterschaftsurlaub dauert mindestens vierzehn, der Schwangerschaftsurlaub
-höchstens 2 Wochen. 44)
+höchstens 2 Wochen. 50)
 2
 Krankheit nach Antritt des Urlaubes – auch ärztlich bescheinigte – verlängert den Urlaub nicht.
 3
 Krankheitsbedingte Absenzen in den letzten beiden Wochen vor der Niederkunft werden an den
-Schwangerschafts- und Mutterschaftsurlaub angerechnet. 45)
+Schwangerschafts- und Mutterschaftsurlaub angerechnet. 51)
 4
 Die Gewährung von bezahltem Urlaub hat keine Kürzung des Ferienanspruchs zur Folge.
 1
@@ -548,7 +566,7 @@ Die Gewährung von bezahltem Urlaub hat keine Kürzung des Ferienanspruchs zur F
 Lohnanspruch
 
 Der Lohn entspricht dem Durchschnitt der vorangegangenen zwölf Monate zuzüglich Sozialzulagen
-mit Inkonvenienzzulagen. 46)
+mit Inkonvenienzzulagen. 52)
 2
 Wird der Anspruch auf bezahlten Urlaub nicht ausgeschöpft, entsteht kein Anspruch auf anderweitige
 Entschädigung.
@@ -571,99 +589,135 @@ Bei Wiederaufnahme der Arbeit nach Schwangerschafts- und Mutterschaftsurlaub sow
 betrieblichen Möglichkeiten garantiert. Andernfalls ist der Mitarbeiterin eine ihrer Ausbildung entsprechende Stelle anzubieten.
 1
 
-12. Bezahlte Absenzen (§ 18 AO) 47)
+§ 30a 53)
+1
+
+Betreuungsurlaub
+
+Pro Krankheitsfall oder Unfall entsteht nur ein Anspruch.
+
+47)
+48)
+49)
+50)
+51)
+52)
+53)
+
+Eingefügt am 4. Mai 2021, in Kraft seit 1. Juli 2021 (KB 31.07.2021)
+Eingefügt am 4. Mai 2021, in Kraft seit 1. Juli 2021 (KB 31.07.2021)
+Fassung vom 4. Mai 2021, in Kraft seit 1. Juli 2021 (KB 31.07.2021)
+§ 28 Abs. 1 in der Fassung des BB vom 28. 6. 2005 (wirksam seit 1. 7. 2005, publiziert am 23. 7. 2005).
+§ 28 Abs. 3 in der Fassung des BB vom 28. 6. 2005 (wirksam seit 1. 7. 2005, publiziert am 23. 7. 2005).
+§ 29 Abs. 1 in der Fassung des BB vom 20. 12. 2011 (wirksam seit 1. 1. 2012).
+Eingefügt am 4. Mai 2021, in Kraft seit 1. Juli 2021 (KB 31.07.2021)
+
+7
+
+Anstellungsordnung: Reglement
+
+BaB 162.110
+
+Der Betreuungsurlaub ist innerhalb einer Rahmenfrist von 18 Monaten zu beziehen. Die Rahmenfrist
+beginnt mit dem ersten Tag, für welchen die Betreuungsentschädigung ausgerichtet worden ist.
+3
+Der Urlaub kann am Stück oder tageweise bezogen werden.
+4
+Sind beide Eltern erwerbstätig, so hat jeder Elternteil Anspruch auf einen Betreuungsurlaub von
+höchstens sieben Wochen. Sie können eine abweichende Aufteilung des Urlaubs wählen.
+5
+Der Anspruch endet nach Ablauf der Rahmenfrist oder nach Ausschöpfung der Betreuungsentschädigung. Er endet vorzeitig, wenn die Voraussetzungen nicht mehr gegeben sind.
+6
+Die Mitarbeiterin oder der Mitarbeiter hat den Personaldienst über die Modalitäten des Urlaubsbezugs sowie über Änderungen unverzüglich zu informieren.
+2
+
+12. Bezahlte Absenzen (§ 18 AO) 54)
 § 31
 
-Gründe und Dauer 48)
+Gründe und Dauer 55)
 
 Die Mitarbeiterinnen und Mitarbeiter haben in folgenden Fällen – soweit erforderlich – Anspruch auf
-bezahlte Absenzen: 49)
+bezahlte Absenzen: 56)
 a)
 Eigene Heirat
 3 Tage
 b)
 Heirat von Töchtern, Söhnen, Geschwistern oder Grosskindern
 bis 2 Tage
-c) 50)
+c) 57)
 Niederkunft der Lebenspartnerin (Vaterschaftsurlaub)
 10 Tage
 d)
 Adoptionsurlaub
 5 Tage
-1
-
-44)
-45)
-46)
-47)
-48)
-49)
-50)
-
-§ 28 Abs. 1 in der Fassung des BB vom 28. 6. 2005 (wirksam seit 1. 7. 2005, publiziert am 23. 7. 2005).
-§ 28 Abs. 3 in der Fassung des BB vom 28. 6. 2005 (wirksam seit 1. 7. 2005, publiziert am 23. 7. 2005).
-§ 29 Abs. 1 in der Fassung des BB vom 20. 12. 2011 (wirksam seit 1. 1. 2012).
-Hauptitel vor § 31 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
-§ 31 Titel in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
-§ 31 Abs. 1 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
-Fassung vom 13. Oktober 2018, in Kraft seit 1. Januar 2019 (KB 17.11.2018)
-
-7
-
-Anstellungsordnung: Reglement
-
-e) 51)
-
-f)
-
-g)
-h)
-i)
-j)
-k)
-
-l)
-m)
-n)
-o)
-p)
-
-BaB 162.110
-
+58)
+e)
 unvorhergesehene Betreuungsengpässe von nahen Angehörigen oder eines
 Familienmitglieds mit gesundheitlicher Beeinträchtigung, sofern es an der
 notwendigen Betreuung fehlt
 max. 3 Tage pro Ereignis, max. 10 Tage pro Jahr
+f)
 Todesfall von Lebenspartnerin oder Lebenspartner, Kindern, Eltern, Schwiegereltern, Geschwistern oder von Personen, die im gleichen Haushalt gelebt
 haben
 bis 4 Tage
+g)
 und gegebenenfalls für die Zeit der Aufnahme des Nachlassinventars
 1/2 bis 1 Tag
+h)
 Bestattung von anderen Verwandten oder nahestehenden Personen in Basel
 und Umgebung
 bis 1/2 Tag
+i)
 bei grösserer Entfernung
 bis 1 Tag
+j)
 Wohnungswechsel
 1 Tag
+k)
 (Zahn)ärztliche Behandlungen und Therapien grundsätzlich nicht bezahlt, ausser notfallmässiger Arztbesuch im erforderlichen Umfang oder nachweislich nicht anders einrichtbar
+l)
 Vorladung vor eine Behörde oder ein Gericht im erforderlichen Umfang
+m)
 Tätigkeit als gewählte Personalvertretung
 max.8 Tage pro Jahr
+n)
 Tätigkeit in einem Berufsverband
 max.4 Tage pro Jahr
+o)
 Zunftanlässe für Mitglieder oder Gäste der E. Zünfte und E. Gesellschaften max.1 Tag pro
 Jahr
+p)
 Aktive Teilnahme an Wettkämpfen von überregionaler Bedeutung
 max.1 Tag pro Jahr
+1
 
 Fällt der Urlaubsgrund in die Ferien oder auf einen dienstfreien Tag, so wird der Urlaub nicht voroder nachgewährt. Über Ausnahmen entscheiden die von den Institutionen bezeichneten Stellen.
 3
-Für Abwesenheiten gemäss Abs. 1 lit. e kann ein Arztzeugnis verlangt werden. 52)
+Für Abwesenheiten gemäss Abs. 1 lit. e kann ein Arztzeugnis verlangt werden. 59)
 2
 
+54)
+55)
+56)
+57)
+58)
+59)
+
+Hauptitel vor § 31 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
+§ 31 Titel in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
+§ 31 Abs. 1 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
+Fassung vom 13. Oktober 2018, in Kraft seit 1. Januar 2019 (KB 17.11.2018)
+Fassung vom 4. Mai 2021, in Kraft seit 1. Januar 2021 (KB 08.05.2021)
+Eingefügt am 4. Mai 2021, in Kraft seit 1. Januar 2021 (KB 08.05.2021)
+
+8
+
+Anstellungsordnung: Reglement
+
+BaB 162.110
+
 13. Unbezahlter Urlaub (§ 19 AO)
-§ 32 53)
+§ 32 60)
 
 Grundsatz
 
@@ -691,34 +745,16 @@ Für die gesamte Dauer des unbezahlten Urlaubs tragen die Mitarbeiterinnen und M
 Soweit die Nichtberufsunfallversicherung ruht, kann sie durch Abredeversicherung weitergeführt
 werden.
 3
-Für den Vorsorgeschutz bestehen folgende drei Möglichkeiten: 54)
+Für den Vorsorgeschutz bestehen folgende drei Möglichkeiten: 61)
 a)
 Beibehaltung der vollen Versicherungsdeckung durch Übernahme der Arbeitnehmer- und
 Arbeitgeberbeiträge.
 b)
 Zeitlich beschränkter Verzicht auf die Altersvorsorge unter Beibehaltung des Schutzes für
 die Risiken Tod und Invalidität durch Abschluss einer freiwilligen Zusatzversicherung.
-1
-
-51)
-52)
-53)
-54)
-
-Fassung vom 4. Mai 2021, in Kraft seit 1. Januar 2021 (KB 08.05.2021)
-Eingefügt am 4. Mai 2021, in Kraft seit 1. Januar 2021 (KB 08.05.2021)
-§ 32 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
-§ 34 Abs. 3 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
-
-8
-
-Anstellungsordnung: Reglement
-
 c)
-
-BaB 162.110
-
 Vollständiger Verzicht auf jegliche Versicherungsdeckung.
+1
 
 14. Lohnfortzahlung bei öffentlichen Dienstleistungen (§ 20 AO)
 § 35
@@ -728,27 +764,51 @@ Nicht obligatorische Beförderungsdienste
 Bei nicht obligatorischen Beförderungsdiensten sind die Bedingungen für eine Lohnfortzahlung mit
 den betreffenden Mitarbeiterinnen und Mitarbeitern im gegenseitigen Einvernehmen schriftlich festzulegen.
 2
-… 55)
+… 62)
 1
 
 15. Alters- und Hinterlassenenvorsorge sowie andere Versicherungen (§ 22 AO)
 § 36
 
-Leistung und Prämie bei den Personalversicherungen 56)
+Leistung und Prämie bei den Personalversicherungen 63)
 
 Das Leistungsniveau der beruflichen Vorsorge innerhalb der Bürgergemeinde ist einheitlich. Über
-Veränderungen entscheidet der Bürgerrat. 57)
+Veränderungen entscheidet der Bürgerrat. 64)
 2
-… 58)
+… 65)
 2bis
-Bei der beruflichen Vorsorge gelten die Prämiensätze der Reglemente der jeweiligen Vorsorgeeinrichtung. 59)
+Bei der beruflichen Vorsorge gelten die Prämiensätze der Reglemente der jeweiligen Vorsorgeeinrichtung. 66)
 3
 Bei der Krankentaggeldversicherung und der Nichtberufsunfallversicherung legt der Bürgerrat die
-Prämiensätze des Personals jährlich einheitlich fest. 60)
+Prämiensätze des Personals jährlich einheitlich fest. 67)
 1
 
+60)
+61)
+62)
+63)
+64)
+65)
+66)
+67)
+
+§ 32 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
+§ 34 Abs. 3 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
+§ 35 Abs. 2 aufgehoben durch BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
+Fassung vom 6. Juni 2017, in Kraft seit 1. September 2017 (KB 15.07.2017)
+Fassung vom 6. Juni 2017, in Kraft seit 1. September 2017 (KB 15.07.2017)
+§ 36 Abs. 2 aufgehoben durch BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
+Eingefügt am 6. Juni 2017, in Kraft seit 1. September 2017 (KB 15.07.2017)
+Fassung vom 6. Juni 2017, in Kraft seit 1. September 2017 (KB 15.07.2017)
+
+9
+
+Anstellungsordnung: Reglement
+
+BaB 162.110
+
 16. Öffentliche Ämter (§ 24 AO)
-§ 37 61)
+§ 37 68)
 
 Urlaubsgewährung
 
@@ -784,30 +844,8 @@ Dritte sind in geeigneter Form darauf hinzuweisen, dass der Umfang und die Quali
 keinesfalls von Geschenken oder Trinkgeldern abhängig sind.
 1
 
-55)
-56)
-57)
-58)
-59)
-60)
-61)
-
-§ 35 Abs. 2 aufgehoben durch BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
-Fassung vom 6. Juni 2017, in Kraft seit 1. September 2017 (KB 15.07.2017)
-Fassung vom 6. Juni 2017, in Kraft seit 1. September 2017 (KB 15.07.2017)
-§ 36 Abs. 2 aufgehoben durch BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
-Eingefügt am 6. Juni 2017, in Kraft seit 1. September 2017 (KB 15.07.2017)
-Fassung vom 6. Juni 2017, in Kraft seit 1. September 2017 (KB 15.07.2017)
-§ 37 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
-
-9
-
-Anstellungsordnung: Reglement
-
-BaB 162.110
-
 18. Haftbarkeit des Personals (§ 26 AO)
-§ 40 62)
+§ 40 69)
 
 Haftbarkeit des Personals
 
@@ -821,11 +859,13 @@ die Haftung des Staates und seines Personals (Haftungsgesetz, HG) vom 17. Novemb
 
 Wirksamkeit
 
-Dieses Reglement ist zu publizieren; es wird rückwirkend per 1. Januar 1999 wirksam. 63)
+Dieses Reglement ist zu publizieren; es wird rückwirkend per 1. Januar 1999 wirksam. 70)
 
-62)
-63)
+68)
+69)
+70)
 
+§ 37 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
 § 40 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
 Publiziert am 17. 2. 1999.
 
