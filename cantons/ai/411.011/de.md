@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "411.011"
 title: "Standeskommissionsbeschluss zum Schulgesetz"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/199310/de"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/207291/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/809"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Appenzell Innerrhoden
 Standeskommissionsbeschluss zum
 Schulgesetz *
 (StKB SchG)
-vom 16. August 2005 (Stand 1. Januar 2021)
+vom 16. August 2005 (Stand 1. Juli 2021)
 Die Standeskommission des Kantons Appenzell I.Rh.,
 gestützt auf Art. 39 des Schulgesetzes vom 25. April 2004 (SchG) sowie Art.
 11 und Art. 11a der Schulverordnung vom 21. Juni 2004 (SchV), *
@@ -299,9 +299,25 @@ höchstens aber drei Tage pro Ereignis und zehn Tage pro Jahr.
 5
 
 411.011
-Art. 15
 
 Kanton Appenzell Innerrhoden
+
+Art. 14b(1) *
+
+Betreuungsurlaub
+
+Lehrpersonen haben für die Zeit, die zur Betreuung eines Familienmitglieds, der Lebenspartnerin oder des Lebenspartners mit gesundheitlichen
+Beeinträchtigung notwendig ist, Anspruch auf einen bezahlten Urlaub,
+höchstens aber drei Tage pro Ereignis und zehn Tage pro Jahr.
+1
+
+Lehrpersonen, deren Kind wegen Krankheit oder Unfall gesundheitlich
+schwer beeinträchtigt ist und die deshalb Anspruch auf eine Betreuungsentschädigung gemäss dem Erwerbsersatzgesetz des Bundes haben, haben
+Anspruch auf einen bezahlten Betreuungsurlaub von höchstens 14 Wochen.
+2
+
+Art. 15
+
 Lohn bei Langzeitweiterbildung *
 
 Während des Besuches der Langzeitweiterbildung wird der Lohn ausbezahlt, der dem durchschnittlichen Pensum der letzten fünf Jahre entspricht,
@@ -346,6 +362,12 @@ Lohnfortzahlung im Todesfall
 Im Todesfall von Lehrpersonen besteht während dem Sterbemonat Anspruch auf die volle Besoldung. *
 1
 
+6
+
+Kanton Appenzell Innerrhoden
+
+411.011
+
 Sind minderjährige Kinder oder andere unterstützungsbedürftige Personen
 vorhanden, wird für weitere zwei Monate die Rente der Pensionskasse auf
 die Höhe des bisherigen Lohnes ergänzt.
@@ -356,12 +378,7 @@ Todesfall werden an die Lohnfortzahlung angerechnet, so dass den Angehörigen de
 wird. *
 3
 
-6
-
-Kanton Appenzell Innerrhoden
 Art. 19
-
-411.011
 
 Versicherungen / Prämienanteile
 
@@ -404,10 +421,13 @@ c)
 42.5 Stunden pro Woche;
 fünf Wochen Ferien;
 der Anspruch auf eine zusätzliche Ferienwoche, wie sie das Staatspersonal erhält, richtet sich nach Art. 10 der Schulverordnung.
+7
 
+411.011
 Art. 22
 1
 
+Kanton Appenzell Innerrhoden
 Definition
 
 Die Arbeitszeit gliedert sich in zwei Hauptelemente:
@@ -418,12 +438,8 @@ b)
 die Unterrichtszeit;
 die unterrichtsfreie Arbeitszeit.
 
-7
-
-411.011
 Art. 23
 
-Kanton Appenzell Innerrhoden
 Unterrichtszeit
 
 Zur Unterrichtszeit gehören die Lektionen gemäss Lehrplan, die nach Stufen differenziert sind: *
@@ -465,10 +481,7 @@ Die unterrichtsfreie Arbeitszeit enthält folgende Elemente:
 
 a)
 b)
-c)
-d)
-e)
-f)
+
 8
 
 Unterrichtsfreie Zeit
@@ -476,17 +489,21 @@ Unterrichtsfreie Zeit
 Unterrichtsplanung: Jahresplanung, Semester- und / oder Quartalsplanung sowie Lektionsplanung;
 Vor- und Nachbereitung des Unterrichts mit Korrekturen, Bereitstellung von Materialien, Vorbereitung und Organisation von Projekten,
 Schulreisen, Sporttagen usw.;
-Betreuung und Beratung von Schülern, Zusammenarbeit mit den Eltern, Schülergespräche, Einzelberatung, Elterngespräche, Zusammenarbeit mit den Schulbehörden und den schulischen Diensten;
-Fort- und Weiterbildung: Besuch von Kursen, Studium von Fachliteratur, persönliche Standortbestimmung;
-Administrative Aufgaben, Erstellen von Zeugnissen und Schulberichten etc.;
-Gemeinschaftsaufgaben: Stufenkonferenzen, Teamsitzungen, Mitarbeit in Arbeitsgruppen;
 
 Kanton Appenzell Innerrhoden
+c)
+d)
+e)
+f)
 g)
 h) *
 
 411.011
 
+Betreuung und Beratung von Schülern, Zusammenarbeit mit den Eltern, Schülergespräche, Einzelberatung, Elterngespräche, Zusammenarbeit mit den Schulbehörden und den schulischen Diensten;
+Fort- und Weiterbildung: Besuch von Kursen, Studium von Fachliteratur, persönliche Standortbestimmung;
+Administrative Aufgaben, Erstellen von Zeugnissen und Schulberichten etc.;
+Gemeinschaftsaufgaben: Stufenkonferenzen, Teamsitzungen, Mitarbeit in Arbeitsgruppen;
 Die für die jeweilige Stufe notwendige Präsenz in den Pausen, vor
 und nach der Unterrichtszeit;
 Die durch das Volksschulamt organisierte obligatorische Weiterbildung.
@@ -526,16 +543,16 @@ ansetzen. Der Schulausfall darf maximal 50% der normalen Unterrichtszeit
 betragen. Er hat dies vorgängig der Landesschulkommission zu melden. *
 2
 
-Art. 26a * Praktikumsleitung
-Wer Studenten in der Lehrerausbildung für ein Praktikum betreut, bedarf
-der vorgängigen Erlaubnis des Volksschulamtes. Der Kanton übernimmt keine Entschädigungen. *
-1
-
 9
 
 411.011
 
 Kanton Appenzell Innerrhoden
+
+Art. 26a * Praktikumsleitung
+Wer Studenten in der Lehrerausbildung für ein Praktikum betreut, bedarf
+der vorgängigen Erlaubnis des Volksschulamtes. Der Kanton übernimmt keine Entschädigungen. *
+1
 
 C. Pensionierung
 Art. 27 *
@@ -577,15 +594,21 @@ Dieser Beschluss tritt unter Vorbehalt von Abs. 2 dieses Artikels nach Annahme d
 Kraft.
 1
 
+10
+
+Kanton Appenzell Innerrhoden
+
+411.011
+
 Art 19 Abs. 2 und 3 dieses Beschlusses treten am 1. Januar 2006 in
 Kraft. *
 2
 
 3
 
-10
-
 …*
+
+11
 
 411.011
 
@@ -912,12 +935,11 @@ geändert
 
 -
 
-11
+12
 
 411.011
 
 Kanton Appenzell Innerrhoden
-
 Beschluss
 
 Inkrafttreten
@@ -1268,11 +1290,12 @@ aufgehoben
 
 -
 
-12
+13
 
 411.011
 
 Kanton Appenzell Innerrhoden
+
 Beschluss
 
 Inkrafttreten
@@ -1550,6 +1573,16 @@ eingefügt
 
 16.02.2021
 
+01.07.2021
+
+Art. 14b(1)
+
+eingefügt
+
+2021-3
+
+16.02.2021
+
 01.01.2021
 
 Art. 27
@@ -1578,7 +1611,7 @@ geändert
 
 2021-3
 
-13
+14
 
 411.011
 
@@ -1905,11 +1938,12 @@ eingefügt
 
 -
 
-14
+15
 
 411.011
 
 Kanton Appenzell Innerrhoden
+
 Element
 
 Beschluss
@@ -2055,6 +2089,16 @@ Art. 14b
 16.02.2021
 
 01.01.2021
+
+eingefügt
+
+2021-3
+
+Art. 14b(1)
+
+16.02.2021
+
+01.07.2021
 
 eingefügt
 
@@ -2250,22 +2294,11 @@ geändert
 
 -
 
-Art. 23 Abs. 1, c)
-
-16.02.2016
-
-01.08.2016
-
-geändert
-
--
-
-15
+16
 
 411.011
 
 Kanton Appenzell Innerrhoden
-
 Element
 
 Beschluss
@@ -2275,6 +2308,16 @@ Inkrafttreten
 Änderung
 
 cGS Publikation
+
+Art. 23 Abs. 1, c)
+
+16.02.2016
+
+01.08.2016
+
+geändert
+
+-
 
 Art. 23 Abs. 1, d)
 
@@ -2571,7 +2614,7 @@ eingefügt
 
 2020-21
 
-16
+17
 
 Kanton Appenzell Innerrhoden
 
