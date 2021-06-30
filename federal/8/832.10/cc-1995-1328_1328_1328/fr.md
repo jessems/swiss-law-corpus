@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328"
 title: "Loi fédérale du 18 mars 1994 sur l'assurance-maladie (LAMal)"
 short: "LAMal"
 lang: "fr"
-version: "2021-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328/20210401/fr/xml/fedlex-data-admin-ch-eli-cc-1995-1328_1328_1328-20210401-fr-xml-1.xml"
+version: "2021-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328/20210701/fr/xml/fedlex-data-admin-ch-eli-cc-1995-1328_1328_1328-20210701-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur l’assurance-maladie
 
 (LAMal)
 
-du 18 mars 1994 (Etat le 1<sup>er</sup> avril 2021)
+du 18 mars 1994 (Etat le 1<sup>er</sup> juillet 2021)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -704,7 +704,7 @@ Le pharmacien peut remplacer des préparations originales de la liste des spéci
 
 ###### Art. 53[^142] Recours au Tribunal administratif fédéral
 
-<sup>1</sup> Les décisions des gouvernements cantonaux visées aux art. 39, 45, 46, al. 4, 47, 48, al. 1 à 3, 51, 54, 55 et 55*a*peuvent faire l’objet d’un recours au Tribunal administratif fédéral.
+<sup>1</sup> Les décisions des gouvernements cantonaux visées aux art. 39, 45, 46, al. 4, 47, 48, al. 1 à 3, 51, 54, 55 et 55a peuvent faire l’objet d’un recours au Tribunal administratif fédéral.
 
 <sup>2</sup>
 
@@ -736,22 +736,32 @@ Ces autorités sont:
 - b. le département s’agissant de tarifs ou de prix d’après l’art. 52, al. 1, let. a, ch. 1 et 2, ainsi que let. b;
 - c. le gouvernement cantonal s’agissant de conventions tarifaires approuvées par lui en vertu de l’art. 46, al. 4.
 
-###### Art. 55a[^145] Limitation de l’admission à pratiquer à la charge de l’assurance‑maladie
+###### Art. 55a[^145] Limitation du nombre de médecins qui fournissent des prestations ambulatoires
 
 <sup>1</sup>
 
-Le Conseil fédéral peut faire dépendre de l’établissement de la preuve d’un besoin l’admission des personnes suivantes à pratiquer à la charge de l’assurance obligatoire des soins:
+Les cantons limitent, dans un ou plusieurs domaines de spécialité ou dans certaines régions, le nombre de médecins qui fournissent des prestations ambulatoires à la charge de l’assurance obligatoire des soins. Lorsqu’un canton limite le nombre de médecins, il prévoit:
 
-- a. les médecins visés à l’art. 36, qu’ils exercent une activité dépendante ou indépendante;
-- b. les médecins qui exercent au sein d’une institution au sens de l’art. 36*a* ou dans le domaine ambulatoire d’un hôpital au sens de l’art. 39.
+- a. que les médecins ne sont admis que jusqu’à concurrence du nombre maximal déterminé;
+- b.
+  que le nombre de médecins suivants est limité au nombre maximal déterminé:
+  - 1. les médecins qui exercent dans le domaine ambulatoire d’un hôpital,
+  - 2. les médecins qui exercent dans une institution visée à l’art. 35, al. 2, let. n.
 
-<sup>2</sup> Ne sont pas soumises à la preuve du besoin les personnes qui ont exercé pendant au moins trois ans dans un établissement suisse reconnu de formation postgrade.
+<sup>2</sup> Le Conseil fédéral définit les critères et les principes méthodologiques pour fixer les nombres maximaux. Il tient compte en particulier des flux de patients entre les cantons et des régions d’approvisionnement en soins ainsi que de l’évolution générale du taux d’activité des médecins.
 
-<sup>3</sup> Le Conseil fédéral fixe les critères permettant d’établir la preuve du besoin après avoir consulté les cantons, les fédérations de fournisseurs de prestations, les fédérations des assureurs et les associations de patients.
+<sup>3</sup> Avant de fixer les nombres maximaux de médecins, le canton entend les fédérations des fournisseurs de prestations, des assureurs et des assurés. Il se coordonne avec les autres cantons pour les fixer.
 
-<sup>4</sup> Les cantons désignent les personnes visées à l’al. 1. Ils peuvent assortir leur admission de conditions.
+<sup>4</sup> Les fournisseurs de prestations, les assureurs et leurs fédérations respectives communiquent gratuitement aux autorités cantonales compétentes qui en font la demande, en plus des données collectées en vertu de l’art. 59*a*, les données nécessaires pour fixer les nombres maximaux de médecins.
 
-<sup>5</sup> L’admission expire lorsque son titulaire n’en fait pas usage dans un certain délai, sauf justes motifs tels que maladie, maternité ou formation postgrade. Le Conseil fédéral fixe le délai applicable.
+<sup>5</sup>
+
+En cas de limitation des admissions à pratiquer dans un canton, les médecins suivants peuvent continuer de pratiquer:
+
+- a. les médecins qui ont été admis à pratiquer et qui ont fourni des prestations ambulatoires à la charge de l’assurance obligatoire des soins avant l’entrée en vigueur des nombres maximaux;
+- b. les médecins qui exerçaient dans le domaine ambulatoire d’un hôpital ou dans une institution visée à l’art. 35, al. 2, let. n, avant l’entrée en vigueur des nombres maximaux, s’ils poursuivent leur activité dans le domaine ambulatoire du même hôpital ou dans la même institution.
+
+<sup>6</sup> Lorsque, dans un canton, les coûts annuels par assuré dans un domaine de spécialité augmentent davantage que les coûts annuels des autres domaines de spécialité dans ce canton ou que la moyenne suisse des coûts annuels dans le domaine de spécialité en question, le canton peut prévoir qu’aucune nouvelle admission à pratiquer à la charge de l’assurance obligatoire des soins n’est délivrée dans ce domaine de spécialité.
 
 ### Section 6 Contrôle du caractère économique et de la qualité des prestations
 
@@ -1572,23 +1582,25 @@ Les cantons mettent en œuvre le système de réduction des primes pour les enfa
 
 # Dispositions transitoires de la modification du 14 décembre 2018 (Prolongation de la limitation de l’admission à pratiquer à la charge de l’assurance-maladie)[^314]
 
-<sup>1</sup> Les médecins qui ont été admis en vertu de l’art. 36 et ont pratiqué dans leur propre cabinet à la charge de l’assurance obligatoire des soins avant l’entrée en vigueur de la modification du 14 décembre 2018 ne sont pas soumis à la preuve du besoin.
-
-<sup>2</sup> Les médecins qui ont exercé au sein d’une institution au sens de l’art. 36*a* ou dans le domaine ambulatoire d’un hôpital au sens de l’art. 39 avant l’entrée en vigueur de la présente modification ne sont pas soumis à la preuve du besoin s’ils continuent d’exercer au sein de la même institution ou dans le domaine ambulatoire du même hôpital.
-
 # Disposition transitoire de la modification du 21 juin 2019[^315]
 
 Les fédérations des fournisseurs de prestations et des assureurs soumettent pour approbation au Conseil fédéral les conventions de qualité, pour la première fois, un an après l’entrée en vigueur de la modification du 21 juin 2019.
+
+# Dispositions transitoires relatives à la modification du 19 juin 2020[^316]
+
+<sup>1</sup> Les réglementations cantonales en matière de limitation des admissions à pratiquer à la charge de l’assurance obligatoire des soins doivent être adaptées dans un délai de deux ans à compter de l’entrée en vigueur de la modification du 19 juin 2020. L’ancien droit régissant la limitation de l’admission à pratiquer à la charge de l’assurance obligatoire des soins reste applicable jusqu’à l’adaptation des réglementations cantonales concernées, mais pendant deux ans au plus.
+
+<sup>2...</sup>[^317]
 
 Annexe
 
 # Abrogation et modification de lois fédérales
 
-## 1. La loi fédérale du 13 juin 1911 sur l’assurance-maladie[^316] est abrogée.
+## 1. La loi fédérale du 13 juin 1911 sur l’assurance-maladie[^318] est abrogée.
 
 ## 2. à 6.
 
-...[^317]
+...[^319]
 
 [^1]: [RS 1 3]. À la disp. mentionnée correspond actuellement l’art. 117 de la Cst. du 18 avr. 1999 (RS 101).
 [^2]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2305; FF 1999 727).
@@ -1734,7 +1746,7 @@ Annexe
 [^142]: Nouvelle teneur selon le ch. I de la LF du 21 déc. 2007 (Financement hospitalier), en vigueur depuis le 1er janv. 2009 (RO 2008 2049; FF 2004 5207).
 [^143]: RS 173.32
 [^144]: RS 172.021
-[^145]: Introduit par le ch. I de la LF du 24 mars 2000 (RO 2000 2305 2311; FF 1999 727). Nouvelle teneur selon le ch. I de la LF du 14 décembre 2018, en vigueur du 1er juil. 2019 au 30 juin 2021 (RO 2019 1211; FF 2018 6397 6745). Voir aussi les disp. trans. de cette mod. à la fin du texte.
+[^145]: Introduit par le ch. I de la LF du 24 mars 2000 (RO 2000 2305 2311; FF 1999 727). Nouvelle teneur selon le ch.I de la LF du 19 juin 2020 (Admission des fournis-seurs de prestations), en vigueur depuis le 1er juillet 2021. (RO 2021 413; FF 2018 3263).
 [^146]: Introduit par l’annexe ch. 4 de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2020 (RO 2017 2745, 2019 1393; FF 2013 1).
 [^147]: Introduit par le ch. I de la LF du 23 déc. 2011, en vigueur depuis le 1er janv. 2013 (RO 2012 4087; FF 2011 2359). Voir aussi la disp. trans. de cette mod. à la fin du texte.
 [^148]: RS 830.1
@@ -1905,5 +1917,7 @@ Annexe
 [^313]: RO 2018 1843; FF 2016 6989 7729
 [^314]: RO 2019 1211; FF 2018 6397 6745. En vigueur jusqu’au 30 juin 2021.
 [^315]: RO 2021 151; FF 2016 217
-[^316]: [RS 8 283; RO 1959 888, 1964 961, 1968 66, 1971 1461 ch. II art. 6 ch. 2,1977 2249 ch. I 611, 1978 1836 annexe ch. 4, 1982 196 1676 annexe ch. 1 2184 art. 114,1990 1091, 1991 362 ch. II 412, 1992 288 annexe ch. 37, 1995 511]
-[^317]: Les mod. peuvent être consultées au RO 1995 1328.
+[^316]: RO 2021 413; FF 2018 3263
+[^317]: Entre en vigueur le 1er janvier 2022 (RO 2021 413; FF 2018 3263).
+[^318]: [RS 8 283; RO 1959 888, 1964 961, 1968 66, 1971 1461 ch. II art. 6 ch. 2,1977 2249 ch. I 611, 1978 1836 annexe ch. 4, 1982 196 1676 annexe ch. 1 2184 art. 114,1990 1091, 1991 362 ch. II 412, 1992 288 annexe ch. 37, 1995 511]
+[^319]: Les mod. peuvent être consultées au RO 1995 1328.
