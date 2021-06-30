@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/485"
 title: "Ordinanza del DFF del 6 dicembre 2001 concernente l'ordinanza sul personale federale (O-OPers)"
 short: "O-OPers"
 lang: "it"
-version: "2021-06-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/485/20210608/it/xml/fedlex-data-admin-ch-eli-cc-2001-485-20210608-it-xml-1.xml"
+version: "2021-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/485/20210701/it/xml/fedlex-data-admin-ch-eli-cc-2001-485-20210701-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,9 +16,9 @@ Ordinanza del DFF <br>concernente l’ordinanza sul personale federale
 
 (O-OPers)
 
-del 6 dicembre 2001 (Stato 8 giugno 2021)
+del 6 dicembre 2001 (Stato 1° luglio 2021) (Stato 1° luglio 2021)
 
-Il Dipartimento federale delle finanze (DFF),*[^1]*
+Il Dipartimento federale delle finanze (DFF),[^1]
 
 visto l’articolo 116 capoverso 1 dell’ordinanza del 3 luglio 2001[^2] sul personale <br>federale (OPers),
 
@@ -274,15 +274,17 @@ Le prestazioni della Confederazione possono essere temporaneamente o durevolment
 
 <sup>2</sup> All’interno delle fasce orarie di cui al capoverso 1 possono essere fissati orari di lavoro e di presenza obbligatori. Si tiene conto delle esigenze degli impiegati nei limiti delle possibilità dell’azienda.
 
+<sup>2bis</sup> In via eccezionale, il lavoro può essere svolto sul tragitto per recarsi al lavoro se il compito, la durata e le condizioni del viaggio rendono possibile l’adempimento del lavoro. Le ore di lavoro prestate in tal senso sono computate integralmente.[^48]
+
 <sup>3</sup> Il lavoro giornaliero che dura più di sette ore dev’essere interrotto con una pausa di almeno 30 minuti. La pausa conta come tempo di lavoro quando all’impiegato non è consentito lasciare il posto di lavoro.
 
 <sup>4</sup> Per ogni mezza giornata lavorativa gli impiegati possono prendere una pausa di 15 minuti. Le pause contano come tempo di lavoro.
 
 <sup>5</sup> La durata massima del lavoro non può mediamente superare le 45 ore settimanali sull’arco di un anno civile.
 
-###### Art. 29[^48]
+###### Art. 29[^49]
 
-###### Art. 30[^49] Orario di lavoro calcolato sull’arco dell’anno (art. 64 OPers)
+###### Art. 30[^50] Orario di lavoro calcolato sull’arco dell’anno (art. 64 OPers)
 
 <sup>1</sup> Nel modello dell’orario di lavoro calcolato sull’arco dell’anno il saldo orario alla fine dell’anno civile è limitato a una fascia compresa fra +50 e –25 ore.
 
@@ -290,21 +292,21 @@ Le prestazioni della Confederazione possono essere temporaneamente o durevolment
 
 <sup>3</sup> D’intesa con il superiore la durata annua del lavoro convenuta può essere portata a termine in meno di 12 mesi. In tal caso lo stipendio mensile rimane invariato.
 
-<sup>4</sup> Se alla fine del rapporto di lavoro il saldo orario dell’impiegato è negativo, il corrispondente importo calcolato in funzione dello stipendio orario di cui all’articolo 19 capoverso 1 viene dedotto dall’ultimo stipendio mensile oppure ne viene chiesta la restituzione.[^50]
+<sup>4</sup> Se alla fine del rapporto di lavoro il saldo orario dell’impiegato è negativo, il corrispondente importo calcolato in funzione dello stipendio orario di cui all’articolo 19 capoverso 1 viene dedotto dall’ultimo stipendio mensile oppure ne viene chiesta la restituzione.[^51]
 
-<sup>5</sup> Se alla fine del rapporto di lavoro il saldo orario dell’impiegato è positivo, viene versato il corrispondente importo calcolato in funzione dello stipendio orario di cui all’articolo 19 capoverso 1.[^51]
+<sup>5</sup> Se alla fine del rapporto di lavoro il saldo orario dell’impiegato è positivo, viene versato il corrispondente importo calcolato in funzione dello stipendio orario di cui all’articolo 19 capoverso 1.[^52]
 
-###### Art. 31[^52] Orario di lavoro flessibile (art. 64 OPers)
+###### Art. 31[^53] Orario di lavoro flessibile (art. 64 OPers)
 
 <sup>1</sup> Nel modello dell’orario di lavoro flessibile il saldo orario alla fine del mese è limitato a una fascia compresa fra +50 e –25 ore.
 
 <sup>2</sup> Il saldo attivo che alla fine del mese eccede il limite superiore della fascia decade senza indennità.
 
-<sup>3</sup> Se alla fine del rapporto di lavoro il saldo orario dell’impiegato è negativo, il corrispondente importo calcolato in funzione dello stipendio orario di cui all’articolo 19 capoverso 1 viene dedotto dall’ultimo stipendio mensile oppure ne viene chiesta la restituzione.[^53]
+<sup>3</sup> Se alla fine del rapporto di lavoro il saldo orario dell’impiegato è negativo, il corrispondente importo calcolato in funzione dello stipendio orario di cui all’articolo 19 capoverso 1 viene dedotto dall’ultimo stipendio mensile oppure ne viene chiesta la restituzione.[^54]
 
-<sup>4</sup> Se alla fine del rapporto di lavoro il saldo orario dell’impiegato è positivo, viene versato il corrispondente importo calcolato in funzione dello stipendio orario di cui all’articolo 19 capoverso 1.[^54]
+<sup>4</sup> Se alla fine del rapporto di lavoro il saldo orario dell’impiegato è positivo, viene versato il corrispondente importo calcolato in funzione dello stipendio orario di cui all’articolo 19 capoverso 1.[^55]
 
-###### Art. 32[^55] Modello con diverse varianti di durata del lavoro (art. 64 OPers)
+###### Art. 32[^56] Modello con diverse varianti di durata del lavoro (art. 64 OPers)
 
 <sup>1</sup> Gli impiegati con orario di lavoro flessibile possono concordare con i loro superiori di aumentare la durata settimanale del lavoro di una o due ore oppure di ridurre lo stipendio del 2 o del 4 per cento.
 
@@ -314,9 +316,7 @@ Le prestazioni della Confederazione possono essere temporaneamente o durevolment
 
 <sup>4</sup> Se viene scelta una variante con una riduzione dello stipendio, i supplementi di stipendio sono ridotti proporzionalmente alla diminuzione dello stipendio.
 
-###### Art. 33[^56] Forme di lavoro mobile[^57] (art. 64 e 64a OPers)
-
-D’intesa con il servizio competente, gli impiegati possono svolgere il loro lavoro integralmente o parzialmente fuori del posto di lavoro.
+###### Art. 33[^57]
 
 ###### Art. 34 Congedo sabbatico (art. 64 e 64a OPers)[^58]
 
@@ -408,7 +408,7 @@ Un congedo pagato viene concesso all’impiegato per i seguenti eventi:
 
 - a.[^69] matrimonio, compreso il matrimonio civile, oppure registrazione dell’unione domestica: 1 giorno lavorativo;
 - b.[^70] nascita di un figlio proprio (congedo paternità) oppure di quello del partner registrato: dieci giorni lavorativi, da prendere di seguito o singolarmente, nei 12 mesi successivi alla nascita di uno o più figli;
-- c.[^71] malattia o infortunio di un membro della famiglia o del convivente, per le prime cure e l’organizzazione delle cure successive: il tempo necessario fino a un massimo di tre giorni lavorativi per ogni evento;
+- c.[^71] assistenza a un familiare o al partner in caso di malattia o infortunio: il tempo necessario fino a un massimo di tre giorni lavorativi per ogni evento;
 - d. decesso del coniuge, del convivente, di un genitore o di un figlio: tre giorni lavorativi;
 - e. decesso di un altro parente o di un terzo per consentire la partecipazione al rito funebre: il tempo necessario fino a un massimo di 1 giorno lavorativo;
 - f. trasloco: il tempo necessario fino a un massimo di 1 giorno lavorativo;
@@ -587,13 +587,21 @@ Dal rimborso sono dedotti:
 
 <sup>4</sup> Il rimborso proporzionale per figlio corrisponde alla somma dei tassi di occupazione delle persone che vivono in un’unione domestica ai sensi dell’articolo 75*b* lettera a OPers diminuita del 100 per cento.[^100]
 
+###### Art. 51c[^101] Rimborso di spese relative al lavoro mobile
+
+(art. 72 cpv. 2 lett. f OPers)
+
+<sup>1</sup> Gli impiegati ai quali non è più messo a disposizione un posto di lavoro nei locali del datore di lavoro per l’intera durata del lavoro convenuta ricevono un importo forfettario annuo. Questo importo include la compensazione della parte della pigione dei locali privati utilizzati come pure la compensazione delle spese per la mobilia, il maggiore consumo di energia elettrica e i mezzi di comunicazione nonché di eventuali altre spese.
+
+<sup>2</sup> Per gli impiegati con un tasso di occupazione del 100 per cento, l’importo forfettario secondo il capoverso 1 ammonta a 200 franchi all’anno per ogni 20 per cento di durata annua del lavoro prestata sotto forma di lavoro mobile. Per gli impiegati occupati a tempo parziale, l’importo forfettario si riduce conformemente alla durata del lavoro prestata.
+
 ###### Art. 52 Premi di fedeltà (art. 73 OPers)
 
-<sup>1</sup> Il premio di fedeltà è esigibile il giorno del compimento degli anni d’impiego necessari.[^101]
+<sup>1</sup> Il premio di fedeltà è esigibile il giorno del compimento degli anni d’impiego necessari.[^102]
 
 <sup>2</sup> Il congedo pagato deve essere preso entro cinque anni dalla sua esigibilità.
 
-<sup>3</sup> L’importo in contanti dipende dalle componenti dello stipendio assicurabile ai sensi dell’allegato 2 OPers, percepito dall’impiegato il giorno dell’esigibilità. Non si tiene conto dei premi di prestazione secondo l’allegato 2 lettera h OPers.[^102]
+<sup>3</sup> L’importo in contanti dipende dalle componenti dello stipendio assicurabile ai sensi dell’allegato 2 OPers, percepito dall’impiegato il giorno dell’esigibilità. Non si tiene conto dei premi di prestazione secondo l’allegato 2 lettera h OPers.[^103]
 
 <sup>4</sup> In caso di orario di lavoro irregolare o di tasso di occupazione variabile, il premio di fedeltà è versato corrispondentemente al tasso di occupazione medio degli ultimi cinque anni. Determinante per il calcolo dell’importo in contanti è lo stipendio annuale computato al 100 per cento al momento della esigibilità del premio.
 
@@ -601,19 +609,19 @@ Dal rimborso sono dedotti:
 
 Se al momento del versamento del premio di fedeltà il tasso di occupazione dell’impiegato è inferiore al suo tasso di occupazione medio degli ultimi cinque anni, possono essere concessi al massimo i seguenti giorni di congedo pagato:
 
-- a.[^103] ...
+- a.[^104] ...
 - b. 11 giorni dopo dieci o quindici anni d’impiego;
-- c. 22 giorni dopo ulteriori cinque anni d’impiego.[^104]
+- c. 22 giorni dopo ulteriori cinque anni d’impiego.[^105]
 
-<sup>6</sup> Il resto dei premi di fedeltà di cui al capoverso 5 è corrisposto in contanti.[^105]
+<sup>6</sup> Il resto dei premi di fedeltà di cui al capoverso 5 è corrisposto in contanti.[^106]
 
-<sup>7</sup> In caso di modifica del tasso di occupazione, per determinare i giorni di congedo occorre dividere la durata complessiva dei restanti giorni di congedo del precedente tasso di occupazione per la durata giornaliera del lavoro prevista dal nuovo tasso di occupazione. Per quanto concerne il numero massimo possibile di giorni di congedo si applicano per analogia i capoversi 5 e 6.[^106]
+<sup>7</sup> In caso di modifica del tasso di occupazione, per determinare i giorni di congedo occorre dividere la durata complessiva dei restanti giorni di congedo del precedente tasso di occupazione per la durata giornaliera del lavoro prevista dal nuovo tasso di occupazione. Per quanto concerne il numero massimo possibile di giorni di congedo si applicano per analogia i capoversi 5 e 6.[^107]
 
-###### Art. 53[^107] Abbonamento generale e abbonamento metà-prezzo delle FFS (art. 76 OPers)
+###### Art. 53[^108] Abbonamento generale e abbonamento metà-prezzo delle FFS (art. 76 OPers)
 
 <sup>1</sup>
 
-A partire da una durata contrattuale dell’impiego di almeno tre mesi gli impiegati hanno diritto a:[^108]
+A partire da una durata contrattuale dell’impiego di almeno tre mesi gli impiegati hanno diritto a:[^109]
 
 - a. un abbonamento metà-prezzo gratuito delle FFS; oppure
 - b. un abbonamento generale «adulti» a prezzo ridotto delle FFS.
@@ -623,17 +631,17 @@ A partire da una durata contrattuale dell’impiego di almeno tre mesi gli impie
 Le riduzioni per l’abbonamento generale «adulti» ammontano alle seguenti percentuali per gli impiegati che con questo abbonamento:
 
 - a. effettuano fino a 59 viaggi di servizio all’anno: 25 per cento;
-- b. effettuano 60 o più viaggi di servizio all’anno: 100 per cento.[^109]
+- b. effettuano 60 o più viaggi di servizio all’anno: 100 per cento.[^110]
 
-<sup>2bis</sup> Sono considerati viaggi di servizio ai sensi del capoverso 2 gli impieghi professionali al di fuori di un raggio di dieci chilometri in linea d’aria dal luogo di lavoro e di quello di domicilio degli impiegati.[^110]
+<sup>2bis</sup> Sono considerati viaggi di servizio ai sensi del capoverso 2 gli impieghi professionali al di fuori di un raggio di dieci chilometri in linea d’aria dal luogo di lavoro e di quello di domicilio degli impiegati.[^111]
 
-<sup>3</sup> In luogo di abbonamenti generali ai sensi del capoverso 2 lettera b, possono essere rilasciati eccezionalmente abbonamenti di percorso oppure altri titoli di trasporto se ciò è più vantaggioso per la Confederazione.[^111]
+<sup>3</sup> In luogo di abbonamenti generali ai sensi del capoverso 2 lettera b, possono essere rilasciati eccezionalmente abbonamenti di percorso oppure altri titoli di trasporto se ciò è più vantaggioso per la Confederazione.[^112]
 
 <sup>4</sup> Per i viaggi di servizio deve essere utilizzato l’abbonamento.
 
-<sup>5</sup> Agli impiegati che acquistano privatamente un abbonamento generale viene rimborsato il 15 per cento del prezzo dell’abbonamento generale «adulti».[^112]
+<sup>5</sup> Agli impiegati che acquistano privatamente un abbonamento generale viene rimborsato il 15 per cento del prezzo dell’abbonamento generale «adulti».[^113]
 
-###### Art. 54[^113]
+###### Art. 54[^114]
 
 ## Sezione 7: Gestione delle idee
 
@@ -655,13 +663,13 @@ L’obiettivo della gestione delle idee consiste nel favorire e nello sfruttare 
 
 <sup>6</sup> I premi e le prestazioni sono iscritti nella rubrica «retribuzione del personale» e sono a carico dell’unità organizzativa che trae beneficio dall’idea.
 
-###### Art. 57[^114] Competenze (art. 74 OPers)
+###### Art. 57[^115] Competenze (art. 74 OPers)
 
 I dipartimenti definiscono le categorie dei partecipanti, l’organizzazione, le competenze, il sistema dei premi e delle prestazioni, le competenze finanziarie e i settori d’innovazione da promuovere.
 
 # Capitolo 5: Obblighi del personale
 
-###### Art. 58[^115]
+###### Art. 58[^116]
 
 ###### Art. 59 Alloggio di servizio (art. 90 OPers)
 
@@ -673,7 +681,7 @@ I dipartimenti definiscono le categorie dei partecipanti, l’organizzazione, le
 
 <sup>1</sup> Il reddito proveniente da attività a favore di terzi determinante per il calcolo dell’importo da versare è stabilito una volta all’anno.
 
-<sup>2</sup> Esso corrisponde alle prestazioni in denaro, uniche o periodiche, provenienti da attività a favore di terzi. Le indennità per il rimborso delle spese non sono prese in considerazione.[^116]
+<sup>2</sup> Esso corrisponde alle prestazioni in denaro, uniche o periodiche, provenienti da attività a favore di terzi. Le indennità per il rimborso delle spese non sono prese in considerazione.[^117]
 
 <sup>3</sup> L’importo da versare è dedotto, d’intesa con l’impiegato, dal suo stipendio mensile.
 
@@ -683,9 +691,9 @@ I dipartimenti definiscono le categorie dei partecipanti, l’organizzazione, le
 
 <sup>2</sup> In caso di assenza superiore a cinque giorni di lavoro essi forniscono un certificato medico al servizio competente. In caso di assenze ripetute per malattia tale termine può essere ridotto.
 
-<sup>2bis</sup> In caso di pandemie che costituiscono una minaccia per la salute pubblica, il termine di cui al capoverso 2 è prorogato a dieci giorni di lavoro. Il DFF stabilisce l’inizio e la fine della misura.[^117]
+<sup>2bis</sup> In caso di pandemie che costituiscono una minaccia per la salute pubblica, il termine di cui al capoverso 2 è prorogato a dieci giorni di lavoro. Il DFF stabilisce l’inizio e la fine della misura.[^118]
 
-<sup>2ter</sup> Gli impiegati che in seguito a malattia o infortunio sono inabili al lavoro per almeno tre giorni di vacanza consecutivi possono recuperare i giorni di vacanza. Se l’inabilità al lavoro dura più di cinque giorni di vacanza consecutivi, i giorni di vacanza in questione possono essere recuperati soltanto su presentazione di un certificato medico. In caso di recupero ripetuto di giorni di vacanza in seguito a malattia o infortunio questo termine può essere ridotto.[^118]
+<sup>2ter</sup> Gli impiegati che in seguito a malattia o infortunio sono inabili al lavoro per almeno tre giorni di vacanza consecutivi possono recuperare i giorni di vacanza. Se l’inabilità al lavoro dura più di cinque giorni di vacanza consecutivi, i giorni di vacanza in questione possono essere recuperati soltanto su presentazione di un certificato medico. In caso di recupero ripetuto di giorni di vacanza in seguito a malattia o infortunio questo termine può essere ridotto.[^119]
 
 <sup>3</sup> Se il ritorno da un viaggio all’estero è reso impossibile da una malattia o da un infortunio un medico deve certificare la durata dell’incapacità di viaggiare.
 
@@ -695,7 +703,7 @@ I dipartimenti definiscono le categorie dei partecipanti, l’organizzazione, le
 
 <sup>1</sup> L’impiegato annuncia in modo veritiero alla propria unità organizzativa i dati necessari per la determinazione e il versamento delle prestazioni del datore di lavoro, in particolare il luogo di residenza, l’età dei figli e le eventuali attività retribuite a favore di terzi.
 
-<sup>2</sup> Se ha sciolto il rapporto di lavoro e riceve prestazioni in virtù dell’articolo 63 OPers, l’impiegato annuncia all’ultima unità organizzativa presso cui era impiegato gli altri redditi da attività lucrativa o rendite.[^119]
+<sup>2</sup> Se ha sciolto il rapporto di lavoro e riceve prestazioni in virtù dell’articolo 63 OPers, l’impiegato annuncia all’ultima unità organizzativa presso cui era impiegato gli altri redditi da attività lucrativa o rendite.[^120]
 
 <sup>3</sup> Gli impiegati devono essere informati in maniera appropriata dell’obbligo di annuncio in virtù dei capoversi 1 e 2.
 
@@ -713,11 +721,11 @@ Il comitato di seguito osserva la prassi delle remunerazioni, come pure le quest
 
 # Capitolo 7: Disposizioni finali
 
-###### Art. 64 e 65[^120]
+###### Art. 64 e 65[^121]
 
-###### Art. 66[^121]
+###### Art. 66[^122]
 
-###### Art. 67[^122]
+###### Art. 67[^123]
 
 ###### Art. 68 Entrata in vigore
 
@@ -735,20 +743,31 @@ La suddivisione dei luoghi di lavoro in zone per il periodo 1989–1993 rimane i
 
 ## 2. Zone e importi dell’indennità di residenza
 
-| Zona 1 | 381.– |
-|---|---|
-| Zona 2 | 762.– |
-| Zona 3 | 1143.– |
-| Zona 4 | 1524.– |
-| Zona 5 | 1905.– |
-| Zona 6 | 2286.– |
-| Zona 7 | 2667.– |
-| Zona 8 | 3048.– |
-| Zona 9 | 3429.– |
-| Zona 10 | 3810.– |
-| Zona 11 | 4191.– |
-| Zona 12 | 4572.– |
-| Zona 13 | 4953.– |
+Zona 1 381.–
+
+Zona 2 762.–
+
+Zona 3 1143.–
+
+Zona 4 1524.–
+
+Zona 5 1905.–
+
+Zona 6 2286.–
+
+Zona 7 2667.–
+
+Zona 8 3048.–
+
+Zona 9 3429.–
+
+Zona 10 3810.–
+
+Zona 11 4191.–
+
+Zona 12 4572.–
+
+Zona 13 4953.–
 
 ## 3. Elenco dei luoghi di lavoro che danno diritto all’indennità di residenza
 
@@ -3304,16 +3323,16 @@ Se le quote della custodia, il numero di giorni alla settimana o il numero di or
 [^45]: Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° gen. 2014 (RU 2013 1605).
 [^46]: Nuovo testo giusta il n. I dell’O del DFF del 5 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4515).
 [^47]: Nuovo testo giusta il n. I dell’O del DFF del 25 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4013).
-[^48]: Abrogato dal n. I dell’O del DFF del 25 ott. 2018, con effetto dal 1° gen. 2019 (RU 2018 4013).
-[^49]: Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° gen. 2014 (RU 2013 1605).
-[^50]: Introdotto dal n. I dell’O del DFF del 25 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4013).
+[^48]: Introdotto dal n. I dell’O del DFF del 14 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 301).
+[^49]: Abrogato dal n. I dell’O del DFF del 25 ott. 2018, con effetto dal 1° gen. 2019 (RU 2018 4013).
+[^50]: Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° gen. 2014 (RU 2013 1605).
 [^51]: Introdotto dal n. I dell’O del DFF del 25 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4013).
-[^52]: Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° gen. 2014 (RU 2013 1605).
-[^53]: Introdotto dal n. I dell’O del DFF del 25 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4013).
+[^52]: Introdotto dal n. I dell’O del DFF del 25 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4013).
+[^53]: Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° gen. 2014 (RU 2013 1605).
 [^54]: Introdotto dal n. I dell’O del DFF del 25 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4013).
-[^55]: Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° gen. 2014 (RU 2013 1605).
+[^55]: Introdotto dal n. I dell’O del DFF del 25 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4013).
 [^56]: Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° gen. 2014 (RU 2013 1605).
-[^57]: Nuovo testo giusta il n. I dell’O del DFF del 27 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6743).
+[^57]: Abrogato dal n. I dell’O del DFF del 14 mag. 2021, con effetto dal 1° lug. 2021 (RU 2021 301).
 [^58]: Nuovo testo giusta il n. I dell’O del DFF del 5 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4515).
 [^59]: Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° gen. 2014 (RU 2013 1605).
 [^60]: Abrogato dal n. I dell’O del DFF del 31 mag. 2013, con effetto dal 1° gen. 2014 (RU 2013 1605).
@@ -3327,7 +3346,7 @@ Se le quote della custodia, il numero di giorni alla settimana o il numero di or
 [^68]: Introdotta dal n. I dell’O del DFF del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5399).
 [^69]: Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1605).
 [^70]: Nuovo testo giusta il n. I dell’O del DFF del 26 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4401).
-[^71]: Nuovo testo giusta il n. I dell’O del DFF del 27 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6743).
+[^71]: Nuovo testo giusta il n. I dell’O del DFF del 14 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 301).
 [^72]: Nuovo testo giusta il n. I dell’O del DFF del 5 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4515).
 [^73]: Introdotta dal n. I dell’O del DFF del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3811).
 [^74]: Introdotto dal n. I dell’O del DFF del 25 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4013).
@@ -3357,25 +3376,26 @@ Se le quote della custodia, il numero di giorni alla settimana o il numero di or
 [^98]: Introdotto dal n. I dell’O del DFF dell’8 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 5967).
 [^99]: Abrogata dal n. I dell’O del DFF del 30 nov. 2012, con effetto dal 1° gen. 2013 (RU 2012 6973).
 [^100]: Nuovo testo giusta il n. I dell’O del DFF del 26 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4401).
-[^101]: Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1605).
+[^101]: Introdotto dal n. I dell’O del DFF del 14 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 301).
 [^102]: Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1605).
-[^103]: Abrogata dal n. I dell’O del DFF del 7 set. 2015, con effetto dal 1° gen. 2016 (RU 2015 3157).
-[^104]: Introdotto dal n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1605).
+[^103]: Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1605).
+[^104]: Abrogata dal n. I dell’O del DFF del 7 set. 2015, con effetto dal 1° gen. 2016 (RU 2015 3157).
 [^105]: Introdotto dal n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1605).
-[^106]: Introdotto dal n. I dell’O del DFF del 12 giu. 2015, in vigore dal 1° ago. 2015 (RU 2015 2249).
-[^107]: Nuovo testo giusta il n. I dell’O del DFF dell’11 dic. 2009, in vigore dal 1° gen. 2010 (RU 2009 6575).
-[^108]: Nuovo testo giusta il n. I dell’O del DFF del 5 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4515).
-[^109]: Nuovo testo giusta il n. I dell’O del DFF del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5399).
-[^110]: Introdotto dal n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1605).
-[^111]: Nuovo testo giusta il n. I dell’O del DFF del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5399). La correzione dell’8 giu. 2021 concerne soltanto il testo francese (RU 2021 326)
-[^112]: Introdotto dal n. I dell’O del DFF del 31 mag. 2013 (RU 2013 1605). Nuovo testo giusta il n. I dell’O del DFF del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5399).
-[^113]: Abrogato dal n. I dell’O del DFF del 31 mag. 2013, con effetto dal 1° lug. 2013 (RU 2013 1605).
-[^114]: Nuovo testo giusta il n. I dell’O del DFF dell’11 dic. 2009, in vigore dal 1° gen. 2010 (RU 2009 6575).
-[^115]: Abrogato dal n. I dell’O del DFF del 31 mag. 2013, con effetto dal 1° lug. 2013 (RU 2013 1605).
-[^116]: Nuovo testo giusta il n. I dell’O del DFF del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3811).
-[^117]: Introdotto dal n. I dell’O del DFF del 22 set. 2009, in vigore dal 1° ott. 2009 (RU 2009 4771).
-[^118]: Introdotto n. I dell’O del DFF del 31 mag. 2013 (RU 2013 1605). Nuovo testo giusta il n. I dell’O del DFF del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3811).
-[^119]: Nuovo testo giusta il n. I dell’O del DFF del 12 giu. 2015, in vigore dal 1° ago. 2015 (RU 2015 2249).
-[^120]: Abrogati dal n. I dell’O del DFF del 31 mag. 2013, con effetto dal 1° lug. 2013 (RU 2013 1605).
-[^121]: Abrogato dal n. I 1 dell’O del DFF del 16 giu. 2008 concernente modifiche del diritto federale in seguito al cambiamento di primato presso PUBLICA, con effetto dal 1° lug. 2008 (RU 2008 2739).
-[^122]: Abrogato dal n. I dell’O del DFF del 31 mag. 2013, con effetto dal 1° lug. 2013 (RU 2013 1605).
+[^106]: Introdotto dal n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1605).
+[^107]: Introdotto dal n. I dell’O del DFF del 12 giu. 2015, in vigore dal 1° ago. 2015 (RU 2015 2249).
+[^108]: Nuovo testo giusta il n. I dell’O del DFF dell’11 dic. 2009, in vigore dal 1° gen. 2010 (RU 2009 6575).
+[^109]: Nuovo testo giusta il n. I dell’O del DFF del 5 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4515).
+[^110]: Nuovo testo giusta il n. I dell’O del DFF del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5399).
+[^111]: Introdotto dal n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1605).
+[^112]: Nuovo testo giusta il n. I dell’O del DFF del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5399). La correzione dell’8 giu. 2021 concerne soltanto il testo francese (RU 2021 326).
+[^113]: Introdotto dal n. I dell’O del DFF del 31 mag. 2013 (RU 2013 1605). Nuovo testo giusta il n. I dell’O del DFF del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5399).
+[^114]: Abrogato dal n. I dell’O del DFF del 31 mag. 2013, con effetto dal 1° lug. 2013 (RU 2013 1605).
+[^115]: Nuovo testo giusta il n. I dell’O del DFF dell’11 dic. 2009, in vigore dal 1° gen. 2010 (RU 2009 6575).
+[^116]: Abrogato dal n. I dell’O del DFF del 31 mag. 2013, con effetto dal 1° lug. 2013 (RU 2013 1605).
+[^117]: Nuovo testo giusta il n. I dell’O del DFF del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3811).
+[^118]: Introdotto dal n. I dell’O del DFF del 22 set. 2009, in vigore dal 1° ott. 2009 (RU 2009 4771).
+[^119]: Introdotto n. I dell’O del DFF del 31 mag. 2013 (RU 2013 1605). Nuovo testo giusta il n. I dell’O del DFF del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3811).
+[^120]: Nuovo testo giusta il n. I dell’O del DFF del 12 giu. 2015, in vigore dal 1° ago. 2015 (RU 2015 2249).
+[^121]: Abrogati dal n. I dell’O del DFF del 31 mag. 2013, con effetto dal 1° lug. 2013 (RU 2013 1605).
+[^122]: Abrogato dal n. I 1 dell’O del DFF del 16 giu. 2008 concernente modifiche del diritto federale in seguito al cambiamento di primato presso PUBLICA, con effetto dal 1° lug. 2008 (RU 2008 2739).
+[^123]: Abrogato dal n. I dell’O del DFF del 31 mag. 2013, con effetto dal 1° lug. 2013 (RU 2013 1605).
