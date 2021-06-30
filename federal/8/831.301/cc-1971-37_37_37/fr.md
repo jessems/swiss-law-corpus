@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1971/37_37_37"
 title: "Ordonnance du 15 janvier 1971 sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité (OPC-AVS/AI)"
 short: "OPC-AVS/AI"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/37_37_37/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-1971-37_37_37-20210101-fr-xml-1.xml"
+version: "2021-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/37_37_37/20210701/fr/xml/fedlex-data-admin-ch-eli-cc-1971-37_37_37-20210701-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>sur les prestations complémentaires à <br>l’assurance-vieille
 
 (OPC-AVS/AI)**[^1]** **[^2]**
 
-du 15 janvier 1971 (Etat le 1<sup>er</sup> janvier 2021)
+du 15 janvier 1971 (Etat le 1<sup>er</sup> juillet 2021)
 
 Le Conseil fédéral suisse,
 
@@ -153,19 +153,23 @@ Il n’est pas tenu compte, lorsqu’on additionne des dépenses reconnues et de
 
 Il n’est pas tenu compte, pour calculer la prestation complémentaire, du conjoint ou d’un autre membre de la famille qui séjourne pour une période prolongée à l’étranger ou dont le lieu de séjour est inconnu.
 
-### IIa. Revenus déterminants, dépenses reconnues et fortune[^34]
+###### Art. 10a[^34] Examen du droit des bénéficiaires de prestations transitoires <br>à des prestations complémentaires
+
+Les organes d’exécution examinent d’office s’il est prévisible qu’un bénéficiaire de prestations transitoires en vertu de la loi fédérale du 19 juin 2020 sur les prestations transitoires pour les chômeurs âgés[^35] aura droit à des prestations complémentaires à l’âge ordinaire de la retraite.
+
+### IIa. Revenus déterminants, dépenses reconnues et fortune[^36]
 
 ###### Art. 11 Évaluation du revenu en nature
 
-<sup>1</sup> Le revenu en nature est évalué selon les prescriptions valables pour l’assurance-vieillesse et survivants. Pour les enfants qui ne sont pas soumis à l’obligation de payer des cotisations prévue par la LAVS, la valeur de la nourriture et du logement est égale à la moitié des taux prévus à l’art. 11 RAVS[^35].[^36]
+<sup>1</sup> Le revenu en nature est évalué selon les prescriptions valables pour l’assurance-vieillesse et survivants. Pour les enfants qui ne sont pas soumis à l’obligation de payer des cotisations prévue par la LAVS, la valeur de la nourriture et du logement est égale à la moitié des taux prévus à l’art. 11 RAVS[^37].[^38]
 
-<sup>2</sup> ...[^37]
+<sup>2</sup> ...[^39]
 
-###### Art. 11a[^38] Revenu provenant de l’exercice d’une activité lucrative
+###### Art. 11a[^40] Revenu provenant de l’exercice d’une activité lucrative
 
 Le revenu annuel provenant de l’exercice d’une activité lucrative est calculé en déduisant du revenu brut les frais d’obtention du revenu dûment établis ainsi que les cotisations dues aux assurances sociales obligatoires et prélevées sur le revenu.
 
-###### Art. 12[^39] Valeur locative et revenu provenant de la sous-location
+###### Art. 12[^41] Valeur locative et revenu provenant de la sous-location
 
 <sup>1</sup> La valeur locative du logement occupé par le propriétaire ou l’usufruitier ainsi que le revenu provenant de la sous-location sont estimés selon les critères de la législation sur l’impôt cantonal direct du canton de domicile.
 
@@ -179,9 +183,9 @@ Le revenu annuel provenant de l’exercice d’une activité lucrative est calcu
 
 <sup>3</sup> Les prescriptions des al. 1 et 2 sont aussi valables pour les conventions analogues aux contrats d’entretien viager.
 
-###### Art. 14[^40]
+###### Art. 14[^42]
 
-###### Art. 14a[^41] Revenu de l’activité lucrative des assurés partiellement invalides
+###### Art. 14a[^43] Revenu de l’activité lucrative des assurés partiellement invalides
 
 <sup>1</sup> Le revenu de l’activité lucrative des invalides est pris en compte sur la base du montant effectivement obtenu par l’assuré dans la période déterminante.
 
@@ -189,40 +193,40 @@ Le revenu annuel provenant de l’exercice d’une activité lucrative est calcu
 
 Pour les invalides âgés de moins de 60 ans, le revenu de l’activité lucrative à prendre en compte correspond au moins:
 
-- a.[^42] au montant maximum destiné à la couverture des besoins vitaux des personnes seules selon l’art. 10, al. 1, let. a, ch. 1, LPC, augmenté d’un tiers, pour un taux d’invalidité de 40 à moins de 50 %;
+- a.[^44] au montant maximum destiné à la couverture des besoins vitaux des personnes seules selon l’art. 10, al. 1, let. a, ch. 1, LPC, augmenté d’un tiers, pour un taux d’invalidité de 40 à moins de 50 %;
 - b. au montant maximum destiné à la couverture des besoins selon la let. a, pour un taux d’invalidité de 50 à moins de 60 %;
-- c. aux deux tiers du montant maximum destiné à la couverture des besoins vitaux selon la let. a, pour un taux d’invalidité de 60 à moins de 70 %.[^43]
+- c. aux deux tiers du montant maximum destiné à la couverture des besoins vitaux selon la let. a, pour un taux d’invalidité de 60 à moins de 70 %.[^45]
 
 <sup>3</sup>
 
 L’al. 2 n’est pas applicable si:
 
-- a.[^44] l’invalidité de personnes sans activité lucrative a été établie conformément à l’art. 28*a*, al. 2, de la loi fédérale du 19 juin 1959 sur l’assurance-invalidité (LAI)[^45], ou si
-- b. l’invalide travaille dans un atelier au sens de l’art. 3, al. 1, let. a, de la loi fédérale du 6 octobre 2006 sur les institutions destinées à promouvoir l’intégration des personnes invalides (LIPPI)[^46].[^47]
+- a.[^46] l’invalidité de personnes sans activité lucrative a été établie conformément à l’art. 28*a*, al. 2, de la loi fédérale du 19 juin 1959 sur l’assurance-invalidité (LAI)[^47], ou si
+- b. l’invalide travaille dans un atelier au sens de l’art. 3, al. 1, let. a, de la loi fédérale du 6 octobre 2006 sur les institutions destinées à promouvoir l’intégration des personnes invalides (LIPPI)[^48].[^49]
 
-###### Art. 14b[^48] Prise en compte du revenu des veuves non invalides
+###### Art. 14b[^50] Prise en compte du revenu des veuves non invalides
 
 Pour les veuves non invalides qui n’ont pas d’enfants mineurs, le revenu de l’activité lucrative à prendre en compte correspond au moins:
 
-- a.[^49] au double du montant maximum destiné à la couverture des besoins vitaux des personnes seules selon l’art. 10, al. 1, let. a, ch. 1, LPC, jusqu’à 40 ans révolus;
+- a.[^51] au double du montant maximum destiné à la couverture des besoins vitaux des personnes seules selon l’art. 10, al. 1, let. a, ch. 1, LPC, jusqu’à 40 ans révolus;
 - b. au montant maximum destiné à la couverture des besoins vitaux selon la let. a, entre la 41<sup>e</sup> et la 50<sup>e</sup> année;
 - c. aux deux tiers du montant maximum destiné à la couverture des besoins vitaux selon la let. a, entre la 51<sup>e</sup> et la 60<sup>e</sup> année.
 
 ###### Art. 15 Cas particuliers
 
-<sup>1</sup> Le revenu réalisé par des invalides travaillant dans des ateliers au sens de l’art. 3, al. 1, let. a, LIPPI est pris en compte comme revenu d’une activité lucrative, pour le calcul de la prestation complémentaire, dans la mesure où il fait partie du revenu déterminant soumis à cotisation dans l’AVS ou en ferait partie si l’invalide était encore tenu de cotiser.[^50]
+<sup>1</sup> Le revenu réalisé par des invalides travaillant dans des ateliers au sens de l’art. 3, al. 1, let. a, LIPPI est pris en compte comme revenu d’une activité lucrative, pour le calcul de la prestation complémentaire, dans la mesure où il fait partie du revenu déterminant soumis à cotisation dans l’AVS ou en ferait partie si l’invalide était encore tenu de cotiser.[^52]
 
 <sup>2</sup> Si un assuré travaille dans le ménage ou l’entreprise d’un parent par le sang, les prestations en espèces et en nature que ce dernier lui verse sont prises en compte comme revenu d’une activité lucrative dans la mesure où l’assuré remplace un autre salarié.
 
-###### Art. 15a[^51] Anticipation de la rente
+###### Art. 15a[^53] Anticipation de la rente
 
-En cas d’anticipation de la rente au sens de l’art. 40 LAVS[^52], le montant de la rente réduite est pris en compte comme revenu dans le calcul de la prestation complémentaire annuelle.
+En cas d’anticipation de la rente au sens de l’art. 40 LAVS[^54], le montant de la rente réduite est pris en compte comme revenu dans le calcul de la prestation complémentaire annuelle.
 
-###### Art. 15b[^53] Prise en compte de l’allocation pour impotent
+###### Art. 15b[^55] Prise en compte de l’allocation pour impotent
 
 Si la taxe journalière d’un home ou d’un hôpital comprend les frais de soins en faveur d’une personne impotente, l’allocation pour impotent de l’AVS, de l’AI, de l’assurance militaire ou de l’assurance-accidents seront pris en compte comme revenus.
 
-###### Art. 15c[^54] Prise en compte des rentes viagères avec restitution
+###### Art. 15c[^56] Prise en compte des rentes viagères avec restitution
 
 <sup>1</sup> La valeur de rachat des rentes viagères avec restitution est prise en compte comme élément de fortune.
 
@@ -235,58 +239,58 @@ Sont pris en compte dans les revenus déterminants:
 - a. la rente périodique versée, à concurrence de 80 %;
 - b. une éventuelle participation aux excédents, en totalité.
 
-###### Art. 15d[^55] Rente de la prévoyance professionnelle en cas de découvert
+###### Art. 15d[^57] Rente de la prévoyance professionnelle en cas de découvert
 
-Lorsqu’en vertu de l’art. 65*d*, al. 3, let. b, de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité[^56], une contribution destinée à résorber un découvert est prélevée auprès des bénéficiaires de rente, la rente diminuée du montant de la contribution est prise en compte en tant que revenu pour le calcul de la prestation complémentaire annuelle.
+Lorsqu’en vertu de l’art. 65*d*, al. 3, let. b, de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité[^58], une contribution destinée à résorber un découvert est prélevée auprès des bénéficiaires de rente, la rente diminuée du montant de la contribution est prise en compte en tant que revenu pour le calcul de la prestation complémentaire annuelle.
 
-###### Art. 15e[^57] Renonciation à un usufruit ou à un droit d’habitation
+###### Art. 15e[^59] Renonciation à un usufruit ou à un droit d’habitation
 
 <sup>1</sup> Si une personne renonce volontairement à un usufruit ou à un droit d’habitation, la valeur annuelle de l’usufruit ou du droit d’habitation est prise en compte comme revenu.
 
 <sup>2</sup> La valeur annuelle correspond à la valeur locative diminuée des coûts que le titulaire de l’usufruit ou du droit d’habitation a assumés ou aurait dû assumer en lien avec l’usufruit ou le droit d’habitation.
 
-###### Art. 16[^58] Frais d’entretien des bâtiments[^59]
+###### Art. 16[^60] Frais d’entretien des bâtiments[^61]
 
 <sup>1</sup> La déduction forfaitaire prévue pour l’impôt cantonal direct dans le canton de domicile s’applique aux frais d’entretien des bâtiments.
 
 <sup>2</sup> Lorsque la législation fiscale cantonale ne prévoit pas de déduction forfaitaire, celle de l’impôt fédéral direct est déterminante.
 
-###### Art. 16a[^60] Forfait pour frais accessoires
+###### Art. 16a[^62] Forfait pour frais accessoires
 
 <sup>1</sup> Seul un forfait pour frais accessoires est admis pour les personnes habitant un immeuble qui leur appartient.
 
 <sup>2</sup> L’al. 1 s’applique également aux personnes qui bénéficient d’un usufruit ou qui sont titulaires d’un droit d’habitation sur l’immeuble qu’elles habitent.
 
-<sup>3</sup> Le montant du forfait s’élève à 2520 francs par année.[^61]
+<sup>3</sup> Le montant du forfait s’élève à 2520 francs par année.[^63]
 
-<sup>4</sup> Le montant maximum au sens de l’art. 10, al. 1, let. b, LPC, doit être respecté.[^62]
+<sup>4</sup> Le montant maximum au sens de l’art. 10, al. 1, let. b, LPC, doit être respecté.[^64]
 
-###### Art. 16b[^63] Forfait pour frais de chauffage
+###### Art. 16b[^65] Forfait pour frais de chauffage
 
-<sup>1</sup> En sus des frais accessoires usuels, un forfait pour frais de chauffage est accordé aux personnes qui vivent en location dans un appartement qu’elles sont appelées à chauffer elles-mêmes lorsqu’elles n’ont aucun frais de chauffage à payer à leur bailleur au sens de l’art. 257*b*, al. 1, du code des obligations (CO) [^64].
+<sup>1</sup> En sus des frais accessoires usuels, un forfait pour frais de chauffage est accordé aux personnes qui vivent en location dans un appartement qu’elles sont appelées à chauffer elles-mêmes lorsqu’elles n’ont aucun frais de chauffage à payer à leur bailleur au sens de l’art. 257*b*, al. 1, du code des obligations (CO) [^66].
 
 <sup>2</sup> Le montant du forfait est égal à la moitié du montant fixé à l’art. 16*a*.
 
-###### Art. 16c[^65] Partage obligatoire du loyer
+###### Art. 16c[^67] Partage obligatoire du loyer
 
 <sup>1</sup> Lorsque des appartements ou des maisons familiales sont aussi occupés par des personnes non comprises dans le calcul des PC, le loyer doit être réparti entre toutes les personnes. Les parts de loyer des personnes non comprises dans le calcul des PC ne sont pas prises en compte lors du calcul de la prestation complémentaire annuelle.
 
 <sup>2</sup> En principe, le montant du loyer est réparti à parts égales entre toutes les personnes.
 
-###### Art. 16c<sup>bis</sup>[^66] Loyer pour les personnes vivant en communauté d’habitation
+###### Art. 16c<sup>bis</sup>[^68] Loyer pour les personnes vivant en communauté d’habitation
 
 Si plusieurs personnes comprises dans le calcul commun de la prestation complémentaire annuelle en vertu de l’art. 9, al. 2, LPC vivent en communauté d’habitation avec d’autres personnes non incluses dans le calcul, les suppléments prévus pour le montant maximal reconnu au titre du loyer conformément à l’art. 10, al. 1, let. b, LPC, ne sont accordés que pour les personnes comprises dans le calcul commun. L’art. 10, al. 1<sup>bis</sup>, 1<sup>re</sup> phrase, LPC n’est pas applicable.
 
-###### Art. 16d[^67] Prime de l’assurance obligatoire des soins
+###### Art. 16d[^69] Prime de l’assurance obligatoire des soins
 
-Est considérée comme prime effective visée à l’art. 10, al. 3, let. d, LPC la prime qui a été approuvée par l’autorité de surveillance au sens de l’art. 16 de la loi du 26 septembre 2014 sur la surveillance le l’assurance-maladie[^68], pour l’assureur, le canton et la région de prime du bénéficiaire de prestations complémentaires, dans les domaines suivants:
+Est considérée comme prime effective visée à l’art. 10, al. 3, let. d, LPC la prime qui a été approuvée par l’autorité de surveillance au sens de l’art. 16 de la loi du 26 septembre 2014 sur la surveillance le l’assurance-maladie[^70], pour l’assureur, le canton et la région de prime du bénéficiaire de prestations complémentaires, dans les domaines suivants:
 
 - a. le groupe d’âge;
 - b. la franchise;
 - c. la forme d’assurance;
 - d. la couverture des accidents.
 
-###### Art. 16e[^69] Frais de prise en charge extrafamiliale d’enfants
+###### Art. 16e[^71] Frais de prise en charge extrafamiliale d’enfants
 
 <sup>1</sup>
 
@@ -303,7 +307,7 @@ Les frais ne sont reconnus que si un parent élevant seul ses enfants ou les deu
 - a. exercent simultanément une activité lucrative, ou
 - b. ne sont pas en mesure, pour des raisons de santé, d’assurer pleinement la prise en charge nécessaire au bien de l’enfant.
 
-###### Art. 17[^70] Calcul de la fortune nette
+###### Art. 17[^72] Calcul de la fortune nette
 
 <sup>1</sup> La fortune nette est calculée en déduisant les dettes prouvées de la fortune brute.
 
@@ -316,30 +320,30 @@ De la valeur d’un immeuble qui sert d’habitation au bénéficiaire de presta
 - a. la franchise visée à l’art. 11, al. 1, let. c, 2<sup>e</sup> partie de la phrase, LPC ou à l’art. 11, al. 1<sup>bis</sup>, LPC;
 - b. les dettes hypothécaires, pour autant qu’elles n’excèdent pas la valeur restante de l’immeuble après la déduction visée à la let. a.
 
-###### Art. 17a[^71] Évaluation de la fortune
+###### Art. 17a[^73] Évaluation de la fortune
 
 <sup>1</sup> La fortune prise en compte doit être évaluée selon les règles de la législation sur l’impôt cantonal direct du canton du domicile.
 
-<sup>2</sup> et <sup>3</sup>...[^72]
+<sup>2</sup> et <sup>3</sup>...[^74]
 
 <sup>4</sup> Lorsque des immeubles ne servent pas d’habitation au requérant ou à une personne comprise dans le calcul de la prestation complémentaire, ils seront pris en compte à la valeur vénale.
 
-<sup>5</sup> En cas de dessaisissement d’un immeuble, à titre onéreux ou gratuit, est déterminante la valeur vénale pour savoir s’il y a renonciation à des parts de fortune au sens de l’art. 11, al. 1, let. g, LPC.[^73] La valeur vénale n’est pas applicable si, légalement, il existe un droit d’acquérir l’immeuble à une valeur inférieure.[^74]
+<sup>5</sup> En cas de dessaisissement d’un immeuble, à titre onéreux ou gratuit, est déterminante la valeur vénale pour savoir s’il y a renonciation à des parts de fortune au sens de l’art. 11, al. 1, let. g, LPC.[^75] La valeur vénale n’est pas applicable si, légalement, il existe un droit d’acquérir l’immeuble à une valeur inférieure.[^76]
 
-<sup>6</sup> En lieu et place de la valeur vénale, les cantons peuvent appliquer uniformément la valeur de répartition déterminante pour les répartitions intercantonales.[^75]
+<sup>6</sup> En lieu et place de la valeur vénale, les cantons peuvent appliquer uniformément la valeur de répartition déterminante pour les répartitions intercantonales.[^77]
 
-###### Art. 17b[^76] Dessaisissement de parts de fortune. Principe
+###### Art. 17b[^78] Dessaisissement de parts de fortune. Principe
 
 Il y a dessaisissement de fortune lorsqu’une personne:
 
 - a. aliène des parts de fortune sans obligation légale et que la contre-prestation n’atteint pas au moins 90 % de la valeur de la prestation, ou
 - b. a consommé, au cours de la période considérée, une part de fortune excédant ce qui aurait été admis sur la base de l’art. 11*a*, al. 3, LPC.
 
-###### Art. 17c[^77] Montant du dessaisissement en cas d’aliénation
+###### Art. 17c[^79] Montant du dessaisissement en cas d’aliénation
 
 Le montant du dessaisissement en cas d’aliénation correspond à la différence entre la valeur de la prestation et la valeur de la contre-prestation.
 
-###### Art. 17d[^78] Montant du dessaisissement en cas de consommation excessive de la fortune
+###### Art. 17d[^80] Montant du dessaisissement en cas de consommation excessive de la fortune
 
 <sup>1</sup> Le montant du dessaisissement en cas de consommation excessive de la fortune correspond à la différence entre la consommation effective de la fortune et la consommation admise pour la période considérée.
 
@@ -359,9 +363,9 @@ Ne sont pas pris en compte dans la détermination du montant du dessaisissement:
   - 5. frais de formation et de perfectionnement à des fins professionnelles,
   - 6. durant les années précédant l’octroi de la prestation complémentaire annuelle, dépenses nécessaires à l’entretien usuel de l’assuré lorsque les revenus réalisés étaient insuffisants;
 - c. les pertes de fortune involontaires qui ne sont pas imputables à une action intentionnelle ou à une négligence grave du requérant;
-- d. les versements à titre de réparation du tort moral, y compris la contribution de solidarité prévue à l’art. 4, al. 1, de la loi fédérale du 30 septembre 2016 sur les mesures de coercition à des fins d’assistance et les placements extrafamiliaux antérieurs à 1981[^79].
+- d. les versements à titre de réparation du tort moral, y compris la contribution de solidarité prévue à l’art. 4, al. 1, de la loi fédérale du 30 septembre 2016 sur les mesures de coercition à des fins d’assistance et les placements extrafamiliaux antérieurs à 1981[^81].
 
-###### Art. 17e[^80] Prise en compte de la fortune qui a fait l’objet d’un dessaisissement
+###### Art. 17e[^82] Prise en compte de la fortune qui a fait l’objet d’un dessaisissement
 
 <sup>1</sup> Le montant de la fortune qui a fait l’objet d’un dessaisissement au sens de l’art. 11*a*, al. 2 et 3, LPC et qui doit être pris en compte dans le calcul de la prestation complémentaire est réduit chaque année de 10 000 francs.
 
@@ -369,23 +373,23 @@ Ne sont pas pris en compte dans la détermination du montant du dessaisissement:
 
 <sup>3</sup> Est déterminant pour le calcul de la prestation complémentaire annuelle le montant réduit de la fortune au 1<sup>er</sup> janvier de l’année pour laquelle la prestation est servie.
 
-###### Art. 18[^81] Succession indivise
+###### Art. 18[^83] Succession indivise
 
 Tant que le conjoint survivant n’a pas fait usage de son droit d’option sur la succession de son conjoint décédé avant le 1<sup>er</sup> janvier 1988, un quart de la succession est considéré comme fortune du conjoint survivant et les trois quarts répartis en parts égales entre les enfants.
 
-### III. Remboursement de frais de maladie et d’invalidité[^82]
+### III. Remboursement de frais de maladie et d’invalidité[^84]
 
-###### Art. 19[^83] Frais de maladie et d’invalidité des enfants dont il n’est pas tenu compte
+###### Art. 19[^85] Frais de maladie et d’invalidité des enfants dont il n’est pas tenu compte
 
 Les frais de maladie et d’invalidité des enfants dont il n’est pas tenu compte dans le calcul de la prestation complémentaire annuelle conformément à l’art. 8, al. 2, doivent être remboursés dans la mesure où ils dépassent la part des revenus excédentaires.
 
-###### Art. 19a[^84]
+###### Art. 19a[^86]
 
-###### Art. 19b[^85] Relèvement des montants maximaux
+###### Art. 19b[^87] Relèvement des montants maximaux
 
-<sup>1</sup> Pour les personnes vivant à domicile qui ont droit à une allocation pour impotent de l’AI ou de l’assurance-accidents, le montant fixé à l’art. 14, al. 3, let. a, ch. 1, LPC est augmenté à 60 000 francs en cas d’impotence moyenne dans la mesure où les frais de soins et d’assistance ne sont pas couverts par l’allocation pour impotent et la contribution d’assistance de l’AVS ou de l’AI.[^86]
+<sup>1</sup> Pour les personnes vivant à domicile qui ont droit à une allocation pour impotent de l’AI ou de l’assurance-accidents, le montant fixé à l’art. 14, al. 3, let. a, ch. 1, LPC est augmenté à 60 000 francs en cas d’impotence moyenne dans la mesure où les frais de soins et d’assistance ne sont pas couverts par l’allocation pour impotent et la contribution d’assistance de l’AVS ou de l’AI.[^88]
 
-<sup>2</sup> Pour les couples vivant à domicile qui ont droit à une allocation pour impotent de l’AI ou de l’assurance-accidents, le montant fixé à l’art. 14, al. 3, let. a, ch. 2, LPC est augmenté comme suit dans la mesure où les frais de soins et d’assistance ne sont pas couverts par l’allocation pour impotent et la contribution d’assistance de l’AVS ou de l’AI:[^87]
+<sup>2</sup> Pour les couples vivant à domicile qui ont droit à une allocation pour impotent de l’AI ou de l’assurance-accidents, le montant fixé à l’art. 14, al. 3, let. a, ch. 2, LPC est augmenté comme suit dans la mesure où les frais de soins et d’assistance ne sont pas couverts par l’allocation pour impotent et la contribution d’assistance de l’AVS ou de l’AI:[^89]
 
 | Nombre de personnes | Degré d’impotence | Montant maximal |
 |---|---|---|
@@ -396,33 +400,33 @@ Les frais de maladie et d’invalidité des enfants dont il n’est pas tenu com
 | un seul conjoint | grave | 115 000 francs |
 | un seul conjoint | moyen | 85 000 francs |
 
-### IV.[^88] Dispositions diverses
+### IV.[^90] Dispositions diverses
 
-###### Art. 20[^89] Exercice du droit
+###### Art. 20[^91] Exercice du droit
 
-<sup>1</sup> La personne qui veut faire valoir un droit à une prestation complémentaire annuelle doit déposer une demande écrite. L’art. 67, al. 1, RAVS[^90], est applicable par analogie.
+<sup>1</sup> La personne qui veut faire valoir un droit à une prestation complémentaire annuelle doit déposer une demande écrite. L’art. 67, al. 1, RAVS[^92], est applicable par analogie.
 
 <sup>2</sup> La formule de demande doit donner des indications sur l’état civil de l’ayant droit et sur les conditions de revenu et de fortune de toutes les personnes comprises dans le calcul de la prestation complémentaire annuelle.
 
-###### Art. 21[^91] Durée de la procédure
+###### Art. 21[^93] Durée de la procédure
 
 <sup>1</sup> En règle générale, la décision concernant l’octroi d’une prestation et son montant doit être rendue dans un délai de 90 jours à compter de la réception de la demande de prestation complémentaire annuelle.
 
 <sup>2</sup> Si ce délai ne peut pas être respecté, des avances au sens l’art. 19, al. 4, LPGA doivent être versées si le requérant s’est entièrement conformé à l’obligation de collaborer qui lui incombe et si le droit à des prestations semble avéré.
 
-###### Art. 21a[^92] Arrondissement des montants versés
+###### Art. 21a[^94] Arrondissement des montants versés
 
 Les montants mensuels de la prestation complémentaire annuelle doivent être arrondis au franc supérieur.
 
-###### Art. 21b[^93] Versement aux couples ayant chacun un droit propre à la rente
+###### Art. 21b[^95] Versement aux couples ayant chacun un droit propre à la rente
 
-<sup>1</sup> La prestation complémentaire annuelle est versée mensuellement, séparément et par moitié à chacun des conjoints si chacun d’eux a un droit propre à une rente de l’AVS ou de l’AI. En cas de remboursement unique, les organes des PC peuvent verser la totalité du montant au conjoint concerné.[^94]
+<sup>1</sup> La prestation complémentaire annuelle est versée mensuellement, séparément et par moitié à chacun des conjoints si chacun d’eux a un droit propre à une rente de l’AVS ou de l’AI. En cas de remboursement unique, les organes des PC peuvent verser la totalité du montant au conjoint concerné.[^96]
 
 <sup>2</sup> Par une requête commune, les époux peuvent en tout temps exiger un versement du montant total de la prestation complémentaire en mains de l’un d’eux seulement; chaque conjoint peut en tout temps exiger à nouveau un versement séparé.
 
 <sup>3</sup> Les décisions contraires du juge civil sont réservées.
 
-###### Art. 21c[^95] Versement aux personnes vivant dans un home ou dans un hôpital
+###### Art. 21c[^97] Versement aux personnes vivant dans un home ou dans un hôpital
 
 Si le bénéficiaire cède au fournisseur de prestations le montant de la prestation complémentaire annuelle pour le séjour dans un home ou un hôpital en vertu de l’art. 21*a*, al. 3, LPC, l’ordre suivant s’applique pour le versement de la prestation complémentaire annuelle:
 
@@ -433,25 +437,25 @@ Si le bénéficiaire cède au fournisseur de prestations le montant de la presta
 
 ###### Art. 22 Paiement d’arriérés
 
-<sup>1</sup> Si la demande d’une prestation complémentaire annuelle est faite dans les six mois à compter de la notification d’une décision de rente de l’AVS ou de l’AI, le droit prend naissance le mois au cours duquel la formule de demande de rente a été déposée, mais au plus tôt dès le début du droit à la rente.[^96]
+<sup>1</sup> Si la demande d’une prestation complémentaire annuelle est faite dans les six mois à compter de la notification d’une décision de rente de l’AVS ou de l’AI, le droit prend naissance le mois au cours duquel la formule de demande de rente a été déposée, mais au plus tôt dès le début du droit à la rente.[^98]
 
-<sup>2</sup> L’alinéa précédent est applicable lorsqu’une rente en cours de l’assurance-vieillesse et survivants ou de l’assurance-invalidité est modifiée par une décision.[^97]
+<sup>2</sup> L’alinéa précédent est applicable lorsqu’une rente en cours de l’assurance-vieillesse et survivants ou de l’assurance-invalidité est modifiée par une décision.[^99]
 
 <sup>3</sup> Le droit à des prestations complémentaires déjà octroyées mais n’ayant pu être versées au destinataire s’éteint si le paiement n’est pas requis dans le délai d’une année.
 
-<sup>4</sup> Lorsqu’une autorité d’assistance, publique ou privée, a consenti des avances à un assuré en attendant qu’il soit statué sur ses droits aux prestations complémentaires, l’autorité en question peut être directement remboursée au moment du versement des prestations complémentaires accordées rétroactivement.[^98]
+<sup>4</sup> Lorsqu’une autorité d’assistance, publique ou privée, a consenti des avances à un assuré en attendant qu’il soit statué sur ses droits aux prestations complémentaires, l’autorité en question peut être directement remboursée au moment du versement des prestations complémentaires accordées rétroactivement.[^100]
 
-<sup>5</sup> Si un canton a accordé des réductions de primes dans l’assurance-maladie et qu’il alloue des prestations complémentaires avec effet rétroactif pour cette même période, il peut compenser le versement rétroactif avec les réductions de primes déjà versées.[^99]
+<sup>5</sup> Si un canton a accordé des réductions de primes dans l’assurance-maladie et qu’il alloue des prestations complémentaires avec effet rétroactif pour cette même période, il peut compenser le versement rétroactif avec les réductions de primes déjà versées.[^101]
 
-###### Art. 22a[^100]
+###### Art. 22a[^102]
 
-###### Art. 23[^101] Revenu et fortune déterminants; période de calcul
+###### Art. 23[^103] Revenu et fortune déterminants; période de calcul
 
 <sup>1</sup> Sont pris en compte en règle générale pour le calcul de la prestation complémentaire annuelle, les revenus déterminants obtenus au cours de l’année civile précédente et l’état de la fortune le 1<sup>er</sup> janvier de l’année pour laquelle la prestation est servie.
 
 <sup>2</sup> Pour les assurés dont la fortune et les revenus déterminants à prendre en compte au sens de la LPC peuvent être établis à l’aide d’une taxation fiscale, les organes cantonaux d’exécution sont autorisés à retenir, comme période de calcul, celle sur laquelle se fonde la dernière taxation fiscale, si aucune modification de la situation économique de l’assuré n’est intervenue entre-temps.
 
-<sup>3</sup> La prestation complémentaire annuelle doit toujours être calculée compte tenu des rentes, pensions et autres prestations périodiques en cours (art. 11, al. 1, let. d, LPC).[^102]
+<sup>3</sup> La prestation complémentaire annuelle doit toujours être calculée compte tenu des rentes, pensions et autres prestations périodiques en cours (art. 11, al. 1, let. d, LPC).[^104]
 
 <sup>4</sup> Si la personne qui sollicite l’octroi d’une prestation complémentaire annuelle peut rendre vraisemblable que, durant la période pour laquelle elle demande la prestation, ses revenus déterminants seront notablement inférieurs à ceux qu’elle avait obtenus au cours de la période servant de base de calcul conformément à l’al. 1 ou au 2, ce sont les revenus déterminants probables, convertis en revenu annuel, et la fortune existant à la date à laquelle le droit à la prestation complémentaire annuelle prend naissance, qui sont déterminants.
 
@@ -459,44 +463,44 @@ Si le bénéficiaire cède au fournisseur de prestations le montant de la presta
 
 L’ayant droit ou son représentant légal ou, le cas échéant, le tiers ou l’autorité à qui la prestation complémentaire est versée, doit communiquer sans retard à l’organe cantonal compétent tout changement dans la situation personnelle et toute modification sensible dans la situation matérielle du bénéficiaire de la prestation. Cette obligation de renseigner vaut aussi pour les modifications concernant les membres de la famille de l’ayant droit.
 
-###### Art. 25[^103] Modification de la prestation complémentaire annuelle[^104]
+###### Art. 25[^105] Modification de la prestation complémentaire annuelle[^106]
 
 <sup>1</sup>
 
-La prestation complémentaire annuelle doit être augmentée, réduite ou supprimée:[^105]
+La prestation complémentaire annuelle doit être augmentée, réduite ou supprimée:[^107]
 
-- a.[^106] lors de chaque changement survenant au sein d’une communauté de personnes comprises dans le calcul de la prestation complémentaire annuelle;
+- a.[^108] lors de chaque changement survenant au sein d’une communauté de personnes comprises dans le calcul de la prestation complémentaire annuelle;
 - b. lors de chaque modification de la rente de l’assurance-vieillesse et survivants ou de l’assurance-invalidité;
-- c.[^107] lorsque les dépenses reconnues, les revenus déterminants et la fortune subissent une diminution ou une augmentation pour une durée qui sera vraisemblablement longue; sont déterminants les dépenses nouvelles et les revenus nouveaux et durables, convertis sur une année, ainsi que la fortune existant à
+- c.[^109] lorsque les dépenses reconnues, les revenus déterminants et la fortune subissent une diminution ou une augmentation pour une durée qui sera vraisemblablement longue; sont déterminants les dépenses nouvelles et les revenus nouveaux et durables, convertis sur une année, ainsi que la fortune existant à
 - la date à laquelle le changement intervient; on peut renoncer à adapter la prestation complémentaire annuelle, lorsque la modification est inférieure à 120 francs par an;
-- d.[^108] lors d’un contrôle périodique, si l’on constate un changement des dépenses reconnues, des revenus déterminants et de la fortune; on pourra renoncer à rectifier la prestation complémentaire annuelle, lorsque la modification est inférieure à 120 francs par an.
+- d.[^110] lors d’un contrôle périodique, si l’on constate un changement des dépenses reconnues, des revenus déterminants et de la fortune; on pourra renoncer à rectifier la prestation complémentaire annuelle, lorsque la modification est inférieure à 120 francs par an.
 
 <sup>2</sup>
 
 La nouvelle décision doit porter effet dès la date suivante:
 
 - a. dans les cas prévus par l’al. 1, let. a et b, en cas de changement au sein d’une communauté de personnes, sans effet sur la rente, dès le début du mois qui suit celui au cours duquel le changement est survenu; lors d’une modification de la rente, dès le début du mois au cours duquel la nouvelle rente a pris naissance ou au cours duquel le droit à la rente s’éteint;
-- b.[^109] dans les cas prévus par l’al. 1, let. c, lors d’une augmentation de l’excédent des dépenses, dès le début du mois au cours duquel le changement a été annoncé, mais au plus tôt à partir du mois dans lequel celui-ci est survenu;
-- c.[^110] dans les cas prévus par l’al. 1, let. c, lors d’une diminution de l’excédent des dépenses, au plus tard dès le début du mois qui suit celui au cours duquel la nouvelle décision a été rendue; la créance en restitution est réservée lorsque l’obligation de renseigner a été violée;
-- d.[^111] dans les cas prévus par l’al. 1, let. d, dès le début du mois au cours duquel le changement a été annoncé, mais au plus tôt à partir du mois dans lequel celui-ci est survenu et au plus tard dès le début du mois qui suit celui au cours duquel la nouvelle décision a été rendue. La créance en restitution est réservée lorsque l’obligation de renseigner a été violée.
+- b.[^111] dans les cas prévus par l’al. 1, let. c, lors d’une augmentation de l’excédent des dépenses, dès le début du mois au cours duquel le changement a été annoncé, mais au plus tôt à partir du mois dans lequel celui-ci est survenu;
+- c.[^112] dans les cas prévus par l’al. 1, let. c, lors d’une diminution de l’excédent des dépenses, au plus tard dès le début du mois qui suit celui au cours duquel la nouvelle décision a été rendue; la créance en restitution est réservée lorsque l’obligation de renseigner a été violée;
+- d.[^113] dans les cas prévus par l’al. 1, let. d, dès le début du mois au cours duquel le changement a été annoncé, mais au plus tôt à partir du mois dans lequel celui-ci est survenu et au plus tard dès le début du mois qui suit celui au cours duquel la nouvelle décision a été rendue. La créance en restitution est réservée lorsque l’obligation de renseigner a été violée.
 
-<sup>3</sup> Suite à une diminution de la fortune, un nouveau calcul de la prestation complémentaire annuelle ne peut être effectué qu’une fois par an.[^112]
+<sup>3</sup> Suite à une diminution de la fortune, un nouveau calcul de la prestation complémentaire annuelle ne peut être effectué qu’une fois par an.[^114]
 
-<sup>4</sup> Si une prestation complémentaire en cours doit être réduite, en raison de la prise en compte d’un revenu minimum au sens des art. 14*a*, al. 2, et 14*b*, la réduction ne pourra avoir lieu avant l’écoulement d’un délai de six mois dès la notification de la décision afférente.[^113]
+<sup>4</sup> Si une prestation complémentaire en cours doit être réduite, en raison de la prise en compte d’un revenu minimum au sens des art. 14*a*, al. 2, et 14*b*, la réduction ne pourra avoir lieu avant l’écoulement d’un délai de six mois dès la notification de la décision afférente.[^115]
 
-###### Art. 25a[^114] Définition du home
+###### Art. 25a[^116] Définition du home
 
 <sup>1</sup> Est considérée comme home toute institution qui est reconnue comme telle par un canton ou qui dispose d’une autorisation cantonale d’exploiter.
 
-<sup>2</sup> Si, dans le cadre de l’octroi d’une allocation pour impotent, l’office AI considère un assuré comme une personne séjournant dans un home au sens de l’art. 42<sup>ter</sup>, al. 2, LAI[^115], cet assuré sera également considéré comme telle dans le cadre du droit aux prestations complémentaires.[^116]
+<sup>2</sup> Si, dans le cadre de l’octroi d’une allocation pour impotent, l’office AI considère un assuré comme une personne séjournant dans un home au sens de l’art. 42<sup>ter</sup>, al. 2, LAI[^117], cet assuré sera également considéré comme telle dans le cadre du droit aux prestations complémentaires.[^118]
 
-###### Art. 26[^117] Répartition des communes dans les régions déterminantes pour les loyers
+###### Art. 26[^119] Répartition des communes dans les régions déterminantes pour les loyers
 
 <sup>1</sup> La région 1 correspond au type 111 de la typologie des communes 2012 (25 catégories). Elle comprend les cinq centres urbains de Berne, Zurich, Bâle, Genève et Lausanne.
 
 <sup>2</sup> Les autres communes sont réparties dans deux régions définies sur la base de la typologie urbain-rural 2012. La région 2 comprend les communes des catégories «urbain» et «intermédiaire», la région 3 les communes de la catégorie «rural».
 
-###### Art. 26a[^118] Réduction ou augmentation des montants maximaux reconnus au titre du loyer
+###### Art. 26a[^120] Réduction ou augmentation des montants maximaux reconnus au titre du loyer
 
 <sup>1</sup>
 
@@ -517,19 +521,19 @@ Elle doit notamment indiquer:
 
 <sup>4</sup> Elle doit être déposée au plus tard le 30 juin de l’année précédente.
 
-###### Art. 26b[^119] Règle d’arrondissement des montants versés
+###### Art. 26b[^121] Règle d’arrondissement des montants versés
 
 <sup>1</sup> Les montants mensuels de la prestation complémentaire annuelle doivent être arrondis au franc supérieur; ils seront arrondis à 10 francs s’ils sont inférieurs à cette somme.
 
-<sup>2</sup> ...[^120]
+<sup>2</sup> ...[^122]
 
-###### Art. 27[^121] Délai de restitution des prestations légalement perçues
+###### Art. 27[^123] Délai de restitution des prestations légalement perçues
 
 <sup>1</sup> La restitution des prestations légalement perçues visée à l’art. 16*a*, al. 1 et 2, LPC doit être effectuée dans un délai de trois mois à compter de l’entrée en force de la décision en restitution.
 
 <sup>2</sup> S’il faut vendre un ou plusieurs immeubles pour procéder à la restitution, ce délai est porté à une année, mais à 30 jours au plus après le transfert de la propriété.
 
-###### Art. 27a[^122] Évaluation de la succession
+###### Art. 27a[^124] Évaluation de la succession
 
 <sup>1</sup> Pour le calcul de la restitution des prestations légalement perçues, la succession doit être évaluée selon les règles de la législation sur l’impôt cantonal direct du canton du domicile qui concernent l’évaluation de la fortune. La fortune au jour du décès est déterminante.
 
@@ -537,23 +541,23 @@ Elle doit notamment indiquer:
 
 <sup>3</sup> En lieu et place de la valeur vénale, les cantons peuvent appliquer uniformément la valeur de répartition déterminante pour la répartition fiscale intercantonale.
 
-###### Art. 27b[^123] Litiges concernant la communication de données[^124]
+###### Art. 27b[^125] Litiges concernant la communication de données[^126]
 
-L’art. 209<sup>bis</sup> RAVS[^125] est applicable par analogie.
+L’art. 209<sup>bis</sup> RAVS[^127] est applicable par analogie.
 
-###### Art. 27c[^126] Frais de communication et de publication de données
+###### Art. 27c[^128] Frais de communication et de publication de données
 
-L’art. 209<sup>ter</sup> RAVS[^127] est applicable par analogie.
+L’art. 209<sup>ter</sup> RAVS[^129] est applicable par analogie.
 
-###### Art. 27d[^128] Prestation transitoire
+###### Art. 27d[^130] Prestation transitoire
 
-La prestation transitoire visée à l’art. 32 LAI[^129] est assimilable à une rente AI.
+La prestation transitoire visée à l’art. 32 LAI[^131] est assimilable à une rente AI.
 
 ## B. Organisation et procédure
 
-### I. Gestion et frais administratifs[^130]
+### I. Gestion et frais administratifs[^132]
 
-###### Art. 28[^131] Comptabilité
+###### Art. 28[^133] Comptabilité
 
 <sup>1</sup> Les services chargés de fixer et de verser les prestations complémentaires tiendront une comptabilité qui fournisse en tout temps l’état du règlement des paiements, ainsi que celui des créances et des dettes en matière de prestations complémentaires.
 
@@ -565,9 +569,9 @@ La prestation transitoire visée à l’art. 32 LAI[^129] est assimilable à une
 
 <sup>5</sup> Les prestations visées à l’art. 2, al. 2, LPC sont comptabilisées séparément, même si elles sont versées conjointement avec les prestations complémentaires.
 
-###### Art. 28a[^132] Communication des frais de maladie
+###### Art. 28a[^134] Communication des frais de maladie
 
-<sup>1</sup> Les frais de maladie et d’invalidité remboursés par année civile doivent être communiqués à l’office fédéral.[^133]
+<sup>1</sup> Les frais de maladie et d’invalidité remboursés par année civile doivent être communiqués à l’office fédéral.[^135]
 
 <sup>2</sup> L’Office fédéral fixe, par voie de directives, les modalités utiles, en particulier le moment déterminant et les indications nécessaires.
 
@@ -577,53 +581,53 @@ La prestation transitoire visée à l’art. 32 LAI[^129] est assimilable à une
 
 <sup>2</sup> La réglementation de l’assurance-vieillesse et survivants relative à la conservation des dossiers est applicable par analogie.
 
-<sup>3</sup> Les cantons et communes qui, outre les prestations complémentaires, versent leurs propres prestations d’assurance ou d’aide doivent faire figurer celles-ci séparément sur la feuille de calcul et dans la décision. Tel est aussi le cas pour les prestations complémentaires versées indûment qui ont fait l’objet d’un ordre de restitution ou d’une remise ou qui ont dû être déclarées irrécouvrables.[^134]
+<sup>3</sup> Les cantons et communes qui, outre les prestations complémentaires, versent leurs propres prestations d’assurance ou d’aide doivent faire figurer celles-ci séparément sur la feuille de calcul et dans la décision. Tel est aussi le cas pour les prestations complémentaires versées indûment qui ont fait l’objet d’un ordre de restitution ou d’une remise ou qui ont dû être déclarées irrécouvrables.[^136]
 
-###### Art. 30 Examen des conditions économiques des bénéficiaires d’une prestation complémentaire annuelle[^135]
+###### Art. 30 Examen des conditions économiques des bénéficiaires d’une prestation complémentaire annuelle[^137]
 
 Les services chargés de fixer et de verser les prestations complémentaires doivent réexaminer périodiquement, mais tous les quatre ans au moins, les conditions économiques des bénéficiaires.
 
-###### Art. 31[^136]
+###### Art. 31[^138]
 
 ###### Art. 32 Frais administratifs
 
-<sup>1</sup> ...[^137]
+<sup>1</sup> ...[^139]
 
-<sup>2</sup> Lorsqu’un canton charge sa caisse de compensation de fixer et de verser les prestations complémentaires, il doit lui rembourser les frais administratifs qui en résultent. La réglementation relative au remboursement de ces frais doit être approuvée par l’office fédéral.[^138]
+<sup>2</sup> Lorsqu’un canton charge sa caisse de compensation de fixer et de verser les prestations complémentaires, il doit lui rembourser les frais administratifs qui en résultent. La réglementation relative au remboursement de ces frais doit être approuvée par l’office fédéral.[^140]
 
-###### Art. 32a[^139] Registre des prestations complémentaires sans rente de l’assurance‑vieillesse, survivants et invalidité
+###### Art. 32a[^141] Registre des prestations complémentaires sans rente de l’assurance‑vieillesse, survivants et invalidité
 
 La Centrale de compensation gère un registre de tous les bénéficiaires de prestations complémentaires qui ne touchent pas de rente de l’assurance-vieillesse et survivants, ou de l’assurance-invalidité.
 
 ### II. Révisions
 
-###### Art. 33[^140] Fréquence
+###### Art. 33[^142] Fréquence
 
 Les cantons qui laissent aux communes le soin de fixer et de verser les prestations complémentaires doivent prendre les mesures nécessaires pour que l’organe communal compétent soit, en règle générale, soumis à une révision chaque année.
 
-###### Art. 34[^141]
+###### Art. 34[^143]
 
 ###### Art. 35 Rapport de revision
 
 <sup>1</sup> Toute revision d’un organe qui fixe et verse des prestations complémentaires doit faire l’objet d’un rapport.
 
-<sup>2</sup> Les rapports doivent être adressés en deux exemplaires à l’office fédéral dans un délai qu’il fixera.[^142]
+<sup>2</sup> Les rapports doivent être adressés en deux exemplaires à l’office fédéral dans un délai qu’il fixera.[^144]
 
-<sup>3</sup> L’art. 169, al. 2 et 3, RAVS[^143] est applicable par analogie.[^144]
+<sup>3</sup> L’art. 169, al. 2 et 3, RAVS[^145] est applicable par analogie.[^146]
 
-###### Art. 36[^145] Frais
+###### Art. 36[^147] Frais
 
 Les frais de revision font partie des frais administratifs au sens de l’art. 24 LPC.
 
 ###### Art. 37 Pouvoirs de l’office fédéral
 
-<sup>1</sup> L’office fédéral peut, par voie de directives, fixer les points auxquels il sied d’accorder, lors de la révision prévue par l’art. 23, al. 1, LPC, une attention particulière.[^146]
+<sup>1</sup> L’office fédéral peut, par voie de directives, fixer les points auxquels il sied d’accorder, lors de la révision prévue par l’art. 23, al. 1, LPC, une attention particulière.[^148]
 
 <sup>2</sup> S’il apparaît que des prescriptions de droit fédéral n’ont pas été appliquées ou l’ont été de façon erronée, l’office fédéral exigera que les insuffisances constatées soient éliminées dans un délai convenable.
 
 ### III. Contentieux
 
-###### Art. 38[^147]
+###### Art. 38[^149]
 
 <sup>1</sup> L’office fédéral et les organes d’exécution cantonaux intéressés ont qualité pour recourir devant le Tribunal fédéral contre des jugements rendus par les tribunaux cantonaux des assurances. L’office fédéral a également qualité pour recourir contre les jugements rendus par le Tribunal administratif fédéral.
 
@@ -631,19 +635,19 @@ Les frais de revision font partie des frais administratifs au sens de l’art. 2
 
 ## C. Les subventions fédérales
 
-### I. Aux prestations complémentaires annuelles[^148]
+### I. Aux prestations complémentaires annuelles[^150]
 
-###### Art. 39[^149] Calcul de la part fédérale
+###### Art. 39[^151] Calcul de la part fédérale
 
 <sup>1</sup> L’office fédéral fixe annuellement, pour chaque canton, la part fédérale en pour-cent. La part est arrondie selon des règles mathématiques à un chiffre après la virgule.
 
-<sup>2</sup> Sont déterminants pour la fixation de la part fédérale en pour-cent les cas en cours au mois de mai de l’année où les prestations sont dues.[^150]
+<sup>2</sup> Sont déterminants pour la fixation de la part fédérale en pour-cent les cas en cours au mois de mai de l’année où les prestations sont dues.[^152]
 
-<sup>3</sup> Les éléments de calcul des cas visés à l’al. 2 doivent être communiqués à la Centrale de compensation jusqu’au 10 juin de l’année où les prestations sont dues. L’office fédéral fixe les modalités de l’annonce.[^151]
+<sup>3</sup> Les éléments de calcul des cas visés à l’al. 2 doivent être communiqués à la Centrale de compensation jusqu’au 10 juin de l’année où les prestations sont dues. L’office fédéral fixe les modalités de l’annonce.[^153]
 
-<sup>4</sup> La Confédération ne participe pas, dans le cadre des prestations complémentaires, au financement du montant pour l’assurance obligatoire des soins visé à l’art. 10, al. 3, let. d, LPC.[^152]
+<sup>4</sup> La Confédération ne participe pas, dans le cadre des prestations complémentaires, au financement du montant pour l’assurance obligatoire des soins visé à l’art. 10, al. 3, let. d, LPC.[^154]
 
-###### Art. 39a[^153] Revenus en rapport direct avec le séjour dans un home ou dans un hôpital
+###### Art. 39a[^155] Revenus en rapport direct avec le séjour dans un home ou dans un hôpital
 
 Sont considérés comme revenus en rapport direct avec le séjour en home ou à l’hôpital au sens de l’art. 13, al. 2, LPC:
 
@@ -651,24 +655,24 @@ Sont considérés comme revenus en rapport direct avec le séjour en home ou à 
 - b. les allocations pour impotent qui peuvent être prises en compte en vertu de l’art. 15*b*, et
 - c. le montant majoré de l’imputation de la fortune en vertu de l’art. 11, al. 2, LPC.
 
-###### Art. 40 Compte[^154]
+###### Art. 40 Compte[^156]
 
-<sup>1</sup> Les cantons établissent un compte des prestations complémentaires annuelles.[^155]
+<sup>1</sup> Les cantons établissent un compte des prestations complémentaires annuelles.[^157]
 
 <sup>2</sup>
 
 On comptabilisera séparément:
 
 - a. les prestations complémentaires servies aux personnes qui y ont droit en vertu de l’art. 4, al. 1, let. a ou b, LPC (PC à l’AVS), et
-- b. les prestations complémentaires servies aux personnes qui y ont droit en vertu de l’art. 4, al. 1, let. c ou d, LPC (PC à l’AI).[^156]
+- b. les prestations complémentaires servies aux personnes qui y ont droit en vertu de l’art. 4, al. 1, let. c ou d, LPC (PC à l’AI).[^158]
 
-<sup>2bis</sup> Le compte doit notamment fournir des renseignements sur les prestations versées. L’office fédéral règle les détails, par voie de directives, et peut prescrire l’usage de formules obligatoires.[^157]
+<sup>2bis</sup> Le compte doit notamment fournir des renseignements sur les prestations versées. L’office fédéral règle les détails, par voie de directives, et peut prescrire l’usage de formules obligatoires.[^159]
 
 <sup>3</sup> Les cantons qui laissent aux communes le soin de fixer et de verser les prestations complémentaires contrôleront les comptes des communes et en établiront un résumé à l’intention de l’office fédéral conformément à ses instructions.
 
-<sup>4</sup> Le compte porte sur l’année civile; il doit être présenté à l’office fédéral d’ici au 31 décembre de l’année courante.[^158]
+<sup>4</sup> Le compte porte sur l’année civile; il doit être présenté à l’office fédéral d’ici au 31 décembre de l’année courante.[^160]
 
-###### Art. 40a[^159] Fixation
+###### Art. 40a[^161] Fixation
 
 L’office fédéral fixe les montants sur la base du compte du canton et de la part fédérale calculée selon l’art. 39, al. 2.
 
@@ -676,13 +680,13 @@ L’office fédéral fixe les montants sur la base du compte du canton et de la 
 
 <sup>1</sup> L’office fédéral verse les subventions en règle générale dans le délai d’un mois après avoir reçu le compte.
 
-<sup>2</sup> Il accorde aux cantons, pour l’année en cours, une avance chaque trimestre. La somme des avances n’excède pas, en règle générale, 80 % des subventions annuelles probables pour le canton.[^160]
+<sup>2</sup> Il accorde aux cantons, pour l’année en cours, une avance chaque trimestre. La somme des avances n’excède pas, en règle générale, 80 % des subventions annuelles probables pour le canton.[^162]
 
-###### Art. 42[^161] Restitution
+###### Art. 42[^163] Restitution
 
-Les subventions versées à tort au titre des prestations complémentaires annuelles doivent être restituées conformément à l’art. 28 de la loi du 5 octobre 1990 sur les subventions (LSu)[^162].
+Les subventions versées à tort au titre des prestations complémentaires annuelles doivent être restituées conformément à l’art. 28 de la loi du 5 octobre 1990 sur les subventions (LSu)[^164].
 
-### II.[^163] Aux frais administratifs
+### II.[^165] Aux frais administratifs
 
 ###### Art. 42a Montant des forfaits par cas
 
@@ -700,7 +704,7 @@ La Confédération verse des forfaits par cas, échelonnés comme suit:
 
 <sup>1</sup> L’office fédéral détermine, pour chaque canton, le nombre de cas.
 
-<sup>2</sup> Sont déterminants les cas en cours au mois de mai de l’année où les prestations sont dues.[^164]
+<sup>2</sup> Sont déterminants les cas en cours au mois de mai de l’année où les prestations sont dues.[^166]
 
 <sup>3</sup> Chaque cas de calcul séparé est considéré comme un cas.
 
@@ -708,15 +712,15 @@ La Confédération verse des forfaits par cas, échelonnés comme suit:
 
 <sup>1</sup> L’office fédéral fixe les montants.
 
-<sup>2</sup> Il accorde aux cantons, pour l’année en cours, une avance chaque trimestre. La somme des avances n’excède pas, en règle générale, 80 % des subventions annuelles probables pour le canton. Leur calcul se base sur le nombre de cas de l’année précédente.[^165]
+<sup>2</sup> Il accorde aux cantons, pour l’année en cours, une avance chaque trimestre. La somme des avances n’excède pas, en règle générale, 80 % des subventions annuelles probables pour le canton. Leur calcul se base sur le nombre de cas de l’année précédente.[^167]
 
-<sup>3</sup> Le versement du solde est effectué jusqu’à la mi-décembre de l’année où les prestations sont dues.[^166]
+<sup>3</sup> Le versement du solde est effectué jusqu’à la mi-décembre de l’année où les prestations sont dues.[^168]
 
-###### Art. 42d[^167] Restitution
+###### Art. 42d[^169] Restitution
 
-Les subventions versées à tort au titre des frais administratifs doivent être restituées conformément à l’art. 28, al. 1, LSu[^168].
+Les subventions versées à tort au titre des frais administratifs doivent être restituées conformément à l’art. 28, al. 1, LSu[^170].
 
-### III.[^169] Réduction de la participation de la Confédération aux frais administratifs
+### III.[^171] Réduction de la participation de la Confédération aux frais administratifs
 
 ###### Art. 42e Taux maximal de la réduction
 
@@ -732,25 +736,25 @@ Dans les cas prévus à l’art. 24, al. 2, LPC, la participation de la Conféd�
 
 # Chapitre II Les prestations des institutions d’utilité publique
 
-## I. Subventions de l’assurance-vieillesse, survivants et invalidité[^170]
+## I. Subventions de l’assurance-vieillesse, survivants et invalidité[^172]
 
 ###### Art. 43 Fixation et versement
 
-<sup>1</sup> L’office fédéral fixe le montant des subventions annuelles dans les limites de l’art. 17, al. 1, LPC et en verse la moitié au début de janvier et le reste au plus tard en juillet à la fondation Pro Senectute, à l’association Pro Infirmis et à la fondation Pro Juventute. Il peut fixer d’autres échéances de versement, mais au plus quatre versements par année.[^171]
+<sup>1</sup> L’office fédéral fixe le montant des subventions annuelles dans les limites de l’art. 17, al. 1, LPC et en verse la moitié au début de janvier et le reste au plus tard en juillet à la fondation Pro Senectute, à l’association Pro Infirmis et à la fondation Pro Juventute. Il peut fixer d’autres échéances de versement, mais au plus quatre versements par année.[^173]
 
-<sup>2</sup> Les institutions d’utilité publique géreront séparément les subventions reçues. Elles établiront annuellement un budget pour l’utilisation des subventions fédérales et tiendront une comptabilité séparée des subventions et des prestations financées par celles-ci. D’éventuels intérêts seront affectés aux mêmes buts que les subventions.[^172]
+<sup>2</sup> Les institutions d’utilité publique géreront séparément les subventions reçues. Elles établiront annuellement un budget pour l’utilisation des subventions fédérales et tiendront une comptabilité séparée des subventions et des prestations financées par celles-ci. D’éventuels intérêts seront affectés aux mêmes buts que les subventions.[^174]
 
-<sup>3</sup> Les subventions peuvent être utilisées jusqu’à concurrence de 10 % pour couvrir les frais d’application dont l’existence est prouvée, à condition que ces frais ne soient pas déjà couverts par un contrat de prestations passé avec l’AVS ou l’AI. Pour celles qui dépassent le montant de 2 millions de francs, le taux maximum est de 5 %. Sont réputés frais d’application les salaires et les charges sociales, les frais de locaux, de secrétariat et de transport. L’office fédéral peut déterminer les frais à prendre en considération et autoriser une participation aux frais plus élevée lorsque les preuves correspondantes sont apportées.[^173]
+<sup>3</sup> Les subventions peuvent être utilisées jusqu’à concurrence de 10 % pour couvrir les frais d’application dont l’existence est prouvée, à condition que ces frais ne soient pas déjà couverts par un contrat de prestations passé avec l’AVS ou l’AI. Pour celles qui dépassent le montant de 2 millions de francs, le taux maximum est de 5 %. Sont réputés frais d’application les salaires et les charges sociales, les frais de locaux, de secrétariat et de transport. L’office fédéral peut déterminer les frais à prendre en considération et autoriser une participation aux frais plus élevée lorsque les preuves correspondantes sont apportées.[^175]
 
 <sup>4</sup> L’art. 42 est applicable par analogie.
 
 ###### Art. 44 Répartition
 
-<sup>1</sup> Sur le montant de la subvention allouée à la fondation Pro Senectute, conformément à l’art. 10, al. 1, LPC[^174], cinq sixièmes sont attribués aux organes cantonaux. L’affectation du solde est décidée par le comité de direction après entente avec l’office fédéral.[^175]
+<sup>1</sup> Sur le montant de la subvention allouée à la fondation Pro Senectute, conformément à l’art. 10, al. 1, LPC[^176], cinq sixièmes sont attribués aux organes cantonaux. L’affectation du solde est décidée par le comité de direction après entente avec l’office fédéral.[^177]
 
 <sup>2</sup> La subvention allouée à l’association Pro Infirmis est destinée, pour les trois quarts, aux organes que cette institution a désignés dans les cantons et pour un quart au secrétariat général.
 
-<sup>3</sup> La subvention allouée à la fondation Pro Juventute est destinée à être utilisée pour un quart dans les cantons; les trois autres quarts sont à la disposition du secrétariat général.[^176]
+<sup>3</sup> La subvention allouée à la fondation Pro Juventute est destinée à être utilisée pour un quart dans les cantons; les trois autres quarts sont à la disposition du secrétariat général.[^178]
 
 <sup>4</sup> Les fonds mis à la disposition des organes centraux des institutions d’utilité publique, s’ils ne sont pas destinés à des prestations particulières, seront attribués à leurs organes cantonaux qui ne peuvent accomplir leur tâche avec leur quote-part fixe.
 
@@ -760,34 +764,34 @@ Dans les cas prévus à l’art. 24, al. 2, LPC, la participation de la Conféd�
 
 ###### Art. 45 Champ d’activité des institutions
 
-Les prestations, au sens de l’art. 18 LPC, sont accordées:[^177]
+Les prestations, au sens de l’art. 18 LPC, sont accordées:[^179]
 
-- a.[^178] par la fondation Pro Senectute aux hommes de plus de 65 ans et aux femmes de plus de 64 ans;
+- a.[^180] par la fondation Pro Senectute aux hommes de plus de 65 ans et aux femmes de plus de 64 ans;
 - b. par l’association Pro Infirmis aux invalides qui ne font pas partie de la catégorie de personnes définie sous let. a;
-- c.[^179] par la fondation Pro Juventute aux veuves âgées de moins de 64 ans et aux orphelins, si ces personnes ne sont pas invalides.
+- c.[^181] par la fondation Pro Juventute aux veuves âgées de moins de 64 ans et aux orphelins, si ces personnes ne sont pas invalides.
 
-###### Art. 46[^180] Prestations à des invalides dans le besoin
+###### Art. 46[^182] Prestations à des invalides dans le besoin
 
 Des prestations en espèce peuvent aussi être versées aux invalides dans le besoin qui ne reçoivent aucune rente ou allocation pour impotent de l’assurance-invalidité et qui bénéficieront vraisemblablement d’une prestation de cette assurance ou auxquels, en raison d’une réadaptation ou d’une diminution du taux d’invalidité, une telle prestation ne peut plus être accordée.
 
 ###### Art. 47 Dispositions générales sur l’octroi des prestations
 
-<sup>1</sup> Les prestations individuelles sont versées sur demande. Le requérant est tenu de fournir aux organes des institutions d’utilité publique les renseignements nécessaires à l’examen de sa situation. Les institutions d’utilité publique vérifient la véracité des renseignements fournis. La décision sera communiquée par écrit au requérant.[^181]
+<sup>1</sup> Les prestations individuelles sont versées sur demande. Le requérant est tenu de fournir aux organes des institutions d’utilité publique les renseignements nécessaires à l’examen de sa situation. Les institutions d’utilité publique vérifient la véracité des renseignements fournis. La décision sera communiquée par écrit au requérant.[^183]
 
-<sup>2</sup> Les prestations en espèces seront versées par la poste, par une banque ou en mains propres contre quittance.[^182]
+<sup>2</sup> Les prestations en espèces seront versées par la poste, par une banque ou en mains propres contre quittance.[^184]
 
 ###### Art. 48 Directives
 
 Les directives de la fondation Pro Senectute, de l’association Pro Infirmis et de la fondation Pro Juventute doivent contenir des dispositions concernant:
 
-- a.[^183] la répartition des subventions entre les organes dans les cantons;
+- a.[^185] la répartition des subventions entre les organes dans les cantons;
 - b. les conditions qui doivent être remplies pour bénéficier des prestations;
 - c. les principes applicables pour déterminer le montant des prestations;
 - d. la présentation et la liquidation des requêtes;
 - e. le versement des prestations;
 - f. les services de contrôle et le contrôle d’un emploi correct des fonds;
 - g. la restitution des prestations touchées indûment;
-- h.[^184] la compétence de l’organe central de donner aux organes, dans les cantons, des instructions sur l’application des directives en général et dans des cas particuliers.
+- h.[^186] la compétence de l’organe central de donner aux organes, dans les cantons, des instructions sur l’application des directives en général et dans des cas particuliers.
 
 ## III. Contrôles et rapports
 
@@ -795,7 +799,7 @@ Les directives de la fondation Pro Senectute, de l’association Pro Infirmis et
 
 <sup>1</sup> Les bureaux de revision qui examinent la comptabilité des institutions d’utilité publique doivent étendre leur contrôle aux subventions fédérales. Ils établiront à ce sujet un rapport particulier.
 
-<sup>2</sup> Les institutions d’utilité publique feront contrôler périodiquement l’emploi des fonds par leurs organes dans les cantons. Les rapports de contrôle seront adressés aux organes centraux des institutions d’utilité publique et à l’office fédéral.[^185]
+<sup>2</sup> Les institutions d’utilité publique feront contrôler périodiquement l’emploi des fonds par leurs organes dans les cantons. Les rapports de contrôle seront adressés aux organes centraux des institutions d’utilité publique et à l’office fédéral.[^187]
 
 <sup>3</sup> L’office fédéral peut charger un bureau de revision de travaux de contrôle déterminés ou exiger de lui des indications complémentaires.
 
@@ -817,62 +821,62 @@ Rapports et comptes annuels doivent être présentés à l’office fédéral. C
 
 ###### Art. 52 Entre les services des cantons
 
-<sup>1</sup> Les cantons prendront des mesures pour éviter le versement, par l’un ou plusieurs d’entre eux, de prestations complémentaires annuelles à double. La subvention fédérale n’est accordée que pour une seule prestation complémentaire durant la même période. L’office fédéral peut en outre exiger des cantons qu’ils prennent des mesures pour déceler et éviter des versements à double.[^186]
+<sup>1</sup> Les cantons prendront des mesures pour éviter le versement, par l’un ou plusieurs d’entre eux, de prestations complémentaires annuelles à double. La subvention fédérale n’est accordée que pour une seule prestation complémentaire durant la même période. L’office fédéral peut en outre exiger des cantons qu’ils prennent des mesures pour déceler et éviter des versements à double.[^188]
 
-<sup>2</sup> ...[^187]
+<sup>2</sup> ...[^189]
 
 ###### Art. 53 Entre les services des cantons et les institutions d’utilité publique
 
-<sup>1</sup> et <sup>2</sup> ...[^188]
+<sup>1</sup> et <sup>2</sup> ...[^190]
 
 <sup>3</sup> Les cantons peuvent passer des accords avec les institutions d’utilité publique en vue de coordonner l’activité de ces dernières à celle de leurs propres services chargés de l’octroi des prestations complémentaires.
 
 ###### Art. 54 Entre les caisses de compensation et les autres organes
 
-<sup>1</sup> ...[^189]
+<sup>1</sup> ...[^191]
 
 <sup>2</sup> L’office fédéral peut exiger que les caisses de compensation annoncent aux organes d’exécution, au fur et à mesure, les modifications du droit à la rente de personnes qu’elles savent bénéficiaires de prestations complémentaires.
 
-###### Art. 54a[^190] Coordination avec la réduction des primes dans l’assurance-maladie
+###### Art. 54a[^192] Coordination avec la réduction des primes dans l’assurance-maladie
 
-<sup>1</sup> Les cantons ne peuvent pas reporter au décompte relatif aux prestations complémentaires les montants annuels pour l’assurance obligatoire des soins visés à l’art. 10, al. 3, let. d, LPC.[^191]
+<sup>1</sup> Les cantons ne peuvent pas reporter au décompte relatif aux prestations complémentaires les montants annuels pour l’assurance obligatoire des soins visés à l’art. 10, al. 3, let. d, LPC.[^193]
 
-<sup>2</sup> *...*[^192]
+<sup>2</sup> *...*[^194]
 
-<sup>3</sup> Le département fixe les montants forfaitaires annuels pour l’assurance obligatoire des soins, visés à l’art. 10, al. 3, let. d, LPC, au plus tard fin octobre pour l’année suivante.[^193]
+<sup>3</sup> Le département fixe les montants forfaitaires annuels pour l’assurance obligatoire des soins, visés à l’art. 10, al. 3, let. d, LPC, au plus tard fin octobre pour l’année suivante.[^195]
 
 <sup>4</sup>
 
-En cas de changement de domicile du bénéficiaire de prestations complémentaires, le canton compétent pour verser la prestation complémentaire, montant pour l’assurance obligatoire des soins compris, est:[^194]
+En cas de changement de domicile du bénéficiaire de prestations complémentaires, le canton compétent pour verser la prestation complémentaire, montant pour l’assurance obligatoire des soins compris, est:[^196]
 
 - a. l’ancien canton de domicile, jusqu’à l’extinction du droit à la prestation complémentaire mensuelle;
 - b. le nouveau canton de domicile, à compter du début du droit à la prestation complémentaire mensuelle.
 
-<sup>5</sup> L’organe cantonal d’exécution communique au service désigné à l’art. 106*b*, al. 1, de l’ordonnance du 27 juin 1995 sur l’assurance-maladie (OAMal)[^195] les données dont celui-ci a besoin dans le cadre de la procédure d’annonce avec les assureurs. Les données qui ne sont pas nécessaires pour cette procédure d’annonce, comme les particularités du calcul de la prestation complémentaire annuelle, ne peuvent pas être communiquées.[^196]
+<sup>5</sup> L’organe cantonal d’exécution communique au service désigné à l’art. 106*b*, al. 1, de l’ordonnance du 27 juin 1995 sur l’assurance-maladie (OAMal)[^197] les données dont celui-ci a besoin dans le cadre de la procédure d’annonce avec les assureurs. Les données qui ne sont pas nécessaires pour cette procédure d’annonce, comme les particularités du calcul de la prestation complémentaire annuelle, ne peuvent pas être communiquées.[^198]
 
-<sup>5bis</sup> Les assureurs communiquent sur demande, dans un délai de sept jours civils, au service désigné à l’art. 106*b*, al. 1, OAMal le montant effectif de la prime d’assurance obligatoire des soins que devront payer pour l’année en cours ou pour l’année suivante les personnes dont les primes sont réduites.[^197]
+<sup>5bis</sup> Les assureurs communiquent sur demande, dans un délai de sept jours civils, au service désigné à l’art. 106*b*, al. 1, OAMal le montant effectif de la prime d’assurance obligatoire des soins que devront payer pour l’année en cours ou pour l’année suivante les personnes dont les primes sont réduites.[^199]
 
-<sup>6</sup> Les art. 106*b* à 106*e* OAMal s’appliquent par analogie.[^198]
+<sup>6</sup> Les art. 106*b* à 106*e* OAMal s’appliquent par analogie.[^200]
 
 ## II. Surveillance de la Confédération
 
-###### Art. 55[^199] Office fédéral des assurances sociales
+###### Art. 55[^201] Office fédéral des assurances sociales
 
-La surveillance prévue à l’art. 28 LPC est exercée par l’office fédéral qui veille à l’application uniforme des prescriptions légales;[^200] il peut, à cet effet, et sous réserve de la jurisprudence, donner aux organes d’exécution des instructions sur l’application des dispositions en général et dans des cas d’espèce.
+La surveillance prévue à l’art. 28 LPC est exercée par l’office fédéral qui veille à l’application uniforme des prescriptions légales;[^202] il peut, à cet effet, et sous réserve de la jurisprudence, donner aux organes d’exécution des instructions sur l’application des dispositions en général et dans des cas d’espèce.
 
-###### Art. 56[^201]
+###### Art. 56[^203]
 
 ###### Art. 57 Approbation de prescriptions
 
-<sup>1</sup> Les dispositions cantonales d’exécution visées à l’art. 29, al. 1, LPC doivent être remises à la Chancellerie fédérale pour approbation.[^202]
+<sup>1</sup> Les dispositions cantonales d’exécution visées à l’art. 29, al. 1, LPC doivent être remises à la Chancellerie fédérale pour approbation.[^204]
 
-<sup>2</sup> Les institutions d’utilité publique soumettront leurs directives à l’approbation de l’office fédéral.[^203]
+<sup>2</sup> Les institutions d’utilité publique soumettront leurs directives à l’approbation de l’office fédéral.[^205]
 
 <sup>3</sup> Toutes autres prescriptions relatives aux prestations complémentaires, notamment des instructions et directives, ainsi que des accords au sens de l’art. 53, al. 3, seront portés à la connaissance de l’office fédéral.
 
 # Chapitre IV Dispositions transitoires et finales
 
-###### Art. 58[^204] Dispositions transitoires
+###### Art. 58[^206] Dispositions transitoires
 
 <sup>1</sup> La part fédérale pour l’année 2008 est calculée sur la base des cas en cours du paiement principal pour le mois de décembre 2008.
 
@@ -880,25 +884,25 @@ La surveillance prévue à l’art. 28 LPC est exercée par l’office fédéral
 
 ###### Art. 59 Entrée en vigueur et exécution
 
-<sup>1</sup> La présente ordonnance prend effet le 1<sup>er</sup> janvier 1971. L’ordonnance du 6 décembre 1965 relative à la loi fédérale sur les prestations complémentaires à l’assurance-vieillesse, survivants et invalidité[^205] est abrogée à la même date.
+<sup>1</sup> La présente ordonnance prend effet le 1<sup>er</sup> janvier 1971. L’ordonnance du 6 décembre 1965 relative à la loi fédérale sur les prestations complémentaires à l’assurance-vieillesse, survivants et invalidité[^207] est abrogée à la même date.
 
 <sup>2</sup> Le département est chargé de l’exécution.
 
-# Dispositions finales de la modification du 12 juin 1989[^206]
+# Dispositions finales de la modification du 12 juin 1989[^208]
 
 a. Mise en œuvre du nouvel art. 17a (Dessaisissement de fortune)
 
 <sup>1</sup> Si la renonciation à des parts de fortune est antérieure à l’entrée en vigueur de l’art. 17*a*, les parts de fortune seront soumises à la réduction annuelle dès le 1<sup>er</sup> janvier 1990 au plus tôt.
 
-<sup>2</sup> ...[^207]
+<sup>2</sup> ...[^209]
 
-b. ...*[^208]*
+b. ...*[^210]*
 
-# Disposition finale de la modification du 29 novembre 1995[^209]
+# Disposition finale de la modification du 29 novembre 1995[^211]
 
-En présence d’une rente de vieillesse en cours pour couple versée en vertu des dispositions transitoires de la dixième révision de l’AVS[^210], chaque époux a droit à des prestations complémentaires s’il vit séparé de son conjoint.
+En présence d’une rente de vieillesse en cours pour couple versée en vertu des dispositions transitoires de la dixième révision de l’AVS[^212], chaque époux a droit à des prestations complémentaires s’il vit séparé de son conjoint.
 
-# Dispositions finales de la modification du 26 novembre 1997[^211]
+# Dispositions finales de la modification du 26 novembre 1997[^213]
 
 a. Modification de l’art. 1a OPC
 
@@ -906,9 +910,9 @@ a. Modification de l’art. 1a OPC
 
 <sup>2</sup> Pour les couples au sens de l’al. 1, la limitation prévue par l’art. 3*a*, al. 3, LPC, n’est pas applicable au conjoint. En lieu et place, la prestation complémentaire annuelle dudit conjoint est soumise aux limites prévues par l’art. 3*a*, al. 2, LPC.
 
-*b*. ...[^212]
+*b*. ...[^214]
 
-# Dispositions finales de la modification du 28 septembre 2007[^213]
+# Dispositions finales de la modification du 28 septembre 2007[^215]
 
 <sup>1</sup> La prestation complémentaire annuelle de l’enfant qui ouvre droit à une rente pour enfant de l’AI et qui, au 31 décembre 2007, fait ménage commun avec le parent séparé ou divorcé qui perd son droit aux prestations complémentaires (art. 4, al. 2, LPC) le 1<sup>er</sup> janvier 2008, en raison de la suppression des rentes complémentaires en cours dans l’AI, est calculée en fonction des dépenses reconnues et des revenus déterminants de l’enfant et du parent avec lequel il fait ménage commun.
 
@@ -919,7 +923,7 @@ a. Modification de l’art. 1a OPC
 
 <sup>3</sup> Le canton qui, jusqu’au 31 décembre 2007, versait la prestation complémentaire au parent ayant perdu son droit aux prestations en raison de la 5<sup>e</sup> révision de l’AI a la compétence de fixer et de verser la prestation. Les règles générales de compétence sont applicables en cas de changement du canton de domicile.
 
-# Disposition finale de la modification du 29 janvier 2020[^214]
+# Disposition finale de la modification du 29 janvier 2020[^216]
 
 Les assureurs ne sont obligés de communiquer les données visées à l’art. 54*a*, al. 5<sup>bis</sup>, qu’à partir du 1<sup>er</sup> novembre 2020.
 
@@ -956,184 +960,186 @@ Les assureurs ne sont obligés de communiquer les données visées à l’art. 5
 [^31]: Nouvelle teneur selon le ch. I de l’O du 26 nov. 1997, en vigueur depuis le 1er janv. 1998 (RO 1997 2961).
 [^32]: Nouvelle teneur selon le ch. I de l’O du 29 janv. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 599).
 [^33]: Nouvelle teneur selon le ch. I de l’O du 26 nov. 1997, en vigueur depuis le 1er janv. 1998 (RO 1997 2961).
-[^34]: Nouvelle teneur selon le ch. I de l’O du 29 janv. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 599).
-[^35]: RS 831.101
+[^34]: Introduit par l’annexe ch. 3 de l’O du 11 juin 2021 sur les prestations transitoires pour les chômeurs âgés, en vigueur depuis le 1er juil. 2021 (RO 2021 376).
+[^35]: RS 837.2
 [^36]: Nouvelle teneur selon le ch. I de l’O du 29 janv. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 599).
-[^37]: Abrogé par le ch. I de l’O du 21 août 1991, avec effet au 1er janv. 1992 (RO 1991 2119).
-[^38]: Introduit par le ch. I de l’O du 16 juin 1986, en vigueur depuis le 1er janv. 1987 (RO 1986 1204).
-[^39]: Nouvelle teneur selon le ch. I de l’O du 21 août 1991, en vigueur depuis le 1er janv. 1992 (RO 1991 2119).
-[^40]: Abrogé par le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), avec effet au 1er janv. 2008 (RO 2007 5823).
-[^41]: Introduit par le ch. I de l’O du 7 déc. 1987, en vigueur depuis le 1er janv. 1988 (RO 1987 1797).
-[^42]: Nouvelle teneur selon le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
-[^43]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 3877).
-[^44]: Nouvelle teneur selon le ch. I 2 de l’O du 7 oct. 2020 sur l'amélioration de la conciliation entre activité professionnelle et prise en charge de proches, en vigueur depuis le 1er janv. 2021 (RO 2020 4545).
-[^45]: RS 831.20
-[^46]: RS 831.26
-[^47]: Nouvelle teneur selon le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
-[^48]: Introduit par le ch. I de l’O du 7 déc. 1987 (RO 1987 1797). Nouvelle teneur selon le ch. I de l’O du 26 nov. 1997, en vigueur depuis le 1er janv. 1998 (RO 1997 2961).
+[^37]: RS 831.101
+[^38]: Nouvelle teneur selon le ch. I de l’O du 29 janv. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 599).
+[^39]: Abrogé par le ch. I de l’O du 21 août 1991, avec effet au 1er janv. 1992 (RO 1991 2119).
+[^40]: Introduit par le ch. I de l’O du 16 juin 1986, en vigueur depuis le 1er janv. 1987 (RO 1986 1204).
+[^41]: Nouvelle teneur selon le ch. I de l’O du 21 août 1991, en vigueur depuis le 1er janv. 1992 (RO 1991 2119).
+[^42]: Abrogé par le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), avec effet au 1er janv. 2008 (RO 2007 5823).
+[^43]: Introduit par le ch. I de l’O du 7 déc. 1987, en vigueur depuis le 1er janv. 1988 (RO 1987 1797).
+[^44]: Nouvelle teneur selon le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
+[^45]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 3877).
+[^46]: Nouvelle teneur selon le ch. I 2 de l’O du 7 oct. 2020 sur l'amélioration de la conciliation entre activité professionnelle et prise en charge de proches, en vigueur depuis le 1er janv. 2021 (RO 2020 4545).
+[^47]: RS 831.20
+[^48]: RS 831.26
 [^49]: Nouvelle teneur selon le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
-[^50]: Nouvelle teneur selon le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
-[^51]: Introduit par le ch. I de l’O du 29 nov. 1995 (RO 1996 695). Nouvelle teneur selon le ch. I de l’O du 26 nov. 1997, en vigueur depuis le 1er janv. 1998 (RO 1997 2961).
-[^52]: RS 831.10
-[^53]: Introduit par le ch. I de l’O du 26 nov. 1997 (RO 1997 2961). Nouvelle teneur selon le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
-[^54]: Introduit par le ch. I de l’O du 16 sept. 1998, en vigueur depuis le 1er janv. 1999 (RO 1998 2582).
-[^55]: Introduit par l’annexe ch. 1 de l’O du 27 oct. 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 4643).
-[^56]: RS 831.40
-[^57]: Introduit par le ch. I de l’O du 29 janv. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 599).
-[^58]: Nouvelle teneur selon le ch. I de l’O du 21 août 1991, en vigueur depuis le 1er janv. 1992 (RO 1991 2119).
-[^59]: Nouvelle teneur selon le ch. I de l’O du 26 nov. 1997, en vigueur depuis le 1er janv. 1998 (RO 1997 2961).
-[^60]: Introduit par le ch. I de l’O du 26 nov. 1997, en vigueur depuis le 1er janv. 1998 (RO 1997 2961).
-[^61]: Nouvelle teneur selon le ch. I de l’O du 29 janv. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 599).
-[^62]: Nouvelle teneur selon le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
-[^63]: Introduit par le ch. I de l’O du 26 nov. 1997, en vigueur depuis le 1er janv. 1998 (RO 1997 2961).
-[^64]: RS 220
+[^50]: Introduit par le ch. I de l’O du 7 déc. 1987 (RO 1987 1797). Nouvelle teneur selon le ch. I de l’O du 26 nov. 1997, en vigueur depuis le 1er janv. 1998 (RO 1997 2961).
+[^51]: Nouvelle teneur selon le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
+[^52]: Nouvelle teneur selon le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
+[^53]: Introduit par le ch. I de l’O du 29 nov. 1995 (RO 1996 695). Nouvelle teneur selon le ch. I de l’O du 26 nov. 1997, en vigueur depuis le 1er janv. 1998 (RO 1997 2961).
+[^54]: RS 831.10
+[^55]: Introduit par le ch. I de l’O du 26 nov. 1997 (RO 1997 2961). Nouvelle teneur selon le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
+[^56]: Introduit par le ch. I de l’O du 16 sept. 1998, en vigueur depuis le 1er janv. 1999 (RO 1998 2582).
+[^57]: Introduit par l’annexe ch. 1 de l’O du 27 oct. 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 4643).
+[^58]: RS 831.40
+[^59]: Introduit par le ch. I de l’O du 29 janv. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 599).
+[^60]: Nouvelle teneur selon le ch. I de l’O du 21 août 1991, en vigueur depuis le 1er janv. 1992 (RO 1991 2119).
+[^61]: Nouvelle teneur selon le ch. I de l’O du 26 nov. 1997, en vigueur depuis le 1er janv. 1998 (RO 1997 2961).
+[^62]: Introduit par le ch. I de l’O du 26 nov. 1997, en vigueur depuis le 1er janv. 1998 (RO 1997 2961).
+[^63]: Nouvelle teneur selon le ch. I de l’O du 29 janv. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 599).
+[^64]: Nouvelle teneur selon le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
 [^65]: Introduit par le ch. I de l’O du 26 nov. 1997, en vigueur depuis le 1er janv. 1998 (RO 1997 2961).
-[^66]: Introduit par le ch. I 2 de l’O du 7 oct. 2020 sur l'amélioration de la conciliation entre activité professionnelle et prise en charge de proches, en vigueur depuis le 1er janv. 2021 (RO 2020 4545).
-[^67]: Introduit par le ch. I de l’O du 29 janv. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 599).
-[^68]: RS 832.12
+[^66]: RS 220
+[^67]: Introduit par le ch. I de l’O du 26 nov. 1997, en vigueur depuis le 1er janv. 1998 (RO 1997 2961).
+[^68]: Introduit par le ch. I 2 de l’O du 7 oct. 2020 sur l'amélioration de la conciliation entre activité professionnelle et prise en charge de proches, en vigueur depuis le 1er janv. 2021 (RO 2020 4545).
 [^69]: Introduit par le ch. I de l’O du 29 janv. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 599).
-[^70]: Introduit par le ch. I de l’O du 29 janv. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 599).
-[^71]: Anciennement art. 17. Nouvelle teneur selon le ch. I de l’O du 21 août 1991, en vigueur depuis le 1er janv. 1992 (RO 1991 2119).
-[^72]: Abrogés par le ch. I de l’O du 16 sept. 1998, avec effet au 1er janv. 1999 (RO 1998 2582).
-[^73]: Nouvelle teneur selon le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
-[^74]: Introduit par le ch. I de l’O du 16 sept. 1998, en vigueur depuis le 1er janv. 1999 (RO 1998 2582).
-[^75]: Introduit par le ch. I de l’O du 16 sept. 1998, en vigueur depuis le 1er janv. 1999 (RO 1998 2582).
-[^76]: Introduit par le ch. I de l’O du 29 janv. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 599).
-[^77]: Introduit par le ch. I de l’O du 29 janv. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 599).
+[^70]: RS 832.12
+[^71]: Introduit par le ch. I de l’O du 29 janv. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 599).
+[^72]: Introduit par le ch. I de l’O du 29 janv. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 599).
+[^73]: Anciennement art. 17. Nouvelle teneur selon le ch. I de l’O du 21 août 1991, en vigueur depuis le 1er janv. 1992 (RO 1991 2119).
+[^74]: Abrogés par le ch. I de l’O du 16 sept. 1998, avec effet au 1er janv. 1999 (RO 1998 2582).
+[^75]: Nouvelle teneur selon le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
+[^76]: Introduit par le ch. I de l’O du 16 sept. 1998, en vigueur depuis le 1er janv. 1999 (RO 1998 2582).
+[^77]: Introduit par le ch. I de l’O du 16 sept. 1998, en vigueur depuis le 1er janv. 1999 (RO 1998 2582).
 [^78]: Introduit par le ch. I de l’O du 29 janv. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 599).
-[^79]: RS 211.223.13
+[^79]: Introduit par le ch. I de l’O du 29 janv. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 599).
 [^80]: Introduit par le ch. I de l’O du 29 janv. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 599).
-[^81]: Nouvelle teneur selon le ch. I de l’O du 12 juin 1989, en vigueur depuis le 1er janv. 1990 (RO 1989 1238).
-[^82]: Introduit par le ch. I de l’O du 26 nov. 1997, en vigueur depuis le 1er janv. 1998 (RO 1997 2961).
-[^83]: Nouvelle teneur selon le ch. I de l’O du 29 janv. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 599).
-[^84]: Introduit par le ch. I de l’O du 26 nov. 1997 (RO 1997 2961). Abrogé par le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), avec effet au 1er janv. 2008 (RO 2007 5823).
-[^85]: Introduit par le ch. I de l’O du 21 mai 2003 (RO 2003 3877). Nouvelle teneur selon le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
-[^86]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5679).
-[^87]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5679).
-[^88]: Anciennement ch. III.
-[^89]: Nouvelle teneur selon le ch. I de l’O du 26 nov. 1997, en vigueur depuis le 1er janv. 1998 (RO 1997 2961).
-[^90]: RS 831.101
-[^91]: Nouvelle teneur selon le ch. I de l’O du 29 janv. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 599).
-[^92]: Introduit par le ch. I de l’O du 29 janv. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 599).
-[^93]: Anciennement art. 21a. Introduit par le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 695).
-[^94]: Nouvelle teneur selon le ch. I de l’O du 26 nov. 1997, en vigueur depuis le 1er janv. 1998 (RO 1997 2961).
-[^95]: Introduit par le ch. I de l’O du 29 janv. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 599).
+[^81]: RS 211.223.13
+[^82]: Introduit par le ch. I de l’O du 29 janv. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 599).
+[^83]: Nouvelle teneur selon le ch. I de l’O du 12 juin 1989, en vigueur depuis le 1er janv. 1990 (RO 1989 1238).
+[^84]: Introduit par le ch. I de l’O du 26 nov. 1997, en vigueur depuis le 1er janv. 1998 (RO 1997 2961).
+[^85]: Nouvelle teneur selon le ch. I de l’O du 29 janv. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 599).
+[^86]: Introduit par le ch. I de l’O du 26 nov. 1997 (RO 1997 2961). Abrogé par le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), avec effet au 1er janv. 2008 (RO 2007 5823).
+[^87]: Introduit par le ch. I de l’O du 21 mai 2003 (RO 2003 3877). Nouvelle teneur selon le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
+[^88]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5679).
+[^89]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5679).
+[^90]: Anciennement ch. III.
+[^91]: Nouvelle teneur selon le ch. I de l’O du 26 nov. 1997, en vigueur depuis le 1er janv. 1998 (RO 1997 2961).
+[^92]: RS 831.101
+[^93]: Nouvelle teneur selon le ch. I de l’O du 29 janv. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 599).
+[^94]: Introduit par le ch. I de l’O du 29 janv. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 599).
+[^95]: Anciennement art. 21a. Introduit par le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 695).
 [^96]: Nouvelle teneur selon le ch. I de l’O du 26 nov. 1997, en vigueur depuis le 1er janv. 1998 (RO 1997 2961).
-[^97]: Nouvelle teneur selon le ch. I de l’O du 27 sept. 1993, en vigueur depuis le 1er janv. 1994 (RO 1993 2928).
-[^98]: Introduit par le ch. I de l’O du 12 juin 1989, en vigueur depuis le 1er janv. 1990 (RO 1989 1238).
-[^99]: Introduit par le ch. II 1 de l’O du 22 juin 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 3527).
-[^100]: Introduit par le ch. I de l’O du 16 sept. 1998 (RO 1998 2582). Abrogé par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3726).
-[^101]: Nouvelle teneur selon le ch. I de l’O du 26 nov. 1997, en vigueur depuis le 1er janv. 1998 (RO 1997 2961).
-[^102]: Nouvelle teneur selon le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
-[^103]: Nouvelle teneur selon le ch. II 2 de l’O du 5 avril 1978, en vigueur depuis le 1er janv. 1979 RO 1978 420).
-[^104]: Nouvelle teneur selon le ch. I de l’O du 26 nov. 1997, en vigueur depuis le 1er janv. 1998 (RO 1997 2961).
-[^105]: Nouvelle teneur selon le ch. I de l’O du 26 nov. 1997, en vigueur depuis le 1er janv. 1998 (RO 1997 2961).
+[^97]: Introduit par le ch. I de l’O du 29 janv. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 599).
+[^98]: Nouvelle teneur selon le ch. I de l’O du 26 nov. 1997, en vigueur depuis le 1er janv. 1998 (RO 1997 2961).
+[^99]: Nouvelle teneur selon le ch. I de l’O du 27 sept. 1993, en vigueur depuis le 1er janv. 1994 (RO 1993 2928).
+[^100]: Introduit par le ch. I de l’O du 12 juin 1989, en vigueur depuis le 1er janv. 1990 (RO 1989 1238).
+[^101]: Introduit par le ch. II 1 de l’O du 22 juin 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 3527).
+[^102]: Introduit par le ch. I de l’O du 16 sept. 1998 (RO 1998 2582). Abrogé par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3726).
+[^103]: Nouvelle teneur selon le ch. I de l’O du 26 nov. 1997, en vigueur depuis le 1er janv. 1998 (RO 1997 2961).
+[^104]: Nouvelle teneur selon le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
+[^105]: Nouvelle teneur selon le ch. II 2 de l’O du 5 avril 1978, en vigueur depuis le 1er janv. 1979 RO 1978 420).
 [^106]: Nouvelle teneur selon le ch. I de l’O du 26 nov. 1997, en vigueur depuis le 1er janv. 1998 (RO 1997 2961).
 [^107]: Nouvelle teneur selon le ch. I de l’O du 26 nov. 1997, en vigueur depuis le 1er janv. 1998 (RO 1997 2961).
 [^108]: Nouvelle teneur selon le ch. I de l’O du 26 nov. 1997, en vigueur depuis le 1er janv. 1998 (RO 1997 2961).
 [^109]: Nouvelle teneur selon le ch. I de l’O du 26 nov. 1997, en vigueur depuis le 1er janv. 1998 (RO 1997 2961).
-[^110]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3726).
-[^111]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3726).
-[^112]: Introduit par le ch. I de l’O du 16 juin 1986 (RO 1986 1204). Nouvelle teneur selon le ch. I de l’O du 26 nov. 1997, en vigueur depuis le 1er janv. 1998 (RO 1997 2961).
-[^113]: Introduit par le ch. I de l’O du 7 déc. 1987 (RO 1987 1797).
-[^114]: Introduit par le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
-[^115]: RS 831.20
-[^116]: Nouvelle teneur selon le ch. I 2 de l’O du 7 oct. 2020 sur l'amélioration de la conciliation entre activité professionnelle et prise en charge de proches, en vigueur depuis le 1er janv. 2021 (RO 2020 4545).
-[^117]: Nouvelle teneur selon le ch. I de l’O du 29 janv. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 599).
-[^118]: Introduit par le ch. I de l’O du 26 nov. 1997 (RO 1997 2961). Nouvelle teneur selon le ch. I de l’O du 29 janv. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 599).
-[^119]: Introduit par le ch. I de l’O du 26 nov. 1997, en vigueur depuis le 1er janv. 1998 (RO 1997 2961).
-[^120]: Abrogé par le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), avec effet au 1er janv. 2008 (RO 2007 5823).
-[^121]: Nouvelle teneur selon le ch. I de l’O du 29 janv. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 599).
-[^122]: Introduit par le ch. I de l’O du 29 janv. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 599).
-[^123]: Anciennement art. 27a. Introduit par le ch. I de l’O du 26 nov. 1997, en vigueur depuis le 1er janv. 1998 (RO 1997 2961).
-[^124]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2908).
-[^125]: RS 831.101
-[^126]: Anciennement art. 27b. Introduit par le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2908).
+[^110]: Nouvelle teneur selon le ch. I de l’O du 26 nov. 1997, en vigueur depuis le 1er janv. 1998 (RO 1997 2961).
+[^111]: Nouvelle teneur selon le ch. I de l’O du 26 nov. 1997, en vigueur depuis le 1er janv. 1998 (RO 1997 2961).
+[^112]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3726).
+[^113]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3726).
+[^114]: Introduit par le ch. I de l’O du 16 juin 1986 (RO 1986 1204). Nouvelle teneur selon le ch. I de l’O du 26 nov. 1997, en vigueur depuis le 1er janv. 1998 (RO 1997 2961).
+[^115]: Introduit par le ch. I de l’O du 7 déc. 1987 (RO 1987 1797).
+[^116]: Introduit par le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
+[^117]: RS 831.20
+[^118]: Nouvelle teneur selon le ch. I 2 de l’O du 7 oct. 2020 sur l'amélioration de la conciliation entre activité professionnelle et prise en charge de proches, en vigueur depuis le 1er janv. 2021 (RO 2020 4545).
+[^119]: Nouvelle teneur selon le ch. I de l’O du 29 janv. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 599).
+[^120]: Introduit par le ch. I de l’O du 26 nov. 1997 (RO 1997 2961). Nouvelle teneur selon le ch. I de l’O du 29 janv. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 599).
+[^121]: Introduit par le ch. I de l’O du 26 nov. 1997, en vigueur depuis le 1er janv. 1998 (RO 1997 2961).
+[^122]: Abrogé par le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), avec effet au 1er janv. 2008 (RO 2007 5823).
+[^123]: Nouvelle teneur selon le ch. I de l’O du 29 janv. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 599).
+[^124]: Introduit par le ch. I de l’O du 29 janv. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 599).
+[^125]: Anciennement art. 27a. Introduit par le ch. I de l’O du 26 nov. 1997, en vigueur depuis le 1er janv. 1998 (RO 1997 2961).
+[^126]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2908).
 [^127]: RS 831.101
-[^128]: Anciennement art. 27c. Introduit par l’annexe ch. 1 de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5679).
-[^129]: RS 831.20
-[^130]: Nouvelle expression selon le ch. I de l’O du 29 janv. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 599). Il a été tenu compte de cette mod. dans tout le texte.
-[^131]: Nouvelle teneur selon le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
-[^132]: Introduit par le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
-[^133]: Nouvelle teneur selon le ch. I de l’O du 29 janv. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 599).
-[^134]: Nouvelle teneur de la phrase selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3726).
-[^135]: Nouvelle teneur selon le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
-[^136]: Abrogé par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3726).
-[^137]: Abrogé par le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), avec effet au 1er janv. 2008 (RO 2007 5823).
-[^138]: Nouvelle teneur selon le ch. I de l’O du 29 janv. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 599).
-[^139]: Introduit par le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 695).
-[^140]: Nouvelle teneur selon le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
-[^141]: Abrogé par le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), avec effet au 1er janv. 2008 (RO 2007 5823).
+[^128]: Anciennement art. 27b. Introduit par le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2908).
+[^129]: RS 831.101
+[^130]: Anciennement art. 27c. Introduit par l’annexe ch. 1 de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5679).
+[^131]: RS 831.20
+[^132]: Nouvelle expression selon le ch. I de l’O du 29 janv. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 599). Il a été tenu compte de cette mod. dans tout le texte.
+[^133]: Nouvelle teneur selon le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
+[^134]: Introduit par le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
+[^135]: Nouvelle teneur selon le ch. I de l’O du 29 janv. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 599).
+[^136]: Nouvelle teneur de la phrase selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3726).
+[^137]: Nouvelle teneur selon le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
+[^138]: Abrogé par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3726).
+[^139]: Abrogé par le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), avec effet au 1er janv. 2008 (RO 2007 5823).
+[^140]: Nouvelle teneur selon le ch. I de l’O du 29 janv. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 599).
+[^141]: Introduit par le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 695).
 [^142]: Nouvelle teneur selon le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
-[^143]: RS 831.101
-[^144]: Introduit par le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
-[^145]: Nouvelle teneur selon le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
-[^146]: Nouvelle teneur selon le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
-[^147]: Nouvelle teneur selon le ch. II 93 de l’O du 8 nov. 2006 (Révision totale de la procédure fédérale), en vigueur depuis le 1er janv. 2007 (RO 2006 4705).
-[^148]: Introduit par le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
-[^149]: Nouvelle teneur selon le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
-[^150]: Nouvelle teneur selon le ch. I de l’O du 14 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4683).
-[^151]: Nouvelle teneur selon le ch. I de l’O du 14 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4683).
-[^152]: Nouvelle teneur selon le ch. I de l’O du 29 janv. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 599).
-[^153]: Introduit par le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
-[^154]: Nouvelle teneur selon le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
-[^155]: Nouvelle teneur selon le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
+[^143]: Abrogé par le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), avec effet au 1er janv. 2008 (RO 2007 5823).
+[^144]: Nouvelle teneur selon le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
+[^145]: RS 831.101
+[^146]: Introduit par le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
+[^147]: Nouvelle teneur selon le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
+[^148]: Nouvelle teneur selon le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
+[^149]: Nouvelle teneur selon le ch. II 93 de l’O du 8 nov. 2006 (Révision totale de la procédure fédérale), en vigueur depuis le 1er janv. 2007 (RO 2006 4705).
+[^150]: Introduit par le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
+[^151]: Nouvelle teneur selon le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
+[^152]: Nouvelle teneur selon le ch. I de l’O du 14 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4683).
+[^153]: Nouvelle teneur selon le ch. I de l’O du 14 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4683).
+[^154]: Nouvelle teneur selon le ch. I de l’O du 29 janv. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 599).
+[^155]: Introduit par le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
 [^156]: Nouvelle teneur selon le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
-[^157]: Introduit par le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
-[^158]: Nouvelle teneur selon le ch. I de l’O du 27 sept. 1993, en vigueur depuis le 1er janv. 1994 (RO 1993 2928).
+[^157]: Nouvelle teneur selon le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
+[^158]: Nouvelle teneur selon le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
 [^159]: Introduit par le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
-[^160]: Nouvelle teneur selon le ch. I de l’O du 14 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4683).
-[^161]: Nouvelle teneur selon le ch. I de l’O du 29 janv. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 599).
-[^162]: RS 616.1
-[^163]: Introduit par le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
-[^164]: Nouvelle teneur selon le ch. I de l’O du 14 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4683).
-[^165]: Nouvelle teneur selon le ch. I de l’O du 14 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4683).
+[^160]: Nouvelle teneur selon le ch. I de l’O du 27 sept. 1993, en vigueur depuis le 1er janv. 1994 (RO 1993 2928).
+[^161]: Introduit par le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
+[^162]: Nouvelle teneur selon le ch. I de l’O du 14 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4683).
+[^163]: Nouvelle teneur selon le ch. I de l’O du 29 janv. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 599).
+[^164]: RS 616.1
+[^165]: Introduit par le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
 [^166]: Nouvelle teneur selon le ch. I de l’O du 14 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4683).
-[^167]: Nouvelle teneur selon le ch. I de l’O du 29 janv. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 599).
-[^168]: RS 616.1
-[^169]: Introduit par le ch. I de l’O du 29 janv. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 599).
-[^170]: Nouvelle teneur selon le ch. II 2 de l’O du 5 avril 1978, en vigueur depuis le 1er janv. 1979 (RO 1978 420).
-[^171]: Nouvelle teneur selon le ch. I de l’O du 14 oct. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4617).
-[^172]: Nouvelle teneur selon le ch. V de l’O du 11 oct. 1972, en vigueur depuis le 1er janv. 1973 (RO 1972 2560).
-[^173]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 5637).
-[^174]: Actuellement: art. 17 al. 1 LPC.
-[^175]: Nouvelle teneur selon le ch. I de l’O du 16 juin 1986, en vigueur depuis le 1er janv. 1987 (RO 1986 1204).
-[^176]: Nouvelle teneur selon le ch. II 2 de l’O du 5 avril 1978, en vigueur depuis le 1er janv. 1979 (RO 1978 420).
-[^177]: Nouvelle teneur selon le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
-[^178]: Nouvelle teneur selon le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
+[^167]: Nouvelle teneur selon le ch. I de l’O du 14 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4683).
+[^168]: Nouvelle teneur selon le ch. I de l’O du 14 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4683).
+[^169]: Nouvelle teneur selon le ch. I de l’O du 29 janv. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 599).
+[^170]: RS 616.1
+[^171]: Introduit par le ch. I de l’O du 29 janv. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 599).
+[^172]: Nouvelle teneur selon le ch. II 2 de l’O du 5 avril 1978, en vigueur depuis le 1er janv. 1979 (RO 1978 420).
+[^173]: Nouvelle teneur selon le ch. I de l’O du 14 oct. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4617).
+[^174]: Nouvelle teneur selon le ch. V de l’O du 11 oct. 1972, en vigueur depuis le 1er janv. 1973 (RO 1972 2560).
+[^175]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 5637).
+[^176]: Actuellement: art. 17 al. 1 LPC.
+[^177]: Nouvelle teneur selon le ch. I de l’O du 16 juin 1986, en vigueur depuis le 1er janv. 1987 (RO 1986 1204).
+[^178]: Nouvelle teneur selon le ch. II 2 de l’O du 5 avril 1978, en vigueur depuis le 1er janv. 1979 (RO 1978 420).
 [^179]: Nouvelle teneur selon le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
-[^180]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 3877).
-[^181]: Nouvelle teneur selon le ch. I de l’O du 16 juin 1986, en vigueur depuis le 1er janv. 1987 (RO 1986 1204).
-[^182]: Nouvelle teneur selon le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
-[^183]: Nouvelle teneur selon le ch. II 2 de l’O du 5 avril 1978, en vigueur depuis le 1er janv. 1979 (RO 1978 420).
-[^184]: Introduite par le ch. II 2 de l’O du 5 avril 1978, en vigueur depuis le 1er janv. 1979 (RO 1978 420).
-[^185]: Nouvelle teneur selon le ch. I de l’O du 16 juin 1986, en vigueur depuis le 1er janv. 1987 (RO 1986 1204).
-[^186]: Nouvelle teneur selon le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
-[^187]: Abrogé par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3726).
-[^188]: Abrogés par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3726).
+[^180]: Nouvelle teneur selon le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
+[^181]: Nouvelle teneur selon le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
+[^182]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 3877).
+[^183]: Nouvelle teneur selon le ch. I de l’O du 16 juin 1986, en vigueur depuis le 1er janv. 1987 (RO 1986 1204).
+[^184]: Nouvelle teneur selon le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
+[^185]: Nouvelle teneur selon le ch. II 2 de l’O du 5 avril 1978, en vigueur depuis le 1er janv. 1979 (RO 1978 420).
+[^186]: Introduite par le ch. II 2 de l’O du 5 avril 1978, en vigueur depuis le 1er janv. 1979 (RO 1978 420).
+[^187]: Nouvelle teneur selon le ch. I de l’O du 16 juin 1986, en vigueur depuis le 1er janv. 1987 (RO 1986 1204).
+[^188]: Nouvelle teneur selon le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
 [^189]: Abrogé par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3726).
-[^190]: Introduit par le ch. I de l’O du 26 nov. 1997, en vigueur depuis le 1er janv. 1998 (RO 1997 2961).
-[^191]: Nouvelle teneur selon le ch. I de l’O du 29 janv. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 599).
-[^192]: Abrogé par le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), avec effet au 1er janv. 2008 (RO 2007 5823).
+[^190]: Abrogés par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3726).
+[^191]: Abrogé par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3726).
+[^192]: Introduit par le ch. I de l’O du 26 nov. 1997, en vigueur depuis le 1er janv. 1998 (RO 1997 2961).
 [^193]: Nouvelle teneur selon le ch. I de l’O du 29 janv. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 599).
-[^194]: Nouvelle teneur selon le ch. I de l’O du 29 janv. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 599).
-[^195]: RS 832.102
-[^196]: Introduit par le ch. II 1 de l’O du 22 juin 2011 (RO 2011 3527). Nouvelle teneur selon le ch. I de l’O du 21 sept. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6341).
-[^197]: Introduit par le ch. I de l’O du 29 janv. 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 599). Voir aussi les disp. trans. à la fin du présent texte.
-[^198]: Introduit par le ch. I de l’O du 21 sept. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6341). Voir aussi la disp. fin. de cette mod. à la fin du présent texte.
-[^199]: Nouvelle teneur selon le ch. 3 de l’O du 18 oct. 1974, en vigueur depuis le 1er janv. 1975 (RO 1974 1594).
-[^200]: Nouvelle teneur selon le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
-[^201]: Abrogé par le ch. I de l’O du 24 sept. 2004, avec effet au 1er janv. 2005 (RO 2004 4369).
+[^194]: Abrogé par le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), avec effet au 1er janv. 2008 (RO 2007 5823).
+[^195]: Nouvelle teneur selon le ch. I de l’O du 29 janv. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 599).
+[^196]: Nouvelle teneur selon le ch. I de l’O du 29 janv. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 599).
+[^197]: RS 832.102
+[^198]: Introduit par le ch. II 1 de l’O du 22 juin 2011 (RO 2011 3527). Nouvelle teneur selon le ch. I de l’O du 21 sept. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6341).
+[^199]: Introduit par le ch. I de l’O du 29 janv. 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 599). Voir aussi les disp. trans. à la fin du présent texte.
+[^200]: Introduit par le ch. I de l’O du 21 sept. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6341). Voir aussi la disp. fin. de cette mod. à la fin du présent texte.
+[^201]: Nouvelle teneur selon le ch. 3 de l’O du 18 oct. 1974, en vigueur depuis le 1er janv. 1975 (RO 1974 1594).
 [^202]: Nouvelle teneur selon le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
-[^203]: Nouvelle teneur selon le ch. I de l’O du 16 juin 1986, en vigueur depuis le 1er janv. 1987 (RO 1986 1204).
+[^203]: Abrogé par le ch. I de l’O du 24 sept. 2004, avec effet au 1er janv. 2005 (RO 2004 4369).
 [^204]: Nouvelle teneur selon le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
-[^205]: [RO 1965 1057, 1969 81 ch. II let. B ch. 6, 1969 135 ch. V let. a]
-[^206]: RO 1989 1238
-[^207]: Abrogé par le ch. IV 46 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
-[^208]: Abrogée par le ch. IV 46 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
-[^209]: RO 1996 695
-[^210]: RO 1996 2466
-[^211]: RO 1997 2961
-[^212]: Abrogée par le ch. IV 46 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
-[^213]: RO 2007 6037
-[^214]: RO 2020 599
+[^205]: Nouvelle teneur selon le ch. I de l’O du 16 juin 1986, en vigueur depuis le 1er janv. 1987 (RO 1986 1204).
+[^206]: Nouvelle teneur selon le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
+[^207]: [RO 1965 1057, 1969 81 ch. II let. B ch. 6, 1969 135 ch. V let. a]
+[^208]: RO 1989 1238
+[^209]: Abrogé par le ch. IV 46 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
+[^210]: Abrogée par le ch. IV 46 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
+[^211]: RO 1996 695
+[^212]: RO 1996 2466
+[^213]: RO 1997 2961
+[^214]: Abrogée par le ch. IV 46 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
+[^215]: RO 2007 6037
+[^216]: RO 2020 599
