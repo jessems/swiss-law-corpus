@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "842.13"
 title: "Verordnung über die Zulassung von Ärztinnen und Ärzten zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung"
 lang: "de"
-version: "2019-07-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/842.13/versions/1982/show_as_json"
+version: "2021-07-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/842.13/versions/2247/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21626"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Zulassung von Ärztinnen und Ärzten zur Tätigkeit zula
 
 (Zulassungsverordnung)
 
-Vom 7. März 2017 (Stand 1. Juli 2019)
+Vom 7. März 2017 (Stand 1. Juli 2021)
 
 Der Regierungsrat des Kantons Zug,
 
