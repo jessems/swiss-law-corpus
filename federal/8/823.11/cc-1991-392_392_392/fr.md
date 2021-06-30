@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/392_392_392"
 title: "Loi fédérale du 6 octobre 1989 sur le service de l'emploi et la location de services (LSE)"
 short: "LSE"
 lang: "fr"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/392_392_392/20200101/fr/xml/fedlex-data-admin-ch-eli-cc-1991-392_392_392-20200101-fr-xml-1.xml"
+version: "2021-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/392_392_392/20210701/fr/xml/fedlex-data-admin-ch-eli-cc-1991-392_392_392-20210701-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur le service de l’emploi et la location de services
 
 (LSE)
 
-du 6 octobre 1989 (Etat le 1<sup>er</sup> janvier 2020)
+du 6 octobre 1989 (Etat le 1<sup>er</sup> juillet 2021)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -219,9 +219,7 @@ L’autorisation est retirée lorsque le bailleur de services:
 
 <sup>2</sup> Lorsqu’il y a présomption sérieuse qu’une personne procure professionnellement les services de travailleurs à des tiers sans autorisation, l’autorité qui délivre les autorisations peut également exiger des renseignements de toutes les personnes et entreprises intéressées.
 
-<sup>3</sup> Dans les domaines régis par une convention collective de travail étendue, le bailleur de services doit présenter à l’organe paritaire compétent tous les documents permettant de vérifier que les conditions de travail sont conformes à l’usage local.
-
-Dans les domaines non régis par une convention collective de travail étendue, les renseignements doivent être fournis à la commission cantonale tripartite compétente.[^6]
+<sup>3</sup> Dans les domaines régis par une convention collective de travail étendue, le bailleur de services doit présenter à l’organe paritaire compétent tous les documents permettant de vérifier que les conditions de travail sont conformes à l’usage local. Dans les domaines non régis par une convention collective de travail étendue, les renseignements doivent être fournis à la commission cantonale tripartite compétente.[^6]
 
 ## Section 2 Activités de location de services
 
@@ -321,13 +319,13 @@ Le bailleur de services doit conclure un contrat écrit avec l’entreprise loca
 
 ###### Art. 25 Placement intéressant l’étranger
 
-<sup>1</sup> Le Département fédéral des affaires étrangères (DFAE) assure un service d’information et de conseil qui renseigne les personnes désireuses d’exercer une activité lucrative à l’étranger sur les prescriptions d’entrée, les possibilités de travail et les conditions d’existence dans les pays étrangers, sans garantie quant à l’exactitude des informations fournies.[^12]
+<sup>1</sup> La Direction consulaire du Département fédéral des affaires étrangères (DFAE) assure un service d’information et de conseil qui renseigne les personnes désireuses d’exercer une activité lucrative à l’étranger sur les prescriptions d’entrée, les possibilités de travail et les conditions d’existence dans les pays étrangers, sans garantie quant à l’exactitude des informations fournies.[^12]
 
-<sup>2</sup> Le SECO soutient les ressortissants suisses voulant rentrer au pays dans leurs recherches d’emploi et coordonne les efforts des offices du travail tendant au placement des émigrés suisses rentrant au pays.[^13]
+<sup>2</sup> L’organe de compensation de l’assurance-chômage soutient dans leurs recherches d’emploi les ressortissants suisses voulant rentrer au pays et coordonne les efforts des offices du travail tendant à leur placement.[^13]
 
 <sup>2bis</sup> La Confédération peut appuyer, par d’autres mesures, la recherche d’emploi à l’étranger.[^14]
 
-<sup>3</sup> Le Secrétariat d’État aux migrations (SEM)[^15] place des stagiaires étrangers et suisses en application des arrangements, bilatéraux ou multilatéraux sur l’échange de stagiaires. Il peut demander le concours des offices du travail pour le placement de stagiaires étrangers.
+<sup>3</sup> …[^15]
 
 ###### Art. 26 Obligation de placer et impartialité
 
@@ -467,37 +465,55 @@ Ont le droit de consulter le dossier, dans la mesure où les intérêts privés 
 
 <sup>2</sup> S’il s’agit de données sur la santé dont la communication pourrait entraîner une atteinte à la santé de la personne autorisée à consulter le dossier, celle-ci peut être tenue de désigner un médecin qui les lui communiquera.
 
-###### Art. 35[^29] Système d’information
+###### Art. 35[^29] Systèmes d’information[^30]
 
 <sup>1</sup>
 
-Le SECO gère un système d’information qui sert à:
+L’organe de compensation de l’assurance-chômage (art. 83, al. 3, de la loi du 25 juin 1982 sur l’assurance-chômage [LACI][^31]) gère des systèmes d’information servant:
 
-- a. faciliter le placement;
-- b. assurer l’exécution de la loi du 25 juin 1982 sur l’assurance-chômage[^30];
-- c. observer le marché du travail;
-- d. faciliter la collaboration entre les organes du service public de l’emploi, de l’assurance-chômage, de l’assurance-invalidité et les services d’orientation professionnelle;
-- e.[^31] faciliter la collaboration entre les organes de l’assurance-chômage, le service public de l’emploi, le placement privé et les employeurs.
+- a.
+  au placement public (art. 83, al. 1<sup>bis</sup>, let. b, LACI) aux fins:
+  - 1. de faciliter le placement,
+  - 2. d’assurer l’exécution de la LACI,
+  - 3. d’observer le marché du travail,
+  - 4. de faciliter la collaboration entre les organes du service public de l’emploi, de l’assurance-chômage et de l’assurance-invalidité,
+  - 5. de faciliter la collaboration entre les organes de l’assurance-chômage, le service public de l’emploi, le placement privé et les employeurs;
+- b.
+  à l’exploitation de la plateforme du service public de l’emploi (art. 83, al. 1<sup>bis</sup>, let. e, LACI) aux fins:
+  - 1. de consulter les postes vacants,
+  - 2. de consulter les postes vacants soumis à l’obligation d’annonce,
+  - 3. d’annoncer les postes vacants,
+  - 4. de contacter les demandeurs d’emploi,
+  - 5. de gérer les postes vacants.[^32]
 
-<sup>2</sup> Ce système d’information peut contenir des données personnelles, y compris des données sensibles au sens de l’art. 33*a*, al. 2, et des profils de la personnalité.
+<sup>2</sup> Des données personnelles, y compris des données sensibles au sens de l’art. 33*a*, al. 2, et des profils de la personnalité, peuvent être traitées dans le système d’information visé à l’al. 1, let. a.[^33]
 
 <sup>3</sup>
 
-Les organes suivants peuvent accéder en ligne au système d’information dans l’accomplissement de leurs tâches légales:[^32]
+Les organes suivants ont le droit d’accéder au système servant au placement public et d’y traiter des données:[^34]
 
-- a. le SECO;
-- b. le SEM;
-- c. les offices cantonaux du travail;
-- d. les services chargés de la logistique des mesures relatives au marché du travail;
-- e. les offices régionaux de placement;
-- f. les caisses de chômage;
-- g. les organes de l’assurance-invalidité;
-- h. les services d’orientation professionnelle;
-- i. la Centrale suisse pour le travail à domicile;
-- j.[^33] le DFAE;
-- k.[^34] les autorités chargées par les cantons de contrôler le respect de l’obligation d’annoncer les postes vacants prévue à l’art. 21*a,*al. 3 et 4, de la loi fédérale du 16 décembre 2005 sur les étrangers et l’intégration[^35].
+- a. et b.[^35] …
+- c.[^36] les offices cantonaux du travail (art. 32, al. 2), pour l’accomplissement de leurs tâches légales (art. 85 LACI);
+- d.[^37] les services de logistique des mesures relatives au marché du travail, pour l’accomplissement de leurs tâches légales (art. 85*c* LACI);
+- e.[^38] les offices régionaux de placement (ORP), pour l’accomplissement de leurs tâches légales (art. 85*b* LACI);
+- f.[^39] …
+- g.[^40] les organes de l’assurance-invalidité, en vue de la réinsertion professionnelle des personnes dans le cadre de la collaboration interinstitutionnelle prévue à l’art. 35*a*;
+- h. et i.[^41] …
+- j.[^42] …
+- j<sup>bis</sup>.[^43] les organes de l’aide sociale, en vue de la réinsertion professionnelle des personnes dans le cadre de la collaboration interinstitutionnelle prévue à l’art. 35*a*;
+- k.[^44] les autorités chargées par les cantons de contrôler le respect de l’obligation d’annoncer les postes vacants prévue à l’art. 21*a,*al. 3 et 4, de la loi fédérale du 16 décembre 2005 sur les étrangers et l’intégration[^45].
 
-<sup>3bis</sup> L’échange de données personnelles, y compris les données sensibles et les profils de la personnalité, entre les systèmes d’information du service public de l’emploi et ceux de l’assurance-chômage (art. 83, al. 1, let. i, de la loi du 25 juin 1982 sur l’assurance-chômage[^36]) est autorisé dans la mesure où il est nécessaire à l’exécution de la présente loi et de la loi du 25 juin 1982 sur l’assurance-chômage.[^37]
+<sup>3bis</sup> L’échange de données personnelles, y compris de données sensibles et de profils de la personnalité, entre les systèmes d’information du service public de l’emploi et ceux de l’assurance-chômage est autorisé dans la mesure où il est nécessaire à l’exécution de la présente loi et de la LACI.[^46]
+
+<sup>3ter</sup>
+
+Les personnes et les organes suivants disposent d’un accès sécurisé à la plateforme du service public de l’emploi:
+
+- a. les personnes enregistrées en tant que demandeurs d’emploi auprès de l’ORP, pour accéder aux annonces de postes vacants;
+- b. les employeurs, pour annoncer les postes vacants et contacter les demandeurs d’emploi;
+- c. les placeurs privés qui possèdent une autorisation, pour consulter les profils non anonymisés des demandeurs d’emploi;
+- d. les ORP, pour gérer les annonces;
+- e. la Direction consulaire du DFAE, pour accomplir les tâches prévues par l’art. 25, al. 1.[^47]
 
 <sup>4</sup> La Confédération participe aux frais dans la mesure où ceux-ci sont occasionnés par l’accomplissement de tâches qui lui incombent.
 
@@ -508,19 +524,19 @@ Le Conseil fédéral règle:
 - a. la responsabilité de la protection des données;
 - b. les données à saisir;
 - c. la durée de conservation des données;
-- d. l’accès aux données, notamment en déterminant les utilisateurs du système autorisés à traiter des données sensibles et des profils de la personnalité;
+- d.[^48] l’étendue des droits d’accès et de traitement de données personnelles, y compris des données sensibles et des profils de la personnalité, octroyés aux personnes, aux services et aux organes mentionnés aux al. 3 et 3<sup>ter</sup>;
 - e. l’organisation et l’exploitation du système d’information;
 - f. la collaboration entre les autorités concernées;
 - g. la sécurité des données.
 
-###### Art. 35a[^38] Collaboration interinstitutionnelle et collaboration avec les placeurs privés[^39]
+###### Art. 35a[^49] Collaboration interinstitutionnelle et collaboration avec les placeurs privés[^50]
 
 <sup>1</sup>
 
-Aux fins de la collaboration interinstitutionnelle prévue à l’art. 85*f*de la loi du 25 juin 1982 sur l’assurance-chômage[^40], les données nécessaires du système d’information peuvent être communiquées cas par cas aux services d’orientation professionnelle, aux services sociaux des cantons et des communes, aux organes d’exécution des lois cantonales relatives à l’aide aux chômeurs et de la législation sur l’asile, aux organes d’exécution de l’assurance-invalidité et de l’assurance-maladie, aux autorités cantonales responsables en matière de formation professionnelle, à la Caisse nationale suisse d’assurance en cas d’accidents ainsi qu’à d’autres institutions publiques ou privées importantes pour l’intégration des chômeurs, aux conditions suivantes:
+Aux fins de la collaboration interinstitutionnelle prévue à l’art. 85*f*de la loi du 25 juin 1982 sur l’assurance-chômage[^51], les données nécessaires du système d’information peuvent être communiquées cas par cas aux services d’orientation professionnelle, aux services sociaux des cantons et des communes, aux organes d’exécution des lois cantonales relatives à l’aide aux chômeurs et de la législation sur l’asile, aux organes d’exécution de l’assurance-invalidité et de l’assurance-maladie, aux autorités cantonales responsables en matière de formation professionnelle, à la Caisse nationale suisse d’assurance en cas d’accidents ainsi qu’à d’autres institutions publiques ou privées importantes pour l’intégration des chômeurs, aux conditions suivantes:
 
 - a. l’intéressé reçoit des prestations de l’organe concerné et donne son accord;
-- b. l’organe concerné accorde la réciprocité aux organes d’exécution de l’assurance-chômage.[^41]
+- b. l’organe concerné accorde la réciprocité aux organes d’exécution de l’assurance-chômage.[^52]
 
 <sup>1bis</sup>
 
@@ -530,13 +546,13 @@ Les organes d’exécution de l’assurance-chômage et les services de l’assu
 - b.
   les renseignements et documents transmis servent à déterminer, lorsqu’il n’est pas encore possible d’établir clairement quelle autorité doit prendre les frais à sa charge:
   - 1. la mesure d’intégration la mieux adaptée à la situation de l’intéressé;
-  - 2. les droits de l’intéressé envers l’assurance-chômage et l’assurance-invalidité.[^42]
+  - 2. les droits de l’intéressé envers l’assurance-chômage et l’assurance-invalidité.[^53]
 
-<sup>1ter</sup> Les données visées à l’al. 1<sup>bis</sup> peuvent aussi être communiquées sans le consentement de la personne concernée et, dans le cas particulier, oralement. La personne concernée sera ensuite informée de cette communication et de son contenu.[^43]
+<sup>1ter</sup> Les données visées à l’al. 1<sup>bis</sup> peuvent aussi être communiquées sans le consentement de la personne concernée et, dans le cas particulier, oralement. La personne concernée sera ensuite informée de cette communication et de son contenu.[^54]
 
 <sup>2</sup> Les placeurs privés qui possèdent une autorisation peuvent accéder à des données du système d’information sur les demandeurs d’emploi par une procédure d’appel. Ces données doivent avoir été rendues anonymes. L’anonymat ne peut être levé que si le demandeur d’emploi y a consenti par écrit.
 
-###### Art. 35b[^44] Fichier des entreprises de placement et de location de services autorisées
+###### Art. 35b[^55] Fichier des entreprises de placement et de location de services autorisées
 
 <sup>1</sup> Avec l’aide des autorités cantonales compétentes, le SECO gère, dans un système d’information approprié, un fichier des entreprises de placement et de location de services autorisées et de leurs responsables.
 
@@ -544,15 +560,15 @@ Les organes d’exécution de l’assurance-chômage et les services de l’assu
 
 ###### Art. 36 Observation du marché du travail
 
-<sup>1</sup> Le Conseil fédéral ordonne les enquêtes nécessaires à l’observation du marché de l’emploi.[^45]
+<sup>1</sup> Le Conseil fédéral ordonne les enquêtes nécessaires à l’observation du marché de l’emploi.[^56]
 
 <sup>2</sup> Les offices du travail observent la situation et l’évolution du marché du travail dans leur canton. Ils font rapport au SECO sur la situation du marché du travail ainsi que sur le service public de l’emploi, le placement privé et la location de services.
 
-<sup>3</sup> Les résultats des observations sont diffusés sous une forme qui ne permette pas d’identifier les personnes concernées.[^46]
+<sup>3</sup> Les résultats des observations sont diffusés sous une forme qui ne permette pas d’identifier les personnes concernées.[^57]
 
 <sup>4</sup> Les données recueillies au titre de l’observation du marché du travail ne peuvent être utilisées qu’à des fins statistiques.
 
-###### Art. 37 Commission de la politique économique[^47]
+###### Art. 37 Commission de la politique économique[^58]
 
 Le Conseil fédéral institue une Commission de la politique économique. La Confédération, les cantons, les milieux scientifiques, les employeurs et les travailleurs sont représentés au sein de la commission.
 
@@ -567,11 +583,11 @@ Le Conseil fédéral institue une Commission de la politique économique. La Con
 Les autorités de recours sont:
 
 - a. une autorité cantonale au moins pour les décisions prises par les offices du travail;
-- b.[^48] le Tribunal administratif fédéral pour les décisions prises en première instance par des autorités fédérales;
-- c.[^49] le Tribunal fédéral conformément à la loi du 17 juin 2005 sur le Tribunal fédéral[^50].
-- d. ...[^51]
+- b.[^59] le Tribunal administratif fédéral pour les décisions prises en première instance par des autorités fédérales;
+- c.[^60] le Tribunal fédéral conformément à la loi du 17 juin 2005 sur le Tribunal fédéral[^61].
+- d. ...[^62]
 
-<sup>3</sup> La procédure devant les autorités cantonales est régie par le droit cantonal, pour autant que le droit fédéral n’en dispose pas autrement. La procédure devant les autorités fédérales est régie par les dispositions générales de la procédure fédérale.[^52]
+<sup>3</sup> La procédure devant les autorités cantonales est régie par le droit cantonal, pour autant que le droit fédéral n’en dispose pas autrement. La procédure devant les autorités fédérales est régie par les dispositions générales de la procédure fédérale.[^63]
 
 # Chapitre 8 Dispositions pénales
 
@@ -580,7 +596,7 @@ Les autorités de recours sont:
 <sup>1</sup> Sera puni d’une amende de 100 000 francs au maximum celui qui, intentionnellement,
 
 - a. aura procuré du travail ou loué des services sans posséder l’autorisation nécessaire;
-- b. aura placé des étrangers ou les aura engagés pour en louer les services sans observer les prescriptions légales en matière de main-d’oeuvre étrangère. Est réservée une sanction supplémentaire en application de l’art. 23 de la loi fédérale du 26 mars 1931 sur le séjour et l’établissement des étrangers[^53].
+- b. aura placé des étrangers ou les aura engagés pour en louer les services sans observer les prescriptions légales en matière de main-d’oeuvre étrangère. Est réservée une sanction supplémentaire en application de l’art. 23 de la loi fédérale du 26 mars 1931 sur le séjour et l’établissement des étrangers[^64].
 
 <sup>2</sup> Sera puni d’une amende de 40 000 francs au maximum celui qui, intentionnellement,
 
@@ -593,9 +609,9 @@ Les autorités de recours sont:
 
 <sup>3</sup> Sera puni d’une amende de 20 000 francs au maximum celui qui, par négligence, aura enfreint l’al. 1 ou 2, let. b à f. Dans les cas de peu de gravité, la peine pourra être remise.
 
-<sup>4</sup> Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire quiconque obtient une autorisation en donnant des indications inexactes ou fallacieuses ou en taisant des faits importants.[^54]
+<sup>4</sup> Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire quiconque obtient une autorisation en donnant des indications inexactes ou fallacieuses ou en taisant des faits importants.[^65]
 
-<sup>5</sup> Si des infractions sont commises dans la gestion d’entreprises ou d’autres établissements analogues, les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^55] sont applicables.
+<sup>5</sup> Si des infractions sont commises dans la gestion d’entreprises ou d’autres établissements analogues, les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^66] sont applicables.
 
 <sup>6</sup> La poursuite pénale incombe aux cantons.
 
@@ -613,16 +629,16 @@ Les cantons exécutent la présente loi dans la mesure où son exécution n’in
 
 ###### Art. 42 Modification et abrogation du droit en vigueur
 
-<sup>1</sup> ...[^56]
+<sup>1</sup> ...[^67]
 
 <sup>2</sup>
 
 Sont abrogées:
 
-- a. la loi fédérale du 22 juin 1951 sur le service de l’emploi[^57];
-- b. la loi fédérale du 22 mars 1888 concernant les opérations des agences d’émigration[^58].
+- a. la loi fédérale du 22 juin 1951 sur le service de l’emploi[^68];
+- b. la loi fédérale du 22 mars 1888 concernant les opérations des agences d’émigration[^69].
 
-###### Art. 43[^59]
+###### Art. 43[^70]
 
 ###### Art. 44 Référendum et entrée en vigueur
 
@@ -630,9 +646,9 @@ Sont abrogées:
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> juillet 1991[^60]
+Date de l’entrée en vigueur: 1<sup>er</sup> juillet 1991[^71]
 
-Art. 42, al. 1: 1<sup>er</sup> janv. 1992[^61]
+Art. 42, al. 1: 1<sup>er</sup> janv. 1992[^72]
 
 [^1]: [RS 1 3; RO 1976 2001]. Aux disp. mentionnées correspondent actuellement les art. 95, 110, al. 1, let. a et c, 122, al. 1 et 123, al. 1 de la Constitution du 18 avr. 1999 (RS 101).
 [^2]: Nouvelle teneur selon le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2744; FF 2000 219).
@@ -645,10 +661,10 @@ Art. 42, al. 1: 1<sup>er</sup> janv. 1992[^61]
 [^9]: Nouvelle teneur selon l’annexe ch. II 8 de la LF du 16 déc. 2005 sur les étrangers, en vigueur depuis le 1er janv. 2008 (RO 2007 5437; FF 2002 3469).
 [^10]: RS 220
 [^11]: Abrogée par l’annexe 1 ch. II 28 du CPC du 19 déc. 2008, avec effet au 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
-[^12]: Nouvelle teneur selon l’annexe ch. III 5 de la L du 26 sept. 2014 sur les Suisses de l’étranger, en vigueur depuis le 1er nov. 2015 (RO 2015 3857; FF 2014 1851 2541).
-[^13]: Nouvelle teneur selon l’annexe ch. III 5 de la L du 26 sept. 2014 sur les Suisses de l’étranger, en vigueur depuis le 1er nov. 2015 (RO 2015 3857; FF 2014 1851 2541).
+[^12]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 19 juin 2020, en vigueur depuis le 1er juil. 2021 (RO 2021 338; FF 2019 4237).
+[^13]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 19 juin 2020, en vigueur depuis le 1er juil. 2021 (RO 2021 338; FF 2019 4237).
 [^14]: Introduit par l’annexe ch. III 5 de la L du 26 sept. 2014 sur les Suisses de l’étranger, en vigueur depuis le 1er nov. 2015 (RO 2015 3857; FF 2014 1851 2541).
-[^15]: La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de l'art. 16 al. 3 de l'O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
+[^15]: Abrogé par l’annexe ch. 1 de la LF du 19 juin 2020, avec effet au 1er juil. 2021 (RO 2021 338; FF 2019 4237).
 [^16]: Nouvelle teneur selon l’annexe ch. 35 de la LF du 20 juin 2014 sur la formation continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689;FF 2013 3265).
 [^17]: Nouvelle teneur selon l’annexe ch. 35 de la LF du 20 juin 2014 sur la formation continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689;FF 2013 3265).
 [^18]: RS 837.0
@@ -663,35 +679,46 @@ Art. 42, al. 1: 1<sup>er</sup> janv. 1992[^61]
 [^27]: RS 431.01
 [^28]: Introduit par le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2744; FF 2000 219).
 [^29]: Nouvelle teneur selon le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2744; FF 2000 219).
-[^30]: RS 837.0
-[^31]: Introduite par le ch. II 1 de la LF du 19 mars 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1167; FF 2008 7029).
-[^32]: Nouvelle teneur selon le ch. II 1 de la LF du 19 mars 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1167; FF 2008 7029).
-[^33]: Introduite par l’annexe ch. III 5 de la L du 26 sept. 2014 sur les Suisses de l’étranger, en vigueur depuis le 1er nov. 2015 (RO 2015 3857; FF 2014 1851 2541).
-[^34]: Introduite par l’art. 4 ch. 2 de la LF du 27 sept. 2019 sur la participation aux frais des cantons pour les contrôles relatifs à l’obligation d’annoncer les postes vacants, en vigueur du 1er janv. 2020 au 31 déc. 2023 (RO 2020 811; FF 2019 2671).
-[^35]: RS 142.20
-[^36]: RS 837.0
-[^37]: Introduit par le ch. II 1 de la LF du 19 mars 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1167; FF 2008 7029).
-[^38]: Introduit par le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2744; FF 2000 219).
-[^39]: Nouvelle teneur selon le ch. II de la LF du 22 mars 2002, en vigueur depuis le 1er juil. 2003 (RO 2003 1728; FF 2001 2123).
-[^40]: RS 837.0
-[^41]: Nouvelle teneur selon le ch. II de la LF du 22 mars 2002, en vigueur depuis le 1er juil. 2003 (RO 2003 1728; FF 2001 2123).
-[^42]: Introduit par le ch. II de la LF du 22 mars 2002, en vigueur depuis le 1er juil. 2003 (RO 2003 1728; FF 2001 2123).
-[^43]: Introduit par le ch. II de la LF du 22 mars 2002, en vigueur depuis le 1er juil. 2003 (RO 2003 1728; FF 2001 2123).
-[^44]: Introduit par le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2744; FF 2000 219).
-[^45]: Nouvelle teneur selon l’annexe ch. 14 de la loi du 9 oct. 1992 sur la statistique fédérale, en vigueur depuis le 1er août 1993 (RO 1993 2080; FF 1992 I 353).
-[^46]: Nouvelle teneur selon l’annexe ch. 14 de la loi du 9 oct. 1992 sur la statistique fédérale, en vigueur depuis le 1er août 1993 (RO 1993 2080; FF 1992 I 353).
-[^47]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette modification dans tout le présent texte.
-[^48]: Nouvelle teneur selon l’annexe ch. 101 de la loi du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
-[^49]: Nouvelle teneur selon l’annexe ch. 101 de la loi du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
-[^50]: RS 173.110
-[^51]: Abrogée par l’annexe ch. 101 de la loi du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
-[^52]: Nouvelle teneur de la phrase selon l’annexe ch. 101 de la loi du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197).
-[^53]: [RS 1 113; RO 1949 225, 1987 1665, 1988 332, 1990 1587 art. 3 al. 2, 1991 362 ch. II 11 1034 ch. III, 1995 146, 1999 1111 2253 2262 annexe ch. 1, 2000 1891 ch. IV 2, 2002 685 ch. I 1 701 ch. I 1 3988 annexe ch. 3, 2003 4557 annexe ch. II 2, 2004 1633 ch. I 1 4655 ch. I 1, 2005 5685 annexe ch. 2, 2006 979 art. 2 ch. 1 1931 art. 18 ch. 1 2197 annexe ch. 3 3459 annexe ch. 1 4745 annexe ch. 1, 2007 359 annexe ch. 1. RO 2007 5437 annexe ch. I]. Voir actuellement la LF du 16 déc. 2005 sur les étrangers (RS 142.20).
-[^54]: Nouvelle teneur selon l’art. 333 du code pénal, dans la teneur de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1979).
-[^55]: RS 313.0
-[^56]: Abrogé par le ch. II 36 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
-[^57]: [RO 1951 1217]
-[^58]: [RS 10 226]
-[^59]: Abrogé par le ch. II 36 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
-[^60]: ACF du 16 janv. 1991
-[^61]: O du 30 oct. 1991 (RO 1991 2373)
+[^30]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 19 juin 2020, en vigueur depuis le 1er juil. 2021 (RO 2021 338; FF 2019 4237).
+[^31]: RS 837.0
+[^32]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 19 juin 2020, en vigueur depuis le 1er juil. 2021 (RO 2021 338; FF 2019 4237).
+[^33]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 19 juin 2020, en vigueur depuis le 1er juil. 2021 (RO 2021 338; FF 2019 4237).
+[^34]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 19 juin 2020, en vigueur depuis le 1er juil. 2021 (RO 2021 338; FF 2019 4237).
+[^35]: Abrogées par l’annexe ch. 1 de la LF du 19 juin 2020, avec effet au 1er juil. 2021 (RO 2021 338; FF 2019 4237).
+[^36]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 19 juin 2020, en vigueur depuis le 1er juil. 2021 (RO 2021 338; FF 2019 4237).
+[^37]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 19 juin 2020, en vigueur depuis le 1er juil. 2021 (RO 2021 338; FF 2019 4237).
+[^38]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 19 juin 2020, en vigueur depuis le 1er juil. 2021 (RO 2021 338; FF 2019 4237).
+[^39]: Abrogée par l’annexe ch. 1 de la LF du 19 juin 2020, avec effet au 1er juil. 2021 (RO 2021 338; FF 2019 4237).
+[^40]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 19 juin 2020, en vigueur depuis le 1er juil. 2021 (RO 2021 338; FF 2019 4237).
+[^41]: Abrogées par l’annexe ch. 1 de la LF du 19 juin 2020, avec effet au 1er juil. 2021 (RO 2021 338; FF 2019 4237).
+[^42]: Introduite par l’annexe ch. III 5 de la L du 26 sept. 2014 sur les Suisses de l’étranger (RO 2015 3857; FF 2014 1851 2541). Abrogée par l’annexe ch. 1 de la LF du 19 juin 2020, avec effet au 1er juil. 2021 (RO 2021 338; FF 2019 4237).
+[^43]: Introduite par l’annexe ch. 1 de la LF du 19 juin 2020, en vigueur depuis le 1er juil. 2021 (RO 2021 338; FF 2019 4237).
+[^44]: Introduite par l’art. 4 ch. 2 de la LF du 27 sept. 2019 sur la participation aux frais des cantons pour les contrôles relatifs à l’obligation d’annoncer les postes vacants, en vigueur du 1er janv. 2020 au 31 déc. 2023 (RO 2020 811; FF 2019 2671).
+[^45]: RS 142.20
+[^46]: Introduit par le ch. II 1 de la LF du 19 mars 2010 (RO 2011 1167; FF 2008 7029). Nouvelle teneur selon l’annexe ch. 1 de la LF du 19 juin 2020, en vigueur depuis le 1er juil. 2021 (RO 2021 338; FF 2019 4237).
+[^47]: Introduit par l’annexe ch. 1 de la LF du 19 juin 2020, en vigueur depuis le 1er juil. 2021 (RO 2021 338; FF 2019 4237).
+[^48]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 19 juin 2020, en vigueur depuis le 1er juil. 2021 (RO 2021 338; FF 2019 4237).
+[^49]: Introduit par le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2744; FF 2000 219).
+[^50]: Nouvelle teneur selon le ch. II de la LF du 22 mars 2002, en vigueur depuis le 1er juil. 2003 (RO 2003 1728; FF 2001 2123).
+[^51]: RS 837.0
+[^52]: Nouvelle teneur selon le ch. II de la LF du 22 mars 2002, en vigueur depuis le 1er juil. 2003 (RO 2003 1728; FF 2001 2123).
+[^53]: Introduit par le ch. II de la LF du 22 mars 2002, en vigueur depuis le 1er juil. 2003 (RO 2003 1728; FF 2001 2123).
+[^54]: Introduit par le ch. II de la LF du 22 mars 2002, en vigueur depuis le 1er juil. 2003 (RO 2003 1728; FF 2001 2123).
+[^55]: Introduit par le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2744; FF 2000 219).
+[^56]: Nouvelle teneur selon l’annexe ch. 14 de la loi du 9 oct. 1992 sur la statistique fédérale, en vigueur depuis le 1er août 1993 (RO 1993 2080; FF 1992 I 353).
+[^57]: Nouvelle teneur selon l’annexe ch. 14 de la loi du 9 oct. 1992 sur la statistique fédérale, en vigueur depuis le 1er août 1993 (RO 1993 2080; FF 1992 I 353).
+[^58]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette modification dans tout le présent texte.
+[^59]: Nouvelle teneur selon l’annexe ch. 101 de la loi du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
+[^60]: Nouvelle teneur selon l’annexe ch. 101 de la loi du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
+[^61]: RS 173.110
+[^62]: Abrogée par l’annexe ch. 101 de la loi du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
+[^63]: Nouvelle teneur de la phrase selon l’annexe ch. 101 de la loi du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197).
+[^64]: [RS 1 113; RO 1949 225, 1987 1665, 1988 332, 1990 1587 art. 3 al. 2, 1991 362 ch. II 11 1034 ch. III, 1995 146, 1999 1111 2253 2262 annexe ch. 1, 2000 1891 ch. IV 2, 2002 685 ch. I 1 701 ch. I 1 3988 annexe ch. 3, 2003 4557 annexe ch. II 2, 2004 1633 ch. I 1 4655 ch. I 1, 2005 5685 annexe ch. 2, 2006 979 art. 2 ch. 1 1931 art. 18 ch. 1 2197 annexe ch. 3 3459 annexe ch. 1 4745 annexe ch. 1, 2007 359 annexe ch. 1. RO 2007 5437 annexe ch. I]. Voir actuellement la LF du 16 déc. 2005 sur les étrangers (RS 142.20).
+[^65]: Nouvelle teneur selon l’art. 333 du code pénal, dans la teneur de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1979).
+[^66]: RS 313.0
+[^67]: Abrogé par le ch. II 36 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
+[^68]: [RO 1951 1217]
+[^69]: [RS 10 226]
+[^70]: Abrogé par le ch. II 36 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
+[^71]: ACF du 16 janv. 1991
+[^72]: O du 30 oct. 1991 (RO 1991 2373)

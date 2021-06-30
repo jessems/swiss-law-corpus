@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/392_392_392"
 title: "Legge federale del 6 ottobre 1989 sul collocamento e il personale a prestito (Legge sul collocamento, LC)"
 short: "LC"
 lang: "it"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/392_392_392/20200101/it/xml/fedlex-data-admin-ch-eli-cc-1991-392_392_392-20200101-it-xml-1.xml"
+version: "2021-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/392_392_392/20210701/it/xml/fedlex-data-admin-ch-eli-cc-1991-392_392_392-20210701-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sul collocamento e il personale a prestito
 
 (Legge sul collocamento, LC)
 
-del 6 ottobre 1989 (Stato 1° gennaio 2020) (Stato 1° gennaio 2020)
+del 6 ottobre 1989 (Stato 1° luglio 2021)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -319,13 +319,13 @@ Il prestatore deve concludere con l’impresa acquisitrice un contratto scritto.
 
 ###### Art. 25 Collocamento in relazione con l’estero
 
-<sup>1</sup> Il Dipartimento federale degli affari esteri (DFAE) gestisce un servizio di consulenza che fornisce, senza garanzia di esattezza, informazioni sulle prescrizioni d’entrata, le possibilità di lavoro e le condizioni di vita nei Paesi esteri e le trasmette a persone che desiderano esercitare un’attività lucrativa all’estero.[^14]
+<sup>1</sup> La Direzione consolare del Dipartimento federale degli affari esteri (DFAE) gestisce un servizio di consulenza che fornisce, senza garanzia di esattezza, informazioni sulle prescrizioni d’entrata, le possibilità di lavoro e le condizioni di vita nei Paesi esteri e le trasmette a persone che desiderano esercitare un’attività lucrativa all’estero.[^14]
 
-<sup>2</sup> La SECO sostiene nella ricerca di un posto di lavoro i cittadini svizzeri che desiderano rimpatriare e coordina gli sforzi degli uffici del lavoro per il collocamento degli Svizzeri rimpatriati.[^15]
+<sup>2</sup> L’ufficio di compensazione dell’assicurazione contro la disoccupazione sostiene nella ricerca di un posto di lavoro i cittadini svizzeri che desiderano rimpatriare e coordina gli sforzi degli uffici del lavoro per il loro collocamento.[^15]
 
 <sup>2bis</sup> La Confederazione può sostenere la ricerca di posti di lavoro all’estero con altri provvedimenti.[^16]
 
-<sup>3</sup> La Segreteria di Stato della migrazione (SEM)[^17] colloca praticanti stranieri e svizzeri sul fondamento degli accordi interstatali sullo scambio di praticanti. A tal fine, può chiedere la cooperazione degli uffici del lavoro.
+<sup>3</sup> ...[^17]
 
 ###### Art. 26 Obbligo di collocare e imparzialità
 
@@ -465,37 +465,57 @@ Purché rimangano tutelati interessi preponderanti, possono consultare gli atti:
 
 <sup>2</sup> Nel caso di dati relativi alla salute, la cui comunicazione potrebbe ripercuotersi negativamente sulla salute della persona autorizzata a consultare gli atti, questa può essere tenuta a designare un medico che glieli comunichi.
 
-###### Art. 35[^31] Sistema d’informazione
+###### Art. 35[^31] Sistemi d’informazione[^32]
 
 <sup>1</sup>
 
-La SECO gestisce un sistema d’informazione che serve a:
+L’ufficio di compensazione dell’assicurazione contro la disoccupazione (art. 83 cpv. 3 della legge del 25 giugno 1982[^33] sull’assicurazione contro la disoccupazione [LADI]) gestisce sistemi d’informazione che servono:
 
-- a. facilitare il collocamento;
-- b. rendere esecutiva la legge federale del 25 giugno 1982[^32] sull’assicurazione contro la disoccupazione;
-- c. osservare il mercato del lavoro;
-- d. agevolare la collaborazione fra gli organi del servizio pubblico di collocamento, dell’assicurazione contro la disoccupazione, dell’assicurazione per l’invalidità e dell’orientamento professionale;
-- e.[^33] agevolare la collaborazione fra gli organi dell’assicurazione contro la disoccupazione, il servizio pubblico di collocamento, i collocatori privati e i datori di lavoro.
+- a.
+  al collocamento pubblico (art. 83 cpv. 1<sup>bis</sup> lett. b LADI), per:
+  - 1. facilitare il collocamento,
+  - 2. rendere esecutiva la LADI,
+  - 3. osservare il mercato del lavoro,
+  - 4. agevolare la collaborazione fra gli organi del servizio pubblico di collocamento, dell’assicurazione contro la disoccupazione e dell’assicurazione per l’invalidità,
+  - 5. agevolare la collaborazione fra gli organi dell’assicurazione contro la disoccupazione, il servizio pubblico di collocamento, i collocatori privati e i datori di lavoro;
+- b.
+  alla gestione della piattaforma del servizio pubblico di collocamento (art. 83 cpv. 1<sup>bis</sup> lett. e LADI), per:
+  - 1. consultare i posti vacanti,
+  - 2. consultare i posti vacanti soggetti all’obbligo di annuncio,
+  - 3. annunciare i posti vacanti,
+  - 4. contattare le persone in cerca d’impiego,
+  - 5. gestire i posti vacanti.[^34]
 
-<sup>2</sup> Il sistema d’informazione può trattare dati personali, compresi quelli degni di particolare protezione conformemente all’articolo 33*a* capoverso 2, e profili della personalità.
+<sup>2</sup> Il sistema d’informazione di cui al capoverso 1 lettera a può trattare dati personali, compresi quelli degni di particolare protezione conformemente all’articolo 33*a* capoverso 2, e profili della personalità.[^35]
 
 <sup>3</sup>
 
-I seguenti uffici possono accedere al sistema d’informazione mediante procedura di richiamo al fine di adempiere i loro compiti legali:
+I seguenti uffici e organi hanno accesso al sistema del servizio pubblico di collocamento e possono trattare dati:[^36]
 
-- a. la SECO;
-- b. la SEM;
-- c. gli uffici cantonali del lavoro;
-- d. i servizi di logistica per provvedimenti relativi al mercato del lavoro;
-- e. gli uffici regionali di collocamento;
-- f. le casse di disoccupazione;
-- g. gli organi dell’assicurazione per l’invalidità;
-- h. gli organi dell’orientamento professionale;
-- i. l’Ufficio svizzero del lavoro a domicilio;
-- j.[^34] il DFAE;
-- k.[^35] le autorità incaricate dai Cantoni di controllare l’adempimento dell’obbligo di annunciare i posti vacanti di cui all’articolo 21*a* capoversi 3 e 4 della legge federale del 16 dicembre 2005[^36] sugli stranieri e la loro integrazione.
+- [tab] a. e b.[^37] ...
+- c.[^38] gli uffici cantonali del lavoro (art. 32 cpv. 2), per adempiere i compiti loro assegnati dalla legge (art. 85 LADI);
+- d.[^39] i servizi logistici per l’approntamento di provvedimenti inerenti al mercato del lavoro, per adempiere i compiti loro assegnati dalla legge (art. 85*c* LADI);
+- e.[^40] gli uffici regionali di collocamento (URC), per adempiere i compiti loro assegnati dalla legge (art. 85*b* LADI);
+- f.[^41] ...
+- g.[^42] gli organi dell’assicurazione per l’invalidità, ai fini della reintegrazione professionale delle persone nel quadro della collaborazione interistituzionale di cui all’articolo 35*a*;
+- h. e i.[^43] ...
+- j.[^44] ...
+- [tab] j<sup>bis</sup>.[^45]gli organi dell’assistenza sociale, ai fini della reintegrazione professionale delle persone nel quadro della collaborazione interistituzionale di cui all’articolo 35*a;*
+- k.[^46] le autorità incaricate dai Cantoni di controllare l’adempimento dell’obbligo di annunciare i posti vacanti di cui all’articolo 21*a* capoversi 3 e 4 della legge federale del 16 dicembre 2005[^47] sugli stranieri e la loro integrazione.
 
-<sup>3bis</sup> Se necessario all’esecuzione della presente legge e della legge federale del 25 giugno 1982[^37] sull’assicurazione contro la disoccupazione, lo scambio di dati personali, compresi quelli degni di particolare protezione e profili della personalità, tra i sistemi d’informazione del servizio pubblico di collocamento e dell’assicurazione contro la disoccupazione (art. 83 cpv. 1 lett. i della LF del 25 giu. 1982 sull’assicurazione contro la disoccupazione) è autorizzato.<sup>4</sup> La Confederazione partecipa alle spese, nella misura in cui siano dovute all’adempimento di compiti federali.[^38]
+<sup>3bis</sup> Se necessario all’esecuzione della presente legge e della LADI, lo scambio di dati personali, compresi quelli degni di particolare protezione e profili della personalità, tra i sistemi d’informazione del servizio pubblico di collocamento e dell’assicurazione contro la disoccupazione è autorizzato.[^48]
+
+<sup>3ter</sup>
+
+Le seguenti persone e i seguenti uffici hanno un accesso protetto alla piattaforma del servizio pubblico di collocamento:
+
+- a. le persone in cerca d’impiego registrate all’URC, per accedere alle informazioni sui posti vacanti annunciati;
+- b. i datori di lavoro, per annunciare i posti vacanti e contattare le persone in cerca d’impiego;
+- c. i collocatori privati che dispongono di un’autorizzazione di collocamento, per consultare in forma non anonimizzata i profili delle persone in cerca d’impiego;
+- d. gli URC, per gestire gli annunci di posti vacanti;
+- e. la Direzione consolare del DFAE, per adempiere i compiti di cui all’articolo 25 capoverso 1.[^49]
+
+<sup>4</sup> La Confederazione partecipa alle spese, nella misura in cui siano dovute all’adempimento di compiti federali.
 
 <sup>5</sup>
 
@@ -504,19 +524,19 @@ Il Consiglio federale disciplina:
 - a. la responsabilità per la protezione dei dati;
 - b. i dati da raccogliere;
 - c. il termine di conservazione dei dati;
-- d. l’accesso ai dati, segnatamente stabilendo quali utenti del sistema d’informazione possono trattare dati personali degni di particolare protezione e profili della personalità;
+- d.[^50] la portata dei diritti di accesso e di trattamento dei dati personali, compresi i dati degni di particolare protezione e i profili della personalità, accordati alle persone, agli uffici e agli organi di cui ai capoversi 3 e 3<sup>ter</sup>;
 - e. l’organizzazione e la gestione del sistema d’informazione;
 - f. la collaborazione fra le autorità interessate;
 - g. la sicurezza dei dati.
 
-###### Art. 35a[^39] Collaborazione interistituzionale e collaborazione con collocatori privati[^40]
+###### Art. 35a[^51] Collaborazione interistituzionale e collaborazione con collocatori privati[^52]
 
 <sup>1</sup>
 
-Ai fini della collaborazione interistituzionale prevista nell’articolo 85*f*della legge del 25 giugno 1982[^41] sull’assicurazione contro la disoccupazione, gli uffici di orientamento professionale, i servizi sociali dei Cantoni e dei Comuni, gli organi di esecuzione delle leggi cantonali di aiuto ai disoccupati, dell’assicurazione invalidità, dell’assicurazione contro le malattie e della legislazione sull’asilo, le autorità cantonali incaricate della formazione professionale, l’Istituto nazionale svizzero di assicurazione contro gli infortuni, nonché altre istituzioni private o pubbliche importanti per la reintegrazione degli assicurati possono essere autorizzati nel caso specifico a consultare i dati utili del sistema d’informazione se:
+Ai fini della collaborazione interistituzionale prevista nell’articolo 85*f*della legge del 25 giugno 1982[^53] sull’assicurazione contro la disoccupazione, gli uffici di orientamento professionale, i servizi sociali dei Cantoni e dei Comuni, gli organi di esecuzione delle leggi cantonali di aiuto ai disoccupati, dell’assicurazione invalidità, dell’assicurazione contro le malattie e della legislazione sull’asilo, le autorità cantonali incaricate della formazione professionale, l’Istituto nazionale svizzero di assicurazione contro gli infortuni, nonché altre istituzioni private o pubbliche importanti per la reintegrazione degli assicurati possono essere autorizzati nel caso specifico a consultare i dati utili del sistema d’informazione se:
 
 - a. la persona interessata riceve prestazioni da uno di questi organi e dà il suo consenso; e
-- b. gli organi menzionati accordano la reciprocità agli organi di esecuzione dell’assicurazione contro la disoccupazione.[^42]
+- b. gli organi menzionati accordano la reciprocità agli organi di esecuzione dell’assicurazione contro la disoccupazione.[^54]
 
 <sup>1bis</sup>
 
@@ -526,13 +546,13 @@ Gli organi di esecuzione dell’assicurazione contro la disoccupazione e gli uff
 - b.
   le informazioni e i documenti sono utilizzati nei casi in cui non è ancora stabilito in modo chiaro qual è l’organo che assicura il finanziamento:
   - 1. per decidere qual è il provvedimento di reintegrazione adeguato per l’interessato, e
-  - 2. per stabilire le pretese dell’interessato nei confronti dell’assicurazione contro la disoccupazione e dell’assicurazione invalidità.[^43]
+  - 2. per stabilire le pretese dell’interessato nei confronti dell’assicurazione contro la disoccupazione e dell’assicurazione invalidità.[^55]
 
-<sup>1ter</sup> Lo scambio di dati ai sensi del capoverso 1<sup>bis</sup> può aver luogo anche senza il consenso dell’interessato e, in casi specifici, anche oralmente. Occorre in seguito informare l’interessato sullo scambio di dati e sul suo contenuto.[^44]
+<sup>1ter</sup> Lo scambio di dati ai sensi del capoverso 1<sup>bis</sup> può aver luogo anche senza il consenso dell’interessato e, in casi specifici, anche oralmente. Occorre in seguito informare l’interessato sullo scambio di dati e sul suo contenuto.[^56]
 
 <sup>2</sup> I collocatori privati che dispongono di un’autorizzazione di collocamento possono accedere ai dati del sistema d’informazione mediante un’adeguata procedura di richiamo. A tal fine i dati devono essere resi anonimi. L’obbligo d’anonimato viene meno soltanto se la persona in cerca di lavoro dà il proprio consenso scritto.
 
-###### Art. 35b[^45] Elenco delle imprese private di collocamento e di fornitura di personale a prestito autorizzate
+###### Art. 35b[^57] Elenco delle imprese private di collocamento e di fornitura di personale a prestito autorizzate
 
 <sup>1</sup> Con la collaborazione delle competenti autorità cantonali, la SECO tiene, mediante un adeguato sistema d’informazione, un elenco delle imprese private di collocamento e di fornitura di personale a prestito autorizzate e dei rispettivi responsabili.
 
@@ -540,15 +560,15 @@ Gli organi di esecuzione dell’assicurazione contro la disoccupazione e gli uff
 
 ###### Art. 36 Osservazione del mercato del lavoro
 
-<sup>1</sup> Il Consiglio federale ordina le rilevazioni necessarie per l’osservazione del mercato del lavoro.[^46]
+<sup>1</sup> Il Consiglio federale ordina le rilevazioni necessarie per l’osservazione del mercato del lavoro.[^58]
 
 <sup>2</sup> Gli uffici del lavoro osservano la situazione e l’evoluzione del mercato del lavoro nel loro Cantone. Presentano rapporto alla SECO sulla situazione del mercato del lavoro, come anche sul collocamento pubblico e privato e sulla fornitura di personale a prestito.
 
-<sup>3</sup> I risultati sono pubblicati in modo tale da escludere qualsiasi riferimento alle persone interessate.[^47]
+<sup>3</sup> I risultati sono pubblicati in modo tale da escludere qualsiasi riferimento alle persone interessate.[^59]
 
 <sup>4</sup> I dati raccolti per l’osservazione del mercato del lavoro possono essere utilizzati soltanto a scopi statistici.
 
-###### Art. 37 Commissione per la politica economica[^48]
+###### Art. 37 Commissione per la politica economica[^60]
 
 Il Consiglio federale istituisce una Commissione per la politica economica. Nella commissione sono rappresentati la Confederazione, i Cantoni, le cerchie scientifiche, i datori di lavoro e i lavoratori.
 
@@ -563,11 +583,11 @@ Il Consiglio federale istituisce una Commissione per la politica economica. Nell
 Sono autorità di ricorso:
 
 - a. almeno un’autorità cantonale, per le decisioni degli uffici del lavoro;
-- b.[^49] il Tribunale amministrativo federale per le decisioni di prima istanza delle autorità federali;
-- c.[^50] il Tribunale federale conformemente alla legge del 17 giugno 2005[^51] sul Tribunale federale.
-- d.[^52] ...
+- b.[^61] il Tribunale amministrativo federale per le decisioni di prima istanza delle autorità federali;
+- c.[^62] il Tribunale federale conformemente alla legge del 17 giugno 2005[^63] sul Tribunale federale.
+- d.[^64] ...
 
-<sup>3</sup> Il procedimento dinanzi alle autorità cantonali è retto dal diritto procedurale cantonale, sempreché il diritto federale non disponga altrimenti. La procedura davanti alle autorità federali è retta dalle disposizioni generali sull’amministrazione della giustizia federale.[^53]
+<sup>3</sup> Il procedimento dinanzi alle autorità cantonali è retto dal diritto procedurale cantonale, sempreché il diritto federale non disponga altrimenti. La procedura davanti alle autorità federali è retta dalle disposizioni generali sull’amministrazione della giustizia federale.[^65]
 
 # Capitolo 8: Disposizioni penali
 
@@ -578,7 +598,7 @@ Sono autorità di ricorso:
 È punito con la multa sino a 100000 franchi chiunque, intenzionalmente:
 
 - a. procura lavoro o fornisce personale a prestito senza possedere l’autorizzazione richiesta;
-- b. in qualità di collocatore o prestatore, colloca stranieri o li assume come lavoratori in violazione delle prescrizioni legali in materia di manodopera straniera. Rimane salva una pena suppletiva secondo l’articolo 23 della legge federale del 26 marzo 1931[^54] sulla dimora e il domicilio degli stranieri.
+- b. in qualità di collocatore o prestatore, colloca stranieri o li assume come lavoratori in violazione delle prescrizioni legali in materia di manodopera straniera. Rimane salva una pena suppletiva secondo l’articolo 23 della legge federale del 26 marzo 1931[^66] sulla dimora e il domicilio degli stranieri.
 
 <sup>2</sup>
 
@@ -593,9 +613,9 @@ Sono autorità di ricorso:
 
 <sup>3</sup> Chiunque commette, per negligenza, un’infrazione di cui ai capoversi 1 o 2 lettere b–f è punito con la multa sino a 20000 franchi. Nei casi poco gravi si può prescindere da ogni pena.
 
-<sup>4</sup> Chiunque ottiene un’autorizzazione fornendo indicazioni inesatte o fallaci o dissimulando fatti essenziali è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.[^55]
+<sup>4</sup> Chiunque ottiene un’autorizzazione fornendo indicazioni inesatte o fallaci o dissimulando fatti essenziali è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.[^67]
 
-<sup>5</sup> Alle infrazioni commesse nell’azienda sono applicabili gli articoli 6 e 7 della legge del 22 marzo 1974[^56] sul diritto penale amministrativo.
+<sup>5</sup> Alle infrazioni commesse nell’azienda sono applicabili gli articoli 6 e 7 della legge del 22 marzo 1974[^68] sul diritto penale amministrativo.
 
 <sup>6</sup> Il perseguimento penale incombe ai Cantoni.
 
@@ -613,16 +633,16 @@ I Cantoni eseguono la presente legge nella misura in cui l’esecuzione non inco
 
 ###### Art. 42 Modificazioni e abrogazioni
 
-<sup>1</sup> ...[^57]
+<sup>1</sup> ...[^69]
 
 <sup>2</sup>
 
 Sono abrogate:
 
-- a. la legge federale del 22 giugno 1951[^58] sul servizio di collocamento;
-- b. la legge federale del 22 marzo 1888[^59] sulle operazioni delle agenzie di emigrazione.
+- a. la legge federale del 22 giugno 1951[^70] sul servizio di collocamento;
+- b. la legge federale del 22 marzo 1888[^71] sulle operazioni delle agenzie di emigrazione.
 
-###### Art. 43[^60]
+###### Art. 43[^72]
 
 ###### Art. 44 Referendum ed entrata in vigore
 
@@ -630,7 +650,7 @@ Sono abrogate:
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° luglio 1991[^61]<br>Art. 42 cpv. 1: 1° gennaio 1992[^62]
+Data dell’entrata in vigore: 1° luglio 1991[^73]<br>Art. 42 cpv. 1: 1° gennaio 1992[^74]
 
 [^1]: [CS 1 3; 1976 2001]. Queste disp. corrispondono agli art. 95, 110 cpv. 1 lett. a e c, 122 cpv. 1 e 123 cpv. 1 della Cost. del 18 apr. 1999 (RS 101).
 [^2]: Nuovo testo giusta il n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 2744; FF 2000 205).
@@ -645,10 +665,10 @@ Data dell’entrata in vigore: 1° luglio 1991[^61]<br>Art. 42 cpv. 1: 1° genna
 [^11]: Nuovo testo giusta l’all. n. II 8 della LF del 16 dic. 2005 sugli stranieri, in vigore dal 1° gen. 2008 (RU 2007 5437; FF 2002 3327).
 [^12]: RS 220
 [^13]: Abrogata dall’all. 1 n. II 28 del Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-[^14]: Nuovo testo giusta l’all. n. III 5 della L del 26 set. 2014 sugli Svizzeri all’estero, in vigore dal 1° nov. 2015 (RU 2015 3857; FF 2014 1723 2379).
-[^15]: Nuovo testo giusta l’all. n. III 5 della L del 26 set. 2014 sugli Svizzeri all’estero, in vigore dal 1° nov. 2015 (RU 2015 3857; FF 2014 1723 2379).
+[^14]: Nuovo testo giusta l’all. n. 1 della LF del 19 giu. 2020, in vigore dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
+[^15]: Nuovo testo giusta l’all. n. 1 della LF del 19 giu. 2020, in vigore dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
 [^16]: Introdotto dall’all. n. III 5 della L del 26 set. 2014 sugli Svizzeri all’estero, in vigore dal 1° nov. 2015 (RU 2015 3857; FF 2014 1723 2379).
-[^17]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2015. Di detta mod. è tenuto conto in tutto il presente testo.
+[^17]: Abrogato dall’all. n. 1 della LF del 19 giu. 2020, con effetto dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
 [^18]: Nuovo testo giusta l’all. n. 35 della LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
 [^19]: Nuovo testo giusta l’all. n. 35 della LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
 [^20]: RS 837.0
@@ -663,34 +683,46 @@ Data dell’entrata in vigore: 1° luglio 1991[^61]<br>Art. 42 cpv. 1: 1° genna
 [^29]: RS 431.01
 [^30]: Introdotto dal n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 2744; FF 2000 205).
 [^31]: Nuovo testo giusta il n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 2744; FF 2000 205).
-[^32]: RS 837.0
-[^33]: Introdotta dal n. II 1 della LF del 19 mar. 2010 sull’assicurazione contro la disoccupazione, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
-[^34]: Introdotta dall’all. n. III 5 della L del 26 set. 2014 sugli Svizzeri all’estero, in vigore dal 1° nov. 2015 (RU 2015 3857; FF 2014 1723 2379).
-[^35]: Introdotta dall’art. 4 n. 2 della LF del 27 set. 2019 sulla partecipazione ai costi dei Cantoni per i controlli concernenti l’obbligo di annunciare i posti vacanti, in vigore dal 1° gen. 2020 al 31 dic. 2023 (RU 2020 811; FF 2019 2341).
-[^36]: RS 142.20
-[^37]: RS 837.0
-[^38]: Introdotta dal n. II 1 della LF del 19 mar. 2010 sull’assicurazione contro la disoccupazione, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
-[^39]: Introdotto dal n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 2744; FF 2000 205).
-[^40]: Nuovo testo giusta il n. II della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^41]: RS 837.0
-[^42]: Nuovo testo giusta il n. II della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^43]: Introdotto dal n. II della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^44]: Introdotto dal n. II della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^45]: Introdotto dal n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 2744; FF 2000 205).
-[^46]: Nuovo testo giusta l’all. n. 14 della LF del 9 ott. 1992 sulla statistica federale, in vigore dal 1° ago. 1993 (RU 1993 2080; FF 1992 I 321).
-[^47]: Nuovo testo giusta l’all. n. 14 della LF del 9 ott. 1992 sulla statistica federale, in vigore dal 1° ago. 1993 (RU 1993 2080; FF 1992 I 321).
-[^48]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937). Di detta mod. è tenuto conto in tutto il presente testo.
-[^49]: Nuovo testo giusta l’all. n. 101 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-[^50]: Nuovo testo giusta l’all. n. 101 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-[^51]: RS 173.110
-[^52]: Abrogata dall’all. n. 101 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-[^53]: Nuovo testo del per. giusta l’all. n. 101 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-[^54]: [CS 1 117; RU 1949 225, 1987 1665, 1988 332, 1990 1587 art. 3 cpv. 2, 1991 362 n. II 11 1034 n. III, 1995 146, 1999 1111 2253 2262 all. n. 1, 2000 1891 n. IV 2, 2002 685 n. I 1 701 n. I 1 3988 all. n. 3, 2003 4557 all. n. II 2, 2004 1633 n. I 1 4655 n. I 1, 2005 5685 all. n. 2, 2006 979 art. 2 n. 1 1931 art. 18 n. 1 2197 all. n. 3 3459 all. n. 1 4745 all. n. 1, 2007 359 all. n. 1. RU 2007 5437 all. n. I]. Vedi ora: la LF del 16 dic. 2005 sugli stranieri (RS 142.20).
-[^55]: Nuovo testo giusta l’art. 333 del Codice penale, nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669).
-[^56]: RS 313.0
-[^57]: Abrogato dal n. II 36 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-[^58]: [RU 1951 1249]
-[^59]: [CS 10 228]
-[^60]: Abrogato dal n. II 36 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-[^61]: DCF del l6 gen. 1991.
-[^62]: O del 30 ott. 1991 (RU 1991 2373).
+[^32]: Nuovo testo giusta l’all. n. 1 della LF del 19 giu. 2020, in vigore dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
+[^33]: RS 837.0
+[^34]: Nuovo testo giusta l’all. n. 1 della LF del 19 giu. 2020, in vigore dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
+[^35]: Nuovo testo giusta l’all. n. 1 della LF del 19 giu. 2020, in vigore dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
+[^36]: Nuovo testo giusta l’all. n. 1 della LF del 19 giu. 2020, in vigore dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
+[^37]: Abrogate dall’all. n. 1 della LF del 19 giu. 2020, con effetto dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
+[^38]: Nuovo testo giusta l’all. n. 1 della LF del 19 giu. 2020, in vigore dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
+[^39]: Nuovo testo giusta l’all. n. 1 della LF del 19 giu. 2020, in vigore dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
+[^40]: Nuovo testo giusta l’all. n. 1 della LF del 19 giu. 2020, in vigore dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
+[^41]: Abrogata dall’all. n. 1 della LF del 19 giu. 2020, con effetto dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
+[^42]: Nuovo testo giusta l’all. n. 1 della LF del 19 giu. 2020, in vigore dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
+[^43]: Abrogate dall’all. n. 1 della LF del 19 giu. 2020, con effetto dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
+[^44]: Introdotta dall’all. n. III 5 della L del 26 set. 2014 sugli Svizzeri all’estero (RU 2015 3857; FF 2014 1723 2379). Abrogata dall’all. n. 1 della LF del 19 giu. 2020, con effetto dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
+[^45]: Introdotta dall’all. n. 1 della LF del 19 giu. 2020, in vigore dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
+[^46]: Introdotta dall’art. 4 n. 2 della LF del 27 set. 2019 sulla partecipazione ai costi dei Cantoni per i controlli concernenti l’obbligo di annunciare i posti vacanti, in vigore dal 1° gen. 2020 al 31 dic. 2023 (RU 2020 811; FF 2019 2341).
+[^47]: RS 142.20
+[^48]: Introdotta dal n. II 1 della LF del 19 mar. 2010 sull’assicurazione contro la disoccupazione (RU 2011 1167; FF 2008 6761). Nuovo testo giusta l’all. n. 1 della LF del 19 giu. 2020, in vigore dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
+[^49]: Introdotto dall’all. n. 1 della LF del 19 giu. 2020, in vigore dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
+[^50]: Nuovo testo giusta l’all. n. 1 della LF del 19 giu. 2020, in vigore dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
+[^51]: Introdotto dal n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 2744; FF 2000 205).
+[^52]: Nuovo testo giusta il n. II della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^53]: RS 837.0
+[^54]: Nuovo testo giusta il n. II della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^55]: Introdotto dal n. II della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^56]: Introdotto dal n. II della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^57]: Introdotto dal n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 2744; FF 2000 205).
+[^58]: Nuovo testo giusta l’all. n. 14 della LF del 9 ott. 1992 sulla statistica federale, in vigore dal 1° ago. 1993 (RU 1993 2080; FF 1992 I 321).
+[^59]: Nuovo testo giusta l’all. n. 14 della LF del 9 ott. 1992 sulla statistica federale, in vigore dal 1° ago. 1993 (RU 1993 2080; FF 1992 I 321).
+[^60]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937). Di detta mod. è tenuto conto in tutto il presente testo.
+[^61]: Nuovo testo giusta l’all. n. 101 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+[^62]: Nuovo testo giusta l’all. n. 101 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+[^63]: RS 173.110
+[^64]: Abrogata dall’all. n. 101 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+[^65]: Nuovo testo del per. giusta l’all. n. 101 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+[^66]: [CS 1 117; RU 1949 225, 1987 1665, 1988 332, 1990 1587 art. 3 cpv. 2, 1991 362 n. II 11 1034 n. III, 1995 146, 1999 1111 2253 2262 all. n. 1, 2000 1891 n. IV 2, 2002 685 n. I 1 701 n. I 1 3988 all. n. 3, 2003 4557 all. n. II 2, 2004 1633 n. I 1 4655 n. I 1, 2005 5685 all. n. 2, 2006 979 art. 2 n. 1 1931 art. 18 n. 1 2197 all. n. 3 3459 all. n. 1 4745 all. n. 1, 2007 359 all. n. 1. RU 2007 5437 all. n. I]. Vedi ora: la LF del 16 dic. 2005 sugli stranieri (RS 142.20).
+[^67]: Nuovo testo giusta l’art. 333 del Codice penale, nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669).
+[^68]: RS 313.0
+[^69]: Abrogato dal n. II 36 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[^70]: [RU 1951 1249]
+[^71]: [CS 10 228]
+[^72]: Abrogato dal n. II 36 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[^73]: DCF del l6 gen. 1991.
+[^74]: O del 30 ott. 1991 (RU 1991 2373).
