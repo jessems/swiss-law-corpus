@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "866.1.11"
 title: "Reglement über die Beschäftigung und den Arbeitsmarkt"
 lang: "fr"
-version: "2020-11-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/866.1.11/versions/6604/show_as_json"
+version: "2021-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/866.1.11/versions/6881/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5067"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement sur l'emploi et le marché du travail
 
 (REMT)
 
-du 02.07.2012 (version entrée en vigueur le 01.11.2020)
+du 02.07.2012 (version entrée en vigueur le 01.07.2021)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -133,13 +133,7 @@ Arrête:
 
 <sup>4</sup> Conformément au droit fédéral, le Service dispense aux demandeurs et demandeuses d'emploi les informations relatives à l'assurance-chômage. Il les convoque à un entretien de conseil, au plus tard dans les quinze jours suivant leur inscription.
 
-###### Art. 13 Inscription des demandeurs et demandeuses d'emploi (art. 32 LEMT) par les communes
-
-<sup>1</sup> Les communes qui ont une population supérieure à 5000 habitants ou les chefs-lieux des districts du canton peuvent conserver la compétence d'inscrire les demandeurs et demandeuses d'emploi. Ils en informent le Service.
-
-<sup>2</sup> L'office communal du travail remplit avec les demandeurs et demandeuses d'emploi les formules nécessaires à leur inscription au chômage. Il est compétent pour vérifier leur domicile et signale toute modification à l'ORP compétent.
-
-<sup>3</sup> Pour tout renseignement relatif à la situation de chômage des demandeurs et demandeuses d'emploi, il remet à ces derniers l'adresse de l'ORP compétent ainsi que les adresses des caisses de chômage du canton.
+###### Art. 13 …
 
 ###### Art. 14 Procédure de désinscription (art. 32 LEMT)
 
@@ -674,6 +668,7 @@ Arrête:
 | 22.09.2020 | Art. 32a | introduit | 01.11.2020 | 2020_115 |
 | 22.09.2020 | Art. 38 al. 2 | modifié | 01.11.2020 | 2020_115 |
 | 22.09.2020 | Section A1 | modifié | 01.11.2020 | 2020_115 |
+| 28.06.2021 | Art. 13 | abrogé | 01.07.2021 | 2021_085 |
 
 # Tableau des modifications – Par article
 
@@ -692,6 +687,7 @@ Arrête:
 | Art. 12 | titre modifié | 22.09.2020 | 01.11.2020 | 2020_115 |
 | Art. 12 al. 1 | modifié | 22.09.2020 | 01.11.2020 | 2020_115 |
 | Art. 12 al. 4 | modifié | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 13 | abrogé | 28.06.2021 | 01.07.2021 | 2021_085 |
 | Art. 13 al. 2 | modifié | 22.09.2020 | 01.11.2020 | 2020_115 |
 | Art. 13 al. 3 | modifié | 22.09.2020 | 01.11.2020 | 2020_115 |
 | Art. 14 al. 1 | modifié | 22.09.2020 | 01.11.2020 | 2020_115 |
