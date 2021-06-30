@@ -3,208 +3,115 @@ jurisdiction: "GR"
 number: "545.100"
 title: "Einführungsgesetz zur Arbeitsvermittlung und Arbeitslosenversicherung"
 lang: "it"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/44674/it"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/263164/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8300"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-545.100
+Legge d'applicazione sul collocamento e sull'assicurazione contro la disoccupazione \* (LAdLC/LADI)
 
-Legge d'applicazione sul collocamento e sull'assicurazione
-contro la disoccupazione
-del 19 ottobre 2005 (stato 1 gennaio 2011)
+del 19 ottobre 2005 (stato 1 luglio 2021)
 
-Il Gran Consiglio del Cantone dei Grigioni 1),
-visti gli art. 40 e 41 della legge federale del 6 ottobre 1989 sul collocamento e il personale a prestito (LC)2) e l'art. 113 della legge federale sull'assicurazione obbligatoria
-contro la disoccupazione e l'indennità per insolvenza (LADI) 3);
-visto il messaggio del Governo del 5 luglio 20054),
+Il Gran Consiglio del Cantone dei Grigioni[^1],
+
+visti gli art. 40 e 41 della legge federale del 6 ottobre 1989 sul collocamento e il personale a prestito (LC)[^2] e l'art. 113 della legge federale sull'assicurazione obbligatoria contro la disoccupazione e l'indennità per insolvenza (LADI)[^3];
+
+visto il messaggio del Governo del 5 luglio 2005[^4],
+
 decide:
 
-1. Servizio pubblico di collocamento
-Art. 1
-Compiti
-1
-L'Ufficio esercita la vigilanza sugli uffici comunali del lavoro, emana le necessarie
-direttive e provvede alla formazione e al perfezionamento del personale.
+# 1. … \*
 
-1)
-2)
-3)
-4)
+###### Art. 1 Compiti
 
-PGC 2005/2006, 600
-RS 823.11
-RS 837.0
-pagina 915
+<sup>1</sup> L'Ufficio dà esecuzione alla legislazione federale nel settore del collocamento e del personale a prestito[^5] nonché dell'assicurazione contro la disoccupazione e dell'indennità per insolvenza[^6]. \*
 
-* Tabelle con le modifiche in fondo all'atto normativo
+<sup>2</sup> Esso provvede a un'efficace collaborazione:
 
-1
+- a) tra gli uffici responsabili del collocamento e dell'assicurazione contro la disoccupazione;
+- b) con le associazioni dei datori di lavoro e dei lavoratori, nonché con altre organizzazioni attive nel campo del collocamento.
 
-545.100
-2
+<sup>3</sup> Esso controlla inoltre il rispetto dell'obbligo di annuncio conformemente alla legislazione federale nel settore degli stranieri e della loro integrazione[^7]. \*
 
-Esso provvede a un'efficace collaborazione:
-a)
-tra gli uffici responsabili del collocamento e dell'assicurazione contro la disoccupazione;
-b)
-con le associazioni dei datori di lavoro e dei lavoratori, nonché con altre organizzazioni attive nel campo del collocamento.
-Art. 2
-Cassa di disoccupazione pubblica
-1
-Per la Cassa di disoccupazione pubblica dei Grigioni il Governo emana un regolamento della cassa ai sensi dell'articolo 79 LADI1).
-Art. 3
-Comuni
-1
-I comuni designano un ufficio quale ufficio comunale del lavoro, che esegue i compiti attribuitigli dalla Confederazione e dal Cantone.
-2
-L'ufficio comunale del lavoro riceve in particolare l'annuncio ai sensi dell'artico lo 17 capoverso 2 LADI2).
-3
-Esso può essere chiamato a collaborare in altri provvedimenti relativi al collocamento e alla statistica del mercato del lavoro.
-4
-Con il consenso del Governo, i comuni o le corporazioni di comuni possono allestire uffici regionali di collocamento. La decisione del Governo è definitiva. *
-Art. 4
-Sussidi
-1
-Il Governo può versare sussidi nei limiti del preventivo, specialmente in tempi con
-un'elevata disoccupazione:
-a)
-allo stipendio del personale degli uffici comunali del lavoro;
-b)
-all'allacciamento di uffici regionali e comunali del lavoro al sistema elettronico d'informazione e alle risultanti spese d'istruzione e d'esercizio;
-c)
-a uffici di collocamento privati di utilità pubblica, attivi per incarico del Cantone.
-2
-La decisione del Governo è definitiva. *
+###### Art. 2 Cassa di disoccupazione pubblica
 
-2. Rimedi giuridici e procedura penale
-Art. 5
-Ricorso
-1
-La procedura dei rimedi giuridici nel settore della LADI 3) si conforma alla legge federale sulla parte generale del diritto delle assicurazioni sociali (LPGA) 4).
+<sup>1</sup> Per la Cassa di disoccupazione pubblica dei Grigioni il Governo emana un regolamento della cassa ai sensi dell'articolo 79 LADI[^8].
 
-1)
-2)
-3)
-4)
+###### Art. 3 \*…
 
-2
+###### Art. 4 \*…
 
-RS 837.0
-RS 837.0
-RS 837.0
-RS 830.1
+# 2. … \*
 
-545.100
-2
+###### Art. 5 Autorità di opposizione \*
 
-Contro le decisioni dell'Ufficio nel settore della LC 1) è data facoltà di ricorso al Dipartimento competente.
-3
-Le decisioni del Dipartimento possono essere impugnate con ricorso al Tribunale
-amministrativo. *
-Art. 6
-Procedura penale
-1
-Le infrazioni alla presente legge e a relative disposizioni esecutive vengono punite
-dal Dipartimento competente con multa fino a 5000 franchi.
-2
-La procedura si conforma alle disposizioni concernenti la procedura penale dinanzi
-ad autorità amministrative. *
+<sup>1</sup> Se il diritto federale prevede un'opposizione, è l'Ufficio a decidere in merito. \*
 
-3. Disposizione finale
-Art. 7
-Entrata in vigore
-1
-La presente legge viene posta in vigore dal Governo 2) dopo la scadenza del termine
-di referendum3) e l'approvazione da parte della Confederazione4).
+<sup>2</sup> … \*
 
-1)
-2)
-3)
-4)
+<sup>3</sup> … \*
 
-RS 823.11
-Posta in vigore il 1° gennaio 2010 con DG del 7 dicembre 2009.
-Il termine di referendum è scaduto inutilizzato il 25 gennaio 2006.
-Approvata dalla Confederazione il 28 agosto 2009.
+###### Art. 6 \*…
 
-3
+# 3. Disposizione finale
 
-545.100
+###### Art. 7 Entrata in vigore
+
+<sup>1</sup> La presente legge viene posta in vigore dal Governo[^9] dopo la scadenza del termine di referendum[^10] e l'approvazione da parte della Confederazione[^11].
 
 Tabella modifiche - Secondo decisione
-Decisione
-19.10.2005
-31.08.2006
-31.08.2006
-31.08.2006
-16.06.2010
 
-4
-
-Entrata in vigore
-01.01.2010
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2011
-
-Elemento
-atto normativo
-Art. 3 cpv. 4
-Art. 4 cpv. 2
-Art. 5 cpv. 3
-Art. 6 cpv. 2
-
-Cambiamento
-prima versione
-modifica
-introduzione
-modifica
-modifica
-
-Rimando AGS
-2006, 3318
-2006, 3318
-2006, 3318
-2010, 2406
-
-545.100
+| Decisione | Entrata in vigore | Elemento | Cambiamento | Rimando AGS |
+|---|---|---|---|---|
+| 19.10.2005 | 01.01.2010 | atto normativo | prima versione | - |
+| 31.08.2006 | 01.01.2007 | Art. 3 cpv. 4 | modifica | 2006, 3318 |
+| 31.08.2006 | 01.01.2007 | Art. 4 cpv. 2 | introduzione | 2006, 3318 |
+| 31.08.2006 | 01.01.2007 | Art. 5 cpv. 3 | modifica | 2006, 3318 |
+| 16.06.2010 | 01.01.2011 | Art. 6 cpv. 2 | modifica | 2010, 2406 |
+| 27.08.2020 | 01.07.2021 | titolo dell'atto normativo | modifica | 2021-017 |
+| 27.08.2020 | 01.07.2021 | Titolo 1. | abrogazione | 2021-017 |
+| 27.08.2020 | 01.07.2021 | Art. 1 cpv. 1 | modifica | 2021-017 |
+| 27.08.2020 | 01.07.2021 | Art. 1 cpv. 3 | introduzione | 2021-017 |
+| 27.08.2020 | 01.07.2021 | Art. 3 | abrogazione | 2021-017 |
+| 27.08.2020 | 01.07.2021 | Art. 4 | abrogazione | 2021-017 |
+| 27.08.2020 | 01.07.2021 | Titolo 2. | abrogazione | 2021-017 |
+| 27.08.2020 | 01.07.2021 | Art. 5 | modifica titolo | 2021-017 |
+| 27.08.2020 | 01.07.2021 | Art. 5 cpv. 1 | modifica | 2021-017 |
+| 27.08.2020 | 01.07.2021 | Art. 5 cpv. 2 | abrogazione | 2021-017 |
+| 27.08.2020 | 01.07.2021 | Art. 5 cpv. 3 | abrogazione | 2021-017 |
+| 27.08.2020 | 01.07.2021 | Art. 6 | abrogazione | 2021-017 |
 
 Tabella modifiche - Secondo articolo
-Elemento
-atto normativo
-Art. 3 cpv. 4
-Art. 4 cpv. 2
-Art. 5 cpv. 3
-Art. 6 cpv. 2
 
-Decisione
-19.10.2005
-31.08.2006
-31.08.2006
-31.08.2006
-16.06.2010
+| Elemento | Decisione | Entrata in vigore | Cambiamento | Rimando AGS |
+|---|---|---|---|---|
+| atto normativo | 19.10.2005 | 01.01.2010 | prima versione | - |
+| titolo dell'atto normativo | 27.08.2020 | 01.07.2021 | modifica | 2021-017 |
+| Titolo 1. | 27.08.2020 | 01.07.2021 | abrogazione | 2021-017 |
+| Art. 1 cpv. 1 | 27.08.2020 | 01.07.2021 | modifica | 2021-017 |
+| Art. 1 cpv. 3 | 27.08.2020 | 01.07.2021 | introduzione | 2021-017 |
+| Art. 3 | 27.08.2020 | 01.07.2021 | abrogazione | 2021-017 |
+| Art. 3 cpv. 4 | 31.08.2006 | 01.01.2007 | modifica | 2006, 3318 |
+| Art. 4 | 27.08.2020 | 01.07.2021 | abrogazione | 2021-017 |
+| Art. 4 cpv. 2 | 31.08.2006 | 01.01.2007 | introduzione | 2006, 3318 |
+| Titolo 2. | 27.08.2020 | 01.07.2021 | abrogazione | 2021-017 |
+| Art. 5 | 27.08.2020 | 01.07.2021 | modifica titolo | 2021-017 |
+| Art. 5 cpv. 1 | 27.08.2020 | 01.07.2021 | modifica | 2021-017 |
+| Art. 5 cpv. 2 | 27.08.2020 | 01.07.2021 | abrogazione | 2021-017 |
+| Art. 5 cpv. 3 | 31.08.2006 | 01.01.2007 | modifica | 2006, 3318 |
+| Art. 5 cpv. 3 | 27.08.2020 | 01.07.2021 | abrogazione | 2021-017 |
+| Art. 6 | 27.08.2020 | 01.07.2021 | abrogazione | 2021-017 |
+| Art. 6 cpv. 2 | 16.06.2010 | 01.01.2011 | modifica | 2010, 2406 |
 
-Entrata in vigore
-01.01.2010
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2011
-
-Cambiamento
-prima versione
-modifica
-introduzione
-modifica
-modifica
-
-Rimando AGS
-2006, 3318
-2006, 3318
-2006, 3318
-2010, 2406
-
-5
+[^1]: PGC 2005/2006, 600
+[^2]: RS 823.11
+[^3]: RS 837.0
+[^4]: pagina 915
+[^5]: RS 823.11
+[^6]: RS 837.0
+[^7]: RS 142.20
+[^8]: RS 837.0
+[^9]: Posta in vigore il 1° gennaio 2010 con DG del 7 dicembre 2009.
+[^10]: Il termine di referendum è scaduto inutilizzato il 25 gennaio 2006.
+[^11]: Approvata dalla Confederazione il 28 agosto 2009.
