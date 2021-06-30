@@ -4,8 +4,8 @@ sr: "451.33"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2092_2092_2092"
 title: "Ordinanza del 7 settembre 1994 sulla protezione delle paludi d'importanza nazionale (Ordinanza sulle paludi)"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2092_2092_2092/20210101/it/xml/fedlex-data-admin-ch-eli-cc-1994-2092_2092_2092-20210101-it-xml-1.xml"
+version: "2021-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2092_2092_2092/20210701/it/xml/fedlex-data-admin-ch-eli-cc-1994-2092_2092_2092-20210701-it-xml-8.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>sulla protezione delle paludi d’importanza nazionale
 
 (Ordinanza sulle paludi)
 
-del 7 settembre 1994 (Stato 1° gennaio 2021)
+del 7 settembre 1994 (Stato 1° luglio 2021)
 
 Il Consiglio federale svizzero,
 
@@ -708,62 +708,64 @@ Allegato 1
 | 281 | Distelboden | Kerns | 1996 |  |
 | 290 | Melchsee | Kerns | 1996 |  |
 | 297 | Tannen | Kerns | 1996 |  |
-| 1953 | Städerried | Alpnach | 1996 |  |
+| 1953 | Städerried | Alpnach | 1996 | 2021 |
 | 2568 | Riedboden bei Zischlig | Sarnen | 1996 |  |
-| 2569 | Gross Lucht | Sarnen | 1996 |  |
-| 2579 | Hanenried | Sachseln | 1996 |  |
-| 2580 | Usser Allmend | Giswil | 1996 |  |
+| 2569 | Gross Lucht | Sarnen | 1996 | 2021 |
+| 2579 | Hanenried | Sachseln | 1996 | 2021 |
+| 2580 | Usser Allmend | Giswil | 1996 | 2021 |
 | 2582 | Siechenried | Kerns | 1996 |  |
-| 2589 | Sachsler Seefeld | Sachseln | 1996 |  |
+| 2589 | Sachsler Seefeld | Sachseln | 1996 | 2021 |
 | 2757 | Feldmoos | Engelberg | 1996 |  |
-| 2946 | Gschwänt/Längenschwand | Alpnach | 1996 |  |
-| 2947 | Meien | Alpnach | 1996 |  |
-| 2950 | Rischigenmatt/Chrüzliegg | Alpnach[^47] | 1996 |  |
-| 2951 | Rischigenmatt | Alpnach | 1996 |  |
-| 2952 | Rotibachried | Alpnach | 1996 |  |
-| 2958 | Steinstössi | Alpnach | 1996 |  |
-| 2961 | Blätz | Alpnach | 1996 |  |
-| 2962 | Mättli/Schoni | Alpnach | 1996 |  |
-| 2963 | Riedzöpf | Alpnach | 1996 |  |
-| 2966 | Längenfeldmoos | Alpnach | 1996 |  |
-| 2969 | Teilenboden | Sarnen | 1996 |  |
-| 2973 | Rossweid | Alpnach | 1996 |  |
+| 2946 | Gschwänt/Längenschwand | Alpnach | 1996 | 2021 |
+| 2947 | Meien | Alpnach | 1996 | 2021 |
+| 2950 | Rischigenmatt/Chrüzliegg | Alpnach[^47] | 1996 | 2021 |
+| 2951 | Rischigenmatt | Alpnach | 1996 | 2021 |
+| 2952 | Rotibachried | Alpnach | 1996 | 2021 |
+| 2958 | Steinstössi | Alpnach | 1996 | 2021 |
+| 2961 | Blätz | Alpnach | 1996 | 2021 |
+| 2962 | Mättli/Schoni | Alpnach | 1996 | 2021 |
+| 2963 | Riedzöpf | Alpnach | 1996 | 2021 |
+| 2966 | Längenfeldmoos | Alpnach | 1996 | 2021 |
+| 2969 | Teilenboden | Sarnen | 1996 | 2021 |
+| 2972 | Riedboden | Sarnen | 2021 |  |
+| 2973 | Rossweid | Alpnach | 1996 | 2021 |
 | 2975 | Häsiseggboden | Sarnen | 1996 |  |
-| 2976 | Gerenstock | Sarnen | 1996 |  |
-| 2979 | Rischi | Sarnen | 1996 |  |
-| 2981 | Wengli | Sarnen | 1996 |  |
-| 3262 | Schwand | Giswil, Sarnen | 1996 |  |
-| 3263 | Dörsmatt/Miesen | Giswil | 1996 |  |
-| 3264 | Miesenegg | Giswil | 1996 |  |
-| 3266 | Dörsmattgraben | Giswil | 1996 |  |
-| 3267 | Chesselsmatt | Giswil | 1996 |  |
-| 3269 | Riedmatt | Giswil | 1996 |  |
+| 2976 | Gerenstock | Sarnen | 1996 | 2021 |
+| 2979 | Rischi | Sarnen | 1996 | 2021 |
+| 2981 | Wengli | Sarnen | 1996 | 2021 |
+| 3262 | Schwand | Giswil, Sarnen | 1996 | 2021 |
+| 3263 | Dörsmatt/Miesen | Giswil | 1996 | 2021 |
+| 3264 | Miesenegg | Giswil | 1996 | 2021 |
+| 3266 | Dörsmattgraben | Giswil | 1996 | 2021 |
+| 3267 | Chesselsmatt | Giswil | 1996 | 2021 |
+| 3269 | Riedmatt | Giswil | 1996 | 2021 |
 | 3270 | Sewen | Sarnen | 1996 |  |
 | 3271 | Unter Sewen | Sarnen | 1996 |  |
 | 3272 | Ober Sewen | Sarnen | 1996 |  |
-| 3273 | Trogenwald | Sarnen[^48] | 1996 |  |
-| 3274 | Glaubenberg/Hinter Rotbach | Sarnen[^49] | 1996 |  |
+| 3273 | Trogenwald | Sarnen[^48] | 1996 | 2021 |
+| 3274 | Glaubenberg/Hinter Rotbach | Sarnen[^49] | 1996 | 2021 |
 | 3275 | Chli Trogen | Giswil, Sarnen | 1996 |  |
-| 3276 | Münchenboden/Ochsenalp | Giswil, Sarnen | 1996 |  |
-| 3288 | Rormettlen | Giswil | 1996 |  |
-| 3300 | Totmoos | Giswil[^50] | 1996 |  |
-| 3301 | Emmen | Giswil | 1996 |  |
-| 3304 | Alpoglen | Giswil | 1996 |  |
-| 3321 | Schaftelenmoos/Stäldili/Sattelpass | Giswil[^51] | 1996 |  |
-| 3330 | Heustettli/Bösen-Ritzenmatt | Sarnen | 1996 |  |
-| 3333 | Glatt-Allmend | Sarnen | 1996 |  |
-| 3336 | Mettlen | Giswil | 1996 |  |
-| 3341 | Zwirchi | Giswil | 1996 |  |
-| 3343 | Rossboden/Looegg | Giswil | 1996 |  |
-| 3344 | Dälenboden | Giswil | 1996 |  |
+| 3276 | Münchenboden/Ochsenalp | Giswil, Sarnen | 1996 | 2021 |
+| 3288 | Rormettlen | Giswil | 1996 | 2021 |
+| 3300 | Totmoos | Giswil[^50] | 1996 | 2021 |
+| 3301 | Emmen | Giswil | 1996 | 2021 |
+| 3304 | Alpoglen | Giswil | 1996 | 2021 |
+| 3321 | Schaftelenmoos/Stäldili/Sattelpass | Giswil[^51] | 1996 | 2021 |
+| 3330 | Heustettli/Bösen-Ritzenmatt | Sarnen | 1996 | 2021 |
+| 3333 | Glatt-Allmend | Sarnen | 1996 | 2021 |
+| 3336 | Mettlen | Giswil | 1996 | 2021 |
+| 3341 | Zwirchi | Giswil | 1996 | 2021 |
+| 3342 | Lätzen | Giswil | 2021 |  |
+| 3343 | Rossboden/Looegg | Giswil | 1996 | 2021 |
+| 3344 | Dälenboden | Giswil | 1996 | 2021 |
 | 3429 | Marchmettlen | Sarnen | 1996 |  |
-| 3431 | Unteres Schlierental | Sarnen | 1996 |  |
-| 3433 | Lochalp | Sarnen | 1996 |  |
-| 3434 | Nüwenalp | Sarnen | 1996 |  |
-| 3436 | Obermattboden | Sarnen | 1996 |  |
-| 3437 | Schwendi Kaltbad | Sarnen | 1996 |  |
-| 3438 | Lengenschwand | Sarnen | 1996 |  |
-| 3448 | Riedboden | Alpnach[^52] | 1996 |  |
+| 3431 | Unteres Schlierental | Sarnen | 1996 | 2021 |
+| 3433 | Lochalp | Sarnen | 1996 | 2021 |
+| 3434 | Nüwenalp | Sarnen | 1996 | 2021 |
+| 3436 | Obermattboden | Sarnen | 1996 | 2021 |
+| 3437 | Schwendi Kaltbad | Sarnen | 1996 | 2021 |
+| 3438 | Lengenschwand | Sarnen | 1996 | 2021 |
+| 3448 | Riedboden | Alpnach[^52] | 1996 | 2021 |
 |  | Cantone di Nidvaldo |  |  |  |
 | 1957 | Grossriet/Gnappiriet | Stans | 1994 | 2017 |
 | 2583 | Eggen Rieter | Wolfenschiessen | 1994 | 2017 |
@@ -1046,231 +1048,231 @@ Allegato 1
 | 2163 | Tobelwald/Guetental | Quarten | 1994 |  |
 | 2164 | Nüchenstöck | Quarten | 1996 |  |
 |  | Cantone dei Grigioni |  |  |  |
-| 438 | Sältenüeb | Davos | 1994 | 2020 |
-| 453 | Cani | Seewis im Prättigau | 1994 | 2020 |
-| 456 | Palus | Seewis im Prättigau | 1994 | 2020 |
-| 460 | Vordersäss | Seewis im Prättigau | 2020 |  |
-| 461 | Hintersäss | Seewis im Prättigau | 1994 | 2020 |
-| 462 | Vorder Cavell | Schiers, Seewis im Prättigau | 1994 | 2020 |
-| 463 | Hinter Cavell | Schiers, Seewis im Prättigau | 1994 | 2020 |
-| 467 | Chrüzböden (Alp Ortasee) | Jenins, Maienfeld | 1994 | 2020 |
-| 470 | Obersäss (Alp Ortasee) | Jenins | 1994 | 2020 |
-| 471 | Nördlich Obersäss (Alp Ortasee) | Jenins, Maienfeld | 1994 | 2020 |
-| 472 | Alpnova | Jenins, Maienfeld, Seewis im Prättigau | 1994 | 2020 |
-| 474 | Sadrein | Seewis im Prättigau | 1994 | 2020 |
-| 483 | Solcs | Grüsch | 1994 | 2020 |
-| 485 | Wal | Grüsch | 1994 | 2020 |
-| 486 | Cania | Grüsch | 2020 |  |
-| 668 | La Motta | Poschiavo | 2020 |  |
-| 678 | Schombrina | Scuol | 2020 |  |
-| 679 | Alp Astras | Scuol | 2020 |  |
-| 683 | Tamangur | Scuol | 1994 | 2020 |
-| 684 | Jufplaun | Val Müstair | 1994 | 2020 |
-| 685 | Buffalora | Val Müstair | 1994 | 2020 |
-| 688 | La Stretta | Val Müstair | 2020 |  |
-| 691 | Palü Marscha | Scuol | 1994 | 2020 |
-| 694 | Naluns | Scuol | 1994 | 2020 |
-| 698 | Furmièrs | Scuol | 1994 | 2020 |
-| 700 | Lai Nair | Scuol | 1994 | 2020 |
-| 701 | Palü Lunga | Valsot | 1994 | 2020 |
-| 704 | Salaaser wissen | Samnaun | 1994 | 2020 |
-| 705 | Val Fenga West | Scuol, Valsot | 1994 | 2020 |
-| 706 | Val Fenga Ost | Scuol | 1994 | 2020 |
-| 710 | Aua Naira | Scuol, Valsot | 2020 |  |
-| 722 | Bargaboden | Arosa | 1994 | 2020 |
-| 723 | Gauderböden | Arosa, Conters im Prättigau | 1994 | 2020 |
-| 728 | Vereina | Klosters-Serneus | 2020 |  |
-| 731 | Teilenmäder/Seebüelen | Arosa, Conters im Prättigau | 1994 | 2020 |
-| 732 | Sapüner Mäder | Arosa | 1994 | 2020 |
-| 734 | Faniner Galtihütte | Arosa, Jenaz | 1994 | 2020 |
-| 735 | Riedböden | Jenaz | 1994 | 2020 |
-| 738 | Triemel/Cunggel | Arosa | 1998 | 2020 |
-| 742 | Ried Faninpass | Arosa | 1994 | 2020 |
-| 743 | Ober Pirigen | Arosa | 2020 |  |
-| 744 | Fideriser Heuberge | Fideris | 1994 | 2020 |
-| 746 | Clun | Fideris | 1996 | 2020 |
-| 751 | Fondei | Arosa | 1994 | 2020 |
-| 760 | Riede südlich Joch | Churwalden | 1994 | 2020 |
-| 761 | Riede westlich Schwarzwald | Churwalden | 1994 | 2020 |
-| 762 | Usserberg | Churwalden | 1994 | 2020 |
-| 765 | Unter Prätschsee | Arosa | 1994 | 2020 |
-| 774 | Schwarzsee bei Arosa | Arosa | 2020 |  |
-| 783 | Heidsee, Pedra Grossa | Vaz/Obervaz | 1994 | 2020 |
-| 789 | Lenzerheide | Vaz/Obervaz | 1994 | 2020 |
-| 790 | Nordufer Heidsee | Vaz/Obervaz | 1994 | 2020 |
-| 797 | Capelgin/Leng Ried | Luzein | 1994 | 2020 |
-| 804 | Uf den Riederen | Conters im Prättigau, Fideris | 1994 | 2020 |
-| 805 | Birchenbüelen | Conters im Prättigau | 1994 | 2020 |
-| 807 | Bi den Hüscheren | Klosters-Serneus | 1994 | 2020 |
-| 816 | Girsch | Tamins | 1994 | 2020 |
-| 822 | Weihermühle | Bonaduz, Rhäzüns | 1996 | 2020 |
-| 829 | Alp dil Plaun | Domleschg | 1994 | 2020 |
-| 949 | Riet (Fadära) | Seewis im Prättigau | 1994 | 2020 |
-| 955 | Stelsersee | Luzein, Schiers | 1994 | 2020 |
-| 956 | Sässji | Luzein, Schiers | 2020 |  |
-| 958 | Fulried am Stelserberg | Schiers | 1994 | 2020 |
-| 961 | Loch | Grüsch | 1994 | 2020 |
-| 962 | Teufried | Furna | 2020 |  |
-| 963 | Rongg | Furna | 1998 | 2020 |
-| 964 | Rongg | Furna, Jenaz | 1998 | 2020 |
-| 965 | Danusa | Furna | 2020 |  |
-| 967 | Güferlitzi | Furna | 1994 | 2020 |
-| 973 | Geiswis/<br>Gaschneida/Plustorna | Luzein | 1994 | 2020 |
-| 974 | Promisaun | Luzein | 1994 | 2020 |
-| 976 | Tanail | Fideris | 1994 | 2020 |
-| 991 | Alp Trida | Samnaun | 1994 | 2020 |
-| 992 | Alp Bella | Samnaun | 1994 | 2020 |
-| 999 | Alp da Schnaus | Ilanz/Glion | 1994 | 2020 |
-| 1000 | Tschessas | Falera | 1994 | 2020 |
-| 1001 | Prau Grass | Ilanz/Glion | 1994 | 2020 |
-| 1004 | Paliu Marscha | Falera | 1994 | 2020 |
-| 1005 | Tegia Sura | Falera | 1994 | 2020 |
-| 1011 | Cavarschons | Falera | 1996 | 2020 |
-| 1014 | Ladiral | Breil/Brigels | 2020 |  |
-| 1023 | Alp da Rueun | Ilanz/Glion | 2020 |  |
-| 1028 | Lag digl Oberst | Falera, Laax | 1994 | 2020 |
-| 1030 | Cuolms da Breil | Breil/Brigels | 1994 | 2020 |
-| 1033 | Alp Dado Sut | Breil/Brigels | 2020 |  |
-| 1036 | Alp Dado Sura | Breil/Brigels | 1994 | 2020 |
-| 1039 | Val Frisal | Breil/Brigels | 1996 | 2020 |
-| 1040 | Affeier/Pifal | Obersaxen Mundaun | 1998 | 2020 |
-| 1043 | Cuolm Sura | Obersaxen Mundaun | 1998 | 2020 |
-| 1046 | Prau Mitgiert | Obersaxen Mundaun | 1994 | 2020 |
-| 1048 | Moore nordwestlich Plitsches | Obersaxen Mundaun | 1994 | 2020 |
-| 1050 | Paliu Marscha | Ilanz/Glion | 1998 | 2020 |
-| 1053 | Bosch | Ilanz/Glion | 1994 | 2020 |
-| 1054 | Ruschneras | Ilanz/Glion, Obersaxen Mundaun | 1998 | 2020 |
-| 1057 | Ligneida | Ilanz/Glion | 1998 | 2020 |
-| 1060 | Cuolm Sura | Ilanz/Glion, Safiental | 1994 | 2020 |
-| 1062 | Alp Nova | Obersaxen Mundaun | 1994 | 2020 |
-| 1064 | Alp Prada | Obersaxen Mundaun | 2020 |  |
-| 1068 | Riederen | Obersaxen Mundaun | 1994 | 2020 |
-| 1069 | Bannwald | Obersaxen Mundaun | 1996 | 2020 |
-| 1070 | Sassli | Obersaxen Mundaun | 2020 |  |
-| 1071 | Wallengaden | Obersaxen Mundaun | 1994 | 2020 |
-| 1073 | Sum Cuolm | Lumnezia, Obersaxen Mundaun | 2020 |  |
-| 1076 | Claveiera | Obersaxen Mundaun | 2020 |  |
-| 1077 | Tschafanna | Obersaxen Mundaun | 1994 | 2020 |
-| 1078 | Stegg | Obersaxen Mundaun | 2020 |  |
-| 1081 | Kartitscha | Obersaxen Mundaun | 1994 | 2020 |
-| 1082 | Gischniga | Obersaxen Mundaun | 2020 |  |
-| 1083 | Wuost | Obersaxen Mundaun | 1994 | 2020 |
-| 1088 | Nordöstlich Lavadinas | Lumnezia | 1996 | 2020 |
-| 1091 | Murtes | Lumnezia | 1994 | 2020 |
-| 1097 | Alp Naul | Obersaxen Mundaun | 2020 |  |
-| 1098 | Alp Nova | Obersaxen Mundaun | 2020 |  |
-| 1100 | Tschantegn | Lumnezia | 2020 |  |
-| 1318 | Rietboden (Tamboalp) | Rheinwald | 1994 | 2020 |
-| 1457 | Isla Sut | Ilanz/Glion | 1996 | 2020 |
-| 1458 | Paliu Musalet | Sagogn, Schluein | 1994 | 2020 |
-| 1626 | Lagh Doss | Mesocco | 1994 | 2020 |
-| 1640 | Bosch de San Remo | Mesocco | 1998 | 2020 |
-| 1643 | Oberalppass | Tujetsch[^72] | 1996 | 1998/20 |
-| 1644 | Tgatlems | Tujetsch | 1994 | 2020 |
-| 1645 | Plaun Pardatsch/<br>Crest Darvun | Tujetsch | 1994 | 2020 |
-| 1648 | Mulinatsch | Tujetsch | 2020 |  |
-| 1651 | Val Val | Tujetsch | 1994 | 2020 |
-| 1653 | Plauncas Cuflegl | Tujetsch | 2020 |  |
-| 1654 | Plidutscha/Trutg Nurschalas | Tujetsch | 1994 | 2020 |
-| 1655 | Prau Mulins | Tujetsch | 2020 |  |
-| 1659 | Liets | Tujetsch | 1994 | 2020 |
-| 1664 | Palius | Medel (Lucmagn) | 1994 | 2020 |
-| 1668 | Stavel da Maighels | Tujetsch | 1994 | 2020 |
-| 1672 | Alp Tuma | Tujetsch | 1994 | 2020 |
-| 1688 | Riedboden | Vals | 1994 | 2020 |
-| 1694 | Tgiern Grond | Trun | 1994 | 2020 |
-| 1695 | Alp Nadels | Trun | 1994 | 2020 |
-| 1696 | Sontga Brida | Trun | 2020 |  |
-| 1697 | Alp Nadéls Daden | Trun | 2020 |  |
-| 1699 | Rossbodensee | Obersaxen Mundaun | 1996 | 2020 |
-| 1701 | Vorderalp | Obersaxen Mundaun | 2020 |  |
-| 1702 | Vorderalp | Obersaxen Mundaun | 2020 |  |
-| 1704 | Stavels Veders | Medel (Lucmagn) | 1994 | 2020 |
-| 1705 | Alp Sura | Medel (Lucmagn) | 2020 |  |
-| 1715 | Crap la Crusch | Lumnezia[^73] | 1994 | 2020 |
-| 1946 | Alp Sura | Ferrera | 1994 | 2020 |
-| 1948 | Plan da Niemet | Ferrera | 2020 |  |
-| 1954 | Gletti/Hubelboda | Avers | 1994 | 2020 |
-| 1955 | Groussa Steina | Avers | 2020 |  |
-| 1956 | Plattner Berga | Avers | 1994 | 2020 |
-| 1958 | Oberplatta | Avers | 2020 |  |
-| 1959 | Alp Platta | Avers | 2020 |  |
-| 1963 | Alp Anarosa I | Casti-Wergenstein | 1994 | 2020 |
-| 1964 | Faschas | Casti-Wergenstein, Mathon | 2020 |  |
-| 1965 | Faschas | Mathon | 2020 |  |
-| 1969 | Alp Stierva, Sigliots | Albula/Alvra | 1994 | 2020 |
-| 1975 | Schatschas | Albula/Alvra, Surses | 1994 | 2020 |
-| 1980 | Alp Anarosa II | Casti-Wergenstein | 1994 | 2020 |
-| 1984 | Som igls Mellens | Surses | 2020 |  |
-| 1994 | Caritsch | Andeer | 2020 |  |
-| 2013 | Farreras/Scargneras | Surses | 1998 | 2020 |
-| 2036 | Hüttatobel | Safiental | 2020 |  |
-| 2040 | Pascuminer See/Bischolsee | Flerden | 2020 |  |
-| 2042 | Salignas/Combras | Cazis, Flerden | 1998 | 2020 |
-| 2045 | Glaspass | Tschappina | 1994 | 2020 |
-| 2059 | Engi | Safiental | 1994 | 2020 |
-| 2072 | Chilchalp | Rheinwald | 1994 | 2020 |
-| 2077 | Lais da Flix | Surses | 2020 |  |
-| 2078 | Tgeps | Surses | 2020 |  |
-| 2082 | Lai Neir | Surses | 1998 | 2020 |
-| 2085 | Alp Flix | Surses | 1994 | 2020 |
-| 2086 | Tga d’Meir | Surses | 1994 | 2020 |
-| 2089 | Son Roc | Surses | 1994 | 2020 |
-| 2090 | Paleis | Surses | 2020 |  |
-| 2094 | Val Savriez | Surses | 1994 | 2020 |
-| 2097 | Muttariel | Surses | 1994 | 2020 |
-| 2100 | Ransung | Surses | 1994 | 2020 |
-| 2101 | Alp Ses | Surses | 1994 | 2020 |
-| 2102 | Val da Natons | Surses | 1994 | 2020 |
-| 2112 | Culmanets | Surses | 2020 |  |
-| 2122 | Barscheinz | Surses | 1994 | 2020 |
-| 2130 | Jufer Alpa | Avers | 1994 | 2020 |
-| 2135 | Alp Tgavretga | Surses | 1994 | 2020 |
-| 2141 | Am Eva dal Sett | Surses | 1994 | 2020 |
-| 2145 | Mot Scalotta | Surses | 1994 | 2020 |
-| 2148 | Cuolmens | Surses | 1996 | 2020 |
-| 2151 | Tgavretga | Surses | 1996 | 2020 |
-| 2156 | Passo del Maloja/<br>Aira da la Palza | Bregaglia | 1994 | 2020 |
-| 2157 | Palü | Bregaglia | 2020 |  |
-| 2214 | Prada da Tuoi | Scuol | 1994 | 2020 |
-| 2215 | Prümarans | Scuol | 1994 | 2020 |
-| 2217 | Clavadeler Berg | Davos | 1994 | 2020 |
-| 2222 | Plansena | Poschiavo | 1998 | 2020 |
-| 2225 | Munt da San Franzesch | Poschiavo | 1994 | 2020 |
-| 2231 | Salèt | Valsot | 2020 |  |
-| 2237 | Plan Nai/Marangun | Valsot | 1994 | 2020 |
-| 2240 | Suot l’Ova | Sils im Engadin/Segl | 2020 |  |
-| 2241 | Güvè/Crasta | Sils im Engadin/Segl | 1994 | 2020 |
-| 2242 | Muotta da Güvè/Chantunatsch | Bregaglia, Sils im <br>Engadin/Segl | 1994 | 2020 |
-| 2243 | Chalcheras | Sils im Engadin/Segl | 1994 | 2020 |
-| 2250 | Val Fedoz | Bregaglia | 1994 | 2020 |
-| 2257 | Val Fex, Alp Suot | Sils im Engadin/Segl | 1994 | 2020 |
-| 2264 | Val Madris, Preda | Bregaglia | 1998 | 2020 |
-| 2269 | Palü Granda | Poschiavo | 1994 | 2020 |
-| 2279 | Pè d’Munt/Pradè | Samedan | 1998 | 2020 |
-| 2284 | Lej da Staz | Celerina/Schlarigna | 1994 | 2020 |
-| 2285 | God da Staz | Celerina/Schlarigna | 1998 | 2020 |
-| 2286 | Choma Suot-Palüd Chapè | Celerina/Schlarigna | 1998 | 2020 |
-| 2288 | Alp Giop | St. Moritz | 2020 |  |
-| 2291 | Palüd Lungia | Silvaplana | 2020 |  |
-| 2360 | Alp Neaza | Andeer | 1994 | 2020 |
-| 2361 | Plan Palé | Zillis-Reischen | 1994 | 2020 |
-| 2364 | Alp Tobel | Andeer, Ferrera | 1994 | 2020 |
-| 2365 | Lambegn | Andeer, Ferrera | 1994 | 2020 |
-| 3694 | Alp de Mem | San Vittore | 2020 |  |
-| 3698 | Plaun Segnas Sut | Flims | 1996 | 2020 |
-| 6205 | Zember da Palüd Marscha | Samedan | 2020 |  |
-| 6206 | Alp Buffalora | Val Müstair | 2020 |  |
-| 6207 | Gadenstatt | Churwalden | 2020 |  |
-| 6208 | Surent Pascul | Bever | 2020 |  |
-| 6209 | Val da Pila | Bregaglia | 2020 |  |
-| 6210 | Cad’Maté | Bregaglia | 2020 |  |
-| 6211 | Duranna | Conters im Prättigau | 2020 |  |
-| 6212 | Berghaus | Klosters-Serneus | 2020 |  |
-| 6213 | Midada Sut | Ilanz/Glion | 2020 |  |
-| 6215 | Pardé Pign | Tujetsch | 2020 |  |
-| 6216 | Bultger | Mathon | 2020 |  |
-| 6217 | Gadenstatt | Seewis im Prättigau | 2020 |  |
+| 438 | Sältenüeb | Davos | 1994 | 2021 |
+| 453 | Cani | Seewis im Prättigau | 1994 | 2021 |
+| 456 | Palus | Seewis im Prättigau | 1994 | 2021 |
+| 460 | Vordersäss | Seewis im Prättigau | 2021 |  |
+| 461 | Hintersäss | Seewis im Prättigau | 1994 | 2021 |
+| 462 | Vorder Cavell | Schiers, Seewis im Prättigau | 1994 | 2021 |
+| 463 | Hinter Cavell | Schiers, Seewis im Prättigau | 1994 | 2021 |
+| 467 | Chrüzböden (Alp Ortasee) | Jenins, Maienfeld | 1994 | 2021 |
+| 470 | Obersäss (Alp Ortasee) | Jenins | 1994 | 2021 |
+| 471 | Nördlich Obersäss (Alp Ortasee) | Jenins, Maienfeld | 1994 | 2021 |
+| 472 | Alpnova | Jenins, Maienfeld, Seewis im Prättigau | 1994 | 2021 |
+| 474 | Sadrein | Seewis im Prättigau | 1994 | 2021 |
+| 483 | Solcs | Grüsch | 1994 | 2021 |
+| 485 | Wal | Grüsch | 1994 | 2021 |
+| 486 | Cania | Grüsch | 2021 |  |
+| 668 | La Motta | Poschiavo | 2021 |  |
+| 678 | Schombrina | Scuol | 2021 |  |
+| 679 | Alp Astras | Scuol | 2021 |  |
+| 683 | Tamangur | Scuol | 1994 | 2021 |
+| 684 | Jufplaun | Val Müstair | 1994 | 2021 |
+| 685 | Buffalora | Val Müstair | 1994 | 2021 |
+| 688 | La Stretta | Val Müstair | 2021 |  |
+| 691 | Palü Marscha | Scuol | 1994 | 2021 |
+| 694 | Naluns | Scuol | 1994 | 2021 |
+| 698 | Furmièrs | Scuol | 1994 | 2021 |
+| 700 | Lai Nair | Scuol | 1994 | 2021 |
+| 701 | Palü Lunga | Valsot | 1994 | 2021 |
+| 704 | Salaaser wissen | Samnaun | 1994 | 2021 |
+| 705 | Val Fenga West | Scuol, Valsot | 1994 | 2021 |
+| 706 | Val Fenga Ost | Scuol | 1994 | 2021 |
+| 710 | Aua Naira | Scuol, Valsot | 2021 |  |
+| 722 | Bargaboden | Arosa | 1994 | 2021 |
+| 723 | Gauderböden | Arosa, Conters im Prättigau | 1994 | 2021 |
+| 728 | Vereina | Klosters-Serneus | 2021 |  |
+| 731 | Teilenmäder/Seebüelen | Arosa, Conters im Prättigau | 1994 | 2021 |
+| 732 | Sapüner Mäder | Arosa | 1994 | 2021 |
+| 734 | Faniner Galtihütte | Arosa, Jenaz | 1994 | 2021 |
+| 735 | Riedböden | Jenaz | 1994 | 2021 |
+| 738 | Triemel/Cunggel | Arosa | 1998 | 2021 |
+| 742 | Ried Faninpass | Arosa | 1994 | 2021 |
+| 743 | Ober Pirigen | Arosa | 2021 |  |
+| 744 | Fideriser Heuberge | Fideris | 1994 | 2021 |
+| 746 | Clun | Fideris | 1996 | 2021 |
+| 751 | Fondei | Arosa | 1994 | 2021 |
+| 760 | Riede südlich Joch | Churwalden | 1994 | 2021 |
+| 761 | Riede westlich Schwarzwald | Churwalden | 1994 | 2021 |
+| 762 | Usserberg | Churwalden | 1994 | 2021 |
+| 765 | Unter Prätschsee | Arosa | 1994 | 2021 |
+| 774 | Schwarzsee bei Arosa | Arosa | 2021 |  |
+| 783 | Heidsee, Pedra Grossa | Vaz/Obervaz | 1994 | 2021 |
+| 789 | Lenzerheide | Vaz/Obervaz | 1994 | 2021 |
+| 790 | Nordufer Heidsee | Vaz/Obervaz | 1994 | 2021 |
+| 797 | Capelgin/Leng Ried | Luzein | 1994 | 2021 |
+| 804 | Uf den Riederen | Conters im Prättigau, Fideris | 1994 | 2021 |
+| 805 | Birchenbüelen | Conters im Prättigau | 1994 | 2021 |
+| 807 | Bi den Hüscheren | Klosters-Serneus | 1994 | 2021 |
+| 816 | Girsch | Tamins | 1994 | 2021 |
+| 822 | Weihermühle | Bonaduz, Rhäzüns | 1996 | 2021 |
+| 829 | Alp dil Plaun | Domleschg | 1994 | 2021 |
+| 949 | Riet (Fadära) | Seewis im Prättigau | 1994 | 2021 |
+| 955 | Stelsersee | Luzein, Schiers | 1994 | 2021 |
+| 956 | Sässji | Luzein, Schiers | 2021 |  |
+| 958 | Fulried am Stelserberg | Schiers | 1994 | 2021 |
+| 961 | Loch | Grüsch | 1994 | 2021 |
+| 962 | Teufried | Furna | 2021 |  |
+| 963 | Rongg | Furna | 1998 | 2021 |
+| 964 | Rongg | Furna, Jenaz | 1998 | 2021 |
+| 965 | Danusa | Furna | 2021 |  |
+| 967 | Güferlitzi | Furna | 1994 | 2021 |
+| 973 | Geiswis/<br>Gaschneida/Plustorna | Luzein | 1994 | 2021 |
+| 974 | Promisaun | Luzein | 1994 | 2021 |
+| 976 | Tanail | Fideris | 1994 | 2021 |
+| 991 | Alp Trida | Samnaun | 1994 | 2021 |
+| 992 | Alp Bella | Samnaun | 1994 | 2021 |
+| 999 | Alp da Schnaus | Ilanz/Glion | 1994 | 2021 |
+| 1000 | Tschessas | Falera | 1994 | 2021 |
+| 1001 | Prau Grass | Ilanz/Glion | 1994 | 2021 |
+| 1004 | Paliu Marscha | Falera | 1994 | 2021 |
+| 1005 | Tegia Sura | Falera | 1994 | 2021 |
+| 1011 | Cavarschons | Falera | 1996 | 2021 |
+| 1014 | Ladiral | Breil/Brigels | 2021 |  |
+| 1023 | Alp da Rueun | Ilanz/Glion | 2021 |  |
+| 1028 | Lag digl Oberst | Falera, Laax | 1994 | 2021 |
+| 1030 | Cuolms da Breil | Breil/Brigels | 1994 | 2021 |
+| 1033 | Alp Dado Sut | Breil/Brigels | 2021 |  |
+| 1036 | Alp Dado Sura | Breil/Brigels | 1994 | 2021 |
+| 1039 | Val Frisal | Breil/Brigels | 1996 | 2021 |
+| 1040 | Affeier/Pifal | Obersaxen Mundaun | 1998 | 2021 |
+| 1043 | Cuolm Sura | Obersaxen Mundaun | 1998 | 2021 |
+| 1046 | Prau Mitgiert | Obersaxen Mundaun | 1994 | 2021 |
+| 1048 | Moore nordwestlich Plitsches | Obersaxen Mundaun | 1994 | 2021 |
+| 1050 | Paliu Marscha | Ilanz/Glion | 1998 | 2021 |
+| 1053 | Bosch | Ilanz/Glion | 1994 | 2021 |
+| 1054 | Ruschneras | Ilanz/Glion, Obersaxen Mundaun | 1998 | 2021 |
+| 1057 | Ligneida | Ilanz/Glion | 1998 | 2021 |
+| 1060 | Cuolm Sura | Ilanz/Glion, Safiental | 1994 | 2021 |
+| 1062 | Alp Nova | Obersaxen Mundaun | 1994 | 2021 |
+| 1064 | Alp Prada | Obersaxen Mundaun | 2021 |  |
+| 1068 | Riederen | Obersaxen Mundaun | 1994 | 2021 |
+| 1069 | Bannwald | Obersaxen Mundaun | 1996 | 2021 |
+| 1070 | Sassli | Obersaxen Mundaun | 2021 |  |
+| 1071 | Wallengaden | Obersaxen Mundaun | 1994 | 2021 |
+| 1073 | Sum Cuolm | Lumnezia, Obersaxen Mundaun | 2021 |  |
+| 1076 | Claveiera | Obersaxen Mundaun | 2021 |  |
+| 1077 | Tschafanna | Obersaxen Mundaun | 1994 | 2021 |
+| 1078 | Stegg | Obersaxen Mundaun | 2021 |  |
+| 1081 | Kartitscha | Obersaxen Mundaun | 1994 | 2021 |
+| 1082 | Gischniga | Obersaxen Mundaun | 2021 |  |
+| 1083 | Wuost | Obersaxen Mundaun | 1994 | 2021 |
+| 1088 | Nordöstlich Lavadinas | Lumnezia | 1996 | 2021 |
+| 1091 | Murtes | Lumnezia | 1994 | 2021 |
+| 1097 | Alp Naul | Obersaxen Mundaun | 2021 |  |
+| 1098 | Alp Nova | Obersaxen Mundaun | 2021 |  |
+| 1100 | Tschantegn | Lumnezia | 2021 |  |
+| 1318 | Rietboden (Tamboalp) | Rheinwald | 1994 | 2021 |
+| 1457 | Isla Sut | Ilanz/Glion | 1996 | 2021 |
+| 1458 | Paliu Musalet | Sagogn, Schluein | 1994 | 2021 |
+| 1626 | Lagh Doss | Mesocco | 1994 | 2021 |
+| 1640 | Bosch de San Remo | Mesocco | 1998 | 2021 |
+| 1643 | Oberalppass | Tujetsch[^72] | 1996 | 1998/21 |
+| 1644 | Tgatlems | Tujetsch | 1994 | 2021 |
+| 1645 | Plaun Pardatsch/<br>Crest Darvun | Tujetsch | 1994 | 2021 |
+| 1648 | Mulinatsch | Tujetsch | 2021 |  |
+| 1651 | Val Val | Tujetsch | 1994 | 2021 |
+| 1653 | Plauncas Cuflegl | Tujetsch | 2021 |  |
+| 1654 | Plidutscha/Trutg Nurschalas | Tujetsch | 1994 | 2021 |
+| 1655 | Prau Mulins | Tujetsch | 2021 |  |
+| 1659 | Liets | Tujetsch | 1994 | 2021 |
+| 1664 | Palius | Medel (Lucmagn) | 1994 | 2021 |
+| 1668 | Stavel da Maighels | Tujetsch | 1994 | 2021 |
+| 1672 | Alp Tuma | Tujetsch | 1994 | 2021 |
+| 1688 | Riedboden | Vals | 1994 | 2021 |
+| 1694 | Tgiern Grond | Trun | 1994 | 2021 |
+| 1695 | Alp Nadels | Trun | 1994 | 2021 |
+| 1696 | Sontga Brida | Trun | 2021 |  |
+| 1697 | Alp Nadéls Daden | Trun | 2021 |  |
+| 1699 | Rossbodensee | Obersaxen Mundaun | 1996 | 2021 |
+| 1701 | Vorderalp | Obersaxen Mundaun | 2021 |  |
+| 1702 | Vorderalp | Obersaxen Mundaun | 2021 |  |
+| 1704 | Stavels Veders | Medel (Lucmagn) | 1994 | 2021 |
+| 1705 | Alp Sura | Medel (Lucmagn) | 2021 |  |
+| 1715 | Crap la Crusch | Lumnezia[^73] | 1994 | 2021 |
+| 1946 | Alp Sura | Ferrera | 1994 | 2021 |
+| 1948 | Plan da Niemet | Ferrera | 2021 |  |
+| 1954 | Gletti/Hubelboda | Avers | 1994 | 2021 |
+| 1955 | Groussa Steina | Avers | 2021 |  |
+| 1956 | Plattner Berga | Avers | 1994 | 2021 |
+| 1958 | Oberplatta | Avers | 2021 |  |
+| 1959 | Alp Platta | Avers | 2021 |  |
+| 1963 | Alp Anarosa I | Casti-Wergenstein | 1994 | 2021 |
+| 1964 | Faschas | Casti-Wergenstein, Mathon | 2021 |  |
+| 1965 | Faschas | Mathon | 2021 |  |
+| 1969 | Alp Stierva, Sigliots | Albula/Alvra | 1994 | 2021 |
+| 1975 | Schatschas | Albula/Alvra, Surses | 1994 | 2021 |
+| 1980 | Alp Anarosa II | Casti-Wergenstein | 1994 | 2021 |
+| 1984 | Som igls Mellens | Surses | 2021 |  |
+| 1994 | Caritsch | Andeer | 2021 |  |
+| 2013 | Farreras/Scargneras | Surses | 1998 | 2021 |
+| 2036 | Hüttatobel | Safiental | 2021 |  |
+| 2040 | Pascuminer See/Bischolsee | Flerden | 2021 |  |
+| 2042 | Salignas/Combras | Cazis, Flerden | 1998 | 2021 |
+| 2045 | Glaspass | Tschappina | 1994 | 2021 |
+| 2059 | Engi | Safiental | 1994 | 2021 |
+| 2072 | Chilchalp | Rheinwald | 1994 | 2021 |
+| 2077 | Lais da Flix | Surses | 2021 |  |
+| 2078 | Tgeps | Surses | 2021 |  |
+| 2082 | Lai Neir | Surses | 1998 | 2021 |
+| 2085 | Alp Flix | Surses | 1994 | 2021 |
+| 2086 | Tga d’Meir | Surses | 1994 | 2021 |
+| 2089 | Son Roc | Surses | 1994 | 2021 |
+| 2090 | Paleis | Surses | 2021 |  |
+| 2094 | Val Savriez | Surses | 1994 | 2021 |
+| 2097 | Muttariel | Surses | 1994 | 2021 |
+| 2100 | Ransung | Surses | 1994 | 2021 |
+| 2101 | Alp Ses | Surses | 1994 | 2021 |
+| 2102 | Val da Natons | Surses | 1994 | 2021 |
+| 2112 | Culmanets | Surses | 2021 |  |
+| 2122 | Barscheinz | Surses | 1994 | 2021 |
+| 2130 | Jufer Alpa | Avers | 1994 | 2021 |
+| 2135 | Alp Tgavretga | Surses | 1994 | 2021 |
+| 2141 | Am Eva dal Sett | Surses | 1994 | 2021 |
+| 2145 | Mot Scalotta | Surses | 1994 | 2021 |
+| 2148 | Cuolmens | Surses | 1996 | 2021 |
+| 2151 | Tgavretga | Surses | 1996 | 2021 |
+| 2156 | Passo del Maloja/<br>Aira da la Palza | Bregaglia | 1994 | 2021 |
+| 2157 | Palü | Bregaglia | 2021 |  |
+| 2214 | Prada da Tuoi | Scuol | 1994 | 2021 |
+| 2215 | Prümarans | Scuol | 1994 | 2021 |
+| 2217 | Clavadeler Berg | Davos | 1994 | 2021 |
+| 2222 | Plansena | Poschiavo | 1998 | 2021 |
+| 2225 | Munt da San Franzesch | Poschiavo | 1994 | 2021 |
+| 2231 | Salèt | Valsot | 2021 |  |
+| 2237 | Plan Nai/Marangun | Valsot | 1994 | 2021 |
+| 2240 | Suot l’Ova | Sils im Engadin/Segl | 2021 |  |
+| 2241 | Güvè/Crasta | Sils im Engadin/Segl | 1994 | 2021 |
+| 2242 | Muotta da Güvè/Chantunatsch | Bregaglia, Sils im <br>Engadin/Segl | 1994 | 2021 |
+| 2243 | Chalcheras | Sils im Engadin/Segl | 1994 | 2021 |
+| 2250 | Val Fedoz | Bregaglia | 1994 | 2021 |
+| 2257 | Val Fex, Alp Suot | Sils im Engadin/Segl | 1994 | 2021 |
+| 2264 | Val Madris, Preda | Bregaglia | 1998 | 2021 |
+| 2269 | Palü Granda | Poschiavo | 1994 | 2021 |
+| 2279 | Pè d’Munt/Pradè | Samedan | 1998 | 2021 |
+| 2284 | Lej da Staz | Celerina/Schlarigna | 1994 | 2021 |
+| 2285 | God da Staz | Celerina/Schlarigna | 1998 | 2021 |
+| 2286 | Choma Suot-Palüd Chapè | Celerina/Schlarigna | 1998 | 2021 |
+| 2288 | Alp Giop | St. Moritz | 2021 |  |
+| 2291 | Palüd Lungia | Silvaplana | 2021 |  |
+| 2360 | Alp Neaza | Andeer | 1994 | 2021 |
+| 2361 | Plan Palé | Zillis-Reischen | 1994 | 2021 |
+| 2364 | Alp Tobel | Andeer, Ferrera | 1994 | 2021 |
+| 2365 | Lambegn | Andeer, Ferrera | 1994 | 2021 |
+| 3694 | Alp de Mem | San Vittore | 2021 |  |
+| 3698 | Plaun Segnas Sut | Flims | 1996 | 2021 |
+| 6205 | Zember da Palüd Marscha | Samedan | 2021 |  |
+| 6206 | Alp Buffalora | Val Müstair | 2021 |  |
+| 6207 | Gadenstatt | Churwalden | 2021 |  |
+| 6208 | Surent Pascul | Bever | 2021 |  |
+| 6209 | Val da Pila | Bregaglia | 2021 |  |
+| 6210 | Cad’Maté | Bregaglia | 2021 |  |
+| 6211 | Duranna | Conters im Prättigau | 2021 |  |
+| 6212 | Berghaus | Klosters-Serneus | 2021 |  |
+| 6213 | Midada Sut | Ilanz/Glion | 2021 |  |
+| 6215 | Pardé Pign | Tujetsch | 2021 |  |
+| 6216 | Bultger | Mathon | 2021 |  |
+| 6217 | Gadenstatt | Seewis im Prättigau | 2021 |  |
 |  | Cantone di Argovia |  |  |  |
 | 5 | Rüssmatte Jonen | Jonen | 1994 | 2017 |
 | 304 | Birriweiher-Vordererlen | Aristau, Merenschwand | 2017 |  |
@@ -1517,6 +1519,8 @@ Allegato 1
 
 Allegato 2
 
+...
+
 Allegato 3
 
 ...
@@ -1527,7 +1531,7 @@ Allegato 3
 [^4]: Nuovo testo giusta il n. I dell’O del 29 set. 2017, in vigore dal 1° nov. 2017 (RU 2017 5325).
 [^5]: RS 170.512
 [^6]: www.bafu.admin.ch > Temi > Biodiversità > Informazioni per gli specialisti > Misure > Infrastruttura ecologica > Biotopi d’importanza nazionale > Paludi
-[^7]: Nuovo testo giusta il n. 2 dell’all. 6 all’O del 5 giu. 2015 sui prodotti chimici, in vigore dal 1° lug. 2015 (RU 2015 1903).
+[^7]: Nuovo testo giusta l’all. 6 n. 2 dell’O del 5 giu. 2015 sui prodotti chimici, in vigore dal 1° lug. 2015 (RU 2015 1903).
 [^8]: RS 813.11
 [^9]: RS 813.12
 [^10]: RS 700
@@ -1536,7 +1540,7 @@ Allegato 3
 [^13]: RS 451.1
 [^14]: Nuovo testo giusta l’art. 18 n. 1 dell’O del 13 gen. 2010 sui prati secchi, in vigore dal 1° feb. 2010 (RU 2010 283).
 [^15]: RS 910.13
-[^16]: Introdotto dall’art. 18 n. 1 dell’O del 13 gen. 2010 sui prati secchi (RU 2010 283). Nuovo testo giusta il n. 4 dell’all. 9 all’O del 23 ott. 2013 sui pagamenti diretti, in vigore dal 1° gen. 2014 (RU 2013 4145).
+[^16]: Introdotto dall’art. 18 n. 1 dell’O del 13 gen. 2010 sui prati secchi (RU 2010 283). Nuovo testo giusta l’all. 9 n. 4 dell’O del 23 ott. 2013 sui pagamenti diretti, in vigore dal 1° gen. 2014 (RU 2013 4145).
 [^17]: Abrogato dal n. I dell’O del 25 feb. 2004, con effetto dal 1° mag. 2004 (RU 2004 1799).
 [^18]: In vigore dal 1° feb. 1996.
 [^19]: FF 1991 III 897
