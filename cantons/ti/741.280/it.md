@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "741.280"
 title: "Decreto esecutivo concernente le condizioni per l’ottenimento degli incentivi per l’acquisto di automobili totalmente elettriche e per l’installazione di stazioni di ricarica a domicilio e presso datori di lavoro"
 lang: "it"
-version: "2021-03-12"
-source: "https://www.lexfind.ch/tolv/200579/it"
+version: "2021-07-02"
+source: "https://www.lexfind.ch/tolv/207522/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23515"
 format: "pdf"
 ---
@@ -12,9 +12,9 @@ format: "pdf"
 741.280
 
 Decreto esecutivo
-concernente le condizioni per l’ottenimento degli incentivi per l’acquisto
-di automobili totalmente elettriche e per l’installazione di stazioni di ricarica
-a domicilio e presso datori di lavoro
+concernente le condizioni per l’ottenimento degli incentivi per l’acquisto di
+automobili totalmente elettriche e per l’installazione di stazioni di ricarica a
+domicilio e presso datori di lavoro
 (del 19 giugno 2019)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
@@ -34,15 +34,15 @@ Il presente decreto fissa la ripartizione del credito quadro e regola le condizi
 modalità per la concessione degli incentivi cantonali per l’acquisto di automobili totalmente elettriche
 e l’installazione di stazioni di ricarica per automobili elettriche a domicilio e presso datori di lavoro.
 Ripartizione del credito quadro
-Art. 2
+Art. 21
 Per i provvedimenti di cui all’art. 1 l’importo disponibile di 3’000’000 di franchi è così
 ripartito:
 –
 incentivi per l’acquisto di automobili totalmente elettriche
-2,5 Mio
+2,6 Mio
 –
 incentivi per l’installazione di stazioni di ricarica per
-0,5 Mio
+0,4 Mio
 automobili elettriche a domicilio e presso datori di lavoro
 Capitolo secondo
 Autorità competenti e procedura
@@ -65,16 +65,18 @@ informazioni e dalla documentazione richiesta, sono determinate dalla data del t
 Capitolo terzo
 Condizioni e ammontare degli incentivi
 Acquisto di automobili totalmente elettriche
+
+1
+
+Art. modificato dal DE 30.6.2021; in vigore dal 2.7.2021 - BU 2021, 198.
+1
+
+741.280
 1Per l’acquisto di automobili totalmente elettriche è concesso un incentivo forfettario di
 Art. 5
 2’000 franchi. Per automobile fa stato la denominazione ufficiale del genere di veicolo indicato al
 punto 19 della licenza di circolazione.
-1
-
-741.280
-2L’erogazione
-
-dell’incentivo di cui al cpv. 1 è vincolata all’acquisto dell’automobile presso
+2L’erogazione dell’incentivo di cui al cpv. 1 è vincolata all’acquisto dell’automobile presso
 concessionari ufficiali con sede in Ticino. Fanno eccezione le automobili acquistate da importatori
 che non dispongono di concessionari ufficiali con sede in Ticino.
 3L’erogazione dell’incentivo di cui al cpv. 1 è subordinata alla disponibilità del credito quadro di cui
@@ -99,10 +101,11 @@ nome per un periodo di almeno 6 mesi.
 13La richiesta d’incentivo va inoltrata alla SPAAS tramite l’apposito formulario al più tardi 30 giorni
 dopo l’immatricolazione dell’automobile, allegando copia della licenza di circolazione e della fattura
 indicante l’avvenuto premio di 2’000 franchi sul prezzo ufficiale svizzero di listino ai sensi del cpv. 4.
+
 Stazioni di ricarica per automobili elettriche
 1Per l’installazione in Ticino di una stazione di ricarica per automobili elettriche a
 Art. 6
-domicilio o presso datori di lavoro è concesso un incentivo forfettario di 500 franchi.1
+domicilio o presso datori di lavoro è concesso un incentivo forfettario di 500 franchi.2
 2L’erogazione dell’incentivo di cui al cpv. 1 è subordinata alla disponibilità del credito quadro di cui
 all’art. 2.
 3L’incentivo di cui al cpv. 1 è concesso a datori di lavoro solo se la stazione di ricarica elettrica è
@@ -127,20 +130,22 @@ cui all’art. 5 cpv. 13.
 lavoro installate prima dell’entrata in vigore del presente decreto possono essere accettate
 unicamente se sono rispettati i termini di cui all’art. 6 cpv. 8.
 Entrata in vigore
-1Il presente decreto esecutivo è pubblicato nel Bollettino ufficiale delle leggi ed entra
-Art. 8
-immediatamente in vigore.2
-2Esso decade con l’esaurimento del credito.
-1
+
 2
 
 2
 
 Cpv. modificato dal DE 10.3.2021; in vigore dal 12.3.2021 - BU 2021, 88.
-Entrata in vigore: 25 giugno 2019 - BU 2019, 237.
 
 741.280
+1Il presente decreto esecutivo è pubblicato nel Bollettino ufficiale delle leggi ed entra
+Art. 8
+immediatamente in vigore.3
+2Esso decade con l’esaurimento del credito.
 
 Pubblicato nel BU 2019, 237.
 
+3
+
+Entrata in vigore: 25 giugno 2019 - BU 2019, 237.
 3
