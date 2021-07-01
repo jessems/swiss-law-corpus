@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "182.10"
 title: "Kirchenordnung der Römisch-katholischen Körperschaft des Kantons Zürich"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/133203/de"
+version: "2021-07-02"
+source: "https://www.lexfind.ch/tolv/207591/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23725"
 format: "pdf"
 ---
@@ -817,10 +817,8 @@ Vom Regierungsrat genehmigt am 25. November 2009.
 8 LS 180.1.
 9 LS 182.25.
 10 LS 182.60.
-11 Fassung gemäss B vom 7. April 2011 (OS 67, 396). In Kraft seit 1. Oktober
-2012.
-12 Fassung gemäss B vom 16. Juni 2011 (OS 67, 398). In Kraft seit 1. Oktober
-2012.
+11 Fassung gemäss B vom 7. April 2011 (OS 67, 396). In Kraft seit 1. Oktober 2012.
+12 Fassung gemäss B vom 16. Juni 2011 (OS 67, 398). In Kraft seit 1. Oktober 2012.
 13 Fassung gemäss B vom 6. Dezember 2012 (OS 68, 207). In Kraft seit 1. Juni
 2013.
 14 Die Gemeinde Bertschikon wurde nach dem Zusammenschluss mit der Gemeinde Wiesendangen auf 1. Januar 2014 aus der Liste entfernt.
@@ -861,6 +859,7 @@ mit der Gemeinde Wädenswil auf 1. Januar 2019 aus der Liste entfernt.
 28 Die Kirchgemeinde Hirzel-Schönenberg-Hütten wurde nach dem Zusammenschluss der Politischen Gemeinden Horgen bzw. Wädenswil auf den 1. Januar
 2020 aufgelöst und der entsprechenden Kirchgemeinde zugeordnet (OS 74, 565;
 ABl 2019-10-11). In Kraft seit 1. Januar 2020.
+29 Fassung gemäss B vom 17. Juni 2021 (ABl 2021-07-02). In Kraft seit 2. Juli 2021.
 1. 1. 20 - 107
 
 19
@@ -1017,12 +1016,6 @@ Pfäffikon
 
 Fehraltorf, Hittnau, Pfäffikon, Russikon
 
-Pfungen
-
-Berg a. I., Buch a. I., Dättlikon, Dorf,
-Flaach, Henggart, Neftenbach,
-Pfungen, Volken
-
 Regensdorf
 
 Boppelsen, Buchs, Dällikon, Dänikon,
@@ -1035,9 +1028,8 @@ Rheinau
 Richterswil
 
 Richterswil
-14
 
-Rickenbach-Seuzach
+Rickenbach-Seuzach14
 
 Altikon, Dägerlen, Dinhard, Ellikon
 a. d. Th., Elsau, Hettlingen, Rickenbach,
@@ -1055,13 +1047,19 @@ Bubikon (Gemeindeteil Bubikon),
 Dürnten, Rüti
 
 Schlieren
+St. Petrus Embrachertal
 
 Schlieren
-
-St. Petrus Embrachertal17
+17
 
 Embrach, Freienstein-Teufen, Lufingen,
 Oberembrach, Rorbas
+
+St. Pirminius Pfungen29
+
+Berg a. I., Buch a. I., Dättlikon, Dorf,
+Flaach, Henggart, Neftenbach,
+Pfungen, Volken
 
 Stäfa
 
