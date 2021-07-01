@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "922.110"
 title: "Regolamento sulla caccia e la protezione dei mammiferi e degli uccelli selvatici"
 lang: "it"
-version: "2020-08-01"
-source: "https://www.lexfind.ch/tolv/189663/it"
+version: "2021-07-02"
+source: "https://www.lexfind.ch/tolv/207523/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21482"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ vista la legge sulla caccia e la protezione dei mammiferi e degli uccelli selvat
 1990 (di seguito LCC);
 richiamate la legge federale sulla caccia e la protezione dei mammiferi e degli uccelli selvatici del
 20 giugno 1986 (LCP) e l’ordinanza sulla caccia e la protezione dei mammiferi e degli uccelli selvatici
-del 29 febbraio 1988 (OCP);1
+del 29 febbraio 1988 (OCP),1
 decreta:
 Capitolo I
 Norme generali
@@ -64,7 +64,7 @@ con l’ambiente circostante, rispettando la struttura naturale delle singole po
 3Esse fissano gli strumenti più appropriati (controllo degli abbattimenti, periodi di protezione,
 ripopolamenti o altro) per il conseguimento degli obiettivi stabiliti.
 4A questo scopo il Dipartimento provvede ad eseguire:
-a) censimenti regolari della selvaggina,
+a) censimenti regolari della selvaggina;
 1
 
 Ingresso modificato dal R 10.7.2019; in vigore dal 15.8.2019 - BU 2019, 255.
@@ -127,7 +127,7 @@ Art. 12
 formulario ufficiale all’Ufficio del Veterinario cantonale.
 a) Autorizzazioni
 2Questo decide, sentito il preavviso dell’Ufficio della caccia e della pesca, nei casi contemplati
-contemporaneamente dall’art. 25 LCC e dall’art. 12 del Regolamento di applicazione alla Legge
+contemporaneamente dall’art. 25 LCC e dall’art. 12 del regolamento di applicazione alla legge
 cantonale sulla protezione degli animali.
 Art. introdotto dal R 11.7.2017; in vigore dal 15.8.2017 - BU 2017, 203.
 Cpv. modificato dal R 8.7.2015; in vigore dal 15.8.2015 - BU 2015, 421.
@@ -209,7 +209,7 @@ Lett. modificata dal R 10.7.2019; in vigore dal 15.8.2019 - BU 2019, 255.
 3
 
 922.110
-Art. 199 1La tessera d’identità cacciatore va richiesta all’Ufficio della caccia e della pesca;
+Art. 199 1La tessera d’identità cacciatore va richiesta all’Ufficio della caccia e della pesca.
 2L’autorizzazione annuale e la copia del presente regolamento devono essere richiesti al Municipio
 del comune di domicilio; per i richiedenti dimoranti o domiciliati fuori Cantone, all’Ufficio della caccia
 e della pesca.
@@ -223,7 +223,7 @@ b) per l’autorizzazione annuale:
 - la ricevuta di versamento del premio attestante la copertura assicurativa ai sensi dell’art. 14
 OCP;
 - la prova d’aver pagato la tassa d’affiliazione alla Federazione di caccia ticinese, oppure la
-tassa supplementare di fr. 60.- al Dipartimento.
+tassa supplementare di fr. 80.- al Dipartimento.11
 c) Tasse
 2La tassa è fissata in fr. 50.- per il rilascio della tessera d’identità cacciatore e dalla LCC per la
 domanda di autorizzazione annuale.
@@ -237,20 +237,20 @@ dell’apertura della caccia.
 Sostituzione della patente
 a) Autorità
 (LCC art. 5)
-Art. 2211 1Per la sostituzione della tessera d’identità cacciatore e dell’autorizzazione annuale è
+Art. 2212 1Per la sostituzione della tessera d’identità cacciatore e dell’autorizzazione annuale è
 competente l’Ufficio della caccia e della pesca.
 2Viene percepita una tassa di fr. 50.- per ogni documento sostituito.
 3…
 b) Perdita
-Art. 2312 1In caso di perdita:
+Art. 2313 1In caso di perdita:
 a) della tessera d’identità cacciatore, il cacciatore è autorizzato a servirsi di un documento di
-legittimazione valido;13
+legittimazione valido;14
 b) dell’autorizzazione annuale e relativo foglio di controllo o del duplicato del foglio di controllo, il
 cacciatore deve darne immediata comunicazione all’Ufficio della caccia e della pesca.
 2In caso di perdita dell’autorizzazione annuale e relativo foglio di controllo, il cacciatore può
 esercitare la caccia solo con l’autorizzazione provvisoria che va richiesta, previa presentazione della
 tessera d’identità cacciatore, all’Ufficio della caccia e della pesca o al posto di controllo di Gudo
-durante il periodo venatorio di caccia alta.14
+durante il periodo venatorio di caccia alta.15
 Esami di abilitazione
 Art. 24
 Il Consiglio di Stato disciplina con separato regolamento:
@@ -261,11 +261,12 @@ d) i compiti della Commissione esaminatrice.
 Art. modificato dal R 10.7.2019; in vigore dal 15.8.2019 - BU 2019, 255.
 Art. modificato dal R 10.7.2019; in vigore dal 15.8.2019 - BU 2019, 255; precedente modifica: BU 2008,
 473.
-11 Art. modificato dal R 10.7.2019; in vigore dal 15.8.2019 - BU 2019, 255; precedente modifica: BU 2016,
+11 Lett. modificata dal R 30.6.2021; in vigore dal 2.7.2021 - BU 2021, 198.
+12 Art. modificato dal R 10.7.2019; in vigore dal 15.8.2019 - BU 2019, 255; precedente modifica: BU 2016,
 351.
-12 Art. modificato dal R 8.7.2015; in vigore dal 15.8.2015 - BU 2015, 421.
-13 Lett. modificata dal R 10.7.2019; in vigore dal 15.8.2019 - BU 2019, 255.
-14 Cpv. modificato dal R 10.7.2019; in vigore dal 15.8.2019 - BU 2019, 255.
+13 Art. modificato dal R 8.7.2015; in vigore dal 15.8.2015 - BU 2015, 421.
+14 Lett. modificata dal R 10.7.2019; in vigore dal 15.8.2019 - BU 2019, 255.
+15 Cpv. modificato dal R 10.7.2019; in vigore dal 15.8.2019 - BU 2019, 255.
 9
 
 10
@@ -273,6 +274,7 @@ Art. modificato dal R 10.7.2019; in vigore dal 15.8.2019 - BU 2019, 255; precede
 4
 
 922.110
+
 Capitolo III
 Esercizio della caccia
 Specie cacciabili
@@ -286,7 +288,7 @@ camoscio (Rupicapra rupicapra)
 cinghiale (Sus scrofa)
 marmotta (Marmota marmota)
 volpe (Vulpes vulpes)
-tasso (Meles meles)15
+tasso (Meles meles)16
 b) caccia bassa:
 mammiferi
 volpe (Vulpes vulpes)
@@ -307,7 +309,7 @@ cornacchia nera (Corvus corone corone)
 cornacchia grigia (Corvus corone cornix)
 corvo imperiale (Corvus corax)
 germano reale (Anas platyrhynchos)
-cormorano (Phalacrocorax carbo)16
+cormorano (Phalacrocorax carbo)17
 c) caccia acquatica:
 alzavola (Anas crecca)
 germano reale (Anas platyrhynchos)
@@ -316,9 +318,9 @@ moretta (Aythya fuligula)
 folaga (Fulica atra)
 Numero massimo e genere dei capi e periodi
 2Il numero massimo e il genere dei capi, nonché i periodi, sono stabiliti dall’art. 42 del presente
-Regolamento.
+regolamento.
 Caccia tardo autunnale al cervo e al capriolo
-(LCC art. 17)17
+(LCC art. 17)
 Art. 2618 In caso di necessità l’Ufficio della caccia e della pesca può autorizzare la caccia tardo
 autunnale al cervo e al capriolo, fissandone le condizioni e le modalità di attuazione.
 Caccia invernale al cinghiale
@@ -330,10 +332,9 @@ Caccia speciale alla volpe
 Lett. modificata dal R 8.7.2014; in vigore dal 15.8.2014 - BU 2014, 403.
 Lett. modificata dal R 10.7.2019; in vigore dal 15.8.2019 - BU 2019, 255; precedente modifica: BU 2012,
 348.
-17 Nota marginale modificata dal R 10.7.2013; in vigore dal 31.8.2013 - BU 2013, 346.
 18 Art. modificato dal R 10.7.2013; in vigore dal 31.8.2013 - BU 2013, 346.
-15
 16
+17
 
 5
 
@@ -355,7 +356,7 @@ indelebile.
 In caso d’errore d’iscrizione, la correzione è ammessa unicamente previa autorizzazione
 rilasciata da un guardacaccia o dall’Ufficio della caccia e della pesca;21
 b) Presentare ai posti di controllo entro 24 ore dall’abbattimento i cervi, i camosci, i caprioli e i
-cinghiali;
+cinghiali, salvo le eccezioni previste all’art. 31 cpv. 3;22
 c) Qualora affidi a terze persone il trasporto a valle o il controllo dell’animale da lui abbattuto, egli
 deve consegnare assieme al capo di selvaggina il duplicato del foglio di controllo con iscritte
 tutte le catture effettuate sino a quel momento;
@@ -366,62 +367,73 @@ e) Per i capi da autodenunciare:
 ai posti di controllo entro 24 ore;
 - caccia bassa e caccia acquatica:
 segnalarli immediatamente all’Ufficio della caccia e della pesca o a un agente della polizia
-della caccia i quali provvederanno al sequestro;22
+della caccia i quali provvederanno al sequestro;23
 f) Inviare sia il foglio di controllo che il duplicato all’Ufficio della caccia e della pesca entro 15
 giorni dalla chiusura della categoria di caccia corrispondente.
 2L’Ufficio della caccia e della pesca, d’intesa con l’Ufficio del Veterinario cantonale, definisce i criteri
-per i capi sanitari da bonificare ai cacciatori.23
+per i capi sanitari da bonificare ai cacciatori.24
 b) Posti di controllo
 Art. 30
 I posti di controllo, per le diverse specie da presentare, con i relativi giorni ed orari di
 apertura, vengono fissati annualmente dall’Ufficio della caccia e della pesca nell’autorizzazione
 annuale di caccia.
 c) Termine e modalità di controllo
-Art. 3124 1Le femmine allattanti di cervo devono essere portate al posto di controllo con il loro
+Art. 3125 1Le femmine allattanti di cervo devono essere portate al posto di controllo con il loro
 cerbiatto entro 24 ore dall’abbattimento del piccolo.
-2I cervi e i cinghiali abbattuti il 13 e 27 settembre devono essere sottoposti al controllo entro la
-mattina del giorno seguente.25
-3…
-Messa in commercio e consumo
+2I cervi e i cinghiali abbattuti il 18 e il 28 settembre devono essere sottoposti al controllo entro la
+mattina del giorno seguente.26
+3I cervi maschi adulti (cerbiatti e fusoni esclusi) catturati dal 4 al 14 settembre sono esentati
+dall’essere presentati al posto di controllo a condizione che il cacciatore ne esegua la registrazione
 Art. modificato dal R 10.7.2013; in vigore dal 31.8.2013 - BU 2013, 346; precedente modifica: BU 2010,
 263.
 20 Art. modificato dal R 8.7.2015; in vigore dal 15.8.2015 - BU 2015, 421.
 21 Lett. modificata dal R 10.7.2019; in vigore dal 15.8.2019 - BU 2019, 255; precedente modifica: BU 2015,
 421-429.
-22 Lett. modificata dal R 8.7.2014; in vigore dal 15.8.2014 - BU 2014, 403.
-23 Cpv. introdotto dal R 12.7.2016; in vigore dal 15.8.2016 - BU 2016, 351.
-24 Art. modificato dal R 12.7.2016; in vigore dal 15.8.2016 - BU 2016, 351; precedenti modifiche: BU 2007,
+22 Lett. modificata dal R 30.6.2021; in vigore dal 2.7.2021 - BU 2021, 198.
+23 Lett. modificata dal R 8.7.2014; in vigore dal 15.8.2014 - BU 2014, 403.
+24 Cpv. introdotto dal R 12.7.2016; in vigore dal 15.8.2016 - BU 2016, 351.
+25 Art. modificato dal R 12.7.2016; in vigore dal 15.8.2016 - BU 2016, 351; precedenti modifiche: BU 2007,
 521; BU 2008, 473; BU 2009, 321; BU 2010, 263; BU 2011, 432; BU 2012, 348; BU 2013, 346; BU 2014,
 403; BU 2015, 421.
-25 Cpv. modificato dal R 1.7.2020; in vigore dal 1.8.2020 - BU 2020, 220; precedenti modifiche: BU 2017,
-203; BU 2018, 266; BU 2019, 255.
+26 Cpv. modificato dal R 30.6.2021; in vigore dal 2.7.2021 - BU 2021, 198; precedenti modifiche: BU 2017,
+203; BU 2018, 266; BU 2019, 255; BU 2020, 220.
 19
 
 6
 
 922.110
-Art. 3226 1Ogni capo di cinghiale abbattuto dev’essere sottoposto al controllo trichinoscopico
+online (secondo la procedura descritta nelle disposizioni al cacciatore dell’Ufficio della caccia e della
+pesca) entro le 12 ore dalla cattura.27
+4I capi di cervo maschio adulto registrati online devono essere:
+–
+contrassegnati dal cacciatore con la marca numerica al più tardi al momento della compilazione
+del formulario online. Il numero di marca deve essere riportato anche nel foglio di controllo e
+nel relativo duplicato nella casella «osservazioni»;
+–
+conservati interi per almeno 24 ore a partire dalla loro registrazione.28
+Messa in commercio e consumo
+Art. 3229 1Ogni capo di cinghiale abbattuto dev’essere sottoposto al controllo trichinoscopico
 prima del consumo.
 2L’Ufficio del Veterinario cantonale può vincolare il consumo delle carni a un controllo sulla
 radioattività.
 3È vietato il consumo di cormorani.
 Art. 33
 
-…27
+…30
 
 Art. 34
 
-…28
+…31
 
 Cani
 a) Uso dei cani
-Art. 3529 1È vietato usare cani nell’esercizio della caccia alta, della caccia tardo autunnale al cervo
+Art. 3532 1È vietato usare cani nell’esercizio della caccia alta, della caccia tardo autunnale al cervo
 e al capriolo e della caccia invernale al cinghiale, fatta eccezione degli speciali cani da traccia che
 possono essere impiegati unicamente per la ricerca della selvaggina ferita, previa comunicazione a
 un agente della polizia della caccia o all’Ufficio della caccia e della pesca.
-2È vietato usare cani segugi nell’esercizio della caccia bassa al disotto dei 1'600 mslm sabato 21,
-domenica 22, sabato 28 e domenica 29 novembre nelle zone dove è aperta la caccia tardo
-autunnale al cervo e al capriolo e la caccia invernale al cinghiale.30
+2È vietato usare cani segugi nell’esercizio della caccia bassa al di sotto dei 1'600 mslm sabato 20,
+domenica 21, sabato 27 e domenica 28 novembre nelle zone dove è aperta la caccia tardo
+autunnale al cervo e al capriolo e la caccia invernale al cinghiale.33
 b) Bandite e zone protette
 Art. 36
 Nelle zone in cui è vietata la caccia (bandite, zone di protezione, ecc.) i cani devono
@@ -440,48 +452,47 @@ agenti della polizia della caccia.
 i cani sotto sorveglianza in zone prestabilite laddove per la selvaggina non sia oggetto di effettivo
 disturbo.
 d) Prova
-Art. 3831 1La prova per i cani da caccia è permessa:
-a) martedì 11, sabato 15, domenica 16, martedì 18, sabato 22 e domenica 23 agosto dalle ore
-7.00 alle ore 17.30 al disotto dei 1'300 mslm;
-b) dal 29 settembre all’11 ottobre il martedì, giovedì, sabato e domenica dalle ore 07.00 alle ore
-17.30;
-c) dal 17 ottobre al 26 novembre nei giorni di martedì, giovedì e sabato negli orari previsti per la
-caccia bassa, fatta eccezione delle zone dove è aperta la caccia tardo autunnale al cervo e al
-capriolo e la caccia invernale al cinghiale, dove la prova è vietata sabato 21 novembre.32
-2Nelle zone chiuse alla caccia e nei campi coltivati la prova dei cani è vietata.
-Art. modificato dal R 12.7.2016; in vigore dal 15.8.2016 - BU 2016, 351; precedente modifica: BU 2007,
+
+Cpv. reintrodotto dal R 30.6.2021; in vigore dal 2.7.2021 - BU 2021, 198.
+Cpv. introdotto dal R 30.6.2021; in vigore dal 2.7.2021 - BU 2021, 198.
+29 Art. modificato dal R 12.7.2016; in vigore dal 15.8.2016 - BU 2016, 351; precedente modifica: BU 2007,
 521.
-27 Art. abrogato dal R 4.7.2018; in vigore dal 15.8.2018 - BU 2018, 266.
-28 Art. abrogato dal R 1.7.2020; in vigore dal 1.8.2020 - BU 2020, 220; precedente modifica: BU 2008,
+30 Art. abrogato dal R 4.7.2018; in vigore dal 15.8.2018 - BU 2018, 266.
+31 Art. abrogato dal R 1.7.2020; in vigore dal 1.8.2020 - BU 2020, 220; precedente modifica: BU 2008,
 473.
-29 Art. modificato dal R 11.7.2017; in vigore dal 15.8.2017 - BU 2017, 203; precedenti modifiche: BU 2007,
+32 Art. modificato dal R 11.7.2017; in vigore dal 15.8.2017 - BU 2017, 203; precedenti modifiche: BU 2007,
 521; BU 2008, 473; BU 2009, 321; BU 2010, 263; BU 2011, 432; BU 2012, 348; BU 2013, 346; BU 2014,
 403; BU 2015, 421; BU 2016, 351.
-30 Cpv. modificato dal R 1.7.2020; in vigore dal 1.8.2020 - BU 2020, 220; precedenti modifiche: BU 2018,
-266; BU 2019, 55.
-31 Art. modificato dal R 10.7.2019; in vigore dal 15.8.2019 - BU 2019, 255; precedenti modifiche: BU 2010,
-263; BU 2011, 432; BU 2012, 348; BU 2013, 346; BU 2014, 403; BU 2015, 421; BU 2016, 351; BU 2017,
-203; BU 2018, 266.
-32 Cpv. modificato dal R 1.7.2020; in vigore dal 1.8.2020 - BU 2020, 220.
-26
+33 Cpv. modificato dal R 30.6.2021; in vigore dal 2.7.2021 - BU 2021, 198; precedenti modifiche: BU 2018,
+266; BU 2019, 55; BU 2020, 220.
+27
+28
 
 7
 
 922.110
+Art. 3834 1La prova per i cani da caccia è permessa:
+a) martedì 10, sabato 14, domenica 15, martedì 17, sabato 21 e domenica 22 agosto dalle ore
+7.00 alle ore 17.30 al di sotto dei 1'300 mslm;
+b) dal 30 settembre al 12 ottobre il martedì, giovedì, sabato e domenica dalle ore 07.00 alle ore
+17.30;
+c) dal 19 ottobre al 25 novembre nei giorni di martedì, giovedì e sabato negli orari previsti per la
+caccia bassa, fatta eccezione delle zone dove è aperta la caccia tardo autunnale al cervo e al
+capriolo e la caccia invernale al cinghiale, dove la prova è vietata sabato 20 novembre.35
+2Nelle zone chiuse alla caccia e nei campi coltivati la prova dei cani è vietata.
 3Tale prova è pure permessa ai proprietari di cani da caccia domiciliati o dimoranti nel Cantone,
-
 abilitati alla caccia, ma non in possesso di un’autorizzazione di caccia bassa.
 Periodi e giorni di caccia
-(LCC art. 16 e 17)33
+(LCC art. 16 e 17)36
 Art. 39
 Periodi e giorni di caccia:
 Giorni di caccia:
 a) caccia alta:
-dal 29 agosto al 13 settembre e dal 23 al 27 settembre, tutti i giorni.34
+dal 4 settembre al 18 settembre e dal 24 al 28 settembre, tutti i giorni.37
 b) caccia bassa:
 dal 16 ottobre al 30 novembre nei giorni di martedì, mercoledì, giovedì, sabato e domenica. Il
 giorno d’apertura la caccia è permessa a tutte le specie cacciabili, mentre in quello di chiusura
-è vietata la caccia alla lepre comune.35
+è vietata la caccia alla lepre comune.38
 c) caccia acquatica:
 dal 15 dicembre al 31 gennaio ad eccezione del lunedì, del mercoledì, e del 25 e 26 dicembre
 (Natale e S. Stefano), del 1° gennaio (Capodanno) e del 6 gennaio (Epifania).
@@ -498,140 +509,149 @@ Orari di caccia
 Art. 41
 a) caccia alta al di sopra dei 400 m di quota:
 –
-dal 29 agosto al 13 settembre dalle ore 05.00 alle ore 19.30;
+dal 4 settembre al 18 settembre dalle ore 06.00 alle ore 20.30;
 –
-dal 23 al 27 settembre dalle ore 05.30 alle ore 19.00;
+dal 24 al 28 settembre dalle ore 06.30 alle ore 20.00;
 b) caccia alta al di sotto dei 400 m di quota:
 –
-dal 29 agosto al 13 settembre dalle ore 05.00 alle ore 09.00 e dalle ore 15.30 alle ore 19.30;
+dal 4 settembre al 18 settembre dalle ore 06.00 alle ore 10.00 e dalle ore 16.30 alle ore 20.30;
 –
-dal 23 al 27 settembre dalle ore 05.30 alle ore 09.00 e dalle ore 15.30 alle ore 19.00;
+dal 24 al 28 settembre dalle ore 06.30 alle ore 10.00 e dalle ore 16.30 alle ore 20.00;
 c) caccia bassa:
 –
-in ottobre dalle ore 07.00 alle ore 17.30;
+dal 16 ottobre al 30 ottobre: dalle ore 08.00 alle ore 18.30;
 –
-in novembre dalle ore 07.30 alle ore 16.30;
+dal 31 ottobre al 30 novembre: dalle ore 07.30 alle ore 16.30;
 d) caccia acquatica:
 –
 in dicembre dalle ore 07.00 alle ore 11.00 e dalle ore 15.30 alle ore 17.30;
 –
-in gennaio dalle ore 07.00 alle ore 11.00 e dalle ore 15.30 alle ore 17.30.36
+in gennaio dalle ore 07.00 alle ore 11.00 e dalle ore 15.30 alle ore 17.30.39
+Art. modificato dal R 10.7.2019; in vigore dal 15.8.2019 - BU 2019, 255; precedenti modifiche: BU 2010,
+263; BU 2011, 432; BU 2012, 348; BU 2013, 346; BU 2014, 403; BU 2015, 421; BU 2016, 351; BU 2017,
+203; BU 2018, 266.
+35 Cpv. modificato dal R 30.6.2021; in vigore dal 2.7.2021 - BU 2021, 198; precedente modifica: BU 2020,
+220.
+36 Nota marginale modificata dal R 10.7.2013; in vigore dal 31.8.2013 - BU 2013, 346.
+37 Lett. modificata dal R 30.6.2021; in vigore dal 2.7.2021 - BU 2021, 198; precedenti modifiche: BU 2013,
+346; BU 2014, 403; BU 2015, 421; BU 2016, 351; BU 2017, 203; BU 2018, 266; BU 2019, 255; BU 2020,
+220.
+38 Lett. modificata dal R 12.7.2011; in vigore dal 31.8.2011 - BU 2011, 432; precedente modifica: BU 2008,
+473.
+39 Cpv. modificato dal R 30.6.2021; in vigore dal 2.7.2021 - BU 2021, 198; precedenti modifiche: BU 2014,
+403; BU 2016, 351; BU 2018, 266; BU 2019, 255; BU 2020, 220.
+34
+
+8
+
+922.110
 2Durante il periodo in cui vige l’ora estiva i summenzionati orari, di inizio e termine caccia, sono
 posticipati di un’ora.
+
 Numero massimo e genere dei capi e periodi
-Art. 4237 1L’Ufficio della caccia e della pesca stabilisce il Piano di abbattimento annuale del
+Art. 4240 1L’Ufficio della caccia e della pesca stabilisce il Piano di abbattimento annuale del
 camoscio, del cervo maschio con palchi senza diramazioni (fusone, 1,5 anni) e del capriolo
 fissandone le modalità di attuazione sull’Autorizzazione annuale di caccia alta.
 2Al cacciatore è permessa la cattura:
 a) Caccia alta:
 1. CAMOSCIO:
 3 capi per cacciatore (dei quali non più di 2 adulti), dei quali al massimo:
-Nota marginale modificata dal R 10.7.2013; in vigore dal 31.8.2013 - BU 2013, 346.
-Lett. modificata dal R 1.7.2020; in vigore dal 1.8.2020 - BU 2020, 220; precedenti modifiche: BU 2013,
-346; BU 2014, 403; BU 2015, 421; BU 2016, 351; BU 2017, 203; BU 2018, 266; BU 2019, 255.
-35 Lett. modificata dal R 12.7.2011; in vigore dal 31.8.2011 - BU 2011, 432; precedente modifica: BU 2008,
-473.
-36 Cpv. modificato dal R 1.7.2020; in vigore dal 1.8.2020 - BU 2020, 220; precedenti modifiche: BU 2014,
-403; BU 2016, 351; BU 2018, 266; BU 2019, 255.
-37 Art. modificato dal R 1.7.2020; in vigore dal 1.8.2020 - BU 2020, 220; precedenti modifiche: BU 2007,
-521; BU 2008, 473; BU 2009, 321; BU 2010, 263; BU 2011, 432; BU 2012, 348; BU 2013, 346; BU 2014,
-403; BU 2015, 421-429; BU 2017, 203; BU 2018, 266; BU 2019, 255.
-33
-34
-
-8
-
-922.110
 –
-
 1 maschio di camoscio di almeno 2,5 anni, sino al raggiungimento della quota stabilita dal Piano
-di abbattimento, il 2 ed eventualmente il 7 e il 10 settembre;
-oppure 1 maschio di camoscio di almeno 2,5 anni dal 29 agosto al 10 settembre per colui che
-ha abbattuto una femmina di camoscio non allattante di almeno 2,5 anni;
+di abbattimento, il 7 ed eventualmente il 13 e il 16 settembre;
+–
+oppure 1 maschio di camoscio di almeno 2,5 anni dal 4 al 16 settembre per colui che ha
+abbattuto una femmina di camoscio non allattante di almeno 2,5 anni;
+–
+oppure 1 maschio di camoscio di almeno 2,5 anni dal 4 al 16 settembre per colui che ha
+abbattuto un camoscio di 1,5 anni (anzello) maschio o femmina dal peso minore o uguale a 10
+kg (capo sanitario);
 –
 2 femmine di camoscio non allattanti di almeno 2,5 anni, sino al raggiungimento della quota
-stabilita dal Piano di abbattimento, dal 29 agosto al 10 settembre;
+stabilita dal Piano di abbattimento, dal 4 al 16 settembre;
 –
 1 camoscio di 1,5 anni (anzello) maschio o femmina, sino al raggiungimento della quota stabilita
-dal Piano di abbattimento, dal 29 agosto al 10 settembre.
-Colui che cattura un maschio di camoscio di almeno 2,5 anni quale primo capo di camoscio
-non ha più diritto al terzo capo di camoscio.
-Colui che cattura un camoscio maschio di 1,5 anni (anzello) con corna superiori ai 15 cm (fa
-stato il corno più corto) non ha più diritto al camoscio maschio di almeno 2,5 anni d’età e
-viceversa.
+dal Piano di abbattimento, dal 4 al 16 settembre.
+Colui che cattura un maschio di camoscio di almeno 2,5 anni quale primo capo di camoscio non ha
+più diritto al terzo capo di camoscio.
+Colui che cattura un camoscio maschio di 1,5 anni (anzello) con corna superiori ai 15 cm (fa stato il
+corno più corto) non ha più diritto al camoscio maschio di almeno 2,5 anni d’età e viceversa.
 2. CAPRIOLO:
 2 capi per cacciatore, dei quali al massimo:
 –
 1 maschio di capriolo di almeno 1,5 anni, sino al raggiungimento della quota stabilita dal Piano
-di abbattimento, il 2 ed eventualmente il 7 e il 10 settembre;
-oppure 1 maschio di capriolo di almeno 1,5 anni dal 29 agosto al 10 settembre per colui che ha
-abbattuto una femmina di capriolo non allattante di almeno 1,5 anni;
+di abbattimento, il 7 ed eventualmente il 13 e il 16 settembre;
 –
-1 femmina di capriolo non allattante di almeno 1,5 anni dal 29 agosto al 10 settembre.
+oppure 1 maschio di capriolo di almeno 1,5 anni dal 4 al 16 settembre per colui che ha abbattuto
+una femmina di capriolo non allattante di almeno 1,5 anni;
+–
+1 femmina di capriolo non allattante di almeno 1,5 anni sino al raggiungimento della quota
+stabilita dal Piano di abbattimento dal 4 al 16 settembre.
 3. CERVO:
 –
-1 maschio con almeno 2 punte su uno dei palchi dal 29 agosto al 13 settembre, ad eccezione
-del maschio con corona su ambedue le stanghe (ossia con tre o più punte sopra il mediano di
-ambedue le aste) che è cacciabile solo sino al 10 settembre;
+1 maschio con almeno 2 punte su uno dei palchi dal 4 al 18 settembre, ad eccezione del
+maschio con corona su ambedue le stanghe (ossia con tre o più punte sopra il mediano di
+ambedue le aste) che è cacciabile solo sino al 15 settembre;
 –
-e 3 femmine non allattanti dal 29 agosto al 13 settembre, inoltre dal 23 al 27 settembre;
+e 3 femmine non allattanti dal 4 al 18 settembre, inoltre dal 24 al 28 settembre;
 –
-e 2 femmine allattanti dal 23 al 27 settembre, a condizione che prima sia stato abbattuto il loro
+e 2 femmine allattanti dal 24 al 28 settembre, a condizione che prima sia stato abbattuto il loro
 cerbiatto nel corso della stessa azione di caccia;
 –
-e 2 cerbiatti (cervi dell’anno) dal 23 al 27 settembre;
+e 2 cerbiatti (cervi dell’anno) dal 24 al 28 settembre;
 –
-e 1 maschio con palchi senza diramazioni (fusone, 1,5 anni) dal 29 agosto al 13 settembre,
-inoltre dal 23 al 27 settembre, sino al raggiungimento della quota stabilita dal Piano di
-abbattimento.
-Colui che cattura una femmina non allattante ha diritto a un secondo maschio con almeno 2
-punte su uno dei palchi dal 29 agosto al 13 settembre, ad eccezione del maschio con corona
-su ambedue le stanghe che è cacciabile solo sino al 10 settembre.
+e 1 maschio con palchi senza diramazioni (fusone, 1,5 anni) dal 4 al 18 settembre, inoltre dal
+24 al 28 settembre, sino al raggiungimento della quota stabilita dal Piano di abbattimento.
+Colui che cattura una femmina non allattante ha diritto a un secondo maschio con almeno 2 punte
+su uno dei palchi dal 4 settembre al 18 settembre, ad eccezione del maschio con corona su
+ambedue le stanghe che è cacciabile solo sino al 15 settembre.
 4. CINGHIALE:
 –
-Numero di capi illimitato dal 29 agosto al 13 settembre, inoltre dal 23 al 27 settembre.
+Numero di capi illimitato dal 4 al 18 settembre, inoltre dal 24 al 28 settembre.
 5. MARMOTTA:
 –
-2 marmotte dal 2 al 3 settembre.
+2 marmotte dal 7 al 9 settembre.
 b) Caccia bassa:
-1. LEPRE (comune e variabile):
+1. LEPRE (comune o variabile):
 2 capi per cacciatore, dei quali al massimo:
 –
-1 lepre comune, cacciabile nei giorni 16, 18, 25 ottobre e 1 novembre;
+1 lepre comune, cacciabile nei giorni 16, 17, 24 e 31 ottobre;
 –
-2 lepri variabili, cacciabili nei giorni 16, 18, 25 ottobre e 1, 8, 14, 15, 22, 30 novembre.
+2 lepri variabili, cacciabili nei giorni 16, 17, 24 e 31 ottobre e 7, 13, 14, 21, 30 novembre.
 2. FAGIANO DI MONTE MASCHIO:
+Art. modificato dal R 30.6.2021; in vigore dal 2.7.2021 - BU 2021, 198; precedenti modifiche: BU 2007,
+521; BU 2008, 473; BU 2009, 321; BU 2010, 263; BU 2011, 432; BU 2012, 348; BU 2013, 346; BU 2014,
+403; BU 2015, 421-429; BU 2017, 203; BU 2018, 266; BU 2019, 255; BU 2020, 220.
+
+40
+
+9
+
+922.110
 –
-3 fagiani di monte maschi, cacciabili nei giorni 16, 18, 25 ottobre e 1, 8, 14, 15, 22, 30 novembre.
+
+3 fagiani di monte maschi, cacciabili nei giorni 16, 17, 24 e 31 ottobre e 7, 13, 14, 21, 30
+novembre.
 3. BECCACCIA:
 –
 15 beccacce dal 16 ottobre al 30 novembre.
 3Per tutte le altre specie elencate all’art. 25 e non menzionate al cpv. 2, il numero di capi è illimitato,
 fatta eccezione per quanto previsto dall’art. 43. Per i periodi vale quanto previsto dall’art. 39.
 Divieti speciali
-Art. 4338 Al cacciatore è vietata l’uccisione:
+Art. 4341 Al cacciatore è vietata l’uccisione:
 a) Caccia alta:
 – del piccolo dell’anno di camoscio e di capriolo;
 – delle femmine allattanti di camoscio e di capriolo;
-– dei cervi e camosci marcati con collare o con marche auricolari.39
+– dei cervi e camosci marcati con collare o con marche auricolari.42
 b) Caccia bassa:
-Art. modificato dal R 9.7.2008; in vigore dal 31.8.2008 - BU 2008, 473; precedente modifica: BU 2007,
-521.
-39 Lett. modificata dal R 10.7.2019; in vigore dal 15.8.2019 - BU 2019, 255; precedenti modifiche: BU
-2009, 321; BU 2010, 263; BU 2011, 432; BU 2012, 348; BU 2014, 403.
-38
-
-9
-
-922.110
 – di più di un capo di lepre comune o di lepre variabile al giorno;
 – della lepre comune e variabile in caso di cattura di un fagiano di monte, di una beccaccia o
 di un fagiano di piano e viceversa;
 – della femmina di fagiano di monte;
 – di più di un capo di fagiano di monte maschio al giorno;
-– del fagiano di monte in pianta.40
+– del fagiano di monte in pianta.43
 Zone aperte alla caccia
-Art. 4441 Zone di caccia:
+Art. 4444 Zone di caccia:
 a) caccia alta:
 1. TUTTE LE SPECIE CACCIABILI:
 A) Nel distretto di Bellinzona la caccia è chiusa all’interno dei seguenti confini: dall’intersezione
@@ -644,7 +664,7 @@ di partenza.
 B) Nel distretto di Vallemaggia la caccia è chiusa all’interno dei seguenti confini: dal ponte di Bietto
 (Comune di Cevio) scende la strada cantonale fino all’altezza della strada sterrata che conduce
 allo stand di tiro, da qui risale il fiume Maggia fino al ponte di Bietto, punto di partenza.
-2. CAMOSCIO:42
+2. CAMOSCIO:45
 Nei distretti di Leventina, Blenio (esclusa la zona del piano), Riviera (esclusa la zona del piano),
 Bellinzona (esclusa la zona del piano), Locarno, Vallemaggia e Lugano (escluso il territorio situato
 a sud del ponte-diga di Melide) fino al raggiungimento degli specifici Piani di abbattimento.
@@ -660,7 +680,22 @@ cantonale fino al ponte di Acquarossa, prosegue per la strada del Satro fino al 
 riprende la cantonale passando per Malvaglia fino al ponte di Loderio (punto di partenza), la
 caccia è permessa unicamente da postazione fissa posta ad un’altezza minima di 2 metri dal
 suolo, il lunedì, martedì, giovedì e venerdì).
-C) Nel distretto di Riviera (nella zona del piano la caccia è permessa unicamente da postazione
+41 Art. modificato dal R 9.7.2008; in vigore dal 31.8.2008 - BU 2008, 473; precedente modifica: BU 2007,
+521.
+42 Lett. modificata dal R 10.7.2019; in vigore dal 15.8.2019 - BU 2019, 255; precedenti modifiche: BU
+2009, 321; BU 2010, 263; BU 2011, 432; BU 2012, 348; BU 2014, 403.
+43 Lett. modificata dal R 10.7.2019; in vigore dal 15.8.2019 - BU 2019, 255.
+44 Art. modificato dal R 10.7.2019; in vigore dal 15.8.2019 - BU 2019, 255; precedenti modifiche: BU 2007,
+521; BU 2008, 473; BU 2009, 321; BU 2010, 263; BU 2011, 432; BU 2012, 348; BU 2013, 346; BU 2014,
+403; BU 2015, 421; BU 2016, 351; BU 2017, 203; BU 2018, 266.
+45 Cifra modificata dal R 1.7.2020; in vigore dal 1.8.2020 - BU 2020, 220.
+
+10
+
+922.110
+C)
+
+Nel distretto di Riviera (nella zona del piano la caccia è permessa unicamente da postazione
 fissa posta ad un’altezza minima di 2 metri dal suolo, il lunedì, martedì, giovedì e venerdì).
 D) Nel distretto di Bellinzona (nella zona del piano, ad eccezione della bandita di caccia N. 48
 Piano di Magadino, la caccia è permessa unicamente da postazione fissa posta ad un’altezza
@@ -679,24 +714,13 @@ C) Nel distretto di Mendrisio, limitatamente sul territorio a sinistra (direzion
 dell’autostrada.
 5. CINGHIALE:
 Su tutto il territorio cantonale, nonché nella bandita di caccia N. 42 Lodano-Maggia.
-Lett. modificata dal R 10.7.2019; in vigore dal 15.8.2019 - BU 2019, 255.
-Art. modificato dal R 10.7.2019; in vigore dal 15.8.2019 - BU 2019, 255; precedenti modifiche: BU 2007,
-521; BU 2008, 473; BU 2009, 321; BU 2010, 263; BU 2011, 432; BU 2012, 348; BU 2013, 346; BU 2014,
-403; BU 2015, 421; BU 2016, 351; BU 2017, 203; BU 2018, 266.
-42 Cifra modificata dal R 1.7.2020; in vigore dal 1.8.2020 - BU 2020, 220.
-40
-41
-
-10
-
-922.110
 Nella zona del piano aperta alla caccia al cervo dei distretti di Blenio, Riviera e Bellinzona, la caccia
 è permessa unicamente da postazione fissa posta ad un’altezza minima di 2 metri dal suolo il lunedì,
 martedì, giovedì e venerdì.
 6. MARMOTTA:
 Su tutto il territorio cantonale ad eccezione dei distretti di Bellinzona, Lugano e Mendrisio. Nel
 distretto di Locarno la caccia è aperta esclusivamente in Valle Verzasca a nord dei confini comunali
-di Mergoscia e Vogorno.43
+di Mergoscia e Vogorno.46
 b) caccia bassa:
 – su tutto il territorio cantonale il martedì, mercoledì, giovedì, sabato e domenica;
 – nel distretto di Bellinzona la caccia è chiusa all’interno dei seguenti confini: dall’intersezione
@@ -710,7 +734,7 @@ Monte Carasso punto di partenza.
 Bietto (Comune di Cevio) scende la strada cantonale fino all’altezza della strada sterrata
 che conduce allo stand di tiro, da qui risale il fiume Maggia fino al ponte di Bietto, punto di
 partenza;
-– la caccia con o senza imbarcazioni sui laghi Verbano e Ceresio è vietata.44
+– la caccia con o senza imbarcazioni sui laghi Verbano e Ceresio è vietata.47
 c) caccia acquatica:
 – sui laghi Verbano e Ceresio a una distanza minima di 100 m dalla riva e dai canneti. Vietati
 gli spari in direzione della terraferma.
@@ -730,15 +754,24 @@ Art. 46
 un sistema di sicurezza funzionante.
 2Il bloccaggio del magazzino delle armi a ripetizione e semiautomatiche non deve essere amovibile
 se non smontando l’arma.
+46
+47
+
+Cifra modificata dal R 4.7.2018; in vigore dal 15.8.2018 - BU 2018, 266.
+Lett. modificata dal R 10.7.2019; in vigore dal 15.8.2019 - BU 2019, 255.
+11
+
+922.110
+
 c) Detenzione
-Art. 4745 1Le armi e le munizioni vanno tenute al proprio domicilio.
+Art. 4748 1Le armi e le munizioni vanno tenute al proprio domicilio.
 2Durante il periodo di caccia il cacciatore le può tenere con sé nei luoghi dove egli soggiorna o
 pernotta. Non è tuttavia autorizzato il deposito incustodito, in particolare in abitazioni secondarie,
 cascine o stalle non raggiungibili con le strade consentite elencate all’art. 50.
 3Durante gli spostamenti con il veicolo a motore il fucile a palla deve essere trasportato nell’apposito
-fodero chiuso.46
+fodero chiuso.49
 d) Impiego
-Art. 4847
+Art. 4850
 
 È vietato portare con sé nell’esercizio della caccia più di un’arma.
 
@@ -747,48 +780,29 @@ Art. 49
 Durante l’esercizio della caccia oltre ai mezzi e metodi ausiliari proibiti dalla legge è
 vietato, senza una specifica autorizzazione rilasciata dall’Ufficio della caccia e della pesca:
 a) cacciare in gruppi composti da più di 4 cacciatori;
-Cifra modificata dal R 4.7.2018; in vigore dal 15.8.2018 - BU 2018, 266.
-Lett. modificata dal R 10.7.2019; in vigore dal 15.8.2019 - BU 2019, 255.
-45 Art. modificato dal R 9.7.2008; in vigore dal 31.8.2008 - BU 2008, 473.
-46 Lett. introdotta dal R 10.7.2019; in vigore dal 15.8.2019 - BU 2019, 255.
-47 Art. modificato dal R 10.7.2007; in vigore dal 31.8.2007 - BU 2007, 521.
-43
-44
-
-11
-
-922.110
-b)
-c)
-d)
-e)
-f)
-g)
-h)
-i)
-l)
-
-la partecipazione attiva alla caccia da parte di persone prive di patente. Nel caso di
+b) la partecipazione attiva alla caccia da parte di persone prive di patente. Nel caso di
 contravvenzione il cacciatore e gli accompagnatori si rendono colpevoli;
-organizzare battute rumorose;
-sezionare la selvaggina uccisa; nonché asportare, sezionare o manomettere i genitali e le
+c) organizzare battute rumorose;
+d) sezionare la selvaggina uccisa; nonché asportare, sezionare o manomettere i genitali e le
 mammelle (ad eccezione dei genitali del cinghiale); nonché manomettere le corna degli
 ungulati;
-portare con sé munizioni proibite, richiami per l’adescamento di selvaggina, apparecchi per
-l’intensificazione della luce residua e fototrappole;48
-far uso di più di 3 cani per cacciatore;
-far uso di radiotrasmittenti o apparecchi Natel a scopo venatorio;
-la presenza di più di 2 persone su ogni singola imbarcazione nell’esercizio della caccia
+e) portare con sé munizioni proibite, richiami per l’adescamento di selvaggina, apparecchi per
+l’intensificazione della luce residua, camere termiche, strumenti d’osservazione con funzioni
+equiparabili e fototrappole;51
+f) far uso di più di 3 cani per cacciatore;
+g) far uso di radiotrasmittenti o apparecchi Natel a scopo venatorio;
+h) la presenza di più di 2 persone su ogni singola imbarcazione nell’esercizio della caccia
 acquatica;
+i)
 l’impiego sui cani di dispositivi a scarica elettrica o che emettono segnali acustici o agiscono
 con sostanze chimiche;
+l)
 l’impiego sui cani da ferma di dispositivi di localizzazione GPS al di sopra dei 1’600 m di quota
-durante i giorni aperti alla caccia al fagiano di monte.49
-
+durante i giorni aperti alla caccia al fagiano di monte.52
 Veicoli a motore, ciclomotori
 a) Trasporto di cacciatori, armi e munizioni
 (LCC art. 20)
-Art. 5050 L’uso di veicoli a motore e di ciclomotori per il trasporto di cacciatori, armi e munizioni è
+Art. 5053 L’uso di veicoli a motore e di ciclomotori per il trasporto di cacciatori, armi e munizioni è
 consentito esclusivamente sulle seguenti strade, fatta eccezione per quanto previsto all’art. 54:
 a) strade nazionali e cantonali, escluse la vecchia Tremola, dal Motto Bartola al confine con il
 Canton Uri;
@@ -811,31 +825,14 @@ Personico/Diga Val d’Ambra;
 9
 Sementina/San Defendente (barriera strada forestale);
 10 Strada agricola N.102 Gudo/Cadenazzo;
-11 Cugnasco/Medoscio/Mti Ditto/Mti Motti;
-12 Brione/Val Resa (località Resa);
-13 Locarno/Monte Brè/S. Bernardo;
-14 Monte Brè/Miranda;
-15 Palagnedra/Bordei;
-16 Brissago/Cavallascio/Mergugno/Cortaccio;
-17 Ronco sopra Ascona/Gruppaldo/Porera (barriera parcheggio forestale);
-18 Vergeletto/Zardin;
-19 Lavertezzo/Sambugaro/Verzöö/Pianvacaresc;
-20 Cavergno/Valle Bavona/S. Carlo (stazione di partenza della funivia per Robiei);
-21 Piano di Peccia: fino all'entrata della galleria della Froda;
-22 Fusio: fino alla diga del Sambuco (barriera piazzale caseggiato OFIMA);
-23 Cadenazzo o S. Antonino/Revöira (piazzale limitrofo agriturismo «La Vigna»);
-24 Carena/Alpe Giumello, fino alla barriera situata in località Monti di Ruscada;
-25 Fontanelle/Borla/Canedo;
-26 Tesserete/Gola di Lago, fino al posteggio pubblico situato all’entrata sud dell’abitato
-di Lelgio (piazzale ex-cava);
-27 Villa Luganese/Monti di Creda;
-28 Cadro/grotto Alpe Vallà;
-29 Lugano/Bré paese;
-30 Novaggio/Alpe Paz;
-Lett. modificata dal R 11.7.2017; in vigore dal 15.8.2017 - BU 2017, 203.
-Lett. modificata dal R 10.7.2019; in vigore dal 15.8.2019 - BU 2019, 255; precedenti modifiche: BU
+Art. modificato dal R 9.7.2008; in vigore dal 31.8.2008 - BU 2008, 473.
+Lett. introdotta dal R 10.7.2019; in vigore dal 15.8.2019 - BU 2019, 255.
+50 Art. modificato dal R 10.7.2007; in vigore dal 31.8.2007 - BU 2007, 521.
+51 Lett. modificata dal R 30.6.2021; in vigore dal 2.7.2021 - BU 2021, 198; precedente modifica: BU 2017,
+203.
+52 Lett. modificata dal R 10.7.2019; in vigore dal 15.8.2019 - BU 2019, 255; precedenti modifiche: BU
 2012, 348; BU 2013, 346.
-50 Art. modificato dal R 4.7.2018; in vigore dal 15.8.2018 - BU 2018, 266; precedenti modifiche: BU 2007,
+53 Art. modificato dal R 4.7.2018; in vigore dal 15.8.2018 - BU 2018, 266; precedenti modifiche: BU 2007,
 521; BU 2008, 473; BU 2012, 348; BU 2014, 403; BU 2015, 421; BU 2015, 453; BU 2016, 351; BU 2017,
 203.
 48
@@ -844,93 +841,120 @@ Lett. modificata dal R 10.7.2019; in vigore dal 15.8.2019 - BU 2019, 255; preced
 12
 
 922.110
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
 
 c)
 d)
 
-31 Mendrisio/Monte Generoso (Bellavista);51
+Cugnasco/Medoscio/Mti Ditto/Mti Motti;
+Brione/Val Resa (località Resa);
+Locarno/Monte Brè/S. Bernardo;
+Monte Brè/Miranda;
+Palagnedra/Bordei;
+Brissago/Cavallascio/Mergugno/Cortaccio;
+Ronco sopra Ascona/Gruppaldo/Porera (barriera parcheggio forestale);
+Vergeletto/Zardin;
+Lavertezzo/Sambugaro/Verzöö/Pianvacaresc;
+Cavergno/Valle Bavona/S. Carlo (stazione di partenza della funivia per Robiei);
+Piano di Peccia: fino all'entrata della galleria della Froda;
+Fusio: fino alla diga del Sambuco (barriera piazzale caseggiato OFIMA);
+Cadenazzo o S. Antonino/Revöira (piazzale limitrofo agriturismo «La Vigna»);
+Carena/Alpe Giumello, fino alla barriera situata in località Monti di Ruscada;
+Fontanelle/Borla/Canedo;
+Tesserete/Gola di Lago, fino al posteggio pubblico situato all’entrata sud dell’abitato
+di Lelgio (piazzale ex-cava);
+27 Villa Luganese/Monti di Creda;
+28 Cadro/grotto Alpe Vallà;
+29 Lugano/Bré paese;
+30 Novaggio/Alpe Paz;
+31 Mendrisio/Monte Generoso (Bellavista);54
 nelle zone dei piani sino a una distanza massima di 50 m dalle strade cantonali;
 tutte le strade normalmente aperte alla circolazione stradale:
-– il 28 agosto (vigilia di caccia alta) dalle ore 07.00 alle ore 24.00;
-– dall’11 al 13 settembre al di fuori dei seguenti orari: dalle ore 05.45 alle ore 09.00 e dalle
-ore 18.00 alle ore 20.30;
-– dal 23 al 27 settembre al di fuori dei seguenti orari: dalle ore 06.15 alle ore 09.00 e dalle ore
-18.00 alle ore 20.00.52
+– il 3 settembre (vigilia di caccia alta) dalle ore 07.00 alle ore 24.00;
+– dal 17 al 18 settembre al di fuori dei seguenti orari: dalle ore 05.45 alle ore 09.00 e dalle ore
+18.00 alle ore 20.30;
+– dal 24 al 28 settembre al di fuori dei seguenti orari: dalle ore 06.15 alle ore 09.00 e dalle ore
+18.00 alle ore 20.00.55
 
 b) Posteggio
-1Il posteggio dei veicoli è consentito in qualsiasi punto delle strade indicate, purché non
-Art. 51
-invada il campo viabile, e a una distanza massima di 50 m. dal ciglio stradale a eccezione dei tratti
-All’Acqua-Nufenen, Airolo-Passo S. Gottardo-confine con il Canton Uri, Campra-Lucomagno dove
-il parcheggio è permesso unicamente a:
+Art. 5156 1Il posteggio dei veicoli è consentito in qualsiasi punto delle strade indicate, purché non
+invada il campo viabile, e a una distanza massima di 50 m dal ciglio stradale.
+2Sui tratti All’Acqua-Nufenen, Airolo-Passo S. Gottardo-confine con il Canton Uri, CampraLucomagno al cacciatore è consentito sia posteggiare il veicolo sia avviarsi per l’esercizio della
+attività venatoria unicamente dai seguenti posteggi (segnalati da appositi cartelli):
+–
 All’Acqua, Alpe di Cruina e Nufenen;
+–
 Airolo, Dross (Motto Bartola), Panorama, Ospizio S. Gottardo;
+–
 Campra, Pian Segno e Lucomagno.
-2I posteggi sono segnalati da appositi cartelli.
 Disturbi
 (LCC art. 24)
 1L’impiego di mezzi meccanici di locomozione (motociclette, ciclomotori, motoslitte, ecc.)
 Art. 52
 al di fuori delle strade carrozzabili è regolamentato nella legge cantonale di applicazione alla
 legislazione federale sulla circolazione stradale e nel relativo regolamento sulle slitte a motore, sui
-veicoli per la preparazione delle piste e sulla circolazione fuori strada.53
+veicoli per la preparazione delle piste e sulla circolazione fuori strada.57
 2Durante tutto l’anno è vietato, senza specifica autorizzazione rilasciata dall’Ufficio della caccia e
 della pesca:
 a) usare i mezzi d’illuminazione artificiali fissi o mobili per l’osservazione della selvaggina;
 b) posare lecche saline;
 c) adescare la selvaggina con richiami o foraggiamenti;
 d) foraggiare la selvaggina;
-e) usare narcotici o sostanze simili.54
+e) usare narcotici o sostanze simili.58
+3È vietato ricercare palchi di cervo dal 15 febbraio al 15 aprile.59
+Lett. modificata dal R 1.7.2020; in vigore dal 1.8.2020 - BU 2020, 220.
+Lett. modificata dal R 30.6.2021; in vigore dal 2.7.2021 - BU 2021, 198; precedenti modifiche: BU 2019,
+255; BU 2020, 220.
+56 Art. modificato dal R 30.6.2021; in vigore dal 2.7.2021 - BU 2021, 198.
+57 Cpv. modificato dal R 9.7.2008; in vigore dal 31.8.2008 - BU 2008, 473.
+58 Cpv. modificato dal R 10.7.2012; in vigore dal 31.8.2012 - BU 2012, 348.
+59 Cpv. introdotto dal R 30.6.2021; in vigore dal 2.7.2021 - BU 2021, 198.
+54
+55
+
+13
+
+922.110
+
 Divieti vari
-Art. 5355 È vietato:
+Art. 5360 È vietato:
 a) esercitare la caccia (cacciatore, preda e traiettoria proiettile) entro un raggio di 50 m dai
 fabbricati abitati, dai campeggi, dall’area dei percorsi vita e dai sentieri naturalistico-didattici.
 Prima di sparare il cacciatore deve accertarsi che la selvaggina sia cacciabile e sia escluso
-qualsiasi pericolo per le persone e la proprietà di terzi;56
+qualsiasi pericolo per le persone e la proprietà di terzi;61
 b) appostarsi e cacciare a meno di 50 m dalle autostrade, dalle ferrovie, dalle strade cantonali
 Campra-Lucomagno, Airolo-Nufenen, Airolo-Passo S. Gottardo-confine Canton Uri, nonché
 esplodere colpi la cui traiettoria sorvola le suddette strade cantonali.
 Per le restanti strade cantonali la distanza minima è pure di 50 m;
 c) sparare da veicoli a trazione fermi o in moto come pure portare armi cariche sugli stessi;
-d) effettuare tiri a distanze superiori ai 250 metri;57
+d) effettuare tiri a distanze superiori ai 250 metri;62
 e) l’uso delle funivie (ad eccezione della Verdasio-Rasa), delle teleferiche, delle funicolari e
 dell’elicottero per il trasporto di cacciatori, armi e munizioni fatta eccezione di quanto previsto
 all’art. 54. L’uso delle funivie, delle teleferiche e delle funicolari è comunque consentito la vigilia
-di caccia alta (28 agosto) dalle ore 07.00 alle ore 24.00 e dall’11 al 13 settembre e dal 23 al 27
-settembre;58
-Lett. modificata dal R 1.7.2020; in vigore dal 1.8.2020 - BU 2020, 220.
-Lett. modificata dal R 1.7.2020; in vigore dal 1.8.2020 - BU 2020, 220; precedente modifica: BU 2019,
-255.
-53 Cpv. modificato dal R 9.7.2008; in vigore dal 31.8.2008 - BU 2008, 473.
-54 Cpv. modificato dal R 10.7.2012; in vigore dal 31.8.2012 - BU 2012, 348.
-55 Art. modificato dal R 12.7.2011; in vigore dal 31.8.2011 - BU 2011, 432; precedente modifica: BU 2009,
-321.
-56 Lett. modificata dal R 10.7.2019; in vigore dal 15.8.2019 - BU 2019, 255.
-57 Lett. modificata dal R 10.7.2019; in vigore dal 15.8.2019 - BU 2019, 255.
-58 Lett. modificata dal R 1.7.2020; in vigore dal 1.8.2020 - BU 2020, 220; precedenti modifiche: BU 2015,
-453; BU 2016, 351; BU 2017, 203; BU 2018, 266; BU 2019, 255.
-51
-52
-
-13
-
-922.110
-f)
-
-usare apparecchi per l’intensificazione della luce residua e/o di camere termiche per
-l’osservazione della selvaggina dal 26 agosto al 30 settembre e dal 10 novembre all’8 febbraio;
-
-g)
-h)
-
-usare fototrappole a scopo venatorio;60
-cacciare il fagiano di monte e la beccaccia senza l’ausilio del cane da ferma, nonché la lepre
-comune e la lepre variabile senza l’ausilio del cane da seguita.61
-
-59
-
-Ricerca e recupero della cacciagione62
-Art. 5463 1Il cacciatore deve, nel limite del possibile, ricercare i capi di selvaggina feriti, facendo
+di caccia alta (3 settembre) dalle ore 07.00 alle ore 24.00 e dal 17 al 18 settembre e dal 24 al
+28 settembre;63
+f) usare apparecchi per l’intensificazione della luce residua e/o di camere termiche per
+l’osservazione della selvaggina dal 2 al 30 settembre e dal 10 novembre all’8 febbraio;64
+g) usare fototrappole a scopo venatorio;65
+h) cacciare il fagiano di monte e la beccaccia senza l’ausilio del cane da ferma, nonché la lepre
+comune e la lepre variabile senza l’ausilio del cane da seguita.66
+Ricerca e recupero della cacciagione
+Art. 5467 1Il cacciatore deve, nel limite del possibile, ricercare i capi di selvaggina feriti, facendo
 capo in caso di necessità a un cane da traccia abilitato, previa comunicazione a un agente della
 polizia della caccia o all’Ufficio della caccia e della pesca.
 2Per il recupero di caprioli, camosci, cervi e cinghiali è permesso l’uso di funivie, di teleferiche, di
@@ -949,7 +973,28 @@ Art. 55
 necessita dell’autorizzazione dell’Ufficio della caccia e della pesca che ne fissa condizioni e
 modalità.
 2La domanda va inoltrata allo stesso, tramite modulo ufficiale.
+
+Art. modificato dal R 12.7.2011; in vigore dal 31.8.2011 - BU 2011, 432; precedente modifica: BU 2009,
+321.
+61 Lett. modificata dal R 10.7.2019; in vigore dal 15.8.2019 - BU 2019, 255.
+62 Lett. modificata dal R 10.7.2019; in vigore dal 15.8.2019 - BU 2019, 255.
+63 Lett. modificata dal R 30.6.2021; in vigore dal 2.7.2021 - BU 2021, 198; precedenti modifiche: BU 2015,
+453; BU 2016, 351; BU 2017, 203; BU 2018, 266; BU 2019, 255; BU 2020, 220.
+64 Lett. modificata dal R 30.6.2021; in vigore dal 2.7.2021 - BU 2021, 198; precedenti modifiche: BU 2014,
+403; BU 2020, 220.
+65 Lett. modificata dal R 11.7.2017; in vigore dal 15.8.2017 - BU 2017, 203; precedente modifica: BU 2016,
+351.
+66 Lett. modificata dal R 10.7.2019; in vigore dal 15.8.2019 - BU 2019, 255; precedente modifica: BU 2017,
+203.
+67 Art. modificato dal R 11.7.2017; in vigore dal 15.8.2017 - BU 2017, 203; precedenti modifiche: BU 2013,
+346; BU 2016, 351.
+60
+
+14
+
+922.110
 3L’autorizzazione può essere concessa solo a chi ha ottenuto una patente di caccia nell’anno
+
 corrente e non si è reso colpevole di un reato grave o di ripetute infrazioni di caccia negli ultimi 5
 anni.
 Tassidermia
@@ -971,24 +1016,9 @@ imbalsamare.
 c) Animali protetti
 1Per l’imbalsamatura di animali protetti si rimanda a quanto previsto all’art. 5
 Art. 58
-dell’Ordinanza federale sulla caccia.
-Lett. modificata dal R 1.7.2020; in vigore dal 1.8.2020 - BU 2020, 220; precedente modifica: BU 2014,
-403.
-60 Lett. modificata dal R 11.7.2017; in vigore dal 15.8.2017 - BU 2017, 203; precedente modifica: BU 2016,
-351.
-61 Lett. modificata dal R 10.7.2019; in vigore dal 15.8.2019 - BU 2019, 255; precedente modifica: BU 2017,
-203.
-62 Nota marginale modificata dal R 11.7.2017; in vigore dal 15.8.2017 - BU 2017, 203.
-63 Art. modificato dal R 11.7.2017; in vigore dal 15.8.2017 - BU 2017, 203; precedenti modifiche: BU 2013,
-346; BU 2016, 351.
-59
-
-14
-
-922.110
+dell’ordinanza federale sulla caccia.
 2L’Ufficio della caccia e della pesca è competente per autorizzare eccezioni nel commercio di
 animali imbalsamati vecchi e restaurati.
-
 Selvaggina perita
 (LCC art. 30)
 1In caso di ferimento o di uccisione di un capo di selvaggina fuori dall’ambito venatorio,
@@ -1016,17 +1046,26 @@ f) cornacchie grigie e nere,
 g) corvi imperiali,
 h) merli,
 i)
-stornelli,
+storni,68
 l)
-passeri mattugi e domestici.
+passeri europei.69
 b) Capi viziosi
 2L’Ufficio della caccia e della pesca può ognora accordare l’autorizzazione per la cattura o
 l’eliminazione di capi viziosi, appartenenti a specie cacciabili o protette, che causano danni rilevanti.
 Fanno eccezione le specie protette elencate all’art. 10 OCP.
 Uso di trappole a trabocchetto nei pressi di stabili
+68
+69
+
+Lett. modificata dal R 30.6.2021; in vigore dal 2.7.2021 - BU 2021, 198.
+Lett. modificata dal R 30.6.2021; in vigore dal 2.7.2021 - BU 2021, 198.
+15
+
+922.110
 3L’Ufficio della caccia e della pesca può accordare l’autorizzazione per l’uso di trappole a
 trabocchetto, nelle immediate adiacenze di stabili, per la cattura di animali selvatici non protetti che
 arrecano danni rilevanti.
+
 d) Procedura
 1La richiesta per l’autodifesa, per la cattura o l’eliminazione di capi viziosi e per la posa
 Art. 61
@@ -1043,15 +1082,9 @@ b) non si è reso colpevole di un reato grave o di ripetute infrazioni di caccia
 Sussidi per l’acquisto di materiale protettivo
 a) Oggetto
 (LCC art. 34)
-Art. 6264 1Lo Stato può assegnare un sussidio massimo pari all’80% della spesa d’acquisto di
+Art. 6270 1Lo Stato può assegnare un sussidio massimo pari all’80% della spesa d’acquisto di
 materiale destinato all’esecuzione di opere necessarie alla protezione di colture e di animali di
 reddito.
-64
-
-Art. modificato dal R 12.10.2010; in vigore dal 15.10.2010 - BU 2010, 419.
-15
-
-922.110
 2Hanno diritto al sussidio coloro che dichiarano un reddito agricolo o derivante dalla gestione del
 bosco.
 3Il sussidio massimo per fondo o per un insieme di fondi confinanti è di fr. 30'000.--, ritenuto che per
@@ -1061,7 +1094,6 @@ licenza edilizia, è versato dopo la verifica dell’opera e dei giustificativi 
 5L’opera deve essere eseguita entro 6 mesi dalla crescita in giudicato della licenza edilizia.
 6L’inesecuzione completa o parziale comporta la decadenza o la riduzione del sussidio e il rifiuto di
 eventuali successive domande di risarcimento danni.
-
 b) Procedura
 1La domanda di sussidio deve essere presentata dal proprietario all’Ufficio della caccia
 Art. 63
@@ -1089,49 +1121,46 @@ b) Colture agricole e animali da reddito
 Art. 65
 i quali non sono ammesse misure di autodifesa, hanno diritto al risarcimento coloro che dichiarano
 un reddito agricolo.
+70
+
+16
+
+Art. modificato dal R 12.10.2010; in vigore dal 15.10.2010 - BU 2010, 419.
+
+922.110
 2Lo Stato accorda un risarcimento fino a un massimo dell’80% del danno; quest’ultimo è calcolato
-deducendo l’1% del reddito netto imponibile, ritenuta una deduzione minima di fr. 300.--.65
+deducendo l’1% del reddito netto imponibile, ritenuta una deduzione minima di fr. 300.--.71
 3Per i danni comprovati di orso, lupo e lince il risarcimento è del 100%.
 4Il risarcimento è rifiutato se la notifica tardiva o la modifica della situazione di fatto hanno ostacolato
 un accertamento attendibile del danno.
+
 c) Colture viticole
-Art. 65a66 1Per i danni causati ai vigneti da parte di animali contro i quali non sono ammesse misure
+Art. 65a72 1Per i danni causati ai vigneti da parte di animali contro i quali non sono ammesse misure
 di autodifesa, hanno diritto al risarcimento coloro che dichiarano un reddito agricolo derivante dalla
 produzione di uva e dalla sua valorizzazione.
 2Il risarcimento corrisponde a fr. 10.-- per ogni chilogrammo di uva mancante (secondo gli
 accertamenti peritali).
 3Il risarcimento è rifiutato se la notifica tardiva o la modifica della situazione di fatto hanno ostacolato
 un accertamento attendibile del danno.
-d) Procedura67
+d) Procedura73
 1Le domande di risarcimento devono essere presentate dal proprietario o dal
 Art. 66
 danneggiato all’Ufficio della caccia e della pesca. Il richiedente è tenuto a comprovare
 l’adempimento delle condizioni di risarcimento. In caso di mancata presentazione della
 documentazione richiesta entro i termini impartiti dall’Ufficio della caccia e della pesca, la domanda
-di risarcimento decade senza ulteriori formalità.68
-Cpv. modificato dal R 21.5.2008; in vigore dal 27.5.2008 - BU 2008, 240.
-Art. introdotto dal R 16.3.2011; in vigore dal 18.3.2011 - BU 2011, 131.
-67 Nota marginale modificata dal R 16.3.2011; in vigore dal 18.3.2011 - BU 2011, 131.
-68 Cpv. modificato dal R 16.3.2011; in vigore dal 18.3.2011 - BU 2011, 131.
-65
-66
-
-16
-
-922.110
+di risarcimento decade senza ulteriori formalità.74
 2L’Ufficio della caccia e della pesca è competente per i necessari accertamenti. Il richiedente riceve
 seduta stante copia dell’esito dell’accertamento eseguito con possibilità di formulare osservazioni
-all’Ufficio della caccia e della pesca nel termine di 5 giorni.69
+all’Ufficio della caccia e della pesca nel termine di 5 giorni.75
 3I risarcimenti sino a fr. 10'000.-- sono decisi dall’Ufficio della caccia e della pesca, quelli sino a fr.
 50'000.-- alla Divisione e quelli di importo superiore dal Consiglio di Stato.
 4Contro le decisioni dell’Ufficio della caccia e della pesca e della Divisione è dato ricorso al Consiglio
-di Stato entro il termine di 30 giorni dalla notifica.70
-
+di Stato entro il termine di 30 giorni dalla notifica.76
 Capitolo VI
 Norme penali
 (LCC art. 41)
 Art. 67
-Le infrazioni alle disposizioni del presente Regolamento, come pure alle prescrizioni
+Le infrazioni alle disposizioni del presente regolamento, come pure alle prescrizioni
 emanate dal Dipartimento e dall’Ufficio della caccia e della pesca per la sua esecuzione, sono
 perseguite giusta gli art. 41 e ss LCC.
 Capitolo VII
@@ -1149,13 +1178,21 @@ esecutivi ed entra in vigore il 31 agosto 2006.
 2Esso sostituisce il regolamento di applicazione della legge cantonale sulla caccia del 4 agosto 1993
 e modifica del 6 luglio 2005.
 Pubblicato nel BU 2006, 263.
+Cpv. modificato dal R 21.5.2008; in vigore dal 27.5.2008 - BU 2008, 240.
+Art. introdotto dal R 16.3.2011; in vigore dal 18.3.2011 - BU 2011, 131.
+73 Nota marginale modificata dal R 16.3.2011; in vigore dal 18.3.2011 - BU 2011, 131.
+74 Cpv. modificato dal R 16.3.2011; in vigore dal 18.3.2011 - BU 2011, 131.
+75 Cpv. modificato dal R 21.5.2008; in vigore dal 27.5.2008 - BU 2008, 240.
+76 Cpv. modificato dal R 18.2.2014; in vigore dal 1.3.2014 - BU 2014, 120.
+71
+72
+
+17
+
+922.110
+
 Bandite di caccia 2015/2020
 (Foglio ufficiale n. 17/2015, 1893)
-Il testo è consultabile nelle pagine internet dell’ufficio della caccia e della pesca (basi legali).
+Il testo è consultabile nelle pagine internet dell’Ufficio della caccia e della pesca (basi legali).
 
-69
-70
-
-Cpv. modificato dal R 21.5.2008; in vigore dal 27.5.2008 - BU 2008, 240.
-Cpv. modificato dal R 18.2.2014; in vigore dal 1.3.2014 - BU 2014, 120.
-17
+18
