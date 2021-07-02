@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "413.116-A1"
 title: "Verordnung über die Erhebung von Gebühren im Amt für Berufsberatung (Anhang 1: Tarifliste)"
 lang: "de"
-version: "2018-09-15"
-source: "https://bgs.zg.ch/api/de/texts_of_law/413.116-A1/versions/1837/show_as_json"
+version: "2021-07-03"
+source: "https://bgs.zg.ch/api/de/texts_of_law/413.116-A1/versions/2248/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21650"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Erhebung von Gebühren im Amt für Berufsberatung (Anhang 1: Tarifliste)
 
-Vom 27. März 2018 (Stand 15. September 2018)
+Vom 27. März 2018 (Stand 3. Juli 2021)
 
 Das Amt für Berufsberatung des Kantons Zug,
 
@@ -26,6 +26,8 @@ verfügt:
 <sup>1</sup> Für Dienstleistungen im Bereich des erweiterten Angebots werden die nachfolgend aufgeführten Beiträge erhoben.
 
 <sup>2</sup> Die in § 3 der Verordnung über die Erhebung von Gebühren im Amt für Berufsberatung[^2] aufgeführten Personen sind von der Beitragspflicht befreit.
+
+<sup>3</sup> Personen mit Wohnsitz im Kanton Zug, welche eine Infoberatung in Anspruch nehmen, um einen Berufsabschluss für Erwachsene (BAE) zu erwerben, werden von der Beitragspflicht befreit, sofern sie Arbeitserfahrung im entsprechenden Berufsfeld vorweisen können. \*
 
 ###### § 2 Beratungen und Coachings für Personen ab dem vollendeten 25. Lebensjahr
 
@@ -79,12 +81,14 @@ GS 2018/015
 | 30.08.2018 | 15.09.2018 | § 2 Abs. 4 | eingefügt | GS 2018/028 |
 | 30.08.2018 | 15.09.2018 | § 4 Abs. 1, 2. | geändert | GS 2018/028 |
 | 30.08.2018 | 15.09.2018 | § 4 Abs. 1, 3. | geändert | GS 2018/028 |
+| 28.06.2021 | 03.07.2021 | § 1 Abs. 3 | eingefügt | GS 2021/039 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 27.03.2018 | 01.01.2018 | Erstfassung | GS 2018/015 |
+| § 1 Abs. 3 | 28.06.2021 | 03.07.2021 | eingefügt | GS 2021/039 |
 | § 2 Abs. 4 | 30.08.2018 | 15.09.2018 | eingefügt | GS 2018/028 |
 | § 4 Abs. 1, 2. | 30.08.2018 | 15.09.2018 | geändert | GS 2018/028 |
 | § 4 Abs. 1, 3. | 30.08.2018 | 15.09.2018 | geändert | GS 2018/028 |
