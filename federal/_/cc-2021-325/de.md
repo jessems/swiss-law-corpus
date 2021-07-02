@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/325"
 title: "Verordnung vom 4. Juni 2021 über Zertifikate zum Nachweis einer Covid-19-Impfung, einer Covid-19-Genesung oder eines Covid-19-Testergebnisses (Covid-19-Verordnung Zertifikate)"
 lang: "de"
-version: "2021-06-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20210626/de/xml/fedlex-data-admin-ch-eli-cc-2021-325-20210626-de-xml-1.xml"
+version: "2021-07-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20210703/de/xml/fedlex-data-admin-ch-eli-cc-2021-325-20210703-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Verordnung<br>über Zertifikate zum Nachweis einer <br>Covid-19-Impfung, einer C
 
 (Covid-19-Verordnung Zertifikate)
 
-vom 4. Juni 2021 (Stand am 26. Juni 2021)
+vom 4. Juni 2021 (Stand am 3. Juli 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -70,6 +70,8 @@ Die Ausstellerin oder der Aussteller informiert die antragstellende Person über
 
 <sup>3</sup> Der Bund kann den Kantonen anbieten, den Druck der Zertifikate in Papierform sowie die Übermittlung von Zertifikaten an die antragstellende Person zu übernehmen.
 
+<sup>4</sup> Er stellt den Kantonen die Kosten für den Druck und die Übermittlung von <br>Covid-19-Impfzertifikaten von Personen, die sich ab dem 15. Juli 2021 impfen lassen, in Rechnung.[^2]
+
 ###### Art. 6 Allgemeine Bestimmungen über die Ausstellerinnen und Aussteller der Covid-19-Zertifikate
 
 <sup>1</sup> Die Kantone und der Oberfeldarzt bezeichnen die jeweiligen Ausstellerinnen und Aussteller für die verschiedenen Arten von Covid-19-Zertifikaten.
@@ -105,7 +107,7 @@ Die Kantone und der Oberfeldarzt melden die bezeichneten Ausstellerinnen und Aus
 
 ###### Art. 8 Automatisiertes Verfahren für die Ausstellung von Covid-19-Genesungszertifikaten
 
-<sup>1</sup> Die Kantone können zur Ausstellung von Covid-19-Genesungszertifikaten in einem automatisierten Verfahren Angaben über die Genesung der antragstellenden Person aus dem Informationssystem nach Artikel 60 des Epidemiengesetzes vom 28. September 2012[^2] abrufen und mit den Angaben im Antrag abgleichen lassen.
+<sup>1</sup> Die Kantone können zur Ausstellung von Covid-19-Genesungszertifikaten in einem automatisierten Verfahren Angaben über die Genesung der antragstellenden Person aus dem Informationssystem nach Artikel 60 des Epidemiengesetzes vom 28. September 2012[^3] abrufen und mit den Angaben im Antrag abgleichen lassen.
 
 <sup>2</sup> Dazu können sie der antragstellenden Person ein vom Bund zur Verfügung gestelltes elektronisches Antragsformular zugänglich machen.
 
@@ -179,22 +181,22 @@ Ein Covid-19-Impfzertifikat wird für jede Dosis ausgestellt:
 - b. zu einem späteren Zeitpunkt nach der Impfung, wenn die Vornahme der Impfung einschliesslich der Angaben nach Artikel 14 aus der Krankengeschichte oder Primärdokumentation hervorgeht, die der Ausstellerin oder dem Aussteller über die antragstellende Person vorliegt;
 - c.
   zu einem späteren Zeitpunkt nach der Impfung, wenn keine Krankengeschichte oder Primärdokumentation vorliegt und die Vornahme der Impfung einschliesslich der Angaben nach Artikel 14 aus einem der folgenden Belege verlässlich hervorgeht:
-  - 1. internationale Impfbescheinigung nach dem Muster der Anlage 6 der Internationalen Gesundheitsvorschriften (2005) vom 23. Mai 2005<sup>[^3]</sup> mit Angabe des verabreichten Impfstoffs und mit der Unterschrift und dem Stempel der verantwortlichen Stelle,
+  - 1. internationale Impfbescheinigung nach dem Muster der Anlage 6 der Internationalen Gesundheitsvorschriften (2005) vom 23. Mai 2005<sup>[^4]</sup> mit Angabe des verabreichten Impfstoffs und mit der Unterschrift und dem Stempel der verantwortlichen Stelle,
   - 2. Bestätigung der vorgenommenen Impfung, die von einem kantonalen Impfzentrum ausgestellt wurde,
   - 3. Impfausweis mit Angabe des verabreichten Impfstoffs und mit der Unterschrift oder dem Stempel der verantwortlichen Stelle in der Schweiz,
   - 4. sonstiger in- oder ausländischer Nachweis, der einem der in den Ziffern 1–3 genannten Belege gleichwertig ist.
 
 <sup>3</sup> Covid-19-Impfzertifikate nach Absatz 2 Buchstabe c können nur von Ausstellerinnen und Ausstellern nach Artikel 7 ausgestellt werden.
 
-###### Art. 14 Inhalt
+###### Art. 14[^5] Inhalt
 
-Covid-19-Impfzertifikate enthalten neben dem allgemeinen Inhalt aller Covid-19-Zertifikate die Angaben nach Anhang 2 zur vorgenommenen Covid-19-Impfung, namentlich die Angabe, ob die Impfung nach den Empfehlungen des BAG vollständig erfolgt ist.
+Covid-19-Impfzertifikate enthalten neben dem allgemeinen Inhalt aller Covid-19-Zertifikate die Angaben nach Anhang 2 zur vorgenommenen Covid-19-Impfung, namentlich die Angabe, ob die Impfung vollständig erfolgt ist.
 
 ###### Art. 15 Gültigkeit
 
 <sup>1</sup> Beginn und Dauer der Gültigkeit von Covid-19-Impfzertifikaten richten sich nach Anhang 2.
 
-<sup>2</sup> Die Gültigkeit beginnt frühestens am Tag der Verabreichung der letzten Dosis, sofern der Impfstoff gemäss den Empfehlungen des BAG vollständig verimpft wird.
+<sup>2</sup> Die Gültigkeit beginnt frühestens am Tag der Verabreichung der letzten Dosis, sofern der Impfstoff nach den Anforderungen von Anhang 2 vollständig verimpft wird.[^6]
 
 # 5. Abschnitt: Covid-19-Genesungszertifikate
 
@@ -221,7 +223,9 @@ Covid-19-Genesungszertifikate enthalten neben dem allgemeinen Inhalt aller Covid
 Ein Covid-19-Testzertifikat wird ausgestellt bei einem negativen Ergebnis:
 
 - a. einer molekularbiologischen Analyse auf Sars-CoV-2;
-- b. eines Sars-CoV-2-Schnelltests zur Fachanwendung gemäss diagnostischem Standard.
+- b.[^7] eines Sars-CoV-2-Schnelltests zur Fachanwendung nach Artikel 24*a* der Covid-19-Verordnung 3 vom 19. Juni 2020[^8], sofern dieser in der EU für die Ausstellung eines digitalen COVID-Zertifikats der EU zugelassen ist.
+
+<sup>1bis</sup> Das BAG führt eine aktualisierte Liste der Sars-CoV-2-Schnelltests nach Absatz 1 Buchstabe b und veröffentlicht sie auf seiner Website[^9].[^10]
 
 <sup>2</sup> Anträge auf Ausstellung von Testzertifikaten können spätestens anlässlich der Probeentnahme gestellt werden.
 
@@ -245,7 +249,7 @@ Covid-19-Testzertifikate enthalten neben dem allgemeinen Inhalt aller Covid-19-Z
 
 <sup>2</sup> Das Eidgenössische Finanzdepartement (EFD) führt Anhang 5 nach Anhörung des Eidgenössischen Departements des Innern (EDI) und des Eidgenössischen Departements für auswärtige Angelegenheiten (EDA) laufend nach.
 
-<sup>3</sup> Es nimmt diejenigen Zertifikate in den Anhang auf, die gemäss den in der EU anwendbaren Bestimmungen ausgestellt wurden und deren Herkunftsstaaten Gegenrecht gewähren. Es kann jedoch darauf verzichten, Zertifikate für Impfstoffe aufzunehmen, die über keine Zulassung der Europäischen Arzneimittelagentur für die EU gemäss der Verordnung (EG) Nr. 726/2004[^4] verfügen.
+<sup>3</sup> Es nimmt diejenigen Zertifikate in den Anhang auf, die gemäss den in der EU anwendbaren Bestimmungen ausgestellt wurden und deren Herkunftsstaaten Gegenrecht gewähren. Es kann jedoch darauf verzichten, Zertifikate für Impfstoffe aufzunehmen, die über keine Zulassung der Europäischen Arzneimittelagentur für die EU gemäss der Verordnung (EG) Nr. 726/2004[^11] verfügen.
 
 ###### Art. 23 Anerkennung weiterer ausländischer Zertifikate
 
@@ -323,7 +327,7 @@ Für die Softwares gelten die folgenden Grundsätze:
 
 ###### Art. 30 Zugriff auf die Systeme zur Ausstellung von Covid-19-Zertifikaten und zur Abfrage von widerrufenen Covid-19-Zertifikaten
 
-<sup>1</sup> Die Anmeldung am System zur Ausstellung von Covid-19- Zertifikaten erfolgt über das zentrale Zugriffs- und Berechtigungssystem der Bundesverwaltung für Webapplikationen. Die Bestimmungen der Verordnung vom 19. Oktober 2016[^5] über Identitätsverwaltungs-Systeme und Verzeichnisdienste des Bundes (IAMV) sind anwendbar.
+<sup>1</sup> Die Anmeldung am System zur Ausstellung von Covid-19- Zertifikaten erfolgt über das zentrale Zugriffs- und Berechtigungssystem der Bundesverwaltung für Webapplikationen. Die Bestimmungen der Verordnung vom 19. Oktober 2016[^12] über Identitätsverwaltungs-Systeme und Verzeichnisdienste des Bundes (IAMV) sind anwendbar.
 
 <sup>2</sup> Das BIT kann über Artikel 21 IAMV hinaus weitere externe IAM-Systeme an die IAM-Systeme des Bundes anschliessen, sofern diese eine sichere Identifizierung erlauben.
 
@@ -367,24 +371,24 @@ Anhang 1
 - a. Name und Vorname (in dieser Reihenfolge)
 - b. Geburtsdatum
 
-## 2 Angaben zum Herausgeber
+## 2 Angaben zum Land, in dem der Impfstoff verabreicht oder <br>der Test durchgeführt wurde, sowie Angaben zum Herausgeber
 
-- a. Ausstellungsland («Schweiz»)
+- a. Land, in dem der Impfstoff verabreicht oder der Test durchgeführt wurde
 - b. Herausgeber («Bundesamt für Gesundheit»)
 
 ## 3 Hinweis bei menschenlesbaren Covid-19-Zertifikaten
 
 Covid-19-Zertifikate in menschenlesbarer Form müssen folgenden Hinweis enthalten:
 
-«Diese Bescheinigung ist kein Reisedokument.
+«Dieses Zertifikat ist kein Reisedokument.
 
-Die wissenschaftlichen Erkenntnisse über Covid-19-Impfungen, -Genesungen und -Tests entwickeln sich weiter, auch im Hinblick auf neue bedenkliche Varianten des Virus.
+Die wissenschaftlichen Erkenntnisse über Covid-19-Impfungen und -Tests sowie über die Genesung von einer Covid-19-Infektion entwickeln sich ständig weiter, auch im Hinblick auf neue besorgniserregende Virusvarianten.
 
-Bitte informieren Sie sich vor der Reise über die geltenden Gesundheitsmassnahmen und die damit verbundenen Einschränkungen am Zielort.»
+Bitte informieren Sie sich vor der Reise über die am Zielort geltenden Gesundheitsmassnahmen und die damit verbundenen Beschränkungen.»
 
 Anhang 2
 
-(Art. 14, 15 Abs. 1 und 33)
+(Art. 14, 15 und 33)
 
 # Besondere Bestimmungen über Covid-19-Impfzertifikate
 
@@ -392,8 +396,12 @@ Anhang 2
 
 - 1.1
   Beginn der Gültigkeit:
-  - a. für eine Impfung mit zwei Dosen eines in der Schweiz zugelassenen mRNA-Impfstoffs: am Tag der Verabreichung der zweiten Dosis;
-  - b. für Personen mit einer zurückliegenden bestätigten Sars-CoV-2-Infektion: am Tag der Verabreichung der einzigen Dosis eines in der Schweiz zugelassenen mRNA-Impfstoffs.
+  - a. für eine Impfung mit zwei Dosen (Comirnaty®, COVID-19 Vaccine Moderna, AstraZeneca, Sinopharm BIBP, Sinovac, Covishield™): am Tag der Verabreichung der zweiten Dosis;
+  - b. für eine Impfung mit einer Dosis (Janssen): am 22. Tag nach Verabreichung der Dosis;
+  - c.
+    für Personen mit einer zurückliegenden bestätigten Sars-CoV-2-Infektion:
+    - 1. am Tag der Verabreichung der einzigen Dosis einer Impfung nach Buchstabe a,
+    - 2. am 22. Tag nach der Verabreichung der einzigen Dosis einer Impfung nach Buchstabe b.
 - 1.2 Gültigkeitsdauer: 365 Tage ab Verabreichung der letzten Dosis.
 
 ## 2 Angaben zum verabreichten Impfstoff
@@ -403,7 +411,7 @@ Anhang 2
 - c. Immunmittel (Name des Impfstoffs / Produktname)
 - d. Inhaber der Zulassung des Impfstoffs oder, falls bei im Ausland verabreichten Impfdosen nicht gegeben, Angabe zum Hersteller
 - e. Anzahl der verabreichten Impfdosen in einer Serie und die Gesamtzahl der Impfdosen
-- f. Datum der Impfung sowie Angabe des Datums für die zuvor erhaltene Dosis
+- f. Datum, an dem die letzte Dosis verabreicht wurde
 
 Anhang 3
 
@@ -427,19 +435,16 @@ Anhang 4
 
 (Art. 20, 21 Abs. 2 und 33)
 
-# Besondere Anforderungen an Covid-19-Testzertifikate
+# Besondere Bestimmungen über Covid-19-Testzertifikate
 
-## 1 Liste der anerkannten Tests
-
-- a. PCR-Test auf Sars-CoV-2
-- b. Sars-CoV-2-Schnelltest zur Fachanwendung gemäss diagnostischem Standard
+## 1 ...
 
 ## 2 Dauer der Gültigkeit
 
 - [tab]
   Die Dauer wird ab der Probeentnahme berechnet und beträgt:
   - a. für PCR-Tests: 72 Stunden;
-  - b. für Sars-CoV-2-Schnelltests zur Fachanwendung gemäss diagnostischem Standard: 48 Stunden.
+  - b. für Sars-CoV-2-Schnelltests zur Fachanwendung: 48 Stunden.
 
 ## 3 Angaben zum durchgeführten Test
 
@@ -449,7 +454,7 @@ Anhang 4
 - d. Hersteller des Tests (sofern Sars-CoV-2-Schnelltest)
 - e. Datum und Uhrzeit der Entnahme der Testprobe
 - f. Testergebnis («negativ»)
-- g. Testzentrum oder Institution, wo der Test durchgeführt wurde (sofern PCR-Test auf Sars-CoV-2)
+- g. Testzentrum oder Institution, wo der Test durchgeführt wurde
 
 Anhang 5
 
@@ -470,7 +475,14 @@ Anhang 5
 | ... |  | ; |  |  |
 
 [^1]: SR 818.102
-[^2]: SR 818.101
-[^3]: SR 0.818.103
-[^4]: Verordnung (EG) Nr. 726/2004 des Europäischen Parlaments und des Rates vom 31. März 2004 zur Festlegung von Gemeinschaftsverfahren für die Genehmigung und Überwachung von Human- und Tierarzneimitteln und zur Errichtung einer Europäischen Arzneimittel-Agentur, ABl. L 136 vom 30.04.2004, S. 1; zuletzt geändert durch Verordnung (EU) Nr. 2019/5, ABl. L 4 vom 7.1.2018, S. 24.
-[^5]: SR 172.010.59
+[^2]: Eingefügt durch Ziff. I der V vom 30. Juni 2021, in Kraft seit 3. Juli 2021 (AS 2021 410).
+[^3]: SR 818.101
+[^4]: SR 0.818.103
+[^5]: Fassung gemäss Ziff. I der V vom 30. Juni 2021, in Kraft seit 3. Juli 2021 (AS 2021 410).
+[^6]: Fassung gemäss Ziff. I der V vom 30. Juni 2021, in Kraft seit 3. Juli 2021 (AS 2021 410).
+[^7]: Fassung gemäss Ziff. I der V vom 30. Juni 2021, in Kraft seit 3. Juli 2021 (AS 2021 410).
+[^8]: SR 818.101.24
+[^9]: www.bag.admin.ch > Krankheiten > Infektionskrankheiten: Ausbrüche, Epidemien, Pandemien > Aktuelle Ausbrüche und Epidemien > Coronavirus > Informationen für Gesundheitsfachpersonen > Fachinformationen über die Covid-19-Testung.
+[^10]: Eingefügt durch Ziff. I der V vom 30. Juni 2021, in Kraft seit 3. Juli 2021 (AS 2021 410).
+[^11]: Verordnung (EG) Nr. 726/2004 des Europäischen Parlaments und des Rates vom 31. März 2004 zur Festlegung von Gemeinschaftsverfahren für die Genehmigung und Überwachung von Human- und Tierarzneimitteln und zur Errichtung einer Europäischen Arzneimittel-Agentur, ABl. L 136 vom 30.04.2004, S. 1; zuletzt geändert durch Verordnung (EU) Nr. 2019/5, ABl. L 4 vom 7.1.2018, S. 24.
+[^12]: SR 172.010.59
