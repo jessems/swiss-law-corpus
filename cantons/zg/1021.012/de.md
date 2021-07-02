@@ -1,0 +1,43 @@
+---
+jurisdiction: "ZG"
+number: "1021.012"
+title: "Kantonsratsbeschluss betreffend Freigabe eines Objektkredits für das Projekt «KS 368, Drälikerstrasse, Chamerstrasse–Kanalstrasse, Gemeinde Hünenberg»"
+lang: "de"
+version: "2021-07-03"
+source: "https://bgs.zg.ch/api/de/texts_of_law/1021.012/versions/2759/show_as_json"
+lexfind: "https://www.lexfind.ch/fe/de/tol/33532"
+format: "lexwork"
+---
+
+1021.012
+
+Kantonsratsbeschluss betreffend Freigabe eines Objektkredits für das Projekt «KS 368, Drälikerstrasse, Chamerstrasse–Kanalstrasse, Gemeinde Hünenberg»
+
+Vom 24. Juni 2021 (Stand 3. Juli 2021)
+
+Der Kantonsrat des Kantons Zug,
+
+gestützt auf § 3 des Kantonsratsbeschlusses über das Strassenbauprogramm 2014–2022 (erstreckt bis 2026) vom 28. August 2014[^1],
+
+beschliesst:
+
+###### § 1
+
+<sup>1</sup> Für die Sanierung der Kantonsstrasse 368, Drälikerstrasse im Abschnitt Chamerstrasse–Kanalstrasse, Gemeinde Hünenberg, wird zulasten der Rahmenkredite gemäss § 2 Abs. 1 Bst. a und b des Kantonsratsbeschlusses über das Strassenbauprogramm 2014–2022 (erstreckt bis 2026) vom 28. August 2014[^2] ein Objektkredit von 6,15 Millionen Franken für Kantonsstrassen und 0,65 Millionen Franken für den öffentlichen Verkehr, Radstrecken sowie Sonderbauwerke, total 6,8 Millionen Franken, freigegeben (inkl. 7,7 % MWST, Preisbasis: Schweizerischer Baupreisindex April 2020).
+
+GS 2021/038
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 24.06.2021 | 03.07.2021 | Erlass | Erstfassung | GS 2021/038 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 24.06.2021 | 03.07.2021 | Erstfassung | GS 2021/038 |
+
+[^1]: BGS 751.12
+[^2]: BGS 751.12
