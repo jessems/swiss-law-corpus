@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.766"
 title: "Delegationsverordnung der Gesundheitsdirektion"
 lang: "de"
-version: "2017-09-02"
-source: "https://bgs.zg.ch/api/de/texts_of_law/153.766/versions/1645/show_as_json"
+version: "2021-07-03"
+source: "https://bgs.zg.ch/api/de/texts_of_law/153.766/versions/2249/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21573"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Delegationsverordnung der Gesundheitsdirektion
 
 (DelV GD)
 
-Vom 19. Dezember 2014 (Stand 2. September 2017)
+Vom 19. Dezember 2014 (Stand 3. Juli 2021)
 
 Die Gesundheitsdirektion des Kantons Zug,
 
@@ -34,14 +34,14 @@ verordnet:
 - c) Weiter- und Zusatzbildungen sowie Studienurlaube ab einer Kostenübernahme von gesamthaft 4000 Franken (Kursgeld, Kursspesen und Lohnkosten für Zeitaufwand);
 - d) einmalige Zuwendungen;
 - e) Gehaltskürzungen;
-- f) individuelle Personalgeschäfte der kantonalen Organe der Gesundheitsdirektion gemäss § 2 Abs. 2 des Gesetzes über das Gesundheitswesen im Kanton Zug (Gesundheitsgesetz, GesG) vom 30. Oktober 2008[^3] und deren Stellvertreterinnen und Stellvertreter.
+- f) \* individuelle Personalgeschäfte der kantonalen Organe der Gesundheitsdirektion gemäss § 4 Abs. 1 Bst. a bis c und Abs. 2 des Gesetzes über das Gesundheitswesen im Kanton Zug (Gesundheitsgesetz, GesG) vom 30. Oktober 2008[^3] und deren Stellvertreterinnen und Stellvertreter.
 
 ###### Ziff. 2 Direktionssekretariat
 
 <sup>1</sup> Folgende Befugnisse sind an die Generalsekretärin oder den Generalsekretär sowie die juristischen Mitarbeiterinnen und Mitarbeiter des Direktionssekretariats delegiert:
 
 - a) der Erlass von verfahrensleitenden Verfügungen in Verwaltungs- und Beschwerdeverfahren, welche von der Direktion geführt werden (§ 3 Abs. 2 Satz 1 und Abs. 3 Delegationsverordnung);
-- b) \* die Erteilung und die Verweigerung von Bewilligungen betreffend die Entbindung vom Berufsgeheimnis gemäss Art. 321 Ziff. 2 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937[^4] (§ 37 Abs. 2 Bst. b GesG);
+- b) \* die Erteilung von Bewilligungen betreffend die Entbindung vom Berufsgeheimnis gemäss Art. 321 Ziff. 2 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937[^4] (§ 37 Abs. 2 Bst. b GesG);
 - c) \* die Abgabe von Stellungnahmen gegenüber Rechtsmittelinstanzen in Beschwerdeverfahren gegen Entscheide der Direktion.
 
 <sup>2</sup> An die Generalsekretärin oder den Generalsekretär ist in Verwaltungs- und Beschwerdeverfahren, welche von der Direktion geführt werden, der Zwischenentscheid über die Gewährung der unentgeltlichen Rechtspflege sowie des unentgeltlichen Rechtsbeistandes delegiert (§ 3 Abs. 2 Satz 2 Delegationsverordnung).
@@ -59,10 +59,10 @@ verordnet:
 - g) die Erteilung und der Entzug von Praktikantenbewilligungen (§ 13 Abs. 3 GesV);
 - h) der Erlass von Weisungen über Impfungen und ausserordentliche Untersuchungen durch Schulärztinnen und Schulärzte (§ 13 Abs. 1 Bst. e Verordnung zum Schulgesetz vom 7. Juli 1992[^8]);
 - i) \* der Erlass von Anordnungen betreffend die Lagerung von Verbandmaterial für den Kriegsfall sowie die Erteilung der Bewilligung zur Herausgabe des Materials in Katastrophenfällen (§ 2 Abs. 1 und § 4 Abs. 1 Vollziehungsverordnung zum Kantonsratsbeschluss betreffend Versorgung der Zivilbevölkerung mit Verbandmaterial für den Kriegsfall vom 27. Januar 1965[^9]);
-- j) \* die Erteilung und die Verweigerung von Zulassungen zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung (Verordnung über die Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung [VEZL] vom 3. Juli 2013[^10]; Verordnung über die Zulassung von Ärztinnen und Ärzten zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung [Zulassungsverordnung] vom 7. März 2017[^11]). Ausgenommen ist die Erteilung von Ausnahmezulassungen (§ 3 Zulassungsverordnung);
-- k) \* die Erteilung und Verweigerung von Bewilligungen für die Impftätigkeit von Apothekerinnen und Apotheker (§ 15 Abs. 2 GesV).
+- j) \* die Erteilung von Zulassungen zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung (Verordnung über die Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung [VEZL] vom 3. Juli 2013[^10]; Verordnung über die Zulassung von Ärztinnen und Ärzten zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung [Zulassungsverordnung] vom 7. März 2017[^11]). Ausgenommen ist die Erteilung von Ausnahmezulassungen (§ 3 Zulassungsverordnung);
+- k) \* …
 
-<sup>2</sup> Ausgenommen sind die Bewilligungen im Bereich des Veterinärwesens und die Betriebsbewilligungen an Institutionen, die nach dem Bundesgesetz über Arzneimittel und Medizinprodukte (Heilmittelgesetz, HMG) vom 15. Dezember 2000[^12] eine kantonale Bewilligung benötigen (§ 26 Abs. 2 Bst. g GesG).
+<sup>2</sup> Ausgenommen sind die Bewilligungen im Bereich des Heilmittel- und Veterinärwesens und die Betriebsbewilligungen an Institutionen, die nach dem Bundesgesetz über Arzneimittel und Medizinprodukte (Heilmittelgesetz, HMG) vom 15. Dezember 2000[^12] eine kantonale Bewilligung benötigen (§ 26 Abs. 2 Bst. g GesG). \*
 
 ###### Ziff. 4 Kantonstierärztin oder Kantonstierarzt
 
@@ -77,15 +77,17 @@ verordnet:
 
 <sup>2</sup> Ausgenommen sind die Betriebsbewilligungen an Institutionen, die nach dem Heilmittelgesetz eine kantonale Bewilligung benötigen (§ 26 Abs. 2 Bst. g GesG).
 
-###### Ziff. 5 Heilmittelinspektorin oder Heilmittelinspektor
+###### Ziff. 5 Kantonsapothekerin oder Kantonsapotheker \*
 
-<sup>1</sup> Folgende Befugnisse sind an die Heilmittelinspektorin oder den Heilmittelinspektor delegiert:
+<sup>1</sup> Folgende Befugnisse sind im Bereich des Heilmittelwesens an die Kantonsapothekerin oder an den Kantonsapotheker delegiert: \*
 
 - a) die Erteilung von Detailhandelsbewilligungen betreffend die Abgabe von Arzneimitteln (§ 22 Abs. 1 GesG und § 10 Abs. 1 HMV);
 - b) die Erteilung von Betriebsbewilligungen an Institutionen, die nach dem Heilmittelgesetz eine kantonale Bewilligung benötigen (§ 26 Abs. 2 Bst. g GesG);
 - c) die Erteilung von Bewilligungen betreffend die Herstellung von Arzneimitteln (§ 3 Abs. 1 Verordnung über den Verkehr mit Heilmitteln [Heilmittelverordnung, HMV] vom 30. Juni 2009[^14]);
 - d) die Erteilung von Bewilligungen betreffend den Versandhandel mit Arzneimitteln (§ 4 HMV);
-- e) die Erteilung von Bewilligungen betreffend die Lagerung von Blut und labilen Blutprodukten (§ 5 HMV).
+- e) \* die Erteilung von Bewilligungen betreffend die Lagerung von Blut und labilen Blutprodukten (§ 5 HMV);
+- f) \* die Erteilung von Berufsausübungsbewilligungen (§ 6 Abs. 1 GesG);
+- g) \* die Erteilung von Bewilligungen für die Impftätigkeit von Apothekerinnen und Apothekern (§ 15 Abs. 2 GesV).
 
 ###### Ziff. 6 Stellvertretung
 
@@ -104,18 +106,38 @@ GS 2014/075
 | 31.03.2017 | 08.04.2017 | Ziff. 3 Abs. 1, j) | eingefügt | GS 2017/021 |
 | 28.08.2017 | 02.09.2017 | Ziff. 3 Abs. 1, j) | geändert | GS 2017/033 |
 | 28.08.2017 | 02.09.2017 | Ziff. 3 Abs. 1, k) | eingefügt | GS 2017/033 |
+| 28.06.2021 | 03.07.2021 | Ziff. 1 Abs. 2, f) | geändert | GS 2021/040 |
+| 28.06.2021 | 03.07.2021 | Ziff. 2 Abs. 1, b) | geändert | GS 2021/040 |
+| 28.06.2021 | 03.07.2021 | Ziff. 3 Abs. 1, j) | geändert | GS 2021/040 |
+| 28.06.2021 | 03.07.2021 | Ziff. 3 Abs. 1, k) | aufgehoben | GS 2021/040 |
+| 28.06.2021 | 03.07.2021 | Ziff. 3 Abs. 2 | geändert | GS 2021/040 |
+| 28.06.2021 | 03.07.2021 | Ziff. 5 | Titel geändert | GS 2021/040 |
+| 28.06.2021 | 03.07.2021 | Ziff. 5 Abs. 1 | geändert | GS 2021/040 |
+| 28.06.2021 | 03.07.2021 | Ziff. 5 Abs. 1, e) | geändert | GS 2021/040 |
+| 28.06.2021 | 03.07.2021 | Ziff. 5 Abs. 1, f) | eingefügt | GS 2021/040 |
+| 28.06.2021 | 03.07.2021 | Ziff. 5 Abs. 1, g) | eingefügt | GS 2021/040 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 19.12.2014 | 01.01.2015 | Erstfassung | GS 2014/075 |
+| Ziff. 1 Abs. 2, f) | 28.06.2021 | 03.07.2021 | geändert | GS 2021/040 |
 | Ziff. 2 Abs. 1, b) | 31.03.2017 | 08.04.2017 | geändert | GS 2017/021 |
+| Ziff. 2 Abs. 1, b) | 28.06.2021 | 03.07.2021 | geändert | GS 2021/040 |
 | Ziff. 2 Abs. 1, c) | 31.03.2017 | 08.04.2017 | eingefügt | GS 2017/021 |
 | Ziff. 3 Abs. 1, i) | 31.03.2017 | 08.04.2017 | geändert | GS 2017/021 |
 | Ziff. 3 Abs. 1, j) | 31.03.2017 | 08.04.2017 | eingefügt | GS 2017/021 |
 | Ziff. 3 Abs. 1, j) | 28.08.2017 | 02.09.2017 | geändert | GS 2017/033 |
+| Ziff. 3 Abs. 1, j) | 28.06.2021 | 03.07.2021 | geändert | GS 2021/040 |
 | Ziff. 3 Abs. 1, k) | 28.08.2017 | 02.09.2017 | eingefügt | GS 2017/033 |
+| Ziff. 3 Abs. 1, k) | 28.06.2021 | 03.07.2021 | aufgehoben | GS 2021/040 |
+| Ziff. 3 Abs. 2 | 28.06.2021 | 03.07.2021 | geändert | GS 2021/040 |
+| Ziff. 5 | 28.06.2021 | 03.07.2021 | Titel geändert | GS 2021/040 |
+| Ziff. 5 Abs. 1 | 28.06.2021 | 03.07.2021 | geändert | GS 2021/040 |
+| Ziff. 5 Abs. 1, e) | 28.06.2021 | 03.07.2021 | geändert | GS 2021/040 |
+| Ziff. 5 Abs. 1, f) | 28.06.2021 | 03.07.2021 | eingefügt | GS 2021/040 |
+| Ziff. 5 Abs. 1, g) | 28.06.2021 | 03.07.2021 | eingefügt | GS 2021/040 |
 
 [^1]: BGS 153.1
 [^2]: BGS 153.3
