@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/325"
 title: "Ordinanza del 4 giugno 2021 concernente i certificati attestanti l’avvenuta vaccinazione anti-COVID-19, la guarigione dalla COVID-19 o il risultato di un test COVID-19 (Ordinanza sui certificati COVID-19)"
 lang: "it"
-version: "2021-06-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20210626/it/xml/fedlex-data-admin-ch-eli-cc-2021-325-20210626-it-xml-1.xml"
+version: "2021-07-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20210703/it/xml/fedlex-data-admin-ch-eli-cc-2021-325-20210703-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza<br>concernente i certificati attestanti l’avvenuta vaccinazione anti
 
 (Ordinanza sui certificati COVID-19)
 
-del 4 giugno 2021 (Stato 26 giugno 2021)
+del 4 giugno 2021 (Stato 3 luglio 2021)
 
 Il Consiglio federale svizzero,
 
@@ -70,6 +70,8 @@ L’emittente informa il richiedente su:
 
 <sup>3</sup> La Confederazione può proporre ai Cantoni di provvedere essa stessa alla stampa su carta dei certificati e alla loro trasmissione al richiedente.
 
+<sup>4</sup> Fattura ai Cantoni i costi per la stampa e la trasmissione dei certificati di vaccinazione COVID-19 delle persone che si fanno vaccinare dal 15 luglio 2021.[^2]
+
 ###### Art. 6 Disposizioni generali sugli emittenti dei certificati COVID-19
 
 <sup>1</sup> I Cantoni e il medico in capo dell’esercito designano gli emittenti per i diversi tipi di certificati COVID-19.
@@ -105,7 +107,7 @@ I Cantoni e il medico in capo dell’esercito effettuano una comunicazione all�
 
 ###### Art. 8 Procedura automatizzata per l’emissione di certificati di guarigione dalla COVID-19
 
-<sup>1</sup> Per emettere i certificati di guarigione dalla COVID-19 nell’ambito di una procedura automatizzata, i Cantoni possono permettere di consultare le informazioni sulla guarigione del richiedente nel sistema d’informazione di cui all’articolo 60 della legge del 28 settembre 2012[^2] sulle epidemie e di confrontarle con quelle contenute nella richiesta.
+<sup>1</sup> Per emettere i certificati di guarigione dalla COVID-19 nell’ambito di una procedura automatizzata, i Cantoni possono permettere di consultare le informazioni sulla guarigione del richiedente nel sistema d’informazione di cui all’articolo 60 della legge del 28 settembre 2012[^3] sulle epidemie e di confrontarle con quelle contenute nella richiesta.
 
 <sup>2</sup> A tal fine, i Cantoni possono mettere a disposizione del richiedente un modulo di richiesta elettronico fornito dalla Confederazione.
 
@@ -179,22 +181,22 @@ Un certificato di vaccinazione COVID-19 è emesso per ogni dose:
 - b. in un momento successivo alla vaccinazione, se la cartella clinica o la documentazione primaria riguardante il richiedente a disposizione dell’emittente indica che la vaccinazione è avvenuta e contiene le informazioni di cui all’articolo 14;
 - c.
   in un momento successivo alla vaccinazione, in assenza di una cartella clinica o una documentazione primaria e se uno dei giustificativi seguenti indica in modo affidabile che la vaccinazione è avvenuta e contiene le informazioni di cui all’articolo 14:
-  - 1. certificato internazionale di vaccinazione secondo il modello dell’allegato 6 del Regolamento sanitario internazionale (2005) del 23 maggio 2005[^3], con l’indicazione del vaccino somministrato e corredato della firma e del timbro del servizio responsabile,
+  - 1. certificato internazionale di vaccinazione secondo il modello dell’allegato 6 del Regolamento sanitario internazionale (2005) del 23 maggio 2005[^4], con l’indicazione del vaccino somministrato e corredato della firma e del timbro del servizio responsabile,
   - 2. attestazione dell’avvenuta vaccinazione, fornita da un centro di vaccinazione cantonale,
   - 3. certificato di vaccinazione con l’indicazione del vaccino somministrato e corredato della firma o del timbro del servizio responsabile in Svizzera,
   - 4. altri documenti svizzeri o esteri equivalenti a uno dei giustificativi menzionati nei numeri 1–3.
 
 <sup>3</sup> I certificati di vaccinazione COVID-19 di cui al capoverso 2 lettera c possono essere emessi soltanto dagli emittenti di cui all’articolo 7.
 
-###### Art. 14 Contenuto
+###### Art. 14[^5] Contenuto
 
-Oltre al contenuto generale di tutti i certificati COVID-19, i certificati di vaccinazione COVID-19 contengono le informazioni di cui all’allegato 2 relative alla vaccinazione anti-COVID-19 effettuata, segnatamente l’indicazione se la stessa è avvenuta in modo completo secondo le raccomandazioni dell’UFSP.
+Oltre al contenuto generale di tutti i certificati COVID-19, i certificati di vaccinazione COVID-19 contengono le informazioni di cui all’allegato 2 relative alla vaccinazione anti-COVID-19 effettuata, segnatamente l’indicazione se la stessa è avvenuta in modo completo.
 
 ###### Art. 15 Validità
 
 <sup>1</sup> L’inizio e la fine della validità dei certificati di vaccinazione COVID-19 sono basati sull’allegato 2.
 
-<sup>2</sup> La validità inizia al più presto il giorno della somministrazione dell’ultima dose se la vaccinazione è avvenuta in modo completo secondo le raccomandazioni dell’UFSP.
+<sup>2</sup> La validità inizia al più presto il giorno della somministrazione dell’ultima dose a condizione che la vaccinazione sia avvenuta in modo completo secondo i requisiti di cui all’allegato 2.[^6]
 
 # Sezione 5: Certificati di guarigione dalla COVID-19
 
@@ -221,7 +223,9 @@ Oltre al contenuto generale di tutti i certificati COVID-19, i certificati di gu
 Un certificato di test COVID-19 è emesso in caso di risultato negativo di:
 
 - a. un’analisi di biologia molecolare per il rilevamento del SARS-CoV-2;
-- b. un test rapido SARS-CoV-2 per l’uso professionale secondo lo standard diagnostico.
+- b.[^7] un test rapido SARS-CoV-2 per uso professionale secondo l’articolo 24*a*dell’ordinanza 3 COVID-19 del 19 giugno 2020[^8] a condizione che tale test sia stato autorizzato nell’UE ai fini dell’emissione di un certificato digitale COVID dell’UE.
+
+<sup>1bis</sup> L’UFSP tiene un elenco aggiornato dei test rapidi SARS-CoV-2 secondo il capoverso 1 lettera b e lo pubblica sul proprio sito Internet[^9].[^10]
 
 <sup>2</sup> Le richieste per l’emissione di certificati di test possono essere presentate al più tardi al momento del prelievo del campione.
 
@@ -245,7 +249,7 @@ Oltre al contenuto generale di tutti i certificati COVID-19, i certificati di te
 
 <sup>2</sup> Previa consultazione del Dipartimento federale dell’interno (DFI) e del Dipartimento federale degli affari esteri (DFAE), il Dipartimento federale delle finanze (DFF) aggiorna costantemente l’allegato 5.
 
-<sup>3</sup> Il DFF inserisce nell’allegato i certificati emessi conformemente alle disposizioni applicabili nell’UE e i cui Stati di origine accordano la reciprocità. Può tuttavia rinunciare a inserirvi i certificati per i vaccini che non hanno ottenuto l’autorizzazione nell’UE dall’Agenzia europea per i medicinali conformemente al Regolamento (CE) n. 726/2004[^4].
+<sup>3</sup> Il DFF inserisce nell’allegato i certificati emessi conformemente alle disposizioni applicabili nell’UE e i cui Stati di origine accordano la reciprocità. Può tuttavia rinunciare a inserirvi i certificati per i vaccini che non hanno ottenuto l’autorizzazione nell’UE dall’Agenzia europea per i medicinali conformemente al Regolamento (CE) n. 726/2004[^11].
 
 ###### Art. 23 Riconoscimento di altri certificati esteri
 
@@ -323,7 +327,7 @@ Per i software si applicano i seguenti principi:
 
 ###### Art. 30 Accesso ai sistemi per l’emissione di certificati COVID-19 e la comparazione con i certificati COVID-19 revocati
 
-<sup>1</sup> La registrazione nel sistema per l’emissione di certificati COVID-19 avviene mediante il sistema centrale di accesso e autorizzazione dell’Amministrazione federale per le applicazioni di rete. Sono applicabili le disposizioni dell’ordinanza del 19 ottobre 2016[^5] sui sistemi di gestione delle identità e sui servizi di elenchi della Confederazione (OIAM).
+<sup>1</sup> La registrazione nel sistema per l’emissione di certificati COVID-19 avviene mediante il sistema centrale di accesso e autorizzazione dell’Amministrazione federale per le applicazioni di rete. Sono applicabili le disposizioni dell’ordinanza del 19 ottobre 2016[^12] sui sistemi di gestione delle identità e sui servizi di elenchi della Confederazione (OIAM).
 
 <sup>2</sup> L’UFIT può collegare ai sistemi IAM della Confederazione, oltre a quelli di cui all’articolo 21 OIAM, altri sistemi IAM esterni a condizione che questi ultimi permettano un’identificazione sicura.
 
@@ -367,9 +371,9 @@ Allegato 1
 - a. Cognome e nome (in quest’ordine)
 - b. Data di nascita
 
-## 2 Informazioni sull’editore
+## 2 Informazioni sul Paese in cui è stato somministrato il vaccino <br>o eseguito il test e informazioni sull’editore
 
-- a. Paese emittente («Svizzera»)
+- a. Paese in cui è stato somministrato il vaccino o eseguito il test
 - b. Editore («Ufficio federale della sanità pubblica»)
 
 ## 3 Nota contenuta nei certificati COVID-19 leggibili senza mezzi ausiliari
@@ -384,7 +388,7 @@ Prima di mettersi in viaggio, verificare le misure sanitarie pubbliche applicabi
 
 Allegato 2
 
-(art. 14, 15 cpv. 1 e 33)
+(art. 14, 15 e 33)
 
 # Disposizioni particolari sui certificati di vaccinazione COVID-19
 
@@ -392,8 +396,12 @@ Allegato 2
 
 - 1.1
   Inizio della validità:
-  - a. per una vaccinazione con due dosi di un vaccino mRNA omologato in Svizzera: il giorno della somministrazione della seconda dose;
-  - b. per le persone con una pregressa infezione da SARS-CoV-2 confermata: il giorno della somministrazione della dose unica di un vaccino mRNA omologato in Svizzera.
+  - a. per una vaccinazione che prevede due dosi di vaccino (Comirnaty®, COVID-19 Vaccine Moderna, AstraZeneca, Sinopharm BIBP, Sinovac, Covishield™): il giorno della somministrazione della seconda dose;
+  - b. per una vaccinazione che prevede una dose unica di vaccino (Janssen): il 22° giorno dopo la somministrazione di tale dose;
+  - c.
+    per le persone con una pregressa infezione da SARS-CoV-2 confermata:
+    - 1. il giorno della somministrazione della dose unica di un vaccino secondo la lettera a,
+    - 2. il 22° giorno dopo la somministrazione della dose unica di un vaccino secondo la lettera b.
 - 1.2 Durata di validità di un certificato di vaccinazione COVID-19: 365 giorni calcolati dalla somministrazione dell’ultima dose.
 
 ## 2 Informazioni sul vaccino somministrato
@@ -403,7 +411,7 @@ Allegato 2
 - c. Medicamenti immunologici (nome del vaccino/del prodotto)
 - d. Titolare dell’omologazione del vaccino o, in assenza di tale indicazione per le dosi di vaccino somministrate all’estero, informazioni sul fabbricante
 - e. Quantità di dosi di vaccino somministrate nell’ambito di una serie e quantità complessiva di dosi di vaccino
-- f. Data della vaccinazione e data della somministrazione della dose precedente
+- f. Data di somministrazione dell’ultima dose
 
 Allegato 3
 
@@ -427,19 +435,16 @@ Allegato 4
 
 (art. 20, 21 cpv. 2 e 33)
 
-# Requisiti specifici per i certificati di test COVID-19
+# Disposizioni particolari sui certificati di test COVID-19
 
-## 1 Elenco dei test riconosciuti
-
-- a. Test PCR per il rilevamento del SARS-CoV-2
-- b. Test rapido SARS-CoV-2 per l’uso professionale secondo lo standard diagnostico
+## 1 ...
 
 ## 2 Durata di validità
 
 La durata è calcolata a partire dal prelievo del campione ed è di:
 
 - a. 72 ore per il test PCR;
-- b. 48 ore per il test rapido SARS-CoV-2 per l’uso professionale secondo lo standard diagnostico.
+- b. 48 ore per il test rapido SARS-CoV-2 per uso professionale.
 
 ## 3 Informazioni sul test eseguito
 
@@ -449,7 +454,7 @@ La durata è calcolata a partire dal prelievo del campione ed è di:
 - d. Fabbricante del test (in caso di test rapido SARS-CoV-2)
 - e. Data e ora del prelievo del campione
 - f. Risultato del test («negativo»)
-- g. Centro di test o istituzione presso cui è stato eseguito il test (in caso di test PCR per il rilevamento del SARS-CoV-2)
+- g. Centro di test o istituzione presso cui è stato eseguito il test
 
 Allegato 5
 
@@ -460,7 +465,14 @@ Allegato 5
 ## 1 Certificati riconosciuti emessi da uno Stato membro dell’UE o dell’AELS
 
 [^1]: RS 818.102
-[^2]: RS 818.101
-[^3]: RS 0.818.103
-[^4]: Regolamento (CE) n. 26/2004 del Parlamento europeo e del Consiglio del 31 marzo 2004 che istituisce procedure comunitarie per l’autorizzazione e la sorveglianza dei medicinali per uso umano e veterinario, e che istituisce l’agenzia europea per i medicinali, GU L 136 del 30.04.2004, pag. 1; modificato da ultimo dal regolamento (CE) n. 2019/5, GU L 4 del 7.1.2018, pag. 24.
-[^5]: RS 172.010.59
+[^2]: Introdotto dal n. I dell’O del 30 giu. 2021, in vigore dal 3 lug. 2021 (RU 2021 410).
+[^3]: RS 818.101
+[^4]: RS 0.818.103
+[^5]: Nuovo testo giusta il n. I dell’O del 30 giu. 2021, in vigore dal 3 lug. 2021 (RU 2021 410).
+[^6]: Nuovo testo giusta il n. I dell’O del 30 giu. 2021, in vigore dal 3 lug. 2021 (RU 2021 410).
+[^7]: Nuovo testo giusta il n. I dell’O del 30 giu. 2021, in vigore dal 3 lug. 2021 (RU 2021 410).
+[^8]: RS 818.101.24
+[^9]: www.ufsp.admin.ch > Malattie > Malattie infettive: insorgenze, epidemie, pandemie > Insorgenze e epidemie attuali > Coronavirus > Informazioni per i professionisti della salute > Informazioni specialistiche sui test COVID-19.
+[^10]: Introdotto dal n. I dell’O del 30 giu. 2021, in vigore dal 3 lug. 2021 (RU 2021 410).
+[^11]: Regolamento (CE) n. 26/2004 del Parlamento europeo e del Consiglio del 31 marzo 2004 che istituisce procedure comunitarie per l’autorizzazione e la sorveglianza dei medicinali per uso umano e veterinario, e che istituisce l’agenzia europea per i medicinali, GU L 136 del 30.04.2004, pag. 1; modificato da ultimo dal regolamento (CE) n. 2019/5, GU L 4 del 7.1.2018, pag. 24.
+[^12]: RS 172.010.59
