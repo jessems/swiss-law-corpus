@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/325"
 title: "Ordonnance du 4 juin 2021 sur les certificats attestant la vaccination contre le COVID-19, la guérison du COVID-19 ou la réalisation d’un test de dépistage du COVID-19 (Ordonnance COVID-19 certificats)"
 lang: "fr"
-version: "2021-06-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20210626/fr/xml/fedlex-data-admin-ch-eli-cc-2021-325-20210626-fr-xml-1.xml"
+version: "2021-07-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20210703/fr/xml/fedlex-data-admin-ch-eli-cc-2021-325-20210703-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance<br>sur les certificats attestant la vaccination <br>contre le COVID-1
 
 (Ordonnance COVID-19 certificats)
 
-du 4 juin 2021 (Etat le 26 juin 2021)
+du 4 juin 2021 (Etat le 3 juillet 2021)
 
 Le Conseil fédéral suisse,
 
@@ -70,6 +70,8 @@ L’émetteur informe le demandeur concernant:
 
 <sup>3</sup> La Confédération peut proposer aux cantons de se charger de l’impression sur papier et de la transmission des certificats au demandeur.
 
+<sup>4</sup> Elle facture aux cantons l’impression et la transmission des certificats de vaccination COVID-19 des personnes qui auront été vaccinées à partir du 15 juillet 2021.[^2]
+
 ###### Art. 6 Dispositions générales sur les émetteurs des certificats COVID-19
 
 <sup>1</sup> Les cantons et le médecin en chef de l’armée désignent les émetteurs pour les différents types de certificats COVID-19.
@@ -105,7 +107,7 @@ Les cantons et le médecin en chef de l’armée communiquent à l’OFIT quels 
 
 ###### Art. 8 Procédure automatisée d’établissement de certificats de guérison COVID-19
 
-<sup>1</sup> Pour établir les certificats de guérison COVID-19, les cantons peuvent utiliser une procédure automatisée leur permettant de consulter les informations relatives à la guérison du demandeur enregistrées dans le système d’information visé à l’art. 60 de la loi du 28 septembre 2012 sur les épidémies[^2] et les comparer aux indications fournies dans la demande.
+<sup>1</sup> Pour établir les certificats de guérison COVID-19, les cantons peuvent utiliser une procédure automatisée leur permettant de consulter les informations relatives à la guérison du demandeur enregistrées dans le système d’information visé à l’art. 60 de la loi du 28 septembre 2012 sur les épidémies[^3] et les comparer aux indications fournies dans la demande.
 
 <sup>2</sup> À cette fin, ils peuvent fournir au demandeur un formulaire de demande électronique fourni par la Confédération.
 
@@ -179,7 +181,7 @@ Un certificat de vaccination COVID-19 est établi pour chaque dose:
 - b. à une date ultérieure à celle de la vaccination, lorsque le dossier médical ou la documentation primaire mis à la disposition de l’émetteur indique que le demandeur a été vacciné et comprend toutes les informations visées à l’art. 14;
 - c.
   à une date ultérieure à celle de la vaccination lorsque le dossier médical ou la documentation primaire font défaut et qu’un des justificatifs suivants indique de manière fiable que la vaccination a eu lieu et comprend toutes les indications visées à l’art. 14:
-  - 1. certificat international de vaccination selon le modèle de l’annexe 6 du règlement sanitaire international (2005) du 23 mai 2005[^3], mentionnant le vaccin administré et muni de la signature et du cachet du service responsable,
+  - 1. certificat international de vaccination selon le modèle de l’annexe 6 du règlement sanitaire international (2005) du 23 mai 2005[^4], mentionnant le vaccin administré et muni de la signature et du cachet du service responsable,
   - 2. attestation que la vaccination a eu lieu, établie par un centre de vaccination cantonal,
   - 3. carnet de vaccination mentionnant le vaccin administré et muni de la signature ou du cachet du service responsable en Suisse,
   - 4. autres justificatifs suisses ou étrangers équivalents aux justificatifs cités aux ch. 1 à 3.
@@ -188,13 +190,13 @@ Un certificat de vaccination COVID-19 est établi pour chaque dose:
 
 ###### Art. 14 Contenu
 
-Les certificats de vaccination COVID-19 contiennent, en plus du contenu général de tous les certificats COVID-19, les indications visées à l’annexe 2 concernant le vaccin COVID-19 administré, notamment celle précisant si la vaccination a été entièrement administrée selon les recommandations de l’OFSP.
+Les certificats de vaccination COVID-19 contiennent, en plus du contenu général de tous les certificats COVID-19, les indications visées à l’annexe 2 concernant le vaccin COVID-19 administré, notamment celle précisant si la vaccination a été entièrement administrée.[^5]
 
 ###### Art. 15 Validité
 
 <sup>1</sup> Le début et la durée de validité des certificats de vaccination COVID-19 sont régis par l’annexe 2.
 
-<sup>2</sup> La période de validité commence au plus tôt le jour où la dernière dose est administrée, pour autant que le vaccin ait été administré entièrement selon les recommandations de l’OFSP.
+<sup>2</sup> La période de validité commence au plus tôt le jour où la dernière dose est administrée, pour autant que le vaccin ait été administré entièrement conformément aux exigences visées à l’annexe 2.[^6]
 
 # Section 5 Certificats de guérison COVID-19
 
@@ -221,7 +223,8 @@ Les certificats de guérison COVID-19 contiennent, en plus du contenu général 
 Un certificat de test COVID-19 est établi lors du résultat négatif:
 
 - a. d’une analyse de biologie moléculaire pour le SARS-CoV-2;
-- b. d’un test rapide SARS-CoV-2 avec application par un professionnel selon le «standard diagnostic».
+- b.[^7] d’un test rapide SARS-CoV-2 avec application par un professionnel visé à l’art. 24*a* de l’ordonnance 3 COVID-19 du 19 juin 2020[^8], à condition que le test soit autorisé dans l’UE pour la délivrance d’un «certificat COVID numérique de l’UE».
+- [tab] <sup>1bis</sup> L’OFSP tient à jour une liste des tests rapides SARS-CoV-2 visés à l’al. 1, let. b, et la publie sur son site Internet[^9].[^10]
 
 <sup>2</sup> Les demandes d’établissement de certificats de test peuvent être présentées au plus tard lors du prélèvement de l’échantillon.
 
@@ -245,7 +248,7 @@ Les certificats de test COVID-19 contiennent, en plus du contenu général de to
 
 <sup>2</sup> Le Département fédéral des finances (DFF) actualise en permanence l’annexe 5, après avoir consulté le Département fédéral de l’intérieur (DFI) et le Département fédéral des affaires étrangères (DFAE).
 
-<sup>3</sup> Il inclut dans l’annexe les certificats qui ont été établis conformément aux dispositions applicables dans l’UE et dont les États d’origine accordent la réciprocité. Il n’est cependant pas tenu d’inclure les certificats pour les vaccins qui n’ont pas obtenu une autorisation de l’Agence européenne des médicaments pour l’UE conformément au règlement (CE) n<sup>o</sup> 726/2004[^4].
+<sup>3</sup> Il inclut dans l’annexe les certificats qui ont été établis conformément aux dispositions applicables dans l’UE et dont les États d’origine accordent la réciprocité. Il n’est cependant pas tenu d’inclure les certificats pour les vaccins qui n’ont pas obtenu une autorisation de l’Agence européenne des médicaments pour l’UE conformément au règlement (CE) n<sup>o</sup> 726/2004[^11].
 
 ###### Art. 23 Reconnaissance d’autres certificats étrangers
 
@@ -323,7 +326,7 @@ Les logiciels sont régis par les principes suivants:
 
 ###### Art. 30 Accès au système d’établissement de certificats COVID-19 et au système de recherche des certificats COVID-19 révoqués
 
-<sup>1</sup> La connexion au système d’établissement des certificats COVID-19 s’effectue par l’intermédiaire du système central de gestion des accès et des autorisations de l’administration fédérale pour les applications web. Les dispositions de l’ordonnance du 19 octobre 2016 sur les systèmes de gestion des données d’identification et les services d’annuaires de la Confédération (OIAM)[^5] s’appliquent.
+<sup>1</sup> La connexion au système d’établissement des certificats COVID-19 s’effectue par l’intermédiaire du système central de gestion des accès et des autorisations de l’administration fédérale pour les applications web. Les dispositions de l’ordonnance du 19 octobre 2016 sur les systèmes de gestion des données d’identification et les services d’annuaires de la Confédération (OIAM)[^12] s’appliquent.
 
 <sup>2</sup> L’OFIT peut raccorder aux systèmes IAM de la Confédération d’autres systèmes IAM externes que ceux mentionnés à l’art. 21 OIAM, à condition que ces systèmes permettent une identification sûre.
 
@@ -367,9 +370,9 @@ Annexe 1
 - a. Nom et prénom (dans cet ordre)
 - b. Date de naissance
 
-## 2 Indications concernant l’éditeur
+## 2 Indications concernant le pays dans lequel le vaccin <br>a été administré ou dans lequel le test a été effectué, <br>et indications sur l’émetteur
 
-- a. Pays émetteur («Suisse»)
+- a. Pays dans lequel le vaccin a été administré ou dans lequel le test a été effectué
 - b. Éditeur («Office fédéral de la santé publique»)
 
 ## 3 Remarque à faire figurer sur les certificats COVID-19 lisibles par l’homme
@@ -384,7 +387,7 @@ Avant de voyager, veuillez vérifier les mesures de santé publique et les restr
 
 Annexe 2
 
-(art. 14, 15, al. 1, et 33)
+(art. 14, 15, et 33)
 
 # Dispositions particulières applicables aux certificats de vaccination COVID-19
 
@@ -392,8 +395,12 @@ Annexe 2
 
 - 1.1
   Début de la validité:
-  - a. pour la vaccination avec deux doses d’un vaccin à ARNm autorisé en Suisse: le jour de l’administration de la seconde dose;
-  - b. pour les personnes ayant contracté le SARS-CoV-2 de manière attestée: le jour de l’administration de la dose unique d’un vaccin à ARNm autorisé en Suisse.
+  - a. pour la vaccination avec deux doses (Comirnaty®, COVID-19 Vaccine Moderna, AstraZeneca, Sinopharm BIBP, Sinovac, Covishield™): le jour de l’administration de la seconde dose;
+  - b. pour la vaccination avec une seule dose (Janssen): le 22<sup>e</sup> jour après l’administration de la dose;
+  - c.
+    pour les personnes ayant contracté le SARS-CoV-2 de manière attestée:
+    - 1. le jour de l’administration de la dose unique d’un vaccin visé à la let. a;
+    - 2. le 22<sup>e</sup> jour après l’administration de la dose unique de vaccin conformément à la let. b.
 - 1.2 Durée de validité: 365 jours à partir de l’administration de la dernière dose.
 
 ## 2 Indications concernant le vaccin administré
@@ -403,7 +410,7 @@ Annexe 2
 - c. Médicament immunologique (nom du vaccin/nom du produit)
 - d. Titulaire de l’autorisation de mise sur le marché du vaccin ou, à défaut, informations sur le fabricant
 - e. Nombre dans une série de vaccins et nombre total de doses administrées
-- f. Date de la vaccination et date de la dose reçue précédemment
+- f. Date de l’administration de la dernière dose
 
 Annexe 3
 
@@ -427,19 +434,16 @@ Annexe 4
 
 (art. 20, 21, al. 2, et 33)
 
-# Exigences particulières applicables aux certificats de test COVID-19
+# Dispositions particulières applicables aux certificats <br>de test COVID-19
 
-## 1 Liste des tests reconnus
-
-- a. Test PCR SARS-CoV-2
-- b. Test rapide SARS-CoV-2 avec application par un professionnel selon le «standard diagnostic»
+## 1 ...
 
 ## 2 Durée de validité
 
 La durée de validité, calculée à partir du prélèvement de l’échantillon, est de:
 
 - a. 72 heures pour le test PCR;
-- b. 48 heures pour le test rapide SARS-CoV-2 avec application par un professionnel selon le «standard diagnostic».
+- b. 48 heures pour le test rapide SARS-CoV-2 avec application par un professionnel.
 
 ## 3 Indications concernant le test effectué
 
@@ -449,7 +453,7 @@ La durée de validité, calculée à partir du prélèvement de l’échantillon
 - d. Fabricant du test (pour le test rapide SARS-CoV-2)
 - e. Date et heure du prélèvement de l’échantillon
 - f. Résultat du test («négatif»)
-- g. Centre de test ou institution où le test a été effectué (pour le test PCR pour le SARS-CoV-2)
+- g. Centre de test ou institution où le test a été effectué
 
 Annexe 5
 
@@ -470,7 +474,14 @@ Annexe 5
 | … |  | ; |  |  |
 
 [^1]: RS 818.102
-[^2]: RS 818.101
-[^3]: RS 0.818.103
-[^4]: Règlement (CE) no 726/2004 du Parlement européen et du Conseil du 31 mars 2004 établissant des procédures communautaires pour l’autorisation et la surveillance en ce qui concerne les médicaments à usage humain et à usage vétérinaire, et instituant une Agence européenne des médicaments, JO L 136 du 30.4.2004, p. 1; modifié en dernier lieu par le règlement (UE) no 2019/5, JO L 4 du 7.1.2018, p. 24.
-[^5]: RS 172.010.59
+[^2]: Introduit par le ch.I de l’O du 30 juin 2021 (Ordonnance COVID-19 certificats), en vigueur depuis le 3 juil. 2021 (RO 2021 410).
+[^3]: RS 818.101
+[^4]: RS 0.818.103
+[^5]: Nouvelle teneur selon le ch.I de l’O du 30 juin 2021 (Ordonnance COVID-19 certificats), en vigueur depuis le 3 juil. 2021 (RO 2021 410).
+[^6]: Nouvelle teneur selon le ch.I de l’O du 30 juin 2021 (Ordonnance COVID-19 certificats), en vigueur depuis le 3 juil. 2021 (RO 2021 410).
+[^7]: Nouvelle teneur selon le ch.I de l’O du 30 juin 2021 (Ordonnance COVID-19 certificats), en vigueur depuis le 3 juil. 2021 (RO 2021 410).
+[^8]: RS 818.101.24
+[^9]: www.bag.admin.ch > Maladies > Maladies infectieuses: flambées, épidémies, pandémies > Flambées et épidémies actuelles > Coronavirus > Informations pour les professionnels de la santé > Informations techniques sur les tests COVID-19
+[^10]: Introduit par le ch.I de l’O du 30 juin 2021 (Ordonnance COVID-19 certificats), en vigueur depuis le 3 juil. 2021 (RO 2021 410).
+[^11]: Règlement (CE) no 726/2004 du Parlement européen et du Conseil du 31 mars 2004 établissant des procédures communautaires pour l’autorisation et la surveillance en ce qui concerne les médicaments à usage humain et à usage vétérinaire, et instituant une Agence européenne des médicaments, JO L 136 du 30.4.2004, p. 1; modifié en dernier lieu par le règlement (UE) no 2019/5, JO L 4 du 7.1.2018, p. 24.
+[^12]: RS 172.010.59
