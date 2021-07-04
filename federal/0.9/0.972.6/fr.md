@@ -4,8 +4,8 @@ sr: "0.972.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/389"
 title: "Statuts du 29 juin 2015 de la Banque asiatique d'investissement dans les infrastructures (avec annexes)"
 lang: "fr"
-version: "2020-05-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/389/20200511/fr/xml/fedlex-data-admin-ch-eli-cc-2016-389-20200511-fr-xml-1.xml"
+version: "2021-07-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/389/20210705/fr/xml/fedlex-data-admin-ch-eli-cc-2016-389-20210705-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 25 avril 2016
 
 Entrés en vigueur pour la Suisse le 25 avril 2016
 
-(Etat le 11 mai 2020)
+(Etat le 5 juillet 2021)
 
 Les pays au nom desquels est signé le présent Accord,
 
@@ -772,7 +772,7 @@ Le Conseil des gouverneurs définit les règles d’organisation de chaque élec
 
 10. *Privilèges de membre fondateur.* La désignation et le vote des gouverneurs au profit des administrateurs, ainsi que la désignation des administrateurs suppléants par les administrateurs, respectent le principe selon lequel chaque membre fondateur a le privilège de désigner l’administrateur ou un administrateur suppléant de sa circonscription à titre permanent ou sur une base tournante.
 
-Champ d’application le 11 mai 2020
+Champ d’application le 5 juillet 2021
 
 | États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -780,6 +780,7 @@ Champ d’application le 11 mai 2020
 | Algérie | 27 décembre | 2019 A | 27 décembre | 2019 |
 | Allemagne* | 21 décembre | 2015 | 25 décembre | 2015 |
 | Arabie Saoudite | 19 février | 2016 | 19 février | 2016 |
+| Argentine | 30 mars | 2021 A | 30 mars | 2021 |
 | Australie | 10 novembre | 2015 | 25 décembre | 2015 |
 | Autriche | 3 décembre | 2015 | 25 décembre | 2015 |
 | Azerbaïdjan | 24 juin | 2016 | 24 juin | 2016 |
@@ -787,6 +788,8 @@ Champ d’application le 11 mai 2020
 | Bangladesh | 22 mars | 2016 | 22 mars | 2016 |
 | Bélarus | 17 janvier | 2019 A | 17 janvier | 2019 |
 | Belgique | 10 juillet | 2019 A | 10 juillet | 2019 |
+| Bénin | 27 mai | 2020 A | 27 mai | 2020 |
+| Brésil | 2 novembre | 2020 | 2 novembre | 2020 |
 | Brunéi | 12 octobre | 2015 | 25 décembre | 2015 |
 | Cambodge | 17 mai | 2016 | 17 mai | 2016 |
 | Canada | 19 mars | 2018 A | 19 mars | 2018 |
@@ -802,11 +805,14 @@ Champ d’application le 11 mai 2020
 | Espagne | 19 décembre | 2017 | 19 décembre | 2017 |
 | Éthiopie | 13 mai | 2017 A | 13 mai | 2017 |
 | Fidji | 11 décembre | 2017 A | 11 décembre | 2017 |
+| France | 16 juin | 2016 | 16 juin | 2016 |
 | Finlande | 7 janvier | 2016 | 7 janvier | 2016 |
 | Géorgie | 14 décembre | 2015 | 25 décembre | 2015 |
 | Ghana | 21 février | 2020 A | 21 février | 2020 |
 | Grèce | 20 août | 2019 A | 20 août | 2019 |
+| Guinée | 12 juillet | 2019 A | 12 juillet | 2019 |
 | Hongrie | 16 juin | 2017 A | 16 juin | 2017 |
+| Ìles Cook | 1<sup>er</sup> juin | 2020 A | 1<sup>er</sup> juin | 2020 |
 | Inde | 11 janvier | 2016 | 11 janvier | 2016 |
 | Indonésie | 14 janvier | 2016 | 14 janvier | 2016 |
 | Iran | 16 janvier | 2017 | 16 janvier | 2017 |
@@ -818,6 +824,7 @@ Champ d’application le 11 mai 2020
 | Kazakhstan | 18 avril | 2016 | 18 avril | 2016 |
 | Kirghizistan | 11 avril | 2016 | 11 avril | 2016 |
 | Laos | 15 janvier | 2016 | 15 janvier | 2016 |
+| Libéria | 4 janvier | 2021 A | 4 janvier | 2021 |
 | Luxembourg | 8 décembre | 2015 | 25 décembre | 2015 |
 | Madagascar | 25 juin | 2018 A | 25 juin | 2018 |
 | Malaisie | 27 mars | 2017 A | 27 mars | 2017 |
@@ -848,6 +855,7 @@ Champ d’application le 11 mai 2020
 | Suède* | 23 juin | 2016 | 23 juin | 2016 |
 | Suisse* | 25 avril | 2016 | 25 avril | 2016 |
 | Tadjikistan | 16 janvier | 2016 | 16 janvier | 2016 |
+| Tonga | 5 janveir | 2021 A | 5 janvier | 2021 |
 | Turquie | 15 janvier | 2016 | 15 janvier | 2016 |
 | Thaïlande* | 20 juin | 2016 | 20 juin | 2016 |
 | Timor-Leste | 22 novembre | 2017 A | 22 novembre | 2017 |
