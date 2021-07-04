@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/765"
 title: "Ordonnance du 23 octobre 2013 sur les paiements directs versés dans l'agriculture (Ordonnance sur les paiements directs, OPD)"
 short: "OPD"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/765/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2013-765-20210101-fr-xml-3.xml"
+version: "2021-07-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/765/20210705/fr/xml/fedlex-data-admin-ch-eli-cc-2013-765-20210705-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les paiements directs versés dans l’agriculture
 
 (Ordonnance sur les paiements directs, OPD)
 
-du 23 octobre 2013 (Etat le 1<sup>er</sup> janvier 2021)
+du 23 octobre 2013 (Etat le 5 juillet 2021)
 
 Le Conseil fédéral suisse,
 
@@ -1862,7 +1862,7 @@ Annexe 1
 | **a.****Semences de céréales** |  |
 |---|---|
 | – Pause entre les cultures | Semences de multiplication des étapes prébase, base et R1: au maximum deux années de culture consécutives. |
-| **b.****Plants de po****m****mes de terre** |  |
+| **b.****Plants de pommes de terre** |  |
 | – Protection phytosanitaire | Utilisation d’aphicides (seulement pour les cultures sous tunnel) et d’huiles autorisée dans les étapes prébase et base, y compris pour la production de plants certifiés de la classe A. Le traitement avec des aphicides (excepté pour les cultures sous tunnel) n’est possible qu’avec une autorisation spéciale délivrée par Agroscope. |
 | **c.****Semences de maïs** |  |
 | – Pause entre les cultures | Pour les semis sous litière, sous-semis ou prairies à maïs: au maximum cinq années de culture consécutives, ensuite pause de trois ans sans maïs. Autres procédés culturaux: au maximum trois années de culture consécutives, ensuite pause de deux ans sans maïs. |
@@ -2848,7 +2848,7 @@ Annexe 7
 | *10.**Surfaces viticoles présentant une biodiversité naturelle* | – | 1100 |
 | *11.**Prairies riveraines d’un cours d’eau* | 450 |  |
 | *12.**Surfaces herbagères et surfaces à litière riches en espèces dans la région d’estivage* | – | 150, mais au max 300 par PN |
-| *13.**Surface de promotion de la biodiversité spécif**i**que de la région* | – | – |
+| *13.**Surface de promotion de la biodiversité spécifique de la région* | – | – |
 | *14.**Bandes fleuries pour les pollinisateurs et les autres organismes utiles* | 2500 |  |
 
 - 3.1.2 Les contributions sont les suivantes:
