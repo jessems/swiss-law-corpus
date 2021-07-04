@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/765"
 title: "Verordnung vom 23. Oktober 2013 über die Direktzahlungen an die Landwirtschaft (Direktzahlungsverordnung, DZV)"
 short: "DZV"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/765/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2013-765-20210101-de-xml-3.xml"
+version: "2021-07-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/765/20210705/de/xml/fedlex-data-admin-ch-eli-cc-2013-765-20210705-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Direktzahlungen an die Landwirtschaft
 
 (Direktzahlungsverordnung, DZV)
 
-vom 23. Oktober 2013 (Stand am 1. Januar 2021) (Stand am 1. Januar 2021)
+vom 23. Oktober 2013 (Stand am 5. Juli 2021) (Stand am 5. Juli 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -659,9 +659,9 @@ Biodiversitätsbeiträge werden pro Hektare für folgende eigene oder gepachtete
 - p. regionsspezifische Biodiversitätsförderflächen;
 - q.[^48] Blühstreifen für Bestäuber und andere Nützlinge.
 
-<sup>1bis</sup>
+<sup>1b</sup>
 
-Biodiversitätsbeiträge werden pro Baum für folgende eigene oder gepachtete Bäume gewährt:[^49]
+<sup>is</sup> Biodiversitätsbeiträge werden pro Baum für folgende eigene oder gepachtete Bäume gewährt:[^49]
 
 - a. Hochstamm-Feldobstbäume;
 - b. einheimische standortgerechte Einzelbäume und Alleen.[^50]
@@ -2850,7 +2850,7 @@ Anhang 7
 | *4.**Extensive Weiden und Waldweiden* | 450 | 700 |
 | *5.**Hecken, Feld- und Ufergehölze* | 2160 | 2840 |
 | *6.**Buntbrache* | 3800 |  |
-| *7.* *Rotationsbrache* | 3300 |  |
+| *7.**Rotati**onsbrache* | 3300 |  |
 | *8.**Ackerschonstreifen* | 2300 |  |
 | *9.**Saum auf Ackerfläche* | 3300 |  |
 | *10.**Rebflächen mit natürlicher Artenvie**l**falt* | – | 1100 |

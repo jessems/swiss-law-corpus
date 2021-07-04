@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/765"
 title: "Ordinanza del 23 ottobre 2013 concernente i pagamenti diretti all'agricoltura (Ordinanza sui pagamenti diretti, OPD)"
 short: "OPD"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/765/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2013-765-20210101-it-xml-3.xml"
+version: "2021-07-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/765/20210705/it/xml/fedlex-data-admin-ch-eli-cc-2013-765-20210705-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente i pagamenti diretti all’agricoltura
 
 (Ordinanza sui pagamenti diretti, OPD)
 
-del 23 ottobre 2013 (Stato 1° gennaio 2021)
+del 23 ottobre 2013 (Stato 5 luglio 2021)
 
 Il Consiglio federale svizzero,
 
@@ -2564,7 +2564,7 @@ Allegato 6
   Agli animali devono essere concesse le seguenti uscite:
   - a. dal 1° maggio al 31 ottobre: almeno 26 uscite mensili al pascolo;
   - b. dal 1° novembre al 30 aprile: almeno 13 uscite mensili su una superficie di uscita o al pascolo.
-- 2.2 Agli animali della specie bovina e ai bufali, esclusi le vacche da latte, le altre vacche e gli animali da ingrasso di sesso femminile di età superiore a 160 giorni, in alternativa al numero 2.1 può essere concesso in permanenza un accesso a una superficie di uscita durante tutto l’anno.
+- 2.2 Agli animali della specie bovina e ai bufali, esclusi le vacche da latte, le altre vacche e gli animali da allevamento di sesso femminile di età superiore a 160 giorni, in alternativa al numero 2.1 può essere concesso in permanenza un accesso a una superficie di uscita durante tutto l’anno.
 - 2.3
   L’accesso al pascolo o alla superficie di uscita può essere limitato nelle seguenti situazioni:
   - a. durante i dieci giorni precedenti la data probabile del parto e durante i dieci giorni successivi al parto;
