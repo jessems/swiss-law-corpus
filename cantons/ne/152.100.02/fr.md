@@ -1,46 +1,44 @@
 ---
 jurisdiction: "NE"
 number: "152.100.02"
-title: "Règlement d'organisation du Département de l'économie et de l'action sociale"
+title: "Règlement d’organisation du Département de l’emploi et de la cohésion sociale"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/64055/fr"
+version: "2021-07-05"
+source: "https://www.lexfind.ch/tolv/207732/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12243"
 format: "pdf"
 ---
 
 152.100.02
-13
-novembre
-2013
+5
+juillet
+2021
 
 Règlement
-d'organisation du Département de l'économie et de
-l'action sociale (RO-DEAS)
+d’organisation du Département de l’emploi et de la
+cohésion sociale (RO-DECS)
 
-Etat au
-1er janvier 2019
-
-Le Conseil d’Etat de la République et Canton de Neuchâtel,
-vu la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale
-(LCE), du 22 mars 19831);
+Le Conseil d’État de la République et Canton de Neuchâtel,
+vu la loi sur l'organisation du Conseil d'État et de l'administration cantonale
+(LCE), du 22 mars 19831) ;
 vu l'arrêté fixant les attributions et l'organisation des départements et de la
-chancellerie d'Etat, du 26 juillet 20132);
-sur la proposition du conseiller d'Etat, chef du Département de l'économie et de
-l'action sociale,
-arrête:
+chancellerie d'État, du 25 mai 20212) ;
+sur la proposition de la conseillère d’État, cheffe du Département de l’emploi et
+de la cohésion sociale,
+arrête :
 
-Section 1: Dispositions générales
+Section 1 : Dispositions générales
 Tâches
 
-Article premier Le Département de l’économie et de l'action sociale (ci-après:
-le département) assume les tâches dévolues à l’Etat dans les domaines du
-développement et de la promotion de l’économie et du tourisme, du registre du
-commerce, de la politique régionale, de la statistique, de l’emploi et de la lutte
-contre le chômage, de l’intégration professionnelle, des migrations, de
-l’intégration des étrangers et de la prévention du racisme, de la protection des
+Article premier Le Département de l’emploi et de la cohésion sociale (DECS ;
+ci-après : le département) assume les tâches dévolues à l’État dans les
+domaines de l’emploi et de la lutte contre le chômage, de l’intégration
+professionnelle, de l’inclusion et de l’accompagnement des personnes vivant
+avec un handicap, des migrations, de l’intégration des étrangères et des
+étrangers, de la prévention du racisme, de la protection des travailleuses et des
 travailleurs, des assurances sociales fédérales AVS, AI et APG, des allocations
-familiales, ainsi qu'en matière d'action sociale et d'assurance-maladie.
+familiales, ainsi qu'en matière d'action sociale, d'assurance-maladie, de lutte
+contre la violence domestique et de politique familiale et d'égalité.
 
 Organisation
 
@@ -52,39 +50,37 @@ Le département dispose d’un secrétariat général.
 
 2
 
-Il comprend les services suivants:
+Il comprend les services suivants :
 
-a) le service de l'économie;
-b) le service de l'emploi;
-c) le service des migrations;
-d) le service de la cohésion multiculturelle;
-e) le service de l'action sociale;
-f) le service de statistique.
+a) le service de l'emploi ;
+b) le service des migrations ;
+c) le service de la cohésion multiculturelle ;
+d) le service de l'action sociale ;
+e) le service d’accompagnement et d’hébergement de l’adulte.
 3
 
-Il est chargé des relations avec les entités suivantes:
+Il est chargé des relations avec les entités suivantes :
 
-a) Centre neuchâtelois d'intégration professionnelle (CNIP);
-b) Caisse cantonale neuchâteloise d'assurance-chômage (CCNAC);
-c) Caisse cantonale neuchâteloise de compensation (CCNC);
+a) Centre neuchâtelois d'intégration professionnelle (CNIP) ;
+b) Caisse cantonale neuchâteloise d'assurance-chômage (CCNAC) ;
+c) Caisse cantonale neuchâteloise de compensation (CCNC) ;
 d) Office de l'assurance-invalidité (OAI).
+Rencontre des
+services
 
-FO 2013 No 46
+Art. 3 1La cheffe ou le chef du département rencontre régulièrement les cheffe-s des services et des autres entités, sous forme de réunion générale ou
+individuelle.
+FO 2021 No 27
 1) RSN 152.100
 2) RSN 152.100.0
 
 1
 
 152.100.02
-Rencontre des
-services
-
-Art. 3 1Le chef du département rencontre régulièrement les chefs des services
-et des autres entités, sous forme de réunion générale ou individuelle.
 2
 
-Le secrétaire général participe à ces réunions et assure la liaison entre le chef
-du département et les services.
+La ou le secrétaire général participe à ces réunions et assure la liaison entre la
+cheffe ou le chef du département et les services.
 3
 
 Le secrétariat des rencontres est assuré par le secrétariat général.
@@ -92,99 +88,97 @@ Le secrétariat des rencontres est assuré par le secrétariat général.
 Structures et
 compétences
 
-Art. 4 1Les structures et les compétences des services, des offices et des
-autres entités administratives sont fixées par le présent règlement.
+Art. 4
+
+1Les compétences des services sont fixées par le présent règlement.
+
 2L'attribution de tâches ou de mandats spéciaux est réservée.
 
-Section 2: Secrétariat général
+Section 2 : Secrétariat général
 Tâches
 
-Art. 53) 1Le secrétariat général du département est chargé des tâches de
-coordination, de planification, de conseil et d'information.
+Art. 5 1Le secrétariat général est chargé des tâches de coordination, de
+planification, de conseil et d'information.
 2
 
-Il a notamment pour tâches:
+Il a notamment pour mission :
 
-a) de conseiller et assister le chef du département;
-b) de gérer et administrer le secrétariat du chef du département;
-c) d'assurer la coordination des activités internes au département;
-d) d'assurer la coordination interdépartementale;
-e) de coordonner et contrôler les procédures financières;
-f) d'assumer les tâches incombant au département en matière de ressources
-humaines;
-g) de veiller à la communication et à l'information interne et externe en
-collaboration avec la chancellerie d'Etat;
-h) surveiller l'application de la législation en matière d'allocations familiales;
-i) effectuer tout paiement, sur le budget du département, qui n'incombe pas à
-une autre entité.
+a) le conseil et l’assistance de la cheffe ou du chef du département ;
+b) la gestion et l’administration du secrétariat de la cheffe ou du chef du
+département ;
+c) la coordination des activités internes au département ;
+d) la coordination interdépartementale ;
+e) la planification, la direction et la coordination de la gestion financière en
+application de la loi sur les finances de l'État et des communes (LFinEC), du
+24 juin 20143) ;
+f) les tâches incombant au département en matière de ressources humaines ;
+g) la communication et l'information interne et externe en collaboration avec la
+chancellerie d'État ;
+h) la surveillance de l'application de la législation en matière d'allocations
+familiales ;
+i) tout paiement, sur le budget du département, qui n'incombe pas à une autre
+entité.
 3
 
 Il assure également le secrétariat de l'office cantonal de conciliation en matière
 de conflits collectifs du travail.
+4
 
-Section 3: Services
-Service de
-l'économie
+L'office de la politique familiale et de l'égalité lui est rattaché administrativement.
 
-Art. 6 1Le service de l'économie est chargé de l'application de la législation en
-matière de politique économique, touristique et régionale; à ce titre, il est
-notamment chargé de:
-a) appuyer les entreprises innovatrices;
-b) promouvoir l'image de la place économique neuchâteloise;
-c) prospecter et implanter des entreprises;
-d) faciliter les procédures en lien avec les entreprises;
-
-3)
-
-2
-
-Teneur selon A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1 er mai 2017 et R du 6 mars
-2019 (RSN 150.51; FO 2019 N° 10) avec effet rétroactif au 1er janvier 2019
-
-152.100.02
-e) assurer des collaborations et partenariats dans le domaine de la promotion
-économique au plan international, national, intercantonal ou cantonal, aussi
-bien avec les acteurs publics ou parapublics que privés;
-f) accorder des aides ciblées.
-2
-
-Le registre du commerce relève administrativement du service de l'économie.
-Il est notamment chargé de:
-a) tenir le registre du commerce selon les exigences du droit fédéral;
-b) conserver les registres des régimes matrimoniaux.
+Section 3 : Services
 Le service de l'emploi est chargé d’assurer, en collaboration avec les
 acteurs politiques, économiques et sociaux, le développement équilibré du
 marché de l'emploi.
 
-Service de l'emploi Art. 74)
+Service de l'emploi Art. 7
 
 1
 
 2
 
 Dans ce but, et dans le respect des législations fédérales et cantonales, le
-service de l'emploi:
-a) participe à l'élaboration, à la mise en œuvre et à l'évaluation de la politique
-de l'emploi et de sa stratégie;
-b) développe des relations étroites avec les employeurs, pour répondre à leurs
-besoins de compétences à court, moyen et long terme, en leur fournissant
-des conseils et en traitant efficacement leurs demandes;
-c) contribue à la préservation de l'emploi et au maintien de l'employabilité;
-d) déploie les actions permettant une intégration professionnelle réussie;
-e) veille au respect de la santé et de la sécurité dans le cadre professionnel;
-f) lutte contre la fraude et les abus.
+service de l'emploi a notamment comme champ d’activité :
+a) l'élaboration, la mise en œuvre et l'évaluation de la politique de l'emploi et de
+sa stratégie ;
+b) le développement de relations étroites avec les employeurs, pour répondre à
+leurs besoins de compétences à court, moyen et long terme, en leur
+fournissant des conseils et en traitant efficacement leurs demandes ;
+
+3)
+
+2
+
+RSN 601
+
+152.100.02
+c) le concours à la préservation de l'emploi et au maintien de l'employabilité ;
+d) la mise en place d’actions permettant une intégration professionnelle
+réussie ;
+e) le respect de la santé et de la sécurité dans le cadre professionnel ;
+f) la lutte contre la fraude et les abus.
 Service des
 migrations
 
-Art. 8 Le service des migrations est chargé des missions suivantes:
-a) appliquer la législation fédérale et cantonale sur le séjour et l'établissement
-des étrangers;
-b) appliquer la législation fédérale et cantonale en matière de main-d'œuvre
-étrangère;
-c) appliquer la législation fédérale et cantonale en matière d'asile, y compris
-assurer la prise en charge sociale des requérants d'asile, des personnes
-admises provisoirement et des réfugiés bénéficiaires d'une autorisation de
-séjour ou d'une admission provisoire.
+Art. 8 Le service des migrations est chargé de :
+a) la mise en œuvre de la politique de l'asile et du droit des étrangers et de
+l’intégration ;
+b) la collaboration à la procédure fédérale en matière d'asile et à l'exécution des
+décisions du Secrétariat d'État aux migrations ;
+c) la gestion de l'aide sociale, y compris l'aide d'urgence, en faveur des
+personnes relevant du domaine de l’asile en s’assurant du respect de la
+subsidiarité dans le versement des prestations ;
+d) le déploiement de stratégies d’intégration sociale et professionnelle du
+canton et de la Confédération pour les populations migrantes ;
+e) le traitement des demandes de main-d’œuvre étrangère et des annonces
+d'exercice d'une activité lucrative, y compris dans le cadre du détachement
+de travailleurs ;
+f) le prononcé de sanctions administratives en cas d’infractions commises par
+les employeurs et prestataires indépendants ;
+g) le traitement des demandes d'octroi, de prolongation et de renouvellement
+des titres de séjour et des visas, et la révocation d’autorisations ;
+h) l’organisation des retours volontaires et l’exécution des renvois de Suisse
+ainsi que les expulsions pénales.
 
 Service de la
 cohésion
@@ -198,130 +192,82 @@ action favorisant la cohésion multiculturelle.
 Service de l'action
 sociale
 
-Art. 10 Le service de l'action sociale est chargé des missions suivantes:
-a) appliquer la législation sur l'action sociale;
-b) appliquer la législation concernant l'harmonisation et la coordination des
-prestations sociales;
+Art. 10 1Le service de l'action sociale est chargé d’appliquer les textes
+législatifs suivants :
+a) la législation sur l'action sociale ;
+b) la législation concernant l'harmonisation et la coordination des prestations
+sociales ;
+c) la législation sur le recouvrement et l'avance des contributions d'entretien ;
+d) la législation sur les aides à la formation (bourses et prêts d'études) ;
+e) la loi d'introduction de la loi fédérale sur l'assurance-maladie ;
+f) la législation sur la lutte et la prévention contre le surendettement.
+Il a notamment comme champs d’activité :
 
-4)
+2
 
-Teneur selon A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1 er mai 2017
+a) la coordination de l'action sociale dans le canton ;
+b) la prévention des causes d'indigence et d'exclusion sociale ;
 
 3
 
 152.100.02
-c) appliquer la législation sur le recouvrement et l'avance des contributions
-d'entretien;
-d) appliquer la législation sur les aides à la formation (bourses et prêts d'études);
-e) appliquer la loi d'introduction de la loi fédérale sur l'assurance-maladie;
-f) appliquer la législation sur l'aide au désendettement et à la prévention de
-l'endettement;
-g) assurer la coordination de l'action sociale dans le canton;
-h) prévenir les causes d'indigence et d'exclusion sociale;
-i) favoriser l'autonomie et l'intégration sociale et professionnelle des personnes
-dans le besoin;
-j) conseiller et surveiller les autorités d'aide sociale.
-Service de
-statistique
+c) la favorisation de l'autonomie et l'intégration sociale et professionnelle des
+personnes dans le besoin ;
+d) le conseil et la surveillance des autorités d'aide sociale.
+Service
+d’accompagnement et
+d’hébergement de
+l’adulte
 
-Art. 11 Le service de statistique est chargé de l'application de la législation en
-matière de statistique et, à ce titre, des missions suivantes:
-a) fournir aux autorités cantonales et communales, ainsi qu'à la collectivité dans
-son ensemble, des informations statistiques pertinentes, significatives,
-fiables et cohérentes;
-b) collecter, produire, traiter, analyser et stocker des données à but statistique
-sur la base de principes scientifiques choisis en toute indépendance, dans le
-respect de la charte de la statistique publique suisse;
-c) contribuer au développement du système suisse d'information statistique en
-collaborant avec la Confédération, les autres cantons, les communes et
-divers partenaires.
-
-Centre
-neuchâtelois
-d'intégration
-professionnelle
-
-Art. 12 1Le Centre neuchâtelois d'intégration professionnelle (CNIP) est un
-établissement autonome de droit public doté de la personnalité juridique qui a
-pour but la mise en place d'un outil d'aide à la réinsertion professionnelle destiné
-à des adultes peu ou pas qualifiés.
+Art. 11 1Le service d’accompagnement et d’hébergement de l’adulte (SAHA)
+est chargé de veiller à la mise en place d’un équipement étatique ou
+paraétatique satisfaisant au besoin de prise en charge des adultes vivant avec
+un handicap, y compris les personnes en situation d'addiction ou de grande
+précarité sociale.
 2
 
-Son organisation fait l'objet d'une loi spéciale5).
+Il favorise leur inclusion dans la société et leur égalité de traitement.
 
-Caisse cantonale
-neuchâteloise
-d'assurancechômage
-
-Art. 13 1La Caisse cantonale d’assurance-chômage (CCNAC) est un
-établissement autonome de droit public sans personnalité juridique chargé de
-l’application de la législation sur l’assurance-chômage obligatoire et l’indemnité
-en cas d’insolvabilité.
-2
-
-Elle peut être chargée de tâches cantonales d'exécution dans le domaine de
-l'emploi.
 3
 
-Son organisation fait l'objet d'un règlement spécial soumis à l'approbation du
-Secrétariat d'Etat à l'économie.
-Caisse cantonale
-de compensation
+Il leur garantit la mise à disposition de prestations répondant à leurs besoins.
 
-Art. 14 1La Caisse cantonale de compensation (CCNC) est un établissement
-autonome de droit public doté de la personnalité juridique et notamment chargé
-de l'application de la législation en matière d'assurance-vieillesse, survivants et
-invalidité et en matière de prestations complémentaires.
-
-5)
-
+Il assure la pertinence de l’orientation et planifie les offres en tentant compte de
+l’évolution de la demande et des modes de prises en charge.
 4
 
-RSN 414.231.0
+5
 
-152.100.02
-2
+Il garantit la qualité, le subventionnement et la surveillance du dispositif de
+prestations.
 
-Elle gère et administre la Caisse cantonale neuchâteloise de compensation
-pour allocations familiales.
-3
-
-Son organisation fait l'objet d'une loi spéciale6).
-
-Office de
-l'assuranceinvalidité
-
-Art. 15 1L'Office de l’assurance-invalidité (OAI) est un établissement autonome
-de droit public doté de la personnalité juridique et notamment chargé de
-l'application de la législation en matière d'assurance-invalidité.
-2
-
-Son organisation fait l'objet d'une loi spéciale7).
-
-Section 4: Dispositions finales
+Section 4 : Dispositions finales
 Dispositions
 particulières
 
-Art. 16 Le département peut arrêter des dispositions particulières concernant
+Art. 12 Le département peut arrêter des dispositions particulières concernant
 les tâches et l'organisation interne des services.
+
+Abrogation
+
+Art. 13 Le règlement d’organisation du Département de l’économie et de
+l’action sociale (RO-DEAS), du 13 novembre 20134), est abrogé.
 
 Entrée en vigueur
 et publication
 
-Art. 17
+Art. 14
 
 1Le présent règlement entre en vigueur immédiatement.
 
 2Il sera publié
 
-dans la Feuille officielle et inséré au Recueil de la législation
-
 neuchâteloise.
 
-6)
-7)
+4)
 
-RSN 820.10
-RSN 820.10
+4
 
-5
+FO 2013 N° 46
+
+dans la Feuille officielle et inséré au Recueil de la législation
