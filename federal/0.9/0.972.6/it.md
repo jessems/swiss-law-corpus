@@ -4,8 +4,8 @@ sr: "0.972.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/389"
 title: "Statuto del 29 giugno 2015 Banca asiatica d'investimento per le infrastrutture (con all.)"
 lang: "it"
-version: "2020-05-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/389/20200511/it/xml/fedlex-data-admin-ch-eli-cc-2016-389-20200511-it-xml-1.xml"
+version: "2021-07-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/389/20210705/it/xml/fedlex-data-admin-ch-eli-cc-2016-389-20210705-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Strumento di ratifica depositato dalla Svizzera il 25 aprile 2016
 
 Entrato in vigore per la Svizzera il 25 aprile 2016
 
-(Stato 11 maggio 2020)
+(Stato 5 luglio 2021)
 
 Gli Stati a nome dei quali è firmato il presente Accordo,
 
@@ -772,26 +772,30 @@ Il Consiglio dei Governatori definisce le regole per l’organizzazione di ogni 
 
 10. *Privilegi dei membri fondatori.* La designazione e la votazione degli Amministratori da parte dei Governatori nonché la nomina degli Amministratori supplenti da parte degli Amministratori rispettano il principio secondo cui ogni membro fondatore ha il privilegio di designare l’Amministratore o un Amministratore supplente della sua circoscrizione a titolo permanente o a rotazione.
 
-Campo d’applicazione l'11 maggio 2020
+Campo d’applicazione il 5 luglio 2021
 
 | Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Afghanistan | 13 ottobre | 2017 A | 13 ottobre | 2017 |
 | Algeria | 27 dicembre | 2019 A | 27 dicembre | 2019 |
 | Arabia Saudita | 19 febbraio | 2016 | 19 febbraio | 2016 |
+| Argentina | 30 marzo | 2021 A | 30 marzo | 2021 |
 | Australia | 10 novembre | 2015 | 25 dicembre | 2015 |
 | Austria | 3 dicembre | 2015 | 25 dicembre | 2015 |
 | Azerbaigian | 24 giugno | 2016 | 24 giugno | 2016 |
 | Bahrein | 24 agosto | 2018 A | 24 agosto | 2018 |
 | Bangladesh | 22 marzo | 2016 | 22 marzo | 2016 |
 | Belgio | 10 luglio | 2019 A | 10 luglio | 2019 |
+| Benin | 27 maggio | 2020 A | 27 maggio | 2020 |
 | Bielorussia | 17 gennaio | 2019 A | 17 gennaio | 2019 |
+| Brasile | 2 novembre | 2020 | 2 novembre | 2020 |
 | Brunei | 12 ottobre | 2015 | 25 dicembre | 2015 |
-| Canada | 19 marzo | 2018 A | 19 marzo | 2018 |
 | Cambogia | 17 maggio | 2016 | 17 maggio | 2016 |
+| Canada | 19 marzo | 2018 A | 19 marzo | 2018 |
 | Cina | 26 novembre | 2015 | 25 dicembre | 2015 |
 | Hong Kong | 2 dicembre | 2015 | 25 dicembre | 2015 |
 | Cipro | 25 giugno | 2018 A | 25 giugno | 2018 |
+| Cook, Isole | 1° giugno | 2020 A | 1° giugno | 2020 |
 | Corea (Sud) | 11 dicembre | 2015 | 25 dicembre | 2015 |
 | Costa d’Avorio | 26 febbraio | 2020 A | 26 febbraio | 2020 |
 | Danimarca | 15 gennaio | 2016 | 15 gennaio | 2016 |
@@ -802,11 +806,13 @@ Campo d’applicazione l'11 maggio 2020
 | Figi | 11 dicembre | 2017 A | 11 dicembre | 2017 |
 | Filippine | 28 dicembre | 2016 A | 28 dicembre | 2016 |
 | Finlandia | 7 gennaio | 2016 | 7 gennaio | 2016 |
+| Francia | 16 giugno | 2016 | 16 giugno | 2016 |
 | Georgia | 14 dicembre | 2015 | 25 dicembre | 2015 |
 | Germania* | 21 dicembre | 2015 | 25 dicembre | 2015 |
 | Ghana | 21 febbraio | 2020 A | 21 febbraio | 2020 |
 | Giordania | 25 dicembre | 2015 | 25 dicembre | 2015 |
 | Grecia | 20 agosto | 2019 A | 20 agosto | 2019 |
+| Guinea | 12 luglio | 2019 A | 12 luglio | 2019 |
 | India | 11 gennaio | 2016 | 11 gennaio | 2016 |
 | Indonesia | 14 gennaio | 2016 | 14 gennaio | 2016 |
 | Iran | 16 gennaio | 2017 | 16 gennaio | 2017 |
@@ -817,6 +823,7 @@ Campo d’applicazione l'11 maggio 2020
 | Kazakstan | 18 aprile | 2016 | 18 aprile | 2016 |
 | Kirghizistan | 11 aprile | 2016 | 11 aprile | 2016 |
 | Laos | 15 gennaio | 2016 | 15 gennaio | 2016 |
+| Liberia | 4 gennaio | 2021 A | 4 gennaio | 2021 |
 | Lussemburgo | 8 dicembre | 2015 | 25 dicembre | 2015 |
 | Madagascar | 25 giugno | 2018 A | 25 giugno | 2018 |
 | Malaysia | 27 marzo | 2017 A | 27 marzo | 2017 |
@@ -848,6 +855,7 @@ Campo d’applicazione l'11 maggio 2020
 | Tagikistan | 16 gennaio | 2016 | 16 gennaio | 2016 |
 | Thailandia* | 20 giugno | 2016 | 20 giugno | 2016 |
 | Timor Est | 22 novembre | 2017 A | 22 novembre | 2017 |
+| Tonga | 5 gennaio | 2021 A | 5 gennaio | 2021 |
 | Turchia | 15 gennaio | 2016 | 15 gennaio | 2016 |
 | Ungheria | 16 giugno | 2017 A | 16 giugno | 2017 |
 | Uruguay | 28 aprile | 2020 A | 28 aprile | 2020 |

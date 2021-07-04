@@ -4,8 +4,8 @@ sr: "0.972.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/389"
 title: "Übereinkommen vom 29. Juni 2015 Asiatische Infrastruktur-Investitionsbank (mit Anhängen)"
 lang: "de"
-version: "2020-05-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/389/20200511/de/xml/fedlex-data-admin-ch-eli-cc-2016-389-20200511-de-xml-1.xml"
+version: "2021-07-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/389/20210705/de/xml/fedlex-data-admin-ch-eli-cc-2016-389-20210705-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Ratifikationsurkunde von der Schweiz hinterlegt am 25. April 2016
 
 In Kraft getreten für die Schweiz am 25. April 2016
 
-(Stand am 11. Mai 2020)
+(Stand am 5. Juli 2021)
 
 Die Staaten, in deren Namen dieses Übereinkommen unterzeichnet wird,
 
@@ -772,13 +772,14 @@ Der Gouverneursrat legt nach Massgabe der folgenden Bestimmungen Vorschriften f�
 
 10. *Vorrecht der Gründungsmitglieder.* Die Verfahren zur Kandidatenaufstellung und Abstimmung durch die Gouverneure bei der Direktorenwahl und zur Ernennung Stellvertretender Direktoren durch die Direktoren gelten vorbehaltlich des Grundsatzes, dass jedes Gründungsmitglied das Vorrecht besitzt, den Direktor beziehungsweise Stellvertretenden Direktor in seiner Stimmrechtsgruppe dauerhaft oder rotierend zu bestimmen.
 
-Geltungsbereich am 11. Mai 2020
+Geltungsbereich am 5. Juli 2021
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Afghanistan | 13. Oktober | 2017 B | 13. Oktober | 2017 |
 | Ägypten | 4. August | 2016 | 4. August | 2016 |
 | Algerien | 27. Dezember | 2019 B | 27. Dezember | 2019 |
+| Argentinien | 30. März | 2021 B | 30. März | 2021 |
 | Aserbaidschan | 24. Juni | 2016 | 24. Juni | 2016 |
 | Äthiopien | 13. Mai | 2017 B | 13. Mai | 2017 |
 | Australien | 10. November | 2015 | 25. Dezember | 2015 |
@@ -786,18 +787,23 @@ Geltungsbereich am 11. Mai 2020
 | Bangladesch | 22. März | 2016 | 22. März | 2016 |
 | Belarus | 17. Januar | 2019 B | 17. Januar | 2019 |
 | Belgien | 10. Juli | 2019 B | 10. Juli | 2019 |
+| Benin | 27. Mai | 2020 B | 27. Mai | 2020 |
+| Brasilien | 2. November | 2020 | 2. November | 2020 |
 | Brunei | 12. Oktober | 2015 | 25. Dezember | 2015 |
 | China | 26. November | 2015 | 25. Dezember | 2015 |
 | Hongkong | 2. Dezember | 2015 | 25. Dezember | 2015 |
+| Cook-Inseln | 1. Juni | 2020 B | 1. Juni | 2020 |
 | Côte d’Ivoire | 26. Februar | 2020 B | 26. Februar | 2020 |
 | Deutschland* | 21. Dezember | 2015 | 25. Dezember | 2015 |
 | Dänemark | 15. Januar | 2016 | 15. Januar | 2016 |
 | Ecuador | 1. November | 2019 B | 1. November | 2019 |
 | Fidschi | 11. Dezember | 2017 B | 11. Dezember | 2017 |
 | Finnland | 7. Januar | 2016 | 7. Januar | 2016 |
+| Frankreich | 16. Juni | 2016 | 16. Juni | 2016 |
 | Georgien | 14. Dezember | 2015 | 25. Dezember | 2015 |
 | Ghana | 21. Februar | 2020 B | 21. Februar | 2020 |
 | Griechenland | 20. August | 2019 B | 20. August | 2019 |
+| Guinea | 12. Juli | 2019 B | 12. Juli | 2019 |
 | Indien | 11. Januar | 2016 | 11. Januar | 2016 |
 | Indonesien | 14. Januar | 2016 | 14. Januar | 2016 |
 | Iran | 16. Januar | 2017 | 16. Januar | 2017 |
@@ -813,6 +819,7 @@ Geltungsbereich am 11. Mai 2020
 | Kirgisistan | 11. April | 2016 | 11. April | 2016 |
 | Korea (Süd-) | 11. Dezember | 2015 | 25. Dezember | 2015 |
 | Laos | 15. Januar | 2016 | 15. Januar | 2016 |
+| Liberia | 4. Januar | 2021 B | 4. Januar | 2021 |
 | Luxemburg | 8. Dezember | 2015 | 25. Dezember | 2015 |
 | Madagaskar | 25. Juni | 2018 B | 25. Juni | 2018 |
 | Malaysia | 27. März | 2017 B | 27. März | 2017 |
@@ -845,6 +852,7 @@ Geltungsbereich am 11. Mai 2020
 | Tadschikistan | 16. Januar | 2016 | 16. Januar | 2016 |
 | Thailand* | 20. Juni | 2016 | 20. Juni | 2016 |
 | Timor-Leste | 22. November | 2017 B | 22. November | 2017 |
+| Tonga | 5. Januar | 2021 B | 5. Januar | 2021 |
 | Türkei | 15. Januar | 2016 | 15. Januar | 2016 |
 | Ungarn | 16. Juni | 2017 B | 16. Juni | 2017 |
 | Uruguay | 28. April | 2020 B | 28. April | 2020 |
