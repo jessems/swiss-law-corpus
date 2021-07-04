@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "820.223"
 title: "Règlement sur la planification et la reconnaissance des appartements avec encadrement"
 lang: "fr"
-version: "2015-10-01"
-source: "https://www.lexfind.ch/tolv/64687/fr"
+version: "2021-07-05"
+source: "https://www.lexfind.ch/tolv/225924/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12441"
 format: "pdf"
 ---
@@ -16,16 +16,15 @@ septembre
 
 Règlement
 sur la planification et la reconnaissance des appartements
-avec encadrement
+avec encadrement (REPRA)1)
 
 Etat au
-er
-1 octobre 2015
+5 juillet 2021
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
-vu la loi de santé (LS), du 6 février 19951);
-vu la loi sur les subventions (LSub), du 1er février 19992), et son règlement
-(RELSub), du 5 février 20033);
+vu la loi de santé (LS), du 6 février 19952);
+vu la loi sur les subventions (LSub), du 1er février 19993), et son règlement
+(RELSub), du 5 février 20034);
 vu le rapport d'information sur la planification médico-sociale (12.013), du 14
 mars 2012;
 vu le préavis du Conseil de santé, du 20 août 2015;
@@ -53,8 +52,12 @@ Planification
 Planification
 a) régions
 
-Art. 3 1La planification des appartements avec encadrement se fait par
-région.
+Art. 3
+
+1
+
+La planification des appartements avec encadrement se fait par région.
+
 2
 
 Les régions sont en principe définies comme suit:
@@ -70,15 +73,13 @@ Val-de-Travers.
 
 Pour les besoins de la planification, le département peut définir des sousensembles régionaux.
 
-o
-
-FO 2015 N 37
 1)
-RSN 800.1
-2)
-RSN 601.8
-3)
-RSN 601.80
+
+Teneur selon A du 5 juillet 2021 (FO 2021 N° 27) avec effet immédiat
+FO 2015 No 37
+2) RSN 800.1
+3) RSN 601.8
+4) RSN 601.80
 
 1
 
@@ -90,8 +91,8 @@ des projets en cours, elles intègrent dans leur plan directeur régional l'obje
 de 42.6 appartements avec encadrement pour mille habitants en âge AVS.
 2
 
-40% au moins de cet objectif sera constitué d'appartements à loyer modéré
-au sens de la législation sur les prestations complémentaires à l'AVS/AI.
+40% au moins de cet objectif sera constitué d'appartements à loyer modéré au
+sens de la législation sur les prestations complémentaires à l'AVS/AI.
 
 TITRE 3
 La reconnaissance
@@ -102,8 +103,8 @@ Art. 5 1Le service de la santé publique (ci-après: le service) est l'autorité
 compétente pour accorder la reconnaissance.
 2
 
-Il est compétent pour émettre des directives précisant au besoin les
-dispositions du présent règlement.
+Il est compétent pour émettre des directives précisant au besoin les dispositions
+du présent règlement.
 b) conditions
 
 Art. 6 Les conditions d’obtention d’une reconnaissance sont les suivantes:
@@ -115,8 +116,8 @@ respectent les critères des articles 16 à 19.
 
 c) documents
 
-Art. 7 1La demande de reconnaissance est adressée par écrit au service et
-doit être accompagnée des informations et documents suivants:
+Art. 7 1La demande de reconnaissance est adressée par écrit au service et doit
+être accompagnée des informations et documents suivants:
 a) dénomination de l'immeuble d'appartements avec encadrement;
 b) données sur le nombre d'appartements, les surfaces, les locaux communs,
 les équipements et les caractéristiques architecturales principales;
@@ -148,8 +149,8 @@ La reconnaissance est intransmissible.
 e) durée de
 validité
 
-Art. 9 La reconnaissance est accordée pour une durée indéterminée mais
-peut être retirée lorsque les conditions de son octroi ne sont plus remplies.
+Art. 9 La reconnaissance est accordée pour une durée indéterminée mais peut
+être retirée lorsque les conditions de son octroi ne sont plus remplies.
 
 Devoir
 d'information
@@ -160,12 +161,11 @@ dispositions de l'article 7 du présent règlement.
 2
 
 Il doit notamment informer le service de tout projet d'extension ou de
-transformation d'un immeuble d'appartements avec encadrement déjà
-reconnu.
+transformation d'un immeuble d'appartements avec encadrement déjà reconnu.
 Label
 
-Art. 11 Le service de la santé publique peut créer un label et associer à
-l'octroi de la reconnaissance l'autorisation de l'utiliser pour la promotion des
+Art. 11 Le service de la santé publique peut créer un label et associer à l'octroi
+de la reconnaissance l'autorisation de l'utiliser pour la promotion des
 appartements avec encadrement.
 
 Portée
@@ -187,8 +187,8 @@ Art. 13 Les prestations d'encadrement suivantes sont fournies a minima aux
 locataires:
 a) une aide à la transition fournie avant l'emménagement (informations
 générales et administratives, visite des lieux) et dans les jours qui le suivent
-(orientation dans l'immeuble, usage des moyens de sécurité, rythme de la
-vie communautaire, présentation des locataires et des intervenants, aide au
+(orientation dans l'immeuble, usage des moyens de sécurité, rythme de la vie
+communautaire, présentation des locataires et des intervenants, aide au
 maintien du réseau social);
 b) l'organisation de visites de sécurité;
 c) la mise à disposition de moyens techniques de sécurité comprenant au
@@ -223,9 +223,9 @@ liberté de choix des fournisseurs de prestations par la personne âgée est
 garantie.
 c) facturation
 
-Art. 15 Les prestations de l'article 13, clairement définies en quantité et
-qualité dans le contrat de bail à loyer dans une rubrique à part, sont facturées
-de manière forfaitaire.
+Art. 15 Les prestations de l'article 13, clairement définies en quantité et qualité
+dans le contrat de bail à loyer dans une rubrique à part, sont facturées de
+manière forfaitaire.
 
 TITRE 5
 Conditions relatives à l'immeuble et aux appartements
@@ -271,9 +271,9 @@ TITRE 6
 Aides financières et émoluments
 Aide financière
 
-Art. 20 1Pour favoriser de nouveaux projets, le département peut
-accompagner la reconnaissance de soutiens financiers au démarrage de
-l'exploitation et pendant une durée limitée.
+Art. 20 1Pour favoriser de nouveaux projets, le département peut accompagner
+la reconnaissance de soutiens financiers au démarrage de l'exploitation et
+pendant une durée limitée.
 2
 
 Le Conseil d'Etat en fixe les conditions.
@@ -281,18 +281,18 @@ Le Conseil d'Etat en fixe les conditions.
 3
 
 L'aide financière octroyée au sens du présent règlement est indépendante de
-celle qui pourrait être allouée en vertu de la loi sur l'aide au logement (LAL2),
-du 30 janvier 20084).
+celle qui pourrait être allouée en vertu de la loi sur l'aide au logement (LAL2), du
+30 janvier 20085).
 Emoluments
-
-Art. 21 L'octroi de la reconnaissance est soumis à un émolument.
-4)
+5)
 
 4
 
 RSN 841.00
 
 820.223
+Art. 21 L'octroi de la reconnaissance est soumis à un émolument.
+
 TITRE 7
 Dispositions finales
 Entrée en vigueur
