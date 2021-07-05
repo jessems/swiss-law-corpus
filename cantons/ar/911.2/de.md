@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "911.2"
 title: "Vorläufige Verordnung über Härtefallmassnahmen für Unternehmen im Zusammenhang mit der Covid-19-Epidemie"
 lang: "de"
-version: "2021-03-16"
-source: "https://ar.clex.ch/api/de/texts_of_law/911.2/versions/1432/show_as_json"
+version: "2021-07-06"
+source: "https://ar.clex.ch/api/de/texts_of_law/911.2/versions/1433/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33312"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Vorläufige Verordnung<br>über Härtefallmassnahmen für Unternehmen im Zusamme
 
 (kantonale Covid-19-Härtefallverordnung)
 
-vom 19.01.2021 (Stand 16.03.2021)
+vom 19.01.2021 (Stand 06.07.2021)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 
@@ -40,11 +40,18 @@ verordnet:
 <sup>1</sup> Der Kanton kann Härtefallmassnahmen gewähren, wenn das Unternehmen:
 
 - a) die Anforderungen nach Art. 2–6 der Covid-19-Härtefallverordnung erfüllt;
-- b) per 1. Oktober 2020 seinen Sitz im Kanton hat, eine operative Geschäftstätigkeit mit Geschäftsräumlichkeiten im Kanton ausübt und eigenes Personal im Kanton beschäftigt;
-- c) sich am 15. März 2020 nicht in einem Betreibungsverfahren für steuerrechtliche Forderungen befindet, es sei denn, dass zum Zeitpunkt der Einreichung des Gesuchs eine vereinbarte Zahlungsplanung vorliegt oder das Verfahren durch Zahlung abgeschlossen ist;
-- d) keinen Anspruch auf andere Covid-19-Finanzhilfen des Bundes und des Kantons in den Bereichen Kultur, Sport, öffentlicher Verkehr oder Medien hat; davon ausgenommen sind Unternehmen, deren Tätigkeitsbereiche mittels Spartenrechnung klar abgegrenzt werden können.
+- b) \* am 1. Oktober 2020 seinen Sitz im Kanton hatte.
+- c)–d) \* …
 
-<sup>2</sup> Härtefallmassnahmen sind ausgeschlossen für Unternehmen, an deren Kapital Bund, Kanton oder Gemeinden insgesamt zu mehr als 10 Prozent beteiligt sind.
+<sup>2</sup> Für Unternehmen mit einem Jahresumsatz bis 5 Mio. Franken gelten zusätzlich folgende Anforderungen: \*
+
+- a) \* das Unternehmen befindet sich am 15. März 2020 nicht in einem Betreibungsverfahren für steuerrechtliche Forderungen, es sei denn, dass zum Zeitpunkt der Einreichung des Gesuchs eine vereinbarte Zahlungsplanung vorliegt oder das Verfahren durch Zahlung abgeschlossen ist;
+- b) \* das Unternehmen hat keinen Anspruch auf branchenspezifische Covid-19-Finanzhilfen des Bundes oder des Kantons in den Bereichen Kultur, Sport, öffentlicher Verkehr oder Medien.
+
+<sup>3</sup> Härtefallmassnahmen sind ausgeschlossen für Unternehmen: \*
+
+- a) an deren Kapital Bund, Kanton oder Gemeinden insgesamt zu mehr als 10 Prozent beteiligt sind;
+- b) die in der Schweiz weder eine Geschäftstätigkeit ausüben noch eigenes Personal beschäftigen.
 
 ###### Art. 4 Umsatz, Personalaufwand und Fixkosten
 
@@ -56,7 +63,7 @@ verordnet:
 
 ###### Art. 5 Formen der Härtefallmassnahmen
 
-<sup>1</sup> Härtefallmassnahmen können im Rahmen der Höchstgrenzen nach Art. 6 gewährt werden in Form von:
+<sup>1</sup> Härtefallmassnahmen können im Rahmen der bundesrechtlichen Höchstgrenzen gewährt werden in Form von: \*
 
 - a) Solidarbürgschaften;
 - b) nicht rückzahlbaren Beiträgen (A-fonds-perdu-Beiträge);
@@ -64,13 +71,7 @@ verordnet:
 
 <sup>2</sup> Es besteht kein Rechtsanspruch auf die Gewährung von Härtefallmassnahmen.
 
-###### Art. 6 Höchstgrenzen
-
-<sup>1</sup> Die Solidarbürgschaften für Bankkredite belaufen sich auf höchstens 25 Prozent des durchschnittlichen Jahresumsatzes 2018 und 2019 und auf höchstens 500‘000 Franken pro Unternehmen.
-
-<sup>2</sup> Die nicht rückzahlbaren Beiträge belaufen sich auf höchstens 20 Prozent des durchschnittlichen Jahresumsatzes 2018 und 2019 und auf höchstens 300‘000 Franken pro Unternehmen. \*
-
-<sup>3</sup> Werden einem Unternehmen sowohl Solidarbürgschaften für Bankkredite als auch nicht rückzahlbare Beiträge gewährt, so dürfen diese gesamthaft 25 Prozent des durchschnittlichen Jahresumsatzes 2018 und 2019 und 500‘000 Franken pro Unternehmen nicht überschreiten.
+###### Art. 6 \* …
 
 ###### Art. 7 Gewährung von Solidarbürgschaften
 
@@ -96,7 +97,7 @@ verordnet:
 
 ###### Art. 10 Gesuchsverfahren
 
-<sup>1</sup> Härtefallmassnahmen werden auf Gesuch hin gewährt. Gesuche können einmalig ab 1. Februar 2021 bis zum 30. September 2021 ausschliesslich elektronisch mittels des bereitgestellten Formulars beim Kanton eingereicht werden. \*
+<sup>1</sup> Härtefallmassnahmen werden auf Gesuch hin gewährt. Gesuche können ab 1. Februar 2021 bis zum 31. Oktober 2021 ausschliesslich elektronisch mittels des bereitgestellten Formulars beim Kanton eingereicht werden. \*
 
 <sup>2</sup> Das Unternehmen hat in geeigneter Form zu bestätigen, dass alle Angaben im eingereichten Formular vollständig und wahr sind.
 
@@ -146,9 +147,9 @@ verordnet:
 
 <sup>1</sup> Sofern keine schwerere strafbare Handlung nach dem Schweizerischen Strafgesetzbuch vorliegt, wird mit Busse bis zu 50'000 Franken bestraft, wer vorsätzlich mit falschen Angaben eine Härtefallmassnahme nach dieser Verordnung erwirkt oder die gewährten Mittel in Abweichung von Art. 6 der Covid-19-Härtefallverordnung verwendet.
 
-###### Art. 16 \* Übergangsbestimmung zur Teilrevision vom 16. März 2021
+###### Art. 16 \* Übergangsbestimmung zur Teilrevision vom 6. Juli 2021 \*
 
-<sup>1</sup> Die Änderung von Art. 6 Abs. 2 wird rückwirkend auf den 1. Februar 2021 angewendet.
+<sup>1</sup> Die Änderungen werden rückwirkend auf den 1. Februar 2021 angewendet. \*
 
 <sup>2</sup> Gesuchsverfahren, die vor dem Inkrafttreten der Teilrevision rechtskräftig erledigt wurden, werden auf Gesuch hin wiederaufgenommen.
 
@@ -163,16 +164,40 @@ Lf. Nr. / Abl. 1420 / 22.01.2021
 | 16.03.2021 | 16.03.2021 | Art. 9 Abs. 1 | aufgehoben | 1426 / 19.03.2021 |
 | 16.03.2021 | 16.03.2021 | Art. 10 Abs. 1 | geändert | 1426 / 19.03.2021 |
 | 16.03.2021 | 16.03.2021 | Art. 16 | eingefügt | 1426 / 19.03.2021 |
+| 06.07.2021 | 06.07.2021 | Art. 3 Abs. 1, b) | geändert | 1434 / 09.07.2021 |
+| 06.07.2021 | 06.07.2021 | Art. 3 Abs. 1, c) | aufgehoben | 1434 / 09.07.2021 |
+| 06.07.2021 | 06.07.2021 | Art. 3 Abs. 1, d) | aufgehoben | 1434 / 09.07.2021 |
+| 06.07.2021 | 06.07.2021 | Art. 3 Abs. 2 | geändert | 1434 / 09.07.2021 |
+| 06.07.2021 | 06.07.2021 | Art. 3 Abs. 2, a) | eingefügt | 1434 / 09.07.2021 |
+| 06.07.2021 | 06.07.2021 | Art. 3 Abs. 2, b) | eingefügt | 1434 / 09.07.2021 |
+| 06.07.2021 | 06.07.2021 | Art. 3 Abs. 3 | eingefügt | 1434 / 09.07.2021 |
+| 06.07.2021 | 06.07.2021 | Art. 5 Abs. 1 | geändert | 1434 / 09.07.2021 |
+| 06.07.2021 | 06.07.2021 | Art. 6 | aufgehoben | 1434 / 09.07.2021 |
+| 06.07.2021 | 06.07.2021 | Art. 10 Abs. 1 | geändert | 1434 / 09.07.2021 |
+| 06.07.2021 | 06.07.2021 | Art. 16 | Titel geändert | 1434 / 09.07.2021 |
+| 06.07.2021 | 06.07.2021 | Art. 16 Abs. 1 | geändert | 1434 / 09.07.2021 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 19.01.2021 | 01.02.2021 | Erstfassung | 1420 / 22.01.2021 |
+| Art. 3 Abs. 1, b) | 06.07.2021 | 06.07.2021 | geändert | 1434 / 09.07.2021 |
+| Art. 3 Abs. 1, c) | 06.07.2021 | 06.07.2021 | aufgehoben | 1434 / 09.07.2021 |
+| Art. 3 Abs. 1, d) | 06.07.2021 | 06.07.2021 | aufgehoben | 1434 / 09.07.2021 |
+| Art. 3 Abs. 2 | 06.07.2021 | 06.07.2021 | geändert | 1434 / 09.07.2021 |
+| Art. 3 Abs. 2, a) | 06.07.2021 | 06.07.2021 | eingefügt | 1434 / 09.07.2021 |
+| Art. 3 Abs. 2, b) | 06.07.2021 | 06.07.2021 | eingefügt | 1434 / 09.07.2021 |
+| Art. 3 Abs. 3 | 06.07.2021 | 06.07.2021 | eingefügt | 1434 / 09.07.2021 |
+| Art. 5 Abs. 1 | 06.07.2021 | 06.07.2021 | geändert | 1434 / 09.07.2021 |
+| Art. 6 | 06.07.2021 | 06.07.2021 | aufgehoben | 1434 / 09.07.2021 |
 | Art. 6 Abs. 2 | 16.03.2021 | 16.03.2021 | geändert | 1426 / 19.03.2021 |
 | Art. 9 Abs. 1 | 16.03.2021 | 16.03.2021 | aufgehoben | 1426 / 19.03.2021 |
 | Art. 10 Abs. 1 | 16.03.2021 | 16.03.2021 | geändert | 1426 / 19.03.2021 |
+| Art. 10 Abs. 1 | 06.07.2021 | 06.07.2021 | geändert | 1434 / 09.07.2021 |
 | Art. 16 | 16.03.2021 | 16.03.2021 | eingefügt | 1426 / 19.03.2021 |
+| Art. 16 | 06.07.2021 | 06.07.2021 | Titel geändert | 1434 / 09.07.2021 |
+| Art. 16 Abs. 1 | 06.07.2021 | 06.07.2021 | geändert | 1434 / 09.07.2021 |
 
 [^1]: bGS 111.1
 [^2]: SR 818.102
