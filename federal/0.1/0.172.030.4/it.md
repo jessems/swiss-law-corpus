@@ -4,8 +4,8 @@ sr: "0.172.030.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1973/348_347_349"
 title: "Convenzione del 5 ottobre 1961 che sopprime la legalizzazione degli atti pubblici esteri (con. all. e elenchi)"
 lang: "it"
-version: "2019-03-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/348_347_349/20190331/it/xml/fedlex-data-admin-ch-eli-cc-1973-348_347_349-20190331-it-xml-1.xml"
+version: "2021-07-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/348_347_349/20210706/it/xml/fedlex-data-admin-ch-eli-cc-1973-348_347_349-20210706-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ Traduzione
 
 Convenzione che sopprime la legalizzazione<br>degli atti pubblici esteri
 
-Conchiusa all’Aia il 5 ottobre 1961
+Conchiusa all’Aia il 5 ottobre 1961<br>Approvata dall’Assemblea federale il 27 aprile 1972[^1]<br>Istrumento di ratificazione depositato dalla Svizzera il 10 gennaio 1973<br>Entrata in vigore per la Svizzera l’11 marzo 1973
 
-Approvata dall’Assemblea federale il 27 aprile 1972[^1]
-
-Istrumento di ratificazione depositato dalla Svizzera il 10 gennaio 1973
-
-Entrata in vigore per la Svizzera l’11 marzo 1973
-
-(Stato 31 marzo 2019)
+(Stato 6 luglio 2021)
 
 Gli Stati firmatari della presente Convenzione,
 
@@ -110,7 +104,7 @@ La Convenzione entrerà in vigore, per ogni Stato firmatario che posteriormente 
 
 ###### Art. 12
 
-Ogni Stato non indicato dall’articolo lo potrà aderire alla presente Convenzione dopo la sua entrata in vigore in virtù dell’articolo 11 capoverso 1; lo strumento d’adesione dovrà essere depositato presso il Ministero degli Affari Esteri dei Paesi Bassi.
+Ogni Stato non indicato dall’articolo 10 potrà aderire alla presente Convenzione dopo la sua entrata in vigore in virtù dell’articolo 11 capoverso 1; lo strumento d’adesione dovrà essere depositato presso il Ministero degli Affari Esteri dei Paesi Bassi.
 
 Nondimeno l’adesione avrà effetto solo rispetto agli Stati contraenti che non l’avranno impugnata entro sei mesi dalla ricezione della notifica prevista nell’articolo 15 lettera d). Una tale impugnazione dovrà essere notificata al Ministero degli Affari Esteri dei Paesi Bassi. La Convenzione entrerà in vigore, tra lo Stato aderente e gli Stati che non avranno impugnato l’adesione, il sessantesimo giorno dopo lo scadere dei sei mesi menzionati nel capoverso precedente.
 
@@ -145,7 +139,7 @@ Il Ministero degli Affari Esteri dei Paesi Bassi notificherà agli Stati di cui 
 - e) le estensioni di cui all’articolo 13 e la data dell’effetto;
 - f) le disdette di cui all’articolo 14 capoverso 3.
 
-*In fede di che*, i sottoscritti, debitamente autorizzati, hanno firmato la presente Convenzione.
+*In fede di ch**e*, i sottoscritti, debitamente autorizzati, hanno firmato la presente Convenzione.
 
 Fatto all’Aia, il 5 ottobre 1961 in francese ed inglese, il testo francese essendo poziore per le divergenze, in un solo esemplare che sarà depositato presso gli archivi del Governo dei Paesi Bassi e di cui una copia, certificata conforme, sarà consegnata per via diplomatica a ciascuno degli Stati rappresentati alla Nona sessione della Conferenza dell’Aia di diritto internazionale privato, nonché all’Irlanda, all’Islanda, al Liechtenstein e alla Turchia.
 
@@ -192,7 +186,7 @@ www.bk.admin.ch/bk/it/home/service/legalizzazioni.html
 
 ### Elenco delle autorità estere competenti a postillare giusta l’articolo 3 capoverso 1 della convenzione[^3]
 
-Campo d’applicazione il 31 marzo 2019
+Campo d’applicazione il 6 luglio 2021
 
 | Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -233,7 +227,7 @@ Campo d’applicazione il 31 marzo 2019
 | Dominicana, Repubblica <sup>g</sup> | 12 dicembre | 2008 A | 30 agosto | 2009 |
 | Ecuador<sup>*</sup> | 2 luglio | 2004 A | 2 aprile | 2005 |
 | El Salvador | 14 settembre | 1995 A | 31 maggio | 1996 |
-| Estonia | 11 dicembre | 2000 A | 30 settembre | 2001 |
+| Estonia* | 11 dicembre | 2000 A | 30 settembre | 2001 |
 | Eswatini | 17 luglio | 1978 S | 6 settembre | 1968 |
 | Figi | 29 marzo | 1971 S | 10 ottobre | 1970 |
 | Filippine <sup>h</sup><sup>*</sup> | 12 settembre | 2018 A | 14 maggio | 2019 |
@@ -255,10 +249,12 @@ Campo d’applicazione il 31 marzo 2019
 | Territori della Costa francese dei Somali (anche territori francesi degli Afari e degli Issa o Gibuti) <sup>i</sup> | 25 novembre | 1964 A | 24 gennaio | 1965 |
 | Georgia<sup>*</sup> | 21 agosto | 2006 A | 14 maggio | 2007 |
 | Germania<sup>*</sup> | 15 dicembre | 1965 | 13 febbraio | 1966 |
+| Giamaica | 2 novembre | 2020 A | 3 luglio | 2021 |
 | Giappone | 28 maggio | 1970 | 27 luglio | 1970 |
 | Grecia | 19 marzo | 1985 | 18 maggio | 1985 |
 | Grenada | 17 luglio | 2001 A | 7 aprile | 2002 |
 | Guatemala<sup>*</sup> | 19 gennaio | 2017 A | 18 settembre | 2017 |
+| Guyana | 30 luglio | 2018 A | 18 aprile | 2019 |
 | Honduras | 20 gennaio | 2004 A | 30 settembre | 2004 |
 | India <sup>j</sup> | 26 ottobre | 2004 A | 14 luglio | 2005 |
 | Irlanda | 8 gennaio | 1999 | 9 marzo | 1999 |
@@ -274,7 +270,7 @@ Campo d’applicazione il 31 marzo 2019
 | Lettonia | 11 maggio | 1995 A | 30 gennaio | 1996 |
 | Liberia <sup>m</sup> | 24 maggio | 1995 A | 8 febbraio | 1996 |
 | Liechtenstein | 19 luglio | 1972 | 17 settembre | 1972 |
-| Lituania | 5 novembre | 1996 A | 19 luglio | 1997 |
+| Lituania* | 5 novembre | 1996 A | 19 luglio | 1997 |
 | Lussemburgo | 4 aprile | 1979 | 3 giugno | 1979 |
 | Macedonia del Nord | 23 settembre | 1993 S | 17 settembre | 1991 |
 | Malawi | 24 febbraio | 1967 A | 2 dicembre | 1967 |
@@ -291,12 +287,13 @@ Campo d’applicazione il 31 marzo 2019
 | Niue | 10 giugno | 1998 A | 2 marzo | 1999 |
 | Norvegia | 30 maggio | 1983 | 29 luglio | 1983 |
 | Nuova Zelanda<sup>*</sup> | 7 febbraio | 2001 A | 22 novembre | 2001 |
-| Oman | 12 maggio | 2011 A | 30 gennaio | 2012 |
+| Oman* | 12 maggio | 2011 A | 30 gennaio | 2012 |
 | Paesi Bassi | 9 agosto | 1965 | 8 ottobre | 1965 |
 | Aruba | 1° marzo | 1967 A | 30 aprile | 1967 |
 | Curaçao | 1° marzo | 1967 A | 30 aprile | 1967 |
 | Parte caraibica (Bonaire, Sant’Eustachio e Saba) | 1° marzo | 1967 A | 30 aprile | 1967 |
 | Sint Maarten | 1° marzo | 1967 A | 30 aprile | 1967 |
+| Palau | 17 ottobre | 2019 A | 23 giugno | 2020 |
 | Panama | 30 ottobre | 1990 A | 4 agosto | 1991 |
 | Paraguay <sup>q</sup> | 10 dicembre | 2013 A | 30 agosto | 2014 |
 | Perù <sup>r</sup> | 13 gennaio | 2010 A | 30 settembre | 2010 |
@@ -350,7 +347,7 @@ Campo d’applicazione il 31 marzo 2019
 | Uzbekistan <sup>v</sup> | 25 luglio | 2011 A | 15 aprile | 2012 |
 | Vanuatu | 1° agosto | 2008 S | 30 luglio | 1980 |
 | Venezuela | 1° luglio | 1998 A | 16 marzo | 1999 |
-| <sup>*</sup> Riserve e dichiarazioni. Le riserve e le dichiarazione, ad eccezione di quelle della Svizzera, non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet della Conferenza dell’Aja www.hcch.net/fr/instruments/conventions oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| <sup>*</sup> Riserve e dichiarazioni. Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet https://www.hcch.net/fr/instruments/conventions oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 | <sup>a</sup> L’adesione dell’Albania non è stata accettata dalla Grecia. |  |  |  |  |
 | <sup>b</sup> L’adesione dell’Azerbaigian non è stata accettata dalla Germania. |  |  |  |  |
 | <sup>c</sup> L’adesione del Burundi non è stata accettata dalla Germania, dall’Austria, dalla Polonia e dalla Repubblica Ceca. |  |  |  |  |
