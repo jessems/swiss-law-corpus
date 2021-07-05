@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "911.2"
 title: "Vorläufige Verordnung über Härtefallmassnahmen für Unternehmen im Zusammenhang mit der Covid-19-Epidemie"
 lang: "de"
-version: "2021-03-16"
-source: "https://www.lexfind.ch/tolv/200673/de"
+version: "2021-07-06"
+source: "https://www.lexfind.ch/tolv/207605/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33312"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Vorläufige Verordnung
 über Härtefallmassnahmen für Unternehmen
 im Zusammenhang mit der Covid-19Epidemie
 (kantonale Covid-19-Härtefallverordnung)
-vom 19. Januar 2021 (Stand 16. März 2021)
+vom 19. Januar 2021 (Stand 6. Juli 2021)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 gestützt auf Art. 87 Abs. 4 und Art. 43 Abs. 3 der Verfassung des Kantons
@@ -70,29 +70,37 @@ Anforderungen an die Unternehmen
 
 Der Kanton kann Härtefallmassnahmen gewähren, wenn das Unternehmen:
 a)
-b)
-
-c)
-
-d)
 
 die Anforderungen nach Art. 2–6 der Covid-19-Härtefallverordnung
 erfüllt;
-per 1. Oktober 2020 seinen Sitz im Kanton hat, eine operative Geschäftstätigkeit mit Geschäftsräumlichkeiten im Kanton ausübt und
-eigenes Personal im Kanton beschäftigt;
-sich am 15. März 2020 nicht in einem Betreibungsverfahren für steuerrechtliche Forderungen befindet, es sei denn, dass zum Zeitpunkt
-der Einreichung des Gesuchs eine vereinbarte Zahlungsplanung vorliegt oder das Verfahren durch Zahlung abgeschlossen ist;
-keinen Anspruch auf andere Covid-19-Finanzhilfen des Bundes und
-des Kantons in den Bereichen Kultur, Sport, öffentlicher Verkehr oder
-Medien hat; davon ausgenommen sind Unternehmen, deren Tätigkeitsbereiche mittels Spartenrechnung klar abgegrenzt werden können.
-
+b) *
+am 1. Oktober 2020 seinen Sitz im Kanton hatte.
+c)–d) * …
 2
 
-Härtefallmassnahmen sind ausgeschlossen für Unternehmen, an deren
-Kapital Bund, Kanton oder Gemeinden insgesamt zu mehr als 10 Prozent
-beteiligt sind.
+Für Unternehmen mit einem Jahresumsatz bis 5 Mio. Franken gelten zusätzlich folgende Anforderungen: *
+a) *
+
+b) *
+
+3
+
+das Unternehmen befindet sich am 15. März 2020 nicht in einem Betreibungsverfahren für steuerrechtliche Forderungen, es sei denn,
+dass zum Zeitpunkt der Einreichung des Gesuchs eine vereinbarte
+Zahlungsplanung vorliegt oder das Verfahren durch Zahlung abgeschlossen ist;
+das Unternehmen hat keinen Anspruch auf branchenspezifische Covid-19-Finanzhilfen des Bundes oder des Kantons in den Bereichen
+Kultur, Sport, öffentlicher Verkehr oder Medien.
+
+Härtefallmassnahmen sind ausgeschlossen für Unternehmen: *
+
+a)
+b)
+
 Art. 4
 
+an deren Kapital Bund, Kanton oder Gemeinden insgesamt zu mehr
+als 10 Prozent beteiligt sind;
+die in der Schweiz weder eine Geschäftstätigkeit ausüben noch eigenes Personal beschäftigen.
 Umsatz, Personalaufwand und Fixkosten
 
 1
@@ -108,52 +116,35 @@ sind bei der Berechnung der Personalkosten zu berücksichtigen.
 Allfällig gewährte Mieterlasse, Mietreduktionen, Versicherungsleistungen
 im Zusammenhang mit Covid-19 oder andere damit zusammenhängende
 Entschädigungen oder Erleichterungen werden bei der Berechnung der Fixkosten angemessen berücksichtigt.
+
+2
+
+Ausserrhodische Gesetzessammlung
+
 Art. 5
+
+911.2
 
 Formen der Härtefallmassnahmen
 
 1
 
-Härtefallmassnahmen können im Rahmen der Höchstgrenzen nach Art. 6
-gewährt werden in Form von:
+Härtefallmassnahmen können im Rahmen der bundesrechtlichen Höchstgrenzen gewährt werden in Form von: *
 a)
 b)
-2
+c)
 
 Solidarbürgschaften;
 nicht rückzahlbaren Beiträgen (A-fonds-perdu-Beiträge);
-
-Ausserrhodische Gesetzessammlung
-
-c)
-
-911.2
-
 einer Kombination der Formen nach lit. a und b.
 
 2
 
 Es besteht kein Rechtsanspruch auf die Gewährung von Härtefallmassnahmen.
-Art. 6
+Art. 6 *
 
-Höchstgrenzen
+…
 
-1
-
-Die Solidarbürgschaften für Bankkredite belaufen sich auf höchstens
-25 Prozent des durchschnittlichen Jahresumsatzes 2018 und 2019 und auf
-höchstens 500‘000 Franken pro Unternehmen.
-2
-
-Die nicht rückzahlbaren Beiträge belaufen sich auf höchstens 20 Prozent
-des durchschnittlichen Jahresumsatzes 2018 und 2019 und auf höchstens
-300‘000 Franken pro Unternehmen. *
-3
-
-Werden einem Unternehmen sowohl Solidarbürgschaften für Bankkredite
-als auch nicht rückzahlbare Beiträge gewährt, so dürfen diese gesamthaft
-25 Prozent des durchschnittlichen Jahresumsatzes 2018 und 2019 und
-500‘000 Franken pro Unternehmen nicht überschreiten.
 Art. 7
 
 Gewährung von Solidarbürgschaften
@@ -182,13 +173,6 @@ Unterstützung der BG OST-SÜD durch den Kanton
 Um der BG OST-SÜD die Gewährung der Solidarbürgschaften nach dieser
 Verordnung zu ermöglichen, übernimmt der Kanton die Deckung von 100
 Prozent der Bürgschaftsverluste.
-
-3
-
-911.2
-
-Ausserrhodische Gesetzessammlung
-
 2
 
 Der Kanton übernimmt die Verwaltungskosten, die der BG OST-SÜD durch
@@ -198,8 +182,14 @@ ein.
 
 Die Modalitäten werden in einer Vereinbarung mit dem Departement Bau
 und Volkswirtschaft geregelt.
+
+3
+
+911.2
 Art. 9
 1
+
+Ausserrhodische Gesetzessammlung
 
 Gewährung von nicht rückzahlbaren Beiträgen
 
@@ -216,9 +206,8 @@ Gesuchsverfahren
 1
 
 Härtefallmassnahmen werden auf Gesuch hin gewährt. Gesuche können
-einmalig ab 1. Februar 2021 bis zum 30. September 2021 ausschliesslich
-elektronisch mittels des bereitgestellten Formulars beim Kanton eingereicht
-werden. *
+ab 1. Februar 2021 bis zum 31. Oktober 2021 ausschliesslich elektronisch
+mittels des bereitgestellten Formulars beim Kanton eingereicht werden. *
 2
 
 Das Unternehmen hat in geeigneter Form zu bestätigen, dass alle Angaben im eingereichten Formular vollständig und wahr sind.
@@ -238,15 +227,6 @@ Mit dem Gesuchsformular sind elektronisch einzureichen:
 
 a)
 b)
-4
-
-Gesuchsunterlagen
-
-Unternehmens-Identifikationsnummer (UID-Nummer);
-Handelsregisterauszug;
-
-Ausserrhodische Gesetzessammlung
-
 c)
 d)
 e)
@@ -254,13 +234,21 @@ f)
 
 g)
 
-911.2
+4
 
+Gesuchsunterlagen
+
+Unternehmens-Identifikationsnummer (UID-Nummer);
+Handelsregisterauszug;
 die beiden letzten definitiven Steuerveranlagungen;
 Liquiditäts- und Finanzplanung für die Jahre 2021-2023;
 Betreibungsregisterauszug;
 detaillierte Bilanz- und Erfolgsrechnung 2018 und 2019 und/oder Bericht der Revisionsstelle 2018 und 2019 mit Bilanz- und Erfolgsrechnung;
 Zwischenabschluss mit Hochrechnung 2020 oder mangels eines solchen die MwSt-Abrechnungen 2020.
+
+Ausserrhodische Gesetzessammlung
+
+911.2
 
 2
 
@@ -296,13 +284,6 @@ Mit Einreichung des Gesuchs entbindet die Gesuchstellerin oder der Gesuchsteller
 Gemeinden, mandatierte Dritte, die kreditgebende Bank und die BG OSTSÜD von den Geheimhaltungsvorschriften, insbesondere vom Bankkunden-,
 Steuer- und Amtsgeheimnis, soweit dies für die Beurteilung des Gesuchs,
 die Bewirtschaftung der Härtefallmassnahmen und die Missbrauchsbekämpfung nötig ist.
-
-5
-
-911.2
-
-Ausserrhodische Gesetzessammlung
-
 2
 
 Zur Erfüllung der Aufgaben nach diesem Erlass und nach der Covid-19Härtefallverordnung können die zuständigen Amtsstellen des Bundes, der
@@ -310,10 +291,18 @@ Kantone und der Gemeinden, mandatierte Dritte, die kreditgebende Bank
 und die BG OST-SÜD untereinander die notwendigen Daten austauschen.
 Die Gesuchstellerin oder der Gesuchsteller stimmt diesem Datenaustausch
 mit Einreichung des Gesuchs zu.
+
+5
+
+911.2
+
+Ausserrhodische Gesetzessammlung
+
 Art. 14
-1
 
 Bewirtschaftung und Missbrauchsbekämpfung
+
+1
 
 Das Departement Bau und Volkswirtschaft:
 
@@ -336,12 +325,11 @@ Strafgesetzbuch vorliegt, wird mit Busse bis zu 50'000 Franken bestraft, wer
 vorsätzlich mit falschen Angaben eine Härtefallmassnahme nach dieser Verordnung erwirkt oder die gewährten Mittel in Abweichung von Art. 6 der Covid-19-Härtefallverordnung verwendet.
 Art. 16 *
 
-Übergangsbestimmung zur Teilrevision vom 16. März 2021
+Übergangsbestimmung zur Teilrevision vom 6. Juli 2021 *
 
 1
 
-Die Änderung von Art. 6 Abs. 2 wird rückwirkend auf den 1. Februar 2021
-angewendet.
+Die Änderungen werden rückwirkend auf den 1. Februar 2021 angewendet. *
 2
 
 Gesuchsverfahren, die vor dem Inkrafttreten der Teilrevision rechtskräftig
@@ -359,30 +347,90 @@ Beschluss
 16.03.2021
 16.03.2021
 16.03.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
 
 Inkrafttreten
 16.03.2021
 16.03.2021
 16.03.2021
 16.03.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
 
 Element
 Art. 6 Abs. 2
 Art. 9 Abs. 1
 Art. 10 Abs. 1
 Art. 16
+Art. 3 Abs. 1, b)
+Art. 3 Abs. 1, c)
+Art. 3 Abs. 1, d)
+Art. 3 Abs. 2
+Art. 3 Abs. 2, a)
+Art. 3 Abs. 2, b)
+Art. 3 Abs. 3
+Art. 5 Abs. 1
+Art. 6
+Art. 10 Abs. 1
+Art. 16
+Art. 16 Abs. 1
 
 Änderung
 geändert
 aufgehoben
 geändert
 eingefügt
+geändert
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+geändert
+Titel geändert
+geändert
 
 Lf. Nr. / Abl.
 1426 / 19.03.2021
 1426 / 19.03.2021
 1426 / 19.03.2021
 1426 / 19.03.2021
+1434 / 09.07.2021
+1434 / 09.07.2021
+1434 / 09.07.2021
+1434 / 09.07.2021
+1434 / 09.07.2021
+1434 / 09.07.2021
+1434 / 09.07.2021
+1434 / 09.07.2021
+1434 / 09.07.2021
+1434 / 09.07.2021
+1434 / 09.07.2021
+1434 / 09.07.2021
 
 7
 
@@ -392,33 +440,93 @@ Ausserrhodische Gesetzessammlung
 
 Änderungstabelle - Nach Artikel
 Element
+Art. 3 Abs. 1, b)
+Art. 3 Abs. 1, c)
+Art. 3 Abs. 1, d)
+Art. 3 Abs. 2
+Art. 3 Abs. 2, a)
+Art. 3 Abs. 2, b)
+Art. 3 Abs. 3
+Art. 5 Abs. 1
+Art. 6
 Art. 6 Abs. 2
 Art. 9 Abs. 1
 Art. 10 Abs. 1
+Art. 10 Abs. 1
 Art. 16
+Art. 16
+Art. 16 Abs. 1
 
 8
 
 Beschluss
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
 16.03.2021
 16.03.2021
 16.03.2021
+06.07.2021
 16.03.2021
+06.07.2021
+06.07.2021
 
 Inkrafttreten
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
 16.03.2021
 16.03.2021
 16.03.2021
+06.07.2021
 16.03.2021
+06.07.2021
+06.07.2021
 
 Änderung
 geändert
 aufgehoben
+aufgehoben
 geändert
 eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
 
 Lf. Nr. / Abl.
+1434 / 09.07.2021
+1434 / 09.07.2021
+1434 / 09.07.2021
+1434 / 09.07.2021
+1434 / 09.07.2021
+1434 / 09.07.2021
+1434 / 09.07.2021
+1434 / 09.07.2021
+1434 / 09.07.2021
 1426 / 19.03.2021
 1426 / 19.03.2021
 1426 / 19.03.2021
+1434 / 09.07.2021
 1426 / 19.03.2021
+1434 / 09.07.2021
+1434 / 09.07.2021
