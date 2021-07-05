@@ -4,8 +4,8 @@ sr: "0.172.030.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1973/348_347_349"
 title: "Übereinkommen vom 5. Oktober 1961 zur Befreiung ausländischer öffentlicher Urkunden von der Beglaubigung (mit Anlage und Verzeichnissen)"
 lang: "de"
-version: "2019-03-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/348_347_349/20190331/de/xml/fedlex-data-admin-ch-eli-cc-1973-348_347_349-20190331-de-xml-1.xml"
+version: "2021-07-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/348_347_349/20210706/de/xml/fedlex-data-admin-ch-eli-cc-1973-348_347_349-20210706-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ AS **1973** 348; BBl **1971** II 405
 
 Abgeschlossen in Den Haag am 5. Oktober 1961 <br>Von der Bundesversammlung genehmigt am 27. April 1972[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 10. Januar 1973 <br>In Kraft getreten für die Schweiz am 11. März 1973
 
-(Stand am 31. März 2019)
+(Stand am 6. Juli 2021)
 
 Die Unterzeichnerstaaten dieses Übereinkommens,
 
@@ -189,7 +189,7 @@ www.bk.admin.ch/bk/de/home/service/legalisationen.html
 
 # Übersicht über die ausländischen Behörden, die in den einzelnen <br>Vertragsstaaten zuständig sind, die Apostille nach Artikel 3 Absatz 1 <br>des Übereinkommens auszustellen[^3]
 
-Geltungsbereich am 31. März 2019
+Geltungsbereich am 6. Juli 2021
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -225,7 +225,7 @@ Geltungsbereich am 31. März 2019
 | Dominikanische Republik <sup>g</sup> | 12. Dezember | 2008 B | 30. August | 2009 |
 | Ecuador* | 2. Juli | 2004 B | 2. April | 2005 |
 | El Salvador | 14. September | 1995 B | 31. Mai | 1996 |
-| Estland | 11. Dezember | 2000 B | 30. September | 2001 |
+| Estland* | 11. Dezember | 2000 B | 30. September | 2001 |
 | Eswatini | 17. Juli | 1978 N | 6. September | 1968 |
 | Fidschi | 29. März | 1971 N | 10. Oktober | 1970 |
 | Finnland* | 27. Juni | 1985 | 26. August | 1985 |
@@ -248,12 +248,14 @@ Geltungsbereich am 31. März 2019
 | Grenada | 17. Juli | 2001 B | 7. April | 2002 |
 | Griechenland | 19. März | 1985 | 18. Mai | 1985 |
 | Guatemala* | 19. Januar | 2017 B | 18. September | 2017 |
+| Guyana | 30. Juli | 2018 B | 18. April | 2019 |
 | Honduras | 20. Januar | 2004 B | 30. September | 2004 |
 | Indien <sup>i</sup> | 26. Oktober | 2004 B | 14. Juli | 2005 |
 | Irland | 8. Januar | 1999 | 9. März | 1999 |
 | Island | 28. September | 2004 | 27. November | 2004 |
 | Israel | 11. November | 1977 B | 14. August | 1978 |
 | Italien | 13. Dezember | 1977 | 11. Februar | 1978 |
+| Jamaika | 2. November | 2020 B | 3. Juli | 2021 |
 | Japan | 28. Mai | 1970 | 27. Juli | 1970 |
 | Kap Verde | 7. Mai | 2009 B | 13. Februar | 2010 |
 | Kasachstan* | 5. April | 2000 B | 30. Januar | 2001 |
@@ -266,7 +268,7 @@ Geltungsbereich am 31. März 2019
 | Lettland | 11. Mai | 1995 B | 30. Januar | 1996 |
 | Liberia <sup>l</sup> | 24. Mai | 1995 B | 8. Februar | 1996 |
 | Liechtenstein | 19. Juli | 1972 | 17. September | 1972 |
-| Litauen | 5. November | 1996 B | 19. Juli | 1997 |
+| Litauen* | 5. November | 1996 B | 19. Juli | 1997 |
 | Luxemburg | 4. April | 1979 | 3. Juni | 1979 |
 | Malawi | 24. Februar | 1967 B | 2. Dezember | 1967 |
 | Malta | 12. Juni | 1967 B | 3. März | 1968 |
@@ -289,8 +291,9 @@ Geltungsbereich am 31. März 2019
 | Niue | 10. Juni | 1998 B | 2. März | 1999 |
 | Nordmazedonien | 23. September | 1993 N | 17. September | 1991 |
 | Norwegen | 30. Mai | 1983 | 29. Juli | 1983 |
-| Oman | 12. Mai | 2011 B | 30. Januar | 2012 |
+| Oman* | 12. Mai | 2011 B | 30. Januar | 2012 |
 | Österreich* | 14. November | 1967 | 13. Januar | 1968 |
+| Palau | 17. Oktober | 2019 B | 23. Juni | 2020 |
 | Panama | 30. Oktober | 1990 B | 4. August | 1991 |
 | Paraguay <sup>p</sup> | 10. Dezember | 2013 B | 30. August | 2014 |
 | Peru <sup>q</sup> | 13. Januar | 2010 B | 30. September | 2010 |
@@ -342,7 +345,7 @@ Geltungsbereich am 31. März 2019
 | Jersey | 21. August | 1964 B | 24. Januar | 1965 |
 | Kaimaninseln | 24. Februar | 1965 B | 25. April | 1965 |
 | Montserrat | 24. Februar | 1965 B | 25. April | 1965 |
-| St. Helena und Nebengebiete <br> (Ascension und Tristan da Cunha) | 24. Februar | 1965 B | 25. April | 1965 |
+| St. Helena und Nebengebiete <br> (Ascension und <br> Tristan da Cunha) | 24. Februar | 1965 B | 25. April | 1965 |
 | Süd-Rhodesien <sup>h</sup> | 24. Februar | 1965 B | 25. April | 1965 |
 | Turks- und Caicosinseln | 24. Februar | 1965 B | 25. April | 1965 |
 | Zypern | 26. Juli | 1972 B | 30. April | 1973 |

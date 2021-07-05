@@ -4,8 +4,8 @@ sr: "0.172.030.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1973/348_347_349"
 title: "Convention du 5 octobre 1961 supprimant l'exigence de la légalisation des actes publics étrangers (avec annexe et listes)"
 lang: "fr"
-version: "2019-03-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/348_347_349/20190331/fr/xml/fedlex-data-admin-ch-eli-cc-1973-348_347_349-20190331-fr-xml-1.xml"
+version: "2021-07-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/348_347_349/20210706/fr/xml/fedlex-data-admin-ch-eli-cc-1973-348_347_349-20210706-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 10 janvier 1973
 
 Entrée en vigueur pour la Suisse le 11 mars 1973
 
-(Etat le 31 mars 2019)
+(Etat le 6 juillet 2021)
 
 Les Etats signataires de la présente Convention,
 
@@ -199,7 +199,7 @@ www.bk.admin.ch/bk/fr/home/Service/legalisations.html
 
 # Liste des autorités étrangères compétentes pour délivrer l’apostille en vertu de l’art. 3, al. 1, de la Convention[^3]
 
-Champ d’application le 31 mars 2019
+Champ d’application le 6 juillet 2021
 
 | Etats parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -241,7 +241,7 @@ Champ d’application le 31 mars 2019
 | El Salvador | 14 septembre | 1995 A | 31 mai | 1996 |
 | Equateur* | 2 juillet | 2004 A | 2 avril | 2005 |
 | Espagne* | 27 juillet | 1978 | 25 septembre | 1978 |
-| Estonie | 11 décembre | 2000 A | 30 septembre | 2001 |
+| Estonie* | 11 décembre | 2000 A | 30 septembre | 2001 |
 | Eswatini | 17 juillet | 1978 S | 6 septembre | 1968 |
 | Etats-Unis* | 24 décembre | 1980 A | 15 octobre | 1981 |
 | Fidji | 29 mars | 1971 S | 10 octobre | 1970 |
@@ -265,6 +265,7 @@ Champ d’application le 31 mars 2019
 | Grèce | 19 mars | 1985 | 18 mai | 1985 |
 | Grenade | 17 juillet | 2001 A | 7 avril | 2002 |
 | Guatemala* | 19 janvier | 2017 A | 18 septembre | 2017 |
+| Guyana | 30 juillet | 2018 A | 18 avril | 2019 |
 | Honduras | 20 janvier | 2004 A | 30 septembre | 2004 |
 | Hongrie* | 18 avril | 1972 A | 18 janvier | 1973 |
 | Iles Cook | 13 juillet | 2004 A | 30 avril | 2005 |
@@ -274,6 +275,7 @@ Champ d’application le 31 mars 2019
 | Islande | 28 septembre | 2004 | 27 novembre | 2004 |
 | Israël | 11 novembre | 1977 A | 14 août | 1978 |
 | Italie | 13 décembre | 1977 | 11 février | 1978 |
+| Jamaïque | 2 novembre | 2020 A | 3 juillet | 2021 |
 | Japon | 28 mai | 1970 | 27 juillet | 1970 |
 | Kazakhstan* | 5 avril | 2000 A | 30 janvier | 2001 |
 | Kirghizistan <sup>i</sup> | 15 novembre | 2010 A | 31 juillet | 2011 |
@@ -282,7 +284,7 @@ Champ d’application le 31 mars 2019
 | Lettonie | 11 mai | 1995 A | 30 janvier | 1996 |
 | Libéria <sup>k</sup> | 24 mai | 1995 A | 8 février | 1996 |
 | Liechtenstein | 19 juillet | 1972 | 17 septembre | 1972 |
-| Lituanie | 5 novembre | 1996 A | 19 juillet | 1997 |
+| Lituanie* | 5 novembre | 1996 A | 19 juillet | 1997 |
 | Luxembourg | 4 avril | 1979 | 3 juin | 1979 |
 | Macédoine du Nord | 23 septembre | 1993 S | 17 septembre | 1991 |
 | Malawi | 24 février | 1967 A | 2 décembre | 1967 |
@@ -299,8 +301,9 @@ Champ d’application le 31 mars 2019
 | Nioué | 10 juin | 1998 A | 2 mars | 1999 |
 | Norvège | 30 mai | 1983 | 29 juillet | 1983 |
 | Nouvelle-Zélande* | 7 février | 2001 A | 22 novembre | 2001 |
-| Oman | 12 mai | 2011 A | 30 janvier | 2012 |
+| Oman* | 12 mai | 2011 A | 30 janvier | 2012 |
 | Ouzbékistan <sup>o</sup> | 25 juillet | 2011 A | 15 avril | 2012 |
+| Palaos | 17 octobre | 2019 A | 23 juin | 2020 |
 | Panama | 30 octobre | 1990 A | 4 août | 1991 |
 | Paraguay <sup>p</sup> | 10 décembre | 2013 A | 30 août | 2014 |
 | Pays-Bas | 9 août | 1965 | 8 octobre | 1965 |
