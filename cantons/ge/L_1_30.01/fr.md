@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "L 1 30.01"
 title: "Règlement d’application de la loi d’application de la loi fédérale sur l’aménagement du territoire"
 lang: "fr"
-version: "2019-03-06"
-source: "https://www.lexfind.ch/tolv/201749/fr"
+version: "2021-07-07"
+source: "https://www.lexfind.ch/tolv/218837/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31559"
 format: "pdf"
 ---
 
 rsGE L 1 30.01: Règlement d’application de la loi d’application de la loi fédérale ...
 
-Texte en vigueur
-Dernières modifications au 6 mars 2019
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 7 juillet 2021
 
 Règlement d’application de la loi
 d’application de la loi fédérale
@@ -30,12 +31,12 @@ vu l’article 2, alinéa 4, de la loi sur l’exercice des compétences du Cons
 l’administration, du 16 septembre 1993,(6)
 arrête :
 
-Chapitre I(6)
-
-Compensation des plus-values et indemnisation
-
+Chapitre I
 Section 1(6)
 
+(6)
+
+Compensation des plus-values et indemnisation
 Fonds de compensation et commission d’attribution
 
 Art. 1(6)
@@ -70,22 +71,23 @@ alinéa 1, lettre a, de la loi en fonction des demandes qui lui sont soumises.
 4 Elle élabore des directives fixant les principes d’octroi de ces financements et consulte à ce propos
 l'Association des communes genevoises.
 5 Elle tient un procès-verbal de ses séances et son secrétariat est assuré par l’office de l’urbanisme.
+Source SILGENEVE PUBLIC, 1
+
+rsGE L 1 30.01: Règlement d’application de la loi d’application de la loi fédérale ...
 
 Section 2(6)
-Art. 3(9)
 
 Taxe sur la plus-value
 
+Art. 3(9)
 Taxation
-silgeneve, 1
-
-rsGE L 1 30.01: Règlement d’application de la loi d’application de la loi fédérale ...
 Le département des finances et des ressources humaines (13) est compétent pour procéder à la taxation prévue
 à l’article 30J de la loi, ainsi que pour requérir à l'office du registre foncier (13) les mentions relatives aux décisions
 de taxation entrées en force. Il fonde notamment ses décisions sur la base des indications pertinentes en
-matière de mesures d’aménagement du territoire que lui fournit régulièrement le département(10).
-Art. 3A(8) Exonération
-L'Etat et les communes sont exonérés de la taxe prévue par l’article 30J de la loi.
+matière de mesures d’aménagement du territoire que lui fournit régulièrement le département (10).
+Art. 3A(17) Exemption
+L'Etat, au sens de l'article 30G, alinéa 4, de la loi, est composé de la chancellerie d'Etat et des 7 départements
+à l'exclusion des organismes placés sous la surveillance desdits départements.
 Art. 4(6)
 Révision
 1 Le département des finances et des ressources humaines (13) est compétent pour procéder, le cas échéant, à
@@ -112,11 +114,13 @@ qui suivent la notification du bordereau de taxation initial.
 3 L’adaptation selon les alinéas 1 et 2 porte sur le montant de la taxe révisée le cas échéant.
 Art. 7(6)
 Recouvrement
-Le département des finances et des ressources humaines (13) est compétent pour procéder au recouvrement
-des créances exigibles découlant de taxations définitives et notamment pour requérir, le cas échéant,
-l’inscription au registre foncier de l’hypothèque légale prévue à l’article 30M de la loi.
+Le département des finances et des ressources humaines (13) est compétent pour procéder au recouvrement des
+créances exigibles découlant de taxations définitives et notamment pour requérir, le cas échéant, l’inscription
+au registre foncier de l’hypothèque légale prévue à l’article 30M de la loi.
 
-Chapitre II(6)
+Chapitre II
+
+(6)
 
 Surfaces d’assolement
 
@@ -136,20 +140,23 @@ plan des surfaces d’assolement à la mairie ou au département et adresser à 
 département son préavis sur le projet de plan. Le département examine alors si des modifications doivent être
 apportées au projet pour tenir compte du préavis de la commune et des observations recueillies.
 Décision
+
+Source SILGENEVE PUBLIC, 2
+
+rsGE L 1 30.01: Règlement d’application de la loi d’application de la loi fédérale ...
 4 Le département soumet alors le projet de plan des surfaces d’assolement et le dossier des observations au
+
 Conseil d’Etat qui adopte le plan en y apportant le cas échéant des modifications. L’adoption du plan fait l’objet
 d’une publication dans la Feuille d’avis officielle.
 5 Le plan fait l’objet de révisions périodiques; il peut être adapté, notamment lorsque des surfaces d’assolement
 sont remplacées par des surfaces compensatoires.
-silgeneve, 2
-
-rsGE L 1 30.01: Règlement d’application de la loi d’application de la loi fédérale ...
 6 Le Conseil d’Etat est compétent pour abroger ou modifier le plan des surfaces d’assolement. Dans l’une ou
-
 l’autre de ces hypothèses, les alinéas 1 à 3 ne sont pas applicables. La décision est publiée dans la Feuille
 d’avis officielle.(4)
 
-Chapitre III(11)
+Chapitre III
+
+(11)
 
 Zones réservées
 
@@ -167,7 +174,9 @@ des voies de communication et l'aménagement des quartiers ou localités, du 9 m
 4 Si les circonstances le justifient, le Conseil d'Etat peut modifier ou abroger une zone réservée avant l'expiration
 du délai prévu à l'alinéa 1; la procédure est identique à celle prévue à l'alinéa 3.
 
-Chapitre IV(11)
+Chapitre IV
+
+(11)
 
 Dispositions finales et transitoires
 
@@ -179,30 +188,31 @@ RSG
 Intitulé
 
 L 1 30.01 R d’application de la loi
-d’application de la loi fédérale sur
-l’aménagement du territoire
+d’application de la loi fédérale
+sur l’aménagement du territoire
 Modifications :
 1. n.t. : 2
 2. n.t. : dénomination du département (2/1)
 3. n.t. : rectification selon 7C/1, B 2 05 (2)
 4. n.t. : 1, 2/6
 5. n.t. : rectification selon 7C/1, B 2 05 (2/1)
-6. n. : 2° cons., chap. I, section 1 du chap. I, (d. :
-1 >> 8) 1, (d. : 2 >> 9) 2, section 2 du chap. I,
-3, 4, 5, 6, 7, chap. II, chap. III, 10
+6. n. : 2° cons., chap. I, section 1 du chap. I,
+(d. : 1 >> 8) 1, (d. : 2 >> 9) 2, section 2
+du chap. I, 3, 4, 5, 6, 7, chap. II, chap. III,
+10
 7. n.t. : rectification selon 7C/1, B 2 05 (9/1)
 8. n. : 3A
 9. n.t. : 3, 5
 10. n.t. : rectification selon 7C/1, B 2 05 (1/2,
 2/1a, 2/1b, 2/3, 3, 5, 9/1)
-11. n. : (d. : chap. III >> chap. IV) chap. III, (d. : 10
->> 11) 10
-12. n.t. : rectification selon 7C/1, B 2 05 (10/3)
-13. n.t. : rectification selon 7C/1, B 2 05 (1/2, 3,
-4/1, 5, 7)
-14. n.t. : rectification selon 7C/1, B 2 05 (2/1b)
-15. n.t. : rectification selon 7C/1, B 2 05 (2/1b)
-16. n.t. : 2/1b
+11. n. : (d. : chap. III >> chap. IV) chap. III,
+(d. : 10 >> 11) 10
+12. n.t. : rectification selon 7C/1, B 2 05
+(10/3)
+13. n.t. : rectification selon 7C/1, B 2 05 (1/2,
+3, 4/1, 5, 7)
+14. n.t. : rectification selon 7C/1, B 2 05
+(2/1b)
 
 Date
 d'adoption
@@ -243,17 +253,32 @@ vigueur
 24.06.2015
 
 21.02.2017
-04.09.2018
 
 21.02.2017
+
+04.09.2018
+
 04.09.2018
 
 15.11.2018
-18.02.2019
-27.02.2019
 
 15.11.2018
-18.02.2019
-06.03.2019
+Source SILGENEVE PUBLIC, 3
 
-silgeneve, 3
+rsGE L 1 30.01: Règlement d’application de la loi d’application de la loi fédérale ...
+15. n.t. : rectification selon 7C/1, B 2 05
+(2/1b)
+16. n.t. : 2/1b
+17. n.t. : 3A
+
+18.02.2019
+
+18.02.2019
+
+27.02.2019
+30.06.2021
+
+06.03.2019
+07.07.2021
+
+Source SILGENEVE PUBLIC, 4
