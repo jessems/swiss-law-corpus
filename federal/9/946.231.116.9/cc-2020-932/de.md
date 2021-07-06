@@ -4,8 +4,8 @@ sr: "946.231.116.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/932"
 title: "Verordnung über Massnahmen gegenüber Belarus"
 lang: "de"
-version: "2021-03-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/932/20210322/de/xml/fedlex-data-admin-ch-eli-cc-2020-932-20210322-de-xml-1.xml"
+version: "2021-07-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/932/20210707/de/xml/fedlex-data-admin-ch-eli-cc-2020-932-20210707-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung <br>über Massnahmen gegenüber Belarus
 
-vom 11. Dezember 2020 (Stand am 22. März 2021)
+vom 11. Dezember 2020 (Stand am 7. Juli 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -140,7 +140,7 @@ Anhang 1
 
 (Art. 2 Abs. 1 Bst. a und 3 Abs. 1)
 
-# Natürliche Personen, gegen die sich die Finanzsanktionen und das Ein- und Durchreiseverbot richten, sowie Unternehmen und Organisationen, gegen die sich die Finanzsanktionen richten
+# Natürliche Personen, gegen die sich die Finanzsanktionen und das Ein- und Durchreiseverbot richten, sowie Unternehmen und Organisationen, gegen die sich die Finanzsanktionen richten[^4]
 
 Anhang 2
 
@@ -148,7 +148,7 @@ Anhang 2
 
 # Güter, die zur internen Repression verwendet werden können
 
-- 1 Bomben und Granaten, die nicht von Anhang 1 der Kriegsmaterialverordnung vom 25. Februar 1998[^4] (KMV) und nicht von Anhang 3 GKV[^5] erfasst werden.
+- 1 Bomben und Granaten, die nicht von Anhang 1 der Kriegsmaterialverordnung vom 25. Februar 1998[^5] (KMV) und nicht von Anhang 3 GKV[^6] erfasst werden.
 - 2 Waffenzielgeräte aller Art, die nicht von Anhang 1 KMV und nicht von den Anhängen 3 und 5 GKV erfasst werden.
 - 3
   Fahrzeuge, ausgenommen für die Brandbekämpfung besonders konstruierte Fahrzeuge, wie folgt:
@@ -184,5 +184,6 @@ Anhang 2
 [^1]: SR 946.231
 [^2]: Berichtigung vom 21. Dez. 2020 (AS 2020 6393).
 [^3]: [AS 2006 2749, 2013 255 Ziff. I 10 2071 2447 5495, 2014 795 2473 4419 4689, 2015 2725 4817, 2016 659, 2020 4143]
-[^4]: SR 514.511
-[^5]: SR 946.202.1. Anhang 3 GKV ist abrufbar unter folgender Internetadresse: www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Industrieprodukte und besondere militärische Güter > Rechtliche Grundlagen und Güterlisten.
+[^4]: Dieser Anhang wird in der AS nicht veröffentlicht. Der Inhalt des Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden oder unter www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Wirtschaftsbeziehungen > Exportkontrollen und Sanktionen > Sanktionen/Embargos > Sanktionsmassnahmen eingesehen werden.
+[^5]: SR 514.511
+[^6]: SR 946.202.1. Anhang 3 GKV ist abrufbar unter folgender Internetadresse: www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Industrieprodukte und besondere militärische Güter > Rechtliche Grundlagen und Güterlisten.
