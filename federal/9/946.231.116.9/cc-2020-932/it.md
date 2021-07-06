@@ -4,8 +4,8 @@ sr: "946.231.116.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/932"
 title: "Ordinanza che istituisce provvedimenti nei confronti della Bielorussia"
 lang: "it"
-version: "2021-03-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/932/20210322/it/xml/fedlex-data-admin-ch-eli-cc-2020-932-20210322-it-xml-1.xml"
+version: "2021-07-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/932/20210707/it/xml/fedlex-data-admin-ch-eli-cc-2020-932-20210707-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza <br>che istituisce provvedimenti nei confronti <br>della Bielorussia
 
-del 11 dicembre 2020 (Stato 22 marzo 2021)
+del 11 dicembre 2020 (Stato 7 luglio 2021) (Stato 7 luglio 2021)
 
 Il Consiglio federale svizzero,
 
@@ -140,7 +140,7 @@ Allegato 1
 
 (art. 2 cpv. 1, lett. a e 3 cpv. 1)
 
-# Persone fisiche soggette alle sanzioni finanziarie e al divieto di entrata e di transito; imprese e organizzazioni soggette alle sanzioni finanziarie
+# Persone fisiche soggette alle sanzioni finanziarie e al divieto di entrata e di transito; imprese e organizzazioni soggette alle sanzioni finanziarie[^4]
 
 Allegato 2
 
@@ -148,7 +148,7 @@ Allegato 2
 
 # Beni che potrebbero essere utilizzati per la repressione interna
 
-- 1 Bombe e granate non menzionate nell’allegato 1 dell’ordinanza del 25 febbraio 1998[^4] sul materiale bellico (OMB) e nell’allegato 3 ODBI[^5].
+- 1 Bombe e granate non menzionate nell’allegato 1 dell’ordinanza del 25 febbraio 1998[^5] sul materiale bellico (OMB) e nell’allegato 3 ODBI[^6].
 - 2 Traguardi di puntamento di tutti i tipi non menzionati nell’allegato 1 OMB e negli allegati 3 e 5 OBDI.
 - 3
   I seguenti veicoli, fatta eccezione per i veicoli appositamente progettati per la lotta antincendio:
@@ -184,5 +184,6 @@ Allegato 2
 [^1]: RS 946.231
 [^2]: Correzione del 21 dic. 2020 (RU 2020 6393).
 [^3]: [RU 2006 2749, 2013 255 n. I 10 2071 2447 5495, 2014 795 2473 4419 4689, 2015 2725 4817, 2016 659 e 2020 3607 4143]
-[^4]: RS 514.511
-[^5]: RS 946.202.1.L’all. 3 può essere consultato sul sito Internet seguente (SECO): www.seco.admin.ch > Economia esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Prodotti industriali e beni militari speciali > Legge e elenchi dei beni.
+[^4]: Il testo dell’all. non è pubblicato nella RU. È possibile ordinarne il contenuto presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Politica esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni/Embarghi > Sanzioni della Svizzera
+[^5]: RS 514.511
+[^6]: RS 946.202.1.L’all. 3 può essere consultato sul sito Internet seguente (SECO): www.seco.admin.ch > Economia esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Prodotti industriali e beni militari speciali > Legge e elenchi dei beni.

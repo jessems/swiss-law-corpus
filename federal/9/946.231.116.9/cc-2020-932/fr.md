@@ -4,8 +4,8 @@ sr: "946.231.116.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/932"
 title: "Ordonnance instituant des mesures à l'encontre du Bélarus"
 lang: "fr"
-version: "2021-03-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/932/20210322/fr/xml/fedlex-data-admin-ch-eli-cc-2020-932-20210322-fr-xml-1.xml"
+version: "2021-07-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/932/20210707/fr/xml/fedlex-data-admin-ch-eli-cc-2020-932-20210707-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance <br>instituant des mesures à l’encontre du Bélarus
 
-du 11 décembre 2020 (Etat le 22 mars 2021)
+du 11 décembre 2020 (Etat le 7 juillet 2021)
 
 Le Conseil fédéral suisse,
 
@@ -140,7 +140,7 @@ Annexe 1
 
 (art. 2, al. 1, let. a, et 3, al. 1)
 
-# Personnes physiques visées par les sanctions financières et par l’interdiction d’entrée et de transit, et entreprises et entités visées par les sanctions financières
+# Personnes physiques visées par les sanctions financières et par l’interdiction d’entrée et de transit, et entreprises et entités visées par les sanctions financières[^4]
 
 Annexe 2
 
@@ -148,7 +148,7 @@ Annexe 2
 
 # Biens susceptibles d’être utilisés à des fins de répression interne
 
-- 1 Bombes et grenades autres que celles citées dans l’annexe 1 de l’ordonnance du 25 février 1998 sur le matériel de guerre (OMG)[^4] et dans l’annexe 3 de l’ordonnance du 3 juin 2016 sur le contrôle des biens (OCB)[^5].
+- 1 Bombes et grenades autres que celles citées dans l’annexe 1 de l’ordonnance du 25 février 1998 sur le matériel de guerre (OMG)[^5] et dans l’annexe 3 de l’ordonnance du 3 juin 2016 sur le contrôle des biens (OCB)[^6].
 - 2 Viseurs d’armement de toute sorte, autres que ceux visés à l’annexe 1 OMG et aux annexes 3 et 5 OCB.
 - 3
   Véhicules autres que ceux spécialement conçus pour la lutte contre l’incendie, comme suit:
@@ -184,5 +184,6 @@ Annexe 2
 [^1]: RS 946.231
 [^2]: Erratum du 21 déc. 2020 (RO 2020 6393).
 [^3]: [RO 2006 2749, 2013 255 ch. I 10 2071 2447 5495, 2014 795 2473 4419 4689, 2015 2725 4817, 2016 659, 2020 3607 4143]
-[^4]: RS 514.511
-[^5]: RS 946.202.1. L’annexe 3 de l’OCB peut être consultée sur www.seco.admin.ch > Économie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Produits industriels et biens militaires spécifiques > Bases légales et listes des biens.
+[^4]: La présente annexe n’est pas publiée au RO. Le texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur www.seco.admin.ch > Economie extérieure et Coopération économique > Relations économiques > Contrôles à l’exportation et sanctions > Sanctions/Embargos > Sanctions de la Suisse
+[^5]: RS 514.511
+[^6]: RS 946.202.1. L’annexe 3 de l’OCB peut être consultée sur www.seco.admin.ch > Économie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Produits industriels et biens militaires spécifiques > Bases légales et listes des biens.
