@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "153.310"
 title: "Verordnung über den Datenmarkt"
 lang: "de"
-version: "2019-05-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/153.310/versions/4649/show_as_json"
+version: "2021-07-08"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/153.310/versions/5295/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4499"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über den Datenmarkt
 
 (Datenmarktverordnung, DMV)
 
-Vom 4. Juli 2017 (Stand 1. Mai 2019)
+Vom 4. Juli 2017 (Stand 8. Juli 2021)
 
 *Vorwort*
 
@@ -34,6 +34,8 @@ beschliesst:
 ###### § 2 Zweck und Inhalt des Datenmarkts
 
 <sup>1</sup> Im Datenmarkt werden den öffentlichen Organen gemäss § 3 Abs. 1 IDG Personen- und Sachdaten, die von mehr als einem öffentlichen Organ zur Erfüllung seiner gesetzlichen Aufgaben benötigt werden, tagesaktuell auf einer zentralen Plattform zur Verfügung gestellt.
+
+<sup>2</sup> Kantonal anerkannte Religionsgemeinschaften gemäss § 133 der Verfassung des Kantons Basel-Stadt vom 23. März 2005, denen das Recht verliehen wurde, Daten zu beziehen, wird das gleiche Zugangsrecht auf die Daten ihrer Konfessionszugehörigen gewährt. \*
 
 ###### § 3 Gesamtverantwortung
 
@@ -84,14 +86,14 @@ beschliesst:
 
 ###### § 6 Leistungserbringerin
 
-<sup>1</sup> Die Zentralen Informatikdienste (ZID) sind als Leistungserbringerin des Datenmarktes insbesondere zuständig für
+<sup>1</sup> IT BS ist als Leistungserbringerin des Datenmarktes insbesondere zuständig für \*
 
 - a) den technischen Betrieb und die technische Sicherheit der zentralen Plattform;
 - b) den Aufbau und die Weiterentwicklung der zentralen Plattform;
 - c) die Qualitätssicherung, insbesondere Dublettenbereinigung;
 - d) die Freischaltung von Daten gestützt auf ein genehmigtes Gesuch um Abruf.
 
-<sup>2</sup> Zur Erfüllung der Aufgaben gemäss Abs. 1 wird eine Servicevereinbarung zwischen den ZID und der KOI abgeschlossen.
+<sup>2</sup> Zur Erfüllung der Aufgaben gemäss Abs. 1 wird eine Servicevereinbarung zwischen IT BS und der KOI abgeschlossen. \*
 
 <sup>3</sup> Die Funktionen Entwicklung, Systemadministration und Qualitätssicherung dürfen nicht durch die für die Zugriffsverwaltung und das Autorisierungsverfahren zuständigen Personen wahrgenommen werden.
 
@@ -125,13 +127,19 @@ KB 08.07.2017
 |---|---|---|---|---|
 | 04.07.2017 | 13.07.2017 | Erlass | Erstfassung | KB 08.07.2017 |
 | 04.07.2017 | 01.05.2019 | § 7 | eingefügt | KB 08.07.2017, KB 04.05.2019 |
+| 29.06.2021 | 08.07.2021 | § 2 Abs. 2 | eingefügt | KB 03.07.2021 |
+| 29.06.2021 | 08.07.2021 | § 6 Abs. 1 | geändert | KB 03.07.2021 |
+| 29.06.2021 | 08.07.2021 | § 6 Abs. 2 | geändert | KB 03.07.2021 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 04.07.2017 | 13.07.2017 | Erstfassung | KB 08.07.2017 |
+| § 2 Abs. 2 | 29.06.2021 | 08.07.2021 | eingefügt | KB 03.07.2021 |
+| § 6 Abs. 1 | 29.06.2021 | 08.07.2021 | geändert | KB 03.07.2021 |
+| § 6 Abs. 2 | 29.06.2021 | 08.07.2021 | geändert | KB 03.07.2021 |
 | § 7 | 04.07.2017 | 01.05.2019 | eingefügt | KB 08.07.2017, KB 04.05.2019 |
 
-[^1]: SG 153.100.
-[^2]: SG 153.260.
+[^1]: SG 153.100
+[^2]: SG 153.260
