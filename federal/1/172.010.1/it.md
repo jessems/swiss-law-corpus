@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Ordinanza del 25 novembre 1998 sull'organizzazione del Governo e dell'Amministrazione (OLOGA)"
 short: "OLOGA"
 lang: "it"
-version: "2021-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20210401/it/xml/fedlex-data-admin-ch-eli-cc-1999-170-20210401-it-xml-1.xml"
+version: "2021-07-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20210708/it/xml/fedlex-data-admin-ch-eli-cc-1999-170-20210708-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sull’organizzazione del Governo e dell’Amministrazione
 
 (OLOGA)
 
-del 25 novembre 1998 (Stato 1° aprile 2021)
+del 25 novembre 1998 (Stato 8 luglio 2021) (Stato 8 luglio 2021)
 
 Il Consiglio federale svizzero,
 
@@ -979,11 +979,11 @@ L’Amministrazione federale consta delle seguenti unità amministrative:
 |  | I. | Eidgenössisches Departement für auswärtige Angelegenheiten (EDA) Département fédéral des affaires étrangères (DFAE)<br>Dipartimento federale degli affari esteri (DFAE)<br>Departament federal d'affars exteriurs (DFAE) |  |  |
 |  |  | **1.** | **Unità amministrative dell’Amministrazione federale** centrale**:** |  |
 |  |  |  | 1.1 | Generalsekretariat (GS-EDA) Secrétariat général (SG-DFAE) Segreteria generale (SG-DFAE) Secretariat general (SG-DFAE) |
-|  |  |  | 1.2 | Staatssekretariat (STS) Secrétariat d’Etat (SEE) Segreteria di Stato (SES) Secretariat da stadi (SES) |
-|  |  |  | 1.3 | Politische Direktion (PD) Direction politique (DP) Direzione politica (DP) Direcziun politica (DP) |
+|  |  |  | 1.2 | Staatssekretariat EDA Secrétariat d’Etat du DFAE Segreteria di Stato del DFAE Secretariat da stadi dal DFAE |
+|  |  |  | 1.3 | *Abrogato* |
 |  |  |  | 1.4 | Direktion für Völkerrecht (DV) Direction du droit international public (DDIP) Direzione del diritto internazionale pubblico (DDIP) Direcziun da dretg internaziunal public (DDIP) |
 |  |  |  | 1.5 | Direktion für Entwicklung und Zusammenarbeit (DEZA) Direction du développement et de la coopération (DDC) Direzione dello sviluppo e della cooperazione (DSC) Direcziun da svilup e da cooperaziun (DSC) |
-|  |  |  | 1.6 | Direktion für europäische Angelegenheiten (DEA) Direction des affaires européennes (DAE) Direzione degli affari europei (DAE) Direcziun dals affars europeics (DAE) |
+|  |  |  | 1.6 | *Abrogato* |
 |  |  |  | 1.7 | Direktion für Ressourcen (DR) Direction des ressources (DR) Direzione delle risorse (DR) Direcziun da resursas (DR) |
 |  |  |  | 1.8 | Konsularische Direktion (KD) Direction consulaire (DC) Direzione consolare (DC) Direcziun consulara (DC) |
 |  |  | **2.** | **Unità amministrative dell’Amministrazione federale**<br>decentralizzata**:** |  |
@@ -1008,7 +1008,7 @@ L’Amministrazione federale consta delle seguenti unità amministrative:
 |  |  |  |  | 2.2.1 | Schweizerisches Nationalmuseum (SNM) Musée national suisse (MNS) Museo nazionale svizzero (MNS) Museum naziunal svizzer (MNS) |
 |  |  |  |  | 2.2.2 | Pro Helvetia Pro Helvetia Pro Helvetia Pro Helvetia |
 |  |  |  |  | 2.2.3 | Schweizerisches Heilmittelinstitut (Swissmedic) Institut suisse des produits thérapeutiques (Swissmedic) Istituto svizzero per gli agenti terapeutici (Swissmedic) Institut svizzer per products terapeutics (Swissmedic) |
-|  |  |  |  | 2.2.4 | Compenswiss (Ausgleichsfonds AHV/IV/EO) compenswiss (Fonds de compensation AVS/AI/APG) compenswiss (Fondi di compensazione AVS/AI/IPG) Compenswiss ... |
+|  |  |  |  | 2.2.4 | Compenswiss (Ausgleichsfonds AHV/IV/EO) compenswiss (Fonds de compensation AVS/AI/APG) compenswiss (Fondi di compensazione AVS/AI/IPG) Compenswiss (Fonds da compensaziun AVS/AI/UCG) |
 |  |  |  | **2.3** | **Società anonime con una partecipazione maggioritaria della Confederazione:** |  |
 |  |  |  |  |  | Nessuna |
 
@@ -1021,7 +1021,7 @@ L’Amministrazione federale consta delle seguenti unità amministrative:
 |  |  |  | 1.4 | Staatssekretariat für Migration (SEM) Secrétariat d’Etat aux migrations (SEM) Segreteria di Stato della migrazione (SEM) Secretariat da stadi per migraziun (SEM) |  |
 |  |  | **2.** | **Unità amministrative dell’Amministrazione federale**<br>decentralizzata**:** |  |  |
 |  |  |  | **2.1** | **Unità amministrative senza personalità giuridica autonome sul piano organizzativo:** |  |
-|  |  |  |  | 2.1.1 | ... |
+|  |  |  |  | 2.1.1 | *Abrogato* |
 |  |  |  |  | 2.1.2 | Dienst Überwachung Post- und Fernmeldeverkehr (ÜPF) Service Surveillance de la correspondance par poste et télécommunication (SCPT) Servizio Sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni (SCPT) Servetsch da surveglianza dal traffic da posta e da telecommunicaziun (STPT) |
 |  |  |  |  | 2.1.3 | Kommission zur Verhütung von Folter Commission de prévention de la torture Commissione per la prevenzione della tortura Cumissiun per la prevenziun cunter la tortura |
 |  |  |  | **2.2** | **Enti, istituti e fondazioni autonomi sul piano giuridico:** |  |
@@ -1090,7 +1090,7 @@ L’Amministrazione federale consta delle seguenti unità amministrative:
 |  |  |  |  | 2.2.1 | Schweiz Tourismus (ST) Suisse Tourisme (ST) Svizzera Turismo (ST) Svizra Turissem (ST) |
 |  |  |  |  | 2.2.2 | Schweizerische Gesellschaft für Hotelkredit (SGH) Société suisse de crédit hôtelier (SCH) Società svizzera di credito alberghiero (SCA) Societad svizra da credit d’hotel (SCH) |
 |  |  |  |  | 2.2.3 | Schweizerische Exportrisikoversicherung (SERV) Assurance suisse contre les risques à l’exportation (ASRE) Assicurazione svizzera contro i rischi delle esportazioni (ASRE) Assicuranza svizra cunter las ristgas da l’export (ASRE) |
-|  |  |  |  | 2.2.4 | Eidgenössisches Hochschulinstitut für Berufsbildung (EHB) Institut fédéral des hautes études en formation professionnelle (IFFP) Istituto universitario federale per la formazione professionale (IUFFP) Institut federal da scola auta per la furmaziun professiunala (IFFP) |
+|  |  |  |  | 2.2.4[^108] | Eidgenössische Hochschule für Berufsbildung <br>(EHB) Haute école fédérale en formation professionnelle <br>(HEFP) Scuola universitaria federale per la formazione professionale (SUFFP) Institut federal da scola auta per la furmaziun professiunala (IFFP) |
 |  |  |  |  | 2.2.5 | Eidgenössische Technische Hochschule Zürich (ETHZ) Ecole polytechnique fédérale de Zürich (EPFZ) Politecnico federale di Zurigo (PFZ) Scola politecnica federala Turitg (SPFT) |
 |  |  |  |  | 2.2.6 | Eidgenössische Technische Hochschule Lausanne (ETHL) Ecole polytechnique fédérale de Lausanne (EPFL) Politecnico federale di Losanna (PFL) Scola politecnica federala Losanna (SPFL) |
 |  |  |  |  | 2.2.7 | Paul-Scherrer-Institut (PSI) Institut Paul Scherrer (PSI) Istituto Paul Scherrer (PSI) Institut Paul Scherrer (PSI) |
@@ -1289,3 +1289,4 @@ Allegato 3
 [^105]: RU 2008 5949
 [^106]: RU 2009 6137
 [^107]: RU 2010 3175
+[^108]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° ago. 2021.
