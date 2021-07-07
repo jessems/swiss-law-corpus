@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/325"
 title: "Ordinanza del 4 giugno 2021 concernente i certificati attestanti l’avvenuta vaccinazione anti-COVID-19, la guarigione dalla COVID-19 o il risultato di un test COVID-19 (Ordinanza sui certificati COVID-19)"
 lang: "it"
-version: "2021-07-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20210703/it/xml/fedlex-data-admin-ch-eli-cc-2021-325-20210703-it-xml-1.xml"
+version: "2021-07-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20210708/it/xml/fedlex-data-admin-ch-eli-cc-2021-325-20210708-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza<br>concernente i certificati attestanti l’avvenuta vaccinazione anti
 
 (Ordinanza sui certificati COVID-19)
 
-del 4 giugno 2021 (Stato 3 luglio 2021)
+del 4 giugno 2021 (Stato 8 luglio 2021) (Stato 8 luglio 2021)
 
 Il Consiglio federale svizzero,
 
@@ -463,6 +463,16 @@ Allegato 5
 # Elenco dei certificati esteri riconosciuti
 
 ## 1 Certificati riconosciuti emessi da uno Stato membro dell’UE o dell’AELS
+
+| Stato |  | Certificati di vaccinazione | Certificati di guarigione | Certificati di test |
+|---|---|---|---|---|
+| … |  | ; |  |  |
+
+## 2 Altri certificati esteri riconosciuti
+
+| Stato |  | Certificati di vaccinazione | Certificati di guarigione | Certificati di test |
+|---|---|---|---|---|
+| … |  | ; |  |  |
 
 [^1]: RS 818.102
 [^2]: Introdotto dal n. I dell’O del 30 giu. 2021, in vigore dal 3 lug. 2021 (RU 2021 410).
