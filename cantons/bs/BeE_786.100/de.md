@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "BeE 786.100"
 title: "Ordnung der Abfallbehandlung in der Gemeinde Bettingen"
 lang: "de"
-version: "2018-02-08"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BeE%20786.100/versions/4382/show_as_json"
+version: "2021-07-08"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BeE%20786.100/versions/5296/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5133"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordnung der Abfallbehandlung in der Gemeinde Bettingen[^1]
 
 (Abfallordnung)
 
-Vom 8. Dezember 1992 (Stand 8. Februar 2018)
+Vom 8. Dezember 1992 (Stand 8. Juli 2021)
 
 Die Gemeindeversammlung der Einwohnergemeinde Bettingen,
 
@@ -50,6 +50,14 @@ beschliesst:
 <sup>1</sup> Alle Abfälle sind den dafür zugewiesenen Sammeleinrichtungen zuzuführen.
 
 ###### § 5 \* …
+
+###### § 5a \* Beseitigungsverbote
+
+<sup>1</sup> Jede Beseitigung von Siedlungsabfällen ausser auf die vorgeschriebene Art ist verboten. Insbesondere ist untersagt:
+
+- a) Abfälle der Kanalisation und Gewässern zu übergeben;
+- b) Abfälle abzulagern, zu vergraben oder versickern zu lassen;
+- c) Haushaltabfälle oder sperrige Güter in den Abfallbehältern auf Strassen, Plätzen und in den öffentlichen Anlagen zu deponieren.
 
 ###### § 6 Kompostierung
 
@@ -236,7 +244,7 @@ beschliesst:
 
 ###### § 25 Übertretungen
 
-<sup>1</sup> Zuwiderhandlungen gegen die Bestimmungen dieser Ordnung werden, vorbehältlich anderer eidgenössischer und kantonaler Strafbestimmungen, nach §§ 25 und 54 lit. b des Kantonalen Übertretungsstrafgesetzes vom 15. Juni 1978 mit Haft oder Busse bestraft.
+<sup>1</sup> Mit Busse wird bestraft, wer den Vorschriften dieser Ordnung zuwiderhandelt, soweit nicht andere eidgenössische oder kantonale Strafbestimmungen zur Anwendung gelangen. \*
 
 # VIII. Inkrafttreten, Genehmigungsvorbehalt, Publikation
 
@@ -288,6 +296,8 @@ KB 30.04.1993
 | 05.12.2017 | 08.02.2018 | § 23 Abs. 2 | geändert | KB 03.02.2018 |
 | 05.12.2017 | 08.02.2018 | § 23 Abs. 3 | geändert | KB 03.02.2018 |
 | 05.12.2017 | 08.02.2018 | § 24 Abs. 3 | geändert | KB 03.02.2018 |
+| 08.06.2021 | 08.07.2021 | § 5a | eingefügt | KB 03.07.2021 |
+| 08.06.2021 | 08.07.2021 | § 25 Abs. 1 | geändert | KB 03.07.2021 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -299,6 +309,7 @@ KB 30.04.1993
 | § 3 Abs. 2 | 05.12.2017 | 08.02.2018 | geändert | KB 03.02.2018 |
 | § 3 Abs. 3 | 05.12.2017 | 08.02.2018 | geändert | KB 03.02.2018 |
 | § 5 | 22.04.2008 | 01.07.2008 | aufgehoben | - |
+| § 5a | 08.06.2021 | 08.07.2021 | eingefügt | KB 03.07.2021 |
 | § 6 Abs. 1 | 22.04.2008 | 01.07.2008 | geändert | - |
 | § 7 Abs. 1 | 22.04.2008 | 01.07.2008 | geändert | - |
 | § 8 Abs. 1 | 05.12.2017 | 08.02.2018 | geändert | KB 03.02.2018 |
@@ -323,8 +334,9 @@ KB 30.04.1993
 | § 23 Abs. 2 | 05.12.2017 | 08.02.2018 | geändert | KB 03.02.2018 |
 | § 23 Abs. 3 | 05.12.2017 | 08.02.2018 | geändert | KB 03.02.2018 |
 | § 24 Abs. 3 | 05.12.2017 | 08.02.2018 | geändert | KB 03.02.2018 |
+| § 25 Abs. 1 | 08.06.2021 | 08.07.2021 | geändert | KB 03.07.2021 |
 
 [^1]: Vom Regierungsrat genehmigt am 30. 3. 1993.
-[^2]: SG 170.100.
-[^3]: BeE 111.100.
+[^2]: SG 170.100
+[^3]: BeE 111.100
 [^4]: Wirksam seit 1. 7. 1993.
