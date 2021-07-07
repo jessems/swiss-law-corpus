@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Ordonnance du 25 novembre 1998 sur l'organisation du gouvernement et de l'administration (OLOGA)"
 short: "OLOGA"
 lang: "fr"
-version: "2021-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20210401/fr/xml/fedlex-data-admin-ch-eli-cc-1999-170-20210401-fr-xml-1.xml"
+version: "2021-07-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20210708/fr/xml/fedlex-data-admin-ch-eli-cc-1999-170-20210708-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’organisation du gouvernement et de l’administration
 
 (OLOGA)
 
-du 25 novembre 1998 (Etat le 1<sup>er</sup> avril 2021)
+du 25 novembre 1998 (Etat le 8 juillet 2021)
 
 Le Conseil fédéral suisse,
 
@@ -982,11 +982,11 @@ L’administration fédérale se compose des unités suivantes:
 |  | I. | Eidgenössisches Departement für auswärtige Angelegenheiten (EDA) Département fédéral des affaires étrangères (DFAE) Dipartimento federale degli affari esteri (DFAE) Departament federal d’affars exteriurs (DFAE) |  |  |
 |  |  | **1.** | **Unités de l’administration fédérale**centrale**:** |  |
 |  |  |  | 1.1 | Generalsekretariat (GS-EDA) Secrétariat général (SG-DFAE) Segreteria generale (SG-DFAE) Secretariat general (SG-DFAE) |
-|  |  |  | 1.2 | Staatssekretariat (STS) Secrétariat d’état (SEE) Segreteria di Stato (SES) Secretariat da stadi (SES) |
-|  |  |  | 1.3 | Politische Direktion (PD) Direction politique (DP) Direzione politica (DP) Direcziun politica (DP) |
+|  |  |  | 1.2 | Staatssekretariat EDA Secrétariat d’État du DFAE Segreteria di Stato del DFAE Secretariat da stadi dal DFAE |
+|  |  |  | 1.3 | *abrogé* |
 |  |  |  | 1.4 | Direktion für Völkerrecht (DV) Direction du droit international public (DDIP) Direzione del diritto internazionale pubblico (DDIP) Direcziun da dretg internaziunal public (DDIP) |
 |  |  |  | 1.5 | Direktion für Entwicklung und Zusammenarbeit (DEZA) Direction du développement et de la coopération (DDC) Direzione dello sviluppo e della cooperazione (DSC) Direcziun da svilup e da cooperaziun (DSC) |
-|  |  |  | 1.6 | Direktion für europäische Angelegenheiten (DEA) Direction des affaires européennes (DAE) Direzione degli affari europei (DAE) Direcziun dals affars europeics (DAE) |
+|  |  |  | 1.6 | *abrogé* |
 |  |  |  | 1.7 | Direktion für Ressourcen (DR) Direction des ressources (DR) Direzione delle risorse (DR) Direcziun da resursas (DR) |
 |  |  |  | 1.8 | Konsularische Direktion (KD) Direction consulaire (DC) Direzione consolare (DC) Direcziun consulara (DC) |
 |  |  | **2.** | **Unités de l’administration fédérale**décentralisée**:** |  |
@@ -1024,7 +1024,7 @@ L’administration fédérale se compose des unités suivantes:
 |  |  |  | 1.4 | Staatssekretratiat für Migration (SEM) Secrétariat d’état aux migrations (SEM) Segreteria di Stato della migrazione (SEM) Secretariat da stadi per migraziun (SEM) |  |
 |  |  | **2.** | **Unités de l’administration fédérale**décentralisée**:** |  |  |
 |  |  |  | **2.1** | **Unités administratives sans personnalité juridique devenues autonomes sur le plan organisationnel:** |  |
-|  |  |  |  | 2.1.1 | ... |
+|  |  |  |  | 2.1.1 | *abrogé* |
 |  |  |  |  | 2.1.2 | Dienst Überwachung Post- und Fernmeldeverkehr (ÜPF) Service Surveillance de la correspondance par poste et télécommunication (SCPT) Servizio Sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni (SCPT) Servetsch da surveglianza dal traffic da posta e da telecommunicaziun (STPT) |
 |  |  |  |  | 2.1.3 | Kommission zur Verhütung von Folter Commission de prévention de la torture Commissione per la prevenzione della tortura Cumissiun per la prevenziun cunter la tortura |
 |  |  |  | **2.2** | **Corporations, établissements et fondations devenus juridiquement autonomes:** |  |
@@ -1094,7 +1094,7 @@ L’administration fédérale se compose des unités suivantes:
 |  |  |  |  | 2.2.1 | Schweiz Tourismus (ST) Suisse Tourisme (ST) Svizzera Turismo (ST) Svizra Turissem (ST) |
 |  |  |  |  | 2.2.2 | Schweizerische Gesellschaft für Hotelkredit (SGH) Société suisse de crédit hôtelier (SCH) Società svizzera di credito alberghiero (SCA) Societad svizra da credit d’hotel (SCH) |
 |  |  |  |  | 2.2.3 | Schweizerische Exportrisikoversicherung (SERV) Assurance suisse contre les risques à l’exportation (ASRE) Assicurazione svizzera contro i rischi delle esportazioni (ASRE) Assicuranza svizra cunter las ristgas da l’export (ASRE) |
-|  |  |  |  | 2.2.4 | Eidgenössisches Hochschulinstitut für Berufsbildung (EHB) Institut fédéral des hautes études en formation professionnelle (IFFP) Istituto universitario federale per la formazione professionale (IUFFP) Institut federal da scola auta per la furmaziun professiunala (IFFP) |
+|  |  |  |  | 2.2.4[^108] | Eidgenössische Hochschule für Berufsbildung <br>(EHB) Haute école fédérale en formation professionnelle <br>(HEFP) Scuola universitaria federale per la formazione professionale (SUFFP) Institut federal da scola auta per la furmaziun professiunala (IFFP) |
 |  |  |  |  | 2.2.5 | Eidgenössische Technische Hochschule Zürich (ETHZ) École polytechnique fédérale de Zürich (EPFZ) Politecnico federale di Zurigo (PFZ) Scola politecnica federala Turitg (SPFT) |
 |  |  |  |  | 2.2.6 | Eidgenössische Technische Hochschule Lausanne (ETHL) École polytechnique fédérale de Lausanne (EPFL) Politecnico federale di Losanna (PFL) Scola politecnica federala Losanna (SPFL) |
 |  |  |  |  | 2.2.7 | Paul-Scherrer-Institut (PSI) Institut Paul Scherrer (PSI) Istituto Paul Scherrer (PSI) Institut Paul Scherrer (PSI) |
@@ -1163,8 +1163,8 @@ Annexe 2
 | DETEC | Commission d’experts pour la taxe d’incitation sur les COV Commission de la recherche en matière de routes Commission fédérale de la loi sur la durée du travail |
 | DFAE | Commission consultative de la coopération internationale Commission suisse pour l’UNESCO |
 | DFF | Commission de conciliation selon la loi sur l’égalité Commission pour l’harmonisation des impôts directs de la Confédération, des cantons et des communes Organe consultatif en matière de taxe sur la valeur ajoutée |
-| DFI | Commission d’experts du fonds de prévention du tabagisme Commission d’experts pour l’encouragement du cinéma Commission de la Bibliothèque nationale suisse Commission de la statistique fédérale Commission de surveillance de la Collection Oskar Reinhart Am Römerholz à Winterthour Commission fédérale contre le racisme Commission fédérale pour les questions familiales Commission fédérale de la nutrition Commission fédérale de l’assurance-vieillesse, survivants et invalidité Commission fédérale de la fondation Gottfried Keller Commission fédérale de la prévoyance professionnelle Commission fédérale des analyses, moyens et appareils Commission fédérale des beaux-arts Commission fédérale des médicaments Commission fédérale des prestations générales et des principes Commission fédérale du cinéma Commission fédérale du design Commission fédérale pour l’enfance et la jeunesse Commission fédérale pour les questions liées aux infections sexuellement transmissibles Commission fédérale pour les affaires relatives à la Convention sur la conservation des espèces Commission pour les aménagements d’étables Commission fédérale pour les questions féminines Commission fédérale pour les vaccinations Commission pour la diffusion de la formation suisse à l’étranger Commission fédérale pour la préparation et la gestion en cas de pandémie Commission fédérale pour les questions liées aux addictions et à la prévention des maladies non transmissibles[^108] |
-| DFJP | Commission chargée d’examiner les demandes de subventions pour des projets pilotes Commission consultative sur les mesures de coercition à des fins d’assistance et les placements extrafamiliaux antérieurs à 1981 Commission fédérale d’experts en matière de registre de commerce Commission fédérale en matière de poursuite et de faillite Commission fédérale des migrations[^109] |
+| DFI | Commission d’experts du fonds de prévention du tabagisme Commission d’experts pour l’encouragement du cinéma Commission de la Bibliothèque nationale suisse Commission de la statistique fédérale Commission de surveillance de la Collection Oskar Reinhart Am Römerholz à Winterthour Commission fédérale contre le racisme Commission fédérale pour les questions familiales Commission fédérale de la nutrition Commission fédérale de l’assurance-vieillesse, survivants et invalidité Commission fédérale de la fondation Gottfried Keller Commission fédérale de la prévoyance professionnelle Commission fédérale des analyses, moyens et appareils Commission fédérale des beaux-arts Commission fédérale des médicaments Commission fédérale des prestations générales et des principes Commission fédérale du cinéma Commission fédérale du design Commission fédérale pour l’enfance et la jeunesse Commission fédérale pour les questions liées aux infections sexuellement transmissibles Commission fédérale pour les affaires relatives à la Convention sur la conservation des espèces Commission pour les aménagements d’étables Commission fédérale pour les questions féminines Commission fédérale pour les vaccinations Commission pour la diffusion de la formation suisse à l’étranger Commission fédérale pour la préparation et la gestion en cas de pandémie Commission fédérale pour les questions liées aux addictions et à la prévention des maladies non transmissibles[^109] |
+| DFJP | Commission chargée d’examiner les demandes de subventions pour des projets pilotes Commission consultative sur les mesures de coercition à des fins d’assistance et les placements extrafamiliaux antérieurs à 1981 Commission fédérale d’experts en matière de registre de commerce Commission fédérale en matière de poursuite et de faillite Commission fédérale des migrations[^110] |
 
 ## 2. Commissions extraparlementaires de suivi du marché: types de commission, montant de l’indemnité et département compétent
 
@@ -1290,5 +1290,6 @@ Annexe 3
 [^105]: RO 2008 5949
 [^106]: RO 2009 6137
 [^107]: RO 2010 3175
-[^108]: La désignation de la commission a été adaptée en application de l’art. 20, al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2020.
-[^109]: La désignation de la commission a été adaptée en application de l’art. 16, al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937), avec effet au 1er janv. 2016.
+[^108]: La dénomination de l’unité administrative a été adaptée au 1er août 2021 en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1).
+[^109]: La désignation de la commission a été adaptée en application de l’art. 20, al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2020.
+[^110]: La désignation de la commission a été adaptée en application de l’art. 16, al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937), avec effet au 1er janv. 2016.
