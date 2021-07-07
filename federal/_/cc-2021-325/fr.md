@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/325"
 title: "Ordonnance du 4 juin 2021 sur les certificats attestant la vaccination contre le COVID-19, la guérison du COVID-19 ou la réalisation d’un test de dépistage du COVID-19 (Ordonnance COVID-19 certificats)"
 lang: "fr"
-version: "2021-07-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20210703/fr/xml/fedlex-data-admin-ch-eli-cc-2021-325-20210703-fr-xml-1.xml"
+version: "2021-07-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20210708/fr/xml/fedlex-data-admin-ch-eli-cc-2021-325-20210708-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance<br>sur les certificats attestant la vaccination <br>contre le COVID-1
 
 (Ordonnance COVID-19 certificats)
 
-du 4 juin 2021 (Etat le 3 juillet 2021)
+du 4 juin 2021 (Etat le 8 juillet 2021)
 
 Le Conseil fédéral suisse,
 
@@ -224,7 +224,8 @@ Un certificat de test COVID-19 est établi lors du résultat négatif:
 
 - a. d’une analyse de biologie moléculaire pour le SARS-CoV-2;
 - b.[^7] d’un test rapide SARS-CoV-2 avec application par un professionnel visé à l’art. 24*a* de l’ordonnance 3 COVID-19 du 19 juin 2020[^8], à condition que le test soit autorisé dans l’UE pour la délivrance d’un «certificat COVID numérique de l’UE».
-- [tab] <sup>1bis</sup> L’OFSP tient à jour une liste des tests rapides SARS-CoV-2 visés à l’al. 1, let. b, et la publie sur son site Internet[^9].[^10]
+
+<sup>1bis</sup> L’OFSP tient à jour une liste des tests rapides SARS-CoV-2 visés à l’al. 1, let. b, et la publie sur son site Internet[^9].[^10]
 
 <sup>2</sup> Les demandes d’établissement de certificats de test peuvent être présentées au plus tard lors du prélèvement de l’échantillon.
 
