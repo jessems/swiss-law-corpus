@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "909.100"
 title: "Legge di applicazione per i casi di rigore della legge COVID-19"
 lang: "it"
-version: "2021-05-07"
-source: "https://www.lexfind.ch/tolv/206480/it"
+version: "2021-07-09"
+source: "https://www.lexfind.ch/tolv/207624/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33310"
 format: "pdf"
 ---
@@ -79,7 +79,7 @@ Fideiussione
 Art. 6bis3 Il Consiglio di Stato definisce, per settore, la percentuale massima della fideiussione
 conformemente ai criteri espressi nell’ordinanza COVID-19 casi di rigore. La fideiussione può
 raggiungere al massimo il 25 per cento della cifra d’affari annua computabile e un ammontare
-massimo di 1'000'000 di franchi.
+massimo di 1’000’000 di franchi.
 Calcolo della cifra d’affari
 Art. 6ter La cifra d’affari è calcolata in base al valore dei beni venduti e dei servizi forniti, a cui si
 sommano eventuali aiuti pubblici diretti comunali, cantonali o federali in relazione alla pandemia
@@ -123,23 +123,22 @@ Obbligo di informare e assistenza da altre autorità
 1Con l’inoltro della richiesta l’impresa richiedente autorizza l’autorità preposta, oltre a
 Art. 9
 quanto stabilito dall’art. 12a della legge COVID-19, a richiedere ai Comuni qualunque informazione e
-documento utile ai fini di valutare le richieste di sussidio e di effettuare le successive verifiche per
-prevenire, lottare e perseguire gli abusi.
-
-Art. modificato dal DL 3.5.2021; in vigore dal 7.5.2021 - BU 2021, 149.
-Art. modificato dal DL 3.5.2021; in vigore dal 7.5.2021 - BU 2021, 149.
-4 Cpv. modificato dal DL 3.5.2021; in vigore dal 7.5.2021 - BU 2021, 149.
-5 Cpv. modificato dal DL 3.5.2021; in vigore dal 7.5.2021 - BU 2021, 149.
-2
-3
-
+2 Art. modificato dalla L 3.5.2021; in vigore dal 9.7.2021 - BU 2021, 206; precedente modifica: BU 2021,
+149.
+3 Art. modificato dalla L 3.5.2021; in vigore dal 9.7.2021 - BU 2021, 206; precedente modifica: BU 2021,
+149.
+4 Cpv. modificato dalla L 3.5.2021; in vigore dal 9.7.2021 - BU 2021, 206; precedente modifica: BU 2021,
+149.
+5 Cpv. modificato dalla L 3.5.2021; in vigore dal 9.7.2021 - BU 2021, 206; precedente modifica: BU 2021,
+149.
 2
 
 909.100
+documento utile ai fini di valutare le richieste di sussidio e di effettuare le successive verifiche per
+prevenire, lottare e perseguire gli abusi.
 2L’impresa beneficiaria è tenuta a trasmettere agli organi competenti, su richiesta e per un periodo
 massimo di dieci anni a partire dalla data di stanziamento del sussidio, le informazioni necessarie a
 prevenire, lottare e perseguire gli abusi.
-
 Monitoraggio
 1L’azienda è tenuta a notificare tramite autocertificazione il rispetto delle limitazioni
 Art. 10
