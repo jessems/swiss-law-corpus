@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/325"
 title: "Ordinanza del 4 giugno 2021 concernente i certificati attestanti l’avvenuta vaccinazione anti-COVID-19, la guarigione dalla COVID-19 o il risultato di un test COVID-19 (Ordinanza sui certificati COVID-19)"
 lang: "it"
-version: "2021-07-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20210708/it/xml/fedlex-data-admin-ch-eli-cc-2021-325-20210708-it-xml-1.xml"
+version: "2021-07-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20210709/it/xml/fedlex-data-admin-ch-eli-cc-2021-325-20210709-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza<br>concernente i certificati attestanti l’avvenuta vaccinazione anti
 
 (Ordinanza sui certificati COVID-19)
 
-del 4 giugno 2021 (Stato 8 luglio 2021) (Stato 8 luglio 2021)
+del 4 giugno 2021 (Stato 9 luglio 2021) (Stato 9 luglio 2021)
 
 Il Consiglio federale svizzero,
 
@@ -458,21 +458,23 @@ La durata è calcolata a partire dal prelievo del campione ed è di:
 
 Allegato 5
 
-(art. 22 cpv. 1 e 2, 23 cpv. 1 e 2)
+(art. 22 e 23 cpv. 1 e 2)
 
 # Elenco dei certificati esteri riconosciuti
 
 ## 1 Certificati riconosciuti emessi da uno Stato membro dell’UE o dell’AELS
 
-| Stato |  | Certificati di vaccinazione | Certificati di guarigione | Certificati di test |
-|---|---|---|---|---|
-| … |  | ; |  |  |
+- 1.1. Sono riconosciuti i certificati di vaccinazione, di guarigione e di test emessi da uno Stato membro dell’UE o dell’AELS secondo il Regolamento (UE) 2021/953[^13] e gli atti giuridici dell’UE adottati sulla base di tale regolamento.
+- 1.2
+  I certificati di vaccinazione sono riconosciuti soltanto se sono stati emessi per le vaccinazioni con un vaccino che:
+  - a. ha ottenuto l’autorizzazione nell’UE dall’Agenzia europea per i medicinali; o
+  - b. è autorizzato conformemente all’elenco per l’uso di emergenza dell’OMS.
 
-## 2 Altri certificati esteri riconosciuti
+### 2 Altri certificati esteri riconosciuti
 
-| Stato |  | Certificati di vaccinazione | Certificati di guarigione | Certificati di test |
+| Stato |  | Certificati di <br>vaccinazione | Certificati di guarigione | Certificati di test |
 |---|---|---|---|---|
-| … |  | ; |  |  |
+| ... |  | ; |  |  |
 
 [^1]: RS 818.102
 [^2]: Introdotto dal n. I dell’O del 30 giu. 2021, in vigore dal 3 lug. 2021 (RU 2021 410).
@@ -486,3 +488,4 @@ Allegato 5
 [^10]: Introdotto dal n. I dell’O del 30 giu. 2021, in vigore dal 3 lug. 2021 (RU 2021 410).
 [^11]: Regolamento (CE) n. 26/2004 del Parlamento europeo e del Consiglio del 31 marzo 2004 che istituisce procedure comunitarie per l’autorizzazione e la sorveglianza dei medicinali per uso umano e veterinario, e che istituisce l’agenzia europea per i medicinali, GU L 136 del 30.04.2004, pag. 1; modificato da ultimo dal regolamento (CE) n. 2019/5, GU L 4 del 7.1.2018, pag. 24.
 [^12]: RS 172.010.59
+[^13]: Regolamento (UE) 2021/953 del Parlamento europeo e del Consiglio, del 14 giugno 2021, su un quadro per il rilascio, la verifica e l’accettazione di certificati interoperabili di vaccinazione, di test e di guarigione in relazione alla COVID-19 (certificato COVID digitale dell’UE) per agevolare la libera circolazione delle persone durante la pandemia di COVID-19, versione della GU L 211 del 15.6.2021, pag. 1.
