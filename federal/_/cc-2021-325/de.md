@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/325"
 title: "Verordnung vom 4. Juni 2021 über Zertifikate zum Nachweis einer Covid-19-Impfung, einer Covid-19-Genesung oder eines Covid-19-Testergebnisses (Covid-19-Verordnung Zertifikate)"
 lang: "de"
-version: "2021-07-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20210708/de/xml/fedlex-data-admin-ch-eli-cc-2021-325-20210708-de-xml-1.xml"
+version: "2021-07-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20210709/de/xml/fedlex-data-admin-ch-eli-cc-2021-325-20210709-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Verordnung<br>über Zertifikate zum Nachweis einer <br>Covid-19-Impfung, einer C
 
 (Covid-19-Verordnung Zertifikate)
 
-vom 4. Juni 2021 (Stand am 8. Juli 2021)
+vom 4. Juni 2021 (Stand am 9. Juli 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -458,21 +458,22 @@ Anhang 4
 
 Anhang 5
 
-(Art. 22 Abs. 1 und 2 sowie 23 Abs. 1 und 2)
+(Art. 22 sowie 23 Abs. 1 und 2)
 
 # Liste der anerkannten ausländischen Zertifikate
 
-## 1 Anerkannte Zertifikate, die von einem Mitgliedstaat der EU oder einem EFTA-Staat ausgestellt wurden
+## 1 Anerkannte Zertifikate, die von einem Mitgliedstaat der EU oder der EFTA ausgestellt wurden
 
-| Staat |  | Impfzertifikate | Genesungszertifikate | Testzertifikate |
-|---|---|---|---|---|
-| ... |  | ; |  |  |
+- 1.1. Anerkannt sind die Impf-, Genesungs- und Testzertifikate, die von einem Mitgliedstaat der EU oder der EFTA nach der Verordnung (EU) 2021/953[^13] sowie den gestützt darauf erlassenen EU-Rechtsakten ausgestellt wurden.
+- 1.2
+  Impfzertifikate sind nur anerkannt, wenn sie für Impfungen mit einem Impfstoff ausgestellt wurden, der:
+  - a. über eine Zulassung der Europäischen Arzneimittelagentur für die EU verfügt; oder
+  - b. gemäss dem «WHO Emergency Use Listing» zugelassen ist.
 
 ### 2 Weitere anerkannte ausländische Zertifikate
 
 | Staat |  | Impfzertifikate | Genesungszertifikate | Testzertifikate |
 |---|---|---|---|---|
-| ... |  | ; |  |  |
 
 [^1]: SR 818.102
 [^2]: Eingefügt durch Ziff. I der V vom 30. Juni 2021, in Kraft seit 3. Juli 2021 (AS 2021 410).
@@ -486,3 +487,4 @@ Anhang 5
 [^10]: Eingefügt durch Ziff. I der V vom 30. Juni 2021, in Kraft seit 3. Juli 2021 (AS 2021 410).
 [^11]: Verordnung (EG) Nr. 726/2004 des Europäischen Parlaments und des Rates vom 31. März 2004 zur Festlegung von Gemeinschaftsverfahren für die Genehmigung und Überwachung von Human- und Tierarzneimitteln und zur Errichtung einer Europäischen Arzneimittel-Agentur, ABl. L 136 vom 30.04.2004, S. 1; zuletzt geändert durch Verordnung (EU) Nr. 2019/5, ABl. L 4 vom 7.1.2018, S. 24.
 [^12]: SR 172.010.59
+[^13]: Verordnung (EU) 2021/953 des Europäischen Parlaments und des Rates vom 14. Juni 2021 über einen Rahmen für die Ausstellung, Überprüfung und Anerkennung interoperabler Zertifikate zur Bescheinigung von COVID-19-Impfungen und -Tests sowie der Genesung von einer COVID-19-Infektion (digitales COVID-Zertifikat der EU) mit der Zielsetzung der Erleichterung der Freizügigkeit während der COVID-19-Pandemie, Fassung gemäss ABl. L 211 vom 15.6.2021, S. 1.

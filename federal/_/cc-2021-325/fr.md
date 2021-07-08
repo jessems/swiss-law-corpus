@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/325"
 title: "Ordonnance du 4 juin 2021 sur les certificats attestant la vaccination contre le COVID-19, la guérison du COVID-19 ou la réalisation d’un test de dépistage du COVID-19 (Ordonnance COVID-19 certificats)"
 lang: "fr"
-version: "2021-07-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20210708/fr/xml/fedlex-data-admin-ch-eli-cc-2021-325-20210708-fr-xml-1.xml"
+version: "2021-07-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20210709/fr/xml/fedlex-data-admin-ch-eli-cc-2021-325-20210709-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance<br>sur les certificats attestant la vaccination <br>contre le COVID-1
 
 (Ordonnance COVID-19 certificats)
 
-du 4 juin 2021 (Etat le 8 juillet 2021)
+du 4 juin 2021 (Etat le 9 juillet 2021)
 
 Le Conseil fédéral suisse,
 
@@ -458,21 +458,24 @@ La durée de validité, calculée à partir du prélèvement de l’échantillon
 
 Annexe 5
 
-(art. 22, al. 1 et 2, et 23, al. 1 et 2)
+(art. 22 et 23, al. 1 et 2)
 
 # Liste des certificats étrangers reconnus
 
-## 1 Certificats reconnus établis par un État membre de l’UE ou de l’AELE
+## 1 Certificats reconnus établis par un État membre de l’UE <br>ou de l’AELE
 
-| État |  | Certificats de vaccination | Certificats de guérison | Certificats de test |
+- 1.1 Sont reconnus les certificats de vaccination, de guérison ou de test établis par un État membre de l’UE ou de l’AELE conformément au règlement (UE) 2021/953[^13] et aux actes juridiques de l’UE qui en découlent.
+
+1.2 Les certificats de vaccination ne sont reconnus que s’ils ont été établis pour les vaccins ayant obtenu une autorisation:
+
+- a. de l’Agence européenne des médicaments pour l’UE, ou
+- b. sur la base de la liste des situations d’urgence de l’Organisation mondiale de la santé.
+
+### 2 Autres certificats étrangers reconnus
+
+| État |  | Certificats <br>de vaccination | Certificats de guérison | Certificats de test |
 |---|---|---|---|---|
-| … |  | ; |  |  |
-
-## 2 Autres certificats étrangers reconnus
-
-| État |  | Certificats de vaccination | Certificats de guérison | Certificats de test |
-|---|---|---|---|---|
-| … |  | ; |  |  |
+|  |  | ; |  |  |
 
 [^1]: RS 818.102
 [^2]: Introduit par le ch.I de l’O du 30 juin 2021 (Ordonnance COVID-19 certificats), en vigueur depuis le 3 juil. 2021 (RO 2021 410).
@@ -486,3 +489,4 @@ Annexe 5
 [^10]: Introduit par le ch.I de l’O du 30 juin 2021 (Ordonnance COVID-19 certificats), en vigueur depuis le 3 juil. 2021 (RO 2021 410).
 [^11]: Règlement (CE) no 726/2004 du Parlement européen et du Conseil du 31 mars 2004 établissant des procédures communautaires pour l’autorisation et la surveillance en ce qui concerne les médicaments à usage humain et à usage vétérinaire, et instituant une Agence européenne des médicaments, JO L 136 du 30.4.2004, p. 1; modifié en dernier lieu par le règlement (UE) no 2019/5, JO L 4 du 7.1.2018, p. 24.
 [^12]: RS 172.010.59
+[^13]: Règlement (UE) 2021/953 du Parlement européen et du Conseil du 14 juin 2021 relatif à un cadre pour la délivrance, la vérification et l’acceptation de certificats COVID-19 interopérables de vaccination, de test et de rétablissement (certificat COVID numérique de l’UE) afin de faciliter la libre circulation pendant la pandémie de COVID-19, JO L 211 du 15.6.2021, p. 1.
