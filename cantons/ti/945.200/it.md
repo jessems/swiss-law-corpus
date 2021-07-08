@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "945.200"
 title: "Legge sull’apertura dei negozi"
 lang: "it"
-version: "2021-06-18"
-source: "https://www.lexfind.ch/tolv/206889/it"
+version: "2021-07-09"
+source: "https://www.lexfind.ch/tolv/207627/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23518"
 format: "pdf"
 ---
@@ -76,9 +76,13 @@ libera circolazione delle persone.
 Capitolo secondo
 Orari di apertura dei negozi nei giorni feriali
 Orario di apertura
+1Dal lunedì al venerdì, escluso il giorno di apertura serale, i negozi possono restare aperti
 Art. 8
-Dal lunedì al venerdì, escluso il giorno di apertura serale, i negozi possono restare aperti
 tra le ore 06.00 e le ore 19.00, il sabato tra le ore 06.00 e le ore 18.30.
+2Previa autorizzazione del Dipartimento, i centri commerciali la cui offerta di prodotti è destinata al
+turismo internazionale e la cui cifra d’affari, comprensiva della cifra d’affari della maggior parte dei
+negozi situati in tali centri, è generata principalmente dalla medesima clientela, possono restare
+aperti il sabato fino alle ore 19:00.1
 Apertura serale
 Art. 9
 I negozi possono restare aperti tra le ore 06.00 e le ore 21.00 di ogni giovedì o di un altro
@@ -108,14 +112,14 @@ inaugurazioni, ricorrenze e anniversari.
 degli orari di apertura.
 3Nei negozi che beneficiano di deroghe di legge, la vendita di bevande alcoliche distillate è vietata
 dopo l’orario di chiusura di cui all’art. 8, rispettivamente dopo le ore 21.00 il giorno di apertura
-serale.1
+serale.2
 Deroghe dipartimentali
 1Il Dipartimento, sentiti i Comuni e la Commissione consultiva, può concedere deroghe agli
 Art. 11
 art. 8 e 9 in occasione di esposizioni, manifestazioni culturali, sportive o popolari, inaugurazioni,
 ricorrenze e anniversari.
 2Il Dipartimento può concedere deroghe al divieto di vendita di bevande alcoliche distillate, di cui
-all’art. 10 cpv. 3, a negozi specializzati delle località turistiche.2
+all’art. 10 cpv. 3, a negozi specializzati delle località turistiche.3
 Capitolo terzo
 Domeniche e giorni festivi
 Principio
@@ -124,22 +128,24 @@ I negozi rimangono chiusi la domenica e nei giorni festivi ufficiali definiti da
 cantonale.
 Deroghe di legge
 a) In generale
+
+Cpv. introdotto dalla L 3.5.2021; in vigore dal 9.7.2021 - BU 2021, 206.
+Cpv. modificato dalla L 12.4.2021; in vigore dal 18.6.2021 - BU 2021, 190.
+3 Cpv. modificato dalla L 12.4.2021; in vigore dal 18.6.2021 - BU 2021, 190.
+1
+2
+
+2
+
+945.200
 1L’apertura tra le ore 10.00 e le ore 18.00 è ammessa in tutto il Cantone e per i negozi di
 Art. 13
 ogni genere nelle feste infrasettimanali non parificate alla domenica (escluso il Primo maggio) e nelle
 domeniche che precedono il Natale, dopo l’Immacolata.
 2L’apertura generalizzata dei negozi può essere concessa per un massimo di tre domeniche all’anno,
 definite annualmente dal Dipartimento.
+
 b) Altre deroghe
-1
-2
-
-2
-
-Cpv. modificato dalla L 12.4.2021; in vigore dal 18.6.2021 - BU 2021, 190.
-Cpv. modificato dalla L 12.4.2021; in vigore dal 18.6.2021 - BU 2021, 190.
-
-945.200
 1In deroga all’art. 12, durante le domeniche e nei giorni festivi ufficiali i negozi indicati di
 Art. 14
 seguito possono restare aperti tra le ore 06.00 e le ore 22.30:
@@ -168,8 +174,7 @@ c) gallerie d’arte e atelier che vendono opere d’arte.
 3Quando garantiscono il servizio delle urgenze, le farmacie non soggiacciono ad alcuna limitazione
 degli orari di apertura.
 4Nei negozi che beneficiano di deroghe di legge, la vendita di bevande alcoliche distillate è vietata
-dopo le ore 18.00.3
-
+dopo le ore 18.00.4
 Deroghe dipartimentali
 a) In generale
 1Il Dipartimento, sentiti i Comuni e la Commissione consultiva, può concedere deroghe
@@ -177,7 +182,7 @@ Art. 15
 all’art. 12 in occasione di esposizioni, manifestazioni culturali, sportive o popolari, inaugurazioni,
 ricorrenze e anniversari.
 2Il Dipartimento può concedere deroghe al divieto di vendita di bevande alcoliche distillate, di cui
-all’art. 14 cpv. 4, a negozi specializzati delle località turistiche.4
+all’art. 14 cpv. 4, a negozi specializzati delle località turistiche.5
 b) Per ragioni economiche
 1Previa autorizzazione del Dipartimento, i negozi delle categorie elencate al cpv. 2, situati
 Art. 16
@@ -193,6 +198,14 @@ negozi situati in tali centri, è generata principalmente dalla medesima cliente
 la domenica e i giorni festivi tra le ore 11.00 e le ore 19.00.
 Capitolo quarto
 Sanzioni e rimedi giuridici
+4
+5
+
+Cpv. modificato dalla L 12.4.2021; in vigore dal 18.6.2021 - BU 2021, 190.
+Cpv. modificato dalla L 12.4.2021; in vigore dal 18.6.2021 - BU 2021, 190.
+3
+
+945.200
 Sanzioni penali
 1Chi contravviene alle disposizioni della presente legge è punibile con una multa fino a
 Art. 17
@@ -200,14 +213,6 @@ Art. 17
 2La multa è pronunciata dal Dipartimento, secondo le norme della legge di procedura per le
 contravvenzioni.
 Sanzioni amministrative
-3
-4
-
-Cpv. modificato dalla L 12.4.2021; in vigore dal 18.6.2021 - BU 2021, 190.
-Cpv. modificato dalla L 12.4.2021; in vigore dal 18.6.2021 - BU 2021, 190.
-3
-
-945.200
 Art. 18
 Indipendentemente dalle sanzioni penali previste all’art. 17, il Dipartimento può, d’ufficio o
 su segnalazione, sospendere fino a 12 mesi, o in casi gravi revocare l’autorizzazione di deroga ad
@@ -242,10 +247,10 @@ di obbligatorietà generale da parte del Consiglio di Stato. L’Ufficio cantona
 incaricato di attivarsi per favorire la stipulazione del CCL.
 2Trascorsi i termini per l’esercizio del diritto di referendum, e realizzati i presupposti di cui al cpv. 1, il
 Consiglio di Stato ordinerà la pubblicazione della presente legge nel Bollettino ufficiale delle leggi e
-degli atti esecutivi, fissandone la data d’entrata in vigore.5
+degli atti esecutivi, fissandone la data d’entrata in vigore.6
 Pubblicata nel BU 2019, 401.
 
-5
+6
 
 4
 
