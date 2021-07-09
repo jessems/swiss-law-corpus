@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "835a"
 title: "Verordnung über Massnahmen zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2021-06-01"
-source: "https://www.lexfind.ch/tolv/206720/de"
+version: "2021-07-10"
+source: "https://www.lexfind.ch/tolv/207629/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33004"
 format: "pdf"
 ---
@@ -13,12 +13,12 @@ Nr. 835a
 Verordnung
 über Massnahmen zur Bekämpfung der Covid-19Epidemie
 (VCov19)
-vom 13. Oktober 2020 (Stand 1. Juni 2021)
+vom 13. Oktober 2020 (Stand 10. Juli 2021)
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf Artikel 40 des Epidemiengesetzes vom 28. September 2012 1, Artikel 8 der
-Covid-19-Verordnung besondere Lage vom 19. Juni 20202 und § 54 Absatz 1 des Gesundheitsgesetzes vom 13. September 20053,
-auf Antrag des Gesundheits- und Sozialdepartementes,
+gestützt auf Artikel 40 des Epidemiengesetzes vom 28. September 2012 1, Artikel 23 Absatz 1 der Covid-19-Verordnung besondere Lage vom 23. Juni 20212 und § 54 Absatz 1
+des Gesundheitsgesetzes vom 13. September 20053,
+auf Antrag des Gesundheits- und Sozialdepartementes, *
 beschliesst:
 
 1 Gegenstand und Zweck
@@ -96,38 +96,12 @@ Das Bildungs- und Kulturdepartement kann organisatorische Vorschriften erlassen.
 
 § 4a *
 
-Öffentlicher Verkehr
-Das eigenfinanzierte Nachtnetz-Angebot der Transportunternehmen auf den Linien des
-öffentlichen Personenverkehrs ist einzustellen.
-1
+…
 
 3 Massnahmen gegenüber Personen *
-§ 5
-1
+§ 5*
 
 …*
-
-2
-
-…*
-
-Pflichten der Betreiberinnen und Betreiber von Einrichtungen und
-Betrieben mit Maskenpflicht *
-
-Nr. 835a
-3
-
-3
-
-…*
-
-4
-
-Betreiberinnen und Betreiber von Einrichtungen und Betrieben, in deren öffentlich zugänglichen Innenräumen die Maskenpflicht gemäss Artikel 3b Absatz 1 der Covid-19Verordnung besondere Lage4 gilt, haben die Kundinnen und Kunden beziehungsweise
-die Besucherinnen und Besucher durch gut sichtbare Hinweisschilder bei den Eingängen
-auf die Maskenpflicht hinzuweisen. Sie sind verpflichtet, die Maskenpflicht in ihrer Einrichtung oder Betrieb durchzusetzen. Personen, die keine Gesichtsmaske tragen, sind auf
-die Maskenpflicht aufmerksam zu machen. Bei unberechtigter Weigerung, der Maskenpflicht nachzukommen, ist ihnen der Zutritt zu verweigern beziehungsweise sind sie aus
-der Einrichtung oder dem Betrieb zu verweisen. *
 
 § 5a *
 
@@ -140,6 +114,10 @@ der Einrichtung oder dem Betrieb zu verweisen. *
 § 6*
 
 …
+
+Nr. 835a
+
+3
 
 § 7*
 
@@ -166,28 +144,21 @@ Die Strafbarkeit richtet sich nach dem Epidemienrecht des Bundes.
 1
 2
 
-4
-
 Inkrafttreten und Geltungsdauer
 Die Verordnung tritt am 17. Oktober 2020 in Kraft. *
 …*
-SR 818.101.26
+
+2bis
+
+…*
+
+2ter
+
+Der § 3b gilt bis 1. Oktober 2021. *
 
 4
 
 Nr. 835a
-
-2bis
-
-Die §§ 4a und 5 gelten bis 30. Juni 2021. *
-
-2ter
-
-Der § 3b gilt bis 10. Juli 2021. *
-
-Nr. 835a
-
-5
 
 Änderungstabelle - nach Paragraf
 Element
@@ -202,6 +173,7 @@ Inkrafttreten
 Änderung
 Erstfassung
 
+Ingress
 Titel 2
 Titel 2
 §2
@@ -237,7 +209,9 @@ Titel 2
 § 3b
 §4
 § 4a
+§ 4a
 Titel 3
+§5
 §5
 § 5 Abs. 1
 § 5 Abs. 2
@@ -257,10 +231,8 @@ Titel 3a
 § 10 Abs. 2
 § 10 Abs. 2
 § 10 Abs. 2bis
-§ 10 Abs. 2bis
-§ 10 Abs. 2bis
-§ 10 Abs. 2bis
 
+06.07.2021
 20.10.2020
 23.10.2020
 20.10.2020
@@ -296,8 +268,10 @@ Titel 3a
 15.04.2021
 20.10.2020
 11.12.2020
+06.07.2021
 11.12.2020
 20.10.2020
+06.07.2021
 20.10.2020
 20.10.2020
 20.10.2020
@@ -316,10 +290,8 @@ Titel 3a
 23.10.2020
 29.10.2020
 11.12.2020
-19.01.2021
-25.02.2021
-30.03.2021
 
+10.07.2021
 21.10.2020
 24.10.2020
 21.10.2020
@@ -355,8 +327,10 @@ Titel 3a
 01.05.2021
 21.10.2020
 12.12.2020
+10.07.2021
 12.12.2020
 21.10.2020
+10.07.2021
 21.10.2020
 21.10.2020
 21.10.2020
@@ -375,12 +349,10 @@ Titel 3a
 24.10.2020
 31.10.2020
 12.12.2020
-23.01.2021
-01.03.2021
-01.04.2021
 
 geändert
 geändert
+geändert
 aufgehoben
 eingefügt
 aufgehoben
@@ -414,32 +386,32 @@ eingefügt
 eingefügt
 aufgehoben
 eingefügt
+aufgehoben
 geändert
 Titel geändert
 aufgehoben
 aufgehoben
 aufgehoben
-geändert
-eingefügt
-aufgehoben
-eingefügt
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-eingefügt
 aufgehoben
 geändert
 eingefügt
 aufgehoben
 eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+aufgehoben
 geändert
-geändert
-geändert
+eingefügt
+aufgehoben
+eingefügt
 
 Fundstelle G
 K 2020 3305 | G 2020074
+G 2021-052
 G 2020-075
 G 2020-076
 G 2020-075
@@ -475,8 +447,10 @@ G 2020-080
 G 2021-030
 G 2020-075
 G 2020-098
+G 2021-052
 G 2020-098
 G 2020-075
+G 2021-052
 G 2020-075
 G 2020-075
 G 2020-075
@@ -495,40 +469,62 @@ G 2020-098
 G 2020-076
 G 2020-080
 G 2020-098
-G 2021-009
-G 2021-012
-G 2021-019
 
-6
+Nr. 835a
 Element
 § 10 Abs. 2bis
 § 10 Abs. 2bis
+§ 10 Abs. 2bis
+§ 10 Abs. 2bis
+§ 10 Abs. 2bis
+§ 10 Abs. 2bis
+§ 10 Abs. 2ter
 § 10 Abs. 2ter
 
-Nr. 835a
+5
 Beschlussdatum
+19.01.2021
+25.02.2021
+30.03.2021
 20.04.2021
 28.05.2021
+06.07.2021
 15.04.2021
+06.07.2021
 
 Inkrafttreten
+23.01.2021
+01.03.2021
+01.04.2021
 21.04.2021
 01.06.2021
+10.07.2021
 01.05.2021
+10.07.2021
 
 Änderung
 geändert
 geändert
+geändert
+geändert
+geändert
+aufgehoben
 eingefügt
+geändert
 
 Fundstelle G
+G 2021-009
+G 2021-012
+G 2021-019
 G 2021-032
 G 2021-038
+G 2021-052
 G 2021-030
+G 2021-052
+
+6
 
 Nr. 835a
-
-7
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -840,24 +836,44 @@ G 2021-032
 G 2021-038
 G 2021-038
 
-8
+Nr. 835a
 Beschlussdatum
 28.05.2021
 28.05.2021
 28.05.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
 
-Nr. 835a
+7
 Inkrafttreten
 01.06.2021
 01.06.2021
 01.06.2021
+10.07.2021
+10.07.2021
+10.07.2021
+10.07.2021
+10.07.2021
 
 Element
 § 3a
 § 5b
 § 10 Abs. 2bis
+Ingress
+§ 4a
+§5
+§ 10 Abs. 2bis
+§ 10 Abs. 2ter
 
 Änderung
+aufgehoben
+aufgehoben
+geändert
+geändert
+aufgehoben
 aufgehoben
 aufgehoben
 geändert
@@ -866,3 +882,8 @@ Fundstelle G
 G 2021-038
 G 2021-038
 G 2021-038
+G 2021-052
+G 2021-052
+G 2021-052
+G 2021-052
+G 2021-052
