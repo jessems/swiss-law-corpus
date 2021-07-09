@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "835a"
 title: "Verordnung über Massnahmen zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2021-06-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/835a/versions/3747/show_as_json"
+version: "2021-07-10"
+source: "https://srl.lu.ch/api/de/texts_of_law/835a/versions/3764/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33004"
 format: "lexwork"
 ---
@@ -15,13 +15,13 @@ Verordnung<br>über Massnahmen zur Bekämpfung der Covid-19-Epidemie
 
 (VCov19)
 
-vom 13.10.2020 (Stand 01.06.2021)
+vom 13.10.2020 (Stand 10.07.2021)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf Artikel 40 des Epidemiengesetzes vom 28. September 2012[^1], Artikel 8 der Covid-19-Verordnung besondere Lage vom 19. Juni 2020[^2] und § 54 Absatz 1 des Gesundheitsgesetzes vom 13. September 2005[^3],
+gestützt auf Artikel 40 des Epidemiengesetzes vom 28. September 2012[^1], Artikel 23 Absatz 1 der Covid-19-Verordnung besondere Lage vom 23. Juni 2021[^2] und § 54 Absatz 1 des Gesundheitsgesetzes vom 13. September 2005[^3],
 
-auf Antrag des Gesundheits- und Sozialdepartementes,
+auf Antrag des Gesundheits- und Sozialdepartementes, \*
 
 beschliesst:
 
@@ -57,21 +57,11 @@ beschliesst:
 
 ###### § 4 \* …
 
-###### § 4a \* Öffentlicher Verkehr
-
-<sup>1</sup> Das eigenfinanzierte Nachtnetz-Angebot der Transportunternehmen auf den Linien des öffentlichen Personenverkehrs ist einzustellen.
+###### § 4a \* …
 
 # 3 Massnahmen gegenüber Personen \*
 
-###### § 5 Pflichten der Betreiberinnen und Betreiber von Einrichtungen und Betrieben mit Maskenpflicht \*
-
-<sup>1</sup> … \*
-
-<sup>2</sup> … \*
-
-<sup>3</sup> … \*
-
-<sup>4</sup> Betreiberinnen und Betreiber von Einrichtungen und Betrieben, in deren öffentlich zugänglichen Innenräumen die Maskenpflicht gemäss Artikel 3b Absatz 1 der Covid-19-Verordnung besondere Lage[^4] gilt, haben die Kundinnen und Kunden beziehungsweise die Besucherinnen und Besucher durch gut sichtbare Hinweisschilder bei den Eingängen auf die Maskenpflicht hinzuweisen. Sie sind verpflichtet, die Maskenpflicht in ihrer Einrichtung oder Betrieb durchzusetzen. Personen, die keine Gesichtsmaske tragen, sind auf die Maskenpflicht aufmerksam zu machen. Bei unberechtigter Weigerung, der Maskenpflicht nachzukommen, ist ihnen der Zutritt zu verweigern beziehungsweise sind sie aus der Einrichtung oder dem Betrieb zu verweisen. \*
+###### § 5 \* … \*
 
 ###### § 5a \* …
 
@@ -99,9 +89,9 @@ beschliesst:
 
 <sup>2</sup> … \*
 
-<sup>2<sup>bis</sup></sup> Die §§ 4a und 5 gelten bis 30. Juni 2021. \*
+<sup>2<sup>bis</sup></sup> … \*
 
-<sup>2<sup>ter</sup></sup> Der § 3b gilt bis 10. Juli 2021. \*
+<sup>2<sup>ter</sup></sup> Der § 3b gilt bis 1. Oktober 2021. \*
 
 K 2020 3305 | G 2020-074
 
@@ -110,6 +100,7 @@ K 2020 3305 | G 2020-074
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 13.10.2020 | 17.10.2020 | Erstfassung | K 2020 3305 \| G 2020-074 |
+| Ingress | 06.07.2021 | 10.07.2021 | geändert | G 2021-052 |
 | Titel 2 | 20.10.2020 | 21.10.2020 | geändert | G 2020-075 |
 | Titel 2 | 23.10.2020 | 24.10.2020 | geändert | G 2020-076 |
 | § 2 | 20.10.2020 | 21.10.2020 | aufgehoben | G 2020-075 |
@@ -145,8 +136,10 @@ K 2020 3305 | G 2020-074
 | § 3b | 15.04.2021 | 01.05.2021 | eingefügt | G 2021-030 |
 | § 4 | 20.10.2020 | 21.10.2020 | aufgehoben | G 2020-075 |
 | § 4a | 11.12.2020 | 12.12.2020 | eingefügt | G 2020-098 |
+| § 4a | 06.07.2021 | 10.07.2021 | aufgehoben | G 2021-052 |
 | Titel 3 | 11.12.2020 | 12.12.2020 | geändert | G 2020-098 |
 | § 5 | 20.10.2020 | 21.10.2020 | Titel geändert | G 2020-075 |
+| § 5 | 06.07.2021 | 10.07.2021 | aufgehoben | G 2021-052 |
 | § 5 Abs. 1 | 20.10.2020 | 21.10.2020 | aufgehoben | G 2020-075 |
 | § 5 Abs. 2 | 20.10.2020 | 21.10.2020 | aufgehoben | G 2020-075 |
 | § 5 Abs. 3 | 20.10.2020 | 21.10.2020 | aufgehoben | G 2020-075 |
@@ -170,7 +163,9 @@ K 2020 3305 | G 2020-074
 | § 10 Abs. 2<sup>bis</sup> | 30.03.2021 | 01.04.2021 | geändert | G 2021-019 |
 | § 10 Abs. 2<sup>bis</sup> | 20.04.2021 | 21.04.2021 | geändert | G 2021-032 |
 | § 10 Abs. 2<sup>bis</sup> | 28.05.2021 | 01.06.2021 | geändert | G 2021-038 |
+| § 10 Abs. 2<sup>bis</sup> | 06.07.2021 | 10.07.2021 | aufgehoben | G 2021-052 |
 | § 10 Abs. 2<sup>ter</sup> | 15.04.2021 | 01.05.2021 | eingefügt | G 2021-030 |
+| § 10 Abs. 2<sup>ter</sup> | 06.07.2021 | 10.07.2021 | geändert | G 2021-052 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -238,8 +233,12 @@ K 2020 3305 | G 2020-074
 | 28.05.2021 | 01.06.2021 | § 3a | aufgehoben | G 2021-038 |
 | 28.05.2021 | 01.06.2021 | § 5b | aufgehoben | G 2021-038 |
 | 28.05.2021 | 01.06.2021 | § 10 Abs. 2<sup>bis</sup> | geändert | G 2021-038 |
+| 06.07.2021 | 10.07.2021 | Ingress | geändert | G 2021-052 |
+| 06.07.2021 | 10.07.2021 | § 4a | aufgehoben | G 2021-052 |
+| 06.07.2021 | 10.07.2021 | § 5 | aufgehoben | G 2021-052 |
+| 06.07.2021 | 10.07.2021 | § 10 Abs. 2<sup>bis</sup> | aufgehoben | G 2021-052 |
+| 06.07.2021 | 10.07.2021 | § 10 Abs. 2<sup>ter</sup> | geändert | G 2021-052 |
 
 [^1]: SR 818.101
 [^2]: SR 818.101.26
 [^3]: SRL Nr. 800
-[^4]: SR 818.101.26
