@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/325"
 title: "Ordonnance du 4 juin 2021 sur les certificats attestant la vaccination contre le COVID-19, la guérison du COVID-19 ou la réalisation d’un test de dépistage du COVID-19 (Ordonnance COVID-19 certificats)"
 lang: "fr"
-version: "2021-07-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20210709/fr/xml/fedlex-data-admin-ch-eli-cc-2021-325-20210709-fr-xml-1.xml"
+version: "2021-07-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20210712/fr/xml/fedlex-data-admin-ch-eli-cc-2021-325-20210712-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance<br>sur les certificats attestant la vaccination <br>contre le COVID-1
 
 (Ordonnance COVID-19 certificats)
 
-du 4 juin 2021 (Etat le 9 juillet 2021)
+du 4 juin 2021 (Etat le 12 juillet 2021)
 
 Le Conseil fédéral suisse,
 
@@ -188,9 +188,9 @@ Un certificat de vaccination COVID-19 est établi pour chaque dose:
 
 <sup>3</sup> Les certificats de vaccination COVID-19 visés à l’al. 2, let. c, ne peuvent être émis que par les émetteurs visés à l’art. 7.
 
-###### Art. 14 Contenu
+###### Art. 14[^5] Contenu
 
-Les certificats de vaccination COVID-19 contiennent, en plus du contenu général de tous les certificats COVID-19, les indications visées à l’annexe 2 concernant le vaccin COVID-19 administré, notamment celle précisant si la vaccination a été entièrement administrée.[^5]
+Les certificats de vaccination COVID-19 contiennent, en plus du contenu général de tous les certificats COVID-19, les indications visées à l’annexe 2 concernant le vaccin COVID-19 administré, notamment celle précisant si la vaccination a été entièrement administrée.
 
 ###### Art. 15 Validité
 
@@ -294,7 +294,7 @@ L’OFIT exploite un système d’information qui sert à gérer les certificats
 
 <sup>2</sup> La liste des identifiants des certificats révoqués est mise à la disposition des applications qui servent à vérifier et à stocker les certificats COVID-19.
 
-###### Art. 28 Application de stockage
+###### Art. 28 Application de stockage: généralités[^12]
 
 <sup>1</sup> L’OFIT fournit un logiciel que les titulaires de certificats COVID-19 peuvent installer sur leur téléphone portable ou un appareil similaire et utiliser pour la transmission sécurisée et le stockage électronique de leurs certificats.
 
@@ -306,9 +306,25 @@ Le logiciel est régi par les principes suivants:
 - b. le contenu des certificats doit être protégé par des mesures appropriées contre tout accès non autorisé;
 - c. l’OFIT publie le code source et les spécifications techniques du logiciel qu’il fournit.
 
+###### Art. 28a[^13] Application de stockage: génération des certificats ne contenant que les données strictement nécessaires
+
+<sup>1</sup> L’application de stockage permet de recevoir un certificat à usage national ne contenant que les données strictement nécessaires.
+
+<sup>2</sup> Pour ce faire, le titulaire transmet, au moyen de l’application, un certificat COVID-19 au système d’établissement de certificats COVID-19. Si le certificat transmis est valide, le système génère un certificat ne contenant que les données strictement nécessaires et le transmet à l’application de stockage.
+
+<sup>3</sup>
+
+Le certificat ne contenant que les données strictement nécessaires comprend:
+
+- a. le contenu général visé à l’art. 12, let. a, et à l’annexe 1, ch. 1;
+- b. l’indication qu’il s’agit d’un certificat COVID-19 suisse ne contenant que les données strictement nécessaires;
+- c. la date de fin de validité du certificat.
+
+<sup>4</sup> La durée de validité du certificat ne contenant que les données strictement nécessaires correspond à la durée de validité la plus courte des certificats de test COVID-19 conformément à l’annexe 4; elle s’éteint dans tous les cas au moment de l’arrivée à échéance du certificat sur lequel il se fonde.
+
 ###### Art. 29 Application de vérification
 
-<sup>1</sup> L’OFIT fournit un ou plusieurs logiciels qui peuvent être installés sur les téléphones portables ou des appareils similaires et qui permettent la vérification électronique de l’authenticité, de l’intégrité et de la validité des certificats COVID-19 et des certificats étrangers correspondants.
+<sup>1</sup> L’OFIT fournit un ou plusieurs logiciels qui peuvent être installés sur les téléphones portables ou des appareils similaires et qui permettent la vérification électronique de l’authenticité, de l’intégrité et de la validité des certificats COVID-19, y compris des certificats ne contenant que les données strictement nécessaires, de même que des certificats étrangers reconnus.[^14]
 
 <sup>2</sup>
 
@@ -327,7 +343,7 @@ Les logiciels sont régis par les principes suivants:
 
 ###### Art. 30 Accès au système d’établissement de certificats COVID-19 et au système de recherche des certificats COVID-19 révoqués
 
-<sup>1</sup> La connexion au système d’établissement des certificats COVID-19 s’effectue par l’intermédiaire du système central de gestion des accès et des autorisations de l’administration fédérale pour les applications web. Les dispositions de l’ordonnance du 19 octobre 2016 sur les systèmes de gestion des données d’identification et les services d’annuaires de la Confédération (OIAM)[^12] s’appliquent.
+<sup>1</sup> La connexion au système d’établissement des certificats COVID-19 s’effectue par l’intermédiaire du système central de gestion des accès et des autorisations de l’administration fédérale pour les applications web. Les dispositions de l’ordonnance du 19 octobre 2016 sur les systèmes de gestion des données d’identification et les services d’annuaires de la Confédération (OIAM)[^15] s’appliquent.
 
 <sup>2</sup> L’OFIT peut raccorder aux systèmes IAM de la Confédération d’autres systèmes IAM externes que ceux mentionnés à l’art. 21 OIAM, à condition que ces systèmes permettent une identification sûre.
 
@@ -362,7 +378,7 @@ La présente ordonnance entre en vigueur le 7 juin 2021 à 0 h 00 et a effet jus
 
 Annexe 1
 
-(art. 12, 29, al. 2, let. c, ch. 2, et 33)
+(art. 12, 28*a*, al.3, let.b, 29, al. 2, let. c, ch. 2, et 33)
 
 # Contenu général des certificats COVID-19
 
@@ -433,7 +449,7 @@ Annexe 3
 
 Annexe 4
 
-(art. 20, 21, al. 2, et 33)
+(art. 20, 21, al. 2, 28*a*, al. 4, et 33)
 
 # Dispositions particulières applicables aux certificats <br>de test COVID-19
 
@@ -464,7 +480,7 @@ Annexe 5
 
 ## 1 Certificats reconnus établis par un État membre de l’UE <br>ou de l’AELE
 
-- 1.1 Sont reconnus les certificats de vaccination, de guérison ou de test établis par un État membre de l’UE ou de l’AELE conformément au règlement (UE) 2021/953[^13] et aux actes juridiques de l’UE qui en découlent.
+- 1.1 Sont reconnus les certificats de vaccination, de guérison ou de test établis par un État membre de l’UE ou de l’AELE conformément au règlement (UE) 2021/953[^16] et aux actes juridiques de l’UE qui en découlent.
 
 1.2 Les certificats de vaccination ne sont reconnus que s’ils ont été établis pour les vaccins ayant obtenu une autorisation:
 
@@ -478,15 +494,18 @@ Annexe 5
 |  |  | ; |  |  |
 
 [^1]: RS 818.102
-[^2]: Introduit par le ch.I de l’O du 30 juin 2021 (Ordonnance COVID-19 certificats), en vigueur depuis le 3 juil. 2021 (RO 2021 410).
+[^2]: Introduit par le ch. I de l’O du 30 juin 2021 (Ordonnance COVID-19 certificats), en vigueur depuis le 3 juil. 2021 (RO 2021 410).
 [^3]: RS 818.101
 [^4]: RS 0.818.103
-[^5]: Nouvelle teneur selon le ch.I de l’O du 30 juin 2021 (Ordonnance COVID-19 certificats), en vigueur depuis le 3 juil. 2021 (RO 2021 410).
-[^6]: Nouvelle teneur selon le ch.I de l’O du 30 juin 2021 (Ordonnance COVID-19 certificats), en vigueur depuis le 3 juil. 2021 (RO 2021 410).
-[^7]: Nouvelle teneur selon le ch.I de l’O du 30 juin 2021 (Ordonnance COVID-19 certificats), en vigueur depuis le 3 juil. 2021 (RO 2021 410).
+[^5]: Nouvelle teneur selon le ch. I de l’O du 30 juin 2021 (Ordonnance COVID-19 certificats), en vigueur depuis le 3 juil. 2021 (RO 2021 410).
+[^6]: Nouvelle teneur selon le ch. I de l’O du 30 juin 2021 (Ordonnance COVID-19 certificats), en vigueur depuis le 3 juil. 2021 (RO 2021 410).
+[^7]: Nouvelle teneur selon le ch. I de l’O du 30 juin 2021 (Ordonnance COVID-19 certificats), en vigueur depuis le 3 juil. 2021 (RO 2021 410).
 [^8]: RS 818.101.24
 [^9]: www.bag.admin.ch > Maladies > Maladies infectieuses: flambées, épidémies, pandémies > Flambées et épidémies actuelles > Coronavirus > Informations pour les professionnels de la santé > Informations techniques sur les tests COVID-19
-[^10]: Introduit par le ch.I de l’O du 30 juin 2021 (Ordonnance COVID-19 certificats), en vigueur depuis le 3 juil. 2021 (RO 2021 410).
+[^10]: Introduit par le ch. I de l’O du 30 juin 2021 (Ordonnance COVID-19 certificats), en vigueur depuis le 3 juil. 2021 (RO 2021 410).
 [^11]: Règlement (CE) no 726/2004 du Parlement européen et du Conseil du 31 mars 2004 établissant des procédures communautaires pour l’autorisation et la surveillance en ce qui concerne les médicaments à usage humain et à usage vétérinaire, et instituant une Agence européenne des médicaments, JO L 136 du 30.4.2004, p. 1; modifié en dernier lieu par le règlement (UE) no 2019/5, JO L 4 du 7.1.2018, p. 24.
-[^12]: RS 172.010.59
-[^13]: Règlement (UE) 2021/953 du Parlement européen et du Conseil du 14 juin 2021 relatif à un cadre pour la délivrance, la vérification et l’acceptation de certificats COVID-19 interopérables de vaccination, de test et de rétablissement (certificat COVID numérique de l’UE) afin de faciliter la libre circulation pendant la pandémie de COVID-19, JO L 211 du 15.6.2021, p. 1.
+[^12]: Nouvelle teneur selon le ch. I de l’O du 30 juin 2021 (Ordonnance COVID-19 certificats), en vigueur depuis le 12 juil. 2021 (RO 2021 410).
+[^13]: Introduit par le ch. I de l’O du 30 juin 2021 (Ordonnance COVID-19 certificats), en vigueur depuis le 12 juil. 2021 (RO 2021 410).
+[^14]: Nouvelle teneur selon le ch. I de l’O du 30 juin 2021 (Ordonnance COVID-19 certificats), en vigueur depuis le 12 juil. 2021 (RO 2021 410).
+[^15]: RS 172.010.59
+[^16]: Règlement (UE) 2021/953 du Parlement européen et du Conseil du 14 juin 2021 relatif à un cadre pour la délivrance, la vérification et l’acceptation de certificats COVID-19 interopérables de vaccination, de test et de rétablissement (certificat COVID numérique de l’UE) afin de faciliter la libre circulation pendant la pandémie de COVID-19, JO L 211 du 15.6.2021, p. 1.
