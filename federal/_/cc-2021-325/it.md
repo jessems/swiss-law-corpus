@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/325"
 title: "Ordinanza del 4 giugno 2021 concernente i certificati attestanti l’avvenuta vaccinazione anti-COVID-19, la guarigione dalla COVID-19 o il risultato di un test COVID-19 (Ordinanza sui certificati COVID-19)"
 lang: "it"
-version: "2021-07-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20210709/it/xml/fedlex-data-admin-ch-eli-cc-2021-325-20210709-it-xml-1.xml"
+version: "2021-07-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20210712/it/xml/fedlex-data-admin-ch-eli-cc-2021-325-20210712-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza<br>concernente i certificati attestanti l’avvenuta vaccinazione anti
 
 (Ordinanza sui certificati COVID-19)
 
-del 4 giugno 2021 (Stato 9 luglio 2021) (Stato 9 luglio 2021)
+del 4 giugno 2021 (Stato 12 luglio 2021) (Stato 12 luglio 2021)
 
 Il Consiglio federale svizzero,
 
@@ -294,7 +294,7 @@ L’UFIT gestisce in un sistema d’informazione i certificati di firma utilizza
 
 <sup>2</sup> L’elenco degli identificativi dei certificati revocati è messo a disposizione delle applicazioni per la verifica e la conservazione dei certificati COVID-19.
 
-###### Art. 28 Applicazione per la conservazione
+###### Art. 28 Applicazione per la conservazione: aspetti generali[^12]
 
 <sup>1</sup> L’UFIT mette a disposizione un software che i titolari di certificati COVID-19 possono installare sul proprio cellulare o su un dispositivo analogo e utilizzare per trasmettere in modo sicuro e conservare in forma elettronica i certificati.
 
@@ -306,9 +306,25 @@ Per il software si applicano i seguenti principi:
 - b. il contenuto dei certificati deve essere protetto attraverso misure adeguate da ogni accesso non autorizzato;
 - c. l’UFIT pubblica il codice sorgente e le specifiche tecniche dei software che mette a disposizione.
 
+###### Art. 28a[^13] Applicazione per la conservazione: creazione di certificati contenenti soltanto i dati strettamente necessari
+
+<sup>1</sup> L’applicazione per la conservazione permette di ricevere un certificato contenente soltanto i dati strettamente necessari utilizzabile in Svizzera.
+
+<sup>2</sup> A tal fine, mediante l’applicazione, il titolare invia un certificato COVID-19 al sistema per l’emissione di certificati COVID-19. Se il certificato inviato è valido, il sistema genera un certificato contenente soltanto i dati strettamente necessari e lo invia all’applicazione per la conservazione.
+
+<sup>3</sup>
+
+Il certificato contenente soltanto i dati strettamente necessari comprende le seguenti informazioni:
+
+- a. il contenuto generale di cui all’articolo 12 lettera a e all’allegato 1 numero 1;
+- b. l’indicazione che si tratta di un certificato COVID-19 svizzero contenente soltanto i dati strettamente necessari;
+- c. la fine della sua validità.
+
+<sup>4</sup> La durata di validità del certificato contenente soltanto i dati strettamente necessari corrisponde alla durata di validità più breve dei certificati di test COVID-19 secondo l’allegato 4; in ogni caso cessa con la fine della validità del certificato su cui si basa.
+
 ###### Art. 29 Applicazione per la verifica
 
-<sup>1</sup> L’UFIT mette a disposizione uno o più software che possono essere installati su cellulari o dispositivi analoghi e utilizzati per la verifica elettronica dell’autenticità, dell’integrità e della validità dei certificati COVID-19 e dei relativi certificati esteri.
+<sup>1</sup> L’UFIT mette a disposizione uno o più software che possono essere installati su cellulari o dispositivi analoghi e utilizzati per la verifica elettronica dell’autenticità, dell’integrità e della validità dei certificati COVID-19, compresi i certificati contenenti soltanto i dati strettamente necessari, nonché dei certificati esteri riconosciuti.[^14]
 
 <sup>2</sup>
 
@@ -327,7 +343,7 @@ Per i software si applicano i seguenti principi:
 
 ###### Art. 30 Accesso ai sistemi per l’emissione di certificati COVID-19 e la comparazione con i certificati COVID-19 revocati
 
-<sup>1</sup> La registrazione nel sistema per l’emissione di certificati COVID-19 avviene mediante il sistema centrale di accesso e autorizzazione dell’Amministrazione federale per le applicazioni di rete. Sono applicabili le disposizioni dell’ordinanza del 19 ottobre 2016[^12] sui sistemi di gestione delle identità e sui servizi di elenchi della Confederazione (OIAM).
+<sup>1</sup> La registrazione nel sistema per l’emissione di certificati COVID-19 avviene mediante il sistema centrale di accesso e autorizzazione dell’Amministrazione federale per le applicazioni di rete. Sono applicabili le disposizioni dell’ordinanza del 19 ottobre 2016[^15] sui sistemi di gestione delle identità e sui servizi di elenchi della Confederazione (OIAM).
 
 <sup>2</sup> L’UFIT può collegare ai sistemi IAM della Confederazione, oltre a quelli di cui all’articolo 21 OIAM, altri sistemi IAM esterni a condizione che questi ultimi permettano un’identificazione sicura.
 
@@ -362,7 +378,7 @@ La presente ordinanza entra in vigore il 7 giugno 2021 alle ore 00.00 e ha effet
 
 Allegato 1
 
-(art. 12, 29 cpv. 2 lett. c n. 2 e 33)
+(art. 12, 28a cpv. 3 lett. a, 29 cpv. 2 lett. c n. 2 e 33)
 
 # Contenuto generale dei certificati COVID-19
 
@@ -433,7 +449,7 @@ Allegato 3
 
 Allegato 4
 
-(art. 20, 21 cpv. 2 e 33)
+(art. 20, 21 cpv. 2, 28a cpv. 4 e 33)
 
 # Disposizioni particolari sui certificati di test COVID-19
 
@@ -464,7 +480,7 @@ Allegato 5
 
 ## 1 Certificati riconosciuti emessi da uno Stato membro dell’UE o dell’AELS
 
-- 1.1. Sono riconosciuti i certificati di vaccinazione, di guarigione e di test emessi da uno Stato membro dell’UE o dell’AELS secondo il Regolamento (UE) 2021/953[^13] e gli atti giuridici dell’UE adottati sulla base di tale regolamento.
+- 1.1. Sono riconosciuti i certificati di vaccinazione, di guarigione e di test emessi da uno Stato membro dell’UE o dell’AELS secondo il Regolamento (UE) 2021/953[^16] e gli atti giuridici dell’UE adottati sulla base di tale regolamento.
 - 1.2
   I certificati di vaccinazione sono riconosciuti soltanto se sono stati emessi per le vaccinazioni con un vaccino che:
   - a. ha ottenuto l’autorizzazione nell’UE dall’Agenzia europea per i medicinali; o
@@ -487,5 +503,8 @@ Allegato 5
 [^9]: www.ufsp.admin.ch > Malattie > Malattie infettive: insorgenze, epidemie, pandemie > Insorgenze e epidemie attuali > Coronavirus > Informazioni per i professionisti della salute > Informazioni specialistiche sui test COVID-19.
 [^10]: Introdotto dal n. I dell’O del 30 giu. 2021, in vigore dal 3 lug. 2021 (RU 2021 410).
 [^11]: Regolamento (CE) n. 26/2004 del Parlamento europeo e del Consiglio del 31 marzo 2004 che istituisce procedure comunitarie per l’autorizzazione e la sorveglianza dei medicinali per uso umano e veterinario, e che istituisce l’agenzia europea per i medicinali, GU L 136 del 30.04.2004, pag. 1; modificato da ultimo dal regolamento (CE) n. 2019/5, GU L 4 del 7.1.2018, pag. 24.
-[^12]: RS 172.010.59
-[^13]: Regolamento (UE) 2021/953 del Parlamento europeo e del Consiglio, del 14 giugno 2021, su un quadro per il rilascio, la verifica e l’accettazione di certificati interoperabili di vaccinazione, di test e di guarigione in relazione alla COVID-19 (certificato COVID digitale dell’UE) per agevolare la libera circolazione delle persone durante la pandemia di COVID-19, versione della GU L 211 del 15.6.2021, pag. 1.
+[^12]: Nuovo testo giusta il n. I dell’O del 30 giu. 2021, in vigore dal 12 lug. 2021 (RU 2021 410).
+[^13]: Introdotto dal n. I dell’O del 30 giu. 2021, in vigore dal 12 lug. 2021 (RU 2021 410).
+[^14]: Nuovo testo giusta il n. I dell’O del 30 giu. 2021, in vigore dal 12 lug. 2021 (RU 2021 410).
+[^15]: RS 172.010.59
+[^16]: Regolamento (UE) 2021/953 del Parlamento europeo e del Consiglio, del 14 giugno 2021, su un quadro per il rilascio, la verifica e l’accettazione di certificati interoperabili di vaccinazione, di test e di guarigione in relazione alla COVID-19 (certificato COVID digitale dell’UE) per agevolare la libera circolazione delle persone durante la pandemia di COVID-19, versione della GU L 211 del 15.6.2021, pag. 1.
