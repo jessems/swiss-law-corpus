@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/325"
 title: "Verordnung vom 4. Juni 2021 über Zertifikate zum Nachweis einer Covid-19-Impfung, einer Covid-19-Genesung oder eines Covid-19-Testergebnisses (Covid-19-Verordnung Zertifikate)"
 lang: "de"
-version: "2021-07-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20210709/de/xml/fedlex-data-admin-ch-eli-cc-2021-325-20210709-de-xml-1.xml"
+version: "2021-07-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20210712/de/xml/fedlex-data-admin-ch-eli-cc-2021-325-20210712-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Verordnung<br>über Zertifikate zum Nachweis einer <br>Covid-19-Impfung, einer C
 
 (Covid-19-Verordnung Zertifikate)
 
-vom 4. Juni 2021 (Stand am 9. Juli 2021)
+vom 4. Juni 2021 (Stand am 12. Juli 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -294,7 +294,7 @@ Das BIT betreibt ein Informationssystem, das dazu dient, Signaturzertifikate zur
 
 <sup>2</sup> Die Liste der widerrufenen Zertifikatskennungen wird Apps, die der Überprüfung und der Aufbewahrung von Covid-19-Zertifikaten dienen, zur Verfügung gestellt.
 
-###### Art. 28 Aufbewahrungs-App
+###### Art. 28 Aufbewahrungs-App: Allgemeines[^12]
 
 <sup>1</sup> Das BIT stellt eine Software zur Verfügung, welche die Inhaberinnen und Inhaber von Covid-19-Zertifikaten auf ihrem Mobiltelefon oder einem ähnlichen Gerät installieren und die sie zur gesicherten Übermittlung und elektronischen Aufbewahrung der Zertifikate nutzen können.
 
@@ -306,9 +306,25 @@ Für die Software gelten die folgenden Grundsätze:
 - b. Die Inhalte von Zertifikaten müssen durch angemessene Massnahmen vor unbefugten Zugriffen geschützt sein.
 - c. Das BIT veröffentlicht den Quellcode und die technischen Spezifikationen der von ihm zur Verfügung gestellten Software.
 
+###### Art. 28a[^13] Aufbewahrungs-App: Abruf datenminimierter Zertifikate
+
+<sup>1</sup> Die Aufbewahrungs-App ermöglicht es, ein datenminimiertes Zertifikat für die Verwendung in der Schweiz zu erhalten.
+
+<sup>2</sup> Dazu sendet die Inhaberin oder der Inhaber mittels der App ein Covid-19-Zertifikat an das System zur Ausstellung von Covid-19-Zertifikaten. Ist das gesendete Zertifikat gültig, so generiert das System das datenminimierte Zertifikat und sendet es an die Aufbewahrungs-App.
+
+<sup>3</sup>
+
+Das datenminimierte Zertifikat enthält:
+
+- a. die allgemeinen Inhalte nach Artikel 12 Buchstabe a und Anhang 1 Ziffer 1;
+- b. die Kennzeichnung als datenminimiertes schweizerisches Covid-19-Zertifikat;
+- c. das Ende seiner Gültigkeit.
+
+<sup>4</sup> Die Gültigkeitsdauer des datenminimierten Zertifikats entspricht der kürzesten Gültigkeitsdauer von Covid-19-Testzertifikaten nach Anhang 4; sie endet jedoch in jedem Fall mit dem Ende der Gültigkeit des zugrundeliegenden Zertifikats.
+
 ###### Art. 29 Überprüfungs-App
 
-<sup>1</sup> Das BIT stellt eine oder mehrere Softwares zur Verfügung, die auf Mobiltelefonen oder ähnlichen Geräten installiert und zur elektronischen Überprüfung von Covid-19-Zertifikaten und entsprechenden ausländischen Zertifikaten auf Authentizität, Integrität und Gültigkeit verwendet werden können.
+<sup>1</sup> Das BIT stellt eine oder mehrere Softwares zur Verfügung, die auf Mobiltelefonen oder ähnlichen Geräten installiert und zur elektronischen Überprüfung von Covid-19-Zertifikaten, einschliesslich datenminimierter Zertifikate, und von anerkannten ausländischen Zertifikaten auf Authentizität, Integrität und Gültigkeit verwendet werden können.[^14]
 
 <sup>2</sup>
 
@@ -327,7 +343,7 @@ Für die Softwares gelten die folgenden Grundsätze:
 
 ###### Art. 30 Zugriff auf die Systeme zur Ausstellung von Covid-19-Zertifikaten und zur Abfrage von widerrufenen Covid-19-Zertifikaten
 
-<sup>1</sup> Die Anmeldung am System zur Ausstellung von Covid-19- Zertifikaten erfolgt über das zentrale Zugriffs- und Berechtigungssystem der Bundesverwaltung für Webapplikationen. Die Bestimmungen der Verordnung vom 19. Oktober 2016[^12] über Identitätsverwaltungs-Systeme und Verzeichnisdienste des Bundes (IAMV) sind anwendbar.
+<sup>1</sup> Die Anmeldung am System zur Ausstellung von Covid-19- Zertifikaten erfolgt über das zentrale Zugriffs- und Berechtigungssystem der Bundesverwaltung für Webapplikationen. Die Bestimmungen der Verordnung vom 19. Oktober 2016[^15] über Identitätsverwaltungs-Systeme und Verzeichnisdienste des Bundes (IAMV) sind anwendbar.
 
 <sup>2</sup> Das BIT kann über Artikel 21 IAMV hinaus weitere externe IAM-Systeme an die IAM-Systeme des Bundes anschliessen, sofern diese eine sichere Identifizierung erlauben.
 
@@ -362,7 +378,7 @@ Diese Verordnung tritt am 7. Juni 2021 um 00.00 Uhr in Kraft und gilt bis zum 31
 
 Anhang 1
 
-(Art. 12, 29 Abs. 2 Bst. c Ziff. 2 und 33)
+(Art. 12, 28*a* Abs. 3 Bst. a, 29 Abs. 2 Bst. c Ziff. 2 und 33)
 
 # Allgemeiner Inhalt der Covid-19-Zertifikate
 
@@ -433,7 +449,7 @@ Anhang 3
 
 Anhang 4
 
-(Art. 20, 21 Abs. 2 und 33)
+(Art. 20, 21 Abs. 2, 28*a* Abs. 4 und 33)
 
 # Besondere Bestimmungen über Covid-19-Testzertifikate
 
@@ -464,7 +480,7 @@ Anhang 5
 
 ## 1 Anerkannte Zertifikate, die von einem Mitgliedstaat der EU oder der EFTA ausgestellt wurden
 
-- 1.1. Anerkannt sind die Impf-, Genesungs- und Testzertifikate, die von einem Mitgliedstaat der EU oder der EFTA nach der Verordnung (EU) 2021/953[^13] sowie den gestützt darauf erlassenen EU-Rechtsakten ausgestellt wurden.
+- 1.1. Anerkannt sind die Impf-, Genesungs- und Testzertifikate, die von einem Mitgliedstaat der EU oder der EFTA nach der Verordnung (EU) 2021/953[^16] sowie den gestützt darauf erlassenen EU-Rechtsakten ausgestellt wurden.
 - 1.2
   Impfzertifikate sind nur anerkannt, wenn sie für Impfungen mit einem Impfstoff ausgestellt wurden, der:
   - a. über eine Zulassung der Europäischen Arzneimittelagentur für die EU verfügt; oder
@@ -486,5 +502,8 @@ Anhang 5
 [^9]: www.bag.admin.ch > Krankheiten > Infektionskrankheiten: Ausbrüche, Epidemien, Pandemien > Aktuelle Ausbrüche und Epidemien > Coronavirus > Informationen für Gesundheitsfachpersonen > Fachinformationen über die Covid-19-Testung.
 [^10]: Eingefügt durch Ziff. I der V vom 30. Juni 2021, in Kraft seit 3. Juli 2021 (AS 2021 410).
 [^11]: Verordnung (EG) Nr. 726/2004 des Europäischen Parlaments und des Rates vom 31. März 2004 zur Festlegung von Gemeinschaftsverfahren für die Genehmigung und Überwachung von Human- und Tierarzneimitteln und zur Errichtung einer Europäischen Arzneimittel-Agentur, ABl. L 136 vom 30.04.2004, S. 1; zuletzt geändert durch Verordnung (EU) Nr. 2019/5, ABl. L 4 vom 7.1.2018, S. 24.
-[^12]: SR 172.010.59
-[^13]: Verordnung (EU) 2021/953 des Europäischen Parlaments und des Rates vom 14. Juni 2021 über einen Rahmen für die Ausstellung, Überprüfung und Anerkennung interoperabler Zertifikate zur Bescheinigung von COVID-19-Impfungen und -Tests sowie der Genesung von einer COVID-19-Infektion (digitales COVID-Zertifikat der EU) mit der Zielsetzung der Erleichterung der Freizügigkeit während der COVID-19-Pandemie, Fassung gemäss ABl. L 211 vom 15.6.2021, S. 1.
+[^12]: Fassung gemäss Ziff. I der V vom 30. Juni 2021, in Kraft seit 12. Juli 2021 (AS 2021 410).
+[^13]: Eingefügt durch Ziff. I der V vom 30. Juni 2021, in Kraft seit 12. Juli 2021 (AS 2021 410).
+[^14]: Fassung gemäss Ziff. I der V vom 30. Juni 2021, in Kraft seit 12. Juli 2021 (AS 2021 410).
+[^15]: SR 172.010.59
+[^16]: Verordnung (EU) 2021/953 des Europäischen Parlaments und des Rates vom 14. Juni 2021 über einen Rahmen für die Ausstellung, Überprüfung und Anerkennung interoperabler Zertifikate zur Bescheinigung von COVID-19-Impfungen und -Tests sowie der Genesung von einer COVID-19-Infektion (digitales COVID-Zertifikat der EU) mit der Zielsetzung der Erleichterung der Freizügigkeit während der COVID-19-Pandemie, Fassung gemäss ABl. L 211 vom 15.6.2021, S. 1.
