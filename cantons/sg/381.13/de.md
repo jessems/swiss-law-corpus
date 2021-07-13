@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "381.13"
 title: "Verordnung über Unterstützungsbeiträge für Bedürftige sowie Sozialberatung in Zusammenhang mit der Covid-19-Epidemie"
 lang: "de"
-version: "2021-04-15"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/381.13/versions/3147/show_as_json"
+version: "2021-07-14"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/381.13/versions/3195/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33439"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über Unterstützungsbeiträge für Bedürftige sowie Sozialberatung in Zusammenhang mit der Covid-19-Epidemie
 
-vom 30.03.2021 (Stand 15.04.2021)
+vom 30.03.2021 (Stand 14.07.2021)
 
 Die Regierung des Kantons St.Gallen
 
@@ -88,17 +88,26 @@ als Verordnung:[^1]
 - f) staatliche Covid-19-Beiträge;
 - g) Covid-19-Beiträge von Hilfswerken.
 
+###### Art. 8a\* Berechnung bei mehreren im gleichen Haushalt lebenden Personen
+
+<sup>1</sup> Bei mehreren im gleichen Haushalt lebenden Personen werden die anerkannten Ausgaben sowie die anrechenbaren Einnahmen zusammengerechnet:
+
+- a) von Ehegatten sowie Kindern, die unter deren elterlicher Sorge oder Obhut stehen;
+- b) der gesuchstellenden Person sowie Kindern, die unter deren elterlicher Sorge oder Obhut stehen.
+
+<sup>2</sup> Bei mehreren im gleichen Haushalt lebenden Personen, die nach Abs. 1 dieser Bestimmung nicht in die Berechnung der Unterstützungsleistungen eingeschlossen sind, gilt als anerkannte Ausgabe nach Art. 7 Bst. b dieses Erlasses der tatsächliche Mietzins geteilt durch die Anzahl aller im Haushalt lebenden Personen.
+
 ###### Art. 9 Ausschluss
 
 <sup>1</sup> Keinen Anspruch auf Unterstützungsbeiträge haben Personen:
 
 - a) die Sozialhilfe beziehen oder einen Anspruch auf Sozialhilfe haben;
 - b) die eine Rente nach der Bundesgesetzgebung über die Alters-, Hinterlassenen- und Invalidenversicherung[^3] beziehen;
-- c) deren Reinvermögen zum Zeitpunkt der Gesuchstellung Fr. 4'000.– für eine Einzelperson oder Fr. 8'000.– für ein Ehe- oder Konkubinatspaar übersteigt. Diese Werte erhöhen sich je Kind um Fr. 2'000.–, sie betragen jedoch höchstens Fr. 10'000.–.
+- c)\* deren Reinvermögen zum Zeitpunkt der Gesuchstellung Fr. 4'000.– für eine Einzelperson oder Fr. 8'000.– für ein Ehepaar übersteigt. Diese Werte erhöhen sich je Kind um Fr. 2'000.–, sie betragen jedoch höchstens Fr. 10'000.–.
 
 ###### Art. 10 Höhe der Unterstützungsbeiträge
 
-<sup>1</sup> Der Unterstützungsbeitrag wird unter Berücksichtigung von Art. 3 in Verbindung mit Art. 6 dieses Erlasses ausgerichtet und entspricht höchstens dem Betrag, um den die anerkannten Ausgaben die anrechenbaren Einnahmen in den zwölf Monaten vor Gesuchstellung übersteigen, sowie höchstens Fr. 10'000.– je Haushalt.
+<sup>1</sup> Der Unterstützungsbeitrag wird unter Berücksichtigung von Art. 3 in Verbindung mit Art. 6 dieses Erlasses ausgerichtet und entspricht höchstens dem Betrag, um den die anerkannten Ausgaben die anrechenbaren Einnahmen in den zwölf Monaten vor Gesuchstellung übersteigen, sowie höchstens Fr. 10'000.– bei alleinlebenden Personen oder im Fall einer Zusammenrechnung nach Art. 8a dieses Erlasses.\*
 
 ###### Art. 11 Entscheid
 
@@ -144,6 +153,12 @@ als Verordnung:[^1]
 
 <sup>1</sup> Die Finanzierung der Unterstützungsbeiträge erfolgt aus dem besonderen Eigenkapital.
 
+###### Art. 18\* Übergangsbestimmung des Nachtrags vom 29. Juni 2021
+
+<sup>1</sup> Auf Gesuche für Unterstützungsbeiträge, die bei Vollzugsbeginn dieses Nachtrags hängig sind, werden die Bestimmungen dieses Erlasses in der Fassung gemäss Nachtrag angewendet.
+
+<sup>2</sup> Vorbehalten bleibt die Anwendung bisherigen Rechts, soweit die Anwendung des neuen Rechts für die Gesuchstellerin oder den Gesuchsteller mit wesentlichen Nachteilen verbunden ist.
+
 nGS 2021-031
 
 # \* Änderungstabelle - Nach Bestimmung
@@ -151,12 +166,20 @@ nGS 2021-031
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 2021-031 | 30.03.2021 | 15.04.2021 |
+| Art. 8a | eingefügt | 2021-063 | 29.06.2021 | 14.07.2021 |
+| Art. 9, Abs. 1, c) | geändert | 2021-063 | 29.06.2021 | 14.07.2021 |
+| Art. 10, Abs. 1 | geändert | 2021-063 | 29.06.2021 | 14.07.2021 |
+| Art. 18 | eingefügt | 2021-063 | 29.06.2021 | 14.07.2021 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
 | 30.03.2021 | 15.04.2021 | Erlass | Grunderlass | 2021-031 |
+| 29.06.2021 | 14.07.2021 | Art. 8a | eingefügt | 2021-063 |
+| 29.06.2021 | 14.07.2021 | Art. 9, Abs. 1, c) | geändert | 2021-063 |
+| 29.06.2021 | 14.07.2021 | Art. 10, Abs. 1 | geändert | 2021-063 |
+| 29.06.2021 | 14.07.2021 | Art. 18 | eingefügt | 2021-063 |
 
 [^1]: In Vollzug ab 15. April 2021.
 [^2]: sGS 381.1.
