@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 05.03"
 title: "Règlement sur les chantiers"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/201800/fr"
+version: "2021-07-14"
+source: "https://www.lexfind.ch/tolv/207665/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31576"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 rsGE L 5 05.03: Règlement sur les chantiers (RChant)
 
 Texte en vigueur
-Dernières modifications au 1er janvier 2020
+Dernières modifications au 14 juillet 2021
 
 Règlement sur les chantiers
 (RChant)
@@ -57,14 +57,14 @@ précautions commandées par les circonstances et par les usages de la professio
 ordonne les mesures de sécurité qu’elle juge nécessaires et notamment l’obligation de se conformer aux règles
 de la CNA.
 Dérogations
-3 Dans certains cas particuliers, la direction de l’inspectorat de la construction (31) peut, sur demande, déroger
-au présent règlement pour autant que la sécurité ne soit pas affectée.
+3 Dans certains cas particuliers, la direction de l’inspectorat de la construction (31) peut, sur demande, déroger au
+présent règlement pour autant que la sécurité ne soit pas affectée.
 4 Pour déroger à des ordonnances fédérales, la direction de l’inspectorat de la construction (31) doit obtenir
 l’accord préalable de la CNA.
 Art. 4
 Avis et contrôle préalables
 1 Afin d’en permettre le contrôle, aucun chantier ne peut être ouvert et aucun échafaudage ne peut être dressé
-avant d’avoir été annoncé à la direction de l’inspectorat de la construction(31) sur une formule ad hoc fournie par
+avant d’avoir été annoncé à la direction de l’inspectorat de la construction (31) sur une formule ad hoc fournie par
 l’administration.
 2 Selon la nature et l’importance des travaux, le département du territoire (32) (ci-après : département) peut exiger
 de toute personne astreinte à annoncer l’ouverture d’un chantier le dépôt d’une caution ou la remise de
@@ -76,7 +76,8 @@ silgeneve, 1
 
 rsGE L 5 05.03: Règlement sur les chantiers (RChant)
 
-Art. 5(5) Commission de prévention des accidents
+Art. 5(5)
+Commission de prévention des accidents
 1 Il est institué une commission consultative de prévention des accidents (ci-après : la commission) composée
 de représentants du département(23) et de délégués patronaux et ouvriers.(17)
 2 Le rôle de cette commission est d’organiser des conférences ainsi que la propagande pour la sécurité des
@@ -85,7 +86,7 @@ conditions de travail.
 3 La commission est présidée par un représentant du département (23); ce département en assure également le
 secrétariat.(17)
 4 La commission se réunit en principe une fois par mois et chaque fois qu’une organisation professionnelle
-représentative d’employeurs ou de travailleurs en fait la demande. (15)
+représentative d’employeurs ou de travailleurs en fait la demande.(15)
 5 Suivant l’importance des problèmes à traiter, la commission peut faire appel à des spécialistes.
 Art. 6
 Ponts spéciaux
@@ -104,7 +105,7 @@ de la sécurité au travail et de la protection de la santé, demeurent réserv�
 construction, du 29 mars 2000 (ci-après : ordonnance sur les travaux de construction).
 4 Pour les chantiers importants ou chaque fois qu'elle l'estime nécessaire, la direction de l’inspectorat de la
 construction(31) s'assure que le maître d'ouvrage exerce, à ses frais, en mandatant son représentant ou un
-spécialiste, son rôle de coordonnateur de sécurité et de santé conformément aux dispositions en vigueur. (21)
+spécialiste, son rôle de coordonnateur de sécurité et de santé conformément aux dispositions en vigueur.(21)
 Art. 8
 Règlement d’application
 Un exemplaire du présent règlement doit être tenu à disposition sur chaque chantier.
@@ -164,7 +165,7 @@ installations provisoires et pour attacher ou enlever les matériaux susceptible
 Interruption du travail
 2 Les mêmes précautions doivent être prises avant toute interruption prolongée du travail.
 Art. 16(15) Panneau d’affichage
-Un panneau d’affichage à l’usage exclusif du département(23) et de la commission consultative de prévention
+Un panneau d’affichage à l’usage exclusif du département (23) et de la commission consultative de prévention
 des accidents contenant toutes les indications nécessaires concernant la sécurité des travailleurs et la
 signalisation de sécurité appropriée doit être placé sur tout chantier de plus de 10 ouvriers.
 Art. 17
@@ -181,8 +182,7 @@ public.(17)
 2 Sont réservées les dispositions du règlement fixant le tarif des empiétements sur ou sous le domaine public,
 du 21 décembre 1988.(22)
 3 Toute occupation du domaine public doit faire l’objet d’un examen préalable sur place. (11)
-4 Il en est de même pour le domaine privé lorsque la direction de l’inspectorat de la construction (31) le juge
-utile.(11)
+4 Il en est de même pour le domaine privé lorsque la direction de l’inspectorat de la construction (31) le juge utile.(11)
 
 Section 2
 
@@ -193,6 +193,7 @@ Art. 19(15) Premiers soins
 premiers soins par les travailleurs chargés de mettre en pratique les mesures pour les premiers secours ou par
 toute autre personne compétente, si possible dans un local destiné aux premiers secours, équipé du matériel
 de premiers secours indispensable.
+
 silgeneve, 3
 
 rsGE L 5 05.03: Règlement sur les chantiers (RChant)
@@ -226,12 +227,11 @@ Art. 21(15) W.C.
 rinçage hydraulique et raccordé à l’égout doit être installé dès le début des travaux et conservé jusqu’à leur
 achèvement. Une unité supplémentaire doit être installée par groupe de 20 travailleurs en plus.
 2 Lors de travaux routiers ou de bâtiment de moindre envergure, l’installation d’un W.C. chimique est acceptée.
-Une dispense peut être accordée par la direction de l’inspectorat de la construction(31) lorsque le chantier est à
+Une dispense peut être accordée par la direction de l’inspectorat de la construction (31) lorsque le chantier est à
 proximité de W.C. publics.
 3 Les W.C. doivent être éclairés, munis d’un plancher et leur accès protégé de la boue. En hiver, les W.C.
 doivent être chauffables.
-Art. 21A(15)
-Entretien
+Art. 21A(15) Entretien
 1 L’entrepreneur mandaté par le maître d’ouvrage doit désigner une personne pour l’entretien journalier des
 locaux et installations sanitaires mis à disposition et de leur accès.
 2 Les travailleurs sont tenus de participer à cet entretien.
@@ -316,13 +316,13 @@ insonorisés et de limiter la durée des travaux de manière à ne pas interfér
 aussi bien pour ce qui est de la communication orale ou par téléphone, que du repos et du sommeil des
 habitants.
 Art. 30D(6) Surveillance et contrôle
-1 Conformément aux articles 330 à 334, la direction de l’inspectorat de la construction(31) exerce une
-surveillance, procède aux contrôles nécessaires et ordonne toutes mesures utiles en tenant compte de l’état
+1 Conformément aux articles 330 à 334, la direction de l’inspectorat de la construction (31) exerce une surveillance,
+procède aux contrôles nécessaires et ordonne toutes mesures utiles en tenant compte de l’état de la technique
 silgeneve, 5
 
 rsGE L 5 05.03: Règlement sur les chantiers (RChant)
-de la technique en matière de lutte contre le bruit. Elle signale à l’autorité compétente les cas d’exposition des
-travailleurs à un niveau élevé de bruit.(15)
+en matière de lutte contre le bruit. Elle signale à l’autorité compétente les cas d’exposition des travailleurs à un
+niveau élevé de bruit.(15)
 2 Très exceptionnellement, notamment lorsque l’urgence des travaux et la sécurité publique l’exigent, la
 direction de l’inspectorat de la construction(31) peut déroger aux prescriptions de la présente section.
 3 Afin de respecter la tranquillité publique, aucun chantier ne peut être en activité la nuit (20 h à 7 h) sans avoir
@@ -354,7 +354,7 @@ Excavations
 1 Toute excavation pouvant offrir un danger doit être couverte de façon sûre ou solidement clôturée.
 2 Lorsqu’une fouille longe un trottoir, un chabaury solidement fixé doit être placé côté piétons. (17)
 Art. 33
-Différence de niveau des sols et ouvertures dans un plancher (voir croquis)(19)
+Différence de niveau des sols et ouvertures dans un plancher (voir croquis) (19)
 1 Toute ouverture aménagée dans un plancher, notamment enchevêtrure, cage d’ascenseur, courette
 d’éclairage ou de ventilation, doit être entourée d’un garde-corps réglementaire ou recouverte d’un platelage
 jointif solidement fixé. A l’intérieur des bâtiments, un garde-corps doit être installé lorsque les sols présentent
@@ -399,7 +399,9 @@ Protection contre la chute de matériaux
 1 Le travail des matériaux ne peut se faire à moins de 5 m d’une construction que sous un toit de protection
 résistant.
 2 Les personnes travaillant près des façades doivent être à l’abri des chutes de matériaux.
-Art. 40(19) Protection de l’air et poussière
+Art. 40(19)
+
+Protection de l’air et poussière
 silgeneve, 7
 
 rsGE L 5 05.03: Règlement sur les chantiers (RChant)
@@ -470,7 +472,6 @@ Art. 48(11) Charpentes métalliques ou de bois
 1 Lors du montage des pièces maîtresses de l’ossature générale des charpentes métalliques, de bois ou de
 béton, les ouvriers ne doivent se trouver qu’à des emplacements sûrs ou être assurés par des moyens de
 protection individuels ou collectifs.
-
 silgeneve, 9
 
 rsGE L 5 05.03: Règlement sur les chantiers (RChant)
@@ -489,7 +490,7 @@ Généralités
 remplacés.
 2 Les échelles verticales et les échelles de corde ou de câbles sont interdites, de même que les cordes à nœuds.
 Les échelles ne peuvent être utilisées comme poste de travail que dans des circonstances où le niveau de
-risque est faible et où les autres moyens de protection ne peuvent être utilisés. (21)
+risque est faible et où les autres moyens de protection ne peuvent être utilisés.(21)
 3 Les échelles de lattes ou de planches clouées sont interdites, sauf si elles sont appuyées sur toute leur
 longueur (échelles de couvreur) et fortement amarrées.
 4 Les montants des échelles doubles doivent être reliés afin d’éviter tout écartement accidentel. Cette liaison
@@ -520,7 +521,7 @@ Art. 52
 Echelle mécanique
 1 Les travaux légers et de courte durée exécutés à une hauteur supérieure à 5 m peuvent se faire à l’aide d’une
 échelle mécanique.(19)
-2 L’ouvrier doit alors porter un harnais de sécurité avec mousqueton à fixer à l’échelle. (15)
+2 L’ouvrier doit alors porter un harnais de sécurité avec mousqueton à fixer à l’échelle.(15)
 3 L’échelle mécanique doit être solidement construite et pourvue de vérins ou d’arcs-boutants assurant une
 stabilité suffisante pour qu’elle soit utilisée sans danger à son plus grand développement.
 4 L’échelle mécanique ne peut être utilisée qu’avec le concours d’un spécialiste qui, à terre, est préposé à sa
@@ -718,7 +719,7 @@ Art. 75(19) Travaux en hyperbare
 Les travaux en hyperbare sont soumis aux prescriptions de l’ordonnance concernant les mesures techniques
 de préventions des accidents et des maladies professionnelles lors de travaux dans l’air comprimé, du 20 janvier
 1961, et aux instructions qui s’y rapportent.
-[Art. 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91](19)
+[Art. 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91] (19)
 
 Chapitre III
 
@@ -843,12 +844,12 @@ La distance entre les ponts d’un échafaudage et la façade ne peut excéder 3
 réglementaire soit installé.
 Art. 113 Appareils spéciaux (voir croquis)
 1 Des appareils spéciaux se fixant aux tablettes de fenêtres peuvent être employés à condition d’être agréés
-par le département(23), pour la peinture des façades, berceaux, corniches ou plafonds et pour la réparation ou
-la peinture extérieure des stores et volets.
+par le département(23), pour la peinture des façades, berceaux, corniches ou plafonds et pour la réparation ou la
+peinture extérieure des stores et volets.
 2 Il est strictement interdit de fixer ces appareils aux barres d’appui ou aux barrière.
 Art. 114 Protection des trottoirs
-1 Lorsque la direction de l’inspectorat de la construction (31) ou l’autorité de police compétente exige des ponts
-de protection sur les trottoirs, ces ponts doivent être suffisamment solides pour y permettre la circulation des
+1 Lorsque la direction de l’inspectorat de la construction (31) ou l’autorité de police compétente exige des ponts de
+protection sur les trottoirs, ces ponts doivent être suffisamment solides pour y permettre la circulation des
 ouvriers et le dépôt éventuel de matériaux. Ils doivent être munis de plateaux de garde (auvents) inclinés à 45°
 et mesurant 1 m au moins de hauteur sur tout le pourtour extérieur.
 2 Ces auvents ne doivent pas surplomber la chaussée d’une hauteur inférieure à 4,50 m. (Voir croquis.)(11)
@@ -906,7 +907,7 @@ Echafaudages de service lourds(19)
 Art. 127(19) Destination
 Les échafaudages de service lourds sont réservés notamment aux travaux de placage mince, ainsi qu’aux
 travaux de maçonnerie ne dépassant pas la charge utile. Le poids total des plaques ne doit pas dépasser 60
-kg. La charge utile doit être de 3,00 kN par m2 et la largeur minimale du platelage entre les montants de 90 cm.
+kg. La charge utile doit être de 3,00 kN par m 2 et la largeur minimale du platelage entre les montants de 90 cm.
 Art. 128(19)
 
 Section 4
@@ -1099,7 +1100,7 @@ Dès que la hauteur du pont de travail atteint 2 m, une échelle d’accès obli
 de l’échafaudage, dans la mesure où un autre système homologué n’a pas été prévu par le fabricant.
 Art. 145 Déplacement échafaudage mobile
 1 Il est interdit de rester sur un échafaudage mobile lors de son déplacement.
-2 Un tel échafaudage ne peut être déplacé que sur un sol compact et régulier. (11)
+2 Un tel échafaudage ne peut être déplacé que sur un sol compact et régulier.(11)
 
 § 4 Echafaudages à consoles en façade
 Art. 146 Autorisation
@@ -1320,9 +1321,6 @@ jusqu’à
 1,00 m
 au-delà de
 4,00 m de profondeur
-silgeneve, 30
-
-rsGE L 5 05.03: Règlement sur les chantiers (RChant)
 Art. 189 Matériel de boisage
 Le matériel de boisage nécessaire doit se trouver sur le chantier à temps, en bon état et en quantité suffisante.
 Art. 190 Plateaux et étrésillons
@@ -1333,6 +1331,9 @@ Longueur
 
 Epaisseur
 
+silgeneve, 30
+
+rsGE L 5 05.03: Règlement sur les chantiers (RChant)
 4m
 4 cm
 5m
@@ -1367,14 +1368,8 @@ contreventés et munis d’un platelage d’au moins 60 cm de large.
 vide. Ces derniers peuvent être supprimés sur le côté de déversement des ponts de décharge.
 Art. 196(19) Echelles
 Toute excavation doit être pourvue d’échelles d’accès qui dépassent de 1 m au moins le niveau du sol.
-Art. 197
-
-Enlèvement du boisage
-silgeneve, 31
-
-rsGE L 5 05.03: Règlement sur les chantiers (RChant)
+Art. 197 Enlèvement du boisage
 1 L’enlèvement du boisage ne peut se faire qu’au fur et à mesure du remblayage des excavations. Il doit toujours
-
 se faire de manière que personne ne soit exposé à des éboulements.
 2 Si les circonstances rendent ce travail dangereux, le boisage ne doit pas être enlevé.
 Art. 198(19)
@@ -1384,7 +1379,12 @@ Les talus des excavations non boisées doivent être soigneusement réglés en c
 Art. 200(19) Mesures de sécurité
 Il est interdit de travailler sur des pentes offrant des risques de glissade ou de chute sans être assuré par un
 harnais de sécurité équipé d’un stop-chute et une corde solidement ancrée à un point sûr.
-Art. 201 Surplomb
+Art. 201
+
+Surplomb
+silgeneve, 31
+
+rsGE L 5 05.03: Règlement sur les chantiers (RChant)
 Tout banc ou bloc en surplomb doit être abattu à l’aide de barres-à-mine, d’explosifs ou d’autres moyens
 appropriés avant que le travail soit repris au-dessous.
 Art. 202 Reprise en sous-œuvre
@@ -1404,9 +1404,6 @@ Excavations creusées à la main
 
 Art. 204 Disposition du boisage(19)
 Le boisage des excavations creusées à la main doit être vertical et conforme aux prescriptions suivantes :
-silgeneve, 32
-
-rsGE L 5 05.03: Règlement sur les chantiers (RChant)
 a) dans les sols résistants, terreux, sablonneux, graveleux ou marneux, les excavations d’une profondeur
 supérieure à 1,50 m doivent être boisées dès la surface du sol jusqu’à 80 cm au moins du fond. Les
 plateaux ne doivent pas être distants de plus de 15 cm les uns des autres;
@@ -1444,6 +1441,9 @@ emplacements de travail et les extrémités du boisage, à moins que ces derniè
 Art. 210 Modes de boisage (voir croquis)
 La mise en place du boisage doit s’effectuer de la manière suivante :
 avec coffre
+silgeneve, 32
+
+rsGE L 5 05.03: Règlement sur les chantiers (RChant)
 a) un boisage rigide et résistant est assemblé hors de l’excavation et mis en place à l’aide d’un engin
 mécanique. Ses parois doivent être jointives sur toute leur hauteur et calées à l’extérieur par un
 remplissage destiné à empêcher tout renversement intempestif.
@@ -1453,10 +1453,6 @@ b) le marche-avant (marciavanti) est composé de filières horizontales, métall
 étrésillonnées à l’arrière, dans leur partie déjà boisée, de manière à créer à l’avant un porte-à-faux derrière
 lequel les nouveaux plateaux sont glissés verticalement. L’étrésillonnage se poursuit au fur et à mesure
 de la pose de nouveaux plateaux et de nouvelles filières.
-
-silgeneve, 33
-
-rsGE L 5 05.03: Règlement sur les chantiers (RChant)
 
 Art. 211 Fond des excavations
 Les excavations creusées mécaniquement dont les parois ont une pente assez faible pour ne pas devoir être
@@ -1482,12 +1478,9 @@ prescriptions contenues dans la loi fédérale sur la sécurité d’installatio
 Art. 214 Précautions et direction
 Le chargement, le déchargement et la mise en place des machines ne doivent se faire qu’avec toutes les
 précautions utiles et sous la direction d’un chef désigné pour coordonner les opérations.
-silgeneve, 34
-
-rsGE L 5 05.03: Règlement sur les chantiers (RChant)
 Art. 215 Vérification
 1 Chaque nouvelle installation de machine élévatrice doit être vérifiée et éprouvée par un essai de charges, en
-présence de l’utilisateur, après avoir été signalée à la direction de l’inspectorat de la construction (31).
+présence de l’utilisateur, après avoir été signalée à la direction de l’inspectorat de la construction(31).
 2 L’avis à la direction de l’inspectorat de la construction (31), la vérification et l’essai de charge doivent être
 renouvelés chaque fois que les appareils sont démontés ou modifiés ou lorsqu’une de leurs parties est
 remplacée.
@@ -1503,8 +1496,12 @@ Art. 218 Manutention des charges
 1 Il est interdit de déplacer des charges au-dessus d’un endroit accessible au public. Sauf autorisation de la
 direction de l’inspectorat de la construction(31), l’emploi de grues pour des travaux sur un immeuble habité est
 interdit.(19)
+silgeneve, 33
+
+rsGE L 5 05.03: Règlement sur les chantiers (RChant)
 2 Aucune charge ne doit rester inutilement suspendue à un appareil de levage quelconque.
 3 Des consignes précises doivent être données lors du levage, de la descente ou de la manutention de fardeaux
+
 et des mesures efficaces doivent être prises pour exclure le stationnement et la circulation de personnes sous
 les charges ou à proximité des appareils en mouvement.
 4 Les élingues ne doivent pas être enlevées tant que l’élément transporté n’est pas assuré contre tout risque de
@@ -1520,12 +1517,7 @@ Art. 220 Crochets (voir croquis)
 
 Art. 221 Poste de commande
 1 Le poste de commande d’une machine élévatoire doit être protégé contre toute chute de matériaux.
-
-silgeneve, 35
-
-rsGE L 5 05.03: Règlement sur les chantiers (RChant)
 2 La cabine des engins de terrassement doit être équipée d’une protection lorsqu’ils effectuent des travaux de
-
 démolition.(17)
 Art. 222 Freins
 1 Les machines élévatoires doivent être munies de freins appropriés permettant d’arrêter la charge dans
@@ -1556,6 +1548,10 @@ la charge, de protections qui mettent à l’abri les alentours de toute chute d
 une hauteur minimum de 2 m.(19)
 2 Ces installations ne peuvent être mises en chantier qu’avec l’assentiment de la direction de l’inspectorat de la
 construction(31).
+silgeneve, 34
+
+rsGE L 5 05.03: Règlement sur les chantiers (RChant)
+
 Art. 228 Corde de service
 1 L’extrémité de la corde de service doit être munie d’un mousqueton ou d’un crochet de sûreté.
 2 Il est interdit d’ajouter une corde à une autre.
@@ -1572,14 +1568,8 @@ organiques solides, du 28 avril 1971.
 Art. 231 Fosses d’élévateurs
 Il est interdit de descendre dans des fosses d’élévateur sans que des mesures spéciales soient prises pour
 prévenir toute descente intempestive de la benne ou de la plateforme.
-Art. 232
-
-Constructions de grandes dimensions
-silgeneve, 36
-
-rsGE L 5 05.03: Règlement sur les chantiers (RChant)
+Art. 232 Constructions de grandes dimensions
 1 Les installations spéciales de montage nécessaires à des constructions de grandes dimensions, notamment:
-
 passerelles mobiles, échafaudages de montage fixes ou mobiles pour la construction de ponts et halles doivent
 être construites sur la base de calculs statiques et de plans élaborés par des ingénieurs. Les dispositions de
 l’ordonnance fédérale concernant les constructions placées sous le contrôle de la Confédération et les normes
@@ -1591,65 +1581,44 @@ Section 2
 
 Permis
 
-Art. 233 Permis
-1 La conduite des engins à moteur suivants est subordonnée à la possession d’un permis :
-a) engins divers :
-élévateurs de tous genres avec moteur notamment nacelles élévatrices,
-bétonnières de plus de 180 litres avec treuil,
-grues de camion (grues de déchargement),
-ascenseurs provisoires,
-treuils et monte-charge,
-engins de compactage, notamment rouleaux compresseurs de plus de 2 tonnes avec siège de conduite,
-chariots à moteurs d’une contenance d’un demi-mètre cube et plus, notamment dumpers et brouettes à
-chenilles (chenillard);(19)
-b) engins de terrassement :
-chargeuses-pelleteuses hydrauliques,
-niveleuses et racleuses,
-excavateurs et chargeurs à godets,
-pelles à câble;
-c) engins de levage :
-grues lourdes (charge nominale au crochet de la grue de 1 000 kg au moins ou moment de la charge de
-40 000 Nm au moins),
-camions-grues.(20)
-2 La conduite de camions de chantier ne peut être confiée qu’aux porteurs du permis de conduire correspondant
-selon la loi fédérale sur la circulation routière, du 19 décembre 1958. (19)
-Art. 234 Machines nouvelles
-La direction de l’inspectorat de la construction(31) peut subordonner la conduite d’un engin à moteur d’un type
-nouveau à la possession d’un titre de capacité et d’un permis.
-Art. 235(22) Conditions d'octroi et émoluments
-1 Les conditions d’octroi d’un permis sont les suivantes :
-a) permis de machiniste :
-participation régulière aux cours spéciaux,
-réussite des examens théoriques;
-b) permis de conducteur d’engins de terrassement :
-possession du permis de machiniste,
-conduite d’un engin pendant 10 jours au minimum sous la surveillance d’un conducteur porteur d’un permis
-depuis une année au moins, et jusqu’à l’examen pratique,
-réussite de l’examen pratique,
-participation régulière aux cours spéciaux,
-réussite des examens théoriques;
-c) permis de conducteur d’engins de levage :
-possession du permis de machiniste,
-conduite d’un engin pendant 10 jours au minimum sous la surveillance d’un conducteur porteur d’un permis
-depuis 1 année au moins, et jusqu’à l’examen pratique,
-réussite de l’examen pratique,
-participation régulière aux cours spéciaux,
-réussite des examens théoriques.
-2 La direction de l’inspectorat de la construction (31) perçoit, au moment du dépôt du dossier de candidature, un
-émolument de :
-a) 80 francs pour l'octroi d'un permis de machiniste, si le candidat est au bénéfice d'un diplôme reconnu par
-la direction de l’inspectorat de la construction(31);
-b) 115 francs pour l'octroi d'un permis de machiniste, si le candidat n'est pas au bénéfice d'un diplôme
-reconnu par la direction de l’inspectorat de la construction(31);
-silgeneve, 37
+Art. 233(36) Permis
+1 La conduite des engins à moteur suivants est subordonnée à la possession d’un permis, notamment :
+– treuils;
+– monte-charges;
+– monte-personnes;
+– chargeuses;
+– tout type de pelles;
+– répandeuse finisseur;
+– tout rouleau;
+– toute grue;
+– nacelles;
+– centrale à béton;
+– dumpers.
+2 La conduite de camions de chantier est soumise aux dispositions de la loi fédérale sur la circulation routière,
+du 19 décembre 1958.
+Art. 234(36) Machines nouvelles
+Le service de l’inspection peut subordonner la conduite d’un engin à moteur d’un autre type à la possession
+d’un permis.
+Art. 235(36) Conditions d'octroi et émoluments
+1 Sur délégation de la direction de l’inspectorat de la construction, un ou des instituts externes sont chargés de
+délivrer les permis et de percevoir les émoluments y relatifs pour son ou leur propre compte.
+2 Pour être éligibles à cette délégation, le ou les instituts externes concernés doivent :
+a) être affiliés et certifiés à un organisme reconnu par le département en matière de formation de conductrices
+ou conducteurs d’engins et de machines de chantier;
+b) être en mesure de délivrer des permis spéciaux (M1SO);
+c) tenir à disposition du département une base de données relative aux permis délivrés.
+silgeneve, 35
 
 rsGE L 5 05.03: Règlement sur les chantiers (RChant)
-c) 260 francs pour l'octroi d'un permis de conducteur d'engins de terrassement;
-d) 240 francs pour l'octroi d'un permis de conducteur d’engins de levage.(22)
-3 L'émolument pour la délivrance d'un duplicata du permis s'élève à 20 francs.(22)
+3 Le ou les instituts concernés perçoivent un émolument pour la délivrance d’un permis. Cet émolument s’élève
+
+à:
+a) 150 francs pour l’octroi d’un permis correspondant à la catégorie des permis M1SO;
+b) 260 francs pour l’octroi d’un permis correspondant à toute autre catégorie.
+4 L’émolument pour la délivrance d’un duplicata de permis s’élève à 20 francs.
 Art. 236 Commission des cours
 1 Les cours spéciaux que doivent suivre les candidats à un titre de capacité sont organisés par une commission
-consultative présidée par le chef ou un représentant du département(23) et composée de :
+consultative présidée par le chef ou un représentant du département (23) et composée de :
 – un représentant du département(23);
 – un expert spécialisé désigné par le département(23);
 – un représentant de l’institution chargée des cours;
@@ -1670,24 +1639,10 @@ Art. 238
 1 (15)
 2 Le permis n’est valable que pour la conduite des engins de la catégorie pour laquelle il est délivré.
 
-Art. 239 Délivrance
-1 Un permis ne peut être délivré aux personnes qui :
-a) n’ont pas atteint l’âge de dix-huit ans;
-b) sont incapables de discernement ou qui sont atteintes d’une infirmité physique ou mentale les empêchant
-de conduire sûrement;
-c) sont adonnées à la boisson;
-d) paraissent pour d’autres raisons dépourvues des qualités nécessaires.
-2 L’octroi du permis aux personnes surprises à conduire sans permis peut être refusé pendant une durée de six
-mois.
-Art. 240 Retrait
-1 Le permis doit être retiré lorsque les conditions légales de sa délivrance ne sont pas ou plus remplies.
-2 Le retrait du permis peut être ordonné temporairement pour un mois au moins ou définitivement si le titulaire
-a compromis la sécurité du chantier par une infraction grave ou par des contraventions réitérées au présent
-règlement.
-3 Le permis doit être retiré pour trois mois au moins lorsque le titulaire a conduit l’engin en étant pris de boisson
-et pour un an au moins si, dans cet état, il a causé un accident.
-4 Le permis doit être retiré si le conducteur a cessé de pratiquer la profession pendant plus de 2 ans. Il ne peut
-être restitué qu’après la réussite d’un nouvel examen pratique. (4)
+Art. 239(36)
+Art. 240(36) Interdiction
+La ou le titulaire d’un permis peut se voir interdire la conduite d’un engin ou d’une machine de chantier, si elle
+ou il en compromet la sécurité, par une infraction grave ou des contraventions répétées au présent règlement.
 Art. 241(4)
 
 Section 3(15)
@@ -1698,12 +1653,7 @@ Grues et hélicoptères
 Art. 242 Grues autorisées
 1 Il est interdit d’employer une grue dont la construction ou la transformation n’a pas été agréée par la CNA.
 Demeurent réservées les prescriptions contenues dans l’ordonnance sur les grues. (19)
-
-silgeneve, 38
-
-rsGE L 5 05.03: Règlement sur les chantiers (RChant)
 2 Les calculs statiques doivent être conformes aux dispositions de droit fédéral sur le calcul, l’exécution et
-
 l’entretien des constructions métalliques et des constructions en béton et béton armé placées sous le contrôle
 de la Confédération.
 3 Les installations électriques doivent être conformes aux prescriptions du chapitre VII du présent règlement.
@@ -1714,8 +1664,14 @@ de la grue, les dimensions et la disposition des matériaux servant de contrepoi
 correspondant aux différentes positions de la flèche de la grue.
 2 Le personnel desservant la grue doit être instruit de ces prescriptions qui doivent être scrupuleusement
 observées.
-Art. 244 Visibilité
+Art. 244
+
+Visibilité
+silgeneve, 36
+
+rsGE L 5 05.03: Règlement sur les chantiers (RChant)
 1 L’aménagement de la cabine du conducteur doit assurer une bonne visibilité de la zone d’action de la grue,
+
 quelle que soit la position de la flèche, ainsi qu’une protection contre les intempéries et la chute de matériaux.
 La cabine doit être chauffable.
 2 Toute adjonction pouvant gêner la visibilité du conducteur, en particulier les panneaux publicitaires, est
@@ -1738,7 +1694,7 @@ Art. 247 Contrôle
 1 Après chaque montage, le fonctionnement de la grue doit être contrôlé avec les charges admissibles.
 2 Des essais avec des charges dépassant la limite admissible ne peuvent avoir lieu que sous la direction du
 fournisseur ou d’un spécialiste au courant des conditions statiques de l’engin.
-3 La grue ne peut être utilisée tant que les essais de charges n’ont pas été effectués.(15)
+3 La grue ne peut être utilisée tant que les essais de charges n’ont pas été effectués. (15)
 Art. 248 Contact avec des fils aériens
 1 Afin de prévenir tout contact avec un fil aérien au cours des évolutions d’une grue, toutes les mesures
 nécessaires doivent être prises lors de son installation.
@@ -1754,9 +1710,6 @@ Les organes de levage des grues doivent être munis de dispositifs de freinage a
 la charge dans n’importe quelle position. Il en est de même lorsque les pelles à câbles sont utilisées comme
 engins de levage. En cas de panne, les freins doivent entrer en action aussi bien automatiquement que par
 l’action du conducteur.
-silgeneve, 39
-
-rsGE L 5 05.03: Règlement sur les chantiers (RChant)
 Art. 251 Grues hors service
 1 Pour éviter toute conséquence dangereuse de l’action du vent sur les grues hors service, des ancrages
 (pinces) ou des sabots d’arrêts doivent être installés et solidement fixés aux rails. La flèche doit être amenée à
@@ -1769,8 +1722,12 @@ travail empêchant ainsi toute collision.(17)
 Art. 252 Fixation des charges
 1 Les charges à lever doivent être fixées par des câbles, des sangles, des cordes ou des chaînes en nombre
 suffisant. Il est interdit d’employer des pinces à genouillère et de lever des récipients qui pourraient déborder. (15)
+silgeneve, 37
+
+rsGE L 5 05.03: Règlement sur les chantiers (RChant)
 2 Les bennes ouvrantes doivent être munies de dispositifs de sécurité empêchant leur ouverture intempestive.
 3 En cas de gel, il y a lieu de redoubler d’attention dans l’emploi des chaînes.
+
 Art. 253 Poids des matériaux
 1 Si le poids des matériaux est difficile à évaluer et n’est pas mentionné sur le bulletin de livraison, il doit être
 déterminé par un technicien. Il en est de même de toute autre charge dont le poids est inconnu, notamment
@@ -1810,10 +1767,6 @@ de course, aux inclinaisons maximum et minimum.
 signal d’alarme en cas de surcharge.
 5 Toute grue doit être munie d’un dispositif empêchant le crochet de suspension des charges de dépasser le
 point le plus élevé de sa course.
-silgeneve, 40
-
-rsGE L 5 05.03: Règlement sur les chantiers (RChant)
-
 Art. 258 Echelles et garde-corps
 1 Pour permettre l’entretien de la grue, des échelles avec arceaux de protection doivent être installées jusqu’au
 sommet du mât.
@@ -1822,8 +1775,15 @@ sommet du mât.
 Art. 259 Poste de commande
 Il est interdit au conducteur d’une grue de se tenir ailleurs qu’à un endroit spécialement aménagé pour la
 conduite.
-Art. 260 Chemin de roulement
+Art. 260
+
+Chemin de roulement
+
+silgeneve, 38
+
+rsGE L 5 05.03: Règlement sur les chantiers (RChant)
 1 La direction de l’inspectorat de la construction (31) doit être avisée de chaque établissement d’un chemin de
+
 roulement.
 2 Un croquis avec calculs peut être exigé.
 Art. 261 Voies de roulement
@@ -1851,9 +1811,9 @@ Art. 265(19)
 
 § 4 Hélicoptères(15)
 Art. 266(15) Avis à l’autorité
-1 La police doit être avisée et la direction de l’inspectorat de la construction (31) et l’office cantonal des
-transports(33) doivent être préalablement consultées en cas d’utilisation d’un hélicoptère pour le transport de
-charges dans le cadre de l’activité du bâtiment ou du génie civil.
+1 La police doit être avisée et la direction de l’inspectorat de la construction (31) et l’office cantonal des transports (33)
+doivent être préalablement consultées en cas d’utilisation d’un hélicoptère pour le transport de charges dans le
+cadre de l’activité du bâtiment ou du génie civil.
 Engagement
 2 L’engagement d’un hélicoptère ne peut faire l’objet d’un préavis favorable de la direction de l’inspectorat de la
 construction(31) et d’une autorisation du département de la sécurité, de l’emploi et de la santé (34) que s’il n’existe
@@ -1864,9 +1824,6 @@ Chute d’installations
 les échafaudages et les toitures provisoires.
 Avis aux habitants
 4 Les occupants de l’immeuble ainsi que les riverains directement concernés doivent être informés.
-silgeneve, 41
-
-rsGE L 5 05.03: Règlement sur les chantiers (RChant)
 
 Section 4
 
@@ -1879,13 +1836,18 @@ Art. 268 Visibilité
 L’installation des monte-charges doit permettre au machiniste de voir directement les emplacements desservis.
 En cas d’impossibilité, un système efficace de signalisation doit être établi. En outre, les ouvertures de
 chargement et de déchargement doivent être bien éclairées.
-Art. 269 Commandes
+Art. 269
+
+Commandes
+silgeneve, 39
+
+rsGE L 5 05.03: Règlement sur les chantiers (RChant)
 La commande des treuils à un seul levier doit être réglée conformément aux prescriptions d’utilisation établies
 par le fabricant. Au moment du débrayage, les freins doivent entrer immédiatement en action.
 Art. 270 Parois protectrices
 1 Les monte-charges doivent avoir au rez-de-chaussée une paroi protectrice d’au moins 1 m de hauteur sur
 tous les côtés, sauf ceux d’accès.(11)
-2 Cette paroi peut être exigée à tous les étages par la direction de l’inspectorat de la construction(31).
+2 Cette paroi peut être exigée à tous les étages par la direction de l’inspectorat de la construction (31).
 Art. 271 Accès
 Tous les accès au monte-charge situés plus haut que le rez-de-chaussée doivent être fermés par des barrières
 mobiles, de 1 m de hauteur. Celles-ci doivent être en retrait et ne peuvent être ouvertes que pour l’entrée ou la
@@ -1925,10 +1887,6 @@ Art. 293 Accès interdit
 1 Nul ne doit se trouver dans le champ d’activité d’un engin s’il n’est pas affecté à son service.
 2 Sur les chantiers où l’on travaille à proximité d’un engin, un aide doit guider le conducteur et interdire l’accès
 du champ d’activité de l’engin.
-silgeneve, 42
-
-rsGE L 5 05.03: Règlement sur les chantiers (RChant)
-
 Art. 294 Engins hors service
 Lors de tout arrêt du travail et lors des réparations, révisions ou travaux d’entretien, le conducteur ne doit jamais
 quitter son poste sans avoir :
@@ -1938,7 +1896,12 @@ c) serré les freins;
 d) abaissé le godet à terre ainsi que, au besoin, la flèche;
 e) interrompu l’alimentation en énergie, quelle qu’elle soit;
 f) pris toutes les autres précautions pour prévenir tout mouvement inopiné de l’engin ou de ses organes.
-Art. 295 Mise en marche
+Art. 295
+
+Mise en marche
+silgeneve, 40
+
+rsGE L 5 05.03: Règlement sur les chantiers (RChant)
 Avant la mise en marche d’un engin, le conducteur et son aide doivent s’assurer que personne ne se trouve à
 proximité.
 Art. 296 A la main
@@ -1976,15 +1939,17 @@ prenant les mesures suivantes :
 a) la trémie du silo doit rester fermée pendant toute la durée du travail;
 b) l’exécutant doit être assuré par une corde et surveillé par un second ouvrier.
 
-Chapitre VI(15) Cordages, sangles et câbles métalliques
+Chapitre VI
+
+Cordages, sangles et câbles métalliques
+
 Section 1
 
 Généralités
 
-Art. 305(19) Résistance
-silgeneve, 43
+(15)
 
-rsGE L 5 05.03: Règlement sur les chantiers (RChant)
+Art. 305(19) Résistance
 Aucun cordage, sangle ou câble métallique ne doit être soumis à un effort supérieur à un huitième de la charge
 de rupture à la traction indiquée par le fournisseur lorsqu’il s’agit de transport de personnes.
 Art. 306 Vérification
@@ -1994,11 +1959,18 @@ grues, pelles mécaniques, bétonnières, monte-charge, doivent être vérifiés
 Art. 307(15) Contrôle
 L’entreprise est tenue de faire contrôler tous ses câbles métalliques, sangles et cordages en service, une fois
 par an au moins, par un vérificateur compétent.
-Art. 308 Essais de résistance
-1 Les cordages, sangles et câbles métalliques doivent être remplacés toutes les fois que leur usure peut
+Art. 308
+
+Essais de résistance
+silgeneve, 41
+
+rsGE L 5 05.03: Règlement sur les chantiers (RChant)
+1 Les
+
+cordages, sangles et câbles métalliques doivent être remplacés toutes les fois que leur usure peut
 compromettre leur solidité.(15)
-2 La direction de l’inspectorat de la construction (31) peut exiger en tout temps des essais de résistance des
-câbles et des cordages par un laboratoire agréé.
+2 La direction de l’inspectorat de la construction (31) peut exiger en tout temps des essais de résistance des câbles
+et des cordages par un laboratoire agréé.
 Art. 309 Câbles inutilisables
 Il est interdit d’utiliser un câble qui présente soit :
 10 fils rompus sur une longueur égale à 30 fois le diamètre du câble;
@@ -2038,16 +2010,11 @@ maintenues lisses et propres.
 Art. 316 Diamètre du tambour et des poulies
 Le diamètre des poulies ou du tambour d’un treuil doit être en relation avec le genre de construction du câble
 et son diamètre. Le diamètre minimum des poulies et des tambours doit être égal à 22 fois le diamètre du câble.
-Art. 317
-
-Vérification
-silgeneve, 44
-
-rsGE L 5 05.03: Règlement sur les chantiers (RChant)
+Art. 317 Vérification
 Tout câble qui a été soumis à une chaleur excessive (incendie, contact avec une ligne à haute tension) doit être
 vérifié avec soin avant d’être réutilisé.
 Art. 318 Graissage
-1 Avant son emploi, tout câble doit être graissé avec un produit lubrifiant neutre.(19)
+1 Avant son emploi, tout câble doit être graissé avec un produit lubrifiant neutre. (19)
 2 Tout lubrifiant ou goudron susceptible de se durcir est proscrit.
 Art. 319(19)
 
@@ -2058,6 +2025,9 @@ Installations électriques
 Art. 320 Installation
 1 Les installations électriques de chantier (éclairage, force motrice, chauffage) doivent être établies, utilisées et
 entretenues conformément aux règles techniques en vigueur (norme technique de l’Association suisse des
+silgeneve, 42
+
+rsGE L 5 05.03: Règlement sur les chantiers (RChant)
 électriciens (NIBT) et prescriptions des distributeurs d’électricité de Suisse romande (PDIE), installations
 électriques à basse tension ), compte tenu du caractère temporaire et provisoire de ces installations. (18)
 2 Tout risque de contact direct ou indirect avec des organes sous tension doit être soigneusement exclu,
@@ -2071,7 +2041,7 @@ l’enlèvement des protections.
 [Art. 322, 323](18)
 Art. 324 Mise au neutre
 1 Tout appareil ou machine doit être « mis au neutre » dans tous les cas prévus par les dispositions y relatives
-mentionnées dans la norme technique de l’Association suisse des électriciens (NIBT).(18)
+mentionnées dans la norme technique de l’Association suisse des électriciens (NIBT). (18)
 Rails des grues
 2 Les rails constituant la voie de roulement doivent être raccordés tous les deux à un conducteur de protection
 supplémentaire spécial en cuivre d’une section d’au moins 50 mm2. Ce conducteur spécial doit être raccordé
@@ -2100,11 +2070,7 @@ chantier, exception faite éventuellement des pompes d’épuisement. Cet interr
 public. Il doit être enfermé soit dans la baraque de chantier, soit dans une armoire ou un coffret fermant à clé.
 Les dispositions stipulées par les prescriptions des distributeurs d’électricité de Suisse romande (PDIE),
 installations à basse tension, s’appliquent intégralement.(18)
-silgeneve, 45
-
-rsGE L 5 05.03: Règlement sur les chantiers (RChant)
 2 Lorsque le poste de commande de certaines machines et en particulier des grues ne peut être fermé à clé en
-
 l’absence de l’opérateur, un interrupteur spécial doit être installé sous clé dans la baraque ou dans une armoire.
 Art. 327 Installateur électricien autorisé(18)
 1 Toutes les installations de chantier, tous les raccordements d’appareils ou de machines, même prévus pour
@@ -2116,6 +2082,9 @@ raccordement électrique de leurs appareils et les installations d’éclairage 
 menuisiers, ponceurs, plâtriers, peintres, de raccorder eux-mêmes leurs appareils aux colonnes d’immeubles
 ou aux lignes provisoires de chantier.
 Art. 327A(18) Electrisation ou accident
+silgeneve, 43
+
+rsGE L 5 05.03: Règlement sur les chantiers (RChant)
 Toute électrisation ou accident dû à l’électricité et survenu sur un chantier doit être signalé immédiatement par
 téléphone à l’office de contrôle des Services industriels de Genève.
 
@@ -2129,7 +2098,7 @@ santé(34).
 2 Les formules de demande d’autorisation peuvent être obtenues auprès du service des armes, explosifs et
 autorisations de la police.(30)
 Liquides inflammables
-3 Le dépôt et l’utilisation de liquides inflammables sont subordonnés à une autorisation du département(23).
+3 Le dépôt et l’utilisation de liquides inflammables sont subordonnés à une autorisation du département (23).
 Art. 329(24) Prescriptions fédérales et cantonales
 Les prescriptions édictées par le Conseil fédéral dans son ordonnance sur les substances explosibles, du 27
 novembre 2000, et le règlement d’application de la loi fédérale sur les substances explosibles (matières
@@ -2161,11 +2130,7 @@ blessé doit être immédiatement annoncé par téléphone à la police et à la
 construction(31).
 2 Aucune modification ne doit être apportée à l’état des lieux avant que l’enquête et les constatations techniques
 aient pu être faites, sous réserve des mesures destinées à porter secours aux victimes.
-silgeneve, 46
-
-rsGE L 5 05.03: Règlement sur les chantiers (RChant)
 3 Tout dégât matériel important avec ou sans victime doit être également annoncé à la direction de l’inspectorat
-
 de la construction(31).
 Art. 334 Contraventions
 Tout contrevenant aux dispositions du présent règlement est passible des peines prévues par la loi sur les
@@ -2179,6 +2144,9 @@ Art. 335(17) Application et entrée en vigueur
 Le département(32) est chargé de l’application du présent règlement qui entre vigueur le 1 er octobre 1958.
 Art. 336 Clause abrogatoire
 Sont abrogées toutes dispositions contraires au présent règlement et notamment :
+silgeneve, 44
+
+rsGE L 5 05.03: Règlement sur les chantiers (RChant)
 a) le règlement concernant les précautions à prendre pour éviter les accidents sur les chantiers de
 construction et de travaux publics, du 14 janvier 1947;
 b) l’arrêté du Conseil d’Etat interdisant à toute personne étrangère aux travaux de pénétrer, de circuler ou de
@@ -2189,7 +2157,6 @@ e) l’ordonnance du département des travaux publics relative à la qualificati
 conducteurs de grues, du 3 février 1949;
 f) l’ordonnance du département des travaux publics relative à la conduite des pelles mécaniques et
 excavateurs, du 27 décembre 1952.
-
 RSG
 
 Intitulé
@@ -2197,8 +2164,8 @@ Intitulé
 L 5 05.03 R sur les chantiers
 Modifications :
 1. n. : 92/2;
-n.t. : 11, 55/1c, 59, 60/2, 73, 93 phr. 1, 93/a,
-102/3, 152;
+n.t. : 11, 55/1c, 59, 60/2, 73, 93 phr. 1,
+93/a, 102/3, 152;
 a. : 49/4 (d. : 49/5-6 >> 49/4-5), 93/f
 2. n.t. : 329
 3. n.t. : 1°cons.
@@ -2214,21 +2181,31 @@ n. : 30A
 n.t. : 20/1a, 20/1d, 62/2, 75;
 Remplacement d’« inspectorat » par
 « inspection » : 3/2-4, 4/1, 6/1, 28, 30D/2,
-51/2, 55/1c phr. 2, 63 phr. 1, 69, 102/1, 114/1,
-146/1, 147/1, 157/1, 159, 163/1, 170/3, 172/1,
-178/2, 179, 208, 215/2, 219/2, 227/2, 234,
-248/2, 260/1, 270/2, 308/2, 332/1, 333/1
+51/2, 55/1c phr. 2, 63 phr. 1, 69, 102/1,
+114/1, 146/1, 147/1, 157/1, 159, 163/1,
+170/3, 172/1, 178/2, 179, 208, 215/2,
+219/2, 227/2, 234, 248/2, 260/1, 270/2,
+308/2, 332/1, 333/1
 10. n.t. : 49/5 phr. 2, 196
-11. n. : 7/2, 18/3-4, 25/3, 30A/d, 94, 96/5, 116/3,
-141/2-3, 145/2, 184/2, 186/3, 218/4, 333/3;
-n.t. : 9, 17/2, 18 (note), 22/3, 48, 50/2, 59,
-62/3, 65/3, 109/1, 114/2, 116/1-2, 202/3,
-215/1, 230, 270/1 (croquis), 329
+11. n. : 7/2, 18/3-4, 25/3, 30A/d, 94, 96/5,
+116/3, 141/2-3, 145/2, 184/2, 186/3,
+218/4, 333/3;
+n.t. : 9, 17/2, 18 (note), 22/3, 48, 50/2,
+59, 62/3, 65/3, 109/1, 114/2, 116/1-2,
+202/3, 215/1, 230, 270/1 (croquis), 329
 12. n.t. : 329
 13. n.t. : 1°cons.
 14. n.t. : 18/2
 15. n. : 21A, 34/2, 60/3, 96/6, 186/4-6, 247/3,
 254/5, § 4 de la section 3 du chap. V;
+n.t. : 1/2, 4/3, 5/4, 7/1, 9, 11-12, 16, 1921, 30/2, 30A/d, 30D/1, 31/4, 33/2, 40,
+43/3, 46, 52/2, 54, 55 (croquis), 56/1, 68,
+115/1, 190/1, 233/1, 235, section 3 du
+chap. V, 246/3, 250, 251/2-3, 252/1,
+253/4, § 3 de la section 3 du chap. V,
+265-266, chap. VI, 305, 306/1, 307,
+308/1;
+a. : 238/1, 246/4
 
 Date
 d'adoption
@@ -2281,76 +2258,68 @@ vigueur
 27.04.1989
 10.12.1992
 
-silgeneve, 47
+silgeneve, 45
 
 rsGE L 5 05.03: Règlement sur les chantiers (RChant)
-n.t. : 1/2, 4/3, 5/4, 7/1, 9, 11-12, 16, 19-21,
-30/2, 30A/d, 30D/1, 31/4, 33/2, 40, 43/3, 46,
-52/2, 54, 55 (croquis), 56/1, 68, 115/1, 190/1,
-233/1, 235, section 3 du chap. V, 246/3, 250,
-251/2-3, 252/1, 253/4, § 3 de la section 3 du
-chap. V, 265-266, chap. VI, 305, 306/1, 307,
-308/1;
-a. : 238/1, 246/4
-16. n.t. : dénomination du département (4/2, 16,
-113/1, 130, 166/1, 167-168, 186/6)
-17. n. : 32/2, 43/4, 60/3 (note) 62/1 (note), 62/4,
-63 (note), 67/2, 114/4, 221/2;
+16. n.t. : dénomination du département (4/2,
+16, 113/1, 130, 166/1, 167-168, 186/6)
+17. n. : 32/2, 43/4, 60/3 (note) 62/1 (note),
+62/4, 63 (note), 67/2, 114/4, 221/2;
 n.t. : 5/1, 5/3, 12, 17/2, 18/1, section 4 du
-chap. I, 33/2, 43/3, 56/3, 60/1-2 (note), 61/1-3
-(note), 72, 94, 116/2, 146/3, 186/4, 204/b,
-205/2, 209/1, 219/1, 226, 236/1, 237/1-2,
-251/3, 266/2, 328/1, 328/3, 330/1, 332/2, 335
+chap. I, 33/2, 43/3, 56/3, 60/1-2 (note),
+61/1-3 (note), 72, 94, 116/2, 146/3,
+186/4, 204/b, 205/2, 209/1, 219/1, 226,
+236/1, 237/1-2, 251/3, 266/2, 328/1,
+328/3, 330/1, 332/2, 335
 18. n. : 327A;
-n.t. : 320/1, 321, 324/1-2, 325, 326/1, 327/1;
+n.t. : 320/1, 321, 324/1-2, 325, 326/1,
+327/1;
 a. : 322-323
-19. n. : 10/7-8, 98/3, 133/3, 138/3-5, 147/3, 215/3;
-n.t. : 1, 7, 10 (note), 12, 14, section 2 du chap.
-I (note), 20/1c, 26, section 4 du chap. I (note),
-30A-30C, 31/2, 33 (note), 33/1, 37/1, 40, 41/1,
-43/2, 43/3c, 44/1, 51/1, 52/1, 56/1, 56/3,
-section 4 du chap. II (note), 61/2, 63, 69, 70/1,
-72-75, 92-94, 96/1, 99 (note), 99/1, 101/1,
-108, 109 (note), 109/1, 111 (note), 111/2,
-111/5, 114/4, 116/2, section 2 du chap. III,
-119, section 3 du chap. III, 127, 129, 131/1,
+19. n. : 10/7-8, 98/3, 133/3, 138/3-5, 147/3,
+215/3;
+n.t. : 1, 7, 10 (note), 12, 14, section 2 du
+chap. I (note), 20/1c, 26, section 4 du
+chap. I (note), 30A-30C, 31/2, 33 (note),
+33/1, 37/1, 40, 41/1, 43/2, 43/3c, 44/1,
+51/1, 52/1, 56/1, 56/3, section 4 du chap.
+II (note), 61/2, 63, 69, 70/1, 72-75, 92-94,
+96/1, 99 (note), 99/1, 101/1, 108, 109
+(note), 109/1, 111 (note), 111/2, 111/5,
+114/4, 116/2, section 2 du chap. III, 119,
+section 3 du chap. III, 127, 129, 131/1,
 paragraphe 2 de la section 4 du chap. III,
-138/1, 141/1-2, 142/1, 144, 146/2, 147 (note),
-148-149, 151, 163/1, 186/3, 187/1, 196, 200,
-204 (note), 209/1, 213/1, 218/1, 219/2, 227/1,
-233/1a, 233/c, 233/2, 236/1, 242/1, 251/2,
-254/3, section 5 du chap. V, 273-274, 305,
+138/1, 141/1-2, 142/1, 144, 146/2, 147
+(note), 148-149, 151, 163/1, 186/3,
+187/1, 196, 200, 204 (note), 209/1,
+213/1, 218/1, 219/2, 227/1, 233/1a,
+233/c, 233/2, 236/1, 242/1, 251/2, 254/3,
+section 5 du chap. V, 273-274, 305,
 318/1;
 a. : 43/4, section 6 du chap. II, 76-91,
-paragraphes 1-2 de la section 2 du chap. III,
-120-126, 128, 162, 164/2-3, 165-185, 186/4,
-198, paragraphe 3 de la section 3 du chap. V,
-265, 275-290, 319
+paragraphes 1-2 de la section 2 du
+chap. III, 120-126, 128, 162, 164/2-3,
+165-185, 186/4, 198, paragraphe 3 de la
+section 3 du chap. V, 265, 275-290, 319
 20. n.t. : 233/1c
 21. n. : 7/4; n.t. : 1/2, 49/2
 22. n. : 235/2, 235/3; n.t. : 18/2
-23. n.t. : rectification selon 7C/1, B 2 05 (4, 5, 16,
-17, 18, 113, 130, 186, 236, 237, 266, 328,
-329, 330, 332, 335)
+23. n.t. : rectification selon 7C/1, B 2 05 (4,
+5, 16, 17, 18, 113, 130, 186, 236, 237,
+266, 328, 329, 330, 332, 335)
 24. n.t. : 329
-25. n.t. : rectification selon 7C/1, B 2 05 (3/2, 3/3,
-3/4, 4/1, 4/3, 6/1, 7/2, 7/4, 9, 18/4, 21/2, 28,
-30C/2, 30D/1, 30D/2, 30D/3, 51/2, 54/6,
-55/1c, 60/3, 63, 69, 102/1, 114/1, 116/3,
-146/1, 146/3, 147/1, 157/1, 159, 163/1, 208,
-215/1, 215/2, 218/1, 219/2, 227/2, 234, 235/2
-phr. 1, 235/2a, 235/2b, 248/2, 260/1, 266/1,
-266/2, 270/2, 308/2, 332/1, 333/1, 333/3)
-26. n.t. : rectification selon 7C/1, B 2 05 (17/2,
-186/6, 266/2, 328/1, 330/1)
+25. n.t. : rectification selon 7C/1, B 2 05 (3/2,
+3/3, 3/4, 4/1, 4/3, 6/1, 7/2, 7/4, 9, 18/4,
+21/2, 28, 30C/2, 30D/1, 30D/2, 30D/3,
+51/2, 54/6, 55/1c, 60/3, 63, 69, 102/1,
+114/1, 116/3, 146/1, 146/3, 147/1, 157/1,
+159, 163/1, 208, 215/1, 215/2, 218/1,
+219/2, 227/2, 234, 235/2 phr. 1, 235/2a,
+235/2b, 248/2, 260/1, 266/1, 266/2,
+270/2, 308/2, 332/1, 333/1, 333/3)
+26. n.t. : rectification selon 7C/1, B 2 05
+(17/2, 186/6, 266/2, 328/1, 330/1)
 27. n.t. : rectification selon 7C/1, B 2 05 (4/2,
 17/2, 186/6, 266/2, 328/1, 330/1, 335)
-28. n.t. : rectification selon 7C/1, B 2 05 (4/2,
-17/2, 186/6, 266/1, 266/2, 328/1, 330/1, 335)
-29. n.t. : 330/1
-30. n.t. : 328/2
-31. n.t. : Remplacement de « service d’inspection
-des chantiers » par « direction de l’inspectorat
 
 22.12.1993
 
@@ -2392,6 +2361,34 @@ des chantiers » par « direction de l’inspectorat
 
 03.09.2012
 
+silgeneve, 46
+
+rsGE L 5 05.03: Règlement sur les chantiers (RChant)
+28. n.t. : rectification selon 7C/1, B 2 05 (4/2,
+17/2, 186/6, 266/1, 266/2, 328/1, 330/1,
+335)
+29. n.t. : 330/1
+30. n.t. : 328/2
+31. n.t. : Remplacement de « service
+d’inspection des chantiers » par
+« direction de l’inspectorat de la
+construction » : 3/2, 3/3, 3/4, 4/1, 4/3,
+6/1, 7/2, 7/4, 9, 18/4, 21/2, 28, 30C/2,
+30D/1, 30D/2, 30D/3, 51/2, 54/6, 55/1c,
+60/3, 63, 69, 102/1, 114/1, 116/3, 146/1,
+146/3, 147/1, 157/1, 159, 163/1, 208,
+215/1, 215/2, 218/1, 219/2, 227/2, 234,
+235/2, 248/2, 260/1, 266/1, 266/2, 270/2,
+308/2, 332/1, 333/1, 333/3
+32. n.t. : rectification selon 7C/1, B 2 05 (4/2,
+17/2, 186/6, 266/2, 328/1, 330/1, 335)
+33. n.t. : rectification selon 7C/1, B 2 05
+(266/1)
+34. n.t. : rectification selon 7C/1, B 2 05
+(266/2, 328/1, 330/1)
+35. n.t. : 17/2, 330/1
+36. n.t. : 233, 234, 235, 240; a. : 239
+
 15.05.2014
 
 15.05.2014
@@ -2404,35 +2401,22 @@ des chantiers » par « direction de l’inspectorat
 01.07.2016
 22.04.2017
 
-silgeneve, 48
-
-rsGE L 5 05.03: Règlement sur les chantiers (RChant)
-de la construction » : 3/2, 3/3, 3/4, 4/1, 4/3,
-6/1, 7/2, 7/4, 9, 18/4, 21/2, 28, 30C/2, 30D/1,
-30D/2, 30D/3, 51/2, 54/6, 55/1c, 60/3, 63, 69,
-102/1, 114/1, 116/3, 146/1, 146/3, 147/1,
-157/1, 159, 163/1, 208, 215/1, 215/2, 218/1,
-219/2, 227/2, 234, 235/2, 248/2, 260/1, 266/1,
-266/2, 270/2, 308/2, 332/1, 333/1, 333/3
-32. n.t. : rectification selon 7C/1, B 2 05 (4/2,
-17/2, 186/6, 266/2, 328/1, 330/1, 335)
-33. n.t. : rectification selon 7C/1, B 2 05 (266/1)
-34. n.t. : rectification selon 7C/1, B 2 05 (266/2,
-328/1, 330/1)
-35. n.t. : 17/2, 330/1
-
 04.09.2018
 
 04.09.2018
 
 15.11.2018
+
+15.11.2018
+
 14.05.2019
 
-15.11.2018
 14.05.2019
 
 29.01.2020
+07.07.2021
 
 01.01.2020
+14.07.2021
 
-silgeneve, 49
+silgeneve, 47
