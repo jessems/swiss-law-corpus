@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "381.13"
 title: "Verordnung über Unterstützungsbeiträge für Bedürftige sowie Sozialberatung in Zusammenhang mit der Covid-19-Epidemie"
 lang: "de"
-version: "2021-04-15"
-source: "https://www.lexfind.ch/tolv/202100/de"
+version: "2021-07-14"
+source: "https://www.lexfind.ch/tolv/207652/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33439"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gesetzessammlung des Kantons St.Gallen
 Verordnung
 über Unterstützungsbeiträge für Bedürftige sowie Sozialberatung
 in Zusammenhang mit der Covid-19-Epidemie
-vom 30. März 2021 (Stand 15. April 2021)
+vom 30. März 2021 (Stand 14. Juli 2021)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -149,34 +149,46 @@ f) staatliche Covid-19-Beiträge;
 g) Covid-19-Beiträge von Hilfswerken.
 1
 
+Art. 8a*
+
+Berechnung bei mehreren im gleichen Haushalt lebenden Personen
+
+Bei mehreren im gleichen Haushalt lebenden Personen werden die anerkannten
+Ausgaben sowie die anrechenbaren Einnahmen zusammengerechnet:
+a) von Ehegatten sowie Kindern, die unter deren elterlicher Sorge oder Obhut
+stehen;
+b) der gesuchstellenden Person sowie Kindern, die unter deren elterlicher Sorge
+oder Obhut stehen.
+1
+
+Bei mehreren im gleichen Haushalt lebenden Personen, die nach Abs. 1 dieser
+Bestimmung nicht in die Berechnung der Unterstützungsleistungen eingeschlossen sind, gilt als anerkannte Ausgabe nach Art. 7 Bst. b dieses Erlasses der tatsächliche Mietzins geteilt durch die Anzahl aller im Haushalt lebenden Personen.
+2
+
 Art. 9
 
 Ausschluss
 
 Keinen Anspruch auf Unterstützungsbeiträge haben Personen:
 a) die Sozialhilfe beziehen oder einen Anspruch auf Sozialhilfe haben;
-b) die eine Rente nach der Bundesgesetzgebung über die Alters-, Hinterlassenenund Invalidenversicherung3 beziehen;
-c) deren Reinvermögen zum Zeitpunkt der Gesuchstellung Fr. 4'000.– für eine
-Einzelperson oder Fr. 8'000.– für ein Ehe- oder Konkubinatspaar übersteigt.
-Diese Werte erhöhen sich je Kind um Fr. 2'000.–, sie betragen jedoch höchstens Fr. 10'000.–.
 1
 
+3
+
+381.13
+b) die eine Rente nach der Bundesgesetzgebung über die Alters-, Hinterlassenenund Invalidenversicherung3 beziehen;
+c)* deren Reinvermögen zum Zeitpunkt der Gesuchstellung Fr. 4'000.– für eine
+Einzelperson oder Fr. 8'000.– für ein Ehepaar übersteigt. Diese Werte erhöhen
+sich je Kind um Fr. 2'000.–, sie betragen jedoch höchstens Fr. 10'000.–.
 Art. 10
 
 Höhe der Unterstützungsbeiträge
 
 Der Unterstützungsbeitrag wird unter Berücksichtigung von Art. 3 in Verbindung mit Art. 6 dieses Erlasses ausgerichtet und entspricht höchstens dem Betrag,
 um den die anerkannten Ausgaben die anrechenbaren Einnahmen in den zwölf
-Monaten vor Gesuchstellung übersteigen, sowie höchstens Fr. 10'000.– je Haushalt.
+Monaten vor Gesuchstellung übersteigen, sowie höchstens Fr. 10'000.– bei alleinlebenden Personen oder im Fall einer Zusammenrechnung nach Art. 8a dieses Erlasses.*
 1
 
-3
-
-SR 831.
-
-3
-
-381.13
 Art. 11
 
 Entscheid
@@ -211,9 +223,19 @@ Die politische Gemeinde informiert das Amt für Soziales jeweils per Ende Monat
 a) die Anzahl Sozialberatungen im Zusammenhang mit dem vorliegenden Erlass
 mit Angabe des Grunds;
 b) die Anzahl abgelehnter Gesuche;
-c) ihre Einschätzung bezüglich Wirksamkeit der Unterstützungsbeiträge und
-mögliche Anpassungen am geltenden System.
 2
+
+3
+
+4
+
+SR 831.
+
+381.13
+c)
+
+ihre Einschätzung bezüglich Wirksamkeit der Unterstützungsbeiträge und
+mögliche Anpassungen am geltenden System.
 
 Art. 14
 
@@ -234,13 +256,6 @@ a) verfügt die Rückerstattung;
 b) leitet dem Kanton zurückerhaltene Unterstützungsbeiträge weiter.
 2
 
-4
-
-4
-
-SR 220.
-
-381.13
 Art. 16
 
 Wirkungsüberprüfung
@@ -257,6 +272,22 @@ Finanzierung
 Die Finanzierung der Unterstützungsbeiträge erfolgt aus dem besonderen Eigenkapital.
 1
 
+Art. 18*
+
+Übergangsbestimmung des Nachtrags vom 29. Juni 2021
+
+Auf Gesuche für Unterstützungsbeiträge, die bei Vollzugsbeginn dieses Nachtrags hängig sind, werden die Bestimmungen dieses Erlasses in der Fassung gemäss Nachtrag angewendet.
+1
+
+Vorbehalten bleibt die Anwendung bisherigen Rechts, soweit die Anwendung
+des neuen Rechts für die Gesuchstellerin oder den Gesuchsteller mit wesentlichen
+Nachteilen verbunden ist.
+2
+
+4
+
+SR 220.
+
 5
 
 381.13
@@ -264,27 +295,73 @@ Die Finanzierung der Unterstützungsbeiträge erfolgt aus dem besonderen Eigenka
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Art. 8a
+Art. 9, Abs. 1, c)
+Art. 10, Abs. 1
+Art. 18
 
 Änderungstyp
 Grunderlass
+eingefügt
+geändert
+geändert
+eingefügt
 
 nGS-Fundstelle
 2021-031
+2021-063
+2021-063
+2021-063
+2021-063
 
-Erlassdatum Vollzugsbeginn
+Erlassdatum
 30.03.2021
+29.06.2021
+29.06.2021
+29.06.2021
+29.06.2021
+
+Vollzugsbeginn
 15.04.2021
+14.07.2021
+14.07.2021
+14.07.2021
+14.07.2021
+
+Änderungstyp
+Grunderlass
+eingefügt
+geändert
+geändert
+eingefügt
+
+nGS-Fundstelle
+2021-031
+2021-063
+2021-063
+2021-063
+2021-063
 
 * Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn Bestimmung
+Erlassdatum
 30.03.2021
-15.04.2021
-Erlass
+29.06.2021
+29.06.2021
+29.06.2021
+29.06.2021
 
 6
 
-Änderungstyp
-Grunderlass
+Vollzugsbeginn
+15.04.2021
+14.07.2021
+14.07.2021
+14.07.2021
+14.07.2021
 
-nGS-Fundstelle
-2021-031
+Bestimmung
+Erlass
+Art. 8a
+Art. 9, Abs. 1, c)
+Art. 10, Abs. 1
+Art. 18
