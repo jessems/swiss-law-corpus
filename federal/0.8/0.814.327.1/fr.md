@@ -4,8 +4,8 @@ sr: "0.814.327.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/512"
 title: "Décision 2012/2 du 4 mai 2012 relative à l'amendement du Protocole de 1999 à la Convention sur la pollution atmosphérique transfrontière à longue distance, relatif à la réduction de l'acidification, de l'eutrophisation et de l'ozone troposphérique (avec annexe)"
 lang: "fr"
-version: "2020-08-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/512/20200810/fr/xml/fedlex-data-admin-ch-eli-cc-2019-512-20200810-fr-xml-1.xml"
+version: "2021-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/512/20210715/fr/xml/fedlex-data-admin-ch-eli-cc-2019-512-20210715-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Instrument d’acceptation déposé par la Suisse le 24 juillet 2019
 
 Entrée en vigueur pour la Suisse le 22 octobre 2019
 
-(Etat le 10 août 2020)
+(Etat le 15 juillet 2021)
 
 Texte original
 
@@ -1543,7 +1543,7 @@ L’annexe VII est remplacée par le texte suivant:
 
 3. Les délais d’application des valeurs limites des COV dans les produits visés au par. 7 de l’art. 3 sont un an après la date d’entrée en vigueur du présent Protocole pour la Partie en question.
 
-4. Nonobstant les dispositions des par. 1, 2 et 3, mais sous réserve de celles du par. 5, une Partie à la Convention qui devient Partie au présent Protocole entre le 1<sup>er</sup> janvier 2013 et le 31 décembre 2019, peut déclarer, lors de sa ratification, acceptation ou approbation du présent Protocole ou de son adhésion à cet instrument, qu’elle prorogera certains ou la totalité des délais d’application des valeurs limites énoncés aux par. 2, 3, 5 et 7 de l’art. 3, comme suit:
+4. Nonobstant les dispositions des par. 1, 2 et 3, mais sous réserve de celles du par. 5, une Partie à la Convention qui devient Partie au présent Protocole entre le 1<sup>er</sup> janvier 2013 et le 31 décembre 2024[^14], peut déclarer, lors de sa ratification, acceptation ou approbation du présent Protocole ou de son adhésion à cet instrument, qu’elle prorogera certains ou la totalité des délais d’application des valeurs limites énoncés aux par. 2, 3, 5 et 7 de l’art. 3, comme suit:
 
 - a) pour les sources fixes existantes, jusqu’à quinze ans après la date d’entrée en vigueur du présent Protocole pour la Partie en question;
 - b) pour les carburants et les nouvelles sources mobiles, jusqu’à cinq ans après la date d’entrée en vigueur du présent Protocole pour la Partie en question;
@@ -1887,7 +1887,7 @@ Il est ajouté une nouvelle annexe X, libellée comme suit:
 - c) les Parties veillent à ce que figurent des dispositions relatives aux procédures applicables en cas de dysfonctionnement ou de panne du dispositif antipollution;
 - d) dans le cas d’une installation de combustion multicombustible dans laquelle deux combustibles ou plus sont utilisés simultanément, la VLE est déterminée en calculant la moyenne pondérée des VLE pour les différents combustibles, sur la base de la puissance thermique de chacun d’entre eux.
 
-7. Installations de combustion d’une puissance thermique nominale supérieure à 50 MW<sub>th</sub>[^14]:
+7. Installations de combustion d’une puissance thermique nominale supérieure à 50 MW<sub>th</sub>[^15]:
 
 Tableau 1
 
@@ -2384,4 +2384,5 @@ La Suisse déclare qu’elle n’a pas l’intention d’être liée par la proc
 [^11]: Le coefficient de conversion fixé par le Protocole actuel pour les valeurs limites (pour une teneur en oxygène de 5 %) est de 2,66 (16/6). Par conséquent, la valeur limite de: – 190 mg de NOx/m3 dans 15 % de O2 correspond à la limite de 500 mg de NOx/m3 dans 5 % de O2; – 95 mg de NOx/m3 dans 15 % de O2 correspond à 250 mg de NOx/m3 dans 5 % de O2; – 225 mg de NOx/m3 dans 15 % de O2 correspond à 600 mg de NOx/m3 dans 5 % de O2.
 [^12]: Les méthodes de calcul seront présentées dans un document d’orientation que l’Organe exécutif adoptera.
 [^13]: Conseil canadien des ministres de l’environnement.
-[^14]: La puissance thermique nominale de l’installation de combustion est la somme de la puissance de toutes les unités rattachées à une cheminée commune. Les unités isolées de moins de 15 MWth ne sont pas prises en considération lors du calcul de la puissance thermique nominale totale.
+[^14]: Nouveaux mots selon l’art. 1 de la D 2019/23 du 13 déc. 2019, en vigueur pour la Suisse depuis le 15 juil. 2021 (RO 2021 912).
+[^15]: La puissance thermique nominale de l’installation de combustion est la somme de la puissance de toutes les unités rattachées à une cheminée commune. Les unités isolées de moins de 15 MWth ne sont pas prises en considération lors du calcul de la puissance thermique nominale totale.

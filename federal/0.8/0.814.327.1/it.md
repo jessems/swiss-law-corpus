@@ -4,8 +4,8 @@ sr: "0.814.327.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/512"
 title: "Decisione 2012/2 del 4 maggio 2012 di modifica del Protocollo del 1999 alla Convenzione sull'inquinamento atmosferico transfrontaliero a grande distanza, relativo alla riduzione dell'acidificazione, dell'eutrofizzazione e dell'ozono troposferico (con all.)"
 lang: "it"
-version: "2020-08-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/512/20200810/it/xml/fedlex-data-admin-ch-eli-cc-2019-512-20200810-it-xml-1.xml"
+version: "2021-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/512/20210715/it/xml/fedlex-data-admin-ch-eli-cc-2019-512-20210715-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Accettata con strumento depositato dalla Svizzera il 24 luglio 2019
 
 Entrata in vigore per la Svizzera il 22 ottobre 2019
 
-(Stato 10 agosto 2020)
+(Stato 15 luglio 2021)
 
 Traduzione
 
@@ -1542,7 +1542,7 @@ Il testo dell’allegato VII è sostituito dal testo seguente:
 
 3. I valori limite di COV per i prodotti di cui all’articolo 3 paragrafo 7 devono essere applicati un anno dopo la data di entrata in vigore del presente protocollo per la parte in questione.
 
-4. In deroga ai punti 1, 2 e 3, ma fatto salvo il punto 5, una parte della Convenzione che diventi parte del presente protocollo tra il 1º gennaio 2013 e il 31 dicembre 2019, può dichiarare, all’atto della ratifica, accettazione, approvazione o dell’adesione al presente protocollo, che estenderà, in tutto o in parte, i termini per l’applicazione dei valori limite di cui all’articolo 3 paragrafi 2, 3, 5 e 7 come segue:
+4. In deroga ai punti 1, 2 e 3, ma fatto salvo il punto 5, una parte della Convenzione che diventi parte del presente protocollo tra il 1º gennaio 2013 e il 31 dicembre 2024[^12] può dichiarare, all’atto della ratifica, accettazione, approvazione o dell’adesione al presente protocollo, che estenderà, in tutto o in parte, i termini per l’applicazione dei valori limite di cui all’articolo 3 paragrafi 2, 3, 5 e 7 come segue:
 
 - a) fonti fisse esistenti: fino a quindici anni dopo l’entrata in vigore del presente protocollo per la parte interessata;
 - b) combustibili e nuove fonti mobili: fino a cinque anni dopo l’entrata in vigore del presente protocollo per la parte interessata;
@@ -1888,7 +1888,7 @@ Allegato X
 - c) le parti provvedono affinché vengano previste disposizioni relative alle procedure in caso di malfunzionamento o guasto degli impianti di abbattimento;
 - d) nel caso di impianti di combustione multicombustibile che comportano l’impiego simultaneo di due o più combustibili, i valori limite di emissione sono determinati come media ponderata dei valori limite di emissione pertinenti per ciascuno dei combustibili, sulla base della potenza termica fornita da ciascun combustibile.
 
-7. Impianti di combustione con una potenza termica nominale superiore a 50 MW<sub>th</sub>[^12]:
+7. Impianti di combustione con una potenza termica nominale superiore a 50 MW<sub>th</sub>[^13]:
 
 Tabella 1
 
@@ -2384,4 +2384,5 @@ La Svizzera dichiara che non intende essere vincolata dalla procedura di cui all
 [^9]: Il fattore di conversione dai valori limite nel protocollo attuale (al 5 % di tenore di ossigeno) è 2,66 (16/6). Pertanto, il valore limite di: – 190 mg/m3 al 15 % di O2 corrisponde a 500 mg/m3 al 5 % di O2; – 95 mg/m3 al 15 % di O2 corrisponde a 250 mg/m3 al 5 % di O2; – 225 mg/m3 al 15 % di O2 corrisponde a 600 mg/m3 al 5 % di O2.
 [^10]: I metodi di calcolo saranno illustrati in linee guida che l’Organo esecutivo adotterà.
 [^11]: Canadian Council of Ministers of the Environment.
-[^12]: La potenza termica nominale dell’impianto di combustione è calcolata come la somma della potenza di tutte le unità collegate a un camino comune. Le unità con potenza inferiore a 15 MWth non vengono prese in considerazione nel calcolo della potenza termica nominale totale.
+[^12]: Nuovo termine giusta l’art. 1 della Dec. 2019/23 del 13 dic. 2019, in vigore per la Svizzera dal 15 lug. 2021 (RU 2021 912).
+[^13]: La potenza termica nominale dell’impianto di combustione è calcolata come la somma della potenza di tutte le unità collegate a un camino comune. Le unità con potenza inferiore a 15 MWth non vengono prese in considerazione nel calcolo della potenza termica nominale totale.

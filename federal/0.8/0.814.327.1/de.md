@@ -4,8 +4,8 @@ sr: "0.814.327.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/512"
 title: "Beschluss 2012/2 vom 4. Mai 2012 zur Änderung des Protokolls von 1999 zum Übereinkommen über weiträumige grenzüberschreitende Luftverunreinigung, betreffend die Verringerung von Versauerung, Eutrophierung und bodennahem Ozon (mit Anhang)"
 lang: "de"
-version: "2020-08-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/512/20200810/de/xml/fedlex-data-admin-ch-eli-cc-2019-512-20200810-de-xml-1.xml"
+version: "2021-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/512/20210715/de/xml/fedlex-data-admin-ch-eli-cc-2019-512-20210715-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Annahmeurkunde von der Schweiz hinterlegt am 24. Juli 2019
 
 In Kraft getreten für die Schweiz am 22. Oktober 2019
 
-(Stand am 10. August 2020)
+(Stand am 15. Juli 2021)
 
 Übersetzung
 
@@ -1541,7 +1541,7 @@ Anhang VII erhält folgende Fassung:
 
 3. Die Fristen für die Anwendung der in Artikel 3 Absatz 7 aufgeführten Grenzwerte für VOCs in Produkten lauten ein Jahr nach dem Inkrafttreten dieses Protokolls für die betreffende Vertragspartei.
 
-4. Abweichend von den Absätzen 1, 2 und 3, aber vorbehaltlich des Absatzes 5, kann eine Vertragspartei des Übereinkommens, die zwischen dem 1. Januar 2013 und dem 31. Dezember 2019 Vertragspartei dieses Protokolls wird, bei der Ratifikation, Annahme oder Genehmigung dieses Protokolls oder beim Beitritt zu diesem Protokoll erklären, dass sie einzelne oder alle Fristen für die Anwendung der in Artikel 3 Absätze 2, 3, 5 und 7 aufgeführten Grenzwerte wie folgt verlängert:
+4. Abweichend von den Absätzen 1, 2 und 3, aber vorbehaltlich des Absatzes 5, kann eine Vertragspartei des Übereinkommens, die zwischen dem 1. Januar 2013 und dem 31. Dezember 2024[^12] Vertragspartei dieses Protokolls wird, bei der Ratifikation, Annahme oder Genehmigung dieses Protokolls oder beim Beitritt zu diesem Protokoll erklären, dass sie einzelne oder alle Fristen für die Anwendung der in Artikel 3 Absätze 2, 3, 5 und 7 aufgeführten Grenzwerte wie folgt verlängert:
 
 - a) für bestehende ortsfeste Quellen bis zu 15 Jahre nach dem Inkrafttreten dieses Protokolls für die betreffende Vertragspartei;
 - b) für Treibstoffe und neue mobile Quellen bis zu fünf Jahre nach dem Inkrafttreten des vorliegenden Protokolls für die betreffende Vertragspartei und
@@ -1887,7 +1887,7 @@ Anhang X
 - c) Die Vertragsparteien tragen dafür Sorge, dass geeignete Massnahmen für den Fall einer Betriebsstörung oder des Ausfalls der Abgasreinigungsanlage vorgesehen werden.
 - d) Im Falle von Mehrstofffeuerungsanlagen, die gleichzeitig mit zwei oder mehr Brennstoffen beschickt werden, wird der EGW auf der Grundlage der thermischen Nennleistung der einzelnen Brennstoffe als gewogener Durchschnitt der EGW der jeweiligen Brennstoffe bestimmt.
 
-7. Feuerungsanlagen mit einer thermischen Nennleistung von mehr als 50 MW<sub>th</sub>[^12]:
+7. Feuerungsanlagen mit einer thermischen Nennleistung von mehr als 50 MW<sub>th</sub>[^13]:
 
 Tabelle 1
 
@@ -2384,4 +2384,5 @@ Die Schweiz erklärt, dass sie nicht durch das in Artikel 13<sup>bis</sup> Absat
 [^9]: Der Umwandlungsfaktor dieses Protokolls für die Grenzwerte (bei 5 % Sauerstoffgehalt) beträgt 2,66 (16/6). Folglich entspricht der Grenzwert von – 190 mg/m3 bei 15 % O2 500 mg/m3 bei 5 % O2; – 95 mg/m3 bei 15 % O2 250 mg/m3 bei 5 % O2; – 225 mg/m3 bei 15 % O2 600 mg/m3 bei 5 % O2.
 [^10]: Die Berechnungsmethoden werden in Leitlinien beschrieben, die vom Exekutivorgan angenommen werden.
 [^11]: Canadian Council of Ministers of the Environment.
-[^12]: Die thermische Nennleistung der Feuerungsanlage wird als die Summe der Wärmeleistungen aller Anlagen berechnet, die an einen gemeinsamen Schornstein angeschlossen sind. Einzelne Anlagen unter 15 MWth bleiben bei der Berechnung der thermischen Gesamtnennleistung unberücksichtigt.
+[^12]: Worte gemäss Art. 1 des Beschlusses 2019/23 vom 13. Dez. 2019, in Kraft für die Schweiz am 15. Juli 2021 (AS 2021 912).
+[^13]: Die thermische Nennleistung der Feuerungsanlage wird als die Summe der Wärmeleistungen aller Anlagen berechnet, die an einen gemeinsamen Schornstein angeschlossen sind. Einzelne Anlagen unter 15 MWth bleiben bei der Berechnung der thermischen Gesamtnennleistung unberücksichtigt.
