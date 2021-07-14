@@ -4,8 +4,8 @@ sr: "0.814.327"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/54"
 title: "Protocole du 30 novembre 1999 à la Convention de 1979 sur la pollution atmosphérique transfrontière à longue distance, relatif à la réduction de l'acidification, de l'eutrophisation et de l'ozone troposphérique (avec annexes)"
 lang: "fr"
-version: "2019-10-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/54/20191022/fr/xml/fedlex-data-admin-ch-eli-cc-2006-54-20191022-fr-xml-1.xml"
+version: "2021-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/54/20210715/fr/xml/fedlex-data-admin-ch-eli-cc-2006-54-20210715-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 14 septembre 2005
 
 Entré en vigueur pour la Suisse le 13 décembre 2005
 
-(Etat le 22 octobre 2019)
+(Etat le 15 juillet 2021)
 
 Les Parties,
 
@@ -1633,7 +1633,7 @@ Annexe VII
 
 3. Les délais d’application des valeurs limites des COV dans les produits visés au par. 7 de l’art. 3 sont un an après la date d’entrée en vigueur du présent Protocole pour la Partie en question.
 
-4. Nonobstant les dispositions des par. 1, 2 et 3, mais sous réserve de celles du par. 5, une Partie à la Convention qui devient Partie au présent Protocole entre le 1<sup>er</sup> janvier 2013 et le 31 décembre 2019, peut déclarer, lors de sa ratification, acceptation ou approbation du présent Protocole ou de son adhésion à cet instrument, qu’elle prorogera certains ou la totalité des délais d’application des valeurs limites énoncés aux par. 2, 3, 5 et 7 de l’art. 3, comme suit:
+4. Nonobstant les dispositions des par. 1, 2 et 3, mais sous réserve de celles du par. 5, une Partie à la Convention qui devient Partie au présent Protocole entre le 1<sup>er</sup> janvier 2013 et le 31 décembre 2024, peut déclarer, lors de sa ratification, acceptation ou approbation du présent Protocole ou de son adhésion à cet instrument, qu’elle prorogera certains ou la totalité des délais d’application des valeurs limites énoncés aux par. 2, 3, 5 et 7 de l’art. 3, comme suit:
 
 - a) pour les sources fixes existantes, jusqu’à quinze ans après la date d’entrée en vigueur du présent Protocole pour la Partie en question;
 - b) pour les carburants et les nouvelles sources mobiles, jusqu’à cinq ans après la date d’entrée en vigueur du présent Protocole pour la Partie en question;
@@ -2462,7 +2462,7 @@ Champ d’application le 22 décembre 2017
 | Lettonie | 25 mai | 2004 | 17 mai | 2005 |
 | Lituanie | 2 avril | 2004 A | 17 mai | 2005 |
 | Luxembourg | 7 août | 2001 | 17 mai | 2005 |
-| Macédoine | 5 juin | 2014 A | 3 septembre | 2014 |
+| Macédoine du Nord | 5 juin | 2014 A | 3 septembre | 2014 |
 | Norvège | 30 janvier | 2002 | 17 mai | 2005 |
 | Pays-Bas* <sup>b</sup> | 5 février | 2004 | 17 mai | 2005 |
 | Portugal | 16 février | 2005 | 17 mai | 2005 |
