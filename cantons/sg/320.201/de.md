@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "320.201"
 title: "Kantonsratsbeschluss über die Übertragung der Spitalimmobilien"
 lang: "de"
-version: "2021-04-01"
-source: "https://www.lexfind.ch/tolv/200919/de"
+version: "2021-07-15"
+source: "https://www.lexfind.ch/tolv/207663/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17292"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Kantonsratsbeschluss
 über die Übertragung der Spitalimmobilien
-vom 1. März 2016 (Stand 1. April 2021)
+vom 1. März 2016 (Stand 15. Juli 2021)
 
 Der Kantonsrat
 beschliesst:1
@@ -77,7 +77,7 @@ c) Kantonsratsbeschluss über die Erneuerung und Erweiterung des Spitals Grabs
 vom 30. November 2014;
 d) Kantonsratsbeschluss über die Erneuerung und Erweiterung des Spitals Linth
 (2. Etappe) vom 30. November 2014;
-e) Kantonsratsbeschluss über die Erneuerung und Erweiterung des Spitals Wattwil vom 30. November 2014;
+e)* …
 f) Kantonsratsbeschluss über den Umbau und die Erweiterung des Spitals Wil
 (Notfall, Labor und Verwaltung) vom 27. Januar 2015.
 1
@@ -121,39 +121,55 @@ Grundstücke an die Spitalanlagengesellschaften resultiert, wird dem freien Eige
 Bestimmung
 Erlass
 Ziff. 4, Abs. 1, b)
+Ziff. 4, Abs. 1, e)
 
 Änderungstyp
 Grunderlass
+aufgehoben
 aufgehoben
 
 nGS-Fundstelle
 2017-005
 2021-027
+2021-059
 
-Erlassdatum Vollzugsbeginn
+Erlassdatum
 01.03.2016
-01.01.2017
 02.02.2021
+13.06.2021
+
+Vollzugsbeginn
+01.01.2017
 01.04.2021
+15.07.2021
+
+Änderungstyp
+Grunderlass
+aufgehoben
+aufgehoben
+
+nGS-Fundstelle
+2017-005
+2021-027
+2021-059
 
 * Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn Bestimmung
+Erlassdatum
 01.03.2016
-01.01.2017
-Erlass
 02.02.2021
-01.04.2021
-Ziff. 4, Abs. 1, b)
+13.06.2021
 
 4
 
-Änderungstyp
-Grunderlass
-aufgehoben
+Vollzugsbeginn
+01.01.2017
+01.04.2021
+15.07.2021
 
-nGS-Fundstelle
-2017-005
-2021-027
+Bestimmung
+Erlass
+Ziff. 4, Abs. 1, b)
+Ziff. 4, Abs. 1, e)
 
 320.201
 Anhang
