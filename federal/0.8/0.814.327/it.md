@@ -4,8 +4,8 @@ sr: "0.814.327"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/54"
 title: "Protocollo del 30 novembre 1999 alla Convenzione sull'inquinamento atmosferico transfrontaliero a grande distanza, del 1979, relativo alla riduzione dell'acidificazione, dell'eutrofizzazione e dell'ozono troposferico (con all.)"
 lang: "it"
-version: "2019-10-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/54/20191022/it/xml/fedlex-data-admin-ch-eli-cc-2006-54-20191022-it-xml-1.xml"
+version: "2021-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/54/20210715/it/xml/fedlex-data-admin-ch-eli-cc-2006-54-20210715-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Ratificato con strumenti depositati dalla Svizzera il 14 settembre 2005
 
 Entrato in vigore per la Svizzera il 13 dicembre 2005
 
-(Stato 22 ottobre 2019)
+(Stato 15 luglio 2021)
 
 Le Parti,
 
@@ -1630,7 +1630,7 @@ Allegato VII
 
 3. I valori limite di COV per i prodotti di cui all’articolo 3 paragrafo 7 devono essere applicati un anno dopo la data di entrata in vigore del presente protocollo per la parte in questione.
 
-4. In deroga ai punti 1, 2 e 3, ma fatto salvo il punto 5, una parte della Convenzione che diventi parte del presente protocollo tra il 1º gennaio 2013 e il 31 dicembre 2019, può dichiarare, all’atto della ratifica, accettazione, approvazione o dell’adesione al presente protocollo, che estenderà, in tutto o in parte, i termini per l’applicazione dei valori limite di cui all’articolo 3 paragrafi 2, 3, 5 e 7 come segue:
+4. In deroga ai punti 1, 2 e 3, ma fatto salvo il punto 5, una parte della Convenzione che diventi parte del presente protocollo tra il 1º gennaio 2013 e il 31 dicembre 2024, può dichiarare, all’atto della ratifica, accettazione, approvazione o dell’adesione al presente protocollo, che estenderà, in tutto o in parte, i termini per l’applicazione dei valori limite di cui all’articolo 3 paragrafi 2, 3, 5 e 7 come segue:
 
 - a) fonti fisse esistenti: fino a quindici anni dopo l’entrata in vigore del presente protocollo per la parte interessata;
 - b) combustibili e nuove fonti mobili: fino a cinque anni dopo l’entrata in vigore del presente protocollo per la parte interessata;
@@ -2456,7 +2456,7 @@ Campo d’applicazione il 22 dicembre 2017
 | Lettonia | 25 maggio | 2004 | 17 maggio | 2005 |
 | Lituania | 2 aprile | 2004 A | 17 maggio | 2005 |
 | Lussemburgo | 7 agosto | 2001 | 17 maggio | 2005 |
-| Macedonia | 1° novembre | 2010 A | 30 gennaio | 2011 |
+| Macedonia del Nord | 1° novembre | 2010 A | 30 gennaio | 2011 |
 | Norvegia | 30 gennaio | 2002 | 17 maggio | 2005 |
 | Paesi Bassi<sup>*</sup> <sup>b</sup> | 5 febbraio | 2004 | 17 maggio | 2005 |
 | Portogallo | 16 febbraio | 2005 | 17 maggio | 2005 |

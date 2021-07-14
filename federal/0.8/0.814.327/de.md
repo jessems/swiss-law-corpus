@@ -4,8 +4,8 @@ sr: "0.814.327"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/54"
 title: "Protokoll vom 30. November 1999 zum Übereinkommen von 1979 über weiträumige grenzüberschreitende Luftverunreinigung, betreffend die Verringerung von Versauerung, Eutrophierung und bodennahem Ozon (mit Anhängen)"
 lang: "de"
-version: "2019-10-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/54/20191022/de/xml/fedlex-data-admin-ch-eli-cc-2006-54-20191022-de-xml-1.xml"
+version: "2021-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/54/20210715/de/xml/fedlex-data-admin-ch-eli-cc-2006-54-20210715-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Ratifikationsurkunde von der Schweiz hinterlegt am 14. September 2005
 
 In Kraft getreten für die Schweiz am 13. Dezember 2005
 
-(Stand am 22. Oktober 2019)
+(Stand am 15. Juli 2021)
 
 Die Vertragsparteien,
 
@@ -1640,7 +1640,7 @@ Anhang VII
 
 3. Die Fristen für die Anwendung der in Artikel 3 Absatz 7 aufgeführten Grenzwerte für VOCs in Produkten lauten ein Jahr nach dem Inkrafttreten dieses Protokolls für die betreffende Vertragspartei.
 
-4. Abweichend von den Absätzen 1, 2 und 3, aber vorbehaltlich des Absatzes 5, kann eine Vertragspartei des Übereinkommens, die zwischen dem 1. Januar 2013 und dem 31. Dezember 2019 Vertragspartei dieses Protokolls wird, bei der Ratifikation, Annahme oder Genehmigung dieses Protokolls oder beim Beitritt zu diesem Protokoll erklären, dass sie einzelne oder alle Fristen für die Anwendung der in Artikel 3 Absätze 2, 3, 5 und 7 aufgeführten Grenzwerte wie folgt verlängert:
+4. Abweichend von den Absätzen 1, 2 und 3, aber vorbehaltlich des Absatzes 5, kann eine Vertragspartei des Übereinkommens, die zwischen dem 1. Januar 2013 und dem 31. Dezember 2024 Vertragspartei dieses Protokolls wird, bei der Ratifikation, Annahme oder Genehmigung dieses Protokolls oder beim Beitritt zu diesem Protokoll erklären, dass sie einzelne oder alle Fristen für die Anwendung der in Artikel 3 Absätze 2, 3, 5 und 7 aufgeführten Grenzwerte wie folgt verlängert:
 
 - a) für bestehende ortsfeste Quellen bis zu 15 Jahre nach dem Inkrafttreten dieses Protokolls für die betreffende Vertragspartei;
 - b) für Treibstoffe und neue mobile Quellen bis zu fünf Jahre nach dem Inkrafttreten des vorliegenden Protokolls für die betreffende Vertragspartei und
