@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 162.110"
 title: "Personalreglement"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20162.110/versions/5095/show_as_json"
+version: "2021-07-15"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20162.110/versions/5300/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4957"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ RiE 162.110
 
 Personalreglement
 
-Vom 16. Juli 2002 (Stand 1. Januar 2021)
+Vom 16. Juli 2002 (Stand 15. Juli 2021)
 
 Der Gemeinderat Riehen
 
@@ -407,8 +407,12 @@ erlässt gestützt auf § 49 der Personalordnung vom 24. April 2002[^1] folgende
 - b) \* Geburt eines Kindes: 10 Tage für den Vater und 5 Tage für die eingetragene Partnerin
 - c) \* Adoption eines Kindes: 5 Tage
 - d) \* Todesfall naher Angehöriger oder vergleichbar nahestehender Personen: bis zu 4 Tagen
-- e) \* Erkrankung von Angehörigen, sofern es an der notwendigen Betreuung fehlt: bis zu 3 Tagen
+- e) \* Betreuung von nahen Angehörigen mit gesundheitlicher Beeinträchtigung bis zu 3 Tagen pro Ereignis; ausser bei der Betreuung der eigenen Kinder beträgt der Betreuungsurlaub höchstens zehn Tage pro Kalenderjahr
 - f) \* Wohnungswechsel: 1 Tag
+
+<sup>3</sup> Als nahe Angehörige im Sinne dieses Reglements gelten alle Verwandten in auf- und absteigender Linie und die Geschwister sowie die Ehegattin bzw. der Ehegatte, die eingetragene Partnerin bzw. der eingetragene Partner, die Person, mit welcher eine faktische Lebensgemeinschaft geführt wird, und die Schwiegereltern. Als Kinder gelten diejenigen Personen, zu denen ein Kindesverhältnis im zivilrechtlichen Sinne besteht. \*
+
+<sup>4</sup> In begründeten Fällen kann die Anstellungsinstanz ausnahmsweise von der Mitarbeiterin bzw. dem Mitarbeiter einen Nachweis für den Urlaubsgrund verlangen. \*
 
 ###### § 37 Weiterbildung
 
@@ -509,6 +513,22 @@ erlässt gestützt auf § 49 der Personalordnung vom 24. April 2002[^1] folgende
 <sup>3</sup> Bezieht ein Mitarbeiter einen Vaterschaftsurlaub gemäss § 36 Abs. 2 lit. b, dürfen die Ferien nicht gekürzt werden.
 
 <sup>4</sup> Kündigt die Arbeitgeberin das Arbeitsverhältnis und hat der Mitarbeiter vor Ende des Arbeitsverhältnisses Anspruch auf einen Vaterschaftsurlaub nach § 36 Abs. 2 lit. b, wird die Kündigungsfrist um die noch nicht bezogenen Urlaubstage verlängert.
+
+###### § 46b \* Betreuungsurlaub für die Pflege schwer beeinträchtigter Kinder
+
+<sup>1</sup> Hat eine Mitarbeiterin oder ein Mitarbeiter Anspruch auf eine Betreuungsentschädigung nach den Art. 16n–16s des Bundesgesetzes über den Erwerbsersatz für Dienstleistende, bei Mutterschaft und bei Vaterschaft (Erwerbsersatzgesetz, EOG) vom 25. September 1952, weil ihr oder sein Kind wegen Krankheit oder Unfall gesundheitlich schwer beeinträchtigt ist, so hat sie oder er Anspruch auf einen Betreuungsurlaub von höchstens 14 Wochen.
+
+<sup>2</sup> Der Betreuungsurlaub ist innerhalb einer Rahmenfrist von 18 Monaten zu beziehen. Die Rahmenfrist beginnt mit dem Tag, für den das erste Taggeld bezogen wird.
+
+<sup>3</sup> Sind beide Eltern berufstätig, so hat jeder Elternteil Anspruch auf einen Betreuungsurlaub von höchstens sieben Wochen. Sie können eine abweichende Aufteilung des Urlaubs wählen.
+
+<sup>4</sup> Der Urlaub kann am Stück oder tageweise bezogen werden.
+
+<sup>5</sup> Die Anstellungsinstanz und die bzw. der Vorgesetzte sind unverzüglich über die Modalitäten des Urlaubsbezugs sowie über Änderungen zu informieren.
+
+<sup>6</sup> Die Ferien dürfen nicht gekürzt werden, wenn eine Mitarbeiterin oder ein Mitarbeiter einen Betreuungsurlaub bezieht.
+
+<sup>7</sup> Solange der Anspruch auf Betreuungsurlaub besteht, darf die Arbeitgeberin das Arbeitsverhältnis nicht kündigen, längstens aber während sechs Monaten ab dem Tag, an dem die Rahmenfrist zu laufen beginnt.
 
 # VII. Nebenbeschäftigung
 
@@ -824,6 +844,10 @@ KB 24.07.2002
 | 15.12.2020 | 01.01.2021 | § 36 Abs. 2, lit. b) | geändert | KB 19.12.2020 |
 | 15.12.2020 | 01.01.2021 | § 42 Abs. 4 | eingefügt | KB 19.12.2020 |
 | 15.12.2020 | 01.01.2021 | § 46a | eingefügt | KB 19.12.2020 |
+| 06.07.2021 | 15.07.2021 | § 36 Abs. 2, lit. e) | geändert | KB 10.07.2021 |
+| 06.07.2021 | 15.07.2021 | § 36 Abs. 3 | eingefügt | KB 10.07.2021 |
+| 06.07.2021 | 15.07.2021 | § 36 Abs. 4 | eingefügt | KB 10.07.2021 |
+| 06.07.2021 | 15.07.2021 | § 46b | eingefügt | KB 10.07.2021 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -881,7 +905,10 @@ KB 24.07.2002
 | § 36 Abs. 2, lit. c) | 09.12.2008 | 01.01.2009 | geändert | - |
 | § 36 Abs. 2, lit. d) | 09.12.2008 | 01.01.2009 | geändert | - |
 | § 36 Abs. 2, lit. e) | 09.12.2008 | 01.01.2009 | geändert | - |
+| § 36 Abs. 2, lit. e) | 06.07.2021 | 15.07.2021 | geändert | KB 10.07.2021 |
 | § 36 Abs. 2, lit. f) | 09.12.2008 | 01.01.2009 | eingefügt | - |
+| § 36 Abs. 3 | 06.07.2021 | 15.07.2021 | eingefügt | KB 10.07.2021 |
+| § 36 Abs. 4 | 06.07.2021 | 15.07.2021 | eingefügt | KB 10.07.2021 |
 | § 37 Abs. 4 | 23.12.2014 | 01.01.2015 | geändert | - |
 | § 37 Abs. 5 | 09.12.2008 | 01.01.2009 | geändert | - |
 | § 38 | 09.12.2008 | 01.01.2009 | totalrevidiert | - |
@@ -892,6 +919,7 @@ KB 24.07.2002
 | § 45a | 17.12.2013 | 29.12.2013 | eingefügt | - |
 | § 46 | 09.12.2008 | 01.01.2009 | totalrevidiert | - |
 | § 46a | 15.12.2020 | 01.01.2021 | eingefügt | KB 19.12.2020 |
+| § 46b | 06.07.2021 | 15.07.2021 | eingefügt | KB 10.07.2021 |
 | § 51 Abs. 2 | 23.12.2014 | 01.01.2015 | geändert | - |
 | § 51a | 23.12.2014 | 01.01.2015 | totalrevidiert | - |
 | § 51b | 09.12.2008 | 01.01.2009 | eingefügt | - |
