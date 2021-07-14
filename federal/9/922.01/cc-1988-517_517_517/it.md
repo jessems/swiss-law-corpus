@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/517_517_517"
 title: "Ordinanza del 29 febbraio 1988 sulla caccia e la protezione dei mammiferi e degli uccelli selvatici (Ordinanza sulla caccia, OCP)"
 short: "OCP"
 lang: "it"
-version: "2018-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/517_517_517/20180301/it/xml/fedlex-data-admin-ch-eli-cc-1988-517_517_517-20180301-it-xml-1.xml"
+version: "2021-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/517_517_517/20210715/it/xml/fedlex-data-admin-ch-eli-cc-1988-517_517_517-20210715-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla caccia e la protezione dei mammiferi <br>e degli uccelli selv
 
 (Ordinanza sulla caccia, OCP)
 
-del 29 febbraio 1988 (Stato 1° marzo 2018)
+del 29 febbraio 1988 (Stato 15 luglio 2021)
 
 Il Consiglio federale svizzero,
 
@@ -135,15 +135,19 @@ Nella loro istanza, i Cantoni indicano all’UFAM:
 
 ###### Art. 4<sup>bis</sup>[^20] Regolazione del lupo
 
-<sup>1</sup> L’abbattimento di lupi secondo l’articolo 4 capoverso 1 è autorizzato unicamente in branchi di lupi riprodottisi con successo durante l’anno in cui è effettuata la regolazione. È ammesso l’abbattimento di un numero di lupi non superiore alla metà dei cuccioli nati nel corso dell’anno. I genitori vanno risparmiati.
+<sup>1</sup> I lupi di un branco possono essere regolati solo se il branco interessato si è riprodotto con successo nell’anno in cui è stata autorizzata la regolazione. La regolazione avviene abbattendo giovani animali. Può essere abbattuto al massimo un numero di lupi non superiore alla metà dei cuccioli nati nell’anno in questione.[^21]
 
-<sup>2</sup> In caso di danni ad animali da reddito, la regolazione è autorizzata se nell’areale abituale di attività di un branco di lupi riprodottosi con successo sono stati uccisi almeno 15 animali da reddito nell’arco di quattro mesi. Per valutare i danni è applicabile per analogia l’articolo 9<sup>bis</sup> capoversi 3 e 4.
+<sup>1bis</sup> Nel quadro della regolazione di cui al capoverso 1, da novembre a gennaio può essere abbattuto, in via eccezionale, anche un genitore che risulta essere particolarmente dannoso. Segnatamente, un genitore è considerato particolarmente dannoso se nell’arco di diversi anni causa annualmente almeno i due terzi dei danni di cui al capoverso 2.[^22]
+
+<sup>1ter</sup> L’abbattimento dei lupi deve avvenire, per quanto possibile, in prossimità di insediamenti o di greggi e mandrie di animali da reddito.[^23]
+
+<sup>2</sup> In caso di danni ad animali da reddito, la regolazione è autorizzata se nell’areale abituale di attività di un branco di lupi riprodottosi con successo sono stati uccisi almeno dieci animali da reddito nell’arco di quattro mesi.[^24] Per valutare i danni è applicabile per analogia l’articolo 9<sup>bis</sup> capoversi 3 e 4.
 
 <sup>3</sup> In caso di grave pericolo per l’uomo, la regolazione è autorizzata se lupi appartenenti a un branco si aggirano regolarmente e spontaneamente all’interno o nelle immediate vicinanze di insediamenti mostrandosi aggressivi o troppo poco timorosi nei confronti dell’uomo.
 
 <sup>4</sup> Le autorizzazioni di abbattimento devono essere limitate all’areale abituale di attività del branco di lupi. Devono essere rilasciate entro il 31 dicembre dell’anno in questione e la loro validità non può andare oltre il 31 marzo dell’anno successivo.
 
-###### Art. 4<sup>ter</sup>[^21] Zone di tranquillità per la selvaggina
+###### Art. 4<sup>ter</sup>[^25] Zone di tranquillità per la selvaggina
 
 <sup>1</sup> Se necessario per proteggere sufficientemente i mammiferi e gli uccelli selvatici dai disturbi provocati dalle attività ricreative e dal turismo, i Cantoni hanno facoltà di definire zone di tranquillità per la selvaggina e i percorsi e sentieri utilizzabili al loro interno.
 
@@ -178,7 +182,7 @@ Chi vuole imbalsamare un animale delle seguenti specie protette deve dichiararlo
 
 <sup>5</sup> Il commercio a scopo lucrativo di animali protetti imbalsamati e la pubblicità relativa sono vietati. I Cantoni possono prevedere eccezioni per il commercio di vecchi prodotti imbalsamati restaurati.
 
-###### Art. 6[^22] Tenuta in cattività e cura di animali protetti
+###### Art. 6[^26] Tenuta in cattività e cura di animali protetti
 
 <sup>1</sup> L’autorizzazione di tenere in cattività e curare animali protetti è accordata solamente se è provato che l’acquisto, la tenuta in cattività o la cura degli animali soddisfano la legislazione sulla protezione degli animali nonché sulla caccia e la conservazione delle specie.
 
@@ -186,7 +190,7 @@ Chi vuole imbalsamare un animale delle seguenti specie protette deve dichiararlo
 
 <sup>3</sup> Se necessario e previa consultazione dell’Ufficio federale della sicurezza alimentare e di veterinaria (USAV), l’UFAM emana direttive sulla cura di animali protetti.
 
-###### Art. 6<sup>bis</sup>[^23] Tenuta in cattività di rapaci per falconeria
+###### Art. 6<sup>bis</sup>[^27] Tenuta in cattività di rapaci per falconeria
 
 <sup>1</sup>
 
@@ -212,9 +216,9 @@ I rapaci in cattività per falconeria possono essere tenuti:
 
 <sup>1</sup> È vietato offrire e vendere animali vivi delle specie protette. Sono eccettuati gli animali nati in cattività per i quali esiste un attestato di allevamento oppure che sono adeguatamente contrassegnati nonché gli stambecchi catturati giusta l’articolo 4 capoverso 4.
 
-<sup>2</sup> Sono fatte salve le disposizioni dell’ordinanza del 4 settembre 2013<sup>[^24]</sup> sulla circolazione delle specie di fauna e di flora protette relative all’importazione, al transito e all’esportazione.[^25]
+<sup>2</sup> Sono fatte salve le disposizioni dell’ordinanza del 4 settembre 2013<sup>[^28]</sup> sulla circolazione delle specie di fauna e di flora protette relative all’importazione, al transito e all’esportazione.[^29]
 
-###### Art. 8[^26] Messa in libertà di animali indigeni
+###### Art. 8[^30] Messa in libertà di animali indigeni
 
 <sup>1</sup>
 
@@ -228,7 +232,7 @@ Il Dipartimento può, con l’approvazione dei Cantoni interessati, autorizzare 
 
 <sup>3</sup> Gli animali messi in libertà devono essere marcati e annunciati (art. 13 cpv. 4).
 
-###### Art. 8<sup>bis</sup>[^27] Gestione di animali non indigeni
+###### Art. 8<sup>bis</sup>[^31] Gestione di animali non indigeni
 
 <sup>1</sup> Non possono essere messi in libertà animali che non appartengono alla diversità delle specie indigene.
 
@@ -240,7 +244,7 @@ Il Dipartimento può, con l’approvazione dei Cantoni interessati, autorizzare 
 
 Sono competenti:
 
-- a. per l’autorizzazione di importazione: l’Ufficio federale della sicurezza alimentare e di veterinaria[^28], previa approvazione dell’UFAM;
+- a. per l’autorizzazione di importazione: l’Ufficio federale della sicurezza alimentare e di veterinaria[^32], previa approvazione dell’UFAM;
 - b. per l’autorizzazione di detenzione: le autorità cantonali.
 
 <sup>5</sup> I Cantoni prendono provvedimenti affinché gli effettivi degli animali di cui al capoverso 1 ritornati allo stato selvatico siano regolati e non si propaghino; nella misura del possibile, li allontanano se minacciano la diversità delle specie indigene. Essi ne informano l’UFAM. Per quanto necessario, l’UFAM coordina detti provvedimenti.
@@ -249,11 +253,11 @@ Sono competenti:
 
 ###### Art. 9 Misure di autodifesa contro gli animali di specie protette
 
-<sup>1</sup> Possono essere prese misure di autodifesa contro gli animali delle seguenti specie: stornelli e merli.[^29]
+<sup>1</sup> Possono essere prese misure di autodifesa contro gli animali delle seguenti specie: stornelli e merli.[^33]
 
 <sup>2</sup> I Cantoni designano i mezzi autorizzati e determinano chi può prendere misure di autodifesa, in quale regione e in quale momento.
 
-###### Art. 9<sup>bis</sup>[^30] Misure contro singoli lupi
+###### Art. 9<sup>bis</sup>[^34] Misure contro singoli lupi
 
 <sup>1</sup> Il Cantone può rilasciare un’autorizzazione di abbattimento per singoli lupi che causano danni rilevanti ad animali da reddito.
 
@@ -261,38 +265,38 @@ Sono competenti:
 
 Un danno ad animali da reddito causato da un singolo lupo è considerato rilevante se nel suo areale abituale di attività:
 
-- a. sono uccisi almeno 35 animali da reddito nell’arco di quattro mesi;
-- b. sono uccisi almeno 25 animali da reddito nell’arco di un mese; o
-- c. sono uccisi almeno 15 animali da reddito dopo che l’anno precedente erano già stati registrati danni causati da lupi.
+- a. sono uccisi almeno 25 animali da reddito nell’arco di quattro mesi;
+- b. sono uccisi almeno 15 animali da reddito nell’arco di un mese; o
+- c. sono uccisi almeno 10 animali da reddito nell’arco di quattro mesi dopo che in passato erano già stati registrati danni causati da lupi.[^35]
 
-<sup>3</sup> Per valutare il danno di cui al capoverso 2 non sono considerati gli animali da reddito che sono uccisi in una regione in cui, malgrado precedenti danni causati da lupi, non è stata adottata alcuna misura di protezione ragionevolmente esigibile.
+<sup>3</sup> In caso di bovini, equini e camelidi del nuovo mondo si ha un danno rilevante quando un singolo lupo uccide nell’arco di quattro mesi almeno due animali da reddito.[^36]
 
-<sup>4</sup> In caso di danni a bovini o equini, il numero minimo di animali da reddito uccisi di cui al capoverso 2 può essere ridotto adeguatamente.
+<sup>4</sup> Per valutare il danno di cui ai capoversi 2 lettera c e 3 non sono considerati gli animali da reddito che sono uccisi in una zona in cui, malgrado i danni risalenti a più di quattro mesi prima, non è stata adottata alcuna misura di protezione ragionevolmente esigibile di cui all’articolo 10<sup>quinquies</sup>.[^37]
 
 <sup>5</sup> I danni verificatisi sul territorio di due o più Cantoni devono essere valutati in modo coordinato dai Cantoni interessati.
 
 <sup>6</sup> L’autorizzazione di abbattimento deve servire a prevenire altri danni ad animali da reddito. La sua validità deve essere limitata a un massimo di 60 giorni e a un perimetro di abbattimento adeguato. Quest’ultimo corrisponde al perimetro dell’alpeggio, se al suo interno non può essere adottata alcuna misura di protezione ragionevolmente esigibile.
 
-###### Art. 10[^31] Risarcimento e prevenzione dei danni
+###### Art. 10[^38] Risarcimento e prevenzione dei danni
 
 <sup>1</sup>
 
 La Confederazione paga ai Cantoni le seguenti indennità per il risarcimento di danni causati dalla selvaggina:
 
-- a.[^32] l’80 per cento dei costi dovuti a danni causati da linci, orsi, lupi e sciacalli dorati;
+- a.[^39] l’80 per cento dei costi dovuti a danni causati da linci, orsi, lupi e sciacalli dorati;
 - b. il 50 per cento dei costi dovuti a danni causati da castori, lontre e aquile.
 
 <sup>2</sup> I Cantoni determinano l’entità e la causa dei danni da selvaggina.
 
 <sup>3</sup> La Confederazione partecipa al risarcimento solamente se i Cantoni si assumono i costi rimanenti.
 
-<sup>4</sup> La Confederazione promuove misure per prevenire danni causati da linci, orsi, lupi e sciacalli dorati.[^33]
+<sup>4</sup> La Confederazione promuove misure per prevenire danni causati da linci, orsi, lupi e sciacalli dorati.[^40]
 
-<sup>5</sup> L’UFAM può ordinare misure contro castori, lontre e aquile che causano danni rilevanti.[^34]
+<sup>5</sup> L’UFAM può ordinare misure contro castori, lontre e aquile che causano danni rilevanti.[^41]
 
-<sup>6</sup> ...[^35]
+<sup>6</sup> ...[^42]
 
-###### Art. 10<sup>bis</sup>[^36] Strategie di tutela di singole specie animali
+###### Art. 10<sup>bis</sup>[^43] Strategie di tutela di singole specie animali
 
 L’UFAM elabora strategie di tutela delle specie animali di cui all’articolo 10 capoverso 1, che definiscano segnatamente principi concernenti:
 
@@ -301,20 +305,28 @@ L’UFAM elabora strategie di tutela delle specie animali di cui all’articolo 
 - c. la promozione di misure di prevenzione;
 - d. l’accertamento di danni e di pericoli;
 - e. il risarcimento di misure di prevenzione e di danni;
-- f.[^37] la dissuasione, la cattura o, sempreché non già disciplinato agli articoli 4<sup>bis</sup> e 9<sup>bis</sup>, l’abbattimento, in particolare in base all’entità dei danni e dei pericoli, il perimetro delle misure nonché la consultazione preliminare dell’UFAM in caso di misure contro singoli orsi o linci;
+- f.[^44] la dissuasione, la cattura o, sempreché non già disciplinato agli articoli 4<sup>bis</sup> e 9<sup>bis</sup>, l’abbattimento, in particolare in base all’entità dei danni e dei pericoli, il perimetro delle misure nonché la consultazione preliminare dell’UFAM in caso di misure contro singoli orsi o linci;
 - g. il coordinamento internazionale e intercantonale delle misure;
 - h. il coordinamento di misure secondo la presente ordinanza con misure di altri settori ambientali.
 
-###### Art. 10<sup>ter</sup>[^38] Prevenzione dei danni causati dai grandi predatori
+###### Art. 10<sup>ter</sup>[^45] Prevenzione dei danni causati dai grandi predatori
 
 <sup>1</sup>
 
-Per prevenire i danni causati dai grandi predatori agli animali da reddito, l’UFAM promuove le misure seguenti:
+Per prevenire i danni causati dai grandi predatori agli animali da reddito, l’UFAM partecipa nella misura dell’80 per cento ai costi calcolati forfettariamente delle misure seguenti:
 
-- a. l’allevamento, l’addestramento, la tenuta e l’impiego di cani da protezione del bestiame;
-- b. la protezione degli alveari mediante recinzioni elettriche.
+- a. allevamento, addestramento, tenuta e impiego di cani da protezione del bestiame che soddisfano i requisiti di cui all’articolo 10<sup>quater</sup> capoverso 2;
+- b. elettrificazione di recinzioni di pascoli per la protezione dai grandi predatori;
+- c. recinzioni elettriche per la protezione degli alveari dagli orsi;
+- d. altre misure adottate dai Cantoni d’intesa con l’UFAM, se le misure di cui alle lettere a–c non sono sufficienti o adeguate.[^46]
 
-<sup>2</sup> Se le misure di cui al capoverso 1 non sono sufficienti o adeguate, l’UFAM può promuovere misure supplementari dei Cantoni per proteggere il bestiame e le api.
+<sup>2</sup>
+
+L’UFAM può partecipare al massimo nella misura dell’80 per cento ai costi delle seguenti attività dei Cantoni:
+
+- a. la pianificazione regionale degli alpeggi per ovini e caprini come base per la protezione del bestiame;
+- b. la pianificazione per separare gli itinerari per mountain-bike e i sentieri escursionistici dalla zona d’impiego dei cani da protezione del bestiame di cui al capoverso 1 lettera a nonché l’attuazione di queste misure;
+- c. la pianificazione della prevenzione di conflitti con gli orsi.[^47]
 
 <sup>3</sup> L’UFAM sostiene e coordina la pianificazione territoriale delle misure da parte dei Cantoni. A tal fine emana una direttiva.
 
@@ -322,7 +334,7 @@ Per prevenire i danni causati dai grandi predatori agli animali da reddito, l’
 
 <sup>5</sup> L’UFAM può sostenere organizzazioni d’importanza nazionale che forniscono alle autorità e alle cerchie interessate informazioni e consulenza in materia di protezione del bestiame e delle api. Per il coordinamento intercantonale delle misure può fare appello a tali organizzazioni.
 
-###### Art. 10<sup>quater</sup>[^39] Cani da protezione del bestiame
+###### Art. 10<sup>quater</sup>[^48] Cani da protezione del bestiame
 
 <sup>1</sup> L’impiego di cani da protezione del bestiame ha come obiettivo la sorveglianza perlopiù autonoma degli animali da reddito e la loro difesa contro animali estranei.
 
@@ -332,12 +344,28 @@ L’UFAM promuove la protezione del bestiame con cani che:
 
 - a. appartengono a una razza idonea per proteggere il bestiame;
 - b. sono allevati, addestrati, tenuti e impiegati a regola d’arte per la protezione del bestiame;
-- c. sono impiegati prevalentemente per sorvegliare animali da reddito la cui detenzione o estivazione è promossa secondo l’ordinanza del 23 ottobre 2013[^40] sui pagamenti diretti; e
-- d.[^41] ...
+- c. sono impiegati prevalentemente per sorvegliare animali da reddito la cui detenzione o estivazione è promossa secondo l’ordinanza del 23 ottobre 2013[^49] sui pagamenti diretti; e
+- d.[^50] ...
 
-<sup>3</sup> Previa consultazione dell’USAV, l’UFAM emana direttive concernenti l’idoneità, l’allevamento, l’addestramento, la tenuta e l’impiego dei cani da protezione del bestiame che beneficiano di un sostegno finanziario.[^42]
+<sup>3</sup> Previa consultazione dell’USAV, l’UFAM emana direttive concernenti l’idoneità, l’allevamento, l’addestramento, la tenuta e l’impiego dei cani da protezione del bestiame che beneficiano di un sostegno finanziario.[^51]
 
-<sup>4</sup> Esso registra ogni anno nella banca dati secondo l’articolo 30 capoverso 2 della legge del 1° luglio 1966[^43] sulle epizoozie i cani per la protezione del bestiame che soddisfano i requisiti di cui al capoverso 2.[^44]
+<sup>4</sup> Esso registra ogni anno nella banca dati secondo l’articolo 30 capoverso 2 della legge del 1° luglio 1966[^52] sulle epizoozie i cani per la protezione del bestiame che soddisfano i requisiti di cui al capoverso 2.[^53]
+
+###### Art. 10<sup>quinquies</sup>[^54] Misure di protezione ragionevolmente esigibili contro i grandi predatori
+
+<sup>1</sup>
+
+Per proteggere gli animali da reddito contro i grandi predatori nei pascoli l’adozione delle seguenti misure è considerata esigibile ai sensi dell’articolo 9<sup>bis</sup> capoverso 4:
+
+- a. ovini e caprini: recinzioni elettriche per la protezione dai grandi predatori o cani da protezione del bestiame che soddisfano i requisiti secondo l’articolo 10<sup>quater</sup> capoverso 2;
+- b. camelidi del nuovo mondo, suini al pascolo nonché cervi tenuti in recinti: recinzioni elettriche per la protezione dai grandi predatori;
+- c. bovini ed equini: la sorveglianza delle madri e dei loro cuccioli durante il parto, la loro detenzione congiunta su pascoli sorvegliati durante le prime due settimane di vita come pure la rimozione immediata di placente espulse e di carcasse di cuccioli;
+- d. alveari: recinzioni elettriche che proteggono dagli orsi;
+- e. misure supplementari dei Cantoni di cui all’articolo 10<sup>ter</sup> capoverso 1 lettera d.
+
+<sup>2</sup> I Cantoni definiscono i perimetri degli alpeggi al cui interno l’adozione di misure di protezione di cui al capoverso 1 non è considerata esigibile.
+
+<sup>3</sup> Animali da reddito su un’area aziendale che si trovano in stalle o aree di uscita recintate sono considerati protetti.
 
 # Sezione 4: Ricerca
 
@@ -371,15 +399,15 @@ La somma minima di copertura dell’assicurazione per la responsabilità civile 
 
 # Sezione 6: Esecuzione
 
-###### Art. 15 Esecuzione della legge sulla caccia[^45] da parte dei Cantoni
+###### Art. 15 Esecuzione della legge sulla caccia[^55] da parte dei Cantoni
 
 <sup>1</sup> I Cantoni emanano disposizioni d’esecuzione entro cinque anni dall’entrata in vigore della legge sulla caccia.
 
-<sup>2</sup> Nei loro piani direttori e di utilizzazione, essi tengono conto delle esigenze della protezione delle specie e dei biotopi.[^46]
+<sup>2</sup> Nei loro piani direttori e di utilizzazione, essi tengono conto delle esigenze della protezione delle specie e dei biotopi.[^56]
 
-###### Art. 15a[^47] Esecuzione della legge sulla caccia da parte della Confederazione
+###### Art. 15a[^57] Esecuzione della legge sulla caccia da parte della Confederazione
 
-Nell’applicare altre leggi federali, accordi internazionali o decisioni internazionali concernenti punti disciplinati dalla presente ordinanza, le autorità federali eseguono in tal ambito anche la presente ordinanza. Esse consultano i Cantoni prima di prendere una decisione. La collaborazione dell’UFAM è retta dagli articoli 62*a* e 62*b* della legge federale del 21 marzo 1997[^48] sull’organizzazione del Governo e dell’Amministrazione.
+Nell’applicare altre leggi federali, accordi internazionali o decisioni internazionali concernenti punti disciplinati dalla presente ordinanza, le autorità federali eseguono in tal ambito anche la presente ordinanza. Esse consultano i Cantoni prima di prendere una decisione. La collaborazione dell’UFAM è retta dagli articoli 62*a* e 62*b* della legge federale del 21 marzo 1997[^58] sull’organizzazione del Governo e dell’Amministrazione.
 
 ###### Art. 16 Statistica federale della caccia
 
@@ -395,11 +423,11 @@ L’UFAM consegna ogni anno ai Cantoni un elenco delle persone cui è stata riti
 
 <sup>1</sup> L’UFAM vigila sull’esecuzione della legge sulla caccia.
 
-<sup>2</sup> Esso emana le disposizioni secondo l’articolo 10 capoversi 1 e 3 e l’articolo 11 capoverso 1.[^49]
+<sup>2</sup> Esso emana le disposizioni secondo l’articolo 10 capoversi 1 e 3 e l’articolo 11 capoverso 1.[^59]
 
-<sup>3</sup> Esso stabilisce i modelli di geodati e i modelli di rappresentazione minimi per i geodati di base ai sensi della presente ordinanza per i quali è designato quale servizio specializzato della Confederazione nell’allegato 1 dell’ordinanza del 21 maggio 2008[^50] sulla geoinformazione.[^51]
+<sup>3</sup> Esso stabilisce i modelli di geodati e i modelli di rappresentazione minimi per i geodati di base ai sensi della presente ordinanza per i quali è designato quale servizio specializzato della Confederazione nell’allegato 1 dell’ordinanza del 21 maggio 2008[^60] sulla geoinformazione.[^61]
 
-###### Art. 18<sup>bis</sup>[^52] Modifica degli elenchi di cui agli allegati 1 e 2
+###### Art. 18<sup>bis</sup>[^62] Modifica degli elenchi di cui agli allegati 1 e 2
 
 Se acquisisce nuove conoscenze sull’invasività delle specie animali o sulla loro propagazione naturale, dopo aver sentito i servizi federali coinvolti e gli ambienti interessati il Dipartimento adegua gli elenchi di cui agli allegati 1 e 2.
 
@@ -407,13 +435,13 @@ Se acquisisce nuove conoscenze sull’invasività delle specie animali o sulla l
 
 ###### Art. 19 Diritto previgente: abrogazione
 
-L’ordinanza d’esecuzione, del 7 giugno 1971[^53], della legge federale su la caccia e la protezione degli uccelli è abrogata.
+L’ordinanza d’esecuzione, del 7 giugno 1971[^63], della legge federale su la caccia e la protezione degli uccelli è abrogata.
 
 ###### Art. 20 Modificazione del diritto vigente
 
-…[^54]
+…[^64]
 
-###### Art. 21[^55]
+###### Art. 21[^65]
 
 ###### Art. 22 Entrata in vigore
 
@@ -448,13 +476,13 @@ Allegato 1
 | Cygnus atratus | Cigno nero |
 | Myiopsitta monachus | Parrocchetto monaco |
 | Psittacula krameri | Parrocchetto dal collare |
-|  | Ibridi fra animali selvatici e<br>animali domestici che secondo l’articolo 86 dell’ordinanza del 23 aprile 2008[^56] sulla <br>protezione degli animali sono equiparati agli animali selvatici. |
+|  | Ibridi fra animali selvatici e animali domestici che secondo l’articolo 86 dell’ordinanza del 23 aprile 2008[^66] sulla protezione degli animali sono equiparati agli animali selvatici. |
 
 Allegato 2
 
 (art. 8<sup>bis</sup> cpv. 2)
 
-# Specie animali non indigene la cui importazione e <br>detenzione sono vietate
+# Specie animali non indigene la cui importazione e detenzione sono vietate
 
 | Nome scientifico | Nome italiano |
 |---|---|
@@ -472,49 +500,59 @@ Allegato 2
 [^8]: Introdotto dal n. I dell’O del 27 giu. 2012, in vigore dal 15 lug. 2012 (RU 2012 3683).
 [^9]: Introdotto dal n. I dell’O del 27 giu. 2012, in vigore dal 15 lug. 2012 (RU 2012 3683).
 [^10]: Nuovo testo giusta il n. I dell’O del 27 giu. 2012, in vigore dal 15 lug. 2012 (RU 2012 3683).
-[^11]: Nuovo testo giusta il n. 17 dell’all. 5 all’O del 10 set. 2008 sull’emissione deliberata nell’ambiente, in vigore dal 1° ott. 2008 (RU 2008 4377).
+[^11]: Nuovo testo giusta l’all. 5 n. 17 dell’O del 10 set. 2008 sull’emissione deliberata nell’ambiente, in vigore dal 1° ott. 2008 (RU 2008 4377).
 [^12]: Introdotto dal n. I dell’O del 15 dic. 1997 (RU 1998 708). Nuovo testo giusta il n. I dell’O del 27 giu. 2012, in vigore dal 15 lug. 2012 (RU 2012 3683).
 [^13]: Nuovo testo giusta il n. I dell’O del 27 giu. 2012, in vigore dal 15 lug. 2012 (RU 2012 3683).
 [^14]: Nuovo testo giusta il n. I dell’O del 27 giu. 2012, in vigore dal 15 lug. 2012 (RU 2012 3683).
 [^15]: Introdotta dal n. I dell’O del 27 giu. 2012, in vigore dal 15 lug. 2012 (RU 2012 3683).
 [^16]: Introdotta dal n. I dell’O del 27 giu. 2012, in vigore dal 15 lug. 2012 (RU 2012 3683).
 [^17]: Nuovo testo giusta il n. I dell’O del 27 giu. 2012, in vigore dal 15 lug. 2012 (RU 2012 3683).
-[^18]: Nuova espressione giusta il n. 17 dell’all. 5 all’O del 10 set. 2008 sull’emissione deliberata nell’ambiente, in vigore dal 1° ott. 2008 (RU 2008 4377).
+[^18]: Nuova espr. giusta l’all. 5 n. 17 dell’O del 10 set. 2008 sull’emissione deliberata nell’ambiente, in vigore dal 1° ott. 2008 (RU 2008 4377).
 [^19]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RU 2004 4937).
 [^20]: Introdotto dal n. I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2207).
-[^21]: Originario art. 4bis . Introdotto dal n. I dell’O del 27 giu. 2012, in vigore dal 15 lug. 2012 (RU 2012 3683).
-[^22]: Nuovo testo giusta il n. I dell’O del 6 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4315).
-[^23]: Introdotto dal n. I dell’O del 6 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4315).
-[^24]: RS 453.0
-[^25]: Nuovo testo giusta il n. II 5 dell’all. all’O del 4 set. 2013 sulla circolazione delle specie di fauna e di flora protette, in vigore dal 1° ott. 2013 (RU 2013 3111).
-[^26]: Nuovo testo giusta il n. I dell’O del 27 giu. 2012, in vigore dal 15 lug. 2012 (RU 2012 3683).
-[^27]: Introdotto dal n. I dell’O del 27 giu. 2012, in vigore dal 15 lug. 2012 (RU 2012 3683).
-[^28]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2014.
-[^29]: Nuovo testo giusta il n. I dell’O del 27 giu. 2012, in vigore dal 15 lug. 2012 (RU 2012 3683).
-[^30]: Introdotto dal n. I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2207).
-[^31]: Nuovo testo giusta il n. I dell’O del 28 mar. 2001, in vigore dal 15 apr. 2001 (RU 2001 1005).
-[^32]: Nuovo testo giusta il n. I dell’O del 6 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4315).
-[^33]: Nuovo testo giusta il n. I dell’O del 6 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4315).
-[^34]: Nuovo testo giusta il n. I dell’O del 15 gen. 2003, in vigore dal 1° feb. 2003(RU 2003 269).
-[^35]: Abrogato dal n. I dell’O del 27 giu. 2012, con effetto dal 15 lug. 2012 (RU 2012 3683).
-[^36]: Introdotto dal n. I dell’O del 27 giu. 2012, in vigore dal 15 lug. 2012 (RU 2012 3683).
-[^37]: Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2207).
-[^38]: Introdotto dal n. I dell’O del 6 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4315).
-[^39]: Introdotto dal n. I dell’O del 6 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4315).
-[^40]: RS 910.13
-[^41]: Abrogata dal n. II 2 dell’O del 10 gen. 2018, con effetto dal 1° mar. 2018 (RU 2018 721).
-[^42]: Nuovo testo giusta il n. II 2 dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 721).
-[^43]: RS 916.40
-[^44]: Introdotto dal n. II 2 dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 721).
-[^45]: Nuova espr. giusta il n. I dell’O del 27 giu. 2012, in vigore dal 15 lug. 2012 (RU 2012 3683). Di detta mod. é tenuto conto in tutto il testo.
-[^46]: Introdotto dal n. I 6 dell’O del 28 gen. 2015 che adegua ordinanze nel settore ambientale, legate in particolare agli accordi programmatici per il periodo 2016–2019, in vigore dal 1° mar. 2015 (RU 2015 427).
-[^47]: Introdotto dal n. II 19 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000 (RU 2000 703).
-[^48]: RS 172.010
-[^49]: Introdotto dal n. I 28 dell’O del 26 giu. 1996 sulla nuova attribuzione delle competenze decisionali nell’Amministrazione federale, in vigore dal 1° ago. 1996 (RU 1996 2243).
-[^50]: RS 510.620
-[^51]: Introdotto dal n. 14 dell’all. 2 all’O del 21 mag. 2008 sulla geoinformazione, in vigore dal 1° lug. 2008 (RU 2008 2809).
-[^52]: Introdotto dal n. I dell’O del 27 giu. 2012, in vigore dal 15 lug. 2012 (RU 2012 3683).
-[^53]: [RU 1971 851]
-[^54]: Le mod. possono essere consultate alla RU 1988 517
-[^55]: Abrogato dal n. I dell’O del 27 giu. 2012, con effetto dal 15 lug. 2012 (RU 2012 3683).
-[^56]: RS 455.1
+[^21]: Nuovo testo giusta il n. I dell’O del 30 giu. 2021, in vigore dal 15 lug. 2021 (RU 2021 418).
+[^22]: Introdotto dal n. I dell’O del 30 giu. 2021, in vigore dal 15 lug. 2021 (RU 2021 418).
+[^23]: Introdotto dal n. I dell’O del 30 giu. 2021, in vigore dal 15 lug. 2021 (RU 2021 418
+[^24]: Nuovo testo giusta il n. I dell’O del 30 giu. 2021, in vigore dal 15 lug. 2021 (RU 2021 418).
+[^25]: Originario art. 4bis . Introdotto dal n. I dell’O del 27 giu. 2012, in vigore dal 15 lug. 2012 (RU 2012 3683).
+[^26]: Nuovo testo giusta il n. I dell’O del 6 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4315).
+[^27]: Introdotto dal n. I dell’O del 6 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4315).
+[^28]: RS 453.0
+[^29]: Nuovo testo giusta l’all. n. II 5 dell’O del 4 set. 2013 sulla circolazione delle specie di fauna e di flora protette, in vigore dal 1° ott. 2013 (RU 2013 3111).
+[^30]: Nuovo testo giusta il n. I dell’O del 27 giu. 2012, in vigore dal 15 lug. 2012 (RU 2012 3683).
+[^31]: Introdotto dal n. I dell’O del 27 giu. 2012, in vigore dal 15 lug. 2012 (RU 2012 3683).
+[^32]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2014.
+[^33]: Nuovo testo giusta il n. I dell’O del 27 giu. 2012, in vigore dal 15 lug. 2012 (RU 2012 3683).
+[^34]: Introdotto dal n. I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2207).
+[^35]: Nuovo testo giusta il n. I dell’O del 30 giu. 2021, in vigore dal 15 lug. 2021 (RU 2021 418).
+[^36]: Nuovo testo giusta il n. I dell’O del 30 giu. 2021, in vigore dal 15 lug. 2021 (RU 2021 418).
+[^37]: Nuovo testo giusta il n. I dell’O del 30 giu. 2021, in vigore dal 15 lug. 2021 (RU 2021 418).
+[^38]: Nuovo testo giusta il n. I dell’O del 28 mar. 2001, in vigore dal 15 apr. 2001 (RU 2001 1005).
+[^39]: Nuovo testo giusta il n. I dell’O del 6 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4315).
+[^40]: Nuovo testo giusta il n. I dell’O del 6 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4315).
+[^41]: Nuovo testo giusta il n. I dell’O del 15 gen. 2003, in vigore dal 1° feb. 2003(RU 2003 269).
+[^42]: Abrogato dal n. I dell’O del 27 giu. 2012, con effetto dal 15 lug. 2012 (RU 2012 3683).
+[^43]: Introdotto dal n. I dell’O del 27 giu. 2012, in vigore dal 15 lug. 2012 (RU 2012 3683).
+[^44]: Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2207).
+[^45]: Introdotto dal n. I dell’O del 6 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4315).
+[^46]: Nuovo testo giusta il n. I dell’O del 30 giu. 2021, in vigore dal 15 lug. 2021 (RU 2021 418).
+[^47]: Nuovo testo giusta il n. I dell’O del 30 giu. 2021, in vigore dal 15 lug. 2021 (RU 2021 418).
+[^48]: Introdotto dal n. I dell’O del 6 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4315).
+[^49]: RS 910.13
+[^50]: Abrogata dal n. II 2 dell’O del 10 gen. 2018, con effetto dal 1° mar. 2018 (RU 2018 721).
+[^51]: Nuovo testo giusta il n. II 2 dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 721).
+[^52]: RS 916.40
+[^53]: Introdotto dal n. II 2 dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 721).
+[^54]: Introdotto dal n. I dell’O del 30 giu. 2021, in vigore dal 15 lug. 2021 (RU 2021 418
+[^55]: Nuova espr. giusta il n. I dell’O del 27 giu. 2012, in vigore dal 15 lug. 2012 (RU 2012 3683). Di detta mod. é tenuto conto in tutto il testo.
+[^56]: Introdotto dal n. I 6 dell’O del 28 gen. 2015 che adegua ordinanze nel settore ambientale, legate in particolare agli accordi programmatici per il periodo 2016–2019, in vigore dal 1° mar. 2015 (RU 2015 427).
+[^57]: Introdotto dal n. II 19 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000 (RU 2000 703).
+[^58]: RS 172.010
+[^59]: Introdotto dal n. I 28 dell’O del 26 giu. 1996 sulla nuova attribuzione delle competenze decisionali nell’Amministrazione federale, in vigore dal 1° ago. 1996 (RU 1996 2243).
+[^60]: RS 510.620
+[^61]: Introdotto dall’all. 2 n. 14 dell’O del 21 mag. 2008 sulla geoinformazione, in vigore dal 1° lug. 2008 (RU 2008 2809).
+[^62]: Introdotto dal n. I dell’O del 27 giu. 2012, in vigore dal 15 lug. 2012 (RU 2012 3683).
+[^63]: [RU 1971 851]
+[^64]: Le mod. possono essere consultate alla RU 1988 517
+[^65]: Abrogato dal n. I dell’O del 27 giu. 2012, con effetto dal 15 lug. 2012 (RU 2012 3683).
+[^66]: RS 455.1
