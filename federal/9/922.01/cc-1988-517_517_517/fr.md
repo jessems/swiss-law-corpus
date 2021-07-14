@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/517_517_517"
 title: "Ordonnance du 29 février 1988 sur la chasse et la protection des mammifères et oiseaux sauvages (Ordonnance sur la chasse, OChP)"
 short: "OChP"
 lang: "fr"
-version: "2018-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/517_517_517/20180301/fr/xml/fedlex-data-admin-ch-eli-cc-1988-517_517_517-20180301-fr-xml-1.xml"
+version: "2021-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/517_517_517/20210715/fr/xml/fedlex-data-admin-ch-eli-cc-1988-517_517_517-20210715-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la chasse et la protection des mammifères <br>et oiseaux sauv
 
 (Ordonnance sur la chasse, OChP)
 
-du 29 février 1988 (Etat le 1<sup>er</sup> mars 2018)
+du 29 février 1988 (Etat le 15 juillet 2021)
 
 Le Conseil fédéral suisse,
 
@@ -135,15 +135,19 @@ Dans leur proposition, les cantons indiquent à l’OFEV:[^18]
 
 ###### Art. 4<sup>bis</sup>[^22] Régulation du loup
 
-<sup>1</sup> Un tir de régulation au sens de l’art. 4, al. 1, est admissible uniquement si les loups font partie d’une meute qui s’est reproduite avec succès durant l’année où a lieu la régulation. Le nombre d’individus abattus ne doit pas dépasser la moitié des jeunes animaux nés l’année en question. Les géniteurs doivent être épargnés.
+<sup>1</sup> Le loup ne peut être régulé que si la meute concernée s’est reproduite avec succès pendant l’année durant laquelle la régulation a été autorisée. La régulation se fait par le tir de jeunes animaux. Le nombre d’individus abattus ne doit pas dépasser la moitié des jeunes animaux nés l’année en question.[^23]
 
-<sup>2</sup> Une régulation lorsque les loups causent d’importants dommages aux animaux de rente est admissible si au moins quinze animaux de rente ont été tués en quatre mois sur le territoire d’une meute de loups qui s’est reproduite avec succès. Pour l’évaluation des dommages, l’art. 9<sup>bis</sup>, al. 3 et 4, s’applique par analogie.
+<sup>1bis</sup> À titre exceptionnel, un géniteur particulièrement nuisible peut être abattu de novembre à janvier dans le cadre de la régulation visée à l’al. 1. Un géniteur est considéré comme particulièrement nuisible notamment s’il cause chaque année, durant plusieurs années, au moins deux tiers des dommages au sens de l’al. 2.[^24]
+
+<sup>1ter</sup> Les loups doivent être abattus, dans la mesure du possible, à proximité des zones habitées et des troupeaux d’animaux de rente.[^25]
+
+<sup>2</sup> Une régulation lorsque les loups causent des dommages aux animaux de rente est admissible si au moins dix animaux de rente ont été tués en quatre mois sur le territoire d’une meute de loups qui s’est reproduite avec succès.[^26] Pour l’évaluation des dommages, l’art. 9<sup>bis</sup>, al. 3 et 4, s’applique par analogie.
 
 <sup>3</sup> Une régulation lorsque les loups représentent un grave danger pour l’homme est admissible si, de leur propre initiative, des loups vivant en meute s’approchent régulièrement de zones habitées ou y pénètrent en se montrant trop peu farouches ou agressifs envers l’homme.
 
 <sup>4</sup> Les autorisations de tir sont restreintes au territoire de la meute concernée. Elles sont accordées au plus tard le 31 décembre de l’année en question pour une durée limitée au 31 mars de l’année suivante.
 
-###### Art. 4<sup>ter</sup>[^23] Zones de tranquillité pour la faune sauvage
+###### Art. 4<sup>ter</sup>[^27] Zones de tranquillité pour la faune sauvage
 
 <sup>1</sup> Si la protection suffisante des mammifères et oiseaux sauvages contre les dérangements dus aux activités de loisirs et au tourisme l’exige, les cantons peuvent désigner des zones de tranquillité pour la faune sauvage ainsi que les chemins et itinéraires qu’il est autorisé d’y emprunter.
 
@@ -178,7 +182,7 @@ Celui qui souhaite naturaliser un animal des espèces suivantes doit le déclare
 
 <sup>5</sup> Le commerce à des fins lucratives d’animaux protégés naturalisés et toute publicité les concernant sont interdits. Les cantons peuvent prévoir des exceptions pour d’anciens produits de naturalisation qui ont été restaurés.
 
-###### Art. 6[^24] Détention d’animaux protégés et soins à leur prodiguer
+###### Art. 6[^28] Détention d’animaux protégés et soins à leur prodiguer
 
 <sup>1</sup> L’autorisation de détenir et de soigner des animaux protégés n’est accordée que lorsqu’il est prouvé que l’acquisition et la détention des animaux ainsi que les soins prodigués répondent à la législation en matière de protection des animaux ainsi qu’en matière de chasse et de conservation des espèces.
 
@@ -186,7 +190,7 @@ Celui qui souhaite naturaliser un animal des espèces suivantes doit le déclare
 
 <sup>3</sup> L’OFEV édicte au besoin des directives sur les soins à prodiguer aux animaux protégés, après avoir consulté l’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV).
 
-###### Art. 6<sup>bis</sup>[^25] Détention de rapaces pour la fauconnerie
+###### Art. 6<sup>bis</sup>[^29] Détention de rapaces pour la fauconnerie
 
 <sup>1</sup>
 
@@ -212,9 +216,9 @@ Si les rapaces sont détenus pour la fauconnerie, les modes de détention suivan
 
 <sup>1</sup> Il est interdit de mettre en vente et d’aliéner des animaux vivants d’espèces protégées. Font exception les animaux qui sont nés en captivité et pour lesquels il existe une attestation d’élevage, ou qui portent une marque distinctive correspondante, ainsi que les bouquetins qui ont été capturés en vertu de l’art. 4, al. 4.
 
-Les dispositions de l’ordonnance du 4 septembre 2013 sur la circulation des espèces de faune et de flore protégées[^26] relatives à l’importation, au transit et à l’exportation demeurent réservées.[^27]
+Les dispositions de l’ordonnance du 4 septembre 2013 sur la circulation des espèces de faune et de flore protégées[^30] relatives à l’importation, au transit et à l’exportation demeurent réservées.[^31]
 
-###### Art. 8[^28] Lâcher d’animaux indigènes
+###### Art. 8[^32] Lâcher d’animaux indigènes
 
 <sup>1</sup>
 
@@ -224,11 +228,11 @@ Le Département peut, avec l’approbation des cantons concernés, autoriser le 
 - b. que des dispositions légales ont été prises en vue de protéger l’espèce;
 - c. que le lâcher d’animaux ne portera pas préjudice à la sauvegarde de la diversité des espèces et aux particularités génétiques, ni à l’agriculture et à la sylviculture.
 
-<sup>2</sup> L’OFEV peut, avec l’approbation des cantons, autoriser le lâcher d’animaux appartenant à des espèces protégées qu’on rencontre déjà en Suisse et qui sont menacées d’extinction. L’autorisation n’est accordée que si les conditions de l’al. 1 sont remplies.[^29]
+<sup>2</sup> L’OFEV peut, avec l’approbation des cantons, autoriser le lâcher d’animaux appartenant à des espèces protégées qu’on rencontre déjà en Suisse et qui sont menacées d’extinction. L’autorisation n’est accordée que si les conditions de l’al. 1 sont remplies.[^33]
 
 <sup>3</sup> Les animaux lâchés doivent être marqués et annoncés (art. 13, al. 4).
 
-###### Art. 8<sup>bis</sup>[^30] Gestion des animaux non indigènes
+###### Art. 8<sup>bis</sup>[^34] Gestion des animaux non indigènes
 
 <sup>1</sup> Le lâcher d’animaux qui ne font pas partie des espèces indigènes est interdit.
 
@@ -240,7 +244,7 @@ Le Département peut, avec l’approbation des cantons concernés, autoriser le 
 
 Sont compétents:
 
-- a. pour l’autorisation d’importer: l’Office fédéral de la sécurité alimentaire et des affaires vétérinaires[^31] avec l’accord préalable de l’OFEV;
+- a. pour l’autorisation d’importer: l’Office fédéral de la sécurité alimentaire et des affaires vétérinaires[^35] avec l’accord préalable de l’OFEV;
 - b. l’autorisation de détenir: les autorités cantonales.
 
 <sup>5</sup> Les cantons veillent à réguler le nombre des animaux concernés par l’al. 1 qui sont retournés à l’état sauvage et à éviter leur multiplication; dans la mesure du possible, ils les retirent s’ils menacent la diversité des espèces indigènes. Ils en informent l’OFEV, qui coordonne les mesures si nécessaire.
@@ -249,11 +253,11 @@ Sont compétents:
 
 ###### Art. 9 Mesures individuelles de protection contre des animaux <br>appartenant à des espèces protégées
 
-<sup>1</sup> Des mesures individuelles peuvent être prises pour lutter contre les animaux appartenant aux espèces suivantes: l’étourneau et le merle noir.[^32]
+<sup>1</sup> Des mesures individuelles peuvent être prises pour lutter contre les animaux appartenant aux espèces suivantes: l’étourneau et le merle noir.[^36]
 
 <sup>2</sup> Les cantons désignent les moyens et engins autorisés et déterminent qui peut prendre des mesures individuelles de protection, dans quelle région et à quel moment.
 
-###### Art. 9<sup>bis</sup>[^33] Mesures contre des loups isolés
+###### Art. 9<sup>bis</sup>[^37] Mesures contre des loups isolés
 
 <sup>1</sup> Les cantons peuvent accorder une autorisation de tir pour des loups isolés causant d’importants dommages aux animaux de rente.
 
@@ -261,38 +265,38 @@ Sont compétents:
 
 Un loup isolé cause d’importants dommages aux animaux de rente lorsque, sur son territoire, il tue:
 
-- a. au moins 35 animaux de rente en quatre mois;
-- b. au moins 25 animaux de rente en un mois, ou
-- c. au moins 15 animaux de rente, alors que des congénères ont déjà causé des dommages l’année précédente.
+- a. au moins 25 animaux de rente en quatre mois;
+- b. au moins 15 animaux de rente en un mois, ou
+- c. au moins 10 animaux de rente en quatre mois, alors que des congénères ont déjà causé des dommages auparavant.[^38]
 
-<sup>3</sup> L’évaluation des dommages au sens de l’al. 2 ne tient pas compte des animaux de rente tués dans une région où aucune mesure de protection raisonnable n’a été prise bien que des loups y aient déjà causé des dommages.
+<sup>3</sup> S’agissant des bovidés, des équidés et des camélidés du Nouveau-Monde, un loup isolé cause d’importants dommages lorsqu’il tue au moins deux animaux de rente en quatre mois.[^39]
 
-<sup>4</sup> En cas de dommages à des bovins ou à des équidés, le nombre minimal d’animaux de rente tués au sens de l’al. 2 peut être ramené à un chiffre approprié.
+<sup>4</sup> L’évaluation des dommages au sens des al. 2, let. c, et 3 ne tient pas compte des animaux de rente tués dans une région dans laquelle des loups ont déjà causé des dommages qui remontent à plus de quatre mois et dans laquelle aucune mesure de protection raisonnable au sens de l’art. 10<sup>quinquies</sup> n’a été prise.[^40]
 
 <sup>5</sup> Les dommages survenant sur le territoire de deux cantons ou plus sont évalués par les cantons concernés de manière coordonnée.
 
 <sup>6</sup> L’autorisation de tir doit servir à empêcher que les animaux de rente ne subissent d’autres dommages. D’une durée limitée à 60 jours, elle est restreinte à un périmètre de tir approprié. Celui-ci correspond au périmètre de l’alpage, si aucune mesure de protection raisonnable ne peut y être prise.
 
-###### Art. 10[^34] Indemnisation et prévention des dégâts
+###### Art. 10[^41] Indemnisation et prévention des dégâts
 
 <sup>1</sup>
 
 La Confédération verse aux cantons les indemnités suivantes pour des dégâts causés par la faune sauvage:
 
 - a. 80 % des coûts des dégâts causés par des lynx, des ours, des loups et des chacals dorés;
-- b. 50 % des coûts des dégâts causés par des castors, des loutres et des aigles.[^35]
+- b. 50 % des coûts des dégâts causés par des castors, des loutres et des aigles.[^42]
 
 <sup>2</sup> Les cantons déterminent le montant du dégât et ses causes.
 
 <sup>3</sup> La Confédération ne verse l’indemnité que si le canton prend à sa charge les frais restants.
 
-<sup>4</sup> La Confédération encourage des mesures prises pour prévenir les dégâts causés par des lynx, des ours, des loups et des chacals dorés.[^36]
+<sup>4</sup> La Confédération encourage des mesures prises pour prévenir les dégâts causés par des lynx, des ours, des loups et des chacals dorés.[^43]
 
-<sup>5</sup> L’OFEV peut ordonner des mesures contre les castors, les loutres et les aigles si ces animaux causent des dommages importants.[^37]
+<sup>5</sup> L’OFEV peut ordonner des mesures contre les castors, les loutres et les aigles si ces animaux causent des dommages importants.[^44]
 
-<sup>6</sup> ...[^38]
+<sup>6</sup> ...[^45]
 
-###### Art. 10<sup>bis</sup>[^39] Plans applicables à certaines espèces animales
+###### Art. 10<sup>bis</sup>[^46] Plans applicables à certaines espèces animales
 
 L’OFEV établit des plans applicables aux espèces animales énumérées à l’art. 10, al. 1. Ceux-ci contiennent notamment des principes régissant:
 
@@ -301,20 +305,28 @@ L’OFEV établit des plans applicables aux espèces animales énumérées à l�
 - c. l’encouragement des mesures de prévention;
 - d. la constatation des risques et des dégâts;
 - e. l’indemnisation pour les mesures de prévention et les dégâts;
-- f.[^40] l’effarouchement, la capture ou, pour autant qu’il ne soit pas déjà régi par les art. 4<sup>bis</sup> et 9<sup>bis</sup>, le tir, notamment selon l’importance des risques et des dégâts, le périmètre de l’intervention, ainsi que la consultation préalable de l’OFEV en cas de mesures contre des ours ou des lynx;
+- f.[^47] l’effarouchement, la capture ou, pour autant qu’il ne soit pas déjà régi par les art. 4<sup>bis</sup> et 9<sup>bis</sup>, le tir, notamment selon l’importance des risques et des dégâts, le périmètre de l’intervention, ainsi que la consultation préalable de l’OFEV en cas de mesures contre des ours ou des lynx;
 - g. la coordination intercantonale et internationale des mesures;
 - h. l’harmonisation des mesures prises en application de la présente ordonnance avec les mesures prises dans d’autres domaines environnementaux.
 
-###### Art. 10<sup>ter</sup>[^41] Prévention des dégâts causés par les grands prédateurs
+###### Art. 10<sup>ter</sup>[^48] Prévention des dégâts causés par les grands prédateurs
 
 <sup>1</sup>
 
-Pour prévenir les dégâts aux animaux de rente causés par les grands prédateurs, l’OFEV encourage:
+Pour prévenir les dommages aux animaux de rente causés par des grands prédateurs, l’OFEV participe à hauteur de 80 % aux coûts forfaitaires des mesures suivantes:
 
-- a. l’élevage, l’éducation, la détention et l’emploi de chiens de protection des troupeaux;
-- b. la protection des ruches par des clôtures électriques.
+- a. élevage, éducation, détention et emploi de chiens de protection des troupeaux répondant aux exigences de l’art. 10<sup>quater</sup>, al. 2;
+- b. renforcement électrique des clôtures de pâturage à des fins de protection contre les grands prédateurs;
+- c. pose de clôtures électriques de protection des ruches contre les ours;
+- d. autres mesures prises par les cantons d’entente avec l’OFEV, pour autant que les mesures énoncées aux let. a à c ne suffisent pas ou ne soient pas appropriées.[^49]
 
-<sup>2</sup> Si les mesures citées à l’al. 1 ne suffisent pas ou ne sont pas appropriées, il peut encourager d’autres mesures des cantons visant à protéger les troupeaux et les ruches.
+<sup>2</sup>
+
+Il peut participer à hauteur de 80 % au plus aux coûts des activités suivantes réalisées par les cantons:
+
+- a. planification régionale des alpages à ovins et à caprins comme base de la protection des troupeaux;
+- b. planification de la séparation entre, d’une part, chemins de randonnée pédestre et de vélos tout terrain et, d’autre part, zones d’emploi de chiens de protection des troupeaux visés à l’al. 1, let. a, ainsi que mise en œuvre de ces mesures;
+- c. planification de la prévention des conflits avec l’ours.[^50]
 
 <sup>3</sup> Il soutient et coordonne la planification territoriale par les cantons des mesures visant à protéger les troupeaux et les ruches. Il édicte une directive sur ce point.
 
@@ -322,7 +334,7 @@ Pour prévenir les dégâts aux animaux de rente causés par les grands prédate
 
 <sup>5</sup> L’OFEV peut soutenir des organisations d’importance nationale qui informent et conseillent les autorités et les milieux concernés sur la protection des troupeaux et des ruches. Il peut demander à ces organisations de contribuer à la coordination intercantonale des mesures.
 
-###### Art. 10<sup>quater</sup>[^42] Chiens de protection des troupeaux
+###### Art. 10<sup>quater</sup>[^51] Chiens de protection des troupeaux
 
 <sup>1</sup> L’emploi des chiens de protection des troupeaux a pour objectif la surveillance quasi autonome des animaux de rente et la défense contre les animaux intrus.
 
@@ -332,12 +344,28 @@ L’OFEV encourage la protection des troupeaux par des chiens qui:
 
 - a. appartiennent à une race appropriée à la protection des troupeaux;
 - b. sont élevés, éduqués, détenus et employés correctement pour la protection des troupeaux;
-- c. sont principalement employés pour la garde des animaux de rente dont la détention et l’estivage sont encouragés selon l’ordonnance du 23 octobre 2013 sur les paiements directs[^43].
-- d.[^44] ...
+- c. sont principalement employés pour la garde des animaux de rente dont la détention et l’estivage sont encouragés selon l’ordonnance du 23 octobre 2013 sur les paiements directs[^52].
+- d.[^53] ...
 
-<sup>3</sup> Il édicte, après avoir consulté l’OSAV, des directives sur l’aptitude, l’élevage, l’éducation, la détention et l’emploi des chiens de protection des troupeaux subventionnés.[^45]
+<sup>3</sup> Il édicte, après avoir consulté l’OSAV, des directives sur l’aptitude, l’élevage, l’éducation, la détention et l’emploi des chiens de protection des troupeaux subventionnés.[^54]
 
-<sup>4</sup> Il enregistre annuellement les chiens de protection des troupeaux répondant aux exigences de l’al. 2 dans la banque de données visée à l’art. 30, al. 2, de la loi du 1<sup>er</sup> juillet 1966 sur les épizooties[^46].[^47]
+<sup>4</sup> Il enregistre annuellement les chiens de protection des troupeaux répondant aux exigences de l’al. 2 dans la banque de données visée à l’art. 30, al. 2, de la loi du 1<sup>er</sup> juillet 1966 sur les épizooties[^55].[^56]
+
+###### Art. 10<sup>quinquies</sup>[^57] Mesures de protection raisonnables contre les grands prédateurs
+
+<sup>1</sup>
+
+Sont considérées comme raisonnables au sens de l’art. 9<sup>bis</sup>, al. 4, les mesures suivantes de protection des animaux de rente contre les grands prédateurs prises sur des pâturages:
+
+- a. ovins et caprins: clôtures électriques de protection contre les grands prédateurs ou chiens de protection des troupeaux répondant aux exigences de l’art. 10<sup>quater</sup>, al. 2;
+- b. camélidés du Nouveau-Monde, porcins ainsi que cervidés d’élevage: clôtures électriques de protection contre les grands prédateurs;
+- c. bovidés et équidés: surveillance des mères et de leurs petits lors de la naissance, de la détention commune dans des pâturages surveillés durant les deux premières semaines de vie et élimination immédiate des placentas et des jeunes animaux morts;
+- d. ruches: clôtures électriques de protection contre les ours;
+- e. autres mesures prises par les cantons en vertu de l’art. 10<sup>ter</sup>, al. 1, let. d.
+
+<sup>2</sup> Les cantons désignent les périmètres des alpages sur lesquels les mesures de protection au sens de l’al. 1 ne sont pas considérées comme raisonnables.
+
+<sup>3</sup> Les animaux de rente qui se trouvent dans des étables ou sur des aires de sortie avec sol en dur dans le périmètre bâti de l’exploitation sont considérés comme protégés.
 
 # Chapitre 4 Recherche
 
@@ -371,15 +399,15 @@ Le montant minimal de la couverture de l’assurance responsabilité civile est 
 
 # Chapitre 6 Exécution
 
-###### Art. 15 Exécution de la loi sur la chasse[^48] par les cantons
+###### Art. 15 Exécution de la loi sur la chasse[^58] par les cantons
 
 <sup>1</sup> Les cantons édictent des dispositions d’exécution dans un délai de cinq ans à dater de l’entrée en vigueur de la loi sur la chasse.
 
-<sup>2</sup> Ils tiennent compte, dans leurs plans directeurs et leurs plans d’affectation, des besoins de la protection des espèces et des biotopes.[^49]
+<sup>2</sup> Ils tiennent compte, dans leurs plans directeurs et leurs plans d’affectation, des besoins de la protection des espèces et des biotopes.[^59]
 
-###### Art. 15a[^50] Exécution de la loi sur la chasse par la Confédération
+###### Art. 15a[^60] Exécution de la loi sur la chasse par la Confédération
 
-Lorsque les autorités fédérales appliquent d’autres lois fédérales, des accords internationaux ou des décisions internationales qui touchent des objets relevant de la présente ordonnance, elles exécutent également la présente ordonnance. Elles consultent les cantons avant de rendre leur décision. La collaboration de l’OFEV est régie par les art. 62*a* et 62*b* de la loi fédérale du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^51].
+Lorsque les autorités fédérales appliquent d’autres lois fédérales, des accords internationaux ou des décisions internationales qui touchent des objets relevant de la présente ordonnance, elles exécutent également la présente ordonnance. Elles consultent les cantons avant de rendre leur décision. La collaboration de l’OFEV est régie par les art. 62*a* et 62*b* de la loi fédérale du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^61].
 
 ###### Art. 16 Statistique fédérale de la chasse
 
@@ -395,11 +423,11 @@ L’OFEV remet chaque année aux cantons une liste des personnes auxquelles l’
 
 <sup>1</sup> La surveillance de l’exécution de la loi sur la chasse incombe à l’OFEV.
 
-<sup>2</sup> Il prend les décisions citées aux art. 10, al. 1 et 3, et 11, al. 1.[^52]
+<sup>2</sup> Il prend les décisions citées aux art. 10, al. 1 et 3, et 11, al. 1.[^62]
 
-<sup>3</sup> Il prescrit les modèles de géodonnées et les modèles de représentation minimaux pour les géodonnées de base visées par la présente ordonnance, lorsqu’il est désigné comme service spécialisé de la Confédération dans l’annexe 1 de l’ordonnance du 21 mai 2008 sur la géoinformation[^53].[^54]
+<sup>3</sup> Il prescrit les modèles de géodonnées et les modèles de représentation minimaux pour les géodonnées de base visées par la présente ordonnance, lorsqu’il est désigné comme service spécialisé de la Confédération dans l’annexe 1 de l’ordonnance du 21 mai 2008 sur la géoinformation[^63].[^64]
 
-###### Art. 18<sup>bis</sup>[^55] Modification des listes aux annexes 1 et 2
+###### Art. 18<sup>bis</sup>[^65] Modification des listes aux annexes 1 et 2
 
 Le Département adapte les listes aux annexes 1 et 2 après avoir entendu les services fédéraux et milieux concernés, s’il a connaissance de nouvelles découvertes sur l’aspect envahissant d’espèces animales ou sur leur expansion naturelle.
 
@@ -407,13 +435,13 @@ Le Département adapte les listes aux annexes 1 et 2 après avoir entendu les se
 
 ###### Art. 19 Abrogation du droit en vigueur
 
-L’ordonnance d’exécution de la loi fédérale du 7 juin 1971[^56] sur la chasse et la protection des oiseaux est abrogée.
+L’ordonnance d’exécution de la loi fédérale du 7 juin 1971[^66] sur la chasse et la protection des oiseaux est abrogée.
 
 ###### Art. 20 Modification du droit en vigueur
 
-...[^57]
+...[^67]
 
-###### Art. 21[^58]
+###### Art. 21[^68]
 
 ###### Art. 22 Entrée en vigueur
 
@@ -448,7 +476,7 @@ Annexe 1
 | Cygnus atratus | Cygne noir |
 | Myiopsitta monachus | Perruche moine |
 | Psittacula krameri | Perruche à collier |
-|  | Hybrides d’animaux sauvages et domestiques assimilés à des animaux sauvages selon l’art. 86 de l’ordonnance du 23 avril 2008 sur la protection des animaux[^59]. |
+|  | Hybrides d’animaux sauvages et domestiques assimilés à des animaux sauvages selon l’art. 86 de l’ordonnance du 23 avril 2008 sur la protection des animaux[^69]. |
 
 Annexe 2
 
@@ -484,40 +512,50 @@ Annexe 2
 [^20]: Nouvelle expression selon l’annexe 5 ch. 17 de l’O du 10 sept. 2008 sur la dissémination dans l’environnement, en vigueur depuis le 1er oct. 2008 (RO 2008 4377). Il a été tenu compte de cette mod. dans tout le texte.
 [^21]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
 [^22]: Introduit par le ch. I de l’O du 1er juil. 2015, en vigueur depuis le 15 juil. 2015 (RO 2015 2207).
-[^23]: Anciennement art. 4bis. Introduit par le ch. I de l’O du 27 juin 2012, en vigueur depuis le 15 juil. 2012 (RO 2012 3683).
-[^24]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4315).
-[^25]: Introduit par le ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4315).
-[^26]: RS 453.0
-[^27]: Nouvelle teneur selon l’annexe ch. II 5 de l’O du 4 sept. 2013 sur la circulation des espèces de faune et de flore protégées, en vigueur depuis le 1er oct. 2013 (RO 2013 3111).
-[^28]: Nouvelle teneur selon le ch. I de l’O du 27 juin 2012, en vigueur depuis le 15 juil. 2012 (RO 2012 3683).
-[^29]: Erratum du 15 oct. 2013 (RO 2013 3325).
-[^30]: Introduit par le ch. I de l’O du 27 juin 2012, en vigueur depuis le 15 juil. 2012 (RO 2012 3683).
-[^31]: La désignation de l’unité administrative a été adaptée au 1er janv. 2014 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
+[^23]: Nouvelle teneur selon le ch. I de l’O du 30 juin 2021, en vigueur depuis le 15 juil. 2021 (RO 2021 418).
+[^24]: Introduit par le ch. I de l’O du 30 juin 2021, en vigueur depuis le 15 juil. 2021 (RO 2021 418).
+[^25]: Introduit par le ch. I de l’O du 30 juin 2021, en vigueur depuis le 15 juil. 2021 (RO 2021 418).
+[^26]: Nouvelle teneur selon le ch. I de l’O du 30 juin 2021, en vigueur depuis le 15 juil. 2021 (RO 2021 418).
+[^27]: Anciennement art. 4bis. Introduit par le ch. I de l’O du 27 juin 2012, en vigueur depuis le 15 juil. 2012 (RO 2012 3683).
+[^28]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4315).
+[^29]: Introduit par le ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4315).
+[^30]: RS 453.0
+[^31]: Nouvelle teneur selon l’annexe ch. II 5 de l’O du 4 sept. 2013 sur la circulation des espèces de faune et de flore protégées, en vigueur depuis le 1er oct. 2013 (RO 2013 3111).
 [^32]: Nouvelle teneur selon le ch. I de l’O du 27 juin 2012, en vigueur depuis le 15 juil. 2012 (RO 2012 3683).
-[^33]: Introduit par le ch. I de l’O du 1er juil. 2015, en vigueur depuis le 15 juil. 2015 (RO 2015 2207).
-[^34]: Nouvelle teneur selon le ch. I de l’O du 28 mars 2001, en vigueur depuis le 15 avr. 2001 (RO 2001 1005).
-[^35]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4315).
-[^36]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4315).
-[^37]: Nouvelle teneur selon le ch. I de l’O du 15 janv. 2003, en vigueur depuis le 1er fév. 2003 (RO 2003 269).
-[^38]: Abrogé par le ch. I de l’O du 27 juin 2012, avec effet au 15 juil. 2012 (RO 2012 3683).
-[^39]: Introduit par le ch. I de l’O du 27 juin 2012, en vigueur depuis le 15 juil. 2012 (RO 2012 3683).
-[^40]: Nouvelle teneur selon le ch. I de l’O du 1er juil. 2015, en vigueur depuis le 15 juil. 2015 (RO 2015 2207).
-[^41]: Introduit par le ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4315).
-[^42]: Introduit par le ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4315).
-[^43]: RS 910.13
-[^44]: Abrogée par le ch. II 2 de l’O du 10 janv. 2018, avec effet au 1er mars 2018 (RO 2018 721).
-[^45]: Nouvelle teneur selon le ch. II 2 de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 721).
-[^46]: RS 916.40
-[^47]: Introduit par le ch. II 2 de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 721).
-[^48]: Nouvelle expression selon le ch. I de l’O du 27 juin 2012, en vigueur depuis le 15 juil. 2012 (RO 2012 3683). Il est tenu compte de cette mod. dans tout le texte.
-[^49]: Introduit par le ch. I 6 de l’O du 28 janv. 2015 sur les adaptations d’O dans le domaine de l’environnement, liées en particulier aux conventions-programmes à conclure pour la période allant de 2016 à 2019, en vigueur depuis le 1er mars 2015 (RO 2015 427).
-[^50]: Introduit par le ch. II 19 de l’O du 2 fév. 2000 relative à la LF sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er mars 2000 (RO 2000 703).
-[^51]: RS 172.010
-[^52]: Introduit par le ch. I 28 de l’O du 26 juin 1996 sur l’attribution de nouvelles compétences de décision dans l’administration fédérale, en vigueur depuis le 1er août 1996 (RO 1996 2243).
-[^53]: RS 510.620
-[^54]: Introduit par l’annexe 2 ch. 14 de l’O du 21 mai 2008 sur la géoinformation, en vigueur depuis le 1er juil. 2008 (RO 2008 2809).
-[^55]: Introduit par le ch. I de l’O du 27 juin 2012, en vigueur depuis le 15 juil. 2012 (RO 2012 3683).
-[^56]: [RO 1971 850]
-[^57]: Les mod. peuvent être consultées au RO 1988 517.
-[^58]: Abrogé par le ch. I de l’O du 27 juin 2012, avec effet au 15 juil. 2012 (RO 2012 3683).
-[^59]: RS 455.1
+[^33]: Erratum du 15 oct. 2013 (RO 2013 3325).
+[^34]: Introduit par le ch. I de l’O du 27 juin 2012, en vigueur depuis le 15 juil. 2012 (RO 2012 3683).
+[^35]: La désignation de l’unité administrative a été adaptée au 1er janv. 2014 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
+[^36]: Nouvelle teneur selon le ch. I de l’O du 27 juin 2012, en vigueur depuis le 15 juil. 2012 (RO 2012 3683).
+[^37]: Introduit par le ch. I de l’O du 1er juil. 2015, en vigueur depuis le 15 juil. 2015 (RO 2015 2207).
+[^38]: Nouvelle teneur selon le ch. I de l’O du 30 juin 2021, en vigueur depuis le 15 juil. 2021 (RO 2021 418).
+[^39]: Nouvelle teneur selon le ch. I de l’O du 30 juin 2021, en vigueur depuis le 15 juil. 2021 (RO 2021 418).
+[^40]: Nouvelle teneur selon le ch. I de l’O du 30 juin 2021, en vigueur depuis le 15 juil. 2021 (RO 2021 418).
+[^41]: Nouvelle teneur selon le ch. I de l’O du 28 mars 2001, en vigueur depuis le 15 avr. 2001 (RO 2001 1005).
+[^42]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4315).
+[^43]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4315).
+[^44]: Nouvelle teneur selon le ch. I de l’O du 15 janv. 2003, en vigueur depuis le 1er fév. 2003 (RO 2003 269).
+[^45]: Abrogé par le ch. I de l’O du 27 juin 2012, avec effet au 15 juil. 2012 (RO 2012 3683).
+[^46]: Introduit par le ch. I de l’O du 27 juin 2012, en vigueur depuis le 15 juil. 2012 (RO 2012 3683).
+[^47]: Nouvelle teneur selon le ch. I de l’O du 1er juil. 2015, en vigueur depuis le 15 juil. 2015 (RO 2015 2207).
+[^48]: Introduit par le ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4315).
+[^49]: Nouvelle teneur selon le ch. I de l’O du 30 juin 2021, en vigueur depuis le 15 juil. 2021 (RO 2021 418).
+[^50]: Nouvelle teneur selon le ch. I de l’O du 30 juin 2021, en vigueur depuis le 15 juil. 2021 (RO 2021 418).
+[^51]: Introduit par le ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4315).
+[^52]: RS 910.13
+[^53]: Abrogée par le ch. II 2 de l’O du 10 janv. 2018, avec effet au 1er mars 2018 (RO 2018 721).
+[^54]: Nouvelle teneur selon le ch. II 2 de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 721).
+[^55]: RS 916.40
+[^56]: Introduit par le ch. II 2 de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 721).
+[^57]: Introduit par le ch. I de l’O du 30 juin 2021, en vigueur depuis le 15 juil. 2021 (RO 2021 418).
+[^58]: Nouvelle expression selon le ch. I de l’O du 27 juin 2012, en vigueur depuis le 15 juil. 2012 (RO 2012 3683). Il est tenu compte de cette mod. dans tout le texte.
+[^59]: Introduit par le ch. I 6 de l’O du 28 janv. 2015 sur les adaptations d’O dans le domaine de l’environnement, liées en particulier aux conventions-programmes à conclure pour la période allant de 2016 à 2019, en vigueur depuis le 1er mars 2015 (RO 2015 427).
+[^60]: Introduit par le ch. II 19 de l’O du 2 fév. 2000 relative à la LF sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er mars 2000 (RO 2000 703).
+[^61]: RS 172.010
+[^62]: Introduit par le ch. I 28 de l’O du 26 juin 1996 sur l’attribution de nouvelles compétences de décision dans l’administration fédérale, en vigueur depuis le 1er août 1996 (RO 1996 2243).
+[^63]: RS 510.620
+[^64]: Introduit par l’annexe 2 ch. 14 de l’O du 21 mai 2008 sur la géoinformation, en vigueur depuis le 1er juil. 2008 (RO 2008 2809).
+[^65]: Introduit par le ch. I de l’O du 27 juin 2012, en vigueur depuis le 15 juil. 2012 (RO 2012 3683).
+[^66]: [RO 1971 850]
+[^67]: Les mod. peuvent être consultées au RO 1988 517.
+[^68]: Abrogé par le ch. I de l’O du 27 juin 2012, avec effet au 15 juil. 2012 (RO 2012 3683).
+[^69]: RS 455.1
