@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/18"
 title: "Ordonnance du 25 novembre 2015 sur la compatibilité électromagnétique (OCEM)"
 short: "OCEM"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/18/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2016-18-20210101-fr-xml-1.xml"
+version: "2021-07-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/18/20210716/fr/xml/fedlex-data-admin-ch-eli-cc-2016-18-20210716-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la compatibilité électromagnétique
 
 (OCEM)
 
-du 25 novembre 2015 (Etat le 1<sup>er</sup> janvier 2021)
+du 25 novembre 2015 (Etat le 16 juillet 2021)
 
 Le Conseil fédéral suisse,
 
@@ -62,7 +62,9 @@ On entend par:
 - l. *mandataire:* toute personne physique ou morale établie en Suisse ayant reçu mandat écrit du fabricant pour agir en son nom aux fins de l’accomplissement de tâches déterminées;
 - m. *importateur:* toute personne physique ou morale établie en Suisse qui effectue la mise sur le marché suisse d’un appareil provenant de l’étranger;
 - n. *distributeur:* toute personne physique ou morale faisant partie de la chaîne d’approvisionnement, autre que le fabricant ou l’importateur, qui met un appareil à disposition sur le marché;
-- o. *opérateurs économiques:* le fabricant, le mandataire, l’importateur et le distributeur;
+- n<sup>bis</sup>.[^4] *prestataire de services d’exécution des commandes:* toute personne physique ou morale qui propose, dans le cadre d’une activité commerciale, au moins deux des services suivants: entreposage, conditionnement, étiquetage et expédition, sans être propriétaire des produits concernés, à l’exclusion des services postaux au sens de l’art. 2, let. a, de la loi du 17 décembre 2010 sur la poste[^5] et de tout autre service de transport de marchandises;
+- o.[^6] *opérateurs économiques:* le fabricant, le mandataire, l’importateur, le distributeur, le prestataire de services d’exécution des commandes ou toute autre personne physique ou morale soumise à des obligations liées à la fabrication de produits, à leur mise à disposition sur le marché ou à leur mise en service;
+- o<sup>bis</sup>.[^7] *prestataire de services de la société de l’information:* toute personne physique ou morale qui propose un service de la société de l’information, c’est-à-dire tout service presté normalement contre rémunération, à distance, par voie électronique et à la demande individuelle d’un destinataire de services;
 - p. *marque de conformité:* la marque par laquelle le fabricant indique que l’appareil est conforme aux dispositions applicables de la législation suisse prévoyant son apposition.
 
 <sup>2</sup> L’importation d’appareils destinés au marché suisse est assimilée à une mise sur le marché.
@@ -89,10 +91,10 @@ La présente ordonnance ne s’applique pas:
   aux équipements:
   - 1. qui sont incapables de produire ou de contribuer à produire des émissions électromagnétiques qui dépassent un niveau permettant aux installations de télécommunication et aux autres équipements de fonctionner comme prévu, et
   - 2. qui fonctionnent sans dégradation inacceptable en présence de perturbations électromagnétiques normalement présentes lors de l’utilisation prévue;
-- c. aux installations de radiocommunication au sens de l’art. 2, al. 1, let. a, de l’ordonnance du 25 novembre 2015 sur les installations de télécommunication[^4] utilisées par les radioamateurs, à moins que ces installations ne soient mises à disposition sur le marché;
+- c. aux installations de radiocommunication au sens de l’art. 2, al. 1, let. a, de l’ordonnance du 25 novembre 2015 sur les installations de télécommunication[^8] utilisées par les radioamateurs, à moins que ces installations ne soient mises à disposition sur le marché;
 - d. aux kits de composants destinés à être assemblés par les radioamateurs ainsi qu’aux installations mises à disposition sur le marché et qui sont modifiées par et pour les radioamateurs;
 - e. aux kits d’évaluation sur mesure destinés à être utilisés par des professionnels seulement dans des installations de recherche et de développement à de telles fins;
-- f. aux appareils servant exclusivement à l’exécution par les organes fédéraux compétents de tâches en application de la loi du 3 février 1995 sur l’armée[^5], de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure[^6] ou de la loi fédérale du 3 octobre 2008 sur le renseignement civil[^7].
+- f. aux appareils servant exclusivement à l’exécution par les organes fédéraux compétents de tâches en application de la loi du 3 février 1995 sur l’armée[^9], de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure[^10] ou de la loi fédérale du 3 octobre 2008 sur le renseignement civil[^11].
 
 ###### Art. 4 Exigences essentielles
 
@@ -109,7 +111,7 @@ Les équipements doivent être conçus et fabriqués conformément à l’état 
 
 <sup>3</sup> Il peut charger des organismes suisses de normalisation indépendants d’élaborer des normes techniques ou s’en charger lui-même.
 
-<sup>4</sup> Il publie dans la Feuille fédérale sous forme de renvoi les normes techniques désignées[^8].
+<sup>4</sup> Il publie dans la Feuille fédérale sous forme de renvoi les normes techniques désignées[^12].
 
 ###### Art. 6 Respect des exigences essentielles en matière d’équipements
 
@@ -117,13 +119,13 @@ Les équipements doivent être conçus et fabriqués conformément à l’état 
 
 <sup>2</sup> En cas de modification d’une norme technique désignée, l’OFCOM indique à partir de quel moment la présomption de conformité énoncée à l’al. 1 cesse pour les équipements conformes à la version précédente.
 
-###### Art. 7 Organismes d’évaluation de la conformité[^9]
+###### Art. 7 Organismes d’évaluation de la conformité[^13]
 
 <sup>1</sup>
 
-Les organismes d’évaluation de la conformité qui établissent des rapports ou des attestations doivent:[^10]
+Les organismes d’évaluation de la conformité qui établissent des rapports ou des attestations doivent:[^14]
 
-- a. être accrédités conformément à l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation[^11];
+- a. être accrédités conformément à l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation[^15];
 - b. être reconnus par la Suisse en vertu d’accords internationaux, ou
 - c. être habilités à un autre titre par le droit suisse.
 
@@ -160,7 +162,7 @@ Le fabricant établit la documentation technique avant la mise sur le marché de
 
 <sup>2</sup> La documentation technique précise les exigences applicables et couvre, dans la mesure nécessaire à l’évaluation, la conception, la fabrication et le fonctionnement de l’appareil.
 
-<sup>3</sup> La documentation technique inclut une analyse et une évaluation adéquates du ou des risques.[^12]
+<sup>3</sup> La documentation technique inclut une analyse et une évaluation adéquates du ou des risques.[^16]
 
 <sup>4</sup>
 
@@ -189,6 +191,13 @@ La documentation technique doit comporter, le cas échéant, au moins les élém
 
 <sup>2</sup> En cas de mise sur le marché de séries d’appareils, le délai court à partir de la date de la mise sur le marché du dernier appareil de la série concernée.
 
+<sup>3</sup>
+
+Le prestataire de services d’exécution des commandes est soumis à l’obligation mentionnée à l’al. 1:
+
+- a. si le fabricant et son mandataire ne sont pas établis en Suisse, et
+- b. si l’importateur importe l’appareil pour son propre usage.[^17]
+
 ###### Art. 13 Marque de conformité, informations d’identification et de traçabilité
 
 <sup>1</sup> Chaque appareil doit porter la marque de conformité visée à l’annexe 1, ch. 1, ou la marque de conformité étrangère visée à l’annexe 1, ch. 2.
@@ -200,6 +209,8 @@ La documentation technique doit comporter, le cas échéant, au moins les élém
 <sup>4</sup> Chaque appareil doit porter le nom, la raison sociale ou la marque déposée du fabricant ainsi que l’adresse postale à laquelle il peut être contacté. Lorsque ce n’est pas possible, ces informations doivent figurer sur son emballage ou dans un document l’accompagnant. L’adresse précise un lieu unique où le fabricant peut être contacté. Les coordonnées sont indiquées dans une langue aisément compréhensible par les utilisateurs finaux.
 
 <sup>5</sup> Si le fabricant n’est pas établi en Suisse, chaque appareil doit également porter le nom, la raison sociale ou la marque déposée de l’importateur, ainsi que l’adresse postale à laquelle il peut être contacté. Lorsque ce n’est pas possible, ces informations doivent figurer sur l’emballage de l’appareil ou dans un document l’accompagnant. Les coordonnées sont indiquées dans une langue aisément compréhensible par les utilisateurs finaux.
+
+<sup>6</sup> Si le fabricant et son mandataire ne sont pas établis en Suisse, et que l’importateur importe l’appareil pour son propre usage, chaque appareil doit également porter le nom, la raison sociale ou la marque déposée du prestataire de services d’exécution des commandes, ainsi que l’adresse postale à laquelle il peut être contacté. Lorsque ce n’est pas possible, ces informations doivent figurer sur l’emballage de l’appareil ou dans un document l’accompagnant. Les coordonnées sont indiquées dans une langue aisément compréhensible par les utilisateurs finaux.[^18]
 
 ###### Art. 14 Autres informations
 
@@ -226,7 +237,7 @@ Chaque appareil doit être accompagné des informations suivantes:
 
 <sup>3</sup>
 
-La documentation qui accompagne un appareil visé à l’al. 2 doit contenir les indications suivantes, en plus de celles qui sont demandées à l’art. 10, al. 2 à 4:
+La documentation qui accompagne un appareil visé à l’al. 2 doit contenir les indications suivantes, en plus de celles qui sont demandées à l’art. 13, al. 3 à 6:[^19]
 
 - a. la désignation de l’installation fixe dans laquelle il doit être incorporé et les caractéristiques de cette dernière en termes de compatibilité électromagnétique;
 - b. les dispositions qui doivent être prises au moment de l’incorporation de l’appareil dans ladite installation pour éviter que sa conformité n’en soit affectée.
@@ -254,7 +265,9 @@ Les importateurs et les distributeurs doivent s’assurer que, tant qu’un appa
 
 <sup>2</sup> Les distributeurs qui considèrent ou ont des raisons de supposer qu’un appareil qu’ils ont mis à disposition sur le marché n’est pas conforme à la présente ordonnance doivent s’assurer que les mesures correctives nécessaires soient prises pour le mettre en conformité ou, si nécessaire, le retirer ou le rappeler.
 
-<sup>3</sup> En outre, si l’appareil présente un risque, les fabricants, les importateurs et les distributeurs doivent en informer immédiatement l’OFCOM, en fournissant notamment des précisions sur la non-conformité et sur les mesures correctives prises.
+<sup>3</sup> Si l’appareil présente un risque, les fabricants, les mandataires, les importateurs et les distributeurs doivent en informer immédiatement l’OFCOM, en fournissant notamment des précisions sur la non-conformité et sur les mesures correctives prises.[^20]
+
+<sup>4</sup> Si l’appareil présente un risque, les prestataires de services d’exécution des commandes doivent en informer immédiatement l’OFCOM, en fournissant notamment des précisions sur la non-conformité et sur les mesures correctives prises, pour autant que ni le fabricant ni son mandataire ne soient établis en Suisse et que l’importateur ait importé l’appareil pour son propre usage.[^21]
 
 ###### Art. 19 Obligations de collaboration
 
@@ -262,7 +275,7 @@ Les importateurs et les distributeurs doivent s’assurer que, tant qu’un appa
 
 <sup>2</sup> Les informations et documents doivent être communiqués par écrit sur support papier ou par voie électronique, dans une langue aisément compréhensible par l’OFCOM.
 
-<sup>3</sup> Sur demande de l’OFCOM, les opérateurs économiques lui apportent leur coopération à la mise en œuvre de toute mesure destinée à éliminer les risques présentés par un appareil qu’ils ont mis à disposition sur le marché. Cette obligation vaut également pour le mandataire en ce qui concerne les appareils couverts par son mandat.
+<sup>3</sup> Sur demande de l’OFCOM, les opérateurs économiques et les prestataires de services de la société de l’information lui apportent leur coopération à la mise en oeuvre de toute mesure destinée à éliminer les risques présentés par un appareil qu’ils ont mis à disposition sur le marché. Cette obligation vaut également pour le mandataire en ce qui concerne les appareils couverts par son mandat.[^22]
 
 # Chapitre 3 Installations fixes
 
@@ -333,7 +346,7 @@ Dans le cadre des contrôles, les exploitants et les utilisateurs sont tenus de 
 
 <sup>1</sup>
 
-L’OFCOM fait procéder à des essais sur un équipement par un laboratoire remplissant une des conditions mentionnées à l’art. 7, al. 1, let. a à c:[^13]
+L’OFCOM fait procéder à des essais sur un équipement par un laboratoire remplissant une des conditions mentionnées à l’art. 7, al. 1, let. a à c:[^23]
 
 - a. si les essais qu’il a lui-même effectués établissent que cet équipement ne respecte pas les exigences essentielles, et
 - b. si la demande en est faite par la personne responsable de la mise à disposition sur le marché de l’appareil ou par le propriétaire de l’installation fixe.
@@ -369,7 +382,7 @@ L’OFCOM peut informer la population de la non-conformité technique d’un app
 - d. des photographies de l’appareil et de son emballage;
 - e. la date de la décision de non-conformité.
 
-<sup>5</sup> Il peut participer à des bases de données internationales d’échanges d’informations entre autorités de surveillance du marché et y saisir les informations mentionnées à l’al. 4.[^14]
+<sup>5</sup> Il peut participer à des bases de données internationales d’échanges d’informations entre autorités de surveillance du marché et y saisir les informations mentionnées à l’al. 4.[^24]
 
 # Chapitre 8 Perturbations
 
@@ -400,15 +413,15 @@ L’OFCOM perçoit un émolument:
 
 <sup>3</sup> L’émolument perçu pour rechercher l’origine d’une perturbation se monte à 175 francs au minimum. Le temps nécessaire pour se rendre sur place n’est pas pris en considération.
 
-<sup>4</sup> Au surplus, l’ordonnance générale du 8 septembre 2004 sur les émoluments[^15] est applicable.
+<sup>4</sup> Au surplus, l’ordonnance générale du 8 septembre 2004 sur les émoluments[^25] est applicable.
 
 # Chapitre 10 Dispositions finales
 
 ###### Art. 30 Abrogation et modification d’autres actes
 
-<sup>1</sup> L’ordonnance du 18 novembre 2009 sur la compatibilité électromagnétique[^16] est abrogée.
+<sup>1</sup> L’ordonnance du 18 novembre 2009 sur la compatibilité électromagnétique[^26] est abrogée.
 
-<sup>2</sup> et <sup>3</sup>…[^17]
+<sup>2</sup> et <sup>3</sup>…[^27]
 
 ###### Art. 31 Entrée en vigueur
 
@@ -431,7 +444,7 @@ Annexe 1
 
 ## 2. Marque de conformité étrangère
 
-- 2.1. Est admise la marque de conformité définie à l’annexe II du règlement (CE) n<sup>o</sup> 765/2008<sup>[^18]</sup>. L’illustration a un caractère informatif.
+- 2.1. Est admise la marque de conformité définie à l’annexe II du règlement (CE) n<sup>o</sup> 765/2008<sup>[^28]</sup>. L’illustration a un caractère informatif.
 
 [Bild]
 
@@ -528,24 +541,34 @@ Annexe 4
   - [tab] (date et lieu d’établissement):
   - [tab] (nom, fonction) (signature):
 
-<sup>2</sup> La déclaration de conformité pour un appareil portant la marque de conformité étrangère selon l’annexe 1, ch. 2, doit être établie selon le modèle visé à l’annexe IV de la directive 2014/30/UE<sup>[^19]</sup>.
+<sup>2</sup> La déclaration de conformité pour un appareil portant la marque de conformité étrangère selon l’annexe 1, ch. 2, doit être établie selon le modèle visé à l’annexe IV de la directive 2014/30/UE<sup>[^29]</sup>.
 
 [^1]: RS 734.0
 [^2]: RS 784.10
 [^3]: RS 946.51
-[^4]: RS 784.101.2. Nouvelle expression selon l’art. 43 al. 1 let. d de l’O du 25 nov. 2015 sur les installations de télécommunication, en vigueur depuis le 13 juin 2016 (RO 2016 179).
-[^5]: RS 510.10
-[^6]: RS 120
-[^7]: RS 121
-[^8]: Les normes peuvent être consultées gratuitement ou obtenues contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour, www.snv.ch.
-[^9]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6137).
-[^10]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6137).
-[^11]: RS 946.512
-[^12]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6137).
+[^4]: Introduite par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 16 juil. 2021 (RO 2020 6137).
+[^5]: RS 783.0
+[^6]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 16 juil. 2021 (RO 2020 6137).
+[^7]: Introduite par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 16 juil. 2021 (RO 2020 6137).
+[^8]: RS 784.101.2. Nouvelle expression selon l’art. 43 al. 1 let. d de l’O du 25 nov. 2015 sur les installations de télécommunication, en vigueur depuis le 13 juin 2016 (RO 2016 179).
+[^9]: RS 510.10
+[^10]: RS 120
+[^11]: RS 121
+[^12]: Les normes peuvent être consultées gratuitement ou obtenues contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour, www.snv.ch.
 [^13]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6137).
-[^14]: Introduit par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6137).
-[^15]: RS 172.041.1
-[^16]: [RO 2009 6243, 2014 4159]
-[^17]: Les mod. peuvent être consultées au RO 2016 119.
-[^18]: Règlement (CE) no 765/2008 du Parlement européen et du Conseil du 9 juillet 2008 fixant les prescriptions relatives à l’accréditation et à la surveillance du marché pour la commercialisation des produits et abrogeant le règlement (CEE) no 339/93 du Conseil, version du JO L 218, du 13.08.2008, p. 30.
-[^19]: Directive 2014/30/UE du Parlement européen et du Conseil du 26 février 2014 relative à l’harmonisation des législations des Etats membres concernant la compatibilité électromagnétique (refonte), version du JO L 96, du 26.02.2014, p. 79.
+[^14]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6137).
+[^15]: RS 946.512
+[^16]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6137).
+[^17]: Introduit par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 16 juil. 2021 (RO 2020 6137).
+[^18]: Introduit par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 16 juil. 2021 (RO 2020 6137).
+[^19]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 16 juil. 2021 (RO 2020 6137).
+[^20]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 16 juil. 2021 (RO 2020 6137).
+[^21]: Introduit par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 16 juil. 2021 (RO 2020 6137).
+[^22]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 16 juil. 2021 (RO 2020 6137).
+[^23]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6137).
+[^24]: Introduit par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6137).
+[^25]: RS 172.041.1
+[^26]: [RO 2009 6243, 2014 4159]
+[^27]: Les mod. peuvent être consultées au RO 2016 119.
+[^28]: Règlement (CE) no 765/2008 du Parlement européen et du Conseil du 9 juillet 2008 fixant les prescriptions relatives à l’accréditation et à la surveillance du marché pour la commercialisation des produits et abrogeant le règlement (CEE) no 339/93 du Conseil, version du JO L 218, du 13.08.2008, p. 30.
+[^29]: Directive 2014/30/UE du Parlement européen et du Conseil du 26 février 2014 relative à l’harmonisation des législations des Etats membres concernant la compatibilité électromagnétique (refonte), version du JO L 96, du 26.02.2014, p. 79.
