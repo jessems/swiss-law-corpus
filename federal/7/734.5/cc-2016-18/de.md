@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/18"
 title: "Verordnung vom 25. November 2015 über die elektromagnetische Verträglichkeit (VEMV)"
 short: "VEMV"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/18/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2016-18-20210101-de-xml-1.xml"
+version: "2021-07-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/18/20210716/de/xml/fedlex-data-admin-ch-eli-cc-2016-18-20210716-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die elektromagnetische Verträglichkeit
 
 (VEMV)
 
-vom 25. November 2015 (Stand am 1. Januar 2021)
+vom 25. November 2015 (Stand am 16. Juli 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -62,7 +62,9 @@ In dieser Verordnung bedeutet:
 - l. *bevollmächtigte Person**:* jede in der Schweiz ansässige natürliche oder juristische Person, die von einer Herstellerin schriftlich beauftragt wurde, in ihrem Namen bestimmte Aufgaben wahrzunehmen;
 - m. *Importeurin**:* jede in der Schweiz ansässige natürliche oder juristische Person, die ein Gerät aus dem Ausland auf dem Schweizer Markt in Verkehr bringt;
 - n. *Händlerin**:* jede natürliche oder juristische Person in der Lieferkette, die ein Gerät auf dem Markt bereitstellt, mit Ausnahme der Herstellerin oder der Importeurin;
-- o. *Wirtschaftsakteurinnen**:* die Herstellerin, die bevollmächtigte Person, die Importeurin und die Händlerin;
+- n<sup>bis</sup>.[^4] *Fulfilment-Dienstleisterin:* jede natürliche oder juristische Person, die im Rahmen einer Geschäftstätigkeit mindestens zwei der folgenden Dienstleistungen anbietet: Lagerhaltung, Verpackung, Adressierung und Versand von Produkten, ohne deren Eigentümerin zu sein; ausgenommen sind Postdienste nach Artikel 2 Buchstabe a des Postgesetzes vom 17. Dezember 2010[^5] und alle sonstigen Warenverkehrsdienstleistungen;
+- o.[^6] *Wirtschaftsakteurin:* jede Herstellerin, bevollmächtigte Person, Importeurin, Händlerin, Fulfilment-Dienstleisterin oder jede andere natürliche oder juristische Person, die Pflichten im Zusammenhang mit der Herstellung von Produkten, deren Bereitstellung auf dem Markt oder deren Inbetriebnahme unterliegt;
+- o<sup>bis</sup>.[^7] *Anbieterin von Diensten der Informationsgesellschaft:*jede natürliche oder juristische Person, die einen Dienst der Informationsgesellschaft anbietet, das heisst jede in der Regel gegen Entgelt, im Fernabsatz, elektronisch und auf individuellen Abruf einer Empfängerin oder eines Empfängers erbrachte Dienstleistung;
 - p. *Konformitätskennzeichen**:* Kennzeichen, durch das die Herstellerin anzeigt, dass das Gerät den anwendbaren Anforderungen genügt, die in der Gesetzgebung der Schweiz über ihre Anbringung festgelegt sind.
 
 <sup>2</sup> Der Import von Geräten für den Schweizer Markt ist dem Inverkehrbringen gleichzusetzen.
@@ -89,10 +91,10 @@ Diese Verordnung gilt nicht für:
   Betriebsmittel:
   - 1. die einen so niedrigen Pegel an elektromagnetischen Emissionen haben oder in so geringem Umfang zu elektromagnetischen Emissionen beitragen, dass ein bestimmungsgemässer Betrieb von Fernmeldeanlagen und sonstigen Betriebsmitteln möglich ist, und
   - 2. die unter Einfluss der bei ihrem Einsatz üblichen elektromagnetischen Störungen ohne unzumutbare Beeinträchtigung benutzt werden können;
-- c. Funkanlagen nach Artikel 2 Absatz 1 Buchstabe a der Verordnung vom 25. November 2015[^4] über Fernmeldeanlagen[^5] für die Teilnahme am Amateurfunk, mit Ausnahme der auf dem Markt bereitgestellten Anlagen;
+- c. Funkanlagen nach Artikel 2 Absatz 1 Buchstabe a der Verordnung vom 25. November 2015[^8] über Fernmeldeanlagen[^9] für die Teilnahme am Amateurfunk, mit Ausnahme der auf dem Markt bereitgestellten Anlagen;
 - d. Bausätze, die von Funkamateurinnen und -amateuren zusammenzubauen sind, und auf dem Markt bereitgestellte Anlagen, die von solchen Personen und für solche Personen umgebaut werden;
 - e. massgefertigte Erprobungsmodule, die von Fachleuten ausschliesslich in Forschungs- und Entwicklungseinrichtungen für solche Zwecke verwendet werden;
-- f Geräte, die ausschliesslich zur Aufgabenerfüllung nach dem Militärgesetz vom 3. Februar 1995[^6], dem Bundesgesetz vom 21. März 1997[^7] über Massnahmen zur Wahrung der inneren Sicherheit oder dem Bundesgesetz vom 3. Oktober 2008[^8] über die Zuständigkeiten im Bereich des zivilen Nachrichtendienstes durch die zuständigen Behörden verwendet werden.
+- f Geräte, die ausschliesslich zur Aufgabenerfüllung nach dem Militärgesetz vom 3. Februar 1995[^10], dem Bundesgesetz vom 21. März 1997[^11] über Massnahmen zur Wahrung der inneren Sicherheit oder dem Bundesgesetz vom 3. Oktober 2008[^12] über die Zuständigkeiten im Bereich des zivilen Nachrichtendienstes durch die zuständigen Behörden verwendet werden.
 
 ###### Art. 4 Grundlegende Anforderungen
 
@@ -109,7 +111,7 @@ Betriebsmittel müssen nach dem Stand der Technik so entworfen und gefertigt sei
 
 <sup>3</sup> Es kann unabhängige schweizerische Normierungsorganisationen beauftragen, technische Normen zu schaffen, oder dies selbst tun.
 
-<sup>4</sup> Es veröffentlicht die bezeichneten technischen Normen im Bundesblatt[^9] durch Verweis.
+<sup>4</sup> Es veröffentlicht die bezeichneten technischen Normen im Bundesblatt[^13] durch Verweis.
 
 ###### Art. 6 Erfüllung der grundlegenden Anforderungen an Betriebsmittel
 
@@ -117,13 +119,13 @@ Betriebsmittel müssen nach dem Stand der Technik so entworfen und gefertigt sei
 
 <sup>2</sup> Wird eine bezeichnete technische Norm geändert, so gibt das BAKOM bekannt, ab welchem Zeitpunkt die Vermutung nach Absatz 1 für konforme Betriebsmittel nach der vorangehenden Fassung dahinfällt.
 
-###### Art. 7 Konformitätsbewertungsstellen[^10]
+###### Art. 7 Konformitätsbewertungsstellen[^14]
 
 <sup>1</sup>
 
-Die Konformitätsbewertungsstellen, die Berichte ausarbeiten oder Erklärungen ausstellen, müssen:[^11]
+Die Konformitätsbewertungsstellen, die Berichte ausarbeiten oder Erklärungen ausstellen, müssen:[^15]
 
-- a. entsprechend der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 1996[^12] akkreditiert sein;
+- a. entsprechend der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 1996[^16] akkreditiert sein;
 - b. in der Schweiz aufgrund internationaler Abkommen anerkannt sein; oder
 - c. nach schweizerischem Recht auf andere Weise ermächtigt sein.
 
@@ -161,7 +163,7 @@ Die Herstellerin erstellt vor dem Inverkehrbringen der Geräte die technischen U
 
 <sup>2</sup> Sie führen die anwendbaren Anforderungen auf und erfassen den Entwurf, die Herstellung und den Betrieb des Geräts, soweit sie für die Bewertung von Belang sind.
 
-<sup>3</sup> Die technischen Unterlagen müssen eine geeignete Risikoanalyse und -bewertung enthalten.[^13]
+<sup>3</sup> Die technischen Unterlagen müssen eine geeignete Risikoanalyse und -bewertung enthalten.[^17]
 
 <sup>4</sup>
 
@@ -190,6 +192,13 @@ Die technischen Unterlagen müssen gegebenenfalls mindestens die folgenden Eleme
 
 <sup>2</sup> Bei Inverkehrbringen von Geräteserien beginnt diese Frist mit dem Datum des Inverkehrbringens des letzten Geräts der betroffenen Serie zu laufen.
 
+<sup>3</sup>
+
+Die Fulfilment-Dienstleisterin untersteht der Pflicht nach Absatz 1, wenn:
+
+- a. die Herstellerin und die von ihr bevollmächtigte Person nicht in der Schweiz niedergelassen sind; und
+- b. die Importeurin das Gerät für den Eigengebrauch importiert.[^18]
+
 ###### Art. 13 Konformitätskennzeichen, Informationen zur Identifizierung und Rückverfolgbarkeit
 
 <sup>1</sup> Jedes Gerät muss mit dem Konformitätskennzeichen nach Anhang 1 Ziffer 1 oder mit dem ausländischen Konformitätskennzeichen nach Anhang 1 Ziffer 2 gekennzeichnet werden.
@@ -201,6 +210,8 @@ Die technischen Unterlagen müssen gegebenenfalls mindestens die folgenden Eleme
 <sup>4</sup> Auf jedem Gerät müssen der Name, die Firma oder die eingetragene Handelsmarke der Herstellerin und die Postadresse, unter der sie erreicht werden kann, angebracht werden. Ist dies nicht möglich ist, so müssen diese Informationen auf der Verpackung oder in einem Begleitdokument angegeben werden. Die Adresse bezieht sich auf eine zentrale Anlaufstelle, unter der die Herstellerin erreicht werden kann. Die Kontaktdaten sind in einer Sprache anzugeben, die für die Endnutzerinnen und Endnutzer leicht verständlich ist.
 
 <sup>5</sup> Ist die Herstellerin nicht in der Schweiz ansässig, so muss jedes Gerät zusätzlich den Namen, die Firma oder die eingetragene Handelsmarke der Importeurin und die Postadresse, unter der sie erreicht werden kann, tragen. Ist dies nicht möglich, so müssen diese Informationen auf der Verpackung des Geräts oder in einem Begleitdokument angegeben werden. Die Kontaktdaten sind in einer Sprache anzugeben, die für die Endnutzerinnen und Endnutzer leicht verständlich ist.
+
+<sup>6</sup> Wenn die Herstellerin und die von ihr bevollmächtigte Person nicht in der Schweiz ansässig sind und die Importeurin das Gerät für den Eigengebrauch importiert, müssen auf jedem Gerät zusätzlich der Name, die Firma oder die eingetragene Handelsmarke der Fulfilment-Dienstleisterin sowie die Postadresse, unter der sie erreicht werden kann, angebracht werden. Ist dies nicht möglich, so müssen diese Informationen auf der Verpackung des Geräts oder in einem Begleitdokument angegeben werden. Die Kontaktdaten sind in einer Sprache anzugeben, die für die Endnutzerinnen und Endnutzer leicht verständlich ist.[^19]
 
 ###### Art. 14 Weitere Informationen
 
@@ -227,7 +238,7 @@ Jedem Gerät müssen folgende Informationen beigefügt werden:
 
 <sup>3</sup>
 
-Die einem Gerät nach Absatz 2 beigefügten Unterlagen müssen neben den Angaben nach Artikel 10 Absatz 2–4 folgende weitere Angaben enthalten:
+Die einem Gerät nach Absatz 2 beigefügten Unterlagen müssen neben den Angaben nach Artikel 13 Absätze 3–6 folgende weitere Angaben enthalten:[^20]
 
 - a. die Bezeichnung der ortsfesten Anlage, in die es eingebaut werden soll, und deren Merkmale der elektromagnetischen Verträglichkeit;
 - b. die Vorkehrungen, die bei dessen Einbau in die Anlage zu treffen sind, damit deren Konformität nicht beeinträchtigt wird.
@@ -255,7 +266,9 @@ Solange sich ein Gerät in der Verantwortung der Importeurinnen und der Händler
 
 <sup>2</sup> Händlerinnen, die der Auffassung sind oder Grund zu der Annahme haben, dass ein von ihnen auf dem Markt bereitgestelltes Gerät nicht dieser Verordnung entspricht, müssen dafür sorgen, dass die erforderlichen Korrekturmassnahmen ergriffen werden, um die Konformität dieses Geräts herzustellen, oder, falls erforderlich, es zurückzunehmen oder zurückzurufen.
 
-<sup>3</sup> Sind mit dem Gerät Risiken verbunden, so müssen die Herstellerinnen, Importeurinnen und Händlerinnen ausserdem unverzüglich das BAKOM darüber unterrichten und dabei ausführliche Angaben machen, insbesondere über die Nichtkonformität und die ergriffenen Korrekturmassnahmen.
+<sup>3</sup> Sind mit dem Gerät Risiken verbunden, so müssen die Herstellerinnen, bevollmächtigten Personen, Importeurinnen und Händlerinnen unverzüglich das BAKOM darüber unterrichten und dabei ausführliche Angaben machen, insbesondere über die Nichtkonformität und die ergriffenen Korrekturmassnahmen.[^21]
+
+<sup>4</sup> Sind mit dem Gerät Risiken verbunden, so müssen die Fulfilment-Dienstleisterinnen unverzüglich das BAKOM darüber unterrichten und dabei ausführliche Angaben machen, insbesondere über die Nichtkonformität und die ergriffenen Korrekturmassnahmen, sofern weder die Herstellerin noch die von ihr bevollmächtigte Person in der Schweiz ansässig ist und die Importeurin das Gerät für den Eigengebrauch importiert hat.[^22]
 
 ###### Art. 19 Mitwirkungspflichten
 
@@ -263,7 +276,7 @@ Solange sich ein Gerät in der Verantwortung der Importeurinnen und der Händler
 
 <sup>2</sup> Die Informationen und Dokumente müssen schriftlich in Papierform oder auf elektronischem Wege in einer Sprache, die für das BAKOM leicht verständlich ist, übermittelt werden.
 
-<sup>3</sup> Auf Verlangen des BAKOM wirken die Wirtschaftsakteurinnen bei der Umsetzung aller Massnahmen zur Abwendung von Risiken mit, die mit den von ihnen auf dem Markt bereitgestellten Geräten verbunden sind. Diese Pflicht gilt auch für die bevollmächtige Person für die Geräte, die von ihrer Vollmacht betroffen sind.
+<sup>3</sup> Auf Verlangen des BAKOM wirken die Wirtschaftsakteurinnen und Anbieterinnen von Diensten der Informationsgesellschaft bei der Umsetzung aller Massnahmen zur Abwendung von Risiken mit, die mit den von ihnen auf dem Markt bereitgestellten Geräten verbunden sind. Diese Pflicht gilt auch für die bevollmächtige Person für die Geräte, die von ihrer Vollmacht betroffen sind.[^23]
 
 # 3. Kapitel: Ortsfeste Anlagen
 
@@ -334,7 +347,7 @@ Bei den Kontrollen müssen die Betreiberinnen und Betreiber sowie die Benutzerin
 
 <sup>1</sup>
 
-Das BAKOM lässt ein Betriebsmittel von einer Stelle prüfen, die eine der Voraussetzungen nach Artikel 7 Absatz 1 Buchstaben a–c erfüllt, wenn:[^14]
+Das BAKOM lässt ein Betriebsmittel von einer Stelle prüfen, die eine der Voraussetzungen nach Artikel 7 Absatz 1 Buchstaben a–c erfüllt, wenn:[^24]
 
 - a. die Prüfungen, die das BAKOM durchgeführt hat, belegen, dass dieses Betriebsmittel die grundlegenden Anforderungen nicht erfüllt; und
 - b. das Gesuch von der für die Bereitstellung des Geräts auf dem Markt verantwortlichen Person oder der Eigentümerin oder dem Eigentümer einer ortsfesten Anlage gestellt wird.
@@ -370,7 +383,7 @@ Das BAKOM kann die Bevölkerung über die technische Nichtkonformität eines Ger
 - d. Fotografien des Geräts und dessen Verpackung;
 - e. das Datum der Verfügung betreffend Nichtkonformität.
 
-<sup>5</sup> Es kann sich an internationalen Datenbanken für den Informationsaustausch zwischen Marktaufsichtsbehörden beteiligen und dort die in Absatz 4 genannten Informationen erfassen.[^15]
+<sup>5</sup> Es kann sich an internationalen Datenbanken für den Informationsaustausch zwischen Marktaufsichtsbehörden beteiligen und dort die in Absatz 4 genannten Informationen erfassen.[^25]
 
 # 8. Kapitel: Störungen
 
@@ -401,15 +414,15 @@ Das BAKOM erhebt Gebühren für:
 
 <sup>3</sup> Die für die Ermittlung der Störungsherkunft zu erhebende Gebühr beträgt mindestens 175 Franken. Die Zeit, die benötigt wird, um sich vor Ort zu begeben, wird nicht berücksichtigt.
 
-<sup>4</sup> Im Übrigen ist die Allgemeine Gebührenverordnung vom 8. September 2004[^16] anwendbar.
+<sup>4</sup> Im Übrigen ist die Allgemeine Gebührenverordnung vom 8. September 2004[^26] anwendbar.
 
 # 10. Kapitel: Schlussbestimmungen
 
 ###### Art. 30 Aufhebung und Änderung bisherigen Rechts
 
-<sup>1</sup> Die Verordnung vom 18. November 2009[^17] über die elektromagnetische Verträglichkeit wird aufgehoben.
+<sup>1</sup> Die Verordnung vom 18. November 2009[^27] über die elektromagnetische Verträglichkeit wird aufgehoben.
 
-<sup>2</sup> und <sup>3</sup> ...[^18]
+<sup>2</sup> und <sup>3</sup> ...[^28]
 
 ###### Art. 31 Inkrafttreten
 
@@ -432,7 +445,7 @@ Anhang 1
 
 ## 2. Ausländisches Konformitätskennzeichen
 
-- 2.1 Zugelassen ist das Konformitätskennzeichen, das in Anhang II der Verordnung (EG) Nr. 765/2008[^19] festgelegt ist. Die Illustration dient Informationszwecken.
+- 2.1 Zugelassen ist das Konformitätskennzeichen, das in Anhang II der Verordnung (EG) Nr. 765/2008[^29] festgelegt ist. Die Illustration dient Informationszwecken.
 
 [Bild]
 
@@ -528,25 +541,35 @@ Anhang 4
   - [tab] (Ort und Datum der Ausstellung):
   - [tab] (Name, Funktion) (Unterschrift):
 
-<sup>2</sup> Die Konformitätserklärung für ein Gerät, das das ausländische Konformitätskennzeichen gemäss Anhang 1 Ziffer 2 trägt, muss nach der Vorlage gemäss Anhang IV der Richtlinie 2014/30/EU[^20] ausgestellt werden.
+<sup>2</sup> Die Konformitätserklärung für ein Gerät, das das ausländische Konformitätskennzeichen gemäss Anhang 1 Ziffer 2 trägt, muss nach der Vorlage gemäss Anhang IV der Richtlinie 2014/30/EU[^30] ausgestellt werden.
 
 [^1]: SR 734.0
 [^2]: SR 784.10
 [^3]: SR 946.51
-[^4]: SR 784.101.2
-[^5]: Bezeichnung gemäss Art. 43 Abs. 1 Bst. d der V vom 25. Nov. 2015 über Fernmeldeanlagen, in Kraft seit 13. Juni 2016 (AS 2016 179).
-[^6]: SR 510.10
-[^7]: SR 120
-[^8]: SR 121
-[^9]: Die Normen können kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^10]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6137).
-[^11]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6137).
-[^12]: SR 946.512
-[^13]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6137).
+[^4]: Eingefügt durch Ziff. I der V vom 18. Nov. 2020, in Kraft seit 16. Juli 2021 (AS 2020 6137).
+[^5]: SR 783.0
+[^6]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 16. Juli 2021 (AS 2020 6137).
+[^7]: Eingefügt durch Ziff. I der V vom 18. Nov. 2020, in Kraft seit 16. Juli 2021 (AS 2020 6137).
+[^8]: SR 784.101.2
+[^9]: Bezeichnung gemäss Art. 43 Abs. 1 Bst. d der V vom 25. Nov. 2015 über Fernmeldeanlagen, in Kraft seit 13. Juni 2016 (AS 2016 179).
+[^10]: SR 510.10
+[^11]: SR 120
+[^12]: SR 121
+[^13]: Die Normen können kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
 [^14]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6137).
-[^15]: Eingefügt durch Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6137).
-[^16]: SR 172.041.1
-[^17]: [AS 2009 6243, 2014 4159]
-[^18]: Die Änderungen können unter AS 2016 119 konsultiert werden.
-[^19]: Verordnung (EG) Nr. 765/2008 des Europäischen Parlaments und des Rates vom 9. Juli 2008 über die Vorschriften für die Akkreditierung und Marktüberwachung im Zusammenhang mit der Vermarktung von Produkten und zur Aufhebung der Verordnung (EWG) Nr. 339/93 des Rates, Fassung gemäss ABl. L 218, vom 13.08.2008, S. 30.
-[^20]: Richtlinie 2014/30/EU des Europäischen Parlaments und des Rates vom 26. Februar 2014 zur Harmonisierung der Rechtsvorschriften der Mitgliedstaaten über die elektromagnetische Verträglichkeit, Fassung gemäss ABl. L 96, vom 26.02.2014, S. 79.
+[^15]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6137).
+[^16]: SR 946.512
+[^17]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6137).
+[^18]: Eingefügt durch Ziff. I der V vom 18. Nov. 2020, in Kraft seit 16. Juli 2021 (AS 2020 6137).
+[^19]: Eingefügt durch Ziff. I der V vom 18. Nov. 2020, in Kraft seit 16. Juli 2021 (AS 2020 6137).
+[^20]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 16. Juli 2021 (AS 2020 6137).
+[^21]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 16. Juli 2021 (AS 2020 6137).
+[^22]: Eingefügt durch Ziff. I der V vom 18. Nov. 2020, in Kraft seit 16. Juli 2021 (AS 2020 6137).
+[^23]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 16. Juli 2021 (AS 2020 6137).
+[^24]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6137).
+[^25]: Eingefügt durch Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6137).
+[^26]: SR 172.041.1
+[^27]: [AS 2009 6243, 2014 4159]
+[^28]: Die Änderungen können unter AS 2016 119 konsultiert werden.
+[^29]: Verordnung (EG) Nr. 765/2008 des Europäischen Parlaments und des Rates vom 9. Juli 2008 über die Vorschriften für die Akkreditierung und Marktüberwachung im Zusammenhang mit der Vermarktung von Produkten und zur Aufhebung der Verordnung (EWG) Nr. 339/93 des Rates, Fassung gemäss ABl. L 218, vom 13.08.2008, S. 30.
+[^30]: Richtlinie 2014/30/EU des Europäischen Parlaments und des Rates vom 26. Februar 2014 zur Harmonisierung der Rechtsvorschriften der Mitgliedstaaten über die elektromagnetische Verträglichkeit, Fassung gemäss ABl. L 96, vom 26.02.2014, S. 79.

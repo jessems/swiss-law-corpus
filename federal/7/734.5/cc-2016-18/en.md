@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/18"
 title: "Ordinance of 25 November 2015 on Electromagnetic Compatibility (OEMC)"
 short: "OEMC"
 lang: "en"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/18/20210101/en/xml/fedlex-data-admin-ch-eli-cc-2016-18-20210101-en-xml-1.xml"
+version: "2021-07-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/18/20210716/en/xml/fedlex-data-admin-ch-eli-cc-2016-18-20210716-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance<br>on Electromagnetic Compatibility
 
 (OEMC)
 
-of 25 November 2015 (Status as of 1 January 2021)
+of 25 November 2015 (Status as of 16 July 2021)
 
 The Swiss Federal Council,
 
@@ -64,7 +64,9 @@ In this Ordinance:
 - l. *authorised representative* means any natural person or legal entity established in Switzerland that has received a written mandate from a manufacturer to act on its behalf in relation to specified tasks;
 - m. *importer* means any natural person or legal entity established in Switzerland that places apparatus from abroad on the Swiss market;
 - n. *distributor* means any natural person or legal entity in the supply chain, with the exception of the manufacturer or the importer, that makes an apparatus available on the market;
-- o. *economic operators* means the manufacturer, the authorised representative, the importer and the distributor;
+- n<sup>bis</sup>.[^4] *fulfilment service provider* means any natural person or legal entity that, in the course of a business activity, offers any two of the following services: warehousing, packaging, addressing and shipping of products, without being the owner of such products; not included are postal services under Article 2 letter a of the Postal Services Act of 17 December 2010[^5] and any other services involving the movement of goods;
+- o.[^6] *economic operator* means any manufacturer, authorised representative, importer, distributor, fulfilment service provider or any other natural person or legal entity that is subject to obligations connected with manufacturing, making available on the market or installing products;
+- o<sup>bis</sup>.[^7] *information society service provider*means any natural person or legal entity that offers an information society service, i.e. any service normally provided for a consideration, at a distance, electronically and at the individual request of a recipient;
 - p. *conformity marking* means a marking by which the manufacturer indicates that the apparatus is in conformity with the applicable requirements set out in the Swiss legislation providing for its affixing.
 
 <sup>2</sup> The import of an apparatus for the Swiss market is equivalent to placing on the market.
@@ -91,10 +93,10 @@ This Ordinance does not apply to:
   equipment:
   - 1. which is incapable of generating or contributing to electromagnetic emissions that exceed a level allowing telecommunications installations and other equipment to operate as intended, and
   - 2. which operates without unacceptable degradation in the presence of the electromagnetic disturbance normally consequent on its intended use;
-- c. radio equipment in accordance with Article 2 paragraph 1 letter a of the Ordinance of 25 November 2015[^4] on Telecommunications Installations[^5] used by radio amateurs, with the exception of the installations made available on the market;
+- c. radio equipment in accordance with Article 2 paragraph 1 letter a of the Ordinance of 25 November 2015[^8] on Telecommunications Installations[^9] used by radio amateurs, with the exception of the installations made available on the market;
 - d. kits which are to be assembled by radio amateurs and equipment made available on the market that are modified by and for radio amateurs;
 - e. custom-made test modules used by specialists exclusively in research and development facilities for such purposes;
-- f. apparatus used exclusively by the competent federal authorities to carry out tasks in accordance with the Armed Forces Act of 3 February 1995[^6], the Federal Act of 21 March 1997[^7] on Measures to Safeguard Internal Security and the Federal Act of 3 October 2008[^8] on Responsibilities in the Area of the Civilian Intelligence Service.
+- f. apparatus used exclusively by the competent federal authorities to carry out tasks in accordance with the Armed Forces Act of 3 February 1995[^10], the Federal Act of 21 March 1997[^11] on Measures to Safeguard Internal Security and the Federal Act of 3 October 2008[^12] on Responsibilities in the Area of the Civilian Intelligence Service.
 
 ###### Art. 4 Essential requirements
 
@@ -111,7 +113,7 @@ Equipment must be so designed and manufactured having regard to the state of the
 
 <sup>3</sup> It may instruct independent Swiss standards organisations to draw up technical standards, or do so itself.
 
-<sup>4</sup> It shall publish the designated technical standards by reference in the Federal Gazette[^9].
+<sup>4</sup> It shall publish the designated technical standards by reference in the Federal Gazette[^13].
 
 ###### Art. 6 Fulfilling essential requirements for equipment
 
@@ -119,13 +121,13 @@ Equipment must be so designed and manufactured having regard to the state of the
 
 <sup>2</sup> In the event of changes to a designated technical standard, OFCOM shall indicate the point in time from which the presumption of conformity stated in paragraph 1 ceases for equipment that complies with the previous standard.
 
-###### Art. 7 Conformity assessment bodies[^10]
+###### Art. 7 Conformity assessment bodies[^14]
 
 <sup>1</sup>
 
-Conformity assessment bodies that draw up reports or issue declarations must:[^11]
+Conformity assessment bodies that draw up reports or issue declarations must:[^15]
 
-- a. be accredited in accordance with the Accreditation and Designation Ordinance of 17 June 1996[^12];
+- a. be accredited in accordance with the Accreditation and Designation Ordinance of 17 June 1996[^16];
 - b. be recognised in Switzerland by virtue of international agreements; or
 - c. be otherwise qualified under Swiss legislation.
 
@@ -163,7 +165,7 @@ The manufacturer shall draw up the technical documentation before the apparatus 
 
 <sup>2</sup> It shall list the applicable requirements and cover the design, manufacture and operation of the apparatus insofar as they are relevant to the assessment.
 
-<sup>3</sup> The technical documentation must include an adequate analysis and assessment of risks.[^13]
+<sup>3</sup> The technical documentation must include an adequate analysis and assessment of risks.[^17]
 
 <sup>4</sup>
 
@@ -192,6 +194,13 @@ The technical documentation must contain at least the following elements, where 
 
 <sup>2</sup> Where a series of apparatus is placed on the market, this period begins on the date when the last apparatus in the series concerned was placed on the market.
 
+<sup>3</sup>
+
+The fulfilment service provider is subject to the obligation in paragraph 1 if:
+
+- a. the manufacturer and its authorised representative is not established in Switzerland; and
+- b. the importer imports the apparatus for its own personal use.[^18]
+
 ###### Art. 13 Conformity marking, information for identification and traceability
 
 <sup>1</sup> Each apparatus must bear the conformity marking in accordance with Annex 1 point 1 or the foreign conformity marking in accordance with Annex 1 point 2.
@@ -203,6 +212,8 @@ The technical documentation must contain at least the following elements, where 
 <sup>4</sup> The manufacturers must indicate its name, registered trade name or registered trademark and the postal address at which it may be contacted on every apparatus. If this is impossible, this information must be provided on the packaging or in a document accompanying the apparatus. The address must indicate a single point at which the manufacturer can be contacted. The contact details must be in a language easily understood by end users.
 
 <sup>5</sup> If the manufacturer is not based in Switzerland, every apparatus must also bear the names, registered trade name or the registered trademark of the importer and the postal address at which it can be contacted. If this is impossible, this information must be provided on the packaging for the apparatus or in an accompanying document. The contact details must be in a language easily understood by end users.
+
+<sup>6</sup> If the manufacturer and its authorised representative are not based in Switzerland and the importer imports the apparatus for its own personal use, each apparatus must also must indicate the name, registered trade name or registered trademark of the fulfilment service provider and the postal address at which it may be contacted. If this is impossible, this information must be provided on the packaging or in a document accompanying the apparatus. The contact details must be in a language easily understood by end users.[^19]
 
 ###### Art. 14 Further information
 
@@ -229,7 +240,7 @@ Every apparatus must carry the following information:
 
 <sup>3</sup>
 
-In addition to the information mentioned in Article 10 paragraphs 2–4, the documentation accompanying apparatus referred to in paragraph 2 must contain the following information:
+In addition to the information mentioned in Article 13 paragraphs 3–6, the documentation accompanying apparatus referred to in paragraph 2 must contain the following information:[^20]
 
 - a. identification of the fixed installation into which it is to be incorporated and its electromagnetic compatibility characteristics;
 - b. the precautions to be taken for the incorporation of the apparatus into the installation in order not to compromise the conformity of that installation.
@@ -257,7 +268,9 @@ Importers or distributors shall ensure that, while apparatus is under their resp
 
 <sup>2</sup> Distributors that consider or have reason to believe that apparatus that they have made available on the market does not comply with this Ordinance must ensure that the required corrective measures are immediately taken to bring the apparatus into conformity, or, if required, to withdraw or recall the same.
 
-<sup>3</sup> Where the apparatus presents a risk, the manufacturers, importers and distributors must also immediately notify OFCOM to that effect, giving details, in particular, of the non-compliance and of any corrective measures taken.
+<sup>3</sup> Where the apparatus presents a risk, the manufacturers, authorised representatives, importers and distributors must also immediately notify OFCOM to that effect, giving details, in particular, of the non-compliance and of any corrective measures taken.[^21]
+
+<sup>4</sup> Where the apparatus presents a risk, the fulfilment service providers must also immediately notify OFCOM to that effect, giving details, in particular, of the non-compliance and of any corrective measures taken, unless the manufacturer or its authorised representative is based in Switzerland and the importer has imported the apparatus for its own personal use.[^22]
 
 ###### Art. 19 Obligations to cooperate
 
@@ -265,7 +278,7 @@ Importers or distributors shall ensure that, while apparatus is under their resp
 
 <sup>2</sup> The information and documents must be provided in paper or electronic form in a language that OFCOM can easily understand.
 
-<sup>3</sup> At OFCOM’s request, economic operators shall cooperate on any measures taken to eliminate the risks posed by apparatus which they have placed on the market. This obligation also applies to the authorised representative for the apparatus covered by its mandate.
+<sup>3</sup> At OFCOM’s request, economic operators and information society service providers shall cooperate on any measures taken to eliminate the risks posed by apparatus which they have placed on the market. This obligation also applies to the authorised representative for the apparatus covered by its mandate.[^23]
 
 # Chapter 3 Fixed Installations
 
@@ -336,7 +349,7 @@ With regard to the inspections, operators and users must disclose the following:
 
 <sup>1</sup>
 
-OFCOM shall arrange for a body that meets one of the requirements of Article 7 paragraph 1 letters a–c oar to test equipment if:[^14]
+OFCOM shall arrange for a body that meets one of the requirements of Article 7 paragraph 1 letters a–c oar to test equipment if:[^24]
 
 - a. the tests carried out by OFCOM suggest that the equipment does not meet the essential requirements; and
 - b. the request is made by the person responsible for making the apparatus available on the market or the owner of a fixed installation.
@@ -371,7 +384,7 @@ OFCOM may inform the public of the technical non-conformity of an apparatus, in 
 - c. the information that allow it to be identified, such as the manufacturer, brand and type;
 - d. photographs of the apparatus and its packaging;
 - e. the date of the decision on non-conformity.
-- [tab] <sup>5</sup> It may participate in international databases for the exchange of information between market supervisory authorities and record therein the information referred to in paragraph 4.[^15]
+- [tab] <sup>5</sup> It may participate in international databases for the exchange of information between market supervisory authorities and record therein the information referred to in paragraph 4.[^25]
 
 # Chapter 8 Disturbance
 
@@ -402,15 +415,15 @@ OFCOM shall charge fees for:
 
 <sup>3</sup> The fee charged for ascertaining the cause of disturbance is at least 175 francs. No charge is made for travelling time.
 
-<sup>4</sup> In addition, the General Fees Ordinance of 8 September 2004[^16] applies.
+<sup>4</sup> In addition, the General Fees Ordinance of 8 September 2004[^26] applies.
 
 # Chapter 10 Final Provisions
 
 ###### Art. 30 Repeal and amendment of existing legislation
 
-<sup>1</sup> The Ordinance of 18 November 2009[^17] on Electromagnetic Compatibility is repealed.
+<sup>1</sup> The Ordinance of 18 November 2009[^27] on Electromagnetic Compatibility is repealed.
 
-<sup>2</sup> and <sup>3</sup> ...[^18]
+<sup>2</sup> and <sup>3</sup> ...[^28]
 
 ###### Art. 31 Commencement
 
@@ -438,7 +451,7 @@ Annex 1
 
 ## 2. Foreign conformity marking
 
-- 2.1 The use of the conformity marking set out in Annex II to Regulation (EC) No 765/2008[^19] is permitted. The illustration below is for information purposes only.
+- 2.1 The use of the conformity marking set out in Annex II to Regulation (EC) No 765/2008[^29] is permitted. The illustration below is for information purposes only.
 
 [Bild]
 
@@ -535,25 +548,35 @@ Annex 4
   - [tab] (Place and date of signature):
   - [tab] (Name, function) (Signature):
 
-<sup>2</sup> The declaration of conformity for an apparatus that bears the foreign conformity marking in accordance with Annex 1 point 2 must be issued according to the template in Annex IV of Directive 2014/30/EU[^20].
+<sup>2</sup> The declaration of conformity for an apparatus that bears the foreign conformity marking in accordance with Annex 1 point 2 must be issued according to the template in Annex IV of Directive 2014/30/EU[^30].
 
 [^1]: SR 734.10
 [^2]: SR 784.10
 [^3]: SR 946.51
-[^4]: SR 784.101.2
-[^5]: Name in accordance with Art. 43 para. 1 let. d of the O of 25 Nov. 2015 on Telecommunications Installations, in force since 13 June 2016 (AS 2016 179).
-[^6]: SR 510.10
-[^7]: SR 120
-[^8]: SR 121
-[^9]: The standards may be viewed free of charge and obtained for a fee from the Swiss Association for Standardisation, Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^10]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6137).
-[^11]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6137).
-[^12]: SR 946.512
-[^13]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6137).
+[^4]: Inserted by No I of the O of 18 Nov. 2020, in force since 16 July 2021 (AS 2020 6137).
+[^5]: SR 783.0
+[^6]: Amended by No I of the O of 18 Nov. 2020, in force since 16 July 2021 (AS 2020 6137).
+[^7]: Inserted by No I of the O of 18 Nov. 2020, in force since 16 July 2021 (AS 2020 6137).
+[^8]: SR 784.101.2
+[^9]: Name in accordance with Art. 43 para. 1 let. d of the O of 25 Nov. 2015 on Telecommunications Installations, in force since 13 June 2016 (AS 2016 179).
+[^10]: SR 510.10
+[^11]: SR 120
+[^12]: SR 121
+[^13]: The standards may be viewed free of charge and obtained for a fee from the Swiss Association for Standardisation, Sulzerallee 70, 8404 Winterthur; www.snv.ch.
 [^14]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6137).
-[^15]: Inserted by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6137).
-[^16]: SR 172.041.1
-[^17]: [AS 2009 6243, 2014 4159]
-[^18]: The amendments may be consulted under AS 2016 119.
-[^19]: Regulation (EC) No 765/2008 of the European Parliament and of the Council of 9 July 2008 setting out the requirements for accreditation and market surveillance relating to the marketing of products and repealed Regulation (EEC) No 339/93 of the Council, version in accordance with OJ L 218, of 13.8.2008, p. 30.
-[^20]: Directive 2014/30/EU of the European Parliament and of the Council of 26 February 2014 on the harmonisation of the laws of the Member States relating to electromagnetic compatibility, version according to OJ. L 96, of 26.2.2014, p. 79.
+[^15]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6137).
+[^16]: SR 946.512
+[^17]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6137).
+[^18]: Inserted by No I of the O of 18 Nov. 2020, in force since 16 July 2021 (AS 2020 6137).
+[^19]: Inserted by No I of the O of 18 Nov. 2020, in force since 16 July 2021 (AS 2020 6137).
+[^20]: Amended by No I of the O of 18 Nov. 2020, in force since 16 July 2021 (AS 2020 6137).
+[^21]: Amended by No I of the O of 18 Nov. 2020, in force since 16 July 2021 (AS 2020 6137).
+[^22]: Inserted by No I of the O of 18 Nov. 2020, in force since 16 July 2021 (AS 2020 6137).
+[^23]: Amended by No I of the O of 18 Nov. 2020, in force since 16 July 2021 (AS 2020 6137).
+[^24]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6137).
+[^25]: Inserted by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6137).
+[^26]: SR 172.041.1
+[^27]: [AS 2009 6243, 2014 4159]
+[^28]: The amendments may be consulted under AS 2016 119.
+[^29]: Regulation (EC) No 765/2008 of the European Parliament and of the Council of 9 July 2008 setting out the requirements for accreditation and market surveillance relating to the marketing of products and repealed Regulation (EEC) No 339/93 of the Council, version in accordance with OJ L 218, of 13.8.2008, p. 30.
+[^30]: Directive 2014/30/EU of the European Parliament and of the Council of 26 February 2014 on the harmonisation of the laws of the Member States relating to electromagnetic compatibility, version according to OJ. L 96, of 26.2.2014, p. 79.
