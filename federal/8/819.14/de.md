@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/263"
 title: "Verordnung vom 2. April 2008 über die Sicherheit von Maschinen (Maschinenverordnung, MaschV)"
 short: "MaschV"
 lang: "de"
-version: "2017-01-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/263/20170115/de/xml/fedlex-data-admin-ch-eli-cc-2008-263-20170115-de-xml-1.xml"
+version: "2021-07-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/263/20210716/de/xml/fedlex-data-admin-ch-eli-cc-2008-263-20210716-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Sicherheit von Maschinen
 
 (Maschinenverordnung, MaschV)
 
-vom 2. April 2008 (Stand am 15. Januar 2017)
+vom 2. April 2008 (Stand am 16. Juli 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -30,11 +30,11 @@ verordnet:
 
 <sup>2</sup> Der Geltungsbereich richtet sich nach Artikel 1 der EU-Maschinenrichtlinie. Deren Artikel 3 gilt sinngemäss.[^8]
 
-<sup>2bis</sup> Es gelten die Begriffe nach Artikel 2 der EU-Maschinenrichtlinie. Zudem gelten die Ausdrucksentsprechungen nach Anhang 1 Ziffer 1.[^9]
+<sup>2bis</sup> Es gelten die Begriffe nach Artikel 2 der EU-Maschinenrichtlinie und nach Artikel 3 Nummern 8−13 der Verordnung (EU) 2019/1020[^9] (EU-Marktüberwachungsverordnung). Zudem gelten die Entsprechungen von Ausdrücken nach Anhang 1 Ziffer 1.[^10]
 
-<sup>3</sup> Wird in dieser Verordnung auf Bestimmungen der EU-Maschinenrichtlinie verwiesen, die ihrerseits auf anderes EU-Recht verweisen, so gilt statt dieses EU-Rechts das schweizerische Recht nach Anhang 1 Ziffer 2.[^10]
+<sup>3</sup> Wird in dieser Verordnung auf Bestimmungen der EU-Maschinenrichtlinie und der EU-Marktüberwachungsverordnung verwiesen, die ihrerseits auf anderes EU-Recht verweisen, so gilt statt dieses EU-Rechts das schweizerische Recht nach Anhang 1 Ziffer 2.[^11]
 
-<sup>4</sup> Soweit diese Verordnung keine besonderen Bestimmungen enthält, gelten für Maschinen die Bestimmungen der Verordnung vom 19. Mai 2010[^11] über die Produktesicherheit (PrSV).[^12]
+<sup>4</sup> Soweit diese Verordnung keine besonderen Bestimmungen enthält, gelten für Maschinen die Bestimmungen der Verordnung vom 19. Mai 2010[^12] über die Produktesicherheit (PrSV).[^13]
 
 ###### Art. 2 Voraussetzungen für das Inverkehrbringen
 
@@ -42,8 +42,9 @@ verordnet:
 
 Maschinen dürfen nur in Verkehr gebracht werden, wenn:
 
-- a.[^13] sie bei ordnungsgemässer Installation und Wartung und bei bestimmungsgemässer oder vernünftigerweise vorhersehbarer Verwendung die Sicherheit und die Gesundheit von Personen und gegebenenfalls von Haustieren und Sachen sowie, sofern für diese Maschinen in der EU-Maschinenrichtlinie spezifische Umweltvorschriften bestehen, die Umwelt nicht gefährden; und
-- b. die Anforderungen nach den folgenden Bestimmungen der EU-Maschinenrichtlinie[^14] erfüllt sind: Artikel 5 Absatz 1 Buchstaben a–e sowie Absätze 2 und 3 und Artikel 12 und 13.
+- a. sie bei ordnungsgemässer Installation und Wartung und bei bestimmungsgemässer oder vernünftigerweise vorhersehbarer Verwendung die Sicherheit und die Gesundheit von Personen und gegebenenfalls von Haustieren und Sachen sowie, sofern für diese Maschinen in der EU-Maschinenrichtlinie[^14] spezifische Umweltvorschriften bestehen, die Umwelt nicht gefährden;
+- b. die Anforderungen nach den folgenden Bestimmungen der EU-Maschinenrichtlinie erfüllt sind: Artikel 5 Absatz 1 Buchstaben a–e und Absätze 2 und 3 sowie Artikel 12 und 13; und
+- c. ein Wirtschaftsakteur nach Artikel 4 Absatz 2 der EU-Marktüberwachungsverordnung[^15] die Pflichten nach Artikel 4*a* erfüllt.[^16]
 
 <sup>2</sup> Dem Inverkehrbringen gleichgestellt ist die Inbetriebnahme von Maschinen, falls zuvor kein Inverkehrbringen stattgefunden hat.
 
@@ -51,7 +52,7 @@ Maschinen dürfen nur in Verkehr gebracht werden, wenn:
 
 ###### Art. 3 Technische Normen
 
-Das Staatssekretariat für Wirtschaft (SECO) bezeichnet die technischen Normen, die geeignet sind, die grundlegenden Sicherheits- und Gesundheitsschutzanforderungen nach Anhang I der EU-Maschinenrichtlinie[^15] zu konkretisieren.
+Das Staatssekretariat für Wirtschaft (SECO) bezeichnet die technischen Normen, die geeignet sind, die grundlegenden Sicherheits- und Gesundheitsschutzanforderungen nach Anhang I der EU-Maschinenrichtlinie[^17] zu konkretisieren.
 
 ###### Art. 4 Konformitätsbewertungsstellen
 
@@ -59,17 +60,25 @@ Das Staatssekretariat für Wirtschaft (SECO) bezeichnet die technischen Normen, 
 
 Die Konformitätsbewertungsstellen müssen für den betreffenden Fachbereich:
 
-- a. nach der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 1996[^16] akkreditiert sein;
+- a. nach der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 1996[^18] akkreditiert sein;
 - b. von der Schweiz im Rahmen eines internationalen Abkommens anerkannt sein; oder
 - c. durch das Bundesrecht anderweitig ermächtigt sein.
 
 <sup>2</sup> Die Konformitätsbewertungsstellen unterrichten die im betreffenden Sachbereich zuständigen Bundesbehörden, wenn die Baumusterprüfbescheinigung oder die Zulassung des Qualitätssicherungssystems ausgesetzt, widerrufen oder mit Einschränkungen versehen wird oder sich ein Eingreifen der zuständigen Behörde als erforderlich erweisen könnte.
 
-###### Art. 5 Marktüberwachung[^17]
+###### Art. 4a[^19] Pflichten der Wirtschaftsakteure
 
-<sup>1</sup> Die Marktüberwachung richtet sich nach den Artikeln 20–28 der PrSV[^18].[^19]
+Die Pflichten folgender Wirtschaftsakteure ergeben sich unbeschadet der Bestimmungen der EU-Maschinenrichtlinie[^20] aus den Bestimmungen der EU-Marktüberwachungsverordnung[^21]:
 
-<sup>2</sup> Hat die Europäische Kommission eine Massnahme nach Artikel 8 oder 9 der EU-Maschinenrichtlinie[^20] ergriffen, so setzen die zuständigen Kontrollorgane die Massnahme für die Schweiz um. Allfällige Verbote oder Einschränkungen des Inverkehrbringens oder Rückrufe von Maschinen werden im Bundesblatt veröffentlicht.
+- a. Hersteller: aus Artikel 5 der EU-Maschinenrichtlinie sowie Artikel 4 Absätze 3 und 4 der EU-Marktüberwachungsverordnung;
+- b. Bevollmächtigter: aus Artikel 5 der EU-Maschinenrichtlinie sowie Artikel 4 Absätze 3 und 4 und Artikel 5 der EU-Marktüberwachungsverordnung;
+- c. Importeur, Händler und Fulfilment-Dienstleister: aus Artikel 4 Absätze 3 und 4 der EU-Marktüberwachungsverordnung.
+
+###### Art. 5 Marktüberwachung[^22]
+
+<sup>1</sup> Die Marktüberwachung richtet sich nach den Artikeln 20–28 der PrSV[^23].[^24]
+
+<sup>2</sup> Hat die Europäische Kommission eine Massnahme nach Artikel 8 oder 9 der EU-Maschinenrichtlinie[^25] ergriffen, so setzen die zuständigen Kontrollorgane die Massnahme für die Schweiz um. Allfällige Verbote oder Einschränkungen des Inverkehrbringens oder Rückrufe von Maschinen werden im Bundesblatt veröffentlicht.
 
 ###### Art. 6 Änderung bisherigen Rechts
 
@@ -89,7 +98,7 @@ Anhang 1
 
 # Entsprechungen von Ausdrücken und anwendbarem Recht
 
-1. Für die korrekte Auslegung der Ausdrücke, die in der EU-Maschinenrichtlinie<sup>[^21]</sup>, auf die in dieser Verordnung verwiesen wird, genannt werden, gelten die folgenden Entsprechungen:
+1. Die nachstehenden Ausdrücke der EU-Maschinenrichtlinie[^26] und der EU-Marktüberwachungsverordnung[^27] sowie der vorliegenden Verordnung entsprechen sich wie folgt:
 
 - a. Deutsche Ausdrücke
 
@@ -106,6 +115,8 @@ Anhang 1
 | EG-Baumusterprüfbescheinigung | Baumusterprüfbescheinigung |
 | EG-Baumusterprüfung | Baumusterprüfung |
 | EG-Baumusterprüfverfahren | Baumusterprüfverfahren |
+| Einführer | Importeur |
+| Union | Schweiz |
 
 - b. Französische Ausdrücke
 
@@ -121,6 +132,7 @@ Anhang 1
 | attestation d’examen CE de type | certificat d’examen de type |
 | examen CE de type | examen de type |
 | procédure d’examen CE de type | procédure d’examen de type |
+| Union | Suisse |
 
 - c. Italienische Ausdrücke
 
@@ -136,6 +148,7 @@ Anhang 1
 | attestato d’esame CE del tipo | attestato d’esame del tipo |
 | esame CE del tipo | esame del tipo |
 | procedura per la certificazione di esame CE del tipo | procedura per la certificazione di esame |
+| Unione | Svizzera |
 
 2. Wird in dieser Verordnung auf Bestimmungen der EU-Maschinenrichtlinie verwiesen, die ihrerseits auf anderes EU-Recht verweisen, so gilt statt dieses EU‑Rechts das folgende schweizerische Recht:
 
@@ -143,7 +156,7 @@ Anhang 1
 |---|---|
 | *Richtlinie 70/156/EWG:* Richtlinie 70/156/EWG des Rates vom 6. Februar 1970 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über die Betriebserlaubnis für Kraftfahrzeuge und Kraftfahrzeuganhänger, ABl. L 42 vom 23.2.1970, S. 1 (ersetzt durch Richtlinie 2007/46/EG, ABl. L 263 vom 9.10.2007, S. 1). | Verordnung über technische Anforderungen an Transportmotorwagen und deren Anhänger (TAFV 1; SR *741.412*) |
 | *Richtlinie 2002/24/EG:* Richtlinie 2002/24/EG des Europäischen Parlaments und des Rates vom 18. März 2002 über die Typgenehmigung für zweirädrige oder dreirädrige Kraftfahrzeuge und zur Aufhebung der Richtlinie 92/61/EWG des Rates, ABl. L 124 vom 9.5.2002, S. 1 (ersetzt durch Verordnung (EU) Nr. 168/2013, ABl. L 60 vom 2.3.2013, S. 52). | Verordnung über die Anerkennung von EU-Genehmigungen und über technische Anforderungen an Motorräder, Leicht-, Klein- und dreirädrige Motorfahrzeuge sowie Motorfahrräder (TAFV 3; SR *741.414*) |
-| *Richtlinie 73/23/EWG:* Richtlinie 73/23/EWG des Rates vom 19. Februar 1973 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten betreffend elektrische Betriebsmittel zur Verwendung innerhalb bestimmter Spannungsgrenzen (Niederspannungsrichtlinie), ABl. L 77 vom 26.3.1973, S. 29 (ersetzt durch Richtlinie 2006/95/EG, ABl. L 374 vom 27.12.2006, S. 10). | Verordnung über elektrische Niederspannungserzeugnisse (NEV; SR *734.26*) |
+| *Richtlinie 2014/35/EU:* Richtlinie 2014/35/EU des Europäischen Parlaments und des Rates vom 26. Februar 2014 zur Harmonisierung der Rechtsvorschriften der Mitgliedstaaten über die Bereitstellung elektrischer Betriebsmittel zur Verwendung innerhalb bestimmter Spannungsgrenzen auf dem Markt (Neufassung), Fassung gemäss ABl. L 96 vom 29.3.2014, S. 357. | Verordnung über elektrische Niederspannungserzeugnisse (NEV; SR *734.26*) |
 | *Verordnung (EG) Nr. 1107/2009:* Verordnung (EG) Nr. 1107/2009 des Europäischen Parlaments und des Rates vom 21. Oktober 2009 über das Inverkehrbringen von Pflanzenschutzmitteln und zur Aufhebung der Richtlinien 79/117/EWG und 91/414/EWG des Rates, ABl. L 309 vom 24.11.2009, S. 1. | Pflanzenschutzmittelverordnung (PSMV; SR *916.161*) |
 | *Richtlinie 2009/128/EG:* Richtlinie 2009/128/EG des Europäischen Parlaments und des Rates vom 21. Oktober 2009 über einen Aktionsrahmen der Gemeinschaft für die nachhaltige Verwendung von Pestiziden, ABl. L 309 vom 24.11.2009, S. 71. | die folgenden drei Verordnungen:1. Pflanzenschutzmittelverordnung (PSMV; SR *916.161*),2. Chemikalien-Risikoreduktions-Verordnung (ChemRRV; SR *814.81*),3. Direktzahlungsverordnung (DZV; SR *910.13*) |
 
@@ -155,7 +168,7 @@ Anhang 2
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…[^22]
+...[^28]
 
 [^1]: SR 930.11
 [^2]: SR 832.20
@@ -165,17 +178,23 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 [^6]: Richtlinie 2006/42/EG des Europäischen Parlaments und des Rates vom 17. Mai 2006 über Maschinen und zur Änderung der Richtlinie 95/16/EG (Neufassung), ABl. L 157 vom 9.6.2006, S. 24; zuletzt geändert durch Richtlinie 2014/33/EU, ABl. L 96 vom 29.3.2014, S. 251.
 [^7]: Fassung gemäss Anhang 3 Ziff. II der V vom 16. Nov. 2016 über technische Anforderungen an Traktoren und deren Anhänger, in Kraft seit 15. Jan. 2017 (AS 2016 5197).
 [^8]: Fassung gemäss Anhang 3 Ziff. II der V vom 16. Nov. 2016 über technische Anforderungen an Traktoren und deren Anhänger, in Kraft seit 15. Jan. 2017 (AS 2016 5197).
-[^9]: Eingefügt durch Anhang 3 Ziff. II der V vom 16. Nov. 2016 über technische Anforderungen an Traktoren und deren Anhänger, in Kraft seit 15. Jan. 2017 (AS 2016 5197).
-[^10]: Fassung gemäss Anhang 3 Ziff. II der V vom 16. Nov. 2016 über technische Anforderungen an Traktoren und deren Anhänger, in Kraft seit 15. Jan. 2017 (AS 2016 5197).
-[^11]: SR 930.111
-[^12]: Fassung gemäss Anhang 4 Ziff. II 8 der V vom 19. Mai 2010 über die Produktesicherheit, in Kraft seit 1. Juli 2010 (AS 2010 2583).
-[^13]: Fassung gemäss Ziff. I der V vom 20. April 2011, in Kraft seit 15. Dez. 2011 (AS 2011 1755).
+[^9]: Verordnung (EU) 2019/1020 des Europäischen Parlaments und des Rates vom 20. Juni 2019 über Marktüberwachung und die Konformität von Produkten sowie zur Änderung der Richtlinie 2004/42/EG und der Verordnung (EG) Nr. 765/2008 und (EU) Nr. 305/2011, Fassung gemäss ABl. L 169 vom 25.6.2019, S. 1.
+[^10]: Eingefügt durch Anhang 3 Ziff. II der V vom 16. Nov. 2016 über technische Anforderungen an Traktoren und deren Anhänger (AS 2016 5197). Fassung gemäss Ziff. I der V vom 17. Febr. 2021, in Kraft seit 16. Juli 2021 (AS 2021 131).
+[^11]: Fassung gemäss Ziff. I der V vom 17. Febr. 2021, in Kraft seit 16. Juli 2021 (AS 2021 131).
+[^12]: SR 930.111
+[^13]: Fassung gemäss Anhang 4 Ziff. II 8 der V vom 19. Mai 2010 über die Produktesicherheit, in Kraft seit 1. Juli 2010 (AS 2010 2583).
 [^14]: Siehe Fussnote zu Art. 1 Abs. 1.
-[^15]: Siehe Fussnote zu Art. 1 Abs. 1.
-[^16]: SR 946.512
-[^17]: Fassung gemäss Anhang 4 Ziff. II 8 der V vom 19. Mai 2010 über die Produktesicherheit, in Kraft seit 1. Juli 2010 (AS 2010 2583).
-[^18]: SR 930.111
-[^19]: Fassung gemäss Anhang 4 Ziff. II 8 der V vom 19. Mai 2010 über die Produktesicherheit, in Kraft seit 1. Juli 2010 (AS 2010 2583).
+[^15]: Siehe Fussnote zu Art. 1 Abs. 2bis.
+[^16]: Fassung gemäss Ziff. I der V vom 17. Febr. 2021, in Kraft seit 16. Juli 2021 (AS 2021 131).
+[^17]: Siehe Fussnote zu Art. 1 Abs. 1.
+[^18]: SR 946.512
+[^19]: Eingefügt durch Ziff. I der V vom 17. Febr. 2021, in Kraft seit 16. Juli 2021 (AS 2021 131).
 [^20]: Siehe Fussnote zu Art. 1 Abs. 1.
-[^21]: Siehe Fussnote zu Art. 1 Abs. 1.
-[^22]: Die Änderungen können unter AS 2008 1785 konsultiert werden.
+[^21]: Siehe Fussnote zu Art. 1 Abs. 2bis.
+[^22]: Fassung gemäss Anhang 4 Ziff. II 8 der V vom 19. Mai 2010 über die Produktesicherheit, in Kraft seit 1. Juli 2010 (AS 2010 2583).
+[^23]: SR 930.111
+[^24]: Fassung gemäss Anhang 4 Ziff. II 8 der V vom 19. Mai 2010 über die Produktesicherheit, in Kraft seit 1. Juli 2010 (AS 2010 2583).
+[^25]: Siehe Fussnote zu Art. 1 Abs. 1.
+[^26]: Siehe Fussnote zu Art. 1 Abs. 1.
+[^27]: Siehe Fussnote zu Art. 1 Abs. 2bis.
+[^28]: Die Änderungen können unter AS 2008 1785 konsultiert werden.
