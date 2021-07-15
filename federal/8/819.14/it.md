@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/263"
 title: "Ordinanza del 2 aprile 2008 concernente la sicurezza delle macchine (Ordinanza sulle macchine, OMacch)"
 short: "OMacch"
 lang: "it"
-version: "2017-01-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/263/20170115/it/xml/fedlex-data-admin-ch-eli-cc-2008-263-20170115-it-xml-1.xml"
+version: "2021-07-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/263/20210716/it/xml/fedlex-data-admin-ch-eli-cc-2008-263-20210716-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente la sicurezza delle macchine
 
 (Ordinanza sulle macchine, OMacch)
 
-del 2 aprile 2008 (Stato 15 gennaio 2017) (Stato 15 gennaio 2017)
+del 2 aprile 2008 (Stato 16 luglio 2021) (Stato 16 luglio 2021)
 
 Il Consiglio federale svizzero,
 
@@ -30,28 +30,29 @@ ordina:
 
 <sup>2</sup> Il campo d’applicazione è disciplinato dall’articolo 1 della direttiva UE relativa alle macchine. L’articolo 3 della stessa si applica per analogia.[^8]
 
-<sup>2bis</sup> Si applicano le definizioni di cui all’articolo 2 della direttiva UE relativa alle macchine. Si applicano inoltre le espressioni equivalenti di cui all’allegato 1 numero 1.[^9]
+<sup>2bis</sup> Si applicano le definizioni di cui all’articolo 2 della direttiva UE relativa alle macchine e di cui all’articolo 3 punti 8−13 del regolamento (UE) 2019/1020[^9] (regolamento UE sulla vigilanza del mercato). Si applicano inoltre le equivalenze terminologiche di cui all’allegato 1 numero 1.[^10]
 
-<sup>3</sup> Se la presente ordinanza rimanda a disposizioni della direttiva UE relativa alle macchine, che a loro volta rimandano ad altre normative UE, in luogo di queste ultime si applica la normativa svizzera come da allegato 1 numero 2.[^10]
+<sup>3</sup> Se la presente ordinanza rimanda a disposizioni della direttiva UE relativa alle macchine e al regolamento UE sulla vigilanza del mercato, che a loro volta rimandano ad altre normative UE, in luogo di queste ultime si applica la normativa svizzera come da allegato 1 numero 2.[^11]
 
-<sup>4</sup> Nella misura in cui la presente ordinanza non contiene particolari disposizioni, sono applicabili alle macchine le disposizioni dell’ordinanza del 19 maggio 2010[^11] sulla sicurezza dei prodotti (OSPro).[^12]
+<sup>4</sup> Nella misura in cui la presente ordinanza non contiene particolari disposizioni, sono applicabili alle macchine le disposizioni dell’ordinanza del 19 maggio 2010[^12] sulla sicurezza dei prodotti (OSPro).[^13]
 
-###### Art. 2 Condizioni per l’immissione sul mercato[^13]
+###### Art. 2 Condizioni per l’immissione sul mercato[^14]
 
 <sup>1</sup>
 
 È lecito mettere in circolazione macchine soltanto se:
 
-- a.[^14] quando sono installate e mantenute in modo corretto nonché utilizzate conformemente ai loro scopi e in condizioni ragionevolmente prevedibili, non mettono in pericolo né la sicurezza né la salute delle persone e di eventuali animali domestici, né l’integrità dei beni né l’ambiente, purché la direttiva UE relativa alle macchine contempli per tali macchine prescrizioni specifiche in materia ambientale; e
-- b. soddisfano le esigenze fissate nelle seguenti disposizioni della direttiva UE relativa alle macchine: articolo 5 paragrafo 1 lettere a–e, nonché paragrafi 2 e 3, e articoli 12 e 13.
+- a. quando sono installate e mantenute in modo corretto nonché utilizzate conformemente ai loro scopi e in condizioni ragionevolmente prevedibili, non mettono in pericolo né la sicurezza né la salute delle persone e di eventuali animali domestici, né l’integrità dei beni né l’ambiente, purché la direttiva UE relativa alle macchine[^15] contempli per tali macchine prescrizioni specifiche in materia ambientale;
+- b. soddisfano le esigenze fissate nelle seguenti disposizioni della direttiva UE relativa alle macchine: articolo 5 paragrafo 1 lettere a–e, nonché paragrafi 2 e 3, e articoli 12 e 13; e
+- c. un operatore economico secondo l’articolo 4 paragrafo 2 del regolamento UE sulla vigilanza del mercato[^16] adempie gli obblighi di cui all’articolo 4*a*.[^17]
 
-<sup>2</sup> La messa in servizio di macchine equivale all’immissione sul mercato se quest’ultima non è avvenuta in precedenza.
+equivale all’immissione sul mercato se quest’ultima non è avvenuta in precedenza.
 
 <sup>3</sup> Per la presentazione di macchine in occasione di fiere, esposizioni o manifestazioni simili si applica l’articolo 6 paragrafo 3 della direttiva UE relativa alle macchine.
 
 ###### Art. 3 Norme tecniche
 
-La Segreteria di Stato dell’economia (SECO) indica quali norme tecniche sono appropriate per soddisfare i requisiti essenziali di sicurezza e di tutela della salute secondo l’allegato I della direttiva UE relativa alle macchine.
+La Segreteria di Stato dell’economia (SECO) indica quali norme tecniche sono appropriate per soddisfare i requisiti essenziali di sicurezza e di tutela della salute secondo l’allegato I della direttiva UE relativa alle macchine[^18].[^19]
 
 ###### Art. 4 Organismi di valutazione della conformità
 
@@ -59,17 +60,25 @@ La Segreteria di Stato dell’economia (SECO) indica quali norme tecniche sono a
 
 Gli organismi di valutazione della conformità devono, ciascuno per il campo di sua competenza:
 
-- a. essere accreditati ai sensi dell’ordinanza del 17 giugno 1996[^15] sull’accreditamento e sulla designazione;
+- a. essere accreditati ai sensi dell’ordinanza del 17 giugno 1996[^20] sull’accreditamento e sulla designazione;
 - b. essere riconosciuti dalla Svizzera nel quadro di un accordo internazionale; oppure
 - c. essere altrimenti abilitati dal diritto federale.
 
 <sup>2</sup> Gli organismi di valutazione della conformità informano l’autorità federale competente del relativo campo specifico se l’attestato d’esame del tipo o l’ammissione del sistema di garanzia della qualità sono sospesi, revocati o sottoposti a limitazioni, oppure se è necessario l’intervento dell’autorità competente.
 
-###### Art. 5 Sorveglianza del mercato[^16]
+###### Art. 4a[^21] Obblighi degli operatori economici
 
-<sup>1</sup> La sorveglianza del mercato è disciplinata negli articoli 20–28 OSPro[^17].[^18]
+Gli obblighi spettanti ai seguenti operatori economici derivano dalle disposizioni del regolamento UE sulla vigilanza del mercato[^22], fatte salve le disposizioni della direttiva UE relativa alle macchine[^23]:
 
-<sup>2</sup> I competenti organi di controllo attuano in Svizzera i provvedimenti decisi dalla Commissione europea in base agli articoli 8 e 9 della direttiva UE relativa alle macchine<sup>.</sup> I divieti o le limitazioni di immissione sul mercato o le revoche di macchine sono pubblicati nel Foglio federale.
+- a. fabbricante: dall’articolo 5 della direttiva UE relativa alle macchine e dall’articolo 4 paragrafi 3 e 4 del regolamento UE sulla vigilanza del mercato;
+- b. mandatario: dall’articolo 5 della direttiva UE relativa alle macchine nonché dall’articolo 4 capoversi 3 e 4 e dall’articolo 5 del regolamento UE sulla vigilanza del mercato;
+- c. importatore, distributore e fornitore di servizi di logistica: dall’articolo 4 paragrafi 3 e 4 del regolamento UE sulla vigilanza del mercato.
+
+###### Art. 5 Sorveglianza del mercato[^24]
+
+<sup>1</sup> La sorveglianza del mercato è disciplinata negli articoli 20–28 OSPro[^25].[^26]
+
+<sup>2</sup> I competenti organi di controllo attuano in Svizzera i provvedimenti decisi dalla Commissione europea in base agli articoli 8 e 9 della direttiva UE relativa alle macchine[^27].[^28] I divieti o le limitazioni di immissione sul mercato o le revoche di macchine sono pubblicati nel Foglio federale.
 
 ###### Art. 6 Modifica del diritto vigente
 
@@ -89,7 +98,7 @@ Allegato 1
 
 # Equivalenze terminologiche e diritto applicabile
 
-1. Per interpretare correttamente le espressioni menzionate nella direttiva UE relativa alle macchine[^19] a cui rimanda la presente ordinanza, occorre tener conto delle equivalenze seguenti:
+1. Le espressioni qui appresso della direttiva UE relativa alle macchine[^29] e del regolamento UE sulla vigilanza del mercato[^30] hanno nella presente ordinanza gli equivalenti seguenti:
 
 - a. Espressioni italiane
 
@@ -105,6 +114,7 @@ Allegato 1
 | attestato d’esame CE del tipo | attestato d’esame del tipo |
 | esame CE del tipo | esame del tipo |
 | procedura per la certificazione di esame CE del tipo | procedura per la certificazione di esame |
+| Unione | Svizzera |
 
 - b. Espressioni tedesche
 
@@ -121,6 +131,8 @@ Allegato 1
 | EG-Baumusterprüfbescheinigung | Baumusterprüfbescheinigung |
 | EG-Baumusterprüfung | Baumusterprüfung |
 | EG-Baumusterprüfverfahren | Baumusterprüfverfahren |
+| Einführer | Importeur |
+| Union | Schweiz |
 
 - c. Espressioni francesi
 
@@ -136,6 +148,7 @@ Allegato 1
 | attestation d’examen CE de type | certificat d’examen de type |
 | examen CE de type | examen de type |
 | procédure d’examen CE de type | procédure d’examen de type |
+| Union | Suisse |
 
 2. Se la presente ordinanza rimanda a disposizioni della direttiva UE relativa alle macchine che, a loro volta, rimandano ad altre normative UE, in luogo di tali normative UE si applica il seguente diritto svizzero:
 
@@ -143,7 +156,7 @@ Allegato 1
 |---|---|
 | *Direttiva 70/156/CEE:* direttiva 70/156/CEE del Consiglio, del 6 febbraio 1970, concernente il ravvicinamento delle legislazioni degli Stati membri relative all’omologazione dei veicoli a motore e dei loro rimorchi, GU L 42 del 23.2.1970, pag. 1 (sostituita dalla direttiva 2007/46/CE, GU L 263 del 9.10.2007, pag. 1). | Ordinanza concernente le esigenze tecniche per gli autoveicoli di trasporto e i loro rimorchi (OETV 1; RS *741.412*) |
 | *Direttiva 2002/24/CE:* direttiva 2002/24/CE del Parlamento europeo e del Consiglio, del 18 marzo 2002, relativa all’omologazione dei veicoli a motore a due o tre ruote e che abroga la direttiva 92/61/CEE del Consiglio, GU L 124 del 9.5.2002, pag. 1 (sostituita dal regolamento (UE) n. 168/2013, GU L 60 del 2.3.2013, pag. 52). | Ordinanza concernente il riconoscimento delle omologazioni UE e le esigenze tecniche per motoveicoli, quadricicli leggeri a motore, quadricicli a motore, tricicli a motore e ciclomotori (OETV 3; RS *741.414*) |
-| *Direttiva 73/23/CEE:* direttiva 73/23/CEE del Consiglio, del 19 febbraio 1973, concernente il ravvicinamento delle legislazioni degli Stati Membri relative al materiale elettrico destinato ad essere adoperato entro taluni limiti di tensione (direttiva relativa alla bassa tensione), GU L 77 del 26.3.1973, pag. 29, (sostituita dalla direttiva 2006/95/CE, GU L 374 del 27.12.2006, pag. 10). | Ordinanza sui prodotti elettrici a bassa tensione <br>(OPBT; RS *734.26*) |
+| *Direttiva 2014/35/UE*: direttiva 2014/35/UE del Parlamento europeo e del Consiglio, del 26 febbraio 2014, concernente l’armonizzazione delle legislazioni degli Stati membri relative alla messa a disposizione sul mercato del materiale elettrico destinato a essere adoperato entro taluni limiti di tensione (rifusione), versione della GU L 96 del 29.3.2014, pag. 357. | Ordinanza sui prodotti elettrici a bassa tensione (OPBT; RS *734.26*) |
 | *Regolamento (CE) n. 1107/2009:* regolamento (CE) n. 1107/2009 del Parlamento europeo e del Consiglio, del 21 ottobre 2009, relativo all’immissione sul mercato dei prodotti fitosanitari e che abroga le direttive del Consiglio 79/117/CEE e 91/414/CEE, GU L 309 del 24.11.2009, pag. 1. | Ordinanza sui prodotti fitosanitari (OPF; RS *916.161*) |
 | *Direttiva 2009/128/CE:* direttiva 2009/128/CE del Parlamento europeo e del Consiglio, del 21 ottobre 2009, che istituisce un quadro per l’azione comunitaria ai fini dell’utilizzo sostenibile dei pesticidi, GU L 309 del 24.11.2009, pag. 71. | Le tre ordinanze seguenti:1. Ordinanza sui prodotti fitosanitari <br>(OPF; RS *916.161*);2. Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici <br>(ORRPChim; RS *814.81*);3. Ordinanza sui pagamenti diretti (OPD; RS *910.13*). |
 
@@ -155,25 +168,36 @@ Allegato 2
 
 Le ordinanze qui appresso sono modificate come segue:
 
-…[^20]
+…[^31]
 
 [^1]: RS 930.11
 [^2]: RS 832.20
 [^3]: RS 734.0
 [^4]: RS 946.51
-[^5]: Nuovo testo giusta il n. II 8 dell’all. 4 all’O del 19 mag. 2010 sulla sicurezza dei prodotti, in vigore dal 1° lug. 2010 (RU 2010 2583).
+[^5]: Nuovo testo giusta l’all. 4 n. II 8 dell’O del 19 mag. 2010 sulla sicurezza dei prodotti, in vigore dal 1° lug. 2010 (RU 2010 2583).
 [^6]: Direttiva 2006/42/CE del Parlamento europeo e del Consiglio del 17 maggio 2006 relativa alle macchine e che modifica la direttiva 95/16/CE (rifusione), GU L 157 del 9.6.2006, pag. 24; modificata da ultimo dalla direttiva 2014/33/UE, GU L 96 del 29.3.2014, pag. 251.
-[^7]: Nuovo testo giusta il n. II dell’all. 3 all’O del 16 nov. 2016 concernente le esigenze tecniche per i trattori e i loro rimorchi, in vigore dal 15 gen. 2017 (RU 2016 5197).
-[^8]: Nuovo testo giusta il n. II dell’all. 3 all’O del 16 nov. 2016 concernente le esigenze tecniche per i trattori e i loro rimorchi, in vigore dal 15 gen. 2017 (RU 2016 5197).
-[^9]: Introdotto dal n. II dell’all. 3 all’O del 16 nov. 2016 concernente le esigenze tecniche per i trattori e i loro rimorchi, in vigore dal 15 gen. 2017 (RU 2016 5197).
-[^10]: Nuovo testo giusta il n. II dell’all. 3 all’O del 16 nov. 2016 concernente le esigenze tecniche per i trattori e i loro rimorchi, in vigore dal 15 gen. 2017 (RU 2016 5197).
-[^11]: RS 930.111
-[^12]: Nuovo testo giusta il n. II 8 dell’all. 4 all’O del 19 mag. 2010 sulla sicurezza dei prodotti, in vigore dal 1° lug. 2010 (RU 2010 2583).
-[^13]: Nuova espr. giusta il n. II dell’all. 3 all’O del 16 nov. 2016 concernente le esigenze tecniche per i trattori e i loro rimorchi, in vigore dal 15 gen. 2017 (RU 2016 5197). Di detta mod. é tenuto conto in tutto il presente testo.
-[^14]: Nuovo testo giusta il n. I dell’O del 20 apr. 2011, in vigore dal 15 dic. 2011 (RU 2011 1755).
-[^15]: RS 946.512
-[^16]: Nuovo testo giusta il n. II 8 dell’all. 4 all’O del 19 mag. 2010 sulla sicurezza dei prodotti, in vigore dal 1° lug. 2010 (RU 2010 2583).
-[^17]: RS 930.111
-[^18]: Nuovo testo giusta il n. II 8 dell’all. 4 all’O del 19 mag. 2010 sulla sicurezza dei prodotti, in vigore dal 1° lug. 2010 (RU 2010 2583).
-[^19]: Si veda la nota a piè di pagina all’art. 1 cpv. 1.
-[^20]: Le mod. possono essere consultate alla RU 2008 1785.
+[^7]: Nuovo testo giusta l’all. 3 n. II dell’O del 16 nov. 2016 concernente le esigenze tecniche per i trattori e i loro rimorchi, in vigore dal 15 gen. 2017 (RU 2016 5197).
+[^8]: Nuovo testo giusta l’all. 3 n. II dell’O del 16 nov. 2016 concernente le esigenze tecniche per i trattori e i loro rimorchi, in vigore dal 15 gen. 2017 (RU 2016 5197).
+[^9]: Regolamento (UE) 2019/1020 del Parlamento europeo e del Consiglio, del 20 giugno 2019, sulla vigilanza del mercato e sulla conformità dei prodotti e che modifica la direttiva 2004/42/CE e i regolamenti (CE) n. 765/2008 e (UE) n. 305/2011, versione della GU L 169 del 25.6.2019, pag. 1.
+[^10]: Introdotto dall’all. 3 n. II dell’O del 16 nov. 2016 concernente le esigenze tecniche per i trattori e i loro rimorchi (RU 2016 5197). Nuovo testo giusta il n. I dell’O del 17 feb. 2021, in vigore dal 16 lug. 2021 (RU 2021 131).
+[^11]: Nuovo testo giusta il n. I dell’O del 17 feb. 2021, in vigore dal 16 lug. 2021 (RU 2021 131).
+[^12]: RS 930.111
+[^13]: Nuovo testo giusta l’all. 4 n. II 8 dell’O del 19 mag. 2010 sulla sicurezza dei prodotti, in vigore dal 1° lug. 2010 (RU 2010 2583).
+[^14]: Nuova espr. giusta l’all. 3 n. II dell’O del 16 nov. 2016 concernente le esigenze tecniche per i trattori e i loro rimorchi, in vigore dal 15 gen. 2017 (RU 2016 5197). Di detta mod. é tenuto conto in tutto il presente testo.
+[^15]: Si veda la nota a piè di pagina all’art. 1 cpv. 1.
+[^16]: Si veda la nota a piè di pagina all’art. 1 cpv. 2bis.
+[^17]: Nuovo testo giusta il n. I dell’O del 17 feb. 2021, in vigore dal 16 lug. 2021 (RU 2021 131).
+[^18]: Si veda la nota a piè di pagina all’art. 1 cpv. 1.
+[^19]: Nuovo testo giusta il n. I dell’O del 17 feb. 2021, in vigore dal 16 lug. 2021 (RU 2021 131).
+[^20]: RS 946.512
+[^21]: Introdotto dal n. I dell’O del 17 feb. 2021, in vigore dal 16 lug. 2021 (RU 2021 131).
+[^22]: Si veda la nota a piè di pagina all’art. 1 cpv. 2bis.
+[^23]: Si veda la nota a piè di pagina all’art. 1 cpv. 1.
+[^24]: Nuovo testo giusta l’all. 4 n. II 8 dell’O del 19 mag. 2010 sulla sicurezza dei prodotti, in vigore dal 1° lug. 2010 (RU 2010 2583).
+[^25]: RS 930.111
+[^26]: Nuovo testo giusta l’all. 4 n. II 8 dell’O del 19 mag. 2010 sulla sicurezza dei prodotti, in vigore dal 1° lug. 2010 (RU 2010 2583).
+[^27]: Si veda la nota a piè di pagina all’art. 1 cpv. 1.
+[^28]: Nuovo testo giusta il n. I dell’O del 17 feb. 2021, in vigore dal 16 lug. 2021 (RU 2021 131).
+[^29]: Si veda la nota a piè di pagina all’art. 1 cpv. 1.
+[^30]: Si veda la nota a piè di pagina all’art. 1 cpv. 2bis.
+[^31]: Le mod. possono essere consultate alla RU 2008 1785.
