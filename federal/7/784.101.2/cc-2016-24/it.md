@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/24"
 title: "Ordinanza del 25 novembre 2015 sugli impianti di telecomunicazione (OIT)"
 short: "OIT"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/24/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2016-24-20210101-it-xml-1.xml"
+version: "2021-07-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/24/20210716/it/xml/fedlex-data-admin-ch-eli-cc-2016-24-20210716-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sugli impianti di telecomunicazione
 
 (OIT)
 
-del 25 novembre 2015 (Stato 1° gennaio 2021)
+del 25 novembre 2015 (Stato 16 luglio 2021)
 
 Il Consiglio federale svizzero,
 
@@ -58,7 +58,9 @@ Nella presente ordinanza si intende per:
 - m. *mandatario:* ogni persona fisica o giuridica con sede in Svizzera che ha ricevuto da un fabbricante un mandato scritto che la autorizza ad agire a suo nome in relazione a determinati compiti;
 - n. *importatore:* ogni persona fisica o giuridica con sede in Svizzera che immette sul mercato svizzero un impianto di telecomunicazione proveniente dall’estero;
 - o. *distributore:* ogni persona fisica o giuridica presente nella catena di fornitura, diversa dal fabbricante e dall’importatore, che mette un impianto di telecomunicazione a disposizione sul mercato;
-- p. *operatori economici:* il fabbricante, il mandatario, l’importatore e il distributore;
+- o<sup>bis</sup>.[^4] *fornitore di servizi su ordinazione:* ogni persona fisica o giuridica che propone, nel quadro di un’attività commerciale, almeno due dei servizi seguenti: deposito, confezionamento, etichettatura e spedizione, senza essere proprietaria dei prodotti in questione, eccetto i servizi postali ai sensi dell’articolo 2 lettera a della legge del 17 dicembre 2010<sup>[^5]</sup> sulle poste e di qualsiasi altro servizio di trasporto merci;
+- p.[^6] *operatori economici*: il fabbricante, il mandatario, l’importatore, il distributore, il fornitore di servizi su ordinazione e ogni persona fisica o giuridica che soggiace a obblighi relativi alla produzione di prodotti, alla loro messa a disposizione sul mercato o alla loro messa in servizio;
+- p<sup>bis</sup>.[^7] *fornitore di servizi della società dell’informazione:* ogni persona fisica o giuridica che propone un servizio della società dell’informazione, vale a dire qualsiasi servizio prestato normalmente dietro retribuzione, a distanza, per via elettronica e su richiesta individuale di un destinatario di servizi;
 - q. *marchio di conformità*: marchio mediante il quale il fabbricante indica che l’impianto di telecomunicazione è conforme alle disposizioni applicabili della legislazione svizzera che ne prevedono l’apposizione.
 
 <sup>2</sup> L’importazione di impianti di telecomunicazione destinati al mercato svizzero è equiparata a un’immissione in commercio.
@@ -83,7 +85,7 @@ Un importatore o un distributore è equiparato a un fabbricante:
 
 ###### Art. 3 Interfacce
 
-<sup>1</sup> L’Ufficio federale delle comunicazioni (UFCOM) stabilisce le prescrizioni tecniche applicabili alle interfacce e le pubblica nella Raccolta ufficiale delle leggi federali sotto forma di rinvio[^4].
+<sup>1</sup> L’Ufficio federale delle comunicazioni (UFCOM) stabilisce le prescrizioni tecniche applicabili alle interfacce e le pubblica nella Raccolta ufficiale delle leggi federali sotto forma di rinvio[^8].
 
 <sup>2</sup> Esso stabilisce l’ubicazione delle interfacce tenendo conto della prassi internazionale.
 
@@ -91,11 +93,11 @@ Un importatore o un distributore è equiparato a un fabbricante:
 
 <sup>1</sup> L’UFCOM può incaricare organismi svizzeri di normazione indipendenti di elaborare norme tecniche od occuparsene direttamente.
 
-<sup>2</sup> Esso pubblica nel Foglio federale sotto forma di rinvio[^5] le norme tecniche definite secondo l’articolo 31 capoverso 2 lettera a LTC.
+<sup>2</sup> Esso pubblica nel Foglio federale sotto forma di rinvio[^9] le norme tecniche definite secondo l’articolo 31 capoverso 2 lettera a LTC.
 
 ###### Art. 5 Classi d’impianti di radiocomunicazione
 
-<sup>1</sup> L’UFCOM stabilisce, tenendo conto della prassi internazionale, le classi d’impianti di radiocomunicazione e gli impianti che le compongono, e ne compila l’elenco[^6].
+<sup>1</sup> L’UFCOM stabilisce, tenendo conto della prassi internazionale, le classi d’impianti di radiocomunicazione e gli impianti che le compongono, e ne compila l’elenco[^10].
 
 <sup>2</sup> Una classe comprende categorie d’impianti di radiocomunicazione considerati simili e le interfacce radio alle quali gli impianti sono adibiti. Un impianto può appartenere a più classi d’impianti.
 
@@ -115,8 +117,8 @@ Un importatore o un distributore è equiparato a un fabbricante:
 
 Gli impianti di radiocomunicazione devono essere costruiti in modo da garantire:
 
-- a. la protezione della salute, la sicurezza delle persone e degli animali domestici, e la protezione dei beni, compresi i requisiti di sicurezza ai sensi dell’ordinanza del 25 novembre 2015[^7] sui prodotti elettrici a bassa tensione (OPBT), ma senza i limiti di tensione;
-- b. un livello adeguato di compatibilità elettromagnetica ai sensi dell’ordinanza del 25 novembre 2015[^8] sulla compatibilità elettromagnetica (OCEM).
+- a. la protezione della salute, la sicurezza delle persone e degli animali domestici, e la protezione dei beni, compresi i requisiti di sicurezza ai sensi dell’ordinanza del 25 novembre 2015[^11] sui prodotti elettrici a bassa tensione (OPBT), ma senza i limiti di tensione;
+- b. un livello adeguato di compatibilità elettromagnetica ai sensi dell’ordinanza del 25 novembre 2015[^12] sulla compatibilità elettromagnetica (OCEM).
 
 <sup>2</sup> Gli impianti di radiocomunicazione devono essere costruiti in modo da utilizzare efficacemente lo spettro delle radiofrequenze e da contribuire a un’utilizzazione ottimale al fine di evitare interferenze.
 
@@ -138,7 +140,7 @@ L’UFCOM stabilisce, tenendo conto della prassi internazionale, i requisiti ess
 
 <sup>1</sup> Si presuppone che gli impianti di radiocomunicazione prodotti secondo le norme tecniche di cui all’articolo 31 capoverso 2 lettera a LTC soddisfino i requisiti essenziali per quanto riguarda gli aspetti sottoposti alla disposizione citata.
 
-<sup>2</sup> In caso di modifica di una norma tecnica designata, l’UFCOM pubblica nel Foglio federale la data a partire dalla quale la presunzione di conformità viene a cadere per gli impianti di radiocomunicazione conformi alla versione precedente.[^9]
+<sup>2</sup> In caso di modifica di una norma tecnica designata, l’UFCOM pubblica nel Foglio federale la data a partire dalla quale la presunzione di conformità viene a cadere per gli impianti di radiocomunicazione conformi alla versione precedente.[^13]
 
 ###### Art. 9 Rispetto dei requisiti di utilizzazione dello spettro delle radiofrequenze
 
@@ -152,7 +154,7 @@ Un impianto di radiocomunicazione può essere messo a disposizione sul mercato s
 
 <sup>3</sup> Tenendo conto della prassi internazionale, l’UFCOM, stabilisce le categorie o le classi d’impianti di radiocomunicazione che soggiacciono ai requisiti del capoverso 1 ed emana le prescrizioni amministrative necessarie.
 
-###### Art. 11[^10] Registrazione degli impianti di radiocomunicazione
+###### Art. 11[^14] Registrazione degli impianti di radiocomunicazione
 
 <sup>1</sup> Tenendo conto della prassi internazionale, l’UFCOM stabilisce le categorie di impianti di radiocomunicazione che presentano un basso livello di conformità ai requisiti essenziali della presente ordinanza.
 
@@ -195,7 +197,7 @@ Il fabbricante allestisce una documentazione tecnica prima dell’immissione in 
 
 <sup>2</sup> La documentazione tecnica precisa le esigenze applicabili e copre, nella misura necessaria alla valutazione, la progettazione, la produzione e il funzionamento dell’impianto di radiocomunicazione.
 
-<sup>3</sup> La documentazione tecnica comprende un’analisi e una valutazione adeguate di uno o più rischi.[^11]
+<sup>3</sup> La documentazione tecnica comprende un’analisi e una valutazione adeguate di uno o più rischi.[^15]
 
 <sup>4</sup>
 
@@ -233,13 +235,20 @@ La documentazione tecnica deve contenere, se del caso, almeno gli elementi segue
 
 <sup>2</sup> In caso di immissione in commercio di serie di impianti di radiocomunicazione, il termine decorre dalla data dell’immissione in commercio dell’ultimo esemplare della serie in questione.
 
+<sup>3</sup>
+
+Il fornitore di servizi su ordinazione soggiace all’obbligo di cui al capoverso 1:
+
+- a. se il fabbricante e il suo mandatario non risiedono in Svizzera; e
+- b. se l’importatore importa l’impianto per il proprio utilizzo.[^16]
+
 ###### Art. 17 Laboratori di prova e organismi di valutazione della conformità
 
 <sup>1</sup>
 
 I laboratori di prova e gli organismi di valutazione della conformità che stilano rapporti o rilasciano certificati devono essere:
 
-- a. accreditati conformemente all’ordinanza del 17 giugno 1996[^12] sull’accreditamento e sulla designazione (OAccD);
+- a. accreditati conformemente all’ordinanza del 17 giugno 1996[^17] sull’accreditamento e sulla designazione (OAccD);
 - b. riconosciuti in Svizzera in virtù di accordi internazionali; oppure
 - c. autorizzati in altro modo dal diritto svizzero.
 
@@ -270,6 +279,8 @@ Oltre agli obblighi previsti dall’OAccD, gli organismi di valutazione della co
 
 <sup>6</sup> Se il fabbricante non ha sede in Svizzera, ogni impianto di radiocomunicazione deve anche recare il nome, la ragione sociale o il marchio registrato dell’importatore, nonché l’indirizzo postale al quale può essere contattato. Ove ciò non sia possibile, queste informazioni devono figurare sull’imballaggio dell’impianto o in un documento di accompagnamento. I dati sono indicati in una lingua che può essere facilmente compresa dagli utilizzatori finali.
 
+<sup>6bis</sup> Se il fabbricante e il suo mandatario non risiedono in Svizzera e l’importatore importa l’impianto per il proprio utilizzo, ogni impianto di radiocomunicazione deve anche recare il nome, la ragione sociale o il marchio registrato del fornitore di servizi su ordinazione, nonché l’indirizzo postale al quale può essere contattato. Se ciò non è possibile, queste informazioni devono figurare sull’imballaggio dell’impianto o in un documento di accompagnamento. I dati sono indicati in una lingua che può essere facilmente compresa dagli utilizzatori finali.[^18]
+
 <sup>7</sup> L’UFCOM emana le prescrizioni amministrative necessarie.
 
 ###### Art. 19 Altre informazioni
@@ -294,7 +305,7 @@ Ogni impianto di radiocomunicazione emittente deve essere corredato dalle seguen
 
 ###### Art. 20 Restrizioni
 
-Se un impianto di radiocomunicazione ricevente che permette di ascoltare sia trasmissioni di radiocomunicazione pubbliche che trasmissioni di radiocomunicazione non pubbliche ai sensi dell’articolo 179<sup>bis</sup> del Codice penale[^13], l’offerta e le informazioni fornite con l’impianto devono limitarsi a menzionare l’ascolto delle trasmissioni pubbliche.
+Se un impianto di radiocomunicazione ricevente che permette di ascoltare sia trasmissioni di radiocomunicazione pubbliche che trasmissioni di radiocomunicazione non pubbliche ai sensi dell’articolo 179<sup>bis</sup> del Codice penale[^19], l’offerta e le informazioni fornite con l’impianto devono limitarsi a menzionare l’ascolto delle trasmissioni pubbliche.
 
 ## Sezione 4: Obblighi generali degli operatori economici
 
@@ -321,7 +332,9 @@ Gli importatori e i distributori devono garantire che, fintanto che un impianto 
 
 <sup>3</sup> I distributori che ritengono o hanno motivo di supporre che un impianto di radiocomunicazione da essi messo a disposizione sul mercato non sia conforme alla presente ordinanza devono assicurarsi che siano prese le misure correttive necessarie per rendere conforme tale impianto o, se necessario, ritirarlo o richiamarlo.
 
-<sup>4</sup> Inoltre, qualora l’impianto di radiocomunicazione presenti un rischio, i fabbricanti, gli importatori e i distributori devono informarne immediatamente l’UFCOM, fornendo in particolare precisazioni relative alla non conformità e alle misure correttive prese.
+<sup>4</sup> Qualora l’impianto di radiocomunicazione presenti un rischio, i fabbricanti, i mandatari, gli importatori e i distributori devono informarne immediatamente l’UFCOM, indicando in particolare in modo dettagliato i motivi della non conformità e le misure correttive adottate.[^20]
+
+<sup>5</sup> Qualora l’impianto di radiocomunicazione presenti un rischio, i fornitori di servizi su ordinazione devono informarne immediatamente l’UFCOM, indicando in particolare in modo dettagliato i motivi della non conformità e le misure correttive adottate, nel caso in cui né il fabbricante, né il suo mandatario risiedano in Svizzera e l’importatore abbia importato l’impianto per il proprio utilizzo.[^21]
 
 ###### Art. 24 Obblighi di collaborazione
 
@@ -329,7 +342,7 @@ Gli importatori e i distributori devono garantire che, fintanto che un impianto 
 
 <sup>2</sup> Le informazioni e la documentazione devono essere fornite per scritto in formato cartaceo o elettronico, in una lingua che può essere facilmente compresa dall’UFCOM.
 
-<sup>3</sup> Su richiesta dell’UFCOM, gli operatori economici cooperano all’attuazione di qualsiasi misura destinata a eliminare i rischi presentati dagli impianti di radiocomunicazione da essi messi a disposizione sul mercato. Questo obbligo si applica anche al mandatario per gli impianti di radiocomunicazione che rientrano nel suo mandato.
+<sup>3</sup> Su richiesta dell’UFCOM, gli operatori economici e i fornitori di servizi della società dell’informazione collaborano nell’esecuzione di tutte le misure volte a eliminare i rischi che un impianto di radiocomunicazione da essi messo a disposizione sul mercato presenta. Questo obbligo si applica anche al mandatario per gli impianti di radiocomunicazione che rientrano nel suo mandato.[^22]
 
 # Capitolo 3: Eccezioni
 
@@ -339,23 +352,23 @@ Gli importatori e i distributori devono garantire che, fintanto che un impianto 
 
 Non sono soggetti alle disposizioni del capitolo 2:
 
-- a.[^14] gli impianti di radiocomunicazione installati ed esercitati esclusivamente su frequenze attribuite all’esercito, per scopi militari, per scopi di protezione civile o per altri scopi legati a situazioni straordinarie, sempre che non siano installati ed esercitati su una rete di radiocomunicazione comune con altri organismi;
+- a.[^23] gli impianti di radiocomunicazione installati ed esercitati esclusivamente su frequenze attribuite all’esercito, per scopi militari, per scopi di protezione civile o per altri scopi legati a situazioni straordinarie, sempre che non siano installati ed esercitati su una rete di radiocomunicazione comune con altri organismi;
 - b. gli impianti di radiocomunicazione installati ed esercitati esclusivamente per scopi di sperimentazione tecnica, sulla base di una concessione di radiocomunicazione rilasciata appositamente;
 - c. gli impianti di radiocomunicazione installati ed esercitati su frequenze superiori a 3000 GHz;
 - d. gli impianti di radiocomunicazione per radioamatori che non sono messi a disposizione sul mercato;
 - e. i kit di montaggio (art. 2 cpv. 5) per radioamatori, a prescindere dalla messa a disposizione o meno sul mercato;
-- f.[^15] gli impianti di radiocomunicazione per radioamatori messi a disposizione sul mercato, che sono stati modificati per uso proprio da un radioamatore autorizzato conformemente all’articolo 44 capoverso 1 lettere a e b dell’ordinanza del 18 novembre 2020<sup>[^16]</sup> sull’utilizzazione dello spettro delle radiofrequenze (OUS);
+- f.[^24] gli impianti di radiocomunicazione per radioamatori messi a disposizione sul mercato, che sono stati modificati per uso proprio da un radioamatore autorizzato conformemente all’articolo 44 capoverso 1 lettere a e b dell’ordinanza del 18 novembre 2020<sup>[^25]</sup> sull’utilizzazione dello spettro delle radiofrequenze (OUS);
 - g.
   gli impianti di radiocomunicazione che persone aventi domicilio o sede all’estero installano temporaneamente ed esercitano per un periodo non superiore a tre mesi, se:
   - 1. l’installazione e l’esercizio di tali impianti sono ammessi nel relativo Stato, e
   - 2. la potenza e le frequenze degli impianti sono conformi alle prescrizioni tecniche definite dall’UFCOM;
-- h.[^17] gli impianti di radiotelefonia e di radionavigazione installati ed esercitati esclusivamente su aeromobili con occupanti, che servono a coordinare il traffico aereo e a garantire un pilotaggio sicuro degli aeromobili, e che sono riconosciuti a tale scopo dall’Ufficio federale dell’aviazione civile; quest’ultimo informa l’UFCOM degli impianti riconosciuti;
-- h<sup>bis</sup>.[^18] gli impianti di radiocomunicazione installati su aeromobili senza occupanti, la cui progettazione è certificata conformemente all’articolo 56 paragrafo 1 del regolamento (UE) 2018/1139[^19] e che sono destinati a funzionare unicamente su frequenze attribuite dal Regolamento delle radiocomunicazioni del 17 novembre 1995[^20] per un’utilizzazione aeronautica protetta;
+- h.[^26] gli impianti di radiotelefonia e di radionavigazione installati ed esercitati esclusivamente su aeromobili con occupanti, che servono a coordinare il traffico aereo e a garantire un pilotaggio sicuro degli aeromobili, e che sono riconosciuti a tale scopo dall’Ufficio federale dell’aviazione civile; quest’ultimo informa l’UFCOM degli impianti riconosciuti;
+- h<sup>bis</sup>.[^27] gli impianti di radiocomunicazione installati su aeromobili senza occupanti, la cui progettazione è certificata conformemente all’articolo 56 paragrafo 1 del regolamento (UE) 2018/1139[^28] e che sono destinati a funzionare unicamente su frequenze attribuite dal Regolamento delle radiocomunicazioni del 17 novembre 1995[^29] per un’utilizzazione aeronautica protetta;
 - i. i kit di valutazione su misura per professionisti destinati a essere utilizzati unicamente in strutture di ricerca e di sviluppo a tali fini;
 - j. gli impianti di radiocomunicazione emittenti per misurazioni e per prove che, installati ed esercitati da persone specializzate nel settore delle telecomunicazioni, servono a individuare e a diagnosticare i problemi al momento della messa in servizio, dell’installazione o dell’esercizio degli impianti di telecomunicazione oppure per determinare le loro caratteristiche e verificare il loro corretto funzionamento;
 - k. gli impianti di radiocomunicazione riceventi per misurazioni e per prove, che servono a individuare e a diagnosticare i problemi al momento della messa in servizio, dell’installazione o dell’esercizio degli impianti di telecomunicazione oppure per determinare le loro caratteristiche e verificare il loro corretto funzionamento.
 
-<sup>2</sup> Gli impianti di radiocomunicazione che rientrano nel campo d’applicazione del capitolo 3 della presente ordinanza soggiacciono all’OPBT[^21] e all’OCEM[^22] per quanto concerne le condizioni relative alla messa a disposizione sul mercato. Sono fatti salvi gli articoli 36–40 della presente ordinanza.
+<sup>2</sup> Gli impianti di radiocomunicazione che rientrano nel campo d’applicazione del capitolo 3 della presente ordinanza soggiacciono all’OPBT[^30] e all’OCEM[^31] per quanto concerne le condizioni relative alla messa a disposizione sul mercato. Sono fatti salvi gli articoli 36–40 della presente ordinanza.
 
 <sup>3</sup> Gli impianti di radiocomunicazione di cui al capoverso 1 lettere b e g non possono essere messi a disposizione sul mercato.
 
@@ -369,7 +382,7 @@ Non sono soggetti alle disposizioni del capitolo 2:
 
 <sup>2</sup> Gli impianti di cui al capoverso 1 devono soddisfare i requisiti essenziali di cui all’articolo 7 capoverso 1 lettera a.
 
-<sup>3</sup> Gli impianti di cui al capoverso 1 devono anche soddisfare determinati requisiti in materia di utilizzazione dello spettro ai sensi degli articoli 7 capoverso 2 e 9 nonché di compatibilità elettromagnetica ai sensi dell’articolo 7 capoverso 1 lettera b.[^23]
+<sup>3</sup> Gli impianti di cui al capoverso 1 devono anche soddisfare determinati requisiti in materia di utilizzazione dello spettro ai sensi degli articoli 7 capoverso 2 e 9 nonché di compatibilità elettromagnetica ai sensi dell’articolo 7 capoverso 1 lettera b.[^32]
 
 <sup>4</sup> Gli impianti omologati devono essere identificati conformemente all’articolo 18 capoverso 4 e recare il numero di omologazione rilasciato dall’UFCOM. Devono essere corredati delle informazioni necessarie per l’uso previsto.
 
@@ -390,9 +403,9 @@ Gli impianti di radiocomunicazione di cui all’articolo 26 capoverso 1 possono 
 - a. le autorità di polizia, le autorità di perseguimento penale o le autorità preposte all’esecuzione delle pene;
 - b. il Servizio delle attività informative della Confederazione;
 - c. l’esercito;
-- d. le autorità competenti per le ricerche in situazioni di emergenza o le ricerche di persone condannate.[^24]
+- d. le autorità competenti per le ricerche in situazioni di emergenza o le ricerche di persone condannate.[^33]
 
-###### Art. 27a[^25] Dimostrazione
+###### Art. 27a[^34] Dimostrazione
 
 <sup>1</sup> Chiunque intende installare ed esercitare per dimostrazione un impianto di radiocomunicazione destinato a essere impiegato dalle autorità per garantire la sicurezza pubblica e che non è stato omologato dall’UFCOM necessita di un’autorizzazione rilasciata da quest’ultimo.
 
@@ -400,9 +413,9 @@ Gli impianti di radiocomunicazione di cui all’articolo 26 capoverso 1 possono 
 
 <sup>3</sup> La dimostrazione è autorizzata unicamente nel quadro stabilito dall’UFCOM. Quest’ultimo stabilisce in particolare la durata e il luogo della dimostrazione nonché le bande di frequenze in cui le emissioni sono autorizzate. Le emissioni al di fuori di queste bande devono essere il più basse possibile.
 
-###### Art. 28[^26] Restrizioni d’esercizio
+###### Art. 28[^35] Restrizioni d’esercizio
 
-Gli impianti di telecomunicazione di cui all’articolo 26 capoverso 1 possono essere esercitati soltanto dalle autorità di cui all’articolo 27 capoverso 4 alle condizioni fissate negli articoli 53–59 OUS<sup>[^27]</sup>.
+Gli impianti di telecomunicazione di cui all’articolo 26 capoverso 1 possono essere esercitati soltanto dalle autorità di cui all’articolo 27 capoverso 4 alle condizioni fissate negli articoli 53–59 OUS<sup>[^36]</sup>.
 
 ## Sezione 2: Fiere e dimostrazioni
 
@@ -410,28 +423,28 @@ Gli impianti di telecomunicazione di cui all’articolo 26 capoverso 1 possono e
 
 <sup>1</sup> Chiunque espone un impianto di radiocomunicazione che non soddisfa le condizioni richieste per la sua messa a disposizione sul mercato deve indicare chiaramente che questo non è conforme alle prescrizioni e che non può essere messo a disposizione sul mercato o messo in servizio.
 
-<sup>2</sup> Chiunque intende installare ed esercitare per dimostrazione un impianto di radiocomunicazione che non soddisfa le condizioni richieste per la sua messa a disposizione sul mercato deve ottenere la necessaria concessione (art. 30 OUS<sup>[^28]</sup>).[^29]
+<sup>2</sup> Chiunque intende installare ed esercitare per dimostrazione un impianto di radiocomunicazione che non soddisfa le condizioni richieste per la sua messa a disposizione sul mercato deve ottenere la necessaria concessione (art. 30 OUS<sup>[^37]</sup>).[^38]
 
-<sup>3</sup> Sono fatti salvi gli articoli 22 OPBT[^30] e 22 OCEM[^31].
+<sup>3</sup> Sono fatti salvi gli articoli 22 OPBT[^39] e 22 OCEM[^40].
 
 # Capitolo 5: Messa a disposizione sul mercato e dimostrazione di nuovi impianti di telecomunicazione collegati per filo
 
 ###### Art. 30 Messa a disposizione sul mercato
 
-<sup>1</sup> Gli impianti di telecomunicazione collegati per filo possono essere messi a disposizione sul mercato soltanto se soddisfano le disposizioni applicabili dell’OPBT[^32] e dell’OCEM[^33] per quanto concerne le condizioni della messa a disposizione sul mercato.
+<sup>1</sup> Gli impianti di telecomunicazione collegati per filo possono essere messi a disposizione sul mercato soltanto se soddisfano le disposizioni applicabili dell’OPBT[^41] e dell’OCEM[^42] per quanto concerne le condizioni della messa a disposizione sul mercato.
 
 <sup>2</sup>
 
 Non sottostanno al capoverso 1 ma possono essere messi in servizio ed esercitati soltanto se non mettono in pericolo le persone e i beni e non interferiscono con il traffico delle telecomunicazioni o la radiodiffusione, gli impianti terminali di telecomunicazione collegati per filo:
 
 - a. messi in servizio ed esercitati esclusivamente per scopi di sperimentazione tecnica per al massimo 18 mesi;
-- b. messi in servizio ed esercitati esclusivamente dai beneficiari istituzionali di privilegi, immunità e facilitazioni di cui all’articolo 2 capoverso 1 lettere a, b, d–f, i, k e l della legge del 22 giugno 2007[^34] sullo Stato ospite, all’interno dei propri edifici o in un’area contigua.
+- b. messi in servizio ed esercitati esclusivamente dai beneficiari istituzionali di privilegi, immunità e facilitazioni di cui all’articolo 2 capoverso 1 lettere a, b, d–f, i, k e l della legge del 22 giugno 2007[^43] sullo Stato ospite, all’interno dei propri edifici o in un’area contigua.
 
 ###### Art. 31 Dimostrazione
 
 <sup>1</sup> Chiunque intende mettere in servizio ed esercitare per dimostrazione un impianto terminale di telecomunicazione che non soddisfa le condizioni richieste per la messa a disposizione sul mercato, allacciandolo alle rete di un fornitore di servizi di telecomunicazione, deve ottenere il consenso di quest’ultimo.
 
-<sup>2</sup> Sono fatti salvi gli articoli 22 OMBT[^35] e 22 OCEM[^36].
+<sup>2</sup> Sono fatti salvi gli articoli 22 OMBT[^44] e 22 OCEM[^45].
 
 # Capitolo 6: Messa in servizio, installazione ed esercizio di impianti di telecomunicazione
 
@@ -439,7 +452,7 @@ Non sottostanno al capoverso 1 ma possono essere messi in servizio ed esercitati
 
 <sup>1</sup> Gli impianti di radiocomunicazione contemplati dalla presente ordinanza e messi in servizio devono essere conformi alla presente ordinanza.
 
-<sup>2</sup> Gli impianti di telecomunicazione collegati per filo messi in servizio devono essere conformi alle disposizioni applicabili dell’OCEM[^37] per quanto concerne le condizioni di messa in servizio.
+<sup>2</sup> Gli impianti di telecomunicazione collegati per filo messi in servizio devono essere conformi alle disposizioni applicabili dell’OCEM[^46] per quanto concerne le condizioni di messa in servizio.
 
 <sup>3</sup> Gli impianti di telecomunicazione devono essere correttamente installati, sottoposti a manutenzione ed esercitati conformemente agli scopi previsti.
 
@@ -477,7 +490,7 @@ In caso di modifiche sostanziali delle norme o prescrizioni tecniche applicabili
 
 ###### Art. 36 Principi
 
-<sup>1</sup> L’UFCOM verifica che gli impianti di telecomunicazione messi a disposizione sul mercato, messi in servizio, installati ed esercitati siano conformi alla presente ordinanza e alle proprie prescrizioni (art. 33 cpv. 1 LTC). Il controllo degli aspetti relativi alla protezione della salute e alla sicurezza (art. 7 cpv. 1 lett. a) incombe all’autorità d’esecuzione dell’OPBT[^38].
+<sup>1</sup> L’UFCOM verifica che gli impianti di telecomunicazione messi a disposizione sul mercato, messi in servizio, installati ed esercitati siano conformi alla presente ordinanza e alle proprie prescrizioni (art. 33 cpv. 1 LTC). Il controllo degli aspetti relativi alla protezione della salute e alla sicurezza (art. 7 cpv. 1 lett. a) incombe all’autorità d’esecuzione dell’OPBT[^47].
 
 <sup>2</sup> A tale fine l’UFCOM procede a controlli a campione. Effettua un controllo qualora vi sia motivo di supporre che un impianto di telecomunicazione non è conforme alle disposizioni della presente ordinanza e alle prescrizioni dell’UFCOM. È inoltre autorizzato a controllare impianti di radiocomunicazione nell’ambito dell’esame di una domanda di concessione.
 
@@ -485,7 +498,7 @@ In caso di modifiche sostanziali delle norme o prescrizioni tecniche applicabili
 
 <sup>4</sup> Se, nel quadro delle sue attività ordinarie, l’AFD scopre impianti di telecomunicazione per i quali sospetta, in base a una lista di controllo fornita dall’UFCOM, la non conformità alla presente ordinanza, ne preleva un campione e lo trasmette senza indugio all’UFCOM.
 
-<sup>5</sup> Per quanto attiene agli impianti di telecomunicazione militari, rimane salva l’ordinanza del 2 maggio 1990[^39] concernente la protezione delle opere militari.
+<sup>5</sup> Per quanto attiene agli impianti di telecomunicazione militari, rimane salva l’ordinanza del 2 maggio 1990[^48] concernente la protezione delle opere militari.
 
 ###### Art. 37 Competenze
 
@@ -522,7 +535,7 @@ L’UFCOM fa esaminare un impianto di telecomunicazione da un laboratorio ai sen
 
 <sup>4</sup>
 
-Quando informa la popolazione conformemente all’articolo 33 capoverso 4 LTC, l’UFCOM pubblica o rende accessibile mediante procedura di richiamo in particolare le informazioni seguenti:[^40]
+Quando informa la popolazione conformemente all’articolo 33 capoverso 4 LTC, l’UFCOM pubblica o rende accessibile mediante procedura di richiamo in particolare le informazioni seguenti:[^49]
 
 - a. le misure adottate;
 - b. l’utilizzo cui l’impianto di telecomunicazione è destinato;
@@ -546,11 +559,11 @@ Quando informa la popolazione conformemente all’articolo 33 capoverso 4 LTC, l
 
 ###### Art. 42 Abrogazione di un altro atto
 
-L’ordinanza del 14 giugno 2002[^41] sugli impianti di telecomunicazione è abrogata.
+L’ordinanza del 14 giugno 2002[^50] sugli impianti di telecomunicazione è abrogata.
 
 ###### Art. 43 Modifica di altri atti
 
-<sup>1</sup> e <sup>2</sup> ...[^42]
+<sup>1</sup> e <sup>2</sup> ...[^51]
 
 ###### Art. 44 Disposizioni transitorie
 
@@ -560,11 +573,11 @@ L’ordinanza del 14 giugno 2002[^41] sugli impianti di telecomunicazione è abr
 
 Possono ancora essere immessi in commercio fino al 12 giugno 2017 gli impianti di radiocomunicazione non conformi alla presente ordinanza ma:
 
-- a. conformi all’ordinanza del 14 giugno 2002[^43] sugli impianti di telecomunicazione; o
+- a. conformi all’ordinanza del 14 giugno 2002[^52] sugli impianti di telecomunicazione; o
 - b.
   che erano esentati da una valutazione della conformità e dall’apposizione del contrassegno ai sensi dell’articolo 16 lett. g<sup>bis</sup>–h<sup>bis</sup> dell’ordinanza del 14 giugno 2002 sugli impianti di telecomunicazione e che:
-  - 1. erano conformi all’ordinanza del 9 aprile 1997[^44] sui prodotti elettrici a bassa tensione e all’ordinanza del 18 novembre 2009[^45] sulla compatibilità elettromagnetica, o
-  - 2. sono conformi all’ordinanza del 25 novembre 2015[^46] sui prodotti elettrici a bassa tensione e all’ordinanza del 25 novembre 2015[^47] sulla compatibilità elettromagnetica.
+  - 1. erano conformi all’ordinanza del 9 aprile 1997[^53] sui prodotti elettrici a bassa tensione e all’ordinanza del 18 novembre 2009[^54] sulla compatibilità elettromagnetica, o
+  - 2. sono conformi all’ordinanza del 25 novembre 2015[^55] sui prodotti elettrici a bassa tensione e all’ordinanza del 25 novembre 2015[^56] sulla compatibilità elettromagnetica.
 
 ###### Art. 45 Entrata in vigore
 
@@ -586,7 +599,7 @@ Allegato 1
 
 - 1.2 In caso di riduzione o di ingrandimento del marchio di conformità, devono essere mantenute le sue proporzioni.
 - **2.** **Marchio di conformità estero**
-- 2.1 È ammesso il marchio di conformità definito nell’allegato II del regolamento (CE) n. 765/2008<sup>[^48]</sup>. L’illustrazione ha carattere informativo.
+- 2.1 È ammesso il marchio di conformità definito nell’allegato II del regolamento (CE) n. 765/2008<sup>[^57]</sup>. L’illustrazione ha carattere informativo.
 
 [Bild]
 
@@ -690,7 +703,7 @@ Allegato 4
   - f. della documentazione in materia di qualità, quale i rapporti d’ispezione, i dati sulle prove, le tarature, i rapporti sulle qualifiche del personale ecc.;
   - g. dei mezzi di controllo che permettano di verificare che gli obiettivi in materia di qualità di progettazione e del prodotto siano soddisfatti e che il sistema di qualità funzioni correttamente.
 - 3.3 L’organismo di valutazione della conformità valuta il sistema di qualità per determinare se soddisfa i requisiti di cui al numero 3.2.
-- Esso presume la conformità a tali requisiti per gli elementi dei sistemi di qualità che sono conformi alle relative specificazioni della norma applicabile designata dalla SECO (allegato 2 OAccD[^49]).
+- Esso presume la conformità a tali requisiti per gli elementi dei sistemi di qualità che sono conformi alle relative specificazioni della norma applicabile designata dalla SECO (allegato 2 OAccD[^58]).
 - Il gruppo d’ispettori deve avere esperienza dei sistemi di gestione della qualità, conoscere i requisiti applicabili della presente ordinanza e contare almeno un membro con esperienza nella valutazione del settore e nella tecnologia degli impianti di radiocomunicazione oggetto della valutazione. L’ispezione deve comprendere una visita di valutazione agli impianti del fabbricante. Gli ispettori esaminano la documentazione tecnica di cui al numero 3.1 b per controllare la capacità del fabbricante a soddisfare i requisiti della presente ordinanza che lo riguardano e a effettuare le prove necessarie per garantire la conformità degli impianti di radiocomunicazione a tali requisiti.
 - La decisione viene notificata al fabbricante o al suo mandatario.
 - La notifica contiene le conclusioni dell’ispezione e la decisione di valutazione motivata.
@@ -749,7 +762,7 @@ Allegato 5
   - [tab] (luogo e data del rilascio):
   - [tab] (nome, funzione) (firma):
 
-<sup>2</sup> La dichiarazione di conformità per un impianto di radiocomunicazione recante il marchio di conformità estero secondo l’allegato 1 numero 2 deve essere redatta in base al modello di cui all’allegato VI della direttiva 2014/53/UE<sup>[^50]</sup>.
+<sup>2</sup> La dichiarazione di conformità per un impianto di radiocomunicazione recante il marchio di conformità estero secondo l’allegato 1 numero 2 deve essere redatta in base al modello di cui all’allegato VI della direttiva 2014/53/UE<sup>[^59]</sup>.
 
 Allegato 6
 
@@ -762,56 +775,65 @@ Allegato 6
 - – Il richiedente, [nome del fabbricante], dichiara che l’impianto di radiocomunicazione del tipo [descrizione del tipo] è conforme all’ordinanza del 25 novembre 2015 sugli impianti di telecomunicazione.
 - – Il testo completo della dichiarazione di conformità è disponibile all’indirizzo Internet seguente: [indirizzo esatto]
 
-<sup>2</sup> La dichiarazione di conformità abbreviata per un impianto di radiocomunicazione recante il marchio di conformità estero conformemente all’allegato 1 numero 2 deve essere redatta in base al modello di cui all’allegato VII della direttiva 2014/53/UE<sup>[^51]</sup>.
+<sup>2</sup> La dichiarazione di conformità abbreviata per un impianto di radiocomunicazione recante il marchio di conformità estero conformemente all’allegato 1 numero 2 deve essere redatta in base al modello di cui all’allegato VII della direttiva 2014/53/UE<sup>[^60]</sup>.
 
 [^1]: RS 784.10
 [^2]: RS 946.51
 [^3]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6213).
-[^4]: Queste prescrizioni possono essere consultate o ottenute dietro pagamento presso l’Ufficio federale delle comunicazioni, rue de l’Avenir 44, casella postale, 2501 Bienne o al seguente indirizzo Internet: www.ufcom.ch.
-[^5]: Le norme possono essere consultate gratuitamente od ottenute a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch, o presso l’ASUT, Klösterlistutz 8, 3013 Berna.
-[^6]: Questo elenco può essere consultato o ottenuto dietro pagamento presso l’Ufficio federale delle comunicazioni, rue de l’Avenir 44, casella postale, 2501 Bienne o al seguente indirizzo Internet: www.ufcom.ch.
-[^7]: RS 734.26
-[^8]: RS 734.5
-[^9]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6213).
-[^10]: In vigore dal 12 giu. 2018 (vedi art. 45 cpv. 2).
-[^11]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6213).
-[^12]: RS 946.512
-[^13]: RS 311.0
-[^14]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6213).
+[^4]: Introdotta dal n. I dell’O del 18 nov. 2020, in vigore dal 16 lug. 2021 (RU 2020 6213).
+[^5]: RS 783.0
+[^6]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 16 lug. 2021 (RU 2020 6213).
+[^7]: Introdotta dal n. I dell’O del 18 nov. 2020, in vigore dal 16 lug. 2021 (RU 2020 6213).
+[^8]: Queste prescrizioni possono essere consultate o ottenute dietro pagamento presso l’Ufficio federale delle comunicazioni, rue de l’Avenir 44, casella postale, 2501 Bienne o al seguente indirizzo Internet: www.ufcom.ch.
+[^9]: Le norme possono essere consultate gratuitamente od ottenute a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch, o presso l’ASUT, Klösterlistutz 8, 3013 Berna.
+[^10]: Questo elenco può essere consultato o ottenuto dietro pagamento presso l’Ufficio federale delle comunicazioni, rue de l’Avenir 44, casella postale, 2501 Bienne o al seguente indirizzo Internet: www.ufcom.ch.
+[^11]: RS 734.26
+[^12]: RS 734.5
+[^13]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6213).
+[^14]: In vigore dal 12 giu. 2018 (vedi art. 45 cpv. 2).
 [^15]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6213).
-[^16]: RS 784.102.1
-[^17]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6213).
-[^18]: Introdotta dal n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6213).
-[^19]: Regolamento (UE) 2018/1139 del Parlamento europeo e del Consiglio, del 4 luglio 2018, recante norme comuni nel settore dell’aviazione civile, che istituisce un’Agenzia dell’Unione europea per la sicurezza aerea e che modifica i regolamenti (CE) n. 2111/2005, (CE) n. 1008/2008, (UE) n. 996/2010, (UE) n. 376/2014 e le direttive 2014/30/UE e 2014/53/UE del Parlamento europeo e del Consiglio, e abroga i regolamenti (CE) n. 552/2004 e (CE) n. 216/2008 del Parlamento europeo e del Consiglio e il regolamento (CEE) n. 3922/91 del Consiglio, versione della GU L 212 del 22.8.2018, pag. 1.
-[^20]: RS 0.784.403.1
-[^21]: RS 734.26
-[^22]: RS 734.5
+[^16]: Introdotto dal n. I dell’O del 18 nov. 2020, in vigore dal 16 lug. 2021 (RU 2020 6213).
+[^17]: RS 946.512
+[^18]: Introdotto dal n. I dell’O del 18 nov. 2020, in vigore dal 16 lug. 2021 (RU 2020 6213).
+[^19]: RS 311.0
+[^20]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 16 lug. 2021 (RU 2020 6213).
+[^21]: Introdotto dal n. I dell’O del 18 nov. 2020, in vigore dal 16 lug. 2021 (RU 2020 6213).
+[^22]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 16 lug. 2021 (RU 2020 6213).
 [^23]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6213).
 [^24]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6213).
-[^25]: Introdotto dal n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6213).
+[^25]: RS 784.102.1
 [^26]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6213).
-[^27]: RS 784.102.1
-[^28]: RS 784.102.1
-[^29]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6213).
+[^27]: Introdotta dal n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6213).
+[^28]: Regolamento (UE) 2018/1139 del Parlamento europeo e del Consiglio, del 4 luglio 2018, recante norme comuni nel settore dell’aviazione civile, che istituisce un’Agenzia dell’Unione europea per la sicurezza aerea e che modifica i regolamenti (CE) n. 2111/2005, (CE) n. 1008/2008, (UE) n. 996/2010, (UE) n. 376/2014 e le direttive 2014/30/UE e 2014/53/UE del Parlamento europeo e del Consiglio, e abroga i regolamenti (CE) n. 552/2004 e (CE) n. 216/2008 del Parlamento europeo e del Consiglio e il regolamento (CEE) n. 3922/91 del Consiglio, versione della GU L 212 del 22.8.2018, pag. 1.
+[^29]: RS 0.784.403.1
 [^30]: RS 734.26
 [^31]: RS 734.5
-[^32]: RS 734.26
-[^33]: RS 734.5
-[^34]: RS 192.12
-[^35]: RS 734.26
-[^36]: RS 734.5
-[^37]: RS 734.5
-[^38]: RS 734.26
-[^39]: RS 510.518.1
-[^40]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6213).
-[^41]: [RU 2002 2086, 2003 4771, 2005 677, 2007 995 7085 n. II, 2008 1903, 2009 5837 6243 all. 3 n. II 7, 2012 6561, 2014 4169, 2016 119 art. 30 cpv. 2 lett. e]
-[^42]: Le mod. possono essere consultate alla RU 2016 179.
-[^43]: [RU 2002 2086, 2003 4771, 2005 677, 2007 995 7085 n. II, 2008 1903, 2009 5837 6243 all. 3 n. II 7, 2012 6561, 2014 4169, 2016 119 art. 30 cpv. 2 lett. e]
-[^44]: [RU 1997 1016, 2000 734art. 19 n. 2762 n. I 3, 2007 4477 n. IV 23, 2009 6243 all. 3 n. II 4, 2010 2583 all. 4 n. II 12749 n. I 1, 2013 3509 all. n. 2. RU 2016 105 art. 29]
-[^45]: [RU 2009 6243, 2014 4159. RU 2016 119 art. 30 cpv. 1]
-[^46]: RS 734.26
-[^47]: RS 734.5
-[^48]: Regolamento (CE) n. 765/2008 del Parlamento europeo e del Consiglio, del 9 luglio 2008, che pone norme in materia di accreditamento e vigilanza del mercato per quanto riguarda la commercializzazione dei prodotti e che abroga il regolamento (CEE) n. 339/93 del Consiglio, versione della GU L 218, del 13.08.2008, pag. 30.
-[^49]: RS 946.512
-[^50]: Direttiva 2014/53/UE del Parlamento europeo e del Consiglio, del 26 febbraio 2014, concernente l’armonizzazione delle legislazioni degli Stati membri relative alla compatibilità elettromagnetica e che abroga la direttiva 1999/5/CE, GU L 153 del 22.05.2014, pag. 62.
-[^51]: Cfr. nota a piè di pagina relativa all’all. 5 cpv. 2.
+[^32]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6213).
+[^33]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6213).
+[^34]: Introdotto dal n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6213).
+[^35]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6213).
+[^36]: RS 784.102.1
+[^37]: RS 784.102.1
+[^38]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6213).
+[^39]: RS 734.26
+[^40]: RS 734.5
+[^41]: RS 734.26
+[^42]: RS 734.5
+[^43]: RS 192.12
+[^44]: RS 734.26
+[^45]: RS 734.5
+[^46]: RS 734.5
+[^47]: RS 734.26
+[^48]: RS 510.518.1
+[^49]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6213).
+[^50]: [RU 2002 2086, 2003 4771, 2005 677, 2007 995 7085 n. II, 2008 1903, 2009 5837 6243 all. 3 n. II 7, 2012 6561, 2014 4169, 2016 119 art. 30 cpv. 2 lett. e]
+[^51]: Le mod. possono essere consultate alla RU 2016 179.
+[^52]: [RU 2002 2086, 2003 4771, 2005 677, 2007 995 7085 n. II, 2008 1903, 2009 5837 6243 all. 3 n. II 7, 2012 6561, 2014 4169, 2016 119 art. 30 cpv. 2 lett. e]
+[^53]: [RU 1997 1016, 2000 734art. 19 n. 2762 n. I 3, 2007 4477 n. IV 23, 2009 6243 all. 3 n. II 4, 2010 2583 all. 4 n. II 12749 n. I 1, 2013 3509 all. n. 2. RU 2016 105 art. 29]
+[^54]: [RU 2009 6243, 2014 4159. RU 2016 119 art. 30 cpv. 1]
+[^55]: RS 734.26
+[^56]: RS 734.5
+[^57]: Regolamento (CE) n. 765/2008 del Parlamento europeo e del Consiglio, del 9 luglio 2008, che pone norme in materia di accreditamento e vigilanza del mercato per quanto riguarda la commercializzazione dei prodotti e che abroga il regolamento (CEE) n. 339/93 del Consiglio, versione della GU L 218, del 13.08.2008, pag. 30.
+[^58]: RS 946.512
+[^59]: Direttiva 2014/53/UE del Parlamento europeo e del Consiglio, del 26 febbraio 2014, concernente l’armonizzazione delle legislazioni degli Stati membri relative alla compatibilità elettromagnetica e che abroga la direttiva 1999/5/CE, GU L 153 del 22.05.2014, pag. 62.
+[^60]: Cfr. nota a piè di pagina relativa all’all. 5 cpv. 2.
