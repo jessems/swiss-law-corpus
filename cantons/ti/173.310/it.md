@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "173.310"
 title: "Regolamento concernente le funzioni e le classificazioni dei dipendenti dello Stato"
 lang: "it"
-version: "2021-04-30"
-source: "https://www.lexfind.ch/tolv/206341/it"
+version: "2021-07-16"
+source: "https://www.lexfind.ch/tolv/207683/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21126"
 format: "pdf"
 ---
@@ -1730,10 +1730,10 @@ Segretario/a II
 Custode
 Gestore/trice dell’informazione e della documentazione
 DIVISIONE DELLA CULTURA E DEGLI STUDI UNIVERSITARI
-Direttore/trice Divisione della cultura e degli studi universitari
 Ufficio del controlling e degli studi universitari
 Ufficio dell’analisi e del patrimonio culturale digitale
 Ufficio del sostegno alla cultura
+Direttore/trice Divisione della cultura e degli studi universitari
 Capo ufficio III
 Responsabile di settore
 Collaboratore/trice scientifico/a I
@@ -1806,11 +1806,9 @@ FD
 2
 
 FD *
-
-18
-
 FD
 
+18
 12
 11
 10
@@ -1927,17 +1925,17 @@ DIVISIONE DELL’AMBIENTE
 Direttore/trice Divisione dell’ambiente
 Aggiunto/a al/alla direttore/trice II
 Segretario/a II
+Sezione natura e biodiversità
 Isole di Brissago
+Ufficio dell’educazione ambientale
+Museo cantonale di storia naturale
+Ufficio della caccia e della pesca
+Ufficio della natura e del paesaggio
+Capo sezione I
+Direttore/trice Museo cantonale di storia naturale
 Direttore/trice Isole di Brissago
-Collaboratore/trice scientifico/a I
-Collaboratore/trice scientifico/a II
-Capo operai/e
-Segretario/a II
-Custode
-Responsabile chiosco
-Operaio/a
-Aiuto chiosco
-Guida I
+Capo ufficio III
+Responsabile di settore
 
 FD *
 
@@ -2008,37 +2006,38 @@ FD
 4
 
 FD
+FD
+FD
+FD
 
+15
+14
 13
-10
-9
-4
-4
-3
-3
-2
-2
-salario annuo
+12
+11
 
 13
 
 173.310
-Guida II
-Ufficio del coordinamento e dell’informazione
-Capo ufficio III
 Collaboratore/trice scientifico/a I
 Collaboratore/trice scientifico/a II
+Capo guardie caccia e pesca
 Collaboratore/trice tecnico/a
 Collaboratore/trice tecnico-amministrativo/a
+Capo circondario guarda caccia e pesca
 Specialista di produzione
+Guarda caccia e pesca
 Operatore/trice di produzione
-Museo cantonale di storia naturale
-Direttore/trice Museo cantonale di storia naturale
-Collaboratore/trice scientifico/a I
-Collaboratore/trice scientifico/a II
 Tecnico/a specialista
+Capo operai/e
 Segretario/a II
 Tecnico/a di museo
+Custode
+Responsabile chiosco
+Operaio/a
+Aiuto chiosco
+Guida I
+Guida II
 Sezione della protezione dell’aria, dell’acqua e del suolo
 Ufficio della protezione delle acque e dell’approvvigionamento idrico
 Ufficio della gestione dei rischi ambientali e del suolo
@@ -2082,40 +2081,39 @@ Forestale
 Segretario/a II
 Capo operai/e
 Operaio/a
-Ufficio della caccia e della pesca
-Capo ufficio III
-Collaboratore/trice scientifico/a I
-Collaboratore/trice scientifico/a II
-Capo guardie caccia e pesca
-Collaboratore/trice tecnico/a
-Capo circondario guarda caccia e pesca
-Guarda caccia e pesca
-Segretario/a II
 DIVISIONE DELLO SVILUPPO TERRITORIALE E DELLA MOBILITÀ
 Direttore/trice Divisione dello sviluppo territoriale e della mobilità
 Aggiunto/a al/alla direttore/trice II
+Segretario/a II
+Sezione della mobilità
+Ufficio della pianificazione della mobilità
+Ufficio della mobilità lenta e del supporto
+Ufficio dei trasporti pubblici
+Capo sezione II
+Capo ufficio III
+Responsabile di settore
 
 14
 
-salario annuo
-FD
-
-12
 10
+9
 9
 9
 7
 6
+6
 5
-
-FD
-
-14
-10
-9
+5
 5
 4
 4
+4
+3
+3
+2
+2
+salario annuo
+salario annuo
 
 FD
 FD
@@ -2156,31 +2154,20 @@ FD
 4
 2
 
-FD
-
-12
-10
-9
-9
-9
-6
-5
-4
-
 FD *
 
 18
 12
+4
+
+FD
+FD
+
+14
+12
+11
 
 173.310
-Segretario/a II
-Sezione della mobilità
-Ufficio della pianificazione della mobilità
-Ufficio della mobilità lenta e del supporto
-Ufficio dei trasporti pubblici
-Capo sezione II
-Capo ufficio III
-Responsabile di settore
 Collaboratore/trice scientifico/a I
 Capo settore I
 Collaboratore/trice scientifico/a II
@@ -2193,7 +2180,6 @@ Disegnatore/trice
 Sezione dello sviluppo territoriale
 Ufficio del piano direttore
 Ufficio della pianificazione locale
-Ufficio della natura e del paesaggio
 Ufficio dei beni culturali
 Capo sezione II
 Capo ufficio III
@@ -2246,15 +2232,17 @@ Collaboratore/trice scientifico/a I
 Collaboratore/trice scientifico/a II
 Collaboratore/trice tecnico/a
 Direttore/trice dei lavori Divisione delle costruzioni
+Assistente di progetto
+Collaboratore/trice tecnico-amministrativo/a
+Capo assistente
+Capo servizio III
+Tecnico/a disegnatore/trice
+Tecnico/a assistente
+Assistente
+Capo operai/e
+Disegnatore/trice
+Operaio/a specialista
 
-4
-
-FD
-FD
-
-14
-12
-11
 10
 10
 9
@@ -2322,20 +2310,20 @@ FD
 9
 9
 8
+8
+7
+6
+6
+5
+5
+4
+4
+3
+3
 
 15
 
 173.310
-Assistente di progetto
-Collaboratore/trice tecnico-amministrativo/a
-Capo assistente
-Capo servizio III
-Tecnico/a disegnatore/trice
-Tecnico/a assistente
-Assistente
-Capo operai/e
-Disegnatore/trice
-Operaio/a specialista
 Sostituto/a capo operai/e
 Operaio/a
 Area operativa
@@ -2399,19 +2387,18 @@ Operaio/a specialista
 Sostituto/a capo operai/e
 Operaio/a
 DIPARTIMENTO DELLE FINANZE E DELL’ECONOMIA
+Direzione e Segreteria
+Coordinatore/trice dipartimentale
+Collaboratore/trice personale
+Collaboratore/trice di direzione
+Segretario/a aggiunto/a
+Collaboratore/trice amministrativo/a
+DIVISIONE DELLE RISORSE
+Ufficio della difesa contro gli incendi
+Direttore/trice Divisione delle risorse
 
 16
 
-8
-7
-6
-6
-5
-5
-4
-4
-3
-3
 3
 2
 
@@ -2479,16 +2466,19 @@ FD
 3
 2
 
+FD *
+
+19
+contratto speciale
+6
+3
+2
+
+FD *
+
+18
+
 173.310
-Direzione e Segreteria
-Coordinatore/trice dipartimentale
-Collaboratore/trice personale
-Collaboratore/trice di direzione
-Segretario/a aggiunto/a
-Collaboratore/trice amministrativo/a
-DIVISIONE DELLE RISORSE
-Ufficio della difesa contro gli incendi
-Direttore/trice Divisione delle risorse
 Aggiunto/a al/alla direttore/trice II
 Collaboratore/trice scientifico/a I
 Giurista I
@@ -2552,18 +2542,19 @@ Relationship manager II
 Sistemista II
 Perito/a organizzatore/trice II
 Collaboratore/trice scientifico/a II
+Capo progetto II
+Service owner I
+Informatico/a capo servizio
+Webmaster
+Service owner II
+Analista programmatore/trice
+Consulente informatico/a III
+Perito/a organizzatore/trice III
+Pianificatore/trice di architetture III
+Progettista III
 
-FD *
+FD
 
-19
-contratto speciale
-6
-3
-2
-
-FD *
-
-18
 12
 10
 10
@@ -2571,8 +2562,6 @@ FD *
 9
 9
 4
-
-FD
 
 FD
 
@@ -2632,20 +2621,20 @@ FD
 9
 9
 9
+9
+9
+8
+8
+8
+7
+7
+7
+7
+7
 
 17
 
 173.310
-Capo progetto II
-Service owner I
-Informatico/a capo servizio
-Webmaster
-Service owner II
-Analista programmatore/trice
-Consulente informatico/a III
-Perito/a organizzatore/trice III
-Pianificatore/trice di architetture III
-Progettista III
 Relationship manager III
 Sistemista III
 Capo settore produzione
@@ -2662,7 +2651,7 @@ Sezione delle risorse umane
 Area della consulenza e dell’organizzazione
 Area della gestione amministrativa
 Ufficio degli stipendi e delle assicurazioni
-Ufficio dello sviluppo manageriale
+Ufficio dello sviluppo manageriale, della selezione e del coaching
 Ufficio del medico del personale
 Medico del personale responsabile
 Medico del personale
@@ -2711,19 +2700,19 @@ Tecnico/a di manutenzione
 Capo servizio I
 Consulente informatico/a III
 Collaboratore/trice tecnico-amministrativo/a
+Capo servizio II
+Acquisitore/trice
+Capo servizio III
+Tecnico/a disegnatore/trice
+Tecnico/a assistente
+Segretario/a I
+Segretario/a II
+Capo operai/e
+Assistente
+Disegnatore/trice
 
 18
 
-9
-9
-8
-8
-8
-7
-7
-7
-7
-7
 7
 7
 7
@@ -2789,18 +2778,18 @@ FD
 8
 7
 7
+7
+6
+6
+5
+5
+5
+4
+4
+4
+3
 
 173.310
-Capo servizio II
-Acquisitore/trice
-Capo servizio III
-Tecnico/a disegnatore/trice
-Tecnico/a assistente
-Segretario/a I
-Segretario/a II
-Capo operai/e
-Assistente
-Disegnatore/trice
 Operaio/a specialista
 Operaio/a
 Addetto/a alle pulizie
@@ -2862,17 +2851,17 @@ Collaboratore/trice tecnico-amministrativo/a
 Ispettore/trice amministrazione e controlling
 Segretario/a I
 Segretario/a II
+Ufficio per la sorveglianza del mercato del lavoro
+Capo ufficio III
+Collaboratore/trice scientifico/a I
+Collaboratore/trice scientifico/a II
+Capo servizio I
+Capo servizio II
+Ispettore/trice cantonale del lavoro II
+Segretario/a II
+Ufficio dell’ispettorato del lavoro
+Capo ufficio III
 
-7
-6
-6
-5
-5
-5
-4
-4
-4
-3
 3
 2
 1
@@ -2938,20 +2927,23 @@ FD
 5
 4
 
-Ufficio per la sorveglianza del mercato del lavoro
+FD
+
+12
+10
+9
+8
+7
+6
+4
+
+FD
+
+12
 
 19
 
 173.310
-Capo ufficio III
-Collaboratore/trice scientifico/a I
-Collaboratore/trice scientifico/a II
-Capo servizio I
-Capo servizio II
-Ispettore/trice cantonale del lavoro II
-Segretario/a II
-Ufficio dell’ispettorato del lavoro
-Capo ufficio III
 Collaboratore/trice scientifico/a I
 Collaboratore/trice scientifico/a II
 Ispettore/trice cantonale del lavoro I
@@ -3015,22 +3007,18 @@ Collaboratore/trice tecnico-amministrativo/a
 Capo servizio II
 Consulente del personale
 Ispettore/trice cantonale del lavoro II
+Tecnico/a informatico/a
+Segretario/a II
+CONTROLLO CANTONALE DELLE FINANZE
+Direttore/trice Controllo cantonale delle finanze
+Capo settore e aggiunto/a di direzione
+Capo settore (Controllo cantonale finanze)
+Perito/a revisore/a
+Revisore/a
+Segretario/a II
 
 20
 
-FD
-
-12
-10
-9
-8
-7
-6
-4
-
-FD
-
-12
 10
 9
 9
@@ -3098,17 +3086,20 @@ FD
 7
 6
 6
+5
+4
+
+FD *
+
+16
+12
+11
+10
+9
+4
 
 173.310
-Tecnico/a informatico/a
-Segretario/a II
-CONTROLLO CANTONALE DELLE FINANZE
-Direttore/trice Controllo cantonale delle finanze
-Capo settore e aggiunto/a di direzione
-Capo settore (Controllo cantonale finanze)
-Perito/a revisore/a
-Revisore/a
-Segretario/a II
+
 SERVIZI DEL GRAN CONSIGLIO
 Segretario/a generale del Gran Consiglio
 Consulente giuridico del Gran Consiglio
@@ -3122,31 +3113,8 @@ Segretario/a II
 Segretario/a aggiunto/a
 Collaboratore/trice amministrativo/a
 
-5
-4
-FD *
-
-16
-12
-11
-10
-9
-4
-
 FD
 FD
-
-17
-15
-10
-10
-9
-9
-6
-6
-4
-3
-2
 
 MAGISTRATURA
 Segretario/a aggiunto/a
@@ -3174,8 +3142,20 @@ Segretario/a giudiziario/a III
 Capo servizio II
 Segretario/a II
 
+17
+15
+10
+10
+9
+9
+6
+6
+4
 3
 2
+3
+2
+
 FD
 
 FD
@@ -3241,10 +3221,6 @@ Locarno-Città
 Locarno-Campagna
 Bellinzona
 Vallemaggia
-
-21
-
-173.310
 Riviera
 Blenio
 Leventina
@@ -3255,6 +3231,19 @@ Giurista II
 Segretario/a assessore III
 Capo servizio III
 Segretario/a II
+
+11
+10
+10
+9
+7
+6
+4
+
+21
+
+173.310
+
 PRETURA PENALE
 Cancelliere/a Pretura penale
 Vice-cancelliere/a I
@@ -3265,13 +3254,6 @@ Vice-cancelliere/a I
 Vice-cancelliere/a II
 Segretario/a Tribunale di espropriazione
 
-11
-10
-10
-9
-7
-6
-4
 FD
 
 12
@@ -3298,6 +3280,6 @@ Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi ed en
 1° gennaio 2018.
 Pubblicato nel BU 2017, 253.
 Successive modifiche: BU 2017, 383 e 402; BU 2018, 4, 5, 6, 206, 220, 265, 409 e 471; BU 2019, 66,
-142, 317, 386, 398 e 441; BU 2020, 16, 145, 203, 226, 324, 380 e 408; BU 2021, 31, 115 e 143.
+142, 317, 386, 398 e 441; BU 2020, 16, 145, 203, 226, 324, 380 e 408; BU 2021, 31, 115, 143 e 237.
 
 22
