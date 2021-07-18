@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Ordonnance 3 du 19 juin 2020 sur les mesures destinées à lutter contre le coronavirus (COVID-19) (Ordonnance 3 COVID-19)"
 lang: "fr"
-version: "2021-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210701/fr/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210701-fr-xml-1.xml"
+version: "2021-07-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210719/fr/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210719-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance 3<br>sur les mesures destinées à lutter contre le coronavirus<br>(C
 
 (Ordonnance 3 COVID-19)
 
-du 19 juin 2020 (Etat le 1<sup>er</sup> juillet 2021)
+du 19 juin 2020 (Etat le 19 juillet 2021)
 
 Le Conseil fédéral suisse,
 
@@ -528,21 +528,32 @@ Tous les États et régions en dehors de l’espace Schengen, sauf les suivants:
 
 - – Albanie
 - – Andorre
+- – Arabie saoudite
+- – Arménie
 - – Australie
+- – Azerbaïdjan
+- – Bosnie et Herzégovine
+- – Brunéi Darussalam
 - – Bulgarie
+- – Canada
 - – Chypre
 - – Corée (Sud)
 - – Croatie
-- – États-Unis d’Amérique
+- – États-Unis
 - – Hong Kong
 - – Irlande
 - – Israël
 - – Japon
+- – Jordanie
+- – Kosovo
 - – Liban
 - – Macao
 - – Macédoine du Nord
+- – Moldova
 - – Monaco
+- – Monténégro
 - – Nouvelle-Zélande
+- – Qatar
 - – Roumanie
 - – Rwanda
 - – Saint-Marin

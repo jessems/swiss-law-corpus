@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Ordinanza 3 del 19 giugno 2020 sui provvedimenti per combattere il coronavirus (COVID-19) (Ordinanza 3 COVID-19)"
 lang: "it"
-version: "2021-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210701/it/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210701-it-xml-1.xml"
+version: "2021-07-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210719/it/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210719-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza 3<br>sui provvedimenti per combattere il coronavirus<br>(COVID-19)
 
 (Ordinanza 3 COVID-19)
 
-del 19 giugno 2020 (Stato 1° luglio 2021) (Stato 1° luglio 2021)
+del 19 giugno 2020 (Stato 19 luglio 2021)
 
 Il Consiglio federale svizzero,
 
@@ -519,7 +519,7 @@ I dispositivi di protezione individuale autorizzati in virtù dell’articolo 24
 
 Allegato 1
 
-(art. 3 cpv. 3, art. 4 cpv. 2<sup>ter</sup> e art. 5)
+(art. 3 cpv. 3, 4 cpv. 2<sup>ter</sup> e 5)
 
 # Elenco dei Paesi e delle regioni a rischio
 
@@ -529,27 +529,38 @@ Tutti gli Stati e regioni al di fuori dello spazio Schengen, tranne:
 
 - – Albania
 - – Andorra
+- – Arabia Saudita
+- – Armenia
 - – Australia
+- – Azerbaigian
+- – Bosnia e Erzegovina
+- – Brunei Darussalam
 - – Bulgaria
+- – Canada
 - – Cipro
 - – Corea (Sud)
 - – Croazia
 - – Giappone
+- – Giordania
 - – Hong Kong
 - – Irlanda
 - – Israele
+- – Kosovo
 - – Libano
 - – Macao
 - – Macedonia del Nord
+- – Moldova
 - – Monaco
+- – Montenegro
 - – Nuova Zelanda
+- – Qatar
 - – Romania
 - – Ruanda
 - – San Marino
 - – Santa Sede
 - – Serbia
 - – Singapore
-- – Stati Uniti d’America
+- – Stati Uniti
 - – Taiwan
 - – Thailandia
 

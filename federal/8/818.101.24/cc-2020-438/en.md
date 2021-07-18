@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Ordinance 3 of 19 June 2020 on Measures to Combat the Coronavirus (COVID-19) (COVID-19 Ordinance 3)"
 lang: "en"
-version: "2021-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210701/en/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210701-en-xml-1.xml"
+version: "2021-07-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210719/en/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210719-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ Ordinance 3<br>on Measures to Combat the <br>Coronavirus (COVID-19)
 
 (COVID-19 Ordinance 3)
 
-of 19 June 2020 (Status as of 1 July 2021)
+of 19 June 2020 (Status as of 19 July 2021)
 
 The Swiss Federal Council,
 
@@ -530,8 +530,13 @@ All countries and regions outside the Schengen area, with the exception of:
 
 - – Albania
 - – Andorra
+- – Armenia
 - – Australia
+- – Azerbaijan
+- – Bosnia and Herzegovina
+- – Brunei Darussalam
 - – Bulgaria
+- – Canada
 - – Croatia
 - – Cyprus
 - – Holy See
@@ -539,26 +544,28 @@ All countries and regions outside the Schengen area, with the exception of:
 - – Ireland
 - – Israel
 - – Japan
+- – Jordan
+- – Kosovo
 - – Lebanon
 - – Macau
+- – Moldova
 - – Monaco
+- – Montenegro
 - – New Zealand
 - – North Macedonia
+- – Qatar
 - – Romania
 - – Rwanda
 - – San Marino
+- – Saudi Arabia
 - – Serbia
 - – South Korea
 - – Singapore
 - – Taiwan
 - – Thailand
 - – United States of America
-- [tab]
-- [tab]
 
 ## 2. High-risk countries and regions with a variant of the Sars-CoV-2 virus that carries a higher risk of infection or causes a more severe form of the disease in comparison with the variant of the virus prevalent in the Schengen area (Art. 3 para. 2 let. b)
-
-- [tab]
 
 Annex 1a
 
