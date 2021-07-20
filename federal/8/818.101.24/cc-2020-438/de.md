@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Verordnung 3 vom 19. Juni 2020 über Massnahmen zur Bekämpfung des Coronavirus (Covid-19) (Covid-19-Verordnung 3)"
 lang: "de"
-version: "2021-07-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210719/de/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210719-de-xml-1.xml"
+version: "2021-07-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210721/de/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210721-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung 3 <br>über Massnahmen zur Bekämpfung des Coronavirus (Covid-19)
 
 (Covid-19-Verordnung 3)
 
-vom 19. Juni 2020 (Stand am 19. Juli 2021)
+vom 19. Juni 2020 (Stand am 21. Juli 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -752,8 +752,8 @@ Anhang 6
   - c. bei Personen, die die Kontaktquarantäne nach Artikel 3*e* der Covid-19-Verordnung besondere Lage vom 19. Juni 2020[^99] vorzeitig beenden möchten;
   - d. bei Personen, die die Einreisequarantäne nach Artikel 7 Absatz 4 der Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs vom 27. Januar 2021[^100] vorzeitig beenden möchten;
   - e. bei Personen, die von der SwissCovid-App benachrichtigt werden, dass sie potenziell mit einer mit Sars-CoV-2 infizierten Person engeren Kontakt hatten; der Bund übernimmt die Kosten für einen einzigen Test, der frühestens am fünften Tag nach Erhalt der Benachrichtigung der SwissCovid-App durchgeführt wird;
-  - f. bei Personen mit Wohnsitz im Ausland, die in der Schweiz arbeiten oder ausgebildet werden, sofern bei der Einreise in den ausländischen Wohnsitzstaat eine Pflicht zum Vorlegen eines negativen molekularbiologischen Testergebnisses auf Sars-CoV-2 angeordnet ist und keine anderweitige Kostenübernahme vorliegt;
-  - g. bei Personen mit Wohnsitz in der Schweiz, die im Ausland arbeiten oder ausgebildet werden, sofern bei der Einreise in den ausländischen Staat eine Pflicht zum Vorlegen eines negativen molekularbiologischen Testergebnisses auf Sars-CoV-2 angeordnet ist und keine anderweitige Kostenübernahme vorliegt;
+  - f. bei Personen mit Wohnsitz im Ausland, die in der Schweiz arbeiten <br> oder ausgebildet werden, sofern bei der Einreise in den ausländischen Wohnsitzstaat eine Pflicht zum Vorlegen eines negativen molekularbiologischen Testergebnisses auf Sars-CoV-2 angeordnet ist und keine anderweitige Kostenübernahme vorliegt;
+  - g. bei Personen mit Wohnsitz in der Schweiz, die im Ausland arbeiten <br> oder ausgebildet werden, sofern bei der Einreise in den ausländischen Staat eine Pflicht zum Vorlegen eines negativen molekularbiologischen Testergebnisses auf Sars-CoV-2 angeordnet ist und keine anderweitige Kostenübernahme vorliegt;
   - h.
     nach einem positiven Ergebnis:
     - – bei einem Sars-CoV-2-Schnelltest zur Fachanwendung, unabhängig davon, ob der Test mit einem Sars-CoV-2 Schnelltest gemäss diagnostischem Standard oder gemäss Screening-Standard durchgeführt wurde,
@@ -852,7 +852,11 @@ Anhang 6
 
 ### 1.3 Analysen auf Sars-CoV-2-Antikörper
 
-- 1.3.1 Der Bund übernimmt die Kosten für Analysen auf Sars-CoV-2-Antikörper nur auf Anordnung der zuständigen kantonalen Stelle.
+- 1.3.1
+  Der Bund übernimmt die Kosten für Analysen auf Sars-CoV-2-Antikörper:
+  - a. auf Anordnung der zuständigen kantonalen Stelle;
+  - b. auf ärztliche Anordnung vier Wochen nach der zweiten Impfung bei Personen unter schwerer Immunsuppression;
+  - c. auf ärztliche Anordnung im Hinblick auf den Entscheid, ob bei bestimmten Personen eine Therapie mit monoklonalen Antikörpern durchgeführt werden soll.
 - 1.3.2
   Er übernimmt die Kosten nur, wenn die Leistungen durch folgende Leistungserbringer erbracht werden:
   - a.

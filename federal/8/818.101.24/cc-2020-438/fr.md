@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Ordonnance 3 du 19 juin 2020 sur les mesures destinées à lutter contre le coronavirus (COVID-19) (Ordonnance 3 COVID-19)"
 lang: "fr"
-version: "2021-07-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210719/fr/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210719-fr-xml-1.xml"
+version: "2021-07-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210721/fr/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210721-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance 3<br>sur les mesures destinées à lutter contre le coronavirus<br>(C
 
 (Ordonnance 3 COVID-19)
 
-du 19 juin 2020 (Etat le 19 juillet 2021)
+du 19 juin 2020 (Etat le 21 juillet 2021)
 
 Le Conseil fédéral suisse,
 
@@ -906,7 +906,11 @@ Annexe 6
 
 ### 1.3 Analyses des anticorps contre le SARS-CoV-2
 
-- 1.3.1 La Confédération prend en charge les coûts pour les analyses des anticorps contre le SARS-CoV-2 uniquement si elles ont été ordonnées par le service cantonal compétent.
+- 1.3.1
+  La Confédération prend en charge les coûts pour les analyses des anticorps contre le SARS-CoV-2:
+  - a. si elles ont été ordonnées par le service cantonal compétent;
+  - b. sur ordonnance médicale quatre semaines après la deuxième vaccination chez les personnes fortement immunosupprimées;
+  - c. sur ordonnance médicale en vue de décider si chez certaines personnes une thérapie par anticorps monoclonaux doit être effectuée.
 - 1.3.2
   Elle prend en charge les coûts uniquement si les prestations sont fournies par les fournisseurs de prestations suivants:
   - a.

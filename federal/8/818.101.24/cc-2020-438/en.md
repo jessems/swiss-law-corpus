@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Ordinance 3 of 19 June 2020 on Measures to Combat the Coronavirus (COVID-19) (COVID-19 Ordinance 3)"
 lang: "en"
-version: "2021-07-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210719/en/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210719-en-xml-1.xml"
+version: "2021-07-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210721/en/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210721-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ Ordinance 3<br>on Measures to Combat the <br>Coronavirus (COVID-19)
 
 (COVID-19 Ordinance 3)
 
-of 19 June 2020 (Status as of 19 July 2021)
+of 19 June 2020 (Status as of 21 July 2021)
 
 The Swiss Federal Council,
 
@@ -913,7 +913,11 @@ Annex 6
 
 ### 1.3 Analyses for Sars-CoV-2 antibodies
 
-- 1.3.1 The Confederation shall pay the costs of analyses for Sars-CoV-2 antibodies only if instructed to do so by the responsible cantonal body.
+- 1.3.1
+  The Confederation shall pay the costs of analyses for Sars-CoV-2 antibodies:
+  - a. if instructed to do so by the responsible cantonal body;
+  - b. if instructed to do so by a doctor four weeks after the second vaccination in the case of person with severe immosuppression;
+  - c. if instructed to do so by a doctor with a view to deicding whether a specific person should undergo therapy with monoclonal antibodies.
 - 1.3.2
   It shall pay the costs only if the services are provided:
   - a.
