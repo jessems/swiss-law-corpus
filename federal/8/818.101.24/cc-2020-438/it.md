@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Ordinanza 3 del 19 giugno 2020 sui provvedimenti per combattere il coronavirus (COVID-19) (Ordinanza 3 COVID-19)"
 lang: "it"
-version: "2021-07-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210719/it/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210719-it-xml-1.xml"
+version: "2021-07-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210721/it/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210721-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza 3<br>sui provvedimenti per combattere il coronavirus<br>(COVID-19)
 
 (Ordinanza 3 COVID-19)
 
-del 19 giugno 2020 (Stato 19 luglio 2021)
+del 19 giugno 2020 (Stato 21 luglio 2021) (Stato 21 luglio 2021)
 
 Il Consiglio federale svizzero,
 
@@ -851,7 +851,11 @@ Allegato 6
 
 ### 1.3 Analisi per gli anticorpi contro il SARS-CoV-2
 
-- 1.3.1 La Confederazione assume le spese per le analisi per gli anticorpi contro il SARS-CoV-2 solo su ordine del servizio cantonale competente.
+- 1.3.1
+  La Confederazione assume le spese per le analisi per gli anticorpi contro il SARS-CoV-2:
+  - a. su ordine del servizio cantonale competente;
+  - b. su prescrizione medica, quattro settimane dopo la seconda vaccinazione in persone con immunosoppressione grave;
+  - c. su prescrizione medica per decidere se determinate persone debbano sottoporsi a una terapia con anticorpi monoclonali.
 - 1.3.2
   Assume le spese soltanto se le prestazioni sono fornite dai seguenti fornitori di prestazioni:
   - a.
