@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "131.1"
 title: "Dekret zum Gesetz über die Organisation und die Geschäftsführung des Landrats"
 lang: "de"
-version: "2020-07-01"
-source: "https://www.lexfind.ch/tolv/188861/de"
+version: "2021-07-23"
+source: "https://www.lexfind.ch/tolv/208164/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3212"
 format: "pdf"
 ---
@@ -17,10 +17,10 @@ Dekret
 zum Gesetz über die Organisation und die
 Geschäftsführung des Landrats (Geschäftsordnung des
 Landrats)
-Vom 21. November 1994 (Stand 1. Juli 2020)
+Vom 21. November 1994 (Stand 23. Juli 2021)
 
 Der Landrat des Kantons Basel-Landschaft,
-gestützt auf § 70 Absatz 2 der Kantonsverfassung1),
+gestützt auf § 70 Abs. 2 der Kantonsverfassung1),
 beschliesst:
 
 1 Eröffnung und Sitzordnung
@@ -44,7 +44,7 @@ Vorschlag der Landeskanzlei und im Einvernehmen mit den Fraktionen fest. *
 Ratsmitglieder, deren persönliche Interessen von einem Geschäft unmittelbar
 betroffen sind, weisen auf diese Interessenbindung hin, wenn sie sich im Landrat, in der Geschäftleitung, in einer Kommission oder in einer Fraktion dazu
 äussern. *
-1) GS 29.276, SGS 100
+1) SGS 100
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -136,8 +136,8 @@ a. * Grundbetrag pro Fraktion und Jahr
 b.
 Zusatzbetrag pro Mitglied und Jahr
 
-CHF 15'000;
-CHF 500.
+CHF 15'000.–;
+CHF 500.–.
 
 § 11a * Anpassung der Entschädigungen
 1
@@ -169,11 +169,11 @@ das Präsidium sowie das Vizepräsidium des Regierungsrates.
 Weitere Aufgaben des Landratspräsidiums *
 1
 Das Landratspräsidium hat folgende weitere Aufgaben: *
-a. * Es handhabt das Hausrecht;
-b. * es überwacht die Arbeit der Kommissionen;
-c. * es unterzeichnet gemeinsam mit dem Landschreiber oder der Landschreiberin die Beschlüsse, Briefe und Protokolle;
-d. * es bringt dem Landrat die an den Rat gerichteten Eingaben zur Kenntnis;
-e. * es leitet die Beschlüsse über Kantonsreferenden und Kantonsinitiativen
+a. * Es handhabt das Hausrecht.
+b. * Es überwacht die Arbeit der Kommissionen.
+c. * Es unterzeichnet gemeinsam mit dem Landschreiber oder der Landschreiberin die Beschlüsse, Briefe und Protokolle.
+d. * Es bringt dem Landrat die an den Rat gerichteten Eingaben zur Kenntnis.
+e. * Es leitet die Beschlüsse über Kantonsreferenden und Kantonsinitiativen
 an die Bundesversammlung weiter.
 § 14
 Weitere Aufgaben der Vizepräsidien *
@@ -201,13 +201,13 @@ Die Geschäftsleitung tritt auf Einladung des Landratspräsidiums oder auf Verla
 2
 Die Geschäftsleitung hat folgende weitere Aufgaben:
 a.
-Sie setzt die ordentlichen Sitzungen des Landrats fest;
+Sie setzt die ordentlichen Sitzungen des Landrats fest.
 b.
-sie regelt den Bezug und die Verteilung der Vorlagen;
+Sie regelt den Bezug und die Verteilung der Vorlagen.
 c.
-sie weist die Vorlagen und Eingaben an eine oder mehrere Kommissionen und bestimmt die Federführung;
+Sie weist die Vorlagen und Eingaben an eine oder mehrere Kommissionen und bestimmt die Federführung.
 d.
-sie stellt dem Landrat Antrag über die Bildung und Grösse von Spezialkommissionen und die direkte Behandlung von Vorlagen;
+Sie stellt dem Landrat Antrag über die Bildung und Grösse von Spezialkommissionen und die direkte Behandlung von Vorlagen.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -219,18 +219,18 @@ GS 32.77
 
 e.
 
-sie koordiniert zusammen mit den Präsidien der ständigen Kommissionen
-die Kommissionstätigkeit;
-sie genehmigt die Protokolle des Landrats;
-sie handhabt die Geschäftsordnung und beantragt allfällige Änderungen;
-sie entscheidet über die Platzzuteilung auf der Pressetribüne;
-sie wählt auf Vorschlag der Fraktionen die Mitglieder der Interparlamentarischen Geschäftsprüfungskommissionen;
-sie beantragt dem Landrat die Durchführung von Grundsatzdebatten, die
-zeitliche Beschränkung von Debatten und die verbundene Beratung sachlich zusammengehörender Geschäfte;
-sie erörtert die Haltung und das Vorgehen des Landrats bei Kompetenzstreitigkeiten mit dem Regierungsrat;
-sie behandelt die ihr von der Geschäftsleitung oder von Fraktionen zur
-Begutachtung zugewiesenen Probleme der Parlamentsarbeit;
-sie beschliesst über die Zuteilung der Kommissionssitze gemäss § 27 Absatz 2 des Landratsgesetzes.
+Sie koordiniert zusammen mit den Präsidien der ständigen Kommissionen die Kommissionstätigkeit.
+Sie genehmigt die Protokolle des Landrats.
+Sie handhabt die Geschäftsordnung und beantragt allfällige Änderungen.
+Sie entscheidet über die Platzzuteilung auf der Pressetribüne.
+Sie wählt auf Vorschlag der Fraktionen die Mitglieder der Interparlamentarischen Geschäftsprüfungskommissionen.
+Sie beantragt dem Landrat die Durchführung von Grundsatzdebatten, die
+zeitliche Beschränkung von Debatten und die verbundene Beratung sachlich zusammengehörender Geschäfte.
+Sie erörtert die Haltung und das Vorgehen des Landrats bei Kompetenzstreitigkeiten mit dem Regierungsrat.
+Sie behandelt die ihr von der Geschäftsleitung oder von Fraktionen zur
+Begutachtung zugewiesenen Probleme der Parlamentsarbeit.
+Sie beschliesst über die Zuteilung der Kommissionssitze gemäss
+§ 27 Abs. 2 des Landratsgesetzes.
 
 f.
 g.
@@ -343,7 +343,7 @@ Hinweis auf die Wahrung des Amtsgeheimnisses
 1
 Die Präsidien der Kommissionen weisen die Teilnehmer und Teilnehmerinnen
 an Kommissionssitzungen, die nicht Ratsmitglieder sind, auf die Pflicht zur
-Wahrung des Amtsgeheimnisses (§ 22 Absatz 2 des Landratsgesetzes) hin. *
+Wahrung des Amtsgeheimnisses (§ 22 Abs. 2 des Landratsgesetzes) hin. *
 2
 Dieselbe Pflicht gilt für die Präsidien der Fraktionen innerhalb der Fraktionssitzungen. *
 § 27
@@ -483,7 +483,7 @@ Geschäftsprüfungskommission
 Die Aufgaben der Geschäftsprüfungskommission richten sich nach § 61 des
 Landratsgesetzes.
 1bis
-Sie behandelt zuhanden des Landrates: *
+Sie behandelt zuhanden des Landrats: *
 *
 a.
 ...
@@ -647,7 +647,7 @@ In Streitfällen entscheidet der Landrat.
 § 42
 Akten der PUK
 1
-Akten der PUK gemäss § 65 Absatz 1 des Landratsgesetzes sind:
+Akten der PUK gemäss § 65 Abs. 1 des Landratsgesetzes sind:
 a.
 Expertenberichte;
 b.
@@ -662,16 +662,16 @@ Landeskanzlei
 1
 Die Landeskanzlei hat folgende weitere Aufgaben:
 a.
-sie führt das Verzeichnis der erledigten und der hängigen Geschäfte;
+Sie führt das Verzeichnis der erledigten und der hängigen Geschäfte.
 b.
-sie besorgt das Rechnungswesen des Landrats;
+Sie besorgt das Rechnungswesen des Landrats.
 c.
-sie organisiert den Weibel- und den Sekretariatsdienst während den
-Landratssitzungen;
+Sie organisiert den Weibel- und den Sekretariatsdienst während den
+Landratssitzungen.
 d.
-sie vermittelt Arbeitsräume für die Ratsmitglieder;
+Sie vermittelt Arbeitsräume für die Ratsmitglieder.
 e.
-sie betreut Besucherinnen und Besucher, die den Landrat in Gruppen besuchen.
+Sie betreut Besucherinnen und Besucher, die den Landrat in Gruppen besuchen.
 2
 Die Landeskanzlei unterstützt die Kommissionen, Subkommissionen und so
 weit als möglich auch die Fraktionen, indem sie administrative Aufgaben übernimmt und bei der Erstellung von Kommissionsberichten mitwirkt. *
@@ -758,7 +758,7 @@ schriftlich und unterzeichnet beim Landratspräsidium einzureichen. Sie können
 an der gleichen Sitzung mündlich begründet werden. *
 2
 Der Interpellant oder die Interpellantin kann in jedem Fall zur Antwort des Regierungsrats in einer kurzen Erklärung Stellung nehmen. Eine Diskussion findet
-nur auf Beschluss des Landrates statt.
+nur auf Beschluss des Landrats statt.
 § 49
 Dringlichkeit
 1
@@ -933,7 +933,7 @@ Alle Verfassungs-, Gesetzes- und Dekretsbestimmungen werden vor der Beratung im 
 Die Redaktionskommission darf den Inhalt der überprüften Bestimmungen
 nicht verändern.
 3
-Die Redaktionskommission besteht aus 3-5 Mitgliedern. Diese werden auf
+Die Redaktionskommission besteht aus 3–5 Mitgliedern. Diese werden auf
 Antrag des Landschreibers oder der Landschreiberin von der Geschäftsleitung
 für eine Amtsdauer von 4 Jahren gewählt. *
 4
@@ -980,12 +980,9 @@ Der Landrat kann auf Antrag der vorberatenden Kommission oder des Landratspräsi
 § 66
 Zweifache Beratung
 1
-Alle Vorlagen für Verfassungsänderungen und Gesetze oder Gesetzesänderungen werden zweimal beraten. Die zweifache Beratung kann auch für andere
-Vorlagen beschlossen werden.
+Alle Vorlagen für Verfassungsänderungen und Gesetze oder Gesetzesänderungen werden 2-mal beraten. Die 2-fache Beratung kann auch für andere Vorlagen beschlossen werden.
 1bis
-Partnerschaftliche Vorlagen werden zweimal beraten, wenn der Landrat zu
-einem vorhergehenden Beschluss des Grossen Rates oder der Grosse Rat zu
-einem vorhergehenden Beschluss des Landrates eine Differenz schafft. *
+Partnerschaftliche Vorlagen werden 2-mal beraten, wenn der Landrat zu einem vorhergehenden Beschluss des Grossen Rats oder der Grosse Rat zu einem vorhergehenden Beschluss des Landrats eine Differenz schafft. *
 2
 Die beiden Lesungen finden in der Regel an 2 verschiedenen Sitzungstagen
 statt. Die Schlussabstimmung über die Annahme oder Verwerfung der Vorlage
@@ -1007,8 +1004,8 @@ GS 32.77
 § 68
 Bundesstaatliche Mitwirkungsrechte
 1
-Der Landrat übt die dem Kanton in der Bundesverfassung eingeräumten bundesstaatlichen Mitwirkungsrechte (Artikel 86, 89, 89 bis und 93 BV) auf Antrag
-des Regierungsrats oder durch einen Vorstoss aus seiner Mitte aus.
+Der Landrat übt die dem Kanton in der Bundesverfassung eingeräumten bundesstaatlichen Mitwirkungsrechte (Art. 86, 89, 89bis und 93 BV) auf Antrag des
+Regierungsrats oder durch einen Vorstoss aus seiner Mitte aus.
 § 69
 Petitionen
 1
@@ -1042,7 +1039,7 @@ Landrat mündliche Erklärungen abgeben.
 2
 Der Landrat kann darüber eine Debatte durchführen.
 
-1) GS 29.704, SGS 160
+1) SGS 160
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1183,7 +1180,7 @@ c.
 Rückweisung von Vorlagen nach beschlossenem Eintreten;
 d.
 Schluss der Rednerliste;
-dbis. * Schluss der Beratung gemäss § 82 Absatz 2;
+dbis. * Schluss der Beratung gemäss § 82 Abs. 2;
 e. * Rückkommen auf gefasste Beschlüsse nach Abschluss der Detailberatung und vor der Schlussabstimmung;
 *
 f.
@@ -1250,10 +1247,10 @@ Das Landratspräsidium gibt das Abstimmungsergebnis bekannt. *
 Abstimmungsergebnis und Abstimmungsverhalten werden in Form einer Namensliste im Internet öffentlich zugänglich gemacht. *
 6
 Durch Handerheben wird abgestimmt:
-a. * In besonderen Fällen auf Anordnung des Landratspräsidiums;
+a. * in besonderen Fällen auf Anordnung des Landratspräsidiums;
 b. * wenn die elektronische Abstimmungsanlage ihren Dienst versagt.
 7
-In den Fällen gemäss Absatz 6 stellt das Landratspräsidium fest, ob das Mehr
+In den Fällen gemäss Abs. 6 stellt das Landratspräsidium fest, ob das Mehr
 unzweifelhaft ist oder ob die Stimmen gezählt werden müssen. Jedes Ratsmitglied kann die Zählung verlangen. *
 8
 Das Landratspräsidium kann mitstimmen und gibt bei Stimmengleichheit den
@@ -1269,7 +1266,23 @@ GS 32.77
 § 86 *
 Abstimmungen mit Namensliste
 1
-Bei einer Abstimmung gemäss § 85 Absatz 5 sind die Namen mit dem Entscheid der Stimmenden zu protokollieren.
+Bei einer Abstimmung gemäss § 85 Abs. 5 sind die Namen mit dem Entscheid der Stimmenden zu protokollieren.
+§ 86a * Abstimmungen in Abwesenheit bei Krisensituationen
+1
+Ratsmitglieder bestätigen gegenüber der Landeskanzlei spätestens 24 Stunden vor Beginn der Landratssitzung, dass eine von der Geschäftsleitung definierte unverschuldete Abwesenheit vorliegt und sie deshalb an Abstimmungen
+des Landrats in Abwesenheit gemäss § 57a des Landratsgesetzes teilnehmen
+möchten.
+2
+Sind die von der Geschäftsleitung festgelegten Quoren erreicht, stellt die
+Landeskanzlei fest, dass Abstimmungen in Abwesenheit möglich sind, und teilt
+dies den Ratsmitgliedern mit.
+3
+Das Verfahren und die Informatikmittel zur Teilnahme an Abstimmungen in
+Abwesenheit müssen die Authentifizierung der betreffenden Ratsmitglieder und
+die korrekte Ermittlung der Abstimmungsergebnisse gewährleisten.
+4
+Abstimmungen werden nicht wiederholt, wenn abwesende Ratsmitglieder ihre
+Stimmen aus technischen Gründen nicht abgeben konnten.
 5.4 Wahlen
 § 87
 Verfahren
@@ -1295,7 +1308,17 @@ Listenwahl
 Die Wahl mehrerer Mitglieder eines Organs erfolgt gleichzeitig auf einer Liste.
 Diese darf höchstens so viele Namen aufweisen, als Personen zu wählen sind.
 Überzählige Namen werden am Ende der Liste gestrichen.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.77
+
+25
+
+131.1
+
 2
+
 Das absolute Mehr wird errechnet, indem die Zahl der gültigen Stimmen
 durch die doppelte Zahl der zu Wählenden geteilt wird. Die auf den Quotienten
 folgende höhere ganze Zahl ist das absolute Mehr.
@@ -1312,16 +1335,7 @@ ein 2. Wahlgang statt, bei dem das relative Mehr gilt. Ergibt sich dabei Stimmen
 Unterstützung der Medien
 1
 Der Landrat und seine Organe unterstützen die Medien bei der Berichterstattung über die Tätigkeit des Landrates.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.77
-
-25
-
-131.1
-
 2
-
 Zur Ausübung ihrer Tätigkeit stehen den Medien die Pressetribüne und
 Arbeitsräume zur Verfügung. *
 a. * …
@@ -1343,6 +1357,15 @@ Die Geschäftsleitung, die Kommissionen, die Fraktionen und die Ratsmitglieder k
 2
 Die Geschäftsleitung oder eine Spezialkommission hat eine entsprechende
 Vorlage zu unterbreiten. *
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.77
+
+26
+
+131.1
+
 § 93
 Inkrafttreten
 1
@@ -1356,7 +1379,7 @@ GS 32.77
 
 131.1
 
-26
+27
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -1755,7 +1778,7 @@ GS 32.77
 
 131.1
 
-27
+28
 Beschluss
 
 Inkraft seit
@@ -2182,7 +2205,7 @@ GS 32.77
 
 131.1
 
-28
+29
 Beschluss
 
 Inkraft seit
@@ -2609,7 +2632,7 @@ GS 32.77
 
 131.1
 
-29
+30
 Beschluss
 
 Inkraft seit
@@ -3036,7 +3059,7 @@ GS 32.77
 
 131.1
 
-30
+31
 Beschluss
 
 Inkraft seit
@@ -3463,7 +3486,7 @@ GS 32.77
 
 131.1
 
-31
+32
 Beschluss
 
 Inkraft seit
@@ -3804,13 +3827,33 @@ Inhalt geändert
 
 GS 2020.015
 
+20.05.2021
+
+23.07.2021
+
+§ 86a
+
+eingefügt
+
+GS 2021.068
+
+20.05.2021
+
+23.07.2021
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2021.068
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.77
 
 131.1
 
-32
+33
 
 Änderungstabelle - Nach Artikel
 Element
@@ -4209,7 +4252,7 @@ GS 32.77
 
 131.1
 
-33
+34
 Element
 
 Beschluss
@@ -4636,7 +4679,7 @@ GS 32.77
 
 131.1
 
-34
+35
 Element
 
 Beschluss
@@ -5063,7 +5106,7 @@ GS 32.77
 
 131.1
 
-35
+36
 Element
 
 Beschluss
@@ -5490,7 +5533,7 @@ GS 32.77
 
 131.1
 
-36
+37
 Element
 
 Beschluss
@@ -5917,7 +5960,7 @@ GS 32.77
 
 131.1
 
-37
+38
 Element
 
 Beschluss
@@ -6017,6 +6060,16 @@ GS 2014.100
 totalrevidiert
 
 GS 36.26
+
+§ 86a
+
+20.05.2021
+
+23.07.2021
+
+eingefügt
+
+GS 2021.068
 
 § 87 Abs. 1
 
@@ -6258,14 +6311,25 @@ Inhalt geändert
 
 GS 2020.015
 
+Anhang 1
+
+20.05.2021
+
+23.07.2021
+
+Inhalt geändert
+
+GS 2021.068
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.77
 
+Vademecum SGS 131.1
+
 Erlasstitel
 
-Dekret zum Gesetz über die Organisation und die Geschäftsführung des Landrats (Geschäftsordnung des
-Landrats)
+Dekret zum Gesetz über die Organisation und die Geschäftsführung des Landrats (Geschäftsordnung des Landrats)
 
 SGS-Nr.
 
@@ -6275,250 +6339,207 @@ GS-Nr.
 
 32.77
 
-Erlassdatum 21. November 1994 (Landratsprotokoll nicht elektronisch)
+Erlassdatum
+
+21.11.1994 (Landratsprotokoll nicht elektronisch)
+
 In Kraft seit
 
-1. Juli 1995
+01.07.1995
 
 > Übersicht Systematische Gesetzessammlung des Kantons BL
-Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung),
-woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden
-sind. > Mehr
+Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst
+weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an
+den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
 Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
 Datum
 
 GS-Nr.
 
-In Kraft seit
+In Kraft seit Bemerkungen
 
-Bemerkungen
+20.05.2021 2021.068
 
-13.02.2020
+23.07.2021 2021/159, Abstimmungen in Abwesenheit bei
+Krisensituationen
 
-2020.015
+13.02.2020 2020.015
 
-01.07.2020
+01.07.2020 2019/589, Berücksichtigung Klima in Vorlagen
 
-LRV 2019/589
+29.08.2019 2019.046
 
-29.08.2019
+01.07.2019 2019/515, Anpassung Entschädigungen LR
 
-2019.046
+13.09.2018 2018.061
 
-01.07.2019
+01.10.2018 2018/704, Einführung Antrag Eintretensdebatte
 
-LRV 2019/515
+17.05.2018 2018.034
 
-13.09.2018
+17.05.2018 2017/327,
+Regulierungsfolgenabschätzung
+betr. Familien
 
-2018.061
+01.06.2017 2017.065
 
-01.10.2018
+01.01.2018 2015/435, Stärkung finanzielle Steuerung
 
-LRV 2018/704
+01.06.2017 2017.058
 
-17.05.2018
+01.11.2017 2015/435, Stärkung finanzielle Steuerung,
+§§ 79 und 79a
 
-2018.034
+15.06.2017 2017.035
 
-17.05.2018
+01.07.2017 2017/135, Effizienzsteigerungen und Praxisanpassungen
 
-LRV 2017/327
+08.09.2016 2016.041
 
-01.06.2017
+08.09.2016 2016/087, Erhöhung Anzahl stv. Kommissionsmitglieder
 
-2017.065
+16.06.2016 2016.021
 
-01.01.2018
+01.07.2016 2016/162, Einreichefrist für Vorstösse
 
-LRV 2015/435 (Rest)
+03.12.2015 2015.080
 
-01.06.2017
+01.07.2016 2015/392, Reduktion Landratsentschädigung
 
-2017.058
+12.02.2015 2015.011
 
-01.11.2017
+01.07.2015 2015/029,
+Kompetenzen
+dien/Zuständigkeiten VGK
 
-LRV 2015/435, §§ 79 und 79a
+Fraktionspräsi-
 
-15.06.2017
+1/3
 
-2017.035
+Vademecum SGS 131.1
 
-01.07.2017
+10.04.2014 2014.100
 
-LRV 2017/135
+01.07.2015 2012/018, Parlamentsreform / Regelung der
+Steuerung/Kontrolle der Beteiligungen des
+Kantons
 
-08.09.2016
+13.02.2014 2014.027
 
-2016.041
-
-08.09.2016
-
-LRV 2016/087
-
-16.06.2016
-
-2016.021
-
-01.07.2016
-
-LRV 2016/162
-
-03.12.2015
-
-2015.080
-
-01.07.2016
-
-LRV 2015/392
-
-12.02.2015
-
-2015.011
-
-01.07.2015
-
-LRV 2015/029
-
-10.04.2014
-
-2014.100
-
-01.07.2015
-
-LRV 2012/018
-
-13.02.2014
-
-2014.027
-
-01.07.2014
-
-LRV 2013/056
+01.07.2014 2013/056, Kompetenzenklärung
 
 07.02.2013
 
 38.61
 
-01.07.2013
-
-LRV 2013/037
+01.07.2013 2013/037, Kommissionssitze bei Ausscheiden
+von Landratsmitgliedern aus ihrer delegierenden Fraktion
 
 08.03.2012
 
 37.893
 
-01.01.2013
-
-LRV 2011/295
+01.01.2013 2011/295, Revision EG ZGB betr. Kindes- und
+Erwachsenenschutzrecht
 
 28.10.2010
 
 37.384
 
-01.07.2011
-
-LRV 2010/033
+01.07.2011 2010/033, Optimierung Planungsinstrumente
+und Berichtswesen
 
 12.03.2009
 
 37.85
 
-01.01.2011
-
-LRV 2008/148
+01.01.2011 2008/148, EG StPO
 
 29.01.2009
 
 36.1129
 
-01.07.2009
-
-LRV 2008/129
+01.07.2009 2008/129, Revision Gesetz über den Ombudsman
 
 10.12.2008
 
 36.1127
 
-01.07.2009
-
-mit Finanzkontrollgesetz
+01.07.2009 2008/052, Finanzkontrollgesetz
 
 10.04.2008
 
 36.632
 
-01.07.2008
+01.07.2008 2008/045, Anpassung Kommissionsname
 
 20.09.2007
 
 36.393
 
-01.07.2007
+01.07.2007 2007/186, Anpassungen Entschädigungen LR
 
 21.06.2007
 
 36.263
 
-01.01.2008
+01.01.2008 2007/021, Gesetz Umsetzung NFA, Lastenverteilung Kanton/Gemeinden
 
 15.02.2007
 
 36.26
 
-01.07.2007
+01.07.2007 2007/030, Transparenz bei Abstimmungen im
+Landrat
 
 16.02.2006
 
 35.900
 
-01.04.2006
+01.04.2006 2006/022, Schriftliche Begründung bei gleichzeitiger Überweisung und Abschreibung von
+Postulaten und Motionen
 
 01.12.2005
 
 35.762
 
-01.01.2006
+01.01.2006 2005/157//2005/157a,
+Spezialkommission
+Parlament und Verwaltung
 
 23.09.2004
 
 35.251
 
-01.01.2005
-
-LRV 2004/080
+01.01.2005 2004/080, Regelung parl. Oberaufsicht bei Institutionen mit interkantonaler Trägerschaft
 
 02.05.2002
 
 34.521
 
-01.07.2002
-
-LRV 2002/058
+01.07.2002 2002/058, Einreichefrist für Budgetanträge
 
 07.02.2002
 
 34.514
 
-01.07.2002
-
-LRV 2001/295
+01.07.2002 2001/295, Mitwirkungsrechte des Kantons
 
 20.09.2001
 
 34.328
 
-01.01.2002
-
-LRV 2001/182
+01.01.2002 2001/182, Wirkungsorientierte Verwaltungsführung (WoV)
 
 25.01.2001
 
 34.29
 
-01.02.2002
+01.02.2002 2000/233, Differenzbereinigungsverfahren in
+2/3
 
-LRV 2000/233
+Vademecum SGS 131.1
 
-LRV 2007/021
+partnerschaftlichen Geschäften mit dem Kanton Basel-Stadt
+
+3/3
