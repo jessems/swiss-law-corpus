@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "131"
 title: "Gesetz über die Organisation und die Geschäftsführung des Landrats"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/193814/de"
+version: "2021-07-23"
+source: "https://www.lexfind.ch/tolv/208023/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3217"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Gesetz
 über die Organisation und die Geschäftsführung des
 Landrats (Landratsgesetz)
-Vom 21. November 1994 (Stand 1. Januar 2021)
+Vom 21. November 1994 (Stand 23. Juli 2021)
 
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf § 70 Abs. 1 der Kantonsverfassung1),
@@ -747,17 +747,15 @@ Verhandlungsfähigkeit
 1
 Damit der Landrat gültig beraten und beschliessen kann, muss die Mehrheit
 der Ratsmitglieder anwesend sein.
+2
+Als anwesend gilt auch, wer gemäss § 57a dieses Gesetzes bei Krisensituationen an Abstimmungen in Abwesenheit teilnimmt. *
 5.2 Sitzungsordnung
 § 51
 Sanktionen gegenüber Ratsmitgliedern
 1
 Das Landratspräsidium ermahnt Ratsmitglieder, welche die Beratungen stören oder auf andere Weise gegen dieses Gesetz oder die Geschäftsordnung
 verstossen. *
-2
-In schweren Fällen oder bei fortgesetzten Verstössen ist das Landratspräsidium befugt: *
-a. * dem Ratsmitglied einen Verweis zu erteilen;
-b.
-das Ratsmitglied von der laufenden Landratssitzung auszuschliessen.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.58
@@ -766,8 +764,13 @@ GS 32.58
 
 131
 
-3
+2
 
+In schweren Fällen oder bei fortgesetzten Verstössen ist das Landratspräsidium befugt: *
+a. * dem Ratsmitglied einen Verweis zu erteilen;
+b.
+das Ratsmitglied von der laufenden Landratssitzung auszuschliessen.
+3
 In wiederholten, schweren Fällen ist die Geschäftsleitung befugt, Ratsmitglieder von weiteren Landratssitzungen auszuschliessen. *
 4
 Diese Bestimmung gilt sinngemäss auch für die Sitzungen der Geschäftsleitung und der Kommissionen. *
@@ -809,11 +812,6 @@ stellen. *
 Teilnahme von Ombudsman, Finanzkontrolle und Aufsichtsstelle Datenschutz
 1
 Der Ombudsman, die Leitung der Finanzkontrolle und die Leitung der Aufsichtsstelle Datenschutz können an den Sitzungen des Landrats zum Aufgaben- und Finanzplan und zur Jahresrechnung teilnehmen. Sie haben beratende Stimme.
-2
-
-Der Ombudsman kann an den Sitzungen des Landrats zum Jahresbericht
-des Ombudsman teilnehmen.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.58
@@ -822,8 +820,11 @@ GS 32.58
 
 131
 
-3
+2
 
+Der Ombudsman kann an den Sitzungen des Landrats zum Jahresbericht
+des Ombudsman teilnehmen.
+3
 Die Geschäftsleitung kann den Ombudsman, die Leitung der Finanzkontrolle
 und die Leitung der Aufsichtsstelle Datenschutz zur Sitzungsteilnahme verpflichten.
 § 55
@@ -855,6 +856,39 @@ eine namentliche Abstimmung verlangen.
 2
 Sofern vom Gesetz nicht anders bestimmt, ist für die Berechnung des Mehrs
 das absolute Mehr der Stimmenden massgebend.
+§ 57a * Abstimmungen in Abwesenheit bei Krisensituationen
+1
+Die Geschäftsleitung kann für Landratssitzungen beschliessen, dass Ratsmitglieder in Abwesenheit abstimmen dürfen, sofern:
+a.
+eine Krisensituation vorliegt,
+b.
+das Risiko von vermehrten unverschuldeten Abwesenheiten von Ratsmitgliedern besteht und
+c.
+das Stärkenverhältnis der Fraktionen bei Abstimmungen oder die Repräsentation eines Wahlkreises deutlich gefährdet sind.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.58
+
+17
+
+131
+
+2
+
+Der Beschluss bedingt die Zustimmung einer 2/3-Mehrheit der teilnehmenden
+Mitglieder der Geschäftsleitung. Können das Landratspräsidium oder die Vizepräsidien aufgrund der Krisensituation an der Beschlussfassung nicht teilnehmen, kann die entsprechende Fraktion, analog zu den Fraktionspräsidien gemäss § 16a Abs. 2, eine Stellvertretung benennen.
+3
+Die Geschäftsleitung begründet ihren Beschluss und legt die Kriterien fest,
+gemäss welchen eine Abwesenheit als unverschuldet gilt, welche zur Teilnahme der Ratsmitglieder an Abstimmungen in Abwesenheit berechtigt.
+4
+Die Geschäftsleitung kann Abstimmungen in Abwesenheit jeweils für maximal
+3 aufeinander folgende Landratssitzungen beschliessen.
+5
+Der Beschluss der Geschäftsleitung ist sofort anwendbar, muss jedoch durch
+den Landrat an seiner nächsten Sitzung bestätigt werden.
+6
+Eine unverschuldete Abwesenheit kann ein Ratsmitglied einzig zur Teilnahme
+an Abstimmungen in Abwesenheit berechtigen; weitere Rechte der Ratsmitglieder an Landratssitzungen setzen die persönliche Anwesenheit voraus.
 § 58
 Wahlen
 1
@@ -870,13 +904,6 @@ b. * des Präsidiums und des Vizepräsidiums des Regierungsrats.
 4
 Für die Wahlen gilt im 1. Wahlgang das absolute Mehr der gültigen Stimmen
 und in jedem weiteren Wahlgang das relative Mehr.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.58
-
-17
-
-131
 
 6 Publikation
 § 59
@@ -891,7 +918,16 @@ c.
 die Staatsverträge und die Staatsvertragsänderungen;
 d.
 die Dekrete und die Dekretsänderungen.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.58
+
+131
+
+18
 2
+
 Folgende Beschlüsse des Landrates sind im kantonalen Amtsblatt zu publizieren:
 a.
 Wahlen;
@@ -921,30 +957,33 @@ andere Kommissionen, soweit ihnen der Landrat oberaufsichtsrechtliche
 Aufgaben überträgt;
 d.
 die Parlamentarischen Untersuchungskommissionen.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.58
-
-131
-
-18
 7.2 Geschäftsprüfungskommission, Interparlamentarische
 Geschäftsprüfungskommissionen, Finanzkommission und andere
 Kommissionen *
-
 § 61
 Geschäftsprüfungskommission
 1
 Der Geschäftsprüfungskommission obliegen folgende Aufgaben:
 a. * Sie kontrolliert die kantonale Verwaltung, die Gerichte unter Vorbehalt der
 Rechtsprechung, die selbständigen kantonalen und interkantonalen Verwaltungsbetriebe sowie den Ombudsman und die Aufsichtsstelle Datenschutz im Rahmen der parlamentarischen Oberaufsicht.
-b. * Sie prüft die Jahresberichte des Regierungsrats, der Gerichte und des
+*
+b.
+Sie prüft die Jahresberichte des Regierungsrats, der Gerichte und des
 Ombudsman.
 c.
 Sie führt Untersuchungen durch und berichtet dem Landrat über ihre
 Feststellungen.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.58
+
+19
+
+131
+
 d.
+
 Sie übt, in Absprache und Zusammenarbeit mit den ständigen Kommissionen, die Oberaufsicht über die Wirkungskontrolle im Bereich der kantonalen Gesetzgebung aus.
 2
 Der Landrat kann der Geschäftsprüfungskommission weitere Aufgaben übertragen.
@@ -968,17 +1007,7 @@ Sie lassen sich von den Leitungs- und Aufsichtsorganen der interkantonalen Insti
 d.
 Sie können den Parlamenten Änderungen der Staatsverträge, die deren
 Genehmigung unterliegen, oder besondere oberaufsichtsrechtliche Massnahmen beantragen.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.58
-
-19
-
-131
-
 2
-
 Jedes Parlament der Vereinbarungskantone kann den Interparlamentarischen
 Geschäftsprüfungskommissionen im Rahmen des Oberaufsichtsrechts weitere
 Aufgaben und Befugnisse übertragen.
@@ -993,12 +1022,21 @@ b. * die Jahresrechnung;
 c. * …
 d.
 das Investitionsprogramm;
-e. * alle Vorlagen, die Beiträge an öffentliche und private Unternehmen und
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.58
+
+20
+
+131
+
+e. *
+
+alle Vorlagen, die Beiträge an öffentliche und private Unternehmen und
 Institutionen vorsehen oder Kreditbegehren enthalten, soweit sie durch
 die Geschäftsordnung nicht ständigen Kommissionen zugewiesen werden;
-*
-f.
-den Beteiligungsbericht.
+f. * den Beteiligungsbericht.
 2
 Die Finanzkommission überwacht den gesamten Finanzhaushalt, insbesondere:
 a.
@@ -1022,15 +1060,6 @@ Der Landrat kann im Einzelfall und nach Anhören der Geschäftsprüfungskommissi
 2
 Er umschreibt im Beschluss Inhalt und Zielsetzung des Auftrags sowie die
 Befugnisse der Kommission.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.58
-
-20
-
-131
-
 7.3 Parlamentarische Untersuchungskommissionen (PUK)
 § 64
 Grundsätzliche Bestimmungen zur PUK
@@ -1052,6 +1081,14 @@ vom Regierungsrat, vom Kantonsgericht, vom Ombudsman sowie von
 der Aufsichtsstelle Datenschutz die Herausgabe sämtlicher Akten verlangen;
 c.
 Zeugen und Zeuginnen einvernehmen;
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.58
+
+21
+
+131
+
 d.
 Sachverständige beiziehen;
 e.
@@ -1070,22 +1107,15 @@ beizuwohnen, Ergänzungsfragen zu stellen sowie in die Akten der PUK Einsicht zu
 2
 Die gleichen Rechte stehen auch:
 a. * den Mitgliedern des Regierungsrats zu, sofern es um Vorkommnisse innerhalb der kantonalen Verwaltung geht;
+b. * den Präsidien des Kantonsgerichts zu, sofern es um Vorkommnisse innerhalb jener Bereiche der Justizverwaltung geht, die ihrer Aufsicht zugeordnet sind;
 *
-b.
-den Präsidien des Kantonsgerichts zu, sofern es um Vorkommnisse innerhalb jener Bereiche der Justizverwaltung geht, die ihrer Aufsicht zugeordnet sind;
-c. * dem Ombudsman zu, sofern es um Vorkommnisse innerhalb seines Sekretariats geht;
-d. * der oder dem Datenschutzbeauftragten zu, sofern es um Vorkommnisse
+c.
+dem Ombudsman zu, sofern es um Vorkommnisse innerhalb seines Sekretariats geht;
+*
+d.
+der oder dem Datenschutzbeauftragten zu, sofern es um Vorkommnisse
 innerhalb der Aufsichtsstelle geht.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.58
-
-21
-
-131
-
 3
-
 Die PUK kann die Anwesenheit bei Befragungen und die Akteneinsicht insoweit verweigern, als es zur Durchführung der Untersuchung sowie zur Wahrung überwiegender öffentlicher oder privater Interessen unerlässlich ist.
 4
 Die PUK unterbreitet ihren Schlussbericht Behörden und Personen, denen
@@ -1101,12 +1131,23 @@ Behördemitglieder, Beamte, Beamtinnen und Angestellte können durch die
 zuständige Behörde von der Zeugnispflicht entbunden werden, wenn sie über
 Amtsgeheimnisse des Bundes auszusagen hätten, deren Bewahrung ihnen zur
 Pflicht gemacht worden ist.
+
+1) SR 312.0
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.58
+
+22
+
+131
+
 § 67 *
 
 Beizug von Sachverständigen und Durchführung des Augenscheins
 1
 Für Sachverständige und für die Durchführung des Augenscheins gelten die
-Bestimmungen der Schweizerischen Strafprozessordnung (StPO 2)) sinngemäss.
+Bestimmungen der Schweizerischen Strafprozessordnung (StPO 1)) sinngemäss.
 § 68
 Schweigepflicht
 1
@@ -1127,18 +1168,8 @@ für die Öffentlichkeit besteht nicht für Akten, die gemäss § 9 dieses Geset
 vom Einsichtsrecht ausgeschlossen sind, sowie für Kommissionsprotokolle.
 2
 Die Geschäftsleitung entscheidet in Zweifelsfällen. *
-1) SR 312.0
-2) SR 312.0
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.58
-
-131
-
-22
 9 Schlussbestimmungen
-
 § 70
 Ausführende Bestimmungen
 1
@@ -1149,10 +1180,22 @@ Aufhebung bisherigen Rechts
 1
 Es werden aufgehoben:
 a.
-die Geschäftsordnung des Landrates vom 5. September 1977 1),
+die Geschäftsordnung des Landrates vom 5. September 1977 2),
 b.
-das Dekret vom 16. Dezember 19762) über die Entschädigungen an die
+das Dekret vom 16. Dezember 19763) über die Entschädigungen an die
 Mitglieder des Landrates.
+1) SR 312.0
+2) GS 26.498
+3) GS 26.272
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.58
+
+131
+
+23
+
 § 71a
 Änderung des Gesetzes über die politischen Rechte
 1
@@ -1174,8 +1217,6 @@ Inkrafttreten
 Dieses Gesetz tritt nach der Annahme durch das Volk am darauffolgenden 1.
 Juli in Kraft9).
 
-1)
-2)
 3)
 4)
 5)
@@ -1184,8 +1225,6 @@ Juli in Kraft9).
 8)
 9)
 
-GS 26.498
-GS 26.272
 SGS 210
 GS 32.75
 GS 28.436, SGS 140
@@ -1200,7 +1239,7 @@ GS 32.58
 
 131
 
-23
+24
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -1599,7 +1638,7 @@ GS 32.58
 
 131
 
-24
+25
 Beschluss
 
 Inkraft seit
@@ -2026,7 +2065,7 @@ GS 32.58
 
 131
 
-25
+26
 Beschluss
 
 Inkraft seit
@@ -2453,7 +2492,7 @@ GS 32.58
 
 131
 
-26
+27
 Beschluss
 
 Inkraft seit
@@ -2724,13 +2763,43 @@ Inhalt geändert
 
 GS 2021.001
 
+20.05.2021
+
+23.07.2021
+
+§ 50 Abs. 2
+
+eingefügt
+
+GS 2021.067
+
+20.05.2021
+
+23.07.2021
+
+§ 57a
+
+eingefügt
+
+GS 2021.067
+
+20.05.2021
+
+23.07.2021
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2021.067
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.58
 
 131
 
-27
+28
 
 Änderungstabelle - Nach Artikel
 Element
@@ -3129,7 +3198,7 @@ GS 32.58
 
 131
 
-28
+29
 Element
 
 Beschluss
@@ -3556,7 +3625,7 @@ GS 32.58
 
 131
 
-29
+30
 Element
 
 Beschluss
@@ -3696,6 +3765,16 @@ GS 2014.099
 geändert
 
 GS 2014.099
+
+§ 50 Abs. 2
+
+20.05.2021
+
+23.07.2021
+
+eingefügt
+
+GS 2021.067
 
 § 51 Abs. 1
 
@@ -3847,6 +3926,16 @@ geändert
 
 GS 2014.099
 
+§ 57a
+
+20.05.2021
+
+23.07.2021
+
+eingefügt
+
+GS 2021.067
+
 § 58 Abs. 1
 
 10.04.2014
@@ -3957,6 +4046,23 @@ geändert
 
 GS 2017.077
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.58
+
+131
+
+31
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 61 Abs. 3
 
 10.02.2011
@@ -3976,23 +4082,6 @@ wg. GS 37.1165
 eingefügt
 
 GS 2014.099
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.58
-
-131
-
-30
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 62 Abs. 1, lit. a.
 
@@ -4254,9 +4343,21 @@ Inhalt geändert
 
 GS 2021.001
 
+Anhang 1
+
+20.05.2021
+
+23.07.2021
+
+Inhalt geändert
+
+GS 2021.067
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.58
+
+Vademecum SGS 131
 
 Erlasstitel
 
@@ -4271,10 +4372,11 @@ GS-Nr.
 
 32.58
 
-Erlassdatum 21.11.1994 (Tr. 2, LRV 91/294)
+Erlassdatum 21.11.1994 (Tr. 2, 91/294, Erlass Landratsgesetz und
+Geschäftsordnung)
 In Kraft seit
 
-1. Juli 1995
+01.07.1995
 
 > Übersicht Systematische Gesetzessammlung des Kantons BL
 Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung),
@@ -4286,6 +4388,11 @@ Datum
 GS-Nr.
 
 In Kraft seit Bemerkungen
+
+20.05.2021 2021.067
+
+23.07.2021 2021/159, Abstimmungen in
+Abwesenheit bei Krisensituationen
 
 22.10.2020 2021.001
 
@@ -4321,7 +4428,8 @@ BS
 
 37.1165
 
-01.01.2013 2010/199, IDG
+01.01.2013 2010/199, Informations- und
+Datenschutzgesetz
 
 28.10.2010
 
@@ -4335,6 +4443,9 @@ Planungsinstrumente/Berichtswesen
 37.85
 
 01.01.2011 2008/148, EG StPO
+1/2
+
+Vademecum SGS 131
 
 10.12.2008
 
@@ -4367,3 +4478,5 @@ Gerichtsreform
 33.207
 
 01.07.1998 1996/272, Ausstandspflicht
+
+2/2
