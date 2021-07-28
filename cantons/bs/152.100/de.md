@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "152.100"
 title: "Gesetz über die Geschäftsordnung des Grossen Rates"
 lang: "de"
-version: "2018-02-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/152.100/versions/4340/show_as_json"
+version: "2021-07-29"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/152.100/versions/5306/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2877"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Geschäftsordnung des Grossen Rates
 
 (GO)
 
-Vom 29. Juni 2006 (Stand 1. Februar 2018)
+Vom 29. Juni 2006 (Stand 29. Juli 2021)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -599,7 +599,7 @@ erlässt folgendes Gesetz:
 - c) Disziplinarkommission für die Gerichte und die Staatsanwaltschaft;
 - d) Wahlvorbereitungskommission.
 
-<sup>2</sup> Die in Abs. 1 lit. a bis c genannten Kommissionen bestehen aus neun Mitgliedern. \*
+<sup>2</sup> Die Petitionskommission besteht aus dreizehn Mitgliedern, die Begnadigungskommission und die Disziplinarkommission für die Gerichte und die Staatsanwaltschaft aus je neun Mitgliedern. \*
 
 <sup>3</sup> Die Wahlvorbereitungskommission besteht aus gleich vielen Mitgliedern, wie es Fraktionen gibt, und der Grosse Rat wählt aus jeder Fraktion ein Mitglied in die Wahlvorbereitungskommission. \*
 
@@ -733,6 +733,10 @@ erlässt folgendes Gesetz:
 
 ###### § 88 \* …
 
+###### § 88a \* Übergangsbestimmung zur Änderung betreffend § 72 Abs. 2
+
+<sup>1</sup> Für die Dauer der aktuellen Legislatur bis 31. Januar 2025 erhalten in der um vier Mitglieder aufgestockten Petitionskommission die Fraktion SP zwei Sitze sowie die Fraktionen GAB und LDP je einen Sitz zusätzlich.
+
 ###### § 89 Schlussbestimmung
 
 <sup>1</sup> Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum und wird nach Eintritt der Rechtskraft am 9. September 2006 (Kunigundentag) wirksam. Die Änderung des Gesetzes über Strafvollzug und Begnadigung wird am 1. Februar 2009 wirksam. \*
@@ -816,6 +820,8 @@ KB 05.07.2006
 | 06.12.2017 | 01.02.2018 | Titel 4.III.c) | eingefügt | KB 09.12.2017 |
 | 06.12.2017 | 01.02.2018 | § 84a | eingefügt | KB 09.12.2017 |
 | 06.12.2017 | 01.02.2018 | § 89 Abs. 1 | geändert | KB 09.12.2017 |
+| 19.05.2021 | 29.07.2021 | § 72 Abs. 2 | geändert | KB 22.05.2021 |
+| 19.05.2021 | 29.07.2021 | § 88a | eingefügt | KB 22.05.2021 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -880,6 +886,7 @@ KB 05.07.2006
 | § 70 | 11.05.2011 | 01.02.2013 | totalrevidiert | - |
 | § 71 Abs. 1, lit. b) | 14.03.2012 | 01.04.2012 | geändert | - |
 | § 72 Abs. 2 | 11.05.2011 | 01.02.2013 | geändert | - |
+| § 72 Abs. 2 | 19.05.2021 | 29.07.2021 | geändert | KB 22.05.2021 |
 | § 72 Abs. 3 | 11.05.2011 | 01.02.2013 | eingefügt | - |
 | § 74 Abs. 1 | 09.09.2015 | 25.10.2015 | geändert | KB 12.09.2015 |
 | § 77 Abs. 1 | 06.12.2017 | 01.02.2018 | geändert | KB 09.12.2017 |
@@ -893,6 +900,7 @@ KB 05.07.2006
 | § 85 Abs. 1, lit. d) | 11.01.2017 | 26.02.2017 | aufgehoben | KB 14.01.2017 |
 | § 85 Abs. 1, lit. e) | 09.12.2015 | 06.06.2016 | aufgehoben | KB 19.12.2015 |
 | § 88 | 17.10.2012 | 01.02.2013 | aufgehoben | - |
+| § 88a | 19.05.2021 | 29.07.2021 | eingefügt | KB 22.05.2021 |
 | § 89 Abs. 1 | 06.12.2017 | 01.02.2018 | geändert | KB 09.12.2017 |
 
 [^1]: SG 111.100.
