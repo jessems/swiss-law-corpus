@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "152.100"
 title: "Gesetz über die Geschäftsordnung des Grossen Rates"
 lang: "de"
-version: "2018-02-01"
-source: "https://www.lexfind.ch/tolv/187174/de"
+version: "2021-07-29"
+source: "https://www.lexfind.ch/tolv/207754/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2877"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Geschäftsordnung des Grossen Rates
 
 Gesetz über die Geschäftsordnung des Grossen Rates
 (GO)
-Vom 29. Juni 2006 (Stand 1. Februar 2018)
+Vom 29. Juni 2006 (Stand 29. Juli 2021)
 Der Grosse Rat des Kantons Basel-Stadt,
 gestützt auf § 99 der Verfassung des Kantons Basel-Stadt vom 23. März 2005 1), nach Einsichtnahme in den Bericht der Spezialkommission für die Umsetzung der neuen Verfassung Nr. 06.5165.02
 vom 23. Mai 2006,
@@ -32,10 +32,12 @@ Er tagt, sooft es die Geschäfte erfordern.
 3
 Ausserordentlich wird er einberufen,
 a)
-wenn ein Viertel der Mitglieder des Grossen Rates, der Regierungsrat oder beide Einwohnergemeinden von Bettingen und Riehen zusammen dies unter Angabe des vom Grossen Rat zu
-behandelnden in seine Zuständigkeit fallenden Geschäfts verlangen;
-b) auf eigenen Beschluss, um das Gemeinwesen betreffende Fragen zu beraten oder sich über
-solche unterrichten zu lassen.
+wenn ein Viertel der Mitglieder des Grossen Rates, der Regierungsrat oder beide
+Einwohnergemeinden von Bettingen und Riehen zusammen dies unter Angabe des vom
+Grossen Rat zu behandelnden in seine Zuständigkeit fallenden Geschäfts verlangen;
+b)
+auf eigenen Beschluss, um das Gemeinwesen betreffende Fragen zu beraten oder sich
+über solche unterrichten zu lassen.
 1
 2
 
@@ -285,24 +287,29 @@ Finanzhaushaltgesetzes vom 14. März 2012 wahr, die ihm bezüglich der ihm unter
 Es hat neben den sonst in diesem Gesetz genannten insbesondere die folgenden Aufgaben:
 a)
 es bereitet den Sitzungsplan des Grossen Rates vor,
-b) es bestellt die Kommissionen, deren Wahl ihm durch dieses Gesetz oder vom Grossen Rat
-übertragen wird,
+b)
+es bestellt die Kommissionen, deren Wahl ihm durch dieses Gesetz oder vom Grossen
+Rat übertragen wird,
 c)
-es stellt dem Grossen Rat Antrag zur Zuweisung der eingehenden Geschäfte an die hierfür
-sachlich zuständigen Kommissionen,
-d) es koordiniert die Arbeit der Kommissionen,
+es stellt dem Grossen Rat Antrag zur Zuweisung der eingehenden Geschäfte an die hierfür sachlich zuständigen Kommissionen,
+d)
+es koordiniert die Arbeit der Kommissionen,
 e)
-es wacht über die Einhaltung von Terminen, die für die Behandlung von Geschäften vom Regierungsrat, von Kommissionen und vom Parlamentsdienst zu wahren sind,
-f) 14) es bereitet das Budget für die Ausgaben des Grossen Rates und seines Parlamentsdienstes vor
-und leitet dieses sowie die von ihm genehmigten Budgets der dem Grossen Rat zugeordneten
-Dienste dem Regierungsrat weiter, der sie unverändert in das kantonale Budget übernimmt,
-g) es schlägt dem Grossen Rat die Leiterin oder den Leiter des Parlamentsdienstes vor und wählt
-dessen übrige Mitarbeiterinnen und Mitarbeiter,
-h) es koordiniert die Öffentlichkeitsarbeit des Grossen Rates und seiner Organe,
-i) 15) es entscheidet über die Einreihung der Stellen sowie ad personam-Einreihungen der dem
+es wacht über die Einhaltung von Terminen, die für die Behandlung von Geschäften vom
+Regierungsrat, von Kommissionen und vom Parlamentsdienst zu wahren sind,
+f) 14)
+es bereitet das Budget für die Ausgaben des Grossen Rates und seines Parlamentsdienstes
+vor und leitet dieses sowie die von ihm genehmigten Budgets der dem Grossen Rat zugeordneten Dienste dem Regierungsrat weiter, der sie unverändert in das kantonale Budget
+übernimmt,
+g)
+es schlägt dem Grossen Rat die Leiterin oder den Leiter des Parlamentsdienstes vor und
+wählt dessen übrige Mitarbeiterinnen und Mitarbeiter,
+h)
+es koordiniert die Öffentlichkeitsarbeit des Grossen Rates und seiner Organe,
+i) 15)
+es entscheidet über die Einreihung der Stellen sowie ad personam-Einreihungen der dem
 Grossen Rat unterstellten oder zugeordneten Dienste,
-16)
-j)
+j) 16)
 es entscheidet über die Teilnahme der Gerichte an den Grossratssitzungen gemäss § 27a.
 1
 
@@ -379,7 +386,8 @@ Vorberatung
 Der Grosse Rat beschliesst über Anträge und Entwürfe zu Gesetzen und Beschlüssen aufgrund:
 a)
 eines Ratschlags oder Berichts des Regierungsrates;
-b) des Berichts einer Grossratskommission oder des Ratsbüros.
+b)
+des Berichts einer Grossratskommission oder des Ratsbüros.
 
 Keiner Vorberatung bedürfen verfahrensleitende Beschlüsse des Grossen Rates und der Beschluss
 über die Ergreifung des Kantonsreferendums.
@@ -1014,7 +1022,8 @@ Verteilung der Sitze
 Die Sitze werden aufgrund einer Globalverteilung auf die Fraktionen verteilt:
 a)
 die Gesamtzahl der Sitze in den Dreizehner-Kommissionen;
-b) die Gesamtzahl der Sitze in den Neuner-Kommissionen.
+b)
+die Gesamtzahl der Sitze in den Neuner-Kommissionen.
 
 Für die Sitze der zu erneuernden und zukünftigen Spezialkommissionen wird zu Beginn der Legislatur ein Verteilschlüssel gemäss der Stärke der Fraktionen nach dem Bruchzahlverfahren festgelegt.
 2
@@ -1081,7 +1090,8 @@ Bestand und Zusammensetzung
 Oberaufsichtskommissionen sind:
 a)
 die Finanzkommission mit dreizehn Mitgliedern;
-b) die Geschäftsprüfungskommission mit dreizehn Mitgliedern.
+b)
+die Geschäftsprüfungskommission mit dreizehn Mitgliedern.
 
 Die Präsidentin oder der Präsident der Finanzkommission darf nicht der gleichen Fraktion angehören,
 in der sich die Mitglieder der politischen Partei der Vorsteherin oder des Vorstehers des Finanzdepartements organisieren.
@@ -1152,8 +1162,8 @@ Aufgaben der Sachkommissionen
 Die Sachkommissionen haben insbesondere folgende Aufgaben:
 a)
 Prüfung, Berichterstattung und Antragstellung an den Grossen Rat zu den ihnen überwiesenen Geschäften,
-b) 58) Prüfung, Berichterstattung und Antragstellung an den Grossen Rat zu den Planungsberichten,
-dem Budget und den Jahresbericht in ihrem Aufgabenbereich,
+b) 58)
+Prüfung, Berichterstattung und Antragstellung an den Grossen Rat zu den Planungsberichten, dem Budget und den Jahresbericht in ihrem Aufgabenbereich,
 c)
 Koordination mit anderen Kommissionen, die gleiche oder ähnliche Fragen bearbeiten.
 
@@ -1166,16 +1176,19 @@ Bestand und Zusammensetzung
 Ständige Kommissionen mit besonderen Aufgaben sind:
 a)
 Petitionskommission;
-b) Begnadigungskommission;
+b)
+Begnadigungskommission;
 c)
 Disziplinarkommission für die Gerichte und die Staatsanwaltschaft;
-d) Wahlvorbereitungskommission.
+d)
+Wahlvorbereitungskommission.
 
-Die in Abs. 1 lit. a bis c genannten Kommissionen bestehen aus neun Mitgliedern. 59)
+Die Petitionskommission besteht aus dreizehn Mitgliedern, die Begnadigungskommission und die
+Disziplinarkommission für die Gerichte und die Staatsanwaltschaft aus je neun Mitgliedern. 59)
+3
 Die Wahlvorbereitungskommission besteht aus gleich vielen Mitgliedern, wie es Fraktionen gibt, und
 der Grosse Rat wählt aus jeder Fraktion ein Mitglied in die Wahlvorbereitungskommission. 60)
 2
-3
 
 § 73
 
@@ -1209,7 +1222,7 @@ im Gerichtsorganisationsgesetz geregelt.
 
 § 70 in der Fassung des GRB vom 11. 5. 2011 (wirksam seit 1. 2. 2013; Geschäftsnr. 11.5104).
 § 71 lit. b in der Fassung von Abschn. VI. Ziff. 1 des Finanzhaushaltgesetzes vom 14. 3. 2012 (wirksam seit 1. 4. 2012, SG 610.100; Geschäfts nr. 11.1273).
-§ 72 Abs. 2 in der Fassung des GRB vom 11. 5. 2011 (wirksam seit 1. 2. 2013; Geschäftsnr. 11.5104).
+Fassung vom 19. Mai 2021, in Kraft seit 29. Juli 2021 (KB 22.05.2021)
 § 72 Abs. 3 beigefügt durch GRB vom 11. 5. 2011 (wirksam seit 1. 2. 2013; Geschäftsnr. 11.5104).
 Fassung vom 9. September 2015, wirksam seit 25. Oktober 2015 (KB 12.09.2015)
 
@@ -1381,10 +1394,16 @@ Der Grosse Rat wählt gemäss den hiefür geltenden gesetzlichen Bestimmungen Mi
 Teil auch Präsidien der folgenden ratsexternen Gremien:
 a)
 Kommission für Denkmalsubventionen;
-b) Erziehungsrat;
-c) 70) …
-d) 71) …
-e) 72) …
+b)
+Erziehungsrat;
+70)
+c)
+…
+d) 71)
+…
+72)
+e)
+…
 1
 
 Die Amtsdauer der ratsexternen Gremien entspricht derjenigen der vom Regierungsrat gewählten
@@ -1410,7 +1429,8 @@ c)
 Das Gesetz über Strafvollzug und Begnadigung vom 30. Oktober 1941 wird wie folgt geändert: 73)
 Das Reglement zu den §§ 40 und 43 des Gesetzes über die Geschäftsordnung des Grossen
 Rates vom 29. Juni 1983 wird aufgehoben.
-Das Gesetz über die Geschäftsordnung des Grossen Rates (GO) vom 24. März 1988 wird auf gehoben.
+Das Gesetz über die Geschäftsordnung des Grossen Rates (GO) vom 24. März 1988 wird
+aufgehoben.
 
 (5.)III. Übergangs- und Schlussbestimmung
 § 88 74)
@@ -1440,18 +1460,28 @@ Aufgehoben am 9. Dezember 2015, wirksam seit 6. Juni 2016 (KB 19.12.2015)
 
 Geschäftsordnung des Grossen Rates
 
-§ 89
+§ 88a 75)
 
 152.100
+
+Übergangsbestimmung zur Änderung betreffend § 72 Abs. 2
+
+Für die Dauer der aktuellen Legislatur bis 31. Januar 2025 erhalten in der um vier Mitglieder aufge stockten Petitionskommission die Fraktion SP zwei Sitze sowie die Fraktionen GAB und LDP je einen
+Sitz zusätzlich.
+1
+
+§ 89
 
 Schlussbestimmung
 
 Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum und wird nach Eintritt der
-Rechtskraft am 9. September 2006 (Kunigundentag) wirksam. Die Änderung des Gesetzes über Strafvollzug und Begnadigung wird am 1. Februar 2009 wirksam. 75)
+Rechtskraft am 9. September 2006 (Kunigundentag) wirksam. Die Änderung des Gesetzes über Strafvollzug und Begnadigung wird am 1. Februar 2009 wirksam. 76)
 1
 
 75)
+76)
 
+Eingefügt am 19. Mai 2021, in Kraft seit 29. Juli 2021 (KB 22.05.2021)
 Fassung vom 6. Dezember 2017, in Kraft seit 1. Februar 2018 (KB 09.12.2017)
 
 19
