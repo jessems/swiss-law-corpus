@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "411.0.1"
 title: "Gesetz über die obligatorische Schule"
 lang: "de"
-version: "2021-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/411.0.1/versions/6746/show_as_json"
+version: "2021-08-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/411.0.1/versions/7137/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5635"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die obligatorische Schule
 
 (Schulgesetz, SchG)
 
-vom 09.09.2014 (Fassung in Kraft getreten am 01.01.2021)
+vom 09.09.2014 (Fassung in Kraft getreten am 01.08.2021)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -381,7 +381,7 @@ beschliesst:
 
 ###### Art. 42 Schutz der Privatsphäre
 
-<sup>1</sup> Den Lehrpersonen, dem sozialpädagogischen Personal, dem Personal der logopädischen, psychologischen und psychomotorischen Dienste und den Schulbehörden ist es untersagt, Informationen aus dem Privatbereich der Schülerinnen und Schüler oder ihrer Angehörigen, die sie in Ausübung ihrer Tätigkeit erfahren haben, an unberechtigte Dritte weiterzugeben.
+<sup>1</sup> Den Lehrpersonen, dem sozialpädagogischen Personal, dem Personal der logopädischen, psychologischen und psychomotorischen Dienste, den übrigen regelmässig Mitwirkenden und den Schulbehörden ist es untersagt, Informationen aus dem Privatbereich der Schülerinnen und Schüler oder ihrer Angehörigen, die sie in Ausübung ihrer Tätigkeit erfahren haben, an unberechtigte Dritte weiterzugeben.
 
 ###### Art. 43 Datenbanken oder Schülerdateien
 
@@ -954,6 +954,7 @@ beschliesst:
 | 15.09.2020 | Art. 105 Abs. 1, a) | geändert | 01.01.2021 | 2020_118 |
 | 15.09.2020 | Anhang 1 | aufgehoben | 01.01.2021 | 2020_118 |
 | 15.12.2020 | Art. 37 Abs. 4 | eingefügt | 01.01.2021 | 2020_190 |
+| 19.05.2021 | Art. 42 Abs. 1 | geändert | 01.08.2021 | 2021_051 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -975,6 +976,7 @@ beschliesst:
 | Art. 37 Abs. 4 | eingefügt | 15.12.2020 | 01.01.2021 | 2020_190 |
 | Art. 39 Abs. 3 | geändert | 15.09.2020 | 01.01.2021 | 2020_118 |
 | Art. 41 Abs. 4 | eingefügt | 27.03.2019 | 01.08.2019 | 2019_020 |
+| Art. 42 Abs. 1 | geändert | 19.05.2021 | 01.08.2021 | 2021_051 |
 | Art. 48 Abs. 1 | geändert | 15.09.2020 | 01.01.2021 | 2020_118 |
 | Art. 50 Abs. 2 | geändert | 15.09.2020 | 01.01.2021 | 2020_118 |
 | Art. 50 Abs. 3 | geändert | 15.09.2020 | 01.01.2021 | 2020_118 |
@@ -1002,7 +1004,7 @@ beschliesst:
 | Art. 105 Abs. 1, a) | geändert | 15.09.2020 | 01.01.2021 | 2020_118 |
 | Anhang 1 | aufgehoben | 15.09.2020 | 01.01.2021 | 2020_118 |
 
-[^1]: Heute: Direktion für Erziehung, Kultur und Sport.
+[^1]: Heute: Direktion für Bildung und kulturelle Angelegenheiten.
 [^2]: Heute: Direktion für Gesundheit und Soziales.
 [^3]: Der vorliegende Absatz bezieht sich auf den Inhalt der Artikel 22 Abs. 2, 57 Abs. 2 Bst. d, 66 Abs. 2 und 71 Abs. 2 gemäß der Änderung vom 27.03.2019.
 [^4]: Datum des Inkrafttretens: 1. August 2015, mit Ausnahme des Artikels 18 Abs. 1, der am 1. August 2016 in Kraft tritt (StRB 13.01.2015.

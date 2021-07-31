@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "411.0.1"
 title: "Gesetz über die obligatorische Schule"
 lang: "fr"
-version: "2021-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/411.0.1/versions/6746/show_as_json"
+version: "2021-08-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/411.0.1/versions/7137/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5635"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur la scolarité obligatoire
 
 (loi scolaire, LS)
 
-du 09.09.2014 (version entrée en vigueur le 01.01.2021)
+du 09.09.2014 (version entrée en vigueur le 01.08.2021)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -381,7 +381,7 @@ Décrète:
 
 ###### Art. 42 Protection du domaine privé
 
-<sup>1</sup> Il est interdit au corps enseignant, au personnel socio-éducatif, au personnel des services de logopédie, psychologie et psychomotricité et aux autorités scolaires de divulguer à des tierces personnes non autorisées des informations qu'ils ont reçues dans l'exercice de leur fonction sur des faits relevant du domaine privé des élèves ou de leurs proches.
+<sup>1</sup> Il est interdit au corps enseignant, au personnel socio-éducatif, au personnel des services de logopédie, psychologie et psychomotricité, aux autres intervenants et intervenantes réguliers et aux autorités scolaires de divulguer à des tierces personnes non autorisées des informations qu'ils ont reçues dans l'exercice de leur fonction sur des faits relevant du domaine privé des élèves ou de leurs proches.
 
 ###### Art. 43 Banques de données ou fichiers d'élèves
 
@@ -954,6 +954,7 @@ Décrète:
 | 15.09.2020 | Art. 105 al. 1, a) | modifié | 01.01.2021 | 2020_118 |
 | 15.09.2020 | Annexe 1 | abrogé | 01.01.2021 | 2020_118 |
 | 15.12.2020 | Art. 37 al. 4 | introduit | 01.01.2021 | 2020_190 |
+| 19.05.2021 | Art. 42 al. 1 | modifié | 01.08.2021 | 2021_051 |
 
 # Tableau des modifications – Par article
 
@@ -975,6 +976,7 @@ Décrète:
 | Art. 37 al. 4 | introduit | 15.12.2020 | 01.01.2021 | 2020_190 |
 | Art. 39 al. 3 | modifié | 15.09.2020 | 01.01.2021 | 2020_118 |
 | Art. 41 al. 4 | introduit | 27.03.2019 | 01.08.2019 | 2019_020 |
+| Art. 42 al. 1 | modifié | 19.05.2021 | 01.08.2021 | 2021_051 |
 | Art. 48 al. 1 | modifié | 15.09.2020 | 01.01.2021 | 2020_118 |
 | Art. 50 al. 2 | modifié | 15.09.2020 | 01.01.2021 | 2020_118 |
 | Art. 50 al. 3 | modifié | 15.09.2020 | 01.01.2021 | 2020_118 |
@@ -1002,7 +1004,7 @@ Décrète:
 | Art. 105 al. 1, a) | modifié | 15.09.2020 | 01.01.2021 | 2020_118 |
 | Annexe 1 | abrogé | 15.09.2020 | 01.01.2021 | 2020_118 |
 
-[^1]: Actuellement: Direction de l'instruction publique, de la culture et du sport.
+[^1]: Actuellement: Direction de la formation et des affaires culturelles.
 [^2]: Actuellement: Direction de la santé et des affaires sociales.
 [^3]: Le présent alinéa fait référence à la teneur des articles 22 al. 2, 57 al. 2 let. d, 66 al. 2 et 71 al. 2 selon la modification du 27.03.2019.
 [^4]: Date d'entrée en vigueur: 1<sup>er</sup> août 2015, à l'exception de l'art. 18 al. 1 qui entre en vigueur le 1<sup>er</sup> août 2016 (ACE 13.01.2015).
