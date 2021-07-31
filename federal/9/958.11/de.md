@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/854"
 title: "Verordnung vom 25. November 2015 über die Finanzmarktinfrastrukturen und das Marktverhalten im Effekten- und Derivatehandel (Finanzmarktinfrastrukturverordnung, FinfraV)"
 short: "FinfraV"
 lang: "de"
-version: "2020-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/854/20201001/de/xml/fedlex-data-admin-ch-eli-cc-2015-854-20201001-de-xml-1.xml"
+version: "2021-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/854/20210801/de/xml/fedlex-data-admin-ch-eli-cc-2015-854-20210801-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Finanzmarktinfrastrukturen und das Marktverhalten im Eff
 
 (Finanzmarktinfrastrukturverordnung, FinfraV)
 
-vom 25. November 2015 (Stand am 1. Oktober 2020)
+vom 25. November 2015 (Stand am 1. August 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -38,7 +38,7 @@ Diese Verordnung regelt namentlich:
 
 ###### Art. 2 Begriffe (Art. 2 Bst. b und c FinfraG)
 
-<sup>1</sup> Als vereinheitlichte und zum massenweisen Handel geeignete Effekten gelten Wertpapiere, Wertrechte, Derivate und Bucheffekten, die in gleicher Struktur und Stückelung öffentlich angeboten oder bei mehr als 20 Kundinnen und Kunden platziert werden, sofern sie nicht für einzelne Gegenparteien besonders geschaffen werden.
+<sup>1</sup> Effekten gelten als vereinheitlicht und zum massenweisen Handel geeignet, wenn sie in gleicher Struktur und Stückelung öffentlich angeboten oder bei mehr als 20 Kundinnen und Kunden platziert werden, sofern sie nicht für einzelne Gegenparteien besonders geschaffen werden.[^2]
 
 <sup>2</sup>
 
@@ -234,7 +234,17 @@ Als wesentliche Dienstleistungen gelten namentlich auch:
 - e.
   bei Zahlungssystemen:
   - 1. die Entgegennahme und Ausführung von Zahlungsaufträgen der Teilnehmer,
-  - 2. das Führen von Verrechnungskonten.
+  - 2. das Führen von Verrechnungskonten;
+- f.[^3]
+  bei Handelssystemen für Distributed Ledger Technology-Effekten (DLT-Handelssystemen), die keine Dienstleistungen nach Artikel 73*a* Absatz 1 Buchstabe b oder c FinfraG erbringen:
+  - 1. sämtliche auf die Gewährleistung eines fairen, effizienten und ordnungsgemässen Handels abzielenden Tätigkeiten,
+  - 2. das Betreiben von *Matching*- und Marktdatenverteilungssystemen;
+- g.[^4]
+  bei DLT-Handelssystemen, die Dienstleistungen nach Artikel 73*a* Absatz 1 Buchstabe b oder c FinfraG erbringen:
+  - 1. die Dienstleistungen nach Buchstabe f,
+  - 2. die zentrale Verwahrung von DLT-Effekten oder die Abrechnung und Abwicklung von Geschäften mit DLT-Effekten,
+  - 3. das erstmalige Verbuchen von DLT-Effekten in einem Effektenkonto,
+  - 4. die Bestandesabstimmung.
 
 ###### Art. 13 Mindestkapital (Art. 12 FinfraG)
 
@@ -242,11 +252,15 @@ Als wesentliche Dienstleistungen gelten namentlich auch:
 
 Das Mindestkapital beträgt für:
 
-- a. Handelsplätze: 1 Million Franken, wobei die FINMA in begründeten Fällen einen bis zu 50 Prozent höheren Mindestbetrag festlegen kann;
+- a.[^5] Handelsplätze: 1 Million Franken;
 - b. zentrale Gegenparteien: 10 Millionen Franken;
 - c. Zentralverwahrer: 5 Millionen Franken;
 - d. Transaktionsregister: 500 000 Franken;
-- e. Zahlungssysteme: 1,5 Millionen Franken.
+- e. Zahlungssysteme: 1,5 Millionen Franken;
+- f.[^6] DLT-Handelssysteme, die keine Dienstleistungen nach Artikel 73*a* Absatz 1 Buchstabe b oder c FinfraG erbringen: 1 Million Franken;
+- g.[^7] DLT-Handelssysteme, die Dienstleistungen nach Artikel 73*a* Absatz 1 Buchstabe b oder c FinfraG erbringen: 5 Millionen Franken.
+
+<sup>1bis</sup> Die FINMA kann für Handelsplätze und DLT-Handelssysteme in begründeten Fällen einen bis zu 50 Prozent höheren Mindestbetrag festlegen.[^8]
 
 <sup>2</sup> Bei Sacheinlagegründungen sind der Wert der eingebrachten Aktiven und der Umfang der Passiven durch eine zugelassene Prüfgesellschaft zu überprüfen. Dies gilt auch bei der Umwandlung eines bestehenden Unternehmens in eine Finanzmarktinfrastruktur.
 
@@ -381,11 +395,13 @@ Als nichtdiskretionär gelten Regeln, die dem Handelsplatz oder dem Betreiber ei
 Eine angemessene Regulierungs- und Überwachungsorganisation umfasst insbesondere folgende Stellen:
 
 - a. eine Stelle, die Regulierungsaufgaben wahrnimmt;
-- b. eine Handelsüberwachungsstelle;
+- b.[^9] eine Stelle, die Überwachungsaufgaben wahrnimmt;
 - c. eine Stelle für die Zulassung von Effekten zum Handel;
 - d. eine Beschwerdeinstanz.
 
-<sup>2</sup> Die Stellen, welche die Regulierungs- und Überwachungsaufgaben des Handelsplatzes wahrnehmen, müssen von der Geschäftsführung des Handelsplatzes personell und organisatorisch unabhängig sein. Sie sind organisatorisch, personell und finanziell ausreichend auszurüsten.
+<sup>2</sup> Die Stelle, welche die Regulierungsaufgaben des Handelsplatzes wahrnimmt, muss von der Geschäftsführung des Handelsplatzes sowie mehrheitlich von den Teilnehmern und Emittenten personell und organisatorisch unabhängig sein. Sie ist organisatorisch, personell und finanziell ausreichend auszurüsten.[^10]
+
+<sup>2bis</sup> Die Stelle, welche die Überwachungsaufgaben des Handelsplatzes wahrnimmt, muss von der Geschäftsführung des Handelsplatzes sowie von den Teilnehmern und Emittenten personell und organisatorisch unabhängig sein. Sie ist organisatorisch, personell und finanziell ausreichend auszurüsten.[^11]
 
 <sup>3</sup> Im Organ, das für die Zulassung der Effekten zuständig ist, müssen Emittenten sowie Anlegerinnen und Anleger angemessen vertreten sein.
 
@@ -452,7 +468,7 @@ Nicht den Bestimmungen zur Vor- und zur Nachhandelstransparenz unterliegen Effek
 - a. Bund, Kantonen oder Gemeinden;
 - b. der SNB;
 - c. der Bank für Internationalen Zahlungsausgleich (BIZ);
-- d. multilateralen Entwicklungsbanken gemäss Artikel 63 Absatz 2 Buchstabe c der Eigenmittelverordnung vom 1. Juni 2012[^2] (ERV).
+- d. multilateralen Entwicklungsbanken gemäss Artikel 63 Absatz 2 Buchstabe c der Eigenmittelverordnung vom 1. Juni 2012[^12] (ERV).
 
 <sup>2</sup>
 
@@ -484,7 +500,7 @@ Er muss über wirksame Systeme, Verfahren und Vorkehrungen verfügen, um insbeso
 - f. in der Lage sind, in Ausnahmefällen jedes Geschäft zu stornieren, zu ändern oder zu berichtigen; und
 - g. regelmässig geprüft werden, um zu gewährleisten, dass die Anforderungen nach den Buchstaben a–f erfüllt sind.
 
-<sup>3</sup> Er muss mit allen Teilnehmern mit einer besonderen Funktion, namentlich mit denjenigen, die an dem Handelsplatz eine Market-Making-Strategie verfolgen, eine Vereinbarung in schriftlicher Form oder in anderer Form, die den Nachweis durch Text ermöglicht, abschliessen. Er unterhält Systeme und Verfahren, die gewährleisten, dass diese Teilnehmer die Regeln einhalten.[^3]
+<sup>3</sup> Er muss mit allen Teilnehmern mit einer besonderen Funktion, namentlich mit denjenigen, die an dem Handelsplatz eine Market-Making-Strategie verfolgen, eine Vereinbarung in schriftlicher Form oder in anderer Form, die den Nachweis durch Text ermöglicht, abschliessen. Er unterhält Systeme und Verfahren, die gewährleisten, dass diese Teilnehmer die Regeln einhalten.[^13]
 
 <sup>4</sup> Er kann in seinen Reglementen vorsehen, dass Teilnehmer Leerverkäufe in seinem Handelssystem zu kennzeichnen haben.
 
@@ -554,7 +570,7 @@ Um der zusätzlichen Belastung der Systemkapazität Rechnung zu tragen, kann der
 
 <sup>2</sup> Die Mitglieder dürfen weder der Stelle für die Zulassung von Effekten zum Handel angehören noch in einem Arbeitsverhältnis oder einem anderen Vertragsverhältnis mit dem Handelsplatz stehen, das zu Interessenkonflikten führt.
 
-<sup>3</sup> Für die Mitglieder der unabhängigen Beschwerdeinstanz gelten die Ausstandbestimmungen des Bundesgerichtsgesetzes vom 17. Juni 2005[^4].
+<sup>3</sup> Für die Mitglieder der unabhängigen Beschwerdeinstanz gelten die Ausstandbestimmungen des Bundesgerichtsgesetzes vom 17. Juni 2005[^14].
 
 <sup>4</sup> Das Reglement über die unabhängige Beschwerdeinstanz enthält Vorschriften betreffend Zusammensetzung, Wahl, Organisation und Verfahren vor der Beschwerdeinstanz.
 
@@ -589,7 +605,7 @@ Nicht zu melden sind folgende im Ausland getätigte Geschäfte:
 
 - a.
   Geschäfte in Effekten, die an einem Handelsplatz in der Schweiz zum Handel zugelassen sind, und in daraus abgeleiteten Derivaten, sofern dem Handelsplatz die zu meldenden Tatsachen gestützt auf eine Vereinbarung nach Artikel 32 Absatz 3 FinfraG oder im Rahmen eines Informationsaustausches zwischen der FINMA und der zuständigen ausländischen Aufsichtsbehörde regelmässig mitgeteilt werden, wenn:
-  - 1. sie von der Zweigniederlassung eines schweizerischen Wertpapierhauses[^5] oder von einem ausländischen zugelassenen Teilnehmer getätigt werden, und
+  - 1. sie von der Zweigniederlassung eines schweizerischen Wertpapierhauses[^15] oder von einem ausländischen zugelassenen Teilnehmer getätigt werden, und
   - 2. die Zweigniederlassung oder der ausländische Teilnehmer von der betreffenden ausländischen Aufsichtsbehörde zum Handel ermächtigt und im betreffenden Staat oder im Heimatstaat meldepflichtig ist;
 - b. Geschäfte in ausländischen Effekten, die an einem Handelsplatz in der Schweiz zum Handel zugelassen sind, und in daraus abgeleiteten Derivaten, die an einem anerkannten ausländischen Handelsplatz getätigt werden.
 
@@ -599,7 +615,7 @@ Nicht zu melden sind folgende im Ausland getätigte Geschäfte:
 
 ###### Art. 38 Bewilligungs- und Anerkennungsvoraussetzungen (Art. 43 Abs. 1 FinfraG)
 
-Die Bewilligungs- und Anerkennungsvoraussetzungen für den Betreiber eines organisierten Handelssystems richten sich nach den Finanzmarktgesetzen nach Artikel 1 Absatz 1 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007[^6].
+Die Bewilligungs- und Anerkennungsvoraussetzungen für den Betreiber eines organisierten Handelssystems richten sich nach den Finanzmarktgesetzen nach Artikel 1 Absatz 1 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007[^16].
 
 ###### Art. 39 Organisation und Vermeidung von Interessenkonflikten (Art. 44 FinfraG)
 
@@ -657,7 +673,7 @@ Die zentrale Gegenpartei ermöglicht den Teilnehmern, ihre Erfüllungsrisiken zu
 
 ###### Art. 48 Eigenmittel (Art. 51 FinfraG)
 
-<sup>1</sup> Die zentrale Gegenpartei muss Kreditrisiken, nicht gegenparteibezogene Risiken, Marktrisiken und operationelle Risiken mit Eigenmitteln von 8,0 Prozent (Mindest-eigenmittel) nach Artikel 42 ERV[^7] unterlegen. Die FINMA kann nach Artikel 45 ERV weitere Eigenmittel verlangen. Für die Berechnung gelten der 1.–3. Titel der ERV.[^8]
+<sup>1</sup> Die zentrale Gegenpartei muss Kreditrisiken, nicht gegenparteibezogene Risiken, Marktrisiken und operationelle Risiken mit Eigenmitteln von 8,0 Prozent (Mindest-eigenmittel) nach Artikel 42 ERV[^17] unterlegen. Die FINMA kann nach Artikel 45 ERV weitere Eigenmittel verlangen. Für die Berechnung gelten der 1.–3. Titel der ERV.[^18]
 
 <sup>2</sup> Die zugeordneten Eigenmittel nach Artikel 53 Absatz 2 Buchstabe c FinfraG betragen mindestens 25 Prozent der erforderlichen Eigenmittel nach dem 3. Titel der ERV.
 
@@ -671,7 +687,7 @@ Die zentrale Gegenpartei ermöglicht den Teilnehmern, ihre Erfüllungsrisiken zu
 
 ###### Art. 49 Risikoverteilung (Art. 51 FinfraG)
 
-Die zentrale Gegenpartei überwacht Kreditrisiken gegenüber einer einzelnen Gegenpartei oder einer Gruppe von verbundenen Gegenparteien, basierend auf den Berechnungsgrundsätzen nach dem 4. Abschnitt des 1. Kapitels des 4. Titels der ERV[^9].
+Die zentrale Gegenpartei überwacht Kreditrisiken gegenüber einer einzelnen Gegenpartei oder einer Gruppe von verbundenen Gegenparteien, basierend auf den Berechnungsgrundsätzen nach dem 4. Abschnitt des 1. Kapitels des 4. Titels der ERV[^19].
 
 ###### Art. 50 Liquidität (Art. 52 FinfraG)
 
@@ -731,13 +747,13 @@ Der Zentralverwahrer ermöglicht den Teilnehmern, ihre Erfüllungsrisiken zu ver
 
 ###### Art. 56 Eigenmittel (Art. 66 FinfraG)
 
-<sup>1</sup> Der Zentralverwahrer muss Kreditrisiken, nicht gegenparteibezogene Risiken, Marktrisiken und operationelle Risiken mit Eigenmitteln von 8,0 Prozent (Mindest-eigenmittel) nach Artikel 42 ERV[^10] unterlegen. Die FINMA kann nach Artikel 45 ERV weitere Eigenmittel verlangen. Für die Berechnung gelten der 1.–3. Titel der ERV.[^11]
+<sup>1</sup> Der Zentralverwahrer muss Kreditrisiken, nicht gegenparteibezogene Risiken, Marktrisiken und operationelle Risiken mit Eigenmitteln von 8,0 Prozent (Mindest-eigenmittel) nach Artikel 42 ERV[^20] unterlegen. Die FINMA kann nach Artikel 45 ERV weitere Eigenmittel verlangen. Für die Berechnung gelten der 1.–3. Titel der ERV.[^21]
 
 <sup>2</sup> Im Übrigen gilt Artikel 48 Absätze 3–6 sinngemäss.
 
 ###### Art. 57 Risikoverteilung (Art. 66 FinfraG)
 
-Der Zentralverwahrer überwacht Kreditrisiken gegenüber einer einzelnen Gegenpartei oder einer Gruppe von verbundenen Gegenparteien, basierend auf den Berechnungsgrundsätzen nach dem 4. Abschnitt des 1. Kapitels des 4. Titels der ERV[^12].
+Der Zentralverwahrer überwacht Kreditrisiken gegenüber einer einzelnen Gegenpartei oder einer Gruppe von verbundenen Gegenparteien, basierend auf den Berechnungsgrundsätzen nach dem 4. Abschnitt des 1. Kapitels des 4. Titels der ERV[^22].
 
 ###### Art. 58 Liquidität (Art. 67 FinfraG)
 
@@ -754,6 +770,156 @@ Als Liquidität in einer Währung nach Artikel 67 Absatz 1 FinfraG gelten:
 <sup>2</sup> Der Zentralverwahrer prüft regelmässig die Einhaltung der Anforderungen gemäss Artikel 67 Absatz 1 FinfraG unter verschiedenen Stressszenarien. Dabei wendet er auf die Liquidität Sicherheitsabschläge an, die auch unter extremen, aber plausiblen Marktbedingungen angemessen sind. Er diversifiziert seine Liquiditätsgeber.
 
 <sup>3</sup> Die Anlagestrategie des Zentralverwahrers muss im Einklang mit seiner Risikomanagementstrategie stehen. Er hat Klumpenrisiken zu vermeiden.
+
+## 4a. Kapitel:[^23] DLT-Handelssysteme
+
+### 1. Abschnitt: Begriffe
+
+###### Art. 58a Multilateraler Handel und nichtdiskretionäre Regeln (Art. 73a Abs. 1 FinfraG)
+
+Die Begriffsdefinitionen zum multilateralen Handeln und zu den nichtdiskretionären Regeln nach den Artikeln 22 und 23 gelten für DLT-Handelssysteme sinngemäss.
+
+###### Art. 58b Gewerbsmässigkeit (Art. 73a Abs. 2 FinfraG)
+
+<sup>1</sup>
+
+Ein DLT-Handelssystem übt seine Tätigkeit gewerbsmässig aus, wenn es:
+
+- a. damit pro Kalenderjahr einen Bruttoertrag von mehr als 50 000 Franken erzielt;
+- b. pro Kalenderjahr mit mehr als 20 Teilnehmern nach Artikel 73*c* Absatz 1 Buchstabe e FinfraG (private Teilnehmerinnen und Teilnehmer) oder mit mindestens einem Teilnehmer nach Artikel 73*c* Absatz 1 Buchstaben a–d FinfraG Geschäftsbeziehungen unterhält; oder
+- c. unbefristete Verfügungsmacht über fremde DLT-Effekten hat, die zu einem beliebigen Zeitpunkt 5 Millionen Franken überschreiten.
+
+<sup>2</sup> Wird ein Schwellenwert nach Absatz 1 überschritten, so muss das DLT-Handelssystem dies innerhalb von 10 Tagen der FINMA melden. Es muss ihr innerhalb von 60 Tagen ein Bewilligungsgesuch nach den Vorschriften des FinfraG einreichen.
+
+<sup>3</sup> Die FINMA kann, sofern es der Schutzzweck des FinfraG gebietet, der Gesuchstellerin oder dem Gesuchsteller untersagen, bis zum Entscheid über das Bewilligungsgesuch die einem DLT-Handelssystem vorbehaltenen Tätigkeiten auszuüben.
+
+### 2. Abschnitt: Anforderungen
+
+###### Art. 58c Geltung bestimmter für Handelsplätze aufgestellter Anforderungen (Art. 73b FinfraG)
+
+<sup>1</sup> Für DLT-Handelssysteme gelten die Artikel 24–32 und 35 sinngemäss, soweit dieser Abschnitt nichts anderes bestimmt.
+
+<sup>2</sup> Anstelle der Möglichkeit nach Artikel 30 Absatz 2 Buchstabe f, in Ausnahmefällen jedes Geschäft zu stornieren, zu ändern oder zu berichtigen, muss ein DLT-Handelssystem über einen Mechanismus verfügen, der wirtschaftlich vergleichbar wirkt.
+
+###### Art. 58d Aufzeichnungs- und Meldepflicht (Art. 73c Abs. 3 FinfraG)
+
+<sup>1</sup> Die privaten Teilnehmerinnen und Teilnehmer sind von der Aufzeichnungspflicht nach Artikel 38 FinfraG und der Meldepflicht nach Artikel 39 FinfraG ausgenommen.
+
+<sup>2</sup> Für die übrigen Teilnehmer gelten die Artikel 36 und 37 dieser Verordnung sinngemäss.
+
+###### Art. 58e Zulassung und Ausschluss von Teilnehmern (Art. 73c Abs. 4 und 5 FinfraG)
+
+<sup>1</sup> Das DLT-Handelssystem regelt im Reglement nach Artikel 73*c* Absatz 5 FinfraG, ob und welche privaten Teilnehmerinnen und Teilnehmer es zulässt.
+
+<sup>2</sup> Diskriminierungsfreier Zugang nach Artikel 18 FinfraG ist für private Teilnehmerinnen und Teilnehmer nicht zwingend zu gewähren.
+
+###### Art. 58f Zulassung von DLT-Effekten und weiteren Vermögenswerten (Art. 73d FinfraG)
+
+<sup>1</sup> Das DLT-Handelssystem regelt im Reglement nach Artikel 73*d* FinfraG, welche DLT-Effekten und weiteren Vermögenswerte es zu seinen Dienstleistungen zulässt. Es kann die zugelassenen DLT-Effekten und Vermögenswerte im Reglement einzeln bezeichnen oder nach ihrer Art und Funktion umschreiben.
+
+<sup>2</sup> Lässt das DLT-Handelssystem als DLT-Effekten ausgestaltete Derivate zu, so dürfen ausschliesslich Produkte ohne Zeitwert- und Hebelkomponente zum Handel zugelassen werden.
+
+<sup>3</sup> DLT-Effekten und weitere Vermögenswerte, welche die Umsetzung der Anforderungen des Geldwäschereigesetzes vom 10. Oktober 1997[^24] erheblich erschweren oder die Stabilität und die Integrität des Finanzsystems beeinträchtigen könnten, dürfen nicht zugelassen werden. Die FINMA kann diese DLT-Effekten und Vermögenswerte näher umschreiben.
+
+<sup>4</sup> Das DLT-Handelssystem sieht im Reglement Verfahren vor für den Entzug der Zulassung von DLT-Effekten und weiteren Vermögenswerten.
+
+<sup>5</sup> Die Anforderungen nach Artikel 34 gelten sinngemäss.
+
+###### Art. 58g Mindestanforderungen an die Zulassung von DLT-Effekten und regelmässige Prüfung (Art. 73d Abs. 3 FinfraG)
+
+<sup>1</sup> DLT-Effekten können vom DLT-Handelssystem zugelassen werden, wenn das verteilte elektronische Register mindestens die Anforderungen nach Artikel 973*d* Absatz 2 OR[^25] erfüllt.
+
+<sup>2</sup> Wird das verteilte elektronische Register nicht vom betreffenden DLT-Handelssystem selbst betrieben, so prüft dieses das Register vor der Zulassung entsprechender DLT-Effekten und anschliessend regelmässig, mindestens jedoch einmal jährlich auf Einhaltung der Anforderungen nach Absatz 1.
+
+<sup>3</sup> Es informiert seine Teilnehmer über die durchgeführten Prüfungen und deren Ergebnisse.
+
+###### Art. 58h Meldungen zu Transaktionen (Art. 73d FinfraG)
+
+<sup>1</sup> Das DLT-Handelssystem überwacht alle auf seinen Systemen getätigten Transaktionen mit zugelassenen DLT-Effekten. Es meldet diese Transaktionen kostenlos sämtlichen bewilligten DLT-Handelssystemen.
+
+<sup>2</sup> Beziehen sich die am DLT-Handelssystem zugelassenen DLT-Effekten auf Effekten, die auch an einem Schweizer Handelsplatz zum Handel zugelassen sind, so meldet das DLT-Handelssystem dem entsprechenden Handelsplatz kostenlos sämtliche Transaktionen mit diesen DLT-Effekten.
+
+<sup>3</sup> Die Handelsplätze und DLT-Handelssysteme verwenden diese Daten ausschliesslich zur Erfüllung ihrer Aufgaben im Bereich der Handelsüberwachung.
+
+<sup>4</sup> Die FINMA kann die Einzelheiten dieser Meldungen regeln.
+
+###### Art. 58i Informationspflichten (Art. 73e Abs. 1 FinfraG)
+
+<sup>1</sup> DLT-Handelssysteme mit privaten Teilnehmerinnen und Teilnehmern stellen diesen für jede am DLT-Handelssystem zugelassene DLT-Effekte gegebenenfalls den zugehörigen Prospekt oder das Basisinformationsblatt zur Verfügung.
+
+<sup>2</sup>
+
+Sie informieren diese Teilnehmerinnen und Teilnehmer über folgende Aspekte des verteilten elektronischen Registers der betreffenden DLT-Effekten:
+
+- a. seine Governance; und
+- b. seine technischen Risiken, namentlich Verlustrisiken.
+
+<sup>3</sup> Sie veröffentlichen zudem umgehend Informationen zu den am DLT-Handelssystem getätigten Abschlüssen mit weiteren Vermögenswerten, insbesondere den Preis, das Volumen und den Zeitpunkt der Abschlüsse.
+
+###### Art. 58j Weitere Anforderungen betreffend Dienstleistungen im Bereich der zentralen Verwahrung, Abrechnung oder Abwicklung (Art. 73e Abs. 2 FinfraG)
+
+<sup>1</sup> Für DLT-Handelssysteme, die Dienstleistungen nach Artikel 73*a* Absatz 1 Buchstabe b oder c FinfraG erbringen, gelten die Anforderungen für Zentralverwahrer nach den Artikeln 62–73 FinfraG und den Artikeln 52–58 dieser Verordnung sinngemäss, soweit dieser Abschnitt nichts anderes bestimmt.
+
+<sup>2</sup> Die Segregierung nach Artikel 69 FinfraG kann im den DLT-Effekten zugrundeliegenden verteilten elektronischen Register oder in den Systemen des DLT-Handelssystems erfolgen.
+
+<sup>3</sup> Ein DLT-Handelssystem kann die Abwicklung von Zahlungen auch in anderer Weise als nach Artikel 65 Absatz 1 FinfraG ermöglichen, wenn es dazu ein von der FINMA beaufsichtigtes Institut beizieht.
+
+<sup>4</sup> Als Liquidität in einer Währung nach Artikel 67 Absatz 1 FinfraG gelten für ein DLT-Handelssystem auch kryptobasierte Vermögenswerte, sofern die Zahlungsverpflichtung in derselben virtuellen Währung zu begleichen ist.
+
+<sup>5</sup> Das DLT-Handelssystem muss in Abweichung von Artikel 52 keinen Nutzerausschuss einrichten.
+
+### 3. Abschnitt: Besondere Regelungen für kleine DLT-Handelssysteme
+
+###### Art. 58k Kleine DLT-Handelssysteme (Art. 73f FinfraG)
+
+<sup>1</sup>
+
+Ein DLT-Handelssystem gilt als klein, wenn es in Bezug auf DLT-Effekten die folgenden Schwellenwerte unterschreitet:
+
+- a. Handelsvolumen: 250 Millionen Franken pro Jahr;
+- b. Verwahrungsvolumen: 100 Millionen Franken; und
+- c. Abwicklungsvolumen: 250 Millionen Franken pro Jahr.
+
+<sup>2</sup> Wird ein Schwellenwert erreicht oder überschritten, so muss das DLT-Handelssystem dies innerhalb von 10 Tagen der FINMA melden. Es muss ihr innert 90 Tagen ein angepasstes Bewilligungsgesuch nach den Vorschriften des FinfraG einreichen.
+
+<sup>3</sup> Es gilt nach 90 Tagen ab dem Zeitpunkt des Erreichens oder Überschreitens eines Schwellenwerts nicht mehr als klein. Bis zum Entscheid der FINMA über das Bewilligungsgesuch kann es jedoch die Erleichterungen für kleine DLT-Handelssysteme weiter in Anspruch nehmen.
+
+<sup>4</sup> Die FINMA kann, sofern es der Schutzzweck des FinfraG gebietet, dem DLT-Handelssystem untersagen, bis zum Entscheid über das Bewilligungsgesuch weitere Teilnehmer aufzunehmen.
+
+###### Art. 58l Erleichterungen für kleine DLT-Handelssysteme (Art. 73f FinfraG)
+
+<sup>1</sup>
+
+Für kleine DLT-Handelssysteme gelten in Abweichung vom FinfraG und von dieser Verordnung folgende Erleichterungen:
+
+- a. Abweichend von Artikel 8 Absatz 2 zweiter Satz FinfraG sowie Artikel 8 Absatz 2 zweiter Satz dieser Verordnung ist es ausreichend, wenn die Mitglieder der Organe für die Oberleitung, Aufsicht und Kontrolle mehrheitlich nicht dem Organ für die Geschäftsleitung angehören.
+- b. Erhöht die Ausübung einer Nebendienstleistung, die nach den Finanzmarktgesetzen keiner Bewilligung oder Genehmigung bedarf, die Risiken eines DLT-Handelssystems, so kann die FINMA ausschliesslich organisatorische Massnahmen verlangen (Art. 10 Abs. 3 FinfraG). Betreibt das DLT-Handelssystem auch ein organisiertes Handelssystem (Art. 43 FinfraG), so kann die FINMA auch zusätzliche Eigenmittel und ausreichende Liquidität verlangen.
+- c. Die Anforderungen an die Geschäftskontinuität können auch dadurch erfüllt werden, dass bei Eintreten von Schadenereignissen der Betrieb des DLT- Handelssystems von einem anderen Bewilligungsträger übernommen wird (Art. 13 Abs. 1 FinfraG). Die Strategie und die Geschäftsauswirkungsanalyse nach Artikel 14 dieser Verordnung können vorsehen, dass der Betrieb des DLT-Handelssystems an einen Dritten übertragen wird.
+- d. Die dem DLT-Handelssystem übertragenen Regulierungsaufgaben können auch von einer nicht unabhängigen Stelle wahrgenommen werden (Art. 27 Abs. 2 FinfraG).
+- e. Eine unabhängige Beschwerdeinstanz ist nicht erforderlich (Art. 37 FinfraG).
+- f. Eine interne Revision ist nicht erforderlich (Art. 8 Abs. 1 Bst. c dieser Verordnung).
+
+<sup>2</sup>
+
+Für kleine DLT-Handelssysteme, die Dienstleistungen nach Artikel 73*a*Absatz 1 Buchstabe b oder c FinfraG erbringen, gelten ferner in Abweichung vom FinfraG folgende Erleichterungen:
+
+- a. Die Anforderungen betreffend Eigenmittel gelten nicht (Art. 66 FinfraG).
+- b. Die Anforderungen betreffend Liquidität gelten nicht (Art. 67 FinfraG).
+
+###### Art. 58m Informationspflicht kleiner DLT-Handelssysteme (Art. 73f FinfraG)
+
+Kleine DLT-Handelssysteme informieren ihre Kundinnen und Kunden vor Aufnahme einer Geschäftsbeziehung schriftlich oder in einer anderen Form, die den Nachweis durch Text ermöglicht, über die spezifischen Erleichterungen, die das kleine DLT-Handelssystem nutzt.
+
+###### Art. 58n Mindestkapital kleiner DLT-Handelssysteme (Art. 73f FinfraG)
+
+Für kleine DLT-Handelssysteme beträgt das Mindestkapital:
+
+- a. 500 000 Franken, falls sie keine Dienstleistungen nach Artikel 73*a* Absatz 1 Buchstabe b oder c erbringen;
+- b. 5 Prozent der verwahrten DLT-Effekten, jedoch mindestens 500 000 Franken, falls sie Dienstleistungen nach Artikel 73*a* Absatz 1 Buchstabe b oder c erbringen.
+
+###### Art. 58o Verbot der Kreditgewährung (Art. 73f FinfraG)
+
+Kleine DLT-Handelssysteme dürfen keine Kredite gewähren.
 
 ## 5. Kapitel: Transaktionsregister
 
@@ -1045,7 +1211,7 @@ Die Pflicht, Derivatgeschäfte über bewilligte oder anerkannte zentrale Gegenpa
   - 2. übrige Finanzielle Gegenparteien, die nicht klein sind, neu untereinander abschliessen;
 - c. nach Ablauf von 18 Monaten: für alle übrigen Derivatgeschäfte, die neu abgeschlossen werden.
 
-###### Art. 86 Nicht erfasste Geschäfte (Art. 94 Abs. 4 und 97 Abs. 2 FinfraG)[^13]
+###### Art. 86 Nicht erfasste Geschäfte (Art. 94 Abs. 4 und 97 Abs. 2 FinfraG)[^26]
 
 <sup>1</sup> Geschäfte mit Gegenparteien, die nach den Artikeln 98 Absatz 2 oder 99 Absatz 2 FinfraG neu der Abrechnungspflicht unterstellt sind, müssen nicht über eine zentrale Gegenpartei abgerechnet werden, soweit sie vor Unterstellung unter die Abrechnungspflicht abgeschlossen wurden.
 
@@ -1062,7 +1228,7 @@ Derivatgeschäfte, an denen ein Emittent einer gedeckten Schuldverschreibung ode
   - 1. die Gegenpartei die säumige oder die betroffene Partei ist; oder
   - 2. die Gegenpartei auf die Gleichrangigkeit verzichtet.
 - d. Die übrigen unter dem Netting-Set abgeschlossenen Derivatgeschäfte hängen mit dem Deckungsstock zusammen.
-- e. Die Besicherungsquote des Deckungsstocks beträgt mindestens 102 Prozent.[^14]
+- e. Die Besicherungsquote des Deckungsstocks beträgt mindestens 102 Prozent.[^27]
 
 ###### Art. 87 Derivatgeschäfte zur Reduzierung von Risiken (Art. 98 Abs. 3 FinfraG)
 
@@ -1070,7 +1236,7 @@ Derivatgeschäfte zur Reduzierung von Risiken sind unmittelbar mit der Geschäft
 
 - a. der Absicherung von Risiken einer Veränderung des Werts der Aktiven oder Passiven dienen, über die die Nichtfinanzielle Gegenpartei oder deren Gruppe entsprechend ihrer Geschäftstätigkeit nach vernünftigem Ermessen verfügt;
 - b. der Absicherung von Risiken dienen, die sich aus indirekten Auswirkungen von Schwankungen der Zinssätze, Inflationsraten, Devisenkurse oder Kreditrisiken auf den Wert der Aktiven und Passiven ergeben;
-- c. als Absicherungsgeschäfte nach einem Rechnungslegungsstandard gelten, der nach Artikel 1 der Verordnung vom 21. November 2012[^15] über die anerkannten Standards zur Rechnungslegung anerkannt ist; oder
+- c. als Absicherungsgeschäfte nach einem Rechnungslegungsstandard gelten, der nach Artikel 1 der Verordnung vom 21. November 2012[^28] über die anerkannten Standards zur Rechnungslegung anerkannt ist; oder
 - d. als pauschale Absicherungsgeschäfte im Rahmen einer Bewirtschaftung von Geschäftsrisiken (Portfolio- oder Macrohedging) oder mittels Näherungsverfahren (Proxy Hedging) nach anerkannten internationalen Standards abgeschlossen werden.
 
 ###### Art. 88 Schwellenwerte (Art. 100 FinfraG)
@@ -1212,7 +1378,7 @@ Ist eine Bewertung nach Modellpreisen zulässig, so muss das Modell:
 - d. im Rahmen der internen Risikomanagementprozesse unabhängig validiert und überwacht werden;
 - e. ordnungsgemäss dokumentiert und vom Leitungsorgan, von der Geschäftsleitung oder von einem durch diese delegierten Risikoausschuss genehmigt und mindestens einmal jährlich überprüft werden.
 
-###### Art. 100[^16] Pflicht zum Austausch von Sicherheiten (Art. 110 FinfraG)
+###### Art. 100[^29] Pflicht zum Austausch von Sicherheiten (Art. 110 FinfraG)
 
 <sup>1</sup>
 
@@ -1225,7 +1391,7 @@ Müssen Gegenparteien Sicherheiten austauschen, so erfolgt dies in Form:
 
 <sup>3</sup> Die Pflicht nach Absatz 2 besteht jeweils während des gesamten darauffolgenden Kalenderjahres.
 
-###### Art. 100a[^17] Ausnahmen von der Pflicht zum Austausch von Sicherheiten (Art. 110 FinfraG)
+###### Art. 100a[^30] Ausnahmen von der Pflicht zum Austausch von Sicherheiten (Art. 110 FinfraG)
 
 <sup>1</sup>
 
@@ -1243,7 +1409,7 @@ Ist eine der Gegenparteien eines Derivatgeschäfts ein Emittent einer gedeckten 
 - a. auf einen Austausch von Ersteinschusszahlungen verzichtet wird; oder
 - b. der Emittent der gedeckten Schuldverschreibung oder der Rechtsträger des Deckungsstocks keine Nachschusszahlungen und die Gegenpartei Nachschusszahlungen in bar leistet.
 
-###### Art. 100b[^18] Reduktion der Ersteinschusszahlungen (Art. 110 FinfraG)
+###### Art. 100b[^31] Reduktion der Ersteinschusszahlungen (Art. 110 FinfraG)
 
 <sup>1</sup> Die Gegenparteien können die Ersteinschusszahlungen um höchstens 50 Millionen Franken reduzieren.
 
@@ -1251,7 +1417,7 @@ Ist eine der Gegenparteien eines Derivatgeschäfts ein Emittent einer gedeckten 
 
 <sup>3</sup> Bei gruppen- oder konzerninternen Geschäften kann die Ersteinschusszahlung um höchstens 10 Millionen Franken reduziert werden.
 
-###### Art. 101[^19] Zeitpunkt der Berechnung und Leistung der Ersteinschusszahlung (Art. 110 FinfraG)
+###### Art. 101[^32] Zeitpunkt der Berechnung und Leistung der Ersteinschusszahlung (Art. 110 FinfraG)
 
 <sup>1</sup> Die Ersteinschusszahlung ist erstmals innerhalb eines Geschäftstages nach Ausführung des Derivatgeschäfts zu berechnen. Sie ist regelmässig, mindestens jedoch alle 10 Geschäftstage neu zu berechnen.
 
@@ -1259,7 +1425,7 @@ Ist eine der Gegenparteien eines Derivatgeschäfts ein Emittent einer gedeckten 
 
 <sup>3</sup> Die Ersteinschusszahlung ist am jeweiligen Berechnungstag nach Absatz 1 zu leisten. Für die Abwicklung gelten die handelsüblichen Fristen.
 
-###### Art. 101a[^20] Zeitpunkt der Berechnung und Leistung der Nachschusszahlung (Art. 110 FinfraG)
+###### Art. 101a[^33] Zeitpunkt der Berechnung und Leistung der Nachschusszahlung (Art. 110 FinfraG)
 
 <sup>1</sup> Die Nachschusszahlungen sind mindestens an jedem Geschäftstag neu zu berechnen.
 
@@ -1280,7 +1446,7 @@ In Abweichung von Absatz 3 ist die Leistung von Nachschusszahlungen bis spätest
   - 1. die Zeitspanne von der letzten Leistung von Nachschusszahlungen bis zum möglichen Ausfall der Gegenpartei zuzüglich der Tage vom Berechnungstag bis zum Tag der Leistung der Nachschusszahlung, und
   - 2. die Zeitspanne, die schätzungsweise notwendig ist, um die betreffenden OTC-Derivatgeschäfte zu ersetzen oder die daraus resultierenden Risiken abzusichern.
 
-###### Art. 102[^21] Handhabung der Ersteinschusszahlung (Art. 110 FinfraG)
+###### Art. 102[^34] Handhabung der Ersteinschusszahlung (Art. 110 FinfraG)
 
 <sup>1</sup> Für die Ersteinschusszahlung darf keine gegenseitige Aufrechnung erfolgen.
 
@@ -1322,9 +1488,9 @@ Fällt ein Geschäft in mehr als eine Derivatekategorie nach Absatz 2, so fällt
 
 <sup>4</sup> Die Ersteinschusszahlung für ein Netting-Set berechnet sich gemäss Anhang 3.
 
-<sup>5</sup> Finanzielle Gegenparteien, die einen von der FINMA genehmigten Marktrisiko-Modellansatz nach Artikel 88 der ERV[^22] für die Berechnung der nach Risiko gewichteten Positionen oder ein von der FINMA genehmigtes Marktmodell nach den Artikeln 50*a*–50*d* der Aufsichtsverordnung vom 9. November 2005[^23] zur Berechnung der Solvabilität im Rahmen des Schweizer Solvenztest (SST) verwenden, können die Ersteinschusszahlung gestützt darauf berechnen, solange sich kein international harmonisiertes, branchenweit anerkanntes Standardmodell etabliert hat. Die FINMA regelt die technischen Kriterien, die der Modellansatz oder das Marktmodell erfüllen muss.
+<sup>5</sup> Finanzielle Gegenparteien, die einen von der FINMA genehmigten Marktrisiko-Modellansatz nach Artikel 88 der ERV[^35] für die Berechnung der nach Risiko gewichteten Positionen oder ein von der FINMA genehmigtes Marktmodell nach den Artikeln 50*a*–50*d* der Aufsichtsverordnung vom 9. November 2005[^36] zur Berechnung der Solvabilität im Rahmen des Schweizer Solvenztest (SST) verwenden, können die Ersteinschusszahlung gestützt darauf berechnen, solange sich kein international harmonisiertes, branchenweit anerkanntes Standardmodell etabliert hat. Die FINMA regelt die technischen Kriterien, die der Modellansatz oder das Marktmodell erfüllen muss.
 
-<sup>6</sup> …[^24]
+<sup>6</sup> ...[^37]
 
 ###### Art. 104 Zulässige Sicherheiten für Ersteinschuss- und Nachschusszahlung (Art. 110 FinfraG)
 
@@ -1336,11 +1502,11 @@ Zulässige Sicherheiten sind:
 - b. hochwertige Schuldverschreibungen, die von einer Zentralregierung, einer Zentralbank, einer öffentlich-rechtlichen Körperschaft mit dem Recht zur Erhebung von Steuern, der BIZ, dem Internationalen Währungsfonds, dem ESM und Multilateralen Entwicklungsbanken emittiert wurden;
 - c. hochwertige Schuldverschreibungen von Unternehmen;
 - d. hochwertige Pfandbriefe und gedeckte Schuldverschreibungen;
-- e. Aktien eines Hauptindexes gemäss Artikel 4 Buchstabe b ERV[^25] einschliesslich Wandelanleihen;
+- e. Aktien eines Hauptindexes gemäss Artikel 4 Buchstabe b ERV[^38] einschliesslich Wandelanleihen;
 - f. Gold;
 - g. Geldmarktfonds;
-- h.[^26]
-  Anteile an Effektenfonds nach Artikel 53 des Kollektivanlagengesetzes vom 23. Juni 2006[^27], wenn:
+- h.[^39]
+  Anteile an Effektenfonds nach Artikel 53 des Kollektivanlagengesetzes vom 23. Juni 2006[^40], wenn:
   - 1. die Anteile täglich bewertet werden, und
   - 2. die Effektenfonds ausschliesslich in Vermögenswerte nach den Buchstaben a–g oder in Derivate investieren, die solche Vermögenswerte absichern.
 
@@ -1359,7 +1525,7 @@ Zulässige Sicherheiten sind:
 Ein zusätzlicher Abschlag von 8 Prozent ist vorzunehmen in Fällen, in denen:
 
 - a. die Währung der geleisteten Ersteinschusszahlung von der Währung abweicht, die für die jeweilige Beendigungszahlung vereinbart wurde;
-- b. die Währung der nicht in bar geleisteten Nachschusszahlung von den Währungen abweicht, die im Derivatvertrag, in der Netting-Rahmenvereinbarung oder im Besicherungsanhang für die Nachschusszahlung vereinbart wurden.[^28]
+- b. die Währung der nicht in bar geleisteten Nachschusszahlung von den Währungen abweicht, die im Derivatvertrag, in der Netting-Rahmenvereinbarung oder im Besicherungsanhang für die Nachschusszahlung vereinbart wurden.[^41]
 
 <sup>3</sup> Gegenparteien dürfen die Wertabschläge mittels eigener Schätzungen der Marktpreisvolatilität und der Wechselkursvolatilität ermitteln, wenn sie die qualitativen und quantitativen Mindeststandards in Anhang 5 erfüllen.
 
@@ -1373,7 +1539,7 @@ Sie treffen Massnahmen, um:
 
 ###### Art. 106 Grenzüberschreitende Geschäfte (Art. 94 Abs. 2 und 107 FinfraG)
 
-<sup>1</sup> Die Pflicht, bei grenzüberschreitenden Geschäften Sicherheiten auszutauschen, besteht unter Vorbehalt der Absätze 2, 2<sup>bis</sup> und 2<sup>ter</sup> auch dann, wenn die ausländische Gegenpartei der austauschpflichtigen Schweizer Gegenpartei austauschpflichtig wäre, wenn sie ihren Sitz in der Schweiz hätte.[^29]
+<sup>1</sup> Die Pflicht, bei grenzüberschreitenden Geschäften Sicherheiten auszutauschen, besteht unter Vorbehalt der Absätze 2, 2<sup>bis</sup> und 2<sup>ter</sup> auch dann, wenn die ausländische Gegenpartei der austauschpflichtigen Schweizer Gegenpartei austauschpflichtig wäre, wenn sie ihren Sitz in der Schweiz hätte.[^42]
 
 <sup>2</sup>
 
@@ -1387,14 +1553,14 @@ Keine Sicherheiten müssen ausgetauscht werden, sofern die ausländische Gegenpa
 Die Schweizer Gegenpartei kann auf die Leistung von Ersteinschuss- und Nachschusszahlungen an die ausländische Gegenpartei verzichten, wenn eine unabhängige rechtliche Überprüfung ergeben hat, dass:
 
 - a. die Aufrechnungs- oder Besicherungsvereinbarungen gegenüber der ausländischen Gegenpartei rechtlich nicht jederzeit sicher durchsetzbar sind; oder
-- b. Vereinbarungen zur Trennung von Sicherheiten nicht international anerkannten Standards entsprechen.[^30]
+- b. Vereinbarungen zur Trennung von Sicherheiten nicht international anerkannten Standards entsprechen.[^43]
 
 <sup>2ter</sup>
 
 Sie kann auf die Einforderung von Ersteinschuss- und Nachschusszahlungen von der ausländischen Gegenpartei verzichten, wenn die Voraussetzungen nach Absatz 2<sup>bis</sup> Buchstabe a oder b erfüllt sind und:
 
 - a. eine unabhängige rechtliche Überprüfung ergeben hat, dass die Entgegennahme von Ersteinschuss- oder Nachschusszahlungen von der ausländischen Gegenpartei im Einklang mit den Bestimmungen des FinfraG oder dieser Verordnung nicht möglich wäre; und
-- b. das Verhältnis der nach Inkrafttreten der Pflicht zur Einforderung von Ersteinschuss- und Nachschusszahlungen abgeschlossenen und ausstehenden unbesicherten Transaktionen zu allen OTC-Derivatgeschäften kleiner ist als 2,5 Prozent, wobei gruppeninterne Geschäfte bei der Berechnung nicht miteinzubeziehen sind.[^31]
+- b. das Verhältnis der nach Inkrafttreten der Pflicht zur Einforderung von Ersteinschuss- und Nachschusszahlungen abgeschlossenen und ausstehenden unbesicherten Transaktionen zu allen OTC-Derivatgeschäften kleiner ist als 2,5 Prozent, wobei gruppeninterne Geschäfte bei der Berechnung nicht miteinzubeziehen sind.[^44]
 
 <sup>3</sup> Die übrigen Risikominderungspflichten, die ein Mitwirken der Gegenpartei erfordern würden, können einseitig erfüllt werden, soweit dies anerkannten internationalen Standards entspricht.
 
@@ -1444,7 +1610,7 @@ Auf die gruppeninternen Geschäfte ist Artikel 91 anwendbar.
 
 <sup>1</sup>
 
-Finanzielle und Nichtfinanzielle Gegenparteien regeln schriftlich oder in anderer Form, die den Nachweis durch Text ermöglicht, die Abläufe, mit denen sie die Umsetzung der Pflichten sicherstellen:[^32]
+Finanzielle und Nichtfinanzielle Gegenparteien regeln schriftlich oder in anderer Form, die den Nachweis durch Text ermöglicht, die Abläufe, mit denen sie die Umsetzung der Pflichten sicherstellen:[^45]
 
 - a. zur Abrechnung über eine zentrale Gegenpartei (Art. 97 FinfraG);
 - b. zur Ermittlung der Schwellenwerte (Art. 100 FinfraG);
@@ -1452,7 +1618,7 @@ Finanzielle und Nichtfinanzielle Gegenparteien regeln schriftlich oder in andere
 - d. zur Risikominderung (Art. 107 FinfraG);
 - e. zum Handel über Handelsplätze und organisierte Handelssysteme (Art. 112 FinfraG).
 
-<sup>2</sup> Nichtfinanzielle Gegenparteien, die nicht mit Derivaten handeln wollen, können diesen Beschluss schriftlich oder in anderer Form, die den Nachweis durch Text ermöglicht, festhalten und sind dann von der Pflicht nach Absatz 1 befreit.[^33]
+<sup>2</sup> Nichtfinanzielle Gegenparteien, die nicht mit Derivaten handeln wollen, können diesen Beschluss schriftlich oder in anderer Form, die den Nachweis durch Text ermöglicht, festhalten und sind dann von der Pflicht nach Absatz 1 befreit.[^46]
 
 <sup>3</sup> Finanzielle Gegenparteien, die von anderen Finanziellen oder Nichtfinanziellen Gegenparteien mit der Umsetzung von deren Pflichten beauftragt werden, regeln die entsprechenden Abläufe gemäss Absatz 1 sinngemäss.
 
@@ -1462,7 +1628,7 @@ Finanzielle und Nichtfinanzielle Gegenparteien regeln schriftlich oder in andere
 
 <sup>2</sup> Sie trägt bei der Prüfung den Grundsätzen der risikoorientierten Prüfung und der Wesentlichkeit Rechnung.
 
-<sup>3</sup> Die Revisionsstelle nach Artikel 727 des Obligationenrechts (OR)[^34] hält das Resultat der Prüfung im umfassenden Bericht an den Verwaltungsrat nach Artikel 728*b* Absatz 1 OR fest.
+<sup>3</sup> Die Revisionsstelle nach Artikel 727 des Obligationenrechts (OR)[^47] hält das Resultat der Prüfung im umfassenden Bericht an den Verwaltungsrat nach Artikel 728*b* Absatz 1 OR fest.
 
 <sup>4</sup> Die Revisionsstelle nach Artikel 727*a* OR informiert das verantwortliche Organ des geprüften Unternehmens über das Resultat der Prüfung.
 
@@ -1615,13 +1781,13 @@ Das Rückkaufinserat nach Artikel 123 Absatz 1 Buchstabe g und Absatz 2 Buchstab
 
 ###### Art. 126 Preisstabilisierung nach öffentlicher Effektenplatzierung (Art. 142 Abs. 2 und 143 Abs. 2 FinfraG)
 
-Effektengeschäfte, die bezwecken, den Kurs einer Effekte, die an einer Börse in der Schweiz zum Handel zugelassen ist, zu stabilisieren und unter die Artikel 142 Absatz 1 Buchstabe a und 143 Absatz 1 FinfraG fallen, sind zulässig, wenn:
+Effektengeschäfte, die bezwecken, den Kurs einer Effekte, die an einem Handelsplatz oder einem DLT-Handelssystem in der Schweiz zum Handel zugelassen ist, zu stabilisieren, und die unter die Artikel 142 Absatz 1 Buchstabe a und 143 Absatz 1 FinfraG fallen, sind zulässig, wenn:[^48]
 
 - a. sie innerhalb von 30 Tagen nach der öffentlichen Platzierung der zu stabilisierenden Effekte getätigt werden;
 - b. sie höchstens zum Emissionspreis oder, beim Handel mit Bezugs- oder Wandelrechten, höchstens zum Marktpreis getätigt werden;
 - c. die Dauer, während der die Effektengeschäfte längstens getätigt werden können, und das für ihre Tätigung zuständige Wertpapierhaus vor Aufnahme des Handels mit der zu stabilisierenden Effekte veröffentlicht werden;
-- d. sie der Börse spätestens am fünften Börsentag nach der Vornahme gemeldet und vom Emittent spätestens am fünften Börsentag nach Ablauf der Frist gemäss Buchstabe a veröffentlicht werden; und
-- e. der Emittent die Öffentlichkeit spätestens am fünften Börsentag nach der Ausübung einer Mehrzuteilungsoption über den Zeitpunkt der Ausübung sowie die Anzahl und die Art der betroffenen Effekten informiert.
+- d.[^49] sie dem Handelsplatz oder dem DLT-Handelssystem spätestens am fünften Handelstag nach der Vornahme gemeldet und vom Emittent spätestens am fünften Handelstag nach Ablauf der Frist gemäss Buchstabe a veröffentlicht werden; und
+- e.[^50] der Emittent die Öffentlichkeit spätestens am fünften Handelstag nach der Ausübung einer Mehrzuteilungsoption über den Zeitpunkt der Ausübung sowie die Anzahl und die Art der betroffenen Effekten informiert.
 
 ###### Art. 127 Übrige zulässige Effektengeschäfte (Art. 142 Abs. 2 und 143 Abs. 2 FinfraG)
 
@@ -1635,7 +1801,7 @@ Folgende Effektengeschäfte sind auch dann zulässig, wenn sie unter die Artikel
   - 1. Bund, Kantonen oder Gemeinden,
   - 2. der SNB,
   - 3. der BIZ, und
-  - 4. multilateralen Entwicklungsbanken gemäss Artikel 63 Absatz 2 Buchstabe c der ERV[^35].
+  - 4. multilateralen Entwicklungsbanken gemäss Artikel 63 Absatz 2 Buchstabe c der ERV[^51].
 
 <sup>2</sup>
 
@@ -1661,13 +1827,13 @@ Die Mitteilung einer Insiderinformation an eine Person fällt nicht unter Artike
 
 # 4. Titel: Übergangs- und Schlussbestimmungen
 
-###### Art. 129[^36] Finanzmarktinfrastrukturen
+###### Art. 129[^52] Finanzmarktinfrastrukturen
 
-<sup>1</sup> Die Pflichten nach den Artikeln 27, 28 Absätze 2–4, 30 Absätze 2 und 3, 31, 40 zweiter Satz und 41–43 sind spätestens ab dem 1. Januar 2018 zu erfüllen.[^37]
+<sup>1</sup> Die Pflichten nach den Artikeln 27, 28 Absätze 2–4, 30 Absätze 2 und 3, 31, 40 zweiter Satz und 41–43 sind spätestens ab dem 1. Januar 2018 zu erfüllen.[^53]
 
-<sup>1bis</sup> Die Aufzeichnungs- und Meldepflichten nach den Artikeln 36 Absatz 2 und 37 Absätze 1 Buchstabe d und 2 sind spätestens ab dem 1. Oktober 2018 zu erfüllen. Zwischen dem 1. Januar 2018 und dem 30. September 2018 eingetretene Sachverhalte, welche unter diese Pflichten fallen, sind bis spätestens 31. Dezember 2018 nachführend aufzuzeichnen und nachzumelden.[^38]
+<sup>1bis</sup> Die Aufzeichnungs- und Meldepflichten nach den Artikeln 36 Absatz 2 und 37 Absätze 1 Buchstabe d und 2 sind spätestens ab dem 1. Oktober 2018 zu erfüllen. Zwischen dem 1. Januar 2018 und dem 30. September 2018 eingetretene Sachverhalte, welche unter diese Pflichten fallen, sind bis spätestens 31. Dezember 2018 nachführend aufzuzeichnen und nachzumelden.[^54]
 
-<sup>1ter</sup> Ausländische Zweigniederlassungen von schweizerischen Wertpapierhäusern und ausländische Teilnehmer an einem Handelsplatz haben ihre Pflichten nach den Artikeln 36 Absatz 2 und 37 Absätze 1 Buchstabe d und 2 spätestens ab dem 1. Januar 2019 zu erfüllen.[^39]
+<sup>1ter</sup> Ausländische Zweigniederlassungen von schweizerischen Wertpapierhäusern und ausländische Teilnehmer an einem Handelsplatz haben ihre Pflichten nach den Artikeln 36 Absatz 2 und 37 Absätze 1 Buchstabe d und 2 spätestens ab dem 1. Januar 2019 zu erfüllen.[^55]
 
 <sup>2</sup> Die Ausnahme von der Meldepflicht nach Artikel 37 Absatz 4 kann bis zum 31. Dezember 2017 ohne eine Vereinbarung nach Artikel 32 Absatz 3 FinfraG oder ohne einen Informationsaustausch zwischen der FINMA und der zuständigen ausländischen Aufsichtsbehörde in Anspruch genommen werden.
 
@@ -1679,7 +1845,7 @@ Die Pflicht zur Meldung an ein Transaktionsregister nach Artikel 104 FinfraG mus
 
 - a. nach 6 Monaten, gerechnet ab der ersten Bewilligung oder Anerkennung eines Transaktionsregisters durch die FINMA: für zu diesem Zeitpunkt offene Derivatgeschäfte, wenn die zur Meldung verpflichtete Person keine kleine Finanzielle Gegenpartei oder eine zentrale Gegenpartei ist;
 - b. nach 9 Monaten, gerechnet ab der ersten Bewilligung oder Anerkennung eines Transaktionsregisters durch die FINMA: für zu diesem Zeitpunkt offene Derivatgeschäfte, wenn die zur Meldung verpflichtete Person eine kleine Finanzielle Gegenpartei oder eine Nichtfinanzielle Gegenpartei ist, die nicht klein ist;
-- c. ab dem 1. Januar 2024: für zu diesem Zeitpunkt offene Derivatgeschäfte in allen übrigen Fällen.[^40]
+- c. ab dem 1. Januar 2024: für zu diesem Zeitpunkt offene Derivatgeschäfte in allen übrigen Fällen.[^56]
 
 <sup>2</sup> Für die Meldung von Derivatgeschäften, die über Handelsplätze oder den Betreiber eines organisierten Handelssystems gehandelt wurden, verlängern sich die Fristen nach Absatz 1 um jeweils 6 Monate.
 
@@ -1696,7 +1862,7 @@ Die Pflichten zur rechtzeitigen Bestätigung, Portfolioabstimmung, Streitbeilegu
 
 <sup>2</sup> Die Pflicht zur Bewertung offener Derivatgeschäfte nach Artikel 109 FinfraG gilt gerechnet ab Inkrafttreten dieser Verordnung nach 12 Monaten für zu diesem Zeitpunkt offene Derivatgeschäfte.
 
-<sup>3</sup> Die Pflicht zum Austausch von Sicherheiten nach Artikel 110 FinfraG gilt nur für Derivatgeschäfte, die nach Entstehen der Pflichten nach den Absätzen 4–5<sup>bis</sup> abgeschlossen werden.[^41]
+<sup>3</sup> Die Pflicht zum Austausch von Sicherheiten nach Artikel 110 FinfraG gilt nur für Derivatgeschäfte, die nach Entstehen der Pflichten nach den Absätzen 4–5<sup>bis</sup> abgeschlossen werden.[^57]
 
 <sup>4</sup>
 
@@ -1713,10 +1879,10 @@ Die Pflicht zum Austausch der Ersteinschusszahlung gilt für Gegenparteien, dere
 - b. für die Monate März, April und Mai 2017 jeweils grösser ist als 2250 Milliarden Franken: ab dem 1. September 2017;
 - c. für die Monate März, April und Mai 2018 jeweils grösser ist als 1500 Milliarden Franken: ab dem 1. September 2018;
 - d. für die Monate März, April und Mai 2019 jeweils grösser ist als 750 Milliarden Franken: ab dem 1. September 2019;
-- d<sup>bis</sup>.[^42] für die Monate März, April und Mai 2020 jeweils grösser ist als 50 Milliarden Franken: ab dem 1. September 2020;
-- e.[^43] für die Monate März, April und Mai 2021 jeweils grösser ist als 8 Milliarden Franken: ab dem 1. September 2021.[^44]
+- d<sup>bis</sup>.[^58] für die Monate März, April und Mai 2020 jeweils grösser ist als 50 Milliarden Franken: ab dem 1. September 2020;
+- e.[^59] für die Monate März, April und Mai 2021 jeweils grösser ist als 8 Milliarden Franken: ab dem 1. September 2021.[^60]
 
-<sup>5bis</sup> Die Pflicht zum Austausch von Sicherheiten für nicht zentral abgerechnete OTC-Derivatgeschäfte, bei denen es sich um Optionen auf einzelne Aktien, Indexoptionen oder ähnliche Aktienderivate wie Derivate auf Aktienkörbe handelt, gilt ab dem 4. Januar 2020.[^45]
+<sup>5bis</sup> Die Pflicht zum Austausch von Sicherheiten für nicht zentral abgerechnete OTC-Derivatgeschäfte, bei denen es sich um Optionen auf einzelne Aktien, Indexoptionen oder ähnliche Aktienderivate wie Derivate auf Aktienkörbe handelt, gilt ab dem 1. Januar 2024.[^61]
 
 <sup>6</sup> Die FINMA kann die Fristen nach diesem Artikel erstrecken, um anerkannten internationalen Standards und der ausländischen Rechtsentwicklung Rechnung zu tragen.
 
@@ -1724,9 +1890,9 @@ Die Pflicht zum Austausch der Ersteinschusszahlung gilt für Gegenparteien, dere
 
 Die Pflicht nach Artikel 114 zur Prüfung durch die Revisionsstellen gilt nach 12 Monaten gerechnet ab dem Inkrafttreten dieser Verordnung.
 
-###### Art. 133[^46] Vorsorgeeinrichtungen und Anlagestiftungen
+###### Art. 133[^62] Vorsorgeeinrichtungen und Anlagestiftungen
 
-<sup>1</sup> Für Vorsorgeeinrichtungen und Anlagestiftungen nach den Artikeln 48–60*a*des Bundesgesetzes vom 25. Juni 1982[^47] über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge gilt die Abrechnungspflicht nach Artikel 97 FinfraG bis zum 30. September 2021 nicht für Derivatgeschäfte, die sie im Sinne von Artikel 87 zur Reduzierung von Risiken eingehen.[^48]
+<sup>1</sup> Für Vorsorgeeinrichtungen und Anlagestiftungen nach den Artikeln 48–60*a*des Bundesgesetzes vom 25. Juni 1982[^63] über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge gilt die Abrechnungspflicht nach Artikel 97 FinfraG bis zum 30. September 2021 nicht für Derivatgeschäfte, die sie im Sinne von Artikel 87 zur Reduzierung von Risiken eingehen.[^64]
 
 <sup>2</sup> Das Eidgenössische Departement des Innern kann die Frist nach Absatz 1 erstrecken, um anerkannten internationalen Standards und der ausländischen Rechtsentwicklung Rechnung zu tragen.
 
@@ -1746,7 +1912,7 @@ Anhang 1
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^49]
+...[^65]
 
 Anhang 2
 
@@ -1756,8 +1922,8 @@ Anhang 2
 
 Legende für Kolonne «Validierung für T / P / B»:
 
-- T: Meldung einer einzelnen Transaktion<sup>[^50]</sup> Z: Zwingend
-- P: Meldung einer Position<sup>[^51]</sup> U: Unter Vorbehalt
+- T: Meldung einer einzelnen Transaktion<sup>[^66]</sup> Z: Zwingend
+- P: Meldung einer Position<sup>[^67]</sup> U: Unter Vorbehalt
 - B: Meldung einer Bewertung O: Optional
 - N: Nicht anwendbar
 
@@ -1768,7 +1934,7 @@ Legende für Kolonne «Validierung für T / P / B»:
 | 2 ID der nicht-meldepflichtigen Gegenpartei | Kennziffer zur Identifizierung der nicht-meldepflichtigen Gegenpartei | Z | Z | O | Legal Entity Identifier (LEI) bestehend aus 20 Zeichen, kann bereits verfallen sein Wenn LEI nicht verfügbar: Business Identifier Code (BIC) nach ISO Norm 9362:2014 bestehend aus 11 Zeichen Wenn weder LEI noch BIC verfügbar: Interne Kennziffer bestehend aus maximal 50 Zeichen |  |
 | 3 Name der meldepflichtigen Gegenpartei | Firma oder Name der meldepflichtigen Gegenpartei | Z | Z | N | Text bestehend aus maximal 100 Zeichen |  |
 | 4 Sitz der meldepflichtigen Gegenpartei | Angaben zum eingetragenen Geschäftssitz, einschliesslich vollständiger Anschrift, Ort und Land der meldepflichtigen Gegenpartei | Z | Z | N | Text bestehend aus maximal 500 Zeichen |  |
-| 5 Unternehmenssparte der meldepflichtigen Gegenpartei | Art der Unternehmenstätigkeiten der meldepflichtigen Gegenpartei | Z | Z | N | Für Finanzielle Gegenparteien:– A = Banken nach Artikel 1 Absatz 1 des Bankengesetzes vom 8. November 1934[^52] – B = Wertpapierhäuser nach Artikel 41 des Finanzinstitutsgesetzes vom 15. Juni 2018[^53] (FINIG)– C = Versicherungs- und Rückversicherungsunternehmen nach Artikel 2 Absatz 1 Buchstabe a des Versicherungsaufsichtsgesetzes vom 17. Dezember 2004[^54] – D = Konzernobergesellschaften einer Finanz- oder Versicherungsgruppe oder eines Finanz- oder Versicherungskonglomerats– E = Verwalter von Kollektivvermögen und Fondsleitungen nach Artikel 24 und 32 FINIG – F = kollektive Kapitalanlagen nach dem Kollektivanlagengesetz– G = Vorsorgeeinrichtungen und Anlagestiftungen nach Artikel 48 ff. des Bundesgesetzes vom 25. Juni 1982[^55] über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge Für Nichtfinanzielle Gegenparteien:– H = Erdöl & Erdgas– I = Grundstoffe (Chemie, Rohstoffe)– J = Industrieunternehmen (Bau, Elektronik, Produktionstechnik, Transport etc.)– K = Verbrauchsgüter (Nahrungsmittel, Haushaltsgeräte etc.)– L = Gesundheitswesen– M = Verbraucherservice (Reisen, Medien etc.)– N = Telekommunikation– O = Versorger (Elektrizität, Wasser etc.)– P = Technologie (Soft- und Hardware) Für zentrale Gegenparteien:– Q = Zentrale Gegenpartei |  |
+| 5 Unternehmenssparte der meldepflichtigen Gegenpartei | Art der Unternehmenstätigkeiten der meldepflichtigen Gegenpartei | Z | Z | N | Für Finanzielle Gegenparteien:– A = Banken nach Artikel 1 Absatz 1 des Bankengesetzes vom 8. November 1934[^68] – B = Wertpapierhäuser nach Artikel 41 des Finanzinstitutsgesetzes vom 15. Juni 2018[^69] (FINIG)– C = Versicherungs- und Rückversicherungsunternehmen nach Artikel 2 Absatz 1 Buchstabe a des Versicherungsaufsichtsgesetzes vom 17. Dezember 2004[^70] – D = Konzernobergesellschaften einer Finanz- oder Versicherungsgruppe oder eines Finanz- oder Versicherungskonglomerats– E = Verwalter von Kollektivvermögen und Fondsleitungen nach Artikel 24 und 32 FINIG – F = kollektive Kapitalanlagen nach dem Kollektivanlagengesetz– G = Vorsorgeeinrichtungen und Anlagestiftungen nach Artikel 48 ff. des Bundesgesetzes vom 25. Juni 1982[^71] über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge Für Nichtfinanzielle Gegenparteien:– H = Erdöl & Erdgas– I = Grundstoffe (Chemie, Rohstoffe)– J = Industrieunternehmen (Bau, Elektronik, Produktionstechnik, Transport etc.)– K = Verbrauchsgüter (Nahrungsmittel, Haushaltsgeräte etc.)– L = Gesundheitswesen– M = Verbraucherservice (Reisen, Medien etc.)– N = Telekommunikation– O = Versorger (Elektrizität, Wasser etc.)– P = Technologie (Soft- und Hardware) Für zentrale Gegenparteien:– Q = Zentrale Gegenpartei |  |
 | 6 Status der meldepflichtigen Gegenpartei | Angabe, ob es sich bei der meldepflichtigen Gegenpartei um eine Finanzielle oder Nichtfinanzielle Gegenpartei handelt und ob die Gegenpartei nach den Artikeln 98 und 99 FinfraG als klein gilt | Z | Z | N | FP = Finanzielle Gegenpartei, die nicht als kleine Finanzielle Gegenpartei nach Artikel 99 FinfraG gilt FM = kleine Finanzielle Gegenpartei nach Artikel 99 FinfraG NP = Nichtfinanzielle Gegenpartei nach Artikel 93 Absatz 3 FinfraG, die nicht als kleine Nichtfinanzielle Gegenpartei nach Artikel 98 FinfraG gilt NM = Nichtfinanzielle Gegenpartei nach Artikel 93 Absatz 3 FinfraG Q = Zentrale Gegenpartei |  |
 | 7 ID der meldenden Stelle | Kennziffer zur Identifizierung der meldenden Unternehmung | Z | Z | Z | Gültiger Legal Entity Identifier (LEI) bestehend aus 20 Zeichen |  |
 | 8 ID des Clearing-mitglieds der meldepflichtigen Gegenpartei | Kennziffer zur Identifizierung des Clearingmitglieds der meldepflichtigen Gegenpartei | U | U | N | Legal Entity Identifier (LEI) bestehend aus 20 Zeichen, kann bereits verfallen sein Falls LEI nicht verfügbar: Business Identifier Code (BIC) nach ISO Norm 9362:2014 bestehend aus 11 Zeichen | Ist zwingend anzugeben, falls die meldepflichtige Gegenpartei nicht Clearingmitglied ist und es sich um eine zentral abgerechnete Transaktion handelt |
@@ -1883,7 +2049,7 @@ Anhang 4
 
 # Wertabschläge auf Sicherheiten
 
-| Ratingklasse gemäss Anhängen 2–4 ERV[^56] | Restlaufzeit | Wertabschlag in % auf Sicherheiten in Bareinlagen | Wertabschläge in % auf Sicherheiten gemäss Art. 104 Abs. 1 Bst. b | Wertabschläge in % auf Sicherheiten gemäss Art. 104 Abs. 1 Bst. c und d | Wertabschläge in % auf Sicherheiten gemäss Art. 104 Abs. 1 Bst e und f | Wertabschläge für Effektenfonds |
+| Ratingklasse gemäss Anhängen 2–4 ERV[^72] | Restlaufzeit | Wertabschlag in % auf Sicherheiten in Bareinlagen | Wertabschläge in % auf Sicherheiten gemäss Art. 104 Abs. 1 Bst. b | Wertabschläge in % auf Sicherheiten gemäss Art. 104 Abs. 1 Bst. c und d | Wertabschläge in % auf Sicherheiten gemäss Art. 104 Abs. 1 Bst e und f | Wertabschläge für Effektenfonds |
 |---|---|---|---|---|---|---|
 | n.a. | n.a. | 0 | n.a. | n.a. | 15 | Wertabschlag, der auf die investierten Vermögenswerte anwendbar ist (gewichteter Durchschnitt) |
 | 1 oder 2 bzw. 1 für kurzfristige Schuldverschrei-bungen | ≤ 1 Jahr | n.a. | 0,5 | 1 | n.a. |  |
@@ -1935,58 +2101,74 @@ Anhang 5
 - 2.4.5 die Genauigkeit und Angemessenheit der Volatilitätsannahmen.
 
 [^1]: SR 958.1
-[^2]: SR 952.03
-[^3]: Fassung gemäss Anhang 1 Ziff. II 14 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
-[^4]: SR 173.110
-[^5]: Ausdruck gemäss Anhang 1 Ziff. II 14 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^6]: SR 956.1
-[^7]: SR 952.03
-[^8]: Fassung gemäss Beilage Ziff. 2 der V vom 11. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 1725).
-[^9]: SR 952.03
-[^10]: SR 952.03
-[^11]: Fassung gemäss Beilage Ziff. 2 der V vom 11. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 1725).
+[^2]: Fassung gemäss Ziff. I 10 der V vom 18. Juni 2021 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 400).
+[^3]: Eingefügt durch Ziff. I 10 der V vom 18. Juni 2021 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 400).
+[^4]: Eingefügt durch Ziff. I 10 der V vom 18. Juni 2021 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 400).
+[^5]: Fassung gemäss Ziff. I 10 der V vom 18. Juni 2021 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 400).
+[^6]: Eingefügt durch Ziff. I 10 der V vom 18. Juni 2021 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 400).
+[^7]: Eingefügt durch Ziff. I 10 der V vom 18. Juni 2021 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 400).
+[^8]: Eingefügt durch Ziff. I 10 der V vom 18. Juni 2021 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 400).
+[^9]: Fassung gemäss Ziff. I 10 der V vom 18. Juni 2021 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 400).
+[^10]: Fassung gemäss Ziff. I 10 der V vom 18. Juni 2021 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 400).
+[^11]: Eingefügt durch Ziff. I 10 der V vom 18. Juni 2021 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 400).
 [^12]: SR 952.03
-[^13]: Fassung gemäss Ziff. I der V vom 5. Juli 2017, in Kraft seit 1. Aug. 2017 (AS 2017 3715).
-[^14]: Eingefügt durch Ziff. I der V vom 5. Juli 2017, in Kraft seit 1. Aug. 2017 (AS 2017 3715).
-[^15]: SR 221.432
-[^16]: Fassung gemäss Ziff. I der V vom 5. Juli 2017, in Kraft seit 1. Aug. 2017 (AS 2017 3715).
-[^17]: Eingefügt durch Ziff. I der V vom 5. Juli 2017, in Kraft seit 1. Aug. 2017 (AS 2017 3715).
-[^18]: Eingefügt durch Ziff. I der V vom 5. Juli 2017, in Kraft seit 1. Aug. 2017 (AS 2017 3715).
-[^19]: Fassung gemäss Ziff. I der V vom 5. Juli 2017, in Kraft seit 1. Aug. 2017 (AS 2017 3715).
-[^20]: Eingefügt durch Ziff. I der V vom 5. Juli 2017, in Kraft seit 1. Aug. 2017 (AS 2017 3715).
-[^21]: Fassung gemäss Ziff. I der V vom 5. Juli 2017, in Kraft seit 1. Aug. 2017 (AS 2017 3715).
+[^13]: Fassung gemäss Anhang 1 Ziff. II 14 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
+[^14]: SR 173.110
+[^15]: Ausdruck gemäss Anhang 1 Ziff. II 14 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^16]: SR 956.1
+[^17]: SR 952.03
+[^18]: Fassung gemäss Beilage Ziff. 2 der V vom 11. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 1725).
+[^19]: SR 952.03
+[^20]: SR 952.03
+[^21]: Fassung gemäss Beilage Ziff. 2 der V vom 11. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 1725).
 [^22]: SR 952.03
-[^23]: SR 961.011
-[^24]: Aufgehoben durch Ziff. I der V vom 5. Juli 2017, mit Wirkung seit 1. Aug. 2017 (AS 2017 3715).
-[^25]: SR 952.03
-[^26]: Eingefügt durch Ziff. I der V vom 5. Juli 2017, in Kraft seit 1. Aug. 2017 (AS 2017 3715).
-[^27]: SR 951.31
-[^28]: Fassung gemäss Ziff. I der V vom 5. Juli 2017, in Kraft seit 1. Aug. 2017 (AS 2017 3715).
+[^23]: Eingefügt durch Ziff. I 10 der V vom 18. Juni 2021 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 400).
+[^24]: SR 955.0
+[^25]: SR 220
+[^26]: Fassung gemäss Ziff. I der V vom 5. Juli 2017, in Kraft seit 1. Aug. 2017 (AS 2017 3715).
+[^27]: Eingefügt durch Ziff. I der V vom 5. Juli 2017, in Kraft seit 1. Aug. 2017 (AS 2017 3715).
+[^28]: SR 221.432
 [^29]: Fassung gemäss Ziff. I der V vom 5. Juli 2017, in Kraft seit 1. Aug. 2017 (AS 2017 3715).
 [^30]: Eingefügt durch Ziff. I der V vom 5. Juli 2017, in Kraft seit 1. Aug. 2017 (AS 2017 3715).
 [^31]: Eingefügt durch Ziff. I der V vom 5. Juli 2017, in Kraft seit 1. Aug. 2017 (AS 2017 3715).
-[^32]: Fassung gemäss Anhang 1 Ziff. II 14 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
-[^33]: Fassung gemäss Anhang 1 Ziff. II 14 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
-[^34]: SR 220
+[^32]: Fassung gemäss Ziff. I der V vom 5. Juli 2017, in Kraft seit 1. Aug. 2017 (AS 2017 3715).
+[^33]: Eingefügt durch Ziff. I der V vom 5. Juli 2017, in Kraft seit 1. Aug. 2017 (AS 2017 3715).
+[^34]: Fassung gemäss Ziff. I der V vom 5. Juli 2017, in Kraft seit 1. Aug. 2017 (AS 2017 3715).
 [^35]: SR 952.03
-[^36]: Fassung gemäss Ziff. I der V vom 29. Juni 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2703).
-[^37]: Fassung gemäss Ziff. I der V vom 5. Juli 2017, in Kraft seit 1. Aug. 2017 (AS 2017 3715).
-[^38]: Eingefügt durch Ziff. I der V vom 5. Juli 2017, in Kraft seit 1. Aug. 2017 (AS 2017 3715).
+[^36]: SR 961.011
+[^37]: Aufgehoben durch Ziff. I der V vom 5. Juli 2017, mit Wirkung seit 1. Aug. 2017 (AS 2017 3715).
+[^38]: SR 952.03
 [^39]: Eingefügt durch Ziff. I der V vom 5. Juli 2017, in Kraft seit 1. Aug. 2017 (AS 2017 3715).
-[^40]: Fassung gemäss Ziff. I der V vom 14. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3377).
+[^40]: SR 951.31
 [^41]: Fassung gemäss Ziff. I der V vom 5. Juli 2017, in Kraft seit 1. Aug. 2017 (AS 2017 3715).
-[^42]: Eingefügt durch Anhang 1 Ziff. II 14 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
-[^43]: Fassung gemäss Anhang 1 Ziff. II 14 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
-[^44]: Fassung gemäss Ziff. I der V vom 5. Juli 2017, in Kraft seit 1. Aug. 2017 (AS 2017 3715).
-[^45]: Eingefügt durch Ziff. I der V vom 5. Juli 2017, in Kraft seit 1. Aug. 2017 (AS 2017 3715).
-[^46]: Fassung gemäss Ziff. I der V vom 5. Juli 2017, in Kraft seit 1. Aug. 2017 (AS 2017 3715).
-[^47]: SR 831.40
-[^48]: Fassung gemäss Ziff. I der V des EDI vom 4. Sept. 2020, in Kraft seit 1. Okt. 2020 (AS 2020 3801).
-[^49]: Die Änderungen können unter AS 2015 5413 konsultiert werden.
-[^50]: Feld «Ebene der Meldung» weist den Wert «T» auf
-[^51]: Feld «Ebene der Meldung» weist den Wert «P» auf
-[^52]: SR 952.0
-[^53]: SR 954.1
-[^54]: SR 961.01
-[^55]: SR 831.10
-[^56]: SR 952.03
+[^42]: Fassung gemäss Ziff. I der V vom 5. Juli 2017, in Kraft seit 1. Aug. 2017 (AS 2017 3715).
+[^43]: Eingefügt durch Ziff. I der V vom 5. Juli 2017, in Kraft seit 1. Aug. 2017 (AS 2017 3715).
+[^44]: Eingefügt durch Ziff. I der V vom 5. Juli 2017, in Kraft seit 1. Aug. 2017 (AS 2017 3715).
+[^45]: Fassung gemäss Anhang 1 Ziff. II 14 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
+[^46]: Fassung gemäss Anhang 1 Ziff. II 14 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
+[^47]: SR 220
+[^48]: Fassung gemäss Ziff. I 10 der V vom 18. Juni 2021 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 400).
+[^49]: Fassung gemäss Ziff. I 10 der V vom 18. Juni 2021 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 400).
+[^50]: Fassung gemäss Ziff. I 10 der V vom 18. Juni 2021 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 400).
+[^51]: SR 952.03
+[^52]: Fassung gemäss Ziff. I der V vom 29. Juni 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2703).
+[^53]: Fassung gemäss Ziff. I der V vom 5. Juli 2017, in Kraft seit 1. Aug. 2017 (AS 2017 3715).
+[^54]: Eingefügt durch Ziff. I der V vom 5. Juli 2017, in Kraft seit 1. Aug. 2017 (AS 2017 3715).
+[^55]: Eingefügt durch Ziff. I der V vom 5. Juli 2017, in Kraft seit 1. Aug. 2017 (AS 2017 3715).
+[^56]: Fassung gemäss Ziff. I der V vom 14. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3377).
+[^57]: Fassung gemäss Ziff. I der V vom 5. Juli 2017, in Kraft seit 1. Aug. 2017 (AS 2017 3715).
+[^58]: Eingefügt durch Anhang 1 Ziff. II 14 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
+[^59]: Fassung gemäss Anhang 1 Ziff. II 14 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
+[^60]: Fassung gemäss Ziff. I der V vom 5. Juli 2017, in Kraft seit 1. Aug. 2017 (AS 2017 3715).
+[^61]: Eingefügt durch Ziff. I der V vom 5. Juli 2017 (AS 2017 3715). Fassung gemäss Ziff. I 10 der V vom 18. Juni 2021 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 400).
+[^62]: Fassung gemäss Ziff. I der V vom 5. Juli 2017, in Kraft seit 1. Aug. 2017 (AS 2017 3715).
+[^63]: SR 831.40
+[^64]: Fassung gemäss Ziff. I der V des EDI vom 4. Sept. 2020, in Kraft seit 1. Okt. 2020 (AS 2020 3801).
+[^65]: Die Änderungen können unter AS 2015 5413 konsultiert werden.
+[^66]: Feld «Ebene der Meldung» weist den Wert «T» auf
+[^67]: Feld «Ebene der Meldung» weist den Wert «P» auf
+[^68]: SR 952.0
+[^69]: SR 954.1
+[^70]: SR 961.01
+[^71]: SR 831.10
+[^72]: SR 952.03
