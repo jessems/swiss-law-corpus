@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "641.11"
 title: "Verordnung für den Kindergarten und die Primarschule"
 lang: "de"
-version: "2021-04-01"
-source: "https://www.lexfind.ch/tolv/200841/de"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/207886/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2057"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 für den Kindergarten und die Primarschule
-Vom 13. Mai 2003 (Stand 1. April 2021)
+Vom 13. Mai 2003 (Stand 1. August 2021)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
@@ -270,10 +270,9 @@ Erziehungsberechtigten davon schriftlich Kenntnis.
 
 GS 34.0947
 
-6
-
 641.11
 
+6
 3
 
 Erziehungsberechtigte, deren Kinder eine Privatschule besuchen, richten eine
@@ -295,11 +294,8 @@ Gesuch für einen vorzeitigen Übertritt ihres Kindes in die Primarschule. *
 Ablehnende Entscheide eröffnet die Schulleitung der Primarschule den Erziehungsberechtigten schriftlich und versehen mit einer Rechtsmittelbelehrung.
 § 15 *
 
-Zuweisung in die Einführungsklasse ohne Einwilligung der Erziehungsberechtigten.
-1
-Erziehungsberechtigte, deren Kind ohne ihr Einverständnis allenfalls aufgrund
-einer Begutachtung des Schulpsychologischen Dienstes der Einführungsklasse
-zugewiesen wird, erhalten von der Schulleitung der Primarschule einen schriftlich begründeten Entscheid mit einer Rechtsmittelbelehrung.
+…
+
 § 16 *
 Schulbesuch am Tagesaufenthaltsort
 1
@@ -313,8 +309,16 @@ Gesetzes über die familienergänzende Kinderbetreuung vom
 *
 b.
 das Kind während mindestens der Hälfte einer Arbeitswoche in der Tagesaufenthaltsgemeinde von einer verantwortlichen Person oder Einrichtung betreut wird,
-c. * die externe Tagesbetreuung der Vereinbarkeit von Familie und Beruf
+*
+c.
+die externe Tagesbetreuung der Vereinbarkeit von Familie und Beruf
 dient und
+*
+d.
+die Aufnahme des Kindes nicht die Bildung einer zusätzlichen Klasse erfordert.
+3
+Der Gemeinderat der Wohnortgemeinde informiert umgehend die Schulleitung der Tagesaufenthaltsgemeinde, sofern in der Wohnortgemeinde oder am
+Schulort kein Angebot gemäss Abs. 2 Bst. a zur Verfügung steht. *
 1) SGS 852
 
 * Änderungstabellen am Schluss des Erlasses
@@ -325,13 +329,8 @@ GS 34.0947
 
 641.11
 
-d. *
-
-die Aufnahme des Kindes nicht die Bildung einer zusätzlichen Klasse erfordert.
-3
-Der Gemeinderat der Wohnortgemeinde informiert umgehend die Schulleitung der Tagesaufenthaltsgemeinde, sofern in der Wohnortgemeinde oder am
-Schulort kein Angebot gemäss Abs. 2 Bst. a zur Verfügung steht. *
 4
+
 Der Gemeinderat klärt gegebenfalls die Bedingungen gemäss Abs. 2 Bst. b–d
 ab. *
 5
@@ -370,14 +369,6 @@ jährliches Kostendach für die gesamte Primarstufe CHF 100'000.–.
 Die Kosten im Vorjahr werden nach Massgabe der Einwohnerzahl auf die
 Gemeinden verteilt.
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0947
-
-8
-
-641.11
-
 4 Klassenbildung
 4.1 Allgemeine Bestimmungen
 § 17
@@ -387,16 +378,24 @@ In Einwohnergemeinden mit mehreren Kindergärten oder Primarschulhäusern
 gilt in der Regel das Quartier als Einzugsgebiet.
 2
 Bei der Bildung von Kleinklassen gilt die ganze Gemeinde als Einzugsgebiet.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0947
+
+641.11
+
+8
+
 § 18
 Bildung von Parallelklassen
 1
 Bei der Bildung von Parallelklassen ist diejenige Klassenzahl massgeblich,
 die bei der Berechnung die kleinste Differenz zur Richtzahl ergibt.
-§ 19
-Kleinklassen
-1
-Eine Kleinklasse darf nur gebildet werden, wenn sie von Anfang an ohne
-Doppelzählungen mindestens 6 Schülerinnen und Schüler aufweist.
+§ 19 *
+
+…
+
 § 20
 Doppelzählung fremdsprachiger Schülerinnen und Schüler
 1
@@ -421,15 +420,6 @@ Berücksichtigung von Schülerinnen und Schülern der Einführungsklassen
 Die voraussichtliche Zahl der Schülerinnen und Schüler, die nach dem 2. Jahr
 der Einführungsklasse in die 2. Primarklasse eintreten werden, kann bei der
 Bildung der 1. Klassen berücksichtigt werden.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0947
-
-9
-
-641.11
-
 § 21
 Verfahren, Zuständigkeiten
 1
@@ -439,6 +429,15 @@ Die Schulleitung unterbreitet dem Schulrat den Klassenbildungsplan zur Genehmigu
 Volksschulen auf Antrag des Schulrats. *
 3
 ... *
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0947
+
+9
+
+641.11
+
 4.2 Kindergarten
 § 22
 Altersgemischte Klassen
@@ -460,12 +459,9 @@ Kurs oder Abteilung. *
 Sinkt die Klassengrösse bei einstufigen Klassen auf 13 Schülerinnen und
 Schüler oder darunter, ist eine Pensenreduktion vorzunehmen.
 3
-Sinkt die Klassengrösse bei einstufigen Einführungs- oder Kleinklassen auf 7
-Schülerinnen und Schüler, ist eine Pensenreduktion vorzunehmen. *
+…*
 4
-In Einführungs- und Kleinklassen beträgt die maximale Abteilungsgrösse im
-Textilen und im Technischen Gestalten sowie im Musikalischen Grundkurs
-9 Schülerinnen und Schüler. *
+…*
 § 25
 Mehrjahrgangsklassen
 1
@@ -477,22 +473,15 @@ b. * 21–40 Schülerinnen und Schüler
 2 Klassen;
 c. * 41–60 Schülerinnen und Schüler
 3 Klassen;
-*
-d.
-61–80 Schülerinnen und Schüler
+d. * 61–80 Schülerinnen und Schüler
 4 Klassen;
 e. * 81–100 Schülerinnen und Schüler
 5 Klassen;
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0947
-
-641.11
-
-10
 f. * 101 und mehr Schülerinnen und Schüler
+6 Klassen.
 2
-... *
+*
+...
 3
 ... *
 3 bis
@@ -500,8 +489,13 @@ f. * 101 und mehr Schülerinnen und Schüler
 4
 …*
 
-6 Klassen.
+* Änderungstabellen am Schluss des Erlasses
 
+GS 34.0947
+
+641.11
+
+10
 5 Unterrichtsorganisation *
 5.1 Allgemeine Bestimmungen *
 § 26 *
@@ -541,24 +535,26 @@ Wöchentliche Unterrichtszeit *
 Die wöchentliche Unterrichtszeit beträgt für Schülerinnen und Schüler: *
 a. * im 1. Kindergartenjahr
 22–23 Lektionen;
-b. * im 2. Kindergartenjahr
+*
+b.
+im 2. Kindergartenjahr
 22,5–25 Lektionen.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0947
-
-11
-
-641.11
-
 2
-
 Falls die Schülerinnen und Schüler die freiwillige Eingangslektion ganz oder
 teilweise besuchen, erhöht sich ihre wöchentliche Unterrichtszeit: *
 a. * im 1. Kindergartenjahr
 auf bis 26 Lektionen;
 b. * im 2. Kindergartenjahr
 auf bis 28 Lektionen.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0947
+
+641.11
+
+11
+
 § 31 *
 Lektionendeputat *
 1
@@ -615,16 +611,7 @@ d.
 e.
 6-stufige Klassen
 5 Lektionen.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0947
-
-641.11
-
-12
 4
-
 Falls der kirchliche Religionsunterricht ausserhalb des regulären Stundenplans erteilt wird, kann die Schulleitung beim Schulrat für mehrstufige Primarund Kleinklassen folgende Zusatzlektionen beantragen:
 a.
 mehrstufige Klassen mit 1 Fremdsprache
@@ -636,192 +623,78 @@ mehrstufige Klassen mit 2 Fremdsprachen
 
 …
 
-§ 34 *
-
-…
-
-6 Spezielle Förderung
-6.1 Abklärung
-§ 35
-Fachstellen
-1
-Im Rahmen der Speziellen Förderung führen folgende Fachstellen Abklärungen durch:
-a.
-der Schulpsychologische Dienst;
-b.
-der Kinder- und Jugendpsychiatrische Dienst;
-c.
-die Logopädischen Dienste;
-d.
-die Vorschulheilpädagogischen Dienste.
-§ 36
-Unentgeltlichkeit
-1
-Unentgeltlich sind:
-a.
-die Abklärungen und Beratungen des Schulpsychologischen Dienstes;
-b.
-die Abklärungen und Beratungen des Kinder- und Jugendpsychiatrischen
-Dienstes, soweit sie Schulfragen betreffen;
-c.
-die Abklärungen, Beratungen und die entsprechenden Massnahmen der
-logopädischen und vorschulheilpädagogischen Dienste.
-6.2 Kleinklassen, Integrative Schulungsform
-§ 37
-Einführungsklasse
-1
-Die Einführungsklasse bereitet Schülerinnen und Schüler während 2 Schuljahren auf den Übertritt in die 2. Klasse der Primarschule vor.
-2
-Sie wird in der Regel als altersgemischte Kleinklasse geführt.
-3
-Der Besuch der Einführungsklasse zählt als 1 Schuljahr.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0947
 
 641.11
 
-13
+12
+§ 34 *
 
-§ 38
-Kleinklasse
-1
-Der Kleinklassenunterricht im Kindergarten besteht in der Regel aus einer
-heilpädagogischen Förderung an 1 oder mehreren Halbtagen pro Schulwoche.
-2
-Die Kleinklassen an der Primarschule werden in der Regel als altersgemischte Lerngruppen für die 2. und 3. sowie für die 4. und 5. Klasse geführt.
-§ 39
-Integrative Schulungsform in der Primarschule *
-1
-Werden Schülerinnen und Schüler anstatt in einer Kleinklasse im Rahmen
-der Integrativen Schulungsform heilpädagogisch gefördert, so stehen dafür folgende Zusatzlektionen zur Verfügung:
-a.
-bei 1 oder 2 geförderten Schülerinnen und Schülern in einer Klasse 4–6
-Lektionen;
-b.
-für jede weitere geförderte Schülerin und jeden weiteren geförderten
-Schüler in einer Klasse 2 Lektionen.
-6.3 Förderunterricht
-§ 40
+…
 
-Förderunterricht im schriftsprachlichen und mathematischen
-Bereich
-1
-Der Förderunterricht für Schülerinnen und Schüler mit besonderen Bedürfnissen im schriftsprachlichen und/oder mathematischen Bereich (ehemals Legasthenie und Dyskalkulie) findet in der Regel in einer Gruppe von 2 bis 4 Kindern statt.
-2
-Die Aufnahme des Förderunterrichts setzt eine fachliche Abklärung voraus.
-Für die Abklärung und die Aufnahme des Förderunterrichts ist das Einver ständnis der Erziehungsberechtigten nötig.
-3
-In besonderen Fällen kann die Schulleitung auf Antrag einer Fachstelle Einzelförderung bewilligen.
-4
-Die Bildungs-, Kultur- und Sportdirektion kann die Gesamtzahl der Lektionen
-nach oben begrenzen.
+6 Massnahmen zur kulturellen Identität *
+6.1 … *
+§ 35 *
+
+…
+
+§ 36 *
+
+…
+
+6.2 … *
+§ 37 *
+
+…
+
+§ 38 *
+
+…
+
+§ 39 *
+
+…*
+
+6.3 … *
+§ 40 *
+
+…
+
 § 41 *
 
 …
 
 § 42 *
 
-Förderung besonderer kognitiver, musischer oder sportlicher
-Leistungsfähigkeit
-1
-Bei vermuteter besonderer Leistungsfähigkeit von Primarschülerinnen und
-Primarschülern im kognitiven oder musischen Bereich richten die Erziehungsberechtigten ein Gesuch um Abklärung an die Schulleitung, welche das Gesuch nach ihrer Zustimmung an das Amt für Volksschulen weiter leitet.
+…
+
+6.4 … *
+§ 43 *
+
+…
+
+§ 44 *
+
+…
+
+§ 45 *
+
+…
+
+§ 46 *
+
+…
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0947
 
-641.11
-
-14
-2
-
-Das Amt für Volksschulen bestimmt im Einzelfall eine Fachperson oder eine
-Fachstelle mit speziellen Kenntnissen, die mit der Abklärung beauftragt wird.
-Die Kosten der Abklärung trägt der Kanton.
-3
-Bei durch das Amt für Volksschulen bestätigter Leistungsfähigkeit richten die
-Erziehungsberechtigten ein Gesuch für eine besondere Form des Schulbesuchs an die zuständige Schulleitung, die für eine allfällige Kostengutsprache
-des Gemeinderates besorgt ist.
-4
-Das Amt für Volksschulen kann zusätzlich Lektionen für die gruppenweise
-Förderung von Kindern mit besonders kognitiven Leistungsfähigkeiten bewilligen, sofern die Kostengutsprache des Gemeinderates vorliegt.
-5
-Für die Förderung von Schülerinnen und Schülern mit einer besonderen
-sportlichen Leistungsfähigkeit finden die Bestimmungen der Verordnung vom
-31. August 20041) über die Förderung von sportbegabten Jugendlichen Anwendung.
-6.4 Integration von fremdsprachigen Schülerinnen und Schülern
-§ 43
-Grundsatz
-1
-Neu zugezogene fremdsprachige Schülerinnen und Schüler werden in der
-Regel in die ihrem Jahrgang entsprechende Klasse aufgenommen.
-2
-Schülerinnen und Schüler mit ungenügenden oder fehlenden Deutschkenntnissen haben, unabhängig vom Zeitpunkt ihres Zuzugs ins deutsche Sprachgebiet, Anspruch auf den Besuch eines Förderangebotes für Fremdsprachige.
-3
-Die Schulleitung entscheidet über die Aufnahme in einen Kurs in Deutsch als
-Zweitsprache, in einen Intensivkurs in Deutsch oder in eine Integrationsklasse.
-§ 44
-Kurse in Deutsch als Zweitsprache
-1
-Fremdsprachige Schülerinnen und Schüler mit ungenügenden Deutschkenntnissen besuchen im Kindergarten und an der Primarschule Kurse in Deutsch
-als Zweitsprache, welche in Gruppen von 2 bis 6 Schülerinnen und Schülern
-durchgeführt werden.
-2
-Die Schulleitung kann im Einzelfall Einzelunterricht bewilligen.
-3
-Die Kurse können im Kindergarten während 2 und anschliessend an der Primarschule während 3 weiterer Schuljahre besucht werden.
-4
-Pro Kurs stehen pro Schulwoche 2 Lektionen zur Verfügung.
-
-1) SGS 640.51
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0947
-
-15
+13
 
 641.11
 
-§ 45
-Intensivkurs in Deutsch als Zweitsprache
-1
-Fremdsprachige Schülerinnen und Schüler ohne Deutschkenntnisse besuchen im Kindergarten und an der Primarschule einen Intensivkurs in Deutsch,
-der in Gruppen von 2 bis 4 Schülerinnen und Schülern erteilt wird. Die Schulleitung kann im Einzelfall Einzelunterricht bewilligen.
-2
-Der Intensivkurs umfasst pro Schulwoche:
-a.
-im Kindergarten
-4 Lektionen;
-b.
-in der 1. und 2. Klasse der Primarschule
-4 bis 6 Lektionen;
-c.
-in der 3. bis 5. Klasse der Primarschule
-4 bis 8 Lektionen.
-3
-Er dauert längstens 1 Jahr.
-4
-Im Anschluss an den Intensivkurs können die Schülerinnen und Schüler wäh rend 3 Schuljahren Kurse in Deutsch als Zweitsprache besuchen.
-§ 46
-Integrationsklassen an der Primarschule
-1
-An der Primarschule können für Schülerinnen und Schüler ohne Deutschkenntnisse in Form von Kleinklassen Integrationsklassen gebildet werden.
-2
-Der Besuch einer Integrationsklasse dauert in der Regel 1 Jahr. Ein Eintritt ist
-jederzeit möglich.
-3
-Die Schülerinnen und Schüler von Integrationsklassen nehmen entsprechend
-ihren Fähigkeiten am Unterricht anderer Klassen ihrer Schule teil.
-4
-Nach Abschluss der Integrationsklasse können die betreffenden Schülerinnen
-und Schüler für maximal 3 weitere Schuljahre Kurse in Deutsch als Zweitsprache besuchen.
-5
-Schulstufenübergreifende Modelle zusammen mit der Sekundarschule sind
-möglich.
 § 47
 Kurse zur Vermittlung heimatlicher Sprache und Kultur
 1
@@ -836,14 +709,6 @@ Lehrbeauftragte, welche Kurse zur Vermittlung heimatlicher Sprache und Kultur er
 Stimme teilnehmen.
 4
 ... *
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0947
-
-16
-
-641.11
 
 7 Aufgaben der Schulen
 7.1 Schulprogramm
@@ -879,6 +744,15 @@ k. * die Massnahmen zur Förderung einer geschlechtergerechten Pädagogik
 und der Gleichstellung der Geschlechter;
 l. * das Medienkonzept unter Vorbehalt der Budgetgenehmigung der
 Gemeinde.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0947
+
+14
+
+641.11
+
 7.2 Interne Evaluation
 § 49
 Zielsetzung
@@ -896,15 +770,6 @@ c.
 die im Unterricht erzielten Schulleistungen der Schülerinnen und Schüler;
 d.
 die Arbeit der Schulleitung.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0947
-
-17
-
-641.11
-
 § 51
 Durchführung
 1
@@ -934,6 +799,15 @@ Schule;
 d.
 die Beschaffung von Steuerungswissen für die Weiterentwicklung des
 kantonalen Bildungssystems.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0947
+
+15
+
+641.11
+
 § 53
 Inhalt
 1
@@ -953,15 +827,6 @@ f.
 die Verwendung der finanziellen Mittel;
 g.
 die Integration der Genderthematik als Querschnittsaufgabe.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0947
-
-18
-
-641.11
-
 § 54
 Durchführung
 1
@@ -988,7 +853,16 @@ Für die Bewilligung von Beurlaubungen sind zuständig:
 a.
 bis zu 1 Tag
 die Klassenlehrerin oder der Klassenlehrer;
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0947
+
+16
+
+641.11
+
 b.
+
 ab 1 Tag bis zu 2 Wochen sowie bei der Verlängerung von
 Wochenenden oder Ferien
 die Schulleitung;
@@ -1004,15 +878,6 @@ Dispensation vom Unterricht
 Schülerinnen und Schüler können aus triftigen Gründen vom Besuch einzelner Bildungsbereiche sowie vom Schulbesuch an einzelnen Wochentagen dispensiert werden.
 2
 Über die Dispensation entscheidet die Schulleitung auf Gesuch der Erziehungsberechtigten.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0947
-
-19
-
-641.11
-
 8.2 Erziehungsberechtigte
 § 57
 Unterrichtsbesuche
@@ -1035,6 +900,15 @@ Zusammensetzung des Lehrerinnen- und Lehrerkonvents
 Der Lehrerinnen- und Lehrerkonvent setzt sich aus allen an der Schule angestellten Lehrerinnen und Lehrern zusammen.
 2
 Religionslehrerinnen und -lehrer sowie Lehrbeauftragte, welche Kurse in heimatlicher Sprache und Kultur erteilen, nehmen an den Sitzungen des Lehrerinnen- und Lehrerkonvents mit beratender Stimme teil.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0947
+
+17
+
+641.11
+
 § 61
 Aufgaben des Lehrerinnen- und Lehrerkonvents
 1
@@ -1058,22 +932,12 @@ a.
 die Teilnahme und das Stimm- und Wahlrecht seiner Mitglieder;
 b.
 weitere Rechte und Pflichten der Mitglieder;
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0947
-
-20
-
-641.11
-
 c.
-d.
-
 die Leitung und das Protokoll;
+d.
 den allfälligen Beizug weiterer Personen, insbesondere des nichtunterrichtenden Schulpersonals;
-die Wahl der Lehrerinnen- und Lehrervertretung im Schulrat.
-
 e.
+die Wahl der Lehrerinnen- und Lehrervertretung im Schulrat.
 
 9 Leitung und Aufsicht
 9.1 Schulleitung
@@ -1098,7 +962,16 @@ zusammen.
 Die Schulleitungen sind gegenüber den Lehrerinnen und Lehrern und dem
 nicht unterrichtenden Schulpersonal in personellen, organisatorischen und
 administrativen Fragen weisungsbefugt.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0947
+
+18
+
+641.11
+
 3
+
 Sie sind gegenüber ihren übergeordneten Behörden und Stellen in Angelegenheiten ihrer Schulen auskunftspflichtig.
 § 64
 Organisation, Zusammensetzung, Konstituierung
@@ -1113,15 +986,6 @@ Bei einer mehrköpfigen Schulleitung bestimmt der Schulrat deren Vorsitz
 …*
 4
 Im Übrigen konstituiert sich die Schulleitung selbst.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0947
-
-21
-
-641.11
-
 § 65
 Pflichtenheft
 1
@@ -1149,6 +1013,7 @@ Sie setzt im Auftrag des Schulrates die Ergebnisse der internen und externen Eva
 i.
 Sie zieht bei Bedarf Fachpersonen und ausgebildete Mentorinnen und
 Mentoren bei.
+ibis. * Sie bewilligt Massnahmen der Speziellen Förderung in ihrem Zuständigkeitsbereich.
 j.
 Sie bewilligt Reisen, Lager, Schulverlegungen und weiteren Spezialunterricht.
 k.
@@ -1157,7 +1022,18 @@ in Schulfragen.
 l.
 Sie sorgt zusammen mit den zuständigen Fachstellen für die Integration
 von Schülerinnen und Schülern mit Beeinträchtigungen und Behinderungen.
-m. Sie kann Schülerinnen und Schüler bei ausserordentlichen Ereignissen
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0947
+
+19
+
+641.11
+
+m.
+
+Sie kann Schülerinnen und Schüler bei ausserordentlichen Ereignissen
 und Anlässen beurlauben.
 n.
 Sie sorgt in Absprache mit dem Lehrerinnen- und Lehrerkonvent für eine
@@ -1173,19 +1049,9 @@ Sie leitet das Sekretariat der Schule.
 r.
 Sie beantragt dem Schulrat die Ermahnung oder das Aussprechen einer
 Busse gegenüber den Erziehungsberechtigten.
-*
-s.
-Sie gewährleistet die Kooperation der Schule mit dem Schulsozialdienst.
+s. * Sie gewährleistet die Kooperation der Schule mit dem Schulsozialdienst.
 2
 Der Aufgabenkatalog kann nach den Bedürfnissen der Schulen ergänzt werden.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0947
-
-22
-
-641.11
-
 § 66 *
 Schulleitungskonferenz
 1
@@ -1215,6 +1081,15 @@ b.
 Er bestimmt ein Präsidium aus maximal 3 seiner Vorstandsmitglieder.
 c.
 Er teilt seinen Mitgliedern die ihm zu Verfügung stehende Schulleitungszeit als Entlastungslektionen zu Lasten des Kantons zu.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0947
+
+20
+
+641.11
+
 9.2 Schulrat
 § 67
 Aufgaben
@@ -1232,15 +1107,6 @@ Vertretung der Lehrerinnen und Lehrer
 1
 Die Vertretung der Lehrerinnen und Lehrer im Schulrat besteht aus 1–2 Personen, die für eine Amtszeit von 2 Jahren gewählt werden. Eine Wiederwahl ist
 möglich.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0947
-
-23
-
-641.11
-
 § 69
 Unterrichtsbesuche
 1
@@ -1275,7 +1141,16 @@ die Antragsstellung zu Lehrmitteln und Lehrplänen zu Handen des Bildungsrates;
 h.
 die Koordination der Inhalte der Schulfächer, der fachübergreifenden
 Themen und der überfachlichen Kompetenzen;
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0947
+
+21
+
+641.11
+
 i.
+
 die Koordination der kantonalen Leistungstests (Checks) und die Durchführung der Übertrittsprüfung;
 j.
 die Sicherstellung von Betreuungsangeboten für befristete Schulausschlüsse von Schülerinnen und Schülern, insbesondere TimeOut;
@@ -1287,19 +1162,8 @@ m. die Kontrolle der Einhaltung von den kantonalen Regelungen;
 n.
 den Erlass von Reglementen für die Schulen nach Rücksprache mit dem
 Schulträger;
-o.
-die Steuerung, Bedarfsplanung und Qualitätsentwicklung der Speziellen
-Förderung;
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0947
-
-24
-
-641.11
-
+o. * …
 p.
-
 die Festlegung der Leitungszeit der Schulleitungen und deren Überprüfung alle 2 Jahre.
 3
 Über Ausnahmen in Bezug auf Regelungen in dieser Verordnung entscheidet
@@ -1331,7 +1195,17 @@ seelische oder geistige Gesundheit der Schülerinnen und Schüler gefährden, de
 i.
 Antrag an die Schulleitung auf Versetzung einer Schülerin oder eines
 Schülers.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0947
+
+22
+
+641.11
+
 2
+
 Eingezogene Gegenstände sind nach dem Ende des Vormittagsunterrichts,
 spätestens nach dem Ende des Nachmittagsunterrichtes der Schülerin oder
 dem Schüler zurückzugeben. Die weitere Behandlung gefährlicher Gegenstände besprechen die Lehrerinnen und Lehrer mit der Schulleitung.
@@ -1350,14 +1224,6 @@ Versetzung in eine andere Klasse;
 d. * Androhung des Antrages an den Schulrat auf Schulausschluss bis zu 8
 Wochen für Schülerinnen und Schüler der Primarschule mit gleichzeitiger
 Information der Kindes- und Erwachsenenschutzbehörde.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0947
-
-25
-
-641.11
-
 § 72a * Massnahmen des Schulrates
 1
 Der Schulrat kann auf Antrag der Schulleitung für Schülerinnen und Schüler
@@ -1384,6 +1250,14 @@ Die Disziplinarmassnahmen gegenüber Schülerinnen und Schülern sollen erzieher
 2
 Art und Dauer der Massnahme werden nach dem Verschulden der Schülerin
 oder des Schülers, nach den Umständen des Falles und nach der Beeinträchtigung des Schulbetriebs festgesetzt.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0947
+
+641.11
+
+23
+
 § 72c * Rechtliches Gehör
 1
 Jede Schülerin und jeder Schüler, gegen die oder den eine Massnahme gemäss § 71 Abs. 1 Bst. d–h, § 72 und § 72a vorgesehen ist, hat Anspruch darauf, vorher angehört zu werden. Die Anhörung erfolgt in der Regel mündlich.
@@ -1398,30 +1272,17 @@ Aufhebung bisherigen Rechts
 Mit dieser Verordnung werden aufgehoben:
 a.
 Verordnung vom 22. Februar 20001) über die Ausrichtung von Staatsbeiträgen an die Kosten des Privatschulbesuchs;
-1) GS 33.1153
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0947
-
-26
-
-641.11
-
 b.
-
 Schulordnung vom 4. Dezember 19842) für die Volksschulen und IVSonderschulen;
+c.
 Reglement vom 14. März 2000 3) über die Bildung von Klassen, Kursen
 und Abteilungen an den Volksschulen (Klassenbildungsreglement);
-Verordnung vom 3. Juli 19734) über die Behandlung von Sprachgebrechen;
-Reglement vom 6. Januar 19395) betreffend die Lehrvikariate;
-Regierungsratverordnung vom 8. Mai 19846) über die Pflichten und Rechte der Kindergarteninspektorin.
-
-c.
 d.
+Verordnung vom 3. Juli 19734) über die Behandlung von Sprachgebrechen;
 e.
+Reglement vom 6. Januar 19395) betreffend die Lehrvikariate;
 f.
-
+Regierungsratverordnung vom 8. Mai 19846) über die Pflichten und Rechte der Kindergarteninspektorin.
 § 73a * Übergangsbestimmung zur Änderung vom 16. August 2011
 1
 Für das Schuljahr 2011/2012 gelten die §§ 8, 9, 13 und 31 in der Fassung
@@ -1437,7 +1298,34 @@ im Schuljahr 2012/13 in der 4. und 5. Klasse
 b.
 im Schuljahr 2013/14 in der 5. Klasse
 26–27 Lektionen.
+1)
+2)
+3)
+4)
+5)
+6)
+7)
+8)
+
+GS 33.1153
+GS 28.776
+GS 33.1187
+GS 25.157
+GS 18.281
+GS 28.547
+GS 34.947
+GS 35.857
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0947
+
+24
+
+641.11
+
 2
+
 An Primarschulen (inkl. Kleinklassen) ohne umfassende Blockzeiten beträgt
 die
 wöchentliche Unterrichtszeit ohne Religionsunterricht:
@@ -1460,29 +1348,13 @@ Inkrafttreten
 1
 Diese Verordnung tritt am 1. August 2003 in Kraft.
 
-2)
-3)
-4)
-5)
-6)
-7)
-8)
-
-GS 28.776
-GS 33.1187
-GS 25.157
-GS 18.281
-GS 28.547
-GS 34.947
-GS 35.857
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0947
 
 641.11
 
-27
+25
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -1881,7 +1753,7 @@ GS 34.0947
 
 641.11
 
-28
+26
 Beschluss
 
 Inkraft seit
@@ -2308,7 +2180,7 @@ GS 34.0947
 
 641.11
 
-29
+27
 Beschluss
 
 Inkraft seit
@@ -2735,7 +2607,7 @@ GS 34.0947
 
 641.11
 
-30
+28
 Beschluss
 
 Inkraft seit
@@ -3162,7 +3034,7 @@ GS 34.0947
 
 641.11
 
-31
+29
 Beschluss
 
 Inkraft seit
@@ -3183,13 +3055,233 @@ eingefügt
 
 GS 2021.036
 
+22.06.2021
+
+01.08.2021
+
+§ 15
+
+aufgehoben
+
+GS 2021.058
+
+22.06.2021
+
+01.08.2021
+
+§ 19
+
+aufgehoben
+
+GS 2021.058
+
+22.06.2021
+
+01.08.2021
+
+§ 24 Abs. 3
+
+aufgehoben
+
+GS 2021.058
+
+22.06.2021
+
+01.08.2021
+
+§ 24 Abs. 4
+
+aufgehoben
+
+GS 2021.058
+
+22.06.2021
+
+01.08.2021
+
+Titel 6
+
+geändert
+
+GS 2021.058
+
+22.06.2021
+
+01.08.2021
+
+Titel 6.1
+
+aufgehoben
+
+GS 2021.058
+
+22.06.2021
+
+01.08.2021
+
+§ 35
+
+aufgehoben
+
+GS 2021.058
+
+22.06.2021
+
+01.08.2021
+
+§ 36
+
+aufgehoben
+
+GS 2021.058
+
+22.06.2021
+
+01.08.2021
+
+Titel 6.2
+
+aufgehoben
+
+GS 2021.058
+
+22.06.2021
+
+01.08.2021
+
+§ 37
+
+aufgehoben
+
+GS 2021.058
+
+22.06.2021
+
+01.08.2021
+
+§ 38
+
+aufgehoben
+
+GS 2021.058
+
+22.06.2021
+
+01.08.2021
+
+§ 39
+
+aufgehoben
+
+GS 2021.058
+
+22.06.2021
+
+01.08.2021
+
+Titel 6.3
+
+aufgehoben
+
+GS 2021.058
+
+22.06.2021
+
+01.08.2021
+
+§ 40
+
+aufgehoben
+
+GS 2021.058
+
+22.06.2021
+
+01.08.2021
+
+§ 42
+
+aufgehoben
+
+GS 2021.058
+
+22.06.2021
+
+01.08.2021
+
+Titel 6.4
+
+aufgehoben
+
+GS 2021.058
+
+22.06.2021
+
+01.08.2021
+
+§ 43
+
+aufgehoben
+
+GS 2021.058
+
+22.06.2021
+
+01.08.2021
+
+§ 44
+
+aufgehoben
+
+GS 2021.058
+
+22.06.2021
+
+01.08.2021
+
+§ 45
+
+aufgehoben
+
+GS 2021.058
+
+22.06.2021
+
+01.08.2021
+
+§ 46
+
+aufgehoben
+
+GS 2021.058
+
+22.06.2021
+
+01.08.2021
+
+§ 65 Abs. 1, lit. ibis.
+
+eingefügt
+
+GS 2021.058
+
+22.06.2021
+
+01.08.2021
+
+§ 70 Abs. 2, lit. o.
+
+aufgehoben
+
+GS 2021.058
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0947
 
 641.11
 
-32
+30
 
 Änderungstabelle - Nach Artikel
 Element
@@ -3588,7 +3680,7 @@ GS 34.0947
 
 641.11
 
-33
+31
 Element
 
 Beschluss
@@ -3759,6 +3851,16 @@ totalrevidiert
 
 GS 35.857
 
+§ 15
+
+22.06.2021
+
+01.08.2021
+
+aufgehoben
+
+GS 2021.058
+
 § 16
 
 10.01.2006
@@ -3919,6 +4021,16 @@ eingefügt
 
 GS 2016.023
 
+§ 19
+
+22.06.2021
+
+01.08.2021
+
+aufgehoben
+
+GS 2021.058
+
 § 20 Abs. 3
 
 10.01.2006
@@ -3989,6 +4101,33 @@ eingefügt
 
 GS 35.857
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0947
+
+641.11
+
+32
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+§ 24 Abs. 3
+
+22.06.2021
+
+01.08.2021
+
+aufgehoben
+
+GS 2021.058
+
 § 24 Abs. 4
 
 10.01.2006
@@ -4009,22 +4148,15 @@ geändert
 
 GS 38.0192
 
-* Änderungstabellen am Schluss des Erlasses
+§ 24 Abs. 4
 
-GS 34.0947
+22.06.2021
 
-641.11
+01.08.2021
 
-34
-Element
+aufgehoben
 
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
+GS 2021.058
 
 § 25 Abs. 1
 
@@ -4396,6 +4528,23 @@ eingefügt
 
 GS 38.0192
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0947
+
+641.11
+
+33
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 30 Abs. 2
 
 18.06.2013
@@ -4435,23 +4584,6 @@ GS 38.0192
 totalrevidiert
 
 GS 37.630
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0947
-
-641.11
-
-35
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 31
 
@@ -4633,6 +4765,76 @@ geändert
 
 GS 37.661
 
+Titel 6
+
+22.06.2021
+
+01.08.2021
+
+geändert
+
+GS 2021.058
+
+Titel 6.1
+
+22.06.2021
+
+01.08.2021
+
+aufgehoben
+
+GS 2021.058
+
+§ 35
+
+22.06.2021
+
+01.08.2021
+
+aufgehoben
+
+GS 2021.058
+
+§ 36
+
+22.06.2021
+
+01.08.2021
+
+aufgehoben
+
+GS 2021.058
+
+Titel 6.2
+
+22.06.2021
+
+01.08.2021
+
+aufgehoben
+
+GS 2021.058
+
+§ 37
+
+22.06.2021
+
+01.08.2021
+
+aufgehoben
+
+GS 2021.058
+
+§ 38
+
+22.06.2021
+
+01.08.2021
+
+aufgehoben
+
+GS 2021.058
+
 § 39
 
 10.01.2006
@@ -4642,6 +4844,36 @@ GS 37.661
 Titel geändert
 
 GS 35.857
+
+§ 39
+
+22.06.2021
+
+01.08.2021
+
+aufgehoben
+
+GS 2021.058
+
+Titel 6.3
+
+22.06.2021
+
+01.08.2021
+
+aufgehoben
+
+GS 2021.058
+
+§ 40
+
+22.06.2021
+
+01.08.2021
+
+aufgehoben
+
+GS 2021.058
 
 § 41
 
@@ -4662,6 +4894,83 @@ GS 35.271
 totalrevidiert
 
 GS 35.857
+
+§ 42
+
+22.06.2021
+
+01.08.2021
+
+aufgehoben
+
+GS 2021.058
+
+Titel 6.4
+
+22.06.2021
+
+01.08.2021
+
+aufgehoben
+
+GS 2021.058
+
+§ 43
+
+22.06.2021
+
+01.08.2021
+
+aufgehoben
+
+GS 2021.058
+
+§ 44
+
+22.06.2021
+
+01.08.2021
+
+aufgehoben
+
+GS 2021.058
+
+§ 45
+
+22.06.2021
+
+01.08.2021
+
+aufgehoben
+
+GS 2021.058
+
+§ 46
+
+22.06.2021
+
+01.08.2021
+
+aufgehoben
+
+GS 2021.058
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0947
+
+641.11
+
+34
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
 
 § 47 Abs. 2
 
@@ -4713,6 +5022,16 @@ aufgehoben
 
 GS 2016.036
 
+§ 65 Abs. 1, lit. ibis.
+
+22.06.2021
+
+01.08.2021
+
+eingefügt
+
+GS 2021.058
+
 § 65 Abs. 1, lit. s.
 
 23.03.2021
@@ -4752,6 +5071,16 @@ GS 2014.073
 geändert
 
 GS 2014.073
+
+§ 70 Abs. 2, lit. o.
+
+22.06.2021
+
+01.08.2021
+
+aufgehoben
+
+GS 2021.058
 
 § 70 Abs. 3
 
@@ -4862,23 +5191,6 @@ GS 37.537
 eingefügt
 
 GS 37.630
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0947
-
-641.11
-
-36
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 73b
 
