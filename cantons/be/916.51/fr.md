@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "916.51"
 title: "Kantonale Tierseuchenverordnung"
 lang: "fr"
-version: "2021-04-01"
-source: "https://www.lexfind.ch/tolv/202022/fr"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/253652/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19650"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 cantonale sur les épizooties (OCE)
-du 03.11.1999 (état au 01.04.2021)
+du 03.11.1999 (état au 01.08.2021)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 59, alinéa 1 de la loi fédérale du 1 er juillet 1966 sur les épizooties
@@ -35,8 +35,7 @@ La présente ordonnance régit l'exécution de la législation fédérale sur le
 sous-produits animaux. *
 
 2 Police des épizooties
-Art. 2
-Office des affaires vétérinaires *
+Art. 2 Office des affaires vétérinaires *
 1
 L'Office des affaires vétérinaires exécute les dispositions régissant la lutte
 contre les épizooties, dans la mesure où les législations fédérale et cantonale
@@ -65,14 +64,12 @@ RSB 916.31
 2
 
 Il coordonne son activité d'exécution en matière de zoonoses (art. 1 er, 1er al.,
-lit. a LFE7)) avec l'Office du médecin cantonal et le Laboratoire cantonal, et en
-cas d'épizooties du gibier ou des poissons, avec les Inspections de la chasse
-et de la pêche. *
+lit. a LFE7)) avec l'Office de la santé et le Laboratoire cantonal, et en cas d'épizooties du gibier ou des poissons, avec les Inspections de la chasse et de la
+pêche. *
 3
 
 Il coordonne l'activité des organes de la police des épizooties au sens des articles 3 à 8 et définit leurs tâches dans le cadre de la LFE et de l'OFE. *
-Art. 3 *
-Vétérinaires officiels
+Art. 3 * Vétérinaires officiels
 1
 Afin d’assurer une exécution efficace, l'Office des affaires vétérinaires nomme
 le nombre requis de vétérinaires officiels, ainsi que leurs suppléants ou suppléantes. *
@@ -80,8 +77,7 @@ Art. 4–5 *
 
 …
 
-Art. 6 *
-Commissaires des ruchers
+Art. 6 * Commissaires des ruchers
 1
 L'Office des affaires vétérinaires nomme, d’entente avec les fédérations cantonales d’apiculture, le nombre requis de commissaires des ruchers régionaux.
 La partie francophone du canton constitue une région. *
@@ -89,16 +85,14 @@ La partie francophone du canton constitue une région. *
 
 Les commissaires des ruchers conseillent et soutiennent, dans leur région, le
 ou la vétérinaire cantonal(e), ainsi que les inspecteurs et inspectrices des ruchers, dans la lutte contre les épizooties des abeilles.
-Art. 7 *
-Inspecteurs et inspectrices des ruchers
+Art. 7 * Inspecteurs et inspectrices des ruchers
 1
 L'Office des affaires vétérinaires nomme le nombre d’inspecteurs ou d’inspectrices des ruchers nécessaire à une exécution efficace. *
 2
 
 Il fixe le territoire attribué aux inspecteurs ou inspectrices des ruchers par
 communes et par régions. *
-Art. 8
-Organes de police
+Art. 8 Organes de police
 1
 Les organes de police cantonaux et communaux assistent les autres organes
 de la police des épizooties dans leur fonction et leur apportent l'appui nécessaire à l'exécution des mesures.
@@ -111,22 +105,19 @@ RS 916.40
 
 916.51
 
-Art. 9
-
-Personnes, autorités et services chargés de tâches spéciales de
-la police des épizooties
+Art. 9 Personnes, autorités et services chargés de tâches spéciales de la
+police des épizooties
 1
 Si besoin est, l'Office des affaires vétérinaires peut faire appel à la collaboration de personnes, d'autorités et de services qui, en vertu de conditions particulières, peuvent accomplir des tâches spéciales pour la police des épizooties. *
 2
 
 Les organes de surveillance de la chasse et de la pêche, qui remplissent des
 tâches de police des épizooties, ont la qualité d'agents ou d'agentes fonctionnaires de la police judiciaire.
-Art. 10
-Indemnités des organes de la police des épizooties
+Art. 10 Indemnités des organes de la police des épizooties
 1
 Les vétérinaires officiels, ainsi que les vétérinaires non officiels chargés de
 tâches de la police des épizooties touchent des indemnités au sens de l'ordonnance du 19 décembre 2012 sur les barèmes des indemnités perçues pour les
-actes accomplis dans le cadre de la lutte contre les épizooties (OHE) 1) *
+actes accomplis dans le cadre de la lutte contre les épizooties (OHE)8) *
 2
 
 Les indemnités destinées aux autres organes de la police des épizooties sont
@@ -138,12 +129,10 @@ Art. 11–12 *
 
 …
 
-Art. 13 *
-
-Identification et enregistrement des chiens ainsi que de leurs détenteurs ou détentrices *
+Art. 13 * Identification et enregistrement des chiens ainsi que de leurs détenteurs ou détentrices *
 1
 L’identification et l’enregistrement des chiens ainsi que de leurs détenteurs ou
-détentrices sont régis par l’article 30 LFE2) et par les articles 16 à 18 OFE3). *
+détentrices sont régis par l’article 30 LFE9) et par les articles 16 à 18 OFE10). *
 2
 
 Le service d'enregistrement selon l'OFE est la commune de domicile du détenteur ou de la détentrice de chien. *
@@ -153,19 +142,20 @@ Il fournit à l’exploitant de la banque de données les données du détenteur
 ou de la détentrice de chien à enregistrer et effectue également les mutations
 dans le cadre des dispositions de l'OFE. *
 
-1)
-2)
-3)
+8)
 
 RSB 811.941
 RS 916.40
+10)
 RS 916.401
+9)
 
 916.51
 
 4
 
-Art. 13a * Accès aux données par les autorités
+Art. 13a *
+Accès aux données par les autorités
 1
 En vue du prélèvement de la taxe sur les chiens, les communes peuvent
 consulter auprès de l’exploitant de la banque de données des listes des données conformément aux dispositions de l'OFE au moyen du numéro de commune.
@@ -174,9 +164,10 @@ consulter auprès de l’exploitant de la banque de données des listes des donn
 En vue de l’accomplissement de leurs tâches légales, les préfets et préfètes,
 les communes et la Police cantonale peuvent consulter les données auprès de
 l’exploitant de la banque de données conformément aux dispositions de l'OFE
-et de l'article 32b, alinéa 1b de l'ordonnance du 21 janvier 2009 sur la protec tion des animaux et les chiens (OPAC)1) au moyen du numéro de puce électronique ou de tatouage d’un chien, ou au moyen du nom d’un détenteur ou d’une
-détentrice de chien.
-Art. 13b * Accès aux données par les particuliers
+et de l'article 32b, alinéa 1b de l'ordonnance du 21 janvier 2009 sur la protection des animaux et les chiens (OPAC)11) au moyen du numéro de puce électronique ou de tatouage d’un chien, ou au moyen du nom d’un détenteur ou
+d’une détentrice de chien.
+Art. 13b *
+Accès aux données par les particuliers
 1
 En vue de l'identification et de la restitution rapide d'animaux trouvés, l'Office
 des affaires vétérinaires peut habiliter sur demande les organisations et les
@@ -194,12 +185,11 @@ Les conditions nécessaires pour bénéficier de l'autorisation d'accès aux don
 signature d'une déclaration de confidentialité.
 3
 
-L'Office des affaires vétérinaires tient une liste des organisations et personnes
-autorisées, et contrôle périodiquement si celles-ci remplissent toujours les
-conditions pour bénéficier de l'autorisation d'accès aux données. Il publie cette
-liste sur Internet. *
+L'Office des affaires vétérinaires tient une liste des organisations et personnes autorisées, et contrôle périodiquement si celles-ci remplissent toujours
+les conditions pour bénéficier de l'autorisation d'accès aux données. Il publie
+cette liste sur Internet. *
 
-1)
+11)
 
 RSB 916.812
 
@@ -207,31 +197,28 @@ RSB 916.812
 
 916.51
 
-Art. 14
-Estivage et hivernage
+Art. 14 Estivage et hivernage
 1
 L'Office des affaires vétérinaires édicte des prescriptions générales d'estivage
-et d'hivernage au sens de l'article 32, 1er alinéa OFE2). *
+et d'hivernage au sens de l'article 32, 1er alinéa OFE12). *
 
 4 Produits animaux
-Art. 15 *
-Centres collecteurs des cadavres d'animaux
+Art. 15 * Centres collecteurs des cadavres d'animaux
 1
 Chaque commune exploite un centre collecteur des cadavres d’animaux ou
 participe à un centre collecteur régional.
-Art. 15a * Remise de sous-produits animaux *
+Art. 15a *
+Remise de sous-produits animaux *
 1
 En principe, les sous-produits animaux doivent être remis aux postes de collectes des communes. *
 2
 
 Font exception les sous-produits animaux de plus de 200 kilos, lesquels
 doivent être remis directement à l'entreprise GZM Extraktionswerk AG à Lyss. *
-Art. 16
-Autorisations
+Art. 16 Autorisations
 1
-L'Office des affaires vétérinaires délivre les autorisations d'exploitation prescrites pour les entreprises d'élimination ainsi que les autres autorisations requises en matière d'élimination par l'OESPA2). *
-Art. 17
-Répartition des frais
+L'Office des affaires vétérinaires délivre les autorisations d'exploitation prescrites pour les entreprises d'élimination ainsi que les autres autorisations requises en matière d'élimination par l'OESPA13). *
+Art. 17 Répartition des frais
 1
 L'Office des affaires vétérinaires met les coûts occasionnés au canton par
 l'élimination de sous-produits animaux à la charge des centres collecteurs, au
@@ -243,8 +230,8 @@ des déchets, les dépenses consenties pour
 a
 b
 c
-2)
-2)
+12)
+13)
 
 la construction, l'exploitation et l'entretien d'un centre collecteur communal
 ou la participation à un centre collecteur régional,
@@ -273,14 +260,12 @@ Les détenteurs ou détentrices des animaux payent les frais de transport des
 sous-produits animaux jusqu'au centre collecteur. *
 
 5 Mesures de lutte
-Art. 18
-Epizooties nouvelles
+Art. 18 Epizooties nouvelles
 1
-Si une maladie dangereuse et contagieuse, non mentionnée dans l'OFE 1), se
+Si une maladie dangereuse et contagieuse, non mentionnée dans l'OFE 14), se
 déclare, le Conseil-exécutif peut, sur proposition de l'Office des affaires vétérinaires ou de l'Office fédéral de la sécurité alimentaire et des affaires vétérinaires, ordonner les mesures nécessaires et fixer l'indemnité à verser par la
 Caisse des épizooties. *
-Art. 19
-Nettoyage et désinfection
+Art. 19 Nettoyage et désinfection
 1
 Le nettoyage et la désinfection selon les prescriptions de la police des épizooties doivent être effectués conformément aux ordres et sous la surveillance du
 ou de la vétérinaire cantonale, des vétérinaires officiels ou des inspecteurs et
@@ -294,14 +279,13 @@ droit à une indemnité de la Caisse des épizooties.
 
 Les excréments liquides et solides provenant d'exploitations contaminées
 doivent être éliminés d'entente avec l'Office des eaux et des déchets. *
-Art. 20 *
-Frais des mesures de lutte
+Art. 20 * Frais des mesures de lutte
 1
 Dans la mesure où les frais des mesures de lutte doivent être supportés par
 l’Etat, ils sont mis à la charge de la Caisse des épizooties, sous réserve des
 contributions cantonales.
 
-1)
+14)
 
 RS 916.401
 
@@ -310,18 +294,14 @@ RS 916.401
 916.51
 
 6 Cotisations et indemnités
-Art. 21 *
-
-Cotisations des détenteurs et détentrices d'animaux à la Caisse
-des épizooties *
+Art. 21 * Cotisations des détenteurs et détentrices d'animaux à la Caisse des
+épizooties *
 1
 Tous les exploitants et exploitantes d’une unité d’élevage dans le canton de
-Berne, qui remplissent les conditions de l’article 6, lettre o OFE 1), doivent verser des cotisations annuelles à la Caisse des épizooties, conformément à l’article 12 LCAB2); les montants de ces cotisations sont les suivants: *
-a*
-
-pour les animaux de rente consommant des fourrages grossiers au sens
+Berne, qui remplissent les conditions de l’article 6, lettre o OFE 15), doivent verser des cotisations annuelles à la Caisse des épizooties, conformément à l’article 12 LCAB16); les montants de ces cotisations sont les suivants: *
+a * pour les animaux de rente consommant des fourrages grossiers au sens
 de l'article 27, alinéa 2 de l'ordonnance fédérale du 7 décembre 1998 sur
-la terminologie agricole et la reconnaissance des formes d'exploitation (ordonnance sur la terminologie agricole, OTerm) 3): CHF 8 par unité de gros
+la terminologie agricole et la reconnaissance des formes d'exploitation (ordonnance sur la terminologie agricole, OTerm)17): CHF 8 par unité de gros
 bétail consommant des fourrages grossiers (UGBFG),
 b * pour les porcs: CHF 6 par unité de gros bétail (UGB),
 c * pour les volailles: CHF 6 par UGB,
@@ -339,23 +319,23 @@ UGB s’effectue selon l’annexe de l’OTerm.
 
 Les effectifs pour les cotisations des détenteurs et détentrices d’animaux
 conformément à l’alinéa 1, lettres a à g sont définis selon l'ordonnance fédérale
-du 23 octobre 2013 sur les paiements directs versés dans l'agriculture (ordonnance sur les paiements directs, OPD)4) et l'ordonnance fédérale du 23 octobre
-2013 sur les systèmes d'information dans le domaine de l'agriculture (OSIAgr)5). *
+du 23 octobre 2013 sur les paiements directs versés dans l'agriculture (ordonnance sur les paiements directs, OPD)18) et l'ordonnance fédérale du 23 octobre 2013 sur les systèmes d'information dans le domaine de l'agriculture
+(OSIAgr)19). *
 4
-
-1)
-2)
-3)
-4)
-5)
 
 La cotisation minimale par unité d’élevage est de 18 francs. *
 
+15)
+
 RS 916.401
 RSB 910.1
+17)
 RS 910.91
+18)
 RS 910.13
+19)
 RS 919.117.71
+16)
 
 916.51
 
@@ -371,7 +351,8 @@ directs versés. *
 
 Lorsque les cotisations conformément au premier alinéa n'ont pas été
 payées, la Caisse des épizooties ne verse aucune contribution. *
-Art. 21a * Abandon d'une unité d'élevage au cours de l'année de cotisation
+Art. 21a *
+Abandon d'une unité d'élevage au cours de l'année de cotisation
 1
 Si l'unité d'élevage est abandonnée d'ici au 1er mai de l'année de cotisation,
 a
@@ -381,13 +362,14 @@ l'effectif d'animaux effectivement détenu pendant l'année de cotisation ;
 b
 pour les animaux de rente, le calcul est effectué conformément aux dispositions de l'OPD.
 2
-Si l'unité d'élevage est abandonnée après le 1 er mai de l'année de cotisation,
+Si l'unité d'élevage est abandonnée après le 1er mai de l'année de cotisation,
 les cotisations des détenteurs et détentrices d'animaux ne sont pas adaptées.
 3
 
 La cotisation minimale définie à l'article 21, alinéa 4 est due dans tous les
 cas.
-Art. 21b * Obligation et procédure de déclaration
+Art. 21b *
+Obligation et procédure de déclaration
 1
 Les détenteurs et détentrices d'animaux doivent déclarer chaque année les
 effectifs conformément à l'article 21, alinéas 1 et 3.
@@ -395,12 +377,8 @@ effectifs conformément à l'article 21, alinéas 1 et 3.
 
 La déclaration doit être effectuée par le biais de la page Internet communiquée par l’OAN dans un système électronique sécurisé au plus tard à la date
 de recensement, conformément aux dispositions de l'OSIAgr.
-Art. 22 *
-
-…
-
-Art. 23 *
-Contributions cantonales
+Art. 22 * …
+Art. 23 * Contributions cantonales
 1
 Le canton rembourse à la Caisse des épizooties 100 pour cent des dépenses
 engagées pour la lutte contre les zoonoses.
@@ -408,40 +386,35 @@ engagées pour la lutte contre les zoonoses.
 
 Il rembourse à la Caisse des épizooties 100 pour cent des dépenses engagées pour la lutte contre les maladies des abeilles et pour le soutien du Service
 sanitaire apicole, jusqu’à concurrence de 500'000 francs par année.
-Art. 23a * Service des intérêts sur la fortune
-1
-Les intérêts servis sur la fortune de la Caisse des épizooties sont reversés à
-la Caisse des épizooties.
 
 9
 
 916.51
 
-Art. 24
-Prestations aux frais de lutte
+Art. 23a *
+Service des intérêts sur la fortune
+1
+Les intérêts servis sur la fortune de la Caisse des épizooties sont reversés à
+la Caisse des épizooties.
+Art. 24 Prestations aux frais de lutte
 1
 Les frais d'examens de laboratoire pour les diagnostics et les contrôles de
 traitement effectués lors de la surveillance de troupeaux contaminés ou suspects sont à la charge de la Caisse des épizooties, mais en règle générale
 seulement si ces mesures ont été ordonnées par l'Office des affaires vétérinaires. *
-Art. 25 *
-Contributions aux services d'hygiène des animaux
+Art. 25 * Contributions aux services d'hygiène des animaux
 1
 Il est possible de soutenir les services sanitaires des animaux, placés sous la
 surveillance de l'Office fédéral de la sécurité alimentaire et des affaires vétérinaires et au bénéfice d’une subvention fédérale, par une contribution de la
 Caisse des épizooties aux frais imputables; cette contribution ne peut pas dépasser la subvention fédérale maximale. *
-Art. 26 *
-Indemnités pour pertes d'animaux
+Art. 26 * Indemnités pour pertes d'animaux
 1
 En cas de pertes d’animaux, des indemnités sont versées conformément aux
 dispositions de la législation fédérale.
-Art. 27
-Omission de vaccination
+Art. 27 Omission de vaccination
 1
 Toute indemnisation pour pertes d'animaux est refusée lorsque le détenteur
 ou la détentrice des animaux a omis de les soumettre aux vaccinations ordonnées par l'Office des affaires vétérinaires. *
-Art. 28
-
-Procédure d'estimation
+Art. 28 Procédure d'estimation
 1. En général
 1
 L'Office des affaires vétérinaires désigne les experts estimateurs et estimatrices de cas en cas. *
@@ -449,22 +422,19 @@ L'Office des affaires vétérinaires désigne les experts estimateurs et estimat
 
 Un procès-verbal des estimations sera tenu selon les instructions de l'Office
 des affaires vétérinaires. *
-Art. 29 *
-2. Concernant des colonies d'abeilles
+Art. 29 * 2. Concernant des colonies d'abeilles
 1
 L’estimation de la valeur des colonies d’abeilles à détruire relève de la compétence des inspecteurs et inspectrices des ruchers.
-Art. 30
-3. Concernant du matériel
-1
-Lorsqu'il s'impose de détruire ou d'endommager des biens pour empêcher la
-propagation d'une épizootie, il y a lieu d'établir au préalable un procès-verbal.
 
 916.51
 
 10
 
-Art. 31
-Versement de l'indemnité
+Art. 30 3. Concernant du matériel
+1
+Lorsqu'il s'impose de détruire ou d'endommager des biens pour empêcher la
+propagation d'une épizootie, il y a lieu d'établir au préalable un procès-verbal.
+Art. 31 Versement de l'indemnité
 1
 Après réception du procès-verbal d'estimation, des notes de frais et des
 autres pièces justificatives éventuelles, l'Office des affaires vétérinaires ordonne le versement de l'indemnité par la Caisse des épizooties. *
@@ -473,13 +443,13 @@ autres pièces justificatives éventuelles, l'Office des affaires vétérinaires
 Lorsque l'indemnité dépasse le seuil de compétence financière de l'Office des
 affaires vétérinaires, ce dernier adresse une proposition appropriée à l'autorité
 compétente à ce niveau financier. *
-Art. 31a * Rapport
+Art. 31a *
+Rapport
 1
 L'Office des affaires vétérinaires établit chaque année un rapport sur l’alimentation, l’état de la fortune et l’affectation des ressources de la Caisse des épizooties. *
 
 7 Voies de droit
-Art. 32
-Opposition et recours *
+Art. 32 Opposition et recours *
 1
 Les décisions concernant le prélèvement de cotisations de détenteurs et détentrices d'animaux par la Caisse des épizooties peuvent faire l'objet d'une opposition. *
 2
@@ -488,20 +458,15 @@ Les décisions et les décisions sur opposition de l'Office des affaires vétér
 peuvent être attaquées dans un délai de 30 jours par voie de recours à la Direction de l’économie, de l’énergie et de l’environnement. *
 3
 
-La procédure est régie par les dispositions de la loi du 23 mai 1989 sur la procédure et la juridiction administratives (LPJA)1). *
+La procédure est régie par les dispositions de la loi du 23 mai 1989 sur la procédure et la juridiction administratives (LPJA)20). *
 
 8 Dispositions finales
-Art. 33
-Modification d'un acte législatif
+Art. 33 Modification d'un acte législatif
 1
-L'OHV2) est modifiée comme suit.
-Art. 34
-Abrogation d'un acte législatif
-1
-L'ordonnance du 25 novembre 1981 portant exécution de la législation fédérale sur les épizooties est abrogée.
+L'OHV21) est modifiée comme suit.
 
-1)
-2)
+20)
+21)
 
 RSB 155.21
 Abrogée par O du 19. 12. 2012 sur les barèmes des indemnités perçues pour les actes accomplis dans le cadre de la lutte contre les épizooties (OHE); RSB 811.941
@@ -510,8 +475,10 @@ Abrogée par O du 19. 12. 2012 sur les barèmes des indemnités perçues pour le
 
 916.51
 
-Art. 35
-Entrée en vigueur
+Art. 34 Abrogation d'un acte législatif
+1
+L'ordonnance du 25 novembre 1981 portant exécution de la législation fédérale sur les épizooties est abrogée.
+Art. 35 Entrée en vigueur
 1
 La présente ordonnance entre en vigueur le 1er janvier 2000.
 
@@ -1005,6 +972,7 @@ Décision
 17.02.2021
 17.02.2021
 17.02.2021
+30.06.2021
 
 14
 Entrée en vigueur
@@ -1023,6 +991,7 @@ Entrée en vigueur
 01.04.2021
 01.04.2021
 01.04.2021
+01.08.2021
 
 Elément
 
@@ -1045,6 +1014,7 @@ Art. 31 al. 1
 Art. 31 al. 2
 Art. 31a al. 1
 Art. 32 al. 2
+Art. 2 al. 2
 
 modifié
 modifié
@@ -1061,6 +1031,7 @@ modifié
 modifié
 modifié
 modifié
+modifié
 
 21-017
 21-017
@@ -1077,6 +1048,7 @@ modifié
 21-017
 21-017
 21-017
+21-057
 
 15
 
@@ -1093,6 +1065,7 @@ Art. 1 al. 1
 Art. 2
 Art. 2 al. 1
 Art. 2 al. 1
+Art. 2 al. 2
 Art. 2 al. 2
 Art. 2 al. 3
 Art. 3
@@ -1127,7 +1100,6 @@ Art. 13b al. 1, b
 Art. 13b al. 1, c
 Art. 13b al. 3
 Art. 14 al. 1
-Art. 14 al. 1
 
 03.11.1999
 12.09.2012
@@ -1136,6 +1108,7 @@ Art. 14 al. 1
 14.01.2009
 17.02.2021
 17.02.2021
+30.06.2021
 17.02.2021
 14.01.2009
 17.02.2021
@@ -1169,7 +1142,6 @@ Art. 14 al. 1
 17.02.2021
 17.02.2021
 22.10.2003
-17.02.2021
 
 Entrée en vigueur
 01.01.2000
@@ -1179,6 +1151,7 @@ Entrée en vigueur
 01.04.2009
 01.04.2021
 01.04.2021
+01.08.2021
 01.04.2021
 01.04.2009
 01.04.2021
@@ -1212,7 +1185,6 @@ Entrée en vigueur
 01.04.2021
 01.04.2021
 01.01.2004
-01.04.2021
 
 Modification
 
@@ -1228,6 +1200,7 @@ modifié
 modifié
 modifié
 modifié
+modifié
 abrogé
 abrogé
 modifié
@@ -1258,7 +1231,6 @@ modifié
 modifié
 modifié
 modifié
-modifié
 
 99-96
 12-71
@@ -1267,6 +1239,7 @@ modifié
 09-17
 21-017
 21-017
+21-057
 21-017
 09-17
 21-017
@@ -1300,7 +1273,6 @@ modifié
 21-017
 21-017
 03-97
-21-017
 
 916.51
 
@@ -1310,6 +1282,7 @@ Elément
 
 Décision
 
+Art. 14 al. 1
 Art. 15
 Art. 15a
 Art. 15a
@@ -1353,8 +1326,8 @@ Art. 24 al. 1
 Art. 25
 Art. 25 al. 1
 Art. 26
-Art. 27 al. 1
 
+17.02.2021
 12.09.2012
 11.02.2004
 12.09.2012
@@ -1398,9 +1371,9 @@ Art. 27 al. 1
 14.01.2009
 17.02.2021
 12.09.2012
-17.02.2021
 
 Entrée en vigueur
+01.04.2021
 01.01.2013
 01.06.2004
 01.01.2013
@@ -1444,13 +1417,13 @@ Entrée en vigueur
 01.04.2009
 01.04.2021
 01.01.2013
-01.04.2021
 
 Modification
 
 Référence ROB
 
 modifié
+modifié
 introduit
 titre modifié
 modifié
@@ -1489,12 +1462,12 @@ introduit
 abrogé
 modifié
 introduit
-modifié
 modifié
 modifié
 modifié
 modifié
 
+21-017
 12-71
 04-21
 12-71
@@ -1538,7 +1511,6 @@ modifié
 09-17
 21-017
 12-71
-21-017
 
 17
 
@@ -1548,6 +1520,7 @@ Elément
 
 Décision
 
+Art. 27 al. 1
 Art. 28 al. 1
 Art. 28 al. 2
 Art. 29
@@ -1566,6 +1539,7 @@ Art. T1-1
 
 17.02.2021
 17.02.2021
+17.02.2021
 14.01.2009
 17.02.2021
 17.02.2021
@@ -1581,6 +1555,7 @@ Art. T1-1
 17.05.2017
 
 Entrée en vigueur
+01.04.2021
 01.04.2021
 01.04.2021
 01.04.2009
@@ -1606,6 +1581,7 @@ modifié
 modifié
 modifié
 modifié
+modifié
 introduit
 modifié
 titre modifié
@@ -1617,6 +1593,7 @@ introduit
 introduit
 introduit
 
+21-017
 21-017
 21-017
 09-17
