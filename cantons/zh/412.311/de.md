@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.311"
 title: "Lehrpersonalverordnung"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/206573/de"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/207779/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22767"
 format: "pdf"
 ---
@@ -420,9 +420,9 @@ Zeitspanne nicht bereits unter lit. a oder b angerechnet wurde.
 3 Unterrichts- und Berufstätigkeiten müssen vor dem Eintritt in
 den Schuldienst geltend gemacht werden. Spätere Eingaben werden
 nicht mehr berücksichtigt.
-4 Beim Wechsel der Gemeinde oder beim Wiedereintritt in den
-Zürcher Schuldienst innert einer Frist von drei Jahren zuzüglich eines
-Tages wird die bisherige Einstufung der kantonalen Anstellung übernommen. Lohnwirksame Beschlüsse aufgrund einer Mitarbeiterbeurteilung bleiben gültig. Bei einem späteren Wiedereintritt wird mindestens die bisherige Einstufung der kantonalen Anstellung gewährt.
+4 Beim Wechsel der Gemeinde oder beim Wiedereintritt in den Zürcher Schuldienst innert einer Frist von drei Jahren zuzüglich eines Tages
+wird die bisherige Einstufung der kantonalen Anstellung übernommen.
+Bei einem späteren Wiedereintritt wird mindestens die bisherige Einstufung der kantonalen Anstellung gewährt.54
 5 Eine Anrechnung von Tätigkeiten gemäss Abs. 2 erfolgt höchstens bis zur Stufe, in der die Lehrperson eingestuft wäre, wenn sie während der anrechenbaren Zeit unterrichtet hätte. Fachlehrpersonen und
 nach Massgabe des Gesetzes über den Beitritt des Kantons Zürich zur
 Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen vom 22. September 19964 nicht stufengerecht ausgebildete
@@ -511,17 +511,15 @@ bezogen wird.31
 IV. Beurteilungsverfahren
 Mitarbeiterbeurteilung
 
-§ 23. 1 Die Schulpflege führt die Mitarbeiterbeurteilung für alle
-Lehrpersonen sowie Schulleiterinnen und Schulleiter mindestens alle
-vier Jahre durch. Bei der Mitarbeiterbeurteilung der Lehrpersonen
-wirkt die Schulleitung mit. Die Mitarbeiterbeurteilung findet erstmals
-im Schuljahr statt, in dem die Lehrperson in der Stufe 3 oder höher
-eingestuft ist. Sie kann ausnahmsweise früher durchgeführt werden.
-Im letzten Schuljahr vor der Alterspensionierung kann die Lehrperson
-auf die Mitarbeiterbeurteilung verzichten.24
-2 Eine Mitarbeiterbeurteilung mit der Qualifikation «Ungenügend»
-wird spätestens nach einem Jahr überprüft.
-3 Die Schulpflege14 kann für die Mitarbeiterbeurteilung Fachpersonen beiziehen.
+§ 23.54 1 Alle Lehrpersonen sowie Schulleiterinnen und Schulleiter
+werden in der Regel jährlich beurteilt.
+2 Im begründeten Einzelfall, insbesondere bei länger dauernder Abwesenheit der Lehrperson, der Schulleiterin oder des Schulleiters, kann
+die Mitarbeiterbeurteilung erst im folgenden Schuljahr durchgeführt
+werden.
+3 Für die Mitarbeiterbeurteilung können Fachpersonen beigezogen
+werden.
+4 Hat eine Lehrperson gleichzeitig kantonale Anstellungen in mehreren Gemeinden, kann eine Gemeinde die Mitarbeiterbeurteilung einer
+anderen Gemeinde übernehmen.
 
 Lohnerhöhung
 und
@@ -540,15 +538,15 @@ gewährt werden.
 4 Ab Lohnstufe 23 kann mit der Qualifikation «Sehr gut» auf den
 1. Juli eine Individuelle Lohnerhöhung um eine Lohnstufe gewährt
 werden.
+
 12
 
 Lehrpersonalverordnung (LPVO)
 
 412.311
 
-5 Eine Lohnerhöhung gemäss Abs. 2–4 wird nur gestützt auf die
-aktuelle, im laufenden oder in den drei vorangegangenen Schuljahren
-durchgeführte Mitarbeiterbeurteilung gewährt.39
+5 Eine Lohnerhöhung gemäss Abs. 2–4 wird gestützt auf die im laufenden Schuljahr durchgeführte Mitarbeiterbeurteilung gewährt. Wurde
+die Mitarbeiterbeurteilung ausnahmsweise verschoben, kann die Lohnerhöhung gestützt auf die letztjährige Mitarbeiterbeurteilung der gleichen Gemeinde gewährt werden.54
 6 Lehrpersonen sowie Schulleiterinnen und Schulleiter, die mit
 «Ungenügend» qualifiziert werden, können durch das Volksschulamt
 auf Antrag der Schulpflege in eine tiefere Stufe zurückversetzt werden.
@@ -977,8 +975,10 @@ Kraft seit 1. Januar 2021.
 In Kraft seit 1. Januar 2021.
 52 Eingefügt durch RRB vom 31. März 2021 (OS 76, 167; ABl 2021-04-09). In
 Kraft seit 1. Januar 2021.
-53 Fassung gemäss RRB vom 31. März 2021 (OS 76, 000; ABl 2021-04-09). In
+53 Fassung gemäss RRB vom 31. März 2021 (OS 76, 167; ABl 2021-04-09). In
 Kraft seit 1. Januar 2021.
+54 Fassung gemäss RRB vom 21. Oktober 2020 (OS 75, 570; ABl 2020-10-30). In
+Kraft seit 1. August 2021.
 
 1. 7. 21 - 113
 
