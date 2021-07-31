@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/151"
 title: "Verordnung des EDI vom 16. Dezember 2016 über die Höchstgehalte für Pestizidrückstände in oder auf Erzeugnissen pflanzlicher und tierischer Herkunft (VPRH)"
 short: "VPRH"
 lang: "de"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/151/20200701/de/xml/fedlex-data-admin-ch-eli-cc-2017-151-20200701-de-xml-1.xml"
+version: "2021-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/151/20210801/de/xml/fedlex-data-admin-ch-eli-cc-2017-151-20210801-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI <br>über die Höchstgehalte für Pestizidrückstände in ode
 
 (VPRH)
 
-vom 16. Dezember 2016 (Stand am 1. Juli 2020)
+vom 16. Dezember 2016 (Stand am 1. August 2021)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -229,6 +229,7 @@ Für die Wirkstoffe in dieser Tabelle gelten keine Rückstandshöchstgehalte fü
 | *Ampelomyces quisqualis* |  |
 | Apfelwicklergranulose-Virus |  |
 | *Aureobasidium pullulans* |  |
+| *Bacillus amyloliquefaciens Stamm FZB24* |  |
 | *Bacillus firmus* |  |
 | *Bacillus subtilis* |  |
 | *Bacillus thuringiensis* |  |
@@ -251,6 +252,7 @@ Für die Wirkstoffe in dieser Tabelle gelten keine Rückstandshöchstgehalte fü
 | Entrahmte Milch (Magermilch) |  |
 | Essigsäure |  |
 | Ethylen |  |
+| Eugenol |  |
 | Eukalyptusöl |  |
 | Fettalkohole / aliphatische Alkohole |  |
 | Fettsäuren: Laurinsäure |  |
@@ -262,6 +264,7 @@ Für die Wirkstoffe in dieser Tabelle gelten keine Rückstandshöchstgehalte fü
 | Fettsäuren: Oleinsäure, einschliesslich Ethyloleat |  |
 | Fettsäuren: Pelargonsäure |  |
 | Folsäure |  |
+| Geraniol |  |
 | Gibberellin |  |
 | *Glicladium catenulatum* |  |
 | Grüne-Minze-Öl |  |
@@ -316,6 +319,7 @@ Für die Wirkstoffe in dieser Tabelle gelten keine Rückstandshöchstgehalte fü
 | *Streptomyces griseoviridis* |  |
 | Teebaumextrakt |  |
 | Terpenoid Blend QRD 460 |  |
+| Thymol |  |
 | Trimethylaminhydrochlorid |  |
 | *Verticillium lecanii* |  |
 | Wein |  |
@@ -399,4 +403,4 @@ In dieser Tabelle sind Wirkstoff-Erzeugnis-Kombinationen aufgeführt, für die d
 [^19]: Eingefügt durch Ziff. I der V des BLV vom 12. März 2018, in Kraft seit 1. Mai 2018 (AS 2018 1281).
 [^20]: Eingefügt durch Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2239).
 [^21]: Verordnung (EG) Nr. 396/2005 des Europäischen Parlaments und des Rates vom 23. Februar 2005 über Höchstgehalte an Pestizidrückständen in oder auf Lebens- und Futtermitteln pflanzlichen und tierischen Ursprungs und zur Änderung der Richtlinie 91/414/EWG des Rates, ABl. L 70 vom 16.3.2005, S. 1; zuletzt geändert durch Verordnung (EU) 2018/1049, ABl. L 189 vom 26.7.2018, S. 9.
-[^22]: Der Inhalt der Liste der zulässigen Höchstgehalte für Pestizidrückstände wird in der AS nicht veröffentlicht. Die Liste kann beim Bundesamt für Lebensmittelsicherheit und Veterinärwesen, Schwarzenburgstrasse 155, 3003 Bern, kostenlos eingesehen oder im Internet unter www.blv.admin.ch > Lebensmittel und Ernährung > Rechts- und Vollzugsgrundlagen > Gesetzgebung abgerufen werden. Sie gilt in der Fassung vom 1. Juli 2020.
+[^22]: Der Text dieses Anhangs wird in der AS nicht veröffentlicht. Er kann beim Bundesamt für Lebensmittelsicherheit und Veterinärwesen, Schwarzenburgstrasse 155, 3003 Bern, kostenlos eingesehen oder im Internet abgerufen werden unter www.blv.admin.ch > Lebensmittel und Ernährung > Rechts- und Vollzugsgrundlagen > Gesetzgebung. Er gilt in der Fassung vom 1. August 2021.

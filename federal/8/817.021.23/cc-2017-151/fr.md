@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/151"
 title: "Ordonnance du DFI du 16 décembre 2016 sur les limites maximales applicables aux résidus de pesticides présents dans ou sur les produits d'origine végétale ou animale (OPOVA)"
 short: "OPOVA"
 lang: "fr"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/151/20200701/fr/xml/fedlex-data-admin-ch-eli-cc-2017-151-20200701-fr-xml-1.xml"
+version: "2021-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/151/20210801/fr/xml/fedlex-data-admin-ch-eli-cc-2017-151-20210801-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFI<br>sur les limites maximales applicables aux résidus de pesti
 
 (OPOVA)
 
-du 16 décembre 2016 (Etat le 1<sup>er</sup> juillet 2020)
+du 16 décembre 2016 (Etat le 1<sup>er</sup> août 2021)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -233,6 +233,7 @@ Aucune limite maximale de résidus ne s’applique aux substances actives dans c
 | *Ampelomyces quisqualis* |  |
 | Virus de la granulose du carpocapse |  |
 | *Aureobasidium pullulans* |  |
+| *Bacillus amyloliquefaciens* souche FZB24 |  |
 | *Bacillus firmus* |  |
 | *Bacillus subtilis* |  |
 | *Bacillus thuringiensis* |  |
@@ -255,6 +256,7 @@ Aucune limite maximale de résidus ne s’applique aux substances actives dans c
 | Lait écrémé (lait maigre) |  |
 | Acide acétique |  |
 | Éthylène |  |
+| Eugénol |  |
 | Essence d’eucalyptus |  |
 | *Oleum foeniculi* (huile de fenouil) |  |
 | Alcools gras / alcools aliphatiques |  |
@@ -267,6 +269,7 @@ Aucune limite maximale de résidus ne s’applique aux substances actives dans c
 | Acides gras: acide oléique, y compris oléate d’éthyle |  |
 | Acides gras: acide pélargonique |  |
 | Acide folique |  |
+| Géraniol |  |
 | Gibbérelline |  |
 | *Glicladium catenulatum* |  |
 | Essence de menthe verte |  |
@@ -320,7 +323,7 @@ Aucune limite maximale de résidus ne s’applique aux substances actives dans c
 | *Streptomyces griseoviridis* |  |
 | Extrait de l’arbre à thé |  |
 | Mélange de terpène (QRD 460) |  |
-| Chlorhydrate de triméthylamine |  |
+| Thymol |  |
 | *Verticillium lecanii* |  |
 | Vin |  |
 | Vinaigre de vin |  |
@@ -404,4 +407,4 @@ Ce tableau présente les combinaisons substance active – produit pour lesquell
 [^20]: Introduit par le ch. I de l’O de l’OSAV du 12 mars 2018, en vigueur depuis le 1er mai 2018 (RO 2018 1281).
 [^21]: Introduit par le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2239).
 [^22]: Règlement (CE) no 396/2005 du Parlement européen et du Conseil du 23 février 2005 concernant les limites maximales applicables aux résidus de pesticides présents dans ou sur les denrées alimentaires et les aliments pour animaux d’origine végétale et animale et modifiant la directive 91/414/CEE du Conseil, JO L 70 du 16.3.2005, p. 1; modifié en dernier lieu par le règlement (UE) 2018/1049, JO L 189 du 26.7.2018, p. 9.
-[^23]: La liste des limites maximales autorisées pour les résidus de pesticides n’est pas publiée au RO. Elle peut être consultée gratuitement à l’Office fédéral de la sécurité alimentaire et des affaires vétérinaires, Schwarzenburgstrasse 155, 3003 Berne ou téléchargée à l’adresse www.osav.admin.ch > Aliments et nutrition > Bases légales et documents d’application > Législation. Elle est applicable dans sa teneur du 1er juillet 2020.
+[^23]: La liste des limites maximales autorisées pour les résidus de pesticides n’est pas publiée au RO. Elle peut être consultée gratuitement à l’Office fédéral de la sécurité alimentaire et des affaires vétérinaires, Schwarzenburgstrasse 155, 3003 Berne ou téléchargée à l’adresse www.osav.admin.ch > Aliments et nutrition > Bases légales et documents d’application > Législation. Elle est applicable dans sa teneur du 1er août 2021.
