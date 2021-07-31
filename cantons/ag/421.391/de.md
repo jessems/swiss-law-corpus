@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "421.391"
 title: "Verordnung über den Instrumentalunterricht"
 lang: "de"
-version: "2014-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/421.391/versions/1974/show_as_json"
+version: "2021-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/421.391/versions/2972/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/246"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über den Instrumentalunterricht
 
-Vom 27.06.2001 (Stand 01.08.2014)
+Vom 27.06.2001 (Stand 01.08.2021)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -23,19 +23,19 @@ beschliesst:
 
 ###### § 1 Instrumentalunterricht nach Lehrplan
 
-<sup>1</sup> Der lehrplanmässige Instrumentalunterricht wird in der 6. Klasse der Primarschule sowie an der Oberstufe erteilt. Sologesang gehört nicht zum lehrplanmässigen Instrumentalunterricht. \*
+<sup>1</sup> Der lehrplanmässige Instrumentalunterricht wird in der 6. Klasse der Primarschule sowie an der Oberstufe erteilt. Gesang gehört zum lehrplanmässigen Instrumentalunterricht. \*
 
 ###### § 2 Aufteilung der Lektionen
 
 <sup>1</sup> Der Unterricht wird in Gruppen mit drei Schülerinnen oder Schülern mit einer Lektion pro Woche erteilt. Anstelle des Gruppenunterrichts können einzelne Schülerinnen und Schüler in einer Drittelslektion pro Woche unterrichtet werden.
 
-<sup>2</sup> Sofern mindestens sechs Schülerinnen oder Schüler teilnehmen, kann überdies eine wöchentliche Zusammenspiellektion (Ensemble) erteilt werden. Bei mehr als 20 Schülerinnen beziehungsweise Schülern kann das Departement Bildung, Kultur und Sport eine weitere Zusammenspiellektion bewilligen.
+<sup>2</sup> Sofern mindestens sechs Schülerinnen oder Schüler teilnehmen, kann überdies eine wöchentliche Zusammenspiellektion oder gemeinsame Lektion Gesang (Ensemble) erteilt werden. Bei mehr als 20 Schülerinnen beziehungsweise Schülern kann das Departement Bildung, Kultur und Sport eine weitere Zusammenspiellektion oder gemeinsame Lektion Gesang bewilligen. \*
 
 ###### § 3 Anspruch auf unentgeltlichen Instrumentalunterricht; Umfang und Inhalt
 
 <sup>1</sup> Schülerinnen und Schüler der 6. Klasse der Primarschule sowie der Oberstufe haben im Rahmen von § 2 Anspruch auf unentgeltlichen Instrumentalunterricht. \*
 
-<sup>2</sup> Sie können ein Instrument wählen, für das ein Fachhochschulabschluss oder ein Diplom beim Schweizerischen Musikpädagogischen Verband (SMPV) erworben werden kann, soweit es die konkreten schulorganisatorischen Umstände ohne unverhältnismässigen Zusatzaufwand erlauben.
+<sup>2</sup> Sie können ein Instrument, für das ein Fachhochschulabschluss oder ein Diplom beim Schweizerischen Musikpädagogischen Verband (SMPV) erworben werden kann, oder Gesang wählen, soweit es die konkreten schulorganisatorischen Umstände ohne unverhältnismässigen Zusatzaufwand erlauben. \*
 
 <sup>3</sup> Die zuständige Schulpflege sorgt nach Möglichkeit für das entsprechende Angebot.
 
@@ -74,6 +74,9 @@ Pfirter
 | 27.06.2012 | 01.08.2014 | § 3 Abs. 1 | geändert | 2014/3-02 |
 | 27.06.2012 | 01.08.2014 | § 4 Abs. 1 | geändert | 2014/3-02 |
 | 27.06.2012 | 01.08.2014 | § 5 Abs. 3 | aufgehoben | 2014/3-02 |
+| 04.03.2020 | 01.08.2021 | § 1 Abs. 1 | geändert | 2021/04-02 |
+| 04.03.2020 | 01.08.2021 | § 2 Abs. 2 | geändert | 2021/04-02 |
+| 04.03.2020 | 01.08.2021 | § 3 Abs. 2 | geändert | 2021/04-02 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -81,7 +84,10 @@ Pfirter
 |---|---|---|---|---|
 | Erlass | 27.06.2001 | 01.10.2001 | Erstfassung | 2001 S. 215 |
 | § 1 Abs. 1 | 27.06.2012 | 01.08.2014 | geändert | 2014/3-02 |
+| § 1 Abs. 1 | 04.03.2020 | 01.08.2021 | geändert | 2021/04-02 |
+| § 2 Abs. 2 | 04.03.2020 | 01.08.2021 | geändert | 2021/04-02 |
 | § 3 Abs. 1 | 27.06.2012 | 01.08.2014 | geändert | 2014/3-02 |
+| § 3 Abs. 2 | 04.03.2020 | 01.08.2021 | geändert | 2021/04-02 |
 | § 4 Abs. 1 | 27.06.2012 | 01.08.2014 | geändert | 2014/3-02 |
 | § 5 Abs. 3 | 27.06.2012 | 01.08.2014 | aufgehoben | 2014/3-02 |
 
