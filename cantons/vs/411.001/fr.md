@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "411.001"
 title: "Verordnung betreffend das Gesetz über die Primarschule"
 lang: "fr"
-version: "2020-08-01"
-source: "https://www.lexfind.ch/tolv/189644/fr"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/207783/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19621"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 concernant la loi sur l'enseignement primaire
 (OLEP)
-du 11.02.2015 (état 01.08.2020)
+du 11.02.2015 (état 01.08.2021)
 
 Le Conseil d'Etat du canton du Valais
 vu l'article 57 de la Constitution du canton du Valais du 8 mars 1907;
@@ -539,7 +539,7 @@ Art. 31
 Litiges
 
 Toute décision prise en application de la présente ordonnance peut faire
-l'objet d'une réclamation dans les trente jours auprès de l'organe décisionnel.
+l'objet d'une réclamation dans les trente jours auprès de l'organe décisionnel. *
 1
 
 Contre la décision sur réclamation, un recours peut être déposé dans les
@@ -600,6 +600,7 @@ BO/Abl. 8/2015
 04.03.2020
 04.03.2020
 04.03.2020
+05.07.2021
 
 01.08.2020
 01.08.2020
@@ -622,6 +623,7 @@ BO/Abl. 8/2015
 01.08.2020
 01.08.2020
 01.08.2020
+01.08.2021
 
 Art. 3 al. 1
 Art. 3 al. 2
@@ -644,6 +646,7 @@ Art. 26 al. 2
 Art. 27
 Art. 27a
 Art. 27b
+Art. 31 al. 1
 
 première
 version
@@ -668,6 +671,7 @@ introduit
 abrogé
 introduit
 introduit
+modifié
 
 12
 
@@ -692,6 +696,7 @@ RO/AGS 2020-025
 RO/AGS 2020-025
 RO/AGS 2020-025
 RO/AGS 2020-025
+RO/AGS 2021-100
 
 411.001
 
@@ -729,6 +734,7 @@ Art. 26 al. 2
 Art. 27
 Art. 27a
 Art. 27b
+Art. 31 al. 1
 
 04.03.2020
 04.03.2020
@@ -751,6 +757,7 @@ Art. 27b
 04.03.2020
 04.03.2020
 04.03.2020
+05.07.2021
 
 01.08.2020
 01.08.2020
@@ -773,6 +780,7 @@ Art. 27b
 01.08.2020
 01.08.2020
 01.08.2020
+01.08.2021
 
 Modification
 
@@ -801,6 +809,7 @@ introduit
 abrogé
 introduit
 introduit
+modifié
 
 BO/Abl. 8/2015
 RO/AGS 2020-025
@@ -824,5 +833,6 @@ RO/AGS 2020-025
 RO/AGS 2020-025
 RO/AGS 2020-025
 RO/AGS 2020-025
+RO/AGS 2021-100
 
 13

@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "411.001"
 title: "Verordnung betreffend das Gesetz über die Primarschule"
 lang: "de"
-version: "2020-08-01"
-source: "https://www.lexfind.ch/tolv/189644/de"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/207783/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19621"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 betreffend das Gesetz über die Primarschule
 (VGPS)
-vom 11.02.2015 (Stand 01.08.2020)
+vom 11.02.2015 (Stand 01.08.2021)
 
 Der Staatsrat des Kantons Wallis
 eingesehen Artikel 57 der Verfassung des Kantons Wallis vom 8. März
@@ -526,8 +526,8 @@ Art. 31
 
 Streitigkeiten
 
-Gegen jeden Entscheid in Anwendung des Gesetzes und der Verordnung
-über die Primarschule kann innert 30 Tagen Einsprache bei der Verfügungsinstanz eingereicht werden.
+Gegen jeden Entscheid in Anwendung der vorliegenden Verordnung kann
+innert 30 Tagen Einsprache bei der Verfügungsinstanz eingereicht werden. *
 1
 
 Gegen den Einspracheentscheid kann Beschwerde an den Staatsrat innert 30 Tagen eingereicht werden.
@@ -572,6 +572,7 @@ Beschluss
 04.03.2020
 04.03.2020
 04.03.2020
+05.07.2021
 
 12
 
@@ -598,6 +599,7 @@ Inkrafttreten
 01.08.2020
 01.08.2020
 01.08.2020
+01.08.2021
 
 Element
 Erlass
@@ -622,6 +624,7 @@ Art. 26 Abs. 2
 Art. 27
 Art. 27a
 Art. 27b
+Art. 31 Abs. 1
 
 Änderung
 Erstfassung
@@ -646,6 +649,7 @@ eingefügt
 aufgehoben
 eingefügt
 eingefügt
+geändert
 
 Quelle Publikation
 BO/Abl. 8/2015
@@ -670,6 +674,7 @@ RO/AGS 2020-025
 RO/AGS 2020-025
 RO/AGS 2020-025
 RO/AGS 2020-025
+RO/AGS 2021-100
 
 411.001
 
@@ -697,6 +702,7 @@ Art. 26 Abs. 2
 Art. 27
 Art. 27a
 Art. 27b
+Art. 31 Abs. 1
 
 Beschluss
 11.02.2015
@@ -721,6 +727,7 @@ Beschluss
 04.03.2020
 04.03.2020
 04.03.2020
+05.07.2021
 
 Inkrafttreten
 01.08.2015
@@ -745,6 +752,7 @@ Inkrafttreten
 01.08.2020
 01.08.2020
 01.08.2020
+01.08.2021
 
 Änderung
 Erstfassung
@@ -769,6 +777,7 @@ eingefügt
 aufgehoben
 eingefügt
 eingefügt
+geändert
 
 Quelle Publikation
 BO/Abl. 8/2015
@@ -793,5 +802,6 @@ RO/AGS 2020-025
 RO/AGS 2020-025
 RO/AGS 2020-025
 RO/AGS 2020-025
+RO/AGS 2021-100
 
 13
