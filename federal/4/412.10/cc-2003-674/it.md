@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/674"
 title: "Legge federale del 13 dicembre 2002 sulla formazione professionale (Legge sulla formazione professionale, LFPr)"
 short: "LFPr"
 lang: "it"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20190101/it/xml/fedlex-data-admin-ch-eli-cc-2003-674-20190101-it-xml-1.xml"
+version: "2021-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20210801/it/xml/fedlex-data-admin-ch-eli-cc-2003-674-20210801-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sulla formazione professionale
 
 (Legge sulla formazione professionale, LFPr)
 
-del 13 dicembre 2002 (Stato 1° gennaio 2019) (Stato 1° gennaio 2019)
+del 13 dicembre 2002 (Stato 1° agosto 2021) (Stato 1° agosto 2021)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -493,40 +493,13 @@ Unicamente i titolari di un diploma di formazione professionale di base e di for
 
 La Confederazione può proporre corsi di formazione agli altri responsabili della formazione professionale, quali i periti d’esame e altre persone attive nella formazione professionale.
 
-###### Art. 48 Promozione della pedagogia per la formazione professionale; Istituto universitario federale per la formazione professionale (Istituto)[^16]
+###### Art. 48[^16] Promozione della pedagogia per la formazione professionale
 
 <sup>1</sup> La Confederazione promuove la pedagogia per la formazione professionale.
 
-<sup>2</sup>
+<sup>2</sup> A tale scopo gestisce la Scuola universitaria federale per la formazione professionale (SUFFP). I compiti e l’organizzazione della SUFFP sono disciplinati nella legge del 25 settembre 2020[^17] sulla SUFFP.
 
-A tale scopo gestisce un Istituto di formazione superiore incaricato:
-
-- a. della formazione e della formazione continua dei responsabili della formazione professionale, in particolare dei docenti qualora i Cantoni non ne abbiano la competenza;
-- b. della ricerca, di studi, di progetti pilota e della fornitura di servizi nel settore della formazione professionale e della formazione professionale continua.
-
-<sup>3</sup> Il Consiglio federale può affidare all’Istituto altri compiti di interesse nazionale.
-
-<sup>4</sup> Esso disciplina l’organizzazione dell’Istituto. Mediante un’adeguata suddivisione tiene conto delle esigenze dei Cantoni e delle regioni linguistiche.
-
-<sup>5</sup> I conti, il preventivo e la pianificazione finanziaria dell’Istituto sottostanno alla legge federale del 6 ottobre 1989[^17] sulle finanze della Confederazione. In casi particolari il Consiglio federale può prevedere deroghe, sempreché i compiti dell’Istituto lo giustifichino.
-
-<sup>6</sup> Un emolumento può essere riscosso per offerte di formazione e prestazioni di servizi dell’Istituto. Il Consiglio federale emana le disposizioni d’esecuzione.
-
-<sup>7</sup> Per sostituire o completare l’Istituto, il Consiglio federale può creare unitamente ai Cantoni altri istituti corrispondenti o riconoscere quelli esistenti.
-
-<sup>8</sup> L’Istituto collabora con istituzioni di formazione adeguate.
-
-###### Art. 48a[^18] Prestazioni commerciali
-
-<sup>1</sup>
-
-L’Istituto può fornire a terzi prestazioni commerciali se queste:
-
-- a. sono strettamente correlate ai compiti principali;
-- b. non pregiudicano l’adempimento dei compiti principali; e
-- c. non richiedono considerevoli risorse materiali o di personale supplementari.
-
-<sup>2</sup> Le prestazioni commerciali sono fornite sulla base di una contabilità analitica, a prezzi che consentano almeno di coprire i costi. Il DEFR può concedere deroghe per singole prestazioni, a condizione di non entrare in tal modo in concorrenza con l’economia privata.
+###### Art. 48a[^18]
 
 # Capitolo 7: Orientamento professionale, negli studi e nella carriera
 
@@ -676,6 +649,7 @@ Mediante decreto federale semplice, l’Assemblea federale approva di volta in v
   - 1. i contributi forfettari ai Cantoni secondo l’articolo 53,
   - 2. i contributi di cui all’articolo 56 per l’organizzazione degli esami federali di professione e degli esami professionali federali superiori nonché per i cicli di formazione nelle scuole specializzate superiori,
   - 3. i contributi di cui all’articolo 56*a* alle persone che hanno seguito i corsi di preparazione;
+- a<sup>bis</sup>.[^26] il limite di spesa per le indennità da versare alla SUFFP secondo l’articolo 48 capoverso 2;
 - b.
   il credito d’impegno per:
   - 1. i contributi di cui all’articolo 54 per progetti di sviluppo della formazione professionale e di sviluppo della qualità,
@@ -689,9 +663,9 @@ Mediante decreto federale semplice, l’Assemblea federale approva di volta in v
 
 <sup>1</sup> Per promuovere la formazione professionale, le organizzazioni del mondo del lavoro competenti in materia di formazione, di formazione continua e di esami, possono istituire e alimentare propri fondi a favore della formazione professionale.
 
-<sup>2</sup> Le organizzazioni delineano l’obiettivo di promozione del loro fondo a favore della formazione professionale. Esse devono segnatamente sostenere le aziende del loro ramo nella formazione specifica al settore professionale.[^26]
+<sup>2</sup> Le organizzazioni delineano l’obiettivo di promozione del loro fondo a favore della formazione professionale. Esse devono segnatamente sostenere le aziende del loro ramo nella formazione specifica al settore professionale.[^27]
 
-<sup>3</sup> Su richiesta dell’organizzazione competente, il Consiglio federale può dichiarare obbligatoria la partecipazione a un fondo a favore della formazione professionale per le tutte le aziende del ramo e obbligare queste ultime a versare contributi di formazione. Le disposizioni della legge federale del 28 settembre 1956[^27] concernente il conferimento del carattere obbligatorio generale al contratto collettivo di lavoro si applicano per analogia.
+<sup>3</sup> Su richiesta dell’organizzazione competente, il Consiglio federale può dichiarare obbligatoria la partecipazione a un fondo a favore della formazione professionale per le tutte le aziende del ramo e obbligare queste ultime a versare contributi di formazione. Le disposizioni della legge federale del 28 settembre 1956[^28] concernente il conferimento del carattere obbligatorio generale al contratto collettivo di lavoro si applicano per analogia.
 
 <sup>4</sup>
 
@@ -719,8 +693,8 @@ Il Consiglio federale può procedere in questo senso a condizione che:
 Le autorità di ricorso sono:
 
 - a. l’autorità cantonale designata dal Cantone, per le decisioni di autorità cantonali e di operatori con mandato cantonale;
-- b.[^28] la SEFRI, per altre decisioni di organizzazioni estranee all’amministrazione federale;
-- c. e d. [^29] ...
+- b.[^29] la SEFRI, per altre decisioni di organizzazioni estranee all’amministrazione federale;
+- c. e d. [^30] ...
 
 <sup>2</sup> Per il rimanente, la procedura è retta dalle disposizioni generali sulla procedura amministrativa federale.
 
@@ -746,7 +720,7 @@ Le autorità di ricorso sono:
 - a. si attribuisce un titolo protetto senza aver superato i corrispondenti esami o senza aver seguito con successo una procedura di qualificazione equivalente;
 - b. utilizza un titolo atto a suscitare l’impressione che egli abbia superato l’esame corrispondente o seguito con successo una procedura di qualificazione equivalente.
 
-<sup>2</sup> Sono fatte salve le disposizioni penali della legge federale del 19 dicembre 1986[^30] contro la concorrenza sleale.
+<sup>2</sup> Sono fatte salve le disposizioni penali della legge federale del 19 dicembre 1986[^31] contro la concorrenza sleale.
 
 ###### Art. 64 Procedimento penale
 
@@ -775,7 +749,7 @@ Per quanto non sia assegnata alla Confederazione, l’esecuzione spetta ai Canto
 
 ###### Art. 67 Delega di compiti a terzi
 
-La Confederazione e i Cantoni possono affidare a organizzazioni del mondo del lavoro compiti d’esecuzione. Queste organizzazioni possono riscuotere emolumenti per le loro decisioni e per i servizi da loro prestati.[^31]
+La Confederazione e i Cantoni possono affidare a organizzazioni del mondo del lavoro compiti d’esecuzione. Queste organizzazioni possono riscuotere emolumenti per le loro decisioni e per i servizi da loro prestati.[^32]
 
 ###### Art. 68 Riconoscimento di diplomi e certificati esteri; cooperazione e mobilità internazionali
 
@@ -789,7 +763,7 @@ La Confederazione e i Cantoni possono affidare a organizzazioni del mondo del la
 
 <sup>2</sup> La Commissione è composta di al massimo 15 rappresentanti della Confederazione, dei Cantoni, delle organizzazioni del mondo del lavoro e delle cerchie scientifiche. I Cantoni possono proporre tre membri.
 
-<sup>3</sup> La Commissione è presieduta dal segretario di Stato della SEFRI[^32].
+<sup>3</sup> La Commissione è presieduta dal segretario di Stato della SEFRI[^33].
 
 <sup>4</sup> La SEFRI gestisce la segreteria.
 
@@ -806,7 +780,7 @@ La Commissione federale della formazione professionale svolge i seguenti compiti
 
 ###### Art. 71 Commissione federale di maturità professionale
 
-Il Consiglio federale istituisce una Commissione federale di maturità professionale.[^33] La Commissione è organo consultivo per le questioni inerenti alla maturità professionale, in particolare per quelle relative al riconoscimento delle procedure di qualificazione.
+Il Consiglio federale istituisce una Commissione federale di maturità professionale.[^34] La Commissione è organo consultivo per le questioni inerenti alla maturità professionale, in particolare per quelle relative al riconoscimento delle procedure di qualificazione.
 
 # Capitolo 10: Disposizioni finali
 
@@ -830,7 +804,7 @@ L’abrogazione e la modifica del diritto vigente sono disciplinate nell’alleg
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 2004[^34]
+Data dell’entrata in vigore: 1° gennaio 2004[^35]
 
 Allegato
 
@@ -842,33 +816,33 @@ I
 
 Le seguenti leggi sono abrogate:
 
-- 1. legge federale del 19 aprile 1978[^35] sulla formazione professionale;
-- 2. legge federale del 19 giugno 1992[^36] sugli aiuti finanziari alle scuole superiori di lavoro sociale.
+- 1. legge federale del 19 aprile 1978[^36] sulla formazione professionale;
+- 2. legge federale del 19 giugno 1992[^37] sugli aiuti finanziari alle scuole superiori di lavoro sociale.
 
 II
 
 Gli atti legislativi seguenti sono modificati come segue:
 
-...[^37]
+...[^38]
 
 [^1]: RS 101
 [^2]: FF 2000 4957
-[^3]: Nuovo testo giusta il n. 2 dell’all. alla LF del 16 dic. 2016 (Integrazione), in vigore dal 1° gen. 2019 (RU 2017 6521, 2018 3171; FF 2013 2045, 2016 2471).
+[^3]: Nuovo testo giusta l’all. n. 2 della LF del 16 dic. 2016 (Integrazione), in vigore dal 1° gen. 2019 (RU 2017 6521, 2018 3171; FF 2013 2045, 2016 2471).
 [^4]: RS 220
 [^5]: RS 415.0
 [^6]: Nuovo testo giusta dall’art. 34 n. 3 della L del 17 giu. 2011 sulla promozione dello sport, in vigore dal 1° ott. 2012 (RU 2012 3953; FF 2009 7113).
 [^7]: Nuova espr. giusta il n. I 8 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in vigore dal 1° gen. 2013 (RU 2012 3655). Di detta mod. è tenuto conto in tutto il presente testo.
-[^8]: Introdotto dall’art. 21 n. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RU 2004 4929; FF 2003 6699). Abrogato dal n. 4 dell’all. alla LF del 26 set. 2014, con effetto dal 1° gen. 2016 (RU 2015 3977; FF 2013 6069).
+[^8]: Introdotto dall’art. 21 n. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RU 2004 4929; FF 2003 6699). Abrogato dall’all. n. 4 della LF del 26 set. 2014, con effetto dal 1° gen. 2016 (RU 2015 3977; FF 2013 6069).
 [^9]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
 [^10]: RS 170.512
 [^11]: Per. introdotto dall’art. 21 n. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali, in vigore dal 1° gen. 2005 (RU 2004 4929; FF 2003 6699).
 [^12]: Nuova espr. giusta il n. I 8 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in vigore dal 1° gen. 2013 (RU 2012 3655). Di detta mod. è tenuto conto in tutto il presente testo.
 [^13]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
 [^14]: RS 837.0
-[^15]: Abrogato dal n. II 2 dell’all. alla LF del 30 set. 2011 sulla promozione e sul coordinamento del settore universitario svizzero, con effetto dal 1° gen. 2015 (RU 2014 4103; FF 2009 3925).
-[^16]: Nuovo testo giusta il n. 1 dell’all. alla LF del 18 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 5003; FF 2009 6281).
-[^17]: [RU 1990 985, 1995 836 n. II, 1996 3042, 1997 2022 all. n. 2 2465 all. n. 11, 1998 1202 art. 7 n. 3, 2847 all. n. 5, 1999 3131, 2000 273 all. n. 7, 2001 707 art. 31 n. 2, 2002 2471,2003 535, 3543 all. n. II 7 4265 5191, 2004 1633 n. I 6 1985 all. n. II 3 2143. RU 2006 1275 art. 64]. Vedi ora la LF del 7 ott. 2005 sulle finanze della Confederazione (RS 611.0).
-[^18]: Introdotto dal n. 1 dell’all. della LF del 18 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 5003; FF 2009 6281).
+[^15]: Abrogato dall’all. n. II 2 della LF del 30 set. 2011 sulla promozione e sul coordinamento del settore universitario svizzero, con effetto dal 1° gen. 2015 (RU 2014 4103; FF 2009 3925).
+[^16]: Nuovo testo giusta l’art. 36 della L del 25 set. 2020 sulla SUFFP, in vigore dal 1° ago. 2021 (RU 2021 414; FF 2020 627).
+[^17]: RS 412.106
+[^18]: Introdotto dall’all. n. 1 della LF del 18 giu. 2010 (RU 2010 5003; FF 2009 6281). Abrogato dall’art. 36 della L del 25 set. 2020 sulla SUFFP, con effetto dal 1° ago. 2021 (RU 2021 414; FF 2020 627).
 [^19]: RS 837.0
 [^20]: Introdotta dal n. I della LF del 16 dic. 2016, in vigore dal 1° gen. 2018 (RU 2017 5143; FF 2016 2701).
 [^21]: Nuovo testo giusta il n. II 4 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
@@ -876,15 +850,16 @@ Gli atti legislativi seguenti sono modificati come segue:
 [^23]: Introdotto dal n. I della LF del 16 dic. 2016, in vigore dal 1° gen. 2018 (RU 2017 5143; FF 2016 2701).
 [^24]: RS 831.10
 [^25]: Nuovo testo giusta il n. I della LF del 16 dic. 2016, in vigore dal 1° gen. 2018 (RU 2017 5143; FF 2016 2701).
-[^26]: Nuovo testo del per. giusta il n. 13 dell’all. alla LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
-[^27]: RS 221.215.311
-[^28]: Nuovo testo giusta il n. 35 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-[^29]: Abrogate dal n. 35 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-[^30]: RS 241
-[^31]: Per. introdotto dal n. II della LF del 17 dic. 2004, in vigore dal 5 ott. 2005 (RU 2005 4635; FF 2004 113).
-[^32]: Nuova espr. giusta il n. I 7 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in vigore dal 1° gen. 2013 (RU 2012 3655).
-[^33]: Nuovo testo giusta il n. I 6.2 dell’O del 9 nov. 2011 (Verifica delle commissioni extraparlamentari), in vigore dal 1° gen. 2012 (RU 2011 5227).
-[^34]: DCF del 19 nov. 2003
-[^35]: [RU 1979 1687, 1985 660 I 21, 1987 600 art. 17 n. 3, 1991 857 all. n. 4, 1992 288 all. n. 17 2521 art. 55 n. 1, 1996 2588 art. 25 cpv. 2 all. n. 1, 1998 1822 art. 2, 1999 2374 I 2, 2003 187 n. II 2]
-[^36]: [RU 1992 1973]
-[^37]: Le mod. possono essere consultate alla RU 2003 4557.
+[^26]: Introdotta dall’art. 36 della L del 25 set. 2020 sulla SUFFP, in vigore dal 1° ago. 2021 (RU 2021 414; FF 2020 627).
+[^27]: Nuovo testo del per. giusta l’all. n. 13 della LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
+[^28]: RS 221.215.311
+[^29]: Nuovo testo giusta l’all. n. 35 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+[^30]: Abrogate dall’all. n. 35 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+[^31]: RS 241
+[^32]: Per. introdotto dal n. II della LF del 17 dic. 2004, in vigore dal 5 ott. 2005 (RU 2005 4635; FF 2004 113).
+[^33]: Nuova espr. giusta il n. I 7 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in vigore dal 1° gen. 2013 (RU 2012 3655).
+[^34]: Nuovo testo giusta il n. I 6.2 dell’O del 9 nov. 2011 (Verifica delle commissioni extraparlamentari), in vigore dal 1° gen. 2012 (RU 2011 5227).
+[^35]: DCF del 19 nov. 2003.
+[^36]: [RU 1979 1687, 1985 660 I 21, 1987 600 art. 17 n. 3, 1991 857 all. n. 4, 1992 288 all. n. 17 2521 art. 55 n. 1, 1996 2588 art. 25 cpv. 2 all. n. 1, 1998 1822 art. 2, 1999 2374 I 2, 2003 187 n. II 2]
+[^37]: [RU 1992 1973]
+[^38]: Le mod. possono essere consultate alla RU 2003 4557.

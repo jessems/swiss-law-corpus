@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/674"
 title: "Bundesgesetz vom 13. Dezember 2002 über die Berufsbildung (Berufsbildungsgesetz, BBG)"
 short: "BBG"
 lang: "de"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20190101/de/xml/fedlex-data-admin-ch-eli-cc-2003-674-20190101-de-xml-1.xml"
+version: "2021-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20210801/de/xml/fedlex-data-admin-ch-eli-cc-2003-674-20210801-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz*<br>*über die Berufsbildung
 
 (Berufsbildungsgesetz, BBG)
 
-vom 13. Dezember 2002 (Stand am 1. Januar 2019)
+vom 13. Dezember 2002 (Stand am 1. August 2021)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -228,7 +228,7 @@ Die Bildungsverordnungen regeln insbesondere:
 
 <sup>3</sup> Die Qualifikationsverfahren für die nicht formalisierten Bildungen orientieren sich an den entsprechenden Bildungsverordnungen.
 
-<sup>4</sup> …[^8]
+<sup>4</sup> ...[^8]
 
 ## 3. Abschnitt: Anbieter
 
@@ -425,7 +425,7 @@ Nur Inhaberinnen und Inhaber eines Abschlusses der beruflichen Grundbildung und 
 
 <sup>1</sup> Das eidgenössische Berufsmaturitätszeugnis erhält, wer ein eidgenössisches Fähigkeitszeugnis besitzt und die vom Bund anerkannte Berufsmaturitätsprüfung bestanden oder ein gleichwertiges Qualifikationsverfahren erfolgreich durchlaufen hat.
 
-<sup>2</sup> …[^13]
+<sup>2</sup> ...[^13]
 
 <sup>3</sup> Die Kantone sorgen für die Durchführung der Berufsmaturitätsprüfungen und stellen die Zeugnisse aus. Ergänzend kann auch der Bund solche Prüfungen durchführen.
 
@@ -485,40 +485,13 @@ Nur Inhaberinnen und Inhaber eines Abschlusses der beruflichen Grundbildung und 
 
 Für die Bildung von anderen Berufsbildungsverantwortlichen wie Prüfungsexpertinnen und Prüfungsexperten sowie von weiteren in der Berufsbildung tätigen Personen kann der Bund Angebote bereitstellen.
 
-###### Art. 48 Förderung der Berufspädagogik; Eidgenössisches Hochschulinstitut für Berufsbildung (Institut)[^14]
+###### Art. 48[^14] Förderung der Berufspädagogik
 
 <sup>1</sup> Der Bund fördert die Berufspädagogik.
 
-<sup>2</sup>
+<sup>2</sup> Er führt zu diesem Zweck die Eidgenössische Hochschule für Berufsbildung (EHB). Die Aufgaben und die Organisation der EHB sind im EHB-Gesetz vom 25. September 2020[^15] geregelt.
 
-Er führt zu diesem Zweck ein Institut auf Hochschulstufe, das folgende Aufgaben hat:
-
-- a. Bildung und Weiterbildung von Berufsbildungsverantwortlichen, insbesondere von Lehrkräften, soweit nicht die Kantone zuständig sind;
-- b. Forschung, Studien, Pilotversuche und Dienstleistungen im Bereich der Berufsbildung und der berufsorientierten Weiterbildung.
-
-<sup>3</sup> Der Bundesrat kann das Institut mit weiteren Aufgaben von gesamtschweizerischem Interesse betrauen.
-
-<sup>4</sup> Der Bundesrat regelt das Institut. Durch eine geeignete Untergliederung nimmt er auf die Bedürfnisse der Kantone und der Sprachregionen Rücksicht.
-
-<sup>5</sup> Für Rechnung, Voranschlag und Finanzplanung des Instituts gilt das Finanzhaushaltsgesetz vom 6. Oktober 1989[^15]. Der Bundesrat kann in besonderen Fällen Abweichungen vorsehen, soweit es die Aufgaben des Instituts rechtfertigen.
-
-<sup>6</sup> Für Bildungsangebote und Dienstleistungen des Instituts kann eine Gebühr erhoben werden. Der Bundesrat erlässt die Ausführungsbestimmungen.
-
-<sup>7</sup> Der Bundesrat kann an Stelle des Instituts oder in Ergänzung dazu zusammen mit den Kantonen eine entsprechende Einrichtung schaffen oder bestehende anerkennen.
-
-<sup>8</sup> Das Institut arbeitet mit geeigneten Bildungsinstitutionen zusammen.
-
-###### Art. 48a[^16] Gewerbliche Leistungen
-
-<sup>1</sup>
-
-Das Institut kann Dritten gewerbliche Leistungen erbringen, wenn diese Leistungen:
-
-- a. mit den Hauptaufgaben in einem engen Zusammenhang stehen;
-- b. die Erfüllung der Hauptaufgaben nicht beeinträchtigen; und
-- c. keine bedeutenden zusätzlichen sachlichen und personellen Mittel erfordern.
-
-<sup>2</sup> Gewerbliche Leistungen sind auf der Grundlage einer Kosten- und Leistungsrechnung zu mindestens kostendeckenden Preisen zu erbringen. Das WBF kann für bestimmte Leistungen Ausnahmen zulassen, wenn dadurch die Privatwirtschaft nicht konkurrenziert wird.
+###### Art. 48a[^16]
 
 # 7. Kapitel: Berufs-, Studien- und Laufbahnberatung
 
@@ -668,6 +641,7 @@ Die Bundesversammlung bewilligt jeweils mit einfachem Bundesbeschluss für eine 
   - 1. die Pauschalbeiträge an die Kantone nach Artikel 53,
   - 2. die Beiträge nach Artikel 56 an die Durchführung eidgenössischer Berufsprüfungen und eidgenössischer höherer Fachprüfungen sowie an Bildungsgänge höherer Fachschulen,
   - 3. die Beiträge nach Artikel 56*a* an Absolventinnen und Absolventen von vorbereitenden Kursen;
+- a<sup>bis</sup>.[^24] den Zahlungsrahmen für die Abgeltungen für die EHB nach Artikel 48 Absatz 2;
 - b.
   den Verpflichtungskredit für:
   - 1. die Beiträge nach Artikel 54 an Projekte zur Entwicklung der Berufsbildung und zur Qualitätsentwicklung,
@@ -681,9 +655,9 @@ Die Bundesversammlung bewilligt jeweils mit einfachem Bundesbeschluss für eine 
 
 <sup>1</sup> Zur Förderung der Berufsbildung können Organisationen der Arbeitswelt, die für Bildung und Weiterbildung sowie Prüfungen zuständig sind, eigene Berufsbildungsfonds schaffen und äufnen.
 
-<sup>2</sup> Die Organisationen umschreiben den Förderungszweck ihres Berufsbildungsfonds. Insbesondere sollen sie die Betriebe in ihrer Branche in der berufsspezifischen Bildung unterstützen.[^24]
+<sup>2</sup> Die Organisationen umschreiben den Förderungszweck ihres Berufsbildungsfonds. Insbesondere sollen sie die Betriebe in ihrer Branche in der berufsspezifischen Bildung unterstützen.[^25]
 
-<sup>3</sup> Der Bundesrat kann auf Antrag der zuständigen Organisation deren Berufsbildungsfonds für alle Betriebe der Branche verbindlich erklären und diese zur Entrichtung von Bildungsbeiträgen verpflichten. Dabei gelten sinngemäss die Bestimmungen des Bundesgesetzes vom 28. September 1956[^25] über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen.
+<sup>3</sup> Der Bundesrat kann auf Antrag der zuständigen Organisation deren Berufsbildungsfonds für alle Betriebe der Branche verbindlich erklären und diese zur Entrichtung von Bildungsbeiträgen verpflichten. Dabei gelten sinngemäss die Bestimmungen des Bundesgesetzes vom 28. September 1956[^26] über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen.
 
 <sup>4</sup>
 
@@ -711,8 +685,8 @@ Voraussetzung für die Verbindlicherklärung ist, dass:
 Rechtsmittelbehörden sind:
 
 - a. eine vom Kanton bezeichnete kantonale Behörde für Verfügungen kantonaler Behörden und von Anbietern mit kantonalem Auftrag;
-- b.[^26] das SBFI für andere Verfügungen von Organisationen ausserhalb der Bundesverwaltung;
-- c. und d.[^27] …
+- b.[^27] das SBFI für andere Verfügungen von Organisationen ausserhalb der Bundesverwaltung;
+- c. und d.[^28] ...
 
 <sup>2</sup> Im Übrigen richtet sich das Verfahren nach den allgemeinen Bestimmungen über die Bundesverwaltungsrechtspflege.
 
@@ -738,7 +712,7 @@ Mit Busse wird bestraft, wer:
 - a. einen geschützten Titel führt, ohne die erforderlichen Prüfungen bestanden oder ein gleichwertiges Qualifikationsverfahren erfolgreich durchlaufen zu haben;
 - b. einen Titel verwendet, der den Eindruck erweckt, er oder sie habe die entsprechende Prüfung bestanden oder ein gleichwertiges Qualifikationsverfahren erfolgreich durchlaufen.
 
-<sup>2</sup> Die Strafbestimmungen des Bundesgesetzes vom 19. Dezember 1986[^28] gegen den unlauteren Wettbewerb bleiben vorbehalten.
+<sup>2</sup> Die Strafbestimmungen des Bundesgesetzes vom 19. Dezember 1986[^29] gegen den unlauteren Wettbewerb bleiben vorbehalten.
 
 ###### Art. 64 Strafverfolgung
 
@@ -767,7 +741,7 @@ Soweit der Vollzug nicht dem Bund zugewiesen ist, obliegt er den Kantonen.
 
 ###### Art. 67 Übertragung von Aufgaben an Dritte
 
-Bund und Kantone können Organisationen der Arbeitswelt Vollzugsaufgaben übertragen. Diese können für Verfügungen und Dienstleistungen Gebühren erheben.[^29]
+Bund und Kantone können Organisationen der Arbeitswelt Vollzugsaufgaben übertragen. Diese können für Verfügungen und Dienstleistungen Gebühren erheben.[^30]
 
 ###### Art. 68 Anerkennung ausländischer Diplome und Ausweise; internationale Zusammenarbeit und Mobilität
 
@@ -798,7 +772,7 @@ Die Berufsbildungskommission hat folgende Aufgaben:
 
 ###### Art. 71 Eidgenössische Berufsmaturitätskommission
 
-Der Bundesrat setzt eine eidgenössische Berufsmaturitätskommission ein.[^30] Die Kommission ist beratendes Organ in Fragen der Berufsmaturität, insbesondere in Fragen der Anerkennung von Qualifikationsverfahren.
+Der Bundesrat setzt eine eidgenössische Berufsmaturitätskommission ein.[^31] Die Kommission ist beratendes Organ in Fragen der Berufsmaturität, insbesondere in Fragen der Anerkennung von Qualifikationsverfahren.
 
 # 10. Kapitel: Schlussbestimmungen
 
@@ -822,7 +796,7 @@ Die Aufhebung und die Änderung bisherigen Rechts werden im Anhang geregelt.
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 2004[^31]
+Datum des Inkrafttretens: 1. Januar 2004[^32]
 
 Anhang
 
@@ -834,14 +808,14 @@ I
 
 Folgende Erlasse werden aufgehoben:
 
-- 1. Bundesgesetz vom 19. April 1978[^32] über die Berufsbildung;
-- 2. Bundesgesetz vom 19. Juni 1992[^33] über Finanzhilfen an die Höheren Fachschulen im Sozialbereich.
+- 1. Bundesgesetz vom 19. April 1978[^33] über die Berufsbildung;
+- 2. Bundesgesetz vom 19. Juni 1992[^34] über Finanzhilfen an die Höheren Fachschulen im Sozialbereich.
 
 II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^34]
+...[^35]
 
 [^1]: SR 101
 [^2]: BBl 2000 5686
@@ -856,9 +830,9 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^11]: Ausdruck gemäss Ziff. I 8 der V vom 15. Juni 2012 (Neugliederung der Departemente), in Kraft seit 1. Jan. 2013 (AS 2012 3655). Diese Änd. wurde im ganzen Erlass berücksichtigt.
 [^12]: SR 837.0
 [^13]: Aufgehoben durch Anhang Ziff. II 2 des Hochschulförderungs- und -koordinationsgesetzes vom 30. Sept. 2011, mit Wirkung seit 1. Jan. 2015 (AS 2014 4103; BBl 2009 4561).
-[^14]: Fassung gemäss Anhang Ziff. 1 des BG vom 18. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5003; BBl 2009 7207).
-[^15]: [AS 1990 985, 1995 836 Ziff. II, 1996 3042, 1997 2022 Anhang Ziff. 2 2465 Anhang Ziff. 11, 1998 1202 Art. 7 Ziff. 3, 2847 Anhang Ziff. 5, 1999 3131, 2000 273 Anhang Ziff. 7, 2001 707 Art. 31 Ziff. 2, 2002 2471,2003 535 3543 Anhang Ziff. II 7 4265 5191, 2004 1633 Ziff. I 6 1985 Anhang Ziff. II 3 2143. AS 2006 1275 Art. 64]. Siehe heute das Finanzhaushaltgesetz vom 7. Okt. 2005 (SR 611.0).
-[^16]: Eingefügt durch Anhang Ziff. 1 des BG vom 18. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5003; BBl 2009 7207).
+[^14]: Fassung gemäss Art. 36 des EHB-Gesetzes vom 25. Sept. 2020, in Kraft seit 1. Aug. 2021 (AS 2021 414; BBl 2020 661).
+[^15]: SR 412.106
+[^16]: Eingefügt durch Anhang Ziff. 1 des BG vom 18. Juni 2010 (AS 2010 5003; BBl 2009 7207). Aufgehoben durch Art. 36 des EHB-Gesetzes vom 25. Sept. 2020, mit Wirkung 1. Aug. 2021 (AS 2021 414; BBl 2020 661).
 [^17]: SR 837.0
 [^18]: Eingefügt durch Ziff. I des BG vom 16. Dez. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 5143; BBl 2016 3089).
 [^19]: Fassung gemäss Ziff. II 4 des BG vom 6. Okt. 2006 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
@@ -866,14 +840,15 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^21]: Eingefügt durch Ziff. I des BG vom 16. Dez. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 5143; BBl 2016 3089).
 [^22]: SR 831.10
 [^23]: Fassung gemäss Ziff. I des BG vom 16. Dez. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 5143; BBl 2016 3089).
-[^24]: Fassung des zweiten Satzes gemäss Anhang Ziff. 13 des BG vom 20. Juni 2014 über die Weiterbildung, in Kraft seit 1. Jan. 2017 (AS 2016 689; BBl 2013 3729).
-[^25]: SR 221.215.311
-[^26]: Fassung gemäss Anhang Ziff. 35 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^27]: Aufgehoben durch Anhang Ziff. 35 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^28]: SR 241
-[^29]: Satz eingefügt durch Ziff. II des BG vom 17. Dez. 2004, in Kraft seit 5. Okt. 2005 (AS 2005 4635; BBl 2004 145).
-[^30]: Fassung gemäss Ziff. I 6.2 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2012 (AS 2011 5227).
-[^31]: BRB vom 19. Nov. 2003
-[^32]: [AS 1979 1687, 1985 660 Ziff. I 21, 1987 600 Art. 17 Ziff. 3, 1991 857 Anhang Ziff. 4, 1992 288 Anhang Ziff. 17 2521 Art. 55 Ziff. 1, 1996 2588 Art. 25 Abs. 2 und Anhang Ziff. 1, 1998 1822 Art. 2, 1999 2374 Ziff. I 2, 2003 187 Anhang Ziff. II 2]
-[^33]: [AS 1992 1973]
-[^34]: Die Änderungen können unter AS 2003 4557 konsultiert werden.
+[^24]: Eingefügt durch Art. 36 des EHB-Gesetzes vom 25. Sept. 2020, in Kraft seit 1. Aug. 2021 (AS 2021 414; BBl 2020 661).
+[^25]: Fassung des zweiten Satzes gemäss Anhang Ziff. 13 des BG vom 20. Juni 2014 über die Weiterbildung, in Kraft seit 1. Jan. 2017 (AS 2016 689; BBl 2013 3729).
+[^26]: SR 221.215.311
+[^27]: Fassung gemäss Anhang Ziff. 35 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^28]: Aufgehoben durch Anhang Ziff. 35 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^29]: SR 241
+[^30]: Satz eingefügt durch Ziff. II des BG vom 17. Dez. 2004, in Kraft seit 5. Okt. 2005 (AS 2005 4635; BBl 2004 145).
+[^31]: Fassung gemäss Ziff. I 6.2 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2012 (AS 2011 5227).
+[^32]: BRB vom 19. Nov. 2003
+[^33]: [AS 1979 1687, 1985 660 Ziff. I 21, 1987 600 Art. 17 Ziff. 3, 1991 857 Anhang Ziff. 4, 1992 288 Anhang Ziff. 17 2521 Art. 55 Ziff. 1, 1996 2588 Art. 25 Abs. 2 und Anhang Ziff. 1, 1998 1822 Art. 2, 1999 2374 Ziff. I 2, 2003 187 Anhang Ziff. II 2]
+[^34]: [AS 1992 1973]
+[^35]: Die Änderungen können unter AS 2003 4557 konsultiert werden.
