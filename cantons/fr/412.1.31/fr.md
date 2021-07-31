@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.1.31"
 title: "Reglement über die Maturitätsprüfungen"
 lang: "fr"
-version: "2017-08-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.1.31/versions/6369/show_as_json"
+version: "2021-08-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.1.31/versions/6842/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5882"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement concernant les examens de maturité gymnasiale
 
 (REMG)
 
-du 17.09.2001 (version entrée en vigueur le 01.08.2017)
+du 17.09.2001 (version entrée en vigueur le 01.08.2021)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -96,27 +96,9 @@ Arrête:
 
 <sup>1</sup> Les membres du jury sont tenus de garder le secret sur tout ce qui concerne les examens, notamment les questions des épreuves, les délibérations du jury et les résultats intermédiaires des personnes candidates.
 
-###### Art. 8 Commission cantonale des examens de l'enseignement secondaire du deuxième degré – Composition
+###### Art. 8 …
 
-<sup>1</sup> La Commission cantonale des examens de l'enseignement secondaire du deuxième degré est composée:
-
-- a) des recteurs/directeurs ou rectrices/directrices de chaque école de l'enseignement secondaire du deuxième degré;
-- b) des présidents ou présidentes et des secrétaires des jurys de chaque école;
-- c) du représentant fribourgeois ou de la représentante fribourgeoise à la Commission suisse de maturité;
-- d) d'une personne représentant la Direction qui préside la Commission cantonale.
-
-###### Art. 9 Commission cantonale des examens de l'enseignement secondaire du deuxième degré – Compétences
-
-<sup>1</sup> La Commission cantonale des examens de l'enseignement secondaire du deuxième degré:
-
-- a) contrôle l'application du règlement dans les écoles;
-- b) détermine les ouvrages auxiliaires et les instruments de travail autorisés pour les épreuves écrites;
-- c) s'assure, au sujet des examens, de l'équivalence des exigences dans les écoles;
-- d) propose à la Direction les conditions d'obtention de la mention «bilingue»;
-- e) fixe les dates de la session ordinaire;
-- f) fixe la durée des congés accordés aux personnes candidates pour leur préparation;
-- g) maintient les contacts nécessaires avec la Commission suisse de maturité;
-- h) propose à la Direction les changements à apporter au règlement.
+###### Art. 9 …
 
 ###### Art. 10 Session ordinaire – Publication
 
@@ -444,6 +426,8 @@ BL/AGS 2001 f 380 / d 384
 | 13.06.2017 | Art. 34 | modifié | 01.08.2017 | 2017_047 |
 | 13.06.2017 | Art. 37 | modifié | 01.08.2017 | 2017_047 |
 | 13.06.2017 | Art. 41 | modifié | 01.08.2017 | 2017_047 |
+| 26.05.2021 | Art. 8 | abrogé | 01.08.2021 | 2021_056 |
+| 26.05.2021 | Art. 9 | abrogé | 01.08.2021 | 2021_056 |
 
 # Tableau des modifications – Par article
 
@@ -454,7 +438,9 @@ BL/AGS 2001 f 380 / d 384
 | Art. 1 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 1 | modifié | 09.12.2009 | 01.01.2010 | 2009_135 |
 | Art. 8 | modifié | 09.12.2009 | 01.01.2010 | 2009_135 |
+| Art. 8 | abrogé | 26.05.2021 | 01.08.2021 | 2021_056 |
 | Art. 9 | modifié | 09.12.2009 | 01.01.2010 | 2009_135 |
+| Art. 9 | abrogé | 26.05.2021 | 01.08.2021 | 2021_056 |
 | Section 3 | modifié | 09.12.2009 | 01.01.2010 | 2009_135 |
 | Art. 17 | modifié | 09.12.2009 | 01.01.2010 | 2009_135 |
 | Art. 18 | modifié | 20.01.2004 | 01.01.2004 | 2004_014 |

@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.1.31"
 title: "Reglement über die Maturitätsprüfungen"
 lang: "de"
-version: "2017-08-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.1.31/versions/6369/show_as_json"
+version: "2021-08-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.1.31/versions/6842/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5882"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über die Maturitätsprüfungen
 
 (MPR)
 
-vom 17.09.2001 (Fassung in Kraft getreten am 01.08.2017)
+vom 17.09.2001 (Fassung in Kraft getreten am 01.08.2021)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -96,27 +96,9 @@ beschliesst:
 
 <sup>1</sup> Die Mitglieder der Prüfungskommission sind in Bezug auf alles, was die Prüfungen betrifft, insbesondere die Prüfungsfragen, die Verhandlungen der Prüfungskommission und die Zwischenresultate der Kandidatinnen und Kandidaten an die Schweigepflicht gebunden.
 
-###### Art. 8 Kantonale Prüfungskommission der Sekundarstufe 2 – Zusammensetzung
+###### Art. 8 …
 
-<sup>1</sup> Der kantonalen Prüfungskommission der Sekundarstufe 2 gehören an:
-
-- a) die Rektorinnen und Rektoren und die Direktorinnen und Direktoren aller Schulen der Sekundarstufe 2;
-- b) die Präsidentinnen und Präsidenten und die Sekretärinnen und Sekretäre der Prüfungskommissionen der einzelnen Schulen;
-- c) die Person, die den Kanton Freiburg bei der Schweizerischen Maturitätskommission vertritt;
-- d) eine Person als Vertretung der Direktion, die die kantonale Kommission präsidiert.
-
-###### Art. 9 Kantonale Prüfungskommission der Sekundarstufe 2 – Befugnisse
-
-<sup>1</sup> Die kantonale Prüfungskommission der Sekundarstufe 2:
-
-- a) kontrolliert die Anwendung des Reglements in den Schulen;
-- b) bestimmt, welche Hilfswerke und Arbeitsmittel bei den schriftlichen Prüfungen erlaubt sind;
-- c) prüft die Gleichwertigkeit der Prüfungsanforderungen in den Schulen;
-- d) schlägt der Direktion die Bedingungen für die Erlangung des Vermerks «zweisprachig» vor;
-- e) legt die Daten der ordentlichen Prüfungen fest;
-- f) setzt die schulfreie Vorbereitungszeit für die Kandidatinnen und Kandidaten fest;
-- g) unterhält die nötigen Kontakte mit der Schweizerischen Maturitätskommission;
-- h) schlägt der Direktion allfällige Reglementsänderungen vor.
+###### Art. 9 …
 
 ###### Art. 10 Ordentliche Prüfungen – Veröffentlichung
 
@@ -444,6 +426,8 @@ BL/AGS 2001 f 380 / d 384
 | 13.06.2017 | Art. 34 | geändert | 01.08.2017 | 2017_047 |
 | 13.06.2017 | Art. 37 | geändert | 01.08.2017 | 2017_047 |
 | 13.06.2017 | Art. 41 | geändert | 01.08.2017 | 2017_047 |
+| 26.05.2021 | Art. 8 | aufgehoben | 01.08.2021 | 2021_056 |
+| 26.05.2021 | Art. 9 | aufgehoben | 01.08.2021 | 2021_056 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -454,7 +438,9 @@ BL/AGS 2001 f 380 / d 384
 | Art. 1 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 1 | geändert | 09.12.2009 | 01.01.2010 | 2009_135 |
 | Art. 8 | geändert | 09.12.2009 | 01.01.2010 | 2009_135 |
+| Art. 8 | aufgehoben | 26.05.2021 | 01.08.2021 | 2021_056 |
 | Art. 9 | geändert | 09.12.2009 | 01.01.2010 | 2009_135 |
+| Art. 9 | aufgehoben | 26.05.2021 | 01.08.2021 | 2021_056 |
 | Abschnitt 3 | geändert | 09.12.2009 | 01.01.2010 | 2009_135 |
 | Art. 17 | geändert | 09.12.2009 | 01.01.2010 | 2009_135 |
 | Art. 18 | geändert | 20.01.2004 | 01.01.2004 | 2004_014 |
