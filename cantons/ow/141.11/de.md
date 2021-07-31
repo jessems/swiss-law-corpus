@@ -3,17 +3,18 @@ jurisdiction: "OW"
 number: "141.11"
 title: "Personalverordnung"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/68868/de"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/236764/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13452"
 format: "pdf"
 ---
 
 141.11
 Personalverordnung
-vom 29. Januar 1998 (Stand 1. Januar 2019)
+(PV)
+vom 29. Januar 1998 (Stand 1. August 2021)
 Der Kantonsrat des Kantons Obwalden,
-gestützt auf Artikel 56 des Staatsverwaltungsgesetzes vom 8. Juni 1997 1),
+gestützt auf Artikel 56 des Staatsverwaltungsgesetzes vom 8. Juni 19971),
 beschliesst:
 1. Allgemeine Bestimmungen
 Art. 1
@@ -34,23 +35,15 @@ die Gesetzgebung oder die Anstellungsverträge keine abweichenden Vorschriften e
 Der Regierungsrat kann für einzelne Verwaltungsbereiche abweichende,
 berufsbedingte Ausführungsbestimmungen erlassen.
 Art. 2
+1
 
 Personalgespräch
 
-1
+Das Personalgespräch zwischen direkten Vorgesetzten und Angestellten dient der Standortbestimmung, der Überprüfung der Notwendigkeit
+und Wirtschaftlichkeit der Aufgabenerfüllung, der Vereinbarung der Ziele,
+der Abklärung des Bedürfnisses nach einer Teilzeitanstellung, der Förderung der Zusammenarbeit und der beruflichen Entwicklung sowie der
+Leistungsbeurteilung.
 
-Das Personalgespräch zwischen direkten Vorgesetzten und Angestellten
-dient der Standortbestimmung, der Überprüfung der Notwendigkeit und
-Wirtschaftlichkeit der Aufgabenerfüllung, der Vereinbarung der Ziele, der
-Abklärung des Bedürfnisses nach einer Teilzeitanstellung, der Förderung
-der Zusammenarbeit und der beruflichen Entwicklung sowie der Leistungsbeurteilung.
-Art. 3
-1
-
-Fort- und Weiterbildung
-
-Der Regierungsrat regelt die Fort- und Weiterbildung im einzelnen durch
-Ausführungsbestimmungen.
 1)
 
 GDB 130.1
@@ -58,6 +51,14 @@ GDB 130.1
 OGS 1999, 4
 
 141.11
+Art. 3
+
+Fort- und Weiterbildung
+
+1
+
+Der Regierungsrat regelt die Fort- und Weiterbildung im einzelnen durch
+Ausführungsbestimmungen.
 Art. 4
 
 Rechtsschutz
@@ -121,8 +122,8 @@ Die Personalkommission berät den Regierungsrat in grundsätzlichen
 Personalfragen. Sie erarbeitet zuhanden des Regierungsrates die Vorlagen zu allgemeinverbindlichen Personalerlassen und nimmt zu grundlegenden Entscheiden Stellung, die das Personal betreffen.
 4
 
-Die Personalkommission entscheidet erstinstanzlich über Beschwerden
-zur Stellenbewertung.
+…*
+
 5
 
 Der Regierungsrat oder die Kommission kann die Erfüllung einzelner
@@ -148,10 +149,6 @@ in der Regel je Stelle schriftlich festgehalten.
 
 Bei der Bildung, Neugestaltung oder Wiederbesetzung von Stellen ist
 die Notwendigkeit der Aufgaben sowie die Zweckmässigkeit der Organisation zu prüfen.
-
-3
-
-141.11
 Art. 8
 
 Stellenausschreibung
@@ -160,6 +157,9 @@ Stellenausschreibung
 
 Die Stellen werden durch das Personalamt in der Regel öffentlich und
 zwar in weiblicher und männlicher Form ausgeschrieben.
+3
+
+141.11
 2
 
 Die Stellenanforderungen werden so umschrieben, dass sich Frauen
@@ -203,19 +203,20 @@ Erhaltung der Gesundheit und der Erfüllung sozialer Pflichten angemessen Beacht
 Der Regierungsrat regelt das Nähere in Ausführungsbestimmungen.
 
 Art. 12
-1
 
 Teilzeitarbeit
 
+1
+
 Offene oder besetzte Stellen können von der für die Anstellung zuständigen Stelle, wenn nicht sachliche Gründe dagegen sprechen, als Teilzeitstellen ausgeschrieben oder bewilligt werden.
-
-4
-
-141.11
 2
 
 Die für die Anstellung zuständige Stelle kann eine Stelle oder einen Aufgabenbereich an zwei oder mehr Personen (Jobsharing) vergeben. Für
 die Mitglieder einer Jobsharing-Gruppe besteht kein Anspruch auf Fortsetzung des Arbeitsverhältnisses, falls ein Mitglied kündigt.
+
+4
+
+141.11
 Art. 13
 
 Nacht- und Sonntagsarbeit
@@ -249,9 +250,8 @@ Art. 15 *
 
 1
 
-Die Angestellten sind verpflichtet Überstunden zu leisten, wenn dies eine
-ausserordentliche Geschäftslast oder dringende Arbeiten erfordern und
-dies den Angestellten zugemutet werden kann.
+Die Angestellten sind verpflichtet Überstunden zu leisten, wenn dies eine ausserordentliche Geschäftslast oder dringende Arbeiten erfordern
+und dies den Angestellten zugemutet werden kann.
 2
 
 Überstunden sind Arbeitsstunden, welche über die vereinbarte Arbeitszeit hinaus geleistet werden, wenn die Zeitreserven der gleitenden
@@ -260,10 +260,6 @@ Arbeitszeit ausgeschöpft sind.
 
 Überstunden werden nur anerkannt, wenn die Vorgesetzten sie ausdrücklich angeordnet oder akzeptiert haben. Die Anordnung von Überstunden ausserhalb des Leistungsauftrags bedarf der Zustimmung des
 Regierungsrats.
-
-5
-
-141.11
 4
 
 Werden Überstunden angeordnet, so hat die betroffene Person dies bei
@@ -275,6 +271,9 @@ vorgesetzten Person zu melden.
 
 Überstunden sind durch Freizeit von gleicher Dauer auszugleichen. Die
 Vorgesetzten schaffen in ihren Bereichen die entsprechenden Voraussetzungen. Der Ausgleich hat innert Jahresfrist zu erfolgen.
+5
+
+141.11
 6
 
 Ist ein Ausgleich durch Freizeit nicht möglich, so werden anerkannte
@@ -309,25 +308,24 @@ den Sozialzulagen.
 
 Wird die Stelle aufgehoben und besteht für die Angestellten eine besondere Härte, so erhalten Angestellte nach acht Dienstjahren einen Monatslohn. Ihr Anspruch erhöht sich um einen Monatslohn für je drei weitere
 Dienstjahre bis zum Maximum von fünf Monatslöhnen bei 20 Dienstjahren.
-
-6
-
-141.11
 5. Ferien und Urlaub
 Art. 18
+1
 
 Ferien
 
-1
-
 Der Ferienanspruch pro Kalenderjahr beträgt:
 a.
-bis und mit dem Kalenderjahr, in dem das 20. Lebensjahr erfüllt wird,
-25 Arbeitstage;
+bis und mit dem Kalenderjahr, in dem das 20. Lebensjahr erfüllt
+wird, 25 Arbeitstage;
 b.
 ab dem Kalenderjahr, in dem das 21. Lebensjahr erfüllt wird,
 20 Arbeitstage;
+6
+
+141.11
 c.
+
 ab dem Kalenderjahr, in dem das 50. Lebensjahr erfüllt wird,
 25 Arbeitstage;
 d. * ab dem Kalenderjahr, in dem das 60. Lebensjahr erfüllt wird,
@@ -339,8 +337,7 @@ den dienstlichen Bedürfnissen die persönlichen Wünsche angemessen zu
 berücksichtigen.
 3
 
-Die Ferien dienen der Erholung. Sie sind in der Regel in ganzen Wochen
-zu beziehen.
+Die Ferien dienen der Erholung. Sie sind in der Regel in ganzen Wochen zu beziehen.
 4
 
 Ferienansprüche können nur mit Einwilligung der Vorgesetzten ins folgende Jahr verschoben werden.
@@ -355,13 +352,21 @@ Neben den staatlich anerkannten Feiertagen sind dienstfrei: 2. Januar
 2
 
 Angestellte haben zudem Anspruch auf bezahlten Kurzurlaub, wenn besondere private Ereignisse und Verpflichtungen dies rechtfertigen. Es besteht insbesondere Anspruch auf:
-a.
-einen freien Tag für die eigene Trauung, die Geburt eines eigenen
-Kindes, die Trauung eines eigenen Kindes oder für den Umzug des
-eigenen Haushaltes;
-b.
-bis drei freie Tage für Todesfälle in der eigenen Familie (Ehepartner,
-Kinder, Eltern oder Schwiegereltern).
+a. * einen freien Arbeitstag bei der eigenen Heirat (einschliesslich ziviler
+Trauung) oder bei Eintragung der Partnerschaft;
+b. * einen freien Arbeitstag bei der Heirat (einschliesslich ziviler Trauung) oder bei Eintragung der Partnerschaft eines eigenen Kindes;
+c. * die erforderliche Zeit bis einen freien Arbeitstag bei Umzug des eigenen Haushaltes;
+d. * bis drei freie Arbeitstage beim Tod des Ehegatten oder der Ehegattin, des eingetragenen Partners oder der eingetragenen Partnerin,
+des Lebenspartners oder der Lebenspartnerin, eines Eltern- oder
+Schwiegerelternteils oder eines Kindes;
+e. * die erforderliche Zeit bis zu drei freien Arbeitstagen bei einer Erkrankung oder einem Unfall eines Familienmitglieds, des eingetragenen
+Partners oder der eingetragenen Partnerin, des Lebenspartners
+oder der Lebenspartnerin für die erste Pflege und die Organisation
+der weiteren Pflege.
+
+7
+
+141.11
 Art. 20
 
 Urlaub
@@ -369,9 +374,6 @@ Urlaub
 1
 
 Bei Urlaub werden Angestellte ohne Veränderung ihres Dienstverhältnisses für beschränkte Zeit ganz oder teilweise von der Pflicht zur Arbeitsleistung befreit.
-7
-
-141.11
 2
 
 Unbezahlter oder bezahlter Urlaub kann bewilligt werden, wenn besondere Umstände vorliegen, wie insbesondere gesundheitliche oder familiäre Gründe, freiwillige gemeinnützige Dienstleistungen oder berufliche
@@ -404,7 +406,12 @@ der Regierungsrat bei bezahltem Urlaub von mehr als zehn Arbeitstagen.
 Freiwillig bezahlter Urlaub kann mit der Auflage verbunden werden, das
 Dienstverhältnis bis zu drei Jahre fortzusetzen. Wird das Dienstverhältnis
 auf Gesuch hin oder aus eigenem Verschulden vorzeitig aufgelöst, so
-sind die freiwillig erbrachten Leistungen des Arbeitgebers anteilmässig zurückzuzahlen.
+sind die freiwillig erbrachten Leistungen des Arbeitgebers anteilmässig
+zurückzuzahlen.
+
+8
+
+141.11
 6. Lohn, Prämien und Zulagen
 Art. 21
 
@@ -421,13 +428,8 @@ a.
 die interne Lohngerechtigkeit;
 b.
 die Arbeitsmarktlage;
-8
-
-141.11
 c.
-
 der objektiv ausgewiesene Verwaltungserfolg.
-
 3
 
 Die interne Lohngerechtigkeit wird gewährleistet durch:
@@ -450,7 +452,15 @@ Stellenbewertung
 
 1
 
-Die Anforderungen und Belastungen jeder Stelle werden durch das Personalamt im Einvernehmen mit dem zuständigen Departement personenund geschlechtsunabhängig bewertet. Der Regierungsrat legt durch Ausführungsbestimmungen das System der Stellenbewertung sowie Verfahren und Zuständigkeiten bei der Bewertung im einzelnen fest.
+Die Anforderungen und Belastungen jeder Stelle werden durch das Personalamt auf Antrag des zuständigen Departements personen- und geschlechtsunabhängig bewertet. Der Regierungsrat legt durch Ausführungsbestimmungen das System der Stellenbewertung im Einzelnen
+fest. *
+2
+
+Die Angestellten können die sie betreffende Stellenbewertung des Personalamts innert 20 Tagen beim Regierungsrat anfechten. *
+3
+
+Das Personalamt entscheidet unabhängig von Antrag oder Weisungen
+der Departemente und informiert den Regierungsrat jährlich über Änderungen von Stellenbewertungen. *
 Art. 23
 
 Funktionsstufen
@@ -458,6 +468,9 @@ Funktionsstufen
 1
 
 Jede Stelle wird aufgrund der Stellenbewertung einer Funktionsstufe zugeordnet. Der Regierungsrat bestimmt die Anzahl der Funktionsstufen.
+9
+
+141.11
 2
 
 Der Regierungsrat bestimmt für jede Funktionsstufe ein Leistungslohnband, das eine stellen-, leistungs- und marktgerechte Entlöhnung ermöglicht. Er berücksichtigt bei der Festlegung der Leistungslohnbänder seine
@@ -478,16 +491,11 @@ Der Lohn der Angestellten setzt sich zusammen aus:
 a.
 dem Funktions- und Leistungslohn, die zusammen den Grundlohn
 ergeben;
-9
-
-141.11
 b.
-c.
-
 Treueprämien;
+c.
 Zulagen und Entschädigungen, welche in besonderen Vorschriften
 geregelt sind.
-
 2
 
 In Ergänzung zum Lohn können ausgerichtet werden:
@@ -509,13 +517,16 @@ Funktionslohn
 
 Der Funktionslohn entspricht dem Mindestlohn des Leistungslohnbandes. Damit werden die Anforderungen und Belastungen einer Stelle unabhängig von Leistung und Erfahrung abgegolten.
 Art. 26
+1
 
 Leistungslohn
 
-1
-
 Der Leistungslohn ist jener Lohnbestandteil, der jährlich aufgrund der
 Leistungsbeurteilung sowie aufgrund der Position innerhalb des Leistungslohnbandes, beziehungsweise in bezug auf die Lohnleitlinie, neu bestimmt wird.
+
+10
+
+141.11
 2
 
 Die Leistungsbeurteilung stützt sich auf die ganzheitliche Beurteilung der
@@ -531,7 +542,7 @@ Nach zehn Dienstjahren und anschliessend nach je weiteren fünf Dienstjahren erh
 oder eine Woche bezahlten Urlaub.
 2
 
-Lehrerinnen und Lehrern wird die Treueprämie ausbezahlt.
+Lehrpersonen wird die Treueprämie ausbezahlt. *
 
 3
 
@@ -541,18 +552,13 @@ dem Unterbruch mitgezählt. Unbezahlter Urlaub von mehr als einem Monat gilt nic
 
 Treueprämien werden aufgrund des durchschnittlichen Pensums der
 letzten fünf Jahre berechnet.
-
-10
-
-141.11
 Art. 28
 
 Steuerung des gesamten Personalaufwandes
 
 1
 
-Der Regierungsrat beantragt dem Kantonsrat mit dem Voranschlag die
-aufgrund der zu erbringenden Leistungen notwendige Lohnsumme.
+Der Regierungsrat beantragt dem Kantonsrat mit dem Budget die aufgrund der zu erbringenden Leistungen notwendige Lohnsumme. *
 2
 
 Der Regierungsrat berücksichtigt bei der Berechnung der gesamten
@@ -561,15 +567,15 @@ der Lebenshaltungskosten, die allgemeine Wirtschaftslage, die personalund lohnpo
 3
 
 Der Regierungsrat hört die Personalverbände vor der Verabschiedung
-des Voranschlages zuhanden des Kantonsrates an.
+des Budgets zuhanden des Kantonsrats an. *
 Art. 29
 
 Vorgaben des Regierungsrates
 
 1
 
-Nach Genehmigung des Voranschlages entscheidet der Regierungsrat
-über die Verwendung der bewilligten Lohnsumme.
+Nach Genehmigung des Budgets entscheidet der Regierungsrat über
+die Verwendung der bewilligten Lohnsumme. *
 2
 
 Für die jährliche Neubestimmung der Leistungslohnanteile sowie für
@@ -579,15 +585,17 @@ Arbeitsmarkt dies rechtfertigen.
 3
 
 Der Regierungsrat hört vor seinem Entscheid die Personalverbände an.
+11
 
+141.11
 Art. 30
 
 Bestimmung des Jahreslohnes
 
 1
 
-Der Jahreslohn (Grundlohn) für das nachfolgende Jahr wird gemäss dieser Verordnung jährlich neu festgelegt. Der Grundlohn des Vorjahres dient
-als Berechnungsgrundlage.
+Der Jahreslohn (Grundlohn) für das nachfolgende Jahr wird gemäss dieser Verordnung jährlich neu festgelegt. Der Grundlohn des Vorjahres
+dient als Berechnungsgrundlage.
 Art. 31
 
 Auszahlung
@@ -600,9 +608,6 @@ Arbeitszeit, so werden Grundlohn und Monatslöhne entsprechend angepasst.
 
 Zulagen werden mindestens quartalsweise ausbezahlt.
 
-11
-
-141.11
 Art. 32
 
 Lohnfindung bei Neuanstellungen
@@ -634,17 +639,6 @@ von Fr. 1 200.– je Kind pro Jahr ausbezahlt. Der Regierungsrat kann die
 Familienzulage der Teuerung anpassen. Können für dasselbe Kind aufgrund weiterer gesetzlicher Bestimmungen oder aufgrund vertraglicher
 Vereinbarung Leistungen im Sinne dieser Familienzulage von Dritten bezogen werden, so ist die Familienzulage um den betreffenden Betrag zu
 kürzen.
-3
-
-Der Anspruch auf Sozialzulagen oder dessen Wegfall ist dem Personalamt mitzuteilen. Unberechtigterweise bezogene Sozialzulagen müssen
-zurückbezahlt werden.
-Art. 34 *
-1
-
-Mutterschaftsurlaub
-
-Die Angestellte hat vom Tag der Niederkunft an Anspruch auf einen Mutterschaftsurlaub von 16 Wochen.
-
 2)
 
 12
@@ -652,6 +646,18 @@ Die Angestellte hat vom Tag der Niederkunft an Anspruch auf einen Mutterschaftsu
 GDB 857.1
 
 141.11
+3
+
+Der Anspruch auf Sozialzulagen oder dessen Wegfall ist dem Personalamt mitzuteilen. Unberechtigterweise bezogene Sozialzulagen müssen
+zurückbezahlt werden.
+Art. 34 *
+
+Mutterschaftsurlaub
+
+1
+
+Die Angestellte hat vom Tag der Niederkunft an Anspruch auf einen
+Mutterschaftsurlaub von 16 Wochen.
 2
 
 Dauerte das Arbeitsverhältnis vor dem Antritt des Urlaubs mindestens
@@ -666,13 +672,44 @@ Der Mutterschaftsurlaub hat keine Kürzung des Ferienanspruchs zur
 Folge. Krankheits-, Unfall- und Feiertage, die in die Zeit des Mutterschaftsurlaubs fallen, können nicht nachbezogen werden. Dies gilt auch
 für die Schulferien der Lehrerinnen, sofern neben dem Mutterschaftsurlaub mindestens vier Wochen Ferien pro Kalenderjahr bezogen werden
 können.
+Art. 34a *
+
+Vaterschaftsurlaub
+
+1
+
+Der Angestellte hat vom Tag der Geburt des Kindes an Anspruch auf
+einen Vaterschaftsurlaub von zwei Wochen.
+2
+
+Dauert das Arbeitsverhältnis vor der Geburt des Kindes mindestens zwei
+Jahre, so hat der Angestellte während des gesamten Vaterschaftsurlaubs
+Anspruch auf 100 Prozent des Grundlohns. Andernfalls besteht Anspruch
+auf die Vaterschaftsentschädigung gemäss dem Bundesgesetz über den
+Erwerbsersatz für Dienstleistende und bei Mutterschaft (Erwerbsersatzgesetz) 4).
+3
+
+Die durch die Ausgleichskasse zu entrichtenden Erwerbsausfallentschädigungen fallen an den Arbeitgeber.
+4
+
+Die Anspruchsvoraussetzungen, die Rahmenfrist sowie der Beginn und
+das Ende des Anspruchs richten sich nach dem Erwerbsersatzgesetz.
+
+3)
+4)
+
+SR 834.1
+SR 834.1
+13
+
+141.11
 Art. 35
 
 Unfallversicherung
 
 1
 
-Angestellte sind gegen Betriebsunfall versichert. Beträgt das Arbeitspensum mehr als das vom Bundesgesetz über die Unfallversicherung 4) pro
+Angestellte sind gegen Betriebsunfall versichert. Beträgt das Arbeitspensum mehr als das vom Bundesgesetz über die Unfallversicherung 5) pro
 Woche vorgeschriebene Minimalpensum für die Nichtbetriebsunfallversicherung, so sind sie zusätzlich gegen Nichtbetriebsunfall versichert. Die
 Prämie für die obligatorische Versicherung der Nichtbetriebsunfälle tragen
 die Angestellten.
@@ -686,20 +723,12 @@ Arbeitsunfähig ist, wem wegen Krankheit oder Unfall die Fortsetzung der
 Arbeit nicht zugemutet werden kann.
 2
 
-Für eine Arbeitsunfähigkeit von mehr als drei Arbeitstagen ist unaufgefordert ein Arztzeugnis vorzulegen.
+Für eine Arbeitsunfähigkeit von mehr als sieben Kalendertagen ist unaufgefordert ein Arztzeugnis vorzulegen. In Ausnahmefällen kann bereits
+vorher ein Arztzeugnis verlangt werden. *
 3
 
 Gibt der gesundheitliche Zustand von Angestellten zu Besorgnis Anlass
 oder bestehen Zweifel an der Leistungsfähigkeit, so kann die für die Anstellung zuständige Stelle oder das Personalamt ein Arztzeugnis verlangen oder die Durchführung einer vertrauensärztlichen Untersuchung veranlassen. *
-
-3)
-4)
-
-SR 834.1
-SR 832.20
-13
-
-141.11
 Art. 37
 
 Lohnfortzahlung bei Arbeitsverhinderung wegen Arbeitsunfähigkeit
@@ -720,6 +749,13 @@ Kollektiv-Krankentaggeldversicherung abschliessen. Die Hälfte der Prämie trage
 
 …*
 
+5)
+
+14
+
+SR 832.20
+
+141.11
 Art. 38
 
 Arbeitsverhinderung wegen Dienstleistung
@@ -737,30 +773,17 @@ Lohnfortzahlung bei Arbeitsverhinderung wegen Dienstleistung
 Bei Arbeitsverhinderung wegen Dienstleistung bestehen folgende Ansprüche auf Lohnfortzahlung:
 a.
 50 Prozent des Lohnes für Ledige sowie 80 Prozent des Lohnes für
-Verheiratete und für Ledige mit Unterhalts- oder Unterstützungspflichten während der Rekrutenschule als Angehörige der Armee 5)
-oder während des ersten Einsatzes im zivilen Ersatzdienst 6), sofern
+Verheiratete und für Ledige mit Unterhalts- oder Unterstützungspflichten während der Rekrutenschule als Angehörige der Armee 6)
+oder während des ersten Einsatzes im zivilen Ersatzdienst 7), sofern
 die zivildienstpflichtige Person die Rekrutenschule nicht besucht
 oder nicht bestanden hat;
-
-5)
-6)
-
-14
-
-Art. 49 und 50 Militärgesetz, SR 510.10
-Art. 8 Zivildienstgesetz, SR 824.0
-
-141.11
 b.
-
 100 Prozent des Lohnes in den ersten vier Wochen und anschliessend 50 Prozent des Lohnes für Ledige sowie 80 Prozent des Lohnes für Verheiratete und für Ledige mit Unterhalts- oder Unterstützungspflichten während den übrigen obligatorischen Ausbildungsdiensten als Angehörige der Armee, während den obligatorischen
-Ausbildungsdiensten des Rotkreuzdienstes 7), des Zivilschutzes8), der
-Feuerwehrkader und Spezialisten9) sowie während weiterer Einsätze
-im zivilen Ersatzdienst.
-
+Ausbildungsdiensten des Rotkreuzdienstes8), des Zivilschutzes9), der
+Feuerwehrkader und Spezialisten10) sowie während weiterer Einsätze im zivilen Ersatzdienst.
 2
 
-Bei allen übrigen Dienstleistungen, wie Friedensförderungs-, Assistenzoder Aktivdienste10), entscheidet der Regierungsrat über die Lohnfortzahlung.
+Bei allen übrigen Dienstleistungen, wie Friedensförderungs-, Assistenzoder Aktivdienste11), entscheidet der Regierungsrat über die Lohnfortzahlung.
 3
 
 Sind Angestellte pro Kalenderjahr während mehr als einem Monat wegen Dienstleistung an der Arbeitsleistung verhindert, so werden die Ferien
@@ -771,6 +794,23 @@ Erwerbsersatzleistungen und allfällige andere Entschädigungen fallen
 bei Lohnfortzahlung gemäss Absatz 1 dem Arbeitgeber zu. Übersteigen
 die Erwerbsersatzleistungen die Entschädigungen des Arbeitgebers, so
 fällt der darüber hinausgehende Betrag den Angestellten zu.
+
+6)
+7)
+8)
+9)
+10)
+11)
+
+Art. 49 und 50 Militärgesetz, SR 510.10
+Art. 8 Zivildienstgesetz, SR 824.0
+Art. 10 Verordnung über den Rotkreuzdienst, SR 513.52
+Art. 16 Zivilschutzgesetz, SR 520.1
+Art. 10 Abs. 3 Feuerschutzgesetz, GDB 546.1
+Art. 65 ff. Militärgesetz, SR 510.10
+15
+
+141.11
 Art. 40
 
 Leistungen im Todesfall
@@ -794,18 +834,6 @@ Personen werden im Stellenplan im Rahmen der verbleibenden Arbeitsleistung aufge
 
 Der Regierungsrat regelt das Nähere durch Ausführungsbestimmungen.
 
-7)
-8)
-9)
-10)
-
-Art. 10 Verordnung über den Rotkreuzdienst, SR 513.52
-Art. 16 Zivilschutzgesetz, SR 520.1
-Art. 10 Abs. 3 Feuerschutzgesetz, GDB 546.1
-Art. 65 ff. Militärgesetz, SR 510.10
-15
-
-141.11
 8. Übergangs- und Schlussbestimmungen
 Art. 42
 
@@ -814,7 +842,7 @@ Ergänzendes Recht
 1
 
 Soweit das kantonale Personalrecht einen bestimmten Fall nicht regelt,
-gilt das Schweizerische Obligationenrecht 11) ergänzend.
+gilt das Schweizerische Obligationenrecht12) ergänzend.
 Art. 43
 
 Übergangsbestimmungen zum Lohn
@@ -834,12 +862,20 @@ Solange die Grundlagen der Leistungsbeurteilung für Lehrpersonen
 noch nicht bestehen, legt die zuständige Behörde eine Lohnleitlinie fest.
 Die persönliche Lohnentwicklung wird in diesen Fällen ohne Leistungsbezug, aber ebenfalls aufgrund der Position in bezug auf die Lohnleitlinie
 jährlich neu bestimmt.
+
+12)
+
+16
+
+SR 220
+
+141.11
 Art. 44
 1
 
 Änderung bisherigen Rechts
 
-...12)
+...13)
 
 Art. 45
 
@@ -849,32 +885,12 @@ Aufhebung bisherigen Rechts
 
 Mit dem Inkrafttreten dieser Verordnung werden aufgehoben:
 a.
-die Beamtenordnung vom 27. Oktober 1971;13)
+die Beamtenordnung vom 27. Oktober 1971;14)
 b.
 die Ausführungsbestimmungen über die Besoldungseinstufung des
-Staatspersonals vom 5. September 1989;14)
+Staatspersonals vom 5. September 1989;15)
 c.
-...15)
-
-11)
-12)
-
-13)
-
-14)
-15)
-
-16
-
-SR 220
-Die Änderungen bisherigen Rechts sind in den entsprechenden Erlassen nachgeführt und können unter OGS 1999, 4 konsultiert werden
-OGS 1971, 133, OGS 1986, 26, OGS 1989, 83, OGS 1991, 33, OGS 1993, 51,
-OGS 1993, 82
-OGS 1989, 125, OGS 1991, 66
-Die Änderung bisherigen Rechts ist im entsprechenden Erlass nachgeführt und
-kann unter OGS 1999, 4 konsultiert werden
-
-141.11
+...16)
 Art. 46
 
 Ausführungsbestimmungen
@@ -905,12 +921,29 @@ die Ausgestaltung der Leistungs- und Anerkennungsprämien;
 k.
 die Befugnisse der Vorgesetzten bei der Verwendung der bewilligten
 Mittel.
+
+13)
+
+14)
+
+15)
+16)
+
+Die Änderungen bisherigen Rechts sind in den entsprechenden Erlassen nachgeführt und können unter OGS 1999, 4 konsultiert werden
+OGS 1971, 133, OGS 1986, 26, OGS 1989, 83, OGS 1991, 33, OGS 1993, 51,
+OGS 1993, 82
+OGS 1989, 125, OGS 1991, 66
+Die Änderung bisherigen Rechts ist im entsprechenden Erlass nachgeführt und
+kann unter OGS 1999, 4 konsultiert werden
+17
+
+141.11
 Art. 47
 1
 
 Inkrafttreten
 
-Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt. 16)
+Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.17)
 
 2
 
@@ -919,12 +952,6 @@ Er kann das neue Lohnsystem sowie weitere Regelungen zu den Sozialversicherungen
 
 Diese Verordnung unterliegt dem fakultativen Referendum.
 
-16)
-
-Vom Regierungsrat auf 1. Januar 1999, Art. 6 und 22 auf 1. April 1998 in Kraft gesetzt
-17
-
-141.11
 Informationen zum Erlass
 Ursprüngliche Fundstelle: OGS 1999, 4
 geändert durch:
@@ -940,12 +967,19 @@ März 2001 (OGS 2001, 9),
 2011, 70, OGS 2012, 1),
 - Nachtrag vom 17. Dezember 2018 (OGS 2018, 46), Botschaft und Vorlage des Regierungsrats vom 13. November 2018, Kantonsratssitzungen
 vom 5. und 17. Dezember 2018 (22.18.05), in Kraft seit 1. Januar 2019
-(OGS 2019, 5)
+(OGS 2019, 5),
+- Nachtrag vom 27. Mai 2021 (OGS 2021, 20), Botschaft und Vorlage des
+Regierungsrats vom 22. März 2021, Kantonsratssitzungen vom 27. Mai
+2021 (22.21.01), in Kraft seit 1. August 2021 (OGS 2021, 27)
 Der Nachtrag vom 11. September 2008 (Vaterschaftsurlaub; OGS 2008,
 71, OGS 2009, 67) wurde an der Volksabstimmung vom 8. Februar 2009
 (OGS 2009, 11) abgelehnt
 
+17)
+
 18
+
+Vom Regierungsrat auf 1. Januar 1999, Art. 6 und 22 auf 1. April 1998 in Kraft gesetzt
 
 141.11
 
@@ -999,10 +1033,78 @@ OGS 2011, 70
 17.12.2018
 17.12.2018
 17.12.2018
+27.05.2021
+27.05.2021
 
 01.01.2019
 01.01.2019
 01.01.2019
+01.08.2021
+01.08.2021
+
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+
+OGS 2018, 46
+OGS 2018, 46
+OGS 2018, 46
+OGS 2021, 20
+OGS 2021, 20
+
+27.05.2021
+
+01.08.2021
+
+geändert
+
+OGS 2021, 20
+
+27.05.2021
+
+01.08.2021
+
+eingefügt
+
+OGS 2021, 20
+
+27.05.2021
+
+01.08.2021
+
+eingefügt
+
+OGS 2021, 20
+
+27.05.2021
+
+01.08.2021
+
+eingefügt
+
+OGS 2021, 20
+
+27.05.2021
+27.05.2021
+27.05.2021
+27.05.2021
+27.05.2021
+27.05.2021
+27.05.2021
+27.05.2021
+27.05.2021
+
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
 
 Erlass
 Art. 1 Abs. 2
@@ -1016,14 +1118,46 @@ d.
 Art. 36 Abs. 3
 Art. 37 Abs. 1
 Art. 37 Abs. 2
+Art. 6 Abs. 4
+Art. 19 Abs. 2,
+a.
+Art. 19 Abs. 2,
+b.
+Art. 19 Abs. 2,
+c.
+Art. 19 Abs. 2,
+d.
+Art. 19 Abs. 2,
+e.
+Art. 22 Abs. 1
+Art. 22 Abs. 2
+Art. 22 Abs. 3
+Art. 27 Abs. 2
+Art. 28 Abs. 1
+Art. 28 Abs. 3
+Art. 29 Abs. 1
+Art. 34a
+Art. 36 Abs. 2
 
 geändert
+eingefügt
+eingefügt
 geändert
+geändert
+geändert
+geändert
+eingefügt
 geändert
 
-OGS 2018, 46
-OGS 2018, 46
-OGS 2018, 46
+OGS 2021, 20
+OGS 2021, 20
+OGS 2021, 20
+OGS 2021, 20
+OGS 2021, 20
+OGS 2021, 20
+OGS 2021, 20
+OGS 2021, 20
+OGS 2021, 20
 
 19
 
@@ -1043,10 +1177,30 @@ Fundstelle
 Erlass
 Art. 1 Abs. 2
 Art. 1 Abs. 2
+Art. 6 Abs. 4
 Art. 15
 Art. 18 Abs. 1,
 d.
+Art. 19 Abs. 2,
+a.
+Art. 19 Abs. 2,
+b.
+Art. 19 Abs. 2,
+c.
+Art. 19 Abs. 2,
+d.
+Art. 19 Abs. 2,
+e.
+Art. 22 Abs. 1
+Art. 22 Abs. 2
+Art. 22 Abs. 3
+Art. 27 Abs. 2
+Art. 28 Abs. 1
+Art. 28 Abs. 3
+Art. 29 Abs. 1
 Art. 34
+Art. 34a
+Art. 36 Abs. 2
 Art. 36 Abs. 3
 Art. 37 Abs. 1
 Art. 37 Abs. 2
@@ -1056,49 +1210,129 @@ Art. 37 Abs. 3
 29.01.1998
 26.01.2001
 25.01.2002
+27.05.2021
 05.05.2006
 01.12.2011
 
 01.01.1999
 01.03.2001
 01.01.2002
+01.08.2021
 01.07.2006
 01.01.2012
 
 Erstfassung
 geändert
 geändert
+aufgehoben
 totalrevidiert
 eingefügt
 
 OGS 1999, 4
 OGS 2001, 9
 OGS 2002, 2
+OGS 2021, 20
 OGS 2006, 34
 OGS 2011, 70
 
+27.05.2021
+
+01.08.2021
+
+geändert
+
+OGS 2021, 20
+
+27.05.2021
+
+01.08.2021
+
+geändert
+
+OGS 2021, 20
+
+27.05.2021
+
+01.08.2021
+
+eingefügt
+
+OGS 2021, 20
+
+27.05.2021
+
+01.08.2021
+
+eingefügt
+
+OGS 2021, 20
+
+27.05.2021
+
+01.08.2021
+
+eingefügt
+
+OGS 2021, 20
+
+27.05.2021
+27.05.2021
+27.05.2021
+27.05.2021
+27.05.2021
+27.05.2021
+27.05.2021
 21.04.2005
+27.05.2021
+27.05.2021
 17.12.2018
 17.12.2018
 30.04.2009
 17.12.2018
 30.04.2009
 
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
 01.07.2005
+01.08.2021
+01.08.2021
 01.01.2019
 01.01.2019
 01.01.2009
 01.01.2019
 01.01.2009
 
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
 totalrevidiert
+eingefügt
+geändert
 geändert
 geändert
 geändert
 geändert
 aufgehoben
 
+OGS 2021, 20
+OGS 2021, 20
+OGS 2021, 20
+OGS 2021, 20
+OGS 2021, 20
+OGS 2021, 20
+OGS 2021, 20
 OGS 2005, 31
+OGS 2021, 20
+OGS 2021, 20
 OGS 2018, 46
 OGS 2018, 46
 OGS 2009, 22
