@@ -3,212 +3,262 @@ jurisdiction: "NW"
 number: "165.117"
 title: "Vollzugsverordnung betreffend die Lehrpersonen"
 lang: "de"
-version: "2020-08-01"
-source: "https://www.lexfind.ch/tolv/207198/de"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/229846/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13179"
 format: "pdf"
 ---
 
 165.117
 Vollzugsverordnung
-betreffend die Lehrpersonen
-(Lehrpersonalverordnung, LPV13)
-vom 24. Juni 20081
+betreffend die Lehrpersonen *
+(Lehrpersonalverordnung, LPV)
+vom 24. Juni 2008 (Stand 1. August 2021)
 
-Der R e g ier u ngs r a t v on N i d wa ld e n,
-gestützt auf Art. 64 Abs. 1 Ziff. 1 der Kantonsverfassung, in Ausführung von
-Art. 11, 76 und 84 des Gesetzes vom 3. Juni 1998 über das öffentlichrechtliche Arbeitsverhältnis (Personalgesetz)2 sowie von Art. 19-27 des Gesetzes
-vom 17. April 2002 über das Bildungswesen (Bildungsgesetz)3,
-bes c h l ies s t:
-
-I.
-
-ALLGEMEINE BESTIMMUNGEN
-
-§1
+Der Regierungsrat von Nidwalden,
+gestützt auf Art. 64 Abs. 1 Ziff. 1 der Kantonsverfassung, in Ausführung
+von Art. 11, 76 und 84 des Gesetzes vom 3. Juni 1998 über das öffentlichrechtliche Arbeitsverhältnis (Personalgesetz)1) sowie von Art. 19–27
+des Gesetzes vom 17. April 2002 über das Bildungswesen (Bildungsgesetz)2),
+beschliesst:
+1 Allgemeine Bestimmungen
+§ 1
 
 Geltungsbereich
 
-1 Diese Verordnung gilt für alle im öffentlichrechtlichen Arbeitsverhältnis
-beschäftigten Lehrpersonen mit Ausnahme jener Bestimmungen, welche
-ausdrücklich auf Lehrpersonen an bestimmten Schulen eingeschränkt
-werden.
-2 Für die Schulleitungen gilt die Verordnung hinsichtlich des Teils ihres
-Pensums, in dem sie Unterricht erteilen.11
+Diese Verordnung gilt für alle im öffentlichrechtlichen Arbeitsverhältnis
+beschäftigten Lehrpersonen mit Ausnahme jener Bestimmungen, welche ausdrücklich auf Lehrpersonen an bestimmten Schulen eingeschränkt werden.
+1
 
-§2
+Für die Schulleitungen gilt die Verordnung hinsichtlich des Teils ihres
+Pensums, in dem sie Unterricht erteilen. *
+2
+
+§ 2
 
 Ergänzendes Recht
 
-1 Die Vollzugsverordnungen zum Personalgesetz sind anwendbar, soweit diese Verordnung keine abweichenden Bestimmungen enthält.
-2
-
-1.
-2.
-3.
-4.
+Die Vollzugsverordnungen zum Personalgesetz sind anwendbar, soweit diese Verordnung keine abweichenden Bestimmungen enthält.
+1
 
 Nicht anwendbar sind:
-§ 6-11 der Personalverordnung4;
-die Arbeitszeitverordnung5;
-§ 8, 9, 21-23 und 25 der Entlöhnungsverordnung6;
-§ 3-5 der Weiterbildungsverordnung7.
+1.
+§ 6–11 der Personalverordnung3);
+2.
+die Arbeitszeitverordnung4);
+2
 
-3 Für Lehrpersonen der Schulgemeinden gelten die abweichenden kommunalen Bestimmungen insbesondere die Entlöhnungsvereinbarung8.
+NG 165.1
+NG 311.1
+3)
+NG 165.111
+4)
+NG 165.112
+1)
+2)
 
-Stand: 1. August 2020
+* Änderungstabellen am Schluss des Erlasses
 
 1
 
 165.117
-§3
+3.
+4.
 
-Lehrpersonalverordnung
+§ 8, 9, 21–23 und 25 der Entlöhnungsverordnung5);
+§ 3–5 der Weiterbildungsverordnung6).
+
+Für Lehrpersonen der Schulgemeinden gelten die abweichenden kommunalen Bestimmungen insbesondere die Entlöhnungsvereinbarung 7).
+3
+
+§ 3
 
 Lehrbewilligung
 
-Die Anerkennung von Ausbildungsabschlüssen, die Erteilung von Lehrfähigkeitsausweisen sowie das Verbot der Lehrtätigkeit richten sich nach
-Art. 21 des Bildungsgesetzes3.
+Die Anerkennung von Ausbildungsabschlüssen, die Erteilung von
+Lehrfähigkeitsausweisen sowie das Verbot der Lehrtätigkeit richten sich
+nach Art. 21 des Bildungsgesetzes8).
+1
 
-II.
-
-BERUFLICHER AUFTRAG
-
-§4
+2 Beruflicher Auftrag
+§ 4
 
 Arbeitsfelder
 
-Der berufliche Auftrag umfasst, gestützt auf Art. 22 des Bildungsgesetzes3, die vier Arbeitsfelder:
-1. Klasse und Unterricht;
-2. Lernende und Umfeld;
-3. Schule;
-4. Lehrperson.
-§5
+Der berufliche Auftrag umfasst, gestützt auf Art. 22 des Bildungsgesetzes9), die vier Arbeitsfelder:
+1.
+Klasse und Unterricht;
+2.
+Lernende und Umfeld;
+3.
+Schule;
+4.
+Lehrperson.
+1
+
+§ 5
 
 Arbeitsfeld Klasse und Unterricht
 
-1 Das Arbeitsfeld Klasse und Unterricht umfasst die Bereiche Unterrichten und Erziehen sowie Planen, Vorbereiten, Organisieren und Auswerten des Unterrichts.
-2 Zum Bereich Unterrichten und Erziehen gehört die direkte Arbeit mit
+Das Arbeitsfeld Klasse und Unterricht umfasst die Bereiche Unterrichten und Erziehen sowie Planen, Vorbereiten, Organisieren und Auswerten des Unterrichts.
+1
+
+Zum Bereich Unterrichten und Erziehen gehört die direkte Arbeit mit
 den Lernenden. Diese umfasst:
-1. die Unterrichtstätigkeit im Schulzimmer;
-2. Aktivitäten ausserhalb des Schulzimmers, insbesondere die Durchführung von Exkursionen, Schulreisen und Schulverlegungen.
-3 Der Bereich Planen, Vorbereiten, Organisieren und Auswerten des
-Unterrichts steht in unmittelbarem Zusammenhang mit dem Unterrichten
-und Erziehen und umfasst insbesondere:
-1. die Unterrichtsplanung, -vorbereitung und -auswertung;
-2. die Korrektur und Bewertung der Arbeit von Lernenden;
-3. organisatorische, administrative und planerische Tätigkeiten.
+1.
+die Unterrichtstätigkeit im Schulzimmer;
+2.
+Aktivitäten ausserhalb des Schulzimmers, insbesondere die
+Durchführung von Exkursionen, Schulreisen und Schulverlegungen.
+2
+
+NG 165.113
+NG 165.114
+7)
+NG 311.112
+8)
+NG 311.1
+9)
+NG 311.1
+5)
+6)
 
 2
 
-Lehrpersonalverordnung
-
-§6
-
 165.117
+Der Bereich Planen, Vorbereiten, Organisieren und Auswerten des Unterrichts steht in unmittelbarem Zusammenhang mit dem Unterrichten
+und Erziehen und umfasst insbesondere:
+1.
+die Unterrichtsplanung, -vorbereitung und -auswertung;
+2.
+die Korrektur und Bewertung der Arbeit von Lernenden;
+3.
+organisatorische, administrative und planerische Tätigkeiten.
+3
+
+§ 6
 
 Arbeitsfeld Lernende und Umfeld
 
 Das Arbeitsfeld Lernende und Umfeld beinhaltet Lehr- und Beratungstätigkeiten ausserhalb des Unterrichts und umfasst insbesondere:
-1. die Beurteilung und die Beratung;
-2. die Zusammenarbeit mit der Schulleitung, Lehrpersonen, Eltern,
+1.
+die Beurteilung und die Beratung;
+2.
+die Zusammenarbeit mit der Schulleitung, Lehrpersonen, Eltern,
 Fachpersonen, Amts- und Fachstellen, Institutionen und anderen
 Bildungspartnern;
-3. das Ausstellen von Berichten und Referenzen.
-§7
+3.
+das Ausstellen von Berichten und Referenzen.
+1
+
+§ 7
 
 Arbeitsfeld Schule
 
-1 Das Arbeitsfeld Schule umfasst Aufgaben, die zum engeren und solche, die zum erweiterten Auftrag jeder Lehrperson gehören.
+Das Arbeitsfeld Schule umfasst Aufgaben, die zum engeren und solche, die zum erweiterten Auftrag jeder Lehrperson gehören.
+1
 
 Aufgaben, die zum engeren Auftrag gehören, sind:
-die pädagogische Mitgestaltung der Schule, insbesondere durch die
-Teilnahme an internen Veranstaltungen zur Schul- und Qualitätsentwicklung;
-2. die Zusammenarbeit im Kollegium, mit Behörden und Amtsstellen;
-3. die Vorbereitung und Durchführung von Schulanlässen;
-4. die Teilnahme an Sitzungen und Konferenzen;
-5. die Wahrnehmung von Aufsichtspflichten.
+1.
+die pädagogische Mitgestaltung der Schule, insbesondere durch
+die Teilnahme an internen Veranstaltungen zur Schul- und Qualitätsentwicklung;
+2.
+die Zusammenarbeit im Kollegium, mit Behörden und Amtsstellen;
+3.
+die Vorbereitung und Durchführung von Schulanlässen;
+4.
+die Teilnahme an Sitzungen und Konferenzen;
+5.
+die Wahrnehmung von Aufsichtspflichten.
 2
 
-1.
-
 Aufgaben, die zum erweiterten Auftrag gehören, sind insbesondere:
-das Engagement in Arbeitsgruppen zu Schul- und Unterrichtsprojekten;
-2. die Evaluation und Einführung von neuen Lehrmitteln und Lehrplänen;
-3. die Wahrnehmung von weiteren Aufgaben, welche die Schulleitung
-anordnet.
-3
-
 1.
-
-§8
-
-Arbeitsfeld Lehrperson
-
-Das Arbeitsfeld Lehrperson umfasst:
-1. die Evaluation der eigenen Tätigkeit gemäss dem Qualitätskonzept
-der Schule;
-2. die Weiterentwicklung der eigenen beruflichen Tätigkeit;
-3. die institutionalisierte, die nicht institutionalisierte und die schulinterne Weiterbildung gemäss § 33-40.
-
-Stand: 1. August 2020
+das Engagement in Arbeitsgruppen zu Schul- und Unterrichtsprojekten;
+2.
+die Evaluation und Einführung von neuen Lehrmitteln und Lehrplänen;
+3.
+die Wahrnehmung von weiteren Aufgaben, welche die Schulleitung anordnet.
+3
 
 3
 
 165.117
-III.
+§ 8
 
-Lehrpersonalverordnung
+Arbeitsfeld Lehrperson
 
-ARBEITSZEIT, FERIEN, URLAUB
+Das Arbeitsfeld Lehrperson umfasst:
+1.
+die Evaluation der eigenen Tätigkeit gemäss dem Qualitätskonzept der Schule;
+2.
+die Weiterentwicklung der eigenen beruflichen Tätigkeit;
+3.
+die institutionalisierte, die nicht institutionalisierte und die schulinterne Weiterbildung gemäss § 33–40.
+1
 
-§9
+3 Arbeitszeit, Ferien, Urlaub
+§ 9
 
 Ordentliche Anstellungsdauer
 
-1 Die Anstellung von Lehrpersonen erfolgt ordentlicherweise auf den
+Die Anstellung von Lehrpersonen erfolgt ordentlicherweise auf den
 1. August.
-2 Bei einer Auflösung auf das Ende des Schuljahres dauert das Arbeitsverhältnis bis zum 31. Juli.
+1
+
+Bei einer Auflösung auf das Ende des Schuljahres dauert das Arbeitsverhältnis bis zum 31. Juli.
+2
 
 § 10
 
 Unterrichtsverpflichtung
 
-1 Die Zahl der wöchentlichen Unterrichtslektionen wird für jede Kategorie von Lehrpersonen in Anhang 1 festgelegt.
-2 Die Anstellungsinstanz setzt das Pensum der Lehrperson vertraglich
-fest. Dieses kann nicht über der Unterrichtsverpflichtung gemäss Anhang
-1 liegen.
-3 Die vertraglich festgelegte Lektionenzahl kann ohne Lohnanpassung
+Die Zahl der wöchentlichen Unterrichtslektionen wird für jede Kategorie von Lehrpersonen in Anhang 1 festgelegt.
+1
+
+Die Anstellungsinstanz setzt das Pensum der Lehrperson vertraglich
+fest. Dieses kann nicht über der Unterrichtsverpflichtung gemäss Anhang 1 liegen.
+2
+
+Die vertraglich festgelegte Lektionenzahl kann ohne Lohnanpassung
 jährlich um maximal zwei Lektionen über- beziehungsweise unterschritten werden; die Abweichung darf in der Summe aber nie mehr als drei
 Lektionen betragen.
-4 Beträgt die Abweichung von der vertraglich festgelegten Lektionenzahl
+3
+
+Beträgt die Abweichung von der vertraglich festgelegten Lektionenzahl
 in einem Jahr mehr als zwei Lektionen, ist eine entsprechende Vertragsanpassung vorzunehmen.
-5 Bei einem Austritt aus der Schule werden allfällige Differenzen mit dem
-Lohn verrechnet.
+4
+
+Bei einem Austritt aus der Schule werden allfällige Differenzen mit
+dem Lohn verrechnet.
+5
 
 § 11
 
 Herabsetzung der Unterrichtsverpflichtung
 
-1 Für Lehrpersonen, die im laufenden Kalenderjahr das 55. Altersjahr
+Für Lehrpersonen, die im laufenden Kalenderjahr das 55. Altersjahr
 vollenden, vermindert sich die wöchentliche Unterrichtsverpflichtung gemäss Anhang 1 ab 1. August um eine Lektion.
-2 Für Lehrpersonen, die im laufenden Kalenderjahr das 58. Altersjahr
-vollenden, vermindert sich die wöchentliche Unterrichtsverpflichtung gemäss Anhang 1 ab 1. August um insgesamt zwei Lektionen.11
-3 Für Lehrpersonen, die im laufenden Kalenderjahr das 60. Altersjahr
-vollenden, vermindert sich die wöchentliche Unterrichtsverpflichtung gemäss Anhang 1 ab 1. August um insgesamt drei Lektionen.11
-4
+1
 
 4
-
-Bei Teilpensen wird die Reduktion proportional angerechnet.11
-
-Lehrpersonalverordnung
 
 165.117
+Für Lehrpersonen, die im laufenden Kalenderjahr das 58. Altersjahr
+vollenden, vermindert sich die wöchentliche Unterrichtsverpflichtung gemäss Anhang 1 ab 1. August um insgesamt zwei Lektionen. *
+2
 
-5 Sind Lehrpersonen aufgrund ihres Gesundheitszustandes beschränkt
+Für Lehrpersonen, die im laufenden Kalenderjahr das 60. Altersjahr
+vollenden, vermindert sich die wöchentliche Unterrichtsverpflichtung gemäss Anhang 1 ab 1. August um insgesamt drei Lektionen. *
+3
+
+4
+
+Bei Teilpensen wird die Reduktion proportional angerechnet. *
+
+Sind Lehrpersonen aufgrund ihres Gesundheitszustandes beschränkt
 arbeitsfähig, kann die Anstellungsinstanz die wöchentliche Unterrichtsverpflichtung ohne Lohnreduktion befristet angemessen herabsetzen. In
-diesem Fall sind § 10 Abs. 3-4 nicht anwendbar.11
+diesem Fall sind § 10 Abs. 3–4 nicht anwendbar. *
+5
 
 § 12
 
@@ -218,47 +268,59 @@ Die Arbeitszeit beträgt bei einem Vollpensum 1907 effektive Arbeitsstunden pro 
 Lehrperson.
 1
 
-2 Die zeitliche Inanspruchnahme der Lehrpersonen bewegt sich in folgenden Grössenordnungen:
-1. Arbeitsfeld Klasse und Unterricht: 82.5 %;
-2. Arbeitsfeld Lernende und Umfeld: 5 %;
-3. Arbeitsfeld Schule: 7.5 %;
-4. Arbeitsfeld Lehrperson: 5 %.
-3 Die Schulleitung legt die vorgegebenen Arbeitszeiten und Termine jeweils für ein Semester beziehungsweise für ein Jahr verbindlich fest.
+Die zeitliche Inanspruchnahme der Lehrpersonen bewegt sich in folgenden Grössenordnungen:
+1.
+Arbeitsfeld Klasse und Unterricht: 82.5%;
+2.
+Arbeitsfeld Lernende und Umfeld: 5%;
+3.
+Arbeitsfeld Schule: 7.5%;
+4.
+Arbeitsfeld Lehrperson: 5%.
+2
+
+Die Schulleitung legt die vorgegebenen Arbeitszeiten und Termine jeweils für ein Semester beziehungsweise für ein Jahr verbindlich fest.
+3
 
 § 13
 
 Arbeitszeit für Teilzeitlehrpersonen an der Volksschule
 
-1 Für Teilzeitlehrpersonen an der Volksschule mit einer Unterrichtsverpflichtung ab 50 % beträgt die Mitarbeit im Arbeitsfeld Schule 100 %.
-2 Bei der Pensenberechnung ist diese Verpflichtung im Hinblick auf die
+Für Teilzeitlehrpersonen an der Volksschule mit einer Unterrichtsverpflichtung ab 50% beträgt die Mitarbeit im Arbeitsfeld Schule 100%.
+1
+
+Bei der Pensenberechnung ist diese Verpflichtung im Hinblick auf die
 Entlöhnung zu berücksichtigen.
+2
 
 § 14
 
 Schulbetriebs- und Schulentwicklungspool
 
-1 Lehrpersonen, die neben ihrer Unterrichtstätigkeit Zusatzaufgaben im
+Lehrpersonen, die neben ihrer Unterrichtstätigkeit Zusatzaufgaben im
 Dienste der Schule übernehmen, können hierfür von der Anstellungsinstanz in ihrer wöchentlichen Unterrichtszeit entlastet werden.
-2 Für Schulbetriebs- und Schulentwicklungsaufgaben stellen der Kanton
-und die Schulgemeinden einen Lektionenpool zur Verfügung.
-3 Zu den Schulbetriebsaufgaben gehören insbesondere: Informatik, Mediothek, Schulbibliothek, Material- und Lehrmittelverwaltung, Stundenplanung, Krisenintervention, Stellvertretungen für Mitarbeit in Kommissionen
-und Arbeitsgruppen.
-4 Zu den Schulentwicklungsaufgaben gehören insbesondere: Projektleitungen, Steuergruppen, Aufgaben im Zusammenhang mit der Qualitätssicherung und Qualitätsentwicklung, Gesundheitsförderung.
+1
 
-Stand: 1. August 2020
+Für Schulbetriebs- und Schulentwicklungsaufgaben stellen der Kanton
+und die Schulgemeinden einen Lektionenpool zur Verfügung.
+2
 
 5
 
 165.117
+Zu den Schulbetriebsaufgaben gehören insbesondere: Informatik, Mediothek, Schulbibliothek, Material- und Lehrmittelverwaltung, Stundenplanung, Krisenintervention, Stellvertretungen für Mitarbeit in Kommissionen und Arbeitsgruppen.
+3
 
-Lehrpersonalverordnung
+Zu den Schulentwicklungsaufgaben gehören insbesondere: Projektleitungen, Steuergruppen, Aufgaben im Zusammenhang mit der Qualitätssicherung und Qualitätsentwicklung, Gesundheitsförderung.
+4
 
 Die Höhe des Lektionenpools wird festgelegt durch:
-den Mittelschulrat beziehungsweise die Berufsbildungskommission oder die Heilpädagogische Kommission für die kantonalen Schulen;
-2. den Schulrat für die Gemeindeschulen.
-5
-
 1.
+den Mittelschulrat beziehungsweise die Berufsbildungskommission oder die Heilpädagogische Kommission für die kantonalen
+Schulen;
+2.
+den Schulrat für die Gemeindeschulen.
+5
 
 § 15
 
@@ -268,31 +330,47 @@ Die Anstellungsinstanz kann eine Lehrperson verpflichten, im Rahmen
 des vertraglich vereinbarten Pensums vorübergehend an einer anderen
 öffentlichen Schule zu unterrichten, wenn an der eigenen Schule nicht
 das volle Pensum abgedeckt werden kann.
+1
+
 § 16
 
 Ausfall des Unterrichts
 
-1 Für voraussehbaren Ausfall des Unterrichts ist bei der Schulleitung
-eine Bewilligung einzuholen. Die Schulleitung entscheidet über die Berechtigung des Ausfalls sowie über eine Stellvertretung oder ein allfälliges
-Nachholen der ausgefallenen Unterrichtszeit.
-2 Nicht voraussehbarer Ausfall des Unterrichts ist umgehend der Schulleitung zu melden. Absenzen der Lehrperson infolge Krankheit, Unfall oder Schwangerschaft, die mehr als drei Arbeitstage dauern, sind durch
+Für voraussehbaren Ausfall des Unterrichts ist bei der Schulleitung
+eine Bewilligung einzuholen. Die Schulleitung entscheidet über die Berechtigung des Ausfalls sowie über eine Stellvertretung oder ein allfälliges Nachholen der ausgefallenen Unterrichtszeit.
+1
+
+Nicht voraussehbarer Ausfall des Unterrichts ist umgehend der Schulleitung zu melden. Absenzen der Lehrperson infolge Krankheit, Unfall
+oder Schwangerschaft, die mehr als drei Arbeitstage dauern, sind durch
 ein ärztliches Zeugnis zu belegen.
-3 Bei nicht voraussehbaren Absenzen einer Lehrperson ist der Unterricht für die Schülerinnen und Schüler zu gewährleisten und in der Volksschule auch während der Blockzeit die Betreuung sicher zu stellen.
+2
+
+Bei nicht voraussehbaren Absenzen einer Lehrperson ist der Unterricht für die Schülerinnen und Schüler zu gewährleisten und in der
+Volksschule auch während der Blockzeit die Betreuung sicher zu stellen.
+3
 
 § 17
 
 Ferien
 
-1 Die Lehrpersonen beziehen ihre Ferien während der unterrichtsfreien
+Die Lehrpersonen beziehen ihre Ferien während der unterrichtsfreien
 Zeit im Rahmen der Schulferien.
-2 Während der Schulferien kann die Schulleitung Präsenzzeiten zur Erledigung von schulinternen Aufgaben und Weiterbildungen anordnen.
+1
 
+Während der Schulferien kann die Schulleitung Präsenzzeiten zur Erledigung von schulinternen Aufgaben und Weiterbildungen anordnen.
+2
+
+6
+
+165.117
 § 18
 
 Unbezahlter Urlaub
 
-1 Für die Bewilligung von unbezahltem Urlaub sind die Schulleitungen
+Für die Bewilligung von unbezahltem Urlaub sind die Schulleitungen
 zuständig.
+1
+
 2
 
 Es besteht kein Anspruch auf unbezahlten Urlaub.
@@ -303,187 +381,221 @@ Schulwochen beziehungsweise Lektionen abgezogen.
 
 4
 
-6
-
 Der Abzug je ganze Schulwoche wird wie folgt berechnet:
 
-Lehrpersonalverordnung
-
-165.117
-
-Jahreslohn einschliesslich 13. Monatslohn
-Schulwochen der Schule
-5 Bei angebrochenen Schulwochen wird der Abzug je Lektion wie folgt
+«Jahreslohn einschliesslich 13. Monatslohn» / «Schulwochen der Schule»
+Bei angebrochenen Schulwochen wird der Abzug je Lektion wie folgt
 berechnet:
-Jahreslohn einschliesslich 13. Monatslohn
-Schulwochen der Schule x wöchentliche Unterrichtsverpflichtung
+5
 
+«Jahreslohn einschliesslich 13. Monatslohn» / («Schulwochen der
+Schule» x «wöchentliche Unterrichtsverpflichtung»)
 § 19
 
 Mutterschaftsurlaub
 
-1 Lehrerinnen haben Anspruch auf Mutterschaftsurlaub gemäss § 15
-der Personalverordnung4.
-2 Mutterschaftsurlaub, welcher in die Schulferien fällt, kann nicht nachbezogen werden.
+Lehrerinnen haben Anspruch auf Mutterschaftsurlaub gemäss § 15 der
+Personalverordnung10).
+1
 
-IV.
+Mutterschaftsurlaub, welcher in die Schulferien fällt, kann nicht nachbezogen werden.
+2
+
+4 Entlöhnung
 § 20
 
-ENTLÖHNUNG
 Einreihung
 1. Grundsätze
 
-1 Jede Lehrperson wird grundsätzlich aufgrund ihrer Funktion sowie ihrer fachlichen und pädagogischen Qualifikation gemäss Anhang 1 einem
-Lohnband zugeordnet.
-2 Der individuelle Lohn wird nach den Lohnbändern gemäss Anhang 2
-festgelegt.
-3 Die Anpassung des individuellen Lohns erfolgt grundsätzlich anhand
-der Lohnentwicklungsmatrix gemäss Anhang 3.
+Jede Lehrperson wird grundsätzlich aufgrund ihrer Funktion sowie ihrer fachlichen und pädagogischen Qualifikation gemäss Anhang 1 einem Lohnband zugeordnet.
+1
 
+Der individuelle Lohn wird nach den Lohnbändern gemäss Anhang 2
+festgelegt.
+2
+
+Die Anpassung des individuellen Lohns erfolgt grundsätzlich anhand
+der Lohnentwicklungsmatrix gemäss Anhang 3.
+3
+
+10)
+
+NG 165.111
+
+7
+
+165.117
 § 21
 
 2. Ausnahmen
 
-1 Lehrpersonen mit nicht stufengerechter fachlicher Ausbildung für die
+Lehrpersonen mit nicht stufengerechter fachlicher Ausbildung für die
 zu unterrichtenden Fächer werden mindestens ein Lohnband tiefer eingestuft.
-2 Lehrpersonen mit nicht stufengerechter pädagogischer Ausbildung
+1
+
+Lehrpersonen mit nicht stufengerechter pädagogischer Ausbildung
 werden mindestens ein Lohnband tiefer eingestuft.
-3 Personen ohne pädagogische Ausbildung werden unter Berücksichtigung von Vorbildung und beruflicher Erfahrung mindestens zwei Lohnbänder tiefer eingestuft.
+2
+
+Personen ohne pädagogische Ausbildung werden unter Berücksichtigung von Vorbildung und beruflicher Erfahrung mindestens zwei Lohnbänder tiefer eingestuft.
+3
 
 § 22
 
 Festlegung des Anfangslohns
 
-Stand: 1. August 2020
-
-7
-
-165.117
-
-Lehrpersonalverordnung
-
-1 Der Anfangslohn liegt grundsätzlich innerhalb der Bandposition C des
+Der Anfangslohn liegt grundsätzlich innerhalb der Bandposition C des
 massgebenden Lebensalters.
-2 Bei der Festlegung des massgebenden Lebensalters berücksichtigt
-die Anstellungsinstanz die bisherige berufliche Erfahrung angemessen.
-Sie orientiert sich dabei an den folgenden Richtlinien:
-1. Jahre im Schuldienst mit einem Pensum von mindestens 70 % werden voll angerechnet;
-2. Jahre im Schuldienst mit einem Pensum von mindestens 30 % können voll angerechnet werden, sofern nachweislich die Weiterbildungsverpflichtung erfüllt worden ist;
-3. Jahre mit anderen beruflichen oder berufsbezogenen Tätigkeiten sowie die Dauer der Führung eines Familienhaushalts werden zur
+1
+
+Bei der Festlegung des massgebenden Lebensalters berücksichtigt die
+Anstellungsinstanz die bisherige berufliche Erfahrung angemessen. Sie
+orientiert sich dabei an den folgenden Richtlinien:
+1.
+Jahre im Schuldienst mit einem Pensum von mindestens 70%
+werden voll angerechnet;
+2.
+Jahre im Schuldienst mit einem Pensum von mindestens 30%
+können voll angerechnet werden, sofern nachweislich die Weiterbildungsverpflichtung erfüllt worden ist;
+3.
+Jahre mit anderen beruflichen oder berufsbezogenen Tätigkeiten
+sowie die Dauer der Führung eines Familienhaushalts werden zur
 Hälfte angerechnet;
-4. nicht angerechnet wird insbesondere die Ausbildungszeit.
+4.
+nicht angerechnet wird insbesondere die Ausbildungszeit.
+2
 
-§ 23
+§ 23 *
 
-Lohnentwicklung12
+Lohnentwicklung
 
-1 Das Personalamt berechnet die Lohnvorschläge für das folgende Jahr
+Das Personalamt berechnet die Lohnvorschläge für das folgende Jahr
 aufgrund der aktuellen Löhne der einzelnen Lehrpersonen mittels Lohnentwicklungsindex.
-2 Der Lohnentwicklungsindex wird aufgrund der Position im Leistungslohnband gemäss Lohnentwicklungsmatrix im Anhang 3 und einem die
+1
+
+Der Lohnentwicklungsindex wird aufgrund der Position im Leistungslohnband gemäss Lohnentwicklungsmatrix im Anhang 3 und einem die
 Lohnleitlinie berücksichtigenden Berechnungsfaktor berechnet.
+2
 
 § 24
 
 Zulage für Mentorinnen und Mentoren
 
-Die Zulage für Mentorinnen und Mentoren entspricht der Auszahlung von
-Überzeit gemäss § 24 der Entlöhnungsverordnung6.
+Die Zulage für Mentorinnen und Mentoren entspricht der Auszahlung
+von Überzeit gemäss § 24 der Entlöhnungsverordnung11).
+1
+
+11)
+
+8
+
+NG 165.113
+
+165.117
 § 25
 
 Entlöhnung der Stellvertretung
 
-1 Stellvertretungen werden anhand ganzer Schulwochen beziehungsweise Lektionen bei angebrochenen Schulwochen entlöhnt.
+Stellvertretungen werden anhand ganzer Schulwochen beziehungsweise Lektionen bei angebrochenen Schulwochen entlöhnt.
+1
+
 2
 
 Die Entlöhnung je ganze Schulwoche wird wie folgt berechnet:
-Jahreslohn einschliesslich 13. Monatslohn
-Schulwochen der Schule
 
-8
-
-Lehrpersonalverordnung
-
-165.117
-
-3 Die Entlöhnung bei angebrochenen Schulwochen wird je Lektion wie
+«Jahreslohn einschliesslich 13. Monatslohn» / «Schulwochen der Schule»
+Die Entlöhnung bei angebrochenen Schulwochen wird je Lektion wie
 folgt berechnet:
+3
 
-Jahreslohn einschliesslich 13. Monatslohn
-Schulwochen der Schule
-x
-wöchentliche Unterrichtsverpflichtung
-4 Der Lohn wird im Rahmen des Lohnbandes festgelegt. Er darf die
+«Jahreslohn einschliesslich 13. Monatslohn» / («Schulwochen der
+Schule» x «wöchentliche Unterrichtsverpflichtung»)
+Der Lohn wird im Rahmen des Lohnbandes festgelegt. Er darf die
 Lohnleitlinie nicht überschreiten.
-5 Für Stellvertretungen von höchstens fünf Schultagen kann sich der
+4
+
+Für Stellvertretungen von höchstens fünf Schultagen kann sich der
 Lohn nach dem Funktionslohn richten.
-6 Mit diesem Lohn sind die Entschädigungen für Ferien und der Anteil
+5
+
+Mit diesem Lohn sind die Entschädigungen für Ferien und der Anteil
 des 13. Monatslohns abgegolten.
+6
 
-V.
-
-BERUFSEINFÜHRUNG UND BERATUNG
-
-A.
-
-Allgemeine Bestimmungen
-
+5 Berufseinführung und Beratung
+5.1 Allgemeine Bestimmungen
 § 26
 
 Mentorat
 
-1 Das Mentorat bezweckt, Lehrpersonen ohne Unterrichtserfahrung auf
-der entsprechenden Schulstufe in den Beruf einzuführen und neue Lehrpersonen in den Schulbetrieb zu integrieren.
+Das Mentorat bezweckt, Lehrpersonen ohne Unterrichtserfahrung auf
+der entsprechenden Schulstufe in den Beruf einzuführen und neue
+Lehrpersonen in den Schulbetrieb zu integrieren.
+1
+
 2
 
 Die Schulleitung bestimmt die Dauer.
 
-3 Bei der Mittelschule und der Berufsfachschule werden das Verfahren
+Bei der Mittelschule und der Berufsfachschule werden das Verfahren
 und die Aufgaben des Mentorats im Qualitätskonzept geregelt.
+3
 
-B.
+5.2 Berufseinführung und Beratung in der Volksschule
 § 27
 
-Berufseinführung und Beratung in der Volksschule
 Geltungsbereich
 
-1 Die Bestimmungen dieses Abschnitts gelten für die Volksschule und
+Die Bestimmungen dieses Abschnitts gelten für die Volksschule und
 sind anwendbar für die Beratung von:
-1. Lehrpersonen während der Berufseinführung;
-2. Lehrpersonen in Ausbildung während ihrer Tätigkeit im Praktikum;
-3. neu in den Schuldienst einer Gemeinde oder des Kantons eintretenden Lehrpersonen nach Abschluss der Berufseinführung, insbesondere auch für Stellvertreterinnen und Stellvertreter.
-2 Für die Beratung von Lehrpersonen in Ausbildung gelten ergänzend
-die Weisungen der betreffenden Ausbildungsstätten.
-
-Stand: 1. August 2020
+1.
+Lehrpersonen während der Berufseinführung;
+1
 
 9
 
 165.117
-§ 28
+2.
+3.
 
-Lehrpersonalverordnung
+Lehrpersonen in Ausbildung während ihrer Tätigkeit im Praktikum;
+neu in den Schuldienst einer Gemeinde oder des Kantons eintretenden Lehrpersonen nach Abschluss der Berufseinführung, insbesondere auch für Stellvertreterinnen und Stellvertreter.
+
+Für die Beratung von Lehrpersonen in Ausbildung gelten ergänzend
+die Weisungen der betreffenden Ausbildungsstätten.
+2
+
+§ 28
 
 Mentorinnen und Mentoren
 
-1 Als Mentorinnen und Mentoren sind erfahrene Lehrpersonen einzusetzen, die in der Regel über mindestens drei Jahre Schulpraxis und beraterische Fähigkeiten verfügen.
-2 Sie besuchen eine ihrer Funktion und den persönlichen Voraussetzungen entsprechende Weiterbildung.
-3 Mentorinnen und Mentoren können ein bis zwei Lehrpersonen betreuen. Sie arbeiten in der Regel im gleichen Schulhaus wie die zu beratende Lehrperson.
+Als Mentorinnen und Mentoren sind erfahrene Lehrpersonen einzusetzen, die in der Regel über mindestens drei Jahre Schulpraxis und beraterische Fähigkeiten verfügen.
+1
+
+Sie besuchen eine ihrer Funktion und den persönlichen Voraussetzungen entsprechende Weiterbildung.
+2
+
+Mentorinnen und Mentoren können ein bis zwei Lehrpersonen betreuen. Sie arbeiten in der Regel im gleichen Schulhaus wie die zu beratende Lehrperson.
+3
 
 § 29
 
 Berufseinführung
 1. Grundsatz
 
-1 Lehrpersonen werden in den ersten beiden Schuljahren nach Abschluss ihrer Grundausbildung in den Beruf eingeführt.
+Lehrpersonen werden in den ersten beiden Schuljahren nach Abschluss ihrer Grundausbildung in den Beruf eingeführt.
+1
+
 2
 
 Die Berufseinführung umfasst insgesamt 80 bis 100 Stunden.
 
-3 Der Vollzug obliegt den einzelnen Schulen sowie der Fachstelle für
+Der Vollzug obliegt den einzelnen Schulen sowie der Fachstelle für
 Lehrerinnen- und Lehrerweiterbildung.
-4
+3
 
 Die Mentorinnen und Mentoren werden von der Schulleitung eingesetzt.
+4
 
 § 30
 1
@@ -493,17 +605,24 @@ Die Mentorinnen und Mentoren werden von der Schulleitung eingesetzt.
 Die Einführung bezieht sich auf alle Aufgabenbereiche der Lehrperson.
 
 Sie umfasst:
-den Unterricht, insbesondere Unterrichtsorganisation und -planung,
-Methodik und Didaktik, Schülerinnen- und Schülerbeurteilung, Umgang mit Lehrmitteln und Schulmaterial, Arbeit mit technischen Hilfsmitteln, Hausaufgaben;
-2. die Erziehung, insbesondere Klassenführung und Unterrichtsklima;
-3. eine Einführung in die lokalen Schulverhältnisse, in die Teamarbeit
-und die Qualitätsentwicklung;
-4. die Zusammenarbeit mit Eltern und Behörden;
-5. eine Einführung in die kantonalen Rahmenbedingungen und die Bildungsgesetzgebung.
+1.
+den Unterricht, insbesondere Unterrichtsorganisation und -planung, Methodik und Didaktik, Schülerinnen- und Schülerbeurteilung, Umgang mit Lehrmitteln und Schulmaterial, Arbeit mit technischen Hilfsmitteln, Hausaufgaben;
+2.
+die Erziehung, insbesondere Klassenführung und Unterrichtsklima;
 2
 
-1.
+10
 
+165.117
+3.
+
+eine Einführung in die lokalen Schulverhältnisse, in die Teamarbeit und die Qualitätsentwicklung;
+die Zusammenarbeit mit Eltern und Behörden;
+eine Einführung in die kantonalen Rahmenbedingungen und die
+Bildungsgesetzgebung.
+
+4.
+5.
 3
 
 Sie beinhaltet auch gegenseitige Schulbesuche.
@@ -512,56 +631,61 @@ Sie beinhaltet auch gegenseitige Schulbesuche.
 
 3. Praxisgruppe
 
-Ergänzend zur individuellen Beratung können Lehrpersonen während der
-Berufseinführung in einer Praxisgruppe mitarbeiten.
-10
-
-Lehrpersonalverordnung
+Ergänzend zur individuellen Beratung können Lehrpersonen während
+der Berufseinführung in einer Praxisgruppe mitarbeiten.
+1
 
 § 32
 
-165.117
+Beratung neu eintretender Lehrpersonen nach
+Abschluss der Berufseinführung
 
-Beratung neu eintretender Lehrpersonen nach Abschluss der Berufseinführung
-
-1 Für die Einführung neu eintretender Lehrpersonen nach Abschluss der
+Für die Einführung neu eintretender Lehrpersonen nach Abschluss der
 Berufseinführung, insbesondere auch von Stellvertreterinnen und Stellvertretern, ist die Schulleitung zuständig.
-2
-
-1.
-2.
-3.
+1
 
 Die Einführung kann folgende Bereiche beinhalten:
+1.
 eine Einführung in die Schulverhältnisse der Gemeinde;
+2.
 eine Einführung in die kantonalen Rahmenbedingungen;
+3.
 einen oder mehrere Schulbesuche.
+2
 
-VI.
-
-WEITERBILDUNG
-
-A.
-
-Allgemeine Bestimmungen
-
+6 Weiterbildung
+6.1 Allgemeine Bestimmungen
 § 33
 
 Zweck
 
-1 Die Weiterbildung ist sowohl Recht als auch Pflicht der Lehrpersonen
-und bewahrt deren Fähigkeit, den beruflichen Auftrag gemäss Art. 22 des
-Bildungsgesetzes3 wahrzunehmen.
-2 Ferner dient die Weiterbildung der Lehrpersonen der Entwicklung der
+Die Weiterbildung ist sowohl Recht als auch Pflicht der Lehrpersonen
+und bewahrt deren Fähigkeit, den beruflichen Auftrag gemäss Art. 22
+des Bildungsgesetzes12) wahrzunehmen.
+1
+
+Ferner dient die Weiterbildung der Lehrpersonen der Entwicklung der
 Schule im Allgemeinen.
+2
 
 § 34
 
 Bewilligung
 
-1 Die Lehrpersonen sorgen in Absprache mit der Schulleitung für eine
+Die Lehrpersonen sorgen in Absprache mit der Schulleitung für eine
 zweckmässige Weiterbildung.
-2 Weiterbildungen gemäss § 36 Ziff. 1, 3, 4 und 5 bedürfen der Bewilligung durch die Schulleitung.
+1
+
+12)
+
+NG 311.1
+
+11
+
+165.117
+Weiterbildungen gemäss § 36 Ziff. 1, 3, 4 und 5 bedürfen der Bewilligung durch die Schulleitung.
+2
+
 3
 
 Die Gesuche sind mit den entsprechenden Unterlagen einzureichen.
@@ -570,120 +694,139 @@ Die Gesuche sind mit den entsprechenden Unterlagen einzureichen.
 
 Umfang
 
-1 Die Weiterbildung umfasst zirka fünf Prozent der Arbeitszeit einer
-Lehrperson und fällt grundsätzlich in die unterrichtsfreie Zeit. Je nach Angebot kann sie auch während der Unterrichtszeit stattfinden.
-2 Die Weiterbildung soll zu etwa gleichen Teilen auf institutionalisierte
+Die Weiterbildung umfasst zirka fünf Prozent der Arbeitszeit einer
+Lehrperson und fällt grundsätzlich in die unterrichtsfreie Zeit. Je nach
+Angebot kann sie auch während der Unterrichtszeit stattfinden.
+1
+
+Die Weiterbildung soll zu etwa gleichen Teilen auf institutionalisierte
 und nichtinstitutionalisierte Aktivitäten verteilt werden.
+2
 
-Stand: 1. August 2020
-
-11
-
-165.117
-
-Lehrpersonalverordnung
-
-3 Jede Lehrperson weist sich gegenüber der Schulleitung periodisch
+Jede Lehrperson weist sich gegenüber der Schulleitung periodisch
 über die Erfüllung der Weiterbildungspflicht aus.
+3
 
 § 36
 
 Institutionalisierte Weiterbildung
 
-Die institutionalisierte, berufsbezogene Weiterbildung umfasst unter anderem:
-1. Weiterbildungskurse;
-2. schulinterne Weiterbildung;
-3. Langzeitweiterbildung, insbesondere Kaderkurse und Zusatzqualifikationen;
-4. Vollzeitweiterbildung, insbesondere im Rahmen eines Bildungsurlaubes;
-5. interkantonalen und internationalen Austausch von Lehrpersonen.
+Die institutionalisierte, berufsbezogene Weiterbildung umfasst unter
+anderem:
+1.
+Weiterbildungskurse;
+2.
+schulinterne Weiterbildung;
+3.
+Langzeitweiterbildung, insbesondere Kaderkurse und Zusatzqualifikationen;
+4.
+Vollzeitweiterbildung, insbesondere im Rahmen eines Bildungsurlaubes;
+5.
+interkantonalen und internationalen Austausch von Lehrpersonen.
+1
+
 § 37
 
 Nichtinstitutionalisierte Weiterbildung
 
-Die nichtinstitutionalisierte Weiterbildung ausserhalb der Unterrichtszeit
-umfasst die individuelle Auseinandersetzung mit fach- und berufsbezogenen Fragen insbesondere im Rahmen von Konferenzen, Kommissionen, Fachgremien oder Arbeitsgruppen und das Studium von Fachliteratur.
+Die nichtinstitutionalisierte Weiterbildung ausserhalb der Unterrichtszeit umfasst die individuelle Auseinandersetzung mit fach- und berufsbezogenen Fragen insbesondere im Rahmen von Konferenzen, Kommissionen, Fachgremien oder Arbeitsgruppen und das Studium von
+Fachliteratur.
+1
+
 § 38
 
 Schulinterne Weiterbildung
 
-Die Schulleitung setzt schulinterne Weiterbildungen ausserhalb der Unterrichtszeit an.
+Die Schulleitung setzt schulinterne Weiterbildungen ausserhalb der
+Unterrichtszeit an.
+1
+
 § 39
 
 Weiterbildung während der Unterrichtszeit
 
-1 In begründeten Ausnahmefällen kann die Bildungsdirektion schulinterne Weiterbildungen an höchstens zwei Halbtagen während der Unterrichtszeit bewilligen.
-2 Die Bildungsdirektion kann für die Lehrpersonen der Gemeindeschulen in Absprache mit der Schulpräsidentenkonferenz Weiterbildungen
-während der Unterrichtszeit anordnen.
-3 Die Schulbehörden können für Hospitationen in den Gemeindeschulen
-je Schuljahr höchstens zwei Halbtage festlegen, welche in die Unterrichtszeit fallen.
+In begründeten Ausnahmefällen kann die Bildungsdirektion schulinterne Weiterbildungen an höchstens zwei Halbtagen während der Unterrichtszeit bewilligen.
+1
 
 12
 
-Lehrpersonalverordnung
+165.117
+Die Bildungsdirektion kann für die Lehrpersonen der Gemeindeschulen
+in Absprache mit der Schulpräsidentenkonferenz Weiterbildungen während der Unterrichtszeit anordnen.
+2
+
+Die Schulbehörden können für Hospitationen in den Gemeindeschulen
+je Schuljahr höchstens zwei Halbtage festlegen, welche in die Unterrichtszeit fallen.
+3
 
 § 40
 
-165.117
-
 Vollzeitweiterbildung
 
-1 Die Schulleitung kann eine länger dauernde Vollzeitweiterbildung bewilligen.
-2 Eine solche kann in der Regel frühestens nach zehn Jahren Unterrichtstätigkeit und spätestens fünf Jahre vor Erreichen des ordentlichen
-Pensionierungsalters absolviert werden.
+Die Schulleitung kann eine länger dauernde Vollzeitweiterbildung bewilligen.
+1
+
+Eine solche kann in der Regel frühestens nach zehn Jahren Unterrichtstätigkeit und spätestens fünf Jahre vor Erreichen des ordentlichen Pensionierungsalters absolviert werden.
+2
+
 3
 
 Es besteht kein Anspruch auf eine Vollzeitweiterbildung.
 
-B.
-
-Organisation und Finanzierung
-
-1.
-
-Volksschule
-
+6.2 Organisation und Finanzierung
+6.2.1 Volksschule
 § 41
 
 Bildungsdirektion
 
 Der Bildungsdirektion obliegt:
-1. die Genehmigung des Jahresprogramms der Lehrerinnen- und Lehrerweiterbildung;
-2. die Festlegung der obligatorischen Weiterbildungsveranstaltungen;
-3. der Erlass von Honorar- und Spesenrichtlinien.
+1.
+die Genehmigung des Jahresprogramms der Lehrerinnen- und
+Lehrerweiterbildung;
+2.
+die Festlegung der obligatorischen Weiterbildungsveranstaltungen;
+3.
+der Erlass von Honorar- und Spesenrichtlinien.
+1
+
 § 42
 
 Fachstelle für Lehrerinnen- und Lehrerweiterbildung
 
-1 Die Fachstelle für Lehrerinnen- und Lehrerweiterbildung plant und organisiert die Weiterbildung der Lehrpersonen.
+Die Fachstelle für Lehrerinnen- und Lehrerweiterbildung plant und organisiert die Weiterbildung der Lehrpersonen.
+1
 
 Sie hat insbesondere folgende Aufgaben:
-die Ermittlung der Weiterbildungserfordernisse in Zusammenarbeit
-mit der Pädagogischen Fachkommission, den zuständigen Stellen
-der Bildungsdirektion und den Nachbarkantonen sowie der Pädagogischen Hochschule Zentralschweiz;
-2. die Erarbeitung des Jahresprogramms;
-3. die Planung, Durchführung und Evaluation von Kursen;
-4. die Erarbeitung des Voranschlags;
-5. die Beratung von Lehrpersonen, Schulleitung und Schulbehörden in
-Weiterbildungsfragen;
-6. die Zusammenarbeit mit Ausbildungs- und anderen Weiterbildungsinstitutionen.
-2
-
 1.
-
-Stand: 1. August 2020
+die Ermittlung der Weiterbildungserfordernisse in Zusammenarbeit mit der Pädagogischen Fachkommission, den zuständigen
+Stellen der Bildungsdirektion und den Nachbarkantonen sowie
+der Pädagogischen Hochschule Zentralschweiz;
+2.
+die Erarbeitung des Jahresprogramms;
+3.
+die Planung, Durchführung und Evaluation von Kursen;
+4.
+die Erarbeitung des Voranschlags;
+2
 
 13
 
 165.117
+5.
+6.
 § 43
 
-Lehrpersonalverordnung
-
+die Beratung von Lehrpersonen, Schulleitung und Schulbehörden
+in Weiterbildungsfragen;
+die Zusammenarbeit mit Ausbildungs- und anderen Weiterbildungsinstitutionen.
 Abteilung für Sport
 
-1 Für die Organisation und Durchführung der Sportkurse ist die kantonale Abteilung für Sport zuständig.
-2 Sie koordiniert ihr Kursangebot mit der Fachstelle für Lehrerinnen- und
+Für die Organisation und Durchführung der Sportkurse ist die kantonale Abteilung für Sport zuständig.
+1
+
+Sie koordiniert ihr Kursangebot mit der Fachstelle für Lehrerinnen- und
 Lehrerweiterbildung.
+2
 
 § 44
 
@@ -691,381 +834,481 @@ Kostentragung
 1. Kanton und Gemeinden
 
 Der Kanton trägt die Kosten für:
+1.
 die Fachstelle für Lehrerinnen- und Lehrerweiterbildung;
-die von der Fachstelle und von der Abteilung für Sport organisierten
-Kurse;
-3. Kurse anderer Kantone, anderer Institutionen und der Pädagogischen Hochschule Zentralschweiz, sofern diese Kurse dem kantonalen Programmangebot gleichgestellt werden;
-4. Veranstaltungen und Kurse für Berufseinsteigerinnen und Berufseinsteiger;
-5. Weiterbildungsveranstaltungen der kantonalen Stufenkonferenzen;
-6. Kaderbildung, soweit diese im Auftrag des Kantons stattfindet;
-7. Weiterbildungsveranstaltungen, die im Zusammenhang mit einer
+2.
+die von der Fachstelle und von der Abteilung für Sport organisierten Kurse;
+3.
+Kurse anderer Kantone, anderer Institutionen und der Pädagogischen Hochschule Zentralschweiz, sofern diese Kurse dem
+kantonalen Programmangebot gleichgestellt werden;
+4.
+Veranstaltungen und Kurse für Berufseinsteigerinnen und Berufseinsteiger;
+5.
+Weiterbildungsveranstaltungen der kantonalen Stufenkonferenzen;
+6.
+Kaderbildung, soweit diese im Auftrag des Kantons stattfindet;
+7.
+Weiterbildungsveranstaltungen, die im Zusammenhang mit einer
 Tätigkeit im Auftrag des Kantons besucht werden.
 1
 
-1.
-2.
-
 Die Gemeinden tragen die Kosten für:
+1.
 die schulinterne Weiterbildung;
+2.
 die Spesen der Kursteilnehmenden nach Massgabe der Honorarund Spesenrichtlinien;
-3. die der Lehrperson auf Gesuch hin bewilligten Beiträge an den Besuch weiterer Weiterbildungsveranstaltungen;
-4. die Vollzeitweiterbildung gemäss Richtlinien;
-5. die Kaderbildung im Auftrag der Gemeinden.
+3.
+die der Lehrperson auf Gesuch hin bewilligten Beiträge an den
+Besuch weiterer Weiterbildungsveranstaltungen;
+4.
+die Vollzeitweiterbildung gemäss Richtlinien;
+5.
+die Kaderbildung im Auftrag der Gemeinden.
 2
 
-1.
-2.
+14
 
+165.117
 § 45
 
 2. Lehrpersonen
 
 Lehrpersonen tragen einen Kostenanteil für:
-freiwillige Weiterbildungsveranstaltungen, die neben berufsbezogenen Inhalten auch ein privates Interesse der Teilnehmenden ansprechen;
-2. freiwillige Kurse mit grossem Materialaufwand.
-1
-
 1.
+freiwillige Weiterbildungsveranstaltungen, die neben berufsbezogenen Inhalten auch ein privates Interesse der Teilnehmenden
+ansprechen;
+2.
+freiwillige Kurse mit grossem Materialaufwand.
+1
 
 2
 
-14
-
 Der Kostenanteil ist in der Ausschreibung anzugeben.
-
-Lehrpersonalverordnung
 
 § 46
 
-165.117
-
 3. Personen, die keinen Unterricht erteilen
 
-1 Lehrpersonen, die vorübergehend keinen Unterricht erteilen und
-Schulbehörden können die Angebote der Weiterbildung grundsätzlich unentgeltlich nutzen, soweit Plätze vorhanden sind.
-2 Personen, die nicht im öffentlichen Dienst einer Schulgemeinde oder
+Lehrpersonen, die vorübergehend keinen Unterricht erteilen und
+Schulbehörden können die Angebote der Weiterbildung grundsätzlich
+unentgeltlich nutzen, soweit Plätze vorhanden sind.
+1
+
+Personen, die nicht im öffentlichen Dienst einer Schulgemeinde oder
 einer kantonalen Schule stehen, tragen die Kurskosten selber.
-3 Für Kursteilnehmende aus anderen Kantonen werden die Kurskosten
+2
+
+Für Kursteilnehmende aus anderen Kantonen werden die Kurskosten
 über die betreffenden kantonalen Fachstellen erhoben.
+3
 
 § 47
 
 Rückerstattung
 
-Bei einer Weiterbildung zum Erwerb einer Zusatzqualifikation haben die
-Lehrpersonen die Kostenbeteiligung der Arbeitgeberin oder des Arbeitgebers nach den Bestimmungen von § 9-13 der Weiterbildungsverordnung7 zurück zu erstatten.
-2.
+Bei einer Weiterbildung zum Erwerb einer Zusatzqualifikation haben
+die Lehrpersonen die Kostenbeteiligung der Arbeitgeberin oder des
+Arbeitgebers nach den Bestimmungen von § 9–13 der Weiterbildungsverordnung13) zurück zu erstatten.
+1
+
+6.2.2 Mittelschule und Berufsfachschule
 § 48
 
-Mittelschule und Berufsfachschule
 Kostenübernahme
 
 Die Kostenübernahme richtet sich für die Lehrpersonen der kantonalen
-Mittelschule und der Berufsfachschule nach § 6-8 der Weiterbildungsverordnung7.
+Mittelschule und der Berufsfachschule nach § 6–8 der Weiterbildungsverordnung14).
+1
+
 § 49
 
 Rückerstattung
 
-Die Rückerstattung der Kostenbeteiligung der Arbeitgeberin oder des Arbeitgebers richtet sich nach § 9-13 der Weiterbildungsverordnung7.
+Die Rückerstattung der Kostenbeteiligung der Arbeitgeberin oder des
+Arbeitgebers richtet sich nach § 9–13 der Weiterbildungsverordnung 15).
+1
 
-VII.
-§ 50
-
-ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
-Arbeitszeit für Teilzeitlehrpersonen an der Volksschule
-
-Die Schulgemeinden führen die Arbeitszeit für Teilzeitlehrpersonen gemäss § 13 bis spätestens auf den Beginn des Schuljahres 2009/10 ein.
-§ 51
-
-Schulinterne Weiterbildung während der Unterrichtszeit
-
-Die Schulgemeinden regeln die schulinterne Weiterbildung während der
-Unterrichtszeit bis spätestens auf den Beginn des Schuljahres 2009/10
-gemäss § 38 und 39.
-Stand: 1. August 2020
+NG 165.114
+NG 165.114
+15)
+NG 165.114
+13)
+14)
 
 15
 
 165.117
-§ 51a
+7 Übergangs- und Schlussbestimmungen
+§ 50
 
-Lehrpersonalverordnung
+Arbeitszeit für Teilzeitlehrpersonen an der Volksschule
 
-Übergangsbestimmung zur Änderung vom 21. Januar
-202014
+Die Schulgemeinden führen die Arbeitszeit für Teilzeitlehrpersonen gemäss § 13 bis spätestens auf den Beginn des Schuljahres 2009/10 ein.
+1
 
-Für Fachpersonen in logopädischen Schuldiensten und Fachpersonen in
-psychomotorischen Schuldiensten, welche im Schuljahr 2020/2021 noch
-über einen Arbeitsvertrag mit Verweis auf die Lehrpersonalverordnung
-verfügen, gilt bis längstens 31. Juli 2021 das bisherige Recht
+§ 51
+
+Schulinterne Weiterbildung während der
+Unterrichtszeit
+
+Die Schulgemeinden regeln die schulinterne Weiterbildung während
+der Unterrichtszeit bis spätestens auf den Beginn des Schuljahres
+2009/10 gemäss § 38 und 39.
+1
+
+§ 51a *
+
+Übergangsbestimmung zur Änderung
+vom 21. Januar 2020
+
+Für Fachpersonen in logopädischen Schuldiensten und Fachpersonen
+in psychomotorischen Schuldiensten, welche im Schuljahr 2020/2021
+noch über einen Arbeitsvertrag mit Verweis auf die Lehrpersonalverordnung verfügen, gilt bis längstens 31. Juli 2021 das bisherige Recht
+1
+
 § 52
 
 Aufhebung bisherigen Rechts
 
 Folgende Bestimmungen werden aufgehoben:
-1. §§ 93-113 der Vollzugsverordnung vom 1. Juli 2003 zum Gesetz
-über die Volksschule (Volksschulverordnung)9;
-2. § 63 sowie §§ 66-73 der Vollzugsverordnung vom 12. Juni 2007
-zum Gesetz über die kantonale Mittelschule (Mittelschulverordnung)10.
+1.
+§§ 93–113 der Vollzugsverordnung vom 1. Juli 2003 zum Gesetz
+über die Volksschule (Volksschulverordnung)16);
+2.
+§ 63 sowie §§ 66–73 der Vollzugsverordnung vom 12. Juni 2007
+zum Gesetz über die kantonale Mittelschule (Mittelschulverordnung)17).
+1
+
 § 53
+1
 
 Inkrafttreten
 
 Diese Verordnung tritt auf den 1. August 2008 in Kraft.
-_______________________
+
+A1 Anhang 1: *
+§ A1-1
 1
 
-A 2008, 1527
-NG 165.1
-NG 311.1
-4
-NG 165.111
-5
-NG 165.112
-6
-NG 165.113
-7
-NG 165.114
-8
-NG 311.112
-9
+Berufliche Tätigkeiten
+
+Die Dauer einer Lektion beträgt 45 Minuten.
+
+16)
+17)
+
 NG 312.11
-10
 NG 314.11
-11
-Fassung gemäss Regierungsratsbeschluss vom 3. März 2009, A 2009, 359; in Kraft seit
-1. August 2009
-12
-Fassung gemäss Regierungsratsbeschluss vom 19. Oktober 2010, A 2010, 1847; in
-Kraft seit 1. Dezember 2010
-13
-Fassung gemäss Regierungsratsbeschluss vom 22. November 2016, A 2018, 525; in
-Kraft seit 1. August 2018
-14
-Fassung gemäss Regierungsratsbeschluss vom 21. Januar 2020, A 2020, 183; in Kraft
-seit 1. August 2020
-2
-3
 
 16
 
-Anhang 1 165.117
+165.117
+§ A1-2 *
 
-Lehrpersonalverordnung
+Lehrperson für den Kindergarten
 
-ANHANG 11
-Berufliche Tätigkeiten
-Die Dauer einer Lektion beträgt 45 Minuten.
-Lehrperson für den Kindergarten4
 Unterricht und Betreuung einer Klasse
-Unterrichtsverpflichtung:
+1. * Unterrichtsverpflichtung:
+2.
 Lohnband:
-mit Kindergartendiplom
-mit Lehrdiplom Kindergarten/
-Unterstufe
+a)
+mit Kindergartendiplom:
+b)
+mit Lehrdiplom Kindergarten / Unterstufe:
+1
 
-29 Lektionen
+§ A1-3
+
+28 Lektionen
 L9
 L10
 
 Lehrperson für den Heilpädagogischen Kindergarten
+
+1
+
+1.
+2.
+
 Unterrichtsverpflichtung:
-29 Lektionen
 Lohnband:
+
+§ A1-4
+
+29 Lektionen
 L11
+
 Lehrperson Deutsch für fremdsprachige Kinder
-Unterrichtsverpflichtung
-- im Einzelunterricht
+
+1
+
+1.
+2.
+
+Unterrichtsverpflichtung:
+a)
+im Einzelunterricht:
+b)
+im Gruppenunterricht:
+Lohnband:
+
+§ A1-5
+
 34 Lektionen
-- im Gruppenunterricht
 29 Lektionen
-Lohnband:
 L9
-Legasthenie- oder Dyskalkulietherapeutin und –therapeut
+
+Legasthenie- oder Dyskalkulietherapeutin und -therapeut
+
 Einzel- oder Gruppenunterricht
+1.
 Unterrichtsverpflichtung:
+2.
+Lohnband:
+1
+
+§ A1-6
+
 32 Lektionen
-Lohnband:
 L10
+
 Fachlehrperson für die Primarschule
-Unterricht in einem oder zwei Fächern (z.B. Textiles Werken, Sport, Bildnerisches Gestalten); in der Regel in Halbklassenunterricht
+
+Unterricht in einem oder zwei Fächern (z.B. Textiles Werken, Sport,
+Bildnerisches Gestalten); in der Regel in Halbklassenunterricht
+1.
 Unterrichtsverpflichtung:
 29 Lektionen
+2.
 Lohnband:
 L10
+1
+
+§ A1-7
+
 Fachlehrperson für die Heilpädagogische Schule
-Unterricht in einem oder zwei Fächern in der Regel in Halbklassen-, Gruppen- oder Einzelunterricht
+
+Unterricht in einem oder zwei Fächern in der Regel in Halbklassen-,
+Gruppen- oder Einzelunterricht
+1.
 Unterrichtsverpflichtung:
 29 Lektionen
+2.
 Lohnband:
 L10
-Klassenlehrperson für die Grund-/Basisstufe4
+1
 
-Aufgehoben
+§ A1-8 *
 
-Klassenlehrperson an der 1. bis 4. Klasse der Primarschule4
-Unterricht und Betreuung einer Klasse
-Unterrichtsverpflichtung:
-28 Lektionen
-Lohnband:
-L10
-Stand: 1. August 2020
-
+…
 17
 
-165.117 Anhang 1
+165.117
+§ A1-9 *
 
-Lehrpersonalverordnung
+Klassenlehrperson an der 1. bis 4. Klasse
+der Primarschule
 
-Klassenlehrperson an der 1. bis 4. Kleinklasse der Primarschule4
 Unterricht und Betreuung einer Klasse
+1.
 Unterrichtsverpflichtung:
-28 Lektionen
+2.
 Lohnband:
-L12
-Klassenlehrperson an der 5. und 6. Klasse der Primarschule
-Unterricht und Betreuung einer Klasse
-Unterrichtsverpflichtung:
+1
+
+§ A1-10 *
+
 28 Lektionen
-Lohnband:
 L10
-Klassenlehrperson an der 5. und 6. Kleinklasse der Primarschule
+
+Klassenlehrperson an der 1. bis 4. Kleinklasse der Primarschule
+
 Unterricht und Betreuung einer Klasse
+1.
 Unterrichtsverpflichtung:
-28 Lektionen
+2.
 Lohnband:
+1
+
+§ A1-11
+
+28 Lektionen
 L12
-Schulische Heilpädagogin und Schulischer Heilpädagoge
+
+Klassenlehrperson an der 5. und 6. Klasse
+der Primarschule
+
+Unterricht und Betreuung einer Klasse
+1.
+Unterrichtsverpflichtung:
+2.
+Lohnband:
+1
+
+§ A1-12
+
+28 Lektionen
+L10
+
+Klassenlehrperson an der 5. und 6. Kleinklasse
+der Primarschule
+
+Unterricht und Betreuung einer Klasse
+1.
+Unterrichtsverpflichtung:
+2.
+Lohnband:
+1
+
+§ A1-13
+
+28 Lektionen
+L12
+
+Schulische Heilpädagogin und Schulischer
+Heilpädagoge
+
 Unterricht im Gruppen- oder Einzelunterricht
+1.
 Unterrichtsverpflichtung:
-29 Lektionen
+2.
 Lohnband:
+1
+
+§ A1-14
+
+29 Lektionen
 L12
+
 Lehrperson für die Heilpädagogische Schule
+
 Unterricht als Klassenlehrperson und Betreuung einer Klasse
+1.
 Unterrichtsverpflichtung:
 29 Lektionen
+2.
 Lohnband:
 L12
-Fachperson in logopädischen Schuldiensten5
-Fachperson in psychomotorischen Schuldiensten
+1
 
-Aufgehoben
-5
+§ A1-15–A1-16 *
 
-Aufgehoben
-
-Fachlehrperson II für die Sekundarstufe I
-Unterrichten in einem oder zwei Fächern (z.B. Textiles Werken, Hauswirtschaft, Sport, Bildnerisches Gestalten) in der Regel in Halbklassenoder Gruppenunterricht an der Orientierungsschule oder dem Untergymnasium; Lehrdiplom mit seminaristischer Ausbildung
-Unterrichtsverpflichtung:
-28 Lektionen
-Lohnband:
-L11
-Fachlehrperson I für die Sekundarstufe I
-Unterrichten in einem oder zwei Fächern an der Orientierungsschule oder
-dem Untergymnasium; Lehrdiplom mit universitärer Ausbildung oder Ausbildung an höherer Fachschule
-Unterrichtsverpflichtung:
-28 Lektionen
-Lohnband:
-L12
 18
 
-Anhang 1 165.117
+…
 
-Lehrpersonalverordnung
+165.117
+§ A1-17
+
+Fachlehrperson II für die Sekundarstufe I
+
+Unterrichten in einem oder zwei Fächern (z.B. Textiles Werken, Hauswirtschaft, Sport, Bildnerisches Gestalten) in der Regel in Halbklassenoder Gruppenunterricht an der Orientierungsschule oder dem Untergymnasium; Lehrdiplom mit seminaristischer Ausbildung
+1.
+Unterrichtsverpflichtung:
+28 Lektionen
+2.
+Lohnband:
+L11
+1
+
+§ A1-18
+
+Fachlehrperson I für die Sekundarstufe I
+
+Unterrichten in einem oder zwei Fächern an der Orientierungsschule
+oder dem Untergymnasium; Lehrdiplom mit universitärer Ausbildung
+oder Ausbildung an höherer Fachschule
+1.
+Unterrichtsverpflichtung:
+28 Lektionen
+2.
+Lohnband:
+L12
+1
+
+§ A1-19
 
 Fächergruppen-Lehrperson für die Sekundarstufe I
 ohne Klassenlehrerfunktion
-Unterrichten einer Fächergruppe im Klassenunterricht ohne Betreuen einer Klasse; Lehrdiplom für die Sekundarstufe I (Integrierte Orientierungsschule, Kooperative Orientierungsschule oder Werkschule)
+
+Unterrichten einer Fächergruppe im Klassenunterricht ohne Betreuen
+einer Klasse; Lehrdiplom für die Sekundarstufe I (Integrierte Orientierungsschule, Kooperative Orientierungsschule oder Werkschule)
+1.
 Unterrichtsverpflichtung:
 28 Lektionen
+2.
 Lohnband:
 L13
-Fächergruppen-Lehrperson für die Sekundarstufe I
-mit Klassenlehrerfunktion
-Unterrichten einer Fächergruppe im Klassenunterricht und Betreuen einer Klasse; Lehrdiplom für die Sekundarstufe I (Integrierte Orientierungsschule, Kooperative Orientierungsschule oder Werkschule)
+1
+
+§ A1-20
+
+Fächergruppen-Lehrperson für die Sekundarstufe I mit
+Klassenlehrerfunktion
+
+Unterrichten einer Fächergruppe im Klassenunterricht und Betreuen
+einer Klasse; Lehrdiplom für die Sekundarstufe I (Integrierte Orientierungsschule, Kooperative Orientierungsschule oder Werkschule)
+1.
 Unterrichtsverpflichtung:
 27 Lektionen
+2.
 Lohnband:
 L13
+1
+
+§ A1-21
+
 Lehrperson für die Mittelschule
+
 Unterrichten in bestimmten Fächern in der Regel im Klassenunterricht.
 Eine stufengerechte pädagogische Ausbildung setzt das Lehrdiplom für
 Maturitätsschulen voraus oder eine andere pädagogische Ausbildung
 mit gleichem Niveau.
-Fachausbildung auf Tertiärstufe A (Universität oder ETH mit Master, Lizentiat, Diplom als Turn- und Sportlehrperson II oder Diplom als Musiklehrperson II) im zu unterrichtenden Fachbereich.
-Unterrichtsverpflichtung:
+1
 
-Untergymna- Gymnasium
-sium
-Chemie inkl. Wahlpflichtbereich
-(ohne Laborassistenz)
-
-
-
-20 Lektionen
-
-Biologie / Physik inkl.
-Wahlpflichtbereich
-(ohne Laborassistenz)
-
-23 Lektionen 21 Lektionen
-
-Sport
-
-25 Lektionen 25 Lektionen
-
-alle übrigen Fächer
-gemäss Stundentafel
-
-25 Lektionen 23 Lektionen
-
-alle übrigen Wahlpflichtfächer
-
-Stand: 1. August 2020
-
-
-
-23 Lektionen
+Fachausbildung auf Tertiärstufe A (Universität oder ETH mit Master,
+Lizentiat, Diplom als Turn- und Sportlehrperson II oder Diplom als Musiklehrperson II) im zu unterrichtenden Fachbereich.
+2
 
 19
 
-165.117 Anhang 1
+165.117
+3
 
-Lehrpersonalverordnung
+Unterrichtsverpflichtung:
 
-Weiterbildungskurse
+Fach
 
-26 Lektionen
+Untergymnasium Gymnasium
 
-Weiterbildungskurse
-mit Zertifikatsabschluss
+Chemie inkl. Wahlpflichtbereich
+(ohne Laborassistenz)
+
+–
+
+20 Lektionen
+
+Biologie / Physik inkl. Wahlpflichtbereich (ohne Laborassistenz)
+
+23 Lektionen
+
+21 Lektionen
+
+Sport
 
 25 Lektionen
 
-Lohnband:
-L16
-Für Lehrpersonen, die Hauswirtschaft, Technisches Gestalten und Tastaturschreiben/Informatik ausschliesslich im Untergymnasium unterrichten, gelten die entsprechenden Bestimmungen für Fachlehrpersonen II
-für die Sekundarstufe I bzw. für Fachlehrpersonen I für die Sekundarstufe I in diesem Anhang.
-Für Instrumentalunterricht und Sologesangslektionen gelten die entsprechenden Bestimmungen in diesem Anhang.
-Lehrperson für die Berufsfachschule
-Eine stufengerechte pädagogische Ausbildung setzt die Lehrbefähigung
-für die Sekundarstufe II (Höheres Lehramt, berufspädagogische Bildung
-von 1800 Lernstunden, Diplom als Turn- und Sportlehrperson II) voraus
-oder eine andere pädagogische Ausbildung mit gleichem Niveau.
-Folgende Ausbildungen werden als gleichwertig beurteilt:
-- eidg. Fachausweis Ausbilder/-in entspricht einer Lehrbefähigung für
-die Sekundarstufe I;
-- berufspädagogische Bildung von 300 Lernstunden entspricht einer
-Lehrbefähigung für die Primarstufe.
-UnterrichtsBerufsmaturitätsunterricht
-verpflichtung:
+25 Lektionen
 
-Lehrperson I:
+alle übrigen Fächer gemäss Stundentafel
 
-Lehrperson II:
+25 Lektionen
 
-20
+23 Lektionen
+
+alle übrigen Wahlpflichtfächer
+
+–
 
 23 Lektionen
 
@@ -1077,135 +1320,204 @@ Weiterbildungskurse mit Zertifikatsabschluss
 
 25 Lektionen
 
-25 Lektionen3
+4
+
+Lohnband: L16
+
+Für Lehrpersonen, die Hauswirtschaft, Technisches Gestalten und
+Tastaturschreiben / Informatik ausschliesslich im Untergymnasium unterrichten, gelten die entsprechenden Bestimmungen für Fachlehrpersonen II für die Sekundarstufe I bzw. für Fachlehrpersonen I für die Sekundarstufe I in diesem Anhang. Für Instrumentalunterricht und Sologesangslektionen gelten die entsprechenden Bestimmungen in diesem
+Anhang.
+5
+
+§ A1-22
+
+Lehrperson für die Berufsfachschule
+
+Eine stufengerechte pädagogische Ausbildung setzt die Lehrbefähigung für die Sekundarstufe II (Höheres Lehramt, berufspädagogische
+Bildung von 1'800 Lernstunden, Diplom als Turn- und Sportlehrperson II) voraus oder eine andere pädagogische Ausbildung mit gleichem
+Niveau.
+1
+
+Folgende Ausbildungen werden als gleichwertig beurteilt:
+1.
+eidg. Fachausweis Ausbilder/-in entspricht einer Lehrbefähigung
+für die Sekundarstufe I;
+2.
+berufspädagogische Bildung von 300 Lernstunden entspricht einer Lehrbefähigung für die Primarstufe.
+2
+
+3
+
+Unterrichtsverpflichtung:
+
+Fach
+
+Lektionen
+
+Berufsmaturitätsunterricht
+
+23 Lektionen
+
+20
+
+165.117
+Fach
+
+Lektionen
+
+Weiterbildungskurse
+
+26 Lektionen
+
+Weiterbildungskurse mit Zertifikatsabschluss
+
+25 Lektionen
+
 alle übrigen Fächer
-Lohnband:
-L16
-Fachausbildung auf Tertiärstufe A (Fachhochschule, Universität oder ETH mit Master, Lizentiat oder Diplom als Turn- und Sportlehrperson II) im zu unterrichtenden Fachbereich
-Lohnband:
-L15
-- Fachausbildung auf Tertiärstufe A (Fachhochschule, Universität oder ETH mit Bachelor, Sekundarlehrdiplom oder
 
-Anhang 1 165.117
+25 Lektionen *
 
-Lehrpersonalverordnung
-
--
-
-Lehrperson III:
-
-Lehrperson IV:
-
-Diplom als Turn- und Sportlehrperson I) im
-zu unterrichtenden Fachbereich oder
-- Fachausbildung auf Tertiärstufe B (Höhere
-Fachschule oder eidg. höhere Fachprüfung) im zu unterrichtenden Fachbereich
-Lohnband:
-L14
-Fachausbildung auf Tertiärstufe B (Eidg. Berufsprüfung) im zu unterrichtenden Fachbereich
-Lohnband:
-L13
-Fachausbildung auf Sekundarstufe II (Eidg.
-Fähigkeitszeugnis) mit Berufspraxis
-
-Lehrpersonen für Instrumentalunterricht und Sologesang4
-Unterrichtsverpflichtung
-- Einzel- und Kleingruppenunterricht 28 Stunden
-- Grossgruppenunterricht/Ensemble 28 Lektionen
 Lehrperson I:
-Lohnband:
-L12
-- Master of Arts in Musikpädagogik
-- Master of Arts in Music (Dirigieren), ausgenommen bei Erteilung von Instrumentalunterricht
-- Lehrdiplom staatlich anerkannter Musikberufsschulen
-Lehrperson II:
+1.
+Lohnband: L16
+2.
+Fachausbildung auf Tertiärstufe A (Fachhochschule, Universität
+oder ETH mit Master, Lizentiat oder Diplom als Turn- und Sportlehrperson II) im zu unterrichtenden Fachbereich
+4
 
-Lohnband:
-L11
-- Master of Arts in Performance (Konzertdiplom)
-- Master of Arts in Specialiced Music Performance (Solistendiplom)
+Lehrperson II:
+1.
+Lohnband: L15
+2.
+Ausbildung:
+a)
+Fachausbildung auf Tertiärstufe A (Fachhochschule, Universität oder ETH mit Bachelor, Sekundarlehrdiplom oder
+b)
+Diplom als Turn- und Sportlehrperson I) im zu unterrichtenden Fachbereich oder
+c)
+Fachausbildung auf Tertiärstufe B (Höhere Fachschule
+oder eidg. höhere Fachprüfung) im zu unterrichtenden
+Fachbereich
+5
 
 Lehrperson III:
-
-Lohnband:
-L10
-- Rhythmikdiplom (vierjährige Ausbildung)
-- Rhythmikdiplom (zweijährige berufsbegleitende Ausbildung) in Kombination mit einem Primarlehrerdiplom
-Lohnband:
-L9
-- Bachelor of Arts in Music
+1.
+Lohnband: L14
+2.
+Fachausbildung auf Tertiärstufe B (Eidg. Berufsprüfung) im zu unterrichtenden Fachbereich
+6
 
 Lehrperson IV:
+1.
+Lohnband: L13
+2.
+Fachausbildung auf Sekundarstufe II (Eidg. Fähigkeitszeugnis)
+mit Berufspraxis
+7
 
-Stand: 1. August 2020
+§ A1-23 *
+
+Lehrpersonen für Instrumentalunterricht
+und Sologesang
+
+Unterrichtsverpflichtung:
+1.
+Einzel- und Kleingruppenunterricht:
+2.
+Grossgruppenunterricht / Ensemble:
+1
+
+28 Stunden
+28 Lektionen
+
+Lehrperson I:
+1.
+Lohnband: L12
+2.
+Ausbildung:
+a)
+Master of Arts in Musikpädagogik
+2
 
 21
 
-165.117 Anhang 1
+165.117
+b)
+c)
 
-Lehrpersonalverordnung
+Master of Arts in Music (Dirigieren), ausgenommen bei Erteilung von Instrumentalunterricht
+Lehrdiplom staatlich anerkannter Musikberufsschulen
 
--
+Lehrperson II:
+1.
+Lohnband: L11
+2.
+Ausbildung:
+a)
+Master of Arts in Performance (Konzertdiplom)
+b)
+Master of Arts in Specialiced Music Performance (Solistendiplom)
+3
+
+Lehrperson III:
+1.
+Lohnband: L10
+2.
+Ausbildung:
+a)
+Rhythmikdiplom (vierjährige Ausbildung)
+b)
+Rhythmikdiplom (zweijährige berufsbegleitende Ausbildung) in Kombination mit einem Primarlehrerdiplom
+4
+
+Lehrperson IV:
+1.
+Lohnband: L9
+2.
+Ausbildung:
+a)
+Bachelor of Arts in Music
+b)
+Diploma of Advanced Studies (DAS) mit Diplom einer
+pädagogischen Hochschule
+c)
+Master of Arts in Music (Dirigieren), bei Erteilung von Instrumentalunterricht
+d)
+Primarschul- oder Kindergartendiplom mit anerkannter Zusatzausbildung im Grundschulbereich
+e)
+vergleichbare Ausbildung
+5
 
 Lehrperson V:
+1.
+Lohnband: L6
+2.
+Ausbildung: Studierende Bachelor of Arts in Music
+6
+
 Lehrperson VI:
-
-Diploma of Advanced Studies (DAS) mit
-Diplom einer pädagogischen Hochschule
-- Master of Arts in Music (Dirigieren), bei Erteilung von Instrumentalunterricht
-- Primarschul- oder Kindergartendiplom mit
-anerkannter Zusatzausbildung im Grundschulbereich
-- vergleichbare Ausbildung
-Lohnband:
-L6
-- Studierende Bachelor of Arts in Music
+1.
 Lohnbänder L5, L3
-- Übrige Lehrpersonen
+2.
+Übrige Lehrpersonen
+7
 
-_______________________
+A2 Anhang 2 *
+§ A2-1
 1
 
-Fassung gemäss Regierungsratsbeschluss vom 3. März 2009, A 2009, 359; in Kraft seit
-1. August 2009
-2
-Fassung gemäss Regierungsratsbeschluss vom 9. Juni 2009, A 2009, 1060; in Kraft seit
-1. August 2009
-3
-Fassung gemäss Regierungsratsbeschluss vom 20. März 2012, A 2012, 491; in Kraft
-seit 1. August 2012
-4
-Fassung gemäss Regierungsratsbeschluss vom 22. November 2016, A 2018, 525; in
-Kraft seit 1. August 2018
-5
-Fassung gemäss Regierungsratsbeschluss vom 21. Januar 2020, A 2020, 183; in Kraft
-seit 1. August 2020
+Lohnbänder:
 
 22
 
-Anhang 2 165.117
-
-Lehrpersonalverordnung
-
-ANHANG 21
-1. Lohnbänder
-Band
-
-Funktionslohn
-5/8 des theoretischen Bandmaximums
-
-Funktionswert
-
-Effektiver Höchstbetrag des Erfahrungslohnanteils
-
-erreichbarer
-M aximallohn in
-% des Bandmaximums
-
-theoretisches
-Bandmaximum
-
-5'872
-
+165.117
+Band Funktionswert Funktions- Effektiver erreichba- theoretilohn, 5/8
+Höchstbe- rer Maxi- sches
+des theo- trag des mallohn
+Bandmaretischen Erfahin % des ximum
+Bandmaxi- rungsBandmamums
+lohnanximums
+teils
 L1
 
 19
@@ -1214,7 +1526,9 @@ L1
 
 1'873
 
-94.4%
+94.4
+
+5'872
 
 L2
 
@@ -1224,7 +1538,7 @@ L2
 
 1'965
 
-94.4%
+94.4
 
 6'160
 
@@ -1236,7 +1550,7 @@ L3
 
 2'062
 
-94.4%
+94.4
 
 6'464
 
@@ -1248,7 +1562,7 @@ L4
 
 2'164
 
-94.4%
+94.4
 
 6'784
 
@@ -1260,7 +1574,7 @@ L5
 
 2'271
 
-94.4%
+94.4
 
 7'120
 
@@ -1272,7 +1586,7 @@ L6
 
 2'384
 
-94.4%
+94.4
 
 7'472
 
@@ -1284,7 +1598,7 @@ L7
 
 2'501
 
-94.4%
+94.4
 
 7'840
 
@@ -1296,7 +1610,7 @@ L8
 
 2'623
 
-94.4%
+94.4
 
 8'224
 
@@ -1308,7 +1622,7 @@ L9
 
 2'756
 
-94.4%
+94.4
 
 8'640
 
@@ -1320,7 +1634,7 @@ L 10
 
 2'894
 
-94.4%
+94.4
 
 9'072
 
@@ -1332,7 +1646,7 @@ L 11
 
 3'037
 
-94.4%
+94.4
 
 9'520
 
@@ -1344,10 +1658,9 @@ L 12
 
 3'190
 
-94.4%
+94.4
 
 10'000
-10'496
 
 L 13
 
@@ -1357,7 +1670,9 @@ L 13
 
 3'348
 
-94.4%
+94.4
+
+10'496
 
 L 14
 
@@ -1367,7 +1682,7 @@ L 14
 
 3'517
 
-94.4%
+94.4
 
 11'024
 
@@ -1379,7 +1694,7 @@ L 15
 
 3'690
 
-94.4%
+94.4
 
 11'568
 
@@ -1391,33 +1706,29 @@ L 16
 
 3'874
 
-94.4%
+94.4
 
 12'144
 
-2. Parameter für die Berechnung der Lohnleitlinien
+2
 
-Lohnbnad
+Parameter für die Berechnung der Lohnleitlinien:
 
-massgebendes
-Lebensalter
-(Startjahr)
+Lohnband
 
-Minimallohn
-je Monat
-(62,5 %)
-
-jährlicher Anstieg in den
-Jahren 1- 6
-
-jährlicher Anstieg in den
-Jahren 7 - 12
-
-jährlicher Anstieg in den
-Jahren 13 - 18
-
-jährlicher Anstieg in den
-Jahren 19 - 25
+massge- Minimal- jährlijährlijährlijährlibendes lohn je cher An- cher An- cher An- cher AnLebensa Monat
+stieg in stieg in stieg in stieg in
+lter
+(62.5%) den
+den
+den
+den
+(StartJahren Jahren Jahren Jahren
+jahr)
+1–6
+7–12
+13–18
+19–25
 
 L1
 
@@ -1460,6 +1771,24 @@ L3
 1.05%
 
 0.50%
+23
+
+165.117
+Lohnband
+
+massge- Minimal- jährlijährlijährlijährlibendes lohn je cher An- cher An- cher An- cher AnLebensa Monat
+stieg in stieg in stieg in stieg in
+lter
+(62.5%) den
+den
+den
+den
+(StartJahren Jahren Jahren Jahren
+jahr)
+1–6
+7–12
+13–18
+19–25
 
 L4
 
@@ -1643,1860 +1972,1778 @@ L 16
 
 0.50%
 
-Stand: 1. August 2012
+§ A2-2
+1
 
-23
+L1
 
-165.117 Anhang 2
-
-Lehrpersonalverordnung
-
-1. Lohnbänder
-Lo hn band L 1
-6'000
-
-5'500
-
-5'000
-
-4'500
-
-4'000
-
-3'500
-19
-
-M a s s ge be nde s
-Le be ns a lt e r
-
-25
-
-19
-
-31
-
-25
-
-37
-
-31
-
-44
-
-37
-
-50
-
-44
-
-55
-
-50
-
-55
-
-60
-
-65
-
-60
-
-65
-
-B andpo sitio n
-c o ben
-
-3'780
-
-4'433
-
-4'941
-
-5'322
-
-5'534
-
-5'534
-
-5'534
-
-5'534
-
-5'534
-
-Lo hnle it linie
-
-3'670
-
-4 '3 0 4
-
-4 '7 9 7
-
-5 ' 16 7
-
-5'373
-
-5'373
-
-5'373
-
-5 '3 7 3
-
-5 '3 7 3
-
-B andpo sitio n
-c unten
-
-3'560
-
-4'175
-
-4'654
-
-5'012
-
-5'212
-
-5'212
-
-5'212
-
-5'212
-
-5'212
-
-55
-
-60
-
-65
-
-60
-
-65
-
-Lo h n b a n d L 2
-6'000
-
-5'500
-
-5'000
-
-4'500
-
-4'000
-
-3'500
-19
-
-M a s s ge be nde s
-Le be ns a lt e r
-
-25
-
-19
-
-31
-
-25
-
-37
-
-31
-
-44
-
-37
-
-50
-
-44
-
-50
-
-55
-
-B andpo sitio n
-c o ben
-
-3'966
-
-4'651
-
-5'184
-
-5'583
-
-5'805
-
-5'805
-
-5'805
-
-5'805
-
-5'805
-
-Lo hnle it linie
-
-3'850
-
-4 ' 5 15
-
-5'0 33
-
-5'4 21
-
-5 '63 6
-
-5'636
-
-5 '63 6
-
-5'636
-
-5 '63 6
-
-B andpo sitio n
-c unten
-
-3'735
-
-4'380
-
-4'882
-
-5'258
-
-5'467
-
-5'467
-
-5'467
-
-5'467
-
-5'467
+Lohnband L 1:
 
 24
 
-Anhang 2 165.117
+165.117
 
-Lehrpersonalverordnung
+2
 
-Lohnband L 3
-6'500
-6'000
-5'500
-5'000
-4'500
-4'000
-3'500
-20
+Massgebendes
+Lebensalter
 
-M a ss ge be nde s
-Lebe ns alt er
+Bandposition c Lohnleitlinie Bandposition c
+oben
+unten
 
-26
+19
 
-20
+3'780
 
-32
+3'670
 
-26
+25
 
-38
+4'433
 
-32
+4'304
 
-45
+4'175
 
-38
+31
+
+4'941
+
+4'797
+
+4'654
+
+37
+
+5'322
+
+5'167
+
+5'012
+
+44
+
+5'534
+
+5'373
+
+5'212
 
 50
 
-45
+5'534
+
+5'373
+
+5'212
 
 55
+
+5'534
+
+5'375
+
+5'212
+
+60
+
+5'534
+
+5'375
+
+5'212
+
+65
+
+5'534
+
+5'375
+
+5'212
+
+§ A2-3
+1
+
+L2
+
+Lohnband L 2:
+
+25
+
+165.117
+
+2
+
+Massgebendes
+Lebensalter
+
+Bandposition c Lohnleitlinie Bandposition c
+oben
+unten
+
+19
+
+3'966
+
+3'850
+
+25
+
+4'651
+
+4'515
+
+4'380
+
+31
+
+5'184
+
+5'033
+
+4'882
+
+37
+
+5'583
+
+5'421
+
+5'258
+
+44
+
+5'805
+
+5'636
+
+5'467
 
 50
 
+5'805
+
+5'636
+
+5'467
+
 55
 
+5'805
+
+5'636
+
+5'467
+
 60
+
+5'805
+
+5'636
+
+5'467
 
 65
 
-60
+5'805
 
-65
+5'636
 
-B andposition
-c oben
+5'467
+
+§ A2-4
+1
+
+L3
+
+Lohnband L 3:
+
+26
+
+165.117
+
+2
+
+Massgebendes
+Lebensalter
+
+Bandposition c Lohnleitlinie Bandposition c
+oben
+unten
+
+20
 
 4'161
 
+4'040
+
+26
+
 4'880
 
-5'440
-
-5'859
-
-6'092
-
-6'092
-
-6'092
-
-6'092
-
-6'092
-
-Lo hnleit linie
-
-4'0 4 0
-
-4'73 8
-
-5 '2 81
-
-5 '6 88
-
-5'915
-
-5'9 15
-
-5 '9 15
-
-5 '9 15
-
-5'915
-
-B andposition
-c unten
-
-3'919
+4'738
 
 4'596
 
+32
+
+5'440
+
+5'281
+
 5'123
+
+38
+
+5'859
+
+5'688
 
 5'518
 
-5'737
+45
+
+6'092
+
+5'915
 
 5'737
 
-5'737
+50
 
-5'737
+6'092
+
+5'915
 
 5'737
 
 55
 
+6'092
+
+5'915
+
+5'737
+
 60
+
+6'092
+
+5'915
+
+5'737
 
 65
 
-Lohnband L 4
-6'500
+6'092
 
-6'000
+5'915
 
-5'500
+5'737
 
-5'000
+§ A2-5
+1
 
-4'500
+L4
 
-4'000
-20
+Lohnband L 4:
 
-26
+27
 
-32
+165.117
 
-38
+2
 
-45
-
-50
-
-M assgebendes
+Massgebendes
 Lebensalter
 
+Bandposition c Lohnleitlinie Bandposition c
+oben
+unten
+
 20
-
-26
-
-32
-
-38
-
-45
-
-50
-
-55
-
-60
-
-65
-
-Bandposition
-c oben
 
 4'367
 
-5'122
-
-5'709
-
-6'149
-
-6'394
-
-6'394
-
-6'394
-
-6'394
-
-6'394
-
-Lohnleitlinie
-
 4'240
-
-4'973
-
-5'543
-
-5'970
-
-6'207
-
-6'207
-
-6'207
-
-6'207
-
-6'207
-
-Bandposition
-c unten
-
-4'113
-
-4'823
-
-5'376
-
-5'791
-
-6'021
-
-6'021
-
-6'021
-
-6'021
-
-6'021
-
-Stand: 1. August 2012
-
-25
-
-165.117 Anhang 2
-
-Lehrpersonalverordnung
-
-Lohnband L 5
-7'000
-6'500
-6'000
-5'500
-5'000
-4'500
-4'000
-21
-
-27
-
-33
-
-39
-
-46
-
-50
-
-55
-
-60
-
-65
-
-M as s ge be ndes
-Lebe ns alt e r
-
-21
-
-27
-
-33
-
-39
-
-46
-
-50
-
-55
-
-60
-
-65
-
-B andpositio n
-c oben
-
-4'584
-
-5'376
-
-5'992
-
-6'454
-
-6'710
-
-6'710
-
-6'710
-
-6'710
-
-6'710
-
-Lo hnleit linie
-
-4 '4 50
-
-5 '2 19
-
-5 '817
-
-6'26 6
-
-6 '5 15
-
-6 '515
-
-6'5 15
-
-6 '5 15
-
-6 '515
-
-B andpositio n
-c unten
-
-4'317
-
-5'062
-
-5'643
-
-6'078
-
-6'319
-
-6'319
-
-6'319
-
-6'319
-
-6'319
-
-55
-
-60
-
-65
-
-Lohnband L 6
-7'500
-7'000
-6'500
-6'000
-5'500
-5'000
-4'500
-21
 
 26
 
-27
+5'122
 
-33
+4'973
 
-39
-
-46
-
-50
-
-M assgebendes
-Lebensalter
-
-21
-
-27
-
-33
-
-39
-
-46
-
-50
-
-55
-
-60
-
-65
-
-Bandposition
-c oben
-
-4'810
-
-5'641
-
-6'288
-
-6'773
-
-7'042
-
-7'042
-
-7'042
-
-7'042
-
-7'042
-
-Lohnleitlinie
-
-4'670
-
-5'477
-
-6'105
-
-6'575
-
-6'837
-
-6'837
-
-6'837
-
-6'837
-
-6'837
-
-Bandposition
-c unten
-
-4'530
-
-5'313
-
-5'921
-
-6'378
-
-6'632
-
-6'632
-
-6'632
-
-6'632
-
-6'632
-
-Anhang 2 165.117
-
-Lehrpersonalverordnung
-
-Lohnband L 7
-7'500
-7'000
-6'500
-6'000
-5'500
-5'000
-4'500
-22
-
-M assgebendes
-Lebensalter
-
-28
-
-22
-
-34
-
-28
-
-40
-
-34
-
-47
-
-50
-
-40
-
-47
-
-55
-
-50
-
-55
-
-60
-
-65
-
-60
-
-65
-
-Bandposition
-c oben
-
-5'047
-
-5'919
-
-6'597
-
-7'106
-
-7'389
-
-7'389
-
-7'389
-
-7'389
-
-7'389
-
-Lo hnleitlinie
-
-4'900
-
-5'747
-
-6'405
-
-6'899
-
-7'174
-
-7'174
-
-7'174
-
-7'174
-
-7'174
-
-Bandposition
-c unten
-
-4'753
-
-5'574
-
-6'213
-
-6'692
-
-6'958
-
-6'958
-
-6'958
-
-6'958
-
-6'958
-
-55
-
-60
-
-65
-
-55
-
-60
-
-65
-
-Lohnband L 8
-8'000
-7'500
-7'000
-6'500
-6'000
-5'500
-5'000
-4'500
-22
-
-M assgebendes
-Lebensalter
-
-28
-
-22
-
-34
-
-28
-
-40
-
-34
-
-47
-
-40
-
-50
-
-47
-
-50
-
-Bandposition
-c oben
-
-5'294
-
-6'209
-
-6'921
-
-7'454
-
-7'751
-
-7'751
-
-7'751
-
-7'751
-
-7'751
-
-Lo hnleitlinie
-
-5'140
-
-6'028
-
-6'719
-
-7'237
-
-7'525
-
-7'525
-
-7'525
-
-7'525
-
-7'525
-
-Bandposition
-c unten
-
-4'986
-
-5'847
-
-6'517
-
-7'020
-
-7'299
-
-7'299
-
-7'299
-
-7'299
-
-7'299
-
-Stand: 1. August 2012
-
-27
-
-165.117 Anhang 2
-
-Lehrpersonalverordnung
-
-Lohnband L 9
-8'500
-8'000
-7'500
-7'000
-6'500
-6'000
-5'500
-5'000
-22
-
-M assgebendes
-Lebensalter
-
-28
-
-22
-
-34
-
-28
-
-40
-
-34
-
-47
-
-40
-
-50
-
-55
-
-47
-
-50
-
-55
-
-60
-
-65
-
-60
-
-65
-
-Bandposition
-c oben
-
-5'562
-
-6'523
-
-7'271
-
-7'831
-
-8'143
-
-8'143
-
-8'143
-
-8'143
-
-8'143
-
-Lo hnleitlinie
-
-5'400
-
-6'333
-
-7'059
-
-7'603
-
-7'906
-
-7'906
-
-7'906
-
-7'906
-
-7'906
-
-Bandposition
-c unten
-
-5'238
-
-6'143
-
-6'847
-
-7'375
-
-7'668
-
-7'668
-
-7'668
-
-7'668
-
-7'668
-
-55
-
-60
-
-65
-
-Lohnband L 10
-9'000
-8'500
-8'000
-7'500
-7'000
-6'500
-6'000
-5'500
-22
-
-M assgebendes
-Lebensalter
-
-28
-
-28
-
-34
-
-40
-
-47
-
-50
-
-22
-
-28
-
-34
-
-40
-
-47
-
-50
-
-55
-
-60
-
-65
-
-Bandposition
-c oben
-
-5'840
-
-6'849
-
-7'634
-
-8'223
-
-8'550
-
-8'550
-
-8'550
-
-8'550
-
-8'550
-
-Lo hnleitlinie
-
-5'670
-
-6'650
-
-7'412
-
-7'983
-
-8'301
-
-8'301
-
-8'301
-
-8'301
-
-8'301
-
-Bandposition
-c unten
-
-5'500
-
-6'450
-
-7'189
-
-7'744
-
-8'052
-
-8'052
-
-8'052
-
-8'052
-
-8'052
-
-Anhang 2 165.117
-
-Lehrpersonalverordnung
-
-Lohnband L 11
-
-9'000
-8'500
-8'000
-7'500
-7'000
-6'500
-6'000
-5'500
-22
-
-M assgebendes
-Lebensalter
-
-28
-
-22
-
-34
-
-28
-
-40
-
-34
-
-47
-
-40
-
-50
-
-47
-
-55
-
-50
-
-55
-
-60
-
-65
-
-60
-
-65
-
-Bandposition
-c oben
-
-6'129
-
-7'188
-
-8'011
-
-8'629
-
-8'972
-
-8'972
-
-8'972
-
-8'972
-
-8'972
-
-Lo hnleitlinie
-
-5'950
-
-6'978
-
-7'778
-
-8'378
-
-8'711
-
-8'711
-
-8'711
-
-8'711
-
-8'711
-
-Bandposition
-c unten
-
-5'772
-
-6'769
-
-7'545
-
-8'126
-
-8'449
-
-8'449
-
-8'449
-
-8'449
-
-8'449
-
-55
-
-60
-
-65
-
-60
-
-65
-
-Lohnband L 12
-9'500
-9'000
-8'500
-8'000
-7'500
-7'000
-6'500
-6'000
-25
-
-M assgebendes
-Lebensalter
-
-31
-
-25
-
-37
-
-31
-
-43
-
-37
-
-50
-
-43
-
-50
-
-55
-
-Bandposition
-c oben
-
-6'438
-
-7'550
-
-8'415
-
-9'064
-
-9'425
-
-9'425
-
-9'425
-
-9'425
-
-Lo hnleitlinie
-
-6'250
-
-7'330
-
-8'170
-
-8'800
-
-9'150
-
-9'150
-
-9'150
-
-9'150
-
-Bandposition
-c unten
-
-6'063
-
-7'110
-
-7'925
-
-8'536
-
-8'876
-
-8'876
-
-8'876
-
-8'876
-
-Stand: 1. August 2012
-
-29
-
-165.117 Anhang 2
-
-Lehrpersonalverordnung
-
-Lohnband L 13
-10'000
-9'500
-9'000
-8'500
-8'000
-7'500
-7'000
-6'500
-6'000
-20
-
-M assgebendes
-Lebensalter
-Bandposition
-c oben
-
-25
-
-20
-
-31
-
-25
-
-37
-
-31
-
-43
-
-37
-
-50
-
-43
-
-50
-
-55
-
-60
-
-65
-
-55
-
-60
-
-65
-
-6'757
-
-7'924
-
-8'832
-
-9'514
-
-9'892
-
-9'892
-
-9'892
-
-9'892
-
-Lo hnleitlinie
-
-6'560
-
-7'694
-
-8'575
-
-9'236
-
-9'604
-
-9'604
-
-9'604
-
-9'604
-
-Bandposition
-c unten
-
-6'363
-
-7'463
-
-8'318
-
-8'959
-
-9'316
-
-9'316
-
-9'316
-
-9'316
-
-55
-
-60
-
-65
-
-55
-
-60
-
-65
-
-Lohnband L 14
-10'500
-10'000
-9'500
-9'000
-8'500
-8'000
-7'500
-7'000
-6'500
-20
-
-M assgebendes
-Lebensalter
-Bandposition
-c oben
-
-30
-
-25
-
-20
-
-31
-
-25
-
-37
-
-31
-
-43
-
-37
-
-50
-
-43
-
-50
-
-7'097
-
-8'323
-
-9'277
-
-9'992
-
-10'390
-
-10'390
-
-10'390
-
-10'390
-
-Lo hnleitlinie
-
-6'890
-
-8'081
-
-9'007
-
-9'701
-
-10'087
-
-10'087
-
-10'087
-
-10'087
-
-Bandposition
-c unten
-
-6'683
-
-7'838
-
-8'736
-
-9'410
-
-9'784
-
-9'784
-
-9'784
-
-9'784
-
-Anhang 2 165.117
-
-Lehrpersonalverordnung
-
-Lohnband L 15
-11'000
-10'500
-10'000
-9'500
-9'000
-8'500
-8'000
-7'500
-7'000
-6'500
-20
-
-M assgebendes
-Lebensalter
-Bandposition
-c oben
-
-28
-
-20
-
-34
-
-28
-
-40
-
-34
-
-46
-
-40
-
-53
-
-46
-
-55
-
-53
-
-55
-
-60
-
-65
-
-60
-
-65
-
-7'447
-
-8'734
-
-9'735
-
-10'485
-
-10'902
-
-10'902
-
-10'902
-
-10'902
-
-Lo hnleitlinie
-
-7'230
-
-8'479
-
-9'451
-
-10'180
-
-10'585
-
-10'585
-
-10'585
-
-10'585
-
-Bandposition
-c unten
-
-7'013
-
-8'225
-
-9'168
-
-9'874
-
-10'267
-
-10'267
-
-10'267
-
-10'267
-
-55
-
-60
-
-65
-
-60
-
-65
-
-Lohnband L 16
-11'500
-11'000
-10'500
-10'000
-9'500
-9'000
-8'500
-8'000
-7'500
-7'000
-20
-
-M assgebendes
-Lebensalter
-Bandposition
-c oben
-
-28
-
-20
-
-34
-
-28
-
-40
-
-34
-
-46
-
-40
-
-53
-
-46
-
-53
-
-55
-
-7'818
-
-9'169
-
-10'219
-
-11'007
-
-11'445
-
-11'445
-
-11'445
-
-11'445
-
-Lo hnleitlinie
-
-7'590
-
-8'902
-
-9'922
-
-10'687
-
-11'112
-
-11'112
-
-11'112
-
-11'112
-
-Bandposition
-c unten
-
-7'362
-
-8'635
-
-9'624
-
-10'366
-
-10'778
-
-10'778
-
-10'778
-
-10'778
-
-Stand: 1. August 2012
-
-31
-
-165.117 Anhang 2
-
-Lehrpersonalverordnung
-
-_____________________
-1
-
-Fassung gemäss Regierungsratsbeschluss vom 19. Oktober 2010, A 2010, 1847; in
-Kraft seit 1. Dezember 2010
+4'823
 
 32
 
-Anhang 3 165.117
+5'709
 
-Lehrpersonalverordnung
+5'543
 
-ANHANG 31
-Lohnentwicklungsindex
-Bandposition
-sofern erreichbarer Maximallohn
-noch nicht erreicht
-bei ungenügenden Leistungen
+5'376
 
+38
+
+6'149
+
+5'970
+
+5'791
+
+45
+
+6'394
+
+6'207
+
+6'021
+
+50
+
+6'394
+
+6'207
+
+6'021
+
+55
+
+6'394
+
+6'207
+
+6'021
+
+60
+
+6'394
+
+6'207
+
+6'021
+
+65
+
+6'394
+
+6'207
+
+6'021
+
+§ A2-6
+1
+
+L5
+
+Lohnband L 5:
+
+28
+
+165.117
+
+2
+
+Massgebendes
+Lebensalter
+
+Bandposition c Lohnleitlinie Bandposition c
+oben
+unten
+
+21
+
+4'584
+
+4'450
+
+27
+
+5'376
+
+5'219
+
+5'062
+
+33
+
+5'992
+
+5'817
+
+5'643
+
+39
+
+6'454
+
+6'266
+
+6'078
+
+46
+
+6'710
+
+6'515
+
+6'319
+
+50
+
+6'710
+
+6'515
+
+6'319
+
+55
+
+6'710
+
+6'515
+
+6'319
+
+60
+
+6'710
+
+6'515
+
+6'319
+
+65
+
+6'710
+
+6'515
+
+6'319
+
+§ A2-7
+1
+
+L6
+
+Lohnband L 6:
+
+29
+
+165.117
+
+2
+
+Massgebendes
+Lebensalter
+
+Bandposition c Lohnleitlinie Bandposition c
+oben
+unten
+
+21
+
+4'810
+
+4'670
+
+27
+
+5'641
+
+5'477
+
+5'313
+
+33
+
+6'288
+
+6'105
+
+5'921
+
+39
+
+6'773
+
+6'575
+
+6'378
+
+46
+
+7'042
+
+6'837
+
+6'632
+
+50
+
+7'042
+
+6'837
+
+6'632
+
+55
+
+7'042
+
+6'837
+
+6'632
+
+60
+
+7'042
+
+6'837
+
+6'632
+
+65
+
+7'042
+
+6'837
+
+6'632
+
+§ A2-8
+1
+
+L7
+
+Lohnband L 7:
+
+30
+
+165.117
+
+2
+
+Massgebendes
+Lebensalter
+
+Bandposition c Lohnleitlinie Bandposition c
+oben
+unten
+
+22
+
+5'047
+
+4'900
+
+28
+
+5'919
+
+5'747
+
+5'574
+
+34
+
+6'597
+
+6'405
+
+6'213
+
+40
+
+7'106
+
+6'899
+
+6'692
+
+47
+
+7'389
+
+7'174
+
+6'958
+
+50
+
+7'389
+
+7'174
+
+6'958
+
+55
+
+7'389
+
+7'174
+
+6'958
+
+60
+
+7'389
+
+7'174
+
+6'958
+
+65
+
+7'389
+
+7'174
+
+6'958
+
+§ A2-9
+1
+
+L8
+
+Lohnband L 8:
+
+31
+
+165.117
+
+2
+
+Massgebendes
+Lebensalter
+
+Bandposition c Lohnleitlinie Bandposition c
+oben
+unten
+
+22
+
+5'294
+
+5'140
+
+28
+
+6'209
+
+6'028
+
+5'847
+
+34
+
+6'921
+
+6'719
+
+6'517
+
+40
+
+7'454
+
+7'237
+
+7'020
+
+47
+
+7'751
+
+7'525
+
+7'299
+
+50
+
+7'751
+
+7'525
+
+7'299
+
+55
+
+7'751
+
+7'525
+
+7'299
+
+60
+
+7'751
+
+7'525
+
+7'299
+
+65
+
+7'751
+
+7'525
+
+7'299
+
+§ A2-10
+1
+
+L9
+
+Lohnband L 9:
+
+32
+
+165.117
+
+2
+
+Massgebendes
+Lebensalter
+
+Bandposition c Lohnleitlinie Bandposition c
+oben
+unten
+
+22
+
+5'562
+
+5'400
+
+28
+
+6'523
+
+6'333
+
+6'143
+
+34
+
+7'271
+
+7'059
+
+6'847
+
+40
+
+7'831
+
+7'603
+
+7'375
+
+47
+
+8'143
+
+7'906
+
+7'668
+
+50
+
+8'143
+
+7'906
+
+7'668
+
+55
+
+8'143
+
+7'906
+
+7'668
+
+60
+
+8'143
+
+7'906
+
+7'668
+
+65
+
+8'143
+
+7'906
+
+7'668
+
+§ A2-11
+1
+
+L 10
+
+Lohnband L 10:
+
+33
+
+165.117
+
+2
+
+Massgebendes
+Lebensalter
+
+Bandposition c Lohnleitlinie Bandposition c
+oben
+unten
+
+22
+
+5'840
+
+5'670
+
+28
+
+6'849
+
+6'650
+
+6'450
+
+34
+
+7'634
+
+7'412
+
+7'189
+
+40
+
+8'223
+
+7'983
+
+7'744
+
+47
+
+8'550
+
+8'301
+
+8'052
+
+50
+
+8'550
+
+8'301
+
+8'052
+
+55
+
+8'550
+
+8'301
+
+8'052
+
+60
+
+8'550
+
+8'301
+
+8'052
+
+65
+
+8'550
+
+8'301
+
+8'052
+
+§ A2-12
+1
+
+L 11
+
+Lohnband L 11:
+
+34
+
+165.117
+
+2
+
+Massgebendes
+Lebensalter
+
+Bandposition c Lohnleitlinie Bandposition c
+oben
+unten
+
+22
+
+6'129
+
+5'950
+
+28
+
+7'188
+
+6'978
+
+6'769
+
+34
+
+8'011
+
+7'778
+
+7'545
+
+40
+
+8'629
+
+8'378
+
+8'126
+
+47
+
+8'972
+
+8'711
+
+8'449
+
+50
+
+8'972
+
+8'711
+
+8'449
+
+55
+
+8'972
+
+8'711
+
+8'449
+
+60
+
+8'972
+
+8'711
+
+8'449
+
+65
+
+8'972
+
+8'711
+
+8'449
+
+§ A2-13
+1
+
+L 12
+
+Lohnband L 12:
+
+35
+
+165.117
+
+2
+
+Massgebendes
+Lebensalter
+
+Bandposition c Lohnleitlinie Bandposition c
+oben
+unten
+
+25
+
+6'438
+
+6'250
+
+31
+
+7'550
+
+7'330
+
+7'110
+
+37
+
+8'415
+
+8'170
+
+7'925
+
+43
+
+9'064
+
+8'800
+
+8'536
+
+50
+
+9'425
+
+9'150
+
+8'876
+
+55
+
+9'425
+
+9'150
+
+8'876
+
+60
+
+9'425
+
+9'150
+
+8'876
+
+65
+
+9'425
+
+9'150
+
+8'876
+
+§ A2-14
+1
+
+L 13
+
+Lohnband L 13:
+
+36
+
+165.117
+
+2
+
+Massgebendes
+Lebensalter
+
+Bandposition c Lohnleitlinie Bandposition c
+oben
+unten
+
+25
+
+6'757
+
+6'560
+
+31
+
+7'924
+
+7'694
+
+7'463
+
+37
+
+8'832
+
+8'575
+
+8'318
+
+43
+
+9'514
+
+9'236
+
+8'959
+
+50
+
+9'892
+
+9'604
+
+9'316
+
+55
+
+9'892
+
+9'604
+
+9'316
+
+60
+
+9'892
+
+9'604
+
+9'316
+
+65
+
+9'892
+
+9'604
+
+9'316
+
+§ A2-15
+1
+
+L 14
+
+Lohnband L 14:
+
+37
+
+165.117
+
+2
+
+Massgebendes
+Lebensalter
+
+Bandposition c Lohnleitlinie Bandposition c
+oben
+unten
+
+25
+
+7'097
+
+6'890
+
+31
+
+8'323
+
+8'081
+
+7'838
+
+37
+
+9'277
+
+9'007
+
+8'736
+
+43
+
+9'992
+
+9'701
+
+9'410
+
+50
+
+10'390
+
+10'087
+
+9'784
+
+55
+
+10'390
+
+10'087
+
+9'784
+
+60
+
+10'390
+
+10'087
+
+9'784
+
+65
+
+10'390
+
+10'087
+
+9'784
+
+§ A2-16
+1
+
+L 15
+
+Lohnband L 15:
+
+38
+
+165.117
+
+2
+
+Massgebendes
+Lebensalter
+
+Bandposition c Lohnleitlinie Bandposition c
+oben
+unten
+
+28
+
+7'447
+
+7'230
+
+34
+
+8'734
+
+8'479
+
+8'225
+
+40
+
+9'735
+
+9'451
+
+9'168
+
+46
+
+10'485
+
+10'180
+
+9'874
+
+53
+
+10'902
+
+10'585
+
+10'267
+
+55
+
+10'902
+
+10'585
+
+10'267
+
+60
+
+10'902
+
+10'585
+
+10'267
+
+65
+
+10'902
+
+10'585
+
+10'267
+
+§ A2-17
+1
+
+L 16
+
+Lohnband L 16:
+
+39
+
+165.117
+
+2
+
+Massgebendes
+Lebensalter
+
+Bandposition c Lohnleitlinie Bandposition c
+oben
+unten
+
+28
+
+7'818
+
+7'590
+
+34
+
+9'169
+
+8'902
+
+8'635
+
+40
+
+10'219
+
+9'922
+
+9'624
+
+46
+
+11'007
+
+10'687
+
+10'366
+
+53
+
+11'445
+
+11'112
+
+10'778
+
+55
+
+11'445
+
+11'112
+
+10'778
+
+60
+
+11'445
+
+11'112
+
+10'778
+
+65
+
+11'445
+
+11'112
+
+10'778
+
+A3 Anhang 3: *
+§ A3-1
+1
+
+Lohnentwicklungsindex:
+
+40
+
+165.117
+Bandposition sofern erreichbarer Maximal- bei ungenügenden
+lohn noch nicht erreicht
+Leistungen
 a
-
-b
-
-c
-
-d
-
-e
 
 200
 
+0
+
+b
+
 150
+
+0
+
+c
 
 100
 
+0
+
+d
+
 75
+
+0
+
+e
 
 50
 
 0
 
-0
+41
 
-0
+165.117
+Änderungstabelle - Nach Beschluss
+Beschluss Inkrafttreten Element
 
-0
+Änderung
 
-0
+24.06.2008 01.08.2008
 
-_____________________
-1
+Erlass
 
-Fassung gemäss Regierungsratsbeschluss vom 19. Oktober 2010, A 2010, 1847; in
-Kraft seit 1. Dezember 2010
+Erstfassung A 2008, 1527
 
-Stand: 1. August 2012
+03.03.2009 01.08.2009
 
-33
+§ 1 Abs. 2
+
+geändert
+
+A 2009, 359
+
+03.03.2009 01.08.2009
+
+§ 11 Abs. 2
+
+geändert
+
+A 2009, 359
+
+03.03.2009 01.08.2009
+
+§ 11 Abs. 3
+
+geändert
+
+A 2009, 359
+
+03.03.2009 01.08.2009
+
+§ 11 Abs. 4
+
+geändert
+
+A 2009, 359
+
+03.03.2009 01.08.2009
+
+§ 11 Abs. 5
+
+geändert
+
+A 2009, 359
+
+03.03.2009 01.08.2009
+
+Titel A1
+
+geändert
+
+A 2009, 359
+
+09.06.2009 01.08.2009
+
+§ A1-23
+
+totalrevidiert A 2009, 1060
+
+19.10.2010 01.12.2010
+
+§ 23
+
+totalrevidiert A 2010, 1847
+
+19.10.2010 01.12.2010
+
+Titel A2
+
+geändert
+
+A 2010, 1847
+
+19.10.2010 01.12.2010
+
+Titel A3
+
+geändert
+
+A 2010, 1847
+
+20.03.2012 01.08.2012
+
+§ A1-22 Abs. 3, Tabelle, "alle übrigen Fächer" / "Lektionen"
+
+geändert
+
+A 2012, 491
+
+22.11.2016 01.08.2018
+
+Erlasstitel
+
+geändert
+
+A 2018, 525
+
+22.11.2016 01.08.2018
+
+§ A1-2
+
+totalrevidiert A 2018, 525
+
+22.11.2016 01.08.2018
+
+§ A1-8
+
+aufgehoben A 2018, 525
+
+22.11.2016 01.08.2018
+
+§ A1-9
+
+totalrevidiert A 2018, 525
+
+22.11.2016 01.08.2018
+
+§ A1-10
+
+totalrevidiert A 2018, 525
+
+22.11.2016 01.08.2018
+
+§ A1-23
+
+totalrevidiert A 2018, 525
+
+21.01.2020 01.08.2020
+
+§ 51a
+
+eingefügt
+
+21.01.2020 01.08.2020
+
+§ A1-15
+
+aufgehoben A 2020, 183
+
+21.01.2020 01.08.2020
+
+§ A1-16
+
+aufgehoben A 2020, 183
+
+23.06.2020 01.08.2021
+
+§ A1-2 Abs. 1, 1.
+
+geändert
+
+42
+
+Fundstelle
+
+A 2020, 183
+
+A 2020, 1391
+
+165.117
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Erlass
+
+24.06.2008 01.08.2008
+
+Erstfassung A 2008, 1527
+
+Fundstelle
+
+Erlasstitel
+
+22.11.2016 01.08.2018
+
+geändert
+
+A 2018, 525
+
+§ 1 Abs. 2
+
+03.03.2009 01.08.2009
+
+geändert
+
+A 2009, 359
+
+§ 11 Abs. 2
+
+03.03.2009 01.08.2009
+
+geändert
+
+A 2009, 359
+
+§ 11 Abs. 3
+
+03.03.2009 01.08.2009
+
+geändert
+
+A 2009, 359
+
+§ 11 Abs. 4
+
+03.03.2009 01.08.2009
+
+geändert
+
+A 2009, 359
+
+§ 11 Abs. 5
+
+03.03.2009 01.08.2009
+
+geändert
+
+A 2009, 359
+
+§ 23
+
+19.10.2010 01.12.2010
+
+totalrevidiert A 2010, 1847
+
+§ 51a
+
+21.01.2020 01.08.2020
+
+eingefügt
+
+A 2020, 183
+
+Titel A1
+
+03.03.2009 01.08.2009
+
+geändert
+
+A 2009, 359
+
+§ A1-2
+
+22.11.2016 01.08.2018
+
+totalrevidiert A 2018, 525
+
+§ A1-2 Abs. 1, 1.
+
+23.06.2020 01.08.2021
+
+geändert
+
+§ A1-8
+
+22.11.2016 01.08.2018
+
+aufgehoben A 2018, 525
+
+§ A1-9
+
+22.11.2016 01.08.2018
+
+totalrevidiert A 2018, 525
+
+§ A1-10
+
+22.11.2016 01.08.2018
+
+totalrevidiert A 2018, 525
+
+§ A1-15
+
+21.01.2020 01.08.2020
+
+aufgehoben A 2020, 183
+
+§ A1-16
+
+21.01.2020 01.08.2020
+
+aufgehoben A 2020, 183
+
+§ A1-22 Abs. 3, Tabelle, "alle übrigen Fächer" / "Lektionen"
+
+20.03.2012 01.08.2012
+
+geändert
+
+§ A1-23
+
+09.06.2009 01.08.2009
+
+totalrevidiert A 2009, 1060
+
+§ A1-23
+
+22.11.2016 01.08.2018
+
+totalrevidiert A 2018, 525
+
+Titel A2
+
+19.10.2010 01.12.2010
+
+geändert
+
+A 2010, 1847
+
+Titel A3
+
+19.10.2010 01.12.2010
+
+geändert
+
+A 2010, 1847
+
+A 2020, 1391
+
+A 2012, 491
+
+43
