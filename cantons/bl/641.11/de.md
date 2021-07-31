@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "641.11"
 title: "Verordnung für den Kindergarten und die Primarschule"
 lang: "de"
-version: "2021-04-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/641.11/versions/2972/show_as_json"
+version: "2021-08-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/641.11/versions/3040/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2057"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>für den Kindergarten und die Primarschule
 
-Vom 13.05.2003 (Stand 01.04.2021)
+Vom 13.05.2003 (Stand 01.08.2021)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -193,9 +193,7 @@ beschliesst:
 
 <sup>3</sup> Ablehnende Entscheide eröffnet die Schulleitung der Primarschule den Erziehungsberechtigten schriftlich und versehen mit einer Rechtsmittelbelehrung.
 
-###### § 15 \* Zuweisung in die Einführungsklasse ohne Einwilligung der Erziehungsberechtigten.
-
-<sup>1</sup> Erziehungsberechtigte, deren Kind ohne ihr Einverständnis allenfalls aufgrund einer Begutachtung des Schulpsychologischen Dienstes der Einführungsklasse zugewiesen wird, erhalten von der Schulleitung der Primarschule einen schriftlich begründeten Entscheid mit einer Rechtsmittelbelehrung.
+###### § 15 \* …
 
 ###### § 16 \* Schulbesuch am Tagesaufenthaltsort
 
@@ -251,9 +249,7 @@ beschliesst:
 
 <sup>1</sup> Bei der Bildung von Parallelklassen ist diejenige Klassenzahl massgeblich, die bei der Berechnung die kleinste Differenz zur Richtzahl ergibt.
 
-###### § 19 Kleinklassen
-
-<sup>1</sup> Eine Kleinklasse darf nur gebildet werden, wenn sie von Anfang an ohne Doppelzählungen mindestens 6 Schülerinnen und Schüler aufweist.
+###### § 19 \* …
 
 ###### § 20 Doppelzählung fremdsprachiger Schülerinnen und Schüler
 
@@ -297,9 +293,9 @@ beschliesst:
 
 <sup>2</sup> Sinkt die Klassengrösse bei einstufigen Klassen auf 13 Schülerinnen und Schüler oder darunter, ist eine Pensenreduktion vorzunehmen.
 
-<sup>3</sup> Sinkt die Klassengrösse bei einstufigen Einführungs- oder Kleinklassen auf 7 Schülerinnen und Schüler, ist eine Pensenreduktion vorzunehmen. \*
+<sup>3</sup> … \*
 
-<sup>4</sup> In Einführungs- und Kleinklassen beträgt die maximale Abteilungsgrösse im Textilen und im Technischen Gestalten sowie im Musikalischen Grundkurs 9 Schülerinnen und Schüler. \*
+<sup>4</sup> … \*
 
 ###### § 25 Mehrjahrgangsklassen
 
@@ -409,121 +405,39 @@ beschliesst:
 
 ###### § 34 \* …
 
-# 6 Spezielle Förderung
+# 6 Massnahmen zur kulturellen Identität \*
 
-## 6.1 Abklärung
+## 6.1 … \*
 
-###### § 35 Fachstellen
+###### § 35 \* …
 
-<sup>1</sup> Im Rahmen der Speziellen Förderung führen folgende Fachstellen Abklärungen durch:
+###### § 36 \* …
 
-- a. der Schulpsychologische Dienst;
-- b. der Kinder- und Jugendpsychiatrische Dienst;
-- c. die Logopädischen Dienste;
-- d. die Vorschulheilpädagogischen Dienste.
+## 6.2 … \*
 
-###### § 36 Unentgeltlichkeit
+###### § 37 \* …
 
-<sup>1</sup> Unentgeltlich sind:
+###### § 38 \* …
 
-- a. die Abklärungen und Beratungen des Schulpsychologischen Dienstes;
-- b. die Abklärungen und Beratungen des Kinder- und Jugendpsychiatrischen Dienstes, soweit sie Schulfragen betreffen;
-- c. die Abklärungen, Beratungen und die entsprechenden Massnahmen der logopädischen und vorschulheilpädagogischen Dienste.
+###### § 39 \* … \*
 
-## 6.2 Kleinklassen, Integrative Schulungsform
+## 6.3 … \*
 
-###### § 37 Einführungsklasse
-
-<sup>1</sup> Die Einführungsklasse bereitet Schülerinnen und Schüler während 2 Schuljahren auf den Übertritt in die 2. Klasse der Primarschule vor.
-
-<sup>2</sup> Sie wird in der Regel als altersgemischte Kleinklasse geführt.
-
-<sup>3</sup> Der Besuch der Einführungsklasse zählt als 1 Schuljahr.
-
-###### § 38 Kleinklasse
-
-<sup>1</sup> Der Kleinklassenunterricht im Kindergarten besteht in der Regel aus einer heilpädagogischen Förderung an 1 oder mehreren Halbtagen pro Schulwoche.
-
-<sup>2</sup> Die Kleinklassen an der Primarschule werden in der Regel als altersgemischte Lerngruppen für die 2. und 3. sowie für die 4. und 5. Klasse geführt.
-
-###### § 39 Integrative Schulungsform in der Primarschule \*
-
-<sup>1</sup> Werden Schülerinnen und Schüler anstatt in einer Kleinklasse im Rahmen der Integrativen Schulungsform heilpädagogisch gefördert, so stehen dafür folgende Zusatzlektionen zur Verfügung:
-
-- a. bei 1 oder 2 geförderten Schülerinnen und Schülern in einer Klasse 4–6 Lektionen;
-- b. für jede weitere geförderte Schülerin und jeden weiteren geförderten Schüler in einer Klasse 2 Lektionen.
-
-## 6.3 Förderunterricht
-
-###### § 40 Förderunterricht im schriftsprachlichen und mathematischen Bereich
-
-<sup>1</sup> Der Förderunterricht für Schülerinnen und Schüler mit besonderen Bedürfnissen im schriftsprachlichen und/oder mathematischen Bereich (ehemals Legasthenie und Dyskalkulie) findet in der Regel in einer Gruppe von 2 bis 4 Kindern statt.
-
-<sup>2</sup> Die Aufnahme des Förderunterrichts setzt eine fachliche Abklärung voraus. Für die Abklärung und die Aufnahme des Förderunterrichts ist das Einverständnis der Erziehungsberechtigten nötig.
-
-<sup>3</sup> In besonderen Fällen kann die Schulleitung auf Antrag einer Fachstelle Einzelförderung bewilligen.
-
-<sup>4</sup> Die Bildungs-, Kultur- und Sportdirektion kann die Gesamtzahl der Lektionen nach oben begrenzen.
+###### § 40 \* …
 
 ###### § 41 \* …
 
-###### § 42 \* Förderung besonderer kognitiver, musischer oder sportlicher Leistungsfähigkeit
+###### § 42 \* …
 
-<sup>1</sup> Bei vermuteter besonderer Leistungsfähigkeit von Primarschülerinnen und Primarschülern im kognitiven oder musischen Bereich richten die Erziehungsberechtigten ein Gesuch um Abklärung an die Schulleitung, welche das Gesuch nach ihrer Zustimmung an das Amt für Volksschulen weiter leitet.
+## 6.4 … \*
 
-<sup>2</sup> Das Amt für Volksschulen bestimmt im Einzelfall eine Fachperson oder eine Fachstelle mit speziellen Kenntnissen, die mit der Abklärung beauftragt wird. Die Kosten der Abklärung trägt der Kanton.
+###### § 43 \* …
 
-<sup>3</sup> Bei durch das Amt für Volksschulen bestätigter Leistungsfähigkeit richten die Erziehungsberechtigten ein Gesuch für eine besondere Form des Schulbesuchs an die zuständige Schulleitung, die für eine allfällige Kostengutsprache des Gemeinderates besorgt ist.
+###### § 44 \* …
 
-<sup>4</sup> Das Amt für Volksschulen kann zusätzlich Lektionen für die gruppenweise Förderung von Kindern mit besonders kognitiven Leistungsfähigkeiten bewilligen, sofern die Kostengutsprache des Gemeinderates vorliegt.
+###### § 45 \* …
 
-<sup>5</sup> Für die Förderung von Schülerinnen und Schülern mit einer besonderen sportlichen Leistungsfähigkeit finden die Bestimmungen der Verordnung vom 31. August 2004[^4] über die Förderung von sportbegabten Jugendlichen Anwendung.
-
-## 6.4 Integration von fremdsprachigen Schülerinnen und Schülern
-
-###### § 43 Grundsatz
-
-<sup>1</sup> Neu zugezogene fremdsprachige Schülerinnen und Schüler werden in der Regel in die ihrem Jahrgang entsprechende Klasse aufgenommen.
-
-<sup>2</sup> Schülerinnen und Schüler mit ungenügenden oder fehlenden Deutschkenntnissen haben, unabhängig vom Zeitpunkt ihres Zuzugs ins deutsche Sprachgebiet, Anspruch auf den Besuch eines Förderangebotes für Fremdsprachige.
-
-<sup>3</sup> Die Schulleitung entscheidet über die Aufnahme in einen Kurs in Deutsch als Zweitsprache, in einen Intensivkurs in Deutsch oder in eine Integrationsklasse.
-
-###### § 44 Kurse in Deutsch als Zweitsprache
-
-<sup>1</sup> Fremdsprachige Schülerinnen und Schüler mit ungenügenden Deutschkenntnissen besuchen im Kindergarten und an der Primarschule Kurse in Deutsch als Zweitsprache, welche in Gruppen von 2 bis 6 Schülerinnen und Schülern durchgeführt werden.
-
-<sup>2</sup> Die Schulleitung kann im Einzelfall Einzelunterricht bewilligen.
-
-<sup>3</sup> Die Kurse können im Kindergarten während 2 und anschliessend an der Primarschule während 3 weiterer Schuljahre besucht werden.
-
-<sup>4</sup> Pro Kurs stehen pro Schulwoche 2 Lektionen zur Verfügung.
-
-###### § 45 Intensivkurs in Deutsch als Zweitsprache
-
-<sup>1</sup> Fremdsprachige Schülerinnen und Schüler ohne Deutschkenntnisse besuchen im Kindergarten und an der Primarschule einen Intensivkurs in Deutsch, der in Gruppen von 2 bis 4 Schülerinnen und Schülern erteilt wird. Die Schulleitung kann im Einzelfall Einzelunterricht bewilligen.
-
-<sup>2</sup> Der Intensivkurs umfasst pro Schulwoche:
-
-- a. im Kindergarten
-- b. in der 1. und 2. Klasse der Primarschule
-- c. in der 3. bis 5. Klasse der Primarschule
-
-<sup>3</sup> Er dauert längstens 1 Jahr.
-
-<sup>4</sup> Im Anschluss an den Intensivkurs können die Schülerinnen und Schüler während 3 Schuljahren Kurse in Deutsch als Zweitsprache besuchen.
-
-###### § 46 Integrationsklassen an der Primarschule
-
-<sup>1</sup> An der Primarschule können für Schülerinnen und Schüler ohne Deutschkenntnisse in Form von Kleinklassen Integrationsklassen gebildet werden.
-
-<sup>2</sup> Der Besuch einer Integrationsklasse dauert in der Regel 1 Jahr. Ein Eintritt ist jederzeit möglich.
-
-<sup>3</sup> Die Schülerinnen und Schüler von Integrationsklassen nehmen entsprechend ihren Fähigkeiten am Unterricht anderer Klassen ihrer Schule teil.
-
-<sup>4</sup> Nach Abschluss der Integrationsklasse können die betreffenden Schülerinnen und Schüler für maximal 3 weitere Schuljahre Kurse in Deutsch als Zweitsprache besuchen.
-
-<sup>5</sup> Schulstufenübergreifende Modelle zusammen mit der Sekundarschule sind möglich.
+###### § 46 \* …
 
 ###### § 47 Kurse zur Vermittlung heimatlicher Sprache und Kultur
 
@@ -724,6 +638,7 @@ beschliesst:
 - g. Sie führt im Auftrag des Schulrates die interne Evaluation der Schule durch.
 - h. Sie setzt im Auftrag des Schulrates die Ergebnisse der internen und externen Evaluation um.
 - i. Sie zieht bei Bedarf Fachpersonen und ausgebildete Mentorinnen und Mentoren bei.
+- i<sup>bis</sup>. \* Sie bewilligt Massnahmen der Speziellen Förderung in ihrem Zuständigkeitsbereich.
 - j. Sie bewilligt Reisen, Lager, Schulverlegungen und weiteren Spezialunterricht.
 - k. Sie berät die Schülerinnen und Schüler sowie die Erziehungsberechtigten in Schulfragen.
 - l. Sie sorgt zusammen mit den zuständigen Fachstellen für die Integration von Schülerinnen und Schülern mit Beeinträchtigungen und Behinderungen.
@@ -799,7 +714,7 @@ beschliesst:
 - l. die Sicherstellung und Begleitung von Prozess-, Themen- und Betriebsevaluationen;
 - m. die Kontrolle der Einhaltung von den kantonalen Regelungen;
 - n. den Erlass von Reglementen für die Schulen nach Rücksprache mit dem Schulträger;
-- o. die Steuerung, Bedarfsplanung und Qualitätsentwicklung der Speziellen Förderung;
+- o. \* …
 - p. die Festlegung der Leitungszeit der Schulleitungen und deren Überprüfung alle 2 Jahre.
 
 <sup>3</sup> Über Ausnahmen in Bezug auf Regelungen in dieser Verordnung entscheidet das Amt für Volksschulen nach Rücksprache mit dem Schulträger. \*
@@ -862,16 +777,16 @@ beschliesst:
 
 <sup>1</sup> Mit dieser Verordnung werden aufgehoben:
 
-- a. Verordnung vom 22. Februar 2000[^5] über die Ausrichtung von Staatsbeiträgen an die Kosten des Privatschulbesuchs;
-- b. Schulordnung vom 4. Dezember 1984[^6] für die Volksschulen und IV-Sonderschulen;
-- c. Reglement vom 14. März 2000[^7] über die Bildung von Klassen, Kursen und Abteilungen an den Volksschulen (Klassenbildungsreglement);
-- d. Verordnung vom 3. Juli 1973[^8] über die Behandlung von Sprachgebrechen;
-- e. Reglement vom 6. Januar 1939[^9] betreffend die Lehrvikariate;
-- f. Regierungsratverordnung vom 8. Mai 1984[^10] über die Pflichten und Rechte der Kindergarteninspektorin.
+- a. Verordnung vom 22. Februar 2000[^4] über die Ausrichtung von Staatsbeiträgen an die Kosten des Privatschulbesuchs;
+- b. Schulordnung vom 4. Dezember 1984[^5] für die Volksschulen und IV-Sonderschulen;
+- c. Reglement vom 14. März 2000[^6] über die Bildung von Klassen, Kursen und Abteilungen an den Volksschulen (Klassenbildungsreglement);
+- d. Verordnung vom 3. Juli 1973[^7] über die Behandlung von Sprachgebrechen;
+- e. Reglement vom 6. Januar 1939[^8] betreffend die Lehrvikariate;
+- f. Regierungsratverordnung vom 8. Mai 1984[^9] über die Pflichten und Rechte der Kindergarteninspektorin.
 
 ###### § 73a \* Übergangsbestimmung zur Änderung vom 16. August 2011
 
-<sup>1</sup> Für das Schuljahr 2011/2012 gelten die §§ 8, 9, 13 und 31 in der Fassung vom 13. Mai 2003[^11], § 30 in der Fassung vom 10. Januar 2006[^12].
+<sup>1</sup> Für das Schuljahr 2011/2012 gelten die §§ 8, 9, 13 und 31 in der Fassung vom 13. Mai 2003[^10], § 30 in der Fassung vom 10. Januar 2006[^11].
 
 ###### § 73b \* Übergangsbestimmungen zur Änderung vom 25. Oktober 2011
 
@@ -1066,6 +981,28 @@ GS 34.0947
 | 17.11.2020 | 01.01.2021 | § 7 Abs. 1, Bst. d. | aufgehoben | GS 2020.092 |
 | 17.11.2020 | 01.01.2021 | § 7 Abs. 2 | eingefügt | GS 2020.092 |
 | 23.03.2021 | 01.04.2021 | § 65 Abs. 1, Bst. s. | eingefügt | GS 2021.036 |
+| 22.06.2021 | 01.08.2021 | § 15 | aufgehoben | GS 2021.058 |
+| 22.06.2021 | 01.08.2021 | § 19 | aufgehoben | GS 2021.058 |
+| 22.06.2021 | 01.08.2021 | § 24 Abs. 3 | aufgehoben | GS 2021.058 |
+| 22.06.2021 | 01.08.2021 | § 24 Abs. 4 | aufgehoben | GS 2021.058 |
+| 22.06.2021 | 01.08.2021 | Titel 6 | geändert | GS 2021.058 |
+| 22.06.2021 | 01.08.2021 | Titel 6.1 | aufgehoben | GS 2021.058 |
+| 22.06.2021 | 01.08.2021 | § 35 | aufgehoben | GS 2021.058 |
+| 22.06.2021 | 01.08.2021 | § 36 | aufgehoben | GS 2021.058 |
+| 22.06.2021 | 01.08.2021 | Titel 6.2 | aufgehoben | GS 2021.058 |
+| 22.06.2021 | 01.08.2021 | § 37 | aufgehoben | GS 2021.058 |
+| 22.06.2021 | 01.08.2021 | § 38 | aufgehoben | GS 2021.058 |
+| 22.06.2021 | 01.08.2021 | § 39 | aufgehoben | GS 2021.058 |
+| 22.06.2021 | 01.08.2021 | Titel 6.3 | aufgehoben | GS 2021.058 |
+| 22.06.2021 | 01.08.2021 | § 40 | aufgehoben | GS 2021.058 |
+| 22.06.2021 | 01.08.2021 | § 42 | aufgehoben | GS 2021.058 |
+| 22.06.2021 | 01.08.2021 | Titel 6.4 | aufgehoben | GS 2021.058 |
+| 22.06.2021 | 01.08.2021 | § 43 | aufgehoben | GS 2021.058 |
+| 22.06.2021 | 01.08.2021 | § 44 | aufgehoben | GS 2021.058 |
+| 22.06.2021 | 01.08.2021 | § 45 | aufgehoben | GS 2021.058 |
+| 22.06.2021 | 01.08.2021 | § 46 | aufgehoben | GS 2021.058 |
+| 22.06.2021 | 01.08.2021 | § 65 Abs. 1, Bst. i<sup>bis</sup>. | eingefügt | GS 2021.058 |
+| 22.06.2021 | 01.08.2021 | § 70 Abs. 2, Bst. o. | aufgehoben | GS 2021.058 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -1125,6 +1062,7 @@ GS 34.0947
 | § 13 | 16.08.2011 | 01.09.2011 | totalrevidiert | GS 37.630 |
 | § 14 Abs. 2 | 10.01.2006 | 01.08.2006 | geändert | GS 35.857 |
 | § 15 | 10.01.2006 | 01.08.2006 | totalrevidiert | GS 35.857 |
+| § 15 | 22.06.2021 | 01.08.2021 | aufgehoben | GS 2021.058 |
 | § 16 | 10.01.2006 | 01.08.2006 | totalrevidiert | GS 35.857 |
 | § 16 Abs. 1 | 19.12.2017 | 01.01.2018 | geändert | GS 2017.088 |
 | § 16 Abs. 2 | 02.12.2008 | 01.02.2009 | geändert | GS 36.846 |
@@ -1141,6 +1079,7 @@ GS 34.0947
 | § 16 Abs. 7 | 19.12.2017 | 01.01.2018 | eingefügt | GS 2017.088 |
 | § 16 Abs. 8 | 19.12.2017 | 01.01.2018 | eingefügt | GS 2017.088 |
 | § 16a | 21.06.2016 | 01.01.2015 | eingefügt | GS 2016.023 |
+| § 19 | 22.06.2021 | 01.08.2021 | aufgehoben | GS 2021.058 |
 | § 20 Abs. 3 | 10.01.2006 | 01.08.2006 | eingefügt | GS 35.857 |
 | § 20a | 10.01.2006 | 01.08.2006 | eingefügt | GS 35.857 |
 | § 20b | 10.01.2006 | 01.08.2006 | eingefügt | GS 35.857 |
@@ -1148,8 +1087,10 @@ GS 34.0947
 | § 21 Abs. 3 | 10.01.2006 | 01.08.2006 | aufgehoben | GS 35.857 |
 | § 24 Abs. 1 | 18.06.2013 | 01.08.2015 | geändert | GS 38.0192 |
 | § 24 Abs. 3 | 10.01.2006 | 01.08.2006 | eingefügt | GS 35.857 |
+| § 24 Abs. 3 | 22.06.2021 | 01.08.2021 | aufgehoben | GS 2021.058 |
 | § 24 Abs. 4 | 10.01.2006 | 01.08.2006 | eingefügt | GS 35.857 |
 | § 24 Abs. 4 | 18.06.2013 | 01.08.2015 | geändert | GS 38.0192 |
+| § 24 Abs. 4 | 22.06.2021 | 01.08.2021 | aufgehoben | GS 2021.058 |
 | § 25 Abs. 1 | 10.01.2006 | 01.08.2006 | geändert | GS 35.857 |
 | § 25 Abs. 1 | 18.06.2013 | 01.08.2015 | geändert | GS 38.0192 |
 | § 25 Abs. 1, Bst. a. | 18.06.2013 | 01.08.2015 | geändert | GS 38.0192 |
@@ -1209,18 +1150,36 @@ GS 34.0947
 | § 34 Abs. 2, Bst. d. | 25.10.2011 | 01.08.2012 | geändert | GS 37.661 |
 | § 34 Abs. 2, Bst. e. | 25.10.2011 | 01.08.2012 | geändert | GS 37.661 |
 | § 34 Abs. 3, Bst. c. | 25.10.2011 | 01.08.2012 | geändert | GS 37.661 |
+| Titel 6 | 22.06.2021 | 01.08.2021 | geändert | GS 2021.058 |
+| Titel 6.1 | 22.06.2021 | 01.08.2021 | aufgehoben | GS 2021.058 |
+| § 35 | 22.06.2021 | 01.08.2021 | aufgehoben | GS 2021.058 |
+| § 36 | 22.06.2021 | 01.08.2021 | aufgehoben | GS 2021.058 |
+| Titel 6.2 | 22.06.2021 | 01.08.2021 | aufgehoben | GS 2021.058 |
+| § 37 | 22.06.2021 | 01.08.2021 | aufgehoben | GS 2021.058 |
+| § 38 | 22.06.2021 | 01.08.2021 | aufgehoben | GS 2021.058 |
 | § 39 | 10.01.2006 | 01.08.2006 | Titel geändert | GS 35.857 |
+| § 39 | 22.06.2021 | 01.08.2021 | aufgehoben | GS 2021.058 |
+| Titel 6.3 | 22.06.2021 | 01.08.2021 | aufgehoben | GS 2021.058 |
+| § 40 | 22.06.2021 | 01.08.2021 | aufgehoben | GS 2021.058 |
 | § 41 | 09.11.2004 | 01.08.2004 | aufgehoben | GS 35.271 |
 | § 42 | 10.01.2006 | 01.08.2006 | totalrevidiert | GS 35.857 |
+| § 42 | 22.06.2021 | 01.08.2021 | aufgehoben | GS 2021.058 |
+| Titel 6.4 | 22.06.2021 | 01.08.2021 | aufgehoben | GS 2021.058 |
+| § 43 | 22.06.2021 | 01.08.2021 | aufgehoben | GS 2021.058 |
+| § 44 | 22.06.2021 | 01.08.2021 | aufgehoben | GS 2021.058 |
+| § 45 | 22.06.2021 | 01.08.2021 | aufgehoben | GS 2021.058 |
+| § 46 | 22.06.2021 | 01.08.2021 | aufgehoben | GS 2021.058 |
 | § 47 Abs. 2 | 10.01.2006 | 01.08.2006 | geändert | GS 35.857 |
 | § 47 Abs. 4 | 09.11.2004 | 01.08.2005 | aufgehoben | GS 35.290 |
 | § 48 Abs. 2, Bst. k. | 22.12.2015 | 01.01.2016 | geändert | GS 2015.096 |
 | § 48 Abs. 2, Bst. l. | 22.12.2015 | 01.01.2016 | eingefügt | GS 2015.096 |
 | § 64 Abs. 3 | 23.08.2016 | 01.08.2016 | aufgehoben | GS 2016.036 |
+| § 65 Abs. 1, Bst. i<sup>bis</sup>. | 22.06.2021 | 01.08.2021 | eingefügt | GS 2021.058 |
 | § 65 Abs. 1, Bst. s. | 23.03.2021 | 01.04.2021 | eingefügt | GS 2021.036 |
 | § 66 | 08.07.2014 | 01.08.2014 | totalrevidiert | GS 2014.073 |
 | § 70 Abs. 1 | 08.07.2014 | 01.08.2014 | geändert | GS 2014.073 |
 | § 70 Abs. 2 | 08.07.2014 | 01.08.2014 | geändert | GS 2014.073 |
+| § 70 Abs. 2, Bst. o. | 22.06.2021 | 01.08.2021 | aufgehoben | GS 2021.058 |
 | § 70 Abs. 3 | 10.01.2006 | 01.08.2006 | eingefügt | GS 35.857 |
 | § 71 | 17.05.2011 | 01.08.2011 | totalrevidiert | GS 37.537 |
 | § 71 Abs. 1, Bst. g. | 11.06.2013 | 01.08.2014 | aufgehoben | wg. GS 38.147 |
@@ -1237,12 +1196,11 @@ GS 34.0947
 [^1]: SGS 100
 [^2]: SGS 852
 [^3]: SGS 852
-[^4]: SGS 640.51
-[^5]: GS 33.1153
-[^6]: GS 28.776
-[^7]: GS 33.1187
-[^8]: GS 25.157
-[^9]: GS 18.281
-[^10]: GS 28.547
-[^11]: GS 34.947
-[^12]: GS 35.857
+[^4]: GS 33.1153
+[^5]: GS 28.776
+[^6]: GS 33.1187
+[^7]: GS 25.157
+[^8]: GS 18.281
+[^9]: GS 28.547
+[^10]: GS 34.947
+[^11]: GS 35.857
