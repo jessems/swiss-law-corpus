@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "154.21"
 title: "Verordnung über die Gebühren der Kantonsverwaltung"
 lang: "fr"
-version: "2021-03-01"
-source: "https://www.lexfind.ch/tolv/200136/fr"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/207856/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22344"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 fixant les émoluments de l'administration cantonale (Ordonnance sur les
 émoluments; OEmo)
-du 22.02.1995 (état au 01.03.2021)
+du 22.02.1995 (état au 01.08.2021)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 36 à 38 et 40 à 42c de la loi du 10 novembre 1987 sur les finances1),
@@ -2835,10 +2835,16 @@ Annexe 04B
 Annexe 05A
 
 20.01.2021
+30.06.2021
+30.06.2021
 
 01.03.2021
+01.08.2021
+01.08.2021
 
 Annexe 06
+Annexe 03
+Annexe 03A
 
 Titre et contenu
 modifiés
@@ -2868,6 +2874,8 @@ Contenu modifié
 Titre et contenu
 modifiés
 Contenu modifié
+abrogé
+introduit
 
 19-062
 19-062
@@ -2888,6 +2896,8 @@ Contenu modifié
 20-066
 20-133
 21-006
+21-057
+21-057
 
 154.21
 
@@ -3977,6 +3987,8 @@ Entrée en vigueur
 01.01.2019
 01.01.2020
 
+Annexe 03
+Annexe 03A
 Annexe 04A
 Annexe 04A
 Annexe 04A
@@ -3992,6 +4004,8 @@ Annexe 04A
 Annexe 04A
 Annexe 04A
 
+30.06.2021
+30.06.2021
 25.10.1995
 20.10.1999
 25.10.2000
@@ -4007,6 +4021,8 @@ Annexe 04A
 14.11.2018
 23.10.2019
 
+01.08.2021
+01.08.2021
 01.01.1996
 01.01.2000
 01.01.2001
@@ -4038,8 +4054,6 @@ Annexe 05A
 Annexe 05A
 Annexe 05A
 Annexe 05A
-Annexe 05A
-Annexe 05A
 
 29.08.2007
 14.10.2009
@@ -4057,8 +4071,6 @@ Annexe 05A
 20.12.2000
 23.10.2002
 17.09.2003
-01.03.2006
-25.10.2006
 
 01.11.2007
 01.01.2010
@@ -4076,8 +4088,6 @@ Annexe 05A
 01.01.2001
 01.10.2002
 01.01.2004
-01.06.2006
-01.01.2007
 
 Modification
 
@@ -4094,6 +4104,8 @@ Contenu modifié
 Contenu modifié
 Titre et contenu
 modifiés
+abrogé
+introduit
 Contenu modifié
 Contenu modifié
 Contenu modifié
@@ -4109,8 +4121,6 @@ Contenu modifié
 Contenu modifié
 Titre et contenu
 modifiés
-Contenu modifié
-Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
@@ -4138,6 +4148,8 @@ Contenu modifié
 18-073
 18-086
 19-062
+21-057
+21-057
 95-102
 99-90
 00-110
@@ -4168,8 +4180,6 @@ Contenu modifié
 01-9
 02-78
 03-88
-06-36
-06-115
 
 154.21
 
@@ -4186,7 +4196,11 @@ Annexe 05A
 Annexe 05A
 Annexe 05A
 Annexe 05A
+Annexe 05A
+Annexe 05A
 
+01.03.2006
+25.10.2006
 12.08.2009
 09.11.2011
 23.05.2012
@@ -4196,6 +4210,8 @@ Annexe 05A
 23.10.2019
 
 Entrée en vigueur
+01.06.2006
+01.01.2007
 01.01.2010
 01.01.2012
 01.08.2012
@@ -4248,8 +4264,6 @@ Annexe 05C
 Annexe 05C
 Annexe 05C
 Annexe 05C
-Annexe 06
-Annexe 06
 
 20.12.1995
 24.04.1996
@@ -4280,8 +4294,6 @@ Annexe 06
 23.10.2019
 20.11.2019
 20.11.2019
-18.10.1995
-27.11.2002
 
 01.03.1996
 01.07.1996
@@ -4312,13 +4324,13 @@ Annexe 06
 01.01.2020
 01.01.2020
 01.01.2020
-01.01.1996
-01.01.2003
 
 Modification
 
 Référence ROB
 
+Contenu modifié
+Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
@@ -4361,9 +4373,9 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
-Contenu modifié
-Contenu modifié
 
+06-36
+06-115
 09-92
 11-134
 12-45
@@ -4403,8 +4415,6 @@ Contenu modifié
 19-062
 19-078
 19-084
-95-86
-03-4
 
 35
 
@@ -4422,6 +4432,8 @@ Annexe 06
 Annexe 06
 Annexe 06
 Annexe 06
+Annexe 06
+Annexe 06
 Annexe 07
 Annexe 07
 Annexe 07
@@ -4442,6 +4454,8 @@ Annexe 07
 Annexe 07
 Annexe 07
 
+18.10.1995
+27.11.2002
 20.10.2004
 27.04.2005
 30.06.2010
@@ -4471,6 +4485,8 @@ Annexe 07
 23.10.2019
 
 Entrée en vigueur
+01.01.1996
+01.01.2003
 01.01.2005
 01.07.2005
 01.09.2010
@@ -4513,8 +4529,6 @@ Annexe 08
 Annexe 08
 Annexe 08
 Annexe 08
-Annexe 08
-Annexe 08
 
 17.09.1997
 21.01.1998
@@ -4530,8 +4544,6 @@ Annexe 08
 29.10.2008
 29.10.2008
 14.10.2009
-22.09.2010
-24.11.2010
 
 01.01.1998
 01.04.1998
@@ -4547,13 +4559,13 @@ Annexe 08
 01.01.2009
 01.01.2009
 01.01.2010
-01.01.2011
-01.02.2011
 
 Modification
 
 Référence ROB
 
+Contenu modifié
+Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
@@ -4596,9 +4608,9 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
-Contenu modifié
-Contenu modifié
 
+95-86
+03-4
 04-86
 05-35
 10-60
@@ -4640,8 +4652,6 @@ Contenu modifié
 08-124
 08-125
 09-118
-10-76
-10-104
 
 154.21
 
@@ -4665,6 +4675,8 @@ Annexe 08
 Annexe 08
 Annexe 08
 Annexe 08
+Annexe 08
+Annexe 08
 Annexe 09
 Annexe 09
 Annexe 09
@@ -4680,6 +4692,8 @@ Annexe 09
 Annexe 10
 Annexe 10
 
+22.09.2010
+24.11.2010
 04.05.2011
 26.10.2011
 09.11.2011
@@ -4710,6 +4724,8 @@ Annexe 10
 15.02.2017
 
 Entrée en vigueur
+01.01.2011
+01.02.2011
 01.08.2011
 01.01.2012
 01.01.2012
@@ -4755,6 +4771,8 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
+Contenu modifié
+Contenu modifié
 Titre modifié
 Contenu modifié
 abrogé
@@ -4772,6 +4790,8 @@ Contenu modifié
 introduit
 Contenu modifié
 
+10-76
+10-104
 11-44
 11-125
 11-134
@@ -6839,233 +6859,172 @@ selon le temps requis
 
 1
 
-154.21-A3
+154.21-A3A
 
-Annexe 3: Emoluments de la Direction de la santé, des affaires sociales et
-de l’intégration
-(état au 01.01.2020)
+Annexe 3A: Emoluments de la Direction de la santé, des affaires sociales
+et de l’intégration
+(état au 01.08.2021)
 Les émoluments suivants sont exprimés en points. Leur équivalent en francs est
-obtenu en multipliant le nombre de points par la valeur du point indiquée à l'article
-4 de la partie générale. Les émoluments fixés en fonction du temps sont régis
-par l'article 8 de la partie générale.
+obtenu en multipliant le nombre de points par la valeur du point indiquée à l'article 4 de la partie générale. Les émoluments fixés en fonction du temps sont
+régis par l'article 8 de la partie générale.
 Points
 1.
+Office de la santé
 1.1
-1.2
-1.3
-
-Office des personnes âgées et des personnes handicapées
-Autorisation d'exercer des professions des soins infirmiers
-Autorisation d'exploiter délivrée aux foyers
+Autorisations d’exercer
+1.1.1 Autorisations d’exercer
 Autorisation d'exercer en qualité de remplaçant(e) d'une personne titulaire d'une
+1.1.2
 autorisation d'exercer
-Autorisation d'exploiter délivrée aux services d'aide et de soins à domicile
-Office du médecin cantonal
-Autorisation d'exercer
+Reconnaissance d'autorisations extracantonales d'exercer la profession selon les
+1.1.3
+dispositions de la loi fédérale du 6 octobre 1995 sur le marché intérieur (LMI)1
+1.2. Autorisations d’exploiter
+1.2.1 Autorisations d’exploiter pour les établissements médico-sociaux
+Autorisation d'exploiter délivrée aux fournisseurs de soins hospitaliers et aux four1.2.2
+nisseurs de prestations de sauvetage
+1.2.3 Autorisation d'exploiter délivrée aux services d'aide et de soins à domicile
+1.2.4 Autorisation d'exploiter délivrée aux pharmacies et aux drogueries
+1.3. Autres autorisations
+1.3.1 Autorisation de pratiquer à la charge de l'assurance-maladie obligatoire
+Autorisation délivrée pour la prescription, la dispensation et l'administration de stu1.3.2
+péfiants entrant dans le traitement des personnes dépendantes
+1.3.3 Autorisation délivrée dans le domaine des médicaments
+1.3.4 Autorisation délivrée dans le domaine des stupéfiants
+1.4. Mesures de surveillance et inspections
+1.4.1 Mesures de surveillance applicables aux activités non soumises à autorisation
+1.4.2 Inspections ordinaires de pharmacies publiques
+Inspections ordinaires de pharmacies d’hôpitaux et d’entreprises de stockage de
+1.4.3
+sang
+1.4.4 Inspections ordinaires de pharmacies privées
+1.4.5 Inspections ordinaires de drogueries
+1.4.6 Inspections extraordinaires
+1.5. Divers
+1.5.1 Déliement du secret professionnel
+1.5.2 Etablissement de laissez-passer pour cadavres
 
-1.4
-2.
-2.1
-2.1.1
-et
-...
-2.1.2
-Autorisation d'exercer en qualité de remplaçant(e) d'une personne titulaire d'une
-2.2
-autorisation d'exercer
-2.3
-Autorisation de pratiquer à la charge de l'assurance-maladie obligatoire
-2.4
-Autorisation d'exploiter
-2.5
-Autorisation délivrée en matière de désinfections et de désinfestations
-Autorisation délivrée pour la prescription, la dispensation et l'administration de
-2.6
-stupéfiants entrant dans le traitement des toxicomanes
-2.7
-Etablissement de laissez-passer pour cadavres
-2.8
-Déliement du secret professionnel
-2.9
-Mesures de surveillance applicables aux activités non soumises à autorisation
-3.
-Office du pharmacien cantonal
-3.1
-Autorisation d'exercer
-Autorisation d'exercer en qualité de remplaçant(e) d'une personne titulaire d'une
-3.2
-autorisation d'exercer
-3.3
-Autorisation d'exploiter
-3.4
-Autorisation délivrée dans le domaine des médicaments
-Contrôle des médicaments annoncés et fabriqués selon une formule propre, par
-3.4.1
-médicament
-3.5
-…
-3.6
-Autorisation délivrée dans le domaine des stupéfiants
-3.6.1 Carnet à souches pour la prescription de stupéfiants, par pièce
-3.6.2 Carnet à souches pour la prescription de stupéfiants, par envoi
-3.7
-Inspections
+1
 
-300 à 700
-200 à 2000
-50 à 200
-300 à 600
+RS 943.02
+
 300 à 1000
-
 50 à 200
-200 à 600
+gratuit
+
+200 à 2000
+300 à 3000
+300 à 600
 300 à 700
-100 à 250
+200 à 600
+gratuit
+300 à 700
+300 à 600
+200 à 12'000
+300 à 700
+selon le temps requis
+300 à 500
+200 à 500
+selon le temps requis
 gratuit
 30
-gratuit
-200 à 12‘000
-300 à 700
-50 à 200
-300 à 700
-300 à 700
-20
-
-300 à 600
-5
-20
 
 2
 
-154.21-A3
+154.21-A3A
 Points
-3.7.1 Inspections ordinaires
-a Pharmacies publiques
-300 à 700
-b Pharmacies d'hôpitaux et entreprises de stockage de sang
-selon le temps requis
-c Pharmacies privées
-300 à 500
-d Drogueries
-200 à 500
-3.7.2 Inspections extraordinaires
-selon le temps requis
-Analyse des échantillons contestés conformément à l’article 65, alinéa 4 de l’or3.7.3 donnance du 24 octobre 2001 sur les activités professionnelles dans le secteur
-200
-sanitaire (ordonnance sur la santé publique, OSP)1, forfait
-4.
-Office des hôpitaux
-Autorisation d'exploiter délivrée aux fournisseurs de soins hospitaliers et aux
-4.1
-300 à 3000
-fournisseurs de prestations de sauvetage
-Autorisation délivrée aux ménages privés prenant en charge et soignant des
-4.2
-100 à 300
-toxicomanes
-5.
-Office de l'intégration et de l'action sociale
-5.1
-Autorisation d'exploiter délivrée aux foyers
-200 à 2000
-5.2
-…
-Renseignements fournis aux autorités sociales, aux institutions sociales pu5.3
-bliques et privées et aux particuliers dans les domaines relevant de la législation
-gratuit
-sur l'aide sociale
-Procédures en vue de l’octroi de l'aide à plus long terme, de l’indemnisation et
-de
-5.4
-gratuit
+
+3.
+
+Carnet à souches pour la prescription de stupéfiants, par pièce (anciennement
+OPHC)
+Carnet à souches pour la prescription de stupéfiants, par envoi (anciennement
+OPHC)
+Contrôle des médicaments annoncés et fabriqués selon une formule propre, par
+médicament
+Analyse des échantillons contestés conformément à l’article 65, alinéa 4 de l’ordonnance du 24 octobre 2001 sur les activités professionnelles dans le secteur sanitaire (ordonnance sur la santé publique, OSP)]1)
+Corapports et expertises du Collège de santé ou des commissions spécialisées
+Autorisations, mesures de contrôle et autres dispositions de la Commission cantonale d'éthique de la recherche
+Office de l’intégration et de l’action sociale
+Renseignements fournis aux autorités sociales, aux institutions sociales publiques
+et privées et aux particuliers dans les domaines relevant de la législation sur l'aide
+sociale
+Procédures en vue de l’octroi de l'aide à plus long terme, de l’indemnisation et de
 la réparation morale au sens de l'article 30, alinéa 1 de la loi fédérale du 23 mars
 2007 sur l'aide aux victimes d'infractions (LAVI)2
-Décompte des dépenses de l'aide sociale admises à la compensation des
-5.5
-gratuit
-charges
-5.6
+Décompte des dépenses de l'aide sociale admises à la compensation des charges
 Admission des frais de traitement à la compensation des charges
-gratuit
-6.
-…
-6.1
-6.2
-…
-6.3
-….
-6.4
-...
-6.5
-…
-6.5.1
-à
-...
-6.5.6
-6.6 à
-...
-6.6.3
-6.7
-...
-6.7.1 ...
-6.7.2 ...
-6.7.3 ...
-6.7.4 ...
+Autorisation d'exploiter délivrée aux foyers
+Autorisation délivrée aux ménages privés prenant en charge et soignant des personnes présentant une addiction
+Dispositions communes
+
+3.1
+
+Emoluments perçus pour le renouvellement ou la modification d'autorisations
+
+3.2
+
+Révocation et retrait d'autorisations
+
+1.5.3
+1.5.4
+1.5.5
+1.5.6
+1.5.7
+1.5.8
+2.
+2.1
+
+2.2
+2.3
+2.4
+2.5
+2.6
+
+3.3
+3.4
+4.
+4.1
 
 1
 2
+3
+
+Autorisation pour la mise sur pied de prestations relevant de l'aide sociale institutionnelle (art. 60 de la loi du 11 juin 2001 sur l'aide sociale [LASoc]3)
+Emoluments perçus pour les inspections prescrites par la législation spéciale, mis à
+la charge de la personne ou de l’établissement inspecté (en fonction du temps et
+du travail requis, mais peuvent être forfaitaires)
+Secrétariat général
+Attestation d'entrée en force délivrée aux personnes privées qui rendent des décisions dans l'exécution des tâches cantonales qui leur sont confiées
 
 RSB 811.111
 RS 312.5
-
-3
-
-154.21-A3
-7.
-7.1
-8.
-8.1
-8.2
-8.3
-8.4
-8.5
-9.
-9.1
-9.2
-9.3
-9.4
-
-1
-2
-
-Points
-Office juridique
-Attestation d'entrée en force délivrée aux particuliers prenant des décisions dans
-gratuit
-l'exécution des tâches cantonales qui leur sont confiées
-Divers
-Corapports et expertises du Collège de santé ou des commissions spécialisées
-100 à 10’000
-…
-…
-Autorisations, mesures de contrôle et autres dispositions de la Commission can200 à 10’000
-tonale d'éthique de la recherche
-Autorisation pour la mise sur pied de prestations relevant de l'aide sociale instigratuit
-tutionnelle (art. 60 de la loi du 11 juin 2001 sur l'aide sociale [LASoc])1
-Dispositions communes
-Reconnaissance d'autorisations extracantonales d'exercer la profession selon
-les dispositions de la loi fédérale du 6 octobre 1995 sur le marché intérieur
-gratuit
-(LMI)2
-Les émoluments perçus pour le renouvellement ou la modification d'autorisations se situent dans les mêmes limites que celles de leur octroi.
-Révocation et retrait d'autorisations
-selon le temps requis
-Les émoluments perçus pour les inspections prescrites par la législation spéciale
-sont à la charge de la personne ou de l'établissement inspecté. Ils sont fonction
-du temps et du travail investis et peuvent être forfaitaires.
-
 RSB 860.1
-RS 943.02
+
+5
+20
+20
+200
+100 à 10'000
+200 à 10'000
+
+gratuit
+
+gratuit
+gratuit
+gratuit
+200 à 2000
+100 à 300
+
+mêmes limites que
+celles de l’octroi
+selon le temps requis
+gratuit
+selon la charge de
+travail et le temps
+requis
+
+gratuit
 
 1
 
