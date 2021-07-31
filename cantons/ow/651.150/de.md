@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "651.150"
 title: "Regierungsratsbeschluss über die kantonalen Wildruhezonen"
 lang: "de"
-version: "2014-03-20"
-source: "https://www.lexfind.ch/tolv/221165/de"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/236851/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13917"
 format: "pdf"
 ---
@@ -12,29 +12,27 @@ format: "pdf"
 651.150
 Regierungsratsbeschluss
 über die kantonalen Wildruhezonen
-vom 21. Januar 2014 (Stand 20. März 2014)
+vom 21. Januar 2014 (Stand 1. August 2021)
 Der Regierungsrat des Kantons Obwalden,
 gestützt auf Artikel 7 Absatz 4 des Bundesgesetzes über die Jagd und
 den Schutz wildlebender Säugetiere und Vögel (Jagdgesetz, JSG) vom
-20. Juni 19861), Artikel 18 Absatz 1 des Bundesgesetzes über den Naturund Heimatschutz (NHG) vom 1. Juli 19662), Artikel 4bis Absatz 1 der Verordnung über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdverordnung, JSV) vom 29. Februar 1988{fn|SR 922.01}}, Artikel
-31 Absatz 1 der Jagdverordnung vom 25. Januar 1991 3), Artikel 29 Absatz
-3 der Naturschutzverordnung vom 30. März 1990 4), Artikel 4 Buchstabe b
-und Artikel 9 des Baugesetzes vom 12. Juni 1994 5) sowie Artikel 4 Absatz
-5 der Verordnung zum Baugesetz vom 7. Juli 19946),
+20. Juni 19861), Artikel 18 Absatz 1 des Bundesgesetzes über den Naturund Heimatschutz (NHG) vom 1. Juli 19662), Artikel 4bis Absatz 1 der Verordnung über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdverordnung, JSV) vom 29. Februar 1988 3), Artikel 31 Absatz 1
+der Jagdverordnung vom 25. Januar 19914), Artikel 29 Absatz 3 der Naturschutzverordnung vom 30. März 1990 5), Artikel 4 Buchstabe b und Artikel
+9 des Baugesetzes vom 12. Juni 19946) sowie Artikel 4 Absatz 5 der Verordnung zum Baugesetz vom 7. Juli 19947),
 beschliesst:
 Ziff. 1
+1
+
 Für die Wildruhezonen im Kanton Obwalden werden erlassen:
 a.
 ein Reglement zum Schutz und zur Nutzung der Wildruhezonen im
 Kanton Obwalden;
-b.
-Plan der Wildruhezonen im Massstab 1 : 30 000.
-1
-
+b. * Plan der Wildruhezonen im Massstab 1 : 30 000 mit Ergänzung vom
+6. Juli 2021.
 Ziff. 2
-Der Plan der Wildruhezonen und das dazugehörende Reglement können beim Amt für Wald und Landschaft sowie bei allen Gemeindekanzleien im Kanton Obwalden eingesehen werden.7)
 1
 
+Der Plan der Wildruhezonen und das dazugehörende Reglement können beim Amt für Wald und Landschaft sowie bei allen Gemeindekanzleien im Kanton Obwalden eingesehen werden.8)
 1)
 2)
 3)
@@ -42,9 +40,11 @@ Der Plan der Wildruhezonen und das dazugehörende Reglement können beim Amt fü
 5)
 6)
 7)
+8)
 
 SR 922.0
 SR 451
+SR 922.01
 GDB 651.11
 GDB 786.11
 GDB 710.1
@@ -55,11 +55,19 @@ OGS 2014, 10
 
 651.150
 Ziff. 3
-Dieser Beschluss tritt mit der Genehmigung durch den Kantonsrat in
-Kraft.8)
 1
 
-8)
+Dieser Beschluss tritt mit der Genehmigung durch den Kantonsrat in
+Kraft.9)
+
+Erlassinformation
+Ursprüngliches Inkrafttreten: 20. März 2014
+Ursprüngliche Fundstelle: OGS 2014, 10
+gestützt auf Art. 13 des Reglements über die kantonalen Wildruhezonen
+vom Regierungsrat geändert mit Nachtrag vom 6. Juli 2021, in Kraft seit
+1. August 2021 (OGS 2021, 28)
+
+9)
 
 2
 
@@ -67,25 +75,33 @@ Vom Kantonsrat genehmigt am 20. März 2014 (OGS 2014, 10)
 
 651.150
 
-Änderungstabelle - Nach Beschlussdatum
-Beschlussda- Inkrafttreten
-tum
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
 
 Element
+
+21.01.2014
+06.07.2021
+06.07.2021
+
+20.03.2014
+01.08.2021
+01.08.2021
+
+Erlass
+Erstfassung
+Ziff. 1 Abs. 1, b. geändert
+Anhang 2
+Inhalt geändert
 
 Änderung
 
 Fundstelle
-
-21.01.2014
-
-Erlass
-
-Erstfassung
-
 OGS 2014, 10
-
-20.03.2014
+OGS 2021, 28
+OGS 2021, 28
 
 3
 
@@ -94,24 +110,33 @@ OGS 2014, 10
 Änderungstabelle - Nach Artikel
 Element
 
-Beschlussda- Inkrafttreten
-tum
+Beschluss
+
+Erlass
+21.01.2014
+Ziff. 1 Abs. 1, b. 06.07.2021
+Anhang 2
+06.07.2021
+
+4
+
+Inkrafttreten
 
 Änderung
 
 Fundstelle
 
-Erlass
-
-21.01.2014
+20.03.2014
+01.08.2021
+01.08.2021
 
 Erstfassung
+geändert
+Inhalt geändert
 
 OGS 2014, 10
-
-4
-
-20.03.2014
+OGS 2021, 28
+OGS 2021, 28
 
 651.150
 Reglement
@@ -419,412 +444,137 @@ Engelberg
 
 5
 
-645000
-
-646000
-
-647000
-
-648000
-
-649000
-
-650000
-
-651000
-
-652000
-
-653000
-
-654000
-
-655000
-
-656000
-
-657000
-
-658000
-
-659000
-
-660000
-
-661000
-
-662000
-
-663000
-
-664000
-
-665000
-
-666000
-
-667000
-
-668000
-
-669000
-
-670000
-
-671000
-
-672000
-
-673000
-
-674000
-
-675000
-
-676000
-
-677000
-
-678000
-
-679000
-
-680000
-
-681000
-
-679000
-
-680000
-
-681000
-
-2 Nüwenalpwald (Sarnen)
-
+2650000
 Schutz- und Nutzungsplanung
-Wildruhezone
+Wildruhezonen
 
+2660000
+
+2670000
+
+2680000
+
+Projektleitung:
+
+1 Schlierengrat (Sarnen/Alpnach)
+2 Nüwenalpwald (Sarnen)
 3 Schattenberg (Sarnen)
-
+4 Rosalp - Gerlisalp - Gemsgrube (Sarnen)
 5 Bärengraben (Giswil)
 6 Teufimatt (Giswil)
-
-Erlass durch den Regierungsrat mit Regierungsratsbeschluss Nr. 209 vom 15. November 2011/Nr. 283
-vom 21. Januar 2014
-
-202000
-
 7 Ross- und Dälenboden (Giswil)
 8 Glaubenstock (Sarnen)
 9 Mederenwald (Giswil)
 10 Talwald (Giswil)
-
-Genehmigt durch den Kantonsrat am 20. März 2014
-
-201000
-
 11 Nesslenstock (Giswil)
 12 Alpoglerberg (Giswil)
-
-500
-
-1'000
-
-1'500
-
-Alpnach
-
-±
-
-2'000
-Meter
-
+13 Alpoglen (Giswil)
 14 Gross Rossflue (Giswil)
 15 Lungernsee-West - Riebenwald (Giswil/Lungern)
-
-Projektleitung:
-
-Auftraggeber:
-
 16 Oberbrünig (Lungern)
-
-Amt für Wald und Landschaft
-Abteilung Wald und Natur
-6060 Sarnen
-
-Amt für Wald und Landschaft
-Abteilung Wald und Natur
-6060 Sarnen
-
 17 Gibel - Kleines Melchtal (Lungern)
+18 Arviboden - Grosswald (Kerns)*
+19 Wissdossenwald (Kerns)
+20 Obere Lachen - Schluichi (Kerns)
+21 Engelberg (Engelberg)*
 
 Projektbearbeitung:
 
-Legende:
+Amt für Wald und Landschaft
+Abteilung Wald und Natur
+6060 Sarnen
 
-18 Arviboden - Grosswald (Kerns)
-19 Wissdossenwald (Kerns)
-20 Obere Lachen - Schluichi (Kerns)
+1200000
 
-Wildruhezone
+Massstab 1:100'000
 
-198000
-
-200000
-
-0
-
-Massstab 1:30'000
-
-13 Alpoglen (Giswil)
-
-199000
-
-202000
-201000
-200000
-
-203000
-
-4 Rosalp - Gerlisalp - Gemsgrube (Sarnen)
-
-Öffentliche Auflage vom 18. Februar bis 21. März 2011
-
-199000
-
-204000
-
-1 Schlierengrat (Sarnen/Alpnach)
-
-Informativer Planinhalt
-
-Weggebot
-
-21 Engelberg (Engelberg)
-
-Gemeindegrenzen
-
-198000
-
-203000
-
-204000
-
-Nr. Wildruhezone
-
-angrenzender Weg
-1. Dezember - 30. April
-1. Dezember - 15. Juli
-
-197000
-
-Datum:
-
-Gezeichnet von:
-
-Geändert am:
-
-126 x 90 cm
-
-3. November 2011
-
-mj
-
-9. Dezember 2013
-
-Geprüft am:
-
-2
-
-195000
-
-195000
-
-196000
-
-Grösse (cm)
-
-196000
-
-Plan Nr.
-
-197000
+Alpnach
 
 1
 
-Datengrundlage: LK 50 (swisstopo, Bern),
-Gemeindegrenzen (GIS DATEN AG, Sarnen)
+* Angepasst durch den Regierungsrat mit Regierungsratsbeschluss Nr. 19 vom 6. Juli 2021
+
+2
+
+Wildruhezonen
 
 4
 
-3
-194000
-
-194000
-
 Sarnen
 
-193000
-192000
+1200000
 
-192000
+Nr. Wildruhezonen Schutz- und Nutzungsplanung
 
-193000
+Öffentliche Auflage vom 18. Februar bis 21. März 2011
+Erlass durch den Regierungsrat mit Regierungsratsbeschluss Nr. 209 vom 15. November 2011/Nr. 283 vom 21. Januar 2014
+Genehmigt durch den Kantonsrat am 20. März 2014
+Angepasst durch den Regierungsrat mit Regierungsratsbeschluss Nr. 19 vom 6. Juli 2021
+
+Informativer Planinhalt
+
+1. Dezember - 30. April
+
+3
+
+Gemeindegrenzen
+
+1. Dezember - 15. Juli
 
 8
 
+Weggebot
+angrenzender Weg
+Datengrundlage: LK 100, swisstopo Bern
+
 5
 
-191000
-190000
+1190000
 
-190000
-
-191000
+1190000
 
 9
 
-189000
-
-189000
-
 20
-
 10
+6
+
 7
 
 Kerns
-
-188000
-
-188000
-
-6
-
 Sachseln
-187000
-186000
-
-186000
-
-187000
 
 Giswil
 
 Engelberg
 
 12
-
-185000
-
-185000
-
 13
-
 15
-184000
-
-18
-
-Lungern
-
-181000
-180000
-
-180000
-
-181000
-
-182000
-
-183000
-
-19
-
-182000
-
-183000
-
-11
-
-184000
 
 21
 
 14
+11
 
-17
-
-179000
-
-179000
+19
 
 16
 
-645000
+2650000
 
-646000
+18
 
-647000
+1180000
 
-648000
+1180000
 
-649000
+Lungern
 
-650000
+17
 
-651000
+2660000
 
-652000
+2670000
 
-653000
-
-654000
-
-655000
-
-656000
-
-657000
-
-658000
-
-659000
-
-660000
-
-661000
-
-662000
-
-663000
-
-664000
-
-665000
-
-666000
-
-667000
-
-668000
-
-669000
-
-670000
-
-671000
-
-672000
-
-673000
-
-674000
-
-675000
-
-676000
-
-677000
-
-678000
+2680000
