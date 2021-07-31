@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "411.200"
 title: "Verordnung über die überregionalen Strukturen der Orientierungsschule"
 lang: "fr"
-version: "2019-08-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/411.200/versions/2529/show_as_json"
+version: "2021-08-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/411.200/versions/2950/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18757"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance<br>concernant les structures suprarégionales du cycle d'orientation
 
-du 12.01.2011 (état 01.08.2019)
+du 12.01.2011 (état 01.08.2021)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -65,11 +65,11 @@ ordonne:
 
 ###### Art. 7a \* Participation de la commune de domicile
 
-<sup>1</sup> La commune de domicile verse une participation annuelle de 2'000 francs par élève à titre de frais d’écolage à la commune, respectivement à l’association de communes, accueillant des élèves en école partenaire du sport (ci-après: EPS) ou en enseignement immersif et paie les frais de transport de l’élève. Elle participe aux frais de repas selon les règles en vigueur au niveau communal.
+<sup>1</sup> La commune de domicile verse à la commune, respectivement à l’association de communes, accueillant des élèves en école partenaire du sport (ci-après: EPS) ou en enseignement immersif une participation annuelle de 2'000 francs par élève à titre d'écolage à laquelle s’ajoute le montant forfaitaire par élève fixé par le Conseil d’Etat en vertu de l’article 7 alinéa 1 du règlement concernant la prise en charge des frais pour les fournitures scolaires et les activités culturelles et sportives relatifs à la scolarité obligatoire. La commune de domicile paie les frais de transport de l’élève et participe aux frais de repas selon les règles en vigueur au niveau communal. \*
 
 ###### Art. 7b \* Participation du cycle d'orientation d'accueil
 
-<sup>1</sup> Le cycle d’orientation d’accueil supporte les éventuels frais d’écolage supérieurs aux 2'000 francs versés par la commune de domicile.
+<sup>1</sup> Le cycle d’orientation d’accueil supporte les éventuels frais d’écolage supérieurs à la participation annuelle et au montant forfaitaire prévus à l'article 7a alinéa 1 1<sup>re</sup> phrase de la présente ordonnance et qui sont versés par la commune de domicile. \*
 
 <sup>2</sup> Le cycle d’orientation d’accueil met à disposition des élèves accueillis ses infrastructures ainsi que sa structure administrative.
 
@@ -337,13 +337,13 @@ ordonne:
 
 <sup>2</sup> Les frais de transports jusqu’au lieu de scolarisation sont à la charge de la commune de domicile qui subventionne également le 70 pour cent des frais de repas. \*
 
-<sup>3</sup> Les frais de transports jusqu’au lieu de stage sont à la charge des parents.
+<sup>3</sup> Les frais de transports jusqu’au lieu de stage sont à la charge de la commune de domicile. \*
 
 <sup>4</sup> Les parents participent aux frais de repas à hauteur de 30 pour cent. \*
 
 <sup>5</sup> La commune site de la classe de préapprentissage met à disposition les locaux et son infrastructure administrative.
 
-<sup>6</sup> La direction d’établissement du CO accueillant la classe de préapprentissage informe la commune de domicile ou de résidence de l’élève des frais d’écolage, de transport et de la répartition des frais de repas.
+<sup>6</sup> La direction d’établissement du CO accueillant la classe de préapprentissage informe la commune de domicile de l’élève des frais d’écolage, de transport et de la répartition des frais de repas. \*
 
 ## 3.2 Placement particulier \*
 
@@ -534,6 +534,10 @@ RCV BO/Abl. 8/2011
 | 15.05.2019 | 01.08.2019 | Art. 51 al. 3 | modifié | RO/AGS 2019-047 |
 | 15.05.2019 | 01.08.2019 | Art. 53 al. 3 | modifié | RO/AGS 2019-047 |
 | 15.05.2019 | 01.08.2019 | Art. 56 al. 1 | modifié | RO/AGS 2019-047 |
+| 01.09.2021 | 01.08.2021 | Art. 7a al. 1 | modifié | RO/AGS 2021-113 |
+| 01.09.2021 | 01.08.2021 | Art. 7b al. 1 | modifié | RO/AGS 2021-113 |
+| 01.09.2021 | 01.08.2021 | Art. 43 al. 3 | modifié | RO/AGS 2021-113 |
+| 01.09.2021 | 01.08.2021 | Art. 43 al. 6 | modifié | RO/AGS 2021-113 |
 
 # Tableau des modifications par disposition
 
@@ -551,7 +555,9 @@ RCV BO/Abl. 8/2011
 | Titre 2 | 20.06.2012 | 01.09.2012 | modifié | BO/Abl. 27/2012 |
 | Titre 2.1 | 20.06.2012 | 01.09.2012 | introduit | BO/Abl. 27/2012 |
 | Art. 7a | 20.06.2012 | 01.09.2012 | introduit | BO/Abl. 27/2012 |
+| Art. 7a al. 1 | 01.09.2021 | 01.08.2021 | modifié | RO/AGS 2021-113 |
 | Art. 7b | 20.06.2012 | 01.09.2012 | introduit | BO/Abl. 27/2012 |
+| Art. 7b al. 1 | 01.09.2021 | 01.08.2021 | modifié | RO/AGS 2021-113 |
 | Art. 7c | 20.06.2012 | 01.09.2012 | introduit | BO/Abl. 27/2012 |
 | Titre 2.2 | 20.06.2012 | 01.09.2012 | introduit | BO/Abl. 27/2012 |
 | Art. 9 | 20.06.2012 | 01.09.2012 | révisé totalement | BO/Abl. 27/2012 |
@@ -598,7 +604,9 @@ RCV BO/Abl. 8/2011
 | Art. 41 al. 1 | 15.05.2019 | 01.08.2019 | modifié | RO/AGS 2019-047 |
 | Art. 43 al. 1 | 15.05.2019 | 01.08.2019 | modifié | RO/AGS 2019-047 |
 | Art. 43 al. 2 | 20.06.2012 | 01.09.2012 | modifié | BO/Abl. 27/2012 |
+| Art. 43 al. 3 | 01.09.2021 | 01.08.2021 | modifié | RO/AGS 2021-113 |
 | Art. 43 al. 4 | 20.06.2012 | 01.09.2012 | modifié | BO/Abl. 27/2012 |
+| Art. 43 al. 6 | 01.09.2021 | 01.08.2021 | modifié | RO/AGS 2021-113 |
 | Titre 3.2 | 20.06.2012 | 01.09.2012 | modifié | BO/Abl. 27/2012 |
 | Art. 49 al. 1 | 15.05.2019 | 01.08.2019 | modifié | RO/AGS 2019-047 |
 | Art. 51 al. 3 | 15.05.2019 | 01.08.2019 | modifié | RO/AGS 2019-047 |
