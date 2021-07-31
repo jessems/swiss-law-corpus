@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "411.0.1"
 title: "Gesetz über die obligatorische Schule"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/195491/fr"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/213885/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5635"
 format: "pdf"
 ---
 
 411.0.1
 Loi sur la scolarité obligatoire (loi scolaire, LS)
-du 09.09.2014 (version entrée en vigueur le 01.01.2021)
+du 09.09.2014 (version entrée en vigueur le 01.08.2021)
 
 Le Grand Conseil du canton de Fribourg
 Vu l'Accord intercantonal du 14 juin 2007 sur l'harmonisation de la scolarité
@@ -93,7 +93,7 @@ A cette fin, les établissements scolaires bénéficient du concours de différe
 
 1)
 
-Actuellement: Direction de l'instruction publique, de la culture et du sport.
+Actuellement: Direction de la formation et des affaires culturelles.
 
 2
 
@@ -623,9 +623,10 @@ Art. 42
 Protection du domaine privé
 1
 Il est interdit au corps enseignant, au personnel socio-éducatif, au personnel
-des services de logopédie, psychologie et psychomotricité et aux autorités
-scolaires de divulguer à des tierces personnes non autorisées des informations
-qu'ils ont reçues dans l'exercice de leur fonction sur des faits relevant du domaine privé des élèves ou de leurs proches.
+des services de logopédie, psychologie et psychomotricité, aux autres intervenants et intervenantes réguliers et aux autorités scolaires de divulguer à des
+tierces personnes non autorisées des informations qu'ils ont reçues dans
+l'exercice de leur fonction sur des faits relevant du domaine privé des élèves
+ou de leurs proches.
 Art. 43
 Banques de données ou fichiers d'élèves
 1
@@ -635,10 +636,7 @@ ou servir à des fins de recherches scientifiques.
 2
 Le Conseil d'Etat détermine le contenu des banques de données ou des fichiers, les modalités d'accès et de transmission des données ainsi que les
 conditions de leur archivage ou destruction.
-3
-L'utilisation du numéro AVS (NAVS13) est réservée à des fins d'identification des personnes, notamment en lien avec la plate-forme Fri-Pers, ainsi que
-pour transmettre les données requises par le système d'information statistique
-suisse.
+
 2)
 
 Actuellement: Direction de la santé et des affaires sociales.
@@ -649,9 +647,13 @@ Actuellement: Direction de la santé et des affaires sociales.
 
 Scolarité obligatoire - L
 
+L'utilisation du numéro AVS (NAVS13) est réservée à des fins d'identification des personnes, notamment en lien avec la plate-forme Fri-Pers, ainsi que
+pour transmettre les données requises par le système d'information statistique
+suisse.
+4
 Les données personnelles peuvent être rendues accessibles au moyen d'une
 procédure d'appel électronique au sens de l'article 10 al. 2 de la loi du 25 novembre 1994 sur la protection des données. Le Conseil d'Etat en fixe les modalités d'application.
-4
+3
 
 5 Enseignants et enseignantes
 Art. 44
@@ -685,14 +687,15 @@ Autorisation d'enseigner
 1
 Lors de son engagement, l'enseignant ou l'enseignante est mis-e au bénéfice
 d'une autorisation d'enseigner correspondant au degré et au type d'enseignement concernés. Le contrat d'engagement vaut autorisation d'enseigner.
-2
-L'autorisation d'enseigner prend fin à l'échéance du contrat ou en cas de retrait quelle que soit l'autorité qui a prononcé la mesure.
 
 14
 
 411.0.1
 
 Scolarité obligatoire - L
+
+L'autorisation d'enseigner prend fin à l'échéance du contrat ou en cas de retrait quelle que soit l'autorité qui a prononcé la mesure.
+2
 
 Art. 47
 Retrait de l'autorisation d'enseigner
@@ -736,8 +739,6 @@ Direction d'établissement – Principes
 1
 Un établissement scolaire est constitué d'un minimum de huit classes localisées dans un ou plusieurs bâtiments, formant, à l'intérieur d'un cercle scolaire,
 une école primaire ou une école du cycle d'orientation complète et durable.
-2
-L'établissement est placé sous l'autorité d'un directeur ou d'une directrice.
 
 15
 
@@ -745,9 +746,11 @@ L'établissement est placé sous l'autorité d'un directeur ou d'une directrice.
 
 Scolarité obligatoire - L
 
+L'établissement est placé sous l'autorité d'un directeur ou d'une directrice.
 Lorsque la configuration du cercle scolaire permet de créer plusieurs établissements au sens de l'alinéa 1, chacun groupant en un lieu unique les huit
 classes concernées, chaque établissement peut être placé sous l'autorité d'un
 directeur ou d'une directrice. Dans ce cas, la cohérence de l'organisation scolaire entre les établissements doit être assurée.
+2
 3
 
 Art. 51
@@ -789,7 +792,6 @@ Les directeurs et directrices et les inspecteurs et inspectrices scolaires sont
 soumis à la législation sur le personnel de l'Etat dans la mesure où la présente
 loi ou des dispositions d'exécution ne fixent pas de prescriptions particulières
 ou complémentaires.
-
 16
 
 411.0.1
@@ -1529,6 +1531,7 @@ Elément touché
 15.09.2020
 15.09.2020
 15.12.2020
+19.05.2021
 
 Acte
 Art. 18
@@ -1572,6 +1575,7 @@ Art. 90 al. 2
 Art. 105 al. 1, a)
 Annexe 1
 Art. 37 al. 4
+Art. 42 al. 1
 
 Type de
 modification
@@ -1617,6 +1621,7 @@ modifié
 modifié
 abrogé
 introduit
+modifié
 
 31
 
@@ -1664,6 +1669,7 @@ vigueur
 01.01.2021
 01.01.2021
 01.01.2021
+01.08.2021
 
 Source (ROF depuis 2002)
 2014_068
@@ -1708,6 +1714,7 @@ Source (ROF depuis 2002)
 2020_118
 2020_118
 2020_190
+2021_051
 
 411.0.1
 
@@ -1730,6 +1737,7 @@ Art. 31 al. 1
 Art. 37 al. 4
 Art. 39 al. 3
 Art. 41 al. 4
+Art. 42 al. 1
 Art. 48 al. 1
 Art. 50 al. 2
 Art. 50 al. 3
@@ -1782,6 +1790,7 @@ modifié
 modifié
 modifié
 modifié
+modifié
 introduit
 modifié
 modifié
@@ -1819,6 +1828,7 @@ Adoption
 15.12.2020
 15.09.2020
 27.03.2019
+19.05.2021
 15.09.2020
 15.09.2020
 15.09.2020
@@ -1866,6 +1876,7 @@ vigueur
 01.01.2021
 01.01.2021
 01.08.2019
+01.08.2021
 01.01.2021
 01.01.2021
 01.01.2021
@@ -1910,6 +1921,7 @@ Source (ROF depuis 2002)
 2020_190
 2020_118
 2019_020
+2021_051
 2020_118
 2020_118
 2020_118

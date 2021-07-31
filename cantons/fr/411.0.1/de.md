@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "411.0.1"
 title: "Gesetz über die obligatorische Schule"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/195491/de"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/213885/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5635"
 format: "pdf"
 ---
 
 411.0.1
 Gesetz über die obligatorische Schule (Schulgesetz, SchG)
-vom 09.09.2014 (Fassung in Kraft getreten am 01.01.2021)
+vom 09.09.2014 (Fassung in Kraft getreten am 01.08.2021)
 
 Der Grosse Rat des Kantons Freiburg
 gestützt auf die interkantonale Vereinbarung vom 14. Juni 2007 über die Harmonisierung der obligatorischen Schule (HarmoS-Konkordat);
@@ -148,7 +148,7 @@ Schulpflicht – Gliederung der Primarschule
 Die Primarschule ist in zwei Zyklen gegliedert, die jeweils vier Jahre umfassen.
 1)
 
-Heute: Direktion für Erziehung, Kultur und Sport.
+Heute: Direktion für Bildung und kulturelle Angelegenheiten.
 
 3
 
@@ -645,10 +645,8 @@ Art. 42
 Schutz der Privatsphäre
 1
 Den Lehrpersonen, dem sozialpädagogischen Personal, dem Personal der
-logopädischen, psychologischen und psychomotorischen Dienste und den
-Schulbehörden ist es untersagt, Informationen aus dem Privatbereich der
-Schülerinnen und Schüler oder ihrer Angehörigen, die sie in Ausübung ihrer
-Tätigkeit erfahren haben, an unberechtigte Dritte weiterzugeben.
+logopädischen, psychologischen und psychomotorischen Dienste, den übrigen regelmässig Mitwirkenden und den Schulbehörden ist es untersagt, Informationen aus dem Privatbereich der Schülerinnen und Schüler oder ihrer
+Angehörigen, die sie in Ausübung ihrer Tätigkeit erfahren haben, an unberechtigte Dritte weiterzugeben.
 Art. 43
 Datenbanken oder Schülerdateien
 1
@@ -676,7 +674,6 @@ vom Staatsrat genehmigten Funktionsbeschrieb.
 3
 Sie oder er achtet die persönliche Integrität der Schülerinnen und Schüler
 und vermeidet jede Form von Diskriminierung und Propaganda.
-
 14
 
 411.0.1
@@ -1570,6 +1567,7 @@ Beschluss
 15.09.2020
 15.09.2020
 15.12.2020
+19.05.2021
 
 Berührtes Element
 Erlass
@@ -1614,6 +1612,7 @@ Art. 90 Abs. 2
 Art. 105 Abs. 1, a)
 Anhang 1
 Art. 37 Abs. 4
+Art. 42 Abs. 1
 
 Änderungstyp
 Grunderlass
@@ -1658,6 +1657,9 @@ geändert
 geändert
 aufgehoben
 eingefügt
+geändert
+
+33
 
 Inkrafttreten
 01.08.2015
@@ -1702,6 +1704,7 @@ Inkrafttreten
 01.01.2021
 01.01.2021
 01.01.2021
+01.08.2021
 
 Quelle (ASF seit 2002)
 2014_068
@@ -1746,27 +1749,14 @@ Quelle (ASF seit 2002)
 2020_118
 2020_118
 2020_190
-
-Änderungstabelle – Nach Artikel
-Berührtes Element
-Erlass
-
-Änderungstyp
-Grunderlass
-
-Beschluss
-09.09.2014
-
-33
-
-Inkrafttreten Quelle (ASF seit 2002)
-01.08.2015
-2014_068
+2021_051
 
 411.0.1
 
 Obligatorische Schule - G
+Änderungstabelle – Nach Artikel
 Berührtes Element
+Erlass
 Art. 10 Abs. 2
 Art. 10 Abs. 3
 Art. 10 Abs. 4
@@ -1782,6 +1772,7 @@ Art. 31 Abs. 1
 Art. 37 Abs. 4
 Art. 39 Abs. 3
 Art. 41 Abs. 4
+Art. 42 Abs. 1
 Art. 48 Abs. 1
 Art. 50 Abs. 2
 Art. 50 Abs. 3
@@ -1810,6 +1801,7 @@ Art. 105 Abs. 1, a)
 Anhang 1
 
 Änderungstyp
+Grunderlass
 geändert
 geändert
 eingefügt
@@ -1825,6 +1817,7 @@ geändert
 eingefügt
 geändert
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -1853,6 +1846,7 @@ geändert
 aufgehoben
 
 Beschluss
+09.09.2014
 27.03.2019
 27.03.2019
 27.03.2019
@@ -1868,6 +1862,7 @@ Beschluss
 15.12.2020
 15.09.2020
 27.03.2019
+19.05.2021
 15.09.2020
 15.09.2020
 15.09.2020
@@ -1898,6 +1893,7 @@ Beschluss
 34
 
 Inkrafttreten
+01.08.2015
 01.08.2019
 01.08.2019
 01.08.2019
@@ -1913,6 +1909,7 @@ Inkrafttreten
 01.01.2021
 01.01.2021
 01.08.2019
+01.08.2021
 01.01.2021
 01.01.2021
 01.01.2021
@@ -1941,6 +1938,7 @@ Inkrafttreten
 01.01.2021
 
 Quelle (ASF seit 2002)
+2014_068
 2019_020
 2019_020
 2019_020
@@ -1956,6 +1954,7 @@ Quelle (ASF seit 2002)
 2020_190
 2020_118
 2019_020
+2021_051
 2020_118
 2020_118
 2020_118
