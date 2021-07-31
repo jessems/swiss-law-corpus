@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "831.1"
 title: "Finanzhaushaltsverordnung"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/831.1/versions/3051/show_as_json"
+version: "2021-08-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/831.1/versions/3200/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15512"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Finanzhaushaltsverordnung
 
 (FHV)
 
-vom 17.12.1996 (Stand 01.01.2021)
+vom 17.12.1996 (Stand 01.08.2021)
 
 Landammann und Regierung des Kantons St.Gallen
 
@@ -384,6 +384,10 @@ als Verordnung:[^2]
 
 <sup>1</sup> Das Baudepartement erwirbt oder veräussert Grundstücke für Strassenbauten bis zu einem Preis oder Tauschwert in Höhe von Fr. 500 000.–.
 
+###### Art. 43a\* Leistungen im Bereich von Sach-, Personen- und Vermögensschäden
+
+<sup>1</sup> Das Finanzdepartement spricht im Bereich von Sach-, Personen- und Vermögensschäden Leistungen bis zum Betrag von Fr. 500'000.– je Schadenfall zu.
+
 ###### Art. 44 Übrige Ausgaben
 
 <sup>1</sup> Departemente, Staatskanzlei sowie Gerichte und andere Justizbehörden tätigen die übrigen Ausgaben im Rahmen der nach Höhe, Zweckbestimmung und Fälligkeit bestimmten Kredite.
@@ -440,6 +444,7 @@ nGS 32–25
 | Art. 34 | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
 | Art. 35 | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
 | Art. 39 | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
+| Art. 43a | eingefügt | 2021-068 | 06.07.2021 | 01.08.2021 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -457,6 +462,7 @@ nGS 32–25
 | 13.10.2020 | 01.01.2021 | Art. 26 | Artikeltitel geändert | 2020-086 |
 | 13.10.2020 | 01.01.2021 | Art. 26a | Artikeltitel geändert | 2020-086 |
 | 13.10.2020 | 01.01.2021 | Art. 26b | eingefügt | 2020-086 |
+| 06.07.2021 | 01.08.2021 | Art. 43a | eingefügt | 2021-068 |
 
 [^1]: sGS 140.1.
 [^2]: Abgekürzt FHV. In Vollzug ab 1 Januar 1997.
