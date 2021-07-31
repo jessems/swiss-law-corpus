@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.4.22"
 title: "Reglement über die Abschlussprüfungen an Fachmittelschulen"
 lang: "fr"
-version: "2020-08-01"
-source: "https://www.lexfind.ch/tolv/189578/fr"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/207911/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5605"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 412.4.22
 Règlement concernant les examens de certificat de culture
 générale (RCCG)
-du 10.06.2008 (version entrée en vigueur le 01.08.2020)
+du 10.06.2008 (version entrée en vigueur le 01.08.2021)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu l'article 15 de la loi du 11 avril 1991 sur l'enseignement secondaire supérieur (LESS);
@@ -114,39 +114,16 @@ les examens, notamment les questions des épreuves, les délibérations du jury
 et les résultats intermédiaires des personnes candidates.
 Art. 8
 
-Commission cantonale des examens de l'enseignement secondaire du deuxième degré – Participation
-1
-Le président ou la présidente du jury, le directeur ou la directrice et le ou la
-secrétaire du jury de l'ECGF et de l'ECG du Collège du Sud font partie de la
-Commission cantonale des examens de l'enseignement secondaire du
-deuxième degré.
+…
+
 Art. 9
 
-Commission cantonale des examens de l'enseignement secondaire du deuxième degré – Compétences
-1
-En matière de certificat de culture générale, la Commission cantonale:
-a) contrôle l'application du règlement à l'ECGF et à l'ECG du Collège du
-Sud;
-b) détermine les ouvrages auxiliaires et les instruments de travail autorisés
-pour les épreuves écrites;
-c) s'assure, au sujet des examens, de l'équivalence des exigences dans les
-écoles;
-d) fixe les dates de la session ordinaire;
-e) fixe la durée des congés accordés aux personnes candidates pour leur
-préparation;
-f)
-propose à la Direction les changements à apporter au présent règlement.
+…
+
 Art. 10
 Lieu des examens
 1
 Les personnes candidates passent leurs examens dans l'établissement scolaire où elles sont élèves régulières au moment de la session.
-
-3
-
-412.4.22
-
-Examens de certificat de culture générale – R
-
 Art. 11
 Conditions d'admission
 1
@@ -166,6 +143,13 @@ Session ordinaire – Publication
 Les dates de la session annuelle ordinaire d'examens, qui a lieu à la fin du
 second semestre de l'année scolaire, sont publiées dans la Feuille officielle
 avant le 31 janvier de l'année des examens.
+
+3
+
+412.4.22
+
+Examens de certificat de culture générale – R
+
 Art. 13
 Session ordinaire – Inscription
 1
@@ -192,21 +176,13 @@ Epreuves orales anticipées
 Lorsque la personne candidate est empêchée de prendre part à tout ou partie
 des épreuves orales de la session ordinaire, elle peut demander, par écrit, au
 président ou à la présidente du jury, l'anticipation des épreuves orales.
-
-4
-
-412.4.22
-
-Examens de certificat de culture générale – R
-
+2
 La demande éventuelle d'organisation d'une session anticipée d'épreuves
 orales doit être présentée au plus tard trois semaines avant le début de la session ordinaire.
 3
 Le président ou la présidente décide de l'organisation anticipée d'épreuves
 orales selon le caractère prévisible ou imprévisible (cas de force majeure) du
 motif invoqué par la personne candidate à l'appui de sa demande.
-2
-
 Art. 17
 Session extraordinaire
 1
@@ -216,6 +192,13 @@ d'organiser une session extraordinaire.
 2
 En cas de motif valable d'empêchement, les frais de la session extraordinaire sont mis à la charge de la personne candidate. En cas de force majeure,
 les frais sont à la charge de l'Etat.
+
+4
+
+412.4.22
+
+Examens de certificat de culture générale – R
+
 3
 
 Disciplines et notes de certificat
@@ -246,11 +229,6 @@ Art. 19
 Art. 20
 
 …
-5
-
-412.4.22
-
-Examens de certificat de culture générale – R
 
 Art. 21
 Travail personnel
@@ -268,6 +246,13 @@ Notes de certificat – Echelle des notes
 1
 Les notes sont données selon une échelle allant de 6 (très bien) à 1 (très
 faible).
+
+5
+
+412.4.22
+
+Examens de certificat de culture générale – R
+
 Art. 23
 Notes de certificat – Obtention du certificat
 1
@@ -297,11 +282,6 @@ Pour le calcul de la note finale des disciplines qui font l'objet d'un examen,
 la note d'année et la moyenne d'examen ont le même poids. Elle est exprimée
 en centièmes.
 6
-
-412.4.22
-
-Examens de certificat de culture générale – R
-
 La moyenne de certificat d'une discipline est la note finale de cette discipline. La moyenne de certificat des disciplines intégrées est la moyenne arithmétique des notes finales de chaque discipline et est exprimée en centièmes.
 7
 La note du travail personnel est exprimée en entiers ou en demis.
@@ -309,8 +289,6 @@ La note du travail personnel est exprimée en entiers ou en demis.
 La note de certificat de chaque discipline et de chaque discipline intégrée ne
 peut comprendre d'autre fraction que la demie. A partir de 0,25, on arrondit
 au demi-point supérieur et, à partir de 0,75, on arrondit au point supérieur.
-6
-
 4 Examens de certificat
 Art. 25
 Programme d'examens
@@ -318,6 +296,12 @@ Programme d'examens
 Les examens portent essentiellement sur le programme des deux dernières
 années d'études. Ils doivent être conformes aux objectifs définis par les plans
 d'études.
+6
+
+412.4.22
+
+Examens de certificat de culture générale – R
+
 Art. 26
 Nombre d'experts ou expertes et d'examinateurs ou examinatrices
 1
@@ -341,13 +325,6 @@ Chaque travail est corrigé et évalué par deux membres du jury, l'examinateur 
 Il est tenu compte de la présentation et de la rédaction des travaux d'examen.
 3
 Les notes des épreuves écrites sont remises au ou à la secrétaire du jury.
-
-7
-
-412.4.22
-
-Examens de certificat de culture générale – R
-
 Art. 29
 Epreuves orales – Questions d'examen
 1
@@ -365,6 +342,13 @@ qui ont fait passer l'examen. Chacun d'eux conserve pendant une année un
 bref procès-verbal de l'examen qui doit indiquer l'heure du début et de la fin
 de l'examen, les questions posées et une appréciation générale des réponses
 de la personne candidate.
+
+7
+
+412.4.22
+
+Examens de certificat de culture générale – R
+
 Art. 31
 Fraude
 1
@@ -393,32 +377,24 @@ b) la dénomination de l'école, soit Ecole de culture générale de Fribourg
 ou Collège du Sud;
 c) la précision «sur la base des résultats obtenus et conformément au règlement concernant les examens de certificat ECG»;
 d) l'indication du domaine professionnel choisi;
-
+e) le cas échéant, la mention «bilingue» ainsi que l'indication de la
+deuxième langue et des disciplines concernées;
+f)
+les données personnelles de la personne certifiée, soit ses nom, prénom,
+date de naissance et lieu d'origine;
+g) la validation et l'appréciation des disciplines de la formation générale
+(Annexe 1) ainsi que la validation et l'appréciation des disciplines en relation avec le domaine professionnel;
+h) le sujet et l'évaluation du travail personnel;
+i)
+le lieu et la date;
+j)
+la signature du conseiller d'Etat-Directeur ou de la conseillère d'Etat-Directrice et celle du directeur ou de la directrice de l'ECG;
+k) la mention indiquant que le certificat ECG est reconnu à l'échelon national et qu'il atteste la conformité des études au règlement de reconnaissance de la Conférence suisse des directeurs cantonaux de l'instruction publique.
 8
 
 412.4.22
 
 Examens de certificat de culture générale – R
-
-e)
-f)
-g)
-
-h)
-i)
-j)
-k)
-
-le cas échéant, la mention «bilingue» ainsi que l'indication de la
-deuxième langue et des disciplines concernées;
-les données personnelles de la personne certifiée, soit ses nom, prénom,
-date de naissance et lieu d'origine;
-la validation et l'appréciation des disciplines de la formation générale
-(Annexe 1) ainsi que la validation et l'appréciation des disciplines en relation avec le domaine professionnel;
-le sujet et l'évaluation du travail personnel;
-le lieu et la date;
-la signature du conseiller d'Etat-Directeur ou de la conseillère d'Etat-Directrice et celle du directeur ou de la directrice de l'ECG;
-la mention indiquant que le certificat ECG est reconnu à l'échelon national et qu'il atteste la conformité des études au règlement de reconnaissance de la Conférence suisse des directeurs cantonaux de l'instruction publique.
 
 Art. 34
 Critères de réussite
@@ -443,20 +419,12 @@ Art. 36
 Echecs
 1
 La personne candidate qui a échoué ne peut être admise à une seconde session que lorsqu'elle a répété la dernière année scolaire dans toutes les disciplines.
-
-9
-
-412.4.22
-
-Examens de certificat de culture générale – R
-
+2
 Une personne candidate ne peut se présenter plus de deux fois aux examens
 de certificat.
 3
 L'abandon sans motif légitime au cours des examens ou l'exclusion pour
 fraude équivaut à un échec.
-2
-
 Art. 37
 Voies de droit – Réclamation
 1
@@ -474,8 +442,15 @@ Voies de droit – Recours
 La décision sur réclamation du bureau des examens peut, dans les dix jours
 dès sa communication, faire l'objet d'un recours à la Direction, laquelle statue
 sous réserve de recours au Tribunal cantonal.
+9
+
+412.4.22
+
+Examens de certificat de culture générale – R
 2
+
 …
+
 6
 
 Dispositions finales
@@ -495,13 +470,6 @@ Art. 40
 Entrée en vigueur
 1
 Le présent règlement entre en vigueur avec effet rétroactif au 1er mars 2008.
-
-10
-
-412.4.22
-
-Examens de certificat de culture générale – R
-
 A1
 
 ANNEXE 1 – Disciplines d'enseignement pour l'obtention du
@@ -571,6 +539,15 @@ Géographie*
 
 x
 
+10
+
+412.4.22
+
+Examens de certificat de culture générale – R
+Disciplines d'enseignement
+
+Examen écrit Examen oral Note de la dernière année enseignée
+
 Histoire*
 
 x
@@ -610,12 +587,6 @@ Art. A1-2 Domaine TRAVAIL SOCIAL
 Les disciplines et les disciplines intégrées comptant pour le certificat de
 culture générale en 3e année pour le domaine professionnel d'études travail
 social sont les suivantes:
-
-11
-
-412.4.22
-
-Examens de certificat de culture générale – R
 Disciplines d'enseignement
 
 Examen écrit Examen oral Note de la dernière année enseignée
@@ -673,18 +644,16 @@ Géographie***
 x
 
 Histoire***
-
-x
-
-x
-
 Economie et droit
-
-x
-
-x
-
 Psychologie
+
+x
+
+x
+
+x
+
+x
 
 x
 
@@ -697,6 +666,14 @@ x
 Sociologie****
 
 x
+11
+
+412.4.22
+
+Examens de certificat de culture générale – R
+Disciplines d'enseignement
+
+Examen écrit Examen oral Note de la dernière année enseignée
 
 Arts visuels*****
 
@@ -728,13 +705,6 @@ une seule note.
 pour une seule note.
 ***** Arts visuels, musique et théâtre sont des disciplines intégrées et
 comptent pour une seule note.
-
-12
-
-412.4.22
-
-Examens de certificat de culture générale – R
-
 Art. A1-3 Domaine PÉDAGOGIE
 1
 Les disciplines et les disciplines intégrées comptant pour le certificat de
@@ -796,11 +766,21 @@ Géographie
 x
 
 Histoire
+
+x
+
+x
+
+12
+
+412.4.22
+
+Examens de certificat de culture générale – R
+Disciplines d'enseignement
+
+Examen écrit Examen oral Note de la dernière année enseignée
+
 Psychologie
-
-x
-
-x
 
 x
 
@@ -815,9 +795,11 @@ Sociologie***
 x
 
 Arts visuels****
-Musique****
 
 x
+
+Musique****
+
 x
 
 x
@@ -1113,6 +1095,77 @@ Source (ROF depuis 2002)
 412.4.22
 
 Examens de certificat de culture générale – R
+Adoption
+
+Elément touché
+
+26.05.2021
+26.05.2021
+
+Art. 8
+Art. 9
+
+Type de
+modification
+abrogé
+abrogé
+
+Entrée en
+vigueur
+01.08.2021
+01.08.2021
+
+Source (ROF depuis 2002)
+
+Entrée en
+vigueur
+01.03.2008
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2021
+01.08.2020
+01.08.2021
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+
+Source (ROF depuis 2002)
+
+2021_056
+2021_056
+
 Tableau des modifications – Par article
 Elément touché
 Acte
@@ -1124,7 +1177,9 @@ Art. 2 al. 2, c)
 Art. 3 al. 1, a)
 Art. 4 al. 2
 Art. 5 al. 1
+Art. 8
 Art. 8 al. 1
+Art. 9
 Art. 9 al. 1, a)
 Art. 11 al. 1, b)
 Art. 11 al. 1, d)
@@ -1154,6 +1209,142 @@ Art. 33 al. 1, f)
 Art. 33 al. 1, g)
 Art. 33 al. 1, h)
 Art. 33 al. 1, i)
+
+Type de
+modification
+acte de base
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+abrogé
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+introduit
+abrogé
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+
+Adoption
+10.06.2008
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+26.05.2021
+07.01.2020
+26.05.2021
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+
+15
+
+2008_060
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2021_056
+2020_004
+2021_056
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+
+412.4.22
+
+Examens de certificat de culture générale – R
+Elément touché
 Art. 33 al. 1, j)
 Art. 33 al. 1, k)
 Art. 36 al. 1
@@ -1167,45 +1358,6 @@ Art. A1-3
 
 Type de
 modification
-acte de base
-modifié
-titre modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-introduit
-abrogé
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 introduit
 introduit
 modifié
@@ -1218,45 +1370,6 @@ introduit
 introduit
 
 Adoption
-10.06.2008
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
 07.01.2020
 07.01.2020
 07.01.2020
@@ -1268,49 +1381,10 @@ Adoption
 07.01.2020
 07.01.2020
 
-15
+16
 
 Entrée en
 vigueur
-01.03.2008
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
 01.08.2020
 01.08.2020
 01.08.2020
@@ -1323,45 +1397,6 @@ vigueur
 01.08.2020
 
 Source (ROF depuis 2002)
-2008_060
-2020_004
-2020_004
-2020_004
-2020_004
-2020_004
-2020_004
-2020_004
-2020_004
-2020_004
-2020_004
-2020_004
-2020_004
-2020_004
-2020_004
-2020_004
-2020_004
-2020_004
-2020_004
-2020_004
-2020_004
-2020_004
-2020_004
-2020_004
-2020_004
-2020_004
-2020_004
-2020_004
-2020_004
-2020_004
-2020_004
-2020_004
-2020_004
-2020_004
-2020_004
-2020_004
-2020_004
-2020_004
-2020_004
 2020_004
 2020_004
 2020_004
@@ -1372,9 +1407,3 @@ Source (ROF depuis 2002)
 2020_004
 2020_004
 2020_004
-
-412.4.22
-
-Examens de certificat de culture générale – R
-
-16
