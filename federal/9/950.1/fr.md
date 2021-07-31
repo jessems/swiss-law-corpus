@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/758"
 title: "Loi fédérale du 15 juin 2018 sur les services financiers (LSFin)"
 short: "LSFin"
 lang: "fr"
-version: "2021-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/758/20210201/fr/xml/fedlex-data-admin-ch-eli-cc-2019-758-20210201-fr-xml-1.xml"
+version: "2021-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/758/20210801/fr/xml/fedlex-data-admin-ch-eli-cc-2019-758-20210801-fr-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur les services financiers
 
 (LSFin)
 
-du 15 juin 2018 (Etat le 1<sup>er</sup> février 2021)
+du 15 juin 2018 (État le 1<sup>er</sup> août 2021)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -69,10 +69,10 @@ Au sens de la présente loi, on entend par:
   - 2. les titres de créance: les valeurs mobilières qui ne sont pas des titres de participation,
   - 3. les parts de placements collectifs de capitaux au sens des art. 7 et 119 de la loi du 23 juin 2006 sur les placements collectifs (LPCC)[^5],
   - 4. les produits structurés, tels que les produits à capital garanti, les produits à rendement maximal et les certificats,
-  - 5. les dérivés au sens de l’art. 2, let. c, de la loi du 19 juin 2015 sur l’infrastructure des marchés financiers[^6],
+  - 5.[^6] les dérivés au sens de l’art. 2, let. c, de la loi du 19 juin 2015 sur l’infrastructure des marchés financiers (LIMF)[^7],
   - 6. les dépôts dont la valeur de remboursement ou le taux d’intérêt dépend d’un risque ou d’un cours, excepté ceux dont le taux d’intérêt est lié à un indice de taux d’intérêt,
   - 7. les obligations: les parts de la totalité d’un emprunt qui sont soumises à des conditions identiques;
-- b. *valeurs mobilières:* les papiers-valeurs, les droits-valeurs, les dérivés et les titres intermédiés standardisés susceptibles d’être diffusés en grand nombre sur le marché;
+- b.[^8] *valeurs mobilières:* les papiers-valeurs, les droits-valeurs, en particulier les droits-valeurs simples au sens de l’art. 973*c* du code des obligations (CO)[^9] et les droits-valeurs inscrits au sens de l’art. 973*d* CO, les dérivés et les titres intermédiés standardisés susceptibles d’être diffusés en grand nombre sur le marché;
 - c.
   *services financiers:* les prestations suivantes fournies aux clients:
   - 1. l’acquisition ou l’aliénation d’instruments financiers,
@@ -103,8 +103,8 @@ Les prestataires de services financiers classent les personnes auxquelles ils fo
 
 Sont considérés comme des clients professionnels:
 
-- a. les intermédiaires financiers au sens de la loi du 8 novembre 1934 sur les banques (LB)[^7], de la loi fédérale du 15 juin 2018 sur les établissements financiers (LEFin)[^8] et de la LPCC[^9];
-- b. les entreprises d’assurance visées par la LSA[^10];
+- a. les intermédiaires financiers au sens de la loi du 8 novembre 1934 sur les banques (LB)[^10], de la loi fédérale du 15 juin 2018 sur les établissements financiers (LEFin)[^11] et de la LPCC[^12];
+- b. les entreprises d’assurance visées par la LSA[^13];
 - c. les clients étrangers soumis à une surveillance prudentielle à l’instar des personnes énoncées aux let. a et b;
 - d. les banques centrales;
 - e. les établissements de droit public disposant d’une trésorerie professionnelle;
@@ -313,7 +313,7 @@ Les prestataires de services financiers assurent le respect des obligations éno
 
 <sup>1</sup> Les prestataires de services financiers s’assurent que leurs collaborateurs disposent des capacités, des connaissances et de l’expérience requises par leur activité.
 
-<sup>2</sup> Les prestataires de services financiers non assujettis à la surveillance en vertu de l’art. 3 de la loi du 22 juin 2007 sur la surveillance des marchés financiers (LFINMA)[^11] s’assurent également que seules les personnes inscrites dans le registre des conseillers (art. 29) exercent l’activité de conseillers à la clientèle.
+<sup>2</sup> Les prestataires de services financiers non assujettis à la surveillance en vertu de l’art. 3 de la loi du 22 juin 2007 sur la surveillance des marchés financiers (LFINMA)[^14] s’assurent également que seules les personnes inscrites dans le registre des conseillers (art. 29) exercent l’activité de conseillers à la clientèle.
 
 ###### Art. 23 Recours à des tiers
 
@@ -360,7 +360,7 @@ Les prestataires de services financiers peuvent accepter de la part de tiers des
 
 ###### Art. 28 Obligation d’enregistrement
 
-<sup>1</sup> Les conseillers à la clientèle de prestataires de services financiers suisses non assujettis à la surveillance en vertu de l’art. 3 LFINMA[^12] et les conseillers à la clientèle de prestataires de services financiers étrangers ne peuvent exercer leur activité en Suisse que s’ils sont inscrits dans un registre des conseillers.
+<sup>1</sup> Les conseillers à la clientèle de prestataires de services financiers suisses non assujettis à la surveillance en vertu de l’art. 3 LFINMA[^15] et les conseillers à la clientèle de prestataires de services financiers étrangers ne peuvent exercer leur activité en Suisse que s’ils sont inscrits dans un registre des conseillers.
 
 <sup>2</sup> Le Conseil fédéral peut exempter de l’obligation d’enregistrement les conseillers à la clientèle des prestataires de services financiers étrangers qui sont soumis à une surveillance prudentielle lorsqu’ils fournissent leurs services en Suisse exclusivement à des clients professionnels ou à des clients institutionnels au sens de l’art. 4.
 
@@ -374,14 +374,14 @@ Les conseillers à la clientèle sont inscrits au registre des conseillers s’i
 
 - a. qu’ils remplissent les exigences visées à l’art. 6;
 - b. qu’ils ont conclu une assurance responsabilité civile professionnelle ou fourni des garanties financières équivalentes, et
-- c.[^13] qu’ils sont eux-mêmes affiliés en qualité de prestataire de services financiers ou que le prestataire de services financiers pour lequel ils exercent leur activité est affilié à un organe de médiation (art. 74), pour autant qu’ils soient tenus d’y être affiliés (art. 77).
+- c.[^16] qu’ils sont eux-mêmes affiliés en qualité de prestataire de services financiers ou que le prestataire de services financiers pour lequel ils exercent leur activité est affilié à un organe de médiation (art. 74), pour autant qu’ils soient tenus d’y être affiliés (art. 77).
 
 <sup>2</sup>
 
 Ne sont pas inscrits au registre les conseillers à la clientèle:
 
-- a. qui font l’objet d’une condamnation pénale inscrite au casier judiciaire en vertu des art. 89 à 92 de la présente loi, de l’art. 86 LSA[^14] ou pour l’une des infractions contre le patrimoine visées aux art. 137 à 172<sup>ter</sup> du code pénal[^15], ou
-- b. contre lesquels une interdiction de pratiquer selon l’art. 33*a* LFINMA[^16] ou une interdiction d’exercer selon l’art. 33 LFINMA est prononcée.
+- a. qui font l’objet d’une condamnation pénale inscrite au casier judiciaire en vertu des art. 89 à 92 de la présente loi, de l’art. 86 LSA[^17] ou pour l’une des infractions contre le patrimoine visées aux art. 137 à 172<sup>ter</sup> du code pénal[^18], ou
+- b. contre lesquels une interdiction de pratiquer selon l’art. 33*a* LFINMA[^19] ou une interdiction d’exercer selon l’art. 33 LFINMA est prononcée.
 
 <sup>3</sup> Si les conseillers à la clientèle sont des collaborateurs d’un prestataire de services financiers, la condition prévue par l’al. 1, let. b, peut être satisfaite par ce dernier.
 
@@ -432,11 +432,11 @@ Les autorités de surveillance compétentes informent l’organe d’enregistrem
 
 <sup>1</sup> L’organe d’enregistrement perçoit pour ses décisions et prestations des émoluments qui couvrent les coûts de son activité.
 
-<sup>2</sup> Le Conseil fédéral fixe les émoluments. Il se fonde ce faisant sur l’art. 46*a* de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^17].
+<sup>2</sup> Le Conseil fédéral fixe les émoluments. Il se fonde ce faisant sur l’art. 46*a* de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^20].
 
 ###### Art. 34 Procédure
 
-La procédure d’inscription au registre est régie par la loi du 20 décembre 1968 sur la procédure administrative[^18].
+La procédure d’inscription au registre est régie par la loi du 20 décembre 1968 sur la procédure administrative[^21].
 
 # Titre 3 Offre d’instruments financiers
 
@@ -446,7 +446,9 @@ La procédure d’inscription au registre est régie par la loi du 20 décembre 
 
 ###### Art. 35 Obligation de publier un prospectus
 
-<sup>1</sup> Quiconque en Suisse soumet une offre au public en vue de l’acquisition de valeurs mobilières ou demande que des valeurs mobilières soient admises à la négociation sur une plate-forme de négociation au sens de l’art. 26, let. a, de la loi du 19 juin 2015 sur l’infrastructure des marchés financiers[^19] doit publier au préalable un prospectus.
+<sup>1</sup> Quiconque en Suisse soumet une offre au public en vue de l’acquisition de valeurs mobilières ou demande que des valeurs mobilières soient admises à la négociation sur une plate-forme de négociation au sens de l’art. 26, let. a, LIMF[^22] doit publier au préalable un prospectus.[^23]
+
+<sup>1bis</sup> Les art. 35 à 57 et 64 à 69 s’appliquent par analogie à l’admission à la négociation de valeurs mobilières fondées sur la TRD au sens de l’art. 2, let. b<sup>bis</sup>, LIMF sur un système de négociation fondé sur la TRD au sens de l’art. 73*a*LIMF. [^24]
 
 <sup>2</sup> Si l’émetteur des valeurs mobilières n’est pas associé à l’offre au public, il n’est pas tenu de participer à l’établissement du prospectus.
 
@@ -580,7 +582,7 @@ S’il se compose de plusieurs documents, il peut se subdiviser en:
 
 ###### Art. 45 Prospectus de base
 
-<sup>1</sup> Le prospectus peut, notamment dans le cas des titres de créance émis dans le cadre d’un programme d’offre ou de manière continue ou répétée par des banques au sens de la LB[^20] ou des maisons de titres au sens de la LEFin[^21], revêtir la forme d’un prospectus de base.
+<sup>1</sup> Le prospectus peut, notamment dans le cas des titres de créance émis dans le cadre d’un programme d’offre ou de manière continue ou répétée par des banques au sens de la LB[^25] ou des maisons de titres au sens de la LEFin[^26], revêtir la forme d’un prospectus de base.
 
 <sup>2</sup> Le prospectus de base contient toutes les indications disponibles au moment de sa publication, relatives à l’émetteur, au garant ou au donneur de sûretés et aux valeurs mobilières, mais pas les conditions définitives.
 
@@ -631,7 +633,7 @@ Il conçoit les allégements de manière uniforme en se fondant notamment sur:
 
 ###### Art. 48 Placements collectifs ouverts
 
-<sup>1</sup> Pour les placements collectifs ouverts au sens du titre 2 LPCC[^22], la direction de fonds (art. 32 LEFin[^23]) et la société d’investissement à capital variable (SICAV) (art. 13, al. 2, let. b, LPCC) établissent un prospectus.
+<sup>1</sup> Pour les placements collectifs ouverts au sens du titre 2 LPCC[^27], la direction de fonds (art. 32 LEFin[^28]) et la société d’investissement à capital variable (SICAV) (art. 13, al. 2, let. b, LPCC) établissent un prospectus.
 
 <sup>2</sup> Le prospectus est assorti du règlement du fonds si l’adresse où les personnes intéressées peuvent se procurer ce dernier avant la conclusion du contrat ou avant la souscription ne leur est pas communiquée.
 
@@ -641,7 +643,7 @@ Il conçoit les allégements de manière uniforme en se fondant notamment sur:
 
 ###### Art. 49 Placements collectifs fermés
 
-<sup>1</sup> La société en commandite de placements collectifs au sens de l’art. 98 LPCC[^24] établit un prospectus.
+<sup>1</sup> La société en commandite de placements collectifs au sens de l’art. 98 LPCC[^29] établit un prospectus.
 
 <sup>2</sup> Ce prospectus contient notamment les indications figurant dans le contrat de société au sens de l’art. 102, al. 1, let. h, LPCC.
 
@@ -649,7 +651,7 @@ Il conçoit les allégements de manière uniforme en se fondant notamment sur:
 
 ###### Art. 50 Exceptions
 
-La FINMA peut soustraire totalement ou partiellement aux dispositions du présent chapitre les placements collectifs au sens de la LPCC[^25] pour autant qu’ils soient exclusivement ouverts à des investisseurs qualifiés au sens de l’art. 10, al. 3 et 3<sup>ter</sup>, LPCC et que la protection assurée par la présente loi n’en soit pas compromise.
+La FINMA peut soustraire totalement ou partiellement aux dispositions du présent chapitre les placements collectifs au sens de la LPCC[^30] pour autant qu’ils soient exclusivement ouverts à des investisseurs qualifiés au sens de l’art. 10, al. 3 et 3<sup>ter</sup>, LPCC et que la protection assurée par la présente loi n’en soit pas compromise.
 
 ### Section 5 Contrôle du prospectus
 
@@ -657,9 +659,9 @@ La FINMA peut soustraire totalement ou partiellement aux dispositions du présen
 
 <sup>1</sup> Le prospectus doit être soumis à l’organe de contrôle avant sa publication. Celui-ci en vérifie l’intégralité, la cohérence et la clarté.
 
-<sup>2</sup> Le Conseil fédéral peut désigner des valeurs mobilières dont le prospectus ne doit être vérifié qu’après avoir été publié si une banque au sens de la LB[^26] ou une maison de titres au sens de la LEFin[^27] confirme que les principales informations concernant les émetteurs et les valeurs mobilières sont disponibles au moment de la publication.
+<sup>2</sup> Le Conseil fédéral peut désigner des valeurs mobilières dont le prospectus ne doit être vérifié qu’après avoir été publié si une banque au sens de la LB[^31] ou une maison de titres au sens de la LEFin[^32] confirme que les principales informations concernant les émetteurs et les valeurs mobilières sont disponibles au moment de la publication.
 
-<sup>3</sup> Les prospectus de placements collectifs de capitaux ne doivent pas être vérifiés. Est réservée l’obligation d’obtenir une approbation pour les documents de placements collectifs étrangers au sens des art. 15, al. 1, let. e, et 120, LPCC[^28].
+<sup>3</sup> Les prospectus de placements collectifs de capitaux ne doivent pas être vérifiés. Est réservée l’obligation d’obtenir une approbation pour les documents de placements collectifs étrangers au sens des art. 15, al. 1, let. e, et 120, LPCC[^33].
 
 ###### Art. 52 Organe de contrôle
 
@@ -675,7 +677,7 @@ La FINMA peut soustraire totalement ou partiellement aux dispositions du présen
 
 ###### Art. 53 Procédure et délais
 
-<sup>1</sup> La procédure de l’organe de contrôle est régie par la loi du 20 décembre 1968 sur la procédure administrative[^29].
+<sup>1</sup> La procédure de l’organe de contrôle est régie par la loi du 20 décembre 1968 sur la procédure administrative[^34].
 
 <sup>2</sup> L’organe de contrôle vérifie les prospectus dès leur réception.
 
@@ -704,7 +706,7 @@ L’organe de contrôle peut approuver un prospectus établi selon des dispositi
 
 <sup>1</sup> Après avoir été approuvés, les prospectus sont valables douze mois pour les offres au public ou pour les admissions à la négociation sur une plate-forme de négociation de valeurs mobilières de la même catégorie et du même émetteur.
 
-<sup>2</sup> Les prospectus concernant les titres de créance émis par une banque au sens de la LB[^30] ou une maison de titres au sens de la LEFin[^31] dans le cadre d’un programme d’offre sont valables jusqu’à ce qu’aucun des titres de créance concernés ne soit plus émis de manière continue ou répétée.
+<sup>2</sup> Les prospectus concernant les titres de créance émis par une banque au sens de la LB[^35] ou une maison de titres au sens de la LEFin[^36] dans le cadre d’un programme d’offre sont valables jusqu’à ce qu’aucun des titres de créance concernés ne soit plus émis de manière continue ou répétée.
 
 ###### Art. 56 Suppléments
 
@@ -722,7 +724,7 @@ L’organe de contrôle peut approuver un prospectus établi selon des dispositi
 
 <sup>1</sup> L’organe de contrôle perçoit pour ses décisions et prestations des émoluments qui couvrent les coûts de son activité.
 
-<sup>2</sup> Le Conseil fédéral fixe les émoluments. Il se fonde ce faisant sur l’art. 46*a* de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^32].
+<sup>2</sup> Le Conseil fédéral fixe les émoluments. Il se fonde ce faisant sur l’art. 46*a* de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^37].
 
 ## Chapitre 2 Feuille d’information de base pour instruments financiers
 
@@ -842,7 +844,7 @@ Le prospectus peut être publié:
 
 ###### Art. 69
 
-<sup>1</sup> Quiconque présente des indications inexactes, trompeuses ou non conformes aux exigences légales au moyen du prospectus, de la feuille d’information de base ou de communications semblables, sans agir avec la diligence requise, répond envers l’acquéreur d’un instrument financier du dommage ainsi causé.[^33]
+<sup>1</sup> Quiconque présente des indications inexactes, trompeuses ou non conformes aux exigences légales au moyen du prospectus, de la feuille d’information de base ou de communications semblables, sans agir avec la diligence requise, répond envers l’acquéreur d’un instrument financier du dommage ainsi causé.[^38]
 
 <sup>2</sup> La responsabilité concernant le résumé est limitée aux cas où les informations qui y figurent sont trompeuses, inexactes ou contradictoires par rapport aux autres parties du prospectus.
 
@@ -856,9 +858,9 @@ Le prospectus peut être publié:
 
 Les produits structurés ne peuvent être distribués, en Suisse ou à partir de la Suisse, à des clients privés sans relation de gestion de fortune ou de conseil en placement établie sur le long terme que s’ils sont émis, garantis ou assortis de sûretés équivalentes par:
 
-- a. une banque au sens de la LB[^34];
-- b. une assurance au sens de la LSA[^35];
-- c. une maison de titres au sens de la LEFin[^36];
+- a. une banque au sens de la LB[^39];
+- b. une assurance au sens de la LSA[^40];
+- c. une maison de titres au sens de la LEFin[^41];
 - d. un établissement étranger soumis à une surveillance prudentielle équivalente.
 
 <sup>2</sup>
@@ -867,7 +869,7 @@ L’émission, par des sociétés à but spécial, de produits structurés desti
 
 - a.
   que ces produits soient offerts par:
-  - 1. un intermédiaire financier au sens de la LB, de la LEFin et de la LPCC[^37],
+  - 1. un intermédiaire financier au sens de la LB, de la LEFin et de la LPCC[^42],
   - 2. une entreprise d’assurance au sens de la LSA,
   - 3. un établissement étranger soumis à une surveillance équivalente, et
 - b. que des sûretés satisfaisant aux exigences définies à l’al. 1 soient garanties.
@@ -878,7 +880,7 @@ L’émission, par des sociétés à but spécial, de produits structurés desti
 
 <sup>1</sup>
 
-Les banques au sens de la LB[^38] et les maisons de titres au sens de la LEFin[^39] ne peuvent constituer des portefeuilles collectifs internes de type contractuel aux fins de gérer en commun les avoirs de leurs clients que si elles satisfont aux conditions suivantes:
+Les banques au sens de la LB[^43] et les maisons de titres au sens de la LEFin[^44] ne peuvent constituer des portefeuilles collectifs internes de type contractuel aux fins de gérer en commun les avoirs de leurs clients que si elles satisfont aux conditions suivantes:
 
 - a. la participation des clients à un portefeuille collectif interne est subordonnée à l’établissement d’une relation de gestion de fortune ou de conseil en placement établie sur le long terme;
 - b. aucun certificat de part n’est émis;
@@ -945,13 +947,13 @@ Une demande de médiation est admissible en tout temps:
 
 <sup>1</sup> Le dépôt d’une demande de médiation auprès d’un organe de médiation n’exclut pas une action civile et n’empêche pas une telle action.
 
-<sup>2</sup> Au terme d’une procédure devant un organe de médiation, le demandeur peut renoncer unilatéralement à l’exécution de la procédure de conciliation au sens du code de procédure civile[^40].
+<sup>2</sup> Au terme d’une procédure devant un organe de médiation, le demandeur peut renoncer unilatéralement à l’exécution de la procédure de conciliation au sens du code de procédure civile[^45].
 
 <sup>3</sup> L’organe de médiation clôt la procédure dès qu’une autorité de conciliation, un tribunal, un tribunal arbitral ou une autorité administrative est saisi de l’affaire.
 
 ## Chapitre 2 Obligations des prestataires de services financiers
 
-###### Art. 77[^41] Obligation d’affiliation
+###### Art. 77[^46] Obligation d’affiliation
 
 Les prestataires de services financiers qui ne fournissent pas exclusivement des prestations à des clients institutionnels ou à des clients professionnels au sens de l’art. 4, al. 3 et 4 doivent être affiliés à un organe de médiation au plus tard au moment où ils commencent leur activité.
 
@@ -1067,7 +1069,7 @@ Est puni d’une amende de 500 000 francs au plus quiconque, intentionnellement:
 
 ###### Art. 92 Exceptions
 
-Les art. 89 à 91 ne s’appliquent ni aux assujettis au sens de l’art. 3 LFINMA[^42] ni aux personnes qui exercent une activité pour ceux-ci.
+Les art. 89 à 91 ne s’appliquent ni aux assujettis au sens de l’art. 3 LFINMA[^47] ni aux personnes qui exercent une activité pour ceux-ci.
 
 # Titre 8 Dispositions finales
 
@@ -1102,9 +1104,9 @@ Les prescriptions énoncées au titre 3 de la présente loi s’appliquent dans 
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur
 
-<sup>3</sup> La présente loi n’entre en vigueur qu’avec la LEFin[^43].
+<sup>3</sup> La présente loi n’entre en vigueur qu’avec la LEFin[^48].
 
-Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2020[^44]
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2020[^49]
 
 Annexe
 
@@ -1114,50 +1116,55 @@ Annexe
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-...[^45]
+...[^50]
 
 [^1]: RS 101
 [^2]: FF 2015 8101
 [^3]: RS 961.01
 [^4]: RS 831.40
 [^5]: RS 951.31
-[^6]: RS 958.1
-[^7]: RS 952.0
-[^8]: RS 954.1
-[^9]: RS 951.31
-[^10]: RS 961.01
-[^11]: RS 956.1
-[^12]: RS 956.1
-[^13]: Nouvelle teneur selon le ch. I 4 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er fév. 2021 (RO 2021 33; FF 2020 223).
-[^14]: RS 961.01
-[^15]: RS 311.0
-[^16]: RS 956.1
-[^17]: RS 172.010
-[^18]: RS 172.021
-[^19]: RS 958.1
-[^20]: RS 952.0
-[^21]: RS 954.1
-[^22]: RS 951.31
-[^23]: RS 954.1
-[^24]: RS 951.31
-[^25]: RS 951.31
-[^26]: RS 952.0
-[^27]: RS 954.1
-[^28]: RS 951.31
-[^29]: RS 172.021
-[^30]: RS 952.0
-[^31]: RS 954.1
-[^32]: RS 172.010
-[^33]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10)(FF 2018 …).
-[^34]: RS 952.0
-[^35]: RS 961.01
+[^6]: Nouvelle teneur selon le ch. I 4 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er août 2021 (RO 2021 33, 399; FF 2020 223).
+[^7]: RS 958.1
+[^8]: Nouvelle teneur selon le ch. I 4 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er août 2021 (RO 2021 33, 399; FF 2020 223).
+[^9]: RS 220
+[^10]: RS 952.0
+[^11]: RS 954.1
+[^12]: RS 951.31
+[^13]: RS 961.01
+[^14]: RS 956.1
+[^15]: RS 956.1
+[^16]: Nouvelle teneur selon le ch. I 4 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er fév. 2021 (RO 2021 33; FF 2020 223).
+[^17]: RS 961.01
+[^18]: RS 311.0
+[^19]: RS 956.1
+[^20]: RS 172.010
+[^21]: RS 172.021
+[^22]: RS 958.1
+[^23]: Nouvelle teneur selon le ch. I 4 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er août 2021 (RO 2021 33, 399; FF 2020 223).
+[^24]: Introduit par le ch. I 4 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er août 2021 (RO 2021 33, 399; FF 2020 223).
+[^25]: RS 952.0
+[^26]: RS 954.1
+[^27]: RS 951.31
+[^28]: RS 954.1
+[^29]: RS 951.31
+[^30]: RS 951.31
+[^31]: RS 952.0
+[^32]: RS 954.1
+[^33]: RS 951.31
+[^34]: RS 172.021
+[^35]: RS 952.0
 [^36]: RS 954.1
-[^37]: RS 951.31
-[^38]: RS 952.0
-[^39]: RS 954.1
-[^40]: RS 272
-[^41]: Nouvelle teneur selon le ch. I 4 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er fév. 2021 (RO 2021 33; FF 2020 223).
-[^42]: RS 956.1
-[^43]: RS 954.1
-[^44]: O du 6 nov. 2019 portant dernière mise en vigueur partielle de la loi fédérale sur les établissements financiers (RO 2019 4631).
-[^45]: Les mod. peuvent être consultées au RO 2019 4417.
+[^37]: RS 172.010
+[^38]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
+[^39]: RS 952.0
+[^40]: RS 961.01
+[^41]: RS 954.1
+[^42]: RS 951.31
+[^43]: RS 952.0
+[^44]: RS 954.1
+[^45]: RS 272
+[^46]: Nouvelle teneur selon le ch. I 4 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er fév. 2021 (RO 2021 33; FF 2020 223).
+[^47]: RS 956.1
+[^48]: RS 954.1
+[^49]: O du 6 nov. 2019 portant dernière mise en vigueur partielle de la loi fédérale sur les établissements financiers (RO 2019 4631).
+[^50]: Les mod. peuvent être consultées au RO 2019 4417.
