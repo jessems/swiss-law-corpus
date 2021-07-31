@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "815.123"
 title: "Verordnung über Massnahmen zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2021-06-26"
-source: "https://www.lexfind.ch/tolv/207616/de"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/207998/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32749"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über Massnahmen zur Bekämpfung der Covid-19-Epidemie (Covid-19 V)
-vom 04.11.2020 (Stand 26.06.2021)
+vom 04.11.2020 (Stand 01.08.2021)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 31 Absatz 1, Artikel 33, Artikel 40 Absatz 1 und 2, Artikel 58
@@ -354,10 +354,10 @@ Anordnung zusätzlicher Massnahmen
 1
 Für die Vorbereitung und Anordnung zusätzlicher Massnahmen gestützt auf
 Artikel 23 der Covid-19-Verordnung besondere Lage gelten die folgenden Zuständigkeiten: *
-a
+a*
 b
 
-das Kantonsarztamt, wenn zur Eindämmung der Epidemie die Massnahmen unverzüglich angeordnet werden müssen und diese örtlich begrenzt
+das Gesundheitsamt, wenn zur Eindämmung der Epidemie die Massnahmen unverzüglich angeordnet werden müssen und diese örtlich begrenzt
 sowie zeitlich befristet sind,
 der Regierungsrat in allen übrigen Fällen, auf Antrag der Gesundheits-,
 Sozial- und Integrationsdirektion.
@@ -373,11 +373,11 @@ Sicherstellung ausreichender Kapazitäten in Spitälern und Kliniken
 Für Anordnungen zur Sicherstellung ausreichender Kapazitäten in Spitälern
 und Kliniken für Covid-19-Patientinnen und -Patienten sowie für weitere medizinisch dringend angezeigte Untersuchungen und Behandlungen nach Artikel 25
 Absatz 1 und 2 der Covid-19-Verordnung 3 gelten die folgenden Zuständigkeiten:
-a
+a*
 
 b
 
-Das Spitalamt ist zuständig, einzelne Spitäler und Kliniken zu verpflichten,
+Das Gesundheitsamt ist zuständig, einzelne Spitäler und Kliniken zu verpflichten,
 1. ihre Kapazitäten im stationären Bereich zur Verfügung zu stellen
 oder auf Abruf bereitzuhalten, und
 2. medizinisch nicht dringend angezeigte Untersuchungen und Behandlungen zu beschränken oder einzustellen.
@@ -400,16 +400,16 @@ Widerruf einer erteilten Bewilligung oder den Erlass zusätzlicher Einschränkun
 
 Sie oder er ist dabei an die Beurteilung der epidemiologischen Lage, der notwendigen Kapazitäten für die erforderliche Identifizierung und Benachrichtigung ansteckungsverdächtiger Personen sowie der notwendigen Kapazitäten
 in der Gesundheitsversorgung durch die Gesundheits-, Sozial- und Integrationsdirektion gebunden (Art. 16 Abs. 2 Bst. a und b Covid-19-Verordnung besondere Lage). *
-3
-
-Bei Gesuchen um Erteilung einer Bewilligung zur Durchführung einer Grossveranstaltung mit internationalem Charakter sowie für deren Widerruf ist vor
-dem Entscheid die Zustimmung des Regierungsrates einzuholen. Die Regierungsstatthalterin oder der Regierungsstatthalter wendet sich in einem solchen
-Fall an die Gesundheits-, Sozial- und Integrationsdirektion, die dem Regierungsrat einen entsprechenden Antrag unterbreitet.
 
 9
 
 815.123
 
+3
+
+Bei Gesuchen um Erteilung einer Bewilligung zur Durchführung einer Grossveranstaltung mit internationalem Charakter sowie für deren Widerruf ist vor
+dem Entscheid die Zustimmung des Regierungsrates einzuholen. Die Regierungsstatthalterin oder der Regierungsstatthalter wendet sich in einem solchen
+Fall an die Gesundheits-, Sozial- und Integrationsdirektion, die dem Regierungsrat einen entsprechenden Antrag unterbreitet.
 4
 
 Die Gesuche sind bei der Standortgemeinde einzureichen und werden von
@@ -438,10 +438,17 @@ b
 c
 d
 
+1)
+
 den Erlass der Schutzkonzepte,
 die Umsetzung und Einhaltung der Schutzkonzepte,
 die Einhaltung der Maskentragpflicht,
 die Einhaltung weiterer rechtlicher Vorgaben zur Bekämpfung der Covid19-Epidemie.
+BSG 811.111
+
+815.123
+
+10
 
 Art. 22
 Umfang
@@ -452,14 +459,6 @@ nichts anderes vorsieht. *
 
 Die Gemeinden sprechen ihre Kontrolltätigkeit mit der Kantonspolizei und den
 weiteren Kontrollbehörden ab.
-1)
-
-BSG 811.111
-
-815.123
-
-10
-
 Art. 23
 Kontrolltätigkeit
 1
@@ -1305,6 +1304,8 @@ Beschluss
 24.06.2021
 24.06.2021
 24.06.2021
+30.06.2021
+30.06.2021
 
 16
 Inkrafttreten
@@ -1338,6 +1339,8 @@ Inkrafttreten
 26.06.2021
 26.06.2021
 26.06.2021
+01.08.2021
+01.08.2021
 
 Element
 Art. 16a
@@ -1370,6 +1373,8 @@ Art. 24a
 Art. 28 Abs. 2c
 Art. 28 Abs. 2d
 Art. 28 Abs. 2e
+Art. 19 Abs. 1, a
+Art. 20 Abs. 1, a
 
 Änderung
 aufgehoben
@@ -1402,6 +1407,8 @@ aufgehoben
 geändert
 aufgehoben
 eingefügt
+geändert
+geändert
 
 BAG-Fundstelle
 21-054
@@ -1434,6 +1441,8 @@ BAG-Fundstelle
 21-054
 21-054
 21-054
+21-057
+21-057
 
 17
 
@@ -1929,6 +1938,8 @@ Art. 18 Abs. 1
 Art. 18 Abs. 2
 Art. 18 Abs. 2
 Art. 19 Abs. 1
+Art. 19 Abs. 1, a
+Art. 20 Abs. 1, a
 Art. 20a
 Art. 20a
 Art. 20b
@@ -1942,8 +1953,6 @@ Art. 20c2
 Art. 20d
 Art. 20d
 Art. 20d Abs. 2
-Art. 20d1
-Art. 22 Abs. 1
 
 815.123
 Beschluss
@@ -1977,6 +1986,8 @@ Beschluss
 18.12.2020
 20.01.2021
 24.06.2021
+30.06.2021
+30.06.2021
 10.12.2020
 24.06.2021
 10.12.2020
@@ -1990,8 +2001,6 @@ Beschluss
 03.02.2021
 16.04.2021
 16.04.2021
-24.06.2021
-10.12.2020
 
 Inkrafttreten
 01.05.2021
@@ -2024,6 +2033,8 @@ Inkrafttreten
 19.12.2020
 21.01.2021
 26.06.2021
+01.08.2021
+01.08.2021
 11.12.2020
 26.06.2021
 11.12.2020
@@ -2037,8 +2048,6 @@ Inkrafttreten
 10.02.2021
 19.04.2021
 19.04.2021
-26.06.2021
-11.12.2020
 
 Änderung
 aufgehoben
@@ -2071,6 +2080,8 @@ geändert
 eingefügt
 aufgehoben
 geändert
+geändert
+geändert
 eingefügt
 aufgehoben
 eingefügt
@@ -2084,8 +2095,6 @@ eingefügt
 eingefügt
 Titel geändert
 eingefügt
-eingefügt
-geändert
 
 BAG-Fundstelle
 21-035
@@ -2118,6 +2127,8 @@ BAG-Fundstelle
 20-138
 21-004
 21-054
+21-057
+21-057
 20-134
 21-054
 20-134
@@ -2131,11 +2142,11 @@ BAG-Fundstelle
 21-010
 21-034
 21-034
-21-054
-20-134
 
 815.123
 Element
+Art. 20d1
+Art. 22 Abs. 1
 Art. 23 Abs. 1
 Art. 24a
 Art. 24a
@@ -2172,6 +2183,8 @@ Beschluss
 24.06.2021
 10.12.2020
 24.06.2021
+10.12.2020
+24.06.2021
 19.11.2020
 27.11.2020
 11.12.2020
@@ -2204,6 +2217,8 @@ Inkrafttreten
 26.06.2021
 11.12.2020
 26.06.2021
+11.12.2020
+26.06.2021
 20.11.2020
 30.11.2020
 12.12.2020
@@ -2233,6 +2248,8 @@ Inkrafttreten
 01.05.2021
 
 Änderung
+eingefügt
+geändert
 geändert
 eingefügt
 aufgehoben
@@ -2265,6 +2282,8 @@ eingefügt
 eingefügt
 
 BAG-Fundstelle
+21-054
+20-134
 21-054
 20-134
 21-054
