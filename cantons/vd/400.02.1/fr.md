@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "400.02.1"
 title: "RÈGLEMENT d'application de la loi du 7 juin 2011 sur l'enseignement obligatoire"
 lang: "fr"
-version: "2019-08-01"
-source: "https://www.lexfind.ch/tolv/206794/fr"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/209255/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24291"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.08.2019 jusqu'au 31.07.2021 (Actuelle)
-Document généré le : 04.06.2021
+Entrée en vigueur dès le 01.08.2021 (Actuelle)
+Document généré le : 05.10.2021
 
 RÈGLEMENT
 400.02.1
@@ -38,7 +38,7 @@ mettre en œuvre le présent règlement, dans la mesure où celui-ci n'en dispos
 
 obligatoire (ci-après : la DGEO) en application de la loi du 11 février 1970 sur l'organisation du Conseil
 d'Etat[C].
-[B] Voir organigramme de l'Etat de Vaud sur https://www.vd.ch/toutes-les-autorites/
+[B] Voir l'organigramme de l'Etat de Vaud
 [C] Loi du 11.02.1970 sur l'organisation du Conseil d’Etat (BLV 172.115)
 
 Art. 2
@@ -1535,7 +1535,7 @@ objectifs.
 
 Art. 84
 
-Moyennes de disciplines (LEO art. 109) 3
+Moyennes de disciplines (LEO art. 109) 3, 7
 
 1 La moyenne de chaque discipline se calcule tout au long de l'année, au demi-point, sur la base des
 
@@ -1547,60 +1547,101 @@ décision fait foi.
 Elle peut être constituée de plusieurs travaux ponctuels, conformément au dispositif prévu par le CGE.
 Sauf en 8ème année, les ECR sont prises en compte comme une épreuve significative dans chaque
 branche considérée.
-3 Les résultats obtenus en fin de 8ème année au sens de l'article 88, alinéa 1, lettre a) de la loi[A] sont
-
-calculés à la décimale.
-
-[A] Loi du 07.06.2011 sur l'enseignement obligatoire (BLV 400.02)
-
-Art. 85
-
-Groupes de disciplines (LEO art. 109) 3
-
-1 Dès la 6ème année, les décisions concernant le parcours de l'élève se fondent sur les résultats
-
-obtenus dans deux groupes de disciplines :
-a.
+3 Sont calculés à la décimale :
 
 3
+7
 
-le groupe I : français, mathématiques, allemand, géographie, histoire et sciences de la nature ; les
-trois dernières disciplines sont regroupées sous la dénomination connaissance de l'environnement ;
+a.
+
+en fin de 8ème année, les résultats obtenus au sens de l'article 88, alinéa 1, lettre a) de la loi ;
+
+b.
+
+en fin de 11ème ou de 12ème année, les résultats obtenus avant l'examen prévu à l'article 91, alinéa
+2, de la loi.
 
 Modifié par le règlement du 28.08.2013 entré en vigueur le 01.08.2013
+Modifié par le règlement du 26.05.2021 entré en vigueur le 01.08.2021
 
 22
 
+Art. 85
+
+Modalités de prise en compte des résultats (LEO art. 109) 3, 7
+
+1 Dès la 6ème année, les décisions concernant le parcours de l'élève se fondent sur les résultats
+
+obtenus, d'une part, dans l'ensemble constitué de toutes les disciplines de la grille horaire sujettes à
+évaluation et, d'autre part, dans un groupe restreint de disciplines.
+a.
+
+...
+
 b.
 
-le groupe II : arts visuels, musique et activités créatrices et manuelles.
+...
 
-2 Dès la 8ème année, elles se fondent sur les résultats obtenus dans trois groupes de disciplines :
+1bis En 6ème année, les décisions se fondent sur les résultats de l'élève :
 
 a.
 
-le groupe I : français, mathématiques, allemand et sciences de la nature ;
+d'une part, dans toutes les disciplines de la grille horaire sujettes à évaluation, soit en français,
+mathématiques, allemand, sciences de la nature, géographie, histoire, arts visuels, musique et
+activités créatrices et manuelles ; sciences de la nature, géographie et histoire sont regroupées sous
+la dénomination connaissance de l'environnement ;
 
 b.
 
-le groupe II : géographie, histoire et anglais, sous réserve de l'article 116 ;
+d'autre part, dans le groupe restreint, soit en français et mathématiques.
+
+2 En 8ème année, elles se fondent sur les résultats de l'élève :
+
+a.
+
+d'une part, dans toutes les disciplines de la grille horaire sujettes à évaluation, soit en français,
+mathématiques, allemand, anglais, sciences de la nature, géographie, histoire, arts visuels, musique
+et activités créatrices et manuelles ;
+
+b.
+
+d'autre part, dans le groupe restreint, soit en français, mathématiques et allemand.
 
 c.
 
-le groupe III : arts visuels, musique et activités créatrices et manuelles ou cuisine.
+...
 
-3 Dès la 9ème année, le groupe I décrit à l'alinéa 2 est complété par l'option ou les options suivies par
+3 Dès la 9ème année, elles se fondent sur les résultats de l'élève :
 
-l'élève.
+a.
 
-4 En 11ème année, le groupe II est complété par la citoyenneté.
-5 Le CGE indique le nombre de points que l'élève doit avoir obtenu dans chaque groupe de disciplines.
+d'une part, dans toutes les disciplines de la grille horaire sujettes à évaluation, soit en français,
+mathématiques, allemand, l'option ou les options suivies par l'élève, anglais, sciences de la nature,
+géographie, histoire, arts visuels, musique et activités créatrices et manuelles ou éducation
+nutritionnelle ;
 
-Ce nombre de points s'obtient par l'addition des moyennes de chaque discipline du groupe.
+b.
+
+d'autre part, dans le groupe restreint, soit en français, mathématiques allemand et l'option ou les
+options suivies par l'élève.
+
+4 ...
+5 Le CGE indique le nombre de points que l'élève doit avoir obtenu dans l'ensemble des disciplines et
+
+dans le groupe restreint. Ce nombre de points s'obtient par l'addition des moyennes de chaque
+discipline.
 
 6 Les résultats obtenus aux disciplines telles qu'éthique et cultures religieuses et citoyenneté sont pris
 
 en compte dans les résultats des disciplines auxquelles elles sont associées dans la grille horaire.
+
+3
+7
+
+Modifié par le règlement du 28.08.2013 entré en vigueur le 01.08.2013
+Modifié par le règlement du 26.05.2021 entré en vigueur le 01.08.2021
+
+23
 
 Art. 86
 
@@ -1613,12 +1654,12 @@ cas limites et des circonstances particulières.
 
 Art. 87
 
-Accès aux voies du degré secondaire (LEO art. 88) 1
+Accès aux voies du degré secondaire (LEO art. 88) 1, 7
 
 1 Pour accéder à la voie prégymnasiale, l'élève promu en 9ème année doit remplir les conditions fixées
 
-dans le CGE pour les disciplines des groupes I et II.
-
+dans le CGE, d'une part, dans l'ensemble constitué de toutes les disciplines de la grille horaire sujettes
+à évaluation et, d'autre part, dans le groupe restreint de disciplines, figurant à l'article 85, alinéa 2.
 2 L'élève qui ne remplit pas ces conditions est admis en voie générale où il est alors orienté dans les
 
 niveaux.
@@ -1642,12 +1683,6 @@ niveau 1 dans la discipline concernée.
 
 [A] Loi du 07.06.2011 sur l'enseignement obligatoire (BLV 400.02)
 
-1
-
-Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
-
-23
-
 Art. 89
 
 Obtention du certificat (LEO art. 91)
@@ -1668,6 +1703,14 @@ programme personnalisé.
 
 4 Le département peut proposer ou imposer tout ou partie de certaines épreuves.
 5 L'élève qui n'a pas obtenu des résultats suffisants reçoit une attestation de fin de scolarité.
+
+1
+7
+
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
+Modifié par le règlement du 26.05.2021 entré en vigueur le 01.08.2021
+
+24
 
 Art. 90
 
@@ -1715,8 +1758,6 @@ obtenir un certificat de la voie générale et, le cas échéant, accéder à un
 
 [J] Règlement des gymnases du 13.08.2008 (BLV 412.11.1)
 
-24
-
 Art. 93
 
 Accès à l'Ecole de maturité et à l'Ecole de culture générale et de commerce (LEO
@@ -1739,6 +1780,12 @@ le canton en cours de scolarité et qui doivent apprendre le français.
 2 La promotion, l'orientation dans les voies et dans les niveaux, le passage d'une voie ou d'un niveau à
 
 l'autre et la certification de ces élèves sont examinés cas par cas par le conseil de direction.
+
+5
+
+Modifié par le règlement du 22.03.2017 entré en vigueur le 01.08.2017
+
+25
 
 Art. 95
 
@@ -1779,13 +1826,6 @@ Epreuves cantonales de référence (LEO art. 113)
 elles portent, les modalités de passation et de correction, les critères et les barèmes d'évaluation, ainsi
 que les modalités de prise en compte des résultats sous réserve de l'article 88, alinéa 2 de la loi[A]. Tous
 les élèves concernés y sont soumis simultanément.
-
-5
-
-Modifié par le règlement du 22.03.2017 entré en vigueur le 01.08.2017
-
-25
-
 2 Les établissements sont chargés de la passation des épreuves, de leur correction et de la
 
 transmission des résultats au département, ainsi qu'aux élèves et à leurs parents.
@@ -1812,6 +1852,8 @@ formation est réglée par voie de convention.
 2 Il communique aux enseignants, sous une forme appropriée, les résultats des recherches utiles à
 
 leurs pratiques professionnelles.
+
+26
 
 Chapitre XI
 Art. 98
@@ -1850,12 +1892,6 @@ justifiées et des arrivées tardives, qu'elles soient imputables ou non aux par
 
 combler les lacunes dues à une absence de l'école.
 
-1
-
-Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
-
-26
-
 Art. 100
 
 Attitude des élèves (LEO art. 115) 1
@@ -1881,6 +1917,13 @@ Art. 102
 Alcool, tabac, drogue (LEO art. 115) 1
 
 1 Les élèves ne consomment ni alcool, ni stupéfiants ; ils ne fument pas.
+
+1
+
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
+
+27
+
 2 Le conseil de direction prend toute mesure utile pour que ces interdictions soient respectées par les
 
 élèves.
@@ -1912,9 +1955,6 @@ Comportements justifiant une sanction (LEO art. 118)
 1 Des sanctions disciplinaires peuvent être infligées pour toute infraction aux règles en vigueur,
 
 notamment en cas de :
-
-1
-
 a.
 
 oublis répétés ;
@@ -1934,10 +1974,6 @@ absences injustifiées ;
 e.
 
 tricherie ou plagiat ;
-
-Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
-
-27
 
 f.
 
@@ -1973,6 +2009,13 @@ Travaux supplémentaires (LEO art. 122)
 
 éducative. Ils sont en rapport avec les infractions commises et visent en principe leur réparation.
 2 Le conseil de direction décide les modalités de leur exécution.
+
+1
+
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
+
+28
+
 3 Les décisions portant sur les travaux supplémentaires sont sans recours.
 
 Art. 106
@@ -2013,8 +2056,6 @@ Renvoi (LEO art. 124)
 
 être dispensées à l'élève et s'assure de la poursuite de son instruction.
 
-28
-
 Art. 109
 
 Modalités relatives aux droits des parents (LEO art. 129)
@@ -2043,6 +2084,9 @@ interlocuteurs privilégiés.
 
 conformément aux dispositions de l'article 129. alinéa 6 de la loi[A]. Elles sont informées régulièrement
 des grandes orientations de l'école.
+
+29
+
 3 Les établissements tiennent à la disposition des parents la liste des associations locales et
 
 cantonales qui les représentent.
@@ -2076,8 +2120,6 @@ aux voyages d'études et d'engagement des accompagnants.
 
 l'enseignant dans ses tâches.
 
-29
-
 Art. 113
 
 Modalités de financement des courses d'école, camps et voyages d'études (LEO
@@ -2103,6 +2145,14 @@ Cette liste est publiée par le département au moins quinze jours avant la rent
 ressources didactiques complémentaires ou de fournitures spéciales dont ils peuvent avoir besoin
 pour leur enseignement.
 4 ...
+
+6
+1
+
+Modifié par le règlement du 20.03.2019 entré en vigueur le 01.08.2019
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
+
+30
 
 [A] Loi du 07.06.2011 sur l'enseignement obligatoire (BLV 400.02)
 
@@ -2132,14 +2182,6 @@ n'apparaît pas à la grille horaire et n'est pas prise en compte dans les condi
 2 Tant que l'enseignement de l'anglais n'a pas été introduit à la grille horaire des élèves
 
 de 7ème et 8ème années, cette discipline n'est pas prise en compte dans les conditions de promotion.
-
-6
-1
-
-Modifié par le règlement du 20.03.2019 entré en vigueur le 01.08.2019
-Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
-
-30
 
 Art. 117
 
