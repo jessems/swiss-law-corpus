@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/11/529_488_529"
 title: "Loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite (LP)"
 short: "LP"
 lang: "fr"
-version: "2020-10-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/11/529_488_529/20201020/fr/xml/fedlex-data-admin-ch-eli-cc-11-529_488_529-20201020-fr-xml-1.xml"
+version: "2021-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/11/529_488_529/20210801/fr/xml/fedlex-data-admin-ch-eli-cc-11-529_488_529-20210801-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur la poursuite pour dettes et la faillite
 
 (LP)**<sup>[^1]</sup>**
 
-du 11 avril 1889 (Etat le 20 octobre 2020)
+du 11 avril 1889 (Etat le 1<sup>er</sup> août 2021)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -2567,7 +2567,7 @@ Dans les délais fixés pour les créances de première et de deuxième classes,
 
 ###### Art. 223
 
-<sup>1</sup> L’office fait fermer et met sous scellés les magasins, dépôts de marchandises, ateliers, débits, etc., à moins que ces Établiissements ne puissent être administrés sous contrôle jusqu’à la première assemblée des créanciers.
+<sup>1</sup> L’office fait fermer et met sous scellés les magasins, dépôts de marchandises, ateliers, débits, etc., à moins que ces établissements ne puissent être administrés sous contrôle jusqu’à la première assemblée des créanciers.
 
 <sup>2</sup> Il prend sous sa garde l’argent comptant, les valeurs, livres de comptabilité, livres de ménage et actes de quelque importance.
 
@@ -2780,13 +2780,42 @@ Les dispositions des art. 8 à 11, 13, 14, al. 2, ch. 1, 2 et 4, ainsi que des a
 
 <sup>3</sup> Si la masse des créanciers revendique comme étant la propriété du failli des biens meubles qui se trouvent en possession ou en copossession d’un tiers, ou des immeubles qui sont inscrits au registre foncier au nom d’un tiers, elle doit ouvrir action contre le tiers.
 
+#### 3a. Restitution <br>de cryptoactifs
+
+###### Art. 242a[^443]
+
+<sup>1</sup> L’administration de la faillite rend une décision sur la restitution des cryptoactifs dont le failli a le pouvoir de disposer à l’ouverture de la faillite et qui sont revendiqués par un tiers.
+
+<sup>2</sup>
+
+La revendication est fondée lorsque le failli s’est engagé à les tenir en tout temps à la disposition du tiers et que ceux-ci:
+
+- a. sont attribués individuellement à ce tiers, ou
+- b. sont attribués à une communauté et que la part qui revient au tiers est clairement déterminée.
+
+<sup>3</sup> L’administration de la faillite impartit à celui dont elle conteste le droit un délai de 20 jours pour intenter son action au for de la faillite. Passé ce délai, la revendication du tiers est périmée.
+
+<sup>4</sup> Les frais de restitution sont à la charge du requérant. L’administration de la faillite peut exiger qu’il en fasse l’avance.
+
+#### 3b. Données: <br>accès <br>et restitution
+
+###### Art. 242b[^444]
+
+<sup>1</sup> Un tiers qui atteste un droit légal ou contractuel à des données dont la masse a le pouvoir de disposer peut exiger, selon le type de droit dont il dispose, d’accéder à ces données ou de les faire restituer par la masse qui a le pouvoir d’en disposer.
+
+<sup>2</sup> L’administration impartit à celui dont elle conteste le droit un délai de 20 jours pour intenter son action au for de la faillite. Les données ne doivent pas être détruites ni réalisées tant que la décision du juge n’est pas définitive.
+
+<sup>3</sup> Les frais d’accès aux données ou de leur restitution sont à la charge du requérant. L’administration de la faillite peut exiger qu’il en fasse l’avance.
+
+<sup>4</sup> Le droit d’accès prévu par les dispositions fédérales ou cantonales en matière de protection des données est réservé.
+
 #### 4. Encaissement des créances. Réalisation d’urgence
 
 ###### Art. 243
 
 <sup>1</sup> L’administration encaisse les créances liquides de la masse, au besoin par voie de poursuite.
 
-<sup>2</sup> Elle réalise sans retard les biens sujets à dépréciation rapide, dispendieux à conserver ou dont le dépôt occasionne des frais disproportionnés. Elle peut en outre ordonner la réalisation immédiate des valeurs et objets cotés en bourse ou sur le marché.[^443]
+<sup>2</sup> Elle réalise sans retard les biens sujets à dépréciation rapide, dispendieux à conserver ou dont le dépôt occasionne des frais disproportionnés. Elle peut en outre ordonner la réalisation immédiate des valeurs et objets cotés en bourse ou sur le marché.[^445]
 
 <sup>3</sup> Les autres biens ne sont réalisés qu’après la seconde assemblée des créanciers.
 
@@ -2806,15 +2835,15 @@ L’administration statue sur l’admission au passif; elle n’est pas liée pa
 
 ### C. Créances inscrites d’office
 
-###### Art. 246[^444]
+###### Art. 246[^446]
 
 Les créances inscrites au registre foncier sont admises avec l’intérêt courant, même si elles n’ont pas été produites.
 
 ### D. État de collocation
 
-#### 1. Établiissement
+#### 1. Établissement
 
-###### Art. 247[^445]
+###### Art. 247[^447]
 
 <sup>1</sup> Dans les 60 jours qui suivent l’expiration du délai pour les productions, l’administration dresse l’état de collocation conformément aux dispositions des art. 219 et 220.
 
@@ -2842,13 +2871,13 @@ L’état de collocation indique les créances qui ont été écartées et les m
 
 #### 4. Action en contestation de l’état de collocation
 
-###### Art. 250[^446]
+###### Art. 250[^448]
 
 <sup>1</sup> Le créancier qui conteste l’état de collocation parce que sa production a été écartée en tout ou en partie ou parce qu’elle n’a pas été colloquée au rang qu’il revendique intente action contre la masse devant le juge du for de la faillite, dans les 20 jours qui suivent la publication du dépôt de l’état de collocation.
 
 <sup>2</sup> S’il conteste une créance ou le rang auquel elle a été colloquée, il dirige l’action contre le créancier concerné. Si le juge déclare l’action fondée, le dividende afférent à cette créance est dévolu au demandeur jusqu’à concurrence de sa production, y compris les frais de procès. Le surplus éventuel est distribué conformément à l’état de collocation rectifié.
 
-<sup>3</sup> ...[^447]
+<sup>3</sup> ...[^449]
 
 #### 5. Productions tardives
 
@@ -2858,7 +2887,7 @@ L’état de collocation indique les créances qui ont été écartées et les m
 
 <sup>2</sup> Les frais occasionnés par le retard sont à la charge du créancier, lequel peut être astreint à en faire l’avance.
 
-<sup>3</sup> Il n’a pas droit aux répartitions provisoires effectuées avant sa production.[^448]
+<sup>3</sup> Il n’a pas droit aux répartitions provisoires effectuées avant sa production.[^450]
 
 <sup>4</sup> Si l’administration admet la production, elle procède à la rectification de la collocation et en avise les créanciers au moyen d’une publication.
 
@@ -2872,7 +2901,7 @@ L’état de collocation indique les créances qui ont été écartées et les m
 
 ###### Art. 252
 
-<sup>1</sup> Après le dépôt de l’état de collocation, l’administration convoque la deuxième assemblée des créanciers; y sont appelés ceux dont les créances n’ont pas encore été écartées de manière définitive. La convocation doit avoir lieu au moins 20 jours à l’avance.[^449]
+<sup>1</sup> Après le dépôt de l’état de collocation, l’administration convoque la deuxième assemblée des créanciers; y sont appelés ceux dont les créances n’ont pas encore été écartées de manière définitive. La convocation doit avoir lieu au moins 20 jours à l’avance.[^451]
 
 <sup>2</sup> S’il y a lieu de délibérer sur une demande de concordat, la convocation l’indique.
 
@@ -2888,19 +2917,19 @@ L’état de collocation indique les créances qui ont été écartées et les m
 
 #### 3. Absence de quorum
 
-###### Art. 254[^450]
+###### Art. 254[^452]
 
 Si le quorum n’est pas atteint, l’administration en prend acte et informe les créanciers présents de l’état de la masse. L’administration et la commission de surveillance restent en fonction jusqu’à la clôture de la liquidation.
 
 ### B. Assemblées ultérieures des créanciers
 
-###### Art. 255[^451]
+###### Art. 255[^453]
 
 De nouvelles assemblées peuvent être convoquées si le quart des créanciers ou la commission de surveillance le demandent ou si l’administration le juge nécessaire.
 
 ### C. Décisions proposées par circulaires
 
-###### Art. 255a[^452]
+###### Art. 255a[^454]
 
 <sup>1</sup> Lorsqu’il y a péril en la demeure ou que le quorum n’a pas été atteint dans l’une des assemblées des créanciers, l’administration peut leur soumettre des propositions par voie de circulaire. Une proposition est acceptée lorsque la majorité des créanciers l’a approuvée expressément ou tacitement dans le délai fixé.
 
@@ -2912,11 +2941,11 @@ De nouvelles assemblées peuvent être convoquées si le quart des créanciers o
 
 <sup>1</sup> Les biens appartenant à la masse sont réalisés par les soins de l’administration aux enchères publiques ou de gré à gré si les créanciers le jugent préférable.
 
-<sup>2</sup> Les biens sur lesquels il existe des droits de gage ne peuvent être réalisés de gré à gré qu’avec l’assentiment des créanciers gagistes.[^453]
+<sup>2</sup> Les biens sur lesquels il existe des droits de gage ne peuvent être réalisés de gré à gré qu’avec l’assentiment des créanciers gagistes.[^455]
 
-<sup>3</sup> Les biens de valeur élevée et les immeubles ne sont réalisés de gré à gré que si l’occasion a été donnée aux créanciers de formuler des offres supérieures.[^454]
+<sup>3</sup> Les biens de valeur élevée et les immeubles ne sont réalisés de gré à gré que si l’occasion a été donnée aux créanciers de formuler des offres supérieures.[^456]
 
-<sup>4</sup> Les prétentions fondées sur les art. 286 à 288 ne doivent ni faire l’objet d’enchères publiques ni être aliénées.[^455]
+<sup>4</sup> Les prétentions fondées sur les art. 286 à 288 ne doivent ni faire l’objet d’enchères publiques ni être aliénées.[^457]
 
 ### E. Enchères
 
@@ -2924,15 +2953,15 @@ De nouvelles assemblées peuvent être convoquées si le quart des créanciers o
 
 ###### Art. 257
 
-<sup>1</sup> La publication indique le lieu, le jour et l’heure des enchères.[^456]
+<sup>1</sup> La publication indique le lieu, le jour et l’heure des enchères.[^458]
 
-<sup>2</sup> S’il s’agit de réaliser des immeubles, la publication a lieu au moins un mois à l’avance et indique le jour à partir duquel les conditions d’enchères pourront être consultées à l’office.[^457]
+<sup>2</sup> S’il s’agit de réaliser des immeubles, la publication a lieu au moins un mois à l’avance et indique le jour à partir duquel les conditions d’enchères pourront être consultées à l’office.[^459]
 
 <sup>3</sup> Chaque créancier hypothécaire recevra un exemplaire de la publication et sera avisé en même temps du prix d’estimation.
 
 #### 2. Adjudication
 
-###### Art. 258[^458]
+###### Art. 258[^460]
 
 <sup>1</sup> Les biens mis aux enchères sont adjugés au plus offrant après trois criées.
 
@@ -2940,7 +2969,7 @@ De nouvelles assemblées peuvent être convoquées si le quart des créanciers o
 
 #### 3. Conditions d’enchères
 
-###### Art. 259[^459]
+###### Art. 259[^461]
 
 Les art. 128, 129, 132*a*, 134 à 137 et 143 s’appliquent par analogie aux conditions d’enchères. Les fonctions attribuées à l’office des poursuites sont exercées par l’administration de la faillite.
 
@@ -2948,23 +2977,23 @@ Les art. 128, 129, 132*a*, 134 à 137 et 143 s’appliquent par analogie aux con
 
 ###### Art. 260
 
-<sup>1</sup> Si l’ensemble des créanciers renonce à faire valoir une prétention, chacun d’eux peut en demander la cession à la masse.[^460]
+<sup>1</sup> Si l’ensemble des créanciers renonce à faire valoir une prétention, chacun d’eux peut en demander la cession à la masse.[^462]
 
 <sup>2</sup> Le produit, déduction faite des frais, sert à couvrir les créances des cessionnaires dans l’ordre de leur rang et l’excédent est versé à la masse.
 
-<sup>3</sup> Si l’ensemble des créanciers renonce à faire valoir une prétention et qu’aucun d’eux n’en demande la cession, cette prétention peut être réalisée conformément à l’art. 256.[^461]
+<sup>3</sup> Si l’ensemble des créanciers renonce à faire valoir une prétention et qu’aucun d’eux n’en demande la cession, cette prétention peut être réalisée conformément à l’art. 256.[^463]
 
 ## VI. Distribution des deniers
 
 ### A. Tableau de distribution et compte final
 
-###### Art. 261[^462]
+###### Art. 261[^464]
 
 Lorsque l’état de collocation est définitif et que l’administration est en possession du produit de la réalisation de tous les biens, elle dresse le tableau de distribution des deniers et établit le compte final.
 
 ### B. Frais de procédure
 
-###### Art. 262[^463]
+###### Art. 262[^465]
 
 <sup>1</sup> Les frais d’ouverture de la faillite, de liquidation et de prise d’inventaire sont couverts en premier lieu.
 
@@ -2996,31 +3025,31 @@ Lorsque l’état de collocation est définitif et que l’administration est en
 
 <sup>1</sup> En procédant à la distribution, l’administration remet à chaque créancier qui n’a pas été payé intégralement, un acte de défaut de biens pour le montant impayé. L’acte mentionne si le failli a reconnu ou contesté la créance. Dans le premier cas, il vaut comme reconnaissance de dette dans le sens de l’art. 82.
 
-<sup>2</sup> L’acte de défaut de biens permet de requérir le séquestre et il produit les effets juridiques mentionnés aux art. 149, al. 4, et 149*a*. Toutefois une nouvelle poursuite ne peut être requise sur la base de cet acte que si le débiteur revient à meilleure fortune. Sont également considérées comme meilleure fortune les valeurs dont le débiteur dispose économiquement.[^464]
+<sup>2</sup> L’acte de défaut de biens permet de requérir le séquestre et il produit les effets juridiques mentionnés aux art. 149, al. 4, et 149*a*. Toutefois une nouvelle poursuite ne peut être requise sur la base de cet acte que si le débiteur revient à meilleure fortune. Sont également considérées comme meilleure fortune les valeurs dont le débiteur dispose économiquement.[^466]
 
-<sup>3</sup> ...[^465]
+<sup>3</sup> ...[^467]
 
 #### 2. Constatation du retour à meilleure fortune
 
-###### Art. 265a[^466]
+###### Art. 265a[^468]
 
-<sup>1</sup> Si le débiteur fait opposition en contestant son retour à meilleure fortune, l’office soumet l’opposition au juge du for de la poursuite. Celui-ci statue après avoir entendu les parties; sa décision n’est sujette à aucun recours.[^467]
+<sup>1</sup> Si le débiteur fait opposition en contestant son retour à meilleure fortune, l’office soumet l’opposition au juge du for de la poursuite. Celui-ci statue après avoir entendu les parties; sa décision n’est sujette à aucun recours.[^469]
 
 <sup>2</sup> Le juge déclare l’opposition recevable si le débiteur expose l’état de ses revenus et de sa fortune et s’il rend vraisemblable qu’il n’est pas revenu à meilleure fortune.
 
 <sup>3</sup> Si le juge déclare l’opposition irrecevable, il détermine dans quelle mesure le débiteur est revenu à meilleure fortune (art. 265, al. 2). Le juge peut déclarer saisissables des biens appartenant à un tiers lorsque le débiteur en dispose économiquement et que le droit du tiers a été constitué par le débiteur dans l’intention reconnaissable par le tiers d’empêcher le retour à meilleure fortune.
 
-<sup>4</sup> Le débiteur et le créancier peuvent intenter une action en constatation du non retour ou du retour à meilleure fortune devant le juge du for de la poursuite dans les 20 jours à compter de la notification de la décision sur opposition.[^468]
+<sup>4</sup> Le débiteur et le créancier peuvent intenter une action en constatation du non retour ou du retour à meilleure fortune devant le juge du for de la poursuite dans les 20 jours à compter de la notification de la décision sur opposition.[^470]
 
 #### 3. Pas de déclaration de faillite à la demande du débiteur
 
-###### Art. 265b[^469]
+###### Art. 265b[^471]
 
 Si le débiteur s’oppose à une poursuite en alléguant le défaut de retour à meilleure fortune, il ne peut requérir lui-même sa faillite (art. 191) pendant la durée de cette poursuite.
 
 ### F. Répartitions provisoires
 
-###### Art. 266[^470]
+###### Art. 266[^472]
 
 <sup>1</sup> Il peut être procédé à des répartitions provisoires dès l’expiration du délai pour agir en contestation de l’état de collocation.
 
@@ -3028,7 +3057,7 @@ Si le débiteur s’oppose à une poursuite en alléguant le défaut de retour �
 
 ### G. Créances non produites
 
-###### Art. 267[^471]
+###### Art. 267[^473]
 
 Les créances dont les titulaires n’ont pas participé à la faillite sont soumises aux mêmes restrictions que celles pour lesquelles un acte de défaut de biens a été délivré.
 
@@ -3050,9 +3079,9 @@ Les créances dont les titulaires n’ont pas participé à la faillite sont sou
 
 ###### Art. 269
 
-<sup>1</sup> Lorsque, la faillite clôturée, l’on découvre des biens qui ont échappé à la liquidation, l’office en prend possession, les réalise et en distribue le produit sans autre formalité entre les créanciers perdants, suivant leur rang.[^472]
+<sup>1</sup> Lorsque, la faillite clôturée, l’on découvre des biens qui ont échappé à la liquidation, l’office en prend possession, les réalise et en distribue le produit sans autre formalité entre les créanciers perdants, suivant leur rang.[^474]
 
-<sup>2</sup> Il en est de même des dépôts qui deviennent disponibles ou qui n’ont pas été retirés dans les dix ans.[^473]
+<sup>2</sup> Il en est de même des dépôts qui deviennent disponibles ou qui n’ont pas été retirés dans les dix ans.[^475]
 
 <sup>3</sup> S’il s’agit d’un droit douteux, l’office en donne avis aux créanciers par publication ou par lettre et il est procédé conformément aux dispositions de l’art. 260.
 
@@ -3060,7 +3089,7 @@ Les créances dont les titulaires n’ont pas participé à la faillite sont sou
 
 ###### Art. 270
 
-<sup>1</sup> La faillite doit être liquidée dans le délai d’un an à compter de son ouverture.[^474]
+<sup>1</sup> La faillite doit être liquidée dans le délai d’un an à compter de son ouverture.[^476]
 
 <sup>2</sup> Au besoin, l’autorité de surveillance peut prolonger le délai.
 
@@ -3072,26 +3101,26 @@ Les créances dont les titulaires n’ont pas participé à la faillite sont sou
 
 <sup>1</sup>
 
-Le créancier d’une dette échue et non garantie par gage peut requérir le séquestre des biens du débiteur qui se trouvent en Suisse:[^475]
+Le créancier d’une dette échue et non garantie par gage peut requérir le séquestre des biens du débiteur qui se trouvent en Suisse:[^477]
 
 - 1. lorsque le débiteur n’a pas de domicile fixe;
-- 2.[^476] lorsque le débiteur, dans l’intention de se soustraire à ses obligations, fait disparaître ses biens, s’enfuit ou prépare sa fuite;
-- 3.[^477] lorsque le débiteur est de passage ou rentre dans la catégorie des personnes qui fréquentent les foires et les marchés, si la créance est immédiatement exigible en raison de sa nature;
-- 4.[^478] lorsque le débiteur n’habite pas en Suisse et qu’il n’y a pas d’autre cas de séquestre, pour autant que la créance ait un lien suffisant avec la Suisse ou qu’elle se fonde sur une reconnaissance de dette au sens de l’art. 82, al. 1;
+- 2.[^478] lorsque le débiteur, dans l’intention de se soustraire à ses obligations, fait disparaître ses biens, s’enfuit ou prépare sa fuite;
+- 3.[^479] lorsque le débiteur est de passage ou rentre dans la catégorie des personnes qui fréquentent les foires et les marchés, si la créance est immédiatement exigible en raison de sa nature;
+- 4.[^480] lorsque le débiteur n’habite pas en Suisse et qu’il n’y a pas d’autre cas de séquestre, pour autant que la créance ait un lien suffisant avec la Suisse ou qu’elle se fonde sur une reconnaissance de dette au sens de l’art. 82, al. 1;
 - 5. lorsque le créancier possède contre le débiteur un acte de défaut de biens provisoire ou définitif;
-- 6.[^479] lorsque le créancier possède contre le débiteur un titre de mainlevée définitive.
+- 6.[^481] lorsque le créancier possède contre le débiteur un titre de mainlevée définitive.
 
 <sup>2</sup> Dans les cas énoncés aux ch. 1 et 2, le séquestre peut être requis pour une dette non échue; il rend la créance exigible à l’égard du débiteur.
 
-<sup>3</sup> Dans les cas énoncés à l’al. 1, ch. 6, qui concernent un jugement rendu dans un État étranger auquel s’applique la Convention du 30 octobre 2007 concernant la compétence judiciaire, la reconnaissance et l’exécution des décisions en matière civile et commerciale[^480], le juge statue aussi sur la constatation de la force exécutoire.[^481]
+<sup>3</sup> Dans les cas énoncés à l’al. 1, ch. 6, qui concernent un jugement rendu dans un État étranger auquel s’applique la Convention du 30 octobre 2007 concernant la compétence judiciaire, la reconnaissance et l’exécution des décisions en matière civile et commerciale[^482], le juge statue aussi sur la constatation de la force exécutoire.[^483]
 
 ## B. Autorisation de séquestre
 
-###### Art. 272[^482]
+###### Art. 272[^484]
 
 <sup>1</sup>
 
-Le séquestre est autorisé par le juge du for de la poursuiteou par le juge du lieu où se trouvent les biens, à condition que le créancier rende vraisemblable:[^483]
+Le séquestre est autorisé par le juge du for de la poursuiteou par le juge du lieu où se trouvent les biens, à condition que le créancier rende vraisemblable:[^485]
 
 - 1. que sa créance existe;
 - 2. qu’on est en présence d’un cas de séquestre;
@@ -3101,7 +3130,7 @@ Le séquestre est autorisé par le juge du for de la poursuiteou par le juge du 
 
 ## C. Responsabilité en cas de séquestre injustifié
 
-###### Art. 273[^484]
+###### Art. 273[^486]
 
 <sup>1</sup> Le créancier répond du dommage qu’un séquestre injustifié peut causer tant au débiteur qu’aux tiers. Le juge peut l’astreindre à fournir des sûretés.
 
@@ -3111,7 +3140,7 @@ Le séquestre est autorisé par le juge du for de la poursuiteou par le juge du 
 
 ###### Art. 274
 
-<sup>1</sup> Le juge charge le préposé ou un autre fonctionnaire ou employé de l’exécution du séquestre et lui remet à cet effet une ordonnance de séquestre.[^485]
+<sup>1</sup> Le juge charge le préposé ou un autre fonctionnaire ou employé de l’exécution du séquestre et lui remet à cet effet une ordonnance de séquestre.[^487]
 
 <sup>2</sup>
 
@@ -3125,7 +3154,7 @@ Cette ordonnance énonce:
 
 ## E. Exécution du séquestre
 
-###### Art. 275[^486]
+###### Art. 275[^488]
 
 Les art. 91 à 109 relatifs à la saisie s’appliquent par analogie à l’exécution du séquestre.
 
@@ -3135,35 +3164,35 @@ Les art. 91 à 109 relatifs à la saisie s’appliquent par analogie à l’exé
 
 <sup>1</sup> Il est dressé procès-verbal du séquestre au pied de l’ordonnance. Le procès-verbal contient la désignation des objets et de leur valeur. Il est transmis immédiatement à l’office des poursuites.
 
-<sup>2</sup> L’office des poursuites en notifie immédiatement une copie au créancier et au débiteur et informe les tiers dont les droits sont touchés par le séquestre.[^487]
+<sup>2</sup> L’office des poursuites en notifie immédiatement une copie au créancier et au débiteur et informe les tiers dont les droits sont touchés par le séquestre.[^489]
 
 ## G. Sûretés à fournir par le débiteur
 
-###### Art. 277[^488]
+###### Art. 277[^490]
 
 Les biens séquestrés sont laissés à la libre disposition du débiteur à charge de les présenter en nature ou en valeur en cas de saisie ou de déclaration de faillite et de fournir à cet effet des sûretés. Celles-ci doivent être fournies par dépôt, par cautionnement solidaire ou par une autre sûreté équivalente.
 
 ## H. Opposition à l’ordonnance de séquestre
 
-###### Art. 278[^489]
+###### Art. 278[^491]
 
 <sup>1</sup> Celui dont les droits sont touchés par un séquestre peut former opposition auprès du juge dans les dix jours à compter de celui où il en a eu connaissance.
 
 <sup>2</sup> Le juge entend les parties et statue sans retard.
 
-<sup>3</sup> La décision sur opposition peut faire l’objet d’un recours au sens du CPC[^490]. Les parties peuvent alléguer des faits nouveaux.
+<sup>3</sup> La décision sur opposition peut faire l’objet d’un recours au sens du CPC[^492]. Les parties peuvent alléguer des faits nouveaux.
 
 <sup>4</sup> L’opposition et le recours n’empêchent pas le séquestre de produire ses effets.
 
 ## I. Validation du séquestre
 
-###### Art. 279[^491]
+###### Art. 279[^493]
 
 <sup>1</sup> Le créancier qui a fait opérer un séquestre sans poursuite ou action préalable doit requérir la poursuite ou intenter action dans les dix jours à compter de la réception du procès-verbal.
 
-<sup>2</sup> Si le débiteur forme opposition, le créancier doit requérir la mainlevée de celle-ci ou intenter action en reconnaissance de la dette dans les dix jours à compter de la date à laquelle le double du commandement de payer lui a été notifié. Si la requête de mainlevée est rejetée, le créancier doit intenter action dans les dix jours à compter de la notification de cette décision.[^492]
+<sup>2</sup> Si le débiteur forme opposition, le créancier doit requérir la mainlevée de celle-ci ou intenter action en reconnaissance de la dette dans les dix jours à compter de la date à laquelle le double du commandement de payer lui a été notifié. Si la requête de mainlevée est rejetée, le créancier doit intenter action dans les dix jours à compter de la notification de cette décision.[^494]
 
-<sup>3</sup> Si le débiteur n’a pas formé opposition, le créancier doit requérir la continuation de la poursuite dans les vingt jours à compter de la date à laquelle le double du commandement de payer lui a été notifié. Si l’opposition a été écartée, le délai commence à courir à l’entrée en force de la décision écartant l’opposition. La poursuite est continuée par voie de saisie ou de faillite, suivant la qualité du débiteur.[^493]
+<sup>3</sup> Si le débiteur n’a pas formé opposition, le créancier doit requérir la continuation de la poursuite dans les vingt jours à compter de la date à laquelle le double du commandement de payer lui a été notifié. Si l’opposition a été écartée, le délai commence à courir à l’entrée en force de la décision écartant l’opposition. La poursuite est continuée par voie de saisie ou de faillite, suivant la qualité du débiteur.[^495]
 
 <sup>4</sup> Si le créancier a intenté l’action en reconnaissance de dette sans poursuite préalable, il doit requérir la poursuite dans les dix jours à compter de la notification du jugement.
 
@@ -3172,11 +3201,11 @@ Les biens séquestrés sont laissés à la libre disposition du débiteur à cha
 Les délais prévus par le présent article ne courent pas:
 
 - 1. pendant la procédure d’opposition ni pendant la procédure de recours contre la décision sur opposition;
-- 2. pendant la procédure de constatation de la force exécutoire relevant de la Convention du 30 octobre 2007 concernant la compétence judiciaire, la reconnaissance et l’exécution des décisions en matière civile et commerciale[^494] ni pendant la procédure de recours contre la constatation de la force exécutoire.[^495]
+- 2. pendant la procédure de constatation de la force exécutoire relevant de la Convention du 30 octobre 2007 concernant la compétence judiciaire, la reconnaissance et l’exécution des décisions en matière civile et commerciale[^496] ni pendant la procédure de recours contre la constatation de la force exécutoire.[^497]
 
 ## K. Caducité du séquestre
 
-###### Art. 280[^496]
+###### Art. 280[^498]
 
 Les effets du séquestre cessent lorsque le créancier:
 
@@ -3190,19 +3219,19 @@ Les effets du séquestre cessent lorsque le créancier:
 
 <sup>1</sup> Lorsque les objets séquestrés viennent à être saisis par un autre créancier avant que le séquestrant ne soit dans les délais pour opérer la saisie, ce dernier participe de plein droit à la saisie à titre provisoire.
 
-<sup>2</sup> Les frais du séquestre sont prélevés sur le produit de la réalisation.[^497]
+<sup>2</sup> Les frais du séquestre sont prélevés sur le produit de la réalisation.[^499]
 
 <sup>3</sup> Le séquestre ne crée pas d’autres droits de préférence.
 
 # Titre neuvième: Dispositions particulières sur les loyers et fermages
 
-###### Art. 282[^498]
+###### Art. 282[^500]
 
 ## Prise d’inventaire pour sauvegarde des droits de rétention
 
 ###### Art. 283
 
-<sup>1</sup> Le bailleur de locaux commerciaux peut requérir l’office, même sans poursuite préalable, de le protéger provisoirement dans son droit de rétention (art. 268 et s. et 299*c* CO[^499]).[^500]
+<sup>1</sup> Le bailleur de locaux commerciaux peut requérir l’office, même sans poursuite préalable, de le protéger provisoirement dans son droit de rétention (art. 268 et s. et 299*c* CO[^501]).[^502]
 
 <sup>2</sup> Il peut aussi, s’il y a péril en la demeure, requérir l’assistance de la force publique ou des autorités communales.
 
@@ -3212,15 +3241,15 @@ Les effets du séquestre cessent lorsque le créancier:
 
 ###### Art. 284
 
-Les objets emportés clandestinement ou avec violence peuvent être réintégrés avec l’assistance de la force publique, dans les dix jours de leur déplacement. Sont réservés les droits des tiers de bonne foi. Le juge tranche en cas de contestation.[^501]
+Les objets emportés clandestinement ou avec violence peuvent être réintégrés avec l’assistance de la force publique, dans les dix jours de leur déplacement. Sont réservés les droits des tiers de bonne foi. Le juge tranche en cas de contestation.[^503]
 
-# Titre neuvième<sup>bis</sup>:[^502] Dispositions particulières sur les relations de trust
+# Titre neuvième<sup>bis</sup>:[^504] Dispositions particulières sur les relations de trust
 
 ## A. Poursuite pour dettes du patrimoine d’un trust
 
 ###### Art. 284a
 
-<sup>1</sup> Lorsque le patrimoine d’un trust au sens du chap. 9*a* LDIP[^503] répond d’une dette, la poursuite doit être dirigée contre un trustee en qualité de représentant du trust.
+<sup>1</sup> Lorsque le patrimoine d’un trust au sens du chap. 9*a* LDIP[^505] répond d’une dette, la poursuite doit être dirigée contre un trustee en qualité de représentant du trust.
 
 <sup>2</sup> Le for de la poursuite est le siège du trust selon l’art. 21, al. 3, LDIP. Lorsque le lieu de l’administration désigné n’est pas en Suisse, le trust est poursuivi dans le lieu où il est administré en fait.
 
@@ -3232,11 +3261,11 @@ Les objets emportés clandestinement ou avec violence peuvent être réintégré
 
 Dans la faillite d’un trustee, le patrimoine du trust est distrait de la masse en faillite après déduction des créances du trustee contre ce patrimoine.
 
-# Titre dixième: Révocation[^504]
+# Titre dixième: Révocation[^506]
 
-## A. Principes[^505]
+## A. Principes[^507]
 
-###### Art. 285[^506]
+###### Art. 285[^508]
 
 <sup>1</sup> La révocation a pour but de soumettre à l’exécution forcée les biens qui lui ont été soustraits par suite d’un acte mentionné aux art. 286 à 288.
 
@@ -3247,7 +3276,7 @@ Peut demander la révocation:
 - 1. tout créancier porteur d’un acte de défaut de biens provisoire ou définitif après saisie;
 - 2. l’administration de la faillite ou tout créancier, individuellement, dans les cas visés aux art. 260 et 269, al. 3.
 
-<sup>3</sup> Ne sont pas révocables les actes juridiques qui ont été accomplis durant un sursis concordataire, dans la mesure où ils ont été avalisés par un juge du concordat ou par une commission des créanciers (art. 295*a*).[^507]
+<sup>3</sup> Ne sont pas révocables les actes juridiques qui ont été accomplis durant un sursis concordataire, dans la mesure où ils ont été avalisés par un juge du concordat ou par une commission des créanciers (art. 295*a*).[^509]
 
 ## B. Différents cas
 
@@ -3255,16 +3284,16 @@ Peut demander la révocation:
 
 ###### Art. 286
 
-<sup>1</sup> Toute donation et toute disposition à titre gratuit, à l’exception des cadeaux usuels, sont révocables si elles ont été faites par le débiteur dans l’année qui précède la saisie ou la déclaration de faillite.[^508]
+<sup>1</sup> Toute donation et toute disposition à titre gratuit, à l’exception des cadeaux usuels, sont révocables si elles ont été faites par le débiteur dans l’année qui précède la saisie ou la déclaration de faillite.[^510]
 
 <sup>2</sup>
 
 Sont assimilés aux donations:
 
 - 1. les actes par lesquels le débiteur a accepté un prix notablement inférieur à la valeur de sa prestation;
-- 2.[^509] les actes par lesquels le débiteur a constitué en sa faveur ou en faveur d’un tiers une rente viagère, un entretien viager, un usufruit ou un droit d’habitation.
+- 2.[^511] les actes par lesquels le débiteur a constitué en sa faveur ou en faveur d’un tiers une rente viagère, un entretien viager, un usufruit ou un droit d’habitation.
 
-<sup>3</sup> En cas de révocation d’un acte accompli en faveur d’une personne proche du débiteur, il incombe à cette personne d’établir qu’il n’y a pas disproportion entre la prestation et la contre-prestation. Par personne proche, on entend également les sociétés constituant un groupe.[^510]
+<sup>3</sup> En cas de révocation d’un acte accompli en faveur d’une personne proche du débiteur, il incombe à cette personne d’établir qu’il n’y a pas disproportion entre la prestation et la contre-prestation. Par personne proche, on entend également les sociétés constituant un groupe.[^512]
 
 ### 2. Surendettement
 
@@ -3272,32 +3301,32 @@ Sont assimilés aux donations:
 
 <sup>1</sup>
 
-Les actes suivants sont révocables lorsqu’ils ont été accomplis par un débiteur surendetté dans l’année qui précède la saisie ou l’ouverture de la faillite:[^511]
+Les actes suivants sont révocables lorsqu’ils ont été accomplis par un débiteur surendetté dans l’année qui précède la saisie ou l’ouverture de la faillite:[^513]
 
-- 1.[^512] toute constitution de sûretés pour une dette existante que le débiteur ne s’était pas auparavant engagé à garantir;
+- 1.[^514] toute constitution de sûretés pour une dette existante que le débiteur ne s’était pas auparavant engagé à garantir;
 - 2. tout paiement opéré autrement qu’en numéraire ou valeurs usuelles;
 - 3. tout paiement de dette non échue.
 
-<sup>2</sup> La révocation est exclue lorsque celui qui a profité de l’acte établit qu’il ne connaissait pas ni ne devait connaître le surendettement du débiteur.[^513]
+<sup>2</sup> La révocation est exclue lorsque celui qui a profité de l’acte établit qu’il ne connaissait pas ni ne devait connaître le surendettement du débiteur.[^515]
 
 <sup>3</sup>
 
 La révocation est en particulier exclue lorsque des valeurs mobilières, des titres intermédiés ou d’autres instruments financiers négociés sur un marché représentatif sont remis en sûreté et que le débiteur remplit une des conditions suivantes:
 
 - 1. il s’était engagé à compléter la sûreté en cas de modification de la valeur de la sûreté ou de la dette garantie;
-- 2. le droit de remplacer la sûreté par une sûreté de même valeur lui avait été octroyé.[^514]
+- 2. le droit de remplacer la sûreté par une sûreté de même valeur lui avait été octroyé.[^516]
 
 ### 3. Dol
 
-###### Art. 288[^515]
+###### Art. 288[^517]
 
 <sup>1</sup> Sont enfin révocables tous actes faits par le débiteur dans les cinq ans qui précèdent la saisie ou la déclaration de faillite dans l’intention reconnaissable par l’autre partie de porter préjudice à ses créanciers ou de favoriser certains créanciers au détriment des autres.
 
-<sup>2</sup> En cas de révocation d’un acte accompli en faveur d’une personne proche du débiteur, il incombe à cette personne d’établir qu’elle ne pouvait pas reconnaître l’intention de porter préjudice. Par personne proche on entend également les sociétés constituant un groupe.[^516]
+<sup>2</sup> En cas de révocation d’un acte accompli en faveur d’une personne proche du débiteur, il incombe à cette personne d’établir qu’elle ne pouvait pas reconnaître l’intention de porter préjudice. Par personne proche on entend également les sociétés constituant un groupe.[^518]
 
 ### 4. Calcul des délais
 
-###### Art. 288a[^517]
+###### Art. 288a[^519]
 
 N’entrent pas dans le calcul des délais prévus aux art. 286 à 288:
 
@@ -3309,13 +3338,13 @@ N’entrent pas dans le calcul des délais prévus aux art. 286 à 288:
 
 ### 1. For
 
-###### Art. 289[^518]
+###### Art. 289[^520]
 
 L’action révocatoire est intentée au domicile du défendeur. Si le défendeur n’a pas de domicile en Suisse, l’action peut être intentée au for de la saisie ou de la faillite.
 
 ### 2. Qualité pour défendre
 
-###### Art. 290[^519]
+###### Art. 290[^521]
 
 L’action révocatoire est intentée contre les personnes qui ont traité avec le débiteur ou qui ont bénéficié d’avantages de sa part, contre leurs héritiers ou leurs autres successeurs à titre universel et contre les tiers de mauvaise foi. Elle ne porte pas atteinte aux droits des tiers de bonne foi.
 
@@ -3325,13 +3354,13 @@ L’action révocatoire est intentée contre les personnes qui ont traité avec 
 
 <sup>1</sup> Celui qui a profité d’un acte nul est tenu à restitution. Ce qu’il a versé lui est restitué, en tant que la chose se trouve encore en mains du débiteur ou que celui-ci en est enrichi. Le surplus ne peut être réclamé au débiteur qu’à titre de créance.
 
-<sup>2</sup> Le créancier qui a restitué ce qui lui a été payé en vertu d’un acte révocable rentre dans ses droits.[^520]
+<sup>2</sup> Le créancier qui a restitué ce qui lui a été payé en vertu d’un acte révocable rentre dans ses droits.[^522]
 
 <sup>3</sup> Le donataire de bonne foi n’est tenu à restitution que pour le montant dont il se trouve enrichi.
 
 ## E. Prescription
 
-###### Art. 292[^521]
+###### Art. 292[^523]
 
 <sup>1</sup>
 
@@ -3341,15 +3370,15 @@ Le droit d’intenter l’action révocatoire se prescrit:
 - 2. par trois ans à compter de l’ouverture de la faillite (art. 285, al. 2, ch. 2);
 - 3. par trois ans à compter de l’homologation du concordat par abandon d’actifs.
 
-<sup>2</sup> En cas de reconnaissance d’une décision de faillite rendue à l’étranger, le temps écoulé entre la demande de reconnaissance et la publication de la décision au sens de l’art. 169 LDIP[^522] n’entre pas dans le calcul du délai.
+<sup>2</sup> En cas de reconnaissance d’une décision de faillite rendue à l’étranger, le temps écoulé entre la demande de reconnaissance et la publication de la décision au sens de l’art. 169 LDIP[^524] n’entre pas dans le calcul du délai.
 
-# Titre onzième:[^523] Procédure concordataire
+# Titre onzième:[^525] Procédure concordataire
 
 ## I. Sursis concordataire
 
 ### A. Introduction
 
-###### Art. 293[^524]
+###### Art. 293[^526]
 
 La procédure concordataire est introduite par:
 
@@ -3361,17 +3390,17 @@ La procédure concordataire est introduite par:
 
 #### 1. Octroi
 
-###### Art. 293a[^525]
+###### Art. 293a[^527]
 
 <sup>1</sup> Le juge du concordat accorde sans délai un sursis provisoire et arrête d’office les mesures propres à préserver le patrimoine du débiteur. Sur requête, il peut prolonger le sursis provisoire.
 
-<sup>2</sup> La durée du sursis provisoire ne peut dépasser quatre mois. Lorsque la situation le justifie, le sursis provisoire peut, sur requête du com-missaire ou, si aucun commissaire n’est désigné, du débiteur, être prolongé de quatre mois au plus.[^526]
+<sup>2</sup> La durée du sursis provisoire ne peut dépasser quatre mois. Lorsque la situation le justifie, le sursis provisoire peut, sur requête du com-missaire ou, si aucun commissaire n’est désigné, du débiteur, être prolongé de quatre mois au plus.[^528]
 
 <sup>3</sup> Le juge du concordat prononce d’office la faillite s’il n’existe manifestement aucune perspective d’assainissement ou d’homologation d’un concordat.
 
 #### 2. Commissaire provisoire
 
-###### Art. 293b[^527]
+###### Art. 293b[^529]
 
 <sup>1</sup> Le juge du concordat charge un ou plusieurs commissaires provisoires d’analyser de manière approfondie les perspectives d’assainissement ou d’homologation d’un concordat. L’art. 295 est applicable par analogie.
 
@@ -3379,7 +3408,7 @@ La procédure concordataire est introduite par:
 
 #### 3. Effets du sursis provisoire
 
-###### Art. 293c[^528]
+###### Art. 293c[^530]
 
 <sup>1</sup> Le sursis provisoire produit les mêmes effets que le sursis définitif.
 
@@ -3394,7 +3423,7 @@ Dans les cas où cela se justifie, il est possible de renoncer à rendre public 
 
 #### 4. Voies de recours
 
-###### Art. 293d[^529]
+###### Art. 293d[^531]
 
 L’octroi du sursis provisoire et la désignation d’un commissaire provisoire ne peuvent pas faire l’objet d’un recours.
 
@@ -3402,7 +3431,7 @@ L’octroi du sursis provisoire et la désignation d’un commissaire provisoire
 
 #### 1. Audience et décision
 
-###### Art. 294[^530]
+###### Art. 294[^532]
 
 <sup>1</sup> Si, durant le sursis provisoire, des perspectives d’assainissement ou d’homologation d’un concordat apparaissent, le juge du concordat octroie définitivement un sursis de quatre à six mois; il statue d’office avant l’expiration du sursis provisoire.
 
@@ -3412,7 +3441,7 @@ L’octroi du sursis provisoire et la désignation d’un commissaire provisoire
 
 #### 2. Commissaire
 
-###### Art. 295[^531]
+###### Art. 295[^533]
 
 <sup>1</sup> Le juge du concordat nomme un ou plusieurs commissaires.
 
@@ -3429,7 +3458,7 @@ Le commissaire exerce notamment les tâches suivantes:
 
 #### 3. Commission des créanciers
 
-###### Art. 295a[^532]
+###### Art. 295a[^534]
 
 <sup>1</sup> Lorsque les circonstances l’exigent, le juge du concordat institue une commission des créanciers; les diverses catégories de créanciers doivent y être équitablement représentées.
 
@@ -3439,7 +3468,7 @@ Le commissaire exerce notamment les tâches suivantes:
 
 #### 4. Prolongation du sursis
 
-###### Art. 295b[^533]
+###### Art. 295b[^535]
 
 <sup>1</sup> Sur demande du commissaire, le sursis peut être prolongé jusqu’à douze mois et, dans les cas particulièrement complexes, jusqu’à 24 mois.
 
@@ -3449,31 +3478,31 @@ Le commissaire exerce notamment les tâches suivantes:
 
 #### 5. Recours
 
-###### Art. 295c[^534]
+###### Art. 295c[^536]
 
-<sup>1</sup> Le débiteur et les créanciers peuvent attaquer la décision du juge du concordat par la voie du recours, conformément au CPC[^535].
+<sup>1</sup> Le débiteur et les créanciers peuvent attaquer la décision du juge du concordat par la voie du recours, conformément au CPC[^537].
 
 <sup>2</sup> L’effet suspensif ne peut être accordé à un recours dirigé contre la décision d’octroyer le sursis concordataire.
 
 #### 6. Publication
 
-###### Art. 296[^536]
+###### Art. 296[^538]
 
 Le sursis est rendu public par le juge du concordat et communiqué sans délai à l’office des poursuites, au registre du commerce et au registre foncier. Le sursis concordataire est mentionné au registre foncier au plus tard deux jours après son octroi.
 
 #### 7. Annulation
 
-###### Art. 296a[^537]
+###### Art. 296a[^539]
 
 <sup>1</sup> Si l’assainissement intervient avant l’expiration du sursis concordataire, le juge du concordat annule le sursis d’office. L’art. 296 est applicable par analogie.
 
 <sup>2</sup> Le juge cite le débiteur et, le cas échéant, le créancier requérant à comparaître à une audience. Le commissaire fait rapport oralement ou par écrit. Le juge peut entendre d’autres créanciers.
 
-<sup>3</sup> La décision annulant le sursis peut être attaquée par la voie du recours, conformément au CPC[^538].
+<sup>3</sup> La décision annulant le sursis peut être attaquée par la voie du recours, conformément au CPC[^540].
 
 #### 8. Ouverture de la faillite
 
-###### Art. 296b[^539]
+###### Art. 296b[^541]
 
 La faillite est prononcée d’office avant l’expiration du sursis dans les cas suivants:
 
@@ -3485,7 +3514,7 @@ La faillite est prononcée d’office avant l’expiration du sursis dans les ca
 
 #### 1. Sur les droits des créanciers
 
-###### Art. 297[^540]
+###### Art. 297[^542]
 
 <sup>1</sup> Aucune poursuite ne peut être exercée contre le débiteur pendant la durée du sursis, sauf s’il s’agit d’une poursuite en réalisation de gage en raison de créances garanties par gage immobilier; un tel gage ne peut toutefois en aucun cas être réalisé.
 
@@ -3507,13 +3536,13 @@ La faillite est prononcée d’office avant l’expiration du sursis dans les ca
 
 #### 2. Sur les contrats de durée conclus par le débiteur
 
-###### Art. 297a[^541]
+###### Art. 297a[^543]
 
 Avec l’assentiment du commissaire, le débiteur peut dénoncer en tout temps, pour un terme à sa convenance, un contrat de durée, pour autant que le but de l’assainissement soit impossible à atteindre sans une telle dénonciation; il doit indemniser l’autre partie contractante. L’indemnité vaut créance concordataire. Les dispositions particulières sur la résiliation des contrats de travail sont réservées.
 
 #### 3. Sur les droits du débiteur
 
-###### Art. 298[^542]
+###### Art. 298[^544]
 
 <sup>1</sup> Le débiteur peut poursuivre son activité sous la surveillance du commissaire. Le juge du concordat peut cependant prescrire que certains actes ne pourront être valablement accomplis qu’avec le concours du commissaire, ou autoriser le commissaire à poursuivre l’activité de l’entreprise à la place du débiteur.
 
@@ -3523,9 +3552,9 @@ Avec l’assentiment du commissaire, le débiteur peut dénoncer en tout temps, 
 
 <sup>4</sup> Si le débiteur contrevient à cette disposition ou aux injonctions du commissaire, le juge du concordat peut, sur le rapport de celui-ci, retirer au débiteur le pouvoir de disposer de ses biens ou ouvrir d’office la faillite.
 
-### E. Procédure concordataire[^543]
+### E. Procédure concordataire[^545]
 
-#### 1. Inventaire et estimation des gages[^544]
+#### 1. Inventaire et estimation des gages[^546]
 
 ###### Art. 299
 
@@ -3539,7 +3568,7 @@ Avec l’assentiment du commissaire, le débiteur peut dénoncer en tout temps, 
 
 ###### Art. 300
 
-<sup>1</sup> Le commissaire invite les créanciers au moyen d’une publication (art. 35 et 296) à lui indiquer leurs créances dans le délai d’un mois, sous peine d’être exclus des délibérations relatives au concordat. Il adresse par pli simple un exemplaire de la publication à tous les créanciers connus.[^545]
+<sup>1</sup> Le commissaire invite les créanciers au moyen d’une publication (art. 35 et 296) à lui indiquer leurs créances dans le délai d’un mois, sous peine d’être exclus des délibérations relatives au concordat. Il adresse par pli simple un exemplaire de la publication à tous les créanciers connus.[^547]
 
 <sup>2</sup> Le commissaire invite le débiteur à se prononcer sur les créances produites.
 
@@ -3549,13 +3578,13 @@ Avec l’assentiment du commissaire, le débiteur peut dénoncer en tout temps, 
 
 <sup>1</sup> Lorsque le projet de concordat a été établi, le commissaire convoque par publication l’assemblée des créanciers, et les avise qu’ils peuvent prendre connaissance des pièces pendant les vingt jours qui précèdent l’assemblée. Celle-ci ne peut avoir lieu qu’un mois au plus tôt après la publication.
 
-<sup>2</sup> Le commissaire adresse par pli simple un exemplaire de la publication à tous les créanciers connus.[^546]
+<sup>2</sup> Le commissaire adresse par pli simple un exemplaire de la publication à tous les créanciers connus.[^548]
 
 ###### Art. 301a à 301d
 
 Abrogés
 
-### F. Assemblée des créanciers[^547]
+### F. Assemblée des créanciers[^549]
 
 ###### Art. 302
 
@@ -3567,17 +3596,17 @@ Abrogés
 
 <sup>4</sup> *Abrogé*
 
-### G. Droits contre les coobligés[^548]
+### G. Droits contre les coobligés[^550]
 
 ###### Art. 303
 
 <sup>1</sup> Le créancier qui n’a pas adhéré au concordat conserve tous ses droits contre les coobligés, cautions et garants du débiteur (art. 216).
 
-<sup>2</sup> Il en est de même de celui qui adhère, pourvu qu’il les ait informés, au moins dix jours à l’avance, du jour et du lieu de l’assemblée, en leur offrant de leur céder ses droits contre paiement (art. 114, 147, 501 CO[^549]).
+<sup>2</sup> Il en est de même de celui qui adhère, pourvu qu’il les ait informés, au moins dix jours à l’avance, du jour et du lieu de l’assemblée, en leur offrant de leur céder ses droits contre paiement (art. 114, 147, 501 CO[^551]).
 
 <sup>3</sup> Le créancier peut aussi, sans préjudice à son recours, les autoriser à assister eux-mêmes aux délibérations et s’en remettre à leur décision.
 
-### H. Rapport du commissaire; publication de l’audience d’homologation[^550]
+### H. Rapport du commissaire; publication de l’audience d’homologation[^552]
 
 ###### Art. 304
 
@@ -3598,17 +3627,17 @@ Abrogés
 Le concordat est accepté lorsque, jusqu’à la décision d’homologation, y ont adhéré:
 
 - a. soit la majorité des créanciers représentant au moins les deux tiers des créances à recouvrer;
-- b. soit le quart des créanciers représentant au moins les trois quarts des créances à recouvrer.[^551]
+- b. soit le quart des créanciers représentant au moins les trois quarts des créances à recouvrer.[^553]
 
-<sup>2</sup> Les créanciers privilégiés et le conjoint ou le partenaire enregistré du débiteur ne sont comptés ni à raison de leur personne ni à raison de leurs créances. Les créances garanties par gage ne comptent que pour le montant réputé non garanti suivant l’estimation du commissaire.[^552]
+<sup>2</sup> Les créanciers privilégiés et le conjoint ou le partenaire enregistré du débiteur ne sont comptés ni à raison de leur personne ni à raison de leurs créances. Les créances garanties par gage ne comptent que pour le montant réputé non garanti suivant l’estimation du commissaire.[^554]
 
-<sup>3</sup> Le juge du concordat[^553] décide si et dans quelle mesure les créances contestées ou subordonnées à une condition suspensive ou à un terme incertain doivent être comptées; le tout sous réserve des jugements qui pourront intervenir ultérieurement.[^554]
+<sup>3</sup> Le juge du concordat[^555] décide si et dans quelle mesure les créances contestées ou subordonnées à une condition suspensive ou à un terme incertain doivent être comptées; le tout sous réserve des jugements qui pourront intervenir ultérieurement.[^556]
 
 ### B. Homologation
 
 #### 1. Conditions
 
-###### Art. 306[^555]
+###### Art. 306[^557]
 
 <sup>1</sup>
 
@@ -3640,15 +3669,15 @@ L’homologation est soumise aux conditions ci-après:
 
 #### 3. Recours
 
-###### Art. 307[^556]
+###### Art. 307[^558]
 
-<sup>1</sup> Le jugement portant sur l’homologation peut être attaqué par la voie du recours, conformément au CPC[^557].
+<sup>1</sup> Le jugement portant sur l’homologation peut être attaqué par la voie du recours, conformément au CPC[^559].
 
 <sup>2</sup> Le recours a effet suspensif pour autant que l’instance de recours n’en dispose pas autrement.
 
 #### 4. Communication et publication du jugement
 
-###### Art. 308[^558]
+###### Art. 308[^560]
 
 <sup>1</sup>
 
@@ -3663,7 +3692,7 @@ Dès que le jugement portant sur l’homologation devient exécutoire:
 
 #### 1. Refus de l’homologation
 
-###### Art. 309[^559]
+###### Art. 309[^561]
 
 Lorsque le concordat n’est pas homologué, le juge du concordat prononce la faillite d’office.
 
@@ -3671,7 +3700,7 @@ Lorsque le concordat n’est pas homologué, le juge du concordat prononce la fa
 
 ##### a. Force obligatoire
 
-###### Art. 310[^560]
+###### Art. 310[^562]
 
 <sup>1</sup> Le concordat homologué a force obligatoire pour tous les créanciers dont les créances sont nées avant l’octroi du sursis, ou pendant le sursis sans l’approbation du commissaire (créances concordataires). Sont exceptées les créances garanties par un gage immobilier en tant qu’elles sont couvertes par le gage.
 
@@ -3687,13 +3716,13 @@ L’homologation du concordat éteint toutes les poursuites intentées à l’en
 
 ###### Art. 312
 
-Est nulle de plein droit toute promesse faite par le débiteur à l’un de ses créanciers en sus des stipulations du concordat (art. 20 CO[^561]).
+Est nulle de plein droit toute promesse faite par le débiteur à l’un de ses créanciers en sus des stipulations du concordat (art. 20 CO[^563]).
 
 ### D. Révocation du concordat
 
 ###### Art. 313
 
-<sup>1</sup> Tout créancier peut demander la révocation d’un concordat entaché de mauvaise foi (art. 20, 28, 29 CO[^562]).
+<sup>1</sup> Tout créancier peut demander la révocation d’un concordat entaché de mauvaise foi (art. 20, 28, 29 CO[^564]).
 
 <sup>2</sup> Les art. 307 à 309 sont applicables par analogie.
 
@@ -3705,7 +3734,7 @@ Est nulle de plein droit toute promesse faite par le débiteur à l’un de ses 
 
 <sup>1</sup> Le concordat indique dans quelle mesure les créanciers renoncent à leurs créances, comment le débiteur exécutera ses obligations et, au besoin, les sûretés qu’il fournira.
 
-<sup>1bis</sup> Le dividende concordataire peut se composer, en tout ou partie, de droits de participation ou de droits sociaux que le créancier peut exercer à l’égard de la société débitrice ou d’une société reprenante.[^563]
+<sup>1bis</sup> Le dividende concordataire peut se composer, en tout ou partie, de droits de participation ou de droits sociaux que le créancier peut exercer à l’égard de la société débitrice ou d’une société reprenante.[^565]
 
 <sup>2</sup> Le commissaire ou un tiers peut être chargé de prendre les mesures de surveillance, de gestion et de liquidation nécessaires pour assurer l’exécution du concordat.
 
@@ -3721,7 +3750,7 @@ Est nulle de plein droit toute promesse faite par le débiteur à l’un de ses 
 
 ###### Art. 316
 
-<sup>1</sup> Pareillement, tout créancier peut demander la révocation d’un concordat entaché de mauvaise foi.[^564]
+<sup>1</sup> Pareillement, tout créancier peut demander la révocation d’un concordat entaché de mauvaise foi.[^566]
 
 <sup>2</sup> L’art. 307 s’applique par analogie.
 
@@ -3746,9 +3775,9 @@ Le concordat doit contenir des dispositions sur:
 - 1. la renonciation des créanciers à la part de la créance qui n’est pas couverte par le produit de la liquidation des biens, ou par le prix du transfert de ces biens à un tiers ou la réglementation précise des droits réservés à ce sujet;
 - 2. la désignation des liquidateurs et le nombre des membres de la commission des créanciers, ainsi que la délimitation de leurs attributions;
 - 3. le mode de liquidation des biens, en tant qu’il n’est pas réglé par la loi, ainsi que le mode et les garanties d’exécution de la cession si les biens sont cédés à un tiers;
-- 4. les organes autres que les feuilles officielles dans lesquels les publications destinées aux créanciers doivent être faites.[^565]
+- 4. les organes autres que les feuilles officielles dans lesquels les publications destinées aux créanciers doivent être faites.[^567]
 
-<sup>1bis</sup> Le dividende concordataire peut se composer, en tout ou partie, de droits de participation ou de droits sociaux que le créancier peut exercer à l’égard de la société débitrice ou d’une société reprenante.[^566]
+<sup>1bis</sup> Le dividende concordataire peut se composer, en tout ou partie, de droits de participation ou de droits sociaux que le créancier peut exercer à l’égard de la société débitrice ou d’une société reprenante.[^568]
 
 <sup>2</sup> Lorsque le concordat ne porte pas sur la totalité des biens du débiteur, il indiquera exactement toutes les distinctions nécessaires.
 
@@ -3804,7 +3833,7 @@ Sauf dans le cas où les biens sont transférés à un tiers, les immeubles grev
 
 <sup>1</sup> Les créanciers nantis de gages mobiliers ne sont pas tenus de les remettre aux liquidateurs. Sauf disposition contraire du concordat qui comporte un sursis, ils peuvent réaliser leurs gages, au moment qui leur paraît opportun, soit par la voie de la poursuite en réalisation de gage, soit, si l’acte constitutif de gage les y autorise, par le moyen d’une vente de gré à gré ou par une vente en bourse.
 
-<sup>2</sup> S’il est pourtant dans l’intérêt de la masse qu’un gage soit réalisé, les liquidateurs peuvent impartir au créancier gagiste un délai de six mois au moins pour procéder à la réalisation. Ils somment simultanément, sous menace des peines prévues par la loi (art. 324, ch. 4, CP[^567]), le créancier gagiste qui n’agit pas dans ce délai de leur remettre le gage et l’avise qu’à défaut et sauf excuse suffisante, il sera déchu de son droit de préférence.
+<sup>2</sup> S’il est pourtant dans l’intérêt de la masse qu’un gage soit réalisé, les liquidateurs peuvent impartir au créancier gagiste un délai de six mois au moins pour procéder à la réalisation. Ils somment simultanément, sous menace des peines prévues par la loi (art. 324, ch. 4, CP[^569]), le créancier gagiste qui n’agit pas dans ce délai de leur remettre le gage et l’avise qu’à défaut et sauf excuse suffisante, il sera déchu de son droit de préférence.
 
 #### 4. Cession de prétentions aux créanciers
 
@@ -3858,7 +3887,7 @@ Avec le tableau de distribution définitif, les liquidateurs déposeront un comp
 
 <sup>1</sup> Les actes juridiques accomplis par le débiteur avant l’homologation du concordat sont sujets à révocation, conformément aux principes établis aux art. 285 à 292.
 
-<sup>2</sup> L’octroi du sursis concordataire est déterminant, en lieu et place de la saisie ou de l’ouverture de la faillite, pour le calcul des délais selon les art. 286 à 288.[^568]
+<sup>2</sup> L’octroi du sursis concordataire est déterminant, en lieu et place de la saisie ou de l’ouverture de la faillite, pour le calcul des délais selon les art. 286 à 288.[^570]
 
 <sup>3</sup> Dans la mesure où elles permettent d’écarter des créances en tout ou en partie, les prétentions révocatoires de la masse doivent être opposées par voie d’exception aux créances par les liquidateurs.
 
@@ -3866,7 +3895,7 @@ Avec le tableau de distribution définitif, les liquidateurs déposeront un comp
 
 ###### Art. 332
 
-<sup>1</sup> Le débiteur ou un créancier peut proposer un concordat. L’administration de la faillite le soumet avec son préavis aux créanciers, qui en délibèrent lors de leur seconde assemblée au plus tôt.[^569]
+<sup>1</sup> Le débiteur ou un créancier peut proposer un concordat. L’administration de la faillite le soumet avec son préavis aux créanciers, qui en délibèrent lors de leur seconde assemblée au plus tôt.[^571]
 
 <sup>2</sup> Les art. 302 à 307 et 310 à 331 s’appliquent par analogie. L’administration remplit les fonctions attribuées au commissaire. La réalisation est suspendue jusqu’à ce que le juge du concordat ait statué sur l’homologation.
 
@@ -3892,7 +3921,7 @@ Avec le tableau de distribution définitif, les liquidateurs déposeront un comp
 
 <sup>3</sup> Aucune poursuite ne peut être exercée contre le débiteur pendant la durée du sursis, sauf pour les contributions périodiques au titre de l’entretien et des aliments découlant du droit de la famille. Les délais prévus pour les art. 88, 93, al. 2, 116 et 154 sont suspendus.
 
-<sup>4</sup> La décision du juge est communiquée aux créanciers; l’art. 294, al. 3 et 4,[^570] s’applique par analogie.
+<sup>4</sup> La décision du juge est communiquée aux créanciers; l’art. 294, al. 3 et 4,[^572] s’applique par analogie.
 
 ### 3. Fonctions du commissaire
 
@@ -3910,7 +3939,7 @@ Avec le tableau de distribution définitif, les liquidateurs déposeront un comp
 
 En cas de procédure concordataire subséquente, la durée du sursis selon les art. 333 et suivants est imputée sur celle du sursis concordataire.
 
-# Titre douzième:[^571] Sursis extraordinaire
+# Titre douzième:[^573] Sursis extraordinaire
 
 ## A. Application
 
@@ -3944,15 +3973,15 @@ Dans des circonstances extraordinaires, particulièrement en cas de crise écono
 
 <sup>4</sup> Le juge du concordat statue à bref délai. Il peut, en accordant le sursis, imposer au débiteur le versement d’un ou plusieurs acomptes.
 
-### 3. Recours<sup>[^572]</sup>
+### 3. Recours<sup>[^574]</sup>
 
 ###### Art. 340
 
-<sup>1</sup> Le débiteur et chacun des créanciers peuvent attaquer la décision par la voie du recours au sens du CPC[^573].[^574]
+<sup>1</sup> Le débiteur et chacun des créanciers peuvent attaquer la décision par la voie du recours au sens du CPC[^575].[^576]
 
 <sup>2</sup> Le débiteur et les créanciers qui étaient présents ou représentés devant la première instance sont cités aux débats de l’instance supérieure.
 
-<sup>3</sup> Le sursis extraordinaire accordé en première instance déploie ses effets jusqu’à la décision définitive de l’instance de recours.[^575]
+<sup>3</sup> Le sursis extraordinaire accordé en première instance déploie ses effets jusqu’à la décision définitive de l’instance de recours.[^577]
 
 ### 4. Mesures de sûreté
 
@@ -3976,7 +4005,7 @@ La décision accordant le sursis est communiquée à l’office des poursuites e
 
 <sup>1</sup> Pendant la durée du sursis, des poursuites peuvent être exercées contre le débiteur et continuées jusqu’à la saisie ou à la commination de faillite. Les salaires saisis sont aussi encaissés pendant le sursis. Il en est de même pour les loyers et fermages, en tant qu’ils sont compris dans la garantie réelle en vertu d’une poursuite requise avant ou pendant le sursis. En revanche, aucune suite ne peut être donnée à une réquisition de vente ou à une réquisition de faillite.
 
-<sup>2</sup> Les délais prévus aux art. 116, 154, 166, 188, 219, 286, 287 et 288 sont prolongés de la durée du sursis. Il en va de même de la garantie réelle pour les intérêts des créances garanties par gage immobilier (art. 818, al. 1, ch. 3, CC[^576]).
+<sup>2</sup> Les délais prévus aux art. 116, 154, 166, 188, 219, 286, 287 et 288 sont prolongés de la durée du sursis. Il en va de même de la garantie réelle pour les intérêts des créances garanties par gage immobilier (art. 818, al. 1, ch. 3, CC[^578]).
 
 ### 2. Sur le pouvoir de disposition du débiteur
 
@@ -4028,7 +4057,7 @@ Le juge du concordat doit prononcer la révocation du sursis à la demande d’u
 - 2. lorsqu’il contrevient aux instructions du commissaire, lèse les intérêts légitimes des créanciers ou favorise certains d’entre eux au détriment d’autres;
 - 3. lorsqu’un créancier apporte la preuve que les indications données au juge du concordat par le débiteur sont fausses ou que le débiteur est en mesure de remplir toutes ses obligations.
 
-<sup>2</sup> Le débiteur est entendu ou invité à formuler ses observations par écrit. Le juge du concordat ainsi que l’instance de recours statuent au vu du dossier après avoir pris, le cas échéant, des informations complémentaires.[^577] La révocation est publiée dans les mêmes conditions que l’octroi du sursis.
+<sup>2</sup> Le débiteur est entendu ou invité à formuler ses observations par écrit. Le juge du concordat ainsi que l’instance de recours statuent au vu du dossier après avoir pris, le cas échéant, des informations complémentaires.[^579] La révocation est publiée dans les mêmes conditions que l’octroi du sursis.
 
 <sup>3</sup> Si le sursis est révoqué en application des ch. 2 ou 3 ci-dessus, il ne peut être accordé ni sursis concordataire ni nouveau sursis extraordinaire.
 
@@ -4042,9 +4071,9 @@ Le juge du concordat doit prononcer la révocation du sursis à la demande d’u
 
 <sup>3</sup> Le débiteur qui a retiré sa demande de sursis extraordinaire ou dont la demande a été rejetée ne peut pas présenter de nouvelle requête avant six mois.
 
-###### Art. 350[^578]
+###### Art. 350[^580]
 
-# Titre treizième:[^579] Dispositions finales
+# Titre treizième:[^581] Dispositions finales
 
 ## A. Entrée en vigueur
 
@@ -4060,9 +4089,9 @@ Le juge du concordat doit prononcer la révocation du sursis à la demande d’u
 
 ###### Art. 352
 
-Le Conseil fédéral est chargé, conformément aux dispositions de la loi fédérale du 17 juin 1874[^580] concernant les votations populaires sur les lois et arrêtés fédéraux, de publier la présente loi.
+Le Conseil fédéral est chargé, conformément aux dispositions de la loi fédérale du 17 juin 1874[^582] concernant les votations populaires sur les lois et arrêtés fédéraux, de publier la présente loi.
 
-# Dispositions finales de la modification du 16 décembre 1994[^581]
+# Dispositions finales de la modification du 16 décembre 1994[^583]
 
 ## A. Dispositions d’exécution
 
@@ -4082,7 +4111,7 @@ Le Conseil fédéral, le Tribunal fédéral et les cantons édictent les disposi
 
 <sup>4</sup> La créance privilégiée de la femme est colloquée dans une classe spéciale, située entre la deuxième et la troisième classe, dans les cas suivants:
 
-- a. lorsque les époux continuent à vivre sous le régime de l’union des biens ou sous le régime externe de la communauté de biens selon les art. 211 et 224 CC[^582] dans sa teneur de 1907;
+- a. lorsque les époux continuent à vivre sous le régime de l’union des biens ou sous le régime externe de la communauté de biens selon les art. 211 et 224 CC[^584] dans sa teneur de 1907;
 - b. lorsque les époux vivent sous le régime de la participation aux acquêts selon l’art. 9*c* du tit. fin. CC dans sa teneur de 1984.
 
 <sup>5</sup> La prescription des créances constatées par des actes de défaut de biens délivrés avant l’entrée en vigueur de la présente loi commence à courir dès l’entrée en vigueur de celle-ci.
@@ -4099,23 +4128,23 @@ La présente loi est sujette au référendum facultatif.
 
 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-# Disposition finale de la modification du 24 mars 2000[^583]
+# Disposition finale de la modification du 24 mars 2000[^585]
 
 Les privilèges prévus par l’ancien droit (art. 146 et 219) s’appliquent aux faillites prononcées, aux saisies exécutées et aux sursis concordataires octroyés avant l’entrée en vigueur de la présente loi.
 
-# Disposition finale de la modification du 19 décembre 2003[^584]
+# Disposition finale de la modification du 19 décembre 2003[^586]
 
 Les privilèges prévus par l’ancien droit s’appliquent aux faillites prononcées, aux saisies exécutées et aux sursis concordataires octroyés avant l’entrée en vigueur de la présente modification.
 
-# Disposition finale de la modification du 17 juin 2005[^585] [^586]
+# Disposition finale de la modification du 17 juin 2005[^587] [^588]
 
 Les ordonnances d’exécution du Tribunal fédéral qui ne dérogent pas matériellement au nouveau droit restent en vigueur jusqu’à leur abrogation ou leur modification par le Conseil fédéral.
 
-# Disposition transitoire de la modification du 18 juin 2010[^587]
+# Disposition transitoire de la modification du 18 juin 2010[^589]
 
 Les privilèges prévus par l’ancien droit s’appliquent aux faillites prononcées, aux saisies exécutées et aux sursis concordataires octroyés avant l’entrée en vigueur de la présente modification.
 
-# Disposition transitoire de la modification du 21 juin 2013[^588]
+# Disposition transitoire de la modification du 21 juin 2013[^590]
 
 La procédure concordataire est régie par le droit antérieur lorsque la requête de sursis a été déposée avant l’entrée en vigueur de la modification du 21 juin 2013.
 
@@ -4561,149 +4590,151 @@ La procédure concordataire est régie par le droit antérieur lorsque la requê
 [^440]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
 [^441]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
 [^442]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
-[^443]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
-[^444]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
+[^443]: Introduit par le ch. I 2 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er août 2021 (RO 2021 33, 399; FF 2020 223).
+[^444]: Introduit par le ch. I 2 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er août 2021 (RO 2021 33, 399; FF 2020 223).
 [^445]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
 [^446]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
-[^447]: Abrogé par l’annexe 1 ch. II 17 du CPC du 19 déc. 2008, avec effet au 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
+[^447]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
 [^448]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
-[^449]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
+[^449]: Abrogé par l’annexe 1 ch. II 17 du CPC du 19 déc. 2008, avec effet au 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
 [^450]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
 [^451]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
-[^452]: Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
+[^452]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
 [^453]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
 [^454]: Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
-[^455]: Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
-[^456]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
-[^457]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
+[^455]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
+[^456]: Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
+[^457]: Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
 [^458]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
 [^459]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
 [^460]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
-[^461]: Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
+[^461]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
 [^462]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
-[^463]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
+[^463]: Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
 [^464]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
-[^465]: Abrogé par le ch. I de la LF du 16 déc. 1994 avec effet au 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
-[^466]: Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
-[^467]: Nouvelle teneur selon l’annexe 1 ch. II 17 du CPC du 19 déc. 2008, en vigueur depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
-[^468]: Nouvelle teneur selon l’annexe 1 ch. II 17 du CPC du 19 déc. 2008, en vigueur depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
-[^469]: Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
-[^470]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
-[^471]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
+[^465]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
+[^466]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
+[^467]: Abrogé par le ch. I de la LF du 16 déc. 1994 avec effet au 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
+[^468]: Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
+[^469]: Nouvelle teneur selon l’annexe 1 ch. II 17 du CPC du 19 déc. 2008, en vigueur depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
+[^470]: Nouvelle teneur selon l’annexe 1 ch. II 17 du CPC du 19 déc. 2008, en vigueur depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
+[^471]: Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
 [^472]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
 [^473]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
 [^474]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
-[^475]: Nouvelle teneur selon l’art. 3 ch. 2 de l’AF du 11 déc. 2009 (Approbation et mise en oeuvre de la Conv. de Lugano), en vigueur depuis le 1er janv. 2011 (RO 2010 5601; FF 2009 1497).
+[^475]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
 [^476]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
-[^477]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
-[^478]: Nouvelle teneur selon l’art. 3 ch. 2 de l’AF du 11 déc. 2009 (Approbation et mise en oeuvre de la Conv. de Lugano), en vigueur depuis le 1er janv. 2011 (RO 2010 5601; FF 2009 1497).
-[^479]: Introduit par l’art. 3 ch. 2 de l’AF du 11 déc. 2009 (Approbation et mise en oeuvre de la Conv. de Lugano), en vigueur depuis le 1er janv. 2011 (RO 2010 5601; FF 2009 1497).
-[^480]: RS 0.275.12
-[^481]: Nouvelle teneur selon l’art. 3 ch. 2 de l’AF du 11 déc. 2009 (Approbation et mise en oeuvre de la Conv. de Lugano), en vigueur depuis le 1er janv. 2011 (RO 2010 5601; FF 2009 1497).
-[^482]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
+[^477]: Nouvelle teneur selon l’art. 3 ch. 2 de l’AF du 11 déc. 2009 (Approbation et mise en oeuvre de la Conv. de Lugano), en vigueur depuis le 1er janv. 2011 (RO 2010 5601; FF 2009 1497).
+[^478]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
+[^479]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
+[^480]: Nouvelle teneur selon l’art. 3 ch. 2 de l’AF du 11 déc. 2009 (Approbation et mise en oeuvre de la Conv. de Lugano), en vigueur depuis le 1er janv. 2011 (RO 2010 5601; FF 2009 1497).
+[^481]: Introduit par l’art. 3 ch. 2 de l’AF du 11 déc. 2009 (Approbation et mise en oeuvre de la Conv. de Lugano), en vigueur depuis le 1er janv. 2011 (RO 2010 5601; FF 2009 1497).
+[^482]: RS 0.275.12
 [^483]: Nouvelle teneur selon l’art. 3 ch. 2 de l’AF du 11 déc. 2009 (Approbation et mise en oeuvre de la Conv. de Lugano), en vigueur depuis le 1er janv. 2011 (RO 2010 5601; FF 2009 1497).
 [^484]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
 [^485]: Nouvelle teneur selon l’art. 3 ch. 2 de l’AF du 11 déc. 2009 (Approbation et mise en oeuvre de la Conv. de Lugano), en vigueur depuis le 1er janv. 2011 (RO 2010 5601; FF 2009 1497).
 [^486]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
-[^487]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
+[^487]: Nouvelle teneur selon l’art. 3 ch. 2 de l’AF du 11 déc. 2009 (Approbation et mise en oeuvre de la Conv. de Lugano), en vigueur depuis le 1er janv. 2011 (RO 2010 5601; FF 2009 1497).
 [^488]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
-[^489]: Nouvelle teneur selon l’art. 3 ch. 2 de l’AF du 11 déc. 2009 (Approbation et mise en oeuvre de la Conv. de Lugano), en vigueur depuis le 1er janv. 2011 (RO 2010 5601; FF 2009 1497).
-[^490]: RS 272
-[^491]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
-[^492]: Nouvelle teneur selon l’art. 3 ch. 2 de l’AF du 11 déc. 2009 (Approbation et mise en oeuvre de la Conv. de Lugano), en vigueur depuis le 1er janv. 2011 (RO 2010 5601; FF 2009 1497).
-[^493]: Nouvelle teneur selon l’art. 3 ch. 2 de l’AF du 11 déc. 2009 (Approbation et mise en oeuvre de la Conv. de Lugano), en vigueur depuis le 1er janv. 2011 (RO 2010 5601; FF 2009 1497).
-[^494]: RS 0.275.12
-[^495]: Introduit par l’art. 3 ch. 2 de l’AF du 11 déc. 2009 (Approbation et mise en oeuvre de la Conv. de Lugano), en vigueur depuis le 1er janv. 2011 (RO 2010 5601; FF 2009 1497).
-[^496]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
-[^497]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
-[^498]: Abrogé par le ch. II art. 3 de la LF du 15 déc. 1989 modifiant le CO (Bail à loyer et bail à ferme), avec effet au 1er juil. 1990 (RO 1990 802 disp. fin. des tit. VIII et VIIIbis; FF 1985 I 1369).
-[^499]: RS 220
-[^500]: Nouvelle teneur selon le ch. II art. 3 de la LF du 15 déc. 1989 modifiant le CO (Bail à loyer et bail à ferme), en vigueur depuis le 1er juil. 1990 (RO 1990 802 disp. fin. des tit. VIII et VIIIbis ; FF 1985 I 1369).
-[^501]: Nouvelle teneur de la phrase selon l’annexe 1 ch. II 17 du CPC du 19 déc. 2008, en vigueur depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
-[^502]: Introduit par l’art. 3 de l’AF du 20 déc. 2006 portant approbation et mise en oeuvre de la Conv. de la Haye relative à la LF applicable au trust et à sa reconnaissance, en vigueur depuis le 1er juil. 2007 (RO 2007 2849; FF 2006 561).
-[^503]: RS 291
-[^504]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
-[^505]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
+[^489]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
+[^490]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
+[^491]: Nouvelle teneur selon l’art. 3 ch. 2 de l’AF du 11 déc. 2009 (Approbation et mise en oeuvre de la Conv. de Lugano), en vigueur depuis le 1er janv. 2011 (RO 2010 5601; FF 2009 1497).
+[^492]: RS 272
+[^493]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
+[^494]: Nouvelle teneur selon l’art. 3 ch. 2 de l’AF du 11 déc. 2009 (Approbation et mise en oeuvre de la Conv. de Lugano), en vigueur depuis le 1er janv. 2011 (RO 2010 5601; FF 2009 1497).
+[^495]: Nouvelle teneur selon l’art. 3 ch. 2 de l’AF du 11 déc. 2009 (Approbation et mise en oeuvre de la Conv. de Lugano), en vigueur depuis le 1er janv. 2011 (RO 2010 5601; FF 2009 1497).
+[^496]: RS 0.275.12
+[^497]: Introduit par l’art. 3 ch. 2 de l’AF du 11 déc. 2009 (Approbation et mise en oeuvre de la Conv. de Lugano), en vigueur depuis le 1er janv. 2011 (RO 2010 5601; FF 2009 1497).
+[^498]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
+[^499]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
+[^500]: Abrogé par le ch. II art. 3 de la LF du 15 déc. 1989 modifiant le CO (Bail à loyer et bail à ferme), avec effet au 1er juil. 1990 (RO 1990 802 disp. fin. des tit. VIII et VIIIbis; FF 1985 I 1369).
+[^501]: RS 220
+[^502]: Nouvelle teneur selon le ch. II art. 3 de la LF du 15 déc. 1989 modifiant le CO (Bail à loyer et bail à ferme), en vigueur depuis le 1er juil. 1990 (RO 1990 802 disp. fin. des tit. VIII et VIIIbis ; FF 1985 I 1369).
+[^503]: Nouvelle teneur de la phrase selon l’annexe 1 ch. II 17 du CPC du 19 déc. 2008, en vigueur depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
+[^504]: Introduit par l’art. 3 de l’AF du 20 déc. 2006 portant approbation et mise en oeuvre de la Conv. de la Haye relative à la LF applicable au trust et à sa reconnaissance, en vigueur depuis le 1er juil. 2007 (RO 2007 2849; FF 2006 561).
+[^505]: RS 291
 [^506]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
-[^507]: Introduit par le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
+[^507]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
 [^508]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
-[^509]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
-[^510]: Introduit par le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
+[^509]: Introduit par le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
+[^510]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
 [^511]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
-[^512]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
+[^512]: Introduit par le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
 [^513]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
-[^514]: Introduit par l’annexe ch. 4 de la LF du 3 oct. 2008 sur les titres intermédiés, en vigueur depuis le 1er janv. 2010 (RO 2009 3577; FF 2006 8817).
+[^514]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
 [^515]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
-[^516]: Introduit par le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
-[^517]: Introduit par le ch. I de la LF du 16 déc. 1994 (RO 1995 1227; FF 1991 III 1). Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
-[^518]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
-[^519]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
+[^516]: Introduit par l’annexe ch. 4 de la LF du 3 oct. 2008 sur les titres intermédiés, en vigueur depuis le 1er janv. 2010 (RO 2009 3577; FF 2006 8817).
+[^517]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
+[^518]: Introduit par le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
+[^519]: Introduit par le ch. I de la LF du 16 déc. 1994 (RO 1995 1227; FF 1991 III 1). Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
 [^520]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
-[^521]: Nouvelle teneur selon le ch. III de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221).
-[^522]: RS 291
-[^523]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
-[^524]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
-[^525]: Introduit par le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
-[^526]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 20 oct. 2020 (RO 2020 4005 4145; FF 2017 353).
+[^521]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
+[^522]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
+[^523]: Nouvelle teneur selon le ch. III de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221).
+[^524]: RS 291
+[^525]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
+[^526]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
 [^527]: Introduit par le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
-[^528]: Introduit par le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
+[^528]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 20 oct. 2020 (RO 2020 4005 4145; FF 2017 353).
 [^529]: Introduit par le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
-[^530]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
-[^531]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
-[^532]: Introduit par le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
-[^533]: Introduit par le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
+[^530]: Introduit par le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
+[^531]: Introduit par le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
+[^532]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
+[^533]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
 [^534]: Introduit par le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
-[^535]: RS 272
-[^536]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
-[^537]: Introduit par le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
-[^538]: RS 272
+[^535]: Introduit par le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
+[^536]: Introduit par le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
+[^537]: RS 272
+[^538]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
 [^539]: Introduit par le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
-[^540]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
+[^540]: RS 272
 [^541]: Introduit par le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
 [^542]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
-[^543]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
+[^543]: Introduit par le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
 [^544]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
 [^545]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
 [^546]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
 [^547]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
 [^548]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
-[^549]: RS 220
+[^549]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
 [^550]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
-[^551]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
-[^552]: Nouvelle teneur selon l’annexe ch. 16 de la LF du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
-[^553]: Nouvelle dénomination selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1). Il a été tenu compte de cette mod. dans tout le texte.
-[^554]: RS 3 3
-[^555]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
-[^556]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
-[^557]: RS 272
+[^551]: RS 220
+[^552]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
+[^553]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
+[^554]: Nouvelle teneur selon l’annexe ch. 16 de la LF du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
+[^555]: Nouvelle dénomination selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1). Il a été tenu compte de cette mod. dans tout le texte.
+[^556]: RS 3 3
+[^557]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
 [^558]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
-[^559]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
+[^559]: RS 272
 [^560]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
-[^561]: RS 220
-[^562]: RS 220
-[^563]: Introduit par le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
-[^564]: Dans les textes allemand «Wird einem Gläubiger gegenüber der Nachlassvertrag nicht erfüllt, so kann er beim Nachlassrichter für seine Forderung die Aufhebung des Nachlassvertrages verlangen, ohne seine Rechte daraus zu verlieren.» et italien «Ogni creditore riguardo al quale non sia stato adempito il concordato può, senza pregiudizio dei diritti che questo gli assicura, domandare al giudice del concordato la revoca per il suo credito.». Il faut lire en français « Tout créancier à l’égard duquel le concordat n’est pas exécuté peut en faire prononcer la révocation par le juge du concordat pour ce qui le concerne, tout en conservant les droits nouveaux acquis en vertu du concordat.».
-[^565]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
-[^566]: Introduit par le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
-[^567]: RS 311.0
-[^568]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
-[^569]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
-[^570]: Actuellement «l’art. 295c».
-[^571]: Introduit par le ch. IV de la LF du 3 avr. 1924 (RO 40 379; FF 1921 I 579). Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
-[^572]: Nouvelle teneur selon l’annexe 1 ch. II 17 du CPC du 19 déc. 2008, en vigueur depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
-[^573]: RS 272
+[^561]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
+[^562]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
+[^563]: RS 220
+[^564]: RS 220
+[^565]: Introduit par le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
+[^566]: Dans les textes allemand «Wird einem Gläubiger gegenüber der Nachlassvertrag nicht erfüllt, so kann er beim Nachlassrichter für seine Forderung die Aufhebung des Nachlassvertrages verlangen, ohne seine Rechte daraus zu verlieren.» et italien «Ogni creditore riguardo al quale non sia stato adempito il concordato può, senza pregiudizio dei diritti che questo gli assicura, domandare al giudice del concordato la revoca per il suo credito.». Il faut lire en français « Tout créancier à l’égard duquel le concordat n’est pas exécuté peut en faire prononcer la révocation par le juge du concordat pour ce qui le concerne, tout en conservant les droits nouveaux acquis en vertu du concordat.».
+[^567]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
+[^568]: Introduit par le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
+[^569]: RS 311.0
+[^570]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
+[^571]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
+[^572]: Actuellement «l’art. 295c».
+[^573]: Introduit par le ch. IV de la LF du 3 avr. 1924 (RO 40 379; FF 1921 I 579). Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
 [^574]: Nouvelle teneur selon l’annexe 1 ch. II 17 du CPC du 19 déc. 2008, en vigueur depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
-[^575]: Nouvelle teneur selon l’annexe 1 ch. II 17 du CPC du 19 déc. 2008, en vigueur depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
-[^576]: RS 210
-[^577]: Nouvelle teneur de la phrase selon l’annexe 1 ch. II 17 du CPC du 19 déc. 2008, en vigueur depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
-[^578]: Abrogé par le ch. I de la LF du 21 juin 2013, avec effet au 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
-[^579]: Nouvelle numérotation selon le ch. V de la LF du 3 avr. 1924 (RO 40 379; FF 1921 I 579). Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
-[^580]: [RS 1 162; RO 1962 827 art. 11 al. 3. RO 1978 688 art. 89 let. b]
-[^581]: RO 1995 1227; FF 1991 III 1
-[^582]: RS 210
-[^583]: RO 2000 2531; FF 1999 8486 8886
-[^584]: RO 2004 4031; FF 2003 5811 5819
-[^585]: Rectifié par la CdR de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
-[^586]: RO 2006 1205; FF 2001 4000
-[^587]: RO 2010 4921; FF 2009 7215 7225
-[^588]: RO 2013 4111; FF 2010 5871
+[^575]: RS 272
+[^576]: Nouvelle teneur selon l’annexe 1 ch. II 17 du CPC du 19 déc. 2008, en vigueur depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
+[^577]: Nouvelle teneur selon l’annexe 1 ch. II 17 du CPC du 19 déc. 2008, en vigueur depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
+[^578]: RS 210
+[^579]: Nouvelle teneur de la phrase selon l’annexe 1 ch. II 17 du CPC du 19 déc. 2008, en vigueur depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
+[^580]: Abrogé par le ch. I de la LF du 21 juin 2013, avec effet au 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
+[^581]: Nouvelle numérotation selon le ch. V de la LF du 3 avr. 1924 (RO 40 379; FF 1921 I 579). Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
+[^582]: [RS 1 162; RO 1962 827 art. 11 al. 3. RO 1978 688 art. 89 let. b]
+[^583]: RO 1995 1227; FF 1991 III 1
+[^584]: RS 210
+[^585]: RO 2000 2531; FF 1999 8486 8886
+[^586]: RO 2004 4031; FF 2003 5811 5819
+[^587]: Rectifié par la CdR de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
+[^588]: RO 2006 1205; FF 2001 4000
+[^589]: RO 2010 4921; FF 2009 7215 7225
+[^590]: RO 2013 4111; FF 2010 5871
