@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "141.11"
 title: "Personalverordnung"
 lang: "de"
-version: "2019-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/141.11/versions/1338/show_as_json"
+version: "2021-08-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/141.11/versions/1663/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13452"
 format: "lexwork"
 ---
@@ -13,7 +13,9 @@ format: "lexwork"
 
 Personalverordnung
 
-vom 29.01.1998 (Stand 01.01.2019)
+(PV)
+
+vom 29.01.1998 (Stand 01.08.2021)
 
 Der Kantonsrat des Kantons Obwalden,
 
@@ -67,7 +69,7 @@ beschliesst:
 
 <sup>3</sup> Die Personalkommission berät den Regierungsrat in grundsätzlichen Personalfragen. Sie erarbeitet zuhanden des Regierungsrates die Vorlagen zu allgemeinverbindlichen Personalerlassen und nimmt zu grundlegenden Entscheiden Stellung, die das Personal betreffen.
 
-<sup>4</sup> Die Personalkommission entscheidet erstinstanzlich über Beschwerden zur Stellenbewertung.
+<sup>4</sup> … \*
 
 <sup>5</sup> Der Regierungsrat oder die Kommission kann die Erfüllung einzelner Aufgaben der Personalkommission an Ausschüsse übertragen.
 
@@ -183,8 +185,11 @@ beschliesst:
 
 <sup>2</sup> Angestellte haben zudem Anspruch auf bezahlten Kurzurlaub, wenn besondere private Ereignisse und Verpflichtungen dies rechtfertigen. Es besteht insbesondere Anspruch auf:
 
-- a. einen freien Tag für die eigene Trauung, die Geburt eines eigenen Kindes, die Trauung eines eigenen Kindes oder für den Umzug des eigenen Haushaltes;
-- b. bis drei freie Tage für Todesfälle in der eigenen Familie (Ehepartner, Kinder, Eltern oder Schwiegereltern).
+- a. \* einen freien Arbeitstag bei der eigenen Heirat (einschliesslich ziviler Trauung) oder bei Eintragung der Partnerschaft;
+- b. \* einen freien Arbeitstag bei der Heirat (einschliesslich ziviler Trauung) oder bei Eintragung der Partnerschaft eines eigenen Kindes;
+- c. \* die erforderliche Zeit bis einen freien Arbeitstag bei Umzug des eigenen Haushaltes;
+- d. \* bis drei freie Arbeitstage beim Tod des Ehegatten oder der Ehegattin, des eingetragenen Partners oder der eingetragenen Partnerin, des Lebenspartners oder der Lebenspartnerin, eines Eltern- oder Schwiegerelternteils oder eines Kindes;
+- e. \* die erforderliche Zeit bis zu drei freien Arbeitstagen bei einer Erkrankung oder einem Unfall eines Familienmitglieds, des eingetragenen Partners oder der eingetragenen Partnerin, des Lebenspartners oder der Lebenspartnerin für die erste Pflege und die Organisation der weiteren Pflege.
 
 ###### Art. 20 Urlaub
 
@@ -230,7 +235,11 @@ beschliesst:
 
 ###### Art. 22 Stellenbewertung
 
-<sup>1</sup> Die Anforderungen und Belastungen jeder Stelle werden durch das Personalamt im Einvernehmen mit dem zuständigen Departement personen- und geschlechtsunabhängig bewertet. Der Regierungsrat legt durch Ausführungsbestimmungen das System der Stellenbewertung sowie Verfahren und Zuständigkeiten bei der Bewertung im einzelnen fest.
+<sup>1</sup> Die Anforderungen und Belastungen jeder Stelle werden durch das Personalamt auf Antrag des zuständigen Departements personen- und geschlechtsunabhängig bewertet. Der Regierungsrat legt durch Ausführungsbestimmungen das System der Stellenbewertung im Einzelnen fest. \*
+
+<sup>2</sup> Die Angestellten können die sie betreffende Stellenbewertung des Personalamts innert 20 Tagen beim Regierungsrat anfechten. \*
+
+<sup>3</sup> Das Personalamt entscheidet unabhängig von Antrag oder Weisungen der Departemente und informiert den Regierungsrat jährlich über Änderungen von Stellenbewertungen. \*
 
 ###### Art. 23 Funktionsstufen
 
@@ -270,7 +279,7 @@ beschliesst:
 
 <sup>1</sup> Nach zehn Dienstjahren und anschliessend nach je weiteren fünf Dienstjahren erhalten die Angestellten eine Treueprämie von 1 500 Franken oder eine Woche bezahlten Urlaub.
 
-<sup>2</sup> Lehrerinnen und Lehrern wird die Treueprämie ausbezahlt.
+<sup>2</sup> Lehrpersonen wird die Treueprämie ausbezahlt. \*
 
 <sup>3</sup> Wurde das Dienstverhältnis unterbrochen, so werden die Dienstjahre vor dem Unterbruch mitgezählt. Unbezahlter Urlaub von mehr als einem Monat gilt nicht als Dienstzeit.
 
@@ -278,15 +287,15 @@ beschliesst:
 
 ###### Art. 28 Steuerung des gesamten Personalaufwandes
 
-<sup>1</sup> Der Regierungsrat beantragt dem Kantonsrat mit dem Voranschlag die aufgrund der zu erbringenden Leistungen notwendige Lohnsumme.
+<sup>1</sup> Der Regierungsrat beantragt dem Kantonsrat mit dem Budget die aufgrund der zu erbringenden Leistungen notwendige Lohnsumme. \*
 
 <sup>2</sup> Der Regierungsrat berücksichtigt bei der Berechnung der gesamten Lohnsumme das Ausmass aller zu erfüllenden Aufgaben, die Entwicklung der Lebenshaltungskosten, die allgemeine Wirtschaftslage, die personal- und lohnpolitischen Zielsetzungen, die Finanzlage der Gemeinwesen sowie die Lage auf dem Arbeitsmarkt.
 
-<sup>3</sup> Der Regierungsrat hört die Personalverbände vor der Verabschiedung des Voranschlages zuhanden des Kantonsrates an.
+<sup>3</sup> Der Regierungsrat hört die Personalverbände vor der Verabschiedung des Budgets zuhanden des Kantonsrats an. \*
 
 ###### Art. 29 Vorgaben des Regierungsrates
 
-<sup>1</sup> Nach Genehmigung des Voranschlages entscheidet der Regierungsrat über die Verwendung der bewilligten Lohnsumme.
+<sup>1</sup> Nach Genehmigung des Budgets entscheidet der Regierungsrat über die Verwendung der bewilligten Lohnsumme. \*
 
 <sup>2</sup> Für die jährliche Neubestimmung der Leistungslohnanteile sowie für Prämien müssen im Hinblick auf die Lohngerechtigkeit ausreichende Mittel zur Verfügung stehen. Der Regierungsrat kann alle Vorjahreslöhne anheben oder kürzen, sofern die Umsetzung der Personal- und Lohnpolitik oder die allgemeine Wirtschafts- und Finanzlage sowie die Lage auf dem Arbeitsmarkt dies rechtfertigen.
 
@@ -328,15 +337,25 @@ beschliesst:
 
 <sup>4</sup> Der Mutterschaftsurlaub hat keine Kürzung des Ferienanspruchs zur Folge. Krankheits-, Unfall- und Feiertage, die in die Zeit des Mutterschaftsurlaubs fallen, können nicht nachbezogen werden. Dies gilt auch für die Schulferien der Lehrerinnen, sofern neben dem Mutterschaftsurlaub mindestens vier Wochen Ferien pro Kalenderjahr bezogen werden können.
 
+###### Art. 34a \* Vaterschaftsurlaub
+
+<sup>1</sup> Der Angestellte hat vom Tag der Geburt des Kindes an Anspruch auf einen Vaterschaftsurlaub von zwei Wochen.
+
+<sup>2</sup> Dauert das Arbeitsverhältnis vor der Geburt des Kindes mindestens zwei Jahre, so hat der Angestellte während des gesamten Vaterschaftsurlaubs Anspruch auf 100 Prozent des Grundlohns. Andernfalls besteht Anspruch auf die Vaterschaftsentschädigung gemäss dem Bundesgesetz über den Erwerbsersatz für Dienstleistende und bei Mutterschaft (Erwerbsersatzgesetz) [^4].
+
+<sup>3</sup> Die durch die Ausgleichskasse zu entrichtenden Erwerbsausfallentschädigungen fallen an den Arbeitgeber.
+
+<sup>4</sup> Die Anspruchsvoraussetzungen, die Rahmenfrist sowie der Beginn und das Ende des Anspruchs richten sich nach dem Erwerbsersatzgesetz.
+
 ###### Art. 35 Unfallversicherung
 
-<sup>1</sup> Angestellte sind gegen Betriebsunfall versichert. Beträgt das Arbeitspensum mehr als das vom Bundesgesetz über die Unfallversicherung[^4] pro Woche vorgeschriebene Minimalpensum für die Nichtbetriebsunfallversicherung, so sind sie zusätzlich gegen Nichtbetriebsunfall versichert. Die Prämie für die obligatorische Versicherung der Nichtbetriebsunfälle tragen die Angestellten.
+<sup>1</sup> Angestellte sind gegen Betriebsunfall versichert. Beträgt das Arbeitspensum mehr als das vom Bundesgesetz über die Unfallversicherung[^5] pro Woche vorgeschriebene Minimalpensum für die Nichtbetriebsunfallversicherung, so sind sie zusätzlich gegen Nichtbetriebsunfall versichert. Die Prämie für die obligatorische Versicherung der Nichtbetriebsunfälle tragen die Angestellten.
 
 ###### Art. 36 Arbeitsverhinderung wegen Arbeitsunfähigkeit
 
 <sup>1</sup> Arbeitsunfähig ist, wem wegen Krankheit oder Unfall die Fortsetzung der Arbeit nicht zugemutet werden kann.
 
-<sup>2</sup> Für eine Arbeitsunfähigkeit von mehr als drei Arbeitstagen ist unaufgefordert ein Arztzeugnis vorzulegen.
+<sup>2</sup> Für eine Arbeitsunfähigkeit von mehr als sieben Kalendertagen ist unaufgefordert ein Arztzeugnis vorzulegen. In Ausnahmefällen kann bereits vorher ein Arztzeugnis verlangt werden. \*
 
 <sup>3</sup> Gibt der gesundheitliche Zustand von Angestellten zu Besorgnis Anlass oder bestehen Zweifel an der Leistungsfähigkeit, so kann die für die Anstellung zuständige Stelle oder das Personalamt ein Arztzeugnis verlangen oder die Durchführung einer vertrauensärztlichen Untersuchung veranlassen. \*
 
@@ -356,10 +375,10 @@ beschliesst:
 
 <sup>1</sup> Bei Arbeitsverhinderung wegen Dienstleistung bestehen folgende Ansprüche auf Lohnfortzahlung:
 
-- a. 50 Prozent des Lohnes für Ledige sowie 80 Prozent des Lohnes für Verheiratete und für Ledige mit Unterhalts- oder Unterstützungspflichten während der Rekrutenschule als Angehörige der Armee[^5] oder während des ersten Einsatzes im zivilen Ersatzdienst[^6], sofern die zivildienstpflichtige Person die Rekrutenschule nicht besucht oder nicht bestanden hat;
-- b. 100 Prozent des Lohnes in den ersten vier Wochen und anschliessend 50 Prozent des Lohnes für Ledige sowie 80 Prozent des Lohnes für Verheiratete und für Ledige mit Unterhalts- oder Unterstützungspflichten während den übrigen obligatorischen Ausbildungsdiensten als Angehörige der Armee, während den obligatorischen Ausbildungsdiensten des Rotkreuzdienstes[^7], des Zivilschutzes[^8], der Feuerwehrkader und Spezialisten[^9] sowie während weiterer Einsätze im zivilen Ersatzdienst.
+- a. 50 Prozent des Lohnes für Ledige sowie 80 Prozent des Lohnes für Verheiratete und für Ledige mit Unterhalts- oder Unterstützungspflichten während der Rekrutenschule als Angehörige der Armee[^6] oder während des ersten Einsatzes im zivilen Ersatzdienst[^7], sofern die zivildienstpflichtige Person die Rekrutenschule nicht besucht oder nicht bestanden hat;
+- b. 100 Prozent des Lohnes in den ersten vier Wochen und anschliessend 50 Prozent des Lohnes für Ledige sowie 80 Prozent des Lohnes für Verheiratete und für Ledige mit Unterhalts- oder Unterstützungspflichten während den übrigen obligatorischen Ausbildungsdiensten als Angehörige der Armee, während den obligatorischen Ausbildungsdiensten des Rotkreuzdienstes[^8], des Zivilschutzes[^9], der Feuerwehrkader und Spezialisten[^10] sowie während weiterer Einsätze im zivilen Ersatzdienst.
 
-<sup>2</sup> Bei allen übrigen Dienstleistungen, wie Friedensförderungs-, Assistenz- oder Aktivdienste[^10], entscheidet der Regierungsrat über die Lohnfortzahlung.
+<sup>2</sup> Bei allen übrigen Dienstleistungen, wie Friedensförderungs-, Assistenz- oder Aktivdienste[^11], entscheidet der Regierungsrat über die Lohnfortzahlung.
 
 <sup>3</sup> Sind Angestellte pro Kalenderjahr während mehr als einem Monat wegen Dienstleistung an der Arbeitsleistung verhindert, so werden die Ferien für jeden weiteren vollen Monat um einen Zwölftel gekürzt.
 
@@ -381,7 +400,7 @@ beschliesst:
 
 ###### Art. 42 Ergänzendes Recht
 
-<sup>1</sup> Soweit das kantonale Personalrecht einen bestimmten Fall nicht regelt, gilt das Schweizerische Obligationenrecht[^11] ergänzend.
+<sup>1</sup> Soweit das kantonale Personalrecht einen bestimmten Fall nicht regelt, gilt das Schweizerische Obligationenrecht[^12] ergänzend.
 
 ###### Art. 43 Übergangsbestimmungen zum Lohn
 
@@ -393,15 +412,15 @@ beschliesst:
 
 ###### Art. 44 Änderung bisherigen Rechts
 
-<sup>1</sup> ...[^12]
+<sup>1</sup> ...[^13]
 
 ###### Art. 45 Aufhebung bisherigen Rechts
 
 <sup>1</sup> Mit dem Inkrafttreten dieser Verordnung werden aufgehoben:
 
-- a. die Beamtenordnung vom 27. Oktober 1971;[^13]
-- b. die Ausführungsbestimmungen über die Besoldungseinstufung des Staatspersonals vom 5. September 1989;[^14]
-- c. ...[^15]
+- a. die Beamtenordnung vom 27. Oktober 1971;[^14]
+- b. die Ausführungsbestimmungen über die Besoldungseinstufung des Staatspersonals vom 5. September 1989;[^15]
+- c. ...[^16]
 
 ###### Art. 46 Ausführungsbestimmungen
 
@@ -420,7 +439,7 @@ beschliesst:
 
 ###### Art. 47 Inkrafttreten
 
-<sup>1</sup> Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.[^16]
+<sup>1</sup> Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.[^17]
 
 <sup>2</sup> Er kann das neue Lohnsystem sowie weitere Regelungen zu den Sozialversicherungen gestaffelt bis spätestens 1. Januar 1999 einführen.
 
@@ -438,7 +457,8 @@ geändert durch:
 - Nachtrag vom 5. Mai 2006, in Kraft seit 1. Juli 2006 (OGS 2006, 34),
 - Nachtrag vom 30. April 2009, in Kraft rückwirkend seit 1. Januar 2009 (OGS 2009, 22),
 - Nachtrag vom 1. Dezember 2011, in Kraft seit 1. Januar 2012 (OGS 2011, 70, OGS 2012, 1),
-- Nachtrag vom 17. Dezember 2018 (OGS 2018, 46), Botschaft und Vorlage des Regierungsrats vom 13. November 2018, Kantonsratssitzungen vom 5. und 17. Dezember 2018 (22.18.05), in Kraft seit 1. Januar 2019 (OGS 2019, 5)
+- Nachtrag vom 17. Dezember 2018 (OGS 2018, 46), Botschaft und Vorlage des Regierungsrats vom 13. November 2018, Kantonsratssitzungen vom 5. und 17. Dezember 2018 (22.18.05), in Kraft seit 1. Januar 2019 (OGS 2019, 5),
+- Nachtrag vom 27. Mai 2021 (OGS 2021, 20), Botschaft und Vorlage des Regierungsrats vom 22. März 2021, Kantonsratssitzungen vom 27. Mai 2021 (22.21.01), in Kraft seit 1. August 2021 (OGS 2021, 27)
 
 Der Nachtrag vom 11. September 2008 (Vaterschaftsurlaub; OGS 2008, 71, OGS 2009, 67) wurde an der Volksabstimmung vom 8. Februar 2009 (OGS 2009, 11) abgelehnt
 
@@ -459,6 +479,21 @@ OGS 1999, 4
 | 17.12.2018 | 01.01.2019 | Art. 36 Abs. 3 | geändert | OGS 2018, 46 |
 | 17.12.2018 | 01.01.2019 | Art. 37 Abs. 1 | geändert | OGS 2018, 46 |
 | 17.12.2018 | 01.01.2019 | Art. 37 Abs. 2 | geändert | OGS 2018, 46 |
+| 27.05.2021 | 01.08.2021 | Art. 6 Abs. 4 | aufgehoben | OGS 2021, 20 |
+| 27.05.2021 | 01.08.2021 | Art. 19 Abs. 2, a. | geändert | OGS 2021, 20 |
+| 27.05.2021 | 01.08.2021 | Art. 19 Abs. 2, b. | geändert | OGS 2021, 20 |
+| 27.05.2021 | 01.08.2021 | Art. 19 Abs. 2, c. | eingefügt | OGS 2021, 20 |
+| 27.05.2021 | 01.08.2021 | Art. 19 Abs. 2, d. | eingefügt | OGS 2021, 20 |
+| 27.05.2021 | 01.08.2021 | Art. 19 Abs. 2, e. | eingefügt | OGS 2021, 20 |
+| 27.05.2021 | 01.08.2021 | Art. 22 Abs. 1 | geändert | OGS 2021, 20 |
+| 27.05.2021 | 01.08.2021 | Art. 22 Abs. 2 | eingefügt | OGS 2021, 20 |
+| 27.05.2021 | 01.08.2021 | Art. 22 Abs. 3 | eingefügt | OGS 2021, 20 |
+| 27.05.2021 | 01.08.2021 | Art. 27 Abs. 2 | geändert | OGS 2021, 20 |
+| 27.05.2021 | 01.08.2021 | Art. 28 Abs. 1 | geändert | OGS 2021, 20 |
+| 27.05.2021 | 01.08.2021 | Art. 28 Abs. 3 | geändert | OGS 2021, 20 |
+| 27.05.2021 | 01.08.2021 | Art. 29 Abs. 1 | geändert | OGS 2021, 20 |
+| 27.05.2021 | 01.08.2021 | Art. 34a | eingefügt | OGS 2021, 20 |
+| 27.05.2021 | 01.08.2021 | Art. 36 Abs. 2 | geändert | OGS 2021, 20 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -467,9 +502,24 @@ OGS 1999, 4
 | Erlass | 29.01.1998 | 01.01.1999 | Erstfassung | OGS 1999, 4 |
 | Art. 1 Abs. 2 | 26.01.2001 | 01.03.2001 | geändert | OGS 2001, 9 |
 | Art. 1 Abs. 2 | 25.01.2002 | 01.01.2002 | geändert | OGS 2002, 2 |
+| Art. 6 Abs. 4 | 27.05.2021 | 01.08.2021 | aufgehoben | OGS 2021, 20 |
 | Art. 15 | 05.05.2006 | 01.07.2006 | totalrevidiert | OGS 2006, 34 |
 | Art. 18 Abs. 1, d. | 01.12.2011 | 01.01.2012 | eingefügt | OGS 2011, 70 |
+| Art. 19 Abs. 2, a. | 27.05.2021 | 01.08.2021 | geändert | OGS 2021, 20 |
+| Art. 19 Abs. 2, b. | 27.05.2021 | 01.08.2021 | geändert | OGS 2021, 20 |
+| Art. 19 Abs. 2, c. | 27.05.2021 | 01.08.2021 | eingefügt | OGS 2021, 20 |
+| Art. 19 Abs. 2, d. | 27.05.2021 | 01.08.2021 | eingefügt | OGS 2021, 20 |
+| Art. 19 Abs. 2, e. | 27.05.2021 | 01.08.2021 | eingefügt | OGS 2021, 20 |
+| Art. 22 Abs. 1 | 27.05.2021 | 01.08.2021 | geändert | OGS 2021, 20 |
+| Art. 22 Abs. 2 | 27.05.2021 | 01.08.2021 | eingefügt | OGS 2021, 20 |
+| Art. 22 Abs. 3 | 27.05.2021 | 01.08.2021 | eingefügt | OGS 2021, 20 |
+| Art. 27 Abs. 2 | 27.05.2021 | 01.08.2021 | geändert | OGS 2021, 20 |
+| Art. 28 Abs. 1 | 27.05.2021 | 01.08.2021 | geändert | OGS 2021, 20 |
+| Art. 28 Abs. 3 | 27.05.2021 | 01.08.2021 | geändert | OGS 2021, 20 |
+| Art. 29 Abs. 1 | 27.05.2021 | 01.08.2021 | geändert | OGS 2021, 20 |
 | Art. 34 | 21.04.2005 | 01.07.2005 | totalrevidiert | OGS 2005, 31 |
+| Art. 34a | 27.05.2021 | 01.08.2021 | eingefügt | OGS 2021, 20 |
+| Art. 36 Abs. 2 | 27.05.2021 | 01.08.2021 | geändert | OGS 2021, 20 |
 | Art. 36 Abs. 3 | 17.12.2018 | 01.01.2019 | geändert | OGS 2018, 46 |
 | Art. 37 Abs. 1 | 17.12.2018 | 01.01.2019 | geändert | OGS 2018, 46 |
 | Art. 37 Abs. 2 | 30.04.2009 | 01.01.2009 | geändert | OGS 2009, 22 |
@@ -479,16 +529,17 @@ OGS 1999, 4
 [^1]: GDB 130.1
 [^2]: GDB 857.1
 [^3]: SR 834.1
-[^4]: SR 832.20
-[^5]: Art. 49 und 50 Militärgesetz, SR 510.10
-[^6]: Art. 8 Zivildienstgesetz, SR 824.0
-[^7]: Art. 10 Verordnung über den Rotkreuzdienst, SR 513.52
-[^8]: Art. 16 Zivilschutzgesetz, SR 520.1
-[^9]: Art. 10 Abs. 3 Feuerschutzgesetz, GDB 546.1
-[^10]: Art. 65 ff. Militärgesetz, SR 510.10
-[^11]: SR 220
-[^12]: Die Änderungen bisherigen Rechts sind in den entsprechenden Erlassen nachgeführt und können unter OGS 1999, 4 konsultiert werden
-[^13]: OGS 1971, 133, OGS 1986, 26, OGS 1989, 83, OGS 1991, 33, OGS 1993, 51, OGS 1993, 82
-[^14]: OGS 1989, 125, OGS 1991, 66
-[^15]: Die Änderung bisherigen Rechts ist im entsprechenden Erlass nachgeführt und kann unter OGS 1999, 4 konsultiert werden
-[^16]: Vom Regierungsrat auf 1. Januar 1999, Art. 6 und 22 auf 1. April 1998 in Kraft gesetzt
+[^4]: SR 834.1
+[^5]: SR 832.20
+[^6]: Art. 49 und 50 Militärgesetz, SR 510.10
+[^7]: Art. 8 Zivildienstgesetz, SR 824.0
+[^8]: Art. 10 Verordnung über den Rotkreuzdienst, SR 513.52
+[^9]: Art. 16 Zivilschutzgesetz, SR 520.1
+[^10]: Art. 10 Abs. 3 Feuerschutzgesetz, GDB 546.1
+[^11]: Art. 65 ff. Militärgesetz, SR 510.10
+[^12]: SR 220
+[^13]: Die Änderungen bisherigen Rechts sind in den entsprechenden Erlassen nachgeführt und können unter OGS 1999, 4 konsultiert werden
+[^14]: OGS 1971, 133, OGS 1986, 26, OGS 1989, 83, OGS 1991, 33, OGS 1993, 51, OGS 1993, 82
+[^15]: OGS 1989, 125, OGS 1991, 66
+[^16]: Die Änderung bisherigen Rechts ist im entsprechenden Erlass nachgeführt und kann unter OGS 1999, 4 konsultiert werden
+[^17]: Vom Regierungsrat auf 1. Januar 1999, Art. 6 und 22 auf 1. April 1998 in Kraft gesetzt
