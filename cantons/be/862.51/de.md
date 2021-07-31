@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "862.51"
 title: "Verordnung über die Betreuung und Pflege von Personen in Heimen und privaten Haushalten"
 lang: "de"
-version: "2021-03-01"
-source: "https://www.lexfind.ch/tolv/201975/de"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/207862/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19810"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die Betreuung und Pflege von Personen in Heimen und privaten
 Haushalten (Heimverordnung; HEV)
-vom 18.09.1996 (Stand 01.03.2021)
+vom 18.09.1996 (Stand 01.08.2021)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 65 des Gesetzes vom 11. Juni 2001 über die öffentliche
@@ -96,16 +96,16 @@ Haushalt aufnimmt, bedarf einer Bewilligung. *
 Art. 6
 Bewilligungsbehörden
 1
-Bewilligungsbehörde für die Heime im Alters- und Behindertenbereich und für
-Kinder- und Jugendheime ist das Alters- und Behindertenamt, für die Heime
-und privaten Haushalte im Suchtbereich das Spitalamt der Gesundheits-,
-Sozial- und Integrationsdirektion. *
+Das Gesundheitsamt ist Bewilligungsbehörde für die Heime im Altersbereich. *
+1a
+
+Das Amt für Integration und Soziales ist Bewilligungsbehörde für die Kinderund Jugendheime, für die Heime im Behindertenbereich und für die Heime und
+privaten Haushalte im Suchtbereich. *
 2
 
 Ist bezüglich des fraglichen Betriebs gleichzeitig ein Baubewilligungsverfahren hängig, nimmt die Bewilligungsbehörde in einem Amtsbericht gegenüber
 der Leitbehörde im Sinne des Koordinationsgesetzes vom 21. März 1994
 (KoG)1) Stellung zu den baulichen Voraussetzungen für den geplanten Heimbetrieb. *
-
 1)
 
 BSG 724.1
@@ -540,8 +540,13 @@ Aufsichtsorgane
 Die Organe der Trägerschaft der Heime sorgen dafür, dass die Betriebsführung in den Heimen den gesetzlichen Vorschriften entspricht.
 2
 
-Die zuständige Gemeindebehörde beaufsichtigt unter der Oberaufsicht des
-Alters- und Behindertenamtes die von ihr bewilligten Betreuungs- und Pflegeverhältnisse. *
+Die zuständige Gemeindebehörde beaufsichtigt die von ihr bewilligten Betreuungs- und Pflegeverhältnisse *
+a*
+b*
+
+im Altersbereich unter der Oberaufsicht des Gesundheitsamts,
+im Behindertenbereich unter der Oberaufsicht des Amts für Integration
+und Soziales.
 
 11
 
@@ -958,6 +963,11 @@ Beschluss
 16.12.2020
 16.12.2020
 16.12.2020
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
 
 16
 Inkrafttreten
@@ -977,6 +987,11 @@ Inkrafttreten
 01.03.2021
 01.03.2021
 01.03.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
 
 Element
 Art. 2 Abs. 1, a
@@ -995,6 +1010,11 @@ Art. 17 Abs. 1
 Art. 34 Abs. 2
 Art. 43 Abs. 1
 Art. 43 Abs. 2
+Art. 6 Abs. 1
+Art. 6 Abs. 1a
+Art. 34 Abs. 2
+Art. 34 Abs. 2, a
+Art. 34 Abs. 2, b
 
 Änderung
 eingefügt
@@ -1013,6 +1033,11 @@ geändert
 geändert
 geändert
 geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
 
 BAG-Fundstelle
 17-056
@@ -1031,6 +1056,11 @@ BAG-Fundstelle
 21-001
 21-001
 21-001
+21-057
+21-057
+21-057
+21-057
+21-057
 
 17
 
@@ -1053,6 +1083,8 @@ Art. 5 Abs. 1
 Art. 6 Abs. 1
 Art. 6 Abs. 1
 Art. 6 Abs. 1
+Art. 6 Abs. 1
+Art. 6 Abs. 1a
 Art. 6 Abs. 2
 Art. 6 Abs. 2
 Art. 6 Abs. 3
@@ -1078,8 +1110,6 @@ Art. 17 Abs. 1
 Art. 18 Abs. 2
 Art. 20 Abs. 1
 Art. 28
-Art. 31 Abs. 1
-Art. 33
 
 Beschluss
 18.09.1996
@@ -1097,6 +1127,8 @@ Beschluss
 24.10.2001
 24.10.2018
 16.12.2020
+30.06.2021
+30.06.2021
 24.01.2001
 16.12.2020
 24.01.2001
@@ -1122,8 +1154,6 @@ Beschluss
 24.10.2001
 24.10.2001
 24.10.2001
-24.10.2001
-24.10.2001
 
 Inkrafttreten
 01.01.1997
@@ -1141,6 +1171,8 @@ Inkrafttreten
 01.01.2002
 01.01.2019
 01.03.2021
+01.08.2021
+01.08.2021
 01.02.2001
 01.03.2021
 01.02.2001
@@ -1166,8 +1198,6 @@ Inkrafttreten
 01.01.2002
 01.01.2002
 01.01.2002
-01.01.2002
-01.01.2002
 
 Änderung
 Erstfassung
@@ -1186,6 +1216,8 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -1210,8 +1242,6 @@ geändert
 aufgehoben
 geändert
 geändert
-geändert
-aufgehoben
 
 BAG-Fundstelle
 96-71
@@ -1229,6 +1259,8 @@ BAG-Fundstelle
 01-78
 18-073
 21-001
+21-057
+21-057
 01-15
 21-001
 01-15
@@ -1254,13 +1286,16 @@ BAG-Fundstelle
 01-78
 01-78
 01-78
-01-78
-01-78
 
 862.51
 Element
+Art. 31 Abs. 1
+Art. 33
 Art. 34
 Art. 34 Abs. 2
+Art. 34 Abs. 2
+Art. 34 Abs. 2, a
+Art. 34 Abs. 2, b
 Art. 34 Abs. 3
 Art. 35
 Art. 36
@@ -1279,7 +1314,12 @@ Art. T2-1
 18
 Beschluss
 24.10.2001
+24.10.2001
+24.10.2001
 16.12.2020
+30.06.2021
+30.06.2021
+30.06.2021
 14.10.2009
 24.10.2001
 24.10.2001
@@ -1297,7 +1337,12 @@ Beschluss
 
 Inkrafttreten
 01.01.2002
+01.01.2002
+01.01.2002
 01.03.2021
+01.08.2021
+01.08.2021
+01.08.2021
 01.01.2010
 01.01.2002
 01.01.2002
@@ -1315,7 +1360,12 @@ Inkrafttreten
 
 Änderung
 geändert
+aufgehoben
 geändert
+geändert
+geändert
+eingefügt
+eingefügt
 geändert
 aufgehoben
 aufgehoben
@@ -1333,7 +1383,12 @@ eingefügt
 
 BAG-Fundstelle
 01-78
+01-78
+01-78
 21-001
+21-057
+21-057
+21-057
 09-119
 01-78
 01-78

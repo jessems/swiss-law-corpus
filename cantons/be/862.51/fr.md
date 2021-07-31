@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "862.51"
 title: "Verordnung über die Betreuung und Pflege von Personen in Heimen und privaten Haushalten"
 lang: "fr"
-version: "2021-03-01"
-source: "https://www.lexfind.ch/tolv/201975/fr"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/207862/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19810"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur les foyers et les ménages privés prenant en charge des personnes
 tributaires de soins (Ordonnance sur les foyers, OFoy)
-du 18.09.1996 (état au 01.03.2021)
+du 18.09.1996 (état au 01.08.2021)
 
 Le Conseil-exécutif du canton de Berne,
 vu l'article 65 de la loi du 11 juin 2001 sur l'aide sociale (loi sur l'aide sociale,
@@ -93,19 +93,19 @@ Art. 5
 Autorisation obligatoire
 1
 Quiconque entend exploiter un foyer au sens de l’article 2, alinéa 1 ou accueillir des personnes tributaires d’au moins une des prestations citées à l’article 2, alinéa 1 dans un ménage privé doit être titulaire d'une autorisation. *
+Art. 6
+Autorités délivrant les autorisations
+1
+L'Office de la santé (ODS) délivre les autorisations d'exploiter pour les institutions accueillant des personnes âgées. *
 
 3
 
 862.51
 
-Art. 6
-Autorités délivrant les autorisations
-1
-Les autorisations d'exploiter sont délivrées par l'Office des personnes âgées
-et des personnes handicapées de la Direction de la santé, des affaires sociales
-et de l’intégration pour les institutions accueillant des personnes âgées et handicapées ainsi que pour les foyers pour enfants et adolescents et par l'Office
-des hôpitaux pour les institutions ainsi que les ménages privés hébergeant des
-toxicomanes. *
+1a
+
+L'Office de l'intégration et de l'action sociale (OIAS) délivre les autorisations
+d'exploiter pour les foyers pour enfants et adolescents, les établissements ac cueillant des personnes handicapées et pour les institutions ainsi que les ménages privés hébergeant des toxicomanes. *
 2
 
 Lorsque le foyer demande simultanément une autorisation d'exploiter et un
@@ -144,6 +144,10 @@ Si l'autorisation est délivrée à une personne physique, celle-ci assume la re
 3
 
 L'autorisation peut également être délivrée à deux personnes physiques assumant conjointement la responsabilité du foyer.
+4
+
+Les personnes morales doivent prouver que la responsabilité du foyer a été
+confiée par voie contractuelle à une personne physique ou à plusieurs conjointement. *
 1)
 2)
 3)
@@ -158,10 +162,6 @@ Ancien alinéa 5
 
 4
 
-4
-
-Les personnes morales doivent prouver que la responsabilité du foyer a été
-confiée par voie contractuelle à une personne physique ou à plusieurs conjointement. *
 Art. 8
 2. Responsables de foyer
 1
@@ -210,6 +210,7 @@ contractuelle.
 1)
 
 Les pensionnaires disposent en principe du libre choix du médecin. *
+
 Ancien alinéa 4
 
 5
@@ -561,10 +562,14 @@ Organes de surveillance
 Les organes responsables veillent à ce que les foyers soient dirigés conformément aux prescriptions légales.
 2
 
-L'autorité communale compétente s'assure, sous la haute surveillance de l'Office des personnes âgées et des personnes handicapées, que les conditions
-de prise en charge et de soins sont conformes aux autorisations qu'elle a délivrées. *
-3
+L'autorité communale compétente s'assure que les conditions de prise en
+charge et de soins sont conformes aux autorisations qu'elle a délivrées *
+a*
 
+sous la haute surveillance de l'ODS dans le domaine des personnes
+âgées,
+b * sous la haute surveillance de l'OIAS dans le domaine du handicap.
+3
 L'autorité cantonale délivrant les autorisations exerce la surveillance sur l'exploitation des foyers ainsi que sur les conditions de prise en charge et de soins
 dans les ménages privés auxquels elle a accordé une autorisation. A cette fin,
 elle peut faire appel aux autorités communales ainsi qu'à des organes publics
@@ -985,6 +990,11 @@ Décision
 16.12.2020
 16.12.2020
 16.12.2020
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
 
 16
 Entrée en vigueur
@@ -1005,6 +1015,11 @@ Entrée en vigueur
 01.03.2021
 01.03.2021
 01.03.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
 
 Elément
 
@@ -1029,6 +1044,11 @@ Art. 17 al. 1
 Art. 34 al. 2
 Art. 43 al. 1
 Art. 43 al. 2
+Art. 6 al. 1
+Art. 6 al. 1a
+Art. 34 al. 2
+Art. 34 al. 2, a
+Art. 34 al. 2, b
 
 modifié
 introduit
@@ -1047,6 +1067,11 @@ modifié
 modifié
 modifié
 modifié
+modifié
+introduit
+modifié
+introduit
+introduit
 
 17-056
 17-056
@@ -1065,6 +1090,11 @@ modifié
 21-001
 21-001
 21-001
+21-057
+21-057
+21-057
+21-057
+21-057
 
 17
 
@@ -1090,6 +1120,8 @@ Art. 5 al. 1
 Art. 6 al. 1
 Art. 6 al. 1
 Art. 6 al. 1
+Art. 6 al. 1
+Art. 6 al. 1a
 Art. 6 al. 2
 Art. 6 al. 2
 Art. 6 al. 3
@@ -1114,8 +1146,6 @@ Art. 17 al. 1
 Art. 17 al. 1
 Art. 18 al. 2
 Art. 20 al. 1
-Art. 28
-Art. 31 al. 1
 
 18.09.1996
 24.10.2001
@@ -1132,6 +1162,8 @@ Art. 31 al. 1
 24.10.2001
 24.10.2018
 16.12.2020
+30.06.2021
+30.06.2021
 24.01.2001
 16.12.2020
 24.01.2001
@@ -1156,8 +1188,6 @@ Art. 31 al. 1
 16.12.2020
 24.10.2001
 24.10.2001
-24.10.2001
-24.10.2001
 
 Entrée en vigueur
 01.01.1997
@@ -1175,6 +1205,8 @@ Entrée en vigueur
 01.01.2002
 01.01.2019
 01.03.2021
+01.08.2021
+01.08.2021
 01.02.2001
 01.03.2021
 01.02.2001
@@ -1199,8 +1231,6 @@ Entrée en vigueur
 01.03.2021
 01.01.2002
 01.01.2002
-01.01.2002
-01.01.2002
 
 Modification
 
@@ -1222,6 +1252,8 @@ modifié
 modifié
 modifié
 modifié
+introduit
+modifié
 modifié
 modifié
 modifié
@@ -1245,8 +1277,6 @@ modifié
 modifié
 abrogé
 modifié
-modifié
-modifié
 
 96-71
 01-78
@@ -1263,6 +1293,8 @@ modifié
 01-78
 18-073
 21-001
+21-057
+21-057
 01-15
 21-001
 01-15
@@ -1287,8 +1319,6 @@ modifié
 21-001
 01-78
 01-78
-01-78
-01-78
 
 862.51
 
@@ -1298,9 +1328,14 @@ Elément
 
 Décision
 
+Art. 28
+Art. 31 al. 1
 Art. 33
 Art. 34
 Art. 34 al. 2
+Art. 34 al. 2
+Art. 34 al. 2, a
+Art. 34 al. 2, b
 Art. 34 al. 3
 Art. 35
 Art. 36
@@ -1318,7 +1353,12 @@ Art. T2-1
 
 24.10.2001
 24.10.2001
+24.10.2001
+24.10.2001
 16.12.2020
+30.06.2021
+30.06.2021
+30.06.2021
 14.10.2009
 24.10.2001
 24.10.2001
@@ -1337,7 +1377,12 @@ Art. T2-1
 Entrée en vigueur
 01.01.2002
 01.01.2002
+01.01.2002
+01.01.2002
 01.03.2021
+01.08.2021
+01.08.2021
+01.08.2021
 01.01.2010
 01.01.2002
 01.01.2002
@@ -1357,9 +1402,14 @@ Modification
 
 Référence ROB
 
+modifié
+modifié
 abrogé
 modifié
 modifié
+modifié
+introduit
+introduit
 modifié
 abrogé
 abrogé
@@ -1377,7 +1427,12 @@ introduit
 
 01-78
 01-78
+01-78
+01-78
 21-001
+21-057
+21-057
+21-057
 09-119
 01-78
 01-78
