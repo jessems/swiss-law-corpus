@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "700.2"
 title: "Allgemeine Bauverordnung"
 lang: "de"
-version: "2017-03-01"
-source: "https://www.lexfind.ch/tolv/126440/de"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/209587/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22613"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ schen, Tieren oder Sachen eine feste Überdachung und in der Regel weitere Absch
 Grundfläche von höchstens 50 m2, deren Gesamthöhe 4,0 m, bei Schräg- und Anbauten
 dächern 5,0 m, nicht überschreitet und die nur Nebennutzflächen enthalten.
 
-1. 7. 19 - 105
+1. 10. 21 - 114
 
 1
 
@@ -149,7 +149,7 @@ und Windfänge ohne heiztechnische Installationen, soweit sie dem
 Energiesparen dienen, bis zu 20% der Summe aller anrechenbaren Geschossflächen.
 a.
 
-1. 7. 19 - 105
+1. 10. 21 - 114
 
 3
 
@@ -233,7 +233,7 @@ des Mehrlängenzuschlages ausser Betracht, sofern die Bau- und Zonen- Kleinbaute
 und Anbauten
 ordnung nicht etwas anderes bestimmt.
 
-1. 7. 19 - 105
+1. 10. 21 - 114
 
 5
 
@@ -280,17 +280,15 @@ Allgemeine Bauverordnung (ABV)
 
 IX. Besondere Begriffe
 § 30. 1 Als wesentliche Beeinträchtigung durch Schattenwurf im Beeinträchtigung durch
-Sinne von § 284 PBG2 gilt:
+Sinne von § 284 PBG2 gilt:18
 Schattenwurf
 a. bei überbauten Grundstücken: die an den mittleren Wintertagen
-länger als zwei Stunden dauernde Beschattung der bewohnten oder
+länger als drei Stunden dauernde Beschattung der bewohnten oder
 in Wohnzonen liegenden Nachbargebäude, in der Regel an ihrem
 Fusspunkt gemessen,
-b. bei unüberbauten Grundstücken in Wohnzonen: die an den mittleren Wintertagen länger als zwei Stunden dauernde Beschattung
-überbaubarer Flächen des Nachbargrundstückes, sofern dadurch
-eine den örtlichen Verhältnissen und der Bau- und Zonenordnung
-entsprechende Überbauung verunmöglicht oder erheblich erschwert
-wird.
+b. bei unüberbauten Grundstücken in Wohnzonen: die an den mittleren
+Wintertagen länger als drei Stunden dauernde Beschattung überbaubarer Flächen des Nachbargrundstückes, sofern dadurch eine den
+örtlichen Verhältnissen und der Bau- und Zonenordnung entsprechende Überbauung verunmöglicht oder erheblich erschwert wird.
 2 Keine wesentliche Beeinträchtigung durch Schattenwurf liegt
 indessen vor, wenn mit einem in allen Teilen den Vorschriften entsprechenden kubischen Vergleichsprojekt nachgewiesen wird, dass eine
 der Bau- und Zonenordnung entsprechende Überbauung keine geringere Beschattung des Nachbargrundstückes nach sich zieht.
@@ -312,7 +310,7 @@ b. sich überdies in einem Gebäudeteil befinden, der äusserlich ähnlich einem
 §§ 32 a und 33.6
 § 33 a.15
 
-1. 7. 19 - 105
+1. 10. 21 - 114
 
 7
 
@@ -375,7 +373,9 @@ Kraft seit 1. März 2017.
 2017 (siehe Anhang).
 17 Fassung gemäss Berichtigung vom 24. April 2019 (OS 74, 188). In Kraft seit
 24. April 2019.
-1. 7. 19 - 105
+18 Fassung gemäss RRB vom 18. März 2020 (OS 76, 263; ABl 2020-03-27). In
+Kraft seit 1. August 2021.
+1. 10. 21 - 114
 
 9
 
@@ -407,7 +407,7 @@ $XVUVWXQJHQ
 
 VLQGWHFKQLVFKH(LQULFKWXQJHQYRQ%DXWHQXQG$QODJHQ
 
-1. 7. 19 - 105
+1. 10. 21 - 114
 
 11
 
@@ -465,7 +465,7 @@ Allgemeine Bauverordnung (ABV)
 
 Figur 3.1 und 3.2 Fassadenflucht und Fassadenlinie (§§ 6, 6 a ABV)
 
-1. 7. 19 - 105
+1. 10. 21 - 114
 
 13
 
@@ -483,7 +483,7 @@ Allgemeine Bauverordnung (ABV)
 
 Figur 3.4 Vorspringende Gebäudeteile (§ 6 c ABV)
 
-1. 7. 19 - 105
+1. 10. 21 - 114
 
 15
 
@@ -504,7 +504,7 @@ Allgemeine Bauverordnung (ABV)
 
 Figur 5.1 Gesamthöhe (§ 281 PBG)
 
-1. 7. 19 - 105
+1. 10. 21 - 114
 
 17
 
@@ -523,7 +523,7 @@ Figur 5.3 Kniestockhöhe (§ 275 Abs. 5 PBG)
 
 Figur 5.4 Lichte Höhe (§ 304 PBG)
 
-1. 7. 19 - 105
+1. 10. 21 - 114
 
 19
 
@@ -541,7 +541,7 @@ Allgemeine Bauverordnung (ABV)
 
 Figur 6.2 Untergeschosse (§ 275 Abs. 3 PBG)
 
-1. 7. 19 - 105
+1. 10. 21 - 114
 
 21
 
@@ -561,7 +561,7 @@ Figur 6.4 Attikageschosse (§ 275 Abs. 4 PBG)
 
 Figur 7.1 Bebaubarer Bereich und Baubereich (§ 7 ABV)
 
-1. 7. 19 - 105
+1. 10. 21 - 114
 
 23
 
@@ -641,7 +641,7 @@ J
 
 0+=
 
-1. 7. 19 - 105
+1. 10. 21 - 114
 
 ]XOlVVLJH)DVVDGHQK|KHIU
 GLH5HJHOEHUEDXXQJ
@@ -768,7 +768,7 @@ $QQDKPHQ
 
 */
 
-1. 7. 19 - 105
+1. 10. 21 - 114
 
 
 /=
@@ -977,7 +977,7 @@ lVVH
 0/
 0/
 
-1. 7. 19 - 105
+1. 10. 21 - 114
 
 OLQLH 3%*
 QGV
@@ -1108,7 +1108,7 @@ PD[
 
 %/
 
-1. 7. 19 - 105
+1. 10. 21 - 114
 
 31
 
@@ -1176,7 +1176,7 @@ PD[Pð
 MHPD[PðLP'*XQG8*
 QLFKWDQUHFKHQEDU
 
-1. 7. 19 - 105
+1. 10. 21 - 114
 
 33
 
@@ -1226,7 +1226,7 @@ D[
 
 /
 
-1. 7. 19 - 105
+1. 10. 21 - 114
 
 35
 
@@ -1316,7 +1316,7 @@ liegenden Gebäudeteile.
 2 Als Witterungsbereich gilt der äussere Teil des offenen Raumes
 bis zu einer Tiefe, die der halben Raumhöhe entspricht.
 
-1. 7. 19 - 105
+1. 10. 21 - 114
 
 37
 
@@ -1403,7 +1403,7 @@ LS 700.1.
 In Kraft seit 1. Juli 2009.
 2
 
-1. 7. 19 - 105
+1. 10. 21 - 114
 
 39
 
@@ -1416,5 +1416,5 @@ gemäss Planungs- und Baugesetz (PBG)
 und der Allgemeinen Bauverordnung (ABV)
 
 Anhang zur Allgemeinen Bauverordnung
-vom 22. Juni / 25. September 1991
+vom 22. Juni 1977 / 25. September 1991
 40
