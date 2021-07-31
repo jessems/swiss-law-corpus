@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "502"
 title: "Verordnung zum Gesetz über die Gymnasialbildung"
 lang: "de"
-version: "2020-08-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/502/versions/3615/show_as_json"
+version: "2021-08-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/502/versions/3780/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10039"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Gesetz über die Gymnasialbildung
 
 (GymBV)
 
-vom 19.06.2001 (Stand 01.08.2020)
+vom 19.06.2001 (Stand 01.08.2021)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -64,7 +64,7 @@ beschliesst:
 
 <sup>1</sup> Grundlagenfächer sind Deutsch, Französisch oder Italienisch, Englisch oder Latein oder Griechisch, Mathematik, Biologie, Physik, Chemie, Geschichte, Geografie, Philosophie, Bildnerisches Gestalten und/oder Musik.
 
-<sup>2</sup> Zusatzfächer sind Wirtschaft und Recht, Informatik und ICT, Sport, Religionskunde und Ethik, Naturwissenschaften und Technik, Technisches Gestalten, Hauswirtschaft, die Klassenstunde sowie weitere schulinterne Fächer, die im Rahmen der Wochenstundentafel genehmigt worden sind. \*
+<sup>2</sup> Zusatzfächer sind Wirtschaft und Recht, Informatik und ICT, Informatik, Sport, Religionskunde und Ethik, Naturwissenschaften und Technik, Technisches Gestalten, Hauswirtschaft, die Klassenstunde sowie weitere schulinterne Fächer, die im Rahmen der Wochenstundentafel genehmigt worden sind. \*
 
 ###### § 5 Schwerpunkt- und Ergänzungsfächer
 
@@ -613,6 +613,7 @@ G 2001 170
 | § 4 | 15.04.2008 | 01.08.2008 | geändert | G 2008 162 |
 | § 4 Abs. 2 | 16.01.2018 | 01.02.2018 | geändert | G 2018-008 |
 | § 4 Abs. 2 | 11.06.2019 | 01.08.2019 | geändert | G 2019-022 |
+| § 4 Abs. 2 | 18.05.2021 | 01.08.2021 | geändert | G 2021-035 |
 | § 5 Abs. 2 | 15.01.2008 | 20.01.2008 | geändert | G 2008 13 |
 | § 8 Abs. 1 | 03.07.2012 | 01.08.2012 | geändert | G 2012 180 |
 | § 8 Abs. 3 | 03.07.2012 | 01.08.2012 | geändert | G 2012 180 |
@@ -722,6 +723,7 @@ G 2001 170
 | 10.03.2020 | 01.08.2020 | § 8 Abs. 4 | geändert | G 2020-017 |
 | 24.03.2020 | 01.08.2020 | Titel 10a | eingefügt | G 2020-022 |
 | 24.03.2020 | 01.08.2020 | § 56a | eingefügt | G 2020-022 |
+| 18.05.2021 | 01.08.2021 | § 4 Abs. 2 | geändert | G 2021-035 |
 
 [^1]: SRL Nr. 501
 [^2]: SRL Nr. 506. Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
