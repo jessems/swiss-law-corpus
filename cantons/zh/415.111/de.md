@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.111"
 title: "Universitätsordnung der Universität Zürich"
 lang: "de"
-version: "2021-03-01"
-source: "https://zh.odat.ch/cc/415.111-112.html"
+version: "2021-08-01"
+source: "https://zh.odat.ch/cc/415.111-114.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21925"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -922,15 +922,20 @@ Die Berufungs- und Beförderungskommissionen der Fakultäten stellen zuhanden de
 
 Für die Medizinische Fakultät gelten die §§ 74–80 a, vorbehältlich abweichender Regelungen in der Verordnung über die Forschung und Lehre der Universität im Gesundheitsbereich vom 16. April 2003[^26] sowie in den nachfolgenden Bestimmungen.
 
-###### § 80c[^25] Direktorium
+###### § 80c[^27] Direktorium
 
-<sup>1</sup> Die Leitung der Medizinischen Fakultät obliegt dem Direktorium.
+<sup>1</sup> Die Leitung der Medizinischen Fakultät obliegt dem Direktorium. Dieses verfügt über ein Weisungsrecht.
 
-<sup>2</sup> Dieses setzt sich zusammen aus der Direktorin oder dem Direktor Universitäre Medizin sowie der Dekanin oder dem Dekan der Medizinischen Fakultät und deren bzw. dessen Stellvertreterin oder Stellvertreter.
+<sup>2</sup> Das Direktorium setzt sich zusammen aus der Direktorin oder dem Direktor Universitäre Medizin, der Dekanin oder dem Dekan und der stellvertretenden Dekanin oder dem stellvertretenden Dekan der Medizinischen Fakultät.
 
-<sup>3</sup> Ein Mitglied des Direktoriums vertritt die klinischen, ein anderes die nichtklinischen Bereiche.
+<sup>3</sup> Die Direktorin oder der Direktor Universitäre Medizin steht dem Direktorium vor. Das Direktorium entscheidet im Konsens. Kann keine Einigkeit erzielt werden, entscheidet die Direktorin oder der Direktor Universitäre Medizin.
 
-<sup>4</sup> Die Direktorin oder der Direktor Universitäre Medizin steht dem Direktorium vor. Das Direktorium entscheidet im Konsens. Kann keine Einigkeit erzielt werden, entscheidet die Direktorin oder der Direktor Universitäre Medizin.
+<sup>4</sup> Das Direktorium ist insbesondere zuständig für die
+
+- 1. Umsetzung der Dachstrategie Universitäre Medizin,
+- 2. Entwicklung und Umsetzung der fakultären Strategie,
+- 3. Vorbereitung der Entwicklungs- und Finanzplanung zuhanden des Fakultätsvorstands,
+- 4. Festsetzung des Budgets der Fakultät sowie Zuweisung der Ressourcen an die Institute und weiteren Organisationseinheiten der Fakultät.
 
 <sup>5</sup> Das Direktorium ist zuständig für die
 
@@ -938,45 +943,49 @@ Für die Medizinische Fakultät gelten die §§ 74–80 a, vorbehältlich abweic
 - 2. Budgetplanung der Fakultät sowie die Zuweisung der Ressourcen an die Institute,
 - 3. [^1] Wahrnehmung der fakultären Aufgaben im Rahmen des universitären Immobilienmanagements.
 
-<sup>6</sup> Im Übrigen obliegt ihm die Vorbereitung und Umsetzung von Geschäften im Zuständigkeitsbereich der Direktorin oder des Direktors Universitäre Medizin bzw. der Dekanin oder des Dekans.
-
 ###### § 80d[^25] Direktorin oder Direktor Universitäre Medizin
 
 <sup>1</sup> Der Direktorin oder dem Direktor Universitäre Medizin obliegt die Koordination und operative Leitung des Netzwerks Universitäre Medizin Zürich nach Massgabe der Verordnung über die Forschung und Lehre der Universität im Gesundheitsbereich[^26].
 
-<sup>2</sup> Sie oder er ist ferner zuständig insbesondere für die[^1]
+<sup>2</sup> Sie oder er ist ferner insbesondere zuständig für die[^27]
 
-- 1. Anträge zur Zusammensetzung der Berufungskommissionen sowie auf Ernennung, Beförderung und Entlassung von Professorinnen und Professoren,
-- 2. Anträge zur Entwicklungs- und Finanzplanung,
-- 3. Forschungsplanung,
-- 4. akademische Berichterstattung und Kommunikation,
-- 5. Qualitätssicherung und Evaluation,
-- 6. Vertretung der Medizinischen Fakultät sowie der die Medizinische Fakultät betreffenden Geschäfte der Universitätsleitung nach aussen,
-- 7. Koordination der Forschung und Lehre unter Berücksichtigung der Gesundheitsversorgung mit den Partnerinstitutionen.
+- 1. Vertretung der Medizinischen Fakultät sowie der die Medizinische Fakultät betreffenden Geschäfte der Universitätsleitung nach aussen,
+- 2. Koordination der Forschung und Lehre unter Berücksichtigung der Gesundheitsversorgung mit den Partnerinstitutionen,
+- 3. Verwaltung der finanziellen Mittel und Sicherstellung der Einhaltung des Budgets,
+- 4. Weiterleitung der Anträge zur Zusammensetzung der Berufungskommissionen sowie auf Ernennung, Beförderung und Entlassung von Professorinnen und Professoren an die Universitätsleitung.
 
-<sup>3</sup> Sie oder er kann bestimmte Aufgaben an die Dekanin oder den Dekan und deren bzw. dessen Stellvertreterin oder Stellvertreter übertragen.
+###### § 80e[^27] Fakultätsvorstand
 
-###### § 80e[^25] Dekanin oder Dekan
+<sup>1</sup> Der Fakultätsvorstand setzt sich unter der Leitung der Direktorin oder des Direktors Universitäre Medizin zusammen aus:
 
-<sup>1</sup> Die Dekanin oder der Dekan und deren bzw. dessen Stellvertreterin oder Stellvertreter leiten die Fakultät, soweit dafür nicht die Direktorin oder der Direktor Universitäre Medizin zuständig ist.
+- 1. der Dekanin oder dem Dekan,
+- 2. der stellvertretenden Dekanin oder dem stellvertretenden Dekan,
+- 3. mehreren Vizedekaninnen und Vizedekanen.
 
-<sup>2</sup> Sie sind zuständig für die
+<sup>2</sup> Der Fakultätsvorstand ist insbesondere zuständig für die
 
-- 1. Leitung der Fakultätsversammlung und der weiteren Fakultätsorgane,
-- 2. Führung des Dekanats,
-- 3. [^1] Anträge auf Erteilung und Entzug der Venia Legendi, auf Verleihung, Verlängerung und Entzug der Titularprofessur sowie weitere Personalgeschäfte,
-- 4. Anträge auf Erlass der Institutsordnungen,
-- 5. Planung und Organisation der Ausbildung in Humanmedizin, Zahnmedizin und Chiropraktik,
-- 6. Verwaltung der finanziellen Mittel,
-- 7. Zuteilung von Aufgaben und Zuständigkeiten an die Prodekaninnen oder Prodekane,
-- 8. Förderung von Lehre und Forschung,
-- 9. Förderung des akademischen Nachwuchses und der Chancengleichheit.
+- 1. Anträge zur Entwicklungs- und Finanzplanung,
+- 2. Anträge betreffend Zusammensetzung der Berufungskommissionen,
+- 3. Anträge betreffend Schaffung, Umwandlung und Aufhebung von Lehrstühlen,
+- 4. Zuweisung der Aufgabenbereiche an die Vizedekaninnen und Vizedekane.
 
-<sup>3</sup> Sie wirken mit an der Vorbereitung und Umsetzung der Geschäfte im Zuständigkeitsbereich der Direktorin oder des Direktors Universitäre Medizin.
+<sup>3</sup> Die Mitglieder des Fakultätsvorstands sind insbesondere zuständig für die
 
-###### § 80f[^25] Organisationsreglement
+- 1. Leitung der Fakultätsversammlung, des Fakultätsausschusses und fakultärer Kommissionen,
+- 2. Führungsverantwortung gegenüber Professorinnen und Professoren,
+- 3. Mitwirkung an Berufungsverhandlungen gemeinsam mit dem zuständigen Mitglied der Universitätsleitung,
+- 4. Planung des Raumbedarfs und Verwaltung der fakultären Infrastruktur,
+- 5. Aufsicht über die Institute,
+- 6. Anträge auf Erlass der Institutsordnungen,
+- 7. Förderung von Lehre und Forschung,
+- 8. Forschungsplanung,
+- 9. Förderung des akademischen Nachwuchses und der Chancengleichheit,
+- 10. akademische Berichterstattung,
+- 11. Qualitätssicherung und Evaluation.
 
-Das Organisationsreglement der Medizinischen Fakultät[^27] regelt die Einzelheiten.
+###### § 80f[^27] Organisationsreglement
+
+Das Organisationsreglement der Medizinischen Fakultät der Universität Zürich[^28] regelt die Einzelheiten betreffend Zuständigkeiten und Aufgaben der fakultären Organe und Gremien sowie ihrer Mitglieder.
 
 ### C. Institute und weitere Organisationseinheiten[^1]
 
@@ -1006,7 +1015,7 @@ Das Organisationsreglement der Medizinischen Fakultät[^27] regelt die Einzelhei
 - 2. die Verteilung der zugewiesenen Ressourcen innerhalb des Instituts,
 - 3. die Berichterstattung für ihren Bereich.
 
-###### § 82a[^28] Weitere Organisationseinheiten
+###### § 82a[^29] Weitere Organisationseinheiten
 
 <sup>1</sup> Die Fakultäten können weitere Organisationseinheiten bilden und ihnen Kompetenzen übertragen.
 
@@ -1042,7 +1051,7 @@ Das Organisationsreglement der Medizinischen Fakultät[^27] regelt die Einzelhei
 
 <sup>3</sup> Titularprofessorinnen und -professoren, die vor dem 1. August 2017 ernannt worden sind, haben das Recht, den Titel bis 31. Juli 2023 weiterzuführen. Vorbehalten bleibt der Entzug des Titels aus wichtigen Gründen. Lehrleistungen und Entschädigung richten sich nach Abs. 1.
 
-###### § 85[^29]
+###### § 85[^30]
 
 [^1]: Fassung gemäss URB vom 16. Dezember 2019 (OS 75, 131; ABl 2020-01-31). In Kraft seit 1. April 2020.
 [^2]: OS 55, 12.
@@ -1070,9 +1079,10 @@ Das Organisationsreglement der Medizinischen Fakultät[^27] regelt die Einzelhei
 [^24]: Eingefügt durch URB vom 27. Juni 2005 (OS 60, 448). In Kraft seit 1. Januar 2006.
 [^25]: Eingefügt durch URB vom 30. Januar 2017 (OS 72, 339; ABl 2017-03-03). In Kraft seit 1. August 2018.
 [^26]: LS 415.16.
-[^27]: LS 415.431.
-[^28]: Nummerierung gemäss URB vom 16. Dezember 2019 (OS 75, 131; ABl 2020-01-31). In Kraft seit 1. April 2020.
-[^29]: Aufgehoben durch URB vom 7. Dezember 2020 (OS 76, 40; ABl 2020-12-18). In Kraft seit 1. März 2021.
-[^30]: SR 220.
-[^31]: SR 818.101.24.
-[^32]: Eingefügt durch URB vom 16. April 2020 (OS 75, 247; ABl 2020-04-24). In Kraft seit 4. Mai 2020.
+[^27]: Fassung gemäss URB vom 31. Mai 2021 (OS 76, 237; ABl 2021-06-04). In Kraft seit 1. August 2021.
+[^28]: LS 415.431.
+[^29]: Nummerierung gemäss URB vom 16. Dezember 2019 (OS 75, 131; ABl 2020-01-31). In Kraft seit 1. April 2020.
+[^30]: Aufgehoben durch URB vom 7. Dezember 2020 (OS 76, 40; ABl 2020-12-18). In Kraft seit 1. März 2021.
+[^31]: SR 220.
+[^32]: SR 818.101.24.
+[^33]: Eingefügt durch URB vom 16. April 2020 (OS 75, 247; ABl 2020-04-24). In Kraft seit 4. Mai 2020.
