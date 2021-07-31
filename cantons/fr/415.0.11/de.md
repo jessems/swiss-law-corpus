@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "415.0.11"
 title: "Reglement für das Lehrpersonal, das der Direktion für Erziehung, Kultur und Sport untersteht"
 lang: "de"
-version: "2018-05-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/415.0.11/versions/5187/show_as_json"
+version: "2021-08-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/415.0.11/versions/6845/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5153"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement für das Lehrpersonal, das der Direktion für Erziehung, Kultur und Sp
 
 (LPR)
 
-vom 14.03.2016 (Fassung in Kraft getreten am 01.05.2018)
+vom 14.03.2016 (Fassung in Kraft getreten am 01.08.2021)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -46,7 +46,7 @@ beschliesst:
 <sup>1</sup> Das Lehrpersonal im Sinne dieses Reglements umfasst:
 
 - a) die Lehrpersonen der Primarschulen, der Sonderklassen und der Orientierungsschule;
-- b) die Lehrpersonen und die Vorsteherinnen und Vorsteher der Mittelschulen.
+- b) die Lehrpersonen der Mittelschulen.
 
 ###### Art. 4 Amt für Ressourcen
 
@@ -501,12 +501,14 @@ beschliesst:
 | 17.04.2018 | Art. 38 | geändert | 01.05.2018 | 2018_023 |
 | 17.04.2018 | Art. 39 | aufgehoben | 01.05.2018 | 2018_023 |
 | 17.04.2018 | Art. 39a | eingefügt | 01.05.2018 | 2018_023 |
+| 26.05.2021 | Art. 3 Abs. 1, b) | geändert | 01.08.2021 | 2021_056 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 14.03.2016 | 01.03.2016 | 2016_036 |
+| Art. 3 Abs. 1, b) | geändert | 26.05.2021 | 01.08.2021 | 2021_056 |
 | Art. 37 | geändert | 17.04.2018 | 01.05.2018 | 2018_023 |
 | Art. 38 | geändert | 17.04.2018 | 01.05.2018 | 2018_023 |
 | Art. 39 | aufgehoben | 17.04.2018 | 01.05.2018 | 2018_023 |

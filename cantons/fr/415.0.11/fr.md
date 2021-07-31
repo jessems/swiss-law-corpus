@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "415.0.11"
 title: "Reglement für das Lehrpersonal, das der Direktion für Erziehung, Kultur und Sport untersteht"
 lang: "fr"
-version: "2018-05-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/415.0.11/versions/5187/show_as_json"
+version: "2021-08-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/415.0.11/versions/6845/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5153"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement relatif au personnel enseignant de la Direction de l'instruction publ
 
 (RPEns)
 
-du 14.03.2016 (version entrée en vigueur le 01.05.2018)
+du 14.03.2016 (version entrée en vigueur le 01.08.2021)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -46,7 +46,7 @@ Arrête:
 <sup>1</sup> Par personnel enseignant, on entend:
 
 - a) les enseignants et enseignantes des écoles primaires et du cycle d'orientation;
-- b) les professeur-e-s et les proviseur-e-s des écoles du secondaire du deuxième degré.
+- b) les enseignants et enseignantes des écoles du secondaire du deuxième degré.
 
 ###### Art. 4 Service des ressources
 
@@ -501,12 +501,14 @@ Arrête:
 | 17.04.2018 | Art. 38 | modifié | 01.05.2018 | 2018_023 |
 | 17.04.2018 | Art. 39 | abrogé | 01.05.2018 | 2018_023 |
 | 17.04.2018 | Art. 39a | introduit | 01.05.2018 | 2018_023 |
+| 26.05.2021 | Art. 3 al. 1, b) | modifié | 01.08.2021 | 2021_056 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 14.03.2016 | 01.03.2016 | 2016_036 |
+| Art. 3 al. 1, b) | modifié | 26.05.2021 | 01.08.2021 | 2021_056 |
 | Art. 37 | modifié | 17.04.2018 | 01.05.2018 | 2018_023 |
 | Art. 38 | modifié | 17.04.2018 | 01.05.2018 | 2018_023 |
 | Art. 39 | abrogé | 17.04.2018 | 01.05.2018 | 2018_023 |
