@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "441.200"
 title: "Ordnung über Nebentätigkeiten, Vereinbarungen mit Dritten und die Verwertung von geistigem Eigentum im Rahmen der universitären Tätigkeit"
 lang: "de"
-version: "2018-07-09"
-source: "https://www.lexfind.ch/tolv/186428/de"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/223126/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2729"
 format: "pdf"
 ---
@@ -16,15 +16,15 @@ Nebentätigkeiten, Vereinb. mit Dritten, geistiges Eigentum: Ordnung
 Ordnung über Nebentätigkeiten, Vereinbarungen mit Dritten und die
 Verwertung von geistigem Eigentum im Rahmen der universitären
 Tätigkeit
-Vom 18. August 2004 (Stand 9. Juli 2018)
+Vom 18. August 2004 (Stand 1. August 2021)
 Der Universitätsrat der Universität Basel,
 gestützt auf § 21 lit. i des Vertrags zwischen den Kantonen Basel-Landschaft und Basel-Stadt über
-die gemeinsame Trägerschaft der Universität Basel von 27. Juni 2006 1) und auf § 49 der Personalordnung der Universität Basel vom 22. Oktober 1998 2), beschliesst: 3)
+die gemeinsame Trägerschaft der Universität Basel von 27. Juni 2006 1) und auf § 49 der Personalordnung der Universität Basel vom 19. Februar 2009 2), beschliesst:
 Präambel
 Die Universität Basel ist sich der gesellschaftlichen Verpflichtung bewusst, die durch Wissen entsteht. Sie begrüsst schöpferische, erfinderische und innovative Leistungen ihrer Angehörigen und unterstützt den rechtlichen Schutz derartiger Leistungen sowie deren Verwertung mittels Wissens- und
 Technologietransfer. Sie unterstützt darüber hinaus praxisbezogene Zusammenarbeit mit Dritten und
 Nebentätigkeiten der Universitätsangehörigen, soweit diese zur Förderung von Lehre und Forschung,
-zur Fort- und Weiterbildung, zur gesellschaftlichen Verankerung der Universität oder zum Wissenstransfer beitragen.
+zur Fort- und Weiterbildung, zur gesellschaftlichen Verankerung der Universität oder zum Wissenstransfer beitragen. 3)
 
 I. Geltungsbereich
 § 1
@@ -62,9 +62,9 @@ der Erfüllung des universitären Arbeitsauftrags in Lehre, Forschung, Dienstlei
 8)
 9)
 
-SG 440.100.
-Diese Ordnung ist aufgehoben. Massgebend ist jetzt die Personalordnung der Universität Basel vom 19. 2. 2009 (SG 441.100).
-Ingress in der Fassung des Universitätsratsbeschlusses vom 24. 5. 2007 (wirksam seit 9. 8. 2007).
+SG 442.100
+SG 441.100
+Fassung vom 14. Juni 2021, in Kraft seit 1. August 2021 (KB 19.06.2021)
 Fassung vom 18. April 2018, in Kraft seit 9. Juli 2018 (KB 04.07.2018)
 Fassung vom 18. April 2018, in Kraft seit 9. Juli 2018 (KB 04.07.2018)
 Fassung vom 18. April 2018, in Kraft seit 9. Juli 2018 (KB 04.07.2018)
@@ -80,31 +80,51 @@ Nebentätigkeiten, Vereinb. mit Dritten, geistiges Eigentum: Ordnung
 441.200
 
 Zu den Nebentätigkeiten im Sinne dieser Ordnung gehören insbesondere: 10)
-a) 11) Mandate in Führungs- und Aufsichtsgremien von juristischen Personen des privaten und des
-öffentlichen Rechts und anderen Gesellschaften;
+a) 11)
+Mandate in Führungs- und Aufsichtsgremien von juristischen Personen des privaten und
+des öffentlichen Rechts und anderen Gesellschaften;
 12)
-b) öffentliche Ämter in Organen der Exekutive, Legislative oder Judikative von Gemeinwesen;
-c) 13) externe Lehrverpflichtungen und Tätigkeiten als Referentin oder Referent im Rahmen eines
-Curriculums an einer anderen Bildungsinstitution;
-d) 14) Mitwirkung in universitätsexternen wissenschaftlichen oder forschungspolitischen Gremien
-und Schiedsgerichten (ohne Schweizerischer Nationalfonds und Europäische Forschungsprogramme);
-15)
-e)
+b)
+öffentliche Ämter in Organen der Exekutive, Legislative oder Judikative von Gemeinwesen;
+13)
+c)
+externe Lehrverpflichtungen und Tätigkeiten als Referentin oder Referent im Rahmen eines Curriculums an einer anderen Bildungsinstitution;
+14)
+d)
+Mitwirkung in universitätsexternen wissenschaftlichen oder forschungspolitischen Gremien und Schiedsgerichten (ohne Schweizerischer Nationalfonds und Europäische Forschungsprogramme);
+e) 15)
 Beratungstätigkeiten im Fachgebiet der Mitarbeiterin oder des Mitarbeiters und andere
 Dienstleistungen im Sinne des Wissens- und Technologietransfers.
 
 Folgende eng an den universitären Auftrag gebundene Tätigkeiten gelten nicht als Nebentätigkeiten,
 auch wenn diese Tätigkeiten von der Leistungsempfängerin bzw. vom Leistungsempfänger finanziell
 honoriert werden: 16)
-a) 17) Tätigkeiten für Fachveröffentlichungen;
-b) 18) Vorträge im Rahmen des Fachgebietes der Mitarbeiterin oder des Mitarbeiters;
-c) 19) Teilnahme an und Organisation von wissenschaftlichen Tagungen;
-d) 20) Mitwirkung in Gremien des Schweizerischen Nationalfonds oder der EU-Forschungsprogramme;
-e) 21) Tätigkeiten als Expertin oder Experte an Fachprüfungen;
-f) 22) Erstellung einzelner Gutachten im Fachgebiet zugunsten von Forschungsanträgen und -arbeiten, Berufungs- und Evaluationsverfahren sowie für Fachveröffentlichungen und Fachgremien;
-g) 23) Koordinations-, Leitungs- und Lehrtätigkeit im Rahmen von Weiter- und Ausbildungsprogrammen der Universität Basel ausserhalb der grundständigen Lehre;
-h) 24) Tätigkeiten als Gutachterin oder Gutachter und andere Dienstleistungen im Namen und Auftrag der Universität;
-i) 25) Mandate im direkten Auftrag der Universität.
+a) 17)
+Tätigkeiten für Fachveröffentlichungen;
+18)
+b)
+Vorträge im Rahmen des Fachgebietes der Mitarbeiterin oder des Mitarbeiters;
+c) 19)
+Teilnahme an und Organisation von wissenschaftlichen Tagungen;
+20)
+d)
+Mitwirkung in Gremien des Schweizerischen Nationalfonds oder der EU-Forschungsprogramme;
+21)
+e)
+Tätigkeiten als Expertin oder Experte an Fachprüfungen;
+f) 22)
+Erstellung einzelner Gutachten im Fachgebiet zugunsten von Forschungsanträgen und arbeiten, Berufungs- und Evaluationsverfahren sowie für Fachveröffentlichungen und
+Fachgremien;
+23)
+g)
+Koordinations-, Leitungs- und Lehrtätigkeit im Rahmen von Weiter- und Ausbildungsprogrammen der Universität Basel ausserhalb der grundständigen Lehre;
+24)
+h)
+Tätigkeiten als Gutachterin oder Gutachter und andere Dienstleistungen im Namen und
+Auftrag der Universität;
+25)
+i)
+Mandate im direkten Auftrag der Universität.
 3
 
 Nebentätigkeiten, die in der Freizeit für eine gemeinnützige Organisation erbracht werden und in keinem Zusammenhang mit der Tätigkeit an der Universität stehen, unterliegen nicht den Bestimmungen
@@ -212,11 +232,16 @@ III. Nebentätigkeiten
 Zulässigkeit 31)
 
 Nebentätigkeiten sind zulässig, wenn sie 32)
-a) 33) die universitäre Aufgabenerfüllung, insbesondere die Unabhängigkeit in Lehre und Forschung, nicht beeinträchtigen;
+a) 33)
+die universitäre Aufgabenerfüllung, insbesondere die Unabhängigkeit in Lehre und Forschung, nicht beeinträchtigen;
 34)
-b) mit der Stellung an der Universität vereinbar sind;
-c) 35) und allgemein die Interessen der Universität und ihrer Angehörigen nicht verletzen.
-d) 36) …
+b)
+mit der Stellung an der Universität vereinbar sind;
+c) 35)
+und allgemein die Interessen der Universität und ihrer Angehörigen nicht verletzen.
+36)
+d)
+…
 
 27)
 28)
@@ -244,9 +269,12 @@ Aufgehoben am 18. April 2018, in Kraft seit 9. Juli 2018 (KB 04.07.2018)
 
 Nebentätigkeiten, Vereinb. mit Dritten, geistiges Eigentum: Ordnung
 
+e) 37)
+
 441.200
 
-e) 37) …
+…
+
 Für Nebentätigkeiten gemäss § 2 Abs. 2, die in einem direkten Bezug zum vertretenen Wissenschaftsgebiet stehen und dem Wissens- und Technologietransfer dienen, darf bis zu 20% der vertraglichen Arbeitszeit eingesetzt werden (entspricht 44 Tagen pro Jahr bei einem Beschäftigungsgrad von
 100%), sofern der universitäre Auftrag vollständig erfüllt wird. Über Ausnahmen entscheidet das Rektorat, wobei für Nebentätigkeiten von mehr als 20% eine entsprechende Reduktion des Beschäftigungsgrades vertraglich vereinbart werden kann. 38)
 2
@@ -257,12 +285,23 @@ Deklaration und Offenlegung 40)
 
 Nebentätigkeiten gemäss § 2 Abs. 1 und 2 von Angehörigen des Rektorats und der Gruppierung I
 müssen unabhängig von der Bewilligungspflicht am Ende jedes Kalenderjahres dem Rektorat vollständig deklariert werden. Die Selbstdeklaration gibt pro Nebentätigkeit Auskunft über: 41)
-a) 42) die Art der Nebentätigkeit und die Organisation, für welche die Nebentätigkeit erbracht wird;
-b) 43) die zeitliche Belastung;
-c) 44) die privaten Einnahmen, soweit diese nicht im Rahmen einer Reduktion des universitären Beschäftigungsgrades erzielt werden;
-d) 45) den Umfang der Inanspruchnahme von Infrastruktur der Universität;
-e) 46) den Umfang der Inanspruchnahme des Personals der Universität;
-f) 47) die Entstehung weiterer Kosten für die Universität.
+a) 42)
+die Art der Nebentätigkeit und die Organisation, für welche die Nebentätigkeit erbracht
+wird;
+43)
+b)
+die zeitliche Belastung;
+c) 44)
+die privaten Einnahmen, soweit diese nicht im Rahmen einer Reduktion des universitären
+Beschäftigungsgrades erzielt werden;
+45)
+d)
+den Umfang der Inanspruchnahme von Infrastruktur der Universität;
+e) 46)
+den Umfang der Inanspruchnahme des Personals der Universität;
+47)
+f)
+die Entstehung weiterer Kosten für die Universität.
 1
 
 Die Nebentätigkeiten gemäss § 2 Abs. 2 lit. a) und b) von Angehörigen des Rektorats und der Grup pierung I werden von der Universität offengelegt. Dies betrifft ausschliesslich die Art der Nebentätig keit und die Organisation, für welche die Nebentätigkeit erbracht wird. Alle übrigen Nebentätigkeiten
@@ -274,13 +313,19 @@ und hierzu deklarierten Informationen werden vertraulich behandelt und nicht ver
 Bewilligung 50)
 
 Folgende Nebentätigkeiten von Angehörigen des Rektorats und der Gruppierung I sind vorgängig bewilligungspflichtig: 51)
-a) 52) Tätigkeiten in Führungs- und Aufsichtsgremien von juristischen Personen des privaten und
-des öffentlichen Rechts und anderer Gesellschaften, soweit es sich nicht um reine Berufsverbände bzw. Fachgremien oder Alumniorganisationen handelt;
-53)
-b) öffentliche Ämter in Organen der Exekutive, Legislative oder Judikative von Gemeinwesen;
-c) 54) Präsidien in universitätsexternen forschungspolitischen Kommissionen und Gremien;
-d) 55) Nebentätigkeiten mit einem vertraglich fixierten Beschäftigungsgrad, welcher zusammen mit
-der Anstellung an der Universität mehr als 100% ergibt, und einer Laufzeit von mehr als einem Jahr bzw. einer mehrmonatigen Kündigungsfrist innerhalb einer festen Anstellung.
+a) 52)
+Tätigkeiten in Führungs- und Aufsichtsgremien von juristischen Personen des privaten
+und des öffentlichen Rechts und anderer Gesellschaften, soweit es sich nicht um reine
+Berufsverbände bzw. Fachgremien oder Alumniorganisationen handelt;
+b) 53)
+öffentliche Ämter in Organen der Exekutive, Legislative oder Judikative von Gemeinwesen;
+c) 54)
+Präsidien in universitätsexternen forschungspolitischen Kommissionen und Gremien;
+55)
+d)
+Nebentätigkeiten mit einem vertraglich fixierten Beschäftigungsgrad, welcher zusammen
+mit der Anstellung an der Universität mehr als 100% ergibt, und einer Laufzeit von mehr
+als einem Jahr bzw. einer mehrmonatigen Kündigungsfrist innerhalb einer festen Anstellung.
 1
 
 37)
@@ -336,21 +381,22 @@ einzuholen. 56)
 Die Bewilligung von Nebentätigkeiten gemäss Abs. 1 wird für Angehörige des Rektorats vom Universitätsrat und für Angehörige der Gruppierung I vom Rektorat erteilt. Diese kann mit Auflagen verknüpft werden, um sicherzustellen, dass auch im Laufe der Tätigkeit keine Interessenskonflikte entstehen. 57)
 4
 Nebentätigkeiten von Angehörigen aller Gruppierungen, bei welchen Infrastruktur und Personal mit
-einer Abgeltungspficht gemäss § 9 eingesetzt werden oder der Universität daraus anderweitig Zusatzkosten entstehen, sind von der Verwaltungsdirektion zu bewilligen. 58)
+einer Abgeltungspflicht gemäss § 9 eingesetzt werden oder der Universität daraus anderweitig Zusatzkosten entstehen, sind vom Vizerektorat People and Culture zu bewilligen. 58)
 5
 Nebentätigkeiten während der Arbeitszeiten gemäss § 7 Abs. 2 von Angehörigen der Gruppierung II
-und III sind von der vorgesetzten Stelle und von jenen der Gruppierung IV von der Verwaltungsdirek torin bzw. vom Verwaltungsdirektor vorgängig zu bewilligen. 59)
+und III sind von der vorgesetzten Stelle und von jenen der Gruppierung IV von der Vizerektorin bzw.
+vom Vizerektor People and Culture vorgängig zu bewilligen. 59)
 6
 Der Universitätsrat bzw. das Rektorat kann eine Nebentätigkeit verbieten bzw. eine Bewilligung ent ziehen, wenn durch diese Nebentätigkeit die Zulässigkeit gemäss § 7 verletzt wird. 60)
 2
 
 § 7c 61)
 
-Bewilligungspflicht für die privatärztliche Tätigkeit von Zahnärztinnen und Zahnärzten
+…
 
 § 8 62)
 
-Erteilung und Entzug der Bewilligung
+…
 
 § 9 63)
 
@@ -361,9 +407,13 @@ Nebentätigkeit anderweitig Kosten, so sind diese vollumfänglich und inklusive 
 2
 Die Nutzung des eigenen Büroplatzes (inkl. IT, Telefon und Bürogeräte) im üblichen Umfang muss
 der Universität nicht entschädigt werden. 65)
-a) 66) …
-b) 67) …
-c) 68) …
+a) 66)
+…
+b) 67)
+…
+68)
+c)
+…
 1
 
 Zur Förderung der Innovation und des Technologietransfers kann das Rektorat die Abgeltung teilweise erlassen, sofern den mutmasslichen Kosten für die Universität potenziell Einnahmen gegenüberstehen. 69)
@@ -387,12 +437,12 @@ Zur Förderung der Innovation und des Technologietransfers kann das Rektorat die
 69)
 70)
 
-Abgeltung für Inanspruchnahme von wissenschaftlichem Personal
+…
 
 Fassung vom 18. April 2018, in Kraft seit 9. Juli 2018 (KB 04.07.2018)
 Eingefügt am 18. April 2018, in Kraft seit 9. Juli 2018 (KB 04.07.2018)
-Eingefügt am 18. April 2018, in Kraft seit 9. Juli 2018 (KB 04.07.2018)
-Eingefügt am 18. April 2018, in Kraft seit 9. Juli 2018 (KB 04.07.2018)
+Fassung vom 14. Juni 2021, in Kraft seit 1. August 2021 (KB 19.06.2021)
+Fassung vom 14. Juni 2021, in Kraft seit 1. August 2021 (KB 19.06.2021)
 Eingefügt am 18. April 2018, in Kraft seit 9. Juli 2018 (KB 04.07.2018)
 Aufgehoben am 18. April 2018, in Kraft seit 9. Juli 2018 (KB 04.07.2018)
 Aufgehoben am 18. April 2018, in Kraft seit 9. Juli 2018 (KB 04.07.2018)
@@ -456,7 +506,7 @@ Vereinbarungen mit Dritten, die geldwerte Leistungen zum Inhalt haben, berücksi
 Die universitäre Gliederungseinheit, welche die Leistungen aus dem Vertrag erbringt, erhält davon
 ein Viertel, drei Viertel gehen an die zentrale Verwaltung.
 3
-Falls im Rahmen einer Vereinbarung mit Dritten universitäre Einrichtungen benützt und/oder universitäres Personal beansprucht wird, ist mit der zuständigen Verwaltungs-, Departements- oder Institutsleitung eine angemessene Abgeltung zu vereinbaren.
+Falls im Rahmen einer Vereinbarung mit Dritten universitäre Einrichtungen benützt und/oder universitäres Personal beansprucht wird, ist mit der zuständigen Ressort-, Fakultäts-, Departements- oder In stitutsleitung eine angemessene Abgeltung zu vereinbaren. 71)
 1
 
 V. Fachstelle
@@ -467,19 +517,23 @@ Die WTT-Stelle ist dem Rektorat unterstellt.
 Die WTT-Stelle nimmt im Auftrag des Rektorats insbesondere die folgenden Aufgaben wahr – falls
 im Einzelfall erforderlich, unter Inanspruchnahme universitätsexterner Dienstleistungen:
 a)
-Sie betreut und berät Universitätsangehörige bei der Ausgestaltung von Vereinbarungen mit
-universitätsexternen Partnerinnen bzw. Partnern;
-b) Sie erteilt Auskünfte über Schutzrechte und meldet Patente, Marken und Designs an;
+Sie betreut und berät Universitätsangehörige bei der Ausgestaltung von Vereinbarungen
+mit universitätsexternen Partnerinnen bzw. Partnern;
+b)
+Sie erteilt Auskünfte über Schutzrechte und meldet Patente, Marken und Designs an;
 c)
-Sie bemüht sich um die Verwertung des an der Universität geschaffenen geistigen Eigentums;
-d) Sie unterstützt Universitätsangehörige bei der Gründung eines eigenen Unternehmens;
+Sie bemüht sich um die Verwertung des an der Universität geschaffenen geistigen
+Eigentums;
+d)
+Sie unterstützt Universitätsangehörige bei der Gründung eines eigenen Unternehmens;
 e)
-Sie wacht über den Schutz von dem an der Universität geschaffenen geistigen Eigentum und
-die Einhaltung von Verträgen mit Dritten.
+Sie wacht über den Schutz von dem an der Universität geschaffenen geistigen Eigentum
+und die Einhaltung von Verträgen mit Dritten.
 1
 
-Die WTT-Stelle ist über Verhandlungen betreffend Vereinbarungen, die in den Geltungsbereich dieser Ordnung fallen, möglichst frühzeitig zu informieren.
-3
+71)
+
+Fassung vom 14. Juni 2021, in Kraft seit 1. August 2021 (KB 19.06.2021)
 
 6
 
@@ -487,6 +541,8 @@ Nebentätigkeiten, Vereinb. mit Dritten, geistiges Eigentum: Ordnung
 
 441.200
 
+Die WTT-Stelle ist über Verhandlungen betreffend Vereinbarungen, die in den Geltungsbereich dieser Ordnung fallen, möglichst frühzeitig zu informieren.
+4
 Die WTT-Stelle wahrt bei der Ausübung ihrer Tätigkeit strikte Vertraulichkeit gegenüber im konkreten Einzelfall nicht betroffenen Personen und Institutionen ausserhalb und innerhalb der Universität.
 5
 Die WTT-Stelle behandelt die Anliegen im Geltungsbereich dieser Ordnung zügig und trägt den im
@@ -501,7 +557,7 @@ Die Kosten einer Patentierung werden bei einem positiven Entscheid über die Erf
 18) von der Universität getragen.
 9
 Die Leistungen der WTT-Stelle werden regelmässig evaluiert.
-4
+3
 
 VI. Verwertung von geistigem Eigentum
 § 15
@@ -603,7 +659,7 @@ Weitere Einschränkungen des Publikationsrechts von Universitätsangehörigen si
 Grund und im Einverständnis mit den Betroffenen möglich. Dabei sind allfällige gegenläufige Interessen der Universität zu berücksichtigen.
 1
 
-§ 20a 71)
+§ 20a 72)
 
 Übergangsbestimmung
 
@@ -613,14 +669,14 @@ werden, gelten per sofort als bewilligt.
 1
 
 VII. Rechtsmittel
-§ 21 72)
+§ 21 73)
 Verfügungen des Rektorats aufgrund dieser Ordnung können, gemäss § 30 des Vertrags zwischen
 den Kantonen Basel-Landschaft und Basel-Stadt über die gemeinsame Trägerschaft der Universität
 Basel vom 27. Juni 2006, bei der vom Universitätsrat gewählten Rekurskommission angefochten werden.
 1
 
-71)
 72)
+73)
 
 Eingefügt am 18. April 2018, in Kraft seit 9. Juli 2018 (KB 04.07.2018)
 § 21 in der Fassung des Universitätsratsbeschlusses vom 24. 5. 2007 (wirksam seit 9. 8. 2007).
@@ -636,13 +692,13 @@ VIII. Schlussbestimmungen
 
 Wirksamkeit
 
-Diese Ordnung ist zu publizieren; sie wird sofort wirksam. 73)
+Diese Ordnung ist zu publizieren; sie wird sofort wirksam. 74)
 2
 Sie ersetzt die Ordnung über Nebentätigkeiten und Zusammenarbeit mit Dritten im Rahmen der
 Haupttätigkeit an der Universität Basel vom 9. Dezember 1999.
 1
 
-73)
+74)
 
 Wirksam seit 23. 9. 2004.
 
