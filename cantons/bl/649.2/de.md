@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "649.2"
 title: "Regionales Schulabkommen über die gegenseitige Aufnahme von Auszubildenden und Ausrichtung von Beiträgen"
 lang: "de"
-version: "2020-08-01"
-source: "https://www.lexfind.ch/tolv/207089/de"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/213951/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1953"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Regionales Schulabkommen über die gegenseitige
 Aufnahme von Auszubildenden und Ausrichtung von
 Beiträgen (RSA 2009)
-Vom 19. August 2008 (Stand 1. August 2020)
+Vom 19. August 2008 (Stand 1. August 2021)
 
 Zwischen den Kantonen Aargau, Basel-Landschaft, Basel-Stadt, Bern, Freiburg, Luzern, Solothurn, Wallis und Zürich, nachfolgend Abkommenskantone
 genannt, wird folgendes Abkommen getroffen:
