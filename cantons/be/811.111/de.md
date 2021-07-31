@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "811.111"
 title: "Verordnung über die beruflichen Tätigkeiten im Gesundheitswesen"
 lang: "de"
-version: "2021-03-01"
-source: "https://www.lexfind.ch/tolv/201995/de"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/207872/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20167"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die beruflichen Tätigkeiten im Gesundheitswesen
 (Gesundheitsverordnung, GesV)
-vom 24.10.2001 (Stand 01.03.2021)
+vom 24.10.2001 (Stand 01.08.2021)
 
 Der Regierungsrat des Kantons Bern,
 in Ausführung von Artikel 14 bis 38 des Gesundheitsgesetzes vom 2. Dezember 19841) (GesG) und des Bundesgesetzes über Arzneimittel und Medizinprodukte vom 15. Dezember 20002) (Heilmittelgesetz, HMG) und
@@ -289,105 +289,45 @@ b*
 Adressänderungen sowie andere wesentliche Änderungen der Betriebsräumlichkeiten und -einrichtungen,
 Geschäftsschliessungen, Handänderungen sowie Wechsel der Betriebsleitung oder der verantwortlichen Fachperson.
 
+1.5 Zuständigkeiten
+Art. 11–14 *
+
+…*
+
 811.111
 
 6
 
-1.5 Zuständigkeiten
-Art. 11
-Kantonsarztamt
+Art. 14a * Gesundheitsamt
 1
-Das Kantonsarztamt (KAZA) ist die zuständige Stelle für die Erteilung der Berufsausübungsbewilligungen für folgende Berufe
-a
-Ärztinnen und Ärzte,
-b
-Zahnärztinnen und Zahnärzte,
-c
-Chiropraktorinnen und Chiropraktoren,
-d
-Psychotherapeutinnen und Psychotherapeuten,
-e * Hebammen und Entbindungspfleger,
-f
-Physiotherapeutinnen und Physiotherapeuten,
-g
-Ergotherapeutinnen und Ergotherapeuten,
-h
-Augenoptikerinnen und Augenoptiker,
-i
-Ernährungsberaterinnen und Ernährungsberater,
-k
-Podologinnen und Podologen,
-l
-Dentalhygienikerinnen und Dentalhygieniker,
-m Rettungssanitäterinnen und Rettungssanitäter,
-n
-Heilpraktikerinnen und Heilpraktiker,
-o
-Homöopathinnen und Homöopathen,
-p
-Akupunkteurinnen und Akupunkteure,
-q
-Therapeutinnen und Therapeuten der TCM,
-r
-Osteopathinnen und Osteopathen.
+Das Gesundheitsamt ist die zuständige Stelle für die Erteilung der Berufsausübungsbewilligungen für die in Artikel 2 Absatz 1 genannten Gesundheitsfachpersonen.
 2
-…*
-3
 
+Es ist die zuständige Stelle für die Erteilung der Betriebsbewilligung für folgende Betriebe:
 a
 b
+c
 
-Es ist in seinem Fachbereich die zuständige Stelle gemäss GesG für
+Apotheken,
+Drogerien,
+Spitex-Organisationen.
+3
+Es ist die zuständige Stelle gemäss GesG für
+a
+b
 
 die Inspektion der Einrichtungen und Räumlichkeiten,
 den Ausschluss von der Notfalldienstpflicht, die ersatzweise Regelung des
 ambulanten Notfalldienstes und den Erlass von Verfügungen bei Streitigkeiten aus der Notfalldienstpflicht gemäss Artikel 30a GesG,
 c
-die Beschränkung oder das Verbot der Werbung für bestimmte Heilverfahren zum Schutz der Gesundheit und zum Schutz gegen Täuschung und
-Irreführung der Patientinnen und Patienten gemäss Artikel 29 Absatz 3
-GesG.
-4
-Es ist für alle Berufsgruppen gemäss dieser Verordnung die zuständige Stelle
-für die Entbindung von der Schweigepflicht gemäss Artikel 8 Absatz 2 und Artikel 27 Absatz 2 GesG. *
-
-7
-
-811.111
-
-Art. 12
-Kantonsapothekeramt
-1
-Das Kantonsapothekeramt (KAPA) ist die zuständige Stelle für die Erteilung
-der Berufsausübungsbewilligungen für folgende Berufe
-a
-b
-
-Apothekerinnen und Apotheker,
-Drogistinnen und Drogisten.
-2
-Es ist die zuständige Stelle für die Erteilung der Betriebsbewilligungen für folgende Betriebe
-a
-b
-
-Apotheken,
-Drogerien.
-3
-Es ist die zuständige Stelle für die Erteilung folgender bundesrechtlicher Bewilligungen: *
-a
-b
-
-Bewilligung für den Versandhandel mit Arzneimitteln (Art. 27 Abs. 4 HMG),
-Bewilligung für Betriebe, die Blut oder labile Blutprodukte nur lagern (Art.
-34 Abs. 4 HMG),
-c * Bewilligung für die Herstellung von Arzneimitteln nach Formula magistralis, Formula officinalis, Formula hospitalis oder nach eigener Formel (Art.
-6 der Verordnung des Bundesrates vom 17. Oktober 2001 über die Bewilligungen im Arzneimittelbereich [Arzneimittel-Bewilligungsverordnung,
-AMBV]1)),
+die Anordnung administrativer Massnahmen gemäss Artikel 17, 17a, 17b
+und 19a GesG,
 d
-Ermächtigung von Beraterinnen und Beratern von Familienplanungsstellen, im Rahmen ihrer Tätigkeit die «Pille danach» abzugeben (Art. 25c der
-Verordnung des Bundesrates vom 17. Oktober 2001 über die Arzneimittel
-[Arzneimittelverordnung, VAM2)]).
+die Entgegennahme von Mitteilungen und die Führung des Registers gemäss Artikel 20 GesG,
+e
+die Entgegennahme der Informationen gemäss Artikel 49a GesG.
 4
-Es ist in seinem Fachbereich die zuständige Stelle gemäss GesG für
+Es ist die zuständige Stelle für die Erteilung folgender bundesrechtlicher Bewilligungen:
 a
 b
 c
@@ -395,44 +335,29 @@ c
 1)
 2)
 
-die Inspektion der Einrichtungen und Räumlichkeiten,
-den Ausschluss von der Notfalldienstpflicht, die ersatzweise Regelung des
-ambulanten Notfalldienstes und den Erlass von Verfügungen bei Streitigkeiten aus der Notfalldienstpflicht nach Artikel 30a GesG,
-die Beschränkung oder das Verbot der Werbung für bestimmte Heilverfahren zum Schutz der Gesundheit und zum Schutz gegen Täuschung und
-Irreführung der Patientinnen und Patienten nach Artikel 29 Absatz 3
-GesG.
+Bewilligung für den Versandhandel mit Arzneimitteln (Art. 27 Abs. 4 des
+Bundesgesetzes vom 15. Dezember 2000 über Arzneimittel und Medizinprodukte [Heilmittelgesetz, HMG]1)),
+Bewilligung für Betriebe, die Blut oder labile Blutprodukte nur lagern (Art.
+34 Abs. 4 HMG),
+Bewilligung für die Herstellung von Arzneimitteln nach Formula magistralis, Formula officinalis, Formula hospitalis oder nach eigener Formel (Art.
+6 der Verordnung des Bundesrates vom 17. Oktober 2001 über die Bewilligungen im Arzneimittelbereich [Arzneimittel-Bewilligungsverordnung,
+AMBV]2)),
 
+SR 812.21
 SR 812.212.1
-SR 812.212.21
+
+7
 
 811.111
 
-8
+d
 
-Art. 13 *
-Alters- und Behindertenamt *
-1
-Das Alters- und Behindertenamt (ALBA) ist die zuständige Stelle für die Erteilung *
-a
-b
-
-der Berufsausübungsbewilligungen für diplomierte Pflegefachfrauen und
-diplomierte Pflegefachmänner,
-der Betriebsbewilligungen für Spitex-Organisationen.
-
-Art. 14
-Weitere Zuständigkeiten
-1
-Die Fachämter gemäss Artikel 11, 12 und 13 sind in ihrem Fachbereich die jeweils zuständige Stelle für *
-a*
-b
-c
-
-die Anordnung administrativer Massnahmen nach Artikel 17, 17a, 17b und
-19a GesG,
-die Entgegennahme von Mitteilungen und die Führung des Registers
-nach Artikel 20 GesG,
-die Entgegennahme der Informationen nach Artikel 49a GesG.
+Ermächtigung von Beraterinnen und Beratern von Familienplanungsstellen, im Rahmen ihrer Tätigkeit die «Pille danach» abzugeben (Art. 25c der
+Verordnung des Bundesrates vom 17. Oktober 2001 über die Arzneimittel
+[Arzneimittelverordnung, VAM]3)).
+5
+Es ist für alle Berufsgruppen gemäss dieser Verordnung die zuständige Stelle
+für die Entbindung von der Schweigepflicht gemäss Artikel 8 Absatz 2 und Artikel 27 Absatz 2 GesG.
 
 2 Besondere Bestimmungen
 2.1 Ärztinnen und Ärzte
@@ -460,15 +385,20 @@ f* …
 3
 Sie sind allein berechtigt, in ihrer Berufsbezeichnung den Begriff "Ärztin" oder
 "Arzt" allein oder mit einem Zusatz zu verwenden. Vorbehalten bleibt Artikel 17.
-
-9
-
-811.111
-
 Art. 16
 Bewilligungsvoraussetzung
 1
-Die Bewilligungsvoraussetzungen richten sich nach Artikel 36 des Bundesgesetzes vom 23. Juni 2006 über die universitären Medizinalberufe (Medizinalberufegesetz, MedBG1)). *
+Die Bewilligungsvoraussetzungen richten sich nach Artikel 36 des Bundesgesetzes vom 23. Juni 2006 über die universitären Medizinalberufe (Medizinalberufegesetz, MedBG2)). *
+
+3)
+2)
+
+SR 812.212.21
+SR 811.11
+
+811.111
+
+8
 
 2.2 Zahnärztinnen und Zahnärzte
 Art. 17
@@ -510,20 +440,14 @@ b
 Heilmittel herzustellen und abzugeben,
 eine Apotheke zu leiten.
 2
-Mit Bewilligung des KAPA sind sie zusätzlich berechtigt, kapillare Blutentnahmen durchzuführen sowie gesunde Personen ab 16 Jahren ohne ärztliche Verschreibung gegen folgende Krankheiten zu impfen: *
+Mit Bewilligung des GA sind sie zusätzlich berechtigt, kapillare Blutentnahmen
+durchzuführen sowie gesunde Personen ab 16 Jahren ohne ärztliche Verschreibung gegen folgende Krankheiten zu impfen: *
 a
 b
-1)
+c
 
 Grippe,
 Frühsommer-Meningoenzephalitis (FSME),
-SR 811.11
-
-811.111
-c
-
-10
-
 Hepatitis A, Hepatitis B sowie Hepatitis A und B, sofern die erste Impfung
 durch einen Arzt oder eine Ärztin vorgenommen wurde (Folgeimpfungen).
 
@@ -531,6 +455,11 @@ Art. 20 *
 Bewilligungsvoraussetzung
 1
 Die Bewilligungsvoraussetzungen richten sich nach Artikel 36 MedBG.
+
+9
+
+811.111
+
 2
 
 Die zusätzliche Bewilligung nach Artikel 19 Absatz 2 wird erteilt, wenn die gesuchstellende Person über eine hinreichende fachliche Weiterbildung verfügt. *
@@ -573,13 +502,14 @@ Art. 24
 Bewilligungsvoraussetzungen
 
 Die Bewilligungsvoraussetzungen richten sich nach Artikel 24 des Bundesgesetzes vom 18. März 2011 über die Psychologieberufe (Psychologieberufegesetz, PsyG)1). *
+
 1)
 
 SR 935.81
 
-11
-
 811.111
+
+10
 
 2.6 Hebammen und Entbindungspfleger *
 Art. 25
@@ -603,8 +533,8 @@ Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchste
 2
 
 Sie haben nachzuweisen, dass sie seit Erlangen des Diploms während mindestens zwei Jahren ihren Beruf unter fachlicher Aufsicht ausgeübt haben. Das
-KAZA kann eine gleichwertige berufliche Tätigkeit im Ausland im Umfang von
-höchstens einem Jahr anerkennen.
+GA kann eine gleichwertige berufliche Tätigkeit im Ausland im Umfang von
+höchstens einem Jahr anerkennen. *
 
 2.7 Diplomierte Pflegefachfrauen und diplomierte Pflegefachmänner *
 Art. 27
@@ -625,15 +555,15 @@ Bewilligungsvoraussetzungen
 1
 Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellerinnen und Gesuchsteller im Besitz eines gemäss der Interkantonalen Vereinbarung vom 18. Februar 1993 über die Anerkennung von Ausbildungsabschlüssen anerkannten Diploms sind. *
 
-811.111
+11
 
-12
+811.111
 
 2
 
 Sie haben nachzuweisen, dass sie ihren Beruf seit Erlangen des Diploms
-während mindestens zwei Jahren unter fachlich-pflegerischer Aufsicht ausgeübt haben. Das ALBA kann eine gleichwertige berufliche Tätigkeit im Ausland
-im Umfang von höchstens einem Jahr anerkennen.
+während mindestens zwei Jahren unter fachlich-pflegerischer Aufsicht ausgeübt haben. Das GA kann eine gleichwertige berufliche Tätigkeit im Ausland im
+Umfang von höchstens einem Jahr anerkennen. *
 
 2.8 Physiotherapeutinnen und Physiotherapeuten
 Art. 29
@@ -647,7 +577,7 @@ Bewegungsfunktion zu erhalten oder zu verbessern.
 
 Die ärztlich oder chiropraktorisch verordnete Vornahme von Manipulationen
 mit Impuls ist nur Physiotherapeutinnen und Physiotherapeuten gestattet, die
-über eine hinreichende, vom KAZA anerkannte Zusatzausbildung verfügen. *
+über eine hinreichende, vom GA anerkannte Zusatzausbildung verfügen. *
 Art. 30
 Bewilligungsvoraussetzungen
 1
@@ -655,8 +585,8 @@ Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchste
 2
 
 Sie haben nachzuweisen, dass sie seit Erlangen des Diploms während mindestens zwei Jahren ihren Beruf unter fachlicher Aufsicht ausgeübt haben. Das
-KAZA kann eine gleichwertige berufliche Tätigkeit im Ausland im Umfang von
-höchstens einem Jahr anerkennen.
+GA kann eine gleichwertige berufliche Tätigkeit im Ausland im Umfang von
+höchstens einem Jahr anerkennen. *
 
 2.9 Ergotherapeutinnen und Ergotherapeuten
 Art. 31
@@ -671,9 +601,9 @@ der Krankheit oder Behinderung entgegen zu wirken,
 den Patientinnen und Patienten zu ermöglichen, die Handlungsfähigkeit in
 persönlichen, sozialen und beruflichen Lebensbereichen wieder zu erlangen und zu erhalten.
 
-13
-
 811.111
+
+12
 
 Art. 32
 Bewilligungsvoraussetzungen
@@ -682,8 +612,8 @@ Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchste
 2
 
 Sie haben nachzuweisen, dass sie seit Erlangen des Diploms während mindestens zwei Jahren ihren Beruf unter fachlicher Aufsicht ausgeübt haben. Das
-KAZA kann eine gleichwertige berufliche Tätigkeit im Ausland im Umfang von
-höchstens einem Jahr anerkennen.
+GA kann eine gleichwertige berufliche Tätigkeit im Ausland im Umfang von
+höchstens einem Jahr anerkennen. *
 
 2.10 Augenoptikerinnen und Augenoptiker
 Art. 33
@@ -718,9 +648,9 @@ vornehmen. *
 Optometrische Messungen und Anpassungen von Kontaktlinsen sind in einem abgetrennten Raum, der die dafür erforderlichen Einrichtungen aufweist,
 durchzuführen. *
 
-811.111
+13
 
-14
+811.111
 
 4
 
@@ -738,8 +668,7 @@ anzugeben, wann und durch wen optometrischen Messungen und Anpassungen von Konta
 Art. 36
 Bewilligungsvoraussetzungen
 1
-Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellerinnen und Gesuchsteller im Besitz eines vom KAZA anerkannten
-Fähigkeitsausweises sind.
+Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellerinnen und Gesuchsteller im Besitz eines vom GA anerkannten Fähigkeitsausweises sind. *
 2
 
 Anerkannt werden
@@ -766,9 +695,9 @@ b
 Heilmittel herzustellen und abzugeben,
 eine Drogerie zu leiten.
 
-15
-
 811.111
+
+14
 
 Art. 38
 Bewilligungsvoraussetzungen
@@ -800,8 +729,8 @@ Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchste
 
 Sie haben nachzuweisen, dass sie ihren Beruf seit Erlangen des Diploms
 während mindestens zwei Jahren unter fachlicher Aufsicht ausgeübt haben.
-Das KAZA kann eine gleichwertige berufliche Tätigkeit im Ausland im Umfang
-von höchstens einem Jahr anerkennen.
+Das GA kann eine gleichwertige berufliche Tätigkeit im Ausland im Umfang von
+höchstens einem Jahr anerkennen. *
 
 2.13 Ernährungsberaterinnen und Ernährungsberater
 Art. 41
@@ -814,9 +743,9 @@ b
 Ernährungsberatungen im Bereich der Gesundheitsvorsorge und der Gesundheitsförderung vorzunehmen,
 auf ärztliche Verordnung Patientinnen und Patienten zu beraten und Ernährungstherapien zu planen, durchzuführen und zu überwachen.
 
-811.111
+15
 
-16
+811.111
 
 Art. 42
 Bewilligungsvoraussetzungen
@@ -825,8 +754,8 @@ Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchste
 2
 
 Sie haben nachzuweisen, dass sie seit Erlangen des Diploms während mindestens zwei Jahren ihren Beruf unter fachlicher Aufsicht ausgeübt haben. Das
-KAZA kann eine gleichwertige berufliche Tätigkeit im Ausland im Umfang von
-höchstens einem Jahr anerkennen.
+GA kann eine gleichwertige berufliche Tätigkeit im Ausland im Umfang von
+höchstens einem Jahr anerkennen. *
 
 2.14 Podologinnen und Podologen
 Art. 43
@@ -862,16 +791,17 @@ die klassische Fuss- und Unterschenkelmassage.
 Art. 44
 Bewilligungsvoraussetzungen
 1
-Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellerinnen und Gesuchsteller über eine vom KAZA anerkannte Ausbildung verfügen.
-
-17
+Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellerinnen und Gesuchsteller über eine vom GA anerkannte Ausbildung
+verfügen. *
 
 811.111
+
+16
 
 2
 
 Vorausgesetzt wird in der Regel eine mindestens dreijährige Fachausbildung,
-die hinreichende Kenntnisse in den folgenden Gebieten vermittelt
+die hinreichende Kenntnisse in den folgenden Gebieten vermittelt: *
 a
 
 Grundwissen in Anatomie, Physiologie, Pathologie, Hygiene, System und
@@ -884,14 +814,15 @@ spezielles Wissen über
 4. Asepsis, Antisepsis, Sterilisation, Wundinfektion, Desinfektion, Medikamente und Fusspflege,
 5. Kenntnis und Handhabung der zur Ausübung der Fusspflege notwendigen gebräuchlichen Mittel, Instrumente, Apparate und Einrichtungen.
 3
-Das KAZA erarbeitet Richtlinien zur Beurteilung der Ausbildung.
+Das GA erarbeitet Richtlinien zur Beurteilung der Ausbildung. *
 4
 
 …*
 
 5
 
-Das KAZA kann andere Ausbildungsgänge anerkennen, wenn diese mindestens gleichwertig sind.
+Das GA kann andere Ausbildungsgänge anerkennen, wenn diese mindestens
+gleichwertig sind. *
 
 2.15 Dentalhygienikerinnen und Dentalhygieniker
 Art. 45
@@ -916,9 +847,9 @@ f* …
 2
 Es ist ihnen untersagt, medizinische Risikopatientinnen und -patienten zu behandeln sowie Leitungs-, Lokal- und Oberflächenanästhesien durchzuführen.
 
-811.111
+17
 
-18
+811.111
 
 Art. 46
 Bewilligungsvoraussetzungen
@@ -929,8 +860,8 @@ von Ausbildungsabschlüssen anerkanntes Diplom verfügen. *
 2
 
 Sie haben nachzuweisen, dass sie seit Erlangen des Diploms während mindestens zwei Jahren ihren Beruf unter fachlicher Aufsicht ausgeübt haben. Das
-KAZA kann eine gleichwertige berufliche Tätigkeit im Ausland im Umfang von
-höchstens einem Jahr anerkennen.
+GA kann eine gleichwertige berufliche Tätigkeit im Ausland im Umfang von
+höchstens einem Jahr anerkennen. *
 
 2.16 Heilpraktikerinnen und Heilpraktiker
 Art. 47
@@ -955,11 +886,12 @@ Ableiteverfahren.
 Art. 48
 Bewilligungsvoraussetzungen
 1
-Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellerinnen und Gesuchsteller über eine vom KAZA anerkannte Ausbildung verfügen.
+Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellerinnen und Gesuchsteller über eine vom GA anerkannte Ausbildung
+verfügen. *
 2
 
 Vorausgesetzt wird in der Regel eine mindestens dreijährige Fachausbildung,
-die hinreichende Kenntnisse in den folgenden Gebieten vermittelt
+die hinreichende Kenntnisse in den folgenden Gebieten vermittelt: *
 a
 b
 c
@@ -970,9 +902,9 @@ Anamnese, Gesprächsführung mit der Patientin oder dem Patienten,
 klinische Untersuchungsmethoden sowie Erkennen und Differentialdiagnose ansteckender Krankheiten gemäss Epidemiengesetzgebung,
 Therapieformen der Heilpraktik gemäss Artikel 47 Absatz1.
 
-19
-
 811.111
+
+18
 
 3
 
@@ -984,7 +916,8 @@ Die Fachkommission natürliche Heilmethoden erarbeitet zuhanden der GSI
 Richtlinien zur Beurteilung der Ausbildung. *
 5
 
-Das KAZA kann andere Ausbildungsgänge anerkennen, wenn diese mindestens gleichwertig sind.
+Das GA kann andere Ausbildungsgänge anerkennen, wenn diese mindestens
+gleichwertig sind. *
 
 2.17 Homöopathinnen und Homöopathen
 Art. 49
@@ -995,11 +928,11 @@ Behandlung von Krankheiten, Verletzungen und anderen gesundheitlichen Störungen
 Art. 50
 Bewilligungsvoraussetzungen
 1
-Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellerinnen und Gesuchsteller über einen vom KAZA anerkannten Ausbildungsabschluss verfügen.
+Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellerinnen und Gesuchsteller über einen vom GA anerkannten Ausbildungsabschluss verfügen. *
 2
 
 Vorausgesetzt wird in der Regel eine mindestens dreijährige Fachausbildung,
-die hinreichende Kenntnisse in den folgenden Gebieten vermittelt
+die hinreichende Kenntnisse in den folgenden Gebieten vermittelt: *
 a
 
 Grundwissen in Anatomie, Physiologie, Pathologie, Hygiene und Psychosomatik, System und Gesetzgebung des Gesundheitswesens,
@@ -1015,11 +948,12 @@ Die Fachkommission natürliche Heilmethoden erarbeitet zuhanden der GSI
 Richtlinien zur Beurteilung der Ausbildung. *
 5
 
-Das KAZA kann andere Ausbildungsgänge anerkennen, wenn diese mindestens gleichwertig sind.
+Das GA kann andere Ausbildungsgänge anerkennen, wenn diese mindestens
+gleichwertig sind. *
+
+19
 
 811.111
-
-20
 
 2.18 Akupunkteurinnen und Akupunkteure
 Art. 51
@@ -1030,11 +964,12 @@ Behandlung von Krankheiten, Verletzungen und anderen gesundheitlichen Störungen
 Art. 52
 Bewilligungsvoraussetzungen
 1
-Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellerinnen und Gesuchsteller über eine vom KAZA anerkannte Ausbildung verfügen.
+Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellerinnen und Gesuchsteller über eine vom GA anerkannte Ausbildung
+verfügen. *
 2
 
 Vorausgesetzt wird in der Regel eine mindestens dreijährige Fachausbildung,
-die hinreichende Kenntnisse in den folgenden Gebieten vermittelt
+die hinreichende Kenntnisse in den folgenden Gebieten vermittelt: *
 a
 
 Grundwissen in Anatomie, Physiologie, Pathologie, Hygiene und Psychosomatik, System und Gesetzgebung des Gesundheitswesens,
@@ -1049,7 +984,8 @@ Die Fachkommission natürliche Heilmethoden erarbeitet zuhanden der GSI
 Richtlinien zur Beurteilung der Ausbildung. *
 5
 
-Das KAZA kann andere Ausbildungsgänge anerkennen, wenn diese mindestens gleichwertig sind.
+Das GA kann andere Ausbildungsgänge anerkennen, wenn diese mindestens
+gleichwertig sind. *
 
 2.19 Therapeutinnen und Therapeuten der TCM
 Art. 53
@@ -1065,18 +1001,19 @@ und anderen gesundheitlichen Störungen nach den Regeln der TCM,
 Ausübung der Akupunktur, wenn die erforderlichen Kenntnisse und Fähigkeiten im Rahmen der Ausbildung erworben wurden.
 …
 
-21
-
 811.111
+
+20
 
 Art. 54
 Bewilligungsvorraussetzungen
 1
-Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellerinnen und Gesuchsteller über eine vom KAZA anerkannte Ausbildung verfügen.
+Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellerinnen und Gesuchsteller über eine vom GA anerkannte Ausbildung
+verfügen. *
 2
 
 Vorausgesetzt wird in der Regel eine mindestens dreijährige Fachausbildung,
-die hinreichende Kenntnisse in den folgenden Gebieten vermittelt
+die hinreichende Kenntnisse in den folgenden Gebieten vermittelt: *
 a
 
 Grundwissen in Anatomie, Physiologie, Pathologie, Hygiene, Psychosomatik und Heilkräuterkunde, System und Gesetzgebung des Gesundheitswesens,
@@ -1092,7 +1029,8 @@ Die Fachkommission natürliche Heilmethoden erarbeitet zu Handen der GSI
 Richtlinien zur Beurteilung der Ausbildung. *
 5
 
-Das KAZA kann andere Ausbildungsgänge anerkennen, wenn diese mindestens gleichwertig sind.
+Das GA kann andere Ausbildungsgänge anerkennen, wenn diese mindestens
+gleichwertig sind. *
 
 2.20 Osteopathinnen und Osteopathen
 Art. 55
@@ -1108,9 +1046,9 @@ Behandlung des Skeletts, der Gefässe, der Muskeln und der inneren Organe zu beh
 2
 Manipulationen mit Impuls sind ihnen untersagt.
 
-811.111
+21
 
-22
+811.111
 
 Art. 56
 Bewilligungsvoraussetzungen
@@ -1143,7 +1081,7 @@ Art. 58
 Öffentliche Apotheken haben die gebräuchlichen Heilmittel zu führen, insbesondere solche, die bei Notfällen erforderlich sind. *
 2
 
-Sie sind insbesondere berechtigt, *
+Öffentliche Apotheken sind insbesondere berechtigt, *
 
 a*
 b*
@@ -1155,51 +1093,56 @@ Personen, die zur Anwendung von Arzneimitteln berechtigt sind, abzugeben,
 
 BSG 439.182.6
 
-23
-
 811.111
+
+22
 
 c*
 
-mit Bewilligung des KAPA Arzneimittel nach Formula magistralis herzustellen und abzugeben,
-d * mit Bewilligung des KAPA Arzneimittel nach Formula officinalis in kleinen
+mit Bewilligung des GA Arzneimittel nach Formula magistralis herzustellen
+und abzugeben,
+d * mit Bewilligung des GA Arzneimittel nach Formula officinalis in kleinen
 Mengen herzustellen und an die eigene Kundschaft abzugeben,
-e * mit Bewilligung des KAPA Arzneimittel aus Wirkstoffen der Stofflisten C, D
+e * mit Bewilligung des GA Arzneimittel aus Wirkstoffen der Stofflisten C, D
 und E nach eigener Formel in kleinen Mengen herzustellen und an die
 eigene Kundschaft abzugeben,
-f * mit Bewilligung des KAPA kapillare Blutentnahmen durchzuführen sowie
-an gesunden Personen ab 16 Jahren die für Apothekerinnen und Apotheker zulässigen Impfungen in der Apotheke vorzunehmen.
+f * mit Bewilligung des GA kapillare Blutentnahmen durchzuführen sowie an
+gesunden Personen ab 16 Jahren die für Apothekerinnen und Apotheker
+zulässigen Impfungen in der Apotheke vorzunehmen.
 3
-Die nach Absatz 2 Buchstabe e hergestellten Arzneimittel sind dem KAPA unter Angabe von Bezeichnung, Zusammensetzung und Beschriftung zu melden. *
+Die nach Absatz 2 Buchstabe e hergestellten Arzneimittel sind dem GA unter
+Angabe von Bezeichnung, Zusammensetzung und Beschriftung zu melden. *
 4
 
-Sie können vom KAPA und KAZA befugt oder beauftragt werden, gesundheitsvorsorgliche Leistungen zu erbringen.
+Sie können vom GA befugt oder beauftragt werden, gesundheitsvorsorgliche
+Leistungen zu erbringen. *
 Art. 59
 Spitalapotheken
 1
 Spitalapotheken dienen zur Versorgung des Spitalbetriebs mit den erforderlichen Heilmitteln.
 2
 
-Sie sind insbesondere berechtigt
+Sie sind insbesondere berechtigt, *
 
 a*
 
 Arzneimittel vorrätig zu halten und an Spitalpatientinnen und Spitalpatienten abzugeben,
-b * mit Bewilligung des KAPA Arzneimittel nach Formula magistralis herzustellen und an Spitalpatientinnen und Spitalpatienten abzugeben,
-c * mit Bewilligung des KAPA Arzneimittel nach Formula officinalis in kleinen
+b * mit Bewilligung des GA Arzneimittel nach Formula magistralis herzustellen
+und an Spitalpatientinnen und Spitalpatienten abzugeben,
+c * mit Bewilligung des GA Arzneimittel nach Formula officinalis in kleinen
 Mengen herzustellen und an Spitalpatientinnen und Spitalpatienten abzugeben,
-d * mit Bewilligung des KAPA Arzneimittel nach eigener Formel in kleinen
-Mengen herzustellen und an Spitalpatientinnen und Spitalpatienten abzugeben.
+d * mit Bewilligung des GA Arzneimittel nach eigener Formel in kleinen Mengen herzustellen und an Spitalpatientinnen und Spitalpatienten abzugeben.
 3
-Die nach Absatz 2 Buchstabe d hergestellten Arzneimittel sind dem KAPA unter Angabe von Bezeichnung, Zusammensetzung und Beschriftung zu melden. *
+Die nach Absatz 2 Buchstabe d hergestellten Arzneimittel sind dem GA unter
+Angabe von Bezeichnung, Zusammensetzung und Beschriftung zu melden. *
 Art. 60
 Privatapotheken
 1
 Die Privatapotheken dienen den Inhaberinnen und Inhabern der Betriebsbewilligung nach Artikel 32 GesG zur Versorgung eigener Patientinnen und Patienten mit den erforderlichen Heilmitteln.
 
-811.111
+23
 
-24
+811.111
 
 Art. 61
 Drogerien
@@ -1209,14 +1152,15 @@ a*
 
 Arzneimittel der Abgabekategorien D und E vorrätig zu halten und an das
 Publikum abzugeben,
-b * mit Bewilligung des KAPA Arzneimittel nach Formula officinalis in kleinen
+b * mit Bewilligung des GA Arzneimittel nach Formula officinalis in kleinen
 Mengen herzustellen und an die eigene Kundschaft abzugeben,
-c * mit Bewilligung des KAPA Arzneimittel aus Wirkstoffen der Stofflisten D
-und E nach eigener Formel in kleinen Mengen herzustellen und an die
-eigene Kundschaft abzugeben.
+c * mit Bewilligung des GA Arzneimittel aus Wirkstoffen der Stofflisten D und
+E nach eigener Formel in kleinen Mengen herzustellen und an die eigene
+Kundschaft abzugeben.
 d* …
 2
-Die nach Absatz 1 Buchstabe c hergestellten Arzneimittel sind dem KAPA unter Angabe von Bezeichnung, Zusammensetzung und Beschriftung zu melden. *
+Die nach Absatz 1 Buchstabe c hergestellten Arzneimittel sind dem GA unter
+Angabe von Bezeichnung, Zusammensetzung und Beschriftung zu melden. *
 
 3.1.3 … *
 Art. 62
@@ -1256,32 +1200,29 @@ geeignete Lagerräume oder Schränke zur Aufbewahrung von Arzneimitteln, zu dene
 einen Kühlschrank für Arzneimittel, die entsprechend aufbewahrt werden
 müssen,
 
-25
-
 811.111
-
 c
+
+24
 
 gesonderte und verschliessbare Aufbewahrungsmöglichkeit für Betäubungsmittel und betäubungsmittelähnliche Heilmittel.
 
 3.1.5 Inspektionen
 Art. 65
 1
-Das KAPA führt vor der Bewilligungserteilung eine Inspektion durch und überprüft, ob die Voraussetzungen für eine Betriebsbewilligung erfüllt sind. Die Inspektionen sind periodisch zu wiederholen (ordentliche Inspektionen).
+Das GA führt vor der Bewilligungserteilung eine Inspektion durch und überprüft, ob die Voraussetzungen für eine Betriebsbewilligung erfüllt sind. Die Inspektionen sind periodisch zu wiederholen (ordentliche Inspektionen). *
 2
 
 Bei Wechsel der Betriebsleitung und soweit es verordnungswidrige Zustände
-oder ein entsprechender Verdacht notwendig machen, nimmt das KAPA zusätzliche Inspektionen vor. Diese können jederzeit und so oft als nötig durchgeführt werden (ausserordentliche Inspektionen). *
+oder ein entsprechender Verdacht notwendig machen, nimmt das GA zusätzliche Inspektionen vor. Diese können jederzeit und so oft als nötig durchgeführt
+werden (ausserordentliche Inspektionen). *
 3
 
-Das KAPA kann eidgenössisch diplomierte Apothekerinnen und Apotheker,
-Drogistinnen und Drogisten sowie Ärztinnen und Ärzte mit der Durchführung
-von Inspektionen beauftragen. Die GSI bestimmt die Inspektorinnen und Inspektoren auf Antrag des KAPA und legt ihre Entschädigung fest. *
+Das GA kann eidgenössisch diplomierte Apothekerinnen und Apotheker, Drogistinnen und Drogisten sowie Ärztinnen und Ärzte mit der Durchführung von
+Inspektionen beauftragen. Die GSI bestimmt die Inspektorinnen und Inspektoren auf Antrag des GA und legt ihre Entschädigung fest. *
 4
 
-Das KAPA kann im Rahmen der Marktüberwachung unentgeltlich die zur
-Überwachung der Sicherheit der Heilmittel notwendigen Muster erheben, die
-erforderlichen Auskünfte oder Unterlagen verlangen und jede erforderliche Unterstützung anfordern. *
+Das GA kann im Rahmen der Marktüberwachung unentgeltlich die zur Überwachung der Sicherheit der Heilmittel notwendigen Muster erheben, die erforderlichen Auskünfte oder Unterlagen verlangen und jede erforderliche Unterstützung anfordern. *
 5
 
 Es erlässt Richtlinien zur Gewährleistung einer einheitlichen Inspektionspraxis. *
@@ -1297,9 +1238,9 @@ d–f * …
 2
 Von der Drogistin oder vom Drogisten persönlich vorzunehmen oder zu überwachen ist die Abgabe von Arzneimitteln der Abgabekategorie D. *
 
-811.111
+25
 
-26
+811.111
 
 3.1.7 Kontrolle
 Art. 67 *
@@ -1310,10 +1251,10 @@ verantwortlich.
 2
 
 An Heilmitteln festgestellte Mängel, welche die Heilmittelsicherheit beeinträchtigen können, sind sofort dem Schweizerischen Heilmittelinstitut und dem
-KAPA zu melden.
+GA zu melden. *
 3
 
-Verluste von Betäubungsmitteln sind dem KAPA unverzüglich zu melden. *
+Verluste von Betäubungsmitteln sind dem GA unverzüglich zu melden. *
 
 3.1.8 Heilmittelmissbrauch
 Art. 68
@@ -1324,8 +1265,8 @@ Die Betriebsleiterin oder der Betriebsleiter der Apotheke oder Drogerie hat eine
 Bei begründetem Verdacht auf Missbrauch ist die Arzneimittelabgabe zu verweigern und mit der Fachperson, welche die ärztliche Verschreibung ausgestellt hat, Rücksprache zu nehmen. *
 3
 
-Schwer wiegende Fälle sind sofort dem Schweizerischen Heilmittelinstitut und
-dem KAPA zu melden.
+Schwerwiegende Fälle sind sofort dem Schweizerischen Heilmittelinstitut und
+dem GA zu melden. *
 
 3.1.9 Ärztliche Verschreibungen *
 Art. 69
@@ -1343,15 +1284,15 @@ von einer berechtigten Fachperson ausgestellt wurde und deren Namen
 und Praxisadresse enthält,
 die Bezeichnung, den Wirkstoffgehalt und die galenische Form des Arzneimittels, die Grösse und Menge der abzugebenden Packungen sowie
 Angaben über die Dosierung enthält,
-datiert und im Original unterschrieben ist oder eine elektronische Signatur
-im Sinne von Artikel 14 Absatz 2 bis des Obligationenrechts (OR) 1) aufweist,
+datiert und im Original unterschrieben ist oder eine qualifizierte elektronische Signatur im Sinne von Artikel 14 Absatz 2 bis des Obligationenrechts
+(OR)1) aufweist,
 Name und Jahrgang der Patientin oder des Patienten enthält.
 
 SR 220
 
-27
-
 811.111
+
+26
 
 2
 
@@ -1366,7 +1307,7 @@ hinzuweisen. *
 Vermutet die Apothekerin oder der Apotheker eine Fälschung oder Verfälschung der ärztlichen Verschreibung, so hat sie oder er vor deren Ausführung
 mit der von der vermuteten Fälschung oder Verfälschung betroffenen Fachperson Kontakt aufzunehmen. Ist dies nicht möglich, wird im Falle der vermuteten
 Verfälschung die minimale Menge des Arzneimittels abgegeben und die betroffene Fachperson nachträglich orientiert. Mutmasslich gefälschte ärztliche Verschreibungen dürfen nicht ausgeführt werden. Sie sind zurückzubehalten und
-dem KAPA zuzustellen. *
+dem GA zuzustellen. *
 5
 
 Bei der Abgabe von kontrollierten Substanzen kann die Apothekerin oder der
@@ -1395,9 +1336,9 @@ ein Jahr gültig.
 
 SR 832.10
 
-811.111
+27
 
-28
+811.111
 
 3
 
@@ -1421,14 +1362,14 @@ d*
 verschreibungspflichtigen Arzneimitteln,
 Arzneimitteln, die nach Formula magistralis hergestellt wurden,
 nicht in der Originalpackung belassenen Arzneimitteln (sine confectione),
-weiteren, vom KAPA bezeichneten Heilmitteln, die ein besonderes Missbrauchspotenzial aufweisen oder bei denen aus anderen Gründen eine
+weiteren, vom GA bezeichneten Heilmitteln, die ein besonderes Missbrauchspotenzial aufweisen oder bei denen aus anderen Gründen eine
 erhöhte Sorgfalt geboten ist.
 2
 Die Aufzeichnungen müssen enthalten
 a*
 
 die Namen der Patientin oder des Patienten und der Fachperson, welche
-die ärztliche Verschreibung ausgestellt hat
+die ärztliche Verschreibung ausgestellt hat,
 b
 Art und Menge des abgegebenen Heilmittels (im Falle von Abs. 1 Bst. b
 die genaue und vollständige Zusammensetzung),
@@ -1450,9 +1391,9 @@ Zugelassene Arzneimittel sind grundsätzlich in der Originalpackung mit der Arzn
 die Fachperson, welche die ärztliche Verschreibung ausgestellt hat, verlange
 eine Abgabe «ohne Packung» oder «ohne Prospekt». *
 
-29
-
 811.111
+
+28
 
 2
 
@@ -1469,7 +1410,7 @@ Verschreibung, Abgabe und Anwendung von Heilmitteln *
 1
 Die Verschreibung, die Abgabe und die Anwendung von Heilmitteln richten
 sich nach den Artikeln 23 bis 26 und Artikel 48 HMG, den Artikeln 23 bis 27b
-VAM sowie den Artikeln 16 bis 20 der Medizinprodukteverordnung des Bundesrates vom 17. Oktober 2001 (MepV1)).
+VAM sowie den Artikeln 16 bis 20 der Medizinprodukteverordnung des Bundesrates vom 17. Oktober 2001 (MepV)1). *
 2
 
 Folgende Fachpersonen sind zur Anwendung nicht verschreibungspflichtiger
@@ -1492,8 +1433,9 @@ Apothekerinnen und Apotheker sind zur Anwendung von Arzneimitteln nach
 Artikel 19 Absatz 2 berechtigt. *
 3
 
-Das KAPA bestimmt die verschreibungspflichtigen Arzneimittel, welche durch
-die in Absatz 2 Buchstaben c bis f genannten Fachpersonen angewendet werden dürfen (Art. 27a Abs. 3 VAM).
+Das GA bestimmt die verschreibungspflichtigen Arzneimittel, welche durch die
+in Absatz 2 Buchstaben c bis f genannten Fachpersonen angewendet werden
+dürfen (Art. 27a Abs. 3 VAM). *
 4
 
 Folgende Fachpersonen sind zur Anwendung nicht verschreibungspflichtiger
@@ -1514,9 +1456,9 @@ Therapeutinnen und Therapeuten der TCM.
 
 SR 812.213
 
-811.111
+29
 
-30
+811.111
 
 5
 
@@ -1566,9 +1508,9 @@ bewilligungspflichtig ist.
 BSG 154.21
 BSG 155.21
 
-31
-
 811.111
+
+30
 
 2
 
@@ -1617,9 +1559,9 @@ Verordnung vom 14. September 1988 über die Hebammen
 Verordnung vom 4. Mai 1988 über die Physiotherapeutinnen und die Physiotherapeuten
 Verordnung vom 12. März 1986 über die Ergotherapeuten und Ergotherapeutinnen
 
-811.111
+31
 
-32
+811.111
 
 10. Verordnung vom 27. Oktober 1971 über die Fusspfleger
 11. Verordnung vom 25. September 1985 über die Ernährungsberaterinnen
@@ -1645,9 +1587,9 @@ Im Namen des Regierungsrates
 Der Präsident: Luginbühl
 Der Staatsschreiber: Nuspliger
 
-33
-
 811.111
+
+32
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -1870,7 +1812,7 @@ BAG-Fundstelle
 05-124
 05-124
 
-811.111
+33
 Beschluss
 26.10.2005
 26.10.2005
@@ -1918,7 +1860,7 @@ Beschluss
 26.10.2005
 26.10.2005
 
-34
+811.111
 Inkrafttreten
 01.01.2006
 01.01.2006
@@ -2107,7 +2049,7 @@ BAG-Fundstelle
 05-124
 05-124
 
-35
+811.111
 Beschluss
 26.10.2005
 26.10.2005
@@ -2155,7 +2097,7 @@ Beschluss
 27.10.2010
 27.10.2010
 
-811.111
+34
 Inkrafttreten
 01.01.2006
 01.01.2006
@@ -2269,8 +2211,8 @@ aufgehoben
 aufgehoben
 eingefügt
 eingefügt
-geändert
 Titel geändert
+geändert
 eingefügt
 eingefügt
 geändert
@@ -2344,7 +2286,7 @@ BAG-Fundstelle
 10-96
 10-96
 
-811.111
+35
 Beschluss
 27.10.2010
 27.10.2010
@@ -2392,7 +2334,7 @@ Beschluss
 16.12.2020
 16.12.2020
 
-36
+811.111
 Inkrafttreten
 01.01.2011
 01.01.2011
@@ -2581,7 +2523,7 @@ BAG-Fundstelle
 21-001
 21-001
 
-37
+811.111
 Beschluss
 16.12.2020
 16.12.2020
@@ -2589,8 +2531,47 @@ Beschluss
 16.12.2020
 16.12.2020
 16.12.2020
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
 
-811.111
+36
 Inkrafttreten
 01.03.2021
 01.03.2021
@@ -2598,6 +2579,45 @@ Inkrafttreten
 01.03.2021
 01.03.2021
 01.03.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
 
 Element
 Art. 50 Abs. 4
@@ -2606,8 +2626,86 @@ Art. 54 Abs. 4
 Art. 65 Abs. 3
 Art. 86 Abs. 1
 Art. 87 Abs. 1
+Art. 11
+Art. 12
+Art. 13
+Art. 14
+Art. 14a
+Art. 19 Abs. 2
+Art. 26 Abs. 2
+Art. 28 Abs. 2
+Art. 29 Abs. 2
+Art. 30 Abs. 2
+Art. 32 Abs. 2
+Art. 36 Abs. 1
+Art. 40 Abs. 2
+Art. 42 Abs. 2
+Art. 44 Abs. 1
+Art. 44 Abs. 2
+Art. 44 Abs. 3
+Art. 44 Abs. 5
+Art. 46 Abs. 2
+Art. 48 Abs. 1
+Art. 48 Abs. 2
+Art. 48 Abs. 5
+Art. 50 Abs. 1
+Art. 50 Abs. 2
+Art. 50 Abs. 5
+Art. 52 Abs. 1
+Art. 52 Abs. 2
+Art. 52 Abs. 5
+Art. 54 Abs. 1
+Art. 54 Abs. 2
+Art. 54 Abs. 5
+Art. 58 Abs. 2
+Art. 58 Abs. 2, c
+Art. 58 Abs. 2, d
+Art. 58 Abs. 2, e
+Art. 58 Abs. 2, f
+Art. 58 Abs. 3
+Art. 58 Abs. 4
+Art. 59 Abs. 2
 
 Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -2622,6 +2720,167 @@ BAG-Fundstelle
 21-001
 21-001
 21-001
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+
+37
+Beschluss
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+
+811.111
+Inkrafttreten
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+
+Element
+Art. 59 Abs. 2, b
+Art. 59 Abs. 2, c
+Art. 59 Abs. 2, d
+Art. 59 Abs. 3
+Art. 61 Abs. 1, b
+Art. 61 Abs. 1, c
+Art. 61 Abs. 2
+Art. 65 Abs. 1
+Art. 65 Abs. 2
+Art. 65 Abs. 3
+Art. 65 Abs. 4
+Art. 65 Abs. 5
+Art. 67 Abs. 2
+Art. 67 Abs. 3
+Art. 68 Abs. 3
+Art. 69 Abs. 1, c
+Art. 69 Abs. 2
+Art. 69 Abs. 4
+Art. 73 Abs. 1, d
+Art. 73 Abs. 2, a
+Art. 75 Abs. 1
+Art. 75 Abs. 3
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
 
 811.111
 
@@ -2663,14 +2922,14 @@ Art. 9
 Art. 10 Abs. 2, a
 Art. 10 Abs. 2, b
 Art. 10 Abs. 2, b
+Art. 11
 Art. 11 Abs. 1, e
 Art. 11 Abs. 2
 Art. 11 Abs. 4
+Art. 12
 Art. 12 Abs. 3
 Art. 12 Abs. 3, c
 Art. 13
-Art. 13
-Art. 13 Abs. 1
 
 Beschluss
 24.10.2001
@@ -2707,14 +2966,14 @@ Beschluss
 15.11.2017
 26.10.2005
 27.10.2010
+30.06.2021
 26.10.2005
 15.11.2017
 26.10.2005
+30.06.2021
 26.10.2005
 15.11.2017
 27.10.2010
-16.12.2020
-26.10.2005
 
 Inkrafttreten
 01.01.2002
@@ -2751,14 +3010,14 @@ Inkrafttreten
 01.01.2018
 01.01.2006
 01.01.2011
+01.08.2021
 01.01.2006
 01.01.2018
 01.01.2006
+01.08.2021
 01.01.2006
 01.01.2018
 01.01.2011
-01.03.2021
-01.01.2006
 
 Änderung
 Erstfassung
@@ -2795,13 +3054,13 @@ aufgehoben
 geändert
 geändert
 geändert
+aufgehoben
 geändert
 aufgehoben
 geändert
+aufgehoben
 eingefügt
 geändert
-geändert
-Titel geändert
 geändert
 
 BAG-Fundstelle
@@ -2839,24 +3098,30 @@ BAG-Fundstelle
 18-009
 05-124
 10-96
+21-057
 05-124
 18-009
 05-124
+21-057
 05-124
 18-009
 10-96
-21-001
-05-124
 
 39
 Element
+Art. 13
+Art. 13
 Art. 13 Abs. 1
+Art. 13 Abs. 1
+Art. 14
 Art. 14 Abs. 1
 Art. 14 Abs. 1, a
+Art. 14a
 Art. 15 Abs. 2, f
 Art. 16 Abs. 1
 Art. 18
 Art. 19 Abs. 1
+Art. 19 Abs. 2
 Art. 19 Abs. 2
 Art. 20
 Art. 20 Abs. 2
@@ -2871,11 +3136,16 @@ Art. 24 Abs. 5
 Art. 24 Abs. 6
 Titel 2.6
 Art. 25 Abs. 1, d
+Art. 26 Abs. 2
 Titel 2.7
 Art. 27 Abs. 1
 Art. 27 Abs. 1, c
 Art. 28 Abs. 1
+Art. 28 Abs. 2
 Art. 29 Abs. 2
+Art. 29 Abs. 2
+Art. 30 Abs. 2
+Art. 32 Abs. 2
 Art. 33 Abs. 3
 Art. 34
 Art. 34 Abs. 1
@@ -2884,123 +3154,118 @@ Art. 34 Abs. 3
 Art. 34 Abs. 4
 Art. 34 Abs. 5
 Art. 35 Abs. 1
-Art. 36 Abs. 2, b
-Art. 38 Abs. 1
-Art. 39 Abs. 1, d
-Art. 43 Abs. 3
-Art. 44 Abs. 4
-Art. 45 Abs. 1, f
-Art. 46 Abs. 1
-Art. 47 Abs. 1, c
-Art. 48 Abs. 4
-Art. 49 Abs. 1
-Art. 50 Abs. 4
 
 811.111
 Beschluss
 16.12.2020
-27.10.2010
-27.10.2010
-26.10.2005
-27.10.2010
-27.10.2010
-15.11.2017
-15.11.2017
-27.10.2010
-15.11.2017
-26.10.2005
-27.10.2010
-15.11.2017
-15.11.2017
-15.11.2017
-26.10.2005
-15.11.2017
-15.11.2017
-15.11.2017
-26.10.2005
-26.10.2005
-26.10.2005
-26.10.2005
-26.10.2005
-15.11.2017
-26.10.2005
-27.10.2010
-27.10.2010
-27.10.2010
-27.10.2010
-27.10.2010
-27.10.2010
-27.10.2010
-27.10.2010
-27.10.2010
-26.10.2005
-26.10.2005
-26.10.2005
-13.06.2007
-26.10.2005
-27.10.2010
+30.06.2021
 26.10.2005
 16.12.2020
+30.06.2021
+27.10.2010
+27.10.2010
+30.06.2021
 26.10.2005
-16.12.2020
+27.10.2010
+27.10.2010
+15.11.2017
+15.11.2017
+30.06.2021
+27.10.2010
+15.11.2017
+26.10.2005
+27.10.2010
+15.11.2017
+15.11.2017
+15.11.2017
+26.10.2005
+15.11.2017
+15.11.2017
+15.11.2017
+26.10.2005
+26.10.2005
+30.06.2021
+26.10.2005
+26.10.2005
+26.10.2005
+15.11.2017
+30.06.2021
+26.10.2005
+30.06.2021
+30.06.2021
+30.06.2021
+27.10.2010
+27.10.2010
+27.10.2010
+27.10.2010
+27.10.2010
+27.10.2010
+27.10.2010
+27.10.2010
 
 Inkrafttreten
 01.03.2021
-01.01.2011
-01.01.2011
-01.01.2006
-01.01.2011
-01.01.2011
-01.01.2018
-01.01.2018
-01.01.2011
-01.01.2018
-01.01.2006
-01.01.2011
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2006
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2018
-01.01.2006
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2006
-01.01.2006
-01.01.2006
-01.08.2007
-01.01.2006
-01.01.2011
+01.08.2021
 01.01.2006
 01.03.2021
+01.08.2021
+01.01.2011
+01.01.2011
+01.08.2021
 01.01.2006
-01.03.2021
+01.01.2011
+01.01.2011
+01.01.2018
+01.01.2018
+01.08.2021
+01.01.2011
+01.01.2018
+01.01.2006
+01.01.2011
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2006
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2006
+01.01.2006
+01.08.2021
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2018
+01.08.2021
+01.01.2006
+01.08.2021
+01.08.2021
+01.08.2021
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
 
 Änderung
+Titel geändert
+aufgehoben
 geändert
 geändert
+aufgehoben
 geändert
+geändert
+eingefügt
 aufgehoben
 geändert
 geändert
 geändert
 eingefügt
 geändert
+geändert
 eingefügt
 aufgehoben
 geändert
@@ -3015,7 +3280,12 @@ geändert
 aufgehoben
 geändert
 geändert
+geändert
 aufgehoben
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 aufgehoben
@@ -3026,92 +3296,319 @@ geändert
 geändert
 aufgehoben
 geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
 
 BAG-Fundstelle
 21-001
-10-96
-10-96
-05-124
-10-96
-10-96
-18-009
-18-009
-10-96
-18-009
-05-124
-10-96
-18-009
-18-009
-18-009
-05-124
-18-009
-18-009
-18-009
-05-124
-05-124
-05-124
-05-124
-05-124
-18-009
-05-124
-10-96
-10-96
-10-96
-10-96
-10-96
-10-96
-10-96
-10-96
-10-96
-05-124
-05-124
-05-124
-07-69
-05-124
-10-96
+21-057
 05-124
 21-001
+21-057
+10-96
+10-96
+21-057
 05-124
-21-001
+10-96
+10-96
+18-009
+18-009
+21-057
+10-96
+18-009
+05-124
+10-96
+18-009
+18-009
+18-009
+05-124
+18-009
+18-009
+18-009
+05-124
+05-124
+21-057
+05-124
+05-124
+05-124
+18-009
+21-057
+05-124
+21-057
+21-057
+21-057
+10-96
+10-96
+10-96
+10-96
+10-96
+10-96
+10-96
+10-96
 
 811.111
 Element
+Art. 36 Abs. 1
+Art. 36 Abs. 2, b
+Art. 38 Abs. 1
+Art. 39 Abs. 1, d
+Art. 40 Abs. 2
+Art. 42 Abs. 2
+Art. 43 Abs. 3
+Art. 44 Abs. 1
+Art. 44 Abs. 2
+Art. 44 Abs. 3
+Art. 44 Abs. 4
+Art. 44 Abs. 5
+Art. 45 Abs. 1, f
+Art. 46 Abs. 1
+Art. 46 Abs. 2
+Art. 47 Abs. 1, c
+Art. 48 Abs. 1
+Art. 48 Abs. 2
+Art. 48 Abs. 4
+Art. 48 Abs. 5
+Art. 49 Abs. 1
+Art. 50 Abs. 1
+Art. 50 Abs. 2
+Art. 50 Abs. 4
+Art. 50 Abs. 5
+Art. 52 Abs. 1
+Art. 52 Abs. 2
 Art. 52 Abs. 4
+Art. 52 Abs. 5
 Art. 53 Abs. 1, c
+Art. 54 Abs. 1
+Art. 54 Abs. 2
 Art. 54 Abs. 4
+Art. 54 Abs. 5
 Art. 56 Abs. 1
 Titel 3
 Art. 57 Abs. 2
 Art. 58 Abs. 1
 Art. 58 Abs. 2
+Art. 58 Abs. 2
 Art. 58 Abs. 2, a
 Art. 58 Abs. 2, b
 Art. 58 Abs. 2, c
+Art. 58 Abs. 2, c
+Art. 58 Abs. 2, d
+
+40
+Beschluss
+30.06.2021
+27.10.2010
+26.10.2005
+26.10.2005
+30.06.2021
+30.06.2021
+26.10.2005
+30.06.2021
+30.06.2021
+30.06.2021
+13.06.2007
+30.06.2021
+26.10.2005
+27.10.2010
+30.06.2021
+26.10.2005
+30.06.2021
+30.06.2021
+16.12.2020
+30.06.2021
+26.10.2005
+30.06.2021
+30.06.2021
+16.12.2020
+30.06.2021
+30.06.2021
+30.06.2021
+16.12.2020
+30.06.2021
+26.10.2005
+30.06.2021
+30.06.2021
+16.12.2020
+30.06.2021
+27.10.2010
+26.10.2005
+26.10.2005
+26.10.2005
+15.11.2017
+30.06.2021
+26.10.2005
+26.10.2005
+26.10.2005
+30.06.2021
+26.10.2006
+
+Inkrafttreten
+01.08.2021
+01.01.2011
+01.01.2006
+01.01.2006
+01.08.2021
+01.08.2021
+01.01.2006
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2007
+01.08.2021
+01.01.2006
+01.01.2011
+01.08.2021
+01.01.2006
+01.08.2021
+01.08.2021
+01.03.2021
+01.08.2021
+01.01.2006
+01.08.2021
+01.08.2021
+01.03.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.03.2021
+01.08.2021
+01.01.2006
+01.08.2021
+01.08.2021
+01.03.2021
+01.08.2021
+01.01.2011
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2018
+01.08.2021
+01.01.2006
+01.01.2006
+01.01.2006
+01.08.2021
+01.01.2006
+
+Änderung
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+21-057
+10-96
+05-124
+05-124
+21-057
+21-057
+05-124
+21-057
+21-057
+21-057
+07-69
+21-057
+05-124
+10-96
+21-057
+05-124
+21-057
+21-057
+21-001
+21-057
+05-124
+21-057
+21-057
+21-001
+21-057
+21-057
+21-057
+21-001
+21-057
+05-124
+21-057
+21-057
+21-001
+21-057
+10-96
+05-124
+05-124
+05-124
+18-009
+21-057
+05-124
+05-124
+05-124
+21-057
+05-124
+
+41
+Element
 Art. 58 Abs. 2, d
 Art. 58 Abs. 2, e
 Art. 58 Abs. 2, e
+Art. 58 Abs. 2, e
+Art. 58 Abs. 2, f
 Art. 58 Abs. 2, f
 Art. 58 Abs. 3
+Art. 58 Abs. 3
+Art. 58 Abs. 4
+Art. 59 Abs. 2
 Art. 59 Abs. 2, a
 Art. 59 Abs. 2, b
+Art. 59 Abs. 2, b
+Art. 59 Abs. 2, c
 Art. 59 Abs. 2, c
 Art. 59 Abs. 2, d
+Art. 59 Abs. 2, d
+Art. 59 Abs. 3
 Art. 59 Abs. 3
 Art. 61 Abs. 1, a
 Art. 61 Abs. 1, b
+Art. 61 Abs. 1, b
+Art. 61 Abs. 1, c
 Art. 61 Abs. 1, c
 Art. 61 Abs. 1, d
+Art. 61 Abs. 2
 Art. 61 Abs. 2
 Titel 3.1.3
 Art. 62 Abs. 1
@@ -3122,139 +3619,139 @@ Art. 63 Abs. 4
 Art. 63 Abs. 5
 Art. 64 Abs. 1, a
 Art. 64 Abs. 1, b
+Art. 65 Abs. 1
+Art. 65 Abs. 2
 Art. 65 Abs. 2
 Art. 65 Abs. 3
 Art. 65 Abs. 3
 Art. 65 Abs. 3
+Art. 65 Abs. 3
 Art. 65 Abs. 4
-Art. 65 Abs. 5
-Art. 66 Abs. 1
-Art. 66 Abs. 1, a
-Art. 66 Abs. 1, b
-Art. 66 Abs. 1, c
+Art. 65 Abs. 4
 
-40
+811.111
 Beschluss
+30.06.2021
+26.10.2005
+15.11.2017
+30.06.2021
+15.11.2017
+30.06.2021
+26.10.2005
+30.06.2021
+30.06.2021
+30.06.2021
+26.10.2005
+26.10.2005
+30.06.2021
+26.10.2005
+30.06.2021
+26.10.2005
+30.06.2021
+26.10.2005
+30.06.2021
+26.10.2005
+26.10.2005
+30.06.2021
+26.10.2005
+30.06.2021
+26.10.2005
+26.10.2005
+30.06.2021
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+15.11.2017
+26.10.2005
+26.10.2005
+26.10.2005
+30.06.2021
+15.11.2017
+30.06.2021
+26.10.2005
+15.11.2017
 16.12.2020
+30.06.2021
 26.10.2005
-16.12.2020
-27.10.2010
-26.10.2005
-26.10.2005
-26.10.2005
-15.11.2017
-26.10.2005
-26.10.2005
-26.10.2005
-26.10.2006
-26.10.2005
-15.11.2017
-15.11.2017
-26.10.2005
-26.10.2005
-26.10.2005
-26.10.2005
-26.10.2005
-26.10.2005
-26.10.2005
-26.10.2005
-26.10.2005
-26.10.2005
-26.10.2005
-26.10.2005
-26.10.2005
-26.10.2005
-26.10.2005
-26.10.2005
-15.11.2017
-26.10.2005
-26.10.2005
-26.10.2005
-15.11.2017
-26.10.2005
-15.11.2017
-16.12.2020
-26.10.2005
-26.10.2005
-26.10.2005
-26.10.2005
-26.10.2005
-26.10.2005
+30.06.2021
 
 Inkrafttreten
+01.08.2021
+01.01.2006
+01.01.2018
+01.08.2021
+01.01.2018
+01.08.2021
+01.01.2006
+01.08.2021
+01.08.2021
+01.08.2021
+01.01.2006
+01.01.2006
+01.08.2021
+01.01.2006
+01.08.2021
+01.01.2006
+01.08.2021
+01.01.2006
+01.08.2021
+01.01.2006
+01.01.2006
+01.08.2021
+01.01.2006
+01.08.2021
+01.01.2006
+01.01.2006
+01.08.2021
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2018
+01.01.2006
+01.01.2006
+01.01.2006
+01.08.2021
+01.01.2018
+01.08.2021
+01.01.2006
+01.01.2018
 01.03.2021
+01.08.2021
 01.01.2006
-01.03.2021
-01.01.2011
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2018
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2018
-01.01.2018
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2018
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2018
-01.01.2006
-01.01.2018
-01.03.2021
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
+01.08.2021
 
 Änderung
 geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-eingefügt
 eingefügt
 geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-aufgehoben
-eingefügt
 aufgehoben
 aufgehoben
 Titel geändert
@@ -3269,75 +3766,86 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
 geändert
-aufgehoben
+geändert
 geändert
 geändert
 
 BAG-Fundstelle
+21-057
+05-124
+18-009
+21-057
+18-009
+21-057
+05-124
+21-057
+21-057
+21-057
+05-124
+05-124
+21-057
+05-124
+21-057
+05-124
+21-057
+05-124
+21-057
+05-124
+05-124
+21-057
+05-124
+21-057
+05-124
+05-124
+21-057
+05-124
+05-124
+05-124
+05-124
+05-124
+18-009
+05-124
+05-124
+05-124
+21-057
+18-009
+21-057
+05-124
+18-009
 21-001
+21-057
 05-124
-21-001
-10-96
-05-124
-05-124
-05-124
-18-009
-05-124
-05-124
-05-124
-05-124
-05-124
-18-009
-18-009
-05-124
-05-124
-05-124
-05-124
-05-124
-05-124
-05-124
-05-124
-05-124
-05-124
-05-124
-05-124
-05-124
-05-124
-05-124
-05-124
-18-009
-05-124
-05-124
-05-124
-18-009
-05-124
-18-009
-21-001
-05-124
-05-124
-05-124
-05-124
-05-124
-05-124
+21-057
 
-41
+811.111
 Element
+Art. 65 Abs. 5
+Art. 65 Abs. 5
+Art. 66 Abs. 1
+Art. 66 Abs. 1, a
+Art. 66 Abs. 1, b
+Art. 66 Abs. 1, c
 Art. 66 Abs. 1, d
 Art. 66 Abs. 1, e
 Art. 66 Abs. 1, f
 Art. 66 Abs. 2
 Art. 67
+Art. 67 Abs. 2
+Art. 67 Abs. 3
 Art. 67 Abs. 3
 Art. 68 Abs. 1
 Art. 68 Abs. 2
+Art. 68 Abs. 3
 Titel 3.1.9
 Art. 69 Abs. 1
 Art. 69 Abs. 1, b
 Art. 69 Abs. 1, c
+Art. 69 Abs. 1, c
+Art. 69 Abs. 2
 Art. 69 Abs. 2
 Art. 69 Abs. 3
+Art. 69 Abs. 4
 Art. 69 Abs. 4
 Art. 69 Abs. 5
 Art. 70
@@ -3350,16 +3858,212 @@ Art. 73 Abs. 1, a
 Art. 73 Abs. 1, b
 Art. 73 Abs. 1, c
 Art. 73 Abs. 1, d
+Art. 73 Abs. 1, d
+Art. 73 Abs. 2, a
 Art. 73 Abs. 2, a
 Art. 74
 Art. 74 Abs. 1
 Art. 74 Abs. 2
 Art. 74 Abs. 2
+
+42
+Beschluss
+26.10.2005
+30.06.2021
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2006
+30.06.2021
+15.11.2017
+30.06.2021
+26.10.2005
+26.10.2005
+30.06.2021
+26.10.2005
+26.10.2005
+15.11.2017
+15.11.2017
+30.06.2021
+26.10.2005
+30.06.2021
+26.10.2005
+26.10.2005
+30.06.2021
+15.11.2017
+26.10.2005
+26.10.2005
+26.10.2005
+15.11.2017
+26.10.2005
+15.11.2017
+15.11.2017
+26.10.2005
+26.10.2005
+26.10.2005
+30.06.2021
+26.10.2005
+30.06.2021
+26.10.2005
+26.10.2005
+26.10.2005
+15.11.2017
+
+Inkrafttreten
+01.01.2006
+01.08.2021
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.08.2021
+01.01.2018
+01.08.2021
+01.01.2006
+01.01.2006
+01.08.2021
+01.01.2006
+01.01.2006
+01.01.2018
+01.01.2018
+01.08.2021
+01.01.2006
+01.08.2021
+01.01.2006
+01.01.2006
+01.08.2021
+01.01.2018
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2018
+01.01.2006
+01.01.2018
+01.01.2018
+01.01.2006
+01.01.2006
+01.01.2006
+01.08.2021
+01.01.2006
+01.08.2021
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2018
+
+Änderung
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+05-124
+21-057
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+21-057
+18-009
+21-057
+05-124
+05-124
+21-057
+05-124
+05-124
+18-009
+18-009
+21-057
+05-124
+21-057
+05-124
+05-124
+21-057
+18-009
+05-124
+05-124
+05-124
+18-009
+05-124
+18-009
+18-009
+05-124
+05-124
+05-124
+21-057
+05-124
+21-057
+05-124
+05-124
+05-124
+18-009
+
+43
+Element
 Art. 74 Abs. 3
 Titel 3.2.1
 Art. 75
 Art. 75
+Art. 75 Abs. 1
 Art. 75 Abs. 2a
+Art. 75 Abs. 3
 Art. 75 Abs. 6
 Titel 3.2.2
 Art. 76
@@ -3369,198 +4073,6 @@ Art. 79
 Art. 80
 Art. 81
 Art. 82
-
-811.111
-Beschluss
-26.10.2005
-26.10.2005
-26.10.2005
-26.10.2005
-26.10.2006
-15.11.2017
-26.10.2005
-26.10.2005
-26.10.2005
-26.10.2005
-15.11.2017
-15.11.2017
-26.10.2005
-26.10.2005
-26.10.2005
-15.11.2017
-26.10.2005
-26.10.2005
-26.10.2005
-15.11.2017
-26.10.2005
-15.11.2017
-15.11.2017
-26.10.2005
-26.10.2005
-26.10.2005
-26.10.2005
-26.10.2005
-26.10.2005
-26.10.2005
-15.11.2017
-26.10.2005
-26.10.2005
-26.10.2005
-26.10.2005
-15.11.2017
-15.11.2017
-26.10.2005
-26.10.2005
-26.10.2005
-26.10.2005
-26.10.2005
-26.10.2005
-26.10.2005
-26.10.2005
-
-Inkrafttreten
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2018
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2018
-01.01.2018
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2018
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2018
-01.01.2006
-01.01.2018
-01.01.2018
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2018
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2018
-01.01.2018
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-
-Änderung
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-Titel geändert
-eingefügt
-eingefügt
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-
-BAG-Fundstelle
-05-124
-05-124
-05-124
-05-124
-05-124
-18-009
-05-124
-05-124
-05-124
-05-124
-18-009
-18-009
-05-124
-05-124
-05-124
-18-009
-05-124
-05-124
-05-124
-18-009
-05-124
-18-009
-18-009
-05-124
-05-124
-05-124
-05-124
-05-124
-05-124
-05-124
-18-009
-05-124
-05-124
-05-124
-05-124
-18-009
-18-009
-05-124
-05-124
-05-124
-05-124
-05-124
-05-124
-05-124
-05-124
-
-811.111
-Element
 Art. 83
 Art. 84
 Art. 86 Abs. 1
@@ -3568,8 +4080,24 @@ Art. 87 Abs. 1
 Titel T1
 Art. T1-1
 
-42
+811.111
 Beschluss
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+30.06.2021
+15.11.2017
+30.06.2021
+15.11.2017
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
 26.10.2005
 26.10.2005
 16.12.2020
@@ -3578,6 +4106,22 @@ Beschluss
 27.10.2010
 
 Inkrafttreten
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.08.2021
+01.01.2018
+01.08.2021
+01.01.2018
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
 01.01.2006
 01.01.2006
 01.03.2021
@@ -3589,11 +4133,43 @@ Inkrafttreten
 aufgehoben
 aufgehoben
 geändert
+Titel geändert
+geändert
+eingefügt
+geändert
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
 geändert
 eingefügt
 eingefügt
 
 BAG-Fundstelle
+05-124
+05-124
+05-124
+05-124
+21-057
+18-009
+21-057
+18-009
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
 05-124
 05-124
 21-001
