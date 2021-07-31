@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "211.51"
 title: "Stipendienverordnung"
 lang: "de"
-version: "2020-08-01"
-source: "https://www.lexfind.ch/tolv/193588/de"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/207814/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14748"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 211.51
 
 Stipendienverordnung
-vom 13. Mai 2003 (Stand 1. August 2020)
+vom 13. Mai 2003 (Stand 1. August 2021)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -85,7 +85,8 @@ e) Dauer6
 Die Beitragsberechtigung dauert bis zum tatsächlichen Abschluss der Ausbildung, in der Regel längstens bis zwei Semester nach dem frühestmöglichen Abschluss.
 1
 
-Bei einem Ausbildungswechsel entspricht die Beitragsberechtigung der ordentlichen Dauer der neuen Ausbildung abzüglich der Beitragsdauer der ersten Ausbildung.*
+Bei einem Ausbildungswechsel entspricht die Beitragsberechtigung der ordentlichen Dauer der neuen Ausbildung abzüglich der absolvierten Dauer der ersten
+Ausbildung.*
 2
 
 Art. 6
@@ -93,30 +94,13 @@ Art. 6
 f) Anrechnung an die zulässige Ausbildungszeit7
 
 Die Anrechnung an die zulässige Ausbildungszeit von zwölf Jahren richtet sich
-nach dem European Credit Transfer System (ECTS) 8. 60 ECTS-Punkte gelten als
-ein Jahr.
+nach den Angaben und Vorschriften der Ausbildungsstätte über Dauer und Intensität der Ausbildung.*
 1
 
-Wendet eine Ausbildungsstätte das ECTS nicht an, wird sachgemäss auf die Angaben und Vorschriften der Ausbildungsstätte über Dauer und Intensität der Ausbildung abgestellt.
 2
 
-5
-6
-7
-8
+…*
 
-2
-
-Art. 4 StipG, sGS 211.5.
-Art. 10 Abs. 1 StipG, sGS 211.5.
-Art. 10 Abs. 2 StipG, sGS 211.5.
-Vgl. Empfehlungen der Rektorenkonferenz der Schweizer Universitäten für die Anwendung
-von ECTS an den universitären Hochschulen der Schweiz vom 7. März 2003 und Richtlinien
-der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren für die Umsetzung der
-Erklärung von Bologna an den Fachhochschulen und den Pädagogischen Hochschulen vom
-5. Dezember 2002. Zu beziehen bei: Rektorenkonferenz der Schweizer Universitäten, Generalsekretariat, Sennweg 2, 3012 Bern; Schweizerische Erziehungsdirektorenkonferenz, Zähringerstrasse 25, Postfach 5975, 3001 Bern.
-
-211.51
 Art. 7
 
 g) Verlust
@@ -131,9 +115,20 @@ wichtigen Gründen gewechselt, können ausnahmsweise weitere Beiträge gewährt
 werden.*
 2
 
+5
+6
+7
+
+2
+
+Art. 4 StipG, sGS 211.5.
+Art. 10 Abs. 1 StipG, sGS 211.5.
+Art. 10 Abs. 2 StipG, sGS 211.5.
+
+211.51
 Art. 8*
 
-Stipendienrechtlicher Wohnsitz9
+Stipendienrechtlicher Wohnsitz8
 
 Gesuchstellende Personen ohne Eltern haben stipendienrechtlichen Wohnsitz im
 Kanton, wenn hier die zuletzt zuständige Kindes- und Erwachsenenschutzbehörde
@@ -150,7 +145,7 @@ Art. 9
 
 (1.2.)
 
-Zweitausbildung und Weiterbildungen10
+Zweitausbildung und Weiterbildungen9
 
 An eine Zweitausbildung und an Weiterbildungen können Stipendien gewährt
 werden:
@@ -162,29 +157,18 @@ c) bei einer unverschuldeten Notlage.
 
 Art. 10
 
-Altersbegrenzung11
+Altersbegrenzung10
 
 Stipendien werden gewährt, wenn die Zeit zwischen dem voraussichtlichen Abschluss der Ausbildung und der Berechtigung auf Altersleistungen der eidgenössischen Alters-, Hinterlassenen- und Invalidenversicherung wenigstens dreimal länger ist als die ordentliche Ausbildungsdauer.
 1
 
-9
-10
-11
-
-Art. 6sexies StipG, sGS 211.5.
-Art. 3 Abs. 1 zweiter Satz StipG, sGS 211.5.
-Art. 10 StipG, sGS 211.5.
-
-3
-
-211.51
 3. Studiendarlehen
 Art. 11
 
 (1.3.)
 
 Erstausbildung
-a) Grundsätze12
+a) Grundsätze11
 
 An die Erstausbildung können an volljährige Personen Studiendarlehen gewährt
 werden, wenn:*
@@ -192,9 +176,25 @@ a) die gesuchstellende Person auf Grund der finanziellen Verhältnisse der Elter
 keine oder nur tiefe Stipendien beanspruchen kann;
 b) wegen besonderer Umstände hohe Ausbildungs- und Lebenshaltungskosten
 anfallen;
-c) wegen Überschreitung der ordentlichen Ausbildungsdauer keine Stipendien
-mehr gewährt werden.
 1
+
+8
+9
+10
+11
+
+Art. 6sexies StipG, sGS 211.5.
+Art. 3 Abs. 1 zweiter Satz StipG, sGS 211.5.
+Art. 10 StipG, sGS 211.5.
+Art. 2 Abs. 1 zweiter Satz StipG, sGS 211.5.
+
+3
+
+211.51
+c)
+
+wegen Überschreitung der ordentlichen Ausbildungsdauer keine Stipendien
+mehr gewährt werden.
 
 Art. 12*
 
@@ -211,7 +211,7 @@ Altersbegrenzung
 Studiendarlehen werden gewährt, wenn die Ausbildung vor Erreichen des 48. Altersjahrs abgeschlossen werden kann.
 1
 
-II. Bemessung13
+II. Bemessung12
 1. Gemeinsame Bestimmungen
 Art. 15
 1
@@ -236,15 +236,6 @@ Jahr der ersten Ausbildung auf der Tertiärstufe zusätzlich je Fr. 1'000.– f�
 einen Computer angerechnet.
 1
 
-12
-13
-
-4
-
-Art. 2 Abs. 1 zweiter Satz StipG, sGS 211.5.
-Art. 9 StipG, sGS 211.5.
-
-211.51
 Kosten für Material und Lehrmittel, das der gesuchstellenden Person auch nach
 Abschluss der Ausbildung dient, werden nach Massgabe der üblichen Amortisationsgrundsätze angerechnet.
 2
@@ -259,6 +250,13 @@ Reisespesen zum Ausbildungsort werden angerechnet, soweit sie ausbildungsbedingt
 Angerechnet werden die Kosten für den günstigsten Fahrausweis für das öffentliche Verkehrsmittel.
 2
 
+12
+
+4
+
+Art. 9 StipG, sGS 211.5.
+
+211.51
 Für eine Ausbildung im Ausland werden je Jahr in der Regel die Reisespesen für
 eine Hin- und Rückreise mit dem üblichen Verkehrsmittel angerechnet.
 3
@@ -303,12 +301,9 @@ c) ab dem vollendeten zwölften Altersjahr: Fr. 6‘000.--.
 wenn sie gerichtlich verfügt oder genehmigt sind.
 2
 
-5
-
-211.51
 Art. 20a*
 
-2. schulisch organisierte berufliche Grundbildung privater Anbieter 14
+2. schulisch organisierte berufliche Grundbildung privater Anbieter 13
 
 Der gesuchstellenden Person, die eine schulisch organisierte berufliche Grundbildung mit Beginn im Schuljahr 2020/2021 bei einem privaten Anbieter absolviert,
 wird je Ausbildungsjahr ein Zuschlag von Fr. 2'000.– angerechnet.
@@ -316,8 +311,15 @@ wird je Ausbildungsjahr ein Zuschlag von Fr. 2'000.– angerechnet.
 
 Art. 21*
 
+13
+
 …
 
+In Vollzug ab 1. August 2020 bis 31. Juli 2025.
+
+5
+
+211.51
 Art. 22
 
 Eigenleistungen
@@ -356,13 +358,6 @@ Der gesuchstellenden Person wird der nach Abzug eines Freibetrags verbleibende
 Rest des Vermögens als Eigenleistung angerechnet. Massgebend ist das Reinvermögen nach Veranlagung für die Staats- und Gemeindesteuern jener Steuerperiode, die dem Kalenderjahr vorangeht, in dem die erste Bemessungsperiode beginnt.*
 1
 
-14
-
-6
-
-In Vollzug ab 1. August 2020 bis 31. Juli 2025.
-
-211.51
 Ein zwischenzeitlicher Vermögensverzehr wird angerechnet, wenn er in engem
 Zusammenhang mit der beitragsberechtigten Ausbildung steht.*
 1bis
@@ -373,6 +368,9 @@ b) für eine verheiratete Person Fr. 30‘000.--;
 c) zusätzlich für jede Person, für welche die gesuchstellende Person unterhaltspflichtig ist und Unterhaltsbeiträge leistet, Fr. 10‘000.--.
 2
 
+6
+
+211.51
 Das anrechenbare Vermögen wird auf die verbleibende ordentliche Ausbildungsdauer anteilmässig verteilt. Erhöht sich das Reinvermögen während der Ausbildung, wird das anrechenbare Vermögen neu berechnet und anteilmässig auf die
 verbleibenden Ausbildungsjahre verteilt.*
 3
@@ -410,17 +408,24 @@ c) den Liegenschaftsaufwand, soweit dieser den Pauschalabzug von 20 Prozent
 der Mieteinnahmen übersteigt.
 1
 
-7
-
-211.51
 Bei der Berechnung des anrechenbaren Vermögens nach Abs. 1 Bst. a dieser Bestimmung von Eltern mit Wohnsitz ausserhalb des Kantons:*
 a) wird auf die Sozialabzüge nach Art. 64 Abs. 1 des Steuergesetzes vom 9. April
-199815 abgestellt;
+199814 abgestellt;
 b) kann die Bewertung von Liegenschaften nach dem Steuerrecht des Kantons
-St.Gallen16 vorgenommen werden, wenn die steuerliche Bewertung am
+St.Gallen15 vorgenommen werden, wenn die steuerliche Bewertung am
 Wohnsitz erheblich davon abweicht.
 2
 
+14
+15
+
+sGS 811.1.
+Art. 57 Abs. 1 und Art. 58 des Steuergesetzes, sGS 811.1, i.V.m. Art. 30bis der Steuerverordnung, sGS 811.11, und dem Gesetz über die Durchführung der Grundstückschätzung, sGS
+814.1.
+
+7
+
+211.51
 Art. 27*
 
 c) Abzüge
@@ -446,6 +451,14 @@ Nach Vorliegen der massgebenden Veranlagung werden die Stipendien definitiv
 festgelegt. Die Differenz wird ausgeglichen.
 3
 
+Art. 28a*
+
+Rundung
+
+Die Stipendienabteilung legt die Rundungsregeln für die Bemessung der Stipendien und der Studiendarlehen fest. Vorbehalten bleiben Art. 30a und 32a dieses
+Erlasses.
+1
+
 2. Stipendien
 Art. 29
 
@@ -457,20 +470,10 @@ Das Stipendium entspricht dem Fehlbetrag zwischen den anrechenbaren Ausbildungs-
 ihrer angerechneten Eigenleistung und dem angerechneten Elternbeitrag anderseits.
 1
 
+Vorbehalten bleiben der Mindestansatz nach Art. 30a dieses Erlasses und die
+Höchstansätze nach Art. 30 dieses Erlasses.*
 2
 
-Vorbehalten bleiben die Höchstansätze nach Art. 30 dieses Erlasses.
-
-15
-16
-
-8
-
-sGS 811.1.
-Art. 57 Abs. 1 und Art. 58 des Steuergesetzes, sGS 811.1, i.V.m. Art. 30bis der Steuerverordnung, sGS 811.11, und dem Gesetz über die Durchführung der Grundstückschätzung, sGS
-814.1.
-
-211.51
 Art. 30
 
 Höchstansätze
@@ -482,12 +485,24 @@ a)* nicht verheiratete Person:
 b) verheiratete Person: Fr. 22‘000.--.
 1
 
+8
+
+211.51
 Die jährlichen Höchstansätze werden um Fr. 4000.-- je Kind unter elterlicher
 Obhut der gesuchstellenden Person erhöht.*
 2
 
 Die jährlichen Höchstansätze werden um die den Betrag von Fr. 4000.-- übersteigenden Schul- und Studiengelder erhöht.
 3
+
+Art. 30a*
+
+Mindestansatz
+
+Der jährliche Mindestansatz für Stipendien beträgt wenigstens Fr. 500.–, auch
+wenn die Fehlbetragsrechnung nach Art. 29 dieses Erlasses einen geringeren, aber
+positiven Betrag ergibt.
+1
 
 3. Studiendarlehen
 Art. 31
@@ -502,11 +517,12 @@ sowie ihrer angerechneten Eigenleistung anderseits.
 1
 
 1bis
-2
 
 …*
 
-Vorbehalten bleiben die Höchstansätze nach Art. 32 dieses Erlasses.
+Vorbehalten bleiben der Mindestansatz nach Art. 32a dieses Erlasses und die
+Höchstansätze nach Art. 32 dieses Erlasses.*
+2
 
 Art. 32
 
@@ -520,6 +536,15 @@ Der jährliche Höchstansatz für Studiendarlehen beträgt in der Regel Fr. 20�
 
 Insgesamt werden Studiendarlehen von höchstens Fr. 100‘000.-- gewährt.
 
+Art. 32a*
+
+Mindestansatz
+
+Der jährliche Mindestansatz für Studiendarlehen beträgt wenigstens Fr. 500.–,
+auch wenn die Fehlbetragsrechnung nach Art. 31 dieses Erlasses einen geringeren,
+aber positiven Betrag ergibt.
+1
+
 III. Verfahren
 1. Gemeinsame Bestimmungen
 Art. 33
@@ -531,13 +556,13 @@ Zuständigkeit
 
 Die Stipendienabteilung verfügt:
 a) die Gewährung von Stipendien und Studiendarlehen;
-b) die Rückforderung von Stipendien und Studiendarlehen;
-c) die Verzinsung und die Rückzahlung von Studiendarlehen.
 1
 
 9
 
 211.51
+b) die Rückforderung von Stipendien und Studiendarlehen;
+c) die Verzinsung und die Rückzahlung von Studiendarlehen.
 Art. 34
 
 Auskunft
@@ -619,9 +644,9 @@ Art. 41
 Aufhebung bisherigen Rechts
 
 Aufgehoben werden:
-a) Vollzugsverordnung zum Stipendiengesetz vom 22. September 1969;17
+a) Vollzugsverordnung zum Stipendiengesetz vom 22. September 1969;16
 b) Regierungsbeschluss über die Bemessung der Stipendien und Studiendarlehen
-vom 3. Dezember 1974.18
+vom 3. Dezember 1974.17
 1
 
 Art. 42
@@ -660,8 +685,8 @@ Der Grundbetrag für eine Person im eigenen Haushalt nach Art. 19 Abs. 1 Bst. b
 dieses Erlasses beträgt im Schul- oder Studienjahr 2019/20 Fr. 18‘500.–.
 1
 
+16
 17
-18
 
 nGS 26–81 (sGS 211.51).
 nGS 28–54 (sGS 211.53).
@@ -669,13 +694,13 @@ nGS 28–54 (sGS 211.53).
 11
 
 211.51
-Übergangsbestimmung des II. Nachtrags vom 27. Mai 201419
+Übergangsbestimmung des II. Nachtrags vom 27. Mai 201418
 Für zusätzliche Lebenshaltungskosten kann bei der Bemessung der Stipendien in
 aussergewöhnlichen Fällen ein Zuschlag von höchstens 10 Prozent des Grundbetrages nach Art. 19 angerechnet werden, wenn bereits vor dem 1. August 2014 für
 eine andere Ausbildungsperiode der gleichen Ausbildung Stipendien ausgerichtet
 wurden.
 
-19
+18
 
 12
 
@@ -690,6 +715,9 @@ Art. 1, Abs. 1, a)
 Art. 1, Abs. 1, bbis)
 Art. 4
 Art. 5, Abs. 2
+Art. 5, Abs. 2
+Art. 6, Abs. 1
+Art. 6, Abs. 2
 Art. 7, Abs. 1
 Art. 7, Abs. 2
 Art. 8
@@ -709,16 +737,19 @@ Art. 24, Abs. 3
 Art. 25, Abs. 1bis
 Art. 26, Abs. 2
 Art. 27
+Art. 28a
+Art. 29, Abs. 2
 Art. 30, Abs. 1, a)
 Art. 30, Abs. 1, a), 1.
 Art. 30, Abs. 1, a), 2.
 Art. 30, Abs. 2
+Art. 30a
 Art. 31, Abs. 1bis
 Art. 31, Abs. 1bis
+Art. 31, Abs. 2
+Art. 32a
 Art. 40
 Art. 44
-Art. 45
-Anhang 1
 
 Änderungstyp
 Grunderlass
@@ -728,6 +759,9 @@ aufgehoben
 eingefügt
 geändert
 geändert
+aufgehoben
+geändert
+geändert
 geändert
 geändert
 aufgehoben
@@ -745,16 +779,19 @@ geändert
 eingefügt
 eingefügt
 geändert
+eingefügt
+geändert
 geändert
 eingefügt
 eingefügt
 geändert
+eingefügt
 eingefügt
 aufgehoben
 geändert
 eingefügt
+geändert
 eingefügt
-Inhalt geändert
 
 nGS-Fundstelle
 38–41
@@ -762,6 +799,9 @@ nGS-Fundstelle
 2015-053
 2015-053
 2015-053
+2021-048
+2021-048
+2021-048
 2015-053
 2015-053
 48–47
@@ -781,16 +821,19 @@ nGS-Fundstelle
 2015-053
 2015-053
 42–63
+2021-048
+2021-048
 2015-053
 2015-053
 2015-053
 2015-053
+2021-048
 2014-047
 2019-039
+2021-048
+2021-048
 42–101
 2015-053
-2019-039
-2014-047
 
 Erlassdatum
 13.05.2003
@@ -798,6 +841,9 @@ Erlassdatum
 28.04.2015
 28.04.2015
 28.04.2015
+01.06.2021
+01.06.2021
+01.06.2021
 28.04.2015
 28.04.2015
 11.12.2012
@@ -817,16 +863,19 @@ Erlassdatum
 28.04.2015
 28.04.2015
 09.01.2007
+01.06.2021
+01.06.2021
 28.04.2015
 28.04.2015
 28.04.2015
 28.04.2015
+01.06.2021
 27.05.2014
 04.06.2019
+01.06.2021
+01.06.2021
 30.10.2007
 28.04.2015
-04.06.2019
-27.05.2014
 
 Vollzugsbeginn
 01.08.2003
@@ -834,6 +883,9 @@ Vollzugsbeginn
 01.08.2015
 01.08.2015
 01.08.2015
+01.08.2021
+01.08.2021
+01.08.2021
 01.08.2015
 01.08.2015
 01.01.2013
@@ -853,33 +905,41 @@ Vollzugsbeginn
 01.08.2015
 01.08.2015
 keine Angabe
+01.08.2021
+01.08.2021
 01.08.2015
 01.08.2015
 01.08.2015
 01.08.2015
+01.08.2021
 01.08.2014
 01.08.2019
+01.08.2021
+01.08.2021
 keine Angabe
 01.08.2015
-01.08.2019
-01.08.2014
-
-Änderungstyp
-Grunderlass
-
-nGS-Fundstelle
-38–41
-
-* Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn Bestimmung
-13.05.2003
-01.08.2003
-Erlass
 
 13
 
 211.51
+Bestimmung
+Art. 45
+Anhang 1
+
+Änderungstyp nGS-Fundstelle
+eingefügt
+2019-039
+Inhalt geändert 2014-047
+
+Erlassdatum Vollzugsbeginn
+04.06.2019
+01.08.2019
+27.05.2014
+01.08.2014
+
+* Änderungstabelle - Nach Erlassdatum
 Erlassdatum
+13.05.2003
 09.01.2007
 30.10.2007
 11.12.2012
@@ -913,10 +973,14 @@ Erlassdatum
 04.06.2019
 04.06.2019
 30.06.2020
+01.06.2021
+01.06.2021
+01.06.2021
 
 14
 
 Vollzugsbeginn
+01.08.2003
 keine Angabe
 keine Angabe
 01.01.2013
@@ -950,8 +1014,12 @@ keine Angabe
 01.08.2019
 01.08.2019
 01.08.2020
+01.08.2021
+01.08.2021
+01.08.2021
 
 Bestimmung
+Erlass
 Art. 27
 Art. 40
 Art. 8
@@ -985,8 +1053,12 @@ Art. 19, Abs. 1, b)
 Art. 31, Abs. 1bis
 Art. 45
 Art. 20a
+Art. 5, Abs. 2
+Art. 6, Abs. 1
+Art. 6, Abs. 2
 
 Änderungstyp
+Grunderlass
 geändert
 geändert
 geändert
@@ -1020,8 +1092,12 @@ geändert
 aufgehoben
 eingefügt
 eingefügt
+geändert
+geändert
+aufgehoben
 
 nGS-Fundstelle
+38–41
 42–63
 42–101
 48–47
@@ -1055,6 +1131,47 @@ nGS-Fundstelle
 2019-039
 2019-039
 2020-059
+2021-048
+2021-048
+2021-048
+
+211.51
+Erlassdatum
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+
+Vollzugsbeginn
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+
+Bestimmung
+Art. 28a
+Art. 29, Abs. 2
+Art. 30a
+Art. 31, Abs. 2
+Art. 32a
+
+Änderungstyp
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+
+nGS-Fundstelle
+2021-048
+2021-048
+2021-048
+2021-048
+2021-048
+
+15
 
 211.51
 Anhang1
