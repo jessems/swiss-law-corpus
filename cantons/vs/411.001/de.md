@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "411.001"
 title: "Verordnung betreffend das Gesetz über die Primarschule"
 lang: "de"
-version: "2020-08-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/411.001/versions/2631/show_as_json"
+version: "2021-08-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/411.001/versions/2931/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19621"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>betreffend das Gesetz über die Primarschule
 
 (VGPS)
 
-vom 11.02.2015 (Stand 01.08.2020)
+vom 11.02.2015 (Stand 01.08.2021)
 
 Der Staatsrat des Kantons Wallis
 
@@ -280,7 +280,7 @@ verordnet:[^1]
 
 ###### Art. 31 Streitigkeiten
 
-<sup>1</sup> Gegen jeden Entscheid in Anwendung des Gesetzes und der Verordnung über die Primarschule kann innert 30 Tagen Einsprache bei der Verfügungsinstanz eingereicht werden.
+<sup>1</sup> Gegen jeden Entscheid in Anwendung der vorliegenden Verordnung kann innert 30 Tagen Einsprache bei der Verfügungsinstanz eingereicht werden. \*
 
 <sup>2</sup> Gegen den Einspracheentscheid kann Beschwerde an den Staatsrat innert 30 Tagen eingereicht werden.
 
@@ -318,6 +318,7 @@ CSW BO/Abl. 8/2015
 | 04.03.2020 | 01.08.2020 | Art. 27 | aufgehoben | RO/AGS 2020-025 |
 | 04.03.2020 | 01.08.2020 | Art. 27a | eingefügt | RO/AGS 2020-025 |
 | 04.03.2020 | 01.08.2020 | Art. 27b | eingefügt | RO/AGS 2020-025 |
+| 05.07.2021 | 01.08.2021 | Art. 31 Abs. 1 | geändert | RO/AGS 2021-100 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -345,5 +346,6 @@ CSW BO/Abl. 8/2015
 | Art. 27 | 04.03.2020 | 01.08.2020 | aufgehoben | RO/AGS 2020-025 |
 | Art. 27a | 04.03.2020 | 01.08.2020 | eingefügt | RO/AGS 2020-025 |
 | Art. 27b | 04.03.2020 | 01.08.2020 | eingefügt | RO/AGS 2020-025 |
+| Art. 31 Abs. 1 | 05.07.2021 | 01.08.2021 | geändert | RO/AGS 2021-100 |
 
 [^1]: In der vorliegenden Verordnung gilt jede Bezeichnung der Person, des Statuts oder der Funktion in gleicher Weise für Mann oder Frau.
