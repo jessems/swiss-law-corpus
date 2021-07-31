@@ -3,137 +3,72 @@ jurisdiction: "BE"
 number: "815.210"
 title: "Einführungsverordnung zur eidgenössischen Krebsregistrierungsgesetzgebung"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/134578/fr"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/253852/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24143"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Ordonnance portant introduction de la législation fédérale sur l'enregistrement des maladies oncologiques (OiLEMO)
 
-815.210
-
-Ordonnance
-portant introduction de la législation fédérale sur l'enregistrement des
-maladies oncologiques (OiLEMO)
-du 30.10.2019 (état au 01.01.2020)
+du 30.10.2019 (état au 01.08.2021)
 
 Le Conseil-exécutif du canton de Berne,
-vu les articles 2, alinéa 2 et 6 de la loi du 6 septembre 2018 portant introduc tion de la législation fédérale sur l’enregistrement des maladies oncologiques
-(LiLEMO)1),
+
+vu les articles 2, alinéa 2 et 6 de la loi du 6 septembre 2018 portant introduction de la législation fédérale sur l’enregistrement des maladies oncologiques (LiLEMO)[^1],
+
 sur proposition de la Direction de la santé publique et de la prévoyance sociale,
+
 arrête:
-Art. 1
-Objet
-1
-La présente ordonnance précise les dispositions de la LiLEMO concernant
-l'exécution, sur le plan cantonal, de la législation fédérale sur l'enregistrement
-des maladies oncologiques.
-Art. 2
-Organe cantonal d'enregistrement du cancer
-1
-La gestion du registre cantonal des tumeurs est déléguée à l'Institut de pathologie de l'Université de Berne.
-2
 
-Si le Conseil-exécutif délègue la gestion du registre cantonal des tumeurs à
-une autre institution appropriée, cette dernière est habilitée à traiter les données relevées par l'ancienne institution.
-Art. 3
+###### Art. 1 Objet
 
-Service compétent de la Direction de la santé, des affaires sociales et de l'intégration
-1
-L'Office du médecin cantonal (OMC) est l'instance compétente de la Direction
-de la santé, des affaires sociales et de l'intégration pour
-a
-b
+<sup>1</sup> La présente ordonnance précise les dispositions de la LiLEMO concernant l'exécution, sur le plan cantonal, de la législation fédérale sur l'enregistrement des maladies oncologiques.
 
-1)
+###### Art. 2 Organe cantonal d'enregistrement du cancer
 
-la conclusion du contrat de prestations conformément à l'article 3, alinéa 3 LiLEMO,
-l'accomplissement des fonctions de surveillance conformément à l'article 4 LiLEMO.
+<sup>1</sup> La gestion du registre cantonal des tumeurs est déléguée à l'Institut de pathologie de l'Université de Berne.
 
-RSB 815.21
-* Tableaux des modifications à la fin du document
-19-063
+<sup>2</sup> Si le Conseil-exécutif délègue la gestion du registre cantonal des tumeurs à une autre institution appropriée, cette dernière est habilitée à traiter les données relevées par l'ancienne institution.
 
-815.210
+###### Art. 3 Service compétent de la Direction de la santé, des affaires sociales et de l'intégration
 
-2
+<sup>1</sup> L'Office de la santé (ODS) est l'instance compétente de la Direction de la santé, des affaires sociales et de l'intégration pour \*
 
-Art. 4
-Contrat de prestations
-1
-L'OMC et l'organe cantonal d'enregistrement du cancer concluent chaque année un contrat de prestations, qui règle en particulier
-a
-b
-c
-d
-e
-f
+- a la conclusion du contrat de prestations conformément à l'article 3, alinéa 3 LiLEMO,
+- b l'accomplissement des fonctions de surveillance conformément à l'article 4 LiLEMO.
 
-la rémunération, délais de paiement compris,
-la date de présentation des comptes annuels, du budget et du rapport
-d'activité,
-le contenu du rapport annuel,
-la fixation d'entretiens,
-les dispositions en matière de protection des données et de sécurité de
-l'information,
-l'obligation de remettre les données (y compris la forme et la date) à la
-nouvelle institution responsable en cas d'expiration du contrat.
+###### Art. 4 Contrat de prestations
 
-Art. 5
-Entrée en vigueur
-1
-La présente ordonnance entre en vigueur le 1er janvier 2020.
+<sup>1</sup> L'ODS et l'organe cantonal d'enregistrement du cancer concluent chaque année un contrat de prestations, qui règle en particulier \*
 
-Berne, le
+- a la rémunération, délais de paiement compris,
+- b la date de présentation des comptes annuels, du budget et du rapport d'activité,
+- c le contenu du rapport annuel,
+- d la fixation d'entretiens,
+- e les dispositions en matière de protection des données et de sécurité de l'information,
+- f l'obligation de remettre les données (y compris la forme et la date) à la nouvelle institution responsable en cas d'expiration du contrat.
 
-Au nom du Conseil-exécutif,
-le président: Ammann
-le chancelier: Auer
+###### Art. 5 Entrée en vigueur
 
-3
+<sup>1</sup> La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2020.
 
-815.210
+Berne, le Au nom du Conseil-exécutif, le président: Ammann le chancelier: Auer
 
 Tableau des modifications par date de décision
-Décision
-30.10.2019
 
-Entrée en vigueur
-01.01.2020
-
-Elément
-
-Modification
-
-Référence ROB
-
-Texte législatif
-
-première version
-
-19-063
-
-815.210
-
-4
+| Décision | Entrée en vigueur | Elément | Modification | Référence ROB |
+|---|---|---|---|---|
+| 30.10.2019 | 01.01.2020 | Texte législatif | première version | 19-063 |
+| 30.06.2021 | 01.08.2021 | Art. 3 al. 1 | modifié | 21-057 |
+| 30.06.2021 | 01.08.2021 | Art. 4 al. 1 | modifié | 21-057 |
 
 Tableau des modifications par disposition
-Elément
 
-Décision
+| Elément | Décision | Entrée en vigueur | Modification | Référence ROB |
+|---|---|---|---|---|
+| Texte législatif | 30.10.2019 | 01.01.2020 | première version | 19-063 |
+| Art. 3 al. 1 | 30.06.2021 | 01.08.2021 | modifié | 21-057 |
+| Art. 4 al. 1 | 30.06.2021 | 01.08.2021 | modifié | 21-057 |
 
-Texte législatif
-
-30.10.2019
-
-Entrée en vigueur
-01.01.2020
-
-Modification
-
-Référence ROB
-
-première version
-
-19-063
+[^1]: RSB 815.21
