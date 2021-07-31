@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "141.41"
 title: "Ermächtigungsverordnung"
 lang: "de"
-version: "2021-07-01"
-source: "https://www.lexfind.ch/tolv/207376/de"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/207811/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15975"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 141.41
 
 Ermächtigungsverordnung
-vom 4. Januar 2011 (Stand 1. Juli 2021)
+vom 4. Januar 2011 (Stand 1. August 2021)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -400,6 +400,7 @@ Anhang 5
 Anhang 5
 Anhang 5
 Anhang 5
+Anhang 5
 Anhang 6
 Anhang 6
 Anhang 6
@@ -421,6 +422,7 @@ Anhang 8
 Anhang 8
 
 Änderungstyp
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -460,6 +462,7 @@ nGS-Fundstelle
 2017-023
 2018-001
 2020-020
+2021-068
 2017-033
 2017-046
 2018-001
@@ -490,6 +493,7 @@ Erlassdatum
 14.03.2017
 05.12.2017
 04.04.2020
+06.07.2021
 16.05.2017
 27.06.2017
 05.12.2017
@@ -520,6 +524,7 @@ Vollzugsbeginn
 01.04.2017
 01.01.2018
 08.04.2020
+01.08.2021
 01.07.2017
 01.10.2017
 01.01.2018
@@ -551,7 +556,6 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-Inhalt geändert
 
 nGS-Fundstelle
 46–2
@@ -564,7 +568,6 @@ nGS-Fundstelle
 2015-020
 2016-001
 2016-025
-2016-056
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -578,7 +581,6 @@ Erlassdatum
 03.02.2015
 08.12.2015
 15.12.2015
-19.04.2016
 
 Vollzugsbeginn
 01.02.2011
@@ -591,7 +593,6 @@ Vollzugsbeginn
 01.01.2015
 01.01.2016
 01.01.2016
-01.05.2016
 
 Bestimmung
 Erlass
@@ -604,12 +605,12 @@ Anhang 5
 Anhang 4
 Anhang 2
 Anhang 3
-Anhang 3
 
 5
 
 141.41
 Erlassdatum
+19.04.2016
 17.05.2016
 17.05.2016
 22.11.2016
@@ -626,6 +627,7 @@ Erlassdatum
 05.12.2017
 
 Vollzugsbeginn
+01.05.2016
 01.06.2016
 01.06.2016
 01.01.2017
@@ -642,6 +644,7 @@ Vollzugsbeginn
 01.01.2018
 
 Bestimmung
+Anhang 3
 Anhang 5
 Anhang 7
 Anhang 7
@@ -693,7 +696,6 @@ Art. 6
 04.04.2020
 05.05.2020
 05.05.2020
-19.05.2020
 
 01.01.2018
 01.01.2018
@@ -719,7 +721,6 @@ Art. 6
 08.04.2020
 01.06.2020
 16.03.2020
-01.06.2020
 
 Art. 6, Abs. 1
 Art. 6a
@@ -745,7 +746,6 @@ Anhang 3
 Anhang 5
 Anhang 1
 Anhang 3
-Anhang 8
 
 6
 
@@ -760,16 +760,16 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-eingefügt
-geändert
-geändert
-Artikeltitel geändert
-geändert
-eingefügt
-Artikeltitel geändert
-geändert
-eingefügt
 Inhalt geändert
+eingefügt
+geändert
+geändert
+Artikeltitel geändert
+geändert
+eingefügt
+Artikeltitel geändert
+geändert
+eingefügt
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -794,6 +794,7 @@ Inhalt geändert
 Inhalt geändert
 
 nGS-Fundstelle
+2016-056
 2016-055
 2016-055
 2017-008
@@ -826,8 +827,8 @@ nGS-Fundstelle
 2019-020
 2019-036
 2019-036
-2019-047
 2019-048
+2019-047
 2019-089
 2019-102
 2020-004
@@ -835,10 +836,10 @@ nGS-Fundstelle
 2020-020
 2020-030
 2020-028
-2020-042
 
 141.41
 Erlassdatum
+19.05.2020
 26.05.2020
 23.06.2020
 25.08.2020
@@ -852,8 +853,10 @@ Erlassdatum
 01.06.2021
 15.06.2021
 15.06.2021
+06.07.2021
 
 Vollzugsbeginn
+01.06.2020
 01.07.2020
 17.03.2020
 01.11.2020
@@ -867,8 +870,10 @@ Vollzugsbeginn
 02.06.2021
 01.07.2021
 21.06.2021
+01.08.2021
 
 Bestimmung
+Anhang 8
 Anhang 7
 Anhang 3
 Anhang 2
@@ -882,6 +887,7 @@ Anhang 8
 Anhang 8
 Anhang 2
 Anhang 3
+Anhang 5
 
 Änderungstyp
 Inhalt geändert
@@ -897,8 +903,11 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 nGS-Fundstelle
+2020-042
 2020-043
 2020-054
 2020-067
@@ -912,6 +921,7 @@ nGS-Fundstelle
 2021-046
 2021-050
 2021-049
+2021-068
 
 7
 
@@ -4987,7 +4997,69 @@ im Zusammenhang mit der
 Bekämpfung des
 Coronavirus
 
-FD.B.01.017
+FD.A.107
+
+Finanz­departement
+
+Massnahmen und
+Diverse SchadenerEntscheide sowie
+satzbestimmungen
+Verfahren zur
+Schadenregulierung
+im Bereich Grund-,
+Motorfahrzeug- und
+Spezialversicherungen (einschliesslich
+Strafanträge und
+Verjährungseinredeverzichtserklärung)
+
+Leiterin oder Leiter
+und Mitarbeiterin
+oder Mitarbeiter
+des Versicherungsund Riskmanagements
+
+FD.A.117
+
+Finanzdepartement
+
+Abwicklung
+Eigenfinanzierung
+und Schadenregulierung im Bereich
+Medizinalhaftpflichtversicherung
+(einschliesslich
+Verjährungseinredeverzichtserklärung)
+
+Leiterin oder Leiter
+und Mitarbeiterin
+oder Mitarbeiter
+des Versicherungsund Riskmanage­
+ments
+
+Nr.
+
+Diverse Schadenersatzbestimmungen
+mit Bezug zum
+Medizinalhaftpflichtbereich
+
+6	Eingefügt durch Abschnitt II der V über die Gewährung von ergänzenden Krediten und
+Solidarbürgschaften in Folge des Coronavirus vom 4. April 2020, nGS 2020-020.
+7	Eingefügt durch Abschnitt II Ziff. 1 des XVI. Nachtrags zum Geschäftsreglement der Regierung und der Staatskanzlei vom 6. Juli 2021, nGS 2021-068.
+
+141.41
+Angelegenheit
+Nr.
+
+Zuständige
+Dienststelle
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+Umschreibung
+
+Grundlage
+
+FD.B.01.018
 
 Amt für
 Finanzdienstleistungen
@@ -5011,7 +5083,7 @@ Leiterin oder des
 Leiters des Amtes
 für Finanzdienstleistungen
 
-FD.B.01.028
+FD.B.01.029
 
 …
 
@@ -5021,7 +5093,7 @@ FD.B.01.028
 
 …
 
-FD.B.01.038
+FD.B.01.039
 
 …
 
@@ -5031,7 +5103,7 @@ FD.B.01.038
 
 …
 
-FD.B.01.048
+FD.B.01.049
 
 …
 
@@ -5041,7 +5113,7 @@ FD.B.01.048
 
 …
 
-FD.B.01.058
+FD.B.01.059
 
 …
 
@@ -5051,7 +5123,7 @@ FD.B.01.058
 
 …
 
-FD.B.01.068
+FD.B.01.069
 
 …
 
@@ -5061,7 +5133,7 @@ FD.B.01.068
 
 …
 
-FD.B.02.019
+FD.B.02.0110
 
 Steueramt
 
@@ -5078,9 +5150,7 @@ Steuerkommissärin
 oder Steuerkommissär, Fachfrau
 oder Fachmann
 
-FD.B.02.029
-
-Steueramt
+FD.B.02.0210 Steueramt
 
 Verfügungen über
 Art. 210 ff. des
@@ -5094,30 +5164,6 @@ Bundessteuer
 Steuer­kommissärin
 oder Steuerkommissär, Fachfrau
 oder Fachmann
-
-Nr.
-
-6	Eingefügt durch Abschnitt II der V über die Gewährung von ergänzenden Krediten und
-Solidarbürgschaften in Folge des Coronavirus vom 4. April 2020, nGS 2020-020.
-7	Geändert durch IV. Nachtrag vom 27. Januar 2015, nGS 2015-019.
-8	Aufgehoben durch IV. Nachtrag vom 27. Januar 2015, nGS 2015-019.
-9
-Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
-
-141.41
-Angelegenheit
-Nr.
-
-Zuständige
-Dienststelle
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
-
-Umschreibung
-
-Grundlage
 
 FD.B.02.0310 Steueramt
 
@@ -5149,7 +5195,26 @@ Steuerkommissärin
 oder
 Steuerkommissär
 
-FD.B.02.05 10 Steueramt
+8	Geändert durch IV. Nachtrag vom 27. Januar 2015, nGS 2015-019.
+9	Aufgehoben durch IV. Nachtrag vom 27. Januar 2015, nGS 2015-019.
+10 Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
+
+141.41
+Angelegenheit
+Zuständige
+Dienststelle
+
+Nr.
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+Umschreibung
+
+Grundlage
+
+FD.B.02.05 11 Steueramt
 
 Einspracheverfahren
 und -entscheide
@@ -5174,7 +5239,7 @@ Mitarbeiterin oder
 Mitarbeiter der
 Rechtsabteilung
 
-FD.B.02.0610 Steueramt
+FD.B.02.0611 Steueramt
 
 Erhebung von
 Beschwerden
@@ -5201,7 +5266,7 @@ Mitarbeiterin oder
 Mitarbeiter der
 Rechtsabteilung
 
-FD.B.02.0810 Steueramt
+FD.B.02.0811 Steueramt
 
 Bussenverfügungen
 wegen Verletzung
@@ -5252,25 +5317,6 @@ Mitarbeiterin oder
 Mitarbeiter der
 Rechtsabteilung
 
-10	Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
-
-141.41
-Angelegenheit
-Nr.
-
-Zuständige
-Dienststelle
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
-
-Umschreibung
-
-Grundlage
-
-FD.B.02.1111 Steueramt
-
 Entscheide über
 Revisionen
 
@@ -5285,7 +5331,23 @@ Mitarbeiterin oder
 Mitarbeiter der
 Rechtsabteilung
 
-FD.B.02.1211 Steueramt
+FD.B.02.1111 Steueramt
+
+11
+
+Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
+
+141.41
+Angelegenheit
+Umschreibung
+
+Grundlage
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+FD.B.02.1212 Steueramt
 
 Berichtigungen
 
@@ -5302,7 +5364,7 @@ Mitarbeiterin oder
 Mitarbeiter der
 Rechtsabteilung
 
-FD.B.02.1311 Steueramt
+FD.B.02.1312 Steueramt
 
 Verfügungen über
 die Feststellung
@@ -5321,7 +5383,7 @@ Mitarbeiterin oder
 Mitarbeiter der
 Rechtsabteilung
 
-FD.B.02.1411 Steueramt
+FD.B.02.1412 Steueramt
 
 Verfügungen über
 die Verweigerung
@@ -5340,7 +5402,7 @@ Mitarbeiterin oder
 Mitarbeiter der
 Rechtsabteilung
 
-FD.B.02.1511 Steueramt
+FD.B.02.1512 Steueramt
 
 Verfügungen
 über Nachsteuern
@@ -5360,7 +5422,7 @@ Mitarbeiterin oder
 Mitarbeiter der
 Rechtsabteilung
 
-FD.B.02.1611 Steueramt
+FD.B.02.1612 Steueramt
 
 Verfügungen
 über Stundung
@@ -5375,25 +5437,6 @@ Bundessteuer
 
 Fachfrau oder
 Fachmann Inkasso
-
-11
-
-Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
-
-141.41
-Angelegenheit
-Nr.
-
-Zuständige
-Dienststelle
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
-
-Umschreibung
-
-Grundlage
 
 FD.B.02.1712 Steueramt
 
@@ -5415,7 +5458,24 @@ Mitarbeiterin oder
 Mitarbeiter der
 Rechtsabteilung
 
-FD.B.02.1812 Steueramt
+Nr.
+
+Zuständige
+Dienststelle
+
+12	Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
+
+141.41
+Angelegenheit
+Umschreibung
+
+Grundlage
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+FD.B.02.1813 Steueramt
 
 Eröffnung und
 Durchführung der
@@ -5437,7 +5497,7 @@ und Fachfrau oder
 Fachmann für
 Steuerstrafen
 
-FD.B.02.1912 Steueramt
+FD.B.02.1913 Steueramt
 
 Verfügungen über
 die Quellensteuerpflicht und die
@@ -5458,7 +5518,7 @@ Mitarbeiterin oder
 Mitarbeiter der
 Rechtsabteilung
 
-FD.B.02.2012 Steueramt
+FD.B.02.2013 Steueramt
 
 Einspracheentscheide in
 Quellensteuersachen
@@ -5479,7 +5539,7 @@ Mitarbeiterin oder
 Mitarbeiter der
 Rechtsabteilung
 
-FD.B.02.2112 Steueramt
+FD.B.02.2113 Steueramt
 
 Verfügungen über
 den Steueraufschub
@@ -5492,7 +5552,7 @@ Fachfrau oder
 Fachmann für
 Grundstückgewinnsteuern
 
-FD.B.02.2212 Steueramt
+FD.B.02.2213 Steueramt
 
 Aufnahme
 von amtlichen
@@ -5509,7 +5569,7 @@ Fachfrau oder
 Fachmann für
 Inventarisationen
 
-FD.B.02.2312 Steueramt
+FD.B.02.2313 Steueramt
 
 Siegelung
 
@@ -5524,7 +5584,12 @@ Fachfrau oder
 Fachmann für
 Inventarisationen
 
-12	Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
+Nr.
+
+Zuständige
+Dienststelle
+
+13	Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
 
 141.41
 Angelegenheit
@@ -5541,7 +5606,7 @@ Umschreibung
 
 Grundlage
 
-FD.B.02.2413 Steueramt
+FD.B.02.2414 Steueramt
 
 Fristwiederherstellung
 
@@ -5557,7 +5622,7 @@ Mitarbeiterin
 oder Mitarbeiter
 der Rechtsabteilung
 
-FD.B.02.2513 Steueramt
+FD.B.02.2514 Steueramt
 
 Erhebung von
 Strafanzeigen
@@ -5575,7 +5640,7 @@ Mitarbeiterin
 oder Mitarbeiter
 der Rechtsabteilung
 
-FD.B.02.2613 Steueramt
+FD.B.02.2614 Steueramt
 
 Revision der
 Registerführung
@@ -5596,7 +5661,7 @@ oder Mitarbeiter
 der Abteilung
 Revision
 
-FD.B.03.0114 …
+FD.B.03.0115 …
 
 …
 
@@ -5604,7 +5669,7 @@ FD.B.03.0114 …
 
 …
 
-FD.B.03.0214 …
+FD.B.03.0215 …
 
 …
 
@@ -5612,8 +5677,22 @@ FD.B.03.0214 …
 
 …
 
-13 Eingefügt durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
-14	Aufgehoben durch Abschnitt II Ziff. 1 des IX. Nachtrags zum Geschäftsreglement der Regierung und der Staatskanzlei vom 17. Mai 2016, nGS 2016-055 (sGS 141.3).
+FD.B.04.0116 Personalamt
+
+Verfügungen über
+Familienzulagen
+
+Art. 3 der Verordnung zum Einführungsgesetz zur
+Bundesgesetz­
+gebung über die
+Familienzulagen
+
+Sachbearbeiterin
+oder Sachbearbeiter Personalamt
+
+14 Eingefügt durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
+15	Aufgehoben durch Abschnitt II Ziff. 1 des IX. Nachtrags zum Geschäftsreglement der Regierung und der Staatskanzlei vom 17. Mai 2016, nGS 2016-055 (sGS 141.3).
+16	Eingefügt durch Abschnitt II Ziff. 1 des XVI. Nachtrags zum Geschäftsreglement der Regierung und der Staatskanzlei vom 6. Juli 2021, nGS 2021-068.
 
 141.41
 Anhang
