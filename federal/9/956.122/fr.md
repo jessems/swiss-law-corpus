@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/749"
 title: "Ordonnance du 15 octobre 2008 réglant la perception d'émoluments et de taxes par l'Autorité fédérale de surveillance des marchés financiers (Ordonnance sur les émoluments et les taxes de la FINMA, Oém-FINMA)"
 short: "Oém-FINMA"
 lang: "fr"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/749/20200101/fr/xml/fedlex-data-admin-ch-eli-cc-2008-749-20200101-fr-xml-1.xml"
+version: "2021-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/749/20210801/fr/xml/fedlex-data-admin-ch-eli-cc-2008-749-20210801-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>réglant la perception d’émoluments et de taxes par l’Autorit
 
 (Ordonnance sur les émoluments et les taxes de la FINMA, <br>Oém-FINMA)
 
-du 15 octobre 2008 (Etat le 1<sup>er</sup> janvier 2020)
+du 15 octobre 2008 (Etat le 1<sup>er</sup> août 2021)
 
 Le Conseil fédéral suisse,
 
@@ -49,7 +49,7 @@ Dans la mesure du possible, la FINMA impute ses coûts directement aux domaines 
 - a.[^3] domaine des grandes banques et des sociétés qui font partie du même groupe financier (art. 15, al. 2, let. a, LFINMA);
 - a<sup>bis</sup>.[^4] domaine des autres banques et maisons de titres[^5] (art. 15, al. 2, let. a, LFINMA);
 - a<sup>ter</sup>.[^6] ...
-- a<sup>quater</sup>.[^7] domaine des plates-formes de négociation (art. 15, al. 2, let. a<sup>ter</sup>,LFINMA);
+- a<sup>quater</sup>[^7] domaine des plates-formes de négociation et des systèmes de négociation pour les valeurs mobilières fondées sur la technologie des registres distribués (systèmes de négociation fondés sur la TRD) (art. 15, al. 2, let. a<sup>ter</sup>, LFINMA);
 - a<sup>quinquies</sup>.[^8] domaine des contreparties centrales, des dépositaires centraux, des référentiels centraux et des systèmes de paiement (art. 15, al. 2, let. a<sup>ter</sup>, LFINMA);
 - [tab] a<sup>sexies</sup>.[^9] domaine des personnes visées à l’art. 1*b* de la loi du 8 novembre 1934 sur les banques (LB)[^10];
 - b.[^11] domaine des placements collectifs de capitaux (art. 15, al. 2, let. a<sup>bis</sup> et b, LFINMA);
@@ -216,9 +216,26 @@ La taxe de base annuelle à acquitter par les infrastructures des marchés finan
 - c. pour les dépositaires centraux: 250 000 francs;
 - d. pour les référentiels centraux: 60 000 francs;
 - e.
-  pour les systèmes de paiement autorisés par la FINMA conformément à l’art. 4, al. 2, de la loi du 19 juin 2015 sur l’infrastructure des marchés financiers[^36]:
+  pour les systèmes de paiement autorisés par la FINMA conformément à l’art. 4, al. 2, de la loi du 19 juin 2015 sur l’infrastructure des marchés financiers (LIMF)[^36]:<sup>[^37]</sup>
   - 1. 100 000 francs par système de paiement dont le produit brut s’élève au moins à 20 millions de francs,
-  - 2. 60 000 francs par système de paiement dont le produit brut est inférieur à 20 millions de francs.
+  - 2. 60 000 francs par système de paiement dont le produit brut est inférieur à 20 millions de francs;
+- f.[^38]
+  pour les systèmes de négociation fondés sur la TRD qui ne fournissent pas de services visés à l’art. 73*a*, al. 1, let. b ou c, LIMF:
+  - 1. 300 000 francs par système de négociation fondé sur la TRD dont le total du bilan excède 50 millions de francs,
+  - 2. 100 000 francs par système de négociation fondé sur la TRD dont le total du bilan se situe entre 25 et 50 millions de francs,
+  - 3. 15 000 francs par système de négociation fondé sur la TRD dont le total du bilan est inférieur à 25 millions de francs;
+- g.[^39]
+  pour les systèmes de négociation fondés sur la TRD qui fournissent des services visés à l’art. 73*a*, al. 1, let. b ou c, LIMF:
+  - 1. 550 000 francs par système de négociation fondé sur la TRD dont le total du bilan excède 50 millions de francs,
+  - 2. 225 000 francs par système de négociation fondé sur la TRD dont le total du bilan se situe entre 25 et 50 millions de francs,
+  - 3. 100 000 francs par système de négociation fondé sur la TRD dont le total du bilan est inférieur à 25 millions de francs;
+
+<sup>2</sup>
+
+Pour les petits systèmes de négociation fondés sur la TRD visés à l’art. 58*k* de l’ordonnance du 25 novembre 2015 sur l’infrastructure des marchés financiers[^40], la taxe de base annuelle s’élève à:
+
+- a. 7500 francs s’ils ne fournissent pas de services visés à l’art. 73*a*, al. 1, let. b ou c, LIMF;
+- b. 50 000 francs s’ils fournissent des services visés à l’art. 73*a*, al. 1, let. b ou c, LIMF.[^41]
 
 ###### Art. 19b Taxe complémentaire
 
@@ -231,17 +248,17 @@ Le montant financé par la taxe complémentaire est couvert comme suit:
 
 <sup>1</sup> La taxe complémentaire perçue sur le total du bilan et le produit brut est calculée sur la base du total du bilan et du produit brut de l’assujetti à la taxe tels qu’ils ressortent des comptes annuels approuvés de l’année qui précède l’année de taxation.
 
-<sup>2</sup> La taxe complémentaire sur le chiffre d’affaires réalisé sur les transactions sur valeurs mobilières est fixée en fonction du nombre de transactions et du volume total de l’année qui précède l’année de taxation, qui doivent être communiqués à la bourse conformément à l’ordonnance de la FINMA du 3 décembre 2015 sur l’infrastructure des marchés financiers[^37].
+<sup>2</sup> La taxe complémentaire sur le chiffre d’affaires réalisé sur les transactions sur valeurs mobilières est fixée en fonction du nombre de transactions et du volume total de l’année qui précède l’année de taxation, qui doivent être communiqués à la bourse conformément à l’ordonnance de la FINMA du 3 décembre 2015 sur l’infrastructure des marchés financiers[^42].
 
 ###### Art. 19d Produit brut
 
-Le produit brut comprend tous les produits et revenus cités à l’art. 959*b* du code des obligations[^38].
+Le produit brut comprend tous les produits et revenus cités à l’art. 959*b* du code des obligations[^43].
 
-## Section 2b[^39] Personnes visées à l’art. 1b LB
+## Section 2b[^44] Personnes visées à l’art. 1b LB
 
 ###### Art. 19e Taxe de base
 
-La taxe de base annuelle s’élève à 3000 francs par personne visée à l’art. 1*b* LB[^40].
+La taxe de base annuelle s’élève à 3000 francs par personne visée à l’art. 1*b* LB[^45].
 
 ###### Art. 19f Taxe complémentaire
 
@@ -249,7 +266,7 @@ La taxe de base annuelle s’élève à 3000 francs par personne visée à l’a
 
 <sup>2</sup> La taxe complémentaire perçue sur le total du bilan et le produit brut est calculée sur la base du total du bilan et du produit brut de l’assujetti à la taxe tels qu’ils ressortent des comptes annuels approuvés de l’année qui précède l’année de taxation.
 
-<sup>3</sup> Le produit brut comprend tous les produits et revenus visés à l’art. 959*b* du code des obligations[^41]. Est déterminant le produit brut sans réductions sur ventes.
+<sup>3</sup> Le produit brut comprend tous les produits et revenus visés à l’art. 959*b* du code des obligations[^46]. Est déterminant le produit brut sans réductions sur ventes.
 
 ## Section 3 Placements collectifs de capitaux
 
@@ -271,14 +288,14 @@ La taxe de base annuelle s’élève à:
   - 3. 5000 francs par SICAV autogérée dont le produit brut est inférieur à 5 millions de francs;
 - c. 5000 francs pour les SICAV à gestion externe, pour les sociétés en commandite de placements collectifs et pour les sociétés d’investissement à capital fixe (SICAF);
 - d. 5000 francs pour les représentants de placements collectifs étrangers;
-- e.[^42] 750 francs pour les placements collectifs suisses et les placements collectifs étrangers, par placement collectif sans compartiment ou par compartiment;
-- f.[^43] ...
-- g.[^44]
+- e.[^47] 750 francs pour les placements collectifs suisses et les placements collectifs étrangers, par placement collectif sans compartiment ou par compartiment;
+- f.[^48] ...
+- g.[^49]
   pour les gestionnaires de fortune collective soumis à la surveillance de la FINMA:
   - 1. 20 000 francs par gestionnaire de fortune collective dont le produit brut s’élève au moins à 50 millions de francs,
   - 2. 10 000 francs par gestionnaire de fortune collective dont le produit brut se situe entre 5 et 50 millions de francs,
   - 3. 5000 francs par gestionnaire de fortune collective dont le produit brut est inférieur à 5 millions de francs;
-- h. 5000 francs pour les banques dépositaires de placements collectifs suisses.[^45]
+- h. 5000 francs pour les banques dépositaires de placements collectifs suisses.[^50]
 
 <sup>2</sup>
 
@@ -289,9 +306,9 @@ La taxe de base concernant les placements collectifs suisses est payée par:
 - c. la société en commandite de placements collectifs;
 - d. la SICAF.
 
-<sup>3</sup> La taxe de base concernant les placements collectifs étrangers est payée par le représentant (art. 123, al. 1, de la loi du 23 juin 2006 sur les placements collectifs, LPCC[^46]). Lorsque plusieurs représentants sont désignés pour un placement collectif étranger, ceux-ci en répondent solidairement.
+<sup>3</sup> La taxe de base concernant les placements collectifs étrangers est payée par le représentant (art. 123, al. 1, de la loi du 23 juin 2006 sur les placements collectifs, LPCC[^51]). Lorsque plusieurs représentants sont désignés pour un placement collectif étranger, ceux-ci en répondent solidairement.
 
-<sup>4</sup> Le produit brut comprend tous les produits et revenus cités à l’art. 959*b* du code des obligations[^47].[^48]
+<sup>4</sup> Le produit brut comprend tous les produits et revenus cités à l’art. 959*b* du code des obligations[^52].[^53]
 
 ###### Art. 21 Taxe complémentaire
 
@@ -300,7 +317,7 @@ La taxe de base concernant les placements collectifs suisses est payée par:
 La taxe complémentaire est financée à parts égales:
 
 - a. par les placements collectifs suisses;
-- b. par les directions de fonds, les gestionnaires de fortune collective[^49], les SICAV autogérées et les banques dépositaires de placements collectifs suisses.[^50]
+- b. par les directions de fonds, les gestionnaires de fortune collective[^54], les SICAV autogérées et les banques dépositaires de placements collectifs suisses.[^55]
 
 <sup>2</sup>
 
@@ -311,17 +328,17 @@ La taxe complémentaire pour les placements collectifs suisses est payée par:
 - c. la société en commandite de placements collectifs;
 - d. la SICAF.
 
-###### Art. 22[^51] Taxe complémentaire applicable aux placements collectifs suisses
+###### Art. 22[^56] Taxe complémentaire applicable aux placements collectifs suisses
 
 <sup>1</sup> Pour le calcul de la taxe complémentaire applicable aux placements collectifs suisses, est déterminante la fortune gérée (fortune nette) telle qu’elle est communiquée à la BNS avec état le 31 décembre de l’année qui précède l’année de taxation.
 
 <sup>2</sup> La taxe complémentaire s’élève à 50 000 francs au maximum. Cette limite vaut pour chaque compartiment des fonds ombrelle.
 
-###### Art. 23[^52] Taxe complémentaire applicable aux directions de fonds, aux gestionnaires de fortune collective, aux SICAV autogérées et aux banques dépositaires
+###### Art. 23[^57] Taxe complémentaire applicable aux directions de fonds, aux gestionnaires de fortune collective, aux SICAV autogérées et aux banques dépositaires
 
 <sup>1</sup> Les directions de fonds, les gestionnaires de fortune collective et les SICAV autogérées paient la taxe complémentaire en fonction du produit brut et de la taille de l’entreprise.
 
-<sup>2</sup> La taxe complémentaire est calculée à parts égales sur la base du produit brut, calculé conformément à l’art. 959*b* du code des obligations[^53], et de la taille de l’entreprise selon les comptes annuels approuvés de l’année qui précède l’année de taxation. La taille de l’entreprise correspond aux frais fixes.[^54]
+<sup>2</sup> La taxe complémentaire est calculée à parts égales sur la base du produit brut, calculé conformément à l’art. 959*b* du code des obligations[^58], et de la taille de l’entreprise selon les comptes annuels approuvés de l’année qui précède l’année de taxation. La taille de l’entreprise correspond aux frais fixes.[^59]
 
 <sup>3</sup> Les banques dépositaires de placements collectifs suisses paient la taxe complémentaire en fonction de leur produit brut. Ce dernier correspond à la commission de la banque dépositaire.
 
@@ -334,19 +351,19 @@ La taxe complémentaire pour les placements collectifs suisses est payée par:
 La taxe de base s’élève à:
 
 - a. 3000 francs par entreprise d’assurance;
-- b. 1500 francs par caisse-maladie soumise à la surveillance de la FINMA selon la loi du 17 décembre 2004 sur la surveillance des assurances (LSA)[^55];
+- b. 1500 francs par caisse-maladie soumise à la surveillance de la FINMA selon la loi du 17 décembre 2004 sur la surveillance des assurances (LSA)[^60];
 - c. 50 000 francs par groupe d’assurance;
 - d. 70 000 francs par conglomérat d’assurance.
 
 <sup>2</sup> La FINMA établit chaque année, sur la base du calcul des coûts de surveillance assumés par les entreprises d’assurance et les assurances-maladie proportionnellement au volume de primes de chaque assujetti, jusqu’à quel total de primes encaissées l’assujetti doit seulement payer la taxe de base. Sont déterminantes pour ce calcul les primes encaissées l’année qui précède l’année de taxation, sur la base des comptes annuels approuvés de l’assujetti.
 
-<sup>3</sup> La taxe de base des groupes d’assurance et des conglomérats d’assurance est payée par l’entreprise qui est désignée comme interlocutrice selon l’art. 191, al. 3, de l’ordonnance du 9 novembre 2005 sur la surveillance (OS)[^56].
+<sup>3</sup> La taxe de base des groupes d’assurance et des conglomérats d’assurance est payée par l’entreprise qui est désignée comme interlocutrice selon l’art. 191, al. 3, de l’ordonnance du 9 novembre 2005 sur la surveillance (OS)[^61].
 
 ###### Art. 25 Taxe complémentaire
 
-<sup>1</sup> Le montant financé par la taxe complémentaire est couvert à raison de quatre cinquièmes par les entreprises d’assurance et les caisses-maladie soumises à la surveillance de la FINMA conformément à la LSA[^57], et d’un cinquième par les groupes d’assurance et les conglomérats d’assurance. [^58]
+<sup>1</sup> Le montant financé par la taxe complémentaire est couvert à raison de quatre cinquièmes par les entreprises d’assurance et les caisses-maladie soumises à la surveillance de la FINMA conformément à la LSA[^62], et d’un cinquième par les groupes d’assurance et les conglomérats d’assurance. [^63]
 
-<sup>1bis</sup> Les entreprises d’assurance et les caisses-maladie paient une taxe complémentaire lorsque leurs primes encaissées dépassent le plafond fixé par la FINMA selon l’art. 24, al. 2. [^59]
+<sup>1bis</sup> Les entreprises d’assurance et les caisses-maladie paient une taxe complémentaire lorsque leurs primes encaissées dépassent le plafond fixé par la FINMA selon l’art. 24, al. 2. [^64]
 
 <sup>2</sup> Les taxes complémentaires à payer par une entreprise d’assurance ou par une caisse-maladie sont calculées en fonction du montant des primes encaissées par cette entreprise par rapport au total des primes encaissées. Le calcul est basé sur les comptes annuels approuvés de l’année qui précède l’année de taxation.
 
@@ -354,35 +371,35 @@ La taxe de base s’élève à:
 
 Le montant déterminant des primes encaissées est constitué par:
 
-- a.[^60]
+- a.[^65]
   pour les entreprises d’assurance qui exercent leur activité en matière d’assurance directe:
   - 1. les primes provenant de l’assurance directe exercée en Suisse, sous déduction des opérations cédées,
   - 2. les primes provenant de l’assurance directe que l’entreprise excerce à l’étranger à partir de la Suisse (libre prestation de services), sous déduction des opérations cédées, et
   - 3. les primes provenant de l’assurance directe à l’étranger exercée par l’intermédiaire d’une succursale à l’étranger, sous déduction des opérations cédées;
-- b.[^61] pour les entreprises d’assurance suisses qui exercent leur activité en matière de réassurance: un cinquième des primes provenant de la réassurance, sous déduction des rétrocessions;
+- b.[^66] pour les entreprises d’assurance suisses qui exercent leur activité en matière de réassurance: un cinquième des primes provenant de la réassurance, sous déduction des rétrocessions;
 - c. pour les caisses-maladie, la moitié des primes encaissées dans les branches d’assurance soumises à la surveillance.
 
 <sup>4</sup> La taxe complémentaire payable par un groupe d’assurance ou par un conglomérat d’assurance est calculée en fonction de sa part aux primes brutes encaissées comptabilisées dans le monde entier par tous les groupes d’assurance et conglomérats d’assurance soumis à la surveillance suisse des assurances. Les comptes annuels consolidés de l’année qui précède l’année de taxation et publiés constituent la base de calcul.
 
-<sup>5</sup> Est assujettie à la taxe complémentaire des groupes d’assurance et des conglomérats d’assurance l’entreprise qui est désignée comme interlocutrice selon l’art. 191, al. 3, de l’OS<sup>[^62]</sup>.
+<sup>5</sup> Est assujettie à la taxe complémentaire des groupes d’assurance et des conglomérats d’assurance l’entreprise qui est désignée comme interlocutrice selon l’art. 191, al. 3, de l’OS<sup>[^67]</sup>.
 
 ###### Art. 26 Coûts des intermédiaires liés à une entreprise d’assurance
 
-Les coûts encourus au titre des intermédiaires liés à une entreprise d’assurance selon l’art. 43, al. 2, LSA[^63] sont pris en charge par les entreprises d’assurance et les caisses-maladie.
+Les coûts encourus au titre des intermédiaires liés à une entreprise d’assurance selon l’art. 43, al. 2, LSA[^68] sont pris en charge par les entreprises d’assurance et les caisses-maladie.
 
 ## Section 5 Intermédiaires non liés à une entreprise d’assurance
 
 ###### Art. 27
 
-<sup>1</sup> Les intermédiaires non liés à une entreprise d’assurance paient une taxe de base annuelle par inscription au registre.[^64]
+<sup>1</sup> Les intermédiaires non liés à une entreprise d’assurance paient une taxe de base annuelle par inscription au registre.[^69]
 
-<sup>1bis</sup> La taxe de base est calculée de manière à ce que son total couvre l’ensemble des coûts du domaine de surveillance des intermédiaires non liés à une entreprise d’assurance. Elle est répartie à parts égales sur toutes les inscriptions au registre.[^65]
+<sup>1bis</sup> La taxe de base est calculée de manière à ce que son total couvre l’ensemble des coûts du domaine de surveillance des intermédiaires non liés à une entreprise d’assurance. Elle est répartie à parts égales sur toutes les inscriptions au registre.[^70]
 
 <sup>2</sup> Sont déterminantes les inscriptions au registre au 31 décembre de l’année qui précède l’année de taxation.
 
 ## Section 6 Organismes d’autorégulation
 
-###### Art. 28[^66] Taxe de base
+###### Art. 28[^71] Taxe de base
 
 La taxe de base s’élève à 3 000 francs par organisme d’autorégulation.
 
@@ -400,18 +417,18 @@ Le nombre d’intermédiaires financiers affiliés à un organisme d’autorégu
 
 <sup>1</sup>
 
-Le produit brut comprend tous les produits et revenus cités à l’art. 959*b* du code des obligations[^67], déduction faite des revenus provenant:[^68]
+Le produit brut comprend tous les produits et revenus cités à l’art. 959*b* du code des obligations[^72], déduction faite des revenus provenant:[^73]
 
 - a. des cours de formation proposés par l’organisme d’autorégulation;
-- b. des révisions selon la loi du 10 octobre 1997 sur le blanchiment d’argent (LBA)[^69];
+- b. des révisions selon la loi du 10 octobre 1997 sur le blanchiment d’argent (LBA)[^74];
 - c. des amendes et des peines conventionnelles;
-- d.[^70] d’une activité d’organisme de surveillance au sens du titre 3 LFINMA.
+- d.[^75] d’une activité d’organisme de surveillance au sens du titre 3 LFINMA.
 
 <sup>2</sup> Est déterminant le résultat des comptes annuels de l’année qui précède l’année de taxation.
 
 <sup>3</sup> S’agissant des organismes d’autorégulation intégrés dans les structures commerciales d’une association professionnelle ou d’une entreprise et qui ne tiennent pas de comptabilité indépendante, on tient compte des dépenses brutes en lieu et place du produit brut pour le calcul de la taxe de surveillance.
 
-## Section 6a[^71] Organismes de surveillance au sens du titre 3 LFINMA
+## Section 6a[^76] Organismes de surveillance au sens du titre 3 LFINMA
 
 ###### Art. 31a Taxe de base
 
@@ -427,11 +444,11 @@ La taxe de base annuelle s’élève à 3000 francs par organisme de surveillanc
 
 ## Section 7 ...
 
-###### Art. 32 à 34[^72]
+###### Art. 32 à 34[^77]
 
 ## Section 8 ...
 
-###### Art. 35 et 36[^73]
+###### Art. 35 et 36[^78]
 
 # Chapitre 4 Réserves
 
@@ -447,22 +464,26 @@ La FINMA constitue chaque année par domaine de surveillance des réserves corre
 
 Sont abrogées:
 
-- a. l’ordonnance du 2 décembre 1996 réglant la perception de taxes et d’émoluments par la Commission fédérale des banques[^74];
-- b. l’ordonnance du 26 octobre 2005 sur la taxe de surveillance et les émoluments de l’Autorité de contrôle en matière de lutte contre le blanchiment d’argent[^75].
+- a. l’ordonnance du 2 décembre 1996 réglant la perception de taxes et d’émoluments par la Commission fédérale des banques[^79];
+- b. l’ordonnance du 26 octobre 2005 sur la taxe de surveillance et les émoluments de l’Autorité de contrôle en matière de lutte contre le blanchiment d’argent[^80].
 
-<sup>2</sup> ...[^76]
+<sup>2</sup> ...[^81]
 
 ###### Art. 39 Disposition transitoire
 
 Le droit en vigueur s’applique pour la perception des émoluments dans les procédures en cours au moment de l’entrée en vigueur de la présente ordonnance.
 
-###### Art. 39a[^77]
+###### Art. 39a[^82]
 
-###### Art. 39b[^78] Disposition transitoire de la modification du 25 novembre 2015
+###### Art. 39b[^83] Disposition transitoire de la modification du 25 novembre 2015
 
-<sup>1</sup> Les infrastructures des marchés financiers visées à l’art. 159, al. 1, de la loi du 19 juin 2015 sur l’infrastructure des marchés financiers[^79] sont régies à partir du 1<sup>er</sup> janvier 2016, en ce qui concerne les taxes de base et complémentaires, par les art. 19*a* à 19*d*.
+<sup>1</sup> Les infrastructures des marchés financiers visées à l’art. 159, al. 1, de la loi du 19 juin 2015 sur l’infrastructure des marchés financiers[^84] sont régies à partir du 1<sup>er</sup> janvier 2016, en ce qui concerne les taxes de base et complémentaires, par les art. 19*a* à 19*d*.
 
 <sup>2</sup> Les infrastructures des marchés financiers visées à l’art. 159, al. 2, de la loi sur l’infrastructure des marchés financiers sont soumises à taxation à compter de la date de leur reconnaissance ou de leur autorisation.
+
+###### Art. 39c[^85] Disposition transitoire relative à la modification du 18 juin 2021
+
+La FINMA évalue les taxes de base visées à l’art. 19*a*, al. 1, let. f et g, deux ans après l’entrée en vigueur de cette modification et établit un rapport à l’intention du Conseil fédéral.
 
 ###### Art. 40 Entrée en vigueur
 
@@ -477,19 +498,19 @@ Annexe
 |  | francs |
 |---|---|
 | 1 Domaine des banques et des maisons de titres |  |
-| 1.1 Décision concernant l’octroi d’une autorisation en tant que banque ou maison de titres (art. 2 et 3 LB[^80]; art. 5 et 41 ss LEFin[^81]) | 10 000–100 000 |
+| 1.1 Décision concernant l’octroi d’une autorisation en tant que banque ou maison de titres (art. 2 et 3 LB[^86]; art. 5 et 41 ss LEFin[^87]) | 10 000–100 000 |
 | 1.2 Décision concernant l’octroi d’une autorisation complémentaire pour les banques ou les maisons de titres et décision sur une participation qualifiée (art. 3, al. 5, et 3<sup>ter</sup> LB; art. 8 et 11, al. 5, LEFin) | 3 000– 30 000 |
-| 1.3 Décision sur la reconnaissance d’une agence de notation (art. 6, al. 1, de l’O du 1<sup>er</sup> juin 2012 sur les fonds propres, OFR[^82]) | 5 000– 30 000 |
+| 1.3 Décision sur la reconnaissance d’une agence de notation (art. 6, al. 1, de l’O du 1<sup>er</sup> juin 2012 sur les fonds propres, OFR[^88]) | 5 000– 30 000 |
 | 1.4 Décision sur le retrait de la reconnaissance en tant qu’agence de notation (art. 6, al. 3, OFR) | 2 000– 20 000 |
 | 1.5 ... |  |
 | 1.6 Décision sur la modification des statuts, des contrats de société ou des règlements d’une banque ou d’une maison de titres (art. 3, al. 3, LB; art. 8 LEFin) | 500– 10 000 |
-| 1.6*a* Décision sur l’autorisation d’une modification significative pour les banques ou les maisons de titres (art. 8*a*, al. 2 OB[^83]; art. 8, al. 2, LEFin) | 500– 10 000 |
-| 1.7 Décision en relation avec des demandes de décision préalable, de dérogation ou d’assouplissement concernant la publicité de participations, selon les art. 120 ss de la loi du 19 juin 2015 sur l’infrastructure des marchés financiers[^84] | 3 000– 30 000 |
+| 1.6*a* Décision sur l’autorisation d’une modification significative pour les banques ou les maisons de titres (art. 8*a*, al. 2 OB[^89]; art. 8, al. 2, LEFin) | 500– 10 000 |
+| 1.7 Décision en relation avec des demandes de décision préalable, de dérogation ou d’assouplissement concernant la publicité de participations, selon les art. 120 ss de la loi du 19 juin 2015 sur l’infrastructure des marchés financiers[^90] | 3 000– 30 000 |
 | 1.8 Procédure en relation avec la cessation volontaire de l’activité de l’entreprise (art. 37 LFINMA) pour les représentations de banques et de maisons de titres étrangères | 500– 1 000 |
 | 1.9 Procédure en relation avec la cessation volontaire de l’activité de l’entreprise (art. 37 LFINMA) pour les banques, les maisons de titres ainsi que les succursales de banques et de maisons de titres étrangères | 3 000– 30 000 |
 | 1.10 Annonce en vue de l’ouverture d’une présence ou de l’exercice d’une activité à l’étranger (art. 3, al. 7, LB et 20 OB; art. 15 LEFin) | 3 000– 30 000 |
 | 2 Domaine des placements collectifs de capitaux |  |
-| 2.1 Décision concernant l’octroi d’une autorisation en tant que direction de fonds, gestionnaire de fortune collective ou banque dépositaire (art. 5, 24 ss et 32 ss LEFin; art. 13 LPCC[^85]) | 4 000– 50 000 |
+| 2.1 Décision concernant l’octroi d’une autorisation en tant que direction de fonds, gestionnaire de fortune collective ou banque dépositaire (art. 5, 24 ss et 32 ss LEFin; art. 13 LPCC[^91]) | 4 000– 50 000 |
 | 2.1*a* Décision concernant l’octroi d’une autorisation en tant que SICAV, société en commandite de placements collectifs ou SICAF (art. 13 LPCC) | 4 000– 30 000 |
 | 2.2 Décision concernant l’octroi d’une autorisation en tant que représentant de placements collectifs étrangers (art. 13 LPCC) | 2 000– 20 000 |
 | 2.3 Décision sur l’approbation de la modification des documents d’organisation (statuts, règlement d’organisation, règlement de placement, contrat de société) d’une direction de fonds, d’une SICAV, d’une société en commandite de placements collectifs, d’une SICAF, d’un gestionnaire de fortune collective ou d’un représentant d’un placement collectif étranger (art. 15, al. 1, et 16 LPCC; art. 8 LEFin) | 500– 10 000 |
@@ -502,10 +523,10 @@ Annexe
 | 2.10 ... |  |
 | 2.11 Procédure en relation avec la cessation volontaire de l’activité de l’entreprise (art. 37 LFINMA) | 2 000– 5 000 |
 | 3 Domaine des entreprises d’assurance |  |
-| 3.1 Décision concernant l’octroi de l’autorisation d’exercer l’activité d’assurance (art. 3, al. 1, et art. 4 LSA[^86]) | 5 000– 50 000 |
+| 3.1 Décision concernant l’octroi de l’autorisation d’exercer l’activité d’assurance (art. 3, al. 1, et art. 4 LSA[^92]) | 5 000– 50 000 |
 | 3.2 Décision concernant l’octroi de l’autorisation d’exploiter une branche d’assurance supplémentaire (art. 3, al. 1, et art. 4 LSA) | 2 000– 10 000 |
 | 3.3 Décision concernant l’approbation des tarifs et conditions générales (art. 4, al. 2, let. r, LSA) | 1 000– 12 000 |
-| 3.4 Décision concernant l’approbation des valeurs de règlement dans l’assurance-vie en dehors de la prévoyance professionnelle, par valeur de règlement (art. 91, al. 2, de la loi du 2 avril 1908 sur le contrat d’assurance, LCA[^87] et art. 127 OS[^88]) | 500– 5 000 |
+| 3.4 Décision concernant l’approbation des valeurs de règlement dans l’assurance-vie en dehors de la prévoyance professionnelle, par valeur de règlement (art. 91, al. 2, de la loi du 2 avril 1908 sur le contrat d’assurance, LCA[^93] et art. 127 OS[^94]) | 500– 5 000 |
 | 3.5 Décision concernant l’approbation des valeurs de règlement dans le cadre de la prévoyance professionnelle (art. 91, al. 2, LCA et art. 127 OS) | 1 000– 12 000 |
 | 3.6 Décision concernant les participations et les transferts ainsi que les modifications du plan d’exploitation en relation avec de telles transactions (art. 3, al. 2, 4, al. 2, 21 et 62 LSA) | 5 000– 50 000 |
 | 3.7 Décisions concernant d’autres modifications du plan d’exploitation, ainsi que des modifications de l’activité et de l’organisation de l’entreprise (art. 4, al. 2, 11, al. 2, et 27, al. 2, LSA; art. 11, al. 1, 13, al. 2, 19, al. 2, et 99, al. 2, OS) | 500– 12 500 |
@@ -519,14 +540,14 @@ Annexe
 | 4 Domaine des intermédiaires d’assurances |  |
 | 4.1 Inscription dans le registre, par personne physique (art. 43, al. 1, LSA) | 300– 3 000 |
 | 4.2 Inscription dans le registre, par personne morale (art. 43, al. 1, LSA) | 300– 3 000 |
-| 4.3 Intervention en cas d’activité d’intermédiaire prohibée (art. 41 et 51, al. 2, let. g, LSA; ac. du 19 déc. 1996 sur l’assurance directe et l’intermédiation en assurance entre la Confédération suisse et la Principauté de Liechtenstein[^89]) | 500– 10 000 |
+| 4.3 Intervention en cas d’activité d’intermédiaire prohibée (art. 41 et 51, al. 2, let. g, LSA; ac. du 19 déc. 1996 sur l’assurance directe et l’intermédiation en assurance entre la Confédération suisse et la Principauté de Liechtenstein[^95]) | 500– 10 000 |
 | 4.4 Contrôles sur place et inspections (art. 47, al. 1, LSA) | 2 000– 30 000 |
 | 5 Domaine des organismes d’autorégulation |  |
-| 5.1 Procédure de reconnaissance (art. 18, al. 1, let. a, et art. 24 ss LBA[^90]) | 9 000– 20 000 |
+| 5.1 Procédure de reconnaissance (art. 18, al. 1, let. a, et art. 24 ss LBA[^96]) | 9 000– 20 000 |
 | 5.2 Mutations (art. 24 et 25 LBA) | 200– 10 000 |
 | 5.3 ... |  |
 | 5.4 Procédure en relation avec la cessation volontaire de l’activité de l’entreprise (art. 37 LFINMA) | 500– 5 000 |
-| 6 Domaine des organismes de surveillance au sens du titre 3 LFINMA**[^91]** |  |
+| 6 Domaine des organismes de surveillance au sens du titre 3 LFINMA**[^97]** |  |
 | 6.1 Décision concernant l’octroi d’une autorisation en tant que gestionnaire de fortune ou trustee (art. 5 et 17 ss LEFin) | 2 000– 20 000 |
 | 6.2 Décision concernant l’autorisation en cas de modification significative chez un gestionnaire de fortune ou un trustee (art. 8, al. 2, LEFin) | 200– 4 000 |
 | 6.3 Procédure en relation avec la cessation volontaire de l’activité de l’entreprise en tant que gestionnaire de fortune ou de trustee | 500– 5 000 |
@@ -543,7 +564,7 @@ Annexe
 [^4]: Introduite par le ch. I de l’O du 17 nov. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5597).
 [^5]: Nouvelle expression selon l’annexe 1 ch. II 13 al. 1 de l’O du 6 nov. 2019 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4633). Il a été tenu compte de cette mod. dans tout le texte.
 [^6]: Introduite par le ch. I de l’O du 17 nov. 2010 (RO 2010 5597). Abrogée par l’annexe 1 ch. 13 de l’O du 25 nov. 2015, avec effet au 1er janv. 2016 (RO 2015 5413).
-[^7]: Introduite par l’annexe 1 ch. 13 de l’O du 25 nov. 2015 (RO 2015 5413). Nouvelle teneur selon l’annexe 1 ch. II 13 de l’O du 6 nov. 2019 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4633).
+[^7]: Introduite par l’annexe 1 ch. 13 de l’O du 25 nov. 2015 (RO 2015 5413). Nouvelle teneur selon le ch. I 9 de l’O du 18 juin 2021 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er août 2021 (RO 2021 400).
 [^8]: Introduite par l’annexe 1 ch. 13 de l’O du 25 nov. 2015 (RO 2015 5413). Nouvelle teneur selon l’annexe 1 ch. II 13 de l’O du 6 nov. 2019 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4633).
 [^9]: Introduite par le ch. II 3 de l’O du 30 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 5229).
 [^10]: RS 952.0
@@ -573,58 +594,64 @@ Annexe
 [^34]: Nouvelle teneur selon l’annexe 1 ch. 13 de l’O du 25 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5413).
 [^35]: Introduite par l’annexe 1 ch. 13 de l’O du 25 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5413).
 [^36]: RS 958.1
-[^37]: RS 958.111
-[^38]: RS 220
-[^39]: Introduite par le ch. II 3 de l’O du 30 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 5229).
-[^40]: RS 952.0
-[^41]: RS 220
-[^42]: Nouvelle teneur selon l’annexe 1 ch. II 13 de l’O du 6 nov. 2019 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4633).
-[^43]: Abrogée par l’annexe 1 ch. II 13 de l’O du 6 nov. 2019 sur les établissements fi-nanciers, avec effet au 1er janv. 2020 (RO 2019 4633).
-[^44]: Nouvelle teneur selon l’annexe 1 ch. II 13 de l’O du 6 nov. 2019 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4633).
-[^45]: Nouvelle teneur selon le ch. I de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6915).
-[^46]: RS 951.31
-[^47]: RS 220
-[^48]: Introduit par le ch. I de l’O du 21 nov. 2012 (RO 2012 6915). Nouvelle teneur selon l’annexe 1 ch. II 13 de l’O du 6 nov. 2019 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4633).
-[^49]: Nouvelle expression selon l’annexe 1 ch. II 13 al. 2 de l’O du 6 nov. 2019 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4633). Il a été tenu compte de cette mod. dans tout le texte.
+[^37]: Nouvelle teneur selon le ch. I 9 de l’O du 18 juin 2021 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er août 2021 (RO 2021 400).
+[^38]: Introduit par le ch. I 9 de l’O du 18 juin 2021 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er août 2021 (RO 2021 400).
+[^39]: Introduit par le ch. I 9 de l’O du 18 juin 2021 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er août 2021 (RO 2021 400).
+[^40]: RS 958.11
+[^41]: Introduit par le ch. I 9 de l’O du 18 juin 2021 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er août 2021 (RO 2021 400).
+[^42]: RS 958.111
+[^43]: RS 220
+[^44]: Introduite par le ch. II 3 de l’O du 30 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 5229).
+[^45]: RS 952.0
+[^46]: RS 220
+[^47]: Nouvelle teneur selon l’annexe 1 ch. II 13 de l’O du 6 nov. 2019 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4633).
+[^48]: Abrogée par l’annexe 1 ch. II 13 de l’O du 6 nov. 2019 sur les établissements fi-nanciers, avec effet au 1er janv. 2020 (RO 2019 4633).
+[^49]: Nouvelle teneur selon l’annexe 1 ch. II 13 de l’O du 6 nov. 2019 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4633).
 [^50]: Nouvelle teneur selon le ch. I de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6915).
-[^51]: Nouvelle teneur selon le ch. I de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6915).
-[^52]: Nouvelle teneur selon le ch. I de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6915).
-[^53]: RS 220
-[^54]: Nouvelle teneur selon l’annexe 1 ch. II 13 de l’O du 6 nov. 2019 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4633).
-[^55]: RS 961.01
-[^56]: RS 961.011
-[^57]: RS 961.01
-[^58]: Nouvelle teneur selon le ch. I de l’O du 25 mars 2009, en vigueur depuis le 1er janv. 2009 (RO 2009 1559).
-[^59]: Introduit par le ch. I de l’O du 25 mars 2009, en vigueur depuis le 1er janv. 2009 (RO 2009 1559).
-[^60]: Nouvelle teneur selon le ch. I de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6915).
-[^61]: Nouvelle teneur selon le ch. I de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6915).
-[^62]: RS 961.011
-[^63]: RS 961.01
-[^64]: Nouvelle teneur selon le ch. I de l’O du 17 nov. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5597).
-[^65]: Introduit par le ch. I de l’O du 17 nov. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5597).
-[^66]: Nouvelle teneur selon le ch. I de l’O du 25 mars 2009, en vigueur depuis le 1er janv. 2009 (RO 2009 1559).
-[^67]: RS 220
-[^68]: Nouvelle teneur selon l’annexe 1 ch. 13 de l’O du 25 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5413).
-[^69]: RS 955.0
-[^70]: Introduite par l’annexe 1 ch. II 13 de l’O du 6 nov. 2019 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4633).
-[^71]: Introduite par l’annexe 1 ch. II 13 de l’O du 6 nov. 2019 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4633).
-[^72]: Abrogés par l’annexe 1 ch. II 13 de l’O du 6 nov. 2019 sur les établissements financiers, avec effet au 1er janv. 2020 (RO 2019 4633).
-[^73]: Abrogés par l’annexe ch. 5 de l’O du 5 nov. 2014 sur les audits des marchés financiers, avec effet au 1er janv. 2015 (RO 2014 4295).
-[^74]: [RO 1997 38, 2003 3701, 2006 4307 annexe 7 ch. 3 5343]
-[^75]: [RO 2005 5047]
-[^76]: La mod. peut être consultée au RO 2008 5343.
-[^77]: Introduit par l’annexe ch. 5 de l’O du 5 nov. 2014 sur les audits des marchés financiers (RO 2014 4295). Abrogé par l’annexe 1 ch. 13 de l’O du 25 nov. 2015, avec effet au 1er janv. 2016 (RO 2015 5413).
-[^78]: Introduit par l’annexe 1 ch. 13 de l’O du 25 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5413).
-[^79]: RS 958.1
-[^80]: RS 952.0
-[^81]: RS 954.1
-[^82]: RS 952.03
-[^83]: RS 952.02
+[^51]: RS 951.31
+[^52]: RS 220
+[^53]: Introduit par le ch. I de l’O du 21 nov. 2012 (RO 2012 6915). Nouvelle teneur selon l’annexe 1 ch. II 13 de l’O du 6 nov. 2019 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4633).
+[^54]: Nouvelle expression selon l’annexe 1 ch. II 13 al. 2 de l’O du 6 nov. 2019 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4633). Il a été tenu compte de cette mod. dans tout le texte.
+[^55]: Nouvelle teneur selon le ch. I de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6915).
+[^56]: Nouvelle teneur selon le ch. I de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6915).
+[^57]: Nouvelle teneur selon le ch. I de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6915).
+[^58]: RS 220
+[^59]: Nouvelle teneur selon l’annexe 1 ch. II 13 de l’O du 6 nov. 2019 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4633).
+[^60]: RS 961.01
+[^61]: RS 961.011
+[^62]: RS 961.01
+[^63]: Nouvelle teneur selon le ch. I de l’O du 25 mars 2009, en vigueur depuis le 1er janv. 2009 (RO 2009 1559).
+[^64]: Introduit par le ch. I de l’O du 25 mars 2009, en vigueur depuis le 1er janv. 2009 (RO 2009 1559).
+[^65]: Nouvelle teneur selon le ch. I de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6915).
+[^66]: Nouvelle teneur selon le ch. I de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6915).
+[^67]: RS 961.011
+[^68]: RS 961.01
+[^69]: Nouvelle teneur selon le ch. I de l’O du 17 nov. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5597).
+[^70]: Introduit par le ch. I de l’O du 17 nov. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5597).
+[^71]: Nouvelle teneur selon le ch. I de l’O du 25 mars 2009, en vigueur depuis le 1er janv. 2009 (RO 2009 1559).
+[^72]: RS 220
+[^73]: Nouvelle teneur selon l’annexe 1 ch. 13 de l’O du 25 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5413).
+[^74]: RS 955.0
+[^75]: Introduite par l’annexe 1 ch. II 13 de l’O du 6 nov. 2019 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4633).
+[^76]: Introduite par l’annexe 1 ch. II 13 de l’O du 6 nov. 2019 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4633).
+[^77]: Abrogés par l’annexe 1 ch. II 13 de l’O du 6 nov. 2019 sur les établissements financiers, avec effet au 1er janv. 2020 (RO 2019 4633).
+[^78]: Abrogés par l’annexe ch. 5 de l’O du 5 nov. 2014 sur les audits des marchés financiers, avec effet au 1er janv. 2015 (RO 2014 4295).
+[^79]: [RO 1997 38, 2003 3701, 2006 4307 annexe 7 ch. 3 5343]
+[^80]: [RO 2005 5047]
+[^81]: La mod. peut être consultée au RO 2008 5343.
+[^82]: Introduit par l’annexe ch. 5 de l’O du 5 nov. 2014 sur les audits des marchés financiers (RO 2014 4295). Abrogé par l’annexe 1 ch. 13 de l’O du 25 nov. 2015, avec effet au 1er janv. 2016 (RO 2015 5413).
+[^83]: Introduit par l’annexe 1 ch. 13 de l’O du 25 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5413).
 [^84]: RS 958.1
-[^85]: RS 951.31
-[^86]: RS 961.01
-[^87]: RS 221.229.1
-[^88]: RS 961.011
-[^89]: RS 0.961.514
-[^90]: RS 955.0
-[^91]: RS 956.1
+[^85]: Introduit par le ch. I 9 de l’O du 18 juin 2021 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er août 2021 (RO 2021 400).
+[^86]: RS 952.0
+[^87]: RS 954.1
+[^88]: RS 952.03
+[^89]: RS 952.02
+[^90]: RS 958.1
+[^91]: RS 951.31
+[^92]: RS 961.01
+[^93]: RS 221.229.1
+[^94]: RS 961.011
+[^95]: RS 0.961.514
+[^96]: RS 955.0
+[^97]: RS 956.1
