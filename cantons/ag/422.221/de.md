@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "422.221"
 title: "Verordnung über die Kantonale Schule für Berufsbildung"
 lang: "de"
-version: "2017-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/422.221/versions/2288/show_as_json"
+version: "2021-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/422.221/versions/3021/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1348"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Kantonale Schule für Berufsbildung
 
-Vom 07.11.2007 (Stand 01.01.2017)
+Vom 07.11.2007 (Stand 01.08.2021)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -27,7 +27,7 @@ beschliesst:
 
 <sup>1</sup> Die Kantonale Schule für Berufsbildung führt Brückenangebote zur Vorbereitung auf die berufliche Grundbildung.
 
-<sup>2</sup> Die Kantonale Schule für Berufsbildung führt zudem als Anbieterin von Bildung in beruflicher Praxis Lehrateliers für Bekleidungsgestalterinnen und Bekleidungsgestalter.
+<sup>2</sup> … \*
 
 <sup>3</sup> Die Schulleitung entscheidet über die Durchführung berufsorientierter Weiterbildung.
 
@@ -39,7 +39,7 @@ beschliesst:
 
 ###### § 3 Ausserkantonale Lernende
 
-<sup>1</sup> Lernende in Brückenangeboten, die ihren Wohnsitz im Sinne des Regionalen Schulabkommens (RSA 2000) vom 17. Mai 2000[^2] ausserhalb des Kantons Aargau haben und für welche kein Kanton auf Grund einer Vereinbarung zahlungspflichtig ist, entrichten ein Schulgeld gemäss dem jeweils geltenden Tarif des Regionalen Schulabkommens.
+<sup>1</sup> Lernende in Brückenangeboten, die ihren Wohnsitz gemäss Art. 4 des Regionalen Schulabkommens über die gegenseitige Aufnahme von Auszubildenden und Ausrichtung von Beiträgen (RSA 2009) vom 23. November 2007[^2] ausserhalb des Kantons Aargau haben und für welche kein Kanton auf Grund einer Vereinbarung zahlungspflichtig ist, entrichten ein Schulgeld gemäss dem jeweils geltenden Tarif des RSA 2009. \*
 
 ###### § 4 Ferienregelung
 
@@ -106,7 +106,7 @@ beschliesst:
 
 ###### § 14 Schriftliche Beurteilung
 
-<sup>1</sup> Die Lernenden erhalten am Schluss jedes Semesters eine schriftliche Beurteilung.
+<sup>1</sup> Die Lernenden können jederzeit eine schriftliche Beurteilung verlangen, soweit sie mindestens sechs Monate Schulbesuch aufweisen. \*
 
 <sup>2</sup> Die schriftliche Beurteilung enthält
 
@@ -248,16 +248,22 @@ Dr. Grünenfelder
 | 25.11.2015 | 01.08.2016 | § 11 Abs. 1 | geändert | 2016/3-07 |
 | 25.05.2016 | 01.01.2017 | § 7 Abs. 1 | geändert | 2016/6-03 |
 | 25.05.2016 | 01.01.2017 | § 15a | eingefügt | 2016/6-03 |
+| 30.06.2021 | 01.08.2021 | § 1 Abs. 2 | aufgehoben | 2021/09-06 |
+| 30.06.2021 | 01.08.2021 | § 3 Abs. 1 | geändert | 2021/09-06 |
+| 30.06.2021 | 01.08.2021 | § 14 Abs. 1 | geändert | 2021/09-06 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 07.11.2007 | 01.01.2008 | Erstfassung | 2007 S. 424 |
+| § 1 Abs. 2 | 30.06.2021 | 01.08.2021 | aufgehoben | 2021/09-06 |
+| § 3 Abs. 1 | 30.06.2021 | 01.08.2021 | geändert | 2021/09-06 |
 | § 7 Abs. 1 | 25.05.2016 | 01.01.2017 | geändert | 2016/6-03 |
 | § 11 Abs. 1 | 09.05.2012 | 01.08.2012 | geändert | 2012/3-15 |
 | § 11 Abs. 1 | 14.01.2015 | 01.03.2015 | geändert | 2015/1-06 |
 | § 11 Abs. 1 | 25.11.2015 | 01.08.2016 | geändert | 2016/3-07 |
+| § 14 Abs. 1 | 30.06.2021 | 01.08.2021 | geändert | 2021/09-06 |
 | § 15a | 25.05.2016 | 01.01.2017 | eingefügt | 2016/6-03 |
 | § 16 Abs. 1 | 14.01.2015 | 01.03.2015 | geändert | 2015/1-06 |
 | § 16 Abs. 2 | 14.01.2015 | 01.03.2015 | geändert | 2015/1-06 |
