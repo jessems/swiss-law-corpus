@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "400.100"
 title: "Reglement über die Gewährung von diversen Beiträgen aufgrund des Gesetzes über das öffentliche Unterrichtswesen"
 lang: "de"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/95255/de"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/244701/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18849"
 format: "pdf"
 ---
@@ -15,17 +15,13 @@ Reglement
 über die Gewährung von diversen Beiträgen
 aufgrund des Gesetzes über das öffentliche
 Unterrichtswesen
-vom 13.01.1988 (Stand 01.08.2015)
+vom 13.01.1988 (Stand 01.08.2021)
 
 Der Staatsrat des Kantons Wallis
-eingesehen die Artikel 120, 120a, 120b und 130 des Gesetzes vom 16. Mai
-1986 zur Einfügung von Organisationsbestimmungen über die Orientierungsschule in das Gesetz über das öffentliche Unterrichtswesen vom 4.
-Juli 1962;
-eingesehen den Artikel 38 des Dekretes über die Hilfs- und Sonderschulen
-vom 25. Juni 1986;
-eingesehen das Gesetz über die Massnahmen zugunsten der Behinderten
-vom 12. Mai 1978;
-auf Antrag des Erziehungsdepartementes,
+eingesehen die Artikel 12, 115 Absatz 2, 120 Absatz 2 Buchstaben a und e
+und 120 Absatz 3 des Gesetzes über das öffentliche Unterrichtswesen vom
+4. Juli 1962 (GUW);
+auf Antrag des für die Bildung zuständigen Departements, *
 beschliesst:
 
 1 Allgemeine Bestimmungen
@@ -33,9 +29,7 @@ Art. 1
 
 Zweck und Anwendungsbereich
 
-Das vorliegende Reglement bestimmt die finanziellen Leistungen des
-Staates aufgrund des Gesetzes über das öffentliche Unterrichtswesen vom
-4. Juli 1962. *
+Das vorliegende Reglement bestimmt die finanziellen Leistungen des Staates aufgrund des Gesetzes über das öffentliche Unterrichtswesen vom 4. Juli 1962. *
 1
 
 Art. 2 *
@@ -46,18 +40,19 @@ Die Gewährung eines Beitrages setzt grundsätzlich eine angemessene
 Leistung von seiten einer öffentlichen oder privaten Stelle voraus.
 1
 
+Art. 3
+
+Gesuch
+
+Jedes Beitragsgesuch muss ausreichend begründet sein und dem für die
+Bildung zuständigen Departement (nachfolgend: Departement) vor der Ausführung der geplanten Massnahmen mit den notwendigen Unterlagen eingereicht werden. *
+1
+
 * Änderungstabellen am Schluss des Erlasses
 
 1
 
 400.100
-Art. 3
-
-Gesuch
-
-Jedes Beitragsgesuch muss ausreichend begründet sein und dem Erziehungsdepartement (nachfolgend: Departement) vor der Ausführung der geplanten Massnahmen mit den notwendigen Unterlagen eingereicht werden.
-1
-
 Art. 4
 
 Genehmigte Aufwendungen - Belege
@@ -72,14 +67,14 @@ Art. 5 *
 
 Verjährung
 
-Forderungen aus Subventionen verjähren nach Ablauf von fünf Jahren
-seit ihrer Fälligkeit.
+Forderungen aus Subventionen verjähren nach Ablauf von fünf Jahren seit
+ihrer Fälligkeit.
 1
 
 Der Anspruch auf Rückerstattung von Subventionen verjährt ein Jahr,
 nachdem die verfügende oder den Vertrag abschliessende Behörde vom
-Rechtsgrund des Anspruchs Kenntnis erhalten hat, in jedem Falle aber
-zehn Jahre nach der Entstehung des Anspruches auf Rückerstattung.
+Rechtsgrund des Anspruchs Kenntnis erhalten hat, in jedem Falle aber zehn
+Jahre nach der Entstehung des Anspruches auf Rückerstattung.
 2
 
 Hat der Empfänger die in Artikel 26 Absatz 5 des Subventionsgesetzes
@@ -101,9 +96,6 @@ Weisungen und Richtlinien
 Die Einhaltung der sachbezüglichen Weisungen und Richtlinien des Departementes sind jeweils Voraussetzung zur Erlangung eines Kantonsbeitrages.
 1
 
-2
-
-400.100
 2 Für den Unterricht notwendige Lehrbücher, Apparate,
 Instrumente und allgemeines Unterrichtsmaterial *
 Art. 7 *
@@ -114,12 +106,15 @@ Die Gemeinde ist verantwortlich für die Anschaffung der im Programm der
 Primar- und Orientierungsschule vorgesehenen und für den Unterricht notwendigen Lehrbücher, Apparate und Instrumente.
 1
 
+2
+
+400.100
 Art. 8
 
 Kostenaufteilung
 
-Die Kosten für Schulbücher sind nach Abzug des Kantonsbeitrags, von
-der Gemeinde zu tragen.
+Die Kosten für Schulbücher sind nach Abzug des Kantonsbeitrags, von der
+Gemeinde zu tragen.
 1
 
 Art. 9
@@ -137,9 +132,10 @@ Art. 10
 Grundsatz
 
 Wenn zeitliche oder örtliche Umstände es notwendig machen, sieht die
-Gemeinde, im vorherigem Einverständnis mit dem Departement, für Schüler des 1. bis 8. Schuljahres und der Orientierungsschulen, die einen Schulweg von mehr als einer halben Stunde zu Fuss zurückzulegen haben, die
-unentgeltliche Benützung von Transportmitteln für den Besuch der Schule
-und der Stützkurse ausserhalb des Stundenplanes vor (Stützunterricht). *
+Gemeinde, im vorherigem Einverständnis mit dem Departement, für Schüler
+des 1. bis 8. Schuljahres und der Orientierungsschulen, die einen Schulweg
+von mehr als einer halben Stunde zu Fuss zurückzulegen haben, die unentgeltliche Benützung von Transportmitteln für den Besuch der Schule und der
+Stützkurse ausserhalb des Stundenplanes vor (Stützunterricht). *
 1
 
 Art. 11 *
@@ -150,9 +146,6 @@ Art. 12 *
 
 …
 
-3
-
-400.100
 Art. 13 *
 
 …
@@ -166,6 +159,9 @@ Art. 15 *
 
 …
 
+3
+
+400.100
 Art. 16
 
 Beteiligung der Eltern
@@ -200,23 +196,22 @@ Schulbibliotheken sind nach Möglichkeit in die bestehenden Schulgebäude
 zu integrieren.
 2
 
-4
-
-400.100
 Art. 21
 
 Betreuung der Schulbibliothek
 
 Die Verantwortung für die Schulbibliothek obliegt grundsätzlich einem von
 der zuständigen Schulkommission bestimmten Mitglied des Lehrkörpers,
-das für diese Tätigkeit, die in einem Pflichtenheft umschrieben wird, von
-Unterrichtsstunden entlastet wird. Eine Unterrichtsstunde entspricht grundsätzlich zwei Arbeitsstunden für die Bibliothek.
+das für diese Tätigkeit, die in einem Pflichtenheft umschrieben wird, von Unterrichtsstunden entlastet wird. Eine Unterrichtsstunde entspricht grundsätzlich zwei Arbeitsstunden für die Bibliothek.
 1
 
 Art. 22 *
 
+4
+
 …
 
+400.100
 4.2 … *
 Art. 23 *
 
@@ -228,8 +223,7 @@ Art. 24
 Definition
 
 Sprachaustausche und immersiver Unterricht, wie sie in der Verordnung
-über die überregionalen Strukturen vorgesehen sind, können vom Staat
-subventioniert werden. *
+über die überregionalen Strukturen vorgesehen sind, können vom Staat subventioniert werden. *
 1
 
 Art. 25 *
@@ -248,23 +242,24 @@ Art. 28 *
 
 …
 
-5
-
-400.100
 6 Beaufsichtigtes Studium und Kurse
 6.1 … *
 Art. 29 *
 
 …
 
+5
+
+400.100
 6.2 Begleitendes Studium und Stützkurs ausserhalb des
 Stundenplanes
 Art. 30 *
 Für die obligatorische Schulzeit entsprechen das begeleitete Studium und
 die Stützkurse ausserhalb der Klasse dem Gesetz über den Anteil der
-Gemeinden an den Gehältern des Lehrpersonals der obligatorischen Schulzeit und an den Betriebsausgaben der sonderpädagogischen Einrichtungen. Für die übrigen Stufen übernimmt der Staat die damit verbundenen
-Kosten vollständig. Das beaufsichtigte Studium wird vollständig von den
-Gemeinden abgedeckt.
+Gemeinden an den Gehältern des Lehrpersonals der obligatorischen Schulzeit und an den Betriebsausgaben der sonderpädagogischen Einrichtungen.
+Für die übrigen Stufen übernimmt der Staat die damit verbundenen Kosten
+vollständig. Das beaufsichtigte Studium wird vollständig von den Gemeinden
+abgedeckt.
 1
 
 6.3 … *
@@ -289,18 +284,18 @@ Art. 35 *
 
 …
 
-6
-
-400.100
 7 Wissenschaftliche, künstlerische und literarische Aktivitäten
 Art. 36
 
 Zweck
 
-Zur Förderung der literarischen, kulturellen und bildungspolitischen Tätigkeiten im Kanton kann der Staat den Gemeinden, Gesellschaften und Vereinigungen mit wissenschaftlichem, künstlerischem oder literarischem
-Zweck Beiträge ausrichten.
+Zur Förderung der literarischen, kulturellen und bildungspolitischen Tätigkeiten im Kanton kann der Staat den Gemeinden, Gesellschaften und Vereinigungen mit wissenschaftlichem, künstlerischem oder literarischem Zweck
+Beiträge ausrichten.
 1
 
+6
+
+400.100
 Art. 37
 
 Beiträge
@@ -320,15 +315,15 @@ Um den Zugang zu den Mittelschulen, zu den Schulen im Sinne der Artikel
 erleichtern, kann der Staat an bestehende Studentenheime im oder ausserhalb des Kantons Beiträge ausrichten.
 1
 
-Wenn die Umstände es rechtfertigen, kann er selbst solche Heime errich ten.
+Wenn die Umstände es rechtfertigen, kann er selbst solche Heime errichten.
 2
 
 Art. 39
+1
 
 Beiträge
 
-Der Beitrag an die bestehenden Heime wird durch den Staatsrat festge legt.
-1
+Der Beitrag an die bestehenden Heime wird durch den Staatsrat festgelegt.
 
 Art. 40
 
@@ -338,24 +333,27 @@ Mit Rücksicht auf die finanzielle Tragweite eines solchen Unternehmens
 bildet die Errichtung von Studentenheimen ausserhalb oder im Kanton Gegenstand eines grossrätlichen Dekretes.
 1
 
-7
-
-400.100
 9 Behinderte Kinder
 Art. 41
 
 Zweck
 
 Anstalten, welche Schüler im Kinderschulalter und schulpflichtigen Alter
-aufnehmen, die körperlich, geistig oder charakterlich behindert sind, werden vom Staat subventioniert, sobald sie als Einrichtungen öffentlichen Nutzens anerkannt sind.
+aufnehmen, die körperlich, geistig oder charakterlich behindert sind, werden
+vom Staat subventioniert, sobald sie als Einrichtungen öffentlichen Nutzens
+anerkannt sind.
 1
 
+7
+
+400.100
 Art. 42
 
 Anerkennung
 
 Um anerkannt zu werden, muss sich die Anstalt durch ihren Zweck, die
-Zahl der ihrer Obhut anvertrauten Schüler und durch die Wirkungskraft ihrer Lehr- und Erziehungsmethoden und der von ihr getroffenen Wiedereingliederungsmassnahmen rechtfertigen.
+Zahl der ihrer Obhut anvertrauten Schüler und durch die Wirkungskraft ihrer
+Lehr- und Erziehungsmethoden und der von ihr getroffenen Wiedereingliederungsmassnahmen rechtfertigen.
 1
 
 Sie muss über Lehrkräfte verfügen, welche die ihrer besonderen Aufgabe
@@ -372,9 +370,9 @@ Staat subventioniert.
 1
 
 Dieser Beitrag umfasst den Bau und die Errichtung der Räumlichkeiten,
-den Ankauf der für den Unterricht und die Umschulung notwendigen Bücher, Apparate und Instrumente, sowie die Schaffung und den Unterhalt der
-Schulbibliotheken. Er berücksichtigt dabei die Bedeutung der Anstalt und
-ihre eigenen finanziellen Mittel.
+den Ankauf der für den Unterricht und die Umschulung notwendigen Bücher,
+Apparate und Instrumente, sowie die Schaffung und den Unterhalt der
+Schulbibliotheken. Er berücksichtigt dabei die Bedeutung der Anstalt und ihre eigenen finanziellen Mittel.
 2
 
 Art. 44 *
@@ -385,13 +383,10 @@ Art. 45
 
 Vertrag
 
-Der Staat kann mit öffentlichen oder privaten Gemeinschaften oder mit
-Privatpersonen Verträge abschliessen, um die Ausbildung behinderter Kinder im Sinne des gegenwärtigen Reglementes zu ermöglichen.
+Der Staat kann mit öffentlichen oder privaten Gemeinschaften oder mit Privatpersonen Verträge abschliessen, um die Ausbildung behinderter Kinder
+im Sinne des gegenwärtigen Reglementes zu ermöglichen.
 1
 
-8
-
-400.100
 10 Höhe der Grundbeiträge
 Art. 46 *
 
@@ -401,6 +396,9 @@ Der vom Staat in Anwendung dieses Reglements gewährte Grundbeitrag
 beträgt 30 Prozent.
 1
 
+8
+
+400.100
 11 Schlussbestimmungen
 Art. 47
 
@@ -428,16 +426,6 @@ Der Staatsrat setzt das Inkrafttreten dieses Reglementes fest. Das Erziehungsdep
 Änderungstabelle - Nach Beschluss
 Beschluss
 13.01.1988
-
-Inkrafttreten
-01.01.1988
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
 21.12.2011
 21.12.2011
 21.12.2011
@@ -474,7 +462,13 @@ Erstfassung
 21.12.2011
 21.12.2011
 16.03.2016
+01.09.2021
+01.09.2021
 
+10
+
+Inkrafttreten
+01.01.1988
 01.01.2012
 01.01.2012
 01.01.2012
@@ -511,7 +505,11 @@ Erstfassung
 01.01.2012
 01.01.2012
 01.08.2015
+01.08.2021
+01.08.2021
 
+Element
+Erlass
 Art. 1 Abs. 1
 Art. 2
 Art. 5
@@ -548,7 +546,11 @@ Art. 35
 Art. 44
 Art. 46
 Art. 10 Abs. 1
+Ingress
+Art. 3 Abs. 1
 
+Änderung
+Erstfassung
 geändert
 totalrevidiert
 totalrevidiert
@@ -585,12 +587,11 @@ aufgehoben
 aufgehoben
 totalrevidiert
 geändert
-
-10
+geändert
+geändert
 
 Quelle Publikation
-RO/AGS 1988 f 209 | d
-213
+RO/AGS 1988 f 209 | d 213
 BO/Abl. 1/2012, 52/2011
 BO/Abl. 1/2012, 52/2011
 BO/Abl. 1/2012, 52/2011
@@ -626,52 +627,23 @@ BO/Abl. 1/2012, 52/2011
 BO/Abl. 1/2012, 52/2011
 BO/Abl. 1/2012, 52/2011
 BO/Abl. 1/2012, 52/2011
-BO/Abl. 13/2016,
-8/2015
+BO/Abl. 13/2016, 8/2015
+RO/AGS 2021-113
+RO/AGS 2021-113
 
 400.100
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
-
-Beschluss
-13.01.1988
-
-Inkrafttreten
-01.01.1988
-
-Änderung
-Erstfassung
-
+Ingress
 Art. 1 Abs. 1
 Art. 2
+Art. 3 Abs. 1
 Art. 5
 Titel 2
 Art. 7
 Art. 10 Abs. 1
-
-21.12.2011
-21.12.2011
-21.12.2011
-21.12.2011
-21.12.2011
-16.03.2016
-
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.08.2015
-
-geändert
-totalrevidiert
-totalrevidiert
-geändert
-totalrevidiert
-geändert
-
 Art. 11
 Art. 12
 Art. 13
@@ -703,6 +675,16 @@ Art. 35
 Art. 44
 Art. 46
 
+Beschluss
+13.01.1988
+01.09.2021
+21.12.2011
+21.12.2011
+01.09.2021
+21.12.2011
+21.12.2011
+21.12.2011
+16.03.2016
 21.12.2011
 21.12.2011
 21.12.2011
@@ -734,6 +716,16 @@ Art. 46
 21.12.2011
 21.12.2011
 
+Inkrafttreten
+01.01.1988
+01.08.2021
+01.01.2012
+01.01.2012
+01.08.2021
+01.01.2012
+01.01.2012
+01.01.2012
+01.08.2015
 01.01.2012
 01.01.2012
 01.01.2012
@@ -765,6 +757,16 @@ Art. 46
 01.01.2012
 01.01.2012
 
+Änderung
+Erstfassung
+geändert
+geändert
+totalrevidiert
+geändert
+totalrevidiert
+geändert
+totalrevidiert
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
@@ -797,15 +799,15 @@ aufgehoben
 totalrevidiert
 
 Quelle Publikation
-RO/AGS 1988 f 209 | d
-213
+RO/AGS 1988 f 209 | d 213
+RO/AGS 2021-113
+BO/Abl. 1/2012, 52/2011
+BO/Abl. 1/2012, 52/2011
+RO/AGS 2021-113
 BO/Abl. 1/2012, 52/2011
 BO/Abl. 1/2012, 52/2011
 BO/Abl. 1/2012, 52/2011
-BO/Abl. 1/2012, 52/2011
-BO/Abl. 1/2012, 52/2011
-BO/Abl. 13/2016,
-8/2015
+BO/Abl. 13/2016, 8/2015
 BO/Abl. 1/2012, 52/2011
 BO/Abl. 1/2012, 52/2011
 BO/Abl. 1/2012, 52/2011
