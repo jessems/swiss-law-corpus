@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "815.122"
 title: "Einführungsverordnung zur eidgenössischen Epidemiengesetzgebung"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/105088/fr"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/207866/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20101"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 portant introduction de la législation fédérale sur les épidémies (OiLEp)
-du 09.12.2015 (état au 01.01.2016)
+du 09.12.2015 (état au 01.08.2021)
 
 Le Conseil-exécutif du canton de Berne,
 vu l'article 75 de la loi fédérale du 28 septembre 2012 sur la lutte contre les
@@ -30,31 +30,24 @@ Objet
 La présente ordonnance règle l’exécution par les autorités cantonales de la
 législation fédérale sur les épidémies.
 Art. 2
-Compétence générale de l'Office du médecin cantonal
+Compétence générale de l'Office de la santé *
 1
-Sauf disposition contraire de la présente ordonnance, l'Office du médecin
-cantonal (OMC) est l'autorité cantonale compétente pour exécuter la législation
-fédérale sur les épidémies.
+Sauf disposition contraire de la présente ordonnance, l'Office de la santé
+(ODS) est l'autorité cantonale compétente pour exécuter la législation fédérale
+sur les épidémies, à l'exception des tâches que cette dernière délègue directement au médecin cantonal ou à la médecin cantonale. *
 Art. 3
 Obligation de déclarer
 1
-Outre l'OMC, sont également réputées autorités cantonales tenues de
-déclarer au sens de l'article 12, alinéa 4 LEp
+Outre l'ODS, sont également réputées autorités cantonales tenues de déclarer au sens de l'article 12, alinéa 4 LEp *
 a
-b
-c
+b*
+c*
+
+1)
 
 le Service vétérinaire cantonal,
 le Laboratoire cantonal,
-l’Office du pharmacien cantonal (OPHC).
-
-Art. 4
-Surveillance du respect de l'obligation de déclarer
-1
-L’autorité cantonale de surveillance compétente en la matière veille au
-respect de l'obligation de déclarer des médecins, des hôpitaux et des autres
-institutions sanitaires publiques et privées au sens de l'article 12, alinéa 1 LEp.
-1)
+…
 
 RS 818 101
 RS 818.101.1
@@ -66,17 +59,20 @@ RS 818.101.1
 
 2
 
+Art. 4
+Surveillance du respect de l'obligation de déclarer
+1
+L’autorité cantonale de surveillance compétente en la matière veille au respect de l'obligation de déclarer des médecins, des hôpitaux et des autres institutions sanitaires publiques et privées au sens de l'article 12, alinéa 1 LEp.
 Art. 5
 Surveillance du procédé de stérilisation
 1
-L'OPHC veille au respect des prescriptions de stérilisation selon l'article 25
-OEp.
+L'ODS veille au respect des prescriptions de stérilisation selon l'article 25
+OEp. *
 Art. 6
 Surveillance des mesures de prévention et d'hygiène
 1
-L’autorité cantonale de surveillance compétente en la matière veille au
-respect des prescriptions en matière de prévention selon les articles 27 à 31
-OEp et d'hygiène selon l'article 66 OEp.
+L’autorité cantonale de surveillance compétente en la matière veille au respect des prescriptions en matière de prévention selon les articles 27 à 31 OEp
+et d'hygiène selon l'article 66 OEp.
 Art. 7
 Contrôle du statut vaccinal des enfants et des adolescents
 1
@@ -90,8 +86,7 @@ selon les articles 22 LEp et 38 OEp.
 Art. 9
 Liste des priorités en cas d'attribution des produits thérapeutiques
 1
-L'OPHC veille au respect des priorités en cas d'attribution des produits
-thérapeutiques selon l'article 61 OEp.
+L'ODS veille au respect des priorités en cas d'attribution des produits thérapeutiques selon l'article 61 OEp. *
 Art. 10
 Autorisation pour le transport international de cadavres
 1
@@ -105,8 +100,12 @@ maladies transmissibles à des organisations et à des personnes de droit public
 ou de droit privé.
 2
 
-La nature, le volume et la qualité des prestations, leur rétribution et
-l'assurance-qualité sont définies par contrat de prestations.
+La nature, le volume et la qualité des prestations, leur rétribution et l'assu rance-qualité sont définies par contrat de prestations.
+
+3
+
+815.122
+
 Art. 12
 Abrogation d’un acte législatif
 1
@@ -116,11 +115,6 @@ Art. 13
 Entrée en vigueur
 1
 La présente ordonnance entre en vigueur le 1er janvier 2016.
-
-3
-
-815.122
-
 2
 
 Elle est publiée en application des articles 7 et 8 de la loi du 18 janvier 1993
@@ -143,10 +137,23 @@ le chancelier: Auer
 Tableau des modifications par date de décision
 Décision
 09.12.2015
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.2016
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
 
 Elément
 
@@ -155,10 +162,31 @@ Modification
 Référence ROB
 
 Texte législatif
+Art. 2
+Art. 2 al. 1
+Art. 3 al. 1
+Art. 3 al. 1, b
+Art. 3 al. 1, c
+Art. 5 al. 1
+Art. 9 al. 1
 
 première version
+titre modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
 
 16-003
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
 
 5
 
@@ -170,17 +198,51 @@ Elément
 Décision
 
 Texte législatif
+Art. 2
+Art. 2 al. 1
+Art. 3 al. 1
+Art. 3 al. 1, b
+Art. 3 al. 1, c
+Art. 5 al. 1
+Art. 9 al. 1
 
 09.12.2015
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.2016
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
 
 Modification
 
 Référence ROB
 
 première version
+titre modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
 
 16-003
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
