@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "414.134"
 title: "Verordnung über die Erteilung des Fachmittelschulausweises an kantonalen Fachmittelschulen"
 lang: "de"
-version: "2009-08-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/414.134/versions/3536/show_as_json"
+version: "2021-08-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/414.134/versions/5140/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16336"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Erteilung des Fachmittelschulausweises an kantonalen Fachmi
 
 (Prüfungsverordnung für die Abschlussprüfungen der Fachmittelschule FMS)
 
-Vom 10.05.2004 (Stand 01.08.2009)
+Vom 10.05.2004 (Stand 01.08.2021)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -51,37 +51,36 @@ beschliesst
 
 ###### § 5\* Für den Abschluss zählende Fächer
 
-<sup>1</sup> Für das Bestehen der Abschlussprüfung entscheiden die Leistungen in neun Fächern und der Abschlussarbeit:
+<sup>1</sup> Für das Bestehen der Abschlussprüfung entscheiden die Leistungen in neun Fächern und der selbstständigen Arbeit:\*
 
 - a) Deutsch;
 - b) Französisch;
 - c) Englisch;
 - d) Mathematik;
-- e) Biologie;
+- e)\* Physik;
 - f) Geschichte;
-- g) Staats-, Rechts- und Wirtschaftskunde;
-- h) Musik oder Bildnerisches Gestalten oder Sport;
-- i) Für das Berufsfeld Gesundheit: Naturwissenschaften (Biologie, Chemie und Physik);
-- j) Für das Berufsfeld Pädagogik: Gestalten sowie Musik inklusive Instrument;
-- k) Für das Berufsfeld Soziale Arbeit: Wirtschaft und Recht sowie Rechnungswesen;
-- l) Abschlussarbeit.
+- g)\* …
+- h)\* Musik;
+- i)\* Für das Berufsfeld Gesundheit: Biologie sowie Ethik / Philosophie;
+- j)\* Für das Berufsfeld Pädagogik: Bildnerisches Gestalten und Kunst sowie Naturwissenschaftliche Phänomene;
+- k)\* Für das Berufsfeld Soziale Arbeit: Wirtschaft und Recht sowie Psychologie;
+- l)\* selbstständige Arbeit.
+
+<sup>2</sup> Die Leistungen in den Fächern gemäss Absatz 1 werden in ganzen und halben Noten ausgedrückt. 6 ist die höchste, 1 die tiefste Note. Noten unter 4 stehen für ungenügende Leistungen.\*
 
 ###### § 6\* Prüfungsfächer
 
-<sup>1</sup> Prüfungen werden abgelegt in folgenden Fächern:
+<sup>1</sup> Es werden folgende sechs Fächer geprüft:\*
 
 - a) Deutsch;
 - b) Französisch;
+- b<sup>bis</sup>)\* Englisch;
 - c) Mathematik;
-- d) Berufsfeld:
-  -  für das Berufsfeld Gesundheit: Naturwissenschaften (Biologie, Chemie und Physik) und Englisch;
-  -  für das Berufsfeld Pädagogik: Gestalten, Musik (inklusive Instrument) und Biologie;
-  -  für das Berufsfeld Soziale Arbeit: Wirtschaft und Recht (inklusive Rechnungswesen) sowie Englisch.
-- e) Ein Fach aus folgenden Lernbereichen, sofern der betreffende Lernbereich nicht schon in den Prüfungen unter Buchstabe d vorkommt:
-  -  Lernbereich Sprachen/Kommunikation: Englisch;
-  -  Lernbereich Mathematik/Naturwissenschaften: Biologie;
-  -  Lernbereich Sozialwissenschaften: Geschichte, Staats-, Rechts- und Wirtschaftskunde;
-  -  Lernbereiche Musische Fächer und Sport: Bildnerisches Gestalten (das Fach Gestalten wird diesem Lernbereich zugeordnet), Sport.
+- d)\* Berufsfeld (zwei Prüfungsfächer):
+  -  Gesundheit: Biologie sowie Ethik / Philosophie;
+  -  Pädagogik: Bildnerisches Gestalten und Kunst sowie Naturwissenschaftliche Phänomene;
+  -  Soziale Arbeit: Wirtschaft und Recht sowie Psychologie.
+- e)\* …
 
 ###### § 7 Prüfungsart
 
@@ -89,9 +88,14 @@ beschliesst
 
 - a) im Fach Deutsch schriftlich und mündlich;
 - b) im Fach Französisch schriftlich und mündlich;
-- c) im Fach Mathematik schriftlich.
+- b<sup>bis</sup>)\* im Fach Englisch mündlich;
+- c)\* im Fach Mathematik schriftlich;
+- d)\* im Berufsfeld:
+  -  Gesundheit: Biologie sowie Ethik / Philosophie: entweder schriftlich oder mündlich;
+  -  Pädagogik: Bildnerisches Gestalten und Kunst: mündlich-praktisch; Naturwissenschaftliche Phänomene: mündlich;
+  -  Soziale Arbeit: Wirtschaft und Recht sowie Psychologie: entweder schriftlich oder mündlich.
 
-<sup>2</sup> In den übrigen Fächern wird mündlich oder schriftlich oder mündlich-praktisch geprüft. Die Leitungen der Fachmittelschulen bestimmen in gegenseitiger Absprache zwischen den Schulstandorten die Prüfungsart für die einzelnen Fächer.
+<sup>2</sup> Die Leitungen der Fachmittelschulen bestimmen jährlich in gegenseitiger Absprache dieselbe Prüfungsart in den Fächern der Berufsfelder Gesundheit und Soziale Arbeit. In diesen Berufsfeldern wird immer ein Fach mündlich und ein Fach schriftlich geprüft.\*
 
 <sup>3</sup> Während der Ausbildung in der Fachmittelschule erworbene Sprachdiplome können die Prüfung in der entsprechenden Sprache ganz oder teilweise ersetzen. Das Departement für Bildung und Kultur regelt die Einzelheiten.
 
@@ -99,7 +103,7 @@ beschliesst
 
 <sup>1</sup> Zu Beginn der Ausbildung und spätestens ein Jahr vor den Abschlussprüfungen orientiert die Leitung der Fachmittelschulen die Schüler und Schülerinnen über das Prüfungsverfahren.
 
-<sup>2</sup> Drei Monate vor den Abschlussprüfungen werden die Schüler und Schülerinnen über die von den Leitungen der Fachmittelschulen gewählten Prüfungsart für die Fächer unter § 6, Buchstabe d und e informiert.
+<sup>2</sup> Drei Monate vor den Abschlussprüfungen werden die Schüler und Schülerinnen über die von den Leitungen der Fachmittelschulen gewählte Prüfungsart im Berufsfeld (§ 7 Abs.1 Bst. d Ziff. 1 und 3) informiert.\*
 
 ###### § 9 Schriftliche Prüfungen
 
@@ -119,11 +123,11 @@ beschliesst
 
 ###### § 11 Mündlich-praktische Prüfungen
 
-<sup>1</sup> In den Fächern Musik und Sport dauert die mündlich-praktische Prüfung je 30 Minuten. Diese Prüfung besteht im Fach Musik aus einem mündlich-praktischen Teil und aus einem Vorspiel.\*
+<sup>1</sup> …\*
 
-<sup>2</sup> In den Fächern Bildnerisches Gestalten und Gestalten umfasst die mündlich-praktische Prüfung einen praktischen Teil von vier Stunden und eine mündliche Präsentation der Arbeit von 15 Minuten.\*
+<sup>2</sup> Im Fach Bildnerisches Gestalten und Kunst umfasst die Prüfung einen praktischen Teil von vier Stunden und eine mündliche Präsentation der Arbeit von 15 Minuten.\*
 
-<sup>3</sup> Der Experte oder die Expertin hält den Verlauf der mündlichen Prüfung beziehungsweise die Präsentation und den Einsatz des Instruments schriftlich fest. Die Noten werden im Anschluss an die Prüfung von den Fachlehrpersonen und dem Experten oder der Expertin gemeinsam festgelegt.
+<sup>3</sup> Der Experte oder die Expertin hält den Verlauf der mündlichen Prüfung beziehungsweise der Präsentation schriftlich fest. Die Noten werden im Anschluss an die Prüfung von den Fachlehrpersonen und dem Experten oder der Expertin gemeinsam festgelegt.\*
 
 ###### § 12 Strittige Fälle
 
@@ -131,33 +135,35 @@ beschliesst
 
 ###### § 13 Prüfungsnoten
 
-<sup>1</sup> Die Noten der schriftlichen und der mündlichen beziehungsweise der mündlich-praktischen Prüfungen werden in ganzen und halben Noten ausgedrückt. 6 ist die beste Note, 1 die schlechteste.
+<sup>1</sup> …\*
 
-<sup>2</sup> Die Prüfungsnote entspricht dem arithmetischen Mittel der Noten des schriftlichen und des mündlichen oder des mündlich-praktischen Examens. Die Noten werden nicht gerundet, sofern sie mit einer Erfahrungsnote verrechnet werden.
+<sup>2</sup> Die Prüfungsnote entspricht dem arithmetischen Mittel der Noten des schriftlichen und des mündlichen oder des mündlich-praktischen Teils. Die Noten werden nicht gerundet, sofern sie mit einer Erfahrungsnote verrechnet werden.\*
 
-<sup>3</sup> Wird nur schriftlich oder mündlich geprüft, zählt die entsprechende Note als Prüfungsnote.
+<sup>3</sup> Wird nur schriftlich, nur mündlich oder nur mündlich-praktisch geprüft, zählt die entsprechende Note als Prüfungsnote.\*
 
 ###### § 14 Abschlussnoten
 
-<sup>1</sup> Für den Abschluss der Fachmittelschule zählen Erfahrungsnoten und Prüfungsnoten.
+<sup>1</sup> …\*
 
-<sup>2</sup> In den Abschlussfächern mit Prüfung entsprechen die Abschlussnoten dem auf halbe und ganze Noten gerundeten arithmetischen Mittel aus Prüfungsnote und Erfahrungsnote. Liegt es genau zwischen einer ganzen und einer halben Note, so wird aufgerundet.
+<sup>2</sup> In den Fächern, in welchen eine Abschlussprüfung abgelegt wird, entspricht die Abschlussnote dem auf ganze und halbe Noten gerundeten arithmetischen Mittel aus Erfahrungsnote und Prüfungsnote. In allen andern Fächern entspricht die Abschlussnote der Erfahrungsnote.\*
 
 ###### § 15\* Erfahrungsnoten
 
 <sup>1</sup> Die Erfahrungsnoten ergeben sich aus den Zeugnisnoten des letzten Jahres, in welchem das jeweilige Fach unterrichtet worden ist.
 
-<sup>2</sup> Für das Berufsfeld Pädagogik entspricht die Erfahrungsnote Musik dem auf ganze und halbe Noten gerundeten arithmetischen Mittel aus der letzten Zeugnisnote im Fach Musik und der Note im Instrumentalunterricht.
+<sup>2</sup> …\*
 
-<sup>3</sup> Die Erfahrungsnote Naturwissenschaften entspricht dem auf ganze und halbe Noten gerundeten arithmetischen Mittel der letzten Zeugnisnoten in den Fächern Biologie, Chemie und Physik.
+<sup>3</sup> …\*
 
-###### § 16 Bestehen der Prüfung
+###### § 16 Erteilung des Fachmittelschulausweises\*
 
-<sup>1</sup> Die Abschlussprüfung der Fachmittelschule ist bestanden, wenn[^2]
+<sup>1</sup> Der Fachmittelschulausweis wird erteilt, wenn gleichzeitig\*
 
-- a) Der Durchschnitt aus allen Abschlussnoten unter § 5 mindestens 4,0 beträgt und
-- b) in den neun Abschlussfächern und in der Abschlussarbeit unter § 5 nicht mehr als drei Noten unter 4 erteilt wurden und
-- c) die Summe aller Notenabweichungen von 4 nach unten nicht mehr als 2,0 Punkte beträgt.
+- a)\* der Durchschnitt aus allen Noten unter § 5 mindestens 4,0 erreicht und
+- b)\* höchstens drei Noten ungenügend sind und
+- c)\* die Summe der Notenabweichungen von 4,0 nach unten nicht mehr als 2,0 Punkte beträgt.
+
+<sup>2</sup> Form und Inhalt des Fachmittelschulausweises richten sich nach dem Reglement über die Anerkennung der Abschlüsse von Fachmittelschulen vom 25. Oktober 2018 der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK).\*
 
 ###### § 17 Nicht oder unlauter erbrachte Prüfungsleistung
 
@@ -173,9 +179,7 @@ beschliesst
 
 <sup>3</sup> Jeder Kandidat und jede Kandidatin hat das Recht, nach Abschluss der Prüfung die eigenen korrigierten Prüfungsarbeiten und die entsprechenden Noten einzusehen.
 
-###### § 19 Fachmittelschulausweis
-
-<sup>1</sup> Form und Inhalt des Fachmittelschulausweises richten sich nach dem Reglement über die Anerkennung der Abschlüsse von Fachmittelschulen vom 12. Juni 2003 der Konferenz der kantonalen Erziehungsdirektoren.
+###### § 19\* …
 
 ###### § 20 Schulversuche
 
@@ -189,11 +193,19 @@ beschliesst
 
 ###### § 22 Aufhebung geltenden Rechts
 
-<sup>1</sup> Die Vollzugsverordnung zum Gesetz über die Diplommittelschule vom 13. Mai 1991[^3] ist aufgehoben. Vorbehalten bleibt Absatz 2.
+<sup>1</sup> Die Vollzugsverordnung zum Gesetz über die Diplommittelschule vom 13. Mai 1991[^2] ist aufgehoben. Vorbehalten bleibt Absatz 2.
 
 <sup>2</sup> Für die zweijährigen Diplommittelschulen gelten bis Ende des Schuljahrs 2004/2005 die bisherigen Rechtsgrundlagen.
 
 ###### § 23\* …
+
+###### § 23<sup>bis</sup>\* Übergangsbestimmung zur Änderung vom 27. April 2021
+
+<sup>1</sup> Für Lehrgänge, welche in den Schuljahren 2019/2020 sowie 2020/2021 begonnen haben, gelten die Bestimmungen der Prüfungsverordnung für die Abschlussprüfungen der Fachmittelschule FMS vom 10. Mai 2004 in der Fassung vom 1. August 2009 (bisherige Bestimmungen).
+
+<sup>2</sup> Schüler und Schülerinnen, welche den Lehrgang im Schuljahr 2019/2020 begonnen haben, die Prüfung am Ende des Schuljahres 2021/2022 nicht bestehen und repetieren, können die Prüfung ein Jahr später nach den bisherigen Bestimmungen wiederholen.
+
+<sup>3</sup> Schüler und Schülerinnen, welche den Lehrgang im Schuljahr 2020/2021 begonnen haben und die Prüfung am Ende des Schuljahres 2022/2023 nicht bestehen, können die Prüfung ein Jahr später nach den bisherigen Bestimmungen wiederholen.
 
 ###### § 24 Inkrafttreten
 
@@ -219,6 +231,45 @@ GS 99, 116
 | 12.05.2009 | 01.08.2009 | § 11 Abs. 2 | geändert | - |
 | 12.05.2009 | 01.08.2009 | § 15 | totalrevidiert | - |
 | 12.05.2009 | 01.08.2009 | § 23 | aufgehoben | - |
+| 27.04.2021 | 01.08.2021 | § 5 Abs. 1 | geändert | GS 2021, 15 |
+| 27.04.2021 | 01.08.2021 | § 5 Abs. 1, e) | geändert | GS 2021, 15 |
+| 27.04.2021 | 01.08.2021 | § 5 Abs. 1, g) | aufgehoben | GS 2021, 15 |
+| 27.04.2021 | 01.08.2021 | § 5 Abs. 1, h) | geändert | GS 2021, 15 |
+| 27.04.2021 | 01.08.2021 | § 5 Abs. 1, i) | geändert | GS 2021, 15 |
+| 27.04.2021 | 01.08.2021 | § 5 Abs. 1, j) | geändert | GS 2021, 15 |
+| 27.04.2021 | 01.08.2021 | § 5 Abs. 1, k) | geändert | GS 2021, 15 |
+| 27.04.2021 | 01.08.2021 | § 5 Abs. 1, l) | geändert | GS 2021, 15 |
+| 27.04.2021 | 01.08.2021 | § 5 Abs. 2 | eingefügt | GS 2021, 15 |
+| 27.04.2021 | 01.08.2021 | § 6 Abs. 1 | geändert | GS 2021, 15 |
+| 27.04.2021 | 01.08.2021 | § 6 Abs. 1, b<sup>bis</sup>) | eingefügt | GS 2021, 15 |
+| 27.04.2021 | 01.08.2021 | § 6 Abs. 1, d) | geändert | GS 2021, 15 |
+| 27.04.2021 | 01.08.2021 | § 6 Abs. 1, d), 1. | geändert | GS 2021, 15 |
+| 27.04.2021 | 01.08.2021 | § 6 Abs. 1, d), 2. | geändert | GS 2021, 15 |
+| 27.04.2021 | 01.08.2021 | § 6 Abs. 1, d), 3. | geändert | GS 2021, 15 |
+| 27.04.2021 | 01.08.2021 | § 6 Abs. 1, e) | aufgehoben | GS 2021, 15 |
+| 27.04.2021 | 01.08.2021 | § 7 Abs. 1, b<sup>bis</sup>) | eingefügt | GS 2021, 15 |
+| 27.04.2021 | 01.08.2021 | § 7 Abs. 1, c) | geändert | GS 2021, 15 |
+| 27.04.2021 | 01.08.2021 | § 7 Abs. 1, d) | eingefügt | GS 2021, 15 |
+| 27.04.2021 | 01.08.2021 | § 7 Abs. 2 | geändert | GS 2021, 15 |
+| 27.04.2021 | 01.08.2021 | § 8 Abs. 2 | geändert | GS 2021, 15 |
+| 27.04.2021 | 01.08.2021 | § 11 Abs. 1 | aufgehoben | GS 2021, 15 |
+| 27.04.2021 | 01.08.2021 | § 11 Abs. 2 | geändert | GS 2021, 15 |
+| 27.04.2021 | 01.08.2021 | § 11 Abs. 3 | geändert | GS 2021, 15 |
+| 27.04.2021 | 01.08.2021 | § 13 Abs. 1 | aufgehoben | GS 2021, 15 |
+| 27.04.2021 | 01.08.2021 | § 13 Abs. 2 | geändert | GS 2021, 15 |
+| 27.04.2021 | 01.08.2021 | § 13 Abs. 3 | geändert | GS 2021, 15 |
+| 27.04.2021 | 01.08.2021 | § 14 Abs. 1 | aufgehoben | GS 2021, 15 |
+| 27.04.2021 | 01.08.2021 | § 14 Abs. 2 | geändert | GS 2021, 15 |
+| 27.04.2021 | 01.08.2021 | § 15 Abs. 2 | aufgehoben | GS 2021, 15 |
+| 27.04.2021 | 01.08.2021 | § 15 Abs. 3 | aufgehoben | GS 2021, 15 |
+| 27.04.2021 | 01.08.2021 | § 16 | Sachüberschrift geändert | GS 2021, 15 |
+| 27.04.2021 | 01.08.2021 | § 16 Abs. 1 | geändert | GS 2021, 15 |
+| 27.04.2021 | 01.08.2021 | § 16 Abs. 1, a) | geändert | GS 2021, 15 |
+| 27.04.2021 | 01.08.2021 | § 16 Abs. 1, b) | geändert | GS 2021, 15 |
+| 27.04.2021 | 01.08.2021 | § 16 Abs. 1, c) | geändert | GS 2021, 15 |
+| 27.04.2021 | 01.08.2021 | § 16 Abs. 2 | eingefügt | GS 2021, 15 |
+| 27.04.2021 | 01.08.2021 | § 19 | aufgehoben | GS 2021, 15 |
+| 14.09.2021 | 01.08.2021 | § 23<sup>bis</sup> | eingefügt | GS 2021, 35 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -227,14 +278,52 @@ GS 99, 116
 | Erlass | 10.05.2004 | 01.08.2004 | Erstfassung | GS 99, 116 |
 | § 3 Abs. 2 | 12.05.2009 | 01.08.2009 | geändert | - |
 | § 5 | 12.05.2009 | 01.08.2009 | totalrevidiert | - |
+| § 5 Abs. 1 | 27.04.2021 | 01.08.2021 | geändert | GS 2021, 15 |
+| § 5 Abs. 1, e) | 27.04.2021 | 01.08.2021 | geändert | GS 2021, 15 |
+| § 5 Abs. 1, g) | 27.04.2021 | 01.08.2021 | aufgehoben | GS 2021, 15 |
+| § 5 Abs. 1, h) | 27.04.2021 | 01.08.2021 | geändert | GS 2021, 15 |
+| § 5 Abs. 1, i) | 27.04.2021 | 01.08.2021 | geändert | GS 2021, 15 |
+| § 5 Abs. 1, j) | 27.04.2021 | 01.08.2021 | geändert | GS 2021, 15 |
+| § 5 Abs. 1, k) | 27.04.2021 | 01.08.2021 | geändert | GS 2021, 15 |
+| § 5 Abs. 1, l) | 27.04.2021 | 01.08.2021 | geändert | GS 2021, 15 |
+| § 5 Abs. 2 | 27.04.2021 | 01.08.2021 | eingefügt | GS 2021, 15 |
 | § 6 | 12.05.2009 | 01.08.2009 | totalrevidiert | - |
+| § 6 Abs. 1 | 27.04.2021 | 01.08.2021 | geändert | GS 2021, 15 |
+| § 6 Abs. 1, b<sup>bis</sup>) | 27.04.2021 | 01.08.2021 | eingefügt | GS 2021, 15 |
+| § 6 Abs. 1, d) | 27.04.2021 | 01.08.2021 | geändert | GS 2021, 15 |
+| § 6 Abs. 1, d), 1. | 27.04.2021 | 01.08.2021 | geändert | GS 2021, 15 |
+| § 6 Abs. 1, d), 2. | 27.04.2021 | 01.08.2021 | geändert | GS 2021, 15 |
+| § 6 Abs. 1, d), 3. | 27.04.2021 | 01.08.2021 | geändert | GS 2021, 15 |
+| § 6 Abs. 1, e) | 27.04.2021 | 01.08.2021 | aufgehoben | GS 2021, 15 |
+| § 7 Abs. 1, b<sup>bis</sup>) | 27.04.2021 | 01.08.2021 | eingefügt | GS 2021, 15 |
+| § 7 Abs. 1, c) | 27.04.2021 | 01.08.2021 | geändert | GS 2021, 15 |
+| § 7 Abs. 1, d) | 27.04.2021 | 01.08.2021 | eingefügt | GS 2021, 15 |
+| § 7 Abs. 2 | 27.04.2021 | 01.08.2021 | geändert | GS 2021, 15 |
+| § 8 Abs. 2 | 27.04.2021 | 01.08.2021 | geändert | GS 2021, 15 |
 | § 10 Abs. 1 | 12.05.2009 | 01.08.2009 | geändert | - |
 | § 11 Abs. 1 | 12.05.2009 | 01.08.2009 | geändert | - |
+| § 11 Abs. 1 | 27.04.2021 | 01.08.2021 | aufgehoben | GS 2021, 15 |
 | § 11 Abs. 2 | 12.05.2009 | 01.08.2009 | geändert | - |
+| § 11 Abs. 2 | 27.04.2021 | 01.08.2021 | geändert | GS 2021, 15 |
+| § 11 Abs. 3 | 27.04.2021 | 01.08.2021 | geändert | GS 2021, 15 |
+| § 13 Abs. 1 | 27.04.2021 | 01.08.2021 | aufgehoben | GS 2021, 15 |
+| § 13 Abs. 2 | 27.04.2021 | 01.08.2021 | geändert | GS 2021, 15 |
+| § 13 Abs. 3 | 27.04.2021 | 01.08.2021 | geändert | GS 2021, 15 |
+| § 14 Abs. 1 | 27.04.2021 | 01.08.2021 | aufgehoben | GS 2021, 15 |
+| § 14 Abs. 2 | 27.04.2021 | 01.08.2021 | geändert | GS 2021, 15 |
 | § 15 | 12.05.2009 | 01.08.2009 | totalrevidiert | - |
+| § 15 Abs. 2 | 27.04.2021 | 01.08.2021 | aufgehoben | GS 2021, 15 |
+| § 15 Abs. 3 | 27.04.2021 | 01.08.2021 | aufgehoben | GS 2021, 15 |
+| § 16 | 27.04.2021 | 01.08.2021 | Sachüberschrift geändert | GS 2021, 15 |
+| § 16 Abs. 1 | 27.04.2021 | 01.08.2021 | geändert | GS 2021, 15 |
+| § 16 Abs. 1, a) | 27.04.2021 | 01.08.2021 | geändert | GS 2021, 15 |
+| § 16 Abs. 1, b) | 27.04.2021 | 01.08.2021 | geändert | GS 2021, 15 |
+| § 16 Abs. 1, c) | 27.04.2021 | 01.08.2021 | geändert | GS 2021, 15 |
+| § 16 Abs. 2 | 27.04.2021 | 01.08.2021 | eingefügt | GS 2021, 15 |
+| § 19 | 27.04.2021 | 01.08.2021 | aufgehoben | GS 2021, 15 |
 | § 21 Abs. 1 | 13.01.2009 | 01.01.2009 | geändert | - |
 | § 23 | 12.05.2009 | 01.08.2009 | aufgehoben | - |
+| § 23<sup>bis</sup> | 14.09.2021 | 01.08.2021 | eingefügt | GS 2021, 35 |
 
 [^1]: BGS 414.131.
-[^2]: Die Aufzählung wurde gemäss RRB 2010/980 vom 1. Juni 2010 angepasst.
-[^3]: GS 92, 107 (BGS 414.132).
+[^2]: GS 92, 107 (BGS 414.132).
