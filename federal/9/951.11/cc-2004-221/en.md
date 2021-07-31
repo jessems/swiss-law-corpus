@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/221"
 title: "Federal Act of 3 October 2003 on the Swiss National Bank (National Bank Act, NBA)"
 short: "NBA"
 lang: "en"
-version: "2020-12-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/221/20201219/en/xml/fedlex-data-admin-ch-eli-cc-2004-221-20201219-en-xml-1.xml"
+version: "2021-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/221/20210801/en/xml/fedlex-data-admin-ch-eli-cc-2004-221-20210801-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act <br>on the Swiss National Bank
 
 (National Bank Act, NBA)
 
-of 3 October 2003 (Status as of 19 December 2020)
+of 3 October 2003 (Status as of 1 August 2021)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -209,7 +209,7 @@ It shall inform the affected financial market participants about:
 
 ###### Art. 19 Principle
 
-<sup>1</sup> In order to protect the stability of the financial system, the National Bank shall oversee systemically important central counterparties, central securities depositories and payment systems in accordance with Article 22 (systemically important financial market infrastructures) of the Financial Market Infrastructure Act of 19 June 2015[^13] (FMIA).
+<sup>1</sup> In order to protect the stability of the financial system, the National Bank shall oversee systemically important central counterparties, central securities depositories, payment systems and DLT trading facilities in accordance with Article 22 (systemically important financial market infrastructures) of the Financial Market Infrastructure Act of 19 June 2015[^13] (FinMIA).[^14]
 
 <sup>2</sup>
 
@@ -220,11 +220,11 @@ The oversight shall also extend to systemically important financial market infra
 
 ###### Art. 20 Modalities and instruments
 
-<sup>1</sup> Central counterparties, central securities depositories and payment systems shall provide the National Bank, upon request, with all of the information and documents it requires to identify risks for the stability of the financial system at an early stage and to assess systemic importance.
+<sup>1</sup> Central counterparties, central securities depositories, payment systems and DLT trading facilities in accordance with Article 73*a* FinMIA<sup>[^15]</sup> shall provide the National Bank, upon request, with all of the information and documents it requires to identify risks for the stability of the financial system at an early stage and to assess systemic importance.[^16]
 
 <sup>2</sup> Systemically important financial market infrastructures and their audit firms must give the National Bank all of the information and documents it requires to fulfil its tasks. Moreover, they must immediately notify the National Bank of all incidents that are of substantial importance for oversight.
 
-<sup>3</sup> In the case of systemically important financial market infrastructures, the National Bank may carry out audits directly or have them conducted by audit firms mandated by financial market infrastructures in accordance with Article 84 FMIA[^14].
+<sup>3</sup> In the case of systemically important financial market infrastructures, the National Bank may carry out audits directly or have them conducted by audit firms mandated by financial market infrastructures in accordance with Article 84 FinMIA[^17].
 
 <sup>4</sup> If an audit firm is appointed, the financial market infrastructure must provide it with all of the information it requires to fulfil its tasks.
 
@@ -244,9 +244,9 @@ For the purpose of overseeing systemically important financial market infrastruc
 
 ###### Art. 22 Review of compliance with the duties to provide information and to hold minimum reserves
 
-<sup>1</sup> The National Bank shall require the audit firms and the competent supervisory organisations to examine compliance with the duty to provide information and, in the case of banks, the duty to hold minimum reserves and shall report their findings to the National Bank. If the audit firms and the competent supervisory organisations ascertain any violation, in particular if incorrect information has been provided or if the duty to hold minimum reserves has been breached, they shall notify the National Bank and the competent supervisory authority.[^15]
+<sup>1</sup> The National Bank shall require the audit firms and the competent supervisory organisations to examine compliance with the duty to provide information and, in the case of banks, the duty to hold minimum reserves and shall report their findings to the National Bank. If the audit firms and the competent supervisory organisations ascertain any violation, in particular if incorrect information has been provided or if the duty to hold minimum reserves has been breached, they shall notify the National Bank and the competent supervisory authority.[^18]
 
-<sup>2</sup> The National Bank may itself review, or may have audit firms or supervisory organisations review, whether the duty to provide information and the duty to hold minimum reserves have been duly observed. Should any violation of these provisions be ascertained, the party required to provide information or to hold minimum reserves shall bear the costs of the review.[^16]
+<sup>2</sup> The National Bank may itself review, or may have audit firms or supervisory organisations review, whether the duty to provide information and the duty to hold minimum reserves have been duly observed. Should any violation of these provisions be ascertained, the party required to provide information or to hold minimum reserves shall bear the costs of the review.[^19]
 
 <sup>3</sup> The National Bank shall file a complaint with the Federal Department of Finance (the Department) if the duty to provide information or the duty to hold minimum reserves has been breached, or if a review ordered or carried out by the National Bank has been obstructed.
 
@@ -254,14 +254,14 @@ For the purpose of overseeing systemically important financial market infrastruc
 
 <sup>1</sup> Any bank that fails to hold the required amount of minimum reserves must pay the National Bank interest on the shortfall for the period during which the required minimum reserve ratio has not been observed. The National Bank shall set the relevant interest rate, which may be up to five percentage points above the money market rate for interbank credits for the same period.
 
-<sup>2</sup> If the National Bank notices that a systemically important financial market infrastructure does not comply with the special requirements in accordance with Article 23 FMIA[^17], it shall bring this to the attention of FINMA as well as the other competent Swiss or foreign supervisory or oversight authorities. It shall observe the conditions set out in Article 21 letter b of this Act in doing so.[^18]
+<sup>2</sup> If the National Bank notices that a systemically important financial market infrastructure does not comply with the special requirements in accordance with Article 23 FinMIA[^20], it shall bring this to the attention of FINMA as well as the other competent Swiss or foreign supervisory or oversight authorities. It shall observe the conditions set out in Article 21 letter b of this Act in doing so.[^21]
 
 <sup>3</sup>
 
 Furthermore, the National Bank may:
 
 - a. refuse to open a sight deposit account for the financial market infrastructure, or terminate an existing sight deposit account;
-- b. in the event of a refusal to comply with an enforceable order, publish this order in the Swiss Official Gazette of Commerce («Schweizerisches Handelsamtsblatt») or bring it to the attention of the public in any other manner, provided such measure has been preceded by a warning.[^19]
+- b. in the event of a refusal to comply with an enforceable order, publish this order in the Swiss Official Gazette of Commerce («Schweizerisches Handelsamtsblatt») or bring it to the attention of the public in any other manner, provided such measure has been preceded by a warning.[^22]
 
 ###### Art. 24 Criminal provisions
 
@@ -272,20 +272,20 @@ Any person who wilfully:
 - a. fails to provide the National Bank with the information or the evidence required under Chapter 3 of this Act, or fails to comply with formal requirements, or provides incomplete or inaccurate information or evidence;
 - b. prevents a review ordered or carried out by the National Bank;
 
-shall be liable to a fine not exceeding 200,000 Swiss francs.[^20]
+shall be liable to a fine not exceeding 200,000 Swiss francs.[^23]
 
 <sup>2</sup> If the offending party acts through negligence, the penalty shall be a fine not exceeding 100,000 Swiss francs.
 
-<sup>3</sup> The Department shall prosecute and adjudicate such offences in accordance with the provisions of the Federal Act of 22 March 1974[^21] on Administrative Criminal Law.
+<sup>3</sup> The Department shall prosecute and adjudicate such offences in accordance with the provisions of the Federal Act of 22 March 1974[^24] on Administrative Criminal Law.
 
 <sup>3bis</sup>
 
 The ascertainment of the criminally liable persons may be dispensed with and instead the business operation may be ordered to pay the fine (Art. 7 of the Administrative Criminal Law Act of 22 March 1974) where:
 
 - a. the ascertainment of the persons who are criminally liable under Article 6 of the Administrative Criminal Law Act of 22 March 1974 requires investigative measures that are disproportionate in comparison with the penalty incurred; and
-- b. a fine of a maximum of CHF 50,000 is under consideration for the violations of the criminal provisions of this Act or the financial market acts in accordance with Article 1 of Financial Market Supervision Act of 22 June 2007[^22].[^23]
+- b. a fine of a maximum of CHF 50,000 is under consideration for the violations of the criminal provisions of this Act or the financial market acts in accordance with Article 1 of Financial Market Supervision Act of 22 June 2007[^25].[^26]
 
-<sup>4</sup> The right to prosecute offences is subject to a seven-year prescriptive period.[^24]
+<sup>4</sup> The right to prosecute offences is subject to a seven-year prescriptive period.[^27]
 
 # Chapter 4 Company Law Provisions
 
@@ -301,11 +301,11 @@ The ascertainment of the criminally liable persons may be dispensed with and ins
 
 <sup>1</sup> The National Bank shall recognise as shareholders only persons who are listed in the share register. The Bank Council shall regulate the details of the registration.
 
-<sup>2</sup> A shareholder’s registration is limited to a maximum of 100 shares. This limitation shall not apply to Swiss public-law corporations and institutions or to cantonal banks pursuant to Article 3*a* of the Federal Act of 8 November 1934[^25] on Banks and Savings Banks.
+<sup>2</sup> A shareholder’s registration is limited to a maximum of 100 shares. This limitation shall not apply to Swiss public-law corporations and institutions or to cantonal banks pursuant to Article 3*a* of the Federal Act of 8 November 1934[^28] on Banks and Savings Banks.
 
 <sup>3</sup> Registration shall be refused if the transferee, contrary to a request by the National Bank, does not explicitly declare that he or she has purchased and is holding the shares in his or her own name and for his or her own account.
 
-###### Art. 27[^26] Listing rules
+###### Art. 27[^29] Listing rules
 
 If the shares of the National Bank are listed on a Swiss stock exchange, the competent bodies shall take account of the special nature of the National Bank when applying the listing rules, in particular the provisions on the content and the frequency of financial reporting and those on ad hoc publicity.
 
@@ -315,9 +315,9 @@ The invitation to the General Meeting of Shareholders and notifications to share
 
 ## Section 2 Determination and Distribution of Profits
 
-###### Art. 29[^27] Annual accounts
+###### Art. 29[^30] Annual accounts
 
-The annual accounts of the National Bank, consisting of the income statement, the balance sheet and the notes to the accounts, shall generally be drawn up in accordance with the provisions of title thirty-two of the CO[^28] on commercial accounting and financial reporting. Derogations may be made from the provisions of the CO to the extent required by the special nature of the National Bank. In particular, the National Bank does not have to prepare a cash flow statement.
+The annual accounts of the National Bank, consisting of the income statement, the balance sheet and the notes to the accounts, shall generally be drawn up in accordance with the provisions of title thirty-two of the CO[^31] on commercial accounting and financial reporting. Derogations may be made from the provisions of the CO to the extent required by the special nature of the National Bank. In particular, the National Bank does not have to prepare a cash flow statement.
 
 ###### Art. 30 Determination of profits
 
@@ -331,7 +331,7 @@ The annual accounts of the National Bank, consisting of the income statement, th
 
 <sup>2</sup> One-third of any net profit remaining after the distribution of a dividend shall accrue to the Confederation and two-thirds to the cantons. The Department and the National Bank shall, for a specified period of time, agree on the amount of the annual profit distribution with the aim of smoothing these distributions in the medium term. The cantons shall be informed in advance.
 
-<sup>3</sup> The net profit accruing to the cantons shall be distributed in proportion to their resident population. The Federal Council shall regulate the details after having consulted the cantons.[^29]
+<sup>3</sup> The net profit accruing to the cantons shall be distributed in proportion to their resident population. The Federal Council shall regulate the details after having consulted the cantons.[^32]
 
 ###### Art. 32 Liquidation
 
@@ -429,7 +429,7 @@ In particular, it shall perform the following tasks:
 - g. It shall prepare the Shareholders’ Meeting and implement its resolutions.
 - h. It shall draw up the proposals for the election of the members of the Governing Board and their deputies and may submit petitions for the removal of any such elected persons to the Federal Council.
 - i. It shall appoint the members of the management at the head offices, branches and representative offices; they shall be employed on the basis of private-law employment contracts.
-- j. It shall lay down the remuneration of its members and the salaries of the members of the Governing Board in a set of regulations. Article 6*a* paragraphs 1–6 of the Federal Personnel Act of 24 March 2000[^30] shall apply mutatis mutandis.
+- j. It shall lay down the remuneration of its members and the salaries of the members of the Governing Board in a set of regulations. Article 6*a* paragraphs 1–6 of the Federal Personnel Act of 24 March 2000[^33] shall apply mutatis mutandis.
 - k. It shall lay down the principles for the salaries of staff members in salary regulations.
 - l. It shall lay down the rules on the legally binding authority to sign on behalf of the National Bank in a set of regulations.
 
@@ -483,7 +483,7 @@ In particular, it shall perform the following tasks:
 
 <sup>1</sup> The Shareholders’ Meeting shall elect the Audit Board. It may consist of one or more natural persons or legal entities. The auditors shall be elected for a term of one year. Re-election is possible.
 
-<sup>2</sup> The auditors must meet special professional requirements pursuant to Article 727*b* CO[^31], and they must be independent of the Bank Council, the Governing Board and the controlling shareholders.
+<sup>2</sup> The auditors must meet special professional requirements pursuant to Article 727*b* CO[^34], and they must be independent of the Bank Council, the Governing Board and the controlling shareholders.
 
 ###### Art. 48 Tasks
 
@@ -491,7 +491,7 @@ In particular, it shall perform the following tasks:
 
 <sup>2</sup> The Audit Board shall be entitled to inspect at any time all aspects of the National Bank’s business. The Bank shall hold all the usual documents at its disposal and provide any information necessary for fulfilling the auditing obligation.
 
-## Section 6 Secrecy, Processing of Personal Data, Exchange of Information and Liability[^32]
+## Section 6 Secrecy, Processing of Personal Data, Exchange of Information and Liability[^35]
 
 ###### Art. 49 Secrecy
 
@@ -499,21 +499,21 @@ In particular, it shall perform the following tasks:
 
 <sup>2</sup> Official and professional secrecy must be kept even after a person has ceased to be a member of a bank body or an employee of the Bank.
 
-<sup>3</sup> Any person who violates official or professional secrecy shall be liable to a custodial sentence not exceeding three years or a fine.[^33]
+<sup>3</sup> Any person who violates official or professional secrecy shall be liable to a custodial sentence not exceeding three years or a fine.[^36]
 
 <sup>4</sup> Any person who discloses a secret with the written consent of his or her superior shall not be liable to prosecution.
 
-###### Art. 49a[^34] Processing of personal data
+###### Art. 49a[^37] Processing of personal data
 
 In order to fulfil its statutory tasks, the National Bank may process personal data, including sensitive personal data.
 
-###### Art. 50[^35] Cooperation with domestic authorities
+###### Art. 50[^38] Cooperation with domestic authorities
 
 <sup>1</sup> The National Bank is authorised to provide the competent Swiss financial market supervisory authorities with non-public information which they need to fulfil their tasks.
 
 <sup>2</sup> It may also exchange non-public information on certain financial market participants with the Department if this helps maintain the stability of the financial system.
 
-###### Art. 50a[^36] Cooperation with foreign central banks
+###### Art. 50a[^39] Cooperation with foreign central banks
 
 <sup>1</sup> The National Bank may cooperate with foreign central banks and the Bank for International Settlements (BIS) in order to perform its tasks in accordance with Article 5.
 
@@ -524,7 +524,7 @@ It may transmit non-public information on certain financial market participants 
 - a. this information is used exclusively to fulfil tasks that correspond to those of the National Bank;
 - b. confidentiality is ensured.
 
-###### Art. 50b[^37] Cooperation with international organisations and bodies
+###### Art. 50b[^40] Cooperation with international organisations and bodies
 
 <sup>1</sup> In order to fulfil its tasks in accordance with Article 5, the National Bank may participate in multilateral initiatives of international organisations and bodies which give rise to the exchange of information.
 
@@ -536,7 +536,7 @@ It may transmit non-public information on certain financial market participants 
 
 ###### Art. 51 Liability
 
-<sup>1</sup> Liability of the National Bank, its bodies and employees shall be governed by the Federal Act of 14 March 1958[^38] on the Liability of the Federal Government, the Members of its Authorities and its Public Officials.
+<sup>1</sup> Liability of the National Bank, its bodies and employees shall be governed by the Federal Act of 14 March 1958[^41] on the Liability of the Federal Government, the Members of its Authorities and its Public Officials.
 
 <sup>2</sup> To the extent that the National Bank, its bodies and employees act in a private-law capacity, liability shall be governed by private law.
 
@@ -544,15 +544,15 @@ It may transmit non-public information on certain financial market participants 
 
 ###### Art. 52 Orders
 
-<sup>1</sup> The National Bank shall issue its decisions pursuant to Articles 15, 16*a*, 18, 20, 22 and 23 of this Act, Article 8 of the Banking Act of 8 November 1934[^39] and Articles 23 and 25 FMIA[^40] in the form of an order.[^41]
+<sup>1</sup> The National Bank shall issue its decisions pursuant to Articles 15, 16*a*, 18, 20, 22 and 23 of this Act, Article 8 of the Banking Act of 8 November 1934[^42] and Articles 23 and 25 FinMIA[^43] in the form of an order.[^44]
 
-<sup>2</sup> Final and conclusive orders on the payment of sums of money shall be equivalent to court judgments enforceable in terms of Article 80 of the Federal Act of 11 April 1889[^42] on Debt Collection and Bankruptcy.
+<sup>2</sup> Final and conclusive orders on the payment of sums of money shall be equivalent to court judgments enforceable in terms of Article 80 of the Federal Act of 11 April 1889[^45] on Debt Collection and Bankruptcy.
 
-###### Art. 53[^43] Legal remedies[^44]
+###### Art. 53[^46] Legal remedies[^47]
 
-<sup>1</sup> The contesting of National Bank orders is governed by the provisions on the administration of federal justice.[^45]
+<sup>1</sup> The contesting of National Bank orders is governed by the provisions on the administration of federal justice.[^48]
 
-<sup>1bis</sup> The National Bank is entitled to appeal to the Federal Supreme Court.[^46]
+<sup>1bis</sup> The National Bank is entitled to appeal to the Federal Supreme Court.[^49]
 
 <sup>2</sup> An action may be brought before the Federal Supreme Court in the event of disputes between the Confederation and the cantons regarding the agreement on the distribution of profits pursuant to Article 31.
 
@@ -570,9 +570,9 @@ The existing legislation that is repealed or amended is listed in the Annex.
 
 ## Section 2 Transitional Provisions
 
-###### Art. 56 and 57[^47]
+###### Art. 56 and 57[^50]
 
-###### Art. 58 ...[^48]
+###### Art. 58 ...[^51]
 
 <sup>1</sup> Claims entered in the Federal Debt Register at the time of its abolition shall be converted into bonds of the respective issue by the Swiss National Bank, and shall be held in safekeeping free of charge for the last registered creditor.
 
@@ -586,7 +586,7 @@ The existing legislation that is repealed or amended is listed in the Annex.
 
 <sup>2</sup> The Federal Council shall decide on the commencement date.
 
-Commencement date:[^49] <br>Annex No II 5 Article 4: 1 January 2005<br>All other provisions: 1 May 2004
+Commencement date:[^52] <br>Annex No II 5 Article 4: 1 January 2005<br>All other provisions: 1 May 2004
 
 Annex
 
@@ -598,16 +598,16 @@ I
 
 The following enactments are repealed:
 
-- 1. Federal Act of 21 September 1939[^50] on the Federal Debt Register
-- 2. National Bank Act of 23 December 1953[^51]
-- 3. Decree of the Federal Parliament of 26 June 1930[^52] on the Participation of the Swiss National Bank in the Bank for International Settlements
-- 4. Decree of the Federal Parliament of 28 November 1996[^53] on the Renewal of the Swiss National Bank’s Note-Issuing Privilege
+- 1. Federal Act of 21 September 1939[^53] on the Federal Debt Register
+- 2. National Bank Act of 23 December 1953[^54]
+- 3. Decree of the Federal Parliament of 26 June 1930[^55] on the Participation of the Swiss National Bank in the Bank for International Settlements
+- 4. Decree of the Federal Parliament of 28 November 1996[^56] on the Renewal of the Swiss National Bank’s Note-Issuing Privilege
 
 II
 
 The enactments below are amended as follows:
 
-...[^54]
+...[^57]
 
 [^1]: SR 101
 [^2]: BBl 2002 6097
@@ -622,44 +622,47 @@ The enactments below are amended as follows:
 [^11]: Amended by Annex No 8 of the Financial Market Infrastructure Act of 19 June 2015, in force since 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
 [^12]: Amended by Annex No 8 of the Financial Market Infrastructure Act of 19 June 2015, in force since 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
 [^13]: SR 958.1
-[^14]: SR 958.1
-[^15]: Amended by Annex No II 12 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^16]: Amended by Annex No II 12 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^14]: Amended by No I 5 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
+[^15]: SR 958.1
+[^16]: Amended by No I 5 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
 [^17]: SR 958.1
-[^18]: Amended by Annex No 8 of the Financial Market Infrastructure Act of 19 June 2015, in force since 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
-[^19]: Inserted by Annex No. 8 of the Financial Market Infrastructure Act of 19 June 2015, in force since 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
-[^20]: Amended by Annex No 8 of the Financial Market Infrastructure Act of 19 June 2015, in force since 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
-[^21]: SR 313.0
-[^22]: SR 956.1
-[^23]: Inserted by Annex No 8 of the Financial Market Infrastructure Act of 19 June 2015, in force since 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
-[^24]: Amended by Annex No 8 of the Financial Market Infrastructure Act of 19 June 2015, in force since 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
-[^25]: SR 952.0
-[^26]: Amended by Annex No 8 of the Financial Market Infrastructure Act of 19 June 2015, in force since 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
+[^18]: Amended by Annex No II 12 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^19]: Amended by Annex No II 12 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^20]: SR 958.1
+[^21]: Amended by Annex No 8 of the Financial Market Infrastructure Act of 19 June 2015, in force since 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
+[^22]: Inserted by Annex No. 8 of the Financial Market Infrastructure Act of 19 June 2015, in force since 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
+[^23]: Amended by Annex No 8 of the Financial Market Infrastructure Act of 19 June 2015, in force since 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
+[^24]: SR 313.0
+[^25]: SR 956.1
+[^26]: Inserted by Annex No 8 of the Financial Market Infrastructure Act of 19 June 2015, in force since 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
 [^27]: Amended by Annex No 8 of the Financial Market Infrastructure Act of 19 June 2015, in force since 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
-[^28]: SR 220
-[^29]: Amended by No II 33 of the Federal Act of 6 Oct. 2006 on the New System of Financial Equalisation and Division of Tasks between the Confederation and the Cantons (NFE), in force since 1 Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
-[^30]: SR 172.220.1
+[^28]: SR 952.0
+[^29]: Amended by Annex No 8 of the Financial Market Infrastructure Act of 19 June 2015, in force since 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
+[^30]: Amended by Annex No 8 of the Financial Market Infrastructure Act of 19 June 2015, in force since 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
 [^31]: SR 220
-[^32]: Amended by Art. 28 No 3 of the COVID-19 Credit Guarantees Act of 18 Dec. 2020, in force from 19 Dec. 2020 to 31 Dec. 2032 (AS 2020 5831; BBl 2020 8477 8819).
-[^33]: Amended by Annex No 8 of the Financial Market Infrastructure Act of 19 June 2015, in force since 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
-[^34]: Inserted by Art. 28 No 3 of the COVID-19 Credit Guarantees Act of 18 Dec. 2020, in force from 19 Dec. 2020 to 31 Dec. 2032 (AS 2020 5831; BBl 2020 8477 8819).
-[^35]: Amended by Annex No 8 of the Financial Market Infrastructure Act of 19 June 2015, in force since 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
-[^36]: Inserted by Annex No 8 of the Financial Market Infrastructure Act of 19 June 2015, in force since 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
-[^37]: Inserted by Annex No 8 of the Financial Market Infrastructure Act of 19 June 2015, in force since 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
-[^38]: SR 170.32
-[^39]: SR 952.0
-[^40]: SR 958.1
-[^41]: Amended by Annex No 8 of the Financial Market Infrastructure Act of 19 June 2015, in force since 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
-[^42]: SR 281.1
-[^43]: Amended by Annex No 142 of the Administrative Court Act of 17 June 2005, in force since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^32]: Amended by No II 33 of the Federal Act of 6 Oct. 2006 on the New System of Financial Equalisation and Division of Tasks between the Confederation and the Cantons (NFE), in force since 1 Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+[^33]: SR 172.220.1
+[^34]: SR 220
+[^35]: Amended by Art. 28 No 3 of the COVID-19 Credit Guarantees Act of 18 Dec. 2020, in force from 19 Dec. 2020 to 31 Dec. 2032 (AS 2020 5831; BBl 2020 8477 8819).
+[^36]: Amended by Annex No 8 of the Financial Market Infrastructure Act of 19 June 2015, in force since 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
+[^37]: Inserted by Art. 28 No 3 of the COVID-19 Credit Guarantees Act of 18 Dec. 2020, in force from 19 Dec. 2020 to 31 Dec. 2032 (AS 2020 5831; BBl 2020 8477 8819).
+[^38]: Amended by Annex No 8 of the Financial Market Infrastructure Act of 19 June 2015, in force since 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
+[^39]: Inserted by Annex No 8 of the Financial Market Infrastructure Act of 19 June 2015, in force since 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
+[^40]: Inserted by Annex No 8 of the Financial Market Infrastructure Act of 19 June 2015, in force since 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
+[^41]: SR 170.32
+[^42]: SR 952.0
+[^43]: SR 958.1
 [^44]: Amended by Annex No 8 of the Financial Market Infrastructure Act of 19 June 2015, in force since 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
-[^45]: Amended by Annex No 8 of the Financial Market Infrastructure Act of 19 June 2015, in force since 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
-[^46]: Inserted by Annex No 8 of the Financial Market Infrastructure Act of 19 June 2015, in force since 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
-[^47]: Repealed by Annex No 8 of the Financial Market Infrastructure Act of 19 June 2015, with effect from 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
-[^48]: Repealed by Annex No 8 of the Financial Market Infrastructure Act of 19 June 2015, with effect from 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
-[^49]: FCD of 24 March 2004.
-[^50]: [BS 6 10]
-[^51]: [AS 1954 599, 1979 983, 1993 399, 1997 2252, 1998 2847 Annex No 7, 2000 1144 Annex No 4]
-[^52]: [BS 6 100]
-[^53]: [BBl 1997 I 821]
-[^54]: The amendments may be consulted under AS 20041985.
+[^45]: SR 281.1
+[^46]: Amended by Annex No 142 of the Administrative Court Act of 17 June 2005, in force since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^47]: Amended by Annex No 8 of the Financial Market Infrastructure Act of 19 June 2015, in force since 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
+[^48]: Amended by Annex No 8 of the Financial Market Infrastructure Act of 19 June 2015, in force since 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
+[^49]: Inserted by Annex No 8 of the Financial Market Infrastructure Act of 19 June 2015, in force since 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
+[^50]: Repealed by Annex No 8 of the Financial Market Infrastructure Act of 19 June 2015, with effect from 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
+[^51]: Repealed by Annex No 8 of the Financial Market Infrastructure Act of 19 June 2015, with effect from 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
+[^52]: FCD of 24 March 2004.
+[^53]: [BS 6 10]
+[^54]: [AS 1954 599, 1979 983, 1993 399, 1997 2252, 1998 2847 Annex No 7, 2000 1144 Annex No 4]
+[^55]: [BS 6 100]
+[^56]: [BBl 1997 I 821]
+[^57]: The amendments may be consulted under AS 20041985.
