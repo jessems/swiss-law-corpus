@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "154.21"
 title: "Verordnung über die Gebühren der Kantonsverwaltung"
 lang: "de"
-version: "2021-03-01"
-source: "https://www.lexfind.ch/tolv/200136/de"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/207856/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22344"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Gebühren der Kantonsverwaltung (Gebührenverordnung; GebV)
-vom 22.02.1995 (Stand 01.03.2021)
+vom 22.02.1995 (Stand 01.08.2021)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 36 bis 38 und 40 bis 42c des Gesetzes vom 10. November
@@ -2743,10 +2743,16 @@ Anhang 04B
 Anhang 05A
 
 20.01.2021
+30.06.2021
+30.06.2021
 
 01.03.2021
+01.08.2021
+01.08.2021
 
 Anhang 06
+Anhang 03
+Anhang 03A
 
 Änderung
 Inhalt geändert
@@ -2781,6 +2787,8 @@ Inhalt geändert
 Name und Inhalt
 geändert
 Inhalt geändert
+aufgehoben
+eingefügt
 
 BAG-Fundstelle
 18-086
@@ -2806,6 +2814,8 @@ BAG-Fundstelle
 20-066
 20-133
 21-006
+21-057
+21-057
 
 27
 
@@ -3854,6 +3864,8 @@ Inkrafttreten
 01.01.2019
 01.01.2020
 
+Anhang 03
+Anhang 03A
 Anhang 04A
 Anhang 04A
 Anhang 04A
@@ -3869,6 +3881,8 @@ Anhang 04A
 Anhang 04A
 Anhang 04A
 
+30.06.2021
+30.06.2021
 25.10.1995
 20.10.1999
 25.10.2000
@@ -3884,6 +3898,8 @@ Anhang 04A
 14.11.2018
 23.10.2019
 
+01.08.2021
+01.08.2021
 01.01.1996
 01.01.2000
 01.01.2001
@@ -3909,8 +3925,6 @@ Anhang 04B
 Anhang 05A
 Anhang 05A
 Anhang 05A
-Anhang 05A
-Anhang 05A
 
 29.08.2007
 14.10.2009
@@ -3922,8 +3936,6 @@ Anhang 05A
 20.12.1995
 29.05.1996
 28.04.1999
-12.05.1999
-27.10.1999
 
 01.11.2007
 01.01.2010
@@ -3935,8 +3947,6 @@ Anhang 05A
 01.03.1996
 01.08.1996
 01.07.1999
-01.08.1999
-01.01.2000
 
 Änderung
 Inhalt geändert
@@ -3957,6 +3967,8 @@ Inhalt geändert
 Inhalt geändert
 Name und Inhalt
 geändert
+aufgehoben
+eingefügt
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -3972,8 +3984,6 @@ Inhalt geändert
 Inhalt geändert
 Name und Inhalt
 geändert
-Inhalt geändert
-Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -4003,6 +4013,8 @@ BAG-Fundstelle
 18-073
 18-086
 19-062
+21-057
+21-057
 95-102
 99-90
 00-110
@@ -4027,8 +4039,6 @@ BAG-Fundstelle
 96-11
 96-41
 99-42
-99-51
-99-94
 
 33
 
@@ -4048,8 +4058,12 @@ Anhang 05A
 Anhang 05A
 Anhang 05A
 Anhang 05A
+Anhang 05A
+Anhang 05A
 
 Beschluss
+12.05.1999
+27.10.1999
 17.11.1999
 20.12.2000
 23.10.2002
@@ -4065,6 +4079,8 @@ Beschluss
 23.10.2019
 
 Inkrafttreten
+01.08.1999
+01.01.2000
 01.03.2000
 01.01.2001
 01.10.2002
@@ -4118,8 +4134,6 @@ Anhang 05C
 Anhang 05C
 Anhang 05C
 Anhang 05C
-Anhang 05C
-Anhang 05C
 
 20.12.1995
 24.04.1996
@@ -4145,8 +4159,6 @@ Anhang 05C
 17.10.2007
 29.04.2009
 23.12.2009
-27.10.2010
-03.12.2014
 
 01.03.1996
 01.07.1996
@@ -4172,10 +4184,10 @@ Anhang 05C
 01.01.2008
 01.07.2009
 01.03.2010
-01.01.2011
-01.02.2015
 
 Änderung
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -4219,10 +4231,10 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-Inhalt geändert
-Inhalt geändert
 
 BAG-Fundstelle
+99-51
+99-94
 00-2
 01-9
 02-78
@@ -4263,14 +4275,14 @@ BAG-Fundstelle
 07-108
 09-49
 10-10
-10-108
-15-4
 
 154.21
 
 34
 
 Element
+Anhang 05C
+Anhang 05C
 Anhang 05C
 Anhang 05C
 Anhang 05C
@@ -4305,6 +4317,8 @@ Anhang 07
 Anhang 07
 
 Beschluss
+27.10.2010
+03.12.2014
 23.10.2019
 20.11.2019
 20.11.2019
@@ -4339,6 +4353,8 @@ Beschluss
 23.10.2019
 
 Inkrafttreten
+01.01.2011
+01.02.2015
 01.01.2020
 01.01.2020
 01.01.2020
@@ -4382,8 +4398,6 @@ Anhang 08
 Anhang 08
 Anhang 08
 Anhang 08
-Anhang 08
-Anhang 08
 
 17.09.1997
 21.01.1998
@@ -4395,8 +4409,6 @@ Anhang 08
 24.08.2005
 26.10.2005
 16.08.2006
-20.06.2007
-29.10.2008
 
 01.01.1998
 01.04.1998
@@ -4408,10 +4420,10 @@ Anhang 08
 01.11.2005
 01.01.2006
 01.11.2006
-01.09.2007
-01.01.2009
 
 Änderung
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -4455,10 +4467,10 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-Inhalt geändert
-Inhalt geändert
 
 BAG-Fundstelle
+10-108
+15-4
 19-062
 19-078
 19-084
@@ -4501,11 +4513,11 @@ BAG-Fundstelle
 05-104
 05-129
 06-91
-07-75
-08-124
 
 35
 Element
+Anhang 08
+Anhang 08
 Anhang 08
 Anhang 08
 Anhang 08
@@ -4541,6 +4553,8 @@ Anhang 10
 
 154.21
 Beschluss
+20.06.2007
+29.10.2008
 29.10.2008
 14.10.2009
 22.09.2010
@@ -4575,6 +4589,8 @@ Beschluss
 15.02.2017
 
 Inkrafttreten
+01.09.2007
+01.01.2009
 01.01.2009
 01.01.2010
 01.01.2011
@@ -4625,6 +4641,8 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 Name geändert
 Inhalt geändert
 aufgehoben
@@ -4643,6 +4661,8 @@ eingefügt
 Inhalt geändert
 
 BAG-Fundstelle
+07-75
+08-124
 08-125
 09-118
 10-76
@@ -6387,329 +6407,152 @@ nach Zeitaufwand
 
 1
 
-154.21-A3
+154.21-A3A
 
-Anhang 3: Gebührentarif der Gesundheits-, Sozial- und
+Anhang 3A: Gebührentarif der Gesundheits-, Sozial- und
 Integrationsdirektion
-(Stand 01.01.2020)
+(Stand 01.08.2021)
 Die nachstehenden Gebühren sind in Taxpunkten angegeben. Der Frankenbetrag berechnet sich durch Multiplikation des in Artikel 4 vom allgemeinen Teil
 angegebenen Wertes. Für Gebühren nach Zeitaufwand ist Artikel 8 des allgemeinen Teils anzuwenden.
 Taxpunkte
 1.
-
-Alters- und Behindertenamt
-
+Gesundheitsamt
 1.1
-
-Berufsausübungsbewilligungen für die Berufe des Pflegewesens
-
-1.2
-
-Betriebsbewilligungen für Heime
-
-2.
-
-Bewilligungen für Stellvertreterinnen und Stellvertreter von Inhaberinnen und Inhabern einer Berufsausübungsbewilligung
-Betriebsbewilligungen für Organisationen der Hilfe und Pflege zu Hause (Spitex-Organisationen)
-Kantonsarztamt
-
-2.1
-
 Berufsausübungsbewilligungen
+1.1.1 Berufsausübungsbewilligungen
+Bewilligungen für Stellvertreterinnen und Stellvertreter von Inhaberinnen und
+1.1.2
+Inhabern einer Berufsausübungsbewilligung
+Anerkennung ausserkantonaler Berufsausübungsbewilligungen nach den Best1.1.3 immungen des Bundesgesetzes vom 6. Oktober 1995 über den Binnenmarkt
+(Binnenmarktgesetz, BGBM)1
+1.2. Betriebsbewilligungen
+1.2.1 Betriebsbewilligungen für Pflegeheime
+1.2.2 Betriebsbewilligungen für Erbringer von Spital- und Rettungsleistungen
+Betriebsbewilligungen für Organisationen der Hilfe und Pflege zu Hause (Spi1.2.3
+tex-Organisationen)
+1.2.4 Betriebsbewilligungen von Apotheken und Drogerien
+1.3. Weitere Bewilligungen und Zulassungen
+1.3.1 Zulassung zur Tätigkeit zu Lasten der obligatorischen Krankenversicherung
+Bewilligungen für Verschreibung, Abgabe und Verabreichung von Betäubungs1.3.2
+mitteln zur Behandlung Betäubungsmittelabhängiger
+1.3.3 Bewilligungen im Heilmittelbereich
+1.3.4 Bewilligungen im Betäubungsmittelbereich
+1.4. Aufsichtrechtliche Massnahmen und Inspektionen
+1.4.1 Aufsichtsrechtliche Massnahmen betreffend bewilligungsfreie Tätigkeiten
+1.4.2 Ordentliche Inspektionen von öffentlichen Apotheken
+1.4.3 Ordentliche Inspektionen von Spitalapotheken und Blutlager
+1.4.4 Ordentliche Inspektionen von Privatapotheken
+1.4.5 Ordentliche Inspektionen von Drogerien
+1.4.6 Ausserordentliche Inspektionen
+1.5. Diverses
+1.5.1 Befreiung vom Berufsgeheimnis
+1.5.2 Ausstellung von Leichenpässen
+1.5.3 Betäubungsmittel-Rezeptblöcke, pro Stück (ehemals KAPA)
 
-2.1.1
-2.1.2
+1
 
-...
-...
-Bewilligungen für Stellvertreterinnen und Stellvertreter von Inhaberinnen und Inhabern einer Berufsausübungsbewilligung
+SR 943.02
 
-1.3
-1.4
+300 bis 1000
+50 bis 200
+gebührenfrei
 
+200 bis 2000
+300 bis 3000
+300 bis 600
+300 bis 700
+200 bis 600
+gebührenfrei
+300 bis 700
+300 bis 600
+200 bis 12’000
+300 bis 700
+nach Zeitaufwand
+300 bis 500
+200 bis 500
+nach Zeitaufwand
+gebührenfrei
+30
+5
+
+2
+
+154.21-A3A
+1.5.4 Betäubungsmittel-Rezeptblöcke, pro Versand (ehemals KAPA)
+Überprüfung der gemeldeten Arzneimittel nach eigener Formel, pro Arzneimit1.5.5
+tel
+Analyse beanstandeter Untersuchungsmuster (Art. 65 Abs. 4 der Verordnung
+1.5.6 vom 24. Oktober 2001 über die beruflichen Tätigkeiten im Gesundheitswesen
+[Gesundheitsverordnung, GesV]1)
+1.5.7 Mitberichte und Gutachten des Sanitätskollegiums oder der Fachkommissionen
+Genehmigungen, Kontrollmassnahmen und weitere Anordnungen der Ethik1.5.8
+kommission
+2.
+Amt für Integration und Soziales
+Auskünfte im Bereich der Sozialgesetzgebung gegenüber Sozialbehörden, öf2.1
+fentlichen und privaten Einrichtungen des Sozialwesens sowie Privatpersonen
+Verfahren über die Gewährung von längerfristiger Hilfe, Entschädigung sowie
 2.2
+Genugtuung im Sinne von Artikel 30 Absatz 1 des Bundesgesetzes vom 23.
+März 2007 über die Hilfe an Opfer von Straftaten (Opferhilfegesetz, OHG) 2
 2.3
-
-Zulassung zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung
-
+Abrechnung der Sozialhilfeaufwendungen im Lastenausgleich
 2.4
-
-Betriebsbewilligungen
-
+Zulassung von Besoldungskosten im Lastenausgleich
 2.5
-
-Betriebsbewilligungen und Zulassungen im Desinfektions- und Entwesungswesen
-
-2.7
-
-Bewilligungen für Verschreibung, Abgabe und Verabreichung von Betäubungsmitteln zur
-Behandlung Betäubungsmittelabhängiger
-Ausstellung von Leichenpässen
-
-2.8
-
-Befreiung vom Berufsgeheimnis
-
-2.9
-
-aufsichtsrechtliche Massnahmen betreffend bewilligungsfreie Tätigkeiten
-
+Betriebsbewilligungen für Heime
+Bewilligungen für die Betreuung und Pflege von Personen in privaten Haushal2.6
+ten im Suchtbereich
 3.
-
-Kantonsapothekeramt
-
+Gemeinsame Bestimmungen
 3.1
 
-Berufsausübungsbewilligungen
+Erneuerung und Änderung von Bewilligungen
 
 3.2
 
-Bewilligungen für Stellvertreterinnen und Stellvertreter von Inhaberinnen und Inhabern einer Berufsausübungsbewilligung
-
-2.6
-
-300 bis
-700
-200 bis
-2000
-50 bis 200
-300 bis
-600
-300 bis
-1000
-
-50 bis 200
-200 bis
-600
-300 bis
-700
-100 bis
-250
-gebührenfrei
-30
-gebührenfrei
-200 bis
-12’000
-300 bis
-700
-50 bis 200
-
-2
-
-154.21-A3
+Widerruf und Entzug von Bewilligungen
+Ermächtigung für die Bereitstellung eines Leistungsangebots der institutionellen Sozialhilfe (Art. 60 des Gesetzes vom 11. Juni 2001 über die öffentliche Sozialhilfe [Sozialhilfegesetz, SHG]3)
+Durch die besondere Gesetzgebung vorgeschriebene Betriebsinspektionen
+(diese sind von der inspizierten Person oder dem Betrieb zu tragen und bemessen sich grundsätzlich nach Zeit- und Arbeitsaufwand, können aber für die einzelnen Bereiche pauschaliert werden)
+Generalsekretariat
+Rechtskraftbescheinigungen gegenüber Privaten, die in Erfüllung ihnen übertragener kantonaler Aufgaben verfügt haben
 
 3.3
 
-Betriebsbewilligungen
-
 3.4
-
-Bewilligungen im Heilmittelbereich
-
-3.4.1
-3.5
-
-Überprüfung der gemeldeten Arzneimittel nach eigener Formel, pro Arzneimittel
-…
-
-3.6
-
-Bewilligungen im Betäubungsmittelbereich
-
-3.6.1
-3.6.2
-3.7
-3.7.1
-
-Betäubungsmittel-Rezeptblöcke, pro Stück
-Betäubungsmittel-Rezeptblöcke, pro Versand
-Inspektionen
-Ordentliche Inspektionen
-a Öffentliche Apotheken
-b Spitalapotheken und Blutlager
-c Privatapotheken
-d Drogerien
-
-3.7.2
-
 4.
-
-Analyse beanstandeter Untersuchungsmuster gemäss Artikel 65 Absatz 4 der Verordnung
-vom 24. Oktober 2001 über die beruflichen Tätigkeiten im Gesundheitswesen (Gesundheitsverordnung, GesV)1, pauschal
-Spitalamt
-
 4.1
-
-Betriebsbewilligungen für Erbringer von Spital- und Rettungsleistungen
-
-3.7.3
-
-5.
-
-Bewilligungen für die Betreuung und Pflege von Personen in privaten Haushalten im
-Suchtbereich
-Amt für Integration und Soziales
-
-5.1
-
-Betriebsbewilligungen für Heime
-
-5.2
-
-…
-Auskünfte im Bereich der Sozialgesetzgebung gegenüber Sozialbehörden, öffentlichen
-und privaten Einrichtungen des Sozialwesens sowie Privatpersonen
-Verfahren über die Gewährung von längerfristiger Hilfe, Entschädigung sowie
-Genugtuung im Sinne von Artikel 30 Abs. 1 des Bundesgesetzes vom 23. März 2007
-über die Hilfe an Opfer von Straftaten (Opferhilfegesetz, OHG) 2
-
-4.2
-
-5.3
-5.4
 
 1
 2
-
-Ausserordentliche Inspektionen
-
-5.5
-
-Abrechnung der Sozialhilfeaufwendungen im Lastenausgleich
-
-5.6
-
-Zulassung von Besoldungskosten im Lastenausgleich
+3
 
 BSG 811.111
 SR 312.5
-
-Taxpunkte
-300 bis
-700
-300 bis
-700
-20
-300 bis
-600
-5
-20
-
-300 bis
-700
-nach Zeitaufwand
-300 bis
-500
-200 bis
-500
-nach Zeitaufwand
-200
-
-300 bis
-3000
-100 bis
-300
-200 bis
-2000
-gebührenfrei
-gebührenfrei
-gebührenfrei
-gebührenfrei
-
-3
-
-154.21-A3
-Taxpunkte
-6.
-6.1
-6.2
-6.3
-6.4
-6.5
-6.5.1
-bis
-6.5.6
-6.6 bis
-6.6.3
-6.7
-6.7.1
-6.7.2
-6.7.3
-6.7.4
-7.
-
-...
-
-8.
-8.1
-
-Mitberichte und Gutachten des Sanitätskollegiums oder der Fachkommissionen
-
-8.2
-8.3
-
-…
-…
-
-8.4
-
-Genehmigungen, Kontrollmassnahmen und weitere Anordnungen der Ethikkommission
-
-8.5
-9.
-9.1
-9.2
-9.3
-
-9.4
-
-2
-
-...
-
-…
-…
-…
-…
-...
-Rechtsamt
-Rechtskraftbescheinigungen gegenüber Privaten, die in Erfüllung ihnen übertragener kantonaler Aufgaben verfügt haben
-Diverses
-
-7.1
-
-1
-
-…
-...
-…
-…
-...
-…
-
-gebührenfrei
-100 bis
-10’000
-
-200 bis
-10’000
-
-Ermächtigung für die Bereitstellung eines Leistungsangebots der institutionellen Sozialhilfe
-gebühren(Art. 60 des Gesetzes vom 11. Juni 2001 über die öffentliche Sozialhilfe [Sozialhilfegesetz,
-frei
-SHG]1)
-Gemeinsame Bestimmungen
-Anerkennung ausserkantonaler Berufsausübungsbewilligungen nach den Bestimmungen
-gebührendes Bundesgesetzes vom 6. Oktober 1995 über den Binnenmarkt (Binnenmarktgesetz,
-frei
-BGBM)2
-Für Erneuerung und Änderung von Bewilligungen gilt der für die Bewilligungserteilung festgesetzte Gebührenrahmen.
-nach ZeitWiderruf und Entzug von Bewilligungen
-aufwand
-Die Gebühren für Betriebsinspektionen, die durch die besondere Gesetzgebung vorgeschrieben sind, sind von der inspizierten Person oder dem Betrieb zu tragen. Sie bemessen sich grundsätzlich nach Zeit- und Arbeitsaufwand und können für die einzelnen Bereiche pauschaliert werden.
-
 BSG 860.1
-SR 943.02
+
+Taxpunkte
+20
+20
+200
+100 bis 10’000
+200 bis 10’000
+
+gebührenfrei
+gebührenfrei
+gebührenfrei
+gebührenfrei
+200 bis 2000
+100 bis 300
+
+es gilt der für die Bewilligungserteilung festgesetzte Gebührenrahmen
+nach Zeitaufwand
+gebührenfrei
+
+nach Zeit- und Arbeitsaufwand
+
+gebührenfrei
 
 1
 
