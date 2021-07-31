@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "140.11"
 title: "Verordnung zum Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft"
 lang: "de"
-version: "2021-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/140.11/versions/2783/show_as_json"
+version: "2021-08-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/140.11/versions/3048/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3700"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaf
 
 (Regierungs- und Verwaltungsorganisationsverordnung Basel-Landschaft, RVOV BL)
 
-Vom 19.12.2017 (Stand 01.01.2021)
+Vom 19.12.2017 (Stand 01.08.2021)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -109,8 +109,8 @@ beschliesst:
 - d. Amt für Kultur;
 - e. Amt für Volksschulen;
 - f. \* Dienststelle Berufsbildung, Mittelschulen und Hochschulen;
-- g. Fachstelle Erwachsenenbildung;
-- h. Schulpsychologischer Dienst;
+- g. \* …
+- h. \* …
 - i. \* …
 - j. Sportamt.
 
@@ -186,6 +186,8 @@ GS 2017.086
 | 18.02.2020 | 01.04.2020 | § 7 Abs. 2, Bst. e. | geändert | GS 2020.017 |
 | 18.02.2020 | 01.04.2020 | § 7 Abs. 2, Bst. f. | eingefügt | GS 2020.017 |
 | 17.11.2020 | 01.01.2021 | § 8 Abs. 1, Bst. i. | aufgehoben | GS 2020.092 |
+| 29.06.2021 | 01.08.2021 | § 8 Abs. 1, Bst. g. | aufgehoben | GS 2021.062 |
+| 29.06.2021 | 01.08.2021 | § 8 Abs. 1, Bst. h. | aufgehoben | GS 2021.062 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -199,6 +201,8 @@ GS 2017.086
 | § 7 Abs. 2, Bst. f. | 18.02.2020 | 01.04.2020 | eingefügt | GS 2020.017 |
 | § 8 Abs. 1, Bst. b. | 10.04.2018 | 01.07.2018 | aufgehoben | GS 2018.026 |
 | § 8 Abs. 1, Bst. f. | 10.04.2018 | 01.07.2018 | geändert | GS 2018.026 |
+| § 8 Abs. 1, Bst. g. | 29.06.2021 | 01.08.2021 | aufgehoben | GS 2021.062 |
+| § 8 Abs. 1, Bst. h. | 29.06.2021 | 01.08.2021 | aufgehoben | GS 2021.062 |
 | § 8 Abs. 1, Bst. i. | 17.11.2020 | 01.01.2021 | aufgehoben | GS 2020.092 |
 | § 10 Abs. 1, Bst. a<sup>bis</sup>. | 20.03.2018 | 01.01.2019 | eingefügt | GS 2018.024 |
 | § 10 Abs. 1, Bst. b. | 05.06.2018 | 01.01.2019 | geändert | GS 2018.040 |
