@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "815.122"
 title: "Einführungsverordnung zur eidgenössischen Epidemiengesetzgebung"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/105088/de"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/207866/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20101"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Einführungsverordnung zur eidgenössischen Epidemiengesetzgebung
 (EV EpG)
-vom 09.12.2015 (Stand 01.01.2016)
+vom 09.12.2015 (Stand 01.08.2021)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 75 des Bundesgesetzes vom 28. September 2012 über die
@@ -29,25 +29,24 @@ Gegenstand
 1
 Diese Verordnung regelt den Vollzug der eidgenössischen Epidemiengesetzgebung durch die kantonalen Behörden.
 Art. 2
-Generelle Zuständigkeit des Kantonsarztamtes
+Generelle Zuständigkeit des Gesundheitsamts *
 1
-Sofern diese Verordnung nichts anderes bestimmt, ist das Kantonsarztamt
-(KAZA) die zuständige kantonale Behörde für den Vollzug der eidgenössischen
-Epidemiengesetzgebung.
+Mit Ausnahme der der Kantonsärztin oder dem Kantonsarzt durch die eidgenössische Epidemiengesetzgebung direkt übertragenen Aufgaben und sofern
+diese Verordnung nichts anderes bestimmt, ist das Gesundheitsamt die zuständige kantonale Behörde für den Vollzug der eidgenössischen Epidemiengesetzgebung. *
 Art. 3
 Behördliche Meldepflicht
 1
 Zuständige kantonale Behörden im Sinne von Artikel 12 Absatz 4 EpG sind
-neben dem KAZA
+neben dem Gesundheitsamt *
 a
-b
-c
+b*
+c*
 
 1)
 
 der Veterinärdienst,
-das Kantonale Laboratorium,
-das Kantonsapothekeramt (KAPA).
+das Kantonale Laboratorium.
+…
 
 SR 818.101
 SR 818.101.1
@@ -67,7 +66,7 @@ die Einhaltung der Meldepflicht von Ärztinnen und Ärzten, Spitälern und ander
 Art. 5
 Überwachung des Sterilisationsverfahrens
 1
-Das KAPA überwacht die Einhaltung der Vorschriften über das Sterilisationsverfahren nach Artikel 25 EpV.
+Das Gesundheitsamt überwacht die Einhaltung der Vorschriften über das Sterilisationsverfahren nach Artikel 25 EpV. *
 Art. 6
 Überwachung der Verhütungs- und Hygienemassnahmen
 1
@@ -86,8 +85,7 @@ nach Artikel 22 EpG und Artikel 38 EpV.
 Art. 9
 Prioritätenliste bei der Zuteilung von Heilmitteln
 1
-Das KAPA überwacht bei der Zuteilung von Heilmitteln die Einhaltung der
-Prioritätenliste nach Artikel 61 EpV.
+Das Gesundheitsamt überwacht bei der Zuteilung von Heilmitteln die Einhaltung der Prioritätenliste nach Artikel 61 EpV. *
 Art. 10
 Bewilligung für internationale Leichentransporte
 1
@@ -137,18 +135,53 @@ Der Staatsschreiber: Auer
 Änderungstabelle - nach Beschluss
 Beschluss
 09.12.2015
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
 
 Inkrafttreten
 01.01.2016
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
 
 Element
 Erlass
+Art. 2
+Art. 2 Abs. 1
+Art. 3 Abs. 1
+Art. 3 Abs. 1, b
+Art. 3 Abs. 1, c
+Art. 5 Abs. 1
+Art. 9 Abs. 1
 
 Änderung
 Erstfassung
+Titel geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
 
 BAG-Fundstelle
 16-003
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
 
 5
 
@@ -157,15 +190,50 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 2
+Art. 2 Abs. 1
+Art. 3 Abs. 1
+Art. 3 Abs. 1, b
+Art. 3 Abs. 1, c
+Art. 5 Abs. 1
+Art. 9 Abs. 1
 
 Beschluss
 09.12.2015
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
 
 Inkrafttreten
 01.01.2016
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
 
 Änderung
 Erstfassung
+Titel geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
 
 BAG-Fundstelle
 16-003
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
