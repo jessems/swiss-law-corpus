@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 04.01"
 title: "Règlement d'exécution de la loi sur l'insertion et l'aide sociale individuelle"
 lang: "fr"
-version: "2021-03-27"
-source: "https://www.lexfind.ch/tolv/201620/fr"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/207973/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31755"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 rsGE J 4 04.01: Règlement d'exécution de la loi sur l'insertion et l'aide sociale ...
 
 Texte en vigueur
-Dernières modifications au 27 mars 2021
+Dernières modifications au 1er août 2021
 
 Règlement d'exécution de la loi
 sur l'insertion et l'aide sociale
@@ -57,7 +57,7 @@ Montants destinés à la couverture des besoins de base
 
 Art. 2
 Forfait mensuel pour l’entretien
-1 La prestation mensuelle de base s'élève, pour une personne, à 977 francs. Ce montant est multiplié par :
+1 La prestation mensuelle de base s'élève, pour une personne, à 986 francs.(28) Ce montant est multiplié par :
 a) 1,53 s’il s’agit de 2 personnes;
 b) 1,86 s’il s’agit de 3 personnes;
 c) 2,14 s’il s’agit de 4 personnes;
@@ -104,8 +104,8 @@ relogement dont le coût se situe dans les montants maximaux admis. A défaut de
 loyer pris en compte sera ramené aux montants maximaux admis.
 3 Au-delà de l’échéance contractuelle, les montants maximaux admis s’appliquent.
 4 L’allocation de logement est déduite du loyer réel, et non des montants maximaux admis.
-5 Le paiement du loyer fait l'objet d'un contrôle mensuel systématique. Sans preuve originale de paiement, les
-loyers suivants ne seront plus pris en compte.
+5 Le paiement du loyer fait l'objet d'un contrôle mensuel systématique. Sans preuve du paiement, les loyers
+suivants ne sont plus pris en compte.(28)
 Art. 4(22)
 
 Prime d’assurance-maladie obligatoire des soins
@@ -156,9 +156,9 @@ avril 1977, et son règlement d'application, du 2 juin 1986, pour autant qu'elle
 par le débiteur avant l'ouverture de son droit à l'aide sociale.
 2 Ne sont pas pris en compte les montants versés en remboursement d'arriérés de pensions alimentaires et de
 contributions d'entretien, que celles-ci fassent ou non l'objet de poursuites.
-3 Le paiement des pensions alimentaires et des contributions d'entretien fait l'objet d'un contrôle mensuel
-systématique. Sans preuve originale du paiement, ces montants ne sont pas pris en compte dans les charges
-du mois suivant et les montants indûment perçus doivent être restitués.
+3 Le paiement des pensions alimentaires et des contributions d'entretien fait l'objet d'un contrôle systématique.
+Sans preuve du paiement, ces montants ne sont pas pris en compte dans les charges du mois suivant et les
+montants indûment perçus doivent être restitués.(28)
 4 Dans les situations où un dossier est déjà ouvert auprès du service cantonal d'avance et de recouvrement des
 pensions alimentaires, les montants afférents à la pension alimentaire ou à la contribution d'entretien sont
 versés à ce service, à concurrence du montant de la prestation d'aide sociale. Le service cantonal d’avance et
@@ -180,14 +180,24 @@ b) la facture du prestataire ou le décompte de l’assureur relatif à ces frai
 dans le délai de 3 mois à compter de la date à laquelle ils sont établis.(7)
 Allocation de régime commandée par une affection médicale
 2 Une allocation de 175 francs par mois au maximum est accordée en cas de régime alimentaire particulier
-prescrit médicalement et générant des frais supplémentaires, attestés par certificat médical.
+prescrit médicalement et générant des frais supplémentaires. Lorsque, dans un même groupe familial, plusieurs
+personnes sont concernées par une affection médicale nécessitant un même régime alimentaire particulier, le
+montant précité est multiplié par le coefficient de l'article 2, alinéa 1. Les régimes alimentaires suivants sont pris
+en compte :
+a) régimes pauvres en lactose;
+b) régimes riches en protéines et en énergie;
+c) régimes sans gluten;
+d) régimes riches en fibres.(28)
+3 Les régimes tels que ceux liés au diabète, aux maladies cardiovasculaires et à l'obésité, qui nécessitent une
+alimentation particulière basée sur des aliments courants, n'entraînent pas de surcoût alimentaire et ne sont
+pas pris en compte pour l'octroi d'une allocation pour frais de régime.(28)
 Aide ménagère et familiale
-3 Une participation aux frais d'aide ménagère et familiale pour 4 heures par semaine au maximum, à
+4 Une participation aux frais d'aide ménagère et familiale pour 4 heures par semaine au maximum, à
 concurrence de 4 800 francs par année civile, est accordée en cas de besoin attesté par certificat médical et
-sur présentation de la facture de l’Institution genevoise de maintien à domicile (28) (IMAD), après déduction de la
-participation de l'assurance-maladie ou accidents.
+sur présentation de la facture de l’Institution genevoise de maintien à domicile(29) (IMAD), après déduction de la
+participation de l'assurance-maladie ou accidents.(28)
 Frais liés à une activité rémunérée
-4 Le bénéficiaire qui exerce une activité lucrative rémunérée est mis au bénéfice d'une indemnité forfaitaire
+5 Le bénéficiaire qui exerce une activité lucrative rémunérée est mis au bénéfice d'une indemnité forfaitaire
 mensuelle destinée à couvrir les frais supplémentaires liés à celle-ci. Cette indemnité est fixée selon l'échelle
 suivante :
 a) 100 francs par mois pour une activité égale ou supérieure à 50% (de 87 heures à 103 heures de travail
@@ -198,9 +208,14 @@ c) 150 francs par mois pour une activité égale ou supérieure à 70% (de 122 h
 mensuelles);
 d) 175 francs par mois pour une activité égale ou supérieure à 80% (de 139 heures à 156 heures de travail
 mensuelles);
-e) 200 francs par mois pour une activité égale ou supérieure à 90% (157 heures de travail et plus par mois).(3)
+e) 200 francs par mois pour une activité égale ou supérieure à 90% (157 heures de travail et plus par mois).(28)
 Frais liés à une activité non rémunérée
-5 Le bénéficiaire qui fournit une activité non rémunérée, telle que travail bénévole ou participation à des
+silgeneve, 3
+
+rsGE J 4 04.01: Règlement d'exécution de la loi sur l'insertion et l'aide sociale ...
+6 Le
+
+bénéficiaire qui fournit une activité non rémunérée, telle que travail bénévole ou participation à des
 programmes d'intégration ou de qualification, est mis au bénéfice d'une indemnité forfaitaire mensuelle,
 destinée à couvrir les frais supplémentaires liés à l'exercice d'une telle activité. Cette indemnité est fixée selon
 l'échelle suivante :
@@ -208,18 +223,16 @@ a) 50 francs par mois pour une activité égale ou supérieure à 30% (de 52 heu
 mensuelles);
 b) 100 francs par mois pour une activité égale ou supérieure à 60% (de 104 heures à 138 heures d'activité
 mensuelles);
-c) 150 francs par mois pour une activité égale ou supérieure à 80% (139 heures d'activité et plus par mois).
-silgeneve, 3
-
-rsGE J 4 04.01: Règlement d'exécution de la loi sur l'insertion et l'aide sociale ...
+c) 150 francs par mois pour une activité égale ou supérieure à 80% (139 heures d'activité et plus par mois).(28)
 Frais de garde
-6 Les frais de garde effectifs et justifiés par pièces concernant les enfants de moins de 13 ans (crèche, garderie,
-
-maman de jour) sont pris en charge à concurrence du montant fixé par le service d'autorisation et de surveillance
-de l'accueil de jour de l'office de l'enfance et de la jeunesse (15), lorsque le parent, respectivement les deux
-parents, peuvent démontrer qu'ils sont dans l'impossibilité d'assurer la garde de leur(s) enfant(s) en raison de
-l'exercice d'une activité lucrative salariée. Il en va de même pendant le stage d'évaluation à l'emploi et les
-mesures professionnelles, telles que les stages en entreprise ou les périodes de formation. (7)
+7 Les frais de garde effectifs et justifiés par pièces concernant les enfants en âge préscolaire (structure d'accueil
+préscolaire, accueil familial de jour) sont pris en charge à concurrence de 6 francs par heure et par enfant pour
+un maximum de 200 heures par mois, lorsque le parent, respectivement les deux parents, peuvent démontrer
+qu'ils sont dans l'impossibilité d'assurer la garde de leur(s) enfant(s) en raison de l'exercice d'une activité
+lucrative salariée ou pour des raisons sociales. Il en va de même pendant le stage d'évaluation à l'emploi et les
+mesures professionnelles, telles que les stages en entreprise ou les périodes de formation. Exceptionnellement,
+pour des motifs professionnels ou d'insertion professionnelle, les frais de garde concernant des enfants
+scolarisés de moins de 13 ans sont pris en charge.(28)
 
 Section 3
 
@@ -266,6 +279,9 @@ Franchise sur le revenu provenant d’une activité lucrative
 activité lucrative, à l'exception du revenu provenant d’un apprentissage ou d’un stage de formation rémunéré,
 est accordée aux personnes qui ont 18 ans et plus.
 2 Cette franchise s’élève à :
+silgeneve, 4
+
+rsGE J 4 04.01: Règlement d'exécution de la loi sur l'insertion et l'aide sociale ...
 a) 300 francs par mois pour une activité égale ou supérieure à 50% (de 87 heures à 103 heures d'activité
 mensuelles);
 b) 350 francs par mois pour une activité égale ou supérieure à 60% (de 104 heures à 121 heures d'activité
@@ -279,9 +295,6 @@ e) 500 francs par mois pour une activité égale ou supérieure à 90% (157 heur
 Section 4
 
 Autres prestations circonstancielles
-silgeneve, 4
-
-rsGE J 4 04.01: Règlement d'exécution de la loi sur l'insertion et l'aide sociale ...
 
 Art. 9
 Liste des autres prestations circonstancielles
@@ -293,14 +306,14 @@ b) la facture du prestataire ou le décompte de l’assureur relatif à ces frai
 dans le délai de 3 mois à compter de la date à laquelle ils sont établis.(7)
 Franchises et quotes-parts
 2 Les franchises et les quotes-parts annuelles prévues par la LAMal, découlant de l'application des articles 21A
-et 21B de la loi, sont prises en charge sur présentation du décompte établi par l'assureur ou des factures.(22)
+et 21B de la loi, sont prises en charge sur présentation du décompte établi par l'assureur ou des factures. (22)
 3 La preuve du paiement des factures précédentes peut être demandée avant la prise en charge des factures
 suivantes.(22)
 Frais dentaires
 4 Les soins dentaires de base ou effectués en urgence sont pris en charge sans devis, à concurrence de
-500 francs par année civile et par personne, sur présentation des factures originales. Dans les autres cas, un
-devis préalable au traitement doit être soumis au dentiste-conseil de l’Hospice général pour accord avant toute
-prise en charge.
+500 francs par année civile et par personne, sur présentation des factures. Dans les autres cas, un devis
+préalable au traitement doit être soumis au dentiste-conseil de l’Hospice général pour accord avant toute prise
+en charge.(28)
 Frais de lunettes ou de lentilles
 5 Une participation de 400 francs au maximum est accordée tous les deux ans pour les frais de lunettes ou de
 lentilles de contact, frais de réparation inclus, attestés par ordonnance médicale.
@@ -324,26 +337,26 @@ Séjour temporaire d'un enfant
 au parent qui n'en a pas la garde lorsqu'il reçoit son enfant, à concurrence du droit de visite fixé par le juge et
 dans la limite du montant maximum correspondant à l'entretien mensuel d'une personne supplémentaire.
 Frais liés aux activités des enfants
-12 Peuvent être pris en charge à titre de participation aux activités des enfants, sur présentation des factures
-originales, les frais suivants :
+12 Peuvent être pris en charge à titre de participation aux activités des enfants, sur présentation des factures,
+les frais suivants :(28)
 a) 400 francs au maximum, par année civile et par enfant, pour des camps de vacances, sous déduction
 d'une éventuelle réduction ou participation qui doit obligatoirement être demandée;
 b) les frais effectifs pour camps scolaires, après participation demandée à l'école;
 c) les frais effectifs pour centres aérés ou journées Croix-Rouge;
-d) les frais de repas ou de cuisine scolaire, à hauteur de 50% maximum du coût facturé, si les deux parents
-sont dans l’incapacité, pour des raisons professionnelles, de s’occuper de l’enfant; (7)
-e) les frais effectifs d’animation parascolaire, après réception de la décision de réduction accordée par
-l’organisme en charge du parascolaire, si les deux parents sont dans l’incapacité, pour des raisons
-professionnelles, de s’occuper de l’enfant;
-f) les frais effectifs de répétitoires, subventionnés par l'association de répétitoires AJETA, à raison de 2
-heures par semaine au maximum;(1)
-g) 250 francs au maximum pour des activités en lien avec le développement et la socialisation de l'enfant.(1)
-Frais exceptionnels liés à une activité
-13 Les frais ponctuels, liés à une activité rémunérée, dont le montant constitue une entrave au maintien de
-l'emploi, peuvent être pris en charge, à titre exceptionnel, à concurrence du montant effectif, sur présentation
 silgeneve, 5
 
 rsGE J 4 04.01: Règlement d'exécution de la loi sur l'insertion et l'aide sociale ...
+d) les frais de repas ou de restaurant scolaire, à hauteur de 50% maximum du coût facturé, si les deux parents
+sont dans l’incapacité, pour des raisons professionnelles ou sociales, de s’occuper de l’enfant;(28)
+e) les frais effectifs d’accueil parascolaire, après réception de la décision de réduction accordée par
+l’organisme chargé du parascolaire, si les deux parents sont dans l’incapacité, pour des raisons
+professionnelles ou sociales, de s’occuper de l’enfant;(28)
+f) les frais effectifs de répétitoires, subventionnés par l'association de répétitoires AJETA, à raison de 2
+heures par semaine au maximum;(1)
+g) 250 francs au maximum pour des activités en lien avec le développement et la socialisation de l'enfant. (1)
+Frais exceptionnels liés à une activité
+13 Les frais ponctuels, liés à une activité rémunérée, dont le montant constitue une entrave au maintien de
+l'emploi, peuvent être pris en charge, à titre exceptionnel, à concurrence du montant effectif, sur présentation
 des justificatifs. Les frais de transport hors canton liés au stage d'évaluation à l'emploi au sens de l'article 42B
 de la loi peuvent être pris en charge à concurrence de 350 francs pour 4 semaines de stage, sur présentation
 des justificatifs.(7)
@@ -353,12 +366,12 @@ les frais de grand nettoyage et de débarras peuvent être pris en charge.
 Frais de déménagement
 15 Une participation aux frais de déménagement est accordée tous les 5 ans, à concurrence de 500 francs pour
 une personne et de 250 francs par personne supplémentaire du groupe familial, sur présentation de l'éventuel
-devis et des factures originales.
+devis et des factures.(28)
 Frais d'installation
 16 Une participation aux frais d'installation, en cas de besoin justifié, peut être accordée à une ou plusieurs
 reprises, à concurrence d’un montant cumulé maximal par période de 5 ans de 1 000 francs pour une personne
-sur présentation des factures originales. Ce montant est augmenté de 500 francs par personne supplémentaire
-du groupe familial.(7)
+sur présentation des factures. Ce montant est augmenté de 500 francs par personne supplémentaire du groupe
+familial.(28)
 Frais de formation continue pour adultes
 17 Lorsque le bénéficiaire n’a pas droit à la prise en charge d’une formation continue par l’assurance-chômage
 ou par le service des bourses et prêts d’études (13), les frais liés à une telle formation sont remboursés à
@@ -393,9 +406,13 @@ b) le loyer correspond au montant du loyer réel, à concurrence du montant maxi
 présent règlement pour le nombre de personnes de la communauté, multiplié par le nombre de personnes
 assistées et divisé par le nombre de personnes de la communauté.
 3 La présente disposition s'applique au concubin exclu du groupe familial en application de l'article 14 du
-règlement relatif aux prestations complémentaires familiales, du 27 juin 2012. (11)
+règlement relatif aux prestations complémentaires familiales, du 27 juin 2012.(11)
 Art. 11
+
 Cohabitation
+silgeneve, 6
+
+rsGE J 4 04.01: Règlement d'exécution de la loi sur l'insertion et l'aide sociale ...
 En application de l'article 26, alinéa 2, de la loi, le forfait mensuel pour l’entretien et la participation au loyer du
 bénéficiaire qui habite avec une autre personne, sans constituer un couple de concubins, sans être lié par un
 partenariat enregistré ou sans former ménage commun au sens de l’article 10 du présent règlement, sont
@@ -409,9 +426,6 @@ assistées et divisé par le nombre de personnes cohabitantes.
 Section 6
 
 Aide financière provisoire
-silgeneve, 6
-
-rsGE J 4 04.01: Règlement d'exécution de la loi sur l'insertion et l'aide sociale ...
 
 Art. 12
 Etendue
@@ -429,14 +443,14 @@ Bénéficiaires et conditions
 
 Art. 13
 Etudiants et personnes en formation
-1 Peut être mis au bénéfice d'une aide financière exceptionnelle, dont les modalités sont définies à l'article 19
-du présent règlement, l'étudiant ou la personne en formation, qui remplit les conditions cumulatives suivantes :
-a) être au bénéfice d'allocations ou prêts d'études;
-b) ne pas faire ménage commun avec son père et/ou sa mère.(3)
-2 L’aide financière doit permettre de surmonter des difficultés passagères et de terminer la formation en cours.
-Elle est limitée à 6 mois. A titre exceptionnel, elle peut être reconduite.
-3 En complément aux prestations définies à l'article 19, l’étudiant ou la personne en première formation est mis
-au bénéfice d’un supplément d’intégration en application de l'article 7 du présent règlement.
+1 Peut être mis au bénéfice d'une aide financière exceptionnelle, dont les modalités sont définies à l'article 19,
+l'étudiant ou la personne en formation qui remplit les conditions cumulatives suivantes :
+a) être au bénéfice d'une bourse ou d'un prêt d'études;
+b) ne pas faire ménage commun avec son père et/ou sa mère.(28)
+2 L’aide financière doit permettre de surmonter des difficultés passagères. Elle est limitée à 6 mois. A titre
+exceptionnel, elle peut être reconduite.(28)
+3 En complément aux prestations définies à l'article 19, l’étudiant ou la personne en formation est mis au
+bénéfice des suppléments d’intégration prévus par l'article 7A.(28)
 4 L’étudiant de moins de 25 ans ou la personne en formation qui fait ménage commun avec son père et/ou sa
 mère est intégré au groupe familial de celui-ci.
 5 Sont au bénéfice de l'aide ordinaire :
@@ -467,6 +481,9 @@ Peut être mise au bénéfice d’une aide financière exceptionnelle, dont les 
 qui a le droit d’y rester après la fin d’un emploi d’une durée inférieure à une année, en vertu de l’Accord entre
 la Confédération suisse, d'une part, et la Communauté européenne et ses Etats membres, d'autre part, sur la
 libre circulation des personnes ainsi que de la convention instituant l’Association européenne de libre échange.
+silgeneve, 7
+
+rsGE J 4 04.01: Règlement d'exécution de la loi sur l'insertion et l'aide sociale ...
 Art. 16
 Personnes exerçant une activité lucrative indépendante
 1 Peut être mise au bénéfice de prestations d’aide financière ordinaire, à l’exception des prestations à caractère
@@ -477,9 +494,6 @@ Dérogation relative à l'aide financière octroyée en 2021
 3 En dérogation à l'alinéa 2, l'aide financière peut être octroyée durant l'année 2021 au-delà de la durée
 maximale prescrite, lorsque le bénéficiaire se trouve dans le besoin en raison de la crise sanitaire du coronavirus
 (COVID-19).(27)
-silgeneve, 7
-
-rsGE J 4 04.01: Règlement d'exécution de la loi sur l'insertion et l'aide sociale ...
 Art. 17
 Personnes étrangères sans autorisation de séjour
 1 Peut être mise au bénéfice d’une aide financière exceptionnelle, dont les modalités sont définies à l’article 19
@@ -534,6 +548,9 @@ b) l'argent de poche, soit :
 c) les frais de vêtements de 36 francs par personne, enfant ou adulte;
 d) pour les frais de transport, un abonnement mensuel des transports publics genevois selon classe d’âge
 est remis en nature;
+silgeneve, 8
+
+rsGE J 4 04.01: Règlement d'exécution de la loi sur l'insertion et l'aide sociale ...
 e) à titre de participation aux frais de logement, le loyer et les charges locatives ainsi que les éventuels frais
 de téléréseau sont pris en compte intégralement, conformément au bail et à la convention de chauffage, à
 concurrence de 800 francs par mois;(7)
@@ -543,12 +560,7 @@ présentation du certificat d'assurance-maladie;(3)
 g) la prise en charge des pensions alimentaires, dans les limites prévues par l'article 22, alinéa 3, de la loi et
 selon les modalités définies à l'article 4A du présent règlement;(7)
 h) l'allocation de régime au sens de l'article 5, alinéa 2.(7)
-
-silgeneve, 8
-
-rsGE J 4 04.01: Règlement d'exécution de la loi sur l'insertion et l'aide sociale ...
 3 Les personnes qui perçoivent une aide financière exceptionnelle en application de l'alinéa 2 ont droit à la prise
-
 en charge :
 a) des franchises et quote-part, au sens de l'article 9, alinéa 2, sur présentation du décompte de prestations;
 b) des frais dentaires au sens de l'article 9, alinéa 4;
@@ -601,7 +613,11 @@ dépenses prévues à l’alinéa 4, lettres a, b et c.
 séjour dans un établissement situé en dehors du canton de Genève et soumis à la convention intercantonale
 relative aux institutions sociales, du 13 décembre 2002, le prix de pension est fixé dans la demande de garantie
 financière établie par le canton où l'établissement a son siège.
+silgeneve, 9
+
+rsGE J 4 04.01: Règlement d'exécution de la loi sur l'insertion et l'aide sociale ...
 3 Le contrat d'aide sociale individuel s'applique :
+
 a) pendant toute la durée du séjour dans un établissement n'offrant pas ou peu d'accompagnement social;
 b) pendant la phase de réinsertion professionnelle en cas de séjour dans un établissement thérapeutique
 offrant un encadrement socio-éducatif complet mais visant l'insertion professionnelle en fin de séjour.
@@ -609,11 +625,8 @@ offrant un encadrement socio-éducatif complet mais visant l'insertion professio
 a) un forfait mensuel pour dépenses personnelles de 360 francs;
 b) la prime d’assurance-maladie obligatoire des soins, dans les limites prévues par l’article 21, alinéa 2, lettre
 c, de la loi;
-silgeneve, 9
-
-rsGE J 4 04.01: Règlement d'exécution de la loi sur l'insertion et l'aide sociale ...
 c) une indemnité forfaitaire mensuelle pour couvrir les frais supplémentaires liés à l'activité au sens de l'article
-5, alinéas 4 et 5, du présent règlement;
+5, alinéas 5 et 6, du présent règlement;(28)
 d) en présence d'un contrat d’aide sociale individuel, les suppléments d'intégration prévus par l'article 7A du
 présent règlement;
 e) les frais de nourriture durant les congés, en cas de séjour dans un établissement situé en dehors du canton
@@ -667,6 +680,9 @@ année.
 3 L’Hospice général établit mensuellement un décompte des sommes créditées et débitées en faveur de la
 personne signataire du mandat de gestion.
 4 En cas de non-collaboration avec l’Hospice général, le mandat peut être résilié avec effet immédiat.
+silgeneve, 10
+
+rsGE J 4 04.01: Règlement d'exécution de la loi sur l'insertion et l'aide sociale ...
 
 Chapitre V
 Section 1(7)
@@ -677,12 +693,7 @@ Insertion professionnelle
 Service de réinsertion professionnelle
 
 Art. 23A(7) Composition et missions
-
-silgeneve, 10
-
-rsGE J 4 04.01: Règlement d'exécution de la loi sur l'insertion et l'aide sociale ...
 1 Le service de réinsertion professionnelle (ci-après : service) de l'Hospice général comprend des spécialistes
-
 formés à la réinsertion professionnelle. Il fonctionne comme un office régional de placement au sens de l’article
 85b de la loi fédérale sur l’assurance-chômage obligatoire et l’indemnité en cas d’insolvabilité, du 25 juin 1982.
 2 Il gère de manière centralisée l'inscription au stage d'évaluation à l'emploi des personnes nouvellement
@@ -735,14 +746,14 @@ d) le service est l'interlocuteur unique du ou des prestataires pour ce qui est 
 bénéficiaire.
 2 Le service collabore avec le service des mesures pour l'emploi pour l'évaluation, l'adaptation et l'octroi des
 mesures professionnelles. Cette collaboration intervient de la manière suivante :
+silgeneve, 11
+
+rsGE J 4 04.01: Règlement d'exécution de la loi sur l'insertion et l'aide sociale ...
 a) le service des mesures pour l'emploi est responsable de la relation contractuelle avec les prestataires de
 mesures;
 b) l'évaluation des mesures et leurs éventuelles adaptations relèvent de la responsabilité du service des
 mesures pour l'emploi mais peuvent se faire sur demande et conjointement avec le service;
 c) le service est compétent pour l'octroi des mesures;
-silgeneve, 11
-
-rsGE J 4 04.01: Règlement d'exécution de la loi sur l'insertion et l'aide sociale ...
 d) le service est l'interlocuteur des prestataires pour ce qui est du suivi individuel de chaque bénéficiaire dans
 les mesures.
 3 Le service pilote l'ensemble des flux, des délais, et des trajectoires individuelles. A cet effet, il met en place
@@ -766,7 +777,7 @@ cibles professionnelles;
 b) dispose d'une expérience professionnelle récente;
 c) a suivi récemment un projet d'activité indépendante évalué comme réaliste et réalisable;
 d) a fait l'objet d'une évaluation dans le cadre de la collaboration interinstitutionnelle dont il résulte qu'elle se
-trouve proche du marché du travail et qu'un plan de réinsertion professionnelle est établi.(21)
+trouve proche du marché du travail et qu'un plan de réinsertion professionnelle est établi. (21)
 3 Le stage n'est pas assimilé à une activité non rémunérée au sens de l'article 5, alinéa 5. Néanmoins, un
 supplément d'intégration de 225 francs est automatiquement octroyé à l'issue du stage, sans qu'il soit possible
 pour la même personne de le cumuler avec un autre supplément d'intégration.(21)
@@ -800,35 +811,35 @@ suivies par le service de réinsertion professionnelle.
 4 Le projet de formation, élaboré dans le cadre du contrat d’aide sociale individuel, tient compte des aptitudes
 du bénéficiaire et des débouchés offerts par le marché de l’emploi. Il est examiné par une commission
 d’attribution désignée par l’Hospice général qui se prononce sur sa pertinence et son adéquation socioéconomique, ainsi que sur l’octroi et le montant de l’allocation.
-5 La décision est notifiée par l’Hospice général qui est lié par l'avis de la commission d'attribution ainsi que par
-les montants déterminés par celle-ci.
-Art. 23G(18) Allocation de retour en emploi
-
 silgeneve, 12
 
 rsGE J 4 04.01: Règlement d'exécution de la loi sur l'insertion et l'aide sociale ...
-1 Les bénéficiaires de prestations d'aide financière peuvent bénéficier d'une allocation de retour en emploi sans
+5 La décision est notifiée par l’Hospice général qui est lié par l'avis de la commission d'attribution ainsi que par
 
-être inscrits auprès de l'office cantonal de l'emploi, ni astreints aux conditions énumérées à l'article 32, alinéa
-3, lettres a à d, de la loi en matière de chômage, du 11 novembre 1983.
+les montants déterminés par celle-ci.
+Art. 23G(18) Allocation de retour en emploi
+1 Les bénéficiaires de prestations d'aide financière peuvent bénéficier d'une allocation de retour en emploi sans
+être inscrits auprès de l'office cantonal de l'emploi, ni astreints aux conditions énumérées à l'article 31, alinéa 4,
+lettres a et c, de la loi en matière de chômage, du 11 novembre 1983.(28)
 2 Si le service estime la mesure appropriée dans le cadre du plan de réinsertion, il dépose une demande
 d'allocation de retour en emploi auprès de l'office cantonal de l'emploi. Cette demande est accompagnée du
 contrat de travail de droit privé conclu avec l'entreprise, conforme aux usages professionnels et locaux de la
 branche.
 3 Déposée auprès de l'office cantonal de l'emploi qui est compétent pour la suite de la procédure, la demande
-est régie par les articles 23 (préavis de la commission tripartite du marché de l'emploi), 27 (montant et versement
-de l'allocation) et 30 (réserves) du règlement d'exécution de la loi en matière de chômage, du 23 janvier 2008. (12)
-Art. 23H(18) Emploi de solidarité
+est régie, sous réserve des exceptions figurant à l'alinéa 1 ci-dessus, par les articles 30 à 38 de la loi en matière
+de chômage, du 11 novembre 1983, et 23 à 30 du règlement d'exécution de la loi en matière de chômage, du
+23 janvier 2008.(28)
+Art. 23H(28) Emploi de solidarité
 1 Les bénéficiaires de prestations d'aide financière peuvent bénéficier d'un emploi de solidarité sans être inscrits
-auprès de l'office cantonal de l'emploi. Les modalités décrites à l'article 45G de la loi en matière de chômage,
-du 11 novembre 1983, s'appliquent.
+auprès de l'office cantonal de l'emploi, ni astreints aux conditions énumérées aux articles 45D, alinéa 2, et 45E,
+alinéa 4, lettres a et c, de la loi en matière de chômage, du 11 novembre 1983.
 2 Le service examine, selon des critères adaptés aux bénéficiaires de l'aide sociale, l'éligibilité de la personne
-pour un emploi de solidarité. Il dépose ensuite la candidature du bénéficiaire auprès du service d’aide au retour
-à l’emploi(26) de l'office cantonal de l'emploi.
-3 Déposé auprès du service d’aide au retour à l’emploi(26), compétent pour la suite de la procédure, le dossier de
-candidature est soumis aux modalités prévues par les articles 41 (changement d'emploi), 42 (convention),
-43 (salaires), 44 (allocation complémentaire) et 44A (encouragement à la réinsertion) du règlement d'exécution
-de la loi en matière de chômage, du 23 janvier 2008.
+pour un emploi de solidarité. Il dépose ensuite la candidature du bénéficiaire auprès de l'office cantonal de
+l'emploi.
+3 Déposé auprès de l'office cantonal de l'emploi, compétent pour la suite de la procédure, le dossier de
+candidature est soumis, sous réserve des exceptions figurant à l'alinéa 1 ci-dessus, aux modalités prévues par
+les articles 45D à 45H de la loi en matière de chômage, du 11 novembre 1983, et 39 à 44A du règlement
+d'exécution de la loi en matière de chômage, du 23 janvier 2008.
 
 Section 4(7)
 
@@ -863,7 +874,15 @@ par l'Hospice général qui veille à ne pas mettre en péril la pérennité du 
 
 Chapitre VI
 
+(7)
+
 Prestations d’aide d’urgence
+
+(1)
+
+silgeneve, 13
+
+rsGE J 4 04.01: Règlement d'exécution de la loi sur l'insertion et l'aide sociale ...
 
 Section 1
 
@@ -871,16 +890,9 @@ Prestations d'aide d'urgence accordées aux personnes dont la demande
 d'asile a fait l'objet d'une décision de non-entrée en matière passée en
 force(1)
 
-(7)
-
-(1)
-
 Art. 24(7) Principe
 1 Les prestations d’aide d’urgence sont en principe fournies en nature. Elles consistent en :
 a) l'hébergement dans un foyer désigné par l'Hospice général;
-silgeneve, 13
-
-rsGE J 4 04.01: Règlement d'exécution de la loi sur l'insertion et l'aide sociale ...
 b) la fourniture de nourriture;
 c) la mise à disposition par l'Hospice général de bons pour vestiaires et articles d'hygiène de base;
 d) d'autres prestations de première nécessité que l'Hospice général peut définir, notamment un titre de
@@ -934,6 +946,9 @@ faisant l'objet d'une décision de renvoi exécutoire avec délai de départ
 Art. 29A(7) Principe
 1 Les prestations d’aide d’urgence sont en principe fournies en nature. Elles consistent en :
 a) l'hébergement dans un foyer désigné par l'Hospice général;
+silgeneve, 14
+
+rsGE J 4 04.01: Règlement d'exécution de la loi sur l'insertion et l'aide sociale ...
 b) la mise à disposition par l'Hospice général de bons pour vestiaires et articles d'hygiène de base;
 c) d'autres prestations de première nécessité que l'Hospice général peut définir, notamment un titre de
 transport valable pour les Transports publics genevois pour les déplacements indispensables;
@@ -941,9 +956,6 @@ d) la mise à disposition par l'Hospice général d'une permanence qui assure un
 vue du retour.
 2 En complément des prestations d'aide d'urgence visées à l'alinéa 1, les personnes concernées bénéficient de
 la couverture d'une assurance obligatoire des soins, en application de l’article 92d de l’ordonnance fédérale sur
-silgeneve, 14
-
-rsGE J 4 04.01: Règlement d'exécution de la loi sur l'insertion et l'aide sociale ...
 l’assurance-maladie, du 27 juin 1995, avec prise en charge de la prime, franchise et quote-part, moyennant
 affiliation auprès d’un assureur faisant partie du réseau de soins asile.
 Art. 29B(1) Prestations d'aide financière
@@ -978,13 +990,10 @@ Procédure, information, aide au départ
 Art. 30
 Procédure à l'office cantonal de la population et des migrations(17)
 1 Le demandeur de prestations d'aide d'urgence se fait identifier préalablement.
-2 Il doit présenter à l'office cantonal de la population et des migrations (17) (ci-après : l’office) sa décision de nonentrée en matière passée en force, respectivement la décision lui refusant l'asile et impartissant un délai de
-départ, et signer un document attestant qu'il n'a pas d'autres moyens de subsistance. Au besoin, le contenu de
-ce document est expliqué dans une langue comprise par l'intéressé.(1)
-3 L'office établit un document de contrôle. Ce document est valable pour une durée initiale de 5 jours ouvrables
-s'agissant des personnes visées par la section 1 du présent chapitre, et de 15 à 30 jours ouvrables s'agissant
-des personnes visées par la section 1A du présent chapitre. Lors du renouvellement, la durée de validité de ce
-document est fixée en fonction de la situation de l'intéressé.(1)
+2 Il doit présenter à l'office cantonal de la population et des migrations (ci-après : l’office) sa décision de nonentrée en matière passée en force, respectivement la décision lui refusant l'asile et impartissant un délai de
+départ.(28)
+3 L'office établit un document de contrôle. La durée de validité de ce document est fixée en fonction de la
+situation de l'intéressé; elle est au minimum de 5 jours.(28)
 4 Dans le cas où le demandeur ne dispose pas de documents permettant son identification par l'office, il lui est
 demandé de se soumettre à une identification formelle avec prise d'empreintes effectuée par la police, en
 collaboration avec l'office.
@@ -995,16 +1004,18 @@ Procédure à l'Hospice général
 de contrôle établi par l'office.
 2 A l'arrivée au foyer, il reçoit les informations relatives au règlement du foyer, à l'étendue des prestations d'aide
 d'urgence et à la manière dont cette aide est fournie.
-3 La durée de l'aide correspond à la durée de la validité du document de contrôle établi par l'office.
+3 Au besoin, l'Hospice général instruit le dossier du demandeur, afin de vérifier un éventuel état d'indigence
+donnant droit à l'aide d'urgence.(28)
+silgeneve, 15
+
+rsGE J 4 04.01: Règlement d'exécution de la loi sur l'insertion et l'aide sociale ...
+4 La durée de l'aide correspond à la durée de la validité du document de contrôle établi par l'office.(28)
+
 Art. 32
 Information
 Les organes d'application du présent règlement veillent à ce que les personnes concernées disposent de toutes
 les informations et adresses nécessaires à l'obtention des prestations d'aide d'urgence et sur la manière dont
 cette aide est fournie.
-silgeneve, 15
-
-rsGE J 4 04.01: Règlement d'exécution de la loi sur l'insertion et l'aide sociale ...
-
 Art. 33(1) Aide au départ cantonale
 1 L'office, en collaboration avec le service d'aide au retour de la Croix-Rouge genevoise, apporte aide et conseils
 au départ aux personnes visées par le présent chapitre.(10)
@@ -1014,7 +1025,7 @@ est versée au moment du départ effectif.
 Art. 34
 Evaluation
 L'évaluation mise en place par le Secrétariat d'Etat aux migrations (25) (monitoring) est placée sous la
-responsabilité conjointe de l'Hospice général et de l'office cantonal de la population et des migrations (17). Elle
+responsabilité conjointe de l'Hospice général et de l'office cantonal de la population et des migrations(17). Elle
 porte notamment sur les données statistiques des personnes ayant demandé des prestations d'aide d'urgence
 au sens des articles 43 et suivants de la loi.
 
@@ -1067,15 +1078,15 @@ dépasse les montants suivants :
 2 Ces montants sont majorés de 25 000 francs par enfant à charge, mineur ou en formation.
 3 Le revenu comprend le revenu imposable et une partie de la fortune déterminée selon le taux de conversion
 recommandé par la Conférence suisse des institutions d'action sociale (CSIAS).
+silgeneve, 16
+
+rsGE J 4 04.01: Règlement d'exécution de la loi sur l'insertion et l'aide sociale ...
 Art. 39
 Montant de la contribution
 1 La contribution est déterminée en fonction d'une échelle fixée par directives, sur la base d'un accord négocié
 avec les parents, qui tient compte des éventuelles répercussions sur les bénéficiaires et le plan d'aide.
 2 En cas de refus ou de non-paiement par les parents et lorsque les conditions légales sont remplies, l'Hospice
 général intente l'action alimentaire devant le tribunal compétent.
-silgeneve, 16
-
-rsGE J 4 04.01: Règlement d'exécution de la loi sur l'insertion et l'aide sociale ...
 Art. 39A(3) Rentiers AVS ou AI en établissement : cas de dessaisissement
 1 Pour les personnes en âge AVS ou au bénéfice d'une rente AI qui séjournent durablement dans un
 établissement médico-social ou dans un établissement accueillant des personnes handicapées et qui sollicitent
@@ -1137,6 +1148,9 @@ Loyers et charges – Modifications du 4 avril 2012
 4 Pour les personnes déjà au bénéfice des prestations d'aide financière au moment de l'entrée en vigueur du
 règlement du 25 janvier 2012 modifiant le règlement d'exécution de la loi sur l'aide sociale individuelle, du
 25 juillet 2007, et dont la situation serait péjorée en raison de l'application de l'article 3, alinéa 1, et de l'article
+silgeneve, 17
+
+rsGE J 4 04.01: Règlement d'exécution de la loi sur l'insertion et l'aide sociale ...
 19, alinéa 2, lettre e, les limites de loyer antérieures à la modification du 25 janvier 2012 sont maintenues jusqu'à
 la cessation du versement des prestations.(9)
 Prime cantonale de référence – Modifications du 2 novembre 2016
@@ -1144,12 +1158,9 @@ Prime cantonale de référence – Modifications du 2 novembre 2016
 de prestations d'aide sociale sont incitées, dès l'entrée en vigueur de la prime cantonale de référence, à modifier
 leur contrat d'assurance permettant une prise en charge selon la prime cantonale de référence si elles ont des
 frais de santé peu élevés et en l'absence de revenus les plaçant à la limite des barèmes d'aide sociale. Dès le
-silgeneve, 17
-
-rsGE J 4 04.01: Règlement d'exécution de la loi sur l'insertion et l'aide sociale ...
 1er janvier 2019, le nouveau droit s'applique, et les contrats d'assurance sont adaptés dans cette perspective
 durant l'année 2018.(22)
-6 Pour les personnes qui sont mises au bénéfice de prestations d'aide sociale dès le 1er janvier 2017, le nouveau
+6 Pour les personnes qui sont mises au bénéfice de prestations d'aide sociale dès le 1 er janvier 2017, le nouveau
 droit s'applique dès son entrée en vigueur.(22)
 7 En application de l'article 60, alinéa 14, de la loi, si un bénéficiaire identifié au 31 décembre 2016 perd son
 droit à l'aide sociale en raison de l'application de la prime cantonale de référence, son droit à l'aide sociale est
@@ -1200,13 +1211,6 @@ a. : 21
 14. n.t. : rectification selon 7C/1, B 2 05 (5/3)
 15. n.t. : Remplacement de « service
 d'évaluation des lieux de placement de
-l'office de la jeunesse » par « service
-d'autorisation et de surveillance de
-l'accueil de jour de l'office de l'enfance et
-de la jeunesse » : 5/6
-16. n.t. : 29F
-17. n.t. : rectification selon 7C/1, B 2 05
-(17/1a, 23C/3, 30 (note), 30/2, 34)
 
 Date
 d'adoption
@@ -1263,15 +1267,16 @@ vigueur
 
 01.01.2013
 01.05.2013
-
-12.03.2014
-15.05.2014
-
-01.04.2014
-15.05.2014
 silgeneve, 18
 
 rsGE J 4 04.01: Règlement d'exécution de la loi sur l'insertion et l'aide sociale ...
+l'office de la jeunesse » par « service
+d'autorisation et de surveillance de
+l'accueil de jour de l'office de l'enfance et
+de la jeunesse » : 5/6
+16. n.t. : 29F
+17. n.t. : rectification selon 7C/1, B 2 05
+(17/1a, 23C/3, 30 (note), 30/2, 34)
 18. n. : (d. : 23F-23H >> 23G-23I) 23F;
 n.t. : 7A/2, 7A/3
 19. n.t. : 23B/3, 23D/2
@@ -1288,7 +1293,19 @@ n.t. : 23B/1, section 2 du chap. V,
 26. n.t. : rectification selon 7C/1, B 2 05
 (23H/2, 23H/3)
 27. n. : 16/3
-28. n.t. : rectification selon 7C/1, B 2 05 (5/3)
+28. n. : (d. : 5/3-6 >> 5/4-7) 5/3, (d. : 31/3 >>
+31/4) 31/3;
+n.t. : 2/1 phr. 1, 3/5, 4A/3, 5/2, 5/7, 9/4,
+9/12 phr. 1, 9/12d, 9/12e, 9/15, 9/16,
+13/1, 13/2, 13/3, 20/4c, 23G/1, 23G/3,
+23H, 30/2, 30/3
+29. n.t. : rectification selon 7C/1, B 2 05 (5/3)
+
+12.03.2014
+15.05.2014
+
+01.04.2014
+15.05.2014
 
 11.06.2014
 
@@ -1319,9 +1336,13 @@ n.t. : 23B/1, section 2 du chap. V,
 19.11.2019
 
 27.01.2021
-27.03.2021
+10.02.2021
 
 30.01.2021
+01.08.2021
+
+27.03.2021
+
 27.03.2021
 
 silgeneve, 19
