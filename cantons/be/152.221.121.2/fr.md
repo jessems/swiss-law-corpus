@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.121.2"
 title: "Direktionsverordnung über die Delegation von Befugnissen der Gesundheits-, Sozial- und Integrationsdirektion"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/202061/fr"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/207996/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22752"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance de Direction
 sur la délégation de compétences de la Direction de la santé, des affaires
 sociales et de l’intégration * (ODél DSSI)
-du 17.01.2001 (état au 01.01.2020)
+du 17.01.2001 (état au 01.08.2021)
 
 La Direction de la santé, des affaires sociales et de l’intégration du canton de
 Berne,
@@ -36,11 +36,9 @@ Art. 1
 La présente ordonnance règle la délégation de compétences de la Direction
 de la santé, des affaires sociales et de l’intégration en matière de personnel et
 d'autorisation de dépenses aux unités de l'administration qui lui sont subordonnées et aux unités administratives assimilées. *
-2
+1a
 
-Les règles de compétence selon le droit de rang supérieur ainsi que les droits
-d'autres Directions de participer aux décisions et de donner leur accord prévus
-par la législation spéciale sont réservés.
+Elle règle également, dans le cadre des procédures administratives, la délégation du droit de signature du Secrétariat général et des offices aux unités administratives qui leur sont subordonnées. *
 
 1)
 
@@ -60,6 +58,12 @@ RSB 621.1
 
 2
 
+2
+
+Les règles de compétence selon le droit de rang supérieur ainsi que les droits
+d'autres Directions de participer aux décisions et de donner leur accord prévus
+par la législation spéciale sont réservés.
+
 2 Compétences en matière de personnel
 2.1 … *
 Art. 2
@@ -67,7 +71,7 @@ Art. 2
 Création et résiliation des rapports de service
 1. Conseil-exécutif *
 1
-Le Conseil-exécutif est compétent pour créer et résilier les rapports de service des titulaires des postes de cadre cités à l'article 20 OO DSSI. *
+Le Conseil-exécutif est compétent pour créer et résilier les rapports de service des titulaires des postes de cadre visés à l'article 13 OO DSSI 1). *
 Art. 3
 
 2. Directeur ou la directrice de la santé, des affaires sociales et de
@@ -89,7 +93,15 @@ contrats concernant les postes de cadres au sens de l’article 2 de la présent
 ordonnance. *
 3
 
+1)
+
 …*
+
+RSB 152.221.121
+
+3
+
+152.221.121.2
 
 Art. 5 *
 4. Unités administratives assimilées
@@ -105,10 +117,6 @@ d’entraînement auditif de Münchenbuchsee, du Foyer scolaire du Château
 de Cerlier et du Centre de pédagogie spécialisée Landorf Köniz-Schlössli
 Kehrsatz,
 …
-
-3
-
-152.221.121.2
 
 Art. 6 *
 Collaboration de la Division Personnel et organisation
@@ -131,7 +139,7 @@ c*
 au directeur ou à la directrice du Centre pédagogique de logopédie et
 d’entraînement auditif de Münchenbuchsee, du Foyer scolaire du Château
 de Cerlier et du Centre de pédagogie spécialisée Landorf Köniz-Schlössli
-Kehrsatz, après approbation de l’Office des personnes âgées et handicapées.
+Kehrsatz, après approbation de l’Office de l’intégration et de l’action sociale.
 
 Art. 8 *
 Autorisations relevant du droit du personnel
@@ -141,35 +149,34 @@ personnel est déléguée au secrétaire général ou à la secrétaire généra
 ce qui est du personnel du Secrétariat général, aux chefs et cheffes d’office
 pour ce qui est du personnel des offices, et à l’organe compétent des unités
 administratives assimilées selon leur règlement interne pour ce qui est de leur
-personnel:
+personnel: *
 a
 b*
-c
-d
-e*
-f
-g
-h
 
 autorisation de travailler en dehors des locaux de service (art. 8, al. 2
 OPers);
 …
-autorisation de conversion de la prime de fidélité en rémunération (art. 99,
-al. 1 OPers);
-autorisation d’utiliser des véhicules automobiles privés pour raisons de
-service (art. 113, al. 1 OPers);
-décision d’ordonner un service de garde (art. 84f, al. 1 OPers);
-décision d’ordonner des heures supplémentaires (art. 132 OPers);
-autorisation de congés payés de courte durée (art. 156 OPers);
-autorisation de congés non payés n’excédant pas un mois (art. 157, al. 1
-OPers).
 
 152.221.121.2
 
 4
 
-2
+c
 
+autorisation de conversion de la prime de fidélité en rémunération (art. 99,
+al. 1 OPers);
+d
+autorisation d’utiliser des véhicules automobiles privés pour raisons de
+service (art. 113, al. 1 OPers);
+e * décision d’ordonner un service de garde (art. 84f, al. 1 OPers);
+f
+décision d’ordonner des heures supplémentaires (art. 132 OPers);
+g
+autorisation de congés payés de courte durée (art. 156 OPers);
+h
+autorisation de congés non payés n’excédant pas un mois (art. 157, al. 1
+OPers).
+2
 L’autorisation de congés pour la participation à un cours de perfectionnement
 externe relève de la compétence
 a
@@ -181,7 +188,7 @@ du chef ou de la cheffe d’office pour les congés d’une durée maximale de
 10 jours ouvrés par cours (art. 175, al. 2, lit. a OPers),
 du secrétaire général ou de la secrétaire générale pour ce qui est du personnel du Secrétariat général et pour ce qui est du personnel des offices
 pour les congés de plus de 10 jours ouvrés par cours (art. 175, al. 2, lit. b
-et c O
+et c OPers),
 de l’organe compétent des unités administratives assimilées selon leur règlement interne pour ce qui est de leur personnel (art. 175, al. 2, lit. b et c
 OPers).
 
@@ -199,21 +206,25 @@ Secrétariat général et offices
 1
 Le secrétaire général ou la secrétaire générale ainsi que les chefs et cheffes
 d’office autorisent, sous réserve de l’alinéa 3, les crédits d’engagement suivants relevant de leurs domaines de compétence: *
-a * dépenses nouvelles uniques inférieures ou égales à 200 000 francs,
+a*
 b
-dépenses nouvelles périodiques inférieures ou égales à 50 000 francs,
 c
+
+dépenses nouvelles uniques inférieures ou égales à 200 000 francs,
+dépenses nouvelles périodiques inférieures ou égales à 50 000 francs,
 dépenses liées uniques inférieures ou égales à 500 000 francs,
-d
-dépenses liées périodiques inférieures ou égales à 100 000 francs.
-2
-Le secrétaire général ou la secrétaire générale ainsi que les chefs et cheffes
-d’office peuvent déléguer, dans le règlement interne de leur unité administrative, tout ou partie de cette compétence à leurs suppléants et suppléantes ainsi
-qu’aux responsables des secteurs et services qui leur sont subordonnés. *
 
 5
 
 152.221.121.2
+
+d
+
+dépenses liées périodiques inférieures ou égales à 100 000 francs.
+Le secrétaire général ou la secrétaire générale ainsi que les chefs et cheffes
+d’office peuvent déléguer, dans le règlement interne de leur unité administrative, tout ou partie de cette compétence à leurs suppléants et suppléantes ainsi
+qu’aux responsables des secteurs et services qui leur sont subordonnés. *
+2
 
 3
 
@@ -247,18 +258,64 @@ Art. 12–13 *
 
 …*
 
-4 Compétences en matière de signature
-Art. 14
-1
-La répartition des compétences en matière de signature est analogue à celle
-des compétences en matière de personnel et d'autorisation de dépenses.
-2
-
-En cas d'empêchement, la compétence revient au suppléant ou à la suppléante.
-
 152.221.121.2
 
 6
+
+4 Droits de signature *
+Art. 14
+
+Droits de signature dans les domaines du personnel et des dépenses *
+1
+La répartition des droits de signature est analogue à celle des compétences
+en matière de personnel et d'autorisation de dépenses. *
+2
+
+En cas d'empêchement, le droit de signature revient au suppléant ou à la suppléante. *
+Art. 14a *
+
+Droits de signature dans les procédures administratives
+1 Secrétariat général
+1
+En matière de justice administrative et pour les demandes en responsabilité
+de l’Etat, le droit de signature est délégué au chef ou à la cheffe du Service juridique ainsi qu’à son suppléant ou à sa suppléante pour les mémoires de réponse, les décisions de classement, les décisions incidentes susceptibles de
+recours ainsi que les décisions quant à l’assistance judiciaire gratuite, pour autant que cette question ne soit pas tranchée dans la décision au fond.
+2
+
+Le droit de signature revient aux collaborateurs et collaboratrices juridiques
+pour toutes les autres décisions d’instruction.
+Art. 14b * 2 Office de la santé
+1
+Si l’Office de la santé est désigné en tant qu’office compétent dans la législation spéciale, le droit de signature revient au chef ou à la cheffe de l’office ou,
+en cas d’empêchement, à son suppléant ou à sa suppléante.
+2
+
+Ce droit de signature peut être délégué aux unités administratives subordonnées concernées dans les domaines suivants:
+a
+
+l’octroi et le retrait des autorisations d’exercer la profession et des autorisations d’exploiter au sens de la législation sur la santé publique;
+b
+les mesures relevant du droit de la surveillance ordonnées dans le cadre
+de la surveillance des institutions et des professions de la santé.
+3
+L’office règle la délégation du droit de signature dans son règlement interne.
+Art. 14c * 3 Office de l'intégration et de l'action sociale
+1
+Si l’Office de l’intégration et de l’action sociale est désigné en tant qu’office
+compétent dans la législation spéciale, le droit de signature revient au chef ou
+à la cheffe de l’office ou, en cas d’empêchement, à son suppléant ou à sa suppléante.
+
+7
+
+152.221.121.2
+
+2
+
+Ce droit de signature peut être délégué aux unités administratives subordonnées concernées dans le domaine de l’octroi et du retrait d’autorisations aux
+crèches et des mesures prononcées à l’encontre de détenteurs et de détentrices d’autorisations.
+3
+
+L’office règle la délégation du droit de signature dans son règlement interne.
 
 5 Dispositions transitoires et dispositions finales
 Art. 15
@@ -276,6 +333,11 @@ La présente ordonnance entre en vigueur le 1er février 2001.
 Elle est publiée en application des articles 7 et 8 de la loi du 18 janvier 1993
 sur les publications officielles (LPO)1) (publication extraordinaire).
 
+T-1 Disposition transitoire de la modification du 02.07.2021 *
+Art. T1-1 *
+1
+L’article 14c, alinéa 2 ne s’applique qu’à compter du 1er janvier 2022.
+
 Berne, le 17 janvier 2001
 
 1)
@@ -285,9 +347,9 @@ RSB 103.1
 Le directeur de la santé publique
 et de la prévoyance sociale: Bhend
 
-7
-
 152.221.121.2
+
+8
 
 Tableau des modifications par date de décision
 Décision
@@ -338,8 +400,8 @@ Entrée en vigueur
 01.09.2003
 01.09.2003
 01.09.2003
-01.01.2005
 01.02.2005
+01.01.2005
 01.01.2005
 01.01.2005
 01.01.2005
@@ -508,10 +570,10 @@ abrogé
 16-072
 16-072
 
-152.221.121.2
+9
 Décision
 
-8
+152.221.121.2
 
 26.10.2016
 26.10.2016
@@ -540,6 +602,19 @@ Entrée en vigueur
 26.11.2019
 26.11.2019
 26.11.2019
+02.07.2021
+02.07.2021
+02.07.2021
+02.07.2021
+02.07.2021
+02.07.2021
+02.07.2021
+02.07.2021
+02.07.2021
+02.07.2021
+02.07.2021
+02.07.2021
+02.07.2021
 
 01.01.2020
 01.01.2020
@@ -551,6 +626,19 @@ Entrée en vigueur
 01.01.2020
 01.01.2020
 01.01.2020
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
 
 Elément
 
@@ -575,6 +663,19 @@ Art. 8 al. 1, e
 Art. 9
 Art. 9 al. 1
 Art. 10 al. 4
+Art. 1 al. 1a
+Art. 2 al. 1
+Art. 7 al. 1, c
+Art. 8 al. 1
+Titre 4
+Art. 14
+Art. 14 al. 1
+Art. 14 al. 2
+Art. 14a
+Art. 14b
+Art. 14c
+Titre T-1
+Art. T1-1
 
 modifié
 modifié
@@ -602,6 +703,19 @@ modifié
 titre modifié
 modifié
 modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
 
 19-083
 19-083
@@ -613,10 +727,23 @@ modifié
 19-083
 19-083
 19-083
-
-9
+21-058
+21-058
+21-058
+21-058
+21-058
+21-058
+21-058
+21-058
+21-058
+21-058
+21-058
+21-058
+21-058
 
 152.221.121.2
+
+10
 
 Tableau des modifications par disposition
 Elément
@@ -639,8 +766,10 @@ Titre de l'acte législatif
 Préambule
 Préambule
 Art. 1 al. 1
+Art. 1 al. 1a
 Titre 2.1
 Art. 2
+Art. 2 al. 1
 Art. 2 al. 1
 Art. 3
 Art. 3
@@ -667,13 +796,11 @@ Art. 7 al. 1, b
 Art. 7 al. 1, c
 Art. 7 al. 1, c
 Art. 7 al. 1, c
+Art. 7 al. 1, c
 Art. 8
 Art. 8
+Art. 8 al. 1
 Art. 8 al. 1, b
-Art. 8 al. 1, e
-Art. 9
-Art. 9
-Art. 9 al. 1
 
 première version
 modifié
@@ -684,9 +811,11 @@ modifié
 03.05.2006
 26.11.2019
 26.11.2019
+02.07.2021
 03.05.2006
 03.05.2006
 26.11.2019
+02.07.2021
 03.05.2006
 26.11.2019
 26.11.2019
@@ -712,20 +841,20 @@ modifié
 23.06.2003
 18.09.2015
 26.10.2016
+02.07.2021
 23.06.2003
 03.05.2006
+02.07.2021
 26.11.2019
-26.11.2019
-03.05.2006
-26.11.2019
-14.02.2005
 
 01.05.2006
 01.01.2020
 01.01.2020
+01.08.2021
 01.05.2006
 01.05.2006
 01.01.2020
+01.08.2021
 01.05.2006
 01.01.2020
 01.01.2020
@@ -751,59 +880,59 @@ modifié
 01.09.2003
 01.12.2015
 01.01.2017
+01.08.2021
 01.09.2003
 01.05.2006
+01.08.2021
 01.01.2020
-01.01.2020
-01.05.2006
-01.01.2020
-01.01.2005
 
 modifié
 modifié
 modifié
+introduit
 abrogé
 titre modifié
 modifié
-titre modifié
-titre modifié
 modifié
 titre modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
+titre modifié
 modifié
 titre modifié
 modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
 
 06-60
 19-083
 19-083
+21-058
 06-60
 06-60
 19-083
+21-058
 06-60
 19-083
 19-083
@@ -829,22 +958,24 @@ modifié
 03-67
 15-80
 16-072
+21-058
 03-67
 06-60
+21-058
 19-083
-19-083
-06-60
-19-083
-05-19
+
+11
 
 152.221.121.2
-
-10
 
 Elément
 
 Décision
 
+Art. 8 al. 1, e
+Art. 9
+Art. 9
+Art. 9 al. 1
 Art. 9 al. 1
 Art. 10
 Art. 10 al. 1
@@ -863,7 +994,20 @@ Art. 11 al. 1, a
 Art. 12
 Art. 12
 Art. 13
+Titre 4
+Art. 14
+Art. 14 al. 1
+Art. 14 al. 2
+Art. 14a
+Art. 14b
+Art. 14c
+Titre T-1
+Art. T1-1
 
+26.11.2019
+03.05.2006
+26.11.2019
+14.02.2005
 26.11.2019
 03.05.2006
 08.02.2008
@@ -882,8 +1026,21 @@ Art. 13
 14.02.2005
 03.05.2006
 14.02.2005
+02.07.2021
+02.07.2021
+02.07.2021
+02.07.2021
+02.07.2021
+02.07.2021
+02.07.2021
+02.07.2021
+02.07.2021
 
 Entrée en vigueur
+01.01.2020
+01.05.2006
+01.01.2020
+01.01.2005
 01.01.2020
 01.05.2006
 01.03.2001
@@ -902,11 +1059,24 @@ Entrée en vigueur
 01.01.2005
 01.05.2006
 01.01.2005
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
 
 Modification
 
 Référence ROB
 
+modifié
+modifié
+titre modifié
+modifié
 modifié
 modifié
 modifié
@@ -925,7 +1095,20 @@ modifié
 titre modifié
 abrogé
 abrogé
+modifié
+titre modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
 
+19-083
+06-60
+19-083
+05-19
 19-083
 06-60
 08-21
@@ -944,3 +1127,12 @@ abrogé
 05-19
 06-60
 05-19
+21-058
+21-058
+21-058
+21-058
+21-058
+21-058
+21-058
+21-058
+21-058
