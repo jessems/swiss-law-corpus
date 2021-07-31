@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "432"
 title: "Verordnung zum Gesetz über die Berufsbildung und die Weiterbildung"
 lang: "de"
-version: "2020-08-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/432/versions/3617/show_as_json"
+version: "2021-08-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/432/versions/3775/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10095"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Gesetz über die Berufsbildung und die Weiterbildung
 
-vom 06.06.2006 (Stand 01.08.2020)
+vom 06.06.2006 (Stand 01.08.2021)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -634,7 +634,7 @@ beschliesst:
 - a. die Kompetenzen, die ausserhalb üblicher Bildungsgänge durch berufliche oder ausserberufliche Praxiserfahrung erworben worden sind, zusammengestellt und dokumentiert sind (Selbstevaluation) und
 - b. \* diese Kompetenzen durch die zuständige Validierungsbehörde institutionell überprüft und anerkannt worden sind (Fremdevaluation).
 
-<sup>3</sup> Die Gesuchstellerinnen und Gesuchsteller haben sich an den Kosten des Validierungsverfahrens mit 750 Franken zu beteiligen. \*
+<sup>3</sup> Das Validierungsverfahren ist unentgeltlich. \*
 
 ###### § 69 Nachholbildung
 
@@ -642,7 +642,7 @@ beschliesst:
 
 <sup>2</sup> Sie prüft die Voraussetzungen, welche die Lernenden mitbringen, und legt die noch zu erbringenden Lernleistungen fest.
 
-<sup>3</sup> Wer in der Nachholbildung eine Berufsfachschule besucht, hat ein Schulgeld zu entrichten. Lernende mit Wohnsitz im Kanton Luzern, die eine ausserkantonale Berufsfachschule besuchen, leisten eine Kostenbeteiligung in der Höhe jenes Schulgeldes, welches sie beim Besuch eines entsprechenden Angebotes im Kanton Luzern entrichten würden. \*
+<sup>3</sup> Lernende, die für die Nachholbildung eine Berufsfachschule besuchen, haben kein Schulgeld zu entrichten. \*
 
 # 7 Beratungsangebote \*
 
@@ -803,9 +803,7 @@ Die Beiträge decken höchstens 50 Prozent der Kosten.
 
 # 10 Schlussbestimmungen
 
-###### § 87a \* Übergangsbestimmung der Änderung vom 19. September 2017
-
-<sup>1</sup> Für Lernende, welche die Nachholbildung vor dem 1. August 2018 an einer Berufsfachschule begonnen haben, gilt § 69 Absatz 3 in der Fassung vom 1. August 2017.
+###### § 87a \* …
 
 ###### § 88 Aufhebung von Erlassen
 
@@ -901,8 +899,10 @@ G 2006 116
 | § 67 Abs. 1 | 23.05.2017 | 01.08.2017 | geändert | G 2017-058 |
 | § 68 Abs. 2, b. | 19.06.2009 | 01.08.2009 | geändert | G 2009 189 |
 | § 68 Abs. 3 | 20.12.2016 | 01.08.2017 | eingefügt | G 2016-70 |
+| § 68 Abs. 3 | 18.05.2021 | 01.08.2021 | geändert | G 2021-036 |
 | § 69 Abs. 3 | 19.06.2009 | 01.08.2009 | geändert | G 2009 189 |
 | § 69 Abs. 3 | 19.09.2017 | 01.08.2018 | geändert | G 2017-095 |
+| § 69 Abs. 3 | 18.05.2021 | 01.08.2021 | geändert | G 2021-036 |
 | Titel 7 | 19.06.2009 | 01.08.2009 | geändert | G 2009 189 |
 | Titel 7.1 | 19.06.2009 | 01.08.2009 | eingefügt | G 2009 189 |
 | § 71 | 05.07.2013 | 01.01.2014 | geändert | G 2013 305 |
@@ -921,6 +921,7 @@ G 2006 116
 | § 84 Abs. 3 | 23.05.2017 | 01.08.2017 | geändert | G 2017-058 |
 | § 85 Abs. 1 | 05.06.2018 | 01.08.2018 | geändert | G 2018-037 |
 | § 87a | 19.09.2017 | 01.08.2018 | eingefügt | G 2017-095 |
+| § 87a | 18.05.2021 | 01.08.2021 | aufgehoben | G 2021-036 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -1021,6 +1022,9 @@ G 2006 116
 | 04.09.2018 | 01.10.2018 | § 73 Abs. 1 | geändert | G 2018-053 |
 | 04.09.2018 | 01.10.2018 | § 73 Abs. 2 | geändert | G 2018-053 |
 | 16.06.2020 | 01.08.2020 | § 83 Abs. 3 | geändert | G 2020-045 |
+| 18.05.2021 | 01.08.2021 | § 68 Abs. 3 | geändert | G 2021-036 |
+| 18.05.2021 | 01.08.2021 | § 69 Abs. 3 | geändert | G 2021-036 |
+| 18.05.2021 | 01.08.2021 | § 87a | aufgehoben | G 2021-036 |
 
 [^1]: SRL Nr. 430
 [^2]: SR 412.10. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
