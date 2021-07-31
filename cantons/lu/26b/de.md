@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "26b"
 title: "Verordnung über die Informatiksicherheit und über die Nutzung von Informatikmitteln"
 lang: "de"
-version: "2020-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/26b/versions/3527/show_as_json"
+version: "2021-08-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/26b/versions/3774/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11763"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Informatiksicherheit und über die Nutzung von Informati
 
 (Informatiksicherheitsverordnung)
 
-vom 22.11.2016 (Stand 01.01.2020)
+vom 22.11.2016 (Stand 01.08.2021)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -39,13 +39,15 @@ beschliesst:
 
 <sup>2</sup> Sie gilt jedoch auch für die gemäss Absatz 1 ausgenommenen sowie für weitere Stellen, Körperschaften, Organe und Anwenderinnen und Anwender, soweit diese Informatikmittel des Kantons Luzern benutzen.
 
-<sup>3</sup> Soweit diese Verordnung nichts anderes bestimmt, gelten für die Lernenden der kantonalen Schulen sinngemäss dieselben Vorschriften wie für die übrigen Anwenderinnen und Anwender.
+<sup>3</sup> Soweit diese Verordnung nichts anderes bestimmt, gelten für die Lernenden der kantonalen Schulen sinngemäss dieselben Vorschriften wie für die übrigen Anwenderinnen und Anwender. Falls Lernenden kantonale Geräte mit erweiterten Benutzerrechten zur Verfügung gestellt werden, gelten für diese Geräte die Bestimmungen für nichtkantonale Geräte. \*
+
+<sup>4</sup> Soweit die in den Absätzen 1–3 genannten Stellen, Körperschaften, Organe und Anwenderinnen und Anwender zur Bearbeitung von Informationen des Kantons Luzern nichtkantonale Geräte nutzen, finden für diese Geräte die §§ 4, 7, 8 Absätze 1 und 2, 9–16, 18, 20, 24 Absatz 3 und 26 keine Anwendung. \*
 
 ###### § 3 Begriffe
 
 <sup>1</sup> Informationen im Sinn dieser Verordnung sind Sach- und Personendaten.
 
-<sup>2</sup> Der Begriff der Informatikmittel richtet sich nach dem Informatikgesetz vom 7. März 2005[^4]. Informatikmittel sind Geräte, Einrichtungen und Dienste, wie insbesondere Computersysteme, Computerprogramme, Kommunikationsdienste, die der elektronischen Erfassung, Verarbeitung, Speicherung, Übermittlung, Auswertung, Archivierung oder Vernichtung von Informationen dienen. Falls damit Informationen des Kantons Luzern bearbeitet werden, fallen mit Ausnahme der §§ 4, 7, 8 Absätze 1 und 2, 9-16, 18, 20, 24 Absatz 3 und 26 auch nichtkantonale Geräte darunter.
+<sup>2</sup> Der Begriff der Informatikmittel richtet sich nach dem Informatikgesetz vom 7. März 2005[^4]. Informatikmittel sind Geräte, Einrichtungen und Dienste, wie insbesondere Computersysteme, Computerprogramme, Kommunikationsdienste, die der elektronischen Erfassung, Verarbeitung, Speicherung, Übermittlung, Auswertung, Archivierung oder Vernichtung von Informationen dienen. \*
 
 <sup>3</sup> Die Begriffe der Personendaten und der Organe richten sich nach dem Gesetz über den Schutz von Personendaten (Datenschutzgesetz) vom 2. Juli 1990[^5].
 
@@ -390,6 +392,9 @@ G 2016-54
 |---|---|---|---|---|
 | Erlass | 22.11.2016 | 01.01.2017 | Erstfassung | G 2016-54 |
 | § 2 Abs. 1 | 20.11.2018 | 01.01.2019 | geändert | G 2018-072 |
+| § 2 Abs. 3 | 02.03.2021 | 01.08.2021 | geändert | G 2021-013 |
+| § 2 Abs. 4 | 02.03.2021 | 01.08.2021 | eingefügt | G 2021-013 |
+| § 3 Abs. 2 | 02.03.2021 | 01.08.2021 | geändert | G 2021-013 |
 | § 35 Abs. 2 | 10.12.2019 | 01.01.2020 | geändert | G 2019-075 |
 
 # Änderungstabelle - nach Beschlussdatum
@@ -399,6 +404,9 @@ G 2016-54
 | 22.11.2016 | 01.01.2017 | Erlass | Erstfassung | G 2016-54 |
 | 20.11.2018 | 01.01.2019 | § 2 Abs. 1 | geändert | G 2018-072 |
 | 10.12.2019 | 01.01.2020 | § 35 Abs. 2 | geändert | G 2019-075 |
+| 02.03.2021 | 01.08.2021 | § 2 Abs. 3 | geändert | G 2021-013 |
+| 02.03.2021 | 01.08.2021 | § 2 Abs. 4 | eingefügt | G 2021-013 |
+| 02.03.2021 | 01.08.2021 | § 3 Abs. 2 | geändert | G 2021-013 |
 
 [^1]: SRL Nr. 26
 [^2]: SRL Nr. 38
