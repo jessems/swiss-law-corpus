@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "400.100"
 title: "Reglement über die Gewährung von diversen Beiträgen aufgrund des Gesetzes über das öffentliche Unterrichtswesen"
 lang: "fr"
-version: "2015-08-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/400.100/versions/1224/show_as_json"
+version: "2021-08-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/400.100/versions/2951/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18849"
 format: "lexwork"
 ---
@@ -13,17 +13,13 @@ format: "lexwork"
 
 Règlement<br>concernant l'octroi de subventions diverses en vertu de la loi sur l'instruction publique
 
-du 13.01.1988 (état 01.08.2015)
+du 13.01.1988 (état 01.08.2021)
 
 Le Conseil d'Etat du canton du Valais
 
-vu les articles 120, 120a, 120b et 130 de la loi du 16 mai 1986 introduisant les dispositions d'organisation du cycle d'orientation dans la loi sur l'instruction publique du 4 juillet 1962;
+vu les articles 12, 115 alinéa 2, 120 alinéa 2 lettres a et e et 120 alinéa 3 de la loi sur l'instruction publique du 4 juillet 1962 (LIP);
 
-vu l'article 38 du décret sur l'enseignement spécialisé du 25 juin 1986;
-
-vu la loi sur les mesures en faveur des handicapés du 12 mai 1978;
-
-sur la proposition du Département de l'instruction publique,
+sur la proposition du département en charge de la formation, \*
 
 arrête:
 
@@ -39,7 +35,7 @@ arrête:
 
 ###### Art. 3 Requête
 
-<sup>1</sup> Toute demande de subvention doit être dûment motivée et présentée au Département de l'instruction publique (ci-après: Département) avant l'exécution des mesures projetées et accompagnée des pièces justificatives nécessaires.
+<sup>1</sup> Toute demande de subvention doit être dûment motivée et présentée au Département en charge de la formation (ci-après: Département) avant l'exécution des mesures projetées et accompagnée des pièces justificatives nécessaires. \*
 
 ###### Art. 4 Dépenses admises - Pièces justificatives
 
@@ -278,14 +274,18 @@ RCV RO/AGS 1988 f 209 | d 213
 | 21.12.2011 | 01.01.2012 | Art. 44 | abrogé | BO/Abl. 1/2012, 52/2011 |
 | 21.12.2011 | 01.01.2012 | Art. 46 | révisé totalement | BO/Abl. 1/2012, 52/2011 |
 | 16.03.2016 | 01.08.2015 | Art. 10 al. 1 | modifié | BO/Abl. 13/2016, 8/2015 |
+| 01.09.2021 | 01.08.2021 | Préambule | modifié | RO/AGS 2021-113 |
+| 01.09.2021 | 01.08.2021 | Art. 3 al. 1 | modifié | RO/AGS 2021-113 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 13.01.1988 | 01.01.1988 | première version | RO/AGS 1988 f 209 \| d 213 |
+| Préambule | 01.09.2021 | 01.08.2021 | modifié | RO/AGS 2021-113 |
 | Art. 1 al. 1 | 21.12.2011 | 01.01.2012 | modifié | BO/Abl. 1/2012, 52/2011 |
 | Art. 2 | 21.12.2011 | 01.01.2012 | révisé totalement | BO/Abl. 1/2012, 52/2011 |
+| Art. 3 al. 1 | 01.09.2021 | 01.08.2021 | modifié | RO/AGS 2021-113 |
 | Art. 5 | 21.12.2011 | 01.01.2012 | révisé totalement | BO/Abl. 1/2012, 52/2011 |
 | Titre 2 | 21.12.2011 | 01.01.2012 | modifié | BO/Abl. 1/2012, 52/2011 |
 | Art. 7 | 21.12.2011 | 01.01.2012 | révisé totalement | BO/Abl. 1/2012, 52/2011 |

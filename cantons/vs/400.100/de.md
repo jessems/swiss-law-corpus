@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "400.100"
 title: "Reglement über die Gewährung von diversen Beiträgen aufgrund des Gesetzes über das öffentliche Unterrichtswesen"
 lang: "de"
-version: "2015-08-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/400.100/versions/1224/show_as_json"
+version: "2021-08-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/400.100/versions/2951/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18849"
 format: "lexwork"
 ---
@@ -13,17 +13,13 @@ format: "lexwork"
 
 Reglement<br>über die Gewährung von diversen Beiträgen aufgrund des Gesetzes über das öffentliche Unterrichtswesen
 
-vom 13.01.1988 (Stand 01.08.2015)
+vom 13.01.1988 (Stand 01.08.2021)
 
 Der Staatsrat des Kantons Wallis
 
-eingesehen die Artikel 120, 120a, 120b und 130 des Gesetzes vom 16. Mai 1986 zur Einfügung von Organisationsbestimmungen über die Orientierungsschule in das Gesetz über das öffentliche Unterrichtswesen vom 4. Juli 1962;
+eingesehen die Artikel 12, 115 Absatz 2, 120 Absatz 2 Buchstaben a und e und 120 Absatz 3 des Gesetzes über das öffentliche Unterrichtswesen vom 4. Juli 1962 (GUW);
 
-eingesehen den Artikel 38 des Dekretes über die Hilfs- und Sonderschulen vom 25. Juni 1986;
-
-eingesehen das Gesetz über die Massnahmen zugunsten der Behinderten vom 12. Mai 1978;
-
-auf Antrag des Erziehungsdepartementes,
+auf Antrag des für die Bildung zuständigen Departements, \*
 
 beschliesst:
 
@@ -39,7 +35,7 @@ beschliesst:
 
 ###### Art. 3 Gesuch
 
-<sup>1</sup> Jedes Beitragsgesuch muss ausreichend begründet sein und dem Erziehungsdepartement (nachfolgend: Departement) vor der Ausführung der geplanten Massnahmen mit den notwendigen Unterlagen eingereicht werden.
+<sup>1</sup> Jedes Beitragsgesuch muss ausreichend begründet sein und dem für die Bildung zuständigen Departement (nachfolgend: Departement) vor der Ausführung der geplanten Massnahmen mit den notwendigen Unterlagen eingereicht werden. \*
 
 ###### Art. 4 Genehmigte Aufwendungen - Belege
 
@@ -278,14 +274,18 @@ CSW RO/AGS 1988 f 209 | d 213
 | 21.12.2011 | 01.01.2012 | Art. 44 | aufgehoben | BO/Abl. 1/2012, 52/2011 |
 | 21.12.2011 | 01.01.2012 | Art. 46 | totalrevidiert | BO/Abl. 1/2012, 52/2011 |
 | 16.03.2016 | 01.08.2015 | Art. 10 Abs. 1 | geändert | BO/Abl. 13/2016, 8/2015 |
+| 01.09.2021 | 01.08.2021 | Ingress | geändert | RO/AGS 2021-113 |
+| 01.09.2021 | 01.08.2021 | Art. 3 Abs. 1 | geändert | RO/AGS 2021-113 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 13.01.1988 | 01.01.1988 | Erstfassung | RO/AGS 1988 f 209 \| d 213 |
+| Ingress | 01.09.2021 | 01.08.2021 | geändert | RO/AGS 2021-113 |
 | Art. 1 Abs. 1 | 21.12.2011 | 01.01.2012 | geändert | BO/Abl. 1/2012, 52/2011 |
 | Art. 2 | 21.12.2011 | 01.01.2012 | totalrevidiert | BO/Abl. 1/2012, 52/2011 |
+| Art. 3 Abs. 1 | 01.09.2021 | 01.08.2021 | geändert | RO/AGS 2021-113 |
 | Art. 5 | 21.12.2011 | 01.01.2012 | totalrevidiert | BO/Abl. 1/2012, 52/2011 |
 | Titel 2 | 21.12.2011 | 01.01.2012 | geändert | BO/Abl. 1/2012, 52/2011 |
 | Art. 7 | 21.12.2011 | 01.01.2012 | totalrevidiert | BO/Abl. 1/2012, 52/2011 |
