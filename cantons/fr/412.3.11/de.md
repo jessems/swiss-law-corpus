@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.3.11"
 title: "Reglement über die Vollzeit-Handelsmittelschule"
 lang: "de"
-version: "2016-08-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.3.11/versions/5172/show_as_json"
+version: "2021-08-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.3.11/versions/6843/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4603"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über die Vollzeit-Handelsmittelschule
 
 (VHR)
 
-vom 21.06.2016 (Fassung in Kraft getreten am 01.08.2016)
+vom 21.06.2016 (Fassung in Kraft getreten am 01.08.2021)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -300,25 +300,9 @@ beschliesst:
 
 <sup>1</sup> Die Mitglieder der Prüfungskommission sind bei allem, was die Prüfungen betrifft, insbesondere bei den Prüfungsfragen, bei den Verhandlungen der Prüfungskommission und bei den Zwischenresultaten der Kandidatinnen und Kandidaten, an die Schweigepflicht gebunden.
 
-###### Art. 36 Kantonale Prüfungskommission der Sekundarstufe 2 – Zusammensetzung
+###### Art. 36 …
 
-<sup>1</sup> Der kantonalen Prüfungskommission der Sekundarstufe 2 (die kantonale Kommission) gehören folgende Personen an:
-
-- a) die Rektorinnen und Rektoren und die Direktorinnen und Direktoren aller Schulen der Sekundarstufe 2;
-- b) die Präsidentinnen und Präsidenten und die Sekretärinnen und Sekretäre der Prüfungskommissionen der einzelnen Schulen;
-- c) die Person, die den Kanton Freiburg in der Schweizerischen Maturitätskommission vertritt;
-- d) eine Person als Vertretung der Direktion, welche die kantonale Kommission präsidiert.
-
-###### Art. 37 Kantonale Prüfungskommission der Sekundarstufe 2 – Befugnisse
-
-<sup>1</sup> Die kantonale Kommission hat folgende Befugnisse:
-
-- a) Sie kontrolliert die Anwendung des Reglements in den Handelsmittelschulen.
-- b) Sie bestimmt, welche Nachschlagewerke und Hilfsmittel bei den schriftlichen Prüfungen erlaubt sind, wobei sie die Vorschriften des Bundes im Bereich der Berufsbildung berücksichtigt.
-- c) Sie vergewissert sich, dass die Prüfungsanforderungen in den Schulen gleichwertig sind.
-- d) Sie legt die Daten der ordentlichen Prüfungssession fest.
-- e) Sie setzt die Dauer des Vorbereitungsurlaubs für die Kandidatinnen und Kandidaten fest.
-- f) Sie beantragt der Direktion allfällige Änderungen des vorliegenden Reglements.
+###### Art. 37 …
 
 ###### Art. 38 Ordentliche Prüfungssession – Bekanntmachung
 
@@ -658,9 +642,13 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 21.06.2016 | Erlass | Grunderlass | 01.08.2016 | 2016_086 |
+| 26.05.2021 | Art. 36 | aufgehoben | 01.08.2021 | 2021_056 |
+| 26.05.2021 | Art. 37 | aufgehoben | 01.08.2021 | 2021_056 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 21.06.2016 | 01.08.2016 | 2016_086 |
+| Art. 36 | aufgehoben | 26.05.2021 | 01.08.2021 | 2021_056 |
+| Art. 37 | aufgehoben | 26.05.2021 | 01.08.2021 | 2021_056 |

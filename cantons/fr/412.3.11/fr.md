@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.3.11"
 title: "Reglement über die Vollzeit-Handelsmittelschule"
 lang: "fr"
-version: "2016-08-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.3.11/versions/5172/show_as_json"
+version: "2021-08-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.3.11/versions/6843/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4603"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement sur l'école de commerce à plein temps
 
 (RECPT)
 
-du 21.06.2016 (version entrée en vigueur le 01.08.2016)
+du 21.06.2016 (version entrée en vigueur le 01.08.2021)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -300,25 +300,9 @@ Arrête:
 
 <sup>1</sup> Les membres du jury sont tenus de garder le secret sur tout ce qui concerne les examens, notamment les questions des épreuves, les délibérations du jury et les résultats intermédiaires des personnes candidates.
 
-###### Art. 36 Commission cantonale des examens de l'enseignement secondaire du deuxième degré – Composition
+###### Art. 36 …
 
-<sup>1</sup> La Commission cantonale des examens de l'enseignement secondaire du deuxième degré (ci-après: la Commission cantonale) est composée:
-
-- a) des recteurs/directeurs ou rectrices/directrices de chaque école de l'enseignement secondaire du deuxième degré;
-- b) des présidents ou présidentes et des secrétaires des jurys de chaque école;
-- c) du représentant fribourgeois ou de la représentante fribourgeoise à la Commission suisse de maturité;
-- d) d'une personne représentant la Direction, qui préside la Commission cantonale.
-
-###### Art. 37 Commission cantonale des examens de l'enseignement secondaire du deuxième degré – Compétences
-
-<sup>1</sup> La Commission cantonale:
-
-- a) contrôle l'application du règlement dans les écoles de commerce;
-- b) détermine les ouvrages auxiliaires et les instruments de travail autorisés pour les épreuves écrites, dans le respect des prescriptions fédérales en matière de formation professionnelle;
-- c) s'assure, au sujet des examens, de l'équivalence des exigences dans les écoles;
-- d) fixe les dates de la session ordinaire;
-- e) fixe la durée des congés accordés aux personnes candidates pour leur préparation;
-- f) propose à la Direction les changements à apporter au règlement.
+###### Art. 37 …
 
 ###### Art. 38 Session ordinaire – Publication
 
@@ -658,9 +642,13 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 21.06.2016 | Acte | acte de base | 01.08.2016 | 2016_086 |
+| 26.05.2021 | Art. 36 | abrogé | 01.08.2021 | 2021_056 |
+| 26.05.2021 | Art. 37 | abrogé | 01.08.2021 | 2021_056 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 21.06.2016 | 01.08.2016 | 2016_086 |
+| Art. 36 | abrogé | 26.05.2021 | 01.08.2021 | 2021_056 |
+| Art. 37 | abrogé | 26.05.2021 | 01.08.2021 | 2021_056 |
