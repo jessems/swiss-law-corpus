@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "411.2"
 title: "Gesetz über die Orientierungsschule"
 lang: "de"
-version: "2016-12-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/411.2/versions/1726/show_as_json"
+version: "2021-08-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/411.2/versions/2945/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18773"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Orientierungsschule
 
 (GOS)
 
-vom 10.09.2009 (Stand 01.12.2016)
+vom 10.09.2009 (Stand 01.08.2021)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -538,9 +538,11 @@ Andernfalls sind für ihn grundsätzlich Hilfs- und Sonderschulmassnahmen vorges
 
 ###### Art. 64 Ausflüge - Veranstaltungen
 
-<sup>1</sup> Alle Schüler sind verpflichtet, an Ausflügen und Veranstaltungen teilzunehmen, die von der Schule organisiert werden. Die Eltern können aus stichhaltigen Gründen einen Dispens verlangen.
+<sup>1</sup> Die von der Schule während der Schulzeit organisierten Ausflüge und Veranstaltungen sind obligatorisch und unentgeltlich. Nur die Verpflegungskosten können den Eltern in Rechnung gestellt werden. \*
 
-<sup>2</sup> Für eine Reise, die länger als einen Tag dauert, ist das vorherige Einverständnis der Eltern erforderlich. Der Schuldirektor wacht darüber, dass diese Tätigkeiten für die Eltern nicht zu übermässigen Ausgaben führen.
+<sup>1<sup>bis</sup></sup> Die Eltern können aus stichhaltigen Gründen einen Dispens verlangen. \*
+
+<sup>2</sup> Für eine Reise, die länger als einen Tag dauert, ist das vorherige Einverständnis der Eltern erforderlich. \*
 
 <sup>3</sup> Dispensierte Schüler müssen in jedem Fall die Schule besuchen, wo für sie schulische oder ausserschulische Tätigkeiten geplant werden müssen.
 
@@ -642,6 +644,9 @@ CSW BO/Abl. 39/2009, 37/2010
 | 15.11.2013 | 01.08.2015 | Art. 71a | eingefügt | BO/Abl. 51/2013, 8/2015 |
 | 12.05.2016 | 01.12.2016 | Art. 44 Abs. 1, c) | geändert | BO/Abl. 24/2016, 42/2016 |
 | 12.05.2016 | 01.12.2016 | Art. 51 Abs. 1, b) | geändert | BO/Abl. 24/2016, 42/2016 |
+| 10.09.2020 | 01.08.2021 | Art. 64 Abs. 1 | geändert | RO/AGS 2021-111, 2021-112 |
+| 10.09.2020 | 01.08.2021 | Art. 64 Abs. 1<sup>bis</sup> | eingefügt | RO/AGS 2021-111, 2021-112 |
+| 10.09.2020 | 01.08.2021 | Art. 64 Abs. 2 | geändert | RO/AGS 2021-111, 2021-112 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -663,4 +668,7 @@ CSW BO/Abl. 39/2009, 37/2010
 | Art. 51 Abs. 1, b) | 12.05.2016 | 01.12.2016 | geändert | BO/Abl. 24/2016, 42/2016 |
 | Art. 57 Abs. 1 | 15.11.2013 | 01.08.2015 | geändert | BO/Abl. 51/2013, 8/2015 |
 | Art. 62 Abs. 1 | 15.11.2013 | 01.08.2015 | geändert | BO/Abl. 51/2013, 8/2015 |
+| Art. 64 Abs. 1 | 10.09.2020 | 01.08.2021 | geändert | RO/AGS 2021-111, 2021-112 |
+| Art. 64 Abs. 1<sup>bis</sup> | 10.09.2020 | 01.08.2021 | eingefügt | RO/AGS 2021-111, 2021-112 |
+| Art. 64 Abs. 2 | 10.09.2020 | 01.08.2021 | geändert | RO/AGS 2021-111, 2021-112 |
 | Art. 71a | 15.11.2013 | 01.08.2015 | eingefügt | BO/Abl. 51/2013, 8/2015 |
