@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "440.900"
 title: "Ordnung für die Nutzung der universitären Räumlichkeiten im öffentlichen Bereich"
 lang: "de"
-version: "2003-06-22"
-source: "https://www.lexfind.ch/tolv/186425/de"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/208065/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4205"
 format: "pdf"
 ---
@@ -15,10 +15,11 @@ Nutzung von universitären Räumlichkeiten: Ordnung
 
 Ordnung für die Nutzung der universitären Räumlichkeiten im öffentlichen
 Bereich
-Vom 13. Februar 2003 (Stand 22. Juni 2003)
-Der Universitätsrat der Universität Basel
-erlässt gestützt auf § 9 Ziff. 8 des Universitätsgesetzes vom 8. November 1995 1) sowie auf § 28
-Abs. 3 in Verbindung mit § 9 lit. m des Universitätsstatuts vom 6. März 1996 2) folgende Ordnung:
+Vom 13. Februar 2003 (Stand 1. August 2021)
+Der Universitätsrat der Universität Basel,
+gestützt auf § 9 Abs. 2 lit. i des Statuts der Universität Basel (Universitätsstatut) vom
+3. Mai 2012 1), 2)
+beschliesst:
 § 1
 
 Geltungsbereich
@@ -68,32 +69,33 @@ Die Bewilligung kann mit Auflagen verbunden oder von der Erfüllung von besonder
 abhängig gemacht werden.
 1
 
-§ 5
-
-Bewilligungserteilung
-
-Anträge für die Nutzung gemäss § 2 und § 3 sind auf einem besonderen Formular spätestens zehn
-Tage vor Beginn der Veranstaltung bei der Verwaltungsdirektion bzw. bei der Leitung der universitären Gliederungseinheit, an welche die Zuständigkeit delegiert wurde, einzureichen.
-2
-Die Antragstellenden werden gemäss nachfolgender Prioritätsliste berücksichtigt:
-1
-
 1)
 2)
 
-Dieses Gesetz ist aufgehoben.
-Dieses Statut ist aufgehoben. Massgebend ist jetzt das Universitätsstatut vom 3. 5. 2012 (SG 440.110).
+SG 440.110
+Fassung vom 14. Juni 2021, in Kraft seit 1. August 2021 (KB 19.06.2021)
 
 1
 
 Nutzung von universitären Räumlichkeiten: Ordnung
 
+§ 5
+
 440.900
 
+Bewilligungserteilung
+
+Anträge für die Nutzung gemäss § 2 und § 3 sind auf einem besonderen Formular spätestens zehn
+Tage vor Beginn der Veranstaltung bei der Direktion Infrastruktur und Betrieb bzw. bei der Leitung
+der universitären Gliederungseinheit, an welche die Zuständigkeit delegiert wurde, einzureichen. 3)
+2
+Die Antragstellenden werden gemäss nachfolgender Prioritätsliste berücksichtigt:
 – Antragstellerinnen und Antragsteller gemäss § 2 Abs. 2 und 3
 – Institutionen zu Gunsten der Universität und universitäre Vereine
 – ausseruniversitäre wissenschaftliche Vereine und Gesellschaften
 – übrige Interessierte
+1
+
 § 6
 
 Haftung
@@ -112,7 +114,9 @@ Die Benutzung der Räumlichkeiten ist grundsätzlich an folgende Bedingungen gek
 a)
 In den Räumlichkeiten, die für Lehrveranstaltungen benützt werden, darf weder geraucht
 noch konsumiert werden. Die Bewilligung kann Ausnahmen gewähren.
-b) Die Räumlichkeiten können im Rahmen der offiziellen Öffnungszeiten benutzt werden. Ausnahmen können nach Rücksprache mit den für den Betrieb Verantwortlichen bewilligt werden.
+b)
+Die Räumlichkeiten können im Rahmen der offiziellen Öffnungszeiten benutzt werden.
+Ausnahmen können nach Rücksprache mit den für den Betrieb Verantwortlichen bewilligt werden.
 
 § 8
 
@@ -144,26 +148,38 @@ Dritte erbracht werden, richten sich nach der Art der Dienstleistung wie
 – Reinigungsdienste sowie
 – weitere Dienste, die im Rahmen von Veranstaltungen durch die Universität erbracht werden.
 4
-Die Raummiete und Aufwendungen für Dienstleistungen werden durch die Verwaltungsdirektion
-nach folgendem Berechnungsschlüssel festgelegt:
+Die Raummiete und Aufwendungen für Dienstleistungen werden durch die Direktion Infrastruktur
+und Betrieb nach folgendem Berechnungsschlüssel festgelegt:
 – die kalkulatorische Raummiete der jeweiligen Liegenschaft unter Berücksichtigung der zur Verfügung stehenden Infrastruktur
 – die Selbstkosten der erbrachten Dienstleistungen
-– ein Overhead von 25% auf Raummiete und Dienstleistungen
+– ein Overhead von 25 % auf Raummiete und Dienstleistungen 4)
 1
 2
+
+3)
+4)
+
+Fassung vom 14. Juni 2021, in Kraft seit 1. August 2021 (KB 19.06.2021)
+Fassung vom 14. Juni 2021, in Kraft seit 1. August 2021 (KB 19.06.2021)
+
+2
+
+Nutzung von universitären Räumlichkeiten: Ordnung
 
 § 10
 
+440.900
+
 Schlussbestimmungen
 
-Diese Ordnung ist zu publizieren. Sie wird sofort wirksam. 3)
-2
-Sie ersetzt die Ordnung für die Benützung von Universitätslokalitäten vom 25. November 1981 sowie die Verordnung betreffend die Gebühren für die Benützung von Universitätslokalitäten vom 12.
-Januar 1982.
+Diese Ordnung ist zu publizieren. Sie wird sofort wirksam. 5)
+Sie ersetzt die Ordnung für die Benützung von Universitätslokalitäten vom 25. November 1981 sowie die Verordnung betreffend die Gebühren für die Benützung von Universitätslokalitäten vom
+12. Januar 1982.
 1
+2
 
-3)
+5)
 
 Wirksam seit 22. 6. 2003.
 
-2
+3
