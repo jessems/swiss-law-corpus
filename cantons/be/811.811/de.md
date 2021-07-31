@@ -3,148 +3,94 @@ jurisdiction: "BE"
 number: "811.811"
 title: "Verordnung über das Bestattungswesen"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/132698/de"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/253812/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23640"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Verordnung über das Bestattungswesen (Bestattungsverordnung, BestV)
 
-811.811
-
-Verordnung
-über das Bestattungswesen (Bestattungsverordnung, BestV)
-vom 27.10.2010 (Stand 01.01.2011)
+vom 27.10.2010 (Stand 01.08.2021)
 
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 5 Absatz 2 Buchstabe f des Gesundheitsgesetzes vom 2.
-Dezember 1984 (GesG1)),
+
+gestützt auf Artikel 5 Absatz 2 Buchstabe f des Gesundheitsgesetzes vom 2. Dezember 1984 (GesG[^1]),
+
 auf Antrag der Gesundheits- und Fürsorgedirektion,
+
 beschliesst:
-Art. 1
-Gegenstand
-1
-Diese Verordnung regelt die gesundheitspolizeilichen Anforderungen, die bei
-Bestattungen im Kanton Bern zu beachten sind.
-2
 
-Vorbehalten bleiben die epidemienrechtlichen Vorschriften des Bundes.
+###### Art. 1 Gegenstand
 
-Art. 2
-Friedhöfe
-1
-Friedhöfe dürfen die öffentliche Gesundheit und die Umwelt nicht gefährden.
-2
+<sup>1</sup> Diese Verordnung regelt die gesundheitspolizeilichen Anforderungen, die bei Bestattungen im Kanton Bern zu beachten sind.
 
-Sie sind in einem Gelände anzulegen, dessen Bodenbeschaffenheit die Verwesung nicht behindert.
-Art. 3
-Bestattungsarten
-1
-Bestattungsarten sind die Erdbestattung und die Feuerbestattung.
-2
+<sup>2</sup> Vorbehalten bleiben die epidemienrechtlichen Vorschriften des Bundes.
 
-Die Beisetzung der Leiche oder der Asche der verstorbenen Person hat in
-umweltverträglichem Sarg- oder Urnenmaterial, das die Verwesung und den
-Abbau möglichst wenig behindert, zu erfolgen.
-Art. 4
-Bestattungszeitpunkt
-1
-Eine Leiche darf frühestens 48 Stunden nach Todeseintritt bestattet werden.
-2
+###### Art. 2 Friedhöfe
 
-Bei Vorliegen besonderer Umstände kann das Kantonsarztamt (KAZA) Ausnahmen bewilligen.
-Art. 5
-Bestattungsort
-1
-Erdbestattungen dürfen nur auf Friedhöfen erfolgen.
-1)
+<sup>1</sup> Friedhöfe dürfen die öffentliche Gesundheit und die Umwelt nicht gefährden.
 
-BSG 811.01
-* Änderungstabellen am Schluss des Erlasses
-10-97
+<sup>2</sup> Sie sind in einem Gelände anzulegen, dessen Bodenbeschaffenheit die Verwesung nicht behindert.
 
-811.811
+###### Art. 3 Bestattungsarten
 
-2
+<sup>1</sup> Bestattungsarten sind die Erdbestattung und die Feuerbestattung.
 
-2
+<sup>2</sup> Die Beisetzung der Leiche oder der Asche der verstorbenen Person hat in umweltverträglichem Sarg- oder Urnenmaterial, das die Verwesung und den Abbau möglichst wenig behindert, zu erfolgen.
 
-Unter Vorbehalt der bau- und umweltrechtlichen Vorschriften sind Beisetzungen von Urnen oder offener Asche ausserhalb von Friedhöfen zulässig.
-Art. 6
-Erdbestattungsgräber
-1
-Die Mindesttiefe für Erdbestattungsgräber beträgt
-a
-b
+###### Art. 4 Bestattungszeitpunkt
 
-bei Erwachsenen und Kindern über 12 Jahre 1,5 Meter,
-bei Kindern bis 12 Jahre 1,0 Meter.
-2
-Die Grabesruhe dauert mindestens 20 Jahre.
-Art. 7
-Exhumierung
-1
-Die Exhumierung einer Leiche ist nur mit Bewilligung des KAZA erlaubt.
-2
+<sup>1</sup> Eine Leiche darf frühestens 48 Stunden nach Todeseintritt bestattet werden.
 
-Vorbehalten bleiben Anordnungen der Strafbehörden.
+<sup>2</sup> Bei Vorliegen besonderer Umstände kann das Gesundheitsamt Ausnahmen bewilligen. \*
 
-Art. 8
-Änderung eines Erlasses
-1
-Die Verordnung vom 22. Mai 1979 über den Vollzug der eidgenössischen Epidemien- und Tuberkulosegesetzgebung1)) wird wie folgt geändert:
-Art. 9
-Inkrafttreten
-1
-Diese Verordnung tritt am 1. Januar 2011 in Kraft.
+###### Art. 5 Bestattungsort
 
-Bern, 27. Oktober 2010
+<sup>1</sup> Erdbestattungen dürfen nur auf Friedhöfen erfolgen.
 
-1)
+<sup>2</sup> Unter Vorbehalt der bau- und umweltrechtlichen Vorschriften sind Beisetzungen von Urnen oder offener Asche ausserhalb von Friedhöfen zulässig.
 
-BSG 815.122
+###### Art. 6 Erdbestattungsgräber
 
-Im Namen des Regierungsrates
-Der Präsident: Perrenoud
-Der Staatsschreiber: Nuspliger
+<sup>1</sup> Die Mindesttiefe für Erdbestattungsgräber beträgt
 
-3
+- a bei Erwachsenen und Kindern über 12 Jahre 1,5 Meter,
+- b bei Kindern bis 12 Jahre 1,0 Meter.
 
-811.811
+<sup>2</sup> Die Grabesruhe dauert mindestens 20 Jahre.
+
+###### Art. 7 Exhumierung
+
+<sup>1</sup> Die Exhumierung einer Leiche ist nur mit Bewilligung des Gesundheitsamts erlaubt. \*
+
+<sup>2</sup> Vorbehalten bleiben Anordnungen der Strafbehörden.
+
+###### Art. 8 Änderung eines Erlasses
+
+<sup>1</sup> Die Verordnung vom 22. Mai 1979 über den Vollzug der eidgenössischen Epidemien- und Tuberkulosegesetzgebung[^2]) wird wie folgt geändert:
+
+###### Art. 9 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2011 in Kraft.
+
+Bern, 27. Oktober 2010 Im Namen des Regierungsrates Der Präsident: Perrenoud Der Staatsschreiber: Nuspliger
 
 Änderungstabelle - nach Beschluss
-Beschluss
-27.10.2010
 
-Inkrafttreten
-01.01.2011
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-BAG-Fundstelle
-10-97
-
-811.811
-
-4
+| Beschluss | Inkrafttreten | Element | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| 27.10.2010 | 01.01.2011 | Erlass | Erstfassung | 10-97 |
+| 30.06.2021 | 01.08.2021 | Art. 4 Abs. 2 | geändert | 21-057 |
+| 30.06.2021 | 01.08.2021 | Art. 7 Abs. 1 | geändert | 21-057 |
 
 Änderungstabelle - nach Artikel
-Element
-Erlass
 
-Beschluss
-27.10.2010
+| Element | Beschluss | Inkrafttreten | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| Erlass | 27.10.2010 | 01.01.2011 | Erstfassung | 10-97 |
+| Art. 4 Abs. 2 | 30.06.2021 | 01.08.2021 | geändert | 21-057 |
+| Art. 7 Abs. 1 | 30.06.2021 | 01.08.2021 | geändert | 21-057 |
 
-Inkrafttreten
-01.01.2011
-
-Änderung
-Erstfassung
-
-BAG-Fundstelle
-10-97
+[^1]: BSG 811.01
+[^2]: BSG 815.122
