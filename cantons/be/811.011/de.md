@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "811.011"
 title: "Verordnung über die Rechte und Pflichten der Patientinnen und Patienten und der Gesundheitsfachpersonen"
 lang: "de"
-version: "2021-03-01"
-source: "https://www.lexfind.ch/tolv/201996/de"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/207877/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20192"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die Rechte und Pflichten der Patientinnen und Patienten und der
 Gesundheitsfachpersonen (Patientenrechtsverordnung, PatV)
-vom 23.10.2002 (Stand 01.03.2021)
+vom 23.10.2002 (Stand 01.08.2021)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf die Artikel 38 und 40c des Gesundheitsgesetzes vom 2. Dezember
@@ -72,7 +72,7 @@ des Schweizerischen Zivilgesetzbuches6) (Obligationenrecht).
 Art. 2
 Zuständigkeit
 1
-Das Kantonsarztamt ist die zuständige Stelle für die Anordnung der Ersatzvornahme nach Artikel 26 Absatz 5 GesG.
+Das Gesundheitsamt ist die zuständige Stelle für die Anordnung der Ersatzvornahme nach Artikel 26 Absatz 5 GesG. *
 Art. 3
 Formen der Behandlungsdokumentation
 1
@@ -151,7 +151,7 @@ Art. 7–10 * …
 und Gewebe bei Verstorbenen
 Art. 11
 1
-Das Kantonsarztamt orientiert die Bevölkerung regelmässig über die Voraussetzungen der Entnahme von Organen und Gewebe bei Verstorbenen, insbesondere durch Publikationen in den amtlichen Anzeigern. *
+Das Gesundheitsamt orientiert die Bevölkerung regelmässig über die Voraussetzungen der Entnahme von Organen und Gewebe bei Verstorbenen, insbesondere durch Publikationen in den amtlichen Anzeigern. *
 
 811.011
 
@@ -302,6 +302,8 @@ Beschluss
 24.10.2012
 24.10.2012
 16.12.2020
+30.06.2021
+30.06.2021
 
 Inkrafttreten
 01.01.2003
@@ -315,6 +317,8 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.03.2021
+01.08.2021
+01.08.2021
 
 Element
 Erlass
@@ -328,6 +332,8 @@ Art. 8
 Art. 9
 Art. 10
 Art. 12 Abs. 3
+Art. 2 Abs. 1
+Art. 11 Abs. 1
 
 Änderung
 Erstfassung
@@ -340,6 +346,8 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
+geändert
 geändert
 
 BAG-Fundstelle
@@ -354,6 +362,8 @@ BAG-Fundstelle
 12-97
 12-97
 21-001
+21-057
+21-057
 
 811.011
 
@@ -365,11 +375,13 @@ Erlass
 Ingress
 Art. 1 Abs. 1, b
 Art. 1 Abs. 3
+Art. 2 Abs. 1
 Titel 3
 Art. 7
 Art. 8
 Art. 9
 Art. 10
+Art. 11 Abs. 1
 Art. 11 Abs. 1
 Art. 12 Abs. 3
 
@@ -378,12 +390,14 @@ Beschluss
 24.10.2012
 24.10.2012
 24.10.2012
+30.06.2021
 24.10.2012
 24.10.2012
 24.10.2012
 24.10.2012
 24.10.2012
 25.08.2010
+30.06.2021
 16.12.2020
 
 Inkrafttreten
@@ -391,12 +405,14 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
+01.08.2021
 01.01.2013
 01.01.2013
 01.01.2013
 01.01.2013
 01.01.2013
 01.11.2010
+01.08.2021
 01.03.2021
 
 Änderung
@@ -404,11 +420,13 @@ Erstfassung
 geändert
 aufgehoben
 geändert
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
 geändert
 geändert
 
@@ -417,10 +435,12 @@ BAG-Fundstelle
 12-97
 12-97
 12-97
+21-057
 12-97
 12-97
 12-97
 12-97
 12-97
 10-68
+21-057
 21-001
