@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "725.000"
 title: "Strassengesetz"
 lang: "de"
-version: "2015-04-26"
-source: "https://ai.clex.ch/api/de/texts_of_law/725.000/versions/1768/show_as_json"
+version: "2021-08-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/725.000/versions/2096/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32183"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Strassengesetz \*
 
 (StrG)
 
-vom 26.04.1998 (Stand 26.04.2015)
+vom 26.04.1998 (Stand 01.08.2021)
 
 Die Landsgemeinde des Kantons Appenzell I.Rh.,
 
@@ -203,7 +203,11 @@ beschliesst:
 
 ###### Art. 27 Öffentliche Auflage
 
-<sup>1</sup> Das Strassenprojekt wird bei Staatsstrassen vom Bau- und Umweltdepartement, bei den übrigen Strassen vom Bezirk bzw. von der Feuerschaugemeinde Appenzell während 20 Tagen öffentlich aufgelegt. Die Eigentümer der direkt angrenzenden Grundstücke sind von der Auflage schriftlich zu benachrichtigen.
+<sup>1</sup> Das Strassenprojekt wird bei Staatsstrassen vom Bau- und Umweltdepartement, bei den übrigen Strassen vom Bezirk bzw. von der Feuerschaugemeinde Appenzell während 20 Tagen öffentlich aufgelegt. \*
+
+<sup>2</sup> Die Eigentümer der vom Bauprojekt betroffenen und direkt angrenzenden Grundstücke sind von der Auflage schriftlich zu benachrichtigen. \*
+
+<sup>3</sup> Mit der Zustellung der schriftlichen Anzeige über ein Strassenprojekt, für das ein Ausführungsbeschluss der Landsgemeinde, des Grossen Rates oder einer Bezirksgemeinde besteht, gilt das Verfahren für eine Enteignung der durch das Projekt beanspruchten Fläche als eröffnet. \*
 
 ###### Art. 28 \* …
 
@@ -243,6 +247,10 @@ beschliesst:
 - b) die perimeterpflichtigen Grundstücke und deren prozentuale Anteile rechtskräftig festgelegt sind;
 - c) die Abtretung privater Rechte geregelt ist, wobei Art. 30 des Enteignungsgesetzes vorbehalten ist, oder wenn derjenige, der private Rechte abtreten muss, dem Baubeginn schriftlich zugestimmt hat;
 - d) der Kreditbeschluss vorliegt.
+
+###### Art. 33a \* Anmerkungen im Grundbuch
+
+<sup>1</sup> Strassenbauprojekt- und Baulinienpläne, Ausnahmebewilligungen zur Unterschreitung der Strassenabstände und Baulinien sowie verwaltungsrechtliche Verträge mit Strassenanstössern können im Grundbuch angemerkt werden.
 
 # IV. Verhältnis zu angrenzenden Grundstücken
 
@@ -477,6 +485,10 @@ cGS -
 | 29.04.2012 | 01.01.2013 | Art. 46 Abs. 2, a) | geändert | - |
 | 29.04.2012 | 01.01.2013 | Art. 50 | geändert | - |
 | 26.04.2015 | 26.04.2015 | Art. 20 | geändert | - |
+| 09.05.2021 | 01.08.2021 | Art. 27 Abs. 1 | geändert | 2021-17 |
+| 09.05.2021 | 01.08.2021 | Art. 27 Abs. 2 | eingefügt | 2021-17 |
+| 09.05.2021 | 01.08.2021 | Art. 27 Abs. 3 | eingefügt | 2021-17 |
+| 09.05.2021 | 01.08.2021 | Art. 33a | eingefügt | 2021-17 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -495,11 +507,15 @@ cGS -
 | Art. 16 | 25.04.2010 | 01.01.2011 | geändert | - |
 | Art. 17 | 25.04.2010 | 01.01.2011 | geändert | - |
 | Art. 20 | 26.04.2015 | 26.04.2015 | geändert | - |
+| Art. 27 Abs. 1 | 09.05.2021 | 01.08.2021 | geändert | 2021-17 |
+| Art. 27 Abs. 2 | 09.05.2021 | 01.08.2021 | eingefügt | 2021-17 |
+| Art. 27 Abs. 3 | 09.05.2021 | 01.08.2021 | eingefügt | 2021-17 |
 | Art. 28 | 30.04.2000 | 30.04.2000 | aufgehoben | - |
 | Art. 30 Abs. 2 | 29.04.2012 | 01.01.2013 | geändert | - |
 | Art. 30 Abs. 3 | 25.04.2004 | 25.04.2004 | geändert | - |
 | Art. 32 | 30.04.2006 | 30.04.2006 | geändert | - |
 | Art. 32 Abs. 2 | 29.04.2012 | 01.01.2013 | geändert | - |
+| Art. 33a | 09.05.2021 | 01.08.2021 | eingefügt | 2021-17 |
 | Art. 37 Abs. 2 | 25.04.2004 | 25.04.2004 | geändert | - |
 | Art. 40 Abs. 2 | 25.04.2004 | 25.04.2004 | geändert | - |
 | Art. 43 | 25.04.2004 | 25.04.2004 | geändert | - |
