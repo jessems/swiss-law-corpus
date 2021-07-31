@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "411.001"
 title: "Verordnung betreffend das Gesetz über die Primarschule"
 lang: "fr"
-version: "2020-08-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/411.001/versions/2631/show_as_json"
+version: "2021-08-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/411.001/versions/2931/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19621"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance<br>concernant la loi sur l'enseignement primaire
 
 (OLEP)
 
-du 11.02.2015 (état 01.08.2020)
+du 11.02.2015 (état 01.08.2021)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -280,7 +280,7 @@ ordonne:[^1]
 
 ###### Art. 31 Litiges
 
-<sup>1</sup> Toute décision prise en application de la présente ordonnance peut faire l'objet d'une réclamation dans les trente jours auprès de l'organe décisionnel.
+<sup>1</sup> Toute décision prise en application de la présente ordonnance peut faire l'objet d'une réclamation dans les trente jours auprès de l'organe décisionnel. \*
 
 <sup>2</sup> Contre la décision sur réclamation, un recours peut être déposé dans les trente jours auprès du Conseil d'Etat.
 
@@ -318,6 +318,7 @@ RCV BO/Abl. 8/2015
 | 04.03.2020 | 01.08.2020 | Art. 27 | abrogé | RO/AGS 2020-025 |
 | 04.03.2020 | 01.08.2020 | Art. 27a | introduit | RO/AGS 2020-025 |
 | 04.03.2020 | 01.08.2020 | Art. 27b | introduit | RO/AGS 2020-025 |
+| 05.07.2021 | 01.08.2021 | Art. 31 al. 1 | modifié | RO/AGS 2021-100 |
 
 # Tableau des modifications par disposition
 
@@ -345,5 +346,6 @@ RCV BO/Abl. 8/2015
 | Art. 27 | 04.03.2020 | 01.08.2020 | abrogé | RO/AGS 2020-025 |
 | Art. 27a | 04.03.2020 | 01.08.2020 | introduit | RO/AGS 2020-025 |
 | Art. 27b | 04.03.2020 | 01.08.2020 | introduit | RO/AGS 2020-025 |
+| Art. 31 al. 1 | 05.07.2021 | 01.08.2021 | modifié | RO/AGS 2021-100 |
 
 [^1]: Dans la présente ordonnance, toute désignation de personne, de statut ou de fonction concerne indifféremment l'homme ou la femme.
