@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "516b"
 title: "Studienreglement über die Weiterbildung der Pädagogischen Hochschule Luzern"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/184872/de"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/207828/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11846"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Studienreglement
 über die Weiterbildung der Pädagogischen
 Hochschule Luzern
 (PH-Weiterbildungsreglement)
-vom 20. September 2013 (Stand 1. August 2013)
+vom 20. September 2013 (Stand 1. August 2021)
 
 Der Rektor der Pädagogischen Hochschule Luzern,
 gestützt auf § 14 Absatz 1j des Gesetzes über die Lehrerinnen- und Lehrerbildung und
@@ -452,12 +452,13 @@ Art. 28
 
 Disziplinarkompetenz
 Die Programmleitung und die Studiengangsleiterin oder der Studiengangsleiter sind
-befugt, eine mündliche Verwarnung oder einen schriftlichen Verweis zu erteilen.
+befugt, die Disziplinarmassnahmen gemäss Artikel 27 Absatz 1a bis d zu erteilen. *
 1
 
 2
 
-Der Rektorin oder dem Rektor stehen alle Disziplinarkompetenzen zu.
+Der Prorektorin oder dem Prorektor Weiterbildung stehen alle Disziplinarkompetenzen
+zu. *
 
 6 Schlussbestimmungen
 Art. 29
@@ -546,18 +547,28 @@ Nr. 516b
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+Art. 28 Abs. 1
+Art. 28 Abs. 2
 
 Beschlussdatum
 20.09.2013
+01.06.2021
+01.06.2021
 
 Inkrafttreten
 01.08.2013
+01.08.2021
+01.08.2021
 
 Änderung
 Erstfassung
+geändert
+geändert
 
 Fundstelle G
 G 2013 468
+G 2021-050
+G 2021-050
 
 Nr. 516b
 
@@ -566,15 +577,25 @@ Nr. 516b
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
 20.09.2013
+01.06.2021
+01.06.2021
 
 Inkrafttreten
 01.08.2013
+01.08.2021
+01.08.2021
 
 Element
 Erlass
+Art. 28 Abs. 1
+Art. 28 Abs. 2
 
 Änderung
 Erstfassung
+geändert
+geändert
 
 Fundstelle G
 G 2013 468
+G 2021-050
+G 2021-050
