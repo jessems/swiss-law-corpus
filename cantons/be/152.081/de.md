@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.081"
 title: "Versuchsverordnung zur Datenbewirtschaftung im ERP-Projekt Etappe 1"
 lang: "de"
-version: "2020-08-01"
-source: "https://www.lexfind.ch/tolv/191479/de"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/207880/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33001"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Versuchsverordnung zur Datenbewirtschaftung im ERP-Projekt Etappe 1
 (ERP Daten VV)
-vom 16.09.2020 (Stand 01.08.2020)
+vom 16.09.2020 (Stand 01.08.2021)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 44 des Gesetzes vom 20. Juni 1995 über die Organisation
@@ -104,7 +104,7 @@ FIN-KAIO
 
 AssistME (IBAS)
 
-GSI-ALBA
+GSI-AIS *
 
 ASYDATA / NFAM
 
@@ -156,7 +156,7 @@ BKD-AK
 
 eRV
 
-GSI-SPA
+GSI-GA *
 
 ESCADA
 
@@ -260,7 +260,7 @@ SID-ABEV
 
 ZERO
 
-GSI-ALBA, GSI-FRW/GS
+GSI-AIS, GSI-FRW/GS *
 
 ZPV
 
@@ -279,18 +279,50 @@ Der Staatsschreiber: Auer
 Änderungstabelle - nach Beschluss
 Beschluss
 16.09.2020
+30.06.2021
 
 Inkrafttreten
 01.08.2020
+01.08.2021
+
+30.06.2021
+
+01.08.2021
+
+30.06.2021
+
+01.08.2021
 
 Element
 Erlass
+Art. A1-1 Abs. 1,
+Tabelle, "AssistME (IBAS)" /
+"Verantwortliche
+OE"
+Art. A1-1 Abs. 1,
+Tabelle, "eRV" /
+"Verantwortliche
+OE"
+Art. A1-1 Abs. 1,
+Tabelle, "ZERO" /
+"Verantwortliche
+OE"
 
 Änderung
 Erstfassung
+geändert
 
 BAG-Fundstelle
 20-096
+21-057
+
+geändert
+
+21-057
+
+geändert
+
+21-057
 
 152.081
 
@@ -299,15 +331,47 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. A1-1 Abs. 1,
+Tabelle, "AssistME (IBAS)" /
+"Verantwortliche
+OE"
+Art. A1-1 Abs. 1,
+Tabelle, "eRV" /
+"Verantwortliche
+OE"
+Art. A1-1 Abs. 1,
+Tabelle, "ZERO" /
+"Verantwortliche
+OE"
 
 Beschluss
 16.09.2020
+30.06.2021
 
 Inkrafttreten
 01.08.2020
+01.08.2021
 
 Änderung
 Erstfassung
+geändert
 
 BAG-Fundstelle
 20-096
+21-057
+
+30.06.2021
+
+01.08.2021
+
+geändert
+
+21-057
+
+30.06.2021
+
+01.08.2021
+
+geändert
+
+21-057
