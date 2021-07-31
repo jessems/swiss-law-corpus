@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "125.12"
 title: "Gesetz über die Gerichtsorganisation"
 lang: "de"
-version: "2021-03-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/125.12/versions/5049/show_as_json"
+version: "2021-08-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/125.12/versions/5090/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15531"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Gerichtsorganisation
 
 (GO)
 
-Vom 13.03.1977 (Stand 01.03.2021)
+Vom 13.03.1977 (Stand 01.08.2021)
 
 Der Kantonsrat von Solothurn
 
@@ -846,7 +846,7 @@ Die Gerichtsverwaltungskommission trägt die Verantwortung für die Gerichtsverw
 
 <sup>2</sup> Die Nebenbeschäftigung darf die Erfüllung der Amtspflichten, die Unabhängigkeit und das Ansehen des Gerichts nicht beeinträchtigten. Ausgeschlossen ist insbesondere die berufsmässige Vertretung Dritter vor Gericht.
 
-<sup>3</sup> Nebenamtliche Richter an kantonalen Gerichten dürfen vor demjenigen Gericht, an welchem sie richterlich tätig sind, keine Dritten vertreten. Richter am Kantonalen Steuergericht dürfen zudem keine Dritten in Einsprache- und Rechtsmittelverfahren vor den Veranlagungsbehörden und dem Kantonalen Steueramt vertreten.\*
+<sup>3</sup> Nebenamtliche Richter dürfen vor demjenigen Gericht, an welchem sie richterlich tätig sind, keine Dritten vertreten. Richter am Kantonalen Steuergericht dürfen zudem keine Dritten in Einsprache- und Rechtsmittelverfahren vor den Veranlagungsbehörden und dem Kantonalen Steueramt vertreten.\*
 
 # 9. Ausstandsbestimmungen
 
@@ -1405,6 +1405,7 @@ GS 87, 195
 | 05.11.2019 | 01.03.2020 | § 5 Abs. 2, a) | aufgehoben | GS 2019, 45 |
 | 05.11.2019 | 01.03.2020 | § 5 Abs. 2, f) | eingefügt | GS 2019, 45 |
 | 28.01.2020 | 01.09.2020 | § 56 Abs. 3<sup>bis</sup> | aufgehoben | GS 2020, 3 |
+| 08.09.2020 | 01.08.2021 | § 91<sup>bis</sup> Abs. 3 | geändert | GS 2020, 49 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -1639,6 +1640,7 @@ GS 87, 195
 | Titel 8<sup>bis</sup>. | 23.06.2004 | 01.08.2005 | eingefügt | - |
 | § 91<sup>bis</sup> | 23.06.2004 | 01.08.2005 | eingefügt | - |
 | § 91<sup>bis</sup> Abs. 3 | 12.12.2012 | 01.08.2013 | geändert | GS 2012, 84 |
+| § 91<sup>bis</sup> Abs. 3 | 08.09.2020 | 01.08.2021 | geändert | GS 2020, 49 |
 | Titel 9.1. | 10.03.2010 | 01.01.2011 | geändert | - |
 | § 91<sup>ter</sup> | 10.03.2010 | 01.01.2011 | eingefügt | - |
 | Titel 9.2. | 10.03.2010 | 01.01.2011 | eingefügt | - |
