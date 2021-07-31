@@ -4,8 +4,8 @@ sr: "0.191.111.631"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/199"
 title: "Abkommen vom 3. Dezember 2015 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Österreich über die Zusammenarbeit in konsularischen Angelegenheiten (mit Anhängen)"
 lang: "de"
-version: "2019-10-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/199/20191015/de/xml/fedlex-data-admin-ch-eli-cc-2016-199-20191015-de-xml-1.xml"
+version: "2021-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/199/20210801/de/xml/fedlex-data-admin-ch-eli-cc-2016-199-20210801-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Abgeschlossen am 3. Dezember 2015
 
 In Kraft getreten durch Notenaustausch am 1. April 2016
 
-(Stand am 15. Oktober 2019)
+(Stand am 1. August 2021)
 
 Der Schweizerische Bundesrat, <br>vertreten durch den Vorsteher des Eidgenössischen Departements für auswärtige Angelegenheiten, <br>und <br>die Regierung der Republik Österreich, <br>vertreten durch den Bundesminister für Europa, Integration und Äusseres,
 
@@ -222,18 +222,18 @@ Anhang II
 
 |  | Vertretung durch Botschaft | Vertretung durch HK | Ad-hoc/Notfall Vertretung |
 |---|---|---|---|
-| Europa |  | Kreta (Griechenland) Madeira (Portugal) | Kischinau (Moldau) |
-| Afrika |  | Banjul (Gambia) |  |
+| Europa |  | Kreta (Griechenland) Madeira (Portugal) Parikia (Griechenland) | Kischinau (Moldau) |
+| Afrika |  | Banjul (Gambia) | São Tomé (São Tomé und Príncipe) |
 | Amerika |  | Scarborough (Tobago) Basseterre (St. Kitts & Nevis) |  |
 
 ## B) Übernahme durch die Schweiz
 
 |  | Vertretung durch Botschaft | Vertretung durch HK | Ad-hoc/Notfall Vertretung |
 |---|---|---|---|
-| Afrika | Dar-es-Salaam (Tansania) | Bissau (Guinea-Bissau) Freetown (Sierra Leone) Monrovia (Liberia) |  |
+| Afrika | Dar-es-Salaam (Tansania) | Bissau (Guinea-Bissau) Freetown (Sierra Leone) Monrovia (Liberia) | Praia (Kapverden) |
 | Amerika |  |  | San José (Costa Rica) Port of Spain (Trinidad) Maracaibo (Venezuela) Caracas (Venezuela) |
 | Asien |  |  | Bali (Indonesien) |
-| Ozeanien |  | Apia (Samoa) Papeete (Tahiti) Suva (Fidschi) | Wellington (Neuseeland) |
+| Ozeanien |  | Apia (Samoa) Papeete (Thaiti) Suva (Fidschi) | Wellington (Neuseeland) |
 
 [^1]: SR 0.191.02
 [^2]: AS 1980 593
