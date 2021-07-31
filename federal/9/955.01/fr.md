@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/791"
 title: "Ordonnance du 11 novembre 2015 sur la lutte contre le blanchiment d'argent et le financement du terrorisme (Ordonnance sur le blanchiment d'argent, OBA)"
 short: "OBA"
 lang: "fr"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/791/20200101/fr/xml/fedlex-data-admin-ch-eli-cc-2015-791-20200101-fr-xml-1.xml"
+version: "2021-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/791/20210801/fr/xml/fedlex-data-admin-ch-eli-cc-2015-791-20210801-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>sur la lutte contre le blanchiment d’argent <br>et le financeme
 
 (Ordonnance sur le blanchiment d’argent, OBA)
 
-du 11 novembre 2015 (Etat le 1<sup>er</sup> janvier 2020)
+du 11 novembre 2015 (Etat le 1<sup>er</sup> août 2021)
 
 Le Conseil fédéral suisse,
 
@@ -88,8 +88,17 @@ Ne sont notamment pas considérées comme opérations de crédit au sens de l’
 Il y a service dans le domaine du trafic des paiements au sens de l’art. 2, al. 3, let. b, LBA notamment lorsque l’intermédiaire financier:
 
 - a. sur mandat de son cocontractant, transfère des valeurs financières liquides à un tiers et prend lui-même physiquement possession de ces valeurs, les fait créditer sur son propre compte ou ordonne un virement au nom et sur ordre du cocontractant;
-- b. émet ou gère des moyens de paiement non liquides dont le cocontractant se sert pour payer des tiers;
-- c. opère des transmissions de fonds ou de valeurs.
+- b. aide à transférer des monnaies virtuelles à un tiers pour autant qu’il entretienne une relation d’affaires durable avec le cocontractant ou qu’il exerce un pouvoir de disposition sur les monnaies virtuelles pour le cocontractant et qu’il ne fournisse pas le service exclusivement à des intermédiaires financiers soumis à une surveillance adéquate;
+- c. émet ou gère des moyens de paiement non liquides dont le cocontractant se sert pour payer des tiers;
+- d. opère des transmissions de fonds ou de valeurs.[^3]
+
+<sup>1bis</sup>
+
+Font notamment partie des moyens de paiement non liquides:
+
+- a. les cartes de crédit;
+- b. les chèques de voyage;
+- c. les monnaies virtuelles qui sont utilisées effectivement ou selon l’intention de l’organisateur ou de l’émetteur comme moyens de paiement pour l’acquisition de marchandises ou de services ou qui servent à la transmission de fonds ou de valeurs.[^4]
 
 <sup>2</sup>
 
@@ -110,7 +119,7 @@ Sont considérés comme activités de négoce au sens de l’art. 2, al. 3, let.
 - d. le négoce hors bourse de matières premières pour le compte de tiers, pour autant que les matières premières atteignent un degré de standardisation si élevé qu’elles peuvent être liquidées en tout temps;
 - e. le négoce pour propre compte de métaux précieux bancaires.
 
-<sup>2</sup> Le négoce de valeurs mobilières n’est considéré comme une activité de négoce que s’il requiert une autorisation au sens de la loi fédérale du 15 juin 2018 sur les établissements financiers (LEFin)[^3].[^4]
+<sup>2</sup> Le négoce de valeurs mobilières n’est considéré comme une activité de négoce que s’il requiert une autorisation au sens de la loi fédérale du 15 juin 2018 sur les établissements financiers (LEFin)[^5].[^6]
 
 <sup>3</sup> L’activité de change à titre accessoire n’est pas considérée comme une activité de négoce.
 
@@ -118,7 +127,7 @@ Sont considérés comme activités de négoce au sens de l’art. 2, al. 3, let.
 
 <sup>1</sup>
 
-Sont également considérées comme des activités au sens de l’art. 2, al. 3, let. f et g, LBA les activités ci-après, pour autant qu’elles soient exercées pour le compte de tiers:[^5]
+Sont également considérées comme des activités au sens de l’art. 2, al. 3, let. f et g, LBA les activités ci-après, pour autant qu’elles soient exercées pour le compte de tiers:[^7]
 
 - a. la gestion de valeurs mobilières et d’instruments financiers;
 - b. l’exécution de mandats de placement;
@@ -161,7 +170,7 @@ Sont considérés comme des personnes proches:
 - b. les parents en ligne collatérale jusqu’au troisième degré;
 - c. les conjoints ou les partenaires enregistrés;
 - d. les cohéritiers jusqu’à la clôture du partage successoral;
-- e. les appelés et les substituts du légataire au sens de l’art. 488 du code civil[^6];
+- e. les appelés et les substituts du légataire au sens de l’art. 488 du code civil[^8];
 - f. les personnes qui vivent avec un intermédiaire financier dans une communauté de vie établie sur le long terme.
 
 ###### Art. 8 Opérations de crédit
@@ -220,7 +229,7 @@ Sont également considérées comme négociants au sens de l’art. 2, al. 1, le
 
 ###### Art. 15 Biens
 
-Sont considérés comme biens les objets mobiliers corporels qui peuvent faire l’objet d’une vente mobilière en vertu de l’art. 187 du code des obligations[^7] ou les immeubles qui peuvent faire l’objet d’une vente d’immeubles en vertu de l’art. 216 du code des obligations.
+Sont considérés comme biens les objets mobiliers corporels qui peuvent faire l’objet d’une vente mobilière en vertu de l’art. 187 du code des obligations[^9] ou les immeubles qui peuvent faire l’objet d’une vente d’immeubles en vertu de l’art. 216 du code des obligations.
 
 ###### Art. 16 Recours à des tiers
 
@@ -310,7 +319,7 @@ Il existe des indices de blanchiment d’argent notamment lorsque:
 
 <sup>2</sup> Une communication doit également être faite lorsque le négociant ne peut pas attribuer à une infraction spécifique l’acte délictueux dont proviennent les moyens de paiement au comptant.
 
-<sup>3</sup> La transmission des communications est régie par l’art. 3*a*, al. 1, 2 et 3, de l’ordonnance du 25 août 2004 sur le Bureau de communication en matière de blanchiment d’argent[^8].[^9]
+<sup>3</sup> La transmission des communications est régie par l’art. 3*a*, al. 1, 2 et 3, de l’ordonnance du 25 août 2004 sur le Bureau de communication en matière de blanchiment d’argent[^10].[^11]
 
 ###### Art. 21 Documentation
 
@@ -334,9 +343,9 @@ Dans ce formulaire ou document, le négociant inscrit:
 
 <sup>1</sup> L’obligation de mandater un organe de révision en vertu de l’art. 15 LBA incombe aux négociants indépendamment de leur obligation de faire réviser leurs comptes annuels ou, le cas échéant, les comptes de leur groupe.
 
-<sup>2</sup> Lorsque le négociant ne dispose pas d’un organe de révision, l’organe supérieur de direction ou d’administration charge de procéder à la révision un réviseur selon l’art. 5 ou une entreprise de révision selon l’art. 6 de la loi du 16 décembre 2005 sur la surveillance de la révision (LSR)[^10].
+<sup>2</sup> Lorsque le négociant ne dispose pas d’un organe de révision, l’organe supérieur de direction ou d’administration charge de procéder à la révision un réviseur selon l’art. 5 ou une entreprise de révision selon l’art. 6 de la loi du 16 décembre 2005 sur la surveillance de la révision (LSR)[^12].
 
-# Chapitre 3a[^11] Organismes d’autorégulation
+# Chapitre 3a[^13] Organismes d’autorégulation
 
 ###### Art. 22a Agrément des sociétés d’audit
 
@@ -346,11 +355,11 @@ Une société d’audit est suffisamment organisée si elle:
 
 - a. dispose d’au moins deux auditeurs responsables agréés dans le domaine de la LBA;
 - b. dispose, au plus tard dans les trois ans qui suivent l’octroi de l’agrément, d’au moins deux mandats de révision dans le domaine de la LBA;
-- c. respecte les dispositions relatives à la documentation et à la conservation des pièces conformément à l’art. 730*c* du code des obligations[^12], indépendamment de sa forme juridique.
+- c. respecte les dispositions relatives à la documentation et à la conservation des pièces conformément à l’art. 730*c* du code des obligations[^14], indépendamment de sa forme juridique.
 
 <sup>2</sup>
 
-N’est pas compatible avec l’agrément en tant que société d’audit pour les audits au sens de l’art. 24*a* LBA l’exercice d’une activité soumise à autorisation en vertu des lois sur les marchés financiers énumérées à l’art. 1, al. 1, de la loi du 22 juin 2007 sur la surveillance des marchés financiers[^13] par les personnes suivantes:
+N’est pas compatible avec l’agrément en tant que société d’audit pour les audits au sens de l’art. 24*a* LBA l’exercice d’une activité soumise à autorisation en vertu des lois sur les marchés financiers énumérées à l’art. 1, al. 1, de la loi du 22 juin 2007 sur la surveillance des marchés financiers[^15] par les personnes suivantes:
 
 - a. les sociétés réunies sous une direction unique avec la société d’audit;
 - b. les personnes physiques détenant, directement ou indirectement, au moins 10 % du capital ou des droits de vote d’une société au sens de la let. a ou pouvant, de toute autre manière, exercer une influence notable sur sa gestion;
@@ -375,15 +384,15 @@ Un auditeur responsable continue à disposer des connaissances techniques requis
 - a. de 100 heures d’audit dans le domaine de la LBA effectuées dans les quatre dernières années;
 - b. de quatre heures de formation continue par an dans le domaine de la LBA.
 
-<sup>3</sup> Tout agrément délivré dans un des domaines de surveillance visés à l’art. 11*a*, let. a à c, de l’ordonnance du 22 août 2007 sur la surveillance de la révision[^14] ou à l’art. 62 LEFin[^15] autorise également à effectuer des audits dans le domaine de la LBA.
+<sup>3</sup> Tout agrément délivré dans un des domaines de surveillance visés à l’art. 11*a*, let. a à c, de l’ordonnance du 22 août 2007 sur la surveillance de la révision[^16] ou à l’art. 62 LEFin[^17] autorise également à effectuer des audits dans le domaine de la LBA.
 
 ###### Art. 22c Agrément en vue de l’audit des avocats et des notaires dans le domaine de la LBA
 
 <sup>1</sup> Un auditeur responsable dispose des connaissances requises en matière de législation sur le blanchiment d’argent, de l’expérience correspondante et de la formation nécessaire (art. 18, al. 4, let. c, LBA) lorsqu’il satisfait aux conditions fixées à l’art. 22*b*.
 
-<sup>2</sup> Une personne physique agréée en vue de l’audit en matière de blanchiment d’argent auprès des avocats et des notaires selon la LBA a le droit d’effectuer des audits de manière indépendante sans être inscrite au registre du commerce en tant qu’entreprise individuelle agréée et sans être agréée en qualité de réviseur selon l’art. 5 LSR[^16].
+<sup>2</sup> Une personne physique agréée en vue de l’audit en matière de blanchiment d’argent auprès des avocats et des notaires selon la LBA a le droit d’effectuer des audits de manière indépendante sans être inscrite au registre du commerce en tant qu’entreprise individuelle agréée et sans être agréée en qualité de réviseur selon l’art. 5 LSR[^18].
 
-<sup>3</sup> Une personne agréée en vue de l’audit en matière de blanchiment d’argent auprès des avocats et des notaires selon la LBA est indépendante du membre faisant l’objet du contrôle si elle respecte les prescriptions de l’art. 11 LSR et de l’art. 728 du code des obligations[^17].
+<sup>3</sup> Une personne agréée en vue de l’audit en matière de blanchiment d’argent auprès des avocats et des notaires selon la LBA est indépendante du membre faisant l’objet du contrôle si elle respecte les prescriptions de l’art. 11 LSR et de l’art. 728 du code des obligations[^19].
 
 ###### Art. 22d Formation continue
 
@@ -399,7 +408,7 @@ La formation continue selon les art. 22b et 22c, y compris celle basée sur les 
 
 <sup>3</sup> Les heures d’étude individuelle ne sont pas prises en compte.
 
-# Chapitre 4 Dispositions transitoires et dispositions finales[^18]
+# Chapitre 4 Dispositions transitoires et dispositions finales[^20]
 
 ###### Art. 23 Abrogation et modification d’autres actes
 
@@ -409,7 +418,7 @@ L’abrogation et la modification d’autres actes sont réglées dans l’annex
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2016.
 
-# Disposition transitoire relative à la modification du 6 novembre 2019[^19]
+# Disposition transitoire relative à la modification du 6 novembre 2019[^21]
 
 Si un intermédiaire financier qui était directement soumis à la surveillance de la FINMA jusqu’à l’entrée en vigueur de la loi s’affilie à un organisme d’autorégulation au sens de l’art. 24 LBA, il présente à l’organisme d’autorégulation un rapport sur la conformité de ses activités avec les prescriptions de la LBA.
 
@@ -481,32 +490,34 @@ Annexe 2
 
 I
 
-L’ordonnance du 18 novembre 2009 sur l’activité d’intermédiaire financier exercée à titre professionnel[^20] est abrogée.
+L’ordonnance du 18 novembre 2009 sur l’activité d’intermédiaire financier exercée à titre professionnel[^22] est abrogée.
 
 II
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-...[^21]
+...[^23]
 
 [^1]: RS 955.0
 [^2]: Introduite par l’annexe 1 ch. II 12 de l’O du 6 nov. 2019 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4633).
-[^3]: RS 954.1
-[^4]: Nouvelle teneur selon l’annexe 1 ch. II 12 de l’O du 6 nov. 2019 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4633).
-[^5]: Nouvelle teneur selon l’annexe 1 ch. II 12 de l’O du 6 nov. 2019 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4633).
-[^6]: RS 210
-[^7]: RS 220
-[^8]: RS 955.23
-[^9]: Nouvelle teneur selon le ch. III de l’O du 27 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4701).
-[^10]: RS 221.302
-[^11]: Introduit par l’annexe 1 ch. II 12 de l’O du 6 nov. 2019 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4633).
-[^12]: RS 220
-[^13]: RS 956.1
-[^14]: RS 221.302.3
-[^15]: RS 954.1
-[^16]: RS 221.302
-[^17]: RS 220
-[^18]: Nouvelle teneur selon l’annexe 1 ch. II 12 de l’O du 6 nov. 2019 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4633).
-[^19]: RO 2019 4633
-[^20]: [RO 2009 6403]
-[^21]: Les mod. peuvent être consultées au RO 2015 4819.
+[^3]: Nouvelle teneur selon le ch. I 8 de l’O du 18 juin 2021 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er août 2021 (RO 2021 400).
+[^4]: Introduit par le ch. I 8 de l’O du 18 juin 2021 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués,en vigueur depuis le 1er août 2021 (RO 2021 400).
+[^5]: RS 954.1
+[^6]: Nouvelle teneur selon l’annexe 1 ch. II 12 de l’O du 6 nov. 2019 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4633).
+[^7]: Nouvelle teneur selon l’annexe 1 ch. II 12 de l’O du 6 nov. 2019 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4633).
+[^8]: RS 210
+[^9]: RS 220
+[^10]: RS 955.23
+[^11]: Nouvelle teneur selon le ch. III de l’O du 27 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4701).
+[^12]: RS 221.302
+[^13]: Introduit par l’annexe 1 ch. II 12 de l’O du 6 nov. 2019 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4633).
+[^14]: RS 220
+[^15]: RS 956.1
+[^16]: RS 221.302.3
+[^17]: RS 954.1
+[^18]: RS 221.302
+[^19]: RS 220
+[^20]: Nouvelle teneur selon l’annexe 1 ch. II 12 de l’O du 6 nov. 2019 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4633).
+[^21]: RO 2019 4633
+[^22]: [RO 2009 6403]
+[^23]: Les mod. peuvent être consultées au RO 2015 4819.
