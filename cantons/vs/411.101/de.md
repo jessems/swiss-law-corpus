@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "411.101"
 title: "Reglement betreffend Urlaube und die im Rahmen der obligatorischen Schulpflicht anwendbaren Disziplinarmassnahmen"
 lang: "de"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/95875/de"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/244680/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18941"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Reglement
 betreffend Urlaube und die im Rahmen der
 obligatorischen Schulpflicht anwendbaren
 Disziplinarmassnahmen
-vom 14.07.2004 (Stand 01.08.2015)
+vom 14.07.2004 (Stand 01.08.2021)
 
 Der Staatsrat des Kantons Wallis
 eingesehen die Artikel 40, 41, 122 bis 127 des Gesetzes über das öffentliche Unterrichtswesen vom 4. Juli 1962;
@@ -41,7 +41,8 @@ Art. 2
 
 Disziplin und Ziel
 
-Die Disziplin formt den Verantwortungssinn und trägt zur Persönlichkeitsbildung bei. Sie soll primär erzieherischen Charakter haben und die Autonomie fördern und nicht nur autoritär und repressiv sein.
+Die Disziplin formt den Verantwortungssinn und trägt zur Persönlichkeitsbildung bei. Sie soll primär erzieherischen Charakter haben und die Autonomie
+fördern und nicht nur autoritär und repressiv sein.
 1
 
 Zum Erreichen einer positiven und natürlichen Disziplin sind die Persönlichkeit der Lehrperson, ihr Einfluss und die Qualität des Unterrichts sowie
@@ -53,24 +54,25 @@ ihr Geschick, Kontakte mit den Kindern und den Familien herzustellen, entscheide
 1
 
 411.101
-Die Schulen können eine "Verhaltens-Charta" erlassen, um den reibungslosen Schulbetrieb und die guten Beziehungen Schüler/Schüler und Schüler/Lehrperson zu fördern.
+Die Schulen können eine "Verhaltens-Charta" erlassen, um den reibungslosen Schulbetrieb und die guten Beziehungen Schüler/Schüler und
+Schüler/Lehrperson zu fördern.
 3
 
 Die Lehrpersonen sind für die Disziplin in ihrer Klasse verantwortlich; sie
-erhalten in der Schule die Disziplin aufrecht und intervenieren bei Bedarf
-auf dem Schulweg, um ein korrektes Verhalten der Schüler zu erwirken.
+erhalten in der Schule die Disziplin aufrecht und intervenieren bei Bedarf auf
+dem Schulweg, um ein korrektes Verhalten der Schüler zu erwirken.
 4
 
 Art. 3
 
 Recht sich zu äussern
 
-Der Schüler hat das Recht, zu Fragen, die ihn betreffen, seine Meinung
-frei zu äussern; seiner Meinung kann unter Berücksichtigung seines Alters
-und seiner Reife Rechnung getragen werden.
+Der Schüler hat das Recht, zu Fragen, die ihn betreffen, seine Meinung frei
+zu äussern; seiner Meinung kann unter Berücksichtigung seines Alters und
+seiner Reife Rechnung getragen werden.
 1
 
-Die Zusammenarbeit mit den Schülern setzt voraus, dass diese die Mög lichkeit haben, angehört zu werden und nötigenfalls ihre Beschwerden auszudrücken.
+Die Zusammenarbeit mit den Schülern setzt voraus, dass diese die Möglichkeit haben, angehört zu werden und nötigenfalls ihre Beschwerden auszudrücken.
 2
 
 2 Verhalten der Schüler
@@ -82,13 +84,11 @@ Die Schüler verhalten sich den Verantwortlichen der Schule, den Lehrpersonen, d
 Sie vermeiden jegliche Art von körperlicher oder verbaler Gewalt.
 1
 
-Sie respektieren die von der Schule erlassenen Regeln über Verhalten
-und Disziplin.
+Sie respektieren die von der Schule erlassenen Regeln über Verhalten und
+Disziplin.
 2
 
-Sie haften für die Räumlichkeiten und das Material, das ihnen zur Verfügung gestellt wird. Bei Schäden gehen die Reparaturen zu Lasten der
-Schuldigen oder ihrer Eltern oder der gesetzlichen Vertreter (nachstehend:
-Eltern). Mögliche Disziplinarmassnahmen bleiben vorbehalten.
+Sie haften für die Räumlichkeiten und das Material, das ihnen zur Verfügung gestellt wird. Bei Schäden gehen die Reparaturen zu Lasten der Schuldigen oder ihrer Eltern oder der gesetzlichen Vertreter (nachstehend: Eltern). Mögliche Disziplinarmassnahmen bleiben vorbehalten.
 3
 
 Die Schüler nehmen aktiv am Leben der Schule teil und verpflichten sich,
@@ -109,17 +109,15 @@ Art. 5
 
 Öffentlicher Verkehr
 
-Schüler, die für den Schulweg die öffentlichen Verkehrsmittel benützen,
-unterliegen den eidgenössischen und kantonalen Bestimmungen betreffend
-die öffentlichen Verkehrsmittel.
+Schüler, die für den Schulweg die öffentlichen Verkehrsmittel benützen, unterliegen den eidgenössischen und kantonalen Bestimmungen betreffend die
+öffentlichen Verkehrsmittel.
 1
 
 Art. 6
 
 Kleidung
 
-Die Schüler sollen sauber und anständig gekleidet sein, für die Schule
-passend und entsprechend den Schulvorschriften.
+Die Schüler sollen sauber und anständig gekleidet sein, für die Schule passend und entsprechend den Schulvorschriften.
 1
 
 Art. 7
@@ -130,8 +128,7 @@ Sofern nicht berechtige Gründe oder Verhinderungen vorliegen, sind alle
 Schüler verpflichtet, an den von der Schule organisierten Ausflügen und Anlässen teilzunehmen.
 1
 
-Für Ausflüge, die länger als einen Tag dauern, und /oder je nach Art und
-Kosten der Aktivitäten ist die Zustimmung der Eltern notwendig.
+Bei Reisen von mehr als einem Tag und/oder je nach Art der geplanten Aktivität muss das Einverständnis der Eltern eingeholt werden. *
 2
 
 Art. 8
@@ -159,21 +156,31 @@ Mobiltelefone im Klassenzimmer zu benützen.
 
 Die Nichteinhaltung dieser Verbote ist immer strafbar.
 
-3
-
-411.101
 3 Dispensen, Urlaube und Absenzen
 Art. 9
 
 Besuch der Unterrichtsstunden
 
-Der Besuch der Schule und aller im Stundenplan vorgesehenen Unterrichtsstunden ist obligatorisch. Die gesetzlichen Bestimmungen von Artikel
-28 des Gesetzes über das öffentliche Unterrichtswesen vom 4. Juli 1962
-bleiben vorbehalten.
+Der Besuch der Schule und aller im Stundenplan vorgesehenen Unterrichtsstunden ist obligatorisch, einschließlich das Fach Ethik, Religionen und
+Gemeinschaft. *
 1
 
-Ausnahmsweise können Schüler von gewissen obligatorischen Unterrichtslektionen dispensiert werden. Auf Antrag der Eltern und nach Vormeinung der Schulkommission oder der Schuldirektion erteilt die zuständige
-Dienststelle des Departements die Dispens und legt die Auflagen fest. *
+3
+
+411.101
+Das Fach Ethik, Religionen und Gemeinschaft behandelt die Religion als
+Studienobjekt, es ist überkonfessionell und frei von jeder katechetischen
+oder bekehrenden Absicht. Der offizielle Lehrplan legt die Ziele und Inhalte
+des Unterrichts fest. *
+1bis
+
+Religionsunterricht ist ein konfessioneller Unterricht mit einem katechetischen Zweck. Er unterliegt den Bestimmungen der Artikel 28, 57 bis 59 des
+Gestzes über das öffentliche Unterrichtswesen. Der Lehrplan wird durch die
+vom Kanton Wallis anerkannten Kirchen definiert. *
+1ter
+
+Ausnahmsweise können Schüler von gewissen obligatorischen Unterrichtslektionen dispensiert werden. Auf Antrag der Eltern und nach Vormeinung
+der Schulkommission oder der Schuldirektion erteilt die zuständige Dienststelle des Departements die Dispens und legt die Auflagen fest. *
 2
 
 Art. 10
@@ -232,8 +239,9 @@ Die Schuldirektionen stellen ein Absenzenkontrollsystem bereit. *
 
 4 Verhalten der Eltern
 Art. 12
-Die Erziehung der Kinder obliegt primär den Eltern; die Schule bemüht
-sich um die elterliche Mitarbeit, damit die Bildung der Schüler unter günstigsten Bedingungen erfolgen kann.
+Die Erziehung der Kinder obliegt primär den Eltern; die Schule bemüht sich
+um die elterliche Mitarbeit, damit die Bildung der Schüler unter günstigsten
+Bedingungen erfolgen kann.
 1
 
 Die Eltern verlangen keinen missbräuchlichen Urlaub und behindern nicht
@@ -253,7 +261,8 @@ Art. 13
 Die kommunalen Schulbehörden sind im öffentlichen Bildungswesen verpflichtet, den in den entsprechenden Gesetzen und Reglementen vorgesehenen, sowie den durch die kantonalen Behörden erlassenen Obliegenheiten nachzukommen.
 1
 
-Schüler, deren Entwicklung gefährdet ist, sind der Vormundschaftsbehörde anzuzeigen, wenn die Eltern nicht selber handeln oder nicht in der Lage
+Schüler, deren Entwicklung gefährdet ist, sind der Vormundschaftsbehörde
+anzuzeigen, wenn die Eltern nicht selber handeln oder nicht in der Lage
 sind, zu handeln.
 2
 
@@ -304,7 +313,8 @@ welche für den Schüler keine Gefahr darstellen). Die Arbeitsdauer für Schüle
 Stunden,
 4.
 unter Aufsicht erfolgtes Nachsitzen von vernünftiger und dem Alter des Kindes angepasster Dauer. Die Dauer des Nachsitzens
-für Schüler der Orientierungsschule darf höchstens zwei Stunden betragen,
+für Schüler der Orientierungsschule darf höchstens zwei Stunden
+betragen,
 5.
 Ausschluss aus einer Schulstunde; in diesem Fall darf der Schüler die Schule nicht verlassen und muss beaufsichtigt werden;
 durch die Klassenlehrperson der Orientierungsschule:
@@ -397,8 +407,8 @@ Art. 22
 
 Beschwerden
 
-Beschwerden gegen die Beschlüsse der Schulkommission oder des
-Schuldirektors sind innerhalb von 30 Tagen nach Bekanntgabe des Beschlusses an den Schulinspektor zu richten.
+Beschwerden gegen die Beschlüsse der Schulkommission oder des Schuldirektors sind innerhalb von 30 Tagen nach Bekanntgabe des Beschlusses
+an den Schulinspektor zu richten.
 1
 
 Beschwerden gegen die Beschlüsse des Schulinspektors sind innerhalb
@@ -429,8 +439,7 @@ Art. 24
 
 Erhebung der Busse
 
-Die aufgrund des vorliegenden Reglements ausgesprochenen Bussen
-werden durch den Staat Wallis erhoben und einkassiert.
+Die aufgrund des vorliegenden Reglements ausgesprochenen Bussen werden durch den Staat Wallis erhoben und einkassiert.
 1
 
 Art. 25
@@ -445,7 +454,8 @@ Art. 26
 
 Verfahren
 
-Gegen die im Rahmen des vorliegenden Reglements erfolgten Bussenverfügungen kann Einsprache und dann Beschwerde gemäss VVRG erhoben werden.
+Gegen die im Rahmen des vorliegenden Reglements erfolgten Bussenverfügungen kann Einsprache und dann Beschwerde gemäss VVRG erhoben
+werden.
 1
 
 Art. 27
@@ -511,6 +521,10 @@ Beschluss
 17.12.2015
 17.12.2015
 17.12.2015
+20.01.2021
+20.01.2021
+20.01.2021
+01.09.2021
 
 Inkrafttreten
 01.08.2004
@@ -522,6 +536,10 @@ Inkrafttreten
 01.08.2015
 01.08.2015
 01.08.2015
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
 
 Element
 Erlass
@@ -533,6 +551,10 @@ Art. 10 Abs. 1, d)
 Art. 11 Abs. 1
 Art. 11 Abs. 2
 Art. 11 Abs. 4
+Art. 9 Abs. 1
+Art. 9 Abs. 1bis
+Art. 9 Abs. 1ter
+Art. 7 Abs. 2
 
 Änderung
 Erstfassung
@@ -544,6 +566,10 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
 
 Quelle Publikation
 BO/Abl. 36/2004
@@ -555,6 +581,10 @@ BO/Abl. 52/2015
 BO/Abl. 52/2015
 BO/Abl. 52/2015
 BO/Abl. 52/2015
+RO/AGS 2021-006
+RO/AGS 2021-006
+RO/AGS 2021-006
+RO/AGS 2021-113
 
 11
 
@@ -565,6 +595,10 @@ Element
 Erlass
 Art. 1 Abs. 2
 Art. 2 Abs. 2
+Art. 7 Abs. 2
+Art. 9 Abs. 1
+Art. 9 Abs. 1bis
+Art. 9 Abs. 1ter
 Art. 9 Abs. 2
 Art. 10 Abs. 1, c)
 Art. 10 Abs. 1, d)
@@ -578,6 +612,10 @@ Beschluss
 14.07.2004
 17.12.2015
 17.12.2015
+01.09.2021
+20.01.2021
+20.01.2021
+20.01.2021
 17.12.2015
 17.12.2015
 17.12.2015
@@ -589,6 +627,10 @@ Inkrafttreten
 01.08.2004
 01.08.2015
 01.08.2015
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
 01.08.2015
 01.08.2015
 01.08.2015
@@ -602,6 +644,10 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -611,6 +657,10 @@ Quelle Publikation
 BO/Abl. 36/2004
 BO/Abl. 52/2015
 BO/Abl. 52/2015
+RO/AGS 2021-113
+RO/AGS 2021-006
+RO/AGS 2021-006
+RO/AGS 2021-006
 BO/Abl. 52/2015
 BO/Abl. 52/2015
 BO/Abl. 52/2015
