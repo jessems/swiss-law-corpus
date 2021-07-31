@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "423.123"
 title: "Verordnung über die Mittelschule"
 lang: "de"
-version: "2020-08-01"
-source: "https://www.lexfind.ch/tolv/189530/de"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/207858/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1738"
 format: "pdf"
 ---
@@ -13,20 +13,20 @@ format: "pdf"
 
 Verordnung
 über die Mittelschule (Mittelschulverordnung)
-Vom 3. Juni 2015 (Stand 1. August 2020)
+Vom 3. Juni 2015 (Stand 1. August 2021)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 24 Abs. 2 des Gesetzes über die Berufs- und Weiterbildung (GBW)
 vom 6. März 2007 1) die §§ 3, 4 Abs. 4, 7, 10 Abs. 2, 11, 20 Abs. 2, 24 Abs. 2, 26
-Abs. 2, 30 Abs. 2, 43 Abs. 2, 44 Abs. 2, 45 Abs. 3 und 4, 46 Abs. 4, 47 Abs. 4 und
-50 des Dekrets über die Mittelschulen (Mittelschuldekret) vom 20. Oktober
-2009 2) sowie Art. 14 Abs. 1 der Verordnung über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung, BMV) vom 24. Juni 2009 3),
+Abs. 2, 30 Abs. 2, 43 Abs. 2, 44 Abs. 2, 45 Abs. 3 und 4, 46 Abs. 4, 47 Abs. 4 und 50
+des Dekrets über die Mittelschulen (Mittelschuldekret) vom 20. Oktober 2009 2) sowie Art. 14 Abs. 1 der Verordnung über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung, BMV) vom 24. Juni 2009 3),
 beschliesst:
 
 1. Allgemeines
 § 1
 Geltungsbereich, Schultypen
-1 Die vorliegende Verordnung gilt für folgende Mittelschulen:
+1
+Die vorliegende Verordnung gilt für folgende Mittelschulen:
 a)
 Alte Kantonsschule Aarau,
 b)
@@ -39,6 +39,12 @@ e)
 Kantonsschule Wohlen,
 f)
 Kantonsschule Zofingen.
+2
+Die Mittelschulen führen folgende Schultypen:
+a)
+das Gymnasium an sämtlichen Kantonsschulen,
+b)
+die Handels- und die Informatikmittelschule an der Alten Kantonsschule Aarau und der Kantonsschule Baden,
 
 1)
 2)
@@ -49,47 +55,42 @@ SAR 423.120
 SR 412.103.1
 
 * Änderungstabellen am Schluss des Erlasses
-AGS 2015/6-3
+2015/6-03
 
 1
 
 423.123
-2 Die Mittelschulen führen folgende Schultypen:
-
-a)
-b)
 c)
 
-das Gymnasium an sämtlichen Kantonsschulen,
-die Handels- und die Informatikmittelschule an der Alten Kantonsschule Aarau und der Kantonsschule Baden,
-die Fachmittelschule mit den Berufsfeldern Erziehung und Gestaltung, Gesundheit, Soziale Arbeit und Kommunikation sowie mit den Fachmaturitätslehrgängen Pädagogik, Gesundheit, Soziale Arbeit, Kommunikation und Gestaltung an der Neuen Kantonsschule Aarau und an der Kantonsschule Wettingen. An der Fachmittelschule Wohlen werden die vorerwähnten Berufsfelder und Fachmaturitätslehrgänge mit Ausnahme des Berufsfelds und des
-Fachmaturitätslehrgangs Kommunikation geführt.
+die Fachmittelschule mit den Berufsfeldern Erziehung und Gestaltung, Gesundheit, Soziale Arbeit und Kommunikation sowie mit den Fachmaturitätslehrgängen Pädagogik, Gesundheit, Soziale Arbeit, Kommunikation und Gestaltung an der Neuen Kantonsschule Aarau und an der Kantonsschule Wettingen. An der Fachmittelschule Wohlen werden die vorerwähnten Berufsfelder
+und Fachmaturitätslehrgänge mit Ausnahme des Berufsfelds und des Fachmaturitätslehrgangs Kommunikation geführt.
 
 § 2
 Anhänge und Ressourcenzuteilung
-1 Die Anhänge regeln die Stundentafeln sowie die dazugehörigen Bestimmungen
+1
+Die Anhänge regeln die Stundentafeln sowie die dazugehörigen Bestimmungen
 zum betrieblichen Praxisaufenthalt (Langzeitpraktikum) und die Lehrpläne.
-2 Das Departement Bildung, Kultur und Sport (BKS) teilt den Schulen die verfügbaren Ressourcen gestützt auf die Stundentafeln im Rahmen des Globalbudgets zu.
-3 Die Kantonsschulen können im Rahmen der bewilligten Kredite zweisprachige
+2
+Das Departement Bildung, Kultur und Sport (BKS) teilt den Schulen die verfügbaren Ressourcen gestützt auf die Stundentafeln im Rahmen des Globalbudgets zu.
+3
+Die Kantonsschulen können im Rahmen der bewilligten Kredite zweisprachige
 Maturitätslehrgänge mit International Baccalaureate (IB) Diploma Programme anbieten.
 
 2. Schülerinnen und Schüler der Mittelschulen
 § 3
 Schülerinnen und Schüler
-1 Schülerinnen und Schüler der Mittelschulen absolvieren entweder eine der ordentlichen Ausbildungen an den Mittelschulen oder besuchen den Unterricht als
-Hospitantinnen und Hospitanten.
+1
+Schülerinnen und Schüler der Mittelschulen absolvieren entweder eine der ordentlichen Ausbildungen an den Mittelschulen oder besuchen den Unterricht als Hospitantinnen und Hospitanten.
 § 4
 Unterrichtsbesuch
-1 Die Schülerinnen und Schüler sind verpflichtet, den Unterricht in den obligatorischen Fächern und in den gewählten Freifächern zu besuchen.
-2 Die Schulleitung kann die Teilnahme an Veranstaltungen im Zusammenhang mit
-dem Unterricht für obligatorisch erklären.
-
+1
+Die Schülerinnen und Schüler sind verpflichtet, den Unterricht in den obligatorischen Fächern und in den gewählten Freifächern zu besuchen.
 2
-
-423.123
-
+Die Schulleitung kann die Teilnahme an Veranstaltungen im Zusammenhang mit
+dem Unterricht für obligatorisch erklären.
 § 4a * Angebote zur Begabtenförderung
-1 Die Mittelschulen bieten Schülerinnen und Schülern im Rahmen der Begabtenförderung die Möglichkeit, sich selbständig oder in kleinen Gruppen intensiv mit einem
+1
+Die Mittelschulen bieten Schülerinnen und Schülern im Rahmen der Begabtenförderung die Möglichkeit, sich selbständig oder in kleinen Gruppen intensiv mit einem
 Fachgebiet auseinander zu setzen. Es handelt sich namentlich um folgende Angebote:
 a)
 Teilnahme an Workshops und Wettbewerbsvorbereitungen,
@@ -97,10 +98,16 @@ b)
 Teilnahme an anspruchsvollen, individuellen Projekten,
 c)
 Teilnahme an Veranstaltungen der universitären Hochschulen.
-2 Leistungsfähigen und -willigen Schülerinnen und Schülern kann das Überspringen
+2
+Leistungsfähigen und -willigen Schülerinnen und Schülern kann das Überspringen
 einer Klasse gestattet werden.
+
+2
+
+423.123
 § 4b * Teilnahmevoraussetzungen und Entscheid
-1 An den Angeboten der Begabtenförderung können Schülerinnen und Schüler teilnehmen,
+1
+An den Angeboten der Begabtenförderung können Schülerinnen und Schüler teilnehmen,
 a)
 deren kognitive Leistungsfähigkeit dokumentiert ist,
 b)
@@ -110,22 +117,43 @@ welche die von der Schule festgelegten Anforderungskriterien zum Besuch
 des gewünschten Angebots erfüllen und
 d)
 die über eine Empfehlung einer ihrer Lehrpersonen verfügen.
-2 Die Schulleitung entscheidet über die Teilnahme an einem Angebot oder über das
+2
+Die Schulleitung entscheidet über die Teilnahme an einem Angebot oder über das
 Überspringen einer Klasse und eröffnet den Entscheid.
 § 5
 Dispensation vom Unterricht
-1 Die Schulleitung entscheidet über Gesuche betreffend Dispensation vom Besuch
+1
+Die Schulleitung entscheidet über Gesuche betreffend Dispensation vom Besuch
 einzelner Fächer.
-2 Soll eine Dispensation aus gesundheitlichen Gründen erfolgen, kann die Schulärztin beziehungsweise der Schularzt beigezogen werden.
+2
+Soll eine Dispensation aus gesundheitlichen Gründen erfolgen, kann die Schulärztin beziehungsweise der Schularzt beigezogen werden.
 § 6
 Absenzen und Urlaub
-1 Das Absenzen- und Urlaubswesen ist in der von der Schulleitung zu erlassenden
+1
+Das Absenzen- und Urlaubswesen ist in der von der Schulleitung zu erlassenden
 Schulordnung geregelt.
 § 7
 Schulfreie Tage
-1 In Bezug auf die schulfreien Tage ist § 9 Abs. 1 der Verordnung über die Volksschule vom 27. Juni 2012 1) anwendbar.
-2 Die Schulleitung entscheidet über allfällige zusätzliche schulfreie Tage.
-
+1
+In Bezug auf die schulfreien Tage ist § 9 Abs. 1 der Verordnung über die Volksschule vom 27. Juni 2012 1) anwendbar.
+2
+Die Schulleitung entscheidet über allfällige zusätzliche schulfreie Tage.
+§ 8
+Einhaltung der Schulordnung
+1
+Die Schülerinnen und Schüler haben die Schulordnung zu befolgen.
+2
+Soweit nicht disziplinarische Massnahmen gemäss § 48 des Mittelschuldekrets zu
+treffen sind, können bei Verstössen gegen die Schulordnung im Rahmen der geltenden gesetzlichen Bestimmungen pädagogisch sinnvolle Anordnungen getroffen werden:
+a)
+während des Unterrichts durch die betreffenden Lehrpersonen,
+b)
+im Übrigen durch die Abteilungslehrperson und die Schulleitung.
+§ 9
+Freiwilliger Austritt
+1
+Der freiwillige Austritt einer Schülerin oder eines Schülers aus der Mittelschule im
+Lauf der Schulzeit ist der Schulleitung schriftlich mitzuteilen.
 1)
 
 SAR 421.313
@@ -133,235 +161,262 @@ SAR 421.313
 3
 
 423.123
-§ 8
-Einhaltung der Schulordnung
-1 Die Schülerinnen und Schüler haben die Schulordnung zu befolgen.
-2 Soweit nicht disziplinarische Massnahmen gemäss § 48 des Mittelschuldekrets zu
-treffen sind, können bei Verstössen gegen die Schulordnung im Rahmen der geltenden gesetzlichen Bestimmungen pädagogisch sinnvolle Anordnungen getroffen
-werden:
-a)
-während des Unterrichts durch die betreffenden Lehrpersonen,
-b)
-im Übrigen durch die Abteilungslehrperson und die Schulleitung.
-§ 9
-Freiwilliger Austritt
-1 Der freiwillige Austritt einer Schülerin oder eines Schülers aus der Mittelschule im
-Lauf der Schulzeit ist der Schulleitung schriftlich mitzuteilen.
-2 Die Austretenden erhalten eine Bestätigung über die Art und Dauer ihres Schulbesuchs.
+2
+
+Die Austretenden erhalten eine Bestätigung über die Art und Dauer ihres Schulbesuchs.
 § 10
 Schülerorganisation
-1 Die Schülerinnen und Schüler können eine Schülerorganisation bilden. Die Statuten bedürfen der Genehmigung durch die Schulleitung.
-2 Die Schülerorganisation kann der Schulleitung in allen mit der Schule zusammenhängenden Fragen Anträge zur Prüfung unterbreiten.
+1
+Die Schülerinnen und Schüler können eine Schülerorganisation bilden. Die Statuten bedürfen der Genehmigung durch die Schulleitung.
+2
+Die Schülerorganisation kann der Schulleitung in allen mit der Schule zusammenhängenden Fragen Anträge zur Prüfung unterbreiten.
 § 11
 Individuelle Anliegen und Anliegen von Abteilungen
-1 Bei schulischen Problemen können sich die Schülerinnen und Schüler jederzeit an
+1
+Bei schulischen Problemen können sich die Schülerinnen und Schüler jederzeit an
 die zuständigen Fach- und Abteilungslehrpersonen sowie an die Mitglieder der
 Schulleitung wenden.
-2 Die einzelnen Abteilungen haben das Recht, die Einberufung einer Abteilungskonferenz zu beantragen und vor dieser ihr Anliegen zu vertreten.
+2
+Die einzelnen Abteilungen haben das Recht, die Einberufung einer Abteilungskonferenz zu beantragen und vor dieser ihr Anliegen zu vertreten.
 
 3. Aufnahme
 3.1. Allgemeines
 § 12
 Altersgrenze
-1 Schülerinnen und Schüler werden in der Regel bis zum vollendeten 18. Altersjahr
+1
+Schülerinnen und Schüler werden in der Regel bis zum vollendeten 18. Altersjahr
 in eine 1. Klasse einer Mittelschule aufgenommen. *
 
-4
-
-423.123
 3.2. Prüfungsfreie Aufnahme in die 1. Klasse aller Schultypen
 § 13
 Anmeldung
-1 Schülerinnen und Schüler der Abschlussklassen der Bezirks- und Sekundarschulen können sich mit Zustimmung der Eltern bis zum 28. Februar über die Anmeldeplattform des BKS für die gewünschte Mittelschule anmelden.
-2 Die Bezirks- und Sekundarschulen übermitteln den Mittelschulen jeweils bis zum
+1
+Schülerinnen und Schüler der Abschlussklassen der Bezirks- und Sekundarschulen können sich mit Zustimmung der Eltern bis zum 28. Februar über die Anmeldeplattform des BKS für die gewünschte Mittelschule anmelden.
+2
+Die Bezirks- und Sekundarschulen übermitteln den Mittelschulen jeweils bis zum
 20. Juni die Abschlussnoten der angemeldeten Schülerinnen und Schüler.
 § 14
 Aufnahme in die 1. Klasse des Gymnasiums
-1 Wer am Ende der Abschlussklasse der Bezirksschule in den Fächern und nach
-Berechnung gemäss Anhang 23 einen arithmetisch auf eine Dezimalstelle gerundeten Notendurchschnitt von mindestens 4,7 erzielt hat, wird definitiv in die 1. Klasse
-des Gymnasiums aufgenommen.
-2 Wer am Ende des 1. Semesters der Abschlussklasse der Bezirksschule in den Fächern und nach Berechnung gemäss Anhang 24 einen arithmetisch auf eine Dezimalstelle gerundeten Notendurchschnitt von mindestens 4,7 erzielt hat und diesen
+1
+Wer am Ende der Abschlussklasse der Bezirksschule in den Fächern und nach Berechnung gemäss Anhang 23 einen arithmetisch auf eine Dezimalstelle gerundeten
+Notendurchschnitt von mindestens 4,7 erzielt hat, wird definitiv in die 1. Klasse des
+Gymnasiums aufgenommen.
+4
+
+423.123
+2
+
+Wer am Ende des 1. Semesters der Abschlussklasse der Bezirksschule in den Fächern und nach Berechnung gemäss Anhang 24 einen arithmetisch auf eine Dezimalstelle gerundeten Notendurchschnitt von mindestens 4,7 erzielt hat und diesen
 Notendurchschnitt am Ende der Abschlussklasse der Bezirksschule nicht erreicht,
 wird provisorisch in die 1. Klasse des Gymnasiums aufgenommen.
 § 15
-
 Aufnahme in die 1. Klasse der Handels-, Informatik- oder Fachmittelschule
-1 Wer am Ende der Abschlussklasse der Bezirks- beziehungsweise Sekundarschule
+1
+Wer am Ende der Abschlussklasse der Bezirks- beziehungsweise Sekundarschule
 in den Fächern und nach Berechnung gemäss Anhang 23 beziehungsweise 25 einen
 arithmetisch auf eine Dezimalstelle gerundeten Notendurchschnitt von mindestens
-4,4 beziehungsweise 5,3 erzielt hat, wird definitiv in die 1. Klasse der Handels-,
-Informatik- oder Fachmittelschule aufgenommen.
-2 Wer am Ende des 1. Semesters der Abschlussklasse der Bezirks- beziehungsweise
+4,4 beziehungsweise 5,3 erzielt hat, wird definitiv in die 1. Klasse der Handels-, Informatik- oder Fachmittelschule aufgenommen.
+2
+Wer am Ende des 1. Semesters der Abschlussklasse der Bezirks- beziehungsweise
 Sekundarschule in den Fächern und nach Berechnung gemäss Anhang 24 beziehungsweise 26 einen arithmetisch auf eine Dezimalstelle gerundeten Notendurchschnitt von mindestens 4,4 beziehungsweise 5,3 erzielt hat und diesen Notendurchschnitt am Ende der Abschlussklasse der Bezirks- beziehungsweise Sekundarschule
 nicht erreicht, wird provisorisch in die 1. Klasse der Handels-, Informatik- oder
 Fachmittelschule aufgenommen.
 § 16
 Gültigkeit
-1 Die Notendurchschnitte gemäss den §§ 14 und 15 berechtigen zum einmaligen
-Eintritt in einen Mittelschullehrgang auf Beginn eines der beiden Schuljahre, die im
-Anschluss an die 3. Klasse der Bezirks- oder Sekundarschule folgen. *
+1
+Die Notendurchschnitte gemäss den §§ 14 und 15 berechtigen zum einmaligen Eintritt in einen Mittelschullehrgang auf Beginn eines der beiden Schuljahre, die im Anschluss an die 3. Klasse der Bezirks- oder Sekundarschule folgen. *
 
-5
-
-423.123
 3.3. Aufnahme in die 1. Klasse aller Schultypen mittels
 Aufnahmeprüfung
 § 17
 Zulassung zur Aufnahmeprüfung
-1 Zur Aufnahmeprüfung an das Gymnasium wird zugelassen, wer im Vorjahr die
+1
+Zur Aufnahmeprüfung an das Gymnasium wird zugelassen, wer im Vorjahr die
 3. Klasse der Bezirksschule absolviert hat oder über eine Vorbildung verfügt, wie sie
 von der entsprechenden Stufe anderer gleichwertiger Schulen vermittelt wird. *
-2 Zur Aufnahmeprüfung an die Handels-, Informatik- und Fachmittelschulen wird
+2
+Zur Aufnahmeprüfung an die Handels-, Informatik- und Fachmittelschulen wird
 zugelassen, wer im Vorjahr die 3. Klasse der Bezirks- oder Sekundarschule absolviert hat oder über eine Vorbildung verfügt, wie sie von der entsprechenden Stufe
 anderer gleichwertiger Schulen vermittelt wird. *
 § 18
 Leitung, Anmeldetermin und -verfahren
-1 Die Aufnahmeprüfungen stehen unter der Leitung der jeweils zuständigen Mittelschule. Das BKS legt in Absprache mit der Rektorenkonferenz jährlich fest, welche
+1
+Die Aufnahmeprüfungen stehen unter der Leitung der jeweils zuständigen Mittelschule. Das BKS legt in Absprache mit der Rektorenkonferenz jährlich fest, welche
 Mittelschulen die Leitung der Aufnahmeprüfungen innehaben.
-2 Die Schülerinnen und Schüler melden sich jeweils bis zum 28. Februar über die
+5
+
+423.123
+2
+
+Die Schülerinnen und Schüler melden sich jeweils bis zum 28. Februar über die
 Anmeldeplattform des BKS für die Aufnahmeprüfung an das Gymnasium oder an
 die Handels-, Informatik- und Fachmittelschule an.
 § 19
 Prüfungstermine und -orte
-1 Das BKS legt die Prüfungstermine und -orte auf Vorschlag der Rektorenkonferenz
+1
+Das BKS legt die Prüfungstermine und -orte auf Vorschlag der Rektorenkonferenz
 fest und schreibt diese öffentlich aus.
 § 20
 Anforderungsprofil der jeweiligen Aufnahmeprüfung und Wegleitung
-1 Die jeweilige Aufnahmeprüfung orientiert sich am Anforderungsprofil des aufnehmenden Schultyps.
-2 Die Gymnasien verfassen eine einheitliche Prüfungswegleitung hinsichtlich des
-Erstellungs-, Validierungs- sowie Auswertungsverfahrens und unterbreiten diese
+1
+Die jeweilige Aufnahmeprüfung orientiert sich am Anforderungsprofil des aufnehmenden Schultyps.
+2
+Die Gymnasien verfassen eine einheitliche Prüfungswegleitung hinsichtlich des Erstellungs-, Validierungs- sowie Auswertungsverfahrens und unterbreiten diese
 dem BKS zur Genehmigung.
-3 Die Handels-, Informatik- und Fachmittelschulen verfassen eine einheitliche Prüfungswegleitung hinsichtlich des Erstellungs-, Validierungs- sowie Auswertungsverfahrens und unterbreiten diese dem BKS zur Genehmigung.
+3
+Die Handels-, Informatik- und Fachmittelschulen verfassen eine einheitliche Prüfungswegleitung hinsichtlich des Erstellungs-, Validierungs- sowie Auswertungsverfahrens und unterbreiten diese dem BKS zur Genehmigung.
 § 21
 Prüfungsfächer
-1 An den Aufnahmeprüfungen werden die Fächer Deutsch, Französisch, Englisch
+1
+An den Aufnahmeprüfungen werden die Fächer Deutsch, Französisch, Englisch
 und Mathematik schriftlich geprüft.
-
-6
-
-423.123
 § 22
 Bestehensnorm
-1 Der Durchschnitt der Prüfungsnoten in Englisch und Französisch ergibt die Fachnote Fremdsprachen.
-2 Die jeweilige Aufnahmeprüfung ist bestanden, wenn
+1
+Der Durchschnitt der Prüfungsnoten in Englisch und Französisch ergibt die Fachnote Fremdsprachen.
+2
+Die jeweilige Aufnahmeprüfung ist bestanden, wenn
 a)
 die Fachnote Fremdsprachen und die Fachnoten in den beiden anderen Prüfungsfächern einen Notendurchschnitt von wenigstens 4 ergeben und
 b)
 von den drei Fachnoten nicht mehr als eine Note unter 4 erzielt wurde.
-3 Die Noten in sämtlichen Prüfungsfächern und die Fachnote Fremdsprachen werden
+3
+Die Noten in sämtlichen Prüfungsfächern und die Fachnote Fremdsprachen werden
 auf halbe Noten gerundet. Der Durchschnitt der drei Fachnoten wird auf eine Dezimalstelle gerundet.
 § 23
 Aufnahme und Wiederholung der Aufnahmeprüfung
-1 In die 1. Klasse einer Mittelschule wird definitiv aufgenommen, wer die Aufnahmeprüfung in den jeweiligen Schultyp besteht.
-2 Die Schulleitung entscheidet über die Aufnahme und eröffnet den Entscheid.
-3 Die Aufnahmeprüfung kann einmal wiederholt werden.
+1
+In die 1. Klasse einer Mittelschule wird definitiv aufgenommen, wer die Aufnahmeprüfung in den jeweiligen Schultyp besteht.
+2
+Die Schulleitung entscheidet über die Aufnahme und eröffnet den Entscheid.
+3
+Die Aufnahmeprüfung kann einmal wiederholt werden.
+
+6
+
+423.123
 § 24
 Gültigkeit
-1 Eine bestandene Aufnahmeprüfung berechtigt zum einmaligen Eintritt in einen
+1
+Eine bestandene Aufnahmeprüfung berechtigt zum einmaligen Eintritt in einen
 Mittelschullehrgang auf Beginn eines der beiden auf die Prüfung folgenden Schuljahre. *
 § 25
 Verstösse gegen die Prüfungsordnung *
-1 Die Schulleitung erklärt die ganze Aufnahmeprüfung für ungültig, wenn unredliche Handlungen begangen, insbesondere wenn unerlaubte Hilfsmittel mitgeführt
-werden, sowie bei unentschuldigtem Nichterscheinen zu einer der Prüfungen. Die
-Kandidatinnen und Kandidaten sind vor Beginn der Abschlussprüfung von der
-Schulleitung darauf aufmerksam zu machen. *
-2 Die Aufnahmeprüfung kann am nächsten Prüfungstermin wiederholt werden, sofern es sich bei der für ungültig erklärten Prüfung um den ersten Versuch gehandelt
+1
+Die Schulleitung erklärt die ganze Aufnahmeprüfung für ungültig, wenn unredliche
+Handlungen begangen, insbesondere wenn unerlaubte Hilfsmittel mitgeführt werden, sowie bei unentschuldigtem Nichterscheinen zu einer der Prüfungen. Die Kandidatinnen und Kandidaten sind vor Beginn der Abschlussprüfung von der Schulleitung darauf aufmerksam zu machen. *
+2
+Die Aufnahmeprüfung kann am nächsten Prüfungstermin wiederholt werden, sofern es sich bei der für ungültig erklärten Prüfung um den ersten Versuch gehandelt
 hat.
 
 3.4. Aufnahme in die 1. Klasse auf Gesuch
 § 26
 Aufnahme in die 1. Klasse aller Schultypen
-1 Wer die 3. Klasse der Bezirks- oder Sekundarschule besucht hat, jedoch aus wichtigem Grund den für die Aufnahme an eine Mittelschule erforderlichen Notendurchschnitt gemäss den §§ 14 und 15 nicht erzielt hat, kann auf Gesuch hin in eine
+1
+Wer die 3. Klasse der Bezirks- oder Sekundarschule besucht hat, jedoch aus wichtigem Grund den für die Aufnahme an eine Mittelschule erforderlichen Notendurchschnitt gemäss den §§ 14 und 15 nicht erzielt hat, kann auf Gesuch hin in eine
 1. Klasse einer Mittelschule aufgenommen werden. *
+2
+Das Gesuch muss bei der Schulleitung derjenigen Mittelschule eingereicht werden,
+an der die Aufnahme erfolgen soll. Dem Gesuch sind beizulegen:
+a)
+ein Empfehlungsschreiben der abgebenden Schule, das die Entwicklungsprognose der Schülerin oder des Schülers im gewünschten Schultyp an der Mittelschule zu enthalten hat und
+b)
+weitere Belege, die das Nichterreichen des erforderlichen Notendurchschnitts
+begründen.
+3
+Über die provisorische Aufnahme der Gesuchstellerin oder des Gesuchstellers entscheidet die Schulleitung und eröffnet den Entscheid.
+4
+Bei Schülerinnen und Schülern, die sich an einer ausserkantonalen Mittelschule anmelden möchten, entscheidet das BKS, ob sie die Voraussetzungen für eine provisorische Aufnahme in eine Mittelschule gemäss den Absätzen 1 und 2 erfüllen.
+§ 27
+Vorzeitige Aufnahme in die 1. Klasse des Gymnasiums
+1
+Sehr leistungsfähige Schülerinnen und Schüler der Bezirksschule können auf Gesuch der Eltern vorzeitig in die 1. Klasse des Gymnasiums aufgenommen werden.
+2
+Über die provisorische Aufnahme der Gesuchstellerin oder des Gesuchstellers entscheidet die Schulleitung und eröffnet den Entscheid.
 
 7
 
 423.123
-2 Das Gesuch muss bei der Schulleitung derjenigen Mittelschule eingereicht werden,
+3
 
-an der die Aufnahme erfolgen soll. Dem Gesuch sind beizulegen:
-a)
-ein Empfehlungsschreiben der abgebenden Schule, das die Entwicklungsprognose der Schülerin oder des Schülers im gewünschten Schultyp an der
-Mittelschule zu enthalten hat und
-b)
-weitere Belege, die das Nichterreichen des erforderlichen Notendurchschnitts
-begründen.
-3 Über die provisorische Aufnahme der Gesuchstellerin oder des Gesuchstellers
-entscheidet die Schulleitung und eröffnet den Entscheid.
-4 Bei Schülerinnen und Schülern, die sich an einer ausserkantonalen Mittelschule
-anmelden möchten, entscheidet das BKS, ob sie die Voraussetzungen für eine provisorische Aufnahme in eine Mittelschule gemäss den Absätzen 1 und 2 erfüllen.
-§ 27
-Vorzeitige Aufnahme in die 1. Klasse des Gymnasiums
-1 Sehr leistungsfähige Schülerinnen und Schüler der Bezirksschule können auf Gesuch der Eltern vorzeitig in die 1. Klasse des Gymnasiums aufgenommen werden.
-2 Über die provisorische Aufnahme der Gesuchstellerin oder des Gesuchstellers
-entscheidet die Schulleitung und eröffnet den Entscheid.
-3 Bei Schülerinnen und Schüler, die sich an einer ausserkantonalen Mittelschule
-anmelden möchten, entscheidet das BKS, ob sie die Voraussetzungen für eine provisorische Aufnahme in ein Gymnasium gemäss Absatz 1 erfüllen.
+Bei Schülerinnen und Schüler, die sich an einer ausserkantonalen Mittelschule anmelden möchten, entscheidet das BKS, ob sie die Voraussetzungen für eine provisorische Aufnahme in ein Gymnasium gemäss Absatz 1 erfüllen.
 
 3.5. Aufnahme in Speziallehrgänge am Gymnasium
 § 28
 Aufnahme in zweisprachige Lehrgänge
-1 Schülerinnen und Schüler, die in die 1. Klasse des Gymnasiums eintreten, können
+1
+Schülerinnen und Schüler, die in die 1. Klasse des Gymnasiums eintreten, können
 im Rahmen der verfügbaren Plätze in einen zweisprachigen Lehrgang aufgenommen
 werden.
-2 Übersteigen an einer Schule die Anmeldungen die Anzahl Plätze, entscheidet die
+2
+Übersteigen an einer Schule die Anmeldungen die Anzahl Plätze, entscheidet die
 Schulleitung über die Aufnahme nach Massgabe der Leistungen im Zeugnis der
 3. Klasse der Bezirksschule oder in der Aufnahmeprüfung und aufgrund schulorganisatorischer Gegebenheiten. *
-3 Über die Vergabe von im Lauf eines Lehrgangs frei werdenden Plätzen entscheidet
+3
+Über die Vergabe von im Lauf eines Lehrgangs frei werdenden Plätzen entscheidet
 die Schulleitung aufgrund der Leistungen in den Promotionsfächern.
 § 29
 Aufnahme in das zweisprachige IB Diploma Programme
-1 Schülerinnen und Schüler, die bereits einen zweisprachigen Lehrgang besuchen,
+1
+Schülerinnen und Schüler, die bereits einen zweisprachigen Lehrgang besuchen,
 können im Rahmen der verfügbaren Plätze zu Beginn der 3. Klasse in das IB Diploma Programme aufgenommen werden.
+2
+Über die Aufnahme entscheidet die Schulleitung nach Massgabe der Leistungen in
+den Promotionsfächern im Zeugnis der 1. Klasse und aufgrund eines Motivationsgesprächs.
+3
+Das IB Diploma Programme oder Teile davon können nicht wiederholt werden.
+4
+Wer am Ende der 3. Klasse die erforderlichen Leistungen für den weiteren Besuch
+des IB Diploma Programmes nicht erfüllt, wird einer anderen Abteilung zugeteilt.
+§ 30
+Aufnahme in den Lehrgang für Spitzensportlerinnen und -sportler
+1
+Schülerinnen und Schüler, die in die 1. Klasse des Gymnasiums eintreten, können
+im Rahmen der verfügbaren Plätze den Lehrgang für Spitzensportlerinnen und
+-sportler absolvieren, sofern sie die Eignungsabklärung erfolgreich durchlaufen.
 
 8
 
 423.123
-2 Über die Aufnahme entscheidet die Schulleitung nach Massgabe der Leistungen in
-
-den Promotionsfächern im Zeugnis der 1. Klasse und aufgrund eines Motivationsgesprächs.
-3 Das IB Diploma Programme oder Teile davon können nicht wiederholt werden.
-4 Wer am Ende der 3. Klasse die erforderlichen Leistungen für den weiteren Besuch
-des IB Diploma Programmes nicht erfüllt, wird einer anderen Abteilung zugeteilt.
-§ 30
-Aufnahme in den Lehrgang für Spitzensportlerinnen und -sportler
-1 Schülerinnen und Schüler, die in die 1. Klasse des Gymnasiums eintreten, können
-im Rahmen der verfügbaren Plätze den Lehrgang für Spitzensportlerinnen und
--sportler absolvieren, sofern sie die Eignungsabklärung erfolgreich durchlaufen.
-
 3.6. Aufnahme ins Hospitium und Übertritt ins Definitivum
 § 31
 Hospitantinnen und Hospitanten
-1 Hospitantinnen und Hospitanten besuchen den Unterricht gemäss den vereinbarten
-Bedingungen für eine im Voraus festgelegte Zeitspanne. Anders als in höheren
-Klassen können als Hospitantinnen und Hospitanten in eine 1. Klasse nur Personen
-aufgenommen werden, welche die Sekundarstufe I nicht oder nicht regulär durchlaufen haben.
-2 Hospitantinnen und Hospitanten können nach Ablauf ihres Hospitiums als Schülerinnen und Schüler definitiv aufgenommen werden und eine der ordentlichen Ausbildungen an den Mittelschulen absolvieren.
-3 Die Schulleitung entscheidet über die jeweilige Aufnahme und eröffnet den Entscheid.
+1
+Hospitantinnen und Hospitanten besuchen den Unterricht gemäss den vereinbarten
+Bedingungen für eine im Voraus festgelegte Zeitspanne. Anders als in höheren Klas sen können als Hospitantinnen und Hospitanten in eine 1. Klasse nur Personen auf genommen werden, welche die Sekundarstufe I nicht oder nicht regulär durchlaufen
+haben.
+2
+Hospitantinnen und Hospitanten können nach Ablauf ihres Hospitiums als Schülerinnen und Schüler definitiv aufgenommen werden und eine der ordentlichen Ausbildungen an den Mittelschulen absolvieren.
+3
+Die Schulleitung entscheidet über die jeweilige Aufnahme und eröffnet den Entscheid.
 
 3.7. Aufnahme und Übertritt im Laufe des Lehrgangs
 § 32
 Aufnahme von Schülerinnen und Schülern im Laufe des Lehrgangs
-1 Schülerinnen und Schüler, die gestützt auf § 4 Abs. 3 des Mittelschuldekrets eintreten, behalten ihren bisherigen Promotionsstatus bei.
-2 Über die provisorische oder definitive Aufnahme übriger Bewerberinnen und Bewerber entscheidet die Schulleitung und eröffnet den Entscheid.
+1
+Schülerinnen und Schüler, die gestützt auf § 4 Abs. 3 des Mittelschuldekrets eintreten, behalten ihren bisherigen Promotionsstatus bei.
+2
+Über die provisorische oder definitive Aufnahme übriger Bewerberinnen und Bewerber entscheidet die Schulleitung und eröffnet den Entscheid.
 § 33
 
 Übertritt vom Gymnasium in die Handels-, Informatik- oder Fachmittelschule
-1 Schülerinnen und Schüler, die ins Gymnasium aufgenommen wurden, sind berechtigt, im Laufe des ersten Schuljahrs in die Handels-, Informatik- oder Fachmittelschule überzutreten. *
-
-9
-
-423.123
-2 Die
-
-übertretenden Schülerinnen und Schüler werden definitiv in die Handels-,
-Informatik- oder Fachmittelschule aufgenommen. *
+1
+Schülerinnen und Schüler, die ins Gymnasium aufgenommen wurden, sind berechtigt, im Laufe des ersten Schuljahrs in die Handels-, Informatik- oder Fachmittelschule überzutreten. *
+2
+Die übertretenden Schülerinnen und Schüler werden definitiv in die Handels-, Informatik- oder Fachmittelschule aufgenommen. *
 
 3.8. Aufnahme in Fachmaturitätslehrgänge
 § 34
 Aufnahme in den Fachmaturitätslehrgang Pädagogik
-1 Wer den Fachmittelschulausweis im Berufsfeld Erziehung und Gestaltung erworben hat, wird in den Fachmaturitätslehrgang Pädagogik aufgenommen. *
-2 Wer den Fachmittelschulausweis in einem anderen Berufsfeld erworben hat, muss
+1
+Wer den Fachmittelschulausweis im Berufsfeld Erziehung und Gestaltung erworben hat, wird in den Fachmaturitätslehrgang Pädagogik aufgenommen. *
+
+9
+
+423.123
+2
+
+Wer den Fachmittelschulausweis in einem anderen Berufsfeld erworben hat, muss
 während zwei Jahren Psychologie/Pädagogik als berufsfeldbezogenes Fach oder
 Freifach belegt haben sowie entweder *
 a)
@@ -372,145 +427,171 @@ Bildnerisches Gestalten als Grundlagenfach und mindestens ein Jahr Instrumentalu
 besucht haben, um in den Fachmaturitätslehrgang Pädagogik aufgenommen zu werden.
 § 35
 Aufnahme in den Fachmaturitätslehrgang Gesundheit
-1 In den Fachmaturitätslehrgang Gesundheit wird aufgenommen, wer den Fachmittelschulausweis im Berufsfeld Gesundheit oder wer den Fachmittelschulausweis in
-einem anderen Berufsfeld erworben hat und während zwei Jahren Psychologie/Pädagogik als berufsfeldbezogenes Fach oder Freifach besucht und die selbständige Arbeit im Bereich Naturwissenschaften mit Praktikum absolviert hat.
-2 Schülerinnen und Schüler, die das Praktikum, das Einführungs- und das Vertiefungsmodul des Fachmaturitätslehrgangs im Rahmen des Bildungsgangs Pflegefachfrau/Pflegefachmann HF oder Fachfrau/Fachmann Operationstechnik HF an der
-Höheren Fachschule Gesundheit und Soziales Aarau absolvieren, müssen einen
-Fachmittelschulausweis besitzen und das Zulassungsverfahren zu einem der vorerwähnten Bildungsgänge erfolgreich durchlaufen haben, um in den Fachmaturitätslehrgang aufgenommen zu werden.
+1
+In den Fachmaturitätslehrgang Gesundheit wird aufgenommen, wer den Fachmittelschulausweis im Berufsfeld Gesundheit oder wer den Fachmittelschulausweis in
+einem anderen Berufsfeld erworben hat und während zwei Jahren Psychologie/Pädagogik als berufsfeldbezogenes Fach oder Freifach besucht und die selbständige
+Arbeit im Bereich Naturwissenschaften mit Praktikum absolviert hat.
+2
+Schülerinnen und Schüler, die das Praktikum, das Einführungs- und das Vertiefungsmodul des Fachmaturitätslehrgangs im Rahmen des Bildungsgangs Pflegefachfrau/Pflegefachmann HF oder Fachfrau/Fachmann Operationstechnik HF an der Höheren Fachschule Gesundheit und Soziales Aarau absolvieren, müssen einen Fachmittelschulausweis besitzen und das Zulassungsverfahren zu einem der vorerwähnten Bildungsgänge erfolgreich durchlaufen haben, um in den Fachmaturitätslehrgang
+aufgenommen zu werden.
 § 36
 Aufnahme in den Fachmaturitätslehrgang Soziale Arbeit
-1 In den Fachmaturitätslehrgang Soziale Arbeit wird aufgenommen, wer den Fachmittelschulausweis im Berufsfeld Soziale Arbeit oder wer den Fachmittelschulausweis in einem anderen Berufsfeld erworben hat und während zwei Jahren Psychologie/Pädagogik als berufsfeldbezogenes Fach oder Freifach besucht und die selbständige Arbeit im Bereich Sozialwissenschaften absolviert hat.
+1
+In den Fachmaturitätslehrgang Soziale Arbeit wird aufgenommen, wer den Fachmittelschulausweis im Berufsfeld Soziale Arbeit oder wer den Fachmittelschulausweis in einem anderen Berufsfeld erworben hat und während zwei Jahren Psychologie/Pädagogik als berufsfeldbezogenes Fach oder Freifach besucht und die selbständige Arbeit im Bereich Sozialwissenschaften absolviert hat.
+2
+Schülerinnen und Schüler, die das Praktikum, das Einführungs- und das Vertiefungsmodul des Fachmaturitätslehrgangs im Rahmen des Bildungsgangs
+Sozialpädagogin/Sozialpädagoge HF an der Höheren Fachschule Gesundheit und
+Soziales Aarau absolvieren, müssen einen Fachmittelschulausweis besitzen und das
+Zulassungsverfahren zum vorerwähnten Bildungsgang erfolgreich durchlaufen haben, um in den Fachmaturitätslehrgang aufgenommen zu werden.
 
 10
 
 423.123
-2 Schülerinnen und Schüler, die das Praktikum, das Einführungs- und das Vertie-
-
-fungsmodul des Fachmaturitätslehrgangs im Rahmen des Bildungsgangs Sozialpädagogin/Sozialpädagoge HF an der Höheren Fachschule Gesundheit und Soziales
-Aarau absolvieren, müssen einen Fachmittelschulausweis besitzen und das Zulassungsverfahren zum vorerwähnten Bildungsgang erfolgreich durchlaufen haben, um
-in den Fachmaturitätslehrgang aufgenommen zu werden.
 § 37
 Aufnahme in den Fachmaturitätslehrgang Kommunikation
-1 In den Fachmaturitätslehrgang Kommunikation wird aufgenommen, wer den
-Fachmittelschulausweis im Berufsfeld Kommunikation oder wer den Fachmittelschulausweis in einem anderen Berufsfeld erworben hat und während zwei Jahren
-(2. und 3. Klasse) Informatik als berufsfeldbezogenes Fach oder Freifach besucht
-und die selbständige Arbeit im Bereich Medienkunde absolviert hat.
+1
+In den Fachmaturitätslehrgang Kommunikation wird aufgenommen, wer den Fachmittelschulausweis im Berufsfeld Kommunikation oder wer den Fachmittelschulausweis in einem anderen Berufsfeld erworben hat und während zwei Jahren (2. und
+3. Klasse) Informatik als berufsfeldbezogenes Fach oder Freifach besucht und die
+selbständige Arbeit im Bereich Medienkunde absolviert hat.
 § 38
 Aufnahme in den Fachmaturitätslehrgang Gestaltung
-1 In den Fachmaturitätslehrgang Gestaltung wird aufgenommen, wer einen Fachmittelschulausweis erworben und das Aufnahmeverfahren in das gestalterische Propädeutikum an der Schule für Gestaltung Aargau erfolgreich durchlaufen hat.
+1
+In den Fachmaturitätslehrgang Gestaltung wird aufgenommen, wer einen Fachmittelschulausweis erworben und das Aufnahmeverfahren in das gestalterische Propädeutikum an der Schule für Gestaltung Aargau erfolgreich durchlaufen hat.
 
 4. Lehrpersonen und weitere Mitarbeitende
 § 39
 Abteilungslehrperson
 1
 Die Rektorin beziehungsweise der Rektor setzt für jede Abteilung eine Abteilungslehrperson ein.
-2 Die Aufgaben als Abteilungslehrperson umfassen insbesondere die Betreuung der
+2
+Die Aufgaben als Abteilungslehrperson umfassen insbesondere die Betreuung der
 Abteilung und der Schülerinnen und Schüler, den Kontakt zu den Eltern und deren
 Beratung sowie organisatorische und administrative Arbeiten.
 § 40
 Weitere Mitarbeitende
-1 Für die Verwaltung und den Betrieb verfügt die Schule über administrative und
+1
+Für die Verwaltung und den Betrieb verfügt die Schule über administrative und
 technische Mitarbeitende. Sie sind der Rektorin beziehungsweise dem Rektor unterstellt.
-2 Die Rektorin beziehungsweise der Rektor erlässt Pflichtenhefte für die Aufgaben
+2
+Die Rektorin beziehungsweise der Rektor erlässt Pflichtenhefte für die Aufgaben
 und Pflichten dieser Mitarbeitenden.
 
-11
-
-423.123
 5. Lehrpersonenkonferenz
 5.1. Gesamtkonferenz
 § 41
 Organisation
-1 Die Rektorin beziehungsweise der Rektor führt oder bestimmt den Vorsitz der
-Gesamtkonferenz.
-2 Die Rektorin beziehungsweise der Rektor beruft die Gesamtkonferenz ein, wenn es
+1
+Die Rektorin beziehungsweise der Rektor führt oder bestimmt den Vorsitz der Gesamtkonferenz.
+2
+Die Rektorin beziehungsweise der Rektor beruft die Gesamtkonferenz ein, wenn es
 die Geschäfte erfordern oder auf Begehren von mindestens einem Viertel der Konferenzmitglieder. Über die Sitzung ist ein Protokoll zu führen. Die Teilnahme ist für
 die Mitglieder obligatorisch.
-3 Die Delegation der Schülerorganisation wird zu allen Geschäften eingeladen. Davon ausgenommen sind Geschäfte, die Disziplinarfälle und personelle Entscheide
+11
+
+423.123
+3
+
+Die Delegation der Schülerorganisation wird zu allen Geschäften eingeladen. Davon ausgenommen sind Geschäfte, die Disziplinarfälle und personelle Entscheide
 betreffen.
 § 42
 Aufgaben und Befugnisse
-1 Die Gesamtkonferenz behandelt Geschäfte, die ihr von der Rektorin beziehungsweise vom Rektor zugewiesen oder die von der Lehrerschaft eingebracht werden.
-2 Sie kann der Schulleitung in allen mit der Schule zusammenhängenden Fragen
-Anträge zur Prüfung unterbreiten.
+1
+Die Gesamtkonferenz behandelt Geschäfte, die ihr von der Rektorin beziehungsweise vom Rektor zugewiesen oder die von der Lehrerschaft eingebracht werden.
+2
+Sie kann der Schulleitung in allen mit der Schule zusammenhängenden Fragen Anträge zur Prüfung unterbreiten.
 
 5.2. Konferenzausschuss
 § 43
 Konferenzausschuss
-1 Die Gesamtkonferenz kann einen Konferenzausschuss wählen. Dieser setzt sich
-aus drei, fünf oder sieben Mitgliedern der Gesamtkonferenz zusammen. Der Konferenzausschuss konstituiert sich selbst. Er behandelt Geschäfte, die ihm von der Rektorin beziehungsweise vom Rektor zugewiesen oder aus der Lehrerschaft an ihn
-herangetragen werden.
+1
+Die Gesamtkonferenz kann einen Konferenzausschuss wählen. Dieser setzt sich
+aus drei, fünf oder sieben Mitgliedern der Gesamtkonferenz zusammen. Der Konferenzausschuss konstituiert sich selbst. Er behandelt Geschäfte, die ihm von der Rektorin beziehungsweise vom Rektor zugewiesen oder aus der Lehrerschaft an ihn her angetragen werden.
 
 5.3. Abteilungskonferenz
 § 44
 Abteilungskonferenz
-1 Alle am Unterricht einer Abteilung beteiligten Lehrpersonen bilden die Abteilungskonferenz. Sie wird von einem Mitglied der Schulleitung oder von der Abteilungslehrperson einberufen, die den Vorsitz führt.
-2 Die Abteilungskonferenz hat den Unterricht der Abteilung in den verschiedenen
+1
+Alle am Unterricht einer Abteilung beteiligten Lehrpersonen bilden die Abteilungskonferenz. Sie wird von einem Mitglied der Schulleitung oder von der Abteilungslehrperson einberufen, die den Vorsitz führt.
+2
+Die Abteilungskonferenz hat den Unterricht der Abteilung in den verschiedenen
 Fächern abzustimmen und erzieherische Fragen zu behandeln.
-3 Sie behandelt im Übrigen die ihr von der Schulleitung vorgelegten Geschäfte.
-12
+3
+Sie behandelt im Übrigen die ihr von der Schulleitung vorgelegten Geschäfte.
 
-423.123
 5.4. Promotionskonferenz
 § 45
 Promotionskonferenz
-1 Alle am Unterricht einer Abteilung beteiligten Lehrpersonen sowie ein Mitglied
+1
+Alle am Unterricht einer Abteilung beteiligten Lehrpersonen sowie ein Mitglied
 der Schulleitung bilden die Promotionskonferenz. Bei Bedarf können weitere Lehrpersonen zugezogen werden.
-2 Das Mitglied der Schulleitung oder die Abteilungslehrperson leitet die Promotionskonferenz.
-3 Die Promotionsentscheide werden von der am Unterricht der Abteilung beteiligten
+2
+Das Mitglied der Schulleitung oder die Abteilungslehrperson leitet die Promotionskonferenz.
+3
+Die Promotionsentscheide werden von der am Unterricht der Abteilung beteiligten
 Lehrpersonen gefällt.
+12
 
+423.123
 5.5. Fachschaftskonferenz und Konferenz der
 Fachschaftsvorsitzenden
 § 46
 Fachschaftskonferenz
-1 Für jedes Fach oder eine Fächergruppe besteht eine Fachschaftskonferenz. Sie setzt
+1
+Für jedes Fach oder eine Fächergruppe besteht eine Fachschaftskonferenz. Sie setzt
 sich aus allen Lehrpersonen zusammen, die das jeweilige Fach unterrichten. Die
-Rektorin beziehungsweise der Rektor bestimmt die Lehrperson, die den Vorsitz
-einnimmt. Im Übrigen konstituiert sich die Fachschaftskonferenz selbst.
-2 Sie behandelt unterrichtsbezogene Fragen aus ihrem Fachbereich sowie die ihr von
+Rektorin beziehungsweise der Rektor bestimmt die Lehrperson, die den Vorsitz einnimmt. Im Übrigen konstituiert sich die Fachschaftskonferenz selbst.
+2
+Sie behandelt unterrichtsbezogene Fragen aus ihrem Fachbereich sowie die ihr von
 der Schulleitung zugewiesenen Geschäfte.
 § 47
 Konferenz der Fachschaftsvorsitzenden
-1 Die Konferenz der Fachschaftsvorsitzenden, die sich aus den Vorsitzenden der
+1
+Die Konferenz der Fachschaftsvorsitzenden, die sich aus den Vorsitzenden der
 Fachschaftskonferenzen zusammensetzt, wird von der Rektorin beziehungsweise
 dem Rektor einberufen. Die Rektorin beziehungsweise der Rektor bestimmt den
 Vorsitz. Im Übrigen konstituiert sich die Konferenz selbst.
-2 Sie behandelt die ihr von der Rektorin beziehungsweise dem Rektor zugewiesenen
+2
+Sie behandelt die ihr von der Rektorin beziehungsweise dem Rektor zugewiesenen
 Themen.
 
 5.6. Konferenztermine
 § 48
 Konferenztermine
-1 Alle Konferenzen mit Ausnahme der Promotionskonferenz finden ausserhalb der
+1
+Alle Konferenzen mit Ausnahme der Promotionskonferenz finden ausserhalb der
 Unterrichtszeit statt.
 
-13
-
-423.123
 6. Organe der einzelnen Schule
 6.1. Schulleitung
 § 49
 Aufgaben und Kompetenzen
-1 Die Aufgaben und Kompetenzen der Rektorin beziehungsweise des Rektors und
+1
+Die Aufgaben und Kompetenzen der Rektorin beziehungsweise des Rektors und
 der weiteren Mitglieder der Schulleitung ergeben sich im Wesentlichen aus dem
 Berufsauftrag der Schulleitung und den vereinbarten Pflichtenheften.
 
+13
+
+423.123
 6.2. Schulkommission
 § 50
 Organisation
-1 Die Amtszeit der Mitglieder der Schulkommission ist auf drei Amtsdauern beschränkt.
-2 Die Schulkommission wird von der Präsidentin beziehungsweise vom Präsidenten
+1
+Die Amtszeit der Mitglieder der Schulkommission ist auf drei Amtsdauern beschränkt.
+2
+Die Schulkommission wird von der Präsidentin beziehungsweise vom Präsidenten
 zu einer Sitzung einberufen, wenn es die Geschäfte erfordern oder auf Begehren von
 mindestens einem Drittel der Mitglieder. Die Sitzungen sind durch eine Vertretung
 der Schule zu protokollieren.
-3 Die Schulkommission ist beschlussfähig, wenn die Mehrheit der Mitglieder anwesend ist. Bei Stimmengleichheit hat die Präsidentin beziehungsweise der Präsident
+3
+Die Schulkommission ist beschlussfähig, wenn die Mehrheit der Mitglieder anwesend ist. Bei Stimmengleichheit hat die Präsidentin beziehungsweise der Präsident
 den Stichentscheid.
 4
 Beschlüsse dürfen auch auf dem Zirkulationsweg gefasst werden.
 § 51
 Aufgaben und Kompetenzen
-1 Die Schulkommission ist insbesondere zuständig für die
+1
+Die Schulkommission ist insbesondere zuständig für die
 a)
 Beratung der Schulleitung bei grundsätzlichen Geschäften und im Personalwesen,
 b)
@@ -518,26 +599,31 @@ Unterstützung der Schulleitung in Fragen der Schulführung, der Schulentwicklun
 c)
 Mitwirkung im Verfahren zur Anstellung der Rektorin beziehungsweise des
 Rektors und der übrigen Schulleitungsmitglieder.
-2 Die Schulkommission wird durch die Schulleitung regelmässig insbesondere über
+2
+Die Schulkommission wird durch die Schulleitung regelmässig insbesondere über
 Planungen, Ergebnisse, Problemstellungen und Massnahmen informiert.
-3 Sie kann dem BKS in allen mit der Schule zusammenhängenden Fragen Anträge
+3
+Sie kann dem BKS in allen mit der Schule zusammenhängenden Fragen Anträge
 zur Prüfung unterbreiten.
 
-14
-
-423.123
 7. Schulübergreifende Organe
 7.1. Rektorenkonferenz
 § 52
 Organisation
-1 Die Rektorinnen und Rektoren der aargauischen Mittelschulen sowie die Rektorin
-beziehungsweise der Rektor der Aargauischen Maturitätsschule für Erwachsene
-bilden die Rektorenkonferenz.
-2 Die Präsidentin beziehungsweise der Präsident der Rektorenkonferenz ist die direkte Ansprechperson des BKS. Sie beziehungsweise er ist zuständig für den Informationsfluss zwischen der Rektorenkonferenz und der vorgesetzten Behörde.
-3 Eine Vertreterin beziehungsweise ein Vertreter des BKS hat Einsitz in der Rektorenkonferenz.
+1
+Die Rektorinnen und Rektoren der aargauischen Mittelschulen sowie die Rektorin
+beziehungsweise der Rektor der Aargauischen Maturitätsschule für Erwachsene bilden die Rektorenkonferenz.
+2
+Die Präsidentin beziehungsweise der Präsident der Rektorenkonferenz ist die direkte Ansprechperson des BKS. Sie beziehungsweise er ist zuständig für den Informationsfluss zwischen der Rektorenkonferenz und der vorgesetzten Behörde.
+3
+Eine Vertreterin beziehungsweise ein Vertreter des BKS hat Einsitz in der Rektorenkonferenz.
+14
+
+423.123
 § 53
 Aufgaben und Befugnisse
-1 Neben den der Rektorenkonferenz in § 46 des Mittelschuldekrets übertragenen
+1
+Neben den der Rektorenkonferenz in § 46 des Mittelschuldekrets übertragenen
 Aufgaben und Befugnissen ist sie insbesondere zuständig für die
 a)
 jährliche Erarbeitung der notwendigen Unterlagen für eine optimale Abteilungsplanung und von Entscheidgrundlagen für die Zuteilung von Schülerinnen und Schülern gemäss § 5 des Mittelschuldekrets zuhanden des BKS,
@@ -547,23 +633,21 @@ c)
 Behandlung der ihr vom BKS zugewiesenen Geschäfte,
 d)
 Mitarbeit an den Schwerpunkten der Qualitätsentwicklung für alle Schulen.
-2 Die Rektorenkonferenz nimmt Stellung zu wichtigen bildungspolitischen Fragen
+2
+Die Rektorenkonferenz nimmt Stellung zu wichtigen bildungspolitischen Fragen
 der Sekundarstufe II.
 
 7.2. Kantonale Mittelschulkommission
 § 54
 Organisation
-1 Die Kantonale Mittelschulkommission wird von ihrer Präsidentin beziehungsweise
+1
+Die Kantonale Mittelschulkommission wird von ihrer Präsidentin beziehungsweise
 ihrem Präsidenten zu einer Sitzung einberufen, wenn es die Geschäfte erfordern oder
 auf Begehren aus dem Kreis ihrer Mitglieder.
-
-15
-
-423.123
-
 § 55
 Aufgaben und Befugnisse
-1 Neben den der Kantonalen Mittelschulkommission in § 47 des Mittelschuldekrets
+1
+Neben den der Kantonalen Mittelschulkommission in § 47 des Mittelschuldekrets
 übertragenen Aufgaben und Befugnissen ist sie als beratende Kommission des BKS
 zuständig für
 a)
@@ -575,34 +659,51 @@ die Behandlung der ihr vom BKS zugewiesenen Geschäfte.
 
 8. Übergangs- und Schlussbestimmungen
 § 56
-Übergangsbestimmungen
-1…*
-2…*
-3…*
-4…*
-5…*
-6…*
-7…*
-8 Für Schülerinnen und Schüler, die den Lehrgang für Spitzensportlerinnen und
-Spitzensportler vor dem Schuljahr 2016/17 begonnen haben und ihre Maturitätsprüfung nach 2017 ablegen, gilt die Stundentafel gemäss Anhang 3a. *
-9…*
-10 Für Schülerinnen und Schüler, die den Lehrgang an der Fachmittelschule im Bereich Erziehung und Gestaltung im Schuljahr 2017/18 begonnen haben, gelten die
-Stundentafel gemäss Anhang 15 und hinsichtlich der Aufnahme in den Fachmaturitätslehrgang Pädagogik die Bestimmung des bisherigen Rechts, sofern sie dies wünschen. *
-10bis Für Schülerinnen und Schüler, die den Lehrgang an der Fachmittelschule vor
-dem Schuljahr 2018/19 begonnen haben, gelten die Stundentafel gemäss Anhang 15
-und hinsichtlich der Aufnahme in den Fachmaturitätslehrgang Pädagogik die Bestimmung des bisherigen Rechts. *
-11 … *
-12 … *
-13 Für Schülerinnen und Schüler, die den Lehrgang an der Informatikmittelschule ab
-Beginn des Schuljahrs 2015/16 und vor dem Schuljahr 2019/20 begonnen haben, gilt
-die Stundentafel gemäss Anhang 13a. *
+1
+…*
+2
+…*
+3
+…*
+4
+…*
+5
+…*
+6
+…*
+7
+…*
 
-16
+Übergangsbestimmungen
+
+15
 
 423.123
+8
+
+Für Schülerinnen und Schüler, die den Lehrgang für Spitzensportlerinnen und Spitzensportler vor dem Schuljahr 2016/17 begonnen haben und ihre Maturitätsprüfung
+nach 2017 ablegen, gilt die Stundentafel gemäss Anhang 3a. *
+9
+…*
+10
+Für Schülerinnen und Schüler, die den Lehrgang an der Fachmittelschule im Bereich Erziehung und Gestaltung im Schuljahr 2017/18 begonnen haben, gelten die
+Stundentafel gemäss Anhang 15 und hinsichtlich der Aufnahme in den Fachmaturitätslehrgang Pädagogik die Bestimmung des bisherigen Rechts, sofern sie dies wünschen. *
+10bis
+Für Schülerinnen und Schüler, die den Lehrgang an der Fachmittelschule vor
+dem Schuljahr 2018/19 begonnen haben, gelten die Stundentafel gemäss Anhang 15
+und hinsichtlich der Aufnahme in den Fachmaturitätslehrgang Pädagogik die Bestimmung des bisherigen Rechts. *
+11
+…*
+12
+…*
+13
+Für Schülerinnen und Schüler, die den Lehrgang an der Informatikmittelschule ab
+Beginn des Schuljahrs 2015/16 und vor dem Schuljahr 2019/20 begonnen haben, gilt
+die Stundentafel gemäss Anhang 13a. *
 § 57
 Inkrafttreten
-1 Diese Verordnung tritt am 1. Juli 2016 in Kraft.
+1
+Diese Verordnung tritt am 1. Juli 2016 in Kraft.
 
 Aarau, 3. Juni 2015
 
@@ -612,7 +713,7 @@ HOFMANN
 Staatsschreiber
 GRÜNENFELDER
 
-17
+16
 
 423.123
 
@@ -679,9 +780,6 @@ Beschluss
 15.05.2019
 15.05.2019
 15.05.2019
-15.05.2019
-
-18
 
 Inkrafttreten
 01.08.2016
@@ -734,7 +832,6 @@ Inkrafttreten
 01.08.2018
 01.08.2018
 01.08.2018
-01.08.2019
 01.08.2019
 01.08.2019
 01.08.2019
@@ -809,7 +906,6 @@ Anhang 13b
 § 56 Abs. 7
 § 56 Abs. 11
 § 56 Abs. 12
-Anhang 01a
 
 Änderung
 eingefügt
@@ -873,71 +969,71 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
-aufgehoben
 
 AGS Fundstelle
-AGS 2016/3-3
-AGS 2016/3-3
-AGS 2016/3-3
-AGS 2016/3-3
-AGS 2016/3-3
-AGS 2016/3-3
-AGS 2016/3-3
-AGS 2016/3-3
-AGS 2016/3-3
-AGS 2016/3-3
-AGS 2016/3-3
-AGS 2016/3-3
-AGS 2016/3-3
-AGS 2016/3-3
-AGS 2016/3-3
-AGS 2016/3-3
-AGS 2016/3-3
-AGS 2016/3-3
-AGS 2016/3-3
-AGS 2016/3-12
-AGS 2016/3-12
-AGS 2016/3-12
-AGS 2016/3-12
-AGS 2017/5-21
-AGS 2017/5-21
-AGS 2017/5-21
-AGS 2017/5-21
-AGS 2017/5-21
-AGS 2017/5-21
-AGS 2017/5-21
-AGS 2017/5-21
-AGS 2017/5-21
-AGS 2017/5-21
-AGS 2017/5-21
-AGS 2018/4-13
-AGS 2018/4-13
-AGS 2018/4-18
-AGS 2018/4-18
-AGS 2018/4-19
-AGS 2018/4-19
-AGS 2018/4-19
-AGS 2018/4-19
-AGS 2018/4-18
-AGS 2018/4-18
-AGS 2018/4-18
-AGS 2018/4-18
-AGS 2018/4-18
-AGS 2018/4-18
-AGS 2018/4-19
-AGS 2018/4-19
-AGS 2019/3-04
-AGS 2019/3-04
-AGS 2019/3-04
-AGS 2019/3-04
-AGS 2019/3-14
-AGS 2019/3-14
-AGS 2019/3-14
-AGS 2019/3-14
-AGS 2019/3-14
-AGS 2019/3-14
-AGS 2019/3-14
-AGS 2019/3-14
+2016/3-03
+2016/3-03
+2016/3-03
+2016/3-03
+2016/3-03
+2016/3-03
+2016/3-03
+2016/3-03
+2016/3-03
+2016/3-03
+2016/3-03
+2016/3-03
+2016/3-03
+2016/3-03
+2016/3-03
+2016/3-03
+2016/3-03
+2016/3-03
+2016/3-03
+2016/3-12
+2016/3-12
+2016/3-12
+2016/3-12
+2017/5-21
+2017/5-21
+2017/5-21
+2017/5-21
+2017/5-21
+2017/5-21
+2017/5-21
+2017/5-21
+2017/5-21
+2017/5-21
+2017/5-21
+2018/4-13
+2018/4-13
+2018/4-18
+2018/4-18
+2018/4-19
+2018/4-19
+2018/4-19
+2018/4-19
+2018/4-18
+2018/4-18
+2018/4-18
+2018/4-18
+2018/4-18
+2018/4-18
+2018/4-19
+2018/4-19
+2019/3-04
+2019/3-04
+2019/3-04
+2019/3-04
+2019/3-14
+2019/3-14
+2019/3-14
+2019/3-14
+2019/3-14
+2019/3-14
+2019/3-14
+
+17
 
 423.123
 Beschluss
@@ -961,6 +1057,7 @@ Beschluss
 15.05.2019
 15.05.2019
 15.05.2019
+15.05.2019
 25.09.2019
 25.09.2019
 13.05.2020
@@ -975,6 +1072,9 @@ Beschluss
 13.05.2020
 13.05.2020
 13.05.2020
+05.05.2021
+
+18
 
 Inkrafttreten
 01.08.2019
@@ -997,6 +1097,7 @@ Inkrafttreten
 01.08.2019
 01.08.2019
 01.08.2019
+01.08.2019
 01.08.2020
 01.08.2020
 01.08.2020
@@ -1011,8 +1112,10 @@ Inkrafttreten
 01.08.2020
 01.08.2020
 01.08.2020
+01.08.2021
 
 Element
+Anhang 01a
 Anhang 02
 Anhang 03
 Anhang 04
@@ -1047,10 +1150,12 @@ Anhang 15b
 Anhang 16
 Anhang 17
 Anhang 18
+Anhang 04
 
 Änderung
 aufgehoben
 aufgehoben
+aufgehoben
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -1080,47 +1185,48 @@ geändert
 geändert
 geändert
 geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 
 AGS Fundstelle
-AGS 2019/3-14
-AGS 2019/3-14
-AGS 2019/3-14
-AGS 2019/3-14
-AGS 2019/3-14
-AGS 2019/3-14
-AGS 2019/3-14
-AGS 2019/3-14
-AGS 2019/3-14
-AGS 2019/3-14
-AGS 2019/3-14
-AGS 2019/3-14
-AGS 2019/3-14
-AGS 2019/3-14
-AGS 2019/3-14
-AGS 2019/3-14
-AGS 2019/3-14
-AGS 2019/3-14
-AGS 2019/3-15
-AGS 2019/3-15
-AGS 2020/9-03
-AGS 2020/9-03
-AGS 2020/9-08
-AGS 2020/9-08
-AGS 2020/9-08
-AGS 2020/9-08
-AGS 2020/9-08
-AGS 2020/9-08
-AGS 2020/9-08
-AGS 2020/9-08
-AGS 2020/9-08
-AGS 2020/9-08
-AGS 2020/9-08
-AGS 2020/9-08
-
-19
+2019/3-14
+2019/3-14
+2019/3-14
+2019/3-14
+2019/3-14
+2019/3-14
+2019/3-14
+2019/3-14
+2019/3-14
+2019/3-14
+2019/3-14
+2019/3-14
+2019/3-14
+2019/3-14
+2019/3-14
+2019/3-14
+2019/3-14
+2019/3-14
+2019/3-14
+2019/3-15
+2019/3-15
+2020/9-03
+2020/9-03
+2020/9-08
+2020/9-08
+2020/9-08
+2020/9-08
+2020/9-08
+2020/9-08
+2020/9-08
+2020/9-08
+2020/9-08
+2020/9-08
+2020/9-08
+2020/9-08
+2021/07-07
 
 423.123
 
@@ -1174,6 +1280,7 @@ Anhang 03a
 Anhang 03b
 Anhang 04
 Anhang 04
+Anhang 04
 Anhang 05
 Anhang 05
 Anhang 06
@@ -1186,10 +1293,6 @@ Anhang 09
 Anhang 09
 Anhang 10
 Anhang 10
-Anhang 11
-Anhang 11
-
-20
 
 Beschluss
 28.02.2018
@@ -1240,6 +1343,7 @@ Beschluss
 28.10.2015
 28.10.2015
 15.05.2019
+05.05.2021
 28.10.2015
 15.05.2019
 28.10.2015
@@ -1251,8 +1355,6 @@ Beschluss
 28.10.2015
 15.05.2019
 28.10.2015
-15.05.2019
-09.12.2015
 15.05.2019
 
 Inkrafttreten
@@ -1304,8 +1406,7 @@ Inkrafttreten
 01.08.2016
 01.08.2016
 01.08.2019
-01.08.2016
-01.08.2019
+01.08.2021
 01.08.2016
 01.08.2019
 01.08.2016
@@ -1381,74 +1482,76 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-aufgehoben
 
 AGS Fundstelle
-AGS 2018/4-13
-AGS 2018/4-13
-AGS 2020/9-08
-AGS 2020/9-08
-AGS 2020/9-08
-AGS 2020/9-08
-AGS 2020/9-08
-AGS 2018/4-18
-AGS 2018/4-18
-AGS 2020/9-08
-AGS 2020/9-08
-AGS 2020/9-08
-AGS 2020/9-08
-AGS 2018/4-19
-AGS 2018/4-19
-AGS 2017/5-21
-AGS 2017/5-21
-AGS 2019/3-14
-AGS 2019/3-14
-AGS 2019/3-14
-AGS 2016/3-3
-AGS 2019/3-14
-AGS 2016/3-3
-AGS 2019/3-14
-AGS 2016/3-3
-AGS 2016/3-3
-AGS 2019/3-04
-AGS 2018/4-19
-AGS 2018/4-19
-AGS 2018/4-18
-AGS 2019/3-14
-AGS 2018/4-18
-AGS 2019/3-14
-AGS 2019/3-04
-AGS 2017/5-21
-AGS 2016/3-3
-AGS 2017/5-21
-AGS 2019/3-14
-AGS 2016/3-3
-AGS 2017/5-21
-AGS 2016/3-3
-AGS 2019/3-14
-AGS 2016/3-3
-AGS 2019/3-14
-AGS 2016/3-3
-AGS 2016/3-3
-AGS 2016/3-3
-AGS 2019/3-14
-AGS 2016/3-3
-AGS 2019/3-14
-AGS 2016/3-3
-AGS 2019/3-14
-AGS 2016/3-3
-AGS 2019/3-14
-AGS 2016/3-3
-AGS 2019/3-14
-AGS 2016/3-3
-AGS 2019/3-14
-AGS 2016/3-3
-AGS 2019/3-14
-AGS 2016/3-12
-AGS 2019/3-14
+2018/4-13
+2018/4-13
+2020/9-08
+2020/9-08
+2020/9-08
+2020/9-08
+2020/9-08
+2018/4-18
+2018/4-18
+2020/9-08
+2020/9-08
+2020/9-08
+2020/9-08
+2018/4-19
+2018/4-19
+2017/5-21
+2017/5-21
+2019/3-14
+2019/3-14
+2019/3-14
+2016/3-03
+2019/3-14
+2016/3-03
+2019/3-14
+2016/3-03
+2016/3-03
+2019/3-04
+2018/4-19
+2018/4-19
+2018/4-18
+2019/3-14
+2018/4-18
+2019/3-14
+2019/3-04
+2017/5-21
+2016/3-03
+2017/5-21
+2019/3-14
+2016/3-03
+2017/5-21
+2016/3-03
+2019/3-14
+2016/3-03
+2019/3-14
+2016/3-03
+2016/3-03
+2016/3-03
+2019/3-14
+2021/07-07
+2016/3-03
+2019/3-14
+2016/3-03
+2019/3-14
+2016/3-03
+2019/3-14
+2016/3-03
+2019/3-14
+2016/3-03
+2019/3-14
+2016/3-03
+2019/3-14
+
+19
 
 423.123
 Element
+Anhang 11
+Anhang 11
 Anhang 11a
 Anhang 12
 Anhang 12a
@@ -1484,7 +1587,11 @@ Anhang 24
 Anhang 25
 Anhang 26
 
+20
+
 Beschluss
+09.12.2015
+15.05.2019
 09.12.2015
 15.05.2019
 28.10.2015
@@ -1524,6 +1631,8 @@ Inkrafttreten
 01.08.2016
 01.08.2019
 01.08.2016
+01.08.2019
+01.08.2016
 01.08.2018
 01.08.2019
 01.08.2018
@@ -1557,6 +1666,8 @@ Inkrafttreten
 01.08.2017
 
 Änderung
+Inhalt geändert
+aufgehoben
 Inhalt geändert
 aufgehoben
 eingefügt
@@ -1593,42 +1704,42 @@ Inhalt geändert
 Inhalt geändert
 
 AGS Fundstelle
-AGS 2016/3-12
-AGS 2019/3-14
-AGS 2016/3-3
-AGS 2018/4-18
-AGS 2019/3-14
-AGS 2018/4-18
-AGS 2019/3-14
-AGS 2016/3-12
-AGS 2019/3-14
-AGS 2016/3-12
-AGS 2019/3-04
-AGS 2019/3-04
-AGS 2019/3-14
-AGS 2016/3-3
-AGS 2018/4-18
-AGS 2019/3-14
-AGS 2018/4-18
-AGS 2019/3-14
-AGS 2019/3-14
-AGS 2017/5-21
-AGS 2018/4-19
-AGS 2018/4-19
-AGS 2019/3-15
-AGS 2020/9-03
-AGS 2019/3-15
-AGS 2020/9-03
-AGS 2020/9-08
-AGS 2017/5-21
-AGS 2020/9-08
-AGS 2020/9-08
-AGS 2017/5-21
-AGS 2017/5-21
-AGS 2017/5-21
-AGS 2017/5-21
-
-21
+2016/3-12
+2019/3-14
+2016/3-12
+2019/3-14
+2016/3-03
+2018/4-18
+2019/3-14
+2018/4-18
+2019/3-14
+2016/3-12
+2019/3-14
+2016/3-12
+2019/3-04
+2019/3-04
+2019/3-14
+2016/3-03
+2018/4-18
+2019/3-14
+2018/4-18
+2019/3-14
+2019/3-14
+2017/5-21
+2018/4-19
+2018/4-19
+2019/3-15
+2020/9-03
+2019/3-15
+2020/9-03
+2020/9-08
+2017/5-21
+2020/9-08
+2020/9-08
+2017/5-21
+2017/5-21
+2017/5-21
+2017/5-21
 
 423.123
 
@@ -2405,7 +2516,7 @@ Kantonale Lehrplanteile der
 Aargauischen Kantonsschulen
 
 Dezember 2011
-(Aktualisierung vom März 2019)
+(Stand August 2021)
 
 Inhaltsverzeichnis (alphabetisch)
 FB KLT Grundlagenfach Bildnerisches Gestalten .................................................................................................................. 3
@@ -2454,7 +2565,9 @@ FB KLT Schwerpunktfach Wirtschaft und Recht ....................................
 FB KLT Ergänzungsfach Wirtschaft und Recht ................................................................................................................... 124
 Richtlinien für den Projektunterricht ..................................................................................................................................... 126
 Richtlinien für die Maturaarbeit ............................................................................................................................................ 128
-Anhang: Kompetenzraster Instrumentalunterricht ............................................................................................................... 131
+Anhang 1: Kompetenzraster Instrumentalunterricht ........................................................................................................... 131
+Anhang 2: Basale fachliche Kompetenzen für das Grundlagenfach Deutsch.......................................................................145
+Anhang 3: Basale fachliche Kompetenzen für das Grundlagenfach Mathematik.................................................................147
 
 2
 
@@ -10813,7 +10926,7 @@ Lehrperson nur das Produkt und die Präsentation.
 
 130
 
-Anhang: Kompetenzraster Instrumentalunterricht
+Anhang 1: Kompetenzraster Instrumentalunterricht
 
 Kompetenzraster Instrumentaltechnik
 Instrument: Blockflöte
@@ -11011,6 +11124,8 @@ Artikulation)
 Hochbarock stilgerecht mit einfachen
 Verzierungen (Trillern)
 
+131
+
 Evtl. auch G- und D-Instrumente.
 
 Kompetenzraster Instrumentaltechnik
@@ -11172,6 +11287,8 @@ Modi des Übens bewusst praktizieren
 
 Flageoletanwendung im Spiel, einfaches
 Akkordspiel
+
+132
 
 Stufe 5
 
@@ -11442,6 +11559,8 @@ die musikalische Situation angepasste Clean- Delay- und Distortionpedals in das 
 und Distortionsounds einstellen können
 Soundsetup integrieren können
 
+133
+
 Erweiterte Pickingtechnik, String skipping,
 Einführung Fingerpicking, Tapping
 
@@ -11648,6 +11767,8 @@ anspruchsvollere Flageolettmehrklänge
 
 Haltung und Körperbewegung: bewusstes
 Erleben von Spannung und Entspannung
+
+134
 
 gesteigerte Unabhängigkeit der Greiffinger,
 Mehrfachbindungen auch bei Griffen,
@@ -11896,6 +12017,8 @@ Koordination der Finger bis c```
 
 Abphrasierung einzelner Töne
 
+135
+
 praktische Anwendung verfeinerter
 Atemführung im dynamischen Bereich
 
@@ -12142,6 +12265,8 @@ Doppelgriffe Sexten, Überschlagen von 4
 schnelle Geläufigkeit in beiden Händen,
 Oktavenlegato
 
+136
+
 beidhändige Doppelgriffpassagen
 
 Stufe 6
@@ -12364,8 +12489,6 @@ Obertonreihe und Obertonblasübungen
 adäquates Atemholen, gute Atemführung
 (Phrasierung)
 
-Stufe 6
-
 aktuelle Literatur sauber spielen können;
 Zusammenhang von Stil und Intonation,
 Zusammenhang von Ausdruck und
@@ -12400,6 +12523,10 @@ Oktaven
 Obertonspiel, erste Multiphonics, FlatterzungErweiterte Spieltechniken wie Mulitphonics,
 Glissandi, Vierteltöne (Bending und Griffe)
 u.ä.
+
+137
+
+Stufe 6
 
 Valeurs ajoutées; komplexe X-tolen Figuren
 
@@ -12626,6 +12753,8 @@ diverse Übetechniken für schwierige Stellen selbständiges Üben, bewusstes Ei
 (rhythmisieren, beschleunigen,
 längerer Erarbeitungsphasen
 segmentieren etc.)
+
+138
 
 Stufe 6
 
@@ -12940,6 +13069,8 @@ im Unterricht auswendig vortragen
 einige Stücke aus versch. Epochen / Stilen einige Stücke aus versch. Epochen / Stilen
 Stücke aus Stufe 2
 
+139
+
 Stücke aus Stufe 3
 
 Zusammenspiel mit LehrerIn,
@@ -13109,17 +13240,15 @@ Pedal Dampening, phrasenbezogen
 Kombinierte Stickings über zwei Pauken
 
 Koordination/Stick Control
-Intonation
-
-Improvisation:
-
-Verfahren/Techniken
-zur Entwicklung musikalischer Themen
 
 Basic Stickings über zwei Pauken
 
 Basic Mallet Dampening
 Basic Stickikngs über drei Pauken
+
+Intonation
+
+Improvisation:
 
 Mainstream Jazz, Odd Meters, Latin &
 Polyrhythmik
@@ -13140,6 +13269,11 @@ Paukenstimmungen ab Stimmgabel
 Beherrschen aller Verfahren und die Fähigkeit,
 sie je nach musikalischem Kontext sinnvoll
 und variantenreich einzusetzen
+
+Verfahren/Techniken
+zur Entwicklung musikalischer Themen
+
+140
 
 Kompetenzraster Instrumentaltechnik
 Instrument: Sologesang
@@ -13330,6 +13464,8 @@ Einzählen
 Stop, Wiederholung, Ritardando,
 Schluss anzeigen
 
+141
+
 Kompetenzraster Instrumentaltechnik
 Instrument: Trompete
 Stimmen des Instrumentes
@@ -13519,6 +13655,8 @@ einfaches Stück in C
 
 weitere Transpositionen kennen, im
 Orchester anwenden
+
+142
 
 Ausdruck und Bewegung
 
@@ -13824,6 +13962,8 @@ konsolidierte Doppelgriff- und Akkordtechnik fortgeschrittene Doppelgrifftechnik
 in der 1. Lage
 Akkordtechnik (1.bis 3. Lage)
 
+143
+
 Doppelgriff- und Akkordtechnik für
 romantisches und modernes Repertoire
 (Sicherheit in 1.-5. Lage)
@@ -14102,10 +14242,562 @@ Vibrato und Stil
 
 natürliche Flageoletts auf höheren Teiltönen Quart- und Quintflageoletts kennenlernen
 
+144
+
 persönliches, bewusst eingesetztes Vibrato
 
 natürliche und künstliche Flageoletts im
 Stück realisieren
+
+Anhang 2
+
+Anhang zum FB KLT Deutsch der Aargauischen Kantonsschulen
+
+Basale fachliche Kompetenzen für das Grundlagenfach Deutsch
+Lerngebiete
+1. Lesen
+
+Die Schülerinnen und Schüler können
+
+1.1 Grundlagen
+
+
+
+
+
+
+1.2 Literarische Texte
+
+
+
+
+
+1.3 Sachtexte
+
+
+
+
+
+Texte genau lesen, verstehen und das eigene
+Verständnis hinterfragen.
+unterschiedliche Lesestrategien für fiktionale Texte und
+Sachtexte anwenden.
+die Zugehörigkeit eines Textes zu einer bestimmten
+Textsorte erkennen.
+den Standpunkt eines Verfassers erkennen und die
+beabsichtigte Wirkung eines Textes einschätzen.
+verschiedene Techniken der Textanalyse einsetzen
+und eigene Interpretationsansätze entwickeln.
+ein Bewusstsein für den Nutzen und die Leistung von
+Fachterminologie im Allgemeinen entwickeln.
+den Inhalt, Aufbau und die sprachliche Gestaltung
+analysieren.
+Verfahren zur stufenweisen Erschliessung
+anspruchsvoller Sachtexte situationsgerecht
+anwenden.
+den Informationsgehalt von Sachtexten herausarbeiten
+und korrekt wiedergeben.
+die Argumentationsstruktur von Sachtexten
+analysieren.
+
+2. Schreiben
+2.1 Grundlagen
+
+
+
+
+
+
+2.2 Sachtexte
+
+
+
+
+
+ihr Schreiben bewusst als strukturierten Prozess
+organisieren (Planung, Entwurf, Überarbeitung,
+Schlussredaktion).
+Texte für unterschiedliche Zwecke adressatengerecht
+formulieren.
+das Regelwerk von Grammatik, Rechtschreibung und
+Zeichensetzung korrekt anwenden.
+zielgerichtet Notizen zu schriftlichen und mündlichen
+Texten machen.
+Besonderheiten und Regeln wichtiger Sachtextsorten
+(z.B. Bericht, Zusammenfassung, Protokoll) umsetzen.
+überzeugend argumentieren.
+Grundtechniken der Wissenschaftssprache anwenden
+(z.B. Zitat, Paraphrase, Quellenangabe, Definition,
+Hypothese) und damit Plagiate vermeiden.
+
+145
+
+3. Zuhören und
+Sprechen
+3.1 Grundlagen
+
+
+
+
+
+
+3.2 Sprechen
+
+
+
+3.3 Zuhören
+
+
+
+
+aktiv und kritisch zuhören.
+sich deutlich artikulieren.
+sich frei, flüssig und angemessen in Standarddeutsch
+ausdrücken.
+sich situationsgerecht mit adäquaten Begriffen
+ausdrücken.
+komplexe Sachverhalte adressatengerecht aufbereiten
+und attraktiv vor Publikum präsentieren (z.B. Referat,
+Rede, Statement).
+einem längeren Beitrag inhaltlich folgen.
+die Hauptaussagen und Hauptargumente identifizieren
+und verstehen.
+
+4. Sprach- und
+Medienreflexion
+
+4.2 Sprachwissenschaft
+
+
+
+
+
+4.3 Medien
+
+
+
+4.1 Grundlagen
+
+
+
+Sprache und Medien als komplexe Systeme begreifen.
+die Vielfalt analoger und digitaler Medien begreifen.
+grammatische Probleme wie Kommasetzung, Flexion
+oder Zeitenfolge mit Hilfe sprachwissenschaftlicher
+Methoden (z.B. Proben) reflektieren und bewältigen.
+Unterschiede der Informationen und der
+Kommunikation in verschiedenen Medien erkennen
+und reflektieren.
+die Nutzung und Wirkung analoger und digitaler
+Medien kritisch hinterfragen.
+
+146
+
+Anhang 3
+
+Anhang zum FB KLT Mathematik der Aargauischen Kantonsschulen
+
+Basale fachliche Kompetenzen für das Grundlagenfach Mathematik
+Lerngebiete
+1. Zahlen
+1.1 Zahlbereiche
+
+Die Schülerinnen und Schüler können
+
+
+
+
+
+
+
+1.2 Zahlenfolgen
+
+
+
+
+
+
+2. Funktionen
+2.1 Begriff der
+Funktion
+
+
+
+
+
+
+
+
+2.2 Funktionstypen
+
+
+
+
+
+Resultate mit Überschlagsrechnungen schätzen, mit sinnvoller
+Genauigkeit angeben und auf Plausibilität prüfen.
+natürliche, ganze, rationale, irrationale und reelle Zahlen
+erkennen und unterscheiden.
+einfache Kopfrechnungen ausführen und beherrschen die
+Klammerregeln.
+einfache Rechnungen mit Brüchen (+, −,∙,÷) durchführen.
+einfache Prozentaufgaben lösen und den direkten Dreisatz
+anwenden.
+einfache logische Argumentationen über natürliche, ganze,
+rationale, irrationale und reelle Zahlen (z.B. Teilbarkeit,
+gerade/ungerade, grösser/kleiner) führen.
+einfache mathematische Symbole korrekt verwenden.
+die Korrektheit einer Formel für eine gegebene Folge
+überprüfen.
+in einfachen Beispielen die Konvergenz bzw. Divergenz einer
+Zahlenfolge erkennen.
+Zahlenfolgen, welche eine lineare bzw. exponentielle
+Entwicklung zeigen, erkennen und unterscheiden.
+erklären, was man unter einer Funktion versteht, und
+verwenden insbesondere die Notation 𝑦 = 𝑓(𝑥) korrekt.
+das zweidimensionale kartesische Koordinatensystem korrekt
+benutzen.
+eine Funktion graphisch darstellen (mit Hilfe einer
+Wertetabelle).
+die Termdarstellung einer Funktion anhand des Graphen
+rekonstruieren (nur in einfachen Fällen).
+einfache Merkmale eines Graphen erkennen (Nullstellen, 𝑦Achsenabschnitt, Positivität/Negativität, Monotonie,
+Symmetrien).
+erklären, welche formalen Veränderungen des Funktionsterms
+welche Veränderungen des Graphen nach sich ziehen.
+funktionale Zuordnungen (lineare Funktion, quadratische
+Funktion, Potenzfunktion, Polynomfunktion,
+Exponentialfunktion, Logarithmusfunktion, trigonometrische
+Funktion) erkennen, typisieren und rechnerisch bearbeiten.
+die direkte und die indirekte Proportionalität erkennen.
+
+147
+
+
+
+3. Gleichungen
+3.1 Gleichungen
+
+
+
+
+
+
+
+
+
+3.2 Lineare
+Gleichungssysteme
+
+
+
+
+
+
+
+4. Geometrie
+4.1 Ähnlichkeit
+
+
+
+4.2 Trigonometrie
+
+
+
+
+
+
+
+
+
+
+
+Potenz- und Logarithmengesetze in einfachen Beispielen
+anwenden.
+exponentielle Wachstums- und Zerfallsprozesse durch
+geeignete Funktionen modellieren.
+erklären, was man unter einer Lösung einer Gleichung (auch
+mit mehreren Unbekannten) versteht und Lösungen
+rechnerisch nachprüfen.
+verschiedene Typen von Gleichungen unterscheiden.
+lineare Gleichungen lösen.
+quadratische Gleichungen mit verschiedenen Methoden lösen
+(Faktorzerlegung, Auflösungsformel) und diese miteinander
+vergleichen in Bezug auf ihre Effizienz.
+einfache Gleichungen mit Wurzel- und Bruchtermen lösen und
+Scheinlösungen erkennen.
+einfache Gleichungen lösen (Exponential- und
+Logarithmusgleichungen, trigonometrische Gleichungen).
+geeignete in Texten vorliegende Problemstellungen durch
+Gleichungen formalisieren und lösen.
+erklären, was man unter einer Lösung eines
+Gleichungssystems versteht und Lösungen rechnerisch
+nachprüfen.
+das Prinzip der Elimination von Unbekannten in
+Gleichungssystemen erläutern.
+lineare 2x2-Gleichungssysteme mit verschiedenen Methoden
+lösen (z.B. Gleichsetzungsmethode, Substitutionsmethode,
+Additionsmethode) und diese miteinander vergleichen.
+lineare 2x2-Gleichungssysteme geometrisch interpretieren und
+ihre Lösungsmengen graphisch darstellen.
+geeignete in Texten vorliegende Problemstellungen durch
+lineare Gleichungssysteme formalisieren und lösen.
+in entsprechenden geometrischen Figuren die Strahlensätze
+oder Ähnlichkeit erkennen und anwenden.
+den Unterschied zwischen Ähnlichkeit und Kongruenz erklären.
+den Satz des Pythagoras erklären und anwenden.
+Winkel im Gradmass und im Bogenmass messen und sicher
+damit umgehen.
+die trigonometrischen Funktionen im rechtwinkligen Dreieck
+erklären sowie Längen und Winkel im Dreieck berechnen.
+die Darstellung der trigonometrischen Funktionswerte am
+Einheitskreis (als Koordinaten) erklären.
+die trigonometrischen Funktionswerte für spezielle Winkel ohne
+Hilfsmittel berechnen.
+sin(𝑥)
+die Beziehungen sin2 (𝑥) + cos2 (𝑥) = 1 und tan(𝑥) = cos(𝑥)
+erklären und in entsprechenden Situationen anwenden.
+die trigonometrischen Funktionen für beliebige Winkel
+graphisch darstellen und ihre Periodizität erklären.
+den Zusammenhang zwischen der Definition am Einheitskreis
+und den Graphen der trigonometrischen Funktionen erklären.
+
+148
+
+5. Analysis
+5.1 Grenzwerte
+
+
+
+5.2 Ableitung
+
+
+
+
+
+
+
+
+
+5.3 Integral
+
+
+
+
+
+
+
+
+
+5.4 Anwendungen
+
+
+
+
+
+
+
+6. Vektorgeometrie
+6.1 Vektoren
+
+
+
+
+
+
+den Grenzwert einer konvergenten Zahlenfolge als diejenige
+Zahl verstehen, welcher sich die Folgenglieder beliebig genau
+annähern.
+einfache divergente Zahlenfolgen erkennen.
+die Ableitung als Differentialquotient, d.h. als Grenzwert von
+Differenzenquotienten, definieren.
+die Ableitung als Tangentensteigung, d.h. als Grenzwert von
+Sekantensteigungen, interpretieren.
+die Ableitungen elementarer Funktionen, wie etwa
+𝑥 𝑛 , 𝑥 −𝑛 , e𝑥 , ln(𝑥), sin(𝑥) oder cos(𝑥) angeben.
+die Summen-, Faktor-, Produkt-, Quotienten- und Kettenregel
+auf einfache Funktionen anwenden.
+Polynome 𝑎𝑛 𝑥 𝑛 + ⋯ + 𝑎1 𝑥 + 𝑎0 mit Hilfe der Summen- und der
+Faktorregel ableiten.
+die allgemeine Exponentialfunktion 𝑎 𝑥 = e𝑙𝑛(𝑎)𝑥 mit Hilfe der
+Kettenregel ableiten.
+Tangenten an Funktionsgraphen bestimmen.
+Stammfunktionen von elementaren Funktionen, wie etwa
+konstante Funktionen, 𝑥 𝑛 , 𝑥 −𝑛 , e𝑥 , ln(𝑥), sin(𝑥) oder cos(𝑥)
+angeben.
+einfache Funktionen, wie etwa Polynome, mit Hilfe der
+Summen- und der Faktorregel integrieren.
+den Hauptsatz der Differential- und Integralrechnung
+(Fundamentalsatz der Analysis) erkennen und ihn zur
+Berechnung einfacher bestimmter Integrale einsetzen.
+mit Hilfe des Hauptsatzes der Differential- und Integralrechnung
+(Fundamentalsatz der Analysis) den Zusammenhang zwischen
+Integrieren und Differenzieren erkennen und einfache
+bestimmte Integrale berechnen.
+die Graphen von elementaren Funktionen, wie etwa
+𝑥 𝑛 , 𝑥 −𝑛 , e𝑥 , ln(𝑥), sin(𝑥) oder cos(𝑥) skizzieren.
+die Graphen von Polynomen skizzieren, falls nötig mit
+Elementen einer Kurvendiskussion.
+einfache Optimierungsaufgaben ohne und mit einer
+Nebenbedingung lösen.
+endliche Flächen unter den Graphen einfacher Funktionen
+berechnen.
+bei einfachen Beispielen den zeitlichen Verlauf einer Grösse
+aus ihrem Anfangswert und ihrer Änderungsrate bestimmen.
+einen Vektor des ℝ2 bzw. ℝ3 als geordnetes Zahlenpaar bzw.
+Zahlentripel verstehen und geometrisch in der Ebene bzw. im
+Raum deuten.
+die Norm eines Vektors im ℝ2 bzw. ℝ3 berechnen und
+geometrisch deuten.
+Vektoren im ℝ2 bzw. ℝ3 rechnerisch wie geometrisch addieren
+und subtrahieren.
+
+149
+
+
+
+
+6.2 Anwendung
+
+
+
+
+
+Vektoren des ℝ2 bzw. ℝ3 mit einem Skalar multiplizieren und
+das Resultat geometrisch deuten.
+das Skalarprodukt zweier Vektoren im ℝ2 bzw. ℝ3 berechnen.
+einen Vektor im ℝ2 rechnerisch und geometrisch als
+Linearkombination zweier vorgegebenen Vektoren darstellen.
+den Abstand zwischen zwei Punkten im ℝ2 bzw. ℝ3 berechnen.
+den Winkel zwischen zwei Vektoren des ℝ2 bzw. ℝ3 mit Hilfe
+des Skalarprodukts berechnen.
+in der Ebene einfache vektorielle Grössen, wie etwa Kräfte, in
+Teilgrössen zerlegen bzw. zu einer Gesamtgrösse addieren.
+
+7. Stochastik
+7.1 Kombinatorik
+7.2 Statistik
+
+
+
+
+
+7.3 Wahrscheinlichkeitsrechnung
+
+
+
+
+
+
+
+
+
+
+
+Allgemeine
+Bildungsziele
+Beweisen/
+Argumentieren
+
+
+
+
+
+
+
+
+
+das Additionsprinzip und das Multiplikationsprinzip anwenden.
+die wichtigsten Darstellungsformen (Tabelle, Balkendiagramm,
+Kreisdiagramm, Histogramm, Kurvendiagramm, Boxplot) von
+Statistiken interpretieren und vergleichen.
+die gängigen Kennzahlen der Lage und der Streuung
+(arithmetisches Mittel, Median, Modus, Standardabweichung)
+interpretieren, vergleichen und für kleine Datensätze
+berechnen.
+Summenzeichen benutzen.
+Fakultäten benutzen.
+charakterisieren, was man unter einem Zufallsexperiment
+versteht.
+erklären, was man unter der relativen Häufigkeit und was man
+unter der Wahrscheinlichkeit eines Ereignisses versteht.
+Wahrscheinlichkeiten und bedingte Wahrscheinlichkeiten
+berechnen.
+erklären, was man unter einer Zufallsgrösse und was man unter
+einer Verteilung versteht.
+die Binomialverteilung erklären und anwenden.
+den Einsatzbereich der Normalverteilung erklären und die
+Gausssche Glockenkurve beschreiben.
+Vertrauensintervalle beschreiben.
+
+mit eigenen Worten einfache mathematische Begriffe (z.B. die
+Wurzel, der Logarithmus zu einer bestimmten Basis,
+allgemeiner Funktionsbegriff, Gleichung, das Integral,
+Zufallsexperiment) und mathematische Zusammenhänge
+stringent definieren oder beschreiben.
+einfache Beweise (z.B. Existenz unendlich vieler Primzahlen,
+Strahlensätze, geometrische oder zahlentheoretische Sätze)
+und logische Argumentationen (z.B. Negation einer Aussage)
+nachvollziehen.
+anhand eines Gegenbeispiels zeigen, dass eine Aussage falsch
+ist und wissen, dass ein Beispiel nicht ausreichend ist, um eine
+Aussage zu beweisen.
+Wenn-Dann-Aussagen korrekt interpretieren.
+das Prinzip einer Schlussfolgerung VoraussetzungBehauptung-Beweis an einfachen Beispielen erläutern.
+
+150
+
+Beschreibung von
+Modellen
+
+
+
+
+die Mathematik als Basis zur Erstellung eines
+wissenschaftlichen Modells erkennen.
+zwischen Voraussetzungen, Folgerungen und Voraussagen
+eines wissenschaftlichen Modells unterscheiden.
+
+Die unten aufgeführten Kompetenzen werden bereits in der Bezirksschule erworben. Sie
+sind der Vollständigkeit halber oben auch aufgelistet.
+Lerngebiete
+Zahlen
+Zahlbereiche
+
+Die Schülerinnen und Schüler können
+
+
+
+
+
+
+natürliche, ganze und rationale Zahlen erkennen und
+unterscheiden.
+einfache Kopfrechnungen ausführen und beherrschen die
+Klammerregeln.
+einfache Rechnungen mit Brüchen (+, −,∙,÷) durchführen.
+einfache Prozentaufgaben lösen und den direkten Dreisatz
+anwenden.
+einfache logische Argumentationen über natürliche, ganze und
+rationale Zahlen (z.B. Teilbarkeit, gerade/ungerade,
+grösser/kleiner) führen.
+
+Funktionen
+Begriff der Funktion
+
+
+
+das zweidimensionale kartesische Koordinatensystem korrekt
+benutzen.
+
+Geometrie
+Ähnlichkeit
+
+
+
+den Satz des Pythagoras erklären und anwenden.
+
+151
 
 423.123
 
