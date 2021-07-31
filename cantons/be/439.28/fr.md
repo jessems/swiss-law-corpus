@@ -1,143 +1,74 @@
 ---
 jurisdiction: "BE"
 number: "439.28"
-title: "Gesetz über den Beitritt des Kantons Bern zum interkantonalen Konkordat zur Schaffung einer gemeinsamen Pädagogischen Hochschule der Kantone Bern, Jura und Neuenburg (Haute Ecole Pédagogique, HEP-BEJUNE)"
+title: "Gesetz über den Beitritt zum Konkordat über die gemeinsame Pädagogische Hochschule der Kantone Bern, Jura und Neuenburg"
 lang: "fr"
-version: "2005-09-01"
-source: "https://www.lexfind.ch/tolv/112389/fr"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/253586/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20837"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Loi portant adhésion au Concordat intercantonal instituant la Haute Ecole Pédagogique commune aux cantons de Berne, Jura et Neuchâtel (L Concordat HEP-BEJUNE)
 
-439.28
-
-Loi
-concernant l'adhésion du canton de Berne au concordat intercantonal
-créant une Haute Ecole Pédagogique commune aux cantons de Berne,
-Jura et Neuchâtel (HEP-BEJUNE)
-du 23.11.2000 (état au 01.09.2005)
+du 10.03.2021 (état au 01.08.2021)
 
 Le Grand Conseil du canton de Berne,
+
 sur proposition du Conseil-exécutif,
+
 arrête:
-Art. 1
-Création
-1
-Le canton de Berne adhère au concordat intercantonal du 21 janvier 2000
-créant une Haute Ecole Pédagogique commune aux cantons de Berne, Jura et
-Neuchâtel1).
-Art. 2
-Contributions
-1
-Le Conseil-exécutif est seul compétent pour arrêter les contributions
-octroyées par le canton de Berne à la Haute école pédagogique des cantons
-de Berne, du Jura et de Neuchâtel.
-2
 
-Il peut déléguer partiellement ou totalement cette compétence à la Direction
-de l'instruction publique.
-Art. 2a *
-1
-Le Conseil-exécutif peut confier à la Haute école pédagogique des cantons
-de Berne, du Jura et de Nechâtel des missions au sens de l’article 2, alinéa 2
-du concordat. Les compétences de la Direction de l’instruction publique en
-matière d’autorisation de dépenses sont réservées.
-Art. 3
-Modifications du concordat
-1
-Le Conseil-exécutif approuve les modifications du concordat intercantonal
-pour autant qu'elles portent sur des changements mineurs de la procédure ou
-de l'organisation.
-2
+###### Art. 1 Adhésion
 
-Il peut déléguer partiellement ou totalement cette compétence à la Direction
-de l'instruction publique.
-1)
+<sup>1</sup> Le canton de Berne adhère au Concordat intercantonal du 14 novembre 2019 instituant la Haute Ecole Pédagogique commune aux cantons de Berne, Jura et Neuchâtel (Concordat HEP-BEJUNE), qui est publié sous le numéro ROB 21-063 .
 
-RSB 439.28-1
-* Tableaux des modifications à la fin du document
-01-44
+###### Art. 2 Contributions
 
-439.28
+<sup>1</sup> Le Conseil-exécutif est seul compétent pour arrêter les contributions octroyées par le canton à la HEP-BEJUNE.
 
-2
+<sup>2</sup> Il peut déléguer partiellement ou totalement cette compétence à la Direction de l'instruction publique et de la culture.
 
-Art. 4
-Dénonciation
-1
-Le Conseil-exécutif est habilité, après consultation du Conseil régional, à
-dénoncer le concordat intercantonal conformément à l'article 44 de ce dernier.
-Art. 5
-Entrée en vigueur
-1
-Le Conseil-exécutif fixe la date d'entrée en vigueur de la présente loi.
+###### Art. 3 Contrat de prestations
 
-Berne, le 23 novembre 2000
+<sup>1</sup> La Direction de l'instruction publique et de la culture statue sur le contrat de prestations visé à l'article 21 du Concordat HEP-BEJUNE.
 
-ACE no 1989 du 27 juin 2001:
-entrée en vigueur le 1er août 2001
+###### Art. 4 Mandats du canton
 
-Au nom du Grand Conseil,
-la présidente: Keller-Beutler
-le chancelier: Nuspliger
+<sup>1</sup> Le canton peut confier à la HEP-BEJUNE des mandats en vertu de l’article 23 du Concordat HEP-BEJUNE.
 
-3
+<sup>2</sup> Le Conseil-exécutif est seul compétent pour arrêter les dépenses correspondantes. Il peut déléguer partiellement ou totalement cette compétence à la Direction compétente.
 
-439.28
+###### Art. 5 Modifications du concordat
+
+<sup>1</sup> Le Conseil-exécutif approuve les modifications du Concordat HEP-BEJUNE, pour autant qu’elles portent sur des changements mineurs concernant la procédure ou l’organisation.
+
+###### Art. 6 Dénonciation
+
+<sup>1</sup> Le Conseil-exécutif est habilité à dénoncer le Concordat HEP-BEJUNE en vertu de l'article 67 dudit concordat.
+
+###### Art. 7 Abrogation d’un acte législatif
+
+<sup>1</sup> La loi du 23 novembre 2000 concernant l'adhésion du canton de Berne au concordat intercantonal créant une Haute Ecole Pédagogique commune aux cantons de Berne, Jura et Neuchâtel (HEP-BEJUNE)[^1] est abrogée.
+
+###### Art. 8 Entrée en vigueur
+
+<sup>1</sup> La présente loi entre en vigueur le 1<sup>er</sup> août 2021.
+
+Berne, le 10 mars 2021 Au nom du Grand Conseil, le président: Costa le secrétaire général: Trees
+
+Extrait du procès-verbal du Conseil-exécutif du 18 août 2021 Le Conseil-exécutif constate que durant le délai référendaire il n’a pas été fait usage du droit de demander le vote populaire contre la loi portant adhésion au Concordat intercantonal instituant la Haute Ecole Pédagogique commune aux cantons de Berne, Jura et Neuchâtel (L Concordat HEP-BEJUNE). La loi doit être insérée dans le Recueil officiel des lois bernoises. Certifié exact Le chancelier: Auer
 
 Tableau des modifications par date de décision
-Décision
-23.11.2000
-08.09.2004
 
-Entrée en
-vigueur
-01.08.2001
-01.09.2005
-
-Elément
-
-Modification
-
-Référence ROB
-
-Texte législatif
-Art. 2a
-
-première version
-introduit
-
-01-44
-05-65
-
-439.28
-
-4
+| Décision | Entrée en vigueur | Elément | Modification | Référence ROB |
+|---|---|---|---|---|
+| 10.03.2021 | 01.08.2021 | Texte législatif | première version | 21-062 |
 
 Tableau des modifications par disposition
-Elément
 
-Décision
+| Elément | Décision | Entrée en vigueur | Modification | Référence ROB |
+|---|---|---|---|---|
+| Texte législatif | 10.03.2021 | 01.08.2021 | première version | 21-062 |
 
-Texte législatif
-Art. 2a
-
-23.11.2000
-08.09.2004
-
-Entrée en
-vigueur
-01.08.2001
-01.09.2005
-
-Modification
-
-Référence ROB
-
-première version
-introduit
-
-01-44
-05-65
+[^1]: BSG 439.28

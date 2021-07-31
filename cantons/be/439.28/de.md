@@ -1,126 +1,74 @@
 ---
 jurisdiction: "BE"
 number: "439.28"
-title: "Gesetz über den Beitritt des Kantons Bern zum interkantonalen Konkordat zur Schaffung einer gemeinsamen Pädagogischen Hochschule der Kantone Bern, Jura und Neuenburg (Haute Ecole Pédagogique, HEP-BEJUNE)"
+title: "Gesetz über den Beitritt zum Konkordat über die gemeinsame Pädagogische Hochschule der Kantone Bern, Jura und Neuenburg"
 lang: "de"
-version: "2005-09-01"
-source: "https://www.lexfind.ch/tolv/112389/de"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/253586/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20837"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Gesetz über den Beitritt zum Konkordat über die gemeinsame Pädagogische Hochschule der Kantone Bern, Jura und Neuenburg (G Konkordat HEP-BEJUNE)
 
-439.28
-
-Gesetz
-über den Beitritt des Kantons Bern zum interkantonalen Konkordat zur
-Schaffung einer gemeinsamen Pädagogischen Hochschule der Kantone
-Bern, Jura und Neuenburg (Haute Ecole Pédagogique, HEP-BEJUNE)
-vom 23.11.2000 (Stand 01.09.2005)
+vom 10.03.2021 (Stand 01.08.2021)
 
 Der Grosse Rat des Kantons Bern,
+
 auf Antrag des Regierungsrates,
+
 beschliesst:
-Art. 1
-Gründung
-1
-Der Kanton Bern tritt dem unter der BSG-Nummer 439.28-1 veröffentlichten
-interkantonalen Konkordat vom 21. Januar 2000 zur Schaffung einer gemeinsamen Pädagogischen Hochschule der Kantone Bern, Jura und Neuenburg
-bei.
-Art. 2
-Beiträge
-1
-Der Regierungsrat bewilligt die Beiträge des Kantons Bern an die Pädagogische Hochschule der Kantone Bern, Jura und Neuenburg abschliessend.
-2
 
-Er kann diese Befugnis ganz oder teilweise der Erziehungsdirektion übertragen.
-Art. 2a *
-1
-Der Regierungsrat kann der Pädagogischen Hochschule der Kantone Bern,
-Jura und Neuenburg Aufträge im Sinne von Artikel 2 Absatz 2 des Konkordates
-erteilen. Die Ausgabenbefugnisse der Erziehungsdirektion bleiben vorbehalten.
-Art. 3
-Änderungen des Konkordats
-1
-Der Regierungsrat stimmt Änderungen des interkantonalen Konkordats zu,
-soweit es sich um geringfügige Änderungen des Verfahrens oder der Organisation handelt.
-2
+###### Art. 1 Beitritt
 
-Er kann diese Befugnis ganz oder teilweise der Erziehungsdirektion übertragen.
+<sup>1</sup> Der Kanton Bern tritt dem unter der BAG-Nummer 21-063 veröffentlichten Konkordat vom 14. November 2019 über die gemeinsame Pädagogische Hochschule der Kantone Bern, Jura und Neuenburg (Konkordat HEP-BEJUNE) bei.
 
-* Änderungstabellen am Schluss des Erlasses
-01-44
+###### Art. 2 Beiträge
 
-439.28
+<sup>1</sup> Der Regierungsrat bewilligt die Beiträge des Kantons an die HEP-BEJUNE abschliessend.
 
-2
+<sup>2</sup> Er kann diese Befugnis ganz oder teilweise der Bildungs- und Kulturdirektion übertragen.
 
-Art. 4
-Austritt
-1
-Der Regierungsrat beschliesst nach Anhören des Regionalrats den Austritt
-nach Artikel 44 des interkantonalen Konkordats.
-Art. 5
-Inkrafttreten
-1
-Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
+###### Art. 3 Leistungsvertrag
 
-Bern, 23. November 2000
+<sup>1</sup> Die Bildungs- und Kulturdirektion beschliesst über den Leistungsvertrag gemäss Artikel 21 des Konkordats HEP-BEJUNE.
 
-Im Namen des Grossen Rates
-Die Präsidentin: Keller-Beutler
-Der Staatsschreiber: Nuspliger
+###### Art. 4 Kantonale Aufträge
 
-RRB Nr. 1989 vom 27. Juni 2001:
-Inkraftsetzung auf den 1. August 2001
+<sup>1</sup> Der Kanton kann der HEP-BEJUNE Leistungsaufträge gemäss Artikel 23 des Konkordats HEP-BEJUNE erteilen.
 
-3
+<sup>2</sup> Der Regierungsrat bewilligt die entsprechenden Ausgaben abschliessend. Er kann diese Befugnis ganz oder teilweise der zuständigen Direktion übertragen.
 
-439.28
+###### Art. 5 Änderungen des Konkordats
+
+<sup>1</sup> Der Regierungsrat wird ermächtigt, Änderungen des Konkordats HEP-BEJUNE zuzustimmen, soweit es sich um geringfügige Änderungen des Verfahrens oder der Organisation handelt.
+
+###### Art. 6 Austritt
+
+<sup>1</sup> Der Regierungsrat wird ermächtigt, das Konkordat gemäss Artikel 67 des Konkordats HEP-BEJUNE zu kündigen.
+
+###### Art. 7 Aufhebung eines Erlasses
+
+<sup>1</sup> Das Gesetz vom 23. November 2000 über den Beitritt des Kantons Bern zum interkantonalen Konkordat zur Schaffung einer gemeinsamen Pädagogischen Hochschule der Kantone Bern, Jura und Neuenburg (Haute Ecole Pédagogique, HEP-BEJUNE)[^1] wird aufgehoben.
+
+###### Art. 8 Inkrafttreten
+
+<sup>1</sup> Dieses Gesetz tritt am 1. August 2021 in Kraft.
+
+Bern, 10. März 2021 Im Namen des Grossen Rates Der Präsident: Costa Der Generalsekretär: Trees
+
+Auszug aus dem Protokoll des Regierungsrates vom 18. August 2021 Der Regierungsrat stellt fest, dass vom Referendumsrecht zum Gesetz über den Beitritt zum Konkordat über die gemeinsame Pädagogische Hochschule der Kantone Bern, Jura und Neuenburg (G Konkordat HEP-BEJUNE) innerhalb der festgesetzten Frist kein Gebrauch gemacht worden ist. Das Gesetz ist in die Bernische Amtliche Gesetzessammlung aufzunehmen. Für getreuen Protokollauszug Der Staatsschreiber: Auer
 
 Änderungstabelle - nach Beschluss
-Beschluss
-23.11.2000
-08.09.2004
 
-Inkrafttreten
-01.08.2001
-01.09.2005
-
-Element
-Erlass
-Art. 2a
-
-Änderung
-Erstfassung
-eingefügt
-
-BAG-Fundstelle
-01-44
-05-65
-
-439.28
-
-4
+| Beschluss | Inkrafttreten | Element | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| 10.03.2021 | 01.08.2021 | Erlass | Erstfassung | 21-062 |
 
 Änderungstabelle - nach Artikel
-Element
-Erlass
-Art. 2a
 
-Beschluss
-23.11.2000
-08.09.2004
+| Element | Beschluss | Inkrafttreten | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| Erlass | 10.03.2021 | 01.08.2021 | Erstfassung | 21-062 |
 
-Inkrafttreten
-01.08.2001
-01.09.2005
-
-Änderung
-Erstfassung
-eingefügt
-
-BAG-Fundstelle
-01-44
-05-65
+[^1]: BSG 439.28
