@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1950/471_491_479"
 title: "Legge federale del 21 dicembre 1948 sulla navigazione aerea (LNA)"
 short: "LNA"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1950/471_491_479/20210101/it/xml/fedlex-data-admin-ch-eli-cc-1950-471_491_479-20210101-it-xml-1.xml"
+version: "2021-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1950/471_491_479/20210801/it/xml/fedlex-data-admin-ch-eli-cc-1950-471_491_479-20210801-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sulla navigazione aerea
 
 (LNA**[^1]**)
 
-del 21 dicembre 1948 (Stato 1° gennaio 2021)
+del 21 dicembre 1948 (Stato 1° agosto 2021)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -1683,45 +1683,47 @@ Una concessione accordata conformemente agli articoli 28, 30 o 37 può essere ri
 
 Con riserva degli articoli 89 capoverso 3, 89*a*capoverso 3 e 97 della presente legge o degli articoli 4–7 del Codice penale svizzero[^242], le disposizioni penali sono applicabili soltanto a chi ha commesso un reato in Svizzera.
 
-##### 2. Reati a bordo di aeromobili svizzeri
+##### 2. Reati a bordo di aeromobili svizzeri o di aeromobili stranieri che atterrano in Svizzera [^243]
 
-###### Art. 97[^243]
+###### Art. 97[^244]
 
 <sup>1</sup> Il diritto penale svizzero è applicabile anche agli atti commessi fuori della Svizzera a bordo di un aeromobile svizzero.
+
+<sup>1bis</sup> È applicabile anche ai crimini e ai delitti, nonché alle contravvenzioni di cui all’articolo 91 capoverso 1 lettera g, commessi fuori della Svizzera a bordo di un aeromobile straniero se l’aeromobile atterra in Svizzera e l’autore è ancora a bordo.[^245]
 
 <sup>2</sup> I membri dell’equipaggio di un aeromobile svizzero soggiacciono inoltre al diritto penale svizzero anche se hanno commesso il reato fuori dell’aeromobile nell’adempimento delle loro funzioni professionali.
 
 <sup>3</sup> Il giudizio è ammesso soltanto se l’autore si trova nella Svizzera e non è stato estradato all’estero o quando è stato estradato alla Confederazione a cagione dell’atto commesso.
 
-<sup>4</sup> L’articolo 6 capoversi 3 e 4 del Codice penale svizzero[^244] è applicabile.[^245]
+<sup>4</sup> L’articolo 6 capoversi 3 e 4 del Codice penale svizzero[^246] è applicabile.[^247]
 
 #### II. Giurisdizione
 
 ###### Art. 98
 
-<sup>1</sup> Con riserva del capoverso 2 i reati commessi a bordo di un aeromobile soggiacciono alla giurisdizione penale federale.[^246]
+<sup>1</sup> Con riserva del capoverso 2 i reati commessi a bordo di un aeromobile soggiacciono alla giurisdizione penale federale.[^248]
 
-<sup>2</sup> Le contravvenzioni a tenore dell’articolo 91 sono perseguite e giudicate dall’UFAC secondo le norme procedurali della legge federale del 22 marzo 1974[^247] sul diritto penale amministrativo.[^248]
+<sup>2</sup> Le contravvenzioni a tenore dell’articolo 91 sono perseguite e giudicate dall’UFAC secondo le norme procedurali della legge federale del 22 marzo 1974[^249] sul diritto penale amministrativo.[^250]
 
-<sup>3</sup> Se i reati sono stati commessi a bordo di un aeromobile straniero sopra il territorio svizzero o a bordo di un aeromobile svizzero fuori della Svizzera, l’autorità svizzera competente a procedere penalmente può rinunciare al procedimento penale.[^249]
+<sup>3</sup> Se i reati sono stati commessi a bordo di un aeromobile straniero sopra il territorio svizzero o a bordo di un aeromobile svizzero fuori della Svizzera, l’autorità svizzera competente a procedere penalmente può rinunciare al procedimento penale.[^251]
 
 #### III. Attribuzioni del comandante
 
 ###### Art. 99
 
-<sup>1</sup> Se un reato è commesso a bordo di un aeromobile svizzero, il comandante deve raccogliere ed assicurare le prove.[^250]
+<sup>1</sup> Se un reato è commesso a bordo di un aeromobile svizzero, il comandante deve raccogliere ed assicurare le prove.[^252]
 
-<sup>2</sup> Egli compie, fino al momento dell’arrivo delle autorità competenti, gli atti d’inchiesta che non soffrono indugio.[^251]
+<sup>2</sup> Egli compie, fino al momento dell’arrivo delle autorità competenti, gli atti d’inchiesta che non soffrono indugio.[^253]
 
-<sup>3</sup> È autorizzato a perquisire i passeggeri e i membri dell’equipaggio nonché a sequestrare gli oggetti che possono servire di prova.[^252]
+<sup>3</sup> È autorizzato a perquisire i passeggeri e i membri dell’equipaggio nonché a sequestrare gli oggetti che possono servire di prova.[^254]
 
-<sup>4</sup> Se vi è pericolo nel ritardo, il comandante ha il diritto di procedere al fermo delle persone sospette.[^253]
+<sup>4</sup> Se vi è pericolo nel ritardo, il comandante ha il diritto di procedere al fermo delle persone sospette.[^255]
 
-<sup>5</sup> Sono applicabili per analogia gli articoli 39, 40 e 45 a 52 della legge federale del 22 marzo 1974[^254] sul diritto penale amministrativo circa l’interrogatorio dell’imputato, la raccolta di informazioni orali, l’attuazione di provvedimenti coattivi, il sequestro, la perquisizione e il fermo.[^255]
+<sup>5</sup> Sono applicabili per analogia gli articoli 39, 40 e 45 a 52 della legge federale del 22 marzo 1974[^256] sul diritto penale amministrativo circa l’interrogatorio dell’imputato, la raccolta di informazioni orali, l’attuazione di provvedimenti coattivi, il sequestro, la perquisizione e il fermo.[^257]
 
 #### IV. Obbligo di informazione e consultazione
 
-###### Art. 100[^256]
+###### Art. 100[^258]
 
 <sup>1</sup> I pubblici ministeri e le autorità giudicanti informano l’UFAC di qualsiasi reato che potrebbe provocare il ritiro di autorizzazioni, licenze e certificati ai sensi dell’articolo 92 lettera a.
 
@@ -1729,31 +1731,31 @@ Con riserva degli articoli 89 capoverso 3, 89*a*capoverso 3 e 97 della presente 
 
 Sempre che non sia d’intralcio al procedimento penale, essi informano l’UFAC delle condanne e dei procedimenti penali in corso concernenti persone operanti all’interno dell’area di sicurezza di un aeroporto e aventi come oggetto:
 
-- a. attività terroristiche ai sensi dell’articolo 13*a* capoverso 1 lettera b numero 1 della legge federale del 21 marzo 1997[^257] sulle misure per la salvaguardia della sicurezza interna;
-- b. i reati di cui agli articoli 111–113, 122, 134, 139, 140, 156, 183, 185, 221 e 223–226<sup>ter</sup> del Codice penale svizzero[^258];
-- c. gli atti punibili secondo l’articolo 19 capoverso 2 della legge del 3 ottobre 1951[^259] sugli stupefacenti;
-- d. i reati secondo l’articolo 37 della legge federale del 25 marzo 1977[^260] sugli esplosivi;
-- e. i reati secondo l’articolo 33 della legge del 20 giugno 1997[^261] sulle armi.
+- a. attività terroristiche ai sensi dell’articolo 13*a* capoverso 1 lettera b numero 1 della legge federale del 21 marzo 1997[^259] sulle misure per la salvaguardia della sicurezza interna;
+- b. i reati di cui agli articoli 111–113, 122, 134, 139, 140, 156, 183, 185, 221 e 223–226<sup>ter</sup> del Codice penale svizzero[^260];
+- c. gli atti punibili secondo l’articolo 19 capoverso 2 della legge del 3 ottobre 1951[^261] sugli stupefacenti;
+- d. i reati secondo l’articolo 37 della legge federale del 25 marzo 1977[^262] sugli esplosivi;
+- e. i reati secondo l’articolo 33 della legge del 20 giugno 1997[^263] sulle armi.
 
 <sup>3</sup> L’UFAC può consultare il Servizio delle attività informative della Confederazione per verificare le autorizzazioni, le licenze e i certificati delle persone impiegate nell’area di sicurezza dell’aeroporto.
 
 #### V. Provve dimenti per prevenire attentati
 
-###### Art. 100<sup>bis</sup>[^262]
+###### Art. 100<sup>bis</sup>[^264]
 
 <sup>1</sup> Ove esistano sospetti che possa essere commesso un attentato su un aeromobile in partenza dalla Svizzera, il comandante di polizia competente per l’aerodromo ha diritto di ordinare un controllo e, all’occorrenza, la perquisizione dell’aeromobile. Su richiesta della polizia cantonale, l’equipaggio e il personale dell’infrastruttura sono tenuti a coadiuvare gli organi di polizia nell’esecuzione di tali provvedimenti.
 
-<sup>2</sup> Ove esistano sospetti che possa essere commesso un attentato mediante invii postali o bagaglio aerei, il comandante di polizia menzionato al capoverso 1 ha diritto di ordinare un controllo e se necessario la perquisizione degli invii postali o del bagaglio di cui si tratta. I fornitori di servizi postali e i loro agenti devono consegnare alla polizia cantonale gli invii postali sospetti.[^263] [^264]
+<sup>2</sup> Ove esistano sospetti che possa essere commesso un attentato mediante invii postali o bagaglio aerei, il comandante di polizia menzionato al capoverso 1 ha diritto di ordinare un controllo e se necessario la perquisizione degli invii postali o del bagaglio di cui si tratta. I fornitori di servizi postali e i loro agenti devono consegnare alla polizia cantonale gli invii postali sospetti.[^265] [^266]
 
 <sup>3</sup> Ove esistano sospetti che possa essere commesso un attentato a bordo d’un aeromobile in volo, il comandante di polizia menzionato al capoverso 1 ha diritto di ordinare la perquisizione dei passeggeri e dei bagagli a mano per scovare le armi e gli esplosivi. Il passeggero che si oppone può essere escluso dal volo senza indennità alcuna.
 
 <sup>4</sup> Durante i controlli e le perquisizioni previsti ai capoversi 1 a 3, deve essere massimamente salvaguardato il segreto privato. Per quanto possibile, saranno considerati anche gli interessi del traffico aereo. Deve essere garantito il trattamento doganale.
 
-<sup>5</sup> La responsabilità per i danni inerenti alle operazioni di controllo è disciplinata secondo le disposizioni della legge federale del 14 marzo 1958[^265] sulla responsabilità della Confederazione, dei membri delle autorità federali e dei funzionari federali.
+<sup>5</sup> La responsabilità per i danni inerenti alle operazioni di controllo è disciplinata secondo le disposizioni della legge federale del 14 marzo 1958[^267] sulla responsabilità della Confederazione, dei membri delle autorità federali e dei funzionari federali.
 
 #### VI. Accertamento dell’ebrietà e di altri stati analoghi
 
-###### Art. 100<sup>ter</sup>[^266]
+###### Art. 100<sup>ter</sup>[^268]
 
 <sup>1</sup> I membri dell’equipaggio che presentano indizi di ebrietà o di influsso di narcotici o di sostanze psicotrope sono sottoposti a un esame adeguato. Può essere loro imposto il prelievo del sangue.
 
@@ -1765,35 +1767,35 @@ Sempre che non sia d’intralcio al procedimento penale, essi informano l’UFAC
 
 ## I. Prestazioni della Confederazione
 
-### 1. Alle imprese del traffico di linea<sup>[^267]</sup>
+### 1. Alle imprese del traffico di linea<sup>[^269]</sup>
 
-###### Art. 101[^268]
+###### Art. 101[^270]
 
-<sup>1</sup> La Confederazione può concedere sussidi o prestiti alla navigazione aerea svizzera per l’esercizio di linee aeree regolari.[^269]
+<sup>1</sup> La Confederazione può concedere sussidi o prestiti alla navigazione aerea svizzera per l’esercizio di linee aeree regolari.[^271]
 
 <sup>2</sup> In ogni singolo caso è tenuto conto della situazione finanziaria del beneficiario.
 
 ### 2. …
 
-###### Art. 101a[^270]
+###### Art. 101a[^272]
 
 ### 3. Ai fornitori di servizi della sicurezza aerea
 
-###### Art. 101b[^271]
+###### Art. 101b[^273]
 
 <sup>1</sup> La Confederazione può assumere temporaneamente le perdite di proventi di un fornitore di servizi della sicurezza aerea per le prestazioni fornite in un Paese confinante sino a concorrenza dell’indennità concordata con questo Stato.
 
-<sup>2</sup> Il Consiglio federale verifica ogni tre anni se e in quale misura la Confederazione deve continuare ad assumere queste perdite di proventi.[^272]
+<sup>2</sup> Il Consiglio federale verifica ogni tre anni se e in quale misura la Confederazione deve continuare ad assumere queste perdite di proventi.[^274]
 
 ## II. Partecipazioni
 
-###### Art. 102[^273]
+###### Art. 102[^275]
 
 La Confederazione può partecipare a imprese esercitanti aerodromi e a imprese di trasporto aereo se siffatta partecipazione è giustificata dall’interesse generale.
 
 ## IIa. Aiuti finanziari della Confederazione a seguito della pandemia di COVID-19
 
-###### Art. 102a[^274]
+###### Art. 102a[^276]
 
 <sup>1</sup>
 
@@ -1809,13 +1811,13 @@ Se, a seguito della pandemia di COVID-19, l’esercizio continuo e ordinato degl
 
 ## III. Esame degli aiuti pubblici
 
-###### Art. 103[^275]
+###### Art. 103[^277]
 
 <sup>1</sup>
 
-La Commissione della concorrenza esamina la compatibilità con l’articolo 13 dell’accordo del 21 giugno 1999[^276] tra la Confederazione Svizzera e la Comunità europea sul trasporto aereo:
+La Commissione della concorrenza esamina la compatibilità con l’articolo 13 dell’accordo del 21 giugno 1999[^278] tra la Confederazione Svizzera e la Comunità europea sul trasporto aereo:
 
-- a.[^277] dei progetti di decisioni del Consiglio federale che favoriscono singole imprese o rami di produzione rientranti nel campo d’applicazione di tale accordo, segnatamente le prestazioni e le partecipazioni previste negli articoli 101 e 102 della presente legge;
+- a.[^279] dei progetti di decisioni del Consiglio federale che favoriscono singole imprese o rami di produzione rientranti nel campo d’applicazione di tale accordo, segnatamente le prestazioni e le partecipazioni previste negli articoli 101 e 102 della presente legge;
 - b. delle misure di sostegno simili prese dai Cantoni e dai Comuni, nonché da altri enti o stabilimenti svizzeri di diritto pubblico o ad economia mista;
 - c. delle misure di sostegno simili prese dalla Comunità europea o dai suoi Stati membri.
 
@@ -1823,11 +1825,11 @@ La Commissione della concorrenza esamina la compatibilità con l’articolo 13 d
 
 <sup>3</sup> Le autorità competenti per la decisione tengono conto del risultato di tale esame.
 
-## IV. Istruzione e formazione continua in aeronautica[^278]
+## IV. Istruzione e formazione continua in aeronautica[^280]
 
-###### Art. 103a[^279]
+###### Art. 103a[^281]
 
-<sup>1</sup> La Confederazione sostiene l’istruzione e il perfezionamento aeronautici di candidati atti a divenire piloti militari, piloti professionisti, istruttori o esploratori paracadutisti.[^280] [^281]
+<sup>1</sup> La Confederazione sostiene l’istruzione e il perfezionamento aeronautici di candidati atti a divenire piloti militari, piloti professionisti, istruttori o esploratori paracadutisti.[^282] [^283]
 
 <sup>2</sup> L’istruzione è impartita principalmente in scuole private.
 
@@ -1837,17 +1839,17 @@ La Commissione della concorrenza esamina la compatibilità con l’articolo 13 d
 
 ## V. Istruzione e formazione continua, ricerca e sviluppo
 
-###### Art. 103b[^282]
+###### Art. 103b[^284]
 
 La Confederazione promuove l’istruzione e la formazione continua, nonché la ricerca e lo sviluppo di nuove tecnologie nell’ambito dei vari settori dell’aviazione.
 
-###### Art. 103c e 103d[^283]
+###### Art. 103c e 103d[^285]
 
 # Parte quarta: Applicazione e disposizioni finali
 
 ## I. Riserva della legislazione sulle telecomunicazioni
 
-###### Art. 104[^284]
+###### Art. 104[^286]
 
 Sono fatte salve le disposizioni della legislazione sulle telecomunicazioni.
 
@@ -1861,13 +1863,13 @@ Sono fatte salve le disposizioni della legislazione sulle telecomunicazioni.
 
 ## III. Applicazione all’aviazione militare di disposizioni applicabili all’aviazione civile
 
-### 1. In generale[^285]
+### 1. In generale[^287]
 
 ###### Art. 106
 
 <sup>1</sup> La Confederazione risponde soltanto conformemente agli articoli 64 a 74 e 77 a 79 dei danni cagionati da aeromobili militari svizzeri a persone ed a beni che si trovano a terra.
 
-<sup>2</sup> Il Consiglio federale stabilisce quali disposizioni che disciplinano l’aviazione civile sono applicabili, per ragioni inerenti alla sicurezza aerea, anche all’aviazione militare.[^286]
+<sup>2</sup> Il Consiglio federale stabilisce quali disposizioni che disciplinano l’aviazione civile sono applicabili, per ragioni inerenti alla sicurezza aerea, anche all’aviazione militare.[^288]
 
 ### 2. Norme per la sicurezza della circolazione e ordinanza sui segnali
 
@@ -1879,7 +1881,7 @@ Il servizio competente del DDPS prende, d’intesa con l’UFAC, i provvedimenti
 
 ### 1. Trattamento di dati personali
 
-###### Art. 107a[^287]
+###### Art. 107a[^289]
 
 <sup>1</sup> L’UFAC, le autorità di ricorso come pure le altre autorità e organizzazioni private incaricate di compiti in virtù della presente legge trattano i dati personali necessari all’adempimento del loro mandato legale.
 
@@ -1904,15 +1906,15 @@ Sono inoltre trattati dati personali concernenti:
 - e. gestori di impianti infrastrutturali;
 - f. fornitori di servizi della sicurezza aerea.
 
-<sup>4</sup> Ai fini delle inchieste sugli infortuni aeronautici e gli incidenti gravi, i fornitori di servizi della sicurezza aerea civile gestiscono un sistema di registrazione di conversazioni e rumori di fondo in ambienti adibiti al traffico aereo. Il Consiglio federale disciplina le responsabilità per la raccolta dei dati, la procedura di valutazione, i destinatari dei dati, la durata di conservazione e la distruzione dei dati, nonché le misure tecniche e organizzative di protezione.[^288]
+<sup>4</sup> Ai fini delle inchieste sugli infortuni aeronautici e gli incidenti gravi, i fornitori di servizi della sicurezza aerea civile gestiscono un sistema di registrazione di conversazioni e rumori di fondo in ambienti adibiti al traffico aereo. Il Consiglio federale disciplina le responsabilità per la raccolta dei dati, la procedura di valutazione, i destinatari dei dati, la durata di conservazione e la distruzione dei dati, nonché le misure tecniche e organizzative di protezione.[^290]
 
 <sup>5</sup> Per l’esecuzione dei loro compiti legali, gli organi che trattano i dati possono comunicare dati personali, inclusi i dati degni di particolare protezione e i profili della personalità, alle autorità svizzere o estere incaricate di compiti analoghi nonché a organizzazioni internazionali, se dette autorità e organizzazioni garantiscono un’adeguata protezione dei dati trasmessi.
 
-<sup>6</sup> L’UFAC informa gli esercenti degli aeroporti interessati in merito alle denunce e alle prese di posizione che gli sono pervenute in base all’articolo 100 capoversi 2 e 3, nella misura in cui il loro contenuto possa dare adito al ritiro delle autorizzazioni, delle licenze e dei certificati delle persone impiegate nell’area di sicurezza dell’aeroporto.[^289]
+<sup>6</sup> L’UFAC informa gli esercenti degli aeroporti interessati in merito alle denunce e alle prese di posizione che gli sono pervenute in base all’articolo 100 capoversi 2 e 3, nella misura in cui il loro contenuto possa dare adito al ritiro delle autorizzazioni, delle licenze e dei certificati delle persone impiegate nell’area di sicurezza dell’aeroporto.[^291]
 
 ### 2. Diritti di accesso
 
-###### Art. 107b[^290]
+###### Art. 107b[^292]
 
 <sup>1</sup> I dati personali raccolti nella matricola svizzera degli aeromobili (art. 52 segg.) sono pubblici. Possono essere resi accessibili mediante procedura di richiamo.
 
@@ -1929,13 +1931,13 @@ Il Consiglio federale può prevedere che talune disposizioni della presente legg
 - a. gli aeromobili di Stato che non sono aeromobili militari;
 - b. gli aeromobili senza motore;
 - c. gli aeromobili a motore senza occupanti;
-- d. gli aeromobili a motore con occupanti e il cui peso o carico alare sono minimi.[^291]
+- d. gli aeromobili a motore con occupanti e il cui peso o carico alare sono minimi.[^293]
 
 <sup>2</sup> Se è il caso esso può fissare norme speciali per queste categorie di aeromobili. I provvedimenti del Consiglio federale non possono tuttavia derogare alle disposizioni sulla responsabilità civile e alle disposizioni penali della presente legge.
 
 ## IVa. Requisiti fondamentali relativi alla sicurezza del traffico aereo
 
-###### Art. 108a[^292]
+###### Art. 108a[^294]
 
 <sup>1</sup> Il Consiglio federale stabilisce i requisiti fondamentali relativi alla sicurezza del traffico aereo. A tal fine si attiene alle prescrizioni internazionali vincolanti per la Svizzera e tiene conto dello stato della tecnica e della sostenibilità economica.
 
@@ -1959,8 +1961,8 @@ Il Consiglio federale è autorizzato a prendere, fino a tanto che una legge non 
 
 Con l’entrata in vigore della presente legge sono abrogate tutte le disposizioni contrarie ad essa; in particolare:
 
-- a. il decreto del Consiglio federale del 27 gennaio 1920[^293] che regola la circolazione aerea in Svizzera e le prescrizioni esecutive emanate dal DATEC e dall’UFAC;
-- b. le prescrizioni del Consiglio federale del 24 gennaio 1921[^294] concernenti la circolazione degli aeromobili sopra e sulle acque.
+- a. il decreto del Consiglio federale del 27 gennaio 1920[^295] che regola la circolazione aerea in Svizzera e le prescrizioni esecutive emanate dal DATEC e dall’UFAC;
+- b. le prescrizioni del Consiglio federale del 24 gennaio 1921[^296] concernenti la circolazione degli aeromobili sopra e sulle acque.
 
 ## VII. Entrata in vigore. Esecuzione
 
@@ -1968,33 +1970,33 @@ Con l’entrata in vigore della presente legge sono abrogate tutte le disposizio
 
 Il Consiglio federale fissa la data dell’entrata in vigore della presente legge; esso è incaricato di eseguirla.
 
-Data dell’entrata in vigore: 15 giugno 1950[^295]
+Data dell’entrata in vigore: 15 giugno 1950[^297]
 
-# Disposizioni finali della modifica del 17 dicembre 1971[^296]
+# Disposizioni finali della modifica del 17 dicembre 1971[^298]
 
 III
 
 <sup>1</sup> Nell’applicazione dell’articolo 44 deve essere tenuto conto degli impianti sistemati prima del 1° gennaio 1971 in vicinanza di aerodromi esistenti, tenuto conto della costituzione di zone di sicurezza o di zone di rumore.
 
-<sup>2</sup> Le procedure giusta l’articolo 44 che, al momento dell’entrata in vigore della presente legge[^297], sono avviate secondo il diritto cantonale nell’intento di istituire zone di sicurezza o di rumore vanno portate a termine secondo il diritto cantonale.
+<sup>2</sup> Le procedure giusta l’articolo 44 che, al momento dell’entrata in vigore della presente legge[^299], sono avviate secondo il diritto cantonale nell’intento di istituire zone di sicurezza o di rumore vanno portate a termine secondo il diritto cantonale.
 
-IV–V[^298]
+IV–V[^300]
 
-# Disposizioni finali della modifica del 26 giugno 1998[^299]
+# Disposizioni finali della modifica del 26 giugno 1998[^301]
 
 <sup>1</sup> Le autorizzazioni di esercizio rilasciate in virtù del diritto previgente rimangono in vigore fino alla scadenza della loro validità. Non possono più essere modificate o rinnovate.
 
 <sup>2</sup> I diritti derivanti da concessioni esistenti rimangono validi, purché siano effettivamente utilizzati al momento dell’entrata in vigore della presente modifica. Essi vengono ripresi nelle concessioni di rotta. Se tali diritti venissero pregiudicati da accordi internazionali, non può essere preteso alcun indennizzo dalla Confederazione. I diritti in concessione esistenti possono essere revocati o limitati con riserva di indennizzo.
 
-# Disposizioni finali della modifica del 18 giugno 1999[^300]
+# Disposizioni finali della modifica del 18 giugno 1999[^302]
 
 <sup>1</sup> Le procedure di concessione edilizia e di autorizzazione di costruzione pendenti al momento dell’entrata in vigore della presente modifica sono continuate come procedure d’approvazione dei piani. Per le espropriazioni va, se del caso, attuata a posteriori la procedura d’opposizione.
 
 <sup>2</sup> Ai ricorsi pendenti si applica il diritto procedurale previgente.
 
-# Disposizioni transitorie della modifica del 1° ottobre 2010[^301]
+# Disposizioni transitorie della modifica del 1° ottobre 2010[^303]
 
-<sup>1</sup> Le procedure pendenti dinanzi alla Commissione federale sugli infortuni aeronautici (Commissione; ex art. 26 cpv. 1[^302]) al momento dell’entrata in vigore della modifica del 1° ottobre 2010 della presente legge sono portate a termine in applicazione del diritto anteriore. La Commissione resta in funzione fino al termine dell’ultima procedura.
+<sup>1</sup> Le procedure pendenti dinanzi alla Commissione federale sugli infortuni aeronautici (Commissione; ex art. 26 cpv. 1[^304]) al momento dell’entrata in vigore della modifica del 1° ottobre 2010 della presente legge sono portate a termine in applicazione del diritto anteriore. La Commissione resta in funzione fino al termine dell’ultima procedura.
 
 <sup>2</sup> Per una durata di cinque anni al massimo a partire dall’entrata in vigore della presente modifica e per quanto le prescrizioni europee applicabili in virtù di accordi bilaterali non dispongano altrimenti, il Consiglio federale può prevedere che i proventi della tassa di una singola categoria di aerodromi possano essere utilizzati per finanziare i costi di un’altra categoria di aerodromi in deroga all’articolo 49 capoverso 4.
 
@@ -2032,7 +2034,7 @@ IV–V[^298]
 [^30]: Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
 [^31]: Abrogato dal n. I della LF del 1° ott. 2010, con effetto dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
 [^32]: Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995 (RU 1994 3010; FF 1992 I 540).
-[^33]: Nuovo testo giusta il n. 82 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+[^33]: Nuovo testo giusta l’all. n. 82 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
 [^34]: Abrogato dal n. I della LF del 1° ott. 2010, con effetto dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
 [^35]: Introdotto dal n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995 (RU 1994 3010; FF 1992 I 540).
 [^36]: RS 0.748.0
@@ -2064,7 +2066,7 @@ IV–V[^298]
 [^62]: Nuovo testo giusta il n. I della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
 [^63]: Nuovo testo giusta il n. I della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
 [^64]: Nuovo testo giusta il n. I della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
-[^65]: Introdotto dal n. 6 dell’all. alla L del 20 mar. 2008 sulla coercizione (RU 2008 5463; FF 2006 2327). Abrogato dal n. I della LF del 16 giu. 2017, con effetto dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
+[^65]: Introdotto dall’all. n. 6 della L del 20 mar. 2008 sulla coercizione (RU 2008 5463; FF 2006 2327). Abrogato dal n. I della LF del 16 giu. 2017, con effetto dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
 [^66]: Introdotto dal n. I della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
 [^67]: RS 364
 [^68]: Introdotto dal n. I della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
@@ -2146,7 +2148,7 @@ IV–V[^298]
 [^144]: Introdotto dal n. I 13 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
 [^145]: Introdotto dal n. I 13 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
 [^146]: Introdotto dal n. I 13 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
-[^147]: Per. abrogato dal n. 82 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+[^147]: Per. abrogato dall’all. n. 82 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
 [^148]: Introdotto dal n. I 13 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
 [^149]: RS 711
 [^150]: Nuovo testo giusta l’all. n. 16 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).
@@ -2242,63 +2244,65 @@ IV–V[^298]
 [^240]: Abrogato dal n. I della LF del 16 giu. 2017, con effetto dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
 [^241]: Nuovo testo giusta il n. I della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
 [^242]: RS 311.0
-[^243]: Nuovo testo giusta il n. I della LF del 24 giu. 1977, in vigore dal 1° gen. 1978 (RU 1977 2110; FF 1976 III 1235).
-[^244]: RS 311.0
-[^245]: Nuovo testo giusta il n. I della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
-[^246]: Nuovo testo giusta il n. I della LF del 17 dic. 1971, in vigore dal 1° gen. 1974 (RU 1973 1738; FF 1971 I 197).
-[^247]: RS 313.0
-[^248]: Nuovo testo giusta l’all. n. 15 del DPA, in vigore dal 1° gen. 1975 (RU 1974 1857; FF 1971 I 727).
-[^249]: Nuovo testo giusta l’all. n. 15 del DPA, in vigore dal 1° gen. 1975 (RU 1974 1857; FF 1971 I 727).
-[^250]: Nuovo testo giusta il n. I della LF del 17 dic. 1971, in vigore dal 1° gen. 1974 (RU 1973 1738; FF 1971 I 197).
+[^243]: Nuovo testo giusta l’all. del DF del 18 dic. 2020 che approva e traspone nel diritto svizzero il Protocollo emendativo della Convenzione di Tokyo, in vigore dal 1° ago. 2021 (RU 2021 468; FF 2020 4579).
+[^244]: Nuovo testo giusta il n. I della LF del 24 giu. 1977, in vigore dal 1° gen. 1978 (RU 1977 2110; FF 1976 III 1235).
+[^245]: Introdotto dall’all. del DF del 18 dic. 2020 che approva e traspone nel diritto svizzero il Protocollo emendativo della Convenzione di Tokyo, in vigore dal 1° ago. 2021 (RU 2021 468; FF 2020 4579).
+[^246]: RS 311.0
+[^247]: Nuovo testo giusta il n. I della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
+[^248]: Nuovo testo giusta il n. I della LF del 17 dic. 1971, in vigore dal 1° gen. 1974 (RU 1973 1738; FF 1971 I 197).
+[^249]: RS 313.0
+[^250]: Nuovo testo giusta l’all. n. 15 del DPA, in vigore dal 1° gen. 1975 (RU 1974 1857; FF 1971 I 727).
 [^251]: Nuovo testo giusta l’all. n. 15 del DPA, in vigore dal 1° gen. 1975 (RU 1974 1857; FF 1971 I 727).
-[^252]: Nuovo testo giusta l’all. n. 15 del DPA, in vigore dal 1° gen. 1975 (RU 1974 1857; FF 1971 I 727).
+[^252]: Nuovo testo giusta il n. I della LF del 17 dic. 1971, in vigore dal 1° gen. 1974 (RU 1973 1738; FF 1971 I 197).
 [^253]: Nuovo testo giusta l’all. n. 15 del DPA, in vigore dal 1° gen. 1975 (RU 1974 1857; FF 1971 I 727).
-[^254]: RS 313.0
-[^255]: Introdotto dall’all. n. 15 del DPA, in vigore dal 1° gen. 1975 (RU 1974 1857; FF 1971 I 727).
-[^256]: Nuovo testo giusta il n. I della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
-[^257]: RS 120
-[^258]: RS 311.0
-[^259]: RS 812.121
-[^260]: RS 941.41
-[^261]: RS 514.54
-[^262]: Introdotto dal n. I della LF del 17 dic. 1971, in vigore dal 1° gen. 1974 (RU 1973 1738; FF 1971 I 197). Originario art. 44ter.
-[^263]: Nuovo testo del secondo per. giusta l’all. n. II 4 della LF del 17 dic. 2010 sulle poste, in vigore dal 1° ott. 2012 (RU 2012 4993; FF 2009 4493).
-[^264]: Nuovo testo giusta l’all. n. 18 della LF del 30 apr. 1997 sull’organizzazione delle poste, in vigore dal 1° gen. 1998 (RU 1997 2465; FF 1996 III 1201).
-[^265]: RS 170.32
-[^266]: Introdotto dal n. I della LF del 17 dic. 1971, in vigore dal 1° gen. 1974 (RU 1973 1738; FF 1971 I 197). Originario art. 44ter.
-[^267]: Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995 (RU 1994 3010; FF 1992 I 540).
-[^268]: Nuovo testo giusta il n. I 62 della LF del 14 dic. 1984 sui provvedimenti di risparmio 1984, in vigore dal 1° gen. 1986 (RU 1985 660; FF 1984 I 1013).
+[^254]: Nuovo testo giusta l’all. n. 15 del DPA, in vigore dal 1° gen. 1975 (RU 1974 1857; FF 1971 I 727).
+[^255]: Nuovo testo giusta l’all. n. 15 del DPA, in vigore dal 1° gen. 1975 (RU 1974 1857; FF 1971 I 727).
+[^256]: RS 313.0
+[^257]: Introdotto dall’all. n. 15 del DPA, in vigore dal 1° gen. 1975 (RU 1974 1857; FF 1971 I 727).
+[^258]: Nuovo testo giusta il n. I della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
+[^259]: RS 120
+[^260]: RS 311.0
+[^261]: RS 812.121
+[^262]: RS 941.41
+[^263]: RS 514.54
+[^264]: Introdotto dal n. I della LF del 17 dic. 1971, in vigore dal 1° gen. 1974 (RU 1973 1738; FF 1971 I 197). Originario art. 44ter.
+[^265]: Nuovo testo del secondo per. giusta l’all. n. II 4 della LF del 17 dic. 2010 sulle poste, in vigore dal 1° ott. 2012 (RU 2012 4993; FF 2009 4493).
+[^266]: Nuovo testo giusta l’all. n. 18 della LF del 30 apr. 1997 sull’organizzazione delle poste, in vigore dal 1° gen. 1998 (RU 1997 2465; FF 1996 III 1201).
+[^267]: RS 170.32
+[^268]: Introdotto dal n. I della LF del 17 dic. 1971, in vigore dal 1° gen. 1974 (RU 1973 1738; FF 1971 I 197). Originario art. 44ter.
 [^269]: Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995 (RU 1994 3010; FF 1992 I 540).
-[^270]: Introdotto dal n. I della LF del 18 giu. 1993 (RU 1994 3010; FF 1992 I 540). Abrogato dal n. II 21 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
-[^271]: Introdotto dal n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
-[^272]: Nuovo testo giusta il n. I della LF del 16 giu. 2017, in vigore dal 1° gen. 2019 (RU 2017 5607, 2018 3841; FF 2016 6401).
-[^273]: Nuovo testo giusta il n. I della LF del 17 dic. 1971, in vigore dal 1° gen. 1974 (RU 1973 1738; FF 1971 I 197).
-[^274]: Introdotto dal n. I della LF del 6 mag. 2020, in vigore dal 7 mag. 2020 al 31 dic. 2025 (RU 2020 1493; FF 2020 3281).
-[^275]: Nuovo testo giusta il n. I della LF del 19 mar. 2004, in vigore dal 1° set. 2004 (RU 2004 3867; FF 2003 5424).
-[^276]: RS 0.748.127.192.68
-[^277]: Nuovo testo giusta il n. I della LF del 6 mag. 2020, in vigore dal 7 mag. 2020 al 31 dic. 2025 (RU 2020 1493; FF 2020 3281).
-[^278]: Nuovo testo giusta l’all. n. 27 della LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
-[^279]: Introdotto dal n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995 (RU 1994 3010; FF 1992 I 540).
-[^280]: Correzione del 24 set. 2013 (RU 2013 3323).
-[^281]: Nuovo testo giusta l’all. n. 27 della LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
-[^282]: Introdotto dal n. I della LF del 18 giu. 1993 (RU 1994 3010; FF 1992 I 540). Nuovo testo giusta l’all. n. 27 della LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
-[^283]: Introdotti dal n. I della LF del 18 giu. 1993 (RU 1994 3010; FF 1992 I 540). Abrogati dal n. I della LF del 1° ott. 2010, con effetto dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
-[^284]: Nuovo testo giusta l’all. n. 18 della LF del 30 apr. 1997 sull’organizzazione delle poste, in vigore dal 1° gen. 1998 (RU 1997 2465; FF 1996 III 1201).
-[^285]: Nuovo testo giusta il n. I della LF del 16 giu. 2017, in vigore dal 1° gen. 2019 (RU 2017 5607, 2018 3841; FF 2016 6401).
-[^286]: Nuovo testo giusta il n. I della LF del 16 giu. 2017, in vigore dal 1° gen. 2019 (RU 2017 5607, 2018 3841; FF 2016 6401).
-[^287]: Introdotto dal n. I 13 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani (RU 1999 3071; FF 1998 2029). Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
+[^270]: Nuovo testo giusta il n. I 62 della LF del 14 dic. 1984 sui provvedimenti di risparmio 1984, in vigore dal 1° gen. 1986 (RU 1985 660; FF 1984 I 1013).
+[^271]: Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995 (RU 1994 3010; FF 1992 I 540).
+[^272]: Introdotto dal n. I della LF del 18 giu. 1993 (RU 1994 3010; FF 1992 I 540). Abrogato dal n. II 21 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+[^273]: Introdotto dal n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
+[^274]: Nuovo testo giusta il n. I della LF del 16 giu. 2017, in vigore dal 1° gen. 2019 (RU 2017 5607, 2018 3841; FF 2016 6401).
+[^275]: Nuovo testo giusta il n. I della LF del 17 dic. 1971, in vigore dal 1° gen. 1974 (RU 1973 1738; FF 1971 I 197).
+[^276]: Introdotto dal n. I della LF del 6 mag. 2020, in vigore dal 7 mag. 2020 al 31 dic. 2025 (RU 2020 1493; FF 2020 3281).
+[^277]: Nuovo testo giusta il n. I della LF del 19 mar. 2004, in vigore dal 1° set. 2004 (RU 2004 3867; FF 2003 5424).
+[^278]: RS 0.748.127.192.68
+[^279]: Nuovo testo giusta il n. I della LF del 6 mag. 2020, in vigore dal 7 mag. 2020 al 31 dic. 2025 (RU 2020 1493; FF 2020 3281).
+[^280]: Nuovo testo giusta l’all. n. 27 della LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
+[^281]: Introdotto dal n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995 (RU 1994 3010; FF 1992 I 540).
+[^282]: Correzione del 24 set. 2013 (RU 2013 3323).
+[^283]: Nuovo testo giusta l’all. n. 27 della LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
+[^284]: Introdotto dal n. I della LF del 18 giu. 1993 (RU 1994 3010; FF 1992 I 540). Nuovo testo giusta l’all. n. 27 della LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
+[^285]: Introdotti dal n. I della LF del 18 giu. 1993 (RU 1994 3010; FF 1992 I 540). Abrogati dal n. I della LF del 1° ott. 2010, con effetto dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
+[^286]: Nuovo testo giusta l’all. n. 18 della LF del 30 apr. 1997 sull’organizzazione delle poste, in vigore dal 1° gen. 1998 (RU 1997 2465; FF 1996 III 1201).
+[^287]: Nuovo testo giusta il n. I della LF del 16 giu. 2017, in vigore dal 1° gen. 2019 (RU 2017 5607, 2018 3841; FF 2016 6401).
 [^288]: Nuovo testo giusta il n. I della LF del 16 giu. 2017, in vigore dal 1° gen. 2019 (RU 2017 5607, 2018 3841; FF 2016 6401).
-[^289]: Introdotto dal n. I della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
-[^290]: Introdotto dal n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
-[^291]: Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995 (RU 1994 3010; FF 1992 I 540).
+[^289]: Introdotto dal n. I 13 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani (RU 1999 3071; FF 1998 2029). Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
+[^290]: Nuovo testo giusta il n. I della LF del 16 giu. 2017, in vigore dal 1° gen. 2019 (RU 2017 5607, 2018 3841; FF 2016 6401).
+[^291]: Introdotto dal n. I della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
 [^292]: Introdotto dal n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
-[^293]: [RU 36 183]
-[^294]: [RU 37 84]
-[^295]: DCF del 5 giu. 1950.
-[^296]: RU 1973 1738; FF 1971 I 197
-[^297]: Questa L è entrata in vigore il 1° gen. 1974, salvo l’art. 34 che è entrato in vigore il 23 nov. 1973 (RU 1973 1750).
-[^298]: Abrogati dal n. II della LF del 18 giu. 1993, con effetto dal 1° gen. 1995 (RU 1994 3010; FF 1992 I 540).
-[^299]: RU 1998 2566; FF 1997 III 982
-[^300]: RU 1999 3071; FF 1998 2029
-[^301]: RU 2011 1119; FF 2009 4263
-[^302]: RU 1994 3010
+[^293]: Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995 (RU 1994 3010; FF 1992 I 540).
+[^294]: Introdotto dal n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
+[^295]: [RU 36 183]
+[^296]: [RU 37 84]
+[^297]: DCF del 5 giu. 1950.
+[^298]: RU 1973 1738; FF 1971 I 197
+[^299]: Questa L è entrata in vigore il 1° gen. 1974, salvo l’art. 34 che è entrato in vigore il 23 nov. 1973 (RU 1973 1750).
+[^300]: Abrogati dal n. II della LF del 18 giu. 1993, con effetto dal 1° gen. 1995 (RU 1994 3010; FF 1992 I 540).
+[^301]: RU 1998 2566; FF 1997 III 982
+[^302]: RU 1999 3071; FF 1998 2029
+[^303]: RU 2011 1119; FF 2009 4263
+[^304]: RU 1994 3010
