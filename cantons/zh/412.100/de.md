@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.100"
 title: "Volksschulgesetz"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/193133/de"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/207768/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23298"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ Grundlage zu lebenslangem Lernen.
 die öffentliche Volksschule zu besuchen.
 Schulpflicht
 
-1. 1. 21 - 111
+1. 7. 21 - 113
 
 1
 
@@ -138,7 +138,7 @@ ten sich Schülerinnen und Schüler an Wochentagen gewöhnlich ausserhalb ihres 
 § 11. 1 Der Unterricht ist am Schulort unentgeltlich. Wird der UnentgeltlichUnterricht ausserhalb des Schulortes besucht, kann von den Eltern keit und Elternbeiträge
 oder der abgebenden Gemeinde ein Schulgeld erhoben werden.
 
-1. 1. 21 - 111
+1. 7. 21 - 113
 
 3
 
@@ -222,7 +222,7 @@ genden Aufgaben.
 2 Die Verordnung regelt Art und Umfang der durchzuführenden
 Untersuchungen und Massnahmen. Die freie Arztwahl ist gewährleistet.
 
-1. 1. 21 - 111
+1. 7. 21 - 113
 
 5
 
@@ -315,7 +315,7 @@ können auch an Samstagen stattfinden.
 höchstens 13 Wochen jährlich. Die Verordnung regelt die Berechnung
 der Ferien.
 
-1. 1. 21 - 111
+1. 7. 21 - 113
 
 7
 
@@ -400,7 +400,7 @@ Eltern gemeinsam. Kann keine Einigung erzielt werden, entscheidet
 die Schulpflege, bei Übertritten in die Sekundarstufe die für die Oberstufe zuständige Schulpflege.
 2 Ist es aufgrund von Leistung und Entwicklungsstand angezeigt,
 können Schülerinnen und Schüler Klassen wiederholen oder überspringen.
-1. 1. 21 - 111
+1. 7. 21 - 113
 
 9
 
@@ -488,7 +488,7 @@ auf den Schulbetrieb.
 § 40.21 1 Die Gemeinden sorgen für die Überprüfung der ange- Überprüfung
 ordneten Massnahmen auf ihre Notwendigkeit und Wirksamkeit.
 
-1. 1. 21 - 111
+1. 7. 21 - 113
 
 11
 
@@ -576,13 +576,14 @@ in den Klassen durch.
 2 Die Schulleitung hat insbesondere folgende Aufgaben:59
 a. in eigener Kompetenz:
 1. administrative Führung der Schule,
-2. Mitwirkung bei Personalgeschäften der Schulpflege,
+2.61 personelle Führung sowie Beurteilung der Lehrpersonen und
+der übrigen Mitarbeitenden,
 3. Zuteilung der Schülerinnen und Schüler zu den Klassen,
 4. Festlegen der Stundenpläne,
 5. Verwaltung der an die Schule zugeteilten Mittel,
 6. Leitung der Schulkonferenz.
 
-1. 1. 21 - 111
+1. 7. 21 - 113
 
 13
 
@@ -671,7 +672,7 @@ bis längstens vier Wochen,
 die Eltern frühzeitig informiert. Wird eine Schülerin oder ein Schüler
 aus der Schulpflicht entlassen, leitet die Schulpflege die notwendigen
 Begleitmassnahmen ein.
-1. 1. 21 - 111
+1. 7. 21 - 113
 
 15
 
@@ -757,7 +758,7 @@ b. zu neuen Schulkonzepten,
 c. zur Änderung des Lehrplans,
 d. zur Einführung und Änderung von obligatorischen Lehrmitteln.
 2 Sie nominiert die Vertretung der Volksschule im Bildungsrat.
-1. 1. 21 - 111
+1. 7. 21 - 113
 
 17
 
@@ -855,7 +856,7 @@ der beitragsberechtigten Kosten.
 b.30 an die Gemeinden: 50% der beitragsberechtigten Personalkosten
 für Lehr- und Fachkräfte.
 
-1. 1. 21 - 111
+1. 7. 21 - 113
 
 19
 
@@ -948,7 +949,7 @@ Direktion die Umstände des Privatunterrichts, insbesondere die unterrichtende P
 3 Dauert der Privatunterricht länger als ein Jahr, muss er von einer
 Person mit abgeschlossener Lehrerausbildung erteilt werden.
 
-1. 1. 21 - 111
+1. 7. 21 - 113
 
 21
 
@@ -1044,7 +1045,7 @@ folgende Bestimmungen des früheren Rechts ausbezahlt hat:
 3. § 4 Abs. 1 des Lehrerpersonalgesetzes8,
 4. § 22 der Lehrerpersonalverordnung9.
 
-1. 1. 21 - 111
+1. 7. 21 - 113
 
 23
 
@@ -1147,7 +1148,7 @@ ABl 2004, 927.
 835). In Kraft seit 1. Januar 2008.
 2
 
-1. 1. 21 - 111
+1. 7. 21 - 113
 
 25
 
@@ -1240,7 +1241,9 @@ seit 1. Januar 2021.
 seit 1. Januar 2021.
 60 Aufgehoben durch G vom 20. April 2020 (OS 75, 563; ABl 2018-12-14). In
 Kraft seit 1. Januar 2021.
+61 Fassung gemäss G vom 20. April 2020 (OS 75, 563; ABl 2018-12-14). In Kraft
+seit 1. August 2021.
 
-1. 1. 21 - 111
+1. 7. 21 - 113
 
 27
