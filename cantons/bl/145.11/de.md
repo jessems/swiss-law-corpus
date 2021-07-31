@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "145.11"
 title: "Dienstordnung der Sicherheitsdirektion"
 lang: "de"
-version: "2021-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/145.11/versions/2840/show_as_json"
+version: "2021-08-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/145.11/versions/3030/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3116"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Dienstordnung<br>der Sicherheitsdirektion \*
 
-Vom 23.10.1984 (Stand 01.01.2021)
+Vom 23.10.1984 (Stand 01.08.2021)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -40,7 +40,8 @@ beschliesst:
   -  …
   -  Zivilstandswesen,
   -  Integrationsfragen,
-  -  Kindesschutz- und Familienfragen.
+  -  Kindesschutz- und Familienfragen,
+  -  Entbindungen vom Amtsgeheimnis für Dienststellenleitungen und Mitarbeitende der Sicherheitsdirektion.
 - b. \* im Bereich öffentliche Sicherheit:
   -  Sicherheits-, Kriminal- und Verkehrspolizei,
   -  …
@@ -147,6 +148,12 @@ Die Direktionsvorsteherin oder der Direktionsvorsteher kann weitere Personen zur
 - c. \* weitere von der Direktionsvorsteherin oder vom Direktionsvorsteher eingeladene Personen.
 
 <sup>3</sup> Die Direktionskonferenzen finden in der Regel 3- bis 4-mal jährlich statt. Es wird eine Aktennotiz über den Inhalt und die Ergebnisse der Direktionskonferenzen verfasst. \*
+
+###### § 5b \* Entbindung vom Amtsgeheimnis in Straf- oder Zivilverfahren
+
+<sup>1</sup> Die Direktionsvorsteherin oder der Direktionsvorsteher verfügt über die Entbindung vom Amtsgeheimnis für die Dienststellenleiterinnen und Dienststellenleiter.
+
+<sup>2</sup> Die Dienststellenleiterin oder der Dienststellenleiter verfügt über die Entbindung vom Amtsgeheimnis für die Mitarbeitenden.
 
 # 2 Organisation und Befugnisse der Dienststellen
 
@@ -370,12 +377,12 @@ Die Direktionsvorsteherin oder der Direktionsvorsteher kann weitere Personen zur
 <sup>2</sup> Die Polizei Basel-Landschaft gliedert sich wie folgt:
 
 - a. Leitung (Polizeikommandantin oder Polizeikommandant),
-- b. \* Vizekommandantin oder Vizekommandant,
+- b. \* …
 - c. \* Sicherheitspolizei,
 - d. \* Kriminalpolizei,
 - e. \* Verkehrspolizei,
 - f. \* Planung und Einsatz,
-- g. \* Support.
+- g. \* Kommandobereiche.
 
 <sup>3</sup> Die Dienststellenleiterin oder der Dienststellenleiter bezeichnet seine Stellvertreterin oder seinen Stellvertreter.
 
@@ -743,6 +750,11 @@ GS 28.710
 | 09.06.2020 | 01.07.2020 | § 19g Abs. 2, Bst. d. | eingefügt | GS 2020.052 |
 | 15.12.2020 | 01.01.2021 | § 1 Abs. 1, Bst. b., 14. | geändert | GS 2020.119 |
 | 15.12.2020 | 01.01.2021 | § 6b Abs. 1, Bst. b., 4. | geändert | GS 2020.119 |
+| 22.06.2021 | 01.08.2021 | § 1 Abs. 1, Bst. a., 12. | geändert | GS 2021.054 |
+| 22.06.2021 | 01.08.2021 | § 1 Abs. 1, Bst. a., 13. | eingefügt | GS 2021.054 |
+| 22.06.2021 | 01.08.2021 | § 5b | eingefügt | GS 2021.054 |
+| 22.06.2021 | 01.08.2021 | § 15 Abs. 2, Bst. b. | aufgehoben | GS 2021.054 |
+| 22.06.2021 | 01.08.2021 | § 15 Abs. 2, Bst. g. | geändert | GS 2021.054 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -771,6 +783,8 @@ GS 28.710
 | § 1 Abs. 1, Bst. a., 11. | 29.05.2007 | 01.08.2007 | eingefügt | GS 36.125 |
 | § 1 Abs. 1, Bst. a., 11. | 12.12.2017 | 01.01.2018 | geändert | GS 2017.079 |
 | § 1 Abs. 1, Bst. a., 12. | 27.05.2008 | 01.07.2008 | eingefügt | GS 36.663 |
+| § 1 Abs. 1, Bst. a., 12. | 22.06.2021 | 01.08.2021 | geändert | GS 2021.054 |
+| § 1 Abs. 1, Bst. a., 13. | 22.06.2021 | 01.08.2021 | eingefügt | GS 2021.054 |
 | § 1 Abs. 1, Bst. b. | 17.12.2002 | 01.01.2003 | geändert | GS 34.760 |
 | § 1 Abs. 1, Bst. b. | 12.12.2017 | 01.01.2018 | geändert | GS 2017.079 |
 | § 1 Abs. 1, Bst. b., 2. | 12.12.2017 | 01.01.2018 | aufgehoben | GS 2017.079 |
@@ -833,6 +847,7 @@ GS 28.710
 | § 5a Abs. 2, Bst. b. | 27.11.2018 | 01.01.2019 | eingefügt | GS 2018.075 |
 | § 5a Abs. 2, Bst. c. | 27.11.2018 | 01.01.2019 | eingefügt | GS 2018.075 |
 | § 5a Abs. 3 | 27.11.2018 | 01.01.2019 | eingefügt | GS 2018.075 |
+| § 5b | 22.06.2021 | 01.08.2021 | eingefügt | GS 2021.054 |
 | § 6 | 27.05.2008 | 01.07.2008 | totalrevidiert | GS 36.663 |
 | § 6 | 12.12.2017 | 01.01.2018 | aufgehoben | GS 2017.079 |
 | § 6a | 12.12.2017 | 01.01.2018 | eingefügt | GS 2017.079 |
@@ -970,11 +985,13 @@ GS 28.710
 | § 14 Abs. 2 | 08.11.2011 | 01.01.2012 | geändert | GS 37.684 |
 | § 15 | 04.06.2013 | 01.07.2013 | totalrevidiert | GS 38.138 |
 | § 15 Abs. 2, Bst. b. | 13.03.2018 | 01.04.2018 | geändert | GS 2018.012 |
+| § 15 Abs. 2, Bst. b. | 22.06.2021 | 01.08.2021 | aufgehoben | GS 2021.054 |
 | § 15 Abs. 2, Bst. c. | 13.03.2018 | 01.04.2018 | geändert | GS 2018.012 |
 | § 15 Abs. 2, Bst. d. | 13.03.2018 | 01.04.2018 | geändert | GS 2018.012 |
 | § 15 Abs. 2, Bst. e. | 13.03.2018 | 01.04.2018 | geändert | GS 2018.012 |
 | § 15 Abs. 2, Bst. f. | 13.03.2018 | 01.04.2018 | geändert | GS 2018.012 |
 | § 15 Abs. 2, Bst. g. | 13.03.2018 | 01.04.2018 | eingefügt | GS 2018.012 |
+| § 15 Abs. 2, Bst. g. | 22.06.2021 | 01.08.2021 | geändert | GS 2021.054 |
 | § 16 | 17.12.2002 | 01.01.2003 | aufgehoben | GS 34.760 |
 | § 17 Abs. 2 | 17.12.2002 | 01.01.2003 | geändert | GS 34.760 |
 | § 18 | 04.06.2013 | 01.07.2013 | totalrevidiert | GS 38.138 |
