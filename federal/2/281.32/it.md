@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/27/751_749_771"
 title: "Regolamento del 13 luglio 1911 concernente l'amministrazione degli uffici dei fallimenti (RUF)"
 short: "RUF"
 lang: "it"
-version: "1997-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/27/751_749_771/19970101/it/xml/fedlex-data-admin-ch-eli-cc-27-751_749_771-19970101-it-xml-1.xml"
+version: "2021-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/27/751_749_771/20210801/it/xml/fedlex-data-admin-ch-eli-cc-27-751_749_771-20210801-it-xml-13.xml"
 format: "akn"
 ---
 
 281.32
 
-Regolamento<br>concernente l’amministrazione degli uffici <br>dei fallimenti**[^1]**
+Regolamento<br>concernente l’amministrazione degli uffici <br>dei fallimenti[^1]
 
-(RUF)**[^2]**
+(RUF)[^2]
 
-del 13 luglio 1911 (Stato 1° gennaio 1997)
+del 13 luglio 1911 (Stato 1° agosto 2021)
 
 Il Tribunale federale svizzero,
 
@@ -186,9 +186,9 @@ Per quanto concerne la conservazione dei libri di commercio e delle carte d’af
 
 <sup>1</sup> Con l’accordo dell’autorità cantonale di vigilanza, i documenti che devono essere conservati possono essere registrati su supporti d’immagini o di dati; gli originali possono in seguito essere distrutti.[^29]
 
-<sup>2</sup> L’autorità cantonale di vigilanza provvede a che siano rispettati i fini perseguiti dal Consiglio federale nella sua ordinanza del 2 giugno 1976[^30] concernente la registrazione di documenti da conservare.
+<sup>2</sup> L’autorità cantonale di vigilanza provvede a che siano rispettate le disposizioni dell’ordinanza del 24 aprile 2002[^30] sui libri di commercio.[^31]
 
-## V. Tenuta dei libri, cassa e contabilità[^31]
+## V. Tenuta dei libri, cassa e contabilità[^32]
 
 ### 1. Libro di cassa
 
@@ -234,7 +234,7 @@ Le iscrizioni al libro cassa, al mastro ed al registro dei bilanci dovranno fars
 
 ### 5. Quietanze
 
-###### Art. 21[^32]
+###### Art. 21[^33]
 
 Per le quietanze (art. 16) l’ufficio potrà o classificare separatamente le quietanze riferentisi ad ogni fallimento, numerandole per ordine di data e riunendole poi in un involto che dovrà portare l’intestazione del fallimento ed essere annesso agli altri atti del fallimento, appena terminata la liquidazione; oppure numerare le quietanze progressivamente secondo l’ordine delle registrazioni al libro cassa, ricominciando ogni anno la numerazione col n. 1, e riunirle poi in fascicoli classificati anno per anno. Il numero d’ordine iscritto sopra ogni quietanza viene, nel primo caso, riportato sul libro mastro, nel secondo caso, sul libro di cassa.
 
@@ -266,13 +266,13 @@ Agli uffici dei fallimenti è vietato:
 
 ### 9. Altra forma di organizzazione
 
-###### Art. 24a[^33]
+###### Art. 24a[^34]
 
 Nella misura in cui adempie i predetti requisiti, l’autorità cantonale di vigilanza può autorizzare un’altra forma di organizzazione per la tenuta dei libri, cassa e contabilità.
 
-# B. Procedura da seguire nei diversi stadi del fallimento[^34]
+# B. Procedura da seguire nei diversi stadi del fallimento[^35]
 
-## I. Determinazione dell’attivo e della procedura[^35] (art. 221 a 231 LEF)
+## I. Determinazione dell’attivo e della procedura[^36] (art. 221 a 231 LEF)
 
 ### 1. Inventario
 
@@ -280,7 +280,7 @@ Nella misura in cui adempie i predetti requisiti, l’autorità cantonale di vig
 
 ###### Art. 25
 
-<sup>1</sup> Nell’inventario devono figurare in sezioni speciali, ma con numerazione progressiva ininterrotta: i fondi, le carte-valori, i crediti ed altri diritti ed il danaro contante. In fine dell’inventario sarà fatto un riassunto dei valori di stima di ogni categoria. Se non furono rinvenuti enti appartenenti all’una o all’altra categoria, ne sarà fatta menzione nel riassunto.[^36]
+<sup>1</sup> Nell’inventario devono figurare in sezioni speciali, ma con numerazione progressiva ininterrotta: i fondi, le carte-valori, i crediti ed altri diritti ed il danaro contante. In fine dell’inventario sarà fatto un riassunto dei valori di stima di ogni categoria. Se non furono rinvenuti enti appartenenti all’una o all’altra categoria, ne sarà fatta menzione nel riassunto.[^37]
 
 <sup>2</sup> È però concessa all’ufficiale la facoltà di elencare nell’inventario i diversi beni l’uno dopo l’altro, senza suddividerli in categorie distinte.
 
@@ -288,7 +288,7 @@ Nella misura in cui adempie i predetti requisiti, l’autorità cantonale di vig
 
 #### b. Norme speciali per fond
 
-###### Art. 26[^37]
+###### Art. 26[^38]
 
 <sup>1</sup> I fondi saranno iscritti nell’inventario in base ad un estratto del registro fondiario coll’indicazione dei diritti reali spettanti a terzi. Basterà però anche un semplice riferimento all’estratto del registro fondiario.
 
@@ -304,7 +304,7 @@ Nella misura in cui adempie i predetti requisiti, l’autorità cantonale di vig
 
 #### d. Titoli relativi a diritti di pegno sopra fondi del fallito ed in di lui possesso
 
-###### Art. 28[^38]
+###### Art. 28[^39]
 
 I titoli relativi a diritti di pegno sopra fondi di proprietà del fallito, che fossero trovati in suo possesso, non sono inventariati come enti attivi, ma s’iscriveranno nell’inventario solo pro memoria e verranno presi in custodia dall’ufficio (vedi art. 75).
 
@@ -314,7 +314,7 @@ I titoli relativi a diritti di pegno sopra fondi di proprietà del fallito, che 
 
 <sup>1</sup> L’inventario deve portare la data ed indicare la durata delle operazioni, nonchè i nomi di tutte le persone che vi hanno preso parte.
 
-<sup>2</sup> L’ufficiale ed i periti da lui assunti devono apporre la firma sull’inventario.[^39]
+<sup>2</sup> L’ufficiale ed i periti da lui assunti devono apporre la firma sull’inventario.[^40]
 
 <sup>3</sup> Prima di chiudere l’inventario l’ufficiale dovrà interpellare il fallito, se lo riconosce come esatto e completo, richiamando espressamente la sua attenzione sulle conseguenze penali di una dichiarazione inveritiera.
 
@@ -322,7 +322,7 @@ I titoli relativi a diritti di pegno sopra fondi di proprietà del fallito, che 
 
 #### f. Riconoscimento in luogo od in nome del fallito
 
-###### Art. 30 [^40]
+###### Art. 30 [^41]
 
 Se il fallito è morto o latitante, sono tenute a fare le dichiarazioni, di cui all’articolo 29 capoversi 3 e 4, le persone adulte con lui conviventi. Ove trattisi del fallimento di una società in nome collettivo od in accomandita, tali dichiarazioni saranno fatte da tutti i soci illimitatamente responsabili che sono presenti all’inventario ed hanno il diritto di amministrare la società. In caso di fallimento di una società anonima od associazione, le dichiarazioni incombono ai suoi organi. Quando non sia possibile di ottenere tali dichiarazioni, se ne indicherà il motivo nell’inventario.
 
@@ -330,7 +330,7 @@ Se il fallito è morto o latitante, sono tenute a fare le dichiarazioni, di cui 
 
 ###### Art. 31
 
-<sup>1</sup> Gli oggetti non pignorabili, compresi gli asili di famiglia (art. 349 e segg. del Codice civile svizzero [^41]), saranno elencati a parte in fine dell’inventario, con riferimento al numero che ogni singolo oggetto porta nel corpo dell’inventario stesso.
+<sup>1</sup> Gli oggetti non pignorabili saranno elencati a parte in fine dell’inventario, con riferimento al numero che ogni singolo oggetto porta nel corpo dell’inventario stesso.[^42]
 
 <sup>2</sup> Dell’elenco sarà data comunicazione al fallito all’atto del riconoscimento dell’inventario o posteriormente mediante avviso scritto.
 
@@ -346,23 +346,23 @@ Se il fallito è morto o latitante, sono tenute a fare le dichiarazioni, di cui 
 
 #### i. Frutti naturali e civili
 
-###### Art. 33[^42]
+###### Art. 33[^43]
 
 Il ricavo dei frutti naturali e l’importo dei frutti civili prodotti dai fondi durante il fallimento, si registreranno man mano nell’inventario sotto una rubrica speciale.
 
-#### k. Rivendicazioni di proprietà
+#### k. Notifica e liquidazione delle rivendicazioni di cui agli art. 242–242b LEF
 
-###### Art. 34
+###### Art. 34[^44]
 
-<sup>1</sup> Anche le rivendicazioni da parte di terzi (art. 242 LEF) verranno registrate in un capitolo speciale in ordine progressivo, coll’indicazione del rivendicante, del numero attribuito nell’inventario all’oggetto rivendicato, e dei relativi documenti giustificativi. Delle avvenute rivendicazioni si farà cenno anche nel corpo dell’inventario stesso, nella colonna «osservazioni», a fianco d’ogni oggetto rivendicato.
+<sup>1</sup> Le rivendicazioni notificate secondo gli articoli 242–242*b* LEF verranno registrate in un capitolo speciale in ordine progressivo, con l’indicazione del notificante, del numero attribuito nell’inventario al bene rivendicato, e dei relativi documenti giustificativi. Delle avvenute notifiche si farà cenno anche nel corpo dell’inventario stesso, nella colonna «osservazioni», a fianco d’ogni bene rivendicato.
 
-<sup>2</sup> In calce a questo titolo speciale saranno registrate succintamente le dichiarazioni del fallito, come pure le ulteriori decisioni dell’amministrazione del fallimento in merito alle avvenute rivendicazioni, e l’esito di eventuali processi.
+<sup>2</sup> In calce a questo titolo speciale saranno registrate succintamente le dichiarazioni del fallito, come pure le ulteriori decisioni dell’amministrazione del fallimento in merito alle rivendicazioni notificate, e l’esito di eventuali processi*.*
 
 ### 2. Anticipazione di spese
 
 ###### Art. 35
 
-<sup>1</sup> Se il decreto di fallimento non ha posto a carico del debitore o del creditore richiedente il fallimento l’obbligo di anticipare le spese occorse fino alla sospensione del fallimento per mancanza di attivi o alla pubblicazione e convocazione dei creditori comprese, l’ufficio avrà il diritto di esigere tale anticipazione da chi è tenuto a farla in base all’articolo 169 LEF.[^43]
+<sup>1</sup> Se il decreto di fallimento non ha posto a carico del debitore o del creditore richiedente il fallimento l’obbligo di anticipare le spese occorse fino alla sospensione del fallimento per mancanza di attivi o alla pubblicazione e convocazione dei creditori comprese, l’ufficio avrà il diritto di esigere tale anticipazione da chi è tenuto a farla in base all’articolo 169 LEF.[^45]
 
 <sup>2</sup> L’esercizio di questo diritto non potrà però ritardare in verun modo la compilazione dell’inventario.
 
@@ -380,27 +380,25 @@ Durante le operazioni d’inventario, l’ufficio è tenuto di procedere ad un i
 
 - a. nome e domicilio dei creditori conosciuti, che non figurano sui libri;
 - b. esistenza di processi a’ sensi dell’articolo 207 capoverso 1 LEF;
-- c. esistenza di contratti di assicurazione contro i danni o sulla vita (vedi art. 54 e 55 della legge federale 2 aprile 1908[^44] sul contratto d’assicurazione);
+- c. esistenza di contratti di assicurazione contro i danni o sulla vita (vedi art. 54 e 55 della legge federale 2 aprile 1908[^46] sul contratto d’assicurazione);
 - d. se vi sono figli o pupilli soggetti alla sua potestà patria o tutoria, e se esistono a loro favore diritti di proprietà o crediti;
-- e.[^45] se è sottufficiale, ufficiale o ufficiale specialista (soldato, appuntato o sottufficiale con funzioni di ufficiale) dell’esercito.
+- e.[^47] se è sottufficiale, ufficiale o ufficiale specialista (soldato, appuntato o sottufficiale con funzioni di ufficiale) dell’esercito.
 
-### 5. Sequestro di invii postali
+### 5. …
 
-###### Art. 38[^46]
-
-Gli uffici dei fallimenti hanno il diritto di chiedere alla competente direzione postale di circondario l’esibizione o la consegna d’invii postali e di fondi provenienti da assegni postali indirizzati al fallito o da lui spediti, come pure di domandarle informazioni sulle relazioni postali del fallito (vedi art. 14 e 18 dell’O 1 della legge sul servizio delle poste del 1° settembre 1967[^47]); e ciò per tutta la durata del fallimento. Il fallito ha però il diritto di assistere all’apertura degli invii.
+###### Art. 38[^48]
 
 ### 6. Fissazione della procedura di liquidazione
 
-###### Art. 39[^48]
+###### Art. 39[^49]
 
 <sup>1</sup> Nell’esame della questione, se il prodotto della vendita dei beni inventariati sarà presumibilmente sufficiente per coprire le spese della procedura ordinaria (art. 231 cpv. 1 n. 1 LEF), l’ufficio dovrà tener presente che il prodotto della vendita dei beni gravati da diritti di pegno può servire a copertura delle spese generali del fallimento soltanto in quanto ecceda l’ammontare dei crediti garantiti da pegno (art. 262 LEF).
 
 <sup>2</sup> Se questa prevedibile eccedenza, aggiunta al ricavo dei beni non gravati da pegno, è, a giudizio dell’ufficiale, insufficiente per coprire le presumibili spese della procedura ordinaria, egli dovrà proporre al giudice del fallimento che la massa sia liquidata con la procedura sommaria, oppure che venga pronunciata la sospensione della procedura; se il caso è semplice egli dovrà proporre che la massa sia liquidata con la procedura sommaria.
 
-## II. Appello ai creditori (grida)[^49] (art. 231 a 234 LEF)
+## II. Appello ai creditori (grida)[^50] (art. 231 a 234 LEF)
 
-### 1. Avvisi speciali ai creditori circa la dichiarazione del fallimento[^50]
+### 1. Avvisi speciali ai creditori circa la dichiarazione del fallimento[^51]
 
 ###### Art. 40
 
@@ -413,14 +411,14 @@ Siffatti avvisi saranno, nella procedura ordinaria, spediti:
 - a. a tutti i creditori, dei quali siano conosciuti il nome e la dimora;
 - b. al tribunale, davanti al quale pende una causa civile ai sensi dell’articolo 207 capoverso 1 LEF, e all’autorità, davanti alla quale pende un procedimento amministrativo ai sensi dell’articolo 207 cpv. 2 LEF;
 - c. alla società di assicurazione, colla quale il fallito ha conchiuso un contratto di assicurazione contro i danni o sulla vita;
-- d. alla competente autorità tutoria, se vi sono figli o pupilli soggetti alla potestà patria o tutoria del fallito;
-- e. agli uffici del registro fondiario degli altri circondari di fallimento, nei quali il fallito possedeva immobili, a tenore dell’inventario.[^51]
+- d.[^52] alla competente autorità di protezione dei minori e degli adulti, se il fallito è detentore dell’autorità parentale, curatore, mandatario designato con mandato precauzionale o tutore e vi sono indizi concreti che la dichiarazione del fallimento possa esporre a pericolo gli interessi dei minori o degli interessati;
+- e. agli uffici del registro fondiario degli altri circondari di fallimento, nei quali il fallito possedeva immobili, a tenore dell’inventario.[^53]
 
 <sup>3</sup> I nomi dei creditori, ai quali sono stati spediti speciali avvisi, verranno iscritti dall’ufficiale nel processo verbale del fallimento od in una lista separata, da lui firmata.
 
 ### 2. Restituzione dei mezzi di prova
 
-###### Art. 41[^52]
+###### Art. 41[^54]
 
 I mezzi di prova sono, se la domanda di restituzione dei creditori non è giustificata da motivi speciali, conservati negli atti del fallimento e restituiti soltanto dopo che è trascorso il termine per impugnare la graduatoria.
 
@@ -434,43 +432,50 @@ I mezzi di prova sono, se la domanda di restituzione dei creditori non è giusti
 
 <sup>2</sup> La relazione dell’ufficio, di cui agli articoli 237 capoverso 1, e articolo 253 capoverso 1 LEF, può essere presentata per iscritto, o verbalmente. Nel primo caso, essa verrà firmata dall’ufficiale ed annessa agli atti del fallimento, facendone menzione a verbale. Nel secondo caso, se ne registreranno al verbale i punti essenziali.
 
-<sup>3</sup> Il verbale dovrà inoltre contenere tutte le proposte fatte e le decisioni prese, senza riprodurre le discussioni; esso verrà firmato dall’ufficiale e dai membri dell’ufficio presidenziale.[^53]
+<sup>3</sup> Il verbale dovrà inoltre contenere tutte le proposte fatte e le decisioni prese, senza riprodurre le discussioni; esso verrà firmato dall’ufficiale e dai membri dell’ufficio presidenziale.[^55]
 
-### 2. Trasmissione degli atti all’amministrazione speciale del fallimento<sup>[^54]</sup>
+### 2. Trasmissione degli atti all’amministrazione speciale del fallimento<sup>[^56]</sup>
 
 ###### Art. 43
 
 <sup>1</sup> Qualora l’assemblea dei creditori nomini un’amministrazione speciale (art. 237 cpv. 2, e 253 cpv. 2 LEF), l’ufficio trasmetterà a quest’ultima gli atti ed il verbale, dandone comunicazione all’autorità di vigilanza, alla quale indicherà anche il nome, la professione ed il domicilio dei membri di tale amministrazione, e consegnerà un estratto del verbale dell’assemblea dei creditori.
 
-<sup>2</sup> Se il fallito è iscritto nel registro di commercio, l’ufficio comunica l’amministrazione speciale del fallimento anche all’ufficio del registro di commercio.[^55]
+<sup>2</sup> Se il fallito è iscritto nel registro di commercio, l’ufficio comunica l’amministrazione speciale del fallimento anche all’ufficio del registro di commercio.[^57]
 
 ### 3. Verbale della delegazione dei creditori
 
-###### Art. 44[^56]
+###### Art. 44[^58]
 
 Se viene nominata una delegazione dei creditori verrà tenuto verbale delle decisioni prese. Chiuso il fallimento, detto verbale verrà annesso al protocollo del fallimento (art. 10).
 
-### 4. Rivendicazioni
+### 4. Rivendicazioni e diritti su beni crittografici
 
-#### a. Decisione da parte dell’amministrazione del fallimento
+#### a. Decisione da parte dell’amministra-zione del fallimento
 
-###### Art. 45
+###### Art. 45[^59]
 
-Le decisioni relative alla restituzione di cose che si trovano nella detenzione della massa e sono rivendicate da un terzo (art. 242 LEF, art. 34 del presente R), devono esser prese dopo decorso il termine per l’insinuazione dei crediti (art. 232 cpv. 2 n. 2 LEF), sia che la rivendicazione sia stata fatta dal terzo o da altri in suo nome o che la cosa sia stata indicata dal fallito come proprietà del terzo. Una decisione dev’essere presa, anche se la pretesa del terzo viene notificata dopo la vendita, ma prima del riparto del ricavo della vendita.
+<sup>1</sup> Le decisioni relative alla restituzione di beni di cui la massa fallimentare possiede la facoltà di disporre e che sono rivendicati da un terzo (art. 242 e 242*a* LEF nonché art. 34 della presente ordinanza) devono esser prese dopo che è decorso il termine per l’insinuazione dei crediti (art. 232 cpv. 2 n. 2 LEF), sia che la rivendicazione sia stata fatta dal terzo stesso o che il bene sia stato indicato dal fallito o da altri come spettante a terzi.
 
-#### b. Fissazione di termine al terzo rivendicante
+<sup>2</sup> Una decisione dev’essere presa, anche se la pretesa del terzo viene notificata dopo la vendita del bene rivendicato, ma prima del riparto del ricavo della vendita.
 
-###### Art. 46
+#### b. Fissazione al terzo di un termine per promuovere l’azione
 
-L’avviso, con cui vien fissato al terzo rivendicante il termine per promuovere l’azione a’ sensi dell’articolo 242 capoverso 2 LEF, deve contenere un’esatta descrizione dell’oggetto in contestazione, come pure la comminatoria che, non osservando questo termine, il rivendicante sarà considerato come decaduto dal suo diritto.
+###### Art. 46[^60]
+
+Se al terzo viene fissato un termine per promuovere l’azione ai sensi degli articoli 242 capoverso 2 e 242*a* capoverso 3 LEF, il relativo avviso deve contenere un’esatta descrizione del bene in contestazione, come pure la comminatoria che, non osservando questo termine, il rivendicante sarà considerato come decaduto dal suo diritto.
 
 #### c. Tutela dei diritti dei creditori
 
-###### Art. 47
+###### Art. 47[^61]
 
-<sup>1</sup> Se l’amministrazione del fallimento intende di riconoscere la pretesa del terzo, deve aspettare a dargliene comunicazione ed a restituirgli la cosa rivendicata fino a che consti che la seconda assemblea dei creditori non ha preso una contraria decisione in proposito, e che nessun creditore ha chiesto la cessione dei diritti della massa sulla cosa rivendicata, in conformità dell’articolo 260 LEF.
+<sup>1</sup>
 
-<sup>2</sup> Le spese di custodia sono a carico della massa, dopo una cessione delle pretese ai sensi dell’articolo 260 LEF esse sono poste a carico del cessionario. L’amministrazione del fallimento può fissare al cessionario, con la comminatoria di procedere immediatamente alla restituzione della cosa al terzo, un termine per dichiarare incondizionatamente di rispondere delle spese per l’ulteriore custodia come pure per prestare garanzia per tali spese.[^57]
+L’amministrazione del fallimento comunica al terzo il suo riconoscimento della pretesa e gli restituisce il bene rivendicato soltanto quando consta che:
+
+- a. la seconda assemblea dei creditori non ha preso una contraria decisione in proposito; e
+- b. nessun creditore ha chiesto la cessione dei diritti della massa sul bene rivendicato, in conformità con l’articolo 260 LEF.
+
+<sup>2</sup> Le spese di custodia sono a carico della massa o, dopo una cessione delle pretese ai sensi dell’articolo 260 LEF, sono poste a carico del cessionario. L’amministrazione del fallimento può fissare al cessionario, con la comminatoria di procedere immediatamente alla restituzione del bene al terzo, un termine per dichiarare incondizionatamente di rispondere delle spese per l’ulteriore custodia come pure per prestare garanzia per tali spese.
 
 ##### aa. Nella procedura ordinaria
 
@@ -478,7 +483,7 @@ L’avviso, con cui vien fissato al terzo rivendicante il termine per promuovere
 
 <sup>1</sup> Per ottenere tale scopo, l’amministrazione del fallimento è tenuta ad inserire nell’avviso di convocazione dei creditori alla seconda assemblea una clausola nel senso che le domande di cessione di pretese in base all’articolo 260 LEF devono, sotto pena di perenzione, essere presentate all’assemblea stessa, oppure entro 10 giorni, al più tardi, dalla data dell’assemblea.
 
-<sup>2</sup> Ove però le speciali circostanze del caso consiglino di liquidare una rivendicazione prima che si raduni la seconda assemblea dei creditori, si potrà convocare un’assemblea straordinaria, oppure fissare ai creditori, mediante circolare, un congruo termine, entro il quale essi dovranno, sotto pena di perenzione, notificare all’amministrazione del fallimento, se intendono contestare in luogo della massa le pretese del terzo, conformemente all’articolo 260 capoverso 1 LEF.
+<sup>2</sup> Ove però le speciali circostanze del caso consiglino di liquidare una rivendicazione o una pretesa di restituzione prima che si raduni la seconda assemblea dei creditori, si potrà convocare un’assemblea straordinaria, oppure fissare ai creditori, mediante circolare, un congruo termine, entro il quale essi dovranno, sotto pena di perenzione, notificare all’amministrazione del fallimento, se intendono contestare in luogo della massa le pretese del terzo, conformemente all’articolo 260 capoverso 1 LEF.[^62]
 
 ##### bb. Nella procedura sommaria
 
@@ -490,36 +495,55 @@ Quando la liquidazione avviene secondo la procedura sommaria, la fissazione del 
 
 ###### Art. 50
 
-Qualora si tratti di rivendicazioni fatte dopo la vendita, l’amministrazione del fallimento le notificherà, nei casi più importanti, ai creditori mediante pubblicazione ufficiale, o mediante circolare; in caso di bisogno, convocherà un’assemblea straordinaria dei creditori.
+<sup>1</sup> Qualora si tratti di rivendicazioni fatte dopo la vendita, l’amministrazione del fallimento le notificherà, nei casi più importanti, ai creditori mediante pubblicazione ufficiale, o mediante circolare; in caso di bisogno, convocherà un’assemblea straordinaria dei creditori.
+
+<sup>2</sup> Il rivendicante deve pagare le spese cagionate da rivendicazioni tardive e può essere costretto a una conveniente anticipazione.[^63]
 
 ##### dd. Eccezioni
 
-###### Art. 51
+###### Art. 51[^64]
 
-Non sono applicabili le disposizioni degli articoli 47 a 50, quando il diritto di proprietà del rivendicante appare fin dal principio come provato, o quando la restituzione immediata della cosa risulta essere di evidente interesse per la massa, ed infine quando il rivendicante presta sufficiente garanzia.
+Non sono applicabili gli articoli 47–50, quando:
+
+- a. il diritto del terzo appare fin dal principio come provato;
+- b. la restituzione immediata del bene risulta essere di evidente interesse per la massa; o
+- c. il terzo presta sufficiente garanzia.
 
 #### d. Fissazione del termine per promuovere l’azione in caso di cessione di pretese della massa
 
-###### Art. 52
+###### Art. 52[^65]
 
-Quando uno o più creditori abbiano chiesto ed ottenuto la cessione di pretese della massa, l’amministrazione del fallimento rilascerà loro analoga dichiarazione di cessione, e fisserà in seguito al terzo rivendicante il termine previsto all’articolo 242 capoverso 2 LEF per promuovere l’azione indicando i nomi dei creditori cessionari contro i quali dovranno essere diretti gli atti giudiziari nella loro qualità di rappresentanti della massa.
+Quando uno o più creditori abbiano chiesto ed ottenuto la cessione di pretese della massa, l’amministrazione del fallimento rilascerà loro analoga dichiarazione di cessione, e fisserà in seguito al terzo rivendicante il termine previsto agli articoli 242 capoverso 2 e 242*a* capoverso 3 LEF per promuovere l’azione indicando i nomi dei creditori cessionari contro i quali dovranno essere diretti gli atti giudiziari nella loro qualità di rappresentanti della massa.
 
-#### e. Concorrenza fra diritto di proprietà e diritto di pegno
+#### e. Concorrenza fra diritti di pegno e diritti secondo gli art. 242 e 242a LEF
 
-###### Art. 53
+###### Art. 53[^66]
 
-Qualora sopra la cosa rivendicata da un terzo qualche creditore del fallimento faccia valere un diritto di pegno o di ritenzione, si dovrà procedere nel modo seguente:
+Qualora sopra il bene rivendicato da un terzo secondo gli articoli 242 e 242*a* LEF qualche creditore del fallimento faccia valere un diritto di pegno o di ritenzione, si dovrà procedere a seconda dei casi in uno dei modi seguenti:
 
-- – Se l’amministrazione del fallimento riconosce come fondata la rivendicazione, essa non ha da occuparsi della lite che potesse eventualmente insorgere fra il terzo che ha rivendicato la proprietà della cosa ed il creditore che vanta sopra di essa un diritto di pegno.
-- – Se invece la rivendicazione conduce ad un processo, l’amministrazione non potrà pronunciarsi sul diritto di pegno, se non dopo che sarà stata respinta l’azione di rivendicazione del terzo mediante sentenza passata in giudicato. La decisione si farà allora sotto forma di aggiunta alla graduatoria.
+- a. se l’amministrazione del fallimento riconosce come fondata la rivendicazione, essa non ha da occuparsi della lite che potesse eventualmente insorgere fra il notificante secondo l’articolo 242 o 242*a* LEF e il notificante di un diritto di pegno;
+- b. se invece una rivendicazione notificata secondo l’articolo 242 o 242*a* LEF conduce a un processo, l’amministrazione non potrà pronunciarsi sul diritto di pegno, se non dopo che sarà stata respinta l’azione di rivendicazione del notificante mediante sentenza passata in giudicato; la decisione si farà allora sotto forma di aggiunta alla graduatoria.
 
-#### f. Diritti di pegno e di proprietà sopra oggetti non pignorabili
+#### f. Concorrenza fra diritti di pegno e diritti secondo gli art. 242 e 242a LEF e diritti sopra oggetti non pignorabili[^67]
 
 ###### Art. 54
 
 <sup>1</sup> Qualora vengano fatti valere dei diritti di pegno contrattuali sopra oggetti non pignorabili, e questi diritti siano riconosciuti nella procedura di contestazione della graduatoria, detti oggetti dovranno essere avocati alla massa e realizzati a favore dei creditori pignoratizi. Restando un’eccedenza, questa verrà attribuita al fallito.
 
-<sup>2</sup> Ove un oggetto rivendicato da un terzo venga dalla massa riconosciuto come oggetto non pignorabile, non si potrà far capo alla procedura dell’articolo 242 LEF, ma si avvertirà il terzo ch’egli deve far valere la sua pretesa contro il fallito all’infuori della procedura di fallimento.
+<sup>2</sup> Ove un bene rivendicato da un terzo venga dalla massa riconosciuto come oggetto non pignorabile, non si potrà far capo alla procedura degli articoli 242 e 242*a* LEF, ma si avvertirà il notificante ch’egli deve far valere la sua pretesa contro il fallito all’infuori della procedura di fallimento.[^68]
+
+### 5. Accesso ai dati e loro restituzione
+
+###### Art. 54a[^69]
+
+<sup>1</sup>
+
+Le decisioni relative all’accesso ai dati di cui la massa fallimentare possiede la facoltà di disporre e quelle relative alla restituzione degli stessi devono esser prese:
+
+- a. immediatamente dopo il ricevimento della richiesta;
+- b. se ai dati rivendicati è attribuito un bene, dopo che è decorso il termine per l’insinuazione dei crediti (art. 232 cpv. 2 n. 2 LEF).
+
+<sup>2</sup> Gli articoli 46–54 si applicano per analogia.
 
 ## IV. Verificazione dei crediti e graduazione dei creditori (art. 241 a 251 LEF)
 
@@ -543,13 +567,13 @@ La graduatoria deve essere allestita nell’ordine seguente:
   crediti garantiti da pegno (vedi art. 37 LEF):
   - 1. crediti garantiti da pegno immobiliare;
   - 2. crediti garantiti da pegno manuale;
-- b. crediti non garantiti da pegno: classi I a III (art. 219 LEF).[^58]
+- b. crediti non garantiti da pegno: classi I a III (art. 219 LEF).[^70]
 
 <sup>2</sup> Se non esistono crediti da iscrivere in qualcheduna delle suddette categorie o classi, ne sarà fatta menzione nella graduatoria.
 
 #### b. Modificazioni
 
-###### Art. 57[^59]
+###### Art. 57[^71]
 
 Eventuali modificazioni alla graduatoria durante il termine per impugnarla, eventuali aggiunte complementari e delucidazioni potranno farsi solo mediante annotazione in margine, firmata da chi rappresenta l’amministrazione, e sono da pubblicare di nuovo.
 
@@ -563,7 +587,7 @@ Eventuali modificazioni alla graduatoria durante il termine per impugnarla, even
 
 #### d. Forma delle decisioni
 
-###### Art. 59[^60]
+###### Art. 59[^72]
 
 <sup>1</sup> Qualora un’insinuazione non sembri sufficientemente documentata, l’amministrazione può respingerla, oppure fissare al creditore un termine per presentare ulteriori mezzi di prova.
 
@@ -579,7 +603,7 @@ Eventuali modificazioni alla graduatoria durante il termine per impugnarla, even
 
 <sup>2</sup> Di ogni singolo credito deve essere indicata la causa, con riferimento al numero ch’esso porta nell’elenco delle insinuazioni.
 
-<sup>3</sup> Per ogni pretesa di pegno la graduatoria indicherà esattamente l’oggetto al quale il pegno di riferisce; trattandosi di fondi indicherà inoltre con precisione i frutti e i redditi come anche gli accessori, che sono compresi nel pegno, nonché l’importo degli interessi ai quali si estende il diritto su crediti; il tutto con riferimento alle registrazioni contenute nell’inventario. Se il debitore del credito garantito da pegno è un terzo, anche il nome di quest’ultimo sarà menzionato nella graduatoria.[^61]
+<sup>3</sup> Per ogni pretesa di pegno la graduatoria indicherà esattamente l’oggetto al quale il pegno di riferisce; trattandosi di fondi indicherà inoltre con precisione i frutti e i redditi come anche gli accessori, che sono compresi nel pegno, nonché l’importo degli interessi ai quali si estende il diritto su crediti; il tutto con riferimento alle registrazioni contenute nell’inventario. Se il debitore del credito garantito da pegno è un terzo, anche il nome di quest’ultimo sarà menzionato nella graduatoria.[^73]
 
 #### f. Crediti garantiti sopra beni appartenenti a terzi
 
@@ -587,13 +611,13 @@ Eventuali modificazioni alla graduatoria durante il termine per impugnarla, even
 
 <sup>1</sup> I crediti garantiti in tutto od in parte sopra beni appartenenti a terzi, s’iscrivono per il loro integrale ammontare (riconosciuto) nella categoria dei crediti non garantiti da pegno, senza riguardo al pegno, ma con un accenno all’esistenza dello stesso.
 
-<sup>2</sup> Se la realizzazione è già avvenuta prima della distribuzione del dividendo al creditore pignoratizio, il proprietario del pegno ha diritto di pretendere il dividendo in luogo del creditore nella misura in cui è surrogato nei diritti del creditore, a stregua delle disposizioni del diritto civile. Se la surrogazione è contestata, il dividendo dev’essere depositato.[^62]
+<sup>2</sup> Se la realizzazione è già avvenuta prima della distribuzione del dividendo al creditore pignoratizio, il proprietario del pegno ha diritto di pretendere il dividendo in luogo del creditore nella misura in cui è surrogato nei diritti del creditore, a stregua delle disposizioni del diritto civile. Se la surrogazione è contestata, il dividendo dev’essere depositato.[^74]
 
 #### g. Crediti garantiti sopra beni situati all’estero
 
 ###### Art. 62
 
-Se i beni gravati dal diritto di pegno appartengono al fallito, ma si trovano all’estero, e non è possibile di avocarli alla massa secondo il diritto applicabile nel caso concreto, il dividendo spettante al credito sarà trattenuto fino a che non sia avvenuta la realizzazione del pegno all’estero, e lo stesso verrà versato al creditore soltanto nella misura in cui il suo credito non sarà stato coperto col ricavo di tale realizzazione. Il dividendo da distribuire viene determinato in base al credito che non è stato coperto col ricavo della realizzazione.[^63]
+Se i beni gravati dal diritto di pegno appartengono al fallito, ma si trovano all’estero, e non è possibile di avocarli alla massa secondo il diritto applicabile nel caso concreto, il dividendo spettante al credito sarà trattenuto fino a che non sia avvenuta la realizzazione del pegno all’estero, e lo stesso verrà versato al creditore soltanto nella misura in cui il suo credito non sarà stato coperto col ricavo di tale realizzazione. Il dividendo da distribuire viene determinato in base al credito che non è stato coperto col ricavo della realizzazione.[^75]
 
 #### h. Crediti che formano oggetto di liti già pendenti
 
@@ -619,7 +643,7 @@ Se i beni gravati dal diritto di pegno appartengono al fallito, ma si trovano al
 
 ##### aa. Durante il termine di contestazione
 
-###### Art. 65[^64]
+###### Art. 65[^76]
 
 <sup>1</sup> Durante il termine di contestazione della graduatoria, le decisioni che già vi fossero iscritte potranno essere modificate dall’amministrazione solo fino a che non sia stato intentato alcun processo contro la massa o contro un altro creditore.
 
@@ -647,7 +671,7 @@ Se i beni gravati dal diritto di pegno appartengono al fallito, ma si trovano al
 
 #### m. Avvisi speciali
 
-###### Art. 68[^65]
+###### Art. 68[^77]
 
 Negli avvisi speciali di cui all’articolo 249 capoverso 3 LEF, bisogna indicare il motivo del rigetto, aggiungendo che il termine di venti giorni per promuovere l’azione (art. 250 LEF) comincia a decorrere dal giorno della pubblicazione del deposito della graduatoria.
 
@@ -663,11 +687,11 @@ La decisione concernente un credito insinuato dopo il deposito della graduatoria
 
 La graduatoria, deve essere allestita anche se il fallimento vien liquidato secondo la procedura sommaria. Circa il modo di compilare la graduatoria, il deposito, la pubblicazione e la contestazione della stessa sono applicabili le norme della LEF e del presente regolamento.
 
-## V. Liquidazione della massa (art. 252 a 260 LEF [^66])
+## V. Liquidazione della massa (art. 252 a 260 LEF [^78])
 
 ### 1. Speciali avvisi in caso d’incanto di fondi
 
-###### Art. 71[^67]
+###### Art. 71[^79]
 
 L’avviso speciale, di cui all’articolo 257 LEF deve essere dato non soltanto ai creditori ipotecari, ma anche ai creditori a cui favore vennero costituiti in pegno i crediti gravanti sul fondo (vedi art. 40 cpv. 1).
 
@@ -675,7 +699,7 @@ L’avviso speciale, di cui all’articolo 257 LEF deve essere dato non soltanto
 
 #### a. In generale
 
-###### Art. 72 [^68]
+###### Art. 72 [^80]
 
 Per ogni incanto devesi tenere uno speciale verbale, in cui saranno indicati: le persone che hanno diretto l’incanto, la data e la durata, come pure il luogo della vendita e la somma ricavata da ogni oggetto venduto separatamente. Il verbale deve essere firmato dal funzionario che ha presieduto alla vendita. Per le cartevalori ed i crediti, bisognerà iscrivere nel verbale anche il nome del deliberatario. Per gli altri beni mobili, l’indicazione del deliberatario è prescritta solo quando gli stessi vengono deliberati in blocco ad una sola persona. Qualora l’incanto venga fatto da altra pubblica autorità, tale circostanza dovrà parimenti risultare dal verbale.
 
@@ -693,19 +717,19 @@ Il verbale d’incanto di beni immobili deve inoltre contenere: la dichiarazione
 
 <sup>2</sup> L’avvenuta cancellazione o modificazione sarà pubblicata una sola volta sul Foglio ufficiale. Ove siano noti il nome ed il domicilio del creditore, questi ne sarà avvisato mediante lettera raccomandata, coll’avvertenza che verrà punita come frode sia l’alienazione o costituzione in pegno del titolo completamente estinto, sia l’alienazione o costituzione in pegno del titolo parzialmente estinto per un importo superiore al valore ch’esso attualmente possiede.
 
-<sup>3</sup> Qualora il possessore del titolo non sia noto, la cancellazione o la modificazione del diritto di pegno immobiliare sarà resa di pubblica ragione per cura dell’ufficio di esecuzione, che menzionerà nella pubblicazione la comminatoria di cui all’alinea precedente.[^69]
+<sup>3</sup> Qualora il possessore del titolo non sia noto, la cancellazione o la modificazione del diritto di pegno immobiliare sarà resa di pubblica ragione per cura dell’ufficio di esecuzione, che menzionerà nella pubblicazione la comminatoria di cui all’alinea precedente.[^81]
 
 ### 4. Casi speciali
 
 #### a. Annullazione dei titoli relativi a diritti di pegno sopra fondi del fallito ed in di lui possesso. Cancellazione dei posti vacanti
 
-###### Art. 75[^70]
+###### Art. 75[^82]
 
-I titoli relativi a diritti di pegno sopra fondi di proprietà del fallito che si trovassero in suo possesso, come pure i posti vacanti, non sono presi in considerazione, giusta il disposto dell’articolo 815 del Codice civile svizzero[^71], per fissare le condizioni d’incanto. Tali titoli devono essere senz’altro annullati ed i posti vacanti cancellati nel registro fondiario, dopo la vendita.
+I titoli relativi a diritti di pegno sopra fondi di proprietà del fallito che si trovassero in suo possesso, come pure i posti vacanti, non sono presi in considerazione, giusta il disposto dell’articolo 815 del Codice civile svizzero[^83], per fissare le condizioni d’incanto. Tali titoli devono essere senz’altro annullati ed i posti vacanti cancellati nel registro fondiario, dopo la vendita.
 
 #### b. Titoli relativi a diritti di pegno sopra fondi del fallito e da questi costituiti in pegno manuale a terzi
 
-###### Art. 76[^72]
+###### Art. 76[^84]
 
 I titoli relativi a diritti di pegno sopra fondi del fallito, che questi avesse costituito in pegno manuale a terzi, non possono essere venduti separatamente. Nelle condizioni d’incanto per la vendita dei beni cui si riferiscono si dovrà esigere il pagamento in contanti dei crediti assistiti da siffatti diritti di pegno, e procedere, dopo la vendita, all’annullamento dei titoli.
 
@@ -715,15 +739,11 @@ I titoli relativi a diritti di pegno sopra fondi del fallito, che questi avesse 
 
 <sup>1</sup> Se gli oggetti messi in vendita sono assicurati (vedi art. 37 e 40 cpv. 2), bisognerà, all’atto della vendita, far cenno dell’assicurazione. Qualora gli oggetti assicurati vengano aggiudicati in blocco ad una sola persona, si dovrà annunciare subito il trapasso della proprietà alla società di assicurazione.
 
-<sup>2</sup> Per la vendita all’incanto od a trattative private di una polizza d’assicurazione sulla vita si applicheranno le disposizioni degli articoli 10 e 15 a 21 dell’ordinanza del 10 maggio 1910 [^73] concernente il pignoramento, il sequestro e la realizzazione di diritti derivanti da polizze d’assicurazione.
+<sup>2</sup> Per la vendita all’incanto od a trattative private di una polizza d’assicurazione sulla vita si applicheranno le disposizioni degli articoli 10 e 15 a 21 dell’ordinanza del 10 maggio 1910 [^85] concernente il pignoramento, il sequestro e la realizzazione di diritti derivanti da polizze d’assicurazione.
 
-#### d. Vendita di bestiame
+###### Art. 78[^86]
 
-###### Art. 78[^74]
-
-In caso di vendita di bestiame, si dovranno osservare le prescrizioni della legge federale del 1° luglio 1966[^75] sulle epizoozie (art. 14), nonché quelle dell’ordinanza del 27 giugno 1995[^76] sulle epizoozie (art. 11) concernenti il certificato di trasloco.
-
-###### Art. 79[^77]
+###### Art. 79[^87]
 
 ### 5. Cessione di pretese della massa
 
@@ -733,7 +753,7 @@ In caso di vendita di bestiame, si dovranno osservare le prescrizioni della legg
 
 <sup>2</sup> Le spese occorrenti per la realizzazione di beni aggiudicati dalla sentenza definitiva non potranno mai essere poste a carico della massa.
 
-###### Art. 81[^78]
+###### Art. 81[^88]
 
 ## VI. Ripartizione (art. 261 a 267 LEF)
 
@@ -759,13 +779,13 @@ In caso di vendita di bestiame, si dovranno osservare le prescrizioni della legg
 
 ##### bb. Fissazione di una speciale indennità a tenore dell’art. 48 dell’ordinanza sulle tasse previste dalla LEF
 
-###### Art. 84[^79]
+###### Art. 84[^89]
 
-Ove l’amministrazione del fallimento (eventualmente la delegazione dei creditori) creda di aver diritto a una speciale indennità in base all’articolo 48 dell’ordinanza del 23 settembre 1996[^80] sulle tasse previste dalla LEF, dovrà, prima di compilare lo stato definitivo di riparto, sottoporre alla competente autorità di vigilanza, unitamente all’incarto, una distinta particolareggiata delle operazioni per le quali la tariffa federale non prevede tassa alcuna. L’autorità di vigilanza fissa l’indennità da corrispondersi.
+Ove l’amministrazione del fallimento (eventualmente la delegazione dei creditori) creda di aver diritto a una speciale indennità in base all’articolo 48 dell’ordinanza del 23 settembre 1996[^90] sulle tasse previste dalla LEF, dovrà, prima di compilare lo stato definitivo di riparto, sottoporre alla competente autorità di vigilanza, unitamente all’incarto, una distinta particolareggiata delle operazioni per le quali la tariffa federale non prevede tassa alcuna. L’autorità di vigilanza fissa l’indennità da corrispondersi.
 
 #### b. Norme generali
 
-###### Art. 85[^81]
+###### Art. 85[^91]
 
 La compilazione dello stato di riparto ha luogo secondo le seguenti norme:
 
@@ -793,15 +813,11 @@ Qualora le cause iniziate da singoli creditori, in base all’articolo 260 LEF, 
 
 Prima di procedere alla distribuzione del prodotto della liquidazione fra i creditori, l’amministrazione del fallimento deve accertarsi che, entro il termine legale di dieci giorni, non è stato avanzato alcun reclamo all’autorità di vigilanza. Se vi sono reclami, essa dovrà aspettarne l’esito.
 
-### 5. Rilascio dei certificati di carenza di beni circa gli asili di famiglia<sup>[^82]</sup>
+###### Art. 89[^92]
 
-###### Art. 89
+###### Art. 90[^93]
 
-Se il fallito, al momento del rilascio degli attestati di carenza di beni, è proprietario di un fondo o di una casa costituita come asilo di famiglia (art. 349 e segg. del Codice civile svizzero [^83] ed art. 31 del presente R) ne sarà fatta menzione nei certificati, indicando il prezzo di stima dell’asilo e gli oneri fondiari che lo gravano. Sui certificati di carenza di beni devonsi inoltre trascrivere le prescrizioni del Codice civile svizzero e delle leggi cantonali relative all’amministrazione d’ufficio ed al soddisfacimento dei creditori.
-
-###### Art. 90[^84]
-
-###### Art. 91 [^85]
+###### Art. 91 [^94]
 
 ## VII. Chiusura del fallimento (art. 268 a 270 LEF)
 
@@ -819,9 +835,9 @@ Se il fallito, al momento del rilascio degli attestati di carenza di beni, è pr
 
 La relazione finale e la pubblicazione finale della chiusura del fallimento sono obbligatorie anche per le liquidazioni fatte secondo la procedura sommaria. La predetta pubblicazione non è invece necessaria, quando la procedura vien sospesa a tenore dell’articolo 230 capoverso 2 LEF.
 
-###### Art. 94[^86]
+###### Art. 94[^95]
 
-### 3. Modo di procedere nei casi contemplati dall’art. 260 LEF<sup>[^87]</sup>
+### 3. Modo di procedere nei casi contemplati dall’art. 260 LEF<sup>[^96]</sup>
 
 ###### Art. 95
 
@@ -831,13 +847,13 @@ In caso di cessione di pretese della massa a’ sensi dell’articolo 260 LEF, s
 
 ### Norme speciali per la procedura sommaria
 
-###### Art. 96[^88]
+###### Art. 96[^97]
 
-Per la procedura sommaria valgono, oltre le norme contenute negli articoli 32, 49, 70, 93, le seguenti prescrizioni speciali:
+Per la procedura sommaria valgono, oltre gli articoli 32, 49, 70 e 93, le seguenti prescrizioni speciali:[^98]
 
-- a. si dovrà procedere alla convocazione dell’assemblea dei creditori quando il fallito faccia una proposta di concordato e anticipi le spese occorrenti;
-- b. agli incanti di fondi sono applicabili le disposizioni degli articoli 134 a 137 e 143 LEF; non si può però concedere un termine maggiore di tre mesi per il pagamento. Del resto valgono per la realizzazione le regole contenute negli articoli 71 a 78 e 80 del presente regolamento[^89];
-- c. per il riparto si deve allestire uno stato in conformità degli articoli 262 e 264 capoverso 3 LEF, nonché degli articoli 83 e 85 del presente regolamento[^90] . Non si fa luogo a riparti provvisori: sono invece da rilasciarsi gli attestati di carenza di beni ai sensi dell’articolo 265 LEF. È da applicarsi per analogia anche l’articolo 150 LEF.
+- a. si dovrà procedere alla convocazione dell’assemblea dei creditori quando il fallito faccia una proposta di concordato e anticipi le spese occorrenti; <br>
+- b. agli incanti di fondi sono applicabili le disposizioni degli articoli 134 a 137 e 143 LEF; non si può però concedere un termine maggiore di tre mesi per il pagamento. Del resto valgono per la realizzazione le regole contenute negli articoli 71 a 78 e 80 del presente regolamento[^99];
+- c.[^100] …
 
 # C. Gestione da parte di un’amministrazione speciale del fallimento
 
@@ -845,21 +861,19 @@ Per la procedura sommaria valgono, oltre le norme contenute negli articoli 32, 4
 
 ### a. Richiamo delle disposizioni generali applicabili
 
-###### Art. 97[^91]
+###### Art. 97[^101]
 
-Le prescrizioni contenute negli articoli 1 numeri 2 a 4, 2, 3, 5, 8 a 10, 13, 15 a 34, 36, 38, 41, 44 a 69, 71 a 78, 80, 82 a 89, 92, 93 e 95 del presente regolamento[^92] valgono anche per l’amministrazione speciale del fallimento nominata dai creditori (art. 241 LEF ed art. 43 di questo R)
+Le prescrizioni contenute negli articoli 1 numeri 2 a 4, 2, 3, 5, 8 a 10, 13, 15 a 34, 36, 38, 41, 44 a 69, 71 a 78, 80, 82 a 89, 92, 93 e 95 del presente regolamento[^102] valgono anche per l’amministrazione speciale del fallimento nominata dai creditori (art. 241 LEF ed art. 43 di questo R)
 
 ### b. Prescrizioni speciali
 
 ###### Art. 98
 
-<sup>1</sup> Il deposito della graduatoria, delle condizioni d’incanto e dello stato di riparto col conto finale deve effettuarsi presso il competente ufficio dei fallimenti anche nel caso, in cui vien nominata una speciale amministrazione del fallimento. [^93]
+<sup>1</sup> Il deposito della graduatoria, delle condizioni d’incanto e dello stato di riparto col conto finale deve effettuarsi presso il competente ufficio dei fallimenti anche nel caso, in cui vien nominata una speciale amministrazione del fallimento. [^103]
 
-<sup>2</sup> I Cantoni possono stabilire che gli incanti debbano essere tenuti dall’ufficio di fallimento o da altro pubblico ufficio o col loro intervento. [^94]
+<sup>2</sup> I Cantoni possono stabilire che gli incanti debbano essere tenuti dall’ufficio di fallimento o da altro pubblico ufficio o col loro intervento. [^104]
 
-<sup>3</sup> Chiuso il fallimento, l’amministrazione trasmetterà il protocollo in un cogli atti all’ufficio dei fallimenti, perchè li conservi nel suo archivio.
-
-<sup>4</sup> …[^95]
+<sup>3</sup> ...[^105]
 
 # D. Disposizioni finali
 
@@ -869,7 +883,7 @@ Le prescrizioni contenute negli articoli 1 numeri 2 a 4, 2, 3, 5, 8 a 10, 13, 15
 
 <sup>1</sup> Il presente regolamento entra in vigore col 1° gennaio 1912.
 
-<sup>2</sup> … [^96]
+<sup>2</sup> … [^106]
 
 ## 2. Disposizioni transitorie
 
@@ -877,7 +891,7 @@ Le prescrizioni contenute negli articoli 1 numeri 2 a 4, 2, 3, 5, 8 a 10, 13, 15
 
 <sup>1</sup> Tutte le disposizioni e circolari incompatibili col presente regolamento sono abrogate.
 
-<sup>2</sup> È in ispecial modo modificato dall’articolo 61 di questo regolamento l’articolo 12 dell’ordinanza del 10 maggio 1910 [^97] concernente il pignoramento, il sequestro e la realizzazione di diritti derivanti da polizze d’assicurazione.
+<sup>2</sup> È in ispecial modo modificato dall’articolo 61 di questo regolamento l’articolo 12 dell’ordinanza del 10 maggio 1910 [^107] concernente il pignoramento, il sequestro e la realizzazione di diritti derivanti da polizze d’assicurazione.
 
 [^1]: RU 1996 3490
 [^2]: Abbreviazione introdotta dal n. I del D del TF del 5 giu. 1996, in vigore dal 1° gen. 1997 (RU 1996 2884 3490).
@@ -908,71 +922,81 @@ Le prescrizioni contenute negli articoli 1 numeri 2 a 4, 2, 3, 5, 8 a 10, 13, 15
 [^27]: Nuovo testo giusta il n. I del D del TF del 5 giu. 1996, in vigore dal 1° gen. 1997 (RU 1996 2884).
 [^28]: Introdotto dal n. I del D del TF del 18 mag. 1979, in vigore dal 1° lug. 1979 (RU 1979 813).
 [^29]: Nuovo testo giusta il n. I del D del TF del 5 giu. 1996, in vigore dal 1° gen. 1997 (RU 1996 2884).
-[^30]: [RU 1976 1334. RU 2002 1399 art. 11]. Vedi ora l’O del 24 apr. 2002 sulla tenuta e la conservazione dei libri di commercio (RS 221.431).
-[^31]: Originario n. IV.
-[^32]: Nel testo francese la seconda frase (; oppure…) e il secondo per. costituiscono dei cpv. 2 e 3.
-[^33]: Introdotto dal n. I del D del TF del 5 giu. 1996, in vigore dal 1° gen. 1997 (RU 1996 2884).
-[^34]: Nuovo testo giusta il n. I del D del TF del 5 giu. 1996, in vigore dal 1° gen. 1997 (RU 1996 2884).
+[^30]: RS 221.431
+[^31]: Nuovo testo giusta il n. I 3 dell’O del 18 giu. 2021 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 400).
+[^32]: Originario n. IV.
+[^33]: Nel testo francese la seconda frase (; oppure…) e il secondo per. costituiscono dei cpv. 2 e 3.
+[^34]: Introdotto dal n. I del D del TF del 5 giu. 1996, in vigore dal 1° gen. 1997 (RU 1996 2884).
 [^35]: Nuovo testo giusta il n. I del D del TF del 5 giu. 1996, in vigore dal 1° gen. 1997 (RU 1996 2884).
 [^36]: Nuovo testo giusta il n. I del D del TF del 5 giu. 1996, in vigore dal 1° gen. 1997 (RU 1996 2884).
 [^37]: Nuovo testo giusta il n. I del D del TF del 5 giu. 1996, in vigore dal 1° gen. 1997 (RU 1996 2884).
 [^38]: Nuovo testo giusta il n. I del D del TF del 5 giu. 1996, in vigore dal 1° gen. 1997 (RU 1996 2884).
 [^39]: Nuovo testo giusta il n. I del D del TF del 5 giu. 1996, in vigore dal 1° gen. 1997 (RU 1996 2884).
-[^40]: Nei testi tedesco e francese il quarto per. costituisce un cpv. 2.
-[^41]: RS 210
-[^42]: Nuovo testo giusta il n. I del D del TF del 5 giu. 1996, in vigore dal 1° gen. 1997 (RU 1996 2884).
-[^43]: Nuovo testo giusta il n. I del D del TF del 5 giu. 1996, in vigore dal 1° gen. 1997 RU 1996 2884).
-[^44]: RS 221.229.1
-[^45]: Nuovo testo giusta il n. I del D del TF del 5 giu. 1996, in vigore dal 1° gen. 1997 (RU 1996 2884).
-[^46]: Nuovo testo giusta il n. I del D del TF del 5 giu. 1996, in vigore dal 1° gen. 1997 (RU 1996 2884).
-[^47]: [RU 1967 1440, 1968 997 1004,1969 385 1120, 1970 480 714, 1971 683 1712, 1972 2675, 1974 578 1977 2050, 1975 2033, 1976 962, 1977 2122, 1979 287 1180, 1980 2 777, 1981 1863, 1983 1656, 1986 39 991 1991 art. 45 n. 2, 1987 440, 1988 370, 1989 565 764 1899, 1990 1448, 1992 94 1243, 1993 62 2473, 1994 1442 2788, 1995 5491, 1996 14 470, 1997 270 1435. RU 1997 2461 art. 13 lett. a]. Vedi ora l’O del 29 ago. 2012 sulle poste (RS 783.01).
-[^48]: Nuovo testo giusta il n. I del D del TF del 5 giu. 1996, in vigore dal 1° gen. 1997 (RU 1996 2884).
-[^49]: Originariamente avanti l’art. 39.
-[^50]: Nuovo testo giusta il n. I del D del TF del 5 giu. 1996, in vigore dal 1° gen. 1997 (RU 1996 2884).
+[^40]: Nuovo testo giusta il n. I del D del TF del 5 giu. 1996, in vigore dal 1° gen. 1997 (RU 1996 2884).
+[^41]: Nei testi tedesco e francese il quarto per. costituisce un cpv. 2.
+[^42]: Nuovo testo giusta il n. I 3 dell’O del 18 giu. 2021 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 400).
+[^43]: Nuovo testo giusta il n. I del D del TF del 5 giu. 1996, in vigore dal 1° gen. 1997 (RU 1996 2884).
+[^44]: Nuovo testo giusta il n. I 3 dell’O del 18 giu. 2021 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 400).
+[^45]: Nuovo testo giusta il n. I del D del TF del 5 giu. 1996, in vigore dal 1° gen. 1997 RU 1996 2884).
+[^46]: RS 221.229.1
+[^47]: Nuovo testo giusta il n. I del D del TF del 5 giu. 1996, in vigore dal 1° gen. 1997 (RU 1996 2884).
+[^48]: Abrogato dal n. I 3 dell’O del 18 giu. 2021 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, con effetto dal 1° ago. 2021 (RU 2021 400).
+[^49]: Nuovo testo giusta il n. I del D del TF del 5 giu. 1996, in vigore dal 1° gen. 1997 (RU 1996 2884).
+[^50]: Originariamente avanti l’art. 39.
 [^51]: Nuovo testo giusta il n. I del D del TF del 5 giu. 1996, in vigore dal 1° gen. 1997 (RU 1996 2884).
-[^52]: Nuovo testo giusta il n. I del D del TF del 5 giu. 1996, in vigore dal 1° gen. 1997 (RU 1996 2884).
+[^52]: Nuovo testo giusta il n. I 3 dell’O del 18 giu. 2021 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 400).
 [^53]: Nuovo testo giusta il n. I del D del TF del 5 giu. 1996, in vigore dal 1° gen. 1997 (RU 1996 2884).
 [^54]: Nuovo testo giusta il n. I del D del TF del 5 giu. 1996, in vigore dal 1° gen. 1997 (RU 1996 2884).
-[^55]: Introdotto dal n. I del D del TF del 5 giu. 1996, in vigore dal 1° gen. 1997 (RU 1996 2884).
+[^55]: Nuovo testo giusta il n. I del D del TF del 5 giu. 1996, in vigore dal 1° gen. 1997 (RU 1996 2884).
 [^56]: Nuovo testo giusta il n. I del D del TF del 5 giu. 1996, in vigore dal 1° gen. 1997 (RU 1996 2884).
 [^57]: Introdotto dal n. I del D del TF del 5 giu. 1996, in vigore dal 1° gen. 1997 (RU 1996 2884).
 [^58]: Nuovo testo giusta il n. I del D del TF del 5 giu. 1996, in vigore dal 1° gen. 1997 (RU 1996 2884).
-[^59]: Nuovo testo giusta il n. I del D del TF del 5 giu. 1996, in vigore dal 1° gen. 1997 (RU 1996 2884).
-[^60]: Nuovo testo giusta il n. I del D del TF del 5 giu. 1996, in vigore dal 1° gen. 1997 (RU 1996 2884).
-[^61]: Nuovo testo giusta il n. I del D del TF del 5 giu. 1996, in vigore dal 1° gen. 1997 (RU 1996 2884).
-[^62]: Nuovo testo giusta il n. I del D del TF del 5 giu. 1996, in vigore dal 1° gen. 1997 (RU 1996 2884).
-[^63]: Secondo per. introdotto dal n. I del D del TF del 5 giu. 1996, in vigore dal 1° gen. 1997 (RU 1996 2884).
-[^64]: Nuovo testo giusta il n. I del D del TF del 5 giu. 1996, in vigore dal 1° gen. 1997 (RU 1996 2884).
-[^65]: Nuovo testo giusta il n. I del D del TF del 5 giu. 1996, in vigore dal 1° gen. 1997 (RU 1996 2884).
-[^66]: Ora: art. 252 a 260bis LEF.
-[^67]: Nuovo testo giusta il n. I del D del TF del 5 giu. 1996, in vigore dal 1° gen. 1997 (RU 1996 2884).
-[^68]: Nei testi tedesco e francese l’ultimo per. costituisce un cpv. 2.
-[^69]: Nuovo testo giusta gli art. 69 cpv. 3 e 136 cpv. 2 del R del TF del 23 apr. 1920 concernente la realizzazione forzata di fondi, in vigore dal 1° gen. 1921 (RU 36 469).
+[^59]: Nuovo testo giusta il n. I 3 dell’O del 18 giu. 2021 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 400).
+[^60]: Nuovo testo giusta il n. I 3 dell’O del 18 giu. 2021 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 400).
+[^61]: Nuovo testo giusta il n. I 3 dell’O del 18 giu. 2021 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 400).
+[^62]: Nuovo testo giusta il n. I 3 dell’O del 18 giu. 2021 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 400).
+[^63]: Introdotto dal n. I 3 dell’O del 18 giu. 2021 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 400).
+[^64]: Nuovo testo giusta il n. I 3 dell’O del 18 giu. 2021 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 400).
+[^65]: Nuovo testo giusta il n. I 3 dell’O del 18 giu. 2021 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 400).
+[^66]: Nuovo testo giusta il n. I 3 dell’O del 18 giu. 2021 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 400).
+[^67]: Nuovo testo giusta il n. I 3 dell’O del 18 giu. 2021 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 400).
+[^68]: Nuovo testo giusta il n. I 3 dell’O del 18 giu. 2021 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 400).
+[^69]: Introdotto dal n. I 3 dell’O del 18 giu. 2021 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 400).
 [^70]: Nuovo testo giusta il n. I del D del TF del 5 giu. 1996, in vigore dal 1° gen. 1997 (RU 1996 2884).
-[^71]: RS 210
+[^71]: Nuovo testo giusta il n. I del D del TF del 5 giu. 1996, in vigore dal 1° gen. 1997 (RU 1996 2884).
 [^72]: Nuovo testo giusta il n. I del D del TF del 5 giu. 1996, in vigore dal 1° gen. 1997 (RU 1996 2884).
-[^73]: RS 281.51
+[^73]: Nuovo testo giusta il n. I del D del TF del 5 giu. 1996, in vigore dal 1° gen. 1997 (RU 1996 2884).
 [^74]: Nuovo testo giusta il n. I del D del TF del 5 giu. 1996, in vigore dal 1° gen. 1997 (RU 1996 2884).
-[^75]: RS 916.40
-[^76]: RS 916.401
-[^77]: Abrogato dal n. I del D del TF del 5 giu. 1996, con effetto dal 1° gen. 1997 (RU 1996 2884).
-[^78]: Abrogato dal n. I del D del TF del 5 giu. 1996, con effetto dal 1° gen. 1997 (RU 1996 2884).
+[^75]: Secondo per. introdotto dal n. I del D del TF del 5 giu. 1996, in vigore dal 1° gen. 1997 (RU 1996 2884).
+[^76]: Nuovo testo giusta il n. I del D del TF del 5 giu. 1996, in vigore dal 1° gen. 1997 (RU 1996 2884).
+[^77]: Nuovo testo giusta il n. I del D del TF del 5 giu. 1996, in vigore dal 1° gen. 1997 (RU 1996 2884).
+[^78]: Ora: art. 252 a 260bis LEF.
 [^79]: Nuovo testo giusta il n. I del D del TF del 5 giu. 1996, in vigore dal 1° gen. 1997 (RU 1996 2884).
-[^80]: RS 281.35
-[^81]: Nuovo testo giusta il n. I del D del TF del 5 giu. 1996, in vigore dal 1° gen. 1997 (RU 1996 2884).
+[^80]: Nei testi tedesco e francese l’ultimo per. costituisce un cpv. 2.
+[^81]: Nuovo testo giusta gli art. 69 cpv. 3 e 136 cpv. 2 del R del TF del 23 apr. 1920 concernente la realizzazione forzata di fondi, in vigore dal 1° gen. 1921 (RU 36 469).
 [^82]: Nuovo testo giusta il n. I del D del TF del 5 giu. 1996, in vigore dal 1° gen. 1997 (RU 1996 2884).
 [^83]: RS 210
-[^84]: Abrogato dal n. I del D del TF del 5 giu. 1996, con effetto dal 1° gen. 1997 (RU 1996 2884).
-[^85]: Abrogato dal D del TF del 23 apr. 1926, con effetto dal 19 dic. 1923 (RU 42 266).
-[^86]: Abrogato dal n. I del D del TF del 5 giu. 1996, con effetto dal 1° gen. 1997 (RU 1996 2884).
-[^87]: Nuovo testo giusta il n. I del D del TF del 5 giu. 1996, in vigore dal 1° gen. 1997 (RU 1996 2884).
-[^88]: Nuovo testo giusta il n. I del D del TF del 5 giu. 1996, in vigore dal 1° gen. 1997 (RU 1996 2884).
-[^89]: RU 1996 3490
-[^90]: RU 1996 3490
+[^84]: Nuovo testo giusta il n. I del D del TF del 5 giu. 1996, in vigore dal 1° gen. 1997 (RU 1996 2884).
+[^85]: RS 281.51
+[^86]: Abrogato dal n. I 3 dell’O del 18 giu. 2021 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, con effetto dal 1° ago. 2021 (RU 2021 400).
+[^87]: Abrogato dal n. I del D del TF del 5 giu. 1996, con effetto dal 1° gen. 1997 (RU 1996 2884).
+[^88]: Abrogato dal n. I del D del TF del 5 giu. 1996, con effetto dal 1° gen. 1997 (RU 1996 2884).
+[^89]: Nuovo testo giusta il n. I del D del TF del 5 giu. 1996, in vigore dal 1° gen. 1997 (RU 1996 2884).
+[^90]: RS 281.35
 [^91]: Nuovo testo giusta il n. I del D del TF del 5 giu. 1996, in vigore dal 1° gen. 1997 (RU 1996 2884).
-[^92]: RU 1996 3490
-[^93]: Nei testi tedesco e francese i cpv. 1 e 2 costituiscono il cpv. 1.
-[^94]: Nei testi tedesco e francese i cpv. 1 e 2 costituiscono il cpv. 1.
+[^92]: Abrogato dal n. I 3 dell’O del 18 giu. 2021 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, con effetto dal 1° ago. 2021 (RU 2021 400).
+[^93]: Abrogato dal n. I del D del TF del 5 giu. 1996, con effetto dal 1° gen. 1997 (RU 1996 2884).
+[^94]: Abrogato dal D del TF del 23 apr. 1926, con effetto dal 19 dic. 1923 (RU 42 266).
 [^95]: Abrogato dal n. I del D del TF del 5 giu. 1996, con effetto dal 1° gen. 1997 (RU 1996 2884).
-[^96]: Disp. trans. priva d’oggetto.
-[^97]: RS 281.51
+[^96]: Nuovo testo giusta il n. I del D del TF del 5 giu. 1996, in vigore dal 1° gen. 1997 (RU 1996 2884).
+[^97]: Nuovo testo giusta il n. I del D del TF del 5 giu. 1996, in vigore dal 1° gen. 1997 (RU 1996 2884).
+[^98]: Nuovo testo giusta il n. I 3 dell’O del 18 giu. 2021 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 400).
+[^99]: RU 1996 3490
+[^100]: Abrogata dal n. I 3 dell’O del 18 giu. 2021 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, con effetto dal 1° ago. 2021 (RU 2021 400).
+[^101]: Nuovo testo giusta il n. I del D del TF del 5 giu. 1996, in vigore dal 1° gen. 1997 (RU 1996 2884).
+[^102]: RU 1996 3490
+[^103]: Nei testi tedesco e francese i cpv. 1 e 2 costituiscono il cpv. 1.
+[^104]: Nei testi tedesco e francese i cpv. 1 e 2 costituiscono il cpv. 1.
+[^105]: Abrogato dal n. I del D del TF del 5 giu. 1996, con effetto dal 1° gen. 1997 (RU 1996 2884).
+[^106]: Disp. trans. priva d’oggetto.
+[^107]: RS 281.51
