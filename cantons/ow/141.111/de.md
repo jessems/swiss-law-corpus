@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "141.111"
 title: "Ausführungsbestimmungen über die Stellenbewertung und Entlöhnung"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192827/de"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/221140/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12989"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 141.111
 Ausführungsbestimmungen
 über die Stellenbewertung und Entlöhnung
-vom 23. Juni 1998 (Stand 1. Januar 2021)
+vom 23. Juni 1998 (Stand 1. August 2021)
 Der Regierungsrat des Kantons Obwalden,
 in Ausführung von Artikel 46 Buchstabe d, e, f und i der Personalverordnung vom 29. Januar 19981),
 beschliesst:
@@ -21,34 +21,32 @@ Art. 1
 
 Bewertungskriterien
 
-1
-
 Die Stellen werden nach dem in Anhang A genannten Merkmalskatalog
 bewertet.
+1
+
 Art. 2
 
 Funktionswert
 
-1
-
 Der Funktionswert einer Stelle ergibt sich aus der Summe der Einzelbewertungen.
-2
+1
 
 Die Funktionswerte der Stellen sowie die Zuordnung zu den Funktionsstufen werden in Anhang E zusammengefasst und durch das Personalamt in einer Liste festgehalten. *
-Art. 3
-
-Bewertung von Stellen
-
-1
-
-Wird bei Stellenbewertungen kein Einvernehmen zwischen Personalamt
-und dem zuständigen Departement erzielt, so entscheidet die Personalkommission.
 2
 
-Die Stellenbewertungen des Personalamtes und des zuständigen Departementes können von betroffenen Angestellten innert 20 Tagen mit Beschwerde bei der Personalkommission angefochten werden.
-3
+Art. 3 *
 
-Entscheide der Personalkommission können innert 20 Tagen beim Regierungsrat angefochten werden.
+…
+
+Art. 4 *
+
+Funktionsstufen
+
+Die Stellen werden auf Grund des Funktionswertes gemäss Anhang B
+zwölf Funktionsstufen zugeordnet. *
+1
+
 1)
 
 GDB 141.11
@@ -56,49 +54,40 @@ GDB 141.11
 OGS 1999, 33
 
 141.111
-Art. 4 *
-
-Funktionsstufen
-
-1
-
-Die Stellen werden auf Grund des Funktionswertes gemäss Anhang B
-zwölf Funktionsstufen zugeordnet. *
 2. Leistungslohn
 2.1. Arbeitsmarkt und Leistungslohnbänder
 Art. 5
 
 Lohnvergleiche
 
-1
-
 Das Personalamt orientiert den Regierungsrat über die Ergebnisse der
 periodischen, systematischen Lohnvergleiche auf dem Arbeitsmarkt. Sie
 werden anonym dargestellt und können von Vorgesetzten, Angestellten
 und den Personalverbänden eingesehen werden.
+1
+
 Art. 6
 
 Leistungslohnbänder
 
-1
-
 Das Minimum eines Leistungslohnbandes entspricht dem Funktionslohn,
 das heisst dem Grundeinkommen der Angestellten einer Funktionsstufe,
 unabhängig von Leistung und Erfahrung.
-2
+1
 
 Das Maximum eines Lohnbandes entspricht zusätzlichen 60 Prozent
 des Funktionslohnes. *
-3
+2
 
 Das Leistungslohnband zwischen Minimum und Maximum bildet den
 Rahmen für die individuelle leistungsgerechte Lohnentwicklung.
-4
+3
 
 Innerhalb der Leistungslohnbänder werden die Lohnleitlinien gemäss
 Anhang B festgelegt.
+4
+
 Art. 6a *
-1
 
 Festlegung des Lohns
 
@@ -112,12 +101,7 @@ Lage im Lohnband,
 Lebensalter,
 3.
 Leistung und Verhalten (wird bei der erstmaligen Lohnfestsetzung durch "für die Stelle erhebliche Berufserfahrung" ersetzt);
-
-2
-
-141.111
 b.
-
 Kriterien zur Systemsteuerung:
 1.
 Lohnleitlinien,
@@ -125,23 +109,25 @@ Lohnleitlinien,
 Quervergleiche,
 3.
 zu Verfügung stehende Lohnsumme.
+1
 
+2
+
+141.111
 2.2. Gesamtbeurteilung
 Art. 7
 
 Personalgespräch
 
-1
-
 Das Personalgespräch zur Leistungsbeurteilung ist rechtzeitig vor der
 jährlichen Berechnung der Lohnvorschläge, die nach der Verabschiedung
 des Staatsvoranschlages durch den Kantonsrat erfolgt, für das folgende
 Jahr zu führen.
+1
+
 Art. 8
 
 Gesamtbeurteilung
-
-1
 
 Die Gesamtbeurteilung durch die Vorgesetzten wird wie folgt zusammengefasst:
 a.
@@ -158,9 +144,11 @@ Personalgespräch sind besondere Massnahmen zur Lösung des
 Problems zu vereinbaren. Massnahmen, wie Lohnkürzungen oder
 die Zuordnung anderer Aufgaben, können von der für die Anstellung
 zuständigen Stelle bestimmt werden.
-2
+1
 
 Die direkten Vorgesetzten besprechen ihre Gesamtbeurteilung im Hinblick auf die Lohngerechtigkeit im Quervergleich vor dem Personalgespräch mit den indirekten Vorgesetzten.
+2
+
 Art. 9 *
 
 …
@@ -172,42 +160,40 @@ Art. 10
 
 Berechnung der individuellen Lohnentwicklung *
 
-1
-
 Das Lohnsystem basiert auf einer Lohnentwicklung innerhalb eines
 Lohnbandbereichs, die auf folgenden drei Kriterien beruht und welche zur
 Berechnung von Erhöhungsvorschlägen im Rahmen des Budgets dienen: *
 a. * Lage im Lohnband (in % der Lohnleitlinie): Der IST-Lohn wird ins
-Verhältnis zum Lohn auf der Lohnleitlinie des Lohnbands im entsprechenden Lebensalter gesetzt (Tendenzlohn). Daraus resultiert das
-individuelle Lohnniveau. Je tiefer das prozentuale Lohnniveau liegt,
-desto höher ist die Lohnerhöhung (Förderung interner Lohngerechtigkeit);
+Verhältnis zum Lohn auf der Lohnleitlinie des Lohnbands im entsprechenden Lebensalter gesetzt (Tendenzlohn). Daraus resultiert
+das individuelle Lohnniveau. Je tiefer das prozentuale Lohnniveau
+liegt, desto höher ist die Lohnerhöhung (Förderung interner Lohngerechtigkeit);
 b. * Erfahrungs-/Altersanstieg (beruflicher Erfahrungszuwachs): In jüngeren Jahren sind entlang der degressiven Lohnleitlinie des Lohnbands die Erhöhungsschritte grösser als bei älteren und in der Tendenz erfahreneren Mitarbeitenden;
 c. * Leistung: Ergebnis der Leistungsbeurteilung im Rahmen des Mitarbeitendengesprächs durch die jeweiligen Vorgesetzten; dabei fällt
 bei sonst gleichen Voraussetzungen die Lohnerhöhung bei einer
 besseren Gesamtbeurteilung höher aus als bei einer weniger guten.
-2
+1
 
 Der Regierungsrat bestimmt die Gewichtung der drei Kriterien für die
 Berechnung der Lohnerhöhungsvorschläge. *
-a. * …
-b. * …
-3
+2
 
 Das Personalamt berechnet die individuellen Lohnvorschläge der einzelnen Mitarbeitenden. Die Monatslöhne werden auf zehn Franken gerundet. *
+3
+
 Art. 11
 
 Lohnanpassungen durch die Vorgesetzten *
 
-1
-
 Die vom Personalamt aufgrund von Art. 10 dieser Ausführungsbestimmungen berechneten Lohnvorschläge werden den Vorgesetzten schriftlich mitgeteilt. Sie können diese Lohnvorschläge noch anpassen, sind dabei jedoch an die ihrer Amtsstelle zur Verfügung stehende Lohnsumme
 gebunden.
-2
+1
 
 Die Lohnliste bzw. das Übergabeprotokoll wird von den direkten und indirekten Vorgesetzten unterschrieben. Sie gelten als Beleg für die Lohnauszahlung. *
-3
+2
 
 Die Vorgesetzten teilen den Mitarbeitenden die individuellen Lohnerhöhungen persönlich mit. *
+3
+
 4
 
 141.111
@@ -216,51 +202,51 @@ Art. 12
 
 Berechnung
 
-1
-
 Prämien werden in Prozenten des Lohnes oder als Einzelbeträge ausgerichtet. Die Höhe bestimmt sich nach der Bedeutung der erbrachten Leistungen.
-2
+1
 
 Prämien gehören nicht zum massgebenden Lohn für die Berechnung
 der Lohnvorschläge für das folgende Jahr und für die Berechnung des
 13. Monatslohnes.
+2
+
 Art. 13
 
 Leistungsprämien für besondere persönliche Leistungen
-
-1
 
 Persönliche Leistungsprämien sind für einmalige und ausserordentliche
 Leistungen gedacht und werden aufgrund der Gesamtbeurteilung
 gewährt. Die Vorgesetzten berücksichtigen bei den Leistungsprämien insbesondere den erfolgreichen Abschluss bedeutender Projektaufgaben
 oder hervorragende Leistungen in besonderen Teilgebieten zur Erreichung wichtiger Ziele.
-2
+1
 
 Die Vorgesetzten oder bei übergreifenden Projektaufgaben die für die
 Projektsteuerung verantwortlichen Personen können persönliche Leistungsprämien beantragen. Über die Höhe und die Gewährung entscheidet
 der Departementsvorsteher oder die Departementsvorsteherin.
+2
+
 Art. 14
 
 Leistungsprämien für besondere Gruppenleistungen
 
-1
-
 Steht bei einmaligen und ausserordentlichen Leistungen die Gesamtleistung einer Arbeitsgruppe im Vordergrund, so sollen deren Leistungen
 nach dem erfolgreichen Abschluss bedeutender Projektaufgaben oder
 aufgrund hervorragender Leistungen in besonderen Teilgebieten gesamthaft mit einer Gruppenleistungsprämie gewürdigt werden.
-2
+1
 
 Die Vorgesetzten oder bei übergreifenden Projektaufgaben die für die
 Projektsteuerung verantwortlichen Personen können eine Gruppenleistungsprämie beantragen. Über die Höhe und die Gewährung entscheidet
 der Departementsvorsteher oder die Departementsvorsteherin.
+2
+
 Art. 15
 
 Anerkennungsprämien
 
-1
-
 Anerkennungsprämien für persönliche Leistungen im Einzelfall werden
 vom direkten Vorgesetzten gewährt, wenn kurzfristig besondere Leistungen erbracht und ausserordentliche Arbeitseinsätze geleistet wurden.
+1
+
 5
 
 141.111
@@ -273,26 +259,25 @@ Art. 16
 
 Personalbedarf
 
-1
-
 Die führungsverantwortlichen Vorgesetzten beantragen aufgrund der im
 Rahmen des Amtsauftrages und der Jahresziele zu erbringenden Leistungen den Personalbedarf, d.h. die im Stellenplan mit dem Voranschlag zu
 bewilligenden Pensen.
-2
+1
 
 Der gesamte Personalaufwand für das Folgejahr wird aufgrund des bereinigten Stellenplans berechnet.
+2
+
 5. Schlussbestimmungen
 Art. 17
 
 Inkrafttreten
 
-1
-
 Das Personalrecht gemäss Art. 45 bis 49 des Staatsverwaltungsgesetzes2) tritt auf den 1. Juli 1998 in Kraft.
-2
+1
 
 Die Personalverordnung, soweit diese nicht bereits auf den 1. April 1998
 (Art. 6 und 22) in Kraft gesetzt worden ist, sowie diese Ausführungsbestimmungen treten auf den 1. Januar 1999 in Kraft.
+2
 
 2)
 
@@ -340,16 +325,16 @@ Lehrpersonen vom 21. September 2010, in Kraft seit 1. Januar 2011
 - Nachtrag vom 22. Januar 2019, in Kraft seit 1. März 2019 (OGS 2019,
 14),
 - Nachtrag vom 1. Dezember 2020, in Kraft seit 1. Januar 2021 (OGS
-2020, 54)
+2020, 54),
+- Nachtrag vom 1. Juli 2021, in Kraft seit 1. August 2021 (OGS 2021, 24)
 
 7
 
 141.111
 
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
+Änderungstabelle - Nach Beschlussdatum
+Beschlussda- Inkrafttreten
+tum
 
 Element
 
@@ -497,9 +482,7 @@ aufgehoben
 OGS 2020, 54
 
 01.12.2020
-01.12.2020
 
-01.01.2021
 01.01.2021
 
 Art. 4
@@ -527,7 +510,6 @@ a.
 Art. 10 Abs. 2,
 b.
 Art. 10 Abs. 3
-Art. 11 Abs. 2
 
 OGS 2002,
 74/77
@@ -547,18 +529,14 @@ OGS 2020, 54
 OGS 2020, 54
 
 eingefügt
-geändert
 
-OGS 2020, 54
 OGS 2020, 54
 
 8
 
 141.111
-
-Beschluss
-
-Inkrafttreten
+Beschlussda- Inkrafttreten
+tum
 
 Element
 
@@ -568,18 +546,28 @@ Fundstelle
 
 01.12.2020
 01.12.2020
+01.12.2020
+01.07.2021
 
-01.01.2021
-01.01.2021
-
+Art. 11 Abs. 2
 Art. 11 Abs. 3
 Anhang 1
+Art. 3
 
+geändert
 eingefügt
 Inhalt geändert
+aufgehoben
 
 OGS 2020, 54
 OGS 2020, 54
+OGS 2020, 54
+OGS 2021, 24
+
+01.01.2021
+01.01.2021
+01.01.2021
+01.08.2021
 
 9
 
@@ -588,9 +576,8 @@ OGS 2020, 54
 Änderungstabelle - Nach Artikel
 Element
 
-Beschluss
-
-Inkrafttreten
+Beschlussda- Inkrafttreten
+tum
 
 Änderung
 
@@ -598,24 +585,28 @@ Fundstelle
 
 Erlass
 Art. 2 Abs. 2
+Art. 3
 Art. 4
 Art. 4 Abs. 1
 Art. 6 Abs. 2
 
 23.06.1998
 22.01.2019
+01.07.2021
 18.03.2003
 09.09.2008
 10.12.2002
 
 01.01.1999
 01.03.2019
+01.08.2021
 01.01.2003
 01.01.2009
 01.01.2003
 
 Erstfassung
 geändert
+aufgehoben
 totalrevidiert
 geändert
 geändert
@@ -650,8 +641,6 @@ b.
 Art. 10 Abs. 3
 Art. 11
 Art. 11 Abs. 2
-Art. 11 Abs. 3
-Anhang 1
 
 09.09.2008
 22.01.2019
@@ -691,6 +680,7 @@ eingefügt
 
 OGS 1999, 33
 OGS 2019, 14
+OGS 2021, 24
 OGS 2003, 14
 OGS 2008, 72
 OGS 2002,
@@ -770,55 +760,55 @@ OGS 2020, 54
 01.12.2020
 25.11.2008
 01.12.2020
-01.12.2020
-22.09.2014
 
 01.01.2021
 01.01.2009
 01.01.2021
-01.01.2021
-01.01.2015
 
 eingefügt
 Titel geändert
 geändert
-eingefügt
-Inhalt geändert
 
 OGS 2020, 54
 OGS 2008, 99
 OGS 2020, 54
-OGS 2020, 54
-OGS 2014, 41
 
 10
 
 141.111
-
 Element
 
-Beschluss
-
-Inkrafttreten
+Beschlussda- Inkrafttreten
+tum
 
 Änderung
 
 Fundstelle
 
+Art. 11 Abs. 3
+Anhang 1
 Anhang 1
 Anhang 1
 
+01.12.2020
+22.09.2014
 22.01.2019
 01.12.2020
 
-01.03.2019
-01.01.2021
-
+eingefügt
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
+OGS 2020, 54
+OGS 2014, 41
 OGS 2019, 14
 OGS 2020, 54
+
+01.01.2021
+01.01.2015
+01.03.2019
+01.01.2021
 
 11
 
