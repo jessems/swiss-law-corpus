@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.281"
 title: "Verordnung über die sonderpädagogischen Massnahmen"
 lang: "fr"
-version: "2021-03-01"
-source: "https://www.lexfind.ch/tolv/200140/fr"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/207884/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23284"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur les mesures de pédagogie spécialisée (Ordonnance sur la pédagogie
 spécialisée, OPSpéc)
-du 08.05.2013 (état au 01.03.2021)
+du 08.05.2013 (état au 01.08.2021)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 66a, alinéa 2, 74b, alinéa 3 et 84 de la loi du 11 juin 2001 sur
@@ -147,13 +147,11 @@ Art. 7
 2. Garantie de participation aux frais
 1
 La garantie de participation aux frais de l’institution de l’autre canton prévue
-par la CIIS ou par voie de convention bilatérale est octroyée par l’Office des
-personnes âgées et des personnes handicapées (OPAH) de la Direction de la
-santé, des affaires sociales et de l’intégration. *
+par la CIIS ou par voie de convention bilatérale est octroyée par l’Office de l'intégration et de l'action sociale (OIAS) de la Direction de la santé, des affaires
+sociales et de l’intégration. *
 2
 
-Elle requiert que l’OPAH ait reconnu le droit aux prestations de pédagogie
-spécialisée au sens de la présente ordonnance.
+Elle requiert que l’OIAS ait reconnu le droit aux prestations de pédagogie spécialisée au sens de la présente ordonnance. *
 
 2.2 Scolarisation spécialisée
 2.2.1 Dispositions générales
@@ -173,7 +171,7 @@ RSB 862.71
 
 4
 
-L’OPAH pilote et finance les écoles spécialisées par contrat de prestations.
+L’OIAS pilote et finance les écoles spécialisées par contrat de prestations. *
 
 Art. 9
 Objectifs d’apprentissage et plan de progression
@@ -194,7 +192,7 @@ Art. 10
 Dispositions générales
 1
 La scolarisation spécialisée séparée nécessite une autorisation à demander à
-l’OPAH.
+l’OIAS. *
 2
 
 Elle s’effectue dans une école répondant aux besoins des élèves nécessitant
@@ -268,8 +266,8 @@ Art. 17
 Soutien pédagogique spécialisé
 1. Financement
 1
-L’OPAH finance les prestations de soutien pédagogique spécialisé nécessaire
-à la scolarisation spécialisée intégrée.
+L’OIAS finance les prestations de soutien pédagogique spécialisé nécessaire
+à la scolarisation spécialisée intégrée. *
 2
 
 Il charge les écoles spécialisées de fournir les prestations requises pour le
@@ -297,9 +295,9 @@ la scolarité obligatoire
 Art. 19
 Conditions
 1
-L’OPAH octroie sur demande des contributions individuelles pour le soutien
+L’OIAS octroie sur demande des contributions individuelles pour le soutien
 pédagogique spécialisé des enfants et adolescents souffrant d’un handicap
-mental dans les établissements privés de la scolarité obligatoire lorsque
+mental dans les établissements privés de la scolarité obligatoire lorsque *
 a
 b
 c
@@ -312,8 +310,8 @@ suivi la formation reconnue par la Conférence suisse des directeurs cantonaux d
 Le nombre maximal de leçons de soutien est fixé à l’article 18, alinéa 2.
 3
 
-L’OPAH fixe le montant de la subvention par leçon, qu’il verse directement à
-l’école.
+L’OIAS fixe le montant de la subvention par leçon, qu’il verse directement à
+l’école. *
 4
 
 La subvention correspond au coût effectif du salaire du personnel de l’établissement privé, sans dépasser cependant les coûts de traitements selon la législation sur le statut du personnel enseignant.
@@ -334,8 +332,8 @@ la psychomotricité.
 Art. 21
 Condition
 1
-L’OPAH octroie sur demande des indemnités pour des mesures pédago-thérapeutiques dispensées par des personnes ayant suivi la formation adéquate
-et reconnue par la CDIP.
+L’OIAS octroie sur demande des indemnités pour des mesures pédago-thérapeutiques dispensées par des personnes ayant suivi la formation adéquate et
+reconnue par la CDIP. *
 
 7
 
@@ -391,8 +389,8 @@ Art. 25
 Financement
 1. Principe
 1
-L’OPAH octroie des indemnités pour les mesures pédago-thérapeutiques,
-qu’il fixe sur une base tarifaire et verse directement aux fournisseurs de prestations.
+L’OIAS octroie des indemnités pour les mesures pédago-thérapeutiques, qu’il
+fixe sur une base tarifaire et verse directement aux fournisseurs de prestations. *
 
 432.281
 
@@ -401,11 +399,11 @@ qu’il fixe sur une base tarifaire et verse directement aux fournisseurs de pre
 2
 
 Il pilote et finance les prestations du Service éducatif itinérant du canton de
-Berne par contrat de prestations.
+Berne par contrat de prestations. *
 3
 
 Il finance les mesures de logopédie et de psychomotricité destinées aux
-élèves des écoles spécialisées par contrat ou convention de prestations.
+élèves des écoles spécialisées par contrat ou convention de prestations. *
 Art. 26
 2. Conventions
 1
@@ -433,9 +431,9 @@ Les ayants droit sont tenus de payer eux-mêmes les frais des séances auxquelle
 Art. 28
 Principe
 1
-L’OPAH autorise sur demande la prise en charge à caractère résidentiel en
+L’OIAS autorise sur demande la prise en charge à caractère résidentiel en
 foyer scolaire spécialisé des enfants et des adolescents qui en ont besoin pour
-suivre la scolarisation spécialisée.
+suivre la scolarisation spécialisée. *
 2
 
 Il subventionne sur demande les frais de prise en charge résidentielle hors
@@ -464,7 +462,7 @@ L’octroi d’une contribution aux frais de prise en charge résidentielle en f
 scolaire spécialisé présuppose la fréquentation de l’école spécialisée correspondante.
 2
 
-Une prolongation de la prise en charge résidentielle, afin de garantir le passage de l’école spécialisée à l’école obligatoire, nécessite une autorisation délivrée sur demande par l’OPAH et ne peut dépasser une année.
+Une prolongation de la prise en charge résidentielle, afin de garantir le passage de l’école spécialisée à l’école obligatoire, nécessite une autorisation délivrée sur demande par l’OIAS et ne peut dépasser une année. *
 Art. 30
 Durée
 1
@@ -473,26 +471,25 @@ jours d’école et est possible, à titre exceptionnel pendant les week-ends et
 vacances.
 2
 
-L’OPAH réexamine régulièrement le besoin de prise en charge résidentielle.
+L’OIAS réexamine régulièrement le besoin de prise en charge résidentielle. *
 
 Art. 31
 Financement
 1
-L’OPAH finance la prise en charge résidentielle en foyer scolaire spécialisé
-par contrat de prestations, une participation aux frais étant prélevée par cet
-établissement auprès des parents.
+L’OIAS finance la prise en charge résidentielle en foyer scolaire spécialisé par
+contrat de prestations, une participation aux frais étant prélevée par cet établissement auprès des parents. *
 2
 
-Pour les autres formes d’hébergement, l’OPAH verse directement un montant
-de 56 francs par nuitée aux personnes ou à l’institution qui accueillent l’enfant
-ou l’adolescent.
+Pour les autres formes d’hébergement, il verse directement un montant de 56
+francs par nuitée aux personnes ou à l’institution qui accueillent l’enfant ou
+l’adolescent. *
 
 4 Frais de transport
 Art. 32
 Principe
 1
-Sur demande, l’OPAH octroie des subventions pour les frais de transport des
-enfants et adolescents qui sont
+Sur demande, l’OIAS octroie des subventions pour les frais de transport des
+enfants et adolescents qui sont *
 a
 b
 
@@ -504,8 +501,8 @@ engagés.
 Art. 33
 Prise en charge des frais
 1
-L’OPAH prend en charge les frais équivalant au prix des transports publics
-pour un trajet direct.
+L’OIAS prend en charge les frais équivalant au prix des transports publics
+pour un trajet direct. *
 2
 
 S’il n’est pas possible d’atteindre l’école spécialisée par les transports publics,
@@ -546,10 +543,10 @@ déplacements de service effectués avec un véhicule automobile privé.
 Art. 37
 Principe
 1
-Sur demande, l’OPAH octroie des subventions pour les repas et la prise en
+Sur demande, l’OIAS octroie des subventions pour les repas et la prise en
 charge d’enfants et d’adolescents, lorsque un repas doit être pris à l’extérieur
 pendant la pause de midi des jours entiers qu’ils passent à l’école spécialisée
-ou, en raison de leur handicap, à l’école obligatoire.
+ou, en raison de leur handicap, à l’école obligatoire. *
 2
 
 Une demande n’est pas nécessaire si les repas et la prise en charge de midi
@@ -558,9 +555,8 @@ spécialisée séparée.
 Art. 38
 Financement
 1
-L’OPAH finance les frais de repas et de prise en charge au sein de l’école
-spécialisée par contrat de prestations, une participation aux frais étant prélevée
-par cette école spécialisée auprès des parents.
+L’OIAS finance les frais de repas et de prise en charge au sein de l’école spécialisée par contrat de prestations, une participation aux frais étant prélevée
+par cette école spécialisée auprès des parents. *
 1)
 
 RSB 153.011.1
@@ -571,8 +567,8 @@ RSB 153.011.1
 
 2
 
-Dans les autres cas, l’OPAH verse directement un montant de sept francs par
-repas de midi aux personnes ou à l’institution qui accueillent l’enfant ou l’adolescent.
+Dans les autres cas, il verse directement un montant de sept francs par repas
+de midi aux personnes ou à l’institution qui accueillent l’enfant ou l’adolescent. *
 
 6 Procédure
 Art. 39
@@ -582,7 +578,7 @@ Sauf cas exceptionnels où la procédure d’octroi de subventions et d’indemn
 déposée.
 2
 
-Elle est adressée par les ayants droit à l’OPAH au moyen de la formule officielle téléchargeable sur Internet.
+Elle est adressée par les ayants droit à l’OIAS au moyen de la formule officielle téléchargeable sur Internet. *
 3
 
 Les rapports des médecins, des thérapeutes, des services spécialisés et
@@ -601,7 +597,7 @@ Art. 41
 Examen
 1. Dispositions générales
 1
-L’OPAH examine si les conditions d’octroi sont remplies.
+L’OIAS examine si les conditions d’octroi sont remplies. *
 2
 
 Ce faisant, il veille à l’indépendance de l’organe d’évaluation des besoins par
@@ -616,7 +612,7 @@ privé de la scolarité obligatoire.
 Art. 43
 Décision
 1
-L’OPAH prend et notifie ses décisions en principe par voie de décision formelle.
+L’OIAS rend et notifie ses décisions en principe par voie de décision formelle. *
 
 432.281
 
@@ -625,7 +621,7 @@ L’OPAH prend et notifie ses décisions en principe par voie de décision forme
 2
 
 Les décisions favorables peuvent être prises et notifiées sous une autre
-forme. Sur demande, l’OPAH est toutefois tenu de rendre une décision formelle.
+forme. Sur demande, l’OIAS est toutefois tenu de rendre une décision formelle. *
 Art. 44
 Frais de procédure
 1
@@ -636,7 +632,7 @@ La procédure est gratuite.
 Art. 45
 Principe
 1
-L’OPAH délivre les autorisations d’exploiter aux écoles spécialisées.
+L’OIAS délivre les autorisations d’exploiter aux écoles spécialisées. *
 2
 
 Il consulte préalablement l’Office de l’école obligatoire et du conseil de la Direction de l’instruction publique et de la culture quant aux aspects scolaires. *
@@ -652,21 +648,21 @@ Art. 47
 Conditions
 1
 La direction de l’école possède la formation nécessaire reconnue par la CDIP
-ou une formation qualifiée de suffisante par l’OPAH pour exercer son activité.
+ou une formation qualifiée de suffisante par l’OIAS pour exercer son activité. *
 2
 
 Les personnes auxquelles est confiée l’exécution des mesures scolaires, éducatives, pédago-thérapeutiques ou paramédicales possèdent la formation nécessaire reconnue par la CDIP ou par l’Office fédéral de la formation professionnelle et de la technologie pour exercer leur activité.
 3
 
 Le contrôle médical et dentaire est garanti et, si la nature du handicap l’exige,
-il est fait appel à des spécialistes.
+il est fait appel à des spécialistes. *
 4
 
 Par analogie à la législation sur l’école obligatoire, l’école dispose d’un règlement portant en particulier sur les absences et les dispenses.
 Art. 48
 Modifications
 1
-Les écoles spécialisées autorisées signalent à l’avance à l’OPAH les modifications majeures qu’elles prévoient d’effectuer dans la gestion et dans l’organisation de leur établissement, en particulier les changements de direction.
+Les écoles spécialisées autorisées signalent à l’avance à l’OIAS les modifications majeures qu’elles prévoient d’effectuer dans la gestion et dans l’organisation de leur établissement, en particulier les changements de direction. *
 
 13
 
@@ -676,7 +672,7 @@ Les écoles spécialisées autorisées signalent à l’avance à l’OPAH les m
 Art. 49
 Organe de surveillance
 1
-L’OPAH exerce la surveillance des écoles spécialisées.
+L’OIAS exerce la surveillance des écoles spécialisées. *
 2
 
 Pour les questions concernant la surveillance scolaire, il fait appel à l’Office
@@ -685,7 +681,7 @@ la culture. *
 Art. 50
 Contrôles
 1
-L’OPAH vérifie l’application des prescriptions légales et des charges contenues dans les autorisations en procédant à des visites de contrôle régulières.
+L’OIAS vérifie l’application des prescriptions légales et des charges contenues dans les autorisations en procédant à des visites de contrôle régulières. *
 2
 
 Il peut demander des rapports et ordonner que des contrôles soient effectués
@@ -772,6 +768,37 @@ Décision
 16.12.2020
 16.12.2020
 16.12.2020
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
 
 Entrée en vigueur
 01.06.2013
@@ -782,6 +809,37 @@ Entrée en vigueur
 01.03.2021
 01.03.2021
 01.03.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
 
 Elément
 
@@ -797,8 +855,70 @@ Art. 26 al. 1
 Art. 36 al. 2
 Art. 45 al. 2
 Art. 49 al. 2
+Art. 7 al. 1
+Art. 7 al. 2
+Art. 8 al. 3
+Art. 10 al. 1
+Art. 17 al. 1
+Art. 19 al. 1
+Art. 19 al. 3
+Art. 21 al. 1
+Art. 25 al. 1
+Art. 25 al. 2
+Art. 25 al. 3
+Art. 28 al. 1
+Art. 29 al. 2
+Art. 30 al. 2
+Art. 31 al. 1
+Art. 31 al. 2
+Art. 32 al. 1
+Art. 33 al. 1
+Art. 37 al. 1
+Art. 38 al. 1
+Art. 38 al. 2
+Art. 39 al. 2
+Art. 41 al. 1
+Art. 43 al. 1
+Art. 43 al. 2
+Art. 45 al. 1
+Art. 47 al. 1
+Art. 47 al. 3
+Art. 48 al. 1
+Art. 49 al. 1
+Art. 50 al. 1
 
 première version
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -815,6 +935,37 @@ modifié
 21-001
 21-001
 21-001
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
 
 432.281
 
@@ -827,31 +978,124 @@ Décision
 
 Texte législatif
 Art. 7 al. 1
+Art. 7 al. 1
+Art. 7 al. 2
+Art. 8 al. 3
+Art. 10 al. 1
 Art. 14 al. 1
+Art. 17 al. 1
+Art. 19 al. 1
+Art. 19 al. 3
+Art. 21 al. 1
 Art. 22 al. 2
+Art. 25 al. 1
+Art. 25 al. 2
+Art. 25 al. 3
 Art. 26 al. 1
+Art. 28 al. 1
+Art. 29 al. 2
+Art. 30 al. 2
+Art. 31 al. 1
+Art. 31 al. 2
+Art. 32 al. 1
+Art. 33 al. 1
 Art. 36 al. 2
+Art. 37 al. 1
+Art. 38 al. 1
+Art. 38 al. 2
+Art. 39 al. 2
+Art. 41 al. 1
+Art. 43 al. 1
+Art. 43 al. 2
+Art. 45 al. 1
 Art. 45 al. 2
+Art. 47 al. 1
+Art. 47 al. 3
+Art. 48 al. 1
+Art. 49 al. 1
 Art. 49 al. 2
+Art. 50 al. 1
 
 08.05.2013
 16.12.2020
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
 16.12.2020
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
 16.12.2020
+30.06.2021
+30.06.2021
+30.06.2021
 16.12.2020
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
 16.12.2020
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
 16.12.2020
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
 16.12.2020
+30.06.2021
 
 Entrée en vigueur
 01.06.2013
 01.03.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
 01.03.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
 01.03.2021
+01.08.2021
+01.08.2021
+01.08.2021
 01.03.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
 01.03.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
 01.03.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
 01.03.2021
+01.08.2021
 
 Modification
 
@@ -865,12 +1109,74 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 
 13-42
 21-001
+21-057
+21-057
+21-057
+21-057
 21-001
+21-057
+21-057
+21-057
+21-057
 21-001
+21-057
+21-057
+21-057
 21-001
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
 21-001
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
 21-001
+21-057
+21-057
+21-057
+21-057
 21-001
+21-057

@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.281"
 title: "Verordnung über die sonderpädagogischen Massnahmen"
 lang: "de"
-version: "2021-03-01"
-source: "https://www.lexfind.ch/tolv/200140/de"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/207884/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23284"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die sonderpädagogischen Massnahmen
 (Sonderpädagogikverordnung, SPMV)
-vom 08.05.2013 (Stand 01.03.2021)
+vom 08.05.2013 (Stand 01.08.2021)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 66a Absatz 2, Artikel 74b Absatz 3 und Artikel 84 des Gesetzes vom 11. Juni 2001 über die öffentliche Sozialhilfe (Sozialhilfegesetz, SHG) 1)
@@ -140,11 +140,11 @@ Art. 7
 2. Kostenübernahmegarantie
 1
 Die Erteilung einer Kostenübernahmegarantie gemäss IVSE oder bilateraler
-Vereinbarung an eine Institution eines anderen Kantons erfolgt durch das Alters- und Behindertenamt (ALBA) der Gesundheits-, Sozial- und Integrationsdirektion. *
+Vereinbarung an eine Institution eines anderen Kantons erfolgt durch das Amt
+für Integration und Soziales (AIS) der Gesundheits-, Sozial- und Integrationsdirektion. *
 2
 
-Sie setzt einen positiven Entscheid des ALBA über den Anspruch auf eine
-sonderpädagogische Massnahme gemäss dieser Verordnung voraus.
+Sie setzt einen positiven Entscheid des AIS über den Anspruch auf eine sonderpädagogische Massnahme gemäss dieser Verordnung voraus. *
 
 1)
 
@@ -166,7 +166,7 @@ Sie setzt während der Volksschulzeit die Bewilligung einer anderweitigen
 Schulung gemäss Artikel 18 Absatz 2 VSG voraus.
 3
 
-Das ALBA steuert und finanziert die Sonderschulen durch Leistungsvertrag.
+Das AIS steuert und finanziert die Sonderschulen durch Leistungsvertrag. *
 
 Art. 9
 Lernziele und Förderplanung
@@ -187,7 +187,7 @@ Sie erstellen für die Eltern mindestens einmal jährlich einen Beurteilungsberi
 Art. 10
 Allgemeines
 1
-Eine separative Sonderschulung bedarf einer auf Gesuch hin erteilten Bewilligung des ALBA.
+Eine separative Sonderschulung bedarf einer auf Gesuch hin erteilten Bewilligung des AIS. *
 2
 
 Sie muss in einer dem Bedarf der Sonderschülerin oder des Sonderschülers
@@ -268,8 +268,8 @@ Art. 17
 Heilpädagogische Unterstützung
 1. Finanzierung
 1
-Das ALBA finanziert die für die integrative Sonderschulung erforderlichen
-heilpädagogischen Unterstützungsleistungen.
+Das AIS finanziert die für die integrative Sonderschulung erforderlichen
+heilpädagogischen Unterstützungsleistungen. *
 2
 
 Es beauftragt durch Leistungsvertrag Sonderschulen mit der Erbringung der
@@ -287,8 +287,8 @@ privater Volksschulen
 Art. 19
 Voraussetzung
 1
-Das ALBA gewährt Kindern und Jugendlichen mit einer Intelligenzminderung
-auf Gesuch hin Beiträge für heilpädagogische Unterstützungslektionen in privaten Volksschulen, wenn
+Das AIS gewährt Kindern und Jugendlichen mit einer Intelligenzminderung
+auf Gesuch hin Beiträge für heilpädagogische Unterstützungslektionen in privaten Volksschulen, wenn *
 a
 b
 
@@ -303,7 +303,7 @@ Bezüglich der maximalen Anzahl an Unterstützungslektionen gilt Artikel 18
 Absatz 2.
 3
 
-Der Beitrag pro Lektion wird vom ALBA festgelegt und direkt der Schule ausgerichtet.
+Der Beitrag pro Lektion wird vom AIS festgelegt und direkt der Schule ausgerichtet. *
 
 7
 
@@ -332,7 +332,9 @@ die Psychomotorik.
 Art. 21
 Voraussetzung
 1
-Das ALBA gewährt Kindern und Jugendlichen auf Gesuch hin Entschädigungen für pädagogisch-therapeutische Massnahmen, wenn die leistungserbringende Person über die erforderliche, von der EDK anerkannte Ausbildung verfügt.
+Das AIS gewährt Kindern und Jugendlichen auf Gesuch hin Entschädigungen
+für pädagogisch-therapeutische Massnahmen, wenn die leistungserbringende
+Person über die erforderliche, von der EDK anerkannte Ausbildung verfügt. *
 Art. 22
 Durchführung
 1
@@ -357,18 +359,18 @@ Logopädie und Psychomotorik
 Die Kosten für Logopädie und Psychomotorik werden übernommen, soweit
 die Massnahmen notwendig sind, um
 a
+b
 
 im Vorschulalter in Fällen gemäss Artikel 5 Absatz 2 Buchstaben d und e
 auf den Besuch des Volksschul- oder Sonderschulunterrichts vorzubereiten,
+im Volksschulalter die Teilnahme am Sonderschulunterricht zu ermöglichen,
 
 432.281
 
 8
 
-b
-
-im Volksschulalter die Teilnahme am Sonderschulunterricht zu ermöglichen,
 c
+
 im Volksschulalter in Fällen gemäss Artikel 5 Absatz 2 Buchstaben d und
 e die Teilnahme am Volksschulunterricht zu ermöglichen,
 d
@@ -386,15 +388,16 @@ Art. 25
 Finanzierung
 1. Grundsatz
 1
-Die Entschädigungen des ALBA für pädagogisch-therapeutische Massnahmen werden grundsätzlich nach Tarifen bemessen und direkt an die Leistungserbringerinnen und Leistungserbringer ausbezahlt.
+Die Entschädigungen des AIS für pädagogisch-therapeutische Massnahmen
+werden grundsätzlich nach Tarifen bemessen und direkt an die Leistungserbringerinnen und Leistungserbringer ausbezahlt. *
 2
 
-Die Leistungen des Früherziehungsdienstes des Kantons Bern werden vom
-ALBA durch Leistungsvertrag gesteuert und finanziert.
+Die Leistungen der Früherziehung des Kantons Bern werden vom AIS durch
+Leistungsvertrag gesteuert und finanziert. *
 3
 
 Logopädie und Psychomotorik für Sonderschülerinnen und Sonderschüler
-werden vom ALBA durch Leistungsvertrag mit den Sonderschulen finanziert.
+werden vom AIS durch Leistungsvertrag finanziert. *
 Art. 26
 2. Vereinbarungen
 1
@@ -422,8 +425,7 @@ selbst zu tragen.
 Art. 28
 Grundsatz
 1
-Das ALBA bewilligt Kindern und Jugendlichen auf Gesuch hin die stationäre
-Unterbringung in einem Sonderschulheim, wenn diese aufgrund der Sonderschulung erforderlich ist.
+Das AIS bewilligt Kindern und Jugendlichen auf Gesuch hin die stationäre Unterbringung in einem Sonderschulheim, wenn diese aufgrund der Sonderschulung erforderlich ist. *
 2
 
 Es gewährt Kindern und Jugendlichen auf Gesuch hin Beiträge an eine stationäre Unterbringung, wenn eine solche aufgrund einer Sonderschulung erforderlich ist oder dafür aufgrund des Volksschulbesuchs ein behinderungsbedingter Bedarf besteht und sie ausserhalb eines Sonderschulheims erfolgt.
@@ -446,20 +448,21 @@ grundsätzlich den Besuch der entsprechenden Sonderschule voraus.
 2
 
 Eine zur Gewährleistung des Übertritts von der Sonderschule in die Volksschule weiterhin erforderliche Unterbringung in einem Sonderschulheim bedarf
-einer auf Gesuch hin erteilten Bewilligung des ALBA und darf maximal ein Jahr
-dauern.
+einer auf Gesuch hin erteilten Bewilligung des AIS und darf maximal ein Jahr
+dauern. *
 Art. 30
 Aufenthaltszeit
 1
 Eine stationäre Unterbringung erfolgt teil- oder vollzeitlich während der Schultage; ausnahmsweise ist sie auch an Wochenenden oder in den Ferien möglich.
 2
 
-Der Bedarf an der stationären Unterbringung wird durch das ALBA regelmässig überprüft.
+Der Bedarf an der stationären Unterbringung wird durch das AIS regelmässig
+überprüft. *
 Art. 31
 Finanzierung
 1
-Das ALBA finanziert stationäre Unterbringungen in Sonderschulheimen durch
-Leistungsvertrag, wobei die Sonderschulheime bei den Eltern einen Kostgeldbeitrag erheben.
+Das AIS finanziert stationäre Unterbringungen in Sonderschulheimen durch
+Leistungsvertrag, wobei die Sonderschulheime bei den Eltern einen Kostgeldbeitrag erheben. *
 
 432.281
 
@@ -467,15 +470,15 @@ Leistungsvertrag, wobei die Sonderschulheime bei den Eltern einen Kostgeldbeitra
 
 2
 
-In den übrigen Fällen gewährt das ALBA den Kindern und Jugendlichen einen
-Beitrag von 56 Franken pro Übernachtung und zahlt diesen den Stellen, welche die Kinder und Jugendlichen unterbringen, direkt aus.
+In den übrigen Fällen gewährt das AIS den Kindern und Jugendlichen einen
+Beitrag von 56 Franken pro Übernachtung und zahlt diesen den Stellen, welche die Kinder und Jugendlichen unterbringen, direkt aus. *
 
 4 Transportkosten
 Art. 32
 Grundsatz
 1
-Das ALBA gewährt Kindern und Jugendlichen auf Gesuch hin Beiträge für
-Transportkosten, die
+Das AIS gewährt Kindern und Jugendlichen auf Gesuch hin Beiträge für
+Transportkosten, die *
 a
 b
 
@@ -487,7 +490,7 @@ Die Beiträge werden bis maximal zwei Jahre nach Entstehung der Kosten
 Art. 33
 Kostenübernahme
 1
-Das ALBA übernimmt die Kosten, die den Preisen der öffentlichen Transportmittel für Fahrten auf dem direkten Weg entsprechen.
+Das AIS übernimmt die Kosten, die den Preisen der öffentlichen Transportmittel für Fahrten auf dem direkten Weg entsprechen. *
 2
 
 Kann der Weg zu einer Sonderschule nicht mit öffentlichen Transportmitteln
@@ -530,9 +533,9 @@ mit privaten Motorfahrzeugen nicht überschreiten.
 Art. 37
 Grundsatz
 1
-Das ALBA gewährt Kindern und Jugendlichen auf Gesuch hin Beiträge an die
+Das AIS gewährt Kindern und Jugendlichen auf Gesuch hin Beiträge an die
 Verpflegungs- und Betreuungskosten, wenn an ganztägigen Schultagen in
-Sonderschulen oder behinderungsbedingt in Volksschulen eine auswärtige Mittagsverpflegung notwendig ist.
+Sonderschulen oder behinderungsbedingt in Volksschulen eine auswärtige Mittagsverpflegung notwendig ist. *
 2
 
 Erfolgt die Mittagsverpflegung und -betreuung durch die besuchte Sonderschule, so sind diese für Schülerinnen und Schüler an ganztägigen Schultagen
@@ -541,12 +544,12 @@ Gesuchs.
 Art. 38
 Finanzierung
 1
-Das ALBA finanziert die Kosten für die Verpflegung und Betreuung in Sonderschulen durch Leistungsvertrag, wobei die Sonderschulen von den Eltern einen
-Kostgeldbeitrag erheben.
+Das AIS finanziert die Kosten für die Verpflegung und Betreuung in Sonderschulen durch Leistungsvertrag, wobei die Sonderschulen von den Eltern einen
+Kostgeldbeitrag erheben. *
 2
 
-In den übrigen Fällen gewährt das ALBA den Kindern und Jugendlichen einen
-Beitrag von sieben Franken pro Mittagessen und zahlt diesen den Stellen, welche die Kinder und Jugendlichen verpflegen und betreuen, direkt aus.
+In den übrigen Fällen gewährt das AIS den Kindern und Jugendlichen einen
+Beitrag von sieben Franken pro Mittagessen und zahlt diesen den Stellen, welche die Kinder und Jugendlichen verpflegen und betreuen, direkt aus. *
 
 6 Verfahren
 Art. 39
@@ -557,8 +560,8 @@ Bewilligung von Massnahmen wird auf Gesuch hin und in Ausnahmefällen von
 Amtes wegen eröffnet.
 2
 
-Die Berechtigten haben die Gesuche beim ALBA auf dem amtlichen Formular
-einzureichen, das im Internet abrufbar ist.
+Die Berechtigten haben die Gesuche beim AIS auf dem amtlichen Formular
+einzureichen, das im Internet abrufbar ist. *
 3
 
 Berichte von bereits konsultierten Ärztinnen und Ärzten, Therapeutinnen und
@@ -585,7 +588,7 @@ Art. 41
 Abklärung
 1. Allgemein
 1
-Das ALBA prüft, ob die Anspruchsvoraussetzungen erfüllt sind.
+Das AIS prüft, ob die Anspruchsvoraussetzungen erfüllt sind. *
 2
 
 Es achtet dabei auf die Unabhängigkeit der den Bedarf abklärenden Stellen
@@ -599,11 +602,11 @@ anderen geeigneten Fachstelle vorliegen.
 Art. 43
 Entscheid
 1
-Das ALBA trifft und eröffnet seine Entscheide grundsätzlich durch Verfügung.
+Das AIS trifft und eröffnet seine Entscheide grundsätzlich durch Verfügung. *
 2
 
 Begünstigende Entscheide können auch in anderer Form getroffen und eröffnet werden, auf Verlangen ist jedoch auch für diese Entscheide eine Verfügung
-zu erlassen.
+zu erlassen. *
 Art. 44
 Verfahrenskosten
 1
@@ -614,7 +617,7 @@ Das Verfahren ist kostenlos.
 Art. 45
 Grundsatz
 1
-Das ALBA erteilt Betriebsbewilligungen für Sonderschulen.
+Das AIS erteilt Betriebsbewilligungen für Sonderschulen. *
 2
 
 Zu den schulischen Aspekten hört es vorgängig das Amt für Kindergarten,
@@ -636,7 +639,7 @@ Art. 47
 Voraussetzungen
 1
 Die Schulleitung muss über die für ihre Tätigkeit erforderliche, von der EDK
-anerkannte oder vom ALBA als ausreichend qualifizierte Ausbildung verfügen.
+anerkannte oder vom AIS als ausreichend qualifizierte Ausbildung verfügen. *
 2
 
 Personen, die mit der Schulung, Erziehung sowie der Durchführung
@@ -645,8 +648,8 @@ EDK beziehungsweise dem Bundesamt für Berufsbildung und Technologie anerkannte 
 3
 
 Die ärztliche und die zahnärztliche Überwachung müssen sichergestellt sein,
-und soweit es die Art der Behinderung erfordert, sind Fachärztinnen oder
-Fachärzte beizuziehen.
+und soweit es die Art der Behinderung erfordert, sind Fachärztinnen und
+Fachärzte beizuziehen. *
 4
 
 Die Schule muss über eine Schulordnung verfügen, in der insbesondere die
@@ -657,21 +660,20 @@ Art. 48
 1
 Die bewilligten Sonderschulen haben wesentliche Änderungen im Betrieb,
 insbesondere Wechsel in der Schulleitung oder wesentliche Änderungen in der
-Schulorganisation, vorgängig dem ALBA mitzuteilen.
+Schulorganisation, vorgängig dem AIS mitzuteilen. *
 
 7.2 Aufsicht
 Art. 49
 Aufsichtsorgan
 1
-Das ALBA übt die Aufsicht über die Sonderschulen aus.
+Das AIS übt die Aufsicht über die Sonderschulen aus. *
 2
 
 In Fragen der schulischen Aufsicht zieht es das Amt für Kindergarten, Volksschule und Beratung der Bildungs- und Kulturdirektion bei. *
 Art. 50
 Kontrollen
 1
-Das ALBA überprüft mittels periodischer Kontrollbesuche die Einhaltung der
-gesetzlichen Vorschriften und der Bewilligungsauflagen.
+Das AIS überprüft mittels periodischer Kontrollbesuche die Einhaltung der gesetzlichen Vorschriften und der Bewilligungsauflagen. *
 2
 
 Es kann Berichte einholen und Kontrollen durch Fachleute anordnen.
@@ -755,6 +757,37 @@ Beschluss
 16.12.2020
 16.12.2020
 16.12.2020
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
 
 Inkrafttreten
 01.06.2013
@@ -765,6 +798,37 @@ Inkrafttreten
 01.03.2021
 01.03.2021
 01.03.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
 
 Element
 Erlass
@@ -775,9 +839,71 @@ Art. 26 Abs. 1
 Art. 36 Abs. 2
 Art. 45 Abs. 2
 Art. 49 Abs. 2
+Art. 7 Abs. 1
+Art. 7 Abs. 2
+Art. 8 Abs. 3
+Art. 10 Abs. 1
+Art. 17 Abs. 1
+Art. 19 Abs. 1
+Art. 19 Abs. 3
+Art. 21 Abs. 1
+Art. 25 Abs. 1
+Art. 25 Abs. 2
+Art. 25 Abs. 3
+Art. 28 Abs. 1
+Art. 29 Abs. 2
+Art. 30 Abs. 2
+Art. 31 Abs. 1
+Art. 31 Abs. 2
+Art. 32 Abs. 1
+Art. 33 Abs. 1
+Art. 37 Abs. 1
+Art. 38 Abs. 1
+Art. 38 Abs. 2
+Art. 39 Abs. 2
+Art. 41 Abs. 1
+Art. 43 Abs. 1
+Art. 43 Abs. 2
+Art. 45 Abs. 1
+Art. 47 Abs. 1
+Art. 47 Abs. 3
+Art. 48 Abs. 1
+Art. 49 Abs. 1
+Art. 50 Abs. 1
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -795,6 +921,37 @@ BAG-Fundstelle
 21-001
 21-001
 21-001
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
 
 17
 
@@ -804,35 +961,159 @@ BAG-Fundstelle
 Element
 Erlass
 Art. 7 Abs. 1
+Art. 7 Abs. 1
+Art. 7 Abs. 2
+Art. 8 Abs. 3
+Art. 10 Abs. 1
 Art. 14 Abs. 1
+Art. 17 Abs. 1
+Art. 19 Abs. 1
+Art. 19 Abs. 3
+Art. 21 Abs. 1
 Art. 22 Abs. 2
+Art. 25 Abs. 1
+Art. 25 Abs. 2
+Art. 25 Abs. 3
 Art. 26 Abs. 1
+Art. 28 Abs. 1
+Art. 29 Abs. 2
+Art. 30 Abs. 2
+Art. 31 Abs. 1
+Art. 31 Abs. 2
+Art. 32 Abs. 1
+Art. 33 Abs. 1
 Art. 36 Abs. 2
+Art. 37 Abs. 1
+Art. 38 Abs. 1
+Art. 38 Abs. 2
+Art. 39 Abs. 2
+Art. 41 Abs. 1
+Art. 43 Abs. 1
+Art. 43 Abs. 2
+Art. 45 Abs. 1
 Art. 45 Abs. 2
+Art. 47 Abs. 1
+Art. 47 Abs. 3
+Art. 48 Abs. 1
+Art. 49 Abs. 1
 Art. 49 Abs. 2
+Art. 50 Abs. 1
 
 Beschluss
 08.05.2013
 16.12.2020
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
 16.12.2020
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
 16.12.2020
+30.06.2021
+30.06.2021
+30.06.2021
 16.12.2020
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
 16.12.2020
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
 16.12.2020
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
 16.12.2020
+30.06.2021
 
 Inkrafttreten
 01.06.2013
 01.03.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
 01.03.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
 01.03.2021
+01.08.2021
+01.08.2021
+01.08.2021
 01.03.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
 01.03.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
 01.03.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
 01.03.2021
+01.08.2021
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -844,9 +1125,40 @@ geändert
 BAG-Fundstelle
 13-42
 21-001
+21-057
+21-057
+21-057
+21-057
 21-001
+21-057
+21-057
+21-057
+21-057
 21-001
+21-057
+21-057
+21-057
 21-001
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
 21-001
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
 21-001
+21-057
+21-057
+21-057
+21-057
 21-001
+21-057
