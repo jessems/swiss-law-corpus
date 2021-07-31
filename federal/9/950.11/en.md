@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/759"
 title: "Ordinance of 6 November 2019 on Financial Services (Financial Services Ordinance, FINSO)"
 short: "FINSO"
 lang: "en"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/759/20200101/en/xml/fedlex-data-admin-ch-eli-cc-2019-759-20200101-en-xml-1.xml"
+version: "2021-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/759/20210801/en/xml/fedlex-data-admin-ch-eli-cc-2019-759-20210801-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,9 +16,9 @@ English is not an official language of the Swiss Confederation. This translation
 
 Ordinance<br>on Financial Services
 
-(Financial Services Ordinance, FINSO)
+(Financial Services Ordinance, FinSO)
 
-of 6 November 2019 (Status as of 1 January 2020)
+of 6 November 2019 (Status as of 1 August 2021)
 
 The Swiss Federal Council,
 
@@ -593,30 +593,30 @@ Consent to use a valid prospectus in accordance with Article 36 paragraph 4 lett
 
 <sup>2</sup> A preliminary ruling by the reviewing body can be obtained to clarify the question of equivalence. The application for a preliminary ruling must be submitted to the reviewing body in good time prior to the envisaged admission to trading.
 
-<sup>3</sup> In the case of public conversion offers, information in an offer prospectus produced in accordance with Article 127 of the Financial Market Infrastructure Act of 19 June 2015[^7] (FMIA) is deemed equivalent. In order to ensure equivalence, the reviewing body may require that, insofar as circumstances permit, the issuer provide pro-forma financial information detailing any structural changes.
+<sup>3</sup> In the case of public conversion offers, information in an offer prospectus produced in accordance with Article 127 of the Financial Market Infrastructure Act of 19 June 2015[^7] (FinMIA) is deemed equivalent. In order to ensure equivalence, the reviewing body may require that, insofar as circumstances permit, the issuer provide pro-forma financial information detailing any structural changes.
 
-###### Art. 47 Exemption for securities admitted to trading on Swiss trading venues (Art. 37 para. 2 and 38 para. 2 FinSA)
+###### Art. 47[^8] Exemption for securities admitted to trading on Swiss trading venues or DLT trading facilities (Art. 37 para. 2 and 38 para. 2 FinSA)
 
-No further prospectus needs to be published for the admission to trading of securities which have already been admitted to trading on another Swiss trading venue.
+No further prospectus needs to be published for the admission to trading of securities which have already been admitted to trading on another Swiss trading venue or another Swiss trading facility for distributed ledger technology securities (DLT trading facility).
 
-###### Art. 48 Recognised foreign trading venues (Art. 38 para. 1 let. c and 47 para. 2 let. c FinSA)
+###### Art. 48 Recognised foreign trading venue or DLT trading facility[^9] (Art. 38 para. 1 let. c and 47 para. 2 let. c FinSA)
 
 <sup>1</sup>
 
-For the purposes of this Ordinance and Title 3 FinSA, a recognised foreign trading venue is deemed to be any trading venue whose regulation, supervision and transparency have been recognised as appropriate:
+For the purposes of this Ordinance and Title 3 FinSA, a recognised foreign trading venue or DLT trading facility is deemed to be any foreign trading venue or foreign DLT trading facility whose regulation, supervision and transparency have been recognised as appropriate:
 
-- a. for the purposes of admission to trading: by the Swiss trading venue; <br> or
-- b. for the purposes of a public offer without admission to trading: by a Swiss trading venue or a reviewing body.
+- a. for the purposes of admission to trading: by the Swiss trading venue or Swiss DLT trading facility; or
+- b. for the purposes of a public offer without admission to trading: by a Swiss trading venue, a Swiss DLT trading facility or a reviewing body.
 
 <sup>2</sup> Recognition in accordance with paragraph 1 may be limited to specific trading segments.
 
-<sup>3</sup> Swiss trading venues and reviewing bodies shall maintain and publish a list of foreign trading venues recognised by them or of the recognised trading segments of such foreign trading venues.
+<sup>3</sup> Swiss trading venues, Swiss DLT trading facilities and reviewing bodies shall maintain and publish a list of foreign trading venues or DLT trading facilities recognised by them or of the recognised trading segments of such foreign trading venues or DLT trading facilities.
 
 ###### Art. 49 Analogous application of exemptions for admission to trading (Art. 38 para. 2 FinSA)
 
 The following exemptions from the duty to publish a prospectus also apply to admission to trading:
 
-- a. Article 37 paragraph 1 letters a–g FinSA, insofar as securities of the same type are already admitted for trading on a Swiss trading venue or a recognised foreign trading venue;
+- a. Article 37 paragraph 1 letters a–g FinSA, insofar as securities of the same type are already admitted for trading on a Swiss trading venue or Swiss DLT trading facility or a recognised foreign trading venue or DLT trading facility;
 - b. Article 37 paragraph 1 letters h and l FinSA.
 
 ### Section 2 Requirements
@@ -635,12 +635,12 @@ The following exemptions from the duty to publish a prospectus also apply to adm
 
 The issuer or guarantor and security provider must apply an accounting standard which is recognised:
 
-- a. for the purposes of admission to trading: by the respective Swiss trading venue; or
-- b. for the purposes of a public offer without admission to trading: by a Swiss trading venue or the reviewing body dealing with the review.
+- a. for the purposes of admission to trading: by the respective Swiss trading venue or Swiss DLT trading facility; or
+- b. for the purposes of a public offer without admission to trading: by a Swiss trading venue or Swiss DLT trading facility or the reviewing body dealing with the review.
 
-<sup>2</sup> Swiss trading venues and reviewing bodies shall maintain and publish a list of accounting standards generally recognised by them.
+<sup>2</sup> Swiss trading venues, DLT trading facilities and reviewing bodies shall maintain and publish a list of accounting standards generally recognised by them.
 
-<sup>3</sup> Trading venues and reviewing bodies may in individual cases recognise other accounting standards. Recognition may be made dependent on including in the prospectus an explanation of the significant differences between the accounting standard recognised in an individual case and a generally recognised accounting standard in accordance with paragraph 1.
+<sup>3</sup> Trading venues, DLT trading facilities and reviewing bodies may in individual cases recognise other accounting standards. Recognition may be made dependent on including in the prospectus an explanation of the significant differences between the accounting standard recognised in an individual case and a generally recognised accounting standard in accordance with paragraph 1.
 
 ###### Art. 52 Further exemptions relating to the contents of the prospectus (Art. 41 para. 2 FinSA)
 
@@ -751,7 +751,7 @@ Issuers within the meaning of Article 47 paragraph 2 letter c FinSA are issuers 
 
 ###### Art. 60 Prospectuses to be reviewed after publication (Art. 51 para. 2 FinSA)
 
-<sup>1</sup> Securities whose prospectus must, in accordance with Article 51 paragraph 2 FinSA, be reviewed only after publication are designated in Annex 7. Where securities provide for a conversion into other securities or for an acquisition of other securities, this is conditional on these other securities already being admitted for trading on a Swiss trading venue or a recognised foreign trading venue.
+<sup>1</sup> Securities whose prospectus must, in accordance with Article 51 paragraph 2 FinSA, be reviewed only after publication are designated in Annex 7. Where securities provide for a conversion into other securities or for an acquisition of other securities, this is conditional on these other securities already being admitted for trading on a Swiss trading venue, Swiss DLT trading facility or a recognised foreign trading venue or recognised foreign DLT trading facility.
 
 <sup>2</sup> The mention in accordance with Article 40 paragraph 5 FinSA must appear on the cover page of the prospectus.
 
@@ -777,7 +777,7 @@ Issuers within the meaning of Article 47 paragraph 2 letter c FinSA are issuers 
 
 <sup>2</sup> The most important information is deemed to be the information stipulated in Annexes 1–5 and any other information of significance to investors when making the investment decision. This information is considered to be known when it is or can be made publicly accessible.
 
-<sup>3</sup> In the case of issuers or guarantors or security providers whose equity securities or debt instruments are admitted to trading on a Swiss trading venue or a recognised foreign trading venue, the most important information relating to the issuers is assumed to be known. Swiss trading venues may rule that this assumption does not apply to individual trading segments of theirs with low transparency.
+<sup>3</sup> In the case of issuers or guarantors or security providers whose equity securities or debt instruments are admitted to trading on a Swiss trading venue, Swiss DLT trading facility or a recognised foreign trading venue or recognised foreign DLT trading facility, the most important information relating to the issuers is assumed to be known. Swiss trading venues or DLT trading facilities may rule that this assumption does not apply to individual trading segments of theirs with low transparency.
 
 <sup>4</sup> Confirmation pursuant to the present Article is to be submitted to the reviewing body together with the prospectus to be reviewed.
 
@@ -791,7 +791,7 @@ Issuers within the meaning of Article 47 paragraph 2 letter c FinSA are issuers 
 
 <sup>3</sup> The time of final completion of an offer in accordance with Article 56 paragraph 1 FinSA is determined by the schedule of the offerer and the banks and securities firms participating directly in the offer.
 
-<sup>4</sup> Notifications of facts which, according to the rules of the respective Swiss or foreign trading venue are made public and are possibly price-sensitive, may be reported in accordance with Article 64 letter b as a supplement. Such a supplement has to be published at the same time as the report is made to the reviewing body.
+<sup>4</sup> Notifications of facts which, according to the rules of the respective Swiss or foreign trading venue or DLT trading facility are made public and are possibly price-sensitive, may be reported in accordance with Article 64 letter b as a supplement. Such a supplement has to be published at the same time as the report is made to the reviewing body.
 
 <sup>5</sup> Instead of extending the offer period, the offerer may, under the terms of the offer, also grant investors the option to withdraw subscriptions and acquisition pledges within two days after the final completion of the public offer.
 
@@ -833,7 +833,7 @@ The period commences on receipt of the application for review of the complete pr
 In respect of the review of their prospectus (Article 51 paragraph 1 FinSA), an issuer is not deemed to be a new issuer if:
 
 - a. within the last three years they submitted to the reviewing body, from which approval is being sought, a prospectus for securities issued or guaranteed by them; or
-- b. at the time of submitting the application, securities issued or guaranteed by them are admitted for trading on a Swiss trading venue.
+- b. at the time of submitting the application, securities issued or guaranteed by them are admitted for trading on a Swiss trading venue or Swiss DLT trading facility.
 
 <sup>2</sup> If obligations arising from securities are guaranteed by a third party, the requirements stipulated in paragraph 1 may also be satisfied by this third party.
 
@@ -849,7 +849,7 @@ In respect of the review of their prospectus (Article 51 paragraph 1 FinSA), an 
 
 <sup>4</sup>
 
-If a foreign prospectus within the meaning of paragraph 3 is deemed approved, by no later than commencement of the public offer in Switzerland or by no later than admission of the respective securities to trading on a Swiss trading venue it must be:
+If a foreign prospectus within the meaning of paragraph 3 is deemed approved, by no later than commencement of the public offer in Switzerland or by no later than admission of the respective securities to trading on a Swiss trading venue or Swiss DLT trading facility it must be:
 
 - a. registered with a reviewing body for inclusion on the list in accordance with Article 64 paragraph 5 FinSA;
 - b. filed with a reviewing body;
@@ -948,7 +948,7 @@ Delegation must be agreed in writing or in another form demonstrable via text. T
 
 ###### Art. 76 Licence costs (Art. 52 FinSA)
 
-In accordance with the FINMA Ordinance on the Levying of Supervisory Fees and Duties of 15 October 2008[^8], the reviewing body shall bear the costs of:
+In accordance with the FINMA Ordinance on the Levying of Supervisory Fees and Duties of 15 October 2008[^10], the reviewing body shall bear the costs of:
 
 - a. the licensing procedure;
 - b. the procedure for instigating the necessary measures to remedy deficiencies;
@@ -964,7 +964,7 @@ The reviewing body shall retain review documents and records for a period of ten
 
 <sup>1</sup> Anyone who occasions a ruling by the reviewing body or requires a service from the reviewing body is liable to a fee.
 
-<sup>2</sup> Insofar as the present Ordinance does not contain any special regulations, the provisions of the General Fees Ordinance of 8 September 2004[^9] apply.
+<sup>2</sup> Insofar as the present Ordinance does not contain any special regulations, the provisions of the General Fees Ordinance of 8 September 2004[^11] apply.
 
 ###### Art. 79 Fee rates (Art. 57 para. 2 FinSA)
 
@@ -1029,7 +1029,7 @@ In addition to those stipulated in Article 59 paragraph 1 FinSA, share-like secu
 - c. employee options on equity securities of the employer or a company associated with the latter;
 - d. dividend distributions in the form of claims to shares.
 
-<sup>2</sup> Derivative debt instruments are derivatives and debt instruments whose payoff profile is structured in the same manner as that of a derivative in accordance with Article 2 letter c FMIA[^10].
+<sup>2</sup> Derivative debt instruments are derivatives and debt instruments whose payoff profile is structured in the same manner as that of a derivative in accordance with Article 2 letter c FinMIA[^12].
 
 <sup>3</sup>
 
@@ -1104,7 +1104,7 @@ The list of prospectuses and the supplements to them in accordance with Article 
 
 ###### Art. 94 Changes to the rights associated with securities (Art. 67 FinSA)
 
-<sup>1</sup> If the conditions at the time of issue of securities which are offered publicly in Switzerland on the basis of a prospectus and which are not admitted to trading on a Swiss or a recognised foreign trading venue do not provide for any regulation with respect to the announcement of changes to the rights associated with these securities, then such changes are to be published in the same form as the prospectus was published.
+<sup>1</sup> If the conditions at the time of issue of securities which are offered publicly in Switzerland on the basis of a prospectus and which are not admitted to trading on a Swiss or a recognised foreign trading venue or a Swiss DLT trading facility or a recognised foreign DLT trading facility do not provide for any regulation with respect to the announcement of changes to the rights associated with these securities, then such changes are to be published in the same form as the prospectus was published.
 
 <sup>2</sup> The announcement periods in accordance with paragraph 1 shall be based on the conditions of the respective securities.
 
@@ -1119,7 +1119,7 @@ The list of prospectuses and the supplements to them in accordance with Article 
 In and of themselves alone, the following do not constitute advertising:
 
 - a. the mentioning by name of financial instruments without or in conjunction with the publication of prices or net asset values, price lists or trends, tax figures;
-- b. notifications on issuers or transactions, in particular if they are stipulated by law, by the supervisory authorities or under trading venue rules;
+- b. notifications on issuers or transactions, in particular if they are stipulated by law, by the supervisory authorities or under trading venue or DLT trading facility rules;
 - c. the provision or forwarding of communications from an issuer to existing clients through financial service providers;
 - d. reports in the trade press.
 
@@ -1200,7 +1200,7 @@ The amendment of other legislative instruments is set out in Annex 11.
 
 <sup>1</sup> Financial service providers have a duty in connection with client segmentation to implement the present Ordinance within two years of its entry into force.
 
-<sup>2</sup> Portfolio managers who are members of a self-regulatory organisation in accordance with Article 24 of the Anti-Money Laundering Act of 10 October 1997[^11] and are entered in the commercial register can be classified as professional clients in accordance with Article 4 paragraph 3 letter a FinSA, even if they do not have authorisation from FINMA in accordance with Article 5 paragraph 1 of the Financial Institutions Act of 15 June 2018[^12].
+<sup>2</sup> Portfolio managers who are members of a self-regulatory organisation in accordance with Article 24 of the Anti-Money Laundering Act of 10 October 1997[^13] and are entered in the commercial register can be classified as professional clients in accordance with Article 4 paragraph 3 letter a FinSA, even if they do not have authorisation from FINMA in accordance with Article 5 paragraph 1 of the Financial Institutions Act of 15 June 2018[^14].
 
 ###### Art. 104 Required knowledge (Art. 6 FinSA)
 
@@ -1216,18 +1216,18 @@ Client advisers must possess the required knowledge within two years of entry in
 
 Until the time indicated in accordance with paragraph 2, the relevant financial service providers are subject to the codes of conduct in accordance with:
 
-- a. Article 11 of the Stock Exchange Act of 24 March 1995[^13];
-- b. Article 20 of the Collective Investment Schemes Act of 23 June 2006[^14]; (CISA) in the version of 1 March 2013[^15];
+- a. Article 11 of the Stock Exchange Act of 24 March 1995[^15];
+- b. Article 20 of the Collective Investment Schemes Act of 23 June 2006[^16]; (CISA) in the version of 1 March 2013[^17];
 - c. Articles 21–23 CISA
-- d. Article 24 CISA in the version of 1 January 2014[^16];
-- e. Article 120 paragraph 4 CISA in the version of 1 March 2013[^17];
-- f. the minimum standard of self-regulation recognised by FINMA in accordance with Article 7 paragraphs 1 und 3 FINMASA[^18] for financial services and offers of collective investment schemes.
+- d. Article 24 CISA in the version of 1 January 2014[^18];
+- e. Article 120 paragraph 4 CISA in the version of 1 March 2013[^19];
+- f. the minimum standard of self-regulation recognised by FINMA in accordance with Article 7 paragraphs 1 und 3 FINMASA[^20] for financial services and offers of collective investment schemes.
 
-<sup>4</sup> For financial services and offers which in accordance with Article 3 paragraphs 1 and 2 letters a–c CISA in the version of 1 March 2013[^19] were not deemed to be distribution, no additional duties arise due to the continued application of Article 24 paragraph 2 and Article 120 paragraph 4 CISA in accordance with paragraph 3 of the present Article.
+<sup>4</sup> For financial services and offers which in accordance with Article 3 paragraphs 1 and 2 letters a–c CISA in the version of 1 March 2013[^21] were not deemed to be distribution, no additional duties arise due to the continued application of Article 24 paragraph 2 and Article 120 paragraph 4 CISA in accordance with paragraph 3 of the present Article.
 
 <sup>5</sup> Entry into force of the present Article does not nullify existing distribution agreements pursuant to CISA.
 
-<sup>6</sup> Uncovered transactions with the financial instruments of clients with a written portfolio management agreement as well as of high-net-worth clients who in accordance with Article 10 paragraph 3<sup>bis</sup> CISA in the version of 1 June 2013[^20] have declared in writing that they wish to be deemed qualified investors is no longer permitted two years after entry into force of the present Ordinance.
+<sup>6</sup> Uncovered transactions with the financial instruments of clients with a written portfolio management agreement as well as of high-net-worth clients who in accordance with Article 10 paragraph 3<sup>bis</sup> CISA in the version of 1 June 2013[^22] have declared in writing that they wish to be deemed qualified investors is no longer permitted two years after entry into force of the present Ordinance.
 
 ###### Art. 106 Organisation (Art. 21–27 FinSA)
 
@@ -1239,14 +1239,14 @@ Until the time indicated in accordance with paragraph 2, the relevant financial 
 
 Until the time indicated in accordance with paragraph 2, the relevant financial service providers are subject to the organisational provisions in accordance with:
 
-- a. Article 11 of the Stock Exchange Act of 24 March 1995[^21];
-- b. Article 20 CISA[^22] in the version of 1 March 2013[^23];
+- a. Article 11 of the Stock Exchange Act of 24 March 1995[^23];
+- b. Article 20 CISA[^24] in the version of 1 March 2013[^25];
 - c. Articles 21–23 CISA;
-- d. Article 24 CISA in the version of 1 January 2014[^24];
-- e. Article 120 paragraph 4 CISA in the version of 1 March 2013[^25];
-- f. the minimum standard of self-regulation recognised by FINMA in accordance with Article 7 paragraphs 1 und 3 FINMASA[^26] for financial services and offers of collective investment schemes.
+- d. Article 24 CISA in the version of 1 January 2014[^26];
+- e. Article 120 paragraph 4 CISA in the version of 1 March 2013[^27];
+- f. the minimum standard of self-regulation recognised by FINMA in accordance with Article 7 paragraphs 1 und 3 FINMASA[^28] for financial services and offers of collective investment schemes.
 
-<sup>4</sup> For financial services and offers which in accordance with Article 3 paragraphs 1 and 2 letters a–c CISA in the version of 1 March 2013[^27] were not deemed to be distribution, no additional duties arise due to the continued application of Article 24 paragraph 2 and Article 120 paragraph 4 CISA in accordance with paragraph 3 of the present Article.
+<sup>4</sup> For financial services and offers which in accordance with Article 3 paragraphs 1 and 2 letters a–c CISA in the version of 1 March 2013[^29] were not deemed to be distribution, no additional duties arise due to the continued application of Article 24 paragraph 2 and Article 120 paragraph 4 CISA in accordance with paragraph 3 of the present Article.
 
 <sup>5</sup> Entry into force of the present Article does not nullify existing distribution agreements in accordance with CISA.
 
@@ -1260,25 +1260,25 @@ If on entry into force of the FinSA there is no corresponding ombudsman's office
 
 ###### Art. 109 Prospectus for securities (Art. 95 FinSA)
 
-<sup>1</sup> In the case of securities for which a public offer was made or a request was made for admission to trading on a trading venue, the duty to publish an approved prospectus shall take effect six months after licensing of a reviewing body by FINMA, but by no earlier than from 1 October 2020.
+<sup>1</sup> In the case of securities for which a public offer was made or a request was made for admission to trading on a trading venue or DLT trading facility, the duty to publish an approved prospectus shall take effect six months after licensing of a reviewing body by FINMA, but by no earlier than from 1 October 2020.
 
 <sup>2</sup>
 
 Until such time, insofar as no prospectus in accordance with FinSA is produced, the following apply:
 
-- a. for public offers in Switzerland: the provisions of the Code of Obligations[^28] on issue prospectuses in the version of 16 December 2005<sup>[^29]</sup> (Article 652*a*) and in the version of 1<sup></sup>January1912<sup>[^30]</sup> (Article 1156);
-- b. for admission to trading: the prospectus provisions in accordance with the regulations of the respective trading venues.
+- a. for public offers in Switzerland: the provisions of the Code of Obligations[^30] on issue prospectuses in the version of 16 December 2005<sup>[^31]</sup> (Article 652*a*) and in the version of 1<sup></sup>January1912<sup>[^32]</sup> (Article 1156);
+- b. for admission to trading: the prospectus provisions in accordance with the regulations of the respective trading venues or DLT trading facilities.
 
 ###### Art. 110 Key information document for real estate funds, securities funds and other funds for traditional investments (Art. 95 FinSA)
 
 For two years after the entry into force of the FinSA:
 
-- a. for real estate funds offered to retail clients after entry into force of the FinSA, in place of a key information document according to Annex 9 a simplified prospectus according to Annex 2 of the Collective Investment Schemes Act of 22 November 2006[^31] (CISO) in the version of 1 March 2013[^32] may be produced and published;
-- b. for securities funds and other funds for traditional investments offered to retail clients after entry into force of the FinSA, in place of a key information document according to Annex 9 the simplified prospectus (key investor information) according to Annex 3 CISO in the version of 15 July 2011[^33] may be produced and published.
+- a. for real estate funds offered to retail clients after entry into force of the FinSA, in place of a key information document according to Annex 9 a simplified prospectus according to Annex 2 of the Collective Investment Schemes Act of 22 November 2006[^33] (CISO) in the version of 1 March 2013[^34] may be produced and published;
+- b. for securities funds and other funds for traditional investments offered to retail clients after entry into force of the FinSA, in place of a key information document according to Annex 9 the simplified prospectus (key investor information) according to Annex 3 CISO in the version of 15 July 2011[^35] may be produced and published.
 
 ###### Art. 111 Key information document for structured products and other financial instruments (Art. 95 FinSA)
 
-<sup>1</sup> For structured products offered to retail clients after entry into force of the FinSA, during a period of two years after entry into force of the FinSA, in place of a key information document according to Annex 9 a simplified prospectus according to Article 5 paragraph 2 CISA[^34] in the version of 1<sup></sup>March 2013[^35] may be produced and published.
+<sup>1</sup> For structured products offered to retail clients after entry into force of the FinSA, during a period of two years after entry into force of the FinSA, in place of a key information document according to Annex 9 a simplified prospectus according to Article 5 paragraph 2 CISA[^36] in the version of 1<sup></sup>March 2013[^37] may be produced and published.
 
 <sup>2</sup> For the other financial instruments offered after entry into force of the FinSA, the duty to produce a key information document shall take effect two years after entry into force of the present Ordinance.
 
@@ -1336,7 +1336,7 @@ Annex 1
 - 2.2.8 Date of the articles of association [#];
 - 2.2.9 If available: Designation of the register, date of entry in this register and, if applicable, company or registration number [◊][#];
 - 2.2.10 If the issuer is part of a group: description of the group's operational structure [◊][#].
-- **2.3** **Information on the board of directors, management, auditors and other bodies of the issuer**
+- **2.3** **Information on the board of directors, management, auditors and other bodies of the issue****r**
 - 2.3.1 Composition of bodies [#]
 -
   Names and business addresses of the following persons:
@@ -1363,10 +1363,10 @@ Annex 1
   - b. information on sales restrictions placed on persons in accordance with item 2.3.1;
   - c. if applicable, information that the reference date for this information is not the date of the prospectus;
   - d. any material changes in the information in question that may have arisen since the reference date.
-- 2.3.5 Auditors or information to the effect that the limited audit will be dispensed with in accordance with Article 727*a* paragraph 2 CO[^36]
+- 2.3.5 Auditors or information to the effect that the limited audit will be dispensed with in accordance with Article 727*a* paragraph 2 CO[^38]
   - a. company name and address of the licensed statutory auditors;
   - b. name of the audit oversight authority responsible for the auditors;
-  - c. highlighted statement to that effect if the audit company of the issuer or any guarantor or security provider is not supervised by a foreign audit oversight authority recognised by the Federal Council in accordance with Article 8 of the Audit Oversight Act of 16 December 2005[^37] (AOA) and Annex 2 of the Auditor Oversight Ordinance of 22 August 2007[^38] (AOO) [×];
+  - c. highlighted statement to that effect if the audit company of the issuer or any guarantor or security provider is not supervised by a foreign audit oversight authority recognised by the Federal Council in accordance with Article 8 of the Audit Oversight Act of 16 December 2005[^39] (AOA) and Annex 2 of the Auditor Oversight Ordinance of 22 August 2007[^40] (AOO) [×];
   - d. if other auditors have been elected during the current financial year, this fact must be stated;
   - e. if the auditors were voted out of office, dismissed, not re-elected or themselves resigned during the period covered by the financial statements published in the prospectus: the reasons for this change.
 - **2.4** **Business activities and prospects insofar as they are of material importance in assessing the business activities and earning power of the issuer**
@@ -1402,7 +1402,7 @@ Annex 1
 - 2.6.1 Capital structure
   - a. indication of the amount of ordinary, authorised and conditional capital as at the balance sheet date for the annual financial statements;
   - b. number, type and par value of the securities, stating the principal characteristics in each case, such as dividend entitlement, preferential subscription rights and similar entitlements, and stating the portion of the ordinary capital that is not paid in;
-  - c. if applicable, reference to admission to trading on a trading venue.
+  - c. if applicable, reference to admission to trading on a trading venue or DLT trading facility.
 - 2.6.2 Voting rights
 - Description of voting rights and any related restrictions, along with an indication of group clauses provided for in the articles of association, and of rules on granting exemptions, particularly in the case of proxies for institutional investors.
 - 2.6.3 Possibilities to change existing capital
@@ -1427,11 +1427,11 @@ Annex 1
 - 2.6.9 Own equity securities [◊][#]
 - Number of own equity securities held by the issuer itself or on its behalf, including own equity securities held by another company in which the issuer holds a majority interest.
 - 2.6.10 Significant shareholders
-- Information in accordance with Articles 120 and 121 FMIA[^39] and the corresponding implementation provisions of the FINMA Financial Market Infrastructure Ordinance of 3 December 2015[^40] (FMIO-FINMA), insofar as they are known to the issuer.
+- Information in accordance with Articles 120 and 121 FinMIA[^41] and the corresponding implementation provisions of the FINMA Financial Market Infrastructure Ordinance of 3 December 2015[^42] (FinMIO-FINMA), insofar as they are known to the issuer.
 - 2.6.11 Cross-shareholdings
 - Cross-shareholdings that exceed 5 percent of the holdings of capital or voting rights on both sides.
 - 2.6.12 Public purchase offers
-- Information on any easing of or exemption from the obligation to make a public purchase offer in accordance with Article 135 FMIA as per the company's articles of association («opting out» and «opting up» clauses), stating the percentage threshold.
+- Information on any easing of or exemption from the obligation to make a public purchase offer in accordance with Article 135 FinMIA as per the company's articles of association («opting out» and «opting up» clauses), stating the percentage threshold.
 - 2.6.13 Dividend entitlement
 - Date on which entitlement to dividends begins. Details of any withholding taxes levied on the dividends, as well as information on whether or not these withholding taxes will be defrayed by the issuer.
 - 2.6.14 Employee participation [◊][#]
@@ -1485,7 +1485,7 @@ Annex 1
 - **3.7** **Securities number, ISIN and trading currency**
   - a. If available: securities identification number such as securities number or ISIN;
   - b. currency/currencies the equity securities are traded in.
-- **3.8** **Information on the offer [∞]**
+- **3.8** **Information on the off****er [∞]**
 - 3.8.1 Nature of the issue
 - Nature of the securities issue; specifically, in the case of firm underwritings, the lead underwriter must be stated. If the firm underwriting applies to only a portion of the issue, the level of the underwriting commitment must be given.
 - 3.8.2 Number, type and par value of securities
@@ -1495,7 +1495,7 @@ Annex 1
   - b. disclosure in accordance with letter a may be made by including the terms in the prospectus or by means of a reference to the documents that contain the terms in question. In the second case, the prospectus must state where these documents can be inspected.
 - 3.8.4 International issue, simultaneous public and private placement
   - a. if applicable, indication that the issue is being placed simultaneously on different domestic and foreign markets, and individual tranches are reserved for one or more markets; information on these reserved tranches;
-  - b. if applicable, information on the respective trading venues if the securities have already been admitted to trading, or an application for their admission to trading has been submitted;
+  - b. if applicable, information on the respective trading venues or DLT trading facilities if the securities have already been admitted to trading, or an application for their admission to trading has been submitted;
   - c. if applicable, information on the nature of the processes involved, as well as the number – if determined –and the characteristics of the securities in question, if securities of the same type are being privately subscribed for or placed simultaneously or almost simultaneously with the issue, or if securities of other types are being issued in view of a public or private placement.
 - 3.8.5 Paying agents
 - If applicable, information on the paying agents.
@@ -1540,7 +1540,7 @@ Relaxations of requirements in accordance with Article 57 are designated as foll
 - b. Relaxations of requirements for issuers in accordance with Article 47 paragraph 2 letter c FinSA: [#];
 - c. Relaxation of requirements for public offer without admission to trading: [×];
 - d. Relaxation of requirements for admission to trading without public offer: [∞];
-- e. Relaxation of requirements for low capitalisation via a trading venue: [±].
+- e. Relaxation of requirements for low capitalisation via a trading venue or DLT trading facility: [±].
 
 - **0.2** **Information on the first page**
   - a. Prospectus of [date] approved by [name of reviewing body] on [date].
@@ -1556,7 +1556,7 @@ Relaxations of requirements in accordance with Article 57 are designated as foll
 - 1.1.4 Company name of the issuer and any guarantors or security providers
 - 1.1.5 Registered office of the issuer and any guarantors or security providers;
 - 1.1.6 Legal form of the issuer and any guarantors or security providers;
-- 1.1.7 Highlighted statement to that effect if the audit company of the issuer or any guarantor or security provider is not supervised by a foreign audit oversight authority recognised by the Federal Council in accordance with Article 8 of the Audit Oversight Act of 16 December 2005[^41] (AOA) and Article 2 of the Disclosure Ordinance FAOA of 23 August 2017[^42] (DO-FAOA) [×];
+- 1.1.7 Highlighted statement to that effect if the audit company of the issuer or any guarantor or security provider is not supervised by a foreign audit oversight authority recognised by the Federal Council in accordance with Article 8 of the Audit Oversight Act of 16 December 2005[^43] (AOA) and Article 2 of the Disclosure Ordinance FAOA of 23 August 2017[^44] (DO-FAOA) [×];
 - 1.1.8 Nature of the debt instruments;
 - 1.1.9 If available, securities identification number such as securities number or ISIN;
 - 1.1.10 For a public offer: key information on the offer;
@@ -1598,10 +1598,10 @@ Relaxations of requirements in accordance with Article 57 are designated as foll
   - c. any other bodies, including the composition of personnel thereof;
   - d. any partners with personal liability in the case of partnerships with limited shares;
   - e. founders, if the company has existed for less than five years.
-- 2.3.2 Auditors or information to the effect that the limited audit will be dispensed with in accordance with Article 727*a* paragraph 2 CO[^43]
+- 2.3.2 Auditors or information to the effect that the limited audit will be dispensed with in accordance with Article 727*a* paragraph 2 CO[^45]
   - a. company name and address of the licensed statutory auditors;
   - b. name of the audit oversight authority responsible for the auditors;
-  - c. highlighted statement if the audit company of the issuer or any guarantor or security provider is not supervised by a foreign audit oversight authority recognised by the Federal Council in accordance with Article 8 AOA and Annex 2 AOO[^44];
+  - c. highlighted statement if the audit company of the issuer or any guarantor or security provider is not supervised by a foreign audit oversight authority recognised by the Federal Council in accordance with Article 8 AOA and Annex 2 AOO[^46];
   - d. if other auditors have been elected for the current financial year, this fact must be stated;
   - e. if the auditors were voted out from office, dismissed, not re-elected or themselves resigned during the period covered by the financial statements published in the prospectus: the attendant reasons must be disclosed.
 - 2.3.3 If the issuer or any guarantor or security provider is a state, a municipality or another public entity, analogous information is to be provided.
@@ -1623,7 +1623,7 @@ Relaxations of requirements in accordance with Article 57 are designated as foll
 - 2.5.1 Capital structure [#]
   - a. indication of the amount of ordinary, authorised and conditional capital as at the balance sheet date for the annual financial statements;
   - b. number, type and par value of the securities, stating the principal characteristics in each case, such as voting rights, dividend entitlement, preferential subscription rights and similar entitlements, and stating the portion of the ordinary capital that is not paid in;
-  - c. if applicable, note that equity securities are admitted to trading on a trading venue.
+  - c. if applicable, note that equity securities are admitted to trading on a trading venue or DLT trading facility.
 - 2.5.2 Outstanding bonds presented in summary form, insofar as this is not misleading [#]
 - Where material, information on outstanding bonds, with a distinction made between bonds secured with physical collateral or in another manner by the issuer or third parties and unsecured bonds, stating the interest rate, maturity and currency.
 - 2.5.3 Own equity securities [#]
@@ -1721,14 +1721,14 @@ Relaxations of requirements in accordance with Article 57 are designated as foll
 - 3.5.2 Underlying instruments
 - *Underlying instruments admitted to trading:*
 -
-  For convertible bonds and exchangeable claims that relate to participation rights that are already admitted to trading on a Swiss or a recognised foreign trading venue:
+  For convertible bonds and exchangeable claims that relate to participation rights that are already admitted to trading on a Swiss trading venue or Swiss DLT trading facility or a recognised foreign trading venue or recognised foreign DLT trading facility:
   - a. company name and domicile of the issuer of the underlying instrument;
   - b. securities identification numbers of the underlying instrument such as securities number or ISIN;
   - c. transferability of the underlying instrument, and any restrictions on tradability, as well as details of the type of instrument (e.g. registered security);
   - d. details of where information on the past performance of the underlying instrument can be obtained;
   - e. details of where the current annual reports relating to the issuers of the underlying instrument may be obtained free of charge for the entire term of the securities.
 - *Underlying instruments not admitted to trading:*
-- For participation rights to which a convertible bond or exchangeable claim relates, which are not admitted to trading on a Swiss or a recognised foreign trading venue and whose admission to trading is not being applied for at the same time: Information which enables the investor to make an assessment of the participation rights.
+- For participation rights to which a convertible bond or exchangeable claim relates, which are not admitted to trading on a Swiss trading venue or Swiss DLT trading facility or a recognised foreign trading venue or recognised foreign DLT trading facility and whose admission to trading is not being applied for at the same time: Information which enables the investor to make an assessment of the participation rights.
 - **3.6** **Warrant bonds**
 - Complete details about the securities and the warrant terms, as well as all stipulated information on the underlying instrument in accordance with the «Derivatives» scheme.
 - **3.7** **Asset-backed securities**
@@ -1766,7 +1766,7 @@ Relaxations of requirements in accordance with Article 57 are designated as foll
 - Issue price of the securities.
 - 3.13.3 International issue, simultaneous public and private placement
   - a. if applicable, indication that the issue is being placed simultaneously on different domestic and foreign markets, and individual tranches are reserved for one or more markets; information on these reserved tranches;
-  - b. if applicable, information on the respective trading venues if the securities have already been admitted to trading, or an application for their admission to trading has been submitted;
+  - b. if applicable, information on the respective trading venues or DLT trading facilities if the securities have already been admitted to trading, or an application for their admission to trading has been submitted;
   - c. if applicable, information on the nature of the processes involved, as well as the number – if determined –and the characteristics of the securities in question, if securities of the same type are being privately subscribed for or placed simultaneously or almost simultaneously with the issue, or if securities of other types are being issued in view of a public or private placement.
 - 3.13.4 Net proceeds
 - Estimated net proceeds from the issue, broken down according to the main types of appropriation.
@@ -1814,7 +1814,7 @@ Annex 3
 - 1.1.4 Company name of the issuer and any guarantors or security providers;
 - 1.1.5 Registered office of the issuer and any guarantors or security providers;
 - 1.1.6 Legal form of the issuer and any guarantors or security providers;
-- 1.1.7 If the audit company of the issuer or any guarantor or security provider is not supervised by a foreign audit oversight authority recognised by the Federal Council in accordance with Article 8 AOA[^45] and Annex 2 AOO[^46], a highlighted statement to that effect[×];
+- 1.1.7 If the audit company of the issuer or any guarantor or security provider is not supervised by a foreign audit oversight authority recognised by the Federal Council in accordance with Article 8 AOA[^47] and Annex 2 AOO[^48], a highlighted statement to that effect[×];
 - 1.1.8 Nature of the securities;
 - 1.1.9 If available, securities identification number such as securities number or ISIN;
 - 1.1.10 For a public offer: key information on the offer;
@@ -1856,7 +1856,7 @@ Annex 3
   - c. any other bodies, including the composition of personnel thereof;
   - d. any partners with personal liability in the case of limited partnerships;
   - e. founders, if the company has existed for less than five years.
-- 2.3.2 Auditors or information to the effect that the limited audit will be dispensed with in accordance with Article 727*a* paragraph 2 CO[^47]
+- 2.3.2 Auditors or information to the effect that the limited audit will be dispensed with in accordance with Article 727*a* paragraph 2 CO[^49]
   - a. name or company name and address of the licensed statutory auditors;
   - b. if other auditors have been elected for the current financial year, this fact must be indicated;
   - [tab] c. If the auditors were voted out of office, dismissed, not re-elected or themselves resigned during the period covered by the financial statements published in the prospectus, the attendant reasons must be disclosed.
@@ -1878,7 +1878,7 @@ Annex 3
 - 2.5.1 Capital structure [#]
   - a. indication of the amount of ordinary, authorised and conditional capital as at the balance sheet date of the annual financial statements;
   - b. number, type and par value of the securities, stating the principal characteristics in each case, such as voting rights, dividend entitlement, preferential subscription rights and similar entitlements, and stating the portion of the ordinary capital that is not paid in;
-  - c. if applicable, note that equity securities are admitted to trading on a trading venue.
+  - c. if applicable, note that equity securities are admitted to trading on a trading venue or a DLT trading facility.
 - 2.5.2 Outstanding bonds presented in summary form, insofar as this is not misleading [#]
 - Where material, information on outstanding bonds, with a distinction made between bonds secured with physical collateral or in another manner by the issuer or third parties and unsecured bonds, stating the interest rate, maturity and currency.
 - 2.5.3 Own equity securities [#]
@@ -1958,7 +1958,7 @@ Annex 3
 - 3.3.1 General information
   - a. general designation of the underlying instruments and, if no description of the underlying instruments is publicly accessible, a brief description of the underlying instruments;
   - b. where available, the ISIN of the underlying instruments; otherwise an alternative unique identifier;
-  - c. if the underlying instruments are traded on a trading venue: the name of the trading venue, otherwise information on where the price-setting mechanism for the underlying instruments is available to the public.
+  - c. if the underlying instruments are traded on a trading venue or DLT trading facility: the name of the trading venue or DLT trading facility, otherwise information on where the price-setting mechanism for the underlying instruments is available to the public.
 - 3.3.2 Additional information for securities on participation rights or claims
   - a. note if a delivery of the underlying is planned and transferability of the underlying instruments is restricted, if applicable;
   - b. information on where the current annual reports for the issuers of the underlying instruments may be obtained free of charge for the term of the securities, provided they are not available on the website of the issuer of the underlying instruments or cannot be obtained via the latter;
@@ -2084,7 +2084,7 @@ Prospectus of [date] approved by [name of reviewing body] on [date].
 - 2.2.8 Date of the articles of association [◊][#];
 - 2.2.9 If available: Designation of the register, date of entry in this register and, if applicable, company or registration number [◊][#];
 - 2.2.10 If applicable, description of the group's operational structure.
-- **2.3** **Information on the board of directors, management, auditors and other bodies of the issuer**
+- **2.3** **Information on the board of directors, management,****auditors and other bodies of the issuer**
 - 2.3.1 Composition of bodies
 -
   Names and business addresses of the following persons:
@@ -2121,10 +2121,10 @@ Prospectus of [date] approved by [name of reviewing body] on [date].
   - b. information on sales restrictions placed on persons in accordance with item 2.3.1;
   - c. if applicable, information to the effect that the reference date for this information is not the date of the prospectus;
   - d. any material changes in the information in question that may have arisen since the reference date.
-- 2.3.7 Auditors or information to the effect that the limited audit will be dispensed with in accordance with Article 727*a* paragraph 2 CO[^48]
+- 2.3.7 Auditors or information to the effect that the limited audit will be dispensed with in accordance with Article 727*a* paragraph 2 CO[^50]
   - a. company name and address of the licensed statutory auditors;
   - b. name of the audit oversight authority responsible for the auditors;
-  - c. highlighted statement to that effect if the audit company of the issuer or any guarantor or security provider is not supervised by a foreign audit oversight authority recognised by the Federal Council in accordance with Article 8 AOA[^49] and Annex 2 AOO[^50] [×];
+  - c. highlighted statement to that effect if the audit company of the issuer or any guarantor or security provider is not supervised by a foreign audit oversight authority recognised by the Federal Council in accordance with Article 8 AOA[^51] and Annex 2 AOO[^52] [×];
   - d. if other auditors have been elected for the current financial year, this fact must be stated;
   - e. if the auditors were voted out of office, dismissed, not re-elected or themselves resigned during the period covered by the financial statements published in the prospectus: the attendant reasons must be disclosed.
 - **2.4** **Business activities and prospects**
@@ -2197,7 +2197,7 @@ Prospectus of [date] approved by [name of reviewing body] on [date].
 - 2.6.1 Capital structure
   - a. amount of ordinary, authorised and conditional capital as at the balance sheet date for the annual financial statements;
   - b. number, type and par value of the securities, stating the principal characteristics in each case, such as dividend entitlement, preferential subscription rights and similar entitlements, and stating the portion of the ordinary capital that is not paid in;
-  - c. if applicable, note that equity securities are admitted to trading on a trading venue.
+  - c. if applicable, note that equity securities are admitted to trading on a trading venue or a DLT trading facility.
 - 2.6.2 Voting rights
 - Description of voting rights and any related restrictions, along with an indication of group clauses provided for in the articles of association, and of rules on granting exemptions, particularly in the case of proxies for institutional investors.
 - 2.6.3 Possibilities to change existing capital
@@ -2222,11 +2222,11 @@ Prospectus of [date] approved by [name of reviewing body] on [date].
 - 2.6.9 Own participation rights [◊][#]
 - Number of own participation rights held by the issuer or on its behalf, including participation rights issued by the issuer and held by another company in which the issuer has a majority interest.
 - 2.6.10 Significant shareholders
-- Information in accordance with Articles 120 and 121 FMIA[^51] and the corresponding implementation provisions of the FMIO-FINMA[^52], insofar as they are known to the issuer.
+- Information in accordance with Articles 120 and 121 FinMIA[^53] and the corresponding implementation provisions of the FinMIO-FINMA[^54], insofar as they are known to the issuer.
 - 2.6.11 Cross-shareholdings
 - Cross-shareholdings that exceed 5 percent of the holdings of capital or voting rights on both sides.
 - 2.6.12 Public purchase offers [×]
-- Information on any easing of or exemption from the obligation to make a public purchase offer in accordance with Articles 135 and 136 FMIA as per the company's articles of association («opting out» and «opting up» clauses), stating the percentage threshold.
+- Information on any easing of or exemption from the obligation to make a public purchase offer in accordance with Articles 135 and 136 FinMIA as per the company's articles of association («opting out» and «opting up» clauses), stating the percentage threshold.
 - 2.6.13 Dividend entitlement
 - Date on which entitlement to dividends begins. Details of any withholding taxes levied on the dividends, as well as information on whether or not these withholding taxes will be defrayed by the issuer.
 - 2.6.14 Employee participation
@@ -2297,7 +2297,7 @@ Prospectus of [date] approved by [name of reviewing body] on [date].
   - b. disclosure in accordance with letter a may be made by including the terms in the prospectus or by means of a reference to the documents that contain the terms in question. In the second case, the prospectus must state where these documents can be inspected.
 - 3.7.4 International issue, simultaneous public and private placement
   - a. if applicable, indication that the issue is being placed simultaneously on different domestic and foreign markets, and individual tranches are reserved for one or more markets; information on these reserved tranches;
-  - b. if applicable, information on the respective trading venues if the securities have already been admitted to trading, or an application for their admission to trading has been submitted;
+  - b. if applicable, information on the respective trading venues or DLT trading facilities if the securities have already been admitted to trading, or an application for their admission to trading has been submitted;
   - c. if applicable, information on the nature of the processes involved, as well as the number – if determined –and the characteristics of the securities in question, if securities of the same type are being privately subscribed for or placed simultaneously or almost simultaneously with the issue, or if securities of other types are being issued in view of a public or private placement.
 - 3.7.5 Paying agents
 - If applicable, information on the paying agents.
@@ -2379,7 +2379,7 @@ Prospectus of [date] approved by [name of reviewing body] on [date].
 - 2.2.10 If available, designation of the register, date of entry in this register and, if applicable, company or registration number [◊][#];
 - 2.2.11 If applicable, description of the group's operational structure [#];
 - 2.2.12 Profile of the typical investor for which the issuer is conceived.
-- **2.3** **Information on the board of directors, management, auditors and ot****her bodies of the issuer**
+- **2.3** **Information on the board of directors, management, auditors and other bodies of the issuer**
 - 2.3.1 Composition of bodies [#]
 -
   Names and business addresses of the following persons:
@@ -2408,10 +2408,10 @@ Prospectus of [date] approved by [name of reviewing body] on [date].
   - b. information on sales restrictions placed on persons in accordance with item 2.3.1;
   - c. if applicable, information to the effect that the reference date for this information is not the date of the prospectus;
   - d. any material changes in the information in question that may have arisen since the reference date.
-- 2.3.6 Auditors or information to the effect that the limited audit will be dispensed with in accordance with Article 727*a* paragraph 2 CO[^53]
+- 2.3.6 Auditors or information to the effect that the limited audit will be dispensed with in accordance with Article 727*a* paragraph 2 CO[^55]
   - a. name or company name and address of the licensed statutory auditors;
   - b. name of the audit oversight authority responsible for the auditors;
-  - c. highlighted statement to that effect if the audit company of the issuer or any guarantor or security provider is not supervised by a foreign audit oversight authority recognised by the Federal Council in accordance with Article 8 AOA[^54] and Annex 2 AOO[^55] [×];
+  - c. highlighted statement to that effect if the audit company of the issuer or any guarantor or security provider is not supervised by a foreign audit oversight authority recognised by the Federal Council in accordance with Article 8 AOA[^56] and Annex 2 AOO[^57] [×];
   - d. if other auditors have been elected for the current financial year, this fact must be stated;
   - e. if the auditors were voted out of office, dismissed, not re-elected or themselves resigned during the period covered by the financial statements published in the prospectus: the attendant reasons must be disclosed.
 - 2.3.7 Management of the issuer
@@ -2467,7 +2467,7 @@ Prospectus of [date] approved by [name of reviewing body] on [date].
 - 2.7.1 Capital structure
   - a. indication of the amount of ordinary, authorised and conditional capital as at the balance sheet date for the last annual financial statements;
   - b. number, type and par value of the securities, stating the principal characteristics in each case such as dividend entitlement, preferential subscription rights and similar entitlements, and stating the portion of the ordinary capital that is not paid in;
-  - c. if applicable, note that equity securities are admitted to trading on a trading venue.
+  - c. if applicable, note that equity securities are admitted to trading on a trading venue or a DLT trading facility.
 - 2.7.2 Voting rights
 - Description of voting rights and any related restrictions, along with an indication of group clauses provided for in the articles of association, and of rules on granting exemptions, particularly in the case of proxies for institutional investors.
 - 2.7.3 Possibilities to change existing capital
@@ -2492,11 +2492,11 @@ Prospectus of [date] approved by [name of reviewing body] on [date].
 - 2.7.9 Own participation rights [◊][#]
 - Number of own participation rights held by the issuer or on its behalf, including participation rights issued by the issuer and held by another company in which the issuer has a majority interest.
 - 2.7.10 Significant shareholders
-- Information in accordance with Articles 120 and 121 FMIA[^56] and the corresponding implementation provisions of the FMIO-FINMA[^57], insofar as they are known to the issuer.
+- Information in accordance with Articles 120 and 121 FinMIA[^58] and the corresponding implementation provisions of the FinMIO-FINMA[^59], insofar as they are known to the issuer.
 - 2.7.11 Cross-shareholdings
 - Cross-shareholdings that exceed 5 percent of the holdings of capital or voting rights on both sides.
 - 2.7.12 Public purchase offers [×]
-- Information on any easing of or exemption from the obligation to make a public purchase offer in accordance with Articles 135 and 136 FMIA as per the company's articles of association («opting out» and «opting up» clauses), stating the percentage threshold.
+- Information on any easing of or exemption from the obligation to make a public purchase offer in accordance with Articles 135 and 136 FinMIA as per the company's articles of association («opting out» and «opting up» clauses), stating the percentage threshold.
 - 2.7.13 Dividend entitlement
 - Date on which entitlement to dividends begins. Details of any withholding taxes levied on the dividends, as well as information on whether or not these withholding taxes will be defrayed by the issuer.
 - 2.7.14 Employee participation
@@ -2581,7 +2581,7 @@ Prospectus of [date] approved by [name of reviewing body] on [date].
   - b. disclosure in accordance with letter a is made by including the terms in the prospectus or by means of a reference to the documents that contain the terms in question. In the second case, the prospectus must state where these documents can be inspected.
 - 3.7.4 International issue, simultaneous public and private placement
   - a. if applicable, indication that the issue is being placed simultaneously on different domestic and foreign markets, and individual tranches are reserved for one or more markets; information on these reserved tranches;
-  - b. if applicable, information on the respective trading venues if the securities have already been admitted to trading, or an application for their admission to trading has been submitted;
+  - b. if applicable, information on the respective trading venues or DLT trading facilities if the securities have already been admitted to trading, or an application for their admission to trading has been submitted;
   - c. if applicable, information on the nature of the processes involved, as well as the number – if determined – and the characteristics of the securities in question, if securities of the same type are being privately subscribed for or placed simultaneously or almost simultaneously with the issue, or if securities of other types are being issued in view of a public or private placement.
 - 3.7.5 Paying agents
 - If applicable, information on the paying agents.
@@ -2619,7 +2619,7 @@ Annex 6
 ## 1 Information on the collective investment scheme
 
 - 1.1 date of establishment and indication of the country in which the collective investment scheme was established;
-- 1.2 in the case of collective investment schemes with a defined term: the duration (Art. 43 of the Collective Investment Schemes Act of 23 June 2006[^58] [CISA]);
+- 1.2 in the case of collective investment schemes with a defined term: the duration (Art. 43 of the Collective Investment Schemes Act of 23 June 2006[^60] [CISA]);
 - 1.3 information on the relevant tax provisions, including the deductions of withholding tax for the collective investment scheme;
 - 1.4 accounting year;
 - 1.5 name of the audit company;
@@ -2630,7 +2630,7 @@ Annex 6
 - 1.10 description of the investment objectives, investment policy, permitted investments, investment techniques applied, investment restrictions and other rules applicable to risk management;
 - 1.11 information about the rules applicable to calculation of the net asset value;
 - 1.12 information about compensation, costs and fees
-  - a. information about the calculation and amount of the compensation payable at the expense of the collective investment scheme to the fund management company, custodian bank, asset manager of collective investment schemes and financial service providers pursuant to Article 37 of the Collective Investment Schemes Ordinance of 22 November 2006[^59] (CISO),
+  - a. information about the calculation and amount of the compensation payable at the expense of the collective investment scheme to the fund management company, custodian bank, asset manager of collective investment schemes and financial service providers pursuant to Article 37 of the Collective Investment Schemes Ordinance of 22 November 2006[^61] (CISO),
   - b. information about incidental costs and the coefficient of the total expense ratio (TER),
   - c. if applicable, information about retrocessions and other financial benefits,
   - d. information on the calculation and amount of compensation charged to the investors pursuant to Article 38 CISO,
@@ -2732,7 +2732,7 @@ Annex 9
 
 | Key information document |
 |---|
-| Purpose The present key information document provides you<sup>[^60]</sup> with essential information on this financial instrument (the «product»). It does not constitute advertising material. This information is required by law in order to help you to understand the nature of this product and the risk, costs and possible gains and losses associated with it, and to compare it with other products. |
+| Purpose The present key information document provides you<sup>[^62]</sup> with essential information on this financial instrument (the «product»). It does not constitute advertising material. This information is required by law in order to help you to understand the nature of this product and the risk, costs and possible gains and losses associated with it, and to compare it with other products. |
 | Product **Name of the product**: *[Name given to the product by the producer, and, if applicable, the International Securities Identification Number or the unique product identifier for the financial instrument.]* **Name of the producer**: *[Company name and registered office the producer.]* **Name of the issuer**: *[**Where the issuer and the producer are not identical**: company name and registered office of the issuer.]* **Name of the guarantor**: *[Where the guarantor and the producer are not identical: company name and registered office of the guarantor.]* **Supervisory authority:***[Indication of whether the producer, the issuer and the guarantor are subject to prudential supervision or not and, if so, details of the supervisory authority**.]* **Product approval/authorisation:** *[Information on any statutory duty to obtain approval or authorisation.]* **Website and telephone number of the issuer.** **Production date of the key information document**: *[Date of production or, where the key information document has been subsequently revised, date of the most recent revision of the key information document.]* |
 | ***Warning:*** *«You are about to acquire a product that is not simple and can be difficult to understand.»* |
 | What kind of product is it? *[Information in accordance with item 3.]* |
@@ -2936,7 +2936,7 @@ d. an explanation of the consequences of terminating the investment early, inclu
 
 ### 6.3 Tradability
 
-- Information on tradability contains in particular information on the listing on a trading venue or any market making for the product.
+- Information on tradability contains in particular information on the listing on a trading venue or DLT trading facility or any market making for the product.
 - [tab]
 
 Annex 10
@@ -2945,7 +2945,7 @@ Annex 10
 
 # Documents pursuant to foreign legislation which are equivalent to the key information document
 
-- 1. Key information documents pursuant to Regulation (EU) No 1286/2014[^61] and Delegated Regulation (EU) No. 2017/653[^62]
+- 1. Key information documents pursuant to Regulation (EU) No 1286/2014[^63] and Delegated Regulation (EU) No. 2017/653[^64]
 - 2. ....
 - 3. ....
 - 4. ....
@@ -2957,7 +2957,7 @@ Annex 11
 
 # Amendment of Other Legislative Instruments
 
-...[^63]
+...[^65]
 
 [^1]: SR 950.1
 [^2]: SR 952.0
@@ -2966,59 +2966,61 @@ Annex 11
 [^5]: SR 311.0
 [^6]: SR 172.041.1
 [^7]: SR 958.1
-[^8]: SR 956.122
-[^9]: SR 172.041.1
-[^10]: SR 958.1
-[^11]: SR 955.0
-[^12]: SR 954.1
-[^13]: AS 1997 68
-[^14]: SR 951.31
-[^15]: AS 2013 585
-[^16]: AS 2013 585
+[^8]: Amended by No I 4 of the O of 18 June on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Aug. 2021 (AS 2021 400).
+[^9]: Term in accordance with No I 4 of the O of 18 June on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Aug. 2021 (AS 2021 400). This amendment has been made throughout the text.
+[^10]: SR 956.122
+[^11]: SR 172.041.1
+[^12]: SR 958.1
+[^13]: SR 955.0
+[^14]: SR 954.1
+[^15]: AS 1997 68
+[^16]: SR 951.31
 [^17]: AS 2013 585
-[^18]: SR 956.1
+[^18]: AS 2013 585
 [^19]: AS 2013 585
-[^20]: AS 2013 585
-[^21]: AS 1997 68
-[^22]: SR 951.31
-[^23]: AS 2013 585
-[^24]: AS 2013 585
+[^20]: SR 956.1
+[^21]: AS 2013 585
+[^22]: AS 2013 585
+[^23]: AS 1997 68
+[^24]: SR 951.31
 [^25]: AS 2013 585
-[^26]: RS 956.1
+[^26]: AS 2013 585
 [^27]: AS 2013 585
-[^28]: SR 220
-[^29]: AS 2007 4791
-[^30]: AS 27 317
-[^31]: SR 951.311
-[^32]: AS 2013 607
-[^33]: AS 2011 3177
-[^34]: SR 951.31
-[^35]: AS 2013 585
-[^36]: SR 220
-[^37]: SR 221.302
-[^38]: SR 221.302.3
-[^39]: SR 958.1
-[^40]: SR 958.111
-[^41]: SR 221.302
-[^42]: SR 221.302.34
-[^43]: SR 220
-[^44]: SR 221.302.3
-[^45]: SR 221.302
+[^28]: RS 956.1
+[^29]: AS 2013 585
+[^30]: SR 220
+[^31]: AS 2007 4791
+[^32]: AS 27 317
+[^33]: SR 951.311
+[^34]: AS 2013 607
+[^35]: AS 2011 3177
+[^36]: SR 951.31
+[^37]: AS 2013 585
+[^38]: SR 220
+[^39]: SR 221.302
+[^40]: SR 221.302.3
+[^41]: SR 958.1
+[^42]: SR 958.111
+[^43]: SR 221.302
+[^44]: SR 221.302.34
+[^45]: SR 220
 [^46]: SR 221.302.3
-[^47]: SR 220
-[^48]: SR 220
-[^49]: SR 221.302
-[^50]: SR 221.302.3
-[^51]: SR 958.1
-[^52]: SR 958.111
-[^53]: SR 220
-[^54]: SR 221.302
-[^55]: SR 221.302.3
-[^56]: SR 958.1
-[^57]: SR 958.111
-[^58]: SR 951.31
-[^59]: SR 951.311
-[^60]: Alternatively, the terms «investor» or «retail client» may be used in the entire key information document.
-[^61]: Regulation (EU) No 1286/2014 of the European Parliament and of the Council on key information documents for packaged retail and insurance-based investment products (PRIIPs), OJ L 352/1 of 9.12.2014.
-[^62]: Commission Delegated Regulation (EU) No. 2017/653 supplementing Regulation (EU) No 1286/2014 of the European Parliament and of the Council on key information documents for packaged retail and insurance-based investment products (PRIIPs) by laying down regulatory technical standards with regard to the presentation, content, review and revision of key information documents and the conditions for fulfilling the requirement to provide such documents, OJ L 100/1 of 12.04.2017
-[^63]: The amendments may be consulted under AS 2019 4459.
+[^47]: SR 221.302
+[^48]: SR 221.302.3
+[^49]: SR 220
+[^50]: SR 220
+[^51]: SR 221.302
+[^52]: SR 221.302.3
+[^53]: SR 958.1
+[^54]: SR 958.111
+[^55]: SR 220
+[^56]: SR 221.302
+[^57]: SR 221.302.3
+[^58]: SR 958.1
+[^59]: SR 958.111
+[^60]: SR 951.31
+[^61]: SR 951.311
+[^62]: Alternatively, the terms «investor» or «retail client» may be used in the entire key information document.
+[^63]: Regulation (EU) No 1286/2014 of the European Parliament and of the Council on key information documents for packaged retail and insurance-based investment products (PRIIPs), OJ L 352/1 of 9.12.2014.
+[^64]: Commission Delegated Regulation (EU) No. 2017/653 supplementing Regulation (EU) No 1286/2014 of the European Parliament and of the Council on key information documents for packaged retail and insurance-based investment products (PRIIPs) by laying down regulatory technical standards with regard to the presentation, content, review and revision of key information documents and the conditions for fulfilling the requirement to provide such documents, OJ L 100/1 of 12.04.2017
+[^65]: The amendments may be consulted under AS 2019 4459.
