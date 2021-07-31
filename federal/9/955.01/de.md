@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/791"
 title: "Verordnung vom 11. November 2015 über die Bekämpfung der Geldwäscherei und der Terrorismusfinanzierung (Geldwäschereiverordnung, GwV)"
 short: "GwV"
 lang: "de"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/791/20200101/de/xml/fedlex-data-admin-ch-eli-cc-2015-791-20200101-de-xml-1.xml"
+version: "2021-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/791/20210801/de/xml/fedlex-data-admin-ch-eli-cc-2015-791-20210801-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Bekämpfung der Geldwäscherei <br>und der Terrorismusf
 
 (Geldwäschereiverordnung, GwV)
 
-vom 11. November 2015 (Stand am 1. Januar 2020)
+vom 11. November 2015 (Stand am 1. August 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -88,8 +88,17 @@ Nicht als Kreditgeschäft nach Artikel 2 Absatz 3 Buchstabe a GwG gelten insbeso
 Eine Dienstleistung für den Zahlungsverkehr nach Artikel 2 Absatz 3 Buchstabe b GwG liegt insbesondere vor, wenn der Finanzintermediär:
 
 - a. im Auftrag seiner Vertragspartei liquide Finanzwerte an eine Drittperson überweist und dabei diese Werte physisch in Besitz nimmt, sie sich auf einem eigenen Konto gutschreiben lässt oder die Überweisung der Werte im Namen und Auftrag der Vertragspartei anordnet;
-- b. nicht in Bargeld bestehende Zahlungsmittel ausgibt oder verwaltet und seine Vertragspartei damit an Dritte Zahlungen leistet;
-- c. das Geld- oder Wertübertragungsgeschäft durchführt.
+- b. hilft, virtuelle Währungen an eine Drittperson zu übertragen, sofern er mit der Vertragspartei eine dauernde Geschäftsbeziehung unterhält oder sofern er für die Vertragspartei Verfügungsmacht über virtuelle Währungen ausübt, und er die Dienstleistung nicht ausschliesslich gegenüber angemessen beaufsichtigten Finanzintermediären erbringt;
+- c. nicht in Bargeld bestehende Zahlungsmittel ausgibt oder verwaltet und seine Vertragspartei damit an Dritte Zahlungen leistet;
+- d. das Geld- oder Wertübertragungsgeschäft durchführt.[^3]
+
+<sup>1bis</sup>
+
+Als nicht in Bargeld bestehende Zahlungsmittel gelten insbesondere:
+
+- a. Kreditkarten;
+- b. Reisechecks;
+- c. virtuelle Währungen, die tatsächlich oder nach der Absicht des Organisators oder Herausgebers als Zahlungsmittel für den Erwerb von Waren oder Dienstleistungen eingesetzt werden oder der Geld- und Wertübertragung dienen.[^4]
 
 <sup>2</sup> Als Geld- oder Wertübertragungsgeschäft gilt der Transfer von Vermögenswerten durch Entgegennahme von Bargeld, Edelmetallen, virtuellen Währungen, Schecks oder sonstigen Zahlungsmitteln und:
 
@@ -109,7 +118,7 @@ Als Handelstätigkeit im Sinne von Artikel 2 Absatz 3 Buchstabe c GwG gilt:
 - d. der ausserbörsliche Handel mit Rohwaren auf fremde Rechnung, sofern die Rohwaren einen derart hohen Standardisierungsgrad aufweisen, dass sie jederzeit liquidiert werden können;
 - e. der Handel auf eigene Rechnung mit Bankedelmetallen.
 
-<sup>2</sup> Der Handel mit Effekten gilt nur als Handelstätigkeit, wenn es dafür nach dem Finanzinstitutsgesetz vom 15. Juni 2018[^3] (FINIG) eine Bewilligung braucht.[^4]
+<sup>2</sup> Der Handel mit Effekten gilt nur als Handelstätigkeit, wenn es dafür nach dem Finanzinstitutsgesetz vom 15. Juni 2018[^5] (FINIG) eine Bewilligung braucht.[^6]
 
 <sup>3</sup> Der akzessorische Geldwechsel gilt nicht als Handelstätigkeit.
 
@@ -117,7 +126,7 @@ Als Handelstätigkeit im Sinne von Artikel 2 Absatz 3 Buchstabe c GwG gilt:
 
 <sup>1</sup>
 
-Als Tätigkeiten im Sinne von Artikel 2 Absatz 3 Buchstaben f und g GwG gelten folgende Tätigkeiten, sofern sie auf fremde Rechnung ausgeübt werden:[^5]
+Als Tätigkeiten im Sinne von Artikel 2 Absatz 3 Buchstaben f und g GwG gelten folgende Tätigkeiten, sofern sie auf fremde Rechnung ausgeübt werden:[^7]
 
 - a. die Verwaltung von Effekten und Finanzinstrumenten;
 - b. die Ausführung von Anlageaufträgen;
@@ -159,7 +168,7 @@ Als nahestehende Personen gelten:
 - b. Verwandte bis zum dritten Grad der Seitenlinie;
 - c. Ehegatten und eingetragene Partnerinnen und Partner;
 - d. Miterbinnen und -erben bis zum Abschluss der Erbteilung;
-- e. Nacherbinnen und -erben und Nachvermächtnisnehmerinnen und -nehmer nach Artikel 488 des Zivilgesetzbuches[^6];
+- e. Nacherbinnen und -erben und Nachvermächtnisnehmerinnen und -nehmer nach Artikel 488 des Zivilgesetzbuches[^8];
 - f. Personen, die mit einem Finanzintermediär in einer auf Dauer angelegten Lebensgemeinschaft leben.
 
 ###### Art. 8 Kreditgeschäft
@@ -218,7 +227,7 @@ Als Händlerinnen und Händler nach Artikel 2 Absatz 1 Buchstabe b GwG gelten au
 
 ###### Art. 15 Güter
 
-Als Güter gelten bewegliche körperliche Sachen, die Gegenstand eines Fahrniskaufs nach Artikel 187 des Obligationenrechts[^7] sein können, oder Grundstücke, die Gegenstand eines Grundstückkaufs nach Artikel 216 des Obligationenrechts sein können.
+Als Güter gelten bewegliche körperliche Sachen, die Gegenstand eines Fahrniskaufs nach Artikel 187 des Obligationenrechts[^9] sein können, oder Grundstücke, die Gegenstand eines Grundstückkaufs nach Artikel 216 des Obligationenrechts sein können.
 
 ###### Art. 16 Beizug Dritter
 
@@ -307,7 +316,7 @@ Anhaltspunkte für Geldwäscherei liegen namentlich vor, wenn:
 
 <sup>2</sup> Die Meldung ist auch zu erstatten, wenn die Händlerin oder der Händler die strafbare Handlung, aus der die Barzahlungsmittel stammen, keinem bestimmten Straftatbestand zuordnen kann.
 
-<sup>3</sup> Die Übermittlung der Meldungen richtet sich nach Artikel 3*a* Absätze 1, 2 und 3 der Verordnung vom 25. August 2004[^8] über die Meldestelle für Geldwäscherei.[^9]
+<sup>3</sup> Die Übermittlung der Meldungen richtet sich nach Artikel 3*a* Absätze 1, 2 und 3 der Verordnung vom 25. August 2004[^10] über die Meldestelle für Geldwäscherei.[^11]
 
 ###### Art. 21 Dokumentation
 
@@ -331,9 +340,9 @@ In das Formular oder Dokument eingetragen werden:
 
 <sup>1</sup> Die Pflicht der Händlerin oder des Händlers nach Artikel 15 GwG, eine Revisionsstelle zu beauftragen, besteht unabhängig von der Pflicht, die Jahres- und gegebenenfalls die Konzernrechnung prüfen zu lassen.
 
-<sup>2</sup> Verfügt die Händlerin oder der Händler über keine Revisionsstelle, so beauftragt das oberste Leitungs- oder Verwaltungsorgan Revisorinnen oder Revisoren nach Artikel 5 oder ein Revisionsunternehmen nach Artikel 6 des Revisionsaufsichtsgesetzes vom 16. Dezember 2005[^10] (RAG) mit der Prüfung.
+<sup>2</sup> Verfügt die Händlerin oder der Händler über keine Revisionsstelle, so beauftragt das oberste Leitungs- oder Verwaltungsorgan Revisorinnen oder Revisoren nach Artikel 5 oder ein Revisionsunternehmen nach Artikel 6 des Revisionsaufsichtsgesetzes vom 16. Dezember 2005[^12] (RAG) mit der Prüfung.
 
-# 3a. Kapitel:[^11] Selbstregulierungsorganisationen
+# 3a. Kapitel:[^13] Selbstregulierungsorganisationen
 
 ###### Art. 22a Zulassung von Prüfgesellschaften
 
@@ -343,11 +352,11 @@ Eine Prüfgesellschaft ist ausreichend organisiert, wenn sie:
 
 - a. über mindestens zwei leitende Prüferinnen oder leitende Prüfer verfügt, die für den Bereich des GwG zugelassen sind;
 - b. spätestens drei Jahre nach Zulassungserteilung über mindestens zwei Prüfmandate im Bereich des GwG verfügt;
-- c. die Vorschriften zur Dokumentation und Aufbewahrung der Unterlagen nach Artikel 730*c* des Obligationenrechts (OR)[^12] unabhängig von ihrer Rechtsform einhält.
+- c. die Vorschriften zur Dokumentation und Aufbewahrung der Unterlagen nach Artikel 730*c* des Obligationenrechts (OR)[^14] unabhängig von ihrer Rechtsform einhält.
 
 <sup>2</sup>
 
-Nicht vereinbar mit der Zulassung als Prüfgesellschaft für Prüfungen nach Artikel 24*a* GwG ist die Ausübung einer Tätigkeit, für die es nach den Finanzmarktgesetzen nach Artikel 1 Absatz 1 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007[^13] eine Bewilligung braucht, durch folgende Personen:
+Nicht vereinbar mit der Zulassung als Prüfgesellschaft für Prüfungen nach Artikel 24*a* GwG ist die Ausübung einer Tätigkeit, für die es nach den Finanzmarktgesetzen nach Artikel 1 Absatz 1 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007[^15] eine Bewilligung braucht, durch folgende Personen:
 
 - a. Gesellschaften, die mit der Prüfgesellschaft unter einheitlicher Leitung stehen;
 - b. natürliche Personen, die direkt oder indirekt mit mindestens 10 Prozent des Kapitals oder der Stimmen an einer Gesellschaft nach Buchstabe a beteiligt sind oder deren Geschäftstätigkeit auf andere Weise massgebend beeinflussen können;
@@ -372,15 +381,15 @@ Eine leitende Prüferin oder ein leitender Prüfer verfügt nach der Zulassung w
 - a. 100 Prüfstunden im Bereich des GwG in den jeweils letzten vier Jahren;
 - b. vier Stunden Weiterbildung pro Jahr im Bereich des GwG.
 
-<sup>3</sup> Die für die Prüfung in einem Aufsichtsbereich nach Artikel 11*a*Absatz 1 Buchstaben a–c der Revisionsaufsichtsverordnung vom 22. August 2007[^14] oder nach Artikel 62 FINIG[^15] erteilte Zulassung ermächtigt auch zur Prüfung im Bereich des GwG.
+<sup>3</sup> Die für die Prüfung in einem Aufsichtsbereich nach Artikel 11*a*Absatz 1 Buchstaben a–c der Revisionsaufsichtsverordnung vom 22. August 2007[^16] oder nach Artikel 62 FINIG[^17] erteilte Zulassung ermächtigt auch zur Prüfung im Bereich des GwG.
 
 ###### Art. 22c Zulassung zur Prüfung von Anwältinnen und Anwälten sowie von Notarinnen und Notaren im GwG-Bereich
 
 <sup>1</sup> Eine leitende Prüferin oder ein leitender Prüfer verfügt über die einschlägigen GwG-Kenntnisse, die entsprechende Praxis und die erforderliche Weiterbildung (Art. 18 Abs. 4 Bst. c GwG), wenn sie oder er die Voraussetzungen nach Artikel 22*b* erfüllt.
 
-<sup>2</sup> Eine zur Prüfung von Anwältinnen und Anwälten sowie von Notarinnen und Notaren nach dem GwG zugelassene natürliche Person darf selbstständig prüfen, ohne als zugelassenes Einzelunternehmen im Handelsregister eingetragen zu sein und ohne als Revisorin oder Revisor nach Artikel 5 RAG[^16] zugelassen zu sein.
+<sup>2</sup> Eine zur Prüfung von Anwältinnen und Anwälten sowie von Notarinnen und Notaren nach dem GwG zugelassene natürliche Person darf selbstständig prüfen, ohne als zugelassenes Einzelunternehmen im Handelsregister eingetragen zu sein und ohne als Revisorin oder Revisor nach Artikel 5 RAG[^18] zugelassen zu sein.
 
-<sup>3</sup> Eine zur Prüfung von Anwältinnen und Anwälten sowie von Notarinnen und Notaren nach dem GwG zugelassene Person ist vom zu prüfenden Mitglied unabhängig, wenn sie die Vorgaben nach Artikel 11 RAG und Artikel 728 OR[^17] einhält.
+<sup>3</sup> Eine zur Prüfung von Anwältinnen und Anwälten sowie von Notarinnen und Notaren nach dem GwG zugelassene Person ist vom zu prüfenden Mitglied unabhängig, wenn sie die Vorgaben nach Artikel 11 RAG und Artikel 728 OR[^19] einhält.
 
 ###### Art. 22d Weiterbildung
 
@@ -396,7 +405,7 @@ Weiterbildungen nach den Artikeln 22*b* und 22*c*, einschliesslich solcher unter
 
 <sup>3</sup> Selbststudium gilt nicht als Weiterbildung.
 
-# 4. Kapitel: Übergangs- und Schlussbestimmungen[^18]
+# 4. Kapitel: Übergangs- und Schlussbestimmungen[^20]
 
 ###### Art. 23 Aufhebung und Änderung bisherigen Rechts
 
@@ -406,7 +415,7 @@ Die Aufhebung und die Änderung anderer Erlasse werden in Anhang 2 geregelt.
 
 Diese Verordnung tritt am 1. Januar 2016 in Kraft.
 
-# Übergangsbestimmung zur Änderung vom 6. November 2019[^19]
+# Übergangsbestimmung zur Änderung vom 6. November 2019[^21]
 
 Schliesst sich ein Finanzintermediär, der bis zum Inkrafttreten des Gesetzes der FINMA direkt unterstellt ist, einer Selbstregulierungsorganisation nach Artikel 24 GwG an, so erstattet er der Selbstregulierungsorganisation einen Bericht über die Konformität seiner Geschäftstätigkeit mit den Vorschriften des GwG.
 
@@ -475,32 +484,34 @@ Anhang 2
 
 I
 
-Die Verordnung vom 18. November 2009[^20] über die berufsmässige Ausübung der Finanzintermediation wird aufgehoben.
+Die Verordnung vom 18. November 2009[^22] über die berufsmässige Ausübung der Finanzintermediation wird aufgehoben.
 
 II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^21]
+...[^23]
 
 [^1]: SR 955.0
 [^2]: Eingefügt durch Anhang 1 Ziff. II 12 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
-[^3]: SR 954.1
-[^4]: Fassung gemäss Anhang 1 Ziff. II 12 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
-[^5]: Fassung gemäss Anhang 1 Ziff. II 12 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
-[^6]: SR 210
-[^7]: SR 220
-[^8]: SR 955.23
-[^9]: Fassung gemäss Ziff. III der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4701).
-[^10]: SR 221.302
-[^11]: Eingefügt durch Anhang 1 Ziff. II 12 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
-[^12]: SR 220
-[^13]: SR 956.1
-[^14]: SR 221.302.3
-[^15]: SR 954.1
-[^16]: SR 221.302
-[^17]: SR 220
-[^18]: Fassung gemäss Anhang 1 Ziff. II 12 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
-[^19]: AS 2019 4633
-[^20]: [AS 2009 6403]
-[^21]: Die Änderungen können unter AS 2015 4819 konsultiert werden.
+[^3]: Fassung gemäss Ziff. I 8 der V vom 18. Juni 2021 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 400).
+[^4]: Eingefügt durch Ziff. I 8 der V vom 18. Juni 2021 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 400).
+[^5]: SR 954.1
+[^6]: Fassung gemäss Anhang 1 Ziff. II 12 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
+[^7]: Fassung gemäss Anhang 1 Ziff. II 12 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
+[^8]: SR 210
+[^9]: SR 220
+[^10]: SR 955.23
+[^11]: Fassung gemäss Ziff. III der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4701).
+[^12]: SR 221.302
+[^13]: Eingefügt durch Anhang 1 Ziff. II 12 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
+[^14]: SR 220
+[^15]: SR 956.1
+[^16]: SR 221.302.3
+[^17]: SR 954.1
+[^18]: SR 221.302
+[^19]: SR 220
+[^20]: Fassung gemäss Anhang 1 Ziff. II 12 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
+[^21]: AS 2019 4633
+[^22]: [AS 2009 6403]
+[^23]: Die Änderungen können unter AS 2015 4819 konsultiert werden.

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/791"
 title: "Ordinanza dell' 11 novembre 2015 relativa alla lotta contro il riciclaggio di denaro e il finanziamento del terrorismo (Ordinanza sul riciclaggio di denaro, ORD)"
 short: "ORD"
 lang: "it"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/791/20200101/it/xml/fedlex-data-admin-ch-eli-cc-2015-791-20200101-it-xml-1.xml"
+version: "2021-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/791/20210801/it/xml/fedlex-data-admin-ch-eli-cc-2015-791-20210801-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>relativa alla lotta contro il riciclaggio di denaro e<br>il finanzi
 
 (Ordinanza sul riciclaggio di denaro, ORD)
 
-dell’11 novembre 2015 (Stato 1° gennaio 2020) (Stato 1° gennaio 2020)
+dell’11 novembre 2015 (Stato 1° agosto 2021)
 
 Il Consiglio federale svizzero,
 
@@ -88,8 +88,17 @@ Non sono considerate operazioni di credito ai sensi dell’articolo 2 capoverso 
 Si è in presenza di un servizio nel campo delle operazioni di pagamento ai sensi dell’articolo 2 capoverso 3 lettera b LRD in particolare se l’intermediario finanziario:
 
 - a. trasferisce valori finanziari liquidi a un terzo su mandato della controparte e in tale contesto prende possesso fisicamente di tali valori, li fa accreditare su un conto proprio oppure ne ordina il trasferimento in nome e su mandato della controparte;
-- b. emette o amministra mezzi di pagamento che non consistono in denaro contante, utilizzati dalla controparte per effettuare pagamenti a terzi;
-- c. effettua operazioni di trasferimento di denaro o di valori.
+- b. contribuisce al trasferimento di valute virtuali a un terzo, purché mantenga una relazione d’affari continua con la controparte o eserciti la facoltà di disporre di valute virtuali, e non fornisce il servizio esclusivamente a intermediari finanziari adeguatamente sottoposti a vigilanza;
+- c. emette o amministra mezzi di pagamento che non consistono in denaro contante, utilizzati dalla controparte per effettuare pagamenti a terzi;
+- d. effettua operazioni di trasferimento di denaro o di valori.[^3]
+
+<sup>1bis</sup>
+
+Sono considerati mezzi di pagamento che non consistono in denaro in particolare:
+
+- a. carte di credito;
+- b. assegni di viaggio;
+- c. valute virtuali impiegate a tutti gli effetti o nelle intenzioni dell’organizzatore o dell’emittente come mezzo di pagamento per l’acquisto di beni o servizi oppure per il trasferimento di denaro e di valori.[^4]
 
 <sup>2</sup>
 
@@ -110,7 +119,7 @@ Si considera attività commerciale ai sensi dell’articolo 2 capoverso 3 letter
 - d. il commercio fuori borsa per conto di terzi di materie prime, se le materie prime presentano un grado di standardizzazione talmente elevato da poter essere liquidate in ogni momento;
 - e. il commercio per conto proprio di metalli preziosi bancari.
 
-<sup>2</sup> Il commercio di valori mobiliari è considerato attività commerciale unicamente se richiede un’autorizzazione secondo la legge del 15 giugno 2018[^3] sugli istituti finanziari (LIsFi).[^4]
+<sup>2</sup> Il commercio di valori mobiliari è considerato attività commerciale unicamente se richiede un’autorizzazione secondo la legge del 15 giugno 2018[^5] sugli istituti finanziari (LIsFi).[^6]
 
 <sup>3</sup> L’attività di cambio esercitata a titolo accessorio non costituisce un’attività commerciale.
 
@@ -118,7 +127,7 @@ Si considera attività commerciale ai sensi dell’articolo 2 capoverso 3 letter
 
 <sup>1</sup>
 
-Per quanto siano esercitate per conto di terzi, sono parimenti considerate attività ai sensi dell’articolo 2 capoverso 3 lettere f e g LRD:[^5]
+Per quanto siano esercitate per conto di terzi, sono parimenti considerate attività ai sensi dell’articolo 2 capoverso 3 lettere f e g LRD:[^7]
 
 - a. la gestione di valori mobiliari e di strumenti finanziari;
 - b. l’esecuzione di mandati di investimento;
@@ -161,7 +170,7 @@ Sono considerate persone prossime:
 - b. i parenti fino al terzo grado in linea collaterale;
 - c. i coniugi e i partner registrati;
 - d. i coeredi fino alla chiusura della divisione successoria;
-- e. gli eredi sostituiti e i legatari sostituiti ai sensi dell’articolo 488 del Codice civile[^6];
+- e. gli eredi sostituiti e i legatari sostituiti ai sensi dell’articolo 488 del Codice civile[^8];
 - f. le persone che convivono con l’intermediario finanziario in una comunione di vita durevole.
 
 ###### Art. 8 Operazioni di credito
@@ -220,7 +229,7 @@ Sono considerate commercianti ai sensi dell’articolo 2 capoverso 1 lettera b L
 
 ###### Art. 15 Beni
 
-Sono considerati beni le cose mobili corporee che possono essere oggetto di una vendita di cose mobili ai sensi dell’articolo 187 del Codice delle obbligazioni[^7], o i fondi che possono essere oggetto di un contratto di vendita ai sensi dell’articolo 216 del Codice delle obbligazioni.
+Sono considerati beni le cose mobili corporee che possono essere oggetto di una vendita di cose mobili ai sensi dell’articolo 187 del Codice delle obbligazioni[^9], o i fondi che possono essere oggetto di un contratto di vendita ai sensi dell’articolo 216 del Codice delle obbligazioni.
 
 ###### Art. 16 Ricorso a terzi
 
@@ -310,7 +319,7 @@ Sussistono indizi di riciclaggio di denaro specialmente se:
 
 <sup>2</sup> La comunicazione va effettuata anche se il commerciante non è in grado di associare a una fattispecie penale determinata il reato dal quale deriva il denaro contante utilizzato quale mezzo di pagamento.
 
-<sup>3</sup> La trasmissione delle comunicazioni è retta dall’articolo 3*a* capoversi 1, 2 e 3 dell’ordinanza del 25 agosto 2004[^8] sull’Ufficio di comunicazione in materia di riciclaggio di denaro.[^9]
+<sup>3</sup> La trasmissione delle comunicazioni è retta dall’articolo 3*a* capoversi 1, 2 e 3 dell’ordinanza del 25 agosto 2004[^10] sull’Ufficio di comunicazione in materia di riciclaggio di denaro.[^11]
 
 ###### Art. 21 Documentazione
 
@@ -334,9 +343,9 @@ Nel modulo o documento vengono riportati:
 
 <sup>1</sup> L’obbligo ai sensi dell’articolo 15 LRD, secondo cui il commerciante deve incaricare della verifica un ufficio di revisione, sussiste indipendentemente dall’obbligo di sottoporre a revisione il conto annuale ed eventualmente il conto di gruppo.
 
-<sup>2</sup> Se il commerciante non dispone di un ufficio di revisione, l’organo superiore di direzione o di amministrazione affida l’incarico di eseguire la verifica a revisori ai sensi dell’articolo 5 o a un’impresa di revisione ai sensi dell’articolo 6 della legge del 16 dicembre 2005[^10] sui revisori (LSR).
+<sup>2</sup> Se il commerciante non dispone di un ufficio di revisione, l’organo superiore di direzione o di amministrazione affida l’incarico di eseguire la verifica a revisori ai sensi dell’articolo 5 o a un’impresa di revisione ai sensi dell’articolo 6 della legge del 16 dicembre 2005[^12] sui revisori (LSR).
 
-# Capitolo 3a:[^11] Organismi di autodisciplina
+# Capitolo 3a:[^13] Organismi di autodisciplina
 
 ###### Art. 22a Abilitazione delle società di audit
 
@@ -346,11 +355,11 @@ Una società di audit è sufficientemente organizzata se:
 
 - a. dispone di almeno due auditor responsabili abilitati per l’ambito della LRD;
 - b. al più tardi tre anni dopo il rilascio dell’abilitazione dispone di almeno due mandati di verifica nell’ambito della LRD;
-- c. a prescindere dalla sua forma giuridica, rispetta le disposizioni riguardanti la documentazione e la conservazione dei documenti secondo l’articolo 730*c* del Codice delle obbligazioni (CO)[^12].
+- c. a prescindere dalla sua forma giuridica, rispetta le disposizioni riguardanti la documentazione e la conservazione dei documenti secondo l’articolo 730*c* del Codice delle obbligazioni (CO)[^14].
 
 <sup>2</sup>
 
-L’attività che necessita di un’autorizzazione secondo le leggi sui mercati finanziari di cui all’articolo 1 capoverso 1 della legge del 22 giugno 2007[^13] sulla vigilanza dei mercati finanziari non è compatibile con l’abilitazione quale società di audit per eseguire verifiche ai sensi dell’articolo 24*a* LRD se la stessa è esercitata dalle seguenti persone:
+L’attività che necessita di un’autorizzazione secondo le leggi sui mercati finanziari di cui all’articolo 1 capoverso 1 della legge del 22 giugno 2007[^15] sulla vigilanza dei mercati finanziari non è compatibile con l’abilitazione quale società di audit per eseguire verifiche ai sensi dell’articolo 24*a* LRD se la stessa è esercitata dalle seguenti persone:
 
 - a. le società poste sotto una direzione unica con la società di audit;
 - b. le persone fisiche che partecipano in modo diretto o indiretto a una società di cui alla lettera a almeno con il 10 per cento del capitale o dei diritti di voto o che possono influenzare in un altro modo determinante la sua attività;
@@ -375,15 +384,15 @@ Dopo l’abilitazione, l’auditor responsabile continua a disporre delle conosc
 - a. 100 ore di verifica nell’ambito della LRD, negli ultimi quattro anni;
 - b. quattro ore di perfezionamento all’anno nell’ambito della LRD.
 
-<sup>3</sup> L’abilitazione rilasciata per eseguire verifiche in un ambito di vigilanza ai sensi dell’articolo 11*a* capoverso 1 lettere a–c dell’ordinanza del 22 agosto 2007[^14] sui revisori o dell’articolo 62 LIsFi[^15] autorizza anche ad eseguire verifiche nell’ambito della LRD.
+<sup>3</sup> L’abilitazione rilasciata per eseguire verifiche in un ambito di vigilanza ai sensi dell’articolo 11*a* capoverso 1 lettere a–c dell’ordinanza del 22 agosto 2007[^16] sui revisori o dell’articolo 62 LIsFi[^17] autorizza anche ad eseguire verifiche nell’ambito della LRD.
 
 ###### Art. 22c Abilitazione alla verifica di avvocati e notai nell’ambito della LRD
 
 <sup>1</sup> Un auditor responsabile dispone delle pertinenti conoscenze della LRD, della relativa esperienza e della formazione continua richiesta (art. 18 cpv. 4 lett. c LRD) se soddisfa le condizioni di cui all’articolo 22*b*.
 
-<sup>2</sup> Le persone fisiche abilitate alla verifica di avvocati e notai ai sensi della LRD possono svolgere i controlli a titolo indipendente senza essere iscritte nel registro di commercio quale impresa individuale abilitata e senza essere abilitate a esercitare la funzione di revisore secondo l’articolo 5 LSR [^16].
+<sup>2</sup> Le persone fisiche abilitate alla verifica di avvocati e notai ai sensi della LRD possono svolgere i controlli a titolo indipendente senza essere iscritte nel registro di commercio quale impresa individuale abilitata e senza essere abilitate a esercitare la funzione di revisore secondo l’articolo 5 LSR [^18].
 
-<sup>3</sup> Le persone abilitate alla verifica di avvocati e notai ai sensi della LRD sono considerate indipendenti dal membro oggetto della verifica se osservano le prescrizioni di cui agli articoli 11 LSR e 728 CO[^17].
+<sup>3</sup> Le persone abilitate alla verifica di avvocati e notai ai sensi della LRD sono considerate indipendenti dal membro oggetto della verifica se osservano le prescrizioni di cui agli articoli 11 LSR e 728 CO[^19].
 
 ###### Art. 22d Perfezionamento
 
@@ -399,7 +408,7 @@ I corsi di perfezionamento ai sensi degli articoli 22*b*e 22*c*, compresi i cors
 
 <sup>3</sup> Lo studio autodidattico non è considerato perfezionamento.
 
-# Capitolo 4: Disposizioni transitorie e finali[^18]
+# Capitolo 4: Disposizioni transitorie e finali[^20]
 
 ###### Art. 23 Abrogazione e modifica di altri atti normativi
 
@@ -409,7 +418,7 @@ L’abrogazione e la modifica di altri atti normativi sono disciplinate nell’a
 
 La presente ordinanza entra in vigore il 1° gennaio 2016.
 
-# Disposizione transitoria della modifica del 6 novembre 2019[^19]
+# Disposizione transitoria della modifica del 6 novembre 2019[^21]
 
 Se un intermediario finanziario direttamente sottoposto alla FINMA prima dell’entrata in vigore della legge si affilia a un organismo di autodisciplina ai sensi dell’articolo 24 LRD, presenta all’organismo di autodisciplina un rapporto sulla conformità della sua attività alle disposizioni della LRD.
 
@@ -478,32 +487,34 @@ Allegato 2
 
 I
 
-L’ordinanza del 18 novembre 2009[^20] concernente l’esercizio a titolo professionale dell’attività di intermediazione finanziaria è abrogata.
+L’ordinanza del 18 novembre 2009[^22] concernente l’esercizio a titolo professionale dell’attività di intermediazione finanziaria è abrogata.
 
 II
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^21]
+...[^23]
 
 [^1]: RS 955.0
 [^2]: Introdotta dall’all. 1 n. II 12 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
-[^3]: RS 954.1
-[^4]: Nuovo testo giusta l’all. 1 n. II 12 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
-[^5]: Nuovo testo giusta l’all. 1 n. II 12 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
-[^6]: RS 210
-[^7]: RS 220
-[^8]: RS 955.23
-[^9]: Nuovo testo giusta il n. III dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4701).
-[^10]: RS 221.302
-[^11]: Introdotto dall’all. 1 n. II 12 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
-[^12]: RS 220
-[^13]: RS 956.1
-[^14]: RS 221.302.3
-[^15]: RS 954.1
-[^16]: RS 221.302
-[^17]: RS 220
-[^18]: Nuovo testo giusta l’all. 1 n. II 12 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
-[^19]: RU 2019 4633
-[^20]: [RU 2009 6403]
-[^21]: Le mod. possono essere consultate alla RU 2015 4819.
+[^3]: Nuovo testo giusta il n. I 8 dell’O del 18 giu. 2021 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 400).
+[^4]: Introdotto dal n. I 8 dell’O del 18 giu. 2021 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 400).
+[^5]: RS 954.1
+[^6]: Nuovo testo giusta l’all. 1 n. II 12 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
+[^7]: Nuovo testo giusta l’all. 1 n. II 12 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
+[^8]: RS 210
+[^9]: RS 220
+[^10]: RS 955.23
+[^11]: Nuovo testo giusta il n. III dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4701).
+[^12]: RS 221.302
+[^13]: Introdotto dall’all. 1 n. II 12 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
+[^14]: RS 220
+[^15]: RS 956.1
+[^16]: RS 221.302.3
+[^17]: RS 954.1
+[^18]: RS 221.302
+[^19]: RS 220
+[^20]: Nuovo testo giusta l’all. 1 n. II 12 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
+[^21]: RU 2019 4633
+[^22]: [RU 2009 6403]
+[^23]: Le mod. possono essere consultate alla RU 2015 4819.
