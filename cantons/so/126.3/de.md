@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "126.3"
 title: "Gesamtarbeitsvertrag"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/206820/de"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/207801/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15653"
 format: "pdf"
 ---
 
 126.3
 Gesamtarbeitsvertrag (GAV)
-vom 25. Oktober 2004 (Stand 1. Januar 2021)
+vom 25. Oktober 2004 (Stand 1. August 2021)
 
 zwischen dem Kanton Solothurn
 vertreten durch den Regierungsrat
@@ -6475,23 +6475,34 @@ Arbeitslehrerinnenpatent
 
 3
 
-Lehrbeauftragte
+Lehrbeauftragte3)
 
+)
 )
 )
 
 1
 2
+3
 
-Hochschuldiplom oder kantonales Kindergärtne- 15
-rinnendiplom
-Hochschulstudium ohne Abschluss oder Studie- 12
-rende
+Kantonales Kindergärtnerinnendiplom
+
+17
+
+Hochschulstudium
+
+15
+
+Hochschulstudium ohne Abschluss
+oder Studierende
 Berufsausbildung oder Maturität
+
+12
 9
 
 EDK Rechtssammlung 4.2.2.2.
 EDK Rechtssammlung 4.2.2.3.
+§ 384 Absatz 3 Abschnitt «Lehrbeauftragte» Fassung vom 5. Juli 2021.
 
 119
 
@@ -7903,8 +7914,6 @@ und mehr gilt als ein ganzes Dienstjahr.
 Der Lohnanspruch der Lehrpersonen für das erste Schulhalbjahr beginnt
 am 1. August und endigt am folgenden 31. Januar, jener für das zweite
 Schulhalbjahr beginnt am 1. Februar und endigt am 31. Juli.
-2. Zusatzlektionen
-§ 486. Grundsatz
 
 )
 
@@ -7915,14 +7924,15 @@ Schulhalbjahr beginnt am 1. Februar und endigt am 31. Juli.
 147
 
 126.3
+2. Zusatzlektionen
+§ 486. Grundsatz
+1
 Als Zusatzlektionen gelten Lektionen, welche eine Lehrperson zusätzlich
 zu einem Vollpensum unterrichtet. An verschiedenen Schulen erteilte Pensen werden für die Berechnung des Vollpensums addiert.
 2
 Zusatzlektionen werden nach Möglichkeit im nächsten Schulhalbjahr
 oder im folgenden Schuljahr kompensiert. Sofern eine Kompensation nicht
 möglich ist, werden die Zusatzlektionen entschädigt.
-1
-
 § 487.1) Entschädigung für Zusatzlektionen
 Die Entschädigung für Lektionen, die das Vollpensum übersteigen, entspricht dem Ansatz der Einzellektion des individuellen Lohnes.
 § 488. Beschränkung der Zusatzlektionen
@@ -8277,4 +8287,5 @@ Bst. d);
 - 13. August 2019 am 1. September 2019;
 - 24. September 2019 am 1. Oktober 2019;
 - 28. April 2020 am 1. Mai 2020;
-- 15. Dezember 2020 am 1. Januar 2021.
+- 15. Dezember 2020 am 1. Januar 2021;
+- 5. Juli 2021 am 1. August 2021.
