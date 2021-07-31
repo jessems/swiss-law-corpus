@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "815.123"
 title: "Verordnung über Massnahmen zur Bekämpfung der Covid-19-Epidemie"
 lang: "fr"
-version: "2021-06-26"
-source: "https://www.lexfind.ch/tolv/207616/fr"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/207998/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32749"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur les mesures destinées à lutter contre l’épidémie de COVID-19
 (O COVID-19)
-du 04.11.2020 (état au 26.06.2021)
+du 04.11.2020 (état au 01.08.2021)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 31, alinéa 1, 33, 40, alinéas 1 et 2, 58 et 59 de la loi fédérale du
@@ -116,7 +116,7 @@ l'institution ou de l'établissement, puis immédiatement détruites.
 Art. 3c *
 Sécurité de l'information et protection des données
 1
-La protection des donnée est régie par la loi du 19 février 1986 sur la protec tion des données (LCPD)1).
+La protection des données est régie par la loi du 19 février 1986 sur la protection des données (LCPD)1).
 2
 
 La Direction de la santé, des affaires sociales et de l'intégration est responsable de la sécurité de la base de données et de la légalité du traitement des
@@ -373,11 +373,10 @@ Prescription de mesures supplémentaires
 1
 Sont compétents pour préparer et prescrire des mesures supplémentaires au
 titre de l’article 23 de l'ordonnance COVID-19 situation particulière: *
-a
+a*
 b
 
-l'Office du médecin cantonal si ces mesures doivent être ordonnées immédiatement afin de contenir l’épidémie et si elles sont de portée locale et
-limitées dans le temps;
+l'Office de la santé (ODS) si ces mesures doivent être ordonnées immédiatement afin de contenir l’épidémie et si elles sont de portée locale et limitées dans le temps;
 le Conseil-exécutif dans tous les autres cas, sur proposition de la Direction de la santé, des affaires sociales et de l’intégration.
 
 Art. 20
@@ -386,11 +385,11 @@ Capacités sanitaires dans les hôpitaux et les cliniques
 Les compétences pour la prescription de mesures destinées à garantir des
 capacités suffisantes dans les hôpitaux et les cliniques pour les personnes atteintes de COVID-19 ainsi que pour d’autres examens et traitements urgents
 selon l’article 25, alinéas 1 et 2 de l’ordonnance 3 COVID-19 sont les suivantes:
-a
+a*
 
 b
 
-L’Office des hôpitaux peut obliger certains hôpitaux et certaines cliniques
+L’ODS peut obliger certains hôpitaux et certaines cliniques
 1. à mettre à disposition leurs capacités dans le domaine hospitalier ou
 à les libérer sur demande, et
 2. à limiter ou suspendre les examens et traitements non urgents.
@@ -1317,6 +1316,8 @@ Décision
 24.06.2021
 24.06.2021
 24.06.2021
+30.06.2021
+30.06.2021
 
 16
 Entrée en vigueur
@@ -1353,6 +1354,8 @@ Entrée en vigueur
 26.06.2021
 26.06.2021
 26.06.2021
+01.08.2021
+01.08.2021
 
 Elément
 
@@ -1393,6 +1396,8 @@ Art. 24a
 Art. 28 al. 2c
 Art. 28 al. 2d
 Art. 28 al. 2e
+Art. 19 al. 1, a
+Art. 20 al. 1, a
 
 introduit
 abrogé
@@ -1427,6 +1432,8 @@ abrogé
 modifié
 abrogé
 introduit
+modifié
+modifié
 
 21-054
 21-054
@@ -1461,6 +1468,8 @@ introduit
 21-054
 21-054
 21-054
+21-057
+21-057
 
 17
 
@@ -1964,6 +1973,8 @@ Art. 18 al. 1
 Art. 18 al. 2
 Art. 18 al. 2
 Art. 19 al. 1
+Art. 19 al. 1, a
+Art. 20 al. 1, a
 Art. 20a
 Art. 20a
 Art. 20b
@@ -1974,8 +1985,6 @@ Art. 20c1
 Art. 20c1 al. 1
 Art. 20c1 al. 2
 Art. 20c2
-Art. 20d
-Art. 20d
 
 20.01.2021
 28.04.2021
@@ -2009,6 +2018,8 @@ Art. 20d
 18.12.2020
 20.01.2021
 24.06.2021
+30.06.2021
+30.06.2021
 10.12.2020
 24.06.2021
 10.12.2020
@@ -2019,8 +2030,6 @@ Art. 20d
 24.06.2021
 24.06.2021
 27.05.2021
-03.02.2021
-16.04.2021
 
 Entrée en vigueur
 21.01.2021
@@ -2055,6 +2064,8 @@ Entrée en vigueur
 19.12.2020
 21.01.2021
 26.06.2021
+01.08.2021
+01.08.2021
 11.12.2020
 26.06.2021
 11.12.2020
@@ -2065,8 +2076,6 @@ Entrée en vigueur
 26.06.2021
 26.06.2021
 28.05.2021
-10.02.2021
-19.04.2021
 
 Modification
 
@@ -2104,6 +2113,8 @@ modifié
 introduit
 abrogé
 modifié
+modifié
+modifié
 introduit
 abrogé
 introduit
@@ -2114,8 +2125,6 @@ introduit
 modifié
 modifié
 introduit
-introduit
-titre modifié
 
 21-004
 21-035
@@ -2149,6 +2158,8 @@ titre modifié
 20-138
 21-004
 21-054
+21-057
+21-057
 20-134
 21-054
 20-134
@@ -2159,8 +2170,6 @@ titre modifié
 21-054
 21-054
 21-047
-21-010
-21-034
 
 815.123
 
@@ -2170,6 +2179,8 @@ Elément
 
 Décision
 
+Art. 20d
+Art. 20d
 Art. 20d al. 2
 Art. 20d1
 Art. 22 al. 1
@@ -2204,6 +2215,8 @@ Art. 28 al. 3a
 Titre T1
 Art. T1-1
 
+03.02.2021
+16.04.2021
 16.04.2021
 24.06.2021
 10.12.2020
@@ -2239,6 +2252,8 @@ Art. T1-1
 28.04.2021
 
 Entrée en vigueur
+10.02.2021
+19.04.2021
 19.04.2021
 26.06.2021
 11.12.2020
@@ -2278,6 +2293,8 @@ Modification
 Référence ROB
 
 introduit
+titre modifié
+introduit
 introduit
 modifié
 modifié
@@ -2311,6 +2328,8 @@ abrogé
 introduit
 introduit
 
+21-010
+21-034
 21-034
 21-054
 20-134
