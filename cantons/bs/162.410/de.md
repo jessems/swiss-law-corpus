@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "162.410"
 title: "Verordnung betreffend Ferien und Urlaub der Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt"
 lang: "de"
-version: "2021-07-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/162.410/versions/5290/show_as_json"
+version: "2021-08-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/162.410/versions/5294/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4337"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung betreffend Ferien und Urlaub der Mitarbeiterinnen und Mitarbeiter des
 
 (Ferien- und Urlaubsverordnung, FUV)
 
-Vom 6. Juli 2004 (Stand 1. Juli 2021)
+Vom 6. Juli 2004 (Stand 1. August 2021)
 
 Der Regierungsrat des Kantons Basel-Stadt
 
@@ -126,6 +126,16 @@ beschliesst:
 <sup>2</sup> Diese Regelung gilt für Auszubildende, die sich in einer Berufslehre, einer Vor- und Anlehre sowie einem Praktikum von mindestens einem Jahr Dauer befinden.
 
 <sup>3</sup> Die Lohnzahlung erfolgt unter Verrechnung allfälliger Lohnersatzzahlungen Dritter.
+
+###### § 15c \* Bezahlter Urlaub für Lernende
+
+<sup>1</sup> Lernende, die eine Berufslehre absolvieren und über einen Ferienanspruch von fünf Wochen verfügen, haben Anspruch auf fünf Tage bezahlten Urlaub pro Lehrjahr (sogenannte Flex-Tage).
+
+<sup>2</sup> Die Flex-Tage stehen den Lernenden zur flexiblen Nutzung zur Verfügung. Sie dienen insbesondere der Prüfungsvorbereitung, der individuellen Entwicklung oder der Erholung.
+
+<sup>3</sup> Der Bezug des Urlaubs ist von der oder dem Vorgesetzten unter besonderer Beachtung der Wünsche der Lernenden sowie unter Berücksichtigung der betrieblichen Bedürfnisse zu bewilligen.
+
+<sup>4</sup> Wird der Urlaub innert einem Lehrjahr nicht bezogen, verfällt der Anspruch auf dessen Ende.
 
 ###### § 16 Bezahlter Urlaub für die Ausübung eines öffentlichen Amtes
 
@@ -276,6 +286,7 @@ KB 10.07.2004
 | 22.12.2015 | 01.01.2016 | § 20 Abs. 5 | geändert | KB 30.12.2015 |
 | 15.12.2020 | 01.01.2021 | Erlasstitel | geändert | KB 19.12.2020 |
 | 15.12.2020 | 01.01.2021 | § 18 Abs. 1, lit. 4. | geändert | KB 19.12.2020 |
+| 22.06.2021 | 01.08.2021 | § 15c | eingefügt | KB 26.06.2021 |
 | 22.06.2021 | 01.07.2021 | § 18<sup>bis</sup> | eingefügt | KB 26.06.2021 |
 
 # Änderungstabelle - Nach Artikel
@@ -288,6 +299,7 @@ KB 10.07.2004
 | § 15 | 11.12.2007 | 01.01.2008 | totalrevidiert | - |
 | § 15a | 02.09.2008 | 01.01.2008 | eingefügt | - |
 | § 15b | 26.01.2010 | 01.01.2010 | eingefügt | - |
+| § 15c | 22.06.2021 | 01.08.2021 | eingefügt | KB 26.06.2021 |
 | § 18 Abs. 1, lit. 1. | 11.07.2006 | 10.12.2006 | geändert | - |
 | § 18 Abs. 1, lit. 2. | 11.07.2006 | 10.12.2006 | geändert | - |
 | § 18 Abs. 1, lit. 3. | 14.01.2014 | 01.01.2014 | geändert | - |
