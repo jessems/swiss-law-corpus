@@ -4,22 +4,22 @@ sr: "412.106.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/445"
 title: "Verordnung des EHB-Rates vom 22. Juni 2010 über die Bildungsangebote und Abschlüsse an der EHB und über die Zulassung zu den Bildungsangeboten (EHB-Studienverordnung)"
 lang: "de"
-version: "2019-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/445/20190801/de/xml/fedlex-data-admin-ch-eli-cc-2010-445-20190801-de-xml-1.xml"
+version: "2021-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/445/20210801/de/xml/fedlex-data-admin-ch-eli-cc-2010-445-20210801-de-xml-1.xml"
 format: "akn"
 ---
 
 412.106.12
 
-Verordnung des EHB-Rates <br>über die Bildungsangebote und Abschlüsse <br>am Eidgenössischen Hochschulinstitut für Berufsbildung
+Verordnung des EHB-Rates <br>über die Bildungsangebote und Abschlüsse an der Eidgenössischen Hochschule für Berufsbildung und über die Zulassung zu den Bildungsangeboten
 
 (EHB-Studienverordnung)**<sup>[^1]</sup>**
 
-vom 22. Juni 2010 (Stand am 1. August 2019)
+vom 22. Juni 2010 (Stand am 1. August 2021)
 
-Der Rat des Eidgenössischen Hochschulinstituts für Berufsbildung (EHB-Rat),
+Der Rat der Eidgenössischen Hochschule für Berufsbildung (EHB-Rat),
 
-gestützt auf die Artikel 8 und 9 der EHB-Verordnung vom 14. September 2005[^2],
+gestützt auf die Artikel 6 Absatz 3 und 7 Absatz 6 des EHB-Gesetzes <br>vom 25. September 2020[^2],
 
 verordnet:*[^3]*
 
@@ -27,82 +27,77 @@ verordnet:*[^3]*
 
 ###### Art. 1 Ausbildungen
 
-Das Eidgenössische Hochschulinstitut für Berufsbildung (EHB) bietet folgende Ausbildungen an:
+Die Eidgenössische Hochschule für Berufsbildung (EHB) bietet folgende Ausbildungen an:[^4]
 
-- a. Zertifikatsstudiengänge für Berufsbildnerinnen und Berufsbildner in überbetrieblichen Kursen und vergleichbaren dritten Lernorten sowie in Lehrwerkstätten und in anderen für die Bildung in beruflicher Praxis anerkannten Institutionen (Art. 45 Bst. c der Berufsbildungsverordnung vom 19. November 2003[^4], BBV);
+- a. Zertifikatsstudiengänge für Berufsbildnerinnen und Berufsbildner in überbetrieblichen Kursen und vergleichbaren dritten Lernorten sowie in Lehrwerkstätten und in anderen für die Bildung in beruflicher Praxis anerkannten Institutionen (Art. 45 Bst. c der Berufsbildungsverordnung vom 19. November 2003[^5], BBV);
 - b. Diplom- und Zertifikatsstudiengänge für Berufsfachschullehrerinnen und Berufsfachschullehrer für den berufskundlichen Unterricht (Art. 46 Abs. 2 Bst. b BBV);
 - c. Diplomstudiengänge für Berufsfachschullehrerinnen und Berufsfachschullehrer für den allgemeinbildenden Unterricht (Art. 46 Abs. 3 Bst. a und c BBV);
-- c<sup>bis</sup>.[^5] Diplomstudiengang für Lehrerinnen und Lehrer der Berufsmaturitätsschulen (Art. 46 Abs. 3 Bst. c BBV);
+- c<sup>bis</sup>.[^6] Diplomstudiengang für Lehrerinnen und Lehrer der Berufsmaturitätsschulen (Art. 46 Abs. 3 Bst. c BBV);
 - d. Zertifikatsstudiengänge für Lehrerinnen und Lehrer mit gymnasialer Lehrbefähigung (Art. 46 Abs. 3 Bst. b BBV);
-- e. Diplom- und Zertifikatsstudiengänge für Lehrerinnen und Lehrer der höheren Fachschulen (Art. 13 Abs. 1 Bst. b der V des WBF[^6] vom 11. März 2005[^7] über Mindestvorschriften für die Anerkennung von Bildungsgängen und Nachdiplomstudien der höheren Fachschulen);
-- f.[^8] Bachelorstudiengang (BSc) in Berufsbildung;
-- g.[^9] und Masterstudiengang (MSc) in Berufsbildung (Art. 7 EHB-Verordnung).
+- e. Diplom- und Zertifikatsstudiengänge für Lehrerinnen und Lehrer der höheren Fachschulen (Art. 13 Abs. 1 Bst. b der V des WBF[^7] vom 11. März 2005[^8] über Mindestvorschriften für die Anerkennung von Bildungsgängen und Nachdiplomstudien der höheren Fachschulen);
+- d<sup>bis</sup>.[^9] Zertifikatsstudiengänge für Lehrerinnen und Lehrer für den Sportunterricht in der beruflichen Grundbildung (Art. 46 Abs. 3 Bst. a und b BBV);
+- f.[^10] Bachelorstudiengang (BSc) in Berufsbildung;
+- g.[^11] Masterstudiengang (MSc) in Berufsbildung.
 
 ###### Art. 2 Weiterbildungen
 
-- [tab] Das EHB bietet folgende Weiterbildungen an:
+Die EHB bietet folgende Weiterbildungen an:[^12]
+
 - a. Weiterbildungslehrgänge mit Weiterbildungszertifikat (Certificate of Advanced Studies CAS), Weiterbildungsdiplom (Diploma of Advanced Studies DAS) oder Weiterbildungsmasterdiplom (Master of Advanced Studies MAS);
 - b. Weiterbildungslehrgänge im Bereich Ausbildung der Ausbildenden, namentlich solche, die zum Zertifikat des Schweizerischen Verbandes für Weiterbildung (SVEB-Zertifikat) oder zum Eidgenössischen Fachausweis Ausbilderin/Ausbilder führen;
-- c. Weiterbildungsmodule mit Vergabe von Kreditpunkten nach den Bologna-Richtlinien vom 4. Dezember 2003[^10] (ECTS-Kreditpunkten) als eigenständige Weiterbildungsangebote, die an die Weiterbildungslehrgänge nach den Buchstaben a und b angerechnet werden können;
-- d. Kurse für Expertinnen und Experten in Qualifikationsverfahren mit Testat (Art. 50 BBV[^11]);
+- c.[^13] Weiterbildungsmodule mit Vergabe von Kreditpunkten nach dem European Credit Transfer System (ECTS-Kreditpunkte) als eigenständige Weiterbildungsangebote, die an die Weiterbildungslehrgänge nach den Buchstaben a und b angerechnet werden können;
+- d. Kurse für Expertinnen und Experten in Qualifikationsverfahren mit Testat (Art. 50 BBV[^14]);
 - e. Weiterbildungskurse mit Testat;
-- f. Weiterbildungsangebote im Auftrag Dritter (Art. 5 EHB-Verordnung).
+- f.[^15] Weiterbildungsangebote im Auftrag Dritter.
 
 ###### Art. 3 Unterzeichnung der Abschlussdokumente
 
-<sup>1</sup> Die Bachelordiplome, die Masterdiplome und die übrigen Diplome werden von der Präsidentin oder dem Präsidenten des EHB-Rates sowie von der Direktorin oder dem Direktor des EHB unterzeichnet.[^12]
+<sup>1</sup> Die Bachelordiplome, die Masterdiplome und die übrigen Diplome werden von der Präsidentin oder dem Präsidenten des EHB-Rates sowie von der Direktorin oder dem Direktor der EHB[^16] unterzeichnet.[^17]
 
-<sup>2</sup> Die Direktorin oder der Direktor des EHB regelt die Unterzeichnung der Zertifikate und der Testate.
+<sup>2</sup> Die Direktorin oder der Direktor der EHB regelt die Unterzeichnung der Zertifikate und der Testate.
 
 ###### Art. 4 Titel
 
 <sup>1</sup>
 
-Wer sich erfolgreich qualifiziert, ist berechtigt, folgende Titel zu tragen:
+Wer sich erfolgreich qualifiziert, ist berechtigt, den der Qualifizierung entsprechenden Titel zu tragen:
 
-- a. «dipl. Berufsfachschullehrerin» oder «dipl. Berufsfachschullehrer» (Art. 6 Abs. 2 Bst. a EHB-Verordnung) nach bestandenem Qualifikationsverfahren des Diplomstudiengangs für Lehrpersonen für den berufskundlichen Unterricht an Berufsfachschulen sowie des Diplomstudiengangs für den allgemeinbildenden Unterricht;
-- b. «dipl. Lehrerin der Höheren Fachschule» oder «dipl. Lehrer der Höheren Fachschule» (Art. 6 Abs. 2 Bst. b EHB-Verordnung) nach bestandenem Qualifikationsverfahren des Diplomstudiengangs Berufskundlicher Unterricht an höheren Fachschulen;
-- b<sup>bis</sup>.[^13] «Bachelor of Science in Berufsbildung» nach bestandenem Qualifikationsverfahren des Bachelorstudiengangs;
-- c. «Master of Science in Berufsbildung» (Art. 7 Abs. 2 EHB-Verordnung) nach bestandenem Qualifikationsverfahren des Masterstudiengangs.
+- a. «dipl. Berufsfachschullehrerin» oder «dipl. Berufsfachschullehrer» nach bestandenem Qualifikationsverfahren des Diplomstudiengangs für Lehrpersonen für den berufskundlichen Unterricht an Berufsfachschulen sowie des Diplomstudiengangs für den allgemeinbildenden Unterricht;
+- b. «dipl. Lehrerin für den Berufsmaturitätsunterricht an Berufsfachschulen» oder «dipl. Lehrer für den Berufsmaturitätsunterricht an Berufsfachschulen» nach bestandenem Qualifikationsverfahren des Diplomstudiengangs für Lehrpersonen an Berufsmaturitätsschulen;
+- c. «dipl. Lehrerin der höheren Fachschule» oder «dipl. Lehrer der höheren Fachschule» nach bestandenem Qualifikationsverfahren des Diplomstudiengangs für Lehrpersonen für den berufskundlichen Unterricht an höheren Fachschulen;
+- d. «Bachelor of Science in Berufsbildung» nach bestandenem Qualifikationsverfahren des Bachelorstudiengangs;
+- e. «Master of Science in Berufsbildung» nach bestandenem Qualifikationsverfahren des Masterstudiengangs.[^18]
 
-<sup>2</sup> Für Bachelor, Master- und übrige Diplomabschlüsse wird ein «Diploma Supplement», für Zertifikatsabschlüsse ein «Certificate Supplement» ausgestellt.[^14]
+<sup>2</sup> Für Bachelor, Master- und übrige Diplomabschlüsse wird ein «Diploma Supplement», für Zertifikatsabschlüsse ein «Certificate Supplement» ausgestellt.[^19]
 
 ###### Art. 5 Qualitätssicherung
 
-Die Direktorin oder der Direktor des EHB sorgt für eine systematische und periodische Evaluation der durchgeführten Module aller Bildungsangebote anhand einer standardisierten Methode. Die Ergebnisse fliessen in die Weiterentwicklung der Angebote ein.
+Die Direktorin oder der Direktor der EHB sorgt für eine systematische und periodische Evaluation der durchgeführten Module aller Bildungsangebote anhand einer standardisierten Methode. Die Ergebnisse fliessen in die Weiterentwicklung der Angebote ein.
 
 # 2. Abschnitt: Zulassung, Studiendauer und Anzahl Kreditpunkte
 
-###### Art. 6 Zulassungsbedingungen
+###### Art. 6 Zulassungsvoraussetzungen[^20]
 
-<sup>1</sup>
-
-Als Zulassungsbedingungen gelten:
-
-- a.
-  für die Ausbildungsstudiengänge nach Artikel 1 Buchstaben a–e: die Qualifikationsanforderungen, die aufgeführt sind in den entsprechenden Bestimmungen:
-  - 1. der BBV[^15], und
-  - 2. der Verordnung des WBF vom 11. März 2005[^16] über Mindestvorschriften für die Anerkennung von Bildungsgängen und Nachdiplomstudien der höheren Fachschulen;
-- b.[^17] für den Bachelorstudiengang BSc und für den Masterstudiengang MSc: die Bestimmungen der jeweiligen Studienpläne nach Artikel 12.
+<sup>1</sup> ...[^21]
 
 <sup>2</sup> Für die Zulassung zu den Diplomstudiengängen für hauptberufliche Berufsfachschullehrerinnen und Berufsfachschullehrer sowie für hauptberufliche Lehrerinnen und Lehrer der höheren Fachschulen ist zusätzlich ein Maturitätsabschluss (Berufs-, Fach- oder gymnasiale Maturität) oder ein Nachweis einer gleichwertigen Qualifikation, allenfalls ergänzt durch eine Nachqualifikation, erforderlich.
 
-<sup>3</sup> …[^18]
+<sup>3</sup> ...[^22]
 
-<sup>4</sup> Der EHB-Rat setzt für die Ausbildungsstudiengänge eine Zulassungskommission ein. Die Direktorin oder der Direktor des EHB regelt die Aufgaben der Kommission in Weisungen.[^19]
+<sup>4</sup> Der EHB-Rat setzt für die Ausbildungsstudiengänge eine Zulassungskommission ein. Die Direktorin oder der Direktor der EHB regelt die Aufgaben der Kommission in Weisungen.[^23]
 
-<sup>5</sup> Die Zulassungsbedingungen für die Weiterbildungslehrgänge werden in den Studienplänen geregelt.
+<sup>5</sup> Die Zulassungsvoraussetzungen für die Weiterbildungslehrgänge werden in den Studienplänen geregelt.[^24]
 
-###### Art. 7 Dauer der Ausbildungsstudiengänge und Anzahl Kreditpunkte[^20]
+###### Art. 7 Dauer der Ausbildungsstudiengänge und Anzahl Kreditpunkte[^25]
 
 <sup>1</sup>
 
 Die Dauer der Ausbildungsstudiengänge nach Artikel 1 Buchstaben a–e richtet sich nach den folgenden Bestimmungen:
 
-- a. Artikel 45 ff. BBV[^21];
-- b. Artikel 13 Absatz 1 Buchstabe b der Verordnung des WBF vom 11. März 2005[^22] über die Mindestvorschriften für die Anerkennung von Bildungsgängen und Nachdiplomstudien der höheren Fachschulen.
+- a. Artikel 45 ff. BBV[^26];
+- b. Artikel 13 Absatz 1 Buchstabe b der Verordnung des WBF vom 11. März 2005[^27] über die Mindestvorschriften für die Anerkennung von Bildungsgängen und Nachdiplomstudien der höheren Fachschulen.
 
-<sup>2</sup> Der Bachelorstudiengang BSc umfasst 120 Kreditpunkte, der Masterstudiengangs MSc 90–120 Kreditpunkte.[^23]
+<sup>2</sup> Der Bachelorstudiengang BSc umfasst 180 ECTS-Kreditpunkte, der Masterstudiengang MSc 120 ECTS-Kreditpunkte.[^28]
 
 ###### Art. 8 Anzahl Kreditpunkte für die Weiterbildungslehrgänge
 
@@ -116,20 +111,20 @@ Die Weiterbildungslehrgänge umfassen folgende Anzahl ECTS-Kreditpunkte:
 
 ###### Art. 9 Semesterdaten
 
-Die Direktorin oder der Direktor des EHB legt die Semesterdaten des EHB jährlich in Abstimmung mit den schweizerischen Hochschulen fest.
+Die Direktorin oder der Direktor der EHB legt die Semesterdaten der EHB jährlich in Abstimmung mit den schweizerischen Hochschulen fest.
 
 ###### Art. 10 Immatrikulation und Einschreibung
 
 <sup>1</sup>
 
-Studierende der Diplomstudiengänge, des Bachelorstudiengangs BSc, des Masterstudiengangs MSc und des Weiterbildungslehrgangs MAS sind am EHB immatrikuliert, wenn sie:[^24]
+Studierende der Diplomstudiengänge, des Bachelorstudiengangs BSc, des Masterstudiengangs MSc und des Weiterbildungslehrgangs MAS sind an der EHB immatrikuliert, wenn sie:[^29]
 
 - a. zur entsprechenden Aus- oder Weiterbildung zugelassen sind; und
 - b. die Einschreibe- und die Studiengebühren fristgerecht bezahlt haben.
 
 <sup>2</sup>
 
-Studierende der Zertifikatsstudiengänge sowie die Teilnehmerinnen und Teilnehmer an Weiterbildungslehrgängen oder Weiterbildungsmodulen sind am EHB eingeschrieben, wenn sie:
+Studierende der Zertifikatsstudiengänge sowie die Teilnehmerinnen und Teilnehmer an Weiterbildungslehrgängen oder Weiterbildungsmodulen sind an der EHB eingeschrieben, wenn sie:
 
 - a. zur entsprechenden Aus- oder Weiterbildung zugelassen sind; und
 - b. die Einschreibe- und Studiengebühren fristgerecht bezahlt haben.
@@ -142,12 +137,12 @@ Die Exmatrikulation oder die Aufhebung der Einschreibung erfolgt:
 
 - a. durch Abschluss der Aus- oder Weiterbildung;
 - b. auf eigenes Begehren;
-- c. durch Verfügung des EHB;
+- c. durch Verfügung der EHB;
 - d. bei nicht fristgerechter Bezahlung der Studiengebühren.
 
 <sup>2</sup>
 
-Das EHB verfügt die Exmatrikulation oder die Aufhebung der Einschreibung einer Person, wenn diese:
+Die EHB verfügt die Exmatrikulation oder die Aufhebung der Einschreibung einer Person, wenn diese:
 
 - a. aufgrund eines Irrtums oder durch unrichtige Angaben zu Unrecht immatrikuliert beziehungsweise eingeschrieben worden ist;
 - b. die Frist zur Verlängerung der Immatrikulation beziehungsweise Einschreibung ohne wichtige Gründe nicht eingehalten hat; oder
@@ -171,11 +166,11 @@ Jeder Ausbildungsstudiengang und jeder Weiterbildungslehrgang wird in einem Stud
 - h. Ausbildungsnachweise und Abschluss;
 - i. Inkrafttreten.
 
-<sup>2</sup> Die vom EHB-Rat erlassenen Studienpläne werden auf der Website des EHB[^25] publiziert.[^26]
+<sup>2</sup> Die vom EHB-Rat erlassenen Studienpläne werden auf der Website der EHB publiziert.[^30]
 
 ###### Art. 13 Module
 
-<sup>1</sup> Jeder Ausbildungsstudiengang und jeder Weiterbildungslehrgang besteht aus einem oder mehreren Modulen.[^27] Ein Modul entspricht mindestens 3 und höchstens 10 ECTS-Kreditpunkten. Ein ECTS-Kreditpunkt entspricht einer studentischen Arbeitsleistung von 30 Lernstunden.
+<sup>1</sup> Jeder Ausbildungsstudiengang und jeder Weiterbildungslehrgang besteht aus einem oder mehreren Modulen.[^31] Ein Modul entspricht mindestens 3 und höchstens 10 ECTS-Kreditpunkten. Ein ECTS-Kreditpunkt entspricht einer studentischen Arbeitsleistung von 30 Lernstunden.
 
 <sup>2</sup>
 
@@ -191,13 +186,13 @@ Die Module werden anhand folgender Punkte beschrieben:
 - h. erforderliche Vorkenntnisse oder Module;
 - i. Anschlussmodule.
 
-<sup>3</sup> Die Direktorin oder der Direktor des EHB erlässt die Module.
+<sup>3</sup> Die Direktorin oder der Direktor der EHB erlässt die Module.
 
 ###### Art. 14 Testatkurse
 
 <sup>1</sup> Die Weiterbildungsangebote in der Form von Testatkursen werden in einem periodisch erscheinenden Kursprogramm adressatengerecht ausgeschrieben.
 
-<sup>2</sup> Die Kursprogramme werden von der nationalen Spartenleiterin oder dem nationalen Spartenleiter Weiterbildung des EHB genehmigt.
+<sup>2</sup> Die Kursprogramme werden von der nationalen Spartenleiterin oder dem nationalen Spartenleiter Weiterbildung der EHB genehmigt.
 
 ###### Art. 15 Präsenz
 
@@ -205,19 +200,19 @@ Die Module werden anhand folgender Punkte beschrieben:
 
 <sup>2</sup> Gründe für zwingende Absenzen sind zu belegen und der Studienleitung mitzuteilen.
 
-<sup>3</sup> Die Direktorin oder der Direktor des EHB erlässt Weisungen über die Handhabung der Absenzen.
+<sup>3</sup> Die Direktorin oder der Direktor der EHB erlässt Weisungen über die Handhabung der Absenzen.
 
 <sup>4</sup> Die Dozierenden führen eine Präsenzkontrolle.
 
 ###### Art. 16 Anrechnung geregelter Studienleistungen
 
-<sup>1</sup> Die nationale Spartenleiterin oder der nationale Spartenleiter des EHB kann Studienleistungen, die am EHB oder an vergleichbaren Institutionen erbracht wurden, an die Ausbildungsstudiengänge und Weiterbildungslehrgänge anrechnen, sofern ein äquivalenter Umfang von Lernstunden sowie ein Nachweis der verlangten Kompetenzen vorliegen.
+<sup>1</sup> Die nationale Spartenleiterin oder der nationale Spartenleiter der EHB kann Studienleistungen, die an der EHB oder an vergleichbaren Institutionen erbracht wurden, an die Ausbildungsstudiengänge und Weiterbildungslehrgänge anrechnen, sofern ein äquivalenter Umfang von Lernstunden sowie ein Nachweis der verlangten Kompetenzen vorliegen.
 
-<sup>2</sup> Die Direktorin oder der Direktor des EHB erlässt Weisungen über die Anrechnung geregelter Studienleistungen an die Ausbildungsstudiengänge und Weiterbildungslehrgänge.
+<sup>2</sup> Die Direktorin oder der Direktor der EHB erlässt Weisungen über die Anrechnung geregelter Studienleistungen an die Ausbildungsstudiengänge und Weiterbildungslehrgänge.
 
-###### Art. 17 Anrechnung von ausserhalb geregelter<br>Bildungsgänge erworbenen Kompetenzen
+###### Art. 17 Anrechnung von ausserhalb geregelter <br>Bildungsgänge erworbenen Kompetenzen
 
-<sup>1</sup> Die nationale Spartenleiterin oder der nationale Spartenleiter des EHB kann Kompetenzen anrechnen, die ausserhalb geregelter Bildungsgänge erworben wurden.
+<sup>1</sup> Die nationale Spartenleiterin oder der nationale Spartenleiter der EHB kann Kompetenzen an Diplomstudiengänge anrechnen, die ausserhalb geregelter Bildungsgänge erworben wurden.[^32]
 
 <sup>2</sup> Der EHB-Rat erlässt Richtlinien zum Verfahren über die Anrechnung solcher Kompetenzen.
 
@@ -231,17 +226,17 @@ Die Module werden anhand folgender Punkte beschrieben:
 
 <sup>2</sup> Ein Modul kann nur abschliessen, wer die Lehrveranstaltungen des betreffenden Moduls besucht hat.
 
-<sup>3</sup> Für Ausbildungsstudiengänge mit Bachelor-, Master- oder Diplomabschluss ist eine Abschlussarbeit erforderlich. Auch Weiterbildungslehrgänge können Abschlussarbeiten vorsehen.[^28]
+<sup>3</sup> Für Ausbildungsstudiengänge mit Bachelor-, Master- oder Diplomabschluss ist eine Abschlussarbeit erforderlich. Auch Weiterbildungslehrgänge können Abschlussarbeiten vorsehen.[^33]
 
-<sup>4</sup> Die ECTS-Kreditpunkte können bis höchstens sechs Jahre nach dem Ende desjenigen Semesters, in welchem sie erworben wurden, für den Abschluss verwendet werden. Die nationale Spartenleiterin oder der nationale Spartenleiter des EHB kann eine Verlängerung aus triftigen Gründen genehmigen.
+<sup>4</sup> Die ECTS-Kreditpunkte können bis höchstens sechs Jahre nach dem Ende desjenigen Semesters, in welchem sie erworben wurden, für den Abschluss verwendet werden. Die nationale Spartenleiterin oder der nationale Spartenleiter der EHB kann eine Verlängerung aus triftigen Gründen genehmigen.
 
-<sup>5</sup> Für den Erwerb des Abschlusses eines Studiengangs müssen die Zulassungsbedingungen vollständig erfüllt, die Einschreibe- und Studiengebühren bezahlt sowie die Modulprüfungen des entsprechenden Studiengangs und die Abschlussarbeit erfolgreich bestanden sein. Die angerechneten Studienleistungen nach Artikel 16 und die angerechneten Kompetenzen nach Artikel 17 werden für den Abschluss eines Studiengangs berücksichtigt.
+<sup>5</sup> Für den Erwerb des Abschlusses eines Studiengangs müssen die Zulassungsvoraussetzungen vollständig erfüllt, die Einschreibe- und Studiengebühren bezahlt sowie die Modulprüfungen des entsprechenden Studiengangs und die Abschlussarbeit erfolgreich bestanden sein.[^34] Die angerechneten Studienleistungen nach Artikel 16 und die angerechneten Kompetenzen nach Artikel 17 werden für den Abschluss eines Studiengangs berücksichtigt.
 
 <sup>6</sup> Modulprüfungen und Abschlussarbeiten können zweimal wiederholt werden.
 
 ###### Art. 19 Modulprüfungen
 
-<sup>1</sup> Modulprüfungen können schriftliche Arbeiten, schriftliche oder mündliche Prüfungen sowie Probelektionen beinhalten.
+<sup>1</sup> Modulprüfungen können schriftliche Arbeiten, schriftliche oder mündliche Prüfungen sowie Prüfungslektionen beinhalten.[^35]
 
 <sup>2</sup> Die Leistungsbewertung richtet sich nach Kriterien und Indikatoren, welche den Studierenden vor der Prüfung bekannt gegeben werden.
 
@@ -253,11 +248,11 @@ Die Module werden anhand folgender Punkte beschrieben:
 
 <sup>6</sup> Schriftliche Prüfungen werden von einer Examinatorin oder einem Examinator bewertet. Diese oder dieser zieht im Zweifelsfall oder bei einer Bewertung mit der Note FX oder F eine zweite Expertin oder einen zweiten Experten bei. Die Bewertung der Arbeit wird schriftlich festgehalten.
 
-<sup>7</sup> Probelektionen werden von zwei Examinatorinnen oder Examinatoren durchgeführt. Diese halten Gegenstand sowie Verlauf der Probelektion in einem Protokoll fest.
+<sup>7</sup> Prüfungslektionen werden von zwei Examinatorinnen oder Examinatoren durchgeführt. Diese halten Gegenstand sowie Verlauf der Prüfungslektion in einem Protokoll fest.[^36]
 
 ###### Art. 20 Abschlussarbeiten
 
-<sup>1</sup> Die Abschlussarbeit, namentlich die Bachelorarbeit, die Masterarbeit und die Diplomarbeit, bezieht sich auf die in den Modulen erworbenen Kompetenzen. Sie enthält praktische und theoretische Elemente.[^29]
+<sup>1</sup> Die Abschlussarbeit, namentlich die Bachelorarbeit, die Masterarbeit und die Diplomarbeit, bezieht sich auf die in den Modulen erworbenen Kompetenzen. Sie enthält praktische und theoretische Elemente.[^37]
 
 <sup>2</sup> Sie wird von einer Examinatorin oder einem Examinator mit einer Gesamtnote bewertet. Die Examinatorin oder der Examinator zieht im Zweifelsfall oder bei einer Bewertung mit der Note FX oder F eine zweite Expertin oder einen zweiten Experten bei.
 
@@ -295,7 +290,7 @@ Jede Modulprüfung sowie die Abschlussarbeit werden mit einer Note nach folgende
 
 <sup>2</sup> Werden bei Abschlussarbeiten umfangreiche Passagen aus anderen Dokumenten ohne Quellenangabe übernommen, so bewertet die Examinatorin oder der Examinator die Abschlussarbeit mit der Note F.
 
-<sup>3</sup> Täuschungen in Qualifikationsverfahren haben Disziplinarmassnahmen nach Artikel 34 der EHB-Verordnung zur Folge.
+<sup>3</sup> Täuschungen in Qualifikationsverfahren haben Disziplinarmassnahmen nach Artikel 31 des EHB-Gesetzes vom 25. September 2020 zur Folge.[^38]
 
 ###### Art. 24 Aufbewahrung der Akten und Veröffentlichung der Arbeiten
 
@@ -303,13 +298,13 @@ Jede Modulprüfung sowie die Abschlussarbeit werden mit einer Note nach folgende
 
 <sup>2</sup> Notenblätter und Entscheide der Prüfungskommission werden zehn Jahre lang aufbewahrt.
 
-<sup>3</sup> Das EHB kann Abschlussarbeiten veröffentlichen oder anderswie zugänglich machen. Es kann sie auf unbestimmte Zeit archivieren. Vorbehalten bleiben die Bestimmungen über das Urheberrecht und den Datenschutz.
+<sup>3</sup> Die EHB kann Abschlussarbeiten veröffentlichen oder anderswie zugänglich machen. Sie kann sie auf unbestimmte Zeit archivieren. Vorbehalten bleiben die Bestimmungen über das Urheberrecht und den Datenschutz.
 
 # 6. Abschnitt: Einsprache und Beschwerde
 
 ###### Art. 25 Einsprachemöglichkeit
 
-<sup>1</sup> Gegen Entscheide der nationalen Spartenleiterinnen und nationalen Spartenleiter des EHB kann Einsprache erhoben werden.
+<sup>1</sup> Gegen Entscheide der nationalen Spartenleiterinnen und nationalen Spartenleiter der EHB kann Einsprache erhoben werden.
 
 <sup>2</sup> Gegen die Benotung bestandener Prüfungsverfahren kann nicht Einsprache erhoben werden.
 
@@ -317,25 +312,23 @@ Jede Modulprüfung sowie die Abschlussarbeit werden mit einer Note nach folgende
 
 <sup>1</sup> Eine Einsprache muss innerhalb von dreissig Tagen nach Mitteilung des Entscheids erfolgen. Diese Frist kann nicht verlängert werden.
 
-<sup>2</sup> Die Einsprache muss schriftlich an die Direktorin oder den Direktor des EHB (Kirchlindachstrasse 79, Postfach, CH-3052 Zollikofen) gerichtet werden.
+<sup>2</sup> Die Einsprache muss schriftlich an die Direktorin oder den Direktor der EHB (Kirchlindachstrasse 79, Postfach, CH-3052 Zollikofen) gerichtet werden.
 
 <sup>3</sup> Sie hat einen Antrag und eine Begründung zu enthalten.
 
 ###### Art. 27 Beschwerde
 
-Gegen Einspracheentscheide der Direktorin oder des Direktors des EHB kann innerhalb von dreissig Tagen nach Eröffnung des Entscheids schriftlich und begründet beim Bundesverwaltungsgericht Beschwerde erhoben werden.
+Gegen Einspracheentscheide der Direktorin oder des Direktors der EHB kann innerhalb von dreissig Tagen nach Eröffnung des Entscheids schriftlich und begründet beim Bundesverwaltungsgericht Beschwerde erhoben werden.
 
-# 7. Abschnitt: Disziplinarordnung
+# 7. Abschnitt: ...
 
-###### Art. 28
-
-Gegen Studierende, welche die Organe oder Mitarbeitende des EHB bei der Ausübung ihrer Arbeit oder andere Studierende beim Studium massiv behindern oder welche in Lehrveranstaltungen ungebührlich stören, können Disziplinarmassnahmen nach Artikel 34 der EHB-Verordnung ergriffen werden.
+###### Art. 28[^39]
 
 # 8. Abschnitt: Schlussbestimmungen
 
 ###### Art. 29 Aufhebung bisherigen Rechts
 
-Das EHB-Studienreglement vom 22. September 2006[^30] wird aufgehoben.
+Das EHB-Studienreglement vom 22. September 2006[^40] wird aufgehoben.
 
 ###### Art. 30 Übergangsbestimmungen
 
@@ -345,36 +338,46 @@ Das EHB-Studienreglement vom 22. September 2006[^30] wird aufgehoben.
 
 ###### Art. 31 Inkrafttreten
 
-Diese Verordnung[^31] tritt am 1. August 2010 in Kraft.
+Diese Verordnung[^41] tritt am 1. August 2010 in Kraft.
 
-[^1]: Fassung gemäss Ziff. I der V des EHB-Rats vom 20. Mai 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2059).
-[^2]: SR 412.106.1
-[^3]: Fassung gemäss Ziff. I der V des EHB-Rats vom 20. Mai 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2059).
-[^4]: SR 412.101
-[^5]: Eingefügt durch Ziff. I der V des EHB-Rats vom 20. Mai 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2059).
-[^6]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
-[^7]: [AS 2005 1389, 2010 4555, 2014 59 4575. AS 2017 5261]. Siehe heute: die V des WBF vom 11. Sept. 2017 (SR 412.101.61).
-[^8]: Fassung gemäss Ziff. I der V des EHB-Rats vom 20. Mai 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2059).
-[^9]: Eingefügt durch Ziff. I der V des EHB-Rats vom 20. Mai 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2059).
-[^10]: [AS 2004 3003, 2006 1071, 2008 3603. AS 2015 1627 Art. 9]. Siehe heute: die Bologna-Richtlinien UHvom 28. Mai 2015 (SR 414.205.1).
-[^11]: SR 412.101
-[^12]: Fassung gemäss Ziff. I der V des EHB-Rats vom 20. Mai 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2059).
-[^13]: Eingefügt durch Ziff. I der V des EHB-Rats vom 20. Mai 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2059).
-[^14]: Fassung gemäss Ziff. I der V des EHB-Rats vom 20. Mai 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2059).
-[^15]: SR 412.101
-[^16]: [AS 2005 1389, 2010 4555, 2014 59 4575. AS 2017 5261]. Siehe heute: die V des WBF vom 11. Sept. 2017 (SR 412.101.61).
+[^1]: Fassung gemäss Ziff. I der V des EHB-Rats vom 17. Juni 2021, in Kraft seit 1. Aug. 2021 (AS 2021 459).
+[^2]: SR 412.106
+[^3]: Fassung gemäss Ziff. I der V des EHB-Rats vom 17. Juni 2021, in Kraft seit 1. Aug. 2021 (AS 2021 459).
+[^4]: Fassung gemäss Ziff. I der V des EHB-Rats vom 17. Juni 2021, in Kraft seit 1. Aug. 2021 (AS 2021 459).
+[^5]: SR 412.101
+[^6]: Eingefügt durch Ziff. I der V des EHB-Rats vom 20. Mai 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2059).
+[^7]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+[^8]: [AS 2005 1389, 2010 4555, 2014 59 4575. AS 2017 5261]. Siehe heute: die V des WBF vom 11. Sept. 2017 (SR 412.101.61).
+[^9]: Eingefügt durch Ziff. I der V des EHB-Rats vom 17. Juni 2021, in Kraft seit 1. Aug. 2021 (AS 2021 459).
+[^10]: Fassung gemäss Ziff. I der V des EHB-Rats vom 20. Mai 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2059).
+[^11]: Eingefügt durch Ziff. I der V des EHB-Rats vom 20. Mai 2019 (AS 2019 2059). Fassung gemäss Ziff. I der V des EHB-Rats vom 17. Juni 2021, in Kraft seit 1. Aug. 2021 (AS 2021 459).
+[^12]: Fassung gemäss Ziff. I der V des EHB-Rats vom 17. Juni 2021, in Kraft seit 1. Aug. 2021 (AS 2021 459).
+[^13]: Fassung gemäss Ziff. I der V des EHB-Rats vom 17. Juni 2021, in Kraft seit 1. Aug. 2021 (AS 2021 459).
+[^14]: SR 412.101
+[^15]: Fassung gemäss Ziff. I der V des EHB-Rats vom 17. Juni 2021, in Kraft seit 1. Aug. 2021 (AS 2021 459).
+[^16]: Ausdruck gemäss Ziff. I der V des EHB-Rats vom 17. Juni 2021, in Kraft seit 1. Aug. 2021 (AS 2021 459). Diese Anpassung wurde im ganzen Text vorgenommen.
 [^17]: Fassung gemäss Ziff. I der V des EHB-Rats vom 20. Mai 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2059).
-[^18]: Aufgehoben durch Ziff. I der V des EHB-Rats vom 20. Mai 2019, mit Wirkung seit 1. Aug. 2019 (AS 2019 2059).
+[^18]: Fassung gemäss Ziff. I der V des EHB-Rats vom 17. Juni 2021, in Kraft seit 1. Aug. 2021 (AS 2021 459).
 [^19]: Fassung gemäss Ziff. I der V des EHB-Rats vom 20. Mai 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2059).
-[^20]: Fassung gemäss Ziff. I der V des EHB-Rats vom 20. Mai 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2059).
-[^21]: SR 412.101
-[^22]: [AS 2005 1389, 2010 4555, 2014 59 4575. AS 2017 5261]. Siehe heute: die V des WBF vom 11. Sept. 2017 (SR 412.101.61).
+[^20]: Fassung gemäss Ziff. I der V des EHB-Rats vom 17. Juni 2021, in Kraft seit 1. Aug. 2021 (AS 2021 459).
+[^21]: Aufgehoben durch Ziff. I der V des EHB-Rats vom 17. Juni 2021, mit Wirkung seit 1. Aug. 2021 (AS 2021 459).
+[^22]: Aufgehoben durch Ziff. I der V des EHB-Rats vom 20. Mai 2019, mit Wirkung seit 1. Aug. 2019 (AS 2019 2059).
 [^23]: Fassung gemäss Ziff. I der V des EHB-Rats vom 20. Mai 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2059).
-[^24]: Fassung gemäss Ziff. I der V des EHB-Rats vom 20. Mai 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2059).
-[^25]: www.ehb.swiss
-[^26]: Fassung gemäss Ziff. I der V des EHB-Rats vom 20. Mai 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2059).
-[^27]: Fassung gemäss Ziff. I der V des EHB-Rats vom 20. Mai 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2059).
-[^28]: Fassung gemäss Ziff. I der V des EHB-Rats vom 20. Mai 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2059).
+[^24]: Fassung gemäss Ziff. I der V des EHB-Rats vom 17. Juni 2021, in Kraft seit 1. Aug. 2021 (AS 2021 459).
+[^25]: Fassung gemäss Ziff. I der V des EHB-Rats vom 20. Mai 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2059).
+[^26]: SR 412.101
+[^27]: [AS 2005 1389, 2010 4555, 2014 59 4575. AS 2017 5261]. Siehe heute: die V des WBF vom 11. Sept. 2017 (SR 412.101.61).
+[^28]: Fassung gemäss Ziff. I der V des EHB-Rats vom 17. Juni 2021, in Kraft seit 1. Aug. 2021 (AS 2021 459).
 [^29]: Fassung gemäss Ziff. I der V des EHB-Rats vom 20. Mai 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2059).
-[^30]: [AS 2006 4261]
-[^31]: Ausdruck gemäss Ziff. I der V des EHB-Rats vom 20. Mai 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2059).
+[^30]: Fassung gemäss Ziff. I der V des EHB-Rats vom 17. Juni 2021, in Kraft seit 1. Aug. 2021 (AS 2021 459).
+[^31]: Fassung gemäss Ziff. I der V des EHB-Rats vom 20. Mai 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2059).
+[^32]: Fassung gemäss Ziff. I der V des EHB-Rats vom 17. Juni 2021, in Kraft seit 1. Aug. 2021 (AS 2021 459).
+[^33]: Fassung gemäss Ziff. I der V des EHB-Rats vom 20. Mai 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2059).
+[^34]: Fassung gemäss Ziff. I der V des EHB-Rats vom 17. Juni 2021, in Kraft seit 1. Aug. 2021 (AS 2021 459).
+[^35]: Fassung gemäss Ziff. I der V des EHB-Rats vom 17. Juni 2021, in Kraft seit 1. Aug. 2021 (AS 2021 459).
+[^36]: Fassung gemäss Ziff. I der V des EHB-Rats vom 17. Juni 2021, in Kraft seit 1. Aug. 2021 (AS 2021 459).
+[^37]: Fassung gemäss Ziff. I der V des EHB-Rats vom 20. Mai 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2059).
+[^38]: Fassung gemäss Ziff. I der V des EHB-Rats vom 17. Juni 2021, in Kraft seit 1. Aug. 2021 (AS 2021 459).
+[^39]: Aufgehoben durch Ziff. I der V des EHB-Rats vom 17. Juni 2021, mit Wirkung seit 1. Aug. 2021 (AS 2021 459).
+[^40]: [AS 2006 4261]
+[^41]: Ausdruck gemäss Ziff. I der V des EHB-Rats vom 20. Mai 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2059).
