@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "439.14-1"
 title: "Regionales Schulabkommen über die gegenseitige Aufnahme von Auszubildenden und Ausrichtung von Beiträgen"
 lang: "de"
-version: "2020-08-01"
-source: "https://www.lexfind.ch/tolv/189550/de"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/207869/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23962"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Regionales Schulabkommen über die gegenseitige Aufnahme von
 Auszubildenden und Ausrichtung von Beiträgen (RSA 2009)
-vom 23.11.2007 (Stand 01.08.2020)
+vom 23.11.2007 (Stand 01.08.2021)
 
 Zwischen den Kantonen Aargau, Basel-Landschaft, Basel-Stadt, Bern, Freiburg, Luzern, Solothurn, Wallis und Zürich, nachfolgend Abkommenskantone
 genannt, wird folgendes Abkommen getroffen:
@@ -594,16 +594,28 @@ Sulgeneckstrasse 70
 3005 Bern
 Sie ist auch auf Internet verfügbar unter:
 http://www.nwedk.ch/node/258
+Art. A2-7 *
+1
+Die Änderung vom 15. April 2021 des Anhangs II des RSA 2009 wird nur in
+Form eines Verweises publiziert.
+Sie kann bei folgender Stelle bezogen werden:
+
+13
+
+439.14-1
+
+Bildungs- und Kulturdirektion des Kantons Bern
+Mittelschul- und Berufsbildungsamt
+Kasernenstrasse 27
+3000 Bern 22
+Sie ist auch auf Internet verfügbar unter:
+http://www.nwedk.ch/node/261
 
 Aarau , 23. November 2007
 
 Nordwestschweizerische Erziehungsdirektorenkonferenz
 Präsident: Klaus Fischer
 Regionalsekretär: Walter Weibel
-
-13
-
-439.14-1
 
 Der Kanton Bern stimmt dem Beitritt des Kantons Jura zum RSA 2009 auf den
 1. August 2010 zu. Dieser Beschluss tritt am 1. Juni 2010 in Kraft.
@@ -1148,7 +1160,9 @@ Tabelle, "Allgemein bildende
 Angebote, Vollzeit
 (VZ)"
 Art. A1-4 Abs. 1,
-Tabelle, "Kantonsbeiträge pro
+Tabelle, "Allgemein bildende
+Angebote, Vollzeit
+(VZ)" / "Kantonsbeiträge pro
 Schujahr / pro Semester in CHF"
 
 Änderung
@@ -1173,7 +1187,7 @@ umbenannt
 
 20-046
 
-umbenannt
+geändert
 
 20-046
 
@@ -1206,16 +1220,16 @@ Inkrafttreten
 10.04.2018
 10.04.2019
 17.04.2020
+15.04.2021
 
 01.08.2018
 01.08.2019
 01.08.2020
+01.08.2021
 
 Element
 Art. A1-4 Abs. 1,
-Tabelle, "Allgemein bildende
-Angebote, Vollzeit
-(VZ)" / "Kantonsbeiträge pro
+Tabelle, "Kantonsbeiträge pro
 Schujahr / pro Semester in CHF"
 Art. A1-4 Abs. 1,
 Tabelle, "Allgemein bildende
@@ -1236,9 +1250,10 @@ Schujahr / pro Semester in CHF"
 Art. A2-4
 Art. A2-5
 Art. A2-6
+Art. A2-7
 
 Änderung
-geändert
+umbenannt
 
 BAG-Fundstelle
 20-046
@@ -1262,10 +1277,12 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+eingefügt
 
 18-035
 19-060
 20-043
+21-043
 
 21
 
@@ -1828,6 +1845,7 @@ Art. A2-3
 Art. A2-4
 Art. A2-5
 Art. A2-6
+Art. A2-7
 
 439.14-1
 Beschluss
@@ -1877,6 +1895,7 @@ geändert
 10.04.2018
 10.04.2019
 17.04.2020
+15.04.2021
 
 01.06.2010
 01.08.2011
@@ -1889,6 +1908,7 @@ geändert
 01.08.2018
 01.08.2019
 01.08.2020
+01.08.2021
 
 geändert
 geändert
@@ -1896,6 +1916,7 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -1913,3 +1934,4 @@ eingefügt
 18-035
 19-060
 20-043
+21-043

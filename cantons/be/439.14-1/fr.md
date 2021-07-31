@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "439.14-1"
 title: "Regionales Schulabkommen über die gegenseitige Aufnahme von Auszubildenden und Ausrichtung von Beiträgen"
 lang: "fr"
-version: "2020-08-01"
-source: "https://www.lexfind.ch/tolv/189550/fr"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/207869/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23962"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Convention scolaire régionale concernant l'accueil réciproque d'élèves et
 le versement de contributions (CSR 2009)
-du 23.11.2007 (état au 01.08.2020)
+du 23.11.2007 (état au 01.08.2021)
 
 Les cantons d'Argovie, de Bâle-Campagne, de Bâle-Ville, de Berne, de Fribourg, de Lucerne, de Soleure, du Valais et de Zurich, ci-après nommés cantons signataires, concluent la convention suivante:
 
@@ -627,8 +627,28 @@ Sulgeneckstrasse 70
 3005 Berne
 Elle est également disponible sur Internet à l’adresse suivante:
 https://www.nwedk.ch/node/258
+Art. A2-7 *
+1
+La modification du 15 avril 2021 de l’annexe II à la CSR 2009 est publiée uniquement sous la forme d’un renvoi.
+Elle peut être obtenue à l’adresse suivante:
+Direction de l’instruction publique et de la culture du canton de Berne
+Office des écoles moyennes et de la formation professionnelle
+Kasernenstrasse 27
+3000 Berne 22
+Elle est également disponible
+https://www.nwedk.ch/node/261
 
 Aarau, le 23 novembre 2007
+
+sur
+
+Internet
+
+à
+
+l’adresse
+
+suivante:
 
 Conférence des directeurs de l'instruction
 publique de la Suisse du Nord-Ouest
@@ -1229,10 +1249,11 @@ maturité spécialisée (EMSp)"
 Art. A1-4 al. 1, Tableau, "Formation
 générale, temps
 plein (Tpl)"
-Art. A1-4 al. 1, Tableau, "Contribution cantonale par
-année scolaire /
-par semestre
-CHF"
+Art. A1-4 al. 1, Tableau, "Formation
+générale, temps
+plein (Tpl)" /
+"Contribution cantonale par année
+scolaire / par semestre CHF"
 
 renommé
 
@@ -1250,7 +1271,7 @@ renommé
 
 20-046
 
-renommé
+modifié
 
 20-046
 
@@ -1283,10 +1304,12 @@ Entrée en vigueur
 10.04.2018
 10.04.2019
 17.04.2020
+15.04.2021
 
 01.08.2018
 01.08.2019
 01.08.2020
+01.08.2021
 
 Elément
 
@@ -1294,11 +1317,10 @@ Modification
 
 Référence ROB
 
-Art. A1-4 al. 1, Tableau, "Formation
-générale, temps
-plein (Tpl)" /
-"Contribution cantonale par année
-scolaire / par semestre CHF"
+Art. A1-4 al. 1, Tableau, "Contribution cantonale par
+année scolaire /
+par semestre
+CHF"
 Art. A1-4 al. 1, Tableau, "Formation
 générale, temps
 partiel (Tpa)"
@@ -1319,8 +1341,9 @@ CHF"
 Art. A2-4
 Art. A2-5
 Art. A2-6
+Art. A2-7
 
-modifié
+renommé
 
 20-046
 
@@ -1340,6 +1363,7 @@ modifié
 
 20-046
 
+introduit
 introduit
 introduit
 introduit
@@ -1347,6 +1371,7 @@ introduit
 18-035
 19-060
 20-043
+21-043
 
 23
 
@@ -2017,6 +2042,7 @@ Art. A2-3
 Art. A2-4
 Art. A2-5
 Art. A2-6
+Art. A2-7
 
 modifié
 
@@ -2033,6 +2059,7 @@ modifié
 10.04.2018
 10.04.2019
 17.04.2020
+15.04.2021
 
 01.06.2010
 01.08.2011
@@ -2045,6 +2072,7 @@ modifié
 01.08.2018
 01.08.2019
 01.08.2020
+01.08.2021
 
 modifié
 modifié
@@ -2052,6 +2080,7 @@ modifié
 modifié
 modifié
 modifié
+introduit
 introduit
 introduit
 introduit
@@ -2069,3 +2098,4 @@ introduit
 18-035
 19-060
 20-043
+21-043
