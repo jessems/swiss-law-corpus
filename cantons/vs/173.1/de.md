@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "173.1"
 title: "Gesetz über die Rechtspflege"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/206697/de"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/207784/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19125"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Gesetz
 über die Rechtspflege
 (RPflG)
-vom 11.02.2009 (Stand 01.01.2021)
+vom 11.02.2009 (Stand 01.08.2021)
 
 Der Grosse Rat des Kantons Wallis
 eingesehen die Artikel 122 Absatz 2 und 123 Absatz 2 der Bundesverfassung;
@@ -570,7 +570,7 @@ Für den gesamten Kanton wird eine in der Rechtsanwendung unabhängige Staatsanw
 1
 
 Die kantonale Staatsanwaltschaft besteht aus einem zentralen Amt mit
-Sitz in Sitten und drei regionalen Ämtern mit Sitz in Visp, Sitten und StMaurice.
+Sitz in Sitten und drei regionalen Ämtern mit Sitz in Brig-Glis, Sitten und StMaurice. *
 2
 
 Das zentrale Amt wird vom Generalstaatsanwalt, unterstützt von einem
@@ -1454,7 +1454,7 @@ Inkrafttreten
 01.01.2021
 01.01.2021
 01.01.2021
-01.01.2021
+01.08.2021
 
 Element
 Art. 24 Abs. 3
@@ -1481,7 +1481,7 @@ Art. 33 Abs. 3
 Art. 33 Abs. 4
 Art. 33 Abs. 5
 Art. 34 Abs. 2
-Art. 38
+Art. 23 Abs. 2
 
 Änderung
 aufgehoben
@@ -1508,6 +1508,14 @@ aufgehoben
 geändert
 eingefügt
 geändert
+geändert
+
+12.12.2019
+
+01.01.2021
+
+Art. 38
+
 Titel geändert
 
 12.12.2019
@@ -1562,7 +1570,7 @@ eingefügt
 
 01.01.2021
 
-Art. 38 Abs. 1quater
+Art. 38 Abs. 1
 
 eingefügt
 
@@ -1594,9 +1602,7 @@ eingefügt
 
 01.01.2021
 
-bis
-
-Art. 38 Abs. 2
+Art. 38 Abs. 2bis
 
 eingefügt
 
@@ -1615,6 +1621,8 @@ eingefügt
 Art. 38 Abs. 3
 
 geändert
+
+quater
 
 Quelle Publikation
 RO/AGS 2020-054
@@ -1641,6 +1649,8 @@ RO/AGS 2020-054
 RO/AGS 2020-054
 RO/AGS 2020-054
 RO/AGS 2020-054
+RO/AGS 2020-074,
+2020-075
 RO/AGS 2020-074,
 2020-075
 RO/AGS 2020-074,
@@ -1730,6 +1740,14 @@ Art. 13 Abs. 5
 01.01.2011
 
 eingefügt
+
+Art. 23 Abs. 2
+
+12.12.2019
+
+01.08.2021
+
+geändert
 
 Art. 23 Abs. 4
 
@@ -1867,18 +1885,12 @@ Art. 31a
 Art. 32 Abs. 1
 Art. 32 Abs. 2
 Art. 32 Abs. 3
-Art. 33
-Art. 33 Abs. 1
 
 13.09.2019
 13.09.2019
 13.09.2019
 13.09.2019
-13.09.2019
-13.09.2019
 
-01.01.2021
-01.01.2021
 01.01.2021
 01.01.2021
 01.01.2021
@@ -1888,8 +1900,6 @@ eingefügt
 geändert
 geändert
 eingefügt
-Titel geändert
-geändert
 
 24
 
@@ -1907,6 +1917,8 @@ BO/Abl. 49/2009,
 26/2010
 BO/Abl. 49/2009,
 26/2010
+RO/AGS 2020-074,
+2020-075
 BO/Abl. 9/2017,
 22/2017
 BO/Abl. 9/2017,
@@ -1944,11 +1956,11 @@ RO/AGS 2020-054
 RO/AGS 2020-054
 RO/AGS 2020-054
 RO/AGS 2020-054
-RO/AGS 2020-054
-RO/AGS 2020-054
 
 173.1
 Element
+Art. 33
+Art. 33 Abs. 1
 Art. 33 Abs. 1, a)
 Art. 33 Abs. 1, b)
 Art. 33 Abs. 1, c)
@@ -1976,6 +1988,8 @@ Beschluss
 13.09.2019
 13.09.2019
 13.09.2019
+13.09.2019
+13.09.2019
 16.02.2017
 
 Inkrafttreten
@@ -1991,9 +2005,13 @@ Inkrafttreten
 01.01.2021
 01.01.2021
 01.01.2021
+01.01.2021
+01.01.2021
 01.06.2017
 
 Änderung
+Titel geändert
+geändert
 aufgehoben
 geändert
 aufgehoben
@@ -2096,7 +2114,7 @@ Art. 38 Abs. 2, b)
 
 eingefügt
 
-Art. 38 Abs. 2bis
+Art. 38 Abs. 2
 
 12.12.2019
 
@@ -2166,9 +2184,13 @@ ter
 
 quater
 
+bis
+
 ter
 
 Quelle Publikation
+RO/AGS 2020-054
+RO/AGS 2020-054
 RO/AGS 2020-054
 RO/AGS 2020-054
 RO/AGS 2020-054

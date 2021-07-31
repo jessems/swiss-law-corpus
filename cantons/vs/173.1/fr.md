@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "173.1"
 title: "Gesetz über die Rechtspflege"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/206697/fr"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/207784/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19125"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Loi
 sur l'organisation de la Justice
 (LOJ)
-du 11.02.2009 (état 01.01.2021)
+du 11.02.2009 (état 01.08.2021)
 
 Le Grand Conseil du canton du Valais
 vu les articles 122 alinéa 2 et 123 alinéa 2 de la Constitution fédérale;
@@ -578,8 +578,7 @@ dans l'application du droit.
 1
 
 Le ministère public cantonal comprend un office central dont le siège est à
-Sion, et trois offices régionaux dont le siège est respectivement à Viège,
-Sion et St-Maurice.
+Sion, et trois offices régionaux dont le siège est respectivement à BrigueGlis, Sion et St-Maurice. *
 2
 
 L'office central est dirigé par le procureur général, assisté d'un procureur
@@ -1494,7 +1493,7 @@ vigueur
 01.01.2021
 01.01.2021
 01.01.2021
-01.01.2021
+01.08.2021
 
 Art. 24 al. 2
 Art. 24 al. 3
@@ -1521,7 +1520,7 @@ Art. 33 al. 3
 Art. 33 al. 4
 Art. 33 al. 5
 Art. 34 al. 2
-Art. 38
+Art. 23 al. 2
 
 abrogé
 abrogé
@@ -1548,6 +1547,14 @@ abrogé
 modifié
 introduit
 modifié
+modifié
+
+12.12.2019
+
+01.01.2021
+
+Art. 38
+
 titre modifié
 
 12.12.2019
@@ -1594,7 +1601,7 @@ introduit
 
 01.01.2021
 
-Art. 38 al. 1ter
+Art. 38 al. 1
 
 introduit
 
@@ -1707,8 +1714,12 @@ RO/AGS 2020-074,
 2020-075
 RO/AGS 2020-074,
 2020-075
+RO/AGS 2020-074,
+2020-075
 
 22
+
+ter
 
 quater
 
@@ -1761,6 +1772,14 @@ Art. 13 al. 5
 01.01.2011
 
 introduit
+
+Art. 23 al. 2
+
+12.12.2019
+
+01.08.2021
+
+modifié
 
 Art. 23 al. 4
 
@@ -1897,17 +1916,11 @@ modifié
 Art. 31a
 Art. 32 al. 1
 Art. 32 al. 2
-Art. 32 al. 3
-Art. 33
 
 13.09.2019
 13.09.2019
 13.09.2019
-13.09.2019
-13.09.2019
 
-01.01.2021
-01.01.2021
 01.01.2021
 01.01.2021
 01.01.2021
@@ -1915,8 +1928,6 @@ Art. 33
 introduit
 modifié
 modifié
-introduit
-titre modifié
 
 BO/Abl. 13/2009,
 26/2010
@@ -1931,6 +1942,8 @@ BO/Abl. 49/2009,
 26/2010
 BO/Abl. 49/2009,
 26/2010
+RO/AGS 2020-074,
+2020-075
 BO/Abl. 9/2017,
 22/2017
 BO/Abl. 9/2017,
@@ -1964,8 +1977,6 @@ BO/Abl. 9/2017,
 22/2017
 BO/Abl. 48/2010,
 26/2011
-RO/AGS 2020-054
-RO/AGS 2020-054
 RO/AGS 2020-054
 RO/AGS 2020-054
 RO/AGS 2020-054
@@ -2009,6 +2020,8 @@ Source publication
 13.09.2019
 13.09.2019
 13.09.2019
+13.09.2019
+13.09.2019
 16.02.2017
 
 Entrée en
@@ -2026,8 +2039,12 @@ vigueur
 01.01.2021
 01.01.2021
 01.01.2021
+01.01.2021
+01.01.2021
 01.06.2017
 
+Art. 32 al. 3
+Art. 33
 Art. 33 al. 1
 Art. 33 al. 1, a)
 Art. 33 al. 1, b)
@@ -2043,6 +2060,8 @@ Art. 33 al. 5
 Art. 34 al. 2
 Art. 34a
 
+introduit
+titre modifié
 modifié
 abrogé
 modifié
@@ -2121,6 +2140,62 @@ introduit
 Art. 38 al. 1
 
 quater
+
+RO/AGS 2020-054
+RO/AGS 2020-054
+RO/AGS 2020-054
+RO/AGS 2020-054
+RO/AGS 2020-054
+RO/AGS 2020-054
+RO/AGS 2020-054
+RO/AGS 2020-054
+RO/AGS 2020-054
+RO/AGS 2020-054
+RO/AGS 2020-054
+RO/AGS 2020-054
+RO/AGS 2020-054
+RO/AGS 2020-054
+RO/AGS 2020-054
+BO/Abl. 9/2017,
+22/2017
+RO/AGS 2020-074,
+2020-075
+RO/AGS 2020-074,
+2020-075
+RO/AGS 2020-074,
+2020-075
+RO/AGS 2020-074,
+2020-075
+RO/AGS 2020-074,
+2020-075
+RO/AGS 2020-074,
+2020-075
+RO/AGS 2020-074,
+2020-075
+RO/AGS 2020-074,
+2020-075
+RO/AGS 2020-074,
+2020-075
+RO/AGS 2020-074,
+2020-075
+RO/AGS 2020-074,
+2020-075
+RO/AGS 2020-074,
+2020-075
+RO/AGS 2020-074,
+2020-075
+RO/AGS 2020-074,
+2020-075
+BO/Abl. 49/2009,
+26/2010
+BO/Abl. 9/2017,
+22/2017
+BO/Abl. 48/2010,
+26/2011
+BO/Abl. 9/2017,
+22/2017
+BO/Abl. 9/2017,
+22/2017
 
 12.12.2019
 
@@ -2220,58 +2295,8 @@ Art. T1-1
 
 introduit
 
-RO/AGS 2020-054
-RO/AGS 2020-054
-RO/AGS 2020-054
-RO/AGS 2020-054
-RO/AGS 2020-054
-RO/AGS 2020-054
-RO/AGS 2020-054
-RO/AGS 2020-054
-RO/AGS 2020-054
-RO/AGS 2020-054
-RO/AGS 2020-054
-RO/AGS 2020-054
-RO/AGS 2020-054
-BO/Abl. 9/2017,
-22/2017
-RO/AGS 2020-074,
-2020-075
-RO/AGS 2020-074,
-2020-075
-RO/AGS 2020-074,
-2020-075
-RO/AGS 2020-074,
-2020-075
-RO/AGS 2020-074,
-2020-075
-RO/AGS 2020-074,
-2020-075
-RO/AGS 2020-074,
-2020-075
-RO/AGS 2020-074,
-2020-075
-RO/AGS 2020-074,
-2020-075
-RO/AGS 2020-074,
-2020-075
-RO/AGS 2020-074,
-2020-075
-RO/AGS 2020-074,
-2020-075
-RO/AGS 2020-074,
-2020-075
-RO/AGS 2020-074,
-2020-075
-BO/Abl. 49/2009,
-26/2010
-BO/Abl. 9/2017,
-22/2017
-BO/Abl. 48/2010,
-26/2011
-BO/Abl. 9/2017,
-22/2017
-BO/Abl. 9/2017,
-22/2017
-
 24
+
+173.1
+
+25
