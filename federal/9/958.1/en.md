@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/853"
 title: "Federal Act of 19 June 2015 on Financial Market Infrastructures and Market Conduct in Securities and Derivatives Trading (Financial Market Infrastructure Act, FinMIA)"
 short: "FinMIA"
 lang: "en"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/853/20200101/en/xml/fedlex-data-admin-ch-eli-cc-2015-853-20200101-en-xml-4.xml"
+version: "2021-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/853/20210801/en/xml/fedlex-data-admin-ch-eli-cc-2015-853-20210801-en-xml-3.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act <br>on Financial Market Infrastructures and Market Conduct in Securi
 
 (Financial Market Infrastructure Act, FinMIA)
 
-of 19 June 2015 (Status as of 1 January 2020)
+of 19 June 2015 (Status as of 1 August 2021)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -40,13 +40,18 @@ For the purposes of this Act, the following terms shall have the following meani
 
 - a.
   *Financial market infrastructure:*
-  - 1. a stock exchange (Art. 26 let. b),
-  - 2 a multilateral trading facility (Art. 26 let. c),
-  - 3. a central counterparty (Art. 48),
-  - 4. a central securities depository (Art. 61),
-  - 5. a trade repository (Art. 74),
+  - 1. a stock exchange (Art. 26 let. b);
+  - 2 a multilateral trading facility (Art. 26 let. c);
+  - 3. a central counterparty (Art. 48);
+  - 4. a central securities depository (Art. 61);
+  - 5. a trade repository (Art. 74);
+  - 5*a*.[^3] a trading facility for DLT securities (DLT trading facility; Art. 73*a*);
   - 6. a payment system (Art. 81).
-- b. *Securities:* standardised certificated and uncertificated securities, derivatives and intermediated securities, which are suitable for mass trading.
+- b.[^4] *Securities:* standardised certificated and uncertificated securities, in particular uncertificated securities in accordance with Article 973*c* of the Code of Obligations[^5] (CO) and ledger-based securities in accordance with Article 973*d* of the CO, as well as derivatives and intermediated securities, which are suitable for mass trading.
+- b<sup>bis</sup>.[^6]
+  *Distributed ledger technology securities (DLT securities):* securities in the form of:
+  - 1. Ledger-based securities (Art. 973*d* CO); or
+  - 2. other uncertificated securities that are held in distributed electronic registers and use technological processes to give the creditors, but not the obligor, power of disposal over the uncertificated security.
 - c. *Derivatives or derivatives transactions:* financial contracts whose value depends on one or several underlying assets and which are not cash transactions.
 - d. *Participant:* any person making direct use of financial market infrastructure services.
 - e. *Indirect participant:* any person making use of financial market infrastructure services indirectly via a participant.
@@ -58,7 +63,7 @@ For the purposes of this Act, the following terms shall have the following meani
 - 4. the reconciliation and confirmation of outstanding payments and securities transfers.
 - h. *Settlement:* fulfilment of the obligations entered into upon conclusion of the transaction, namely by transferring funds or securities.
 - i. *Public**takeover**offers:*offers to purchase or exchange shares, participation certificates, profit-sharing certificates or other participation rights (equity securities) which are made publicly to the holders of shares or other equity securities.
-- j. *Insider information:* confidential information whose disclosure would significantly affect the prices of securities admitted to trading on a Swiss trading venue.
+- j.[^7] *Insider information:* confidential information whose disclosure would significantly affect the prices of securities admitted to trading on a trading venue or DLT trading facility which has its registered office in Switzerland.
 
 ###### Art. 3 Group parent companies and significant group companies
 
@@ -115,7 +120,7 @@ Systemically important financial market infrastructures (Art. 22) have to meet t
 
 ###### Art. 9 Guarantee of irreproachable business conduct
 
-<sup>1</sup> The financial market infrastructure and the persons responsible for its administration and management must provide the guarantee of irreproachable business conduct.[^3]
+<sup>1</sup> The financial market infrastructure and the persons responsible for its administration and management must provide the guarantee of irreproachable business conduct.[^8]
 
 <sup>2</sup> Moreover, the persons responsible for the administration and management of the financial market infrastructure must enjoy a good reputation and have the specialist qualifications required for their functions.
 
@@ -131,7 +136,7 @@ Systemically important financial market infrastructures (Art. 22) have to meet t
 
 <sup>1</sup> A legal entity may operate only one financial market infrastructure. The foregoing does not apply to the operation of a multilateral trading facility by a stock exchange.
 
-<sup>2</sup> The provision of ancillary services subject to authorisation or approval by virtue of Article 1 of the Financial Market Supervision Act of 22 June 2007[^4] (financial market legislation) must be authorised or approved by FINMA and must be in compliance with the additional authorisation conditions.
+<sup>2</sup> The provision of ancillary services subject to authorisation or approval by virtue of Article 1 of the Financial Market Supervision Act of 22 June 2007[^9] (financial market legislation) must be authorised or approved by FINMA and must be in compliance with the additional authorisation conditions.
 
 <sup>3</sup> If the provision of ancillary services not subject to authorisation or approval by virtue of financial market legislation increases the risks of a financial market infrastructure, FINMA may require organisational measures or the establishment of additional own funds and sufficient liquidity.
 
@@ -179,13 +184,13 @@ Two or more companies are deemed to be a financial group pursuant to this Act if
 - b. they operate primarily in the financial sector; and
 - c. they form an economic unit or other circumstances suggest that one or more of the companies under individual supervision is *de jure* or *de facto* obliged to provide assistance to group companies.
 
-<sup>3</sup> The provisions of the Banking Act of 8 November 1934[^5] apply by analogy.
+<sup>3</sup> The provisions of the Banking Act of 8 November 1934[^10] apply by analogy.
 
 ###### Art. 16 Protection against confusion and deception
 
 <sup>1</sup> The name of the financial market infrastructure must not lead to confusion or deception.
 
-<sup>2</sup> The terms «stock exchange», «multilateral trading facility», «MTF», «central counterparty», «CCP», «securities settlement system», «SSS», «central securities depository», «CSD», «trade repository» and «TR» may be used in connection with the provision of financial services only to designate a corresponding financial market infrastructure subject to this Act.
+<sup>2</sup> The terms «stock exchange», «multilateral trading facility», «MTF», «central counterparty», «CCP», «securities settlement system», «SSS», «central securities depository», «CSD», «trade repository", «TR», «DLT trading system», «DLT trading facility and DLT exchange» may be used in connection with the provision of financial services only to designate a corresponding financial market infrastructure subject to this Act.[^11]
 
 ###### Art. 17 International business
 
@@ -231,7 +236,7 @@ A financial market infrastructure shall regularly publish all essential informat
 
 <sup>1</sup>
 
-Central counterparties, central securities depositories and payment systems are systemically important:
+Central counterparties, central securities depositories, payment systems and those DLT trading facilities that provide central custody, clearing or settlement services are deemed to be systemically important:[^12]
 
 - a. if their non-availability, arising in particular from technical or operational problems or financial difficulties, can lead to serious losses, liquidity shortfalls or operational problems for financial intermediaries or other financial market infrastructures, or can cause serious disruptions on financial markets; or
 - b. if individual participants' payment or delivery difficulties can spill over to other participants or linked financial market infrastructures and can cause these serious losses, liquidity shortfalls or operational problems, or can cause serious disruptions on financial markets.
@@ -253,10 +258,10 @@ A business process of a financial market infrastructure in accordance with parag
 
 <sup>4</sup>
 
-The SNB may, after consulting FINMA, waive the obligation to meet the special requirements for a systemically important financial market infrastructure registered abroad which comes under SNB oversight in accordance with Article 19 paragraph 2 of the Swiss National Bank Act of 3 October 2003[^6] (NBA):
+The SNB may, after consulting FINMA, waive the obligation to meet the special requirements for a systemically important financial market infrastructure registered abroad which comes under SNB oversight in accordance with Article 19 paragraph 2 of the Swiss National Bank Act of 3 October 2003[^13] (NBA):
 
 - a. if it is subject to equivalent supervision and oversight abroad; and
-- b. if the competent supervisory and oversight authorities cooperate with the SNB in accordance with Article 21 paragraph 2 of the NBA[^7].
+- b. if the competent supervisory and oversight authorities cooperate with the SNB in accordance with Article 21 paragraph 2 of the NBA[^14].
 
 ###### Art. 24 Recovery and resolution plan
 
@@ -272,7 +277,7 @@ The SNB may, after consulting FINMA, waive the obligation to meet the special re
 
 ###### Art. 25
 
-<sup>1</sup> FINMA shall inform the SNB of authorisation requests submitted by central counterparties, central securities depositories and payment systems.
+<sup>1</sup> FINMA shall inform the SNB of authorisation requests submitted by central counterparties, central securities depositories, payment systems and those DLT trading facilities that provide central custody, clearing or settlement services.[^15]
 
 <sup>2</sup> After consulting FINMA, the SNB shall designate by way of an order the systemically important financial market infrastructures and their systemically important business processes in accordance with Article 22. It shall also define by way of an order which special requirements in accordance with Article 23 the individual systemically important financial market infrastructures have to fulfil and shall assess their compliance.
 
@@ -377,8 +382,8 @@ Swiss trading supervisory bodies may agree to the reciprocal exchange of informa
 
 The following may be admitted as participants in a stock exchange or a multilateral trading facility:
 
-- a.[^8] securities firms in accordance with Article 2 letter d of the Financial Institutions Act of 15 June 2018[^9] (FinIA);
-- b. other parties supervised by FINMA in accordance with Article 3 of the Financial Market Supervision Act of 22 June 2007[^10] (FINMASA), provided that the trading venue ensures that they fulfil equivalent technical and operational conditions to securities firms;[^11]
+- a.[^16] securities firms in accordance with Article 2 letter d of the Financial Institutions Act of 15 June 2018[^17] (FinIA);
+- b. other parties supervised by FINMA in accordance with Article 3 of the Financial Market Supervision Act of 22 June 2007[^18] (FINMASA), provided that the trading venue ensures that they fulfil equivalent technical and operational conditions to securities firms;[^19]
 - c. foreign participants authorised by FINMA in accordance with Article 40;
 - d. the SNB.
 
@@ -390,22 +395,22 @@ The following may be admitted as participants in a stock exchange or a multilate
 
 The regulations shall take account of recognised international standards and in particular shall contain provisions on:
 
-- a.[^12] the requirements that apply to the securities and the issuers and the duties of the issuer, its representatives and third parties in connection with the listing or admission of securities to trading;
+- a.[^20] the requirements that apply to the securities and the issuers and the duties of the issuer, its representatives and third parties in connection with the listing or admission of securities to trading;
 - b. the publication of information on which investors rely for assessing the characteristics of securities and the quality of the issuer;
 - c. the duties of the issuer, its representatives and third parties for the entire duration of the listing or admission of securities to trading;
-- d. the obligation, regarding the admission of equity securities and bonds, to comply with Articles 7 and 8[^13] of the Federal Act of 16 December 2005[^14] on the Licensing and Oversight of Auditors (AOA).
+- d. the obligation, regarding the admission of equity securities and bonds, to comply with Articles 7 and 8[^21] of the Federal Act of 16 December 2005[^22] on the Licensing and Oversight of Auditors (AOA).
 
-<sup>2bis</sup> The prospectus requirement is governed exclusively by Articles 35–57 of the Financial Services Act of 15 June 2018[^15].[^16]
+<sup>2bis</sup> The prospectus requirement is governed exclusively by Articles 35–57 of the Financial Services Act of 15 June 2018[^23].[^24]
 
 <sup>3</sup> The stock exchange shall monitor compliance with the regulations and impose the sanctions provided for contractually in the event of violations.
 
 ###### Art. 36 Admission of securities by a multilateral trading facility
 
-<sup>1</sup> The multilateral trading facility shall issue regulations on the admission of securities to trading. In particular, it shall set out therein the requirements for the securities and the issuers or third parties in connection with admission to trading.[^17]
+<sup>1</sup> The multilateral trading facility shall issue regulations on the admission of securities to trading. In particular, it shall set out therein the requirements for the securities and the issuers or third parties in connection with admission to trading.[^25]
 
 <sup>2</sup> It shall monitor compliance with the regulations and impose the sanctions provided for contractually in the event of violations.
 
-<sup>3</sup> The prospectus requirement is governed exclusively by Articles 35–57 of the Financial Services Act of 15 June 2018[^18].[^19]
+<sup>3</sup> The prospectus requirement is governed exclusively by Articles 35–57 of the Financial Services Act of 15 June 2018[^26].[^27]
 
 ###### Art. 37 Appeal body
 
@@ -492,7 +497,7 @@ An organised trading facility is an establishment for:
 
 ###### Art. 43 Duty to obtain authorisation or recognition
 
-<sup>1</sup> Anyone who operates an organised trading facility requires bank, securities firm or trading venue authorisation, or recognition as a trading venue.
+<sup>1</sup> Anyone who operates an organised trading facility requires authorisation as a bank, securities dealer or DLT trading facility, or authorisation or recognition as a trading venue.[^28]
 
 <sup>2</sup>
 
@@ -823,6 +828,107 @@ The establishment of access links in which a central securities depository provi
 
 <sup>4</sup> A central securities depository's participant shall publish the costs and specifics concerning the level of protection granted by the type of account management under paragraph 2.
 
+# Chapter 4a[^29] DLT Trading Facilities
+
+###### Art. 73a Definitions
+
+<sup>1</sup>
+
+A DLT trading facility is a commercially operated institution for multilateral trading of DLT securities whose purpose is the simultaneous exchange of bids between several participants and the conclusion of contracts based on non-discretionary rules and which meets at least one of the following criteria:
+
+- a. It admits participants in accordance with Article 73*c* paragraph 2 letter e.
+- b. It holds DLT securities in central custody based on uniform rules and procedures.
+- c. It clears and settles transactions in DLT securities based on uniform rules and procedures.
+
+<sup>2</sup> The criterion of a commercial basis is deemed satisfied by an independent economic activity pursued on a permanent, for-profit basis.
+
+###### Art. 73b Applicability of certain requirements for trading venues
+
+DLT trading facilities are subject to the following requirements for trading venues:
+
+- a. self-regulation (Art. 27);
+- b. organisation of trading (Art. 28);
+- c. pre- and post-trade transparency (Art. 29);
+- d. guarantee of orderly trading (Art. 30);
+- e. supervision of trading (Art. 31);
+- f. collaboration between trading supervisory bodies (Art. 32);
+- g. suspension of trading (Art. 33 para. 2);
+- h. appeal body (Art. 37).
+
+###### Art. 73c Admission of participants and their duties
+
+<sup>1</sup>
+
+The following may be admitted as participants in a DLT trading facility:
+
+- a. securities firms as defined in Article 41 of the FinIA[^30];
+- b. other parties supervised by FINMA in accordance with Article 3 of the FINMASA[^31] as well as parties supervised by a foreign authority, provided that the DLT trading facility ensures that they fulfil equivalent technical and operational conditions to securities firms;
+- c. the SNB;
+- d. the Bank for International Settlements;
+- e. other natural persons and legal entities, provided that they declare that they are participating in their own name and for their own account.
+
+<sup>2</sup> Participants domiciled in Switzerland must provide FINMA with all information and documents that it requires to carry out its tasks. The DLT trading facility must ensure that foreign-domiciled participants provide the relevant information and documents if FINMA so requires.
+
+<sup>3</sup> The provisions on the record-keeping duty (Art. 38) and the reporting duty (Art. 39) of participants also apply to participants in a DLT trading facility. The Federal Council may make exceptions for participants under paragraph 1 letter e.
+
+<sup>4</sup> The Federal Council shall regulate the details regarding the admission, duties and exclusion of participants.
+
+<sup>5</sup> The DLT trading facility shall issue regulations on the admission, duties and exclusion of participants, thereby observing in particular the principle of equal treatment.
+
+<sup>6</sup> It shall monitor compliance with the regulations and impose the sanctions provided for contractually in the event of violations.
+
+###### Art. 73d Admission of DLT securities and other assets
+
+<sup>1</sup> The DLT trading facility shall issue regulations on the admission of DLT securities to trading and to the other services it provides. In particular, it shall set out therein the requirements to be met by the DLT securities and the issuers or third parties in connection with the admission. The duty to publish a prospectus is governed exclusively by Articles 35–57 of the Financial Services Act of 15 June 2018[^32].
+
+<sup>2</sup> A DLT trading facility that, in addition to DLT securities, admits other assets to trading or to its other services shall issue regulations on the admission of such assets.
+
+<sup>3</sup>
+
+The Federal Council may:
+
+- a. require that DLT securities be admitted to DLT trading facilities only if they meet certain minimum requirements, in particular as regards their integrity and the availability of public information;
+- b. specify which DLT securities and other assets must not be admitted to DLT trading facilities in order to protect financial market participants or the stability or integrity of the financial system.
+
+<sup>4</sup> The DLT trading facility shall monitor compliance with the regulations and impose the sanctions provided for contractually in the event of violations.
+
+###### Art. 73e Additional requirements
+
+<sup>1</sup> For DLT trading facilities that are open to participants under Article 73*c* paragraph 1 letter e, the Federal Council may set requirements for the protection of these participants in addition to the requirements under Articles 73*b*–73*d*.
+
+<sup>2</sup>
+
+For DLT trading facilities that provide central custody, clearing and settlement services, the Federal Council shall set requirements in addition to those under Articles 73*a*–73*d*, in particular with regard to:
+
+- a. the central custody, clearing and settlement of DLT securities;
+- b. collateral;
+- c. capital adequacy;
+- d. risk diversification;
+- e. ancillary services;
+- f. liquidity;
+- g. procedure in the event of a participant's default;
+- h. segregation.
+
+<sup>3</sup> The Federal Council shall base the requirements under paragraph 2 on the requirements for central securities depositories (Arts. 61–73).
+
+<sup>4</sup> Where necessary in order to take account of technology-specific risks, the Federal Council may authorise FINMA to draw up the requirements under paragraph 2.
+
+<sup>5</sup> The competence of the SNB to specify special requirements for systemically important DLT trading facilities by virtue of Article 23 is reserved.
+
+###### Art. 73f Easing of requirements for small DLT trading facilities
+
+<sup>1</sup>
+
+For reasons of proportionality and while taking into account the protective purpose of this Act, the Federal Council may ease the requirements for small DLT trading facilities under Articles 6–21, 27–33 and 37, in particular the requirements on:
+
+- a. separation of the bodies responsible for business management from those responsible for overall management, supervision and control (Art. 8);
+- b. the provision of ancillary services not subject to authorisation or approval by virtue of the financial market legislation (Art. 10);
+- c. the independence of the self-regulatory organisation (Art. 27 para. 2) and of the appeal body (Art. 37 para. 1).
+
+<sup>2</sup> DLT trading facilities are deemed to be small if they pose a low risk in terms of the protection of financial market participants and the proper functioning and stability of the financial system, in particular because the number of participants, the trading volume, the volume of custody assets or the clearing and settlement volume is limited. The Federal Council shall set thresholds.
+
+<sup>3</sup> DLT-Handelssysteme, die Erleichterungen nach diesem Artikel erhalten, sind verpflichtet, dies gegenüber ihren Kundinnen und Kunden offenzulegen. Der Bundesrat regelt die Details.
+
 ## Chapter 5 Trade Repositories
 
 ### Section 1 General Provisions
@@ -861,7 +967,7 @@ The trade repository shall grant the following authorities free access to the da
 The trade repository shall grant a foreign financial market supervisory authority free access to the data it requires to perform its tasks if an agreement regarding cooperation between the competent Swiss and foreign supervisory authorities confirms fulfilment of the following conditions:
 
 - a. The foreign financial market supervisory authority is subject to a statutory confidentiality duty.
-- b. Forwarding of the data by the foreign financial market supervisory authority to other foreign authorities is permitted only if, on transfer to a criminal authority, mutual assistance in accordance with the Mutual Assistance Act of 20 March 1981[^20] is possible.
+- b. Forwarding of the data by the foreign financial market supervisory authority to other foreign authorities is permitted only if, on transfer to a criminal authority, mutual assistance in accordance with the Mutual Assistance Act of 20 March 1981[^33] is possible.
 - c. The Swiss authorities mentioned in Article 77 paragraph 1 have immediate access to trade repositories in the state of the foreign financial market supervisory authority.
 
 <sup>2</sup> The Federal Council shall regulate access to data concerning central bank transactions, taking account of recognised international standards.
@@ -920,9 +1026,9 @@ The Federal Council may define specific duties for payment systems, namely in te
 
 ###### Art. 84 Auditing
 
-<sup>1</sup> Financial market infrastructures and financial groups must instruct an audit firm licensed by the Federal Audit Oversight Authority in accordance with Article 9*a* paragraph 1 AOA[^21] to conduct an audit in accordance with Article 24 of the FINMASA[^22].
+<sup>1</sup> Financial market infrastructures and financial groups must instruct an audit firm licensed by the Federal Audit Oversight Authority in accordance with Article 9*a* paragraph 1 AOA[^34] to conduct an audit in accordance with Article 24 of the FINMASA[^35].
 
-<sup>2</sup> They must have their annual accounts, and if applicable their consolidated accounts, audited by an audit firm subject to state oversight in accordance with the ordinary auditing principles set out in the Code of Obligations (CO)[^23].
+<sup>2</sup> They must have their annual accounts, and if applicable their consolidated accounts, audited by an audit firm subject to state oversight in accordance with the ordinary auditing principles set out in the Code of Obligations (CO)[^36].
 
 <sup>3</sup> FINMA may audit financial market infrastructures directly.
 
@@ -948,7 +1054,7 @@ The liquidation plan must contain details on:
 
 <sup>1</sup>
 
-As a complement to Article 37 FINMASA[^24], FINMA may withdraw authorisation or recognition from a financial market infrastructure if it:
+As a complement to Article 37 FINMASA[^37], FINMA may withdraw authorisation or recognition from a financial market infrastructure if it:
 
 - a. does not use the authorisation within twelve months;
 - b. has not provided services permitted solely with the authorisation during the preceding six months;
@@ -960,15 +1066,15 @@ As a complement to Article 37 FINMASA[^24], FINMA may withdraw authorisation or 
 
 ###### Art. 88 Insolvency measures
 
-<sup>1</sup> Articles 24 to 37 and 37*d* to 37*g*, with the exception of Article 37*g* paragraph 4<sup>bis</sup> of the Banking Act of 8 November 1934[^25] apply by analogy for financial market infrastructures unless this Act contains provisions to the contrary.[^26]
+<sup>1</sup> Articles 24 to 37 and 37*d* to 37*g*, with the exception of Article 37*g* paragraph 4<sup>bis</sup> of the Banking Act of 8 November 1934[^38] apply by analogy for financial market infrastructures unless this Act contains provisions to the contrary.[^39]
 
 <sup>2</sup> In the case of systemically important financial market infrastructures, FINMA shall consult the SNB before taking insolvency measures.
 
 ###### Art. 89 System protection
 
-<sup>1</sup> Insofar as this is possible and to the extent that they are concerned, FINMA shall inform central counterparties, central securities depositories and payment systems in Switzerland and abroad of the insolvency measures it intends to take against a participant and which limit the participant's power of disposal. It shall also inform them of the precise time of entry into effect of the measures.
+<sup>1</sup> Insofar as this is possible and to the extent that they are concerned, FINMA shall inform central counterparties, central securities depositories, payment systems and those DLT trading facilities that provide comparable central custody, clearing or settlement services, in Switzerland and abroad, of the insolvency measures it intends to take against a participant and which limit the participant's power of disposal. It shall also inform them of the precise time of entry into effect of the measures.[^40]
 
-<sup>2</sup> The orders given to a central counterparty, central securities depository or payment system by a participant against which such an insolvency measure has been taken shall be legally enforceable and binding on third parties if:
+<sup>2</sup> The orders given to a central counterparty, central securities depository, payment system or a DLT trading facility that provides comparable central custody, clearing or settlement services by a participant against which such an insolvency measure has been taken shall be legally enforceable and binding on third parties if:[^41]
 
 a. they were introduced before the measure was ordered and were unalterable in accordance with the rules of the financial market infrastructure; or
 
@@ -1031,13 +1137,13 @@ If FINMA postpones the termination of contracts and the exercise of rights to te
 
 The term financial counterparties means:
 
-- a. banks in accordance with Article 1 paragraph 1 of the Banking Act of 8 November 1934[^27];
-- b.[^28] securities firms in accordance with Article 41 FinIA[^29];
-- c. insurance and reinsurance companies in accordance with Article 2 paragraph 1 letter a of the Federal Act of 17 December 2004[^30] on the Supervision of Insurance Companies;
+- a. banks in accordance with Article 1 paragraph 1 of the Banking Act of 8 November 1934[^42];
+- b.[^43] securities firms in accordance with Article 41 FinIA[^44];
+- c. insurance and reinsurance companies in accordance with Article 2 paragraph 1 letter a of the Federal Act of 17 December 2004[^45] on the Supervision of Insurance Companies;
 - d. parent companies of a financial or insurance group or financial or insurance conglomerate;
-- e.[^31] managers of collective assets and fund management companies in accordance with Article 2 paragraph 1 letters c and d FinIA;
+- e.[^46] managers of collective assets and fund management companies in accordance with Article 2 paragraph 1 letters c and d FinIA;
 - f. collective investment schemes in accordance with the Collective Investment Schemes Act;
-- g. occupational pension schemes and investment foundations in accordance with Articles 48 to 53*k* of the Federal Act of 25 June 1982[^32] on Occupational Old Age, Survivors' and Invalidity Pension Provision.
+- g. occupational pension schemes and investment foundations in accordance with Articles 48 to 53*k* of the Federal Act of 25 June 1982[^47] on Occupational Old Age, Survivors' and Invalidity Pension Provision.
 
 <sup>3</sup> Non-financial counterparties are companies that are not financial counterparties.
 
@@ -1211,7 +1317,7 @@ For each transaction, the following must be reported as a minimum:
 
 ###### Art. 106 Retention of supporting documents
 
-Counterparties must retain the supporting documents for their derivatives transactions in accordance with the provisions of Article 958*f* CO[^33].
+Counterparties must retain the supporting documents for their derivatives transactions in accordance with the provisions of Article 958*f* CO[^48].
 
 ### Section 4 Risk Mitigation
 
@@ -1224,7 +1330,7 @@ Counterparties must retain the supporting documents for their derivatives transa
 These duties do not apply to:
 
 - a. derivatives transactions with counterparties in accordance with Article 93 paragraph 4 and Article 94 paragraph 1;
-- b.[^34] currency swaps and currency forward transactions, provided they are settled on a payment versus payment basis;
+- b.[^49] currency swaps and currency forward transactions, provided they are settled on a payment versus payment basis;
 - c. derivatives transactions voluntarily cleared by a central counterparty authorised or recognised by FINMA.
 
 <sup>3</sup> The Federal Council may make provision for further complete or partial exemptions for reasons of proportionality and taking account of recognised international standards.
@@ -1289,7 +1395,6 @@ FINMA determines the derivatives which must be traded via a trading venue or a t
 - a. their degree of legal and operational standardisation;
 - b. their liquidity;
 - c. their trading volumes;
-- [tab]
 - d. the availability of pricing information in the given category;
 - e. the counterparty risks associated with them.
 
@@ -1318,7 +1423,7 @@ The duty to trade in accordance with Article 112 does not apply if:
 
 ###### Art. 116 Responsibilities
 
-<sup>1</sup> The auditors in accordance with Articles 727 and 727*a* CO[^35] shall verify the counterparties' compliance with the provisions of this chapter within the framework of their audits.
+<sup>1</sup> The auditors in accordance with Articles 727 and 727*a* CO[^50] shall verify the counterparties' compliance with the provisions of this chapter within the framework of their audits.
 
 <sup>2</sup> The auditing of supervised parties is governed by the financial market acts.
 
@@ -1328,7 +1433,7 @@ The duty to trade in accordance with Article 112 does not apply if:
 
 <sup>1</sup> The audit companies of supervised parties shall report to FINMA.
 
-<sup>2</sup> The duty to notify in accordance with Article 728*c* paragraphs 1 and 2 CO[^36] applies to auditors of non-supervised parties in the event of infringements with regard to duties under this chapter.
+<sup>2</sup> The duty to notify in accordance with Article 728*c* paragraphs 1 and 2 CO[^51] applies to auditors of non-supervised parties in the event of infringements with regard to duties under this chapter.
 
 <sup>3</sup> If the company fails to take appropriate measures despite the auditors' notification, the auditors shall report the infringements to the Federal Department of Finance.
 
@@ -1440,7 +1545,7 @@ If both Swiss and foreign law are simultaneously applicable to a public takeover
 
 <sup>3</sup> Companies may, prior to their equity securities being admitted to official listing on a stock exchange in accordance with paragraph 1, state in their articles of incorporation that an offeror shall not be bound by the obligation to make a public takeover offer in accordance with Articles 135 and 163.
 
-<sup>4</sup> A company may at any time adopt a provision in accordance with paragraph 3 in its articles of incorporation, provided that this does not prejudice the interests of shareholders within the meaning of Article 706 CO[^37].
+<sup>4</sup> A company may at any time adopt a provision in accordance with paragraph 3 in its articles of incorporation, provided that this does not prejudice the interests of shareholders within the meaning of Article 706 CO[^52].
 
 ###### Art. 126 Takeover Board
 
@@ -1466,7 +1571,7 @@ If both Swiss and foreign law are simultaneously applicable to a public takeover
 
 ###### Art. 128 Review of the offer
 
-<sup>1</sup> The offeror shall, prior to publication, submit the offer to an audit firm licensed by the Federal Audit Oversight Authority in accordance with Article 9*a* paragraph 1 AOA[^38] or to a securities firm for review.
+<sup>1</sup> The offeror shall, prior to publication, submit the offer to an audit firm licensed by the Federal Audit Oversight Authority in accordance with Article 9*a* paragraph 1 AOA[^53] or to a securities firm for review.
 
 <sup>2</sup> The reviewing entity shall check whether the offer is in compliance with the law and the implementing provisions.
 
@@ -1487,7 +1592,7 @@ The Takeover Board shall set out additional provisions relating to:
 - a. the announcement of an offer prior to its publication;
 - b. the contents and the publication of the prospectus as well as the conditions to which an offer can be subjected;
 - c. the rules of fairness applicable to public takeover offers;
-- d. the review of the offer by an audit firm licensed by the Federal Audit Oversight Authority in accordance with Article 9*a* paragraph 1 AOA[^39] or a securities firm;
+- d. the review of the offer by an audit firm licensed by the Federal Audit Oversight Authority in accordance with Article 9*a* paragraph 1 AOA[^54] or a securities firm;
 - e. the offer period and any extension thereof, the conditions under which the offer may be withdrawn or modified and the period within which a seller may withdraw;
 - f. actions in concert with third parties;
 - g. its procedures.
@@ -1577,7 +1682,7 @@ In justified cases, the Takeover Board may grant exemptions from the duty to mak
 
 ###### Art. 139 Proceedings before the Takeover Board
 
-<sup>1</sup> Subject to the following exemptions, the proceedings of the Takeover Board are governed by the provisions of the Federal Act of 20 December 1968[^40] on Administrative Procedure.
+<sup>1</sup> Subject to the following exemptions, the proceedings of the Takeover Board are governed by the provisions of the Federal Act of 20 December 1968[^55] on Administrative Procedure.
 
 <sup>2</sup>
 
@@ -1603,7 +1708,7 @@ In proceedings with regard to public takeover offers, the following have party s
 
 ###### Art. 141 Appeal proceeding before the Federal Administrative Court
 
-<sup>1</sup> An appeal against FINMA rulings regarding public takeover offers may be lodged with the Federal Administrative Court in accordance with the Federal Act of 17 June 2005[^41] on the Federal Administrative Court.
+<sup>1</sup> An appeal against FINMA rulings regarding public takeover offers may be lodged with the Federal Administrative Court in accordance with the Federal Act of 17 June 2005[^56] on the Federal Administrative Court.
 
 <sup>2</sup> The appeal must be lodged within ten days of notification of the decision. It has no suspensive effect.
 
@@ -1617,9 +1722,9 @@ In proceedings with regard to public takeover offers, the following have party s
 
 Any person who has insider information and who knows or should know that it is insider information or who has a recommendation that he or she knows or should know is based on insider information shall behave inadmissibly when he or she:
 
-- a. exploits it to acquire or dispose of securities admitted to trading on a trading venue in Switzerland or to use financial instruments derived from such securities;
+- a.[^57] exploits it to acquire or dispose of securities admitted to trading on a trading venue or DLT trading facility which has its registered office in Switzerland or to use derivatives of such securities;
 - b. discloses it to another;
-- c. exploits it to recommend to another to acquire or dispose of securities admitted to trading on a trading venue in Switzerland or to use financial instruments derived from such securities.
+- c.[^58] exploits it to recommend to another to acquire or dispose of securities admitted to trading on a trading venue or DLT trading facility which has its registered office in Switzerland or to use derivatives of such securities.
 
 <sup>2</sup>
 
@@ -1634,8 +1739,8 @@ The Federal Council shall issue provisions regarding the admissible use of insid
 
 A person behaves inadmissibly when he or she:
 
-- a. publicly disseminates information which he or she knows or should know gives false or misleading signals regarding the supply, demand or price of securities admitted to trading on a trading venue in Switzerland;
-- b. carries out transactions or acquisition or disposal orders which he or she knows or should know give false or misleading signals regarding the supply, demand or price of securities admitted to trading on a trading venue in Switzerland.
+- a. publicly disseminates information which he or she knows or should know gives false or misleading signals regarding the supply, demand or price of securities admitted to trading on a trading venue or DLT trading facility which has its registered office in Switzerland;
+- b. carries out transactions or acquisition or disposal orders which he or she knows or should know give false or misleading signals regarding the supply, demand or price of securities admitted to trading on a trading venue or DLT trading facility which has its registered office in Switzerland.[^59]
 
 <sup>2</sup>
 
@@ -1655,7 +1760,7 @@ If there are sufficient indications that a person has not met the notification d
 
 ###### Art. 145 Supervisory instruments in accordance with the FINMASA
 
-The supervisory instruments detailed in Article 29 paragraphs 1, 30, 32, 34 and 35 FINMASA[^42] apply to all persons who contravene Articles 120, 121, 124, 142 or 143 of this Act.
+The supervisory instruments detailed in Article 29 paragraphs 1, 30, 32, 34 and 35 FINMASA[^60] apply to all persons who contravene Articles 120, 121, 124, 142 or 143 of this Act.
 
 ###### Art. 146 Duty to provide information
 
@@ -1677,7 +1782,7 @@ A custodial sentence not exceeding three years or a monetary penalty shall be im
 
 <sup>2</sup> A custodial sentence not exceeding five years or a monetary penalty shall be imposed on any person who obtains a pecuniary advantage for themselves or another person through an action as detailed in paragraph 1 letter a or c .
 
-<sup>3</sup> A fine not exceeding 250,000 francs shall be imposed on any person who commits the foregoing acts through negligence.[^43]
+<sup>3</sup> A fine not exceeding 250,000 francs shall be imposed on any person who commits the foregoing acts through negligence.[^61]
 
 <sup>4</sup> Any person who violates professional secrecy remains liable to prosecution after termination of the official or employment relationship or exercise of the profession.
 
@@ -1738,21 +1843,21 @@ A fine not exceeding CHF 500,000 shall be imposed on any person who wilfully:
 
 A custodial sentence not exceeding three years or a monetary penalty shall be imposed on any person who as a body or a member of a managing or supervisory body of an issuer or of a company controlling or controlled by them, or as a person who due to their holding or activity has legitimate access to insider information, if they gain a pecuniary advantage for themselves or for another with insider information by:
 
-- a. exploiting it to acquire or dispose of securities admitted to trading on a trading venue in Switzerland or to use derivatives relating to such securities;
+- a.[^62] exploiting it to acquire or dispose of securities admitted to trading on a trading venue or DLT trading facility which has its registered office in Switzerland or to use derivatives of such securities;
 - b. disclosing it to another;
-- c. exploiting it to recommend to another to acquire or dispose of securities admitted to trading on a trading venue in Switzerland or to use derivatives relating to such securities.
+- c.[^63] exploiting it to recommend that another acquire or dispose of securities admitted to trading on a trading venue or DLT trading facility which has its registered office in Switzerland or to use derivatives of such securities.
 
 <sup>2</sup> Any person who through an act set out in paragraph 1 gains a pecuniary advantage exceeding one million francs shall be liable to a custodial sentence not exceeding five years or a monetary penalty.
 
-<sup>3</sup> Any person who gains a pecuniary advantage for themselves or for another by exploiting insider information or a recommendation based on insider information disclosed or given to them by a person referred to in paragraph 1 or acquired through a felony or misdemeanour in order to acquire or dispose of securities admitted to trading on a trading venue in Switzerland or to use derivatives relating to such securities shall be liable to a custodial sentence not exceeding one year or a monetary penalty.
+<sup>3</sup> Any person who gains a pecuniary advantage for themselves or for another by exploiting insider information or a recommendation based on insider information disclosed or given to them by a person referred to in paragraph 1 or acquired through a felony or misdemeanour in order to acquire or dispose of securities admitted to trading on a trading venue or DLT trading facility which has its registered office in Switzerland or in order to use derivatives of such securities shall be liable to a custodial sentence not exceeding one year or to a monetary penalty.[^64]
 
-<sup>4</sup> Any person who is not a person referred to in paragraphs 1 to 3 and yet who gains a pecuniary advantage for themselves or for another by exploiting insider information or a recommendation based on insider information in order to acquire or dispose of securities admitted to trading on a trading venue in Switzerland or to use derivatives relating to securities shall be liable to a fine.
+<sup>4</sup> Any person who is not a person referred to in paragraphs 1 to 3 and yet who gains a pecuniary advantage for themselves or for another by exploiting insider information or a recommendation based on insider information in order to acquire or dispose of securities admitted to trading on a trading venue or DLT trading facility which has its registered office in Switzerland or to use derivatives of such securities shall be liable to a fine.[^65]
 
 ###### Art. 155 Price manipulation
 
 <sup>1</sup>
 
-A custodial sentence not exceeding three years or a monetary penalty shall be imposed on any person who substantially influences the price of securities admitted to trading on a trading venue in Switzerland with the intention of gaining a pecuniary advantage for themselves or for another if they:
+A custodial sentence not exceeding three years or a monetary penalty shall be imposed on any person who, with the intention of gaining a pecuniary advantage for themselves or for another, substantially influences the price of securities admitted to trading on a trading venue or DLT trading facility which has its registered office in Switzerland in that they:[^66]
 
 - a. disseminate false or misleading information against their better knowledge;
 - b. effect acquisitions and sales of such securities directly or indirectly for the benefit of the same person or persons connected for this purpose.
@@ -1819,7 +1924,7 @@ The Federal Council shall determine which derivatives transactions still outstan
 
 <sup>3</sup> It shall bring Articles 112 to 115 (duty to trade via a trading venue or organised trading facility) into force only if and when international developments so require.
 
-Commencement date: 1 January 2016[^44]<br>Art. 112–115: 1 August 2017[^45]
+Commencement date: 1 January 2016[^67]<br>Art. 112–115: 1 August 2017[^68]
 
 Annex
 
@@ -1829,51 +1934,74 @@ Annex
 
 The legislative instruments below are amended as follows:
 
-...[^46]
+...[^69]
 
 [^1]: AS 2015 5339 SR 101
 [^2]: BBl 2014 7483
-[^3]: German text only amended by Annex No II 18 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^4]: SR 956.1
-[^5]: SR 952.0
-[^6]: SR 951.11
-[^7]: Now: in accordance with Art. 21 let. b NBA.
-[^8]: Amended by Annex No II 18 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^9]: SR 954.1
-[^10]: SR 956.1
-[^11]: Term in accordance with Annex No II 18 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901). This modification has been made throughout the text.
-[^12]: Amended by Annex No 5 of the Financial Services Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2019 4417; BBl 2015 8901).
-[^13]: Art. 8 para. 1 let. b and d never came into force.
-[^14]: SR 221.302
-[^15]: SR 950.1
-[^16]: Inserted by Annex No 5 of the Financial Services Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2019 4417; BBl 2015 8901).
-[^17]: Amended by Annex No 5 of the Financial Services Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2019 4417; BBl 2015 8901).
-[^18]: SR 950.1
-[^19]: Inserted by Annex No 5 of the Financial Services Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2019 4417; BBl 2015 8901).
-[^20]: SR 351.1
-[^21]: SR 221.302
-[^22]: SR 956.1
-[^23]: SR 220
-[^24]: SR 956.1
-[^25]: SR 952.0
-[^26]: Amended by Annex No 3 of the FA of 16 March 2018, in force since 1 Jan. 2019 (AS 2018 3263; BBl 2017 4125).
-[^27]: SR 952.0
-[^28]: Amended by Annex No II 18 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^29]: SR 954.1
-[^30]: SR 961.01
-[^31]: Amended by Annex No II 18 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^32]: SR 831.40
-[^33]: SR 220
-[^34]: Amended by Annex No II 18 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^35]: SR 220
+[^3]: Inserted by No I 10 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
+[^4]: Amended by No I 10 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
+[^5]: SR 220
+[^6]: Inserted by No I 10 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
+[^7]: Amended by No I 10 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
+[^8]: German text only amended by Annex No II 18 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^9]: SR 956.1
+[^10]: SR 952.0
+[^11]: Amended by No I 10 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
+[^12]: Amended by No I 10 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
+[^13]: SR 951.11
+[^14]: Now: in accordance with Art. 21 let. b NBA.
+[^15]: Amended by No I 10 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
+[^16]: Amended by Annex No II 18 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^17]: SR 954.1
+[^18]: SR 956.1
+[^19]: Term in accordance with Annex No II 18 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901). This modification has been made throughout the text.
+[^20]: Amended by Annex No 5 of the Financial Services Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2019 4417; BBl 2015 8901).
+[^21]: Art. 8 para. 1 let. b and d never came into force.
+[^22]: SR 221.302
+[^23]: SR 950.1
+[^24]: Inserted by Annex No 5 of the Financial Services Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2019 4417; BBl 2015 8901).
+[^25]: Amended by Annex No 5 of the Financial Services Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2019 4417; BBl 2015 8901).
+[^26]: SR 950.1
+[^27]: Inserted by Annex No 5 of the Financial Services Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2019 4417; BBl 2015 8901).
+[^28]: Amended by No I 10 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
+[^29]: Inserted by No I 10 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
+[^30]: SR 954.1
+[^31]: SR 956.1
+[^32]: SR 950.1
+[^33]: SR 351.1
+[^34]: SR 221.302
+[^35]: SR 956.1
 [^36]: SR 220
-[^37]: SR 220
-[^38]: SR 221.302
-[^39]: SR 221.302
-[^40]: SR 172.021
-[^41]: SR 173.32
-[^42]: SR 956.1
+[^37]: SR 956.1
+[^38]: SR 952.0
+[^39]: Amended by Annex No 3 of the FA of 16 March 2018, in force since 1 Jan. 2019 (AS 2018 3263; BBl 2017 4125).
+[^40]: Amended by No I 10 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
+[^41]: Amended by No I 10 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
+[^42]: SR 952.0
 [^43]: Amended by Annex No II 18 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^44]: FCD of 25 Nov. 2015.
-[^45]: O of 5 July 2017 (AS 2017 3713).
-[^46]: The amendments may be consulted under AS 2015 5339.
+[^44]: SR 954.1
+[^45]: SR 961.01
+[^46]: Amended by Annex No II 18 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^47]: SR 831.40
+[^48]: SR 220
+[^49]: Amended by Annex No II 18 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^50]: SR 220
+[^51]: SR 220
+[^52]: SR 220
+[^53]: SR 221.302
+[^54]: SR 221.302
+[^55]: SR 172.021
+[^56]: SR 173.32
+[^57]: Amended by No I 10 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
+[^58]: Amended by No I 10 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
+[^59]: Amended by No I 10 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
+[^60]: SR 956.1
+[^61]: Amended by Annex No II 18 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^62]: Amended by No I 10 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
+[^63]: Amended by No I 10 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
+[^64]: Amended by No I 10 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
+[^65]: Amended by No I 10 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
+[^66]: Amended by No I 10 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
+[^67]: FCD of 25 Nov. 2015.
+[^68]: O of 5 July 2017 (AS 2017 3713).
+[^69]: The amendments may be consulted under AS 2015 5339.
