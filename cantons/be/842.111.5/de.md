@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "842.111.5"
 title: "Verordnung über die Ausnahmen von der Zulassungseinschränkung für Leistungserbringerinnen und Leistungserbringer zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung"
 lang: "de"
-version: "2021-07-01"
-source: "https://www.lexfind.ch/tolv/207286/de"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/207873/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19914"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Verordnung
 über die Ausnahmen von der Zulassungseinschränkung für
 Leistungserbringerinnen und Leistungserbringer zur Tätigkeit zulasten
 der obligatorischen Krankenpflegeversicherung (ZulaV)
-vom 29.01.2014 (Stand 01.07.2021)
+vom 29.01.2014 (Stand 01.08.2021)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 3 Buchstabe a und Artikel 4 der Verordnung des Bundesrates vom 3. Juli 2013 über die Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung
@@ -46,8 +46,7 @@ Zulassungen im Einzelfall
 1. Ordentliche Zulassungen
 1
 In den übrigen Fachgebieten, die in Anhang 1 der VEZL aufgeführt sind, kann
-das Kantonsarztamt (KAZA) neue Zulassungen bis zu den in Anhang 1 der
-VEZL festgelegten Höchstzahlen erteilen.
+das Gesundheitsamt neue Zulassungen bis zu den in Anhang 1 der VEZL festgelegten Höchstzahlen erteilen. *
 
 1)
 
@@ -62,8 +61,8 @@ SR 832.103
 Art. 3
 2. Ausnahmezulassungen
 1
-Das KAZA kann bei Unterversorgung im begründeten Einzelfall zusätzlich zu
-den in Anhang 1 der VEZL festgelegten Höchstzahlen Ausnahmen im entsprechenden Fachgebiet zulassen.
+Das Gesundheitsamt kann bei Unterversorgung im begründeten Einzelfall zusätzlich zu den in Anhang 1 der VEZL festgelegten Höchstzahlen Ausnahmen
+im entsprechenden Fachgebiet zulassen. *
 2
 
 Ausnahmezulassungen sind unter der Bedingung zu erteilen, dass der Ort, an
@@ -73,7 +72,7 @@ Verfahren
 1
 Gesuche um Erteilung einer Zulassung oder Ausnahmezulassung zulasten
 der obligatorischen Krankenpflegeversicherung sind schriftlich und begründet
-zusammen mit den erforderlichen Unterlagen beim KAZA einzureichen.
+zusammen mit den erforderlichen Unterlagen beim Gesundheitsamt einzureichen. *
 Art. 5
 Gebühren
 1
@@ -111,21 +110,33 @@ Beschluss
 24.08.2016
 15.05.2019
 19.05.2021
+30.06.2021
+30.06.2021
+30.06.2021
 
 Inkrafttreten
 01.02.2014
 01.07.2016
 01.07.2019
 01.07.2021
+01.08.2021
+01.08.2021
+01.08.2021
 
 Element
 Erlass
 Art. 6 Abs. 1
 Art. 6 Abs. 1
 Art. 6 Abs. 1
+Art. 2 Abs. 1
+Art. 3 Abs. 1
+Art. 4 Abs. 1
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -135,6 +146,9 @@ BAG-Fundstelle
 16-055
 19-032
 21-046
+21-057
+21-057
+21-057
 
 842.111.5
 
@@ -143,18 +157,27 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 2 Abs. 1
+Art. 3 Abs. 1
+Art. 4 Abs. 1
 Art. 6 Abs. 1
 Art. 6 Abs. 1
 Art. 6 Abs. 1
 
 Beschluss
 29.01.2014
+30.06.2021
+30.06.2021
+30.06.2021
 24.08.2016
 15.05.2019
 19.05.2021
 
 Inkrafttreten
 01.02.2014
+01.08.2021
+01.08.2021
+01.08.2021
 01.07.2016
 01.07.2019
 01.07.2021
@@ -164,9 +187,15 @@ Erstfassung
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 14-22
+21-057
+21-057
+21-057
 16-055
 19-032
 21-046
