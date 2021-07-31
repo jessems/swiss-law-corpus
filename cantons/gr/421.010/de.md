@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "421.010"
 title: "Verordnung zum Schulgesetz"
 lang: "de"
-version: "2021-03-01"
-source: "https://www.lexfind.ch/tolv/206251/de"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/207838/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8976"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 421.010
 
 Verordnung zum Schulgesetz (Schulverordnung)
-Vom 25. September 2012 (Stand 1. März 2021)
+Vom 25. September 2012 (Stand 1. August 2021)
 
 Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung1) und Art. 97 des Gesetzes für die
 Volksschulen des Kantons Graubünden (Schulgesetz)2)
@@ -258,6 +258,9 @@ Art. 23
 Lektionen pro Halbtag Primarstufe
 1
 Je Halbtag sind auf der Primarstufe in der Regel höchstens vier Lektionen zulässig.
+1bis
+In begründeten Fällen können die Schulträgerschaften maximal fünf Lektionen je
+Halbtag vorsehen. *
 2
 Zwischen den Lektionen ist eine Pause von mindestens fünf Minuten vorzusehen.
 Art. 24
@@ -284,13 +287,14 @@ Unterrichtsfächer
 1. Primarstufe
 1
 Die Lektionentafel für die Primarstufe umfasst Pflichtfächer. *
-2
-Das Fach Religion wird von den Landeskirchen verantwortet und ist als Pflichtfach
-in den Stundenplänen aufzuführen. *
 
 6
 
 421.010
+2
+
+Das Fach Religion wird von den Landeskirchen verantwortet und ist als Pflichtfach
+in den Stundenplänen aufzuführen. *
 Art. 27
 2. Sekundarstufe I
 1
@@ -335,16 +339,16 @@ Die Regierung entscheidet über die Anerkennung einer Sekundarschule als Talscha
 2
 Die Regierung erteilt und entzieht der Talschaftssekundarschule die Bewilligung
 zur Führung der 3. Klasse nach den Bestimmungen des Bundes für Maturitätsschulen.
+
+7
+
+421.010
 Art. 32
 3. Lehrplan
 1
 Grundsätzlich gelten Lehrplan und Lektionentafel der Sekundarschule. Abweichungen, welche durch den Unterricht in den besonderen Fächern bedingt sind, sind
 in einem Konzept darzustellen und bedürfen der Genehmigung des Departements.
-7
-
-421.010
 2
-
 Das Amt kann Schülerinnen und Schüler, welche besondere Fächer belegen, vom
 Besuch einzelner Fächer des ordentlichen Sekundarschullehrplans dispensieren.
 3
@@ -378,6 +382,10 @@ und Schüler an. Bei Bedarf bilden sie Einschulungsklassen für fremdsprachige S
 Der Förderunterricht für Fremdsprachige findet in der Regel während der ordentlichen Unterrichtszeit statt.
 3
 Der Unterricht ist in ganzen oder halben Einheiten zu erteilen.
+
+8
+
+421.010
 Art. 36
 
 Besondere Förderung ausländischer Kinder in ihrer Sprache und
@@ -388,9 +396,6 @@ Kosten in der Sprache, Geschichte und Kultur ihres Landes unterrichtet werden, i
 nach Möglichkeit die notwendige Zeit auch während des üblichen Unterrichts einzuräumen.
 2
 Die Schulträgerschaften stellen dazu Unterrichtslokalitäten unentgeltlich zur Verfügung.
-8
-
-421.010
 Art. 37
 Time-out-Angebote
 1
@@ -425,14 +430,14 @@ des Schuljahres eine Nichtpromotion ausgesprochen werden.
 2
 Der Entscheid betreffend Nichtpromotion wird den Erziehungsberechtigten zusammen mit der Rechtsmittelbelehrung spätestens 20 Tage vor Schuljahresende von der
 zuständigen Klassenlehrperson schriftlich mitgeteilt.
-Art. 41
-Fortsetzung des Schuljahres in unterer Klasse
-1
-Bei Überforderung einer Schülerin oder eines Schülers kann der Schulrat im Einverständnis mit den Erziehungsberechtigten und der Klassenlehrperson ausnahmsweise während des ersten Semesters eine Versetzung in die untere Klasse beschliessen.
 
 9
 
 421.010
+Art. 41
+Fortsetzung des Schuljahres in unterer Klasse
+1
+Bei Überforderung einer Schülerin oder eines Schülers kann der Schulrat im Einverständnis mit den Erziehungsberechtigten und der Klassenlehrperson ausnahmsweise während des ersten Semesters eine Versetzung in die untere Klasse beschliessen.
 Art. 42
 Überspringen einer Klasse
 1
@@ -466,6 +471,10 @@ Schulpflicht, die Audiopädagogik sowie die Massnahmen bei Sehschädigung.
 6
 Die stationäre Betreuung für Kinder mit erheblichen Behinderungen vor Eintritt in
 den Kindergarten umfasst die Tagesstrukturangebote, den Aufenthalt und die Pflege.
+
+10
+
+421.010
 Art. 45
 Schulungs- und Förderformen
 1
@@ -475,9 +484,6 @@ Als teilintegrativ gilt jene Schulungs- und Förderform, bei der einzelne Einhei
 des Unterrichts in Form von Gruppen- oder Einzelunterricht ausserhalb der Regelklasse stattfinden.
 3
 Als separativ gilt jene Schulungs- und Förderform, bei der der Hauptteil des Unterrichts ausserhalb der Regelklasse stattfindet.
-10
-
-421.010
 Art. 46
 
 Gewährleistung des niederschwelligen sonderpädagogischen
@@ -518,7 +524,12 @@ Art. 49
 1
 Die sonderpädagogischen Massnahmen im hochschwelligen Bereich werden durch
 das Amt sichergestellt.
+
+11
+
+421.010
 2
+
 Die Anordnung hochschwelliger sonderpädagogischer Massnahmen setzt eine Abklärung durch die Fachstellen des Amtes oder vom Amt beauftragten Dritten voraus.
 Die Anmeldung zur Abklärung hat durch die Erziehungsberechtigten zu erfolgen.
 Art. 50
@@ -527,10 +538,6 @@ Leistungsaufträge
 Leistungsaufträge an Institutionen der Sonderschulung erstrecken sich in der Regel
 über vier Jahre. Sie regeln insbesondere die Art, die Qualität und die Quantität des
 Angebotes, die Qualifikationen des Personals, die Überprüfung der in Rechnung gestellten Leistungen und die Grundsätze der Leistungsabgeltung.
-
-11
-
-421.010
 Art. 51
 Schülerinnen und Schüler mit besonderen Begabungen
 1
@@ -564,6 +571,9 @@ Schulausschluss
 Der Schulrat hat vor dem Entscheid eines Schulausschlusses den Erziehungsberechtigten Gelegenheit zur schriftlichen oder mündlichen Stellungnahme zu geben.
 Er kann darauf verzichten, wenn sofortiges Handeln notwendig ist.
 
+12
+
+421.010
 5. Die Lehrpersonen
 5.1. ANSTELLUNG UND PFLICHTEN
 Art. 55
@@ -573,10 +583,6 @@ Als Lehrperson ist wählbar, wer einen Fähigkeitsausweis besitzt, welcher dem e
 2
 Bei ausländischen Fähigkeitsausweisen ist dem Amt die Äquivalenzprüfung der
 EDK einzureichen.
-
-12
-
-421.010
 Art. 56
 Obligatorische Weiterbildungskurse
 1
@@ -606,6 +612,10 @@ Lehrpersonen mit einem Vollpensum wird ab dem 55. Altersjahr eine Altersentlastu
 gewährt, in dem die Lehrperson das 55. beziehungsweise 60. Altersjahr erfüllt.
 2
 Die Altersentlastung gilt auch für Lehrpersonen, die bei mehreren Schulträgerschaften angestellt sind.
+
+13
+
+421.010
 Art. 60
 Auflösung Arbeitsverhältnis
 1
@@ -618,11 +628,7 @@ Mindestlohnstufenanstieg
 1
 Nach dem Einstiegslohn folgen 21 jährliche Lohnstufen. Die ersten drei Lohnstufen betragen je 4, die nächsten neun je 3, die nächsten sechs je 2 und die letzten drei
 je 1 Prozent der ersten Lohnstufe.
-13
-
-421.010
 2
-
 Die Schulträgerschaften können auch eine Regelung betreffend Lohnentwicklung
 analog dem kantonalen Personalrecht festlegen.
 
@@ -651,6 +657,9 @@ Beitragsberechtigt für das folgende Schuljahr sind Schulträgerschaften, die bi
 Die Schulträgerschaften sind verpflichtet, Änderungen, die für die Beitragsberechtigung von Bedeutung sind, sowie personelle Änderungen in den Schulleitungen innerhalb von 20 Tagen dem Amt zu melden.
 3
 Die Beiträge an die regionalen Schulleitungen werden den einzelnen Schulträgerschaften gemäss deren Schülerzahl ausgerichtet.
+14
+
+421.010
 Art. 65
 
 Zusatzpauschale für Kleinschulen
@@ -667,12 +676,7 @@ gleichen Schulsprache und -stufe befindet;
 b)
 oder das Einzugsgebiet sehr weitläufig ist und die Mehrheit der Schülerinnen
 und Schüler einen langen Schulweg hat.
-
-14
-
-421.010
 3
-
 Das Departement erstellt jährlich eine Liste der Schulträgerschaften mit abgelege nen Standorten. Für die Erstellung der Liste gilt die Situation Stand Oktober des
 Vorjahres.
 Art. 66
@@ -704,7 +708,11 @@ Kosten für die Stellvertretung.
 2
 Die Beiträge an die Kosten für die Stellvertretungen entsprechen 28 Prozent der
 Anfangsbesoldung einer Lehrperson der entsprechenden Lehrpersonenkategorie. *
+15
+
+421.010
 3
+
 Die Schulträgerschaften kommen für folgende Kosten auf:
 a)
 Entlöhnung der Lehrperson und der Stellvertretung;
@@ -717,10 +725,6 @@ für Kursunterlagen.
 Obligatorische Weiterbildungskurse fallen in der Regel mindestens zur Hälfte in
 die unterrichtsfreie Zeit. Die Dauer der Stellvertretung wird durch das Departement
 festgelegt.
-
-15
-
-421.010
 Art. 70
 2. Voraussetzungen für Beitragsausrichtung
 1
@@ -755,6 +759,10 @@ in Fragen des Unterrichts, der Schulplanung, der Weiterbildung und des Konfliktm
 2
 Das Amt erlässt Richtlinien über die Organisation, Pflichten und Aufgaben und teilt
 das Kantonsgebiet unter Berücksichtigung der Sprachregionen in Inspektoratsbezirke ein.
+
+16
+
+421.010
 Art. 73
 Schulpsychologischer Dienst, Aufgaben
 1
@@ -767,12 +775,7 @@ der Bildungslaufbahn von Kindern und Jugendlichen.
 3
 Neben der Hilfe im Einzelfall wirkt der Schulpsychologische Dienst mit bei der
 Prävention von Schul-, Entwicklungs- und Erziehungsproblemen.
-
-16
-
-421.010
 4
-
 Das Amt erlässt Richtlinien über die Organisation, Pflichten und Aufgaben des
 Schulpsychologischen Dienstes und teilt das Kantonsgebiet in Beratungsregionen
 ein.
@@ -812,7 +815,13 @@ Verordnung über die Promotion an den Volksschulen des Kantons Graubünden
 (Promotionsverordnung) vom 15. Mai 2001;
 l)
 Verordnung über das Übertrittsverfahren in die Volksschul-Oberstufe (Übertrittsverordnung) vom 17. Juni 1996;
-m) Verordnung über die Subventionierung von Schul- und Schulsportanlagen
+
+17
+
+421.010
+m)
+
+Verordnung über die Subventionierung von Schul- und Schulsportanlagen
 (Schulbauverordnung) vom 29. Juni 2010;
 n)
 Verordnung über die Fort- und Weiterbildung von Lehrpersonen der Volksschule und des Kindergartens vom 27. Oktober 1998;
@@ -826,12 +835,7 @@ Verordnung über die sprachliche Förderung fremdsprachiger Kinder in den
 Kindergärten und Volksschulen des Kantons Graubünden vom 25. Juni 1996;
 r)
 Verordnung über die Sonderschulung vom 27. November 2007.
-
-17
-
-421.010
 2
-
 Verweisen geltende Erlasse auf Bestimmungen, die durch diese Verordnung ersetzt
 werden, finden die entsprechenden Bestimmungen dieser Verordnung Anwendung.
 Art. 75
@@ -868,6 +872,7 @@ Beschluss
 11.06.2018
 11.06.2018
 09.02.2021
+29.06.2021
 
 Inkrafttreten
 01.08.2013
@@ -893,6 +898,7 @@ Inkrafttreten
 01.08.2018
 01.08.2018
 01.03.2021
+01.08.2021
 
 Element
 Erlass
@@ -918,6 +924,7 @@ Art. 58 Abs. 1, b)
 Art. 58 Abs. 1, c)
 Art. 69 Abs. 1, a)
 Art. 63 Abs. 2
+Art. 23 Abs. 1bis
 
 Änderung
 Erstfassung
@@ -943,6 +950,7 @@ eingefügt
 eingefügt
 geändert
 aufgehoben
+eingefügt
 
 AGS Fundstelle
 2014-037
@@ -967,6 +975,7 @@ AGS Fundstelle
 2018-007
 2018-007
 2021-006
+2021-024
 
 19
 
@@ -975,6 +984,7 @@ AGS Fundstelle
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 23 Abs. 1bis
 Art. 26 Abs. 1
 Art. 26 Abs. 2
 Art. 27 Abs. 1
@@ -1002,6 +1012,7 @@ Art. 71 Abs. 3
 
 Beschluss
 25.09.2012
+29.06.2021
 11.06.2018
 11.06.2018
 11.06.2018
@@ -1027,6 +1038,7 @@ Beschluss
 
 Inkrafttreten
 01.08.2013
+01.08.2021
 01.08.2018
 01.08.2018
 01.08.2018
@@ -1052,6 +1064,7 @@ Inkrafttreten
 
 Änderung
 Erstfassung
+eingefügt
 geändert
 geändert
 geändert
@@ -1076,6 +1089,7 @@ eingefügt
 eingefügt
 
 AGS Fundstelle
+2021-024
 2018-007
 2018-007
 2018-007

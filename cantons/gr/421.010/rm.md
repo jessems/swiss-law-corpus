@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "421.010"
 title: "Verordnung zum Schulgesetz"
 lang: "rm"
-version: "2021-03-01"
-source: "https://www.lexfind.ch/tolv/206251/rm"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/207838/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8976"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 421.010
 
 Ordinaziun tar la lescha da scola (ordinaziun da scola)
-dals 25-09-2012 (versiun dals 01-03-2021)
+dals 25-09-2012 (versiun dals 01-08-2021)
 
 sa basond sin l'art. 45 al. 1 da la constituziun chantunala 1) e sin l'art. 97 da la lescha
 davart las scolas popularas dal chantun Grischun (lescha da scola) 2)
@@ -302,6 +302,9 @@ Art. 23
 Lecziuns per mez di sin il stgalim primar
 1
 Mintga mez di èn per regla admessas sin il stgalim primar maximalmain 4 lecziuns.
+1bis
+En cas motivads pon las instituziuns responsablas per la scola prevair
+maximalmain 5 lecziuns per mez di. *
 2
 Tranter las lecziuns stoi dar ina pausa d'almain 5 minutas.
 Art. 24
@@ -324,6 +327,9 @@ responsabla per la scola pon er vegnir permess en furma da lecziuns singulas. La
 quantitad totala na dastga betg surpassar 15 dis da scola u il tripel da la dotaziun da
 lecziuns per emna dal stgalim da scola respectiv.
 
+6
+
+421.010
 3.3. CUNTEGNS DIDACTICS, PLAN D'INSTRUCZIUN E MEDS
 D'INSTRUCZIUN
 Art. 26
@@ -332,12 +338,7 @@ Roms d'instrucziun
 1. stgalim primar
 1
 La tavla da lecziuns per il stgalim primar cumpiglia roms obligatorics. *
-
-6
-
-421.010
 2
-
 Per il rom "religiun" èn responsablas las baselgias chantunalas. El sto vegnir
 integrà en ils uraris sco rom obligatoric. *
 Art. 27
@@ -381,6 +382,10 @@ Scolas secundaras da vallada
 La scola secundara da vallada cumpiglia maximalmain 3 classas che suondan la
 6. classa primara. La 3. classa po vegnir manada tenor las disposiziuns federalas per
 scolas da maturitad.
+
+7
+
+421.010
 Art. 31
 2. renconuschientscha
 1
@@ -389,10 +394,6 @@ secundara da vallada, sch'il basegn vegn cumprovà.
 2
 La regenza conceda e retira a la scola secundara da vallada la permissiun da manar
 la 3. classa tenor las disposiziuns federalas per scolas da maturitad.
-
-7
-
-421.010
 Art. 32
 3. plan d'instrucziun
 1
@@ -438,15 +439,16 @@ Purschidas supplementaras per uffants da lingua estra
 Las instituziuns responsablas per la scola mettan a disposiziun ina instrucziun da
 promoziun per scolaras e scolars da lingua estra. En cas da basegn installeschan ellas
 classas da scolarisaziun per scolaras e scolars da lingua estra.
-2
-L'instrucziun da promoziun per scolaras e scolars da lingua estra ha per regla lieu
-durant il temp d'instrucziun ordinari.
-3
-L'instrucziun sto vegnir dada en unitads entiras u en mesas unitads.
 
 8
 
 421.010
+2
+
+L'instrucziun da promoziun per scolaras e scolars da lingua estra ha per regla lieu
+durant il temp d'instrucziun ordinari.
+3
+L'instrucziun sto vegnir dada en unitads entiras u en mesas unitads.
 Art. 36
 Promoziun speziala d'uffants da lingua estra en lur lingua e cultura
 1
@@ -494,14 +496,15 @@ Nunpromoziun
 Per scolaras e scolars che n'èn betg en cas da suandar l'instrucziun tenor il plan
 d'instrucziun e che na cuntanschan betg la finamira da l'instrucziun e da l'emprender
 d'ina classa po vegnir decretada la nunpromoziun la fin da l'onn da scola.
-2
-La decisiun da la nunpromoziun vegn communitgada da la persuna d'instrucziun da
-classa en scrit a las persunas cun la pussanza dals geniturs ensemen cun l'indicaziun
-dals meds legals il pli tard 20 dis avant la fin da l'onn da scola.
 
 9
 
 421.010
+2
+
+La decisiun da la nunpromoziun vegn communitgada da la persuna d'instrucziun da
+classa en scrit a las persunas cun la pussanza dals geniturs ensemen cun l'indicaziun
+dals meds legals il pli tard 20 dis avant la fin da l'onn da scola.
 Art. 41
 Cuntinuaziun da l'onn da scola en la classa pli bassa
 1
@@ -549,13 +552,13 @@ Las mesiras en cas d'in grond basegn da promoziun cumpiglian l'educaziun
 prescolara pedagogic-curativa, la logopedia en la vegliadetgna prescolara e suenter
 ch'il temp da scola obligatoric è ademplì, l'audiopedagogia sco er las mesiras en cas
 da donns da la vesida.
-6
-L'assistenza staziunara d'uffants cun impediments considerabels avant lur entrada
-en scolina cumpiglia las purschidas da structuras dal di, la dimora e la tgira.
-
 10
 
 421.010
+6
+
+L'assistenza staziunara d'uffants cun impediments considerabels avant lur entrada
+en scolina cumpiglia las purschidas da structuras dal di, la dimora e la tgira.
 Art. 45
 Furmas da la scolaziun e da la promoziun
 1
@@ -605,17 +608,16 @@ igl è necessari da realisar mesiras pedagogic-terapeuticas.
 2
 La deliberaziun da scolaras e da scolars da singuls roms dovra la permissiun da
 l'uffizi.
+
+11
+
+421.010
 Art. 49
 3. en il sectur pretensius
 1
 Las mesiras da la pedagogia speziala en il sectur pretensius vegnan garantidas da
 l'uffizi.
-
-11
-
-421.010
 2
-
 L'ordinaziun da mesiras pretensiusas da la pedagogia speziala premetta ch'il post
 spezialisà da l'uffizi u che terzas persunas incumbensadas da l'uffizi hajan fatg ils
 scleriments necessaris. L'annunzia per laschar far quests scleriments sto vegnir fatga
@@ -656,6 +658,9 @@ Assicuranza da responsabladad
 La summa da garanzia per donns da persunas e per donns materials sto importar
 ensemen almain 5 milliuns francs per cas da donn.
 
+12
+
+421.010
 4. Las scolaras ed ils scolars
 Art. 54
 Exclusiun da la scola
@@ -664,9 +669,6 @@ Avant che prender la decisiun sin exclusiun da la scola sto il cussegl da scola 
 pussaivladad a las persunas cun la pussanza dals geniturs da prender posiziun en
 scrit u a bucca. El po desister da quai, sch'igl è necessari d'agir immediatamain.
 
-12
-
-421.010
 5. Las persunas d'instrucziun
 5.1. ENGASCHAMENT ED OBLIGAZIUNS
 Art. 55
@@ -703,6 +705,10 @@ c) * il cuntegn dal congedi da furmaziun supplementara stat per regla en in stre
 connex cun il plan d'instrucziun.
 2
 Il manaschi da scola na dastga betg vegnir pregiuditgà tras il congedi.
+
+13
+
+421.010
 Art. 59
 Facilitaziun da vegliadetgna
 1
@@ -712,12 +718,7 @@ d'instrucziun per emna ed a partir dal 60avel onn da vegliadetgna ina tala da
 3 unitads d'instrucziun per emna. La facilitaziun da vegliadetgna vegn concedida
 davent dal cumenzament da l'onn da scola, en il qual la persuna d'instrucziun
 cumplenescha il 55avel respectivamain il 60avel onn da vegliadetgna.
-
-13
-
-421.010
 2
-
 La facilitaziun da vegliadetgna vala er per persunas d'instrucziun ch'èn
 engaschadas tar pliras instituziuns responsablas per la scola.
 Art. 60
@@ -743,8 +744,11 @@ svilup dal salari analogamain al dretg chantunal da persunal.
 6.1. PRINCIP
 Art. 62 *
 
+14
+
 …
 
+421.010
 6.2. CONTRIBUZIUNS DAL CHANTUN E DA LAS
 INSTITUZIUNS RESPONSABLAS PER LA SCOLA
 Art. 63
@@ -757,10 +761,6 @@ l'instituziun responsabla per la scola il di da referenza da la dumbraziun da la
 scolaras e dals scolars.
 2
 …*
-
-14
-
-421.010
 Art. 64
 Pauschala per la direcziun da la scola
 1
@@ -801,7 +801,12 @@ Las tariffas da partenza da las pauschalas supplementaras per scolas pitschnas
 importan per il stgalim primar maximalmain 4000 francs e per il stgalim secundar I
 maximalmain 1000 francs. Decisiv è il dumber total da scolaras e scolars al lieu da
 scola. *
+
+15
+
+421.010
 2
+
 Il product or dal dumber da scolaras e da scolars multiplitgà cun la tariffa da
 partenza respectiva tenor l'alinea 1 sa reducescha linearmain cun il dumber da
 scolaras e da scolars a 0 francs tar 66 scolaras e scolars.
@@ -810,10 +815,6 @@ Pauschala supplementara per scolas secundaras da vallada
 1
 Imputablas sco pauschala supplementara per scolas secundaras da vallada èn
 sulettamain quellas lecziuns ch'èn vegnidas dadas effectivamain.
-
-15
-
-421.010
 Art. 68
 
 Contribuziuns da la vischnanca e dals geniturs a la scolaziun
@@ -858,6 +859,10 @@ Art. 70
 1
 L'uffizi po colliar il pajament da las contribuziuns cun la cundiziun che la
 furmaziun supplementara vegnia terminada cun success.
+
+16
+
+421.010
 Art. 71
 Pauschalas per transports da scolaras e scolars *
 1
@@ -869,12 +874,7 @@ scolars ed il lieu da scola. L'uffizi fixescha la distanza tranter ils lieus
 correspundents che po vegnir imputada. Decisiv è il register dals lieus da l'uffizi
 federal da statistica. La basa furma l'enquista dal dumber da scolaras e scolars e dal
 lieu da domicil che vegn fatga mintgamai il settember. *
-
-16
-
-421.010
 3
-
 Per in onn da scola e per mintga scolara u scolar importa la pauschala 65 francs per
 kilometer viadi da scola simpel imputabel. *
 
@@ -915,6 +915,9 @@ L'uffizi relascha directivas davart l'organisaziun, davart las obligaziuns e dav
 incumbensas dal servetsch psicologic da scola e divida il territori chantunal en
 regiuns da cussegliaziun.
 
+17
+
+421.010
 8. Disposiziuns finalas
 Art. 74
 Aboliziun dal dretg vertent
@@ -928,11 +931,7 @@ conclus da la regenza davart l'elegibladad da mussadras dals 8 da mars 1994;
 c)
 ordinaziun davart la surveglianza da las scolinas en il chantun Grischun dals
 27 d'october 1998;
-17
-
-421.010
 d)
-
 ordinaziun davart la promoziun d'uffants cun impediments en las scolinas dal
 chantun Grischun dals 2 da fanadur 1996;
 e)
@@ -981,12 +980,16 @@ ordinaziun davart la scolaziun speziala dals 27 da november 2007.
 Sche relaschs vertents renvieschan a disposiziuns che vegnan abolidas tras questa
 ordinaziun, vegnan applitgadas las disposiziuns correspundentas da questa
 ordinaziun.
+
+18
+
+421.010
 Art. 75
 Entrada en vigur
 1
 Questa ordinaziun entra en vigur il 1. d'avust 2013.
 
-18
+19
 
 421.010
 
@@ -1015,6 +1018,9 @@ Conclus
 11-06-2018
 11-06-2018
 09-02-2021
+29-06-2021
+
+20
 
 Entrada en vigur
 01-08-2013
@@ -1040,6 +1046,7 @@ Entrada en vigur
 01-08-2018
 01-08-2018
 01-03-2021
+01-08-2021
 
 Element
 relasch
@@ -1065,6 +1072,7 @@ Art. 58 al. 1, b)
 Art. 58 al. 1, c)
 Art. 69 al. 1, a)
 Art. 63 al. 2
+Art. 23 al. 1bis
 
 Modificaziun
 emprima versiun
@@ -1090,6 +1098,7 @@ integraziun
 integraziun
 midada
 aboliziun
+integraziun
 
 Publicaziun en la CUL
 2014-037
@@ -1114,14 +1123,14 @@ Publicaziun en la CUL
 2018-007
 2018-007
 2021-006
-
-19
+2021-024
 
 421.010
 
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+Art. 23 al. 1bis
 Art. 26 al. 1
 Art. 26 al. 2
 Art. 27 al. 1
@@ -1145,10 +1154,9 @@ Art. 71 al. 1
 Art. 71 al. 2
 Art. 71 al. 3
 
-20
-
 Conclus
 25-09-2012
+29-06-2021
 11-06-2018
 11-06-2018
 11-06-2018
@@ -1174,6 +1182,7 @@ Conclus
 
 Entrada en vigur
 01-08-2013
+01-08-2021
 01-08-2018
 01-08-2018
 01-08-2018
@@ -1199,6 +1208,7 @@ Entrada en vigur
 
 Modificaziun
 emprima versiun
+integraziun
 midada
 midada
 midada
@@ -1223,6 +1233,7 @@ integraziun
 integraziun
 
 Publicaziun en la CUL
+2021-024
 2018-007
 2018-007
 2018-007
@@ -1245,3 +1256,5 @@ Publicaziun en la CUL
 2015-021
 2015-021
 2015-021
+
+21

@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "421.010"
 title: "Verordnung zum Schulgesetz"
 lang: "it"
-version: "2021-03-01"
-source: "https://www.lexfind.ch/tolv/206251/it"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/207838/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8976"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinanza relativa alla legge scolastica (Ordinanza
 scolastica)
-del 25 settembre 2012 (stato 1 marzo 2021)
+del 25 settembre 2012 (stato 1 agosto 2021)
 
 emanata dal Governo il 25 settembre 2012
 visti l'art. 45 cpv. 1 della Costituzione cantonale 1) e l'art. 97 della legge per le scuole
@@ -259,6 +259,8 @@ Art. 23
 Lezioni per mezza giornata nel grado elementare
 1
 Nel grado elementare sono ammesse di regola al massimo quattro lezioni per mezza giornata.
+1bis
+In casi motivati gli enti scolastici possono prevedere un massimo di cinque lezio ni per mezza giornata. *
 2
 Tra le lezioni va prevista una pausa di almeno cinque minuti.
 Art. 24
@@ -292,20 +294,20 @@ Art. 27
 2. Grado secondario I
 1
 La griglia oraria per il grado secondario comprende materie obbligatorie e opzionali. *
+
+6
+
+421.010
 2
+
 La materia religione si svolge sotto la responsabilità delle Chiese riconosciute dallo
 Stato e deve figurare quale materia obbligatoria nei piani delle lezioni. *
 3
 …*
-6
-
-421.010
 4
+…*
 5
-
 …*
-…*
-
 Art. 28
 Scuole e classi bilingui
 1
@@ -343,14 +345,15 @@ scuola secondaria. Le divergenze causate dall'insegnamento delle materie special
 devono essere presentate in un piano e richiedono l'approvazione del Dipartimento.
 2
 L'Ufficio può dispensare dalla frequenza di singole materie del programma didattico ordinario della scuola secondaria allievi iscritti a materie particolari.
-3
-Se la 3a classe viene gestita secondo le disposizioni della Confederazione per le
-scuole di maturità, vengono applicati per analogia il programma didattico e la griglia
-oraria della Scuola cantonale.
 
 7
 
 421.010
+3
+
+Se la 3a classe viene gestita secondo le disposizioni della Confederazione per le
+scuole di maturità, vengono applicati per analogia il programma didattico e la griglia
+oraria della Scuola cantonale.
 Art. 33
 4. Garanzia della qualità
 1
@@ -393,16 +396,15 @@ Ai bambini che non sono di nazionalità svizzera ai quali viene impartito un ins
 lezioni ordinarie.
 2
 Gli enti scolastici mettono gratuitamente a disposizione le aule a questo scopo.
-Art. 37
-Offerte time-out
-1
-Le offerte time-out vanno allestite dagli enti scolastici quali sezioni gestite separatamente.
 
 8
 
 421.010
+Art. 37
+Offerte time-out
+1
+Le offerte time-out vanno allestite dagli enti scolastici quali sezioni gestite separatamente.
 2
-
 Le offerte time-out servono all'istruzione scolastica temporanea, nonché all'osservazione e alla promozione della personalità di allievi che presentano disturbi comportamentali.
 3
 La permanenza può superare i tre mesi solo in casi eccezionali motivati.
@@ -891,6 +893,7 @@ Decisione
 11.06.2018
 11.06.2018
 09.02.2021
+29.06.2021
 
 Entrata in vigore
 01.08.2013
@@ -916,6 +919,7 @@ Entrata in vigore
 01.08.2018
 01.08.2018
 01.03.2021
+01.08.2021
 
 Elemento
 atto normativo
@@ -941,6 +945,7 @@ Art. 58 cpv. 1, b)
 Art. 58 cpv. 1, c)
 Art. 69 cpv. 1, a)
 Art. 63 cpv. 2
+Art. 23 cpv. 1bis
 
 Cambiamento
 prima versione
@@ -966,6 +971,7 @@ introduzione
 introduzione
 modifica
 abrogazione
+introduzione
 
 Rimando AGS
 2014-037
@@ -990,6 +996,7 @@ Rimando AGS
 2018-007
 2018-007
 2021-006
+2021-024
 
 19
 
@@ -998,6 +1005,7 @@ Rimando AGS
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+Art. 23 cpv. 1bis
 Art. 26 cpv. 1
 Art. 26 cpv. 2
 Art. 27 cpv. 1
@@ -1025,6 +1033,7 @@ Art. 71 cpv. 3
 
 Decisione
 25.09.2012
+29.06.2021
 11.06.2018
 11.06.2018
 11.06.2018
@@ -1050,6 +1059,7 @@ Decisione
 
 Entrata in vigore
 01.08.2013
+01.08.2021
 01.08.2018
 01.08.2018
 01.08.2018
@@ -1075,6 +1085,7 @@ Entrata in vigore
 
 Cambiamento
 prima versione
+introduzione
 modifica
 modifica
 modifica
@@ -1099,6 +1110,7 @@ introduzione
 introduzione
 
 Rimando AGS
+2021-024
 2018-007
 2018-007
 2018-007
