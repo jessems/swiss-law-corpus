@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/629"
 title: "Verordnung vom 1. Juni 2012 über die Eigenmittel und Risikoverteilung der Banken und Wertpapierhäuser (Eigenmittelverordnung, ERV)"
 short: "ERV"
 lang: "de"
-version: "2020-03-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/629/20200328/de/xml/fedlex-data-admin-ch-eli-cc-2012-629-20200328-de-xml-1.xml"
+version: "2021-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/629/20210801/de/xml/fedlex-data-admin-ch-eli-cc-2012-629-20210801-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Eigenmittel und Risikoverteilung der Banken <br>und Wer
 
 (Eigenmittelverordnung, ERV)
 
-vom 1. Juni 2012 (Stand am 28. März 2020)
+vom 1. Juni 2012 (Stand am 1. August 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -1952,6 +1952,8 @@ Die Anforderung gemäss Artikel 132 Absatz 2 Buchstabe b beträgt:
 
 <sup>1</sup> Bis zum 31. Dezember 2021 können Banken der Kategorien 4 und 5 nach Anhang 3 BankV[^121] die Umrechnung von Derivaten in ihre Kreditäquivalente im Rahmen des 3. und 4. Titels auch nach der Marktwertmethode nach Artikel 57 in der Fassung vom 1. Juli 2016[^122] vornehmen.
 
+<sup>1bis</sup> Die Übergangsfrist nach Absatz 1 wird bis zum 31. Dezember 2023 verlängert.[^123]
+
 <sup>2</sup> Dies gilt ebenfalls für Banken der Kategorie 3 nach Anhang 3 BankV, die unwesentliche Derivatpositionen haben. Die FINMA erlässt technische Ausführungsbestimmungen.
 
 ###### Art. 148l Zusätzliche Mittel für international tätige systemrelevante Banken
@@ -1971,7 +1973,7 @@ In den Jahren 2020 und 2021 dürfen die Anforderungen nach Artikel 133 Absatz 2 
 
 ###### Art. 149 Aufhebung bisherigen Rechts
 
-Die Eigenmittelverordnung vom 29. September 2006[^123] wird aufgehoben.
+Die Eigenmittelverordnung vom 29. September 2006[^124] wird aufgehoben.
 
 ###### Art. 150 Änderung bisherigen Rechts
 
@@ -1983,7 +1985,7 @@ Die Änderung bisherigen Rechts wird in Anhang 6 geregelt.
 
 <sup>2</sup> Artikel 43 tritt am 1. Januar 2016 in Kraft.
 
-<sup>3</sup> Das Inkrafttreten der Bestimmungen des 5. Titels steht mit Ausnahme der Artikel 126 und 127 unter dem Vorbehalt der Genehmigung durch die Bundesversammlung.[^124]
+<sup>3</sup> Das Inkrafttreten der Bestimmungen des 5. Titels steht mit Ausnahme der Artikel 126 und 127 unter dem Vorbehalt der Genehmigung durch die Bundesversammlung.[^125]
 
 Anhang 1
 
@@ -2135,7 +2137,7 @@ Anhang 6
 
 # Änderung bisherigen Rechts
 
-...[^125]
+...[^126]
 
 Anhang 7
 
@@ -2147,17 +2149,17 @@ Anhang 8
 
 (in % der risikogewichteten Positionen)
 
-| Kategorie nach Anhang 3 BankV<sup>[^126]</sup> | 1 und 2 | 3 | 4 | 5 |
+| Kategorie nach Anhang 3 BankV<sup>[^127]</sup> | 1 und 2 | 3 | 4 | 5 |
 |---|---|---|---|---|
-| Mindesteigenmittel | 8,0 % |  |  |  |
+| **Mindesteigenmittel** | 8,0 % |  |  |  |
 | – davon CET1 | 4,5 % |  |  |  |
 | – davon AT1<br>oder besser | 1,5 % |  |  |  |
 | – davon T2<br>oder besser | 2,0 % |  |  |  |
-| Eigenmittelpuffer | 4,8 % | 4,0 % | 3,2 % | 2,5 % |
+| **Eigenmittelpuffer** | 4,8 % | 4,0 % | 3,2 % | 2,5 % |
 | – davon CET1 | 3,7 % | 3,3 % | 2,9 % | 2,5 % |
 | – davon AT1<br>oder besser | 0,5 % | 0,3 % | 0,1 % | – |
 | – davon T2<br>oder besser | 0,6 % | 0,4 % | 0,2 % | – |
-| Gesamteigenmittelquote | 12,8 % | 12,0 % | 11,2 % | 10,5 % |
+| **Gesamteigenmittelquote** | 12,8 % | 12,0 % | 11,2 % | 10,5 % |
 
 Anhang 9
 
@@ -2317,7 +2319,8 @@ Je weitere 215 Milliarden Franken Gesamtengagement erhöht sich die Anforderung 
 [^120]: Eingefügt durch Ziff. I der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4623).
 [^121]: SR 952.02
 [^122]: AS 2012 5441
-[^123]: [AS 2006 4307, 2008 5363 Anhang Ziff. 8, 2009 6101, 2010 5429 und 2012 3539]
-[^124]: Von der Bundesversammlung genehmigt am 18. Sept. 2012 (BBl 2012 8395).
-[^125]: Die Änderung kann unter AS 2012 5441 konsultiert werden.
-[^126]: SR 952.02
+[^123]: Eingefügt durch Ziff. I 6 der V vom 18. Juni 2021 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 400).
+[^124]: [AS 2006 4307, 2008 5363 Anhang Ziff. 8, 2009 6101, 2010 5429 und 2012 3539]
+[^125]: Von der Bundesversammlung genehmigt am 18. Sept. 2012 (BBl 2012 8395).
+[^126]: Die Änderung kann unter AS 2012 5441 konsultiert werden.
+[^127]: SR 952.02
