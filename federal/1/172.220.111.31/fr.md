@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/485"
 title: "Ordonnance du DFF du 6 décembre 2001 concernant l'ordonnance sur le personnel de la Confédération (O-OPers)"
 short: "O-OPers"
 lang: "fr"
-version: "2021-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/485/20210701/fr/xml/fedlex-data-admin-ch-eli-cc-2001-485-20210701-fr-xml-1.xml"
+version: "2021-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/485/20210801/fr/xml/fedlex-data-admin-ch-eli-cc-2001-485-20210801-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,9 +16,9 @@ Ordonnance du DFF<br>concernant l’ordonnance sur le personnel de la Confédér
 
 (O-OPers)
 
-du 6 décembre 2001 (Etat le 1<sup>er</sup> juillet 2021)
+du 6 décembre 2001 (Etat le 1<sup>er</sup> août 2021)
 
-Le Département fédéral des finances (DFF),*[^1]*
+Le Département fédéral des finances (DFF),[^1]
 
 vu l’art. 116, al. 1, de l’ordonnance du 3 juillet 2001 sur le personnel de la Confédération (OPers)[^2],
 
@@ -560,34 +560,26 @@ Les départements règlent dans leur domaine le remboursement:
 - b. des frais engendrés par la réception d’hôtes suisses ou étrangers;
 - c. des frais engendrés par la représentation de la Confédération.
 
-###### Art. 51a[^95] Soutien des départements à l’accueil extrafamilial d’enfants (art. 75a, al. 1, let. a, OPers)
+###### Art. 51a[^95] Accueil extrafamilial des enfants (art. 75a, al. 1, OPers)[^96]
 
-<sup>1</sup> L’employeur participe aux coûts de l’accueil extrafamilial d’enfants.
+<sup>1</sup> L’employeur participe aux coûts de l’accueil extrafamilial d’enfants sous la forme d’indemnités forfaitaires.[^97]
 
 <sup>2</sup>
 
 Les départements peuvent:
 
-- a.[^96] ...
+- a.[^98] ...
 - b. financer des places de crèche dans des structures externes et les réserver aux enfants de leurs employés.
 
-###### Art. 51b[^97] Remboursement du coût de l’accueil extrafamilial d’enfants (art. 75a, al. 2, OPers)
+###### Art. 51b[^99] Remboursement du coût de l’accueil extrafamilial d’enfants (art. 75a, al. 2, OPers)
 
 <sup>1</sup> La part remboursée des coûts de l’accueil extrafamilial d’enfants est calculée conformément à l’annexe 2.
 
-<sup>2</sup> L’accueil extrafamilial d’un enfant de moins de 18 mois donne droit à un remboursement mensuel maximal de 3600 francs, celui d’un enfant plus âgé à un remboursement mensuel maximal de 2400 francs.
+<sup>2</sup> et <sup>3</sup> …[^100]
 
-<sup>3</sup>
+<sup>4</sup> Le remboursement proportionnel par enfant correspond à la somme des taux d’occupation des personnes formant un ménage commun visées à l’art. 75*b*, let. a, OPers moins 100 %.[^101]
 
-Sont déduits du remboursement:
-
-- a.[^98] ...
-- b. les remboursements consentis par d’autres employeurs, et
-- c. les économies fiscales forfaitaires de l’impôt fédéral direct calculées par l’administration fiscale suite à la déduction pour l’accueil des enfants.
-
-<sup>4</sup> Le remboursement proportionnel par enfant correspond à la somme des taux d’occupation des personnes formant un ménage commun visées à l’art. 75*b*, let. a, OPers moins 100 %.[^99]
-
-###### Art. 51c[^100] Remboursement des frais liés au travail mobile (art. 72, al. 2, let. f, OPers)
+###### Art. 51c[^102] Remboursement des frais liés au travail mobile (art. 72, al. 2, let. f, OPers)
 
 <sup>1</sup> Les employés auxquels l’employeur ne met plus à disposition un poste de travail dans ses locaux pour la totalité du temps de travail réglementaire contractuel reçoivent un forfait annuel. Ce forfait comprend l’indemnité destinée à couvrir la partie de la location des locaux privés utilisés, les coûts liés au mobilier, à l’augmentation de la consommation d’électricité et aux moyens de communication, et d’autres charges éventuelles.
 
@@ -595,11 +587,11 @@ Sont déduits du remboursement:
 
 ###### Art. 52 Prime de fidélité (art. 73 OPers)
 
-<sup>1</sup> La prime de fidélité est échue le jour où l’employé a accompli les années de travail nécessaires.[^101]
+<sup>1</sup> La prime de fidélité est échue le jour où l’employé a accompli les années de travail nécessaires.[^103]
 
 <sup>2</sup> Le congé payé doit être pris dans les cinq années qui suivent la date à laquelle la prime est échue.
 
-<sup>3</sup> Le montant en espèces est fonction des éléments du salaire assurable selon l’annexe 2 OPers perçus par l’employé le jour de l’échéance. La prime de prestations selon l’annexe 2, let. h, OPers n’est pas prise en compte.[^102]
+<sup>3</sup> Le montant en espèces est fonction des éléments du salaire assurable selon l’annexe 2 OPers perçus par l’employé le jour de l’échéance. La prime de prestations selon l’annexe 2, let. h, OPers n’est pas prise en compte.[^104]
 
 <sup>4</sup> En cas d’horaire de travail irrégulier ou de taux d’occupation qui ont varié, la prime de fidélité correspond à la moyenne des taux d’occupation des cinq années précédentes. Le calcul du montant versé en espèces est basé sur un salaire annuel pour un taux d’activité de 100 % à la date à laquelle la prime est échue.
 
@@ -607,19 +599,19 @@ Sont déduits du remboursement:
 
 Si, au moment du versement de la prime de fidélité, l’employé a un taux d’occupation inférieur à la moyenne des taux d’occupation des cinq dernières années, au maximum les jours de congé payé suivants lui sont accordés:
 
-- a.[^103] ...
+- a.[^105] ...
 - b. 11 jours après dix ou quinze années de travail;
-- c. 22 jours après chaque nouvelle tranche de cinq années de travail.[^104]
+- c. 22 jours après chaque nouvelle tranche de cinq années de travail;[^106]
 
-<sup>6</sup> Le reste de la prime de fidélité selon l’al. 5 est versé en espèces.[^105]
+<sup>6</sup> Le reste de la prime de fidélité selon l’al. 5 est versé en espèces.[^107]
 
-<sup>7</sup> En cas de modification du taux d’occupation, le nombre des jours de congé pouvant être pris s’obtient en divisant le total du temps de travail réglementaire des jours de congé non encore pris en vertu de l’ancien taux d’occupation, par le temps de travail réglementaire quotidien en vertu du nouveau taux d’occupation. Les al. 5 et 6 s’appliquent par analogie en ce qui concerne le nombre maximal de jours de congé pouvant être pris.[^106]
+<sup>7</sup> En cas de modification du taux d’occupation, le nombre des jours de congé pouvant être pris s’obtient en divisant le total du temps de travail réglementaire des jours de congé non encore pris en vertu de l’ancien taux d’occupation, par le temps de travail réglementaire quotidien en vertu du nouveau taux d’occupation. Les al. 5 et 6 s’appliquent par analogie en ce qui concerne le nombre maximal de jours de congé pouvant être pris.[^108]
 
-###### Art. 53[^107] Abonnement général et abonnement demi-tarif des CFF (art. 76 OPers)
+###### Art. 53[^109] Abonnement général et abonnement demi-tarif des CFF (art. 76 OPers)
 
 <sup>1</sup>
 
-À partir d’une durée d’engagement contractuelle d’au moins trois mois, les employés ont droit à:[^108]
+À partir d’une durée d’engagement contractuelle d’au moins trois mois, les employés ont droit à:[^110]
 
 - a. un abonnement demi-tarif des CFF remis gratuitement, ou
 - b. un abonnement général «Adulte» des CFF à un prix réduit.
@@ -629,17 +621,17 @@ Si, au moment du versement de la prime de fidélité, l’employé a un taux d�
 Les réductions pour l’abonnement général «Adulte» suivantes sont accordées aux employés qui, avec cet abonnement, effectuent:
 
 - a. jusqu’à 59 voyages de service par an: 25 %;
-- b. 60 voyages de service ou plus par an: 100 %.[^109]
+- b. 60 voyages de service ou plus par an: 100 %.[^111]
 
-<sup>2bis</sup> Est considéré comme voyage de service selon l’al. 2 l’exercice de l’activité professionnelle hors d’un rayon de 10 kilomètres à vol d’oiseau du lieu de travail et du lieu de domicile de l’employé.[^110]
+<sup>2bis</sup> Est considéré comme voyage de service selon l’al. 2 l’exercice de l’activité professionnelle hors d’un rayon de 10 kilomètres à vol d’oiseau du lieu de travail et du lieu de domicile de l’employé.[^112]
 
-<sup>3</sup> Exceptionnellement, un abonnement de parcours ou un autre titre de transport peut être délivré en lieu et place de l’abonnement général selon l’al. 2, let. b, si cette solution est meilleur marché pour la Confédération.[^111]
+<sup>3</sup> Exceptionnellement, un abonnement de parcours ou un autre titre de transport peut être délivré en lieu et place de l’abonnement général selon l’al. 2, let. b, si cette solution est meilleur marché pour la Confédération.[^113]
 
 <sup>4</sup> L’abonnement doit être utilisé pour les voyages de service.
 
-<sup>5</sup> Les employés qui acquièrent un abonnement général à titre privé se voient rembourser 15 % du prix de l’abonnement général «Adulte».[^112]
+<sup>5</sup> Les employés qui acquièrent un abonnement général à titre privé se voient rembourser 15 % du prix de l’abonnement général «Adulte».[^114]
 
-###### Art. 54[^113]
+###### Art. 54[^115]
 
 ## Section 7 Management d’idées
 
@@ -661,13 +653,13 @@ Le management d’idées vise à encourager et exploiter le potentiel de créati
 
 <sup>6</sup> Les primes et les mesures sont inscrites à l’article de compte «rétribution du personnel» et portées à la charge de l’unité d’organisation à qui profite l’idée.
 
-###### Art. 57[^114] Compétences (art. 74 OPers)
+###### Art. 57[^116] Compétences (art. 74 OPers)
 
 Les départements définissent le cercle des participants, l’organisation, les compétences, le système de primes et des prestations, les compétences financières et les domaines d’innovation à encourager.
 
 # Chapitre 5 Devoirs du personnel
 
-###### Art. 58[^115]
+###### Art. 58[^117]
 
 ###### Art. 59 Logement de service (art. 90 OPers)
 
@@ -679,7 +671,7 @@ Les départements définissent le cercle des participants, l’organisation, les
 
 <sup>1</sup> Le revenu obtenu pour une activité exercée au profit de tiers et pris en compte dans le calcul du montant à remettre est calculé une fois par an.
 
-<sup>2</sup> Il correspond aux prestations financières, uniques ou périodiques, obtenues pour l’activité exercée au profit de tiers. Les frais remboursés ne sont pas pris en compte.[^116]
+<sup>2</sup> Il correspond aux prestations financières, uniques ou périodiques, obtenues pour l’activité exercée au profit de tiers. Les frais remboursés ne sont pas pris en compte.[^118]
 
 <sup>3</sup> Le montant à remettre est déduit du salaire mensuel de l’employé, après entente avec lui.
 
@@ -687,11 +679,11 @@ Les départements définissent le cercle des participants, l’organisation, les
 
 <sup>1</sup> L’employé informe l’autorité compétente de son absence pour cause de maladie ou d’accident.
 
-<sup>2</sup> Lorsque son absence dure plus de cinq jours ouvrés, il fournit un certificat médical à l’autorité compétente.[^117] Celle-ci peut raccourcir ce délai en cas d’absences répétées pour cause de maladie.
+<sup>2</sup> Lorsque son absence dure plus de cinq jours ouvrés, il fournit un certificat médical à l’autorité compétente.[^119] Celle-ci peut raccourcir ce délai en cas d’absences répétées pour cause de maladie.
 
-<sup>2bis</sup> Lors de pandémies représentant une menace pour la santé publique, le délai visé à l’al. 2 est étendu à 10 jours ouvrés. Le DFF fixe le début et la fin de la mesure.[^118]
+<sup>2bis</sup> Lors de pandémies représentant une menace pour la santé publique, le délai visé à l’al. 2 est étendu à 10 jours ouvrés. Le DFF fixe le début et la fin de la mesure.[^120]
 
-<sup>2ter</sup> Si l’employé est en incapacité de travail pour cause de maladie ou d’accident pendant au moins trois jours de vacances consécutifs, les jours de vacances concernés peuvent être rattrapés. Si l’incapacité de travail dure plus de cinq jours de vacances consécutifs, les jours de vacances concernés ne peuvent être rattrapés que sur présentation d’un certificat médical. En cas de rattrapage répété de vacances pour cause de maladie ou d’accident, ce délai peut être raccourci.[^119]
+<sup>2ter</sup> Si l’employé est en incapacité de travail pour cause de maladie ou d’accident pendant au moins trois jours de vacances consécutifs, les jours de vacances concernés peuvent être rattrapés. Si l’incapacité de travail dure plus de cinq jours de vacances consécutifs, les jours de vacances concernés ne peuvent être rattrapés que sur présentation d’un certificat médical. En cas de rattrapage répété de vacances pour cause de maladie ou d’accident, ce délai peut être raccourci.[^121]
 
 <sup>3</sup> Au cas où le retour d’un voyage à l’étranger est rendu impossible par une maladie ou par un accident, un médecin doit attester la durée de l’incapacité de voyager.
 
@@ -701,7 +693,7 @@ Les départements définissent le cercle des participants, l’organisation, les
 
 <sup>1</sup> L’employé communique à son unité d’organisation les données conformes à la vérité qui sont nécessaires à la fixation et au versement des prestations de l’employeur, et notamment son domicile, l’âge de ses enfants et les activités qu’il exerce éventuellement au profit de tiers.
 
-<sup>2</sup> Si l’employé a résilié ses rapports de travail et qu’il perçoit des prestations en vertu de l’art. 63 OPers, il communique à l’unité d’organisation dans laquelle il était engagé le montant d’autres rentes ou revenus.[^120]
+<sup>2</sup> Si l’employé a résilié ses rapports de travail et qu’il perçoit des prestations en vertu de l’art. 63 OPers, il communique à l’unité d’organisation dans laquelle il était engagé le montant d’autres rentes ou revenus.[^122]
 
 <sup>3</sup> Les employés doivent être rendus attentifs à leur devoir visé aux al. 1 et 2.
 
@@ -719,11 +711,11 @@ Le comité de suivi des partenaires sociaux assure l’accompagnement de la rém
 
 # Chapitre 7 Dispositions finales
 
-###### Art. 64 et 65[^121]
+###### Art. 64 et 65[^123]
 
-###### Art. 66[^122]
+###### Art. 66[^124]
 
-###### Art. 67[^123]
+###### Art. 67[^125]
 
 ###### Art. 68 Entrée en vigueur
 
@@ -3358,31 +3350,33 @@ Si le taux d’accueil, le nombre de jours par semaine ou le nombre d’heures p
 [^93]: FF 2012 8761
 [^94]: Nouvelle teneur selon le ch. I de l’O du DFF du 12 juin 2015, en vigueur depuis le 1er août 2015 (RO 2015 2249).
 [^95]: Introduit par le ch. I de l’O du DFF du 8 déc. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5967).
-[^96]: Abrogée par le ch. I de l’O du DFF du 25 oct. 2018, avec effet au 1er janv. 2019 (RO 2018 4013).
-[^97]: Introduit par le ch. I de l’O du DFF du 8 déc. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5967).
-[^98]: Abrogée par le ch. I de l’O du DFF du 30 nov. 2012, avec effet au 1er janv. 2013 (RO 2012 6973).
-[^99]: Nouvelle teneur selon le ch. I de l’O du DFF du 26 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4401).
-[^100]: Introduit par le ch. I de l’O du DFF du 14 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 301).
-[^101]: Nouvelle teneur selon le ch. I de l’O du DFF du 31 mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1605).
-[^102]: Nouvelle teneur selon le ch. I de l’O du DFF du 31 mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1605).
-[^103]: Abrogée par le ch. I de l’O du DFF du 7 sept. 2015, avec effet au 1er janv. 2016 (RO 2015 3157).
-[^104]: Introduit par le ch. I de l’O du DFF du 31 mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1605).
-[^105]: Introduit par le ch. I de l’O du DFF du 31 mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1605).
-[^106]: Introduit par le ch. I de l’O du DFF du 12 juin 2015, en vigueur depuis le 1er août 2015 (RO 2015 2249).
-[^107]: Nouvelle teneur selon le ch. I de l’O du DFF du 11 déc. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6575).
-[^108]: Nouvelle teneur selon le ch. I de l’O du DFF du 5 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4515).
-[^109]: Nouvelle teneur selon le ch. I de l’O du DFF du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5399).
-[^110]: Introduit par le ch. I de l’O du DFF du 31 mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1605).
-[^111]: Nouvelle teneur selon le ch. I de l’O du DFF du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5399). Erratum du 8 juin 2021 (RO 2021 326).
-[^112]: Introduit par le ch. I de l’O du DFF du 31 mai 2013 (RO 2013 1605). Nouvelle teneur selon le ch. I de l’O du DFF du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5399).
-[^113]: Abrogé par le ch. I de l’O du DFF du 31 mai 2013, avec effet au 1er juil. 2013 (RO 2013 1605).
-[^114]: Nouvelle teneur selon le ch. I de l’O du DFF du 11 déc. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6575).
+[^96]: Nouvelle teneur selon le ch. I de l’O du DFF du 18 nov. 2020, en vigueur depuis le 1er août 2021 (RO 2020 5399).
+[^97]: Nouvelle teneur selon le ch. I de l’O du DFF du 18 nov. 2020, en vigueur depuis le 1er août 2021 (RO 2020 5399).
+[^98]: Abrogée par le ch. I de l’O du DFF du 25 oct. 2018, avec effet au 1er janv. 2019 (RO 2018 4013).
+[^99]: Introduit par le ch. I de l’O du DFF du 8 déc. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5967).
+[^100]: Abrogés par le ch. I de l’O du DFF du 18 nov. 2020, avec effet au 1er août 2021 (RO 2020 5399).
+[^101]: Nouvelle teneur selon le ch. I de l’O du DFF du 26 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4401).
+[^102]: Introduit par le ch. I de l’O du DFF du 14 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 301).
+[^103]: Nouvelle teneur selon le ch. I de l’O du DFF du 31 mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1605).
+[^104]: Nouvelle teneur selon le ch. I de l’O du DFF du 31 mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1605).
+[^105]: Abrogée par le ch. I de l’O du DFF du 7 sept. 2015, avec effet au 1er janv. 2016 (RO 2015 3157).
+[^106]: Introduit par le ch. I de l’O du DFF du 31 mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1605).
+[^107]: Introduit par le ch. I de l’O du DFF du 31 mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1605).
+[^108]: Introduit par le ch. I de l’O du DFF du 12 juin 2015, en vigueur depuis le 1er août 2015 (RO 2015 2249).
+[^109]: Nouvelle teneur selon le ch. I de l’O du DFF du 11 déc. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6575).
+[^110]: Nouvelle teneur selon le ch. I de l’O du DFF du 5 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4515).
+[^111]: Nouvelle teneur selon le ch. I de l’O du DFF du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5399).
+[^112]: Introduit par le ch. I de l’O du DFF du 31 mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1605).
+[^113]: Nouvelle teneur selon le ch. I de l’O du DFF du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5399). Erratum du 8 juin 2021 (RO 2021 326).
+[^114]: Introduit par le ch. I de l’O du DFF du 31 mai 2013 (RO 2013 1605). Nouvelle teneur selon le ch. I de l’O du DFF du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5399).
 [^115]: Abrogé par le ch. I de l’O du DFF du 31 mai 2013, avec effet au 1er juil. 2013 (RO 2013 1605).
-[^116]: Nouvelle teneur selon le ch. I de l’O du DFF du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3811).
-[^117]: Nouvelle teneur selon le ch. I de l’O du DFF du 22 sept. 2009, en vigueur depuis le 1er oct. 2009 (RO 2009 4771).
-[^118]: Introduit par le ch. I de l’O du DFF du 22 sept. 2009, en vigueur depuis le 1er oct. 2009 (RO 2009 4771).
-[^119]: Introduit par le ch. I de l’O du DFF du 31 mai 2013 (RO 2013 1605). Nouvelle teneur selon le ch. I de l’O du DFF du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3811).
-[^120]: Nouvelle teneur selon le ch. I de l’O du DFF du 12 juin 2015, en vigueur depuis le 1er août 2015 (RO 2015 2249).
-[^121]: Abrogés par le ch. I de l’O du DFF du 31 mai 2013, avec effet au 1er juil. 2013 (RO 2013 1605).
-[^122]: Abrogé par le ch. I 1 de l’O du DFF du 16 juin 2008 modifiant le droit fédéral à la suite du changement de régime de prévoyance de PUBLICA, avec effet au 1er juil. 2008 (RO 2008 2739).
-[^123]: Abrogé par le ch. I de l’O du DFF du 31 mai 2013, avec effet au 1er juil. 2013 (RO 2013 1605).
+[^116]: Nouvelle teneur selon le ch. I de l’O du DFF du 11 déc. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6575).
+[^117]: Abrogé par le ch. I de l’O du DFF du 31 mai 2013, avec effet au 1er juil. 2013 (RO 2013 1605).
+[^118]: Nouvelle teneur selon le ch. I de l’O du DFF du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3811).
+[^119]: Nouvelle teneur selon le ch. I de l’O du DFF du 22 sept. 2009, en vigueur depuis le 1er oct. 2009 (RO 2009 4771).
+[^120]: Introduit par le ch. I de l’O du DFF du 22 sept. 2009, en vigueur depuis le 1er oct. 2009 (RO 2009 4771).
+[^121]: Introduit par le ch. I de l’O du DFF du 31 mai 2013 (RO 2013 1605). Nouvelle teneur selon le ch. I de l’O du DFF du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3811).
+[^122]: Nouvelle teneur selon le ch. I de l’O du DFF du 12 juin 2015, en vigueur depuis le 1er août 2015 (RO 2015 2249).
+[^123]: Abrogés par le ch. I de l’O du DFF du 31 mai 2013, avec effet au 1er juil. 2013 (RO 2013 1605).
+[^124]: Abrogé par le ch. I 1 de l’O du DFF du 16 juin 2008 modifiant le droit fédéral à la suite du changement de régime de prévoyance de PUBLICA, avec effet au 1er juil. 2008 (RO 2008 2739).
+[^125]: Abrogé par le ch. I de l’O du DFF du 31 mai 2013, avec effet au 1er juil. 2013 (RO 2013 1605).
