@@ -4,8 +4,8 @@ sr: "0.632.314.491"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2477_2477_2477"
 title: "Accord du 17 septembre 1992 entre les Etats de l'AELE et Israël (avec prot., conclusions)"
 lang: "fr"
-version: "2010-07-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2477_2477_2477/20100705/fr/xml/fedlex-data-admin-ch-eli-cc-1993-2477_2477_2477-20100705-fr-xml-1.xml"
+version: "2021-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2477_2477_2477/20210801/fr/xml/fedlex-data-admin-ch-eli-cc-1993-2477_2477_2477-20210801-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,39 +13,39 @@ format: "akn"
 
 RO **1993** 2477; FF **1993** I 293
 
-Traduction*[^1]*
+Traduction
 
-Accord <br>entre les Etats de l’AELE et Israël
+Accord <br>entre les États de l’AELE et Israël
 
-Conclu à Genève le 17 septembre 1992 <br>Approuvé par l’Assemblée fédérale le 17 mars 1993[^2] <br>Instrument de ratification déposé par la Suisse le 11 mai 1993 <br>Entré en vigueur pour la Suisse le 1<sup>er</sup> juillet 1993
+Conclu à Genève le 17 septembre 1992 <br>Approuvé par l’Assemblée fédérale le 17 mars 1993[^1] <br>Instrument de ratification déposé par la Suisse le 11 mai 1993 <br>Entré en vigueur pour la Suisse le 1<sup>er</sup> juillet 1993
 
-(Etat le 5 juillet 2010)
+(Etat le 1<sup>er</sup> août 2021)
 
 Préambule
 
 La République d’Autriche, la République de Finlande, la République d’Islande, <br>la Principauté de Liechtenstein, le Royaume de Norvège, le Royaume de Suède, <br>la Confédération suisse
 
-(ci‑après dénommés les Etats de l’AELE)
+(ci‑après dénommés les États de l’AELE)
 
-et <br>l’Etat d’Israël
+et <br>l’État d’Israël
 
 (ci‑après dénommé Israël),
 
-vu la Convention instituant l’Association européenne de libre‑échange (AELE)[^3],
+vu la Convention instituant l’Association européenne de libre‑échange (AELE)[^2],
 
 vu les accords de libre‑échange et les instruments y relatifs passés entre Israël et ses principaux partenaires commerciaux,
 
-vu la coopération qui s’est établie à la faveur des accords précités, ainsi qu’entre les différents Etats de l’AELE et Israël,
+vu la coopération qui s’est établie à la faveur des accords précités, ainsi qu’entre les différents États de l’AELE et Israël,
 
 manifestant leur volonté de prendre des mesures afin de promouvoir le développement harmonieux de leurs échanges commerciaux, et aussi d’accroître et de diversifier leur coopération mutuelle dans des domaines d’intérêt commun, y compris dans des domaines non couverts par le présent Accord, créant ainsi un cadre et un milieu stimulant, fondés sur l’égalité de traitement, la non‑discrimination et un ensemble équilibré de droits et d’obligations,
 
-rappelant l’intérêt réciproque que les Etats de l’AELE et Israël portent à la consolidation permanente du système multilatéral d’échanges et eu égard à leur qualité de Parties contractantes à l’Accord général sur les tarifs douaniers et le commerce[^4], dont les clauses et les instruments constituent l’un des fondements de leur politique commerciale extérieure,
+rappelant l’intérêt réciproque que les États de l’AELE et Israël portent à la consolidation permanente du système multilatéral d’échanges et eu égard à leur qualité de Parties contractantes à l’Accord général sur les tarifs douaniers et le commerce[^3], dont les clauses et les instruments constituent l’un des fondements de leur politique commerciale extérieure,
 
-résolus à prendre à cette fin des dispositions visant l’abolition progressive des obstacles aux échanges entre les Etats de l’AELE et Israël conformément aux prescriptions de l’Accord général sur les tarifs douaniers et le commerce, notamment à ses clauses relatives à l’établissement de zones de libre‑échange,
+résolus à prendre à cette fin des dispositions visant l’abolition progressive des obstacles aux échanges entre les États de l’AELE et Israël conformément aux prescriptions de l’Accord général sur les tarifs douaniers et le commerce, notamment à ses clauses relatives à l’établissement de zones de libre‑échange,
 
-confirmant leur commun désir de voir les Etats de l’AELE et Israël prendre une part de plus en plus active au processus d’intégration économique,
+confirmant leur commun désir de voir les États de l’AELE et Israël prendre une part de plus en plus active au processus d’intégration économique,
 
-considérant qu’aucune disposition du présent Accord ne saurait être interprétée comme exemptant les Etats Parties de cet Accord (ci‑après dénommés les Parties) des obligations découlant d’autres accords internationaux,
+considérant qu’aucune disposition du présent Accord ne saurait être interprétée comme exemptant les États Parties de cet Accord (ci‑après dénommés les Parties) des obligations découlant d’autres accords internationaux,
 
 ont décidé, dans la poursuite de ces objectifs, de conclure l’Accord ci‑après:
 
@@ -53,10 +53,10 @@ ont décidé, dans la poursuite de ces objectifs, de conclure l’Accord ci‑ap
 
 Le présent Accord a pour objectifs:
 
-- a) de promouvoir, par l’expansion de leurs échanges commerciaux réciproques, le développement harmonieux des relations économiques entre les Etats de l’AELE et Israël;
-- b) d’assurer aux échanges entre les Etats de l’AELE et Israël des conditions équitables de concurrence;
+- a) de promouvoir, par l’expansion de leurs échanges commerciaux réciproques, le développement harmonieux des relations économiques entre les États de l’AELE et Israël;
+- b) d’assurer aux échanges entre les États de l’AELE et Israël des conditions équitables de concurrence;
 - c) de contribuer ainsi, par l’élimination d’obstacles aux échanges, au développement harmonieux et à l’expansion du commerce mondial;
-- d) d’améliorer la coopération entre les Etats de l’AELE et Israël.
+- d) d’améliorer la coopération entre les États de l’AELE et Israël.
 
 ###### Art. 2 Champ d’application
 
@@ -68,11 +68,11 @@ L’Accord s’applique:
 - b) aux produits figurant au protocole A. compte tenu des modalités particulières prévues dans ce protocole;
 - c) au poisson et aux autres produits de la mer qui figurent à l’annexe II;
 
-originaires d’un Etat de l’AELE ou d’Israël.
+originaires d’un État de l’AELE ou d’Israël.
 
 <sup>2.</sup> Les dispositions concernant le commerce des produits agricoles qui ne sont pas couvertes par le par. 1 se trouvent à l’art. 11.
 
-<sup>3.</sup> Le présent Accord s’applique aux relations commerciales entre, d’une part, chacun des Etats de l’AELE et, d’autre part, Israël. Il ne s’applique pas aux relations entre Etats de l’AELE, sauf disposition contraire du présent Accord.
+<sup>3.</sup> Le présent Accord s’applique aux relations commerciales entre, d’une part, chacun des États de l’AELE et, d’autre part, Israël. Il ne s’applique pas aux relations entre États de l’AELE, sauf disposition contraire du présent Accord.
 
 ###### Art. 3 Règles d’origine
 
@@ -80,15 +80,15 @@ originaires d’un Etat de l’AELE ou d’Israël.
 
 <sup>2.</sup> Les Parties adoptent les mesures, y compris les examens périodiques et les arrangements relatifs à la coopération administrative, propres à assurer l’application effective et harmonieuse des dispositions des art. 4 à 7, 12 et de l’art. 21, en tenant compte de la nécessité de réduire autant que possible les formalités auxquelles sont soumis les échanges, et de trouver des solutions mutuellement satisfaisantes à toutes les difficultés que soulève l’application de ces dispositions.
 
-<sup>3.</sup> Le Protocole E énonce les règles de l’entraide administrative en matière de douane.[^5]
+<sup>3.</sup> Le Protocole E énonce les règles de l’entraide administrative en matière de douane.[^4]
 
 ###### Art. 4 Droits de douane à l’importation et taxes d’effet équivalent
 
-<sup>1.</sup> Aucuns nouveaux droit de douane à limportation et taxe d’effet équivalent ne seront introduits dans les échanges entre les Etats de l’AELE et Israël.
+<sup>1.</sup> Aucuns nouveaux droit de douane à limportation et taxe d’effet équivalent ne seront introduits dans les échanges entre les États de l’AELE et Israël.
 
-<sup>2.</sup> A l’entrée en vigueur du présent Accord, les Etats de l’AELE aboliront tous les droits de douane à l’importation et toutes les taxes d’effet équivalent pour les produits en provenance d’Israël.
+<sup>2.</sup> À l’entrée en vigueur du présent Accord, les États de l’AELE aboliront tous les droits de douane à l’importation et toutes les taxes d’effet équivalent pour les produits en provenance d’Israël.
 
-<sup>3.</sup> A l’entrée en vigueur du présent Accord, Israël abolira tous les droits de douane à l’importation et toutes les taxes d’effet équivalent pour les produits en provenance d’un Etat de l’AELE.
+<sup>3.</sup> À l’entrée en vigueur du présent Accord, Israël abolira tous les droits de douane à l’importation et toutes les taxes d’effet équivalent pour les produits en provenance d’un État de l’AELE.
 
 ###### Art. 5 Droits de douane à caractère fiscal
 
@@ -98,55 +98,55 @@ originaires d’un Etat de l’AELE ou d’Israël.
 
 ###### Art. 6 Droits de douane à l’exportation et taxes d’effet équivalent
 
-<sup>1.</sup> Aucun nouveau droit de douane à l’exportation ni nouvelle taxe d’effet équivalent ne sera introduit dans les échanges entre les Etats de l’AELE et Israël.
+<sup>1.</sup> Aucun nouveau droit de douane à l’exportation ni nouvelle taxe d’effet équivalent ne sera introduit dans les échanges entre les États de l’AELE et Israël.
 
-<sup>2.</sup> A l’entrée en vigueur du présent Accord, les droits de douane à l’exportation et les taxes d’effet équivalent seront abolis, sous réserve des dispositions de l’annexe III.
+<sup>2.</sup> À l’entrée en vigueur du présent Accord, les droits de douane à l’exportation et les taxes d’effet équivalent seront abolis, sous réserve des dispositions de l’annexe III.
 
 ###### Art. 7 Restrictions quantitatives et mesures d’effet équivalent
 
-<sup>1.</sup> Aucune nouvelle restriction quantitative à l’importation ou à l’exportation, ni nouvelle mesure d’effet équivalent ne seront introduites dans les échanges entre les Etats de l’AELE et Israël.
+<sup>1.</sup> Aucune nouvelle restriction quantitative à l’importation ou à l’exportation, ni nouvelle mesure d’effet équivalent ne seront introduites dans les échanges entre les États de l’AELE et Israël.
 
-<sup>2.</sup> A l’entrée en vigueur du présent Accord, les restrictions quantitatives à l’importation et à l’exportation et les mesures d’effet équivalent seront abolies, sous réserve des dispositions de l’annexe IV.
+<sup>2.</sup> À l’entrée en vigueur du présent Accord, les restrictions quantitatives à l’importation et à l’exportation et les mesures d’effet équivalent seront abolies, sous réserve des dispositions de l’annexe IV.
 
-<sup>3.</sup> Aux fins du présent Accord, l’expression «restrictions quantitatives et mesures d’effet équivalent» désigne des interdictions ou limitations des importations ou des exportations, dans un Etat de l’AELE en provenance d’Israël ou en Israël en provenance d’un Etat de l’AELE, sous forme de contingents, de licences d’importation ou d’exportation, ou d’autres mesures et prescriptions administratives ayant pour effet d’entraver les échanges.
+<sup>3.</sup> Aux fins du présent Accord, l’expression «restrictions quantitatives et mesures d’effet équivalent» désigne des interdictions ou limitations des importations ou des exportations, dans un État de l’AELE en provenance d’Israël ou en Israël en provenance d’un État de l’AELE, sous forme de contingents, de licences d’importation ou d’exportation, ou d’autres mesures et prescriptions administratives ayant pour effet d’entraver les échanges.
 
 ###### Art. 8 Raisons non économiques justifiant les restrictions
 
-Le présent Accord ne fait pas obstacle aux interdictions ou restrictions d’importation, d’exportation ou de transit de marchandises justifiées par des raisons de moralité publique, d’ordre public, de sécurité publique, de protection de la santé et de la vie des personnes et des animaux ou de préservation des végétaux et de l’environnement, de protection des trésors nationaux ayant une valeur artistique, historique ou archéologique, ou de protection de la propriété intellectuelle. Toutefois, ces interdictions ou restrictions ne doivent constituer ni un moyen de discrimination arbitraire ni une restriction déguisée dans le commerce entre les Etats de l’AELE et Israël.
+Le présent Accord ne fait pas obstacle aux interdictions ou restrictions d’importation, d’exportation ou de transit de marchandises justifiées par des raisons de moralité publique, d’ordre public, de sécurité publique, de protection de la santé et de la vie des personnes et des animaux ou de préservation des végétaux et de l’environnement, de protection des trésors nationaux ayant une valeur artistique, historique ou archéologique, ou de protection de la propriété intellectuelle. Toutefois, ces interdictions ou restrictions ne doivent constituer ni un moyen de discrimination arbitraire ni une restriction déguisée dans le commerce entre les États de l’AELE et Israël.
 
-###### Art. 9 Monopoles d’Etat
+###### Art. 9 Monopoles d’État
 
-<sup>1.</sup> Les Parties veilleront à ce que tout monopole d’Etat présentant un caractère commercial soit aménagé afin d’exclure, dans les conditions d’approvisionnement et de commercialisation, toute discrimination entre ressortissants des Etats de l’AELE et ressortissants d’Israël.
+<sup>1.</sup> Les Parties veilleront à ce que tout monopole d’État présentant un caractère commercial soit aménagé afin d’exclure, dans les conditions d’approvisionnement et de commercialisation, toute discrimination entre ressortissants des États de l’AELE et ressortissants d’Israël.
 
-<sup>2.</sup> Les dispositions du présent article s’appliquent à tout organisme par lequel les autorités compétentes des Parties, de jure ou de facto, contrôlent, dirigent ou influencent sensiblement, directement ou indirectement, les importations ou les exportations entre Parties. Ces dispositions s’appliquent également aux monopoles d’Etat délégués à d’autres par l’Etat concerné.
+<sup>2.</sup> Les dispositions du présent article s’appliquent à tout organisme par lequel les autorités compétentes des Parties, de jure ou de facto, contrôlent, dirigent ou influencent sensiblement, directement ou indirectement, les importations ou les exportations entre Parties. Ces dispositions s’appliquent également aux monopoles d’État délégués à d’autres par l’État concerné.
 
 ###### Art. 10 Règlements techniques
 
 <sup>1.</sup> Les Parties reconnaissent le rôle important que jouent les normes et règlements techniques internationaux harmonisés pour le développement des échanges commerciaux.
 
-<sup>2.</sup> Elles confirment une fois de plus leur adhésion à l’accord général du GATT relatif aux obstacles techniques au commerce[^6] et à ses procédures.
+<sup>2.</sup> Elles confirment une fois de plus leur adhésion à l’accord général du GATT relatif aux obstacles techniques au commerce[^5] et à ses procédures.
 
 <sup>3.</sup> Les Parties pourront, dans le cadre du Comité mixte, tenir des consultations lorsqu’une Partie estimera qu’une autre Partie n’a pas rempli ses obligations de façon satisfaisante, en particulier lorsqu’une Partie estimera qu’une autre Partie a pris des mesures susceptibles de créer – ou ayant créé – un obstacle aux échanges.
 
 <sup>4.</sup> Les Parties sont convenues d’ouvrir des discussions sur les possibilités de coopérer plus étroitement dans le domaine des tests et de la certification en vue de favoriser plus encore les échanges.
 
-###### Art. 11 Echanges de produits agricoles
+###### Art. 11 Échanges de produits agricoles
 
 <sup>1.</sup> Les Parties se déclarent prêtes à favoriser, dans le respect de leur politique agricole, le développement harmonieux des échanges de produits agricoles.
 
-<sup>2.</sup> Dans la poursuite de cet objectif, chacun des Etats de l’AELE et Israël ont conclu un arrangement bilatéral prévoyant des mesures propres à faciliter les échanges de produits agricoles.
+<sup>2.</sup> Dans la poursuite de cet objectif, chacun des États de l’AELE et Israël ont conclu un arrangement bilatéral prévoyant des mesures propres à faciliter les échanges de produits agricoles.
 
 <sup>3.</sup> En matière vétérinaire, sanitaire et phytosanitaire, les Parties appliquent leur réglementation de manière non discriminatoire et s’abstiennent d’introduire de nouvelles mesures ayant pour effet d’entraver indûment les échanges.
 
 ###### Art. 12 Impositions intérieures
 
-<sup>1.</sup> Les Parties s’abstiennent de toute mesure ou pratique de nature fiscale interne établissant, directement ou indirectement, une discrimination entre les produits d’un Etat de l’AELE et les produits similaires originaires d’Israël.
+<sup>1.</sup> Les Parties s’abstiennent de toute mesure ou pratique de nature fiscale interne établissant, directement ou indirectement, une discrimination entre les produits d’un État de l’AELE et les produits similaires originaires d’Israël.
 
 <sup>2.</sup> Les produits exportés vers le territoire de l’une des Parties ne peuvent bénéficier d’une ristourne d’imposition intérieure qui dépasse le montant de l’imposition intérieure dont ils ont été frappés directement ou indirectement.
 
 ###### Art. 13 Paiements
 
-<sup>1.</sup> Les paiements afférents aux échanges de marchandises entre un Etat de l’AELE et Israël, ainsi que le transfert de ces paiements vers le territoire de la Partie dans lequel réside le créancier, ne sont soumis à aucune restriction.
+<sup>1.</sup> Les paiements afférents aux échanges de marchandises entre un État de l’AELE et Israël, ainsi que le transfert de ces paiements vers le territoire de la Partie dans lequel réside le créancier, ne sont soumis à aucune restriction.
 
 <sup>2.</sup> Les Parties s’abstiennent de toute restriction de change ou administrative concernant l’octroi, le remboursement ou l’acceptation des crédits à court et à moyen terme couvrant des transactions commerciales auxquelles participe un résident.
 
@@ -156,13 +156,13 @@ Le présent Accord ne fait pas obstacle aux interdictions ou restrictions d’im
 
 <sup>1.</sup> Les Parties considèrent la libéralisation effective de leurs marchés publics respectifs comme partie intégrante des objectifs de l’Accord.
 
-<sup>2.</sup> A l’entrée en vigueur du présent Accord, chacune des Parties ouvrira aux entreprises des autres Parties l’accès aux procédures de participation à ses marchés publics, sur une base de réciprocité, conformément à l’Accord sur les marchés publics du 12 avril 1979[^7], modifié par le protocole d’amendements du 2 février 1987, négocié sous les auspices de l’Accord général sur les tarifs douaniers et le commerce.
+<sup>2.</sup> À l’entrée en vigueur du présent Accord, chacune des Parties ouvrira aux entreprises des autres Parties l’accès aux procédures de participation à ses marchés publics, sur une base de réciprocité, conformément à l’Accord sur les marchés publics du 12 avril 1979[^6], modifié par le protocole d’amendements du 2 février 1987, négocié sous les auspices de l’Accord général sur les tarifs douaniers et le commerce.
 
 <sup>3.</sup>
 
-Tenant compte des règles et disciplines convenues dans le cadre de l’Accord général sur les tarifs douaniers et le commerce ainsi qu’avec des Etats tiers en ce domaine, les Parties prévoient d’étendre le champ d’application du par. 2 ci‑dessus après l’entrée en vigueur du présent Accord, conformément aux dispositions ci‑après:
+Tenant compte des règles et disciplines convenues dans le cadre de l’Accord général sur les tarifs douaniers et le commerce ainsi qu’avec des États tiers en ce domaine, les Parties prévoient d’étendre le champ d’application du par. 2 ci‑dessus après l’entrée en vigueur du présent Accord, conformément aux dispositions ci‑après:
 
-- a) Les Parties conviennent de poursuivre leurs efforts pour assurer la transparence effective, le libre‑accès et la non‑discrimination entre les fournisseurs potentiels des Parties. A cette fin, les Parties adapteront progressivement les conditions et procédures pratiques pertinentes qui régissent la participation aux appels d’offres des autorités et des entreprises publiques, et des entreprises privées à qui ont été conférés des droits exclusifs ou spéciaux.
+- a) Les Parties conviennent de poursuivre leurs efforts pour assurer la transparence effective, le libre‑accès et la non‑discrimination entre les fournisseurs potentiels des Parties. À cette fin, les Parties adapteront progressivement les conditions et procédures pratiques pertinentes qui régissent la participation aux appels d’offres des autorités et des entreprises publiques, et des entreprises privées à qui ont été conférés des droits exclusifs ou spéciaux.
 - b) Les Parties conviennent de s’en remettre au Comité mixte pour décider dans les meilleurs délais de toutes les modalités pratiques d’adaptation, y compris la portée, le calendrier et les règles pour cette adaptation, en tenant compte de la nécessité de maintenir entre les Parties un équilibre rigoureux des droits et des obligations.
 
 <sup>4.</sup> Dès que cela sera raisonnablement possible après l’entrée en vigueur du présent Accord, le Comité mixte ouvrira des discussions en vue d’aboutir à un accord sur l’extension progressive de la liste des entreprises publiques ainsi que des entreprises d’approvisionnement couvertes par les présentes dispositions pour ce qui est de leurs achats de marchandises dépassant les seuils requis.
@@ -175,7 +175,7 @@ Tenant compte des règles et disciplines convenues dans le cadre de l’Accord g
 
 <sup>3.</sup>
 
-En matière de propriété intellectuelle, les Parties ne soumettront pas les ressortissants des autres Parties à un traitement moins favorable que celui qu’elles accordent aux ressortissants de tout autre Etat. Tout avantage ou privilège, toute faveur ou immunité découlant:
+En matière de propriété intellectuelle, les Parties ne soumettront pas les ressortissants des autres Parties à un traitement moins favorable que celui qu’elles accordent aux ressortissants de tout autre État. Tout avantage ou privilège, toute faveur ou immunité découlant:
 
 - a) d’accords bilatéraux en vigueur pour une Partie au moment de l’entrée en vigueur du présent Accord et notifiés aux autres Parties au plus tard avant ladite entrée en vigueur,
 - b) d’accords multilatéraux existants et futurs, y compris les accords régionaux relatifs à l’intégration économique auxquels les Parties ne sont pas toutes parties,
@@ -188,19 +188,19 @@ peut être exempté de cette obligation, à condition que cela ne constitue pas 
 
 <sup>6.</sup> Lorsqu’une Partie estime qu’une autre Partie a failli à ses obligations au sens du présent article et de son annexe, elle peut prendre les mesures appropriées dans les conditions et selon les procédures prévues à l’art. 23.
 
-<sup>7.</sup> Les Parties conviendront des modalités appropriées relatives à l’assistance technique et à la coopération entre leurs autorités respectives. A cette fin, elles coordonneront leurs efforts avec les organisations internationales compétentes.
+<sup>7.</sup> Les Parties conviendront des modalités appropriées relatives à l’assistance technique et à la coopération entre leurs autorités respectives. À cette fin, elles coordonneront leurs efforts avec les organisations internationales compétentes.
 
 ###### Art. 16 Exécution des obligations
 
 <sup>1.</sup> Les Parties prennent toutes les mesures nécessaires à la réalisation des objectifs de l’Accord et à l’exécution de leurs obligations aux termes de l’Accord.
 
-<sup>2.</sup> Si un Etat de l’AELE estime qu’Israël, ou si Israël estime qu’un Etat de l’AELE, a manqué à une obligation de l’Accord, la Partie en question peut prendre les mesures appropriées dans les conditions et selon les procédures prévues à l’art. 23.
+<sup>2.</sup> Si un État de l’AELE estime qu’Israël, ou si Israël estime qu’un État de l’AELE, a manqué à une obligation de l’Accord, la Partie en question peut prendre les mesures appropriées dans les conditions et selon les procédures prévues à l’art. 23.
 
 ###### Art. 17 Règles de concurrence applicables aux entreprises
 
 <sup>1.</sup>
 
-Sont incompatibles avec le bon fonctionnement du présent Accord, dans la mesure où ils sont susceptibles d’affecter les échanges entre un Etat de l’AELE et Israël:
+Sont incompatibles avec le bon fonctionnement du présent Accord, dans la mesure où ils sont susceptibles d’affecter les échanges entre un État de l’AELE et Israël:
 
 - a) tous accords entre entreprises, toutes décisions d’associations d’entreprises et toutes pratiques concertées entre entreprises qui ont pout objet ou pour effet d’empêcher, de restreindre ou de fausser le jeu de la concurrence;
 - b) l’exploitation abusive par une ou plusieurs entreprises d’une position dominante sur l’ensemble ou dans une partie substantielle des territoires des Parties.
@@ -209,13 +209,13 @@ Sont incompatibles avec le bon fonctionnement du présent Accord, dans la mesure
 
 <sup>3.</sup> Lorsqu’une Partie estime qu’une pratique donnée est incompatible avec le présent article, elle peut prendre les mesures appropriées dans les conditions et selon les procédures prévues à l’art. 23.
 
-###### Art. 18[^8] Subventions
+###### Art. 18[^7] Subventions
 
-<sup>1.</sup> Les droits et obligations des Etats parties au présent Accord relatifs aux subventions et aux mesures de compensation sont régis par les dispositions de l’art. XVI du GATT 1994[^9] et de l’Accord de l’OMC sur les subventions et les mesures compensatoires[^10], sauf dispositions spécifiques au présent article.
+<sup>1.</sup> Les droits et obligations des États parties au présent Accord relatifs aux subventions et aux mesures de compensation sont régis par les dispositions de l’art. XVI du GATT 1994[^8] et de l’Accord de l’OMC sur les subventions et les mesures compensatoires[^9], sauf dispositions spécifiques au présent article.
 
-<sup>2.</sup> L’étendue des obligations des Etats parties au présent Accord d’assurer la transparence quant aux subventions est déterminée par les critères énoncés dans l’art. XVI, par. 1 du GATT 1994 et dans l’art. 25 de l’Accord de l’OMC sur les subventions et les mesures compensatoires.
+<sup>2.</sup> L’étendue des obligations des États parties au présent Accord d’assurer la transparence quant aux subventions est déterminée par les critères énoncés dans l’art. XVI, par. 1 du GATT 1994 et dans l’art. 25 de l’Accord de l’OMC sur les subventions et les mesures compensatoires.
 
-<sup>3.</sup> Avant qu’un Etat de l’AELE ou Israël, selon le cas, n’engage une procédure d’investigation afin de déterminer l’existence, l’ampleur et l’effet d’une subvention alléguée en Israël, ou dans un Etat de l’AELE, conformément aux dispositions de l’art. 11 de l’Accord de l’OMC sur les subventions et les mesures compensatoires, la Partie ayant l’intention d’engager cette procédure d’investigation le notifie par écrit à la Partie dont les marchandises sont sujettes à investigation et accorde un délai de trente jours en vue de trouver une solution mutuellement acceptable. Les consultations auront lieu au sein du Comité mixte si une Partie en fait la demande dans les dix jours qui suivent la date de réception de la notification.
+<sup>3.</sup> Avant qu’un État de l’AELE ou Israël, selon le cas, n’engage une procédure d’investigation afin de déterminer l’existence, l’ampleur et l’effet d’une subvention alléguée en Israël, ou dans un État de l’AELE, conformément aux dispositions de l’art. 11 de l’Accord de l’OMC sur les subventions et les mesures compensatoires, la Partie ayant l’intention d’engager cette procédure d’investigation le notifie par écrit à la Partie dont les marchandises sont sujettes à investigation et accorde un délai de trente jours en vue de trouver une solution mutuellement acceptable. Les consultations auront lieu au sein du Comité mixte si une Partie en fait la demande dans les dix jours qui suivent la date de réception de la notification.
 
 ###### Art. 19 Anti‑dumping
 
@@ -223,7 +223,7 @@ Lorsqu’une Partie constate des pratiques de dumping dans les relations commerc
 
 ###### Art. 20 Mesures d’urgence applicables à l’importation de certains produits
 
-Lorsque l’augmentation des importations d’une marchandise donnée en provenance d’un Etat de l’AELE se produit dans une mesure ou dans des conditions qui causent ou risquent de causer:
+Lorsque l’augmentation des importations d’une marchandise donnée en provenance d’un État de l’AELE se produit dans une mesure ou dans des conditions qui causent ou risquent de causer:
 
 - a) un préjudice grave aux producteurs nationaux de produits similaires ou directement concurrentiels sur le territoire de la Partie importatrice, ou
 - b) de graves perturbations dans un secteur quelconque de l’économie ou des difficultés de nature à entraîner une sévère détérioration de la situation économique d’une région,
@@ -239,10 +239,10 @@ Lorsque l’application des dispositions des art. 6 et 7 donne lieu:
 
 et lorsque les situations précitées causent ou risquent de causer de graves difficultés à la Partie exportatrice, cette dernière peut prendre les mesures appropriées dans les conditions et selon les procédures prévues à l’art. 23.
 
-###### Art. 22[^11] Difficultés de balance des paiements
+###### Art. 22[^10] Difficultés de balance des paiements
 
 - 1. Les Parties s’efforcent de s’abstenir de prendre des mesures restrictives pour remédier à des difficultés en matière de balance des paiements.
-- 2. Si l’une des Parties rencontre ou risque de rencontrer dans un très bref délai de graves difficultés en matière de balance des paiements, elle peut, conformément aux dispositions prévues par le GATT 1994[^12] et le Mémorandum d’accord sur les dispositions relatives à la balance des paiements du GATT 1994, adopter des mesures commerciales restrictives, de durée limitée, non discriminatoires et qui ne vont pas au-delà de ce qui est nécessaire pour remédier aux problèmes de balance des paiements. Les dispositions pertinentes du GATT 1994 et du Mémorandum d’accord sur les dispositions relatives à la balance des paiements du GATT 1994 sont incorporées à l’Accord.
+- 2. Si l’une des Parties rencontre ou risque de rencontrer dans un très bref délai de graves difficultés en matière de balance des paiements, elle peut, conformément aux dispositions prévues par le GATT 1994[^11] et le Mémorandum d’accord sur les dispositions relatives à la balance des paiements du GATT 1994, adopter des mesures commerciales restrictives, de durée limitée, non discriminatoires et qui ne vont pas au-delà de ce qui est nécessaire pour remédier aux problèmes de balance des paiements. Les dispositions pertinentes du GATT 1994 et du Mémorandum d’accord sur les dispositions relatives à la balance des paiements du GATT 1994 sont incorporées à l’Accord.
 - 3. Si une Partie adopte une mesure sur la base du présent article, elle est tenue d’en faire part sans délai aux autres Parties et au Comité mixte.
 
 ###### Art. 23 Procédures d’application des mesures de sauvegarde
@@ -251,15 +251,15 @@ et lorsque les situations précitées causent ou risquent de causer de graves di
 
 <sup>2.</sup> Sans préjudice du par. 6 du présent article, une Partie qui envisage de recourir à des mesures de sauvegarde notifie sans délai son intention aux autres Parties et au Comité mixte, et leur communique tous renseignements utiles. Les consultations entre les Parties auront lieu sans délai au sein du Comité mixte en vue de trouver une solution mutuellement acceptable.
 
-- 3. a) En ce qui concerne l'art. 17[^13], les Parties en cause apporteront au Comité toute l’assistance requise en vue d’examiner le cas en question et, lorsque la situation s’y prête, en vue d’abolir la pratique contestée. Si la Partie incriminée manque à mettre fin à la pratique contestée dans le délai fixé par le Comité mixte ou si le Comité mixte ne parvient pas à un accord trois mois après avoir été saisi du dossier, la Partie en cause pourra prendre les mesures appropriées pour surmonter les difficultés résultant de la pratique en question.
+- 3. a) En ce qui concerne l'art. 17[^12], les Parties en cause apporteront au Comité toute l’assistance requise en vue d’examiner le cas en question et, lorsque la situation s’y prête, en vue d’abolir la pratique contestée. Si la Partie incriminée manque à mettre fin à la pratique contestée dans le délai fixé par le Comité mixte ou si le Comité mixte ne parvient pas à un accord trois mois après avoir été saisi du dossier, la Partie en cause pourra prendre les mesures appropriées pour surmonter les difficultés résultant de la pratique en question.
 - b) En ce qui concerne les art. 19, 20, 21, 22 et l’article 5A. b) (ii) de l’Annexe II, le Comité mixte examinera la situation et pourra prendre toute décision propre à mettre fin aux difficultés notifiées par la Partie en cause. Faute d’une telle décision dans les trente jours qui suivent la notification du cas au Comité mixte, la Partie en cause pourra prendre les mesures propres à remédier à la situation.
 - c) En ce qui concerne l’art. 16, la Partie en cause pourra prendre les mesures appropriées après que les consultations au sein du Comité mixte auront pris fin ou après que trois mois se seront écoulés à compter du jour de la notification.
 
-<sup>4.</sup> Les mesures de sauvegarde prises sont immédiatement notifiées aux Parties et au Comité mixte. Elles se limitent, dans leur ampleur et leur durée, au strict nécessaire pour remédier à la situation qui en a provoqué l’application et ne sauraient outrepasser le préjudice causé par la pratique ou aux difficultés en question. Les mesures qui apportent le moins de perturbation au fonctionnement du présent Accord doivent être choisies par priorité. Les mesures que prend Israël à l’encontre d’un acte ou d’une omission d’un Etat de l’AELE ne peuvent affecter que les seuls échanges avec cet Etat.
+<sup>4.</sup> Les mesures de sauvegarde prises sont immédiatement notifiées aux Parties et au Comité mixte. Elles se limitent, dans leur ampleur et leur durée, au strict nécessaire pour remédier à la situation qui en a provoqué l’application et ne sauraient outrepasser le préjudice causé par la pratique ou aux difficultés en question. Les mesures qui apportent le moins de perturbation au fonctionnement du présent Accord doivent être choisies par priorité. Les mesures que prend Israël à l’encontre d’un acte ou d’une omission d’un État de l’AELE ne peuvent affecter que les seuls échanges avec cet État.
 
 <sup>5.</sup> Les mesures de sauvegarde font l’objet de consultations périodiques au sein du Comité mixte en vue de leur allégement, de leur remplacement par d’autres ou de leur suppression dans les plus brefs délais possibles.
 
-<sup>6.</sup> Lorsque des circonstances exceptionnelles nécessitant une intervention immédiate excluent un examen préalable, la Partie intéressée peut, dans les situations visées aux art. …[^14], 19, 20, 21 et 22, appliquer immédiatement les mesures conservatoires strictement nécessaires pour remédier à la situation. Ces mesures sont notifiées sans délai et des consultations entre les Parties auront lieu au sein du Comité mixte dans les plus brefs délais possibles.
+<sup>6.</sup> Lorsque des circonstances exceptionnelles nécessitant une intervention immédiate excluent un examen préalable, la Partie intéressée peut, dans les situations visées aux art. …[^13], 19, 20, 21 et 22, appliquer immédiatement les mesures conservatoires strictement nécessaires pour remédier à la situation. Ces mesures sont notifiées sans délai et des consultations entre les Parties auront lieu au sein du Comité mixte dans les plus brefs délais possibles.
 
 ###### Art. 24 Exceptions au titre de la sécurité
 
@@ -275,24 +275,24 @@ Aucune disposition du présent Accord n’empêche une Partie de prendre les mes
 
 Dans les domaines sur lesquels porte le présent Accord:
 
-- a) les arrangements appliqués par Israël vis‑à‑vis des Etats de l’AELE ne devront donner lieu à aucune discrimination entre ces Etats, leurs ressortissants, ou leurs compagnies ou entreprises;
-- b) les arrangements appliqués par les Etats de l’AELE vis‑à‑vis d’Israël ne devront donner lieu à aucune discrimination entre les ressortissants, les compagnies ou les entreprises d’Israël.
+- a) les arrangements appliqués par Israël vis‑à‑vis des États de l’AELE ne devront donner lieu à aucune discrimination entre ces États, leurs ressortissants, ou leurs compagnies ou entreprises;
+- b) les arrangements appliqués par les États de l’AELE vis‑à‑vis d’Israël ne devront donner lieu à aucune discrimination entre les ressortissants, les compagnies ou les entreprises d’Israël.
 
-###### Art. 25<sup>bis</sup>[^15] Procédure d’arbitrage
+###### Art. 25<sup>bis</sup>[^14] Procédure d’arbitrage
 
-<sup>1.</sup> Les différends entre Etats parties au présent Accord quant à l’interprétation de leurs droits et obligations qui n’ont pas été réglés par des consultations ou dans le cadre du comité mixte dans un délai de six mois, peuvent être soumis à l’arbitrage par tout Etat partie au différend, qui en adressera la notification écrite à l’autre Etat partie. Une copie de cette notification est communiquée à tous les Etats parties au présent Accord.
+<sup>1.</sup> Les différends entre États parties au présent Accord quant à l’interprétation de leurs droits et obligations qui n’ont pas été réglés par des consultations ou dans le cadre du comité mixte dans un délai de six mois, peuvent être soumis à l’arbitrage par tout État partie au différend, qui en adressera la notification écrite à l’autre État partie. Une copie de cette notification est communiquée à tous les États parties au présent Accord.
 
 <sup>2.</sup> La constitution et le fonctionnement du tribunal arbitral sont régis par l’annexe VIII.
 
 <sup>3.</sup> Le tribunal arbitral règle le différend selon les dispositions du présent Accord et conformément aux règles et aux principes du droit international en vigueur.
 
-<sup>4.</sup> La sentence du tribunal arbitral est définitive et obligatoire pour les Etats parties au différend.
+<sup>4.</sup> La sentence du tribunal arbitral est définitive et obligatoire pour les États parties au différend.
 
 ###### Art. 26 Institution du Comité mixte
 
 <sup>1.</sup> Il est institué un Comité mixte au sein duquel chacune des Parties est représentée. Le Comité mixte est chargé de la gestion de l’Accord et veille à sa bonne exécution.
 
-<sup>2.</sup> Aux fins de la bonne exécution du présent Accord, les Parties procèdent à des échanges d’informations et, à la demande de l’une d’entre elles, se consultent au sein du Comité mixte. Celui‑ci étudie en permanence la possibilité de poursuivre l’élimination des obstacles aux échanges entre les Etats de l’AELE et Israël.
+<sup>2.</sup> Aux fins de la bonne exécution du présent Accord, les Parties procèdent à des échanges d’informations et, à la demande de l’une d’entre elles, se consultent au sein du Comité mixte. Celui‑ci étudie en permanence la possibilité de poursuivre l’élimination des obstacles aux échanges entre les États de l’AELE et Israël.
 
 <sup>3.</sup> Le Comité mixte peut, dans les conditions prévues au par. 3 de l’art. 27, prendre des décisions dans les cas prévus au présent Accord. Sur les autres sujets, le Comité mixte peut formuler des recommandations.
 
@@ -336,11 +336,11 @@ Le présent Accord s’applique sur le territoire des Parties.
 
 ###### Art. 33 Entrée en vigueur
 
-<sup>1.</sup> Le présent Accord entre en vigueur le 1<sup>er</sup> janvier 1993 pour ce qui concerne les Etats Signataires qui auront alors remis au Dépositaire leur instrument de ratification ou d’acceptation, à condition qu’Israël soit parmi les Etats qui ont déposé leur instrument de ratification ou d’acceptation.
+<sup>1.</sup> Le présent Accord entre en vigueur le 1<sup>er</sup> janvier 1993 pour ce qui concerne les États Signataires qui auront alors remis au Dépositaire leur instrument de ratification ou d’acceptation, à condition qu’Israël soit parmi les États qui ont déposé leur instrument de ratification ou d’acceptation.
 
-<sup>2.</sup> Pour ce qui concerne un Etat Signataire qui dépose son instrument de ratification ou d’acceptation après le 1<sup>er</sup> janvier 1993, le présent Accord entre en vigueur le premier jour du deuxième mois qui suit le dépôt de son instrument, à condition qu’Israël soit parmi les Etats qui ont déposé leur instrument de ratification ou d’acceptation.
+<sup>2.</sup> Pour ce qui concerne un État Signataire qui dépose son instrument de ratification ou d’acceptation après le 1<sup>er</sup> janvier 1993, le présent Accord entre en vigueur le premier jour du deuxième mois qui suit le dépôt de son instrument, à condition qu’Israël soit parmi les États qui ont déposé leur instrument de ratification ou d’acceptation.
 
-<sup>3.</sup> Tout Etat Signataire peut, déjà lors de la signature de l’Accord, déclarer que, durant une phase initiale, il appliquera l’Accord provisoirement si celui‑ci ne peut entrer en vigueur le 1<sup>er</sup> janvier 1993 pour ce qui concerne cet Etat, à condition qu’il soit entré en vigueur pour ce qui concerne Israël.
+<sup>3.</sup> Tout État Signataire peut, déjà lors de la signature de l’Accord, déclarer que, durant une phase initiale, il appliquera l’Accord provisoirement si celui‑ci ne peut entrer en vigueur le 1<sup>er</sup> janvier 1993 pour ce qui concerne cet État, à condition qu’il soit entré en vigueur pour ce qui concerne Israël.
 
 ###### Art. 34 Amendements
 
@@ -348,25 +348,25 @@ Les amendements apportés au présent Accord – autres que ceux qui sont évoqu
 
 ###### Art. 35 Adhésion
 
-<sup>1.</sup> Tout Etat membre de l’Association européenne de libre‑échange peut adhérer au présent Accord, à condition que le Comité mixte décide d’approuver son adhésion dans les termes et aux conditions énoncés dans la décision. L’instrument d’adhésion est remis au gouvernement dépositaire.
+<sup>1.</sup> Tout État membre de l’Association européenne de libre‑échange peut adhérer au présent Accord, à condition que le Comité mixte décide d’approuver son adhésion dans les termes et aux conditions énoncés dans la décision. L’instrument d’adhésion est remis au gouvernement dépositaire.
 
-<sup>2.</sup> A l’égard de l’Etat qui décide d’y adhérer, l’Accord entre en vigueur le premier jour du troisième mois qui suit le dépôt de son instrument d’adhésion.
+<sup>2.</sup> À l’égard de l’État qui décide d’y adhérer, l’Accord entre en vigueur le premier jour du troisième mois qui suit le dépôt de son instrument d’adhésion.
 
 ###### Art. 36 Retrait et expiration
 
 <sup>1.</sup> Chacune des Parties peut se retirer du présent Accord moyennant notification écrite adressée au Dépositaire. Le retrait prend effet six mois après la date de réception de la notification par le gouvernement dépositaire.
 
-<sup>2.</sup> Si Israël se retire, l’Accord expire à la fin de la période de préavis et, si tous les Etats de l’AELE se retirent, il expire à la fin de la période du dernier préavis reçu.
+<sup>2.</sup> Si Israël se retire, l’Accord expire à la fin de la période de préavis et, si tous les États de l’AELE se retirent, il expire à la fin de la période du dernier préavis reçu.
 
-<sup>3.</sup> Tout Etat membre de l’AELE qui se retire de la Convention instituant l’Association européenne de libre‑échange cesse *ipso facto* d’être partie au présent Accord le jour même où son retrait prend effet.
+<sup>3.</sup> Tout État membre de l’AELE qui se retire de la Convention instituant l’Association européenne de libre‑échange cesse *ipso facto* d’être partie au présent Accord le jour même où son retrait prend effet.
 
 ###### Art. 37 Le Dépositaire
 
-Le Gouvernement de la Norvège[^16], agissant en qualité de gouvernement dépositaire, notifie à tous les Etats qui ont signé le présent Accord ou qui y ont adhéré le dépôt de tout instrument de ratification, d’acceptation ou d’adhésion, l’entrée en vigueur du présent Accord, son expiration ou sa dénonciation par l’une ou l’autre des Parties.
+Le Gouvernement de la Norvège[^15], agissant en qualité de gouvernement dépositaire, notifie à tous les États qui ont signé le présent Accord ou qui y ont adhéré le dépôt de tout instrument de ratification, d’acceptation ou d’adhésion, l’entrée en vigueur du présent Accord, son expiration ou sa dénonciation par l’une ou l’autre des Parties.
 
 *En foi de quoi,* les plénipotentiaires soussignés, dûment autorisés à cet effet, ont signé le présent Accord.
 
-Fait à Genève, le 17 septembre 1992, le texte anglais faisant foi, en un seul exemplaire qui sera déposé auprès du gouvernement de la Suède. Le gouvernement dépositaire en transmettra copie certifiée conforme à tous les Etats signataires et adhérents.
+Fait à Genève, le 17 septembre 1992, le texte anglais faisant foi, en un seul exemplaire qui sera déposé auprès du gouvernement de la Suède. Le gouvernement dépositaire en transmettra copie certifiée conforme à tous les États signataires et adhérents.
 
 Protocole d’entente
 
@@ -374,7 +374,7 @@ Prélèvement à l’importation
 
 1. Israël renouvelle son engagement, transmis aux parties contractantes du GATT, de réduire le prélèvement à l’importation de 2 à 1 % au plus tard le 31 décembre 1994.
 
-2. Les Etats de l’AELE et Israël sont convenus que l’application de ce prélèvement est assujettie aux dispositions de l’art. 22, à partir de l’entrée en vigueur de l’Accord.
+2. Les États de l’AELE et Israël sont convenus que l’application de ce prélèvement est assujettie aux dispositions de l’art. 22, à partir de l’entrée en vigueur de l’Accord.
 
 Taxes portuaires
 
@@ -401,7 +401,7 @@ Application de la majoration TAMA aux marchandises importées en Israël
 - a) s’il a été convaincu d’une infraction de caractère fiscal au sens du par. 5 b); ou
 - b) si durant l’année civile qui précède et durant au moins une autre année dans les cinq années précédentes, il a manqué à importer des marchandises pour une valeur totale supérieure à la valeur seuil applicable à l’année en cours.
 
-7. Les formules de demande de statut seront simples et claires, et contiennent une disposition indiquant le choix du demandeur portant soit sur la valeur réelle au prix de gros, soit sur la base de la majoration TAMA, pour l’évaluation de la taxe à l’achat. Une fois arrêté, ce choix déterminera le traitement fiscal de l’importateur pour les douze mois à venir et pourra par la suite être modifié en tout temps, sur demande de l’importateur seulement. A compter du l<sup>er</sup> janvier 1995, Israël mettra en application un système obligatoire de déclaration du prix de gros pour tous les importateurs homologués.
+7. Les formules de demande de statut seront simples et claires, et contiennent une disposition indiquant le choix du demandeur portant soit sur la valeur réelle au prix de gros, soit sur la base de la majoration TAMA, pour l’évaluation de la taxe à l’achat. Une fois arrêté, ce choix déterminera le traitement fiscal de l’importateur pour les douze mois à venir et pourra par la suite être modifié en tout temps, sur demande de l’importateur seulement. À compter du l<sup>er</sup> janvier 1995, Israël mettra en application un système obligatoire de déclaration du prix de gros pour tous les importateurs homologués.
 
 8. Chaque importateur peut déposer auprès du responsable de district une demande de statut d’importateur homologué. La décision de ce dernier lui sera communiqué dans les vingt et un jours. Si celle‑ci est positive, l’importateur se verra aussitôt conférer le statut d’importateur homologué. Si elle est négative, le responsable de district exposera par écrit les raisons du rejet de la demande suivant les modalités énoncées au par. 5.
 
@@ -409,25 +409,25 @@ Application de la majoration TAMA aux marchandises importées en Israël
 
 10. Israël prendra des mesures pour veiller à ce que le coefficient TAMA applicable à chaque produit ne dépasse pas un niveau qui reflète la pratique réellement suivie par les grossistes qui vendent ce produit. Les taux de majoration TAMA seront calculés sur la base de l’augmentation effective du pris de gros d’un échantillon pris au hasard chez des importateurs homologués et non‑homologués.
 
-11. Sur demande des Etats de l’AELE, Israël fournira une liste des coefficients TAMA applicables et, si les Etats de l’AELE le demandent pour des produits particuliers, une explication de la méthodologie appliquée au calcul des taux de majoration TAMA pour ces produits. De même, s’il lui en est fait la demande, Israël notifiera aux Etats de l’AELE tous les changements qui pourraient affecter les coefficients de majoration TAMA.
+11. Sur demande des États de l’AELE, Israël fournira une liste des coefficients TAMA applicables et, si les États de l’AELE le demandent pour des produits particuliers, une explication de la méthodologie appliquée au calcul des taux de majoration TAMA pour ces produits. De même, s’il lui en est fait la demande, Israël notifiera aux États de l’AELE tous les changements qui pourraient affecter les coefficients de majoration TAMA.
 
 Licences d’importation et d’exportation
 
-12. S’il est fait usage de licences automatiques, celles‑ci devraient être administrées de telle sorte qu’elles n’entraînent pas de restriction des échanges. Ces licences devraient en tout cas être délivrées dans les quatorze jours. A l’entrée en vigueur de l’Accord, les Parties sont en outre convenues de se communiquer réciproquement une liste des articles faisant l’objet de licences automatiques d’importation.
+12. S’il est fait usage de licences automatiques, celles‑ci devraient être administrées de telle sorte qu’elles n’entraînent pas de restriction des échanges. Ces licences devraient en tout cas être délivrées dans les quatorze jours. À l’entrée en vigueur de l’Accord, les Parties sont en outre convenues de se communiquer réciproquement une liste des articles faisant l’objet de licences automatiques d’importation.
 
 Règles d’origine
 
-13. Au sujet de la Note explicative 7 de l’Annexe I au protocole B, il est convenu que jusqu’à ce qu’Israël devienne Partie à l’accord relatif à la mise en œuvre de l’article VII du GATT[^17], ce pays définira la «valeur en douane» conformément à la convention sur la valeur en douane des marchandises.
+13. Au sujet de la Note explicative 7 de l’Annexe I au protocole B, il est convenu que jusqu’à ce qu’Israël devienne Partie à l’accord relatif à la mise en œuvre de l’article VII du GATT[^16], ce pays définira la «valeur en douane» conformément à la convention sur la valeur en douane des marchandises.
 
 14. Israël a l’intention d’adhérer à l’accord relatif à la mise en œuvre de l’art. VII du GATT au plus tard cinq ans après l’entrée en vigueur du présent Accord.
 
 Valeurs limites
 
-15. Les Etats de l’AELE et Israël sont convenus qu’au plus tard le 1<sup>er</sup> janvier 1997, les valeurs limites indiquées aux par. 1 et 2 de l’art. 8 du Protocole B relatives à la déclaration de l’exportateur, se situeront – pour les petits paquets et les bagages personnels des voyageurs – au même niveau que les valeurs limites appliquées à cette date selon les accords de libre échange passés entre les Etats de l’AELE et des pays tiers.
+15. Les États de l’AELE et Israël sont convenus qu’au plus tard le 1<sup>er</sup> janvier 1997, les valeurs limites indiquées aux par. 1 et 2 de l’art. 8 du Protocole B relatives à la déclaration de l’exportateur, se situeront – pour les petits paquets et les bagages personnels des voyageurs – au même niveau que les valeurs limites appliquées à cette date selon les accords de libre échange passés entre les États de l’AELE et des pays tiers.
 
-Monopoles d’Etat
+Monopoles d’État
 
-16. L’article 9 de l’Accord s’appliquera au Liechtenstein et à la Suisse dans le cas des monopoles d’Etat sur le sel et la poudre de munition, et au monopole de l’Islande sur les engrais, dans la seule mesure où ces Etats auront à remplir des obligations correspondantes en vertu de l’accord passé entre les Etats de l’AELE et les Communautés européennes et leurs Etats membres sur un Espace économique européen.
+16. L’article 9 de l’Accord s’appliquera au Liechtenstein et à la Suisse dans le cas des monopoles d’État sur le sel et la poudre de munition, et au monopole de l’Islande sur les engrais, dans la seule mesure où ces États auront à remplir des obligations correspondantes en vertu de l’accord passé entre les États de l’AELE et les Communautés européennes et leurs États membres sur un Espace économique européen.
 
 17. L’art. 9 sera applicable au plus tard à partir du 1<sup>er</sup> janvier 1995, dans le cas du monopole autrichien sur le sel.
 
@@ -448,21 +448,21 @@ Aides publiques
 
 Procédures d’arbitrage
 
-21. Les Etats de l’AELE et Israël considèrent qu’une procédure d’arbitrage pourrait être envisagée pour les différends qui ne peuvent être réglés par voie de consultations entre les Parties en cause ou au sein du Comité mixte. Le Comité mixte poursuivra l’examen de cette procédure.
+21. Les États de l’AELE et Israël considèrent qu’une procédure d’arbitrage pourrait être envisagée pour les différends qui ne peuvent être réglés par voie de consultations entre les Parties en cause ou au sein du Comité mixte. Le Comité mixte poursuivra l’examen de cette procédure.
 
 Coopération
 
 22. Le Comité mixte pourra discuter des possibilités de promouvoir les relations commerciales, par la coopération en matière d’échanges, et des modalités de cette promotion.
 
-Conclusions <br>conjointes sur les exportations <br>en provenance des Territoires
+# Conclusions <br>conjointes sur les exportations <br>en provenance des Territoires
 
-Un arrangement a été conclu qui permettra l’exportation de produits industriels et agricoles en provenance des Territoires, par Israël, vers les Etats de l’AELE. Aux termes de cet arrangement, Israël prendra des dispositions pratiques pour que ces exportations puissent avoir lieu sans se heurter à des obstacles administratifs. Aux exportations vers les Etats de l’AELE en provenance des producteurs et exportateurs arabes des Territoires, s’appliqueront des procédures semblables à celles qui s’appliquent à leurs exportations vers la Communauté européenne.
+Un arrangement a été conclu qui permettra l’exportation de produits industriels et agricoles en provenance des Territoires, par Israël, vers les États de l’AELE. Aux termes de cet arrangement, Israël prendra des dispositions pratiques pour que ces exportations puissent avoir lieu sans se heurter à des obstacles administratifs. Aux exportations vers les États de l’AELE en provenance des producteurs et exportateurs arabes des Territoires, s’appliqueront des procédures semblables à celles qui s’appliquent à leurs exportations vers la Communauté européenne.
 
-Les producteurs et les exportateurs arabes des Territoires pourront librement établir des relations et négocier avec des acheteurs des Etats de l’AELE pour promouvoir leurs intérêts commerciaux.
+Les producteurs et les exportateurs arabes des Territoires pourront librement établir des relations et négocier avec des acheteurs des États de l’AELE pour promouvoir leurs intérêts commerciaux.
 
 Dans les Territoires, les Chambres de commerce arabes locales seront habilitées à délivrer des certificats d’origine.
 
-Liste des annexes
+## Liste des annexes[^17]
 
 | **Record of Unde****r****standings** | Relating to the Agreement between the EFTA States and Israel; <br>Protocole d’entente |
 |---|---|
@@ -489,10 +489,12 @@ Liste des annexes
 | **Annex III** | Referred to in Paragraph 2 of Article 6 *(deleted)* – Customs duties on exports and charges having equivalent effect |
 | **Annex IV** | Referred to in Paragraph 2 of Article 7 *(deleted)* – Quantitative restrictions and measures having equivalent effect |
 | **Annex V** | Referred to in Article 15 – Protection of intellectual property |
-| **Annex VI und VII** | …[^18] |
+| **Annex VI und VII** | … |
 | **Protocol D** | Concerning the treatment that may be applied by Liechtenstein and Switzerland to imports of certain products subject to the scheme for building up compulsory reserves |
 | **Annex VIII** | Referred to in Article 25<sup>bis</sup> – Constitution and functioning of the Arbitral Tribunal |
 | **Joint Commi****t****tee Decisions** |  |
+| No 2-18 | Amendment to Annex I |
+| No 1-18 | Amendment to Protocol A |
 | No 1-06 | Amendments to Articles 18 and 23 and Annex II, and deletion of Annexes VI and VIII – State Aid |
 | No 4-05 | Amendment to Article 22 concerning balance of payments difficulties |
 | No 3-05 | Mutual administrative assistance in customs matters |
@@ -519,9 +521,13 @@ Liste des annexes
 | No 2-93 | Sub-committee on customs and origin matters |
 | No 1-93 | Rules of procedure Joint Committee |
 
-# Champ d’application le 1<sup>er</sup> juillet 1993
+Champ d’application le 1
 
-| Etats parties | Ratification |  | Entrée en vigueur |  |
+er
+
+juillet 1993
+
+| États parties | Ratification |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Israël | 28 décembre | 1992 | 1<sup>er</sup> janvier | 1993 |
 | Liechtenstein<sup>a</sup> |  |  |  |  |
@@ -530,21 +536,20 @@ Liste des annexes
 | Suisse | 11 mai | 1993 | 1<sup>er</sup> juillet | 1993 |
 | <sup>a</sup> Application provisoire dès le 1<sup>er</sup> mars 1993. |  |  |  |  |
 
-[^1]: Traduction du texte original anglais.
-[^2]: Art. 1 al. 1 let. a à c de l’AF du 17 mars 1993 (RO 1993 2476)
-[^3]: RS 0.632.31
-[^4]: RS 0.632.21
-[^5]: Introduit par la D 3/2005 du Comité mixte AELE–Israël du 15 juin 2005, approuvée par l’Ass. féd. le 15 mars 2006 et en vigueur pour la Suisse depuis le 11 juillet 2008 (RO 2008 3967 3759; FF 2006 1735).
-[^6]: RS 0.632.231.41
-[^7]: RS 0.632.231.42
-[^8]: Nouvelle teneur selon la D n° 1/2006 du Comité mixte AELE–Israël du 3 juillet 2006, en vigueur pour la Suisse depuis le 5 juillet 2010 (RO 2010 4529).
-[^9]: RS 0.632.20 annexe 1A.1
-[^10]: RS 0.632.20 annexe 1A.13
-[^11]: Nouvelle teneur selon la D n° 4/2005 du Comité mixte AELE–Israël du 15 juin 2005, approuvée par l’Ass. féd. le 15 mars 2006 et en vigueur pour la Suisse depuis le 11 juillet 2008 (RO 2008 3761 3759; FF 2006 1735).
-[^12]: RS 0.632.20, Annexe 1A.1
-[^13]: Nouveau mot selon la D n° 1/2006 du Comité mixte AELE–Israël du 3 juillet 2006, en vigueur pour la Suisse depuis le 5 juillet 2010 (RO 2010 4529).
-[^14]: Mot abrogé par la D n° 1/2006 du Comité mixte AELE–Israël du 3 juillet 2006, avec effet pour la Suisse au 5 juillet 2010 (RO 2010 4529).
-[^15]: Introduit par la D n° 5/1997 du Comité mixte AELE–Israël du 12 nov. 1997, en vigueur pour la Suisse depuis le 29 août 2006 (RO 2010 4527).
-[^16]: Nouveaux termes selon la D no 5/1996 du Comité mixte AELE–Israël du 14 fév. 1996, en vigueur pour la Suisse depuis le 13 mai 2004 (RO 2010 4525).
-[^17]: RS 0.632.231.3
-[^18]: Abrogées par la D n° 1/2006 du Comité mixte AELE–Israël du 3 juillet 2006, avec effet pour la Suisse au 5 juillet 2010 (RO 2010 4529).
+[^1]: Art. 1 al. 1 let. a à c de l’AF du 17 mars 1993 (RO 1993 2476)
+[^2]: RS 0.632.31
+[^3]: RS 0.632.21
+[^4]: Introduit par la D 3/2005 du Comité mixte AELE–Israël du 15 juin 2005, approuvée par l’Ass. féd. le 15 mars 2006 et en vigueur pour la Suisse depuis le 11 juillet 2008 (RO 2008 3967 3759; FF 2006 1735).
+[^5]: RS 0.632.231.41
+[^6]: [RO 1979 2149, 2383; 1988 855 art. 1 al. 1, 856. RO 1996 609]. Voir actuellement l’Accord révisé du 15 avr. 1994 sur les marchés publics (RS 0.632.231.422).
+[^7]: Nouvelle teneur selon la D n° 1/2006 du Comité mixte AELE–Israël du 3 juillet 2006, en vigueur pour la Suisse depuis le 5 juillet 2010 (RO 2010 4529).
+[^8]: RS 0.632.20 annexe 1A.1
+[^9]: RS 0.632.20 annexe 1A.13
+[^10]: Nouvelle teneur selon la D n° 4/2005 du Comité mixte AELE–Israël du 15 juin 2005, approuvée par l’Ass. féd. le 15 mars 2006 et en vigueur pour la Suisse depuis le 11 juillet 2008 (RO 2008 3761 3759; FF 2006 1735).
+[^11]: RS 0.632.20, Annexe 1A.1
+[^12]: Nouveau mot selon la D n° 1/2006 du Comité mixte AELE–Israël du 3 juillet 2006, en vigueur pour la Suisse depuis le 5 juillet 2010 (RO 2010 4529).
+[^13]: Mot abrogé par la D n° 1/2006 du Comité mixte AELE–Israël du 3 juillet 2006, avec effet pour la Suisse au 5 juillet 2010 (RO 2010 4529).
+[^14]: Introduit par la D n° 5/1997 du Comité mixte AELE–Israël du 12 nov. 1997, en vigueur pour la Suisse depuis le 29 août 2006 (RO 2010 4527).
+[^15]: Nouveaux termes selon la D no 5/1996 du Comité mixte AELE–Israël du 14 fév. 1996, en vigueur pour la Suisse depuis le 13 mai 2004 (RO 2010 4525).
+[^16]: RS 0.632.231.3
+[^17]: Les annexes (à l’exeption du protocole d’entente et des conclusions conjointes sur les exportations en provenance des territoires) qui ne sont disponibles qu’en anglais, ne sont pas publiées au RO (voir RO 2008 3967; 2010 4529; 2021 436, 437). Elles peuvent être obtenues auprès de l’Office fédéral des constructions et de la logistique, Vente des publications fédérales, 3003 Berne, ou téléchargées sur le site Internet du Secrétariat de l’AELE: www.efta.int > Global Trade Relations > Free Trade Agreements > Israel

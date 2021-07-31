@@ -4,8 +4,8 @@ sr: "0.632.314.491"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2477_2477_2477"
 title: "Accordo del 17 settembre 1992 tra gli Stati dell'AELS e Israele (con Protocollo, Conclusioni e all.)"
 lang: "it"
-version: "2010-07-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2477_2477_2477/20100705/it/xml/fedlex-data-admin-ch-eli-cc-1993-2477_2477_2477-20100705-it-xml-1.xml"
+version: "2021-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2477_2477_2477/20210801/it/xml/fedlex-data-admin-ch-eli-cc-1993-2477_2477_2477-20210801-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,13 +13,19 @@ format: "akn"
 
 RU **1993** 2477; FF **1993** I 354
 
-Traduzione*[^1]*
+Traduzione
 
 Accordo <br>tra gli Stati dell’AELS e Israele
 
-Concluso a Ginevra il 17 settembre 1992 <br>Approvato dall’Assemblea federale il 17 marzo 1993[^2] <br>Ratificato dalla Svizzera con strumento depositato l’11 maggio 1993 <br>Entrato in vigore per la Svizzera il 1° luglio 1993
+Concluso a Ginevra il 17 settembre 1992
 
-(Stato 5 luglio 2010)
+Approvato dall’Assemblea federale il 17 marzo 1993[^1]
+
+Ratificato dalla Svizzera con strumento depositato l’11 maggio 1993
+
+Entrato in vigore per la Svizzera il 1° luglio 1993
+
+(Stato 1° agosto 2021)
 
 Preambolo
 
@@ -31,19 +37,19 @@ e lo Stato d’Israele
 
 (in seguito Israele)
 
-Vista la Convenzione istitutiva dell’Associazione Europea di libero scambio (AELS)[^3],
+Vista la Convenzione istitutiva dell’Associazione Europea di libero scambio (AELS)[^2];
 
-Visti gli accordi di libero scambio e gli strumenti relativi stipulati tra Israele e i suoi principali partner commerciali,
+Visti gli accordi di libero scambio e gli strumenti relativi stipulati tra Israele e i suoi principali partner commerciali;
 
-Vista la cooperazione che si è instaurata in favore degli accordi citati, nonché tra i diversi Stati dell’AELS e Israele,
+Vista la cooperazione che si è instaurata in favore degli accordi citati, nonché tra i diversi Stati dell’AELS e Israele;
 
-Desiderosi di adottare provvedimenti volti a promuovere uno sviluppo armonico dei loro scambi commerciali, di incrementare e diversificare la loro mutua cooperazione nei settori d’interesse comune, compresi quelli non coperti dal presente Accordo, in modo da creare un quadro globale e un ambiente stimolante, basati sulla parità di trattamento, la non discriminazione e un insieme equilibrato di diritti e obblighi,
+Desiderosi di adottare provvedimenti volti a promuovere uno sviluppo armonico dei loro scambi commerciali, di incrementare e diversificare la loro mutua cooperazione nei settori d’interesse comune, compresi quelli non coperti dal presente Accordo, in modo da creare un quadro globale e un ambiente stimolante, basati sulla parità di trattamento, la non discriminazione e un insieme equilibrato di diritti e obblighi;
 
-Richiamato l’interesse reciproco che gli Stati dell’AELS e Israele ripongono nel consolidamento permanente del sistema multilaterale di scambi nonché nella loro qualità di Parti contraenti all’Accordo generale sulle tariffe doganali[^4] e il commercio, le cui clausole e strumenti costituiscono il fondamento della loro politica commerciale esterna,
+Richiamato l’interesse reciproco che gli Stati dell’AELS e Israele ripongono nel consolidamento permanente del sistema multilaterale di scambi nonché nella loro qualità di Parti contraenti all’Accordo generale sulle tariffe doganali[^3] e il commercio, le cui clausole e strumenti costituiscono il fondamento della loro politica commerciale esterna;
 
-Risoluti ad adottare a tal fine disposizioni volte ad abolire progressivamente gli ostacoli agli scambi tra gli Stati dell’AELS e Israele, conformemente alle prescrizioni dell’Accordo generale sulle tariffe doganali e il commercio, in particolare alle clausole relative alla creazione di zone di libero scambio,
+Risoluti ad adottare a tal fine disposizioni volte ad abolire progressivamente gli ostacoli agli scambi tra gli Stati dell’AELS e Israele, conformemente alle prescrizioni dell’Accordo generale sulle tariffe doganali e il commercio, in particolare alle clausole relative alla creazione di zone di libero scambio;
 
-Desiderosi di assumere una parte sempre più attiva nel processo d’integrazione economica,
+Desiderosi di assumere una parte sempre più attiva nel processo d’integrazione economica;
 
 Constatato che nessun disposto del presente Accordo potrebbe essere interpretato al fine di esonerare gli Stati che vi partecipano (in seguito Parti) dagli obblighi derivanti da altri Accordi internazionali,
 
@@ -79,7 +85,7 @@ L’Accordo si applica:
 
 <sup>2.</sup> Le Parti adottano i provvedimenti, ivi compresi gli esami periodici e gli accordi di cooperazione amministrativa, atti a garantire l’applicazione effettiva e armonica dei disposti degli articoli 4–7, 12 e 21, considerando la necessità di ridurre per quanto possibile le formalità che ostacolano gli scambi, e trovare soluzioni mutuamente soddisfacenti a tutte le difficoltà insite nell’applicazione di questi disposti.
 
-<sup>3.</sup> Il Protocollo E stabilisce le regole dell’assistenza amministrativa reciproca in materia doganale.[^5]
+<sup>3.</sup> Il Protocollo E stabilisce le regole dell’assistenza amministrativa reciproca in materia doganale.[^4]
 
 ###### Art. 4 Dazi d’importazione e gravami con effetti equivalenti
 
@@ -123,7 +129,7 @@ Il presente Accordo non si oppone ai divieti o restrizioni d’importazione, d�
 
 <sup>1.</sup> Le Parti riconoscono l’importanza delle norme e dei regolamenti tecnici internazionali armonizzati per lo sviluppo degli scambi commerciali.
 
-<sup>2.</sup> Ribadiscono la loro adesione all’accordo generale del GATT relativo agli ostacoli tecnici al commercio e alle sue procedure[^6].
+<sup>2.</sup> Ribadiscono la loro adesione all’accordo generale del GATT relativo agli ostacoli tecnici al commercio e alle sue procedure[^5].
 
 <sup>3.</sup> Le Parti potranno tenere consultazioni nell’ambito del Comitato misto, se una Parte riterrà che un’altra Parte non abbia adempiuto i propri obblighi in modo soddisfacente, in particolare se una Parte giudicherà che un’altra Parte abbia adottato misure suscettibili di creare, o che hanno creato, un ostacolo agli scambi.
 
@@ -155,7 +161,7 @@ Il presente Accordo non si oppone ai divieti o restrizioni d’importazione, d�
 
 <sup>1.</sup> Le Parti considerano la liberalizzazione effettiva dei loro mercati pubblici rispettivi parte integrante degli obiettivi dell’Accordo.
 
-<sup>2.</sup> All’entrata in vigore del presente Accordo, ognuna delle Parti accorda alle imprese delle altre Parti l’accesso alle procedure di partecipazione ai suoi mercati pubblici, su una base di reciprocità, conformemente all’Accordo sugli appalti pubblici del 12 aprile 1979[^7], modificato dal Protocollo del 2 febbraio 1987, negoziato nel quadro dell’Accordo generale sulle tariffe doganali e il commercio[^8].
+<sup>2.</sup> All’entrata in vigore del presente Accordo, ognuna delle Parti accorda alle imprese delle altre Parti l’accesso alle procedure di partecipazione ai suoi mercati pubblici, su una base di reciprocità, conformemente all’Accordo sugli appalti pubblici del 12 aprile 1979[^6], modificato dal Protocollo del 2 febbraio 1987, negoziato nel quadro dell’Accordo generale sulle tariffe doganali e il commercio[^7].
 
 <sup>3.</sup>
 
@@ -208,9 +214,9 @@ Sono incompatibili con il buon funzionamento del presente Accordo, in quanto sus
 
 <sup>3.</sup> Qualora una Parte ritenga che una determinata pratica sia incompatibile con il presente articolo, può adottare adeguati provvedimenti, secondo le condizioni e le procedure previste nell’articolo 23.
 
-###### Art. 18[^9] Sovvenzioni
+###### Art. 18[^8] Sovvenzioni
 
-<sup>1.</sup> I diritti e gli obblighi delle Parti contraenti relativi alle sovvenzioni e alle misure compensative sono retti dall’articolo XVI del GATT 1994[^10] e dall’Accordo dell’OMC sulle sovvenzioni e sulle misure compensative[^11], tranne ove il presente articolo disponga altrimenti.
+<sup>1.</sup> I diritti e gli obblighi delle Parti contraenti relativi alle sovvenzioni e alle misure compensative sono retti dall’articolo XVI del GATT 1994[^9] e dall’Accordo dell’OMC sulle sovvenzioni e sulle misure compensative[^10], tranne ove il presente articolo disponga altrimenti.
 
 <sup>2.</sup> La portata dell’impegno delle Parti contraenti a garantire la trasparenza delle misure di sovvenzionamento è determinata dai criteri enunciati nell’articolo XVI paragrafo 1 del GATT 1994 e nell’articolo 25 dell’Accordo dell’OMC sulle sovvenzioni e sulle misure compensative.
 
@@ -218,7 +224,7 @@ Sono incompatibili con il buon funzionamento del presente Accordo, in quanto sus
 
 ###### Art. 19 Anti-dumping
 
-Qualora una Parte constati pratiche di dumping nelle relazioni commerciali sottoposte al presente Accordo, può adottare contro tali pratiche i provvedimenti adeguati conformemente all’articolo VI dell’Accordo generale su le tariffe doganali e il commercio[^12], nonché alle regole stabilite dagli accordi relativi a tale articolo, secondo le condizioni e le procedure previste nell’articolo 23.
+Qualora una Parte constati pratiche di dumping nelle relazioni commerciali sottoposte al presente Accordo, può adottare contro tali pratiche i provvedimenti adeguati conformemente all’articolo VI dell’Accordo generale su le tariffe doganali e il commercio[^11], nonché alle regole stabilite dagli accordi relativi a tale articolo, secondo le condizioni e le procedure previste nell’articolo 23.
 
 ###### Art. 20 Misure urgenti applicabili all’importazione di taluni prodotti
 
@@ -238,11 +244,11 @@ Qualora l’applicazione dei disposti degli articoli 6 e 7 renda possibile:
 
 e qualora le situazioni citate causino o rischino di causare gravi difficoltà alla Parte esportatrice, quest’ultima può adottare i provvedimenti adeguati secondo le condizioni e le procedure previste nell’articolo 23.
 
-###### Art. 22[^13] Difficoltà nella bilancia dei pagamenti
+###### Art. 22[^12] Difficoltà nella bilancia dei pagamenti
 
 <sup>1.</sup> Le Parti si astengono dall’adottare provvedimenti restrittivi atti a far fronte alle proprie difficoltà in materia di bilancia dei pagamenti.
 
-<sup>2.</sup> La Parte che incontra o rischia di incontrare a breve termine gravi difficoltà nella bilancia dei pagamenti può adottare, conformemente alle disposizioni previste dal GATT 1994[^14] e dall’Intesa sulle disposizioni relative alla bilancia dei pagamenti dell’OMC, provvedimenti restrittivi per gli scambi che abbiano una durata limitata, che non siano discriminatori e che non oltrepassino la misura necessaria per far fronte ai problemi della bilancia dei pagamenti. Le disposizioni pertinenti del GATT 1994 e dell’Intesa dell’OMC sulle disposizioni relative alla bilancia dei pagamenti divengono parte integrante del presente Accordo.
+<sup>2.</sup> La Parte che incontra o rischia di incontrare a breve termine gravi difficoltà nella bilancia dei pagamenti può adottare, conformemente alle disposizioni previste dal GATT 1994[^13] e dall’Intesa sulle disposizioni relative alla bilancia dei pagamenti dell’OMC, provvedimenti restrittivi per gli scambi che abbiano una durata limitata, che non siano discriminatori e che non oltrepassino la misura necessaria per far fronte ai problemi della bilancia dei pagamenti. Le disposizioni pertinenti del GATT 1994 e dell’Intesa dell’OMC sulle disposizioni relative alla bilancia dei pagamenti divengono parte integrante del presente Accordo.
 
 <sup>3.</sup> La Parte che adotta misure basandosi sul presente articolo ne informa immediatamente le altre Parti e il Comitato misto.»
 
@@ -252,7 +258,7 @@ e qualora le situazioni citate causino o rischino di causare gravi difficoltà a
 
 <sup>2.</sup> Senza pregiudizio del paragrafo 6 del presente articolo, una Parte che intenda adottare provvedimenti di salvaguardia lo notifica senza indugio alle altre Parti e al Comitato misto e comunica loro ogni informazione utile. Le consultazioni tra le Parti avvengono senza indugio dinnanzi al Comitato misto, al fine di trovare una soluzione mutuamente accettabile.
 
-- 3. a) Per quel che concerne l'articolo 17[^15], le Parti in causa forniscono al Comitato misto l’assistenza necessaria per esaminare il caso in questione e, se del caso, per abolire la pratica contestata. Se, entro il termine fissato dal Comitato misto, la Parte incriminata non ha posto fine alla pratica contestata o se il Comitato misto non raggiunge un accordo entro tre mesi dopo essere stato consultato, la Parte in causa può adottare i provvedimenti adeguati per superare le difficoltà derivanti dalla pratica in questione.
+- 3. a) Per quel che concerne l'articolo 17[^14], le Parti in causa forniscono al Comitato misto l’assistenza necessaria per esaminare il caso in questione e, se del caso, per abolire la pratica contestata. Se, entro il termine fissato dal Comitato misto, la Parte incriminata non ha posto fine alla pratica contestata o se il Comitato misto non raggiunge un accordo entro tre mesi dopo essere stato consultato, la Parte in causa può adottare i provvedimenti adeguati per superare le difficoltà derivanti dalla pratica in questione.
 - b) Per quel che concerne gli articoli 19, 20, 21, 22 e l’articolo 5A lettera b) ii) dell’Allegato II, il Comitato misto esamina la situazione e può prendere ogni decisione atta a porre fine alle difficoltà notificate dalla Parte in causa. In assenza di una tale decisione entro trenta giorni dalla notificazione del caso al Comitato misto, la Parte in causa può adottare i provvedimenti adeguati per rimediare alla situazione.
 - c) Per quel che concerne l’articolo 16, la Parte in causa può adottare i provvedimenti necessari dopo la conclusione delle consultazioni in seno al Comitato misto o dopo la scadenza di un termine di tre mesi a partire dal giorno della notificazione.
 
@@ -260,7 +266,7 @@ e qualora le situazioni citate causino o rischino di causare gravi difficoltà a
 
 <sup>5.</sup> I provvedimenti di salvaguardia sono discussi periodicamente in seno al Comitato misto al fine di valutarne le possibilità di alleviamento, sostituzione o soppressione nei termini più brevi.
 
-<sup>6.</sup> Qualora circostanze eccezionali che richiedono un intervento immediato escludessero la possibilità di un esame preventivo, la Parte interessata può, nelle situazioni considerate negli articoli …[^16] 19, 20, 21 e 22, applicare immediatamente i provvedimenti conservativi strettamente necessari per rimediare alla situazione. Tali provvedimenti sono notificati senza indugio alle Parti e al Comitato misto, in seno al quale avvengono, il più presto possibile, consultazioni tra le Parti.
+<sup>6.</sup> Qualora circostanze eccezionali che richiedono un intervento immediato escludessero la possibilità di un esame preventivo, la Parte interessata può, nelle situazioni considerate negli articoli …[^15] 19, 20, 21 e 22, applicare immediatamente i provvedimenti conservativi strettamente necessari per rimediare alla situazione. Tali provvedimenti sono notificati senza indugio alle Parti e al Comitato misto, in seno al quale avvengono, il più presto possibile, consultazioni tra le Parti.
 
 ###### Art. 24 Deroghe per ragioni di sicurezza
 
@@ -279,7 +285,7 @@ Nei settori coperti dal presente Accordo:
 - a) le prescrizioni applicate da Israele nei confronti degli Stati dell’AELS non devono dar luogo a nessuna discriminazione tra questi Stati, i loro cittadini, o le loro imprese o aziende;
 - b) le prescrizioni applicate dagli Stati dell’AELS nei confronti di Israele non devono dar luogo a nessuna discriminazione tra i cittadini, le imprese o le aziende d’Israele.
 
-###### Art. 25<sup>bis</sup>[^17] Procedura arbitrale
+###### Art. 25<sup>bis</sup>[^16] Procedura arbitrale
 
 <sup>1.</sup> Qualora una controversia tra Stati Parte al presente Accordo riguardo all’interpretazione dei propri diritti e obblighi non sia stata composta, entro sei mesi, mediante consultazioni o nel quadro del Comitato misto, ogni Stato Parte alla controversia può ricorrere all’arbitrato indirizzando una notifica scritta all’altro Stato Parte alla controversia. Una copia di tale notifica è fatta pervenire a tutti gli Stati Parte al presente Accordo.
 
@@ -359,11 +365,11 @@ Gli emendamenti al presente Accordo – eccettuati quelli menzionati nell’arti
 
 <sup>2.</sup> Se Israele si ritira, l’Accordo scade al termine del periodo di preavviso e, se tutti gli Stati dell’AELS si ritirano, scade al termine del periodo dell’ultimo preavviso ricevuto.
 
-<sup>3.</sup> Qualsiasi Stato membro dell’AELS che si ritira dalla Convenzione istitutiva dell’Associazione europea di libero scambio[^18] cessa ipso facto di essere Parte al presente Accordo il giorno stesso in cui il suo ritiro diviene effettivo.
+<sup>3.</sup> Qualsiasi Stato membro dell’AELS che si ritira dalla Convenzione istitutiva dell’Associazione europea di libero scambio[^17] cessa ipso facto di essere Parte al presente Accordo il giorno stesso in cui il suo ritiro diviene effettivo.
 
 ###### Art. 37 Governo depositario
 
-Il Governo di Norvegia[^19], in qualità di Governo depositario, notifica a tutti gli Stati che hanno firmato il presente Accordo o che vi hanno aderito, il deposito di ogni strumento di ratifica, d’accettazione o d’adesione, l’entrata in vigore del presente Accordo, la sua scadenza o la sua denuncia.
+Il Governo di Norvegia[^18], in qualità di Governo depositario, notifica a tutti gli Stati che hanno firmato il presente Accordo o che vi hanno aderito, il deposito di ogni strumento di ratifica, d’accettazione o d’adesione, l’entrata in vigore del presente Accordo, la sua scadenza o la sua denuncia.
 
 *In fede di che,* i plenipotenziari sottoscritti, debitamente autorizzati, hanno firmato il presente Accordo.
 
@@ -418,7 +424,7 @@ Licenze d’importazione e d’esportazione
 
 Regole d’origine
 
-13. In merito alla nota 7 dell’Allegato I al Protocollo B, è stato convenuto che fino al momento in cui Israele diventerà Parte all’Accordo relativo all’attuazione dell’Articolo VII del GATT[^20], questo Paese definirà il «valore in dogana» in conformità della Convezione sul valore in dogana delle merci.
+13. In merito alla nota 7 dell’Allegato I al Protocollo B, è stato convenuto che fino al momento in cui Israele diventerà Parte all’Accordo relativo all’attuazione dell’Articolo VII del GATT[^19], questo Paese definirà il «valore in dogana» in conformità della Convezione sul valore in dogana delle merci.
 
 14. Israele intende aderire all’accordo relativo all’applicazione dell’articolo VII del GATT al più tardi cinque anni dopo l’entrata in vigore del presente Accordo.
 
@@ -455,7 +461,7 @@ Cooperazione
 
 22. Il Comitato misto può discutere le possibilità e le modalità per promuovere le relazioni commerciali, mediante la cooperazione nell’ambito degli scambi.
 
-Conclusioni congiunte AELS/Israele <br>sulle esportazioni provenienti dai Territori
+# Conclusioni congiunte AELS/Israele <br>sulle esportazioni provenienti dai Territori
 
 È stato concluso un accordo che permetterà l’esportazione di prodotti industriali e agricoli provenienti dai Territori, da parte d’Israele, verso gli Stati dell’AELS. Secondo questo accordo, Israele adotterà disposizioni adeguate affinché tali esportazioni possano svolgersi senza scontrarsi con difficoltà amministrative. Alle esportazioni verso gli Stati dell’AELS provenienti da produttori ed esportatori arabi dei Territori, sono applicate procedure simili a quelle applicate alle loro esportazioni verso la Comunità europea.
 
@@ -463,7 +469,7 @@ I produttori e gli esportatori arabi dei Territori possono instaurare liberament
 
 Nei Territori, le Camere di commercio arabe locali sono abilitate a rilasciare certificati d’origine.
 
-Lista degli allegati
+## Lista degli allegati[^20]
 
 | **Record of Unde****r****standings** | Relating to the Agreement between the EFTA States and Israel; <br>Protocollo d’intesa |
 |---|---|
@@ -490,10 +496,12 @@ Lista degli allegati
 | **Annex III** | Referred to in Paragraph 2 of Article 6 *(deleted)* – Customs duties on exports and charges having equivalent effect |
 | **Annex IV** | Referred to in Paragraph 2 of Article 7 *(deleted)* – Quantitative restrictions and measures having equivalent effect |
 | **Annex V** | Referred to in Article 15 – Protection of intellectual property |
-| **Annex VI und VII** | …[^21] |
+| **Annex VI und VII** | … |
 | **Protocol D** | Concerning the treatment that may be applied by Liechtenstein and Switzerland to imports of certain products subject to the scheme for building up compulsory reserves |
 | **Annex VIII** | Referred to in Article 25<sup>bis</sup> – Constitution and functioning of the Arbitral Tribunal |
 | **Joint Commi****t****tee Decisions** |  |
+| No 2-18 | Amendment to Annex I |
+| No 1-18 | Amendment to Protocol A |
 | No 1-06 | Amendments to Articles 18 and 23 and Annex II, and deletion of Annexes VI and VIII – State Aid |
 | No 4-05 | Amendment to Article 22 concerning balance of payments difficulties |
 | No 3-05 | Mutual administrative assistance in customs matters |
@@ -520,35 +528,34 @@ Lista degli allegati
 | No 2-93 | Sub-committee on customs and origin matters |
 | No 1-93 | Rules of procedure Joint Committee |
 
-# Campo d’applicazione il l° luglio 1993
+## Campo d’applicazione il l° luglio 1993
 
 | Stati partecipanti | Ratificazione |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Israele | 28 dicembre | 1992 | 1° gennaio | 1993 |
-| Liechtenstein<sup>a</sup> |  |  |  |  |
+| Liechtenstein <sup>a</sup> |  |  |  |  |
 | Norvegia | 22 dicembre | 1992 | 1° gennaio | 1993 |
 | Svezia | 10 dicembre | 1992 | 1° gennaio | 1993 |
 | Svizzera | 11 maggio | 1993 | 1° luglio | 1993 |
-| <sup>a</sup> | Applicazione provvisoria dal 1° mar. 1993. |  |  |  |
+| <sup>a</sup> Applicazione provvisoria dal 1° mar. 1993. |  |  |  |  |
 
-[^1]: Traduzione dal testo originale inglese.
-[^2]: Art. 1 cpv. 1 lett. a – c del DF del 17 mar. 1993 (RU 1993 2476).
-[^3]: RS 0.632.31
-[^4]: RS 0.632.21
-[^5]: Introdotto dalla Dec. n. 3/2005 del Comitato misto AELS–Israele del 15 giu. 2005, approvata dall’AF il 15 mar. 2006 ed in vigore per la Svizzera dall'11 lug. 2008 (RU 2008 3967 3759; FF 2006 1647).
-[^6]: RS 0.632.231.41
-[^7]: RS 0.632.231.42
-[^8]: RS 0.632.21
-[^9]: Nuovo testo giusta la Dec. n. 1/2006 del Comitato misto AELS–Israele del 3 lug. 2006, in vigore per la Svizzera dal 5 lug. 2010 (RU 2010 4529).
-[^10]: RS 0.632.20 all. 1A.1
-[^11]: RS 0.632.20 all. 1A.13
-[^12]: RS 0.632.21
-[^13]: Nuovo testo giusta la Dec. n. 4/2005 del Comitato misto AELS–Israele del 15 giu. 2005, approvata dall’AF il 15 mar. 2006 ed in vigore per la Svizzera dall’11 lug. 2008 (RU 2008 3761 3759; FF 2006 1647).
-[^14]: RS 0.632.20, All. 1A.1
-[^15]: Nuova parola giusta la Dec. n. 1/2006 del Comitato misto AELS–Israele del 3 lug. 2006, in vigore per la Svizzera dal 5 lug. 2010 (RU 2010 4529).
-[^16]: Parola abrogata dalla Dec. n. 1/2006 del Comitato misto AELS–Israele del 3 lug. 2006, con effetto, per la Svizzera, dal 5 lug. 2010 (RU 2010 4529).
-[^17]: Introdotto dalla Dec. n. 5/1997 del Comitato misto AELS–Israele del 12 nov. 1997, in vigore per la Svizzera dal 29 ago. 2006 (RU 2010 4527).
-[^18]: RS 0.632.31
-[^19]: Nuova locuzione giusta la Dec. n. 5/1996 del Comitato misto AELS–Israele del 14 feb. 1996, in vigore per la Svizzera dal 13 mag. 2004 (RU 2010 4525).
-[^20]: RS 0.632.231.3
-[^21]: Abrogati dalla Dec. n. 1/2006 del Comitato misto AELS–Israele del 3 lug. 2006, con effetto, per la Svizzera, dal 5 lug. 2010 (RU 2010 4529).
+[^1]: Art. 1 cpv. 1 lett. a – c del DF del 17 mar. 1993 (RU 1993 2476).
+[^2]: RS 0.632.31
+[^3]: RS 0.632.21
+[^4]: Introdotto dalla Dec. n. 3/2005 del Comitato misto AELS–Israele del 15 giu. 2005, approvata dall’AF il 15 mar. 2006 ed in vigore per la Svizzera dall'11 lug. 2008 (RU 2008 3967 3759; FF 2006 1647).
+[^5]: RS 0.632.231.41
+[^6]: [RU 1979 2149, 2383; 1988 855 art. 1 cpv. 1, 856. RU 1996 609]. Vedi ora il Acc. riveduto del 15 apr. 1994 sugli appalti pubblici (RS 0.632.231.422).
+[^7]: RS 0.632.21
+[^8]: Nuovo testo giusta la Dec. n. 1/2006 del Comitato misto AELS–Israele del 3 lug. 2006, in vigore per la Svizzera dal 5 lug. 2010 (RU 2010 4529).
+[^9]: RS 0.632.20 all. 1A.1
+[^10]: RS 0.632.20 all. 1A.13
+[^11]: RS 0.632.21
+[^12]: Nuovo testo giusta la Dec. n. 4/2005 del Comitato misto AELS–Israele del 15 giu. 2005, approvata dall’AF il 15 mar. 2006 ed in vigore per la Svizzera dall’11 lug. 2008 (RU 2008 3761 3759; FF 2006 1647).
+[^13]: RS 0.632.20, All. 1A.1
+[^14]: Nuova parola giusta la Dec. n. 1/2006 del Comitato misto AELS–Israele del 3 lug. 2006, in vigore per la Svizzera dal 5 lug. 2010 (RU 2010 4529).
+[^15]: Parola abrogata dalla Dec. n. 1/2006 del Comitato misto AELS–Israele del 3 lug. 2006, con effetto, per la Svizzera, dal 5 lug. 2010 (RU 2010 4529).
+[^16]: Introdotto dalla Dec. n. 5/1997 del Comitato misto AELS–Israele del 12 nov. 1997, in vigore per la Svizzera dal 29 ago. 2006 (RU 2010 4527).
+[^17]: RS 0.632.31
+[^18]: Nuova locuzione giusta la Dec. n. 5/1996 del Comitato misto AELS–Israele del 14 feb. 1996, in vigore per la Svizzera dal 13 mag. 2004 (RU 2010 4525).
+[^19]: RS 0.632.231.3
+[^20]: Questi doc. (con l’eccezione del Prot. d’intesa e dei conclusioni congiunte AELS/Israele sulle esportazioni provenienti dai territori) non sono pubblicati nella RU (vedi anche RU 2008 3967; 2010 4529;2021 436, 437). Possono essere ottenute in inglese presso l’Ufficio federale delle costruzioni e della logistica, Pubblicazioni federali, 3003 Berna. Sono inoltre disponibili in Internet sul sito del Segretariato dell’AELS: www.efta.int > Global trade relations > Free Trade Agreements > Israel

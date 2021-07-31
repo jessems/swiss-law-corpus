@@ -4,8 +4,8 @@ sr: "0.632.314.491"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2477_2477_2477"
 title: "Abkommen vom 17. September 1992 zwischen den EFTA-Staaten und Israel (mit Verständigungsprotokoll, Erkl. und Anhängen)"
 lang: "de"
-version: "2010-07-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2477_2477_2477/20100705/de/xml/fedlex-data-admin-ch-eli-cc-1993-2477_2477_2477-20100705-de-xml-1.xml"
+version: "2021-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2477_2477_2477/20210801/de/xml/fedlex-data-admin-ch-eli-cc-1993-2477_2477_2477-20210801-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,13 +13,13 @@ format: "akn"
 
 AS **1993** 2477; BBl **1993** I 320
 
-Übersetzung*[^1]*
+Übersetzung
 
 Abkommen <br>zwischen den EFTA‑Staaten und Israel
 
-Abgeschlossen in Genf am 17. September 1992 <br>Von der Bundesversammlung genehmigt am 17. März 1993[^2] <br>Schweizerische Ratifikationsurkunde hinterlegt am 11. Mai 1993 <br>In Kraft getreten für die Schweiz am 1. Juli 1993
+Abgeschlossen in Genf am 17. September 1992 <br>Von der Bundesversammlung genehmigt am 17. März 1993[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 11. Mai 1993 <br>In Kraft getreten für die Schweiz am 1. Juli 1993
 
-(Stand am 5. Juli 2010)
+(Stand am 1. August 2021)
 
 Präambel
 
@@ -31,7 +31,7 @@ und der Staat Israel
 
 (im folgenden Israel genannt),
 
-Im Hinblick auf das Übereinkommen zur Errichtung der Europäischen Freihandelsassoziation (EFTA)[^3],
+Im Hinblick auf das Übereinkommen zur Errichtung der Europäischen Freihandelsassoziation (EFTA)[^2],
 
 Im Hinblick auf die Freihandelsabkommen zwischen Israel und seinen wichtigsten Handelspartnern, und die diese Abkommen betreffenden Instrumente,
 
@@ -39,7 +39,7 @@ Unter Berücksichtigung der im Lichte der obenerwähnten Abkommen sowie der zwis
 
 Ihre Bereitschaft bekundend, Massnahmen zu treffen, um eine harmonische Entwicklung ihres Handels zu fördern und ihre gegenseitige Zusammenarbeit in Bereichen von gemeinsamem Interesse, mit Einschluss der Bereiche, die nicht unter dieses Abkommen fallen, zu vertiefen und zu diversifizieren und auf diese Weise einen Rahmen sowie ein geeignetes Umfeld auf der Grundlage der Gleichberechtigung und der Nichtdiskriminierung zu schaffen,
 
-Eingedenk des gegenseitigen Interesses der EFTA‑Staaten und Israels an der fortwährenden Stärkung des multilateralen Handelssystems und in der Erwägung des Umstandes, dass sie Parteien des Allgemeinen Zoll‑ und Handelsabkommens[^4] sind, dessen Bestimmungen und Instrumente eine Grundlage ihrer Aussenhandelspolitik bilden,
+Eingedenk des gegenseitigen Interesses der EFTA‑Staaten und Israels an der fortwährenden Stärkung des multilateralen Handelssystems und in der Erwägung des Umstandes, dass sie Parteien des Allgemeinen Zoll‑ und Handelsabkommens[^3] sind, dessen Bestimmungen und Instrumente eine Grundlage ihrer Aussenhandelspolitik bilden,
 
 Entschlossen, zu diesem Zweck Massnahmen zu treffen, die auf eine schrittweise Beseitigung der Handelsschranken zwischen den EFTA‑Staaten und Israel im Einklang mit den Bestimmungen jenes Abkommens, insbesondere derjenigen, über die Errichtung von Freihandelszonen, abzielen,
 
@@ -76,7 +76,7 @@ Ziel dieses Abkommens ist es,
 
 <sup>2.</sup> Die Parteien treffen geeignete Massnahmen, unter Einschluss regelmässiger Überprüfungen und Vorkehrungen für die administrative Zusammenarbeit, um zu gewährleisten, dass die Bestimmungen von Artikel 4 bis 7, 12 und 21 wirksam und aufeinander abgestimmt angewandt werden. Dabei berücksichtigen sie die Notwendigkeit, die dem Handel auferlegten Formalitäten soweit als möglich abzubauen und beidseitig zufriedenstellende Lösungen aller sich aus der Anwendung dieser Bestimmungen ergebenden Schwierigkeiten herbeizuführen.
 
-<sup>3.</sup> Protokoll E legt die Regeln für gegenseitige Amtshilfe im Zollbereich fest.[^5]
+<sup>3.</sup> Protokoll E legt die Regeln für gegenseitige Amtshilfe im Zollbereich fest.[^4]
 
 ###### Art. 4 Einfuhrzölle und Abgaben gleicher Wirkung
 
@@ -120,7 +120,7 @@ Dieses Abkommen steht Einfuhr‑, Ausfuhr‑ und Durchfuhrverboten oder ‑besch
 
 <sup>1.</sup> Die Parteien anerkennen die wichtige Rolle, welche harmonisierte internationale Normen und technische Vorschriften für die Entwicklung des Handels spielen.
 
-<sup>2.</sup> Sie bekräftigen erneut ihre Zugehörigkeit zum GATT‑Abkommen über technische Handelshemmnisse[^6] und dessen Verfahren.
+<sup>2.</sup> Sie bekräftigen erneut ihre Zugehörigkeit zum GATT‑Abkommen über technische Handelshemmnisse[^5] und dessen Verfahren.
 
 <sup>3.</sup> Ist eine Partei der Auffassung, dass eine andere Partei ihre Verpflichtungen in unbefriedigender Weise erfüllt hat, und ist insbesondere eine Partei der Auffassung, dass eine andere Partei Massnahmen getroffen hat, welche geeignet sind, Handelshemmnisse zu schaffen oder haben diese Massnahmen solche geschaffen, können die Parteien im Rahmen des Gemischten Ausschusses Konsultationen abhalten.
 
@@ -152,7 +152,7 @@ Dieses Abkommen steht Einfuhr‑, Ausfuhr‑ und Durchfuhrverboten oder ‑besch
 
 <sup>1.</sup> Die Parteien betrachten die wirksame Liberalisierung des öffentlichen Beschaffungswesens als vollwertiges Ziel dieses Abkommens.
 
-<sup>2.</sup> Mit dem Inkrafttreten dieses Abkommens gewähren die Parteien gemäss dem im Rahmen des Allgemeinen Zoll‑ und Handelsabkommens[^7] ausgehandelten und durch das Protokoll vom 2. Februar 1987 abgeänderten Abkommen über das öffentliche Beschaffungswesen vom 12. April 1979[^8] ihren Unternehmen auf der Grundlage der Gegenseitigkeit Zugang zu den Verfahren für den Abschluss von Verträgen betreffend das öffentliche Beschaffungswesen.
+<sup>2.</sup> Mit dem Inkrafttreten dieses Abkommens gewähren die Parteien gemäss dem im Rahmen des Allgemeinen Zoll‑ und Handelsabkommens[^6] ausgehandelten und durch das Protokoll vom 2. Februar 1987 abgeänderten Abkommen über das öffentliche Beschaffungswesen vom 12. April 1979[^7] ihren Unternehmen auf der Grundlage der Gegenseitigkeit Zugang zu den Verfahren für den Abschluss von Verträgen betreffend das öffentliche Beschaffungswesen.
 
 <sup>3.</sup>
 
@@ -203,9 +203,9 @@ Mit dem guten Funktionieren dieses Abkommens sind unvereinbar, soweit sie geeign
 
 <sup>3.</sup> Ist eine Partei der Auffassung, dass eine Praktik mit diesem Artikel unvereinbar ist, kann sie gemäss den in Artikel 23 festgelegten Voraussetzungen und Verfahren geeignete Massnahmen treffen.
 
-###### Art. 18[^9] Subventionen
+###### Art. 18[^8] Subventionen
 
-<sup>1.</sup> Soweit in diesem Artikel nicht anders bestimmt, richten sich die Rechte und Pflichten der Parteien in Bezug auf Subventionen und Ausgleichsmassnahmen nach Artikel XVI des GATT 1994[^10] und nach dem WTO Übereinkommen über Subventionen und Ausgleichsmassnahmen[^11].
+<sup>1.</sup> Soweit in diesem Artikel nicht anders bestimmt, richten sich die Rechte und Pflichten der Parteien in Bezug auf Subventionen und Ausgleichsmassnahmen nach Artikel XVI des GATT 1994[^9] und nach dem WTO Übereinkommen über Subventionen und Ausgleichsmassnahmen[^10].
 
 <sup>2.</sup> Das Ausmass der Verpflichtung der Parteien zur Gewährleistung der Transparenz von Subventionsmassnahmen wird durch die in Artikel XVI Absatz 1 des GATT 1994 und in Artikel 25 des Übereinkommens über Subventionen und Ausgleichsmassnahmen festgelegten Kriterien bestimmt.
 
@@ -213,7 +213,7 @@ Mit dem guten Funktionieren dieses Abkommens sind unvereinbar, soweit sie geeign
 
 ###### Art. 19 Anti‑Dumping
 
-Stellt eine Partei in den diesem Abkommen unterstellten Handelsbeziehungen Dumping‑Praktiken fest, kann sie im Einklang mit Artikel VI des Allgemeinen Zoll und Handelsabkommens[^12] und mit den Regeln der Abkommen, die mit diesem Artikel im Zusammenhang stehen, gemäss den in Artikel 23 festgelegten Voraussetzungen und Verfahren geeignete Massnahmen gegen diese Praktiken treffen.
+Stellt eine Partei in den diesem Abkommen unterstellten Handelsbeziehungen Dumping‑Praktiken fest, kann sie im Einklang mit Artikel VI des Allgemeinen Zoll und Handelsabkommens[^11] und mit den Regeln der Abkommen, die mit diesem Artikel im Zusammenhang stehen, gemäss den in Artikel 23 festgelegten Voraussetzungen und Verfahren geeignete Massnahmen gegen diese Praktiken treffen.
 
 ###### Art. 20 Dringlichkeitsmassnahmen bei Einfuhren bestimmter Erzeugnisse
 
@@ -233,11 +233,11 @@ Wenn aufgrund der Artikel 6 und 7
 
 und wenn der ausführenden Partei in den vorgenannten Situationen ernste Schwierigkeiten entstehen oder zu entstehen drohen, kann diese Partei nach den Voraussetzungen und Verfahren des Artikels 23 geeignete Massnahmen treffen.
 
-###### Art. 22[^13] Zahlungsbilanzschwierigkeiten
+###### Art. 22[^12] Zahlungsbilanzschwierigkeiten
 
 <sup>1.</sup> Die Parteien bemühen sich, restriktive Massnahmen aus Zahlungsbilanzgründen zu vermeiden.
 
-<sup>2.</sup> Befindet sich eine Partei in ernsthaften Zahlungsbilanzschwierigkeiten oder ist sie unmittelbar davon bedroht, kann sie, in Übereinstimmung mit den im GATT 1994[^14] und in der WTO-Vereinbarung über Zahlungsbilanzbestimmungen festgelegten Bedingungen, zeitlich beschränkte und nichtdiskriminierende handelsbeschränkende Massnahmen ergreifen, welche nicht über das für die Bereinigung der Zahlungsbilanzsituation Notwendige hinausgehen. Die relevanten Bestimmungen des GATT 1994 und die WTO-Vereinbarung über Zahlungsbilanzbestimmungen werden zum Bestandteil dieses Abkommens erklärt.
+<sup>2.</sup> Befindet sich eine Partei in ernsthaften Zahlungsbilanzschwierigkeiten oder ist sie unmittelbar davon bedroht, kann sie, in Übereinstimmung mit den im GATT 1994[^13] und in der WTO-Vereinbarung über Zahlungsbilanzbestimmungen festgelegten Bedingungen, zeitlich beschränkte und nichtdiskriminierende handelsbeschränkende Massnahmen ergreifen, welche nicht über das für die Bereinigung der Zahlungsbilanzsituation Notwendige hinausgehen. Die relevanten Bestimmungen des GATT 1994 und die WTO-Vereinbarung über Zahlungsbilanzbestimmungen werden zum Bestandteil dieses Abkommens erklärt.
 
 <sup>3.</sup> Die Partei, welche gestützt auf diesen Artikel eine Massnahme ergreift, muss dies den anderen Vertragsparteien und dem Gemischten Ausschuss unverzüglich mitteilen.
 
@@ -247,7 +247,7 @@ und wenn der ausführenden Partei in den vorgenannten Situationen ernste Schwier
 
 <sup>2.</sup> Unbeschadet von Absatz 6 dieses Artikels notifiziert eine Partei, die beabsichtigt, Schutzmassnahmen zu ergreifen, diese Massnahmen unverzüglich den übrigen Parteien und dem Gemischten Ausschuss und stellt alle zweckdienlichen Auskünfte zur Verfügung. Im Gemischten Ausschuss finden ohne Verzug Konsultationen zwischen den Parteien statt, mit dem Ziel, eine einvernehmliche Lösung zu finden.
 
-- 3. a) Was Artikel 17[^15] anbetrifft, so leisten die betreffenden Parteien dem Gemischten Ausschuss die Unterstützung, derer er zur Prüfung des Falles und gegebenenfalls zur Aufhebung der beanstandeten Praktiken bedarf. Hat die betreffende Partei innerhalb des vom Gemischten Ausschuss festgesetzten Zeitraumes den beanstandeten Praktiken kein Ende gesetzt oder ist der Gemischte Ausschuss nicht in der Lage, innerhalb von drei Monaten, nachdem ihm die Angelegenheit unterbreitet wurde, zu einer Einigung zu gelangen, kann die betreffende Partei die geeigneten Massnahmen treffen, um den sich aus den in Frage stehenden Praktiken ergebenden Schwierigkeiten zu begegnen.
+- 3. a) Was Artikel 17[^14] anbetrifft, so leisten die betreffenden Parteien dem Gemischten Ausschuss die Unterstützung, derer er zur Prüfung des Falles und gegebenenfalls zur Aufhebung der beanstandeten Praktiken bedarf. Hat die betreffende Partei innerhalb des vom Gemischten Ausschuss festgesetzten Zeitraumes den beanstandeten Praktiken kein Ende gesetzt oder ist der Gemischte Ausschuss nicht in der Lage, innerhalb von drei Monaten, nachdem ihm die Angelegenheit unterbreitet wurde, zu einer Einigung zu gelangen, kann die betreffende Partei die geeigneten Massnahmen treffen, um den sich aus den in Frage stehenden Praktiken ergebenden Schwierigkeiten zu begegnen.
 - b) Was Artikel 19, 20, 21, 22 sowie Artikel 5 A. Buchstabe b) (ii) von Anhang II anbetrifft, so prüft der Gemischte Ausschuss die Lage, und er kann jeden Entscheid fällen, der erforderlich ist, um den von der betreffenden Partei notifizierten Schwierigkeiten ein Ende zu setzen. Kommt ein solcher Entscheid innerhalb von dreissig Tagen, nachdem die Angelegenheit dem Gemischten Ausschuss unterbreitet wurde, nicht zustande, kann die betreffende Partei die erforderlichen Massnahmen ergreifen, um der Lage zu begegnen.
 - c) Was Artikel 16 anbetrifft, so kann die betreffende Partei nach Abschluss der Konsultationen im Gemischten Ausschuss oder nach Ablauf eines Zeitraumes von drei Monaten, vom Zeitpunkt der Notifikation an gerechnet, geeignete Massnahmen ergreifen.
 
@@ -255,7 +255,7 @@ und wenn der ausführenden Partei in den vorgenannten Situationen ernste Schwier
 
 <sup>5.</sup> Die getroffenen Schutzmassnahmen bilden Gegenstand regelmässiger Konsultationen im Gemischten Ausschuss mit dem Ziel, die Massnahmen sobald als möglich zu beschränken, zu ersetzen oder aufzuheben.
 
-<sup>6.</sup> Verunmöglichen aussergewöhnliche Umstände, die ein unverzügliches Handeln erfordern, eine vorangehende Prüfung, kann die betroffene Partei in den Fällen gemäss Artikel …[^16] 19, 20, 21 und 22 die Präventivmassnahmen, die zur Wiederherstellung der Lage unbedingt erforderlich sind, sofort anwenden. Diese Massnahmen werden ohne Verzug notifiziert und im Rahmen des Gemischten Ausschusses sollen sobald als möglich Konsultationen stattfinden.
+<sup>6.</sup> Verunmöglichen aussergewöhnliche Umstände, die ein unverzügliches Handeln erfordern, eine vorangehende Prüfung, kann die betroffene Partei in den Fällen gemäss Artikel …[^15] 19, 20, 21 und 22 die Präventivmassnahmen, die zur Wiederherstellung der Lage unbedingt erforderlich sind, sofort anwenden. Diese Massnahmen werden ohne Verzug notifiziert und im Rahmen des Gemischten Ausschusses sollen sobald als möglich Konsultationen stattfinden.
 
 ###### Art. 24 Ausnahmen aus Gründen der Sicherheit
 
@@ -274,7 +274,7 @@ In den unter dieses Abkommen fallenden Bereichen
 - a) sollen die von Israel gegenüber den EFTA‑Staaten angewandten Vorschriften keinerlei Diskriminierung zwischen diesen Staaten, ihren Bürgern oder ihren Unternehmen oder Firmen schaffen;
 - b) sollen die von den EFTA‑Staaten gegenüber Israel angewandten Vorschriften keine Diskriminierung zwischen den israelischen Staatsangehörigen, Unternehmen oder Firmen schaffen.
 
-###### Art. 25<sup>bis</sup>[^17] Schiedsverfahren
+###### Art. 25<sup>bis</sup>[^16] Schiedsverfahren
 
 l. Bei Streitfällen zwischen Vertragsstaaten, die sich auf die Interpretation der Rechte und Pflichten der Vertragsstaaten beziehen und die nicht innerhalb von sechs Monaten mittels Konsultationen oder im Gemischten Ausschuss geregelt werden konnten, kann ein vom Streitfall betroffener Vertragsstaat mittels einer schriftlichen Notifikation an den anderen vom Streitfall betroffenen Vertragsstaat das Schiedsgerichtsverfahren einleiten. Eine Kopie dieser Notifikation wird allen Vertragsstaaten zugesandt.
 
@@ -354,11 +354,11 @@ Sofern es sich nicht um Änderungen im Sinne von Artikel 30 handelt, die vom Gem
 
 <sup>2.</sup> Tritt Israel zurück, erlischt das Abkommen nach Ablauf der Kündigungsfrist, und treten alle EFTA‑Staaten zurück, erlischt es nach Ablauf der letzten Kündigungsfrist.
 
-<sup>3.</sup> Jeder EFTA‑Staat, der vom Übereinkommen zur Errichtung der Europäischen Freihandelsassoziation[^18] zurücktritt, hört *ipso facto* am selben Tag auf, Partei dieses Abkommens zu sein.
+<sup>3.</sup> Jeder EFTA‑Staat, der vom Übereinkommen zur Errichtung der Europäischen Freihandelsassoziation[^17] zurücktritt, hört *ipso facto* am selben Tag auf, Partei dieses Abkommens zu sein.
 
 ###### Art. 37 Depositar
 
-Die Regierung Norwegens[^19], die als Depositar handelt, notifiziert allen Staaten, welche dieses Abkommen unterzeichnet haben oder ihm beigetreten sind, die Hinterlegung jeder Ratifikations‑, Genehmigungs‑ oder Beitrittsurkunde, das Inkrafttreten dieses Abkommens, seine Erlöschung oder jeden Rücktritt vom Abkommen.
+Die Regierung Norwegens[^18], die als Depositar handelt, notifiziert allen Staaten, welche dieses Abkommen unterzeichnet haben oder ihm beigetreten sind, die Hinterlegung jeder Ratifikations‑, Genehmigungs‑ oder Beitrittsurkunde, das Inkrafttreten dieses Abkommens, seine Erlöschung oder jeden Rücktritt vom Abkommen.
 
 *Zu Urkund dessen* haben die Unterzeichner, die hiezu gebührend bevollmächtigt sind, das vorliegende Abkommen unterzeichnet.
 
@@ -413,7 +413,7 @@ Einfuhr‑ und Ausfuhrbewilligungen
 
 Ursprungsregeln
 
-13. Was die erklärende Notiz Nr. 7 in Anhang 1 von Protokoll B anbetrifft, so besteht Einvernehmen darüber, dass Israel bis zu seinem Beitritt zum Abkommen über die Durchführung von Artikel VII des GATT[^20] den «Zollwert» im Einklang mit dem Übereinkommen über den Zollwert der Waren bestimmen wird.
+13. Was die erklärende Notiz Nr. 7 in Anhang 1 von Protokoll B anbetrifft, so besteht Einvernehmen darüber, dass Israel bis zu seinem Beitritt zum Abkommen über die Durchführung von Artikel VII des GATT[^19] den «Zollwert» im Einklang mit dem Übereinkommen über den Zollwert der Waren bestimmen wird.
 
 14. Israel beabsichtigt, dem GATT‑Abkommen über die Durchführung von Artikel VII des GATT spätestens fünf Jahre nach Inkrafttreten des vorliegenden Abkommens beizutreten.
 
@@ -450,7 +450,7 @@ Zusammenarbeit
 
 22. Der Gemischte Ausschuss kann Möglichkeiten und Modalitäten zur Förderung der Handelsbeziehungen durch Zusammenarbeit besprechen in Bereichen, welche mit dem Handel verbunden sind.
 
-Gemeinsame Erklärung EFTA/Israel <br>über Ausfuhren aus den Territorien
+# Gemeinsame Erklärung EFTA/Israel <br>über Ausfuhren aus den Territorien
 
 Es wurde eine Vereinbarung getroffen, welche die Ausfuhr von Industriegütern und landwirtschaftlichen Erzeugnissen aus den Gebieten über Israel in die EFTA‑Staaten ermöglichen wird. Gemäss dieser Vereinbarung trifft Israel geeignete Massnahmen, damit derartige Ausfuhren ohne administrative Hindernisse erfolgen können. Für Ausfuhren der arabischen Produzenten und Exporteure aus den Gebieten in die EFTA‑Staaten gelten Verfahren, die mit jenen für die Ausfuhren in die Europäische Gemeinschaft vergleichbar sind.
 
@@ -458,12 +458,12 @@ Zur Förderung ihrer Handelsinteressen bleibt es arabischen Produzenten und Expo
 
 Lokale arabische Handelskammern in den Gebieten sind befugt, Ursprungszeugnisse auszustellen.
 
-Liste der Anhänge
+## Liste der Anhänge[^20]
 
-| **Record of Unde****r****standings** | Relating to the Agreement between the EFTA States and Israel; <br>Verständigungsprotokoll |
+| **Record of Understandings** | Relating to the Agreement between the EFTA States and Israel; <br>Verständigungsprotokoll |
 |---|---|
 | **Agreed Minutes** | Minutes agreed on signing the Free Trade Agreement between the EFTA States and Israel |
-| **Joint <br>Concl****u****sions** | Joint EFTA-Israel Conclusions on exports from the territories; <br>Gemeinsame Erklärung EFTA/Israel über Ausfuhren aus den Territorien |
+| **Joint <br>Conclusions** | Joint EFTA-Israel Conclusions on exports from the territories; <br>Gemeinsame Erklärung EFTA/Israel über Ausfuhren aus den Territorien |
 | **Declarations** | by Israel and EFTA States concerning Article 18 of the Agreement |
 | **Annex I** | Referred to in Sub-Paragraph (a) of Article 2 – Products not covered by the Agreement |
 | **Protocol A** | Referred to in Sub-Paragraph 1(b) of Article 2 – Processed agricultural products |
@@ -485,10 +485,12 @@ Liste der Anhänge
 | **Annex III** | Referred to in Paragraph 2 of Article 6 *(deleted)* – Customs duties on exports and charges having equivalent effect |
 | **Annex IV** | Referred to in Paragraph 2 of Article 7 *(deleted)* – Quantitative restrictions and measures having equivalent effect |
 | **Annex V** | Referred to in Article 15 – Protection of intellectual property |
-| **Annex VI und VII** | …[^21] |
+| **Annex VI und VII** | … |
 | **Protocol D** | Concerning the treatment that may be applied by Liechtenstein and Switzerland to imports of certain products subject to the scheme for building up compulsory reserves |
 | **Annex VIII** | Referred to in Article 25<sup>bis</sup> – Constitution and functioning of the Arbitral Tribunal |
-| **Joint Commi****t****tee Decisions** |  |
+| **Joint Committee Decisions** |  |
+| No 2-18 | Amendment to Annex I |
+| No 1-18 | Amendment to Protocol A |
 | No 1-06 | Amendments to Articles 18 and 23 and Annex II, and deletion of Annexes VI and VIII – State Aid |
 | No 4-05 | Amendment to Article 22 concerning balance of payments difficulties |
 | No 3-05 | Mutual administrative assistance in customs matters |
@@ -515,7 +517,7 @@ Liste der Anhänge
 | No 2-93 | Sub-committee on customs and origin matters |
 | No 1-93 | Rules of procedure Joint Committee |
 
-# Geltungsbereich am 1. Juli 1993
+## Geltungsbereich am 1. Juli 1993
 
 | Vertragsstaaten | Ratifikation |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -526,24 +528,23 @@ Liste der Anhänge
 | Schweiz | 11. Mai | 1993 | 1. Juli | 1993 |
 | <sup>a</sup> | Vorläufige Anwendung seit dem 1. März 1993. |  |  |  |
 
-[^1]: Übersetzung des englischen Originaltextes
-[^2]: Art. 1 Abs. 1 Bst. a‒c des BB vom 17. März 1993 (AS 1993 2476).
-[^3]: SR 0.632.31
-[^4]: SR 0.632.21
-[^5]: Eingefügt durch Beschluss 3/2005 vom 15. Juni 2005 des Gemischten Ausschusses EFTA–Israel, von der BVers genehmigt am 15. März 2008 und in Kraft getreten für die Schweiz am 11. Juli 2008 (AS 2008 3967 3759; BBl 2006 1767).
-[^6]: SR 0.632.231.41
-[^7]: SR 0.632.21
-[^8]: SR 0.632.231.42
-[^9]: Fassung gemäss Beschluss 1/2006 des Gemischten Ausschusses EFTA–Israel vom 3. Juli 2006, für die Schweiz in Kraft seit 5. Juli 2010 (AS 2010 4529).
-[^10]: SR 0.632.20 Anhang 1A.1
-[^11]: SR 0.632.20 Anhang 1A.13
-[^12]: SR 0.632.21
-[^13]: Fassung gemäss Beschluss 4/2005 des Gemischten Ausschusses EFTA–Israel vom 15. Juni 2005, von der BVers genehmigt am 15. März 2006 und für die Schweiz in Kraft seit 11. Juli 2008 (AS 2008 3761 3759; BBl 2006 1767).
-[^14]: SR 0.632.20 Anhang 1A.1
-[^15]: Wörter gemäss Beschluss 1/2006 des Gemischten Ausschusses EFTA–Israel vom 3. Juli 2006, für die Schweiz in Kraft seit 5. Juli 2010 (AS 2010 4529).
-[^16]: Wort gestrichen durch Beschluss 1/2006 des Gemischten Ausschusses EFTA–Israel vom 3. Juli 2006, mit Wirkung für die Schweiz seit 5. Juli 2010 (AS 2010 4529).
-[^17]: Eingefügt durch Beschluss 5/1997 des Gemischten Ausschusses EFTA–Israel vom 12. Nov. 1997, in Kraft für die Schweiz seit 29. Aug. 2006 (AS 2010 4527).
-[^18]: SR 0.632.31
-[^19]: Formulierung gemäss Beschluss 5/1996 des Gemischten Ausschusses EFTA-Israel vom 14. Febr. 1996, für die Schweiz in Kraft seit 13. Mai 2004 (AS 2010 4525).
-[^20]: SR 0.632.231.3
-[^21]: Aufgehoben durch Beschluss 1/2006 des Gemischten Ausschusses EFTA–Israel vom 3. Juli 2006, mit Wirkung für die Schweiz seit 5. Juli 2010 (AS 2010 4529).
+[^1]: Art. 1 Abs. 1 Bst. a‒c des BB vom 17. März 1993 (AS 1993 2476).
+[^2]: SR 0.632.31
+[^3]: SR 0.632.21
+[^4]: Eingefügt durch Beschluss 3/2005 vom 15. Juni 2005 des Gemischten Ausschusses EFTA–Israel, von der BVers genehmigt am 15. März 2008 und in Kraft getreten für die Schweiz am 11. Juli 2008 (AS 2008 3967 3759; BBl 2006 1767).
+[^5]: SR 0.632.231.41
+[^6]: SR 0.632.21
+[^7]: [AS 1979 2149, 2383; 1988 855 Art. 1 Abs. 1, 856. AS 1996 609]. Siehe heute: das revidierte Übereinkommen vom 15. Apr. 1994 über das öffentliche Beschaffungswesen (SR 0.632.231.422).
+[^8]: Fassung gemäss Beschluss 1/2006 des Gemischten Ausschusses EFTA–Israel vom 3. Juli 2006, für die Schweiz in Kraft seit 5. Juli 2010 (AS 2010 4529).
+[^9]: SR 0.632.20 Anhang 1A.1
+[^10]: SR 0.632.20 Anhang 1A.13
+[^11]: SR 0.632.21
+[^12]: Fassung gemäss Beschluss 4/2005 des Gemischten Ausschusses EFTA–Israel vom 15. Juni 2005, von der BVers genehmigt am 15. März 2006 und für die Schweiz in Kraft seit 11. Juli 2008 (AS 2008 3761 3759; BBl 2006 1767).
+[^13]: SR 0.632.20 Anhang 1A.1
+[^14]: Wörter gemäss Beschluss 1/2006 des Gemischten Ausschusses EFTA–Israel vom 3. Juli 2006, für die Schweiz in Kraft seit 5. Juli 2010 (AS 2010 4529).
+[^15]: Wort gestrichen durch Beschluss 1/2006 des Gemischten Ausschusses EFTA–Israel vom 3. Juli 2006, mit Wirkung für die Schweiz seit 5. Juli 2010 (AS 2010 4529).
+[^16]: Eingefügt durch Beschluss 5/1997 des Gemischten Ausschusses EFTA–Israel vom 12. Nov. 1997, in Kraft für die Schweiz seit 29. Aug. 2006 (AS 2010 4527).
+[^17]: SR 0.632.31
+[^18]: Formulierung gemäss Beschluss 5/1996 des Gemischten Ausschusses EFTA-Israel vom 14. Febr. 1996, für die Schweiz in Kraft seit 13. Mai 2004 (AS 2010 4525).
+[^19]: SR 0.632.231.3
+[^20]: Diese Dokumente werden (mit Ausnahme des Verständigungsprotokolls und der gemeinsamen Erklärung über Ausfuhren aus den Territorien) weder in der AS noch der SR veröffentlicht (AS 2008 3967; 2010 4529; 2021 436, 437). Sie sind nur in englischer Originalsprache verfügbar und können eingesehen werden auf der Internetseite der EFTA unter folgender Adresse: www.efta.int > Global Trade Relations > Free Trade Agreements > Israel
