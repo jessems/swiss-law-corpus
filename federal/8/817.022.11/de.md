@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/153"
 title: "Verordnung des EDI vom 16. Dezember 2016 über Trinkwasser sowie Wasser in öffentlich zugänglichen Bädern und Duschanlagen (TBDV)"
 short: "TBDV"
 lang: "de"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/153/20200701/de/xml/fedlex-data-admin-ch-eli-cc-2017-153-20200701-de-xml-2.xml"
+version: "2021-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/153/20210801/de/xml/fedlex-data-admin-ch-eli-cc-2017-153-20210801-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI<br>über Trinkwasser sowie Wasser in öffentlich <br>zugängl
 
 (TBDV)
 
-vom 16. Dezember 2016 (Stand am 1. Juli 2020)
+vom 16. Dezember 2016 (Stand am 1. August 2021)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -106,7 +106,7 @@ Für den Kontakt mit dem menschlichen Körper bestimmtes Wasser hat den mikrobio
 
 ###### Art. 10 Zulässige Desinfektionsmittel
 
-<sup>1</sup> ...[^6]
+<sup>1</sup> …[^6]
 
 <sup>2</sup> Für Wasser in Duschanlagen gelten die Anforderungen an Desinfektionsmittel für Trinkwasser nach Artikel 4 Absatz 4.
 
@@ -126,7 +126,7 @@ Wasseraufbereitungs- und Duschanlagen müssen nach den anerkannten Regeln der Te
 
 <sup>1</sup> In jedem öffentlich zugänglichen Bad muss mindestens eine Person verfügbar sein, die über eine Fachbewilligung nach der Verordnung des EDI vom 28. Juni 2005[^7] über die Fachbewilligung für die Desinfektion des Badewassers in Gemeinschaftsbädern verfügt; ausgenommen sind Badanlagen mit biologischer Wasseraufbereitung.
 
-<sup>2</sup> und <sup>3</sup> ...[^8]
+<sup>2</sup> und <sup>3</sup> …[^8]
 
 # 4. Abschnitt: Nachführen der Anhänge
 
@@ -158,8 +158,14 @@ Anhang 1
 |---|---|---|---|---|---|
 | 1 | Trinkwasser |  |  |  |  |
 | 1.1 | an der Fassung, unbehandelt | Aerobe, mesophile Keime | 100/ml | EN/ISO 6222 | Bebrütungstemperatur: 30 °C Bebrütungszeit: 72 Stunden |
+|  |  | *Escherichia coli* | nn[^10]/100 ml | EN/ISO 9308-1 |  |
+|  |  | Enterokokken | nn/100 ml | EN/ISO 7899-2 |  |
 | 1.2 | nach der Behandlung | Aerobe, mesophile Keime | 20/ml | EN/ISO 6222 | Bebrütungstemperatur: 30 °C Bebrütungszeit: 72 Stunden gilt unmittelbar nach der Aufbereitung oder Behandlung des Wassers |
+|  |  | *Escherichia coli* | nn/100 ml | EN/ISO 9308-1 |  |
+|  |  | Enterokokken | nn/100 ml | EN/ISO 7899-2 |  |
 | 1.3 | im Verteilnetz, behandelt oder unbehandelt | Aerobe, mesophile Keime | 300/ml | EN/ISO 6222 | Bebrütungstemperatur: 30 °C Bebrütungszeit: 72 Stunden |
+|  |  | *Escherichia coli* | nn/100 ml | EN/ISO 9308-1 |  |
+|  |  | Enterokokken | nn/100 ml | EN/ISO 7899-2 |  |
 | 1.4 | im Verteilnetz und in der Hausinstallation | Escherichia coli Enterokokken | nn/100 ml nn/100 ml | EN/ISO 9308-1 EN/ISO 7899-2 |  |
 | 2 | Trinkwasser (behandelt oder unbehandelt), abgefüllt in Behältnisse oder ab Wasserspendern (Gallonen oder im Verteilnetz) |  |  |  |  |
 |  |  | Escherichia coli | nn/100 ml | EN/ISO 9308-1 |  |
@@ -218,21 +224,21 @@ Anhang 2
 | Nitrilotriessigsäure (NTA) | 0,2 | mg/l |  |
 | Nitrat | 40 | mg/l |  |
 | Nitrit | 0,1 | mg/l |  |
-| Organische chemische Verbindung mit unbekannter Toxizität, aber bekannter chemischer Struktur, mit strukturelle Hinweise auf ein genotoxisches Potenzial | 0,1 | µg/l | Gilt für alle organischen Verbindungen, für die keine ausreichende Datenbasis zur Toxizität vorliegt und die der Kategorie «Substanzen mit genotoxischem Potenzial» zugeordnet werden. Ausgenommen sind aflatoxinähnliche Verbindungen, Azoxy-Verbindungen und N-Nitroso-Verbindungen. Weiter sind ausgenommen: nicht-essentielle Metalle und metallhaltige Verbindungen, Dioxine und dioxinähnliche Verbindungen, Steroide und Proteine. |
-| Organische chemische Verbindung mit unbekannter Toxizität, aber bekannter chemischer Struktur, ohne strukturelle Hinweise auf ein genotoxisches Potenzial | 10 | µg/l | Gilt für alle organischen Verbindungen, für die keine ausreichende Datenbasis zur Toxizität vorliegt und die einer der folgenden vier Kategorie zugeordnet werden: «Substanzen ohne genotoxisches Potenzial» mit hoher, mittlerer, geringer Toxizität (Cramer Strukturklassen I, II und III) und Organophosphate. Ausgenommen: nicht-essentielle Metalle und metallhaltige Verbindungen, Dioxine und dioxinähnliche Verbindungen, Steroide und Proteine. |
+| Organische chemische Verbindung mit unbekannter Toxizität, aber bekannter chemischer Struktur, mit strukturellen Hinweisen auf ein genotoxisches Potenzial | 0,1 | µg/l | Gilt für alle organischen Verbindungen, für die keine ausreichende Datenbasis zur Toxizität vorliegt und die der Kategorie «Substanzen mit genotoxischem Potenzial» zugeordnet werden. Ausgenommen sind aflatoxinähnliche Verbindungen, Azoxy-Verbindungen und N-Nitroso-Verbindungen. Weiter sind ausgenommen: nicht-essenzielle Metalle und metallhaltige Verbindungen, Dioxine und dioxinähnliche Verbindungen, Steroide und Proteine. |
+| Organische chemische Verbindung mit unbekannter Toxizität, aber bekannter chemischer Struktur, ohne strukturelle Hinweise auf ein genotoxisches Potenzial | 10 | µg/l | Gilt für alle organischen Verbindungen, für die keine ausreichende Datenbasis zur Toxizität vorliegt und die einer der folgenden vier Kategorie zugeordnet werden: «Substanzen ohne genotoxisches Potenzial» mit hoher, mittlerer, geringer Toxizität (Cramer Strukturklassen I, II und III) und Organophosphate. Ausgenommen: nicht-essenzielle Metalle und metallhaltige Verbindungen, Dioxine und dioxinähnliche Verbindungen, Steroide und Proteine. |
 | Ozon | 50 | µg/l |  |
 | Perchlorat | 4 | µg/l |  |
 | Perfluoroctansulfonat (PFOS) | 0,3 | µg/l |  |
 | Perfluorhexansulfonat (PFHxS) | 0,3 | µg/l |  |
 | Perfluoroctansäure (PFOA) | 0,5 | µg/l |  |
-| Pestizide | 0,1 | µg/l | Als «Pestizide» gelten die in Artikel 2 Absatz 1 Buchstabe a der Verordnung des EDI vom 16. Dezember 2016[^10] über die Höchstgehalte für Pestizidrückstände in oder auf Erzeugnissen pflanzlicher und tierischer Herkunft (VPRH) definierten Wirkstoffe sowie die für das Trinkwasser relevanten Metaboliten. Der Höchstwert gilt für jedes einzelne Pestizid. Für Aldrin, Dieldrin, Heptachlor und Heptachlorepoxid gilt ein Höchstwert von 0,030 µg/l. |
+| Pestizide | 0,1 | µg/l | Als «Pestizide» gelten die in Artikel 2 Absatz 1 Buchstabe a der Verordnung des EDI vom 16. Dezember 2016[^11] über die Höchstgehalte für Pestizidrückstände in oder auf Erzeugnissen pflanzlicher und tierischer Herkunft (VPRH) definierten Wirkstoffe sowie die für das Trinkwasser relevanten Metaboliten. Der Höchstwert gilt für jedes einzelne Pestizid. Für Aldrin, Dieldrin, Heptachlor und Heptachlorepoxid gilt ein Höchstwert von 0,030 µg/l. |
 | Pestizide (Total) | 0,5 | µg/l | Als «Pestizide» gelten die in Artikel 2 Absatz 1 Buchstabe a VPRH definierten Wirkstoffe sowie die für das Trinkwasser relevanten Metaboliten. Der Begriff «Pestizide (Total)» bezeichnet die Gesamtheit aller im Rahmen des Kontrollverfahrens ermittelten und quantifizierten Pestizide. |
 | Phosphat | 1 | mg/l | Nur in warmem Trinkwasser; berechnet als Phosphor. |
 | Selen | 10 | µg/l |  |
 | Silber | 0,1 | mg/l |  |
 | Silikat | 5 | mg/l | Berechnet als Silizium. |
 | Silikat | 10 | mg/l | Zugesetzt, während höchstens 3 Monaten zur Schutzschichtbildung; berechnet als Silizium. |
-| Stoffe gemäss Anhang 2 der Bedarfsgegenständeverordnung des EDI vom 16. Dezember 2016[^11] | LMS/20 | mg/l | Die Migrationsgrenzwerte (SMLs) dieser Stoffe dürfen die Werte in Anhang 2 der Bedarfsgegenständeverordnung des EDI geteilt durch 20 <br>(SML<sub>Wasser</sub>=SML<sub>Lebensmittel</sub>/20) nicht übersteigen, jedoch keinesfalls den Wert von 0.5 mg/l ausgedrückt als gesamter organischer Kohlenstoff (s. Anhang 3, Gesamter organischer Kohlenstoff). Dieser Wert (0.5 mg/l) kommt auch bei Stoffen zur Anwendung, für die in Anhang 2 der Bedarfsgegenständeverordnung keine spezifischen Migrationsgrenzwerte vorgesehen sind. |
+| Stoffe gemäss Anhang 2 der Bedarfsgegenständeverordnung des EDI vom 16. Dezember 2016[^12] | LMS/20 | mg/l | Die Migrationsgrenzwerte (SMLs) dieser Stoffe dürfen die Werte in Anhang 2 der Bedarfsgegenständeverordnung des EDI geteilt durch 20 <br>(SML<sub>Wasser</sub>=SML<sub>Lebensmittel</sub>/20) nicht übersteigen, jedoch keinesfalls den Wert von 0.5 mg/l ausgedrückt als gesamter organischer Kohlenstoff (s. Anhang 3, Gesamter organischer Kohlenstoff). Dieser Wert (0.5 mg/l) kommt auch bei Stoffen zur Anwendung, für die in Anhang 2 der Bedarfsgegenständeverordnung keine spezifischen Migrationsgrenzwerte vorgesehen sind. |
 | Tetra- und Trichlorethylen | 10 | µg/l | Total Konzentrationen der spezifizierten Parameter. |
 | Tetrachlormethan | 2 | µg/l |  |
 | Trihalomethane (Total) THM | 50 | µg/l | Total von Chloroform, Bromoform, Dibromchlormethan und Bromdichlormethan. Eine Untersuchung des Trinkwassers im Verteilnetz ist nicht erforderlich, wenn die THM-Konzentration nach abgeschlossener Aufbereitung maximal 10 µg/l beträgt. |
@@ -249,11 +255,11 @@ Anhang 3
 |---|---|---|---|
 | 1 Spezifische Anforderungen |  |  |  |
 | Gesamter organischer Kohlenstoff (TOC, Total Organic Carbon) | ≤ 2 | mg/l | Keine ungewöhnlichen Veränderungen. Die Erhöhung der Konzentration des ins Haus eintretenden Wassers darf höchstens 0,5 mg C/l entsprechen. |
-| Richtwert Gesamtdosis nach Artikel 1a der Kontaminantenverordnung des EDI vom 16. Dezember 2016[^12] |  |  |  |
+| Trübung | ≤ 1 | NTU | Im Verteilnetz |
 | 2 Radioaktivität |  |  | Die Überwachung von Radon, Tritium oder der Gesamtdosis (RD) ist nicht notwendig, wenn mittels eines anderen repräsentativen Überwachungsprogramms oder anderer verlässlicher Untersuchungen gezeigt werden kann, dass die Werte von Radon, Tritium oder die RD nicht überschritten werden. |
 | Radon | ≤ 100 | Bq/l |  |
 | Tritium | ≤ 100 | Bq/l | Erhöhte Tritiumwerte können auf das Vorhandensein anderer künstlicher Radionuklide hindeuten. Liegt die Tritiumkonzentration über dem für sie festgelegten Parameterwert, so ist eine Analyse im Hinblick auf das Vorhandensein anderer künstlicher Radionuklide erforderlich. |
-| Richtwert Gesamtdosis (RD) | ≤ 0,1 | mSv/Jahr | Effektive Folgedosis (für die Aufnahme während eines Jahres) durch alle im Trinkwasser nachgewiesenen künstlichen und natürlichen Radionuklide unter Ausschluss von Tritium, Kalium-40, Radon und kurzlebigen Zerfallsprodukten von Radon. |
+| Richtwert Gesamtdosis (RD) nach Art. 1*a* der Kontaminantenverordnung vom 16. Dez. 2016[^13] | ≤ 0,1 | mSv/Jahr | Effektive Folgedosis (für die Aufnahme während eines Jahres) durch alle im Trinkwasser nachgewiesenen künstlichen und natürlichen Radionuklide unter Ausschluss von Tritium, Kalium-40, Radon und kurzlebigen Zerfallsprodukten von Radon. |
 
 Anhang 4
 
@@ -267,7 +273,7 @@ Anhang 4
 |---|---|---|
 | Filtration | Teilweise oder vollständige Abtrennung von ungelösten Partikeln aller Art durch mechanische und elektro-physikalische Siebwirkung; bei der Membran-filtration können auch ungelöste Stoffe entfernt werden. | Filtration über körnige Materialien: Schnellfiltration (Einschicht-, Zweischicht- oder Mehrschichtfilter), Langsamsandfiltration; Bodenpassage; in Kombination mit Flockung: Flockungsfiltration; Anschwemmfiltration; Membranfiltration: Mikrofiltration, Ultrafiltration, Nanofiltration, Umkehrosmose; Aktivkohlefiltration; |
 |  | Entsäuerung durch Filtration über alkalische Filtermedien |  |
-|  | Abbau von Stoffen durch Mikroorganismen | **Verwendung** des Filters als Träger von biologischen Gemeinschaften |
+|  | Abbau von Stoffen durch Mikroorganismen | Verwendung des Filters als Träger von biologischen Gemeinschaften |
 | Flockung und Fällung | Entladung von Partikeln, so dass sie zu filtrierbaren oder sedimentierbaren Flocken koagulieren, bzw. Massnahmen, die echt und kolloidal gelöste Bestandteile in eine unlösliche sedimentierbare oder filtrierbare Form überführen. | Sedimentationsflockung; Flockungsfiltration; Entcarbonisierung; Enteisenung, Entmanganung; Arsenentfernung |
 | Sedimentation | Entfernung von Partikeln unter Einwirkung der Gravitationskraft | Sedimentation; Sedimentationsflockung |
 | Gasaustausch/Belüftung | Entfernung unerwünschter Gase und/oder Eintrag von Sauerstoff | Entsäuerung; Enteisenung; Entmanganung; Strippen zur Entfernung flüchtiger organischer Verbindungen; Austreiben von Geruchs- und Geschmacksstoffen; Nitrifikation |
@@ -284,14 +290,14 @@ Anhang 4
 |---|---|---|
 | Zudosierung von <br>Chlordioxid | Primärdesinfektion und/oder Sekundärdesinfektion (Enddesinfektion); Netzschutz; desinfizierendes Agens: ClO<sub>2</sub> | Chemische oder elektrochemische Erzeugung von Chlordioxid aus einer Chloritlösung vor Ort; Herstellungsverfahren: Chlorit-/Chlor-Verfahren, Chlorit-/Salzsäure-Verfahren, Chlorit-/Peroxodisulfat-Verfahren; |
 | Chlorung | Primärdesinfektion und/oder Sekundärdesinfektion (Enddesinfektion); Netzschutz; desinfizierendes Agens: HOCl | Elektrochemische Erzeugung von Chlor aus einer Natriumchloridlösung vor Ort; Elektrolyse mit oder ohne Diaphragma. Die Kombination mit Chlordioxid ist zulässig; |
-|  |  | Vakuum-Chlorgasdosieranlage; Chlorung mit Javelwasser (Dosierung von Natriumhypo-chlorit-Lösung). Die Kombination mit Chlordioxid zulässig; Dosierung von Calciumhypo-chlorit-Lösung |
+|  |  | Vakuum-Chlorgasdosieranlage; Chlorung mit Javelwasser (Dosierung von Natriumhypo-chlorit-Lösung). Die Kombination mit Chlordioxid ist zulässig; Dosierung von Calciumhypo-chlorit-Lösung |
 | Ozonung | Primärdesinfektion | Erzeugung von Ozon im elektrischen Feld aus Luft oder Sauerstoff vor Ort |
-| UV- Bestrahlung | Primärdesinfektion | Reaktor mit einem oder mehreren Niederdruck- oder Mitteldruckstrahlern |
+| UV-Bestrahlung | Primärdesinfektion | Reaktor mit einem oder mehreren Niederdruck- oder Mitteldruckstrahlern |
 | Silberung | Hemmung der Verkeimung in einzelnen Geräten in der Haus-installation im Kaltwasserbereich; Hemmung der Verkeimung in Tanks oder Behältnissen | Gesilberte Ionenaustauscher-harze in Enthärtungsanlagen in Gebäuden; Silbernitrat-Tabletten für Notwasser |
 
 ## 3 Liste der Verfahren zum Schutz von Trinkwasseranlagen
 
-| Verfahren1 | Umschreibung und Zweck | Anwendung/Beispiele und Bemerkungen |
+| Verfahren | Umschreibung und Zweck | Anwendung/Beispiele und Bemerkungen |
 |---|---|---|
 | Zudosierung von Stoffen | Zugabe von Säure oder Lauge zur Änderung des pH-Werts; Zugabe von Stoffen zur Schutzfilmbildung | Entcarbonisierung; pH-Wert-Korrektur; Korrosionsschutz (chemisch) |
 | Elektrophysikalische oder magnetische Verfahren | Hemmung von Kalkablagerungen, Verhinderung von Scaling | Verhinderung der Kalkschalenbildung |
@@ -342,8 +348,7 @@ Anhang 4
 | Kaliumperoxomonosulfat (Kaliummonopersulfat) | Oxidation, Herstellung von Chlordioxid | 70693-62-8 |
 | Kalk manganbeschichtet | Entmanganung | – |
 | Kieselgur | Filtration | 61790-53-2 |
-| Kohlendioxyd | Härtekorrektur, pH-Korrektur | 124-38-9 |
-| Kohlenstoffdioxid | Härtekorrektur, pH-Korrektur | 124-38-9 |
+| Kohlendioxid | Härtekorrektur, pH-Korrektur | 124-38-9 |
 | Kohleprodukte, thermisch behandelt | Filtration | – |
 | Magnesiumcarbonat | Härtekorrektur, pH-Korrektur | 546-93-0 |
 | Magnesiumcarbonathydroxid | Härtekorrektur, pH-Korrektur | 39409-82-0 |
@@ -371,9 +376,9 @@ Anhang 4
 | Natriumthiosulfat | Reduktion | 7772-98-7 |
 | Ozon | Oxidation | 10028-15-6 |
 | Perlit | Filtration | 130885-09-5 |
-| Phosphonsäure | Verhinderung der Verblockung von Membranen | 6419-19-8, ... |
+| Phosphonsäure | Verhinderung der Verblockung von Membranen | 6419-19-8, … |
 | Polyacrylamid | Flockung | 9003-05-8 |
-| Polyaluminiumchlorid-hydroxid | Flockung, Fällung | 1327-41-9, ... |
+| Polyaluminiumchlorid-hydroxid | Flockung, Fällung | 1327-41-9, … |
 | Polyaluminiumhydroxidchloridsilikat | Flockung | 94894-80-1 |
 | Polyaluminiumhydroxidchloridsulfat | Flockung, Fällung | 39290-78-3 |
 | Polyaluminiumhydroxidsilikatsulfat | Flockung, Fällung | 131148-05-5 |
@@ -467,7 +472,7 @@ Anhang 5
 |  |  | *Escherichia coli (E. coli)* | nn/100 ml | EN/ISO 9308-1 |
 |  |  | *Pseudomonas aeruginosa* | nn/100 ml | EN/ISO 16266 |
 | 2 | Wasser in Badanlagen mit biologischer Wasseraufbereitung | Enterokokken | 50 KBE/100 ml | EN/ISO 7899-2 |
-|  |  | *Escherichia coli (E. coli)* | 100 KBE/100 ml | EN/ISO 9308-1 |
+|  |  | *Escherichia coli (E. co**li)* | 100 KBE/100 ml | EN/ISO 9308-1 |
 |  |  | *Pseudomonas aeruginosa* | 10 KBE/100 ml | EN/ISO 16266 |
 | 3 | Wasser in Sprudelbädern oder über 23 °C warmen Becken mit einem der Aerosolbildung förderlichen Wasserkreislauf | Legionella spp. | 100 KBE/l | EN/ISO 11731 |
 | 4 | Dampfbad: Wasserherstellung mit Aerosolbildung | Legionella spp. | 100 KBE/l | EN/ISO 11731 |
@@ -495,7 +500,7 @@ Anhang 6
 |  |  | pH | 6,0 | 9,0 |
 |  |  | Sichtweite/Durchsichtigkeit | > 2,0 m, bei sämtlichen Böden |  |
 | 5 | Wasser in Duschanlagen |  |  |  |
-|  | Es gelten die Desinfektionsmittel nach Anhang 4 Ziffer 4 und die entsprechenden Höchstwerte nach Anhang 2. |  |  |  |
+|  | Es gelten die Desinfektionsmittel nach Anhang 4 Ziffer 5 und die entsprechenden Höchstwerte nach Anhang 2. |  |  |  |
 
 Anhang 7
 
@@ -506,7 +511,7 @@ Anhang 7
 | Ziffer | Kategorie | Untersuchungskriterien | Höchstwerte |
 |---|---|---|---|
 | 1 | Wasser in öffentlich zugänglichen Bädern |  |  |
-|  | Alle Bäder | Bromat | 0,2 mg/l [^13] |
+|  | Alle Bäder | Bromat | 0,2 mg/l [^14] |
 |  | Alle Bäder | Chlorat | 10 mg/l |
 |  | Alle Bäder | Ozon | 0,02 mg/l |
 |  | Freibäder | Harnstoff | 3 mg/l |
@@ -530,7 +535,8 @@ Anhang 7
 [^7]: SR 814.812.31
 [^8]: Aufgehoben durch Ziff. I der V des EDI vom 27. Mai 2020, mit Wirkung seit 1. Juli 2020 (AS 2020 2287).
 [^9]: KBE: kolonienbildende Einheiten
-[^10]: SR 817.021.23
-[^11]: SR 817.023.21
-[^12]: SR 817.022.15
-[^13]: Aus Badewasseraufbereitung stammend, ohne Beeinträchtigung der Desinfektion.
+[^10]: nn: nicht nachweisbar
+[^11]: SR 817.021.23
+[^12]: SR 817.023.21
+[^13]: SR 817.022.15
+[^14]: Aus Badewasseraufbereitung stammend, ohne Beeinträchtigung der Desinfektion.
