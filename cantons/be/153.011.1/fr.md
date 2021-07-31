@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "153.011.1"
 title: "Personalverordnung"
 lang: "fr"
-version: "2021-07-01"
-source: "https://www.lexfind.ch/tolv/207290/fr"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/207885/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22521"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur le personnel (OPers)
-du 18.05.2005 (état au 01.07.2021)
+du 18.05.2005 (état au 01.08.2021)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 109, alinéa 1 de la loi du 16 septembre 2004 sur le personnel
@@ -7972,6 +7972,7 @@ Décision
 11.11.2020
 11.11.2020
 24.03.2021
+30.06.2021
 
 102
 Entrée en vigueur
@@ -7997,6 +7998,7 @@ Entrée en vigueur
 01.01.2021
 01.01.2021
 01.07.2021
+01.08.2021
 
 Elément
 
@@ -8026,6 +8028,7 @@ Titre T7
 Art. T7-1
 Annexe 1
 Annexe 1
+Annexe 1
 
 abrogé
 abrogé
@@ -8047,6 +8050,7 @@ introduit
 modifié
 introduit
 introduit
+Contenu modifié
 Contenu modifié
 Contenu modifié
 
@@ -8072,6 +8076,7 @@ Contenu modifié
 20-117
 20-117
 21-028
+21-057
 
 103
 
@@ -11820,8 +11825,8 @@ introduit
 01.08.2010
 01.01.2011
 01.01.2012
-01.01.2013
 01.01.2012
+01.01.2013
 01.06.2014
 01.01.2014
 
@@ -11903,6 +11908,7 @@ Annexe 1
 Annexe 1
 Annexe 1
 Annexe 1
+Annexe 1
 Annexe 2
 Annexe 2
 Annexe 2
@@ -11915,6 +11921,7 @@ Annexe 2
 06.11.2019
 11.11.2020
 24.03.2021
+30.06.2021
 13.09.2006
 18.08.2010
 09.11.2016
@@ -11927,6 +11934,7 @@ Annexe 2
 01.01.2020
 01.01.2021
 01.07.2021
+01.08.2021
 01.01.2007
 01.01.2011
 01.01.2017
@@ -11964,6 +11972,7 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
+Contenu modifié
 Titre et contenu
 modifiés
 introduit
@@ -11984,6 +11993,7 @@ Contenu modifié
 19-066
 20-117
 21-028
+21-057
 06-100
 10-65
 16-084
@@ -11997,7 +12007,7 @@ Contenu modifié
 
 Annexe 1: Classement des fonctions dans les classes de traitement
 conformément à l’article 34, alinéa 2 et à l’article 136d, alinéa 1
-(état au 01.07.2021)
+(état au 01.08.2021)
 Les fonctions signalées par un astérisque (*) sont soumises à l’horaire de travail fondé sur
 la confiance au sens de l’article 136d.
 CT Intitulé de la fonction
@@ -12014,13 +12024,13 @@ CT Intitulé de la fonction
 30 Juge du Tribunal administratif*
 30 Chef(fe) du Contrôle des finances*
 29 Secrétaire général(e) du Grand Conseil*
+29 Médecin cantonal(e)
 29 Suppléant(e) du Procureur général ou de la Procureure générale*
 29 Recteur/trice de la Haute Ecole Pédagogique (HEP)
 29 Chef(fe) de l’Office de l’exécution judiciaire*
 29 Chef(fe) de l’Office des immeubles et des constructions*
 29 Chef(fe) de l’Office de l’agriculture et de la nature*
 29 Chef(fe) de l’Office des eaux et des déchets*
-29 Chef(fe) de l’Office du médecin cantonal*
 29 Chef(fe) de l’Office du personnel*
 29 Chef(fe) de l’Intendance des impôts*
 29 Chef(fe) de l’Office des ponts et chaussées*
@@ -12029,6 +12039,7 @@ CT Intitulé de la fonction
 28 Secrétaire général(e) de l’Université
 28 Président(e) de tribunal
 28 Juge à titre principal de la Commission des recours en matière fiscale
+28 Pharmacien(ne) cantonal(e)
 28 Procureur(e) des mineurs en chef*
 28 Chef(fe) de service juridique de Direction Ia*
 28 Chef(fe) des ressources de Direction I
@@ -12037,7 +12048,6 @@ CT Intitulé de la fonction
 28 Chef(fe) de projet l
 28 Préfet(e)*
 28 Procureur(e)
-28 Chef(fe) d’état major de la Direction de la magistrature*
 
 2
 28
@@ -12070,7 +12080,6 @@ CT Intitulé de la fonction
 28
 28
 28
-28
 27
 27
 27
@@ -12086,15 +12095,16 @@ CT Intitulé de la fonction
 27
 27
 27
+26
 26
 26
 
 153.011.1-A1
+Chef(fe) d’état major de la Direction de la magistrature*
 Suppléant(e) du/de la Commandant(e) de la Police cantonale
 Secrétaire général(e) suppléant(e)*
 Vice-chancelier/chancelière*
 Président(e) de l’autorité de conciliation
-Chef(fe) de l’Office des personnes âgées et des personnes handicapées*
 Chef(fe) de l’Office de l’assurance-chômage*
 Chef(fe) de l’Office des services et des ressources*
 Chef(fe) de l’Office de la sécurité civile, du sport et des affaires militaires*
@@ -12112,13 +12122,12 @@ Chef(fe) de l’Office des forêts et des dangers naturels*
 Chef(fe) de l’Office de l’économie*
 Chef(fe) de l’Office des services centralisés de la Direction de l’instruction publique et de la culture*
 Chef(fe) de l’Administration des finances*
+Chef(fe) de l’Office de la santé
 Chef(fe) de l’Office des mineurs*
 Chef(fe) du Laboratoire cantonal*
-Chef(fe) de l’Office du pharmacien cantonal*
 Chef(e) de l’Office de la communication*
 Chef(fe) de l’Office des écoles moyennes et de la formation professionnelle*
 Chef(fe) de l’Office de l’intégration et de l’action sociale*
-Chef(fe) de l’Office des hôpitaux*
 Chef(fe) de l’Office de la circulation routière et de la navigation*
 Directeur/trice exécutif/ve du bureau cantonal du registre foncier*
 Chef(fe) de section Ia
@@ -12138,6 +12147,7 @@ Professeur(e) extraordinaire
 Chef(fe) de l’Office de l’information géographique*
 Chef(fe) de section I
 Chef(fe) de section I Police
+Délégué(e) aux affaires ecclésiastiques et religieuses
 
 3
 26
@@ -12150,7 +12160,6 @@ Chef(fe) de section I Police
 26
 26
 26
-26
 25
 25
 25
@@ -12186,11 +12195,11 @@ Chef(fe) de section I Police
 24
 24
 24
+23
 23
 23
 
 153.011.1-A1
-Délégué(e) aux affaires ecclésiastiques et religieuses
 Directeur/trice d’établissement II
 Spécialiste la
 Conservateur/trice en chef du registre foncier
@@ -12238,6 +12247,7 @@ Inspecteur/trice scolaire
 Chef(fe) du Bureau cantonal de l’égalité entre la femme et l’homme
 Chef(fe) de section IV
 Chef(fe) de section IV Police
+Chef(fe) de section IV de la Brigade spéciale, Police
 
 4
 23
@@ -12269,7 +12279,7 @@ Chef(fe) de section IV Police
 23
 23
 23
-23
+22
 22
 22
 22
@@ -12290,7 +12300,6 @@ Chef(fe) de section IV Police
 22
 
 153.011.1-A1
-Chef(fe) de section IV de la Brigade spéciale, Police
 Architecte I/Ingénieur(e) I
 Responsable de secteur d’établissement I
 Responsable de secteur de la pêche I
@@ -12338,6 +12347,7 @@ Enseignant(e)/Conseiller/ère dans un Inforama l
 Chef(fe) du service du personnel l
 Chef(fe) des finances lV
 Chef(fe) de l’économie de la pêche
+Maître-assistant(e)
 
 5
 22
@@ -12345,7 +12355,6 @@ Chef(fe) de l’économie de la pêche
 22
 22
 22
-22
 21
 21
 21
@@ -12372,6 +12381,7 @@ Chef(fe) de l’économie de la pêche
 21
 21
 21
+20
 20
 20
 20
@@ -12390,7 +12400,6 @@ Chef(fe) de l’économie de la pêche
 20
 
 153.011.1-A1
-Maître-assistant(e)
 Praticien formateur/praticienne formatrice avec mandat élargi II HEP
 Psychologue I
 Expert(e) fiscal(e) II
@@ -12438,6 +12447,7 @@ Psychologue diplômé(e) I
 Spécialiste des finances et de la comptabilité l
 Expert(e) fiscal(e) spécialisé(e) II
 Collaborateur/trice spécialisé(e) supérieur(e) I
+Spécialiste des ressources humaines lll
 
 6
 20
@@ -12452,7 +12462,6 @@ Collaborateur/trice spécialisé(e) supérieur(e) I
 20
 20
 20
-20
 19
 19
 19
@@ -12479,6 +12488,7 @@ Collaborateur/trice spécialisé(e) supérieur(e) I
 19
 19
 19
+18
 18
 18
 18
@@ -12490,7 +12500,6 @@ Collaborateur/trice spécialisé(e) supérieur(e) I
 18
 
 153.011.1-A1
-Spécialiste des ressources humaines lll
 Informaticien(ne) IV
 Enseignant(e)/Conseiller/ère dans un Inforama lll
 Chef(fe) de la comptabilité l
@@ -12538,6 +12547,7 @@ Chef(fe) de service III d’établissement
 Chef(fe) de service IV de la Police territoriale/Police mobile
 Chef(fe) de service Technique, Police
 Chef(fe) de service Circulation, Police
+Infirmier/infirmière diplômé(e), chef(fe) d’unité de soins
 
 7
 18
@@ -12562,7 +12572,7 @@ Chef(fe) de service Circulation, Police
 18
 18
 18
-18
+17
 17
 17
 17
@@ -12590,7 +12600,6 @@ Chef(fe) de service Circulation, Police
 17
 
 153.011.1-A1
-Infirmier/infirmière diplômé(e), chef(fe) d’unité de soins
 Psychologue diplômé(e) III
 Spécialiste des finances et de la comptabilité lll
 Forestier/ère I
@@ -12638,6 +12647,7 @@ Collaborateur/trice de la Brigade des accidents, Police
 Responsable de réserve naturelle I
 Spécialiste du personnel ll
 Forestier/ère de triage
+Assistant(e) social(e) III
 
 8
 17
@@ -12647,7 +12657,6 @@ Forestier/ère de triage
 17
 17
 17
-17
 16
 16
 16
@@ -12681,6 +12690,7 @@ Forestier/ère de triage
 16
 16
 16
+15
 15
 15
 15
@@ -12690,7 +12700,6 @@ Forestier/ère de triage
 15
 
 153.011.1-A1
-Assistant(e) social(e) III
 Educateur/trice spécialisé(e) III
 Inspecteur/trice des routes suppléant(e) III
 Technicien(ne) I
@@ -12738,6 +12747,7 @@ Forestier/ère-bûcheron(ne) en chef
 Chef(fe) d’équipe I
 Chef(fe) de conciergerie la
 Informaticien(ne) IX
+Chef(fe) de cuisine III
 
 9
 15
@@ -12759,7 +12769,6 @@ Informaticien(ne) IX
 15
 15
 15
-15
 14
 14
 14
@@ -12782,6 +12791,7 @@ Informaticien(ne) IX
 14
 14
 14
+13
 13
 13
 13
@@ -12790,7 +12800,6 @@ Informaticien(ne) IX
 13
 
 153.011.1-A1
-Chef(fe) de cuisine III
 Laborantin(e) Ia
 Technicien(ne)-dentiste en chef
 Responsable de crèche-garderie
@@ -12838,6 +12847,7 @@ Bibliothécaire
 Chef(fe) d’équipe III
 Chef(fe) de conciergerie II
 Laborantin(e) II
+Télé-opérateur/trice en chef Ia
 
 10
 13
@@ -12853,7 +12863,6 @@ Laborantin(e) II
 13
 13
 13
-13
 12
 12
 12
@@ -12887,10 +12896,10 @@ Laborantin(e) II
 11
 11
 11
+10
 10
 
 153.011.1-A1
-Télé-opérateur/trice en chef Ia
 Collaborateur/trice de comptabilité lI
 Surveillant(e) I
 Aide-éducateur/trice I
@@ -12938,9 +12947,9 @@ Cantonnier/ère II
 Collaborateur/trice technique spécialisé(e) IV
 Assistant(e) en médecine vétérinaire II
 Ouvrier/ère qualifié(e) III
+Employé(e) de bibliothèque
 
 11
-10
 10
 10
 10
@@ -12986,7 +12995,6 @@ Ouvrier/ère qualifié(e) III
 1
 
 153.011.1-A1
-Employé(e) de bibliothèque
 Assistant(e) dentaire ll
 Collaborateur/trice spécialisé(e) IIb
 Secrétaire III

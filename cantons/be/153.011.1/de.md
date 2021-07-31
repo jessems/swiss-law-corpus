@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "153.011.1"
 title: "Personalverordnung"
 lang: "de"
-version: "2021-07-01"
-source: "https://www.lexfind.ch/tolv/207290/de"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/207885/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22521"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 153.011.1
 
 Personalverordnung (PV)
-vom 18.05.2005 (Stand 01.07.2021)
+vom 18.05.2005 (Stand 01.08.2021)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 109 Absatz 1 des Personalgesetzes vom 16. September
@@ -7780,6 +7780,7 @@ Beschluss
 11.11.2020
 11.11.2020
 24.03.2021
+30.06.2021
 
 153.011.1
 Inkrafttreten
@@ -7791,6 +7792,7 @@ Inkrafttreten
 01.01.2021
 01.01.2021
 01.07.2021
+01.08.2021
 
 Element
 Art. 157 Abs. 4
@@ -7799,6 +7801,7 @@ Art. 164 Abs. 1a
 Art. 175a Abs. 1
 Titel T7
 Art. T7-1
+Anhang 1
 Anhang 1
 Anhang 1
 
@@ -7811,6 +7814,7 @@ eingefügt
 eingefügt
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 BAG-Fundstelle
 20-117
@@ -7821,6 +7825,7 @@ BAG-Fundstelle
 20-117
 20-117
 21-028
+21-057
 
 153.011.1
 
@@ -11499,8 +11504,8 @@ eingefügt
 01.08.2010
 01.01.2011
 01.01.2012
-01.01.2013
 01.01.2012
+01.01.2013
 01.06.2014
 01.01.2014
 01.01.2015
@@ -11608,18 +11613,21 @@ Inhalt geändert
 
 Element
 Anhang 1
+Anhang 1
 Anhang 2
 Anhang 2
 Anhang 2
 
 Beschluss
 24.03.2021
+30.06.2021
 13.09.2006
 18.08.2010
 09.11.2016
 
 Inkrafttreten
 01.07.2021
+01.08.2021
 01.01.2007
 01.01.2011
 01.01.2017
@@ -11640,6 +11648,7 @@ Anhang 4
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 Name und Inhalt
 geändert
 eingefügt
@@ -11648,6 +11657,7 @@ Inhalt geändert
 
 BAG-Fundstelle
 21-028
+21-057
 06-100
 10-65
 16-084
@@ -11661,7 +11671,7 @@ BAG-Fundstelle
 
 Anhang 1: Einreihung der Funktionen in die Gehaltsklassen nach Artikel
 34 Absatz 2 und Artikel 136d Absatz 1
-(Stand 01.07.2021)
+(Stand 01.08.2021)
 Für die mit einem * markierten Funktionen gilt die Vertrauensarbeitszeit nach Artikel 136d.
 GK
 
@@ -11721,6 +11731,10 @@ Generalsekretär(in) des Grossen Rates*
 
 29
 
+Kantonsärztin oder Kantonsarzt*
+
+29
+
 Stellvertreter(in) Generalstaatsanwältin oder Generalstaatsanwalt*
 
 29
@@ -11742,10 +11756,6 @@ Vorsteher(in) Amt für Landwirtschaft und Natur*
 29
 
 Vorsteher(in) Amt für Wasser und Abfall*
-
-29
-
-Vorsteher(in) Kantonsarztamt*
 
 29
 
@@ -11781,6 +11791,10 @@ hauptamtliche Richterinnen und Richter der Steuerrekurskommission
 
 28
 
+Kantonsapotheker(in)*
+
+28
+
 Leitende Jugendanwältin oder leitender Jugendanwalt*
 
 28
@@ -11795,13 +11809,13 @@ Leiter(in) Ressourcen Direktion I
 
 Leitende Staatsanwältin oder leitender Staatsanwalt*
 
-28
-
-Präsident(in) KESB*
-
 2
 
 153.011.1-A1
+
+28
+
+Präsident(in) KESB*
 
 28
 
@@ -11834,10 +11848,6 @@ Vizestaatsschreiber(in)*
 28
 
 Vorsitzende(r) der Schlichtungsbehörde
-
-28
-
-Vorsteher(in) Alters- und Behindertenamt*
 
 28
 
@@ -11909,15 +11919,15 @@ Vorsteher(in) Finanzverwaltung*
 
 28
 
+Vorsteher(in) Gesundheitsamt*
+
+28
+
 Vorsteher(in) Kantonales Jugendamt*
 
 28
 
 Vorsteher(in) Kantonales Laboratorium*
-
-28
-
-Vorsteher(in) Kantonsapothekeramt*
 
 28
 
@@ -11930,10 +11940,6 @@ Vorsteher(in) Mittelschul- und Berufsbildungsamt*
 28
 
 Vorsteher(in) Amt für Integration und Soziales*
-
-28
-
-Vorsteher(in) Spitalamt*
 
 28
 
@@ -11967,13 +11973,13 @@ Direktor(in) Anstalt I
 
 Finanzplaner(in)
 
-3
-
-153.011.1-A1
-
 27
 
 Generalsekretär(in) Ober-/Verwaltungsgericht
+
+3
+
+153.011.1-A1
 
 27
 
@@ -12135,13 +12141,13 @@ Gesamtleiter(in) Schulheim
 
 Abteilungsvorsteher(in) III
 
-4
-
-153.011.1-A1
-
 24
 
 Abteilungsvorsteher(in) III Information Polizei
+
+4
+
+153.011.1-A1
 
 24
 
@@ -12303,13 +12309,13 @@ Praxislehrkraft mit erweitertem Auftrag I PH
 
 Psychologin la, Psychologe Ia
 
-5
-
-153.011.1-A1
-
 23
 
 Steuerchefexperte, -expertin
+
+5
+
+153.011.1-A1
 
 23
 
@@ -12471,13 +12477,13 @@ Dienstchef(in) I Stationierte / Mobile Polizei
 
 Dienstchef(in) Ia
 
-6
-
-153.011.1-A1
-
 21
 
 Direktions-/Bereichsrevisor(in) ll
+
+6
+
+153.011.1-A1
 
 21
 
@@ -12639,13 +12645,13 @@ Revisor(in) l
 
 Sozialarbeiter(in) Ia
 
-7
-
-153.011.1-A1
-
 20
 
 Sozialarbeiter(in)-Therapeut(in)
+
+7
+
+153.011.1-A1
 
 20
 
@@ -12807,13 +12813,13 @@ Dipl. Pflegefachfrau(-mann), Stationsleiter(in)
 
 Diplompsychologe, -psychologin III
 
-8
-
-153.011.1-A1
-
 18
 
 Fachspezialist(in) Finanz- und Rechnungswesen III
+
+8
+
+153.011.1-A1
 
 18
 
@@ -12975,13 +12981,13 @@ Leiter(in) Teilbereich Hotellerie II
 
 Mitarbeiter(in) II Fahndung Polizei
 
-9
-
-153.011.1-A1
-
 17
 
 Mitarbeiter(in) Regionale Einsatzzentrale Polizei
+
+9
+
+153.011.1-A1
 
 17
 
@@ -13143,13 +13149,13 @@ Sozialpädagoge, -pädagogin IV
 
 Strassenmeister-Gruppenführer(in)
 
-10
-
-153.011.1-A1
-
 16
 
 Technische(r) Sachbearbeiter(in) Ia
+
+10
+
+153.011.1-A1
 
 16
 
@@ -13311,13 +13317,13 @@ Laborant(in) I
 
 Leitende(r) Tiermedizinische(r) Praxisassistent(in)
 
-11
-
-153.011.1-A1
-
 14
 
 Leitende(r) Tierpfleger(in)
+
+11
+
+153.011.1-A1
 
 14
 
@@ -13481,11 +13487,11 @@ Leitende(r) Dentalassistent(in)
 
 12
 
-153.011.1-A1
+Leitende(r) Telefonist(in) I
 
 12
 
-Leitende(r) Telefonist(in) I
+153.011.1-A1
 
 12
 
@@ -13647,13 +13653,13 @@ Hotellerie-Mitarbeiter(in) IIb
 
 Mitarbeiter(in) Kindertagesstätte
 
-13
-
-153.011.1-A1
-
 8
 
 Sachbearbeiter(in) IIc
+
+13
+
+153.011.1-A1
 
 8
 
