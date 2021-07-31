@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "615.11"
 title: "Gebührentarif"
 lang: "de"
-version: "2021-03-01"
-source: "https://www.lexfind.ch/tolv/200075/de"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/207803/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15444"
 format: "pdf"
 ---
 
 615.11
 Gebührentarif (GT)
-Vom 8. März 2016 (Stand 1. März 2021)
+Vom 8. März 2016 (Stand 1. August 2021)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 131 Absatz 1 Buchstabe a der Verfassung des Kantons
@@ -541,10 +541,13 @@ dessen Anhören der zuständige Amtschreiber.*
 § 31
 Anwaltskammer
 Die Anwaltskammer erhebt folgende Gebühren:
-a)
-Eintragung und Löschung im kantonalen Anwaltsregister oder in einer gesetzlich vorgesehenen Liste
-b)
-andere Entscheide
+a)*
+Entscheide betreffend Eintragung oder Löschung im kantonalen
+Anwaltsregister oder in einer gesetzlich vorgesehenen Liste:
+1.*
+Eintragung, wenn keine besonderen Abklärungen erforderlich sind, oder Löschung auf eigenes Gesuch
+400
+
 1
 
 1)
@@ -555,10 +558,18 @@ andere Entscheide
 BGS 211.1.
 SR 211.432.1.
 
-400
+615.11
+2.*
+
+b)
+
+Eintragung, wenn besondere Abklärungen erforderlich sind, oder Löschung nicht
+auf eigenes Gesuch
+andere Entscheide
+
+400-10'000
 100-10'000
 
-615.11
 2.2.3. Bildung
 § 32
 Volksschule
@@ -615,9 +626,6 @@ und die damit verbundene Ausbildung aus eigenem Verschulden nicht antreten, sind
 c)
 die Laufbahnberatungen für Erwachsene mit
 abgeschlossener beruflicher Grundbildung
-d)
-Beschwerdeentscheide der Beschwerdekommission der Berufsbildung
-
 1)
 2)
 3)
@@ -626,7 +634,6 @@ Beschwerdeentscheide der Beschwerdekommission der Berufsbildung
 
 100-300
 50-2'000
-100-4'000
 
 BGS 413.111.
 BGS 413.111.
@@ -635,6 +642,10 @@ SR 412.101.
 9
 
 615.11
+d)
+
+Beschwerdeentscheide der Beschwerdekommission der Berufsbildung
+
 § 34
 Privatschulen
 Folgende Gebühr ist geschuldet für
@@ -644,6 +655,8 @@ gewinnstrebendem Charakter
 b)
 Betriebsbewilligungen von Privatschulen ohne
 gewinnstrebenden Charakter
+
+100-4'000
 
 1
 
@@ -1313,8 +1326,9 @@ Befreiung von der obligatorischen Krankenversicherung
 Die Gebühren für Verfügungen über die Befreiung von der obligatorischen Krankenversicherung betragen 100-1'000 Franken.
 § 81
 Formulare für Mietzinserhöhungen
-1
 Die Gebühren für die Genehmigung der Formulare für Mietzinserhöhungen und Kündigungen betragen 50-200 Franken.
+1
+
 § 82
 Sterilisationsgesetz
 1
@@ -1560,25 +1574,33 @@ Mai 20001) (Substitution) betragen 100-500 Franken.
 § 94
 Notariat
 Die Gebühren betragen für die
-a)
-Ermächtigung zur Ausübung des Notariates
+a)*
+Ermächtigung zur Ausübung des Notariats:
+1.*
+wenn keine besonderen Abklärungen erforderlich sind
+250
+2.*
+wenn besondere Abklärungen erforderlich sind
+250-10'000
 b)
 Befreiung eines Notars von der Schweigepflicht
-c)
-Löschung der Ermächtigung zur Ausübung des
-Notariats
+100-2'000
+c)*
+Löschung der Ermächtigung zur Ausübung des Notariats:
+1.*
+auf eigenes Gesuch
+350
+2.*
+nicht auf eigenes Gesuch
+350-10'000
 d)
 Entgegennahme der Notariatsakten zur Aufbewahrung
+100-2'000
 e)*
 Eintragung und Löschung eines Notars im
 Schweizerischen Register der Urkundspersonen
-1
-
-250
-100-2'000
-350
-100-2'000
 200
+1
 
 § 95
 Begnadigung
@@ -3669,14 +3691,27 @@ Ingress
 06.05.2020
 06.05.2020
 06.05.2020
+08.09.2020
+08.09.2020
 
 01.03.2021
 01.03.2021
 01.03.2021
+01.08.2021
+01.08.2021
+
+08.09.2020
+
+01.08.2021
 
 § 67 Abs. 1, a)
 § 69bis
 § 73bis
+§ 31 Abs. 1, a)
+§ 31 Abs. 1, a),
+1.
+§ 31 Abs. 1, a),
+2.
 
 Änderung
 geändert
@@ -3745,9 +3780,16 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
+eingefügt
 
 GS 2018, 35
 GS 2018, 35
+
+eingefügt
+
+GS 2020, 50
+
 GS 2018, 35
 GS 2018, 35
 GS 2019, 15
@@ -3774,8 +3816,69 @@ GS 2020, 22
 GS 2020, 22
 GS 2020, 22
 GS 2020, 22
+GS 2020, 50
+GS 2020, 50
 
 45
+
+615.11
+Beschluss
+08.09.2020
+08.09.2020
+
+Inkrafttreten
+01.08.2021
+01.08.2021
+
+08.09.2020
+
+01.08.2021
+
+08.09.2020
+08.09.2020
+
+01.08.2021
+01.08.2021
+
+08.09.2020
+
+01.08.2021
+
+46
+
+Element
+§ 94 Abs. 1, a)
+§ 94 Abs. 1, a),
+1.
+§ 94 Abs. 1, a),
+2.
+§ 94 Abs. 1, c)
+§ 94 Abs. 1, c),
+1.
+§ 94 Abs. 1, c),
+2.
+
+Änderung
+geändert
+eingefügt
+
+GS Fundstelle
+GS 2020, 50
+GS 2020, 50
+
+eingefügt
+
+GS 2020, 50
+
+geändert
+eingefügt
+
+GS 2020, 50
+GS 2020, 50
+
+eingefügt
+
+GS 2020, 50
 
 615.11
 * Änderungstabelle - Nach Artikel
@@ -3794,6 +3897,27 @@ Inkrafttreten
 01.10.2019
 01.10.2019
 
+GS Fundstelle
+GS 2019, 15
+GS 2019, 15
+GS 2019, 15
+
+01.10.2019
+01.08.2021
+01.08.2021
+
+Änderung
+geändert
+eingefügt
+Sachüberschrift
+geändert
+geändert
+Sachüberschrift
+geändert
+geändert
+geändert
+eingefügt
+
 § 29 Abs. 1
 § 30
 
@@ -3804,6 +3928,11 @@ Inkrafttreten
 01.10.2019
 
 § 30 Abs. 1
+§ 31 Abs. 1, a)
+§ 31 Abs. 1, a),
+1.
+§ 31 Abs. 1, a),
+2.
 § 32bis
 § 37 Abs. 1, c)
 § 37 Abs. 1, d)
@@ -3811,6 +3940,16 @@ Inkrafttreten
 § 40
 
 07.05.2019
+08.09.2020
+08.09.2020
+08.09.2020
+
+01.08.2021
+
+eingefügt
+
+GS 2020, 50
+
 07.05.2019
 10.05.2017
 10.05.2017
@@ -3818,11 +3957,16 @@ Inkrafttreten
 19.12.2018
 
 01.10.2019
-01.10.2019
 01.01.2018
 01.01.2018
 01.10.2017
 01.09.2019
+
+GS 2019, 15
+GS 2017, 23
+GS 2017, 23
+GS 2017, 27
+GS 2018, 35
 
 § 40 Abs. 1
 § 40 Abs. 1, a)
@@ -3876,34 +4020,12 @@ ater)
 19.12.2018
 19.12.2018
 
-§ 44 Abs. 1
-§ 52 Abs. 1, a)
-§ 52 Abs. 1, c)
-§ 52 Abs. 1, d)
-§ 52 Abs. 1, f)
-
-46
-
-GS Fundstelle
-GS 2019, 15
-GS 2019, 15
-GS 2019, 15
-
 01.09.2019
 01.09.2019
 01.09.2019
 01.09.2019
 01.09.2019
 
-Änderung
-geändert
-eingefügt
-Sachüberschrift
-geändert
-geändert
-Sachüberschrift
-geändert
-geändert
 eingefügt
 aufgehoben
 aufgehoben
@@ -3984,36 +4106,24 @@ GS 2018, 35
 GS 2017, 27
 GS 2018, 35
 
+§ 44 Abs. 1
+
 19.12.2018
-07.05.2019
-07.05.2019
-07.05.2019
-07.05.2019
 
 01.09.2019
-01.10.2019
-01.10.2019
-01.10.2019
-01.10.2019
 
 eingefügt
 aufgehoben
 Sachüberschrift
 geändert
 geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
 
 GS 2019, 15
 GS 2019, 15
 GS 2019, 15
-GS 2019, 15
-GS 2017, 23
-GS 2017, 23
-GS 2017, 27
-GS 2018, 35
+GS 2020, 50
+GS 2020, 50
+
 GS 2018, 35
 GS 2018, 35
 GS 2018, 35
@@ -4028,13 +4138,15 @@ GS 2018, 35
 GS 2018, 35
 
 GS 2018, 35
-GS 2019, 15
-GS 2019, 15
-GS 2019, 15
-GS 2019, 15
+
+47
 
 615.11
 Element
+§ 52 Abs. 1, a)
+§ 52 Abs. 1, c)
+§ 52 Abs. 1, d)
+§ 52 Abs. 1, f)
 § 52 Abs. 1, g)
 § 62 Abs. 1, a)
 § 64
@@ -4042,60 +4154,20 @@ Element
 Beschluss
 07.05.2019
 07.05.2019
+07.05.2019
+07.05.2019
+07.05.2019
+07.05.2019
 06.05.2020
 
 Inkrafttreten
 01.10.2019
 01.10.2019
-01.03.2021
-
-GS Fundstelle
-GS 2019, 15
-GS 2019, 15
-GS 2020, 22
-
-01.03.2021
-01.03.2021
+01.10.2019
+01.10.2019
+01.10.2019
 01.10.2019
 01.03.2021
-01.09.2019
-01.03.2020
-01.01.2018
-01.01.2018
-01.01.2018
-01.10.2017
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-
-Änderung
-aufgehoben
-geändert
-Sachüberschrift
-geändert
-eingefügt
-eingefügt
-Sachüberschrift
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
 
 § 64 Abs. 2
 § 64 Abs. 3
@@ -4114,6 +4186,16 @@ aufgehoben
 § 72 Abs. 1
 § 73bis
 § 86bis
+§ 94 Abs. 1, a)
+§ 94 Abs. 1, a),
+1.
+§ 94 Abs. 1, a),
+2.
+§ 94 Abs. 1, c)
+§ 94 Abs. 1, c),
+1.
+§ 94 Abs. 1, c),
+2.
 § 94 Abs. 1, e)
 Titel 2.2.16.bis
 § 99bis
@@ -4140,22 +4222,83 @@ e), 3.
 § 123 Abs. 1, f)
 § 123 Abs. 1, g)
 § 123 Abs. 1, h)
-§ 123 Abs. 2
-§ 123 Abs. 3
-§ 123 Abs. 4, a)
-§ 125 Abs. 1, d)
-Titel 3.1bis.
-§ 143bis
-Titel 3.4.
-§ 152
-§ 152bis
-§ 159 Abs. 1
 
 06.05.2020
 06.05.2020
 07.05.2019
 06.05.2020
 19.12.2018
+08.09.2020
+08.09.2020
+
+48
+
+GS Fundstelle
+GS 2019, 15
+GS 2019, 15
+GS 2019, 15
+GS 2019, 15
+GS 2019, 15
+GS 2019, 15
+GS 2020, 22
+
+01.03.2021
+01.03.2021
+01.10.2019
+01.03.2021
+01.09.2019
+01.08.2021
+01.08.2021
+
+Änderung
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+Sachüberschrift
+geändert
+eingefügt
+eingefügt
+Sachüberschrift
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+
+08.09.2020
+
+01.08.2021
+
+eingefügt
+
+GS 2020, 50
+
+08.09.2020
+08.09.2020
+
+01.08.2021
+01.08.2021
+
+geändert
+eingefügt
+
+GS 2020, 50
+GS 2020, 50
+
+08.09.2020
+
+01.08.2021
+
+eingefügt
+
+GS 2020, 50
+
 05.11.2019
 20.12.2017
 20.12.2017
@@ -4167,114 +4310,31 @@ Titel 3.4.
 09.11.2016
 09.11.2016
 09.11.2016
-09.11.2016
 
-01.01.2018
-
-aufgehoben
-
-GS 2016, 39
-
-09.11.2016
-
-01.01.2018
-
-aufgehoben
-
-GS 2016, 39
-
-09.11.2016
-09.11.2016
-
-01.01.2018
-01.01.2018
-
-geändert
-aufgehoben
-
-GS 2016, 39
-GS 2016, 39
-
-09.11.2016
-
-01.01.2018
-
-aufgehoben
-
-GS 2016, 39
-
-09.11.2016
-
-01.01.2018
-
-aufgehoben
-
-GS 2016, 39
-
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-05.07.2017
-05.07.2017
-05.07.2017
-05.11.2019
-05.11.2019
-05.07.2017
-
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.03.2020
 01.03.2020
 01.01.2018
+01.01.2018
+01.01.2018
+01.10.2017
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
 
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-aufgehoben
 geändert
 eingefügt
 eingefügt
 eingefügt
-geändert
-aufgehoben
 eingefügt
 geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
 
-GS 2016, 39
-GS 2016, 39
-GS 2016, 39
-GS 2016, 39
-GS 2016, 39
-GS 2016, 39
-GS 2016, 39
-GS 2017, 37
-GS 2017, 37
-GS 2017, 37
-GS 2019, 46
-GS 2019, 46
-GS 2017, 37
-
-GS 2020, 22
-GS 2020, 22
-GS 2020, 22
-GS 2020, 22
-GS 2020, 22
-GS 2019, 15
-GS 2020, 22
-GS 2018, 35
 GS 2019, 46
 GS 2017, 63
 GS 2017, 63
@@ -4287,4 +4347,136 @@ GS 2016, 39
 GS 2016, 39
 GS 2016, 39
 
-47
+09.11.2016
+
+01.01.2018
+
+aufgehoben
+
+GS 2016, 39
+
+09.11.2016
+
+01.01.2018
+
+aufgehoben
+
+GS 2016, 39
+
+09.11.2016
+09.11.2016
+
+01.01.2018
+01.01.2018
+
+geändert
+aufgehoben
+
+GS 2016, 39
+GS 2016, 39
+
+09.11.2016
+
+01.01.2018
+
+aufgehoben
+
+GS 2016, 39
+
+09.11.2016
+
+01.01.2018
+
+aufgehoben
+
+GS 2016, 39
+
+09.11.2016
+09.11.2016
+09.11.2016
+
+01.01.2018
+01.01.2018
+01.01.2018
+
+eingefügt
+eingefügt
+eingefügt
+
+GS 2016, 39
+GS 2016, 39
+GS 2016, 39
+
+GS 2020, 22
+GS 2020, 22
+GS 2020, 22
+GS 2020, 22
+GS 2020, 22
+GS 2019, 15
+GS 2020, 22
+GS 2018, 35
+GS 2020, 50
+GS 2020, 50
+
+615.11
+Element
+§ 123 Abs. 2
+§ 123 Abs. 3
+§ 123 Abs. 4, a)
+§ 125 Abs. 1, d)
+Titel 3.1bis.
+§ 143bis
+Titel 3.4.
+§ 152
+§ 152bis
+§ 159 Abs. 1
+
+Beschluss
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+05.07.2017
+05.07.2017
+05.07.2017
+05.11.2019
+05.11.2019
+05.07.2017
+
+Inkrafttreten
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.03.2020
+01.03.2020
+01.01.2018
+
+Änderung
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+eingefügt
+geändert
+
+GS Fundstelle
+GS 2016, 39
+GS 2016, 39
+GS 2016, 39
+GS 2016, 39
+GS 2017, 37
+GS 2017, 37
+GS 2017, 37
+GS 2019, 46
+GS 2019, 46
+GS 2017, 37
+
+49
