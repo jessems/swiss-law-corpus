@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "643.31"
 title: "Verordnung über die Abschlussprüfungen der Fachmittelschule an den Gymnasien"
 lang: "de"
-version: "2018-08-01"
-source: "https://www.lexfind.ch/tolv/207636/de"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/207896/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2010"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die Abschlussprüfungen der Fachmittelschule an
 den Gymnasien *
-Vom 18. Dezember 2007 (Stand 1. August 2018)
+Vom 18. Dezember 2007 (Stand 1. August 2021)
 
 Der Regierungsrat,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
@@ -125,30 +125,84 @@ Die Prüfungsleitung bestimmt für jede mündliche oder praktische Fachprüfung 
 § 7
 Obligatorische Fächer und Noten
 1
-Für den Prüfungserfolg sind die Noten in den folgenden Fächern sowie im
-Berufsfeld und in der Selbständigen Arbeit massgebend:
-a.
-Deutsch;
+Für den Prüfungserfolg sind die Noten in den folgenden Fächern und in der
+Selbständigen Arbeit massgebend: *
+a. * für alle Berufsfelder:
+1. * Deutsch;
+2. * Französisch;
+3. * Mathematik;
+4. * Englisch;
+5. * Biologie;
+6. * Sport;
+7. * Geschichte;
+8. * Geografie;
+9. * Selbständige Arbeit;
+*
 b.
-Französisch;
-c.
-Mathematik;
+zusätzlich im Berufsfeld Gesundheit/Naturwissenschaften:
+1. * Bildnerisches Gestalten (aus dem 2. Schuljahr);
+2. * Humanbiologie;
+3. * Chemie;
+4. * Physik;
+5. * Berufsfeld-Plus-Kurse (Durchschnitt);
+c. * zusätzlich im Berufsfeld Soziale Arbeit:
+1. * Bildnerisches Gestalten und Musik (Durchschnitt aus dem 2. Schuljahr);
+*
+2.
+Wirtschaft und Recht;
+3. * Pädagogik/Psychologie;
+4. * Soziologie;
+5. * Berufsfeld-Plus-Kurse (Durchschnitt);
+*
 d.
-Englisch;
-e.
-Biologie;
-f.
-Sport;
-g. * Geschichte;
-h. * Geographie;
-i. * Bildnerisches Gestalten (Noten aus dem 2. Schuljahr);
-j. * Musik (Noten aus dem 2. Schuljahr);
-k. * Berufsfeld;
-l. * Selbständige Arbeit.
+zusätzlich im Berufsfeld Pädagogik:
+1. * Bildnerisches Gestalten (aus dem berufsfeldbezogenen Unterricht);
+2. * Chemie;
+3. * Physik;
+4. * Musik;
+5. * Berufsfeld-Plus-Kurs;
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0457
+
+643.31
+
+4
+e. *
+
+f. *
+
+g. *
+h. *
+i. *
+j. *
+k. *
+l. *
+
+zusätzlich im Berufsfeld Gestaltung und Kunst:
+1. * Bildnerisches Gestalten (aus dem berufsfeldbezogenen Unterricht);
+2. * Musik (aus dem 2. Schuljahr);
+3. * Kunstbetrachtung (aus dem 2. Schuljahr);
+4. * Kunstprojekt;
+5. * Berufsfeld-Plus-Kurse (Durchschnitt);
+zusätzlich im Berufsfeld Musik:
+1. * Bildnerisches Gestalten (aus dem 2. Schuljahr);
+2. * Musik;
+3. * Instrument;
+4. * Kunstprojekt;
+5. * Berufsfeld-Plus-Kurse (Durchschnitt);
+…
+…
+…
+…
+…
+…
+
 § 8
 Prüfungsfächer, Art und Dauer der Prüfungen
 1
-Prüfungen finden in den folgenden Stammfächern statt: *
+Es finden Prüfungen in 4 Stammfächern statt. Folgende Stammfachprüfungen
+sind obligatorisch: *
 a.
 Deutsch
 4 Std. schriftlich und 15 Min. mündlich;
@@ -158,106 +212,113 @@ Französisch
 c.
 Mathematik
 3 Std. schriftlich und 15 Min. mündlich;
-d.
-Englisch
+d. * …
+e. * …
+f. * …
+g. * …
+h. * …
+i. * …
+j. * …
+k. * …
+2
+Die 4. Prüfung kann von der Kandidatin oder dem Kandidaten aus den folgenden Stammfächern gewählt werden: *
+a. * Englisch
 15 Min. mündlich;
-e.
-Biologie
+b. * Biologie
 15 Min. mündlich;
-f.
+*
+c.
 Geschichte
 15 Min. mündlich;
-g.
-Geographie
-15 Min. mündlich;
-h. * ...
-i. * ...
-j.
-Sport
-30 Min. praktisch;
-k. * ...
-2
-Jede Kandidatin und jeder Kandidat wird in 4 Stammfächern geprüft. *
-3
-Die Prüfungen in den Fächern Deutsch, Französisch und Mathematik sind obligatorisch.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0457
 
-4
+5
 
 643.31
 
-4
-
-Für die 4. Prüfung wird das Stammfach von dem Kandidaten oder der Kandidatin gewählt. Dabei sind folgende Kombinationen ausgeschlossen: *
-a.
-Biologie im Berufsfeld Gesundheit;
-b.
-Musik oder Bildnerisches Gestalten in den Berufsfeldern Kunst und Pädagogik.
-5
-Prüfungen finden in den folgenden Berufsfeldern statt: *
-a.
-Berufsfeld Pädagogik:
-1.
-Bildnerisches Gestalten
-4 Std.;
-2.
-Musik 30 Min. (falls der Berufsfeld-Ergänzungskurs Instrument besucht wurde, kann das Instrument in die Prüfung integriert werden);
-b.
-Berufsfeld Gesundheit
-1.
-Biologie Gesundheit
-3 Std. schriftlich;
-2.
-Physik oder Chemie
+d. * Geografie
 15 Min. mündlich;
-c.
-Berufsfeld Kunst:
+e. * Sport
+30 Min. praktisch.
+3
+…*
+4
+Im Berufsfeld Gesundheit/Naturwissenschaften kann die 4. Prüfung nicht im
+Fach Biologie abgelegt werden. *
+a. * …
+b. * …
+5
+Prüfungen finden weiter in den folgenden berufsfeldbezogenen Fächern
+statt: *
+a. * im Berufsfeld Pädagogik:
+1. * Bildnerisches Gestalten oder Musik 4 Std praktisch (Bildnerisches
+Gestalten) oder 30 Min. praktisch (Musik);
+2. * Chemie oder Physik
+15 Min. mündlich;
+*
+b.
+im Berufsfeld Gesundheit/Naturwissenschaften
+1. * 2 Fächer aus Humanbiologie, Chemie oder Physik 15 Min. mündlich;
+2. * …
+c. * im Berufsfeld Gestaltung und Kunst:
 1.
 Bildnerisches Gestalten
 4 Std. praktisch;
+2. * Kunstbetrachtung 15 Min. mündlich (Prüfung findet am Ende des 2.
+Schuljahres statt);
+3. * …
+4. * …
+d. * im Berufsfeld Soziale Arbeit
+1. * 2 Fächer aus Wirtschaft und Recht, Psychologie/Pädagogik oder Soziologie
+15 Min. mündlich;
+*
 2.
-Kunstbetrachtung
-15 Min. mündlich; oder
-3.
+…
+e. * im Berufsfeld Musik
+1.
 Musik
 30 Min. mündlich;
-4.
-Instrument
-15 Min. praktisch;
-d.
-Berufsfeld Soziales:
-1.
-Wirtschaft und Recht
-3 Std. schriftlich;
 2.
-Pädagogik /Psychologie oder Soziale Fragestellungen
-15 Min.
-mündlich.
+Instrument
+15 Min. praktisch.
 6
-Die Kandidaten und Kandidatinnen werden in 2 Fächern ihres Berufsfeldes
-geprüft. Dabei haben sie folgende Wahlmöglichkeiten: *
-a.
-in den Berufsfeldern Gesundheit und Soziales das mündliche Prüfungsfach;
-b. * …
+*
+…
 7
-Über die Integration des Instruments in die Prüfung gemäss Absatz 5 Buchstabe a Ziffer 2 entscheidet der Kandidat oder die Kandidatin. *
+Falls das Freifach Instrument besucht wurde, kann das Instrument in die Prüfung im Fach Musik gemäss Abs. 5 Bst. a Ziff. 1 integriert werden. Über die Integration entscheidet die Kandidatin oder der Kandidat. *
+§ 8a *
+Selbständige Arbeit
+1
+Im Rahmen der Selbständigen Arbeit sollen die Schülerinnen und Schüler
+nachweisen, dass sie fähig sind, eine anspruchsvolle Aufgabenstellung aus
+dem berufsfeldbezogenen Bereich selbständig zu lösen und zu präsentieren.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0457
+
+643.31
+
+6
+2
+
+Das Verfassen der Selbständigen Arbeit und die Präsentation erfolgen innerhalb eines klar definierten Zeitraums und werden von einer oder mehreren
+Lehrpersonen begleitet.
+3
+Eine verspätete Abgabe kann zu einer Reduktion der erreichten Note der
+schriftlichen Arbeit von bis zu 3 Notenpunkten führen. Schülerinnen und Schü ler, die ihre Selbständige Arbeit wegen Krankheit, Unfall oder anderen zwingenden Gründen nicht fristgerecht einreichen können, melden dies unverzüglich der Prüfungsleitung. Diese entscheidet über begründete Ausnahmen und
+legt den Termin einer späteren Abgabe fest.
+4
+Die Schulleitungskonferenz erlässt die Ausführungsbestimmungen zu den
+Selbständigen Arbeiten.
 § 9
 Prüfungsinhalte
 1
 Bei den Prüfungen wird der Lerninhalt der Ausbildungszeit an der Fachmittelschule geprüft. *
 2
 In der Prüfung ist auf die Selbständigkeit im Denken ebenso Gewicht zu legen wie auf den Umfang der erworbenen Kenntnisse und Fähigkeiten.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0457
-
-643.31
-
-5
-
 § 9a *
 Harmonisierung der Prüfungen
 1
@@ -285,7 +346,17 @@ Sie prüfen insbesondere, ob:
 a.
 die Prüfungsentwürfe mit den Vorgaben des kantonalen Lehrplans und
 den Rahmenvorgaben für die schriftlichen Abschlussprüfungen übereinstimmen;
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0457
+
+7
+
+643.31
+
 b.
+
 sich der Schwierigkeitsgrad der verschiedenen Prüfungen in einem vergleichbaren Rahmen bewegt;
 c.
 angemessene Lösungen bzw. Bewertungskriterien formuliert wurden.
@@ -304,17 +375,7 @@ Fachschaften die Hilfsmittel fest, welche von den Kandidaten und Kandidatinnen b
 Die Benutzung unerlaubter Hilfsmittel sowie jede andere Unredlichkeit führen
 zum sofortigen Ausschluss von der ganzen Prüfung und zur Verweigerung des
 Abschlusszeugnisses.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0457
-
-6
-
-643.31
-
 3
-
 Allfällig für nötig erachtete ergänzende Erklärungen zu den schriftlich formulierten Aufgabenstellungen sind den Kandidaten und Kandidatinnen vor Beginn
 der Prüfungen mitzuteilen. *
 4
@@ -344,7 +405,16 @@ Die Wahl der Prüfungsinhalte ist dem Examinator oder der Examinatorin unter Bea
 Der Experte oder die Expertin führt ein Protokoll.
 4
 Die erbrachten Leistungen werden nach jeder Prüfungsgruppe beurteilt.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0457
+
+8
+
+643.31
+
 5
+
 Der Examinator oder die Examinatorin beurteilt zusammen mit dem Experten
 oder der Expertin die Prüfung und macht den Vorschlag für die gemeinsam
 festzusetzende Prüfungsnote. Bei Meinungsverschiedenheiten entscheidet die
@@ -363,16 +433,7 @@ Berechnung der Abschlussnoten
 In jedem der in § 8 erwähnten Fächer wird ein arithmetischer Mittelwert berechnet. Dabei werden folgende Noten berücksichtigt:
 a. * …
 b. * in Fächern mit nur 1 Prüfung die Note im letzten Zeugnis sowie die Prüfungsnote;
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0457
-
-643.31
-
-7
-c. *
-
-in Fächern mit 2 Prüfungen die doppelt gewichtete Note im letzten Zeugnis sowie die beiden Prüfungsnoten;
+c. * in Fächern mit 2 Prüfungen die doppelt gewichtete Note im letzten Zeugnis sowie die beiden Prüfungsnoten;
 d. * ...
 1bis
 In nicht geprüften Fächern zählt die Note des letzten Zeugnisses. *
@@ -397,7 +458,15 @@ Schweigepflicht
 Die Noten der Prüfungen dürfen den Kandidaten und Kandidatinnen erst nach
 der Erwahrung der Prüfungsergebnisse durch die Prüfungsleitung mitgeteilt
 werden. *
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0457
+
+643.31
+
+9
 2
+
 Über die Aufgabenstellung darf vor den Prüfungen und über die Bewertung
 der einzelnen Prüfungen darf vor der Erwahrung der Prüfungsergebnisse durch
 die Prüfungsleitung keine Auskunft erteilt werden. *
@@ -408,25 +477,15 @@ die Prüfungsleitung keine Auskunft erteilt werden. *
 § 20 *
 Erteilung des Fachmittelschul-Ausweises
 1
-Der Fachmittelschul-Ausweis wird erteilt, wenn:
-a.
-in den 12 Abschlussnoten die doppelte Summe aller Notenabweichungen
-von 4 nach unten nicht grösser ist als die Summe aller Notenabweichungen von 4 nach oben;
-b.
-in den 12 Abschlussnoten nicht mehr als 3 Noten unter 4 erteilt wurden.
+Der Fachmittelschul-Ausweis wird erteilt, wenn die 3 nachfolgenden Bedingungen erfüllt sind : *
+a. * höchstens 3 Noten unter 4;
+b. * der Durchschnitt aus allen Noten beträgt mindestens 4.0;
+c. * die Summe der Notenabweichungen von 4.0 nach unten beträgt nicht
+mehr als 2.0 Punkte.
 § 21
 Nichtbestehen der Abschlussprüfungen
 1
 Die Prüfungsleitung teilt den Kandidaten und Kandidatinnen, welche die Abschlussprüfung nicht bestanden haben, das Ergebnis mittels Verfügung mit. *
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0457
-
-8
-
-643.31
-
 § 22
 Wiederholung der Abschlussprüfung
 1
@@ -453,10 +512,20 @@ die Bezeichnung der Schule, die ihn ausstellt;
 c.
 den Namen, Vornamen, Bürgerort (für Ausländer und Ausländerinnen:
 Staatsangehörigkeit und Geburtsort) und das Geburtsdatum der Inhaberin oder des Inhabers;
-*
-d.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0457
+
+10
+
+643.31
+
+d. *
+
 die Angabe der Zeit, während welcher die Fachmittelschule regelmässig
 besucht wurde, mit Datum des Ein- und Austritts;
+dbis. * die Bezeichnung des Berufsfelds;
 e.
 die Bestätigung und Bewertung der Fächer der Allgemeinbildung;
 f.
@@ -466,15 +535,9 @@ das Thema und die Bewertung der Selbständigen Arbeit;
 h.
 die Unterschrift der Schulleitung und der Vorsteherin oder des Vorstehers
 der Bildungs-, Kultur- und Sportdirektion sowie
-i. * den Ort der Fachmittelschule und das Datum.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0457
-
-9
-
-643.31
+*
+i.
+den Ort der Fachmittelschule und das Datum.
 
 2 Fachmaturitätszeugnis
 
@@ -482,18 +545,31 @@ GS 36.0457
 § 25
 Zweck
 1
-Durch die nach dem Erwerb des Fachmittelschul-Ausweises zusätzlich erbrachten Leistungen weisen sich die Schülerinnen und Schüler der Berufsfelder Gesundheit, Soziales und Kunst über die Reife aus, die der Besuch einer
-dem Berufsfeld entsprechenden Fachhochschule erfordert. Die Schülerinnen
-und Schüler des Berufsfelds Pädagogik erbringen mit dem erfolgreichen Abschluss des Fachmaturitätskurses Pädagogik den Nachweis über die geforderte Reife und weisen sich über die zusätzlich zum Fachmittelschul-Ausweis geforderte erweiterte Allgemeinbildung aus.
+Durch die nach dem Erwerb des Fachmittelschul-Ausweises zusätzlich erbrachten Leistungen weisen sich die Schülerinnen und Schüler der Berufsfelder Gesundheit/Naturwissenschaften, Soziale Arbeit, Gestaltung und Kunst sowie Musik über die Reife aus, die der Besuch einer dem Berufsfeld entspre chenden Fachhochschule erfordert. Die Schülerinnen und Schüler des Berufsfelds Pädagogik erbringen mit dem erfolgreichen Abschluss des Fachmaturitätskurses Pädagogik den Nachweis über die geforderte Reife und weisen sich
+über die zusätzlich zum Fachmittelschul-Ausweis geforderte erweiterte Allgemeinbildung aus. *
 § 26
 Zeitpunkt der Prüfungen
 1
 Die zusätzlichen praktischen Leistungen für die Fachmaturitäten in den
-Berufsfeldern Gesundheit, Kunst und Soziales sowie die zusätzliche Allgemeinbildung für Pädagogik sowie das Verfassen der Fachmaturitätsarbeit werden in der Regel nach dem Erwerb des Fachmittelschul-Ausweises erbracht.
+Berufsfeldern Gesundheit/Naturwissenschaften, Soziale Arbeit, Musik, Gestaltung und Kunst sowie die zusätzliche Allgemeinbildung für Pädagogik und das
+Verfassen der Fachmaturitätsarbeit werden in der Regel nach dem Erwerb des
+Fachmittelschul-Ausweises erbracht. *
+1bis
+In begründeten Fällen kann ein zeitlicher Unterbruch von höchstens
+3 Jahren nach Erhalt des Fachmittelschulausweise akzeptiert werden. *
 2
 ... *
 3
 Die SLK legt die Termine fest.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0457
+
+11
+
+643.31
+
 § 27
 Fachmaturitätszeugnis
 1
@@ -506,52 +582,51 @@ die Bezeichnung der Schule, die ihn ausstellt;
 c.
 den Namen, Vornamen, Bürgerort (für Ausländerinnen und Ausländer:
 Staatsangehörigkeit und Geburtsort) und das Geburtsdatum der Inhaberin oder des Inhabers;
+cbis. * das gewählte Berufsfeld;
 d.
 die Bestätigung und Bewertung der Fächer der Allgemeinbildung;
 e.
 die Bestätigung und Bewertung der belegten berufsfeldbezogenen Fächer;
 f.
 das Thema und die Bewertung der Selbständigen Arbeit;
-g.
-die Bestätigung und Beurteilung der praktischen Leistungen oder der ergänzten Allgemeinbildung für den Zugang zu den Pädagogischen Hochschulen;
+g. * die Bestätigung und Beurteilung der zusätzlichen Leistungen oder der ergänzten Allgemeinbildung für den Zugang zu den Pädagogischen Hochschulen;
 h.
 das Thema und die Beurteilung der Fachmaturitätsarbeit;
+i.
+die Unterschrift der Schulleitung und der Vorsteherin oder des Vorstehers
+der Bildungs-, Kultur- und Sportdirektion sowie
+k. * den Ort der Fachmittelschule und das Datum.
+
+2.2 Fachmaturität für die Berufsfelder Gesundheit/Naturwissenschaften,
+Soziale Arbeit, Gestaltung und Kunst sowie Musik *
+§ 28
+Zusätzliche Leistungen *
+1
+Als zusätzliche Leistungen gelten: *
+a. * für das Berufsfeld Gesundheit/Naturwissenschaften: ein berufsspezifisches Praktikum;
+b. * für das Berufsfeld Soziale Arbeit: eine qualifizierte Arbeitspraxis;
+c. * für das Berufsfeld Gestaltung und Kunst: ein gestalterischer Vorkurs oder
+eine gestalterische Arbeitspraxis;
+d. * für das Berufsfeld Musik: Instrumental-, Gesangs- oder Theaterunterricht
+oder das Absolvieren des jeweiligen Vorkurses.
+2
+Über die Dauer und Anerkennung der zusätzlichen Leistungen entscheidet
+die SLK auf der Grundlage der Vorgaben der Schweizerischen Erziehungsdirektoren Konferenz (EDK) für die Fachmaturität. *
+3
+Für die zusätzlichen Leistungen kann die SLK Kooperationsvereinbarungen
+eingehen. *
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0457
 
-10
-
 643.31
 
-i.
-
-die Unterschrift der Schulleitung und der Vorsteherin oder des Vorstehers
-der Bildungs-, Kultur- und Sportdirektion sowie
-den Ort der Fachmittelschule und das Datum.
-
-k. *
-
-2.2 Fachmaturität für die Berufsfelder Gesundheit, Kunst und Soziales
-§ 28
-Praktische Leistungen
-1
-Als praktische Leistungen gelten:
-a.
-für das Berufsfeld Gesundheit: ein berufsspezifisches Praktikum;
-b.
-für das Berufsfeld Soziales: eine qualifizierte Arbeitspraxis;
-c.
-für das Berufsfeld Kunst: gestalterischer Vorkurs, gestalterische Arbeitspraxis oder Instrumental-, Gesangs- und Theaterunterricht.
-2
-Über die Anerkennung der praktischen Leistungen entscheidet die SLK auf
-der Grundlage der Vorgaben der Schweizerischen Erziehungsdirektoren Konferenz (EDK) für die Fachmaturität.
-3
-Für die praktischen Leistungen kann die SLK Kooperationsvereinbarungen
-eingehen.
+12
 4
+
 Die Leiterkonferenz der Fachmittelschule überwacht in Zusammenarbeit mit
-Praktikums- und Ausbildungsinstitutionen die praktischen Leistungen der Schülerinnen und Schüler. *
+Praktikums- und Ausbildungsinstitutionen die zusätzlichen Leistungen der
+Schülerinnen und Schüler. *
 § 29
 Fachmaturitätsarbeit
 1
@@ -566,16 +641,7 @@ Die Fachmaturitätsarbeit und ihre Präsentation werden mit ganzen oder halben N
 Der Entscheid über die Zulassung zur Präsentation obliegt der betreuenden
 Lehrperson. Die Zulassung setzt eine genügende schriftliche oder praktische
 Arbeit mit Begleittext voraus. *
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0457
-
-643.31
-
-11
 5
-
 Falls der schriftliche Teil der Arbeit oder die praktische Arbeit mit Begleittext
 ungenügend sind, gilt: *
 a. * Schüler und Schülerinnen mit einer Note von 3.5 oder höher verbessern
@@ -595,6 +661,15 @@ Die SLK erlässt die Ausführungsbestimmungen zu den Fachmaturitätsarbeiten.
 § 30a * Kontrolle der Noten
 1
 Nach Abschluss der Prüfungen kontrolliert die Prüfungsleitung die Berechnung aller Prüfungsnoten zur Feststellung und Erwahrung der Prüfungsergebnisse.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0457
+
+13
+
+643.31
+
 § 31
 Erteilung des Fachmaturitätszeugnisses
 1
@@ -612,19 +687,11 @@ Nichterteilung des Fachmaturitätszeugnisses
 1
 Die Prüfungsleitung teilt den Schülerinnen und Schülern, welche die Fachmaturität nicht bestanden haben, das Ergebnis mittels Verfügung mit. *
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0457
-
-12
-
-643.31
-
 2.3 Fachmaturität für das Berufsfeld Pädagogik
 § 33
-Praktische Leistungen
+Zusätzliche Leistung *
 1
-Als praktische Leistung gilt im Berufsfeld Pädagogik ein einsemestriger Unterricht in allgemeinbildenden Fächern.
+Als zusätzliche Leistung gilt im Berufsfeld Pädagogik ein einsemestriger Unterricht in allgemeinbildenden Fächern. *
 § 34
 Fachmaturitätsarbeit
 1
@@ -639,7 +706,17 @@ Die Fachmaturitätsarbeit und ihre Präsentation werden mit ganzen oder halben N
 Der Entscheid über die Zulassung zur Präsentation obliegt der betreuenden
 Lehrperson. Die Zulassung setzt eine genügende schriftliche oder praktische
 Arbeit mit Begleittext voraus. *
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0457
+
+14
+
+643.31
+
 5
+
 Falls der schriftliche Teil der Arbeit oder die praktische Arbeit mit Begleittext
 ungenügend sind, gilt: *
 a. * Schüler und Schülerinnen mit einer Note von 3.5 oder höher verbessern
@@ -660,17 +737,7 @@ Die Examinatorinnen und Examinatoren der Prüfungen sind die Lehrerinnen
 und Lehrer, welche den abschliessenden Unterricht erteilt haben.
 3
 Die Prüfungsleitung bestimmt für alle Prüfungsfächer Expertinnen und Experten.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0457
-
-13
-
-643.31
-
 4
-
 Der Schulrat der jeweiligen Schule, die einen Fachmaturitätskurs führt, beaufsichtigt die Prüfungen.
 § 36
 Zulassung zur Prüfung
@@ -699,14 +766,23 @@ c.
 Mathematik;
 d.
 Geschichte;
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0457
+
+643.31
+
+15
 e.
-Geographie;
 f.
-Biologie;
 g.
-Chemie;
 h.
+
+Geographie;
+Biologie;
+Chemie;
 Physik.
+
 § 38
 Prüfungsfächer
 1
@@ -727,14 +803,6 @@ Geistes- und Sozialwissenschaften, bestehend aus den Fächern Geschichte und Geo
 3
 Schülerinnen und Schüler, welche in Französisch ein internationales Sprachzertifikat auf der Stufe B2 nach GER (Gemeinsamer Europäischer Referenzrahmen) erworben haben, können sich dieses anrechnen lassen. Die Umrechnung basiert auf dem Schlüssel des Staatssekretariats für Bildung, Forschung
 und Innovation (SBFI) für die Berufsmatur. *
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0457
-
-14
-
-643.31
-
 § 39
 Art und Dauer der Prüfungen
 1
@@ -742,13 +810,13 @@ Die Prüfungen finden wie folgt statt:
 a.
 Deutsch
 180 Min. schriftlich,15 Min. mündlich;
-*
-b.
-Französisch
+b. * Französisch
 120 Min. schriftlich, 15 Min. mündlich;
 c. * Mathematik
 120 Min. schriftlich, 15 Min. mündlich;
-d. * Naturwissenschaften 45 Min. mündlich:
+*
+d.
+Naturwissenschaften 45 Min. mündlich:
 1.
 Biologie
 15 Min. mündlich;
@@ -770,6 +838,15 @@ Geographie
 Prüfungsinhalt
 1
 Der Prüfungsinhalt entspricht den Lernzielen des Fachmaturitätskurses gemäss kantonalem Lehrplan.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0457
+
+16
+
+643.31
+
 § 41
 Schriftliche Prüfungsaufgaben
 1
@@ -797,16 +874,7 @@ Aufsicht und Korrektur der schriftlichen Prüfungen
 1
 Die Prüfungen werden unter ständiger Aufsicht von Lehrerinnen und Lehrern
 durchgeführt.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0457
-
-643.31
-
-15
 2
-
 Die von der Examinatorin oder dem Examinatoren korrigierten und beurteilten
 Arbeiten werden mit einem Notenvorschlag der Expertin oder dem Experten
 zur Überprüfung zugestellt.
@@ -829,9 +897,16 @@ Kontrolle der Noten
 Nach Abschluss der mündlichen Prüfungen kontrolliert die Prüfungsleitung
 der jeweiligen Schule die Berechnung aller Prüfungsnoten zur Feststellung und
 Erwahrung der Prüfungsergebnisse.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0457
+
+643.31
+
+17
 2
+
 ...
-3
 Über die Aufgabenstellung darf vor den Prüfungen und über die Bewertung
 der einzelnen Prüfungen darf vor der Erwahrung der Prüfungsergebnisse durch
 die Prüfungsleitung keine Auskunft erteilt werden.
@@ -840,6 +915,8 @@ Die Summe aller Abweichungen der Fachmaturitätsnoten von der Note 4
 nach oben und nach unten sowie die Anzahl ungenügender Noten werden festgestellt.
 5
 Es wird in jedem einzelnen Fall festgestellt, ob gemäss § 48 das Fachmaturitätszeugnis erteilt werden darf oder ob es verweigert werden muss.
+3
+
 § 47 *
 
 …
@@ -855,16 +932,7 @@ höchstens 2 Abschlussnoten ungenügend sind;
 c.
 die Summe der Notenabweichung von 4.0 nach unten nicht mehr als 1.0
 Punkte beträgt.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0457
-
-643.31
-
-16
 2
-
 Für Schüler und Schülerinnen mit einer Behinderung kann die SLK in Absprache mit der Anerkennungskommission der EDK besondere Regelungen erlassen.
 § 49
 Wiederholung der Prüfung
@@ -882,7 +950,15 @@ Nichterteilung des Fachmaturitätszeugnisses
 1
 Die Prüfungsleitung teilt den Schülerinnen und Schülern, welche die Fachmaturität nicht bestanden haben, das Ergebnis schriftlich mit.
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0457
+
+643.31
+
+18
 3 Schlussbestimmungen
+
 § 51
 Aufhebung bisherigen Rechts
 1
@@ -894,6 +970,12 @@ Für die Abschlussprüfungen des Schuljahres 2011/2012 gelten die
 2
 Für Schülerinnen und Schüler, welche die Abschlussprüfung am Ende des
 Schuljahres 2011/2012 nicht bestehen, gelten die Bestimmungen dieser Verordnung gemäss der Änderung vom 17. Mai 20113).
+§ 51b * Übergangsbestimmungen zur Änderung vom 29. Juni 2021
+1
+Für die Schülerinnen und Schüler, die bis und mit Schuljahr 2020/21 in die
+FMS eingetreten sind, gelten die Bestimmungen gemäss der am 1. August 2018 gültigen Fassung.
+2
+Bei Remotionen oder anderen Verzögerungen der schulischen Laufbahn sowie bei Beschleunigungen derselben kommen die Bestimmungen für die entsprechenden Jahrgangsstufe zur Anwendung.
 § 52
 Inkrafttreten
 1
@@ -909,7 +991,7 @@ GS 36.0457
 
 643.31
 
-17
+19
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -1308,7 +1390,7 @@ GS 36.0457
 
 643.31
 
-18
+20
 Beschluss
 
 Inkraft seit
@@ -1709,13 +1791,1134 @@ aufgehoben
 
 GS 2018.033
 
+29.06.2021
+
+01.08.2021
+
+§ 7 Abs. 1
+
+geändert
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 7 Abs. 1, lit. a.
+
+geändert
+
+GS 2021.064
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0457
 
 643.31
 
-19
+21
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+29.06.2021
+
+01.08.2021
+
+§ 7 Abs. 1, lit. a., 1.
+
+eingefügt
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 7 Abs. 1, lit. a., 2.
+
+eingefügt
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 7 Abs. 1, lit. a., 3.
+
+eingefügt
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 7 Abs. 1, lit. a., 4.
+
+eingefügt
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 7 Abs. 1, lit. a., 5.
+
+eingefügt
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 7 Abs. 1, lit. a., 6.
+
+eingefügt
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 7 Abs. 1, lit. a., 7.
+
+eingefügt
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 7 Abs. 1, lit. a., 8.
+
+eingefügt
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 7 Abs. 1, lit. a., 9.
+
+eingefügt
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 7 Abs. 1, lit. b.
+
+geändert
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 7 Abs. 1, lit. b., 1.
+
+eingefügt
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 7 Abs. 1, lit. b., 2.
+
+eingefügt
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 7 Abs. 1, lit. b., 3.
+
+eingefügt
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 7 Abs. 1, lit. b., 4.
+
+eingefügt
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 7 Abs. 1, lit. b., 5.
+
+eingefügt
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 7 Abs. 1, lit. c.
+
+geändert
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 7 Abs. 1, lit. c., 1.
+
+eingefügt
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 7 Abs. 1, lit. c., 2.
+
+eingefügt
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 7 Abs. 1, lit. c., 3.
+
+eingefügt
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 7 Abs. 1, lit. c., 4.
+
+eingefügt
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 7 Abs. 1, lit. c., 5.
+
+eingefügt
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 7 Abs. 1, lit. d.
+
+geändert
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 7 Abs. 1, lit. d., 1.
+
+eingefügt
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 7 Abs. 1, lit. d., 2.
+
+eingefügt
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 7 Abs. 1, lit. d., 3.
+
+eingefügt
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 7 Abs. 1, lit. d., 4.
+
+eingefügt
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 7 Abs. 1, lit. d., 5.
+
+eingefügt
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 7 Abs. 1, lit. e.
+
+geändert
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 7 Abs. 1, lit. e., 1.
+
+eingefügt
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 7 Abs. 1, lit. e., 2.
+
+eingefügt
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 7 Abs. 1, lit. e., 3.
+
+eingefügt
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 7 Abs. 1, lit. e., 4.
+
+eingefügt
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 7 Abs. 1, lit. e., 5.
+
+eingefügt
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 7 Abs. 1, lit. f.
+
+geändert
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 7 Abs. 1, lit. f., 1.
+
+eingefügt
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 7 Abs. 1, lit. f., 2.
+
+eingefügt
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 7 Abs. 1, lit. f., 3.
+
+eingefügt
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 7 Abs. 1, lit. f., 4.
+
+eingefügt
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 7 Abs. 1, lit. f., 5.
+
+eingefügt
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 7 Abs. 1, lit. g.
+
+aufgehoben
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 7 Abs. 1, lit. h.
+
+aufgehoben
+
+GS 2021.064
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0457
+
+643.31
+
+22
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+29.06.2021
+
+01.08.2021
+
+§ 7 Abs. 1, lit. i.
+
+aufgehoben
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 7 Abs. 1, lit. j.
+
+aufgehoben
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 7 Abs. 1, lit. k.
+
+aufgehoben
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 7 Abs. 1, lit. l.
+
+aufgehoben
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 8 Abs. 1
+
+geändert
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 8 Abs. 1, lit. d.
+
+aufgehoben
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 8 Abs. 1, lit. e.
+
+aufgehoben
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 8 Abs. 1, lit. f.
+
+aufgehoben
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 8 Abs. 1, lit. g.
+
+aufgehoben
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 8 Abs. 1, lit. h.
+
+aufgehoben
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 8 Abs. 1, lit. i.
+
+aufgehoben
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 8 Abs. 1, lit. j.
+
+aufgehoben
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 8 Abs. 1, lit. k.
+
+aufgehoben
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 8 Abs. 2
+
+geändert
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 8 Abs. 2, lit. a.
+
+eingefügt
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 8 Abs. 2, lit. b.
+
+eingefügt
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 8 Abs. 2, lit. c.
+
+eingefügt
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 8 Abs. 2, lit. d.
+
+eingefügt
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 8 Abs. 2, lit. e.
+
+eingefügt
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 8 Abs. 3
+
+aufgehoben
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 8 Abs. 4
+
+geändert
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 8 Abs. 4, lit. a.
+
+aufgehoben
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 8 Abs. 4, lit. b.
+
+aufgehoben
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 8 Abs. 5
+
+geändert
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 8 Abs. 5, lit. a.
+
+geändert
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 8 Abs. 5, lit. a., 1.
+
+geändert
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 8 Abs. 5, lit. a., 2.
+
+geändert
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 8 Abs. 5, lit. b.
+
+geändert
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 8 Abs. 5, lit. b., 1.
+
+geändert
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 8 Abs. 5, lit. b., 2.
+
+aufgehoben
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 8 Abs. 5, lit. c.
+
+geändert
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 8 Abs. 5, lit. c., 2.
+
+geändert
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 8 Abs. 5, lit. c., 3.
+
+aufgehoben
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 8 Abs. 5, lit. c., 4.
+
+aufgehoben
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 8 Abs. 5, lit. d.
+
+geändert
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 8 Abs. 5, lit. d., 1.
+
+geändert
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 8 Abs. 5, lit. d., 2.
+
+aufgehoben
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 8 Abs. 5, lit. e.
+
+eingefügt
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 8 Abs. 6
+
+aufgehoben
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 8 Abs. 7
+
+geändert
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 8a
+
+eingefügt
+
+GS 2021.064
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0457
+
+643.31
+
+23
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+29.06.2021
+
+01.08.2021
+
+§ 20 Abs. 1
+
+geändert
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 20 Abs. 1, lit. a.
+
+geändert
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 20 Abs. 1, lit. b.
+
+geändert
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 20 Abs. 1, lit. c.
+
+eingefügt
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 24 Abs. 1, lit. dbis.
+
+eingefügt
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 25 Abs. 1
+
+geändert
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 26 Abs. 1
+
+geändert
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 26 Abs. 1bis
+
+eingefügt
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 27 Abs. 1, lit. cbis.
+
+eingefügt
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 27 Abs. 1, lit. g.
+
+geändert
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+Titel 2.2
+
+geändert
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 28
+
+Titel geändert
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 28 Abs. 1
+
+geändert
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 28 Abs. 1, lit. a.
+
+geändert
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 28 Abs. 1, lit. b.
+
+geändert
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 28 Abs. 1, lit. c.
+
+geändert
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 28 Abs. 1, lit. d.
+
+eingefügt
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 28 Abs. 2
+
+geändert
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 28 Abs. 3
+
+geändert
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 28 Abs. 4
+
+geändert
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 33
+
+Titel geändert
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 33 Abs. 1
+
+geändert
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 51b
+
+eingefügt
+
+GS 2021.064
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0457
+
+643.31
+
+24
 
 Änderungstabelle - Nach Artikel
 Element
@@ -1828,6 +3031,433 @@ geändert
 
 GS 2017.018
 
+§ 7 Abs. 1
+
+29.06.2021
+
+01.08.2021
+
+geändert
+
+GS 2021.064
+
+§ 7 Abs. 1, lit. a.
+
+29.06.2021
+
+01.08.2021
+
+geändert
+
+GS 2021.064
+
+§ 7 Abs. 1, lit. a., 1.
+
+29.06.2021
+
+01.08.2021
+
+eingefügt
+
+GS 2021.064
+
+§ 7 Abs. 1, lit. a., 2.
+
+29.06.2021
+
+01.08.2021
+
+eingefügt
+
+GS 2021.064
+
+§ 7 Abs. 1, lit. a., 3.
+
+29.06.2021
+
+01.08.2021
+
+eingefügt
+
+GS 2021.064
+
+§ 7 Abs. 1, lit. a., 4.
+
+29.06.2021
+
+01.08.2021
+
+eingefügt
+
+GS 2021.064
+
+§ 7 Abs. 1, lit. a., 5.
+
+29.06.2021
+
+01.08.2021
+
+eingefügt
+
+GS 2021.064
+
+§ 7 Abs. 1, lit. a., 6.
+
+29.06.2021
+
+01.08.2021
+
+eingefügt
+
+GS 2021.064
+
+§ 7 Abs. 1, lit. a., 7.
+
+29.06.2021
+
+01.08.2021
+
+eingefügt
+
+GS 2021.064
+
+§ 7 Abs. 1, lit. a., 8.
+
+29.06.2021
+
+01.08.2021
+
+eingefügt
+
+GS 2021.064
+
+§ 7 Abs. 1, lit. a., 9.
+
+29.06.2021
+
+01.08.2021
+
+eingefügt
+
+GS 2021.064
+
+§ 7 Abs. 1, lit. b.
+
+29.06.2021
+
+01.08.2021
+
+geändert
+
+GS 2021.064
+
+§ 7 Abs. 1, lit. b., 1.
+
+29.06.2021
+
+01.08.2021
+
+eingefügt
+
+GS 2021.064
+
+§ 7 Abs. 1, lit. b., 2.
+
+29.06.2021
+
+01.08.2021
+
+eingefügt
+
+GS 2021.064
+
+§ 7 Abs. 1, lit. b., 3.
+
+29.06.2021
+
+01.08.2021
+
+eingefügt
+
+GS 2021.064
+
+§ 7 Abs. 1, lit. b., 4.
+
+29.06.2021
+
+01.08.2021
+
+eingefügt
+
+GS 2021.064
+
+§ 7 Abs. 1, lit. b., 5.
+
+29.06.2021
+
+01.08.2021
+
+eingefügt
+
+GS 2021.064
+
+§ 7 Abs. 1, lit. c.
+
+29.06.2021
+
+01.08.2021
+
+geändert
+
+GS 2021.064
+
+§ 7 Abs. 1, lit. c., 1.
+
+29.06.2021
+
+01.08.2021
+
+eingefügt
+
+GS 2021.064
+
+§ 7 Abs. 1, lit. c., 2.
+
+29.06.2021
+
+01.08.2021
+
+eingefügt
+
+GS 2021.064
+
+§ 7 Abs. 1, lit. c., 3.
+
+29.06.2021
+
+01.08.2021
+
+eingefügt
+
+GS 2021.064
+
+§ 7 Abs. 1, lit. c., 4.
+
+29.06.2021
+
+01.08.2021
+
+eingefügt
+
+GS 2021.064
+
+§ 7 Abs. 1, lit. c., 5.
+
+29.06.2021
+
+01.08.2021
+
+eingefügt
+
+GS 2021.064
+
+§ 7 Abs. 1, lit. d.
+
+29.06.2021
+
+01.08.2021
+
+geändert
+
+GS 2021.064
+
+§ 7 Abs. 1, lit. d., 1.
+
+29.06.2021
+
+01.08.2021
+
+eingefügt
+
+GS 2021.064
+
+§ 7 Abs. 1, lit. d., 2.
+
+29.06.2021
+
+01.08.2021
+
+eingefügt
+
+GS 2021.064
+
+§ 7 Abs. 1, lit. d., 3.
+
+29.06.2021
+
+01.08.2021
+
+eingefügt
+
+GS 2021.064
+
+§ 7 Abs. 1, lit. d., 4.
+
+29.06.2021
+
+01.08.2021
+
+eingefügt
+
+GS 2021.064
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0457
+
+643.31
+
+25
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+§ 7 Abs. 1, lit. d., 5.
+
+29.06.2021
+
+01.08.2021
+
+eingefügt
+
+GS 2021.064
+
+§ 7 Abs. 1, lit. e.
+
+29.06.2021
+
+01.08.2021
+
+geändert
+
+GS 2021.064
+
+§ 7 Abs. 1, lit. e., 1.
+
+29.06.2021
+
+01.08.2021
+
+eingefügt
+
+GS 2021.064
+
+§ 7 Abs. 1, lit. e., 2.
+
+29.06.2021
+
+01.08.2021
+
+eingefügt
+
+GS 2021.064
+
+§ 7 Abs. 1, lit. e., 3.
+
+29.06.2021
+
+01.08.2021
+
+eingefügt
+
+GS 2021.064
+
+§ 7 Abs. 1, lit. e., 4.
+
+29.06.2021
+
+01.08.2021
+
+eingefügt
+
+GS 2021.064
+
+§ 7 Abs. 1, lit. e., 5.
+
+29.06.2021
+
+01.08.2021
+
+eingefügt
+
+GS 2021.064
+
+§ 7 Abs. 1, lit. f.
+
+29.06.2021
+
+01.08.2021
+
+geändert
+
+GS 2021.064
+
+§ 7 Abs. 1, lit. f., 1.
+
+29.06.2021
+
+01.08.2021
+
+eingefügt
+
+GS 2021.064
+
+§ 7 Abs. 1, lit. f., 2.
+
+29.06.2021
+
+01.08.2021
+
+eingefügt
+
+GS 2021.064
+
+§ 7 Abs. 1, lit. f., 3.
+
+29.06.2021
+
+01.08.2021
+
+eingefügt
+
+GS 2021.064
+
+§ 7 Abs. 1, lit. f., 4.
+
+29.06.2021
+
+01.08.2021
+
+eingefügt
+
+GS 2021.064
+
+§ 7 Abs. 1, lit. f., 5.
+
+29.06.2021
+
+01.08.2021
+
+eingefügt
+
+GS 2021.064
+
 § 7 Abs. 1, lit. g.
 
 17.05.2011
@@ -1837,6 +3467,16 @@ GS 2017.018
 geändert
 
 GS 37.533
+
+§ 7 Abs. 1, lit. g.
+
+29.06.2021
+
+01.08.2021
+
+aufgehoben
+
+GS 2021.064
 
 § 7 Abs. 1, lit. h.
 
@@ -1848,6 +3488,16 @@ geändert
 
 GS 37.533
 
+§ 7 Abs. 1, lit. h.
+
+29.06.2021
+
+01.08.2021
+
+aufgehoben
+
+GS 2021.064
+
 § 7 Abs. 1, lit. i.
 
 17.05.2011
@@ -1857,6 +3507,16 @@ GS 37.533
 geändert
 
 GS 37.533
+
+§ 7 Abs. 1, lit. i.
+
+29.06.2021
+
+01.08.2021
+
+aufgehoben
+
+GS 2021.064
 
 § 7 Abs. 1, lit. j.
 
@@ -1868,6 +3528,16 @@ geändert
 
 GS 37.533
 
+§ 7 Abs. 1, lit. j.
+
+29.06.2021
+
+01.08.2021
+
+aufgehoben
+
+GS 2021.064
+
 § 7 Abs. 1, lit. k.
 
 17.05.2011
@@ -1877,6 +3547,16 @@ GS 37.533
 geändert
 
 GS 37.533
+
+§ 7 Abs. 1, lit. k.
+
+29.06.2021
+
+01.08.2021
+
+aufgehoben
+
+GS 2021.064
 
 § 7 Abs. 1, lit. l.
 
@@ -1888,6 +3568,16 @@ eingefügt
 
 GS 37.533
 
+§ 7 Abs. 1, lit. l.
+
+29.06.2021
+
+01.08.2021
+
+aufgehoben
+
+GS 2021.064
+
 § 8 Abs. 1
 
 17.05.2011
@@ -1897,6 +3587,56 @@ GS 37.533
 geändert
 
 GS 37.533
+
+§ 8 Abs. 1
+
+29.06.2021
+
+01.08.2021
+
+geändert
+
+GS 2021.064
+
+§ 8 Abs. 1, lit. d.
+
+29.06.2021
+
+01.08.2021
+
+aufgehoben
+
+GS 2021.064
+
+§ 8 Abs. 1, lit. e.
+
+29.06.2021
+
+01.08.2021
+
+aufgehoben
+
+GS 2021.064
+
+§ 8 Abs. 1, lit. f.
+
+29.06.2021
+
+01.08.2021
+
+aufgehoben
+
+GS 2021.064
+
+§ 8 Abs. 1, lit. g.
+
+29.06.2021
+
+01.08.2021
+
+aufgehoben
+
+GS 2021.064
 
 § 8 Abs. 1, lit. h.
 
@@ -1908,6 +3648,16 @@ aufgehoben
 
 GS 37.533
 
+§ 8 Abs. 1, lit. h.
+
+29.06.2021
+
+01.08.2021
+
+aufgehoben
+
+GS 2021.064
+
 § 8 Abs. 1, lit. i.
 
 17.05.2011
@@ -1917,6 +3667,26 @@ GS 37.533
 aufgehoben
 
 GS 37.533
+
+§ 8 Abs. 1, lit. i.
+
+29.06.2021
+
+01.08.2021
+
+aufgehoben
+
+GS 2021.064
+
+§ 8 Abs. 1, lit. j.
+
+29.06.2021
+
+01.08.2021
+
+aufgehoben
+
+GS 2021.064
 
 § 8 Abs. 1, lit. k.
 
@@ -1928,6 +3698,16 @@ aufgehoben
 
 GS 37.533
 
+§ 8 Abs. 1, lit. k.
+
+29.06.2021
+
+01.08.2021
+
+aufgehoben
+
+GS 2021.064
+
 § 8 Abs. 2
 
 17.05.2011
@@ -1937,6 +3717,93 @@ GS 37.533
 geändert
 
 GS 37.533
+
+§ 8 Abs. 2
+
+29.06.2021
+
+01.08.2021
+
+geändert
+
+GS 2021.064
+
+§ 8 Abs. 2, lit. a.
+
+29.06.2021
+
+01.08.2021
+
+eingefügt
+
+GS 2021.064
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0457
+
+643.31
+
+26
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+§ 8 Abs. 2, lit. b.
+
+29.06.2021
+
+01.08.2021
+
+eingefügt
+
+GS 2021.064
+
+§ 8 Abs. 2, lit. c.
+
+29.06.2021
+
+01.08.2021
+
+eingefügt
+
+GS 2021.064
+
+§ 8 Abs. 2, lit. d.
+
+29.06.2021
+
+01.08.2021
+
+eingefügt
+
+GS 2021.064
+
+§ 8 Abs. 2, lit. e.
+
+29.06.2021
+
+01.08.2021
+
+eingefügt
+
+GS 2021.064
+
+§ 8 Abs. 3
+
+29.06.2021
+
+01.08.2021
+
+aufgehoben
+
+GS 2021.064
 
 § 8 Abs. 4
 
@@ -1948,7 +3815,197 @@ geändert
 
 GS 37.533
 
+§ 8 Abs. 4
+
+29.06.2021
+
+01.08.2021
+
+geändert
+
+GS 2021.064
+
+§ 8 Abs. 4, lit. a.
+
+29.06.2021
+
+01.08.2021
+
+aufgehoben
+
+GS 2021.064
+
+§ 8 Abs. 4, lit. b.
+
+29.06.2021
+
+01.08.2021
+
+aufgehoben
+
+GS 2021.064
+
 § 8 Abs. 5
+
+17.05.2011
+
+01.08.2011
+
+geändert
+
+GS 37.533
+
+§ 8 Abs. 5
+
+29.06.2021
+
+01.08.2021
+
+geändert
+
+GS 2021.064
+
+§ 8 Abs. 5, lit. a.
+
+29.06.2021
+
+01.08.2021
+
+geändert
+
+GS 2021.064
+
+§ 8 Abs. 5, lit. a., 1.
+
+29.06.2021
+
+01.08.2021
+
+geändert
+
+GS 2021.064
+
+§ 8 Abs. 5, lit. a., 2.
+
+29.06.2021
+
+01.08.2021
+
+geändert
+
+GS 2021.064
+
+§ 8 Abs. 5, lit. b.
+
+29.06.2021
+
+01.08.2021
+
+geändert
+
+GS 2021.064
+
+§ 8 Abs. 5, lit. b., 1.
+
+29.06.2021
+
+01.08.2021
+
+geändert
+
+GS 2021.064
+
+§ 8 Abs. 5, lit. b., 2.
+
+29.06.2021
+
+01.08.2021
+
+aufgehoben
+
+GS 2021.064
+
+§ 8 Abs. 5, lit. c.
+
+29.06.2021
+
+01.08.2021
+
+geändert
+
+GS 2021.064
+
+§ 8 Abs. 5, lit. c., 2.
+
+29.06.2021
+
+01.08.2021
+
+geändert
+
+GS 2021.064
+
+§ 8 Abs. 5, lit. c., 3.
+
+29.06.2021
+
+01.08.2021
+
+aufgehoben
+
+GS 2021.064
+
+§ 8 Abs. 5, lit. c., 4.
+
+29.06.2021
+
+01.08.2021
+
+aufgehoben
+
+GS 2021.064
+
+§ 8 Abs. 5, lit. d.
+
+29.06.2021
+
+01.08.2021
+
+geändert
+
+GS 2021.064
+
+§ 8 Abs. 5, lit. d., 1.
+
+29.06.2021
+
+01.08.2021
+
+geändert
+
+GS 2021.064
+
+§ 8 Abs. 5, lit. d., 2.
+
+29.06.2021
+
+01.08.2021
+
+aufgehoben
+
+GS 2021.064
+
+§ 8 Abs. 5, lit. e.
+
+29.06.2021
+
+01.08.2021
+
+eingefügt
+
+GS 2021.064
+
+§ 8 Abs. 6
 
 17.05.2011
 
@@ -1960,13 +4017,13 @@ GS 37.533
 
 § 8 Abs. 6
 
-17.05.2011
+29.06.2021
 
-01.08.2011
+01.08.2021
 
-geändert
+aufgehoben
 
-GS 37.533
+GS 2021.064
 
 § 8 Abs. 6, lit. b.
 
@@ -1987,6 +4044,26 @@ GS 2017.018
 geändert
 
 GS 2017.018
+
+§ 8 Abs. 7
+
+29.06.2021
+
+01.08.2021
+
+geändert
+
+GS 2021.064
+
+§ 8a
+
+29.06.2021
+
+01.08.2021
+
+eingefügt
+
+GS 2021.064
 
 § 9 Abs. 1
 
@@ -2088,6 +4165,23 @@ eingefügt
 
 GS 2017.018
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0457
+
+643.31
+
+27
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 16 Abs. 1, lit. a.
 
 14.03.2017
@@ -2107,23 +4201,6 @@ GS 2017.018
 geändert
 
 GS 2017.018
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0457
-
-643.31
-
-20
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 16 Abs. 1, lit. c.
 
@@ -2225,6 +4302,46 @@ totalrevidiert
 
 GS 37.533
 
+§ 20 Abs. 1
+
+29.06.2021
+
+01.08.2021
+
+geändert
+
+GS 2021.064
+
+§ 20 Abs. 1, lit. a.
+
+29.06.2021
+
+01.08.2021
+
+geändert
+
+GS 2021.064
+
+§ 20 Abs. 1, lit. b.
+
+29.06.2021
+
+01.08.2021
+
+geändert
+
+GS 2021.064
+
+§ 20 Abs. 1, lit. c.
+
+29.06.2021
+
+01.08.2021
+
+eingefügt
+
+GS 2021.064
+
 § 21 Abs. 1
 
 14.03.2017
@@ -2265,6 +4382,16 @@ geändert
 
 GS 37.533
 
+§ 24 Abs. 1, lit. dbis.
+
+29.06.2021
+
+01.08.2021
+
+eingefügt
+
+GS 2021.064
+
 § 24 Abs. 1, lit. i.
 
 17.05.2011
@@ -2274,6 +4401,36 @@ GS 37.533
 geändert
 
 GS 37.533
+
+§ 25 Abs. 1
+
+29.06.2021
+
+01.08.2021
+
+geändert
+
+GS 2021.064
+
+§ 26 Abs. 1
+
+29.06.2021
+
+01.08.2021
+
+geändert
+
+GS 2021.064
+
+§ 26 Abs. 1bis
+
+29.06.2021
+
+01.08.2021
+
+eingefügt
+
+GS 2021.064
 
 § 26 Abs. 2
 
@@ -2285,6 +4442,26 @@ aufgehoben
 
 GS 38.304
 
+§ 27 Abs. 1, lit. cbis.
+
+29.06.2021
+
+01.08.2021
+
+eingefügt
+
+GS 2021.064
+
+§ 27 Abs. 1, lit. g.
+
+29.06.2021
+
+01.08.2021
+
+geändert
+
+GS 2021.064
+
 § 27 Abs. 1, lit. k.
 
 17.05.2011
@@ -2294,6 +4471,96 @@ GS 38.304
 geändert
 
 GS 37.533
+
+Titel 2.2
+
+29.06.2021
+
+01.08.2021
+
+geändert
+
+GS 2021.064
+
+§ 28
+
+29.06.2021
+
+01.08.2021
+
+Titel geändert
+
+GS 2021.064
+
+§ 28 Abs. 1
+
+29.06.2021
+
+01.08.2021
+
+geändert
+
+GS 2021.064
+
+§ 28 Abs. 1, lit. a.
+
+29.06.2021
+
+01.08.2021
+
+geändert
+
+GS 2021.064
+
+§ 28 Abs. 1, lit. b.
+
+29.06.2021
+
+01.08.2021
+
+geändert
+
+GS 2021.064
+
+§ 28 Abs. 1, lit. c.
+
+29.06.2021
+
+01.08.2021
+
+geändert
+
+GS 2021.064
+
+§ 28 Abs. 1, lit. d.
+
+29.06.2021
+
+01.08.2021
+
+eingefügt
+
+GS 2021.064
+
+§ 28 Abs. 2
+
+29.06.2021
+
+01.08.2021
+
+geändert
+
+GS 2021.064
+
+§ 28 Abs. 3
+
+29.06.2021
+
+01.08.2021
+
+geändert
+
+GS 2021.064
 
 § 28 Abs. 4
 
@@ -2305,6 +4572,16 @@ geändert
 
 GS 37.533
 
+§ 28 Abs. 4
+
+29.06.2021
+
+01.08.2021
+
+geändert
+
+GS 2021.064
+
 § 29 Abs. 4
 
 14.03.2017
@@ -2314,6 +4591,23 @@ GS 37.533
 geändert
 
 GS 2017.018
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0457
+
+643.31
+
+28
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
 
 § 29 Abs. 5
 
@@ -2384,6 +4678,26 @@ GS 2017.018
 geändert
 
 GS 2017.018
+
+§ 33
+
+29.06.2021
+
+01.08.2021
+
+Titel geändert
+
+GS 2021.064
+
+§ 33 Abs. 1
+
+29.06.2021
+
+01.08.2021
+
+geändert
+
+GS 2021.064
 
 § 34 Abs. 4
 
@@ -2514,6 +4828,16 @@ GS 38.304
 eingefügt
 
 GS 37.533
+
+§ 51b
+
+29.06.2021
+
+01.08.2021
+
+eingefügt
+
+GS 2021.064
 
 * Änderungstabellen am Schluss des Erlasses
 
