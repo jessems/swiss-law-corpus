@@ -4,8 +4,8 @@ sr: "817.041"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/667"
 title: "Ordinanza dell'USAV del 25 agosto 2020 concernente restrizioni all'importazione per determinate derrate alimentari non sicure"
 lang: "it"
-version: "2020-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/667/20201001/it/xml/fedlex-data-admin-ch-eli-cc-2020-667-20201001-it-xml-1.xml"
+version: "2021-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/667/20210801/it/xml/fedlex-data-admin-ch-eli-cc-2020-667-20210801-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza dell’USAV<br>concernente restrizioni all’importazione per determinate derrate alimentari non sicure
 
-del 25 agosto 2020 (Stato 1° ottobre 2020)
+del 25 agosto 2020 (Stato 1° agosto 2021)
 
 L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV),
 
@@ -39,10 +39,7 @@ Allegato
 
 | Derrata alimentare | Voce di tariffa doganale[^2] | Paese di origine | Pericolo |
 |---|---|---|---|
-| Derrate alimentari contenenti o costituite da foglie di betel <br>(«Piper betle») | 1404.9080[^3] | Bangladesh (BD)[^4] | Salmonella |
-| Derrate alimentari costituite da fagioli <br>secchi | ex 0713.35 ex 0713.39 ex 0713.90 | Nigeria (NG) | Residui di pesticidi |
+| Derrate alimentari costituite da fagioli secchi | ex 0713.35 ex 0713.39 ex 0713.90 | Nigeria (NG) | Residui di pesticidi |
 
 [^1]: RS 817.0
 [^2]: Se devono essere controllate soltanto determinate derrate alimentari con la stessa voce di tariffa doganale, questʼultima deve essere indicata con lʼaggiunta «ex».
-[^3]: Derrate alimentari contenenti o costituite da foglie di betel («Piper betle»), anche se non sono dichiarate nella voce di tariffa doganale 1404.9080.
-[^4]: Paese di origine e/o Paese di spedizione.
