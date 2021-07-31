@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "542l"
 title: "Reglement über den Zertifikatsstudiengang (Certificate of Advanced Studies) Philosophie + Medizin an der Kultur- und Sozialwissenschaftlichen Fakultät der Universität Luzern"
 lang: "de"
-version: "2018-08-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/542l/versions/3287/show_as_json"
+version: "2021-08-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/542l/versions/3772/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11798"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>über den Zertifikatsstudiengang (Certificate of Advanced Studies) Philosophie + Medizin an der Kultur- und Sozialwissenschaftlichen Fakultät der Universität Luzern \*
 
-vom 17.12.2010 (Stand 01.08.2018)
+vom 17.12.2010 (Stand 01.08.2021)
 
 Der Universitätsrat der Universität Luzern,
 
@@ -37,7 +37,7 @@ beschliesst:
 
 <sup>1</sup> Der CAS Philosophie + Medizin wird im Auftrag der Kultur- und Sozialwissenschaftlichen Fakultät unter der Verantwortung eines ordentlichen Professors oder einer ordentlichen Professorin der Fakultät (wissenschaftliche Gesamtleitung) sowie eines Co-Leiters oder einer Co-Leiterin (operative Studienleitung) durchgeführt. Diese werden von der Fakultät eingesetzt und bilden gemeinsam die Studienleitung. \*
 
-<sup>2</sup> Zur Durchführung kann die Studienleitung Partnerschaften mit anderen Institutionen aus der akademischen Lehre und Forschung eingehen.
+<sup>2</sup> Zur Durchführung kann die Studienleitung Partnerschaften mit anderen Institutionen aus der akademischen Lehre und Forschung sowie mit Organisationen und Vereinen ähnlicher Zielsetzung wie der Zertifikatsstudiengang eingehen. \*
 
 ###### § 3 Umfang und Struktur des Studiengangs
 
@@ -45,7 +45,7 @@ beschliesst:
 
 <sup>2</sup> Der Studiengang ist modular aufgebaut. Jedes Modul enthält vier thematische Einheiten (Seminare). Der gesamte Studiengang umfasst 3 frei wählbare Module plus 2 Methodikseminare. Ein Seminar besteht aus Präsenzstunden (jeweils 1 Kurstag) sowie Vor- und Nachbereitungszeit. \*
 
-<sup>3</sup> Zusätzlich zur Absolvierung der Module muss eine schriftliche Arbeit (Zertifikatsarbeit) erstellt werden.
+<sup>3</sup> Zur Absolvierung der Module gehört ein schriftlicher Leistungsnachweis. \*
 
 <sup>4</sup> Im Studiengang sind Studienleistungen im Umfang von 13 ECTS-Punkten wie folgt zu erbringen: \*
 
@@ -123,7 +123,9 @@ G 2010 465
 | Erlass | 17.12.2010 | 01.01.2011 | Erstfassung | G 2010 465 |
 | Erlasstitel | 25.04.2018 | 01.08.2018 | geändert | G 2018-032 |
 | § 2 Abs. 1 | 25.04.2018 | 01.08.2018 | geändert | G 2018-032 |
+| § 2 Abs. 2 | 23.06.2021 | 01.08.2021 | geändert | G 2021-046 |
 | § 3 Abs. 2 | 25.04.2018 | 01.08.2018 | geändert | G 2018-032 |
+| § 3 Abs. 3 | 23.06.2021 | 01.08.2021 | geändert | G 2021-046 |
 | § 3 Abs. 4 | 25.04.2018 | 01.08.2018 | geändert | G 2018-032 |
 | § 3 Abs. 4, a. | 25.04.2018 | 01.08.2018 | geändert | G 2018-032 |
 | § 3 Abs. 4, b. | 25.04.2018 | 01.08.2018 | geändert | G 2018-032 |
@@ -155,6 +157,8 @@ G 2010 465
 | 25.04.2018 | 01.08.2018 | § 5 Abs. 5 | aufgehoben | G 2018-032 |
 | 25.04.2018 | 01.08.2018 | § 6 Abs. 1 | geändert | G 2018-032 |
 | 25.04.2018 | 01.08.2018 | § 9 Abs. 1 | geändert | G 2018-032 |
+| 23.06.2021 | 01.08.2021 | § 2 Abs. 2 | geändert | G 2021-046 |
+| 23.06.2021 | 01.08.2021 | § 3 Abs. 3 | geändert | G 2021-046 |
 
 [^1]: SRL Nr. 539
 [^2]: SRL Nr. 539i
