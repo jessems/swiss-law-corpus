@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "413.253"
 title: "Verordnung des Regierungsrates über die Ausbildung an den Fachmittelschulen der Thurgauischen Kantonsschulen"
 lang: "de"
-version: "2020-08-01"
-source: "https://www.lexfind.ch/tolv/201904/de"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/214318/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18344"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung des Regierungsrates über die Ausbildung an
 den Fachmittelschulen der Thurgauischen Kantonsschulen
 (RRV FMS)
-vom 25. Januar 2005 (Stand 1. August 2020)
+vom 25. Januar 2005 (Stand 1. August 2021)
 
 1. Unterricht
 § 1
@@ -115,7 +115,7 @@ Geografie
 12. Sport
 13. Musik
 14. Bildnerisches Gestalten/Werken
-15. die berufsfeldspezifischen Fächer gemäss § 2 Absatz 2 – 5
+15. die berufsfeldspezifischen Fächer gemäss § 2 Abs. 2 bis Abs. 5
 2 In den Berufsfeldern Gesundheit/Naturwissenschaften und Pädagogik zählen die
 berufsfeldspezifischen Fächer Biologie, Chemie und Physik jeweils einzeln als Promotionsfach.
 § 4
@@ -427,7 +427,7 @@ Note der zweiten Prüfung.
 
 4a. Erwerb der Fachmatura Pädagogik *
 § 31bis * Zulassung
-1 Die Zulassung zur Fachmatura Pädagogik ist auf eine Klasse beschränkt.
+1 Die Zulassung zur Fachmatura Pädagogik ist auf zwei Klassen beschränkt. *
 2 Massgebend für die Zulassung ist die Platzierung auf der Rangliste aufgrund des
 Notenschnittes des Zeugnisses vom 5. Semester.
 
@@ -439,6 +439,7 @@ RRV FMS
 
 Nicht aufgenommene Schülerinnen und Schüler werden in einer Warteliste nach
 Rangierung geführt. Wird ein Platz frei, wird der oder die erste auf der Liste aufgenommen.
+4 Das Amt für Mittel- und Hochschulen legt die Schulzuteilung fest. *
 3
 
 § 31a * Vorausgesetzte Leistungen
@@ -476,8 +477,7 @@ Geistes- und Sozialwissenschaften
 3
 5.2 Geografie
 3
-2 Zusätzlich zum Präsenzunterricht gemäss Absatz 1 sind im gleichen Umfang Leistungen für die Vor- und Nachbereitung des Unterrichtes sowie für die Arbeit an
-Selbstlernaufträgen zu erbringen.
+2 Zusätzlich zum Präsenzunterricht gemäss Abs. 1 sind im gleichen Umfang Leistungen für die Vor- und Nachbereitung des Unterrichtes sowie für die Arbeit an Selbstlernaufträgen zu erbringen.
 3 Die Schülerinnen und Schüler absolvieren ein einwöchiges Hospitationspraktikum
 im Kindergarten oder in der Primarschule. *
 § 31c *
@@ -487,9 +487,6 @@ Fachmaturaarbeit
 Nachbesserung möglich. Bei einer Nachbesserung der Arbeit kann höchstens die
 Note 4 erzielt werden. *
 2bis Eine genügende schriftliche Arbeit ist Voraussetzung, um an die Präsentation zugelassen zu werden. *
-3 Die Note für die Fachmaturaarbeit setzt sich aus einer Note für die schriftliche
-Arbeit und einer Note für die Präsentation zusammen. Erstere wird zu 2/3, letztere
-zu 1/3 gewichtet.
 
 9
 
@@ -497,9 +494,12 @@ zu 1/3 gewichtet.
 
 RRV FMS
 
-Sollte die Fachmaturaarbeit aufgrund der Präsentation ungenügend werden, kann
+Die Note für die Fachmaturaarbeit setzt sich aus einer Note für die schriftliche
+Arbeit und einer Note für die Präsentation zusammen. Erstere wird zu 2/3, letztere
+zu 1/3 gewichtet.
+4 Sollte die Fachmaturaarbeit aufgrund der Präsentation ungenügend werden, kann
 diese vor den Prüfungen noch einmal präsentiert werden. Bei einer erneuten Präsentation kann höchstens die Note 4 erzielt werden. *
-4
+3
 
 § 31d * Zulassung zur Prüfung
 1 Für eine Zulassung zur Prüfung muss die Note für die Fachmaturaarbeit mindestens 4 betragen.
@@ -1268,12 +1268,12 @@ Titel 4.
 § 31
 Titel 4a.
 § 31bis
+§ 31bis Abs. 1
+§ 31bis Abs. 4
 § 31a
 § 31a Abs. 1
 § 31b
 § 31b Abs. 3
-§ 31c
-§ 31c Abs. 2
 
 18
 
@@ -1320,12 +1320,12 @@ Beschluss
 14.12.2010
 03.05.2016
 02.05.2017
+09.06.2020
+09.06.2020
 03.05.2016
 14.05.2019
 03.05.2016
 09.06.2020
-03.05.2016
-02.05.2017
 
 Inkrafttreten
 01.08.2016
@@ -1368,12 +1368,12 @@ Inkrafttreten
 01.01.2011
 01.08.2016
 01.06.2017
+01.08.2021
+01.08.2021
 01.08.2016
 01.08.2020
 01.08.2016
 01.08.2020
-01.08.2016
-01.06.2017
 
 Änderung
 geändert
@@ -1416,12 +1416,12 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+geändert
+eingefügt
 eingefügt
 geändert
 eingefügt
 eingefügt
-eingefügt
-geändert
 
 Amtsblatt
 19/2016
@@ -1464,18 +1464,20 @@ Amtsblatt
 50/2010
 19/2016
 18/2017
+24/2020
+24/2020
 19/2016
 20/2019
 19/2016
 24/2020
-19/2016
-18/2017
 
 413.253
 
 RRV FMS
 
 Element
+§ 31c
+§ 31c Abs. 2
 § 31c Abs. 2bis
 § 31c Abs. 4
 § 31d
@@ -1520,10 +1522,10 @@ Titel 6.
 § 45
 § 45 Abs. 1
 Titel 6a.
-§ 45a
-§ 45b
 
 Beschluss
+03.05.2016
+02.05.2017
 14.05.2019
 02.05.2017
 03.05.2016
@@ -1568,10 +1570,10 @@ Beschluss
 14.12.2010
 03.05.2016
 14.05.2019
-14.05.2019
-14.05.2019
 
 Inkrafttreten
+01.08.2016
+01.06.2017
 01.08.2019
 01.06.2017
 01.08.2016
@@ -1615,12 +1617,12 @@ Inkrafttreten
 01.08.2017
 01.01.2011
 01.08.2017
-01.08.2020
-01.08.2020
 01.08.2020
 
 Änderung
 eingefügt
+geändert
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -1663,11 +1665,11 @@ eingefügt
 geändert
 eingefügt
 geändert
-eingefügt
-eingefügt
 eingefügt
 
 Amtsblatt
+19/2016
+18/2017
 20/2019
 18/2017
 19/2016
@@ -1712,13 +1714,13 @@ Amtsblatt
 50/2010
 19/2016
 20/2019
-20/2019
-20/2019
 
 19
 
 413.253
 Element
+§ 45a
+§ 45b
 § 45c
 § 45d
 § 45e
@@ -1745,6 +1747,8 @@ Beschluss
 14.05.2019
 14.05.2019
 14.05.2019
+14.05.2019
+14.05.2019
 14.12.2010
 14.12.2010
 14.05.2019
@@ -1757,6 +1761,8 @@ Beschluss
 14.05.2019
 
 Inkrafttreten
+01.08.2020
+01.08.2020
 01.08.2020
 01.08.2020
 01.08.2020
@@ -1781,6 +1787,8 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+eingefügt
+eingefügt
 geändert
 geändert
 eingefügt
@@ -1791,6 +1799,8 @@ aufgehoben
 eingefügt
 
 Amtsblatt
+20/2019
+20/2019
 20/2019
 20/2019
 20/2019
