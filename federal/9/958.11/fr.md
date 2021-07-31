@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/854"
 title: "Ordonnance du 25 novembre 2015 sur les infrastructures des marchés financiers et le comportement sur le marché en matière de négociation de valeurs mobilières et de dérivés (Ordonnance sur l'infrastructure des marchés financiers, OIMF)"
 short: "OIMF"
 lang: "fr"
-version: "2020-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/854/20201001/fr/xml/fedlex-data-admin-ch-eli-cc-2015-854-20201001-fr-xml-1.xml"
+version: "2021-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/854/20210801/fr/xml/fedlex-data-admin-ch-eli-cc-2015-854-20210801-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les infrastructures des marchés financiers et le comportement
 
 (Ordonnance sur l’infrastructure des marchés financiers, OIMF)
 
-du 25 novembre 2015 (Etat le 1<sup>er</sup> octobre 2020)
+du 25 novembre 2015 (Etat le 1<sup>er</sup> août 2021)
 
 Le Conseil fédéral suisse,
 
@@ -38,7 +38,7 @@ La présente ordonnance règle notamment:
 
 ###### Art. 2 Définitions (art. 2, let. b et c, LIMF)
 
-<sup>1</sup> On entend par valeurs mobilières standardisées et susceptibles d’être diffusées en grand nombre sur le marché les papiers-valeurs, les droits-valeurs, les dérivés et les titres intermédiés qui sont structurés et fractionnés de la même façon et offerts au public ou qui sont vendus à plus de 20 clients, pour autant que ces valeurs ne soient pas créées spécialement pour certaines contreparties.
+<sup>1</sup> Les valeurs mobilières sont réputées standardisées et susceptibles d’être diffusées en grand nombre sur le marché lorsqu’elles sont structurées et fractionnées de la même façon et offertes au public ou qu’elles sont vendues à plus de 20 clients, pour autant qu’elles ne soient pas créées spécialement pour certaines contreparties.[^2]
 
 <sup>2</sup>
 
@@ -234,7 +234,17 @@ Sont notamment considérés comme essentiels les services suivants:
 - e.
   dans les systèmes de paiement:
   - 1. la réception et l’exécution des ordres de paiement des participants,
-  - 2. la tenue des comptes de compensation.
+  - 2. la tenue des comptes de compensation;
+- f.[^3]
+  dans les systèmes de négociation pour les valeurs mobilières fondées sur la technologie des registres distribués (systèmes de négociation fondés sur la TRD) qui ne fournissent pas de services visés à l’art. 73*a*, al. 1, let. b ou c, LIMF:
+  - 1. toutes les activités destinées à garantir une négociation équitable, efficace et ordonnée,
+  - 2. l’exploitation de systèmes de *matching* et de distribution de données du marché;
+- g.[^4]
+  dans les systèmes de négociation fondés sur la TRD qui fournissent des services visés à l’art. 73*a*, al. 1, let. b ou c, LIMF:
+  - 1. les services visés à la let. f,
+  - 2. la conservation centralisée de valeurs mobilières fondées sur la TRD ou la compensation et le règlement d’opérations sur de telles valeurs,
+  - 3. la comptabilisation initiale de valeurs mobilières fondées sur la TRD sur un compte de titres,
+  - 4. la réconciliation de portefeuilles.
 
 ###### Art. 13 Capital minimal (art. 12 LIMF)
 
@@ -242,11 +252,15 @@ Sont notamment considérés comme essentiels les services suivants:
 
 Le capital minimal est fixé comme suit:
 
-- a. plates-formes de négociation: 1 million de francs, mais la FINMA peut, dans des cas justifiés, définir un montant minimal jusqu’à 50 % supérieur;
+- a.[^5] plates-formes de négociation: 1 million de francs;
 - b. contreparties centrales: 10 millions de francs;
 - c. dépositaires centraux: 5 millions de francs;
 - d. référentiels centraux: 500 000 francs;
-- e. systèmes de paiement: 1,5 million de francs.
+- e. systèmes de paiement: 1,5 million de francs;
+- f.[^6] systèmes de négociation fondés sur la TRD qui ne fournissent pas de services visés à l’art. 73*a*, al. 1, let. b ou c, LIMF: 1 million de francs;
+- g.[^7] systèmes de négociation fondés sur la TRD qui fournissent des services visés à l’art. 73*a*, al. 1, let. b ou c, LIMF: 5 millions de francs.
+
+<sup>1bis</sup> Dans des cas justifiés, la FINMA peut définir un montant minimal jusqu’à 50 % supérieur pour les plates-formes de négociation et les systèmes de négociation fondés sur la TRD.[^8]
 
 <sup>2</sup> En cas de fondation par apports en nature, la valeur des actifs apportés et le montant des passifs repris doivent être vérifiés par une société d’audit agréée. Il en va de même en cas de transformation d’une entreprise existante en une infrastructure des marchés financiers.
 
@@ -381,11 +395,13 @@ On entend par règles non discrétionnaires celles qui ne laissent aucune marge 
 Un organisme approprié de régulation et de surveillance comprend notamment les organes suivants:
 
 - a. un organe assumant les tâches de régulation;
-- b. un organe de surveillance de la négociation;
+- b.[^9] un organe assumant les tâches de surveillance;
 - c. un organe chargé de l’admission des valeurs mobilières à la négociation;
 - d. une instance de recours.
 
-<sup>2</sup> Les organes chargés des tâches de régulation et de surveillance de la plate-forme de négociation ne doivent comprendre aucun membre de la direction et doivent être indépendants de cette dernière sur le plan de l’organisation. Ils sont dotés de moyens financiers, personnels et organisationnels suffisants.
+<sup>2</sup> L’organe chargé des tâches de régulation de la plate-forme de négociation doit être indépendant de la direction et majoritairement indépendant des participants et des émetteurs sur les plans de l’organisation et du personnel. Il est doté de ressources financières, humaines et organisationnelles suffisantes.[^10]
+
+<sup>2bis</sup> L’organe chargé des tâches de surveillance de la plate-forme de négociation doit être indépendant de la direction, des participants et des émetteurs sur les plans de l’organisation et du personnel. Il est doté de ressources financières, humaines et organisationnelles suffisantes.[^11]
 
 <sup>3</sup> Les émetteurs et les investisseurs doivent être représentés de manière équitable dans l’organe chargé de l’admission des valeurs mobilières.
 
@@ -452,7 +468,7 @@ Ne sont pas soumises aux dispositions sur la transparence pré-négociation et p
 - a. la Confédération, des cantons ou des communes;
 - b. la BNS;
 - c. la Banque des règlements internationaux (BRI);
-- d. les banques multilatérales de développement au sens de l’art. 63, al. 2, let. c, de l’ordonnance du 1<sup>er</sup> juin 2012 sur les fonds propres (OFR)[^2].
+- d. les banques multilatérales de développement au sens de l’art. 63, al. 2, let. c, de l’ordonnance du 1<sup>er</sup> juin 2012 sur les fonds propres (OFR)[^12].
 
 <sup>2</sup>
 
@@ -484,7 +500,7 @@ Elle doit disposer de systèmes, de procédures et de dispositifs efficaces pour
 - f. soient en mesure, dans des cas exceptionnels, d’annuler, de modifier ou de corriger toute opération, et
 - g. soient soumis régulièrement à des tests pour confirmer que les exigences énoncées aux let. a à f sont satisfaites.
 
-<sup>3</sup> La plate-forme de négociation doit conclure un accord en la forme écrite ou sous toute autre forme permettant d’en établir la preuve par un texte avec tous les participants ayant une fonction particulière, notamment avec ceux qui y appliquent une stratégie de tenue de marché (*market making*). Elle possède des systèmes et des procédures garantissant que ces participants respectent les règles.[^3]
+<sup>3</sup> La plate-forme de négociation doit conclure un accord en la forme écrite ou sous toute autre forme permettant d’en établir la preuve par un texte avec tous les participants ayant une fonction particulière, notamment avec ceux qui y appliquent une stratégie de tenue de marché (*market making*). Elle possède des systèmes et des procédures garantissant que ces participants respectent les règles.[^13]
 
 <sup>4</sup> Les règlements de la plate-forme de négociation peuvent prévoir un marquage des ventes à découvert par les participants dans le système de négociation.
 
@@ -554,7 +570,7 @@ Afin de tenir compte de l’utilisation supplémentaire des capacités du systè
 
 <sup>2</sup> Ses membres ne doivent pas faire partie de l’organe chargé de l’admission des valeurs mobilières à la négociation ni entretenir de rapports de travail ou d’autres rapports contractuels susceptibles d’engendrer des conflits d’intérêts avec la plate-forme de négociation.
 
-<sup>3</sup> Les dispositions sur la récusation énoncées dans la loi du 17 juin 2005 sur le Tribunal fédéral[^4] s’appliquent aux membres de l’instance de recours indépendante.
+<sup>3</sup> Les dispositions sur la récusation énoncées dans la loi du 17 juin 2005 sur le Tribunal fédéral[^14] s’appliquent aux membres de l’instance de recours indépendante.
 
 <sup>4</sup> Le règlement de l’instance de recours indépendante comprend des dispositions sur la composition, la nomination, l’organisation et les procédures de cette instance.
 
@@ -589,7 +605,7 @@ Ne doivent pas être déclarées les opérations effectuées à l’étranger é
 
 - a.
   les opérations sur valeurs mobilières admises à la négociation sur une plate-forme de négociation en Suisse de même que les dérivés qui en découlent, pour autant que les faits soumis à déclaration soient communiqués régulièrement à la plate-forme de négociation en vertu d’un accord selon l’art. 32, al. 3, LIMF ou dans le cadre d’un échange d’informations entre la FINMA et l’autorité de surveillance étrangère compétente, dès lors:
-  - 1. qu’elles sont conclues par la succursale d’un maison de titres[^5] suisses ou par un participant étranger admis, et
+  - 1. qu’elles sont conclues par la succursale d’un maison de titres[^15] suisses ou par un participant étranger admis, et
   - 2. que la succursale ou le participant étranger sont autorisés par l’autorité de surveillance étrangère compétente à pratiquer la négociation ou sont soumis à l’obligation de déclarer dans le pays concerné ou dans leur propre pays;
 - b. les opérations sur valeurs mobilières étrangères admises à la négociation sur une plate-forme de négociation en Suisse de même que les dérivés qui en découlent, qui sont effectués sur une plate-forme de négociation étrangère reconnue.
 
@@ -599,7 +615,7 @@ Ne doivent pas être déclarées les opérations effectuées à l’étranger é
 
 ###### Art. 38 Conditions d’obtention d’une autorisation ou d’une reconnaissance (art. 43, al. 1, LIMF)
 
-Les conditions d’obtention d’une autorisation ou d’une reconnaissance applicables à l’exploitant d’un système organisé de négociation reposent sur les lois sur les marchés financiers qui sont énoncées à l’art. 1, al. 1, de la loi du 22 juin 2007 sur la surveillance des marchés financiers[^6].
+Les conditions d’obtention d’une autorisation ou d’une reconnaissance applicables à l’exploitant d’un système organisé de négociation reposent sur les lois sur les marchés financiers qui sont énoncées à l’art. 1, al. 1, de la loi du 22 juin 2007 sur la surveillance des marchés financiers[^16].
 
 ###### Art. 39 Organisation et prévention des conflits d’intérêts (art. 44 LIMF)
 
@@ -657,7 +673,7 @@ La contrepartie centrale permet aux participants d’éviter les risques de règ
 
 ###### Art. 48 Fonds propres (art. 51 LIMF)
 
-<sup>1</sup> La contrepartie centrale doit couvrir les risques de crédit, les risques non liés à une contrepartie, les risques de marché et les risques opérationnels par des fonds propres de 8,0 % (fonds propres minimaux) au sens de l’art. 42 OFR[^7]. La FINMA peut exiger d’autres fonds propres en vertu de l’art. 45 OFR. Le calcul est effectué en application des titres 1 à 3 de l’OFR.[^8]
+<sup>1</sup> La contrepartie centrale doit couvrir les risques de crédit, les risques non liés à une contrepartie, les risques de marché et les risques opérationnels par des fonds propres de 8,0 % (fonds propres minimaux) au sens de l’art. 42 OFR[^17]. La FINMA peut exiger d’autres fonds propres en vertu de l’art. 45 OFR. Le calcul est effectué en application des titres 1 à 3 de l’OFR.[^18]
 
 <sup>2</sup> Les fonds propres spécialement affectés au sens de l’art. 53, al. 2, let. c, LIMF représentent au moins 25 % des fonds propres nécessaires selon le titre 3 de l’OFR.
 
@@ -671,7 +687,7 @@ La contrepartie centrale permet aux participants d’éviter les risques de règ
 
 ###### Art. 49 Répartition des risques (art. 51 LIMF)
 
-La contrepartie centrale surveille les risques de crédit envers une contrepartie ou un groupe de contreparties liées en se basant sur les principes de calcul arrêtés au titre 4, chapitre 1, section 4 de l’OFR[^9].
+La contrepartie centrale surveille les risques de crédit envers une contrepartie ou un groupe de contreparties liées en se basant sur les principes de calcul arrêtés au titre 4, chapitre 1, section 4 de l’OFR[^19].
 
 ###### Art. 50 Liquidités (art. 52 LIMF)
 
@@ -731,13 +747,13 @@ Le dépositaire central permet aux participants d’éviter les risques de règl
 
 ###### Art. 56 Fonds propres (art. 66 LIMF)
 
-<sup>1</sup> Le dépositaire central doit couvrir les risques de crédit, les risques non liés à une contrepartie, les risques de marché et les risques opérationnels par des fonds propres de 8,0 % (fonds propres minimaux) au sens de l’art. 42 OFR[^10]. La FINMA peut exiger d’autres fonds propres en vertu de l’art. 45 OFR. Le calcul est effectué en application des titres 1 à 3 de l’OFR.[^11]
+<sup>1</sup> Le dépositaire central doit couvrir les risques de crédit, les risques non liés à une contrepartie, les risques de marché et les risques opérationnels par des fonds propres de 8,0 % (fonds propres minimaux) au sens de l’art. 42 OFR[^20]. La FINMA peut exiger d’autres fonds propres en vertu de l’art. 45 OFR. Le calcul est effectué en application des titres 1 à 3 de l’OFR.[^21]
 
 <sup>2</sup> Pour le reste, l’art. 48, al. 3 à 6, s’applique par analogie.
 
 ###### Art. 57 Répartition des risques (art. 66 LIMF)
 
-Le dépositaire central surveille les risques de crédit envers une contrepartie ou un groupe de contreparties liées en se basant sur les principes de calcul arrêtés au titre 4, chapitre 1, section 4 de l’OFR[^12].
+Le dépositaire central surveille les risques de crédit envers une contrepartie ou un groupe de contreparties liées en se basant sur les principes de calcul arrêtés au titre 4, chapitre 1, section 4 de l’OFR[^22].
 
 ###### Art. 58 Liquidités (art. 67 LIMF)
 
@@ -754,6 +770,156 @@ Sont considérés comme liquidités au sens de l’art. 67, al. 1, LIMF dans une
 <sup>2</sup> Le dépositaire central s’assure régulièrement du respect des exigences énoncées à l’art. 67, al. 1, LIMF selon divers scénarios de crise. Il applique aux liquidités des décotes qui sont appropriées même dans des conditions de marché extrêmes mais plausibles. Il diversifie ses fournisseurs de liquidités.
 
 <sup>3</sup> La stratégie de placement du dépositaire central doit être en accord avec sa stratégie de gestion des risques. Il appartient au dépositaire central d’éviter une concentration des risques.
+
+## Chapitre 4a[^23] Systèmes de négociation fondés sur la TRD
+
+### Section 1 Définitions
+
+###### Art. 58a Négociation multilatérale et règles non discrétionnaires (art. 73a, al. 1, LIMF)
+
+Les définitions de «négociation multilatérale» et de «règles non discrétionnaires» figurant dans les art. 22 et 23 s’appliquent par analogie aux systèmes de négociation fondés sur la TRD.
+
+###### Art. 58b Exercice d’une activité à titre professionnel (art. 73a, al. 2, LIMF)
+
+<sup>1</sup>
+
+Un système de négociation fondé sur la TRD exerce son activité à titre professionnel s’il:
+
+- a. réalise un produit brut de plus de 50 000 francs durant une année civile;
+- b. entretient des relations d’affaires avec plus de 20 participants visés à l’art. 73*c*, al. 1, let. e, LIMF (participants privés) ou avec au moins un participant visé à l’art. 73*c*, al. 1, let. a à d, LIMF pendant une année civile, ou
+- c. a un pouvoir de disposition d’une durée illimitée sur des valeurs mobilières fondées sur la TRD appartenant à des tiers dont le montant dépasse 5 millions de francs à un moment donné.
+
+<sup>2</sup> Le système de négociation fondé sur la TRD doit annoncer dans les dix jours à la FINMA le dépassement d’un des seuils mentionnés à l’al. 1. Il doit lui présenter dans les 60 jours une demande d’autorisation conformément aux dispositions de la LIMF.
+
+<sup>3</sup> Si le but de protection de la LIMF l’exige, la FINMA peut interdire au demandeur d’exercer des activités réservées à un système de négociation fondé sur la TRD jusqu’à ce qu’elle ait rendu sa décision.
+
+### Section 2 Exigences
+
+###### Art. 58c Applicabilité de certaines exigences imposées aux plates-formes de négociation (art. 73b LIMF)
+
+<sup>1</sup> Sauf disposition contraire de la présente section, les art. 24 à 32 et 35 s’appliquent par analogie aux systèmes de négociation fondés sur la TRD.
+
+<sup>2</sup> Les systèmes de négociation fondé sur la TRD qui ne sont pas en mesure, dans des cas exceptionnels, d’annuler, de modifier ou de corriger toute opération, comme le prévoit l’art. 30, al. 2, let. f, doivent disposer d’un mécanisme ayant un effet économiquement comparable.
+
+###### Art. 58d Obligation d’enregistrer et obligation de déclarer (art. 73c, al. 3, LIMF)
+
+<sup>1</sup> Les participants privés ne sont pas soumis à l’obligation d’enregistrer de l’art. 38 LIMF et à l’obligation de déclarer de l’art. 39 LIMF.
+
+<sup>2</sup> Pour les autres participants, les art. 36 et 37 de la présente ordonnance s’appliquent par analogie.
+
+###### Art. 58e Admission et exclusion des participants (art. 73c, al. 4 et 5, LIMF)
+
+<sup>1</sup> Le système de négociation fondé sur la TRD fixe dans le règlement visé à l’art. 73*c*, al. 5, LIMF s’il admet des participants privés et, si oui, lesquels.
+
+<sup>2</sup> L’accès non discriminatoire visé à l’art. 18 LIMF ne doit pas être impérativement accordé aux participants privés.
+
+###### Art. 58f Admission de valeurs mobilières fondées sur la TRD et d’autres valeurs patrimoniales (art. 73d LIMF)
+
+<sup>1</sup> Le système de négociation fondé sur la TRD fixe dans le règlement visé à l’art. 73*d* LIMF les valeurs mobilières fondées sur la TRD et les autres valeurs patrimoniales admises aux services qu’il propose. Il peut désigner dans le règlement chacune des valeurs mobilières fondées sur la TRD et valeurs patrimoniales admises ou les définir selon leur genre et leur fonction.
+
+<sup>2</sup> Si le système de négociation fondé sur la TRD admet des dérivés conçus comme des valeurs mobilières fondées sur la TRD, seuls des produits sans composante de valeur temporelle ou de levier peuvent être admis à la négociation.
+
+<sup>3</sup> Les valeurs mobilières fondées sur la TRD et les autres valeurs patrimoniales qui pourraient compliquer notablement la mise en œuvre des exigences de la loi du 10 octobre 1997 sur le blanchiment d’argent[^24] ou porter atteinte à la stabilité et à l’intégrité du système financier ne doivent pas être admises. La FINMA peut préciser quelles sont ces valeurs mobilières fondées sur la TRD et ces valeurs patrimoniales.
+
+<sup>4</sup> Le système de négociation fondé sur la TRD prévoit dans son règlement des procédures de retrait de l’admission des valeurs mobilières fondées sur la TRD et d’autres valeurs patrimoniales.
+
+<sup>5</sup> Les exigences de l’art. 34 sont applicables par analogie.
+
+###### Art. 58g Exigences minimales pour l’admission de valeurs mobilières fondées sur la TRD et vérification régulière (art. 73d, al. 3, LIMF)
+
+<sup>1</sup> Le système de négociation fondé sur la TRD peut admettre des valeurs mobilières fondées sur la TRD si le registre électronique distribué répond au moins aux exigences de l’art. 973*d*, al. 2, CO[^25].
+
+<sup>2</sup> S’il n’exploite pas lui-même le registre électronique distribué, le système de négociation fondé sur la TRD concerné vérifie que celui-ci respecte les exigences de l’al. 1 avant l’admission des valeurs mobilières fondées sur la TRD correspondantes; il effectue ensuite cette vérification régulièrement, mais au moins une fois par an.
+
+<sup>3</sup> Il informe ses participants des vérifications effectuées et de leurs résultats.
+
+###### Art. 58h Déclarations concernant les transactions (art. 73d LIMF)
+
+<sup>1</sup> Le système de négociation fondé sur la TRD surveille toutes les transactions sur les valeurs mobilières admises qui ont été effectuées sur ses systèmes. Il déclare gratuitement ces transactions à tous les systèmes de négociation autorisés fondés sur la TRD.
+
+<sup>2</sup> Si les valeurs mobilières fondées sur la TRD admises auprès d’un système de négociation fondé sur la TRD se réfèrent à des valeurs mobilières admises également à la négociation sur une plate-forme de négociation suisse, le système de négociation fondé sur la TRD déclare gratuitement toutes les transactions sur ces valeurs mobilières fondées sur la TRD à la plate-forme de négociation concernée.
+
+<sup>3</sup> Les plates-formes de négociation et les systèmes de négociation fondés sur la TRD utilisent ces données exclusivement pour l’accomplissement de leurs tâches dans le domaine de la surveillance de la négociation.
+
+<sup>4</sup> La FINMA peut régler les détails de ces déclarations.
+
+###### Art. 58i Obligations d’informer (art. 73e, al. 1, LIMF)
+
+<sup>1</sup> Les systèmes de négociation fondés sur la TRD ouverts à des participants privés mettent le cas échéant à la disposition de ceux-ci le prospectus ou la feuille d’information de base pour toute valeur mobilière fondée sur la TRD qu’ils admettent.
+
+<sup>2</sup>
+
+Ils informent ces participants des aspects ci-après du registre électronique distribué des valeurs mobilières fondées sur la TRD concernées:
+
+- a. sa gouvernance, et
+- b. ses risques techniques, notamment les risques de perte.
+
+<sup>3</sup> Ils publient en outre immédiatement des informations concernant les transactions sur d’autres valeurs patrimoniales effectuées sur le système de négociation fondé sur la TRD, notamment le prix, le volume et le moment des transactions.
+
+###### Art. 58j Autres exigences concernant les services dans le domaine de la conservation centralisée, de la compensation et du règlement (art. 73e, al. 2, LIMF)
+
+<sup>1</sup> Sauf disposition contraire de la présente section, les exigences concernant les dépositaires centraux fixées aux art. 62 à 73 LIMF et aux art. 52 à 58 de la présente ordonnance s’appliquent par analogie aux systèmes de négociation fondés sur la TRD qui fournissent des services visés à l’art. 73*a*, al. 1, let. b ou c, LIMF.
+
+<sup>2</sup> La ségrégation visée à l’art. 69 LIMF peut être opérée dans le registre électronique distribué dans lequel sont inscrites les valeurs mobilières fondées sur la TRD ou dans les systèmes du système de négociation fondé sur la TRD.
+
+<sup>3</sup> Un système de négociation fondé sur la TRD peut permettre de régler des paiements d’une autre manière que celle qui est définie à l’art. 65, al. 1, LIMF s’il fait appel à cet effet à un établissement surveillé par la FINMA.
+
+<sup>4</sup> Pour un système de négociation fondé sur la TRD, les cryptoactifs sont également réputés liquidités en devises selon l’art. 67, al. 1, LIMF pour autant que l’obligation de paiement doive être exécutée dans la même monnaie virtuelle.
+
+<sup>5</sup> En dérogation à l’art. 52, le système de négociation fondé sur la TRD n’a pas l’obligation d’instituer un comité d’utilisateurs.
+
+### Section 3 Règles particulières pour les petits systèmes de négociation fondés sur la TRD
+
+###### Art. 58k Petits systèmes de négociation fondés sur la TRD (art. 73f LIMF)
+
+<sup>1</sup>
+
+Un système de négociation fondé sur la TRD est considéré comme petit s’il n’atteint pas les seuils suivants en ce qui concerne les valeurs mobilières fondées sur la TRD:
+
+- a. volume de négociation: 250 millions de francs par an;
+- b. volume de conservation: 100 millions de francs, et
+- c. volume de règlement: 250 millions de francs par an.
+
+<sup>2</sup> Le système de négociation fondé sur la TRD doit annoncer dans les dix jours à la FINMA l’atteinte ou le dépassement de l’un des seuils mentionnés à l’al. 1. Il doit lui présenter dans les 90 jours une demande d’autorisation modifiée conformément aux dispositions de la LIMF.
+
+<sup>3</sup> Un système de négociation fondé sur la TRD n’est plus considéré comme petit 90 jours après la date de l’atteinte ou du dépassement de l’un des seuils. Il peut cependant continuer à bénéficier des allégements prévus pour les petits systèmes de négociation fondés sur la TRD jusqu’à ce que la FINMA rende sa décision relative à la demande d’autorisation.
+
+<sup>4</sup> Si le but de protection de la LIMF l’exige, la FINMA peut interdire au système de négociation fondé sur la TRD d’accepter d’autres participants jusqu’à ce qu’elle ait rendu sa décision relative à la demande d’autorisation.
+
+###### Art. 58l Allégements pour les petits systèmes de négociation fondés sur la TRD (art. 73f LIMF)
+
+<sup>1</sup>
+
+En dérogation à la LIMF et à la présente ordonnance, les allégements suivants s’appliquent aux petits systèmes de négociation fondés sur la TRD:
+
+- a. en dérogation à l’art. 8, al. 2, 2<sup>e</sup> phrase, LIMF, et à l’art. 8, al. 2, 2<sup>e</sup> phrase, de la présente ordonnance, il est suffisant que la majorité des membres des organes responsables de la haute direction, de la surveillance et du contrôle ne fassent pas partie de l’organe responsable de la direction;
+- b. lorsque la fourniture de services auxiliaires non soumis à autorisation ou à approbation en vertu des lois sur les marchés financiers augmente les risques d’un système de négociation fondé sur la TRD, la FINMA ne peut exiger que la mise en place de mesures organisationnelles (art. 10, al. 3, LIMF). Si le système de négociation fondé sur la TRD exploite également un système organisé de négociation (art. 43 LIMF), la FINMA peut aussi exiger des fonds propres supplémentaires et des liquidités suffisantes;
+- c. les exigences relatives à la continuité des activités peuvent aussi être remplies par la reprise de l’exploitation du système de négociation fondé sur la TRD par un autre titulaire d’autorisation en cas de perturbation (art. 13, al. 1, LIMF). La stratégie et l’analyse d’impact sur l’activité visées à l’art. 14 de la présente ordonnance peuvent prévoir que l’exploitation du système de négociation fondé sur la TRD est déléguée à un tiers;
+- d. les tâches de régulation déléguées au système de négociation fondé sur la TRD peuvent aussi être assumées par des organes non indépendants (art. 27, al. 2, LIMF);
+- e. une instance de recours indépendante n’est pas requise (art. 37 LIMF);
+- f. une révision interne n’est pas requise (art. 8, al. 1, let. c, de la présente ordonnance).
+
+<sup>2</sup>
+
+En outre, en dérogation à la LIMF, les allégements suivants s’appliquent aux petits systèmes de négociation qui fournissent des services visés à l’art. 73*a*, al. 1, let. b ou c, LIMF:
+
+- a. les exigences en matière de fonds propres ne sont pas applicables (art. 66 LIMF);
+- b. les exigences en matière de liquidités ne sont pas applicables (art. 67 LIMF).
+
+###### Art. 58m Obligation d’information des petits systèmes de négociation fondés sur la TRD (art. 73f LIMF)
+
+Avant l’établissement d’une relation d’affaires, les petits systèmes de négociation fondés sur la TRD informent leurs clients, en la forme écrite ou sous toute autre forme permettant d’en établir la preuve par un texte, des allégements spécifiques dont ils bénéficient.
+
+###### Art. 58n Capital minimal des petits systèmes de négociation fondés sur la TRD (art. 73f LIMF)
+
+Pour les petits systèmes de négociation fondés sur la TRD, le capital minimal est de:
+
+- a. 500 000 francs s’ils ne fournissent pas de services visés à l’art. 73*a*, al. 1, let. b ou c, LIMF;
+- b. 5 % des valeurs mobilières fondées sur la TRD qu’ils conservent, mais au moins 500 000 francs s’ils fournissent des services visés à l’art. 73*a*, al. 1, let. b ou c, LIMF.
+
+###### Art. 58o Interdiction de l’octroi de crédits (art. 73f LIMF)
+
+Les petits systèmes de négociation fondés sur la TRD ne sont pas autorisés à octroyer des crédits.
 
 ## Chapitre 5 Référentiel central
 
@@ -1045,7 +1211,7 @@ L’obligation de compenser les opérations sur dérivés par l’intermédiaire
   - 2. entre d’autres contreparties financières qui ne sont pas petites;
 - c. au terme d’un délai de dix-huit mois pour toutes les autres opérations sur dérivés nouvellement conclues.
 
-###### Art. 86 Opérations non concernées (art. 94, al. 4, et 97, al. 2, LIMF)[^13]
+###### Art. 86 Opérations non concernées (art. 94, al. 4, et 97, al. 2, LIMF)[^26]
 
 <sup>1</sup> Les opérations réalisées avec des contreparties désormais soumises à l’obligation de compenser en vertu des art. 98, al. 2, ou 99, al. 2, LIMF ne doivent pas nécessairement être compensées par l’intermédiaire d’une contrepartie centrale, pour autant qu’elles aient été conclues avant le début de l’obligation de compenser.
 
@@ -1062,7 +1228,7 @@ Les opérations sur dérivés auxquelles participe un émetteur d’obligations 
   - 1. la contrepartie est la partie défaillante ou concernée, ou
   - 2. la contrepartie renonce à l’égalité de rang;
 - d. les autres opérations sur dérivés qui ont été conclues dans le cadre de l’ensemble de compensation (*netting set*) ont un lien avec le panier de couverture;
-- e. le taux de garantie du panier de couverture s’établit au moins à 102 %.[^14]
+- e. le taux de garantie du panier de couverture s’établit au moins à 102 %.[^27]
 
 ###### Art. 87 Opérations sur dérivés destinées à réduire les risques (art. 98, al. 3, LIMF)
 
@@ -1070,7 +1236,7 @@ Les opérations sur dérivés destinées à réduire les risques sont directemen
 
 - a. servent à couvrir des risques de dépréciation de la valeur des actifs ou des passifs dont dispose raisonnablement la contrepartie non financière ou son groupe en fonction de son activité commerciale;
 - b. servent à couvrir des risques découlant des incidences indirectes de fluctuations des taux d’intérêt, des taux d’inflation, du cours des devises ou des risques de crédit sur la valeur des actifs et des passifs;
-- c. sont considérées comme des opérations de couverture selon un référentiel comptable reconnu au sens de l’ordonnance du 21 novembre 2012 sur les normes comptables reconnues[^15], ou
+- c. sont considérées comme des opérations de couverture selon un référentiel comptable reconnu au sens de l’ordonnance du 21 novembre 2012 sur les normes comptables reconnues[^28], ou
 - d. sont réalisées selon des normes internationales reconnues à titre d’opérations de couverture forfaitaires dans le cadre d’une gestion de risques commerciaux (couverture de portefeuille ou *macro-hedging*) ou d’une couverture de substitution (*proxy hedging*).
 
 ###### Art. 88 Seuils (art. 100 LIMF)
@@ -1212,7 +1378,7 @@ Si une évaluation est admise par référence à un modèle, ce modèle doit:
 - d. être validé et surveillé en toute indépendance dans le cadre des processus internes de gestion des risques;
 - e. être dûment documenté et approuvé et vérifié au moins une fois par an par l’organe de direction, par la direction ou par un comité des risques délégué à cette fin par celle-ci.
 
-###### Art. 100[^16] Obligation d’échanger des garanties (art. 110 LIMF)
+###### Art. 100[^29] Obligation d’échanger des garanties (art. 110 LIMF)
 
 <sup>1</sup>
 
@@ -1225,7 +1391,7 @@ Lorsque les contreparties doivent échanger des garanties, l’échange s’effe
 
 <sup>3</sup> L’obligation énoncée à l’al. 2 s’applique pendant toute l’année civile suivante.
 
-###### Art. 100a[^17] Exceptions à l’obligation d’échanger des garanties (art. 110 LIMF)
+###### Art. 100a[^30] Exceptions à l’obligation d’échanger des garanties (art. 110 LIMF)
 
 <sup>1</sup>
 
@@ -1243,7 +1409,7 @@ Si l’une des contreparties d’une opération sur dérivés est un émetteur d
 - a. que l’on renonce à un échange de marges initiales, ou
 - b. que l’émetteur d’obligations garanties ou l’entité qui détient la propriété juridique d’un panier de couverture ne fournissent pas de marges variables et que la contrepartie verse ces dernières en espèces.
 
-###### Art. 100b[^18] Réduction des marges initiales (art. 110 LIMF)
+###### Art. 100b[^31] Réduction des marges initiales (art. 110 LIMF)
 
 <sup>1</sup> Les contreparties peuvent réduire les marges initiales de 50 millions de francs au maximum.
 
@@ -1251,7 +1417,7 @@ Si l’une des contreparties d’une opération sur dérivés est un émetteur d
 
 <sup>3</sup> Lorsqu’il s’agit d’une opération intragroupe, la marge initiale peut être réduite de 10 millions de francs au maximum.
 
-###### Art. 101[^19] Moment du calcul et de la fourniture de la marge initiale (art. 110 LIMF)
+###### Art. 101[^32] Moment du calcul et de la fourniture de la marge initiale (art. 110 LIMF)
 
 <sup>1</sup> La marge initiale doit être calculée pour la première fois pendant le jour ouvrable qui suit l’exécution de l’opération sur dérivés. Elle doit être recalculée régulièrement, mais au moins tous les dix jours ouvrables.
 
@@ -1259,7 +1425,7 @@ Si l’une des contreparties d’une opération sur dérivés est un émetteur d
 
 <sup>3</sup> La marge initiale doit être fournie le jour du calcul selon l’al. 1. Les délais usuels en matière de négociation s’appliquent au règlement.
 
-###### Art. 101a[^20] Moment du calcul et de la fourniture de la marge variable (art. 110 LIMF)
+###### Art. 101a[^33] Moment du calcul et de la fourniture de la marge variable (art. 110 LIMF)
 
 <sup>1</sup> Les marges variables doivent être recalculées au moins chaque jour ouvrable.
 
@@ -1280,7 +1446,7 @@ En dérogation à l’al. 3, la fourniture des marges variables est admise au pl
   - 1. le laps de temps entre la dernière fourniture de marges variables et la défaillance éventuelle de la contrepartie, plus les jours s’étendant du jour du calcul à celui de la fourniture de la marge variable, et
   - 2. le laps de temps qui est estimé nécessaire pour remplacer les opérations sur dérivés de gré à gré qui sont concernées ou pour couvrir les risques en découlant.
 
-###### Art. 102[^21] Gestion de la marge initiale (art. 110 LIMF)
+###### Art. 102[^34] Gestion de la marge initiale (art. 110 LIMF)
 
 <sup>1</sup> La marge initiale ne doit donner lieu à aucune compensation réciproque.
 
@@ -1322,9 +1488,9 @@ Si une opération entre dans plus d’une des catégories de dérivés énoncée
 
 <sup>4</sup> La marge initiale pour un ensemble de compensation est calculée conformément à l’annexe 3.
 
-<sup>5</sup> Les contreparties financières qui recourent à une approche des modèles relative aux risques de marché approuvée par la FINMA au sens de l’art. 88 OFR[^22] pour calculer les positions pondérées en fonction du risque ou à un modèle de marché approuvé par la FINMA selon les art. 50*a* à 50*d* de l’ordonnance du 9 novembre 2005 sur la surveillance[^23] pour déterminer la solvabilité dans le cadre du test suisse de solvabilité (Swiss Solvency Test, SST) peuvent procéder au calcul de la marge initiale sur cette base jusqu’à ce qu’un modèle standard harmonisé au niveau international et reconnu dans l’ensemble de la branche se soit établi. La FINMA règle les critères techniques auxquels doivent répondre cette approche ou le modèle du marché.
+<sup>5</sup> Les contreparties financières qui recourent à une approche des modèles relative aux risques de marché approuvée par la FINMA au sens de l’art. 88 OFR[^35] pour calculer les positions pondérées en fonction du risque ou à un modèle de marché approuvé par la FINMA selon les art. 50*a* à 50*d* de l’ordonnance du 9 novembre 2005 sur la surveillance[^36] pour déterminer la solvabilité dans le cadre du test suisse de solvabilité (Swiss Solvency Test, SST) peuvent procéder au calcul de la marge initiale sur cette base jusqu’à ce qu’un modèle standard harmonisé au niveau international et reconnu dans l’ensemble de la branche se soit établi. La FINMA règle les critères techniques auxquels doivent répondre cette approche ou le modèle du marché.
 
-<sup>6</sup> ...[^24]
+<sup>6</sup> ...[^37]
 
 ###### Art. 104 Garanties autorisées pour les marges initiale et variable (art. 110 LIMF)
 
@@ -1336,11 +1502,11 @@ Les garanties autorisées sont:
 - b. les obligations de haute qualité émises par un gouvernement central, une banque centrale, une collectivité de droit public habilitée à percevoir des impôts, la BRI, le FMI, le MES et les banques multilatérales de développement;
 - c. les obligations de haute qualité émises par des entreprises;
 - d. les lettres de gage de haute qualité et les obligations garanties;
-- e. les actions d’un indice principal au sens de l’art. 4, let. b, OFR[^25], y compris les emprunts convertibles;
+- e. les actions d’un indice principal au sens de l’art. 4, let. b, OFR[^38], y compris les emprunts convertibles;
 - f. l’or;
 - g. les fonds en instruments du marché monétaire;
-- h.[^26]
-  les parts de fonds en valeurs mobilières au sens de l’art. 53 de la loi du 23 juin 2006 sur les placements collectifs[^27] si:
+- h.[^39]
+  les parts de fonds en valeurs mobilières au sens de l’art. 53 de la loi du 23 juin 2006 sur les placements collectifs[^40] si:
   - 1. les parts sont évaluées quotidiennement, et
   - 2. les fonds en valeurs mobilières investissent exclusivement dans des actifs au sens des let. a à g, ou des dérivés qui couvrent de tels actifs.
 
@@ -1359,7 +1525,7 @@ Les garanties autorisées sont:
 Il y a lieu de procéder à une décote supplémentaire de 8 % lorsque:
 
 - a. la monnaie de la marge initiale fournie diffère de celle qui a été convenue pour le paiement de l’indemnité de résiliation;
-- b. la monnaie de la marge variable fournie autrement qu’en espèces diffère de celles qui ont été convenues pour la marge variable dans le contrat dérivé, l’accord-cadre de compensation ou l’annexe de garantie.[^28]
+- b. la monnaie de la marge variable fournie autrement qu’en espèces diffère de celles qui ont été convenues pour la marge variable dans le contrat dérivé, l’accord-cadre de compensation ou l’annexe de garantie.[^41]
 
 <sup>3</sup> Les contreparties sont autorisées à déterminer les décotes à partir de leurs propres estimations de la volatilité des prix du marché et des cours de change, à condition de répondre aux normes quantitatives et qualitatives minimales décrites à l’annexe 5.
 
@@ -1373,7 +1539,7 @@ Elles prennent des mesures pour:
 
 ###### Art. 106 Opérations transfrontalières (art. 94, al. 2, et 107, LIMF)
 
-<sup>1</sup> L’obligation d’échanger des garanties dans les opérations transfrontalières existe aussi, sous réserve des al. 2, 2<sup>bis</sup> et 2<sup>ter</sup>, lorsque la contrepartie étrangère de la contrepartie suisse soumise à l’obligation d’échanger serait soumise à l’obligation d’échanger si elle avait son siège en Suisse.[^29]
+<sup>1</sup> L’obligation d’échanger des garanties dans les opérations transfrontalières existe aussi, sous réserve des al. 2, 2<sup>bis</sup> et 2<sup>ter</sup>, lorsque la contrepartie étrangère de la contrepartie suisse soumise à l’obligation d’échanger serait soumise à l’obligation d’échanger si elle avait son siège en Suisse.[^42]
 
 <sup>2</sup>
 
@@ -1387,14 +1553,14 @@ Aucun échange de garanties n’est nécessaire pour autant que la contrepartie 
 La contrepartie suisse peut renoncer à fournir des marges initiales et variables à la contrepartie étrangère lorsqu’un examen juridique indépendant a conclu que:
 
 - a. les accords de compensation ou de garantie ne peuvent pas être exécutés avec certitude à tout moment vis-à-vis de la contrepartie étrangère, ou que
-- b. les conventions de séparation des garanties ne correspondent pas aux normes reconnues au niveau international.[^30]
+- b. les conventions de séparation des garanties ne correspondent pas aux normes reconnues au niveau international.[^43]
 
 <sup>2ter</sup>
 
 Elle peut renoncer à exiger des marges initiales et variables de la contrepartie étrangère lorsque les conditions énoncées à l’al. 2<sup>bis</sup>, let. a ou b, et les conditions suivantes sont réunies:
 
 - a. un examen juridique indépendant a conclu que la réception de marges initiales ou variables de la contrepartie étrangère conformément aux dispositions de la LIMF ou à celles de la présente ordonnance serait impossible;
-- b. les transactions non garanties qui sont conclues et en cours après l’entrée en vigueur de l’obligation d’exiger des marges initiales et variables représentent moins de 2,5 % de toutes les opérations sur dérivés de gré à gré, les opérations intragroupe ne devant pas être prises en compte dans le calcul.[^31]
+- b. les transactions non garanties qui sont conclues et en cours après l’entrée en vigueur de l’obligation d’exiger des marges initiales et variables représentent moins de 2,5 % de toutes les opérations sur dérivés de gré à gré, les opérations intragroupe ne devant pas être prises en compte dans le calcul.[^44]
 
 <sup>3</sup> Les autres obligations en matière de réduction des risques qui exigeraient la participation de la contrepartie peuvent être respectées unilatéralement pour autant que cela soit conforme aux normes internationales reconnues de réduction des risques.
 
@@ -1444,7 +1610,7 @@ L’art. 91 est applicable aux opérations intragroupe.
 
 <sup>1</sup>
 
-Les contreparties financières et non financières règlent en la forme écrite ou sous toute autre forme permettant d’en établir la preuve par un texte, les processus par lesquels elles assurent la mise en œuvre des obligations:[^32]
+Les contreparties financières et non financières règlent en la forme écrite ou sous toute autre forme permettant d’en établir la preuve par un texte, les processus par lesquels elles assurent la mise en œuvre des obligations:[^45]
 
 - a. de compenser par l’intermédiaire d’une contrepartie centrale (art. 97 LIMF);
 - b. de fixer des seuils (art. 100 LIMF);
@@ -1452,7 +1618,7 @@ Les contreparties financières et non financières règlent en la forme écrite 
 - d. de réduire les risques (art. 107 LIMF);
 - e. de négocier sur des plates-formes ou des systèmes organisés de négociation (art. 112 LIMF).
 
-<sup>2</sup> Les contreparties non financières qui ne veulent pas négocier des dérivés peuvent consigner cette décision en la forme écrite ou sous toute autre forme permettant d’en établir la preuve par un texte. Elles sont dès lors exemptées de l’obligation énoncée à l’al. 1.[^33]
+<sup>2</sup> Les contreparties non financières qui ne veulent pas négocier des dérivés peuvent consigner cette décision en la forme écrite ou sous toute autre forme permettant d’en établir la preuve par un texte. Elles sont dès lors exemptées de l’obligation énoncée à l’al. 1.[^46]
 
 <sup>3</sup> Les contreparties financières qui sont chargées par d’autres contreparties financières ou non financières de mettre en œuvre leurs obligations règlent les processus correspondants au sens de l’al. 1 par analogie.
 
@@ -1462,7 +1628,7 @@ Les contreparties financières et non financières règlent en la forme écrite 
 
 <sup>2</sup> Il prend en compte, ce faisant, l’examen des principes de l’audit axé sur les risques et le caractère significatif.
 
-<sup>3</sup> L’organe de révision visé à l’art. 727 du code des obligations (CO)[^34] consigne le résultat de l’audit dans son rapport détaillé au conseil d’administration selon l’art. 728*b*, al. 1, CO.
+<sup>3</sup> L’organe de révision visé à l’art. 727 du code des obligations (CO)[^47] consigne le résultat de l’audit dans son rapport détaillé au conseil d’administration selon l’art. 728*b*, al. 1, CO.
 
 <sup>4</sup> L’organe de révision visé à l’art. 727*a* CO informe l’organe responsable de l’entreprise auditée du résultat de l’audit.
 
@@ -1615,13 +1781,13 @@ L’annonce de rachat selon l’art. 123, al. 1, let. g, et 2, let. c, doit comp
 
 ###### Art. 126 Stabilisation du cours après un placement public de valeurs mobilières (art. 142, al. 2, et 143, al. 2, LIMF)
 
-Les opérations sur valeurs mobilières visant à stabiliser le cours d’une valeur mobilière dont la négociation est autorisée auprès d’une bourse suisse et soumises aux art. 142, al. 1, let. a, et 143, al. 1, LIMF sont autorisées:
+Les opérations sur valeurs mobilières qui visent à stabiliser le cours d’une valeur mobilière dont la négociation est autorisée auprès d’une plate-forme de négociation suisse ou d’un système de négociation suisse fondé sur la TRD et qui sont soumises aux art. 142, al. 1, let. a, et 143, al. 1, LIMF sont autorisées:[^48]
 
 - a. si elles sont effectuées dans un délai de 30 jours après le placement public de la valeur mobilière à stabiliser;
 - b. si elles sont effectuées au maximum au prix d’émission ou, en cas de négociation assortie de droits de souscription ou de conversion, au maximum au prix du marché;
 - c. si la durée maximale pendant laquelle elles peuvent être effectuées ainsi que les noms des négociants responsables de leur exécution sont publiés avant le lancement de la négociation de la valeur mobilière à stabiliser;
-- d. si elles sont annoncées à la bourse au plus tard le cinquième jour de bourse suivant leur exécution et publiées par l’émetteur au plus tard le cinquième jour de bourse suivant l’échéance du délai indiqué à la let. a, et
-- e. si l’émetteur informe le public au plus tard le cinquième jour de bourse après l’exercice d’une option de surallocation du moment de l’exercice ainsi que du nombre et du type de valeurs mobilières concernées.
+- d.[^49] si elles sont annoncées à la plate-forme de négociation ou au système de négociation fondé sur la TRD au plus tard le cinquième jour de négociation suivant leur exécution et publiées par l’émetteur au plus tard le cinquième jour de négociation suivant l’échéance du délai indiqué à la let. a, et
+- e.[^50] si l’émetteur informe le public au plus tard le cinquième jour de négociation après l’exercice d’une option de surallocation du moment de l’exercice ainsi que du nombre et du type de valeurs mobilières concernées.
 
 ###### Art. 127 Autres opérations sur valeurs mobilières autorisées (art. 142, al. 2, et 143, al. 2, LIMF)
 
@@ -1635,7 +1801,7 @@ Les opérations sur valeurs mobilières ci-après sont autorisées même si elle
   - 1. la Confédération, les cantons ou les communes,
   - 2. la BNS,
   - 3. la BRI, et
-  - 4. des banques multilatérales de développement selon l’art. 63, al. 2, let. c, OFR[^35].
+  - 4. des banques multilatérales de développement selon l’art. 63, al. 2, let. c, OFR[^51].
 
 <sup>2</sup>
 
@@ -1661,13 +1827,13 @@ La communication à une personne d’une information d’initiés n’est pas so
 
 # Titre 4 Dispositions transitoires et finales
 
-###### Art. 129[^36] Infrastructures des marchés financiers
+###### Art. 129[^52] Infrastructures des marchés financiers
 
-<sup>1</sup> Les obligations énoncées aux art. 27, 28, al. 2 à 4, 30, al. 2 et 3, 31, 40, 2<sup>e</sup> phrase, et 41 à 43 doivent être remplies au plus tard à compter du 1<sup>er</sup> janvier 2018.[^37]
+<sup>1</sup> Les obligations énoncées aux art. 27, 28, al. 2 à 4, 30, al. 2 et 3, 31, 40, 2<sup>e</sup> phrase, et 41 à 43 doivent être remplies au plus tard à compter du 1<sup>er</sup> janvier 2018.[^53]
 
-<sup>1bis</sup> Les obligations d’enregistrer et de déclarer énoncées aux art. 36, al. 2, et 37, al. 1, let. d, et 2, doivent être remplies au plus tard à compter du 1<sup>er</sup> octobre 2018. Les faits survenus entre le 1<sup>er</sup> janvier et le 30 septembre 2018 et entraînant ces obligations doivent faire l’objet d’un enregistrement et d’une déclaration rétroactifs au plus tard le 31 décembre 2018.[^38]
+<sup>1bis</sup> Les obligations d’enregistrer et de déclarer énoncées aux art. 36, al. 2, et 37, al. 1, let. d, et 2, doivent être remplies au plus tard à compter du 1<sup>er</sup> octobre 2018. Les faits survenus entre le 1<sup>er</sup> janvier et le 30 septembre 2018 et entraînant ces obligations doivent faire l’objet d’un enregistrement et d’une déclaration rétroactifs au plus tard le 31 décembre 2018.[^54]
 
-<sup>1ter</sup> Les succursales étrangères de négociants suisses en valeurs mobilières et les participants étrangers à une plate-forme de négociation doivent remplir les obligations énoncées aux art. 36, al. 2, et 37, al. 1, let. d, et 2, au plus tard à compter du 1<sup>er</sup> janvier 2019.[^39]
+<sup>1ter</sup> Les succursales étrangères de négociants suisses en valeurs mobilières et les participants étrangers à une plate-forme de négociation doivent remplir les obligations énoncées aux art. 36, al. 2, et 37, al. 1, let. d, et 2, au plus tard à compter du 1<sup>er</sup> janvier 2019.[^55]
 
 <sup>2</sup> Jusqu’au 31 décembre 2017, la dérogation à l’obligation de déclarer prévue à l’art. 37, al. 4, peut être obtenue sans convention selon l’art. 32, al. 3, LIMF ni échange d’informations entre la FINMA et l’autorité de surveillance étrangère compétente.
 
@@ -1679,7 +1845,7 @@ L’obligation de déclarer à un référentiel central au sens de l’art. 104 
 
 - a. après six mois à compter de la première autorisation ou reconnaissance d’un référentiel central par la FINMA: pour les opérations sur dérivés en cours à ce moment-là, lorsque la personne tenue à l’obligation de déclarer n’est ni une petite contrepartie financière, ni une contrepartie centrale;
 - b. après neuf mois à compter de la première autorisation ou reconnaissance d’un référentiel central par la FINMA: pour les opérations sur dérivés en cours à ce moment-là, lorsque la personne tenue à l’obligation de déclarer est une petite contrepartie financière ou une contrepartie non financière qui n’est pas petite;
-- c. le 1<sup>er</sup> janvier 2024: pour les opérations sur dérivés en cours à ce moment-là, dans tous les autres cas.[^40]
+- c. le 1<sup>er</sup> janvier 2024: pour les opérations sur dérivés en cours à ce moment-là, dans tous les autres cas.[^56]
 
 <sup>2</sup> Les délais énoncés à l’al. 1 sont prolongés de six mois pour la déclaration d’opérations sur dérivés négociées sur des plates-formes de négociation ou par l’intermédiaire des exploitants d’un système organisé de négociation.
 
@@ -1696,7 +1862,7 @@ L’obligation de déclarer à un référentiel central au sens de l’art. 104 
 
 <sup>2</sup> À compter de l’entrée en vigueur de la présente ordonnance, l’obligation d’évaluer les opérations sur dérivés en cours énoncée à l’art. 109 LIMF est applicable après douze mois pour les opérations sur dérivés en cours à ce moment-là.
 
-<sup>3</sup> L’obligation d’échanger des garanties énoncée à l’art. 110 LIMF s’applique uniquement aux opérations sur dérivés conclues après la naissance des obligations au sens des al. 4 à 5<sup>bis</sup>.[^41]
+<sup>3</sup> L’obligation d’échanger des garanties énoncée à l’art. 110 LIMF s’applique uniquement aux opérations sur dérivés conclues après la naissance des obligations au sens des al. 4 à 5<sup>bis</sup>.[^57]
 
 <sup>4</sup>
 
@@ -1713,10 +1879,10 @@ L’obligation d’échanger la marge initiale s’applique aux contreparties do
 - b. est supérieure à 2250 milliards de francs pour les mois de mars, avril et mai 2017, à partir du 1<sup>er</sup> septembre 2017;
 - c. est supérieure à 1500 milliards de francs pour les mois de mars, avril et mai 2018, à partir du 1<sup>er</sup> septembre 2018;
 - d. est supérieure à 750 milliards de francs pour les mois de mars, avril et mai 2019, à partir du 1<sup>er</sup> septembre 2019;
-- d<sup>bis</sup>.[^42] est supérieure à 50 milliards de francs pour les mois de mars, avril et mai 2020, à partir du 1<sup>er</sup> septembre 2020;
-- e.[^43] est supérieure à 8 milliards de francs pour les mois de mars, avril et mai 2021, à partir du 1<sup>er</sup> septembre 2021.[^44]
+- d<sup>bis</sup>.[^58] est supérieure à 50 milliards de francs pour les mois de mars, avril et mai 2020, à partir du 1<sup>er</sup> septembre 2020;
+- e.[^59] est supérieure à 8 milliards de francs pour les mois de mars, avril et mai 2021, à partir du 1<sup>er</sup> septembre 2021.[^60]
 
-<sup>5bis</sup> L’obligation d’échanger des garanties s’applique à partir du 4 janvier 2020 pour les opérations sur dérivés de gré à gré qui ne sont pas compensées par une contrepartie centrale et qui correspondent à des options sur actions, à des options sur indices ou à d’autres dérivés sur actions similaires, tels les dérivés sur paniers d’actions.[^45]
+<sup>5bis</sup> L’obligation d’échanger des garanties s’applique à partir du 1<sup>er</sup> janvier 2024 pour les opérations sur dérivés de gré à gré qui ne sont pas compensées par une contrepartie centrale et qui correspondent à des options sur actions, à des options sur indices ou à d’autres dérivés sur actions similaires, tels les dérivés sur paniers d’actions.[^61]
 
 <sup>6</sup> La FINMA peut prolonger les délais fixés dans le présent article pour tenir compte des normes internationales reconnues et du développement du droit étranger.
 
@@ -1724,9 +1890,9 @@ L’obligation d’échanger la marge initiale s’applique aux contreparties do
 
 L’obligation de faire effectuer un audit par l’organe de révision au sens de l’art. 114 s’applique douze mois après l’entrée en vigueur de la présente ordonnance.
 
-###### Art. 133[^46] Institutions de prévoyance et fondations de placement
+###### Art. 133[^62] Institutions de prévoyance et fondations de placement
 
-<sup>1</sup> En ce qui concerne les institutions de prévoyance et les fondations de placement au sens des art. 48 à 60*a* de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité[^47], l’obligation de compenser énoncée à l’art. 97 LIMF n’est pas applicable, jusqu’au 30 septembre 2021, aux opérations sur dérivés qu’elles concluent, au sens de l’art. 87, en vue de réduire les risques.[^48]
+<sup>1</sup> En ce qui concerne les institutions de prévoyance et les fondations de placement au sens des art. 48 à 60*a* de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité[^63], l’obligation de compenser énoncée à l’art. 97 LIMF n’est pas applicable, jusqu’au 30 septembre 2021, aux opérations sur dérivés qu’elles concluent, au sens de l’art. 87, en vue de réduire les risques.[^64]
 
 <sup>2</sup> Le Département fédéral de l’intérieur peut prolonger le délai fixé à l’al. 1 pour tenir compte des normes internationales reconnues et de l’évolution du droit étranger.
 
@@ -1746,7 +1912,7 @@ Annexe 1
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-...[^49]
+...[^65]
 
 Annexe 2
 
@@ -1756,9 +1922,9 @@ Annexe 2
 
 Légende de la colonne «validation pour T / P / E»:
 
-T: déclaration d’une transaction unique[^50] O: obligatoirement
+T: déclaration d’une transaction unique[^66] O: obligatoirement
 
-P: déclaration d’une position[^51] R: sous réserve
+P: déclaration d’une position[^67] R: sous réserve
 
 E: déclaration d’une évaluation F: facultatif
 
@@ -1771,7 +1937,7 @@ N: non applicable
 | 2 ID de la contrepartie non tenue de déclarer | Identifiant de la contrepartie non tenue de déclarer | O | O | F | Legal Entity Identifier (LEI) composé de 20 caractères, peut être déjà arrivé à expiration Si le LEI n’est pas disponible: Business Identifier Code (BIC) selon la norme ISO 9362:2014, composé de 11 caractères Si le LEI et le BIC ne sont pas disponibles: identifiant interne composé au maximum de 50 caractères |  |
 | 3 Nom de la contrepartie tenue de déclarer | Raison sociale ou nom de la contrepartie tenue de déclarer | O | O | N | Texte de 100 caractères au maximum |  |
 | 4 Siège de la contrepartie tenue de déclarer | Indications relatives au siège social enregistré, y compris adresse complète, localité et pays de la contrepartie tenue de déclarer | O | O | N | Texte de 500 caractères au maximum |  |
-| 5 Secteur opérationnel de la contrepartie tenue de déclarer | Nature des activités de l’entreprise de la contrepartie tenue de déclarer | O | O | N | Pour les contreparties financières:– A = banques au sens de l’art. 1, al. 1, de la loi du 8 novembre 1934 sur les banques[^52]– B = maisons de titres au sens de l’art. 41 de la loi fédérale du 15 juin 2018 sur les établissements financiers (LEFin)[^53]– C = entreprises d’assurance et de réassurance au sens de l’art. 2, al. 1, let. a, de la loi du 17 décembre 2004 sur la surveillance des assurances[^54]– D = sociétés mères d’un groupe financier ou d’assurance ou d’un conglomérat financier ou d’assurances– E = gestionnaires de fortune collective et directions de fonds au sens des art. 24 et 32 LEFin– F = placements collectifs de capitaux au sens de la loi sur les placements collectifs– G = institutions de prévoyance et fondations de placement au sens des art. 48 ss de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité[^55] Pour les contreparties non financières:– H = pétrole et gaz naturel– I = substances de base (chimie, matières premières)– J = entreprises industrielles (construction, électronique, technique de production, transport, etc.)– K = biens de consommation (denrées alimentaires, appareils ménagers, etc.)– L = santé– M = services aux consommateurs (voyages, médias, etc.)– N = télécommunications– O = services publics (électricité, eau, etc.)– P = technologie (logiciels et matériels) Pour les contreparties centrales:– Q = contrepartie centrale |  |
+| 5 Secteur opérationnel de la contrepartie tenue de déclarer | Nature des activités de l’entreprise de la contrepartie tenue de déclarer | O | O | N | Pour les contreparties financières:– A = banques au sens de l’art. 1, al. 1, de la loi du 8 novembre 1934 sur les banques[^68]– B = maisons de titres au sens de l’art. 41 de la loi fédérale du 15 juin 2018 sur les établissements financiers (LEFin)[^69]– C = entreprises d’assurance et de réassurance au sens de l’art. 2, al. 1, let. a, de la loi du 17 décembre 2004 sur la surveillance des assurances[^70]– D = sociétés mères d’un groupe financier ou d’assurance ou d’un conglomérat financier ou d’assurances– E = gestionnaires de fortune collective et directions de fonds au sens des art. 24 et 32 LEFin– F = placements collectifs de capitaux au sens de la loi sur les placements collectifs– G = institutions de prévoyance et fondations de placement au sens des art. 48 ss de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité[^71] Pour les contreparties non financières:– H = pétrole et gaz naturel– I = substances de base (chimie, matières premières)– J = entreprises industrielles (construction, électronique, technique de production, transport, etc.)– K = biens de consommation (denrées alimentaires, appareils ménagers, etc.)– L = santé– M = services aux consommateurs (voyages, médias, etc.)– N = télécommunications– O = services publics (électricité, eau, etc.)– P = technologie (logiciels et matériels) Pour les contreparties centrales:– Q = contrepartie centrale |  |
 | 6 Statut de la contrepartie tenue de déclarer | Indication précisant si la contrepartie tenue de déclarer agit en tant que contrepartie financière ou non financière et si la contrepartie est considérée comme petite au sens des art. 98 et 99 LIMF | O | O | N | FP = contrepartie financière qui n’est pas considérée comme petite contrepartie financière au sens de l’art. 99 LIMF FM = petite contrepartie financière au sens de l’art. 99 LIMF NP = contrepartie non financière au sens de l’art. 93, al. 3, LIMF, qui n’est pas considérée comme une petite contrepartie non financière au sens de l’art. 98 LIMF NM = contrepartie non financière au sens de l’art. 93, al. 3, LIMF Q = contrepartie centrale |  |
 | 7 ID de l’organe procédant à la déclaration | Identifiant de l’entreprise déclarante | O | O | O | Legal Entity Identifier (LEI) valable composé de 20 caractères |  |
 | 8 ID du membre compensateur de la contrepartie tenue de déclarer | Identifiant du membre compensateur de la contrepartie tenue de déclarer | R | R | N | Legal Entity Identifier (LEI) composé de 20 caractères, peut être déjà arrivé à expiration Si le LEI n’est pas disponible: Business Identifier Code (BIC) selon la norme ISO 9362:2014, composé de 11 caractères | Doit être obligatoirement indiqué si la contrepartie tenue de déclarer n’est pas membre compensateur et s’il s’agit d’une transaction compensée de manière centralisée |
@@ -1886,7 +2052,7 @@ Annexe 4
 
 # Décotes sur les garanties
 
-| Classe de notation selon les annexes 2 à 4 OFR[^56] | Échéance résiduelle | Décote en % sur les garanties en dépôts en numéraire | Décotes en % sur les garanties conformément à l’art. 104, al. 1, let. b | Décotes en % sur les garanties conformément à l’art. 104, al. 1, let. c et d | Décotes en % sur les garanties conformément à l’art. 104, al. 1, let. e et f | Décotes pour les fonds en valeurs mobilières |
+| Classe de notation selon les annexes 2 à 4 OFR[^72] | Échéance résiduelle | Décote en % sur les garanties en dépôts en numéraire | Décotes en % sur les garanties conformément à l’art. 104, al. 1, let. b | Décotes en % sur les garanties conformément à l’art. 104, al. 1, let. c et d | Décotes en % sur les garanties conformément à l’art. 104, al. 1, let. e et f | Décotes pour les fonds en valeurs mobilières |
 |---|---|---|---|---|---|---|
 | n.i. | n.i. | 0 | n.i. | n.i. | 15 | Décote applicable sur les actifs investis (moyenne pondérée) |
 | 1 ou 2, et 1 pour les obligations à court terme | ≤ 1 an | n.i. | 0.5 | 1 | n.i. |  |
@@ -1938,58 +2104,74 @@ Annexe 5
 - 2.4.5 la précision et l’adéquation des hypothèses en matière de volatilité.
 
 [^1]: RS 958.1
-[^2]: RS 952.03
-[^3]: Nouvelle teneur selon l’annexe 1 ch. II 14 de l’O du 6 nov. 2019 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4633).
-[^4]: RS 173.110
-[^5]: Nouvelle expression selon l’annexe 1 ch. II 14 de l’O du 6 nov. 2019 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4633). Il a été tenu compte de cette mod. dans tout le texte.
-[^6]: RS 956.1
-[^7]: RS 952.03
-[^8]: Nouvelle teneur selon l’annexe ch. 2 de l’O du 11 mai 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1725).
-[^9]: RS 952.03
-[^10]: RS 952.03
-[^11]: Nouvelle teneur selon l’annexe ch. 2 de l’O du 11 mai 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1725).
+[^2]: Nouvelle teneur selon le ch. I 10 de l’O du 18 juin 2021 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er août 2021 (RO 2021 400).
+[^3]: Introduite par le ch. I 10 de l’O du 18 juin 2021 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er août 2021 (RO 2021 400).
+[^4]: Introduite par le ch. I 10 de l’O du 18 juin 2021 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er août 2021 (RO 2021 400).
+[^5]: Nouvelle teneur selon le ch. I 10 de l’O du 18 juin 2021 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er août 2021 (RO 2021 400).
+[^6]: Introduite par le ch. I 10 de l’O du 18 juin 2021 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er août 2021 (RO 2021 400).
+[^7]: Introduite par le ch. I 10 de l’O du 18 juin 2021 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er août 2021 (RO 2021 400).
+[^8]: Introduit par le ch. I 10 de l’O du 18 juin 2021 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er août 2021 (RO 2021 400).
+[^9]: Nouvelle teneur selon le ch. I 10 de l’O du 18 juin 2021 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er août 2021 (RO 2021 400).
+[^10]: Nouvelle teneur selon le ch. I 10 de l’O du 18 juin 2021 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er août 2021 (RO 2021 400).
+[^11]: Introduit par le ch. I 10 de l’O du 18 juin 2021 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er août 2021 (RO 2021 400).
 [^12]: RS 952.03
-[^13]: Nouvelle teneur selon le ch. I de l’O du 5 juil. 2017, en vigueur depuis le 1er août 2017 (RO 2017 3715).
-[^14]: Introduit par le ch. I de l’O du 5 juil. 2017, en vigueur depuis le 1er août 2017 (RO 2017 3715).
-[^15]: RS 221.432
-[^16]: Nouvelle teneur selon le ch. I de l’O du 5 juil. 2017, en vigueur depuis le 1er août 2017 (RO 2017 3715).
-[^17]: Introduit par le ch. I de l’O du 5 juil. 2017, en vigueur depuis le 1er août 2017 (RO 2017 3715).
-[^18]: Introduit par le ch. I de l’O du 5 juil. 2017, en vigueur depuis le 1er août 2017 (RO 2017 3715).
-[^19]: Nouvelle teneur selon le ch. I de l’O du 5 juil. 2017, en vigueur depuis le 1er août 2017 (RO 2017 3715).
-[^20]: Introduit par le ch. I de l’O du 5 juil. 2017, en vigueur depuis le 1er août 2017 (RO 2017 3715).
-[^21]: Nouvelle teneur selon le ch. I de l’O du 5 juil. 2017, en vigueur depuis le 1er août 2017 (RO 2017 3715).
+[^13]: Nouvelle teneur selon l’annexe 1 ch. II 14 de l’O du 6 nov. 2019 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4633).
+[^14]: RS 173.110
+[^15]: Nouvelle expression selon l’annexe 1 ch. II 14 de l’O du 6 nov. 2019 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4633). Il a été tenu compte de cette mod. dans tout le texte.
+[^16]: RS 956.1
+[^17]: RS 952.03
+[^18]: Nouvelle teneur selon l’annexe ch. 2 de l’O du 11 mai 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1725).
+[^19]: RS 952.03
+[^20]: RS 952.03
+[^21]: Nouvelle teneur selon l’annexe ch. 2 de l’O du 11 mai 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1725).
 [^22]: RS 952.03
-[^23]: RS 961.011
-[^24]: Abrogé par le ch. I de l’O du 5 juil. 2017, avec effet au 1er août 2017 (RO 2017 3715).
-[^25]: RS 952.03
-[^26]: Introduite par le ch. I de l’O du 5 juil. 2017, en vigueur depuis le 1er août 2017 (RO 2017 3715).
-[^27]: RS 951.31
-[^28]: Nouvelle teneur selon le ch. I de l’O du 5 juil. 2017, en vigueur depuis le 1er août 2017 (RO 2017 3715).
+[^23]: Introduit par le ch. I 10 de l’O du 18 juin 2021 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er août 2021 (RO 2021 400).
+[^24]: RS 955.0
+[^25]: RS 220
+[^26]: Nouvelle teneur selon le ch. I de l’O du 5 juil. 2017, en vigueur depuis le 1er août 2017 (RO 2017 3715).
+[^27]: Introduit par le ch. I de l’O du 5 juil. 2017, en vigueur depuis le 1er août 2017 (RO 2017 3715).
+[^28]: RS 221.432
 [^29]: Nouvelle teneur selon le ch. I de l’O du 5 juil. 2017, en vigueur depuis le 1er août 2017 (RO 2017 3715).
 [^30]: Introduit par le ch. I de l’O du 5 juil. 2017, en vigueur depuis le 1er août 2017 (RO 2017 3715).
 [^31]: Introduit par le ch. I de l’O du 5 juil. 2017, en vigueur depuis le 1er août 2017 (RO 2017 3715).
-[^32]: Nouvelle teneur selon l’annexe 1 ch. II 14 de l’O du 6 nov. 2019 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4633).
-[^33]: Nouvelle teneur selon l’annexe 1 ch. II 14 de l’O du 6 nov. 2019 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4633).
-[^34]: RS 220
+[^32]: Nouvelle teneur selon le ch. I de l’O du 5 juil. 2017, en vigueur depuis le 1er août 2017 (RO 2017 3715).
+[^33]: Introduit par le ch. I de l’O du 5 juil. 2017, en vigueur depuis le 1er août 2017 (RO 2017 3715).
+[^34]: Nouvelle teneur selon le ch. I de l’O du 5 juil. 2017, en vigueur depuis le 1er août 2017 (RO 2017 3715).
 [^35]: RS 952.03
-[^36]: Nouvelle teneur selon le ch. I de l’O du 29 juin 2016, en vigueur depuis le 1er août 2016 (RO 2016 2703).
-[^37]: Nouvelle teneur selon le ch. I de l’O du 5 juil. 2017, en vigueur depuis le 1er août 2017 (RO 2017 3715).
-[^38]: Introduit par le ch. I de l’O du 5 juil. 2017, en vigueur depuis le 1er août 2017 (RO 2017 3715).
-[^39]: Introduit par le ch. I de l’O du 5 juil. 2017, en vigueur depuis le 1er août 2017 (RO 2017 3715).
-[^40]: Nouvelle teneur selon le ch. I de l’O du 14 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3377).
+[^36]: RS 961.011
+[^37]: Abrogé par le ch. I de l’O du 5 juil. 2017, avec effet au 1er août 2017 (RO 2017 3715).
+[^38]: RS 952.03
+[^39]: Introduite par le ch. I de l’O du 5 juil. 2017, en vigueur depuis le 1er août 2017 (RO 2017 3715).
+[^40]: RS 951.31
 [^41]: Nouvelle teneur selon le ch. I de l’O du 5 juil. 2017, en vigueur depuis le 1er août 2017 (RO 2017 3715).
-[^42]: Introduite par l’annexe 1 ch. II 14 de l’O du 6 nov. 2019 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4633).
-[^43]: Nouvelle teneur selon l’annexe 1 ch. II 14 de l’O du 6 nov. 2019 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4633).
-[^44]: Nouvelle teneur selon le ch. I de l’O du 5 juil. 2017, en vigueur depuis le 1er août 2017 (RO 2017 3715).
-[^45]: Introduit par le ch. I de l’O du 5 juil. 2017, en vigueur depuis le 1er août 2017 (RO 2017 3715).
-[^46]: Nouvelle teneur selon le ch. I de l’O du 5 juil. 2017, en vigueur depuis le 1er août 2017 (RO 2017 3715).
-[^47]: RS 831.40
-[^48]: Nouvelle teneur selon le ch. I de l’O du DFI du 4 sept. 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3801).
-[^49]: Les mod. peuvent être consultées au RO 2015 5413.
-[^50]: Le champ «niveau de la déclaration» présente la valeur «T»
-[^51]: Le champ «niveau de la déclaration» présente la valeur «P»
-[^52]: RS 952.0
-[^53]: RS 954.1
-[^54]: RS 961.01
-[^55]: RS 831.10
-[^56]: RS 952.03
+[^42]: Nouvelle teneur selon le ch. I de l’O du 5 juil. 2017, en vigueur depuis le 1er août 2017 (RO 2017 3715).
+[^43]: Introduit par le ch. I de l’O du 5 juil. 2017, en vigueur depuis le 1er août 2017 (RO 2017 3715).
+[^44]: Introduit par le ch. I de l’O du 5 juil. 2017, en vigueur depuis le 1er août 2017 (RO 2017 3715).
+[^45]: Nouvelle teneur selon l’annexe 1 ch. II 14 de l’O du 6 nov. 2019 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4633).
+[^46]: Nouvelle teneur selon l’annexe 1 ch. II 14 de l’O du 6 nov. 2019 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4633).
+[^47]: RS 220
+[^48]: Nouvelle teneur selon le ch. I 10 de l’O du 18 juin 2021 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er août 2021 (RO 2021 400).
+[^49]: Nouvelle teneur selon le ch. I 10 de l’O du 18 juin 2021 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er août 2021 (RO 2021 400).
+[^50]: Nouvelle teneur selon le ch. I 10 de l’O du 18 juin 2021 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er août 2021 (RO 2021 400).
+[^51]: RS 952.03
+[^52]: Nouvelle teneur selon le ch. I de l’O du 29 juin 2016, en vigueur depuis le 1er août 2016 (RO 2016 2703).
+[^53]: Nouvelle teneur selon le ch. I de l’O du 5 juil. 2017, en vigueur depuis le 1er août 2017 (RO 2017 3715).
+[^54]: Introduit par le ch. I de l’O du 5 juil. 2017, en vigueur depuis le 1er août 2017 (RO 2017 3715).
+[^55]: Introduit par le ch. I de l’O du 5 juil. 2017, en vigueur depuis le 1er août 2017 (RO 2017 3715).
+[^56]: Nouvelle teneur selon le ch. I de l’O du 14 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3377).
+[^57]: Nouvelle teneur selon le ch. I de l’O du 5 juil. 2017, en vigueur depuis le 1er août 2017 (RO 2017 3715).
+[^58]: Introduite par l’annexe 1 ch. II 14 de l’O du 6 nov. 2019 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4633).
+[^59]: Nouvelle teneur selon l’annexe 1 ch. II 14 de l’O du 6 nov. 2019 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4633).
+[^60]: Nouvelle teneur selon le ch. I de l’O du 5 juil. 2017, en vigueur depuis le 1er août 2017 (RO 2017 3715).
+[^61]: Introduit par le ch. I de l’O du 5 juil. 2017 (RO 2017 3715). Nouvelle teneur selon le ch. I 10 de l’O du 18 juin 2021 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er août 2021 (RO 2021 400).
+[^62]: Nouvelle teneur selon le ch. I de l’O du 5 juil. 2017, en vigueur depuis le 1er août 2017 (RO 2017 3715).
+[^63]: RS 831.40
+[^64]: Nouvelle teneur selon le ch. I de l’O du DFI du 4 sept. 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3801).
+[^65]: Les mod. peuvent être consultées au RO 2015 5413.
+[^66]: Le champ «niveau de la déclaration» présente la valeur «T»
+[^67]: Le champ «niveau de la déclaration» présente la valeur «P»
+[^68]: RS 952.0
+[^69]: RS 954.1
+[^70]: RS 961.01
+[^71]: RS 831.10
+[^72]: RS 952.03
