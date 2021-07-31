@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "643.11"
 title: "Verordnung über das Gymnasium (Maturitätsschule und Fachmittelschule)"
 lang: "de"
-version: "2020-08-01"
-source: "https://www.lexfind.ch/tolv/191001/de"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/207899/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2034"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über das Gymnasium (Maturitätsschule und
 Fachmittelschule) *
-Vom 13. Mai 2003 (Stand 1. August 2020)
+Vom 13. Mai 2003 (Stand 1. August 2021)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
@@ -152,17 +152,14 @@ Kurses der 1. Klasse zusammengefasst werden können. *
 Der Kanton Basel-Landschaft bietet an Fachmittelschulen folgende Berufsfelder an: *
 a.
 Pädagogik;
-b.
-Gesundheit;
-c.
-Soziales;
-d.
-Kunst.
+b. * Gesundheit/Naturwissenschaften;
+c. * Soziale Arbeit;
+d. * Gestaltung und Kunst;
+e. * Musik.
 § 8a *
 Anmeldung
 1
 Schülerinnen und Schüler melden sich für ein öffentliches Gymnasium (Maturitätsschule bzw. Fachmittelschule) des Kantons Basel-Landschaft an. *
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0985
@@ -251,62 +248,61 @@ Im Rahmen der Ergänzungsfach- und Wahlkurse stehen den beteiligten Klassenstufe
 1
 Die folgenden Stammfächer werden im Halbklassen-Unterricht von maximal
 12 Schülerinnen und Schülern unterrichtet:
-a.
-Computeranwendungen;
-b.
-Biologie-Praktikum;
-c.
-Chemie-Praktikum;
-d.
-Physik-Praktikum.
+a. * …
+b. * Biologie-Praktikum.
+c. * …
+d. * …
 2
 ... *
 3
-Bei den Berufsfeldfächern und den Berufsfeld-Ergänzungskursen sind folgende Zahlen einzuhalten:
-a.
-Ein Berufsfeld wird geführt, wenn sich pro Schule mindestens 6 Schülerinnen und Schüler anmelden.
-b.
-Die Klassengrösse in Berufsfeld-Fächern und Berufsfeld-Ergänzungskursen, die nicht im Halbklassen-Unterricht geführt werden, beträgt maximal
-24 Schülerinnen und Schüler.
-c. * Gleiche Berufsfeldfächer verschiedener Berufsfelder können zusammengelegt werden; die Berufsfeld-Ergänzungskurse Werken, Pädagogik /
-Psychologie werden nach Möglichkeit mit den Berufsfeld-Fächern zusammengelegt.
-d.
-Folgende Berufsfeld-Fächer und Berufsfeld-Ergänzungskurse werden im
-Halbklassen-Unterricht mit maximal 12 Schülerinnen und Schülern geführt:
-1. * Werken (Berufsfeld Pädagogik, Soziales, Kunst),
-2.
-Chemie-Praktikum (Berufsfeld Gesundheit),
-3.
-Physik-Praktikum (Berufsfeld Gesundheit),
-4.
-Gestalten am Computer (Berufsfeld Kunst),
+Bei den Berufsfeldfächern und den Berufsfeld-Plus-Kursen sind folgende
+Zahlen einzuhalten: *
+a. * Ein Berufsfeld wird an einer Schule geführt, wenn sich pro Schule mindestens 6 Schülerinnen und Schüler anmelden.
+abis. * Wird die Mindestanzahl Schülerinnen und Schülern an einer Schule gemäss Bst. a nicht erreicht, kann ein Berufsfeld trotzdem geführt werden,
+sofern sich kantonal mindestens 6 Schülerinnen und Schüler für ein
+Berufsfeld anmelden.
+b. * Die Klassengrösse in Berufsfeld-Fächern und Berufsfeld-Plus-Kursen, die
+nicht im Halbklassen-Unterricht geführt werden, beträgt maximal 24
+Schülerinnen und Schüler.
+*
+c.
+Gleiche Berufsfeldfächer verschiedener Berufsfelder können nicht zusammengelegt werden. Davon abweichend können im Berufsfeldfach Informatik maximal 2 Berufsfelder gemeinsam unterrichtet werden.
+d. * Folgende Berufsfeld-Fächer und Berufsfeld-Plus-Kurse werden im Halbklassen-Unterricht mit maximal 12 Schülerinnen und Schülern geführt:
+1. * Werken (Berufsfeld Pädagogik, Soziale Arbeit, Gestaltung und
+Kunst);
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0985
 
-6
-
 643.11
 
-5.
-Hauswirtschaft (Berufsfeld-Ergänzungskurs),
-6.
-Textiles Gestalten (Berufsfeld-Ergänzungskurs),
-7. * Laborarbeit (Berufsfeld-Ergänzungskurs).
-e.
-Für die Berufsfeld-Ergänzungskurse beträgt die mittlere Teilnehmerzahl
-über alle Kurse mindestens 10 Schülerinnen und Schüler; Kurse, die mit
-andern Berufsfeld-Fächern oder Freifächern zusammengelegt werden,
-werden geführt, falls die entsprechenden Fächer zustande gekommen
-sind.
-f. * Der Berufsfeld-Ergänzungskurs Instrumentalunterricht wird in Abweichung von Bst. e im Einzelunterricht erteilt und zählt nicht mit zur mittleren Teilnehmerzahl.
+6
+2. *
+
+e. *
+
+Chemie-Praktikum (Berufsfeld Gesundheit/Naturwissenschaften,
+Pädagogik);
+3. * Physik-Praktikum (Berufsfeld Gesundheit/Naturwissenschaften, Pädagogik);
+4. * Gestalten am Computer (Berufsfeld Gestaltung und Kunst);
+5. * Ernährungslehre (Berufsfeld-Plus-Kurs);
+6. * Textiles Gestalten (Berufsfeld-Plus-Kurs);
+7. * Einführung Laborarbeit (Berufsfeld-Plus-Kurs);
+8. * Informatik (alle Berufsfelder);
+9. * Gehörbildung (Berufsfeld Pädagogik, Musik).
+Für die Berufsfeld Plus-Kurse beträgt die mittlere Teilnehmerzahl über
+alle Kurse mindestens 12 Schülerinnen und Schüler.
+…
+
+f. *
 4
-Für den Methodenzentrierten Unterricht stehen zusätzlich 0,5 Jahreslektionen
-als Pool für die Arbeit am Portfolio, selbst organisierten Lernen und Lernberatung zur Verfügung. *
+…*
+4bis
+Für den kantonalen Lernbereich «Schulspezifisches» stehen pro 5 laut
+Stundentafel zu erteilenden Lektionen zusätzlich 4 weitere Lektionen für
+Projektarbeiten, Arbeit am Portfolio, selbst organisiertes Lernen und die Lernberatung zur Verfügung. In diesem Rahmen können von den Lehrpersonen externe Fachpersonen zugezogen werden. *
 5
-Für die Projektarbeit stehen pro 3 laut Stundentafel zu erteilenden Lektionen
-zusätzlich höchstens 3 weitere zur Verfügung. In diesem Rahmen können
-neben den Lehrerinnen und Lehrern externe Fachleute zugezogen werden.
+…*
 6
 Für die Freifächer sind zu Beginn des Kurses folgende Schülerzahlen einzuhalten:
 a.
@@ -330,13 +326,6 @@ Die von den Gymnasien angebotenen Fort- und Weiterbildungskurse für Erwachsene 
 2
 Die Räumlichkeiten werden unentgeltlich zur Verfügung gestellt.
 
-3 Aufgaben der Schulen
-3.1 Schulprogramm
-§ 14
-Inhalt
-1
-Die Schulen definieren im Schulprogramm ihre Leitsätze und Zielsetzungen
-und legen fest, wie sie diese innert einer bestimmten Zeit umsetzen wollen.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0985
@@ -345,8 +334,14 @@ GS 34.0985
 
 643.11
 
+3 Aufgaben der Schulen
+3.1 Schulprogramm
+§ 14
+Inhalt
+1
+Die Schulen definieren im Schulprogramm ihre Leitsätze und Zielsetzungen
+und legen fest, wie sie diese innert einer bestimmten Zeit umsetzen wollen.
 2
-
 Das Schulprogramm enthält insbesondere:
 a.
 das pädagogische Konzept der Schule;
@@ -389,6 +384,15 @@ c.
 die im Unterricht erzielten Schulleistungen der Schülerinnen und Schüler;
 d.
 die Arbeit der Schulleitung.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0985
+
+8
+
+643.11
+
 § 17
 Durchführung
 1
@@ -398,16 +402,7 @@ Die Schulleitung führt die interne Evaluation im Auftrag des Schulrats durch.
 3
 Das System der internen Evaluation wird im Rahmen des Schulprogramms
 durch die Schulleitung in Zusammenarbeit mit dem Lehrerinnen- und Lehrerkonvent festgelegt.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0985
-
-8
-
-643.11
-
 4
-
 Die Schulleitung wertet die Resultate der internen Evaluation zuhanden des
 Schulrats aus und setzt vom Schulrat beschlossene Massnahmen um.
 3.3 Externe Evaluation
@@ -446,6 +441,15 @@ f.
 die Verwendung der finanziellen Mittel;
 g.
 die Integration der Genderthematik als Querschnittsaufgabe.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0985
+
+9
+
+643.11
+
 § 20
 Durchführung
 1
@@ -455,16 +459,7 @@ Die externe Evaluation wird von interdisziplinär zusammengesetzten Evaluationst
 3
 Das Evaluationsteam legt in Absprache mit der Schulleitung den Ablauf der
 externen Evaluation fest.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0985
-
-9
-
-643.11
-
 4
-
 Nach der Durchführung verfasst das Evaluationsteam zuhanden des Schulrats, der Schulleitung und der Evaluationsstelle einen Bericht, der seine Beob achtungen, eine Beurteilung und Empfehlungen zur Qualitätsentwicklung enthält. Die Evaluationsstelle und das Evaluationsteam haben kein Weisungsrecht
 gegenüber der Schule.
 § 21 *
@@ -494,12 +489,6 @@ Die Schülerinnen und Schüler können aus triftigen Gründen vom Besuch einzeln
 werden.
 2
 Über die Dispensation entscheidet die Schulleitung auf Gesuch der Erziehungsberechtigten oder der volljährigen Schülerinnen oder Schüler.
-§ 24
-Informationspflicht
-1
-Die Schülerinnen und Schüler sind verpflichtet, die Klassenlehrerin oder den
-Klassenlehrer frühzeitig über besondere Umstände zu informieren, die ihre
-schulische Leistungsfähigkeit beeinträchtigten können.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -509,6 +498,12 @@ GS 34.0985
 
 643.11
 
+§ 24
+Informationspflicht
+1
+Die Schülerinnen und Schüler sind verpflichtet, die Klassenlehrerin oder den
+Klassenlehrer frühzeitig über besondere Umstände zu informieren, die ihre
+schulische Leistungsfähigkeit beeinträchtigten können.
 4.2 Erziehungsberechtigte
 § 25
 Unterrichtsbesuche
@@ -543,6 +538,15 @@ Die Schulleitungskonferenz Gymnasien legt ein Kostendach für diese Beiträge so
 Zusammensetzung des Lehrerinnen- und Lehrerkonvents
 1
 Der Lehrerinnen- und Lehrerkonvent setzt sich aus allen an der Schule angestellten Lehrerinnen und Lehrern zusammen.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0985
+
+11
+
+643.11
+
 § 29
 Aufgaben des Lehrerinnen- und Lehrerkonvents
 1
@@ -554,17 +558,8 @@ Er arbeitet unter der Federführung der Schulleitung das Schulprogramm
 und schulinterne Erlasse aus und überarbeitet diese regelmässig.
 c.
 Er wählt die Lehrerinnen- und Lehrervertretung im Schulrat.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0985
-
-643.11
-
-11
 d.
-
 Er nimmt zu wichtigen Fragen der Schule Stellung.
-
 § 30
 Geschäftsordnung des Lehrerinnen- und Lehrerkonvents
 1
@@ -603,15 +598,6 @@ Sie sorgen für eine altersgemässe Mitwirkung der Schülerinnen und
 Schüler an wichtigen Entscheidungsprozessen ihrer Schulen.
 d.
 Sie gewährleisten die Mitwirkung der Erziehungsberechtigten am Entwicklungsprozess ihrer Schulen.
-e.
-Sie arbeiten mit den kommunalen und kantonalen Stellen und Behörden
-zusammen.
-2
-Die Schulleitungen sind gegenüber den Lehrerinnen und Lehrern und dem
-nichtunterrichtenden Schulpersonal in personellen, organisatorischen und
-administrativen Fragen weisungsbefugt.
-3
-Sie sind gegenüber ihren übergeordneten Behörden und Stellen in Angelegenheiten ihrer Schulen auskunftspflichtig.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -621,6 +607,16 @@ GS 34.0985
 
 643.11
 
+e.
+
+Sie arbeiten mit den kommunalen und kantonalen Stellen und Behörden
+zusammen.
+2
+Die Schulleitungen sind gegenüber den Lehrerinnen und Lehrern und dem
+nichtunterrichtenden Schulpersonal in personellen, organisatorischen und
+administrativen Fragen weisungsbefugt.
+3
+Sie sind gegenüber ihren übergeordneten Behörden und Stellen in Angelegenheiten ihrer Schulen auskunftspflichtig.
 § 33
 Organisation, Zusammensetzung, Konstituierung
 1
@@ -666,7 +662,16 @@ Sie bewilligt Reisen, Lager, Schulverlegungen und weiteren Spezialunterricht.
 k.
 Sie kann den Besuch von Schulanlässen ausserhalb der Unterrichtszeit
 für obligatorisch erklären.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0985
+
+643.11
+
+13
 l.
+
 Sie berät die Schülerinnen und Schüler sowie die Erziehungsberechtigten
 in Schulfragen.
 m. Sie sorgt zusammen mit den zuständigen Fachstellen für die Integration
@@ -678,15 +683,7 @@ o.
 Sie sorgt in Absprache mit dem Lehrerinnen- und Lehrerkonvent für eine
 einheitliche Beurlaubungspraxis für Schülerinnen und Schüler innerhalb
 der Schule und spricht diese mit anderen Schulen im Einzugsgebiet ab.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0985
-
-643.11
-
-13
 p.
-
 Sie sorgt in Absprache mit dem Lehrerinnen- und Lehrerkonvent für eine
 einheitliche Disziplinarpraxis gegenüber Schülerinnen und Schülern.
 q. * Sie gewährleistet in Zusammenarbeit mit den Sekundarschulen die Einhaltung der Anforderungen für den Übertritt in die Maturitätsschule und
@@ -723,18 +720,6 @@ die Festlegung des Anmeldetermins für die aus der Sekundarschule eintretenden S
 d.
 die Absprache über die Aufnahme von Schülerinnen und Schülern in
 Spezialfällen;
-e.
-die Koordination der Lehrpläne und des Unterrichtsbetriebs;
-f.
-die Koordination der Beurlaubungspraxis für die Schülerinnen und Schüler und die Lehrerinnen und Lehrer;
-g.
-die Festlegung der Termine der Abschlussprüfungen und Abschlussfeiern;
-h.
-die Koordination der Abschlussprüfungen, insbesondere der Erlass von
-inhaltlichen und formalen Rahmenbedingungen zur Sicherstellung der
-Vergleichbarkeit und Qualität derselben;
-i.
-die Konzeption der externen Evaluation der Gymnasien;
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0985
@@ -743,8 +728,16 @@ GS 34.0985
 
 643.11
 
-j.
+e.
+f.
 
+die Koordination der Lehrpläne und des Unterrichtsbetriebs;
+die Koordination der Beurlaubungspraxis für die Schülerinnen und Schüler und die Lehrerinnen und Lehrer;
+die Festlegung der Termine der Abschlussprüfungen und Abschlussfeiern;
+die Koordination der Abschlussprüfungen, insbesondere der Erlass von
+inhaltlichen und formalen Rahmenbedingungen zur Sicherstellung der
+Vergleichbarkeit und Qualität derselben;
+die Konzeption der externen Evaluation der Gymnasien;
 die Umsetzung der Anstellungspolitik im Bereich der Lehrkräfte und
 Schuldienstangestellten im Rahmen der kantonalen Vorgaben;
 die Planung des Bedarfs und der Nutzung des Schulraums;
@@ -756,6 +749,11 @@ und schweizerischer Ebene sowie gegenüber Zubringer- und Abnehmerschulen;
 die Koordination der Bildungsgänge mit den Abteilungen P und E der Sekundarschulen;
 die Festlegung des Kostendachs für Kostenbeiträge der Erziehungsberechtigten für Unterrichtsmittel, Schulveranstaltungen und Dienstleistungen.
 
+g.
+h.
+
+i.
+j.
 k.
 l.
 
@@ -777,11 +775,20 @@ Hochschulen.
 4
 Ihre Tätigkeiten richten sich nach den in § 35a vorgesehenen Aufgaben in
 Bezug auf die Fachmittelschulen, soweit diese nicht der Schulleitungskonferenz Gymnasien zugeordnet sind.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0985
+
+643.11
+
+15
 5.2 Schulrat
 § 36
 Zusammensetzung
 1
 Der Schulrat setzt sich aus 7 Mitgliedern zusammen.
+
 § 37
 Aufgaben
 1
@@ -792,15 +799,7 @@ b.
 Er legt auf Antrag der Schulleitung deren Organisation fest.
 c.
 Er unterstützt die Lehrkräfte in ihrem Auftrag.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0985
-
-643.11
-
-15
 2
-
 Die Schulräte der Gymnasien können sich zur Koordination ihrer Aufgaben zu
 gemeinsamen Sitzungen treffen, die von der Präsidentin oder dem Präsidenten
 des Schulrats desjenigen Gymnasiums geleitet werden, das den Vorsitz der
@@ -827,6 +826,14 @@ Schülerinnen- und Schülervertretung
 Die Schülerinnen- und Schülervertretung im Schulrat besteht aus 1–2 Personen, die für eine Amtszeit von 1 Jahr gewählt werden. Eine Wiederwahl ist
 möglich.
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0985
+
+16
+
+643.11
+
 6 Disziplinarwesen
 § 42 *
 Massnahmen der Lehrerinnen und Lehrer
@@ -838,26 +845,16 @@ b.
 zusätzliche Hausaufgaben;
 c.
 kurze Wegweisung vom Unterricht;
-d. * Zusatzarbeit innerhalb der Unterrichtszeit;
+*
+d.
+Zusatzarbeit innerhalb der Unterrichtszeit;
 e.
 Aussprache mit den Erziehungsberechtigten bzw. mit den volljährigen
 Schülerinnen und Schülern;
 f.
 schriftlicher Verweis zuhanden der Erziehungsberechtigten bzw. der volljährigen Schülerinnen und Schüler;
-*
-g.
-...
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0985
-
-16
-
-643.11
-
+g. * ...
 h.
-
 vorübergehendes Einziehen von Gegenständen, welche die körperliche,
 seelische oder geistige Gesundheit der Schülerinnen und Schüler gefährden, den Schulbetrieb stören, gegen die Schul- oder Hausordnung verstossen oder als gefährlich eingestuft werden;
 i.
@@ -885,8 +882,20 @@ b.
 befristeter Ausschluss von einzelnen Schulfächern;
 c.
 Schulausschluss bis zu 10 Schultagen;
-d. * Versetzung in eine Parallelklasse oder in eine andere Schule;
-e. * Androhung des Antrags an den Schulrat auf definitiven Schulausschluss.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0985
+
+17
+
+643.11
+
+d. *
+e. *
+
+Versetzung in eine Parallelklasse oder in eine andere Schule;
+Androhung des Antrags an den Schulrat auf definitiven Schulausschluss.
+
 § 43a * Massnahmen des Schulrats
 1
 Der Schulrat kann auf Antrag der Schulleitung einen definitiven Schulausschluss anordnen.
@@ -896,14 +905,6 @@ Die Disziplinarmassnahmen gegenüber Schülerinnen und Schülern sollen erzieher
 2
 Art und Dauer der Massnahme werden nach dem Verschulden der Schülerin
 oder des Schülers, nach den Umständen des Falls und nach der Beeinträchti gung des Schulbetriebs festgesetzt.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0985
-
-643.11
-
-17
-
 § 43c * Rechtliches Gehör
 1
 Jede Schülerin und jeder Schüler, gegen die oder den eine Massnahme gemäss § 42 Abs. 1 Bst. d–i, § 43 und § 43a vorgesehen ist, hat Anspruch darauf, vorher angehört zu werden. Die Anhörung erfolgt in der Regel mündlich.
@@ -923,24 +924,35 @@ Reglement vom 20. August 2002 2) über die Bildung von Klassen und
 Kursen an den Gymnasien (Klassenbildungsreglement Gymnasien);
 c.
 Verordnung vom 5. Januar 1988 3) über die Typenverteilung an den Gymnasien.
+
+1) GS 29.29
+2) GS 34.617
+3) GS 29.567
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0985
+
+18
+
+643.11
+
 § 44a * Übergangsbestimmung zur Änderung vom 17. Mai 2010
 1
 Für Schülerinnen und Schüler, die im Schuljahr 2011/2012 die 3. Klasse der
 FMS besuchen, gilt § 12a in der Fassung vom 11. Mai 20044).
+§ 44b * Übergangsbestimmungen zur Änderung vom 29. Juni 2021
+1
+Für Schülerinnen und Schüler, die bis und mit Schuljahr 2020/21 in die FMS
+eingetreten sind, gelten die Bestimmungen gemäss der am 1. August 2020 gültigen Fassung.
+2
+Bei Remotionen oder anderen Verzögerungen der schulischen Laufbahn sowie bei Beschleunigungen derselben kommen die Bestimmungen der entsprechenden Jahrgangsstufe zur Anwendung.
 § 45
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. August 2003 in Kraft.
 
-1)
-2)
-3)
-4)
-
-GS 29.29
-GS 34.617
-GS 29.567
-GS 35.145
+4) GS 35.145
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -948,7 +960,7 @@ GS 34.0985
 
 643.11
 
-18
+19
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -1347,7 +1359,7 @@ GS 34.0985
 
 643.11
 
-19
+20
 Beschluss
 
 Inkraft seit
@@ -1774,7 +1786,7 @@ GS 34.0985
 
 643.11
 
-20
+21
 Beschluss
 
 Inkraft seit
@@ -1835,13 +1847,303 @@ geändert
 
 GS 2020.072
 
+29.06.2021
+
+01.08.2021
+
+§ 8 Abs. 3, lit. b.
+
+geändert
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 8 Abs. 3, lit. c.
+
+geändert
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 8 Abs. 3, lit. d.
+
+geändert
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 8 Abs. 3, lit. e.
+
+eingefügt
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 12a Abs. 1, lit. a.
+
+aufgehoben
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 12a Abs. 1, lit. b.
+
+geändert
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 12a Abs. 1, lit. c.
+
+aufgehoben
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 12a Abs. 1, lit. d.
+
+aufgehoben
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 12a Abs. 3
+
+geändert
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 12a Abs. 3, lit. a.
+
+geändert
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 12a Abs. 3, lit. abis.
+
+eingefügt
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 12a Abs. 3, lit. b.
+
+geändert
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 12a Abs. 3, lit. c.
+
+geändert
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 12a Abs. 3, lit. d.
+
+geändert
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 12a Abs. 3, lit. d., 1.
+
+geändert
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 12a Abs. 3, lit. d., 2.
+
+geändert
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 12a Abs. 3, lit. d., 3.
+
+geändert
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 12a Abs. 3, lit. d., 4.
+
+geändert
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 12a Abs. 3, lit. d., 5.
+
+geändert
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 12a Abs. 3, lit. d., 6.
+
+geändert
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 12a Abs. 3, lit. d., 7.
+
+geändert
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 12a Abs. 3, lit. d., 8.
+
+eingefügt
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 12a Abs. 3, lit. d., 9.
+
+eingefügt
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 12a Abs. 3, lit. e.
+
+geändert
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 12a Abs. 3, lit. f.
+
+aufgehoben
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 12a Abs. 4
+
+aufgehoben
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 12a Abs. 4bis
+
+eingefügt
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 12a Abs. 5
+
+aufgehoben
+
+GS 2021.064
+
+29.06.2021
+
+01.08.2021
+
+§ 44b
+
+eingefügt
+
+GS 2021.064
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0985
 
 643.11
 
-21
+22
 
 Änderungstabelle - Nach Artikel
 Element
@@ -2074,6 +2376,46 @@ eingefügt
 
 GS 2014.010
 
+§ 8 Abs. 3, lit. b.
+
+29.06.2021
+
+01.08.2021
+
+geändert
+
+GS 2021.064
+
+§ 8 Abs. 3, lit. c.
+
+29.06.2021
+
+01.08.2021
+
+geändert
+
+GS 2021.064
+
+§ 8 Abs. 3, lit. d.
+
+29.06.2021
+
+01.08.2021
+
+geändert
+
+GS 2021.064
+
+§ 8 Abs. 3, lit. e.
+
+29.06.2021
+
+01.08.2021
+
+eingefügt
+
+GS 2021.064
+
 § 8a
 
 28.01.2014
@@ -2194,6 +2536,23 @@ aufgehoben
 
 GS 2014.010
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0985
+
+643.11
+
+23
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 9 Abs. 2, lit. b.
 
 28.01.2014
@@ -2233,23 +2592,6 @@ GS 2014.010
 eingefügt
 
 GS 37.833
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0985
-
-643.11
-
-22
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 9 Abs. 4
 
@@ -2391,6 +2733,46 @@ Titel geändert
 
 GS 37.530
 
+§ 12a Abs. 1, lit. a.
+
+29.06.2021
+
+01.08.2021
+
+aufgehoben
+
+GS 2021.064
+
+§ 12a Abs. 1, lit. b.
+
+29.06.2021
+
+01.08.2021
+
+geändert
+
+GS 2021.064
+
+§ 12a Abs. 1, lit. c.
+
+29.06.2021
+
+01.08.2021
+
+aufgehoben
+
+GS 2021.064
+
+§ 12a Abs. 1, lit. d.
+
+29.06.2021
+
+01.08.2021
+
+aufgehoben
+
+GS 2021.064
+
 § 12a Abs. 2
 
 17.05.2011
@@ -2400,6 +2782,46 @@ GS 37.530
 aufgehoben
 
 GS 37.530
+
+§ 12a Abs. 3
+
+29.06.2021
+
+01.08.2021
+
+geändert
+
+GS 2021.064
+
+§ 12a Abs. 3, lit. a.
+
+29.06.2021
+
+01.08.2021
+
+geändert
+
+GS 2021.064
+
+§ 12a Abs. 3, lit. abis.
+
+29.06.2021
+
+01.08.2021
+
+eingefügt
+
+GS 2021.064
+
+§ 12a Abs. 3, lit. b.
+
+29.06.2021
+
+01.08.2021
+
+geändert
+
+GS 2021.064
 
 § 12a Abs. 3, lit. c.
 
@@ -2411,6 +2833,26 @@ geändert
 
 GS 37.530
 
+§ 12a Abs. 3, lit. c.
+
+29.06.2021
+
+01.08.2021
+
+geändert
+
+GS 2021.064
+
+§ 12a Abs. 3, lit. d.
+
+29.06.2021
+
+01.08.2021
+
+geändert
+
+GS 2021.064
+
 § 12a Abs. 3, lit. d., 1.
 
 17.05.2011
@@ -2420,6 +2862,66 @@ GS 37.530
 geändert
 
 GS 37.530
+
+§ 12a Abs. 3, lit. d., 1.
+
+29.06.2021
+
+01.08.2021
+
+geändert
+
+GS 2021.064
+
+§ 12a Abs. 3, lit. d., 2.
+
+29.06.2021
+
+01.08.2021
+
+geändert
+
+GS 2021.064
+
+§ 12a Abs. 3, lit. d., 3.
+
+29.06.2021
+
+01.08.2021
+
+geändert
+
+GS 2021.064
+
+§ 12a Abs. 3, lit. d., 4.
+
+29.06.2021
+
+01.08.2021
+
+geändert
+
+GS 2021.064
+
+§ 12a Abs. 3, lit. d., 5.
+
+29.06.2021
+
+01.08.2021
+
+geändert
+
+GS 2021.064
+
+§ 12a Abs. 3, lit. d., 6.
+
+29.06.2021
+
+01.08.2021
+
+geändert
+
+GS 2021.064
 
 § 12a Abs. 3, lit. d., 7.
 
@@ -2431,7 +2933,84 @@ eingefügt
 
 GS 37.530
 
+§ 12a Abs. 3, lit. d., 7.
+
+29.06.2021
+
+01.08.2021
+
+geändert
+
+GS 2021.064
+
+§ 12a Abs. 3, lit. d., 8.
+
+29.06.2021
+
+01.08.2021
+
+eingefügt
+
+GS 2021.064
+
+§ 12a Abs. 3, lit. d., 9.
+
+29.06.2021
+
+01.08.2021
+
+eingefügt
+
+GS 2021.064
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0985
+
+643.11
+
+24
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+§ 12a Abs. 3, lit. e.
+
+29.06.2021
+
+01.08.2021
+
+geändert
+
+GS 2021.064
+
 § 12a Abs. 3, lit. f.
+
+17.05.2011
+
+01.08.2011
+
+geändert
+
+GS 37.530
+
+§ 12a Abs. 3, lit. f.
+
+29.06.2021
+
+01.08.2021
+
+aufgehoben
+
+GS 2021.064
+
+§ 12a Abs. 4
 
 17.05.2011
 
@@ -2443,13 +3022,33 @@ GS 37.530
 
 § 12a Abs. 4
 
-17.05.2011
+29.06.2021
 
-01.08.2011
+01.08.2021
 
-geändert
+aufgehoben
 
-GS 37.530
+GS 2021.064
+
+§ 12a Abs. 4bis
+
+29.06.2021
+
+01.08.2021
+
+eingefügt
+
+GS 2021.064
+
+§ 12a Abs. 5
+
+29.06.2021
+
+01.08.2021
+
+aufgehoben
+
+GS 2021.064
 
 § 14 Abs. 2, lit. k.
 
@@ -2661,23 +3260,6 @@ geändert
 
 GS 37.530
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0985
-
-643.11
-
-23
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
 § 43 Abs. 1, lit. e.
 
 17.05.2011
@@ -2727,6 +3309,16 @@ GS 37.530
 eingefügt
 
 GS 37.530
+
+§ 44b
+
+29.06.2021
+
+01.08.2021
+
+eingefügt
+
+GS 2021.064
 
 * Änderungstabellen am Schluss des Erlasses
 
