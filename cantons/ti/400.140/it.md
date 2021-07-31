@@ -1,10 +1,10 @@
 ---
 jurisdiction: "TI"
 number: "400.140"
-title: "Regolamento sui corsi di lingua italiana e le attività di integrazione"
+title: "Regolamento dei corsi di lingua italiana e delle attività di integrazione"
 lang: "it"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/102498/it"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/207793/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19852"
 format: "pdf"
 ---
@@ -12,25 +12,24 @@ format: "pdf"
 400.140
 
 Regolamento
-sui corsi di lingua italiana e le attività di integrazione1
-(del 31 maggio 1994)
+dei corsi di lingua italiana e delle attività di integrazione
+(del 2 dicembre 2020)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
-richiamati l’art. 72 della legge della scuola del 1° febbraio 1990 e l’art. 9, cpv. 2, della legge
-sull’ordinamento degli impiegati dello Stato e dei docenti del 24 novembre 1987,
+visto l’art. 72 della legge della scuola del 1° febbraio 1990,
 decreta:
-Capitolo primo2
+Capitolo primo
 Generalità
 Campo di applicazione
-1Il presente regolamento disciplina le modalità organizzative dei corsi di lingua italiana e
 Art. 1
+Il presente regolamento disciplina le modalità organizzative dei corsi di lingua italiana e
 delle attività d’integrazione in conformità ai principi indicati dall’art. 72 della legge della scuola del 1°
-febbraio 1990.3
-2I corsi e le attività possono essere organizzati in ogni ordine e grado di scuola.
+febbraio 1990.
 Dipartimento competente
-Art. 1a4 1Il Dipartimento dell’educazione, della cultura e dello sport è competente per
-l’applicazione del presente regolamento.
-2Le deleghe alle sezioni d’insegnamento si riferiscono:
+1Il Dipartimento dell’educazione, della cultura e dello sport (di seguito Dipartimento) è
+Art. 2
+competente per l’applicazione del presente regolamento.
+2Le deleghe alle sezioni dell’insegnamento si riferiscono:
 a) alla Sezione delle scuole comunali per le scuole dell’infanzia e le scuole elementari;
 b) alla Sezione dell’insegnamento medio per le scuole medie;
 c) alla Sezione della formazione industriale, agraria, artigianale e artistica, alla Sezione della
@@ -39,232 +38,213 @@ rispettive scuole professionali di base;
 d) alla Sezione dell’insegnamento medio superiore per le scuole medie superiori;
 e) alla Sezione della pedagogia speciale per le scuole speciali.
 Obiettivi generali
-1I corsi di lingua italiana e le attività d’integrazione sono organizzate nell’intento di
-Art. 2
-favorire un’adeguata padronanza della lingua italiana e l’integrazione di allievi di altra lingua (in
-seguito definiti allievi alloglotti) nel nostro contesto sociale e culturale; essi completano le iniziative
-promosse dagli altri docenti nell’ambito della loro attività d’insegnamento.
+1I corsi di italiano e le attività di integrazione sono organizzati nell’intento di favorire
+Art. 3
+un’adeguata padronanza della lingua italiana e l’integrazione di allievi di altra lingua (di seguito allievi
+alloglotti) nel nostro contesto sociale e culturale; essi, in un’ottica collaborativa, completano le
+iniziative promosse da tutti i docenti e dall’istituto scolastico.
 2In particolare i corsi e le attività hanno lo scopo di aiutare gli allievi alloglotti ad acquisire capacità
 linguistiche sufficienti, tali da permettere loro di seguire i piani di studio e di conoscere l’ambiente
-sociale e culturale in cui sono inseriti.5
+sociale e culturale in cui sono inseriti.
 Obiettivi settoriali
-Art. 36
-Per ogni ordine e grado di scuola il Dipartimento definisce gli obiettivi specifici e le
-modalità d’attuazione dei corsi e delle attività in rapporto all’età e alla situazione scolastica degli
-allievi alloglotti, alle proprie particolarità, ai piani di studio e alle risorse disponibili.
-
-Titolo modificato dal R 8.7.2014; in vigore dal 1.8.2014 - BU 2014, 393.
-Capitolo introdotto dal R 8.7.2014; in vigore dal 1.8.2014 - BU 2014, 393.
-3 Cpv. modificato dal R 8.7.2014; in vigore dal 1.8.2014 - BU 2014, 393.
-4 Art. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463; precedente modifica: BU 2014,
-393.
-5 Cpv. modificato dal R 8.7.2014; in vigore dal 1.8.2014 - BU 2014, 393.
-6 Art. modificato dal R 8.7.2014; in vigore dal 1.8.2014 - BU 2014, 393.
-1
-2
-
-1
-
-400.140
-Capitolo secondo7
+1Per ogni ordine e grado di scuola il Dipartimento definisce gli obiettivi specifici e le
+Art. 4
+modalità d’attuazione dei corsi e delle attività in rapporto all’età e alla situazione scolastica degli allievi
+alloglotti, alle proprie particolarità, ai piani di studio e alle risorse disponibili.
+2A questo scopo esso emana delle direttive o delle linee guida.
+Capitolo secondo
 Destinatari e modalità dei corsi ed attività
-Destinatari8
-Art. 49
-Sono ammessi ai corsi, previo accertamento delle necessità, gli allievi alloglotti residenti
-nel Cantone.
-Curricolo scolastico10
-1A dipendenza della situazione scolastica e personale di ciascun allievo, il curricolo
-Art. 511
-scolastico degli allievi alloglotti può anche contemplare esoneri da singole materie o essere
-temporaneamente personalizzato.
-2La relativa decisione spetta all’ispettorato per le scuole comunali, rispettivamente alla direzione di
-istituto per le scuole cantonali.
-Durata e autorizzazione12
-1I corsi e le attività sono limitati nel tempo, per una durata massima di due anni
-Art. 613
-scolastici. L’ammissione al secondo anno è subordinata alla valutazione degli obiettivi raggiunti
-durante il primo.
-2L’autorizzazione a istituire i corsi e le attività, la procedura da seguire come pure le modalità
-d’attribuzione della dotazione oraria annuale ai singoli Comuni, Consorzi o istituti cantonali spetta
-alle sezioni dell’insegnamento e della formazione.14
-3In casi particolari e documentati, nelle scuole dell’obbligo la Divisione della scuola può estendere la
-durata dell’intervento in deroga a quanto stabilito dal cpv. 1.
-Dotazione oraria
-a) scuole comunali15
-1La dotazione oraria annuale per la scuola dell’infanzia è stabilita in base al numero dei
-Art. 716
-beneficiari, nell’ambito di uno specifico progetto inclusivo e in coerenza con l’attività delle sezioni;
-indicativamente un’unità didattica (UD) ogni due allievi.
-2La dotazione oraria annuale per la scuola elementare è stabilita in ragione di una UD per ogni
-allievo che ne beneficia. Per un solo allievo la dotazione è valutata di volta in volta (pluriclassi, tipo
-di lingua, ecc.). Per gruppi di 2, 3 o 4 allievi la dotazione è sempre di 4 UD.
-3Nel caso di arrivi di nuovi allievi, la dotazione annuale è aumentata, previo accordo della sezione
-dell’insegnamento, in ragione di 36 UD per ogni allievo giunto entro il 31 marzo; dopo tale data
-l’aumento è proporzionale al numero di settimane che restano alla fine dell’anno scolastico.
-4Inoltre, per lo svolgimento dei compiti di cui all’art. 13 lett. a), c) e d), è riconosciuta una dotazione
-annua di 36 UD per gruppi fino a 10 allievi e di 72 UD per gruppi di 11 e più allievi giunti entro il 31
-marzo; dopo tale data il riconoscimento è proporzionale al numero di settimane che restano alla fine
-dell’anno scolastico.
-b) scuola media
+Destinatari
+Art. 5
+Sono ammessi ai corsi e alle attività, previo accertamento delle necessità, gli allievi
+alloglotti residenti nel Cantone.
+Durata
+Art. 6
 
-Capitolo introdotto dal R 8.7.2014; in vigore dal 1.8.2014 - BU 2014, 393.
-Nota marginale modificata dal R 8.7.2014; in vigore dal 1.8.2014 - BU 2014, 393.
-9 Art. modificato dal R 8.7.2014; in vigore dal 1.8.2014 - BU 2014, 393.
-10 Nota marginale modificata dal R 8.7.2014; in vigore dal 1.8.2014 - BU 2014, 393.
-11 Art. modificato dal R 8.7.2014; in vigore dal 1.8.2014 - BU 2014, 393.
-12 Nota marginale modificata dal R 8.7.2014; in vigore dal 1.8.2014 - BU 2014, 393.
-13 Art. modificato dal R 8.7.2014; in vigore dal 1.8.2014 - BU 2014, 393; precedente modifica: BU 2002,
-106.
-14 Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463.
-15 Nota marginale modificata dal R 8.7.2014; in vigore dal 1.8.2014 - BU 2014, 393.
-16 Art. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463; precedenti modifiche: BU 2002,
-106; BU 2014, 393.
-7
-8
+1I corsi e le attività sono limitati nel tempo, per una durata di due anni scolastici.
+
+1
+
+400.140
+2In casi particolari e documentati, nelle scuole dell’obbligo le rispettive sezioni dell’insegnamento
+
+possono estendere la durata dei corsi e delle attività in deroga a quanto stabilito dal cpv. 1.
+L’estensione è subordinata alla valutazione dei bisogni linguistici e d’integrazione evidenziati al
+termine del biennio e alla definizione di un progetto pedagogico da parte della direzione di istituto,
+nelle scuole comunali in accordo con l’ispettorato.
+Adattamento del curricolo scolastico
+1A dipendenza della situazione scolastica e personale di ciascun allievo, il curricolo
+Art. 7
+scolastico degli allievi alloglotti può anche contemplare esoneri temporanei da singole discipline o
+essere temporaneamente personalizzato.
+2La relativa decisione spetta alla direzione di Istituto, su preavviso dell’ispettorato per le scuole
+comunali e del consiglio di classe per le scuole medie.
+Capitolo terzo
+Fabbisogno e dotazione annuale
+Fabbisogno
+1Il fabbisogno dei docenti di lingua e integrazione viene stabilito all’inizio di ogni anno
+Art. 8
+scolastico dal Dipartimento in unità didattiche (di seguito UD), sulla base dei parametri di cui agli
+articoli 9 e 10 e delle risorse disponibili.
+2Definito il fabbisogno, l’assegnazione delle UD annuali ai singoli istituti cantonali e comunali (dotazione
+annuale) spetta poi alle sezioni dell’insegnamento; nel settore delle scuole comunali essa viene decisa
+dall’ispettorato, sentita la Commissione circondariale.
+3Nel caso di arrivi di nuovi allievi dopo l’inizio dell’anno scolastico, la dotazione annuale è aumentata,
+previo accordo della sezione d’insegnamento, in ragione di 36 UD per ogni allievo giunto entro il 31
+marzo; dopo tale data l’aumento è proporzionale al numero di settimane che restano alla fine dell’anno
+scolastico.
+Parametri per le scuole dell’obbligo
+1Di principio il rapporto tra allievi beneficiari e numero di UD annuali assegnate è di 36 UD
+Art. 9
+per ogni allievo, ma al minimo:
+scuola dell’infanzia
+36 UD
+per gruppi fino a 2 allievi
+scuola elementare
+36 UD
+per 1 allievo
+144 UD
+per il gruppo dei primi 2-4 allievi
+scuola media
+72 UD
+per 1 allievo (sia al primo che al secondo anno)
+per il gruppo dei primi 5 allievi al secondo anno
+144 UD
+per il gruppo dei primi 2-4 allievi al primo anno
+per il gruppo dei primi 6-10 allievi al secondo anno
+216 UD
+per il gruppo dei primi 11 e più allievi al secondo anno
+2Oltre a quanto previsto al cpv. 1, per lo svolgimento dei compiti di cui all’art. 14 lett. b-d, è riconosciuta
+una dotazione annuale supplementare di 36 UD per gruppi fino a 10 allievi e di 72 UD per gruppi di
+11 e più allievi giunti entro il 31 marzo; dopo tale data il riconoscimento è proporzionale al numero di
+settimane che restano alla fine dell’anno scolastico.
+Parametri per le scuole postobbligatorie
+Art. 10
+Per le scuole post-obbligatorie il Dipartimento definisce caso per caso le UD previste.
+Utilizzo della dotazione annuale
+Art. 11
+Le UD possono essere utilizzate sia durante l’anno scolastico che nei periodi di vacanza,
+secondo le necessità e le modalità proprie ad ogni ordine e grado scolastico.
+Capitolo quarto
+Fatturazione dei costi e convenzione per le scuole comunali
+Fatturazione dei costi
 
 2
 
 400.140
-1La dotazione oraria annuale è stabilita in ragione di un’ora-lezione per ogni allievo che
-Art. 817
-ne beneficia.
-2In presenza di un solo allievo, sia esso del primo che del secondo anno, sono concesse due orelezione settimanali pari a 72 ore annuali. Per gruppi di 2, 3 o 4 allievi del primo anno di corso la
-dotazione settimanale è sempre di 4 ore-lezione.
-3Nel caso di arrivi di nuovi allievi, la dotazione annuale è aumentata di 36 ore-lezione per ogni
-allievo giunto entro il 31 marzo; dopo tale data l’aumento di ore-lezione è proporzionale al numero di
-settimane che restano alla fine dell’anno scolastico.
-4Nel caso di allievi al secondo anno, la dotazione settimanale è di 72 ore-lezione fino a 5 allievi, di
-144 ore-lezione per gruppi da 6 a 10 allievi e di 216 ore-lezione per gruppi di 11 e più allievi giunti
-entro il 31 marzo; dopo tale data l’aumento di ore-lezione è proporzionale al numero di settimane
-che restano alla fine dell’anno scolastico.
-5Inoltre, per lo svolgimento dei compiti di cui all’art. 13 lett. a), c) e d), è riconosciuta una dotazione
-annua di 36 ore-lezione per gruppi da 2 fino a 10 allievi e di 72 ore-lezione per gruppi di 11 e più
-allievi giunti entro il 31 marzo; dopo tale data il riconoscimento è proporzionale al numero di
-settimane che restano alla fine dell’anno scolastico.
-
-c) scuole professionali
-Art. 918
-La dotazione oraria annuale attribuita alle scuole professionali è definita dalle
-disposizioni della Segreteria di Stato per la formazione, la ricerca e l’innovazione relative al numero
-minimo di allievi per ogni corso della formazione professionale.
-d) altre scuole
-Art. 10
-La dotazione annua per le altre scuole è definita, caso per caso, dal Dipartimento.
-Tempi di utilizzazione19
-Art. 11
-La dotazione oraria può essere utilizzata sia durante l’anno scolastico sia nei periodi di
-vacanza secondo necessità e modalità proprie ad ogni ordine e grado di scuola.
-Collaborazione
 Art. 12
-I docenti e i diversi servizi scolastici collaborano nell’attuazione dei programmi di
-integrazione.
-Capitolo terzo20
-Docenti di lingua e di integrazione scolastica
-Compiti21
-Art. 1322 I compiti del docente di lingua e di integrazione scolastica sono i seguenti:
-a) il progressivo inserimento nella realtà scolastica degli allievi appena giunti nell’istituto;
-b) l’insegnamento dell’italiano secondo le ore attribuite;
-c) le attività collegiali nell’istituto, segnatamente la collaborazione con gli altri docenti (colloqui,
-programmazione, informazione), la loro sensibilizzazione (presentazione di materiali, temi da
-trattare, progetti d’istituto, dotazione di mezzi) e la collaborazione con la direzione e con
+Il Cantone fattura al Comune 40 franchi per ogni UD assegnata giusta l’art. 8 cpv. 2
+prestata dal docente di lingua e integrazione cantonale; l’importo totale viene dedotto dal contributo
+cantonale annuale per sezione di scuola comunale.
+Convenzione
+1Negli istituti scolastici con almeno 26 sezioni il Comune, tramite convenzione pluriennale
+Art. 13
+con il Cantone, può assumere direttamente la competenza di organizzare i corsi e le attività attraverso
+l’assunzione in proprio dei docenti di lingua e integrazione, che svolgeranno i compiti di cui agli art.
+14 e 15, in base al fabbisogno definito e calcolato secondo gli art. 8 e 9, secondo i requisiti, il rapporto
+d’impiego e la retribuzione di cui agli art. 16 e 17.1
+2Nel caso di Istituti scolastici con un numero di sezioni inferiore alle 26 sezioni, i Comuni possono
+fare una richiesta alla Sezione delle scuole comunali per assumere in proprio dei docenti di lingua e
+integrazione secondo le modalità previste al cpv. 1; la decisione finale spetta al Dipartimento.
+3In caso di convenzione, in deroga a quanto previsto all’art. 12, i Comuni fatturano al Cantone 35
+franchi per ogni UD assegnata giusta l’art. 8 cpv. 2 prestata dal docente di lingua e integrazione
+comunale; l’importo totale viene aggiunto al contributo cantonale annuale per sezione di scuola
+comunale.
+4La stipulazione della convenzione di cui ai cpv. 1-3 è di competenza del Dipartimento per la parte
+cantonale e del Municipio per la parte comunale.2
+Capito quinto
+Docenti di lingua e integrazione
+Compiti
+Art. 14
+I compiti del docente di lingua e integrazione sono i seguenti:
+a) l’insegnamento dell’italiano secondo le UD attribuite;
+b) l’accompagnamento degli allievi alloglotti appena giunti nell’istituto nel percorso di progressivo
+inserimento nella nuova realtà scolastica;
+c) la partecipazione alle attività collegiali nell’istituto (collaborazione con gli altri docenti, colloqui,
+programmazione, informazione), la sensibilizzazione dei docenti (presentazione di materiali, temi
+da trattare, progetti d’istituto, dotazione di mezzi) e la collaborazione con la direzione e con
 l’ispettorato nell’ambito delle iniziative di educazione interculturale;
 d) i contatti con le famiglie degli allievi alloglotti e con enti e servizi preposti all’assistenza degli
 immigrati;
-e) la partecipazione a giornate di studio e ad attività di formazione continua.
+e) la partecipazione a giornate di studio e ad attività di formazione continua;
+f) la partecipazione almeno ad una riunione annuale di tutti i docenti di lingua e integrazione attivi
+nelle scuole ticinesi.
+Collaborazione
+Art. 15
+I docenti e i diversi servizi scolastici collaborano con i docenti di lingua e integrazione
+nell’attuazione dei programmi di accoglienza e inclusione degli allievi alloglotti.
+Concorso e requisiti
+1Annualmente la Divisione della scuola e la Divisione della formazione professionale, in
+Art. 16
+collaborazione con la Sezione amministrativa del Dipartimento, aprono il concorso per la nomina e
+l’incarico dei docenti di lingua e integrazione.
+2I requisiti sono i seguenti:
+a) per le scuole comunali è richiesto il bachelor in insegnamento per il livello prescolastico o
+elementare, rispettivamente la patente per l’insegnamento nella scuola dell’infanzia o nella
+scuola elementare, nonché una certificazione di studi avanzati nell’ambito del plurilinguismo e
+dell’integrazione;
+b) per le scuole cantonali sono richieste le abilitazioni all’insegnamento nella scuola media o nelle scuole
+professionali (abilitazione per l’insegnamento a titolo principale corrispondente a 1800 ore (60 ECTS))
 
-Art. modificato dal R 8.7.2014; in vigore dal 1.8.2014 - BU 2014, 393; precedente modifica: BU 2002,
-106.
-18 Art. modificato dal R 8.7.2014; in vigore dal 1.8.2014 - BU 2014, 393; precedente modifica: BU 2003,
-374.
-19 Nota marginale modificata dal R 8.7.2014; in vigore dal 1.8.2014 - BU 2014, 393.
-20 Capitolo introdotto dal R 8.7.2014; in vigore dal 1.8.2014 - BU 2014, 393.
-21 Nota marginale modificata dal R 8.7.2014; in vigore dal 1.8.2014 - BU 2014, 393.
-22 Art. modificato dal R 8.7.2014; in vigore dal 1.8.2014 - BU 2014, 393.
-17
+1
+2
 
+Cpv. modificato dal R 24.2.2021; in vigore dal 1.8.2021 - BU 2021, 79.
+Cpv. modificato dal R 24.2.2021; in vigore dal 1.8.2021 - BU 2021, 79.
 3
 
 400.140
-Concorso23
-Art. 1424 1Annualmente le sezioni dell’insegnamento e della formazione pubblicano sul Foglio
-ufficiale l’avviso di concorso per i docenti di lingua e di integrazione scolastica.
-2Per le scuole comunali l’elenco dei docenti disponibili è trasmesso dagli ispettorati ai Comuni e ai
-Consorzi.
-Requisiti25
-Art. 1526 1I requisiti dei docenti di lingua e di integrazione scolastica sono i seguenti:
-a) per le scuole comunali, l’abilitazione all’insegnamento nella scuola dell’infanzia o nella scuola
-elementare;
-b) per le scuole cantonali, l’abilitazione all’insegnamento nella scuola media, nelle scuole
-professionali o nella scuola elementare.
-2In casi particolari possono essere considerati anche candidati in possesso di una buona
-formazione scolastica generale e di conoscenze linguistiche d’interesse per il compito in questione.
-3In ogni caso si richiedono sensibilità ai problemi degli immigrati, disponibilità al contatto con le
-famiglie degli allievi alloglotti e alla conoscenza di altre realtà culturali.
-4È richiesta la conoscenza della lingua italiana e di altre due lingue nazionali.
+e una certificazione di studi avanzati nell’ambito del plurilinguismo e dell’integrazione, oppure in
+alternativa i titoli di cui alla lett. a.
+3In difetto della certificazione di studi avanzati di cui al capoverso precedente, il docente di lingua e
+integrazione assunto è tenuto a conseguirla entro 5 anni dalla prima assunzione.
 Rapporto d’impiego e retribuzione
-1Il rapporto d’impiego è disciplinato come segue:
-Art. 16
-a) attività di regola a tempo parziale, con orario flessibile a seconda delle esigenze;
-b) assunzione e dipendenza amministrativa dal Cantone, rispettivamente dal Comune/Consorzio,
-a seconda del grado di scuola.
-2I docenti hanno lo statuto del personale ausiliario ai sensi della legge sull’ordinamento degli
-impiegati dello Stato e dei docenti del 15 marzo 1995 e sono retribuiti in base alle classi di stipendio
-dei docenti di scuola elementare.27
-Capitolo quarto28
+1Il rapporto d’impiego dei docenti di lingua e integrazione è disciplinato come segue:
+Art. 17
+a) attività a tempo parziale o completo, con orario flessibile a seconda delle esigenze;
+b) assunzione e dipendenza amministrativa dal Cantone, salvo per i docenti di lingua e integrazione
+assunti dai Comuni nel quadro delle convenzioni pluriennali con il Cantone di cui all’art. 13.
+2I docenti di lingua e integrazione hanno lo statuto di docenti ai sensi della legge sull’ordinamento
+degli impiegati dello Stato e dei docenti del 15 marzo 1995 e sono retribuiti in base alle classi di
+stipendio dei docenti di scuola elementare.
+Capitolo sesto
 Lingua e cultura d’origine
 Corsi di lingua e cultura d’origine
-Art. 16a29 1La Divisione della scuola collabora con le autorità straniere e le comunità di stranieri
-riconosciute che organizzano dei corsi di lingua e cultura d’origine nel Cantone per gli allievi delle
-scuole dell’obbligo.
+1Il Dipartimento collabora con le autorità straniere e le comunità di stranieri riconosciute
+Art. 18
+che organizzano dei corsi di lingua e cultura d’origine nel Cantone per gli allievi delle scuole
+dell’obbligo.
 2A sostegno dei corsi riconosciuti Cantone e Comuni mettono a disposizione gratuitamente i locali
-scolastici e le infrastrutture di base. I corsi sono coperti dall’assicurazione sulla responsabilità civile
-e sugli infortuni scolastici.
-3I corsi riconosciuti dal Dipartimento sono considerati parte integrante dell’attività scolastica; i
-risultati ottenuti sono certificati e figurano nel dossier dell’allievo.
-Capitolo quinto30
-Norme finali
-Commissione31
-Nota marginale modificata dal R 8.7.2014; in vigore dal 1.8.2014 - BU 2014, 393.
-Art. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463; precedente modifica: BU 2014,
-393.
-25 Nota marginale modificata dal R 8.7.2014; in vigore dal 1.8.2014 - BU 2014, 393.
-26 Art. modificato dal R 8.7.2014; in vigore dal 1.8.2014 - BU 2014, 393; precedente modifica: BU 2004,
-196.
-27 Cpv. modificato dal R 14.10.2014; in vigore dal 1.8.2015 - BU 2014, 471-482; precedenti modifiche: BU
-2003, 374, BU 2014, 393.
-28 Capitolo introdotto dal R 8.7.2014; in vigore dal 1.8.2014 - BU 2014, 393.
-29 Art. introdotto dal R 8.7.2014; in vigore dal 1.8.2014 - BU 2014, 393.
-30 Capitolo introdotto dal R 8.7.2014; in vigore dal 1.8.2014 - BU 2014, 393.
-31 Nota marginale modificata dal R 8.7.2014; in vigore dal 1.8.2014 - BU 2014, 393.
-23
-24
-
-4
-
-400.140
-1È istituita la Commissione allievi alloglotti con i seguenti compiti:32
-Art. 17
+scolastici e le infrastrutture di base; i corsi sono coperti dall’assicurazione sulla responsabilità civile e
+sugli infortuni scolastici.
+3I corsi riconosciuti dal Dipartimento sono considerati parte integrante dell’attività scolastica; i risultati
+ottenuti sono certificati e figurano nel dossier dell’allievo.
+Capitolo settimo
+Disposizioni finali
+Commissione
+1È istituita la Commissione allievi alloglotti con i seguenti compiti:
+Art. 19
 a) seguire l’evoluzione dei fenomeni d’immigrazione in relazione alle loro conseguenze di natura
 scolastica;
 b) proporre ai servizi cantonali l’elaborazione di dati intesi a valutare la pertinenza e l’efficacia
-dell’opera di integrazione svolta nelle scuole;33
+dell’opera di integrazione svolta nelle scuole;
 c) suggerire verifiche e misure pedagogiche e organizzative atte a fornire una risposta sempre più
 adeguata ai problemi dell’integrazione;
-d) promuovere contatti con enti e servizi operanti in Ticino e fuori Cantone.34
-2La composizione della Commissione e le modalità di collaborazione con i servizi e i settori
-scolastici sono definiti dal Dipartimento.
-
+d) promuovere contatti con enti e servizi operanti in Ticino e fuori Cantone.
+2La composizione della Commissione e le modalità di collaborazione con i servizi e i settori scolastici
+sono definiti dal Dipartimento.
+Valutazione
+Art. 20
+Il Dipartimento presenta al Consiglio di Stato un rapporto di valutazione del presente
+regolamento entro due anni dalla sua entrata in vigore.
+Abrogazione
+Art. 21
+Il regolamento sui corsi di lingua italiana e le attività di integrazione del 31 maggio 1994 è
+abrogato.
 Entrata in vigore
-Art. 18
-Il presente Regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti
-esecutivi ed entra in vigore il 1° settembre 1994.
+Art. 22
+Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi ed entra in vigore il
+1° agosto 2021.
+Pubblicato nel BU 2020, 380.
 
-Pubblicato nel BU 1994, 192.
-
-Frase modificata dal R 8.7.2014; in vigore dal 1.8.2014 - BU 2014, 393.
-Lett. modificata dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463.
-34 Lett. modificata dal R 8.7.2014; in vigore dal 1.8.2014 - BU 2014, 393.
-32
-33
-
-5
+4
