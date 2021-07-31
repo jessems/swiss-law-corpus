@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.111"
 title: "Universitätsordnung der Universität Zürich"
 lang: "de"
-version: "2021-03-01"
-source: "https://www.lexfind.ch/tolv/200210/de"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/207777/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21925"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ Lernfreiheit. Sie ist sowohl gegenüber der Trägerschaft und den Orga- von Fors
 und Lehre
 nen der Universität als auch gegenüber Dritten gewährleistet.
 
-1. 4. 21 - 112
+1. 10. 21 - 114
 
 1
 
@@ -125,7 +125,7 @@ Kandidatinnen und Kandidaten bewilligen.
 eine Berufungskommission ein, der mindestens zwei externe Expertinnen oder Experten angehören. An der Theologischen Fakultät kann
 die Fakultätsversammlung die Aufgaben der Berufungskommission
 wahrnehmen.20
-1. 4. 21 - 112
+1. 10. 21 - 114
 
 3
 
@@ -197,7 +197,7 @@ Regel nicht in Forschung und Lehre tätig sind.27
 den zentralen Diensten sowie in den Fakultäten sicher und unterstützt
 damit Forschung und Lehre.
 
-1. 4. 21 - 112
+1. 10. 21 - 114
 
 5
 
@@ -286,7 +286,7 @@ der Verordnung über die Zulassung zum Studium an der Universität der
 Studierenden
 Zürich (VZS)12.
 
-1. 4. 21 - 112
+1. 10. 21 - 114
 
 7
 
@@ -364,7 +364,7 @@ dann stimmberechtigt, wenn sie den entsprechenden Titel oder Grad führen. Die F
 versität angestellt sind.
 2 Für alle anderen Standesangehörigen wird der Stand bei der Anstellung bestimmt.
 
-1. 4. 21 - 112
+1. 10. 21 - 114
 
 9
 
@@ -464,7 +464,7 @@ finanzierung für die Forschung.
 Forschung
 2 Deren Höhe wird periodisch überprüft.
 
-1. 4. 21 - 112
+1. 10. 21 - 114
 
 11
 
@@ -544,7 +544,7 @@ werden mit wissenschaftlichen Arbeitsweisen vertraut gemacht.
 Bachelor- und Masterabschluss erforderlichen ECTS Credits innert der
 Regelstudienzeit zu erlangen.
 
-1. 4. 21 - 112
+1. 10. 21 - 114
 
 13
 
@@ -644,7 +644,7 @@ an den Sitzungen des Senats teil.
 4 Die Universitätsleitung kann weitere Personen mit beratender
 Stimme zu den Sitzungen einladen.
 
-1. 4. 21 - 112
+1. 10. 21 - 114
 
 15
 
@@ -734,7 +734,7 @@ Findungskommission auffordern, weitere Kandidaturen zu prüfen.
 5 Der Senat stellt auf der Grundlage der Nominationsliste und der
 persönlichen Vorstellung der Kandidierenden bei Fakultäten und Ständen zuhanden des Universitätsrates Antrag auf Wahl. Er kann den Universitätsrat auffordern, weitere Kandidaturen zu prüfen.
 
-1. 4. 21 - 112
+1. 10. 21 - 114
 
 17
 
@@ -813,7 +813,7 @@ ihrer Mitglieder sowie die Aufgaben und die Organisation der Stäbe und
 Abteilungen auf gesamtuniversitärer Ebene.27
 2 Sie kann Kommissionen einsetzen.
 
-1. 4. 21 - 112
+1. 10. 21 - 114
 
 19
 
@@ -893,7 +893,7 @@ Stände vertreten.
 3 Vertreterinnen und Vertreter der Stände sind gegenüber ihrem
 Stand rechenschaftspflichtig. Vertreterinnen und Vertreter der Fakultäten sind gegenüber ihrer Dekanin oder ihrem Dekan berichterstattungspflichtig.
 4 Die Kommissionsmitglieder werden, sofern keine abweichende Regelung besteht, für eine Amtsdauer von zwei Jahren gewählt. Wiederwahl ist zulässig.
-1. 4. 21 - 112
+1. 10. 21 - 114
 
 21
 
@@ -979,7 +979,7 @@ durch die Erweiterte Universitätsleitung gewählt.
 § 70.27 Wahl, Zusammensetzung und Aufgaben der Personalkom- Personalmission werden in der Personalverordnung der Universität Zürich8 gere- kommission
 gelt.
 § 71.24
-1. 4. 21 - 112
+1. 10. 21 - 114
 
 23
 
@@ -1058,7 +1058,7 @@ Dienstleistung freigestellt.
 dem Dekan die jeweiligen Rahmenbedingungen zur Aufrechterhaltung
 ihres bzw. seines Forschungs- und Lehrbetriebs an der Universität.
 
-1. 4. 21 - 112
+1. 10. 21 - 114
 
 25
 
@@ -1125,17 +1125,18 @@ fung und Beförderung von Professorinnen und Professoren.
 B. Sonderregelungen für die Medizinische Fakultät25
 § 80 b.25 Für die Medizinische Fakultät gelten die §§ 74–80 a, vor- Grundsatz
 behältlich abweichender Regelungen in der Verordnung über die Forschung und Lehre der Universität im Gesundheitsbereich vom 16. April 20037 sowie in den nachfolgenden Bestimmungen.
-§ 80 c.25 1 Die Leitung der Medizinischen Fakultät obliegt dem Direktorium
-Direktorium.
-2 Dieses setzt sich zusammen aus der Direktorin oder dem Direktor
-Universitäre Medizin sowie der Dekanin oder dem Dekan der Medizinischen Fakultät und deren bzw. dessen Stellvertreterin oder Stellvertreter.
-3 Ein Mitglied des Direktoriums vertritt die klinischen, ein anderes
-die nichtklinischen Bereiche.
-4 Die Direktorin oder der Direktor Universitäre Medizin steht dem
+§ 80 c.33 1 Die Leitung der Medizinischen Fakultät obliegt dem Direktorium
+Direktorium. Dieses verfügt über ein Weisungsrecht.
+2 Das Direktorium setzt sich zusammen aus der Direktorin oder
+dem Direktor Universitäre Medizin, der Dekanin oder dem Dekan
+und der stellvertretenden Dekanin oder dem stellvertretenden Dekan
+der Medizinischen Fakultät.
+3 Die Direktorin oder der Direktor Universitäre Medizin steht dem
 Direktorium vor. Das Direktorium entscheidet im Konsens. Kann keine
 Einigkeit erzielt werden, entscheidet die Direktorin oder der Direktor
 Universitäre Medizin.
-1. 4. 21 - 112
+
+1. 10. 21 - 114
 
 27
 
@@ -1143,18 +1144,20 @@ Universitäre Medizin.
 
 Universitätsordnung der Universität Zürich (UniO)
 
-5
+4
 
-Das Direktorium ist zuständig für die
-Umsetzung der Dachstrategie Universitäre Medizin,
-Budgetplanung der Fakultät sowie die Zuweisung der Ressourcen
+Das Direktorium ist insbesondere zuständig für die
+1. Umsetzung der Dachstrategie Universitäre Medizin,
+2. Entwicklung und Umsetzung der fakultären Strategie,
+3. Vorbereitung der Entwicklungs- und Finanzplanung zuhanden des
+Fakultätsvorstands,
+4. Festsetzung des Budgets der Fakultät sowie Zuweisung der Ressourcen an die Institute und weiteren Organisationseinheiten der
+Fakultät.
+5 Das Direktorium ist zuständig für die
+1. Umsetzung der Dachstrategie Universitäre Medizin,
+2. Budgetplanung der Fakultät sowie die Zuweisung der Ressourcen
 an die Institute,
 3.27 Wahrnehmung der fakultären Aufgaben im Rahmen des universitären Immobilienmanagements.
-6 Im Übrigen obliegt ihm die Vorbereitung und Umsetzung von
-Geschäften im Zuständigkeitsbereich der Direktorin oder des Direktors Universitäre Medizin bzw. der Dekanin oder des Dekans.
-1.
-2.
-
 Direktorin
 oder Direktor
 Universitäre
@@ -1163,31 +1166,25 @@ Medizin
 § 80 d.25 1 Der Direktorin oder dem Direktor Universitäre Medizin obliegt die Koordination und operative Leitung des Netzwerks
 Universitäre Medizin Zürich nach Massgabe der Verordnung über die
 Forschung und Lehre der Universität im Gesundheitsbereich7.
-2 Sie oder er ist ferner zuständig insbesondere für die27
-1. Anträge zur Zusammensetzung der Berufungskommissionen sowie
-auf Ernennung, Beförderung und Entlassung von Professorinnen
-und Professoren,
-2. Anträge zur Entwicklungs- und Finanzplanung,
-3. Forschungsplanung,
-4. akademische Berichterstattung und Kommunikation,
-5. Qualitätssicherung und Evaluation,
-6. Vertretung der Medizinischen Fakultät sowie der die Medizinische
+2 Sie oder er ist ferner insbesondere zuständig für die33
+1. Vertretung der Medizinischen Fakultät sowie der die Medizinische
 Fakultät betreffenden Geschäfte der Universitätsleitung nach aussen,
-7. Koordination der Forschung und Lehre unter Berücksichtigung
-der Gesundheitsversorgung mit den Partnerinstitutionen.
-3 Sie oder er kann bestimmte Aufgaben an die Dekanin oder den
-Dekan und deren bzw. dessen Stellvertreterin oder Stellvertreter übertragen.
+2. Koordination der Forschung und Lehre unter Berücksichtigung der
+Gesundheitsversorgung mit den Partnerinstitutionen,
+3. Verwaltung der finanziellen Mittel und Sicherstellung der Einhaltung des Budgets,
+4. Weiterleitung der Anträge zur Zusammensetzung der Berufungskommissionen sowie auf Ernennung, Beförderung und Entlassung
+von Professorinnen und Professoren an die Universitätsleitung.
 
-Dekanin oder
-Dekan
+Fakultätsvorstand
 
-§ 80 e.25 1 Die Dekanin oder der Dekan und deren bzw. dessen
-Stellvertreterin oder Stellvertreter leiten die Fakultät, soweit dafür
-nicht die Direktorin oder der Direktor Universitäre Medizin zuständig
-ist.
-2 Sie sind zuständig für die
-1. Leitung der Fakultätsversammlung und der weiteren Fakultätsorgane,
-2. Führung des Dekanats,
+§ 80 e.33 1 Der Fakultätsvorstand setzt sich unter der Leitung der
+Direktorin oder des Direktors Universitäre Medizin zusammen aus:
+1. der Dekanin oder dem Dekan,
+2. der stellvertretenden Dekanin oder dem stellvertretenden Dekan,
+3. mehreren Vizedekaninnen und Vizedekanen.
+2 Der Fakultätsvorstand ist insbesondere zuständig für die
+1. Anträge zur Entwicklungs- und Finanzplanung,
+2. Anträge betreffend Zusammensetzung der Berufungskommissionen,
 
 28
 
@@ -1195,19 +1192,25 @@ Universitätsordnung der Universität Zürich (UniO)
 
 415.111
 
-3.27 Anträge auf Erteilung und Entzug der Venia Legendi, auf Verleihung, Verlängerung und Entzug der Titularprofessur sowie weitere
-Personalgeschäfte,
-4. Anträge auf Erlass der Institutsordnungen,
-5. Planung und Organisation der Ausbildung in Humanmedizin,
-Zahnmedizin und Chiropraktik,
-6. Verwaltung der finanziellen Mittel,
-7. Zuteilung von Aufgaben und Zuständigkeiten an die Prodekaninnen oder Prodekane,
-8. Förderung von Lehre und Forschung,
-9. Förderung des akademischen Nachwuchses und der Chancengleichheit.
-3 Sie wirken mit an der Vorbereitung und Umsetzung der Geschäfte
-im Zuständigkeitsbereich der Direktorin oder des Direktors Universitäre Medizin.
-§ 80 f.25 Das Organisationsreglement der Medizinischen Fakultät15 Organisationsreglement
-regelt die Einzelheiten.
+3. Anträge betreffend Schaffung, Umwandlung und Aufhebung von
+Lehrstühlen,
+4. Zuweisung der Aufgabenbereiche an die Vizedekaninnen und Vizedekane.
+3 Die Mitglieder des Fakultätsvorstands sind insbesondere zuständig für die
+1. Leitung der Fakultätsversammlung, des Fakultätsausschusses und
+fakultärer Kommissionen,
+2. Führungsverantwortung gegenüber Professorinnen und Professoren,
+3. Mitwirkung an Berufungsverhandlungen gemeinsam mit dem zuständigen Mitglied der Universitätsleitung,
+4. Planung des Raumbedarfs und Verwaltung der fakultären Infrastruktur,
+5. Aufsicht über die Institute,
+6. Anträge auf Erlass der Institutsordnungen,
+7. Förderung von Lehre und Forschung,
+8. Forschungsplanung,
+9. Förderung des akademischen Nachwuchses und der Chancengleichheit,
+10. akademische Berichterstattung,
+11. Qualitätssicherung und Evaluation.
+§ 80 f.33 Das Organisationsreglement der Medizinischen Fakultät Organisationsder Universität Zürich15 regelt die Einzelheiten betreffend Zuständig- reglement
+keiten und Aufgaben der fakultären Organe und Gremien sowie ihrer
+Mitglieder.
 
 C. Institute und weitere Organisationseinheiten27
 § 81. 1 Der Institutsvorsteherin oder dem Institutsvorsteher ob- Institutsorgane
@@ -1215,8 +1218,18 @@ liegt die Institutsleitung. Sie oder er verfügt über ein entsprechendes
 Weisungsrecht.
 2 Der Mitbestimmung der Stände ist in der Institutsversammlung
 angemessen Rechnung zu tragen. Die Institutsordnung regelt die Einzelheiten.27
-§ 82. 1 Den Instituten obliegt die Vorbereitung und Antragstel- Aufgaben
-lung zuhanden der Fakultät insbesondere in folgenden Bereichen:
+
+1. 10. 21 - 114
+
+29
+
+415.111
+
+Universitätsordnung der Universität Zürich (UniO)
+
+Aufgaben
+
+§ 82. 1 Den Instituten obliegt die Vorbereitung und Antragstellung zuhanden der Fakultät insbesondere in folgenden Bereichen:
 1. Institutsbudget,
 2. Entwicklungs- und Finanzplanung des Instituts,
 3. Umbenennung des Instituts,
@@ -1226,21 +1239,11 @@ lung zuhanden der Fakultät insbesondere in folgenden Bereichen:
 7. . . .24
 2 Den Instituten obliegt die Mitwirkung bei der Lehrstuhlplanung
 und bei der Vorbereitung von Berufungsverhandlungen.
-
-1. 4. 21 - 112
-
-29
-
-415.111
-
-Universitätsordnung der Universität Zürich (UniO)
-
-3
-
-Den Instituten obliegt überdies
+3 Den Instituten obliegt überdies
 1. die Auswahl und die Führung des Personals für ihren Bereich,
 2. die Verteilung der zugewiesenen Ressourcen innerhalb des Instituts,
 3. die Berichterstattung für ihren Bereich.
+
 Weitere
 Organisationseinheiten
 
@@ -1263,19 +1266,16 @@ und Teilnehmer ihre Rechte auf schriftlichem Weg oder in elektronischer Form aus
 3 Die Leitung muss die Durchführung der Versammlung oder Sitzung auf schriftlichem Weg oder in elektronischer Form spätestens beim
 Versand der Traktanden schriftlich mitteilen oder elektronisch veröffentlichen.
 
-6. Teil: Schluss- und Übergangsbestimmungen18
-Inkrafttreten
-
-§ 83. 1 Die Universitätsordnung tritt auf den 1. Januar 1999 in Kraft.
-2 Auf den Zeitpunkt des Inkrafttretens wird die Universitätsordnung vom 11. März 1920 aufgehoben.
-§ 84.24
-
 30
 
 Universitätsordnung der Universität Zürich (UniO)
 
 415.111
 
+6. Teil: Schluss- und Übergangsbestimmungen18
+§ 83. 1 Die Universitätsordnung tritt auf den 1. Januar 1999 in Kraft. Inkrafttreten
+2 Auf den Zeitpunkt des Inkrafttretens wird die Universitätsordnung vom 11. März 1920 aufgehoben.
+§ 84.24
 § 84 a.27 1 Privatdozierende, denen die Venia Legendi vor Inkraft- Bisherige Privattreten von § 12 a erteilt worden ist, haben bis höchstens drei Jahre nach dozentinnen und
 Inkrafttreten dieser Bestimmung das Recht auf den Erhalt der PD- -dozenten
 sowie bisherige
@@ -1305,22 +1305,22 @@ Vom Universitätsrat erlassen.
 12 LS 415.31.
 13 LS 415.33.
 14 LS 415.34.
-15 LS 415.431.
-16 SR 220.
-17 SR 818.101.24.
 2
 
-1. 4. 21 - 112
+1. 10. 21 - 114
 
 31
 
 415.111
 
-18
+15
 
 Universitätsordnung der Universität Zürich (UniO)
 
-Fassung gemäss URB vom 7. Juli 2003 (OS 58, 187). In Kraft seit 1. September
+LS 415.431.
+SR 220.
+17 SR 818.101.24.
+18 Fassung gemäss URB vom 7. Juli 2003 (OS 58, 187). In Kraft seit 1. September
 2003.
 19 Eingefügt durch URB vom 27. Juni 2005 (OS 60, 448). In Kraft seit 1. Januar
 2006.
@@ -1348,5 +1348,8 @@ seit 4. Mai 2020.
 Kraft seit 1. März 2021.
 32 Aufgehoben durch URB vom 7. Dezember 2020 (OS 76, 40; ABl 2020-12-18).
 In Kraft seit 1. März 2021.
+33 Fassung gemäss URB vom 31. Mai 2021 (OS 76, 237; ABl 2021-06-04). In Kraft
+seit 1. August 2021.
+16
 
 32
