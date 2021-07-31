@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "521.10"
 title: "Kantonale Bevölkerungsschutzverordnung"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/202069/de"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/213305/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20784"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 521.10
 
 Kantonale Bevölkerungsschutzverordnung * (KBSV)
-vom 22.10.2014 (Stand 01.01.2021)
+vom 22.10.2014 (Stand 01.08.2021)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 90 des Kantonalen Bevölkerungsschutz- und Zivilschutzgesetzes vom 19. März 2014 (KBZG)1),
@@ -101,8 +101,7 @@ Art. 3
 Einsatz
 1
 Der Einsatz umfasst die Alarmierung, sämtliche Massnahmen zur Bewältigung von Katastrophen, Notlagen und Grossereignissen sowie unmittelbare
-Räumungsarbeiten, insbesondere Massnahmen zur Verhinderung von weiteren
-grösseren Schäden und zur behelfsmässigen Sicherstellung von überlebenswichtigen Infrastrukturen.
+Räumungsarbeiten, insbesondere Massnahmen zur Verhinderung von weiteren grösseren Schäden und zur behelfsmässigen Sicherstellung von überlebenswichtigen Infrastrukturen.
 Art. 4
 Instandstellung
 1
@@ -181,7 +180,8 @@ a
 
 mehrere Führungsorgane im Einsatz sind oder der gesamte Verwaltungskreis betroffen ist, und
 b
-es sich nicht um ein Ereignis in der Zuständigkeit des Kantons gemäss Artikel 9 KBZG handelt.
+es sich nicht um ein Ereignis in der Zuständigkeit des Kantons gemäss
+Artikel 9 KBZG handelt.
 1b
 Sie stellen die Verbindung zur Kantonsregierung über das BSM oder, falls
 dieses im Einsatz ist, über das KFO sowie die Information der Bevölkerung im
@@ -356,8 +356,8 @@ die vorsorgliche Einrichtung der Verbindungsmittel,
 die übergeordneten Netze mit den Organisationen des Bundes,
 …
 die periodische Überprüfung der Einsatzbereitschaft der Übermittlungseinrichtungen,
-die periodische Information der Öffentlichkeit über die Alarmierung und die
-entsprechenden Verhaltensanweisungen.
+die periodische Information der Öffentlichkeit über die Alarmierung und
+die entsprechenden Verhaltensanweisungen.
 
 Art. 18–19 *
 
@@ -442,8 +442,7 @@ die Einsatzzentrale der KAPO unverzüglich zu informieren und mit den benötigte
 Art. 26
 Besondere Verbindungen
 1
-Die KAPO unterhält für Meldungen der Nationalen Alarmzentrale, der anderen
-Kantone und der Werke mit grossem Gefahrenpotenzial besondere Verbindungen. *
+Die KAPO unterhält für Meldungen der Nationalen Alarmzentrale, der anderen Kantone und der Werke mit grossem Gefahrenpotenzial besondere Verbindungen. *
 
 4.3 Ausbildung, Einsatzbereitschaft und Zusammenarbeit
 Art. 27
@@ -520,17 +519,13 @@ Zuständigkeiten vor dem Einsatz des KFO
 1
 Solange das KFO nicht im Einsatz steht, koordiniert
 a
-b
-c
-
 das BSM die Zuteilung der Einsatzmittel des Bundes und des Kantons,
-das Kantonsarztamt die Mittel des Gesundheitswesens,
+b * das Gesundheitsamt die Mittel des Gesundheitswesens,
+c
 die Gebäudeversicherung Bern (GVB) die Mittel der Feuerwehren.
 2
 Das BSM nimmt dabei folgende Aufgaben wahr:
-a*
-
-es unterstützt die KAPO beim Betrieb des Lagebüros,
+a * es unterstützt die KAPO beim Betrieb des Lagebüros,
 
 11
 
@@ -631,7 +626,7 @@ Assistenzaufgaben eingesetzt werden können.
 Art. 41
 Koordinierter Sanitätsdienst
 1
-Das Kantonsarztamt plant und leitet den Koordinierten Sanitätsdienst.
+Das Gesundheitsamt plant und leitet den Koordinierten Sanitätsdienst. *
 2
 
 Es koordiniert unter Mithilfe der Sanitätsnotrufzentrale (SNZ) die Belegung
@@ -654,7 +649,8 @@ Vertretung Gesundheitswesen im KFO
 Die Vertretung des Gesundheitswesens im Führungsstab des KFO ist verantwortlich für die personelle und materielle Sicherstellung der für die Aktionsräume notwendigen Mittel und Infrastrukturen analog zum Normalfall.
 2
 
-Sie beantragt beim Regierungsrat die Einschränkung oder Aufhebung der freien Arzt- und Spitalwahl.
+Sie beantragt beim Regierungsrat die Einschränkung oder Aufhebung der
+freien Arzt- und Spitalwahl.
 3
 
 Ihr steht zur Erfüllung ihrer Aufgaben Personal der Gesundheits-, Sozial- und
@@ -662,8 +658,8 @@ Integrationsdirektion (GSI) und die SNZ zur Verfügung. *
 Art. 43
 Schulung
 1
-Das Kantonsarztamt sorgt für die Aus- und Weiterbildung des Personals für
-Katastrophen, Notlagen und Grossereignisse.
+Das Gesundheitsamt sorgt für die Aus- und Weiterbildung des Personals für
+Katastrophen, Notlagen und Grossereignisse. *
 2
 
 Es verpflichtet die Rettungsdienste, die Spitäler, die Kliniken und die Heime
@@ -830,19 +826,15 @@ Veterinärdienst die zuständigen Institutionen, soweit Tierhaltungen, Schlachtu
 Art. 56
 1
 Die Organe der WL sind *
-a*
-b*
-c
-d
-e*
-
-die SID,
-die kantonale Delegierte oder der kantonale Delegierte für wirtschaftliche
+a * die SID,
+b * die kantonale Delegierte oder der kantonale Delegierte für wirtschaftliche
 Landesversorgung (KDWL) beim BSM,
+c
 die in der Sache zuständigen Direktionen und Organisationseinheiten der
 kantonalen Verwaltung,
+d
 vertraglich verpflichtete private Institutionen und Einzelpersonen,
-…
+e* …
 
 17
 
@@ -874,18 +866,12 @@ Art. 58
 Aufgaben der oder des KDWL *
 1
 Der oder dem KDWL obliegen *
-a*
-
-b*
-c*
-
-die Planung, Vorbereitung, Anordnung und Durchführung sämtlicher Aufgaben und Massnahmen in allen Bereichen der WL in kantonaler Zuständigkeit oder im Auftrag des Bundes, unter Vorbehalt der nachstehenden
+a * die Planung, Vorbereitung, Anordnung und Durchführung sämtlicher Aufgaben und Massnahmen in allen Bereichen der WL in kantonaler Zuständigkeit oder im Auftrag des Bundes, unter Vorbehalt der nachstehenden
 Aufgabenzuweisungen an andere Stellen,
-die Koordination der Tätigkeiten der Organe der WL mit Weisungsrecht,
+b * die Koordination der Tätigkeiten der Organe der WL mit Weisungsrecht,
 unter Vorbehalt der sachlichen Zuständigkeit der Direktionen,
-die Ausbildung und Information der RDWL, allenfalls unter Beizug von
+c * die Ausbildung und Information der RDWL, allenfalls unter Beizug von
 aussenstehenden Ausbildnerinnen und Ausbildnern.
-
 Art. 59
 Direktionen, Staatskanzlei
 1
@@ -933,7 +919,8 @@ fachspezifischen Aus- und Weiterbildungsveranstaltungen des Bundes. *
 Art. 64
 RDWL *
 1
-Das BSM bildet die RDWL sowohl in der Vorbereitungsphase als auch im Vorfeld einer Interventionsphase aus. *
+Das BSM bildet die RDWL sowohl in der Vorbereitungsphase als auch im
+Vorfeld einer Interventionsphase aus. *
 2
 
 Die RDWL werden im Rahmen der ordentlichen Weiterbildung, den Übungen
@@ -991,8 +978,9 @@ dulden.
 Art. 68
 Anpassung von Schutzräumen
 1
-Die Gesuche um Anpassung von privaten und öffentlichen Schutzräumen sind
-über die Gemeinde beim BSM einzureichen. Das BSM entscheidet nach Vorgaben des Bundes und auf Antrag der Gemeinden über die Gesuche.
+Die Gesuche um Anpassung von privaten und öffentlichen Schutzräumen
+sind über die Gemeinde beim BSM einzureichen. Das BSM entscheidet nach
+Vorgaben des Bundes und auf Antrag der Gemeinden über die Gesuche.
 Art. 69
 Aufhebung von Schutzräumen
 1
@@ -1037,7 +1025,8 @@ und zur Werterhaltung und Betriebsbereitschaft von Schutzräumen und -anlagen.
 Art. 72
 Periodische Schutzraumkontrolle (PSK)
 1
-Die Gemeinden bereiten die PSK vor, führen sie nach den Vorgaben des Bundes und des BSM durch und reichen deren Ergebnis beim BSM ein. *
+Die Gemeinden bereiten die PSK vor, führen sie nach den Vorgaben des
+Bundes und des BSM durch und reichen deren Ergebnis beim BSM ein. *
 2
 
 Das BSM koordiniert die Durchführung der PSK im Kanton Bern und legt das
@@ -1079,7 +1068,7 @@ Wohnhäuser der Schutzraumbau- oder Ersatzbeitragspflicht gemäss Artikel 61
 Absatz 2 BZG. *
 2
 
-Verfügt der Schutzraum eines Ferienhauses oder eines Gebäudes mit Ferienwohnungen über mehr als fünf Schutzplätze, so kann er unter Abzug von mindestens zwei Schutzplätzen für die Eigentümerinnen und Eigentümer des Ferienhauses oder jeder Ferienwohnung an die Schutzplatzbilanz der Gemeinde
+Verfügt der Schutzraum eines Ferienhauses oder eines Gebäudes mit Ferienwohnungen über mehr als fünf Schutzplätze, so kann er unter Abzug von min destens zwei Schutzplätzen für die Eigentümerinnen und Eigentümer des Ferienhauses oder jeder Ferienwohnung an die Schutzplatzbilanz der Gemeinde
 angerechnet und für die Zuweisung der ständigen Wohnbevölkerung verwendet werden. *
 3
 
@@ -1175,9 +1164,7 @@ Gesuchsberechtigte und Gesuchsform
 1
 Gesuche für eine Entnahme aus dem Ersatzbeitragsfonds können eingereicht
 werden durch
-a*
-
-eine Gemeinde für die Finanzierung und die Erneuerung der öffentlichen
+a * eine Gemeinde für die Finanzierung und die Erneuerung der öffentlichen
 Schutzräume der Gemeinde und für weitere Zwecke gemäss Artikel 62
 Absatz 3 Buchstaben a, b und d BZG,
 b * eine Zivilschutzorganisation für Zwecke gemäss Artikel 62 Absatz 3 Buchstaben c und f BZG,
@@ -1186,8 +1173,8 @@ d * Ausbildungszentren für Zwecke gemäss Artikel 62 Absatz 3 Buchstabe f
 BZG,
 e * das BSM für Zwecke gemäss Artikel 62 Absatz 3 BZG.
 2
-Die Gesuche sind gemäss den Vorgaben des BSM schriftlich einzureichen, zu
-begründen und zu dokumentieren
+Die Gesuche sind gemäss den Vorgaben des BSM schriftlich einzureichen,
+zu begründen und zu dokumentieren
 a
 
 mit gültigen Offerten oder Kostenvoranschlägen, wenn sie bauliche Massnahmen betreffen,
@@ -1264,18 +1251,14 @@ Weitere Verwendungsmöglichkeiten
 1
 Die verbliebenen Fondsmittel können für weitere Verwendungsmöglichkeiten
 gemäss Artikel 62 Absatz 3 Buchstaben a bis f BZG verwendet werden, sofern *
-a*
-
-kein Schutzplatzdefizit besteht und die privaten Schutzräume erneuert
+a * kein Schutzplatzdefizit besteht und die privaten Schutzräume erneuert
 sind,
 
 25
 
 521.10
 
-b*
-
-oder der Fonds den Betrag von 1800 Franken pro Schutzplatz zur Erstellung der benötigten öffentlichen Schutzräume aufweist und eine rollende
+b * oder der Fonds den Betrag von 1800 Franken pro Schutzplatz zur Erstellung der benötigten öffentlichen Schutzräume aufweist und eine rollende
 Planung zur Erneuerung der privaten Schutzräume vorliegt, die eine etappierte Erneuerung als finanzierbar ausweist.
 2
 Die SID legt den Katalog der zulässigen Massnahmen in einer Direktionsverordnung fest. *
@@ -2139,6 +2122,9 @@ Beschluss
 25.11.2020
 25.11.2020
 25.11.2020
+30.06.2021
+30.06.2021
+30.06.2021
 
 32
 Inkrafttreten
@@ -2151,6 +2137,9 @@ Inkrafttreten
 01.01.2021
 01.01.2021
 01.01.2021
+01.08.2021
+01.08.2021
+01.08.2021
 
 Element
 Art. 89 Abs. 1, b
@@ -2162,8 +2151,14 @@ Art. 91 Abs. 2
 Art. 92 Abs. 3
 Art. 92 Abs. 4
 Art. 97 Abs. 1
+Art. 33 Abs. 1, b
+Art. 41 Abs. 1
+Art. 43 Abs. 1
 
 Änderung
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -2184,6 +2179,9 @@ BAG-Fundstelle
 20-129
 20-129
 20-129
+21-057
+21-057
+21-057
 
 33
 
@@ -2425,11 +2423,14 @@ Art. 30
 Art. 30 Abs. 1
 Art. 30 Abs. 2
 Art. 30 Abs. 3
+Art. 33 Abs. 1, b
 Art. 33 Abs. 2, a
 Art. 34 Abs. 1
+Art. 41 Abs. 1
 Art. 41 Abs. 2
 Art. 41 Abs. 3
 Art. 42 Abs. 3
+Art. 43 Abs. 1
 Art. 44
 Art. 44 Abs. 1
 Art. 44 Abs. 4
@@ -2454,9 +2455,6 @@ Art. 59 Abs. 1
 Art. 60
 Art. 61
 Art. 61 Abs. 1
-Art. 61 Abs. 2
-Art. 62
-Art. 62 Abs. 1
 
 34
 Beschluss
@@ -2473,14 +2471,14 @@ Beschluss
 25.11.2020
 25.11.2020
 25.11.2020
+30.06.2021
+25.11.2020
+25.11.2020
+30.06.2021
 25.11.2020
 25.11.2020
 25.11.2020
-25.11.2020
-25.11.2020
-25.11.2020
-25.11.2020
-25.11.2020
+30.06.2021
 25.11.2020
 25.11.2020
 25.11.2020
@@ -2520,14 +2518,14 @@ Inkrafttreten
 01.01.2021
 01.01.2021
 01.01.2021
+01.08.2021
+01.01.2021
+01.01.2021
+01.08.2021
 01.01.2021
 01.01.2021
 01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
+01.08.2021
 01.01.2021
 01.01.2021
 01.01.2021
@@ -2570,7 +2568,10 @@ eingefügt
 geändert
 geändert
 geändert
+geändert
+geändert
 eingefügt
+geändert
 geändert
 Titel geändert
 geändert
@@ -2592,9 +2593,6 @@ geändert
 geändert
 geändert
 geändert
-geändert
-aufgehoben
-Titel geändert
 geändert
 aufgehoben
 Titel geändert
@@ -2614,14 +2612,14 @@ BAG-Fundstelle
 20-129
 20-129
 20-129
+21-057
+20-129
+20-129
+21-057
 20-129
 20-129
 20-129
-20-129
-20-129
-20-129
-20-129
-20-129
+21-057
 20-129
 20-129
 20-129
@@ -2649,6 +2647,9 @@ BAG-Fundstelle
 
 35
 Element
+Art. 61 Abs. 2
+Art. 62
+Art. 62 Abs. 1
 Art. 62 Abs. 2
 Art. 63
 Art. 63 Abs. 1
@@ -2691,9 +2692,6 @@ Art. 85 Abs. 1
 Art. 86 Abs. 1
 Art. 88 Abs. 2
 Art. 88 Abs. 3
-Art. 89 Abs. 1
-Art. 89 Abs. 1, a
-Art. 89 Abs. 1, b
 
 521.10
 Beschluss
@@ -2797,6 +2795,9 @@ geändert
 aufgehoben
 Titel geändert
 geändert
+aufgehoben
+Titel geändert
+geändert
 eingefügt
 eingefügt
 geändert
@@ -2833,9 +2834,6 @@ geändert
 geändert
 geändert
 aufgehoben
-geändert
-geändert
-geändert
 
 BAG-Fundstelle
 20-129
@@ -2886,6 +2884,9 @@ BAG-Fundstelle
 
 521.10
 Element
+Art. 89 Abs. 1
+Art. 89 Abs. 1, a
+Art. 89 Abs. 1, b
 Art. 89 Abs. 2
 Art. 89 Abs. 3
 Art. 89 Abs. 4
@@ -2906,9 +2907,15 @@ Beschluss
 25.11.2020
 25.11.2020
 25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
 12.09.2018
 
 Inkrafttreten
+01.01.2021
+01.01.2021
+01.01.2021
 01.01.2021
 01.01.2021
 01.01.2021
@@ -2928,9 +2935,15 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
 aufgehoben
 
 BAG-Fundstelle
+20-129
+20-129
+20-129
 20-129
 20-129
 20-129

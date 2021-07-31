@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "521.10"
 title: "Kantonale Bevölkerungsschutzverordnung"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/202069/fr"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/213305/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20784"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 cantonale sur la protection de la population * (OCPP)
-du 22.10.2014 (état au 01.01.2021)
+du 22.10.2014 (état au 01.08.2021)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 90 de la loi cantonale du 19 mars 2014 sur la protection de la popu lation et sur la protection civile (LCPPCi)1),
@@ -153,7 +153,7 @@ Le chef ou la cheffe de l’OCCant dirige le groupe de base et nomme les
 membres de l’état-major de planification, d’entente avec les offices concernés.
 5
 
-La fonction de chef ou cheffe de l'état-major de planification peut être occupée par le chef ou la cheffe de l'OCCant. Les organisations partenaires de la
+La fonction de chef ou cheffe de l'état-major de planification peut être occu pée par le chef ou la cheffe de l'OCCant. Les organisations partenaires de la
 protection de la population sont obligatoirement représentées au sein de l'étatmajor de planification; d'autres spécialistes issus de l'administration, d'organisations partenaires ou de domaines tiers y siègent, en fonction du mandat de
 planification. *
 
@@ -445,8 +445,8 @@ d * la POCA,
 e
 les sapeurs-pompiers.
 2
-Le déclenchement de l'alarme est en principe effectué par l'intermédiaire de la
-centrale d'engagement de la POCA. Celle-ci doit recevoir les données nécessaires à l'établissement d'une annonce ICARO dans les meilleurs délais. *
+Le déclenchement de l'alarme est en principe effectué par l'intermédiaire de
+la centrale d'engagement de la POCA. Celle-ci doit recevoir les données nécessaires à l'établissement d'une annonce ICARO dans les meilleurs délais. *
 3
 
 Dans des cas exceptionnels, le déclenchement peut aussi avoir lieu localement. Le cas échéant, la centrale d'engagement de la POCA doit être informée
@@ -522,7 +522,7 @@ subsidiairement, à la demande d’un arrondissement administratif, le Conseilex
 2
 
 S’il y a urgence ou péril en la demeure, les compétences du chef ou de la
-cheffe de l’OCCant sont déléguées au chef ou à la cheffe de l’étatmajor de
+cheffe de l’OCCant sont déléguées au chef ou à la cheffe de l’état-major de
 conduite en vertu de l’article 18, alinéa 4 LCPPCi.
 3
 
@@ -545,21 +545,17 @@ Tant que l’OCCant n’est pas engagé,
 a
 
 l’OSSM coordonne l’attribution des moyens d’intervention de la Confédération et du canton;
-b
-l’Office du médecin cantonal coordonne les moyens du système de santé;
+b * l'Office de la santé (ODS) coordonne les moyens du système de santé;
 c
 l’Assurance immobilière Berne (AIB) coordonne les moyens des sapeurspompiers.
 2
 A cet égard, l’OSSM assume les tâches suivantes:
-a*
+a * il soutient la POCA dans l'exploitation de la cellule d'urgence;
 b
-c
-
-il soutient la POCA dans l'exploitation de la cellule d'urgence;
 il examine, dans le cadre du suivi des catastrophes et des situations d’urgence, si les objectifs fixés pour les moyens d’intervention et la conduite
 ont été atteints;
+c
 il coordonne l’aide au niveau supralocal des moyens de la protection civile.
-
 Art. 34
 Catastrophes et événements majeurs
 1
@@ -657,7 +653,7 @@ d’assistance et d’encadrement.
 Art. 41
 Service sanitaire coordonné
 1
-L’Office du médecin cantonal planifie et dirige le Service sanitaire coordonné.
+L’ODS planifie et dirige le Service sanitaire coordonné. *
 2
 
 Avec le concours de la centrale d'appels sanitaires urgents (CASU), il coordonne l'occupation des lits d'hôpitaux et des places de prise en charge en cas
@@ -684,9 +680,7 @@ tâches. *
 Art. 43
 Formation
 1
-L’Office du médecin cantonal assure la formation et le perfectionnement du
-personnel appelé à intervenir en cas de catastrophe, de situation d’urgence ou
-d’événement majeur.
+L’ODS assure la formation et le perfectionnement du personnel appelé à intervenir en cas de catastrophe, de situation d’urgence ou d’événement majeur. *
 2
 
 Il oblige les services de sauvetage, les hôpitaux, les cliniques et les foyers à
@@ -718,7 +712,7 @@ Art. 45
 Hôpitaux, cliniques et services de sauvetage
 1
 Les hôpitaux, cliniques et services de sauvetage élaborent un plan d’urgence
-et de catastrophe en vue de la maîtrise de catastrophes, de situations d’urgence ou d’événements majeurs; ils préparent à cet effet les moyens et infra structures requis.
+et de catastrophe en vue de la maîtrise de catastrophes, de situations d’urgence ou d’événements majeurs; ils préparent à cet effet les moyens et infrastructures requis.
 2
 
 La DSSI édicte les prescriptions nécessaires. *
@@ -839,7 +833,7 @@ doivent être planifiés à tous les échelons.
 6.5 Service vétérinaire
 Art. 55
 1
-Dans le cadre de la mise en oeuvre des législations fédérale et cantonale sur
+Dans le cadre de la mise en œuvre des législations fédérale et cantonale sur
 les épizooties, le Service vétérinaire veille à mettre à disposition les moyens
 personnels et matériels nécessaires à la maîtrise des catastrophes, situations
 d’urgence et événements majeurs dus à des épizooties
@@ -867,19 +861,14 @@ concernés. A cet effet, il peut formuler des recommandations pour les détenteu
 Art. 56
 1
 Les organes de l'AE sont *
-a*
-b*
+a * la DSE,
+b * le délégué cantonal ou la déléguée cantonale à l'approvisionnement économique (DCAE) auprès de l'OSSM,
 c
-d
-e*
-f*
-
-la DSE,
-le délégué cantonal ou la déléguée cantonale à l'approvisionnement économique (DCAE) auprès de l'OSSM,
 les Directions et les unités organisationnelles de l’administration cantonale compétentes en la matière,
+d
 les institutions privées et les particuliers liés par un contrat,
-…
-les OCRég compétents et leurs délégués régionaux à l'approvisionnement
+e* …
+f * les OCRég compétents et leurs délégués régionaux à l'approvisionnement
 économique (DRAE).
 
 521.10
@@ -908,20 +897,14 @@ Art. 58
 Tâches du ou de la DCAE *
 1
 Il incombe au ou à la DCAE *
-a*
-
-b*
-c*
-
-de veiller à la planification, à la préparation, à la décision et à l'exécution
+a * de veiller à la planification, à la préparation, à la décision et à l'exécution
 de l'ensemble des mesures et des tâches dans tous les domaines de l'AE
 relevant de la compétence du canton ou sur mandat de la Confédération,
 sous réserve de l'attribution des tâches indiquées ci-après à d'autres services administratifs;
-de coordonner l'activité des organes de l'AE en leur donnant d'éventuelles
+b * de coordonner l'activité des organes de l'AE en leur donnant d'éventuelles
 instructions, sous réserve de la compétence spécifique des Directions;
-d'instruire et d'informer les DRAE, le cas échéant en faisant appel à des
+c * d'instruire et d'informer les DRAE, le cas échéant en faisant appel à des
 instructeurs et instructrices externes.
-
 Art. 59
 Directions, Chancellerie d’État
 1
@@ -1219,9 +1202,7 @@ Art. 82
 Entités habilitées à déposer une demande et forme de la demande
 1
 Les demandes de prélèvement sur le fonds des contributions de remplacement peuvent être déposées par
-a*
-
-une commune, en vue du financement et de la rénovation de ses abris
+a * une commune, en vue du financement et de la rénovation de ses abris
 publics et à d'autres fins visées à l'article 62, alinéa 3, lettres a, b et d
 LPPCi,
 b * une organisation de protection civile, à des fins visées à l'article 62, alinéa 3, lettres c et f LPPCi,
@@ -1298,8 +1279,7 @@ protégée.
 Art. 88
 Principes
 1
-L’affectation des contributions de remplacement est régie par les prescriptions
-de la Confédération.
+L’affectation des contributions de remplacement est régie par les prescriptions de la Confédération.
 
 521.10
 
@@ -1320,9 +1300,7 @@ Autres possibilités d’affectation
 Les moyens restants du fonds peuvent être affectés à d'autres mesures de
 protection civile, conformément à l'article 62, alinéa 3, lettres a à f LPPCi, pour
 autant *
-a*
-
-qu’il n’y ait pas de déficit en places protégées et que les abris privés aient
+a * qu’il n’y ait pas de déficit en places protégées et que les abris privés aient
 été rénovés, ou
 b * que le fonds dispose d’un montant de 1800 francs par place protégée
 pour la création des abris publics nécessaires et qu’une planification
@@ -1468,7 +1446,7 @@ Art. 100
 Modification d’un acte législatif
 1
 L’ordonnance du 18 octobre 1995 sur l’organisation et les tâches de la Direction de la police et des affaires militaires (ordonnance d’organisation POM, OO
-POM)2) est modifiée comme suit:
+POM)1) est modifiée comme suit:
 Art. 101
 Abrogation d’un acte législatif
 1
@@ -1481,7 +1459,7 @@ La présente ordonnance entre en vigueur le 1er janvier 2015.
 
 Berne, le 22 octobre 2014
 
-2)
+1)
 
 RSB 152.221.141
 
@@ -2196,6 +2174,9 @@ Décision
 25.11.2020
 25.11.2020
 25.11.2020
+30.06.2021
+30.06.2021
+30.06.2021
 
 521.10
 Entrée en vigueur
@@ -2212,6 +2193,9 @@ Entrée en vigueur
 01.01.2021
 01.01.2021
 01.01.2021
+01.08.2021
+01.08.2021
+01.08.2021
 
 Elément
 
@@ -2232,6 +2216,9 @@ Art. 91 al. 2
 Art. 92 al. 3
 Art. 92 al. 4
 Art. 97 al. 1
+Art. 33 al. 1, b
+Art. 41 al. 1
+Art. 43 al. 1
 
 modifié
 abrogé
@@ -2246,6 +2233,9 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
 
 20-129
 20-129
@@ -2260,6 +2250,9 @@ modifié
 20-129
 20-129
 20-129
+21-057
+21-057
+21-057
 
 521.10
 
@@ -2507,11 +2500,14 @@ Art. 30
 Art. 30 al. 1
 Art. 30 al. 2
 Art. 30 al. 3
+Art. 33 al. 1, b
 Art. 33 al. 2, a
 Art. 34 al. 1
+Art. 41 al. 1
 Art. 41 al. 2
 Art. 41 al. 3
 Art. 42 al. 3
+Art. 43 al. 1
 Art. 44
 Art. 44 al. 1
 Art. 44 al. 4
@@ -2533,9 +2529,6 @@ Art. 58 al. 1, a
 Art. 58 al. 1, b
 Art. 58 al. 1, c
 Art. 59 al. 1
-Art. 60
-Art. 61
-Art. 61 al. 1
 
 25.11.2020
 25.11.2020
@@ -2552,14 +2545,14 @@ Art. 61 al. 1
 25.11.2020
 25.11.2020
 25.11.2020
+30.06.2021
+25.11.2020
+25.11.2020
+30.06.2021
 25.11.2020
 25.11.2020
 25.11.2020
-25.11.2020
-25.11.2020
-25.11.2020
-25.11.2020
-25.11.2020
+30.06.2021
 25.11.2020
 25.11.2020
 25.11.2020
@@ -2598,14 +2591,14 @@ Entrée en vigueur
 01.01.2021
 01.01.2021
 01.01.2021
+01.08.2021
+01.01.2021
+01.01.2021
+01.08.2021
 01.01.2021
 01.01.2021
 01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
+01.08.2021
 01.01.2021
 01.01.2021
 01.01.2021
@@ -2650,7 +2643,10 @@ introduit
 modifié
 modifié
 modifié
+modifié
+modifié
 introduit
+modifié
 modifié
 titre modifié
 modifié
@@ -2672,9 +2668,6 @@ modifié
 modifié
 modifié
 modifié
-modifié
-abrogé
-titre modifié
 modifié
 
 20-129
@@ -2692,14 +2685,14 @@ modifié
 20-129
 20-129
 20-129
+21-057
+20-129
+20-129
+21-057
 20-129
 20-129
 20-129
-20-129
-20-129
-20-129
-20-129
-20-129
+21-057
 20-129
 20-129
 20-129
@@ -2730,6 +2723,9 @@ Elément
 
 Décision
 
+Art. 60
+Art. 61
+Art. 61 al. 1
 Art. 61 al. 2
 Art. 62
 Art. 62 al. 1
@@ -2771,9 +2767,6 @@ Art. 82 al. 1, e
 Art. 82 al. 4
 Art. 83
 Art. 84 al. 3
-Art. 85 al. 1
-Art. 86 al. 1
-Art. 88 al. 2
 
 25.11.2020
 25.11.2020
@@ -2879,6 +2872,9 @@ modifié
 abrogé
 titre modifié
 modifié
+abrogé
+titre modifié
+modifié
 introduit
 introduit
 modifié
@@ -2911,9 +2907,6 @@ introduit
 introduit
 abrogé
 abrogé
-modifié
-modifié
-modifié
 
 20-129
 20-129
@@ -2968,6 +2961,9 @@ Elément
 
 Décision
 
+Art. 85 al. 1
+Art. 86 al. 1
+Art. 88 al. 2
 Art. 88 al. 3
 Art. 89 al. 1
 Art. 89 al. 1, a
@@ -2982,6 +2978,9 @@ Art. 92 al. 4
 Art. 97 al. 1
 Art. 98
 
+25.11.2020
+25.11.2020
+25.11.2020
 25.11.2020
 25.11.2020
 25.11.2020
@@ -3009,12 +3008,18 @@ Entrée en vigueur
 01.01.2021
 01.01.2021
 01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 01.01.2019
 
 Modification
 
 Référence ROB
 
+modifié
+modifié
+modifié
 abrogé
 modifié
 modifié
@@ -3029,6 +3034,9 @@ modifié
 modifié
 abrogé
 
+20-129
+20-129
+20-129
 20-129
 20-129
 20-129
