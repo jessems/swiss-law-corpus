@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "320.113"
 title: "Sonderverordnung 1 zur Begegnung von Störungen der öffentlichen Ordnung und Sicherheit sowie sozialen Notständen infolge des Coronavirus"
 lang: "de"
-version: "2021-02-18"
-source: "https://www.lexfind.ch/tolv/199332/de"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/207849/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32395"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Sonderverordnung 1 zur Begegnung von Störungen der
 öffentlichen Ordnung und Sicherheit sowie sozialen
 Notständen infolge des Coronavirus (SonderV 20-1)
-Vom 1. April 2020 (Stand 18. Februar 2021)
+Vom 1. April 2020 (Stand 1. August 2021)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 91 Abs. 4 der Kantonsverfassung,
@@ -121,13 +121,8 @@ Aufwands des vorübergehend zuständigen Sozialdienstes beziehungsweise der vor�
 
 …
 
-6. Massnahmen im Bereich des Steuerrechts
-§ 9*
-
 1)
 2)
-
-…
 
 SAR 851.200
 SAR 851.211
@@ -135,14 +130,26 @@ SAR 851.211
 3
 
 320.113
+5bis Massnahmen im Bereich des Gastgewerbes *
+§ 8a * Erlass Alkoholabgabe
+1 Die auf dem Kleinhandel mit Spirituosen gemäss § 11 des Gesetzes über das Gastgewerbe und den Kleinhandel mit alkoholhaltigen Getränken (Gastgewerbegesetz,
+GGG) vom 25. November 1997 1) erhobene kantonale Abgabe, die 2 % des Umsatzes
+mit Spirituosen, mindestens aber Fr. 100.– pro Jahr beträgt, wird gegenüber Gastwirtschaftsbetrieben, die im Jahr 2021 von behördlichen Schliessungen betroffen sind, für
+das Jahr 2021 vollumfänglich erlassen.
+
+6. Massnahmen im Bereich des Steuerrechts
+§ 9*
+
+…
+
 § 9a * Berufskosten während der COVID-19-Pandemie
 1 Unselbständig erwerbende Personen können die Berufskosten gemäss § 35 Abs. 1
-lit. a und b des Steuergesetzes (StG) vom 15. Dezember 1998 1) weiterhin so geltend
+lit. a und b des Steuergesetzes (StG) vom 15. Dezember 1998 2) weiterhin so geltend
 machen, wie sie ohne Massnahmen zur Bekämpfung der COVID-19-Pandemie angefallen wären.
 2 Die Berufskosten gemäss § 35 Abs. 1 lit. a und b StG werden nicht um die COVID19-bedingten Homeoffice-Tage gekürzt.
 3 Personen, die übrige Berufskosten für private Arbeitszimmer und Nebenkosten gemäss § 35 Abs. 1 lit. c StG und über die Pauschalansätze gemäss Ziff. 1 des Anhangs
 zur Verordnung des EFD über den Abzug der Berufskosten unselbstständig Erwerbstätiger bei der direkten Bundessteuer (Berufskostenverordnung) vom 10. Februar
-1993 2) hinausgehend geltend machen, können nicht gleichzeitig die administrative
+1993 3) hinausgehend geltend machen, können nicht gleichzeitig die administrative
 Erleichterung gemäss den Absätzen 1 und 2 anrufen.
 4 Steuerpflichtige, die mit dem Auto anstatt mit öffentlichen Verkehrsmitteln an den
 Arbeitsplatz gefahren sind, können hierfür die Autokosten zum Abzug bringen (Maximalbetrag Fr. 7'000.–), wenn bei ihnen aufgrund der behördlichen Massnahmen eine
@@ -150,6 +157,17 @@ Nutzung des öffentlichen Verkehrs nicht als zumutbar erachtet werden kann. Das
 Steueramt kann eine Arbeitgeberbestätigung verlangen, um zu prüfen, ob die Arbeitnehmerin oder der Arbeitnehmer während dieser Zeit am bisherigen Arbeitsort tätig
 war.
 
+1)
+2)
+3)
+
+4
+
+SAR 970.100
+SAR 651.100
+SR 642.118.1
+
+320.113
 7. Massnahmen im Bereich des Bau-, Planungs- und
 Umweltrechts
 § 10
@@ -166,16 +184,6 @@ die gesetzliche Frist für die öffentliche Auflage vor deren Ablauf um höchste
 30 Tage zu erstrecken.
 4 Bei fehlender zeitlicher Dringlichkeit kann sie während der Geltungsdauer dieser
 Verordnung die öffentliche Auflage für einen späteren Zeitpunkt vorsehen.
-
-1)
-2)
-
-4
-
-SAR 651.100
-SR 642.118.1
-
-320.113
 § 11
 Verlängerung von Fristen in den Bereichen Jagd, Wald und Naturschutz
 1 Die zuständigen Behörden gemäss den jagd-, wald- und naturschutzrechtlichen Bestimmungen können einzelfallweise Fristen für die Erbringung von Nachweisen und für
@@ -186,6 +194,13 @@ die Ausführung von Vorhaben verlängern.
 2012 1) ist es den Restaurant- und Barbetrieben gestattet, mobile Heizungen im Freien
 einzusetzen.
 
+1)
+
+SAR 773.211
+
+5
+
+320.113
 8. Massnahmen auf kommunaler Ebene
 § 12
 Sicherstellung politischer Entscheide
@@ -207,13 +222,6 @@ keine geeigneten Räumlichkeiten zur Verfügung stehen, in welchen die Gemeindev
 Schutzmassnahmen durchgeführt werden kann, oder aus anderen epidemiologischen Gründen die Durchführung der Gemeindeversammlung nicht angezeigt
 ist.
 2 In den Erläuterungen zu den Wahlen hat der Gemeinderat die Gründe für die Urnenabstimmung darzulegen.
-1)
-
-SAR 773.211
-
-5
-
-320.113
 § 12b * Einbürgerungen
 1 Der Gemeinderat kann über Einbürgerungen, für welche die Gemeindeversammlung
 oder der Einwohnerrat zuständig ist, direkt beschliessen, wenn
@@ -224,6 +232,10 @@ b)
 keine geeigneten Räumlichkeiten zur Verfügung stehen, in welchen die Gemeinde- oder Einwohnerratsversammlung unter Einhaltung der geltenden epidemiologischen Schutzmassnahmen durchgeführt werden kann, oder aus anderen epidemiologischen Gründen die Durchführung der Gemeinde- oder Einwohnerratsversammlung nicht angezeigt ist.
 2 Der Gemeinderat hat in seinen Erwägungen die Gründe für den direkten Beschluss
 darzulegen.
+
+6
+
+320.113
 § 13 *
 
 …
@@ -248,8 +260,15 @@ mit Zustimmung der Finanzkommission beschliessen. Der Ausgabenbeschluss richtet
 sich nach § 90d GG.
 § 18 *
 
+1)
+
 …
 
+SAR 171.100
+
+7
+
+320.113
 9. Schlussbestimmung
 § 19
 Inkrafttreten und Geltungsdauer
@@ -259,19 +278,11 @@ Inkrafttreten und Geltungsdauer
 die Massnahmen nicht mehr nötig sind.
 3…*
 4…*
-1)
-
-6
-
-SAR 171.100
-
-320.113
 5 Die Massnahmen gemäss den §§ 9 und 13 gelten bis zum 31. Dezember 2020. *
 6…*
 7 Die Massnahmen gemäss den §§ 4a, 6a, 10–12b und 17 gelten bis zum 30. Juni
-
 2021. *
-8 Die Massnahme gemäss § 9a gilt bis 31. Dezember 2021. *
+8 Die Massnahmen gemäss den §§ 8a und 9a gelten bis 31. Dezember 2021. *
 
 Aarau, 1. April 2020
 
@@ -281,7 +292,7 @@ DIETH
 Staatsschreiberin
 TRIVIGNO
 
-7
+8
 
 320.113
 Änderungstabelle - Nach Beschluss
@@ -332,8 +343,9 @@ Beschluss
 09.12.2020
 17.02.2021
 17.02.2021
-
-8
+30.06.2021
+30.06.2021
+30.06.2021
 
 Inkrafttreten
 16.04.2020
@@ -382,6 +394,9 @@ Inkrafttreten
 18.12.2020
 18.02.2021
 18.02.2021
+01.08.2021
+01.08.2021
+01.08.2021
 
 Element
 § 4 Abs. 3
@@ -429,6 +444,9 @@ Titel 4ter
 § 19 Abs. 5
 § 19 Abs. 7
 § 9a
+§ 19 Abs. 8
+Titel 5bis
+§ 8a
 § 19 Abs. 8
 
 Änderung
@@ -478,6 +496,9 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+eingefügt
+eingefügt
+geändert
 
 AGS Fundstelle
 2020/4-01
@@ -526,6 +547,11 @@ AGS 2020/15-27
 2020/15-27
 AGS 2021/02-08
 AGS 2021/02-08
+2021/08-01
+2021/08-01
+2021/08-01
+
+9
 
 320.113
 Änderungstabelle - Nach Paragraph
@@ -553,6 +579,8 @@ Titel 4ter
 § 6a
 §7
 §8
+Titel 5bis
+§ 8a
 §9
 § 9a
 § 11 Abs. 2
@@ -576,6 +604,9 @@ Titel 4ter
 § 19 Abs. 6
 § 19 Abs. 7
 § 19 Abs. 8
+§ 19 Abs. 8
+
+10
 
 Beschluss
 24.06.2020
@@ -601,6 +632,8 @@ Beschluss
 09.12.2020
 24.06.2020
 24.06.2020
+30.06.2021
+30.06.2021
 09.12.2020
 17.02.2021
 09.12.2020
@@ -624,6 +657,7 @@ Beschluss
 24.06.2020
 09.12.2020
 17.02.2021
+30.06.2021
 
 Inkrafttreten
 25.06.2020
@@ -649,6 +683,8 @@ Inkrafttreten
 18.12.2020
 25.06.2020
 25.06.2020
+01.08.2021
+01.08.2021
 01.01.2021
 18.02.2021
 18.12.2020
@@ -672,6 +708,7 @@ Inkrafttreten
 25.06.2020
 18.12.2020
 18.02.2021
+01.08.2021
 
 Änderung
 aufgehoben
@@ -697,6 +734,8 @@ aufgehoben
 eingefügt
 aufgehoben
 aufgehoben
+eingefügt
+eingefügt
 aufgehoben
 eingefügt
 geändert
@@ -720,6 +759,7 @@ eingefügt
 aufgehoben
 eingefügt
 eingefügt
+geändert
 
 AGS Fundstelle
 2020/10-01
@@ -745,6 +785,8 @@ AGS Fundstelle
 2020/15-27
 2020/10-01
 2020/10-01
+2021/08-01
+2021/08-01
 AGS 2020/15-27
 AGS 2021/02-08
 2020/15-27
@@ -768,5 +810,4 @@ AGS 2020/15-27
 2020/10-01
 2020/15-27
 AGS 2021/02-08
-
-9
+2021/08-01
