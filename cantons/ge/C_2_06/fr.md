@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 2 06"
 title: "Accord intercantonal sur les contributions dans le domaine de la formation professionnelle initiale (accord sur les écoles professionnelles)"
 lang: "fr"
-version: "2020-08-01"
-source: "https://www.lexfind.ch/tolv/218337/fr"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/219685/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31791"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE C 2 06: Accord intercantonal sur les contributions dans le domaine de la fo
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er août 2020
+Dernières modifications au 1er août 2021
 
 Accord intercantonal sur les
 contributions dans le domaine de
@@ -203,10 +203,10 @@ Principauté du Liechtenstein
 La principauté du Liechtenstein peut adhérer au présent accord sur la base de sa propre législation. Elle a alors
 les mêmes droits et les mêmes obligations que les cantons signataires.
 
-Annexe pour l’année scolaire 2020/2021
+Annexe pour l’année scolaire 2021/2022
 1.
 
-(7)
+(8)
 
 Offres et tarifs
 Offres
@@ -229,7 +229,7 @@ par semaine
 3 à 5 jours d'école
 par semaine
 
-14 300 francs
+14 400 francs
 
 Source SILGENEVE PUBLIC, 3
 
@@ -263,7 +263,7 @@ Ecoles de métiers, ESC,
 année d'apprentissage
 de base
 
-14 300 francs
+14 400 francs
 
 Maturité
 professionnelle
@@ -279,7 +279,7 @@ Offres
 Plein temps sur 1
 an[5]
 
-14 300 francs
+14 400 francs
 
 En emploi, sur 2
 ans5
@@ -409,6 +409,8 @@ rsGE C 2 06: Accord intercantonal sur les contributions dans le domaine de la fo
 2019/2020
 7. n.t. : annexe pour l’année scolaire
 2020/2021
+8. n.t. : annexe pour l’année scolaire
+2021/2022
 
 30.10.2015
 
@@ -425,6 +427,10 @@ rsGE C 2 06: Accord intercantonal sur les contributions dans le domaine de la fo
 26.10.2018
 
 01.08.2020
+
+25.10.2019
+
+01.08.2021
 
 1. Zoug
 2. Neuchâtel
@@ -501,7 +507,9 @@ voir art. 10
 voir art. 10
 voir art. 10
 
-Les contributions se fondent sur les résultats du relevé du SEFRI et de l’OFS pour les années 2014 à 2016. Ces contributions incluent
+[1]
+
+Les contributions se fondent sur les résultats du relevé du SEFRI et de l’OFS pour les années 2015 à 2017. Ces contributions incluent
 pour les frais d'infrastructure un forfait correspondant à 10% du montant net des frais d'exploitation (conformément à l'art. 5, al. 2, lettre b).
 [2]
 Les tarifs couvrent l’intégralité de l’offre scolaire de base de la formation professionnelle initiale. Les prestations suivantes sont inclues
@@ -515,7 +523,7 @@ Si le nombre de périodes hebdomadaires est inférieur à 8, c'est le tarif à l
 Dans les cas où l'enseignement professionnel et l'enseignement de la culture générale ont lieu dans deux endroits différents, en dehors
 des frontières cantonales, est exigible tout au plus le tarif ordinaire. Les cantons concernés règlent la répartition des contributions.
 [5]
-Autres types de formation : contribution au prorata de la durée (contribution pour toute la durée : 14 300 francs).
+Autres types de formation : contribution au prorata de la durée (contribution pour toute la durée : 14 400 francs).
 [6]
 Décision de la Conférence des cantons signataires de l’AEPr du 26 octobre 2007.
 [7]
@@ -526,10 +534,9 @@ de validation des acquis.
 [9]
 Décision de la Conférence des cantons signataires de l’AEPr du 26 octobre 2018, entrée en vigueur immédiatement.
 [10]
-La « formation professionnelle non formelle », c’est-à-dire suivie « dans un autre cadre que celui d’une filière de formation
-réglementée », englobe aussi, par définition, la formation complémentaire accomplie dans le cadre d’une procédure de validation des
-acquis de l’expérience. C’est également le cas lorsque l’école propose la formation complémentaire en recourant à des filières formelles
-déjà existantes.
-[1]
+La « formation professionnelle non formelle », c’est-à-dire suivie « dans un autre cadre que celui d’une filière de formation réglementée »,
+englobe aussi, par définition, la formation complémentaire accomplie dans le cadre d’une procédure de validation des acquis de
+l’expérience. C’est également le cas lorsque l’école propose la formation complémentaire en recourant à des filières formelles déjà
+existantes.
 
 Source SILGENEVE PUBLIC, 5
