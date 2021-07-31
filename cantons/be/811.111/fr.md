@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "811.111"
 title: "Verordnung über die beruflichen Tätigkeiten im Gesundheitswesen"
 lang: "fr"
-version: "2021-03-01"
-source: "https://www.lexfind.ch/tolv/201995/fr"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/207872/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20167"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur les activités professionnelles dans le secteur sanitaire (Ordonnance
 sur la santé publique, OSP)
-du 24.10.2001 (état au 01.03.2021)
+du 24.10.2001 (état au 01.08.2021)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 14 à 38 de la loi du 2 décembre 1984 sur la santé publique
@@ -297,157 +297,75 @@ toute fermeture de l’entreprise ainsi que les mutations et les changements
 de direction ou de professionnel ou professionnelle responsable.
 
 1.5 Compétences
-Art. 11
-Office du médecin cantonal
-1
-L'Office du médecin cantonal (OMC) est compétent pour délivrer les autorisations d'exercer aux professionnels de la santé suivants:
-a
-b
+Art. 11–14 *
 
-médecins,
-médecins-dentistes,
+…*
+
+Art. 14a * Office de la santé
+1
+L'Office de la santé (ODS) a compétence pour délivrer les autorisations
+d'exercer aux professionnels de la santé mentionnés à l'article 2, alinéa 1.
 
 811.111
 
 6
 
-c
-chiropraticiens et chiropraticiennes,
-d
-psychothérapeutes,
-e * hommes sages-femmes et sages-femmes,
-f
-physiothérapeutes,
-g
-ergothérapeutes,
-h
-opticiens et opticiennes,
-i
-diététiciens et diététiciennes,
-k
-pédicures-podologues,
-l
-hygiénistes dentaires,
-m ambulanciers et ambulancières,
-n
-naturopathes,
-o
-homéopathes,
-p
-acupuncteurs et acupunctrices,
-q
-thérapeutes MTC,
-r
-ostéopathes.
 2
-…*
+
+Il a compétence pour délivrer les autorisations d'exploiter les entreprises suivantes:
+a
+b
+c
+
+pharmacies,
+drogueries,
+services d'aide et de soins à domicile.
 3
-
-Dans son domaine de spécialité, il est compétent en vertu de la LSP pour
-
+Il est le service compétent conformément à la LSP pour
 a
 b
 
 conduire les inspections des installations et des locaux;
 dispenser une personne de l'obligation de prendre part au service des urgences, régler à titre subsidiaire le service des urgences ambulatoire et
-trancher les différends y relatifs conformément à l'article 30a LSP 1);
+trancher par voie de décision les litiges portant sur le système des urgences visés à l'article 30a LSP;
 c
-limiter ou interdire la publicité pour certaines méthodes thérapeutiques
-afin de protéger la santé des patients et des patientes et d'éviter qu'ils ne
-soient trompés ou abusés, conformément à l'article 29, alinéa 3 LSP.
+ordonner les mesures administratives prévues aux articles 17, 17a, 17b et
+19a LSP;
+d
+recevoir les communications et tenir le registre requis à l'article 20 LSP;
+e
+recueillir les informations spécifiées à l'article 49a LSP.
 4
-Il est compétent pour délier du secret professionnel, en vertu de l'article 8, alinéa 2 et de l'article 27, alinéa 2 LSP, tous les professionnels de la santé soumis à la présente ordonnance. *
-Art. 12
-Office du pharmacien cantonal
-1
-L'Office du pharmacien cantonal (OPHC) est compétent pour délivrer les autorisations d'exercer aux professionnels de la santé suivants:
+Il a compétence pour délivrer les autorisations régies par le droit fédéral
 a
+
+pour la vente par correspondance des médicaments (art. 27, al. 4 de la loi
+fédérale du 15 décembre 2000 sur les médicaments et les dispositifs médicaux [loi sur les produits thérapeutiques, LPTh] 1)),
 b
-
-pharmaciens et pharmaciennes,
-droguistes.
-2
-Il est compétent pour délivrer les autorisations d'exploiter les entreprises suivantes:
-a
-1)
-
-pharmacies,
-RSB 811.01
-
-7
-b
-3
-
-811.111
-drogueries.
-Il est compétent pour délivrer les autorisations régies par le droit fédéral *
-
-pour la vente par correspondance des médicaments (art. 27, al. 4 LPTh 1)),
 pour le stockage du sang ou des produits sanguins labiles (art. 34, al. 4
 LPTh),
-c * pour la fabrication de médicaments selon une formule magistrale, selon
+c
+pour la fabrication de médicaments selon une formule magistrale, selon
 une formule officinale, selon une formule hospitalière ou selon une propre
 formule (art. 6 de l'ordonnance fédérale du 17 octobre 2001 sur les autorisations dans le domaine des médicaments [OAMéd]2)),
 d
 pour la remise de la «pilule du lendemain», par des conseillers et
 conseillères des services de planification familiale, dans le cadre de leur
-activité, (art. 25c de l'ordonnance du 17 octobre 2001 sur les médicaments [OMéd]3)).
-4
-Dans son domaine de spécialité, il est compétent en vertu de la LSP pour
-a
-b
-
-a
-b
-
-conduire les inspections des installations et des locaux;
-dispenser une personne de l'obligation de prendre part au service des urgences, régler à titre subsidiaire le service des urgences ambulatoire et
-trancher les différends y relatifs conformément à l'article 30a LSP 4);
-limiter ou interdire la publicité pour certaines méthodes thérapeutiques
-afin de protéger la santé des patients et des patientes et d'éviter qu'ils ne
-soient trompés ou abusés, conformément à l'article 29, alinéa 3 LSP.
-
-c
-
-Art. 13 *
-Office des personnes âgées et des personnes handicapées *
-1
-L’Office des personnes âgées et des personnes handicapées (OPAH) est
-compétent pour délivrer *
-a
-b
-
-les autorisations d’exercer aux infirmiers et aux infirmières diplômées,
-les autorisations d’exploiter aux organisations d’aide et de soins à domicile.
-
-Art. 14
-Autres compétences
-1
-Dans leur domaine, les offices spécialisés au sens des articles 11, 12 et 13
-sont compétents pour *
-a*
+activité (art. 25c de l'ordonnance fédérale du 17 octobre 2001 sur les médicaments [OMéd]3)).
+5
+Il est compétent pour délier du secret professionnel, en vertu de l'article 8, alinéa 2 et de l'article 27, alinéa 2 LSP, tous les professionnels de la santé soumis à la présente ordonnance.
 
 1)
 2)
 3)
-4)
-
-ordonner les mesures administratives prévues aux article 17, 17a, 17b et
-19a LSP,
 
 RS 812.21
 RS 812.212.1
 RS 812.212.21
-RSB 811.01
+
+7
 
 811.111
-b
-c
-
-8
-
-recevoir les communications et tenir le registre requis à l'article 20 LSP;
-recueillir les informations spécifiées à l'article 49a LSP.
 
 2 Dispositions spéciales
 2.1 Médecins
@@ -490,13 +408,14 @@ pour prévenir, diagnostiquer et traiter les maladies, anomalies et lésions des
 dents, de la mâchoire et de la cavité buccale, en appliquant les compétences
 acquises lors de leur formation de base, leur formation postgrade et leur formation continue. Ils exécutent pour ce faire les mesures requises en matière de
 traitement conservateur, chirurgical, prothétique et orthodontique.
+
 1)
 
 RS 811.11
 
-9
-
 811.111
+
+8
 
 2
 
@@ -529,7 +448,7 @@ b
 fabriquer et remettre des médicaments;
 exploiter une pharmacie.
 2
-Les pharmaciens et les pharmaciennes disposant de l'autorisation de l'OPHC
+Les pharmaciens et les pharmaciennes disposant de l'autorisation de l'ODS
 sont également habilités à effectuer des prélèvements de sang par ponction
 capillaire et à vacciner des personnes en bonne santé dès 16 ans sans prescription médicale contre les maladies suivantes: *
 a
@@ -550,9 +469,9 @@ Les conditions d’octroi de l’autorisation sont régies par l’article 36 LP
 L'autorisation supplémentaire au sens de l'article 19, alinéa 2 est octroyée si
 la personne qui en fait la demande dispose d'une formation postgrade suffisante. *
 
-811.111
+9
 
-10
+811.111
 
 2.4 Chiropraticiens et chiropraticiennes
 Art. 21
@@ -609,11 +528,12 @@ b
 à diriger l'accouchement;
 RS 935.81
 
-11
+811.111
 c
 d*
 
-811.111
+10
+
 à prodiguer les soins nécessaires à la parturiente et au nouveau-né;
 …
 
@@ -626,8 +546,8 @@ la reconnaissance des diplômes de fin d'études.
 
 La personne qui souhaite obtenir une autorisation doit justifier qu'elle a exercé
 sa profession sous la surveillance d'un professionnel ou d'une professionnelle
-pendant au moins deux ans après l'obtention du diplôme. L'OMC peut reconnaître au maximum une année de pratique dans une activité équivalente à
-l'étranger.
+pendant au moins deux ans après l'obtention du diplôme. L'ODS peut reconnaître au maximum une année de pratique dans une activité équivalente à
+l'étranger. *
 
 2.7 Infirmiers et infirmières diplômés *
 Art. 27
@@ -654,12 +574,12 @@ la reconnaissance des diplômes de fin d'études. *
 La personne qui souhaite obtenir une autorisation doit justifier qu'elle a exercé
 sa profession sous la surveillance d'un professionnel ou d'une professionnelle
 des soins infirmiers pendant au moins deux ans après l'obtention du diplôme.
-L'OPAH peut reconnaître au maximum une année de pratique dans une activité
-équivalente à l'étranger.
+L'ODS peut reconnaître au maximum une année de pratique dans une activité
+équivalente à l'étranger. *
+
+11
 
 811.111
-
-12
 
 2.8 Physiothérapeutes
 Art. 29
@@ -670,7 +590,7 @@ par les techniques de la physiothérapie active et passive et par d'autres méth
 fonction motrice.
 2
 
-Ils ne sont autorisés à procéder à des manipulations avec impulsion prescrites par un médecin, un chiropraticien ou une chiropraticienne que s'ils ont effectué une formation complémentaire suffisante reconnue par l'OMC. *
+Ils ne sont autorisés à procéder à des manipulations avec impulsion prescrites par un médecin, un chiropraticien ou une chiropraticienne que s'ils ont effectué une formation complémentaire suffisante reconnue par l'ODS. *
 Art. 30
 Conditions d'octroi de l'autorisation
 1
@@ -680,8 +600,8 @@ la reconnaissance des diplômes de fin d'études.
 
 La personne qui souhaite obtenir une autorisation doit justifier qu'elle a exercé
 sa profession sous la surveillance d'un professionnel ou d'une professionnelle
-pendant au moins deux ans après l'obtention du diplôme. L'OMC peut reconnaître au maximum une année de pratique dans une activité équivalente à
-l'étranger.
+pendant au moins deux ans après l'obtention du diplôme. L'ODS peut reconnaître au maximum une année de pratique dans une activité équivalente à
+l'étranger. *
 
 2.9 Ergothérapeutes
 Art. 31
@@ -702,16 +622,16 @@ Conditions d'octroi de l'autorisation
 L'autorisation d'exercer est accordée aux personnes titulaires d'un diplôme reconnu en vertu des dispositions de l'accord intercantonal du 18 février 1993 sur
 la reconnaissance des diplômes de fin d'études.
 
-13
-
 811.111
+
+12
 
 2
 
 La personne qui souhaite obtenir une autorisation doit justifier qu'elle a exercé
 sa profession sous la surveillance d'un professionnel ou d'une professionnelle
-pendant au moins deux ans après l'obtention du diplôme. L'OMC peut reconnaître au maximum une année de pratique dans une activité équivalente à
-l'étranger.
+pendant au moins deux ans après l'obtention du diplôme. L'ODS peut reconnaître au maximum une année de pratique dans une activité équivalente à
+l'étranger. *
 
 2.10 Opticiens et opticiennes
 Art. 33
@@ -754,9 +674,9 @@ l’être qu’après examen par un ou une oculiste. *
 
 …*
 
-811.111
+13
 
-14
+811.111
 
 Art. 35
 Fiches
@@ -768,7 +688,7 @@ Art. 36
 Conditions d'octroi de l'autorisation
 1
 L'autorisation d'exercer est accordée aux personnes titulaires d'un certificat
-de capacité reconnu par l'OMC.
+de capacité reconnu par l'ODS. *
 2
 
 Sont reconnus
@@ -801,9 +721,9 @@ Conditions d'octroi de l'autorisation
 1
 L'autorisation d'exercer est accordée aux personnes titulaires du diplôme fédéral de droguiste. *
 
-15
-
 811.111
+
+14
 
 2.12 Ambulanciers et ambulancières
 Art. 39
@@ -832,8 +752,8 @@ la reconnaissance des diplômes de fin d'études.
 
 La personne qui souhaite obtenir une autorisation doit justifier qu'elle a exercé
 sa profession sous la surveillance d'un professionnel ou d'une professionnelle
-pendant au moins deux ans après l'obtention du diplôme. L'OMC peut reconnaître au maximum une année de pratique dans une activité équivalente à
-l'étranger.
+pendant au moins deux ans après l'obtention du diplôme. L'ODS peut reconnaître au maximum une année de pratique dans une activité équivalente à
+l'étranger. *
 
 2.13 Diététiciens et diététiciennes
 Art. 41
@@ -853,16 +773,16 @@ Conditions d'octroi de l'autorisation
 L'autorisation d'exercer est accordée aux personnes titulaires d'un diplôme reconnu en vertu des dispositions de l'accord intercantonal du 18 février 1993 sur
 la reconnaissance des diplômes de fin d'études.
 
-811.111
+15
 
-16
+811.111
 
 2
 
 La personne qui souhaite obtenir une autorisation doit justifier qu'elle a exercé
 sa profession sous la surveillance d'un professionnel ou d'une professionnelle
-pendant au moins deux ans après l'obtention du diplôme. L'OMC peut reconnaître au maximum une année de pratique dans une activité équivalente à
-l'étranger.
+pendant au moins deux ans après l'obtention du diplôme. L'ODS peut reconnaître au maximum une année de pratique dans une activité équivalente à
+l'étranger. *
 
 2.14 Pédicures-podologues
 Art. 43
@@ -898,12 +818,12 @@ le massage classique des pieds et des jambes.
 Art. 44
 Conditions d'octroi de l'autorisation
 1
-L'autorisation d'exercer est accordée aux personnes ayant achevé une formation reconnue par l'OMC.
+L'autorisation d'exercer est accordée aux personnes ayant achevé une formation reconnue par l'ODS. *
 2
 
 Le requérant ou la requérante doit en principe avoir achevé une formation
 d'une durée minimale de trois ans garantissant l'acquisition de connaissances
-suffisantes dans les domaines suivants:
+suffisantes dans les domaines suivants: *
 a
 b
 
@@ -914,9 +834,10 @@ connaissances spécialisées:
 2. états pathologiques et phanères de la peau et des ongles,
 3. déformations du squelette du pied et leur traitement,
 
-17
-
 811.111
+
+16
+
 4.
 
 asepsie, antisepsie, stérilisation, infection des plaies, désinfection,
@@ -924,15 +845,15 @@ médicaments, hygiène et soins des pieds,
 5. connaissance et emploi des produits ou instruments, appareils et installations habituellement nécessaires à l'exercice de la profession de
 pédicure.
 3
-L'OMC édicte des directives sur l'évaluation de la formation.
+L'ODS édicte des directives sur l'évaluation de la formation. *
 4
 
 …*
 
 5
 
-L'OMC peut reconnaître d'autres formations, pour autant qu'elles soient au
-moins équivalentes.
+L'ODS peut reconnaître d'autres formations, pour autant qu'elles soient au
+moins équivalentes. *
 
 2.15 Hygiénistes dentaires
 Art. 45
@@ -968,12 +889,12 @@ d’études. *
 
 La personne qui souhaite obtenir une autorisation doit justifier qu'elle a exercé
 sa profession sous la surveillance d'un professionnel ou d'une professionnelle
-pendant au moins deux ans après l'obtention du diplôme. L'OMC peut reconnaître au maximum une année de pratique dans une activité équivalente à
-l'étranger.
+pendant au moins deux ans après l'obtention du diplôme. L'ODS peut reconnaître au maximum une année de pratique dans une activité équivalente à
+l'étranger. *
+
+17
 
 811.111
-
-18
 
 2.16 Naturopathes
 Art. 47
@@ -998,12 +919,12 @@ techniques dérivatives.
 Art. 48
 Conditions d'octroi de l'autorisation
 1
-L'autorisation d'exercer est accordée aux personnes ayant achevé une formation reconnue par l'OMC.
+L'autorisation d'exercer est accordée aux personnes ayant achevé une formation reconnue par l'ODS. *
 2
 
 Le requérant ou la requérante doit en principe avoir achevé une formation
 d'une durée minimale de trois ans garantissant l'acquisition de connaissances
-suffisantes dans les domaines suivants:
+suffisantes dans les domaines suivants: *
 a
 
 connaissances de base en anatomie, physiologie, pathologie, hygiène,
@@ -1025,12 +946,12 @@ La Commission spécialisée pour les médecines douces édicte des directives
 sur l'évaluation de la formation à l'intention de la DSSI. *
 5
 
-L'OMC peut reconnaître d'autres formations, pour autant qu'elles soient au
-moins équivalentes.
-
-19
+L'ODS peut reconnaître d'autres formations, pour autant qu'elles soient au
+moins équivalentes. *
 
 811.111
+
+18
 
 2.17 Homéopathes
 Art. 49
@@ -1042,12 +963,12 @@ santé selon la doctrine homéopathique. *
 Art. 50
 Conditions d'octroi de l'autorisation
 1
-L'autorisation d'exercer est accordée aux personnes titulaires d'un diplôme reconnu par l'OMC.
+L'autorisation d'exercer est accordée aux personnes titulaires d'un diplôme reconnu par l'ODS. *
 2
 
 Le requérant ou la requérante doit en principe avoir achevé une formation
 d'une durée minimale de trois ans garantissant l'acquisition de connaissances
-suffisantes dans les domaines suivants:
+suffisantes dans les domaines suivants: *
 a
 
 connaissances de base en anatomie, physiologie, pathologie, hygiène et
@@ -1065,8 +986,8 @@ La Commission spécialisée pour les médecines douces édicte des directives
 sur l'évaluation de la formation à l'intention de la DSSI. *
 5
 
-L'OMC peut reconnaître d'autres formations, pour autant qu'elles soient au
-moins équivalentes.
+L'ODS peut reconnaître d'autres formations, pour autant qu'elles soient au
+moins équivalentes. *
 
 2.18 Acupuncteurs et acupunctrices
 Art. 51
@@ -1078,17 +999,17 @@ autres troubles de la santé par l'implantation d'aiguilles d'acupuncture.
 Art. 52
 Conditions d'octroi de l'autorisation
 1
-L'autorisation d'exercer est accordée aux personnes ayant achevé une formation reconnue par l'OMC.
+L'autorisation d'exercer est accordée aux personnes ayant achevé une formation reconnue par l'ODS. *
+
+19
 
 811.111
-
-20
 
 2
 
 Le requérant ou la requérante doit en principe avoir achevé une formation
 d'une durée minimale de trois ans garantissant l'acquisition de connaissances
-suffisantes dans les domaines suivants:
+suffisantes dans les domaines suivants: *
 a
 
 connaissances de base en anatomie, physiologie, pathologie, hygiène et
@@ -1106,8 +1027,8 @@ La Commission spécialisée pour les médecines douces édicte des directives
 sur l'évaluation de la formation à l'intention de la DSSI. *
 5
 
-L'OMC peut reconnaître d'autres formations, pour autant qu'elles soient au
-moins équivalentes.
+L'ODS peut reconnaître d'autres formations, pour autant qu'elles soient au
+moins équivalentes. *
 
 2.19 Thérapeutes MTC
 Art. 53
@@ -1127,20 +1048,20 @@ les compétences requises lors de leur formation;
 Art. 54
 Conditions d'octroi de l'autorisation
 1
-L'autorisation d'exercer est accordée aux personnes ayant achevé une formation reconnue par l'OMC.
+L'autorisation d'exercer est accordée aux personnes ayant achevé une formation reconnue par l'ODS. *
 2
 
 Le requérant ou la requérante doit en principe avoir achevé une formation
 d'une durée minimale de trois ans garantissant l'acquisition de connaissances
-suffisantes dans les domaines suivants:
+suffisantes dans les domaines suivants: *
 a
 
 connaissances de base en anatomie, physiologie, pathologie, hygiène,
 psychosomatique et plantes médicinales, système et législation sanitaires,
 
-21
-
 811.111
+
+20
 
 b
 
@@ -1156,8 +1077,8 @@ La Commission spécialisée pour les médecines douces édicte des directives
 sur l'évaluation de la formation à l'intention de la DSSI. *
 5
 
-L'OMC peut reconnaître d'autres formations, pour autant qu'elles soient au
-moins équivalentes.
+L'ODS peut reconnaître d'autres formations, pour autant qu'elles soient au
+moins équivalentes. *
 
 2.20 Ostéopathes
 Art. 55
@@ -1185,9 +1106,9 @@ concernant l’examen intercantonal pour ostéopathes en Suisse 1). *
 
 RSB 439.182.6
 
-811.111
+21
 
-22
+811.111
 
 3 Approvisionnement en produits thérapeutiques *
 3.1 Pharmacies et drogueries
@@ -1215,7 +1136,7 @@ Pharmacies publiques
 Les pharmacies publiques doivent disposer des produits thérapeutiques courants et notamment des produits thérapeutiques nécessaires en cas d’urgence. *
 2
 
-Elles sont en particulier autorisées *
+Les pharmacies publiques sont en particulier autorisées *
 
 a*
 b*
@@ -1226,28 +1147,28 @@ e*
 à conserver des médicaments en réserve et à les remettre aux patients et
 patientes ou aux personnes habilitées à les utiliser,
 …
-à fabriquer des médicaments d'après une formule magistrale avec l'autorisation de l'OPHC et à les remettre,
-à fabriquer en petite quantité, avec l'autorisation de l'OPHC, des médicaments d'après une formule officinale et à les remettre à leurs clients et
+à fabriquer des médicaments d'après une formule magistrale avec l'autorisation de l'ODS et à les remettre,
+à fabriquer en petite quantité, avec l'autorisation de l'ODS, des médicaments d'après une formule officinale et à les remettre à leurs clients et
 clientes,
-à fabriquer en petite quantité, avec l'autorisation de l'OPHC, des médicaments classés dans les listes de substances C, D et E selon une formule
+à fabriquer en petite quantité, avec l'autorisation de l'ODS, des médicaments classés dans les listes de substances C, D et E selon une formule
 propre à l'établissement et à les remettre à leurs clients et clientes,
-
-23
 
 811.111
 
+22
+
 f*
 
-à effectuer, avec l'autorisation de l'OPHC, des prélèvements de sang par
+à effectuer, avec l'autorisation de l'ODS, des prélèvements de sang par
 ponction capillaire et à administrer en pharmacie les vaccins admis aux
 personnes en bonne santé dès 16 ans.
 3
 Les médicaments fabriqués conformément à l'alinéa 2, lettre e doivent être
-annoncés à l'OPHC avec l'indication de leur désignation, de leur composition et
+annoncés à l'ODS avec l'indication de leur désignation, de leur composition et
 de leur étiquetage. *
 4
 
-Elles peuvent être autorisées à ou chargées de fournir des prestations de prévention sanitaire par l'OPHC et l'OMC.
+Elles peuvent être autorisées à ou chargées de fournir des prestations de prévention sanitaire par l'ODS. *
 Art. 59
 Pharmacies d'hôpitaux
 1
@@ -1255,19 +1176,19 @@ Les pharmacies d'hôpitaux servent à l'approvisionnement pharmaceutique
 des hôpitaux.
 2
 
-Elles sont notamment autorisées
+Elles sont notamment autorisées *
 
 a*
 
 à conserver des médicaments en réserve et à les remettre aux patients et
 patientes de l'établissement,
-b * à fabriquer des médicaments d'après une formule magistrale avec l'autorisation de l'OPHC et à les remettre aux patients et patientes de l'établissement,
-c * à fabriquer en petite quantité des médicaments d'après une formule officinale avec l'autorisation de l'OPHC et à les remettre aux patients et patientes de l'établissement,
+b * à fabriquer des médicaments d'après une formule magistrale avec l'autorisation de l'ODS et à les remettre aux patients et patientes de l'établissement,
+c * à fabriquer en petite quantité des médicaments d'après une formule officinale avec l'autorisation de l'ODS et à les remettre aux patients et patientes de l'établissement,
 d * à fabriquer en petite quantité des médicaments selon une formule propre
-à l'établissement avec l'autorisation de l'OPHC et à les remettre aux patients et patientes de l'établissement.
+à l'établissement avec l'autorisation de l'ODS et à les remettre aux patients et patientes de l'établissement.
 3
 Les médicaments fabriqués conformément à l'alinéa 2, lettre d doivent être
-annoncés à l'OPHC avec l'indication de leur désignation, de leur composition et
+annoncés à l'ODS avec l'indication de leur désignation, de leur composition et
 de leur étiquetage. *
 Art. 60
 Pharmacies privées
@@ -1278,9 +1199,9 @@ Les pharmacies privées permettent à la personne titulaire de l'autorisation se
 
 RSB 811.01
 
-811.111
+23
 
-24
+811.111
 
 Art. 61
 Drogueries
@@ -1290,14 +1211,14 @@ a*
 
 à conserver en réserve des médicaments figurant dans les catégories de
 remise D et E et à les remettre au public,
-b * à fabriquer en petite quantité, avec l'autorisation de l'OPHC, des médicaments d'après une formule officinale et à les remettre à leurs clients et
+b * à fabriquer en petite quantité, avec l'autorisation de l'ODS, des médicaments d'après une formule officinale et à les remettre à leurs clients et
 clientes,
-c * à fabriquer en petite quantité, avec l'autorisation de l'OPHC, des médicaments classés dans les listes de substances D et E selon une formule
+c * à fabriquer en petite quantité, avec l'autorisation de l'ODS, des médicaments classés dans les listes de substances D et E selon une formule
 propre à l'établissement et à les remettre à leurs clients et clientes,
 d* …
 2
 Les médicaments fabriqués conformément à l'alinéa 1, lettre c doivent être
-annoncés à l'OPHC avec l'indication de leur désignation, de leur composition et
+annoncés à l'ODS avec l'indication de leur désignation, de leur composition et
 de leur étiquetage. *
 
 3.1.3 … *
@@ -1337,41 +1258,39 @@ a*
 locaux et armoires adéquats pour conserver les médicaments auxquels
 les personnes non autorisées n'ont pas accès;
 
-25
-
 811.111
-
 b*
+c
+
+24
 
 réfrigérateur pour les médicaments qui doivent être conservés à basse
 température;
 possibilités de stockage séparées, pouvant être fermées à clé, pour
 conserver les stupéfiants et les médicaments analogues.
 
-c
-
 3.1.5 Inspections
 Art. 65
 1
-Avant de délivrer l'autorisation d'exploiter, l'OPHC conduit une inspection pour
-vérifier si les conditions d'octroi sont réunies. Les inspections sont répétées périodiquement (inspections ordinaires).
+Avant de délivrer l'autorisation d'exploiter, l'ODS conduit une inspection pour
+vérifier si les conditions d'octroi sont réunies. Les inspections sont répétées périodiquement (inspections ordinaires). *
 2
 
-L'OPHC effectue des inspections supplémentaires en cas de changement de
+L'ODS effectue des inspections supplémentaires en cas de changement de
 direction et en cas de faits contraires à la présente ordonnance ou de soupçon.
 Elles peuvent intervenir en tout temps et aussi souvent que nécessaire (inspections extraordinaires). *
 3
 
-L'OPHC peut charger les pharmaciens et les pharmaciennes, les droguistes
-ou les médecins titulaires d'un diplôme fédéral d'effectuer des inspections. Les
-inspecteurs et les inspectrices sont nommés par la DSSI, sur proposition de
-l'OPHC. La DSSI fixe le montant des indemnités qui leur sont versées. *
+L'ODS peut charger les pharmaciens et les pharmaciennes, les droguistes ou
+les médecins titulaires d'un diplôme fédéral d'effectuer des inspections. La
+DSSI nomme les inspecteurs et les inspectrices sur proposition de l'ODS et fixe
+le montant des indemnités qui leur sont versées. *
 4
 
-L'OPHC peut prélever gratuitement, dans le cadre de la surveillance du marché, les échantillons nécessaires pour contrôler la sécurité des produits thérapeutiques, exiger les renseignements et les documents indispensables et demander tout autre soutien. *
+L'ODS peut prélever gratuitement, dans le cadre de la surveillance du marché, les échantillons nécessaires pour contrôler la sécurité des produits thérapeutiques, exiger les renseignements et les documents indispensables et demander tout autre soutien. *
 5
 
-L'OPHC édicte des directives assurant l'uniformisation des pratiques d'inspection. *
+Il édicte des directives assurant l'uniformisation des pratiques d'inspection. *
 
 3.1.6 Exercice personnel ou surveillance
 Art. 66
@@ -1390,9 +1309,9 @@ d–f * …
 La remise de médicaments de la catégorie D peut être effectuée uniquement
 par le ou la droguiste ou sous sa surveillance. *
 
-811.111
+25
 
-26
+811.111
 
 3.1.7 Contrôle
 Art. 67 *
@@ -1402,11 +1321,11 @@ qualité des produits thérapeutiques qui se trouvent dans les locaux de son ét
 2
 
 Les défauts constatés sur un produit thérapeutique qui peuvent compromettre
-sa fiabilité doivent être communiqués immédiatement à l’Institut suisse des produits thérapeutiques et à l’OPHC.
+sa fiabilité doivent être communiqués immédiatement à l’Institut suisse des produits thérapeutiques et à l’ODS. *
 3
 
 Les pertes de stupéfiants doivent être communiquées immédiatement à
-l'OPHC. *
+l'ODS. *
 
 3.1.8 Usage abusif de médicaments
 Art. 68
@@ -1420,7 +1339,7 @@ prendre contact avec l'auteur de l'ordonnance. *
 3
 
 Les cas graves doivent être immédiatement communiqués à l'Institut suisse
-des produits thérapeutiques et à l'OPHC.
+des produits thérapeutiques et à l'ODS. *
 
 3.1.9 Ordonnances médicales *
 Art. 69
@@ -1438,22 +1357,22 @@ a été délivrée par un professionnel ou une professionnelle autorisée et
 porte son nom et l'adresse de son cabinet;
 indique la désignation, la teneur en substances actives et la forme galénique du médicament, la taille et la quantité des emballages à remettre
 ainsi que la posologie;
-est un original daté et signé ou porte une signature électronique au sens
-de l'article 14, alinéa 2bis du Code des obligations (CO)1);
+est un original daté et signé ou porte une signature électronique qualifiée
+au sens de l'article 14, alinéa 2bis du Code des obligations (CO)1);
 porte le nom et l'année de naissance du patient ou de la patiente.
 
 RS 220
 
-27
-
 811.111
+
+26
 
 2
 
 Si le pharmacien ou la pharmacienne constate ou soupçonne des risques
 d'interactions avec d'autres médicaments utilisés par le patient ou la patiente
 ou l'existence d'une erreur de la part de la personne ayant délivré l'ordonnance
-médicale, il ou elle doit prendre contact sans tarder avec l'auteur de l'ordonnance avant de l'exécuter. *
+médicale, il ou elle doit prendre contact sans tarder avec l'auteur de l'ordonnance avant d'exécuter la prescription. *
 3
 
 Le pharmacien ou la pharmacienne est tenue de donner des informations au
@@ -1462,9 +1381,11 @@ patient ou à la patiente sur l’usage correct des produits thérapeutiques pre
 
 Si le pharmacien ou la pharmacienne suppose que l'ordonnance est fausse
 ou a été falsifiée, il ou elle doit contacter le professionnel ou la professionnelle
-de la santé concernée avant de l'exécuter. Si cela s'avère impossible, il ou elle
-dispense la quantité minimale du médicament, en cas de falsification présumée, et informe le professionnel ou la professionnelle concernée a posteriori.
-Les ordonnances dont l'authenticité est mise en doute ne doivent pas être exé cutées. Elles doivent être conservées et envoyées à l'OPHC. *
+de la santé concernée avant d'exécuter la prescription. Si tout contact s'avère
+impossible, il ou elle dispense la quantité minimale du médicament, en cas de
+falsification présumée, et informe le professionnel ou la professionnelle concernée a posteriori. Les ordonnances dont l'authenticité est mise en doute ne
+doivent pas être exécutées. Elles doivent être conservées et envoyées à
+l'ODS. *
 5
 
 Le pharmacien ou la pharmacienne peut vérifier l'identité du patient ou de la
@@ -1494,9 +1415,9 @@ exclure le renouvellement du médicament.
 
 RS 832.10
 
-811.111
+27
 
-28
+811.111
 
 Art. 72
 Identification
@@ -1517,9 +1438,8 @@ de médicaments soumis à ordonnance,
 de médicaments fabriqués selon une formule magistrale,
 de médicaments délivrés autrement que dans leur emballage d'origine
 (sine confectione),
-d * d'autres produits thérapeutiques spécifiés par l'OPHC particulièrement
-susceptibles d'être utilisés à des fins abusives ou qui nécessitent, pour
-des raisons différentes, d'être traités avec une grande prudence.
+d * d'autres produits thérapeutiques spécifiés par l'ODS particulièrement susceptibles d'être utilisés à des fins abusives ou qui nécessitent, pour des
+raisons différentes, d'être traités avec une grande prudence.
 2
 Ces notes doivent indiquer
 a*
@@ -1550,9 +1470,9 @@ posologie doit être apposée sur les médicaments remis sur ordonnance. *
 
 …*
 
-29
-
 811.111
+
+28
 
 3.2 Autres professionnels de la santé
 3.2.1 … *
@@ -1560,9 +1480,9 @@ Art. 75 *
 Prescription, remise et utilisation de produits thérapeutiques *
 1
 La prescription, la remise et l'utilisation de produits thérapeutiques sont régies
-par les articles 23 à 26 et l'article 48 LPTh 1), les articles 23 à 27b OMéd2), ainsi
+par les articles 23 à 26 et l'article 48 LPTh, les articles 23 à 27b OMéd, ainsi
 que les articles 16 à 20 de l'ordonnance du 17 octobre 2001 sur les dispositifs
-médicaux (ODim)3).
+médicaux (ODim)1). *
 2
 
 Sont autorisés à utiliser des médicaments non soumis à ordonnance et soumis à ordonnance (art. 27a, al. 1 et 2 OMéd) les professionnels de la santé suivants:
@@ -1583,7 +1503,7 @@ ambulanciers et ambulancières.
 Les pharmaciens et les pharmaciennes sont habilités à utiliser les médicaments visés à l'article 19, alinéa 2. *
 3
 
-L'OPHC précise les médicaments soumis à ordonnance que les personnes visées à l'alinéa 2, lettres c à f peuvent utiliser (art. 27a, al. 3 OMéd).
+L'ODS précise les médicaments soumis à ordonnance que les personnes visées à l'alinéa 2, lettres c à f peuvent utiliser (art. 27a, al. 3 OMéd). *
 4
 
 Sont autorisés à utiliser des médicaments non soumis à ordonnance habituellement employés dans le cadre de leur activité les professionnels de la santé
@@ -1601,21 +1521,18 @@ homéopathes,
 thérapeutes MTC.
 5
 Les personnes autorisées à tenir une pharmacie privée au sens de l'article 32
-LSP4) doivent signaler à leurs patients et patientes que les médicaments
+LSP2) doivent signaler à leurs patients et patientes que les médicaments
 peuvent leur être remis par leur pharmacie privée ou par une pharmacie publique de leur choix.
+
 1)
 2)
-3)
-4)
 
-RS 812.21
-RS 812.212.21
 RS 812.213
 RSB 811.01
 
-811.111
+29
 
-30
+811.111
 
 6
 
@@ -1664,9 +1581,9 @@ perd sa validité.
 RSB 154.21
 RSB 155.21
 
-31
-
 811.111
+
+30
 
 Art. 89
 Activités nouvellement soumises à autorisation
@@ -1709,9 +1626,9 @@ des médecins, des dentistes et des vétérinaires (RSB 811.113),
 
 RSB 154.21
 
-811.111
+31
 
-32
+811.111
 
 13. ordonnance du 21 mars 1990 sur les pharmacies publiques et privées ainsi que les pharmacies d'hôpitaux (ordonnance sur les pharmacies) (RSB
 813.41),
@@ -1734,9 +1651,9 @@ Au nom du Conseil-exécutif,
 le président: Luginbühl
 le chancelier: Nuspliger
 
-33
-
 811.111
+
+32
 
 Tableau des modifications par date de décision
 Décision
@@ -1957,7 +1874,7 @@ introduit
 05-124
 05-124
 
-811.111
+33
 Décision
 26.10.2005
 26.10.2005
@@ -2004,7 +1921,7 @@ Décision
 26.10.2005
 26.10.2005
 
-34
+811.111
 Entrée en vigueur
 01.01.2006
 01.01.2006
@@ -2192,7 +2109,7 @@ abrogé
 05-124
 05-124
 
-35
+811.111
 Décision
 26.10.2005
 26.10.2005
@@ -2239,7 +2156,7 @@ Décision
 27.10.2010
 27.10.2010
 
-811.111
+34
 Entrée en vigueur
 01.01.2006
 01.01.2006
@@ -2357,8 +2274,8 @@ abrogé
 abrogé
 introduit
 introduit
-modifié
 titre modifié
+modifié
 introduit
 introduit
 modifié
@@ -2427,7 +2344,7 @@ modifié
 10-96
 10-96
 
-811.111
+35
 Décision
 27.10.2010
 27.10.2010
@@ -2474,7 +2391,7 @@ Décision
 15.11.2017
 15.11.2017
 
-36
+811.111
 Entrée en vigueur
 01.01.2011
 01.01.2011
@@ -2662,7 +2579,7 @@ introduit
 18-009
 18-009
 
-37
+811.111
 Décision
 16.12.2020
 16.12.2020
@@ -2674,8 +2591,42 @@ Décision
 16.12.2020
 16.12.2020
 16.12.2020
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
 
-811.111
+36
 Entrée en vigueur
 01.03.2021
 01.03.2021
@@ -2687,6 +2638,40 @@ Entrée en vigueur
 01.03.2021
 01.03.2021
 01.03.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
 
 Elément
 
@@ -2704,6 +2689,40 @@ Art. 54 al. 4
 Art. 65 al. 3
 Art. 86 al. 1
 Art. 87 al. 1
+Art. 11
+Art. 12
+Art. 13
+Art. 14
+Art. 14a
+Art. 19 al. 2
+Art. 26 al. 2
+Art. 28 al. 2
+Art. 29 al. 2
+Art. 30 al. 2
+Art. 32 al. 2
+Art. 36 al. 1
+Art. 40 al. 2
+Art. 42 al. 2
+Art. 44 al. 1
+Art. 44 al. 2
+Art. 44 al. 3
+Art. 44 al. 5
+Art. 46 al. 2
+Art. 48 al. 1
+Art. 48 al. 2
+Art. 48 al. 5
+Art. 50 al. 1
+Art. 50 al. 2
+Art. 50 al. 5
+Art. 52 al. 1
+Art. 52 al. 2
+Art. 52 al. 5
+Art. 54 al. 1
+Art. 54 al. 2
+Art. 54 al. 5
+Art. 58 al. 2
+Art. 58 al. 2, c
+Art. 58 al. 2, d
 
 modifié
 titre modifié
@@ -2715,6 +2734,40 @@ modifié
 modifié
 modifié
 modifié
+abrogé
+abrogé
+abrogé
+abrogé
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 
 21-001
 21-001
@@ -2726,6 +2779,190 @@ modifié
 21-001
 21-001
 21-001
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+
+37
+Décision
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+
+811.111
+Entrée en vigueur
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 58 al. 2, e
+Art. 58 al. 2, f
+Art. 58 al. 3
+Art. 58 al. 4
+Art. 59 al. 2
+Art. 59 al. 2, b
+Art. 59 al. 2, c
+Art. 59 al. 2, d
+Art. 59 al. 3
+Art. 61 al. 1, b
+Art. 61 al. 1, c
+Art. 61 al. 2
+Art. 65 al. 1
+Art. 65 al. 2
+Art. 65 al. 3
+Art. 65 al. 4
+Art. 65 al. 5
+Art. 67 al. 2
+Art. 67 al. 3
+Art. 68 al. 3
+Art. 69 al. 1, c
+Art. 69 al. 2
+Art. 69 al. 4
+Art. 73 al. 1, d
+Art. 73 al. 2, a
+Art. 75 al. 1
+Art. 75 al. 3
+
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
 
 811.111
 
@@ -2770,13 +3007,13 @@ Art. 9
 Art. 10 al. 2, a
 Art. 10 al. 2, b
 Art. 10 al. 2, b
+Art. 11
 Art. 11 al. 1, e
 Art. 11 al. 2
 Art. 11 al. 4
+Art. 12
 Art. 12 al. 3
 Art. 12 al. 3, c
-Art. 13
-Art. 13
 
 24.10.2001
 26.10.2005
@@ -2812,13 +3049,13 @@ Art. 13
 15.11.2017
 26.10.2005
 27.10.2010
+30.06.2021
 26.10.2005
 15.11.2017
 26.10.2005
+30.06.2021
 26.10.2005
 15.11.2017
-27.10.2010
-16.12.2020
 
 Entrée en vigueur
 01.01.2002
@@ -2855,13 +3092,13 @@ Entrée en vigueur
 01.01.2018
 01.01.2006
 01.01.2011
+01.08.2021
 01.01.2006
 01.01.2018
 01.01.2006
+01.08.2021
 01.01.2006
 01.01.2018
-01.01.2011
-01.03.2021
 
 Modification
 
@@ -2901,13 +3138,13 @@ abrogé
 modifié
 modifié
 modifié
+abrogé
 modifié
 abrogé
 modifié
+abrogé
 introduit
 modifié
-modifié
-titre modifié
 
 01-79
 05-124
@@ -2943,13 +3180,13 @@ titre modifié
 18-009
 05-124
 10-96
+21-057
 05-124
 18-009
 05-124
+21-057
 05-124
 18-009
-10-96
-21-001
 
 39
 
@@ -2959,14 +3196,20 @@ Elément
 
 Décision
 
+Art. 13
+Art. 13
+Art. 13
 Art. 13 al. 1
 Art. 13 al. 1
+Art. 14
 Art. 14 al. 1
 Art. 14 al. 1, a
+Art. 14a
 Art. 15 al. 2, f
 Art. 16 al. 1
 Art. 18
 Art. 19 al. 1
+Art. 19 al. 2
 Art. 19 al. 2
 Art. 20
 Art. 20 al. 2
@@ -2981,38 +3224,38 @@ Art. 24 al. 5
 Art. 24 al. 6
 Titre 2.6
 Art. 25 al. 1, d
+Art. 26 al. 2
 Titre 2.7
 Art. 27 al. 1
 Art. 27 al. 1, c
 Art. 28 al. 1
+Art. 28 al. 2
 Art. 29 al. 2
+Art. 29 al. 2
+Art. 30 al. 2
+Art. 32 al. 2
 Art. 33 al. 3
 Art. 34
 Art. 34 al. 1
 Art. 34 al. 2
 Art. 34 al. 3
 Art. 34 al. 4
-Art. 34 al. 5
-Art. 35 al. 1
-Art. 36 al. 2, b
-Art. 38 al. 1
-Art. 39 al. 1, d
-Art. 43 al. 3
-Art. 44 al. 4
-Art. 45 al. 1, f
-Art. 46 al. 1
-Art. 47 al. 1, c
-Art. 48 al. 4
 
+27.10.2010
+16.12.2020
+30.06.2021
 26.10.2005
 16.12.2020
+30.06.2021
 27.10.2010
 27.10.2010
+30.06.2021
 26.10.2005
 27.10.2010
 27.10.2010
 15.11.2017
 15.11.2017
+30.06.2021
 27.10.2010
 15.11.2017
 26.10.2005
@@ -3026,39 +3269,39 @@ Art. 48 al. 4
 15.11.2017
 26.10.2005
 26.10.2005
+30.06.2021
 26.10.2005
 26.10.2005
 26.10.2005
 15.11.2017
+30.06.2021
 26.10.2005
+30.06.2021
+30.06.2021
+30.06.2021
 27.10.2010
 27.10.2010
 27.10.2010
 27.10.2010
 27.10.2010
 27.10.2010
-27.10.2010
-27.10.2010
-27.10.2010
-26.10.2005
-26.10.2005
-26.10.2005
-13.06.2007
-26.10.2005
-27.10.2010
-26.10.2005
-16.12.2020
 
 Entrée en vigueur
+01.01.2011
+01.03.2021
+01.08.2021
 01.01.2006
 01.03.2021
+01.08.2021
 01.01.2011
 01.01.2011
+01.08.2021
 01.01.2006
 01.01.2011
 01.01.2011
 01.01.2018
 01.01.2018
+01.08.2021
 01.01.2011
 01.01.2018
 01.01.2006
@@ -3072,43 +3315,43 @@ Entrée en vigueur
 01.01.2018
 01.01.2006
 01.01.2006
+01.08.2021
 01.01.2006
 01.01.2006
 01.01.2006
 01.01.2018
+01.08.2021
 01.01.2006
+01.08.2021
+01.08.2021
+01.08.2021
 01.01.2011
 01.01.2011
 01.01.2011
 01.01.2011
 01.01.2011
 01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2006
-01.01.2006
-01.01.2006
-01.08.2007
-01.01.2006
-01.01.2011
-01.01.2006
-01.03.2021
 
 Modification
 
 Référence ROB
 
 modifié
+titre modifié
+abrogé
 modifié
 modifié
+abrogé
 modifié
+modifié
+introduit
 abrogé
 modifié
 modifié
 modifié
 introduit
 modifié
+modifié
 introduit
 abrogé
 modifié
@@ -3123,7 +3366,12 @@ modifié
 abrogé
 modifié
 modifié
+modifié
 abrogé
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 abrogé
@@ -3132,27 +3380,22 @@ modifié
 modifié
 modifié
 modifié
-abrogé
-modifié
-modifié
-modifié
-abrogé
-abrogé
-abrogé
-abrogé
-modifié
-modifié
-modifié
 
+10-96
+21-001
+21-057
 05-124
 21-001
+21-057
 10-96
 10-96
+21-057
 05-124
 10-96
 10-96
 18-009
 18-009
+21-057
 10-96
 18-009
 05-124
@@ -3166,28 +3409,22 @@ modifié
 18-009
 05-124
 05-124
+21-057
 05-124
 05-124
 05-124
 18-009
+21-057
 05-124
+21-057
+21-057
+21-057
 10-96
 10-96
 10-96
 10-96
 10-96
 10-96
-10-96
-10-96
-10-96
-05-124
-05-124
-05-124
-07-69
-05-124
-10-96
-05-124
-21-001
 
 811.111
 
@@ -3197,139 +3434,139 @@ Elément
 
 Décision
 
+Art. 34 al. 5
+Art. 35 al. 1
+Art. 36 al. 1
+Art. 36 al. 2, b
+Art. 38 al. 1
+Art. 39 al. 1, d
+Art. 40 al. 2
+Art. 42 al. 2
+Art. 43 al. 3
+Art. 44 al. 1
+Art. 44 al. 2
+Art. 44 al. 3
+Art. 44 al. 4
+Art. 44 al. 5
+Art. 45 al. 1, f
+Art. 46 al. 1
+Art. 46 al. 2
+Art. 47 al. 1, c
+Art. 48 al. 1
+Art. 48 al. 2
+Art. 48 al. 4
+Art. 48 al. 5
 Art. 49 al. 1
+Art. 50 al. 1
+Art. 50 al. 2
 Art. 50 al. 4
+Art. 50 al. 5
+Art. 52 al. 1
+Art. 52 al. 2
 Art. 52 al. 4
+Art. 52 al. 5
 Art. 53 al. 1, c
+Art. 54 al. 1
+Art. 54 al. 2
 Art. 54 al. 4
+Art. 54 al. 5
 Art. 56 al. 1
 Titre 3
 Art. 57 al. 2
 Art. 58 al. 1
 Art. 58 al. 2
+Art. 58 al. 2
 Art. 58 al. 2, a
 Art. 58 al. 2, b
-Art. 58 al. 2, c
-Art. 58 al. 2, d
-Art. 58 al. 2, e
-Art. 58 al. 2, e
-Art. 58 al. 2, f
-Art. 58 al. 3
-Art. 59 al. 2, a
-Art. 59 al. 2, b
-Art. 59 al. 2, c
-Art. 59 al. 2, d
-Art. 59 al. 3
-Art. 61 al. 1, a
-Art. 61 al. 1, b
-Art. 61 al. 1, c
-Art. 61 al. 1, d
-Art. 61 al. 2
-Titre 3.1.3
-Art. 62 al. 1
-Art. 63
-Art. 63 al. 1
-Art. 63 al. 2
-Art. 63 al. 4
-Art. 63 al. 5
-Art. 64 al. 1, a
-Art. 64 al. 1, b
-Art. 65 al. 2
-Art. 65 al. 3
-Art. 65 al. 3
-Art. 65 al. 3
-Art. 65 al. 4
-Art. 65 al. 5
-Art. 66 al. 1
 
+27.10.2010
+27.10.2010
+30.06.2021
+27.10.2010
 26.10.2005
-16.12.2020
-16.12.2020
 26.10.2005
+30.06.2021
+30.06.2021
+26.10.2005
+30.06.2021
+30.06.2021
+30.06.2021
+13.06.2007
+30.06.2021
+26.10.2005
+27.10.2010
+30.06.2021
+26.10.2005
+30.06.2021
+30.06.2021
 16.12.2020
+30.06.2021
+26.10.2005
+30.06.2021
+30.06.2021
+16.12.2020
+30.06.2021
+30.06.2021
+30.06.2021
+16.12.2020
+30.06.2021
+26.10.2005
+30.06.2021
+30.06.2021
+16.12.2020
+30.06.2021
 27.10.2010
 26.10.2005
 26.10.2005
 26.10.2005
 15.11.2017
-26.10.2005
-26.10.2005
-26.10.2005
-26.10.2006
-26.10.2005
-15.11.2017
-15.11.2017
-26.10.2005
-26.10.2005
-26.10.2005
-26.10.2005
-26.10.2005
-26.10.2005
-26.10.2005
-26.10.2005
-26.10.2005
-26.10.2005
-26.10.2005
-26.10.2005
-26.10.2005
-26.10.2005
-26.10.2005
-26.10.2005
-15.11.2017
-26.10.2005
-26.10.2005
-26.10.2005
-15.11.2017
-26.10.2005
-15.11.2017
-16.12.2020
-26.10.2005
+30.06.2021
 26.10.2005
 26.10.2005
 
 Entrée en vigueur
+01.01.2011
+01.01.2011
+01.08.2021
+01.01.2011
 01.01.2006
-01.03.2021
-01.03.2021
 01.01.2006
+01.08.2021
+01.08.2021
+01.01.2006
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2007
+01.08.2021
+01.01.2006
+01.01.2011
+01.08.2021
+01.01.2006
+01.08.2021
+01.08.2021
 01.03.2021
+01.08.2021
+01.01.2006
+01.08.2021
+01.08.2021
+01.03.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.03.2021
+01.08.2021
+01.01.2006
+01.08.2021
+01.08.2021
+01.03.2021
+01.08.2021
 01.01.2011
 01.01.2006
 01.01.2006
 01.01.2006
 01.01.2018
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2018
-01.01.2018
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2018
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2018
-01.01.2006
-01.01.2018
-01.03.2021
-01.01.2006
+01.08.2021
 01.01.2006
 01.01.2006
 
@@ -3337,6 +3574,34 @@ Modification
 
 Référence ROB
 
+abrogé
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+abrogé
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -3348,82 +3613,54 @@ modifié
 modifié
 modifié
 modifié
-abrogé
 modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-modifié
-modifié
-modifié
-modifié
-introduit
 modifié
 modifié
 modifié
 abrogé
-introduit
-abrogé
-abrogé
-titre modifié
-modifié
-abrogé
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
 
+10-96
+10-96
+21-057
+10-96
 05-124
-21-001
-21-001
 05-124
+21-057
+21-057
+05-124
+21-057
+21-057
+21-057
+07-69
+21-057
+05-124
+10-96
+21-057
+05-124
+21-057
+21-057
 21-001
+21-057
+05-124
+21-057
+21-057
+21-001
+21-057
+21-057
+21-057
+21-001
+21-057
+05-124
+21-057
+21-057
+21-001
+21-057
 10-96
 05-124
 05-124
 05-124
 18-009
-05-124
-05-124
-05-124
-05-124
-05-124
-18-009
-18-009
-05-124
-05-124
-05-124
-05-124
-05-124
-05-124
-05-124
-05-124
-05-124
-05-124
-05-124
-05-124
-05-124
-05-124
-05-124
-05-124
-18-009
-05-124
-05-124
-05-124
-18-009
-05-124
-18-009
-21-001
-05-124
+21-057
 05-124
 05-124
 
@@ -3435,6 +3672,251 @@ Elément
 
 Décision
 
+Art. 58 al. 2, c
+Art. 58 al. 2, c
+Art. 58 al. 2, d
+Art. 58 al. 2, d
+Art. 58 al. 2, e
+Art. 58 al. 2, e
+Art. 58 al. 2, e
+Art. 58 al. 2, f
+Art. 58 al. 2, f
+Art. 58 al. 3
+Art. 58 al. 3
+Art. 58 al. 4
+Art. 59 al. 2
+Art. 59 al. 2, a
+Art. 59 al. 2, b
+Art. 59 al. 2, b
+Art. 59 al. 2, c
+Art. 59 al. 2, c
+Art. 59 al. 2, d
+Art. 59 al. 2, d
+Art. 59 al. 3
+Art. 59 al. 3
+Art. 61 al. 1, a
+Art. 61 al. 1, b
+Art. 61 al. 1, b
+Art. 61 al. 1, c
+Art. 61 al. 1, c
+Art. 61 al. 1, d
+Art. 61 al. 2
+Art. 61 al. 2
+Titre 3.1.3
+Art. 62 al. 1
+Art. 63
+Art. 63 al. 1
+Art. 63 al. 2
+Art. 63 al. 4
+Art. 63 al. 5
+Art. 64 al. 1, a
+Art. 64 al. 1, b
+Art. 65 al. 1
+Art. 65 al. 2
+Art. 65 al. 2
+Art. 65 al. 3
+Art. 65 al. 3
+
+26.10.2005
+30.06.2021
+26.10.2006
+30.06.2021
+26.10.2005
+15.11.2017
+30.06.2021
+15.11.2017
+30.06.2021
+26.10.2005
+30.06.2021
+30.06.2021
+30.06.2021
+26.10.2005
+26.10.2005
+30.06.2021
+26.10.2005
+30.06.2021
+26.10.2005
+30.06.2021
+26.10.2005
+30.06.2021
+26.10.2005
+26.10.2005
+30.06.2021
+26.10.2005
+30.06.2021
+26.10.2005
+26.10.2005
+30.06.2021
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+15.11.2017
+26.10.2005
+26.10.2005
+26.10.2005
+30.06.2021
+15.11.2017
+30.06.2021
+26.10.2005
+15.11.2017
+
+Entrée en vigueur
+01.01.2006
+01.08.2021
+01.01.2006
+01.08.2021
+01.01.2006
+01.01.2018
+01.08.2021
+01.01.2018
+01.08.2021
+01.01.2006
+01.08.2021
+01.08.2021
+01.08.2021
+01.01.2006
+01.01.2006
+01.08.2021
+01.01.2006
+01.08.2021
+01.01.2006
+01.08.2021
+01.01.2006
+01.08.2021
+01.01.2006
+01.01.2006
+01.08.2021
+01.01.2006
+01.08.2021
+01.01.2006
+01.01.2006
+01.08.2021
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2018
+01.01.2006
+01.01.2006
+01.01.2006
+01.08.2021
+01.01.2018
+01.08.2021
+01.01.2006
+01.01.2018
+
+Modification
+
+Référence ROB
+
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+introduit
+modifié
+abrogé
+abrogé
+titre modifié
+modifié
+abrogé
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+
+05-124
+21-057
+05-124
+21-057
+05-124
+18-009
+21-057
+18-009
+21-057
+05-124
+21-057
+21-057
+21-057
+05-124
+05-124
+21-057
+05-124
+21-057
+05-124
+21-057
+05-124
+21-057
+05-124
+05-124
+21-057
+05-124
+21-057
+05-124
+05-124
+21-057
+05-124
+05-124
+05-124
+05-124
+05-124
+18-009
+05-124
+05-124
+05-124
+21-057
+18-009
+21-057
+05-124
+18-009
+
+811.111
+
+42
+
+Elément
+
+Décision
+
+Art. 65 al. 3
+Art. 65 al. 3
+Art. 65 al. 4
+Art. 65 al. 4
+Art. 65 al. 5
+Art. 65 al. 5
+Art. 66 al. 1
 Art. 66 al. 1, a
 Art. 66 al. 1, b
 Art. 66 al. 1, c
@@ -3443,15 +3925,21 @@ Art. 66 al. 1, e
 Art. 66 al. 1, f
 Art. 66 al. 2
 Art. 67
+Art. 67 al. 2
+Art. 67 al. 3
 Art. 67 al. 3
 Art. 68 al. 1
 Art. 68 al. 2
+Art. 68 al. 3
 Titre 3.1.9
 Art. 69 al. 1
 Art. 69 al. 1, b
 Art. 69 al. 1, c
+Art. 69 al. 1, c
+Art. 69 al. 2
 Art. 69 al. 2
 Art. 69 al. 3
+Art. 69 al. 4
 Art. 69 al. 4
 Art. 69 al. 5
 Art. 70
@@ -3464,6 +3952,202 @@ Art. 73 al. 1, a
 Art. 73 al. 1, b
 Art. 73 al. 1, c
 Art. 73 al. 1, d
+Art. 73 al. 1, d
+Art. 73 al. 2, a
+
+16.12.2020
+30.06.2021
+26.10.2005
+30.06.2021
+26.10.2005
+30.06.2021
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2006
+30.06.2021
+15.11.2017
+30.06.2021
+26.10.2005
+26.10.2005
+30.06.2021
+26.10.2005
+26.10.2005
+15.11.2017
+15.11.2017
+30.06.2021
+26.10.2005
+30.06.2021
+26.10.2005
+26.10.2005
+30.06.2021
+15.11.2017
+26.10.2005
+26.10.2005
+26.10.2005
+15.11.2017
+26.10.2005
+15.11.2017
+15.11.2017
+26.10.2005
+26.10.2005
+26.10.2005
+30.06.2021
+26.10.2005
+
+Entrée en vigueur
+01.03.2021
+01.08.2021
+01.01.2006
+01.08.2021
+01.01.2006
+01.08.2021
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.08.2021
+01.01.2018
+01.08.2021
+01.01.2006
+01.01.2006
+01.08.2021
+01.01.2006
+01.01.2006
+01.01.2018
+01.01.2018
+01.08.2021
+01.01.2006
+01.08.2021
+01.01.2006
+01.01.2006
+01.08.2021
+01.01.2018
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2018
+01.01.2006
+01.01.2018
+01.01.2018
+01.01.2006
+01.01.2006
+01.01.2006
+01.08.2021
+01.01.2006
+
+Modification
+
+Référence ROB
+
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+abrogé
+modifié
+modifié
+abrogé
+abrogé
+abrogé
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+
+21-001
+21-057
+05-124
+21-057
+05-124
+21-057
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+21-057
+18-009
+21-057
+05-124
+05-124
+21-057
+05-124
+05-124
+18-009
+18-009
+21-057
+05-124
+21-057
+05-124
+05-124
+21-057
+18-009
+05-124
+05-124
+05-124
+18-009
+05-124
+18-009
+18-009
+05-124
+05-124
+05-124
+21-057
+05-124
+
+43
+
+811.111
+
+Elément
+
+Décision
+
 Art. 73 al. 2, a
 Art. 74
 Art. 74 al. 1
@@ -3473,206 +4157,14 @@ Art. 74 al. 3
 Titre 3.2.1
 Art. 75
 Art. 75
+Art. 75 al. 1
 Art. 75 al. 2a
+Art. 75 al. 3
 Art. 75 al. 6
 Titre 3.2.2
 Art. 76
 Art. 77
 Art. 78
-
-26.10.2005
-26.10.2005
-26.10.2005
-26.10.2005
-26.10.2005
-26.10.2005
-26.10.2005
-26.10.2006
-15.11.2017
-26.10.2005
-26.10.2005
-26.10.2005
-26.10.2005
-15.11.2017
-15.11.2017
-26.10.2005
-26.10.2005
-26.10.2005
-15.11.2017
-26.10.2005
-26.10.2005
-26.10.2005
-15.11.2017
-26.10.2005
-15.11.2017
-15.11.2017
-26.10.2005
-26.10.2005
-26.10.2005
-26.10.2005
-26.10.2005
-26.10.2005
-26.10.2005
-15.11.2017
-26.10.2005
-26.10.2005
-26.10.2005
-26.10.2005
-15.11.2017
-15.11.2017
-26.10.2005
-26.10.2005
-26.10.2005
-26.10.2005
-
-Entrée en vigueur
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2018
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2018
-01.01.2018
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2018
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2018
-01.01.2006
-01.01.2018
-01.01.2018
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2018
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2018
-01.01.2018
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-
-Modification
-
-Référence ROB
-
-abrogé
-modifié
-modifié
-abrogé
-abrogé
-abrogé
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-titre modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-titre modifié
-modifié
-modifié
-modifié
-abrogé
-abrogé
-modifié
-titre modifié
-introduit
-introduit
-abrogé
-abrogé
-abrogé
-abrogé
-
-05-124
-05-124
-05-124
-05-124
-05-124
-05-124
-05-124
-05-124
-18-009
-05-124
-05-124
-05-124
-05-124
-18-009
-18-009
-05-124
-05-124
-05-124
-18-009
-05-124
-05-124
-05-124
-18-009
-05-124
-18-009
-18-009
-05-124
-05-124
-05-124
-05-124
-05-124
-05-124
-05-124
-18-009
-05-124
-05-124
-05-124
-05-124
-18-009
-18-009
-05-124
-05-124
-05-124
-05-124
-
-811.111
-
-42
-
-Elément
-
-Décision
-
 Art. 79
 Art. 80
 Art. 81
@@ -3684,6 +4176,23 @@ Art. 87 al. 1
 Titre T1
 Art. T1-1
 
+30.06.2021
+26.10.2005
+26.10.2005
+26.10.2005
+15.11.2017
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+30.06.2021
+15.11.2017
+30.06.2021
+15.11.2017
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
 26.10.2005
 26.10.2005
 26.10.2005
@@ -3696,6 +4205,23 @@ Art. T1-1
 27.10.2010
 
 Entrée en vigueur
+01.08.2021
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2018
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.08.2021
+01.01.2018
+01.08.2021
+01.01.2018
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
 01.01.2006
 01.01.2006
 01.01.2006
@@ -3711,6 +4237,23 @@ Modification
 
 Référence ROB
 
+modifié
+titre modifié
+modifié
+modifié
+modifié
+abrogé
+abrogé
+modifié
+titre modifié
+modifié
+introduit
+modifié
+introduit
+abrogé
+abrogé
+abrogé
+abrogé
 abrogé
 abrogé
 abrogé
@@ -3722,6 +4265,23 @@ modifié
 introduit
 introduit
 
+21-057
+05-124
+05-124
+05-124
+18-009
+05-124
+05-124
+05-124
+05-124
+21-057
+18-009
+21-057
+18-009
+05-124
+05-124
+05-124
+05-124
 05-124
 05-124
 05-124
