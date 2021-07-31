@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "415.0.11"
 title: "Reglement für das Lehrpersonal, das der Direktion für Erziehung, Kultur und Sport untersteht"
 lang: "de"
-version: "2018-05-01"
-source: "https://www.lexfind.ch/tolv/22591/de"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/207908/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5153"
 format: "pdf"
 ---
@@ -12,13 +12,12 @@ format: "pdf"
 415.0.11
 Reglement für das Lehrpersonal, das der Direktion für
 Erziehung, Kultur und Sport untersteht (LPR)
-vom 14.03.2016 (Fassung in Kraft getreten am 01.05.2018)
+vom 14.03.2016 (Fassung in Kraft getreten am 01.08.2021)
 
 Der Staatsrat des Kantons Freiburg
-gestützt auf das Gesetz vom 17. Oktober 2001 über das Staatspersonal
-(StPG) und das dazugehörige Reglement vom 17. Dezember 2002 (StPR);
-gestützt auf das Gesetz vom 9. September 2014 über die obligatorische
-Schule;
+gestützt auf das Gesetz vom 17. Oktober 2001 über das Staatspersonal (StPG)
+und das dazugehörige Reglement vom 17. Dezember 2002 (StPR);
+gestützt auf das Gesetz vom 9. September 2014 über die obligatorische Schule;
 gestützt auf das Gesetz vom 11. April 1991 über die Mittelschulen und das
 dazugehörige Reglement vom 27. Juni 1995;
 auf Antrag der Direktion für Erziehung, Kultur und Sport,
@@ -31,9 +30,9 @@ Allgemeine Bestimmungen
 Art. 1
 Gegenstand
 1
-Dieses Reglement beinhaltet besondere und ergänzende Bestimmungen
-zur Gesetzgebung über das Staatspersonal, zur Gesetzgebung über die obligatorische Schule sowie zur Gesetzgebung über den Mittelschulunterricht
-für das Lehrpersonal.
+Dieses Reglement beinhaltet besondere und ergänzende Bestimmungen zur
+Gesetzgebung über das Staatspersonal, zur Gesetzgebung über die obligatorische Schule sowie zur Gesetzgebung über den Mittelschulunterricht für das
+Lehrpersonal.
 Art. 2
 Geltungsbereich
 1
@@ -56,7 +55,7 @@ Lehrpersonal – R
 
 b)
 
-die Lehrpersonen und die Vorsteherinnen und Vorsteher der Mittelschulen.
+die Lehrpersonen der Mittelschulen.
 
 Art. 4
 Amt für Ressourcen
@@ -64,19 +63,17 @@ Amt für Ressourcen
 Das Amt für Ressourcen ist die Verwaltungseinheit, die das Personal der
 Direktion verwaltet.
 2
-Die Direktion als Anstellungsbehörde des Lehrpersonals kann einen Teil
-ihrer Befugnisse in der Personalverwaltung an das Amt für Ressourcen delegieren.
+Die Direktion als Anstellungsbehörde des Lehrpersonals kann einen Teil ihrer Befugnisse in der Personalverwaltung an das Amt für Ressourcen delegieren.
 Art. 5
 
 Befugnisse der Dienstchefinnen und Dienstchefs und Kompetenzübertragung
 1
 Die Befugnisse, die nach den Artikeln 67 Abs. 1 und 2, 68 Abs. 1 Bst. a, 70
 Abs. 1 Bst. a für Urlaube bis zu einem Tag, 79 Abs. 2 und 123 Abs. 2 StPR
-den Dienstchefinnen und Dienstchefs zustehen, werden von der Schulleitung ausgeübt.
+den Dienstchefinnen und Dienstchefs zustehen, werden von der Schulleitung
+ausgeübt.
 2
-Die übrigen Befugnisse der Dienstchefinnen und Dienstchefs nach dem
-Reglement über das Staatspersonal werden je nach Unterrichtsstufe von den
-zuständigen Dienstchefinnen und Dienstchefs der Direktion ausgeübt.
+Die übrigen Befugnisse der Dienstchefinnen und Dienstchefs nach dem Reglement über das Staatspersonal werden je nach Unterrichtsstufe von den zuständigen Dienstchefinnen und Dienstchefs der Direktion ausgeübt.
 2
 
 Anstellungsverfahren
@@ -92,8 +89,7 @@ Beschäftigungsgrad von 20 % und weniger werden in der Regel nicht ausgeschriebe
 Die Direktion kann auf eine externe Ausschreibung verzichten, wenn die
 Stelle voraussichtlich intern besetzt werden kann.
 4
-Die Stellenausschreibung erfolgt, sobald die Vakanz bekannt ist, jedoch
-frühestens sechs Monate, bevor die Stelle frei wird.
+Die Stellenausschreibung erfolgt, sobald die Vakanz bekannt ist, jedoch frühestens sechs Monate, bevor die Stelle frei wird.
 5
 Sie erfolgt in Form einer Anzeige, in der die freie Stelle, die Anforderungen, der Arbeitsort, der Beschäftigungsgrad und die Bewerbungsfrist angegeben werden.
 Art. 7
@@ -101,7 +97,8 @@ Ausschreibung
 1
 Die Stellen werden auf dem Internetportal der Direktion ausgeschrieben.
 2
-Sie können in weiteren Websites, Zeitungen oder Fachzeitschriften ausge schrieben werden.
+Sie können in weiteren Websites, Zeitungen oder Fachzeitschriften ausgeschrieben werden.
+
 2
 
 415.0.11
@@ -113,23 +110,24 @@ Adressaten der Bewerbungen
 1
 Die Bewerbungen müssen bei der Schulleitung eingereicht werden.
 2
-Die Schulleitung erstellt zuhanden der Direktion eine Liste der eingegan genen Bewerbungen.
+Die Schulleitung erstellt zuhanden der Direktion eine Liste der eingegangenen Bewerbungen.
 Art. 9
 Sonderfälle
 1
-Wird innerhalb von drei Monaten nach der Ausschreibung einer bestimm ten Stelle eine ähnliche Stelle frei, so kann die Direktion auf eine erneute
-Ausschreibung verzichten und aus den Bewerberinnen und Bewerbern der
-ersten Ausschreibung auswählen.
+Wird innerhalb von drei Monaten nach der Ausschreibung einer bestimmten
+Stelle eine ähnliche Stelle frei, so kann die Direktion auf eine erneute Ausschreibung verzichten und aus den Bewerberinnen und Bewerbern der ersten
+Ausschreibung auswählen.
 2
 Wird eine Stelle während des Schuljahres frei, so wird sie durch eine stellvertretende Lehrperson besetzt, die für eine befristete Dauer, höchstens jedoch bis zum letzten Unterrichtstag des Schuljahres, angestellt wird. Die
 Stelle wird für das folgende Schuljahr ausgeschrieben.
 Art. 10
 Prüfung der Bewerbungen und Anstellung
 1
-Die Schulleitung prüft unverzüglich die eingegangenen Bewerbungen.
-Umfasst der Schulkreis mehrere Schulen, so koordinieren die Schulleitungen ihre Auswahl.
+Die Schulleitung prüft unverzüglich die eingegangenen Bewerbungen. Umfasst der Schulkreis mehrere Schulen, so koordinieren die Schulleitungen ihre
+Auswahl.
 2
-An der Primarschule können, sofern die Gemeinden dies wünschen, maxi mal zwei Personen, welche die Gemeindebehörden vertreten, an der Prüfung der Bewerbungen und an der Auswahl teilnehmen.
+An der Primarschule können, sofern die Gemeinden dies wünschen, maximal zwei Personen, welche die Gemeindebehörden vertreten, an der Prüfung
+der Bewerbungen und an der Auswahl teilnehmen.
 3
 Stellvertretende der Schulleitung und Lehrpersonen können zur Teilnahme
 an den Bewerbungsgesprächen eingeladen werden.
@@ -137,13 +135,14 @@ an den Bewerbungsgesprächen eingeladen werden.
 Die Auswahl unter den Bewerberinnen und Bewerbern erfolgt den Anforderungen der Stelle entsprechend aufgrund ihrer wissenschaftlichen und
 pädagogischen Ausbildung, ihrer beruflichen Qualifikationen, ihrer Fähigkeiten, ihrer Erfahrung und ihrer menschlichen Qualitäten.
 5
-Die Schulleitungen der obligatorischen Schulen überweisen die ausgewählte Bewerbung mit der Liste der Bewerberinnen und Bewerber dem
-Schulinspektorat zur Stellungnahme.
+Die Schulleitungen der obligatorischen Schulen überweisen die ausgewählte
+Bewerbung mit der Liste der Bewerberinnen und Bewerber dem Schulinspektorat zur Stellungnahme.
 6
 Die Schulleitungen der Mittelschulen überweisen die ausgewählte Bewerbung mit der Liste der Bewerberinnen und Bewerber dem zuständigen Amt
 für Unterricht zur Stellungnahme.
 7
-Die ausgewählten Kandidatinnen und Kandidaten werden von der Direktion informiert und angestellt. Sie sind den Schulleitungen unterstellt.
+Die ausgewählten Kandidatinnen und Kandidaten werden von der Direktion
+informiert und angestellt. Sie sind den Schulleitungen unterstellt.
 8
 Nach Abschluss des Bewerbungsverfahrens informieren die Schulleitungen
 im Namen der Direktion die nicht berücksichtigten Bewerberinnen und Bewerber und senden ihnen die Bewerbungsunterlagen zurück.
@@ -152,19 +151,22 @@ im Namen der Direktion die nicht berücksichtigten Bewerberinnen und Bewerber un
 415.0.11
 
 Lehrpersonal – R
+
+Für die Anstellung von Lehrpersonen für eine Dauer von weniger als einem
+Jahr sind die Schulleitungen zuständig.
 9
 
-Für die Anstellung von Lehrpersonen für eine Dauer von weniger als ei nem Jahr sind die Schulleitungen zuständig.
 Art. 11
 Sonderfälle
 1
-Nach Anhörung der Schulleitung kann die Direktion eine Lehrperson, deren Stelle in einer bestimmten Schule aufgehoben wurde, erneut anstellen.
+Nach Anhörung der Schulleitung kann die Direktion eine Lehrperson, deren
+Stelle in einer bestimmten Schule aufgehoben wurde, erneut anstellen.
 Art. 12
 Anstellungsvertrag
 1
 Die Anstellung erfolgt mit einem befristeten oder unbefristeten Vertrag.
 2
-Der Vertrag wird schriftlich abgeschlossen. Ein mündlicher Vertrag ist aus reichend, wenn die Vertragsdauer weniger als drei Monate beträgt oder besondere Umstände es rechtfertigen.
+Der Vertrag wird schriftlich abgeschlossen. Ein mündlicher Vertrag ist ausreichend, wenn die Vertragsdauer weniger als drei Monate beträgt oder besondere Umstände es rechtfertigen.
 Art. 13
 Vertragsabschluss
 1
@@ -172,13 +174,13 @@ Die Direktion erstellt und unterzeichnet den schriftlichen Vertrag und
 schickt ihn in zwei Exemplaren an die betroffene Person. Diese sendet ein
 Exemplar unterschrieben an die Direktion zurück.
 2
-Die Schulleitung, das Amt für Personal und Organisation und die Pensionskasse des Staatspersonals erhalten von der Direktion je ein Vertragsexem plar.
+Die Schulleitung, das Amt für Personal und Organisation und die Pensionskasse des Staatspersonals erhalten von der Direktion je ein Vertragsexemplar.
 3
 Im Fall des mündlichen Vertrags gilt der Vertragsabschluss nach der gegenseitigen Zustimmung.
 4
 Bewerberinnen oder Bewerber, welche die Stelle nicht antreten wollen,
-müssen dies der Direktion innerhalb von fünf Tagen nach der Anstellungsbestätigung mitteilen. Nach Ablauf dieser Frist wird angenommen, dass sie
-mit der Anstellung einverstanden sind.
+müssen dies der Direktion innerhalb von fünf Tagen nach der Anstellungsbestätigung mitteilen. Nach Ablauf dieser Frist wird angenommen, dass sie mit
+der Anstellung einverstanden sind.
 Art. 14
 Probezeit
 1
@@ -187,8 +189,7 @@ a) einen Monat bei einer Anstellung von weniger als vier Monaten;
 b) zwei Monate bei einer Anstellung von weniger als sechs Monaten;
 c) vier Monate bei einer Anstellung von weniger als zwölf Monaten;
 d) sechs Monate bei einer Anstellung von einem Jahr;
-e) ein Jahr bei einer Anstellung von mehr als einem Jahr oder bei einer
-unbefristeten Anstellung.
+e) ein Jahr bei einer Anstellung von mehr als einem Jahr oder bei einer unbefristeten Anstellung.
 2
 Während der Probezeit kann das Dienstverhältnis von beiden Seiten per
 Einschreiben frei aufgelöst werden.
@@ -198,17 +199,17 @@ Einschreiben frei aufgelöst werden.
 415.0.11
 
 Lehrpersonal – R
-3
 
 Während der ersten drei Monate der Probezeit kann das Dienstverhältnis
 von beiden Seiten eine Woche im Voraus auf Ende Woche aufgelöst werden.
-Ab dem vierten Monat kann das Dienstverhältnis einen Monat im Voraus
-auf Ende Monat aufgelöst werden.
+Ab dem vierten Monat kann das Dienstverhältnis einen Monat im Voraus auf
+Ende Monat aufgelöst werden.
 4
-Die Direktion kann bei der Anstellung oder während der Probezeit auf
-einen Teil oder die gesamte Probezeit verzichten, sofern die Person die
-betreffende Funktion bereits früher ausgeübt hat. Ebenso kann die Direktion
-einer Lehrperson eine Probezeit vorschreiben, wenn sich der Beschäftigungsgrad während der Anstellung wesentlich erhöht.
+Die Direktion kann bei der Anstellung oder während der Probezeit auf einen
+Teil oder die gesamte Probezeit verzichten, sofern die Person die betreffende
+Funktion bereits früher ausgeübt hat. Ebenso kann die Direktion einer Lehrperson eine Probezeit vorschreiben, wenn sich der Beschäftigungsgrad während der Anstellung wesentlich erhöht.
+3
+
 Art. 15
 Stellengarantie
 1
@@ -216,16 +217,22 @@ Die Stellengarantie wird im Vertrag in Form von Unterrichtseinheiten im
 Verhältnis zu einem Vollpensum einer entsprechenden Lehrpersonenkategorie ausgedrückt. Nach Artikel 22 gibt es jeweils fünf Möglichkeiten:
 Vollpensumskategorien
 
-Garantierte Garantierte Garantierte Garantierte Garantierte
-Einheiten
-Einheiten
-Einheiten
-Einheiten
+Garantierte
 Einheiten
 
-22 Einheiten
+Garantierte
+Einheiten
 
-7/22
+Garantierte
+Einheiten
+
+Garantierte
+Einheiten
+
+Garantierte
+Einheiten
+
+22 Einheiten 7/22
 
 11/22
 
@@ -235,9 +242,7 @@ Einheiten
 
 22/22
 
-24 Einheiten
-
-8/24
+24 Einheiten 8/24
 
 12/24
 
@@ -247,9 +252,7 @@ Einheiten
 
 24/24
 
-26 Einheiten
-
-8/26
+26 Einheiten 8/26
 
 13/26
 
@@ -259,9 +262,7 @@ Einheiten
 
 26/26
 
-28 Einheiten
-
-9/28
+28 Einheiten 9/28
 
 14/28
 
@@ -271,20 +272,27 @@ Einheiten
 
 28/28
 
-2
-
-Entsteht der Anspruch auf eine Altersentlastung, so wird die Stellengarantie im Verhältnis zum neuen Nenner angepasst.
+Entsteht der Anspruch auf eine Altersentlastung, so wird die Stellengarantie
+im Verhältnis zum neuen Nenner angepasst.
 3
 Wird der Beschäftigungsgrad auf Verlangen der Lehrperson für eine Dauer
 von maximal zwei Jahren reduziert, so kann ein entsprechender unbezahlter
 Teilurlaub unter Beibehaltung der Stellengarantie gewährt werden.
+2
+
 Art. 16
 Kündigung
 1
 Die für eine unbestimmte Dauer angestellten Lehrpersonen können unter
-Einhaltung einer sechsmonatigen Frist kündigen. Der Rücktritt wird auf
-Ende eines administrativen Schuljahres erklärt. Ein Rücktritt auf einen
-anderen Zeitpunkt kann eingereicht werden, wenn wichtige Gründe vorliegen oder die Parteien ihn vereinbaren.
+Einhaltung einer sechsmonatigen Frist kündigen. Der Rücktritt wird auf Ende
+eines administrativen Schuljahres erklärt. Ein Rücktritt auf einen anderen
+Zeitpunkt kann eingereicht werden, wenn wichtige Gründe vorliegen oder die
+Parteien ihn vereinbaren.
+Art. 17
+Ordentliche Kündigung
+1
+Bevor die Direktion das Dienstverhältnis einer Lehrperson auflöst, holt sie
+die gleichen Stellungnahmen ein, die für die Anstellung vorgesehen sind.
 
 5
 
@@ -292,15 +300,7 @@ anderen Zeitpunkt kann eingereicht werden, wenn wichtige Gründe vorliegen oder 
 
 Lehrpersonal – R
 
-Art. 17
-Ordentliche Kündigung
-1
-Bevor die Direktion das Dienstverhältnis einer Lehrperson auflöst, holt sie
-die gleichen Stellungnahmen ein, die für die Anstellung vorgesehen sind.
-3
-
-Berufsauftrag
-
+3 Berufsauftrag
 Art. 18
 Begriff
 1
@@ -312,18 +312,19 @@ Beschreibung der Arbeitsbereiche
 1
 Die Aufgaben einer Lehrperson werden in vier Arbeitsbereiche aufgeteilt:
 a) Unterricht, insbesondere Vorbereitung und Planung des Unterrichts,
-eigentlicher Unterricht, Schülerbeurteilung, Korrekturarbeit und andere Unterrichtsformen, wie sie in der Gesetzgebung über die obligatorische Schule und über die Mittelschulen beschrieben werden;
-b) Pädagogische und erzieherische Begleitung der Schülerinnen und
-Schüler, insbesondere Aufsicht, Betreuung und Beratung der Schülerinnen und Schüler, Zusammenarbeit Schule-Familie, Zusammenarbeit
-mit dem logopädischen, psychologischen und psychomotorischen
-Dienst und mit den Fachpersonen, die in ihrer Arbeit mit der Schülerin
-oder dem Schüler zu tun haben;
+eigentlicher Unterricht, Schülerbeurteilung, Korrekturarbeit und andere
+Unterrichtsformen, wie sie in der Gesetzgebung über die obligatorische
+Schule und über die Mittelschulen beschrieben werden;
+b) Pädagogische und erzieherische Begleitung der Schülerinnen und Schüler, insbesondere Aufsicht, Betreuung und Beratung der Schülerinnen
+und Schüler, Zusammenarbeit Schule-Familie, Zusammenarbeit mit
+dem logopädischen, psychologischen und psychomotorischen Dienst
+und mit den Fachpersonen, die in ihrer Arbeit mit der Schülerin oder
+dem Schüler zu tun haben;
 c) Schulleben, insbesondere Teamarbeit, Teilnahme an Sitzungen,
-Arbeitsgruppen und Konferenzen sowie an schulischen Veranstaltungen und an den verschiedenen Schulprojekten, Zusammenarbeit mit
-den Schulbehörden, Erledigung von Organisations- und Verwaltungsaufgaben;
-d) Weiterbildung, insbesondere Aktualisierung des Fachwissens, Entwicklung der persönlichen und sozialen Kompetenzen, Evaluation der
-eigenen Arbeit, Besuch von Weiterbildungskursen, Studium von
-Fachliteratur, Super- und Intervision.
+Arbeitsgruppen und Konferenzen sowie an schulischen Veranstaltungen
+und an den verschiedenen Schulprojekten, Zusammenarbeit mit den
+Schulbehörden, Erledigung von Organisations- und Verwaltungsaufgaben;
+d) Weiterbildung, insbesondere Aktualisierung des Fachwissens, Entwicklung der persönlichen und sozialen Kompetenzen, Evaluation der eigenen Arbeit, Besuch von Weiterbildungskursen, Studium von Fachliteratur, Super- und Intervision.
 Art. 20
 Festlegung der Arbeitszeit
 1
@@ -332,29 +333,24 @@ Die jährliche Arbeitszeit einer Lehrperson ist derjenigen des Verwaltungsperson
 wie folgt auf die vier Arbeitsbereiche:
 a) Unterricht:
 80–85 %
+b) Begleitung der Schülerinnen und Schüler:
+5–10 %
+c) Schulleben:
+5–10 %
+d) Weiterbildung:
+3–5 %.
+
 6
 
 415.0.11
 
 Lehrpersonal – R
 
-b)
-c)
-d)
-
-Begleitung der Schülerinnen und Schüler:
-Schulleben:
-Weiterbildung:
-
-5–10 %
-5–10 %
-3–5 %.
-
 Art. 21
 Pflichtenheft
 1
-Ein Pflichtenheft für jede Schulstufe legt die Aufgaben der Lehrpersonen
-in den vier Arbeitsbereichen konkret und genau fest.
+Ein Pflichtenheft für jede Schulstufe legt die Aufgaben der Lehrpersonen in
+den vier Arbeitsbereichen konkret und genau fest.
 Art. 22
 Wöchentliche Unterrichtseinheiten der Lehrpersonen
 1
@@ -365,11 +361,10 @@ a) an der Primarschule und in den Sonderklassen:
 b) an der Orientierungsschule:
 1.
 26 Lektionen für die Lehrpersonen der allgemeinen Fächer, der
-Fächer Technisches Gestalten Textil, Hauswirtschaft sowie für
-die Lehrpersonen des Religionsunterrichts;
+Fächer Technisches Gestalten Textil, Hauswirtschaft sowie für die
+Lehrpersonen des Religionsunterrichts;
 2.
-28 Unterrichtseinheiten für die Lehrpersonen der anderen
-Sonderfächer (Bewegung und Sport, Technisches und Bildnerisches Gestalten, Musik);
+28 Unterrichtseinheiten für die Lehrpersonen der anderen Sonderfächer (Bewegung und Sport, Technisches und Bildnerisches Gestalten, Musik);
 c) an den Mittelschulen:
 1.
 24 Lektionen für die Lehrpersonen der allgemeinen Fächer;
@@ -382,7 +377,8 @@ Altersentlastung
 Lehrpersonen, die für ein Jahr oder länger angestellt sind, wird vom Schuljahr an, das auf ihr vollendetes 50. Altersjahr folgt, eine Altersentlastung
 gewährt.
 2
-Vollzeitlich angestellte Lehrerpersonen haben Anspruch auf eine Reduktion ihrer Unterrichtszeit um zwei Unterrichtseinheiten pro Woche.
+Vollzeitlich angestellte Lehrerpersonen haben Anspruch auf eine Reduktion
+ihrer Unterrichtszeit um zwei Unterrichtseinheiten pro Woche.
 3
 Lehrpersonen mit einem Teilpensum haben Anspruch auf eine Reduktion
 im Verhältnis zu ihrem Beschäftigungsgrad, die in ihrer Gehaltsabrechnung
@@ -392,35 +388,37 @@ Entlastung der Klassenlehrperson
 1
 Klassenlehrpersonen der Orientierungsschule und der Mittelschule werden
 um eine wöchentliche Unterrichtseinheit entlastet.
+Art. 25
+Stellenteilung an der Primarschule – Grundsätze
+1
+Die Klasse kann von höchstens zwei Lehrkräften geführt werden.
+
 7
 
 415.0.11
 
 Lehrpersonal – R
 
-Art. 25
-Stellenteilung an der Primarschule – Grundsätze
-1
-Die Klasse kann von höchstens zwei Lehrkräften geführt werden.
-2
 Es obliegt der Schulleitung, entsprechend den Bedürfnissen der Schule den
 jeweiligen Beschäftigungsgrad der beiden Lehrpersonen, die sich eine Stelle
 teilen, festzulegen.
 3
 Die Arbeitstage und die im Lehrplan festgelegten Fächer werden mit Genehmigung der Schulleitung auf die beiden Lehrpersonen aufgeteilt. Dabei
-werden vorrangig die Interessen der Schülerinnen und Schüler sowie die
-ausgewogene Verteilung der Unterrichtslektionen auf die Woche berücksichtigt.
+werden vorrangig die Interessen der Schülerinnen und Schüler sowie die ausgewogene Verteilung der Unterrichtslektionen auf die Woche berücksichtigt.
 4
-Das einheitliche pädagogische Vorgehen muss gewährleistet sein. Die beiden Lehrpersonen müssen sich gegenüber der Schulleitung in einer Verein barung verpflichten, sich an übereinstimmende pädagogische und methodische Vorstellungen zu halten. Diese Verpflichtung bezieht sich namentlich
-auf die Arbeitsorganisation, die Aufteilung der Arbeitszeit und der Fächer,
-die Teilnahme an den schulischen Aktivitäten, die Beurteilung der Schülerinnen und Schüler, die Disziplin und die Beziehungen zu den Eltern.
+Das einheitliche pädagogische Vorgehen muss gewährleistet sein. Die beiden Lehrpersonen müssen sich gegenüber der Schulleitung in einer Vereinbarung verpflichten, sich an übereinstimmende pädagogische und methodische
+Vorstellungen zu halten. Diese Verpflichtung bezieht sich namentlich auf die
+Arbeitsorganisation, die Aufteilung der Arbeitszeit und der Fächer, die Teilnahme an den schulischen Aktivitäten, die Beurteilung der Schülerinnen und
+Schüler, die Disziplin und die Beziehungen zu den Eltern.
 5
-Die Direktion legt den Rahmen der Vereinbarung fest. Die Schulleitung
-legt die Vereinbarungen der Direktion zur Genehmigung vor.
+Die Direktion legt den Rahmen der Vereinbarung fest. Die Schulleitung legt
+die Vereinbarungen der Direktion zur Genehmigung vor.
+2
+
 Art. 26
 Stellenteilung an der Primarschule – Schwierigkeiten
 1
-Treten bei der Stellenteilung Schwierigkeiten auf, so versucht die Schullei tung diese zu beheben.
+Treten bei der Stellenteilung Schwierigkeiten auf, so versucht die Schulleitung diese zu beheben.
 2
 Bestehen die Schwierigkeiten weiter, so kann die Direktion nach Rücksprache mit der Schulleitung entscheiden, den Unterricht durch zwei Lehrpersonen in dieser Klasse abzubrechen.
 3
@@ -430,41 +428,38 @@ Art. 27
 
 Stellenteilung an der Primarschule – Auflösung des Dienstverhältnisses
 1
-Beendet eine der beiden Lehrpersonen das Dienstverhältnis, so wird nur
-die freigewordene Stelle ausgeschrieben. Wird die Stelle erneut aufgeteilt,
-so müssen die beiden Lehrpersonen die Bedingungen nach Artikel 25 erfüllen.
+Beendet eine der beiden Lehrpersonen das Dienstverhältnis, so wird nur die
+freigewordene Stelle ausgeschrieben. Wird die Stelle erneut aufgeteilt, so
+müssen die beiden Lehrpersonen die Bedingungen nach Artikel 25 erfüllen.
 Art. 28
 Präsenzzeit am Arbeitsort
 1
-Es obliegt der Schulleitung, die Präsenzzeit der Lehrpersonen am Arbeits ort festzulegen.
+Es obliegt der Schulleitung, die Präsenzzeit der Lehrpersonen am Arbeitsort
+festzulegen.
+2
+Zusätzlich zur eigentlichen Unterrichtszeit sind die Lehrpersonen einige Minuten vor und nach dem Unterricht zur Beaufsichtigung der Schülerinnen und
+Schüler anwesend.
 
 8
 
 415.0.11
 
 Lehrpersonal – R
-2
 
-Zusätzlich zur eigentlichen Unterrichtszeit sind die Lehrpersonen einige
-Minuten vor und nach dem Unterricht zur Beaufsichtigung der Schülerinnen
-und Schüler anwesend.
-3
-Um eine gute Erfüllung der Aufgaben gemäss Artikel 19 Bst. c sicherzu stellen, müssen die Lehrpersonen zudem an ihrem Arbeitsort entsprechend
-der besonderen Planung jeder Schule, und zwar in der Regel ausserhalb der
-Unterrichtszeit, präsent sein, ausser auf ausdrückliche Genehmigung der Direktion.
+Um eine gute Erfüllung der Aufgaben gemäss Artikel 19 Bst. c sicherzustellen, müssen die Lehrpersonen zudem an ihrem Arbeitsort entsprechend der
+besonderen Planung jeder Schule, und zwar in der Regel ausserhalb der Unterrichtszeit, präsent sein, ausser auf ausdrückliche Genehmigung der Direktion.
 4
 Lehrpersonen mit einem Teilpensum sowie Stellvertreterinnen und Stellvertreter nehmen im Verhältnis zu ihrem Beschäftigungsgrad an diesen Aufgaben teil.
 5
-Arbeitet eine Lehrperson an mehreren Schulen, so sprechen sich die
-betreffenden Schulleitungen untereinander ab, um die Prioritäten für ihre
-Teilnahme an den Sitzungen festzulegen.
+Arbeitet eine Lehrperson an mehreren Schulen, so sprechen sich die betreffenden Schulleitungen untereinander ab, um die Prioritäten für ihre Teilnahme an den Sitzungen festzulegen.
 6
 Die restliche Arbeitszeit kann von der Lehrperson frei gestaltet werden.
+3
+
 Art. 29
 Besondere Aufgaben
 1
-Die Schulleitung kann einer Lehrperson eine besondere Aufgabe übertra gen, die im Zusammenhang mit ihren Fähigkeiten und Kenntnissen steht,
-soweit der Betrieb der Schule dies rechtfertigt.
+Die Schulleitung kann einer Lehrperson eine besondere Aufgabe übertragen, die im Zusammenhang mit ihren Fähigkeiten und Kenntnissen steht, soweit der Betrieb der Schule dies rechtfertigt.
 2
 Die Direktion bestimmt, in welchen Fällen eine besondere Aufgabe Anlass
 für eine Entlastung oder eine Entschädigung gibt.
@@ -477,33 +472,38 @@ Art. 31
 Weiterbildung
 1
 Weiterbildung umfasst die folgenden Formen:
-a) einen verbindlichen Teil, der in der Regel in Kursform von der Direk tion, von einer von ihr beauftragten Institution oder von der Schullei tung organisiert wird; er ist unabhängig vom Beschäftigungsgrad für
-alle Lehrpersonen verpflichtend;
-b) einen freiwilligen Teil, der individuell aus dem Kursangebot der Wei terbildungsstelle der Pädagogischen Hochschule Freiburg oder einer
+a) einen verbindlichen Teil, der in der Regel in Kursform von der Direktion, von einer von ihr beauftragten Institution oder von der Schulleitung
+organisiert wird; er ist unabhängig vom Beschäftigungsgrad für alle
+Lehrpersonen verpflichtend;
+b) einen freiwilligen Teil, der individuell aus dem Kursangebot der Weiterbildungsstelle der Pädagogischen Hochschule Freiburg oder einer
 anderen von der Direktion anerkannten Weiterbildungsinstitution
 gewählt wird;
 c) einen von der Lehrperson selbst gestalteten Teil.
+2
+Den Lehrpersonen kann der Besuch einer Weiterbildung während der Unterrichtszeit erlaubt werden. Entsprechende Gesuche sind zwei Monate im
+Voraus an das zuständige Unterrichtsamt zu richten.
 9
 
 415.0.11
 
 Lehrpersonal – R
-2
 
-Den Lehrpersonen kann der Besuch einer Weiterbildung während der Unterrichtszeit erlaubt werden. Entsprechende Gesuche sind zwei Monate im
-Voraus an das zuständige Unterrichtsamt zu richten.
-3
 Die Direktion bestimmt die Modalitäten des Kursbesuchs. Verbindliche
 Kurse haben keine Kosten für die Lehrpersonen zur Folge. Die Übernahme
-der Kosten wird im Reglement für das Staatspersonal geregelt. Die Direkti on entscheidet über die Beteiligung des Staates an den Kosten der freiwilli gen Kurse (Kurs- und Stellvertretungskosten). Die allfällige Kostenbeteiligung des Staates richtet sich nach dem Nutzen des Kurses für die Ausführung der gegenwärtigen und künftigen Aufgaben der Lehrperson im Dienste
-der Freiburger Schule.
+der Kosten wird im Reglement für das Staatspersonal geregelt. Die Direktion
+entscheidet über die Beteiligung des Staates an den Kosten der freiwilligen
+Kurse (Kurs- und Stellvertretungskosten). Die allfällige Kostenbeteiligung
+des Staates richtet sich nach dem Nutzen des Kurses für die Ausführung der
+gegenwärtigen und künftigen Aufgaben der Lehrperson im Dienste der Freiburger Schule.
+3
+
 Art. 32
 Öffentliches Amt
 1
 Die Lehrpersonen der obligatorischen Schule dürfen im Schulkreis, in dem
-sie ihre Funktion ausüben, als Gemeinderätin oder als Gemeinderat nicht
-das Ressort Schulen übernehmen und als Generalrätin oder Generalrat nicht
-in der Schulkommission Einsitz nehmen.
+sie ihre Funktion ausüben, als Gemeinderätin oder als Gemeinderat nicht das
+Ressort Schulen übernehmen und als Generalrätin oder Generalrat nicht in
+der Schulkommission Einsitz nehmen.
 4
 
 Über- und Zusatzstunden
@@ -511,7 +511,8 @@ in der Schulkommission Einsitz nehmen.
 Art. 33
 Definitionen
 1
-Überstunden sind Unterrichtslektionen, die zusätzlich zu einem Vollpensum geleistet werden.
+Überstunden sind Unterrichtslektionen, die zusätzlich zu einem Vollpensum
+geleistet werden.
 2
 Zusatzstunden sind Unterrichtslektionen, die zusätzlich zu einem Teilpensum geleistet werden.
 Art. 34
@@ -522,7 +523,7 @@ Die Lehrperson hat keinen Anspruch auf Über- oder Zusatzstunden.
 Über- und Zusatzstunden sind Unterrichtslektionen, die von der Schulleitung im Einverständnis mit der Direktion und der betroffenen Lehrperson
 verlangt werden.
 3
-Die Überstunden dürfen nicht mehr als zwei wöchentliche Unterrichtsein heiten umfassen und nicht länger als während zwei Jahren geleistet werden.
+Die Überstunden dürfen nicht mehr als zwei wöchentliche Unterrichtseinheiten umfassen und nicht länger als während zwei Jahren geleistet werden.
 4
 Die Überstunden dürfen nicht zulasten einer festen Teilanstellung zugeteilt
 werden.
@@ -536,28 +537,29 @@ Die jährliche Überstunde wird in der Regel nach Vereinbarung im nachfolgenden 
 415.0.11
 
 Lehrpersonal – R
-2
 
 Die Überstunde kann vergütet werden.
-a) Falls es sich um eine gelegentliche Überstunde handelt, wird die Vergütung wie folgt berechnet: (Jährliche Grundbesoldung für ein Vollpensum der Lehrperson) / (Anzahl wöchentlicher Unterrichtseinheiten
-des Vollzeitunterrichts x 52 Wochen).
+a) Falls es sich um eine gelegentliche Überstunde handelt, wird die Vergütung wie folgt berechnet: (Jährliche Grundbesoldung für ein Vollpensum der Lehrperson) / (Anzahl wöchentlicher Unterrichtseinheiten des
+Vollzeitunterrichts x 52 Wochen).
 b) Falls es sich um eine jährliche Überstunde handelt, wird die Vergütung
-wie folgt berechnet: (Jährliche Grundbesoldung für ein Vollpensum
-der Lehrperson x 45 Wochen) / (Anzahl wöchentlicher Unterrichtseinheiten des Vollzeitunterrichts x 52 Wochen).
+wie folgt berechnet: (Jährliche Grundbesoldung für ein Vollpensum der
+Lehrperson x 45 Wochen) / (Anzahl wöchentlicher Unterrichtseinheiten
+des Vollzeitunterrichts x 52 Wochen).
 3
 Die Überstunden sind bei der Pensionskasse des Staatspersonals nicht versichert.
+2
+
 Art. 36
 Vergütung der Zusatzstunde
 1
 Die Zusatzstunde wird vergütet. Sie entspricht dem Grundgehalt, das um
 den Anteil des 13. Monatsgehalts, den Ferienanteil und den Feiertageanteil
-erhöht wird. Die Vergütung wird wie folgt berechnet: (Jährliche Grundbe soldung für ein Vollpensum der Lehrperson) / (Anzahl wöchentlicher Unterrichtseinheiten des Vollzeitunterrichts x 52 Wochen).
-2
-
+erhöht wird. Die Vergütung wird wie folgt berechnet: (Jährliche Grundbesoldung für ein Vollpensum der Lehrperson) / (Anzahl wöchentlicher Unterrichtseinheiten des Vollzeitunterrichts x 52 Wochen).
 Das 13. Monatsgehalt beträgt 8,33 % des Grundgehalts.
-Der Ferienanteil beträgt 15,55 % und der Feiertageanteil 2 % des Grund gehalts.
+Der Ferienanteil beträgt 15,55 % und der Feiertageanteil 2 % des Grundgehalts.
 4
 Die Zusatzstunden sind bei der Pensionskasse des Staatspersonals versichert.
+2
 3
 
 5
@@ -570,7 +572,7 @@ Dauer der Ferien
 Das Lehrpersonal hat Anrecht auf mindestens sieben Wochen Ferien.
 2
 Während der ersten und/oder der letzten Woche der unterrichtsfreien Zeit
-im Sommer können Lehrpersonen zu Weiterbildungskursen und zu Veran staltungen, die von der Direktion oder von der Schulleitung organisiert werden, aufgeboten werden.
+im Sommer können Lehrpersonen zu Weiterbildungskursen und zu Veranstaltungen, die von der Direktion oder von der Schulleitung organisiert werden, aufgeboten werden.
 3
 Artikel 62 StPR ist nicht anwendbar.
 Art. 38
@@ -602,20 +604,18 @@ Bedürfnisse des Unterrichts verweigert werden.
 Art. 41
 Besoldungskürzung bei unbezahltem Urlaub
 1
-Bezieht eine Lehrperson einen unbezahlten Urlaub, so wird die Kürzung
-der Besoldung wie folgt berechnet:
-a) Urlaub von 1 bis zu 20 Tagen: die Unterrichtseinheiten für den nicht
-erteilten Unterricht werden entsprechend der Formel nach Artikel 36
-abgezogen;
+Bezieht eine Lehrperson einen unbezahlten Urlaub, so wird die Kürzung der
+Besoldung wie folgt berechnet:
+a) Urlaub von 1 bis zu 20 Tagen: die Unterrichtseinheiten für den nicht erteilten Unterricht werden entsprechend der Formel nach Artikel 36 abgezogen;
 b) Urlaub von 21 bis zu 364 Tagen: die Gehaltszahlung wird für eine Zeit
 unterbrochen, die der Anzahl nicht erteilter Unterrichtstage entspricht,
 zuzüglich einer Anzahl Tage, die dem Anspruch auf Ferien, Feiertage
 und unterrichtsfreie Zeiten entspricht; die Anzahl der Tage, während
 der die Gehaltszahlung unterbrochen wird, wird wie folgt berechnet:
-(Anzahl nicht erteilter Unterrichtstage x 7 x 52) / (Anzahl Schultage
-des laufenden Schuljahres);
-c) Urlaub von einem Jahr und mehr: die Gehaltszahlung wird während
-der ganzen Urlaubsdauer unterbrochen.
+(Anzahl nicht erteilter Unterrichtstage x 7 x 52) / (Anzahl Schultage des
+laufenden Schuljahres);
+c) Urlaub von einem Jahr und mehr: die Gehaltszahlung wird während der
+ganzen Urlaubsdauer unterbrochen.
 Art. 42
 Urlaub bei Heirat oder Eintragung einer Partnerschaft
 1
@@ -636,14 +636,14 @@ zwei Wochen (zehn Schultage).
 415.0.11
 
 Lehrpersonal – R
-3
 
-Der Urlaub kann in mehreren Tranchen bezogen werden. Der Zeitpunkt
-des Bezugs wird auf Antrag der Lehrperson von der Schulleitung nach den
-Bedürfnissen der Schule festgesetzt.
+Der Urlaub kann in mehreren Tranchen bezogen werden. Der Zeitpunkt des
+Bezugs wird auf Antrag der Lehrperson von der Schulleitung nach den Bedürfnissen der Schule festgesetzt.
 4
 Bei Aufgabe der Arbeitstätigkeit wird der nicht bezogene Urlaub auf der
 Grundlage des letzten Monatsgehalts im entsprechenden Verhältnis ausbezahlt.
+3
+
 6
 
 Vergütung von Dienstfahrten
@@ -651,8 +651,7 @@ Vergütung von Dienstfahrten
 Art. 44
 Dienstfahrten
 1
-Als Dienstfahrt gilt die von der Schulleitung angeordnete Fahrt der Lehrperson zu einem anderen Arbeitsort als dem Unterrichtsort. Ausgenommen
-davon sind die Fahrten innerhalb desselben Primarschulkreises.
+Als Dienstfahrt gilt die von der Schulleitung angeordnete Fahrt der Lehrperson zu einem anderen Arbeitsort als dem Unterrichtsort. Ausgenommen davon sind die Fahrten innerhalb desselben Primarschulkreises.
 2
 Die Dienstfahrt gibt Anspruch auf Fahrkostenvergütung gemäss den Artikeln 122–127 StPR.
 Art. 45
@@ -662,13 +661,11 @@ Arbeitsorten
 1
 Lehrpersonen mit mehreren Arbeitsorten werden für folgende Fahrten entschädigt:
 a) zum Arbeitsort ausserhalb der Wohngemeinde, sofern die Wohngemeinde ebenfalls ein Arbeitsort ist;
-b) zu den Arbeitsorten, die ausserhalb eines Radius liegen, welcher der
-Distanz von der Wohngemeinde zum nächstgelegenen Arbeitsort entspricht, wenn alle Arbeitsorte ausserhalb der Wohngemeinde liegen;
-die Schulleitung ist dafür zuständig, dass die Fahrten der Lehrpersonen mit mehreren Arbeitsorten rationell und wirtschaftlich organisiert
-werden.
+b) zu den Arbeitsorten, die ausserhalb eines Radius liegen, welcher der Distanz von der Wohngemeinde zum nächstgelegenen Arbeitsort entspricht, wenn alle Arbeitsorte ausserhalb der Wohngemeinde liegen; die
+Schulleitung ist dafür zuständig, dass die Fahrten der Lehrpersonen mit
+mehreren Arbeitsorten rationell und wirtschaftlich organisiert werden.
 2
-Die Entschädigung besteht darin, dass die Fahrzeit als Unterrichtszeit
-angerechnet wird und die Fahrkosten vergütet werden.
+Die Entschädigung besteht darin, dass die Fahrzeit als Unterrichtszeit angerechnet wird und die Fahrkosten vergütet werden.
 Art. 46
 Anrechnung der Fahrzeit
 1
@@ -692,9 +689,8 @@ Art. 48
 Anerkennung einer früheren Lehrtätigkeit im Kanton
 1
 Die Jahre, in denen eine Lehrperson an einer öffentlichen Schule des
-Kantons unterrichtet hat, bevor sie die Lehrtätigkeit niederlegte, zählen unabhängig vom Beschäftigungsgrad bei der Festlegung des Gehalts pro Unterrichtsjahr je eine Gehaltsstufe. Diese wird unter der Voraussetzung
-gewährt, dass die betroffene Person über das entsprechende Diplom der
-Zielstufe verfügte. Fehlt das erforderliche Diplom, so wird eine Gehaltsstu fe pro zwei Unterrichtsjahre gewährt.
+Kantons unterrichtet hat, bevor sie die Lehrtätigkeit niederlegte, zählen unabhängig vom Beschäftigungsgrad bei der Festlegung des Gehalts pro Unterrichtsjahr je eine Gehaltsstufe. Diese wird unter der Voraussetzung gewährt,
+dass die betroffene Person über das entsprechende Diplom der Zielstufe verfügte. Fehlt das erforderliche Diplom, so wird eine Gehaltsstufe pro zwei Unterrichtsjahre gewährt.
 2
 In jedem Fall darf das Gehalt nicht höher sein als dasjenige der bereits im
 Staatsdienst stehenden Mitarbeiterinnen und Mitarbeiter mit gleicher beruflicher Erfahrung.
@@ -708,14 +704,17 @@ Anerkennung einer früheren Lehrtätigkeit an einer öffentlichen
 Schule eines anderen Kantons oder einem vertraglich verbundenen Sonderheim
 1
 Die Unterrichtsjahre an einer öffentlichen Schule eines anderen Kantons
-oder einer vertraglich verbundenen Sonderschule gelten zu den Bedingungen nach Artikel 48, sofern sie vom betreffenden Kanton oder von der Di rektion der entsprechenden Schule schriftlich bestätigt werden.
+oder einer vertraglich verbundenen Sonderschule gelten zu den Bedingungen
+nach Artikel 48, sofern sie vom betreffenden Kanton oder von der Direktion
+der entsprechenden Schule schriftlich bestätigt werden.
 Art. 50
 Anerkennung einer früheren Lehrtätigkeit in einer Privatschule
 1
 Die Unterrichtsjahre an einer Privatschule können berücksichtigt werden.
 Die Direktion entscheidet aufgrund der Diplome und einer schriftlichen
-Arbeitsbestätigung der Privatschule, die über die Art der Unterrichtstätig keit, die Unterrichtsstufe, den Anstellungsgrad und die Anstellungsdauer
-Auskunft gibt.
+Arbeitsbestätigung der Privatschule, die über die Art der Unterrichtstätigkeit,
+die Unterrichtsstufe, den Anstellungsgrad und die Anstellungsdauer Auskunft
+gibt.
 Art. 51
 Anerkennung anderer Tätigkeiten
 1
@@ -729,30 +728,23 @@ drei Gehaltsstufen ebenfalls berücksichtigt werden.
 415.0.11
 
 Lehrpersonal – R
+
+Personen, die ihre berufliche Tätigkeit unterbrochen haben, um sich der Erziehung ihrer Kinder zu widmen (bis zum 16. Lebensjahr des jüngsten Kindes), oder die im Rahmen von öffentlichen oder als von öffentlichem Interesse anerkannten Einrichtungen eine Tätigkeit im sozialpädagogischen, soziokulturellen oder humanitären Bereich ausgeübt haben, wird eine Gehaltstufe
+pro drei vollständige Jahre bis zu maximal drei Gehaltsstufen gewährt.
 2
 
-Personen, die ihre berufliche Tätigkeit unterbrochen haben, um sich der
-Erziehung ihrer Kinder zu widmen (bis zum 16. Lebensjahr des jüngsten
-Kindes), oder die im Rahmen von öffentlichen oder als von öffentlichem Interesse anerkannten Einrichtungen eine Tätigkeit im sozialpädagogischen,
-soziokulturellen oder humanitären Bereich ausgeübt haben, wird eine Gehaltstufe pro drei vollständige Jahre bis zu maximal drei Gehaltsstufen
-gewährt.
 Art. 52
 Ergänzende Ausbildung
 1
 Bei einer Wiederanstellung stellt die Schulleitung sicher, dass die Lehrperson über aktuelle Kenntnisse und Kompetenzen verfügt. Die Schulleitung
-kann, wenn nötig, eine ergänzende Ausbildung verlangen. Ausbildungsergänzungen und die finanziellen Modalitäten werden in einer Vereinbarung
-zwischen der Direktion und der Lehrperson festgelegt.
-8
-
-Entschädigung von Stellvertretungen
-
+kann, wenn nötig, eine ergänzende Ausbildung verlangen. Ausbildungsergänzungen und die finanziellen Modalitäten werden in einer Vereinbarung zwischen der Direktion und der Lehrperson festgelegt.
+8 Entschädigung von Stellvertretungen
 Art. 53
 
 Einreihung der Gehälter der Stellvertreterinnen
 und Stellvertreter für eine Dauer von drei oder mehr Monaten
 1
-Die Gehälter der Stellvertreterinnen und Stellvertreter werden wie folgt
-eingereiht:
+Die Gehälter der Stellvertreterinnen und Stellvertreter werden wie folgt eingereiht:
 a) Lehrpersonen, die bereits unter Vertrag stehen, bleiben in derselben
 Lohnklasse wie bisher eingereiht;
 b) für Lehrpersonen, die nicht unter Vertrag stehen, gelten die Artikel 48,
@@ -760,9 +752,9 @@ b) für Lehrpersonen, die nicht unter Vertrag stehen, gelten die Artikel 48,
 2
 Stellvertretungen werden im Monatslohn bezahlt. Der Lohn wird für eine
 Dauer bezahlt, die der Anzahl erteilter Unterrichtstage entspricht, zuzüglich
-einer Anzahl Tage, die den Ferienanspruch, die Feiertage und die unterrichtsfreie Zeit berücksichtigt. Die Anzahl Tage, für die der Lohn bezahlt
-wird, wird wie folgt berechnet: (Anzahl erteilter Unterrichtstage x 7 x 52) /
-(Anzahl Schultage des laufenden Schuljahres).
+einer Anzahl Tage, die den Ferienanspruch, die Feiertage und die unterrichtsfreie Zeit berücksichtigt. Die Anzahl Tage, für die der Lohn bezahlt wird,
+wird wie folgt berechnet: (Anzahl erteilter Unterrichtstage x 7 x 52) / (Anzahl
+Schultage des laufenden Schuljahres).
 Art. 54
 Stellvertretungen für eine Dauer von unter drei Monaten
 1
@@ -772,6 +764,7 @@ Lohnklasse wie bisher eingereiht;
 b) Lehrpersonen, die in den Beruf einsteigen oder weniger als drei Jahre
 Unterrichtserfahrung haben, erhalten die der Funktion zugeordnete
 Lohnklasse Stufe 0;
+
 15
 
 415.0.11
@@ -781,11 +774,12 @@ Lehrpersonal – R
 c)
 
 Lehrpersonen mit drei Jahren und mehr, aber weniger als sechs Jahren
-Unterrichtserfahrung erhalten die der Funktion zugeordnete Lohnklasse Stufe 4;
+Unterrichtserfahrung erhalten die der Funktion zugeordnete Lohnklasse
+Stufe 4;
 d) Lehrpersonen mit mehr als sechs Jahren Unterrichtserfahrung erhalten
 die der Funktion zugeordnete Lohnklasse Stufe 7.
 2
-Stellvertretungen werden entsprechend der Formel nach Artikel 36 pro er teilte Unterrichtslektion bezahlt.
+Stellvertretungen werden entsprechend der Formel nach Artikel 36 pro erteilte Unterrichtslektion bezahlt.
 9
 
 Anstellungsbedingungen von Personen ohne entsprechendes Diplom
@@ -795,45 +789,42 @@ Personen in pädagogischer Ausbildung
 1
 Die Direktion kann Personen in pädagogischer Ausbildung für ein Teilpensum beschäftigen.
 2
-Die Person muss an einer Universität oder einer Pädagogischen Hochschule eingeschrieben sein, und das Unterrichtspensum darf höchstens 50 % be tragen.
+Die Person muss an einer Universität oder einer Pädagogischen Hochschule
+eingeschrieben sein, und das Unterrichtspensum darf höchstens 50 % betragen.
 3
-Der Vertrag wird für ein Jahr ausgestellt, mit der Möglichkeit einer höchs tens dreimaligen Verlängerung um ein Jahr. In diesem Fall wird keine Gehaltsstufenerhöhung gewährt.
+Der Vertrag wird für ein Jahr ausgestellt, mit der Möglichkeit einer höchstens dreimaligen Verlängerung um ein Jahr. In diesem Fall wird keine Gehaltsstufenerhöhung gewährt.
 4
-Die Einstufung erfolgt sechs Lohnklassen unter der der Funktion zugeordneten Lohnklasse. Hat die Person jedoch die gesamte erforderliche wissen schaftliche Ausbildung für die zu unterrichtende Schulstufe abgeschlossen,
-so wird das Gehalt drei Lohnklassen unter der Lohnklasse der entsprechen den Funktion festgesetzt.
+Die Einstufung erfolgt sechs Lohnklassen unter der der Funktion zugeordneten Lohnklasse. Hat die Person jedoch die gesamte erforderliche wissenschaftliche Ausbildung für die zu unterrichtende Schulstufe abgeschlossen,
+so wird das Gehalt drei Lohnklassen unter der Lohnklasse der entsprechenden Funktion festgesetzt.
 Art. 56
 
 Lehrpersonen mit einem Lehrdiplom für eine andere Unterrichtsstufe
 1
-Die Direktion kann Lehrpersonen mit einem für eine andere Schulstufe
-gültigen Lehrdiplom anstellen.
+Die Direktion kann Lehrpersonen mit einem für eine andere Schulstufe gültigen Lehrdiplom anstellen.
 2
-Unterrichtet eine Lehrperson auf einer ihrem Diplom nachfolgenden Unterrichtsstufe, so wird das Gehalt in derselben Lohnklasse und Gehaltsstufe
-festgelegt wie auf der Unterrichtsstufe, für die sie das Diplom besitzt. Die
-Lektionenzahl richtet sich nach dem Pensum der neuen Unterrichtsstufe.
+Unterrichtet eine Lehrperson auf einer ihrem Diplom nachfolgenden Unterrichtsstufe, so wird das Gehalt in derselben Lohnklasse und Gehaltsstufe festgelegt wie auf der Unterrichtsstufe, für die sie das Diplom besitzt. Die Lektionenzahl richtet sich nach dem Pensum der neuen Unterrichtsstufe.
 3
-Unterrichtet eine Lehrperson mit einem höheren Unterrichtsdiplom in einer tieferen Schulstufe, so entspricht ihr Gehalt bei gleicher Gehaltsstufe
-der Funktionsklasse der neuen Unterrichtsstufe. Die Lektionenzahl richtet
-sich nach dem Pensum der neuen Unterrichtsstufe.
+Unterrichtet eine Lehrperson mit einem höheren Unterrichtsdiplom in einer
+tieferen Schulstufe, so entspricht ihr Gehalt bei gleicher Gehaltsstufe der
+Funktionsklasse der neuen Unterrichtsstufe. Die Lektionenzahl richtet sich
+nach dem Pensum der neuen Unterrichtsstufe.
 
 16
 
 415.0.11
 
 Lehrpersonal – R
-4
 
 Nach einer von der Direktion verlangten Zusatzausbildung kann die Lehrperson eine Unterrichtsbewilligung erhalten. Diese Bewilligung kann der
 Person denselben Gehaltsanspruch geben wie dem diplomierten Lehrpersonal.
-10
+4
 
-Schlussbestimmungen
-
+10 Schlussbestimmungen
 Art. 57
 Aufhebung bisherigen Rechts
 1
-Das Reglement vom 6. Juli 2004 für das Lehrpersonal, das der Direktion
-für Erziehung, Kultur und Sport untersteht (SGF 415.0.11), wird aufgehoben.
+Das Reglement vom 6. Juli 2004 für das Lehrpersonal, das der Direktion für
+Erziehung, Kultur und Sport untersteht (SGF 415.0.11), wird aufgehoben.
 Art. 58
 Änderung bisherigen Rechts
 1
@@ -843,15 +834,15 @@ Das Reglement vom 17. Dezember 2002 über das Staatspersonal (SGF
 Art. 59
 Inkrafttreten
 1
-Dieses Reglement wird rückwirkend auf den 1. März 2016 in Kraft gesetzt, mit Ausnahme der Artikel 41 Bst. b und 53 Abs. 2, die am 1. August
-2016 in Kraft treten.
+Dieses Reglement wird rückwirkend auf den 1. März 2016 in Kraft gesetzt,
+mit Ausnahme der Artikel 41 Bst. b und 53 Abs. 2, die am 1. August 2016 in
+Kraft treten.
 
 17
 
 415.0.11
 
 Lehrpersonal – R
-
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 14.03.2016
@@ -861,6 +852,7 @@ Beschluss
 17.04.2018
 17.04.2018
 17.04.2018
+26.05.2021
 
 Berührtes Element
 Erlass
@@ -870,6 +862,7 @@ Art. 37
 Art. 38
 Art. 39
 Art. 39a
+Art. 3 Abs. 1, b)
 
 Änderungstyp
 Grunderlass
@@ -879,6 +872,7 @@ geändert
 geändert
 aufgehoben
 eingefügt
+geändert
 
 Inkrafttreten
 01.03.2016
@@ -888,6 +882,7 @@ Inkrafttreten
 01.05.2018
 01.05.2018
 01.05.2018
+01.08.2021
 
 Quelle (ASF seit 2002)
 2016_036
@@ -897,9 +892,11 @@ Quelle (ASF seit 2002)
 2018_023
 2018_023
 2018_023
+2021_056
 
 Inkrafttreten
 01.03.2016
+01.08.2021
 01.05.2018
 01.05.2018
 01.05.2018
@@ -909,6 +906,7 @@ Inkrafttreten
 
 Quelle (ASF seit 2002)
 2016_036
+2021_056
 2018_023
 2018_023
 2018_023
@@ -919,6 +917,7 @@ Quelle (ASF seit 2002)
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 3 Abs. 1, b)
 Art. 37
 Art. 38
 Art. 39
@@ -930,6 +929,7 @@ Art. 53
 Grunderlass
 geändert
 geändert
+geändert
 aufgehoben
 eingefügt
 geändert
@@ -937,6 +937,7 @@ geändert
 
 Beschluss
 14.03.2016
+26.05.2021
 17.04.2018
 17.04.2018
 17.04.2018
