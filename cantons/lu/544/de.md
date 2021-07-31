@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "544"
 title: "Verordnung über die Schul- und Studiengelder sowie die Gebühren an kantonalen Schulen, privaten Berufsfachschulen und den Hochschulen des Kantons Luzern"
 lang: "de"
-version: "2021-02-01"
-source: "https://www.lexfind.ch/tolv/195146/de"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/207830/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9855"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gebühren an kantonalen Schulen, privaten
 Berufsfachschulen und den Hochschulen des
 Kantons Luzern
 (Schulgeldverordnung)
-vom 3. März 2015 (Stand 1. Februar 2021)
+vom 3. März 2015 (Stand 1. August 2021)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 13 Absatz 1 des Gebührengesetzes vom 14. September 1993 1, auf die
@@ -322,12 +322,12 @@ b. * Schulbesuch
 1.
 Lernende mit einem Lehrvertrag
 unentgeltlich
-2. * Lernende ohne Lehrvertrag mit einer Zulassung zum Qualifikationsverfahren und Wohnsitz im Kanton Luzern oder einem Vereinbarungskanton:
-Fr. 150.– pro Jahreswochenlektion (max. Fr. 1000.– pro Jahr)
+2. * Lernende ohne Lehrvertrag mit einer Zulassung zum Qualifikationsverfahren und Wohnsitz im Kanton Luzern oder einem Vereinbarungskanton: unentgeltlich
 3. * Lernende des Lehrgangs Allgemeinbildung für Erwachsene mit Wohnsitz
 im Kanton Luzern und einer Bewilligung der Dienststelle Berufs- und Weiterbildung
-Fr. 750.–
-4. * übrige Lernende: nebst einem allfälligen Schulgeld den Betrag pro Semester- oder Jahreswochenlektion der anwendbaren Schulgeldvereinbarung, sofern der zuständige Kanton diese Kosten nicht übernimmt.
+unentgeltlich
+4. * übrige Lernende: Betrag pro Semester- oder Jahreswochenlektion der anwendbaren Schulgeldvereinbarung, sofern der zuständige Kanton diese
+Kosten nicht übernimmt.
 2
 Durch die Berufsfachschulen werden für die Berufsmaturität folgende Schulgelder und
 Gebühren erhoben: *
@@ -388,12 +388,20 @@ b. *
 Sonderschulen
 Der Kostgeld- und Betreuungsbeitrag der Eltern für Lernende, die in kantonalen, kommunalen oder vom Kanton unterstützten privaten Sonderschulen gefördert und betreut
 werden, beträgt:
-a.
-für Lernende ohne Hilflosenentschädigung pro Monat
-Fr. 130.–
-b.
-für Lernende mit Hilflosenentschädigungim Tagesaufenthalt pro Monat Fr. 180.–
+a. * für Lernende ohne Hilflosenentschädigung:
+1. * für Verpflegung und Betreuung am Mittag pro Monat
+Fr. 145.–
+2. * für Betreuung nach dem Unterricht in Tagesstrukturen pro Stunde
+Fr. 5.–
+b. * für Lernende mit Hilflosenentschädigung:
+1. * für Verpflegung und Betreuung am Mittag pro Monat
+Fr. 200.–
+2. * für Betreuung nach dem Unterricht in Tagesstrukturen pro Stunde Fr. 7.50
 1
+
+Nr. 544
+
+7
 
 § 8
 
@@ -403,10 +411,6 @@ Weiterbildungszentrum Kanton Luzern: Die Gebühren für die Weiterbildung und di
 der Schulleitung im Rahmen von 300 bis 45 000 Franken festgelegt, wobei weitgehende
 Kostendeckung zu erreichen ist.
 1
-
-Nr. 544
-
-7
 
 2
 
@@ -481,6 +485,12 @@ Fr. 250.–
 2.
 Diplomprüfung
 Fr. 250.–
+1
+
+8
+
+Nr. 544
+
 3.
 Sprachprüfung
 Fr. 250.–
@@ -494,12 +504,6 @@ Fr. 250.–
 d.
 Berufsfachschulen: Nachholbildung, Modulprüfung ohne Unterrichtsbesuch
 Fr. 125.–
-1
-
-8
-
-Nr. 544
-
 e.
 alle übrigen Diplomprüfungen
 Fr. 250.–
@@ -549,14 +553,6 @@ Gesetz über die Gymnasialbildung vom 19. Juni 20018 sowie § 33 der Verordnung 
 Gesetz über die Berufsbildung und die Weiterbildung vom 6. Juni 20069.
 1
 
-§ 14
-
-Spezialangebote
-Für Spezialangebote (Freikurse, Freifächer, Stützkurse, Förderkurse, Deutsch als
-Zweitsprache) können die Schulleitungen ein Kursgeld oder eine Einschreibegebühr von
-höchstens 270 Franken erheben. *
-1
-
 8
 9
 
@@ -565,9 +561,18 @@ SRL Nr. 432
 
 Nr. 544
 
+9
+
+§ 14
+
+Spezialangebote
+Für Spezialangebote (Freikurse, Freifächer, Stützkurse, Förderkurse, Deutsch als
+Zweitsprache) können die Schulleitungen ein Kursgeld oder eine Einschreibegebühr von
+höchstens 270 Franken erheben. *
+1
+
 § 14a *
 
-9
 …
 
 § 15
@@ -634,10 +639,6 @@ Für Gaststudierende im Rahmen nationaler oder internationaler Mobilitätsprogra
 gelten die Studiengeldregelungen der entsprechenden Abkommen.
 1
 
-Nr. 544
-
-11
-
 § 22
 
 Gebühr für Mehraufwand
@@ -649,9 +650,7 @@ Gebühr von höchstens 50 Franken erheben, sofern dies im Voraus schriftlich ang
 4 Schlussbestimmungen
 § 22a *
 
-Übergangsbestimmung der Änderung vom 19. September 2017
-Für Lernende, welche die Nachholbildung vor dem 1. August 2018 an einer Berufsfachschule begonnen haben, gilt § 6 Absatz 1b in der Fassung vom 1. August 2017.
-1
+…
 
 § 23
 
@@ -669,9 +668,9 @@ Die Verordnung tritt am 1. Juli 2015 in Kraft. Sie ist zu veröffentlichen.
 
 G 2007 517 (SRL Nr. 544)
 
-12
-
 Nr. 544
+
+11
 
 Änderungstabelle - nach Paragraf
 Element
@@ -714,7 +713,10 @@ Erlass
 § 6 Abs. 1, a.
 § 6 Abs. 1, b.
 § 6 Abs. 1, b., 2.
+§ 6 Abs. 1, b., 2.
 § 6 Abs. 1, b., 3.
+§ 6 Abs. 1, b., 3.
+§ 6 Abs. 1, b., 4.
 § 6 Abs. 1, b., 4.
 § 6 Abs. 2
 § 6 Abs. 2, a.
@@ -732,9 +734,6 @@ Erlass
 § 6 Abs. 3
 § 6 Abs. 3, a.
 § 6 Abs. 3, b.
-§ 6 Abs. 4
-§ 6 Abs. 5
-§ 6 Abs. 6
 
 Beschlussdatum
 03.03.2015
@@ -776,11 +775,11 @@ Beschlussdatum
 31.05.2016
 31.05.2016
 19.09.2017
+18.05.2021
 19.09.2017
+18.05.2021
 19.09.2017
-31.05.2016
-31.05.2016
-31.05.2016
+18.05.2021
 31.05.2016
 31.05.2016
 31.05.2016
@@ -838,11 +837,11 @@ Inkrafttreten
 01.08.2016
 01.08.2016
 01.08.2018
+01.08.2021
 01.08.2018
+01.08.2021
 01.08.2018
-01.08.2016
-01.08.2016
-01.08.2016
+01.08.2021
 01.08.2016
 01.08.2016
 01.08.2016
@@ -904,6 +903,9 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
@@ -918,9 +920,6 @@ eingefügt
 geändert
 eingefügt
 eingefügt
-aufgehoben
-aufgehoben
-aufgehoben
 
 Fundstelle G
 G 2015 94
@@ -962,11 +961,11 @@ G 2016 90
 G 2016 90
 G 2016 90
 G 2017-095
+G 2021-036
 G 2017-095
+G 2021-036
 G 2017-095
-G 2016 90
-G 2016 90
-G 2016 90
+G 2021-036
 G 2016 90
 G 2016 90
 G 2016 90
@@ -984,8 +983,17 @@ G 2016 90
 G 2016 90
 G 2016 90
 
-Nr. 544
+12
 Element
+§ 6 Abs. 4
+§ 6 Abs. 5
+§ 6 Abs. 6
+§ 7 Abs. 1, a.
+§ 7 Abs. 1, a., 1.
+§ 7 Abs. 1, a., 2.
+§ 7 Abs. 1, b.
+§ 7 Abs. 1, b., 1.
+§ 7 Abs. 1, b., 2.
 § 8 Abs. 2
 § 10 Abs. 1, a., 3.bis
 § 10 Abs. 1, c.bis
@@ -999,9 +1007,19 @@ Element
 § 20 Abs. 1
 § 20 Abs. 1
 § 22a
+§ 22a
 
-13
+Nr. 544
 Beschlussdatum
+31.05.2016
+31.05.2016
+31.05.2016
+07.04.2020
+07.04.2020
+07.04.2020
+07.04.2020
+07.04.2020
+07.04.2020
 25.08.2020
 07.04.2020
 13.03.2018
@@ -1015,8 +1033,18 @@ Beschlussdatum
 13.03.2018
 10.03.2020
 19.09.2017
+18.05.2021
 
 Inkrafttreten
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
 01.09.2020
 01.08.2020
 01.08.2018
@@ -1030,8 +1058,18 @@ Inkrafttreten
 01.08.2018
 01.08.2020
 01.08.2018
+01.08.2021
 
 Änderung
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -1045,8 +1083,18 @@ geändert
 geändert
 geändert
 eingefügt
+aufgehoben
 
 Fundstelle G
+G 2016 90
+G 2016 90
+G 2016 90
+G 2020-030
+G 2020-030
+G 2020-030
+G 2020-030
+G 2020-030
+G 2020-030
 G 2020-069
 G 2020-030
 G 2018-021
@@ -1060,10 +1108,11 @@ G 2020-017
 G 2018-021
 G 2020-017
 G 2017-095
-
-14
+G 2021-036
 
 Nr. 544
+
+13
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -1376,7 +1425,7 @@ G 2020-017
 G 2020-017
 G 2020-017
 
-Nr. 544
+14
 Beschlussdatum
 10.03.2020
 10.03.2020
@@ -1389,10 +1438,20 @@ Beschlussdatum
 10.03.2020
 10.03.2020
 07.04.2020
+07.04.2020
+07.04.2020
+07.04.2020
+07.04.2020
+07.04.2020
+07.04.2020
 25.08.2020
 22.01.2021
+18.05.2021
+18.05.2021
+18.05.2021
+18.05.2021
 
-15
+Nr. 544
 Inkrafttreten
 01.08.2020
 01.08.2020
@@ -1404,9 +1463,19 @@ Inkrafttreten
 01.08.2020
 01.08.2020
 01.08.2020
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
 01.08.2020
 01.09.2020
 01.02.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
 
 Element
 § 3 Abs. 1, b., 4.
@@ -1419,9 +1488,19 @@ Element
 § 14a
 § 19 Abs. 1
 § 20 Abs. 1
+§ 7 Abs. 1, a.
+§ 7 Abs. 1, a., 1.
+§ 7 Abs. 1, a., 2.
+§ 7 Abs. 1, b.
+§ 7 Abs. 1, b., 1.
+§ 7 Abs. 1, b., 2.
 § 10 Abs. 1, a., 3.bis
 § 8 Abs. 2
 § 2 Abs. 3ter
+§ 6 Abs. 1, b., 2.
+§ 6 Abs. 1, b., 3.
+§ 6 Abs. 1, b., 4.
+§ 22a
 
 Änderung
 aufgehoben
@@ -1434,9 +1513,19 @@ aufgehoben
 aufgehoben
 geändert
 geändert
+geändert
+eingefügt
+eingefügt
+geändert
 eingefügt
 eingefügt
 eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
 
 Fundstelle G
 G 2020-017
@@ -1450,5 +1539,15 @@ G 2020-017
 G 2020-017
 G 2020-017
 G 2020-030
+G 2020-030
+G 2020-030
+G 2020-030
+G 2020-030
+G 2020-030
+G 2020-030
 G 2020-069
 G 2021-011
+G 2021-036
+G 2021-036
+G 2021-036
+G 2021-036
