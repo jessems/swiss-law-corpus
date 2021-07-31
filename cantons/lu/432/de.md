@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "432"
 title: "Verordnung zum Gesetz über die Berufsbildung und die Weiterbildung"
 lang: "de"
-version: "2020-08-01"
-source: "https://www.lexfind.ch/tolv/189611/de"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/207829/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10095"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 432
 Verordnung
 zum Gesetz über die Berufsbildung
 und die Weiterbildung
-vom 6. Juni 2006 (Stand 1. August 2020)
+vom 6. Juni 2006 (Stand 1. August 2021)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 36 Unterabsatz a des Gesetzes über die Berufsbildung und die Weiterbildung vom 12. September 20051,
@@ -1175,7 +1175,7 @@ ausserberufliche Praxiserfahrung erworben worden sind, zusammengestellt und
 dokumentiert sind (Selbstevaluation) und
 b. * diese Kompetenzen durch die zuständige Validierungsbehörde institutionell überprüft und anerkannt worden sind (Fremdevaluation).
 3
-Die Gesuchstellerinnen und Gesuchsteller haben sich an den Kosten des Validierungsverfahrens mit 750 Franken zu beteiligen. *
+Das Validierungsverfahren ist unentgeltlich. *
 
 22
 
@@ -1193,8 +1193,8 @@ Sie prüft die Voraussetzungen, welche die Lernenden mitbringen, und legt die no
 erbringenden Lernleistungen fest.
 3
 
-Wer in der Nachholbildung eine Berufsfachschule besucht, hat ein Schulgeld zu entrichten. Lernende mit Wohnsitz im Kanton Luzern, die eine ausserkantonale Berufsfachschule besuchen, leisten eine Kostenbeteiligung in der Höhe jenes Schulgeldes, welches
-sie beim Besuch eines entsprechenden Angebotes im Kanton Luzern entrichten würden. *
+Lernende, die für die Nachholbildung eine Berufsfachschule besuchen, haben kein
+Schulgeld zu entrichten. *
 
 7 Beratungsangebote *
 7.1 Berufs-, Studien- und Laufbahnberatung *
@@ -1508,9 +1508,7 @@ Schulgeldverordnung des Kantons Luzern12.
 10 Schlussbestimmungen
 § 87a *
 
-Übergangsbestimmung der Änderung vom 19. September 2017
-Für Lernende, welche die Nachholbildung vor dem 1. August 2018 an einer Berufsfachschule begonnen haben, gilt § 69 Absatz 3 in der Fassung vom 1. August 2017.
-1
+…
 
 § 88
 
@@ -1522,35 +1520,35 @@ Vollzugsverordnung zum Bundesgesetz über die Berufsbildung vom 24. Mai
 b.
 Reglement über das Absenzen- und Disziplinarwesen in den Berufsschulen vom
 2. September 198314,
+c.
+Reglement über die Angebote des 10. Schuljahres vom 12. Februar 1998 15,
 1
 
 12
 13
 14
+15
 
 SRL Nr. 544
 G 1982 125 (SRL Nr. 425)
 G 1983 175 (SRL Nr. 443)
+G 1998 62 (SRL Nr. 411)
 
 28
 
 Nr. 432
-Reglement über die Angebote des 10. Schuljahres vom 12. Februar 1998 15,
 Verordnung über die Schule für Gestaltung Luzern vom 13. Mai 199416.
 
-c.
 d.
 
 § 89
 1
 
-15
 16
 
 Inkrafttreten
 Die Verordnung tritt am 1. August 2006 in Kraft. Sie ist zu veröffentlichen.
 
-G 1998 62 (SRL Nr. 411)
 G 1994 69 (SRL Nr. 450)
 
 Nr. 432
@@ -1885,6 +1883,8 @@ Element
 § 67 Abs. 1
 § 68 Abs. 2, b.
 § 68 Abs. 3
+§ 68 Abs. 3
+§ 69 Abs. 3
 § 69 Abs. 3
 § 69 Abs. 3
 Titel 7
@@ -1905,6 +1905,7 @@ Titel 7.2
 § 84 Abs. 3
 § 85 Abs. 1
 § 87a
+§ 87a
 
 Nr. 432
 Beschlussdatum
@@ -1923,8 +1924,10 @@ Beschlussdatum
 23.05.2017
 19.06.2009
 20.12.2016
+18.05.2021
 19.06.2009
 19.09.2017
+18.05.2021
 19.06.2009
 19.06.2009
 05.07.2013
@@ -1943,6 +1946,7 @@ Beschlussdatum
 23.05.2017
 05.06.2018
 19.09.2017
+18.05.2021
 
 Inkrafttreten
 01.08.2017
@@ -1960,8 +1964,10 @@ Inkrafttreten
 01.08.2017
 01.08.2009
 01.08.2017
+01.08.2021
 01.08.2009
 01.08.2018
+01.08.2021
 01.08.2009
 01.08.2009
 01.01.2014
@@ -1980,6 +1986,7 @@ Inkrafttreten
 01.08.2017
 01.08.2018
 01.08.2018
+01.08.2021
 
 Änderung
 geändert
@@ -2000,23 +2007,26 @@ eingefügt
 geändert
 geändert
 geändert
-eingefügt
-geändert
 geändert
 geändert
 eingefügt
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 geändert
 eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
 
 Fundstelle G
 G 2017-058
@@ -2034,8 +2044,10 @@ G 2017-058
 G 2017-058
 G 2009 189
 G 2016-70
+G 2021-036
 G 2009 189
 G 2017-095
+G 2021-036
 G 2009 189
 G 2009 189
 G 2013 305
@@ -2054,6 +2066,7 @@ G 2012 6
 G 2017-058
 G 2018-037
 G 2017-095
+G 2021-036
 
 Nr. 432
 
@@ -2407,6 +2420,9 @@ Beschlussdatum
 04.09.2018
 04.09.2018
 16.06.2020
+18.05.2021
+18.05.2021
+18.05.2021
 
 Nr. 432
 Inkrafttreten
@@ -2445,6 +2461,9 @@ Inkrafttreten
 01.10.2018
 01.10.2018
 01.08.2020
+01.08.2021
+01.08.2021
+01.08.2021
 
 Element
 § 26
@@ -2482,6 +2501,9 @@ Element
 § 73 Abs. 1
 § 73 Abs. 2
 § 83 Abs. 3
+§ 68 Abs. 3
+§ 69 Abs. 3
+§ 87a
 
 Änderung
 geändert
@@ -2519,6 +2541,9 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+aufgehoben
 
 Fundstelle G
 G 2013 296
@@ -2556,3 +2581,6 @@ G 2018-037
 G 2018-053
 G 2018-053
 G 2020-045
+G 2021-036
+G 2021-036
+G 2021-036
