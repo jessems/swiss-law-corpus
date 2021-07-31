@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.1.31"
 title: "Reglement über die Maturitätsprüfungen"
 lang: "fr"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/27215/fr"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/207912/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5882"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 412.1.31
 Règlement concernant les examens de maturité gymnasiale
 (REMG)
-du 17.09.2001 (version entrée en vigueur le 01.08.2017)
+du 17.09.2001 (version entrée en vigueur le 01.08.2021)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 11 avril 1991 sur l'enseignement secondaire supérieur (LESS);
@@ -136,51 +136,25 @@ les examens, notamment les questions des épreuves, les délibérations du jury
 et les résultats intermédiaires des personnes candidates.
 Art. 8
 
-Commission cantonale des examens de l'enseignement secondaire du deuxième degré – Composition
-1
-La Commission cantonale des examens de l'enseignement secondaire du
-deuxième degré est composée:
-a) des recteurs/directeurs ou rectrices/directrices de chaque école de l'enseignement secondaire du deuxième degré;
-b) des présidents ou présidentes et des secrétaires des jurys de chaque
-école;
-3
-
-412.1.31
-
-Examens de maturité gymnasiale – R
-
-c)
-d)
-
-du représentant fribourgeois ou de la représentante fribourgeoise à la
-Commission suisse de maturité;
-d'une personne représentant la Direction qui préside la Commission
-cantonale.
+…
 
 Art. 9
 
-Commission cantonale des examens de l'enseignement secondaire du deuxième degré – Compétences
-1
-La Commission cantonale des examens de l'enseignement secondaire du
-deuxième degré:
-a) contrôle l'application du règlement dans les écoles;
-b) détermine les ouvrages auxiliaires et les instruments de travail autorisés
-pour les épreuves écrites;
-c) s'assure, au sujet des examens, de l'équivalence des exigences dans les
-écoles;
-d) propose à la Direction les conditions d'obtention de la mention «bilingue»;
-e) fixe les dates de la session ordinaire;
-f)
-fixe la durée des congés accordés aux personnes candidates pour leur
-préparation;
-g) maintient les contacts nécessaires avec la Commission suisse de maturité;
-h) propose à la Direction les changements à apporter au règlement.
+…
+
 Art. 10
 Session ordinaire – Publication
 1
 Les dates de la session annuelle ordinaire d'examens, qui a lieu à la fin du
 second semestre de l'année scolaire, sont publiées dans la Feuille officielle
 avant le 31 janvier.
+
+3
+
+412.1.31
+
+Examens de maturité gymnasiale – R
+
 Art. 11
 Session ordinaire – Délai d'inscription
 1
@@ -191,13 +165,6 @@ Art. 12
 Session ordinaire – Taxe d'inscription
 1
 La personne candidate verse la taxe d'inscription au secrétariat de son collège avant l'ouverture de la session.
-
-4
-
-412.1.31
-
-Examens de maturité gymnasiale – R
-
 Art. 13
 Session ordinaire – Retrait de l'inscription et restitution de la taxe
 1
@@ -230,19 +197,19 @@ jury d'organiser une session extraordinaire.
 2
 En cas de motif valable d'empêchement, les frais de la session extraordinaire sont mis à la charge de la personne candidate. En cas de force majeure,
 les frais sont à la charge de l'Etat.
+
+4
+
+412.1.31
+
+Examens de maturité gymnasiale – R
+
 3 Examens de maturité
 Art. 16
 Lieu des examens
 1
 Les candidats et candidates passent leurs examens dans le collège où ils sont
 élèves réguliers au moment de la session.
-
-5
-
-412.1.31
-
-Examens de maturité gymnasiale – R
-
 Art. 17
 Conditions d'admission
 1
@@ -284,19 +251,21 @@ l'histoire;
 la géographie;
 10. la philosophie;
 11. les arts visuels ou la musique;
-b) l'option spécifique à choisir parmi les disciplines suivantes: le latin, le
-grec, l'anglais, l'italien, l'espagnol, la physique et l'application des mathématiques, la biologie et la chimie, l'économie et le droit, les arts visuels, la musique;
 
-6
+5
 
 412.1.31
 
 Examens de maturité gymnasiale – R
 
+b)
+
 c)
 
 d)
 
+l'option spécifique à choisir parmi les disciplines suivantes: le latin, le
+grec, l'anglais, l'italien, l'espagnol, la physique et l'application des mathématiques, la biologie et la chimie, l'économie et le droit, les arts visuels, la musique;
 l'option complémentaire à choisir parmi les disciplines suivantes: la
 physique, la chimie, la biologie, l'application des mathématiques, l'informatique, l'histoire, la géographie, la philosophie, l'enseignement religieux, l'économie et le droit, la pédagogie/psychologie, les arts visuels,
 la musique, le sport;
@@ -331,23 +300,23 @@ Examens complémentaires
 Pour les candidats et candidates qui ne suivent que les deux dernières années d'études dans un gymnase du canton, des examens complémentaires
 peuvent être imposés dans les branches qui ne figurent plus au programme de
 ces deux dernières années.
-2
-Les notes acquises dans d'autres établissements que les collèges cantonaux
-fribourgeois ne peuvent être validées que s'il s'agit de notes finales attribuées
-par une école reconnue selon les dispositions du RRM. Lorsqu'une note n'est
-pas validée, le président ou la présidente du jury décide si la personne candidate doit suivre un cours et si elle doit passer ou non un examen.
 
-7
+6
 
 412.1.31
 
 Examens de maturité gymnasiale – R
 
+Les notes acquises dans d'autres établissements que les collèges cantonaux
+fribourgeois ne peuvent être validées que s'il s'agit de notes finales attribuées
+par une école reconnue selon les dispositions du RRM. Lorsqu'une note n'est
+pas validée, le président ou la présidente du jury décide si la personne candidate doit suivre un cours et si elle doit passer ou non un examen.
+3
 Dans les branches pour lesquelles la note de maturité est acquise avant la
 dernière année de gymnase, les personnes candidates peuvent demander à
 passer un examen complémentaire. Dans ce cas, la note d'examen et la note
 acquise comptent de manière équivalente pour la note de maturité.
-3
+2
 
 Art. 22
 Travail de maturité
@@ -383,23 +352,22 @@ Epreuves écrites – Etendue et durée
 1
 Les épreuves écrites portent sur les disciplines suivantes:
 a) la langue I;
-b) la langue II;
-c) la langue III;
-d) les mathématiques;
-e) l'option spécifique.
-8
+7
 
 412.1.31
 
 Examens de maturité gymnasiale – R
 
+b) la langue II;
+c) la langue III;
+d) les mathématiques;
+e) l'option spécifique.
+2
 La durée d'une épreuve écrite est de quatre heures pour la langue I et de
 trois heures pour les autres disciplines.
 3
 Dans les options spécifiques comprenant deux disciplines, la durée de l'examen se répartit entre chacune d'elles dans une proportion analogue à leur part
 d'enseignement.
-2
-
 Art. 26
 Epreuves écrites – Nature des sujets
 1
@@ -436,18 +404,18 @@ Les épreuves orales portent sur les disciplines suivantes:
 a) la langue I;
 b) la langue II;
 c) la langue III;
+8
+
+412.1.31
+
+Examens de maturité gymnasiale – R
+
 d) les mathématiques;
 e) l'option spécifique;
 f)
 l'option complémentaire.
 2
 Les deux niveaux de mathématiques font l'objet d'un examen différencié.
-9
-
-412.1.31
-
-Examens de maturité gymnasiale – R
-
 Art. 30
 Epreuves orales – Durée
 1
@@ -488,17 +456,16 @@ Echelle des notes
 Les notes sont données selon l'échelle suivante:
 6 = très bien
 5 = bien
-4 = suffisant
-3 = insuffisant
-2 = mal
-1 = très mal.
-
-10
+9
 
 412.1.31
 
 Examens de maturité gymnasiale – R
 
+4 = suffisant
+3 = insuffisant
+2 = mal
+1 = très mal.
 Art. 36
 Calcul des notes
 1
@@ -535,21 +502,21 @@ b) si, pour l'ensemble des quatorze disciplines de maturité, il n'y a pas plus
 de quatre notes inférieures à 4 et pas de note inférieure à 2;
 c) et si, pour les branches langue I, langue II, mathématiques et option
 spécifique, une moyenne de 4,00 a été obtenue.
+
+10
+
+412.1.31
+
+Examens de maturité gymnasiale – R
+
 Art. 39
 Echecs
 1
 La personne candidate qui a échoué ne peut être admise à une seconde session que lorsqu'elle a répété l'enseignement de toute la dernière année scolaire.
 2
 Elle ne peut se présenter plus de deux fois aux examens de maturité.
-11
-
-412.1.31
-
-Examens de maturité gymnasiale – R
 3
-
 L'abandon sans motif légitime au cours des examens équivaut à un échec.
-
 Art. 40
 Fraude
 1
@@ -594,6 +561,12 @@ Art. 45
 
 … (droit transitoire devenu sans objet)
 
+11
+
+412.1.31
+
+Examens de maturité gymnasiale – R
+
 Art. 46
 
 … (droit transitoire devenu sans objet)
@@ -605,12 +578,6 @@ Art. 47
 Art. 48
 
 …
-
-12
-
-412.1.31
-
-Examens de maturité gymnasiale – R
 
 Art. 48a Dispositions transitoires
 1
@@ -625,7 +592,7 @@ Le présent règlement entre en vigueur avec effet rétroactif au 1 er septembre
 2
 Il est publié dans la Feuille officielle et inséré dans le Bulletin des lois.
 
-13
+12
 
 412.1.31
 
@@ -669,6 +636,8 @@ Elément touché
 13.06.2017
 13.06.2017
 13.06.2017
+26.05.2021
+26.05.2021
 
 Acte
 Art. 1
@@ -704,6 +673,8 @@ Section 4
 Art. 34
 Art. 37
 Art. 41
+Art. 8
+Art. 9
 
 Type de
 modification
@@ -741,6 +712,8 @@ modifié
 modifié
 modifié
 modifié
+abrogé
+abrogé
 
 Entrée en
 vigueur
@@ -778,6 +751,8 @@ vigueur
 01.08.2017
 01.08.2017
 01.08.2017
+01.08.2021
+01.08.2021
 
 Source (ROF depuis 2002)
 
@@ -786,8 +761,6 @@ vigueur
 01.09.2001
 01.01.2010
 01.01.2003
-01.01.2010
-01.01.2010
 01.01.2010
 01.01.2010
 
@@ -827,6 +800,8 @@ BL/AGS 2001 f 380 / d 384
 2017_047
 2017_047
 2017_047
+2021_056
+2021_056
 
 Tableau des modifications – Par article
 Elément touché
@@ -835,14 +810,10 @@ Titre de l'acte
 Art. 1
 Art. 1
 Art. 8
-Art. 9
-Section 3
 
 Type de
 modification
 acte de base
-modifié
-modifié
 modifié
 modifié
 modifié
@@ -854,16 +825,12 @@ Adoption
 14.11.2002
 09.12.2009
 09.12.2009
-09.12.2009
-09.12.2009
 
-14
+13
 
 BL/AGS 2001 f 380 / d 384
 2009_135
 2002_120
-2009_135
-2009_135
 2009_135
 2009_135
 
@@ -871,6 +838,10 @@ BL/AGS 2001 f 380 / d 384
 
 Examens de maturité gymnasiale – R
 Elément touché
+Art. 8
+Art. 9
+Art. 9
+Section 3
 Art. 17
 Art. 18
 Art. 18
@@ -901,6 +872,10 @@ Art. 48a
 
 Type de
 modification
+abrogé
+modifié
+abrogé
+modifié
 modifié
 modifié
 modifié
@@ -930,6 +905,10 @@ abrogé
 introduit
 
 Adoption
+26.05.2021
+09.12.2009
+26.05.2021
+09.12.2009
 09.12.2009
 20.01.2004
 09.12.2009
@@ -958,10 +937,14 @@ Adoption
 09.12.2009
 09.12.2009
 
-15
+14
 
 Entrée en
 vigueur
+01.08.2021
+01.01.2010
+01.08.2021
+01.01.2010
 01.01.2010
 01.01.2004
 01.01.2010
@@ -991,6 +974,10 @@ vigueur
 01.01.2010
 
 Source (ROF depuis 2002)
+2021_056
+2009_135
+2021_056
+2009_135
 2009_135
 2004_014
 2009_135

@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "412.1.31"
 title: "Reglement über die Maturitätsprüfungen"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/27215/de"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/207912/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5882"
 format: "pdf"
 ---
 
 412.1.31
 Reglement über die Maturitätsprüfungen (MPR)
-vom 17.09.2001 (Fassung in Kraft getreten am 01.08.2017)
+vom 17.09.2001 (Fassung in Kraft getreten am 01.08.2021)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 11. April 1991 über den Mittelschulunterricht
@@ -132,40 +132,19 @@ Prüfungskommission – Schweigepflicht
 Die Mitglieder der Prüfungskommission sind in Bezug auf alles, was die
 Prüfungen betrifft, insbesondere die Prüfungsfragen, die Verhandlungen der
 Prüfungskommission und die Zwischenresultate der Kandidatinnen und Kandidaten an die Schweigepflicht gebunden.
+Art. 8
 
+…
+
+Art. 9
+
+…
 3
 
 412.1.31
 
 Maturitätsprüfungen – R
 
-Art. 8
-
-Kantonale Prüfungskommission der Sekundarstufe 2 – Zusammensetzung
-1
-Der kantonalen Prüfungskommission der Sekundarstufe 2 gehören an:
-a) die Rektorinnen und Rektoren und die Direktorinnen und Direktoren aller Schulen der Sekundarstufe 2;
-b) die Präsidentinnen und Präsidenten und die Sekretärinnen und Sekretäre
-der Prüfungskommissionen der einzelnen Schulen;
-c) die Person, die den Kanton Freiburg bei der Schweizerischen Maturitätskommission vertritt;
-d) eine Person als Vertretung der Direktion, die die kantonale Kommission
-präsidiert.
-Art. 9
-
-Kantonale Prüfungskommission der Sekundarstufe 2 – Befugnisse
-1
-Die kantonale Prüfungskommission der Sekundarstufe 2:
-a) kontrolliert die Anwendung des Reglements in den Schulen;
-b) bestimmt, welche Hilfswerke und Arbeitsmittel bei den schriftlichen
-Prüfungen erlaubt sind;
-c) prüft die Gleichwertigkeit der Prüfungsanforderungen in den Schulen;
-d) schlägt der Direktion die Bedingungen für die Erlangung des Vermerks
-«zweisprachig» vor;
-e) legt die Daten der ordentlichen Prüfungen fest;
-f)
-setzt die schulfreie Vorbereitungszeit für die Kandidatinnen und Kandidaten fest;
-g) unterhält die nötigen Kontakte mit der Schweizerischen Maturitätskommission;
-h) schlägt der Direktion allfällige Reglementsänderungen vor.
 Art. 10
 Ordentliche Prüfungen – Veröffentlichung
 1
@@ -175,13 +154,6 @@ Art. 11
 Ordentliche Prüfungen – Anmeldefrist
 1
 Die Prüfungskandidatin oder der Prüfungskandidat muss sich im Prüfungsjahr bis zum 15. Februar bei der Direktion seines Kollegiums mit dem kantonalen Formular anmelden.
-
-4
-
-412.1.31
-
-Maturitätsprüfungen – R
-
 Art. 12
 Ordentliche Prüfungen – Anmeldegebühr
 1
@@ -212,6 +184,13 @@ werden.
 3
 Die Präsidentin oder der Präsident entscheidet über die Vorverlegung der
 mündlichen Prüfungen je nach der Vorhersehbarkeit oder Nichtvorhersehbarkeit (höhere Gewalt) des von der Kandidatin oder vom Kandidaten angeführten Grundes zur Stützung des Gesuchs.
+
+4
+
+412.1.31
+
+Maturitätsprüfungen – R
+
 Art. 15
 Ausserordentliche Prüfungen
 1
@@ -221,13 +200,6 @@ Prüfungen teilzunehmen, oder aus einem solchen Grund die Anmeldung zurückgezog
 Im Fall eines triftigen Verhinderungsgrundes muss die Kandidatin oder der
 Kandidat für die Kosten der ausserordentlichen Prüfungen aufkommen. Im
 Falle von höherer Gewalt gehen die Kosten zu Lasten des Staates.
-
-5
-
-412.1.31
-
-Maturitätsprüfungen – R
-
 3
 
 Maturitätsprüfungen
@@ -260,7 +232,20 @@ a) die elf eidgenössischen Grundlagenfächer:
 die Erstsprache oder Unterrichtssprache (Deutsch oder Französisch, je nach sprachlicher Abteilung);
 2.
 eine zweite Landessprache;
+5
+
+412.1.31
+
+Maturitätsprüfungen – R
+
 3.
+
+b)
+
+c)
+
+d)
+
 eine dritte Sprache, die sowohl eine dritte Landessprache, Englisch oder Latein sein kann;
 4.
 Mathematik;
@@ -275,18 +260,6 @@ Geschichte;
 9.
 Geografie;
 10. Philosophie;
-6
-
-412.1.31
-
-Maturitätsprüfungen – R
-
-b)
-
-c)
-
-d)
-
 11. Bildnerisches Gestalten oder Musik;
 ein Schwerpunktfach, das unter folgenden Fächern ausgewählt werden
 kann: Latein, Griechisch, Englisch, Italienisch, Spanisch, Physik und
@@ -312,6 +285,13 @@ d) Mathematik;
 e) Schwerpunktfach;
 f)
 Ergänzungsfach.
+
+6
+
+412.1.31
+
+Maturitätsprüfungen – R
+
 Art. 20
 Prüfungsprogramm – Prüfungsfreie Fächer
 1
@@ -325,13 +305,7 @@ Zusatzprüfungen
 1
 Den Kandidatinnen und Kandidaten, die nur die beiden letzten Ausbildungsjahre in einem Gymnasium des Kantons besucht haben, können Zusatzprüfungen in den Fächern auferlegt werden, die in den beiden letzten Jahren
 nicht mehr unterrichtet werden.
-
-7
-
-412.1.31
-
-Maturitätsprüfungen – R
-
+2
 Die in anderen Schulen als den freiburgischen kantonalen Kollegien erzielten Noten können nur angerechnet werden, wenn es sich dabei um Schlussnoten einer gemäss den Bestimmungen des MAR anerkannten Schule handelt.
 Wenn eine Note nicht angerechnet wird, entscheidet die Präsidentin oder der
 Präsident der Prüfungskommission, ob die Kandidatin oder der Kandidat
@@ -341,8 +315,6 @@ In den Fächern, in denen die Maturitätsnote vor dem letzten Gymnasialjahr
 erreicht worden ist, können die Schülerinnen und Schüler eine Zusatzprüfung
 ablegen. In diesem Fall zählen für die Maturanote die Prüfungsnote und die
 bereits erlangte Note gleich viel.
-2
-
 Art. 22
 Maturaarbeit
 1
@@ -361,6 +333,13 @@ Eine auf betrügerische Art und Weise erstellte Maturaarbeit (namentlich
 Plagiat oder Kollusion) wird sanktioniert.
 4
 Die Kandidatin oder der Kandidat kann nur zweimal eine Maturaarbeit vorlegen.
+
+7
+
+412.1.31
+
+Maturitätsprüfungen – R
+
 Art. 23
 Anzahl Expertinnen und Examinatorinnen und Examinatoren
 1
@@ -375,13 +354,6 @@ die kantonale Prüfungskommission der Sekundarstufe 2.
 2
 Bei diesen Prüfungen kann die Examinatoren- und Expertengruppe aus
 mehr als zwei Personen bestehen.
-
-8
-
-412.1.31
-
-Maturitätsprüfungen – R
-
 Art. 25
 Schriftliche Prüfungen – Prüfungsstoff und -dauer
 1
@@ -413,9 +385,16 @@ Meinung Aussenstehender – ihrer Qualität versichert.
 3
 Die Präsidentinnen und Präsidenten der Prüfungskommissionen versichern
 sich der Gleichwertigkeit der Anforderungen.
-4
+8
+
+412.1.31
+
+Maturitätsprüfungen – R
+
 Im gleichen Kollegium müssen die Kandidatinnen und Kandidaten gleicher
 Muttersprache aus Parallelklassen die gleichen Fragen erhalten.
+4
+
 Art. 28
 Schriftliche Prüfungen – Bewertung der Prüfungen
 1
@@ -424,13 +403,6 @@ Examinatorin oder dem Examinator und der Expertin oder dem Experten, bewertet; s
 2
 In der Bewertung der Arbeit werden Rechtschreibung, Stil und Darstellung
 berücksichtigt.
-
-9
-
-412.1.31
-
-Maturitätsprüfungen – R
-
 Art. 29
 Mündliche Prüfungen – Prüfungsstoff
 1
@@ -463,6 +435,13 @@ Mündliche Prüfungen – Festsetzung der Note
 Die Note der mündlichen Prüfung wird im Einvernehmen zwischen den
 Mitgliedern der Prüfungskommission, die die Prüfung abgenommen haben,
 festgelegt.
+
+9
+
+412.1.31
+
+Maturitätsprüfungen – R
+
 Art. 33
 Mündliche Prüfungen – Protokoll
 1
@@ -470,13 +449,6 @@ Jedes Mitglied der Prüfungskommission, das eine Prüfung abgenommen
 hat, bewahrt ein kurzes Protokoll der mündlichen Prüfung ein Jahr lang auf,
 das insbesondere die Zeit des Prüfungsbeginns und des Prüfungsendes, die
 gestellten Fragen und eine allgemeine Beurteilung der Antworten der Kandidatin oder des Kandidaten enthalten muss.
-
-10
-
-412.1.31
-
-Maturitätsprüfungen – R
-
 4
 
 Ausstellung der Ausweise, Misserfolg und Rechtsmittel
@@ -510,6 +482,13 @@ nächsthöhere ganze Note aufgerundet.
 4
 Die Prüfungskommission nimmt die Resultate entgegen, kontrolliert sie und
 nimmt sie zu Protokoll. Sie stellt den Erfolg oder Misserfolg der Kandidatinnen und Kandidaten offiziell fest.
+
+10
+
+412.1.31
+
+Maturitätsprüfungen – R
+
 Art. 37
 Erlangung des Ausweises
 1
@@ -520,13 +499,6 @@ den in deren letztem Unterrichtsjahr erzielten Resultaten.
 Bei der Berechnung der Maturitätsnote in den Prüfungsfächern hat die Note
 des letzten Schuljahres das gleiche Gewicht wie die Prüfungsnote. Die Prüfungsnote ist der Durchschnitt der Noten, die bei der schriftlichen und mündlichen Prüfung erzielt wurden. In einem Fach, das nur mündlich oder nur
 schriftlich geprüft wird, gilt die dabei erzielte Note allein als Prüfungsnote.
-
-11
-
-412.1.31
-
-Maturitätsprüfungen – R
-
 Art. 38
 Erfolgskriterien
 1
@@ -549,6 +521,13 @@ Betrug
 Wer betrügerische Mittel anwendet, wird von der Präsidentin oder vom Präsidenten der Prüfungskommission von den Prüfungen ausgeschlossen.
 2
 Der Ausschluss gilt als Misserfolg.
+
+11
+
+412.1.31
+
+Maturitätsprüfungen – R
+
 Art. 41
 Rechtsmittel – Einsprache
 1
@@ -560,13 +539,6 @@ Einsprecher mitgeteilt werden müssen, erlässt der Prüfungsausschuss innerhalb
 Examinatoren und Expertinnen und Experten angehört hat, einen neuen Entscheid.
 3
 …
-
-12
-
-412.1.31
-
-Maturitätsprüfungen – R
-
 Art. 42
 Rechtsmittel – Beschwerde
 1
@@ -607,9 +579,16 @@ Art. 48
 Art. 48a Übergangsbestimmungen
 1
 Für Schülerinnen und Schüler, die im Schuljahr 2009/10 die Abschlussklasse besuchen, gilt bisheriges Recht.
-2
+12
+
+412.1.31
+
+Maturitätsprüfungen – R
+
 Die Wiederholung der Maturitätsprüfung nach bisherigem Recht findet
 letztmals 2011 statt.
+2
+
 Art. 49
 Inkrafttreten und Veröffentlichung
 1
@@ -659,6 +638,8 @@ Beschluss
 13.06.2017
 13.06.2017
 13.06.2017
+26.05.2021
+26.05.2021
 
 Berührtes Element
 Erlass
@@ -695,6 +676,8 @@ Abschnitt 4
 Art. 34
 Art. 37
 Art. 41
+Art. 8
+Art. 9
 
 Änderungstyp
 Grunderlass
@@ -731,6 +714,8 @@ geändert
 geändert
 geändert
 geändert
+aufgehoben
+aufgehoben
 
 Inkrafttreten
 01.09.2001
@@ -767,6 +752,8 @@ Inkrafttreten
 01.08.2017
 01.08.2017
 01.08.2017
+01.08.2021
+01.08.2021
 
 Quelle (ASF seit 2002)
 BL/AGS 2001 f 380 / d 384
@@ -803,6 +790,8 @@ BL/AGS 2001 f 380 / d 384
 2017_047
 2017_047
 2017_047
+2021_056
+2021_056
 
 Inkrafttreten
 01.09.2001
@@ -810,10 +799,8 @@ Inkrafttreten
 01.01.2003
 01.01.2010
 01.01.2010
+01.08.2021
 01.01.2010
-01.01.2010
-01.01.2010
-01.01.2004
 
 Quelle (ASF seit 2002)
 BL/AGS 2001 f 380 / d 384
@@ -821,10 +808,8 @@ BL/AGS 2001 f 380 / d 384
 2002_120
 2009_135
 2009_135
+2021_056
 2009_135
-2009_135
-2009_135
-2004_014
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -833,10 +818,8 @@ Erlasstitel
 Art. 1
 Art. 1
 Art. 8
+Art. 8
 Art. 9
-Abschnitt 3
-Art. 17
-Art. 18
 
 Änderungstyp
 Grunderlass
@@ -844,9 +827,7 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
+aufgehoben
 geändert
 
 Beschluss
@@ -855,10 +836,8 @@ Beschluss
 14.11.2002
 09.12.2009
 09.12.2009
+26.05.2021
 09.12.2009
-09.12.2009
-09.12.2009
-20.01.2004
 
 14
 
@@ -866,6 +845,10 @@ Beschluss
 
 Maturitätsprüfungen – R
 Berührtes Element
+Art. 9
+Abschnitt 3
+Art. 17
+Art. 18
 Art. 18
 Art. 19
 Art. 20
@@ -893,6 +876,10 @@ Art. 48
 Art. 48a
 
 Änderungstyp
+aufgehoben
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -920,6 +907,10 @@ aufgehoben
 eingefügt
 
 Beschluss
+26.05.2021
+09.12.2009
+09.12.2009
+20.01.2004
 09.12.2009
 09.12.2009
 20.01.2004
@@ -949,6 +940,10 @@ Beschluss
 15
 
 Inkrafttreten
+01.08.2021
+01.01.2010
+01.01.2010
+01.01.2004
 01.01.2010
 01.01.2010
 01.01.2004
@@ -976,6 +971,10 @@ Inkrafttreten
 01.01.2010
 
 Quelle (ASF seit 2002)
+2021_056
+2009_135
+2009_135
+2004_014
 2009_135
 2009_135
 2004_014
