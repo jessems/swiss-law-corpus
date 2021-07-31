@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "642.11"
 title: "Verordnung für die Sekundarschule"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192603/de"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/208609/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2043"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 für die Sekundarschule
-Vom 13. Mai 2003 (Stand 1. Januar 2021)
+Vom 13. Mai 2003 (Stand 1. August 2021)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
@@ -181,6 +181,25 @@ mindestens 10 und höchstens 24 Schülerinnen und Schüler.
 …*
 Aus besonderen Gründen kann die Schulleitung in Absprache mit dem Amt
 für Volksschulen Ausnahmen bewilligen.
+4
+Der Unterricht in den Anforderungsniveaus A, E und P erfolgt in den Promoti onsfächern grundsätzlich in getrennten Leistungszügen. Davon ausgenommen
+ist das Promotionsfach Sport. Weitere Ausnahmen sind bei der Bildung der
+Wahlpflichtkurse möglich, wenn der Unterricht gemäss den niveaudifferenzierten Anforderungen des Stufenlehrplans gewährleistet ist. *
+5
+Die Bildung der Wahlpflichtkurse erfolgt im Rahmen des Lektionendeputats
+gemäss § 11b und den Vorgaben des Schulprogramms wie folgt: *
+a.
+Die Wahlpflichtfächer MINT, Lingua Latein und Lingua Italienisch werden
+grundsätzlich getrennt nach Anforderungsniveau A, E und P unterrichtet.
+Wird die Mindestzahl nicht erreicht, können sie entweder in mit dem benachbarten Anforderungsniveau gemischten (A-E oder E-P) oder in jahrgangsübergreifenden Kursen geführt werden.
+b.
+Die Wahlpflichtfächer Bildnerisches Gestalten, Textiles Gestalten, Technisches Gestalten und Musik können in mit dem benachbarten Anforderungsniveau gemischten (A-E oder E-P) bzw. jahrgangsübergreifenden
+Kursen geführt werden.
+6
+Über Ausnahmen bei der Bildung der Wahlpflichtkurse entscheidet die Schulleitung. *
+7
+Der Besuch von Wahlpflichtangeboten als nichtbenotetes Freifach kann für
+motivierte Schülerinnen und Schüler mit entsprechendem Potential des gleichen oder eines anderen Anforderungsniveaus angeboten werden. *
 3
 
 § 11a *
@@ -200,15 +219,18 @@ b.
 38 Lektionen.
 2
 Das Amt für Volksschulen kann auf Antrag der Schulleitung für jeden Leistungszug A, E und P eines Jahrgangs ohne Parallelklasse 2 bis 4 Zusatzlektionen bewilligen.
-§ 12
-Kleinklassen im Anforderungsniveau A, Integrationsklassen
-1
-Kleinklassen im Anforderungsniveau A und Integrationsklassen dürfen nur
-gebildet werden, wenn sie von Anfang an effektiv mindestens 6 Schülerinnen
-und Schüler aufweisen.
-2
-Schulstufenübergreifende Modelle zusammen mit der Primarschule sind bei
-der Integrationsklasse möglich.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0968
+
+642.11
+
+5
+§ 12 *
+
+…
+
 § 12a * Klassenbildung
 1
 Die Schulleitungen der Sekundarschulstandorte eines Sekundarschulkreises
@@ -224,15 +246,6 @@ b.
 Beschaffenheit des Schulweges;
 c.
 Persönliche Gründe.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0968
-
-5
-
-642.11
-
 § 13
 Verfahren, Zuständigkeiten *
 1
@@ -264,7 +277,16 @@ gerichtet wurde, über die Zuweisung von Schülerinnen und Schülern in eine
 Klasse:
 a.
 am eigenen Standort;
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0968
+
+6
+
+642.11
+
 b.
+
 in Absprache mit der betroffenen Schulleitung an einen Schulstandort innerhalb des eigenen Sekundarschulkreises.
 2
 Sie kann dem Amt für Volksschulen in Rücksprache mit der betroffenen
@@ -276,15 +298,6 @@ schriftlich und auf deren Begehren mittels Verfügung mitgeteilt.
 4
 Bei Zuweisungen gemäss Abs. 1 Bst. b hört die zuweisende Schulleitung, bei
 Zuweisungen gemäss Abs. 2 das Amt für Volksschulen die Erziehungsberechtigten vorgängig an und teilt ihnen den Entscheid mittels Verfügung mit.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0968
-
-6
-
-642.11
-
 § 13b *
 
 Anspruch auf Transportkostenentschädigung bei unzumutbarem Schulweg
@@ -315,199 +328,78 @@ alternative Transportmöglichkeiten oder eine Entschädigung für diese.
 Werden Erziehungsberechtigte für den Transport ihrer Kinder durch Nutzung
 des privaten Fahrzeugs beigezogen, beträgt die Entschädigung pro beitragsberechtigtem Kilometer CHF 0.70.
 
-3 Spezielle Förderung
-3.1 Abklärung
-§ 14
-Fachstellen
-1
-Im Rahmen der Speziellen Förderung führen folgende Fachstellen Abklärungen durch:
-a.
-der Schulpsychologische Dienst;
-b.
-der Kinder- und Jugendpsychiatrische Dienst;
-c.
-die Logopädischen Dienste im Kanton;
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0968
+
+642.11
 
 7
+3 Massnahmen zur kulturellen Identität *
+3.1 … *
+§ 14 *
 
-642.11
+…
 
-d. * ...
-2
-Die Kommission Leistungssportförderung ist für die Aufnahme in die Angebote der Leistungssportförderung zuständig.
-§ 15
-Unentgeltlichkeit
-1
-Die Abklärungen und Beratungen des Schulpsychologischen Dienstes sind
-unentgeltlich.
-2
-Die Abklärungen und Beratungen des Kinder- und Jugendpsychiatrischen
-Dienstes sind unentgeltlich, soweit sie Schulfragen betreffen.
-3
-Die Abklärungen, Beratungen und die entsprechenden Massnahmen der logopädischen Dienste sind unentgeltlich.
-3.2 Kleinklassen, Integrative Schulungsform
+§ 15 *
+
+…
+
+3.2 … *
 § 16 *
-Kleinklassen
-1
-Die Kleinklassen im Anforderungsniveau A können als altersgemischte Lerngruppen geführt werden.
-2
-Solange im Niveau E keine Kleinklassen geführt werden, können betroffene
-Schülerinnen und Schüler Kleinklassen an Privatschulen besuchen. Das Amt
-für Volksschulen umschreibt die Voraussetzungen und entscheidet aufgrund
-einer Abklärung durch den Schulpsychologischen oder den Kinder- und Jugendpsychiatrischen Dienst.
-§ 17
-Integrative Schulungsform im Anforderungsniveau A
-1
-Werden Schülerinnen und Schüler anstatt in einer Kleinklasse des Anforderungsniveaus A im Rahmen der Integrativen Schulungsform heilpädagogisch
-gefördert, so stehen dafür folgende Zusatzlektionen zur Verfügung:
-a.
-bei 1 oder 2 geförderten Schülerinnen und Schülern in einer Klasse 4
-Lektionen;
-b.
-für jede weitere geförderte Schülerin und jeden weiteren geförderten
-Schüler in einer Klasse 2 Lektionen.
-§ 18
-Werkjahr
-1
-Das Werkjahr bereitet Jugendliche aus dem Niveau A, welche eine
-heilpädagogische Unterstützung benötigen, sowie Jugendliche aus Sonderschulen auf einen beruflichen oder schulischen Anschluss vor. Anstelle der
-speziellen Förderung im Werkjahr kann eine Sekundarschule die Schülerinnen
-und Schüler aus dem Niveau A auch im Rahmen der Integrativen Schulungsform heilpädagogisch fördern. *
 
-* Änderungstabellen am Schluss des Erlasses
+…
 
-GS 34.0968
+§ 17 *
 
-642.11
+…
 
-8
-2
+§ 18 *
 
-Die Anmeldung zum Übertritt in das Werkjahr oder für die Integrative Schulungsform erfolgt durch die Schulleitung im Einverständnis mit den Erziehungsberechtigten. *
-3
-Die Schulleitung des Werkjahres hat in Bezug auf ihre Schülerinnen und
-Schüler insbesondere folgende Aufgaben:
-a.
-Sie teilt sie einem Schulort ihrer Schule zu.
-b.
-Sie veranlasst bei Bedarf ihre Anmeldung bei der Invalidenversicherung
-durch die Erziehungsberechtigten.
-c.
-Sie sorgt für ihre Betreuung über die Mittagszeit.
-4
-Für verschiedene Betreuungsaufgaben wie Gemeinschaftskochen, Mittagszeit, Berufswahlvorbereitung und Nachbetreuung steht pro Klasse ein Pool von
-6,8 Lektionen zur Verfügung.
-5
-Der Schulrat setzt sich aus mindestens 7 Mitgliedern zusammen.
-3.3 Förderunterricht
-§ 19
+…
 
-Förderunterricht im schriftsprachlichen und mathematischen
-Bereich
-1
-Die Aufnahme von Förderunterricht für Schülerinnen und Schüler mit besonderen Bedürfnissen im schriftsprachlichen und/oder mathematischen (ehemals
-Legasthenie und Dyskalkulie) Bereich setzt eine fachliche Abklärung voraus.
-2
-Für die Abklärung und die Aufnahme des Förderunterrichts ist das Einverständnis der Erziehungsberechtigten nötig.
-3
-In besonderen Fällen kann die Schulleitung auf Antrag einer Fachstelle Einzelförderung bewilligen.
-4
-Die Bildungs-, Kultur- und Sportdirektion kann die Gesamtzahl der Lektionen
-nach oben begrenzen.
+3.3 … *
+§ 19 *
+
+…
+
 § 20 *
 
 …
 
-§ 21
+§ 21 *
 
-Förderung besonderer kognitiver oder musischer Leistungsfähigkeit
-1
-Bei vermuteter besonderer Leistungsfähigkeit im kognitiven oder musischen
-Bereich richten die Erziehungsberechtigten ein Gesuch um Abklärung an das
-Amt für Volkschulen.
-2
-Das Amt für Volksschulen bestimmt im Einzelfall die Fachperson oder die
-Fachstelle, die mit der entsprechenden Abklärung beauftragt wird.
-3
-Bei bestätigter spezieller Leistungsfähigkeit richten die Erziehungsberechtigten ein Gesuch für eine besondere Form des Schulbesuchs an das Amt für
-Volksschulen, das auch über eine allfällige Kostengutsprache entscheidet.
-* Änderungstabellen am Schluss des Erlasses
+…
 
-GS 34.0968
+§ 22 *
 
-642.11
+…*
 
-9
+3.4 … *
+§ 23 *
 
-§ 22
-Förderung besonderer sportlicher Leistungsfähigkeit *
-1
-Für die Förderung von Schülerinnen und Schülern mit einer besonderen
-sportlichen Leistungsfähigkeit finden die Bestimmungen der Verordnung vom
-31. August 20041) über die spezielle Förderung von sportbegabten Jugendlichen vom Anwendung.
-3.4 Integration von fremdsprachigen Schülerinnen und Schülern
-§ 23
-Anspruch
-1
-Neu zugezogene fremdsprachige Schülerinnen und Schüler werden in der
-Regel in eine Klasse eingeteilt, die der Jahresstufe und dem Anforderungsniveau der Klasse entsprechen, die sie in ihrem Herkunftsland besucht haben.
-2
-Fremdsprachige Schülerinnen und Schüler, die weniger als 3 Jahre eine
-Schule im deutschen Sprachgebiet besucht haben, haben Anspruch auf den
-Besuch eines Förderangebots für Fremdsprachige.
-3
-Die Schulleitung entscheidet über die Aufnahme in einen Kurs in Deutsch als
-Zweitsprache, in einen Intensivkurs in Deutsch oder in eine Integrationsklasse.
-§ 24
-Kurse in Deutsch als Zweitsprache
-1
-Fremdsprachige Schülerinnen und Schüler mit ungenügenden Deutschkenntnissen können während längstens 3 Jahren Kurse in Deutsch als Zweitsprache
-besuchen, welche in Gruppen von 2 bis 6 Schülerinnen und Schülern durchgeführt werden.
-2
-Die Schulleitung kann im Einzelfall Einzelunterricht bewilligen.
-3
-Pro Kurs stehen pro Schulwoche 2 Lektionen zur Verfügung.
-§ 25
-Intensivkurs in Deutsch als Zweitsprache
-1
-Fremdsprachige Schülerinnen und Schüler ohne Deutschkenntnisse besuchen einen Intensivkurs in Deutsch, der in Gruppen von 2 bis 4 Schülerinnen
-und Schülern erteilt wird.
-2
-Die Schulleitung kann im Einzelfall Einzelunterricht bewilligen.
-3
-Der Intensivkurs umfasst pro Schulwoche 6–8 Lektionen.
-4
-Er dauert längstens 1 Jahr.
-5
-Während der Sekundarschulzeit können die Schülerinnen und Schüler anschliessend während maximal 3 Jahren Kurs in Deutsch als Zweitsprache besuchen.
+…
 
-1) SGS 640.51
+§ 24 *
+
+…
+
+§ 25 *
+
+…
+
+§ 26 *
+
+…
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0968
 
-10
+8
 
 642.11
 
-§ 26
-Integrationsklassen
-1
-Für Schülerinnen und Schüler ohne Deutschkenntnisse können in Form von
-Kleinklassen Integrationsklassen gebildet werden.
-2
-Der Besuch von Integrationsklassen dauert in der Regel 1 Jahr. Ein Eintritt ist
-jederzeit möglich.
-3
-Die Schülerinnen und Schüler von Integrationsklassen nehmen entsprechend
-ihren Fähigkeiten am Unterricht anderer Klassen ihrer Schule teil.
-4
-Nach Abschluss der Integrationsklasse können die betreffenden Schülerinnen
-und Schüler für maximal 3 weitere Schuljahre bis zum Ende der Sekundarschule Kurse in Deutsch als Zweitsprache besuchen.
 § 27
 Kurse zur Vermittlung heimatlicher Sprache und Kultur
 1
@@ -544,31 +436,26 @@ e.
 die Massnahmen bezüglich Prävention und Gesundheitsförderung;
 f.
 die Integration der ausländischen sowie der fremdsprachigen Schülerinnen und Schüler;
+g.
+die Bereiche und die Durchführung der internen Evaluation;
+h.
+die Fort- und Weiterbildung der Lehrerinnen und Lehrer;
+i.
+das Vorgehen in Konfliktfällen;
+j.
+den Einsatz der finanziellen Mittel;
+k. * die Massnahmen zur Förderung einer geschlechtergerechten Pädagogik
+und der Gleichstellung der Geschlechter;
+l. * das Medienkonzept;
+m. * das Konzept über die Laufbahn inkl. der Betreuung von in der schulischen bzw. beruflichen Laufbahn gefährdeten Schülerinnen und Schüler.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0968
 
-11
+9
 
 642.11
-
-g.
-h.
-i.
-j.
-k. *
-
-die Bereiche und die Durchführung der internen Evaluation;
-die Fort- und Weiterbildung der Lehrerinnen und Lehrer;
-das Vorgehen in Konfliktfällen;
-den Einsatz der finanziellen Mittel;
-die Massnahmen zur Förderung einer geschlechtergerechten Pädagogik
-und der Gleichstellung der Geschlechter;
-das Medienkonzept;
-das Konzept über die Laufbahn inkl. der Betreuung von in der schulischen bzw. beruflichen Laufbahn gefährdeten Schülerinnen und Schüler.
-
-l. *
-m. *
 
 4.2 Interne Evaluation
 § 29
@@ -599,15 +486,6 @@ durch die Schulleitung in Zusammenarbeit mit dem Lehrerinnen- und Lehrerkonvent 
 4
 Die Schulleitung wertet die Resultate der internen Evaluation zuhanden des
 Schulrats aus und setzt vom Schulrat beschlossene Massnahmen um.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0968
-
-12
-
-642.11
-
 4.3 Externe Evaluation
 § 32
 Zielsetzung
@@ -625,6 +503,15 @@ Schule;
 d.
 die Beschaffung von Steuerungswissen für die Weiterentwicklung des
 kantonalen Bildungssystems.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0968
+
+10
+
+642.11
+
 § 33
 Inhalt
 1
@@ -653,17 +540,7 @@ Die externe Evaluation wird von interdisziplinär zusammengesetzten Evaluationst
 3
 Das Evaluationsteam legt in Absprache mit der Schulleitung den Ablauf der
 externen Evaluation fest.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0968
-
-13
-
-642.11
-
 4
-
 Nach der Durchführung verfasst das Evaluationsteam zuhanden des Schulrats, der Schulleitung und des Amts für Volksschulen einen Bericht, der seine
 Beobachtungen, eine Beurteilung und Empfehlungen zur Qualitätsentwicklung
 enthält. Das Amt für Volksschulen und das Evaluationsteam haben kein Weisungsrecht gegenüber der Schule.
@@ -679,7 +556,16 @@ Gründe vorliegen.
 Für die Bewilligung von Beurlaubungen sind zuständig:
 a.
 die Klassenlehrerin oder der Klassenlehrer bis zu 1 Tag;
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0968
+
+11
+
+642.11
+
 b.
+
 die Schulleitung ab 1 Tag bis zu 2 Wochen sowie bei der Verlängerung
 von Wochenenden oder Ferien;
 c.
@@ -703,14 +589,6 @@ Elternabende
 1
 Die Erziehungsberechtigten eines Drittels der Schülerinnen und Schüler einer
 Klasse können von der Klassenlehrerin oder dem Klassenlehrer die Durchführung eines Elternabends verlangen.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0968
-
-14
-
-642.11
-
 § 39
 Informationspflicht
 1
@@ -724,6 +602,15 @@ Kosten, jedoch maximal CHF 16.– pro Tag. *
 …*
 3
 Für obligatorische 1-tägige Exkursionen werden keine Kostenbeiträge erhoben.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0968
+
+12
+
+642.11
+
 5.3 Lehrerinnen und Lehrer
 § 40
 Zusammensetzung des Lehrerinnen- und Lehrerkonvents
@@ -760,15 +647,7 @@ c.
 die Leitung und das Protokoll;
 d.
 den allfälligen Beizug weiterer Personen, insbesondere des nichtunterrichtenden Schulpersonals;
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0968
-
-642.11
-
-15
 e.
-
 die Wahl der Lehrerinnen- und Lehrervertretung im Schulrat.
 
 6 Leitung und Aufsicht
@@ -782,7 +661,16 @@ Sie sind für die pädagogischen, personellen, organisatorischen und
 administrativen Belange ihrer Schulen zuständig.
 b.
 Sie beteiligen die Lehrerinnen und Lehrer an wichtigen Entscheidungsprozessen ihrer Schulen.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0968
+
+13
+
+642.11
+
 c.
+
 Sie sorgen für eine altersgemässe Mitwirkung der Schülerinnen und
 Schüler an wichtigen Entscheidungsprozessen ihrer Schulen.
 d.
@@ -820,16 +708,7 @@ b.
 Sie genehmigt die Stundenpläne.
 c.
 Sie besucht die Lehrerinnen und Lehrer im Unterricht.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0968
-
-16
-
-642.11
-
 d.
-
 Sie führt die Mitarbeiterinnen- und Mitarbeitergespräche durch und führt
 die Personalakten.
 e.
@@ -845,6 +724,16 @@ Sie setzt im Auftrag des Schulrats die Ergebnisse der internen und externen Eval
 i.
 Sie zieht bei Bedarf Fachpersonen und ausgebildete Mentorinnen und
 Mentoren bei.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0968
+
+14
+
+642.11
+
+ibis. * Sie bewilligt Massnahmen der Speziellen Förderung in ihrem Zuständigkeitsbereich.
 j.
 Sie bewilligt Reisen, Lager, Schulverlegungen und weiteren Spezialunterricht.
 k.
@@ -866,24 +755,19 @@ p.
 Sie erstellt zuhanden der vorgesetzten Instanzen das Budget und die Abrechnung der Schule und führt die Budgetkontrolle.
 q.
 Sie leitet das Sekretariat der Schule.
-r. * Sie beantragt dem Schulrat die Ermahnung oder das Aussprechen einer
+*
+r.
+Sie beantragt dem Schulrat die Ermahnung oder das Aussprechen einer
 Busse gegenüber den Erziehungsberechtigten.
-s. * Sie sorgt für die Integration der Schulsozialarbeit am Schulstandort.
+*
+s.
+Sie sorgt für die Integration der Schulsozialarbeit am Schulstandort.
 2
 Der Aufgabenkatalog kann nach den Bedürfnissen und Schulen ergänzt werden.
 § 45a * Jährliche Finanzkompetenz
 1
 Die Schulleitung hat eine jährliche Finanzkompetenz von höchstens
 CHF 1'000.– pro Schule zulasten des Kantons.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0968
-
-17
-
-642.11
-
 § 46 *
 Schulleitungskonferenz
 1
@@ -897,7 +781,16 @@ Sie nimmt zuhanden der Bildungs-, Kultur- und Sportdirektion zu allen die
 Sekundarschule betreffenden Erlassen Stellung.
 b.
 Sie wählt einen Konferenzvorstand, der aus maximal 7 Mitgliedern besteht. Dabei beachtet sie eine regional angemessene Vertretung der Sekundarschulkreise.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0968
+
+15
+
+642.11
+
 c.
+
 Sie erlässt eine Geschäftsordnung, welche durch den Präsidialausschuss
 der Schulleitungskonferenzen im Amt für Volksschulen genehmigt wird,
 wobei mindestens 4 Konferenzen im Jahr vorgesehen sind.
@@ -934,16 +827,7 @@ möglich.
 Unterrichtsbesuche
 1
 Die Mitglieder des Schulrats können bei Lehrerinnen und Lehrern ihrer Schule nach vorheriger Absprache Unterrichtsbesuche durchführen.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0968
-
-18
-
-642.11
-
 2
-
 Sie verschaffen sich dabei einen Einblick in die Arbeit der Schule und ihrer
 Lehrerinnen und Lehrer.
 § 50
@@ -951,6 +835,15 @@ Jährliche Finanzkompetenz
 1
 Der Schulrat hat eine jährliche Finanzkompetenz von höchstens CHF 1'000.–
 zulasten des Kantons.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0968
+
+16
+
+642.11
+
 6.3 Amt für Volksschulen
 § 51
 Aufgaben
@@ -990,26 +883,25 @@ die Sicherstellung von Betreuungsangeboten für befristete Schulausschlüsse von
 m. die Sicherstellung des Angebots BerufsWegBereitung (BWB) auf der Sekundarstufe I;
 n.
 die Einsetzung der Fachpersonen und Mentorinnen und Mentoren auf Antrag der Schulleitung sowie der Expertinnen und Experten für die Begleitung von Sachgeschäften;
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0968
-
-19
-
-642.11
-
 o.
-
 die Sicherstellung und Begleitung von Prozess-, Themen- und Betriebsevaluationen;
 p.
 die Kontrolle der Einhaltung von den kantonalen Regelungen;
 q.
 den Erlass von Reglementen für die Schulen nach Rücksprache mit dem
 Schulträger;
-r.
-die Steuerung, Bedarfsplanung und Qualitätsentwicklung der Speziellen
-Förderung;
+r. * …
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0968
+
+17
+
+642.11
+
 s.
+
 die Festlegung der Leitungszeit der Schulleitungen und deren Überprüfung.
 3
 Über Ausnahmen in Bezug auf Regelungen in dieser Verordnung entscheidet
@@ -1032,7 +924,9 @@ e.
 Aussprache mit den Erziehungsberechtigten;
 f.
 schriftlicher Verweis zuhanden der Erziehungsberechtigten;
-g. * ...
+*
+g.
+...
 h.
 vorübergehendes Einziehen von Gegenständen, welche die körperliche,
 seelische oder geistige Gesundheit der Schülerinnen und Schüler gefährden, den Schulbetrieb stören, gegen die Schul- oder Hausordnung verstossen oder als gefährlich eingestuft werden;
@@ -1047,14 +941,6 @@ dem Schüler zurückzugeben. Die weitere Behandlung gefährlicher Gegenstände b
 Macht das Verhalten einer Schülerin oder eines Schülers eine Weiterführung
 des Unterrichts unzumutbar, kann die Lehrerin oder der Lehrer bei der Schulleitung die sofortige Versetzung der fehlbaren Schülerin oder des fehlbaren
 Schülers verlangen. Die Schulleitung verfügt die sofortige provisorische Versetzung, sofern sie nach einer summarischen Prüfung des Sachverhalts zur Auffassung gelangt, dass eine solche gerechtfertigt ist.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0968
-
-20
-
-642.11
-
 § 53 *
 Massnahmen der Schulleitung
 1
@@ -1063,13 +949,26 @@ a.
 zusätzliche Arbeit in der schulfreien Zeit;
 b.
 befristeter Ausschluss von einzelnen Schulfächern;
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0968
+
+18
+
+642.11
+
 c.
+
 Schulausschluss bis zu 10 Schultagen, wobei die Schulleitung für die
 Dauer des Ausschlusses angemessene Beschäftigungs- und Betreuungsmassnahmen verfügt;
-d.
 Versetzung in eine andere Klasse;
-e. * Androhung des Antrages an den Schulrat auf Schulausschluss bis zu 8
+Androhung des Antrages an den Schulrat auf Schulausschluss bis zu 8
 Wochen mit gleichzeitiger Information der Kindes- und Erwachsenenschutzbehörde.
+
+d.
+e. *
+
 § 53a * Massnahmen des Schulrates
 1
 Der Schulrat kann auf Antrag der Schulleitung einen befristeten Schulausschluss von bis zu 8 Wochen anordnen. Zur Sicherstellung der angemessenen
@@ -1091,20 +990,21 @@ Jede Schülerin und jeder Schüler, gegen die oder den eine Massnahme gemäss §
 Vor der Verfügung von Disziplinarmassnahmen der Schulleitung und des
 Schulrats gemäss § 53 und § 53a sind auch die Erziehungsberechtigten anzuhören.
 
+8 Übergangsbestimmungen
+§ 54
+Spezielle Förderung an der Sekundarschule
+1
+Bis zur Einführung des 2-jährigen Werkjahres wird das Werkjahr im 9. Schuljahr geführt.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0968
 
 642.11
 
-21
-8 Übergangsbestimmungen
-
-§ 54
-Spezielle Förderung an der Sekundarschule
-1
-Bis zur Einführung des 2-jährigen Werkjahres wird das Werkjahr im 9. Schuljahr geführt.
+19
 2
+
 Bis zur Einführung des 2-jährigen Werkjahres werden die Schülerinnen und
 Schüler im Niveau A vom 6. bis zum 8. Schuljahr in Kleinklassen oder an ihrer
 Stelle mit Integrativer Schulung in Regelklassen gefördert. 1)
@@ -1150,7 +1050,7 @@ GS 34.0968
 
 642.11
 
-22
+20
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -1549,7 +1449,7 @@ GS 34.0968
 
 642.11
 
-23
+21
 Beschluss
 
 Inkraft seit
@@ -1976,7 +1876,274 @@ GS 34.0968
 
 642.11
 
-24
+22
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+15.12.2020
+
+01.08.2021
+
+§ 11 Abs. 4
+
+eingefügt
+
+GS 2020.115
+
+15.12.2020
+
+01.08.2021
+
+§ 11 Abs. 5
+
+eingefügt
+
+GS 2020.115
+
+15.12.2020
+
+01.08.2021
+
+§ 11 Abs. 6
+
+eingefügt
+
+GS 2020.115
+
+15.12.2020
+
+01.08.2021
+
+§ 11 Abs. 7
+
+eingefügt
+
+GS 2020.115
+
+22.06.2021
+
+01.08.2021
+
+§ 12
+
+aufgehoben
+
+GS 2021.058
+
+22.06.2021
+
+01.08.2021
+
+Titel 3
+
+geändert
+
+GS 2021.058
+
+22.06.2021
+
+01.08.2021
+
+Titel 3.1
+
+aufgehoben
+
+GS 2021.058
+
+22.06.2021
+
+01.08.2021
+
+§ 14
+
+aufgehoben
+
+GS 2021.058
+
+22.06.2021
+
+01.08.2021
+
+§ 15
+
+aufgehoben
+
+GS 2021.058
+
+22.06.2021
+
+01.08.2021
+
+Titel 3.2
+
+aufgehoben
+
+GS 2021.058
+
+22.06.2021
+
+01.08.2021
+
+§ 16
+
+aufgehoben
+
+GS 2021.058
+
+22.06.2021
+
+01.08.2021
+
+§ 17
+
+aufgehoben
+
+GS 2021.058
+
+22.06.2021
+
+01.08.2021
+
+§ 18
+
+aufgehoben
+
+GS 2021.058
+
+22.06.2021
+
+01.08.2021
+
+Titel 3.3
+
+aufgehoben
+
+GS 2021.058
+
+22.06.2021
+
+01.08.2021
+
+§ 19
+
+aufgehoben
+
+GS 2021.058
+
+22.06.2021
+
+01.08.2021
+
+§ 21
+
+aufgehoben
+
+GS 2021.058
+
+22.06.2021
+
+01.08.2021
+
+§ 22
+
+aufgehoben
+
+GS 2021.058
+
+22.06.2021
+
+01.08.2021
+
+Titel 3.4
+
+aufgehoben
+
+GS 2021.058
+
+22.06.2021
+
+01.08.2021
+
+§ 23
+
+aufgehoben
+
+GS 2021.058
+
+22.06.2021
+
+01.08.2021
+
+§ 24
+
+aufgehoben
+
+GS 2021.058
+
+22.06.2021
+
+01.08.2021
+
+§ 25
+
+aufgehoben
+
+GS 2021.058
+
+22.06.2021
+
+01.08.2021
+
+§ 26
+
+aufgehoben
+
+GS 2021.058
+
+22.06.2021
+
+01.08.2021
+
+§ 45 Abs. 1, lit. ibis.
+
+eingefügt
+
+GS 2021.058
+
+22.06.2021
+
+01.08.2021
+
+§ 51 Abs. 2, lit. r.
+
+aufgehoben
+
+GS 2021.058
+
+07.09.2021
+
+01.08.2021
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2021.076
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0968
+
+642.11
+
+23
 
 Änderungstabelle - Nach Artikel
 Element
@@ -2209,6 +2376,46 @@ aufgehoben
 
 GS 2014.017
 
+§ 11 Abs. 4
+
+15.12.2020
+
+01.08.2021
+
+eingefügt
+
+GS 2020.115
+
+§ 11 Abs. 5
+
+15.12.2020
+
+01.08.2021
+
+eingefügt
+
+GS 2020.115
+
+§ 11 Abs. 6
+
+15.12.2020
+
+01.08.2021
+
+eingefügt
+
+GS 2020.115
+
+§ 11 Abs. 7
+
+15.12.2020
+
+01.08.2021
+
+eingefügt
+
+GS 2020.115
+
 § 11a
 
 09.11.2004
@@ -2329,6 +2536,23 @@ aufgehoben
 
 GS 2014.017
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0968
+
+642.11
+
+24
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 11b
 
 23.05.2017
@@ -2338,6 +2562,16 @@ GS 2014.017
 eingefügt
 
 GS 2017.029
+
+§ 12
+
+22.06.2021
+
+01.08.2021
+
+aufgehoben
+
+GS 2021.058
 
 § 12a
 
@@ -2368,23 +2602,6 @@ GS 37.414
 geändert
 
 GS 2017.019
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0968
-
-642.11
-
-25
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 13 Abs. 2bis
 
@@ -2446,6 +2663,36 @@ eingefügt
 
 GS 2020.054
 
+Titel 3
+
+22.06.2021
+
+01.08.2021
+
+geändert
+
+GS 2021.058
+
+Titel 3.1
+
+22.06.2021
+
+01.08.2021
+
+aufgehoben
+
+GS 2021.058
+
+§ 14
+
+22.06.2021
+
+01.08.2021
+
+aufgehoben
+
+GS 2021.058
+
 § 14 Abs. 1, lit. d.
 
 10.01.2006
@@ -2456,6 +2703,26 @@ aufgehoben
 
 GS 35.863
 
+§ 15
+
+22.06.2021
+
+01.08.2021
+
+aufgehoben
+
+GS 2021.058
+
+Titel 3.2
+
+22.06.2021
+
+01.08.2021
+
+aufgehoben
+
+GS 2021.058
+
 § 16
 
 10.01.2006
@@ -2465,6 +2732,36 @@ GS 35.863
 totalrevidiert
 
 GS 35.863
+
+§ 16
+
+22.06.2021
+
+01.08.2021
+
+aufgehoben
+
+GS 2021.058
+
+§ 17
+
+22.06.2021
+
+01.08.2021
+
+aufgehoben
+
+GS 2021.058
+
+§ 18
+
+22.06.2021
+
+01.08.2021
+
+aufgehoben
+
+GS 2021.058
 
 § 18 Abs. 1
 
@@ -2486,6 +2783,26 @@ geändert
 
 GS 35.863
 
+Titel 3.3
+
+22.06.2021
+
+01.08.2021
+
+aufgehoben
+
+GS 2021.058
+
+§ 19
+
+22.06.2021
+
+01.08.2021
+
+aufgehoben
+
+GS 2021.058
+
 § 20
 
 09.11.2004
@@ -2496,6 +2813,16 @@ aufgehoben
 
 GS 35.271
 
+§ 21
+
+22.06.2021
+
+01.08.2021
+
+aufgehoben
+
+GS 2021.058
+
 § 22
 
 10.01.2006
@@ -2505,6 +2832,66 @@ GS 35.271
 Titel geändert
 
 GS 35.863
+
+§ 22
+
+22.06.2021
+
+01.08.2021
+
+aufgehoben
+
+GS 2021.058
+
+Titel 3.4
+
+22.06.2021
+
+01.08.2021
+
+aufgehoben
+
+GS 2021.058
+
+§ 23
+
+22.06.2021
+
+01.08.2021
+
+aufgehoben
+
+GS 2021.058
+
+§ 24
+
+22.06.2021
+
+01.08.2021
+
+aufgehoben
+
+GS 2021.058
+
+§ 25
+
+22.06.2021
+
+01.08.2021
+
+aufgehoben
+
+GS 2021.058
+
+§ 26
+
+22.06.2021
+
+01.08.2021
+
+aufgehoben
+
+GS 2021.058
 
 § 27 Abs. 4
 
@@ -2576,6 +2963,23 @@ geändert
 
 GS 2018.065
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0968
+
+642.11
+
+25
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 39a Abs. 2
 
 16.10.2018
@@ -2595,6 +2999,16 @@ GS 2018.065
 aufgehoben
 
 GS 2016.036
+
+§ 45 Abs. 1, lit. ibis.
+
+22.06.2021
+
+01.08.2021
+
+eingefügt
+
+GS 2021.058
 
 § 45 Abs. 1, lit. r.
 
@@ -2655,6 +3069,16 @@ wg. GS 2014.073
 geändert
 
 wg. GS 2014.073
+
+§ 51 Abs. 2, lit. r.
+
+22.06.2021
+
+01.08.2021
+
+aufgehoben
+
+GS 2021.058
 
 § 51 Abs. 3
 
@@ -2796,15 +3220,17 @@ eingefügt
 
 GS 2020.054
 
+Anhang 1
+
+07.09.2021
+
+01.08.2021
+
+Inhalt geändert
+
+GS 2021.076
+
 * Änderungstabellen am Schluss des Erlasses
-
-GS 34.0968
-
-26
-
-* Änderungstabellen am Schluss des Erlasses
-
-642.11
 
 GS 34.0968
 
@@ -2819,16 +3245,18 @@ Rünenberg
 Wenslingen
 Zeglingen
 Blauen
-Burg
 Grellingen
 Liesberg
 Nenzlingen
 Roggenburg
+Röschenz
+Wahlen
 Arisdorf
 Hersberg
 Lupsingen
 Ramlinsburg
 Seltisberg
+Giebenach
 Arboldswil
 Bretzwil
 Titterten
@@ -2844,100 +3272,109 @@ Wittinsburg
 Langenbruck
 
 Schulort
-Distanz in km Höhendiff. Max.
 Gelterkinden
-8.6
-204
 Gelterkinden
-6.3
-198
 Gelterkinden
-6.2
-199
 Gelterkinden
-8.7
-249
 Gelterkinden
-10.4
-217
 Gelterkinden
-4.7
-193
 Gelterkinden
-5.4
-165
 Gelterkinden
-4.7
-193
+Laufen und Zwingen
 Laufen
-6.1
-186
+Laufen und Zwingen
 Laufen
-12.1
-423
-Laufen
-8.9
-83
-Laufen
-9.4
-167
-Laufen
-6.4
-105
-Laufen
-16.5
-215
+Laufen und Zwingen
+Zwingen
+Zwingen
 Liestal
-9.7
-63
 Liestal
-5.4
-213
 Liestal
-6.3
-137
 Liestal
-5.7
-161
 Liestal
-4.1
-180
+Pratteln
 Reigoldswil
-5.3
-166
 Reigoldswil
-3.8
-158
 Reigoldswil
-3.6
-162
 Sissach
-8.1
-109
 Sissach
-9.0
-183
 Sissach
-8.3
-168
 Sissach
-7.8
-191
 Sissach
-10.1
-186
 Sissach
-4.9
-221
 Sissach
-6.4
-84
 Sissach
-6.1
-222
 Sissach
-7.1
-194
 Waldenburgertal
+
+Distanz in km
+8.6
+6.3
+6.2
+8.7
+10.4
+4.7
+5.4
+4.7
+6.1
+8.9
+9.4
+6.4
+16.5
+5.5
+6.3
+9.7
+5.4
+6.3
+5.7
+4.1
+5.6
+5.3
+3.8
+3.6
+8.1
+9
+8.3
+7.8
+10.1
+4.9
+6.4
+6.1
+7.1
 6.6
+
+Höhendiff. Max.
+204
+198
+199
+249
+217
+193
+165
+193
+186
+83
+167
+105
+215
+110
+70
+63
+213
+137
+161
+180
+58
+166
+158
+162
+109
+183
+168
+191
+186
+221
+84
+222
+194
 226
