@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "411.101"
 title: "Reglement betreffend Urlaube und die im Rahmen der obligatorischen Schulpflicht anwendbaren Disziplinarmassnahmen"
 lang: "de"
-version: "2015-08-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/411.101/versions/1242/show_as_json"
+version: "2021-08-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/411.101/versions/2949/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18941"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>betreffend Urlaube und die im Rahmen der obligatorischen Schulpflicht anwendbaren Disziplinarmassnahmen
 
-vom 14.07.2004 (Stand 01.08.2015)
+vom 14.07.2004 (Stand 01.08.2021)
 
 Der Staatsrat des Kantons Wallis
 
@@ -77,7 +77,7 @@ beschliesst:
 
 <sup>1</sup> Sofern nicht berechtige Gründe oder Verhinderungen vorliegen, sind alle Schüler verpflichtet, an den von der Schule organisierten Ausflügen und Anlässen teilzunehmen.
 
-<sup>2</sup> Für Ausflüge, die länger als einen Tag dauern, und /oder je nach Art und Kosten der Aktivitäten ist die Zustimmung der Eltern notwendig.
+<sup>2</sup> Bei Reisen von mehr als einem Tag und/oder je nach Art der geplanten Aktivität muss das Einverständnis der Eltern eingeholt werden. \*
 
 ###### Art. 8 Verbote
 
@@ -96,7 +96,11 @@ beschliesst:
 
 ###### Art. 9 Besuch der Unterrichtsstunden
 
-<sup>1</sup> Der Besuch der Schule und aller im Stundenplan vorgesehenen Unterrichtsstunden ist obligatorisch. Die gesetzlichen Bestimmungen von Artikel 28 des Gesetzes über das öffentliche Unterrichtswesen vom 4. Juli 1962 bleiben vorbehalten.
+<sup>1</sup> Der Besuch der Schule und aller im Stundenplan vorgesehenen Unterrichtsstunden ist obligatorisch, einschließlich das Fach Ethik, Religionen und Gemeinschaft. \*
+
+<sup>1<sup>bis</sup></sup> Das Fach Ethik, Religionen und Gemeinschaft behandelt die Religion als Studienobjekt, es ist überkonfessionell und frei von jeder katechetischen oder bekehrenden Absicht. Der offizielle Lehrplan legt die Ziele und Inhalte des Unterrichts fest. \*
+
+<sup>1<sup>ter</sup></sup> Religionsunterricht ist ein konfessioneller Unterricht mit einem katechetischen Zweck. Er unterliegt den Bestimmungen der Artikel 28, 57 bis 59 des Gestzes über das öffentliche Unterrichtswesen. Der Lehrplan wird durch die vom Kanton Wallis anerkannten Kirchen definiert. \*
 
 <sup>2</sup> Ausnahmsweise können Schüler von gewissen obligatorischen Unterrichtslektionen dispensiert werden. Auf Antrag der Eltern und nach Vormeinung der Schulkommission oder der Schuldirektion erteilt die zuständige Dienststelle des Departements die Dispens und legt die Auflagen fest. \*
 
@@ -277,6 +281,10 @@ CSW BO/Abl. 36/2004
 | 17.12.2015 | 01.08.2015 | Art. 11 Abs. 1 | geändert | BO/Abl. 52/2015 |
 | 17.12.2015 | 01.08.2015 | Art. 11 Abs. 2 | geändert | BO/Abl. 52/2015 |
 | 17.12.2015 | 01.08.2015 | Art. 11 Abs. 4 | eingefügt | BO/Abl. 52/2015 |
+| 20.01.2021 | 01.08.2021 | Art. 9 Abs. 1 | geändert | RO/AGS 2021-006 |
+| 20.01.2021 | 01.08.2021 | Art. 9 Abs. 1<sup>bis</sup> | eingefügt | RO/AGS 2021-006 |
+| 20.01.2021 | 01.08.2021 | Art. 9 Abs. 1<sup>ter</sup> | eingefügt | RO/AGS 2021-006 |
+| 01.09.2021 | 01.08.2021 | Art. 7 Abs. 2 | geändert | RO/AGS 2021-113 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -285,6 +293,10 @@ CSW BO/Abl. 36/2004
 | Erlass | 14.07.2004 | 01.08.2004 | Erstfassung | BO/Abl. 36/2004 |
 | Art. 1 Abs. 2 | 17.12.2015 | 01.08.2015 | geändert | BO/Abl. 52/2015 |
 | Art. 2 Abs. 2 | 17.12.2015 | 01.08.2015 | geändert | BO/Abl. 52/2015 |
+| Art. 7 Abs. 2 | 01.09.2021 | 01.08.2021 | geändert | RO/AGS 2021-113 |
+| Art. 9 Abs. 1 | 20.01.2021 | 01.08.2021 | geändert | RO/AGS 2021-006 |
+| Art. 9 Abs. 1<sup>bis</sup> | 20.01.2021 | 01.08.2021 | eingefügt | RO/AGS 2021-006 |
+| Art. 9 Abs. 1<sup>ter</sup> | 20.01.2021 | 01.08.2021 | eingefügt | RO/AGS 2021-006 |
 | Art. 9 Abs. 2 | 17.12.2015 | 01.08.2015 | geändert | BO/Abl. 52/2015 |
 | Art. 10 Abs. 1, c) | 17.12.2015 | 01.08.2015 | geändert | BO/Abl. 52/2015 |
 | Art. 10 Abs. 1, d) | 17.12.2015 | 01.08.2015 | geändert | BO/Abl. 52/2015 |
