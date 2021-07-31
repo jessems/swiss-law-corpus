@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.121.1"
 title: "Verordnung über die Fachkommissionen"
 lang: "fr"
-version: "2021-03-01"
-source: "https://www.lexfind.ch/tolv/202067/fr"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/207997/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22760"
 format: "pdf"
 ---
@@ -15,12 +15,12 @@ format: "pdf"
 
 Ordonnance
 sur les commissions spécialisées (OCom)
-du 24.10.2001 (état au 01.03.2021)
+du 24.10.2001 (état au 01.08.2021)
 
 Le Conseil-exécutif du canton de Berne,
 vu l'article 9, alinéas 2 et 3 de la loi du 2 décembre 1984 sur la santé publique
-(LSP)1), sur proposition de la Direction de la santé publique et de la prévoyance
-sociale,
+(LSP)1),
+sur proposition de la Direction de la santé publique et de la prévoyance sociale,
 arrête:
 
 1 Dispositions générales
@@ -179,8 +179,8 @@ Le médecin cantonal et le pharmacien cantonal ou la pharmacienne cantonale part
 Art. 17
 Secrétariat
 1
-Le secrétariat est assuré par l'Office du médecin cantonal de la Direction de
-la santé, des affaires sociales et de l’intégration. *
+Le secrétariat est assuré par l'Office de la santé de la Direction de la santé,
+des affaires sociales et de l’intégration. *
 
 6 Dispositions transitoires et dispositions finales
 Art. 18
@@ -189,7 +189,7 @@ Désignation de la Commission spécialisée pour les médecines
 douces
 1
 La Commission spécialisée pour les médecines douces selon l'article 16 doit
-être instituée le 1 er juin 2002 au plus tard.
+être instituée le 1er juin 2002 au plus tard.
 Art. 19
 Abrogation d'un acte législatif
 1
@@ -230,6 +230,7 @@ Décision
 16.12.2020
 16.12.2020
 16.12.2020
+30.06.2021
 
 Entrée en vigueur
 01.01.2002
@@ -250,6 +251,7 @@ Entrée en vigueur
 01.03.2021
 01.03.2021
 01.03.2021
+01.08.2021
 
 Elément
 
@@ -275,6 +277,7 @@ Art. 3 al. 2
 Art. 4 al. 2
 Art. 5 al. 2
 Art. 17 al. 1
+Art. 17 al. 1
 
 première version
 abrogé
@@ -294,6 +297,7 @@ modifié
 modifié
 modifié
 modifié
+modifié
 
 01-80
 01-80
@@ -313,6 +317,7 @@ modifié
 21-001
 21-001
 21-001
+21-057
 
 152.221.121.1
 
@@ -341,6 +346,7 @@ Art. 13
 Art. 14
 Art. 15
 Art. 17 al. 1
+Art. 17 al. 1
 
 24.10.2001
 16.12.2020
@@ -360,6 +366,7 @@ Art. 17 al. 1
 15.11.2017
 15.11.2017
 16.12.2020
+30.06.2021
 
 Entrée en vigueur
 01.01.2002
@@ -380,6 +387,7 @@ Entrée en vigueur
 01.01.2018
 01.01.2018
 01.03.2021
+01.08.2021
 
 Modification
 
@@ -403,6 +411,7 @@ abrogé
 abrogé
 abrogé
 modifié
+modifié
 
 01-80
 21-001
@@ -422,3 +431,4 @@ modifié
 18-009
 18-009
 21-001
+21-057

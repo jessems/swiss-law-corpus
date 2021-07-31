@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.121.1"
 title: "Verordnung über die Fachkommissionen"
 lang: "de"
-version: "2021-03-01"
-source: "https://www.lexfind.ch/tolv/202067/de"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/207997/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22760"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Fachkommissionen (Fachkommissionenverordnung, FKV)
-vom 24.10.2001 (Stand 01.03.2021)
+vom 24.10.2001 (Stand 01.08.2021)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 9 Absätze 2 und 3 des Gesundheitsgesetzes vom 2. Dezember 1984 (GesG)1),
@@ -167,8 +167,7 @@ Kantonsapotheker nehmen mit beratender Stimme teil.
 Art. 17
 Sekretariat
 1
-Das Sekretariat wird durch das Kantonsarztamt der Gesundheits-, Sozial- und
-Integrationsdirektion geführt. *
+Das Sekretariat wird durch das Gesundheitsamt der Gesundheits-, Sozialund Integrationsdirektion geführt. *
 
 152.221.121.1
 
@@ -219,6 +218,7 @@ Beschluss
 16.12.2020
 16.12.2020
 16.12.2020
+30.06.2021
 
 Inkrafttreten
 01.01.2002
@@ -239,6 +239,7 @@ Inkrafttreten
 01.03.2021
 01.03.2021
 01.03.2021
+01.08.2021
 
 Element
 Erlass
@@ -259,6 +260,7 @@ Art. 3 Abs. 2
 Art. 4 Abs. 2
 Art. 5 Abs. 2
 Art. 17 Abs. 1
+Art. 17 Abs. 1
 
 Änderung
 Erstfassung
@@ -272,6 +274,7 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -299,6 +302,7 @@ BAG-Fundstelle
 21-001
 21-001
 21-001
+21-057
 
 152.221.121.1
 
@@ -324,6 +328,7 @@ Art. 13
 Art. 14
 Art. 15
 Art. 17 Abs. 1
+Art. 17 Abs. 1
 
 Beschluss
 24.10.2001
@@ -344,6 +349,7 @@ Beschluss
 15.11.2017
 15.11.2017
 16.12.2020
+30.06.2021
 
 Inkrafttreten
 01.01.2002
@@ -364,6 +370,7 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 01.03.2021
+01.08.2021
 
 Änderung
 Erstfassung
@@ -383,6 +390,7 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
 geändert
 
 BAG-Fundstelle
@@ -404,3 +412,4 @@ BAG-Fundstelle
 18-009
 18-009
 21-001
+21-057
