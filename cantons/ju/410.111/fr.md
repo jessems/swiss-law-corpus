@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "410.111"
 title: "Ordonnance portant exécution de la loi scolaire"
 lang: "fr"
-version: "2020-08-01"
-source: "https://www.lexfind.ch/tolv/189700/fr"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/207972/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8860"
 format: "pdf"
 ---
@@ -557,7 +557,7 @@ barème cantonal.
 
 et troisième épreuves communes et les notes de l'année sont pris en compte
 sur une même échelle et à raison d’un tiers pour les premiers et de deux tiers
-pour les secondes. Le Département précise les modalités dans un règlement.73)
+pour les secondes. Le Département précise les modalités dans un règlement. 73)
 3 La section de la recherche et du développement de l'Institut pédagogique est
 
 chargée de la gestion des épreuves; elle agit conformément aux instructions du
@@ -1046,7 +1046,7 @@ Définition
 Art. 69 1 Sont réputées institutions spécialisées au sens de la loi scolaire et de
 la présente ordonnance les institutions qui accueillent en internat ou en externat
 des élèves souffrant de handicaps physiques ou mentaux, d'atteintes
-psychopathologiques graves ou de graves troubles du comportement.33)
+psychopathologiques graves ou de graves troubles du comportement. 33)
 2 Le Département établit la liste des institutions reconnues.
 
 18
@@ -2403,16 +2403,16 @@ niveau descendant, même si l'élève remplit les conditions de maintien du
 niveau fréquenté.
 b) Périodicité
 
-Art. 167 1 Durant le premier semestre du degré sept, des changements de
-niveaux peuvent être effectués en tout temps jusqu'au terme de la douzième
-semaine, sur proposition des enseignants et avec l'accord des parents.
+Art. 167 1 Durant le premier semestre du degré neuf, des changements de
+niveaux peuvent être effectués au terme de la douzième semaine, sur
+proposition des enseignants et avec l'accord des parents.76)
 2 Les transitions ascendantes peuvent avoir lieu au terme de chaque semestre.
 
 Elles sont facultatives; les parents de l'élève décident.
-3 Les transitions descendantes ont lieu en principe au terme des degrés sept et
+3 Les transitions descendantes ont lieu en principe au terme des degrés neuf et
 
-huit. Elles sont obligatoires. Le directeur peut autoriser de tels changements à
-d'autres moments si les parents le souhaitent.
+dix. Elles sont obligatoires. Le directeur peut autoriser de tels changements à
+d'autres moments si les parents le souhaitent.76)
 5. Orientation
 dans le cadre
 des options
@@ -3995,7 +3995,7 @@ mai 1994
 le 1er janvier 2001 (RSJU 611)
 11) RSJU 441.221
 12) RS 832.20
-13) Abrogé par le ch. I de l'ordonnance du 12 janvier 1999, en vigueur depuis le 1 er janvier
+13) Abrogé par le ch. I de l'ordonnance du 12 janvier 1999, en vigueur depuis le 1er janvier
 1999
 14) RSJU 410.252.5
 15) RSJU 173.461
@@ -4013,9 +4013,9 @@ service de santé scolaire, en vigueur depuis le 1er janvier 2001 (RSJU 410.71)
 26) Texte inséré dans ledit règlement
 27) RSJU 415.41
 28) RSJU 416.311
-29) Nouvelle teneur selon le ch. I de l'ordonnance du 12 janvier 1999, en vigueur depuis le 1er
+29) Nouvelle teneur selon le ch. I de l'ordonnance du 12 janvier 1999, en vigueur depuis le 1 er
 janvier 1999
-30) Introduit par le ch. I de l'ordonnance du 12 janvier 1999, en vigueur depuis le 1 er janvier
+30) Introduit par le ch. I de l'ordonnance du 12 janvier 1999, en vigueur depuis le 1er janvier
 1999
 31) Abrogé par le ch. I de l'ordonnance du 12 janvier 1999, en vigueur depuis le 1 er août 1999
 32) Introduit par le ch. l de l'ordonnance du 7 juin 2005, en vigueur depuis le 1 er août 2005
@@ -4049,7 +4049,7 @@ cadres pour les transports scolaires, en vigueur depuis le 1er janvier 2007 (RSJ
 
 1er août 2010
 44) Introduit par le ch. l de l'ordonnance du 25 mai 2010, en vigueur depuis le 1 er août 2010
-45) Abrogé(s) par le ch. l de l'ordonnance du 25 mai 2010, en vigueur depuis le 1er août 2010
+45) Abrogé(s) par le ch. l de l'ordonnance du 25 mai 2010, en vigueur depuis le 1 er août 2010
 46) Abrogé
 
 par l'article 15 de l'ordonnance du 12 avril 2011 concernant l'intégration des
@@ -4061,7 +4061,7 @@ de l'Etat, en vigueur depuis le 1er janvier 2012 (RSJU 173.111)
 49) RSJU 173.461.111
 50) Nouvelle teneur selon le ch. III de l'ordonnance du 29 mai 2012 modifiant les actes
 législatifs liés à la prolongation de la législature, en vigueur depuis le 1 er juillet 2012
-51) Abrogé(s) par le ch. l de l'ordonnance du 26 juin 2012, en vigueur depuis le 1er août 2012
+51) Abrogé(s) par le ch. l de l'ordonnance du 26 juin 2012, en vigueur depuis le 1 er août 2012
 52) Nouvelle teneur selon le ch. l de l'ordonnance du 26 juin 2012, en vigueur depuis le
 1er août 2012
 53) Introduit par le ch. l de l'ordonnance du 2 octobre 2012, en vigueur depuis le 1 er janvier
@@ -4088,7 +4088,7 @@ versées aux employés de l'Etat pour inconvénients particuliers, en vigueur de
 64) Introduit par le ch. I de l'ordonnance du 21 juin 2016, en vigueur depuis le 1er août 2016
 65) Nouvelle teneur selon le ch. I de l'ordonnance du 30 mai 2017, en vigueur depuis le
 1er septembre 2017
-66) Introduite par le ch. I de l'ordonnance du 30 mai 2017, en vigueur depuis le 1 er septembre
+66) Introduite par le ch. I de l'ordonnance du 30 mai 2017, en vigueur depuis le 1er septembre
 2017
 67) Nouvelle teneur selon le ch. I de l'ordonnance du 18 juin 2019, en vigueur depuis le
 15 juillet 2019
@@ -4096,7 +4096,7 @@ versées aux employés de l'Etat pour inconvénients particuliers, en vigueur de
 1er août 2019
 69) Abrogé(e) par le ch. I de l'ordonnance du 12 mars 2019, en vigueur depuis le 1 er août
 2019
-70) Introduit par le ch. I de l'ordonnance du 12 mars 2019, en vigueur depuis le 1er août 2019
+70) Introduit par le ch. I de l'ordonnance du 12 mars 2019, en vigueur depuis le 1 er août 2019
 71) Nouvelle teneur selon le ch. I de l'ordonnance du 25 juin 2019, en vigueur depuis le
 1er août 2019
 
@@ -4115,5 +4115,7 @@ versées aux employés de l'Etat pour inconvénients particuliers, en vigueur de
 75) Abrogé(s) par l’article 30 de l'ordonnance du 22 juin 2020 concernant les allègements de
 programme accordés aux enseignants de la scolarité obligatoire, en vigueur depuis le
 1er août 2020 (RSJU 410.252.3)
+76) Nouvelle teneur selon le ch. I de l'ordonnance du 13 avril 2021, en vigueur depuis le
+1er août 2021
 
 72
