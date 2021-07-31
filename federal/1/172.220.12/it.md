@@ -4,8 +4,8 @@ sr: "172.220.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/30"
 title: "Ordinanza del 19 dicembre 2003 sulla retribuzione e su altre condizioni contrattuali stipulate con i quadri superiori e gli organi direttivi di imprese e istituti della Confederazione (Ordinanza sulla retribuzione dei quadri)"
 lang: "it"
-version: "2015-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/30/20150801/it/xml/fedlex-data-admin-ch-eli-cc-2004-30-20150801-it-xml-1.xml"
+version: "2021-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/30/20210801/it/xml/fedlex-data-admin-ch-eli-cc-2004-30-20210801-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -15,11 +15,11 @@ Ordinanza<br>sulla retribuzione e su altre condizioni contrattuali <br>stipulate
 
 (Ordinanza sulla retribuzione dei quadri)
 
-del 19 dicembre 2003 (Stato 1° agosto 2015) (Stato 1° agosto 2015)
+del 19 dicembre 2003 (Stato 1° agosto 2021)
 
 Il Consiglio federale svizzero,
 
-visti gli articoli 6*a* e 15 capoverso 6 della legge del 24 marzo 2000[^1] sul personale federale (LPers);<br>visti gli articoli 4 capoverso 5 e 8 capoverso 3 della legge federale del 24 marzo 1995[^2] sullo statuto e sui compiti dell’Istituto federale della proprietà intellettuale;<br>visti gli articoli 30 capoverso 4 e 33 capoverso 3 della legge del 16 dicembre 2005[^3] sui revisori;<br>visti gli articoli 34 capoverso 6 e 39 capoverso 3 della legge dell’11 dicembre 2009[^4] sulla promozione della cultura;<br>visti gli articoli 6 capoverso 4 e 9 capoverso 2 della legge federale del 22 giugno 2007[^5] sull’Ispettorato federale della sicurezza nucleare;<br>visto l’articolo 9 capoverso 4 della legge del 17 dicembre 2010[^6] sull’organizzazione della Posta; <br>visti gli articoli 71 capoverso 2 e 75 capoverso 2 della legge del 15 dicembre 2000[^7] sugli agenti terapeutici;<br>visto l’articolo 63 capoversi 2 e 3 della legge federale del 20 marzo 1981[^8] sull’assicurazione contro gli infortuni;<br>visti gli articoli 24 capoverso 5 e 27 capoverso 3 della legge del 16 dicembre 2005[^9] sull’assicurazione contro i rischi delle esportazioni;<br>visti gli articoli 9 capoverso 3 e 13 capoverso 3 della legge del 22 giugno 2007[^10] sulla vigilanza dei mercati finanziari,[^11]
+visti gli articoli 6*a* e 15 capoverso 6 della legge del 24 marzo 2000[^1] sul personale federale (LPers); <br>visti gli articoli 4 capoverso 5 e 8 capoverso 3 della legge federale del 24 marzo 1995[^2] sullo statuto e sui compiti dell’Istituto federale della proprietà intellettuale; <br>visti gli articoli 30 capoverso 4 e 33 capoverso 3 della legge del 16 dicembre 2005[^3] sui revisori; <br>visti gli articoli 34 capoverso 6 e 39 capoverso 3 della legge dell’11 dicembre 2009[^4] sulla promozione della cultura; <br>visti gli articoli 6 capoverso 4 e 9 capoverso 2 della legge federale del 22 giugno 2007[^5] sull’Ispettorato federale della sicurezza nucleare; <br>visto l’articolo 9 capoverso 4 della legge del 17 dicembre 2010[^6] sull’organizzazione della Posta; <br>visti gli articoli 71 capoverso 2 e 75 capoverso 2 della legge del 15 dicembre 2000[^7] sugli agenti terapeutici; <br>visto l’articolo 63 capoversi 2 e 3 della legge federale del 20 marzo 1981[^8] sull’assicurazione contro gli infortuni; <br>visti gli articoli 24 capoverso 5 e 27 capoverso 3 della legge del 16 dicembre 2005[^9] sull’assicurazione contro i rischi delle esportazioni; <br>visti gli articoli 9 capoverso 3 e 13 capoverso 3 della legge del 22 giugno 2007[^10] sulla vigilanza dei mercati finanziari,[^11]
 
 ordina:
 
@@ -36,7 +36,7 @@ La presente ordinanza si applica:
 - e.[^13] all’Assicurazione svizzera contro i rischi delle esportazioni;
 - f.[^14] all’Ispettorato federale della sicurezza nucleare;
 - g.[^15] all’Autorità federale di vigilanza sui mercati finanziari;
-- h.[^16] all’Autorità di sorveglianza dei revisori;
+- h.[^16] all’Autorità federale di sorveglianza dei revisori;
 - i.[^17] a Pro Helvetia;
 - j.[^18] alla Posta Svizzera e alle aziende di cui essa detiene il controllo.
 
@@ -187,11 +187,11 @@ La presente ordinanza entra in vigore il 1° febbraio 2004.
 [^9]: RS 946.10
 [^10]: RS 956.1
 [^11]: Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° ago. 2015 (RU 2015 2341).
-[^12]: Nuovo testo giusta il n. 2 dell’all. all’O del 24 ott. 2012 sull’organizzazione della Posta Svizzera, in vigore dal 1° dic. 2012 (RU 2012 6089).
+[^12]: Nuovo testo giusta l’all. n. 2 dell’O del 24 ott. 2012 sull’organizzazione della Posta Svizzera, in vigore dal 1° dic. 2012 (RU 2012 6089).
 [^13]: Introdotta dall’art. 30 n. 2 dell’O del 25 ott. 2006 concernente l’Assicurazione svizzera contro i rischi delle esportazioni, in vigore dal 1° gen. 2007 (RU 2006 4403).
-[^14]: Introdotta dal n. 3 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5363).
-[^15]: Introdotta dal n. 3 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5363).
-[^16]: Introdotta dal n. I dell’O del 21 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6677).
+[^14]: Introdotta dall’all. n. 3 dell’O del 15 ott. 2008 sugli audit dei mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5363).
+[^15]: Introdotta dall’all. n. 3 dell’O del 15 ott. 2008 sugli audit dei mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5363).
+[^16]: Introdotta dal n. I dell’O del 21 nov. 2012 (RU 2012 6677). Nuovo testo giusta il n. I 1 dell’O del 18 giu. 2021 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 400).
 [^17]: Introdotta dal n. I dell’O del 21 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6677).
 [^18]: Introdotta dal n. I dell’O del 1° lug. 2015, in vigore dal 1° ago. 2015 (RU 2015 2341).
 [^19]: Introdotto dal n. III 1 dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1515).
