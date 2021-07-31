@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.4.22"
 title: "Reglement über die Abschlussprüfungen an Fachmittelschulen"
 lang: "fr"
-version: "2020-08-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.4.22/versions/6437/show_as_json"
+version: "2021-08-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.4.22/versions/6844/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5605"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement concernant les examens de certificat de culture générale
 
 (RCCG)
 
-du 10.06.2008 (version entrée en vigueur le 01.08.2020)
+du 10.06.2008 (version entrée en vigueur le 01.08.2021)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -84,20 +84,9 @@ Arrête:
 
 <sup>1</sup> Les membres du jury sont tenus de garder le secret sur tout ce qui concerne les examens, notamment les questions des épreuves, les délibérations du jury et les résultats intermédiaires des personnes candidates.
 
-###### Art. 8 Commission cantonale des examens de l'enseignement secondaire du deuxième degré – Participation
+###### Art. 8 …
 
-<sup>1</sup> Le président ou la présidente du jury, le directeur ou la directrice et le ou la secrétaire du jury de l'ECGF et de l'ECG du Collège du Sud font partie de la Commission cantonale des examens de l'enseignement secondaire du deuxième degré.
-
-###### Art. 9 Commission cantonale des examens de l'enseignement secondaire du deuxième degré – Compétences
-
-<sup>1</sup> En matière de certificat de culture générale, la Commission cantonale:
-
-- a) contrôle l'application du règlement à l'ECGF et à l'ECG du Collège du Sud;
-- b) détermine les ouvrages auxiliaires et les instruments de travail autorisés pour les épreuves écrites;
-- c) s'assure, au sujet des examens, de l'équivalence des exigences dans les écoles;
-- d) fixe les dates de la session ordinaire;
-- e) fixe la durée des congés accordés aux personnes candidates pour leur préparation;
-- f) propose à la Direction les changements à apporter au présent règlement.
+###### Art. 9 …
 
 ###### Art. 10 Lieu des examens
 
@@ -475,6 +464,8 @@ Arrête:
 | 07.01.2020 | Art. A1-1 | introduit | 01.08.2020 | 2020_004 |
 | 07.01.2020 | Art. A1-2 | introduit | 01.08.2020 | 2020_004 |
 | 07.01.2020 | Art. A1-3 | introduit | 01.08.2020 | 2020_004 |
+| 26.05.2021 | Art. 8 | abrogé | 01.08.2021 | 2021_056 |
+| 26.05.2021 | Art. 9 | abrogé | 01.08.2021 | 2021_056 |
 
 # Tableau des modifications – Par article
 
@@ -489,7 +480,9 @@ Arrête:
 | Art. 3 al. 1, a) | modifié | 07.01.2020 | 01.08.2020 | 2020_004 |
 | Art. 4 al. 2 | modifié | 07.01.2020 | 01.08.2020 | 2020_004 |
 | Art. 5 al. 1 | modifié | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. 8 | abrogé | 26.05.2021 | 01.08.2021 | 2021_056 |
 | Art. 8 al. 1 | modifié | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. 9 | abrogé | 26.05.2021 | 01.08.2021 | 2021_056 |
 | Art. 9 al. 1, a) | modifié | 07.01.2020 | 01.08.2020 | 2020_004 |
 | Art. 11 al. 1, b) | modifié | 07.01.2020 | 01.08.2020 | 2020_004 |
 | Art. 11 al. 1, d) | modifié | 07.01.2020 | 01.08.2020 | 2020_004 |
