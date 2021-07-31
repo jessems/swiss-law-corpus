@@ -3,149 +3,87 @@ jurisdiction: "BL"
 number: "645.21"
 title: "Verordnung über den Schulpsychologischen Dienst"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/7178/de"
+version: "2021-08-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/645.21/versions/3042/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1989"
-format: "pdf"
+format: "lexwork"
 ---
 
-1
-
 645.21
 
-Verordnung
-über den Schulpsychologischen Dienst
-Vom 22. April 2008 (Stand 1. August 2008)
+Verordnung<br>über den Schulpsychologischen Dienst
 
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 74 Absatz 2
-der Verfassung des Kantons Basel-Landschaft vom 17. Mai 19841), beschliesst:
-§ 1
-Zuständigkeit
-1
-Der Schulpsychologische Dienst ist Ansprechpartner für Eltern und ihre Kinder mit Wohnsitz im Kanton Basel-Landschaft einerseits, für Lehrpersonen und
-Schulbehörden andererseits.
-2
-Er unterstützt die Volksschule (Regel- und Sonderschulen) und die Sekundarstufe II in ihrem Bildungsauftrag.
-§ 2
-Auftrag
-1
-Der Schulpsychologische Dienst berät und unterstützt Schülerinnen und
-Schüler sowie deren Erziehungsberechtigte in Fragen des Lernens, des Verhaltens und der Entwicklung.
-2
-Er berät Schulleitungen oder Behörden in schulpsychologischen Fragestellungen mit fachlichem Rat.
-3
-Er vermittelt zwischen individuellen Bildungsbedürfnissen und schulischen
-Angeboten dort, wo die subjektive Situation einer Schülerin oder eines Schülers dies erfordert.
-4
-Er stellt seine Bemühungen in den Dienst positiver Schullaufbahnen und beantragt mit Zustimmung der Inhaber der elterlichen Sorge bei den zuständigen
-Behörden die notwendigen Massnahmen.
-5
-Er gewährleistet als kantonale Fachstelle eine kantonsweit einheitliche Anwendung der Indikationsstellungen.
-§ 3
-Grundsätze der Tätigkeit
-1
-Die Schulpsychologinnen und Schulpsychologen arbeiten fachlich selbständig.
-2
-Sie entscheiden über die zur Beratung notwendigen psychologischen Abklärungen und Methoden.
-3
-Die Inanspruchnahme schulpsychologischer Leistungen ist freiwillig und
-kostenlos.
-1) GS 29.276, SGS 100
+Vom 22.04.2008 (Stand 01.08.2021)
 
-* Änderungstabellen am Schluss des Erlasses
+Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 74 Absatz 2 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1], beschliesst:
 
-GS 36.0636
+###### § 1 Zuständigkeit
 
-2
+<sup>1</sup> Der Schulpsychologische Dienst ist Ansprechpartner für Eltern und ihre Kinder mit Wohnsitz im Kanton Basel-Landschaft einerseits, für Lehrpersonen und Schulbehörden andererseits.
 
-645.21
+<sup>2</sup> Er unterstützt die Volksschule (Regel- und Sonderschulen) und die Sekundarstufe II in ihrem Bildungsauftrag.
 
-4
+###### § 2 Auftrag
 
-Die Anmeldung einer Schülerin oder eines Schülers erfolgt durch die Erzie hungsberechtigten, mit deren Einwilligung durch die Lehrperson oder Dritte.
-5
-Urteilsfähige Jugendliche können sich auch selbst anmelden.
-6
-Über den Umgang mit persönlichen Daten gelten die kantonalen Bestimmungen des Datenschutzes.
-§ 4
-Qualitätssicherung
-1
-Die interne Qualitätssicherung wird durch regelmässigen fachlichen Austausch sichergestellt.
-2
-Die externe Qualitätssicherung geschieht durch Supervision und Fortbildung.
-3
-Der Schulpsychologische Dienst arbeitet nach ethischen und fachlichen
-Richtlinien der Föderation Schweizer Psychologinnen und Psychologen (FSP)
-§ 5
-Aufhebung bisherigen Rechts
-1
-Die Verordnung 23. April 19911) über die Tätigkeit des Schulpsychologischen
-Dienstes vom wird aufgehoben.
-§ 6
-In-Kraft-Treten
-1
-Diese Verordnung tritt am 1 August 2008 in Kraft.
+<sup>1</sup> Der Schulpsychologische Dienst berät und unterstützt Schülerinnen und Schüler sowie deren Erziehungsberechtigte in Fragen des Lernens, des Verhaltens und der Entwicklung.
 
-1) GS 30.572, SGS 645.21
+<sup>2</sup> Er berät Schulleitungen oder Behörden in schulpsychologischen Fragestellungen mit fachlichem Rat.
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>3</sup> Er vermittelt zwischen individuellen Bildungsbedürfnissen und schulischen Angeboten dort, wo die subjektive Situation einer Schülerin oder eines Schülers dies erfordert.
+
+<sup>4</sup> Er stellt seine Bemühungen in den Dienst positiver Schullaufbahnen und beantragt mit Zustimmung der Inhaber der elterlichen Sorge bei den zuständigen Behörden die notwendigen Massnahmen.
+
+<sup>5</sup> Er gewährleistet als kantonale Fachstelle eine kantonsweit einheitliche Anwendung der Indikationsstellungen.
+
+###### § 3 Grundsätze der Tätigkeit
+
+<sup>1</sup> Die Schulpsychologinnen und Schulpsychologen arbeiten fachlich selbständig.
+
+<sup>2</sup> Sie entscheiden über die zur Beratung notwendigen psychologischen Abklärungen und Methoden.
+
+<sup>3</sup> Die Inanspruchnahme schulpsychologischer Leistungen ist in der Regel freiwillig und kostenlos. \*
+
+<sup>4</sup> Die Anmeldung einer Schülerin oder eines Schülers erfolgt durch die Erziehungsberechtigten, mit deren Einwilligung durch die Lehrperson oder Dritte.
+
+<sup>4<sup>bis</sup></sup> Bei angeordneten Abklärungen erfolgt die Anmeldung durch das Amt für Volksschulen \*
+
+<sup>5</sup> Urteilsfähige Jugendliche können sich auch selbst anmelden.
+
+<sup>6</sup> Über den Umgang mit persönlichen Daten gelten die kantonalen Bestimmungen des Datenschutzes.
+
+###### § 4 Qualitätssicherung
+
+<sup>1</sup> Die interne Qualitätssicherung wird durch regelmässigen fachlichen Austausch sichergestellt.
+
+<sup>2</sup> Die externe Qualitätssicherung geschieht durch Supervision und Fortbildung.
+
+<sup>3</sup> Der Schulpsychologische Dienst arbeitet nach ethischen und fachlichen Richtlinien der Föderation Schweizer Psychologinnen und Psychologen (FSP)
+
+###### § 5 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Die Verordnung 23. April 1991[^2] über die Tätigkeit des Schulpsychologischen Dienstes vom wird aufgehoben.
+
+###### § 6 In-Kraft-Treten
+
+<sup>1</sup> Diese Verordnung tritt am 1 August 2008 in Kraft.
 
 GS 36.0636
 
-645.21
+# Änderungstabelle - Nach Beschlussdatum
 
-3
+| Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| 22.04.2008 | 01.08.2008 | Erlass | Erstfassung | GS 36.0636 |
+| 22.06.2021 | 01.08.2021 | § 3 Abs. 3 | geändert | GS 2021.058 |
+| 22.06.2021 | 01.08.2021 | § 3 Abs. 4<sup>bis</sup> | eingefügt | GS 2021.058 |
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+# Änderungstabelle - Nach Paragraf
 
-Inkraft seit
+| Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| Erlass | 22.04.2008 | 01.08.2008 | Erstfassung | GS 36.0636 |
+| § 3 Abs. 3 | 22.06.2021 | 01.08.2021 | geändert | GS 2021.058 |
+| § 3 Abs. 4<sup>bis</sup> | 22.06.2021 | 01.08.2021 | eingefügt | GS 2021.058 |
 
-Element
-
-Wirkung
-
-Publiziert mit
-
-22.04.2008
-
-01.08.2008
-
-Erlass
-
-Erstfassung
-
-GS 36.0636
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0636
-
-645.21
-
-4
-
-Änderungstabelle - Nach Artikel
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
-Erlass
-
-22.04.2008
-
-01.08.2008
-
-Erstfassung
-
-GS 36.0636
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0636
+[^1]: GS 29.276, SGS 100
+[^2]: GS 30.572, SGS 645.21
