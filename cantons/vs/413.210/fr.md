@@ -3,243 +3,223 @@ jurisdiction: "VS"
 number: "413.210"
 title: "Verordnung über die Titel und Diplome für den Unterricht in den Schulen der Sekundarstufe I und der allgemeinen Sekundarstufe II"
 lang: "fr"
-version: "2008-03-01"
-source: "https://www.lexfind.ch/tolv/99095/fr"
+version: "2021-08-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/413.210/versions/2889/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19391"
-format: "pdf"
+format: "lexwork"
 ---
 
 413.210
 
-Ordonnance
-concernant les titres et diplômes pour
-l'enseignement dans les écoles de
-l'enseignement secondaire du degré I et du
-degré II général
+Ordonnance<br>concernant les titres et diplômes pour l'enseignement dans les écoles de l'enseignement secondaire du degré I et du degré II général
+
 (OTES)
-du 25.06.2008 (état 01.03.2008)
 
-Le Conseil d'État du canton du Valais
+du 25.06.2008 (état 01.08.2021)
+
+Le Conseil d'Etat du canton du Valais
+
 vu les articles 13 et 57 alinéa 2 de la Constitution cantonale;
-vu les articles 83, 84 et 89e de la loi sur l'instruction publique du 4 juillet
-1962;
-vu l'article 89 de la loi sur l'organisation des conseils et les rapports entre
-les pouvoirs du 28 mars 1996;
+
+vu la loi fédérale sur l’encouragement des hautes écoles et la coordination dans le domaine suisse des hautes écoles du 30 septembre 2011 (LEHE);
+
+vu les articles 16 et 17 de la loi sur le personnel de la scolarité obligatoire et de l'enseignement secondaire du deuxième degré général et professionnel du 14 septembre 2011 (LPSO);
+
+vu les articles 89a à 89e de la loi sur l'instruction publique du 4 juillet 1962 (LIP);
+
 vu la loi d'adhésion à l'accord intercantonal sur la reconnaissance des diplômes de fin d'études du 11 mai 1995;
-sur la proposition du Département de l'éducation, de la culture et du sport,
-ordonne:
 
-1 Généralités
-Art. 1
+vu le règlement de la Conférence suisse des directeurs cantonaux de l’instruction publique (CDIP) sur la reconnaissance des certificats de maturité gymnasiale du 16 janvier 1995 (RRM);
 
-Champ d'application
+vu le règlement de la Conférence suisse des directeurs cantonaux de l’instruction publique (CDIP) concernant la reconnaissance des diplômes d’enseignement du degré primaire, du degré secondaire I et pour les écoles de maturité du 28 mars 2019;
 
-La présente ordonnance définit, en complément des articles 83 et 84 de la
-loi sur l'instruction publique du 4 juillet 1962 (LIP) , les titres et diplômes (ciaprès: titres) requis pour l'enseignement des disciplines aux programmes
-des écoles de l'enseignement secondaire du premier degré (CO) et du secondaire du deuxième degré général (Collège, ESC, ECG et EPP).
-1
+sur la proposition du département en charge de la formation, \*
 
-Elle détermine également les titres/diplômes requis pour l'enseignement
-des disciplines spéciales au sens des articles 89a à 89e LIP.
-2
+ordonne:[^1]
 
-* Tableaux des modifications à la fin du document
+# 1 Dispositions générales \*
 
-1
+###### Art. 1 Champ d'application
 
-413.210
-Art. 2
+<sup>1</sup> La présente ordonnance définit les diplômes requis par les articles 16 et 17 de la loi sur le personnel de la scolarité obligatoire et de l'enseignement secondaire du deuxième degré général et professionnel pour l'enseignement des disciplines au programme des écoles publiques du degré secondaire I et du degré secondaire II général que sont: \*
 
-Principe
+- a) \* les lycées- collèges;
+- b) \* les écoles de commerce et de culture générale (ECCG), et
+- c) \* les écoles préprofessionnelles (EPP).
 
-Les candidats à l'enseignement dans les degrés considérés doivent justifier d'un titre de formation professionnelle à l'enseignement certifié par une
-école reconnue du degré tertiaire.
-1
+<sup>2</sup> Elle détermine également les diplômes requis pour l'enseignement des disciplines spéciales au sens des articles 89a à 89e de la loi sur l'instruction publique. \*
 
-Les candidats à l'enseignement des disciplines spéciales au sens des articles 89a à 89e LIP doivent en outre justifier de la formation spéciale pré vue dans la présente ordonnance.
-2
+###### Art. 2 Principe
 
-Le Département de l'éducation, de la culture et du sport peut reconnaître
-d'autres titres qu'il juge équivalents.
-3
+<sup>1</sup> Les candidats à l'enseignement dans les degrés considérés doivent être porteurs d'un titre délivré par une haute école pédagogique, accréditée institutionnellement sur la base de la loi fédérale sur l’encouragement des hautes écoles et la coordination dans le domaine suisse des hautes écoles (LEHE). \*
 
-2 Écoles de l'enseignement secondaire du degré I
-Art. 3
+<sup>2</sup> Les candidats à l'enseignement des disciplines spéciales au sens des articles 89a à 89e de la loi sur l'instruction publique doivent en outre justifier de la formation spéciale prévue dans la présente ordonnance. \*
 
-Exigences de formation universitaire
+<sup>3</sup> Le département en charge de la formation (ci-après: le département) peut reconnaître d'autres titres qu'il juge équivalents. \*
 
-Les enseignants qui satisfont aux conditions de l'article 83 LIP enseignent
-en priorité la/les disciplines correspondant à leur formation et mentionnées
-sur leur titre universitaire (uni/poly).
-1
+# 2 Exigences pour l'enseignement au degré secondaire I \*
 
-L'enseignement d'autres disciplines peut leur être confié, à l'exception notamment de celles prévues dans la présente ordonnance qui requièrent
-une formation spéciale.
-2
+###### Art. 3 Formation scientifique \*
 
-Les enseignants qui ne remplissent pas les conditions prévues à l'alinéa 1
-du présent article ne peuvent enseigner que la/les disciplines mentionnées
-sur leur titre.
-3
+<sup>1</sup> Les enseignants qui satisfont aux conditions de l'article 16 de la loi sur le personnel de la scolarité obligatoire et de l'enseignement secondaire du deuxième degré général et professionnel enseignent en priorité la/les disciplines figurant sur leur titre universitaire. \*
 
-Art. 4
+<sup>2</sup> L'enseignement d'autres disciplines peut leur être confié, à l'exception des disciplines spéciales. \*
 
-Enseignement des disciplines spéciales
+<sup>3</sup> Les enseignants qui ne remplissent pas les conditions prévues à l'alinéa 1 du présent article ne peuvent enseigner que la/les disciplines spéciales mentionnées sur leur titre. \*
 
-En plus de la formation certifiée prévue à l'article 2 alinéa 1 de la présente
-ordonnance, les titres requis sont notamment les suivants:
-1
+###### Art. 4 Enseignement des disciplines spéciales
 
-a)
-b)
-c)
-d)
+<sup>1</sup> En plus de la formation certifiée prévue à l'article 2 alinéa 1 de la présente ordonnance, les titres requis pour enseigner les disciplines spéciales sont les suivants: \*
 
-2
+- a) \* éducation physique: bachelor universitaire mention "enseignement" ou jugé équivalent;
+- b) \* économie familiale: diplôme cantonal ou intercantonal;
+- b<sup>bis</sup>) \* activités créatrices: diplôme cantonal ou intercantonal;
+- c) \* arts visuels: bachelor d'une haute école d'art;
+- d) \* musique: bachelor délivré par une haute école de musique ou diplôme de capacité professionnelle d'un conservatoire ou d'une autre école reconnue.
+- e) \* …
+- f) \* …
 
-éducation physique: diplôme universitaire mention enseignement de
-l'EP;
-économie familiale et travaux manuels: diplôme cantonal;
-arts visuels: diplôme de niveau bachelor d'une haute école d'art;
-musique: diplôme de niveau bachelor délivré par une haute école de
-musique ou diplôme de capacité professionnelle d'un conservatoire
-reconnu;
+# 3 Exigences pour l'enseignement au degré secondaire II général \*
 
-413.210
-e)
+###### Art. 5 Formation scientifique \*
 
-f)
+<sup>1</sup> Les enseignants qui satisfont aux conditions de l'article 17 de la loi sur le personnel de la scolarité obligatoire et de l'enseignement secondaire du deuxième degré général et professionnel enseignent la/les disciplines figurant sur leur titre universitaire. \*
 
-informatique: diplôme de niveau bachelor d'une haute école ou diplôme attestant une formation en bureautique d'une haute école de
-niveau tertiaire;
-instruction religieuse: diplôme délivré dans le cadre de la formation
-aux Ministères et à l'engagement dans l'Eglise (FAME) ou diplôme
-délivré par l'Institut Romand de Formation aux Ministères laïcs (IFMFribourg) ou diplôme de culture théologique délivré à l'issue de la formation séminaire de culture théologique.
+###### Art. 6 Enseignement des disciplines spéciales \*
 
-3 Ecoles de l'enseignement secondaire du degré II général
-Art. 5
+<sup>1</sup> En plus de la formation certifiée prévue à l'article 2 alinéa 1 de la présente ordonnance, les titres requis pour enseigner les disciplines spéciales sont les suivants: \*
 
-Formation universitaire
+- a) \* éducation physique: master universitaire mention "enseignement" ou jugé équivalent;
+- a<sup>bis</sup>) \* activités créatrices: diplôme cantonal ou intercantonal;
+- b) \* arts visuels: master d'une haute école d'art;
+- c) \* musique: master délivré par une haute école de musique ou diplôme de capacité professionnelle d'un conservatoire reconnu.
+- d) \* …
+- e) \* …
 
-Les enseignants qui satisfont aux conditions de l'article 84 LIP dispensent
-la/les disciplines mentionnées sur leur titre universitaire.
-1
+###### Art. 6a \* Disciplines à reconnaissance cantonale
 
-Art. 6
+<sup>1</sup> Certaines disciplines au programme des écoles du degré secondaire II général ne sont pas reconnues par la Conférence suisse des directeurs cantonaux de l’instruction publique (ci-après: la CDIP).
 
-Enseignement des disciplines spéciales
+<sup>2</sup> Pour enseigner ces disciplines, une formation scientifique de niveau master et la formation pédagogique pour les écoles de maturité sont exigées.
 
-En plus de la formation certifiée prévue à l'article 2 alinéa 1 de la présente
-ordonnance, les titres requis sont notamment les suivants:
-1
+<sup>3</sup> Une autorisation cantonale d'enseigner est délivrée en lieu et place d'un diplôme reconnu par la CDIP.
 
-a)
+# 4 Dispositions finales
 
-b)
-c)
-d)
-e)
+###### Art. 7 Disposition transitoire
 
-éducation physique: diplôme universitaire mentionnant la filière d'enseignement de l'EP ou master en sciences du mouvement et du sport
-avec formation complémentaire de "professeur de sport";
-arts visuels et travaux manuels: diplôme de niveau master d'une
-haute école d'art;
-musique: diplôme de niveau master d'une HEM ou diplôme de capacité professionnelle d'un conservatoire reconnu;
-traitement de texte et bureautique: diplôme attestant une formation
-en bureautique d'une école reconnue de niveau tertiaire;
-ateliers pratiques: diplôme professionnel d'une école de niveau tertiaire dans la/les disciplines pratiques concernées.
+<sup>1</sup> La présente ordonnance ne s'applique pas au personnel au bénéfice des titres requis ou reconnus comme tels sous le régime antérieur à la présente ordonnance.
 
-3
+###### Art. 8 Recours \*
 
-413.210
-4 Dispositions finales
-Art. 7
+<sup>1</sup> Les décisions prises en application de la présente ordonnance peuvent faire l'objet d'un recours. \*
 
-Disposition transitoire
+<sup>2</sup> La procédure de recours est régie par la loi sur la procédure et la juridiction administratives.
 
-La présente ordonnance ne s'applique pas au personnel au bénéfice des
-titres requis ou reconnus comme tels sous le régime antérieur à la présente
-ordonnance.
-1
+###### Art. 9 \* …
 
-Art. 8
+###### Art. 10 Entrée en vigueur
 
-Recours
+<sup>1</sup> La présente ordonnance est publiée au Bulletin Officiel pour entrer en vigueur avec effet rétroactif au 1<sup>er</sup> mars 2008.
+
+# T1 Dispositions transitoires de la modification du 21.04.2021 \*
 
-Les décisions prises en application de la présente ordonnance peuvent
-faire l'objet d'un recours au Département pour le secondaire du degré I et
-au Conseil d'Etat pour le secondaire du degré II général.
-1
+###### Art. T1-1 \*
 
-La procédure de recours est régie par la loi sur la procédure et la juridic tion administratives.
-2
+<sup>1</sup> Le personnel au bénéfice des titres requis ou reconnus comme tels sous le régime antérieur à l'entrée en vigueur de la modification du 21.04.2021 de la présente ordonnance demeure soumis au régime antérieur.
 
-Art. 9
-
-Interruption
-
-L'enseignant qui interrompt son enseignement pendant trois années
-consécutives, sans être au bénéfice d'un congé réglementaire, perd le droit
-d'enseigner. Il peut le recouvrer aux conditions prévues par les dispositions
-en la matière.
-1
-
-Art. 10
-
-Entrée en vigueur
-
-La présente ordonnance est publiée au Bulletin Officiel pour entrer en vigueur avec effet rétroactif au 1er mars 2008.
-1
-
-4
-
-413.210
-
-Tableau des modifications par date de décision
-Décision
-25.06.2008
-
-Entrée en
-vigueur
-01.03.2008
-
-Elément
-
-Modification
-
-Source publication
-
-Acte législatif
-
-première
-version
-
-BO/Abl. 28/2008
-
-5
-
-413.210
-
-Tableau des modifications par disposition
-Elément
-
-Décision
-
-Acte législatif
-
-25.06.2008
-
-6
-
-Entrée en
-vigueur
-01.03.2008
-
-Modification
-
-Source publication
-
-première
-version
-
-BO/Abl. 28/2008
+RCV BO/Abl. 28/2008
+
+# Tableau des modifications par date de décision
+
+| Adoption | Entrée en vigueur | Elément | Modification | Source publication |
+|---|---|---|---|---|
+| 25.06.2008 | 01.03.2008 | Acte législatif | première version | BO/Abl. 28/2008 |
+| 21.04.2021 | 01.08.2021 | Préambule | modifié | RO/AGS 2021-053 |
+| 21.04.2021 | 01.08.2021 | Titre 1 | modifié | RO/AGS 2021-053 |
+| 21.04.2021 | 01.08.2021 | Art. 1 al. 1 | modifié | RO/AGS 2021-053 |
+| 21.04.2021 | 01.08.2021 | Art. 1 al. 1, a) | introduit | RO/AGS 2021-053 |
+| 21.04.2021 | 01.08.2021 | Art. 1 al. 1, b) | introduit | RO/AGS 2021-053 |
+| 21.04.2021 | 01.08.2021 | Art. 1 al. 1, c) | introduit | RO/AGS 2021-053 |
+| 21.04.2021 | 01.08.2021 | Art. 1 al. 2 | modifié | RO/AGS 2021-053 |
+| 21.04.2021 | 01.08.2021 | Art. 2 al. 1 | modifié | RO/AGS 2021-053 |
+| 21.04.2021 | 01.08.2021 | Art. 2 al. 2 | modifié | RO/AGS 2021-053 |
+| 21.04.2021 | 01.08.2021 | Art. 2 al. 3 | modifié | RO/AGS 2021-053 |
+| 21.04.2021 | 01.08.2021 | Titre 2 | modifié | RO/AGS 2021-053 |
+| 21.04.2021 | 01.08.2021 | Art. 3 | titre modifié | RO/AGS 2021-053 |
+| 21.04.2021 | 01.08.2021 | Art. 3 al. 1 | modifié | RO/AGS 2021-053 |
+| 21.04.2021 | 01.08.2021 | Art. 3 al. 2 | modifié | RO/AGS 2021-053 |
+| 21.04.2021 | 01.08.2021 | Art. 3 al. 3 | modifié | RO/AGS 2021-053 |
+| 21.04.2021 | 01.08.2021 | Art. 4 al. 1 | modifié | RO/AGS 2021-053 |
+| 21.04.2021 | 01.08.2021 | Art. 4 al. 1, a) | modifié | RO/AGS 2021-053 |
+| 21.04.2021 | 01.08.2021 | Art. 4 al. 1, b) | modifié | RO/AGS 2021-053 |
+| 21.04.2021 | 01.08.2021 | Art. 4 al. 1, b<sup>bis</sup>) | introduit | RO/AGS 2021-053 |
+| 21.04.2021 | 01.08.2021 | Art. 4 al. 1, c) | modifié | RO/AGS 2021-053 |
+| 21.04.2021 | 01.08.2021 | Art. 4 al. 1, d) | modifié | RO/AGS 2021-053 |
+| 21.04.2021 | 01.08.2021 | Art. 4 al. 1, e) | abrogé | RO/AGS 2021-053 |
+| 21.04.2021 | 01.08.2021 | Art. 4 al. 1, f) | abrogé | RO/AGS 2021-053 |
+| 21.04.2021 | 01.08.2021 | Titre 3 | modifié | RO/AGS 2021-053 |
+| 21.04.2021 | 01.08.2021 | Art. 5 | titre modifié | RO/AGS 2021-053 |
+| 21.04.2021 | 01.08.2021 | Art. 5 al. 1 | modifié | RO/AGS 2021-053 |
+| 21.04.2021 | 01.08.2021 | Art. 6 | titre modifié | RO/AGS 2021-053 |
+| 21.04.2021 | 01.08.2021 | Art. 6 al. 1 | modifié | RO/AGS 2021-053 |
+| 21.04.2021 | 01.08.2021 | Art. 6 al. 1, a) | modifié | RO/AGS 2021-053 |
+| 21.04.2021 | 01.08.2021 | Art. 6 al. 1, a<sup>bis</sup>) | introduit | RO/AGS 2021-053 |
+| 21.04.2021 | 01.08.2021 | Art. 6 al. 1, b) | modifié | RO/AGS 2021-053 |
+| 21.04.2021 | 01.08.2021 | Art. 6 al. 1, c) | modifié | RO/AGS 2021-053 |
+| 21.04.2021 | 01.08.2021 | Art. 6 al. 1, d) | abrogé | RO/AGS 2021-053 |
+| 21.04.2021 | 01.08.2021 | Art. 6 al. 1, e) | abrogé | RO/AGS 2021-053 |
+| 21.04.2021 | 01.08.2021 | Art. 6a | introduit | RO/AGS 2021-053 |
+| 21.04.2021 | 01.08.2021 | Art. 8 | titre modifié | RO/AGS 2021-053 |
+| 21.04.2021 | 01.08.2021 | Art. 8 al. 1 | modifié | RO/AGS 2021-053 |
+| 21.04.2021 | 01.08.2021 | Art. 9 | abrogé | RO/AGS 2021-053 |
+| 21.04.2021 | 01.08.2021 | Titre T1 | introduit | RO/AGS 2021-053 |
+| 21.04.2021 | 01.08.2021 | Art. T1-1 | introduit | RO/AGS 2021-053 |
+
+# Tableau des modifications par disposition
+
+| Elément | Adoption | Entrée en vigueur | Modification | Source publication |
+|---|---|---|---|---|
+| Acte législatif | 25.06.2008 | 01.03.2008 | première version | BO/Abl. 28/2008 |
+| Préambule | 21.04.2021 | 01.08.2021 | modifié | RO/AGS 2021-053 |
+| Titre 1 | 21.04.2021 | 01.08.2021 | modifié | RO/AGS 2021-053 |
+| Art. 1 al. 1 | 21.04.2021 | 01.08.2021 | modifié | RO/AGS 2021-053 |
+| Art. 1 al. 1, a) | 21.04.2021 | 01.08.2021 | introduit | RO/AGS 2021-053 |
+| Art. 1 al. 1, b) | 21.04.2021 | 01.08.2021 | introduit | RO/AGS 2021-053 |
+| Art. 1 al. 1, c) | 21.04.2021 | 01.08.2021 | introduit | RO/AGS 2021-053 |
+| Art. 1 al. 2 | 21.04.2021 | 01.08.2021 | modifié | RO/AGS 2021-053 |
+| Art. 2 al. 1 | 21.04.2021 | 01.08.2021 | modifié | RO/AGS 2021-053 |
+| Art. 2 al. 2 | 21.04.2021 | 01.08.2021 | modifié | RO/AGS 2021-053 |
+| Art. 2 al. 3 | 21.04.2021 | 01.08.2021 | modifié | RO/AGS 2021-053 |
+| Titre 2 | 21.04.2021 | 01.08.2021 | modifié | RO/AGS 2021-053 |
+| Art. 3 | 21.04.2021 | 01.08.2021 | titre modifié | RO/AGS 2021-053 |
+| Art. 3 al. 1 | 21.04.2021 | 01.08.2021 | modifié | RO/AGS 2021-053 |
+| Art. 3 al. 2 | 21.04.2021 | 01.08.2021 | modifié | RO/AGS 2021-053 |
+| Art. 3 al. 3 | 21.04.2021 | 01.08.2021 | modifié | RO/AGS 2021-053 |
+| Art. 4 al. 1 | 21.04.2021 | 01.08.2021 | modifié | RO/AGS 2021-053 |
+| Art. 4 al. 1, a) | 21.04.2021 | 01.08.2021 | modifié | RO/AGS 2021-053 |
+| Art. 4 al. 1, b) | 21.04.2021 | 01.08.2021 | modifié | RO/AGS 2021-053 |
+| Art. 4 al. 1, b<sup>bis</sup>) | 21.04.2021 | 01.08.2021 | introduit | RO/AGS 2021-053 |
+| Art. 4 al. 1, c) | 21.04.2021 | 01.08.2021 | modifié | RO/AGS 2021-053 |
+| Art. 4 al. 1, d) | 21.04.2021 | 01.08.2021 | modifié | RO/AGS 2021-053 |
+| Art. 4 al. 1, e) | 21.04.2021 | 01.08.2021 | abrogé | RO/AGS 2021-053 |
+| Art. 4 al. 1, f) | 21.04.2021 | 01.08.2021 | abrogé | RO/AGS 2021-053 |
+| Titre 3 | 21.04.2021 | 01.08.2021 | modifié | RO/AGS 2021-053 |
+| Art. 5 | 21.04.2021 | 01.08.2021 | titre modifié | RO/AGS 2021-053 |
+| Art. 5 al. 1 | 21.04.2021 | 01.08.2021 | modifié | RO/AGS 2021-053 |
+| Art. 6 | 21.04.2021 | 01.08.2021 | titre modifié | RO/AGS 2021-053 |
+| Art. 6 al. 1 | 21.04.2021 | 01.08.2021 | modifié | RO/AGS 2021-053 |
+| Art. 6 al. 1, a) | 21.04.2021 | 01.08.2021 | modifié | RO/AGS 2021-053 |
+| Art. 6 al. 1, a<sup>bis</sup>) | 21.04.2021 | 01.08.2021 | introduit | RO/AGS 2021-053 |
+| Art. 6 al. 1, b) | 21.04.2021 | 01.08.2021 | modifié | RO/AGS 2021-053 |
+| Art. 6 al. 1, c) | 21.04.2021 | 01.08.2021 | modifié | RO/AGS 2021-053 |
+| Art. 6 al. 1, d) | 21.04.2021 | 01.08.2021 | abrogé | RO/AGS 2021-053 |
+| Art. 6 al. 1, e) | 21.04.2021 | 01.08.2021 | abrogé | RO/AGS 2021-053 |
+| Art. 6a | 21.04.2021 | 01.08.2021 | introduit | RO/AGS 2021-053 |
+| Art. 8 | 21.04.2021 | 01.08.2021 | titre modifié | RO/AGS 2021-053 |
+| Art. 8 al. 1 | 21.04.2021 | 01.08.2021 | modifié | RO/AGS 2021-053 |
+| Art. 9 | 21.04.2021 | 01.08.2021 | abrogé | RO/AGS 2021-053 |
+| Titre T1 | 21.04.2021 | 01.08.2021 | introduit | RO/AGS 2021-053 |
+| Art. T1-1 | 21.04.2021 | 01.08.2021 | introduit | RO/AGS 2021-053 |
+
+[^1]: Dans la présente ordonnance, toute désignation de personne, de statut ou de fonction, vise indifféremment l’homme ou la femme.

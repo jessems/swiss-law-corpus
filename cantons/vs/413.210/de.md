@@ -3,231 +3,223 @@ jurisdiction: "VS"
 number: "413.210"
 title: "Verordnung über die Titel und Diplome für den Unterricht in den Schulen der Sekundarstufe I und der allgemeinen Sekundarstufe II"
 lang: "de"
-version: "2008-03-01"
-source: "https://www.lexfind.ch/tolv/99095/de"
+version: "2021-08-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/413.210/versions/2889/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19391"
-format: "pdf"
+format: "lexwork"
 ---
 
 413.210
 
-Verordnung
-über die Titel und Diplome für den Unterricht
-in den Schulen der Sekundarstufe I und der
-allgemeinen Sekundarstufe II
+Verordnung<br>über die Titel und Diplome für den Unterricht in den Schulen der Sekundarstufe I und der allgemeinen Sekundarstufe II
+
 (VTUS)
-vom 25.06.2008 (Stand 01.03.2008)
+
+vom 25.06.2008 (Stand 01.08.2021)
 
 Der Staatsrat des Kantons Wallis
+
 eingesehen die Artikel 13 und 57 Absatz 2 der Kantonsverfassung;
-eingesehen die Artikel 83, 84 und 89e des Gesetzes über das öffentliche
-Unterrichtswesen vom 4. Juli 1962;
-eingesehen den Artikel 89 des Gesetzes über die Organisation der Räte
-und die Beziehungen zwischen den Gewalten vom 28. März 1996;
-eingesehen das Gesetz über den Beitritt zur interkantonalen Vereinbarung
-über die Anerkennung von Ausbildungsabschlüssen vom 11 Mai 1995;
-auf Antrag des Departements für Erziehung, Kultur und Sport,
-verordnet:
 
-1 Allgemeines
-Art. 1
+eingesehen das Bundesgesetz über die Förderung der Hochschulen und die Koordination im schweizerischen Hochschulbereich vom 30. September 2011 (HFKG);
 
-Geltungsbereich
+eingesehen die Artikel 16 und 17 des Gesetzes über das Personal der obligatorischen Schulzeit und der allgemeinen Mittelschule und Berufsfachschule vom 14. September 2011 (GPOS);
 
-Diese Verordnung regelt als Ergänzung zu den Artikeln 83 und 84 des Gesetzes vom 4. Juli 1962 über das öffentliche Unterrichtswesen (GUW) die
-Titel und Diplome (nachstehend: Titel), die für den Unterricht in den auf den
-Programmen der Schulen der Sekundarstufe I (OS) und der allgemeinen
-Sekundarstufe II (Kollegien, Handelsmittelschulen, Fachmittelschule (FMS)
-und Schule für Berufsvorbereitung (SfB)) stehenden Fächern gefordert
-sind.
-1
+eingesehen die Artikel 89a bis 89e des Gesetzes über das öffentliche Unterrichtswesen vom 4. Juli 1962 (GUW);
 
-Sie legt auch fest, welche Titel und Diplome für den Unterricht in den
-Spezialfächern im Sinne von Artikel 89a bis 89e GUW erforderlich sind.
-2
+eingesehen das Gesetz über den Beitritt zur interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen vom 11. Mai 1995;
 
-* Änderungstabellen am Schluss des Erlasses
+eingesehen das Reglement der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) über die Anerkennung von gymnasialen Maturitätsausweisen vom 16. Januar 1995 (MAR);
 
-1
+eingesehen das Reglement der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) über die Anerkennung von Lehrdiplomen für den Unterricht auf der Primarstufe, der Sekundarstufe I und an Maturitätsschulen vom 28. März 2019;
 
-413.210
-Art. 2
+auf Antrag des für die Bildung zuständigen Departements, \*
 
-Grundsatz
+verordnet:[^1]
 
-Anwärter für den Unterricht in den berücksichtigten Stufen müssen einen
-Titel einer Berufsbildung für den Unterricht nachweisen, der von einer anerkannten Schule der Tertiärstufe ausgestellt wurde.
-1
+# 1 Allgemeine Bestimmungen \*
 
-Anwärter für den Unterricht in den Spezialfächern im Sinne der Artikel 89a
-bis 89e GUW müssen ausserdem die besondere Ausbildung gemäss dieser
-Verordnung nachweisen.
-2
+###### Art. 1 Geltungsbereich
 
-Das Departement für Erziehung, Kultur und Sport kann andere Titel anerkennen, die es als gleichwertig erachtet.
-3
+<sup>1</sup> Diese Verordnung regelt die in den Artikeln 16 und 17 des Gesetzes über das Personal der obligatorischen Schulzeit und der allgemeinen Mittelschule und Berufsfachschule geforderten Diplome für den Unterricht in den Fächern des Programms der öffentlichen Schulen der Sekundarstufe I und der allgemeinen Sekundarstufe II. Dies betrifft: \*
 
-2 Schulen der Sekundarstufe I
-Art. 3
+- a) \* die Gymnasien und Kollegien;
+- b) \* die Handels- und Fachmittelschulen (HFMS), und
+- c) \* die Schulen für Berufsvorbereitung (SfB).
 
-Anforderungen an die akademische Ausbildung
+<sup>2</sup> Sie legt auch fest, welche Diplome für den Unterricht in den Spezialfächern im Sinne von Artikel 89a bis 89e des Gesetzes über das öffentliche Unterrichtswesen erforderlich sind. \*
 
-Die Lehrer, die die Voraussetzungen nach Artikel 83 GUW erfüllen, unterrichten in erster Linie die Fächer, die ihrer Ausbildung entsprechen und auf
-ihrem Hochschuldiplom (Universität/ETH) erwähnt sind.
-1
+###### Art. 2 Grundsatz
 
-Sie können aber auch weitere Fächer unterrichten, mit Ausnahme namentlich der Fächer dieser Verordnung, für die es eine besondere Ausbildung braucht.
-2
+<sup>1</sup> Kandidaten für die Lehrtätigkeit in den entsprechenden Stufen müssen über einen Titel verfügen, der von einer auf der Grundlage des Bundesgesetzes über die Förderung der Hochschulen und die Koordination im schweizerischen Hochschulbereich (HFKG) anerkannten pädagogischen Hochschule ausgestellt wurde. \*
 
-Die Lehrer, die die Voraussetzungen nach Absatz 1 dieses Artikels nicht
-erfüllen, können nur die Fächer unterrichten, die auf ihrem Titel erwähnt
-sind.
-3
+<sup>2</sup> Kandidaten für die Lehrtätigkeit in den Spezialfächern im Sinne der Artikel 89a bis 89e des Gesetzes über das öffentliche Unterrichtswesen müssen ausserdem die besondere Ausbildung gemäss dieser Verordnung vorweisen. \*
 
-Art. 4
+<sup>3</sup> Das für die Bildung zuständige Departement (nachstehend: das Departement) kann andere Titel anerkennen, die es als gleichwertig erachtet. \*
 
-Unterricht in den Spezialfächern
+# 2 Anforderungen für den Unterricht auf der Sekundarstufe I \*
 
-Zusätzlich zur Ausbildung nach Artikel 2 Absatz 1 dieser Verordnung sind
-namentlich folgende Titel erforderlich:
-1
+###### Art. 3 Fachwissenschaftliche Ausbildung \*
 
-a)
-b)
-c)
-d)
-e)
+<sup>1</sup> Die Lehrpersonen, die die Voraussetzungen nach Artikel 16 des Gesetzes über das Personal der obligatorischen Schulzeit und der allgemeinen Mittelschule und Berufsfachschule erfüllen, unterrichten in erster Linie das Fach bzw. die Fächer, die auf ihrem Hochschuldiplom aufgeführt sind. \*
 
-2
+<sup>2</sup> Der Unterricht in anderen Fächern kann ihnen übertragen werden, mit Ausnahme der Spezialfächer. \*
 
-Sport: Hochschuldiplom Vermerk Sportunterricht;
-Hauswirtschaft und Handarbeit: kantonales Diplom;
-Zeichnen und Gestalten: von einer Kunsthochschule ausgestelltes Diplom der Bachelor-Stufe;
-Musik: von einer Musikhochschule ausgestelltes Diplom der BachelorStufe oder Berufsdiplom eines anerkannten Konservatoriums;
-Informatik: von einer Hochschule ausgestelltes Diplom der BachelorStufe oder Diplom über eine Ausbildung in Bürosoftware, das von einer Hochschule der Tertiärstufe ausgestellt wurde;
+<sup>3</sup> Die Lehrpersonen, die die Voraussetzungen nach Absatz 1 dieses Artikels nicht erfüllen, können nur die Spezialfächer unterrichten, die auf ihrem Diplom erwähnt sind. \*
 
-413.210
-f)
+###### Art. 4 Unterricht in den Spezialfächern
 
-Religionsunterricht: Diplom, das im Rahmen der katechetischen Ausbildung (Katecheten im Nebenamt/Glaubenskurs) ausgestellt wurde
-oder Diplom, das vom Religionspädagogischen Institut Luzern (RPI)
-ausgestellt wurde.
+<sup>1</sup> Zusätzlich zur Ausbildung nach Artikel 2 Absatz 1 dieser Verordnung sind folgende Titel für den Unterricht in den Spezialfächern erforderlich: \*
 
-3 Schulen der allgemeinen Sekundarstufe II
-Art. 5
+- a) \* Sport: universitärer Bachelorabschluss mit dem Vermerk "Sportunterricht" oder gleichwertiger Abschluss;
+- b) \* Hauswirtschaft: kantonales oder interkantonales Diplom;
+- b<sup>bis</sup>) \* Handarbeit: kantonales oder interkantonales Diplom;
+- c) \* gestaltende Kunst: Bachelorabschluss einer Kunsthochschule;
+- d) \* Musik: Bachelorabschluss einer Musikhochschule oder Berufsdiplom eines Konservatoriums oder einer anderen anerkannten Schule.
+- e) \* …
+- f) \* …
 
-Akademische Ausbildung
+# 3 Anforderungen für den Unterricht auf der allgemeinen Sekundarstufe II \*
 
-Die Lehrpersonen, die die Voraussetzungen nach Artikel 84 GUW erfüllen,
-unterrichten die Fächer, die auf ihrem Hochschuldiplom erwähnt sind.
-1
+###### Art. 5 Fachwissenschaftliche Ausbildung \*
 
-Art. 6
+<sup>1</sup> Die Lehrpersonen, die die Voraussetzungen nach Artikel 17 des Gesetzes über das Personal der obligatorischen Schulzeit und der allgemeinen Mittelschule und Berufsfachschule erfüllen, unterrichten das Fach bzw. die Fächer, die auf ihrem Hochschuldiplom aufgeführt sind. \*
 
-Unterricht in den Spezialfächer
+###### Art. 6 Unterricht in den Spezialfächern \*
 
-Zusätzlich zur Ausbildung nach Artikel 2 Absatz 1 dieser Verordnung sind
-namentlich folgende Titel erforderlich:
-1
+<sup>1</sup> Zusätzlich zur Ausbildung nach Artikel 2 Absatz 1 dieser Verordnung sind folgende Titel für den Unterricht in den Spezialfächern erforderlich: \*
 
-a)
+- a) \* Sport: universitärer Masterabschluss mit dem Vermerk «Sportunterricht» oder gleichwertiger Abschluss;
+- a<sup>bis</sup>) \* Handarbeit: kantonales oder interkantonales Diplom;
+- b) \* gestaltende Kunst: Masterabschluss einer Kunsthochschule;
+- c) \* Musik: Masterabschluss einer Musikhochschule oder Berufsdiplom eines anerkannten Konservatoriums.
+- d) \* …
+- e) \* …
 
-b)
-c)
-d)
+###### Art. 6a \* Fächer mit kantonaler Anerkennung
 
-e)
+<sup>1</sup> Einige Fächer des Programms der allgemeinen Sekundarstufe II werden von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (nachstehend: die EDK) nicht anerkannt.
 
-Sport: Hochschuldiplom, auf der der Sportstudiengang erwähnt wird
-oder Master in Bewegungswissenschaften und Sport mit Zusatzausbildung als "Sportlehrer";
-Zeichnen und Gestalten und Handarbeit: von einer Kunsthochschule
-ausgestelltesDiplom der Master-Stufe;
-Musik: von einer Musikhochschule ausgestelltes Diplom der MasterStufe oder Berufsdiplom eines anerkannten Konservatoriums;
-Textverarbeitung und Büroinformatik: Diplom über eine Ausbildung in
-Bürosoftware, das von einer anerkannten Schule der Tertiärstufe ausgestellt wurde;
-Praktische Ateliers: Berufsdiplom der Tertiärstufe in den betreffenden
-praktischen Bereichen.
+<sup>2</sup> Für den Unterricht in diesen Fächern ist eine fachwissenschaftliche Ausbildung auf Masterstufe und eine pädagogische Ausbildung für Maturitätsschulen erforderlich.
 
-4 Schlussbestimmungen
-Art. 7
+<sup>3</sup> Anstelle eines von der EDK anerkannten Diploms wird eine kantonale Lehrberechtigung ausgestellt.
 
-Übergangsbestimmung
+# 4 Schlussbestimmungen
 
-Diese Verordnung gilt nicht für Lehrpersonen, die Inhaber von Titeln sind,
-die unter der vor dieser Verordnung geltenden Ordnung erforderlich oder
-anerkannt waren.
-1
+###### Art. 7 Übergangsbestimmung
 
-3
+<sup>1</sup> Diese Verordnung gilt nicht für Lehrpersonen, die Inhaber von Titeln sind, die unter der vor dieser Verordnung geltenden Ordnung erforderlich oder anerkannt waren.
 
-413.210
-Art. 8
+###### Art. 8 Beschwerde \*
 
-Streitigkeiten
+<sup>1</sup> Gegen Entscheide, die in Anwendung dieser Verordnung getroffenen werden, kann Beschwerde eingereicht werden. \*
 
-Gegen Entscheide, die in Anwendung dieser Verordnung getroffenen werden, kann für die Sekundarstufe I beim Departement und für die allgemeine
-Sekundarstufe II beim Staatsrat Beschwerde eingereicht werden.
-1
+<sup>2</sup> Das Beschwerdeverfahren richtet sich nach dem Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege.
 
-Das Beschwerdeverfahren richtet sich nach dem Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege.
-2
+###### Art. 9 \* …
 
-Art. 9
+###### Art. 10 Inkrafttreten
 
-Unterbruch
+<sup>1</sup> Die vorliegende Verordnung wird im Amtsblatt publiziert, um rückwirkend auf den 1. März 2008 in Kraft zu treten.
 
-Lehrkräfte, die ihren Unterricht während drei aufeinanderfolgenden Jahren
-unterbrechen und keinen reglementarischen Urlaub haben, verlieren das
-Recht zu unterrichten. Sie können es zu den Voraussetzungen, die in den
-einschlägigen Bestimmungen festgelegt werden, wiedererlangen.
-1
+# T1 Übergangsbestimmungen der Änderung vom 21.04.2021 \*
 
-Art. 10
+###### Art. T1-1 \*
 
-Inkrafttreten
+<sup>1</sup> Lehrpersonen, die Inhaber von Titeln sind, die unter der Verordnung vor dem Inkrafttreten der Änderung vom 21.04.2021 erforderlich oder anerkannt waren, unterliegen weiterhin der bisherigen Regelung.
 
-Die vorliegende Verordnung wird im Amtsblatt publiziert, um rückwirkend
-auf den 1. März 2008 in Kraft zu treten.
-1
+CSW BO/Abl. 28/2008
 
-4
+# Änderungstabelle - Nach Beschluss
 
-413.210
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 25.06.2008 | 01.03.2008 | Erlass | Erstfassung | BO/Abl. 28/2008 |
+| 21.04.2021 | 01.08.2021 | Ingress | geändert | RO/AGS 2021-053 |
+| 21.04.2021 | 01.08.2021 | Titel 1 | geändert | RO/AGS 2021-053 |
+| 21.04.2021 | 01.08.2021 | Art. 1 Abs. 1 | geändert | RO/AGS 2021-053 |
+| 21.04.2021 | 01.08.2021 | Art. 1 Abs. 1, a) | eingefügt | RO/AGS 2021-053 |
+| 21.04.2021 | 01.08.2021 | Art. 1 Abs. 1, b) | eingefügt | RO/AGS 2021-053 |
+| 21.04.2021 | 01.08.2021 | Art. 1 Abs. 1, c) | eingefügt | RO/AGS 2021-053 |
+| 21.04.2021 | 01.08.2021 | Art. 1 Abs. 2 | geändert | RO/AGS 2021-053 |
+| 21.04.2021 | 01.08.2021 | Art. 2 Abs. 1 | geändert | RO/AGS 2021-053 |
+| 21.04.2021 | 01.08.2021 | Art. 2 Abs. 2 | geändert | RO/AGS 2021-053 |
+| 21.04.2021 | 01.08.2021 | Art. 2 Abs. 3 | geändert | RO/AGS 2021-053 |
+| 21.04.2021 | 01.08.2021 | Titel 2 | geändert | RO/AGS 2021-053 |
+| 21.04.2021 | 01.08.2021 | Art. 3 | Titel geändert | RO/AGS 2021-053 |
+| 21.04.2021 | 01.08.2021 | Art. 3 Abs. 1 | geändert | RO/AGS 2021-053 |
+| 21.04.2021 | 01.08.2021 | Art. 3 Abs. 2 | geändert | RO/AGS 2021-053 |
+| 21.04.2021 | 01.08.2021 | Art. 3 Abs. 3 | geändert | RO/AGS 2021-053 |
+| 21.04.2021 | 01.08.2021 | Art. 4 Abs. 1 | geändert | RO/AGS 2021-053 |
+| 21.04.2021 | 01.08.2021 | Art. 4 Abs. 1, a) | geändert | RO/AGS 2021-053 |
+| 21.04.2021 | 01.08.2021 | Art. 4 Abs. 1, b) | geändert | RO/AGS 2021-053 |
+| 21.04.2021 | 01.08.2021 | Art. 4 Abs. 1, b<sup>bis</sup>) | eingefügt | RO/AGS 2021-053 |
+| 21.04.2021 | 01.08.2021 | Art. 4 Abs. 1, c) | geändert | RO/AGS 2021-053 |
+| 21.04.2021 | 01.08.2021 | Art. 4 Abs. 1, d) | geändert | RO/AGS 2021-053 |
+| 21.04.2021 | 01.08.2021 | Art. 4 Abs. 1, e) | aufgehoben | RO/AGS 2021-053 |
+| 21.04.2021 | 01.08.2021 | Art. 4 Abs. 1, f) | aufgehoben | RO/AGS 2021-053 |
+| 21.04.2021 | 01.08.2021 | Titel 3 | geändert | RO/AGS 2021-053 |
+| 21.04.2021 | 01.08.2021 | Art. 5 | Titel geändert | RO/AGS 2021-053 |
+| 21.04.2021 | 01.08.2021 | Art. 5 Abs. 1 | geändert | RO/AGS 2021-053 |
+| 21.04.2021 | 01.08.2021 | Art. 6 | Titel geändert | RO/AGS 2021-053 |
+| 21.04.2021 | 01.08.2021 | Art. 6 Abs. 1 | geändert | RO/AGS 2021-053 |
+| 21.04.2021 | 01.08.2021 | Art. 6 Abs. 1, a) | geändert | RO/AGS 2021-053 |
+| 21.04.2021 | 01.08.2021 | Art. 6 Abs. 1, a<sup>bis</sup>) | eingefügt | RO/AGS 2021-053 |
+| 21.04.2021 | 01.08.2021 | Art. 6 Abs. 1, b) | geändert | RO/AGS 2021-053 |
+| 21.04.2021 | 01.08.2021 | Art. 6 Abs. 1, c) | geändert | RO/AGS 2021-053 |
+| 21.04.2021 | 01.08.2021 | Art. 6 Abs. 1, d) | aufgehoben | RO/AGS 2021-053 |
+| 21.04.2021 | 01.08.2021 | Art. 6 Abs. 1, e) | aufgehoben | RO/AGS 2021-053 |
+| 21.04.2021 | 01.08.2021 | Art. 6a | eingefügt | RO/AGS 2021-053 |
+| 21.04.2021 | 01.08.2021 | Art. 8 | Titel geändert | RO/AGS 2021-053 |
+| 21.04.2021 | 01.08.2021 | Art. 8 Abs. 1 | geändert | RO/AGS 2021-053 |
+| 21.04.2021 | 01.08.2021 | Art. 9 | aufgehoben | RO/AGS 2021-053 |
+| 21.04.2021 | 01.08.2021 | Titel T1 | eingefügt | RO/AGS 2021-053 |
+| 21.04.2021 | 01.08.2021 | Art. T1-1 | eingefügt | RO/AGS 2021-053 |
 
-Änderungstabelle - Nach Beschluss
-Beschluss
-25.06.2008
+# Änderungstabelle - Nach Artikel
 
-Inkrafttreten
-01.03.2008
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 25.06.2008 | 01.03.2008 | Erstfassung | BO/Abl. 28/2008 |
+| Ingress | 21.04.2021 | 01.08.2021 | geändert | RO/AGS 2021-053 |
+| Titel 1 | 21.04.2021 | 01.08.2021 | geändert | RO/AGS 2021-053 |
+| Art. 1 Abs. 1 | 21.04.2021 | 01.08.2021 | geändert | RO/AGS 2021-053 |
+| Art. 1 Abs. 1, a) | 21.04.2021 | 01.08.2021 | eingefügt | RO/AGS 2021-053 |
+| Art. 1 Abs. 1, b) | 21.04.2021 | 01.08.2021 | eingefügt | RO/AGS 2021-053 |
+| Art. 1 Abs. 1, c) | 21.04.2021 | 01.08.2021 | eingefügt | RO/AGS 2021-053 |
+| Art. 1 Abs. 2 | 21.04.2021 | 01.08.2021 | geändert | RO/AGS 2021-053 |
+| Art. 2 Abs. 1 | 21.04.2021 | 01.08.2021 | geändert | RO/AGS 2021-053 |
+| Art. 2 Abs. 2 | 21.04.2021 | 01.08.2021 | geändert | RO/AGS 2021-053 |
+| Art. 2 Abs. 3 | 21.04.2021 | 01.08.2021 | geändert | RO/AGS 2021-053 |
+| Titel 2 | 21.04.2021 | 01.08.2021 | geändert | RO/AGS 2021-053 |
+| Art. 3 | 21.04.2021 | 01.08.2021 | Titel geändert | RO/AGS 2021-053 |
+| Art. 3 Abs. 1 | 21.04.2021 | 01.08.2021 | geändert | RO/AGS 2021-053 |
+| Art. 3 Abs. 2 | 21.04.2021 | 01.08.2021 | geändert | RO/AGS 2021-053 |
+| Art. 3 Abs. 3 | 21.04.2021 | 01.08.2021 | geändert | RO/AGS 2021-053 |
+| Art. 4 Abs. 1 | 21.04.2021 | 01.08.2021 | geändert | RO/AGS 2021-053 |
+| Art. 4 Abs. 1, a) | 21.04.2021 | 01.08.2021 | geändert | RO/AGS 2021-053 |
+| Art. 4 Abs. 1, b) | 21.04.2021 | 01.08.2021 | geändert | RO/AGS 2021-053 |
+| Art. 4 Abs. 1, b<sup>bis</sup>) | 21.04.2021 | 01.08.2021 | eingefügt | RO/AGS 2021-053 |
+| Art. 4 Abs. 1, c) | 21.04.2021 | 01.08.2021 | geändert | RO/AGS 2021-053 |
+| Art. 4 Abs. 1, d) | 21.04.2021 | 01.08.2021 | geändert | RO/AGS 2021-053 |
+| Art. 4 Abs. 1, e) | 21.04.2021 | 01.08.2021 | aufgehoben | RO/AGS 2021-053 |
+| Art. 4 Abs. 1, f) | 21.04.2021 | 01.08.2021 | aufgehoben | RO/AGS 2021-053 |
+| Titel 3 | 21.04.2021 | 01.08.2021 | geändert | RO/AGS 2021-053 |
+| Art. 5 | 21.04.2021 | 01.08.2021 | Titel geändert | RO/AGS 2021-053 |
+| Art. 5 Abs. 1 | 21.04.2021 | 01.08.2021 | geändert | RO/AGS 2021-053 |
+| Art. 6 | 21.04.2021 | 01.08.2021 | Titel geändert | RO/AGS 2021-053 |
+| Art. 6 Abs. 1 | 21.04.2021 | 01.08.2021 | geändert | RO/AGS 2021-053 |
+| Art. 6 Abs. 1, a) | 21.04.2021 | 01.08.2021 | geändert | RO/AGS 2021-053 |
+| Art. 6 Abs. 1, a<sup>bis</sup>) | 21.04.2021 | 01.08.2021 | eingefügt | RO/AGS 2021-053 |
+| Art. 6 Abs. 1, b) | 21.04.2021 | 01.08.2021 | geändert | RO/AGS 2021-053 |
+| Art. 6 Abs. 1, c) | 21.04.2021 | 01.08.2021 | geändert | RO/AGS 2021-053 |
+| Art. 6 Abs. 1, d) | 21.04.2021 | 01.08.2021 | aufgehoben | RO/AGS 2021-053 |
+| Art. 6 Abs. 1, e) | 21.04.2021 | 01.08.2021 | aufgehoben | RO/AGS 2021-053 |
+| Art. 6a | 21.04.2021 | 01.08.2021 | eingefügt | RO/AGS 2021-053 |
+| Art. 8 | 21.04.2021 | 01.08.2021 | Titel geändert | RO/AGS 2021-053 |
+| Art. 8 Abs. 1 | 21.04.2021 | 01.08.2021 | geändert | RO/AGS 2021-053 |
+| Art. 9 | 21.04.2021 | 01.08.2021 | aufgehoben | RO/AGS 2021-053 |
+| Titel T1 | 21.04.2021 | 01.08.2021 | eingefügt | RO/AGS 2021-053 |
+| Art. T1-1 | 21.04.2021 | 01.08.2021 | eingefügt | RO/AGS 2021-053 |
 
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-Quelle Publikation
-BO/Abl. 28/2008
-
-5
-
-413.210
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-
-6
-
-Beschluss
-25.06.2008
-
-Inkrafttreten
-01.03.2008
-
-Änderung
-Erstfassung
-
-Quelle Publikation
-BO/Abl. 28/2008
+[^1]: In der vorliegenden Verordnung gilt jede Bezeichnung der Person, des Statuts oder der Funktion in gleicher Weise für Mann oder Frau.
