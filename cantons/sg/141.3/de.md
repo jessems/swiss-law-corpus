@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "141.3"
 title: "Geschäftsreglement der Regierung und der Staatskanzlei"
 lang: "de"
-version: "2021-02-01"
-source: "https://www.lexfind.ch/tolv/206596/de"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/207810/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16155"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 141.3
 
 Geschäftsreglement der Regierung und der Staatskanzlei*
-vom 7. Dezember 1951 (Stand 1. Februar 2021)
+vom 7. Dezember 1951 (Stand 1. August 2021)
 
 Landammann und Regierungsrat des Kantons St.Gallen
 verordnen:1
@@ -255,7 +255,14 @@ i) Kantonshilfskasse;
 k) Aufsicht über die Kantonalbank;
 l)* …
 m) …
-n)* öffentliches Beschaffungswesen.
+n)* öffentliches Beschaffungswesen;
+o)* Versicherungs- und Riskmanagement;
+p)* Dienst für Informatikplanung;
+q)* Public Corporate Governance.
+Im Bereich des Versicherungs- und Riskmanagements trifft das Finanzdepartement Entscheide im Zusammenhang mit der Risikobewirtschaftung von versicherbaren Sach-, Personen- und Vermögensschäden, welche die Staatsverwaltung
+betreffen. Vorbehalten bleiben die Zuständigkeiten nach der Finanzhaushaltsverordnung vom 17. Dezember 19965.*
+2
+
 Art. 25*
 
 Baudepartement
@@ -277,12 +284,19 @@ i) Badanstalten in Bad Ragaz und Pfäfers;
 k) Bergbau;
 l) Arbeitsbeschaffung;
 m)* Enteignungen zugunsten des Kantons;
+1
+
+5
+
+sGS 831.1.
+
+5
+
+141.3
 n)* Energieversorgung und -nutzung;
 o)* Bau und Unterhalt von Flugplätzen;
 p)* Abschluss und Vollzug der Grundbuchgeschäfte für die Regierung und die
 Departemente im Bereich des Finanz- und Verwaltungsvermögens.
-1
-
 Art. 26*
 
 Sicherheits- und Justizdepartement
@@ -290,11 +304,6 @@ Sicherheits- und Justizdepartement
 In den Geschäftskreis des Sicherheits- und Justizdepartementes fallen:
 a) Aufsicht über den gesetzmässigen Bestand der mit der Zivil- und Strafrechtspflege betrauten Behörden und Beamten;
 abis) …
-1
-
-5
-
-141.3
 b) kantonale Gesetzgebung und administrative Anwendung: des Zivilrechts, soweit nicht andere Departemente zuständig sind; des Strafrechts; des Zivil- und
 Strafprozessrechts; des Enteignungsrechts (mit Ausnahme der Enteignungen
 zugunsten des Staates);
@@ -319,6 +328,8 @@ i) Justizvollzug (Straf- und Massnahmenvollzug, Vollzugseinrichtungen und
 Gefängnisse, Bewährungshilfe);
 k) …
 l)* kantonale Gebäudeversicherung und Feuerschutz.
+1
+
 Art. 26bis*
 
 Gesundheitsdepartement
@@ -327,6 +338,11 @@ In den Geschäftskreis des Gesundheitsdepartementes fallen:
 a) Spitäler, psychiatrische Kliniken und stationäre Einrichtungen der Suchthilfe;
 b) Kantonsapotheke, Zentrum für Labormedizin;
 c) medizinische Berufe und andere Berufe der Gesundheitspflege;
+1
+
+6
+
+141.3
 d) …
 dbis) medizinische Laboratorien und medizinische Institute;
 dter) Rettungs- und Transportdienste;
@@ -338,11 +354,6 @@ h) Massnahmen gegen übertragbare Krankheiten;
 i) Vorkehren gegen Gesundheitsschädigungen;
 ibis) Veterinärwesen;
 iter) Tierschutz;
-1
-
-6
-
-141.3
 iquater) Hundepolizei;
 k) Forschung im Dienst der Gesundheit;
 l) Heilmittel, Betäubungsmittel und Gifte;
@@ -385,6 +396,10 @@ Art. 33*
 
 …
 
+7
+
+141.3
+
 IV. Staatskanzlei
 Art. 34*
 
@@ -394,22 +409,14 @@ Aufgaben
 a) im Allgemeinen
 
 Die Staatskanzlei unterstützt Regierung und Kantonsrat durch Erledigung der ihr
-durch Gesetz5 sowie ergänzende Anordnungen von Regierung und zuständigen
+durch Gesetz6 sowie ergänzende Anordnungen von Regierung und zuständigen
 Organen des Kantonsrates übertragenen Aufgaben.*
 1
 
 2
 
-5
-
 Sie unterstützt den Regierungspräsidenten bei Erfüllung seiner Aufgaben.
 
-Insbesondere Art. 7d sowie Art. 32 ff. und 40 des Staatsverwaltungsgesetzes vom 16. Juni
-1994, sGS 140.1.
-
-7
-
-141.3
 Art. 35*
 
 b) im Besonderen
@@ -427,9 +434,9 @@ der Regierung oder in Zusammenarbeit mit dem zuständigen Departement;
 eter) die Vorprüfung von Erlassentwürfen der Departemente;
 equater) Beratung und Wissensvermittlung in Rechtsetzungsfragen;
 equinquies)* die Wahrnehmung der Aufgaben im Bereich politische Planung und
-Controlling6;
+Controlling7;
 sexies
-e )* die Geschäftsführung der Generalsekretäre-Konferenz 7;
+e )* die Geschäftsführung der Generalsekretäre-Konferenz 8;
 esepties)* die Unterstützung der Regierung bei der Pflege der Aussenbeziehungen
 und die Koordination der nationalen, interkantonalen, grenzüberschreitenden
 und internationalen Zusammenarbeit des Kantons;
@@ -440,9 +447,21 @@ Kantonsrat. Ausgenommen sind die Zuständigkeiten des Staatsarchivs in der
 Aktenführung und Archivierung;
 fter)* der Postdienst für die Departemente, die Staatskanzlei und die Gerichte;
 g) die Beglaubigung von Unterschriften;
-h) der Einzug der Gebühren der Regierung und der Staatskanzlei.
 1
 
+6
+7
+8
+
+8
+
+Insbesondere Art. 7d sowie Art. 32 ff. und 40 des Staatsverwaltungsgesetzes vom 16. Juni
+1994, sGS 140.1.
+Art. 40 des Staatsverwaltungsgesetzes vom 16. Juni 1994, sGS 140.1.
+Art. 35 Abs. 3 des Staatsverwaltungsgesetzes vom 16. Juni 1994, sGS 140.1.
+
+141.3
+h) der Einzug der Gebühren der Regierung und der Staatskanzlei.
 Art. 36*
 
 Büromaterial und Drucksachen*
@@ -458,15 +477,6 @@ Sie reichen der Staatskanzlei Aufträge für Drucksachen ein. Die Staatskanzlei
 sorgt für die Ausführung.*
 3
 
-6
-7
-
-8
-
-Art. 40 des Staatsverwaltungsgesetzes vom 16. Juni 1994, sGS 140.1.
-Art. 35 Abs. 3 des Staatsverwaltungsgesetzes vom 16. Juni 1994, sGS 140.1.
-
-141.3
 Art. 36bis*
 
 Politische Rechte
@@ -494,10 +504,10 @@ Art. 38
 
 Vollzug; Aufhebung bisherigen Rechtes
 
-Dieses Reglement gelangt ab 1. Januar 1952 zur Anwendung. Das Geschäftsreglement des Regierungsrates und der Staatskanzlei vom 7. August 19428 wird aufgehoben.
+Dieses Reglement gelangt ab 1. Januar 1952 zur Anwendung. Das Geschäftsreglement des Regierungsrates und der Staatskanzlei vom 7. August 19429 wird aufgehoben.
 1
 
-8
+9
 
 GS 17, 367.
 
@@ -721,6 +731,11 @@ keine Angabe
 141.3
 Bestimmung
 Art. 24, Abs. 1, n)
+Art. 24, Abs. 1, n)
+Art. 24, Abs. 1, o)
+Art. 24, Abs. 1, p)
+Art. 24, Abs. 1, q)
+Art. 24, Abs. 2
 Art. 25
 Art. 25, Abs. 1, e)
 Art. 25, Abs. 1, m)
@@ -760,6 +775,11 @@ Art. 37
 Änderungstyp
 eingefügt
 geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -797,6 +817,11 @@ aufgehoben
 
 nGS-Fundstelle
 2021-009
+2021-068
+2021-068
+2021-068
+2021-068
+2021-068
 42–101
 2016-033
 2021-009
@@ -830,6 +855,11 @@ nGS-Fundstelle
 
 Erlassdatum
 26.01.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
 30.10.2007
 15.12.2015
 26.01.2021
@@ -863,6 +893,11 @@ Erlassdatum
 
 Vollzugsbeginn
 01.02.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
 keine Angabe
 01.02.2016
 01.02.2021
@@ -912,27 +947,13 @@ keine Angabe
 01.10.2014
 keine Angabe
 
-Änderungstyp
-Grunderlass
-eingefügt
-
-nGS-Fundstelle
-GS 20, 74
-7, 57
-
-* Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn Bestimmung
-07.12.1951
-01.01.1952
-Erlass
-01.04.1970
-keine Angabe
-Art. 23bis
-
 11
 
 141.3
+* Änderungstabelle - Nach Erlassdatum
 Erlassdatum
+07.12.1951
+01.04.1970
 17.12.1974
 05.05.1997
 05.05.1997
@@ -973,13 +994,12 @@ Erlassdatum
 25.08.2009
 25.08.2009
 23.11.2010
-14.12.2010
-21.06.2011
-11.12.2012
 
 12
 
 Vollzugsbeginn
+01.01.1952
+keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -1020,11 +1040,10 @@ keine Angabe
 01.09.2009
 01.09.2009
 keine Angabe
-keine Angabe
-keine Angabe
-01.01.2013
 
 Bestimmung
+Erlass
+Art. 23bis
 Art. 27
 Art. 1
 Art. 2
@@ -1065,11 +1084,10 @@ Art. 36
 Art. 34
 Art. 35
 Art. 26
-Art. 22
-Art. 26bis
-Art. 22
 
 Änderungstyp
+Grunderlass
+eingefügt
 aufgehoben
 aufgehoben
 aufgehoben
@@ -1100,9 +1118,6 @@ geändert
 geändert
 geändert
 aufgehoben
-geändert
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -1115,6 +1130,8 @@ geändert
 geändert
 
 nGS-Fundstelle
+GS 20, 74
+7, 57
 9, 881
 32–38
 32–38
@@ -1155,12 +1172,12 @@ nGS-Fundstelle
 44–100
 44–100
 46–46
-46–8
-46–95
-48–47
 
 141.3
 Erlassdatum
+14.12.2010
+21.06.2011
+11.12.2012
 11.12.2012
 29.04.2014
 29.04.2014
@@ -1187,6 +1204,9 @@ Erlassdatum
 08.12.2020
 
 Vollzugsbeginn
+keine Angabe
+keine Angabe
+01.01.2013
 01.01.2013
 01.10.2014
 01.10.2014
@@ -1213,6 +1233,9 @@ Vollzugsbeginn
 01.01.2021
 
 Bestimmung
+Art. 22
+Art. 26bis
+Art. 22
 Art. 22
 Art. 22, Abs. 1, a)
 Art. 36bis
@@ -1245,6 +1268,11 @@ Art. 36
 26.01.2021
 26.01.2021
 27.04.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
 
 01.01.2021
 01.01.2021
@@ -1253,6 +1281,11 @@ Art. 36
 01.02.2021
 01.02.2021
 01.01.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
 
 Art. 36, Abs. 1
 Art. 36, Abs. 2
@@ -1261,8 +1294,16 @@ Art. 24, Abs. 1, n)
 Art. 25, Abs. 1, m)
 Art. 25, Abs. 1, n)
 Art. 26, Abs. 1, l)
+Art. 24, Abs. 1, n)
+Art. 24, Abs. 1, o)
+Art. 24, Abs. 1, p)
+Art. 24, Abs. 1, q)
+Art. 24, Abs. 2
 
 Änderungstyp
+geändert
+geändert
+geändert
 geändert
 geändert
 eingefügt
@@ -1294,9 +1335,17 @@ eingefügt
 geändert
 geändert
 geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 nGS-Fundstelle
+46–8
+46–95
 48–38
+48–47
 2014-045
 2014-045
 2016-033
@@ -1327,5 +1376,10 @@ nGS-Fundstelle
 2021-009
 2021-009
 2021-037
+2021-068
+2021-068
+2021-068
+2021-068
+2021-068
 
 13
