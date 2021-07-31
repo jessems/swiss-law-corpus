@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "411.011"
 title: "Standeskommissionsbeschluss zum Schulgesetz"
 lang: "de"
-version: "2021-07-01"
-source: "https://www.lexfind.ch/tolv/207291/de"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/207842/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/809"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Appenzell Innerrhoden
 Standeskommissionsbeschluss zum
 Schulgesetz *
 (StKB SchG)
-vom 16. August 2005 (Stand 1. Juli 2021)
+vom 16. August 2005 (Stand 1. August 2021)
 Die Standeskommission des Kantons Appenzell I.Rh.,
 gestützt auf Art. 39 des Schulgesetzes vom 25. April 2004 (SchG) sowie Art.
 11 und Art. 11a der Schulverordnung vom 21. Juni 2004 (SchV), *
@@ -1616,6 +1616,30 @@ geändert
 411.011
 
 Kanton Appenzell Innerrhoden
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+cGS Publikation
+
+06.07.2021
+
+01.08.2021
+
+Anhang 2
+
+Name und Inhalt 2021-20
+geändert
+
+15
+
+411.011
+
+Kanton Appenzell Innerrhoden
 
 Änderungstabelle – Nach Artikel
 Element
@@ -1938,12 +1962,11 @@ eingefügt
 
 -
 
-15
+16
 
 411.011
 
 Kanton Appenzell Innerrhoden
-
 Element
 
 Beschluss
@@ -2294,11 +2317,12 @@ geändert
 
 -
 
-16
+17
 
 411.011
 
 Kanton Appenzell Innerrhoden
+
 Element
 
 Beschluss
@@ -2614,18 +2638,42 @@ eingefügt
 
 2020-21
 
-17
+18
+
+411.011
+
+Kanton Appenzell Innerrhoden
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
+Anhang 2
+
+06.07.2021
+
+01.08.2021
+
+Name und Inhalt 2021-20
+geändert
+
+19
 
 Kanton Appenzell Innerrhoden
 
 411.011-A1
 
 Anhang 1: Besoldung der Lehrpersonen für
-das Schuljahr 2020/2021
-(Stand 17. Juni 2020)
+das Schuljahr 2021/2022
+(Stand 9. Juni 2021)
 
-Besoldung der Lehrpersonen für das Schuljahr 2020/2021
-(Entscheid der Schulrätekonferenz vom 17. Juni 2020)
+Besoldung der Lehrpersonen für das Schuljahr 2021/2022
+(Entscheid der Schulrätekonferenz vom 9. Juni 2021)
 Stufe
 1
 2
