@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.081"
 title: "Versuchsverordnung zur Datenbewirtschaftung im ERP-Projekt Etappe 1"
 lang: "fr"
-version: "2020-08-01"
-source: "https://www.lexfind.ch/tolv/191479/fr"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/207880/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33001"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 exploratoire sur la gestion des données dans le projet ERP, étape 1 (OE
 données ERP)
-du 16.09.2020 (état au 01.08.2020)
+du 16.09.2020 (état au 01.08.2021)
 
 Le Conseil-exécutif du canton de Berne,
 vu l'article 44 de la loi du 20 juin 1995 sur l'organisation du Conseil-exécutif et
@@ -112,7 +112,7 @@ FIN-OIO
 
 AssistME (IBAS)
 
-DSSI-OPAH
+DSSI-OIAS *
 
 ASYDATA / NFAM
 
@@ -164,7 +164,7 @@ INC-OC
 
 eRV
 
-DSSI-ODH
+DSSI-ODS *
 
 ESCADA
 
@@ -268,7 +268,7 @@ DSE-OPOP
 
 ZERO
 
-DSSI-OPAH, DSSI-SG/Division Finances
+DSSI-OIAS, DSSI-SG/Division Finances *
 
 GCP
 
@@ -287,9 +287,19 @@ le chancelier: Auer
 Tableau des modifications par date de décision
 Décision
 16.09.2020
+30.06.2021
 
 Entrée en vigueur
 01.08.2020
+01.08.2021
+
+30.06.2021
+
+01.08.2021
+
+30.06.2021
+
+01.08.2021
 
 Elément
 
@@ -298,10 +308,29 @@ Modification
 Référence ROB
 
 Texte législatif
+Art. A1-1 al. 1, Tableau, "AssistME
+(IBAS)" / "Unité
+comptable responsable"
+Art. A1-1 al. 1, Tableau, "eRV" /
+"Unité comptable
+responsable"
+Art. A1-1 al. 1, Tableau, "ZERO" /
+"Unité comptable
+responsable"
 
 première version
+modifié
 
 20-096
+21-057
+
+modifié
+
+21-057
+
+modifié
+
+21-057
 
 152.081
 
@@ -312,17 +341,46 @@ Elément
 
 Décision
 
-Texte législatif
-
-16.09.2020
-
-Entrée en vigueur
-01.08.2020
-
 Modification
 
 Référence ROB
 
+16.09.2020
+30.06.2021
+
+Entrée en vigueur
+01.08.2020
+01.08.2021
+
+Texte législatif
+Art. A1-1 al. 1, Tableau, "AssistME
+(IBAS)" / "Unité
+comptable responsable"
+Art. A1-1 al. 1, Tableau, "eRV" /
+"Unité comptable
+responsable"
+Art. A1-1 al. 1, Tableau, "ZERO" /
+"Unité comptable
+responsable"
+
 première version
+modifié
 
 20-096
+21-057
+
+30.06.2021
+
+01.08.2021
+
+modifié
+
+21-057
+
+30.06.2021
+
+01.08.2021
+
+modifié
+
+21-057
