@@ -4,8 +4,8 @@ sr: "0.748.710.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1971/312_316_316"
 title: "Abkommen vom 14. September 1963 über strafbare und bestimmte andere an Bord von Luftfahrzeugen begangene Handlungen"
 lang: "de"
-version: "2018-04-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/312_316_316/20180417/de/xml/fedlex-data-admin-ch-eli-cc-1971-312_316_316-20180417-de-xml-1.xml"
+version: "2021-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/312_316_316/20210801/de/xml/fedlex-data-admin-ch-eli-cc-1971-312_316_316-20210801-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,11 +15,11 @@ AS **1971** 312; BBl **1970** I 33
 
 Übersetzung
 
-Abkommen <br>über strafbare und bestimmte andere an Bord <br>von Luftfahrzeugen begangene Handlungen
+Abkommen <br>über strafbare und bestimmte andere an Bord <br>von Luftfahrzeugen begangene Handlungen**[^1]**
 
-Abgeschlossen in Tokio am 14. September 1963 <br>Unterzeichnet von der Schweiz am 31. Oktober 1969 <br>Von der Bundesversammlung genehmigt am 9. Oktober 1970[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 21. Dezember 1970 <br>In Kraft getreten für die Schweiz am 21. März 1971
+Abgeschlossen in Tokio am 14. September 1963 <br>Unterzeichnet von der Schweiz am 31. Oktober 1969 <br>Von der Bundesversammlung genehmigt am 9. Oktober 1970[^2] <br>Schweizerische Ratifikationsurkunde hinterlegt am 21. Dezember 1970 <br>In Kraft getreten für die Schweiz am 21. März 1971
 
-(Stand am 17. April 2018)
+(Stand am 1. August 2021)
 
 Die Vertragsstaaten dieses Abkommens haben folgendes vereinbart:
 
@@ -34,23 +34,47 @@ Die Vertragsstaaten dieses Abkommens haben folgendes vereinbart:
 
 <sup>2.</sup> Vorbehaltlich der Bestimmungen des Kapitels III findet dieses Abkommen Anwendung auf strafbare oder andere Handlungen, die eine Person an Bord eines in einem Vertragsstaat eingetragenen Luftfahrzeugs begeht, während sich dieses im Flug oder auf der Oberfläche der hohen See oder eines anderen Gebiets ausserhalb des Hoheitsgebietes eines Staates befindet.
 
-<sup>3.</sup> Im Sinne dieses Abkommens gilt ein Luftfahrzeug als im Flug befindlich von dem Augenblick an, in dem zum Zwecke des Starts Kraft aufgewendet wird, bis zu dem Augenblick, in dem der Landelauf beendet ist.
+<sup>3.</sup>
+
+Im Sinne dieses Abkommens:
+
+- a) gilt ein Luftfahrzeug als im Flug befindlich von dem Augenblick an, in dem alle Aussentüren nach dem Einsteigen geschlossen worden sind, bis zu dem Augenblick, in dem eine dieser Türen zum Aussteigen geöffnet wird; im Fall einer Notlandung gilt der Flug als fortdauernd, bis die zuständigen Behörden die Verantwortung für das Luftfahrzeug und für die Personen und Sachen an Bord übernehmen;
+- b) ist der Begriff der «Eintragungsstaat» im Sinne der Artikel 4, 5 und 13 des Abkommens als der Halterstaat auszulegen, wenn der Halterstaat nicht gleichzeitig der Eintragungsstaat ist.[^3]
 
 <sup>4.</sup> Dieses Abkommen findet keine Anwendung auf Luftfahrzeuge, die im Militär‑, Zoll- oder Polizeidienst verwendet werden.
 
-###### Art. 2
+###### Art. 2[^4]
 
-Unbeschadet des Artikels 4 und ausgenommen, dass es die Sicherheit des Luftfahrzeugs oder der Personen oder Sachen an Bord erfordert, dürfen Bestimmungen dieses Abkommens nicht dahin ausgelegt werden, dass sie im Falle von Zuwiderhandlungen gegen Strafgesetze, die politischen Charakter haben oder auf einer benachteiligten Unterscheidung in rassischer oder religiöser Hinsicht beruhen, zu einer Massnahme ermächtigen oder sie verlangen.
+Unbeschadet des Artikels 4 und ausgenommen, dass es die Sicherheit des Luftfahrzeugs oder der Personen oder Sachen an Bord erfordert, dürfen Bestimmungen dieses Abkommens nicht dahin ausgelegt werden, dass sie im Falle von Zuwiderhandlungen gegen Strafgesetze, die politischen Charakter haben oder auf einer benachteiligenden Unterscheidung aus jeglichen Gründen wie insbesondere der Rasse, der Religion, der Staatsangehörigkeit, der ethnischen Herkunft, der politischen Anschauung oder des Geschlechts beruhen, zu einer Massnahme ermächtigen oder sie verlangen.
 
 # Kapitel II Gerichtsbarkeit
 
-###### Art. 3
+###### Art. 3[^5]
 
 <sup>1.</sup> Der Eintragungsstaat des Luftfahrzeugs ist zuständig, über die an Bord begangenen strafbaren und anderen Handlungen zu erkennen.
 
+1<sup>bis</sup>. Ein Staat ist auch zuständig, über die an Bord begangenen strafbaren und anderen Handlungen zu erkennen:
+
+- a) als Landestaat, wenn das Luftfahrzeug, an Bord dessen die strafbare oder andere Handlung begangen wird, mit dem noch an Bord befindlichen Verdächtigen in seinem Hoheitsgebiet landet;
+- b) als Halterstaat, wenn die strafbare oder andere Handlung an Bord eines Luftfahrzeugs begangen wird, das ohne Besatzung an eine Person vermietet wurde, die ihre Hauptbetriebsleitung oder, wenn eine solche nicht besteht, ihren ständigen Aufenthalt in diesem Staat hat.
+
 <sup>2.</sup> Jeder Vertragsstaat trifft die notwendigen Massnahmen, um seine Gerichtsbarkeit als Eintragungsstaat über strafbare Handlungen zu begründen, die an Bord eines in diesem Staat eingetragenen Luftfahrzeugs begangen werden.
 
+2<sup>bis</sup>. Jeder Vertragsstaat trifft ausserdem die notwendigen Massnahmen, um seine Gerichtsbarkeit über die an Bord eines Luftfahrzeugs begangenen strafbaren Handlungen in folgenden Fällen zu begründen:
+
+- a)
+  als Landestaat, wenn:
+  - i) das Luftfahrzeug, an Bord dessen die strafbare Handlung begangen wird, seinen letzten Abflugpunkt oder seinen nächsten Landepunkt innerhalb seines Hoheitsgebiets hat, und das Luftfahrzeug daraufhin mit dem noch an Bord befindlichen Verdächtigen in seinem Hoheitsgebiet landet, und
+  - ii) die Sicherheit des Luftfahrzeugs oder der Personen oder Sachen an Bord oder die Ordnung und Disziplin an Bord gefährdet ist;
+- b) als Halterstaat, wenn die strafbare Handlung an Bord eines Luftfahrzeugs begangen wird, das ohne Besatzung an eine Person vermietet wurde, die ihre Hauptbetriebsleitung oder, wenn eine solche nicht besteht, ihren ständigen Aufenthalt in diesem Staat hat.
+
+2<sup>ter</sup>. Bei der Ausübung seiner Gerichtsbarkeit als Landestaat berücksichtigt ein Staat, ob die betreffende strafbare Handlung im Halterstaat strafbar ist.
+
 <sup>3.</sup> Dieses Abkommen schliesst eine Strafgerichtsbarkeit, die nach nationalem Recht ausgeübt wird, nicht aus.
+
+###### Art. 3<sup>bis</sup>[^6]
+
+Ist einem Vertragsstaat, der seine Gerichtsbarkeit nach Artikel 3 ausübt, mitgeteilt worden oder hat er auf andere Weise Kenntnis davon erhalten, dass ein oder mehrere andere Vertragsstaaten in Bezug auf dieselben strafbaren oder anderen Handlungen Ermittlungen, Strafverfolgungsmassnahmen oder ein Gerichtsverfahren durchführen, so konsultieren dieser Vertragsstaat und diese anderen Vertragsstaaten einander gegebenenfalls, um ihre Massnahmen abzustimmen. Die Verpflichtungen aus diesem Artikel lassen die Verpflichtungen eines Vertragsstaats nach Artikel 13 unberührt.
 
 ###### Art. 4
 
@@ -68,17 +92,23 @@ Ein Vertragsstaat, der nicht der Eintragungsstaat ist, darf ein Luftfahrzeug im 
 
 <sup>1.</sup> Die Bestimmungen dieses Kapitels findet keine Anwendung auf strafbare und andere Handlungen, die eine Person an Bord eines im Flug befindlichen Luftfahrzeugs im Luftraum des Eintragungsstaats oder über der hohen See oder einem anderen Gebiet ausserhalb des Hoheitsgebiets eines Staates begangen hat oder zu begehren im Begriff ist, es sei denn, dass der letzte Abflugort oder der Ort der nächsten vorgesehenen Landung in einem anderen Staat als dem Eintragungsstaat liegt oder, dass das Luftfahrzeugs anschliessend mit der noch an Bord befindlichen Person in den Luftraum eines anderen Staates als den des Eintragungsstaates einfliegt.
 
-<sup>2.</sup> Im Sinne dieses Kapitels gilt ungeachtet des Artikels 1 Absatz 3 ein Luftfahrzeug als im Flug befindlich von dem Augenblick an, in dem alle Aussentüren nach dem Einsteigen geschlossen worden sind, bis zu dem Augenblick, in dem eine dieser Türen zum Aussteigen geöffnet wird. Im Fall einer Notlandung finden die Bestimmungen dieses Kapitels weiterhin Anwendung auf die an Bord begangenen strafbaren und anderen Handlungen, bis zuständige Behörden eines Staates die Verantwortung für das Luftfahrzeug und für die Personen und Sachen an Bord übernehmen.
+<sup>2.</sup> ...[^7]
 
-###### Art. 6
+###### Art. 6[^8]
 
-<sup>1.</sup> Hat der Luftfahrzeugkommandant ausreichende Gründe für die Annahme, dass eine Person an Bord des Luftfahrzeugs eine strafbare oder andere Handlung nach Artikel 1 Absatz 1 begangen hat oder zu begehen im Begriff ist, so kann er gegenüber dieser Person angemessene Massnahmen, einschliesslich Zwangsmassnahmen, treffen, die notwendig sind,
+<sup>1.</sup>
 
-- a) um die Sicherheit des Luftfahrzeugs oder der Personen oder Sachen an Bord zu gewährleisten;
-- b) um die Ordnung und Disziplin an Bord aufrechtzuerhalten;
+Hat der Luftfahrzeugkommandant ausreichende Gründe für die Annahme, dass eine Person an Bord des Luftfahrzeugs eine strafbare oder andere Handlung nach Artikel 1 Absatz 1 begangen hat oder zu begehen im Begriff ist, so kann er gegenüber dieser Person angemessene Massnahmen, einschliesslich Zwangsmassnahmen, treffen, die notwendig sind:
+
+- a) um die Sicherheit des Luftfahrzeugs oder der Personen oder Sachen an Bord zu gewährleisten; oder
+- b) um die Ordnung und Disziplin an Bord aufrechtzuerhalten; oder
 - c) um es ihm zu ermöglichen, diese Person zuständigen Behörden zu übergeben oder sie in Übereinstimmung mit den Bestimmungen dieses Kapitels abzusetzen.
 
-<sup>2.</sup> Der Luftfahrzeugkommandant kann von anderen Besatzungsmitgliedern verlangen oder sie ermächtigen sowie Fluggäste auffordern oder ermächtigen, jedoch nicht von ihnen verlangen, ihn bei Zwangsmassnahmen gegen eine Person, der gegenüber er hierzu befugt ist, zu unterstützen. Besatzungsmitglieder und Fluggäste können auch ohne diese Ermächtigung angemessene vorbeugende Massnahmen treffen, wenn sie ausreichende Gründe für die Annahme haben, dass ein solches Vorgehen unmittelbar notwendig ist, um die Sicherheit des Luftfahrzeugs oder der Person oder Sachen an Bord zu gewährleisten.
+<sup>2.</sup> Der Luftfahrzeugkommandant kann von anderen Besatzungsmitgliedern verlangen oder sie ermächtigen sowie begleitende Sicherheitsbeamte oder Fluggäste auffordern oder ermächtigen, jedoch nicht von ihnen verlangen, ihn bei Zwangsmassnahmen gegen eine Person, der gegenüber er hierzu befugt ist, zu unterstützen. Besatzungsmitglieder und Fluggäste können auch ohne diese Ermächtigung angemessene vorbeugende Massnahmen treffen, wenn sie ausreichende Gründe für die Annahme haben, dass ein solches Vorgehen unmittelbar notwendig ist, um die Sicherheit des Luftfahrzeugs oder der Personen oder Sachen an Bord zu gewährleisten.
+
+<sup>3.</sup> Ein nach einer zwei- oder mehrseitigen Übereinkunft oder Vereinbarung zwischen den betreffenden Vertragsstaaten eingesetzter begleitender Sicherheitsbeamter kann ohne diese Ermächtigung angemessene vorbeugende Massnahmen treffen, wenn er ausreichende Gründe für die Annahme hat, dass ein solches Vorgehen unmittelbar notwendig ist, um die Sicherheit des Luftfahrzeugs oder der Personen an Bord vor einem widerrechtlichen Eingriff und, wenn die Übereinkunft oder Vereinbarung dies gestattet, vor der Begehung schwerer strafbarer Handlungen zu schützen.
+
+<sup>4.</sup> Dieses Abkommen ist nicht so auszulegen, als schaffe es für einen Vertragsstaat eine Verpflichtung dazu, ein Programm für den Einsatz begleitender Sicherheitsbeamter einzurichten oder einer zwei- oder mehrseitigen Übereinkunft oder Vereinbarung zuzustimmen, welche ausländische begleitende Sicherheitsbeamte dazu ermächtigt, in seinem Hoheitsgebiet tätig zu sein.
 
 ###### Art. 7
 
@@ -96,17 +126,17 @@ Ein Vertragsstaat, der nicht der Eintragungsstaat ist, darf ein Luftfahrzeug im 
 
 <sup>2.</sup> Der Luftfahrzeugkommandant unterrichtet die Behörden des Staates, in dem er eine Person auf Grund dieses Artikels absetzt, über die Tatsache und die Gründe dieses Absetzens.
 
-###### Art. 9
+###### Art. 9[^9]
 
-<sup>1.</sup> Der Luftfahrzeugkommandant kann den zuständigen Behörden eines Vertragsstaats, in dessen Hoheitsgebiet das Luftfahrzeug landet, jede Person übergeben, bei der er ausreichende Gründe für die Annahme hat, dass sie an Bord des Luftfahrzeugs eine Handlung begangen hat, die seiner Meinung nach eine schwere strafbare Handlung nach dem Strafrecht des Eintragungsstaats des Luftfahrzeugs darstellt.
+<sup>1.</sup> Der Luftfahrzeugkommandant kann den zuständigen Behörden eines Vertragsstaats, in dessen Hoheitsgebiet das Luftfahrzeug landet, jede Person übergeben, bei der er ausreichende Gründe für die Annahme hat, dass sie an Bord des Luftfahrzeugs eine Handlung begangen hat, die seiner Meinung nach eine schwere strafbare Handlung darstellt.
 
 <sup>2.</sup> Der Luftfahrzeugkommandant hat, sobald es durchführbar ist und wenn möglich vor der Landung im Hoheitsgebiet eines Vertragsstaats mit einer Person an Bord, die er in Übereinstimmung mit dem vorstehenden Absatz zu übergeben beabsichtigt, den Behörden dieses Staates seine Absicht, die Person zu übergeben, und die Gründe dafür mitzuteilen.
 
-<sup>3.</sup> Der Luftfahrzeugkommandant übermittelt den Behörden, denen er in Übereinstimmung mit diesem Artikel den einer strafbaren Handlung Verdächtigen übergibt, die Beweismittel und Auskünfte, die nach dem Recht des Eintragungsstaates des Luftfahrzeugs rechtmässig in seinem Besitz sind.
+<sup>3.</sup> Der Luftfahrzeugkommandant übermittelt den Behörden, denen er in Übereinstimmung mit diesem Artikel den einer strafbaren Handlung Verdächtigen übergibt, die Beweismittel und Auskünfte, die rechtmässig in seinem Besitz sind.
 
-###### Art. 10
+###### Art. 10[^10][^11]
 
-Wenn Massnahmen in Übereinstimmung mit diesem Abkommen getroffen worden sind, kann weder der Luftfahrzeugkommandant, ein anderes Besatzungsmitglied, ein Fluggast, der Eigentümer oder Halter des Luftfahrzeugs noch die Person, für die der Flug ausgeführt worden ist, in einem Verfahren wegen der Behandlung, die einer durch die Massnahmen betroffenen Person widerfahren ist, zur Verantwortung gezogen werden.
+Wenn Massnahmen in Übereinstimmung mit diesem Abkommen getroffen worden sind, kann weder der Luftfahrzeugkommandant, ein anderes Besatzungsmitglied, ein Fluggast, ein begleitender Sicherheitsbeamter, der Eigentümer oder Halter des Luftfahrzeugs noch die Person, für die der Flug ausgeführt worden ist, in einem Verfahren wegen der Behandlung, die einer durch die Massnahmen betroffenen Person widerfahren ist, zur Verantwortung gezogen werden.
 
 # Kapitel IV Widerrechtliche Inbesitznahme eines Luftfahrzeugs
 
@@ -122,7 +152,7 @@ Wenn Massnahmen in Übereinstimmung mit diesem Abkommen getroffen worden sind, k
 
 Jeder Vertragsstaat gestattet dem Kommandanten eines Luftfahrzeugs das in einem andern Vertragsstaat eingetragen ist, eine Person auf Grund des Artikels 8 Absatz 1 abzusetzen.
 
-###### Art. 13[^2]
+###### Art. 13[^12]
 
 <sup>1.</sup> Jeder Vertragsstaat übernimmt eine Person, die ihm der Luftfahrzeugkommandant auf Grund des Artikels 9 Absatz 1 übergibt.
 
@@ -146,21 +176,38 @@ Jeder Vertragsstaat gestattet dem Kommandanten eines Luftfahrzeugs das in einem 
 
 <sup>2.</sup> Vorbehaltlich seiner Rechtsvorschriften über Einreise, Aufenthalt, Auslieferung und Ausweisung gewährt ein Vertragsstaat, in dessen Hoheitsgebiet eine Person in Übereinstimmung mit Artikel 8 Absatz 1 abgesetzt, in Übereinstimmung mit Artikel 9 Absatz 1 übergeben oder wegen des Verdachts, eine in Artikel 11 Absatz 1 erwähnte Handlung begangen zu haben, abgesetzt worden ist, dieser Person eine Behandlung, die hinsichtlich ihres Schutzes und ihrer Sicherheit nicht weniger günstig ist als die Behandlung, die der betreffende Staat seinen Angehörigen unter ähnlichen Umständen gewährt.
 
+###### Art. 15<sup>bis</sup>[^13]
+
+<sup>1.</sup>
+
+Jeder Vertragsstaat wird aufgefordert, die notwendigen Massnahmen zu treffen, um geeignete strafrechtliche, verwaltungsrechtliche oder andere rechtliche Verfahren gegen jede Person einzuleiten, die an Bord eines Luftfahrzeugs eine strafbare oder andere Handlung nach Artikel 1 Absatz 1 begeht; hierzu zählen insbesondere:
+
+- a) die Ausübung körperlicher Gewalt oder die Androhung solcher Gewalt gegen Besatzungsmitglieder; oder
+- b) die Weigerung, einer vom Luftfahrzeugkommandanten oder in seinem Namen zur Gewährleistung der Sicherheit des Luftfahrzeugs oder der Personen oder Sachen an Bord rechtmässig erteilten Anweisung Folge zu leisten.
+
+<sup>2.</sup> Dieses Abkommen berührt nicht das Recht jedes Vertragsstaates, in seiner nationalen Gesetzgebung geeignete Massnahmen einzuführen oder beizubehalten, um unbotmässige und störende Handlungen an Bord unter Strafe zu stellen.
+
 # Kapitel VI Sonstige Vorschriften
 
 ###### Art. 16
 
-<sup>1.</sup> Die an Bord eines in einem Vertragsstaat eingetragenen Luftfahrzeugs begangenen strafbaren Handlungen werden für die Zwecke der Auslieferung so behandelt, als seien sie nicht nur an dem Ort, an dem sie sich ereignet haben, sondern auch im Hoheitsgebiet des Staates begangen worden, in dem das Luftfahrzeug eingetragen ist.
+<sup>1.</sup> Die an Bord eines Luftfahrzeugs begangenen strafbaren Handlungen werden für die Zwecke der Auslieferung zwischen Vertragsstaaten so behandelt, als seien sie nicht nur an dem Ort, an dem sie sich ereignet haben, sondern auch in den Hoheitsgebieten der Vertragsstaaten begangen worden, die verpflichtet sind, ihre Gerichtsbarkeit nach Artikel 3 Absätze 2 und 2<sup>bis</sup> zu begründen.[^14]
 
 <sup>2.</sup> Vorbehaltlich des vorstehenden Absatzes dürfen Bestimmungen dieses Abkommens nicht dahin ausgelegt werden, dass sie eine Verpflichtung zur Auslieferung begründen.
 
-###### Art. 17
+###### Art. 17[^15]
 
-Die Vertragsstaaten haben bei den Massnahmen zur Untersuchung oder Festnahme oder bei der sonstigen Ausübung ihrer Gerichtsbarkeit in Zusammenhang mit einer an Bord eines Luftfahrzeugs begangenen strafbaren Handlung auf die Sicherheit und andere Interessen der Luftfahrt gebührend Rücksicht zu nehmen und so vorzugehen, dass ein unnötiges Aufhalten des Luftfahrzeugs, der Fluggäste, der Besatzung oder der Ladung vermieden wird.
+<sup>1.</sup> Die Vertragsstaaten haben bei den Massnahmen zur Untersuchung oder Festnahme oder bei der sonstigen Ausübung ihrer Gerichtsbarkeit im Zusammenhang mit einer an Bord eines Luftfahrzeugs begangenen strafbaren Handlung auf die Sicherheit und andere Interessen der Luftfahrt gebührend Rücksicht zu nehmen und so vorzugehen, dass ein unnötiges Aufhalten des Luftfahrzeugs, der Fluggäste, der Besatzung oder der Ladung vermieden wird.
+
+<sup>2.</sup> Bei Erfüllung seiner Verpflichtungen oder Ausübung des zulässigen Ermessens nach diesem Abkommen handelt jeder Vertragsstaat in Übereinstimmung mit den völkerrechtlichen Verpflichtungen und Verantwortlichkeiten der Staaten. Im Hinblick hierauf beachtet jeder Vertragsstaat die Grundsätze eines ordnungsgemässen Verfahrens und einer gerechten Behandlung.
 
 ###### Art. 18
 
 Bilden Vertragsstaaten Betriebsgemeinschaften für den Luftverkehr oder internationale Betriebsstellen, die in keinem bestimmten Staat eingetragene Luftfahrzeuge einsetzen, so bezeichnen diese Staaten je nach Lage des Falles einen von ihnen, der für die Zwecke dieses Abkommens als Eintragungsstaat gilt; sie zeigen dies der Internationalen Zivilluftfahrt-Organisation an, die allen Vertragsstaaten dieses Abkommens davon Kenntnis gibt.
+
+###### Art. 18<sup>bis</sup>[^16]
+
+Dieses Abkommen berührt nicht das Recht, Schadensersatzansprüche nach nationalem Recht gegen eine nach Artikel 8 oder Artikel 9 abgesetzte oder übergebene Person geltend zu machen.
 
 # Kapitel VII Schlussbestimmungen
 
@@ -270,6 +317,7 @@ Geltungsbereich am 17. April 2018
 | Ecuador | 3. Dezember | 1969 | 3. März | 1970 |
 | El Salvador | 13. Februar | 1980 B | 13. Mai | 1980 |
 | Estland | 31. Dezember | 1993 B | 31. März | 1994 |
+| Eswatini | 15. November | 1999 B | 13. Februar | 2000 |
 | Fidschi | 18. Januar | 1972 N | 10. Oktober | 1970 |
 | Finnland | 2. April | 1971 | 1. Juli | 1971 |
 | Frankreich | 11. September | 1970 | 10. Dezember | 1970 |
@@ -333,7 +381,6 @@ Geltungsbereich am 17. April 2018
 | Marshallinseln | 15. Mai | 1989 B | 13. August | 1989 |
 | Mauretanien | 30. Juni | 1977 B | 28. September | 1977 |
 | Mauritius | 5. April | 1983 B | 4. Juli | 1983 |
-| Mazedonien | 30. August | 1994 N | 17. September | 1991 |
 | Mexiko | 18. März | 1969 | 4. Dezember | 1969 |
 | Moldau | 20. Juni | 1997 B | 18. September | 1997 |
 | Monaco | 2. Juni | 1983 B | 31. August | 1983 |
@@ -354,6 +401,7 @@ Geltungsbereich am 17. April 2018
 | Niger | 27. Juni | 1969 | 4. Dezember | 1969 |
 | Nigeria | 7. April | 1970 | 6. Juli | 1970 |
 | Niue | 23. Juni | 2009 B | 21. September | 2009 |
+| Nordmazedonien | 30. August | 1994 N | 17. September | 1991 |
 | Norwegen | 17. Januar | 1967 | 4. Dezember | 1969 |
 | Oman* | 9. Februar | 1977 B | 10. Mai | 1977 |
 | Österreich | 7. Februar | 1974 B | 8. Mai | 1974 |
@@ -392,7 +440,6 @@ Geltungsbereich am 17. April 2018
 | Südafrika* | 26. Mai | 1972 B | 24. August | 1972 |
 | Sudan | 25. Mai | 2000 B | 23. August | 2000 |
 | Suriname | 10. September | 1979 N | 25. November | 1975 |
-| Swasiland | 15. November | 1999 B | 13. Februar | 2000 |
 | Syrien* | 31. Juli | 1980 B | 29. Oktober | 1980 |
 | Tadschikistan | 20. März | 1996 B | 18. Juni | 1996 |
 | Tansania | 12. August | 1983 B | 10. November | 1983 |
@@ -419,9 +466,23 @@ Geltungsbereich am 17. April 2018
 | Vietnam* | 10. Oktober | 1979 B | 8. Januar | 1980 |
 | Zentralafrikanische Republik | 11. Juni | 1991 B | 9. September | 1991 |
 | Zypern | 31. Mai | 1972 B | 29. August | 1972 |
-| * Vorbehalte und Erklärungen. <br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen Texte können auf der Internetseite der Internationalen Zivilluftfahrtsorganisation: www.icao.int/publications/Pages/doc-series.aspx eingesehen oder bei der <br>Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+| * Vorbehalte und Erklärungen. <br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Internationalen Zivilluftfahrtorganisation: www.icao.int/ > Français > Recueil des traités > Current lists of parties to multilateral air law treaties oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 | <sup>a</sup> Seit dem 1. Juli 1997 bildet Hongkong eine besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 5. Juni 1997 ist das Übereink. seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar. |  |  |  |  |
 | <sup>b</sup> Vom 7. Juli 1999 bis zum 19. Dez. 1999 war das Übereink. auf Grund einer <br>Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dez. 1999 bildet Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 6. Dez. 1999 ist das Übereink. seit dem 20. Dez. 1999 auch in der SAR Macau anwendbar. |  |  |  |  |
 
-[^1]: AS 1971 311
-[^2]: Für die Rechtshilfe zwischen der Schweiz und den Vereinigten Staaten von Amerika siehe Art. 36 des BG vom 3. Okt. 1975 zum Staatsvertrag mit den Vereinigten Staaten von Amerika über gegenseitige Rechtshilfe in Strafsachen (SR 351.93).
+[^1]: Die Änd. vom 4. April 2014 (SR 0.748.710.11; AS 2021 469) sind im vorliegenden Text eingebaut, gelten aber nur im Verhältnis zu jenen Staaten, die ihr beigetreten sind. Siehe deshalb ihren eigenen Geltungsbereich.
+[^2]: AS 1971 311
+[^3]: Fassung gemäss Art. II des Prot. vom 4. April 2014, von der BVers genehmigt am 18. Dez. 2020 und in Kraft für die Schweiz seit 1. Aug. 2021 (AS 2021 469; BBl 2020 5123).
+[^4]: Fassung gemäss Art. III des Prot. vom 4. April 2014, von der BVers genehmigt am 18. Dez. 2020 und in Kraft für die Schweiz seit 1. Aug. 2021 (AS 2021 469; BBl 2020 5123).
+[^5]: Fassung gemäss Art. IV des Prot. vom 4. April 2014, von der BVers genehmigt am 18. Dez. 2020 und in Kraft für die Schweiz seit 1. Aug. 2021 (AS 2021 469; BBl 2020 5123).
+[^6]: Eingefügt durch Art. V des Prot. vom 4. April 2014, von der BVers genehmigt am 18. Dez. 2020 und in Kraft für die Schweiz seit 1. Aug. 2021 (AS 2021 469; BBl 2020 5123).
+[^7]: Aufgehoben durch Art. VI des Prot. vom 4. April 2014, von der BVers genehmigt am 18. Dez. 2020 und mit Wirkung für die Schweiz seit 1. Aug. 2021 (AS 2021 469; BBl 2020 5123).
+[^8]: Fassung gemäss Art. VII des Prot. vom 4. April 2014, von der BVers genehmigt am 18. Dez. 2020 und in Kraft für die Schweiz seit 1. Aug. 2021 (AS 2021 469; BBl 2020 5123).
+[^9]: Fassung gemäss Art. VIII des Prot. vom 4. April 2014, von der BVers genehmigt am 18. Dez. 2020 und in Kraft für die Schweiz seit 1. Aug. 2021 (AS 2021 469; BBl 2020 5123).
+[^10]: Fassung gemäss Art. IX des Prot. vom 4. April 2014, von der BVers genehmigt am 18. Dez. 2020 und in Kraft für die Schweiz seit 1. Aug. 2021 (AS 2021 469; BBl 2020 5123).
+[^11]: Für die Rechtshilfe zwischen der Schweiz und den Vereinigten Staaten von Amerika siehe Art. 36 des BG vom 3. Okt. 1975 zum Staatsvertrag mit den Vereinigten Staaten von Amerika über gegenseitige Rechtshilfe in Strafsachen (SR 351.93).
+[^12]: Für die Rechtshilfe zwischen der Schweiz und den Vereinigten Staaten von Amerika siehe Art. 36 des BG vom 3. Okt. 1975 zum Staatsvertrag mit den Vereinigten Staaten von Amerika über gegenseitige Rechtshilfe in Strafsachen (SR 351.93).
+[^13]: Eingefügt durch Art. X des Prot. vom 4. April 2014, von der BVers genehmigt am 18. Dez. 2020 und in Kraft für die Schweiz seit 1. Aug. 2021 (AS 2021 469; BBl 2020 5123).
+[^14]: Fassung gemäss Art. XI des Prot. vom 4. April 2014, von der BVers genehmigt am 18. Dez. 2020 und in Kraft für die Schweiz seit 1. Aug. 2021 (AS 2021 469; BBl 2020 5123).
+[^15]: Fassung gemäss Art. XII des Prot. vom 4. April 2014, von der BVers genehmigt am 18. Dez. 2020 und in Kraft für die Schweiz seit 1. Aug. 2021 (AS 2021 469; BBl 2020 5123).
+[^16]: Eingefügt durch Art. XIII des Prot. vom 4. April 2014, von der BVers genehmigt am 18. Dez. 2020 und in Kraft für die Schweiz seit 1. Aug. 2021 (AS 2021 469; BBl 2020 5123).
