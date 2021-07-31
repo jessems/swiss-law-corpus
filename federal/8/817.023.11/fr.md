@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/573"
 title: "Ordonnance du DFI du 15 août 2012 sur la sécurité des jouets (Ordonnance sur les jouets, OSJo)"
 short: "OSJo"
 lang: "fr"
-version: "2019-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/573/20191201/fr/xml/fedlex-data-admin-ch-eli-cc-2012-573-20191201-fr-xml-1.xml"
+version: "2021-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/573/20210801/fr/xml/fedlex-data-admin-ch-eli-cc-2012-573-20210801-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFI<br>sur la sécurité des jouets
 
 (Ordonnance sur les jouets, OSJo)
 
-du 15 août 2012 (Etat le 1<sup>er</sup> décembre 2019)
+du 15 août 2012 (Etat le 1<sup>er</sup> août 2021)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -383,6 +383,10 @@ Les jouets qui ne sont pas conformes à la modification du 12 mars 2018 peuvent 
 
 <sup>2</sup> Les jouets qui ne sont pas conformes aux autres dispositions de la modification du 23 octobre 2019 peuvent encore être importés, fabriqués et étiquetés selon l’ancien droit jusqu’au 30 novembre 2020. Ils peuvent être remis aux consommateurs jusqu’à épuisement des stocks.
 
+###### Art. 25f[^25] Disposition transitoire de la modification du 30 juin 2021 relative à l’annexe 2
+
+Les jouets qui ne sont pas conformes à la modification du 30 juin 2021 relative à l’annexe 2 peuvent encore être importés et fabriqués selon l’ancien droit jusqu’au 31 juillet 2022. Ils peuvent être remis au consommateur jusqu’à épuisement des stocks.
+
 ###### Art. 26 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup>octobre 2012.
@@ -477,7 +481,7 @@ Annexe 2
   - b. être difficilement inflammables (la flamme s’éteint dès qu’il n’y a plus de cause d’incendie);
   - c. s’ils s’enflamment, brûler lentement de manière à présenter une faible vitesse de propagation de la flamme;
   - d. être conçus, quelle que soit la composition chimique du jouet, de manière à en retarder mécaniquement la calcination (processus de combustion).
-- 2. Les jouets qui, pour des raisons indispensables à leur fonctionnement, contiennent des substances ou des préparations répondant aux critères de classification énoncés au ch. 1 de l’appendice B de la directive 2009/48/CE[^25] ne doivent pas contenir des substances ou des préparations qui puissent devenir inflammables à la suite de la perte de composants volatils non inflammables. Ces substances et préparationss indispensables au fonctionnement peuvent notamment être employés dans des matériaux et équipements pour des expériences chimiques, l’assemblage de maquettes, les moulages plastiques ou céramiques, l’émaillage, la photographie ou des activités similaires.
+- 2. Les jouets qui, pour des raisons indispensables à leur fonctionnement, contiennent des substances ou des préparations répondant aux critères de classification énoncés au ch. 1 de l’appendice B de la directive 2009/48/CE[^26] ne doivent pas contenir des substances ou des préparations qui puissent devenir inflammables à la suite de la perte de composants volatils non inflammables. Ces substances et préparationss indispensables au fonctionnement peuvent notamment être employés dans des matériaux et équipements pour des expériences chimiques, l’assemblage de maquettes, les moulages plastiques ou céramiques, l’émaillage, la photographie ou des activités similaires.
 - 3. Les jouets autres que les amorces à percussion pour jouets ne doivent pas être explosifs ni contenir d’éléments ou de substances susceptibles d’exploser lorsqu’ils sont utilisés conformément à la destination du jouet ou à l’usage prévisible, en tenant compte du comportement usuel d’un enfant.
 - 4.
   Les jouets ne doivent pas contenir des substances ou des préparationss qui:
@@ -488,21 +492,21 @@ Annexe 2
 ## 3. Propriétés chimiques
 
 - 1. Les jouets ne doivent présenter aucun risque d’effet nuisible sur la santé humaine dû à l’exposition à des substances ou préparations chimiques qui entrent dans leur composition ou qui y sont présents.
-- 2. Les jouets qui sont eux-mêmes des substances ou des préparationss doivent également se conformer à l’ordonnance du 5 juin 2015 sur les produits chimiques (OChim)[^26] en ce qui concerne la classification, l’emballage et l’étiquetage de certaines préparations et substances, pour autant que ladite ordonnance soit applicable.
+- 2. Les jouets qui sont eux-mêmes des substances ou des préparationss doivent également se conformer à l’ordonnance du 5 juin 2015 sur les produits chimiques (OChim)[^27] en ce qui concerne la classification, l’emballage et l’étiquetage de certaines préparations et substances, pour autant que ladite ordonnance soit applicable.
 - 3. Les substances classées comme étant cancérogènes, mutagènes ou toxiques pour la reproduction (CMR), de catégorie 1A, 1B ou 2 dans la version du règlement (CE) n° 1272/2008 figurant à l’annexe 2, ch. 1, OChim ne doivent pas être utilisées dans les jouets.
-- 4. Il est possible de déroger au ch. 3 conformément aux ch. III.4 et III.5 de l’annexe II de la directive 2009/48/CE[^27].
-- 5. Les ch. 3 et 4 ne s’appliquent pas aux jouets et parties de jouets avec du nickel contenu dans l’acier inoxydable, ni aux parties de jouets avec du nickel destinées à conduire le courant électrique. L’art. 2, al. 1 et 2, de l’ordonnance du 23 novembre 2005 sur les objets destinés à entrer en contact avec le corps humain[^28] s’applique aux jouets contenant des parties nickelées qui sont en contact direct et prolongé avec la peau.
-- 6. Les ch. 3 et 4 ne s’appliquent pas aux matériaux couverts par les dispositions du règlement (CE) n<sup>o</sup> 1935/2004[^29] qui respectent lesdites dispositions.
+- 4. Il est possible de déroger au ch. 3 conformément aux ch. III.4 et III.5 de l’annexe II de la directive 2009/48/CE[^28].
+- 5. Les ch. 3 et 4 ne s’appliquent pas aux jouets et parties de jouets avec du nickel contenu dans l’acier inoxydable, ni aux parties de jouets avec du nickel destinées à conduire le courant électrique. L’art. 2, al. 1 et 2, de l’ordonnance du 23 novembre 2005 sur les objets destinés à entrer en contact avec le corps humain[^29] s’applique aux jouets contenant des parties nickelées qui sont en contact direct et prolongé avec la peau.
+- 6. Les ch. 3 et 4 ne s’appliquent pas aux matériaux couverts par les dispositions du règlement (CE) n<sup>o</sup> 1935/2004[^30] qui respectent lesdites dispositions.
 - 7.
   Sans préjudice de l’application des ch. 3 et 4, les valeurs limites de migration des nitrosamines et des substances nitrosables dans les jouets destinés à des enfants de moins de 36 mois et dans les autres jouets destinés à être mis en bouche, sont les suivantes:
   - a. pour les nitrosamines: 0,05 mg/kg;
   - b. pour les substances nitrosables: 1 mg/kg.
-- 8. Les jouets cosmétiques, tels que les cosmétiques pour poupées, doivent être conformes aux exigences de l’ordonnance du DFI du 16 décembre 2016 sur les cosmétiques (OCos)[^30].
+- 8. Les jouets cosmétiques, tels que les cosmétiques pour poupées, doivent être conformes aux exigences de l’ordonnance du DFI du 16 décembre 2016 sur les cosmétiques (OCos)[^31].
 - 9.
   Substances parfumantes allergisantes:
   - a. Les jouets ne contiennent pas les substances parfumantes allergisantes ci-après; toutefois, la présence de traces de ces substances parfumantes est tolérée, à condition qu’elle soit techniquement inévitable dans les bonnes pratiques de fabrication et qu’elle ne dépasse pas 100 mg/kg:
 
-| N° | Substance parfumante allergisante | Numéro CAS<sup>[^31]</sup> |
+| N° | Substance parfumante allergisante | Numéro CAS<sup>[^32]</sup> |
 |---|---|---|
 | (1) | Huile de racine d’aunée (*Inula helenium*) | 97676-35-2 |
 | (2) | Allylisothiocyanate | 57-06-7 |
@@ -513,7 +517,7 @@ Annexe 2
 | (7) | Maléate diéthylique | 141-05-9 |
 | (8) | Dihydrocoumarine | 119-84-6 |
 | (9) | 2,4-dihydroxy-3-methylbenzaldéhyde | 6248-20-0 |
-| (10) | 3,7-dimethyle-2-octen-1-ol (6,7-dihydrogéraniol) | 40607-48-5 |
+| (10) | … |  |
 | (11) | 4,6-dimethyle-8-tert-butylcoumarine | 17874-34-9 |
 | (12) | Citraconate de diméthyle | 617-54-9 |
 | (13) | 7,11-diméthyle-4,6,10-dodécatrien-3-one | 26651-96-7 |
@@ -538,7 +542,7 @@ Annexe 2
 | (32) | Huile de racine de costus (*Saussurea lappa Clarke*) | 8023-88-9 |
 | (33) | 7-Ethoxy-4-methylcoumarine | 87-05-8 |
 | (34) | Hexahydrocoumarine | 700-82-3 |
-| (35) | Baume du Pérou, brut (Exsudation de *Myrox**y**lon Pereirae Klotzsch*) | 8007-00-9 |
+| (35) | Baume du Pérou, brut (Exsudation de *Myroxylon Pereirae Klotzsch*) | 8007-00-9 |
 | (36) | 2-pentylidène-cyclohexanone | 25677-40-1 |
 | (37) | 3,6,10-triméthyl-3,5,9-undécatrien-2-one | 1117-41-5 |
 | (38) | Huile de verbena (*Lippia citriodora Kunth*). | 8024-12-2 |
@@ -559,6 +563,9 @@ Annexe 2
 | (53) | Isoeugenol | 97-54-1 |
 | (54) | Extraits de mousse de chêne | 90028-68-5 |
 | (55) | Extraits de mousse d’arbre | 90028-67-4 |
+| (56) | Atranol (2,6-dihydroxy-4-méthylbenzaldéhyde) | 526-37-4 |
+| (57) | Chloroatranol (3-chloro-2,6-dihydroxy-4-méthylbenzaldéhyde) | 57074-21-2 |
+| (58) | Heptine carbonate de méthyle | 111-12-6 |
 
 - b. Les substances parfumantes allergisantes ci-après doivent être indiquées sur le jouet, sur une étiquette jointe ou sur un feuillet d’accompagnement, si elles ont été ajoutées aux jouets à des concentrations dépassant 100 mg/kg du jouet ou des pièces de celui-ci:
 
@@ -567,7 +574,7 @@ Annexe 2
 | (1) | Alcool anisique | 105-13-5 |
 | (2) | Benzoate de benzyle | 120-51-4 |
 | (3) | Cinnamate de benzyle | 103-41-3 |
-| (4) | Citronellol | 106-22-9 |
+| (4) | Citronellol | 106-22-9; 1117-61-9; 7540-51-4 |
 | (5) | Farnesol | 4602-84-0 |
 | (6) | Hexylcinnamaldéhyde | 101-86-0 |
 | (7) | Lilial | 80-54-6 |
@@ -575,13 +582,74 @@ Annexe 2
 | (9) | Linalol | 78-70-6 |
 | (10) | Methyl heptine carbonate | 111-12-6 |
 | (11) | 3-méthyl-4-(2,6,6-tri-méthyl-2-cyclohexène-1-yl)-3-butène-2-one | 127-51-5 |
+| (12) | Acétylcédrène | 32388-55-9 |
+| (13) | Salicylate d’amyle | 2050-08-0 |
+| (14) | trans-Anéthole | 4180-23-8 |
+| (15) | Benzaldéhyde | 100-52-7 |
+| (16) | Camphre | 76-22-2; <br>464-49-3 |
+| (17) | Carvone | 99-49-0; 6485-40-1; 2244-16-8 |
+| (18) | β-Caryophyllène (ox.) | 87-44-5 |
+| (19) | Cétone-4 de rose (Damascénone) | 23696-85-7 |
+| (20) | α-Damascone (TMCHB) | 43052-87-5; 23726-94-5 |
+| (21) | cis-β-Damascone | 23726-92-3 |
+| (22) | δ-Damascone | 57378-68-4 |
+| (23) | Acétate de diméthylbenzyle carbinyle<br>(DMBCA) | 151-05-3 |
+| (24) | Hexadécanolactone | 109-29-5 |
+| (25) | Hexaméthylindanopyrane | 1222-05-5 |
+| (26) | (DL)-Limonène | 138-86-3 |
+| (27) | Acétate de linalyle | 115-95-7 |
+| (28) | Menthol | 1490-04-6; 89-78-1; 2216-51-5 |
+| (29) | Salicylate de méthyle | 119-36-8 |
+| (30) | 3-méthyl-5-(2,2,3-triméthyl-3-cyclopenten-1-yl)pent-4- en-2-ol | 67801-20-1 |
+| (31) | α-Pinène | 80-56-8 |
+| (32) | β-Pinène | 127-91-3 |
+| (33) | Phtalure de propylidène | 17369-59-4 |
+| (34) | Salicylaldéhyde | 90-02-8 |
+| (35) | α-Santalol | 115-71-9 |
+| (36) | β-Santalol | 77-42-9 |
+| (37) | Sclaréol | 515-03-7 |
+| (38) | α-Terpinéol | 10482-56-1; 98-55-5 |
+| (39) | Terpinéol (mélange d’isomères) | 8000-41-7 |
+| (40) | Terpinolène | 586-62-9 |
+| (41) | Tétraméthylacétyloctahydronaphtalènes | 54464-57-2; 54464-59-4; 68155-66-8; 68155-67-9 |
+| (42) | Triméthylbenzènepropanol (Majantol) | 103694-68-4 |
+| (43) | Vanilline | 121-33-5 |
+| (44) | Cananga odorata et huile d’ylang-ylang | 83863-30-3; 8006-81-3 |
+| (45) | Huile d’écorce de Cedrus atlantica | 92201-55-3; 8000-27-9 |
+| (46) | Huile de feuille de Cinnamomum cassia | 8007-80-5 |
+| (47) | Huile d’écorce de Cinnamomum zeylanicum | 84649-98-9 |
+| (48) | Huile de fleur de Citrus aurantium amara | 8016-38-4 |
+| (49) | Huile de zeste de Citrus aurantium amara | 72968-50-4 |
+| (50 | Huile de zeste de Citrus bergamia exprimé | 89957-91-5 |
+| (51) | Huile de zeste de Citrus limonum exprimé | 84929-31-7 |
+| (52) | Huile de zeste de Citrus sinensis<br>(syn.: Aurantium dulcis) exprimé | 97766-30-8; 8028-48-6 |
+| (53) | Huiles de Cymbopogon citratus/schoenanthus | 89998-14-1; 8007-02-01; 89998-16-3 |
+| (54) | Huile de feuille d’Eucalyptus spp. | 92502-70-0; 8000-48-4 |
+| (55) | Huile de feuille/fleur d’Eugenia caryophyllus | 8000-34-8 |
+| (56) | Jasminum grandiflorum/officinale | 84776-64-7; 90045-94-6; 8022-96-6 |
+| (57) | Juniperus virginiana | 8000-27-9; 85085-41-2 |
+| (58) | Huile de fruit de Laurus nobilis | 8007-48-5 |
+| (59) | Huile de feuille de Laurus nobilis | 8002-41-3 |
+| (60) | Huile de graine de Laurus nobilis | 84603-73-6 |
+| (61) | Lavandula hybrida | 91722-69-9 |
+| (62) | Lavandula officinalis | 84776-65-8 |
+| (63) | Mentha piperita | 8006-90-4; 84082-70-2 |
+| (64) | Mentha spicata | 84696-51-5 |
+| (65) | Narcissus spp., divers, y compris | 90064-25-8 |
+| (66) | Pelargonium graveolens | 90082-51-2; 8000-46-2 |
+| (67) | Pinus mugo | 90082-72-7 |
+| (68) | Pinus pumila | 97676-05-6 |
+| (69) | Pogostemon cablin | 8014-09-3; 84238-39-1 |
+| (70) | Huile de fleur de rose (Rosa spp.), divers, y compris | 8007-01-0, 93334-48-6, 84696-47-9, 84604-12-6, 90106-38-0, 84604-13-7, 92347-25-6 |
+| (71) | Santalum album | 84787-70-2; 8006-87-9 |
+| (72) | Thérébentine (essence) | 8006-64-2; 9005-90-7; 8052-14-0 |
 
 - 10.
   Jeux de table olfactifs, ensembles cosmétiques et jeux gustatifs:
   - a.
     Les substances parfumantes visées au ch. 9, let. a, numéro 41 à 55, et au ch. 9, let. b, numéro 1 à 11, peuvent être utilisées dans les jeux de table olfactifs, les ensembles cosmétiques et les jeux gustatifs à condition que:
     - 1. ces substances parfumantes soient clairement étiquetées et que l’emballage soit muni de l’avertissement prévu à l’annexe 3, partie B, ch. 10;
-    - 2. les produits que l’enfant peut fabriquer conformément au mode d’emploi soient conformes aux exigences de l’OCos[^32], et que
+    - 2. les produits que l’enfant peut fabriquer conformément au mode d’emploi soient conformes aux exigences de l’OCos[^33], et que
     - 3. ces substances parfumantes soient conformes aux dispositions régissant les arômes dans les denrées alimentaires.
   - b. Les jeux olfactifs, ensembles cosmétiques et jeux gustatifs ne peuvent être utilisés par des enfants de moins de 36 mois. Ces types de jouets doivent être munis d’un des avertissements visés à l’annexe 3, partie B, ch. 1.
 - 11.
@@ -590,7 +658,7 @@ Annexe 2
 
 | Élément ou liaison | mg/kg de matière de jouet sèche, friable, poudreuse ou souple | mg/kg de matière de jouet liquide ou collante | mg/kg de matière grattée du jouet |
 |---|---|---|---|
-| Aluminium | 5625 | 1406 | 70000 |
+| Aluminium | 2250 | 560 | 28130 |
 | Antimoine | 45 | 11,3 | 560 |
 | Arsenic | 3,8 | 0,9 | 47 |
 | Baryum | 1500 | 375 | 18750 |
@@ -612,9 +680,9 @@ Annexe 2
 
 - b. Ces valeurs limites ne s’appliquent pas aux jouets ou composants de jouets qui, en raison de leur accessibilité, de leur fonction, de leur volume ou de leur masse, excluent tout danger par succion, léchage, ingestion ou contact prolongé avec la peau, lorsqu’ils sont utilisés conformément à la destination du jouet ou à l’usage prévisible, en tenant compte du comportement usuel d’un enfant.
 
-- 12. Sans préjudice de l’application des ch. 1 à 3, les jouets ne peuvent contenir plus de 0,1 % masse (valeur limite totale) des esters phtaliques (plastifiants) suivants: di‑(2-éthylhexyl) phtalate (DEHP[^33]), dibutyl phtalate (DBP[^34]), diisobutyl phtalate (DIBP[^35]) et butylbenzyl phtalate (BBP[^36]). Les jouets qui peuvent être mis en bouche par les enfants ne peuvent contenir plus de 0,1 % masse (valeur limite totale) des esters phtaliques (plastifiants) suivants: di-isononyl phtalate (DINP[^37]), di-isodecyl phtalate (DIDP[^38]) et di-n-octyl phtalate (DNOP[^39]).
+- 12. Sans préjudice de l’application des ch. 1 à 3, les jouets ne peuvent contenir plus de 0,1 % masse (valeur limite totale) des esters phtaliques (plastifiants) suivants: di‑(2-éthylhexyl) phtalate (DEHP[^34]), dibutyl phtalate (DBP[^35]), diisobutyl phtalate (DIBP[^36]) et butylbenzyl phtalate (BBP[^37]). Les jouets qui peuvent être mis en bouche par les enfants ne peuvent contenir plus de 0,1 % masse (valeur limite totale) des esters phtaliques (plastifiants) suivants: di-isononyl phtalate (DINP[^38]), di-isodecyl phtalate (DIDP[^39]) et di-n-octyl phtalate (DNOP[^40]).
 - 13. Les jouets ou les éléments de jouets ne doivent pas contenir plus de 5 mg/kg de benzène libre.
-- 14. Les jouets, y compris les jouets d’activité, ne doivent pas être mis sur le marché si l’un de leurs composants en caoutchouc ou en matière plastique qui, dans des conditions d’utilisation normales ou raisonnablement prévisibles, entre en contact direct et prolongé ou direct, bref et répété avec la peau humaine ou la cavité buccale contient plus de 0,5 mg/kg d’un hydrocarbure aromatique polycyclique (HAP) figurant à l’annexe 2.9, ch. 2, al. 1, let. d, de l’ordonnance du 18 mai 2005 sur la réduction des risques liés aux produits chimiques[^40].
+- 14. Les jouets, y compris les jouets d’activité, ne doivent pas être mis sur le marché si l’un de leurs composants en caoutchouc ou en matière plastique qui, dans des conditions d’utilisation normales ou raisonnablement prévisibles, entre en contact direct et prolongé ou direct, bref et répété avec la peau humaine ou la cavité buccale contient plus de 0,5 mg/kg d’un hydrocarbure aromatique polycyclique (HAP) figurant à l’annexe 2.9, ch. 2, al. 1, let. d, de l’ordonnance du 18 mai 2005 sur la réduction des risques liés aux produits chimiques[^41].
 - 15. Les valeurs limites spécifiques pour les substances chimiques utilisées dans des jouets destinés à l’usage d’enfants de moins de 36 mois ou dans d’autres jouets destinés à être mis en bouche sont les suivantes:
 
 | Substance | Numéro CAS | Valeur limite |
@@ -622,13 +690,15 @@ Annexe 2
 | TCEP | 115-96-8 | 5 mg/kg (valeur limite pour la teneur) |
 | TCPP | 13674-84-5 | 5 mg/kg (valeur limite pour la teneur) |
 | TDCP | 13674-87-8 | 5 mg/kg (valeur limite pour la teneur) |
-| Bisphénol A | 80-05-7 | 0,04 mg/l (limite spécifique de migration) conformément aux procédures selon les normes EN 71‑10:2005 et EN 71-11:2005[^41] |
+| Bisphénol A | 80-05-7 | 0,04 mg/l (limite spécifique de migration) conformément aux procédures selon les normes EN 71‑10:2005 et EN 71-11:2005[^42] |
 | Formamide | 75-12-7 | 20 μg/m<sup>3</sup> (limite d’émission) après une période maximale de 28 jours à compter du commencement du test des émissions des matériaux de jouet en mousse présentant une teneur en formamide supérieure à 200 mg/kg (valeur seuil basée sur la teneur) |
 | 1,2-benzisothiazol-3(2H)-one | 2634-33-5 | 5 mg/kg (teneur limite) dans les matériaux aqueux pour jouets, conformément aux méthodes fixées dans les normes EN 71-10:2005 et EN 71-11:2005 |
 | Masse de réaction de la 5-chloro-2-méthyl-4-isothiazolin‑3-one [n<sup>o</sup> CE 247-500-7] et de la 2-méthyl-2H‑isothiazol-3-one [n<sup>o</sup> CE 220-239-6] (3:1) | 55965-84-9 | 1 mg/kg (teneur limite) dans les matériaux aqueux pour jouets |
 | 5-chloro-2-méthyl-isothiazolin-3(2H)-one | 26172-55-4 | 0,75 mg/kg (teneur limite) dans les matériaux aqueux pour jouets |
 | 2-méthyl-isothiazolin‑3(2H)-one | 2682-20-4 | 0,25 mg/kg (teneur limite) dans les matériaux aqueux pour jouets |
+| Substance | Numéro CAS | Valeur limite |
 | Phénol | 108-95-2 | 5 mg/l (limite spécifique de migration) dans les matériaux polymères conformément aux méthodes établies par les normes EN 71‑10:2005 et EN 71-11:2005 10 mg/kg (teneur limite) pour les utilisations en tant qu’agent conservateur conformément aux méthodes établies par les normes EN 71‑10:2005 et EN 71-11:2005 |
+| Formaldéhyde | 50-00-0 | 1,5 mg/l (limite de migration) dans les matériaux polymères des jouets 0,1 ml/m<sup>3</sup> (limite d’émission) dans les matériaux composites à base de bois des jouets 30 mg/kg (teneur limite) dans les matériaux textiles des jouets 30 mg/kg (teneur limite) dans les matériaux en cuir des jouets 30 mg/kg (teneur limite) dans les matériaux en papier des jouets 10 mg/kg (teneur limite) dans les matériaux à base aqueuse des jouets (valeur seuil basée sur la teneur) |
 
 ## 4. Propriétés électriques
 
@@ -653,7 +723,7 @@ Annexe 2
 ## 6. Radioactivité
 
 - 1. Les jouets ne doivent contenir ni éléments ni substances radioactives sous des formes ou dans des proportions susceptibles de nuire à la santé des enfants.
-- 2. Pour le reste, les dispositions de l’ordonnance du 22 juin 1994 sur la radioprotection[^42] s’appliquent.
+- 2. Pour le reste, les dispositions de l’ordonnance du 22 juin 1994 sur la radioprotection[^43] s’appliquent.
 
 Annexe 3
 
@@ -703,9 +773,9 @@ Si cela est nécessaire pour assurer une utilisation sûre, les avertissements s
 
 - 4.1 Un jouet chimique est un jouet destiné à la manipulation directe de substances et de préparations chimiques et qui est destiné à être utilisé, à un âge approprié, sous la surveillance d’adultes.
 - 4.2 L’emballage des jouets chimiques doit porter l’avertissement suivant:
-- «Attention. Ne convient pas aux enfants de moins de … ans[^43]. À utiliser sous la surveillance d’un adulte».
+- «Attention. Ne convient pas aux enfants de moins de … ans[^44]. À utiliser sous la surveillance d’un adulte».
 - 4.3 La notice d’emploi des jouets contenant des substances ou préparations dangereuses porte l’indication du caractère dangereux de celles-ci. Elle décrit les précautions à prendre lors de l’utilisation. Elle mentionne les dangers auxquels s’expose l’utilisateur s’il ne respecte pas lesdites précautions. La notice précise ces dangers de manière concise. Doivent également être mentionnés les soins de première urgence à donner en cas d’accidents graves susceptibles de survenir lors de l’utilisation de ce type de jouets. Il faut également indiquer que ces jouets doivent être maintenus hors de la portée d’enfants d’un certain âge. Le fabricant précise l’âge en question.
-- 4.4 Les dispositions prévues par l’OChim[^44] applicables à la classification, à l’emballage et à l’étiquetage de certaines préparations et substances dangereuses sont réservées.
+- 4.4 Les dispositions prévues par l’OChim[^45] applicables à la classification, à l’emballage et à l’étiquetage de certaines préparations et substances dangereuses sont réservées.
 - 4.5 Sont notamment considérés comme «jouets chimiques» les boîtes d’inclusion plastique, les ateliers miniatures de céramique, d’émaillage, de photographie et les jouets analogues qui, en cours d’utilisation, provoquent une réaction chimique ou une modification analogue de la substance.
 
 ### 5. Patins, patins à roulettes, patins en ligne, planches à roulettes, trottinettes et bicyclettes pour enfants
@@ -748,13 +818,13 @@ Annexe 4
 
 (art. 8)
 
-# Normes techniques pour la sécurité des jouets[^45]
+# Normes techniques pour la sécurité des jouets[^46]
 
 | Numéro | Titre |
 |---|---|
 | SN EN 71-1:2015 + A1:2018 | Sécurité des jouets – Partie 1: Propriétés mécaniques et physiques |
 | SN EN 71-2:2011 avec rectificatif A1:2014 | Sécurité des jouets – Partie 2: Inflammabilité |
-| SN EN 71-3:2013 avec rectificatif A3:2018 | Sécurité des jouets – Partie 3: Migration de certains éléments |
+| SN EN 71-3:2019 | Sécurité des jouets – Partie 3: Migration de certains éléments |
 | SN EN 71-4:2013 | Sécurité des jouets – Partie 4: Coffrets d’expériences chimiques et d’activités connexes |
 | SN EN 71-5:2016 | Sécurité des jouets – Partie 5: Jeux chimiques (coffrets), autres que les coffrets d’expériences chimiques |
 | SN EN 71-7:2014 + A2:2018 | Sécurité des jouets – Partie 7: Peintures au doigt – Exigences et méthodes d’essai |
@@ -787,7 +857,7 @@ Annexe 6
 
 # Déclaration de conformité
 
-La déclaration de conformité doit au moins comprendre les éléments indiqués dans les modules applicables de l’annexe II de la décision n<sup>o</sup> 768/2008/CE[^46] ainsi que les données suivantes:
+La déclaration de conformité doit au moins comprendre les éléments indiqués dans les modules applicables de l’annexe II de la décision n<sup>o</sup> 768/2008/CE[^47] ainsi que les données suivantes:
 
 - 1. n<sup>o</sup> … (identification unique du ou des jouets);
 - 2. les nom et adresse du fabricant ou de son mandataire;
@@ -825,25 +895,26 @@ La déclaration de conformité doit au moins comprendre les éléments indiqués
 [^22]: Introduit par le ch. I de l’O du DFI du 16 déc. 2016, en vigueur depuis le 1er mai 2017 (RO 2017 1525).
 [^23]: Introduit par le ch. I de l’O de l’OSAV du 12 mars 2018, en vigueur depuis le 1er mai 2018 (RO 2018 1575).
 [^24]: Introduit par le ch. I de l’O du DFI du 23 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3367).
-[^25]: Cf. note de bas de page concernant l’art. 13, al. 1, let. a.
-[^26]: RS 813.11
-[^27]: Cf. note de bas de page concernant l’art. 13, al. 1, let. a.
-[^28]: RS 817.023.41
-[^29]: R (CE) no 1935/2004 du Parlement européen et du Conseil du 27 octobre 2004 concernant les matériaux et objets destinés à entrer en contact avec des denrées alimentaires et abrogeant les directives 80/590/CEE et 89/109/CEE; version du JO L 338 du 13.11.2004, p. 4.
-[^30]: RS 817.023.31
-[^31]: Chemical Abstract Service (CAS)
-[^32]: RS 817.023.31
-[^33]: No CAS 117-81-7; European Inventory of Existing Commercial Chemical Substances (Einecs) no 204-211-0
-[^34]: No CAS 84-74-2; no Einecs 201-557-4
-[^35]: No CAS 84-69-5; no Einecs 201-553-2
-[^36]: No CAS 85-68-7; no Einecs 201-622-7
-[^37]: No CAS 28553-12-0 et 68515-48-0; no Einecs 249-079-5 et 271-090-9
-[^38]: No CAS 26761-40-0 et 68515-49-1; no Einecs 247-977-1 et 271-091-4
-[^39]: No CAS 117-84-0; no Einecs 204-214-7
-[^40]: RS 814.81
-[^41]: Les normes mentionnées peuvent être consultées gratuitement ou obtenues contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
-[^42]: RS 814.501
-[^43]: Le fabricant précise l’âge.
-[^44]: RS 813.11
-[^45]: Les normes peuvent être consultées gratuitement ou obtenues contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour, www.snv.ch.
-[^46]: Cf. note de bas de page concernant l’art. 11, al. 1 let. a.
+[^25]: Introduit par le ch. I de l’O de l’OSAV du 30 juin 2021, en vigueur depuis le 1er août 2021 (RO 2021 425).
+[^26]: Cf. note de bas de page concernant l’art. 13, al. 1, let. a.
+[^27]: RS 813.11
+[^28]: Cf. note de bas de page concernant l’art. 13, al. 1, let. a.
+[^29]: RS 817.023.41
+[^30]: R (CE) no 1935/2004 du Parlement européen et du Conseil du 27 octobre 2004 concernant les matériaux et objets destinés à entrer en contact avec des denrées alimentaires et abrogeant les directives 80/590/CEE et 89/109/CEE; version du JO L 338 du 13.11.2004, p. 4.
+[^31]: RS 817.023.31
+[^32]: Chemical Abstract Service (CAS)
+[^33]: RS 817.023.31
+[^34]: No CAS 117-81-7; European Inventory of Existing Commercial Chemical Substances (Einecs) no 204-211-0
+[^35]: No CAS 84-74-2; no Einecs 201-557-4
+[^36]: No CAS 84-69-5; no Einecs 201-553-2
+[^37]: No CAS 85-68-7; no Einecs 201-622-7
+[^38]: No CAS 28553-12-0 et 68515-48-0; no Einecs 249-079-5 et 271-090-9
+[^39]: No CAS 26761-40-0 et 68515-49-1; no Einecs 247-977-1 et 271-091-4
+[^40]: No CAS 117-84-0; no Einecs 204-214-7
+[^41]: RS 814.81
+[^42]: Les normes mentionnées peuvent être consultées gratuitement ou obtenues contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
+[^43]: [RO 1994 1947; 1995 4959 ch. II 2; 1996 2129; 2000 107, 934, 2894; 2001 3294 ch. II 7; 2005 601 annexe 7 ch. 3, 2885 annexe ch. 7; 2007 1469 annexe 4 ch. 44, 5651 ch. I et III; 2008 3153 art. 10 ch. 2, 5747 annexe ch. 22; 2010 5191 art. 20 ch. 4, 5395 annexe 2 ch. II 3; 2011 5227 ch. I 2.7; 2012 7065 ch. I 5, 7157; 2013 3041 ch. I 5, 3407 annexe 6 ch. 3. RO 2017 4261 art. 105 let. b]. Voir actuellement l’O du 26 avr. 2017 (RS 814.501).
+[^44]: Le fabricant précise l’âge.
+[^45]: RS 813.11
+[^46]: Les normes peuvent être consultées gratuitement ou obtenues contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour, www.snv.ch.
+[^47]: Cf. note de bas de page concernant l’art. 11, al. 1 let. a.
