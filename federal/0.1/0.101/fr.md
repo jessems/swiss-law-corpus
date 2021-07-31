@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1974/2151_2151_2151"
 title: "Convention du 4 novembre 1950 de sauvegarde des droits de l'homme et des libertés fondamentales (CEDH)"
 short: "CEDH"
 lang: "fr"
-version: "2012-02-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/2151_2151_2151/20120223/fr/xml/fedlex-data-admin-ch-eli-cc-1974-2151_2151_2151-20120223-fr-xml-1.xml"
+version: "2021-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/2151_2151_2151/20210801/fr/xml/fedlex-data-admin-ch-eli-cc-1974-2151_2151_2151-20210801-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,13 +14,13 @@ format: "akn"
 
 RO **1974** 2151; FF **1974** I 1020
 
-Texte original*[^1]*
+Texte original
 
-Convention <br>de sauvegarde des droits de l’homme <br>et des libertés fondamentales
+Convention <br>de sauvegarde des droits de l’homme <br>et des libertés fondamentales**[^1]**
 
 Conclue à Rome le 4 novembre 1950 <br>Approuvée par l’Assemblée fédérale le 3 octobre 1974[^2] <br>Instrument de ratification déposé par la Suisse le 28 novembre 1974 <br>Entrée en vigueur pour la Suisse le 28 novembre 1974
 
-(Etat le 23 février 2012)
+(Etat le 1<sup>er</sup> août 2021)
 
 Les Gouvernements signataires,<br>membres du Conseil de l’Europe,
 
@@ -32,7 +32,9 @@ considérant que le but du Conseil de l’Europe est de réaliser une union plus
 
 réaffirmant leur profond attachement à ces libertés fondamentales qui constituent les assises mêmes de la justice et de la paix dans le monde et dont le maintien repose essentiellement sur un régime politique véritablement démocratique, d’une part, et, d’autre part, sur une conception commune et un commun respect des Droits de l’homme dont ils se réclament,
 
-résolus, en tant que gouvernements d’Etats européens animés d’un même esprit et possédant un patrimoine commun d’idéal et de traditions politiques, de respect de la liberté et de prééminence du droit, à prendre les premières mesures propres à assurer la garantie collective de certains droits énoncés dans la Déclaration Universelle,
+résolus, en tant que gouvernements d’États européens animés d’un même esprit et possédant un patrimoine commun d’idéal et de traditions politiques, de respect de la liberté et de prééminence du droit, à prendre les premières mesures propres à assurer la garantie collective de certains droits énoncés dans la Déclaration Universelle,
+
+affirmant qu’il incombe au premier chef aux Hautes Parties contractantes, conformément au principe de subsidiarité, de garantir le respect des droits et libertés définis dans la présente Convention et ses protocoles, et que, ce faisant, elles jouissent d’une marge d’appréciation, sous le contrôle de la Cour européenne des Droits de l’Homme instituée par la présente Convention,[^3]
 
 sont convenus de ce qui suit:
 
@@ -77,7 +79,7 @@ N’est pas considéré comme «travail forcé ou obligatoire» au sens du prés
 
 <sup>1.</sup>
 
-Toute personne a droit à la liberté et à la sûreté. Nul ne peut être privé de sa liberté, sauf dans les cas suivants et selon les voies légales :
+Toute personne a droit à la liberté et à la sûreté. Nul ne peut être privé de sa liberté, sauf dans les cas suivants et selon les voies légales:
 
 - a) s’il est détenu régulièrement après condamnation par un tribunal compétent;
 - b) s’il a fait l’objet d’une arrestation ou d’une détention régulières pour insoumission à une ordonnance rendue, conformément à la loi, par un tribunal ou en vue de garantir l’exécution d’une obligation prescrite par la loi;
@@ -130,7 +132,7 @@ Tout accusé a droit notamment à:
 
 ###### Art. 10 Liberté d’expression
 
-<sup>1.</sup> Toute personne a droit à la liberté d’expression. Ce droit comprend la liberté d’opinion et la liberté de recevoir ou de communiquer des informations ou des idées sans qu’il puisse y avoir ingérence d’autorités publiques et sans considération de frontière. Le présent article n’empêche pas les Etats de soumettre les entreprises de radiodiffusion, de cinéma ou de télévision à un régime d’autorisations.
+<sup>1.</sup> Toute personne a droit à la liberté d’expression. Ce droit comprend la liberté d’opinion et la liberté de recevoir ou de communiquer des informations ou des idées sans qu’il puisse y avoir ingérence d’autorités publiques et sans considération de frontière. Le présent article n’empêche pas les États de soumettre les entreprises de radiodiffusion, de cinéma ou de télévision à un régime d’autorisations.
 
 <sup>2.</sup> L’exercice de ces libertés comportant des devoirs et des responsabilités peut être soumis à certaines formalités, conditions, restrictions ou sanctions prévues par la loi, qui constituent des mesures nécessaires, dans une société démocratique, à la sécurité nationale, à l’intégrité territoriale ou à la sûreté publique, à la défense de l’ordre et à la prévention du crime, à la protection de la santé ou de la morale, à la protection de la réputation ou des droits d’autrui, pour empêcher la divulgation d’informations confidentielles ou pour garantir l’autorité et l’impartialité du pouvoir judiciaire.
 
@@ -138,11 +140,11 @@ Tout accusé a droit notamment à:
 
 <sup>1.</sup> Toute personne a droit à la liberté de réunion pacifique et à la liberté d’association, y compris le droit de fonder avec d’autres des syndicats et de s’affilier à des syndicats pour la défense de ses intérêts.
 
-<sup>2.</sup> L’exercice de ces droits ne peut faire l’objet d’autres restrictions que celles qui, prévues par la loi, constituent des mesures nécessaires, dans une société démocratique, à la sécurité nationale, à la sûreté publique, à la défense de l’ordre et à la prévention du crime, à la protection de la santé ou de la morale, ou à la protection des droits et libertés d’autrui. Le présent article n’interdit pas que des restrictions légitimes soient imposées à l’exercice de ces droits par les membres des forces armées, de la police ou de l’administration de l’Etat.
+<sup>2.</sup> L’exercice de ces droits ne peut faire l’objet d’autres restrictions que celles qui, prévues par la loi, constituent des mesures nécessaires, dans une société démocratique, à la sécurité nationale, à la sûreté publique, à la défense de l’ordre et à la prévention du crime, à la protection de la santé ou de la morale, ou à la protection des droits et libertés d’autrui. Le présent article n’interdit pas que des restrictions légitimes soient imposées à l’exercice de ces droits par les membres des forces armées, de la police ou de l’administration de l’État.
 
 ###### Art. 12 Droit au mariage
 
-A partir de l’âge nubile, l’homme et la femme ont le droit de se marier et de fonder une famille selon les lois nationales régissant l’exercice de ce droit.
+À partir de l’âge nubile, l’homme et la femme ont le droit de se marier et de fonder une famille selon les lois nationales régissant l’exercice de ce droit.
 
 ###### Art. 13 Droit à un recours effectif
 
@@ -166,13 +168,13 @@ Aucune des dispositions des art. 10, 11 et 14 ne peut être considérée comme i
 
 ###### Art. 17 Interdiction de l’abus de droit
 
-Aucune des dispositions de la présente Convention ne peut être interprétée comme impliquant pour un Etat, un groupement ou un individu, un droit quelconque de se livrer à une activité ou d’accomplir un acte visant à la destruction des droits ou libertés reconnus dans la présente Convention ou à des limitations plus amples de ces droits et libertés que celles prévues à ladite Convention.
+Aucune des dispositions de la présente Convention ne peut être interprétée comme impliquant pour un État, un groupement ou un individu, un droit quelconque de se livrer à une activité ou d’accomplir un acte visant à la destruction des droits ou libertés reconnus dans la présente Convention ou à des limitations plus amples de ces droits et libertés que celles prévues à ladite Convention.
 
 ###### Art. 18 Limitation de l’usage des restrictions aux droits
 
 Les restrictions qui, aux termes de la présente Convention, sont apportées auxdits droits et libertés ne peuvent être appliquées que dans le but pour lequel elles ont été prévues.
 
-# Titre II[^3] Cour européenne des Droits de l’Homme
+# Titre II[^4] Cour européenne des Droits de l’Homme
 
 ###### Art. 19 Institution de la Cour
 
@@ -182,37 +184,37 @@ Afin d’assurer le respect des engagements résultant pour les Hautes Parties c
 
 La Cour se compose d’un nombre de juges égal à celui des Hautes Parties contractantes.
 
-###### Art. 21 Conditions d’exercice des fonctions
+###### Art. 21[^5] Conditions d’exercice des fonctions
 
 <sup>1.</sup> Les juges doivent jouir de la plus haute considération morale et réunir les conditions requises pour l’exercice de hautes fonctions judiciaires ou être des jurisconsultes possédant une compétence notoire.
 
-<sup>2.</sup> Les juges siègent à la Cour à titre individuel.
+<sup>2.</sup> Les candidats doivent être âgés de moins de 65 ans à la date à laquelle la liste de trois candidats est attendue par l’Assemblée parlementaire, en vertu de l’art. 22.
 
-<sup>3.</sup> Pendant la durée de leur mandat, les juges ne peuvent exercer aucune activité incompatible avec les exigences d’indépendance, d’impartialité ou de disponibilité requise par une activité exercée à plein temps; toute question soulevée en application de ce paragraphe est tranchée par la Cour.
+<sup>3.</sup> Les juges siègent à la Cour à titre individuel.
 
-###### Art. 22 Election des juges
+<sup>4.</sup> Pendant la durée de leur mandat, les juges ne peuvent exercer aucune activité incompatible avec les exigences d’indépendance, d’impartialité ou de disponibilité requise par une activité exercée à plein temps; toute question soulevée en application de ce paragraphe est tranchée par la Cour.
+
+###### Art. 22 Élection des juges
 
 <sup>1.</sup> Les juges sont élus par l’Assemblée parlementaire au titre de chaque Haute Partie contractante, à la majorité des voix exprimées, sur une liste de trois candidats présentés par la Haute Partie contractante.
 
-<sup>2.</sup> …[^4]
+<sup>2.</sup> …[^6]
 
-###### Art. 23[^5] Durée du mandat et révocation
+###### Art. 23[^7] Durée du mandat et révocation
 
 <sup>1.</sup> Les juges sont élus pour une durée de neuf ans. Ils ne sont pas rééligibles.
 
-<sup>2.</sup> Le mandat des juges s’achève dès qu’ils atteignent l’âge de 70 ans.
+<sup>2.</sup> Les juges restent en fonction jusqu’à leur remplacement. Ils continuent toutefois de connaître des affaires dont ils sont déjà saisis.
 
-<sup>3.</sup> Les juges restent en fonction jusqu’à leur remplacement. Ils continuent toutefois de connaître des affaires dont ils sont déjà saisis.
+<sup>3.</sup> Un juge ne peut être relevé de ses fonctions que si les autres juges décident, à la majorité des deux tiers, que ce juge a cessé de répondre aux conditions requises.
 
-<sup>4.</sup> Un juge ne peut être relevé de ses fonctions que si les autres juges décident, à la majorité des deux tiers, que ce juge a cessé de répondre aux conditions requises.
-
-###### Art. 24[^6] Greffe et rapporteurs
+###### Art. 24[^8] Greffe et rapporteurs
 
 <sup>1.</sup> La Cour dispose d’un greffe dont les tâches et l’organisation sont fixées par le règlement de la Cour.
 
 <sup>2.</sup> Lorsqu’elle siège en formation de juge unique, la Cour est assistée de rapporteurs qui exercent leurs fonctions sous l’autorité du président de la Cour. Ils font partie du greffe de la Cour.
 
-###### Art. 25[^7] Assemblée plénière[^8]
+###### Art. 25[^9] Assemblée plénière[^10]
 
 La Cour réunie en Assemblée plénière
 
@@ -221,13 +223,13 @@ La Cour réunie en Assemblée plénière
 - c) élit les présidents des Chambres de la Cour, qui sont rééligibles;
 - d) adopte le règlement de la Cour;
 - e) élit le greffier et un ou plusieurs greffiers adjoints;
-- f)[^9] fait toute demande au titre de l’art. 26, par. 2.
+- f)[^11] fait toute demande au titre de l’art. 26, par. 2.
 
-###### Art. 26[^10] Formations de juge unique, comités, Chambres et Grande Chambre
+###### Art. 26[^12] Formations de juge unique, comités, Chambres et Grande Chambre
 
 <sup>1.</sup> Pour l’examen des affaires portées devant elle, la Cour siège en formations de juge unique, en comités de trois juges, en Chambres de sept juges et en une Grande Chambre de dix-sept juges. Les Chambres de la Cour constituent les comités pour une période déterminée.
 
-<sup>2.</sup> A la demande de l’Assemblée plénière de la Cour, le Comité des Ministres peut, par une décision unanime et pour une période déterminée, réduire à cinq le nombre de juges des Chambres.
+<sup>2.</sup> À la demande de l’Assemblée plénière de la Cour, le Comité des Ministres peut, par une décision unanime et pour une période déterminée, réduire à cinq le nombre de juges des Chambres.
 
 <sup>3.</sup> Un juge siégeant en tant que juge unique n’examine aucune requête introduite contre la Haute Partie contractante au titre de laquelle ce juge a été élu.
 
@@ -235,7 +237,7 @@ La Cour réunie en Assemblée plénière
 
 <sup>5.</sup> Font aussi partie de la Grande Chambre, le président de la Cour, les vice-présidents, les présidents des Chambres et d’autres juges désignés conformément au règlement de la Cour. Quand l’affaire est déférée à la Grande Chambre en vertu de l’art. 43, aucun juge de la Chambre qui a rendu l’arrêt ne peut y siéger, à l’exception du président de la Chambre et du juge ayant siégé au titre de la Haute Partie contractante intéressée.
 
-###### Art. 27[^11] Compétence des juges uniques
+###### Art. 27[^13] Compétence des juges uniques
 
 <sup>1.</sup> Un juge unique peut déclarer une requête introduite en vertu de l’art. 34 irrecevable ou la rayer du rôle lorsqu’une telle décision peut être prise sans examen complémentaire.
 
@@ -243,13 +245,13 @@ La Cour réunie en Assemblée plénière
 
 <sup>3.</sup> Si le juge unique ne déclare pas une requête irrecevable ou ne la raye pas du rôle, ce juge la transmet à un comité ou à une Chambre pour examen complémentaire.
 
-###### Art. 28[^12] Compétences des comités
+###### Art. 28[^14] Compétences des comités
 
 <sup>1.</sup>
 
 Un comité saisi d’une requête individuelle introduite en vertu de l’art. 34 peut, par vote unanime:
 
-- a) la déclarer irrecevable ou la rayer du rôle lorsqu’une telle décision peut être prise sans examen complémentaire; ou
+- a) la déclarer irrecevable ou la rayer du rôle lorsqu’une telle décision peut être prise sans examen complémentaire, ou
 - b) la déclarer recevable et rendre conjointement un arrêt sur le fond lorsque la question relative à l’interprétation ou à l’application de la Convention ou de ses Protocoles qui est à l’origine de l’affaire fait l’objet d’une jurisprudence bien établie de la Cour.
 
 <sup>2.</sup> Les décisions et arrêts prévus au par. 1 sont définitifs.
@@ -258,27 +260,27 @@ Un comité saisi d’une requête individuelle introduite en vertu de l’art. 3
 
 ###### Art. 29 Décisions des Chambres sur la recevabilité et le fond
 
-<sup>1.</sup> Si aucune décision n’a été prise en vertu des art. 27 ou 28, ni aucun arrêt rendu en vertu de l’art. 28, une Chambre se prononce sur la recevabilité et le fond des requêtes individuelles introduites en vertu de l’art. 34. La décision sur la recevabilité peut être prise de façon séparée.[^13]
+<sup>1.</sup> Si aucune décision n’a été prise en vertu des art. 27 ou 28, ni aucun arrêt rendu en vertu de l’art. 28, une Chambre se prononce sur la recevabilité et le fond des requêtes individuelles introduites en vertu de l’art. 34. La décision sur la recevabilité peut être prise de façon séparée.[^15]
 
-<sup>2.</sup> Une Chambre se prononce sur la recevabilité et le fond des requêtes étatiques introduites en vertu de l’art. 33. Sauf décision contraire de la Cour dans des cas exceptionnels, la décision sur la recevabilité est prise séparément.[^14]
+<sup>2.</sup> Une Chambre se prononce sur la recevabilité et le fond des requêtes étatiques introduites en vertu de l’art. 33. Sauf décision contraire de la Cour dans des cas exceptionnels, la décision sur la recevabilité est prise séparément.[^16]
 
-<sup>3.</sup> …[^15]
+<sup>3.</sup> …[^17]
 
 ###### Art. 30 Dessaisissement en faveur de la Grande Chambre
 
-Si l’affaire pendante devant une Chambre soulève une question grave relative à l’interprétation de la Convention ou de ses protocoles, ou si la solution d’une question peut conduire à une contradiction avec un arrêt rendu antérieurement par la Cour, la Chambre peut, tant qu’elle n’a pas rendu son arrêt, se dessaisir au profit de la Grande Chambre, à moins que l’une des parties ne s’y oppose.
+Si l’affaire pendante devant une Chambre soulève une question grave relative à l’interprétation de la Convention ou de ses protocoles, ou si la solution d’une question peut conduire à une contradiction avec un arrêt rendu antérieurement par la Cour, la Chambre peut, tant qu’elle n’a pas rendu son arrêt, se dessaisir au profit de la Grande Chambre, ...[^18].
 
 ###### Art. 31 Attributions de la Grande Chambre
 
-La Grande Chambre
+La Grande Chambre:
 
 - a) se prononce sur les requêtes introduites en vertu de l’art. 33 ou de l’art. 34 lorsque l’affaire lui a été déférée par la Chambre en vertu de l’art. 30 ou lorsque l’affaire lui a été déférée en vertu de l’art. 43;
-- b)[^16] se prononce sur les questions dont la Cour est saisie par le Comité des Ministres en vertu de l’art. 46, par. 4; et
-- c)[^17] examine les demandes d’avis consultatifs introduites en vertu de l’article 47.
+- b)[^19] se prononce sur les questions dont la Cour est saisie par le Comité des Ministres en vertu de l’art. 46, par. 4, et
+- c)[^20] examine les demandes d’avis consultatifs introduites en vertu de l’article 47.
 
 ###### Art. 32 Compétence de la Cour
 
-<sup>1.</sup> La compétence de la Cour s’étend à toutes les questions concernant l’interprétation et l’application de la Convention et de ses protocoles qui lui seront soumises dans les conditions prévues par les art. 33, 34, 46 et 47.[^18]
+<sup>1.</sup> La compétence de la Cour s’étend à toutes les questions concernant l’interprétation et l’application de la Convention et de ses protocoles qui lui seront soumises dans les conditions prévues par les art. 33, 34, 46 et 47.[^21]
 
 <sup>2.</sup> En cas de contestation sur le point de savoir si la Cour est compétente, la Cour décide.
 
@@ -296,15 +298,15 @@ La Cour peut être saisie d’une requête par toute personne physique, toute or
 
 <sup>2.</sup> La Cour ne retient aucune requête individuelle introduite en application de l’art. 34, lorsque
 
-- a) elle est anonyme; ou
+- a) elle est anonyme, ou
 - b) elle est essentiellement la même qu’une requête précédemment examinée par la Cour ou déjà soumise à une autre instance internationale d’enquête ou de règlement, et si elle ne contient pas de faits nouveaux.
 
 <sup>3.</sup>
 
 La Cour déclare irrecevable toute requête individuelle introduite en application de l’art. 34 lorsqu’elle estime:
 
-- a) que la requête est incompatible avec les dispositions de la Convention ou de ses Protocoles, manifestement mal fondée ou abusive; ou
-- b) que le requérant n’a subi aucun préjudice important, sauf si le respect des droits de l’homme garantis par la Convention et ses Protocoles exige un examen de la requête au fond et à condition de ne rejeter pour ce motif aucune affaire qui n’a pas été dûment examinée par un tribunal interne.[^19]
+- a) que la requête est incompatible avec les dispositions de la Convention ou de ses Protocoles, manifestement mal fondée ou abusive;
+- b)[^22] que le requérant n’a subi aucun préjudice important, sauf si le respect des droits de l’homme garantis par la Convention et ses Protocoles exige un examen de la requête au fond ...[^23].
 
 <sup>4.</sup> La Cour rejette toute requête qu’elle considère comme irrecevable par application du présent article. Elle peut procéder ainsi à tout stade de la procédure.
 
@@ -314,27 +316,27 @@ La Cour déclare irrecevable toute requête individuelle introduite en applicati
 
 <sup>2.</sup> Dans l’intérêt d’une bonne administration de la justice, le président de la Cour peut inviter toute Haute Partie contractante qui n’est pas partie à l’instance ou toute personne intéressée autre que le requérant à présenter des observations écrites ou à prendre part aux audiences.
 
-<sup>3.</sup> Dans toute affaire devant une Chambre ou la Grande Chambre, le Commissaire aux Droits de l’Homme du Conseil de l’Europe peut présenter des observations écrites et prendre part aux audiences.[^20]
+<sup>3.</sup> Dans toute affaire devant une Chambre ou la Grande Chambre, le Commissaire aux Droits de l’Homme du Conseil de l’Europe peut présenter des observations écrites et prendre part aux audiences.[^24]
 
 ###### Art. 37 Radiation
 
-<sup>1.</sup> A tout moment de la procédure, la Cour peut décider de rayer une requête du rôle lorsque les circonstances permettent de conclure
+<sup>1.</sup> À tout moment de la procédure, la Cour peut décider de rayer une requête du rôle lorsque les circonstances permettent de conclure
 
-- a) que le requérant n’entend plus la maintenir; ou
-- b) que le litige a été résolu; ou
+- a) que le requérant n’entend plus la maintenir, ou
+- b) que le litige a été résolu, ou
 - c) que, pour tout autre motif dont la Cour constate l’existence, il ne se justifie plus de poursuivre l’examen de la requête.
 
 Toutefois, la Cour poursuit l’examen de la requête si le respect des droits de l’homme garantis par la Convention et ses protocoles l’exige.
 
 <sup>2.</sup> La Cour peut décider la réinscription au rôle d’une requête lorsqu’elle estime que les circonstances le justifient.
 
-###### Art. 38[^21] Examen contradictoire de l’affaire
+###### Art. 38[^25] Examen contradictoire de l’affaire
 
 La Cour examine l’affaire de façon contradictoire avec les représentants des parties et, s’il y a lieu, procède à une enquête pour la conduite efficace de laquelle les Hautes Parties contractantes intéressées fourniront toutes facilités nécessaires.
 
-###### Art. 39[^22] Règlements amiables
+###### Art. 39[^26] Règlements amiables
 
-<sup>1.</sup> A tout moment de la procédure, la Cour peut se mettre à la disposition des intéressés en vue de parvenir à un règlement amiable de l’affaire s’inspirant du respect des droits de l’homme tels que les reconnaissent la Convention et ses Protocoles.
+<sup>1.</sup> À tout moment de la procédure, la Cour peut se mettre à la disposition des intéressés en vue de parvenir à un règlement amiable de l’affaire s’inspirant du respect des droits de l’homme tels que les reconnaissent la Convention et ses Protocoles.
 
 <sup>2.</sup> La procédure décrite au par. 1 est confidentielle.
 
@@ -370,8 +372,8 @@ Les arrêts des Chambres deviennent définitifs conformément aux dispositions d
 
 <sup>2.</sup> L’arrêt d’une Chambre devient définitif
 
-- a) lorsque les parties déclarent qu’elles ne demanderont pas le renvoi de l’affaire devant la Grande Chambre; ou
-- b) trois mois après la date de l’arrêt, si le renvoi de l’affaire devant la Grande Chambre n’a pas été demandé; ou
+- a) lorsque les parties déclarent qu’elles ne demanderont pas le renvoi de l’affaire devant la Grande Chambre, ou
+- b) trois mois après la date de l’arrêt, si le renvoi de l’affaire devant la Grande Chambre n’a pas été demandé, ou
 - c) lorsque le collège de la Grande Chambre rejette la demande de renvoi formulée en application de l’art. 43.
 
 <sup>3.</sup> L’arrêt définitif est publié.
@@ -382,7 +384,7 @@ Les arrêts des Chambres deviennent définitifs conformément aux dispositions d
 
 <sup>2.</sup> Si l’arrêt n’exprime pas en tout ou en partie l’opinion unanime des juges, tout juge a le droit d’y joindre l’exposé de son opinion séparée.
 
-###### Art. 46[^23] Force obligatoire et exécution des arrêts
+###### Art. 46[^27] Force obligatoire et exécution des arrêts
 
 <sup>1.</sup> Les Hautes Parties contractantes s’engagent à se conformer aux arrêts définitifs de la Cour dans les litiges auxquels elles sont parties.
 
@@ -420,9 +422,9 @@ Les frais de fonctionnement de la Cour sont à la charge du Conseil de l’Europ
 
 ###### Art. 51 Privilèges et immunités des juges
 
-Les juges jouissent, pendant l’exercice de leurs fonctions, des privilèges et immunités prévus à l’art. 40 du Statut du Conseil de l’Europe[^24] et dans les accords conclus au titre de cet article.
+Les juges jouissent, pendant l’exercice de leurs fonctions, des privilèges et immunités prévus à l’art. 40 du Statut du Conseil de l’Europe[^28] et dans les accords conclus au titre de cet article.
 
-# Titre III[^25] Dispositions diverses
+# Titre III[^29] Dispositions diverses
 
 ###### Art. 52 Enquêtes du Secrétaire Général
 
@@ -434,7 +436,7 @@ Aucune des dispositions de la présente Convention ne sera interprétée comme l
 
 ###### Art. 54 Pouvoirs du Comité des Ministres
 
-Aucune disposition de la présente Convention ne porte atteinte aux pouvoirs conférés au Comité des Ministres par le Statut du Conseil de l’Europe[^26].
+Aucune disposition de la présente Convention ne porte atteinte aux pouvoirs conférés au Comité des Ministres par le Statut du Conseil de l’Europe[^30].
 
 ###### Art. 55 Renonciation à d’autres modes de règlement des différends
 
@@ -442,17 +444,17 @@ Les Hautes Parties contractantes renoncent réciproquement, sauf compromis spéc
 
 ###### Art. 56 Application territoriale
 
-<sup>1.</sup> Tout Etat peut, au moment de la ratification ou à tout autre moment par la suite, déclarer, par notification adressée au Secrétaire Général du Conseil de l’Europe, que la présente Convention s’appliquera, sous réserve du par. 4 du présent article, à tous les territoires ou à l’un quelconque des territoires dont il assure les relations internationales.
+<sup>1.</sup> Tout État peut, au moment de la ratification ou à tout autre moment par la suite, déclarer, par notification adressée au Secrétaire Général du Conseil de l’Europe, que la présente Convention s’appliquera, sous réserve du par. 4 du présent article, à tous les territoires ou à l’un quelconque des territoires dont il assure les relations internationales.
 
 <sup>2.</sup> La Convention s’appliquera au territoire ou aux territoires désignés dans la notification à partir du trentième jour qui suivra la date à laquelle le Secrétaire Général du Conseil de l’Europe aura reçu cette notification.
 
 <sup>3.</sup> Dans lesdits territoires les dispositions de la présente Convention seront appliquées en tenant compte des nécessités locales.
 
-<sup>4.</sup> Tout Etat qui a fait une déclaration conformément au premier paragraphe de cet article, peut, à tout moment par la suite, déclarer relativement à un ou plusieurs des territoires visés dans cette déclaration qu’il accepte la compétence de la Cour pour connaître des requêtes de personnes physiques, d’organisations non gouvernementales ou de groupes de particuliers, comme le prévoit l’art. 34 de la Convention.
+<sup>4.</sup> Tout État qui a fait une déclaration conformément au premier paragraphe de cet article, peut, à tout moment par la suite, déclarer relativement à un ou plusieurs des territoires visés dans cette déclaration qu’il accepte la compétence de la Cour pour connaître des requêtes de personnes physiques, d’organisations non gouvernementales ou de groupes de particuliers, comme le prévoit l’art. 34 de la Convention.
 
 ###### Art. 57 Réserves
 
-<sup>1.</sup> Tout Etat peut, au moment de la signature de la présente Convention ou du dépôt de son instrument de ratification, formuler une réserve au sujet d’une disposition particulière de la Convention, dans la mesure où une loi alors en vigueur sur son territoire n’est pas conforme à cette disposition. Les réserves de caractère général ne sont pas autorisées aux termes du présent article.
+<sup>1.</sup> Tout État peut, au moment de la signature de la présente Convention ou du dépôt de son instrument de ratification, formuler une réserve au sujet d’une disposition particulière de la Convention, dans la mesure où une loi alors en vigueur sur son territoire n’est pas conforme à cette disposition. Les réserves de caractère général ne sont pas autorisées aux termes du présent article.
 
 <sup>2.</sup> Toute réserve émise conformément au présent article comporte un bref exposé de la loi en cause.
 
@@ -470,13 +472,13 @@ Les Hautes Parties contractantes renoncent réciproquement, sauf compromis spéc
 
 <sup>1.</sup> La présente Convention est ouverte à la signature des membres du Conseil de l’Europe. Elle sera ratifiée. Les ratifications seront déposées près le Secrétaire Général du Conseil de l’Europe.
 
-<sup>2.</sup> L’Union européenne peut adhérer à la présente Convention.[^27]
+<sup>2.</sup> L’Union européenne peut adhérer à la présente Convention.[^31]
 
-3.[^28] La présente Convention entrera en vigueur après le dépôt de dix instruments de ratification.
+3.[^32] La présente Convention entrera en vigueur après le dépôt de dix instruments de ratification.
 
-4.[^29] Pour tout signataire qui la ratifiera ultérieurement, la Convention entrera en vigueur dès le dépôt de l’instrument de ratification.
+4.[^33] Pour tout signataire qui la ratifiera ultérieurement, la Convention entrera en vigueur dès le dépôt de l’instrument de ratification.
 
-5.[^30] Le Secrétaire Général du Conseil de l’Europe notifiera à tous les membres du Conseil de l’Europe l’entrée en vigueur de la Convention, les noms des Hautes Parties contractantes qui l’auront ratifiée, ainsi que le dépôt de tout instrument de ratification intervenu ultérieurement.
+5.[^34] Le Secrétaire Général du Conseil de l’Europe notifiera à tous les membres du Conseil de l’Europe l’entrée en vigueur de la Convention, les noms des Hautes Parties contractantes qui l’auront ratifiée, ainsi que le dépôt de tout instrument de ratification intervenu ultérieurement.
 
 Fait à Rome, le 4 novembre 1950, en français et en anglais, les deux textes faisant également foi, en un seul exemplaire qui sera déposé dans les archives du Conseil de l’Europe. Le Secrétaire Général du Conseil de l’Europe en communiquera des copies certifiées conformes à tous les signataires.
 
@@ -484,7 +486,7 @@ Fait à Rome, le 4 novembre 1950, en français et en anglais, les deux textes fa
 
 Champ d’application le 23 février 2012
 
-| Etats parties | Ratification |  | Entrée en vigueur |  |
+| États parties | Ratification |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Albanie | 2 octobre | 1996 | 2 octobre | 1996 |
 | Allemagne | 5 décembre | 1952 | 3 septembre | 1953 |
@@ -518,7 +520,7 @@ Champ d’application le 23 février 2012
 | Monaco* | 30 novembre | 2005 | 30 novembre | 2005 |
 | Monténégro<sup>a</sup> | 3 mars | 2004 | 6 juin | 2006 |
 | Norvège | 15 janvier | 1952 | 3 septembre | 1953 |
-| Pays-Bas |  |  |  |  |
+| Pays-Bas | 31 août | 1954 | 31 août | 1954 |
 | [tab]Curaçao<sup>b</sup> | 1<sup>er</sup> décembre | 1955 | 31 décembre | 1955 |
 | [tab]Partie caraïbe (Bonaire, <br>Sint Eustatius et Saba)<sup>b</sup> | 1<sup>er</sup> décembre | 1955 | 31 décembre | 1955 |
 | [tab]Sint Maarten<sup>b</sup> | 1<sup>er</sup> décembre | 1955 | 31 décembre | 1955 |
@@ -529,14 +531,14 @@ Champ d’application le 23 février 2012
 | [tab]Akrotiri et Dhekelia<sup>*</sup> <sup>c</sup> | 1<sup>er</sup> avril | 2004 | 1<sup>er</sup> mai | 2004 |
 | [tab]Anguilla<sup>d</sup> | 23 octobre | 1953 | 23 novembre | 1953 |
 | [tab]Bermudes <sup>d</sup> | 23 octobre | 1953 | 23 novembre | 1953 |
-| [tab]Géorgie du Sud et Iles Sandwich du Sud <sup>e</sup> | 23 octobre | 1953 | 23 novembre | 1953 |
+| [tab]Géorgie du Sud et Îles Sandwich du Sud <sup>e</sup> | 23 octobre | 1953 | 23 novembre | 1953 |
 | [tab]Gibraltar <sup>e</sup> | 23 octobre | 1953 | 23 novembre | 1953 |
 | [tab]Guernesey<sup>f</sup> | 23 octobre | 1953 | 23 novembre | 1953 |
-| [tab]Ile de Man<sup>g</sup> | 23 octobre | 1953 | 23 novembre | 1953 |
-| [tab]Iles Cayman<sup>f</sup> | 23 octobre | 1953 | 23 novembre | 1953 |
-| [tab]Iles Falkland<sup>e</sup> | 23 octobre | 1953 | 23 novembre | 1953 |
-| [tab]Iles Turques et Caïques<sup>h</sup> | 23 octobre | 1953 | 23 novembre | 1953 |
-| [tab]Iles Vierges britanniques<sup>i</sup> | 23 octobre | 1953 | 23 novembre | 1953 |
+| [tab]Île de Man<sup>g</sup> | 23 octobre | 1953 | 23 novembre | 1953 |
+| [tab]Îles Cayman<sup>f</sup> | 23 octobre | 1953 | 23 novembre | 1953 |
+| [tab]Îles Falkland<sup>e</sup> | 23 octobre | 1953 | 23 novembre | 1953 |
+| [tab]Îles Turques et Caïques<sup>h</sup> | 23 octobre | 1953 | 23 novembre | 1953 |
+| [tab]Îles Vierges britanniques<sup>i</sup> | 23 octobre | 1953 | 23 novembre | 1953 |
 | [tab]Jersey<sup>j</sup> | 23 octobre | 1953 | 23 novembre | 1953 |
 | [tab]Montserrat<sup>d</sup> | 23 octobre | 1953 | 23 novembre | 1953 |
 | [tab]Sainte-Hélène et dépendances (Ascension et Tristan da <br>Cunha)<sup>d</sup> | 23 octobre | 1953 | 23 novembre | 1953 |
@@ -550,46 +552,39 @@ Champ d’application le 23 février 2012
 | Suisse | 28 novembre | 1974 | 28 novembre | 1974 |
 | Turquie | 18 mai | 1954 | 18 mai | 1954 |
 | Ukraine* | 11 septembre | 1997 | 11 septembre | 1997 |
-| * | Réserves et déclarations. |  |  |  |
-|  | Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet du Conseil de l’Europe: http://conventions.coe.int/Treaty/FR/v3DefaultFRE.asp ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |
-| <sup>a</sup> | Le 9 mai 2007 lors de sa 994<sup>e</sup> bis session le Comité des ministres du Conseil de l’Europe a décidé de considérer Monténegro comme Etat partie à cette Convention à partir du 6 juin 2006. Les signature et ratification sont celles de la «Serbie et Monténegro». |  |  |  |
-| <sup>b</sup> | Renouvellement de la déclaration d’application au titre de l’art. 56. |  |  |  |
-| <sup>c</sup> | Déclaration permanente d’acceptation de la compétence de la Cour selon les art. 34 et 56 <br>al. 4 à partir du 1<sup>er</sup> mai 2004. |  |  |  |
-| <sup>d</sup> | Déclaration permanente d’acceptation de la compétence de la Cour selon les art. 34 et 56 <br>al. 4 à partir du 22 nov. 2010. |  |  |  |
-| e | Déclaration permanente d’acceptation de la compétence de la Cour selon les art. 34 et 56 <br>al. 4 à partir du 14 janv. 2006. |  |  |  |
-| <sup>f</sup> | Déclaration permanente d’acceptation de la compétence de la Cour selon les art. 34 et 56 <br>al. 4 à partir du 23 fév. 2006. |  |  |  |
-| <sup>g</sup> | Déclaration permanente d’acceptation de la compétence de la Cour selon les art. 34 et 56 <br>al. 4 à partir du 1<sup>er</sup> juin 2003. |  |  |  |
-| <sup>h</sup> | Déclaration permanente d’acceptation de la compétence de la Cour selon les art. 34 et 56 <br>al. 4 à partir du 14 oct. 2009. |  |  |  |
-| <sup>i</sup> | Déclaration permanente d’acceptation de la compétence de la Cour selon les art. 34 et 56 <br>al. 4 à partir du 25 sept. 2009. |  |  |  |
-| <sup>j</sup> | Déclaration permanente d’acceptation de la compétence de la Cour selon les art. 34 et 56 <br>al. 4 à partir du 14 janv. 2001. |  |  |  |
+| * Réserves et déclarations.<br>Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet du Conseil de l’Europe: www.coe.int > Explorer > Bureau des Traités > Liste complète, ou obtenus auprès la Direction du droit international public (DDIP), Section des traités internationaux, <br>3003 Berne.<sup>a</sup> Le 9 mai 2007 lors de sa 994<sup>e</sup> bis session le Comité des ministres du Conseil de l’Europe a décidé de considérer Monténegro comme État partie à cette Convention à partir du 6 juin 2006. Les signature et ratification sont celles de la «Serbie et Monténegro».<sup>b</sup> Renouvellement de la déclaration d’application au titre de l’art. 56.c Déclaration permanente d’acceptation de la compétence de la Cour selon les art. 34 et 56 <br>al. 4 à partir du 1<sup>er</sup> mai 2004.d Déclaration permanente d’acceptation de la compétence de la Cour selon les art. 34 et 56 <br>al. 4 à partir du 22 nov. 2010.e Déclaration permanente d’acceptation de la compétence de la Cour selon les art. 34 et 56 <br>al. 4 à partir du 14 janv. 2006.f Déclaration permanente d’acceptation de la compétence de la Cour selon les art. 34 et 56 <br>al. 4 à partir du 23 fév. 2006.g Déclaration permanente d’acceptation de la compétence de la Cour selon les art. 34 et 56 <br>al. 4 à partir du 1<sup>er</sup> juin 2003.h Déclaration permanente d’acceptation de la compétence de la Cour selon les art. 34 et 56 <br>al. 4 à partir du 14 oct. 2009.i Déclaration permanente d’acceptation de la compétence de la Cour selon les art. 34 et 56 <br>al. 4 à partir du 25 sept. 2009.<sup>j</sup> Déclaration permanente d’acceptation de la compétence de la Cour selon les art. 34 et 56 <br>al. 4 à partir du 14 janv. 2001. |  |  |  |  |
 
-[^1]: Le texte original anglais de la Convention peut être obtenu auprès de l’OFCL, Vente des publications fédérales, 3003 Berne (RO 1975 614).
+[^1]: Les Am. du 13 mai 2004 (RS 0.101.094; RO 2009 3067) et du 24 juin 2013 (RS 0.101.95; RO 2021 461) ont été insérés dans le Prot. Ces Am. ne régissent que les rapports entre les États les ayant ratifiés. Voir par conséquent leurs champs d’application dans les textes RS cités entre parenthèse.
 [^2]: Art. 1 al. 1 let. a de l’AF du 3 oct. 1974 (RO 1974 2148)
-[^3]: Nouvelle teneur selon l’art. 1 du prot. no 11 du 11 mai 1994, approuvé par l’Ass. féd. le 12 juin 1995 et en vigueur depuis le 1er nov. 1998 (RO 1998 2993 2992; FF 1995 I 987).
-[^4]: Abrogé par l’art. 1 du prot. no 14 du 13 mai 2004, approuvé par l’Ass. féd. le 16 déc. 2005, et avec effet au 1er juin 2010 (RO 2009 3067 3065, 2010 1241; FF 2005 1989).
-[^5]: Nouvelle teneur selon l’art. 2 du prot. no 14 du 13 mai 2004, approuvé par l’Ass. féd. le 16 déc. 2005, et en vigueur depuis le 1er juin 2010 (RO 2009 3067 3065, 2010 1241; FF 2005 1989).
-[^6]: Anciennement art. 25. Nouvelle teneur selon l’art. 4 du prot. no 14 du 13 mai 2004, approuvé par l’Ass. féd. le 16 déc. 2005, et en vigueur depuis le 1er juin 2010 (RO 2009 3067 3065, 2010 1241; FF 2005 1989).
-[^7]: Anciennement art. 26.
-[^8]: Nouvelle teneur selon l’art. 5 du prot. no 14 du 13 mai 2004, approuvé par l’Ass. féd. le 16 déc. 2005, et en vigueur depuis le 1er juin 2010 (RO 2009 3067 3065, 2010 1241; FF 2005 1989).
-[^9]: Introduite par l’art. 5 ch. 3 du prot. no 14 du 13 mai 2004, approuvé par l’Ass. féd. le 16 déc. 2005, et en vigueur depuis le 1er juin 2010 (RO 2009 3067 3065, 2010 1241; FF 2005 1989).
-[^10]: Anciennement art. 27. Nouvelle teneur selon l’art. 6 du prot. no 14 du 13 mai 2004, approuvé par l’Ass. féd. le 16 déc. 2005, et en vigueur depuis le 1er juin 2010 (RO 2009 3067 3065, 2010 1241; FF 2005 1989).
-[^11]: Introduit par l’art. 7 du prot. no 14 du 13 mai 2004, approuvé par l’Ass. féd. le 16 déc. 2005, et en vigueur depuis le 1er juin 2010 (RO 2009 3067 3065, 2010 1241; FF 2005 1989).
-[^12]: Nouvelle teneur selon l’art. 8 du prot. no 14 du 13 mai 2004, approuvé par l’Ass. féd. le 16 déc. 2005, et en vigueur depuis le 1er juin 2010 (RO 2009 3067 3065, 2010 1241; FF 2005 1989).
-[^13]: Nouvelle teneur selon l’art. 9 ch. 1 du prot. no 14 du 13 mai 2004, approuvé par l’Ass. féd. le 16 déc. 2005, et en vigueur depuis le 1er juin 2010 (RO 2009 3065 3067, 2010 1241; FF 2005 1989).
-[^14]: Phrase introduite par l’art. 9 ch. 2 du prot. no 14 du 13 mai 2004, approuvé par l’Ass. féd. le 16 déc. 2005, et en vigueur depuis le 1er juin 2010 (RO 2009 3067 3065, 2010 1241; FF 2005 1989).
-[^15]: Abrogé par l’art. 9 ch. 3 du prot. no 14 du 13 mai 2004, approuvé par l’Ass. féd. le 16 déc. 2005, et avec effet au 1er juin 2010 (RO 2009 3067 3065, 2010 1241; FF 2005 1989).
-[^16]: Introduite par par l’art. 10 du prot. no 14 du 13 mai 2004, approuvé par l’Ass. féd. le 16 déc. 2005, et en vigueur depuis le 1er juin 2010 (RO 2009 3067 3065, 2010 1241; FF 2005 1989).
-[^17]: Anciennement let. b.
-[^18]: Mise à jour selon l’art. 11 du prot. no 14 du 13 mai 2004, approuvé par l’Ass. féd. le 16 déc. 2005, et en vigueur depuis le 1er juin 2010 (RO 2009 3067 3065, 2010 1241; FF 2005 1989).
-[^19]: Nouvelle teneur selon l’art. 12 du prot. no 14 du 13 mai 2004, approuvé par l’Ass. féd. le 16 déc. 2005, et en vigueur depuis le 1er juin 2010 (RO 2009 3067 3065, 2010 1241; FF 2005 1989).
-[^20]: Introduit par l’art. 13 du prot. no 14 du 13 mai 2004, approuvé par l’Ass. féd. le 16 déc. 2005, et en vigueur depuis le 1er juin 2010 (RO 2009 3067 3065, 2010 1241; FF 2005 1989).
-[^21]: Nouvelle teneur selon l’art. 14 du prot. no 14 du 13 mai 2004, approuvé par l’Ass. féd. le 16 déc. 2005, et en vigueur depuis le 1er juin 2010 (RO 2009 3067 3065, 2010 1241; FF 2005 1989).
-[^22]: Nouvelle teneur selon l’art. 15 du prot. no 14 du 13 mai 2004, approuvé par l’Ass. féd. le 16 déc. 2005, et en vigueur depuis le 1er juin 2010 (RO 2009 3067 3065, 2010 1241; FF 2005 1989).
-[^23]: Nouvelle teneur selon l’art. 16 du prot. no 14 du 13 mai 2004, approuvé par l’Ass. féd. le 16 déc. 2005, et en vigueur depuis le 1er juin 2010 (RO 2009 3067 3065, 2010 1241; FF 2005 1989).
-[^24]: RS 0.192.030
-[^25]: Anciennement tit. V. Mise à jour selon l’art. 2 du prot. no 11 du 11 mai 1994, approuvé par l’Ass. féd. le 12 juin 1995 et en vigueur depuis le 1er nov. 1998 (RO 1998 2993 2992; FF 1995 I 987).
-[^26]: RS 0.192.030
-[^27]: Introduit par l’art. 17 du prot. no 14 du 13 mai 2004, approuvé par l’Ass. féd. le 16 déc. 2005, et en vigueur depuis le 1er juin 2010 (RO 2009 3067 3065, 2010 1241; FF 2005 1989).
-[^28]: Anciennement par. 2.
-[^29]: Anciennement par. 3.
-[^30]: Anciennement par. 4.
+[^3]: Considérant introduit par l’art. 1 du prot. no 15 du 24 juin 2013, approuvé par l’Ass. féd. le 18 mars 2016 et en vigueur pour la Suisse depuis le 1er août 2021 (RO 2021 461; FF 2015 2137).
+[^4]: Nouvelle teneur selon l’art. 1 du prot. no 11 du 11 mai 1994, approuvé par l’Ass. féd. le 12 juin 1995 et en vigueur depuis le 1er nov. 1998 (RO 1998 2993 2992; FF 1995 I 987).
+[^5]: Mise à jour par l’art. 2 par. 1 et 2 du prot. no 15 du 24 juin 2013, approuvé par l’Ass. féd. le 18 mars 2016 et en vigueur pour la Suisse depuis le 1er août 2021 (RO 2021 461; FF 2015 2137).
+[^6]: Abrogé par l’art. 1 par. 1 et 2 du prot. no 14 du 13 mai 2004, approuvé par l’Ass. féd. le 16 déc. 2005, et avec effet au 1er juin 2010 (RO 2009 3067 3065, 2010 1241; FF 2005 1989).
+[^7]: Nouvelle teneur selon l’art. 2 du prot. no 14 du 13 mai 2004, approuvé par l’Ass. féd. le 16 déc. 2005 (RO 2009 3067 3065; FF 2005 1989). Mise à jour par l’art. 2 par. 3 du prot. no 15 du 24 juin 2013, approuvé par l’Ass. féd. le 18 mars 2016 et en vigueur pour la Suisse depuis le 1er août 2021 (RO 2021 461; FF 2015 2137).
+[^8]: Anciennement art. 25. Nouvelle teneur selon l’art. 4 du prot. no 14 du 13 mai 2004, approuvé par l’Ass. féd. le 16 déc. 2005, et en vigueur depuis le 1er juin 2010 (RO 2009 3067 3065, 2010 1241; FF 2005 1989).
+[^9]: Anciennement art. 26.
+[^10]: Nouvelle teneur selon l’art. 5 du prot. no 14 du 13 mai 2004, approuvé par l’Ass. féd. le 16 déc. 2005, et en vigueur depuis le 1er juin 2010 (RO 2009 3067 3065, 2010 1241; FF 2005 1989).
+[^11]: Introduite par l’art. 5 ch. 3 du prot. no 14 du 13 mai 2004, approuvé par l’Ass. féd. le 16 déc. 2005, et en vigueur depuis le 1er juin 2010 (RO 2009 3067 3065, 2010 1241; FF 2005 1989).
+[^12]: Anciennement art. 27. Nouvelle teneur selon l’art. 6 du prot. no 14 du 13 mai 2004, approuvé par l’Ass. féd. le 16 déc. 2005, et en vigueur depuis le 1er juin 2010 (RO 2009 3067 3065, 2010 1241; FF 2005 1989).
+[^13]: Introduit par l’art. 7 du prot. no 14 du 13 mai 2004, approuvé par l’Ass. féd. le 16 déc. 2005, et en vigueur depuis le 1er juin 2010 (RO 2009 3067 3065, 2010 1241; FF 2005 1989).
+[^14]: Nouvelle teneur selon l’art. 8 du prot. no 14 du 13 mai 2004, approuvé par l’Ass. féd. le 16 déc. 2005, et en vigueur depuis le 1er juin 2010 (RO 2009 3067 3065, 2010 1241; FF 2005 1989).
+[^15]: Nouvelle teneur selon l’art. 9 ch. 1 du prot. no 14 du 13 mai 2004, approuvé par l’Ass. féd. le 16 déc. 2005, et en vigueur depuis le 1er juin 2010 (RO 2009 3065 3067, 2010 1241; FF 2005 1989).
+[^16]: Phrase introduite par l’art. 9 ch. 2 du prot. no 14 du 13 mai 2004, approuvé par l’Ass. féd. le 16 déc. 2005, et en vigueur depuis le 1er juin 2010 (RO 2009 3067 3065, 2010 1241; FF 2005 1989).
+[^17]: Abrogé par l’art. 9 ch. 3 du prot. no 14 du 13 mai 2004, approuvé par l’Ass. féd. le 16 déc. 2005, et avec effet au 1er juin 2010 (RO 2009 3067 3065, 2010 1241; FF 2005 1989).
+[^18]: Partie de la phrase abrogée par l’art. 3 du prot. no 15 du 24 juin 2013, approuvé par l’Ass. féd. le 18 mars 2016 et avec effet pour la Suisse au 1er août 2021 (RO 2021 461; FF 2015 2137).
+[^19]: Introduite par par l’art. 10 du prot. no 14 du 13 mai 2004, approuvé par l’Ass. féd. le 16 déc. 2005, et en vigueur depuis le 1er juin 2010 (RO 2009 3067 3065, 2010 1241; FF 2005 1989).
+[^20]: Anciennement let. b.
+[^21]: Mise à jour selon l’art. 11 du prot. no 14 du 13 mai 2004, approuvé par l’Ass. féd. le 16 déc. 2005, et en vigueur depuis le 1er juin 2010 (RO 2009 3067 3065, 2010 1241; FF 2005 1989).
+[^22]: Nouvelle teneur selon l’art. 12 du prot. no 14 du 13 mai 2004, approuvé par l’Ass. féd. le 16 déc. 2005, et en vigueur depuis le 1er juin 2010 (RO 2009 3067 3065, 2010 1241; FF 2005 1989).
+[^23]: Partie de la phrase abrogée par l’art. 5 du prot. no 15 du 24 juin 2013, approuvé par l’Ass. féd. le 18 mars 2016 et avec effet pour la Suisse au 1er août 2021 (RO 2021 461; FF 2015 2137).
+[^24]: Introduit par l’art. 13 du prot. no 14 du 13 mai 2004, approuvé par l’Ass. féd. le 16 déc. 2005, et en vigueur depuis le 1er juin 2010 (RO 2009 3067 3065, 2010 1241; FF 2005 1989).
+[^25]: Nouvelle teneur selon l’art. 14 du prot. no 14 du 13 mai 2004, approuvé par l’Ass. féd. le 16 déc. 2005, et en vigueur depuis le 1er juin 2010 (RO 2009 3067 3065, 2010 1241; FF 2005 1989).
+[^26]: Nouvelle teneur selon l’art. 15 du prot. no 14 du 13 mai 2004, approuvé par l’Ass. féd. le 16 déc. 2005, et en vigueur depuis le 1er juin 2010 (RO 2009 3067 3065, 2010 1241; FF 2005 1989).
+[^27]: Nouvelle teneur selon l’art. 16 du prot. no 14 du 13 mai 2004, approuvé par l’Ass. féd. le 16 déc. 2005, et en vigueur depuis le 1er juin 2010 (RO 2009 3067 3065, 2010 1241; FF 2005 1989).
+[^28]: RS 0.192.030
+[^29]: Anciennement tit. V. Mise à jour selon l’art. 2 du prot. no 11 du 11 mai 1994, approuvé par l’Ass. féd. le 12 juin 1995 et en vigueur depuis le 1er nov. 1998 (RO 1998 2993 2992; FF 1995 I 987).
+[^30]: RS 0.192.030
+[^31]: Introduit par l’art. 17 du prot. no 14 du 13 mai 2004, approuvé par l’Ass. féd. le 16 déc. 2005, et en vigueur depuis le 1er juin 2010 (RO 2009 3067 3065, 2010 1241; FF 2005 1989).
+[^32]: Anciennement par. 2.
+[^33]: Anciennement par. 3.
+[^34]: Anciennement par. 4.

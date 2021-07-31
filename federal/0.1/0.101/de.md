@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1974/2151_2151_2151"
 title: "Konvention vom 4. November 1950 zum Schutze der Menschenrechte und Grundfreiheiten (EMRK)"
 short: "EMRK"
 lang: "de"
-version: "2012-02-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/2151_2151_2151/20120223/de/xml/fedlex-data-admin-ch-eli-cc-1974-2151_2151_2151-20120223-de-xml-1.xml"
+version: "2021-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/2151_2151_2151/20210801/de/xml/fedlex-data-admin-ch-eli-cc-1974-2151_2151_2151-20210801-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,17 +16,17 @@ AS **1974** 2151; BBl **1974** I 1035
 
 Übersetzung aus dem englischen und französischen Originaltext*[^1]*
 
-Konvention <br>zum Schutze der Menschenrechte<br>und Grundfreiheiten
+Konvention <br>zum Schutze der Menschenrechte <br>und Grundfreiheiten**[^2]**
 
 Abgeschlossen in Rom am 4. November 1950
 
-Von der Bundesversammlung genehmigt am 3. Oktober 1974[^2]
+Von der Bundesversammlung genehmigt am 3. Oktober 1974[^3]
 
 Schweizerische Ratifikationsurkunde hinterlegt am 28. November 1974
 
 In Kraft getreten für die Schweiz am 28. November 1974
 
-(Stand am 23. Februar 2012)
+(Stand am 1. August 2021)
 
 Die Unterzeichnerregierungen, Mitglieder des Europarats –
 
@@ -38,7 +38,9 @@ in der Erwägung, dass es das Ziel des Europarats ist, eine engere Verbindung zw
 
 in Bekräftigung ihres tiefen Glaubens an diese Grundfreiheiten, welche die Grundlage von Gerechtigkeit und Frieden in der Welt bilden und die am besten durch eine wahrhaft demokratische politische Ordnung sowie durch ein gemeinsames Verständnis und eine gemeinsame Achtung der diesen Grundfreiheiten zugrunde liegenden Menschenrechte gesichert werden;
 
-entschlossen, als Regierungen europäischer Staaten, die vom gleichen Geist beseelt sind und ein gemeinsames Erbe an politischen Überlieferungen, Idealen, Achtung der Freiheit und Rechtsstaatlichkeit besitzen, die ersten Schritte auf dem Weg zu einer kollektiven Garantie bestimmter in der Allgemeinen Erklärung aufgeführter Rechte zu unternehmen –
+entschlossen, als Regierungen europäischer Staaten, die vom gleichen Geist beseelt sind und ein gemeinsames Erbe an politischen Überlieferungen, Idealen, Achtung der Freiheit und Rechtsstaatlichkeit besitzen, die ersten Schritte auf dem Weg zu einer kollektiven Garantie bestimmter in der Allgemeinen Erklärung aufgeführter Rechte zu unternehmen;
+
+in Bekräftigung dessen, dass es nach dem Grundsatz der Subsidiarität in erster Linie Aufgabe der Hohen Vertragsparteien ist, die Achtung der in dieser Konvention und den Protokollen dazu bestimmten Rechte und Freiheiten zu gewährleisten, und dass sie dabei über einen Ermessensspielraum verfügen, welcher der Kontrolle des durch diese Konvention errichteten Europäischen Gerichtshofs für Menschenrechte untersteht[^4] –
 
 haben folgendes vereinbart:
 
@@ -88,7 +90,7 @@ Jede Person hat das Recht auf Freiheit und Sicherheit. Die Freiheit darf nur in 
 - e) rechtmässiger Freiheitsentzug mit dem Ziel, eine Verbreitung ansteckender Krankheiten zu verhindern, sowie bei psychisch Kranken, Alkohol- oder Rauschgiftsüchtigen und Landstreichern;
 - f) rechtmässige Festnahme oder rechtmässiger Freiheitsentzug zur Verhinderung der unerlaubten Einreise sowie bei Personen, gegen die ein Ausweisungs- oder Auslieferungsverfahren im Gange ist.
 
-<sup>(2)</sup> Jeder festgenommenen Person muss in möglichst kurzer Frist[^3] in einer ihr verständlichen Sprache mitgeteilt werden, welches die Gründe für ihre Festnahme sind und welche Beschuldigungen gegen sie erhoben werden.
+<sup>(2)</sup> Jeder festgenommenen Person muss in möglichst kurzer Frist[^5] in einer ihr verständlichen Sprache mitgeteilt werden, welches die Gründe für ihre Festnahme sind und welche Beschuldigungen gegen sie erhoben werden.
 
 <sup>(3)</sup> Jede Person, die nach Absatz 1 Buchstabe c von Festnahme oder Freiheitsentzug betroffen ist, muss unverzüglich einem Richter oder einer anderen gesetzlich zur Wahrnehmung richterlicher Aufgaben ermächtigten Person vorgeführt werden; sie hat Anspruch auf ein Urteil innerhalb angemessener Frist oder auf Entlassung während des Verfahrens. Die Entlassung kann von der Leistung einer Sicherheit für das Erscheinen vor Gericht abhängig gemacht werden.
 
@@ -174,7 +176,7 @@ Diese Konvention ist nicht so auszulegen, als begründe sie für einen Staat, ei
 
 Die nach dieser Konvention zulässigen Einschränkungen der genannten Rechte und Freiheiten dürfen nur zu den vorgesehenen Zwecken erfolgen.
 
-# Abschnitt II:[^4] Europäischer Gerichtshof für Menschenrechte
+# Abschnitt II:[^6] Europäischer Gerichtshof für Menschenrechte
 
 ###### Art. 19 Errichtung des Gerichtshofs
 
@@ -184,37 +186,37 @@ Um die Einhaltung der Verpflichtungen sicherzustellen, welche die Hohen Vertrags
 
 Die Zahl der Richter des Gerichtshofs entspricht derjenigen der Hohen Vertragsparteien.
 
-###### Art. 21 Voraussetzungen für das Amt
+###### Art. 21[^7] Voraussetzungen für das Amt
 
 <sup>(1)</sup> Die Richter müssen hohes sittliches Ansehen geniessen und entweder die für die Ausübung hoher richterlicher Ämter erforderlichen Voraussetzungen erfüllen oder Rechtsgelehrte von anerkanntem Ruf sein.
 
-<sup>(2)</sup> Die Richter gehören dem Gerichtshof in ihrer persönlichen Eigenschaft an.
+<sup>(2)</sup> Die Kandidaten dürfen zu dem Zeitpunkt, zu dem die Liste von drei Kandidaten nach Artikel 22 bei der Parlamentarischen Versammlung eingehen soll, das 65. Lebensjahr nicht vollendet haben.
 
-<sup>(3)</sup> Während ihrer Amtszeit dürfen die Richter keine Tätigkeit ausüben, die mit ihrer Unabhängigkeit, ihrer Unparteilichkeit oder mit den Erfordernissen der Vollzeitbeschäftigung in diesem Amt unvereinbar ist; alle Fragen, die sich aus der Anwendung dieses Absatzes ergeben, werden vom Gerichtshof entschieden.
+<sup>(3)</sup> Die Richter gehören dem Gerichtshof in ihrer persönlichen Eigenschaft an.
+
+<sup>(4)</sup> Während ihrer Amtszeit dürfen die Richter keine Tätigkeit ausüben, die mit ihrer Unabhängigkeit, ihrer Unparteilichkeit oder mit den Erfordernissen der Vollzeitbeschäftigung in diesem Amt unvereinbar ist; alle Fragen, die sich aus der Anwendung dieses Absatzes ergeben, werden vom Gerichtshof entschieden.
 
 ###### Art. 22 Wahl der Richter
 
 <sup>(1)</sup> Die Richter werden von der Parlamentarischen Versammlung für jede Hohe Vertragspartei mit der Mehrheit der abgegebenen Stimmen aus einer Liste von drei Kandidaten gewählt, die von der Hohen Vertragspartei vorgeschlagen werden.
 
-<sup>(2)</sup> …[^5]
+<sup>(2)</sup> ...[^8]
 
-###### Art. 23[^6] Amtszeit und Entlassung
+###### Art. 23[^9] Amtszeit und Entlassung
 
 <sup>(1)</sup> Die Richter werden für neun Jahre gewählt. Ihre Wiederwahl ist nicht zulässig.
 
-<sup>(2)</sup> Die Amtszeit der Richter endet mit Vollendung des 70. Lebensjahrs.
+<sup>(2)</sup> Die Richter bleiben bis zum Amtsantritt ihrer Nachfolger im Amt. Sie bleiben jedoch in den Rechtssachen tätig, mit denen sie bereits befasst sind.
 
-<sup>(3)</sup> Die Richter bleiben bis zum Amtsantritt ihrer Nachfolger im Amt. Sie bleiben jedoch in den Rechtssachen tätig, mit denen sie bereits befasst sind.
+<sup>(3)</sup> Ein Richter kann nur entlassen werden, wenn die anderen Richter mit Zweidrittelmehrheit entscheiden, dass er die erforderlichen Voraussetzungen nicht mehr erfüllt.
 
-<sup>(4)</sup> Ein Richter kann nur entlassen werden, wenn die anderen Richter mit Zweidrittelmehrheit entscheiden, dass er die erforderlichen Voraussetzungen nicht mehr erfüllt.
-
-###### Art. 24[^7] Kanzlei und Berichterstatter
+###### Art. 24[^10] Kanzlei und Berichterstatter
 
 <sup>(1)</sup> Der Gerichtshof hat eine Kanzlei, deren Aufgaben und Organisation in der Verfahrensordnung des Gerichtshofs festgelegt werden.
 
 <sup>(2)</sup> Wenn der Gerichtshof in Einzelrichterbesetzung tagt, wird er von Berichterstattern unterstützt, die ihre Aufgaben unter der Aufsicht des Präsidenten des Gerichtshofs ausüben. Sie gehören der Kanzlei des Gerichtshofs an.
 
-###### Art. 25[^8] Plenum[^9]
+###### Art. 25[^11] Plenum[^12]
 
 Das Plenum des Gerichtshofs
 
@@ -223,9 +225,9 @@ Das Plenum des Gerichtshofs
 - c) wählt die Präsidenten der Kammern des Gerichtshofs; ihre Wiederwahl ist zulässig;
 - d) beschliesst die Verfahrensordnung des Gerichtshofs;
 - e) wählt den Kanzler und einen oder mehrere stellvertretende Kanzler;
-- f)[^10] stellt Anträge nach Artikel 26 Absatz 2.
+- f)[^13] stellt Anträge nach Artikel 26 Absatz 2.
 
-###### Art. 26[^11] Einzelrichterbesetzung, Ausschüsse, Kammern und Grosse Kammer
+###### Art. 26[^14] Einzelrichterbesetzung, Ausschüsse, Kammern und Grosse Kammer
 
 <sup>(1)</sup> Zur Prüfung der Rechtssachen, die bei ihm anhängig gemacht werden, tagt der Gerichtshof in Einzelrichterbesetzung, in Ausschüssen mit drei Richtern, in Kammern mit sieben Richtern und in einer Grossen Kammer mit 17 Richtern. Die Kammern des Gerichtshofs bilden die Ausschüsse für einen bestimmten Zeitraum.
 
@@ -237,7 +239,7 @@ Das Plenum des Gerichtshofs
 
 <sup>(5)</sup> Der Grossen Kammer gehören ferner der Präsident des Gerichtshofs, die Vizepräsidenten, die Präsidenten der Kammern und andere nach der Verfahrensordnung des Gerichtshofs ausgewählte Richter an. Wird eine Rechtssache nach Artikel 43 an die Grosse Kammer verwiesen, so dürfen Richter der Kammer, die das Urteil gefällt hat, der Grossen Kammer nicht angehören; das gilt nicht für den Präsidenten der Kammer und den Richter, welcher in der Kammer für die als Partei beteiligte Hohe Vertragspartei mitgewirkt hat.
 
-###### Art. 27[^12] Befugnisse des Einzelrichters
+###### Art. 27[^15] Befugnisse des Einzelrichters
 
 <sup>(1)</sup> Ein Einzelrichter kann eine nach Artikel 34 erhobene Beschwerde für unzulässig erklären oder im Register streichen, wenn eine solche Entscheidung ohne weitere Prüfung getroffen werden kann.
 
@@ -245,7 +247,7 @@ Das Plenum des Gerichtshofs
 
 <sup>(3)</sup> Erklärt der Einzelrichter eine Beschwerde nicht für unzulässig und streicht er sie auch nicht im Register des Gerichtshofs, so übermittelt er sie zur weiteren Prüfung an einen Ausschuss oder eine Kammer.
 
-###### Art. 28[^13] Befugnisse der Ausschüsse
+###### Art. 28[^16] Befugnisse der Ausschüsse
 
 <sup>(1)</sup>
 
@@ -260,27 +262,27 @@ Ein Ausschuss, der mit einer nach Artikel 34 erhobenen Beschwerde befasst wird, 
 
 ###### Art. 29 Entscheidungen der Kammern über die Zulässigkeit und <br>Begründetheit
 
-<sup>(1)</sup> Ergeht weder eine Entscheidung nach Artikel 27 oder 28 noch ein Urteil nach Artikel 28, so entscheidet eine Kammer über die Zulässigkeit und Begründetheit der nach Artikel 34 erhobenen Beschwerden. Die Entscheidung über die Zulässigkeit kann gesondert ergehen.[^14]
+<sup>(1)</sup> Ergeht weder eine Entscheidung nach Artikel 27 oder 28 noch ein Urteil nach Artikel 28, so entscheidet eine Kammer über die Zulässigkeit und Begründetheit der nach Artikel 34 erhobenen Beschwerden. Die Entscheidung über die Zulässigkeit kann gesondert ergehen.[^17]
 
-<sup>(2)</sup> Eine Kammer entscheidet über die Zulässigkeit und Begründetheit der nach Artikel 33 erhobenen Staatenbeschwerden. Die Entscheidung über die Zulässigkeit ergeht gesondert, sofern der Gerichtshof in Ausnahmefällen nicht anders entscheidet.[^15]
+<sup>(2)</sup> Eine Kammer entscheidet über die Zulässigkeit und Begründetheit der nach Artikel 33 erhobenen Staatenbeschwerden. Die Entscheidung über die Zulässigkeit ergeht gesondert, sofern der Gerichtshof in Ausnahmefällen nicht anders entscheidet.[^18]
 
-<sup>(3)</sup> …[^16]
+<sup>(3)</sup> ...[^19]
 
 ###### Art. 30 Abgabe der Rechtssache an die Grosse Kammer
 
-Wirft eine bei einer Kammer anhängige Rechtssache eine schwerwiegende Frage der Auslegung dieser Konvention oder der Protokolle dazu auf oder kann die Entscheidung einer ihr vorliegenden Frage zu einer Abweichung von einem früheren Urteil des Gerichtshofs führen, so kann die Kammer diese Sache jederzeit, bevor sie ihr Urteil gefällt hat, an die Grosse Kammer abgeben, sofern nicht eine Partei widerspricht.
+Wirft eine bei einer Kammer anhängige Rechtssache eine schwerwiegende Frage der Auslegung dieser Konvention oder der Protokolle dazu auf oder kann die Entscheidung einer ihr vorliegenden Frage zu einer Abweichung von einem früheren Urteil des Gerichtshofs führen, so kann die Kammer diese Sache jederzeit, bevor sie ihr Urteil gefällt hat, an die Grosse Kammer abgeben, ...[^20].
 
 ###### Art. 31 Befugnisse der Grossen Kammer
 
 Die Grosse Kammer:
 
 - a) entscheidet über nach Artikel 33 oder Artikel 34 erhobene Beschwerden, wenn eine Kammer die Rechtssache nach Artikel 30 an sie abgegeben hat oder wenn die Sache nach Artikel 43 an sie verwiesen worden ist;
-- b)[^17] entscheidet über Fragen, mit denen der Gerichtshof durch das Ministerkomitee nach Artikel 46 Absatz 4 befasst wird; und
-- c)[^18] behandelt Anträge nach Artikel 47 auf Erstattung von Gutachten.
+- b)[^21] entscheidet über Fragen, mit denen der Gerichtshof durch das Ministerkomitee nach Artikel 46 Absatz 4 befasst wird; und
+- c)[^22] behandelt Anträge nach Artikel 47 auf Erstattung von Gutachten.
 
 ###### Art. 32 Zuständigkeit des Gerichtshofs
 
-<sup>(1)</sup> Die Zuständigkeit des Gerichtshofs umfasst alle die Auslegung und Anwendung dieser Konvention und der Protokolle dazu betreffenden Angelegenheiten, mit denen er nach den Artikeln 33, 34, 46 und 47 befasst wird.[^19]
+<sup>(1)</sup> Die Zuständigkeit des Gerichtshofs umfasst alle die Auslegung und Anwendung dieser Konvention und der Protokolle dazu betreffenden Angelegenheiten, mit denen er nach den Artikeln 33, 34, 46 und 47 befasst wird.[^23]
 
 <sup>(2)</sup> Besteht Streit über die Zuständigkeit des Gerichtshofs, so entscheidet der Gerichtshof.
 
@@ -306,7 +308,7 @@ Der Gerichtshof kann von jeder natürlichen Person, nichtstaatlichen Organisatio
 Der Gerichtshof erklärt eine nach Artikel 34 erhobene Individualbeschwerde für unzulässig:
 
 - a) wenn er sie für unvereinbar mit dieser Konvention oder den Protokollen dazu, für offensichtlich unbegründet oder für missbräuchlich hält; oder
-- b) wenn er der Ansicht ist, dass dem Beschwerdeführer kein erheblicher Nachteil entstanden ist, es sei denn, die Achtung der Menschenrechte, wie sie in dieser Konvention und den Protokollen dazu anerkannt sind, erfordert eine Prüfung der Begründetheit der Beschwerde, und vorausgesetzt, es wird aus diesem Grund nicht eine Rechtssache zurückgewiesen, die noch von keinem innerstaatlichen Gericht gebührend geprüft worden ist.[^20]
+- b)[^24] wenn er der Ansicht ist, dass dem Beschwerdeführer kein erheblicher Nachteil entstanden ist, es sei denn, die Achtung der Menschenrechte, wie sie in dieser Konvention und den Protokollen dazu anerkannt sind, erfordert eine Prüfung der Begründetheit der Beschwerde, ...[^25].
 
 <sup>(4)</sup> Der Gerichtshof weist eine Beschwerde zurück, die er nach diesem Artikel für unzulässig hält. Er kann dies in jedem Stadium des Verfahrens tun.
 
@@ -316,7 +318,7 @@ Der Gerichtshof erklärt eine nach Artikel 34 erhobene Individualbeschwerde für
 
 <sup>(2)</sup> Im Interesse der Rechtspflege kann der Präsident des Gerichtshofs jeder Hohen Vertragspartei, die in dem Verfahren nicht Partei ist, oder jeder betroffenen Person, die nicht Beschwerdeführer ist, Gelegenheit geben, schriftlich Stellung zu nehmen oder an den mündlichen Verhandlungen teilzunehmen.
 
-<sup>(3)</sup> In allen bei einer Kammer oder der Grossen Kammer anhängigen Rechtssachen kann der Kommissar für Menschenrechte des Europarats schriftliche Stellungnahmen abgeben und an den mündlichen Verhandlungen teilnehmen.[^21]
+<sup>(3)</sup> In allen bei einer Kammer oder der Grossen Kammer anhängigen Rechtssachen kann der Kommissar für Menschenrechte des Europarats schriftliche Stellungnahmen abgeben und an den mündlichen Verhandlungen teilnehmen.[^26]
 
 ###### Art. 37 Streichung von Beschwerden
 
@@ -330,11 +332,11 @@ Der Gerichtshof setzt jedoch die Prüfung der Beschwerde fort, wenn die Achtung 
 
 <sup>(2)</sup> Der Gerichtshof kann die Wiedereintragung einer Beschwerde in sein Register anordnen, wenn er dies den Umständen nach für gerechtfertigt hält.
 
-###### Art. 38[^22] Prüfung der Rechtssache
+###### Art. 38[^27] Prüfung der Rechtssache
 
 Der Gerichtshof prüft die Rechtssache mit den Vertretern der Parteien und nimmt, falls erforderlich, Ermittlungen vor; die betreffenden Hohen Vertragsparteien haben alle zur wirksamen Durchführung der Ermittlungen erforderlichen Erleichterungen zu gewähren.
 
-###### Art. 39[^23] Gütliche Einigung
+###### Art. 39[^28] Gütliche Einigung
 
 <sup>(1)</sup> Der Gerichtshof kann sich jederzeit während des Verfahrens zur Verfügung der Parteien halten mit dem Ziel, eine gütliche Einigung auf der Grundlage der Achtung der Menschenrechte, wie sie in dieser Konvention und den Protokollen dazu anerkannt sind, zu erreichen.
 
@@ -384,7 +386,7 @@ Urteile der Kammern werden nach Massgabe des Artikels 44 Absatz 2 endgültig.
 
 <sup>(2)</sup> Bringt ein Urteil ganz oder teilweise nicht die übereinstimmende Meinung der Richter zum Ausdruck, so ist jeder Richter berechtigt, seine abweichende Meinung darzulegen.
 
-###### Art. 46[^24] Verbindlichkeit und Vollzug der Urteile
+###### Art. 46[^29] Verbindlichkeit und Vollzug der Urteile
 
 <sup>(1)</sup> Die Hohen Vertragsparteien verpflichten sich, in allen Rechtssachen, in denen sie Partei sind, das endgültige Urteil des Gerichtshofs zu befolgen.
 
@@ -422,9 +424,9 @@ Die Kosten des Gerichtshofs werden vom Europarat getragen.
 
 ###### Art. 51 Privilegien und Immunitäten der Richter
 
-Die Richter geniessen bei der Ausübung ihres Amtes die Privilegien und Immunitäten, die in Artikel 40 der Satzung des Europarats[^25] und den aufgrund jenes Artikels geschlossenen Übereinkünften vorgesehen sind.
+Die Richter geniessen bei der Ausübung ihres Amtes die Privilegien und Immunitäten, die in Artikel 40 der Satzung des Europarats[^30] und den aufgrund jenes Artikels geschlossenen Übereinkünften vorgesehen sind.
 
-# Abschnitt III:[^26] Verschiedene Bestimmungen
+# Abschnitt III:[^31] Verschiedene Bestimmungen
 
 ###### Art. 52 Anfragen des Generalsekretärs
 
@@ -436,7 +438,7 @@ Diese Konvention ist nicht so auszulegen, als beschränke oder beeinträchtige s
 
 ###### Art. 54 Befugnisse des Ministerkomitees
 
-Diese Konvention berührt nicht die dem Ministerkomitee durch die Satzung des Europarats[^27] übertragenen Befugnisse.
+Diese Konvention berührt nicht die dem Ministerkomitee durch die Satzung des Europarats[^32] übertragenen Befugnisse.
 
 ###### Art. 55 Ausschluss anderer Verfahren zur Streitbeilegung
 
@@ -472,13 +474,13 @@ Die Hohen Vertragsparteien kommen überein, dass sie sich vorbehaltlich besonder
 
 <sup>(1)</sup> Diese Konvention liegt für die Mitglieder des Europarats zur Unterzeichnung auf. Sie bedarf der Ratifikation. Die Ratifikationsurkunden werden beim Generalsekretär des Europarats hinterlegt.
 
-<sup>(2)</sup> Die Europäische Union kann dieser Konvention beitreten.[^28]
+<sup>(2)</sup> Die Europäische Union kann dieser Konvention beitreten.[^33]
 
-<sup>(3)</sup> Diese Konvention tritt nach Hinterlegung von zehn Ratifikationsurkunden in Kraft.[^29]
+<sup>(3)</sup> Diese Konvention tritt nach Hinterlegung von zehn Ratifikationsurkunden in Kraft.[^34]
 
-<sup>(4)</sup> Für jeden Unterzeichner, der die Konvention später ratifiziert, tritt sie mit der Hinterlegung seiner Ratifikationsurkunde in Kraft.[^30]
+<sup>(4)</sup> Für jeden Unterzeichner, der die Konvention später ratifiziert, tritt sie mit der Hinterlegung seiner Ratifikationsurkunde in Kraft.[^35]
 
-<sup>(5)</sup> Der Generalsekretär des Europarats notifiziert allen Mitgliedern des Europarats das Inkrafttreten der Konvention, die Namen der Hohen Vertragsparteien, die sie ratifiziert haben, und jede spätere Hinterlegung einer Ratifikationsurkunde.[^31]
+<sup>(5)</sup> Der Generalsekretär des Europarats notifiziert allen Mitgliedern des Europarats das Inkrafttreten der Konvention, die Namen der Hohen Vertragsparteien, die sie ratifiziert haben, und jede spätere Hinterlegung einer Ratifikationsurkunde.[^36]
 
 Geschehen zu Rom am 4. November 1950 in englischer und französischer Sprache, wobei jeder Wortlaut gleichermassen verbindlich ist, in einer Urschrift, die im Archiv des Europarats hinterlegt wird. Der Generalsekretär übermittelt allen Unterzeichnern beglaubigte Abschriften.
 
@@ -511,14 +513,14 @@ Geltungsbereich am 23. Februar 2012
 | Litauen | 20. Juni | 1995 | 20. Juni | 1995 |
 | Luxemburg | 3. September | 1953 | 3. September | 1953 |
 | Malta* | 23. Januar | 1967 | 23. Januar | 1967 |
-| Mazedonien | 10. April | 1997 | 10. April | 1997 |
 | Moldau* | 12. September | 1997 | 12. September | 1997 |
 | Monaco* | 30. November | 2005 | 30. November | 2005 |
 | Montenegro <sup>a</sup> | 3. März | 2004 | 6. Juni | 2006 |
 | Niederlande | 31. August | 1954 | 31. August | 1954 |
-| [tab] Curaçao <sup>b</sup> | 1. Dezember | 1955 | 31. Dezember | 1955 |
-| [tab] Karibische Gebiete (Bonaire, <br>Sint Eustatius und Saba)<sup>b</sup> | 1. Dezember | 1955 | 31. Dezember | 1955 |
-| [tab] Sint Maarten <sup>b</sup> | 1. Dezember | 1955 | 31. Dezember | 1955 |
+| Curaçao <sup>b</sup> | 1. Dezember | 1955 | 31. Dezember | 1955 |
+| Karibische Gebiete (Bonaire, <br> Sint Eustatius und Saba) <sup>b</sup> | 1. Dezember | 1955 | 31. Dezember | 1955 |
+| Sint Maarten <sup>b</sup> | 1. Dezember | 1955 | 31. Dezember | 1955 |
+| Nordmazedonien | 10. April | 1997 | 10. April | 1997 |
 | Norwegen | 15. Januar | 1952 | 3. September | 1953 |
 | Österreich* | 3. September | 1958 | 3. September | 1958 |
 | Polen | 19. Januar | 1993 | 19. Januar | 1993 |
@@ -537,22 +539,22 @@ Geltungsbereich am 23. Februar 2012
 | Ukraine* | 11. September | 1997 | 11. September | 1997 |
 | Ungarn | 5. November | 1992 | 5. November | 1992 |
 | Vereinigtes Königreich* | 8. März | 1951 | 3. September | 1953 |
-| [tab] Akrotiri und Dhekelia<sup>c</sup> | 1. April | 2004 | 1. Mai | 2004 |
-| [tab] Anguilla <sup>d</sup> | 23. Oktober | 1953 | 23. November | 1953 |
-| [tab] Bermudas <sup>d</sup> | 23. Oktober | 1953 | 23. November | 1953 |
-| [tab] Britische Jungferninseln <sup>e</sup> | 23. Oktober | 1953 | 23. November | 1953 |
-| [tab] Falklandinseln <sup>f</sup> | 23. Oktober | 1953 | 23. November | 1953 |
-| [tab] Gibraltar <sup>f</sup> | 23. Oktober | 1953 | 23. November | 1953 |
-| [tab] Guernsey <sup>g</sup> | 23. Oktober | 1953 | 23. November | 1953 |
-| [tab] Insel Man <sup>h</sup> | 23. Oktober | 1953 | 23. November | 1953 |
-| [tab] Jersey <sup>i</sup> | 23. Oktober | 1953 | 23. November | 1953 |
-| [tab] Kaimaninseln <sup>g</sup> | 23. Oktober | 1953 | 23. November | 1953 |
-| [tab] Montserrat <sup>d</sup> | 23. Oktober | 1953 | 23. November | 1953 |
-| [tab] St. Helena und Nebengebiete <br>(Ascension und Tristan da <br>Cunha)<sup>d</sup> | 23. Oktober | 1953 | 23. November | 1953 |
-| [tab] Südgeorgien und Südliche <br>Sandwichinseln <sup>f</sup> | 23. Oktober | 1953 | 23. November | 1953 |
-| [tab] Turks- und Caicosinseln <sup>j</sup> | 23. Oktober | 1953 | 23. November | 1953 |
+| Akrotiri und Dhekelia <sup>c</sup> | 1. April | 2004 | 1. Mai | 2004 |
+| Anguilla <sup>d</sup> | 23. Oktober | 1953 | 23. November | 1953 |
+| Bermudas <sup>d</sup> | 23. Oktober | 1953 | 23. November | 1953 |
+| Britische Jungferninseln <sup>e</sup> | 23. Oktober | 1953 | 23. November | 1953 |
+| Falklandinseln <sup>f</sup> | 23. Oktober | 1953 | 23. November | 1953 |
+| Gibraltar <sup>f</sup> | 23. Oktober | 1953 | 23. November | 1953 |
+| Guernsey <sup>g</sup> | 23. Oktober | 1953 | 23. November | 1953 |
+| Insel Man <sup>h</sup> | 23. Oktober | 1953 | 23. November | 1953 |
+| Jersey <sup>i</sup> | 23. Oktober | 1953 | 23. November | 1953 |
+| Kaimaninseln <sup>g</sup> | 23. Oktober | 1953 | 23. November | 1953 |
+| Montserrat <sup>d</sup> | 23. Oktober | 1953 | 23. November | 1953 |
+| St. Helena und Nebengebiete <br> (Ascension und Tristan da <br> Cunha) <sup>d</sup> | 23. Oktober | 1953 | 23. November | 1953 |
+| Südgeorgien und Südliche <br> Sandwichinseln <sup>f</sup> | 23. Oktober | 1953 | 23. November | 1953 |
+| Turks- und Caicosinseln <sup>j</sup> | 23. Oktober | 1953 | 23. November | 1953 |
 | Zypern | 6. Oktober | 1962 | 6. Oktober | 1962 |
-| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internet-Seite des Europarates: http://conventions.coe.int/Treaty/FR/v3DefaultFRE.asp eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite des Europarates: www.coe.int > Deutsch > Mehr > Vertragsbüro > Gesamtverzeichnis eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 | <sup>a</sup> Der Ministerrat des Europarats hat anlässlich seiner 994(bis) Sitzung vom 9. Mai 2007 beschlossen, Montenegro mit Wirkung ab 6. Juni 2006 als Vertragspartei dieses Übereinkommens zu betrachten. Das Datum der Unterzeichnung und der Ratifikation ist jenes von «Serbien und Montenegro». |  |  |  |  |
 | <sup>b</sup> Anwendungserklärung nach Art. 56. |  |  |  |  |
 | <sup>c</sup>Erklärung zur dauerhaften Anerkennung der Zuständigkeit des Gerichtshofs gemäss den Art. 34 und 56 Abs. 4 der Konvention ab dem 1. Mai 2004. |  |  |  |  |
@@ -565,33 +567,38 @@ Geltungsbereich am 23. Februar 2012
 | <sup>j</sup> Erklärung zur dauerhaften Anerkennung der Zuständigkeit des Gerichtshofs gemäss den Art. 34 und 56 Abs. 4 der Konvention ab dem 14. Okt. 2009. |  |  |  |  |
 
 [^1]: Bereinigte Übersetzung der EMRK unter Berücksichtigung des Prot. Nr. 11 (zwischen Deutschland, Liechtenstein, Österreich und der Schweiz abgestimmte Fassung). Der französische Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe dieser Sammlung. Der englische Originaltext kann beim Bundesamt für Bauten und Logistik, BBL, 3000 Bern, bezogen werden (AS 1975 614).
-[^2]: Art. 1 Abs. 1 Bst. a des BB vom 3. Okt. 1974 (AS 1974 2148).
-[^3]: Redaktionelle Änd. auf Grund der Übersetzungskonferenz der deutschsprachigen Länder (Deutschland, Liechtenstein, Österreich und Schweiz).
-[^4]: Fassung gemäss Art. 1 des Prot. Nr. 11 vom 11. Mai 1994 von der BVers genehmigt am 12. Juni 1995 und in Kraft gesetzt seit dem 1. Nov. 1998 (AS 1998 2993 2992; BBl 1995 I 999).
-[^5]: Aufgehoben durch Art. 1 des Prot. Nr. 14 vom 13. Mai 2004, von der BVers genehmigt am 16. Dez. 2005 und mit Wirkung seit 1. Juni 2010 (AS 2009 3067 3065, 2010 1241; BBl 2005 2119).
-[^6]: Fassung gemäss Art. 2 des Prot. Nr. 14 vom 13. Mai 2004, von der BVers genehmigt am 16. Dez. 2005 und in Kraft seit 1. Juni 2010 (AS 2009 3067 3065, 2010 1241; BBl 2005 2119).
-[^7]: Ursprünglich: Art. 25. Fassung gemäss Art. 4 des Prot. Nr. 14 vom 13. Mai 2004, von der BVers genehmigt am 16. Dez. 2005 und in Kraft seit 1. Juni 2010 (AS 2009 3067 3065, 2010 1241; BBl 2005 2119).
-[^8]: Ursprünglich: Art. 26.
-[^9]: Fassung gemäss Art. 5 des Prot. Nr. 14 vom 13. Mai 2004, von der BVers genehmigt am 16. Dez. 2005 und in Kraft seit 1. Juni 2010 (AS 2009 3067 3065, 2010 1241; BBl 2005 2119).
-[^10]: Eingefügt durch Art. 5 Ziff. 3 des Prot. Nr. 14 vom 13. Mai 2004, von der BVers genehmigt am 16. Dez. 2005 und in Kraft seit 1. Juni 2010 (AS 2009 3067 3065, 2010 1241; BBl 2005 2119).
-[^11]: Ursprünglich: Art. 27. Fassung gemäss Art. 6 des Prot. Nr. 14 vom 13. Mai 2004, von der BVers genehmigt am 16. Dez. 2005 und in Kraft seit 1. Juni 2010 (AS 2009 3067 3065, 2010 1241; BBl 2005 2119).
-[^12]: Eingefügt durch Art. 7 des Prot. Nr. 14 vom 13. Mai 2004, von der BVers genehmigt am 16. Dez. 2005 und in Kraft seit 1. Juni 2010 (AS 2009 3067 3065, 2010 1241; BBl 2005 2119).
-[^13]: Fassung gemäss Art. 8 des Prot. Nr. 14 vom 13. Mai 2004, von der BVers genehmigt am 16. Dez. 2005 und in Kraft seit 1. Juni 2010 (AS 2009 3067 3065, 2010 1241; BBl 2005 2119).
-[^14]: Fassung gemäss Art. 9 Ziff. 1 des Prot. Nr. 14 vom 13. Mai 2004, von der BVers genehmigt am 16. Dez. 2005 und in Kraft seit 1. Juni 2010 (AS 2009 3067 3065, 2010 1241; BBl 2005 2119).
-[^15]: Satz eingefügt durch Art. 9 Ziff. 2 des Prot. Nr. 14 vom 13. Mai 2004, von der BVers genehmigt am 16. Dez. 2005 und in Kraft seit 1. Juni 2010 (AS 2009 3067 3065, 2010 1241; BBl 2005 2119).
-[^16]: Aufgehoben durch Art. 9 Ziff. 3 des Prot. Nr. 14 vom 13. Mai 2004, von der BVers genehmigt am 16. Dez. 2005 und mit Wirkung seit 1. Juni 2010 (AS 2009 3067 3065, 2010 1241; BBl 2005 2119).
-[^17]: Eingefügt durch Art. 10 des Prot. Nr. 14 vom 13. Mai 2004, von der BVers genehmigt am 16. Dez. 2005 und in Kraft seit 1. Juni 2010 (AS 2009 3067 3065, 2010 1241; BBl 2005 2119).
-[^18]: Ursprünglich: Bst. b.
-[^19]: Bereinigt gemäss Art. 11 des Prot. Nr. 14 vom 13. Mai 2004, von der BVers genehmigt am 16. Dez. 2005 und in Kraft seit 1. Juni 2010 (AS 2009 3067 3065, 2010 1241; BBl 2005 2119).
-[^20]: Fassung gemäss Art. 12 des Prot. Nr. 14 vom 13. Mai 2004, von der BVers genehmigt am 16. Dez. 2005 und in Kraft seit 1. Juni 2010 (AS 2009 3067 3065, 2010 1241; BBl 2005 2119).
-[^21]: Eingefügt durch Art. 13 des Prot. Nr. 14 vom 13. Mai 2004, von der BVers genehmigt am 16. Dez. 2005 und in Kraft seit 1. Juni 2010 (AS 2009 3067 3065, 2010 1241; BBl 2005 2119).
-[^22]: Fassung gemäss Art. 14 des Prot. Nr. 14 vom 13. Mai 2004, von der BVers genehmigt am 16. Dez. 2005 und in Kraft seit 1. Juni 2010 (AS 2009 3067 3065, 2010 1241; BBl 2005 2119).
-[^23]: Fassung gemäss Art. 15 des Prot. Nr. 14 vom 13. Mai 2004, von der BVers genehmigt am 16. Dez. 2005 und in Kraft seit 1. Juni 2010 (AS 2009 3067 3065, 2010 1241; BBl 2005 2119).
-[^24]: Fassung gemäss Art. 16 des Prot. Nr. 14 vom 13. Mai 2004, von der BVers genehmigt am 16. Dez. 2005 und in Kraft seit 1. Juni 2010 (AS 2009 3067 3065, 2010 1241; BBl 2005 2119).
-[^25]: SR 0.192.030
-[^26]: Ursprünglich: Abschn. V. Bereinigt gemäss Art. 2 des Prot. Nr. 11 vom 11. Mai 1994, von der BVers genehmigt am 12. Juni 1995 und in Kraft seit 1. Nov. 1998 (AS 1998 2993 2992; BBl 1995 I 999).
-[^27]: SR 0.192.030
-[^28]: Eingefügt durch Art. 17 des Prot. Nr. 14 vom 13. Mai 2004, von der BVers genehmigt am 16. Dez. 2005 und in Kraft seit 1. Juni 2010 (AS 2009 3067 3065, 2010 1241; BBl 2005 2119).
-[^29]: Ursprünglich: Abs. 2.
-[^30]: Ursprünglich: Abs. 3.
-[^31]: Ursprünglich: Abs. 4.
+[^2]: Die Änd. vom 13. Mai 2004 (SR 0.101.094; AS 2009 3067) und 24. Juni 2013 (SR 0.101.095; AS 2021 461) sind im vorliegenden Text eingebaut, gelten aber nur im Verhältnis zu jenen Staaten, die ihr beigetreten sind. Siehe deshalb ihren eigenen Geltungsbereich.
+[^3]: Art. 1 Abs. 1 Bst. a des BB vom 3. Okt. 1974 (AS 1974 2148).
+[^4]: Erwägung eingefügt durch Art. 1 des Prot. Nr. 15 vom 24. Juni 2013, von der BVers genehmigt am 18. März 2016 und in Kraft für die Schweiz seit 1. Aug. 2021 (AS 2021 461; BBl 2015 2347).
+[^5]: Redaktionelle Änd. auf Grund der Übersetzungskonferenz der deutschsprachigen Länder (Deutschland, Liechtenstein, Österreich und Schweiz).
+[^6]: Fassung gemäss Art. 1 des Prot. Nr. 11 vom 11. Mai 1994 von der BVers genehmigt am 12. Juni 1995 und in Kraft gesetzt seit dem 1. Nov. 1998 (AS 1998 2993 2992; BBl 1995 I 999).
+[^7]: Bereinigt gemäss Art. 2 Ziff. 1 und 2 des Prot. Nr. 15 vom 24. Juni 2013, von der BVers genehmigt am 18. März 2016 und in Kraft für die Schweiz seit 1. Aug. 2021 (AS 2021 461; BBl 2015 2347).
+[^8]: Aufgehoben durch Art. 1 des Prot. Nr. 14 vom 13. Mai 2004, von der BVers genehmigt am 16. Dez. 2005 und mit Wirkung seit 1. Juni 2010 (AS 2009 3067 3065, 2010 1241; BBl 2005 2119).
+[^9]: Fassung gemäss Art. 2 des Prot. Nr. 14 vom 13. Mai 2004, von der BVers genehmigt am 16. Dez. 2005 (AS 2009 3067 3065; BBl 2005 2119). Bereinigt gemäss Art. 2 Ziff. 3 des Prot. Nr. 15 vom 24. Juni 2013, von der BVers genehmigt am 18. März 2016 und in Kraft für die Schweiz seit 1. Aug. 2021 (AS 2021 461; BBl 2015 2347).
+[^10]: Ursprünglich: Art. 25. Fassung gemäss Art. 4 des Prot. Nr. 14 vom 13. Mai 2004, von der BVers genehmigt am 16. Dez. 2005 und in Kraft seit 1. Juni 2010 (AS 2009 3067 3065, 2010 1241; BBl 2005 2119).
+[^11]: Ursprünglich: Art. 26.
+[^12]: Fassung gemäss Art. 5 des Prot. Nr. 14 vom 13. Mai 2004, von der BVers genehmigt am 16. Dez. 2005 und in Kraft seit 1. Juni 2010 (AS 2009 3067 3065, 2010 1241; BBl 2005 2119).
+[^13]: Eingefügt durch Art. 5 Ziff. 3 des Prot. Nr. 14 vom 13. Mai 2004, von der BVers genehmigt am 16. Dez. 2005 und in Kraft seit 1. Juni 2010 (AS 2009 3067 3065, 2010 1241; BBl 2005 2119).
+[^14]: Ursprünglich: Art. 27. Fassung gemäss Art. 6 des Prot. Nr. 14 vom 13. Mai 2004, von der BVers genehmigt am 16. Dez. 2005 und in Kraft seit 1. Juni 2010 (AS 2009 3067 3065, 2010 1241; BBl 2005 2119).
+[^15]: Eingefügt durch Art. 7 des Prot. Nr. 14 vom 13. Mai 2004, von der BVers genehmigt am 16. Dez. 2005 und in Kraft seit 1. Juni 2010 (AS 2009 3067 3065, 2010 1241; BBl 2005 2119).
+[^16]: Fassung gemäss Art. 8 des Prot. Nr. 14 vom 13. Mai 2004, von der BVers genehmigt am 16. Dez. 2005 und in Kraft seit 1. Juni 2010 (AS 2009 3067 3065, 2010 1241; BBl 2005 2119).
+[^17]: Fassung gemäss Art. 9 Ziff. 1 des Prot. Nr. 14 vom 13. Mai 2004, von der BVers genehmigt am 16. Dez. 2005 und in Kraft seit 1. Juni 2010 (AS 2009 3067 3065, 2010 1241; BBl 2005 2119).
+[^18]: Satz eingefügt durch Art. 9 Ziff. 2 des Prot. Nr. 14 vom 13. Mai 2004, von der BVers genehmigt am 16. Dez. 2005 und in Kraft seit 1. Juni 2010 (AS 2009 3067 3065, 2010 1241; BBl 2005 2119).
+[^19]: Aufgehoben durch Art. 9 Ziff. 3 des Prot. Nr. 14 vom 13. Mai 2004, von der BVers genehmigt am 16. Dez. 2005 und mit Wirkung seit 1. Juni 2010 (AS 2009 3067 3065, 2010 1241; BBl 2005 2119).
+[^20]: Satzteil aufgehoben durch Art. 3 des Prot. Nr. 15 vom 24. Juni 2013, von der BVers genehmigt am 18. März 2016 und mit Wirkung für die Schweiz seit 1. Aug. 2021 (AS 2021 461; BBl 2015 2347).
+[^21]: Eingefügt durch Art. 10 des Prot. Nr. 14 vom 13. Mai 2004, von der BVers genehmigt am 16. Dez. 2005 und in Kraft seit 1. Juni 2010 (AS 2009 3067 3065, 2010 1241; BBl 2005 2119).
+[^22]: Ursprünglich: Bst. b.
+[^23]: Bereinigt gemäss Art. 11 des Prot. Nr. 14 vom 13. Mai 2004, von der BVers genehmigt am 16. Dez. 2005 und in Kraft seit 1. Juni 2010 (AS 2009 3067 3065, 2010 1241; BBl 2005 2119).
+[^24]: Fassung gemäss Art. 12 des Prot. Nr. 14 vom 13. Mai 2004, von der BVers genehmigt am 16. Dez. 2005 und in Kraft seit 1. Juni 2010 (AS 2009 3067 3065, 2010 1241; BBl 2005 2119).
+[^25]: Satzteil aufgehoben durch Art. 5 des Prot. Nr. 15 vom 24. Juni 2013, von der BVers genehmigt am 18. März 2016 und mit Wirkung für die Schweiz seit 1. Aug. 2021 (AS 2021 461; BBl 2015 2347).
+[^26]: Eingefügt durch Art. 13 des Prot. Nr. 14 vom 13. Mai 2004, von der BVers genehmigt am 16. Dez. 2005 und in Kraft seit 1. Juni 2010 (AS 2009 3067 3065, 2010 1241; BBl 2005 2119).
+[^27]: Fassung gemäss Art. 14 des Prot. Nr. 14 vom 13. Mai 2004, von der BVers genehmigt am 16. Dez. 2005 und in Kraft seit 1. Juni 2010 (AS 2009 3067 3065, 2010 1241; BBl 2005 2119).
+[^28]: Fassung gemäss Art. 15 des Prot. Nr. 14 vom 13. Mai 2004, von der BVers genehmigt am 16. Dez. 2005 und in Kraft seit 1. Juni 2010 (AS 2009 3067 3065, 2010 1241; BBl 2005 2119).
+[^29]: Fassung gemäss Art. 16 des Prot. Nr. 14 vom 13. Mai 2004, von der BVers genehmigt am 16. Dez. 2005 und in Kraft seit 1. Juni 2010 (AS 2009 3067 3065, 2010 1241; BBl 2005 2119).
+[^30]: SR 0.192.030
+[^31]: Ursprünglich: Abschn. V. Bereinigt gemäss Art. 2 des Prot. Nr. 11 vom 11. Mai 1994, von der BVers genehmigt am 12. Juni 1995 und in Kraft seit 1. Nov. 1998 (AS 1998 2993 2992; BBl 1995 I 999).
+[^32]: SR 0.192.030
+[^33]: Eingefügt durch Art. 17 des Prot. Nr. 14 vom 13. Mai 2004, von der BVers genehmigt am 16. Dez. 2005 und in Kraft seit 1. Juni 2010 (AS 2009 3067 3065, 2010 1241; BBl 2005 2119).
+[^34]: Ursprünglich: Abs. 2.
+[^35]: Ursprünglich: Abs. 3.
+[^36]: Ursprünglich: Abs. 4.
