@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "862.61"
 title: "Verordnung über die kantonalen pädagogischen und sozialpädagogischen Institutionen der Gesundheits-, Sozial- und Integrationsdirektion"
 lang: "de"
-version: "2021-03-01"
-source: "https://www.lexfind.ch/tolv/200133/de"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/207861/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19806"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die kantonalen pädagogischen und sozialpädagogischen
 Institutionen der Gesundheits-, Sozial- und Integrationsdirektion * (PSIV)
-vom 08.02.2006 (Stand 01.03.2021)
+vom 08.02.2006 (Stand 01.08.2021)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 19 des Volksschulgesetzes vom 19. März 1992 1) und Artikel
@@ -38,7 +38,7 @@ Schulheim Schloss Erlach (SHE),
 Zentrum für Sozial- und Heilpädagogik Landorf Köniz–Schlössli Kehrsatz
 (ZSHKK).
 2
-Sie sind dem Alters- und Behindertenamt administrativ zugeordnet. *
+Sie sind dem Amt für Integration und Soziales (AIS) administrativ zugeordnet. *
 Art. 2
 Aufgaben
 1
@@ -85,7 +85,7 @@ einem Konzept festgehalten.
 Art. 4
 Aufsicht
 1
-Die Institutionen stehen unter der Oberaufsicht des Alters- und Behindertenamts. *
+Die Institutionen stehen unter der Oberaufsicht des AIS. *
 2
 
 Die Gesundheits-, Sozial- und Integrationsdirektorin oder der Gesundheits-,
@@ -100,7 +100,7 @@ d
 genehmigt den Budgetvorschlag und die Jahresrechnung,
 e * steuert das Leistungsangebot im Rahmen der Leistungsvereinbarung zwischen den Institutionen und der Gesundheits-, Sozial- und Integrationsdirektorin oder dem Gesundheits-, Sozial- und Integrationsdirektor.
 3
-Das Alters- und Behindertenamt behandelt aufsichtsrechtliche Anzeigen gegen Organe der Institutionen *
+Das AIS behandelt aufsichtsrechtliche Anzeigen gegen Organe der Institutionen. *
 
 3
 
@@ -566,6 +566,9 @@ Beschluss
 16.12.2020
 16.12.2020
 16.12.2020
+30.06.2021
+30.06.2021
+30.06.2021
 
 862.61
 Inkrafttreten
@@ -598,6 +601,9 @@ Inkrafttreten
 01.03.2021
 01.03.2021
 01.03.2021
+01.08.2021
+01.08.2021
+01.08.2021
 
 Element
 Art. 10 Abs. 1
@@ -629,8 +635,14 @@ Art. 11 Abs. 2
 Art. 11 Abs. 3
 Art. 14 Abs. 1
 Art. 14 Abs. 2
+Art. 1 Abs. 2
+Art. 4 Abs. 1
+Art. 4 Abs. 3
 
 Änderung
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -691,6 +703,9 @@ BAG-Fundstelle
 21-001
 21-001
 21-001
+21-057
+21-057
+21-057
 
 862.61
 
@@ -704,12 +719,14 @@ Erlasstitel
 Art. 1 Abs. 1
 Art. 1 Abs. 1
 Art. 1 Abs. 2
+Art. 1 Abs. 2
 Art. 2 Abs. 1
 Art. 2 Abs. 2
 Art. 2 Abs. 3
 Art. 2 Abs. 3
 Art. 3
 Titel 2.1
+Art. 4 Abs. 1
 Art. 4 Abs. 1
 Art. 4 Abs. 1
 Art. 4 Abs. 2
@@ -719,6 +736,7 @@ Art. 4 Abs. 2, c
 Art. 4 Abs. 2, c
 Art. 4 Abs. 2, e
 Art. 4 Abs. 2, e
+Art. 4 Abs. 3
 Art. 4 Abs. 3
 Art. 4 Abs. 3
 Art. 5 Abs. 1
@@ -737,9 +755,6 @@ Art. 6 Abs. 2, f
 Art. 6 Abs. 2, f
 Art. 6 Abs. 2, g
 Art. 6 Abs. 2, g
-Art. 6 Abs. 2, h
-Art. 6 Abs. 2, h
-Art. 6 Abs. 2, h
 
 Beschluss
 08.02.2006
@@ -748,6 +763,7 @@ Beschluss
 01.06.2011
 16.12.2020
 16.12.2020
+30.06.2021
 01.06.2011
 01.06.2011
 01.06.2011
@@ -756,34 +772,33 @@ Beschluss
 16.12.2020
 01.06.2011
 16.12.2020
-16.12.2020
-01.06.2011
-24.10.2018
-01.06.2011
-24.10.2018
-01.06.2011
-16.12.2020
-01.06.2011
-16.12.2020
-01.06.2011
-01.06.2011
-24.10.2018
-16.12.2020
-01.06.2011
-16.12.2020
-16.12.2020
-16.12.2020
-01.06.2011
-24.10.2018
-16.12.2020
-01.06.2011
-24.10.2018
+30.06.2021
 16.12.2020
 01.06.2011
 24.10.2018
 01.06.2011
 24.10.2018
+01.06.2011
 16.12.2020
+01.06.2011
+16.12.2020
+30.06.2021
+01.06.2011
+01.06.2011
+24.10.2018
+16.12.2020
+01.06.2011
+16.12.2020
+16.12.2020
+16.12.2020
+01.06.2011
+24.10.2018
+16.12.2020
+01.06.2011
+24.10.2018
+16.12.2020
+01.06.2011
+24.10.2018
 
 Inkrafttreten
 01.04.2006
@@ -792,6 +807,7 @@ Inkrafttreten
 01.07.2011
 01.03.2021
 01.03.2021
+01.08.2021
 01.07.2011
 01.07.2011
 01.07.2011
@@ -800,34 +816,33 @@ Inkrafttreten
 01.03.2021
 01.07.2011
 01.03.2021
-01.03.2021
-01.07.2011
-01.01.2019
-01.07.2011
-01.01.2019
-01.07.2011
-01.03.2021
-01.07.2011
-01.03.2021
-01.07.2011
-01.07.2011
-01.01.2019
-01.03.2021
-01.07.2011
-01.03.2021
-01.03.2021
-01.03.2021
-01.07.2011
-01.01.2019
-01.03.2021
-01.07.2011
-01.01.2019
+01.08.2021
 01.03.2021
 01.07.2011
 01.01.2019
 01.07.2011
 01.01.2019
+01.07.2011
 01.03.2021
+01.07.2011
+01.03.2021
+01.08.2021
+01.07.2011
+01.07.2011
+01.01.2019
+01.03.2021
+01.07.2011
+01.03.2021
+01.03.2021
+01.03.2021
+01.07.2011
+01.01.2019
+01.03.2021
+01.07.2011
+01.01.2019
+01.03.2021
+01.07.2011
+01.01.2019
 
 Änderung
 Erstfassung
@@ -880,6 +895,7 @@ BAG-Fundstelle
 11-57
 21-001
 21-001
+21-057
 11-57
 11-57
 11-57
@@ -888,37 +904,39 @@ BAG-Fundstelle
 21-001
 11-57
 21-001
-21-001
-11-57
-18-073
-11-57
-18-073
-11-57
-21-001
-11-57
-21-001
-11-57
-11-57
-18-073
-21-001
-11-57
-21-001
-21-001
-21-001
-11-57
-18-073
-21-001
-11-57
-18-073
+21-057
 21-001
 11-57
 18-073
 11-57
 18-073
+11-57
 21-001
+11-57
+21-001
+21-057
+11-57
+11-57
+18-073
+21-001
+11-57
+21-001
+21-001
+21-001
+11-57
+18-073
+21-001
+11-57
+18-073
+21-001
+11-57
+18-073
 
 11
 Element
+Art. 6 Abs. 2, h
+Art. 6 Abs. 2, h
+Art. 6 Abs. 2, h
 Art. 6 Abs. 2, i
 Art. 6 Abs. 2, i
 Art. 6 Abs. 2, k
@@ -953,6 +971,9 @@ Art. 14 Abs. 2
 Beschluss
 01.06.2011
 24.10.2018
+16.12.2020
+01.06.2011
+24.10.2018
 01.06.2011
 24.10.2018
 16.12.2020
@@ -982,6 +1003,9 @@ Beschluss
 16.12.2020
 
 Inkrafttreten
+01.07.2011
+01.01.2019
+01.03.2021
 01.07.2011
 01.01.2019
 01.07.2011
@@ -1042,8 +1066,14 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
+11-57
+18-073
+21-001
 11-57
 18-073
 11-57
