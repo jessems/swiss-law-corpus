@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "35"
 title: "Geschäftsordnung des Regierungsrates"
 lang: "de"
-version: "2017-09-01"
-source: "https://www.lexfind.ch/tolv/184659/de"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/207821/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10243"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 35
 Geschäftsordnung
 des Regierungsrates
 (GORR)
-vom 26. August 2014 (Stand 1. September 2017)
+vom 26. August 2014 (Stand 1. August 2021)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 12 des Organisationsgesetzes vom 13. März 19951,
@@ -177,23 +177,19 @@ Staatskanzlei die Traktandenliste.
 
 Die Traktandenliste gliedert sich in die Geschäftsgruppen A bis D. Die Departemente
 und die Staatskanzlei vermerken bei der Eingabe eines Geschäfts, in welche Gruppe dieses einzuteilen ist. Die Gruppen sind wie folgt definiert:
-a.
-Die Gruppe A umfasst die Geschäfte von strategischer Bedeutung, die zwingend
-einer Diskussion bedürfen. Dazu gehören insbesondere Aussprache- und Planungsgeschäfte.
-b.
-Die Gruppe B umfasst die vertraulichen Geschäfte, in die nur eingeschränkt Einsicht gewährt werden darf. Dazu gehören insbesondere vertrauliche Aussprachen,
-Personalgeschäfte und Beschwerdeentscheide.
-c.
-Die Gruppe C umfasst die Geschäfte mit möglichem Diskussionsbedarf. Dies sind
-insbesondere alle Geschäfte zuhanden des Kantonsrates, wie Botschaften und
-Stellungnahmen zu Vorstössen, sowie Verordnungen, Vollmachtschreiben und Vernehmlassungen.
+a. * Die Gruppe A umfasst die Geschäfte, die aus rechtlichen oder inhaltlichen Gründen besonders vertraulich zu behandeln sind und in die nur Personen gemäss § 10
+Absatz 2 Einsicht haben.
+b. * Die Gruppe B umfasst die weiteren vertraulichen Geschäfte, in die gemäss § 10
+Absatz 3 nur eingeschränkt Einsicht gewährt werden darf. Dazu gehören insbesondere vertrauliche Aussprachen, Personalgeschäfte und Beschwerdeentscheide.
+c. * Die Gruppe C umfasst die Geschäfte mit möglichem Diskussionsbedarf. Dies sind
+Aussprache- und Planungsgeschäfte, alle Geschäfte zuhanden des Kantonsrates,
+wie Botschaften und Stellungnahmen zu Vorstössen, sowie Verordnungen, Vollmachtschreiben und Vernehmlassungen.
 d.
 Die Gruppe D umfasst die Geschäfte, die gestützt auf die Beratungsunterlagen
 ohne Diskussion erledigt werden können.
 3
 Für die Traktandierung der Geschäfte innerhalb einer Gruppe gilt in der Regel die folgende Reihenfolge:
-1.
-Geschäfte für die bevorstehende Session des Kantonsrates,
+1. * …
 2.
 Geschäfte aus dem Departement des Vizepräsidenten oder der Vizepräsidentin,
 3.
@@ -216,15 +212,19 @@ Protokollführer oder die Protokollführerin.
 3
 
 Über die generelle oder einzelfallweise Berechtigung weiterer Personen entscheidet der
-zuständige Departementsvorsteher oder die zuständige Departementsvorsteherin beziehungsweise der Staatsschreiber oder die Staatsschreiberin. Die Berechtigung zur generellen Einsichtnahme in vertrauliche Geschäfte erteilt der Regierungsrat. Die Staatskanzlei führt über die Erlaubnis zur Einsichtnahme in vertrauliche Geschäfte Protokoll.
-4
-
-Besondere Beilagen zu Geschäften, wie Pläne oder Modelle, können vom zuständigen
-Departement oder der Staatskanzlei im Regierungsratssaal aufgelegt werden.
+zuständige Departementsvorsteher oder die zuständige Departementsvorsteherin beziehungsweise der Staatsschreiber oder die Staatsschreiberin. Die Berechtigung zur generellen Einsichtnahme in die vertraulichen Geschäfte der Gruppe B erteilt der Regierungsrat. Die Berechtigung zur Einsichtnahme in besonders vertrauliche Geschäfte der
+Gruppe A darf keinen weiteren Personen als den in Absatz 2 genannten erteilt werden.
+Die Staatskanzlei führt über die Erlaubnis zur Einsichtnahme in vertrauliche Geschäfte
+Protokoll. *
 
 Nr. 35
 
 5
+
+4
+
+Besondere Beilagen zu Geschäften, wie Pläne oder Modelle, können vom zuständigen
+Departement oder der Staatskanzlei im Regierungsratssaal aufgelegt werden.
 
 § 11
 
@@ -240,30 +240,37 @@ möglich vor der Sitzung schriftlich dem antragstellenden Departement. Die Einsi
 Reihenfolge der Geschäfte
 Zu Beginn der Sitzung des Regierungsrates findet ein Informations- und Meinungsaustausch über nicht traktandierte Themen statt. Die Mitglieder und der Staatsschreiber oder
 die Staatsschreiberin orientieren insbesondere über bedeutende Geschäfte und wichtige
-Vorgänge in ihren Organisationseinheiten, in den Organisationen mit kantonaler Beteiligung und in interkantonalen Gremien sowie über wichtige Veranstaltungen und Medienauftritte. Weiter wird über Ordnungsanträge entschieden (Ergänzung der Traktandenliste,
-Verschiebung traktandierter Geschäfte, Beizug von Sachverständigen usw.). *
+Vorgänge in ihren Organisationseinheiten, in den Organisationen mit kantonaler Beteiligung und in interkantonalen Gremien sowie über wichtige Veranstaltungen und Medienauftritte. Weiter werden die übrigen ständigen Traktanden behandelt und es wird über
+Ordnungsanträge entschieden (Ergänzung der Traktandenliste, Verschiebung traktandierter Geschäfte, Beizug von Sachverständigen usw.). *
 1
 
 2
 
 Anschliessend werden die Geschäfte auf der Traktandenliste in der Reihenfolge A bis
-D behandelt. In dringenden Fällen kann der Regierungsrat Ausnahmen beschliessen.
+D behandelt. In dringenden Fällen oder aus sitzungsorganisatorischen Gründen kann der
+Regierungsrat von dieser Reihenfolge abweichen. *
 
 § 13
-1
 
 Behandlung der Geschäfte
-Die Geschäfte der Gruppe A werden vor der Beschlussfassung beraten.
+Die Geschäfte der Gruppe A sowie Aussprachegeschäfte sind vor der Beschlussfassung
+zu beraten. Im Übrigen gelten die Geschäfte als gemäss Antrag beschlossen, sofern kein
+Einspruch erhoben wird. *
+1
 
 2
-
-Geschäfte der Gruppen B bis D gelten als gemäss Antrag beschlossen, sofern kein Einspruch erhoben wird.
 3
+
+…*
 
 Bei der Beratung von Geschäften erhält zuerst das zuständige Regierungsratsmitglied
 oder der Staatsschreiber oder die Staatsschreiberin das Wort. Danach ist die Diskussion
 frei. Wird kein Einspruch gegen einen Antrag erhoben, gilt er ohne Abstimmung als
 angenommen.
+
+6
+
+Nr. 35
 
 § 14
 
@@ -271,10 +278,6 @@ Verschiebung eines Geschäfts
 Verlangt ein Mitglied des Regierungsrates die Verschiebung eines Geschäfts, wird darüber an der nächsten Sitzung Beschluss gefasst. Ein solches Begehren können auch Mitglieder stellen, die nicht an der Sitzung teilnehmen. Der Staatsschreiber oder die Staatsschreiberin und der Rechtskonsulent oder die Rechtskonsulentin können die Verschiebung eines Geschäfts beantragen. Nach zweimaliger Verschiebung hat der Regierungsrat
 das Geschäft entweder zu behandeln oder über das weitere Vorgehen Beschluss zu fassen.
 1
-
-6
-
-Nr. 35
 
 § 15
 1
@@ -307,39 +310,41 @@ Staatsschreibers oder der Staatsschreiberin Zirkulationsbeschlüsse gefasst werd
 
 2
 
-Die Beschlussentwürfe sind, wenn möglich, allen Mitgliedern des Regierungsrates zur
-Unterschrift vorzulegen. Die zugehörigen Beratungsunterlagen sind beizufügen.
+Die Beschlussentwürfe sind allen Mitgliedern des Regierungsrates auf elektronischem
+Weg vorzulegen. Die zugehörigen Beratungsunterlagen sind beizufügen. *
 
 5 Protokoll
 § 18
 
 Bestandteile und Genehmigung
-Das Protokoll der Sitzung des Regierungsrates besteht aus den Beschlüssen, den Protokollnotizen und dem vertraulichen Protokoll.
+Das Protokoll der Sitzung des Regierungsrates besteht aus den Beschlüssen, den Protokollnotizen und den vertraulichen Protokollen. *
 1
 
 2
 
-Die Protokollnotizen und das vertrauliche Protokoll werden in der Regel an der folgenden Sitzung genehmigt.
+Die Protokollnotizen und die vertraulichen Protokolle werden in der Regel an der folgenden Sitzung genehmigt. *
+
+Nr. 35
+
+7
 
 § 19
 
 Protokollnotizen und vertrauliche Protokolle
-In den Protokollnotizen werden die Änderungsanträge und -beschlüsse mit den wichtigsten Begründungen zu den einzelnen Geschäften der Gruppen A, C und D aufgeführt.
+In den Protokollnotizen werden die Änderungsanträge und -beschlüsse mit den wichtigsten Begründungen zu den einzelnen Geschäften der Gruppen C und D aufgeführt. *
 1
 
 2
 
 Das vertrauliche Protokoll umfasst den Informations- und Meinungsaustausch gemäss
-§ 12 Absatz 1 sowie die Änderungsanträge und -beschlüsse mit den wichtigsten Begründungen zu den Geschäften der Gruppe B.
+§ 12 Absatz 1 sowie die Änderungsanträge und -beschlüsse mit den wichtigsten Begründungen zu den Geschäften der Gruppe B. Zu den besonders vertraulichen Geschäften
+der Gruppe A wird ein separates vertrauliches Protokoll erstellt. *
 3
 
 Die Mitglieder des Regierungsrates, der Staatsschreiber oder die Staatsschreiberin, der
 Rechtskonsulent oder die Rechtskonsulentin und der Protokollführer oder die Protokollführerin haben Einsicht in die Protokollnotizen und die vertraulichen Protokolle. Weitere
-Personen erhalten diese im Rahmen der Berechtigungen gemäss § 10 Absatz 3.
-
-Nr. 35
-
-7
+Personen erhalten diese, soweit sie gemäss § 10 Absatz 3 zur Einsichtnahme in die
+betreffenden Geschäfte berechtigt sind. *
 
 6 Ausfertigung, Zustellung und Veröffentlichung der
 Beschlüsse
@@ -374,6 +379,10 @@ Die Leitentscheide des Regierungsrates werden in der Datenbank des Kantonsgerich
 über die Luzerner Gerichts- und Verwaltungsentscheide veröffentlicht. Mit Ermächtigung des Regierungsrates kann die Staatskanzlei Entscheide oder andere Beschlüsse
 ganz oder auszugsweise auch in andern Publikationsorganen veröffentlichen.
 
+8
+
+Nr. 35
+
 7 Ergänzende Vorschriften
 § 22
 
@@ -385,10 +394,6 @@ Kantonsrates Richtlinien über die Gesetzestechnik auf.
 2
 
 …*
-
-8
-
-Nr. 35
 
 § 23
 
@@ -424,7 +429,22 @@ Erlass
 § 4a
 § 6 Abs. 1
 § 8 Abs. 3
+§ 9 Abs. 2, a.
+§ 9 Abs. 2, b.
+§ 9 Abs. 2, c.
+§ 9 Abs. 3, 1.
+§ 10 Abs. 3
 § 12 Abs. 1
+§ 12 Abs. 1
+§ 12 Abs. 2
+§ 13 Abs. 1
+§ 13 Abs. 2
+§ 17 Abs. 2
+§ 18 Abs. 1
+§ 18 Abs. 2
+§ 19 Abs. 1
+§ 19 Abs. 2
+§ 19 Abs. 3
 § 22 Abs. 2
 
 Beschlussdatum
@@ -432,7 +452,22 @@ Beschlussdatum
 04.07.2017
 04.07.2017
 04.07.2017
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
 04.07.2017
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
 07.07.2017
 
 Inkrafttreten
@@ -440,7 +475,22 @@ Inkrafttreten
 01.09.2017
 01.09.2017
 01.09.2017
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
 01.09.2017
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
 01.09.2017
 
 Änderung
@@ -449,6 +499,21 @@ eingefügt
 geändert
 eingefügt
 geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 aufgehoben
 
 Fundstelle G
@@ -456,7 +521,22 @@ G 2014 333
 G 2017-086
 G 2017-088
 G 2017-086
+G 2021-053
+G 2021-053
+G 2021-053
+G 2021-053
+G 2021-053
 G 2017-086
+G 2021-053
+G 2021-053
+G 2021-053
+G 2021-053
+G 2021-053
+G 2021-053
+G 2021-053
+G 2021-053
+G 2021-053
+G 2021-053
 G 2017-087
 
 10
@@ -471,6 +551,21 @@ Beschlussdatum
 04.07.2017
 04.07.2017
 07.07.2017
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
 
 Inkrafttreten
 01.10.2014
@@ -479,6 +574,21 @@ Inkrafttreten
 01.09.2017
 01.09.2017
 01.09.2017
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
 
 Element
 Erlass
@@ -487,6 +597,21 @@ Erlass
 § 8 Abs. 3
 § 12 Abs. 1
 § 22 Abs. 2
+§ 9 Abs. 2, a.
+§ 9 Abs. 2, b.
+§ 9 Abs. 2, c.
+§ 9 Abs. 3, 1.
+§ 10 Abs. 3
+§ 12 Abs. 1
+§ 12 Abs. 2
+§ 13 Abs. 1
+§ 13 Abs. 2
+§ 17 Abs. 2
+§ 18 Abs. 1
+§ 18 Abs. 2
+§ 19 Abs. 1
+§ 19 Abs. 2
+§ 19 Abs. 3
 
 Änderung
 Erstfassung
@@ -495,6 +620,21 @@ geändert
 eingefügt
 geändert
 aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 Fundstelle G
 G 2014 333
@@ -503,3 +643,18 @@ G 2017-088
 G 2017-086
 G 2017-086
 G 2017-087
+G 2021-053
+G 2021-053
+G 2021-053
+G 2021-053
+G 2021-053
+G 2021-053
+G 2021-053
+G 2021-053
+G 2021-053
+G 2021-053
+G 2021-053
+G 2021-053
+G 2021-053
+G 2021-053
+G 2021-053
