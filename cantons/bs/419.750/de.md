@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "419.750"
 title: "Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten in der beruflichen Grundbildung"
 lang: "de"
-version: "2020-08-01"
-source: "https://www.lexfind.ch/tolv/189573/de"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/207902/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4625"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ in der beruflichen Grundbildung
 (Berufsfachschulvereinbarung, BFSV)
 1)
 
-Vom 22. Juni 2006 (Stand 1. August 2020)
+Vom 22. Juni 2006 (Stand 1. August 2021)
 
 I. Allgemeine Bestimmungen
 Art. 1
@@ -72,10 +72,11 @@ Bei Lernenden von Vollzeitschulen und von Berufsmaturitätsschulen nach der Lehr
 3
 Als Wohnsitzkanton von Lernenden gilt:
 a)
-der Heimatkanton für Schweizerinnen und Schweizer, deren Eltern im Ausland wohnen oder
-die elternlos im Ausland wohnen: bei mehreren Heimatkantonen gilt das zuletzt erworbene
-Bürgerrecht, vorbehalten bleibt litera d,
-b) der zugewiesene Kanton für mündige Flüchtlinge und Staatenlose, die elternlos sind oder deren Eltern im Ausland wohnen, vorbehalten bleibt litera d,
+der Heimatkanton für Schweizerinnen und Schweizer, deren Eltern im Ausland wohnen
+oder die elternlos im Ausland wohnen: bei mehreren Heimatkantonen gilt das zuletzt er worbene Bürgerrecht, vorbehalten bleibt litera d,
+b)
+der zugewiesene Kanton für mündige Flüchtlinge und Staatenlose, die elternlos sind oder
+deren Eltern im Ausland wohnen, vorbehalten bleibt litera d,
 1
 
 1)
@@ -95,11 +96,14 @@ e)
 
 419.750
 
-der Kanton des zivilrechtlichen Wohnsitzes für mündige Ausländerinnen und Ausländer, die
-elternlos sind oder deren Eltern im Ausland wohnen; vorbehalten bleibt litera d,
-der Kanton, in dem mündige Lernende mindestens zwei Jahre ununterbrochen gewohnt haben
-und, ohne gleichzeitig in Ausbildung zu sein, finanziell unabhängig gewesen sind; als Erwerbstätigkeit gelten auch die Führung eines Familienhaushaltes und das Leisten von Militärdienst, und
-in allen übrigen Fällen der Kanton, in dem sich der zivilrechtliche Wohnsitz der Eltern befindet beziehungsweise der Sitz der zuletzt zuständigen Vormundschaftsbehörde.
+der Kanton des zivilrechtlichen Wohnsitzes für mündige Ausländerinnen und Ausländer,
+die elternlos sind oder deren Eltern im Ausland wohnen; vorbehalten bleibt litera d,
+der Kanton, in dem mündige Lernende mindestens zwei Jahre ununterbrochen gewohnt
+haben und, ohne gleichzeitig in Ausbildung zu sein, finanziell unabhängig gewesen sind;
+als Erwerbstätigkeit gelten auch die Führung eines Familienhaushaltes und das Leisten
+von Militärdienst, und
+in allen übrigen Fällen der Kanton, in dem sich der zivilrechtliche Wohnsitz der Eltern
+befindet beziehungsweise der Sitz der zuletzt zuständigen Vormundschaftsbehörde.
 
 II. Beiträge
 Art. 5
@@ -110,9 +114,10 @@ Für die Abgeltung gelten Pauschalbeiträge, abgestuft nach dem Ausbildungsmodel
 2
 Für die Festlegung der Höhe der Beiträge gelten folgende Grundsätze:
 a)
-Es werden die durchschnittlichen Ausbildungskosten pro Lernenden und Jahr ermittelt. Massgeblich für die Festlegung der Beiträge sind die durchschnittlichen Netto-Ausbildungskosten,
-das heisst die Betriebs- und Infrastrukturkosten abzüglich allfälliger Schulgelder und allfälliger Beiträge Dritter. Bei Vollzeitschulen werden zudem die Bundesbeiträge abgezogen.
-b) Für den Infrastrukturaufwand wird ein pauschaler Prozentsatz der Summe der Nettobetriebskosten gemäss litera a angerechnet. Dieser wird im Anhang festgelegt.
+Es werden die durchschnittlichen Ausbildungskosten pro Lernenden und Jahr ermittelt.
+Massgeblich für die Festlegung der Beiträge sind die durchschnittlichen Netto-Ausbildungskosten, das heisst die Betriebs- und Infrastrukturkosten abzüglich allfälliger Schulgelder und allfälliger Beiträge Dritter. Bei Vollzeitschulen werden zudem die Bundesbeiträge abgezogen.
+b)
+Für den Infrastrukturaufwand wird ein pauschaler Prozentsatz der Summe der Nettobetriebskosten gemäss litera a angerechnet. Dieser wird im Anhang festgelegt.
 c)
 Die Beiträge im Rahmen der Vereinbarung liegen bei 90 Prozent der ermittelten durchschnittlichen Netto-Ausbildungskosten pro Lernenden und pro Jahr.
 1
@@ -134,10 +139,12 @@ Konferenz der Vereinbarungskantone bezüglich weiterer Leistungen gemäss Abs. 2
 Weitere Leistungen, die zwischen den Kantonen abgegolten werden, sind insbesondere
 a)
 überbetriebliche Kurse,
-b) interkantonale Fachkurse,
+b)
+interkantonale Fachkurse,
 c)
 Qualifikationsverfahren,
-d) Nachholbildung,
+d)
+Nachholbildung,
 e)
 individuelle Begleitung in der zweijährigen Grundbildung.
 1
@@ -167,7 +174,9 @@ Berufsfachschulvereinbarung
 Ihr obliegen die Aufgaben
 a)
 die Beiträge gemäss Art. 5 festzulegen, und
-b) Regelungen und Höhe der Beiträge für die Abgeltung von Leistungen nach Art. 6 Abs. 2 festzulegen.
+b)
+Regelungen und Höhe der Beiträge für die Abgeltung von Leistungen nach Art. 6 Abs. 2
+festzulegen.
 
 Beschlüsse gemäss Abs. 2 literae a und b bedürfen der Mehrheit von zwei Dritteln der Konferenzmitglieder.
 4
@@ -185,10 +194,12 @@ Die Geschäftsstelle wird vom Generalsekretariat der EDK geführt.
 Der Geschäftsstelle obliegen insbesondere die folgenden Aufgaben:
 a)
 die regelmässige Erhebung der Kosten,
-b) die Überprüfung und Ausarbeitung von Vorschlägen für die Anpassung der Beiträge,
+b)
+die Überprüfung und Ausarbeitung von Vorschlägen für die Anpassung der Beiträge,
 c)
 die Information der Vereinbarungskantone,
-d) Koordinationsaufgaben und
+d)
+Koordinationsaufgaben und
 e)
 die Regelung von Verfahrensfragen.
 
@@ -991,5 +1002,157 @@ Entscheid der Konferenz der Vereinbarungskantone BFSV vom 26. Oktober 2018; sofo
 von Bildungsleistungen mit ein. Dies ist auch der Fall, wenn eine Schule bereits bestehende formalisierte Gefässe benutzt, um die ergänzende Bildung anzubieten.
 
 11)
+
+2
+
+Anhang 6 419.750
+
+Berufsfachschulvereinbarung
+
+Anhang zur Interkantonalen Vereinbarung über die Beiträge an die
+Ausbildungskosten in der beruflichen Grundbildung (Berufsfachschulvereinbarung, BFSV) 1)
+Schuljahr 2021/2022
+1. Angebote und Tarife
+Umfang
+
+Brückenangebote
+
+Schulischer Anteil
+1 - 2,5 Tage pro Woche
+
+7’800
+
+Schulischer Anteil
+3 - 5 Tage pro Woche
+
+14’400
+
+Berufsfachschule 3)
+
+Einzeljahreslektion 4)
+
+1 - 7 Jahreslektionen
+
+Teilzeit 5)
+
+Duale Lehre (1 - 2 Tage) oder
+Nachholbildung gemäss
+Art. 32 BBV
+
+7’800
+
+Lehrwerkstätten, HMS, Basislehrjahr
+
+14’400
+
+Vollzeit
+Berufsmaturität
+nach der Lehre
+
+Hinweise
+
+Tarif 2) pro
+Schuljahr
+
+Angebotsbereich
+
+970 pro
+Jahreslektion
+
+Vollzeit 1 Jahr 6)
+14’400
+berufsbegleitend,
+2 Jahre 6)
+
+7’800
+
+überbetriebliche
+Kurse (üK)
+
+Pauschale pro
+üK-Teilnehmertag 7)
+
+Reglement zur Subventionierung
+von üK vom 16. 09. 2010
+
+http://www.
+sbbk.ch/dyn/
+21108.php
+
+Interkantonale
+Fachkurse (IFK)
+
+Tarif festgelegt aufgrund Vorjahresrechnung
+
+Leistungsvereinbarungen zwischen
+Anbieter und SBBK
+
+http://www.
+sbbk.ch/dyn/
+20862.php
+
+Qualifikationsverfahren 8)
+
+Pauschale für administ- Reguläres Verfahren gemäss
+rativen Aufwand
+Art. 30 BBV
+
+150 pro Qualifikationsverfahren
+
+1) Entscheid der Vereinbarungskantone BFSV vom 25. Oktober 2019, Inkrafttreten per 1. August 2021.
+2) Die Basis für die Beiträge bilden die Ergebnisse der Erhebung des SBFI und des BfS für die Jahre 2015 bis 2017. In diesen Beiträgen ist ein pauschaler
+
+Infrastrukturaufwand in der Höhe von 10% der Nettobetriebskosten enthalten (gemäss Art. 5 Abs. 2 lit. b).
+Das schulische Grundangebot der beruflichen Grundbildung ist vollumfänglich in den Tarifen enthalten. Dieses umfasst folgende Leistungen, die für die Lernenden unentgeltlich zu erbringen sind:
+- lehrbegleitende Berufsmaturität
+- individuelle Begleitung (bei EBA-Ausbildungen)
+- üK (bei Vollzeitausbildungen)
+4)
+Beim Besuch von weniger als 8 Lektionen pro Woche kommt der Einzellektionentarif zur Anwendung.
+5) In Fällen, in denen der berufliche und der allgemeinbildende Unterricht an zwei verschiedenen ausserkantonalen Orten stattfindet, ist maximal der ordentliche
+Tarif fällig. Die Aufteilung wird zwischen den beteiligten Kantonen geregelt.
+6) Andere Formen: Beitrag je nach Dauer (Gesamtbeitrag über die ganze Dauer CHF 14’400).
+7) Entscheid der Konferenz der Vereinbarungskantone BFSV vom 26. Oktober 2007.
+8) Entscheid der Konferenz der Vereinbarungskantone BFSV vom 26. Oktober 2012, Inkrafttreten per 1. August 2013.
+3)
+
+1
+
+Anhang 6 419.750
+
+Berufsfachschulvereinbarung
+
+Angebotsbereich
+
+Umfang
+
+Hinweise
+
+Teilpauschalen pro
+Phase 9)
+
+Validierungsverfahren gemäss
+Art. 31 BBV
+
+Tarif 2) pro
+Schuljahr
+Maximal
+7’800 pro
+Validierungsverfahren
+
+2. Stichdatum
+Stichdatum für die Ermittlung der Schülerzahl ist der 15. November. Lernende, die nach Auflösung des
+Lehrvertrags vor dem Stichtag den Berufsfachschulunterricht während einer vom Schulortkanton bestimmten Zeit weiterhin besuchen, werden interkantonal nicht verrechnet.
+
+3. Zahlungspflichtiger Kanton bei einer nicht formalisierten Bildung (ohne Lehrvertrag) 10)
+Wird der Weg zum Qualifikationsverfahren im Rahmen einer «nicht formalisierten Bildung» gemäss
+Art. 17 Abs. 5 BBG bzw. «ausserhalb eines geregelten Bildungsganges» gemäss Art. 32 BBV 11) (= ohne
+Lehrvertrag) absolviert, gilt für die Angebote und Tarife gemäss Abschnitt 1 in diesem Anhang derjenige Kanton als zahlungspflichtig, in welchem die Kandidatin/der Kandidat seinen aktuellen zivilrechtlichen Wohnsitz hat. Stichtag ist der Tag der Zulassung zum Qualifikationsverfahren.
+
+9) Gemäss Empfehlung SBBK-Vorstand vom 15. März 2012 betreffend interkantonale Abgeltung von Validierungsverfahren.
+10) Entscheid der Konferenz der Vereinbarungskantone BFSV vom 26. Oktober 2018; sofort in Kraft getreten.
+11) «Nicht formalisierte Bildung» bzw. «ausserhalb eines geregelten Bildungsganges» schliesst per definitionem die ergänzende Bildung bei der Validierung
+
+von Bildungsleistungen mit ein. Dies ist auch der Fall, wenn eine Schule bereits bestehende formalisierte Gefässe benutzt, um die ergänzende Bildung anzubieten.
 
 2
