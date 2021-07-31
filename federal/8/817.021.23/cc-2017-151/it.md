@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/151"
 title: "Ordinanza del DFI del 16 dicembre 2016 concernente i livelli massimi per i residui di antiparassitari nei o sui prodotti di origine vegetale e animale (OAOVA)"
 short: "OAOVA"
 lang: "it"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/151/20200701/it/xml/fedlex-data-admin-ch-eli-cc-2017-151-20200701-it-xml-1.xml"
+version: "2021-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/151/20210801/it/xml/fedlex-data-admin-ch-eli-cc-2017-151-20210801-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFI<br>concernente i livelli massimi per i residui di antiparassit
 
 (OAOVA)
 
-del 16 dicembre 2016 (Stato 1° luglio 2020)
+del 16 dicembre 2016 (Stato 1° agosto 2021)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -227,12 +227,28 @@ Alle sostanze attive di questa tabella non si applicano livelli massimi per i re
 |---|---|
 | Sostanza attiva | Osservazioni |
 | 1-decanolo |  |
-| Adoxophyes orana GV |  |
-| Silicato di alluminio (caolino) |  |
 | Acetato di ammonio |  |
+| Aceto di sidro |  |
+| Aceto di vino |  |
+| Acidi grassi: acido decanoico |  |
+| Acidi grassi: acido eptanoico |  |
+| Acidi grassi: acido laurico |  |
+| Acidi grassi: acido oleico, incluso etiloleato |  |
+| Acidi grassi: acido ottanoico |  |
+| Acidi grassi: acido pelargonico |  |
+| Acidi grassi: C7-C20 |  |
+| Acidi grassi: metilestere di acidi grassi |  |
+| Acido acetico |  |
+| Acido benzoico |  |
+| Acido folico |  |
+| Acido solforico argilla |  |
+| Adoxophyes orana GV |  |
+| Alcoli grassi / alcoli alifatici |  |
+| Alluminiosilicato di sodio |  |
 | *Ampelomyces quisqualis* |  |
-| Virus della granulosi della carpocapsa |  |
+| Anidride carbonica |  |
 | *Aureobasidium pullulans* |  |
+| *Bacillus amyloliquefaciens, ceppo FZB24* |  |
 | *Bacillus firmus* |  |
 | *Bacillus subtilis* |  |
 | *Bacillus thuringiensis* |  |
@@ -243,91 +259,79 @@ Alle sostanze attive di questa tabella non si applicano livelli massimi per i re
 | *Beauveria bassiana* |  |
 | *Beauveria brongniartii* |  |
 | Benoxacor |  |
-| Acido benzoico |  |
-| Estratto di ortica |  |
+| Bicarbonato di potassio |  |
+| Calcare |  |
 | Carbonato di calcio |  |
 | Cloquintocet-mexyl |  |
+| Cloridrato di trimetilammina |  |
 | *Coniothyrium minitans* |  |
 | COS-OGA |  |
-| Solfato ferroso |  |
-| Fosfato di ferro (III) |  |
-| Solfato ferrico |  |
-| Latte scremato (latte magro) |  |
-| Acido acetico |  |
+| Estratto di aglio |  |
+| Estratto di albero del tè |  |
+| Estratto di alghe marine |  |
+| Estratto di equiseto |  |
+| Estratto di ortica |  |
+| Estratto di quassia |  |
 | Etilene |  |
-| Olio di eucalipto |  |
-| Alcoli grassi / alcoli alifatici |  |
-| Acidi grassi: acido laurico |  |
-| Acidi grassi: C7-C20 |  |
-| Acidi grassi: acido decanoico |  |
-| Acidi grassi: metilestere di acidi grassi |  |
-| Acidi grassi: acido eptanoico |  |
-| Acidi grassi: acido ottanoico |  |
-| Acidi grassi: acido oleico, incluso etiloleato |  |
-| Acidi grassi: acido pelargonico |  |
-| Acido folico |  |
+| Eugenolo |  |
+| Farina fossile (terra diatomacea) |  |
+| Fosfato di ferro (III) |  |
+| Geraniolo |  |
 | Gibberellina |  |
 | *Glicladium catenulatum* |  |
-| Olio di menta verde |  |
 | *Helicoverpa armigera Nucleopolyhedrovirus* |  |
 | Heptamaloxyloglucan |  |
-| Isoxadifen-etile |  |
-| Bicarbonato di potassio |  |
 | Ioduro di potassio |  |
-| Tiocianato di potassio |  |
-| Triioduro di potassio |  |
-| Calcare |  |
-| Farina fossile (terra diatomacea) |  |
-| Estratto di aglio |  |
-| Anidride carbonica |  |
+| Isoxadifen-etile |  |
 | Laminarina |  |
+| Latte scremato (latte magro) |  |
 | Maltodestrina |  |
 | Mefenpir-dietile |  |
 | *Metarhizium anisopliae* |  |
 | Metil nonil chetone |  |
-| Siero di latte |  |
-| Alluminiosilicato di sodio |  |
-| Aceto di sidro |  |
 | *Oleum foeniculi* (olio di finocchio) |  |
-| *Paecilomyces fumosoroseus* |  |
-| *Paecilomyces lilacinus* |  |
+| Oli vegetali: citronnellolo |  |
+| Oli vegetali: eugenolo da essenza di garofano |  |
+| Oli vegetali: olio di colza |  |
+| Oli vegetali: olio essenziale di arancio |  |
+| Olio di eucalipto |  |
+| Olio di gaultheria |  |
+| Olio di menta |  |
+| Olio di menta verde |  |
 | Olio di paraffina (CAS 64742-46-7) |  |
 | Olio di paraffina (CAS 72623-86-0) |  |
 | Olio di paraffina (CAS 8042-47-5) |  |
 | Olio di paraffina (CAS 97862-82-3) |  |
-| Pepe |  |
-| Olio di menta |  |
-| Oli vegetali: citronnellolo |  |
-| Oli vegetali: eugenolo da essenza di garofano |  |
-| Oli vegetali: olio essenziale di arancio |  |
-| Oli vegetali: olio di colza |  |
+| Olio di sesamo raffinato |  |
+| *Paecilomyces fumosoroseus* |  |
+| *Paecilomyces lilacinus* |  |
 | Pareti cellulari di Saccharomyces cerevisiae ceppo LAS117 |  |
+| Pepe |  |
 | *Phlebia gigantea* |  |
 | *Photorhabdus luminescens* |  |
 | *Pseudomonas chlororaphis* |  |
 | *Pseudomonas* sp. (DSMZ 13134) |  |
-| Sabbia di quarzo |  |
-| Estratto di quassia |  |
 | Repellenti: farina di sangue |  |
-| Repellenti: olio di pesce |  |
 | Repellenti: grasso di pecora |  |
+| Repellenti: olio di pesce |  |
 | Repellenti: tallolo |  |
-| Terpenoid blend QRD 460 |  |
-| Estratto di equiseto |  |
-| Virus della granulosi della capua |  |
-| Acido solforico argilla |  |
-| Estratto di alghe marine |  |
-| Olio di sesamo raffinato |  |
+| Sabbia di quarzo |  |
+| Siero di latte |  |
+| Silicato di alluminio (caolino) |  |
+| Solfato ferrico |  |
+| Solfato ferroso |  |
 | *Streptomyces griseoviridis* |  |
-| Estratto di albero del tè |  |
-| Cloridrato di trimetilammina |  |
+| Terpenoid blend QRD 460 |  |
+| Timolo |  |
+| Tiocianato di potassio |  |
+| Triioduro di potassio |  |
 | *Verticillium lecanii* |  |
 | Vino |  |
-| Aceto di vino |  |
-| Zucchero bianco |  |
-| Olio di gaultheria |  |
+| Virus della granulosi della capua |  |
+| Virus della granulosi della carpocapsa |  |
 | *Xenorhabdus bovienii* |  |
 | Zolfo |  |
+| Zucchero bianco |  |
 
 Allegato 4
 
@@ -402,4 +406,4 @@ In questa tabella sono elencate combinazioni di sostanza attiva e prodotto per l
 [^18]: Introdotto dal n. I dell’O dell’USAV del 12 mar. 2018, in vigore dal 1° mag. 2018 (RU 2018 1281).
 [^19]: Introdotto dal n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2239).
 [^20]: Regolamento (CE) n. 396/2005 del Parlamento europeo e del Consiglio, del 23 febbraio 2005, concernente i livelli massimi di residui di antiparassitari nei o sui prodotti alimentari e mangimi di origine vegetale e animale e che modifica la direttiva 91/414/CEE del Consiglio, GU L 70 del 16.3.2005, pag. 1, modificato da ultimo dal regolamento (UE) n. 2018/1049; GU L 189 del 26.07.2018, pag. 9.
-[^21]: Il contenuto della lista dei livelli massimi consentiti per i residui di antiparassitari non viene pubblicato nella RU. La lista può essere consultata gratuitamente presso l’Ufficio federale della sicurezza alimentare e di veterinaria, Schwarzenburgstrasse 155, 3003 Berna oppure su Internet www.usav.admin.ch > Alimenti e nutrizione > Basi legali ed esecutive > Legislazione. Si applica la versione del 1° luglio 2020.
+[^21]: Il contenuto della lista dei livelli massimi consentiti per i residui di antiparassitari non viene pubblicato nella RU. La lista può essere consultata gratuitamente presso lʼUfficio federale della sicurezza alimentare e di veterinaria, Schwarzenburgstrasse 155, 3003 Berna, o su Internet su www.usav.admin.ch > Alimenti e nutrzione > Basi legali ed esecutive > Legislazione. Si applica la versione del 1° ago. 2021.
