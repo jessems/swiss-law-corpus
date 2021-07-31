@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1974/2151_2151_2151"
 title: "Convenzione del 4 novembre 1950 per la salvaguardia dei diritti dell'uomo e delle libertà fondamentali (CEDU)"
 short: "CEDU"
 lang: "it"
-version: "2012-02-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/2151_2151_2151/20120223/it/xml/fedlex-data-admin-ch-eli-cc-1974-2151_2151_2151-20120223-it-xml-1.xml"
+version: "2021-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/2151_2151_2151/20210801/it/xml/fedlex-data-admin-ch-eli-cc-1974-2151_2151_2151-20210801-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 RU **1974** 2151; FF **1974** I 1008
 
-Traduzione*[^1]*
+Traduzione
 
-Convenzione per la salvaguardia dei diritti <br>dell’uomo e delle libertà fondamentali
+Convenzione per la salvaguardia dei diritti <br>dell’uomo e delle libertà fondamentali**[^1]**
 
 Conchiusa a Roma il 4 novembre 1950
 
@@ -26,7 +26,7 @@ Istrumento di ratificazione depositato dalla Svizzera il 28 novembre 1974
 
 Entrata in vigore per la Svizzera il 28 novembre 1974
 
-(Stato 23 febbraio 2012)
+(Stato 1° agosto 2021)
 
 I Governi firmatari, Membri del Consiglio dell’Europa,
 
@@ -38,7 +38,9 @@ considerato che il fine del consiglio dell’Europa è quello di realizzare una 
 
 riaffermato il loro profondo attaccamento a queste libertà fondamentali che costituiscono le basi stesse della giustizia e della pace nel mondo e il cui mantenimento si fonda essenzialmente, da una parte, su un regime politico veramente democratico e, dall’altra, su una concezione comune e un comune rispetto dei Diritti dell’uomo a cui essi si appellano;
 
-risoluti, in quanto Governi di Stati europei animati da uno stesso spirito e forti di un patrimonio comune di tradizioni e di ideali politici, di rispetto della libertà e di preminenza di diritto, a prendere le prime misure adatte ad assicurare la garanzia collettiva di certi diritti enunciati nella Dichiarazione Universale,
+risoluti, in quanto Governi di Stati europei animati da uno stesso spirito e forti di un patrimonio comune di tradizioni e di ideali politici, di rispetto della libertà e di preminenza di diritto, a prendere le prime misure adatte ad assicurare la garanzia collettiva di certi diritti enunciati nella Dichiarazione Universale;
+
+affermando che spetta in primo luogo alle Alte Parti contraenti, conformemente al principio di sussidiarietà, garantire il rispetto dei diritti e delle libertà definiti nella presente Convenzione e nei suoi protocolli e che, nel fare ciò, esse godono di un margine di apprezzamento, sotto il controllo della Corte europea dei diritti dell’uomo istituita dalla presente Convenzione,[^3]
 
 hanno convenuto quanto segue:
 
@@ -178,7 +180,7 @@ Nessuna disposizione della presente Convenzione può essere interpretata come im
 
 Le limitazioni che, in base alla presente Convenzione, sono poste a detti diritti e libertà non possono essere applicate che per lo scopo per il quale sono state previste.
 
-# Titolo II:[^3] Corte europea dei diritti dell’uomo
+# Titolo II:[^4] Corte europea dei diritti dell’uomo
 
 ###### Art. 19 Istituzione della Corte
 
@@ -188,37 +190,37 @@ Al fine di assicurare il rispetto degli impegni derivanti dalla Convenzione e da
 
 La Corte si compone di un numero di giudici eguale a quello delle Alte Parti contraenti.
 
-###### Art. 21 Condizioni per l’esercizio delle funzioni
+###### Art. 21[^5] Condizioni per l’esercizio delle funzioni
 
 <sup>1.</sup> I giudici devono godere della più alta considerazione morale e possedere i requisiti richiesti per l’esercizio delle più alte funzioni giudiziarie o essere giuristi di riconosciuta competenza.
 
-<sup>2.</sup> I giudici siedono in Corte a titolo individuale.
+<sup>2.</sup> I candidati devono avere meno di 65 anni di età alla data in cui la lista di tre candidati deve pervenire all’Assemblea parlamentare in virtù dell’articolo 22.
 
-<sup>3.</sup> Durante il loro mandato, i giudici non possono svolgere alcuna attività incompatibile con le esigenze di autonomia, di imparzialità o di disponibilità richieste per un’attività esercitata a tempo pieno; tutte le controversie derivanti dall’applicazione del presente paragrafo vengono decise dalla Corte.
+<sup>3.</sup> I giudici siedono in Corte a titolo individuale.
+
+<sup>4.</sup> Durante il loro mandato, i giudici non possono svolgere alcuna attività incompatibile con le esigenze di autonomia, di imparzialità o di disponibilità richieste per un’attività esercitata a tempo pieno; tutte le controversie derivanti dall’applicazione del presente paragrafo vengono decise dalla Corte.
 
 ###### Art. 22 Elezione dei giudici
 
 <sup>1.</sup> I giudici vengono eletti dall’Assemblea parlamentare per ciascuna Alta Parte contraente, a maggioranza dei voti espressi, su una lista di tre candidati presentata dall’Alta Parte contraente.
 
-<sup>2.</sup> …[^4]
+<sup>2.</sup> …[^6]
 
-###### Art. 23[^5] Durata del mandato e revoca
+###### Art. 23[^7] Durata del mandato e revoca
 
 <sup>1.</sup> I giudici vengono eletti per un periodo di nove anni. Essi non sono rieleggibili.
 
-<sup>2.</sup> Il mandato dei giudici termina con il raggiungimento del settantesimo anno di età.
+<sup>2.</sup> I giudici restano in carica sino alla loro sostituzione. Gli stessi continuano tuttavia ad occuparsi delle cause di cui sono già investiti.
 
-<sup>3.</sup> I giudici restano in carica sino alla loro sostituzione. Gli stessi continuano tuttavia ad occuparsi delle cause di cui sono già investiti.
+<sup>3.</sup> Nessun giudice può essere revocato dall’incarico se non quando gli altri giudici decidono, a maggioranza dei due terzi, che lo stesso non soddisfa più le condizioni richieste.
 
-<sup>4.</sup> Nessun giudice può essere revocato dall’incarico se non quando gli altri giudici decidono, a maggioranza dei due terzi, che lo stesso non soddisfa più le condizioni richieste.
-
-###### Art. 24[^6] Cancelleria e relatori
+###### Art. 24[^8] Cancelleria e relatori
 
 <sup>1.</sup> La Corte dispone di una cancelleria le cui funzioni e organizzazione sono stabilite dal regolamento della Corte.
 
 <sup>2.</sup> Quando siede nella composizione di giudice unico, la Corte è assistita da relatori che svolgono le loro funzioni sotto la supervisione del presidente della Corte. Essi fanno parte della cancelleria della Corte.
 
-###### Art. 25[^7] Assemblea plenaria della Corte[^8]
+###### Art. 25[^9] Assemblea plenaria della Corte[^10]
 
 La Corte riunita in Assemblea plenaria:
 
@@ -227,9 +229,9 @@ La Corte riunita in Assemblea plenaria:
 - c) elegge i presidenti delle sezioni della Corte; questi possono essere rieletti;
 - d) adotta il regolamento della Corte;
 - e) elegge il cancelliere e uno o più vice-cancellieri;
-- f)[^9] presenta l’istanza di cui al paragrafo 2 dell’articolo 26.
+- f)[^11] presenta l’istanza di cui al paragrafo 2 dell’articolo 26.
 
-###### Art. 26[^10] Giudice unico, comitati, sezioni e sezione allargata
+###### Art. 26[^12] Giudice unico, comitati, sezioni e sezione allargata
 
 <sup>1.</sup> Per l’esame dei casi ad essa rimessi, la Corte siede nella composizione di giudice unico, in comitati composti da tre giudici, in sezioni composte da sette giudici e in una sezione allargata composta da diciassette giudici. Le sezioni della Corte istituiscono i comitati per un periodo di tempo determinato.
 
@@ -241,7 +243,7 @@ La Corte riunita in Assemblea plenaria:
 
 <sup>5.</sup> Fanno parte della sezione allargata anche il presidente della Corte, i vice-presidenti, i presidenti delle sezioni ed altri giudici designati conformemente al regolamento della Corte. Quando una causa è deferita alla sezione allargata in virtù dell’articolo 43, non può sedere nessun giudice della sezione che ha emesso il giudizio, ad eccezione del presidente della sezione e del giudice che abbia partecipato al giudizio a titolo dell’Alta Parte interessata.
 
-###### Art. 27[^11] Competenza dei giudici unici
+###### Art. 27[^13] Competenza dei giudici unici
 
 <sup>1.</sup> Un giudice unico può dichiarare irricevibile o cancellare dal ruolo un ricorso individuale presentato in virtù dell’articolo 34 nei casi in cui tale decisione può essere presa senza ulteriore esame.
 
@@ -249,7 +251,7 @@ La Corte riunita in Assemblea plenaria:
 
 <sup>3.</sup> Se non dichiara irricevibile o non cancella dal ruolo un ricorso, il giudice unico lo trasmette a un comitato o a una sezione per ulteriore esame.
 
-###### Art. 28[^12] Competenza dei comitati
+###### Art. 28[^14] Competenza dei comitati
 
 <sup>1.</sup>
 
@@ -264,27 +266,27 @@ Un comitato investito di un ricorso individuale presentato in virtù dell’arti
 
 ###### Art. 29 Decisioni delle sezioni sulla ricevibilità e il merito
 
-<sup>1.</sup> Se non viene presa alcuna decisione in virtù degli articoli 27 e 28 e non viene emessa alcuna sentenza in virtù dell’articolo 28, una sezione si pronuncia sulla ricevibilità e sul merito dei ricorsi individuali presentati in virtù dell’articolo 34. La decisione sulla ricevibilità può essere adottata separatamente.[^13]
+<sup>1.</sup> Se non viene presa alcuna decisione in virtù degli articoli 27 e 28 e non viene emessa alcuna sentenza in virtù dell’articolo 28, una sezione si pronuncia sulla ricevibilità e sul merito dei ricorsi individuali presentati in virtù dell’articolo 34. La decisione sulla ricevibilità può essere adottata separatamente.[^15]
 
-<sup>2.</sup> Una sezione si pronuncia sulla ricevibilità ed il merito dei ricorsi interstatali presentati in virtù dell’articolo 33. Salvo decisione contraria della Corte per casi eccezionali, la decisione sulla ricevibilità viene adottata separatamente.[^14]
+<sup>2.</sup> Una sezione si pronuncia sulla ricevibilità ed il merito dei ricorsi interstatali presentati in virtù dell’articolo 33. Salvo decisione contraria della Corte per casi eccezionali, la decisione sulla ricevibilità viene adottata separatamente.[^16]
 
-<sup>3.</sup> …[^15]
+<sup>3.</sup> …[^17]
 
 ###### Art. 30 Trasferimento di competenza alla sezione allargata
 
-Se la causa pendente innanzi ad una sezione solleva una questione grave relativa all’interpretazione della Convenzione o dei suoi Protocolli, o se la soluzione di una questione può portare ad una contraddizione rispetto ad una sentenza precedentemente emessa dalla Corte, la sezione in qualsiasi momento precedente all’emissione della sua sentenza può trasferire la competenza alla sezione allargata, a meno che una delle Parti non si opponga.
+Se la causa pendente innanzi ad una sezione solleva una questione grave relativa all’interpretazione della Convenzione o dei suoi Protocolli, o se la soluzione di una questione può portare ad una contraddizione rispetto ad una sentenza precedentemente emessa dalla Corte, la sezione in qualsiasi momento precedente all’emissione della sua sentenza può trasferire la competenza alla sezione allargata ...[^18] .
 
 ###### Art. 31 Poteri della sezione allargata
 
 La sezione allargata:
 
 - a) si pronuncia sui ricorsi presentati in virtù dell’articolo 33 o dell’articolo 34 allorquando la causa le è stata deferita da una sezione in virtù dell’articolo 30 o quando la causa le è stata rimessa in virtù dell’articolo 43;
-- b)[^16] si pronuncia sulle questioni per le quali il Comitato dei Ministri ha adito la Corte in virtù dell’articolo 46, paragrafo 4; e
-- c)[^17] esamina le richieste di parere presentate in virtù dell’articolo 47.
+- b)[^19] si pronuncia sulle questioni per le quali il Comitato dei Ministri ha adito la Corte in virtù dell’articolo 46, paragrafo 4; e
+- c)[^20] esamina le richieste di parere presentate in virtù dell’articolo 47.
 
 ###### Art. 32 Competenza della Corte
 
-<sup>1.</sup> La competenza della Corte si estende a tutte le questioni riguardanti l’interpretazione e l’applicazione della Convenzione e dei suoi Protocolli che le verranno sottoposte nei termini previsti dagli articoli 33, 34, 46 e 47.[^18]
+<sup>1.</sup> La competenza della Corte si estende a tutte le questioni riguardanti l’interpretazione e l’applicazione della Convenzione e dei suoi Protocolli che le verranno sottoposte nei termini previsti dagli articoli 33, 34, 46 e 47.[^21]
 
 <sup>2.</sup> In caso di contestazione sulla competenza della Corte, la decisione sul punto spetta alla Corte.
 
@@ -312,7 +314,7 @@ La Corte non prende in considerazione alcun ricorso individuale presentato in vi
 La Corte dichiara irricevibile ogni ricorso individuale presentato in virtù dell’articolo 34 qualora:
 
 - a) lo ritenga incompatibile con le disposizioni della Convenzione o dei suoi Protocolli, o manifestamente infondato o abusivo; o
-- b)[^19] il ricorrente non abbia subito alcun pregiudizio significativo, a meno che il rispetto dei diritti dell’uomo garantiti dalla Convenzione e dai suoi Protocolli non esiga l’esame del merito del ricorso e purché ciò non comporti la reiezione di un ricorso che non sia stato debitamente esaminato da un tribunale nazionale.
+- b)[^22] il ricorrente non abbia subito alcun pregiudizio significativo, a meno che il rispetto dei diritti dell’uomo garantiti dalla Convenzione e dai suoi Protocolli non esiga l’esame del merito del ricorso ...[^23].
 
 <sup>4.</sup> La Corte respinge tutti i ricorsi irricevibili ai sensi del presente articolo. Può procedere in tal senso in ogni fase della procedura.
 
@@ -322,7 +324,7 @@ La Corte dichiara irricevibile ogni ricorso individuale presentato in virtù del
 
 <sup>2.</sup> Nell’interesse di una buona amministrazione della giustizia, il presidente della Corte può invitare un’Alta Parte contraente che non è parte o ogni altra persona interessata che non sia il ricorrente a presentare osservazioni scritte o a prendere parte alle udienze.
 
-<sup>3.</sup> Per tutte le cause rimesse ad una sezione o alla sezione allargata, il Commissario per i Diritti dell’Uomo del Consiglio d’Europa può presentare osservazioni scritte e prendere parte alle udienze.[^20]
+<sup>3.</sup> Per tutte le cause rimesse ad una sezione o alla sezione allargata, il Commissario per i Diritti dell’Uomo del Consiglio d’Europa può presentare osservazioni scritte e prendere parte alle udienze.[^24]
 
 ###### Art. 37 Cancellazione dei ricorsi dal ruolo
 
@@ -338,11 +340,11 @@ La Corte continua tuttavia ad esaminare il ricorso se il rispetto dei diritti de
 
 <sup>2.</sup> La Corte può decidere di reiscrivere un ricorso nel ruolo allorquando ritenga che le circostanze lo giustifichino.
 
-###### Art. 38[^21] Esame della causa
+###### Art. 38[^25] Esame della causa
 
 La Corte esamina la causa con i rappresentanti delle parti e, nel caso in cui sia necessario, procede a un’indagine, per la cui conduzione efficace le Alte Parti contraenti interessate forniranno tutte le agevolazioni necessarie.
 
-###### Art. 39[^22] Composizione amichevole
+###### Art. 39[^26] Composizione amichevole
 
 <sup>1.</sup> In qualsiasi momento della procedura, la Corte può mettersi a disposizione delle parti interessate al fine di giungere ad una composizione amichevole della causa che si ispiri al rispetto dei diritti dell’uomo riconosciuti dalla Convenzione e dai suoi Protocolli.
 
@@ -394,7 +396,7 @@ La sentenza di una sezione diviene definitiva:
 
 <sup>2.</sup> Se una sentenza non esprime, nella sua totalità o in parte, l’opinione unanime dei giudici, ogni giudice ha il diritto di allegare la sua opinione separata.
 
-###### Art. 46[^23] Forza vincolante ed esecuzione delle sentenze
+###### Art. 46[^27] Forza vincolante ed esecuzione delle sentenze
 
 <sup>1.</sup> Le Alte Parti contraenti si impegnano a conformarsi alla sentenza definitiva della Corte per le controversie di cui sono parti.
 
@@ -432,9 +434,9 @@ Le spese di funzionamento della Corte sono a carico del Consiglio d’Europa.
 
 ###### Art. 51 Privilegi e immunità dei giudici
 
-I giudici, durante l’esercizio delle loro funzioni, godono dei privilegi e delle immunità previsti dall’articolo 40 dello Statuto del Consiglio d’Europa[^24] e dagli accordi conclusi in virtù di detto articolo.
+I giudici, durante l’esercizio delle loro funzioni, godono dei privilegi e delle immunità previsti dall’articolo 40 dello Statuto del Consiglio d’Europa[^28] e dagli accordi conclusi in virtù di detto articolo.
 
-# Titolo III:[^25] Disposizioni diverse
+# Titolo III:[^29] Disposizioni diverse
 
 ###### Art. 52 Richieste del Segretario generale
 
@@ -446,7 +448,7 @@ Nessuna delle disposizioni della presente Convenzione può essere interpretata c
 
 ###### Art. 54 Poteri del Comitato dei Ministri
 
-Nessuna disposizione della presente Convenzione porta pregiudizio ai poteri conferiti al Comitato dei Ministri dallo Statuto del Consiglio d’Europa.[^26]
+Nessuna disposizione della presente Convenzione porta pregiudizio ai poteri conferiti al Comitato dei Ministri dallo Statuto del Consiglio d’Europa.[^30]
 
 ###### Art. 55 Rinuncia ad altri mezzi di risoluzione delle controversie
 
@@ -482,17 +484,17 @@ Le Alte Parti Contraenti rinunziano reciprocamente, salvo compromesso speciale, 
 
 <sup>1.</sup> La presente Convenzione è aperta alla firma dei Membri del Consiglio d’Europa. Essa sarà ratificata. Le ratifiche saranno depositate presso il Segretario Generale del Consiglio d’Europa.
 
-<sup>2.</sup> L’Unione europea può aderire alla presente Convenzione.[^27]
+<sup>2.</sup> L’Unione europea può aderire alla presente Convenzione.[^31]
 
-<sup>3.</sup> La presente Convenzione entrerà in vigore dopo il deposito di dieci strumenti di ratifica.[^28]
+<sup>3.</sup> La presente Convenzione entrerà in vigore dopo il deposito di dieci strumenti di ratifica.[^32]
 
-<sup>4.</sup> Per ogni firmatario che la ratificherà successivamente, la Convenzione entrerà in vigore dal momento del deposito dello strumento di ratifica.[^29]
+<sup>4.</sup> Per ogni firmatario che la ratificherà successivamente, la Convenzione entrerà in vigore dal momento del deposito dello strumento di ratifica.[^33]
 
-<sup>5.</sup> Il Segretario Generale del Consiglio d’Europa notificherà a tutti i membri del Consiglio d’Europa l’entrata in vigore della Convenzione, i nomi delle Alte Parti Contraenti che l’avranno ratificata, come anche il deposito di ogni altro strumento di ratifica che si sia avuto successivamente.[^30]
+<sup>5.</sup> Il Segretario Generale del Consiglio d’Europa notificherà a tutti i membri del Consiglio d’Europa l’entrata in vigore della Convenzione, i nomi delle Alte Parti Contraenti che l’avranno ratificata, come anche il deposito di ogni altro strumento di ratifica che si sia avuto successivamente.[^34]
 
 Fatto a Roma, il 4 novembre 1950 in francese e in inglese, le due versioni facendo egualmente fede, in un solo esemplare che sarà depositato negli archivi del Consiglio d’Europa. Il Segretario Generale ne comunicherà copie certificate conformi a tutti i firmatari.
 
-(Seguono le firme)
+*(Seguono le firme)*
 
 Campo d’applicazione il 23 febbraio 2012
 
@@ -562,7 +564,7 @@ Campo d’applicazione il 23 febbraio 2012
 | Turchia | 18 maggio | 1954 | 18 maggio | 1954 |
 | Ucraina<sup>*</sup> | 11 settembre | 1997 | 11 settembre | 1997 |
 | Ungheria | 5 novembre | 1992 | 5 novembre | 1992 |
-| * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francese e inglese possono essere consultati sul sito internet del Consiglio d’Europa: www.conventions.coe.int/Treaty/Commun/ListeDeclarations.asp?NT=009&CM=8&DF=09/03/2012&CL=ITA&VL=1 oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. I testi, francese ed inglese, possono essere consultati sul sito Internet del Consiglio d’Europa: www.coe.int > Explorer > <br>Bureau des Traités > Liste complète, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 | <sup>a</sup> Il 9 mag. 2007 nella sua 994 (bis) sessione il comitato dei Ministri del Consiglio di Europa a deciso considerare il Montenegro come Stato parte a questa Conv. con effetto dal 6 giu. 2006. Le firma e ratificazione sono quelle della «Serbia e Montenegro». |  |  |  |  |
 | <sup>b</sup> Dichiarazione d'applicazione giusta l'art. 56. |  |  |  |  |
 | <sup>c</sup>Dichiarazione d'accettazione permanente della competenza della Corte conforme agli art. 34 e 56 par. 4 dal 1° mag. 2004. |  |  |  |  |
@@ -574,35 +576,37 @@ Campo d’applicazione il 23 febbraio 2012
 | <sup>i</sup> Dichiarazione d’accettazione permanente della competenza della Corte conforme agli art. 34 e 56, dal 25 set. 2009. |  |  |  |  |
 | <sup>j</sup> Dichiarazione d’accettazione permanente della competenza della Corte conforme agli art. 34 e 56 par. 4 dal 14 gen. 2001. |  |  |  |  |
 
-- [tab]
-
-[^1]: Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente Raccolta. Il testo originale inglese può essere ottenuto presso l’Ufficio federale delle costruzioni e della logistica (UFCL), Vendita di pubblicazioni federali, 3003 Berna. (RU 1975 614).
+[^1]: Gli emendamenti del 13 mag. 2004 (RS 0.101.094; RU 2009 3067) e del 24 giu. 2013 (RS 0.101.095; RU 2021 461) sono inseriti nella presente Convenzione. Questi emendamenti sono in vigore solo nei rapporti tra gli Stati che li hanno ratificati. Vedi dunque il campo d’applicazione dei rispettivi Protocolli.
 [^2]: Art. 1 cpv. 1 lett. a del DF del 3 ott. 1974 (RU 1974 2148).
-[^3]: Nuovo testo giusta l’art. 1 del Prot. n. 11 dell’11 mag. 1994, approvato dall’AF il 12 giu. 1995, in vigore dal 1° nov. 1998 (RU 1998 2993 2992; FF 1995 I 835).
-[^4]: Abrogato dall’art. 1 del Prot. n. 14 del 13 mag. 2004, approvato dall’AF il 16 dic. 2005, con effetto dal 1° giu. 2010 (RU 2009 3067 3065, 2010 1241; FF 2005 1913).
-[^5]: Nuovo testo giusta l’art. 2 del Prot. n. 14 del 13 mag. 2004, approvato dall’AF il 16 dic. 2005, in vigore dal 1° giu. 2010 (RU 2009 3067 3065, 2010 1241; FF 2005 1913).
-[^6]: Originario art. 25. Nuovo testo giusta l’art. 4 del Prot. n. 14 del 13 mag. 2004, approvato dall’AF il 16 dic. 2005, in vigore dal 1° giu. 2010 (RU 2009 3067 3065, 2010 1241; FF 2005 1913).
-[^7]: Originario art. 26.
-[^8]: Nuovo testo giusta l’art. 5 del Prot. n. 14 del 13 mag. 2004, approvato dall’AF il 16 dic. 2005, in vigore dal 1° giu. 2010 (RU 2009 3067 3065, 2010 1241; FF 2005 1913).
-[^9]: Introdotto dall’art. 5 n. 3 del Prot. n. 14 del 13 mag. 2004, approvato dall’AF il 16 dic. 2005, in vigore dal 1° giu. 2010 (RU 2009 3067 3065, 2010 1241; FF 2005 1913).
-[^10]: Originario art. 27. Nuovo testo giusta l’art. 6 del Prot. n. 14 del 13 mag. 2004, approvato dall’AF il 16 dic. 2005, in vigore dal 1° giu. 2010 (RU 2009 3067 3065, 2010 1241; FF 2005 1913).
-[^11]: Introdotto dall’art. 7 del Prot. n. 14 del 13 mag. 2004, approvato dall’AF il 16 dic. 2005, in vigore dal 1° giu. 2010 (RU 2009 3067 3065, 2010 1241; FF 2005 1913).
-[^12]: Nuovo testo giusta l’art. 8 del Prot. n. 14 del 13 mag. 2004, approvato dall’AF il 16 dic. 2005, in vigore dal 1° giu. 2010 (RU 2009 3067 3065, 2010 1241; FF 2005 1913).
-[^13]: Nuovo testo giusta l’art. 9 cpv. 1 del Prot. n. 14 del 13 mag. 2004, approvato dall’AF il 16 dic. 2005, in vigore dal 1° giu. 2010 (RU 2009 3067 3065, 2010 1241; FF 2005 1913).
-[^14]: Per. introdotto dall’art. 9 cpv. 2 del Prot. n. 14 del 13 mag. 2004, approvato dall’AF il 16 dic. 2005, in vigore dal 1° giu. 2010 (RU 2009 3067 3065, 2010 1241; FF 2005 1913).
-[^15]: Abrogato dall’art. 9 cpv. 3 del Prot. n. 14 del 13 mag. 2004, approvato dall’AF il 16 dic. 2005, con effetto dal 1° giu. 2010 (RU 2009 3067 3065, 2010 1241; FF 2005 1913).
-[^16]: Introdotta dall’art. 10 del Prot. n. 14 del 13 mag. 2004, approvato dall’AF il 16 dic. 2005, in vigore dal 1° giu. 2010 (RU 2009 3067 3065, 2010 1241; FF 2005 1913).
-[^17]: Originaria lett. b).
-[^18]: Aggiornato dall’art. 11 del Prot. n. 14 del 13 mag. 2004, approvato dall’AF il 16 dic. 2005, in vigore dal 1° giu. 2010 (RU 2009 3067 3065, 2010 1241; FF 2005 1913).
-[^19]: Nuovo testo giusta l’art. 12 del Prot. n. 14 del 13 mag. 2004, approvato dall’AF il 16 dic. 2005, in vigore dal 1° giu. 2010 (RU 2009 3067 3065, 2010 1241; FF 2005 1913).
-[^20]: Introdotto dall’art. 13 del Prot. n. 14 del 13 mag. 2004, approvato dall’AF il 16 dic. 2005, in vigore dal 1° giu. 2010 (RU 2009 3067 3065, 2010 1241; FF 2005 1913).
-[^21]: Nuovo testo giusta l’art. 14 del Prot. n. 14 del 13 mag. 2004, approvato dall’AF il 16 dic. 2005, in vigore dal 1° giu. 2010 (RU 2009 3067 3065, 2010 1241; FF 2005 1913).
-[^22]: Nuovo testo giusta l’art. 15 del Prot. n. 14 del 13 mag. 2004, approvato dall’AF il 16 dic. 2005, in vigore dal 1° giu. 2010 (RU 2009 3067 3065, 2010 1241; FF 2005 1913).
-[^23]: Nuovo testo giusta l’art. 16 del Prot. n. 14 del 13 mag. 2004, approvato dall’AF il 16 dic. 2005, in vigore dal 1° giu. 2010 (RU 2009 3067 3065, 2010 1241; FF 2005 1913).
-[^24]: RS 0.192.030
-[^25]: Originario Tit. V. Aggiornato dall’art. 2 del Prot. n. 11 dell’11 mag. 1994, approvato dall’AF il 12 giu. 1995, in vigore dal 1° nov. 1998 (RU 1998 2993 2992; FF 1995 I 835).
-[^26]: RS 0.192.030
-[^27]: Introdotto dall’art. 17 del Prot. n. 14 del 13 mag. 2004, approvato dall’AF il 16 dic. 2005, in vigore dal 1° giu. 2010 (RU 2009 3067 3065, 2010 1241; FF 2005 1913).
-[^28]: Originario n. 2.
-[^29]: Originario n. 3.
-[^30]: Originario n. 4.
+[^3]: Considerando introdotto dall’art. 1 del Prot. n. 15 del 24 giu. 2013, approvato dall’AF il 18 mar. 2016, in vigore per la Svizzera il 1° ago. 2021 (RU 2021 461; FF 2015 1935).
+[^4]: Nuovo testo giusta l’art. 1 del Prot. n. 11 dell’11 mag. 1994, approvato dall’AF il 12 giu. 1995, in vigore dal 1° nov. 1998 (RU 1998 2993 2992; FF 1995 I 835).
+[^5]: Aggiornato dall’art. 2 par. 1 e 2 del Prot. n. 15 del 24 giu. 2013, approvato dall’AF il 18 mar. 2016, in vigore per la Svizzera il 1° ago. 2021 (RU 2021 461; FF 2015 1935).
+[^6]: Abrogato dall’art. 1 del Prot. n. 14 del 13 mag. 2004, approvato dall’AF il 16 dic. 2005, con effetto dal 1° giu. 2010 (RU 2009 3067 3065, 2010 1241; FF 2005 1913).
+[^7]: Nuovo testo giusta l’art. 6 del Prot. n. 14 del 13 mag. 2004, approvato dall’AF il 16 dic. 2005 (RU 2009 3067; FF 2005 1913). Aggiornato dall’art. 2 par. 3 del Prot. n. 15 del 24 giu. 2013, approvato dall’AF il 18 mar. 2016, in vigore per la Svizzera il 1° ago. 2021 (RU 2021 461; FF 2015 1935).
+[^8]: Originario art. 25. Nuovo testo giusta l’art. 4 del Prot. n. 14 del 13 mag. 2004, approvato dall’AF il 16 dic. 2005, in vigore dal 1° giu. 2010 (RU 2009 3067 3065, 2010 1241; FF 2005 1913).
+[^9]: Originario art. 26.
+[^10]: Nuovo testo giusta l’art. 5 del Prot. n. 14 del 13 mag. 2004, approvato dall’AF il 16 dic. 2005, in vigore dal 1° giu. 2010 (RU 2009 3067 3065, 2010 1241; FF 2005 1913).
+[^11]: Introdotto dall’art. 5 n. 3 del Prot. n. 14 del 13 mag. 2004, approvato dall’AF il 16 dic. 2005, in vigore dal 1° giu. 2010 (RU 2009 3067 3065, 2010 1241; FF 2005 1913).
+[^12]: Originario art. 27. Nuovo testo giusta l’art. 6 del Prot. n. 14 del 13 mag. 2004, approvato dall’AF il 16 dic. 2005, in vigore dal 1° giu. 2010 (RU 2009 3067 3065, 2010 1241; FF 2005 1913).
+[^13]: Introdotto dall’art. 7 del Prot. n. 14 del 13 mag. 2004, approvato dall’AF il 16 dic. 2005, in vigore dal 1° giu. 2010 (RU 2009 3067 3065, 2010 1241; FF 2005 1913).
+[^14]: Nuovo testo giusta l’art. 8 del Prot. n. 14 del 13 mag. 2004, approvato dall’AF il 16 dic. 2005, in vigore dal 1° giu. 2010 (RU 2009 3067 3065, 2010 1241; FF 2005 1913).
+[^15]: Nuovo testo giusta l’art. 9 cpv. 1 del Prot. n. 14 del 13 mag. 2004, approvato dall’AF il 16 dic. 2005, in vigore dal 1° giu. 2010 (RU 2009 3067 3065, 2010 1241; FF 2005 1913).
+[^16]: Per. introdotto dall’art. 9 cpv. 2 del Prot. n. 14 del 13 mag. 2004, approvato dall’AF il 16 dic. 2005, in vigore dal 1° giu. 2010 (RU 2009 3067 3065, 2010 1241; FF 2005 1913).
+[^17]: Abrogato dall’art. 9 cpv. 3 del Prot. n. 14 del 13 mag. 2004, approvato dall’AF il 16 dic. 2005, con effetto dal 1° giu. 2010 (RU 2009 3067 3065, 2010 1241; FF 2005 1913).
+[^18]: Locuzione abrogata dall’art. 3 del Prot. n. 15 del 24 giu. 2013, approvato dall’AF il 18 mar. 2016, con effetto per la Svizzera il 1° ago. 2021 (RU 2021 461; FF 2015 1935).
+[^19]: Introdotta dall’art. 10 del Prot. n. 14 del 13 mag. 2004, approvato dall’AF il 16 dic. 2005, in vigore dal 1° giu. 2010 (RU 2009 3067 3065, 2010 1241; FF 2005 1913).
+[^20]: Originaria lett. b).
+[^21]: Aggiornato dall’art. 11 del Prot. n. 14 del 13 mag. 2004, approvato dall’AF il 16 dic. 2005, in vigore dal 1° giu. 2010 (RU 2009 3067 3065, 2010 1241; FF 2005 1913).
+[^22]: Nuovo testo giusta l’art. 12 del Prot. n. 14 del 13 mag. 2004, approvato dall’AF il 16 dic. 2005, in vigore dal 1° giu. 2010 (RU 2009 3067 3065, 2010 1241; FF 2005 1913).
+[^23]: Locuzione abrogata dall’art. 5 del Prot. n. 15 del 24 giu. 2013, approvato dall’AF il 18 mar. 2016, con effetto per la Svizzera il 1° ago. 2021 (RU 2021 461; FF 2015 1935).
+[^24]: Introdotto dall’art. 13 del Prot. n. 14 del 13 mag. 2004, approvato dall’AF il 16 dic. 2005, in vigore dal 1° giu. 2010 (RU 2009 3067 3065, 2010 1241; FF 2005 1913).
+[^25]: Nuovo testo giusta l’art. 14 del Prot. n. 14 del 13 mag. 2004, approvato dall’AF il 16 dic. 2005, in vigore dal 1° giu. 2010 (RU 2009 3067 3065, 2010 1241; FF 2005 1913).
+[^26]: Nuovo testo giusta l’art. 15 del Prot. n. 14 del 13 mag. 2004, approvato dall’AF il 16 dic. 2005, in vigore dal 1° giu. 2010 (RU 2009 3067 3065, 2010 1241; FF 2005 1913).
+[^27]: Nuovo testo giusta l’art. 16 del Prot. n. 14 del 13 mag. 2004, approvato dall’AF il 16 dic. 2005, in vigore dal 1° giu. 2010 (RU 2009 3067 3065, 2010 1241; FF 2005 1913).
+[^28]: RS 0.192.030
+[^29]: Originario Tit. V. Aggiornato dall’art. 2 del Prot. n. 11 dell’11 mag. 1994, approvato dall’AF il 12 giu. 1995, in vigore dal 1° nov. 1998 (RU 1998 2993 2992; FF 1995 I 835).
+[^30]: RS 0.192.030
+[^31]: Introdotto dall’art. 17 del Prot. n. 14 del 13 mag. 2004, approvato dall’AF il 16 dic. 2005, in vigore dal 1° giu. 2010 (RU 2009 3067 3065, 2010 1241; FF 2005 1913).
+[^32]: Originario n. 2.
+[^33]: Originario n. 3.
+[^34]: Originario n. 4.
