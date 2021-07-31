@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "150.11"
 title: "Verordnung zum Personalgesetz"
 lang: "de"
-version: "2021-03-01"
-source: "https://www.lexfind.ch/tolv/200611/de"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/210517/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3049"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 zum Personalgesetz * (Personalverordnung)
-Vom 19. Dezember 2000 (Stand 1. März 2021)
+Vom 19. Dezember 2000 (Stand 1. August 2021)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 5, § 6 Bst. b, c und e, § 13 Abs. 2, § 16 Abs. 2, § 19 Abs. 4,
@@ -1015,16 +1015,47 @@ c.
 
 d.
 
+§ 50a * Bezahlter Betreuungsurlaub
+1
+Mitarbeitende, die Anspruch auf eine Betreuungsentschädigung nach den
+Art. 16n ff. des Erwerbsersatzgesetzes1) haben, weil ihr Kind wegen Krankheit
+oder Unfall gesundheitlich schwer beeinträchtigt ist, haben Anspruch auf einen
+bezahlten Betreuungsurlaub von höchstens 14 Wochen. Pro Krankheitsfall
+oder Unfall entsteht nur ein Anspruch.
+2
+Der Betreuungsurlaub ist innerhalb einer Rahmenfrist von 18 Monaten zu beziehen. Die Rahmenfrist beginnt mit dem Tag, für den das 1. Taggeld bezogen
+wird.
+3
+Sind beide Eltern erwerbstätig, so hat jeder Elternteil Anspruch auf Betreuungsurlaub. Sie können dessen Bezug untereinander aufteilen. Kann keine Einigung erzielt werden, so werden jedem Elternteil 7 Wochen zugesprochen.
+4
+Die Mitarbeitenden informieren ihre Vorgesetzten unverzüglich über die Modalitäten des Urlaubsbezugs sowie über Änderungen. Der Urlaub kann am
+Stück oder tageweise bezogen werden.
+5
+Während der Dauer der Lohnfortzahlung fällt die Erwerbsausfallentschädigung des Bundes an den Arbeitgeber.
 § 51 *
-
-Arbeits- und Rückzahlungsverpflichtung bei unbezahltem Urlaub
+Arbeits- und Rückzahlungsverpflichtung bei bezahltem Urlaub *
 1
 Mitarbeiterinnen und Mitarbeitern, denen bezahlter Urlaub im Wert von mehr
-als CHF 3'000.– gewährt wird, haben eine Arbeitsverpflichtung abzuschliessen.
+als CHF 3'000.– gewährt wird, haben eine Arbeits- und Rückzahlungsverpflichtung abzuschliessen. *
+1bis
+Von der Regelung gemäss Abs. 1 ausgenommen ist die Gewährung von
+bezahltem Urlaub nach § 50a. *
 2
 Mit der Arbeits- und Rückzahlungsverpflichtung bindet sich die Mitarbeiterin
 oder der Mitarbeiter während maximal 3 Jahren nach Beendigung des bezahlten Urlaubs im Arbeitsverhältnis mit dem Kanton zu verbleiben.
+
+1) SR 834.1
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1471
+
+21
+
+150.11
+
 3
+
 Vorzeitige Kündigung durch die Mitarbeiterin oder den Mitarbeiter sowie die
 Auflösung des Arbeitsverhältnisses gemäss § 19 Abs. 3 Bst. c, d und e oder
 § 20 des Personalgesetzes1) durch die Anstellungsbehörde bewirken eine
@@ -1051,17 +1082,6 @@ Mitarbeiterin oder dem Mitarbeiter vertraglich zu regeln.
 7
 In Härtefällen kann die Anstellungsbehörde, bei Lehrpersonen die Bildungs-,
 Kultur- und Sportdirektion, auf eine Rückforderung ganz oder teilweise verzichten.
-
-1) SGS 150
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1471
-
-21
-
-150.11
-
 4.4 Unbezahlter Urlaub
 § 52
 Unbezahlter Urlaub
@@ -1078,6 +1098,16 @@ Abs. 4. *
 Bei unbezahltem Urlaub bis zu 1 Monat beteiligt sich der Arbeitgeber im bisherigen Umfang an den Beiträgen an die Basellandschaftliche Pensionskasse.
 Bei längerem unbezahltem Urlaub gilt für die ganze Urlaubsdauer
 Abs. 3 Satz 1. *
+
+1) SGS 150
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1471
+
+22
+
+150.11
 
 5 Nebenbeschäftigungen
 § 53
@@ -1101,14 +1131,6 @@ zu widerrufen oder zu beschränken. *
 3
 Werden zur Ausübung der Nebenbeschäftigung Einrichtungen der Anstellungsbehörde in Anspruch genommen, kann diese hierfür eine kostendeckende Entschädigung verlangen.
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1471
-
-22
-
-150.11
-
 6 Ausübung öffentlicher Ämter
 § 55 *
 Erteilung der Bewilligung
@@ -1122,6 +1144,15 @@ Ansetzung einer schriftlichen Verwarnung nicht verbessert hat, zu widerrufen
 oder zu beschränken.
 3
 Werden zur Ausübung des öffentlichen Amtes Einrichtungen der Anstellungsbehörde in Anspruch genommen, kann diese hierfür eine kostendeckende Entschädigung verlangen.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1471
+
+23
+
+150.11
+
 § 55a * Unvereinbarkeit mit Gemeindeämtern
 1
 Mitarbeiterinnen und Mitarbeiter des Kantons können nicht in Gemeindebehörden oder Kontrollorganen Einsitz nehmen, wenn deren Aufgaben mit den
@@ -1151,22 +1182,9 @@ die Leiterin oder der Leiter der Abteilung Unterstützungen;
 d. * Kindes- und Erwachsenenschutzbehörde:
 1.
 die Generalsekretärin oder der Generalsekretär der Sicherheitsdirektion,
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1471
-
-150.11
-
-23
 2.
-e.
-
-f.
-
-g.
-
 die Leiterin oder der Leiter des Bereichs Zivilrecht der Sicherheitsdirektion;
+e.
 Baubewilligungsbehörde:
 1.
 die Generalsekretärin oder der Generalsekretär der Bau- und Umweltschutzdirektion,
@@ -1174,6 +1192,7 @@ die Generalsekretärin oder der Generalsekretär der Bau- und Umweltschutzdirekt
 die Vorsteherin oder der Vorsteher des Bauinspektorats,
 3.
 die Leiterinnen und Leiter der Bauabteilungen;
+f.
 Rechnungsprüfungskommission:
 1.
 die Generalsekretärin oder der Generalsekretär der Finanz- und Kirchendirektion,
@@ -1181,11 +1200,19 @@ die Generalsekretärin oder der Generalsekretär der Finanz- und Kirchendirektio
 die Vorsteherin oder der Vorsteher des Statistischen Amts,
 3.
 die Leiterin oder der Leiter der Abteilung Gemeinderechnungswesen;
+g.
 Geschäftsprüfungskommission:
 1.
 die Generalsekretärin oder der Generalsekretär der Finanz- und Kirchendirektion,
 2.
 die Leiterin oder der Leiter der Stabsstelle Gemeinden.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1471
+
+24
+
+150.11
 
 7 Geschützte Arbeitsplätze
 § 56 *
@@ -1203,14 +1230,6 @@ Wird eine Mitarbeiterin oder ein Mitarbeiter teilinvalid und ist sie oder er des
 2
 Der Übertritt in einen integrativen Arbeitsplatz erfordert eine Funktionsänderung.
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1471
-
-24
-
-150.11
-
 8 Übergangs- und Schlussbestimmungen
 § 57a * Übergangsbestimmung zur Änderung vom 20. März 2018
 1
@@ -1223,6 +1242,15 @@ Lohnbandsystematik überführt.
 2
 Für den Erfahrungsstufenanstieg per 1. Januar 2021 gilt die Verordnung in
 der Fassung vom 1. Juli 2018.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1471
+
+25
+
+150.11
+
 8.1 Paritätische Kommission
 § 58
 Zusammensetzung
@@ -1251,15 +1279,6 @@ anwesend sein.
 3
 Die Mitglieder der Kommission haben die gesetzlichen Ausstandsvorschriften
 zu befolgen.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1471
-
-150.11
-
-25
-
 § 61
 Sekretariat
 1
@@ -1273,7 +1292,16 @@ Kantons erhalten die notwendige Arbeitszeit zur Verfügung gestellt.
 Mitglieder der Kommission, die nicht Mitarbeiterinnen oder Mitarbeiter des
 Kantons sind, erhalten eine Vergütung für die aufgewendete Zeit gemäss den
 Ansätzen, die für Kommissionssitzungen des Landrates gelten.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1471
+
+150.11
+
+26
 8.2 Aufhebung und Inkrafttreten
+
 § 63
 Aufhebung bisherigen Rechts
 1
@@ -1310,7 +1338,7 @@ GS 33.1471
 
 150.11
 
-26
+27
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -1709,7 +1737,7 @@ GS 33.1471
 
 150.11
 
-27
+28
 Beschluss
 
 Inkraft seit
@@ -2136,7 +2164,7 @@ GS 33.1471
 
 150.11
 
-28
+29
 Beschluss
 
 Inkraft seit
@@ -2563,7 +2591,7 @@ GS 33.1471
 
 150.11
 
-29
+30
 Beschluss
 
 Inkraft seit
@@ -2990,7 +3018,7 @@ GS 33.1471
 
 150.11
 
-30
+31
 Beschluss
 
 Inkraft seit
@@ -3063,7 +3091,7 @@ GS 2018.010
 
 15.01.2019
 
-01.01.2019
+01.08.2019
 
 Anhang I
 
@@ -3073,13 +3101,23 @@ GS 2019.001
 
 15.01.2019
 
-01.08.2019
+01.01.2019
 
 Anhang I
 
 Inhalt geändert
 
 GS 2019.001
+
+23.06.2020
+
+01.08.2021
+
+Anhang I
+
+Inhalt geändert
+
+GS 2021.059
 
 03.11.2020
 
@@ -3401,23 +3439,13 @@ eingefügt
 
 GS 2020.087
 
-10.11.2020
-
-01.01.2021
-
-§ 27a
-
-aufgehoben
-
-GS 2020.087
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1471
 
 150.11
 
-31
+32
 Beschluss
 
 Inkraft seit
@@ -3427,6 +3455,16 @@ Element
 Wirkung
 
 Publiziert mit
+
+10.11.2020
+
+01.01.2021
+
+§ 27a
+
+aufgehoben
+
+GS 2020.087
 
 10.11.2020
 
@@ -3508,13 +3546,53 @@ eingefügt
 
 GS 2021.010
 
+16.11.2021
+
+01.07.2021
+
+§ 50a
+
+eingefügt
+
+GS 2021.094
+
+16.11.2021
+
+01.07.2021
+
+§ 51
+
+Titel geändert
+
+GS 2021.094
+
+16.11.2021
+
+01.07.2021
+
+§ 51 Abs. 1
+
+geändert
+
+GS 2021.094
+
+16.11.2021
+
+01.07.2021
+
+§ 51 Abs. 1bis
+
+eingefügt
+
+GS 2021.094
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1471
 
 150.11
 
-32
+33
 
 Änderungstabelle - Nach Artikel
 Element
@@ -3913,7 +3991,7 @@ GS 33.1471
 
 150.11
 
-33
+34
 Element
 
 Beschluss
@@ -4340,7 +4418,7 @@ GS 33.1471
 
 150.11
 
-34
+35
 Element
 
 Beschluss
@@ -4767,7 +4845,7 @@ GS 33.1471
 
 150.11
 
-35
+36
 Element
 
 Beschluss
@@ -5194,7 +5272,7 @@ GS 33.1471
 
 150.11
 
-36
+37
 Element
 
 Beschluss
@@ -5485,6 +5563,16 @@ geändert
 
 GS 34.676
 
+§ 50a
+
+16.11.2021
+
+01.07.2021
+
+eingefügt
+
+GS 2021.094
+
 § 51
 
 11.12.2012
@@ -5494,6 +5582,36 @@ GS 34.676
 totalrevidiert
 
 GS 37.1213
+
+§ 51
+
+16.11.2021
+
+01.07.2021
+
+Titel geändert
+
+GS 2021.094
+
+§ 51 Abs. 1
+
+16.11.2021
+
+01.07.2021
+
+geändert
+
+GS 2021.094
+
+§ 51 Abs. 1bis
+
+16.11.2021
+
+01.07.2021
+
+eingefügt
+
+GS 2021.094
 
 § 52 Abs. 2
 
@@ -5575,6 +5693,23 @@ geändert
 
 GS 37.83
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1471
+
+150.11
+
+38
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 55a Abs. 1
 
 04.05.2010
@@ -5614,23 +5749,6 @@ wg. GS 37.1145
 totalrevidiert
 
 GS 37.1213
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1471
-
-150.11
-
-37
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 57
 
@@ -5704,6 +5822,16 @@ GS 2019.001
 
 Anhang I
 
+23.06.2020
+
+01.08.2021
+
+Inhalt geändert
+
+GS 2021.059
+
+Anhang I
+
 10.11.2020
 
 01.01.2021
@@ -5716,19 +5844,13 @@ GS 2020.087
 
 GS 33.1471
 
-Kanton Basel-Landschaft
-Modellumschreibungen
-
 Anhang I zur Verordnung zum Personalgesetz: Modellumschreibungen
 
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
-12/2020
+08/2021
 
 S. 1
-
-Kanton Basel-Landschaft
-Modellumschreibungen
 
 Auszug Einreihungsplan
 Funktionsbereich 1: Administrative Funktionen
@@ -5757,9 +5879,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 12/2020
 
 S. 2
-
-Kanton Basel-Landschaft
-Modellumschreibungen
 
 Administrative Angestellte
 
@@ -5805,9 +5924,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 S. 3
 
-Kanton Basel-Landschaft
-Modellumschreibungen
-
 Administrative Angestellte
 
 101.24
@@ -5852,9 +5968,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 S. 4
 
-Kanton Basel-Landschaft
-Modellumschreibungen
-
 Administrative Angestellte
 
 101.22
@@ -5894,9 +6007,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 07/2010
 
 S. 5
-
-Kanton Basel-Landschaft
-Modellumschreibungen
 
 Administrative Angestellte
 
@@ -5945,9 +6055,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 07/2010
 
 S. 6
-
-Kanton Basel-Landschaft
-Modellumschreibungen
 
 Sachbearbeitung 2 (mbA)
 
@@ -6020,9 +6127,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 S. 7
 
-Kanton Basel-Landschaft
-Modellumschreibungen
-
 Sachbearbeitung 2 (mbA)
 
 102.18b
@@ -6070,9 +6174,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 07/2010
 
 S. 8
-
-Kanton Basel-Landschaft
-Modellumschreibungen
 
 Sachbearbeitung 2 (mbA)
 
@@ -6137,9 +6238,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 S. 9
 
-Kanton Basel-Landschaft
-Modellumschreibungen
-
 Sachbearbeitung 2 (mbA)
 
 102.16b
@@ -6174,9 +6272,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 07/2010
 
 S. 10
-
-Kanton Basel-Landschaft
-Modellumschreibungen
 
 Sachbearbeitung 2 (mbA)
 
@@ -6228,9 +6323,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 S. 11
 
-Kanton Basel-Landschaft
-Modellumschreibungen
-
 Sachbearbeitung 2 (mbA)
 
 102.14b
@@ -6265,9 +6357,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 07/2010
 
 S. 12
-
-Kanton Basel-Landschaft
-Modellumschreibungen
 
 Sachbearbeitung 1 (wiss.)
 
@@ -6312,9 +6401,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 S. 13
 
-Kanton Basel-Landschaft
-Modellumschreibungen
-
 Sachbearbeitung 1 (wiss.)
 
 103.14b
@@ -6353,9 +6439,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 07/2010
 
 S. 14
-
-Kanton Basel-Landschaft
-Modellumschreibungen
 
 Sachbearbeitung 1 (wiss.)
 
@@ -6401,9 +6484,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 S. 15
 
-Kanton Basel-Landschaft
-Modellumschreibungen
-
 Sachbearbeitung 1 (wiss.)
 
 103.12b
@@ -6442,9 +6522,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 07/2010
 
 S. 16
-
-Kanton Basel-Landschaft
-Modellumschreibungen
 
 Revisionsleitung 1
 
@@ -6491,9 +6568,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 12/2010
 
 S. 17
-
-Kanton Basel-Landschaft
-Modellumschreibungen
 
 Sachbearbeitung 1 (wiss.)
 
@@ -6543,9 +6617,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 S. 18
 
-Kanton Basel-Landschaft
-Modellumschreibungen
-
 Sachbearbeitung 1 (wiss.)
 
 103.10b
@@ -6581,9 +6652,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 07/2010
 
 S. 19
-
-Kanton Basel-Landschaft
-Modellumschreibungen
 
 Revisionsleitung 2
 
@@ -6626,9 +6694,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 12/2010
 
 S. 20
-
-Kanton Basel-Landschaft
-Modellumschreibungen
 
 Sachbearbeitung 1 (wiss.)
 
@@ -6677,9 +6742,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 S. 21
 
-Kanton Basel-Landschaft
-Modellumschreibungen
-
 Revisionsbereichsleitung
 
 103.08c
@@ -6717,9 +6779,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 S. 22
 
-Kanton Basel-Landschaft
-Modellumschreibungen
-
 Spezifische Führungsfunktion
 
 111.18
@@ -6756,9 +6815,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 07/2010
 
 S. 23
-
-Kanton Basel-Landschaft
-Modellumschreibungen
 
 Spezifische Führungsfunktion
 
@@ -6799,9 +6855,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 07/2010
 
 S. 24
-
-Kanton Basel-Landschaft
-Modellumschreibungen
 
 Spezifische Führungsfunktion
 
@@ -6846,9 +6899,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 S. 25
 
-Kanton Basel-Landschaft
-Modellumschreibungen
-
 Spezifische Führungsfunktion
 
 111.13
@@ -6890,9 +6940,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 S. 26
 
-Kanton Basel-Landschaft
-Modellumschreibungen
-
 Spezifische Führungsfunktion
 
 111.11
@@ -6932,9 +6979,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 S. 27
 
-Kanton Basel-Landschaft
-Modellumschreibungen
-
 Auszug Einreihungsplan
 Funktionsbereich 2: Handwerklich-Technische und Hauswirtschaftliche Funktionen
 
@@ -6966,9 +7010,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 S. 28
 
-Kanton Basel-Landschaft
-Modellumschreibungen
-
 Betriebsangestellte
 
 201.27
@@ -6995,9 +7036,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 07/2010
 
 S. 29
-
-Kanton Basel-Landschaft
-Modellumschreibungen
 
 Betriebsangestellte
 
@@ -7028,9 +7066,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 07/2010
 
 S. 30
-
-Kanton Basel-Landschaft
-Modellumschreibungen
 
 Betriebsangestellte
 
@@ -7069,9 +7104,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 07/2010
 
 S. 31
-
-Kanton Basel-Landschaft
-Modellumschreibungen
 
 Betriebsangestellte
 
@@ -7113,9 +7145,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 07/2010
 
 S. 32
-
-Kanton Basel-Landschaft
-Modellumschreibungen
 
 Handwerklich-Technische und Hauswirtschaftliche Angestellte
 
@@ -7165,9 +7194,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 S. 33
 
-Kanton Basel-Landschaft
-Modellumschreibungen
-
 Handwerklich-Technische Angestellte
 
 202.20c
@@ -7197,9 +7223,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 07/2010
 
 S. 34
-
-Kanton Basel-Landschaft
-Modellumschreibungen
 
 Handwerklich-Technische und Hauswirtschaftliche Angestellte
 
@@ -7264,9 +7287,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 S. 35
 
-Kanton Basel-Landschaft
-Modellumschreibungen
-
 Handwerklich-Technische Angestellte
 
 202.18b
@@ -7305,9 +7325,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 S. 36
 
-Kanton Basel-Landschaft
-Modellumschreibungen
-
 Handwerklich-Technische Angestellte
 
 202.18c
@@ -7323,7 +7340,7 @@ Selbständiges Ausführen qualifizierter Berufsarbeiten
 
 Ausführen anspruchsvoller Zeichnungs- und Konstruktionsarbeiten
 Analytisches Arbeiten am Computer
-Konstruktion anspruchvoller Details
+Konstruktion anspruchsvoller Details
 Ausarbeiten von Projektentwürfen nach gegebener Konzeption
 Anspruchsvolle Vermessungsarbeiten
 Administrative Arbeiten (z.B. Archivierungen)
@@ -7347,9 +7364,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 07/2010
 
 S. 37
-
-Kanton Basel-Landschaft
-Modellumschreibungen
 
 Handwerklich-Technische und Hauswirtschaftliche Angestellte
 
@@ -7411,9 +7425,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 S. 38
 
-Kanton Basel-Landschaft
-Modellumschreibungen
-
 Handwerklich-Technische Angestellte
 
 202.16b
@@ -7452,9 +7463,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 07/2010
 
 S. 39
-
-Kanton Basel-Landschaft
-Modellumschreibungen
 
 Handwerklich-Technische Angestellte
 
@@ -7511,9 +7519,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 S. 40
 
-Kanton Basel-Landschaft
-Modellumschreibungen
-
 Handwerklich-Technische Angestellte
 
 202.16d
@@ -7559,9 +7564,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 S. 41
 
-Kanton Basel-Landschaft
-Modellumschreibungen
-
 Handwerklich-Technische Angestellte
 
 202.14a
@@ -7593,9 +7595,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 07/2010
 
 S. 42
-
-Kanton Basel-Landschaft
-Modellumschreibungen
 
 Handwerklich-Technische Angestellte
 
@@ -7633,9 +7632,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 07/2010
 
 S. 43
-
-Kanton Basel-Landschaft
-Modellumschreibungen
 
 Handwerklich-Technische Angestellte
 
@@ -7688,9 +7684,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 S. 44
 
-Kanton Basel-Landschaft
-Modellumschreibungen
-
 Handwerklich-Technische Angestellte
 
 202.14d
@@ -7727,9 +7720,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 07/2010
 
 S. 45
-
-Kanton Basel-Landschaft
-Modellumschreibungen
 
 Technisch-Wissenschaftliche Angestellte
 
@@ -7783,9 +7773,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 S. 46
 
-Kanton Basel-Landschaft
-Modellumschreibungen
-
 Technisch-Wissenschaftliche Angestellte
 
 203.14b
@@ -7821,9 +7808,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 07/2010
 
 S. 47
-
-Kanton Basel-Landschaft
-Modellumschreibungen
 
 Technisch-Wissenschaftliche Angestellte
 
@@ -7878,9 +7862,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 S. 48
 
-Kanton Basel-Landschaft
-Modellumschreibungen
-
 Technisch-Wissenschaftliche Angestellte
 
 203.10
@@ -7929,9 +7910,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 S. 49
 
-Kanton Basel-Landschaft
-Modellumschreibungen
-
 Technisch-Wissenschaftliche Angestellte
 
 203.08
@@ -7975,9 +7953,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 S. 50
 
-Kanton Basel-Landschaft
-Modellumschreibungen
-
 Spezifische Führungsfunktion
 
 211.18
@@ -8013,9 +7988,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 07/2010
 
 S. 51
-
-Kanton Basel-Landschaft
-Modellumschreibungen
 
 Spezifische Führungsfunktion
 
@@ -8055,9 +8027,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 S. 52
 
-Kanton Basel-Landschaft
-Modellumschreibungen
-
 Spezifische Führungsfunktion
 
 211.16
@@ -8073,7 +8042,7 @@ Operative und personelle Leitung eines oder mehrerer Sachbereiche
 −
 
 Arbeitsorganisation
-Ausführen sehr qualifizierter Berufsarbeiten die vertiefte Kenntnisse erfordern
+Ausführen sehr qualifizierter Berufsarbeiten, die vertiefte Kenntnisse erfordern
 Koordination und einfachere Planungsaufgaben
 Auskunftserteilung
 Führen von Verhandlungen
@@ -8098,9 +8067,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 07/2010
 
 S. 53
-
-Kanton Basel-Landschaft
-Modellumschreibungen
 
 Spezifische Führungsfunktion
 
@@ -8151,9 +8117,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 S. 54
 
-Kanton Basel-Landschaft
-Modellumschreibungen
-
 Spezifische Führungsfunktion
 
 211.12
@@ -8190,9 +8153,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 07/2010
 
 S. 55
-
-Kanton Basel-Landschaft
-Modellumschreibungen
 
 Auszug Einreihungsplan
 Funktionsbereich 3: Gesundheit und Soziales
@@ -8253,12 +8213,9 @@ Version 12/2020 ersetzt Version 03/2014
 
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
-12/2020
+02/2021
 
 S. 56
-
-Kanton Basel-Landschaft
-Modellumschreibungen
 
 Pflege- und Betreuungsmitarbeit
 
@@ -8287,9 +8244,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 07/2010
 
 S. 57
-
-Kanton Basel-Landschaft
-Modellumschreibungen
 
 Pflege- und Betreuungsmitarbeit
 
@@ -8328,9 +8282,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 S. 58
 
-Kanton Basel-Landschaft
-Modellumschreibungen
-
 Pflege- und Betreuungsmitarbeit
 
 301.23
@@ -8368,9 +8319,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 07/2010
 
 S. 59
-
-Kanton Basel-Landschaft
-Modellumschreibungen
 
 Pflege- und Betreuungsmitarbeit
 
@@ -8412,9 +8360,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 S. 60
 
-Kanton Basel-Landschaft
-Modellumschreibungen
-
 Krankenpflege FA SRK
 
 302.20
@@ -8445,9 +8390,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 S. 61
 
-Kanton Basel-Landschaft
-Modellumschreibungen
-
 Krankenpflege FA SRK
 
 302.19
@@ -8477,9 +8419,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 07/2010
 
 S. 62
-
-Kanton Basel-Landschaft
-Modellumschreibungen
 
 Diplomierte Krankenpflege
 
@@ -8515,9 +8454,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 07/2010
 
 S. 63
-
-Kanton Basel-Landschaft
-Modellumschreibungen
 
 Diplomierte Krankenpflege
 
@@ -8558,9 +8494,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 S. 64
 
-Kanton Basel-Landschaft
-Modellumschreibungen
-
 Diplomierte Krankenpflege
 
 303.16a
@@ -8600,9 +8533,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 S. 65
 
-Kanton Basel-Landschaft
-Modellumschreibungen
-
 Operationsfachmann/-frau
 
 303.16b
@@ -8633,9 +8563,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 07/2010
 
 S. 66
-
-Kanton Basel-Landschaft
-Modellumschreibungen
 
 Rettungssanitäter/in
 
@@ -8674,9 +8601,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 S. 67
 
-Kanton Basel-Landschaft
-Modellumschreibungen
-
 Diplomierte Krankenpflege
 
 303.15a
@@ -8713,9 +8637,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 07/2010
 
 S. 68
-
-Kanton Basel-Landschaft
-Modellumschreibungen
 
 Diplomierte Krankenpflege
 
@@ -8766,9 +8687,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 S. 69
 
-Kanton Basel-Landschaft
-Modellumschreibungen
-
 Diplomierte Krankenpflege
 
 303.14
@@ -8798,9 +8716,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 07/2010
 
 S. 70
-
-Kanton Basel-Landschaft
-Modellumschreibungen
 
 Diplomierte Krankenpflege – Pflegeexpertin/-experte
 
@@ -8837,9 +8752,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 07/2010
 
 S. 71
-
-Kanton Basel-Landschaft
-Modellumschreibungen
 
 Spezifische Führungsfunktion
 
@@ -8894,9 +8806,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 S. 72
 
-Kanton Basel-Landschaft
-Modellumschreibungen
-
 Spezifische Führungsfunktion
 
 304.13
@@ -8947,9 +8856,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 07/2010
 
 S. 73
-
-Kanton Basel-Landschaft
-Modellumschreibungen
 
 Spezifische Führungsfunktion
 
@@ -9002,9 +8908,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 S. 74
 
-Kanton Basel-Landschaft
-Modellumschreibungen
-
 Spezifische Führungsfunktion
 
 305.12
@@ -9054,9 +8957,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 07/2010
 
 S. 75
-
-Kanton Basel-Landschaft
-Modellumschreibungen
 
 Spezifische Führungsfunktion
 
@@ -9108,9 +9008,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 S. 76
 
-Kanton Basel-Landschaft
-Modellumschreibungen
-
 Medizinisch-Technische Mithilfe
 
 311.25
@@ -9136,9 +9033,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 07/2010
 
 S. 77
-
-Kanton Basel-Landschaft
-Modellumschreibungen
 
 Medizinisch-Technische Mithilfe
 
@@ -9168,9 +9062,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 07/2010
 
 S. 78
-
-Kanton Basel-Landschaft
-Modellumschreibungen
 
 Medizinisch-Technische Angestellte
 
@@ -9207,9 +9098,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 S. 79
 
-Kanton Basel-Landschaft
-Modellumschreibungen
-
 Medizinisch-Technische Angestellte
 
 312.20
@@ -9241,9 +9129,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 07/2010
 
 S. 80
-
-Kanton Basel-Landschaft
-Modellumschreibungen
 
 Medizinisch-Technische Angestellte
 
@@ -9280,9 +9165,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 S. 81
 
-Kanton Basel-Landschaft
-Modellumschreibungen
-
 Medizinisch-Technische Assistenz
 
 313.17a
@@ -9318,9 +9200,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 S. 82
 
-Kanton Basel-Landschaft
-Modellumschreibungen
-
 Medizinisch-Technische Assistenz
 
 313.17b
@@ -9355,9 +9234,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 07/2010
 
 S. 83
-
-Kanton Basel-Landschaft
-Modellumschreibungen
 
 Medizinisch-Technische Assistenz
 
@@ -9397,9 +9273,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 S. 84
 
-Kanton Basel-Landschaft
-Modellumschreibungen
-
 Spezifische Führungsfunktion
 
 314.14
@@ -9438,9 +9311,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 S. 85
 
-Kanton Basel-Landschaft
-Modellumschreibungen
-
 Therapiehilfe
 
 321.25
@@ -9474,9 +9344,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 07/2010
 
 S. 86
-
-Kanton Basel-Landschaft
-Modellumschreibungen
 
 Therapiehilfe
 
@@ -9515,9 +9382,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 S. 87
 
-Kanton Basel-Landschaft
-Modellumschreibungen
-
 Therapieangestellte
 
 322.20
@@ -9550,9 +9414,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 S. 88
 
-Kanton Basel-Landschaft
-Modellumschreibungen
-
 Therapieangestellte
 
 322.18
@@ -9582,9 +9443,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 S. 89
 
-Kanton Basel-Landschaft
-Modellumschreibungen
-
 Diplomierte Therapieangestellte
 
 323.17
@@ -9600,7 +9458,7 @@ mit besonderen Ernährungsproblemen
 −
 
 Erstellen von Ernährungsrichtlinien
-Erstellen von Menuplänen für verschiedene Diätformen
+Erstellen von Menüplänen für verschiedene Diätformen
 Interdisziplinäre Besprechungen und Zusammenarbeit
 Berichterstattung zuhanden der Ärztin bzw. des Arztes
 Praktische und theoretische Ausbildung von Ernährungsberatungs-Schülerinnen und -Schülern
@@ -9627,9 +9485,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 07/2010
 
 S. 90
-
-Kanton Basel-Landschaft
-Modellumschreibungen
 
 Diplomierte Therapieangestellte
 
@@ -9677,9 +9532,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 07/2010
 
 S. 91
-
-Kanton Basel-Landschaft
-Modellumschreibungen
 
 Diplomierte Therapieangestellte
 
@@ -9729,9 +9581,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 07/2010
 
 S. 92
-
-Kanton Basel-Landschaft
-Modellumschreibungen
 
 Diplomierte Therapieangestellte
 
@@ -9784,9 +9633,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 S. 93
 
-Kanton Basel-Landschaft
-Modellumschreibungen
-
 Spezifische Führungsfunktion
 
 324.13
@@ -9828,9 +9674,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 07/2010
 
 S. 94
-
-Kanton Basel-Landschaft
-Modellumschreibungen
 
 Psychologie und Psychotherapie
 
@@ -9875,9 +9718,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 S. 95
 
-Kanton Basel-Landschaft
-Modellumschreibungen
-
 Psychologie und Psychotherapie
 
 331.09
@@ -9921,9 +9761,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 07/2010
 
 S. 96
-
-Kanton Basel-Landschaft
-Modellumschreibungen
 
 Assistenzärztin / Assistenzarzt
 
@@ -9971,9 +9808,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 07/2010
 
 S. 97
-
-Kanton Basel-Landschaft
-Modellumschreibungen
 
 Ärztin / Arzt (mbA)
 
@@ -10028,9 +9862,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 01/2012
 
 S. 98
-
-Kanton Basel-Landschaft
-Modellumschreibungen
 
 Oberärztin / Oberarzt
 
@@ -10088,9 +9919,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 S. 99
 
-Kanton Basel-Landschaft
-Modellumschreibungen
-
 Sozialpädagogik-Kleinkindererziehung
 
 341.19
@@ -10125,9 +9953,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 07/2010
 
 S. 100
-
-Kanton Basel-Landschaft
-Modellumschreibungen
 
 Sozialpädagogik-Kleinkindererziehung
 
@@ -10168,9 +9993,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 S. 101
 
-Kanton Basel-Landschaft
-Modellumschreibungen
-
 Sozialpädagogik
 
 341.15a
@@ -10210,9 +10032,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 S. 102
 
-Kanton Basel-Landschaft
-Modellumschreibungen
-
 Sozialpädagogik-Gefangenenbetreuung
 
 341.15b
@@ -10249,9 +10068,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 07/2010
 
 S. 103
-
-Kanton Basel-Landschaft
-Modellumschreibungen
 
 Sozialarbeit
 
@@ -10299,9 +10115,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 07/2010
 
 S. 104
-
-Kanton Basel-Landschaft
-Modellumschreibungen
 
 Sozialarbeit
 
@@ -10354,9 +10167,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 S. 105
 
-Kanton Basel-Landschaft
-Modellumschreibungen
-
 Auszug Einreihungsplan
 Funktionsbereich 4: Bildungswesen
 
@@ -10389,18 +10199,15 @@ Kantonale Technikerschule
 Logopädie / Psychomotorik
 
 Die Modellumschreibungen der Funktionsketten 415 Pädagogische Hochschule und 413
-Berufsschule für Pflege wurden in der Version 12/2007 gelöscht
+Berufsschule für Pflege wurden in der Version 12/2007 gelöscht.
 Die Modellumschreibungen der Funktionskette 403 Realschule, 404 Berufswahlklasse und 406
-Werkjahr wurden in der Version 8/2016 gelöscht
+Werkjahr wurden in der Version 8/2016 gelöscht.
 
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 12/2020
 
 S. 106
-
-Kanton Basel-Landschaft
-Modellumschreibungen
 
 Vorschulheilpädagogischer Dienst
 
@@ -10445,9 +10252,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 07/2010
 
 S. 107
-
-Kanton Basel-Landschaft
-Modellumschreibungen
 
 Lehrperson Primarstufe (1.-8. SJ)
 
@@ -10501,9 +10305,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 S. 108
 
-Kanton Basel-Landschaft
-Modellumschreibungen
-
 Heilpädagogik Unterstufe/Mittelstufe
 
 405 A.11
@@ -10547,9 +10348,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 07/2010
 
 S. 109
-
-Kanton Basel-Landschaft
-Modellumschreibungen
 
 Heilpädagogik Oberstufe
 
@@ -10595,9 +10393,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 07/2010
 
 S. 110
-
-Kanton Basel-Landschaft
-Modellumschreibungen
 
 Lehrperson Sek I (9.-11. SJ)
 
@@ -10649,9 +10444,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 S. 111
 
-Kanton Basel-Landschaft
-Modellumschreibungen
-
 Schulsozialarbeit Sek I
 
 407.14b
@@ -10687,9 +10479,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 08/2019
 
 S. 112
-
-Kanton Basel-Landschaft
-Modellumschreibungen
 
 Lehrperson Sek II Gymnasium/FMS
 
@@ -10738,9 +10527,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 S. 113
 
-Kanton Basel-Landschaft
-Modellumschreibungen
-
 Lehrperson Sek II Individual- und Gruppenunterricht
 
 408.11c
@@ -10787,9 +10573,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 S. 114
 
-Kanton Basel-Landschaft
-Modellumschreibungen
-
 Gymnasium Instrumental
 
 408 F.11
@@ -10826,9 +10609,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 08/2019
 
 S. 115
-
-Kanton Basel-Landschaft
-Modellumschreibungen
 
 GIB / BMS
 
@@ -10868,9 +10648,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 S. 116
 
-Kanton Basel-Landschaft
-Modellumschreibungen
-
 GIB / BMS
 
 409 B.10
@@ -10909,9 +10686,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 12/2020
 
 S. 117
-
-Kanton Basel-Landschaft
-Modellumschreibungen
 
 GIB / BMS Sport und wiss. Fach
 
@@ -10956,9 +10730,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 S. 118
 
-Kanton Basel-Landschaft
-Modellumschreibungen
-
 GIB / BMS Sport und wiss. Fach
 
 409 D.10
@@ -11001,15 +10772,12 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 S. 119
 
-Kanton Basel-Landschaft
-Modellumschreibungen
-
 GIB Fachabteilung
 
 409 E.10
 
 Aufgaben - Selbständigkeit - Verantwortung
-Planen und Durchführen von Unterricht in allgemein bildenden Fächern mit erweiterten Ansprüchen
+Planen und Durchführen von Unterricht in allgemeinbildenden Fächern mit erweiterten Ansprüchen
 − Führen einer Schulklasse als Klassenlehrerin oder Klassenlehrer
 − Mitwirken bei der Erarbeitung von Lehrplänen, sowie der Durchführung von Lehrerinnen/Lehrer- und
 Fachkonferenzen
@@ -11041,9 +10809,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 12/2020
 
 S. 120
-
-Kanton Basel-Landschaft
-Modellumschreibungen
 
 GIB Fachabteilung
 
@@ -11082,9 +10847,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 S. 121
 
-Kanton Basel-Landschaft
-Modellumschreibungen
-
 GIB Fachabteilung
 
 409 G.11
@@ -11121,9 +10883,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 12/2020
 
 S. 122
-
-Kanton Basel-Landschaft
-Modellumschreibungen
 
 GIB / Fachabteilung Sport und wiss. Fach
 
@@ -11167,16 +10926,12 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 S. 123
 
-Kanton Basel-Landschaft
-Modellumschreibungen
-
 GIB Vorlehre
 
 409 I.10
 
 Aufgaben - Selbständigkeit - Verantwortung
-Planen und Durchführen von Unterricht in allgemein bildenden Fächern als Vorbereitung auf die
-Berufslehre
+Planen und Durchführen von Unterricht in allgemeinbildenden Fächern als Vorbereitung auf die Berufslehre
 − Führen einer Schulklasse als Klassenlehrerin oder Klassenlehrer
 − Mitwirken bei der Erarbeitung von Lehrplänen, sowie der Durchführung von Lehrerinnen/Lehrer- und
 Fachkonferenzen
@@ -11209,9 +10964,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 12/2020
 
 S. 124
-
-Kanton Basel-Landschaft
-Modellumschreibungen
 
 Handelsschule/KV M-Strang
 
@@ -11255,9 +11007,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 12/2020
 
 S. 125
-
-Kanton Basel-Landschaft
-Modellumschreibungen
 
 Handelsschule/KV M-Strang Sport und wiss. Fach
 
@@ -11307,9 +11056,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 S. 126
 
-Kanton Basel-Landschaft
-Modellumschreibungen
-
 Handelsschule/KV E-Strang
 
 410 C.09
@@ -11353,9 +11099,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 12/2020
 
 S. 127
-
-Kanton Basel-Landschaft
-Modellumschreibungen
 
 Handelsschule/KV E-Strang Sport und wiss. Fach
 
@@ -11406,15 +11149,12 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 S. 128
 
-Kanton Basel-Landschaft
-Modellumschreibungen
-
 Handelsschule/KV G-Strang
 
 410 E.10
 
 Aufgaben - Selbständigkeit - Verantwortung
-Planen und Durchführen von Unterricht in allgemein bildenden Fächern mit erweiterten Ansprüchen
+Planen und Durchführen von Unterricht in allgemeinbildenden Fächern mit erweiterten Ansprüchen
 − Führen einer Schulklasse als Klassenlehrerin oder Klassenlehrer
 − Mitwirken bei der Erarbeitung von Lehrplänen, sowie der Durchführung von Lehrerinnen/Lehrer- und
 Fachkonferenzen
@@ -11455,15 +11195,12 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 S. 129
 
-Kanton Basel-Landschaft
-Modellumschreibungen
-
 Handelsschule/KV G-Strang
 
 410 F.12
 
 Aufgaben - Selbständigkeit - Verantwortung
-Planen und Durchführen von Unterricht in allgemein bildenden Fächern
+Planen und Durchführen von Unterricht in allgemeinbildenden Fächern
 − Führen einer Schulklasse als Klassenlehrerin oder Klassenlehrer
 − Mitwirken bei der Erarbeitung von Lehrplänen, sowie der Durchführung von Lehrerinnen/Lehrer- und
 Fachkonferenzen
@@ -11497,9 +11234,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 12/2020
 
 S. 130
-
-Kanton Basel-Landschaft
-Modellumschreibungen
 
 Handelsschule/KV G-Strang
 
@@ -11542,9 +11276,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 S. 131
 
-Kanton Basel-Landschaft
-Modellumschreibungen
-
 Handelsschule/KV G-Strang Sport und wiss. Fach
 
 410 H.10
@@ -11586,9 +11317,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 S. 132
 
-Kanton Basel-Landschaft
-Modellumschreibungen
-
 Handelsschule/KV Kunst
 
 410 I.11
@@ -11627,9 +11355,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 S. 133
 
-Kanton Basel-Landschaft
-Modellumschreibungen
-
 Handelsschule/KV Warenkunde
 
 410 J.13
@@ -11666,9 +11391,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 12/2020
 
 S. 134
-
-Kanton Basel-Landschaft
-Modellumschreibungen
 
 Handelsschule/KV Verkaufskunde
 
@@ -11707,9 +11429,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 S. 135
 
-Kanton Basel-Landschaft
-Modellumschreibungen
-
 Jugendmusikschule
 
 411 A.12
@@ -11743,9 +11462,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 12/2020
 
 S. 136
-
-Kanton Basel-Landschaft
-Modellumschreibungen
 
 Kantonale Technikerschule
 
@@ -11789,9 +11505,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 12/2020
 
 S. 137
-
-Kanton Basel-Landschaft
-Modellumschreibungen
 
 Logopädie
 
@@ -11837,9 +11550,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 S. 138
 
-Kanton Basel-Landschaft
-Modellumschreibungen
-
 Psychomotorik
 
 414 B.13
@@ -11882,9 +11592,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 S. 139
 
-Kanton Basel-Landschaft
-Modellumschreibungen
-
 Auszug Einreihungsplan
 Funktionsbereich 5: Justiz
 
@@ -11914,12 +11621,9 @@ Version 12/2020 ersetzt Version 03/2014
 
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
-12/2020
+03/2014
 
 S. 140
-
-Kanton Basel-Landschaft
-Modellumschreibungen
 
 Funktionskette: Untersuchungsfunktion
 Untersuchungsfunktion I
@@ -11957,9 +11661,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 03/2014
 
 S. 141
-
-Kanton Basel-Landschaft
-Modellumschreibungen
 
 Funktionskette: Untersuchungsfunktion
 Untersuchungsfunktion II
@@ -12004,9 +11705,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 S. 142
 
-Kanton Basel-Landschaft
-Modellumschreibungen
-
 Funktionskette: Untersuchungsfunktion
 Untersuchungsfunktion WK I
 
@@ -12044,9 +11742,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 03/2014
 
 S. 143
-
-Kanton Basel-Landschaft
-Modellumschreibungen
 
 Funktionskette: Untersuchungsfunktion
 Untersuchungsfunktion III
@@ -12089,9 +11784,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 03/2014
 
 S. 144
-
-Kanton Basel-Landschaft
-Modellumschreibungen
 
 Funktionskette: Untersuchungsfunktion
 Untersuchungsfunktion WK II
@@ -12136,9 +11828,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 03/2014
 
 S. 145
-
-Kanton Basel-Landschaft
-Modellumschreibungen
 
 Funktionskette: Staatsanwalt/-anwältin
 Staatsanwalt/-anwältin I
@@ -12197,9 +11886,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 S. 146
 
-Kanton Basel-Landschaft
-Modellumschreibungen
-
 Funktionskette: Staatsanwalt/-anwältin
 Staatsanwalt/-anwältin II
 
@@ -12256,9 +11942,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 03/2014
 
 S. 147
-
-Kanton Basel-Landschaft
-Modellumschreibungen
 
 Funktionskette: Staatsanwalt/-anwältin
 Staatsanwalt/-anwältin GK/RV/StB
@@ -12318,9 +12001,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 S. 148
 
-Kanton Basel-Landschaft
-Modellumschreibungen
-
 Funktionskette: Staatsanwalt/-anwältin
 Staatsanwalt/-anwältin III
 
@@ -12377,9 +12057,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 03/2014
 
 S. 149
-
-Kanton Basel-Landschaft
-Modellumschreibungen
 
 Funktionskette: Staatsanwalt/-anwältin
 Staatsanwalt/-anwältin WK
@@ -12442,9 +12119,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 S. 150
 
-Kanton Basel-Landschaft
-Modellumschreibungen
-
 Funktionskette: Gerichtsschreiber/in
 Gerichtsschreiber/in 1
 
@@ -12491,9 +12165,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 07/2010
 
 S. 151
-
-Kanton Basel-Landschaft
-Modellumschreibungen
 
 Funktionskette: Gerichtsschreiber/in
 Gerichtsschreiber/in 2
@@ -12550,9 +12221,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 S. 152
 
-Kanton Basel-Landschaft
-Modellumschreibungen
-
 Funktionskette: Gerichtsschreiber/in
 Gerichtsschreiber/in 2. Instanz
 
@@ -12592,9 +12260,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 07/2010
 
 S. 153
-
-Kanton Basel-Landschaft
-Modellumschreibungen
 
 Funktionskette: Gerichtspräsident/in 1. Instanz
 Gerichtspräsident/in 1. Instanz
@@ -12640,16 +12305,13 @@ Ausbildung - Erfahrung
 
 Master (Hochschulabschluss), fachliche Weiterbildung mit Abschluss 1 bis 2 Jahre (Anwaltspatent),
 Führungserfahrung oder entsprechende Eignung und
-6 Jahre Berufserfahrun
+6 Jahre Berufserfahrung
 
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
 
 S. 154
-
-Kanton Basel-Landschaft
-Modellumschreibungen
 
 Auszug Einreihungsplan
 Funktionsbereich 6: Polizei
@@ -12694,9 +12356,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 S. 155
 
-Kanton Basel-Landschaft
-Modellumschreibungen
-
 Funktionskette: Polizeiaspirant/-in
 Polizeiaspirant/-in
 
@@ -12726,9 +12385,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 08/2013
 
 S. 156
-
-Kanton Basel-Landschaft
-Modellumschreibungen
 
 Funktionskette: Polizeiliche Sachbearbeitung
 Inspektor-/in III
@@ -12778,9 +12434,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 08/2013
 
 S. 157
-
-Kanton Basel-Landschaft
-Modellumschreibungen
 
 Funktionskette: Polizeiliche Sachbearbeitungsfunktion
 Polizeiliche Sicherheitsassistenz II
@@ -12845,9 +12498,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 S. 158
 
-Kanton Basel-Landschaft
-Modellumschreibungen
-
 Funktionskette: Polizeiliche Sachbearbeitungsfunktion
 Inspektor-/in III
 
@@ -12900,9 +12550,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 S. 159
 
-Kanton Basel-Landschaft
-Modellumschreibungen
-
 Funktionskette: Polizeiliche Sachbearbeitungsfunktion
 Polizeiliche Sicherheitsassistenz I
 
@@ -12953,9 +12600,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 S. 160
 
-Kanton Basel-Landschaft
-Modellumschreibungen
-
 Funktionskette: Polizeiliche Sachbearbeitungsfunktion
 Inspektor-/in II
 
@@ -12983,9 +12627,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 12/2020
 
 S. 161
-
-Kanton Basel-Landschaft
-Modellumschreibungen
 
 Funktionskette: Polizeiliche Sachbearbeitungsfunktion
 Inspektor-/in I
@@ -13015,9 +12656,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 S. 162
 
-Kanton Basel-Landschaft
-Modellumschreibungen
-
 Funktionskette: Polizeiliche Sachbearbeitungsfunktion
 Hauptinspektor-/in II
 
@@ -13044,9 +12682,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 12/2020
 
 S. 163
-
-Kanton Basel-Landschaft
-Modellumschreibungen
 
 Funktionskette: Polizeiliche Führungsfunktion – Fachspezialist/in
 Hauptinspektor/in I
@@ -13087,9 +12722,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 S. 164
 
-Kanton Basel-Landschaft
-Modellumschreibungen
-
 Funktionskette: Polizeiliche Führungsfunktion – Fachspezialist/in
 Kommissar/in II
 
@@ -13122,9 +12754,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 S. 165
 
-Kanton Basel-Landschaft
-Modellumschreibungen
-
 Funktionskette: Polizeiliche Führungsfunktion – Fachspezialist/in
 Kommissar/in I
 
@@ -13155,9 +12784,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 S. 166
 
-Kanton Basel-Landschaft
-Modellumschreibungen
-
 Auszug Einreihungsplan
 Funktionsbereich 7: Allgemeine Führungsfunktionen
 
@@ -13177,9 +12803,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 12/2020
 
 S. 167
-
-Kanton Basel-Landschaft
-Modellumschreibungen
 
 Allgemeine Führungsfunktion 2
 
@@ -13219,9 +12842,6 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 07/2010
 
 S. 168
-
-Kanton Basel-Landschaft
-Modellumschreibungen
 
 Allgemeine Führungsfunktion 2
 
@@ -13266,8 +12886,76 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 S. 169
 
-Kanton Basel-Landschaft
-Modellumschreibungen
+Schulleitung Primarstufe
+
+711.10a
+
+Aufgaben - Selbständigkeit - Verantwortung
+Führen der Schule im Rahmen der gesetzlichen Grundlagen in pädagogischer, personeller, finanzieller und
+administrativer Hinsicht. (Kollektive) operative Gesamtverantwortung für die Erreichung der Bildungsziele.
+− Operative und administrative Gesamtführung der Schule
+− Gesamtverantwortung für die kurz-, mittel- sowie langfristige Gestaltung, Entwicklung und Qualität der
+Schule
+− Führen von Fachspezialisten/innen und Führungspersonen
+− Budgetverantwortung
+− Planung und Umsetzung der speziellen Förderung und integrativen Sonderschulung
+− Kommunikationsverantwortung in allen Belangen, welche die Schule betrifft
+− Beratung und Konfliktmanagement mit allen Schulbeteiligten
+
+Leitende Funktion
+Die Aufgaben sind mehrheitlich nicht umschrieben.
+Organisatorische Eingliederung
+− Der vorgesetzten Behörde unterstellt
+Besondere Anforderungen
+− Durchsetzungsvermögen
+− Flexibilität
+Hinweise
+
+Ausbildung - Erfahrung
+− Bachelor in Primary Education, CAS Schulleitung, Führungserfahrung und
+5 Jahre Berufserfahrung
+
+Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
+
+08/2021
+
+S. 170
+
+Konrektorat Primarstufe
+
+711.10b
+
+Aufgaben - Selbständigkeit - Verantwortung
+Führen des zugewiesenen Bereichs der Schule im Rahmen der gesetzlichen Grundlagen in
+pädagogischer, personeller, finanzieller und administrativer Hinsicht. Operative Verantwortung für die
+Erreichung der Bildungsziele.
+− Operative und administrative Führung im zugewiesenen Bereich der Schule
+− Verantwortung für Gestaltung, Entwicklung und Qualität im zugewiesenen Bereich der Schule
+− Führen von Fachspezialisten/innen und Führungspersonen
+− Budgetverantwortung im eigenen Bereich
+− Planung und Umsetzung der speziellen Förderung und integrativen Sonderschulung
+− Kommunikationsteilverantwortung im zugewiesenen Bereich und in Absprache mit der vorgesetzten
+Behörde
+− Beratung und Konfliktmanagement mit allen Schulbeteiligten
+
+Leitende Funktion
+Die Aufgaben sind mehrheitlich nicht umschrieben.
+Organisatorische Eingliederung
+− Der Rektorin oder dem Rektor unterstellt
+Besondere Anforderungen
+− Durchsetzungsvermögen
+− Flexibilität
+Hinweise
+
+Ausbildung - Erfahrung
+− Bachelor in Primary Education, CAS Schulleitung, Führungserfahrung und
+5 Jahre Berufserfahrung
+
+Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
+
+08/2021
+
+S. 171
 
 Allgemeine Führungsfunktion 2
 
@@ -13310,10 +12998,42 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
 
-S. 170
+S. 172
 
-Kanton Basel-Landschaft
-Modellumschreibungen
+Rektorat Primarstufe
+
+711.08a
+
+Aufgaben - Selbständigkeit - Verantwortung
+Führen der Schule im Rahmen der gesetzlichen Grundlagen in pädagogischer, personeller, finanzieller und
+administrativer Hinsicht. Operative Gesamtverantwortung für die Erreichung der Bildungsziele.
+− Operative und administrative Gesamtführung der Schule
+− Gesamtverantwortung für die konzeptionelle Schul-, Personal-, Organisations- und Qualitätsentwicklung
+(intern als auch schulhausübergreifend sowie kurz- bis langfristig)
+− Führen von Fachspezialisten/innen und Führungspersonen
+− Budgetverantwortung
+− Planung und Umsetzung der speziellen Förderung und integrativen Sonderschulung
+− Kommunikationsverantwortung in allen Belangen, welche die Schule betrifft
+− Beratung und Konfliktmanagement mit allen Schulbeteiligten
+
+Leitende Funktion
+Die Aufgaben sind mehrheitlich nicht umschrieben.
+Organisatorische Eingliederung
+− Der vorgesetzten Behörde unterstellt
+Besondere Anforderungen
+− Durchsetzungsvermögen
+− Flexibilität
+Hinweise
+
+Ausbildung - Erfahrung
+− Bachelor in Primary Education, CAS Schulleitung, Führungserfahrung und
+8 Jahre Berufserfahrung
+
+Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
+
+08/2021
+
+S. 173
 
 Allgemeine Führungsfunktion 1
 
@@ -13340,10 +13060,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
 
-S. 171
-
-Kanton Basel-Landschaft
-Modellumschreibungen
+S. 174
 
 Allgemeine Führungsfunktion 1
 
@@ -13370,10 +13087,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
 
-S. 172
-
-Kanton Basel-Landschaft
-Modellumschreibungen
+S. 175
 
 Allgemeine Führungsfunktion 1
 
@@ -13400,4 +13114,4 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
 
-S. 173
+S. 176
