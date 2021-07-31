@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "647.12"
 title: "Verordnung für die Schulleitung und die Schulsekretariate"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192605/de"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/207894/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1966"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 für die Schulleitung und die Schulsekretariate *
-Vom 13. Mai 2003 (Stand 1. Januar 2021)
+Vom 13. Mai 2003 (Stand 1. August 2021)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
@@ -151,14 +151,16 @@ für die Schulleitung führen.
 § 9*
 Leitungszeit
 1
-Die Leitungszeit für die Schulleitungen der Primarstufe besteht aus einem
-Lektionensockel und einer Leitungszeitzuteilung, welche aufgrund der Klassenzahl der Schule berechnet werden. *
-2
-Die Leitungszeit wird auf der Basis der Pflichtstundenzahl der Lehrer und
-Lehrerinnen berechnet. *
-2 bis
-Die Leitungszeit wird in reguläre Arbeitszeit im Sinne einer 42-StundenWoche umgerechnet und führt zu einer Anstellung in Prozenten, analog den
-Anstellungen für das Verwaltungspersonal. *
+Die Leitungszeit auf der Primarstufe für die Schulleitungsaufgabe setzt sich
+zusammen: *
+a. * aus einem Minimalpensum von 30 %, welches anhand der Klassenzahlen
+gemäss Anhang 1 erhöht wird;
+*
+b.
+sowie aus einem allfälligen Mehraufwandpensum für mehrere Schulanlagen, wobei:
+1.
+die 2. Schulanlage mit 10 % berücksichtigt wird, ausser sie besteht
+nur aus 1 Klasse;
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.1027
@@ -166,61 +168,38 @@ GS 34.1027
 647.12
 
 4
-2 ter
+2.
 
+jede weitere Schulanlage mit 4 oder mehr Klassen mit 5 % und mit 7
+oder mehr Klassen mit 10 % berücksichtigt werden.
+1bis
+Kindergärten werden nicht als zusätzliche Schulanlage im Sinne von Abs. 1
+Bst. b gezählt. *
+2
+…*
+2 bis
+…*
+2 ter
 Der Beschäftigungsgrad eines Schulleitungsmitglieds (inklusive der Unterrichtstätigkeit) darf nicht über 100 % liegen. Ein Schulleitungsmitglied kann sich
 in der Funktion als Lehrperson Mehrlektionen weder anrechnen noch auszahlen lassen. Allfällig geleistete Mehrlektionen verfallen oder müssen innerhalb
 des Schuljahres kompensiert werden. *
 3
-Die Leitungszeit wird alle 2 Schuljahre durch das Amt für Volksschulen überprüft und ist bei veränderten Verhältnissen aufgrund der Klassenzahl des Vorjahres auf den 1. August anzupassen.
-§ 10 *
-Lektionensockel
-1
-Der Lektionensockel beträgt pro Schule: *
-a.
-1 Lektion bei 1 bis 4 Klassen;
-b.
-3 Lektionen bei 5 bis 7 Klassen;
-c.
-4 Lektionen bei 8 und mehr Klassen;
-d.
-2 Lektionen pro Nebenschulstandort in einer anderen Gemeinde.
-2
-*
-…
-§ 11 *
-Leitungszeitzuteilung
-1
-Die Leitungszeitzuteilung beträgt 1,1 Lektionen pro Klasse und ab August 2019 1,25 Lektionen pro Klasse. *
-1 bis
-Dem Schulrat ist es freigestellt, die Leitungszeitzuteilung bereits früher bis
-zum Maximum von 1,25 Lektionen pro Klasse anzuheben. Für besondere Aufgaben im Rahmen der Schulentwicklung oder für die Gemeinde kann der
-Schulrat befristete Mehrpensen oder Überstunden für die Schulleitung anordnen. *
-2
-…*
-3
-Bei der Integrativen Schulungsform (ISF) entspricht die Leitungszeitzuteilung
-der Anzahl indizierter Förderlektionen geteilt durch die Pflichtlektionen der jeweiligen Schulstufe multipliziert mit dem entsprechenden Leitungsansatz gemäss den Abs. 1 und 2. *
+Die Leitungszeit wird spätestens alle 4 Jahre oder auf Antrag der Schulleitung
+beziehungsweise von Amtes wegen durch die Gemeinde überprüft und bei Bedarf angepasst. *
 4
-Bei Erteilung von mehr als 83 ISF-Lektionen besteht kein Anspruch auf eine
-weitere Erhöhung der Leitungszeit. *
-5
-Für die Mitglieder des Vorstands der Schulleitungskonferenz Primarstufe stehen insgesamt folgende Stellenprozente zur Verfügung: 25 % zulasten des
-Kantons und 25 % zulasten der Trägerschaft. *
-6
-Die Kosten im Vorjahr zulasten der Trägerschaft werden nach Massgabe der
-Einwohnerzahl auf die Gemeinden verteilt. *
+Die Schulleitungsaufgaben werden spätestens alle 4 Jahre vom Amt für
+Volksschulen überprüft. *
+§ 10 *
+
+…
+
+§ 11 *
+
+…
+
 § 12 *
 
 …
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.1027
-
-5
-
-647.12
 
 § 13 *
 
@@ -246,7 +225,16 @@ dass an der Schule mindestens 10 Kinder im Umfang von mindestens 14 Lektionen SH
 3
 Wird die SHP, ISF oder der KK-Unterricht in einem Kreisschulverband geführt, wird die Kreisschulleitung für Spezielle Förderung in das entsprechend
 höhere Lohnband eingereiht. *
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.1027
+
+5
+
+647.12
+
 4
+
 Schulleitungsmitglieder, die neben der Lehrtätigkeit zu mindestens 50 % als
 Schulleitungsmitglied tätig sind, werden für das gesamte Arbeitspensum in die
 Lohnbänder gemäss Abs. 1 eingereiht, sofern sie ihre Lehrtätigkeit an einer
@@ -281,16 +269,7 @@ Liestal
 f.
 Sissach
 240 %.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.1027
-
-6
-
-647.12
-
 2
-
 Der Beschäftigungsgrad eines Schulleitungsmitglieds (inklusive der Unterrichtstätigkeit) darf nicht über 100 % liegen. Ein Schulleitungsmitglied kann sich
 in der Funktion als Lehrperson Mehrlektionen weder anrechnen noch auszahlen lassen. Allfällig geleistete Mehrlektionen verfallen oder müssen innerhalb
 des Schuljahres kompensiert werden.
@@ -306,7 +285,17 @@ Schulleitungsmitglieder, die neben der Lehrtätigkeit zu mindestens 50 % als
 Schulleitungsmitglied tätig sind, werden für das gesamte Arbeitspensum in das
 Lohnband gemäss Abs. 1 eingereiht, sofern sie ihre Lehrtätigkeit an einer
 Schule wahrnehmen, an der sie auch als Schulleitung tätig sind. *
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.1027
+
+6
+
+647.12
+
 3
+
 Liegen mehrere Verträge als Schulleitungsmitglied an unterschiedlichen
 Schulen des Kantons Basel-Landschaft vor, werden die Leitungspensen zusammengezählt. Die Summe gilt für die Lohneinreihung als ein Pensum.
 4
@@ -328,15 +317,6 @@ bei einem Vollpensum eine Unterrichtsverpflichtung von durchschnittlich 4 Lektio
 2
 Die übrigen Schulleitungsmitglieder mit pädagogischer Ausbildung der
 Berufsfachschulen und Gymnasien haben bei einem Vollpensum durchschnittlich eine Unterrichtsverpflichtung von 6 Lektionen pro Woche.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.1027
-
-7
-
-647.12
-
 § 16 *
 Stellenplan
 1
@@ -346,9 +326,7 @@ a. * Berufsfachschulen für Gesundheit Münchenstein
 240 %;
 abis. * Berufsbildungszentrum Baselland
 480 %;
-*
-b.
-Berufsbildungszentrum Baselland für die Führung der Höheren Fachschule für Informations- und Kommunikationstechnologie (hf ict)
+b. * Berufsbildungszentrum Baselland für die Führung der Höheren Fachschule für Informations- und Kommunikationstechnologie (hf ict)
 30 %;
 c.
 Gymnasien Muttenz, Münchenstein, Oberwil
@@ -366,6 +344,14 @@ Amt für Berufsbildung und Berufsberatung für die besonderen Schulleitungsaufga
 Dem Gymnasium, dessen Rektorin oder Rektor die Dienstelle Gymnasien
 leitet, stehen zusätzliche Personalressourcen im Umfang von maximal 70 %
 zur Verfügung. Diese können in der Schulleitung oder im administrativen Bereich eingesetzt werden.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.1027
+
+7
+
+647.12
+
 § 17 *
 Lohneinreihung
 1
@@ -393,13 +379,6 @@ Lohneinreihung
 1
 Die Schulleitungsmitglieder der Musikschulen mit pädagogischer Ausbildung
 werden je nach Ausbildung in das Lohnband 10 oder 11 eingereiht. *
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.1027
-
-8
-
-647.12
 
 4 Aufgaben
 § 20
@@ -424,7 +403,16 @@ Schulprogramm und schulinterne Erlasse aus und hat dabei die Federführung;
 g.
 sie führt im Auftrag des Schulrates die interne Evaluation der Schule
 durch;
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.1027
+
+8
+
+647.12
+
 h.
+
 sie setzt im Auftrag des Schulrates die Ergebnisse der internen und externen Evaluation um;
 i.
 sie zieht bei Bedarf Fachpersonen und ausgebildete Mentorinnen und
@@ -455,13 +443,6 @@ sie beantragt dem Schulrat die Ermahnung oder das Aussprechen einer
 Busse gegenüber den Erziehungsberechtigten.
 2
 Der Aufgabenkatalog kann nach den Bedürfnissen der Schularten und Schulen ergänzt werden.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.1027
-
-9
-
-647.12
 
 5 Unterrichtsbesuche
 § 21
@@ -479,7 +460,15 @@ d.
 auf Wunsch der Lehrerinnen und Lehrer.
 2
 Die Unterrichtsbesuche finden in der Regel angekündigt statt. Die Schulleitungsmitglieder und die Lehrerinnen und Lehrer können vorgängig Beobachtungskriterien vereinbaren.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.1027
+
+647.12
+
+9
 3
+
 Die Schulleitungsmitglieder halten die Eindrücke der Unterrichtsbesuche zuhanden der betreffenden Lehrerinnen und Lehrer schriftlich fest und besprechen diese mit ihnen. Das Schriftstück wird in die Personalakten abgelegt.
 § 22
 Unterrichtsbesuche durch Fachpersonen
@@ -502,13 +491,6 @@ Schule nach vorheriger Absprache Unterrichtsbesuche durchzuführen.
 Sie verschaffen sich dabei einen Einblick in die Arbeit der Schule und ihrer
 Lehrerinnen und Lehrer.
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.1027
-
-647.12
-
-10
 6 Mitarbeiterinnen- und Mitarbeitergespräch
 6.1 Durchführung *
 § 24 *
@@ -527,6 +509,13 @@ Lehrern
 
 …
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.1027
+
+647.12
+
+10
 § 27 *
 
 …
@@ -562,14 +551,6 @@ Schulleitungsmitgliedern mit einer pädagogischen Ausbildung auf die Beurteilung
 
 …
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.1027
-
-11
-
-647.12
-
 7 Schulsekretariate *
 § 32a * Primarstufe *
 1
@@ -584,17 +565,26 @@ Für die Berechnung der Arbeitszeit für das Schulsekretariat gelten folgende
 Empfehlungen: Die anrechenbare Arbeitszeit für das Sekretariat beträgt 1
 Stunde pro Klasse/Woche und Kalenderjahr. Zudem können für besondere
 Aufgaben ein befristetes Mehrpensum oder Überstunden angeordnet werden. *
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.1027
+
+11
+
+647.12
+
 2
-Für Integrative Schulungsform (ISF) erhöht sich die massgebende Klassenzahl um:
-a.
-1 Klasse für 14-27 Lektionen;
-b.
-2 Klassen für 28-55 Lektionen;
-c.
-3 Klassen für 56-83 Lektionen.
+
+Für die Spezielle Förderung erhöht sich die massgebende Klassenzahl entsprechend den effektiv beanspruchten Lektionenzahlen der Integrativen Speziellen Förderung (ISF), der Einführungs- und Kleinklassen (EK und KK), der
+Lektionen in Deutsch als Zweitsprache (DaZ) und der Fremdsprachenintegrationsklassen (FSK) um 1 Klasse je 28 Lektionen, wobei in Klassen erbrachte
+Lektionen der Speziellen Förderung nicht zusätzlich gemäss Abs. 1 gezählt
+werden. *
+a. * …
+b. * …
+c. * …
 3
-Bei Erteilung von mehr als 83 ISF-Lektionen besteht kein Anspruch auf eine
-weitere Erhöhung der anrechenbaren Arbeitszeit. *
+…*
 4
 Der Umfang der anrechenbaren Arbeitszeit wird alle 2 Schuljahre durch das
 Amt für Volksschulen auf den 1. August überprüft und ist bei veränderten Ver hältnissen anzupassen.
@@ -614,20 +604,14 @@ b. * Allschwil, Binningen, Gelterkinden, Laufen-Zwingen, Muttenz, Pratteln, Rein
 je 90 %;
 c. * Arlesheim-Münchenstein
 100 %;
-*
-d.
-Birsfelden und Reigoldswil
+d. * Birsfelden und Reigoldswil
 je 50 %;
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.1027
-
-12
-
-647.12
-
 e. * Liestal
-f. * Sissach
+120 %;
+*
+f.
+Sissach
+110 %.
 2
 …*
 3
@@ -635,8 +619,13 @@ f. * Sissach
 4
 …*
 
-120 %;
-110 %.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.1027
+
+12
+
+647.12
 
 § 32e * Befristete Umwandlung
 1
@@ -1644,6 +1633,166 @@ eingefügt
 
 GS 2020.012
 
+23.06.2020
+
+01.08.2021
+
+§ 9 Abs. 1
+
+geändert
+
+GS 2020.062
+
+23.06.2020
+
+01.08.2021
+
+§ 9 Abs. 1, lit. a.
+
+eingefügt
+
+GS 2020.062
+
+23.06.2020
+
+01.08.2021
+
+§ 9 Abs. 1, lit. b.
+
+eingefügt
+
+GS 2020.062
+
+23.06.2020
+
+01.08.2021
+
+§ 9 Abs. 1bis
+
+eingefügt
+
+GS 2020.062
+
+23.06.2020
+
+01.08.2021
+
+§ 9 Abs. 2
+
+aufgehoben
+
+GS 2020.062
+
+23.06.2020
+
+01.08.2021
+
+§ 9 Abs. 2 bis
+
+aufgehoben
+
+GS 2020.062
+
+23.06.2020
+
+01.08.2021
+
+§ 9 Abs. 3
+
+geändert
+
+GS 2020.062
+
+23.06.2020
+
+01.08.2021
+
+§ 9 Abs. 4
+
+eingefügt
+
+GS 2020.062
+
+23.06.2020
+
+01.08.2021
+
+§ 10
+
+aufgehoben
+
+GS 2020.062
+
+23.06.2020
+
+01.08.2021
+
+§ 11
+
+aufgehoben
+
+GS 2020.062
+
+23.06.2020
+
+01.08.2021
+
+§ 32b Abs. 2
+
+geändert
+
+GS 2020.062
+
+23.06.2020
+
+01.08.2021
+
+§ 32b Abs. 2, lit. a.
+
+aufgehoben
+
+GS 2020.062
+
+23.06.2020
+
+01.08.2021
+
+§ 32b Abs. 2, lit. b.
+
+aufgehoben
+
+GS 2020.062
+
+23.06.2020
+
+01.08.2021
+
+§ 32b Abs. 2, lit. c.
+
+aufgehoben
+
+GS 2020.062
+
+23.06.2020
+
+01.08.2021
+
+§ 32b Abs. 3
+
+aufgehoben
+
+GS 2020.062
+
+23.06.2020
+
+01.08.2021
+
+Anhang 1
+
+eingefügt
+
+GS 2020.062
+
 10.11.2020
 
 01.01.2021
@@ -1754,6 +1903,23 @@ geändert
 
 GS 2020.087
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.1027
+
+647.12
+
+16
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
 10.11.2020
 
 01.01.2021
@@ -1830,7 +1996,7 @@ GS 34.1027
 
 647.12
 
-16
+17
 
 Änderungstabelle - Nach Artikel
 Element
@@ -2003,6 +2169,46 @@ geändert
 
 GS 2017.025
 
+§ 9 Abs. 1
+
+23.06.2020
+
+01.08.2021
+
+geändert
+
+GS 2020.062
+
+§ 9 Abs. 1, lit. a.
+
+23.06.2020
+
+01.08.2021
+
+eingefügt
+
+GS 2020.062
+
+§ 9 Abs. 1, lit. b.
+
+23.06.2020
+
+01.08.2021
+
+eingefügt
+
+GS 2020.062
+
+§ 9 Abs. 1bis
+
+23.06.2020
+
+01.08.2021
+
+eingefügt
+
+GS 2020.062
+
 § 9 Abs. 2
 
 13.11.2012
@@ -2023,6 +2229,16 @@ geändert
 
 GS 2017.025
 
+§ 9 Abs. 2
+
+23.06.2020
+
+01.08.2021
+
+aufgehoben
+
+GS 2020.062
+
 § 9 Abs. 2 bis
 
 13.11.2012
@@ -2032,6 +2248,16 @@ GS 2017.025
 eingefügt
 
 GS 37.1118
+
+§ 9 Abs. 2 bis
+
+23.06.2020
+
+01.08.2021
+
+aufgehoben
+
+GS 2020.062
 
 § 9 Abs. 2 ter
 
@@ -2043,6 +2269,26 @@ eingefügt
 
 GS 37.1118
 
+§ 9 Abs. 3
+
+23.06.2020
+
+01.08.2021
+
+geändert
+
+GS 2020.062
+
+§ 9 Abs. 4
+
+23.06.2020
+
+01.08.2021
+
+eingefügt
+
+GS 2020.062
+
 § 10
 
 13.11.2012
@@ -2052,6 +2298,16 @@ GS 37.1118
 totalrevidiert
 
 GS 37.1118
+
+§ 10
+
+23.06.2020
+
+01.08.2021
+
+aufgehoben
+
+GS 2020.062
 
 § 10 Abs. 1
 
@@ -2082,6 +2338,16 @@ GS 2017.025
 totalrevidiert
 
 GS 37.21
+
+§ 11
+
+23.06.2020
+
+01.08.2021
+
+aufgehoben
+
+GS 2020.062
 
 § 11 Abs. 1
 
@@ -2122,6 +2388,23 @@ GS 37.1118
 geändert
 
 GS 37.1118
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.1027
+
+647.12
+
+18
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
 
 § 11 Abs. 2
 
@@ -2222,23 +2505,6 @@ GS 2017.025
 geändert
 
 GS 2017.025
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.1027
-
-647.12
-
-17
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 13 Abs. 1, lit. e.
 
@@ -2550,6 +2816,23 @@ Titel geändert
 
 GS 37.21
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.1027
+
+647.12
+
+19
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 24
 
 10.11.2020
@@ -2649,23 +2932,6 @@ GS 38.200
 geändert
 
 GS 38.200
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.1027
-
-647.12
-
-18
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 28 Abs. 4
 
@@ -2797,6 +3063,46 @@ geändert
 
 GS 37.1118
 
+§ 32b Abs. 2
+
+23.06.2020
+
+01.08.2021
+
+geändert
+
+GS 2020.062
+
+§ 32b Abs. 2, lit. a.
+
+23.06.2020
+
+01.08.2021
+
+aufgehoben
+
+GS 2020.062
+
+§ 32b Abs. 2, lit. b.
+
+23.06.2020
+
+01.08.2021
+
+aufgehoben
+
+GS 2020.062
+
+§ 32b Abs. 2, lit. c.
+
+23.06.2020
+
+01.08.2021
+
+aufgehoben
+
+GS 2020.062
+
 § 32b Abs. 3
 
 04.04.2017
@@ -2806,6 +3112,16 @@ GS 37.1118
 geändert
 
 GS 2017.025
+
+§ 32b Abs. 3
+
+23.06.2020
+
+01.08.2021
+
+aufgehoben
+
+GS 2020.062
 
 § 32c
 
@@ -2927,6 +3243,23 @@ eingefügt
 
 GS 2017.025
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.1027
+
+647.12
+
+20
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 32d Abs. 2
 
 04.04.2017
@@ -2987,6 +3320,94 @@ geändert
 
 GS 37.21
 
+Anhang 1
+
+23.06.2020
+
+01.08.2021
+
+eingefügt
+
+GS 2020.062
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.1027
+
+Anhang 1:
+Ressourcierungsmodell für Schulleitungen der Primarstufe (§ 9)
+Anzahl Klassen
+
+95-98
+91-94
+87-90
+83-86
+79-82
+75-78
+71-74
+67-70
+63-66
+59-62
+55-58
+51-54
+47-50
+43-46
+39-42
+35-38
+31-34
+27-30
+23-26
+19-22
+15-18
+12-14
+8-11
+7
+5-6
+3-4
+1-2
+
+Stellenprozent
+(inkl. 1
+Schulanlage)
+495
+485
+475
+465
+455
+445
+435
+425
+410
+395
+380
+365
+350
+330
+310
+290
+270
+250
+220
+190
+160
+130
+100
+70
+55
+40
+30
+
+Zuschlag für mehrere Schulanlagen:
+­ Eine Schulanlage ist im Modell inbegriffen.
+­ Die 2. Schulanlage wird mit 10 % zusätzlich
+ressourciert, ausser sie besteht nur aus
+1 Klasse (dann 0 %).
+­ Jede weitere Schulanlage / jeder
+Nebenstandort mit 4 oder mehr Klassen
+erhält zusätzlich 5 % und mit 7 oder mehr
+Klassen zusätzlich 10 % Ressourcen.
+Eine Schulanlage ist definiert als örtlich
+getrennte Anlage, wobei Kindergärten nicht
+separat gerechnet werden. Die Grösse der
+Schulanlagen wird aufgrund der Anzahl
+Klassen in diesem Standort berechnet.
