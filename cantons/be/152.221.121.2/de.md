@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.121.2"
 title: "Direktionsverordnung über die Delegation von Befugnissen der Gesundheits-, Sozial- und Integrationsdirektion"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/202061/de"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/207996/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22752"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Direktionsverordnung
 über die Delegation von Befugnissen der Gesundheits-, Sozial- und
 Integrationsdirektion * (DelDV GSI)
-vom 17.01.2001 (Stand 01.01.2020)
+vom 17.01.2001 (Stand 01.08.2021)
 
 Die Gesundheits-, Sozial- und Integrationsdirektion des Kantons Bern,
 gestützt auf Artikel 43 des Gesetzes vom 20. Juni 1995 über die Organisation
@@ -30,12 +30,15 @@ beschliesst:
 Art. 1
 1
 Diese Verordnung regelt die Delegation von Personal- und Ausgabenbefugnissen der Gesundheits-, Sozial- und Integrationsdirektion an die ihr unterstellten Verwaltungs- und diesen gleichgestellten Organisationseinheiten. *
+1a
+
+Im Weiteren regelt sie die Delegation von Unterschriftenberechtigungen des
+Generalsekretariats und der Ämter im Verwaltungsverfahren an die ihnen unterstellten Organisationseinheiten. *
 2
 
 Vorbehalten bleiben Kompetenzregelungen aufgrund übergeordneten Rechts
 sowie in Spezialerlassen vorgesehene Mitwirkungs- und Zustimmungsrechte
 anderer Direktionen.
-
 1)
 
 BSG 152.01
@@ -62,7 +65,7 @@ Begründung und Beendigung von Anstellungsverhältnissen
 1. Regierungsrat *
 1
 Der Regierungsrat ist zuständig für die Begründung und Beendigung des Anstellungsverhältnisses der Inhaberinnen und Inhaber der Direktionskaderstellen
-gemäss Artikel 20 OrV GSI6). *
+gemäss Artikel 13 OrV GSI6) *
 Art. 3
 
 2. Gesundheits-, Sozial- und Integrationsdirektorin, Gesundheits-,
@@ -131,7 +134,7 @@ für das Generalsekretariat und die Ämter der Zentralverwaltung der Abteilung P
 für das Pädagogische Zentrum für Hören und Sprache Münchenbuchsee,
 das Schulheim Schloss Erlach und das Zentrum für Sozial- und
 Heilpädagogik Landorf Köniz-Schlössli Kehrsatz der Gesamtleiterin oder
-dem Gesamtleiter nach Zustimmung des Alters- und Behindertenamts.
+dem Gesamtleiter nach Zustimmung des Amts für Integration und Soziales.
 
 Art. 8 *
 Personalrechtliche Bewilligungen
@@ -139,8 +142,8 @@ Personalrechtliche Bewilligungen
 Die Befugnis zur Erteilung der folgenden personalrechtlichen Bewilligungen
 wird für das Personal des Generalsekretariats an die Generalsekretärin oder
 den Generalsekretär, für das Personal der Ämter an die Amtsvorsteherinnen
-oder Amtsvorsteher und für das Personal der gleichgestellten Organisationseinheiten an das in ihrem Organisations- oder Geschäftsreglement bezeichnete
-Organ delegiert:
+und Amtsvorsteher sowie für das Personal der gleichgestellten Organisationseinheiten an das in ihrem Organisations- oder Geschäftsreglement bezeichnete
+Organ delegiert: *
 a
 b*
 
@@ -256,14 +259,59 @@ Art. 12–13 *
 
 6
 
-4 Unterschriftsregelung
+4 Unterschriftenberechtigung *
 Art. 14
+Unterschriftenberechtigung im Personal- und Ausgabenbereich *
 1
-Die Unterschriftsbefugnis richtet sich nach den Befugnissen im Personalbereich und den Ausgabenbefugnissen.
+Die Unterschriftenberechtigung richtet sich nach den Befugnissen im Personalbereich und den Ausgabenbefugnissen. *
 2
 
-Im Verhinderungsfall kommt die Unterschriftsbefugnis den Stellvertreterinnen
-und Stellvertretern zu.
+Im Verhinderungsfall kommt die Unterschriftsberechtigung den Stellvertreterinnen und Stellvertretern zu. *
+Art. 14a *
+
+Unterschriftenberechtigung im Verwaltungsverfahren
+1 Generalsekretariat
+1
+Im Bereich Verwaltungsjustiz und in Staatshaftungssachen wird die Unterschriftenberechtigung für Vernehmlassungen, Abschreibungsverfügungen und
+selbstständig anfechtbare Zwischenverfügungen und -entscheide sowie für
+Entscheide betreffend unentgeltliche Rechtspflege, soweit nicht im Hauptentscheid darüber befunden wird, an die Leiterin oder den Leiter der Rechtsabteilung sowie deren Stellvertreterin oder Stellvertreter delegiert.
+2
+
+Für die übrigen prozessleitenden Verfügungen sind die juristischen Mitarbeiterinnen und Mitarbeiter unterschriftsberechtigt.
+Art. 14b * 2 Gesundheitsamt
+1
+Sofern in der Spezialgesetzgebung das Gesundheitsamt als zuständiges Amt
+bezeichnet wird, ist die Vorsteherin oder der Vorsteher des Amts unterschriftenberechtigt, im Verhinderungsfall deren Stellvertreterin oder Stellvertreter.
+2
+
+Diese Unterschriftenberechtigung kann in den nachfolgenden Bereichen an
+die betroffenen unterstellten Organisationseinheiten delegiert werden:
+a
+
+Erteilung und Entzug von Berufsausübungsbewilligungen und Betriebsbewilligungen im Rahmen der Gesundheitsgesetzgebung,
+b
+Anordnung aufsichtsrechtlicher Massnahmen im Rahmen der Aufsicht
+über die Gesundheitsberufe und Betriebe.
+3
+Das Amt regelt die Delegation der Unterschriftsberechtigung in seinem Organisations- und Geschäftsreglement.
+Art. 14c * 3 Amt für Integration und Soziales
+1
+Sofern in der Spezialgesetzgebung das Amt für Integration und Soziales als
+zuständiges Amt bezeichnet wird, ist die Vorsteherin oder der Vorsteher des
+Amts unterschriftenberechtigt, im Verhinderungsfall deren Stellvertreterin oder
+Stellvertreter.
+
+7
+
+152.221.121.2
+
+2
+
+Diese Unterschriftenberechtigung kann im Bereich der Erteilung und des Entzugs von Bewilligungen für Kindertagesstätten sowie der Anordnung von Massnahmen gegen Inhaberinnen und Inhaber einer Bewilligung an die betroffenen
+unterstellten Organisationseinheiten delegiert werden.
+3
+
+Das Amt regelt die Delegation der Unterschriftsberechtigung in seinem Organisations- und Geschäftsreglement.
 
 5 Übergangs- und Schlussbestimmungen
 Art. 15
@@ -279,6 +327,11 @@ Diese Verordnung tritt am 1. Februar 2001 in Kraft.
 Sie ist in Anwendung von Artikel 7 und 8 des Publikationsgesetzes vom 18.
 Januar 1993 (PuG)1) amtlich zu veröffentlichen (ausserordentliche Veröffentlichung).
 
+T-1 Übergangsbestimmung der Änderung vom 02.07.2021 *
+Art. T1-1 *
+1
+Artikel 14c Absatz 2 ist erst ab 1. Januar 2022 anwendbar.
+
 Bern, 17. Januar 2001
 
 1)
@@ -288,9 +341,9 @@ BSG 103.1
 Der Gesundheits- und Fürsorgedirektor:
 Bhend
 
-7
-
 152.221.121.2
+
+8
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -342,8 +395,8 @@ Inkrafttreten
 01.09.2003
 01.09.2003
 01.09.2003
-01.01.2005
 01.02.2005
+01.01.2005
 01.01.2005
 01.01.2005
 01.01.2005
@@ -513,7 +566,7 @@ BAG-Fundstelle
 16-072
 16-072
 
-152.221.121.2
+9
 Beschluss
 26.10.2016
 17.09.2018
@@ -531,8 +584,21 @@ Beschluss
 26.11.2019
 26.11.2019
 26.11.2019
+02.07.2021
+02.07.2021
+02.07.2021
+02.07.2021
+02.07.2021
+02.07.2021
+02.07.2021
+02.07.2021
+02.07.2021
+02.07.2021
+02.07.2021
+02.07.2021
+02.07.2021
 
-8
+152.221.121.2
 Inkrafttreten
 01.01.2017
 01.11.2018
@@ -550,6 +616,19 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.01.2020
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
 
 Element
 Art. 11 Abs. 1
@@ -568,6 +647,19 @@ Art. 8 Abs. 1, e
 Art. 9
 Art. 9 Abs. 1
 Art. 10 Abs. 4
+Art. 1 Abs. 1a
+Art. 2 Abs. 1
+Art. 7 Abs. 1, c
+Art. 8 Abs. 1
+Titel 4
+Art. 14
+Art. 14 Abs. 1
+Art. 14 Abs. 2
+Art. 14a
+Art. 14b
+Art. 14c
+Titel T-1
+Art. T1-1
 
 Änderung
 geändert
@@ -586,6 +678,19 @@ geändert
 Titel geändert
 geändert
 geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 BAG-Fundstelle
 16-072
@@ -604,10 +709,23 @@ BAG-Fundstelle
 19-083
 19-083
 19-083
-
-9
+21-058
+21-058
+21-058
+21-058
+21-058
+21-058
+21-058
+21-058
+21-058
+21-058
+21-058
+21-058
+21-058
 
 152.221.121.2
+
+10
 
 Änderungstabelle - nach Artikel
 Element
@@ -616,8 +734,10 @@ Erlasstitel
 Ingress
 Ingress
 Art. 1 Abs. 1
+Art. 1 Abs. 1a
 Titel 2.1
 Art. 2
+Art. 2 Abs. 1
 Art. 2 Abs. 1
 Art. 3
 Art. 3
@@ -644,15 +764,13 @@ Art. 7 Abs. 1, b
 Art. 7 Abs. 1, c
 Art. 7 Abs. 1, c
 Art. 7 Abs. 1, c
+Art. 7 Abs. 1, c
 Art. 8
 Art. 8
+Art. 8 Abs. 1
 Art. 8 Abs. 1, b
 Art. 8 Abs. 1, e
 Art. 9
-Art. 9
-Art. 9 Abs. 1
-Art. 9 Abs. 1
-Art. 10
 
 Beschluss
 17.01.2001
@@ -660,9 +778,11 @@ Beschluss
 03.05.2006
 26.11.2019
 26.11.2019
+02.07.2021
 03.05.2006
 03.05.2006
 26.11.2019
+02.07.2021
 03.05.2006
 26.11.2019
 26.11.2019
@@ -688,13 +808,11 @@ Beschluss
 23.06.2003
 18.09.2015
 26.10.2016
+02.07.2021
 23.06.2003
 03.05.2006
+02.07.2021
 26.11.2019
-26.11.2019
-03.05.2006
-26.11.2019
-14.02.2005
 26.11.2019
 03.05.2006
 
@@ -704,9 +822,11 @@ Inkrafttreten
 01.05.2006
 01.01.2020
 01.01.2020
+01.08.2021
 01.05.2006
 01.05.2006
 01.01.2020
+01.08.2021
 01.05.2006
 01.01.2020
 01.01.2020
@@ -732,13 +852,11 @@ Inkrafttreten
 01.09.2003
 01.12.2015
 01.01.2017
+01.08.2021
 01.09.2003
 01.05.2006
+01.08.2021
 01.01.2020
-01.01.2020
-01.05.2006
-01.01.2020
-01.01.2005
 01.01.2020
 01.05.2006
 
@@ -748,41 +866,41 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 aufgehoben
 Titel geändert
 geändert
-Titel geändert
-Titel geändert
 geändert
 Titel geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
+Titel geändert
 geändert
 Titel geändert
 geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
 geändert
 geändert
 
@@ -792,9 +910,11 @@ BAG-Fundstelle
 06-60
 19-083
 19-083
+21-058
 06-60
 06-60
 19-083
+21-058
 06-60
 19-083
 19-083
@@ -820,18 +940,20 @@ BAG-Fundstelle
 03-67
 15-80
 16-072
+21-058
 03-67
 06-60
+21-058
 19-083
-19-083
-06-60
-19-083
-05-19
 19-083
 06-60
 
-152.221.121.2
+11
 Element
+Art. 9
+Art. 9 Abs. 1
+Art. 9 Abs. 1
+Art. 10
 Art. 10 Abs. 1
 Art. 10 Abs. 1
 Art. 10 Abs. 1
@@ -848,9 +970,22 @@ Art. 11 Abs. 1, a
 Art. 12
 Art. 12
 Art. 13
+Titel 4
+Art. 14
+Art. 14 Abs. 1
+Art. 14 Abs. 2
+Art. 14a
+Art. 14b
+Art. 14c
+Titel T-1
+Art. T1-1
 
-10
+152.221.121.2
 Beschluss
+26.11.2019
+14.02.2005
+26.11.2019
+03.05.2006
 08.02.2008
 18.09.2015
 17.09.2018
@@ -867,8 +1002,21 @@ Beschluss
 14.02.2005
 03.05.2006
 14.02.2005
+02.07.2021
+02.07.2021
+02.07.2021
+02.07.2021
+02.07.2021
+02.07.2021
+02.07.2021
+02.07.2021
+02.07.2021
 
 Inkrafttreten
+01.01.2020
+01.01.2005
+01.01.2020
+01.05.2006
 01.03.2001
 01.01.2015
 01.11.2018
@@ -885,8 +1033,21 @@ Inkrafttreten
 01.01.2005
 01.05.2006
 01.01.2005
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
 
 Änderung
+Titel geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -903,8 +1064,21 @@ geändert
 Titel geändert
 aufgehoben
 aufgehoben
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 BAG-Fundstelle
+19-083
+05-19
+19-083
+06-60
 08-21
 15-80
 18-069
@@ -921,3 +1095,12 @@ BAG-Fundstelle
 05-19
 06-60
 05-19
+21-058
+21-058
+21-058
+21-058
+21-058
+21-058
+21-058
+21-058
+21-058
