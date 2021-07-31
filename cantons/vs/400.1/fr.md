@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "400.1"
 title: "Gesetz über das öffentliche Unterrichtswesen"
 lang: "fr"
-version: "2015-08-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/400.1/versions/1514/show_as_json"
+version: "2021-08-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/400.1/versions/2943/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19129"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>sur l'instruction publique
 
 (LIP)
 
-du 04.07.1962 (état 01.08.2015)
+du 04.07.1962 (état 01.08.2021)
 
 Le Grand Conseil du canton du Valais
 
@@ -149,7 +149,7 @@ ordonne:
 
 ###### Art. 11 Gratuité de l'enseignement
 
-<sup>1</sup> L'enseignement primaire et l'enseignement secondaire du premier degré sont gratuits dans les écoles publiques pour les élèves domiciliés dans le canton. \*
+<sup>1</sup> L'enseignement primaire et l'enseignement secondaire du premier degré sont gratuits dans les écoles publiques pour les élèves domiciliés dans le canton. Un règlement du Conseil d’Etat fixe la subvention cantonale et les modalités de prise en charge financière des communes. \*
 
 <sup>2</sup> L'enseignement secondaire du deuxième degré est gratuit dans les écoles publiques pour les élèves dont le représentant légal est domicilié dans le canton. \*
 
@@ -739,21 +739,21 @@ ordonne:
 
 ###### Art. 114 \* …
 
-###### Art. 115 Matériel scolaire
+###### Art. 115 Achat de manuels scolaires \*
 
 <sup>1</sup> Les communes font l'acquisition des manuels en usage dans les classes primaires et secondaires du premier degré auprès de l'organisme responsable des moyens d'enseignement. \*
 
-<sup>2</sup> Les manuels scolaires livrés par l'organisme ou par les déposants attitrés sont subventionnés par l'Etat sur les mêmes bases que les bâtiments scolaires. \*
+<sup>2</sup> Les manuels scolaires livrés par l'organisme ou par les déposants attitrés sont subventionnés par l'Etat à hauteur de 30 pour cent. \*
 
-<sup>3</sup> Après déduction des subsides de l'Etat, les communes peuvent se faire rembourser en partie le prix des manuels par les parents. \*
+<sup>3</sup> … \*
 
-<sup>4</sup> Elles doivent toutefois couvrir la dépense jusqu'à concurrence de 70 pour cent y compris les subsides de l'Etat de manière à ne laisser à charge des parents que 30 pour cent au maximum de la dépense.
+<sup>4</sup> … \*
 
-<sup>5</sup> Elles sont au surplus tenues de livrer gratuitement les manuels aux enfants des familles nombreuses à revenu modeste.
+<sup>5</sup> … \*
 
-<sup>6</sup> En ce qui concerne les autres fournitures scolaires, elles incombent aux parents avec l'aide des communes.
+<sup>6</sup> … \*
 
-<sup>7</sup> Le Grand Conseil peut, par décret, introduire la gratuité du matériel scolaire pour toutes les communes, dans le cadre du présent article.
+<sup>7</sup> Le Grand Conseil peut, par décret, introduire la gratuité des manuels scolaires pour toutes les communes, dans le cadre du présent article. \*
 
 ## 5.2 Hygiène et service sanitaire
 
@@ -1148,6 +1148,14 @@ RCV RO/AGS 1962 f 196 | d 196, 1963 f 100 | d 98
 | 15.11.2013 | 01.08.2015 | Art. 125 | abrogé | BO/Abl. 51/2013, 8/2015 |
 | 15.11.2013 | 01.08.2015 | Art. 126 al. 1 | modifié | BO/Abl. 51/2013, 8/2015 |
 | 15.11.2013 | 01.08.2015 | Art. 127 | révisé totalement | BO/Abl. 51/2013, 8/2015 |
+| 10.09.2020 | 01.08.2021 | Art. 11 al. 1 | modifié | RO/AGS 2021-111, 2021-112 |
+| 10.09.2020 | 01.08.2021 | Art. 115 | titre modifié | RO/AGS 2021-111, 2021-112 |
+| 10.09.2020 | 01.08.2021 | Art. 115 al. 2 | modifié | RO/AGS 2021-111, 2021-112 |
+| 10.09.2020 | 01.08.2021 | Art. 115 al. 3 | abrogé | RO/AGS 2021-111, 2021-112 |
+| 10.09.2020 | 01.08.2021 | Art. 115 al. 4 | abrogé | RO/AGS 2021-111, 2021-112 |
+| 10.09.2020 | 01.08.2021 | Art. 115 al. 5 | abrogé | RO/AGS 2021-111, 2021-112 |
+| 10.09.2020 | 01.08.2021 | Art. 115 al. 6 | abrogé | RO/AGS 2021-111, 2021-112 |
+| 10.09.2020 | 01.08.2021 | Art. 115 al. 7 | modifié | RO/AGS 2021-111, 2021-112 |
 
 # Tableau des modifications par disposition
 
@@ -1179,6 +1187,7 @@ RCV RO/AGS 1962 f 196 | d 196, 1963 f 100 | d 98
 | Art. 10 | 16.05.1986 | 01.09.1987 | révisé totalement | RO/AGS 1986 f 1, 225 \| d 1, 239 |
 | Art. 11 al. 1 | 16.05.1986 | 01.09.1987 | modifié | RO/AGS 1986 f 1, 225 \| d 1, 239 |
 | Art. 11 al. 1 | 15.11.2013 | 01.08.2015 | modifié | BO/Abl. 51/2013, 8/2015 |
+| Art. 11 al. 1 | 10.09.2020 | 01.08.2021 | modifié | RO/AGS 2021-111, 2021-112 |
 | Art. 11 al. 2 | 16.05.1986 | 01.09.1987 | modifié | RO/AGS 1986 f 1, 225 \| d 1, 239 |
 | Art. 11 al. 3 | 16.05.1986 | 01.09.1987 | modifié | RO/AGS 1986 f 1, 225 \| d 1, 239 |
 | Art. 12 | 15.09.2011 | 01.01.2012 | titre modifié | BO/Abl. 38/2011, 52/2011 |
@@ -1367,9 +1376,16 @@ RCV RO/AGS 1962 f 196 | d 196, 1963 f 100 | d 98
 | Art. 105 | 14.09.2011 | 01.09.2012 | abrogé | BO/Abl. 38/2011, 52/2011 |
 | Art. 108 al. 1 | 15.11.2013 | 01.08.2015 | modifié | BO/Abl. 51/2013, 8/2015 |
 | Art. 114 | 28.06.1989 | 01.01.1991 | abrogé | RO/AGS 1990 f 6 \| d 6 |
+| Art. 115 | 10.09.2020 | 01.08.2021 | titre modifié | RO/AGS 2021-111, 2021-112 |
 | Art. 115 al. 1 | 15.11.2013 | 01.08.2015 | modifié | BO/Abl. 51/2013, 8/2015 |
 | Art. 115 al. 2 | 15.11.2013 | 01.08.2015 | modifié | BO/Abl. 51/2013, 8/2015 |
+| Art. 115 al. 2 | 10.09.2020 | 01.08.2021 | modifié | RO/AGS 2021-111, 2021-112 |
 | Art. 115 al. 3 | 15.11.2013 | 01.08.2015 | modifié | BO/Abl. 51/2013, 8/2015 |
+| Art. 115 al. 3 | 10.09.2020 | 01.08.2021 | abrogé | RO/AGS 2021-111, 2021-112 |
+| Art. 115 al. 4 | 10.09.2020 | 01.08.2021 | abrogé | RO/AGS 2021-111, 2021-112 |
+| Art. 115 al. 5 | 10.09.2020 | 01.08.2021 | abrogé | RO/AGS 2021-111, 2021-112 |
+| Art. 115 al. 6 | 10.09.2020 | 01.08.2021 | abrogé | RO/AGS 2021-111, 2021-112 |
+| Art. 115 al. 7 | 10.09.2020 | 01.08.2021 | modifié | RO/AGS 2021-111, 2021-112 |
 | Art. 118 | 15.09.2011 | 01.01.2012 | révisé totalement | BO/Abl. 38/2011, 52/2011 |
 | Art. 118a | 24.06.1980 | 01.05.1981 | introduit | RO/AGS 1980 f 9, 22 \| d 11, 24 |
 | Art. 119 al. 1 | 15.09.2011 | 01.01.2012 | modifié | BO/Abl. 38/2011, 52/2011 |
