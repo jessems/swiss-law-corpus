@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/27/751_749_771"
 title: "Ordonnance du 13 juillet 1911 sur l'administration des offices de faillite (OAOF)"
 short: "OAOF"
 lang: "fr"
-version: "1997-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/27/751_749_771/19970101/fr/xml/fedlex-data-admin-ch-eli-cc-27-751_749_771-19970101-fr-xml-1.xml"
+version: "2021-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/27/751_749_771/20210801/fr/xml/fedlex-data-admin-ch-eli-cc-27-751_749_771-20210801-fr-xml-13.xml"
 format: "akn"
 ---
 
@@ -14,15 +14,15 @@ format: "akn"
 
 Ordonnance<br>sur l’administration des offices de faillite
 
-(OAOF**[^1]**)
+(OAOF)[^1]
 
-du 13 juillet 1911 (Etat le 1<sup>er</sup> janvier 1997)
+du 13 juillet 1911 (État le 1<sup>er</sup> août 2021)
 
 Le Tribunal fédéral suisse,
 
 vu l’article 15 de la loi fédérale sur la poursuite pour dettes et la faillite[^2] (LP),
 
-ordonne:*[^3]*
+ordonne:[^3]
 
 # A. Procès-verbaux, actes et comptabilité
 
@@ -190,9 +190,9 @@ L’office des faillites doit observer les règles suivantes au sujet de la cons
 
 <sup>1</sup> Avec l’accord de l’autorité cantonale de surveillance, les pièces qui doivent être conservées peuvent être enregistrées sur des supports d’images ou de données; les originaux peuvent ensuite être détruits.[^28]
 
-<sup>2</sup> L’autorité cantonale de surveillance veille à ce que les prescriptions de l’ordonnance du 2 juin 1976[^29] concernant l’enregistrement des documents à conserver soient respectées.
+<sup>2</sup> L’autorité cantonale de surveillance veille à ce que les prescriptions de l’ordonnance du 24 avril 2002 concernant la tenue et la conservation des livres de comptes[^29] soient respectées.[^30]
 
-## V.[^30] Tenue des livres, caisse et comptabilité
+## V.[^31] Tenue des livres, caisse et comptabilité
 
 ### 1. Livre de caisse
 
@@ -238,7 +238,7 @@ Les inscriptions portées au livre de caisse, au grand livre et au livre des bal
 
 ### 5. Quittances
 
-###### Art. 21[^31]
+###### Art. 21[^32]
 
 <sup>1</sup> Les quittances (voir art. 16) peuvent être classées séparément pour chaque faillite, par ordre de date, dans un dossier spécial portant le nom de la faillite et annexé au dossier après clôture de la faillite.
 
@@ -274,13 +274,13 @@ Il est interdit aux préposés:
 
 ### 9. Autre mode d’organisation
 
-###### Art. 24a[^32]
+###### Art. 24a[^33]
 
 L’autorité cantonale de surveillance peut autoriser un autre mode d’organisation dans la tenue des livres, caisse et comptabilité dans la mesure où il répond aux exigences ci-dessus.
 
-# B. Procédure à suivre aux différents stades de la faillite[^33]
+# B. Procédure à suivre aux différents stades de la faillite[^34]
 
-## I. Formation de la masse et détermination de la procédure[^34] (art. 221 à 230 LP)
+## I. Formation de la masse et détermination de la procédure[^35] (art. 221 à 230 LP)
 
 ### 1. Inventaire
 
@@ -300,7 +300,7 @@ L’autorité cantonale de surveillance peut autoriser un autre mode d’organis
 
 <sup>1</sup> L’inventaire des immeubles, avec mention des droits des tiers, est dressé sur la base d’un extrait du registre foncier; il est loisible de remplacer l’inventaire détaillé par un renvoi à cet extrait.
 
-<sup>2</sup> Si les immeubles ont été remis à bail ou à ferme, des indications concernant l’identité du locataire ou du fermier, la durée du contrat, le montant du loyer ou fermage et la date d’échéance devront figurer à l’inventaire ou sur une feuille spéciale.[^35]
+<sup>2</sup> Si les immeubles ont été remis à bail ou à ferme, des indications concernant l’identité du locataire ou du fermier, la durée du contrat, le montant du loyer ou fermage et la date d’échéance devront figurer à l’inventaire ou sur une feuille spéciale.[^36]
 
 #### c. Biens à l’étranger. <br>Action révocatoire
 
@@ -316,13 +316,13 @@ L’autorité cantonale de surveillance peut autoriser un autre mode d’organis
 
 Les titres de gage constatant une créance garantie par les immeubles du failli et qui ont été trouvés en la détention de ce dernier ne seront pas inventoriés à l’actif, mais y figureront uniquement pour mémoire et seront remis à la garde de l’office (cf. art. 75 ci-dessous).
 
-#### e. Reconnaissance par le failli et signatures[^36]
+#### e. Reconnaissance par le failli et signatures[^37]
 
 ###### Art. 29
 
 <sup>1</sup> L’inventaire est daté; il indique la durée des opérations d’inventaire et le nom de toutes les personnes qui y ont collaboré.
 
-<sup>2</sup> Le préposé et les experts qu’il s’est adjoints le cas échéant doivent signer l’inventaire.[^37]
+<sup>2</sup> Le préposé et les experts qu’il s’est adjoints le cas échéant doivent signer l’inventaire.[^38]
 
 <sup>3</sup> Enfin, et après avoir attiré expressément son attention sur les conséquences d’indications incomplètes sur sa situation de fortune, le préposé invite le failli à déclarer s’il reconnaît l’inventaire dressé comme exact et complet.
 
@@ -330,7 +330,7 @@ Les titres de gage constatant une créance garantie par les immeubles du failli 
 
 #### f. Reconnaissance pour le failli
 
-###### Art. 30[^38]
+###### Art. 30[^39]
 
 <sup>1</sup> Si le failli est décédé ou s’il est en fuite, les personnes adultes de son ménage sont tenues de faire en son lieu et place les déclarations prévues à l’article 29, 3<sup>e</sup> et 4<sup>e</sup> alinéas. Ces déclarations sont faites, en cas de faillite d’une société en nom collectif ou en commandite, par chacun des associés indéfiniment responsables présents et qui étaient autorisés à administrer la société; s’il s’agit d’une société par actions ou d’une société coopérative, elles sont faites par les organes de ces sociétés.
 
@@ -340,7 +340,7 @@ Les titres de gage constatant une créance garantie par les immeubles du failli 
 
 ###### Art. 31
 
-<sup>1</sup> L’indication des objets de stricte nécessité que l’administration entend laisser au failli ainsi que l’indication de l’existence d’un asile de famille (art. 349 et s. CC[^39] sont portées à la fin de l’inventaire; cette énumération indiquera les numéros attribués à ces objets dans l’inventaire.
+<sup>1</sup> L’indication des objets de stricte nécessité que l’administration entend laisser au failli est portée à la fin de l’inventaire; cette énumération indiquera les numéros attribués à ces objets dans l’inventaire.[^40]
 
 <sup>2</sup> Communication de cette décision est faite au failli au moment de la reconnaissance de l’inventaire ou par communication écrite spéciale.
 
@@ -360,11 +360,11 @@ Les titres de gage constatant une créance garantie par les immeubles du failli 
 
 Les fruits civils et naturels produits par les immeubles au cours de la faillite sont portés successivement dans l’inventaire sous un chapitre spécial.
 
-#### k. Revendications
+#### k. Revendications au sens des art. 242 à 242b LP[^41]
 
 ###### Art. 34
 
-<sup>1</sup> Les revendications de tiers (art. 242 LP) sont de même portées à l’inventaire dans un chapitre spécial où seront indiqués le nom du revendiquant, le numéro attribué dans l’inventaire à l’objet revendiqué et éventuellement les pièces annexes déposées. Mention sera également faite de la revendication sur l’inventaire lui-même, dans la colonne des observations, à la suite de l’objet revendiqué.
+<sup>1</sup> Les revendications de tiers (art. 242 à 242*b* LP) sont portées à l’inventaire dans un chapitre spécial où sont indiqués le nom du revendiquant, le numéro attribué dans l’inventaire au bien revendiqué et éventuellement les pièces annexes déposées. Mention sera également faite de la revendication sur l’inventaire lui-même, dans la colonne des observations, à la suite du bien revendiqué.[^42]
 
 <sup>2</sup> Les explications données par le failli au sujet de ces revendications, les décisions ultérieures de l’administration de la faillite, enfin le résultat des procès engagés, sont verbalisés sommairement à la fin de ce même chapitre.
 
@@ -372,7 +372,7 @@ Les fruits civils et naturels produits par les immeubles au cours de la faillite
 
 ###### Art. 35
 
-<sup>1</sup> Si le jugement de faillite n’a pas requis du créancier ou du débiteur à la requête duquel la faillite a été prononcée le paiement d’une avance pour les frais encourus jusque et y compris la suspension de la liquidation faute d’actif ou jusqu’à l’appel aux créanciers, l’office a le droit de l’exiger des personnes légalement responsables des frais à teneur de l’article 169 LP.[^40]
+<sup>1</sup> Si le jugement de faillite n’a pas requis du créancier ou du débiteur à la requête duquel la faillite a été prononcée le paiement d’une avance pour les frais encourus jusque et y compris la suspension de la liquidation faute d’actif ou jusqu’à l’appel aux créanciers, l’office a le droit de l’exiger des personnes légalement responsables des frais à teneur de l’article 169 LP.[^43]
 
 <sup>2</sup> Cette demande ne peut avoir pour conséquence de retarder la confection de l’inventaire.
 
@@ -390,27 +390,25 @@ A l’occasion de l’inventaire le préposé est tenu d’interroger le failli 
 
 - a. le nom et le domicile de tous les créanciers connus et dont les livres ne font pas mention;
 - b. l’existence de procès au sens de l’article 207, 1<sup>er</sup> alinéa LP;
-- c. l’existence de polices d’assurance des personnes et d’assurance contre les dommages (cf. art. 54 et 55 de la LF du 2 avril 1908[^41] sur le contrat d’assurance);
+- c. l’existence de polices d’assurance des personnes et d’assurance contre les dommages (cf. art. 54 et 55 de la LF du 2 avril 1908[^44] sur le contrat d’assurance);
 - d. la puissance paternelle ou la tutelle qu’il exerce éventuellement, ainsi que les revendications de propriété ou les créances existant en faveur des personnes qui y sont soumises;
-- e.[^42] le grade qu’il a dans l’armée: sous-officier, officier ou officier spécialiste (soldat, appointé ou sous-officier exerçant des fonctions d’officier).
+- e.[^45] le grade qu’il a dans l’armée: sous-officier, officier ou officier spécialiste (soldat, appointé ou sous-officier exerçant des fonctions d’officier).
 
-### 5. Séquestre des envois postaux
+### 5. …
 
-###### Art. 38[^43]
-
-Les offices sont en droit d’exiger de la direction d’arrondissement postal compétente, pour toute la durée de la faillite, la présentation ou la remise des envois postaux et des chèques adressés au failli ou expédiés par lui; ils peuvent aussi demander des renseignements sur les relations postales du failli (cf. art. 14 et 18 de l’ordonnance [1] du 1<sup>er</sup> sept. 1967[^44] relative à la loi sur le Service des postes). Le failli a cependant le droit d’assister à l’ouverture des envois susindiqués.
+###### Art. 38[^46]
 
 ### 6. Détermination de la procédure à suivre
 
-###### Art. 39[^45]
+###### Art. 39[^47]
 
 <sup>1</sup> L’office, au moment où il examine si le produit des biens inventoriés suffit à couvrir les frais d’une liquidation ordinaire (art. 231, 1<sup>er</sup> al., ch. 1, LP), doit prendre en considération que seul le surplus éventuel de la réalisation des biens remis en gage servira à couvrir les frais généraux de la faillite (art. 262 LP).
 
 <sup>2</sup> Si l’office estime que ce surplus éventuel, ajouté au produit des biens de l’actif non remis en gage, ne suffira pas à couvrir les frais prévus, il doit proposer au juge de la faillite la liquidation sommaire ou la suspension de la faillite; si le cas est simple, il proposera la liquidation sommaire.
 
-## II.[^46] Appel aux créanciers (art. 231 à 234 LP)
+## II.[^48] Appel aux créanciers (art. 231 à 234 LP)
 
-### 1. Avis spécial relatif à l’ouverture de la faillite<sup>[^47]</sup>
+### 1. Avis spécial relatif à l’ouverture de la faillite<sup>[^49]</sup>
 
 ###### Art. 40
 
@@ -423,14 +421,14 @@ L’avis spécial doit être envoyé en cas de liquidation ordinaire:
 - a. à tous les créanciers dont le nom et le domicile sont connus;
 - b. au tribunal devant lequel s’instruit un procès civil au sens de l’article 207, 1<sup>er</sup> alinéa, LP et à l’autorité devant laquelle est pendante une procédure administrative au sens de l’article 207, 2<sup>e</sup> alinéa, LP;
 - c. à l’assureur avec lequel le failli a conclu un contrat d’assurance des personnes ou d’assurance contre les dommages;
-- d. é l’autorité tutélaire compétente si le failli exerce la puissance parentale ou s’il est tuteur;
-- e. aux bureaux du registre foncier des autres arrondissements de faillite dans lesquels le failli est propriétaire d’immeubles à teneur de l’inventaire.[^48]
+- d.[^50] à l’autorité de protection de l’enfant et de l’adulte compétente, si le failli détient l’autorité parentale, exerce la fonction de curateur ou de tuteur ou agit en tant que mandataire pour cause d’inaptitude et qu’il existe des indices concrets que l’ouverture de la faillite pourrait constituer une menace pour les intérêts de l’enfant ou des personnes concernées;
+- e. aux bureaux du registre foncier des autres arrondissements de faillite dans lesquels le failli est propriétaire d’immeubles à teneur de l’inventaire.[^51]
 
 <sup>3</sup> Les noms des créanciers auxquels des avis ont été expédiés sont portés au procès-verbal de la faillite ou sur une liste spéciale qui doit être signée par le préposé.
 
 ### 2. Restitution des moyens de preuve
 
-###### Art. 41[^49]
+###### Art. 41[^52]
 
 A moins que le créancier n’ait des raisons spéciales de les réclamer, les moyens de preuve devront être conservés dans le dossier de la faillite jusqu’à l’expiration du délai d’opposition à l’état de collocation et ne seront restitués qu’après ce moment-là.
 
@@ -444,43 +442,50 @@ A moins que le créancier n’ait des raisons spéciales de les réclamer, les m
 
 <sup>2</sup> Le rapport de l’office prévu aux articles 237, 1<sup>er</sup> alinéa et 253, 1<sup>er</sup> alinéa LP peut être présenté soit par écrit, soit oralement. Dans le premier cas il sera contresigné et annexé aux actes de la faillite avec mention au procès-verbal; s’il a été présenté oralement, le procès-verbal en reproduira les points essentiels.
 
-<sup>3</sup> Le procès-verbal contiendra de plus toutes les propositions faites et toutes les décisions prises, mais sans reproduire la discussion à laquelle elles ont donné lieu; il doit être signé par le préposé et les membres du bureau.[^50]
+<sup>3</sup> Le procès-verbal contiendra de plus toutes les propositions faites et toutes les décisions prises, mais sans reproduire la discussion à laquelle elles ont donné lieu; il doit être signé par le préposé et les membres du bureau.[^53]
 
-### 2. Remise des actes à l’administration spéciale. <br>Communication<sup>[^51]</sup>
+### 2. Remise des actes à l’administration spéciale. <br>Communication<sup>[^54]</sup>
 
 ###### Art. 43
 
 <sup>1</sup> Si l’assemblée des créanciers nomme une administration spéciale (art. 237, 2<sup>e</sup> al. et 253, 2<sup>e</sup> al. LP), l’office lui fait remise des actes et du procès-verbal de la faillite; il communique à l’autorité de surveillance les noms, profession et domicile des membres de l’administration spéciale, ainsi qu’un extrait du procès-verbal de l’assemblée des créanciers.
 
-<sup>2</sup> Si le failli est inscrit au registre du commerce, l’office doit également informer l’office du registre du commerce de la nomination de l’administration spéciale.[^52]
+<sup>2</sup> Si le failli est inscrit au registre du commerce, l’office doit également informer l’office du registre du commerce de la nomination de l’administration spéciale.[^55]
 
 ### 3. Procès-verbal de la commission de surveillance
 
-###### Art. 44[^53]
+###### Art. 44[^56]
 
 S’il a été désigné une commission de surveillance, on tiendra un procès-verbal de ses décisions, lequel sera annexé au procès-verbal de la faillite une fois celle-ci clôturée (art. 10).
 
-### 4. Revendications
+### 4. Droit à la restitution
 
 #### a. Décision de l’administration
 
-###### Art. 45
+###### Art. 45[^57]
 
-L’administration de la faillite statuera, après expiration du délai de production prévu à l’article 232, 2<sup>e</sup> alinéa, chiffre 2 LP, sur la remise de biens trouvés en la détention du failli et dont la propriété est revendiquée par des tiers (art. 242 LP et art. 34 de la présente ordonnance). Elle rendra sa décision soit que le droit du tiers à la revendication ait été produit par lui-même, soit que ce droit ait été déclaré par le failli ou par une autre personne. Enfin, cette décision de l’administration sera prise même si l’objet revendiqué a été vendu aux enchères, pourvu que le droit du tiers sur cet objet ait été déclaré à l’office avant la répartition du produit de la réalisation.
+<sup>1</sup> L’administration de la faillite statuera, après expiration du délai de production prévu à l’art. 232, al. 2, ch. 2, LP, sur la restitution des biens revendiqués par un tiers dont la masse a le pouvoir de disposer (art. 242 ou 242*a* LP et art. 34 de la présente ordonnance); elle rendra sa décision soit que le droit du tiers à la restitution ait été produit par lui-même, soit que ce droit ait été déclaré par le failli ou par une autre personne.
+
+<sup>2</sup> Cette décision de l’administration sera prise même si le bien revendiqué a été vendu aux enchères, pourvu que le droit du tiers sur ce bien ait été déclaré à l’office avant la répartition du produit de la réalisation
 
 #### b. Délai pour ouvrir action
 
-###### Art. 46
+###### Art. 46[^58]
 
-L’avis par lequel le délai pour ouvrir action sera fixé au tiers revendiquant (art. 242, 2<sup>e</sup> al. LP) doit contenir l’indication exacte de l’objet litigieux et rappeler expressément que la revendication sera périmée si l’action n’est pas intentée dans le délai indiqué.
+L’avis par lequel le délai pour ouvrir action est fixé au tiers revendiquant (art. 242, al. 2, et 242*a*, al. 3, LP) doit contenir l’indication exacte du bien litigieux et rappeler expressément que la revendication sera périmée si l’action n’est pas intentée dans le délai indiqué.
 
 #### c. Réserve des droits des créanciers
 
-###### Art. 47
+###### Art. 47[^59]
 
-<sup>1</sup> Si l’administration estime la revendication fondée, l’avis à donner au tiers revendiquant, ainsi que la remise de l’objet sont toutefois suspendus jusqu’au moment où la seconde assemblée des créanciers aura été à même de prendre une décision contraire ou jusqu’au moment où les créanciers individuellement auront pu demander cession des droits de la masse sur l’objet litigieux à teneur de l’article 260 LP.
+<sup>1</sup>
 
-<sup>2</sup> Les frais de garde de l’objet sont à la charge de la masse; après cession des droits selon l’article 260 LP, ils sont à la charge du créancier cessionnaire. L’administration de la faillite peut fixer à ce créancier, sous menace de remise immédiate de l’objet au tiers revendiquant, un délai pour fournir un engagement inconditionnel ainsi qu’une garantie pour les frais de garde après cession.[^54]
+Si l’administration estime la revendication fondée, elle n’en donne pas avis au tiers revendiquant et ne lui restitue pas le bien avant de s’être assurée:
+
+- a. que la seconde assemblée des créanciers n’a pas pris de décision contraire, et
+- b. que des créanciers n’ont pas demandé individuellement cession des droits de la masse sur le bien litigieux selon l’art. 260 LP.
+
+<sup>2</sup> Les frais de garde du bien sont à la charge de la masse; après cession des droits selon l’art. 260 LP, ils sont à la charge du créancier cessionnaire. L’administration de la faillite peut fixer à ce créancier, sous menace de restitution immédiate du bien au tiers revendiquant, un délai pour fournir un engagement inconditionnel ainsi qu’une garantie pour les frais de garde après cession.
 
 ##### aa. Dans la liquidation
 
@@ -500,37 +505,55 @@ En cas de liquidation sommaire, le même délai sera imparti aux créanciers dan
 
 ###### Art. 50
 
-Les revendications tardives seront, dans les cas importants, communiquées aux créanciers, selon le gré de l’administration, par publication officielle ou par circulaire; si cela est nécessaire, une assemblée de créanciers spéciale sera convoquée.
+<sup>1</sup> Les revendications tardives seront, dans les cas importants, communiquées aux créanciers, selon le gré de l’administration, par publication officielle ou par circulaire; si cela est nécessaire, une assemblée de créanciers spéciale sera convoquée.
+
+<sup>2</sup> Les frais occasionnés par le retard sont à la charge du tiers revendiquant, lequel peut être astreint à en faire l’avance.[^60]
 
 ##### dd. Exceptions
 
-###### Art. 51
+###### Art. 51[^61]
 
-Les règles des articles 47 à 50 ci-dessus ne sont pas applicables si les revendications apparaissent dès l’abord comme fondées ou si la remise immédiate de l’objet revendiqué est évidemment dans l’intérêt de la masse, ou enfin dans les cas où le tiers fournit une caution suffisante.
+Les art. 47 à 50 ne sont pas applicables:
+
+- a. si les revendications apparaissent dès l’abord comme fondées;
+- b. si la restitution immédiate du bien revendiqué est évidemment dans l’intérêt de la masse, ou
+- c. si le tiers fournit une caution suffisante.
 
 #### d. Fixation de délai après cession par la masse
 
-###### Art. 52
+###### Art. 52[^62]
 
-Lorsqu’un ou plusieurs créanciers ont requis cession des droits de la masse, l’administration de la faillite leur remet l’attestation de cession et fixe au tiers revendiquant le délai pour ouvrir action prévu à l’article 242, 2<sup>e</sup> alinéa LP, en lui indiquant les créanciers cessionnaires qu’il doit assigner en tribunal comme représentants de la masse.
+Lorsqu’un ou plusieurs créanciers ont requis cession des droits de la masse, l’administration de la faillite leur remet l’attestation de cession et fixe au tiers revendiquant le délai pour ouvrir action prévu à l’art. 242, al. 2, ou 242*a*, al. 3, LP, en lui indiquant les créanciers cessionnaires qu’il doit assigner en tribunal comme représentants de la masse.
 
-#### e. Concurrence d’un droit de gage avec une revendication
+#### e. Concurrence d’un droit de gage avec une revendication au sens de l’art. 242 ou 242a LP
 
-###### Art. 53
+###### Art. 53[^63]
 
-Il y a lieu de procéder comme suit lorsqu’un créancier réclame un droit de gage ou de rétention sur des biens au sujet desquels une revendication de propriété a également été formulée:
+Lorsqu’un créancier réclame un droit de gage ou de rétention sur des biens au sujet desquels une revendication au sens de l’art. 242 ou 242*a* LP a également été formulée, il y a lieu de procéder comme suit:
 
-Si la masse reconnaît le bien-fondé de la revendication de propriété, le litige entre le revendiquant et le créancier gagiste est liquidé en dehors de la faillite.
+- a. si la masse reconnaît le bien-fondé de la revendication, le litige entre le revendiquant au sens de l’art. 242 ou 242*a* LP et le créancier gagiste est liquidé en dehors de la faillite;
+- b. si, au contraire, un procès a lieu sur un droit revendiqué en vertu de l’art. 242 ou 242a LP, l’administration statue sur le droit de gage, au moyen d’un état de collocation complémentaire, après le rejet définitif de la revendication.
 
-Si, au contraire, un procès a lieu sur le droit de propriété réclamé, l’administration statuera sur le droit de gage, au moyen d’un état de collocation complémentaire, après le rejet définitif de la revendication.
-
-#### f. Concurrence entre un droit de propriété ou de gage et la qualité de biens de stricte nécessité
+#### f. Concurrence entre un droit de gage ou une revendication au sens de l’art. 242 ou 242a LP et la qualité de biens de stricte nécessité[^64]
 
 ###### Art. 54
 
 <sup>1</sup> Lorsque des droits de gage conventionnels, réclamés sur des objets de stricte nécessité, ont été admis au cours de la procédure de collocation, ces objets sont considérés comme rentrant dans la masse et liquidés au profit du créancier gagiste; le surplus sera remis au failli.
 
-<sup>2</sup> Lorsque des objets revendiqués par un tiers ont été déclarés de stricte nécessité, la masse ne fait pas application de l’article 242 LP, mais se borne à renvoyer le revendiquant à faire valoir ses droits contre le failli en dehors de la procédure de faillite.
+<sup>2</sup> Lorsque des biens revendiqués par un tiers ont été déclarés de stricte nécessité, la masse ne fait pas application de l’art. 242 ou 242*a* LP, mais se borne à renvoyer le revendiquant à faire valoir ses droits contre le failli en dehors de la procédure de faillite.[^65]
+
+### 5. Accès aux données et restitution des données
+
+###### Art. 54a[^66]
+
+<sup>1</sup>
+
+L’administration de la faillite statue sur l’accès aux données dont la masse a le pouvoir de disposer et sur leur restitution:
+
+- a. dès réception de la demande;
+- b. dans la mesure où elles ont une valeur pécuniaire, après expiration du délai de production prévu à l’art. 232, al. 2, ch. 2, LP.
+
+<sup>2</sup> Les art. 46 à 54 s’appliquent par analogie.
 
 ## IV. Vérification des créances et collocation (art. 244 à 251 LP)
 
@@ -554,13 +577,13 @@ L’état de collocation est établi de la manière suivante:
   Créances garanties par gage (cf. art. 37 LP):
   - 1. créances garanties par gage immobilier;
   - 2. créances garanties par gage mobilier.
-- B. Créances non garanties par gage: classe I à III (art. 219 LP).[^55]
+- B. Créances non garanties par gage: classe I à III (art. 219 LP).[^67]
 
 <sup>2</sup> S’il n’y a pas de créances à indiquer dans l’une ou l’autre des catégories ou des classes, mention en est faite à l’état de collocation.
 
 #### b. Modifications
 
-###### Art. 57[^56]
+###### Art. 57[^68]
 
 Les modifications qui sont apportées à l’état de collocation pendant le délai d’opposition, les explications et compléments qui y sont ajoutés doivent être portés en marge au moyen d’indications revêtues de la signature de leur auteur et feront à chaque fois l’objet d’une nouvelle publication.
 
@@ -574,7 +597,7 @@ Les modifications qui sont apportées à l’état de collocation pendant le dé
 
 #### d. Forme des décisions
 
-###### Art. 59[^57]
+###### Art. 59[^69]
 
 <sup>1</sup> Lorsqu’une production n’est pas suffisamment justifiée, l’administration peut l’écarter ou fixer au créancier un délai pour présenter d’autres moyens de preuve.
 
@@ -590,7 +613,7 @@ Les modifications qui sont apportées à l’état de collocation pendant le dé
 
 <sup>2</sup> L’état de collocation doit mentionner la cause de la créance et renvoyer au numéro qu’elle porte dans la liste des productions.
 
-<sup>3</sup> L’état de collocation doit indiquer d’une manière précise pour chaque créance garantie par gage les biens de la masse sur lesquels porte ce droit; pour les immeubles il mentionnera clairement les fruits et produits frappés par le gage ainsi que les accessoires, pour les créances les intérêts éventuellement couverts par le gage, avec renvoi aux inscriptions dans l’inventaire. Si un tiers est débiteur personnel, l’état le signalera également.[^58]
+<sup>3</sup> L’état de collocation doit indiquer d’une manière précise pour chaque créance garantie par gage les biens de la masse sur lesquels porte ce droit; pour les immeubles il mentionnera clairement les fruits et produits frappés par le gage ainsi que les accessoires, pour les créances les intérêts éventuellement couverts par le gage, avec renvoi aux inscriptions dans l’inventaire. Si un tiers est débiteur personnel, l’état le signalera également.[^70]
 
 #### f. Créances garanties par les biens de tiers
 
@@ -598,13 +621,13 @@ Les modifications qui sont apportées à l’état de collocation pendant le dé
 
 <sup>1</sup> Les créances garanties par des objets qui sont en totalité ou en partie la propriété de tiers sont classées dans les créances non garanties pour la totalité de leur montant reconnu, sans prendre en considération l’existence du gage, mais en le mentionnant.
 
-<sup>2</sup> Si les objets remis en gage sont réalisés avant qu’il ait été procédé à la répartition du dividende de la faillite, le propriétaire des biens remis en gage a droit au dividende en lieu et place du créancier gagiste, pour autant qu’il a été légalement subrogé aux droits de ce dernier par la réalisation du gage. S’il y a litige au sujet de la subrogation, le dividende est consigné.[^59]
+<sup>2</sup> Si les objets remis en gage sont réalisés avant qu’il ait été procédé à la répartition du dividende de la faillite, le propriétaire des biens remis en gage a droit au dividende en lieu et place du créancier gagiste, pour autant qu’il a été légalement subrogé aux droits de ce dernier par la réalisation du gage. S’il y a litige au sujet de la subrogation, le dividende est consigné.[^71]
 
 #### g. Objet du gage à l’étranger
 
 ###### Art. 62
 
-Lorsque l’objet remis en gage est la propriété du failli, mais se trouve à l’étranger et qu’il n’a pas été possible, à teneur du droit étranger, de le faire rentrer dans la masse de la faillite ouverte en Suisse, les dividendes afférents à cette créance sont conservés jusqu’au moment où il sera procédé à la réalisation du gage à l’étranger et ne seront versés au créancier que dans la mesure où il sera resté à découvert dans cette réalisation. Les dividendes à verser se calculent d’après ce découvert.[^60]
+Lorsque l’objet remis en gage est la propriété du failli, mais se trouve à l’étranger et qu’il n’a pas été possible, à teneur du droit étranger, de le faire rentrer dans la masse de la faillite ouverte en Suisse, les dividendes afférents à cette créance sont conservés jusqu’au moment où il sera procédé à la réalisation du gage à l’étranger et ne seront versés au créancier que dans la mesure où il sera resté à découvert dans cette réalisation. Les dividendes à verser se calculent d’après ce découvert.[^72]
 
 #### h. Créances litigieuses lors de l’ouverture de la faillite
 
@@ -630,9 +653,9 @@ Lorsque l’objet remis en gage est la propriété du failli, mais se trouve à 
 
 ##### aa. Pendant le délai d’opposition
 
-###### Art. 65[^61]
+###### Art. 65[^73]
 
-<sup>1</sup> Pendant le délai d’opposition, l’administration de la faillite n’a le droit de modifier les décisions prises dans l’état de collocation qu’aussi longtemps qu’une action n’a pas été intentée à la masse ou à un autre créancier.[^62]
+<sup>1</sup> Pendant le délai d’opposition, l’administration de la faillite n’a le droit de modifier les décisions prises dans l’état de collocation qu’aussi longtemps qu’une action n’a pas été intentée à la masse ou à un autre créancier.[^74]
 
 <sup>2</sup> Ces modifications devront faire l’objet de nouvelles publications (art. 67, 3<sup>e</sup> al.).
 
@@ -658,7 +681,7 @@ Lorsque l’objet remis en gage est la propriété du failli, mais se trouve à 
 
 #### m. Avis spécial
 
-###### Art. 68[^63]
+###### Art. 68[^75]
 
 L’avis spécial prévu par l’article 249, 3<sup>e</sup> alinéa LP doit mentionner les motifs du rejet de la production et rappeler que le délai de vingt jours pour ouvrir action (art. 250 LP) commence à courir dès le jour de la publication du dépôt de l’état de collocation.
 
@@ -674,11 +697,11 @@ L’état complémentaire relatif aux productions arrivées après dépôt de l�
 
 Il y a lieu d’établir un état de collocation, même en cas de liquidation sommaire. Il sera fait en pareil cas application par analogie des règles prescrites par la LP et la présente ordonnance au sujet de la rédaction, du dépôt, de la publication de l’état de collocation et des oppositions qui pourraient y être faites.
 
-## V. Liquidation de la masse (art. 252 à 260 LP[^64])
+## V. Liquidation de la masse (art. 252 à 260 LP[^76])
 
 ### 1. Avis d’enchères d’immeubles
 
-###### Art. 71[^65]
+###### Art. 71[^77]
 
 L’exemplaire de publication prévu à l’article 257 LP doit être remis non seulement aux porteurs de créances hypothécaires, mais encore aux tiers auxquels ces créances auraient été remises en gage (cf. art. 40, 1<sup>er</sup> al. ci-dessus).
 
@@ -686,7 +709,7 @@ L’exemplaire de publication prévu à l’article 257 LP doit être remis non 
 
 #### a. Rédaction
 
-###### Art. 72[^66]
+###### Art. 72[^78]
 
 <sup>1</sup> Il doit être rédigé un procès-verbal spécial pour chaque enchère; ce procès-verbal mentionne les personnes qui ont dirigé les enchères, la date et leur durée, le lieu où elles ont été tenues et le montant atteint par chaque objet exposé en vente. Le procès-verbal est signé par le fonctionnaire préposé aux enchères. S’il s’agit de papiers-valeurs et de créances, le procès-verbal indique en outre le nom de l’adjudicataire; s’il s’agit de meubles, cette indication n’aura lieu que si l’adjudication a été faite en bloc à une seule et même personne.
 
@@ -706,15 +729,15 @@ Le procès-verbal d’enchères d’immeubles doit mentionner en outre la décla
 
 <sup>2</sup> Ces radiations ou modifications au registre foncier doivent faire l’objet d’une publication dans la Feuille officielle et sont communiquées par lettre recommandée aux créanciers dont le nom et le domicile sont connus; ces avis indiquent que toute aliénation ou mise en gage du titre radié ou modifié pour une valeur supérieure à celle qu’il aura conservée sera punie comme escroquerie.
 
-<sup>3</sup> Si le détenteur du titre est inconnu, la radiation ou modification sera publiée par les soins de l’office, mention étant faite dans la publication des conséquences, indiquées à l’alinéa ci-dessus, d’une aliénation ou d’une mise en gage du titre.[^67]
+<sup>3</sup> Si le détenteur du titre est inconnu, la radiation ou modification sera publiée par les soins de l’office, mention étant faite dans la publication des conséquences, indiquées à l’alinéa ci-dessus, d’une aliénation ou d’une mise en gage du titre.[^79]
 
 ### 4. Cas spéciaux
 
 #### a. Annulation des titres de gage créés au nom du propriétaire et radiation des cases libres
 
-###### Art. 75[^68]
+###### Art. 75[^80]
 
-Les titres de gage trouvés en la possession du failli et relatifs à des créances garanties par ses immeubles, ainsi que les cases libres, ne sont, conformément à l’article 815 du code civil suisse[^69], pas pris en considération lors de l’établissement des conditions d’enchères. Les titres de gage doivent tout simplement être cancellés et les cases libres radiées au registre foncier après les enchères.
+Les titres de gage trouvés en la possession du failli et relatifs à des créances garanties par ses immeubles, ainsi que les cases libres, ne sont, conformément à l’article 815 du code civil suisse[^81], pas pris en considération lors de l’établissement des conditions d’enchères. Les titres de gage doivent tout simplement être cancellés et les cases libres radiées au registre foncier après les enchères.
 
 #### b. Titres hypothécaires mis en gage par le failli
 
@@ -728,15 +751,11 @@ Les titres de gage ayant trait à des créances garanties par les immeubles du f
 
 <sup>1</sup> Lorsque les biens exposés aux enchères sont assurés contre un dommage (cf. art. 37 et 40, 2<sup>e</sup> al., ci-dessus), ce fait devra être annoncé lors de la mise aux enchères. Si les objets assurés sont adjugés en bloc à une seule et même personne, il sera donné tout de suite connaissance à l’assureur de ce transfert de propriété.
 
-<sup>2</sup> Les dispositions des articles 10 et 15 à 21 de l’ordonnance du 10 mai 1910[^70] concernant la saisie, le séquestre et la réalisation des droits découlant d’assurances sont applicables à la réalisation de gré à gré ou aux enchères publiques des droits résultant d’une police d’assurance sur la vie.
+<sup>2</sup> Les dispositions des articles 10 et 15 à 21 de l’ordonnance du 10 mai 1910[^82] concernant la saisie, le séquestre et la réalisation des droits découlant d’assurances sont applicables à la réalisation de gré à gré ou aux enchères publiques des droits résultant d’une police d’assurance sur la vie.
 
-#### d. Réalisation de bétail
+###### Art. 78[^83]
 
-###### Art. 78[^71]
-
-Pour la réalisation de bétail, il y a lieu d’observer les dispositions de la loi du 1<sup>er</sup> juillet 1966[^72] sur les épizooties (art. 14) et de l’ordonnance du 27 juin 1995[^73] sur les épizooties (art. 11), relatives aux laissez-passer.
-
-###### Art. 79[^74]
+###### Art. 79[^84]
 
 ### 5. Cession de droits litigieux
 
@@ -746,7 +765,7 @@ Pour la réalisation de bétail, il y a lieu d’observer les dispositions de la
 
 <sup>2</sup> Les frais occasionnés par l’exécution du jugement ne peuvent pas être mis à la charge de la masse.
 
-###### Art. 81[^75]
+###### Art. 81[^85]
 
 ## VI. Distribution des deniers (art. 261 à 267 LP)
 
@@ -772,13 +791,13 @@ Pour la réalisation de bétail, il y a lieu d’observer les dispositions de la
 
 ##### bb. Fixation des honoraires spéciaux selon l’art. 48 de l’ordonnance sur les frais
 
-###### Art. 84[^76]
+###### Art. 84[^86]
 
-Si l’administration de la faillite (ou éventuellement la commission de surveillance) estime avoir droit à des honoraires spéciaux à teneur de l’article 48 de l’ordonnance du 23 septembre 1996[^77] sur les frais exigibles en vertu de la LP, elle doit, avant de procéder à l’établissement du tableau de distribution définitif, soumettre à l’autorité de surveillance compétente, pour en faire fixer le montant, une liste détaillée de toutes ses vacations au sujet desquelles l’ordonnance sur les frais ne prévoit pas d’émolument spécial; elle y joint le dossier complet de la faillite.
+Si l’administration de la faillite (ou éventuellement la commission de surveillance) estime avoir droit à des honoraires spéciaux à teneur de l’article 48 de l’ordonnance du 23 septembre 1996[^87] sur les frais exigibles en vertu de la LP, elle doit, avant de procéder à l’établissement du tableau de distribution définitif, soumettre à l’autorité de surveillance compétente, pour en faire fixer le montant, une liste détaillée de toutes ses vacations au sujet desquelles l’ordonnance sur les frais ne prévoit pas d’émolument spécial; elle y joint le dossier complet de la faillite.
 
 #### b. Manière de l’établir
 
-###### Art. 85[^78]
+###### Art. 85[^88]
 
 Le tableau de distribution est rédigé en observant les règles ci-après:
 
@@ -806,15 +825,11 @@ Lorsque des procès intentés par des créanciers individuellement, à teneur de
 
 Avant de procéder à la répartition du produit de la faillite entre les créanciers, l’administration de la faillite doit s’assurer qu’il n’a été adressé à l’autorité de surveillance dans le délai légal de dix jours aucun recours relatif au tableau de distribution. Elle attendra éventuellement la liquidation de ces recours pour procéder à la répartition.
 
-### 5. Actes de défaut de biens en cas d’asiles de famille<sup>[^79]</sup>
+###### Art. 89[^89]
 
-###### Art. 89
+###### Art. 90[^90]
 
-Si le failli est propriétaire d’un asile de famille (art. 349 et s. CC[^80] et art. 31 ci-dessus), mention sera faite sur les actes de défaut de biens de l’existence de cet asile de famille, de son estimation et des charges qui le grèvent. L’acte de défaut reproduira également les dispositions du code civil suisse et des lois cantonales complémentaires sur l’administration forcée des asiles de famille et de la manière dont les créanciers sont désintéressés.
-
-###### Art. 90[^81]
-
-###### Art. 91[^82]
+###### Art. 91[^91]
 
 ## VII. Clôture de la faillite (art. 268 à 270 LP)
 
@@ -832,9 +847,9 @@ Si le failli est propriétaire d’un asile de famille (art. 349 et s. CC[^80] e
 
 Il y a lieu, même en cas de liquidation sommaire, à présentation d’un rapport final et à publication du jugement clôturant la faillite. Cette publication n’est pas nécessaire, lorsque la liquidation a été suspendue à teneur de l’article 230, 2<sup>e</sup> alinéa LP.
 
-###### Art. 94[^83]
+###### Art. 94[^92]
 
-### 3. Procès à teneur de l’article 260 LP<sup>[^84]</sup>
+### 3. Procès à teneur de l’article 260 LP<sup>[^93]</sup>
 
 ###### Art. 95
 
@@ -844,21 +859,21 @@ Lorsqu’il a été fait une cession des droits de la masse à un ou plusieurs c
 
 ### Règles spéciales pour la liquidation sommaire
 
-###### Art. 96[^85]
+###### Art. 96[^94]
 
 Outre les dispositions contenues aux articles 32, 49, 70 et 93, les règles suivantes sont applicables à la liquidation sommaire:
 
 - a. il y aura lieu de convoquer une assemblée des créanciers si le failli propose un concordat et fait l’avance des frais que cette assemblée occasionnera.
 - b. pour les enchères publiques d’immeubles, on applique les articles 134 à 137 et 143 LP; il ne doit cependant pas être accordé de délai de paiement de plus de trois mois. Pour le surplus, les articles 71 à 78 et 80 de la présente ordonnance sont applicables à la réalisation.
-- c. la répartition a lieu en conformité des articles 262 et 264, 3<sup>e</sup> alinéa, LP, ainsi que des articles 83 et 85 ci-dessus, sur la base d’un tableau de distribution. L’office ne procédera pas à des répartitions provisoires; il devra délivrer, en revanche, des actes de défaut de biens selon l’article 265 LP. L’article 150 LP est également applicable par analogie.
+- c.[^95] …
 
 # C. Administration spéciale
 
-## [^86]
+## [^96]
 
 ### 1. Dispositions générales
 
-###### Art. 97[^87]
+###### Art. 97[^97]
 
 Les règles établies à l’article 1<sup>er</sup>, 1<sup>er</sup> alinéa, chiffres 2 à 4, et aux articles 2, 3, 5, 8 à 10, 13, 15 à 34, 36, 38, 41, 44 à 69, 71 à 78, 80, 82 à 89, 92, 93 et 95 de la présente ordonnance sont applicables à l’administration spéciale désignée par l’assemblée des créanciers (art. 241 LP et art. 43 ci-dessus).
 
@@ -866,11 +881,11 @@ Les règles établies à l’article 1<sup>er</sup>, 1<sup>er</sup> alinéa, chi
 
 ###### Art. 98
 
-<sup>1</sup> Le dépôt de l’état de collocation, des conditions d’enchères, du compte des frais et du tableau de distribution aura lieu dans les bureaux de l’office des faillites compétent, même lorsqu’une administration spéciale a été désignée. Les cantons peuvent prescrire que les enchères publiques seront tenues par le préposé aux faillites ou par un autre officier public, ou avec leur participation.[^88]
+<sup>1</sup> Le dépôt de l’état de collocation, des conditions d’enchères, du compte des frais et du tableau de distribution aura lieu dans les bureaux de l’office des faillites compétent, même lorsqu’une administration spéciale a été désignée. Les cantons peuvent prescrire que les enchères publiques seront tenues par le préposé aux faillites ou par un autre officier public, ou avec leur participation.[^98]
 
 <sup>2</sup> Après clôture de la faillite, l’administration spéciale remet le procès-verbal et les actes de la faillite à l’office qui les conservera dans ses archives.
 
-<sup>3</sup> …[^89]
+<sup>3</sup> …[^99]
 
 # D. Dispositions finales
 
@@ -880,7 +895,7 @@ Les règles établies à l’article 1<sup>er</sup>, 1<sup>er</sup> alinéa, chi
 
 <sup>1</sup> La présente ordonnance entrera en vigueur le 1<sup>er</sup> janvier 1912.
 
-<sup>2</sup> …[^90]
+<sup>2</sup> ...[^100]
 
 ## 2. Dispositions transitoire
 
@@ -888,7 +903,7 @@ Les règles établies à l’article 1<sup>er</sup>, 1<sup>er</sup> alinéa, chi
 
 <sup>1</sup> Toutes les ordonnances et directions contraires aux dispositions ci-dessus sont abrogées.
 
-<sup>2</sup> En particulier, l’article 12 de l’ordonnance du 10 mai 1910[^91] concernant la saisie, le séquestre et la réalisation des droits découlant d’assurances est modifié par l’article 61 ci-dessus.
+<sup>2</sup> En particulier, l’article 12 de l’ordonnance du 10 mai 1910[^101] concernant la saisie, le séquestre et la réalisation des droits découlant d’assurances est modifié par l’article 61 ci-dessus.
 
 [^1]: Abréviation introduite par le ch. I de l’O du TF du 5 juin 1996, en vigueur depuis le 1er janv. 1997 (RO 1996 2884).
 [^2]: RS 281.1
@@ -918,66 +933,76 @@ Les règles établies à l’article 1<sup>er</sup>, 1<sup>er</sup> alinéa, chi
 [^26]: Nouvelle teneur selon le ch. I de l’O du TF du 5 juin 1996, en vigueur depuis le 1er janv. 1997 (RO 1996 2884).
 [^27]: Introduit par le ch. I de l’A du TF du 18 mai 1979, en vigueur depuis le 1er juillet 1979 (RO 1979 813).
 [^28]: Nouvelle teneur selon le ch. I de l’O du TF du 5 juin 1996, en vigueur depuis le 1er janv. 1997 (RO 1996 2884).
-[^29]: [RO 1976 1334. RO 2002 1399 Art. 11]. Voir actuellement l’O du 24 avr. 2002 concernant la tenue et la conservation des livres de comptes (RS 221.431).
-[^30]: Anc. IV.
-[^31]: Dans les textes allemand et italien, cet article est disposé en un alinéa.
-[^32]: Introduit par le ch. I de l’O du TF du 5 juin 1996, en vigueur depuis le 1er janv. 1997 (RO 1996 2884).
-[^33]: Nouvelle teneur selon le ch. I de l’O du TF du 5 juin 1996, en vigueur depuis le 1er janv. 1997 (RO 1996 2884).
+[^29]: RS 221.431
+[^30]: Nouvelle teneur selon le ch. I 3 de l’O du 18 juin 2021 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er août 2021 (RO 2021 400).
+[^31]: Anc. IV.
+[^32]: Dans les textes allemand et italien, cet article est disposé en un alinéa.
+[^33]: Introduit par le ch. I de l’O du TF du 5 juin 1996, en vigueur depuis le 1er janv. 1997 (RO 1996 2884).
 [^34]: Nouvelle teneur selon le ch. I de l’O du TF du 5 juin 1996, en vigueur depuis le 1er janv. 1997 (RO 1996 2884).
 [^35]: Nouvelle teneur selon le ch. I de l’O du TF du 5 juin 1996, en vigueur depuis le 1er janv. 1997 (RO 1996 2884).
 [^36]: Nouvelle teneur selon le ch. I de l’O du TF du 5 juin 1996, en vigueur depuis le 1er janv. 1997 (RO 1996 2884).
 [^37]: Nouvelle teneur selon le ch. I de l’O du TF du 5 juin 1996, en vigueur depuis le 1er janv. 1997 (RO 1996 2884).
-[^38]: Dans le texte italien, cet article est disposé en un alinéa.
-[^39]: RS 210
-[^40]: Nouvelle teneur selon le ch. I de l’O du TF du 5 juin 1996, en vigueur depuis le 1er janv. 1997 (RO 1996 2884).
-[^41]: RS 221.229.1
-[^42]: Nouvelle teneur selon le ch. I de l’O du TF du 5 juin 1996, en vigueur depuis le 1er janv. 1997 (RO 1996 2884).
+[^38]: Nouvelle teneur selon le ch. I de l’O du TF du 5 juin 1996, en vigueur depuis le 1er janv. 1997 (RO 1996 2884).
+[^39]: Dans le texte italien, cet article est disposé en un alinéa.
+[^40]: Nouvelle teneur selon le ch. I 3 de l’O du 18 juin 2021 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er août 2021 (RO 2021 400).
+[^41]: Nouvelle teneur selon le ch. I 3 de l’O du 18 juin 2021 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er août 2021 (RO 2021 400).
+[^42]: Nouvelle teneur selon le ch. I 3 de l’O du 18 juin 2021 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er août 2021 (RO 2021 400).
 [^43]: Nouvelle teneur selon le ch. I de l’O du TF du 5 juin 1996, en vigueur depuis le 1er janv. 1997 (RO 1996 2884).
-[^44]: [RO 1967 1447,1969 404 1140, 1970 480 714, 1971 680 1717, 1972 2727, 1974 578 1977 2050, 1975 2033, 1976 962, 1977 2122, 1979 287 1180, 1980 2 777, 1981 1863, 1983 1656, 1986 39 991 1991 art. 45 ch. 2, 1987 440, 1988 370, 1989 565 764 1899, 1990 1448, 1992 94 1243, 1993 62 2473, 1994 1442 2788, 1995 5491, 1996 14 470, 1997 270 1435. RO 1997 2461 art. 13 let. a]. Voir actuellement l’O du 29 août 2012 sur la poste (RS 783.01).
+[^44]: RS 221.229.1
 [^45]: Nouvelle teneur selon le ch. I de l’O du TF du 5 juin 1996, en vigueur depuis le 1er janv. 1997 (RO 1996 2884).
-[^46]: Anciennement avant art. 39.
+[^46]: Abrogé par le ch. I 3 de l’O du 18 juin 2021 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, avec effet au 1er août 2021 (RO 2021 400).
 [^47]: Nouvelle teneur selon le ch. I de l’O du TF du 5 juin 1996, en vigueur depuis le 1er janv. 1997 (RO 1996 2884).
-[^48]: Nouvelle teneur selon le ch. I de l’O du TF du 5 juin 1996, en vigueur depuis le 1er janv. 1997 (RO 1996 2884).
+[^48]: Anciennement avant art. 39.
 [^49]: Nouvelle teneur selon le ch. I de l’O du TF du 5 juin 1996, en vigueur depuis le 1er janv. 1997 (RO 1996 2884).
-[^50]: Nouvelle teneur selon le ch. I de l’O du TF du 5 juin 1996, en vigueur depuis le 1er janv. 1997 (RO 1996 2884).
+[^50]: Nouvelle teneur selon le ch. I 3 de l’O du 18 juin 2021 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er août 2021 (RO 2021 400).
 [^51]: Nouvelle teneur selon le ch. I de l’O du TF du 5 juin 1996, en vigueur depuis le 1er janv. 1997 (RO 1996 2884).
-[^52]: Introduit par le ch. I de l’O du TF du 5 juin 1996, en vigueur depuis le 1er janv. 1997 (RO 1996 2884).
+[^52]: Nouvelle teneur selon le ch. I de l’O du TF du 5 juin 1996, en vigueur depuis le 1er janv. 1997 (RO 1996 2884).
 [^53]: Nouvelle teneur selon le ch. I de l’O du TF du 5 juin 1996, en vigueur depuis le 1er janv. 1997 (RO 1996 2884).
-[^54]: Introduit par le ch. I de l’O du TF du 5 juin 1996, en vigueur depuis le 1er janv. 1997 (RO 1996 2884).
-[^55]: Nouvelle teneur selon le ch. I de l’O du TF du 5 juin 1996, en vigueur depuis le 1er janv. 1997 (RO 1996 2884).
+[^54]: Nouvelle teneur selon le ch. I de l’O du TF du 5 juin 1996, en vigueur depuis le 1er janv. 1997 (RO 1996 2884).
+[^55]: Introduit par le ch. I de l’O du TF du 5 juin 1996, en vigueur depuis le 1er janv. 1997 (RO 1996 2884).
 [^56]: Nouvelle teneur selon le ch. I de l’O du TF du 5 juin 1996, en vigueur depuis le 1er janv. 1997 (RO 1996 2884).
-[^57]: Nouvelle teneur selon le ch. I de l’O du TF du 5 juin 1996, en vigueur depuis le 1er janv. 1997 (RO 1996 2884).
-[^58]: Nouvelle teneur selon le ch. I de l’O du TF du 5 juin 1996, en vigueur depuis le 1er janv. 1997 (RO 1996 2884).
-[^59]: Nouvelle teneur selon le ch. I de l’O du TF du 5 juin 1996, en vigueur depuis le 1er janv. 1997 (RO 1996 2884).
-[^60]: Phrase introduite par le ch. I de l’O du TF du 5 juin 1996, en vigueur depuis le 1er janv. 1997 (RO 1996 2884).
-[^61]: Dans le texte italien, cet article est disposé en un alinéa.
-[^62]: Nouvelle teneur selon le ch. I de l’O du TF du 5 juin 1996, en vigueur depuis le 1er janv. 1997 (RO 1996 2884).
-[^63]: Nouvelle teneur selon le ch. I de l’O du TF du 5 juin 1996, en vigueur depuis le 1er janv. 1997 (RO 1996 2884).
-[^64]: Actuellement art. 252 à 260bis LP.
-[^65]: Nouvelle teneur selon le ch. I de l’O du TF du 5 juin 1996, en vigueur depuis le 1er janv. 1997 (RO 1996 2884).
-[^66]: Dans le texte italien, cet article est disposé en un alinéa.
-[^67]: Nouvelle teneur selon les art. 69 al. 3 et 136 al. 2 de l’O du TF du 23 avr. 1920 sur la réalisation forcée des immeubles, en vigueur depuis le 1er janv. 1921 (RO 36 433).
+[^57]: Nouvelle teneur selon le ch. I 3 de l’O du 18 juin 2021 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er août 2021 (RO 2021 400).
+[^58]: Nouvelle teneur selon le ch. I 3 de l’O du 18 juin 2021 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er août 2021 (RO 2021 400).
+[^59]: Nouvelle teneur selon le ch. I 3 de l’O du 18 juin 2021 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er août 2021 (RO 2021 400).
+[^60]: Introduit par le ch. I 3 de l’O du 18 juin 2021 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er août 2021 (RO 2021 400).
+[^61]: Nouvelle teneur selon le ch. I 3 de l’O du 18 juin 2021 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er août 2021 (RO 2021 400).
+[^62]: Nouvelle teneur selon le ch. I 3 de l’O du 18 juin 2021 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er août 2021 (RO 2021 400).
+[^63]: Nouvelle teneur selon le ch. I 3 de l’O du 18 juin 2021 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er août 2021 (RO 2021 400).
+[^64]: Nouvelle teneur selon le ch. I 3 de l’O du 18 juin 2021 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er août 2021 (RO 2021 400).
+[^65]: Nouvelle teneur selon le ch. I 3 de l’O du 18 juin 2021 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er août 2021 (RO 2021 400).
+[^66]: Introduit par le ch. I 3 de l’O du 18 juin 2021 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er août 2021 (RO 2021 400).
+[^67]: Nouvelle teneur selon le ch. I de l’O du TF du 5 juin 1996, en vigueur depuis le 1er janv. 1997 (RO 1996 2884).
 [^68]: Nouvelle teneur selon le ch. I de l’O du TF du 5 juin 1996, en vigueur depuis le 1er janv. 1997 (RO 1996 2884).
-[^69]: RS 210
-[^70]: RS 281.51
+[^69]: Nouvelle teneur selon le ch. I de l’O du TF du 5 juin 1996, en vigueur depuis le 1er janv. 1997 (RO 1996 2884).
+[^70]: Nouvelle teneur selon le ch. I de l’O du TF du 5 juin 1996, en vigueur depuis le 1er janv. 1997 (RO 1996 2884).
 [^71]: Nouvelle teneur selon le ch. I de l’O du TF du 5 juin 1996, en vigueur depuis le 1er janv. 1997 (RO 1996 2884).
-[^72]: RS 916.40
-[^73]: RS 916.401
-[^74]: Abrogé par le ch. I de l’O du TF du 5 juin 1996, avec effet au 1er janv. 1997 (RO 1996 2884).
-[^75]: Abrogé par le ch. I de l’O du TF du 5 juin 1996, avec effet au 1er janv. 1997 (RO 1996 2884).
-[^76]: Nouvelle teneur selon le ch. I de l’O du TF du 5 juin 1996, en vigueur depuis le 1er janv. 1997 (RO 1996 2884).
-[^77]: RS 281.35
-[^78]: Nouvelle teneur selon le ch. I de l’O du TF du 5 juin 1996, en vigueur depuis le 1er janv. 1997 (RO 1996 2884).
-[^79]: Nouvelle teneur selon le ch. I de l’O du TF du 5 juin 1996, en vigueur depuis le 1er janv. 1997 (RO 1996 2884).
-[^80]: RS 210
-[^81]: Abrogé par le ch. I de l’O du TF du 5 juin 1996, avec effet au 1er janv. 1997 (RO 1996 2884).
-[^82]: Abrogé par l’O du TF du 23 avril 1926 (RO 42 272).
-[^83]: Abrogé par le ch. I de l’O du TF du 5 juin 1996, avec effet au 1er janv. 1997 (RO 1996 2884).
-[^84]: Nouvelle teneur selon le ch. I de l’O du TF du 5 juin 1996, en vigueur depuis le 1er janv. 1997 (RO 1996 2884).
-[^85]: Nouvelle teneur selon le ch. I de l’O du TF du 5 juin 1996, en vigueur depuis le 1er janv. 1997 (RO 1996 2884).
-[^86]: Ce titre («Obblighi dell’amministrazione speciale di un fallimento») se trouve que dans le texte italien.
-[^87]: Nouvelle teneur selon le ch. I de l’O du TF du 5 juin 1996, en vigueur depuis le 1er janv. 1997 (RO 1996 2884).
-[^88]: Dans le texte italien, chacune des deux phrases constitue un alinéa.
-[^89]: Abrogé par le ch. I de l’O du TF du 5 juin 1996, avec effet au 1er janv. 1997 (RO 1996 2884).
-[^90]: Disp. trans. sans objet.
-[^91]: RS 281.51
+[^72]: Phrase introduite par le ch. I de l’O du TF du 5 juin 1996, en vigueur depuis le 1er janv. 1997 (RO 1996 2884).
+[^73]: Dans le texte italien, cet article est disposé en un alinéa.
+[^74]: Nouvelle teneur selon le ch. I de l’O du TF du 5 juin 1996, en vigueur depuis le 1er janv. 1997 (RO 1996 2884).
+[^75]: Nouvelle teneur selon le ch. I de l’O du TF du 5 juin 1996, en vigueur depuis le 1er janv. 1997 (RO 1996 2884).
+[^76]: Actuellement art. 252 à 260bis LP.
+[^77]: Nouvelle teneur selon le ch. I de l’O du TF du 5 juin 1996, en vigueur depuis le 1er janv. 1997 (RO 1996 2884).
+[^78]: Dans le texte italien, cet article est disposé en un alinéa.
+[^79]: Nouvelle teneur selon les art. 69 al. 3 et 136 al. 2 de l’O du TF du 23 avr. 1920 sur la réalisation forcée des immeubles, en vigueur depuis le 1er janv. 1921 (RO 36 433).
+[^80]: Nouvelle teneur selon le ch. I de l’O du TF du 5 juin 1996, en vigueur depuis le 1er janv. 1997 (RO 1996 2884).
+[^81]: RS 210
+[^82]: RS 281.51
+[^83]: Abrogé par le ch. I 3 de l’O du 18 juin 2021 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, avec effet au 1er août 2021 (RO 2021 400).
+[^84]: Abrogé par le ch. I de l’O du TF du 5 juin 1996, avec effet au 1er janv. 1997 (RO 1996 2884).
+[^85]: Abrogé par le ch. I de l’O du TF du 5 juin 1996, avec effet au 1er janv. 1997 (RO 1996 2884).
+[^86]: Nouvelle teneur selon le ch. I de l’O du TF du 5 juin 1996, en vigueur depuis le 1er janv. 1997 (RO 1996 2884).
+[^87]: RS 281.35
+[^88]: Nouvelle teneur selon le ch. I de l’O du TF du 5 juin 1996, en vigueur depuis le 1er janv. 1997 (RO 1996 2884).
+[^89]: Abrogé par le ch. I 3 de l’O du 18 juin 2021sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, avec effet au 1er août 2021 (RO 2021 400).
+[^90]: Abrogé par le ch. I de l’O du TF du 5 juin 1996, avec effet au 1er janv. 1997 (RO 1996 2884).
+[^91]: Abrogé par l’O du TF du 23 avril 1926 (RO 42 272).
+[^92]: Abrogé par le ch. I de l’O du TF du 5 juin 1996, avec effet au 1er janv. 1997 (RO 1996 2884).
+[^93]: Nouvelle teneur selon le ch. I de l’O du TF du 5 juin 1996, en vigueur depuis le 1er janv. 1997 (RO 1996 2884).
+[^94]: Nouvelle teneur selon le ch. I de l’O du TF du 5 juin 1996, en vigueur depuis le 1er janv. 1997 (RO 1996 2884).
+[^95]: Abrogée par le ch. I 3 de l’O du 18 juin 2021 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, avec effet au 1er août 2021 (RO 2021 400).
+[^96]: Ce titre («Obblighi dell’amministrazione speciale di un fallimento») se trouve que dans le texte italien.
+[^97]: Nouvelle teneur selon le ch. I de l’O du TF du 5 juin 1996, en vigueur depuis le 1er janv. 1997 (RO 1996 2884).
+[^98]: Dans le texte italien, chacune des deux phrases constitue un alinéa.
+[^99]: Abrogé par le ch. I de l’O du TF du 5 juin 1996, avec effet au 1er janv. 1997 (RO 1996 2884).
+[^100]: Disp. trans. sans objet.
+[^101]: RS 281.51

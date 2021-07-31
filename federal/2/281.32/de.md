@@ -5,16 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/27/751_749_771"
 title: "Verordnung vom 13. Juli 1911 über die Geschäftsführung der Konkursämter (KOV)"
 short: "KOV"
 lang: "de"
-version: "1997-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/27/751_749_771/19970101/de/xml/fedlex-data-admin-ch-eli-cc-27-751_749_771-19970101-de-xml-1.xml"
+version: "2021-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/27/751_749_771/20210801/de/xml/fedlex-data-admin-ch-eli-cc-27-751_749_771-20210801-de-xml-13.xml"
 format: "akn"
 ---
 
 281.32
 
-Verordnung <br>über die Geschäftsführung der Konkursämter (KOV**[^1]**)
+Verordnung <br>über die Geschäftsführung der Konkursämter
 
-vom 13. Juli 1911 (Stand am 1. Januar 1997)
+(KOV)[^1]
+
+vom 13. Juli 1911 (Stand am 1. August 2021)
 
 Das Schweizerische Bundesgericht,
 
@@ -186,9 +188,9 @@ Hinsichtlich der Aufbewahrung der vom Konkursamt zu den Konkursakten beigezogene
 
 <sup>1</sup> Die aufzubewahrenden Akten können mit Zustimmung der kantonalen Aufsichtsbehörde auf Bild- oder Datenträgern aufgezeichnet und die Originalakten hierauf vernichtet werden.[^29]
 
-<sup>2</sup> Die kantonale Aufsichtsbehörde sorgt dafür, dass die Vorschriften der bundesrätlichen Verordnung vom 2. Juni 1976[^30] über die Aufzeichnung von aufzubewahrenden Unterlagen sinngemäss befolgt werden.
+<sup>2</sup> Die kantonale Aufsichtsbehörde sorgt dafür, dass die Vorschriften der Geschäftsbücherverordnung vom 24. April 2002[^30] befolgt werden.[^31]
 
-## V.[^31] Buch-, Kassa- und Rechnungsführung
+## V.[^32] Buch-, Kassa- und Rechnungsführung
 
 ### 1. Kassabuch
 
@@ -234,7 +236,7 @@ Die Eintragungen im Kassabuch, Kontokorrentbuch und Bilanzheft sind in sorgfält
 
 ### 5. Quittungen
 
-###### Art. 21[^32]
+###### Art. 21[^33]
 
 Die Quittungen (Art. 16) sind entweder, für jede Liquidation gesondert, in zeitlicher Reihenfolge zu nummerieren, in einem mit der Bezeichnung des Konkurses überschriebenen Umschlag zu sammeln und nach Abschluss der Liquidation bei den übrigen Akten des Konkurses aufzubewahren, oder sie sind fortlaufend in der Reihenfolge der Eintragungen im Kassabuch zu nummerieren, jedes Jahr mit Nr. 1 beginnend, und nach Jahrgängen geordnet aufzubewahren. Im ersten Falle sind die Belegnummern im Kontokorrentbuch, im zweiten Falle im Kassabuch vorzumerken.
 
@@ -266,13 +268,13 @@ Den Konkursbeamten ist untersagt:
 
 ### 9. Andere Organisationsart
 
-###### Art. 24a[^33]
+###### Art. 24a[^34]
 
 Die kantonale Aufsichtsbehörde kann eine andere Art der Organisation der Buch-, Kassa- und Rechnungsführung zulassen, sofern sie den vorstehenden Anforderungen genügt.
 
-# B. Verfahren in den einzelnen Stadien des Konkurses[^34]
+# B. Verfahren in den einzelnen Stadien des Konkurses[^35]
 
-## I. Feststellung der Konkursmasse und Bestimmung des Verfahrens[^35] (Art. 221–231 SchKG)
+## I. Feststellung der Konkursmasse und Bestimmung des Verfahrens[^36] (Art. 221–231 SchKG)
 
 ### 1. Inventar
 
@@ -280,7 +282,7 @@ Die kantonale Aufsichtsbehörde kann eine andere Art der Organisation der Buch-,
 
 ###### Art. 25
 
-<sup>1</sup> Im Inventar sind in besonderen Abteilungen, jedoch mit fortlaufender Nummerierung, aufzunehmen: die Grundstücke, die beweglichen Sachen, die Wertschriften, Guthaben und sonstigen Ansprüche und die Barschaft. Am Schluss des Inventars sind die Schatzungssummen der einzelnen Kategorien zusammenzustellen. Finden sich für einzelne Kategorien keine Objekte vor, so ist dies in der Zusammenstellung zu bemerken.[^36]
+<sup>1</sup> Im Inventar sind in besonderen Abteilungen, jedoch mit fortlaufender Nummerierung, aufzunehmen: die Grundstücke, die beweglichen Sachen, die Wertschriften, Guthaben und sonstigen Ansprüche und die Barschaft. Am Schluss des Inventars sind die Schatzungssummen der einzelnen Kategorien zusammenzustellen. Finden sich für einzelne Kategorien keine Objekte vor, so ist dies in der Zusammenstellung zu bemerken.[^37]
 
 <sup>2</sup> Statt kategorienweise in besondern Abteilungen können die einzelnen Gegenstände auch ununterschieden nacheinander aufgenommen werden.
 
@@ -288,7 +290,7 @@ Die kantonale Aufsichtsbehörde kann eine andere Art der Organisation der Buch-,
 
 #### b. Bei Grundstücken im besondern
 
-###### Art. 26[^37]
+###### Art. 26[^38]
 
 <sup>1</sup> Die Grundstücke sind auf Grund eines Auszuges aus dem Grundbuch unter Angabe der Rechte Dritter aufzuzeichnen oder es ist auf den Auszug zu verweisen.
 
@@ -304,7 +306,7 @@ Die kantonale Aufsichtsbehörde kann eine andere Art der Organisation der Buch-,
 
 #### d. Behandlung der Eigentümerpfandtitel
 
-###### Art. 28[^38]
+###### Art. 28[^39]
 
 Im Besitz des Gemeinschuldners befindliche Pfandtitel über auf seinem Grundstück pfandgesicherte Forderungen sind im Inventar nicht als Aktiven aufzuführen, sondern lediglich pro memoria vorzumerken und vom Konkursamt in Verwahrung zu nehmen (vgl. Art. 75 hiernach).
 
@@ -314,7 +316,7 @@ Im Besitz des Gemeinschuldners befindliche Pfandtitel über auf seinem Grundstü
 
 <sup>1</sup> Das Inventar ist zu datieren und hat die Dauer der Inventur sowie die Namen sämtlicher mitwirkender Personen anzugeben.
 
-<sup>2</sup> Der Konkursbeamte und die nötigenfalls zugezogenen Schätzer haben das Inventar zu unterzeichnen.[^39]
+<sup>2</sup> Der Konkursbeamte und die nötigenfalls zugezogenen Schätzer haben das Inventar zu unterzeichnen.[^40]
 
 <sup>3</sup> Sodann ist der Gemeinschuldner vom Konkursbeamten anzufragen, ob er das Inventar als vollständig und richtig anerkenne, und auf die Straffolgen einer unvollständigen Vermögensangabe ausdrücklich aufmerksam zu machen.
 
@@ -322,7 +324,7 @@ Im Besitz des Gemeinschuldners befindliche Pfandtitel über auf seinem Grundstü
 
 #### f. Anerkennung an Stelle des Gemeinschuldners
 
-###### Art. 30[^40]
+###### Art. 30[^41]
 
 <sup>1</sup> Ist der Gemeinschuldner gestorben oder flüchtig, so sind seine erwachsenen Hausgenossen zur Abgabe dieser Erklärungen (Art. 29 Abs. 3 und 4) anzuhalten. Im Fall des Konkurses über eine Kollektiv- oder Kommanditgesellschaft sind die Erklärungen von allen unbeschränkt haftenden Gesellschaftern abzugeben, welche anwesend und zur Geschäftsführung befugt sind, im Fall des Konkurses über eine Aktiengesellschaft oder eine Genossenschaft von ihren Organen.
 
@@ -332,7 +334,7 @@ Im Besitz des Gemeinschuldners befindliche Pfandtitel über auf seinem Grundstü
 
 ###### Art. 31
 
-<sup>1</sup> Die Kompetenzstücke mit Einschluss einer allfälligen Familienheimstätte (Art. 349ff. ZGB[^41]) sind am Schlusse des Inventars auszuscheiden, unter Verweisung auf die Nummer der einzelnen Gegenstände im Inventar.
+<sup>1</sup> Die Kompetenzstücke sind am Schluss des Inventars auszuscheiden, unter Verweisung auf die Nummer der einzelnen Gegenstände im Inventar.[^42]
 
 <sup>2</sup> Von dieser Ausscheidung ist dem Gemeinschuldner entweder bei der Vorlage des Inventars oder durch besondere schriftliche Verfügung Mitteilung zu machen.
 
@@ -348,23 +350,23 @@ Im Besitz des Gemeinschuldners befindliche Pfandtitel über auf seinem Grundstü
 
 #### i. Fruchterlös
 
-###### Art. 33[^42]
+###### Art. 33[^43]
 
 Der Ertrag aus den natürlichen und den zivilen Früchten, welche die Grundstücke während des Konkurses abwerfen, ist im Inventar in einer besonderen Abteilung sukzessive anzugeben.
 
-#### k. Vormerkung der Eigentumsansprachen und ihrer Erledigung
+#### k. Anmeldung der Ansprüche nach den Artikeln 242–242b SchKG und ihrer Erledigung
 
-###### Art. 34
+###### Art. 34[^44]
 
-<sup>1</sup> Ebenso sind die Eigentumsansprachen (Art. 242 SchKG) in einer besondern Abteilung des Inventars unter Angabe des Ansprechers, der Inventarnummer des angesprochenen Gegenstandes und der allfälligen Belege fortlaufend zusammenzustellen. Im Inventar selber ist bei den angesprochenen Gegenständen in der Rubrik «Bemerkungen» auf diesen Vormerk hinzuweisen.
+<sup>1</sup> Die angemeldeten Ansprüche nach den Artikeln 242–242*b* SchKG sind in einer besonderen Abteilung des Inventars fortlaufend aufzunehmen, unter Angabe der anmeldenden Person, der Inventarnummer des beanspruchten Vermögenswertes und der allfälligen Belege. Im Inventar selber ist bei den beanspruchten Vermögenswerten in der Rubrik «Bemerkungen» auf diese Anmeldung hinzuweisen.
 
-<sup>2</sup> Am Ende des Titels sind die Erklärungen des Gemeinschuldners sowie die spätern Verfügungen der Konkursverwaltung über die Eigentumsansprachen und das Resultat allfälliger Prozesse summarisch vorzumerken.
+<sup>2</sup> Am Ende des Titels sind die Erklärungen des Gemeinschuldners sowie die späteren Verfügungen der Konkursverwaltung über die angemeldeten Ansprüche und das Resultat allfälliger Prozesse summarisch vorzumerken.
 
 ### 2. Kostenvorschuss
 
 ###### Art. 35
 
-<sup>1</sup> Hat das Konkurserkenntnis vom Gläubiger oder Schuldner, auf dessen Begehren die Eröffnung des Konkurses ausgesprochen wurde, nicht einen Kostenvorschuss für die bis und mit der Einstellung des Konkurses mangels Aktiven oder bis zum Schuldenruf erlaufenden Kosten gefordert, so kann das Konkursamt selbst von den nach Artikel 169 SchKG für diese Kosten Haftenden noch einen solchen verlangen.[^43]
+<sup>1</sup> Hat das Konkurserkenntnis vom Gläubiger oder Schuldner, auf dessen Begehren die Eröffnung des Konkurses ausgesprochen wurde, nicht einen Kostenvorschuss für die bis und mit der Einstellung des Konkurses mangels Aktiven oder bis zum Schuldenruf erlaufenden Kosten gefordert, so kann das Konkursamt selbst von den nach Artikel 169 SchKG für diese Kosten Haftenden noch einen solchen verlangen.[^45]
 
 <sup>2</sup> Die Aufnahme des Inventars darf dadurch keine Verzögerung erfahren.
 
@@ -382,27 +384,25 @@ Anlässlich der Inventaraufnahme hat der Konkursbeamte den Gemeinschuldner über
 
 - a. über die dem Namen und Wohnort nach bekannten Gläubiger, sofern die Bücher darüber nicht Aufschluss geben;
 - b. über den Bestand von Prozessen im Sinn von Artikel 207 Absatz 1 SchKG;
-- c. über den Bestand von Schadens- und Personenversicherungen (vgl. Art. 54 und 55 des BG vom 2. April 1908[^44] über den Versicherungsvertrag);
+- c. über den Bestand von Schadens- und Personenversicherungen (vgl. Art. 54 und 55 des BG vom 2. April 1908[^46] über den Versicherungsvertrag);
 - d. ob Kinder oder Mündel unter seiner Gewalt stehen und ob zu ihren Gunsten Eigentums- oder Forderungsansprüche bestehen;
-- e.[^45] ob er Unteroffizier, Offizier oder Fachoffizier (Soldat, Gefreiter oder Unteroffizier in Offiziersfunktion) der Armee sei.
+- e.[^47] ob er Unteroffizier, Offizier oder Fachoffizier (Soldat, Gefreiter oder Unteroffizier in Offiziersfunktion) der Armee sei.
 
-### 5. Beschlagnahme von Postsendungen
+### 5. …
 
-###### Art. 38[^46]
-
-Die Konkursämter sind berechtigt, von der zuständigen Kreispostdirektion für die Dauer des Konkurses die Einsichtnahme oder Auslieferung von Postsendungen und Postscheckgeldern, die an den Gemeinschuldner adressiert oder von ihm abgesandt werden, sowie Auskunfterteilung über den Postverkehr des Gemeinschuldners zu verlangen (vgl. Art. 14 und 18 der Verordnung [1] vom 1. September 1967[^47] zum Postverkehrsgesetz). Der Gemeinschuldner hat jedoch das Recht, der Öffnung der Sendungen beizuwohnen.
+###### Art. 38[^48]
 
 ### 6. Bestimmung des einzuschlagenden Verfahrens
 
-###### Art. 39[^48]
+###### Art. 39[^49]
 
 <sup>1</sup> Bei der Begutachtung der Frage, ob der Erlös der inventarisierten Aktiven voraussichtlich zur Deckung der Kosten des ordentlichen Verfahrens hinreichen werde (Art. 231 Abs. 1 Ziff. 1 SchKG), hat das Konkursamt zu berücksichtigen, dass, soweit Pfandrechte an den Vermögensstücken haften, nur ein allfälliger Überschuss des Erlöses über die pfandgesicherten Forderungen hinaus zur Deckung der allgemeinen Konkurskosten verwendet werden kann (Art. 262 SchKG).
 
 <sup>2</sup> Deckt der mutmassliche Überschuss in Verbindung mit dem Erlös aus den unverpfändeten Aktiven die voraussichtlichen Kosten nicht, so hat das Konkursamt beim Konkursgericht Durchführung des Konkurses im summarischen Verfahren oder Einstellung des Konkurses, sind die Verhältnisse einfach, Durchführung des Konkurses im summarischen Verfahren zu beantragen.
 
-## II. Schuldenruf[^49] (Art 231-234 SchKG)
+## II. Schuldenruf[^50] (Art 231-234 SchKG)
 
-### 1. Spezialanzeigen über die Konkurseröffnung<sup>[^50]</sup>
+### 1. Spezialanzeigen über die Konkurseröffnung<sup>[^51]</sup>
 
 ###### Art. 40
 
@@ -415,14 +415,14 @@ Solche Spezialanzeigen sind im ordentlichen Verfahren zu erlassen:
 - a. an die Gläubiger, deren Namen und Wohnort bekannt sind;
 - b. an das Gericht, vor welchem ein Zivilprozess im Sinn von Artikel 207 Absatz 1 SchKG, und an die Behörde, vor welcher ein Verwaltungsverfahren im Sinn von Artikel 207 Absatz 2 SchKG hängig ist;
 - c. an den Versicherer, wenn der Gemeinschuldner eine Schadens- oder eine Personenversicherung abgeschlossen hatte;
-- d. an die zuständige Vormundschaftsbehörde, wenn Kinder oder Mündel unter seiner Gewalt stehen;
-- e. an die Grundbuchämter der andern Konkurskreise, in denen der Gemeinschuldner laut dem Inventar Grundstücke besass.[^51]
+- d.[^52] an die zuständige Kindes- und Erwachsenenschutzbehörde, wenn der Gemeinschuldner Inhaber der elterlichen Sorge ist oder als Beistand, Vormund oder Vorsorgebeauftragter tätig ist und konkrete Anzeichen dafür bestehen, dass die Interessen der Kinder oder der betroffenen Personen durch die Konkurseröffnung gefährdet werden könnten;
+- e. an die Grundbuchämter der andern Konkurskreise, in denen der Gemeinschuldner laut dem Inventar Grundstücke besass.[^53]
 
 <sup>3</sup> Die Namen der Gläubiger, an welche Spezialanzeigen ergehen, sind im Konkursprotokoll oder in einer besondern, vom Konkursbeamten zu unterzeichnenden Liste zusammenzustellen.
 
 ### 2. Rückgabe der Beweismittel
 
-###### Art. 41[^52]
+###### Art. 41[^54]
 
 Beweismittel sollen, wenn der Gläubiger nicht spezielle Gründe geltend macht, bis zum Ablauf der Frist zur Anfechtung des Kollokationsplanes bei den Akten behalten und erst hernach zurückgegeben werden.
 
@@ -436,43 +436,50 @@ Beweismittel sollen, wenn der Gläubiger nicht spezielle Gründe geltend macht, 
 
 <sup>2</sup> Der vom Konkursamt gemäss den Artikeln 237 Absatz 1 und 253 Absatz 1 zu erstattende Bericht soll entweder schriftlich abgefasst, unterzeichnet und unter Vormerkung am Protokoll zu den Akten gelegt oder, falls er mündlich erstattet wird, in seinen wesentlichen Bestandteilen protokolliert werden.
 
-<sup>3</sup> Das Protokoll soll im übrigen sämtliche gestellten Anträge und gefassten Beschlüsse enthalten, ohne Wiedergabe der Diskussion, und ist vom Konkursbeamten und den Mitgliedern des Büros zu unterzeichnen.[^53]
+<sup>3</sup> Das Protokoll soll im übrigen sämtliche gestellten Anträge und gefassten Beschlüsse enthalten, ohne Wiedergabe der Diskussion, und ist vom Konkursbeamten und den Mitgliedern des Büros zu unterzeichnen.[^55]
 
-### 2. Aktenübergabe an ausseramtliche Konkursverwaltungen. Mitteilung<sup>[^54]</sup>
+### 2. Aktenübergabe an ausseramtliche Konkursverwaltungen. Mitteilung<sup>[^56]</sup>
 
 ###### Art. 43
 
 <sup>1</sup> Wird von der Gläubigerversammlung eine ausseramtliche Konkursverwaltung eingesetzt (Art. 237 Abs. 2 und 253 Abs. 2 SchKG), so hat das Konkursamt ihr die Akten und das Protokoll zu übergeben und die Aufsichtsbehörde unter Mitteilung der Namen, des Berufes und des Wohnortes der Mitglieder der Konkursverwaltung und eines Auszuges aus dem Protokoll der Gläubigerversammlung davon zu benachrichtigen.
 
-<sup>2</sup> Ist der Gemeinschuldner im Handelsregister eingetragen, so hat das Konkursamt die ausseramtliche Konkursverwaltung auch dem Handelsregisteramt mitzuteilen.[^55]
+<sup>2</sup> Ist der Gemeinschuldner im Handelsregister eingetragen, so hat das Konkursamt die ausseramtliche Konkursverwaltung auch dem Handelsregisteramt mitzuteilen.[^57]
 
 ### 3. Protokoll des Gläubigerausschusses
 
-###### Art. 44[^56]
+###### Art. 44[^58]
 
 Ist ein Gläubigerausschuss bestellt worden, so ist über die von ihm gefassten Beschlüsse ein Protokoll zu führen, das nach Erledigung des Konkurses mit dem Konkursprotokoll zu verbinden ist (Art. 10).
 
-### 4. Aussonderungsansprüche
+### 4. Aussonderungsansprüche und Ansprüche auf kryptobasierte Vermögenswerte
 
 #### a. Verfügung der Konkursverwaltung
 
-###### Art. 45
+###### Art. 45[^59]
 
-Die Verfügung über die Herausgabe von Sachen, welche sich in der Verfügungsgewalt der Masse befinden und von einem Dritten zu Eigentum angesprochen werden (Art. 242 SchKG und Art. 34 dieser V), ist nach Ablauf der Eingabefrist (Art. 232 Abs. 2 Ziff. 2 SchKG) zu erlassen, ohne Rücksicht darauf, ob der Ansprecher selbst den Anspruch angemeldet habe oder ob die Sache vom Gemeinschuldner oder von einer andern Person als Dritteigentum bezeichnet worden sei. Die Verfügung ist auch dann noch zu erlassen, wenn der Anspruch erst nach der Versteigerung des angesprochenen Gegenstandes, jedoch vor der Verteilung des Erlöses angemeldet wird.
+<sup>1</sup> Die Verfügung über die Herausgabe von Vermögenswerten, die sich in der Verfügungsmacht der Masse befinden und die von einem Dritten beansprucht werden (Art. 242 und 242*a* SchKG sowie Art. 34 dieser Verordnung), ist nach Ablauf der Eingabefrist (Art. 232 Abs. 2 Ziff. 2 SchKG) zu erlassen, ohne Rücksicht darauf, ob der Dritte selbst den Anspruch angemeldet hat oder ob der Vermögenswert vom Gemeinschuldner oder von einer anderen Person als einem Dritten zustehend bezeichnet worden ist.
 
-#### b. Klagefristansetzung an den Drittansprecher
+<sup>2</sup> Die Verfügung ist auch dann noch zu erlassen, wenn der Anspruch erst nach der Versteigerung des angesprochenen Vermögenswerts, jedoch vor der Verteilung des Erlöses angemeldet wird.
 
-###### Art. 46
+#### b. Klagefristansetzung an den Dritten
 
-In die Klagefristansetzung an den Ansprecher nach Artikel 242 Absatz 2 SchKG ist die genaue Bezeichnung des streitigen Gegenstandes sowie die Androhung aufzunehmen, dass der Anspruch als verwirkt gelte, wenn die Frist nicht eingehalten werde.
+###### Art. 46[^60]
+
+Wird dem Dritten eine Klagefrist nach den Artikeln 242 Absatz 2 und 242*a* Absatz 3 SchKG gesetzt, so sind darin die streitigen Vermögenswerte genau zu bezeichnen und die Androhung aufzunehmen, dass der Anspruch als verwirkt gilt, wenn die Frist nicht eingehalten wird.
 
 #### c. Wahrung der Gläubigerrechte
 
-###### Art. 47
+###### Art. 47[^61]
 
-<sup>1</sup> Will die Konkursverwaltung den Anspruch anerkennen, so soll die Anzeige davon an den Drittansprecher und die Herausgabe des angesprochenen Gegenstandes an ihn unterbleiben, bis feststeht, ob die zweite Gläubigerversammlung etwas anderes beschliesst oder ob nicht einzelne Gläubiger nach Artikel 260 SchKG Abtretung der Ansprüche der Masse auf den Gegenstand verlangen.
+<sup>1</sup>
 
-<sup>2</sup> Die Verwahrungskosten gehen zulasten der Konkursmasse, nach erfolgter Abtretung der Ansprüche gemäss Artikel 260 SchKG zulasten des Abtretungsgläubigers. Die Konkursverwaltung kann diesem unter Androhung sofortiger Herausgabe des Gegenstandes an den Drittansprecher eine Frist ansetzen, innert der er für die Kosten der weiteren Verwahrung unbedingte Gutsprache sowie Sicherheit zu leisten hat.[^57]
+Die Konkursverwaltung teilt dem Dritten ihre Anerkennung des Anspruchs erst mit und gibt ihm die beanspruchten Vermögenswerte erst heraus, wenn feststeht, dass:
+
+- a. die zweite Gläubigerversammlung nichts anderes beschliesst*;* und
+- b. nicht einzelne Gläubiger nach Artikel 260 SchKG Abtretung der Ansprüche der Masse auf den Vermögenswert verlangen.
+
+<sup>2</sup> Die Verwahrungskosten gehen zulasten der Konkursmasse oder, nach erfolgter Abtretung der Ansprüche gemäss Artikel 260 SchKG, zulasten des Abtretungsgläubigers. Die Konkursverwaltung kann diesem unter Androhung sofortiger Herausgabe des Vermögenswerts an den Dritten eine Frist ansetzen, innert der er für die Kosten der weiteren Verwahrung unbedingte Gutsprache und Sicherheit zu leisten hat.
 
 ##### aa. Im ordentlichen Verfahren
 
@@ -480,7 +487,7 @@ In die Klagefristansetzung an den Ansprecher nach Artikel 242 Absatz 2 SchKG ist
 
 <sup>1</sup> Zu diesem Zweck hat die Konkursverwaltung in der Einladung zur zweiten Gläubigerversammlung ausdrücklich zu bemerken, dass Abtretungsbegehren im Sinne von Artikel 260 SchKG bei Vermeidung des Ausschlusses in der Versammlung selbst oder spätestens binnen zehn Tagen nach ihrer Abhaltung zu stellen seien.
 
-<sup>2</sup> Lassen indessen die besondern Umstände des Falles eine Erledigung der Eigentumsansprache vor der zweiten Gläubigerversammlung als wünschenswert erscheinen, so kann zu diesem Zwecke entweder eine besondere Gläubigerversammlung einberufen oder den Gläubigern durch Zirkular eine angemessene Frist angesetzt werden, binnen der sie, bei Vermeidung des Ausschlusses, der Konkursverwaltung mitzuteilen haben, ob sie den Anspruch gemäss Artikel 260 Absatz 1 SchKG an Stelle der Masse bestreiten wollen.
+<sup>2</sup> Lassen indessen die besonderen Umstände des Falls eine Erledigung des Aussonderungs- oder Herausgabeanspruchs vor der zweiten Gläubigerversammlung als wünschenswert erscheinen, so kann zu diesem Zwecke entweder eine besondere Gläubigerversammlung einberufen oder den Gläubigern durch Zirkular eine angemessene Frist angesetzt werden, binnen der sie, bei Vermeidung des Ausschlusses, der Konkursverwaltung mitzuteilen haben, ob sie den Anspruch gemäss Artikel 260 Absatz 1 SchKG anstelle der Masse bestreiten wollen.[^62]
 
 ##### bb. Im summarischen Verfahren
 
@@ -492,36 +499,55 @@ Im summarischen Verfahren hat in wichtigeren Fällen eine Fristansetzung zu erfo
 
 ###### Art. 50
 
-Nachträglich eingegebene Ansprüche sind in wichtigeren Fällen den Gläubigern nach dem Ermessen der Konkursverwaltung durch öffentliche Bekanntmachung oder durch Zirkular mitzuteilen oder es ist, wenn nötig, eine besondere Gläubigerversammlung einzuberufen.
+<sup>1</sup> Nachträglich eingegebene Ansprüche sind in wichtigeren Fällen den Gläubigern nach dem Ermessen der Konkursverwaltung durch öffentliche Bekanntmachung oder durch Zirkular mitzuteilen oder es ist, wenn nötig, eine besondere Gläubigerversammlung einzuberufen.
+
+<sup>2</sup> Die eingebende Person hat sämtliche durch die nachträglich eingegebenen Ansprüche verursachten Kosten zu tragen; sie kann zu einem entsprechenden Vorschuss verpflichtet werden.[^63]
 
 ##### dd. Ausnahmen
 
-###### Art. 51
+###### Art. 51[^64]
 
-Die obigen Vorschriften (Art. 47-50) finden keine Anwendung, wenn das Eigentum des Drittansprechers von vornherein als bewiesen zu betrachten oder die sofortige Herausgabe des angesprochenen Gegenstandes im offenbaren Interesse der Masse liegt oder endlich vom Drittansprecher angemessene Kaution geleistet wird.
+Die Artikel 47–50 finden keine Anwendung, wenn:
+
+- a. der Anspruch des Dritten von vornherein als bewiesen zu betrachten ist;
+- b. die sofortige Herausgabe des angesprochenen Vermögenswerts im offenbaren Interesse der Masse liegt; oder
+- c. vom Dritten angemessene Kaution geleistet wird.
 
 #### d. Klagefristansetzung bei Massarechtsabtretungen
 
-###### Art. 52
+###### Art. 52[^65]
 
-Wird eine Abtretung der Rechtsansprüche der Masse verlangt, so setzt die Konkursverwaltung nach erfolgter Abtretung und Ausstellung einer Bescheinigung hierüber an die Abtretungsgläubiger dem Dritten die in Artikel 242 Absatz 2 SchKG vorgeschriebene Frist zur Klage an, unter Angabe der Gläubiger, gegen die er als Vertreter der Masse gerichtlich vorzugehen hat.
+Wird eine Abtretung der Rechtsansprüche der Masse verlangt, so setzt die Konkursverwaltung nach erfolgter Abtretung und Ausstellung einer Bescheinigung hierüber an die Abtretungsgläubiger dem Dritten die in den Artikeln 242 Absatz 2 und 242*a* Absatz 3 SchKG vorgeschriebene Frist zur Klage an, unter Angabe der Gläubiger, gegen die er als Vertreter der Masse gerichtlich vorzugehen hat.
 
-#### e. Konkurrenz von Pfand- mit Eigentumsansprachen
+#### e. Konkurrenz von Pfandansprüchen mit Ansprüchen nach den Artikeln 242 und 242a SchKG
 
-###### Art. 53
+###### Art. 53[^66]
 
-Werden Gegenstände vindiziert und daran zugleich von einem Konkursgläubiger Pfand- oder Retentionsrechte geltend gemacht, so ist folgendermassen zu verfahren:
+Wird die Herausgabe von Vermögenswerten nach den Artikeln 242 und 242*a* SchKG verlangt und werden zugleich von einem Konkursgläubiger Pfand- oder Retentionsrechte an diesen Vermögenswerten geltend gemacht, so ist je folgendermassen zu verfahren:
 
-- – Wird der Eigentumsanspruch im Konkurs anerkannt, so ist ein allfälliger Streit zwischen dem Vindikanten und dem Pfandansprecher nicht im Konkursverfahren auszutragen.
-- – Kommt es dagegen zu einem Prozess über die Eigentumsansprache, so ist über die Pfandansprache erst nach rechtskräftiger Abweisung des Drittansprechers durch einen Nachtrag zum Kollokationsplan zu verfügen.
+- a. Wird der Anspruch im Konkurs anerkannt, so ist ein allfälliger Streit zwischen dem Anmelder nach Artikel 242 oder 242*a* SchKG und dem Anmelder eines Pfandanspruchs nicht im Konkursverfahren auszutragen.
+- b. Kommt es dagegen zu einem Prozess über einen angemeldeten Anspruch nach Artikel 242 oder 242*a* SchKG, so ist über die Pfandansprüche erst nach rechtskräftiger Abweisung des Anspruchs des Anmelders durch einen Nachtrag zum Kollokationsplan zu verfügen.
 
-#### f. Konkurrenz von Pfand- oder Eigentums- mit Kompetenzansprachen
+#### f. Konkurrenz von Pfandansprüchen und Ansprüchen nach den Artikeln 242 und 242a SchKG mit Kompetenzansprüchen[^67]
 
 ###### Art. 54
 
 <sup>1</sup> Kompetenzstücke, an denen vertragliche Pfandrechte geltend gemacht werden, sind, sofern diese Rechte im Kollokationsverfahren anerkannt werden, in die Konkursmasse zu ziehen und zugunsten der Pfandansprecher zu verwerten. Ein allfälliger Überschuss ist dem Gemeinschuldner zuzuweisen.
 
-<sup>2</sup> Werden von Dritten zu Eigentum angesprochene Gegenstände von der Masse als Kompetenzstücke anerkannt, so unterbleibt das Verfahren nach Artikel 242 SchKG und ist der Dritte darauf zu verweisen, den Anspruch gegen den Gemeinschuldner ausserhalb des Konkursverfahrens geltend zu machen.
+<sup>2</sup> Werden von Dritten angesprochene Vermögenswerte von der Masse als Kompetenzstücke anerkannt, so unterbleibt das Verfahren nach den Artikeln 242 und 242*a* SchKG und ist der Anmelder darauf zu verweisen, den Anspruch gegen den Gemeinschuldner ausserhalb des Konkursverfahrens geltend zu machen.[^68]
+
+### 5. Zugang zu Daten und deren Herausgabe
+
+###### Art. 54a[^69]
+
+<sup>1</sup>
+
+Die Verfügung über den Zugang zu Daten, die sich in der Verfügungsmacht der Masse befinden, und über deren Herausgabe ist zu erlassen:
+
+- a. unverzüglich nach Eingang des Gesuchs;
+- b. sofern den beanspruchten Daten Vermögenswert zukommt: nach Ablauf der Eingabefrist (Art. 232 Abs. 2 Ziff. 2 SchKG).
+
+<sup>2</sup> Die Artikel 46–54 gelten sinngemäss.
 
 ## IV. Erwahrung der Konkursforderungen <br>Kollokation der Gläubiger (Art. 244-251 SchKG)
 
@@ -545,13 +571,13 @@ Der Kollokationsplan ist nach folgender Ordnung zu erstellen:
   Pfandgesicherte Forderungen (vgl. Art. 37 SchKG):
   - 1. grundpfandgesicherte;
   - 2. faustpfandgesicherte.
-- B. Ungesicherte Forderungen: Klassen I–III (Art. 219 SchKG).[^58]
+- B. Ungesicherte Forderungen: Klassen I–III (Art. 219 SchKG).[^70]
 
 <sup>2</sup> Liegen für einzelne Kategorien oder Klassen des Kollokationsplanes keine Anmeldungen vor, so ist dies jeweilen zu bemerken.
 
 #### b. Abänderungen
 
-###### Art. 57[^59]
+###### Art. 57[^71]
 
 Abänderungen des Kollokationsplanes innert der Beschwerdefrist, Erläuterungen oder Vervollständigungen dürfen nur durch unterschriftlich beglaubigte Randbemerkung erfolgen und sind jeweilen neu zu publizieren.
 
@@ -561,11 +587,11 @@ Abänderungen des Kollokationsplanes innert der Beschwerdefrist, Erläuterungen 
 
 <sup>1</sup> Jede Ansprache ist in derjenigen Klasse und in demjenigen Rang aufzunehmen, der ihr von der Konkursverwaltung oder vom Gläubigerausschuss zuerkannt wird.
 
-<sup>2</sup> Bei jeder Ansprache ist die Verfügung der Verwaltung über Anerkennung oder Abweisung, im letzteren Fall mit kurzer Angabe des Grundes, vorzumerken. Diese Verfügung hat sich auch auf die geltend gemachten oder im Grundbuch enthaltenen beschränkten dinglichen Rechte (Pfandrechte, Nutzniessung, Wohnrecht, Grunddienstbarkeiten) nach Bestand, Umfang und Rang zu erstrecken.[^60]
+<sup>2</sup> Bei jeder Ansprache ist die Verfügung der Verwaltung über Anerkennung oder Abweisung, im letzteren Fall mit kurzer Angabe des Grundes, vorzumerken. Diese Verfügung hat sich auch auf die geltend gemachten oder im Grundbuch enthaltenen beschränkten dinglichen Rechte (Pfandrechte, Nutzniessung, Wohnrecht, Grunddienstbarkeiten) nach Bestand, Umfang und Rang zu erstrecken.[^72]
 
 #### d. Form der Kollokationsverfügungen
 
-###### Art. 59[^61]
+###### Art. 59[^73]
 
 <sup>1</sup> Erscheint eine Forderung als nicht hinreichend belegt, so kann die Verwaltung sie abweisen oder dem Ansprecher zur Einreichung weiterer Beweismittel eine Frist ansetzen.
 
@@ -581,11 +607,11 @@ Abänderungen des Kollokationsplanes innert der Beschwerdefrist, Erläuterungen 
 
 <sup>2</sup> Bei jeder Ansprache ist der Forderungsgrund zu bezeichnen und auf die Nummer der Ansprache im Verzeichnis der Forderungseingaben zu verweisen.
 
-<sup>3</sup> Der Kollokationsplan hat für jede Pfandansprache genau anzugeben, auf welchen Massagegenstand sie sich bezieht; bei Grundstücken sind die mitverhafteten Früchte und Erträgnisse sowie die Zugehör, bei Forderungen allfällig mitverpfändete Zinsbetreffnisse unzweideutig zu bezeichnen, unter Verweisung auf die Einträge im Inventar. Ist ein Dritter persönlicher Schuldner, so ist dies ebenfalls zu bemerken.[^62]
+<sup>3</sup> Der Kollokationsplan hat für jede Pfandansprache genau anzugeben, auf welchen Massagegenstand sie sich bezieht; bei Grundstücken sind die mitverhafteten Früchte und Erträgnisse sowie die Zugehör, bei Forderungen allfällig mitverpfändete Zinsbetreffnisse unzweideutig zu bezeichnen, unter Verweisung auf die Einträge im Inventar. Ist ein Dritter persönlicher Schuldner, so ist dies ebenfalls zu bemerken.[^74]
 
 #### f. Drittpfandgesicherte Forderungen
 
-###### Art. 61[^63]
+###### Art. 61[^75]
 
 <sup>1</sup> Forderungen, für welche ganz oder zum Teil im Eigentum eines Dritten stehende Gegenstände als Pfand haften, sind ohne Rücksicht auf das Pfand, aber unter Erwähnung desselben, in ihrem vollen (anerkannten) Betrag unter die ungesicherten Forderungen aufzunehmen.
 
@@ -595,7 +621,7 @@ Abänderungen des Kollokationsplanes innert der Beschwerdefrist, Erläuterungen 
 
 ###### Art. 62
 
-Wenn die Pfandobjekte zwar dem Gemeinschuldner gehören, aber im Ausland liegen und nach dem massgebenden Rechte nicht zur inländischen Konkursmasse gezogen werden können, so wird die auf die Forderung entfallende Dividende so lange zurückbehalten, als das Pfand nicht im Ausland liquidiert worden ist, und nur soweit ausgerichtet, als der Pfandausfall reicht. Die auszurichtende Dividende berechnet sich nach dem Pfandausfall.[^64]
+Wenn die Pfandobjekte zwar dem Gemeinschuldner gehören, aber im Ausland liegen und nach dem massgebenden Rechte nicht zur inländischen Konkursmasse gezogen werden können, so wird die auf die Forderung entfallende Dividende so lange zurückbehalten, als das Pfand nicht im Ausland liquidiert worden ist, und nur soweit ausgerichtet, als der Pfandausfall reicht. Die auszurichtende Dividende berechnet sich nach dem Pfandausfall.[^76]
 
 #### h. Im Prozess liegende Forderungen
 
@@ -619,11 +645,11 @@ Wenn die Pfandobjekte zwar dem Gemeinschuldner gehören, aber im Ausland liegen 
 
 #### k. Nachträgliche <br>Abänderungen
 
-##### aa. Innerhalb der Anfechtungsfrist<sup>[^65]</sup>
+##### aa. Innerhalb der Anfechtungsfrist<sup>[^77]</sup>
 
-###### Art. 65[^66]
+###### Art. 65[^78]
 
-<sup>1</sup> Innerhalb der Anfechtungsfrist darf die Konkursverwaltung die im Kollokationsplan getroffene Entscheidung nur so lange abändern, als nicht eine Klage gegen die Masse oder einen andern Gläubiger angehoben ist.[^67]
+<sup>1</sup> Innerhalb der Anfechtungsfrist darf die Konkursverwaltung die im Kollokationsplan getroffene Entscheidung nur so lange abändern, als nicht eine Klage gegen die Masse oder einen andern Gläubiger angehoben ist.[^79]
 
 <sup>2</sup> Die Abänderung ist neu zu publizieren (Art. 67 Abs. 3).
 
@@ -649,7 +675,7 @@ Wenn die Pfandobjekte zwar dem Gemeinschuldner gehören, aber im Ausland liegen 
 
 #### m. Spezialanzeigen
 
-###### Art. 68[^68]
+###### Art. 68[^80]
 
 In den nach Artikel 249 Absatz 3 SchKG zu versendenden Spezialanzeigen ist der Grund der Abweisung zu bezeichnen und beizufügen, dass die zwanzigtägige Anfechtungsfrist (Art. 250 SchKG) vom Tage der öffentlichen Bekanntmachung der Auflegung des Kollokationsplanes an zu laufen beginne.
 
@@ -665,11 +691,11 @@ Wird eine Konkursforderung erst nach erfolgter Auflegung des Kollokationsplanes 
 
 Ein Kollokationsplan ist stets auch im summarischen Verfahren zu erstellen. Dabei sind die auf die Errichtung, Auflage, Publikation und Anfechtung des Kollokationsplanes bezüglichen Vorschriften des SchKG sowie der vorliegenden Verordnung in gleicher Weise zu beobachten.
 
-## V. Verwertung (Art. 252-260 SchKG[^69])
+## V. Verwertung (Art. 252-260 SchKG[^81])
 
 ### 1. Spezialanzeigen über Grundstückssteigerungen
 
-###### Art. 71[^70]
+###### Art. 71[^82]
 
 Spezialanzeigen nach Artikel 257 SchKG sind ausser an die Grundpfandgläubiger auch an diejenigen Gläubiger zu erlassen, denen die Pfandtitel über die auf dem Grundstück haftenden Pfandrechte verpfändet sind (vgl. Art. 40 Abs. 1 hiervor).
 
@@ -677,7 +703,7 @@ Spezialanzeigen nach Artikel 257 SchKG sind ausser an die Grundpfandgläubiger a
 
 #### a. Anlage im allgemeinen
 
-###### Art. 72[^71]
+###### Art. 72[^83]
 
 <sup>1</sup> Über jede Steigerung ist ein besonderes Protokoll zu führen, welches angeben soll: die leitenden Personen, den Tag und die Dauer sowie den Ort der Steigerung und den Betrag des Erlöses für jedes speziell versteigerte Objekt. Das Protokoll ist vom Steigerungsbeamten zu unterzeichnen. Bei der Verwertung von Wertschriften und Guthaben sind ausserdem die Namen der Ersteigerer zu verurkunden, bei der Verwertung von Fahrnis nur dann, wenn die Gegenstände insgesamt (en bloc) von einer und derselben Person erworben werden.
 
@@ -695,21 +721,21 @@ Das Protokoll über die Verwertung von Liegenschaften soll insbesondere noch ent
 
 <sup>1</sup> Werden die Pfandtitel über Grundpfandrechte, welche durch die Versteigerung ganz oder teilweise untergegangen sind, nicht beigebracht, so hat die Konkursverwaltung trotzdem die erforderlichen Löschungen oder Abänderungen im Grundbuch zu veranlassen.
 
-<sup>2</sup> Die stattgefundene Löschung oder Abänderung des Grundpfandrechts ist durch einmalige Publikation im Amtsblatt zu veröffentlichen und dem Gläubiger, sofern sein Name und sein Wohnort bekannt sind, durch eingeschriebenen Brief zur Kenntnis zu bringen, mit der Anzeige, dass die Veräusserung oder Verpfändung des gänzlich zu Verlust gekommenen Pfandtitels oder des teilweise zu Verlust gekommenen über den erlösten Betrag hinaus als Betrug strafbar wäre.[^72]
+<sup>2</sup> Die stattgefundene Löschung oder Abänderung des Grundpfandrechts ist durch einmalige Publikation im Amtsblatt zu veröffentlichen und dem Gläubiger, sofern sein Name und sein Wohnort bekannt sind, durch eingeschriebenen Brief zur Kenntnis zu bringen, mit der Anzeige, dass die Veräusserung oder Verpfändung des gänzlich zu Verlust gekommenen Pfandtitels oder des teilweise zu Verlust gekommenen über den erlösten Betrag hinaus als Betrug strafbar wäre.[^84]
 
-<sup>3</sup> Ist der Inhaber des Titels unbekannt, so hat das Betreibungsamt die Löschung oder Abänderung des Grundpfandrechts öffentlich bekanntzumachen, unter Hinweis auf die in Absatz 2 hiervor erwähnte Folge einer Veräusserung oder Verpfändung des Titels.[^73]
+<sup>3</sup> Ist der Inhaber des Titels unbekannt, so hat das Betreibungsamt die Löschung oder Abänderung des Grundpfandrechts öffentlich bekanntzumachen, unter Hinweis auf die in Absatz 2 hiervor erwähnte Folge einer Veräusserung oder Verpfändung des Titels.[^85]
 
 ### 4. Spezialfälle
 
 #### a. Entkräftung der Eigentümerpfandtitel und Löschung der leeren Pfandstellen
 
-###### Art. 75[^74]
+###### Art. 75[^86]
 
-Im Besitz des Gemeinschuldners befindliche Pfandtitel über auf seinem Grundstück grundpfandgesicherte Forderungen sowie leere Pfandstellen dürfen gemäss Artikel 815 des Zivilgesetzbuches[^75] bei der Aufstellung der Steigerungsbedingungen nicht berücksichtigt werden. Die Pfandtitel sind ohne weiteres zur Entkräftung zu bringen und die leeren Pfandstellen nach der Versteigerung im Grundbuch zu löschen.
+Im Besitz des Gemeinschuldners befindliche Pfandtitel über auf seinem Grundstück grundpfandgesicherte Forderungen sowie leere Pfandstellen dürfen gemäss Artikel 815 des Zivilgesetzbuches[^87] bei der Aufstellung der Steigerungsbedingungen nicht berücksichtigt werden. Die Pfandtitel sind ohne weiteres zur Entkräftung zu bringen und die leeren Pfandstellen nach der Versteigerung im Grundbuch zu löschen.
 
 #### b. Behandlung der vom Gemeinschuldner verpfändeten Eigentümerpfandtitel
 
-###### Art. 76[^76]
+###### Art. 76[^88]
 
 Die vom Gemeinschuldner verpfändeten Pfandtitel über auf seinem Grundstück grundpfandgesicherte Forderungen dürfen nicht separat versteigert werden, sondern es ist für die betreffenden Forderungen anlässlich der Versteigerung des Grundstücks in den Steigerungsbedingungen Barzahlung zu verlangen, und es sind die Titel nach der Versteigerung zur Entkräftung zu bringen.
 
@@ -719,15 +745,11 @@ Die vom Gemeinschuldner verpfändeten Pfandtitel über auf seinem Grundstück gr
 
 <sup>1</sup> Sind die zur Verwertung gelangenden Gegenstände gegen Schaden versichert (vgl. Art. 37 und 40 Abs. 2 hiervor), so ist bei der Verwertungshandlung auf die bestehende Versicherung aufmerksam zu machen. Wird die Gesamtheit der versicherten Gegenstände von einer und derselben Person erworben, so ist der Versicherer vom Übergang des Eigentums sofort in Kenntnis zu setzen.
 
-<sup>2</sup> Bezüglich der Verwertung (Versteigerung oder Verkauf aus freier Hand) eines Lebensversicherungsanspruchs sind die Vorschriften der Artikel 10 und 15-21 der Verordnung vom 10. Mai 1910[^77] betreffend die Pfändung, Arrestierung und Verwertung von Versicherungsansprüchen massgebend.
+<sup>2</sup> Bezüglich der Verwertung (Versteigerung oder Verkauf aus freier Hand) eines Lebensversicherungsanspruchs sind die Vorschriften der Artikel 10 und 15-21 der Verordnung vom 10. Mai 1910[^89] betreffend die Pfändung, Arrestierung und Verwertung von Versicherungsansprüchen massgebend.
 
-#### d. Verwertung von Vieh
+###### Art. 78[^90]
 
-###### Art. 78[^78]
-
-Handelt es sich um die Verwertung von Vieh, so sind die Vorschriften des Tierseuchengesetzes vom 1. Juli 1966[^79] (Art. 14) und der Tierseuchenverordnung vom 27. Juni 1995[^80] (Art. 11) betreffend die Übergabe von Verkehrsscheinen an den Käufer zu beachten.
-
-###### Art. 79[^81]
+###### Art. 79[^91]
 
 ### 5. Abtretung von Rechtsansprüchen der Masse
 
@@ -737,7 +759,7 @@ Handelt es sich um die Verwertung von Vieh, so sind die Vorschriften des Tierseu
 
 <sup>2</sup> Die aus der Flüssigmachung des Prozessergebnisses entstehenden Kosten dürfen nicht der allgemeinen Masse belastet werden.
 
-###### Art. 81[^82]
+###### Art. 81[^92]
 
 ## VI. Verteilung (Art. 261-267 SchKG)
 
@@ -763,13 +785,13 @@ Handelt es sich um die Verwertung von Vieh, so sind die Vorschriften des Tierseu
 
 ##### bb. Bestimmung der Spezialvergütung nach Art. 48 Gebührenverordnung
 
-###### Art. 84[^83]
+###### Art. 84[^93]
 
-Glaubt die Konkursverwaltung (und eventuell der Gläubigerausschuss), auf eine Spezialvergütung nach Artikel 48 der Gebührenverordnung vom 23. September 1996[^84] zum SchKG Anspruch erheben zu können, so hat sie vor der endgültigen Feststellung der Verteilungsliste der zuständigen Aufsichtsbehörde ausser sämtlichen Akten eine detaillierte Aufstellung ihrer Verrichtungen, für welche die Verordnung keine Gebühren vorsieht, zur Festsetzung der Entschädigung einzureichen.
+Glaubt die Konkursverwaltung (und eventuell der Gläubigerausschuss), auf eine Spezialvergütung nach Artikel 48 der Gebührenverordnung vom 23. September 1996[^94] zum SchKG Anspruch erheben zu können, so hat sie vor der endgültigen Feststellung der Verteilungsliste der zuständigen Aufsichtsbehörde ausser sämtlichen Akten eine detaillierte Aufstellung ihrer Verrichtungen, für welche die Verordnung keine Gebühren vorsieht, zur Festsetzung der Entschädigung einzureichen.
 
 #### b. Anlage im allgemeinen
 
-###### Art. 85[^85]
+###### Art. 85[^95]
 
 Bei der Aufstellung der Verteilungsliste ist wie folgt zu verfahren:
 
@@ -787,7 +809,7 @@ Sind von einzelnen Gläubigern Prozesse nach Artikel 260 SchKG mit Erfolg durchg
 
 ###### Art. 87
 
-<sup>1</sup> Die Anzeige an die einzelnen Gläubiger sowie an den Gemeinschuldner über die Auflegung der Verteilungsliste hat durch eingeschriebene Sendung zu erfolgen (Art. 34 SchKG).[^86]
+<sup>1</sup> Die Anzeige an die einzelnen Gläubiger sowie an den Gemeinschuldner über die Auflegung der Verteilungsliste hat durch eingeschriebene Sendung zu erfolgen (Art. 34 SchKG).[^96]
 
 <sup>2</sup> Diese Anzeige hat auch im Falle von Abänderungen der Verteilungsliste stattzufinden, es sei denn, dass die Änderung durch einen Entscheid der Aufsichtsbehörde erfolgt ist.
 
@@ -797,15 +819,11 @@ Sind von einzelnen Gläubigern Prozesse nach Artikel 260 SchKG mit Erfolg durchg
 
 Bevor die Konkursverwaltung zur Verteilung des Erlöses an die Gläubiger schreitet, hat sie sich darüber zu vergewissern, ob während der gesetzlichen Frist von zehn Tagen Beschwerden gegen die Verteilungsliste bei der Aufsichtsbehörde eingelangt sind, und bejahendenfalls ihre Erledigung abzuwarten.
 
-### 5. Ausstellung der Verlustscheine bei Heimstätten[^87]
+###### Art. 89[^97]
 
-###### Art. 89
+###### Art. 90[^98]
 
-Besitzt der Gemeinschuldner im Zeitpunkte der Ausstellung der Verlustscheine ein zur Heimstätte erklärtes Gut oder Haus (Art. 349ff. ZGB[^88] und Art. 31 hiervor), so ist davon in den Verlustscheinen Vormerk zu nehmen, mit Angabe des Schatzungswertes der Heimstätte und der auf ihr ruhenden Lasten. Ferner sind in den Verlustscheinen die Bestimmungen des Zivilgesetzbuches[^89] und die ergänzenden kantonalen Vorschriften über die Zwangsverwaltung der Heimstätten und die Befriedigung der Gläubiger aufzunehmen.
-
-###### Art. 90[^90]
-
-###### Art. 91[^91]
+###### Art. 91[^99]
 
 ## VII. Schluss des Konkursverfahrens (Art. 268-270 SchKG)
 
@@ -823,9 +841,9 @@ Besitzt der Gemeinschuldner im Zeitpunkte der Ausstellung der Verlustscheine ein
 
 Die Erstattung eines Schlussberichtes und die Bekanntmachung der Schlussverfügung haben auch im summarischen Verfahren stattzufinden. Dagegen ist eine Publikation der Schlussverfügung bei Einstellung des Konkursverfahrens im Sinne des Artikels 230 Absatz 2 SchKG nicht erforderlich.
 
-###### Art. 94[^92]
+###### Art. 94[^100]
 
-### 3. Einfluss von Prozessen nach Art. 260 SchKG[^93]
+### 3. Einfluss von Prozessen nach Art. 260 SchKG[^101]
 
 ###### Art. 95
 
@@ -835,21 +853,21 @@ Hat eine Abtretung von Rechtsansprüchen der Masse an einzelne Konkursgläubiger
 
 ### Besondere Vorschriften für das summarische Verfahren
 
-###### Art. 96[^94]
+###### Art. 96[^102]
 
-Für das summarische Verfahren gelten, ausser den in den Artikeln 32, 49, 70 und 93 enthaltenen Vorschriften, folgende Besonderheiten:
+Für das summarische Verfahren gelten, ausser den Artikeln 32, 49, 70 und 93, folgende Besonderheiten:[^103]
 
 - a. Schlägt der Gemeinschuldner einen Nachlassvertrag vor, so ist eine Gläubigerversammlung einzuberufen, wenn er die Kosten dafür vorschiesst.
 - b. Für Grundstückssteigerungen gelten die Bestimmungen der Artikel 134–137 und 143 SchKG; ein allfälliger Zahlungstermin darf jedoch nicht mehr als drei Monate betragen. Im Übrigen gelten für die Verwertung die Vorschriften der Artikel 71–78 und 80 dieser Verordnung.
-- c. Für die Verteilung ist unter Beachtung der Vorschriften der Artikel 262 und 264 Absatz 3 SchKG sowie der Artikel 83 und 85 hiervor eine Verteilungsliste zu erstellen. Abschlagsverteilungen sind nicht vorzunehmen, dagegen Verlustscheine nach Artikel 265 SchKG auszustellen. Auch ist Artikel 150 SchKG analog zur Anwendung zu bringen.
+- c.[^104] …
 
 # C. Geschäftsführung der ausseramtlichen <br>Konkursverwaltungen
 
-## …[^95]
+## …[^105]
 
 ### 1. Bezeichnung der anwendbaren<br>allgemeinen Bestimmungen
 
-###### Art. 97[^96]
+###### Art. 97[^106]
 
 Die in den Artikeln 1 Ziffern 2–4, 2, 3, 5, 8–10, 13, 15–34, 36, 38, 41, 44–69, 71–78, 80, 82–89, 92, 93 und 95 der vorliegenden Verordnung aufgestellten Vorschriften gelten auch für eine von den Gläubigern gewählte Konkursverwaltung (Art. 241 SchKG und Art. 43 hiervor).
 
@@ -857,11 +875,11 @@ Die in den Artikeln 1 Ziffern 2–4, 2, 3, 5, 8–10, 13, 15–34, 36, 38, 41, 4
 
 ###### Art. 98
 
-<sup>1</sup> Die Auflegung des Kollokationsplanes, der Steigerungsbedingungen und der Kostenrechnung und Verteilungsliste hat, auch wenn eine ausseramtliche Konkursverwaltung eingesetzt ist, beim zuständigen Konkursamt zu erfolgen. Die Kantone können vorschreiben, dass der Vollzug der öffentlichen Steigerungen durch das Konkurs- oder ein anderes öffentliches Amt oder unter dessen Mitwirkung zu geschehen habe.[^97]
+<sup>1</sup> Die Auflegung des Kollokationsplanes, der Steigerungsbedingungen und der Kostenrechnung und Verteilungsliste hat, auch wenn eine ausseramtliche Konkursverwaltung eingesetzt ist, beim zuständigen Konkursamt zu erfolgen. Die Kantone können vorschreiben, dass der Vollzug der öffentlichen Steigerungen durch das Konkurs- oder ein anderes öffentliches Amt oder unter dessen Mitwirkung zu geschehen habe.[^107]
 
 <sup>2</sup> Nach Schluss des Verfahrens hat die Konkursverwaltung das Protokoll und die Akten an das Konkursamt zur Aufbewahrung in dessen Archiv abzuliefern.
 
-<sup>3</sup> …[^98]
+<sup>3</sup> …[^108]
 
 # D. Schlussbestimmungen
 
@@ -871,7 +889,7 @@ Die in den Artikeln 1 Ziffern 2–4, 2, 3, 5, 8–10, 13, 15–34, 36, 38, 41, 4
 
 <sup>1</sup> Die vorliegende Verordnung tritt auf den 1. Januar 1912 in Kraft.
 
-<sup>2</sup> …[^99]
+<sup>2</sup> …[^109]
 
 ## 2. Übergangsbestimmung
 
@@ -879,7 +897,7 @@ Die in den Artikeln 1 Ziffern 2–4, 2, 3, 5, 8–10, 13, 15–34, 36, 38, 41, 4
 
 <sup>1</sup> Alle mit den obigen Bestimmungen im Widerspruch stehenden Verordnungsvorschriften und Anweisungen werden aufgehoben.
 
-<sup>2</sup> Insbesondere wird Artikel 12 der Verordnung vom 10. Mai 1910[^100] betreffend die Pfändung, Arrestierung und Verwertung von Versicherungsansprüchen durch Artikel 61 hiervor abgeändert.
+<sup>2</sup> Insbesondere wird Artikel 12 der Verordnung vom 10. Mai 1910[^110] betreffend die Pfändung, Arrestierung und Verwertung von Versicherungsansprüchen durch Artikel 61 hiervor abgeändert.
 
 [^1]: Abkürzung eingefügt durch Ziff. I der V des BGer vom 5. Juni 1996, in Kraft seit 1. Jan. 1997 (AS 1996 2884).
 [^2]: SR 281.1
@@ -910,74 +928,84 @@ Die in den Artikeln 1 Ziffern 2–4, 2, 3, 5, 8–10, 13, 15–34, 36, 38, 41, 4
 [^27]: Fassung gemäss Ziff. I der V des BGer vom 5. Juni 1996, in Kraft seit 1. Jan. 1997 (AS 1996 2884).
 [^28]: Eingefügt durch Ziff. I der V des BGer vom 18. Mai 1979, in Kraft seit 1. Juli 1979 (AS 1979 813).
 [^29]: Fassung gemäss Ziff. I der V des BGer vom 5. Juni 1996, in Kraft seit 1. Jan. 1997 (AS 1996 2884).
-[^30]: [AS 1976 1334. AS 2002 1399 Art. 11]. Siehe heute die Geschäftsbücherverordnung vom 24. April 2002 (SR 221.431).
-[^31]: Ursprünglich IV
-[^32]: Im französischen Text besteht dieser Artikel aus drei Absätzen. Dem Abs. 1 entspricht der erste Satzteil des ersten Satzes bis «aufzubewahren», Abs. 2 der zweite Satzteil des ersten Satzes und Abs. 3 der zweite Satz.
-[^33]: Eingefügt durch Ziff. I der V des BGer vom 5. Juni 1996, in Kraft seit 1. Jan. 1997 (AS 1996 2884).
-[^34]: Fassung gemäss Ziff. I der V des BGer vom 5. Juni 1996, in Kraft seit 1. Jan. 1997 (AS 1996 2884).
+[^30]: SR 221.431
+[^31]: Fassung gemäss Ziff. I 3 der V vom 18. Juni 2021 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 400).
+[^32]: Ursprünglich IV
+[^33]: Im französischen Text besteht dieser Artikel aus drei Absätzen. Dem Abs. 1 entspricht der erste Satzteil des ersten Satzes bis «aufzubewahren», Abs. 2 der zweite Satzteil des ersten Satzes und Abs. 3 der zweite Satz.
+[^34]: Eingefügt durch Ziff. I der V des BGer vom 5. Juni 1996, in Kraft seit 1. Jan. 1997 (AS 1996 2884).
 [^35]: Fassung gemäss Ziff. I der V des BGer vom 5. Juni 1996, in Kraft seit 1. Jan. 1997 (AS 1996 2884).
 [^36]: Fassung gemäss Ziff. I der V des BGer vom 5. Juni 1996, in Kraft seit 1. Jan. 1997 (AS 1996 2884).
 [^37]: Fassung gemäss Ziff. I der V des BGer vom 5. Juni 1996, in Kraft seit 1. Jan. 1997 (AS 1996 2884).
 [^38]: Fassung gemäss Ziff. I der V des BGer vom 5. Juni 1996, in Kraft seit 1. Jan. 1997 (AS 1996 2884).
 [^39]: Fassung gemäss Ziff. I der V des BGer vom 5. Juni 1996, in Kraft seit 1. Jan. 1997 (AS 1996 2884).
-[^40]: Im italienischen Text besteht dieser Artikel aus einem einzigen Absatz.
-[^41]: SR 210
-[^42]: Fassung gemäss Ziff. I der V des BGer vom 5. Juni 1996, in Kraft seit 1. Jan. 1997 (AS 1996 2884).
+[^40]: Fassung gemäss Ziff. I der V des BGer vom 5. Juni 1996, in Kraft seit 1. Jan. 1997 (AS 1996 2884).
+[^41]: Im italienischen Text besteht dieser Artikel aus einem einzigen Absatz.
+[^42]: Fassung gemäss Ziff. I 3 der V vom 18. Juni 2021 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 400).
 [^43]: Fassung gemäss Ziff. I der V des BGer vom 5. Juni 1996, in Kraft seit 1. Jan. 1997 (AS 1996 2884).
-[^44]: SR 221.229.1
+[^44]: Fassung gemäss Ziff. I 3 der V vom 18. Juni 2021 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 400).
 [^45]: Fassung gemäss Ziff. I der V des BGer vom 5. Juni 1996, in Kraft seit 1. Jan. 1997 (AS 1996 2884).
-[^46]: Fassung gemäss Ziff. I der V des BGer vom 5. Juni 1996, in Kraft seit 1. Jan. 1997 (AS 1996 2884).
-[^47]: [AS 1967 1405, 1969 385 1120, 1970 480 714, 1971 683 1712, 1972 2675, 1974 578 1977 2050, 1975 2033, 1976 962, 1977 2122, 1979 287 1180, 1980 2 777, 1981 1863, 1983 1656, 1986 39 991, 1987 440, 1988 370, 1989 565 764 1899, 1990 1448, 1992 94 1243, 1993 62 2473, 1994 1442 2788, 1995 5491, 1996 14 470, 1997 270 1435; AS 1986 1991 Art. 45 Ziff. 2. AS 1997 2461 Art. 13 Bst. a]. Siehe heute: die Postverordnung vom 29. Aug. 2012 (SR 783.01).
-[^48]: Fassung gemäss Ziff. I der V des BGer vom 5. Juni 1996, in Kraft seit 1. Jan. 1997 (AS 1996 2884).
-[^49]: Ursprünglich vor Art. 39
-[^50]: Fassung gemäss Ziff. I der V des BGer vom 5. Juni 1996, in Kraft seit 1. Jan. 1997 (AS 1996 2884).
+[^46]: SR 221.229.1
+[^47]: Fassung gemäss Ziff. I der V des BGer vom 5. Juni 1996, in Kraft seit 1. Jan. 1997 (AS 1996 2884).
+[^48]: Aufgehoben durch Ziff. I 3 der V vom 18. Juni 2021 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, mit Wirkung seit 1. Aug. 2021 (AS 2021 400).
+[^49]: Fassung gemäss Ziff. I der V des BGer vom 5. Juni 1996, in Kraft seit 1. Jan. 1997 (AS 1996 2884).
+[^50]: Ursprünglich vor Art. 39
 [^51]: Fassung gemäss Ziff. I der V des BGer vom 5. Juni 1996, in Kraft seit 1. Jan. 1997 (AS 1996 2884).
-[^52]: Fassung gemäss Ziff. I der V des BGer vom 5. Juni 1996, in Kraft seit 1. Jan. 1997 (AS 1996 2884).
+[^52]: Fassung gemäss Ziff. I 3 der V vom 18. Juni 2021 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 400).
 [^53]: Fassung gemäss Ziff. I der V des BGer vom 5. Juni 1996, in Kraft seit 1. Jan. 1997 (AS 1996 2884).
 [^54]: Fassung gemäss Ziff. I der V des BGer vom 5. Juni 1996, in Kraft seit 1. Jan. 1997 (AS 1996 2884).
-[^55]: Eingefügt durch Ziff. I der V des BGer vom 5. Juni 1996, in Kraft seit 1. Jan. 1997 (AS 1996 2884).
+[^55]: Fassung gemäss Ziff. I der V des BGer vom 5. Juni 1996, in Kraft seit 1. Jan. 1997 (AS 1996 2884).
 [^56]: Fassung gemäss Ziff. I der V des BGer vom 5. Juni 1996, in Kraft seit 1. Jan. 1997 (AS 1996 2884).
 [^57]: Eingefügt durch Ziff. I der V des BGer vom 5. Juni 1996, in Kraft seit 1. Jan. 1997 (AS 1996 2884).
 [^58]: Fassung gemäss Ziff. I der V des BGer vom 5. Juni 1996, in Kraft seit 1. Jan. 1997 (AS 1996 2884).
-[^59]: Fassung gemäss Ziff. I der V des BGer vom 5. Juni 1996, in Kraft seit 1. Jan. 1997 (AS 1996 2884).
-[^60]: Fassung gemäss Ziff. I der V des BGer vom 5. Juni 1996, in Kraft seit 1. Jan. 1997 (AS 1996 2884).
-[^61]: Fassung gemäss Ziff. I der V des BGer vom 5. Juni 1996, in Kraft seit 1. Jan. 1997 (AS 1996 2884).
-[^62]: Fassung gemäss Ziff. I der V des BGer vom 5. Juni 1996, in Kraft seit 1. Jan. 1997 (AS 1996 2884).
-[^63]: Fassung gemäss Ziff. I der V des BGer vom 5. Juni 1996, in Kraft seit 1. Jan. 1997 (AS 1996 2884).
-[^64]: Satz eingefügt durch Ziff. I der V vom 5. Juni 1996, in Kraft seit 1. Jan. 1997 (AS 1996 2884).
-[^65]: Fassung gemäss Ziff. I der V des BGer vom 5. Juni 1996, in Kraft seit 1. Jan. 1997 (AS 1996 2884).
-[^66]: Im italienischen Text besteht dieser Artikel aus einem einzigen Absatz.
-[^67]: Fassung gemäss Ziff. I der V des BGer vom 5. Juni 1996, in Kraft seit 1. Jan. 1997 (AS 1996 2884).
-[^68]: Fassung gemäss Ziff. I der V des BGer vom 5. Juni 1996, in Kraft seit 1. Jan. 1997 (AS 1996 2884).
-[^69]: Heute: Art. 252-260bis SchKG.
+[^59]: Fassung gemäss Ziff. I 3 der V vom 18. Juni 2021 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 400).
+[^60]: Fassung gemäss Ziff. I 3 der V vom 18. Juni 2021 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 400).
+[^61]: Fassung gemäss Ziff. I 3 der V vom 18. Juni 2021 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 400).
+[^62]: Fassung gemäss Ziff. I 3 der V vom 18. Juni 2021 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 400).
+[^63]: Eingefügt durch Ziff. I 3 der V vom 18. Juni 2021 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 400).
+[^64]: Fassung gemäss Ziff. I 3 der V vom 18. Juni 2021 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 400).
+[^65]: Fassung gemäss Ziff. I 3 der V vom 18. Juni 2021 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 400).
+[^66]: Fassung gemäss Ziff. I 3 der V vom 18. Juni 2021 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 400).
+[^67]: Fassung gemäss Ziff. I 3 der V vom 18. Juni 2021 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 400).
+[^68]: Fassung gemäss Ziff. I 3 der V vom 18. Juni 2021 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 400).
+[^69]: Eingefügt durch Ziff. I 3 der V vom 18. Juni 2021 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 400).
 [^70]: Fassung gemäss Ziff. I der V des BGer vom 5. Juni 1996, in Kraft seit 1. Jan. 1997 (AS 1996 2884).
-[^71]: Im italienischen Text besteht dieser Artikel aus einem einzigen Absatz.
+[^71]: Fassung gemäss Ziff. I der V des BGer vom 5. Juni 1996, in Kraft seit 1. Jan. 1997 (AS 1996 2884).
 [^72]: Fassung gemäss Ziff. I der V des BGer vom 5. Juni 1996, in Kraft seit 1. Jan. 1997 (AS 1996 2884).
-[^73]: Fassung gemäss den Art. 69 Abs. 3 und 136 Abs. 2 der V des BGer vom 23. April 1920 über die Zwangsverwertung von Grundstücken, in Kraft seit 1. Jan. 1921 (AS 36 425).
+[^73]: Fassung gemäss Ziff. I der V des BGer vom 5. Juni 1996, in Kraft seit 1. Jan. 1997 (AS 1996 2884).
 [^74]: Fassung gemäss Ziff. I der V des BGer vom 5. Juni 1996, in Kraft seit 1. Jan. 1997 (AS 1996 2884).
-[^75]: SR 210
-[^76]: Fassung gemäss Ziff. I der V des BGer vom 5. Juni 1996, in Kraft seit 1. Jan. 1997 (AS 1996 2884).
-[^77]: SR 281.51
-[^78]: Fassung gemäss Ziff. I der V des BGer vom 5. Juni 1996, in Kraft seit 1. Jan. 1997 (AS 1996 2884).
-[^79]: SR 916.40
-[^80]: SR 916.401
-[^81]: Aufgehoben durch Ziff. I der V des BGer vom 5. Juni 1996, mit Wirkung seit 1. Jan. 1997 (AS 1996 2884).
-[^82]: Aufgehoben durch Ziff. I der V des BGer vom 5. Juni 1996, mit Wirkung seit 1. Jan. 1997 (AS 1996 2884).
-[^83]: Fassung gemäss Ziff. I der V des BGer vom 5. Juni 1996, in Kraft seit 1. Jan. 1997 (AS 1996 2884).
-[^84]: SR 281.35
-[^85]: Fassung gemäss Ziff. I der V des BGer vom 5. Juni 1996, in Kraft seit 1. Jan. 1997 (AS 1996 2884).
+[^75]: Fassung gemäss Ziff. I der V des BGer vom 5. Juni 1996, in Kraft seit 1. Jan. 1997 (AS 1996 2884).
+[^76]: Satz eingefügt durch Ziff. I der V vom 5. Juni 1996, in Kraft seit 1. Jan. 1997 (AS 1996 2884).
+[^77]: Fassung gemäss Ziff. I der V des BGer vom 5. Juni 1996, in Kraft seit 1. Jan. 1997 (AS 1996 2884).
+[^78]: Im italienischen Text besteht dieser Artikel aus einem einzigen Absatz.
+[^79]: Fassung gemäss Ziff. I der V des BGer vom 5. Juni 1996, in Kraft seit 1. Jan. 1997 (AS 1996 2884).
+[^80]: Fassung gemäss Ziff. I der V des BGer vom 5. Juni 1996, in Kraft seit 1. Jan. 1997 (AS 1996 2884).
+[^81]: Heute: Art. 252-260bis SchKG.
+[^82]: Fassung gemäss Ziff. I der V des BGer vom 5. Juni 1996, in Kraft seit 1. Jan. 1997 (AS 1996 2884).
+[^83]: Im italienischen Text besteht dieser Artikel aus einem einzigen Absatz.
+[^84]: Fassung gemäss Ziff. I der V des BGer vom 5. Juni 1996, in Kraft seit 1. Jan. 1997 (AS 1996 2884).
+[^85]: Fassung gemäss den Art. 69 Abs. 3 und 136 Abs. 2 der V des BGer vom 23. April 1920 über die Zwangsverwertung von Grundstücken, in Kraft seit 1. Jan. 1921 (AS 36 425).
 [^86]: Fassung gemäss Ziff. I der V des BGer vom 5. Juni 1996, in Kraft seit 1. Jan. 1997 (AS 1996 2884).
-[^87]: Fassung gemäss Ziff. I der V des BGer vom 5. Juni 1996, in Kraft seit 1. Jan. 1997 (AS 1996 2884).
-[^88]: SR 210
-[^89]: SR 210
-[^90]: Aufgehoben durch Ziff. I der V des BGer vom 5. Juni 1996, mit Wirkung seit 1. Jan. 1997 (AS 1996 2884).
-[^91]: Aufgehoben durch V des BGer vom 23. April 1926, mit Wirkung seit 19. Dez. 1923 (AS 42 252).
+[^87]: SR 210
+[^88]: Fassung gemäss Ziff. I der V des BGer vom 5. Juni 1996, in Kraft seit 1. Jan. 1997 (AS 1996 2884).
+[^89]: SR 281.51
+[^90]: Aufgehoben durch Ziff. I 3 der V vom 18. Juni 2021 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, mit Wirkung seit 1. Aug. 2021 (AS 2021 400).
+[^91]: Aufgehoben durch Ziff. I der V des BGer vom 5. Juni 1996, mit Wirkung seit 1. Jan. 1997 (AS 1996 2884).
 [^92]: Aufgehoben durch Ziff. I der V des BGer vom 5. Juni 1996, mit Wirkung seit 1. Jan. 1997 (AS 1996 2884).
 [^93]: Fassung gemäss Ziff. I der V des BGer vom 5. Juni 1996, in Kraft seit 1. Jan. 1997 (AS 1996 2884).
-[^94]: Fassung gemäss Ziff. I der V des BGer vom 5. Juni 1996, in Kraft seit 1. Jan. 1997 (AS 1996 2884).
-[^95]: Dieser Titel («Obblighi dell’amministrazione speciale di un fallimento») besteht nur im italienischen Text.
+[^94]: SR 281.35
+[^95]: Fassung gemäss Ziff. I der V des BGer vom 5. Juni 1996, in Kraft seit 1. Jan. 1997 (AS 1996 2884).
 [^96]: Fassung gemäss Ziff. I der V des BGer vom 5. Juni 1996, in Kraft seit 1. Jan. 1997 (AS 1996 2884).
-[^97]: Im italienischen Text besteht dieser Absatz aus zwei Absätzen. Jeder Absatz entspricht einem Satz des deutschen Textes.
+[^97]: Aufgehoben durch Ziff. I 3 der V vom 18. Juni 2021 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, mit Wirkung seit 1. Aug. 2021 (AS 2021 400).
 [^98]: Aufgehoben durch Ziff. I der V des BGer vom 5. Juni 1996, mit Wirkung seit 1. Jan. 1997 (AS 1996 2884).
-[^99]: Gegenstandslose UeB.
-[^100]: SR 281.51
+[^99]: Aufgehoben durch V des BGer vom 23. April 1926, mit Wirkung seit 19. Dez. 1923 (AS 42 252).
+[^100]: Aufgehoben durch Ziff. I der V des BGer vom 5. Juni 1996, mit Wirkung seit 1. Jan. 1997 (AS 1996 2884).
+[^101]: Fassung gemäss Ziff. I der V des BGer vom 5. Juni 1996, in Kraft seit 1. Jan. 1997 (AS 1996 2884).
+[^102]: Fassung gemäss Ziff. I der V des BGer vom 5. Juni 1996, in Kraft seit 1. Jan. 1997 (AS 1996 2884).
+[^103]: Fassung gemäss Ziff. I 3 der V vom 18. Juni 2021 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 400).
+[^104]: Aufgehoben durch Ziff. I 3 der V vom 18. Juni 2021 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, mit Wirkung seit 1. Aug. 2021 (AS 2021 400).
+[^105]: Dieser Titel («Obblighi dell’amministrazione speciale di un fallimento») besteht nur im italienischen Text.
+[^106]: Fassung gemäss Ziff. I der V des BGer vom 5. Juni 1996, in Kraft seit 1. Jan. 1997 (AS 1996 2884).
+[^107]: Im italienischen Text besteht dieser Absatz aus zwei Absätzen. Jeder Absatz entspricht einem Satz des deutschen Textes.
+[^108]: Aufgehoben durch Ziff. I der V des BGer vom 5. Juni 1996, mit Wirkung seit 1. Jan. 1997 (AS 1996 2884).
+[^109]: Gegenstandslose UeB.
+[^110]: SR 281.51
