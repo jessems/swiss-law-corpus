@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/759"
 title: "Verordnung vom 6. November 2019 über die Finanzdienstleistungen (Finanzdienstleistungsverordnung, FIDLEV)"
 short: "FIDLEV"
 lang: "de"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/759/20200101/de/xml/fedlex-data-admin-ch-eli-cc-2019-759-20200101-de-xml-1.xml"
+version: "2021-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/759/20210801/de/xml/fedlex-data-admin-ch-eli-cc-2019-759-20210801-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Finanzdienstleistungen
 
 (Finanzdienstleistungsverordnung, FIDLEV)
 
-vom 6. November 2019 (Stand am 1. Januar 2020)
+vom 6. November 2019 (Stand am 1. August 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -593,28 +593,28 @@ Die Einwilligung zur Verwendung eines gültigen Prospekts nach Artikel 36 Absatz
 
 <sup>3</sup> Bei öffentlichen Umtauschangeboten gelten Angaben in einem nach Artikel 127 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015[^7] (FinfraG) erstellten Angebotsprospekt als gleichwertig. Die Prüfstelle kann vom Emittenten zur Sicherstellung der Gleichwertigkeit verlangen, dass er wesentliche Strukturveränderungen, soweit nach den Umständen möglich, in Pro-forma-Finanzinformationen abbildet.
 
-###### Art. 47 Ausnahme für an Schweizer Handelsplätzen zugelassene Effekten (Art. 37 Abs. 2 und 38 Abs. 2 FIDLEG)
+###### Art. 47[^8] Ausnahme für an Schweizer Handelsplätzen oder <br>DLT-Handelssystemen zugelassene Effekten (Art. 37 Abs. 2 und 38 Abs. 2 FIDLEG)
 
-Kein weiterer Prospekt muss veröffentlicht werden für die Zulassung zum Handel von Effekten, die bereits an einem anderen Schweizer Handelsplatz zum Handel zugelassen sind.
+Kein weiterer Prospekt muss veröffentlicht werden für die Zulassung zum Handel von Effekten, die bereits an einem anderen Schweizer Handelsplatz oder einem anderen Schweizer Handelssystem für Distributed Ledger Technology-Effekten (DLT-Handelssystem) zum Handel zugelassen sind.
 
-###### Art. 48 Anerkannter ausländischer Handelsplatz (Art. 38 Abs. 1 Bst. c und 47 Abs. 2 Bst. c FIDLEG)
+###### Art. 48 Anerkannter ausländischer Handelsplatz oder anerkanntes ausländisches DLT-Handelssystem[^9] (Art. 38 Abs. 1 Bst. c und 47 Abs. 2 Bst. c FIDLEG)
 
 <sup>1</sup>
 
-Als anerkannter ausländischer Handelsplatz gilt für die Zwecke dieser Verordnung und des 3. Titels FIDLEG jeder ausländische Handelsplatz, dessen Regulierung, Aufsicht und Transparenz als angemessen anerkannt wurde:
+Als anerkannter ausländischer Handelsplatz oder anerkanntes ausländisches DLT-Handelssystem gilt für die Zwecke dieser Verordnung und des 3. Titels FIDLEG jeder ausländische Handelsplatz oder jedes ausländische DLT-Handelssystem, dessen Regulierung, Aufsicht und Transparenz als angemessen anerkannt wurde:
 
-- a. für die Zwecke der Handelszulassung: durch den Schweizer Handelsplatz; <br> oder
-- b. für die Zwecke eines öffentlichen Angebots ohne Handelszulassung: durch einen Schweizer Handelsplatz oder eine Prüfstelle.
+- a. für die Zwecke der Handelszulassung: durch den Schweizer Handelsplatz oder das Schweizer DLT-Handelssystem; oder
+- b. für die Zwecke eines öffentlichen Angebots ohne Handelszulassung: durch einen Schweizer Handelsplatz, ein Schweizer DLT-Handelssystem oder eine Prüfstelle.
 
 <sup>2</sup> Die Anerkennung nach Absatz 1 kann auf bestimmte Handelssegmente beschränkt sein.
 
-<sup>3</sup> Schweizer Handelsplätze und Prüfstellen führen und veröffentlichen eine Liste mit den von ihnen anerkannten ausländischen Handelsplätzen oder den anerkannten Handelssegmenten solcher ausländischen Handelsplätze.
+<sup>3</sup> Schweizer Handelsplätze, Schweizer DLT-Handelssysteme und Prüfstellen führen und veröffentlichen eine Liste mit den von ihnen anerkannten ausländischen Handelsplätzen, DLT-Handelssystemen oder den anerkannten Handelssegmenten solcher ausländischen Handelsplätze oder DLT-Handelssysteme.
 
 ###### Art. 49 Sinngemässe Anwendung der Ausnahmen bei der Zulassung zum Handel (Art. 38 Abs. 2 FIDLEG)
 
 Die folgenden Ausnahmen von der Pflicht zur Veröffentlichung eines Prospekts gelten auch bei der Zulassung zum Handel:
 
-- a. Artikel 37 Absatz 1 Buchstaben a–g FIDLEG, sofern Effekten derselben Gattung bereits an einem Schweizer Handelsplatz oder einem anerkannten ausländischen Handelsplatz zum Handel zugelassen sind;
+- a. Artikel 37 Absatz 1 Buchstaben a–g FIDLEG, sofern Effekten derselben Gattung bereits an einem Schweizer Handelsplatz oder Schweizer DLT-Handelssystem oder einem anerkannten ausländischen Handelsplatz oder DLT-Handelssystem zum Handel zugelassen sind;
 - b. Artikel 37 Absatz 1 Buchstaben h und l FIDLEG.
 
 ### 2. Abschnitt: Anforderungen
@@ -633,12 +633,12 @@ Die folgenden Ausnahmen von der Pflicht zur Veröffentlichung eines Prospekts ge
 
 Emittenten oder Garantie- und Sicherheitengeber müssen einen Rechnungslegungsstandard anwenden, der anerkannt ist:
 
-- a. für die Zwecke der Handelszulassung: durch den entsprechenden Schweizer Handelsplatz; oder
-- b. für die Zwecke eines öffentlichen Angebots ohne Handelszulassung: durch einen Schweizer Handelsplatz oder die mit der Prüfung befasste Prüfstelle.
+- a. für die Zwecke der Handelszulassung: durch den entsprechenden Schweizer Handelsplatz oder das entsprechende Schweizer DLT-Handelssystem; oder
+- b. für die Zwecke eines öffentlichen Angebots ohne Handelszulassung: durch einen Schweizer Handelsplatz, ein Schweizer DLT-Handelssystem oder die mit der Prüfung befasste Prüfstelle.
 
-<sup>2</sup> Schweizer Handelsplätze und Prüfstellen führen und veröffentlichen eine Liste mit den von ihnen generell anerkannten Rechnungslegungsstandards.
+<sup>2</sup> Schweizer Handelsplätze, DLT-Handelssysteme und Prüfstellen führen und veröffentlichen eine Liste mit den von ihnen generell anerkannten Rechnungslegungsstandards.
 
-<sup>3</sup> Handelsplätze und Prüfstellen können im Einzelfall weitere Rechnungslegungsstandards anerkennen. Die Anerkennung kann davon abhängig gemacht werden, dass die wesentlichen Unterschiede zwischen dem im Einzelfall anerkannten Rechnungslegungsstandard und einem nach Absatz 1 generell anerkannten Rechnungslegungsstandard im Prospekt erläutert werden.
+<sup>3</sup> Handelsplätze, DLT-Handelssysteme und Prüfstellen können im Einzelfall weitere Rechnungslegungsstandards anerkennen. Die Anerkennung kann davon abhängig gemacht werden, dass die wesentlichen Unterschiede zwischen dem im Einzelfall anerkannten Rechnungslegungsstandard und einem nach Absatz 1 generell anerkannten Rechnungslegungsstandard im Prospekt erläutert werden.
 
 ###### Art. 52 Weitere Ausnahmen vom Prospektinhalt (Art. 41 Abs. 2 FIDLEG)
 
@@ -749,7 +749,7 @@ Emittenten im Sinne von Artikel 47 Absatz 2 Buchstabe c FIDLEG sind Emittenten, 
 
 ###### Art. 60 Nach Veröffentlichung zu prüfende Prospekte (Art. 51 Abs. 2 FIDLEG)
 
-<sup>1</sup> Die Effekten, deren Prospekt nach Artikel 51 Absatz 2 FIDLEG erst nach der Veröffentlichung geprüft werden muss, sind in Anhang 7 bezeichnet. Bei Effekten, die eine Umwandlung in andere Effekten oder einen Erwerb von anderen Effekten vorsehen, wird vorausgesetzt, dass diese anderen Effekten bereits an einem Schweizer Handelsplatz oder einem anerkannten ausländischen Handelsplatz zum Handel zugelassen sind.
+<sup>1</sup> Die Effekten, deren Prospekt nach Artikel 51 Absatz 2 FIDLEG erst nach der Veröffentlichung geprüft werden muss, sind in Anhang 7 bezeichnet. Bei Effekten, die eine Umwandlung in andere Effekten oder einen Erwerb von anderen Effekten vorsehen, wird vorausgesetzt, dass diese anderen Effekten bereits an einem Schweizer Handelsplatz, Schweizer DLT-Handelssystem oder einem anerkannten ausländischen Handelsplatz oder anerkannten ausländischen DLT-Handelssystem zum Handel zugelassen sind.
 
 <sup>2</sup> Der Hinweis nach Artikel 40 Absatz 5 FIDLEG ist auf dem Deckblatt des Prospekts anzubringen.
 
@@ -775,7 +775,7 @@ Emittenten im Sinne von Artikel 47 Absatz 2 Buchstabe c FIDLEG sind Emittenten, 
 
 <sup>2</sup> Als wichtigste Informationen gelten diejenigen Angaben nach den Anhängen 1–5, die für Anlegerinnen und Anleger für den Anlageentscheid von Bedeutung sind. Sie liegen dann vor, wenn sie öffentlich verfügbar sind oder verfügbar gemacht werden können.
 
-<sup>3</sup> Bei Emittenten und Garantie- oder Sicherheitengebern, deren Beteiligungspapiere oder Forderungspapiere an einem Schweizer Handelsplatz oder einem anerkannten ausländischen Handelsplatz zum Handel zugelassen sind, wird das Vorliegen der wichtigsten Informationen in Bezug auf den Emittenten vermutet. Schweizer Handelsplätze können für einzelne ihrer Handelssegmente mit geringerer Transparenz bestimmen, dass diese Vermutung nicht gilt.
+<sup>3</sup> Bei Emittenten und Garantie- oder Sicherheitengebern, deren Beteiligungspapiere oder Forderungspapiere an einem Schweizer Handelsplatz, Schweizer DLT-Handelssystem oder einem anerkannten ausländischen Handelsplatz oder anerkannten ausländischen DLT-Handelssystem zum Handel zugelassen sind, wird das Vorliegen der wichtigsten Informationen in Bezug auf den Emittenten vermutet. Schweizer Handelsplätze oder DLT-Handelssysteme können für einzelne ihrer Handelssegmente mit geringerer Transparenz bestimmen, dass diese Vermutung nicht gilt.
 
 <sup>4</sup> Die Bestätigung nach diesem Artikel ist der Prüfstelle zusammen mit dem zu prüfenden Prospekt einzureichen.
 
@@ -789,7 +789,7 @@ Emittenten im Sinne von Artikel 47 Absatz 2 Buchstabe c FIDLEG sind Emittenten, 
 
 <sup>3</sup> Massgeblich für den Zeitpunkt des endgültigen Abschlusses eines Angebots nach Artikel 56 Absatz 1 FIDLEG ist der Plan des Anbieters und der am Angebot unmittelbar beteiligten Banken und Wertpapierhäuser.
 
-<sup>4</sup> Mitteilungen von Tatsachen, welche nach den Regeln des betreffenden Schweizer oder ausländischen Handelsplatzes bekannt gegeben werden und möglicherweise kursrelevant sind, können nach Artikel 64 Buchstabe b als Nachtrag gemeldet werden. Ein solcher Nachtrag ist gleichzeitig mit der Meldung an die Prüfstelle zu veröffentlichen.
+<sup>4</sup> Mitteilungen von Tatsachen, welche nach den Regeln des betreffenden Schweizer oder ausländischen Handelsplatzes oder DLT-Handelssystems bekannt gegeben werden und möglicherweise kursrelevant sind, können nach Artikel 64 Buchstabe b als Nachtrag gemeldet werden. Ein solcher Nachtrag ist gleichzeitig mit der Meldung an die Prüfstelle zu veröffentlichen.
 
 <sup>5</sup> Anstelle der Verlängerung der Angebotsfrist kann der Anbieter den Anlegerinnen und Anlegern in den Angebotsbedingungen auch die Möglichkeit einräumen, Zeichnungen und Erwerbszusagen innert zwei Tagen nach dem endgültigen Schluss des öffentlichen Angebots zurückzuziehen.
 
@@ -831,7 +831,7 @@ Die Frist beginnt mit Eingang des Gesuchs um Prüfung des vollständigen Prospek
 Ein Emittent gilt bei der Prüfung seines Prospekts (Art. 51 Abs. 1 FIDLEG) nicht als neuer Emittent, wenn er:
 
 - a. innerhalb der letzten drei Jahre für von ihm ausgegebene oder von ihm sichergestellte Effekten bei der um Genehmigung ersuchten Prüfstelle einen Prospekt zur Prüfung eingereicht hat; oder
-- b. zum Zeitpunkt der Gesuchstellung von ihm ausgegebene oder von ihm sichergestellte Effekten an einem Schweizer Handelsplatz zum Handel zugelassen sind.
+- b. zum Zeitpunkt der Gesuchstellung von ihm ausgegebene oder von ihm sichergestellte Effekten an einem Schweizer Handelsplatz oder Schweizer DLT-Handelssystem zum Handel zugelassen sind.
 
 <sup>2</sup> Werden Verpflichtungen aus Effekten von einem Dritten besichert, so können die Voraussetzungen nach Absatz 1 auch durch diesen Dritten erfüllt werden.
 
@@ -847,7 +847,7 @@ Ein Emittent gilt bei der Prüfung seines Prospekts (Art. 51 Abs. 1 FIDLEG) nich
 
 <sup>4</sup>
 
-Gilt ein ausländischer Prospekt im Sinne von Absatz 3 als genehmigt, so muss er spätestens mit Beginn des öffentlichen Angebots in der Schweiz oder spätestens mit der Zulassung der betreffenden Effekte zum Handel an einem Schweizer Handelsplatz:
+Gilt ein ausländischer Prospekt im Sinne von Absatz 3 als genehmigt, so muss er spätestens mit Beginn des öffentlichen Angebots in der Schweiz oder spätestens mit der Zulassung der betreffenden Effekte zum Handel an einem Schweizer Handelsplatz oder einem Schweizer DLT-Handelssystem:
 
 - a. bei einer Prüfstelle zur Aufnahme auf die Liste nach Artikel 64 Absatz 5 FIDLEG angemeldet werden;
 - b. bei einer Prüfstelle hinterlegt werden;
@@ -946,7 +946,7 @@ Die Übertragung ist schriftlich oder in einer anderen Form, die den Nachweis du
 
 ###### Art. 76 Kosten für die Zulassung (Art. 52 FIDLEG)
 
-Die Prüfstelle trägt, nach Massgabe der FINMA-Gebühren- und Abgabenverordnung vom 15. Oktober 2008[^8], die Kosten für:
+Die Prüfstelle trägt, nach Massgabe der FINMA-Gebühren- und Abgabenverordnung vom 15. Oktober 2008[^10], die Kosten für:
 
 - a. das Zulassungsverfahren;
 - b. das Verfahren zur Ergreifung der notwendigen Massnahmen zur Behebung der Mängel;
@@ -962,7 +962,7 @@ Die Prüfstelle bewahrt die der Prüfung zugrunde liegenden Dokumente und Unterl
 
 <sup>1</sup> Gebührenpflichtig ist, wer eine Verfügung der Prüfstelle veranlasst oder eine Dienstleistung der Prüfstelle beansprucht.
 
-<sup>2</sup> Soweit diese Verordnung keine besonderen Regelungen enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^9].
+<sup>2</sup> Soweit diese Verordnung keine besonderen Regelungen enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^11].
 
 ###### Art. 79 Gebührenansätze (Art. 57 Abs. 2 FIDLEG)
 
@@ -1027,7 +1027,7 @@ Effekten in Form von Aktien gleichzustellen sind neben denjenigen nach Artikel 5
 - c. Mitarbeiteroptionen auf Beteiligungspapiere des Arbeitgebers oder eines mit ihm verbundenen Unternehmens;
 - d. Dividendenausschüttungen in Form von Ansprüchen auf Aktien.
 
-<sup>2</sup> Als Forderungspapiere mit derivativem Charakter gelten Derivate und Forderungspapiere, deren Auszahlungsprofil wie dasjenige eines Derivats nach Artikel 2 Buchstabe c FinfraG[^10] strukturiert ist.
+<sup>2</sup> Als Forderungspapiere mit derivativem Charakter gelten Derivate und Forderungspapiere, deren Auszahlungsprofil wie dasjenige eines Derivats nach Artikel 2 Buchstabe c FinfraG[^12] strukturiert ist.
 
 <sup>3</sup>
 
@@ -1102,7 +1102,7 @@ Die Liste der Prospekte und der Nachträge dazu nach Artikel 64 Absatz 5 FIDLEG 
 
 ###### Art. 94 Änderungen mit Effekten verbundener Rechte (Art. 67 FIDLEG)
 
-<sup>1</sup> Sehen die Bedingungen bei der Emission von Effekten, die in der Schweiz auf der Basis eines Prospekts öffentlich angeboten werden und für die keine Zulassung zum Handel an einem Schweizer oder einem anerkannten ausländischen Handelsplatz besteht, keine Regelung zur Form der Bekanntgabe von Änderungen mit den Effekten verbundener Rechte vor, so sind solche Änderungen in der Form zu veröffentlichen, in der auch der Prospekt veröffentlicht wurde.
+<sup>1</sup> Sehen die Bedingungen bei der Emission von Effekten, die in der Schweiz auf der Basis eines Prospekts öffentlich angeboten werden und für die keine Zulassung zum Handel an einem Schweizer oder einem anerkannten ausländischen Handelsplatz bzw. einem Schweizer DLT-Handelssystem oder einem anerkannten ausländischen anerkannten ausländischen DLT-Handelssystem besteht, keine Regelung zur Form der Bekanntgabe von Änderungen mit den Effekten verbundener Rechte vor, so sind solche Änderungen in der Form zu veröffentlichen, in der auch der Prospekt veröffentlicht wurde.
 
 <sup>2</sup> Die Fristen für die Bekanntgabe nach Absatz 1 richten sich nach den Bedingungen der betreffenden Effekten.
 
@@ -1117,7 +1117,7 @@ Die Liste der Prospekte und der Nachträge dazu nach Artikel 64 Absatz 5 FIDLEG 
 Für sich allein nicht als Werbung gelten:
 
 - a. die namentliche Nennung von Finanzinstrumenten ohne oder in Verbindung mit der Publikation von Preisen, Kursen oder Nettoinventarwerten, Kurslisten oder -entwicklungen, Steuerzahlen;
-- b. Meldungen zu Emittenten oder Transaktionen, insbesondere wenn diese gesetzlich, aufsichtsrechtlich oder aufgrund der Regularien von Handelsplätzen vorgeschrieben sind;
+- b. Meldungen zu Emittenten oder Transaktionen, insbesondere wenn diese gesetzlich, aufsichtsrechtlich oder aufgrund der Regularien von Handelsplätzen oder DLT-Handelssystemen vorgeschrieben sind;
 - c. die Bereitstellung oder Weiterleitung von Mitteilungen eines Emittenten an bestehende Kundinnen und Kunden durch Finanzdienstleister;
 - d. Berichte in der Fachpresse.
 
@@ -1198,7 +1198,7 @@ Die Änderung anderer Erlasse wird in Anhang 11 geregelt.
 
 <sup>1</sup> Finanzdienstleister haben die Pflicht im Zusammenhang mit der Kundensegmentierung innert zwei Jahren nach Inkrafttreten dieser Verordnung zu erfüllen.
 
-<sup>2</sup> Vermögensverwalter, die einer Selbstregulierungsorganisation nach Artikel 24 des Geldwäschereigesetzes vom 10. Oktober 1997[^11] angehören und im Handelsregister eingetragen sind, können als professionelle Kunden nach Artikel 4 Absatz 3 Buchstabe a FIDLEG klassifiziert werden, auch wenn sie noch nicht über eine Bewilligung der FINMA nach Artikel 5 Absatz 1 des Finanzinstitutsgesetzes vom 15. Juni 2018[^12] verfügen.
+<sup>2</sup> Vermögensverwalter, die einer Selbstregulierungsorganisation nach Artikel 24 des Geldwäschereigesetzes vom 10. Oktober 1997[^13] angehören und im Handelsregister eingetragen sind, können als professionelle Kunden nach Artikel 4 Absatz 3 Buchstabe a FIDLEG klassifiziert werden, auch wenn sie noch nicht über eine Bewilligung der FINMA nach Artikel 5 Absatz 1 des Finanzinstitutsgesetzes vom 15. Juni 2018[^14] verfügen.
 
 ###### Art. 104 Erforderliche Kenntnisse (Art. 6 FIDLEG)
 
@@ -1214,18 +1214,18 @@ Kundenberaterinnen und ‑berater haben die Anforderungen an die erforderlichen 
 
 Bis zum Zeitpunkt nach Absatz 2 gelten für die entsprechenden Finanzdienstleister die Verhaltensregeln nach:
 
-- a. Artikel 11 des Börsengesetzes vom 24. März 1995[^13];
-- b. Artikel 20 des Kollektivanlagengesetzes vom 23. Juni 2006[^14] (KAG); in der Fassung vom 1. März 2013[^15];
+- a. Artikel 11 des Börsengesetzes vom 24. März 1995[^15];
+- b. Artikel 20 des Kollektivanlagengesetzes vom 23. Juni 2006[^16] (KAG); in der Fassung vom 1. März 2013[^17];
 - c. den Artikeln 21–23 KAG
-- d. Artikel 24 KAG in der Fassung vom 1. Januar 2014[^16];
-- e. Artikel 120 Absatz 4 KAG in der Fassung vom 1. März 2013[^17];
-- f. der von der FINMA nach Artikel 7 Absätze 1 und 3 FINMAG[^18] für Finanzdienstleistungen und Angebote kollektiver Kapitalanlagen als Mindeststandard anerkannten Selbstregulierung..
+- d. Artikel 24 KAG in der Fassung vom 1. Januar 2014[^18];
+- e. Artikel 120 Absatz 4 KAG in der Fassung vom 1. März 2013[^19];
+- f. der von der FINMA nach Artikel 7 Absätze 1 und 3 FINMAG[^20] für Finanzdienstleistungen und Angebote kollektiver Kapitalanlagen als Mindeststandard anerkannten Selbstregulierung..
 
-<sup>4</sup> Für Finanzdienstleistungen und Angebote, die nach Artikel 3 Absätze 1 und 2 Buchstaben a–c KAG in der Fassung vom 1. März 2013[^19] nicht als Vertrieb galten, entstehen mit der Weitergeltung von Artikel 24 Absatz 2 und Artikel 120 Absatz 4 KAG nach Absatz 3 dieses Artikels keine zusätzlichen Pflichten.
+<sup>4</sup> Für Finanzdienstleistungen und Angebote, die nach Artikel 3 Absätze 1 und 2 Buchstaben a–c KAG in der Fassung vom 1. März 2013[^21] nicht als Vertrieb galten, entstehen mit der Weitergeltung von Artikel 24 Absatz 2 und Artikel 120 Absatz 4 KAG nach Absatz 3 dieses Artikels keine zusätzlichen Pflichten.
 
 <sup>5</sup> Durch das Inkrafttreten dieses Artikels fallen bestehende Vertriebsverträge nach KAG nicht dahin.
 
-<sup>6</sup> Ungedeckte Geschäfte mit Finanzinstrumenten von Kundinnen und Kunden mit einem schriftlichen Vermögensverwaltungsvertrag sowie von vermögenden Privatpersonen, die nach Artikel 10 Absatz 3<sup>bis</sup> KAG in der Fassung vom 1. Juni 2013[^20] schriftlich erklärt haben, als qualifizierte Anleger gelten zu wollen, sind zwei Jahre nach Inkrafttreten dieser Verordnung nicht mehr zulässig.
+<sup>6</sup> Ungedeckte Geschäfte mit Finanzinstrumenten von Kundinnen und Kunden mit einem schriftlichen Vermögensverwaltungsvertrag sowie von vermögenden Privatpersonen, die nach Artikel 10 Absatz 3<sup>bis</sup> KAG in der Fassung vom 1. Juni 2013[^22] schriftlich erklärt haben, als qualifizierte Anleger gelten zu wollen, sind zwei Jahre nach Inkrafttreten dieser Verordnung nicht mehr zulässig.
 
 ###### Art. 106 Organisation (Art. 21–27 FIDLEG)
 
@@ -1237,14 +1237,14 @@ Bis zum Zeitpunkt nach Absatz 2 gelten für die entsprechenden Finanzdienstleist
 
 Bis zum Zeitpunkt nach Absatz 2 gelten für die entsprechenden Finanzdienstleister die Organisationsvorschriften nach:
 
-- a. Artikel 11 des Börsengesetzes vom 24. März 1995[^21];
-- b. Artikel 20 KAG[^22] in der Fassung vom 1. März 2013[^23];
+- a. Artikel 11 des Börsengesetzes vom 24. März 1995[^23];
+- b. Artikel 20 KAG[^24] in der Fassung vom 1. März 2013[^25];
 - c. den Artikeln 21–23 KAG;
-- d. Artikel 24 KAG in der Fassung vom 1. Januar 2014[^24];
-- e. Artikel 120 Absatz 4 KAG in der Fassung vom 1. März 2013[^25];
-- f. der von der FINMA nach Artikel 7 Absätze 1 und 3 FINMAG[^26] für Finanzdienstleistungen und Angebote kollektiver Kapitalanlagen als Mindeststandard anerkannten Selbstregulierung.
+- d. Artikel 24 KAG in der Fassung vom 1. Januar 2014[^26];
+- e. Artikel 120 Absatz 4 KAG in der Fassung vom 1. März 2013[^27];
+- f. der von der FINMA nach Artikel 7 Absätze 1 und 3 FINMAG[^28] für Finanzdienstleistungen und Angebote kollektiver Kapitalanlagen als Mindeststandard anerkannten Selbstregulierung.
 
-<sup>4</sup> Für Finanzdienstleistungen und Angebote, die nach Artikel 3 Absätze 1 und 2 Buchstaben a–c KAG in der Fassung vom 1. März 2013[^27] nicht als Vertrieb galten, entstehen mit der Weitergeltung von Artikel 24 Absatz 2 und Artikel 120 Absatz 4 KAG nach Absatz 3 dieses Artikels keine zusätzlichen Pflichten.
+<sup>4</sup> Für Finanzdienstleistungen und Angebote, die nach Artikel 3 Absätze 1 und 2 Buchstaben a–c KAG in der Fassung vom 1. März 2013[^29] nicht als Vertrieb galten, entstehen mit der Weitergeltung von Artikel 24 Absatz 2 und Artikel 120 Absatz 4 KAG nach Absatz 3 dieses Artikels keine zusätzlichen Pflichten.
 
 <sup>5</sup> Durch das Inkrafttreten dieses Artikels fallen bestehende Vertriebsverträge nach KAG nicht dahin.
 
@@ -1258,25 +1258,25 @@ Besteht bei Inkrafttreten des FIDLEG keine entsprechende Ombudsstelle, so läuft
 
 ###### Art. 109 Prospekt für Effekten (Art. 95 FIDLEG)
 
-<sup>1</sup> Für Effekten, für die ein öffentliches Angebot unterbreitet oder um Zulassung zum Handel auf einem Handelsplatz ersucht wird, gilt die Pflicht zur Veröffentlichung eines genehmigten Prospekts nach Ablauf von sechs Monaten seit der Zulassung einer Prüfstelle durch die FINMA, frühestens aber ab dem 1. Oktober 2020.
+<sup>1</sup> Für Effekten, für die ein öffentliches Angebot unterbreitet oder um Zulassung zum Handel auf einem Handelsplatz oder DLT-Handelssystem ersucht wird, gilt die Pflicht zur Veröffentlichung eines genehmigten Prospekts nach Ablauf von sechs Monaten seit der Zulassung einer Prüfstelle durch die FINMA, frühestens aber ab dem 1. Oktober 2020.
 
 <sup>2</sup>
 
 Bis zu diesem Zeitpunkt gelten, soweit kein Prospekt nach FIDLEG erstellt wird:
 
-- a. für öffentliche Angebote in der Schweiz: die Bestimmungen des Obligationenrechts[^28] zum Emissionsprospekt in der Fassung vom 16. Dezember 2005[^29] (Art. 652*a*) und in der Fassung vom 1. Januar 1912[^30] (Art. 1156);
-- b. für die Zulassung zum Handel: die Prospektvorschriften gemäss den Regularien der betreffenden Handelsplätze.
+- a. für öffentliche Angebote in der Schweiz: die Bestimmungen des Obligationenrechts[^30] zum Emissionsprospekt in der Fassung vom 16. Dezember 2005[^31] (Art. 652*a*) und in der Fassung vom 1. Januar 1912[^32] (Art. 1156);
+- b. für die Zulassung zum Handel: die Prospektvorschriften gemäss den Regularien der betreffenden Handelsplätze oder DLT-Handelssysteme.
 
 ###### Art. 110 Basisinformationsblatt für Immobilienfonds, Effektenfonds und übrige Fonds für traditionelle Anlagen (Art. 95 FIDLEG)
 
 Während zwei Jahren nach Inkrafttreten des FIDLEG kann:
 
-- a. für Immobilienfonds, die nach Inkrafttreten des FIDLEG an Privatkundinnen und -kunden angeboten werden, anstelle eines Basisinformationsblatts nach Anhang 9 ein vereinfachter Prospekt nach Anhang 2 der Kollektivanlagenverordnung vom 22. November 2006[^31] (KKV) in der Fassung vom 1. März 2013[^32] erstellt und veröffentlicht werden;
-- b. für Effektenfonds und für übrige Fonds für traditionelle Anlagen, die nach Inkrafttreten des FIDLEG an Privatkundinnen und -kunden angeboten werden, anstelle eines Basisinformationsblatts nach Anhang 9 der vereinfachte Prospekt (wesentlichen Informationen für die Anlegerinnen und Anleger) nach Anhang 3 der KKV in der Fassung vom 15. Juli 2011[^33] erstellt und veröffentlicht werden.
+- a. für Immobilienfonds, die nach Inkrafttreten des FIDLEG an Privatkundinnen und -kunden angeboten werden, anstelle eines Basisinformationsblatts nach Anhang 9 ein vereinfachter Prospekt nach Anhang 2 der Kollektivanlagenverordnung vom 22. November 2006[^33] (KKV) in der Fassung vom 1. März 2013[^34] erstellt und veröffentlicht werden;
+- b. für Effektenfonds und für übrige Fonds für traditionelle Anlagen, die nach Inkrafttreten des FIDLEG an Privatkundinnen und -kunden angeboten werden, anstelle eines Basisinformationsblatts nach Anhang 9 der vereinfachte Prospekt (wesentlichen Informationen für die Anlegerinnen und Anleger) nach Anhang 3 der KKV in der Fassung vom 15. Juli 2011[^35] erstellt und veröffentlicht werden.
 
 ###### Art. 111 Basisinformationsblatt für strukturierte Produkte und übrige Finanzinstrumente (Art. 95 FIDLEG)
 
-<sup>1</sup> Für strukturierte Produkte, die nach Inkrafttreten des FIDLEG an Privatkundinnen und -kunden angeboten werden, kann während zwei Jahren nach Inkrafttreten des FIDLEG anstelle eines Basisinformationsblatts nach Anhang 9 ein vereinfachter Prospekt nach Artikel 5 Absatz 2 KAG[^34] in der Fassung vom 1. März 2013[^35] erstellt und veröffentlicht werden.
+<sup>1</sup> Für strukturierte Produkte, die nach Inkrafttreten des FIDLEG an Privatkundinnen und -kunden angeboten werden, kann während zwei Jahren nach Inkrafttreten des FIDLEG anstelle eines Basisinformationsblatts nach Anhang 9 ein vereinfachter Prospekt nach Artikel 5 Absatz 2 KAG[^36] in der Fassung vom 1. März 2013[^37] erstellt und veröffentlicht werden.
 
 <sup>2</sup> Für die übrigen Finanzinstrumente, die nach Inkrafttreten des FIDLEG angeboten werden, gilt die Pflicht zur Erstellung eines Basisinformationsblatts nach Ablauf von zwei Jahren seit dem Inkrafttreten dieser Verordnung.
 
@@ -1369,10 +1369,10 @@ Anhang 1
   - b. Angaben über Veräusserungsbeschränkungen für Personen nach Ziffer 2.3.1;
   - c. gegebenenfalls Hinweis, dass der Stichtag für diese Angaben nicht das Datum des Prospektes ist;
   - d. allfällige wesentliche Änderungen dieser Angaben seit dem Stichtag.
-- 2.3.5 Revisionsorgan oder Hinweis auf einen Verzicht auf die eingeschränkte Revision nach Artikel 727*a* Absatz 2 OR[^36]
+- 2.3.5 Revisionsorgan oder Hinweis auf einen Verzicht auf die eingeschränkte Revision nach Artikel 727*a* Absatz 2 OR[^38]
   - a. Firma und Adresse des gesetzlich zugelassenen Revisionsorgans;
   - b. Name der für das Revisionsorgan zuständigen Revisionsaufsichtsbehörde;
-  - c. hervorgehobener Hinweis, sofern das Revisionsunternehmen des Emittenten oder allfälliger Garantie- oder Sicherheitengeber nicht von einer vom Bundesrat nach Artikel 8 des Revisionsaufsichtsgesetzes vom 16. Dezember 2005[^37] (RAG) und Anhang 2 der Revisionsaufsichtsverordnung vom 22. August 2007[^38] (RAV) anerkannten ausländischen Revisionsaufsichtsbehörde beaufsichtigt wird [×];
+  - c. hervorgehobener Hinweis, sofern das Revisionsunternehmen des Emittenten oder allfälliger Garantie- oder Sicherheitengeber nicht von einer vom Bundesrat nach Artikel 8 des Revisionsaufsichtsgesetzes vom 16. Dezember 2005[^39] (RAG) und Anhang 2 der Revisionsaufsichtsverordnung vom 22. August 2007[^40] (RAV) anerkannten ausländischen Revisionsaufsichtsbehörde beaufsichtigt wird [×];
   - d. wurde während des laufenden Geschäftsjahrs ein anderes Revisionsorgan gewählt, so ist dies anzugeben;
   - e. falls das Revisionsorgan während des Zeitraums der von im Prospekt veröffentlichten Jahresabschlüsse abgewählt, entlassen oder nicht wiedergewählt wurde oder es sich von selbst zurückgezogen hat: die Gründe für diesen Wechsel.
 
@@ -1414,7 +1414,7 @@ Anhang 1
 - 2.6.1 Kapitalstruktur
   - a. Angabe des Betrags des ordentlichen, genehmigten und bedingten Kapitals per Stichtag des Jahresabschlusses;
   - b. Zahl, Gattung und Nennwert der Effekten, jeweils unter Angabe der Hauptmerkmale, wie Dividendenberechtigung, Vorzugsrechte und ähnliche Berechtigungen unter Hinweis auf den nicht einbezahlten Teil auf dem ordentlichen Kapital;
-  - c. gegebenenfalls Hinweis auf eine Zulassung von Beteiligungspapieren zum Handel auf einem Handelsplatz.
+  - c. gegebenenfalls Hinweis auf eine Zulassung von Beteiligungspapieren zum Handel auf einem Handelsplatz oder DLT-Handelssystem.
 - 2.6.2 Stimmrechte
 - Darstellung der Stimmrechtsverhältnisse und allfälliger Stimmrechtsbeschränkungen unter Hinweis auf statutarische Gruppenklauseln und auf Regeln zur Gewährung von Ausnahmen, namentlich für institutionelle Stimmrechtsvertreter.
 - 2.6.3 Möglichkeiten zur Veränderung des bestehenden Kapitals
@@ -1439,7 +1439,7 @@ Anhang 1
 - 2.6.9 Eigene Beteiligungspapiere [◊][#]
 - Anzahl der vom Emittenten selber oder in seinem Auftrag gehaltenen eigenen Beteiligungspapiere, einschliesslich der eigenen Beteiligungspapiere, die eine andere Gesellschaft hält, an der er mehrheitlich beteiligt ist.
 - 2.6.10 Bedeutende Aktionärinnen und Aktionäre
-- Angaben nach den Artikeln 120 und 121 FinfraG[^39] und den entsprechenden Ausführungsbestimmungen der Finanzmarktinfrastrukturverordnung-FINMA vom 3. Dezember 2015[^40], sofern sie dem Emittenten bekannt sind.
+- Angaben nach den Artikeln 120 und 121 FinfraG[^41] und den entsprechenden Ausführungsbestimmungen der Finanzmarktinfrastrukturverordnung-FINMA vom 3. Dezember 2015[^42], sofern sie dem Emittenten bekannt sind.
 - 2.6.11 Kreuzbeteiligungen
 - Kreuzbeteiligungen, soweit die kapital- oder stimmenmässigen Beteiligungen auf beiden Seiten einen Grenzwert von 5 Prozent überschreiten.
 - 2.6.12 Öffentliche Kaufangebote
@@ -1527,7 +1527,7 @@ Anhang 1
   - b. die Offenlegung nach Buchstabe a erfolgt durch Aufnahme der Bedingungen in den Prospekt oder durch Verweis auf die Dokumentation, in welcher die Bedingungen enthalten sind. Im zweiten Fall ist anzugeben, wo die Dokumentation zur Einsicht aufliegt.
 - 3.8.4 Internationale Emission, gleichzeitige öffentliche und private Platzierung
   - a. Gegebenenfalls Angabe, dass die Ausgabe gleichzeitig auf verschiedenen Märkten im In- und Ausland und einzelne Tranchen einem oder mehreren Märkten vorbehalten werden; Angaben über die vorbehaltenen Tranchen;
-  - b. gegebenenfalls Angabe der entsprechenden Handelsplätze, wenn die Effekten bereits zum Handel zugelassen sind oder deren Zulassung zum Handel beantragt wird;
+  - b. gegebenenfalls Angabe der entsprechenden Handelsplätze oder DLT-Handelssysteme, wenn die Effekten bereits zum Handel zugelassen sind oder deren Zulassung zum Handel beantragt wird;
   - c. gegebenenfalls Angabe der Art der Vorgänge sowie Anzahl – falls bestimmt – und Merkmale der betreffenden Effekten, wenn gleichzeitig oder fast gleichzeitig mit der Begebung Effekten der gleichen Gattung privat gezeichnet oder platziert oder Effekten anderer Gattungen im Hinblick auf eine öffentliche oder private Platzierung begeben werden.
 - 3.8.5 Zahlstellen
 - Gegebenenfalls Angaben über die Zahlstellen.
@@ -1569,7 +1569,7 @@ Anhang 2
   - b. Erleichterungen für Emittenten nach Artikel 47 Absatz 2 Buchstabe c FIDLEG: [#];
   - c. Erleichterung bei öffentlichem Angebot ohne Handelszulassung: [×];
   - d. Erleichterung bei Handelszulassung ohne öffentliches Angebot: [∞];
-  - e. Erleichterung bei geringer Kapitalisierung über einen Handelsplatz: [±].
+  - e. Erleichterung bei geringer Kapitalisierung über einen Handelsplatz oder ein DLT-Handelssystem: [±].
 
 ### 0.2 Angaben auf der ersten Seite
 
@@ -1586,7 +1586,7 @@ Anhang 2
 - 1.1.4 Firma des Emittenten und allfälliger Garantie- oder Sicherheitengeber;
 - 1.1.5 Sitz des Emittenten und allfälliger Garantie- oder Sicherheitengeber;
 - 1.1.6 Rechtsform des Emittenten und allfälliger Garantie- oder Sicherheitengeber;
-- 1.1.7 hervorgehobener Hinweis, sofern das Revisionsunternehmen des Emittenten oder allfälliger Garantie- oder Sicherheitengeber nicht von einer vom Bundesrat nach Artikel 8 RAG[^41] und Artikel 2 der Bekanntmachungsverordnung RAB vom 23. August 2017[^42] (BekV-RAB) anerkannten ausländischen Revisionsaufsichtsbehörde beaufsichtigt wird [×].
+- 1.1.7 hervorgehobener Hinweis, sofern das Revisionsunternehmen des Emittenten oder allfälliger Garantie- oder Sicherheitengeber nicht von einer vom Bundesrat nach Artikel 8 RAG[^43] und Artikel 2 der Bekanntmachungsverordnung RAB vom 23. August 2017[^44] (BekV-RAB) anerkannten ausländischen Revisionsaufsichtsbehörde beaufsichtigt wird [×].
 - 1.1.8 Art der Forderungspapiere;
 - 1.1.9 sofern vorhanden Wertpapierkennnummern wie Valorennummer oder ISIN;
 - 1.1.10 bei einem öffentlichen Angebot: die wichtigsten Angaben zum Angebot;
@@ -1633,10 +1633,10 @@ Anhang 2
   - c. allfällige weitere Organe einschliesslich deren personelle Zusammensetzung;
   - d. allfällige persönlich haftende Gesellschafterinnen oder Gesellschafter namentlich bei Kommanditaktiengesellschaften;
   - e. der Gründerinnen oder der Gründer bei Gesellschaften, welche seit weniger als fünf Jahren bestehen.
-- 2.3.2 Revisionsorgan oder Hinweis auf einen Verzicht auf die eingeschränkte Revision nach Artikel 727*a* Absatz 2 OR[^43]
+- 2.3.2 Revisionsorgan oder Hinweis auf einen Verzicht auf die eingeschränkte Revision nach Artikel 727*a* Absatz 2 OR[^45]
   - a. Firma und Adresse des gesetzlich zugelassenen Revisionsorgans;
   - b. Name der für das Revisionsorgan zuständigen Revisionsaufsichtsbehörde;
-  - c. Hervorgehobener Hinweis, sofern das Revisionsunternehmen des Emittenten oder allfälliger Garantie- oder Sicherheitengeber nicht von einer vom Bundesrat nach Artikel 8 RAG und Anhang 2 RAV[^44] anerkannten ausländischen Revisionsaufsichtsbehörde beaufsichtigt wird;
+  - c. Hervorgehobener Hinweis, sofern das Revisionsunternehmen des Emittenten oder allfälliger Garantie- oder Sicherheitengeber nicht von einer vom Bundesrat nach Artikel 8 RAG und Anhang 2 RAV[^46] anerkannten ausländischen Revisionsaufsichtsbehörde beaufsichtigt wird;
   - d. wurde für das laufende Geschäftsjahr ein anderes Revisionsorgan gewählt, so ist dies anzugeben;
   - e. falls das Revisionsorgan während des Zeitraums der von im Prospekt veröffentlichten Jahresabschlüssen abgewählt, entlassen oder nicht wiedergewählt wurde oder es sich von selbst zurückgezogen hat: Offenlegung der entsprechenden Gründe.
 - 2.3.3 Ist der Emittent oder ein allfälliger Garantie- oder Sicherheitengeber ein Staat, eine Gemeinde oder eine andere öffentlich-rechtliche Körperschaft, so sind die Angaben sinngemäss aufzuführen.
@@ -1662,7 +1662,7 @@ Anhang 2
 - 2.5.1 Kapitalstruktur [#]
   - a. Angabe des Betrags des ordentlichen, genehmigten und bedingten Kapitals per Stichtag des Jahresabschlusses;
   - b. Zahl, Gattung und Nennwert der Effekten, jeweils unter Angabe der Hauptmerkmale, wie Stimmrechte, Dividendenberechtigung, Vorzugsrechte und ähnliche Berechtigungen unter Hinweis auf den nicht einbezahlten Teil auf dem ordentlichen Kapital;
-  - c. gegebenenfalls Angabe, dass Beteiligungspapiere über eine Zulassung zum Handel auf einem Handelsplatz verfügen.
+  - c. gegebenenfalls Angabe, dass Beteiligungspapiere über eine Zulassung zum Handel auf einem Handelsplatz oder einem DLT-Handelssystem verfügen.
 - 2.5.2 Ausstehende Anleihen in summarischer Darstellung, soweit diese nicht irreführend ist [#]
 - Sofern wesentlich, ausstehende Anleihen, wobei zu unterscheiden ist zwischen durch dingliche Sicherheiten oder auf andere Art durch den Emittenten oder durch Dritte sichergestellten und nicht sichergestellten Anleihen unter Aufführung von Zins, Verfalldatum und Währung.
 - 2.5.3 Eigene Beteiligungspapiere [#]
@@ -1774,14 +1774,14 @@ Anhang 2
 - 3.5.2 Basiswerte
 - *Zum Handel zugelassene Basiswerte:*
 -
-  Bei Wandelanleihen und austauschbaren Forderungsrechten, welche sich auf Beteiligungsrechte beziehen, die bereits an einem Schweizer oder einem anerkannten ausländischen Handelsplatz zum Handel zugelassen sind:
+  Bei Wandelanleihen und austauschbaren Forderungsrechten, welche sich auf Beteiligungsrechte beziehen, die bereits an einem Schweizer Handelsplatz, Schweizer DLT-Handelssystem oder einem anerkannten ausländischen Handelsplatz oder anerkannten ausländischen DLT-Handelssystem zum Handel zugelassen sind:
   - a. Firma und Domizil des Emittenten des Basiswerts;
   - b. Wertpapierkennnummern des Basiswerts wie Valorennummer oder ISIN;
   - c. Übertragbarkeit des Basiswerts und allfällige Beschränkungen der Handelbarkeit sowie Angabe der Titelart (z.B. Namenpapier);
   - d. Angaben darüber, wo Informationen über die vergangene Wertentwicklung des Basiswerts eingeholt werden können;
   - e. Angaben darüber, wo die aktuellen Geschäftsberichte, welche sich auf die Emittenten des Basiswerts beziehen, während der gesamten Laufzeit der Effekten kostenlos bezogen werden können.
 - *Nicht zum Handel zugelassene Basiswerte:*
-- Bei Beteiligungsrechten, auf die sich eine Wandelanleihe oder ein austauschbares Forderungsrecht bezieht, die nicht an einem Schweizer oder einem anerkannten ausländischen Handelsplatz zum Handel zugelassen und deren Handelszulassung auch nicht gleichzeitig beantragt wird: Angaben, die es dem Anleger ermöglichen, sich ein Urteil über diese Beteiligungsrechte zu bilden.
+- Bei Beteiligungsrechten, auf die sich eine Wandelanleihe oder ein austauschbares Forderungsrecht bezieht, die nicht an einem Schweizer Handelsplatz, Schweizer DLT-Handelssystem oder einem anerkannten ausländischen Handelsplatz oder anerkannten ausländischen DLT-Handelssystem zum Handel zugelassen und deren Handelszulassung auch nicht gleichzeitig beantragt wird: Angaben, die es dem Anleger ermöglichen, sich ein Urteil über diese Beteiligungsrechte zu bilden.
 
 ### 3.6 Optionsanleihen
 
@@ -1835,7 +1835,7 @@ Anhang 2
 - Ausgabepreis der Effekten.
 - 3.13.3 Internationale Emission, gleichzeitige öffentliche und private Platzierung
   - a. Gegebenenfalls Angabe, dass die Ausgabe gleichzeitig auf verschiedenen Märkten im In- und Ausland erfolgt und einzelne Tranchen einem oder mehreren Märkten vorbehalten werden; Angaben über diese vorbehaltenen Tranchen;
-  - b. gegebenenfalls Angabe der entsprechenden Handelsplätze, wenn die Effekten bereits zum Handel zugelassen sind oder deren Zulassung zum Handel beantragt wird;
+  - b. gegebenenfalls Angabe der entsprechenden Handelsplätze oder DLT-Handelssysteme, wenn die Effekten bereits zum Handel zugelassen sind oder deren Zulassung zum Handel beantragt wird;
   - c. gegebenenfalls Angabe der Art der Vorgänge sowie Anzahl – falls bestimmt – und Merkmale der betreffenden Effekten, wenn gleichzeitig oder fast gleichzeitig mit der Begebung Effekten der gleichen Gattung privat gezeichnet oder platziert oder Effekten anderer Gattungen im Hinblick auf eine öffentliche oder private Platzierung begeben werden.
 - 3.13.4 Nettoerlös
 - Geschätzter Nettoerlös der Emission, aufgegliedert nach den wichtigsten Verwendungszwecken.
@@ -1886,7 +1886,7 @@ Anhang 3
 - 1.1.4 Firma des Emittenten und allfälliger Garantie- oder Sicherheitengeber.
 - 1.1.5 Sitz des Emittenten und allfälliger Garantie- oder Sicherheitengeber.
 - 1.1.6 Rechtsform des Emittenten und allfälliger Garantie- oder Sicherheitengeber.
-- 1.1.7 Hervorgehobener Hinweis, sofern das Revisionsunternehmen des Emittenten oder allfälliger Garantie- oder Sicherheitengeber nicht von einer vom Bundesrat nach Artikel 8 RAG[^45] und Anhang 2 RAV[^46] anerkannten ausländischen Revisionsaufsichtsbehörde beaufsichtigt wird [×].
+- 1.1.7 Hervorgehobener Hinweis, sofern das Revisionsunternehmen des Emittenten oder allfälliger Garantie- oder Sicherheitengeber nicht von einer vom Bundesrat nach Artikel 8 RAG[^47] und Anhang 2 RAV[^48] anerkannten ausländischen Revisionsaufsichtsbehörde beaufsichtigt wird [×].
 - 1.1.8 Art der Effekten.
 - 1.1.9 Sofern vorhanden Wertpapierkennnummern wie Valorennummer oder ISIN.
 - 1.1.10 Bei einem öffentlichen Angebot: die wichtigsten Angaben zum Angebot.
@@ -1933,7 +1933,7 @@ Anhang 3
   - c. allfällige weitere Organe einschliesslich deren personelle Zusammensetzung;
   - d. allfällige persönlich haftende Gesellschafterinnen oder Gesellschafter namentlich bei Kommanditaktiengesellschaften;
   - e. der Gründerinnen oder der Gründer bei Gesellschaften, welche seit weniger als fünf Jahren bestehen.
-- 2.3.2 Revisionsorgan oder Hinweis auf einen Verzicht auf die eingeschränkte Revision nach Artikel 727*a* Absatz 2 OR[^47]
+- 2.3.2 Revisionsorgan oder Hinweis auf einen Verzicht auf die eingeschränkte Revision nach Artikel 727*a* Absatz 2 OR[^49]
   - a. Name oder Firma und Adresse des gesetzlich zugelassenen Revisionsorgans;
   - b. wurde für das laufende Geschäftsjahr ein anderes Revisionsorgan gewählt, so ist dies anzugeben;
   - c. falls das Revisionsorgan während des Zeitraums der von im Prospekt veröffentlichten Jahresabschlüssen abgewählt bzw. entlassen, nicht wiedergewählt wurde oder es sich von selbst zurückgezogen hat: Offenlegung der entsprechenden Gründe.
@@ -1959,7 +1959,7 @@ Anhang 3
 - 2.5.1 Kapitalstruktur [#]
   - a. Angabe des Betrags des ordentlichen, genehmigten und bedingten Kapitals per Stichtag des Jahresabschlusses;
   - b. Zahl, Gattung und Nennwert der Effekten, jeweils unter Angabe der Hauptmerkmale, wie Stimmrechte, Dividendenberechtigung, Vorzugsrechte und ähnliche Berechtigungen unter Hinweis auf den nicht einbezahlten Teil auf dem ordentlichen Kapital;
-  - c. gegebenenfalls Angabe, dass Beteiligungspapiere über eine Zulassung zum Handel auf einem Handelsplatz verfügen.
+  - c. gegebenenfalls Angabe, dass Beteiligungspapiere über eine Zulassung zum Handel auf einem Handelsplatz oder einem DLT-Handelssystem verfügen.
 - 2.5.2 Ausstehende Anleihen in summarischer Darstellung, soweit diese nicht irreführend ist [#]
 - Sofern wesentlich, ausstehende Anleihen, wobei zu unterscheiden ist zwischen durch dingliche Sicherheiten oder auf andere Art durch den Emittenten oder durch Dritte sichergestellten und nicht sichergestellten Anleihen unter Aufführung von Zins, Verfalldatum und Währung.
 - 2.5.3 Eigene Beteiligungspapiere [#]
@@ -2047,7 +2047,7 @@ Anhang 3
 - 3.3.1 Allgemeine Angaben
   - a. Allgemeine Bezeichnung der Basiswerte und, sofern es keine öffentliche zugängliche Beschreibung der Basiswerte gibt, kurze Beschreibung der Basiswerte;
   - b. sofern vorhanden, ISIN der Basiswerte; andernfalls ein anderweitiges, eindeutiges Identifikationsmerkmal;
-  - c. sind die Basiswerte an einem Handelsplatz gehandelt: Angabe des Handelsplatzes, ansonsten Angabe, wo die Preisermittlung der Basiswerte öffentlich zugänglich ist.
+  - c. sind die Basiswerte an einem Handelsplatz oder DLT-Handelssystem gehandelt: Angabe des Handelsplatzes oder DLT-Handelssystems, ansonsten Angabe, wo die Preisermittlung der Basiswerte öffentlich zugänglich ist.
 - 3.3.2 Zusätzliche Angaben bei Effekten auf Beteiligungsrechte oder Forderungsrechte
   - a. Gegebenenfalls Hinweis, falls eine Lieferung der Basiswerte vorgesehen und die Übertragbarkeit der Basiswerte beschränkt ist;
   - b. Hinweis, wo die aktuellen Geschäftsberichte der Emittenten der Basiswerte während der gesamten Laufzeit der Effekten kostenlos bezogen werden können, sofern diesen nicht auf der Internetseite des Emittenten der Basiswerte zugänglich ist oder über diese bezogen werden kann;
@@ -2231,10 +2231,10 @@ Anhang 4
   - b. Angaben über Veräusserungsbeschränkungen für Personen nach Ziffer 2.3.1;
   - c. gegebenenfalls Hinweis, dass der Stichtag für diese Angaben nicht das Datum des Prospektes ist;
   - d. allfällige wesentliche Änderungen dieser Angaben seit dem Stichtag.
-- 2.3.7 Revisionsorgan oder Hinweis auf einen Verzicht auf die eingeschränkte Revision nach Artikel 727*a* Absatz 2 OR[^48]
+- 2.3.7 Revisionsorgan oder Hinweis auf einen Verzicht auf die eingeschränkte Revision nach Artikel 727*a* Absatz 2 OR[^50]
   - a. Firma und Adresse des gesetzlich zugelassenen Revisionsorgans;
   - b. Name der für das Revisionsorgan zuständigen Revisionsaufsichtsbehörde;
-  - c. hervorgehobener Hinweis, sofern das Revisionsunternehmen des Emittenten oder allfälliger Garantie- oder Sicherheitengeber nicht von einer vom Bundesrat nach Artikel 8 RAG[^49] und Anhang 2 RAV[^50] anerkannten ausländischen Revisionsaufsichtsbehörde beaufsichtigt wird [×];
+  - c. hervorgehobener Hinweis, sofern das Revisionsunternehmen des Emittenten oder allfälliger Garantie- oder Sicherheitengeber nicht von einer vom Bundesrat nach Artikel 8 RAG[^51] und Anhang 2 RAV[^52] anerkannten ausländischen Revisionsaufsichtsbehörde beaufsichtigt wird [×];
   - d. wurde für das laufende Geschäftsjahr ein anderes Revisionsorgan gewählt, so ist dies anzugeben;
   - e. falls das Revisionsorgan während des Zeitraums der von im Prospekt veröffentlichten Jahresabschlüsse abgewählt, entlassen oder nicht wiedergewählt wurde oder es sich von selbst zurückgezogen hat: Offenlegung der entsprechenden Gründe.
 
@@ -2312,7 +2312,7 @@ Anhang 4
 - 2.6.1 Kapitalstruktur
   - a. Betrag des ordentlichen, genehmigten und bedingten Kapitals per Stichtag des letzten Jahresabschlusses;
   - b. Zahl, Gattung und Nennwert der Effekten, jeweils unter Angabe der Hauptmerkmale, wie Dividendenberechtigung, Vorzugsrechte und ähnliche Berechtigungen unter Hinweis auf den nicht einbezahlten Teil auf dem ordentlichen Kapital;
-  - c. gegebenenfalls Angabe, dass Beteiligungspapiere über eine Zulassung zum Handel auf einem Handelsplatz verfügen.
+  - c. gegebenenfalls Angabe, dass Beteiligungspapiere über eine Zulassung zum Handel auf einem Handelsplatz oder einem DLT-Handelssystem verfügen.
 - 2.6.2 Stimmrechte
 - Darstellung der Stimmrechtsverhältnisse und allfälliger Stimmrechtsbeschränkungen unter Hinweis auf statutarische Gruppenklauseln und auf Regeln zur Gewährung von Ausnahmen, namentlich für institutionelle Stimmrechtsvertreter.
 - 2.6.3 Möglichkeiten zur Veränderung des bestehenden Kapitals
@@ -2337,7 +2337,7 @@ Anhang 4
 - 2.6.9 Eigene Beteiligungsrechte [◊][#]
 - Anzahl der vom Emittenten selber oder in seinem Auftrag gehaltenen eigenen Beteiligungsrechte, einschliesslich seiner Beteiligungsrechte, die eine andere Gesellschaft hält, an der er mehrheitlich beteiligt ist.
 - 2.6.10 Bedeutende Aktionärinnen und Aktionäre
-- Angaben nach den Artikeln 120 und 121 FinfraG[^51] und den entsprechenden Ausführungsbestimmungen der Finanzmarktinfrastrukturverordnung-FINMA vom 3. Dezember 2015[^52], sofern sie dem Emittenten bekannt sind.
+- Angaben nach den Artikeln 120 und 121 FinfraG[^53] und den entsprechenden Ausführungsbestimmungen der Finanzmarktinfrastrukturverordnung-FINMA vom 3. Dezember 2015[^54], sofern sie dem Emittenten bekannt sind.
 - 2.6.11 Kreuzbeteiligungen
 - Kreuzbeteiligungen, soweit die kapital- oder stimmenmässigen Beteiligungen auf beiden Seiten 5 Prozent überschreiten.
 - 2.6.12 Öffentliche Kaufangebote [×]
@@ -2432,7 +2432,7 @@ Anhang 4
   - b. die Offenlegung nach Buchstabe a erfolgt durch Aufnahme der Bedingungen in den Prospekt oder durch Verweis auf die Dokumentation, in welcher die Bedingungen enthalten sind. Im zweiten Fall ist anzugeben, wo die Dokumentation zur Einsicht aufliegt.
 - 3.7.4 Internationale Emission, gleichzeitige öffentliche und private Platzierung
   - a. Gegebenenfalls Angabe, dass die Ausgabe gleichzeitig auf verschiedenen Märkten im In- und Ausland erfolgt und einzelne Tranchen einem oder mehreren Märkten vorbehalten werden; Angaben über diese vorbehaltenen Tranchen;
-  - b. gegebenenfalls Angabe der entsprechenden Handelsplätze, wenn die Effekten bereits zum Handel zugelassen sind oder deren Zulassung zum Handel beantragt wird;
+  - b. gegebenenfalls Angabe der entsprechenden Handelsplätze oder DLT-Handelssysteme, wenn die Effekten bereits zum Handel zugelassen sind oder deren Zulassung zum Handel beantragt wird;
   - c. gegebenenfalls Angabe der Art der Vorgänge sowie Anzahl – falls bestimmt – und Merkmale der betreffenden Effekten, wenn gleichzeitig oder fast gleichzeitig mit der Begebung Effekten der gleichen Gattung privat gezeichnet oder platziert oder Effekten anderer Gattungen im Hinblick auf eine öffentliche oder private Platzierung begeben werden.
 - 3.7.5 Zahlstellen
 - Gegebenenfalls Angaben über die Zahlstellen.
@@ -2552,10 +2552,10 @@ Anhang 5
   - b. Angaben über Veräusserungsbeschränkungen für Personen nach Ziffer 2.3.1;
   - c. gegebenenfalls Hinweis, dass der Stichtag für diese Angaben nicht das Datum des Prospektes ist;
   - d. allfällige wesentliche Änderungen dieser Angaben seit dem Stichtag.
-- 2.3.6 Revisionsorgan oder Hinweis auf einen Verzicht auf die eingeschränkte Revision nach Artikel 727*a* Absatz 2 OR[^53]
+- 2.3.6 Revisionsorgan oder Hinweis auf einen Verzicht auf die eingeschränkte Revision nach Artikel 727*a* Absatz 2 OR[^55]
   - a. Name oder Firma und Adresse des gesetzlich zugelassenen Revisionsorgans;
   - b. Name der für das Revisionsorgan zuständigen Revisionsaufsichtsbehörde;
-  - c. hervorgehobener Hinweis, sofern das Revisionsunternehmen des Emittenten oder allfälliger Garantie- oder Sicherheitengeber nicht von einer vom Bundesrat nach Artikel 8 RAG[^54] und Anhang 2 RAV[^55] anerkannten ausländischen Revisionsaufsichtsbehörde beaufsichtigt wird [×];
+  - c. hervorgehobener Hinweis, sofern das Revisionsunternehmen des Emittenten oder allfälliger Garantie- oder Sicherheitengeber nicht von einer vom Bundesrat nach Artikel 8 RAG[^56] und Anhang 2 RAV[^57] anerkannten ausländischen Revisionsaufsichtsbehörde beaufsichtigt wird [×];
   - d. wurde für das laufende Geschäftsjahr ein anderes Revisionsorgan gewählt, so ist dies anzugeben;
   - e. falls das Revisionsorgan während des Zeitraums der von im Prospekt veröffentlichten Jahresabschlüsse abgewählt, entlassen oder nicht wiedergewählt wurde oder es sich von selbst zurückgezogen hat: Offenlegung der entsprechenden Gründe.
 - 2.3.7 Verwalter des Emittenten
@@ -2619,7 +2619,7 @@ Anhang 5
 - 2.7.1 Kapitalstruktur
   - a. Angabe des Betrags des ordentlichen, genehmigten und bedingten Kapitals per Stichtag des letzten Jahresabschlusses;
   - b. Zahl, Gattung und Nennwert der Effekten, jeweils unter Angabe der Hauptmerkmale wie Dividendenberechtigung, Vorzugsrechte und ähnliche Berechtigungen unter Hinweis auf den nicht einbezahlten Teil auf dem ordentlichen Kapital;
-  - c. gegebenenfalls Angabe, dass Beteiligungspapiere über eine Zulassung zum Handel auf einem Handelsplatz verfügen.
+  - c. gegebenenfalls Angabe, dass Beteiligungspapiere über eine Zulassung zum Handel auf einem Handelsplatz oder einem DLT-Handelssystem verfügen.
 - 2.7.2 Stimmrechte
 - Darstellung der Stimmrechtsverhältnisse und allfälliger Stimmrechtsbeschränkungen unter Hinweis auf statutarische Gruppenklauseln und auf Regeln zur Gewährung von Ausnahmen, namentlich für institutionelle Stimmrechtsvertreter.
 - 2.7.3 Möglichkeiten zur Veränderung des bestehenden Kapitals
@@ -2644,7 +2644,7 @@ Anhang 5
 - 2.7.9 Eigene Beteiligungsrechte [◊][#]
 - Anzahl der vom Emittenten selber oder in seinem Auftrag gehaltenen eigenen Beteiligungsrechte, einschliesslich seiner Beteiligungsrechte, die eine andere Gesellschaft hält, an der er mehrheitlich beteiligt ist.
 - 2.7.10 Bedeutende Aktionärinnen und Aktionäre
-- Angaben nach den Artikeln 120 und 121 FinfraG[^56] und den entsprechenden Ausführungsbestimmungen der Finanzmarktinfrastrukturverordnung-FINMA vom 3. Dezember 2015[^57], sofern sie dem Emittenten bekannt sind.
+- Angaben nach den Artikeln 120 und 121 FinfraG[^58] und den entsprechenden Ausführungsbestimmungen der Finanzmarktinfrastrukturverordnung-FINMA vom 3. Dezember 2015[^59], sofern sie dem Emittenten bekannt sind.
 - 2.7.11 Kreuzbeteiligungen
 - Kreuzbeteiligungen, soweit die kapital- oder stimmenmässigen Beteiligungen auf beiden Seiten einen Grenzwert von 5 Prozent überschreiten.
 - 2.7.12 Öffentliche Kaufangebote [×]
@@ -2754,7 +2754,7 @@ Anhang 5
   - b. Die Offenlegung nach Buchstabe a erfolgt durch Aufnahme der Bedingungen in den Prospekt erfolgen oder durch Verweis auf die Dokumentation, in welcher die Bedingungen enthalten sind. Im zweiten Fall ist anzugeben, wo die Dokumentation zur Einsicht aufliegt.
 - 3.7.4 Internationale Emission, gleichzeitige öffentliche und private Platzierung
   - a. Gegebenenfalls Angabe, dass die Ausgabe gleichzeitig auf verschiedenen Märkten im In- und Ausland erfolgt und einzelne Tranchen einem oder mehreren Märkten vorbehalten werden; Angaben über diese vorbehaltenen Tranchen;
-  - b. gegebenenfalls Angabe der entsprechenden Handelsplätze, wenn die Effekten bereits zum Handel zugelassen sind oder deren Zulassung zum Handel beantragt wird;
+  - b. gegebenenfalls Angabe der entsprechenden Handelsplätze oder DLT-Handelssysteme, wenn die Effekten bereits zum Handel zugelassen sind oder deren Zulassung zum Handel beantragt wird;
   - c. gegebenenfalls Angabe der Art der Vorgänge sowie Anzahl – falls bestimmt – und Merkmale der betreffenden Effekten, wenn gleichzeitig oder fast gleichzeitig mit der Begebung Effekten der gleichen Gattung privat gezeichnet oder platziert oder Effekten anderer Gattungen im Hinblick auf eine öffentliche oder private Platzierung begeben werden.
 - 3.7.5 Zahlstellen
 - Gegebenenfalls Angaben über die Zahlstellen.
@@ -2792,7 +2792,7 @@ Anhang 6
 ## 1 Informationen über die kollektive Kapitalanlage
 
 - 1.1 Gründungsdatum und Staat, in dem die kollektive Kapitalanlage gegründet wurde.
-- 1.2 Bei kollektiven Kapitalanlagen mit bestimmter Laufzeit: deren Dauer (Art. 43 KAG[^58]).
+- 1.2 Bei kollektiven Kapitalanlagen mit bestimmter Laufzeit: deren Dauer (Art. 43 KAG[^60]).
 - 1.3 Hinweis auf die für die kollektive Kapitalanlage relevanten Steuervorschriften einschliesslich der Verrechnungssteuerabzüge.
 - 1.4 Rechnungsjahr.
 - 1.5 Name der Prüfgesellschaft.
@@ -2803,7 +2803,7 @@ Anhang 6
 - 1.10 Umschreibung der Anlageziele, der Anlagepolitik, der zulässigen Anlagen, der angewandten Anlagetechniken, der Anlagebeschränkungen und anderer anwendbarer Regeln im Bereich des Risikomanagements.
 - 1.11 Angaben über die anwendbaren Regeln zur Berechnung des Nettoinventarwertes.
 - 1.12 Angaben über Vergütungen, Kosten und Gebühren
-  - a. Angaben über die Berechnung und die Höhe der zulasten der kollektiven Kapitalanlage gehenden Vergütungen an die Fondsleitung, die Depotbank, den Vermögensverwalter kollektiver Kapitalanlagen, die mit dem Anbieten beauftragten Finanzdienstleister nach Artikel 37 KKV [^59];
+  - a. Angaben über die Berechnung und die Höhe der zulasten der kollektiven Kapitalanlage gehenden Vergütungen an die Fondsleitung, die Depotbank, den Vermögensverwalter kollektiver Kapitalanlagen, die mit dem Anbieten beauftragten Finanzdienstleister nach Artikel 37 KKV [^61];
   - b. Angaben über die Nebenkosten, über den Koeffizienten der gesamten, laufend dem Fondsvermögen belasteten Kosten (*Total Expense Ratio*, TER);
   - c. gegebenenfalls Angaben über Retrozessionen und andere Vermögensvorteile;
   - d. Angaben über die Berechnung und die Höhe der Vergütungen zulasten der Anlegerinnen und Anleger nach Artikel 38 KKV;
@@ -2910,18 +2910,18 @@ Anhang 9
 
 ## 2 Mustervorlage
 
-| Basisinformationsblatt |
+| **Basisinformationsblatt** |
 |---|
-| Zweck «Dieses Basisinformationsblatt stellt Ihnen[^60] wesentliche Informationen über dieses Finanzinstrument (das «Produkt») zur Verfügung. Es handelt sich nicht um Werbematerial. Diese Informationen sind gesetzlich vorgeschrieben, um Ihnen dabei zu helfen, die Art, das Risiko, die Kosten sowie die möglichen Gewinne und Verluste dieses Produkts zu verstehen und es mit anderen Produkten zu vergleichen.» |
-| Produkt **Name des Produkts**: *[**Name des Produkts, der vom Ersteller vergeben wurde, und gegebenenfalls die Internationale Wertpapierkennnummer oder die eindeutige Produktekennung für das Finanzinstrument.]* **Name des Erstellers**: *[**Firma und Sitz des Erstellers.]* **Name des Emittenten**: *[**Sofern der Emittent und der Ersteller nicht identisch sind: Firma und Sitz des Emittenten.]* **Name des Garanten**: *[**Sofern der Garant und der Ersteller nicht identisch sind: Firma und Sitz des Garanten.]* **Aufsichtsbehörde:***[Hinweis darauf, ob**der Ersteller, der Emittent und der Garant einer prudenziellen Aufsicht untersteht oder nicht und ggf. Angabe der Aufsichtsbehörde.]* **Produktegenehmigung / -bewilligung:** *[**Hinweis auf eine allfällige gesetzlichen Genehmigungs- oder Bewilligungspflicht für das Produkt.]* **Website und Telefonnummer des Erstellers.** **Erstellungsdatum des Basisinformationsblatts**: *[**Datum der Erstellung oder, sofern das Basisinformationsblatt anschliessend überarbeitet wurde, Datum der letzten Überarbeitung des Basisinformationsblatts.]* |
+| **Zweck** «Dieses Basisinformationsblatt stellt Ihnen[^62] wesentliche Informationen über dieses Finanzinstrument (das «Produkt») zur Verfügung. Es handelt sich nicht um Werbematerial. Diese Informationen sind gesetzlich vorgeschrieben, um Ihnen dabei zu helfen, die Art, das Risiko, die Kosten sowie die möglichen Gewinne und Verluste dieses Produkts zu verstehen und es mit anderen Produkten zu vergleichen.» |
+| **Produkt** **Name des Produkts**: *[**Name des Produkts, der vom Ersteller vergeben wurde, und gegebenenfalls die Internationale Wertpapierkennnummer oder die eindeutige Produktekennung für das Finanzinstrument.]* **Name des Erstellers**: *[**Firma und Sitz des Erstellers.]* **Name des Emittenten**: *[**Sofern der Emittent und der Ersteller nicht identisch sind: Firma und Sitz des Emittenten.]* **Name des Garanten**: *[**Sofern der Garant und der Ersteller nicht identisch sind: Firma und Sitz des Garanten.]* **Aufsichtsbehörde:***[Hinweis darauf, ob**der Ersteller, der Emittent und der Garant einer prudenziellen Aufsicht untersteht oder nicht und ggf. Angabe der Aufsichtsbehörde.]* **Produktegenehmigung / -bewilligung:** *[**Hinweis auf eine allfällige gesetzlichen Genehmigungs- oder Bewilligungspflicht für das Produkt.]* **Website und Telefonnummer des Erstellers.** **Erstellungsdatum des Basisinformationsblatts**: *[**Datum der Erstellung oder, sofern das Basisinformationsblatt anschliessend überarbeitet wurde, Datum der letzten Überarbeitung des Basisinformationsblatts.]* |
 | ***Warnhinweis****: «Sie sind im Begriff, ein Produkt zu erwerben, das nicht einfach ist und schwer zu verstehen sein kann.»* |
-| Um welche Art von Produkt handelt es sich? *[Angaben gemäss Ziffer 3]* |
-| Welche Risiken bestehen und was könnte ich im Gegenzug dafür bekommen? *[Angaben gemäss Ziffer 4]* |
-| Was geschieht, wenn *[Name des Emittenten*] nicht in der Lage ist, die Auszahlung vorzunehmen? *[Angabe, ob die Privatkundin oder der Privatkunde aufgrund des Ausfalls des Emittenten oder des Garanten einen finanziellen Verlust erleiden kann, und falls ja, ob ein Einlageschutz oder eine Sicherheit vorhanden ist, sowie die Bedingungen und Einschränkungen des Einlageschutzes oder der Sicherheit.]* |
-| Welche Kosten entstehen? *[Angaben gemäss Ziffer 5]* |
-| Wie lange muss ich die Anlage halten und kann ich vorzeitig Geld entnehmen? *[Angaben gemäss Ziffer 6]* |
-| Wie kann ich mich beschweren? *[Hinweis darauf, wie und wo die Privatkundin oder der Privatkunde sich über das Produkt oder über das Verhalten des Erstellers oder der Person, die zu dem Produkt berät oder es verkauft, beschweren kann, unter Aufnahme (i) eines Links zur entsprechenden Website für solche Beschwerden und (ii) einer aktuellen Anschrift und einer E-Mail-Adresse, unter der solche Beschwerden eingereicht werden können.]* |
-| Sonstige zweckdienliche Angaben *[Optional sonstige zweckdienliche Angaben. Insbesondere:**–**ein Verweis auf zusätzliche Unterlagen, welche Informationen beinhalten;**–**Informationen zur Besteuerung des Produkts;**–**gut sichtbarer Hinweis, sofern das Revisionsunternehmen des Emittenten nicht von einer durch den Bundesrat anerkannten ausländischen Revisionsaufsichtsbehörde beaufsichtigt wird.]* |
+| **Um welche Art von Produkt handelt es sich?** *[Angaben gemäss Ziffer 3]* |
+| **Welche Risiken bestehen und was könnte ich im Gegenzug dafür bekommen?** *[Angaben gemäss Ziffer 4]* |
+| **Was geschieht, wenn*****[Name des Emittenten*****] nicht in der Lage ist, die Auszahlung vorzunehmen?** *[Angabe, ob die Privatkundin oder der Privatkunde aufgrund des Ausfalls des Emittenten oder des Garanten einen finanziellen Verlust erleiden kann, und falls ja, ob ein Einlageschutz oder eine Sicherheit vorhanden ist, sowie die Bedingungen und Einschränkungen des Einlageschutzes oder der Sicherheit.]* |
+| **Welche Kosten entstehen?** *[Angaben gemäss Ziffer 5]* |
+| **Wie lange muss ich die Anlage halten und kann ich vorzeitig Geld entnehmen?** *[Angaben gemäss Ziffer 6]* |
+| **Wie kann ich mich beschweren?** *[Hinweis darauf, wie und wo die Privatkundin oder der Privatkunde sich über das Produkt oder über das Verhalten des Erstellers oder der Person, die zu dem Produkt berät oder es verkauft, beschweren kann, unter Aufnahme (i) eines Links zur entsprechenden Website für solche Beschwerden und (ii) einer aktuellen Anschrift und einer E-Mail-Adresse, unter der solche Beschwerden eingereicht werden können.]* |
+| **Sonstige zweckdienliche Angaben** *[Optional sonstige zweckdienliche Angaben. Insbesondere:**–**ein Verweis auf zusätzliche Unterlagen, welche Informationen beinhalten;**–**Informationen zur Besteuerung des Produkts;**–**gut sichtbarer Hinweis, sofern das Revisionsunternehmen des Emittenten nicht von einer durch den Bundesrat anerkannten ausländischen Revisionsaufsichtsbehörde beaufsichtigt wird.]* |
 
 ## 3 Angaben zur Art des Produkts
 
@@ -3100,7 +3100,7 @@ Anhang 9
   Als empfohlene Haltedauer ist anzugeben:
   - a. bei Anlageprodukten mit fester Laufzeit: «bis zur Fälligkeit»;
   - b. bei Anlageprodukten ohne feste Laufzeit: «für 5 Jahre»;
-  - c. bei Hebelprodukten: «bis […]».
+  - c. bei Hebelprodukten: «bis [...]».
 - 6.1.3 Die bei Hebelprodukten anzugebende empfohlene Haltedauer kann von einem Kalendertag bis hin zu wenigen Kalenderwochen, bei Hebelprodukten mit fester Laufzeit auch bis zur Fälligkeit reichen.
 
 ### 6.2 Desinvestitionsverfahren
@@ -3114,7 +3114,7 @@ Anhang 9
 
 ### 6.3 Handelbarkeit
 
-- Die Angaben über die Handelbarkeit enthalten insbesondere Angaben zur Kotierung an einem Handelsplatz oder zu einer allenfalls zugesicherten Preisstellung (Market Making) für das Produkt.
+- Die Angaben über die Handelbarkeit enthalten insbesondere Angaben zur Kotierung an einem Handelsplatz oder einem DLT-Handelssystem oder zu einer allenfalls zugesicherten Preisstellung (Market Making) für das Produkt.
 
 Anhang 10
 
@@ -3122,10 +3122,10 @@ Anhang 10
 
 # Dokumente nach ausländischem Recht, die als dem Basisinformationsblatt gleichwertig anerkannt werden
 
-- 1. Basisinformationsblätter nach der Verordnung (EU) Nr. 1286/2014[^61] und der Delegierten Verordnung (EU) 2017/653[^62]
-- 2. …
-- 3. …
-- 4. …
+- 1. Basisinformationsblätter nach der Verordnung (EU) Nr. 1286/2014[^63] und der Delegierten Verordnung (EU) 2017/653[^64]
+- 2. ...
+- 3. ...
+- 4. ...
 
 Anhang 11
 
@@ -3133,7 +3133,7 @@ Anhang 11
 
 # Änderung anderer Erlasse
 
-…[^63]
+...[^65]
 
 [^1]: SR 950.1
 [^2]: SR 952.0
@@ -3142,59 +3142,61 @@ Anhang 11
 [^5]: SR 311.0
 [^6]: SR 172.041.1
 [^7]: SR 958.1
-[^8]: SR 956.122
-[^9]: SR 172.041.1
-[^10]: SR 958.1
-[^11]: SR 955.0
-[^12]: SR 954.1
-[^13]: AS 1997 68
-[^14]: SR 951.31
-[^15]: AS 2013 585
-[^16]: AS 2013 585
+[^8]: Fassung gemäss Ziff. I 4 der V vom 18. Juni 2021 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 400).
+[^9]: Ausdruck gemäss Ziff. I 4 der V vom 18. Juni 2021 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 400). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^10]: SR 956.122
+[^11]: SR 172.041.1
+[^12]: SR 958.1
+[^13]: SR 955.0
+[^14]: SR 954.1
+[^15]: AS 1997 68
+[^16]: SR 951.31
 [^17]: AS 2013 585
-[^18]: SR 956.1
+[^18]: AS 2013 585
 [^19]: AS 2013 585
-[^20]: AS 2013 585
-[^21]: AS 1997 68
-[^22]: SR 951.31
-[^23]: AS 2013 585
-[^24]: AS 2013 585
+[^20]: SR 956.1
+[^21]: AS 2013 585
+[^22]: AS 2013 585
+[^23]: AS 1997 68
+[^24]: SR 951.31
 [^25]: AS 2013 585
-[^26]: SR 956.1
+[^26]: AS 2013 585
 [^27]: AS 2013 585
-[^28]: SR 220
-[^29]: AS 2007 4791
-[^30]: AS 27 317
-[^31]: SR 951.311
-[^32]: AS 2013 607
-[^33]: AS 2011 3177
-[^34]: SR 951.31
-[^35]: AS 2013 585
-[^36]: SR 220
-[^37]: SR 221.302
-[^38]: SR 221.302.3
-[^39]: SR 958.1
-[^40]: SR 958.111
-[^41]: SR 221.302
-[^42]: SR 221.302.34
-[^43]: SR 220
-[^44]: SR 221.302.3
-[^45]: SR 221.302
+[^28]: SR 956.1
+[^29]: AS 2013 585
+[^30]: SR 220
+[^31]: AS 2007 4791
+[^32]: AS 27 317
+[^33]: SR 951.311
+[^34]: AS 2013 607
+[^35]: AS 2011 3177
+[^36]: SR 951.31
+[^37]: AS 2013 585
+[^38]: SR 220
+[^39]: SR 221.302
+[^40]: SR 221.302.3
+[^41]: SR 958.1
+[^42]: SR 958.111
+[^43]: SR 221.302
+[^44]: SR 221.302.34
+[^45]: SR 220
 [^46]: SR 221.302.3
-[^47]: SR 220
-[^48]: SR 220
-[^49]: SR 221.302
-[^50]: SR 221.302.3
-[^51]: SR 958.1
-[^52]: SR 958.111
-[^53]: SR 220
-[^54]: SR 221.302
-[^55]: SR 221.302.3
-[^56]: SR 958.1
-[^57]: SR 958.111
-[^58]: SR 951.31
-[^59]: SR 951.311
-[^60]: Alternativ können im gesamten Basisinformationsblatt auch die Bezeichnungen «Anleger», «Investor» oder «Privatkunde» verwendet werden.
-[^61]: Verordnung (EU) Nr. 1286/2014 des Europäischen Parlaments und des Rates über Basisinformationsblätter für verpackte Anlageprodukte für Kleinanleger und Versicherungsanlageprodukte (PRIIP), Abl. L 352/1 vom 9.12.2014.
-[^62]: Delegierte Verordnung (EU) 2017/653 der Kommission zur Ergänzung der Verordnung (EU) Nr. 1286/2014 des Europäischen Parlaments und des Rates über Basisinformationsblätter für verpackte Anlageprodukte für Kleinanleger und Versicherungsanlageprodukte (PRIIP) durch technische Regulierungsstandards in Bezug auf die Darstellung, den Inhalt, die Überprüfung und die Überarbeitung dieser Basisinformationsblätter sowie die Bedingungen für die Erfüllung der Verpflichtung zu ihrer Bereitstellung, Abl. L 100/1 vom 12.4.2017.
-[^63]: Die Änderungen können unter AS 2019 4459 konsultiert werden.
+[^47]: SR 221.302
+[^48]: SR 221.302.3
+[^49]: SR 220
+[^50]: SR 220
+[^51]: SR 221.302
+[^52]: SR 221.302.3
+[^53]: SR 958.1
+[^54]: SR 958.111
+[^55]: SR 220
+[^56]: SR 221.302
+[^57]: SR 221.302.3
+[^58]: SR 958.1
+[^59]: SR 958.111
+[^60]: SR 951.31
+[^61]: SR 951.311
+[^62]: Alternativ können im gesamten Basisinformationsblatt auch die Bezeichnungen «Anleger», «Investor» oder «Privatkunde» verwendet werden.
+[^63]: Verordnung (EU) Nr. 1286/2014 des Europäischen Parlaments und des Rates über Basisinformationsblätter für verpackte Anlageprodukte für Kleinanleger und Versicherungsanlageprodukte (PRIIP), Abl. L 352/1 vom 9.12.2014.
+[^64]: Delegierte Verordnung (EU) 2017/653 der Kommission zur Ergänzung der Verordnung (EU) Nr. 1286/2014 des Europäischen Parlaments und des Rates über Basisinformationsblätter für verpackte Anlageprodukte für Kleinanleger und Versicherungsanlageprodukte (PRIIP) durch technische Regulierungsstandards in Bezug auf die Darstellung, den Inhalt, die Überprüfung und die Überarbeitung dieser Basisinformationsblätter sowie die Bedingungen für die Erfüllung der Verpflichtung zu ihrer Bereitstellung, Abl. L 100/1 vom 12.4.2017.
+[^65]: Die Änderungen können unter AS 2019 4459 konsultiert werden.

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/759"
 title: "Ordinanza del 6 novembre 2019 sui servizi finanziari (OSerFi)"
 short: "OSerFi"
 lang: "it"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/759/20200101/it/xml/fedlex-data-admin-ch-eli-cc-2019-759-20200101-it-xml-1.xml"
+version: "2021-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/759/20210801/it/xml/fedlex-data-admin-ch-eli-cc-2019-759-20210801-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sui servizi finanziari
 
 (OSerFi)
 
-del 6 novembre 2019 (Stato 1° gennaio 2020)
+del 6 novembre 2019 (Stato 1° agosto 2021)
 
 Il Consiglio federale svizzero,
 
@@ -593,18 +593,18 @@ Se non è incluso nel prospetto, il consenso all’utilizzazione di un prospetto
 
 <sup>3</sup> Nel caso delle offerte pubbliche di scambio, sono considerate equivalenti le indicazioni contenute in un prospetto dell’offerta redatto secondo l’articolo 127 della legge del 19 giugno 2015[^7] sull’infrastruttura finanziaria (LInFi). Per garantire l’equivalenza, l’organo di verifica può esigere dall’emittente, qualora le circostanze lo permettano, di presentare le modifiche sostanziali della struttura fornendo informazioni finanziarie proforma.
 
-###### Art. 47 Eccezione per i valori mobiliari ammessi presso una sede di negoziazione svizzera (art. 37 cpv. 2 e 38 cpv. 2 LSerFi)
+###### Art. 47[^8] Eccezione per i valori mobiliari ammessi presso una sede di negoziazione svizzera o presso sistemi di negoziazione TRD (art. 37 cpv. 2 e 38 cpv. 2 LSerFi)
 
-L’obbligo di pubblicare un ulteriore prospetto non si applica all’ammissione al commercio di valori mobiliari già ammessi al commercio presso un’altra sede di negoziazione svizzera.
+L’obbligo di pubblicare un ulteriore prospetto non si applica all’ammissione al commercio di valori mobiliari già ammessi al commercio presso un’altra sede di negoziazione svizzera o un altro sistema di negoziazione svizzero per valori mobiliari da tecnologia di registro distribuito (sistema di negoziazione TRD).
 
-###### Art. 48 Sede di negoziazione estera riconosciuta (art. 38 cpv. 1 lett. c e 47 cpv. 2 lett. c LSerFi)
+###### Art. 48 Sede di negoziazione o sistema di negoziazione TRD[^9] estera riconosciuta (art. 38 cpv. 1 lett. c e 47 cpv. 2 lett. c LSerFi)
 
 <sup>1</sup>
 
-Ai fini della presente ordinanza e del titolo terzo LSerFi, per sede di negoziazione estera riconosciuta si intende qualsiasi sede di negoziazione estera la cui regolamentazione, vigilanza e trasparenza sono state riconosciute come adeguate:
+Ai fini della presente ordinanza e del titolo terzo LSerFi, per sede di negoziazione o sistema di negoziazione TRD estera riconosciuta si intende qualsiasi sede di negoziazione o sistema di negoziazione TRD estera la cui regolamentazione, vigilanza e trasparenza sono state riconosciute come adeguate:
 
-- a. per l’ammissione al commercio: dalla sede di negoziazione svizzera; o
-- b. per un’offerta pubblica senza ammissione al commercio: da una sede di negoziazione svizzera o da un organo di verifica.
+- a. per l’ammissione al commercio: dalla sede di negoziazione o sistema di negoziazione TRD svizzera; o
+- b. per un’offerta pubblica senza ammissione al commercio: da una sede di negoziazione o sistema di negoziazione TRD svizzera o da un organo di verifica.
 
 <sup>2</sup> Il riconoscimento di cui al capoverso 1 può essere limitato a determinati segmenti di negoziazione.
 
@@ -614,7 +614,7 @@ Ai fini della presente ordinanza e del titolo terzo LSerFi, per sede di negoziaz
 
 Le seguenti eccezioni all’obbligo di pubblicare un prospetto si applicano anche all’ammissione al commercio:
 
-- a. articolo 37 capoverso 1 lettere a–g LSerFi, se valori mobiliari della medesima categoria sono già ammessi al commercio presso una sede di negoziazione svizzera o una sede di negoziazione estera riconosciuta;
+- a. articolo 37 capoverso 1 lettere a–g LSerFi, se valori mobiliari della medesima categoria sono già ammessi al commercio presso una sede di negoziazione o sistema di negoziazione TRD svizzera o una sede di negoziazione o sistema di negoziazione TRD estera riconosciuta;
 - b. articolo 37 capoverso 1 lettere h e l LSerFi.
 
 ### Sezione 2: Requisiti
@@ -633,8 +633,8 @@ Le seguenti eccezioni all’obbligo di pubblicare un prospetto si applicano anch
 
 Gli emittenti, i garanti o i prestatori di cauzioni devono applicare uno standard di presentazione dei conti che sia riconosciuto:
 
-- a. per l’ammissione al commercio: dalla pertinente sede di negoziazione svizzera; o
-- b. per un’offerta pubblica senza ammissione al commercio: da una sede di negoziazione svizzera o dall’organo di verifica incaricato della verifica.
+- a. per l’ammissione al commercio: dalla pertinente sede di negoziazione o sistema di negoziazione TRD svizzera; o
+- b. per un’offerta pubblica senza ammissione al commercio: da una sede di negoziazione o sistema di negoziazione TRD svizzera o dall’organo di verifica incaricato della verifica.
 
 <sup>2</sup> Le sedi di negoziazione svizzere e gli organi di verifica tengono e pubblicano un elenco degli standard di presentazione dei conti da loro generalmente riconosciuti.
 
@@ -749,7 +749,7 @@ Gli emittenti ai sensi dell’articolo 47 capoverso 2 lettera c LSerFi sono emit
 
 ###### Art. 60 Prospetti da sottoporre a verifica dopo la pubblicazione (art. 51 cpv. 2 LSerFi)
 
-<sup>1</sup> I valori mobiliari il cui prospetto deve essere sottoposto a verifica soltanto dopo la pubblicazione secondo l’articolo 51 capoverso 2 LSerFi sono designati nell’allegato 7. Per i valori mobiliari che prevedono la conversione in altri valori mobiliari o l’acquisto di altri valori mobiliari si richiede che gli altri valori mobiliari siano già ammessi al commercio presso una sede di negoziazione svizzera o una sede di negoziazione estera riconosciuta.
+<sup>1</sup> I valori mobiliari il cui prospetto deve essere sottoposto a verifica soltanto dopo la pubblicazione secondo l’articolo 51 capoverso 2 LSerFi sono designati nell’allegato 7. Per i valori mobiliari che prevedono la conversione in altri valori mobiliari o l’acquisto di altri valori mobiliari si richiede che gli altri valori mobiliari siano già ammessi al commercio presso una sede di negoziazione o sistema di negoziazione TRD svizzera o una sede di negoziazione o sistema di negoziazione TRD estera riconosciuta.
 
 <sup>2</sup> L’indicazione ai sensi dell’articolo 40 capoverso 5 LSerFi deve figurare sul frontespizio del prospetto.
 
@@ -775,7 +775,7 @@ Gli emittenti ai sensi dell’articolo 47 capoverso 2 lettera c LSerFi sono emit
 
 <sup>2</sup> Per informazioni più importanti si intendono le indicazioni secondo gli allegati 1–5 significative per la decisione di investimento degli investitori. Esse sono disponibili se sono accessibili al pubblico o se possono essere rese accessibili.
 
-<sup>3</sup> Per gli emittenti, i garanti o i prestatori di cauzioni i cui titoli di partecipazione o titoli di credito sono ammessi al commercio presso una sede di negoziazione svizzera o una sede di negoziazione estera riconosciuta, si presume che le informazioni più importanti relative all’emittente siano disponibili. Le sedi di negoziazione svizzere possono stabilire la non applicabilità della presunzione per i propri segmenti di negoziazione caratterizzati da scarsa trasparenza.
+<sup>3</sup> Per gli emittenti, i garanti o i prestatori di cauzioni i cui titoli di partecipazione o titoli di credito sono ammessi al commercio presso una sede di negoziazione o sistema di negoziazione TRD svizzera o una sede di negoziazione o sistema di negoziazione TRD estera riconosciuta, si presume che le informazioni più importanti relative all’emittente siano disponibili. Le sedi di negoziazione svizzere possono stabilire la non applicabilità della presunzione per i propri segmenti di negoziazione caratterizzati da scarsa trasparenza.
 
 <sup>4</sup> La conferma di cui al presente articolo deve essere inoltrata all’organo di verifica unitamente al prospetto da sottoporre a verifica.
 
@@ -789,7 +789,7 @@ Gli emittenti ai sensi dell’articolo 47 capoverso 2 lettera c LSerFi sono emit
 
 <sup>3</sup> Per il momento della chiusura definitiva di un’offerta secondo l’articolo 56 capoverso 1 LSerFi è determinante l’intenzione dell’offerente e quella delle banche e società di intermediazione mobiliare direttamente coinvolte nell’offerta.
 
-<sup>4</sup> La comunicazione secondo le regole della sede di negoziazione svizzera o estera interessata di fatti che potrebbero influenzare i corsi può essere notificata sotto forma di supplemento secondo l’articolo 64 lettera b. Questo supplemento deve essere pubblicato contestualmente alla notificazione all’organo di verifica.
+<sup>4</sup> La comunicazione secondo le regole della sede di negoziazione o sistema di negoziazione TRD svizzera o estera interessata di fatti che potrebbero influenzare i corsi può essere notificata sotto forma di supplemento secondo l’articolo 64 lettera b. Questo supplemento deve essere pubblicato contestualmente alla notificazione all’organo di verifica.
 
 <sup>5</sup> Anziché prorogare il termine dell’offerta, nelle condizioni dell’offerta l’offerente può concedere agli investitori la possibilità di ritirare le sottoscrizioni e le promesse di acquisto entro due giorni dalla chiusura definitiva dell’offerta pubblica.
 
@@ -831,7 +831,7 @@ Il termine decorre dalla ricezione della richiesta di verifica del prospetto com
 In occasione della verifica del suo prospetto (art. 51 cpv. 1 LSerFi), l’emittente non è considerato nuovo se:
 
 - a. nei tre anni precedenti ha inoltrato per verifica all’organo di verifica al quale è stata chiesta l’approvazione un prospetto per i valori mobiliari da lui emessi o garantiti; o
-- b. al momento della presentazione della richiesta, i valori mobiliari da lui emessi o garantiti sono ammessi al commercio presso una sede di negoziazione svizzera.
+- b. al momento della presentazione della richiesta, i valori mobiliari da lui emessi o garantiti sono ammessi al commercio presso una sede di negoziazione o sistema di negoziazione TRD svizzera.
 
 <sup>2</sup> Se gli impegni derivanti da valori mobiliari sono garantiti da un terzo, le condizioni di cui al capoverso 1 possono essere adempiute anche da questo terzo.
 
@@ -847,7 +847,7 @@ In occasione della verifica del suo prospetto (art. 51 cpv. 1 LSerFi), l’emitt
 
 <sup>4</sup>
 
-Se il prospetto estero è considerato approvato ai sensi del capoverso 3, al più tardi al momento dell’apertura dell’offerta pubblica in Svizzera o dell’ammissione al commercio dei relativi valori mobiliari presso una sede di negoziazione svizzera, esso deve essere:
+Se il prospetto estero è considerato approvato ai sensi del capoverso 3, al più tardi al momento dell’apertura dell’offerta pubblica in Svizzera o dell’ammissione al commercio dei relativi valori mobiliari presso una sede di negoziazione o sistema di negoziazione TRD svizzera, esso deve essere:
 
 - a. annunciato a un organo di verifica affinché sia iscritto nell’elenco di cui all’articolo 64 capoverso 5 LSerFi;
 - b. depositato presso un organo di verifica;
@@ -944,7 +944,7 @@ La delega deve essere convenuta in forma scritta o in un’altra forma che ne co
 
 ###### Art. 76 Costi dell’abilitazione (art. 52 LSerFi)
 
-L’organo di verifica sostiene, conformemente all’ordinanza del 15 ottobre 2008[^8] sugli emolumenti e sulle tasse della FINMA, i costi:
+L’organo di verifica sostiene, conformemente all’ordinanza del 15 ottobre 2008[^10] sugli emolumenti e sulle tasse della FINMA, i costi:
 
 - a. della procedura di abilitazione;
 - b. della procedura di adozione dei provvedimenti necessari per colmare le lacune;
@@ -961,7 +961,7 @@ c. della procedura di revoca dell’abilitazione.
 
 <sup>1</sup> Chi occasiona una decisione dell’organo di verifica o chiede una prestazione dell’organo di verifica deve pagare un emolumento.
 
-<sup>2</sup> Se la presente ordinanza non dispone altrimenti, si applicano le disposizioni dell’ordinanza generale dell’8 settembre 2004[^9] sugli emolumenti.
+<sup>2</sup> Se la presente ordinanza non dispone altrimenti, si applicano le disposizioni dell’ordinanza generale dell’8 settembre 2004[^11] sugli emolumenti.
 
 ###### Art. 79 Aliquote degli emolumenti (art. 57 cpv. 2 LSerFi)
 
@@ -1026,7 +1026,7 @@ Oltre ai valori mobiliari di cui all’articolo 59 capoverso 1 LSerFi sono equip
 - c. le opzioni di collaboratori su titoli di partecipazione del datore di lavoro o di un’impresa ad esso legata;
 - d. le distribuzioni di dividendi sotto forma di diritti su azioni.
 
-<sub>2</sub> Sono considerati titoli di credito aventi carattere di derivati i derivati e i titoli di credito il cui profilo di profitti e perdite è strutturato come quello di un derivato secondo l’articolo 2 lettera c LInFi[^10].
+<sub>2</sub> Sono considerati titoli di credito aventi carattere di derivati i derivati e i titoli di credito il cui profilo di profitti e perdite è strutturato come quello di un derivato secondo l’articolo 2 lettera c LInFi[^12].
 
 <sup>3</sup>
 
@@ -1101,7 +1101,7 @@ L’elenco dei prospetti e dei supplementi di cui all’articolo 64 capoverso 5 
 
 ###### Art. 94 Modifiche dei diritti connessi ai valori mobiliari (art. 67 LSerFi)
 
-<sup>1</sup> Se le condizioni di emissione di valori mobiliari offerti al pubblico in Svizzera sulla base di un prospetto e non ammessi al commercio presso una sede di negoziazione svizzera o una sede di negoziazione estera riconosciuta non prevedono disposizioni concernenti la forma della comunicazione di modifiche dei diritti connessi ai valori mobiliari, tali modifiche devono essere pubblicate nella forma in cui è stato pubblicato il prospetto.
+<sup>1</sup> Se le condizioni di emissione di valori mobiliari offerti al pubblico in Svizzera sulla base di un prospetto e non ammessi al commercio presso una sede di negoziazione o sistema di negoziazione TRD svizzera o una sede di negoziazione o sistema di negoziazione TRD estera riconosciuta non prevedono disposizioni concernenti la forma della comunicazione di modifiche dei diritti connessi ai valori mobiliari, tali modifiche devono essere pubblicate nella forma in cui è stato pubblicato il prospetto.
 
 <sup>2</sup> I termini per la comunicazione secondo il capoverso 1 si fondano sulle condizioni relative ai valori mobiliari in questione.
 
@@ -1197,7 +1197,7 @@ La modifica di altri atti normativi è disciplinata nell’allegato 11.
 
 <sup>1</sup> I fornitori di servizi finanziari devono adempiere l’obbligo di classificazione dei clienti entro due anni dall’entrata in vigore della presente ordinanza.
 
-<sup>2</sup> Anche se non dispongono ancora di un’autorizzazione della FINMA di cui all’articolo 5 capoverso 1 della legge del 15 giugno 2018[^11] sugli istituti finanziari, i gestori patrimoniali affiliati a un organismo di autodisciplina di cui all’articolo 24 della legge del 10 ottobre 1997[^12] sul riciclaggio di denaro e iscritti nel registro di commercio possono essere classificati clienti professionali di cui all’articolo 4 capoverso 3 lettera a LSerFi.
+<sup>2</sup> Anche se non dispongono ancora di un’autorizzazione della FINMA di cui all’articolo 5 capoverso 1 della legge del 15 giugno 2018[^13] sugli istituti finanziari, i gestori patrimoniali affiliati a un organismo di autodisciplina di cui all’articolo 24 della legge del 10 ottobre 1997[^14] sul riciclaggio di denaro e iscritti nel registro di commercio possono essere classificati clienti professionali di cui all’articolo 4 capoverso 3 lettera a LSerFi.
 
 ###### Art. 104 Conoscenze richieste (art. 6 LSerFi)
 
@@ -1213,18 +1213,18 @@ I consulenti alla clientela devono adempiere i requisiti relativi alle conoscenz
 
 Fino alla data di cui al capoverso 2, ai fornitori di servizi finanziari in questione si applicano le norme di comportamento secondo:
 
-- a. l’articolo 11 della legge del 24 marzo 1995[^13] sulle borse;
-- b. l’articolo 20 della legge del 23 giugno 2006[^14] sugli investimenti collettivi (LICol) nella versione del 1° marzo 2013[^15];
+- a. l’articolo 11 della legge del 24 marzo 1995[^15] sulle borse;
+- b. l’articolo 20 della legge del 23 giugno 2006[^16] sugli investimenti collettivi (LICol) nella versione del 1° marzo 2013[^17];
 - c. gli articoli 21–23 LICol;
-- d. l’articolo 24 LICol nella versione del 1° gennaio 2014[^16];
-- e. l’articolo 120 capoverso 4 LICol nella versione del 1° marzo 2013[^17];
-- f. l’autodisciplina riconosciuta come standard minimo dalla FINMA secondo l’articolo 7 capoversi 1 e 3 LFINMA[^18] per i servizi finanziari e le offerte di investimenti collettivi di capitale.
+- d. l’articolo 24 LICol nella versione del 1° gennaio 2014[^18];
+- e. l’articolo 120 capoverso 4 LICol nella versione del 1° marzo 2013[^19];
+- f. l’autodisciplina riconosciuta come standard minimo dalla FINMA secondo l’articolo 7 capoversi 1 e 3 LFINMA[^20] per i servizi finanziari e le offerte di investimenti collettivi di capitale.
 
-<sup>4</sup> Il mantenimento in vigore degli articoli 24 capoverso 2 e 120 capoverso 4 LICol non comporta ulteriori obblighi secondo il capoverso 3 del presente articolo in relazione ai servizi finanziari e alle offerte che secondo l’articolo 3 capoversi 1 e 2 lettere a–c LICol nella versione del 1° marzo 2013[^19] non sono considerati distribuzione.
+<sup>4</sup> Il mantenimento in vigore degli articoli 24 capoverso 2 e 120 capoverso 4 LICol non comporta ulteriori obblighi secondo il capoverso 3 del presente articolo in relazione ai servizi finanziari e alle offerte che secondo l’articolo 3 capoversi 1 e 2 lettere a–c LICol nella versione del 1° marzo 2013[^21] non sono considerati distribuzione.
 
 <sup>5</sup> Con l’entrata in vigore del presente articolo i contratti di distribuzione esistenti secondo la LICol non decadono.
 
-<sup>6</sup> Trascorsi due anni dall’entrata in vigore della presente ordinanza, non sono più ammesse le operazioni non coperte effettuate con strumenti finanziari di clienti che hanno concluso un contratto scritto di gestione patrimoniale nonché di privati facoltosi che secondo l’articolo 10 capoverso 3<sup>bis</sup> LICol nella versione del 1° giugno 2013[^20] hanno dichiarato per scritto di voler essere considerati investitori qualificati.
+<sup>6</sup> Trascorsi due anni dall’entrata in vigore della presente ordinanza, non sono più ammesse le operazioni non coperte effettuate con strumenti finanziari di clienti che hanno concluso un contratto scritto di gestione patrimoniale nonché di privati facoltosi che secondo l’articolo 10 capoverso 3<sup>bis</sup> LICol nella versione del 1° giugno 2013[^22] hanno dichiarato per scritto di voler essere considerati investitori qualificati.
 
 ###### Art. 106 Organizzazione (art. 21–27 LSerFi)
 
@@ -1236,14 +1236,14 @@ Fino alla data di cui al capoverso 2, ai fornitori di servizi finanziari in ques
 
 Fino alla data di cui al capoverso 2, ai fornitori di servizi finanziari in questione si applicano le disposizioni sull’organizzazione secondo:
 
-- a. l’articolo 11 della legge del 24 marzo 1995[^21] sulle borse;
-- b. l’articolo 20 LICol[^22] nella versione del 1° marzo 2013[^23];
+- a. l’articolo 11 della legge del 24 marzo 1995[^23] sulle borse;
+- b. l’articolo 20 LICol[^24] nella versione del 1° marzo 2013[^25];
 - c. gli articoli 21–23 LICol;
-- d. l’articolo 24 LICol nella versione del 1° gennaio 2014[^24];
-- e. l’articolo 120 capoverso 4 LICol nella versione del 1° marzo 2013[^25];
-- f. l’autodisciplina riconosciuta come standard minimo dalla FINMA secondo l’articolo 7 capoversi 1 e 3 LFINMA[^26] per i servizi finanziari e le offerte di investimenti collettivi di capitale.
+- d. l’articolo 24 LICol nella versione del 1° gennaio 2014[^26];
+- e. l’articolo 120 capoverso 4 LICol nella versione del 1° marzo 2013[^27];
+- f. l’autodisciplina riconosciuta come standard minimo dalla FINMA secondo l’articolo 7 capoversi 1 e 3 LFINMA[^28] per i servizi finanziari e le offerte di investimenti collettivi di capitale.
 
-<sup>4</sup> Il mantenimento in vigore degli articoli 24 capoverso 2 e 120 capoverso 4 LICol non comporta ulteriori obblighi secondo il capoverso 3 del presente articolo in relazione ai servizi finanziari e alle offerte che secondo l’articolo 3 capoversi 1 e 2 lettere a–c LICol nella versione del 1° marzo 2013[^27] non sono considerati distribuzione.
+<sup>4</sup> Il mantenimento in vigore degli articoli 24 capoverso 2 e 120 capoverso 4 LICol non comporta ulteriori obblighi secondo il capoverso 3 del presente articolo in relazione ai servizi finanziari e alle offerte che secondo l’articolo 3 capoversi 1 e 2 lettere a–c LICol nella versione del 1° marzo 2013[^29] non sono considerati distribuzione.
 
 <sup>5</sup> Con l’entrata in vigore del presente articolo i contratti di distribuzione esistenti secondo la LICol non decadono.
 
@@ -1257,25 +1257,25 @@ Se al momento dell’entrata in vigore della LSerFi non esiste un organo di medi
 
 ###### Art. 109 Prospetto per valori mobiliari (art. 95 LSerFi)
 
-<sup>1</sup> Ai valori mobiliari oggetto di un’offerta pubblica o di cui è richiesta l’ammissione al commercio presso una sede di negoziazione, l’obbligo di pubblicare un prospetto approvato si applica sei mesi dopo l’abilitazione di un organo di verifica da parte della FINMA, ma non prima del 1° ottobre 2020.
+<sup>1</sup> Ai valori mobiliari oggetto di un’offerta pubblica o di cui è richiesta l’ammissione al commercio presso una sede di negoziazione o sistema di negoziazione TRD, l’obbligo di pubblicare un prospetto approvato si applica sei mesi dopo l’abilitazione di un organo di verifica da parte della FINMA, ma non prima del 1° ottobre 2020.
 
 <sup>2</sup>
 
 Fino a quel momento, se non è redatto un prospetto secondo la LSerFi, si applicano:
 
-- a. le disposizioni sul prospetto d’emissione contenute nel Codice delle obbligazioni (CO)[^28] nella versione del 16 dicembre 2005[^29] (art. 652*a*) e nella versione del 1° gennaio 1912[^30] (art. 1156), per le offerte pubbliche in Svizzera;
+- a. le disposizioni sul prospetto d’emissione contenute nel Codice delle obbligazioni (CO)[^30] nella versione del 16 dicembre 2005[^31] (art. 652*a*) e nella versione del 1° gennaio 1912[^32] (art. 1156), per le offerte pubbliche in Svizzera;
 - b. le prescrizioni sul prospetto secondo i regolamenti delle sedi di negoziazione in questione, per l’ammissione al commercio.
 
 ###### Art. 110 Foglio informativo di base per fondi immobiliari, fondi in valori mobiliari e altri fondi per investimenti tradizionali (art. 95 LSerFi)
 
 Per due anni dall’entrata in vigore della LSerFi è possibile:
 
-- a. per i fondi immobiliari offerti a clienti privati dopo l’entrata in vigore della LSerFi redigere e pubblicare, al posto di un foglio informativo di base secondo l’allegato 9, un prospetto semplificato ai sensi dell’allegato 2 dell’ordinanza del 22 novembre 2006[^31] sugli investimenti collettivi (OICol) nella versione del 1° marzo 2013[^32];
-- b. per i fondi in valori mobiliari e gli altri fondi per investimenti tradizionali offerti a clienti privati dopo l’entrata in vigore della LSerFi redigere e pubblicare, al posto di un foglio informativo di base secondo l’allegato 9, un prospetto semplificato (informazioni chiave per gli investitori) ai sensi dell’allegato 3 OICol nella versione del 15 luglio 2011[^33].
+- a. per i fondi immobiliari offerti a clienti privati dopo l’entrata in vigore della LSerFi redigere e pubblicare, al posto di un foglio informativo di base secondo l’allegato 9, un prospetto semplificato ai sensi dell’allegato 2 dell’ordinanza del 22 novembre 2006[^33] sugli investimenti collettivi (OICol) nella versione del 1° marzo 2013[^34];
+- b. per i fondi in valori mobiliari e gli altri fondi per investimenti tradizionali offerti a clienti privati dopo l’entrata in vigore della LSerFi redigere e pubblicare, al posto di un foglio informativo di base secondo l’allegato 9, un prospetto semplificato (informazioni chiave per gli investitori) ai sensi dell’allegato 3 OICol nella versione del 15 luglio 2011[^35].
 
 ###### Art. 111 Foglio informativo di base per prodotti strutturati e altri strumenti finanziari (art. 95 LSerFi)
 
-<sup>1</sup> Per i prodotti strutturati offerti a clienti privati dopo l’entrata in vigore della LSerFi, al posto di un foglio informativo di base secondo l’allegato 9, è possibile redigere e pubblicare, per due anni dall’entrata in vigore della LSerFi, un prospetto semplificato ai sensi dell’articolo 5 capoverso 2 LICol[^34] nella versione del 1° marzo 2013[^35].
+<sup>1</sup> Per i prodotti strutturati offerti a clienti privati dopo l’entrata in vigore della LSerFi, al posto di un foglio informativo di base secondo l’allegato 9, è possibile redigere e pubblicare, per due anni dall’entrata in vigore della LSerFi, un prospetto semplificato ai sensi dell’articolo 5 capoverso 2 LICol[^36] nella versione del 1° marzo 2013[^37].
 
 <sup>2</sup> Per gli altri strumenti finanziari offerti dopo l’entrata in vigore della LSerFi l’obbligo di pubblicare un foglio informativo di base si applica due anni dopo l’entrata in vigore della presente ordinanza.
 
@@ -1368,10 +1368,10 @@ Allegato 1
   - b. indicazioni su eventuali limitazioni del diritto di alienare per le persone di cui al numero 2.3.1;
   - c. eventuale precisazione secondo cui la data di riferimento di queste indicazioni non coincide con la data del prospetto;
   - d. eventuali modifiche sostanziali di queste indicazioni intervenute dalla data di riferimento.
-- 2.3.5 Organo di revisione o precisazione secondo cui l’emittente rinuncia alla revisione limitata di cui all’articolo 727*a* capoverso 2 CO[^36]
+- 2.3.5 Organo di revisione o precisazione secondo cui l’emittente rinuncia alla revisione limitata di cui all’articolo 727*a* capoverso 2 CO[^38]
   - a. Ragione sociale e indirizzo dell’organo di revisione abilitato per legge;
   - b. nome dell’autorità di sorveglianza dei revisori competente per l’organo di revisione;
-  - c. eventualmente evidenziare l’indicazione secondo cui l’impresa di revisione dell’emittente o di eventuali garanti o prestatori di cauzioni non è sottoposta alla sorveglianza da parte di un’autorità di sorveglianza dei revisori estera riconosciuta dal Consiglio federale secondo l’articolo 8 della legge del 16 dicembre 2005[^37] sui revisori (LSR) e l’allegato 2 dell’ordinanza del 22 agosto 2007[^38] sui revisori (OSRev) [×];
+  - c. eventualmente evidenziare l’indicazione secondo cui l’impresa di revisione dell’emittente o di eventuali garanti o prestatori di cauzioni non è sottoposta alla sorveglianza da parte di un’autorità di sorveglianza dei revisori estera riconosciuta dal Consiglio federale secondo l’articolo 8 della legge del 16 dicembre 2005[^39] sui revisori (LSR) e l’allegato 2 dell’ordinanza del 22 agosto 2007[^40] sui revisori (OSRev) [×];
   - d. indicare se per l’esercizio corrente è stato scelto un altro organo di revisione;
   - e. se durante il periodo di riferimento dei conti annuali pubblicati nel prospetto l’organo di revisione è stato destituito, non è stato rieletto o si è ritirato spontaneamente: indicare i relativi motivi.
 
@@ -1413,7 +1413,7 @@ Allegato 1
 - 2.6.1 Struttura del capitale
   - a. Indicazione dell’importo del capitale ordinario, approvato e condizionale alla data di riferimento del conto annuale;
   - b. numero, genere e valore nominale dei valori mobiliari con indicazione delle caratteristiche principali come il diritto al dividendo, i diritti di prelazione e diritti simili, segnalando la parte non versata sul capitale ordinario;
-  - c. eventualmente indicare se i diritti di partecipazione sono ammessi al commercio presso una sede di negoziazione.
+  - c. eventualmente indicare se i diritti di partecipazione sono ammessi al commercio presso una sede di negoziazione o sistema di negoziazione TRD.
 - 2.6.2 Diritti di voto
 - Presentazione della ripartizione dei diritti di voto e di eventuali limitazioni di questi diritti indicando clausole statutarie del gruppo e norme sulla concessione di deroghe, in particolare per i rappresentanti istituzionali degli aventi diritto di voto.
 - 2.6.3 Possibilità di modifica del capitale esistente
@@ -1438,7 +1438,7 @@ Allegato 1
 - 2.6.9 Titoli di partecipazione propri [◊][#]
 - Numero dei titoli di partecipazione propri detenuti dall’emittente stesso o su suo incarico, compresi i titoli di partecipazione propri detenuti da un’altra società in cui esso possiede la maggioranza delle quote.
 - 2.6.10 Azionisti importanti
-- Indicazioni secondo gli articoli 120 e 121 LInFi[^39] e le relative disposizioni di esecuzione dell’ordinanza FINMA del 3 dicembre 2015[^40] sull’infrastruttura finanziaria, sempre che siano note all’emittente.
+- Indicazioni secondo gli articoli 120 e 121 LInFi[^41] e le relative disposizioni di esecuzione dell’ordinanza FINMA del 3 dicembre 2015[^42] sull’infrastruttura finanziaria, sempre che siano note all’emittente.
 - 2.6.11 Partecipazioni incrociate
 - Partecipazioni incrociate, se la partecipazione al capitale o i diritti di voto superano per entrambe le parti il valore soglia del 5 per cento.
 - 2.6.12 Offerte pubbliche d’acquisto
@@ -1570,7 +1570,7 @@ Allegato 2
   - b. agevolazioni per emittenti secondo l’articolo 47 capoverso 2 lettera c LSerFi: [#];
   - c. agevolazione in caso di offerta pubblica senza ammissione al commercio: [×];
   - d. agevolazione in caso di ammissione al commercio senza offerta pubblica: [∞];
-  - e. agevolazione in caso di bassa capitalizzazione presso una sede di negoziazione: [±].
+  - e. agevolazione in caso di bassa capitalizzazione presso una sede di negoziazione o sistema di negoziazione TRD: [±].
 
 ### 0.2 Indicazioni sulla prima pagina
 
@@ -1587,7 +1587,7 @@ Allegato 2
 - 1.1.4 Ragione sociale dell’emittente e di eventuali garanti o prestatori di cauzioni
 - 1.1.5 Sede dell’emittente e di eventuali garanti o prestatori di cauzioni
 - 1.1.6 Forma giuridica dell’emittente e di eventuali garanti o prestatori di cauzioni
-- 1.1.7 Eventualmente evidenziare l’indicazione secondo cui l’impresa di revisione dell’emittente o di eventuali garanti o prestatori di cauzioni non è sottoposta alla sorveglianza da parte di un’autorità di sorveglianza dei revisori estera riconosciuta dal Consiglio federale secondo l’articolo 8 LSR[^41] e l’articolo 2 dell’ordinanza del 23 agosto 2017 sulla comunicazione ASR[^42] [×]
+- 1.1.7 Eventualmente evidenziare l’indicazione secondo cui l’impresa di revisione dell’emittente o di eventuali garanti o prestatori di cauzioni non è sottoposta alla sorveglianza da parte di un’autorità di sorveglianza dei revisori estera riconosciuta dal Consiglio federale secondo l’articolo 8 LSR[^43] e l’articolo 2 dell’ordinanza del 23 agosto 2017 sulla comunicazione ASR[^44] [×]
 - 1.1.8 Genere dei titoli di credito
 - 1.1.9 Se disponibile: codice identificativo dei titoli come il numero di valore o l’ISIN
 - 1.1.10 Nel caso di un’offerta pubblica: le indicazioni principali relative all’offerta
@@ -1634,10 +1634,10 @@ Allegato 2
   - c. membri di eventuali altri organi, compresa la loro composizione;
   - d. eventuali soci che rispondono personalmente, segnatamente in caso di società in accomandita per azioni;
   - e. soci fondatori in caso di società fondate da meno di cinque anni.
-- 2.3.2 Organo di revisione o precisazione secondo cui l’emittente rinuncia alla revisione limitata di cui all’articolo 727*a* capoverso 2 CO[^43]
+- 2.3.2 Organo di revisione o precisazione secondo cui l’emittente rinuncia alla revisione limitata di cui all’articolo 727*a* capoverso 2 CO[^45]
   - a. Ragione sociale e indirizzo dell’organo di revisione abilitato per legge;
   - b. nome dell’autorità di sorveglianza dei revisori competente per l’organo di revisione;
-  - c. eventualmente evidenziare l’indicazione secondo cui l’impresa di revisione dell’emittente o di eventuali garanti o prestatori di cauzioni non è sottoposta alla sorveglianza da parte di un’autorità di sorveglianza dei revisori estera riconosciuta dal Consiglio federale secondo l’articolo 8 LSR e l’allegato 2 OSRev[^44];
+  - c. eventualmente evidenziare l’indicazione secondo cui l’impresa di revisione dell’emittente o di eventuali garanti o prestatori di cauzioni non è sottoposta alla sorveglianza da parte di un’autorità di sorveglianza dei revisori estera riconosciuta dal Consiglio federale secondo l’articolo 8 LSR e l’allegato 2 OSRev[^46];
   - d. indicare se per l’esercizio corrente è stato scelto un altro organo di revisione;
   - e. se durante il periodo di riferimento dei conti annuali pubblicati nel prospetto l’organo di revisione è stato destituito, non è stato rieletto o si è ritirato spontaneamente: indicare i relativi motivi.
 - 2.3.3 Se l’emittente o un’eventuale garante o prestatore di cauzioni è un Paese, un Comune o un altro ente di diritto pubblico, occorre fornire le pertinenti indicazioni.
@@ -1663,7 +1663,7 @@ Allegato 2
 - 2.5.1 Struttura del capitale [#]
   - a. Indicazione dell’importo del capitale ordinario, approvato e condizionale alla data di riferimento del conto annuale;
   - b. numero, genere e valore nominale dei valori mobiliari con indicazione delle caratteristiche principali come i diritti di voto, il diritto al dividendo, i diritti di prelazione e diritti simili, segnalando la parte non versata sul capitale ordinario;
-  - c. eventuale indicazione che i diritti di partecipazione sono ammessi al commercio presso una sede di negoziazione.
+  - c. eventuale indicazione che i diritti di partecipazione sono ammessi al commercio presso una sede di negoziazione o sistema di negoziazione TRD.
 - 2.5.2 Prestiti in essere, per i quali è fornita una presentazione sommaria, sempre che quest’ultima non sia fuorviante [#]
 - Se rilevanti, prestiti in essere, facendo una distinzione tra prestiti garantiti tramite garanzie reali o in altro modo dall’emittente o da terzi e prestiti non garantiti, con indicazione del tasso d’interesse, della data di scadenza e della valuta.
 - 2.5.3 Titoli di partecipazione propri [#]
@@ -1776,14 +1776,14 @@ Allegato 2
 - 3.5.2 Sottostanti
 - *Sottostanti ammessi al commercio*
 -
-  Per quanto concerne le obbligazioni convertibili e le obbligazioni scambiabili che fanno riferimento a diritti di partecipazione già ammessi al commercio presso una sede di negoziazione svizzera o una sede di negoziazione estera riconosciuta:
+  Per quanto concerne le obbligazioni convertibili e le obbligazioni scambiabili che fanno riferimento a diritti di partecipazione già ammessi al commercio presso una sede di negoziazione o sistema di negoziazione TRD svizzera o una sede di negoziazione o sistema di negoziazione TRD estera riconosciuta:
   - a. ragione sociale e domicilio dell’emittente del sottostante;
   - b. codice identificativo del sottostante come il numero di valore o l’ISIN;
   - c. trasferibilità del sottostante ed eventuali limitazioni della negoziabilità nonché indicazione del genere di titolo (ad es. titolo nominativo);
   - d. indicazione del luogo dove sono reperibili informazioni sulla performance passata del sottostante;
   - e. indicazione del luogo dove sono reperibili gratuitamente, per l’intera durata dei valori mobiliari, i rapporti di gestione attuali dell’emittente del sottostante.
 - *Sottostanti non ammessi al commercio*
-- Se i diritti di partecipazione a cui fa riferimento un’obbligazione convertibile o un’obbligazione scambiabile non sono ammessi al commercio presso una sede di negoziazione svizzera o una sede di negoziazione estera riconosciuta e la loro ammissione al commercio non è richiesta contemporaneamente: indicazioni che consentono all’investitore di farsi un’opinione sui diritti di partecipazione.
+- Se i diritti di partecipazione a cui fa riferimento un’obbligazione convertibile o un’obbligazione scambiabile non sono ammessi al commercio presso una sede di negoziazione o sistema di negoziazione TRD svizzera o una sede di negoziazione o sistema di negoziazione TRD estera riconosciuta e la loro ammissione al commercio non è richiesta contemporaneamente: indicazioni che consentono all’investitore di farsi un’opinione sui diritti di partecipazione.
 
 ### 3.6 Obbligazioni a opzione
 
@@ -1888,7 +1888,7 @@ Allegato 3
 - 1.1.4 Ragione sociale dell’emittente e di eventuali garanti o prestatori di cauzioni
 - 1.1.5 Sede dell’emittente e di eventuali garanti o prestatori di cauzioni
 - 1.1.6 Forma giuridica dell’emittente e di eventuali garanti o prestatori di cauzioni
-- 1.1.7 Eventualmente evidenziare l’indicazione secondo cui l’impresa di revisione dell’emittente o di eventuali garanti o prestatori di cauzioni non è sottoposta alla sorveglianza da parte di un’autorità di sorveglianza dei revisori estera riconosciuta dal Consiglio federale secondo l’articolo 8 LSR[^45] e l’allegato 2 OSRev[^46] [×]
+- 1.1.7 Eventualmente evidenziare l’indicazione secondo cui l’impresa di revisione dell’emittente o di eventuali garanti o prestatori di cauzioni non è sottoposta alla sorveglianza da parte di un’autorità di sorveglianza dei revisori estera riconosciuta dal Consiglio federale secondo l’articolo 8 LSR[^47] e l’allegato 2 OSRev[^48] [×]
 - 1.1.8 Genere di valori mobiliari
 - 1.1.9 Se disponibile: codice identificativo dei titoli come il numero di valore o l’ISIN
 - 1.1.10 Nel caso di un’offerta pubblica: le indicazioni principali relative all’offerta
@@ -1935,7 +1935,7 @@ Allegato 3
   - c. membri di eventuali altri organi, compresa la loro composizione;
   - d. eventuali soci che rispondono personalmente, segnatamente in caso di società in accomandita per azioni;
   - e. soci fondatori in caso di società fondate da meno di cinque anni.
-- 2.3.2 Organo di revisione o precisazione secondo cui l’emittente rinuncia alla revisione limitata di cui all’articolo 727*a* capoverso 2 CO[^47]
+- 2.3.2 Organo di revisione o precisazione secondo cui l’emittente rinuncia alla revisione limitata di cui all’articolo 727*a* capoverso 2 CO[^49]
   - a. Nome o ragione sociale e indirizzo dell’organo di revisione abilitato per legge;
   - b. indicare se per l’esercizio corrente è stato scelto un altro organo di revisione;
   - c. se durante il periodo di riferimento dei conti annuali pubblicati nel prospetto l’organo di revisione è stato destituito, non è stato rieletto o si è ritirato spontaneamente: indicare i relativi motivi.
@@ -1961,7 +1961,7 @@ Allegato 3
 - 2.5.1 Struttura del capitale [#]
   - a. Indicazione dell’importo del capitale ordinario, approvato e condizionale alla data di riferimento del conto annuale;
   - b. numero, genere e valore nominale dei valori mobiliari con indicazione delle caratteristiche principali come i diritti di voto, il diritto al dividendo, i diritti di prelazione e diritti simili, segnalando la parte non versata sul capitale ordinario;
-  - c. eventuale indicazione che i diritti di partecipazione sono ammessi al commercio presso una sede di negoziazione.
+  - c. eventuale indicazione che i diritti di partecipazione sono ammessi al commercio presso una sede di negoziazione o sistema di negoziazione TRD.
 - 2.5.2 Prestiti in essere, per i quali è fornita una presentazione sommaria, sempre che quest’ultima non sia fuorviante [#]
   - [tab] Se rilevanti, prestiti in essere, facendo una distinzione tra prestiti garantiti tramite garanzie reali o in altro modo dall’emittente o da terzi e prestiti non garantiti con indicazione del tasso d’interesse, della data di scadenza e della valuta.
 - 2.5.3 Titoli di partecipazione propri [#]
@@ -2050,7 +2050,7 @@ Allegato 3
 - 3.3.1 Indicazioni generali
   - a. Denominazione generale dei sottostanti e breve descrizione degli stessi se non è disponibile una descrizione accessibile al pubblico;
   - b. ISIN dei sottostanti se disponibile; in caso contrario un’altra caratteristica univoca di identificazione;
-  - c. se i sottostanti sono negoziati presso una sede di negoziazione, indicare il nome della sede di negoziazione; in caso contrario indicare dove il pubblico può consultare il prezzo dei sottostanti.
+  - c. se i sottostanti sono negoziati presso una sede di negoziazione o sistema di negoziazione TRD, indicare il nome della sede di negoziazione o sistema di negoziazione TRD; in caso contrario indicare dove il pubblico può consultare il prezzo dei sottostanti.
 - 3.3.2 Indicazioni supplementari per i valori mobiliari su diritti di partecipazione o diritti di credito
   - a. Eventualmente indicare se è prevista la fornitura dei sottostanti e se la trasferibilità di questi ultimi è limitata;
   - b. indicazione del luogo dove sono reperibili gratuitamente, per l’intera durata dei valori mobiliari, i rapporti di gestione attuali degli emittenti dei sottostanti se tali rapporti non sono disponibili né reperibili sul sito Internet dell’emittente dei sottostanti.
@@ -2130,7 +2130,7 @@ Allegato 3
 
 - 3.10.1 Prezzi di emissione
 - Prezzo di emissione dei valori mobiliari.
-- 3.10.2 Restrizioni di vendita *(selling restric**tions)*
+- 3.10.2 Restrizioni di vendita *(selling restrictions)*
 - Evidenziare eventuali restrizioni di vendita previste dal diritto estero.
 
 ### 3.11 Imposte
@@ -2236,10 +2236,10 @@ Allegato 4
   - b. indicazioni su eventuali limitazioni del diritto di alienare per le persone di cui al numero 2.3.1;
   - c. eventuale precisazione secondo cui la data di riferimento di queste indicazioni non coincide con la data del prospetto;
   - d. eventuali modifiche sostanziali di queste indicazioni intervenute dalla data di riferimento.
-- 2.3.7 Organo di revisione o precisazione secondo cui l’emittente rinuncia alla revisione limitata di cui all’articolo 727*a* capoverso 2 CO[^48]
+- 2.3.7 Organo di revisione o precisazione secondo cui l’emittente rinuncia alla revisione limitata di cui all’articolo 727*a* capoverso 2 CO[^50]
   - a. Ragione sociale e indirizzo dell’organo di revisione abilitato per legge;
   - b. nome dell’autorità di sorveglianza dei revisori competente per l’organo di revisione;
-  - c. eventualmente evidenziare l’indicazione secondo cui l’impresa di revisione dell’emittente o di eventuali garanti o prestatori di cauzioni non è sottoposta alla sorveglianza da parte di un’autorità di sorveglianza dei revisori estera riconosciuta dal Consiglio federale secondo l’articolo 8 LSR[^49] e l’allegato 2 OSRev[^50] [×];
+  - c. eventualmente evidenziare l’indicazione secondo cui l’impresa di revisione dell’emittente o di eventuali garanti o prestatori di cauzioni non è sottoposta alla sorveglianza da parte di un’autorità di sorveglianza dei revisori estera riconosciuta dal Consiglio federale secondo l’articolo 8 LSR[^51] e l’allegato 2 OSRev[^52] [×];
   - d. indicare se per l’esercizio corrente è stato scelto un altro organo di revisione;
   - e. se durante il periodo di riferimento dei conti annuali pubblicati nel prospetto l’organo di revisione è stato destituito, non è stato rieletto o si è ritirato spontaneamente: indicare i relativi motivi.
 
@@ -2317,7 +2317,7 @@ Allegato 4
 - 2.6.1 Struttura del capitale
   - a. Importo del capitale ordinario, approvato e condizionale alla data di riferimento dell’ultimo conto annuale;
   - b. numero, genere e valore nominale dei valori mobiliari con indicazione delle caratteristiche principali come il diritto al dividendo, i diritti di prelazione e diritti simili, segnalando la parte non versata sul capitale ordinario;
-  - c. eventuale indicazione che i diritti di partecipazione sono ammessi al commercio presso una sede di negoziazione.
+  - c. eventuale indicazione che i diritti di partecipazione sono ammessi al commercio presso una sede di negoziazione o sistema di negoziazione TRD.
 - 2.6.2. Diritti di voto
 - Presentazione della ripartizione dei diritti di voto e di eventuali limitazioni di questi diritti indicando clausole statutarie del gruppo e norme sulla concessione di deroghe, in particolare per i rappresentanti istituzionali degli aventi diritto di voto.
 - 2.6.3 Possibilità di modifica del capitale esistente
@@ -2342,7 +2342,7 @@ Allegato 4
 - 2.6.9 Titoli di partecipazione propri [◊][#]
 - Numero dei titoli di partecipazione propri detenuti dall’emittente stesso o su suo incarico, compresi i titoli di partecipazione propri detenuti da un’altra società in cui esso possiede la maggioranza delle quote.
 - 2.6.10 Azionisti importanti
-- Indicazioni secondo gli articoli 120 e 121 LInFi[^51] e le relative disposizioni di esecuzione dell’ordinanza FINMA del 3 dicembre 2015[^52] sull’infrastruttura finanziaria, sempre che siano note all’emittente.
+- Indicazioni secondo gli articoli 120 e 121 LInFi[^53] e le relative disposizioni di esecuzione dell’ordinanza FINMA del 3 dicembre 2015[^54] sull’infrastruttura finanziaria, sempre che siano note all’emittente.
 - 2.6.11 Partecipazioni incrociate
 - Partecipazioni incrociate, se la partecipazione al capitale o i diritti di voto superano per entrambe le parti il 5 per cento.
 - 2.6.12 Offerte pubbliche d’acquisto [×]
@@ -2555,10 +2555,10 @@ Allegato 5
   - b. indicazioni su eventuali limitazioni del diritto di alienare per le persone di cui al numero 2.3.1;
   - c. eventuale precisazione secondo cui la data di riferimento di queste indicazioni non coincide con la data del prospetto;
   - d. eventuali modifiche sostanziali di queste indicazioni intervenute dalla data di riferimento.
-- 2.3.6 Organo di revisione o precisazione secondo cui l’emittente rinuncia alla revisione limitata di cui all’articolo 727*a* capoverso 2 CO[^53]
+- 2.3.6 Organo di revisione o precisazione secondo cui l’emittente rinuncia alla revisione limitata di cui all’articolo 727*a* capoverso 2 CO[^55]
   - a. Nome o ragione sociale e indirizzo dell’organo di revisione abilitato per legge;
   - b. nome dell’autorità di sorveglianza dei revisori competente per l’organo di revisione;
-  - c. eventualmente evidenziare l’indicazione secondo cui l’impresa di revisione dell’emittente o di eventuali garanti o prestatori di cauzioni non è sottoposta alla sorveglianza da parte di un’autorità di sorveglianza dei revisori estera riconosciuta dal Consiglio federale secondo l’articolo 8 LSR[^54] e l’allegato 2 OSRev[^55] [×];
+  - c. eventualmente evidenziare l’indicazione secondo cui l’impresa di revisione dell’emittente o di eventuali garanti o prestatori di cauzioni non è sottoposta alla sorveglianza da parte di un’autorità di sorveglianza dei revisori estera riconosciuta dal Consiglio federale secondo l’articolo 8 LSR[^56] e l’allegato 2 OSRev[^57] [×];
   - d. indicare se per l’esercizio corrente è stato scelto un altro organo di revisione;
   - e. se durante il periodo di riferimento dei conti annuali pubblicati nel prospetto l’organo di revisione è stato destituito, non è stato rieletto o si è ritirato spontaneamente: indicare i relativi motivi.
 - 2.3.7 Gestori dell’emittente
@@ -2622,7 +2622,7 @@ Allegato 5
 - 2.7.1 Struttura del capitale
   - a. Indicazione dell’importo del capitale ordinario, approvato e condizionale alla data di riferimento dell’ultimo conto annuale;
   - b. numero, genere e valore nominale dei valori mobiliari con indicazione delle caratteristiche principali come il diritto al dividendo, i diritti di prelazione e diritti simili, segnalando la parte non versata sul capitale ordinario,
-  - c. eventuale indicazione che i diritti di partecipazione sono ammessi al commercio presso una sede di negoziazione.
+  - c. eventuale indicazione che i diritti di partecipazione sono ammessi al commercio presso una sede di negoziazione o sistema di negoziazione TRD.
 - 2.7.2. Diritti di voto
 - Presentazione della ripartizione dei diritti di voto e di eventuali limitazioni di questi diritti indicando clausole statutarie del gruppo e norme sulla concessione di deroghe, in particolare per i rappresentanti istituzionali degli aventi diritto di voto.
 - 2.7.3 Possibilità di modifica del capitale esistente
@@ -2647,7 +2647,7 @@ Allegato 5
 - 2.7.9 Diritti di partecipazione propri [◊][#]
 - Numero dei diritti di partecipazione propri detenuti dall’emittente stesso o su suo incarico, compresi i suoi diritti di partecipazione detenuti da un’altra società in cui esso possiede la maggioranza delle quote.
 - 2.7.10 Azionisti importanti
-- Indicazioni secondo gli articoli 120 e 121 LInFi[^56] e le relative disposizioni di esecuzione dell’ordinanza FINMA del 3 dicembre 2015[^57] sull’infrastruttura finanziaria, sempre che siano note all’emittente.
+- Indicazioni secondo gli articoli 120 e 121 LInFi[^58] e le relative disposizioni di esecuzione dell’ordinanza FINMA del 3 dicembre 2015[^59] sull’infrastruttura finanziaria, sempre che siano note all’emittente.
 - 2.7.11 Partecipazioni incrociate
 - Partecipazioni incrociate, se la partecipazione al capitale o i diritti di voto superano per entrambe le parti il valore soglia del 5 per cento.
 - 2.7.12 Offerte pubbliche d’acquisto [×]
@@ -2796,7 +2796,7 @@ Allegato 6
 ## 1 Informazioni sugli investimenti collettivi di capitale
 
 - 1.1 Data della costituzione e indicazione dello Stato in cui è stato costituito l’investimento collettivo di capitale
-- 1.2 Durata degli investimenti collettivi di capitale con scadenza determinata (art. 43 LICol[^58])
+- 1.2 Durata degli investimenti collettivi di capitale con scadenza determinata (art. 43 LICol[^60])
 - 1.3 Menzione delle prescrizioni fiscali rilevanti per l’investimento collettivo di capitale, comprese le deduzioni dell’imposta preventiva
 - 1.4 Esercizio contabile
 - 1.5 Nome della società di audit
@@ -2808,7 +2808,7 @@ Allegato 6
 - 1.11 Indicazioni sulle regole applicabili per il calcolo del valore netto di inventario
 - 1.12
   Indicazioni su rimunerazioni, costi ed emolumenti:
-  - a. indicazioni sul calcolo e sull’entità delle rimunerazioni addebitate all’investimento collettivo di capitale e versate alla direzione del fondo, alla banca depositaria, al gestore patrimoniale di investimenti collettivi di capitale e ai fornitori di servizi finanziari incaricati dell’offerta secondo l’articolo 37 OICol[^59],
+  - a. indicazioni sul calcolo e sull’entità delle rimunerazioni addebitate all’investimento collettivo di capitale e versate alla direzione del fondo, alla banca depositaria, al gestore patrimoniale di investimenti collettivi di capitale e ai fornitori di servizi finanziari incaricati dell’offerta secondo l’articolo 37 OICol[^61],
   - b. indicazioni sulle spese accessorie, sul coefficiente dei costi complessivi imputati in maniera corrente al patrimonio del fondo (*total expense**ratio*, TER),
   - c. eventuali indicazioni sulla retrocessione e altri vantaggi patrimoniali;
   - d. indicazioni sul calcolo e sull’entità delle rimunerazioni a carico degli investitori secondo l’articolo 38 OICol,
@@ -2915,18 +2915,18 @@ Allegato 9
 
 ## 2 Modello
 
-| Foglio informativo di base |
+| **Foglio informativo di base** |
 |---|
-| Scopo «Il presente foglio informativo di base mette a Sua[^60] disposizione informazioni essenziali su questo strumento finanziario (sul «prodotto»). Non si tratta di materiale pubblicitario. Le presenti informazioni sono prescritte dalla legge allo scopo di aiutarla a capire il genere, i rischi, i costi, gli utili e le perdite possibili di questo prodotto e a confrontarlo con altri prodotti.» |
-| Prodotto **Nome del prodotto**: *[**nome del prodotto assegnato dal produttore ed eventualmente relativo codice internazionale di identificazione dei titoli o identificativo unico del prodotto.]* **Nome del produttore**: *[ragione sociale e sede del produttore.]* **Nome dell’emittente**: *[se l’emittente è una persona diversa dal produttore, indicare ragione sociale e sede dell’emittente.]* **Nome del garante**: *[**se il garante è una persona diversa dal produttore, indicare ragione sociale e sede del garante.]* **Autorità di vigilanza**: *[**indicare se il produttore, l’emittente o il garante è sottoposto a una vigilanza prudenziale ed eventualmente il nome dell’autorità di vigilanza.]* **Approvazione / autorizzazione del prodotto**: *[indicare se per il prodotto vige un eventuale obbligo legale di approvazione o autorizzazione.]* **Sito Internet e numero di telefono del produttore.** **Data di redazione del foglio informativo di base**: *[data di redazione o, se il foglio informativo di base è stato successivamente rivisto, data dell’ultima revisione.]* |
+| **Scopo** «Il presente foglio informativo di base mette a Sua[^62] disposizione informazioni essenziali su questo strumento finanziario (sul «prodotto»). Non si tratta di materiale pubblicitario. Le presenti informazioni sono prescritte dalla legge allo scopo di aiutarla a capire il genere, i rischi, i costi, gli utili e le perdite possibili di questo prodotto e a confrontarlo con altri prodotti.» |
+| **Prodotto** **Nome del prodotto**: *[**nome del prodotto assegnato dal produttore ed eventualmente relativo codice internazionale di identificazione dei titoli o identificativo unico del prodotto.]* **Nome del produttore**: *[ragione sociale e sede del produttore.]* **Nome dell’emittente**: *[se l’emittente è una persona diversa dal produttore, indicare ragione sociale e sede dell’emittente.]* **Nome del garante**: *[**se il garante è una persona diversa dal produttore, indicare ragione sociale e sede del garante.]* **Autorità di vigilanza**: *[**indicare se il produttore, l’emittente o il garante è sottoposto a una vigilanza prudenziale ed eventualmente il nome dell’autorità di vigilanza.]* **Approvazione / autorizzazione del prodotto**: *[indicare se per il prodotto vige un eventuale obbligo legale di approvazione o autorizzazione.]* **Sito Internet e numero di telefono del produttore.** **Data di redazione del foglio informativo di base**: *[data di redazione o, se il foglio informativo di base è stato successivamente rivisto, data dell’ultima revisione.]* |
 | ***Avvertenza****: «È in procinto di acquistare un prodotto complesso, che potrebbe essere difficile capire.»* |
-| Che genere di prodotto è? *[Fornire le indicazioni secondo il numero 3.]* |
-| Quali sono i rischi e cosa potrei ottenere in cambio? *[Fornire le indicazioni secondo il numero 4.]* |
-| Cosa accade se *[nome dell’emittente]* non è in grado di effettuare il pagamento? *[Indicare se il cliente privato può subire una perdita finanziaria a causa del fallimento dell’emittente o del garante e, in caso affermativo, se è prevista una protezione dei depositi o una garanzia e se sussistono condizioni o limitazioni per tale protezione o garanzia.]* |
-| Quali sono i costi? *[Fornire le indicazioni secondo il numero 5.]* |
-| Per quanto tempo devo mantenere l’investimento e posso ritirare il capitale anticipatamente? *[Fornire le indicazioni secondo il numero 6.]* |
-| Come posso presentare reclamo? *[Indicare le modalità con cui il cliente privato può presentare reclami relativi al prodotto o alla condotta del produttore o della persona che fornisce consulenza sul prodotto o lo vende, nonché il luogo dove può inviare i reclami, inserendo (i) un link verso il sito web pertinente come pure (ii) un indirizzo postale e un indirizzo di posta elettronica aggiornati.]* |
-| Altre indicazioni pertinenti *[Altre indicazioni pertinenti facoltative, in particolare:**–**un rimando a documenti supplementari che contengono informazioni,**–**informazioni sull’imposizione del prodotto,**–**se del caso, precisazione secondo cui l’impresa di revisione dell’emittente non è sottoposta alla sorveglianza di un’autorità estera di sorveglianza dei revisori riconosciuta dal Consiglio federale.]* |
+| **Che genere di prodotto è?** *[Fornire le indicazioni secondo il numero 3.]* |
+| **Quali sono i rischi e cosa potrei ottenere in cambio?** *[Fornire le indicazioni secondo il numero 4.]* |
+| **Cosa accade se*****[nome dell’emittente]*****non è in grado di effettuare il pagamento?** *[Indicare se il cliente privato può subire una perdita finanziaria a causa del fallimento dell’emittente o del garante e, in caso affermativo, se è prevista una protezione dei depositi o una garanzia e se sussistono condizioni o limitazioni per tale protezione o garanzia.]* |
+| **Quali sono i costi?** *[Fornire le indicazioni secondo il numero 5.]* |
+| **Per quanto tempo devo mantenere l’investimento e posso ritirare il capitale anticipatamente?** *[Fornire le indicazioni secondo il numero 6.]* |
+| **Come posso presentare reclamo?** *[Indicare le modalità con cui il cliente privato può presentare reclami relativi al prodotto o alla condotta del produttore o della persona che fornisce consulenza sul prodotto o lo vende, nonché il luogo dove può inviare i reclami, inserendo (i) un link verso il sito web pertinente come pure (ii) un indirizzo postale e un indirizzo di posta elettronica aggiornati.]* |
+| **Altre indicazioni pertinenti** *[Altre indicazioni pertinenti facoltative, in particolare:**–**un rimando a documenti supplementari che contengono informazioni,**–**informazioni sull’imposizione del prodotto,**–**se del caso, precisazione secondo cui l’impresa di revisione dell’emittente non è sottoposta alla sorveglianza di un’autorità estera di sorveglianza dei revisori riconosciuta dal Consiglio federale.]* |
 
 ## 3 Indicazioni sul genere di prodotto
 
@@ -3120,7 +3120,7 @@ Allegato 9
 
 ### 6.3 Negoziabilità
 
-- Le indicazioni sulla negoziabilità contengono in particolare informazioni sulla quotazione presso una sede di negoziazione o su un prezzo offerto eventualmente garantito per il prodotto (*market making*).
+- Le indicazioni sulla negoziabilità contengono in particolare informazioni sulla quotazione presso una sede di negoziazione o sistema di negoziazione TRD o su un prezzo offerto eventualmente garantito per il prodotto (*market making*).
 
 Allegato 10
 
@@ -3128,7 +3128,7 @@ Allegato 10
 
 # Documenti secondo il diritto estero, riconosciuti come equivalenti al foglio informativo di base
 
-- 1. Fogli informativi di base secondo il regolamento (UE) n. 1286/2014[^61] e il regolamento delegato (UE) 2017/653[^62]
+- 1. Fogli informativi di base secondo il regolamento (UE) n. 1286/2014[^63] e il regolamento delegato (UE) 2017/653[^64]
 - 2. …
 - 3. …
 - 4. …
@@ -3139,7 +3139,7 @@ Allegato 11
 
 # Modifica di altri atti normativi
 
-...[^63]
+...[^65]
 
 [^1]: RS 950.1
 [^2]: RS 952.0
@@ -3148,59 +3148,61 @@ Allegato 11
 [^5]: RS 311.0
 [^6]: RS 172.041.1
 [^7]: RS 958.1
-[^8]: RS 956.122
-[^9]: RS 172.041.1
-[^10]: RS 958.1
-[^11]: RS 954.1
-[^12]: RS 955.0
-[^13]: RU 1997 68
-[^14]: RS 951.31
-[^15]: RU 2013 585
-[^16]: RU 2013 585
+[^8]: Nuovo testo giusta il n. I 4 dell’O del 18 giu. 2021 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 400).
+[^9]: Nuova espr. giusta il n. I 4 dell’O del 18 giu. 2021 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 400). Di detta mod. é tenuto conto in tutto il presente testo.
+[^10]: RS 956.122
+[^11]: RS 172.041.1
+[^12]: RS 958.1
+[^13]: RS 954.1
+[^14]: RS 955.0
+[^15]: RU 1997 68
+[^16]: RS 951.31
 [^17]: RU 2013 585
-[^18]: RS 956.1
+[^18]: RU 2013 585
 [^19]: RU 2013 585
-[^20]: RU 2013 585
-[^21]: RU 1997 68
-[^22]: RS 951.31
-[^23]: RU 2013 585
-[^24]: RU 2013 585
+[^20]: RS 956.1
+[^21]: RU 2013 585
+[^22]: RU 2013 585
+[^23]: RU 1997 68
+[^24]: RS 951.31
 [^25]: RU 2013 585
-[^26]: RS 956.1
+[^26]: RU 2013 585
 [^27]: RU 2013 585
-[^28]: RS 220
-[^29]: RU 2007 4791
-[^30]: RU 27 377
-[^31]: RS 951.311
-[^32]: RU 2013 607
-[^33]: RU 2011 3177
-[^34]: RS 951.31
-[^35]: RU 2013 585
-[^36]: RS 220
-[^37]: RS 221.302
-[^38]: RS 221.302.3
-[^39]: RS 958.1
-[^40]: RS 958.111
-[^41]: RS 221.302
-[^42]: RS 221.302.34
-[^43]: RS 220
-[^44]: RS 221.302.3
-[^45]: RS 221.302
+[^28]: RS 956.1
+[^29]: RU 2013 585
+[^30]: RS 220
+[^31]: RU 2007 4791
+[^32]: RU 27 377
+[^33]: RS 951.311
+[^34]: RU 2013 607
+[^35]: RU 2011 3177
+[^36]: RS 951.31
+[^37]: RU 2013 585
+[^38]: RS 220
+[^39]: RS 221.302
+[^40]: RS 221.302.3
+[^41]: RS 958.1
+[^42]: RS 958.111
+[^43]: RS 221.302
+[^44]: RS 221.302.34
+[^45]: RS 220
 [^46]: RS 221.302.3
-[^47]: RS 220
-[^48]: RS 220
-[^49]: RS 221.302
-[^50]: RS 221.302.3
-[^51]: RS 958.1
-[^52]: RS 958.111
-[^53]: RS 220
-[^54]: RS 221.302
-[^55]: RS 221.302.3
-[^56]: RS 958.1
-[^57]: RS 958.111
-[^58]: RS 951.31
-[^59]: RS 951.311
-[^60]: In alternativa è possibile utilizzare in tutte le parti del foglio informativo di base il termine «investitore» o «cliente privato».
-[^61]: Regolamento (UE) n. 1286/2014 del Parlamento europeo e del Consiglio, del 26 novembre 2014, relativo ai documenti contenenti le informazioni chiave per i prodotti d’investimento al dettaglio e assicurativi preassemblati, GU L 352/1 del 9.12.2014.
-[^62]: Regolamento delegato (UE) 2017/653 della Commissione, dell’8 marzo 2017, che integra il regolamento (UE) n. 1286/2014 del Parlamento europeo e del Consiglio relativo ai documenti contenenti le informazioni chiave per i prodotti d’investimento al dettaglio e assicurativi preassemblati stabilendo norme tecniche di regolamentazione per quanto riguarda la presentazione, il contenuto, il riesame e la revisione dei documenti contenenti le informazioni chiave e le condizioni per adempiere l’obbligo di fornire tali documenti, GU L 100/1 del 12.4.2017.
-[^63]: Le mod. possono essere consultate alla RU 2019 4459.
+[^47]: RS 221.302
+[^48]: RS 221.302.3
+[^49]: RS 220
+[^50]: RS 220
+[^51]: RS 221.302
+[^52]: RS 221.302.3
+[^53]: RS 958.1
+[^54]: RS 958.111
+[^55]: RS 220
+[^56]: RS 221.302
+[^57]: RS 221.302.3
+[^58]: RS 958.1
+[^59]: RS 958.111
+[^60]: RS 951.31
+[^61]: RS 951.311
+[^62]: In alternativa è possibile utilizzare in tutte le parti del foglio informativo di base il termine «investitore» o «cliente privato».
+[^63]: Regolamento (UE) n. 1286/2014 del Parlamento europeo e del Consiglio, del 26 novembre 2014, relativo ai documenti contenenti le informazioni chiave per i prodotti d’investimento al dettaglio e assicurativi preassemblati, GU L 352/1 del 9.12.2014.
+[^64]: Regolamento delegato (UE) 2017/653 della Commissione, dell’8 marzo 2017, che integra il regolamento (UE) n. 1286/2014 del Parlamento europeo e del Consiglio relativo ai documenti contenenti le informazioni chiave per i prodotti d’investimento al dettaglio e assicurativi preassemblati stabilendo norme tecniche di regolamentazione per quanto riguarda la presentazione, il contenuto, il riesame e la revisione dei documenti contenenti le informazioni chiave e le condizioni per adempiere l’obbligo di fornire tali documenti, GU L 100/1 del 12.4.2017.
+[^65]: Le mod. possono essere consultate alla RU 2019 4459.

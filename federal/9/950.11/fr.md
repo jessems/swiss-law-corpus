@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/759"
 title: "Ordonnance du 6 novembre 2019 sur les services financiers (OSFin)"
 short: "OSFin"
 lang: "fr"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/759/20200101/fr/xml/fedlex-data-admin-ch-eli-cc-2019-759-20200101-fr-xml-1.xml"
+version: "2021-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/759/20210801/fr/xml/fedlex-data-admin-ch-eli-cc-2019-759-20210801-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les services financiers
 
 (OSFin)
 
-du 6 novembre 2019 (Etat le 1<sup>er</sup> janvier 2020)
+du 6 novembre 2019 (Etat le 1<sup>er</sup> août 2021)
 
 Le Conseil fédéral suisse,
 
@@ -593,22 +593,22 @@ L’acceptation de l’utilisation d’un prospectus valable visée à l’art. 
 
 <sup>3</sup> Pour les offres publiques d’échange, les indications figurant dans un prospectus d’offre établi conformément à l’art. 127 de la loi du 19 juin 2015 sur l’infrastructure des marchés financiers (LIMF)[^7] sont considérées comme équivalentes. Afin de garantir l’équivalence, l’organe de contrôle peut exiger de l’émetteur qu’il présente les modifications importantes de sa structure dans des informations financières *pro forma*, pour autant que la situation le permette.
 
-###### Art. 47 Exception pour les valeurs mobilières admises à la négociation sur des plates-formes de négociation suisses (art. 37, al. 2, et 38, al. 2, LSFin)
+###### Art. 47[^8] Exception pour les valeurs mobilières admises à la négociation sur des plates-formes de négociation suisses ou des systèmes de négociation suisses fondés sur la TRD (art. 37, al. 2, et 38, al. 2, LSFin)
 
-Aucun nouveau prospectus ne doit être publié pour l’admission à la négociation de valeurs mobilières déjà admises sur une autre plate-forme de négociation suisse.
+Aucun nouveau prospectus ne doit être publié pour l’admission à la négociation de valeurs mobilières déjà admises sur une autre plate-forme de négociation suisse ou sur un autre système de négociation suisse pour les valeurs mobilières fondées sur la technologie des registres distribués (système de négociation fondé sur la TRD).
 
-###### Art. 48 Plate-forme de négociation étrangère reconnue (art. 38, al. 1, let. c, et 47, al. 2, let. c, LSFin)
+###### Art. 48 Plate-forme de négociation ou système de négociation fondé sur la TRD[^9] étranger reconnu (art. 38, al. 1, let. c, et 47, al. 2, let. c, LSFin)
 
 <sup>1</sup>
 
-Par plate-forme de négociation étrangère reconnue, on entend, aux fins de la présente ordonnance et du titre 3 LSFin, toute plate-forme de négociation étrangère dont la réglementation, la surveillance et la transparence sont considérées comme adéquates:
+Par plate-forme de négociation ou système de négociation fondé sur la TRD étrangers reconnus, on entend, aux fins de la présente ordonnance et du titre 3 LSFin, toute plate-forme de négociation ou système de négociation fondé sur la TRD étrangers dont la réglementation, la surveillance et la transparence sont considérées comme adéquates:
 
-- a. pour l’admission à la négociation: par une plate-forme de négociation suisse, ou
+- a. pour l’admission à la négociation: par une plate-forme de négociation ou un système de négociation fondé sur la TRD suisse, ou
 - b. pour une offre au public sans admission à la négociation: par une plate-forme de négociation suisse ou par un organe de contrôle.
 
 <sup>2</sup> La reconnaissance visée à l’al. 1 peut se limiter à certains segments de négociation.
 
-<sup>3</sup> Les plates-formes de négociation suisses et les organes de contrôle tiennent et publient une liste des plates-formes de négociation étrangères ou des segments de négociation de ces dernières qu’ils reconnaissent.
+<sup>3</sup> Les plate-forme de négociation ou les systèmes de négociation fondé sur la TRDsuisses et les organes de contrôle tiennent et publient une liste des plates-formes de négociation étrangères ou des segments de négociation de ces dernières qu’ils reconnaissent.
 
 ###### Art. 49 Application par analogie des exceptions en matière d’admission à la négociation (art. 38, al. 2, LSFin)
 
@@ -633,12 +633,12 @@ Les exceptions suivantes à l’obligation de publier un prospectus valent aussi
 
 Les émetteurs ou les donneurs de garanties ou de sûretés doivent appliquer une norme de présentation des comptes qui est reconnue:
 
-- a. pour l’admission à la négociation: par la plate-forme de négociation suisse concernée, ou
+- a. pour l’admission à la négociation: par la plate-forme de négociation ou le système de négociation fondé sur la TRD suisse concernée, ou
 - b. pour une offre au public sans admission à la négociation: par une plate-forme de négociation suisse ou par l’organe de contrôle compétent.
 
-<sup>2</sup> Les plates-formes de négociation suisses et les organes de contrôle tiennent et publient une liste des normes de présentation des comptes qu’ils reconnaissent de manière générale.
+<sup>2</sup> Les plate-formes de négociation ou systèmes de négociation fondé sur la TRDsuisses et les organes de contrôle tiennent et publient une liste des normes de présentation des comptes qu’ils reconnaissent de manière générale.
 
-<sup>3</sup> Les plates-formes de négociation et les organes de contrôle peuvent, dans des cas particuliers, reconnaître d’autres normes de présentation des comptes. Le cas échéant, la reconnaissance peut être soumise à la condition que les principales différences entre la norme reconnue dans le cas particulier et une des normes reconnues de manière générale conformément à l’al. 1 soient expliquées dans le prospectus.
+<sup>3</sup> Les plate-formes de négociation ou systèmes de négociation fondé sur la TRD et les organes de contrôle peuvent, dans des cas particuliers, reconnaître d’autres normes de présentation des comptes. Le cas échéant, la reconnaissance peut être soumise à la condition que les principales différences entre la norme reconnue dans le cas particulier et une des normes reconnues de manière générale conformément à l’al. 1 soient expliquées dans le prospectus.
 
 ###### Art. 52 Autres exceptions au contenu du prospectus (art. 41, al. 2, LSFin)
 
@@ -831,7 +831,7 @@ Le délai commence à courir au moment de la réception de la demande de vérifi
 Lors de la vérification de son prospectus conformément à l’art. 51, al. 1, LSFin, l’émetteur n’est pas considéré comme un nouvel émetteur:
 
 - a. si, au cours des trois dernières années, il a déjà remis, pour des valeurs mobilières émises ou garanties par lui, un prospectus à vérifier à l’organe de contrôle sollicité pour l’approbation, ou
-- b. si, au moment du dépôt de la demande, des valeurs mobilières émises ou garanties par lui sont admises à la négociation sur une plate-forme de négociation suisse.
+- b. si, au moment du dépôt de la demande, des valeurs mobilières émises ou garanties par lui sont admises à la négociation sur une plate-forme de négociation ou système de négociation fondé sur la TRD suisse.
 
 <sup>2</sup> Si les engagements nés de valeurs mobilières sont garantis par un tiers, les conditions prévues à l’al. 1 peuvent aussi être remplies par ce tiers.
 
@@ -847,7 +847,7 @@ Lors de la vérification de son prospectus conformément à l’art. 51, al. 1, 
 
 <sup>4</sup>
 
-Lorsqu’un prospectus étranger est réputé approuvé en application de l’al. 3, il doit au plus tard au début de l’offre au public en Suisse ou au moment de l’admission à la négociation des valeurs mobilières concernées sur une plate-forme de négociation suisse:
+Lorsqu’un prospectus étranger est réputé approuvé en application de l’al. 3, il doit au plus tard au début de l’offre au public en Suisse ou au moment de l’admission à la négociation des valeurs mobilières concernées sur une plate-forme de négociation ou un système de négociation fondé sur la TRD suisse:
 
 - a. être annoncé à un organe de contrôle aux fins de son inscription sur la liste prévue à l’art. 64, al. 5, LSFin;
 - b. être déposé auprès d’un organe de contrôle;
@@ -946,7 +946,7 @@ La délégation doit être convenue en la forme écrite ou sous toute autre form
 
 ###### Art. 76 Frais relatifs à l’agrément (art. 52 LSFin)
 
-L’organe de contrôle prend à sa charge les frais calculés conformément à l’Oém-FINMA[^8] relatifs à:
+L’organe de contrôle prend à sa charge les frais calculés conformément à l’Oém-FINMA[^10] relatifs à:
 
 - a. la procédure d’agrément;
 - b. la procédure de prise des mesures nécessaires pour remédier aux manquements;
@@ -962,7 +962,7 @@ L’organe de contrôle conserve pendant dix ans les documents sur lesquels repo
 
 <sup>1</sup> Toute personne qui provoque une décision ou sollicite une prestation de l’organe de contrôle est tenue de payer des émoluments.
 
-<sup>2</sup> Sauf règles particulières arrêtées dans la présente ordonnance, les dispositions de l’OGEmol[^9] s’appliquent.
+<sup>2</sup> Sauf règles particulières arrêtées dans la présente ordonnance, les dispositions de l’OGEmol[^11] s’appliquent.
 
 ###### Art. 79 Tarifs des émoluments (art. 57, al. 2, LSFin)
 
@@ -1027,7 +1027,7 @@ Outre les valeurs mobilières mentionnées à l’art. 59, al. 1, LSFin, sont as
 - c. les options des collaborateurs sur des titres de participation de l’employeur ou d’une entreprise liée;
 - d. les distributions de dividendes sous forme de droits sur des actions.
 
-<sup>2</sup> Par titres de créance ayant le caractère de dérivés, on entend les dérivés et les titres de créance dont le profil de paiement est structuré comme celui des dérivés au sens de l’art. 2, let. c, LIMF[^10].
+<sup>2</sup> Par titres de créance ayant le caractère de dérivés, on entend les dérivés et les titres de créance dont le profil de paiement est structuré comme celui des dérivés au sens de l’art. 2, let. c, LIMF[^12].
 
 <sup>3</sup>
 
@@ -1117,7 +1117,7 @@ La liste des prospectus et de leurs suppléments visée à l’art. 64, al. 5, L
 Ne constituent pas en soi de la publicité:
 
 - a. la mention nominale d’instruments financiers en relation ou non avec la publication de prix, de cours, de valeurs nettes d’inventaire, de listes de cours, de l’évolution des cours ou de données fiscales;
-- b. les annonces concernant des émetteurs ou des transactions, en particulier si elles sont prescrites par la loi, par le droit de la surveillance ou par des règles propres aux plates-formes de négociation;
+- b. les annonces concernant des émetteurs ou des transactions, en particulier si elles sont prescrites par la loi, par le droit de la surveillance ou par des règles propres aux plate-formes de négociation ou aux systèmes de négociation fondé sur la TRD;
 - c. la mise à la disposition des clients existants ou la transmission à ces derniers par le prestataire de services financiers de communications d’un émetteur;
 - d. les articles de la presse spécialisée.
 
@@ -1198,7 +1198,7 @@ La modification d’autres actes est réglée dans l’annexe 11.
 
 <sup>1</sup> Les prestataires de services financiers doivent remplir l’obligation de classer leurs clients dans le délai de deux ans à compter de l’entrée en vigueur de la présente ordonnance.
 
-<sup>2</sup> Les gestionnaires de fortune affiliés à un organisme d’autorégulation au sens de l’art. 24 de la loi du 10 octobre 1997 sur le blanchiment d’argent[^11] et inscrits au registre du commerce peuvent être classés dans la catégorie de clients professionnels mentionnée à l’art. 4, al. 3, let. a, LSFin, même s’ils ne disposent pas encore de l’autorisation de la FINMA visée à l’art. 5, al. 1, de la loi fédérale du 15 juin 2018 sur les établissements financiers[^12].
+<sup>2</sup> Les gestionnaires de fortune affiliés à un organisme d’autorégulation au sens de l’art. 24 de la loi du 10 octobre 1997 sur le blanchiment d’argent[^13] et inscrits au registre du commerce peuvent être classés dans la catégorie de clients professionnels mentionnée à l’art. 4, al. 3, let. a, LSFin, même s’ils ne disposent pas encore de l’autorisation de la FINMA visée à l’art. 5, al. 1, de la loi fédérale du 15 juin 2018 sur les établissements financiers[^14].
 
 ###### Art. 104 Connaissances requises (art. 6 LSFin)
 
@@ -1214,18 +1214,18 @@ Les conseillers à la clientèle doivent disposer des connaissances requises dan
 
 Jusqu’à la date choisie conformément à l’al. 2, les règles de comportement suivantes s’appliquent aux prestataires de services financiers concernés:
 
-- a. art. 11 de la loi du 24 mars 1995 sur les bourses (LBVM)[^13];
-- b. art. 20 de la loi du 23 juin 2006 sur les placements collectifs (LPCC)[^14], dans sa teneur du 1<sup>er</sup> mars 2013[^15];
+- a. art. 11 de la loi du 24 mars 1995 sur les bourses (LBVM)[^15];
+- b. art. 20 de la loi du 23 juin 2006 sur les placements collectifs (LPCC)[^16], dans sa teneur du 1<sup>er</sup> mars 2013[^17];
 - c. art. 21 à 23 LPCC;
-- d. art. 24 LPCC, dans sa teneur du 1<sup>er</sup> janvier 2014[^16];
-- e. art. 120, al. 4, LPCC, dans sa teneur du 1<sup>er</sup> mars 2013[^17];
-- f. l’autorégulation en matière de services financiers et d’offre de placements collectifs de capitaux reconnue comme standard minimal par la FINMA en vertu de l’art. 7, al. 1 et 3, LFINMA[^18].
+- d. art. 24 LPCC, dans sa teneur du 1<sup>er</sup> janvier 2014[^18];
+- e. art. 120, al. 4, LPCC, dans sa teneur du 1<sup>er</sup> mars 2013[^19];
+- f. l’autorégulation en matière de services financiers et d’offre de placements collectifs de capitaux reconnue comme standard minimal par la FINMA en vertu de l’art. 7, al. 1 et 3, LFINMA[^20].
 
-<sup>4</sup> Le maintien en vigueur des art. 24, al. 2, et 120, al. 4, LPCC n’entraîne aucune obligation supplémentaire au sens de l’al. 3 pour les services financiers et les offres qui, conformément à l’art. 3, al. 1 et 2, let. a à c, LPCC, dans sa teneur du 1<sup>er</sup> mars 2013[^19], ne sont pas considérés comme distribution.
+<sup>4</sup> Le maintien en vigueur des art. 24, al. 2, et 120, al. 4, LPCC n’entraîne aucune obligation supplémentaire au sens de l’al. 3 pour les services financiers et les offres qui, conformément à l’art. 3, al. 1 et 2, let. a à c, LPCC, dans sa teneur du 1<sup>er</sup> mars 2013[^21], ne sont pas considérés comme distribution.
 
 <sup>5</sup> L’entrée en vigueur du présent article n’invalide pas les contrats de distribution existants au sens de la LPCC.
 
-<sup>6</sup> Les opérations non garanties portant sur des instruments financiers de clients ayant conclu un contrat écrit de gestion de fortune et de particuliers fortunés ayant déclaré par écrit vouloir être considérés comme investisseurs qualifiés conformément à l’art. 10, al. 3<sup>bis</sup>, LPCC dans sa teneur du 1<sup>er</sup> juin 2013[^20], sont interdites à l’échéance du délai de deux ans à compter de l’entrée en vigueur de la présente ordonnance.
+<sup>6</sup> Les opérations non garanties portant sur des instruments financiers de clients ayant conclu un contrat écrit de gestion de fortune et de particuliers fortunés ayant déclaré par écrit vouloir être considérés comme investisseurs qualifiés conformément à l’art. 10, al. 3<sup>bis</sup>, LPCC dans sa teneur du 1<sup>er</sup> juin 2013[^22], sont interdites à l’échéance du délai de deux ans à compter de l’entrée en vigueur de la présente ordonnance.
 
 ###### Art. 106 Organisation (art. 21 à 27 LSFin)
 
@@ -1237,14 +1237,14 @@ Jusqu’à la date choisie conformément à l’al. 2, les règles de comporteme
 
 Jusqu’à la date choisie conformément à l’al. 2, les prescriptions organisationnelles suivantes s’appliquent aux prestataires de services financiers concernés:
 
-- a. art. 11 LBVM[^21];
-- b. art. 20 LPCC[^22], dans sa teneur du 1<sup>er</sup> mars 2013[^23];
+- a. art. 11 LBVM[^23];
+- b. art. 20 LPCC[^24], dans sa teneur du 1<sup>er</sup> mars 2013[^25];
 - c. art. 21 à 23 LPCC;
-- d. art. 24 LPCC, dans sa teneur du 1<sup>er</sup> janvier 2014[^24].
-- e. art. 120, al. 4, LPCC, dans sa teneur du 1<sup>er</sup> mars 2013[^25];
-- f. l’autorégulation en matière de services financiers et d’offre de placements collectifs de capitaux reconnue comme standard minimal par la FINMA en vertu de l’art. 7, al. 1 et 3, LFINMA[^26].
+- d. art. 24 LPCC, dans sa teneur du 1<sup>er</sup> janvier 2014[^26].
+- e. art. 120, al. 4, LPCC, dans sa teneur du 1<sup>er</sup> mars 2013[^27];
+- f. l’autorégulation en matière de services financiers et d’offre de placements collectifs de capitaux reconnue comme standard minimal par la FINMA en vertu de l’art. 7, al. 1 et 3, LFINMA[^28].
 
-<sup>4</sup> Le maintien en vigueur des art. 24, al. 2, et 120, al. 4, LPCC n’entraîne aucune obligation supplémentaire au sens de l’al. 3 pour les services financiers et les offres qui, conformément à l’art. 3, al. 1 et 2, let. a à c, LPCC, dans sa teneur du 1<sup>er</sup> mars 2013[^27], ne sont pas considérés comme distribution.
+<sup>4</sup> Le maintien en vigueur des art. 24, al. 2, et 120, al. 4, LPCC n’entraîne aucune obligation supplémentaire au sens de l’al. 3 pour les services financiers et les offres qui, conformément à l’art. 3, al. 1 et 2, let. a à c, LPCC, dans sa teneur du 1<sup>er</sup> mars 2013[^29], ne sont pas considérés comme distribution.
 
 <sup>5</sup> L’entrée en vigueur du présent article n’invalide pas les contrats de distribution existants au sens de la LPCC.
 
@@ -1258,25 +1258,25 @@ S’il n’existe pas d’organe de médiation approprié au moment de l’entr�
 
 ###### Art. 109 Prospectus pour les valeurs mobilières (art. 95 LSFin)
 
-<sup>1</sup> L’obligation de publier un prospectus approuvé s’applique aux valeurs mobilières faisant l’objet d’une offre au public ou d’une demande d’admission à la négociation sur une plate-forme de négociation dans un délai de six mois à compter de l’agrément d’un organe de contrôle par la FINMA, mais au plus tôt le 1<sup>er</sup> octobre 2020.
+<sup>1</sup> L’obligation de publier un prospectus approuvé s’applique aux valeurs mobilières faisant l’objet d’une offre au public ou d’une demande d’admission à la négociation sur une plate-forme de négociation ou système de négociation fondé sur la TRD dans un délai de six mois à compter de l’agrément d’un organe de contrôle par la FINMA, mais au plus tôt le 1<sup>er</sup> octobre 2020.
 
 <sup>2</sup>
 
 Dans l’intervalle, si aucun prospectus conforme à la LSFin n’est établi, les dispositions suivantes s’appliquent:
 
-- a. pour les offres au public en Suisse: les dispositions du code des obligations (CO)[^28] relatives au prospectus d’émission, dans leur teneur du 16 décembre 2005[^29] (art. 652*a*) et dans celle du 1<sup>er</sup> janvier 1912[^30] (art. 1156);
-- b. pour l’admission à la négociation: les prescriptions relatives au prospectus de la plate-forme de négociation concernée.
+- a. pour les offres au public en Suisse: les dispositions du code des obligations (CO)[^30] relatives au prospectus d’émission, dans leur teneur du 16 décembre 2005[^31] (art. 652*a*) et dans celle du 1<sup>er</sup> janvier 1912[^32] (art. 1156);
+- b. pour l’admission à la négociation: les prescriptions relatives au prospectus de la plate-forme de négociation ou système de négociation fondé sur la TRD concernée.
 
 ###### Art. 110 Feuille d’information de base pour les fonds immobiliers, les fonds en valeurs mobilières et les autres fonds en investissements traditionnels (art. 95 LSFin)
 
 Pendant deux ans à compter de l’entrée en vigueur de la LSFin, il est possible de continuer à établir et à publier:
 
-- a. pour les fonds immobiliers qui sont proposés à des clients privés après l’entrée en vigueur de la LSFin: un prospectus simplifié conforme à l’annexe 2 de l’ordonnance du 22 novembre 2006 sur les placements collectifs (OPCC)[^31] dans sa teneur du 1<sup>er</sup> mars 2013[^32] au lieu d’une feuille d’information de base conforme à l’annexe 9;
-- b. pour les fonds en valeurs mobilières et les autres fonds en investissements traditionnels qui sont proposés à des clients privés après l’entrée en vigueur de la LSFin: un prospectus simplifié (informations clés pour l’investisseur) conforme à l’annexe 3 OPCC dans sa teneur du 15 juillet 2011[^33] au lieu d’une feuille d’information de base conforme à l’annexe 9.
+- a. pour les fonds immobiliers qui sont proposés à des clients privés après l’entrée en vigueur de la LSFin: un prospectus simplifié conforme à l’annexe 2 de l’ordonnance du 22 novembre 2006 sur les placements collectifs (OPCC)[^33] dans sa teneur du 1<sup>er</sup> mars 2013[^34] au lieu d’une feuille d’information de base conforme à l’annexe 9;
+- b. pour les fonds en valeurs mobilières et les autres fonds en investissements traditionnels qui sont proposés à des clients privés après l’entrée en vigueur de la LSFin: un prospectus simplifié (informations clés pour l’investisseur) conforme à l’annexe 3 OPCC dans sa teneur du 15 juillet 2011[^35] au lieu d’une feuille d’information de base conforme à l’annexe 9.
 
 ###### Art. 111 Feuille d’information de base pour les produits structurés et les autres instruments financiers (art. 95 LSFin)
 
-<sup>1</sup> Pendant deux ans à compter de l’entrée en vigueur de la LSFin, il est possible de continuer à établir et à publier, pour les produits structurés qui sont proposés à des clients privés après l’entrée en vigueur de la LSFin, un prospectus simplifié conforme à l’art. 5, al. 2, LPCC[^34], dans sa teneur du 1<sup>er</sup> mars 2013[^35], au lieu d’une feuille d’information de base conforme à l’annexe 9.
+<sup>1</sup> Pendant deux ans à compter de l’entrée en vigueur de la LSFin, il est possible de continuer à établir et à publier, pour les produits structurés qui sont proposés à des clients privés après l’entrée en vigueur de la LSFin, un prospectus simplifié conforme à l’art. 5, al. 2, LPCC[^36], dans sa teneur du 1<sup>er</sup> mars 2013[^37], au lieu d’une feuille d’information de base conforme à l’annexe 9.
 
 <sup>2</sup> L’obligation d’établir une feuille d’information de base s’applique aux autres instruments financiers proposés après l’entrée en vigueur de la LSFin dans un délai de deux ans à compter de l’entrée en vigueur de la présente ordonnance.
 
@@ -1369,10 +1369,10 @@ Annexe 1
   - b. indications relatives aux restrictions du droit d’aliénation pour les personnes mentionnées au ch. 2.3.1;
   - c. le cas échéant, remarque précisant que la date de référence de ces indications ne correspond pas à la date du prospectus;
   - d. toute modification importante de ces indications postérieure à la date de référence.
-- 2.3.5 Organe de révision ou remarque précisant que l’émetteur a renoncé au contrôle restreint en application de l’art. 727*a*, al. 2, CO[^36]
+- 2.3.5 Organe de révision ou remarque précisant que l’émetteur a renoncé au contrôle restreint en application de l’art. 727*a*, al. 2, CO[^38]
   - a. raison sociale et adresse de l’organe de révision légalement agréé;
   - b. nom de l’autorité de surveillance en matière de révision compétente pour l’organe de révision;
-  - c. le cas échéant, remarque mise en évidence précisant que l’entreprise de révision de l’émetteur ou des éventuels donneurs de garanties et de sûretés n’est pas placée sous la surveillance d’une autorité étrangère reconnue par le Conseil fédéral conformément à l’art. 8 de la loi du 16 décembre 2005 sur la surveillance de la révision (LSR)[^37] et à l’annexe 2 de l’ordonnance sur la surveillance de la révision du 22 août 2007 (OSRev)[^38] [×];
+  - c. le cas échéant, remarque mise en évidence précisant que l’entreprise de révision de l’émetteur ou des éventuels donneurs de garanties et de sûretés n’est pas placée sous la surveillance d’une autorité étrangère reconnue par le Conseil fédéral conformément à l’art. 8 de la loi du 16 décembre 2005 sur la surveillance de la révision (LSR)[^39] et à l’annexe 2 de l’ordonnance sur la surveillance de la révision du 22 août 2007 (OSRev)[^40] [×];
   - d. si un autre organe de révision a été désigné pour l’exercice en cours: indication le signalant;
   - e. si, pendant la période couverte par les comptes annuels publiés dans le prospectus, l’organe de révision a été destitué ou révoqué ou n’a pas été réélu, ou encore s’est retiré de lui-même: indication des motifs du remplacement.
 
@@ -1415,7 +1415,7 @@ Annexe 1
 - 2.6.1 Structure du capital
   - a. indication du montant du capital ordinaire, autorisé et conditionnel à la date de clôture des comptes annuels;
   - b. nombre, catégorie et valeur nominale des valeurs mobilières, avec indication des caractéristiques principales, telles que le droit à des dividendes, les droits préférentiels et autres avantages similaires, ainsi que de la partie du capital ordinaire non encore libérée;
-  - c. le cas échéant, remarque précisant que des titres de participation sont admis à la négociation sur une plate-forme de négociation.
+  - c. le cas échéant, remarque précisant que des titres de participation sont admis à la négociation sur une plate-forme de négociation ou un système de négociation fondé sur la TRD.
 - 2.6.2 Droits de vote
 - Présentation des droits de vote et de leurs éventuelles restrictions, avec mention des clauses statutaires de groupe et des dispositions régissant l’octroi de dérogations, en particulier pour les représentants institutionnels.
 - 2.6.3 Possibilités de modification du capital existant
@@ -1441,7 +1441,7 @@ Annexe 1
 - 2.6.9 Propres titres de participation [◊][#]
 - Nombre de propres titres de participation détenus par l’émetteur lui-même ou par ses mandataires, y compris les titres détenus par une autre société dont l’émetteur détient la majorité des parts.
 - 2.6.10 Actionnaires importants
-- Indications conformes aux art. 120 et 121 LIMF[^39] et aux dispositions d’exécution correspondantes de l’ordonnance de la FINMA du 3 décembre 2015 sur l’infrastructure des marchés financiers (OIMF-FINMA)[^40], pour autant que l’émetteur en ait connaissance.
+- Indications conformes aux art. 120 et 121 LIMF[^41] et aux dispositions d’exécution correspondantes de l’ordonnance de la FINMA du 3 décembre 2015 sur l’infrastructure des marchés financiers (OIMF-FINMA)[^42], pour autant que l’émetteur en ait connaissance.
 - 2.6.11 Participations croisées
 - Participations croisées, dans la mesure où les participations de part et d’autre dépassent 5 % du capital ou des voix.
 - 2.6.12 Offres publiques d’acquisition
@@ -1532,7 +1532,7 @@ Annexe 1
 - 3.8.4
   Émission internationale, placement privé et public simultané:
   - a. le cas échéant, il convient d’indiquer que l’émission a lieu simultanément sur plusieurs marchés domestiques ou internationaux et que des tranches individuelles sont réservées à un ou plusieurs de ces marchés; indications relatives aux tranches réservées;
-  - b. si les valeurs mobilières sont déjà admises à la négociation ou font l’objet d’une demande d’admission, il faut indiquer les plates-formes de négociation concernées;
+  - b. si les valeurs mobilières sont déjà admises à la négociation ou font l’objet d’une demande d’admission, il faut indiquer les plate-formes de négociation ou système de négociation fondé sur la TRD concernés;
   - c. si des valeurs mobilières d’une même catégorie sont proposées en souscription ou placement privé ou si des valeurs mobilières d’autres catégories font l’objet d’un placement privé ou public en même temps ou presque que l’émission, il y a lieu d’indiquer le type de transaction ainsi que le nombre (s’il est déjà déterminé) et les caractéristiques des valeurs mobilières concernées.
 - 3.8.5 Domiciles de paiement
 - Le cas échéant, indications relatives aux domiciles de paiement.
@@ -1576,7 +1576,7 @@ Annexe 2
   - b. allégements pour émetteurs prévus en application de l’art. 47, al. 2, let. c, LSFin: [#];
   - c. allégement en cas d’offre au public sans admission à la négociation: [×];
   - d. allégement en cas d’admission à la négociation sans offre au public: [∞];
-  - e. allégement en cas de faible capitalisation sur une plate-forme de négociation: [±].
+  - e. allégement en cas de faible capitalisation sur une plate-forme de négociation ou un système de négociation fondé sur la TRD: [±].
 
 ### 0.2 Indications sur la première page
 
@@ -1593,7 +1593,7 @@ Annexe 2
 - 1.1.4 Raison sociale de l’émetteur et des éventuels donneurs de garanties ou de sûretés
 - 1.1.5 Siège de l’émetteur et des éventuels donneurs de garanties ou de sûretés
 - 1.1.6 Forme juridique de l’émetteur et des éventuels donneurs de garanties ou de sûretés
-- 1.1.7 Le cas échéant, remarque mise en évidence précisant que l’entreprise de révision de l’émetteur ou des éventuels donneurs de garanties ou de sûretés n’est pas placée sous la surveillance d’une autorité étrangère reconnue par le Conseil fédéral conformément à l’art. 8 LSR[^41] et à l’art. 2 de l’ordonnance ASR du 23 août 2017 sur la notification[^42] [×]
+- 1.1.7 Le cas échéant, remarque mise en évidence précisant que l’entreprise de révision de l’émetteur ou des éventuels donneurs de garanties ou de sûretés n’est pas placée sous la surveillance d’une autorité étrangère reconnue par le Conseil fédéral conformément à l’art. 8 LSR[^43] et à l’art. 2 de l’ordonnance ASR du 23 août 2017 sur la notification[^44] [×]
 - 1.1.8 Type de titres de créance
 - 1.1.9 Si disponible: code d’identification des valeurs mobilières tel que numéro de valeur ou ISIN
 - 1.1.10 En cas d’offre au public: principales indications relatives à l’offre
@@ -1641,10 +1641,10 @@ Annexe 2
   - d. éventuels associés personnellement responsables, notamment pour les sociétés en commandite par actions;
   - e. fondateur pour les sociétés créées moins de cinq ans auparavant.
 - 2.3.2
-  Organe de révision ou remarque précisant que l’émetteur a renoncé au contrôle restreint en application de l’art. 727*a*, al. 2, CO[^43]:
+  Organe de révision ou remarque précisant que l’émetteur a renoncé au contrôle restreint en application de l’art. 727*a*, al. 2, CO[^45]:
   - a. raison sociale et adresse de l’organe de révision légalement agréé;
   - b. nom de l’autorité de surveillance en matière de révision compétente pour l’organe de révision;
-  - c. le cas échéant, remarque mise en évidence précisant que l’entreprise de révision de l’émetteur ou des éventuels donneurs de garanties ou de sûretés n’est pas placée sous la surveillance d’une autorité étrangère reconnue par le Conseil fédéral conformément à l’art. 8 LSR et à et à l’annexe 2 OSRev[^44];
+  - c. le cas échéant, remarque mise en évidence précisant que l’entreprise de révision de l’émetteur ou des éventuels donneurs de garanties ou de sûretés n’est pas placée sous la surveillance d’une autorité étrangère reconnue par le Conseil fédéral conformément à l’art. 8 LSR et à et à l’annexe 2 OSRev[^46];
   - d. si un autre organe de révision a été désigné pour l’exercice en cours: indication le signalant;
   - e. si, pendant la période couverte par les comptes annuels publiés dans le prospectus, l’organe de révision a été destitué ou révoqué ou n’a pas été réélu, ou encore s’est retiré de lui-même: indication des motifs du remplacement.
 - 2.3.3 Si l’émetteur ou les éventuels donneurs de garanties ou de sûretés sont un État, une commune ou une autre corporation de droit public, les indications doivent être données par analogie.
@@ -1672,7 +1672,7 @@ Annexe 2
   Structure du capital [#]:
   - a. indication du montant du capital ordinaire, autorisé et conditionnel à la date de clôture des comptes annuels;
   - b. nombre, catégorie et valeur nominale des valeurs mobilières, avec indication des caractéristiques principales, telles que les droits de vote, le droit à des dividendes, les droits préférentiels et autres avantages similaires, ainsi que de la partie du capital ordinaire non encore libérée;
-  - c. le cas échéant, remarque précisant que des titres de participation sont admis à la négociation sur une plate-forme de négociation.
+  - c. le cas échéant, remarque précisant que des titres de participation sont admis à la négociation sur une plate-forme de négociation ou système de négociation fondé sur la TRD.
 - 2.5.2 Emprunts en cours présentés de manière sommaire, pour autant que la présentation ne soit pas trompeuse) [#]
 - Pour autant qu’ils soient importants, emprunts en cours, avec distinction entre les emprunts qui sont garantis par des droits de sûreté réels ou d’une autre manière par l’émetteur ou par des tiers et ceux qui ne le sont pas, avec précision du taux d’intérêt, de l’échéance et de la devise.
 - 2.5.3 Propres titres de participation [#]
@@ -1847,7 +1847,7 @@ Annexe 2
 - Prix d’émission des valeurs mobilières.
 - 3.13.3 Émission internationale, placement privé et public simultané
   - a. le cas échéant, il convient d’indiquer que l’émission a lieu simultanément sur plusieurs marchés domestiques ou internationaux et que des tranches individuelles sont réservées à un ou plusieurs de ces marchés; indications relatives aux tranches réservées;
-  - b. si les valeurs mobilières sont déjà admises à la négociation ou font l’objet d’une demande d’admission, il faut indiquer les plates-formes de négociation concernées;
+  - b. si les valeurs mobilières sont déjà admises à la négociation ou font l’objet d’une demande d’admission, il faut indiquer sur les plate-formes de négociation ou les systèmes de négociation fondé sur la TRD concernés;
   - c. si des valeurs mobilières d’une même catégorie sont proposées en souscription ou placement privé ou si des valeurs mobilières d’autres catégories font l’objet d’un placement privé ou public en même temps ou presque que l’émission, il y a lieu d’indiquer le type de transaction ainsi que le nombre (s’il est déjà déterminé) et les caractéristiques des valeurs mobilières concernées.
 - 3.13.4 Produit net
 - Produit net estimé de l’émission, ventilé selon les principaux buts d’utilisation.
@@ -1898,7 +1898,7 @@ Annexe 3
 - 1.1.4 Raison sociale de l’émetteur et des éventuels donneurs de garanties ou de sûretés
 - 1.1.5 Siège de l’émetteur et des éventuels donneurs de garanties ou de sûretés
 - 1.1.6 Forme juridique de l’émetteur et des éventuels donneurs de garanties ou de sûretés
-- 1.1.7 Le cas échéant, remarque mise en évidence précisant que l’entreprise de révision de l’émetteur ou des éventuels donneurs de garanties ou de sûretés n’est pas placée sous la surveillance d’une autorité étrangère reconnue par le Conseil fédéral conformément à l’art. 8 LSR[^45] et à l’annexe 2 OSRev[^46] [×]
+- 1.1.7 Le cas échéant, remarque mise en évidence précisant que l’entreprise de révision de l’émetteur ou des éventuels donneurs de garanties ou de sûretés n’est pas placée sous la surveillance d’une autorité étrangère reconnue par le Conseil fédéral conformément à l’art. 8 LSR[^47] et à l’annexe 2 OSRev[^48] [×]
 - 1.1.8 Type de valeurs mobilières
 - 1.1.9 Si disponible: code d’identification des valeurs mobilières tel que numéro de valeur ou ISIN
 - 1.1.10 En cas d’offre au public: principales indications relatives à l’offre
@@ -1945,7 +1945,7 @@ Annexe 3
   - c. éventuels autres organes, y compris leur composition;
   - d. éventuels associés personnellement responsables, notamment pour les sociétés en commandite par actions;
   - e. fondateur pour les sociétés créées moins de cinq ans auparavant.
-- 2.3.2 Organe de révision ou remarque précisant que l’émetteur a renoncé au contrôle restreint en application de l’art. 727*a*, al. 2, CO[^47]
+- 2.3.2 Organe de révision ou remarque précisant que l’émetteur a renoncé au contrôle restreint en application de l’art. 727*a*, al. 2, CO[^49]
   - a. nom ou raison sociale et adresse de l’organe de révision légalement agréé;
   - b. si un autre organe de révision a été désigné pour l’exercice en cours: indication le signalant;
   - c. si, pendant la période couverte par les comptes annuels publiés dans le prospectus, l’organe de révision a été destitué ou révoqué ou n’a pas été réélu, ou encore s’est retiré de lui-même: indication des motifs du remplacement.
@@ -1971,7 +1971,7 @@ Annexe 3
 - 2.5.1 Structure du capital [#]
   - a. indication du montant du capital ordinaire, autorisé et conditionnel à la date de clôture des comptes annuels;
   - b. nombre, catégorie et valeur nominale des valeurs mobilières, avec indication des caractéristiques principales, telles que les droits de vote, le droit à des dividendes, les droits préférentiels et autres avantages similaires, ainsi que de la partie du capital ordinaire non encore libérée;
-  - c. le cas échéant, remarque précisant que des titres de participation sont admis à la négociation sur une plate-forme de négociation.
+  - c. le cas échéant, remarque précisant que des titres de participation sont admis à la négociation sur une plate-forme de négociation ou un système de négociation fondé sur la TRD.
 - 2.5.2 Emprunts en cours présentés de manière sommaire, pour autant que la présentation ne soit pas trompeuse [#]
 - Pour autant qu’ils soient importants, emprunts en cours, avec distinction entre les emprunts qui sont garantis par des droits de sûreté réels ou d’une autre manière par l’émetteur ou par des tiers et ceux qui ne le sont pas, avec indication du taux d’intérêt, de l’échéance et de la devise.
 - 2.5.3 Propres titres de participation [#]
@@ -2061,7 +2061,7 @@ Annexe 3
   Indications générales:
   - a. désignation générale des sous-jacents et, s’il n’existe pas de description publique, description succincte;
   - b. si disponible: ISIN des sous-jacents; à défaut, autre identifiant unique;
-  - c. si les sous-jacents sont négociés sur une plate-forme de négociation: indication de la plate-forme concernée; sinon indication de l’endroit où le public peut consulter le cours des sous-jacents.
+  - c. si les sous-jacents sont négociés sur une plate-forme de négociation ou un système de négociation fondé sur la TRD: indication de la plate-forme concernée; sinon indication de l’endroit où le public peut consulter le cours des sous-jacents.
 - 3.3.2
   Indications supplémentaires pour les valeurs mobilières sur des droits de participation ou des droits de créance:
   - a. le cas échéant, remarque précisant si une livraison des sous-jacents est prévue et si la transférabilité de ces derniers est restreinte;
@@ -2145,7 +2145,7 @@ Annexe 3
 
 - 3.10.1 Prix d’émission
 - Prix d’émission des valeurs mobilières.
-- 3.10.2 Restrictions de vente (*selling restricti**ons*)
+- 3.10.2 Restrictions de vente (*selling restrictions*)
 - Remarque mise en évidence précisant les éventuelles restrictions de vente relevant d’une législation étrangère.
 
 ### 3.11 Impôts
@@ -2251,10 +2251,10 @@ Annexe 4
   - b. indications relatives aux restrictions du droit d’aliénation pour les personnes mentionnées au ch. 2.3.1;
   - c. le cas échéant, remarque précisant que la date de référence de ces indications ne correspond pas à la date du prospectus;
   - d. toute modification importante de ces indications postérieure à la date de référence.
-- 2.3.7 Organe de révision ou remarque précisant que l’émetteur a renoncé au contrôle restreint en application de l’art. 727*a*, al. 2, CO[^48]
+- 2.3.7 Organe de révision ou remarque précisant que l’émetteur a renoncé au contrôle restreint en application de l’art. 727*a*, al. 2, CO[^50]
   - a. raison sociale et adresse de l’organe de révision légalement agréé;
   - b. nom de l’autorité de surveillance en matière de révision compétente pour l’organe de révision;
-  - c. le cas échéant, remarque mise en évidence précisant que l’entreprise de révision de l’émetteur ou des éventuels donneurs de garanties ou de sûretés n’est pas placée sous la surveillance d’une autorité étrangère reconnue par le Conseil fédéral conformément à l’art. 8 LSR[^49] et à l’annexe 2 OSRev[^50] [×];
+  - c. le cas échéant, remarque mise en évidence précisant que l’entreprise de révision de l’émetteur ou des éventuels donneurs de garanties ou de sûretés n’est pas placée sous la surveillance d’une autorité étrangère reconnue par le Conseil fédéral conformément à l’art. 8 LSR[^51] et à l’annexe 2 OSRev[^52] [×];
   - d. si un autre organe de révision a été désigné pour l’exercice en cours: indication le signalant;
   - e. si, pendant la période couverte par les comptes annuels publiés dans le prospectus, l’organe de révision a été destitué ou révoqué ou n’a pas été réélu, ou encore s’est retiré de lui-même: indication des motifs du remplacement.
 
@@ -2337,7 +2337,7 @@ Annexe 4
 - 2.6.1 Structure du capital
   - a. indication du montant du capital ordinaire, autorisé et conditionnel à la date de clôture des derniers comptes annuels;
   - b. nombre, catégorie et valeur nominale des valeurs mobilières, avec indication des caractéristiques principales, telles que le droit à des dividendes, les droits préférentiels et autres avantages similaires, ainsi que de la partie du capital ordinaire non encore libérée;
-  - c. le cas échéant, remarque précisant que des titres de participation sont admis à la négociation sur une plate-forme de négociation.
+  - c. le cas échéant, remarque précisant que des titres de participation sont admis à la négociation sur une plate-forme de négociation ou un système de négociation fondé sur la TRD.
 - 2.6.2 Droits de vote
 - Présentation des droits de vote et de leurs éventuelles restrictions, avec mention des clauses statutaires de groupe et des dispositions régissant l’octroi de dérogations, en particulier pour les représentants institutionnels.
 - 2.6.3 Possibilités de modification du capital existant
@@ -2363,7 +2363,7 @@ Annexe 4
 - 2.6.9 Propres droits de participation [◊][#]
 - Nombre de propres droits de participation détenus par l’émetteur lui-même ou par ses mandataires, y compris les droits détenus par une autre société dont l’émetteur détient la majorité des parts.
 - 2.6.10 Actionnaires importants
-- Indications conformes aux art. 120 et 121 LIMF[^51] et aux dispositions d’exécution correspondantes de l’OIMF-FINMA[^52], pour autant que l’émetteur en ait connaissance.
+- Indications conformes aux art. 120 et 121 LIMF[^53] et aux dispositions d’exécution correspondantes de l’OIMF-FINMA[^54], pour autant que l’émetteur en ait connaissance.
 - 2.6.11 Participations croisées
 - Participations croisées, dans la mesure où les participations de part et d’autre dépassent 5 % du capital ou des voix.
 - 2.6.12 Offres publiques d’acquisition [×]
@@ -2458,7 +2458,7 @@ Annexe 4
   - b. la présentation visée à la let. a ci-dessus a lieu soit dans le prospectus, soit au moyen d’un renvoi aux documents dans lesquels les conditions figurent; dans le second cas, il faut également indiquer l’endroit où ces documents peuvent être consultés.
 - 3.7.4 Émission internationale, placement privé et public simultané
   - a. le cas échéant, il convient d’indiquer que l’émission a lieu simultanément sur plusieurs marchés domestiques ou internationaux et que des tranches individuelles sont réservées à un ou plusieurs de ces marchés; indications relatives aux tranches réservées;
-  - b. si les valeurs mobilières sont déjà admises à la négociation ou font l’objet d’une demande d’admission, il faut indiquer les plates-formes de négociation concernées;
+  - b. si les valeurs mobilières sont déjà admises à la négociation ou font l’objet d’une demande d’admission, il faut indiquer les plate-formes de négociation ou les système de négociation fondé sur la TRD concernés;
   - c. si des valeurs mobilières d’une même catégorie sont proposées en souscription ou placement privé ou si des valeurs mobilières d’autres catégories font l’objet d’un placement privé ou public en même temps ou presque que l’émission, il y a lieu d’indiquer le type de transaction ainsi que le nombre (s’il est déjà déterminé) et les caractéristiques des valeurs mobilières concernées.
 - 3.7.5 Domiciles de paiement
 - Le cas échéant, indications relatives aux domiciles de paiement.
@@ -2578,10 +2578,10 @@ Annexe 5
   - b. indications relatives aux restrictions du droit d’aliénation pour les personnes mentionnées au ch. 2.3.1;
   - c. le cas échéant, remarque précisant que la date de référence de ces indications ne correspond pas à la date du prospectus;
   - d. toute modification importante de ces indications postérieure à la date de référence.
-- 2.3.6 Organe de révision ou remarque précisant que l’émetteur a renoncé au contrôle restreint en application de l’art. 727*a*, al. 2, CO[^53]
+- 2.3.6 Organe de révision ou remarque précisant que l’émetteur a renoncé au contrôle restreint en application de l’art. 727*a*, al. 2, CO[^55]
   - a. nom ou raison sociale et adresse de l’organe de révision légalement agréé;
   - b. nom de l’autorité de surveillance en matière de révision compétente pour l’organe de révision;
-  - c. le cas échéant, remarque mise en évidence précisant que l’entreprise de révision de l’émetteur ou des éventuels donneurs de garanties ou de sûretés n’est pas placée sous la surveillance d’une autorité étrangère reconnue par le Conseil fédéral conformément à l’art. 8 LSR[^54] et à l’annexe 2 OSRev[^55] [×];
+  - c. le cas échéant, remarque mise en évidence précisant que l’entreprise de révision de l’émetteur ou des éventuels donneurs de garanties ou de sûretés n’est pas placée sous la surveillance d’une autorité étrangère reconnue par le Conseil fédéral conformément à l’art. 8 LSR[^56] et à l’annexe 2 OSRev[^57] [×];
   - d. si un autre organe de révision a été désigné pour l’exercice en cours: indication le signalant;
   - e. si, pendant la période couverte par les comptes annuels publiés dans le prospectus, l’organe de révision a été destitué ou révoqué ou n’a pas été réélu, ou encore s’est retiré de lui-même: indication des motifs du remplacement.
 - 2.3.7 Administrateurs de l’émetteur
@@ -2645,7 +2645,7 @@ Annexe 5
 - 2.7.1 Structure du capital
   - a. indication du montant du capital ordinaire, autorisé et conditionnel à la date de clôture des derniers comptes annuels;
   - b. nombre, catégorie et valeur nominale des valeurs mobilières, avec indication des caractéristiques principales, telles que le droit à des dividendes, les droits préférentiels et autres avantages similaires, ainsi que de la partie du capital ordinaire non encore libérée;
-  - c. le cas échéant, remarque précisant que des titres de participation sont admis à la négociation sur une plate-forme de négociation.
+  - c. le cas échéant, remarque précisant que des titres de participation sont admis à la négociation sur une plate-forme de négociation ou un système de négociation fondé sur la TRD.
 - 2.7.2 Droits de vote
 - Présentation des droits de vote et de leurs éventuelles restrictions, avec mention des clauses statutaires de groupe et des dispositions régissant l’octroi de dérogations, en particulier pour les représentants institutionnels.
 - 2.7.3 Possibilités de modification du capital existant
@@ -2671,7 +2671,7 @@ Annexe 5
 - 2.7.9 Propres droits de participation [◊][#]
 - Nombre de propres droits de participation détenus par l’émetteur lui-même ou par ses mandataires, y compris les droits détenus par une autre société dont l’émetteur détient la majorité des parts.
 - 2.7.10 Actionnaires importants
-- Indications conformes aux art. 120 et 121 LIMF[^56] et aux dispositions d’exécution correspondantes de l’OIMF-FINMA[^57], pour autant que l’émetteur en ait connaissance.
+- Indications conformes aux art. 120 et 121 LIMF[^58] et aux dispositions d’exécution correspondantes de l’OIMF-FINMA[^59], pour autant que l’émetteur en ait connaissance.
 - 2.7.11 Participations croisées
 - Participations croisées, dans la mesure où les participations de part et d’autre dépassent 5 % du capital ou des voix.
 - 2.7.12 Offres publiques d’acquisition [×]
@@ -2781,7 +2781,7 @@ Annexe 5
   - b. la présentation visée à la let. a ci-dessus a lieu soit dans le prospectus, soit au moyen d’un renvoi aux documents dans lesquels les conditions figurent: dans le second cas, il faut également indiquer l’endroit où ces documents peuvent être consultés.
 - 3.7.4 Émission internationale, placement privé et public simultané
   - a. le cas échéant, il convient d’indiquer que l’émission a lieu simultanément sur plusieurs marchés domestiques ou internationaux et que des tranches individuelles sont réservées à un ou plusieurs de ces marchés; indications relatives aux tranches réservées;
-  - b. si les valeurs mobilières sont déjà admises à la négociation ou font l’objet d’une demande d’admission, il faut indiquer les plates-formes de négociation concernées;
+  - b. si les valeurs mobilières sont déjà admises à la négociation ou font l’objet d’une demande d’admission, il faut indiquer plate-forme de négociation ou les systèmea de négociation fondé sur la TRD concernés;
   - c. si des valeurs mobilières d’une même catégorie sont proposées en souscription ou placement privé ou si des valeurs mobilières d’autres catégories font l’objet d’un placement privé ou public en même temps ou presque que l’émission, il y a lieu d’indiquer le type de transaction ainsi que le nombre (s’il est déjà déterminé) et les caractéristiques des valeurs mobilières concernées.
 - 3.7.5 Domiciles de paiement
 - Le cas échéant, indications relatives aux domiciles de paiement.
@@ -2821,7 +2821,7 @@ Annexe 6
 ## 1 Informations sur le placement collectif
 
 - 1.1 Date de constitution et pays dans lequel le placement collectif a été constitué
-- 1.2 Durée du placement collectif, s’il est de durée déterminée (art. 43 LPCC[^58])
+- 1.2 Durée du placement collectif, s’il est de durée déterminée (art. 43 LPCC[^60])
 - 1.3 Indications relatives au régime fiscal applicable pour le placement collectif, y compris les déductions opérées au titre de l’impôt anticipé
 - 1.4 Exercice annuel
 - 1.5 Nom de la société d’audit
@@ -2832,7 +2832,7 @@ Annexe 6
 - 1.10 Description des objectifs de placement, de la politique de placement, des placements autorisés, des techniques de placement utilisées, des restrictions d’investissement et des autres règles applicables en matière de gestion des risques
 - 1.11 Indications relatives aux règles applicables au calcul de la valeur nette d’inventaire
 - 1.12 Indications relatives aux rémunérations, aux frais et aux émoluments
-  - a. indications relatives au calcul et au montant des rémunérations à la charge du placement collectif versées à la direction de fonds, à la banque dépositaire, au gestionnaire de placements collectifs et aux prestataires de services financiers chargés de l’offre conformément à l’art. 37 OPCC[^59];
+  - a. indications relatives au calcul et au montant des rémunérations à la charge du placement collectif versées à la direction de fonds, à la banque dépositaire, au gestionnaire de placements collectifs et aux prestataires de services financiers chargés de l’offre conformément à l’art. 37 OPCC[^61];
   - b. indications relatives aux frais accessoires et au coefficient de la totalité des coûts grevant régulièrement la fortune du fonds (*total expense ratio*, TER);
   - c. le cas échéant, indications relatives aux rétrocessions et autres avantages patrimoniaux;
   - d. indications relatives au calcul et au montant des rémunérations à la charge des investisseurs conformément à l’art. 38 OPCC;
@@ -2939,18 +2939,18 @@ Annexe 9
 
 ## 2 Modèle
 
-| Feuille d’information de base |
+| **Feuille d’information de base** |
 |---|
-| But «La présente feuille d’information de base met à votre[^60] disposition des informations importantes concernant l’instrument financier (le «produit»). Il ne s’agit pas de matériel publicitaire, mais d’informations dont la fourniture est prescrite par la loi. Ces informations visent à vous aider à comprendre de quel type de produit il s’agit et quels risques, coûts, gains et pertes potentiels y sont associés et à vous permettre de le comparer à d’autres produits.» |
-| Produit **Nom du produit**: *[nom du produit émis par le producteur et, le cas échéant, code international d’identification des valeurs mobilières ou identifiant unique de l’instrument financier]* **Nom du producteur**: *[raison sociale et siège du producteur]* **Nom de l’émetteur**: *[si l’émetteur et le producteur diffèrent: raison sociale et siège de l’émetteur]* **Nom du garant**: *[si le garant et le producteur diffèrent: raison sociale et siège du garant]* **Autorité de surveillance:***[**remarque**précisant si le producteur, l’émetteur et le garant sont soumis à une surveillance prudentielle et, le cas échéant, indication de l’autorité de surveillance**]* **Approbation / autorisation du produit:** *[remarque concernant une éventuelle obligation d’obtenir une approbation ou une autorisation pour le produit]* **Site Internet et numéro de téléphone du producteur** **Date d’établissement de la feuille d’information de base**: *[date d’établissement ou, le cas échéant, de la dernière révision de la feuille d’information de base]* |
+| **But** «La présente feuille d’information de base met à votre[^62] disposition des informations importantes concernant l’instrument financier (le «produit»). Il ne s’agit pas de matériel publicitaire, mais d’informations dont la fourniture est prescrite par la loi. Ces informations visent à vous aider à comprendre de quel type de produit il s’agit et quels risques, coûts, gains et pertes potentiels y sont associés et à vous permettre de le comparer à d’autres produits.» |
+| **Produit** **Nom du produit**: *[nom du produit émis par le producteur et, le cas échéant, code international d’identification des valeurs mobilières ou identifiant unique de l’instrument financier]* **Nom du producteur**: *[raison sociale et siège du producteur]* **Nom de l’émetteur**: *[si l’émetteur et le producteur diffèrent: raison sociale et siège de l’émetteur]* **Nom du garant**: *[si le garant et le producteur diffèrent: raison sociale et siège du garant]* **Autorité de surveillance:***[**remarque**précisant si le producteur, l’émetteur et le garant sont soumis à une surveillance prudentielle et, le cas échéant, indication de l’autorité de surveillance**]* **Approbation / autorisation du produit:** *[remarque concernant une éventuelle obligation d’obtenir une approbation ou une autorisation pour le produit]* **Site Internet et numéro de téléphone du producteur** **Date d’établissement de la feuille d’information de base**: *[date d’établissement ou, le cas échéant, de la dernière révision de la feuille d’information de base]* |
 | ***Mise en garde:****«Vous êtes sur le point d’acquérir un produit complexe qui peut être difficile à comprendre.»* |
-| De quel type de produit s’agit-il? *[Indications visées au ch. 3]* |
-| Quels sont les risques et que puis-je obtenir en contrepartie? *[Indications visées au ch. 4]* |
-| Que se passe-t-il si *[nom de l’émetteur]* n’est pas en mesure d’effectuer les versements? *[Indications précisant si le client privé peut subir une perte financière en cas de défaillance de l’émetteur ou du garant et, dans l’affirmative, s’il existe une protection des investisseurs ou une garantie; le cas échéant, indication des conditions et des restrictions s’appliquant à cette protection ou garantie]* |
-| Quels sont les coûts? *[**Indications visées au**ch. 5]* |
-| Combien de temps dois-je garder le placement et puis-je retirer de l’argent de façon anticipée? *[Indications visées au ch. 6]* |
-| Comment puis-je formuler une réclamation? *[**Remarque précisant comment et où le client privé peut faire une réclamation sur le produit ou sur le comportement du producteur ou de la personne chargée du conseil ou de la vente du produit, avec (i) mise à disposition d’un lien vers le site Internet et (ii) indication d’une adresse postale et d’une adresse électronique valables, où déposer de telles réclamations**]* |
-| Autres indications utiles *[Autres indications utiles facultatives, en particulier:**–**renvoi aux documents supplémentaires contenant des informations;**–**informations sur l’imposition du produit;**–**le cas échéant, remarque* *précisant clairement* *que* *la société de révision de l’émetteur n’est pas soumise à la surveillance d’une autorité étrangère de surveillance en matière de révision reconnue par le Conseil fédéral.]* |
+| **De quel type de produit s’agit-il?** *[Indications visées au ch. 3]* |
+| **Quels sont les risques et que puis-je obtenir en contrepartie?** *[Indications visées au ch. 4]* |
+| **Que se passe-t-il si*****[nom de l’émetteur]*****n’est pas en mesure d’effectuer les versements?** *[Indications précisant si le client privé peut subir une perte financière en cas de défaillance de l’émetteur ou du garant et, dans l’affirmative, s’il existe une protection des investisseurs ou une garantie; le cas échéant, indication des conditions et des restrictions s’appliquant à cette protection ou garantie]* |
+| **Quels sont les coûts?** *[**Indications visées au**ch. 5]* |
+| **Combien de temps dois-je garder le placement et puis-je retirer de l’argent de façon anticipée?** *[Indications visées au ch. 6]* |
+| **Comment puis-je formuler une réclamation?** *[**Remarque précisant comment et où le client privé peut faire une réclamation sur le produit ou sur le comportement du producteur ou de la personne chargée du conseil ou de la vente du produit, avec (i) mise à disposition d’un lien vers le site Internet et (ii) indication d’une adresse postale et d’une adresse électronique valables, où déposer de telles réclamations**]* |
+| **Autres indications utiles** *[Autres indications utiles facultatives, en particulier:**–**renvoi aux documents supplémentaires contenant des informations;**–**informations sur l’imposition du produit;**–**le cas échéant, remarque* *précisant clairement* *que* *la société de révision de l’émetteur n’est pas soumise à la surveillance d’une autorité étrangère de surveillance en matière de révision reconnue par le Conseil fédéral.]* |
 
 ## 3 Indications relatives au type de produit
 
@@ -3146,7 +3146,7 @@ Annexe 9
 
 ### 6.3 Négociabilité
 
-- Les indications relatives à la négociabilité incluent en particulier des indications relatives à la cotation auprès d’une plate-forme de négociation ou à une éventuelle tenue de marché (*market making*) garantie pour le produit.
+- Les indications relatives à la négociabilité incluent en particulier des indications relatives à la cotation auprès d’une plate-forme de négociation ou d'un système de négociation fondé sur la TRD ou à une éventuelle tenue de marché (*market making*) garantie pour le produit.
 
 Annexe 10
 
@@ -3154,7 +3154,7 @@ Annexe 10
 
 # Documents conformes à une législation étrangère, reconnus comme équivalents à la feuille d’information de base
 
-- 1. Documents d’informations clés conformes au règlement (UE) n<sup>o</sup> 1286/2014[^61] et au règlement délégué (UE) 2017/653[^62]
+- 1. Documents d’informations clés conformes au règlement (UE) n<sup>o</sup> 1286/2014[^63] et au règlement délégué (UE) 2017/653[^64]
 - 2. …
 - 3. …
 - 4. …
@@ -3165,7 +3165,7 @@ Annexe 11
 
 # Modification d’autres actes
 
-...[^63]
+...[^65]
 
 [^1]: RS 950.1
 [^2]: RS 952.0
@@ -3174,59 +3174,61 @@ Annexe 11
 [^5]: RS 311.0
 [^6]: RS 172.041.1
 [^7]: RS 958.1
-[^8]: RS 956.122
-[^9]: RS 172.041.1
-[^10]: RS 958.1
-[^11]: RS 955.0
-[^12]: RS 954.1
-[^13]: RO 1997 68
-[^14]: RS 951.31
-[^15]: RO 2013 585
-[^16]: RO 2013 585
+[^8]: Nouvelle teneur selon le ch. I 4 de l’O du 18 juin 2021 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er août 2021 (RO 2021 400).
+[^9]: Nouvelle expression selon le ch. I 4 de l’O du 18 juin 2021 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er août 2021 (RO 2021 400). Il a été tenu compte de la modification dans tout le texte.
+[^10]: RS 956.122
+[^11]: RS 172.041.1
+[^12]: RS 958.1
+[^13]: RS 955.0
+[^14]: RS 954.1
+[^15]: RO 1997 68
+[^16]: RS 951.31
 [^17]: RO 2013 585
-[^18]: RS 956.1
+[^18]: RO 2013 585
 [^19]: RO 2013 585
-[^20]: RO 2013 585
-[^21]: RO 1997 68
-[^22]: RS 951.31
-[^23]: RO 2013 585
-[^24]: RO 2013 585
+[^20]: RS 956.1
+[^21]: RO 2013 585
+[^22]: RO 2013 585
+[^23]: RO 1997 68
+[^24]: RS 951.31
 [^25]: RO 2013 585
-[^26]: RS 956.1
+[^26]: RO 2013 585
 [^27]: RO 2013 585
-[^28]: RS 220
-[^29]: RO 2007 4791
-[^30]: RO 27 317
-[^31]: RS 951.311
-[^32]: RO 2013 607
-[^33]: RO 2011 3177
-[^34]: RS 951.31
-[^35]: RO 2013 585
-[^36]: RS 220
-[^37]: RS 221.302
-[^38]: RS 221.302.3
-[^39]: RS 958.1
-[^40]: RS 958.111
-[^41]: RS 221.302
-[^42]: RS 221.302.34
-[^43]: RS 220
-[^44]: RS 221.302.3
-[^45]: RS 221.302
+[^28]: RS 956.1
+[^29]: RO 2013 585
+[^30]: RS 220
+[^31]: RO 2007 4791
+[^32]: RO 27 317
+[^33]: RS 951.311
+[^34]: RO 2013 607
+[^35]: RO 2011 3177
+[^36]: RS 951.31
+[^37]: RO 2013 585
+[^38]: RS 220
+[^39]: RS 221.302
+[^40]: RS 221.302.3
+[^41]: RS 958.1
+[^42]: RS 958.111
+[^43]: RS 221.302
+[^44]: RS 221.302.34
+[^45]: RS 220
 [^46]: RS 221.302.3
-[^47]: RS 220
-[^48]: RS 220
-[^49]: RS 221.302
-[^50]: RS 221.302.3
-[^51]: RS 958.1
-[^52]: RS 958.111
-[^53]: RS 220
-[^54]: RS 221.302
-[^55]: RS 221.302.3
-[^56]: RS 958.1
-[^57]: RS 958.111
-[^58]: RS 951.31
-[^59]: RS 951.311
-[^60]: Au lieu de s’adresser à une personne, il est également possible d’utiliser dans toute la feuille d’information de base les termes «investisseur» ou «client privé».
-[^61]: Règlement (UE) no 1286/2014 du Parlement européen et du Conseil du 26 novembre 2014 sur les documents d’informations clés relatifs aux produits d’investissement packagés de détail et fondés sur l’assurance, JO L 352/1 du 9.12.2014.
-[^62]: Règlement délégué (UE) 2017/653 de la Commission du 8 mars 2017 complétant le règlement (UE) no 1286/2014 du Parlement européen et du Conseil sur les documents d’informations clés relatifs aux produits d’investissement packagés de détail et fondés sur l’assurance (PRIIP) par des normes techniques de réglementation concernant la présentation, le contenu, le réexamen et la révision des documents d’informations clés et les conditions à remplir pour répondre à l’obligation de fournir ces documents, JO L 100/1 du 12.4.2017.
-[^63]: Les mod. peuvent être consultées au RO 2019 4459.
+[^47]: RS 221.302
+[^48]: RS 221.302.3
+[^49]: RS 220
+[^50]: RS 220
+[^51]: RS 221.302
+[^52]: RS 221.302.3
+[^53]: RS 958.1
+[^54]: RS 958.111
+[^55]: RS 220
+[^56]: RS 221.302
+[^57]: RS 221.302.3
+[^58]: RS 958.1
+[^59]: RS 958.111
+[^60]: RS 951.31
+[^61]: RS 951.311
+[^62]: Au lieu de s’adresser à une personne, il est également possible d’utiliser dans toute la feuille d’information de base les termes «investisseur» ou «client privé».
+[^63]: Règlement (UE) no 1286/2014 du Parlement européen et du Conseil du 26 novembre 2014 sur les documents d’informations clés relatifs aux produits d’investissement packagés de détail et fondés sur l’assurance, JO L 352/1 du 9.12.2014.
+[^64]: Règlement délégué (UE) 2017/653 de la Commission du 8 mars 2017 complétant le règlement (UE) no 1286/2014 du Parlement européen et du Conseil sur les documents d’informations clés relatifs aux produits d’investissement packagés de détail et fondés sur l’assurance (PRIIP) par des normes techniques de réglementation concernant la présentation, le contenu, le réexamen et la révision des documents d’informations clés et les conditions à remplir pour répondre à l’obligation de fournir ces documents, JO L 100/1 du 12.4.2017.
+[^65]: Les mod. peuvent être consultées au RO 2019 4459.
