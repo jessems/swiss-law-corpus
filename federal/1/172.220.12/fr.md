@@ -4,8 +4,8 @@ sr: "172.220.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/30"
 title: "Ordonnance du 19 décembre 2003 sur la rémunération et sur d'autres conditions contractuelles convenues avec les cadres du plus haut niveau hiérarchique et les membres des organes dirigeants des entreprises et des établissements de la Confédération (Ordonnance sur les salaires des cadres)"
 lang: "fr"
-version: "2015-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/30/20150801/fr/xml/fedlex-data-admin-ch-eli-cc-2004-30-20150801-fr-xml-1.xml"
+version: "2021-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/30/20210801/fr/xml/fedlex-data-admin-ch-eli-cc-2004-30-20210801-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -15,13 +15,11 @@ Ordonnance<br>sur la rémunération et sur d’autres conditions contractuelles<
 
 (Ordonnance sur les salaires des cadres)
 
-du 19 décembre 2003 (Etat le 1<sup>er</sup> août 2015)
+du 19 décembre 2003 (État le 1<sup>er</sup> août 2021)
 
 Le Conseil fédéral suisse,
 
-vu les art. 6*a* et 15, al. 6, de la loi du 24 mars 2000 sur le personnel <br>de la Confédération (LPers)[^1], <br>vu les art. 4, al. 5, et 8, al. 3, de la loi fédérale du 24 mars 1995 sur le statut <br>et les tâches de l’Institut Fédéral de la Propriété Intellectuelle[^2], <br>vu les art. 30, al. 4, et 33, al. 3, de la loi du 16 décembre 2005 sur la surveillance<br>de la révision[^3], <br>les art. 34, al. 6, et 39, al. 3, de la loi du 11 décembre 2009 sur l’encouragement<br>de la culture[^4], <br>vu les art. 6, al. 4, et 9, al. 2, de la loi du 22 juin 2007 sur l’Inspection fédérale <br>de la sécurité nucléaire[^5],<br>vu l’art. 9, al. 4, de la loi du 17 décembre 2010 sur l’organisation <br>de la Poste[^6],<br>vu les art. 71, al. 2, et 75, al. 2, de la loi du 15 décembre 2000 <br>sur les produits thérapeutiques[^7], <br>vu l’art. 63, al. 2 et 3, de la loi fédérale du 20 mars 1981 sur l’assurance-accidents[^8], <br>vu les art. 24, al. 5, et 27, al. 3, de la loi fédérale du 16 décembre 2005 <br>sur l’Assurance suisse contre les risques à l’exportation[^9],
-
-vu les art. 9, al. 3, et 13, al. 3, de la loi du 22 juin 2007 sur la surveillance <br>des marchés financiers[^10],[^11]
+vu les art. 6*a* et 15, al. 6, de la loi du 24 mars 2000 sur le personnel <br>de la Confédération (LPers)[^1], <br>vu les art. 4, al. 5, et 8, al. 3, de la loi fédérale du 24 mars 1995 sur le statut <br>et les tâches de l’Institut Fédéral de la Propriété Intellectuelle[^2], <br>vu les art. 30, al. 4, et 33, al. 3, de la loi du 16 décembre 2005 sur la surveillance <br>de la révision[^3], <br>les art. 34, al. 6, et 39, al. 3, de la loi du 11 décembre 2009 sur l’encouragement <br>de la culture[^4], <br>vu les art. 6, al. 4, et 9, al. 2, de la loi du 22 juin 2007 sur l’Inspection fédérale <br>de la sécurité nucléaire[^5], <br>vu l’art. 9, al. 4, de la loi du 17 décembre 2010 sur l’organisation <br>de la Poste[^6], <br>vu les art. 71, al. 2, et 75, al. 2, de la loi du 15 décembre 2000 <br>sur les produits thérapeutiques[^7], <br>vu l’art. 63, al. 2 et 3, de la loi fédérale du 20 mars 1981 sur l’assurance-accidents[^8], <br>vu les art. 24, al. 5, et 27, al. 3, de la loi fédérale du 16 décembre 2005 <br>sur l’Assurance suisse contre les risques à l’exportation[^9], <br>vu les art. 9, al. 3, et 13, al. 3, de la loi du 22 juin 2007 sur la surveillance <br>des marchés financiers[^10],[^11]
 
 arrête:
 
@@ -107,7 +105,7 @@ Les bonifications sont calculées en principe sur la base des résultats moyens 
 
 <sup>3</sup> L’art. 7 de la loi fédérale du 17 décembre 1993 sur le libre passage[^21] s’applique dans tous les cas.
 
-###### Art. 10 Délai de résiliation du contrat de travail et prestations<br>en cas de sortie
+###### Art. 10 Délai de résiliation du contrat de travail et prestations <br>en cas de sortie
 
 <sup>1</sup> Le délai de résiliation du contrat de travail ne doit pas dépasser une année.
 
@@ -193,7 +191,7 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> février 2004.
 [^13]: Introduite par l’art. 30 ch. 2 de l’O du 25 oct. 2006 sur l’Assurance suisse contre les risques à l’exportation, en vigueur depuis le 1er janv. 2007 (RO 2006 4403).
 [^14]: Introduite par le ch. 3 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5363).
 [^15]: Introduite par le ch. 3 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5363).
-[^16]: Introduite par le ch. I de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6677).
+[^16]: Introduite par le ch. I de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6677). Nouvelle teneur selon le ch.I de l’O du 18 juin 2021, en vigueur depuis le 1er août 2021, ne concerne que les textes allemand et italien (RO 2021 400).
 [^17]: Introduite par le ch. I de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6677).
 [^18]: Introduite par le ch. I de l’O du 1er juil. 2015, en vigueur depuis le 1er août 2015 (RO 2015 2341).
 [^19]: Introduit par le ch. III 1 de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1515).
