@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "414.211"
 title: "Ausführungsbestimmungen über die Kantonsschule (Organisationsstatut)"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/69521/de"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/207817/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13606"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 414.211
 Ausführungsbestimmungen
 über die Kantonsschule (Organisationsstatut)
-vom 20. Juni 2011 (Stand 1. Januar 2017)
+vom 20. Juni 2011 (Stand 1. August 2021)
 Der Regierungsrat des Kantons Obwalden,
 in Ausführung von Artikel 91 des Bildungsgesetzes vom 16. März 20061),
 gestützt auf Artikel 121 Absatz 7 Buchstabe c und Artikel 132 Absatz 3
@@ -229,12 +229,12 @@ Die Schülerzahl einer Klasse beträgt in der Regel auf Dauer höchstens
 
 Über die Anzahl der zu führenden Klassen je Ausbildungsjahr entscheidet das Bildungs- und Kulturdepartement unter Berücksichtigung der erzieherischen, schulischen und finanziellen Bedingungen.
 Art. 15
-1
 
 Lehrplan und Stundentafel
 
-Der Lehrplan enthält die Unterrichtsziele und -inhalte.
+1
 
+Der Lehrplan enthält die Unterrichtsziele und -inhalte. Er wird vom Regierungsrat erlassen und auf der Webseite der Kantonsschule 5) publiziert. *
 2
 
 Der Lehrplan der 1. und 2. Klassen der Kantonsschule hat mit jenen der
@@ -242,18 +242,24 @@ Orientierungsschule soweit übereinzustimmen, dass der Übertritt von der
 Volksschule in die Kantonsschule gewährleistet ist.
 3
 
-Die Stundentafel bestimmt die Aufteilung der Unterrichtszeit auf die Fächer und Fächergruppen. Sie legt fest, welches Mindestangebot an fakultativem Unterricht die Schule bereitzustellen hat.
+Die Stundentafel gemäss Anhang bestimmt die Aufteilung der Unterrichtszeit auf die Fächer und Fächergruppen. Sie legt fest, welches Mindestangebot an fakultativem Unterricht die Schule bereitzustellen hat. *
 4
 
-Der Lehrplan und die Stundentafel werden vom Regierungsrat erlassen.
+…*
 
 Art. 16
 1
+
+5)
 
 Lektionsdauer
 
 Die Unterrichtszeit je Lektion beträgt 45 Minuten.
 
+https://www.ksobwalden.ch/
+5
+
+414.211
 Art. 17
 
 Gebrauchsmittel
@@ -267,15 +273,8 @@ Schulgesundheitsdienst
 
 1
 
-Für den Schulgesundheitsdienst gilt die Schulgesundheitsverordnung 5)
+Für den Schulgesundheitsdienst gilt die Schulgesundheitsverordnung 6)
 sinngemäss.
-
-5)
-
-GDB 410.51
-5
-
-414.211
 Art. 19 *
 
 Benutzungs- und Hausordnung
@@ -315,6 +314,13 @@ dokumentieren.
 3
 
 Die Fachlehrperson führt die Anwesenheitskontrolle in der Unterrichtsstunde zuhanden der Klassenlehrperson.
+6)
+
+6
+
+GDB 410.51
+
+414.211
 4
 
 Die Klassenlehrperson kontrolliert und registriert mindestens einmal monatlich die An- und Abwesenheiten. Sie meldet unentschuldigte Abwesenheiten gemäss Art. 23 dieser Ausführungsbestimmungen der Administration.
@@ -324,10 +330,6 @@ Die entschuldigten und unentschuldigten Abwesenheiten (Anzahl Abwesenheitsereign
 6
 
 Das Rektorat kann zu den Abwesenheiten Einzelheiten in Weisungen regeln.
-
-6
-
-414.211
 Art. 21
 
 Vorhersehbare Abwesenheiten
@@ -341,7 +343,7 @@ musisch und sportlich Begabten, Fahrprüfung, Jugendarbeit usw.
 
 Für vorhersehbare Abwesenheiten bis zu einem Tag ist bei der Klassenlehrperson, bei vorhersehbaren Abwesenheiten bis zu zwei Wochen ist
 beim Rektorat mindestens zwei Schulwochen im Voraus schriftlich eine
-Bewilligung einzuholen6). Die notwendigen Unterlagen (Aufgebote, Einladungen usw.) sind unaufgefordert beizubringen.
+Bewilligung einzuholen7). Die notwendigen Unterlagen (Aufgebote, Einladungen usw.) sind unaufgefordert beizubringen.
 Art. 22
 
 Unvorhersehbare Abwesenheiten
@@ -365,8 +367,14 @@ Falls Schülerinnen oder Schüler sowie Studierende während dem Unterricht erkr
 Unvorhersehbare Abwesenheiten sind nach Wiederaufnahme des Unterrichts, spätestens aber innerhalb von fünf Schultagen bei der Klassenlehrperson schriftlich zu entschuldigen.
 Art. 23
 
+7)
+
 Unentschuldigte Abwesenheiten
 
+Art. 12 Abs. 2 BiV (GDB 410.11)
+7
+
+414.211
 1
 
 Abwesenheiten, die nicht ordnungsgemäss entschuldigt oder von der
@@ -378,16 +386,7 @@ Sanktionen
 
 1
 
-Unentschuldigte Abwesenheiten haben gemäss Art. 20 und 21 der Bildungsverordnung7) disziplinarische Folgen.
-
-6)
-7)
-
-Art. 12 Abs. 2 BiV (GDB 410.11)
-GDB 410.11
-7
-
-414.211
+Unentschuldigte Abwesenheiten haben gemäss Art. 20 und 21 der Bildungsverordnung8) disziplinarische Folgen.
 2
 
 Es gelten folgende Richtlinien:
@@ -429,12 +428,22 @@ d.
 3 = ungenügend
 e.
 2 = schwach
+8)
+
+8
+
+GDB 410.11
+
+414.211
 f.
+
 1 = sehr schwach
+
 Art. 26
-1
 
 Leistungsbeurteilungen
+
+1
 
 Leistungsbeurteilungen erfolgen insbesondere aufgrund von:
 a.
@@ -443,10 +452,6 @@ b.
 Vorträgen;
 c.
 Semesterarbeiten.
-
-8
-
-414.211
 2
 
 Die Leistungsbeurteilungen haben kriterienorientiert zu erfolgen und verschiedene Kompetenzbereiche abzudecken.
@@ -486,7 +491,14 @@ das Zeugnis.
 Sind Schülerinnen oder Schüler beziehungsweise Studierende mit einer
 Zeugnisnote nicht einverstanden, so haben sie oder deren Erziehungsberechtigte sich innert sieben Tagen an das Rektorat zu wenden. Gegen
 Notenentscheide des Rektorats kann gemäss Art. 128 Abs. 1 Bst. b des
-Bildungsgesetzes8) Beschwerde ans Bildungs- und Kulturdepartement erhoben werden.
+Bildungsgesetzes9) Beschwerde ans Bildungs- und Kulturdepartement erhoben werden.
+
+9)
+
+GDB 410.1
+9
+
+414.211
 Art. 28
 
 Promotionsfächer
@@ -504,56 +516,38 @@ Englisch
 Mathematik
 5.
 Biologie
-8)
-
-GDB 410.1
-9
-
-414.211
 6.
-7.
-8.
-9.
-10.
-11.
-12.
-13.
-14.
-15.
-16.
-17.
-18.
-19.
-20.
-
 Chemie
+7.
 Physik
-Naturlehre
-Geschichte
-Geografie
-Wirtschaft und Recht
-Bildnerisches Gestalten
-Musik
-Schwerpunktfach
-Ergänzungsfach
-Sport
-Hauswirtschaft
-Technisches Gestalten
-Anwendungen der Informatik
-Ethik und Religion
-
+8. * Natur und Technik
+9. * Informatik
+10. * Geschichte
+11. * Geografie
+12. * Wirtschaft und Recht
+13. * Bildnerisches Gestalten
+14. * Musik
+15. * Schwerpunktfach
+16. * Ergänzungsfach
+17. * Sport
+18. * Wirtschaft, Arbeit, Haushalt
+19. * Technisches Gestalten
+20. * Informatik Grundlagen
+21. * Ethik und Religion
 Art. 29
+1
 
 Promotionsbedingungen
-
-1
 
 Schülerinnen und Schüler sowie Studierende werden promoviert, wenn
 ihr Zeugnis am Ende des Schuljahres:
 a.
 in allen Promotionsfächern nicht mehr als drei Noten unter 4 aufweist;
-b.
-in den Promotionsfächern 1 bis 15 die doppelte Summe aller Notenabweichungen von 4 nach unten nicht grösser ist als die Summe aller Notenabweichungen von 4 nach oben.
+b. * in den Promotionsfächern 1 bis 16 die doppelte Summe aller Notenabweichungen von 4 nach unten nicht grösser ist als die Summe aller Notenabweichungen von 4 nach oben.
+
+10
+
+414.211
 Art. 30
 
 Promotionsverfahren und Klassenwiederholung
@@ -572,10 +566,6 @@ am Ende der ersten Gymnasialklasse;
 b.
 am Ende der dritten Gymnasialklasse, wenn der Übertritt aus der
 dritten Klasse der Orientierungsschule erfolgt ist.
-
-10
-
-414.211
 4
 
 Wer die Maturitätsprüfungen nicht bestanden hat, kann das sechste
@@ -597,7 +587,7 @@ Art. 32
 
 Änderung bisherigen Rechts
 
-...9)
+...10)
 
 Art. 33
 
@@ -607,28 +597,16 @@ Aufhebung bisherigen Rechts
 
 Es werden aufgehoben:
 a.
-die Ausführungsbestimmungen über die Kantonsschule vom 25. November 200810);
+die Ausführungsbestimmungen über die Kantonsschule vom 25. November 200811);
 b.
-die Schulordnung vom 21. September 200011);
+die Schulordnung vom 21. September 200012);
 c.
-die Promotionsordnung vom 5. Juni 200012).
-Art. 34
-
-Übergangsbestimmungen
-
-1
-
-Schülerinnen und Schüler sowie Studierende, die am Ende des Schuljahres 2010/11 provisorisch promoviert sind und:
-a.
-bereits einmal eine Klasse wiederholt haben, werden aus der Schule
-ausgeschlossen, wenn sie am Ende des ersten Semesters des
-Schuljahres 2011/12 die Promotionsbedingungen wieder nicht erfüllen;
-
-9)
-
+die Promotionsordnung vom 5. Juni 200013).
 10)
+
 11)
 12)
+13)
 
 Die Änderung bisherigen Rechts ist im entsprechenden Erlass aufgenommen und
 kann unter OGS 2011, 35 konsultiert werden
@@ -638,17 +616,20 @@ Nicht veröffentlicht, von der Kantonsschulkommission erlassen
 11
 
 414.211
-b.
+Art. 34
 
-c.
+Übergangsbestimmungen zum Nachtrag vom 4. Februar
+2020 *
 
-bisher noch keine Klasse wiederholt haben, werden in die nächst
-tiefere Klasse zurückversetzt, wenn sie am Ende des ersten Semesters des Schuljahres 2011/12 die Promotionsbedingungen wieder
-nicht erfüllen. Sie erhalten dann ein Informationszeugnis und am Endes des Schuljahres 2011/12 ein promotionswirksames Zeugnis.
-Wer am Ende des Schuljahres 2011/12 die Promotionsbedingungen
-wieder nicht erfüllt, wird aus der Schule ausgeschlossen;
-am Ende des ersten Semesters des Schuljahres 2011/12 die Promotionsbedingungen erfüllen, erhalten zu diesem Zeitpunkt ein Informationszeugnis und am Ende des Schuljahres ein promotionswirksames Zeugnis.
+1
 
+Die Art. 28 und 29 in der bisherigen Fassung sowie die auf der Webseite
+der Kantonsschule publizierte Stundentafel 2019 gelten für die vierte
+Gymnasialklasse bis am 31. Juli 2022 und für die fünfte und sechste
+Gymnasialklasse bis am 31. Juli 2023. *
+a. * …
+b. * …
+c. * …
 Art. 35
 1
 
@@ -664,7 +645,9 @@ Dezember 2011, in Kraft seit 1. Februar 2012 (OGS 2012, 2),
 - Nachtrag vom 26. Januar 2016, in Kraft seit 1. August 2016 (OGS 2016,
 10),
 - Nachtrag vom 8. November 2016, in Kraft seit 1. Januar 2017 (OGS
-2016, 65)
+2016, 65),
+- Nachtrag vom 4. Februar 2020 (neu mit Anhang), in Kraft seit 1. August
+2021 (OGS 2020, 5)
 
 12
 
@@ -728,10 +711,110 @@ OGS 2016, 65
 08.11.2016
 08.11.2016
 08.11.2016
+04.02.2020
+04.02.2020
+04.02.2020
+04.02.2020
 
 01.01.2017
 01.01.2017
 01.01.2017
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+
+OGS 2016, 65
+OGS 2016, 65
+OGS 2016, 65
+OGS 2020, 5
+OGS 2020, 5
+OGS 2020, 5
+OGS 2020, 5
+
+04.02.2020
+
+01.08.2021
+
+geändert
+
+OGS 2020, 5
+
+04.02.2020
+
+01.08.2021
+
+geändert
+
+OGS 2020, 5
+
+04.02.2020
+
+01.08.2021
+
+geändert
+
+OGS 2020, 5
+
+04.02.2020
+
+01.08.2021
+
+geändert
+
+OGS 2020, 5
+
+04.02.2020
+
+01.08.2021
+
+geändert
+
+OGS 2020, 5
+
+04.02.2020
+
+01.08.2021
+
+geändert
+
+OGS 2020, 5
+
+04.02.2020
+
+01.08.2021
+
+geändert
+
+OGS 2020, 5
+
+04.02.2020
+
+01.08.2021
+
+geändert
+
+OGS 2020, 5
+
+04.02.2020
+
+01.08.2021
+
+geändert
+
+OGS 2020, 5
+
+04.02.2020
+
+01.08.2021
 
 Erlass
 Art. 19
@@ -747,16 +830,142 @@ c.
 Art. 24 Abs. 3
 Art. 26 Abs. 3
 Art. 27 Abs. 3
+Art. 15 Abs. 1
+Art. 15 Abs. 3
+Art. 15 Abs. 4
+Art. 28 Abs. 1,
+8.
+Art. 28 Abs. 1,
+9.
+Art. 28 Abs. 1,
+10.
+Art. 28 Abs. 1,
+11.
+Art. 28 Abs. 1,
+12.
+Art. 28 Abs. 1,
+13.
+Art. 28 Abs. 1,
+14.
+Art. 28 Abs. 1,
+15.
+Art. 28 Abs. 1,
+16.
+Art. 28 Abs. 1,
+17.
+Art. 28 Abs. 1,
+18.
 
-aufgehoben
+geändert
+
+OGS 2020, 5
+
+13
+
+414.211
+
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+04.02.2020
+
+01.08.2021
+
+geändert
+
+OGS 2020, 5
+
+04.02.2020
+
+01.08.2021
+
+geändert
+
+OGS 2020, 5
+
+04.02.2020
+
+01.08.2021
+
+eingefügt
+
+OGS 2020, 5
+
+04.02.2020
+
+01.08.2021
+
+geändert
+
+OGS 2020, 5
+
+04.02.2020
+04.02.2020
+04.02.2020
+
+01.08.2021
+01.08.2021
+01.08.2021
+
+Titel geändert
 geändert
 aufgehoben
 
-OGS 2016, 65
-OGS 2016, 65
-OGS 2016, 65
+OGS 2020, 5
+OGS 2020, 5
+OGS 2020, 5
 
-13
+04.02.2020
+
+01.08.2021
+
+aufgehoben
+
+OGS 2020, 5
+
+04.02.2020
+
+01.08.2021
+
+aufgehoben
+
+OGS 2020, 5
+
+04.02.2020
+
+01.08.2021
+
+Art. 28 Abs. 1,
+19.
+Art. 28 Abs. 1,
+20.
+Art. 28 Abs. 1,
+21.
+Art. 29 Abs. 1,
+b.
+Art. 34
+Art. 34 Abs. 1
+Art. 34 Abs. 1,
+a.
+Art. 34 Abs. 1,
+b.
+Art. 34 Abs. 1,
+c.
+Anhang
+414.211
+
+eingefügt
+
+OGS 2020, 5
+
+14
 
 414.211
 
@@ -774,6 +983,9 @@ Fundstelle
 Erlass
 Art. 7 Abs. 1, a.
 Art. 7 Abs. 1, c.
+Art. 15 Abs. 1
+Art. 15 Abs. 3
+Art. 15 Abs. 4
 Art. 19
 Art. 20 Abs. 5
 Art. 24 Abs. 2,
@@ -785,10 +997,35 @@ c.
 Art. 24 Abs. 3
 Art. 26 Abs. 3
 Art. 27 Abs. 3
+Art. 28 Abs. 1,
+8.
+Art. 28 Abs. 1,
+9.
+Art. 28 Abs. 1,
+10.
+Art. 28 Abs. 1,
+11.
+Art. 28 Abs. 1,
+12.
+Art. 28 Abs. 1,
+13.
+Art. 28 Abs. 1,
+14.
+Art. 28 Abs. 1,
+15.
+Art. 28 Abs. 1,
+16.
+Art. 28 Abs. 1,
+17.
+Art. 28 Abs. 1,
+18.
 
 20.06.2011
 26.01.2016
 08.11.2016
+04.02.2020
+04.02.2020
+04.02.2020
 20.12.2011
 08.11.2016
 08.11.2016
@@ -796,6 +1033,9 @@ Art. 27 Abs. 3
 01.08.2011
 01.08.2016
 01.01.2017
+01.08.2021
+01.08.2021
+01.08.2021
 01.02.2012
 01.01.2017
 01.01.2017
@@ -803,6 +1043,9 @@ Art. 27 Abs. 3
 Erstfassung
 geändert
 geändert
+geändert
+geändert
+aufgehoben
 totalrevidiert
 geändert
 geändert
@@ -810,6 +1053,9 @@ geändert
 OGS 2011, 35
 OGS 2016, 10
 OGS 2016, 65
+OGS 2020, 5
+OGS 2020, 5
+OGS 2020, 5
 OGS 2012, 2
 OGS 2016, 65
 OGS 2016, 65
@@ -833,17 +1079,705 @@ OGS 2016, 65
 08.11.2016
 08.11.2016
 08.11.2016
+04.02.2020
 
 01.01.2017
 01.01.2017
 01.01.2017
+01.08.2021
 
 aufgehoben
 geändert
 aufgehoben
+geändert
 
 OGS 2016, 65
 OGS 2016, 65
 OGS 2016, 65
+OGS 2020, 5
+
+04.02.2020
+
+01.08.2021
+
+geändert
+
+OGS 2020, 5
+
+04.02.2020
+
+01.08.2021
+
+geändert
+
+OGS 2020, 5
+
+04.02.2020
+
+01.08.2021
+
+geändert
+
+OGS 2020, 5
+
+04.02.2020
+
+01.08.2021
+
+geändert
+
+OGS 2020, 5
+
+04.02.2020
+
+01.08.2021
+
+geändert
+
+OGS 2020, 5
+
+04.02.2020
+
+01.08.2021
+
+geändert
+
+OGS 2020, 5
+
+04.02.2020
+
+01.08.2021
+
+geändert
+
+OGS 2020, 5
+
+04.02.2020
+
+01.08.2021
+
+geändert
+
+OGS 2020, 5
+
+04.02.2020
+
+01.08.2021
+
+geändert
+
+OGS 2020, 5
+
+04.02.2020
+
+01.08.2021
+
+geändert
+
+OGS 2020, 5
+
+15
+
+414.211
+
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Art. 28 Abs. 1,
+19.
+Art. 28 Abs. 1,
+20.
+Art. 28 Abs. 1,
+21.
+Art. 29 Abs. 1,
+b.
+Art. 34
+Art. 34 Abs. 1
+Art. 34 Abs. 1,
+a.
+Art. 34 Abs. 1,
+b.
+Art. 34 Abs. 1,
+c.
+Anhang
+414.211
+
+04.02.2020
+
+01.08.2021
+
+geändert
+
+OGS 2020, 5
+
+04.02.2020
+
+01.08.2021
+
+geändert
+
+OGS 2020, 5
+
+04.02.2020
+
+01.08.2021
+
+eingefügt
+
+OGS 2020, 5
+
+04.02.2020
+
+01.08.2021
+
+geändert
+
+OGS 2020, 5
+
+04.02.2020
+04.02.2020
+04.02.2020
+
+01.08.2021
+01.08.2021
+01.08.2021
+
+Titel geändert
+geändert
+aufgehoben
+
+OGS 2020, 5
+OGS 2020, 5
+OGS 2020, 5
+
+04.02.2020
+
+01.08.2021
+
+aufgehoben
+
+OGS 2020, 5
+
+04.02.2020
+
+01.08.2021
+
+aufgehoben
+
+OGS 2020, 5
+
+04.02.2020
+
+01.08.2021
+
+eingefügt
+
+OGS 2020, 5
+
+16
+
+Stundentafel KSO vom 4. Februar 2020
+
+A Grundlagenund obligatorische Fächer
+
+Maturafächer (MAR)
+
+GF
+
+Deutsch
+2)
+
+1)
+
+Lektionen
+Tot.
+
+Gym1
+
+Gym2
+
+Gym3
+
+Gym4
+
+Gym5
+
+Gym6
+
+Lektionen
+MAR
+
+% eff.
+
+% MAR
+
+147
+
+22
+
+22
+
+30
+
+30
+
+23
+
+20
+
+103
+
+100%
+
+87-132
+
+25
+
+4
+
+4
+
+5
+
+4
+
+4
+
+4
+
+17
+
+19
+
+3
+
+3
+
+3
+
+3
+
+4
+
+3
+
+13
+
+33.33%
+
+Sprachen
+30-40
+
+27.78%
+
+NW-Mat.-Inf.
+27-37
+
+14.29%
+
+Geist.-Soz.
+10-20
+
+6.35%
+
+Mus.Gest.-Spo
+5-10
+
+16.67%
+
+Wahlbereich
+15-25
+
+GF
+
+Französisch
+
+GF
+
+Englisch
+
+18
+
+3
+
+3
+
+3
+
+3
+
+3
+
+3
+
+12
+
+GF
+
+Mathematik
+
+23
+
+4
+
+4
+
+4
+
+4
+
+4
+
+3
+
+15
+
+3
+
+3
+
+3)
+
+GF
+
+Biologie
+
+GF
+
+Chemie
+
+5
+
+GF
+
+Physik
+
+5
+
+OF
+
+Informatik
+
+4
+
+GF
+
+Geschichte
+
+13
+
+2
+
+GF
+
+Geografie
+
+9
+
+2
+
+OF
+
+Wirtschaft und
+Recht
+
+4
+
+GF
+
+Bildnerisches
+Gestalten
+Musik
+
+8
+
+2
+
+2
+
+2
+
+2
+
+4
+
+8
+
+2
+
+2
+
+2
+
+2
+
+4
+
+GF
+
+6
+
+3
+
+2
+3
+
+2
+
+1
+
+1
+
+2
+
+2
+
+2
+
+2
+
+2
+
+2
+
+3
+
+5
+2
+
+4
+3
+
+2
+
+4
+
+5
+
+9
+5
+
+2
+
+15
+
+B Schwerpunktfächer
+SPF
+
+6
+
+4
+
+5
+
+6
+
+15
+
+3
+
+3
+
+6
+
+Italienisch
+
+SPF
+
+Physik und
+Anwendung der
+Mathematik
+Biologie und
+Chemie
+Wirtschaft und
+Recht
+
+SPF
+SPF
+SPF
+
+Philosophie/Pädagogik/Psychologie
+6
+
+C Ergänzungsfächer
+EF
+
+Informatik
+
+EF
+
+Geografie
+
+EF
+
+Philosophie
+
+EF
+
+Bildnerisches
+Gestalten
+Musik
+
+EF
+
+2
+
+D Maturaarbeit
+Tot Fächer MAR
+E
+
+1
+
+1
+
+2
+
+22
+
+22
+
+30
+
+34
+
+32
+
+30
+
+126
+
+6
+
+3
+
+3
+
+3
+
+15
+
+3
+
+3
+
+3
+
+3
+
+37
+
+35
+
+33
+
+42
+
+13
 
 14
+
+ZOF
+
+Zusätzlliche
+obligatorische
+Fächer
+Natur und Technik
+
+6
+
+3
+
+3
+
+ZOF
+
+Sport
+
+18
+
+3
+
+3
+
+ZOF
+
+4
+
+ZOF
+
+Wirtschaft, Arbeit,
+Haushalt
+Technisches
+Gestalten
+Informatik
+Grundlagen
+Ethik und Religion
+
+ZOF
+
+Klassenstunden
+
+F
+
+Gesamttotal
+(inkl. MA, Kl-h)
+
+ZOF
+ZOF
+
+4
+
+3
+
+3
+
+2
+
+1
+
+1
+
+6
+
+2
+
+2
+
+2
+
+3
+
+1
+
+1
+
+1
+
+212
+
+35
+
+36
+
+36
+
+1)
+
+Gültig ab Schuljahr 2021/22; siehe Übergangsbestimmung in Art. 34
+
+2)
+
+Am Ende der 4. Klasse wird ein zusätzlicher obligatorischer Sprachaufenthalt (Stage) absolviert).
+
+3)
+
+Eine Wochenstunde wird in Form eines einwöchigen Spezialprogrammes durchgeführt.
+
+141
