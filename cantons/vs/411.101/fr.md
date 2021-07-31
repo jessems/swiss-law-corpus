@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "411.101"
 title: "Reglement betreffend Urlaube und die im Rahmen der obligatorischen Schulpflicht anwendbaren Disziplinarmassnahmen"
 lang: "fr"
-version: "2015-08-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/411.101/versions/1242/show_as_json"
+version: "2021-08-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/411.101/versions/2949/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18941"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Règlement<br>concernant les congés et les mesures disciplinaires applicables dans les limites de la scolarité obligatoire
 
-du 14.07.2004 (état 01.08.2015)
+du 14.07.2004 (état 01.08.2021)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -77,7 +77,7 @@ arrête:
 
 <sup>1</sup> Sauf motifs ou empêchements dûment justifiés, tous les élèves sont tenus de prendre part aux excursions et manifestations organisées par l'école.
 
-<sup>2</sup> Pour un déplacement de plus d'un jour et/ou selon la nature et le coût des activités prévues, l'accord des parents est nécessaire.
+<sup>2</sup> Pour un déplacement de plus d'un jour et/ou selon la nature de l'activité prévue, l'accord des parents est nécessaire. \*
 
 ###### Art. 8 Interdictions
 
@@ -96,7 +96,11 @@ arrête:
 
 ###### Art. 9 Fréquentation des cours
 
-<sup>1</sup> La fréquentation de l'école et de tous les cours prévus au programme est obligatoire. Demeurent réservées les dispositions de l'article 28 de la loi sur l'instruction publique du 4 juillet 1962.
+<sup>1</sup> La fréquentation de l'école et de tous les cours prévus au programme est obligatoire, le cours d'éthique et cultures religieuses compris. \*
+
+<sup>1<sup>bis</sup></sup> Le cours d'éthique et cultures religieuses aborde le fait religieux comme un objet d'étude, il est non confessionnel et exempt de toute visée catéchétique ou prosélyte. Le plan d'études officiel en précise les objectifs et les contenus. \*
+
+<sup>1<sup>ter</sup></sup> Le cours de religion ou de cultures religieuses est un cours confessionnel à visée catéchétique. Il est soumis aux dispositions des articles 28, 57 à 59 de la loi sur l'instruction publique. Le plan d'études est défini par les Eglises reconnues de droit public par le canton du Valais. \*
 
 <sup>2</sup> Les élèves peuvent en outre exceptionnellement être dispensés de certains cours obligatoires. Sur demande des parents et après préavis de la commission scolaire ou de la direction d'école, le Service compétent du département accorde les dispenses et fixe les conditions. \*
 
@@ -277,6 +281,10 @@ RCV BO/Abl. 36/2004
 | 17.12.2015 | 01.08.2015 | Art. 11 al. 1 | modifié | BO/Abl. 52/2015 |
 | 17.12.2015 | 01.08.2015 | Art. 11 al. 2 | modifié | BO/Abl. 52/2015 |
 | 17.12.2015 | 01.08.2015 | Art. 11 al. 4 | introduit | BO/Abl. 52/2015 |
+| 20.01.2021 | 01.08.2021 | Art. 9 al. 1 | modifié | RO/AGS 2021-006 |
+| 20.01.2021 | 01.08.2021 | Art. 9 al. 1<sup>bis</sup> | introduit | RO/AGS 2021-006 |
+| 20.01.2021 | 01.08.2021 | Art. 9 al. 1<sup>ter</sup> | introduit | RO/AGS 2021-006 |
+| 01.09.2021 | 01.08.2021 | Art. 7 al. 2 | modifié | RO/AGS 2021-113 |
 
 # Tableau des modifications par disposition
 
@@ -285,6 +293,10 @@ RCV BO/Abl. 36/2004
 | Acte législatif | 14.07.2004 | 01.08.2004 | première version | BO/Abl. 36/2004 |
 | Art. 1 al. 2 | 17.12.2015 | 01.08.2015 | modifié | BO/Abl. 52/2015 |
 | Art. 2 al. 2 | 17.12.2015 | 01.08.2015 | modifié | BO/Abl. 52/2015 |
+| Art. 7 al. 2 | 01.09.2021 | 01.08.2021 | modifié | RO/AGS 2021-113 |
+| Art. 9 al. 1 | 20.01.2021 | 01.08.2021 | modifié | RO/AGS 2021-006 |
+| Art. 9 al. 1<sup>bis</sup> | 20.01.2021 | 01.08.2021 | introduit | RO/AGS 2021-006 |
+| Art. 9 al. 1<sup>ter</sup> | 20.01.2021 | 01.08.2021 | introduit | RO/AGS 2021-006 |
 | Art. 9 al. 2 | 17.12.2015 | 01.08.2015 | modifié | BO/Abl. 52/2015 |
 | Art. 10 al. 1, c) | 17.12.2015 | 01.08.2015 | modifié | BO/Abl. 52/2015 |
 | Art. 10 al. 1, d) | 17.12.2015 | 01.08.2015 | modifié | BO/Abl. 52/2015 |
