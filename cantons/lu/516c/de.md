@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "516c"
 title: "Studienreglement über die Ausbildung der Pädagogischen Hochschule Luzern im Bereich der Berufsbildung"
 lang: "de"
-version: "2018-08-01"
-source: "https://www.lexfind.ch/tolv/184876/de"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/237054/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11875"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Studienreglement
 über die Ausbildung der Pädagogischen Hochschule
 Luzern im Bereich der Berufsbildung
 (PH-Berufsbildungsreglement)
-vom 14. Februar 2014 (Stand 1. August 2018)
+vom 14. Februar 2014 (Stand 1. August 2021)
 
 Der Rektor der Pädagogischen Hochschule Luzern,
 gestützt auf Artikel 9 Absatz 2h des Statuts der Pädagogischen Hochschule Luzern (PHStatut) vom 20. September 20131,
@@ -93,13 +93,12 @@ Grundsätze
 Die Aufnahme in einen Studiengang der PH Luzern richtet sich nach den massgebenden Bundeserlassen, sofern diese in den Ausführungsbestimmungen nicht ergänzt werden.
 1
 
-Art. 4a *
+Art. 4a * Persönliche Voraussetzungen für die Aufnahme
+1
 
-Persönliche Voraussetzungen für die Aufnahme
 Bewerberinnen und Bewerber müssen für die Aufnahme in einen Studiengang der PH
 Luzern die persönlichen Voraussetzungen, die für die Ausübung des Lehrberufs relevant
 sind, erfüllen.
-1
 
 2
 
@@ -117,9 +116,10 @@ Nr. 516c
 
 2
 
-Für die Abklärung der persönlichen Voraussetzungen der Bewerberinnen und Bewerber
-kann ein aktueller Auszug aus dem Strafregister verlangt werden. Bei Wohnsitz im Ausland ist eine gleichwertige Urkunde vorzulegen. Die Rektorin oder der Rektor kann von
-den Bewerberinnen und Bewerbern zusätzliche Auskünfte und Unterlagen verlangen.
+Für die Abklärung der persönlichen Voraussetzungen der Bewerberinnen und Bewerber kann ein aktueller Auszug aus dem Strafregister verlangt werden. Bei Wohnsitz im
+Ausland ist eine gleichwertige Urkunde vorzulegen. Die Prorektorin oder der Prorektor
+Weiterbildung kann von den Bewerberinnen und Bewerbern zusätzliche Auskünfte und
+Unterlagen verlangen. *
 3
 
 Die Aufnahme in einen Studiengang der PH Luzern wird verweigert, wenn die persönlichen Voraussetzungen fehlen.
@@ -358,14 +358,13 @@ Androhung des Ausschlusses aus der PH Luzern,
 f.
 Ausschluss aus der PH Luzern.
 2
-Der oder dem betroffenen Studierenden ist vor Anordnung einer Disziplinarmassnahme
-das rechtliche Gehör zu gewähren.
+Der oder dem betroffenen Studierenden ist vor Anordnung einer Disziplinarmassnahme das rechtliche Gehör zu gewähren.
 1
 
 3
 
-Art und Dauer der Disziplinarmassnahme richtet sich nach der Bedeutung der beeinträchtigten oder gefährdeten Interessen der PH Luzern sowie nach dem Verschulden, den
-Beweggründen und dem bisherigen Verhalten der oder des Studierenden.
+Art und Dauer der Disziplinarmassnahme richtet sich nach der Bedeutung der beeinträchtigten oder gefährdeten Interessen der PH Luzern sowie nach dem Verschulden,
+den Beweggründen und dem bisherigen Verhalten der oder des Studierenden.
 
 Nr. 516c
 
@@ -375,12 +374,13 @@ Art. 21
 
 Disziplinarkompetenz
 Die Programmleitung und die Studiengangsleiterin oder der Studiengangsleiter sind
-befugt, eine mündliche Verwarnung oder einen schriftlichen Verweis zu erteilen.
+befugt, die Disziplinarmassnahmen gemäss Artikel 20 Absatz 1a bis d zu erteilen. *
 1
 
 2
 
-Der Rektorin oder dem Rektor stehen alle Disziplinarkompetenzen zu.
+Der Prorektorin oder dem Prorektor Weiterbildung stehen alle Disziplinarkompetenzen
+zu. *
 
 6 Schlussbestimmungen
 Art. 22
@@ -400,19 +400,19 @@ Art. 23
 
 Ausschluss aufgrund fehlender persönlicher Eignung
 Bestehen bei einer Studentin oder bei einem Studenten begründete Zweifel an ihrer
-oder seiner Berufseignung, kann die Rektorin oder der Rektor oder die Prorektorin oder
-der Prorektor Weiterbildung eine erneute Eignungsabklärung anordnen.
+oder seiner Berufseignung, kann die Prorektorin oder der Prorektor Weiterbildung eine
+erneute Eignungsabklärung anordnen. *
 1
 
 2
 
-Die Rektorin oder der Rektor kann Studierende, bei denen sich während der Ausbildung herausstellt, dass die persönliche Eignung für die Berufsausübung fehlt, von der
-Ausbildung ausschliessen.
+Die Prorektorin oder der Prorektor Weiterbildung kann Studierende, bei denen sich
+während der Ausbildung herausstellt, dass die persönliche Eignung für die Berufsausübung fehlt, von der Ausbildung ausschliessen. *
 
 Art. 24
 
 Rechtsmittel
-Gegen Entscheide im Zusammenhang mit diesem Reglement kann nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972 5 beim Bildungsund Kulturdepartement des Kantons Luzern schriftlich und begründet Verwaltungsbeschwerde geführt werden.
+Gegen Entscheide im Zusammenhang mit diesem Reglement kann nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 19725 beim Bildungsund Kulturdepartement des Kantons Luzern schriftlich und begründet Verwaltungsbeschwerde geführt werden.
 1
 
 2
@@ -450,7 +450,7 @@ nach bisherigem Recht abgeschlossen.
 Art. 26
 
 Inkrafttreten
-Das Berufsbildungsreglement tritt am 1. August 2014 in Kraft. Es ist durch das Bildungs- und Kulturdepartement des Kantons Luzern zu genehmigen. 6
+Das Berufsbildungsreglement tritt am 1. August 2014 in Kraft. Es ist durch das Bildungs- und Kulturdepartement des Kantons Luzern zu genehmigen.6
 1
 
 2
@@ -469,22 +469,47 @@ Nr. 516c
 Element
 Erlass
 Art. 4a
+Art. 4a Abs. 2
+Art. 21 Abs. 1
+Art. 21 Abs. 2
+Art. 23 Abs. 1
+Art. 23 Abs. 2
 
 Beschlussdatum
 14.02.2014
 30.05.2018
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
 
 Inkrafttreten
 01.08.2014
 01.08.2018
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
 
 Änderung
 Erstfassung
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
 
 Fundstelle G
 G 2014 168
 G 2018-041
+G 2021-051
+G 2021-051
+G 2021-051
+G 2021-051
+G 2021-051
 
 10
 
@@ -494,19 +519,44 @@ Nr. 516c
 Beschlussdatum
 14.02.2014
 30.05.2018
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
 
 Inkrafttreten
 01.08.2014
 01.08.2018
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
 
 Element
 Erlass
 Art. 4a
+Art. 4a Abs. 2
+Art. 21 Abs. 1
+Art. 21 Abs. 2
+Art. 23 Abs. 1
+Art. 23 Abs. 2
 
 Änderung
 Erstfassung
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
 
 Fundstelle G
 G 2014 168
 G 2018-041
+G 2021-051
+G 2021-051
+G 2021-051
+G 2021-051
+G 2021-051
