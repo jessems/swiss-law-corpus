@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2014/273"
 title: "Ordinanza del 30 aprile 2014 sulle banche e le casse di risparmio (Ordinanza sulle banche, OBCR)"
 short: "OBCR"
 lang: "it"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/273/20200101/it/xml/fedlex-data-admin-ch-eli-cc-2014-273-20200101-it-xml-1.xml"
+version: "2021-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/273/20210801/it/xml/fedlex-data-admin-ch-eli-cc-2014-273-20210801-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulle banche e le casse di risparmio
 
 (Ordinanza sulle banche, OBCR)
 
-del 30 aprile 2014 (Stato 1° gennaio 2020) (Stato 1° gennaio 2020)
+del 30 aprile 2014 (Stato 1° agosto 2021) (Stato 1° agosto 2021)
 
 Il Consiglio federale svizzero,
 
@@ -64,17 +64,17 @@ Gli enti e istituti di diritto pubblico, come pure le casse di cui siffatti enti
 
 Le funzioni di una società del gruppo sono importanti per le attività soggette ad autorizzazione se sono necessarie al mantenimento di processi operativi rilevanti, in particolare nell’ambito della gestione della liquidità, della tesoreria, della gestione dei rischi, dell’amministrazione dei dati di base e della contabilità, del personale, delle tecnologie dell’informazione, del commercio e del regolamento, nonché del diritto e della «compliance».
 
-###### Art. 4 Settore finanziario (art. 3c cpv. 1 lett. b LBCR)
+###### Art. 4 Settore finanziario (art. 1a, 1b cpv. 1 e 3c cpv. 1 lett. b LBCR)[^9]
 
 <sup>1</sup>
 
 È attivo nel settore finanziario chiunque:
 
-- a. fornisce o procura servizi finanziari, in particolare effettua per conto proprio o per conto di terzi operazioni di deposito o di credito, commercia valori mobiliari, investe capitali o gestisce patrimoni;
+- a.[^10] fornisce o procura servizi per operazioni finanziarie, in particolare effettua per conto proprio o per conto di terzi operazioni di deposito o di credito, commercia valori mobiliari, investe capitali o gestisce patrimoni oppure accetta beni crittografici secondo l’articolo 5*a*;
 - b. detiene partecipazioni qualificate prevalentemente in imprese attive nel settore finanziario (società holding); o
-- c.[^9] è una società del gruppo importante secondo l’articolo 3*a*.
+- c.[^11] è una società del gruppo importante secondo l’articolo 3*a*.
 
-<sup>2</sup> L’attività delle imprese di assicurazione (settore assicurativo) è equiparata all’attività nel settore finanziario sempreché la presente ordinanza o l’ordinanza del 1° giugno 2012[^10] sui fondi propri (OFoP) non prevedano regolamentazioni derogative per queste imprese.
+<sup>2</sup> L’attività delle imprese di assicurazione (settore assicurativo) è equiparata all’attività nel settore finanziario sempreché la presente ordinanza o l’ordinanza del 1° giugno 2012[^12] sui fondi propri (OFoP) non prevedano regolamentazioni derogative per queste imprese.
 
 ###### Art. 5 Depositi del pubblico (art. 1 cpv. 2 LBCR)
 
@@ -100,52 +100,70 @@ Non sono considerati depositi del pubblico i depositi:
 Non sono considerati depositi:
 
 - a. i fondi ricevuti come controprestazione in virtù di un contratto relativo al trasferimento di proprietà o alla prestazione di servizi, oppure consegnati a titolo di garanzia;
-- b.[^11]
-  i prestiti in obbligazioni e altri titoli emessi secondo criteri unitari e in grande numero o diritti aventi la medesima funzione ma non incorporati in un titolo (diritti-valori), se al momento dell’offerta i creditori vengono informati, in una delle forme di cui all’articolo 64 capoverso 3 della legge del 15 giugno 2018[^12] sui servizi finanziari, su:
+- b.[^13]
+  i prestiti in obbligazioni e altri titoli emessi secondo criteri unitari e in grande numero o diritti aventi la medesima funzione ma non incorporati in un titolo (diritti-valori), se al momento dell’offerta i creditori vengono informati, in una delle forme di cui all’articolo 64 capoverso 3 della legge del 15 giugno 2018<sup>[^14]</sup> sui servizi finanziari (LSerFi), su:[^15]
   - 1. il nome, la sede e l’oggetto sociale dell’emittente con una breve descrizione di tale oggetto,
   - 2. il tasso d’interesse, il prezzo di emissione, il termine di sottoscrizione, la data di liberazione, la durata e le condizioni di rimborso,
   - 3. l’ultimo conto annuale e l’ultimo conto di gruppo con la relazione di revisione e, se il bilancio risale a più di sei mesi, le chiusure intermedie dell’emittente e del garante, sempre che siano disponibili,
   - 4. le garanzie costituite,
   - 5. la rappresentanza degli obbligazionisti, se contenuta nelle condizioni di investimento.
-- c.[^13]
-  i saldi avere su conti clienti di commercianti di valori mobiliari o metalli preziosi, di amministratori di beni o imprese simili se servono unicamente per operazioni di clienti e se:
-  - 1. su detti conti non viene versato alcun interesse, e
-  - 2. non si tratta di conti clienti di commercianti di valori mobiliari: l’esecuzione avviene entro 60 giorni;
-- d. i fondi la cui accettazione è vincolata ad un contratto di assicurazione sulla vita, di previdenza professionale o di altre forme previdenziali riconosciute conformemente all’articolo 82 della legge federale del 25 giugno 1982[^14] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità;
+- c.[^16]
+  i saldi avere non rimunerati che servono unicamente per operazioni di clienti detenuti su conti clienti i cui titolari sono:
+  - 1. commercianti di metalli preziosi, amministratori di beni o imprese simili, se l’esecuzione avviene entro 60 giorni, o
+  - 2. società di intermediazione immobiliare o sistemi di negoziazione per valori mobiliari da tecnologia di registro distribuito (sistema di negoziazione TRD) secondo l’articolo 73*a* della legge del 19 giugno 2015[^17] sull’infrastruttura finanziaria (LInFi);
+- d. i fondi la cui accettazione è vincolata ad un contratto di assicurazione sulla vita, di previdenza professionale o di altre forme previdenziali riconosciute conformemente all’articolo 82 della legge federale del 25 giugno 1982[^18] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità;
 - e. i fondi di modico importo attribuiti a un mezzo o a un sistema di pagamento che servono unicamente per l’acquisto futuro di beni o servizi e non producono interessi;
 - f. i fondi il cui rimborso e la cui remunerazione sono garantiti da una banca (garanzia del rischio di insolvenza).
 
-###### Art. 6[^15] Carattere professionale
+###### Art. 5a[^19] Beni crittografici ai sensi dell’art. 1b cpv. 1 LBCR (art. 1b cpv. 1 LBCR)
 
-<sup>1</sup> Agisce a titolo professionale ai sensi della LBCR chiunque accetta sul lungo periodo più di 20 depositi del pubblico oppure si presta pubblicamente ad accettarli, anche se il numero dei depositi ottenuti è inferiore a 20.
+<sup>1</sup> I beni crittografici ai sensi dell’articolo 1*b* capoverso 1 lettera a LBCR sono valori patrimoniali secondo l’articolo 16 numero 1<sup>bis</sup>lettera b LBCR (beni crittografici custoditi collettivamente) che sono impiegati a tutti gli effetti o nelle intenzioni dell’organizzatore o dell’emittente in misura rilevante come mezzo di pagamento per l’acquisto di beni o servizi oppure per il trasferimento di denaro o di valori.
 
 <sup>2</sup>
 
-Non agisce a titolo professionale ai sensi della LBCR chiunque accetta sul lungo periodo più di 20 depositi del pubblico oppure si presta pubblicamente ad accettarli, se:
+Non sono considerati beni crittografici secondo il capoverso 1 i valori patrimoniali:
 
-- a. accetta depositi del pubblico per un importo complessivo pari al massimo a un milione di franchi;
+- a.
+  detenuti su conti clienti come saldi avere non remunerati che servono unicamente per operazioni di clienti i cui titolari sono:
+  - 1. commercianti di metalli preziosi, amministratori di beni o imprese simili, se l’esecuzione avviene entro 60 giorni, o
+  - 2. società di intermediazione immobiliare o sistemi di negoziazione TRD;
+- b. di banche svizzere ed estere o di altre imprese sottoposte a vigilanza statale;
+- c. di investitori istituzionali aventi una tesoreria professionale.
+
+###### Art. 6[^20] Carattere professionale
+
+<sup>1</sup> Agisce a titolo professionale ai sensi della LBCR chiunque
+
+- a. accetta sul lungo periodo più di 20 depositi del pubblico o beni crittografici custoditi collettivamente; o
+- b. si presta pubblicamente ad accettare depositi del pubblico o beni crittografici custoditi collettivamente, anche se il numero dei depositi del pubblico o dei beni crittografici accettati in seguito è inferiore a 20.[^21]
+
+<sup>2</sup>
+
+Non agisce a titolo professionale ai sensi della LBCR chiunque accetta sul lungo periodo più di 20 depositi del pubblico o beni crittografici custoditi collettivamente oppure si presta pubblicamente ad accettarli, se:[^22]
+
+- a.[^23] accetta depositi del pubblico o beni crittografici custoditi collettivamente per un importo complessivo pari al massimo a un milione di franchi;
 - b. non effettua operazioni sulle differenze di interesse; e
 - c.
   prima che effettuino il deposito, informa i depositanti per scritto o in un’altra forma che consenta la prova per testo che:
   - 1. egli non soggiace alla vigilanza della FINMA, e
-  - 2. il deposito non è incluso nella garanzia dei depositi.[^16]
+  - 2. il deposito non è incluso nella garanzia dei depositi.[^24]
 
-<sup>3</sup> ...[^17]
+<sup>3</sup> ...[^25]
 
 <sup>4</sup> Chiunque superi il valore soglia di cui al capoverso 2 lettera a deve notificarlo alla FINMA entro dieci giorni e presentarle una domanda di autorizzazione secondo le prescrizioni della LBCR entro 30 giorni. Se l’obiettivo di protezione della LBCR lo impone, la FINMA può vietare al richiedente di accettare ulteriori depositi del pubblico finché non si sarà pronunciata sulla domanda di autorizzazione.
 
-###### Art. 7 Pubblicità (art. 1 cpv. 2, 6a cpv. 3 LBCR)
+###### Art. 7[^26] Pubblicità (art. 1 cpv. 2, 6a cpv. 3 LBCR)
 
-Le persone che non sono legittimate ad accettare depositi del pubblico a titolo professionale non possono fare pubblicità a tale scopo in nessuna forma.
+Le persone che non sono legittimate ad accettare depositi del pubblico o beni crittografici custoditi collettivamente a titolo professionale non possono fare pubblicità a tale scopo in nessuna forma.
 
-###### Art. 7a[^18] Obbligo di informazione delle persone di cui all’articolo 1b LBCR (art. 1b LBCR)
+###### Art. 7a[^27] Obbligo di informazione delle persone di cui all’articolo 1b LBCR (art. 1b LBCR)
 
 <sup>1</sup>
 
-Le persone di cui all’articolo 1*b* LBCR informano i propri clienti in modo comprensibile e completo, per scritto o in un’altra forma che consenta la prova per testo:
+Le persone di cui all’articolo 1*b* LBCR informano i propri clienti per scritto o in un’altra forma che consenta la prova per testo:[^28]
 
 - a. dei rischi inerenti al proprio modello aziendale, alle proprie prestazioni di servizio e alle tecnologie utilizzate;
-- b. del fatto che per i depositi del pubblico non è prevista la garanzia dei depositi secondo il capo tredicesimo LBCR.
+- b.[^29] del fatto che per i depositi del pubblico o per i beni crittografici custoditi collettivamente non è prevista la garanzia dei depositi secondo il capo tredicesimo LBCR.
 
 <sup>2</sup> Le informazioni vanno date ai clienti, lasciando loro tempo sufficiente per comprenderle, in vista della conclusione del contratto.
 
@@ -155,11 +173,18 @@ Le persone di cui all’articolo 1*b* LBCR informano i propri clienti in modo co
 
 <sup>5</sup> Per supporto di dati durevole si intende un supporto cartaceo o qualsiasi altro mezzo che consenta la memorizzazione e la riproduzione inalterata di un’informazione.
 
+###### Art. 7b[^30] Rappresentanze (art. 2 LBCR)
+
+La rappresentanza di una banca estera che fornisce servizi finanziari secondo l’articolo 3 lettera c LSerFi[^31] deve:
+
+- a. osservare le disposizioni della LSerFi;
+- b. provvedere all’iscrizione dei suoi consulenti alla clientela in un registro dei consulenti secondo l’articolo 28 LSerFi se questi non forniscono i propri servizi in Svizzera esclusivamente a clienti professionali o istituzionali secondo l’articolo 4 LSerFi.
+
 # Capitolo 2: Autorizzazioni
 
-## Sezione 1: Indicazioni su persone e titolari di partecipazioni nella domanda di autorizzazione e mutamento dei fatti[^19]
+## Sezione 1: Indicazioni su persone e titolari di partecipazioni nella domanda di autorizzazione e mutamento dei fatti[^32]
 
-###### Art. 8 Indicazioni su persone e titolari di partecipazioni (art. 1b, 3 cpv. 2 lett. c e c<sup>bis ,</sup> 5 e 6 LBCR)[^20]
+###### Art. 8 Indicazioni su persone e titolari di partecipazioni (art. 1b, 3 cpv. 2 lett. c e c<sup>bis ,</sup> 5 e 6 LBCR)[^33]
 
 <sup>1</sup>
 
@@ -180,13 +205,13 @@ La domanda di autorizzazione per l’apertura di una nuova banca o persona di cu
 
 <sup>2</sup> Le persone che detengono una partecipazione qualificata devono consegnare alla FINMA una dichiarazione nella quale precisano se detengono la partecipazione per proprio conto o a titolo fiduciario per conto di terzi e se su questa partecipazione hanno concesso opzioni o diritti simili.
 
-###### Art. 8a[^21] Mutamento dei fatti (art. 1b e 3 cpv. 1, 2 e 3 LBCR)
+###### Art. 8a[^34] Mutamento dei fatti (art. 1b e 3 cpv. 1, 2 e 3 LBCR)
 
 <sup>1</sup> Le banche e le persone di cui all’articolo 1*b* LBCR comunicano alla FINMA ogni mutamento dei fatti su cui si fonda l’autorizzazione.
 
 <sup>2</sup> Se il mutamento è di grande importanza, per proseguire la propria attività esse devono ottenere previamente l’autorizzazione della FINMA.
 
-## Sezione 2: Organizzazione delle banche[^22]
+## Sezione 2: Organizzazione delle banche[^35]
 
 ###### Art. 9 Campo di attività (art. 3 cpv. 2 lett. a LBCR)
 
@@ -206,13 +231,13 @@ La direzione effettiva della banca deve situarsi in Svizzera. Sono fatte salve l
 
 <sup>3</sup> In casi speciali, la FINMA può autorizzare un’eccezione subordinandola a determinate condizioni.
 
-###### Art. 12 Separazione delle funzioni e gestione dei rischi (art. 3 cpv. 2 lett. a, 3f e 3g LBCR)[^23]
+###### Art. 12 Separazione delle funzioni e gestione dei rischi (art. 3 cpv. 2 lett. a, 3f e 3g LBCR)[^36]
 
 <sup>1</sup> La banca provvede ad una efficace separazione interna tra operazioni di credito, commercio, gestione patrimoniale e esecuzione delle transazioni. In singoli casi fondati la FINMA può autorizzare eccezioni o ordinare la separazione di ulteriori funzioni.
 
 <sup>2</sup> La banca disciplina in un regolamento o in direttive interne i principi della gestione dei rischi nonché la competenza e la procedura di autorizzazione per gli affari a rischio. Essa deve in particolare rilevare, limitare e sorvegliare i rischi di mercato, di credito, di insolvenza, di liquidazione, di liquidità e di immagine, nonché i rischi operativi e giuridici.
 
-<sup>2bis</sup> La banca garantisce, sia a livello di singolo istituto sia a livello di gruppo, che siano conclusi nuovi contratti o apportate modifiche a contratti esistenti che sottostanno al diritto estero o prevedono un foro estero soltanto se la controparte riconosce il differimento della disdetta di contratti di cui all’articolo 30*a* LBCR.[^24]
+<sup>2bis</sup> La banca garantisce, sia a livello di singolo istituto sia a livello di gruppo, che siano conclusi nuovi contratti o apportate modifiche a contratti esistenti che sottostanno al diritto estero o prevedono un foro estero soltanto se la controparte riconosce il differimento della disdetta di contratti di cui all’articolo 30*a* LBCR.[^37]
 
 <sup>3</sup> La documentazione interna della banca riguardante le decisioni e la sorveglianza relative agli affari a rischio deve essere allestita in modo tale da consentire alla società di audit di esprimere un giudizio attendibile sull’attività.
 
@@ -230,7 +255,7 @@ La direzione effettiva della banca deve situarsi in Svizzera. Sono fatte salve l
 
 I banchieri privati devono inserire nel contratto di società o in un regolamento interno le disposizioni concernenti l’organizzazione della loro banca.
 
-## Sezione 2a:[^25] Organizzazione delle persone di cui all’articolo 1b LBCR
+## Sezione 2a:[^38] Organizzazione delle persone di cui all’articolo 1b LBCR
 
 ###### Art. 14a Forma giuridica, sede e attività principale (art. 1b e 3 cpv. 2 lett. d LBCR)
 
@@ -283,25 +308,32 @@ In singoli casi la FINMA può allentare i requisiti di cui al capoverso 3 nei co
 - a. conseguono un reddito lordo inferiore a 1,5 milioni di franchi;
 - b. forniscono la prova di avere un modello aziendale a basso rischio.
 
-###### Art. 14f Custodia di depositi del pubblico (art. 1b cpv. 3 lett. b LBCR)
+###### Art. 14f Custodia di depositi del pubblico e di beni crittografici[^39] (art. 1b cpv. 3 lett. b LBCR)
 
 <sup>1</sup>
 
 Le persone di cui all’articolo 1*b* LBCR devono:
 
-- a. custodire separatamente dai fondi propri i depositi del pubblico che hanno accettato; o
-- b. registrare nelle loro scritture contabili tali depositi in modo tale da poterli presentare in ogni tempo separatamente dai loro fondi propri; in questo caso, devono sottoporsi a una revisione ordinaria ai sensi dell’articolo 727 CO.
+- a. custodire separatamente dai fondi propri i depositi del pubblico e i beni crittografici custoditi collettivamente che hanno accettato; o
+- b. registrare nelle loro scritture contabili tali depositi e beni crittografici in modo tale da poterli presentare in ogni tempo separatamente dai loro fondi propri; in questo caso, devono sottoporsi a una revisione ordinaria ai sensi dell’articolo 727 CO. [^40]
 
 <sup>2</sup>
 
 I depositi del pubblico possono essere custoditi:
 
 - a. quali depositi a vista presso una banca o una persona di cui all’articolo 1*b* LBCR;
-- b. quali attività liquide di elevata qualità della categoria 1 di cui all’articolo 15*a* dell’ordinanza del 30 novembre 2012[^26] sulla liquidità (OLiq).
+- b. quali attività liquide di elevata qualità della categoria 1 di cui all’articolo 15*a* dell’ordinanza del 30 novembre 2012[^41] sulla liquidità (OLiq).
 
 <sup>3</sup> Tali depositi devono essere custoditi nella valuta in cui i clienti possono esercitare il loro diritto alla restituzione.
 
-<sup>4</sup> Se sono considerati depositi del pubblico, i valori patrimoniali fondati sulla cifratura digitale devono essere custoditi nella forma nella quale sono stati accettati.
+<sup>4</sup>
+
+I beni crittografici devono essere custoditi come segue:
+
+- a. in Svizzera;
+- b. nella forma nella quale sono stati accettati.[^42]
+
+<sup>5</sup> In singoli casi fondati la FINMA può ammettere eccezioni all’obbligo secondo il capoverso 4 lettera a.[^43]
 
 ###### Art. 14g Conflitti d’interesse (art. 1b LBCR)
 
@@ -317,9 +349,9 @@ I depositi del pubblico possono essere custoditi:
 
 <sup>2</sup> Se la fondazione avviene mediante conferimenti in natura, una società di audit abilitata verifica il valore degli attivi e la somma dei passivi.
 
-###### Art. 16 Capitale minimo in caso di trasformazione di un’impresa in una banca (art. 3 cpv. 2 lett. b LBCR) [^27]
+###### Art. 16 Capitale minimo in caso di trasformazione di un’impresa in una banca (art. 3 cpv. 2 lett. b LBCR) [^44]
 
-<sup>1</sup> In caso di trasformazione di un’impresa in una banca, il capitale interamente liberato può essere inferiore a 10 milioni di franchi se i fondi propri di base di qualità primaria ai sensi dell’articolo 21 OFoP[^28] raggiungono questo importo, tenuto conto delle correzioni di cui agli articoli 31–40 OFoP. La FINMA decide al riguardo di caso in caso.
+<sup>1</sup> In caso di trasformazione di un’impresa in una banca, il capitale interamente liberato può essere inferiore a 10 milioni di franchi se i fondi propri di base di qualità primaria ai sensi dell’articolo 21 OFoP[^45] raggiungono questo importo, tenuto conto delle correzioni di cui agli articoli 31–40 OFoP. La FINMA decide al riguardo di caso in caso.
 
 <sup>2</sup> Ai conferimenti in natura si applica per analogia l’articolo 15 capoverso 2.
 
@@ -331,13 +363,13 @@ In casi particolari la FINMA può autorizzare eccezioni alle prescrizioni in mat
 - b. l’organizzazione centrale di cui alla lettera a e le banche affiliate soddisfano su base consolidata le prescrizioni in materia di fondi propri e di ripartizione dei rischi;
 - c. la direzione dell’organizzazione centrale di cui alla lettera a può impartire alle banche affiliate istruzioni vincolanti.
 
-###### Art. 17a[^29] Capitale minimo di persone di cui all’articolo 1b LBCR (art. 1b cpv. 3 lett. c e 3 cpv. 2 lett. b LBCR)
+###### Art. 17a[^46] Capitale minimo di persone di cui all’articolo 1b LBCR (art. 1b cpv. 3 lett. c e 3 cpv. 2 lett. b LBCR)
 
-<sup>1</sup> Il capitale minimo delle persone di cui all’articolo 1*b* LBCR ammonta al 3 per cento dei depositi del pubblico accettati secondo l’articolo 5, ma almeno a 300 000 franchi. Deve essere interamente liberato e mantenuto durevolmente. Non può essere prestato ai titolari di partecipazioni qualificate o a persone fisiche o giuridiche ad essi correlate, né investito in partecipazioni dominate da queste ultime.
+<sup>1</sup> Il capitale minimo delle persone di cui all’articolo 1*b* LBCR ammonta al 3 per cento dei depositi del pubblico accettati e dei beni crittografici custoditi collettivamente accettati, ma almeno a 300 000 franchi. Deve essere interamente liberato e mantenuto durevolmente. Non può essere prestato ai titolari di partecipazioni qualificate o a persone fisiche o giuridiche ad essi correlate, né investito in partecipazioni dominate da queste ultime.[^47]
 
 <sup>2</sup> La FINMA disciplina i dettagli e in singoli casi può inasprire le esigenze in materia di capitale minimo, se questo appare giustificato in virtù dei rischi collegati all’attività.
 
-<sup>3</sup> Le disposizioni dell’OFoP[^30] e dell’OLiq[^31] non si applicano alle persone di cui all’articolo 1*b* LBCR.
+<sup>3</sup> Le disposizioni dell’OFoP[^48] e dell’OLiq[^49] non si applicano alle persone di cui all’articolo 1*b* LBCR.
 
 ## Sezione 4: Fattispecie transfrontaliere
 
@@ -415,7 +447,7 @@ Nell’ambito della vigilanza su base consolidata la FINMA verifica segnatamente
 
 <sup>2</sup> Per la vigilanza su base consolidata sui conglomerati finanziari, la FINMA può prescindere dal capoverso 1 per tener conto delle peculiarità del settore assicurativo.
 
-###### Art. 24a[^32] Persone di cui all’articolo 1b LBCR (art. 1b LBCR)
+###### Art. 24a[^50] Persone di cui all’articolo 1b LBCR (art. 1b LBCR)
 
 <sup>1</sup> Se più persone di cui all’articolo 1*b* LBCR formano un gruppo ai sensi dell’articolo 22, il valore soglia di 100 milioni di franchi previsto per depositi del pubblico secondo l’articolo 1*b* LBCR deve essere calcolato per l’intero gruppo.
 
@@ -438,7 +470,7 @@ La banca allestisce un conto annuale. Vi espone la propria situazione economica 
 
 <sup>2</sup>
 
-Nell’ambito della chiusura singola statutaria secondo il principio della rappresentazione veritiera e corretta non si applicano le disposizioni del CO[^33] riguardanti:
+Nell’ambito della chiusura singola statutaria secondo il principio della rappresentazione veritiera e corretta non si applicano le disposizioni del CO[^51] riguardanti:
 
 - a. l’effettuazione di ammortamenti e rettifiche di valore supplementari nonché la rinuncia allo scioglimento di ammortamenti e rettifiche di valore che non sono più giustificati (art. 960*a* cpv. 4 CO);
 - b. la costituzione di accantonamenti per il risanamento di immobilizzazioni materiali e per misure volte a garantire durevolmente la prosperità dell’impresa (art. 960*e* cpv. 3 n. 2 e 4 CO);
@@ -458,7 +490,7 @@ L’articolo 962 capoverso 1 numero 2 CO non si applica alle società cooperativ
 
 ###### Art. 26 Fondamenti e principi (art. 6 cpv. 3, 6b cpv. 1 LBCR)
 
-<sup>1</sup> I fondamenti per l’allestimento del conto annuale sono i principi della continuità di esercizio (art. 958*a* CO[^34]) e della correlazione temporale e materiale (art. 958*b* cpv. 1 CO).
+<sup>1</sup> I fondamenti per l’allestimento del conto annuale sono i principi della continuità di esercizio (art. 958*a* CO[^52]) e della correlazione temporale e materiale (art. 958*b* cpv. 1 CO).
 
 <sup>2</sup>
 
@@ -476,7 +508,7 @@ L’allestimento del conto annuale è retto in particolare dai seguenti principi
 
 ###### Art. 27 Valutazione e registrazione (art. 6 cpv. 3, 6b cpv. 1 e 3 LBCR)
 
-<sup>1</sup> Gli attivi sono di norma iscritti a bilancio al loro costo di acquisto dedotti gli ammortamenti o le rettifiche di valore; i debiti sono iscritti al loro valore nominale. La FINMA stabilisce quali poste di bilancio possono essere iscritte in deroga. Non sono ammesse riserve di fluttuazione ai sensi dell’articolo 960*b*capoverso 2 CO[^35].
+<sup>1</sup> Gli attivi sono di norma iscritti a bilancio al loro costo di acquisto dedotti gli ammortamenti o le rettifiche di valore; i debiti sono iscritti al loro valore nominale. La FINMA stabilisce quali poste di bilancio possono essere iscritte in deroga. Non sono ammesse riserve di fluttuazione ai sensi dell’articolo 960*b*capoverso 2 CO[^53].
 
 <sup>2</sup> Gli attivi, i debiti e le operazioni fuori bilancio sono di norma valutati singolarmente, in quanto siano essenziali e non siano abitualmente valutati per gruppi a causa della loro affinità. Le partecipazioni, le immobilizzazioni materiali e i valori immateriali sono in ogni caso valutati singolarmente.
 
@@ -486,7 +518,7 @@ L’articolazione del conto annuale è retta dall’allegato 1.
 
 ###### Art. 29 Relazione annuale (art. 6 cpv. 1 lett. b, 6b cpv. 1 LBCR)
 
-La relazione annuale della banca è retta dall’articolo 961*c* CO[^36].
+La relazione annuale della banca è retta dall’articolo 961*c* CO[^54].
 
 ###### Art. 30 Contenuto del rapporto di gestione (art. 6b cpv. 1 LBCR)
 
@@ -588,7 +620,7 @@ La FINMA stabilisce nelle disposizioni di esecuzione:
 
 <sup>4</sup>
 
-Le persone ai sensi dell’articolo 961*d* capoverso 2 CO[^37] possono chiedere:
+Le persone ai sensi dell’articolo 961*d* capoverso 2 CO[^55] possono chiedere:
 
 - a. un conto annuale completo e una relazione annuale;
 - b. la pubblicazione di una chiusura intermedia a livello di società singola.
@@ -599,7 +631,7 @@ Nelle disposizioni di esecuzione la FINMA stabilisce le prescrizioni particolari
 
 ###### Art. 38 Relazione annuale di gruppo
 
-La relazione annuale di gruppo è retta dall’articolo 961*c*CO[^38].
+La relazione annuale di gruppo è retta dall’articolo 961*c*CO[^56].
 
 ###### Art. 39 Contenuto del rapporto di gestione (art. 6b cpv. 1 e 3 LBCR)
 
@@ -627,7 +659,7 @@ La FINMA precisa le disposizioni della presente ordinanza in materia di presenta
 - b. alle particolarità del conto di gruppo;
 - c. alla pubblicazione di indicazioni non previste dalla norma contabile internazionale applicata dalla banca e riconosciuta dalla FINMA, ma necessarie alla valutazione della situazione economica.
 
-# Capitolo 5: Garanzia dei depositi delle banche[^39]
+# Capitolo 5: Garanzia dei depositi delle banche[^57]
 
 ###### Art. 43 Piano di pagamento (art. 37j LBCR)
 
@@ -820,7 +852,7 @@ La banca o persona di cui all’articolo 1*b* LBCR liquidante conserva conformem
 
 <sup>2</sup> In un piano d’emergenza la banca descrive le misure necessarie e prova alla FINMA di essere in grado, secondo le esperienze generali e lo stato attuale delle conoscenze, di adempiere gli obblighi di cui al capoverso 1 primo periodo.
 
-<sup>3</sup> Entro tre anni dalla constatazione della loro rilevanza sistemica da parte della BNS, le banche di rilevanza sistemica non attive a livello internazionale secondo l’articolo 124*a* OFoP[^40] devono elaborare un piano svizzero d’emergenza attuabile. In casi motivati la FINMA può prorogare tale termine. Le misure del piano d’emergenza devono essere applicate a titolo preliminare in quanto sia necessario per mantenere senza interruzione le funzioni di rilevanza sistemica.[^41]
+<sup>3</sup> Entro tre anni dalla constatazione della loro rilevanza sistemica da parte della BNS, le banche di rilevanza sistemica non attive a livello internazionale secondo l’articolo 124*a* OFoP[^58] devono elaborare un piano svizzero d’emergenza attuabile. In casi motivati la FINMA può prorogare tale termine. Le misure del piano d’emergenza devono essere applicate a titolo preliminare in quanto sia necessario per mantenere senza interruzione le funzioni di rilevanza sistemica.[^59]
 
 <sup>4</sup> La banca di rilevanza sistemica deve aggiornare il piano d’emergenza entro la fine del secondo trimestre di ogni anno e presentarlo alla FINMA. Gli aggiornamenti devono essere presentati anche qualora intervengano modifiche che comportano una rielaborazione o su richiesta della FINMA.
 
@@ -838,7 +870,7 @@ La FINMA verifica le misure del piano d’emergenza in merito alla loro efficaci
 - f. tutti i contratti inerenti al mantenimento delle funzioni di rilevanza sistemica all’interno del gruppo finanziario, in particolare le garanzie e i finanziamenti interni, nonché tutti i contratti simili conclusi con clienti e altri terzi, inclusi i relativi documenti d’affari, sono registrati e tale elenco è aggiornato periodicamente;
 - g. il piano d’emergenza è compatibile con le più importanti leggi ed esigenze in materia di vigilanza all’estero.
 
-<sup>2</sup> La capacità globale di liquidazione fa parte della verifica del piano svizzero d’emergenza se è determinante per la sua attuazione.[^42]
+<sup>2</sup> La capacità globale di liquidazione fa parte della verifica del piano svizzero d’emergenza se è determinante per la sua attuazione.[^60]
 
 ###### Art. 62 Eliminazione delle lacune e adozione di misure (art. 10 cpv. 2 LBCR)
 
@@ -860,7 +892,7 @@ Se la banca non elimina le lacune entro il termine impartito, la FINMA accorda u
 
 Una banca di rilevanza sistemica non adempie le prescrizioni relative ai fondi propri ai sensi dell’articolo 25 capoverso 1 LBCR:
 
-- a.[^43] se i fondi propri di base di qualità primaria computabili scendono sotto il 5 per cento delle posizioni ponderate in funzione del rischio; o
+- a.[^61] se i fondi propri di base di qualità primaria computabili scendono sotto il 5 per cento delle posizioni ponderate in funzione del rischio; o
 - b. nel caso dell’articolo 42 capoverso 4 OFoP.
 
 ## Sezione 2: Miglioramento delle possibilità di risanamento e di liquidazione
@@ -877,11 +909,11 @@ Una banca di rilevanza sistemica non adempie le prescrizioni relative ai fondi p
 
 <sup>5</sup> Al momento della presentazione, la banca descrive le misure volte a migliorare le possibilità di risanamento e liquidazione in Svizzera e all’estero secondo l’articolo 66 già attuate o previste.
 
-###### Art. 65[^44] Sconti sui fondi supplementari in grado di assorbire le perdite (art. 10 cpv. 3 LBCR)
+###### Art. 65[^62] Sconti sui fondi supplementari in grado di assorbire le perdite (art. 10 cpv. 3 LBCR)
 
-<sup>1</sup> La FINMA concede sconti sui fondi supplementari secondo gli articoli 132 e 133 OFoP[^45] in quanto la banca di rilevanza sistemica migliori con grande probabilità le sue possibilità di risanamento e liquidazione in Svizzera e all’estero mediante le misure di cui all’articolo 66. Al riguardo la FINMA tiene conto del grado di applicazione delle misure in Svizzera e all’estero.
+<sup>1</sup> La FINMA concede sconti sui fondi supplementari secondo gli articoli 132 e 133 OFoP[^63] in quanto la banca di rilevanza sistemica migliori con grande probabilità le sue possibilità di risanamento e liquidazione in Svizzera e all’estero mediante le misure di cui all’articolo 66. Al riguardo la FINMA tiene conto del grado di applicazione delle misure in Svizzera e all’estero.
 
-<sup>2</sup> Ciò non si applica per il rispetto delle esigenze secondo l’articolo 9 capoverso 2 lettera d LBCR[^46].
+<sup>2</sup> Ciò non si applica per il rispetto delle esigenze secondo l’articolo 9 capoverso 2 lettera d LBCR[^64].
 
 ###### Art. 66 Misure volte a migliorare le possibilità di risanamento e liquidazione (art. 10 cpv. 3 LBCR)
 
@@ -893,7 +925,7 @@ Le misure volte a migliorare le possibilità di risanamento e liquidazione della
   - 2. creazione di unità di prestazioni di servizio giuridicamente autonome,
   - 3. soppressione o attenuazione dell’obbligo di fatto di assistenza, in particolare mediante la creazione di una struttura direttiva autonoma,
   - 4. riduzione delle asimmetrie geografiche o di bilancio;
-- b.[^47]
+- b.[^65]
   decentramento finanziario per limitare i rischi di contagio:
   - 1. riduzione delle partecipazioni al capitale tra le unità giuridiche dello stesso livello,
   - 2. limitazione della concessione di crediti e garanzie non garantiti tra unità giuridiche dello stesso livello all’interno del gruppo finanziario,
@@ -908,7 +940,7 @@ Le misure volte a migliorare le possibilità di risanamento e liquidazione della
 
 ###### Art. 67 Abrogazione di un altro atto normativo
 
-L’ordinanza del 17 maggio 1972[^48] sulle banche è abrogata.
+L’ordinanza del 17 maggio 1972[^66] sulle banche è abrogata.
 
 ###### Art. 68 Modifica di altri atti normativi
 
@@ -920,11 +952,11 @@ La modifica di altri atti normativi è disciplinata nell’allegato 2.
 
 <sup>2</sup> La valutazione singola ai sensi dell’articolo 27 capoverso 2 delle partecipazioni, delle immobilizzazioni materiali e dei valori immateriali deve essere effettuata al più tardi entro il 1° gennaio 2020. Le perdite non realizzate e non registrate devono essere pubblicate nell’allegato al conto annuale.
 
-<sup>3</sup> Le banche di rilevanza sistemica attive a livello internazionale secondo l’articolo 124*a* OFoP[^49] devono applicare a titolo preliminare le misure del piano svizzero d’emergenza secondo l’articolo 60 capoverso 3 entro il 31 dicembre 2019 in quanto sia necessario per mantenere senza interruzione le funzioni di rilevanza sistemica. In casi motivati la FINMA può prorogare tale termine.[^50]
+<sup>3</sup> Le banche di rilevanza sistemica attive a livello internazionale secondo l’articolo 124*a* OFoP[^67] devono applicare a titolo preliminare le misure del piano svizzero d’emergenza secondo l’articolo 60 capoverso 3 entro il 31 dicembre 2019 in quanto sia necessario per mantenere senza interruzione le funzioni di rilevanza sistemica. In casi motivati la FINMA può prorogare tale termine.[^68]
 
 <sup>4</sup> L’allestimento e la pubblicazione della chiusura intermedia del 2015 sono consentiti secondo il diritto anteriore, tranne quanto stabilito dall’articolo 23*b* capoverso 1 del diritto anteriore.
 
-<sup>5</sup> Per l’attuazione delle misure ai sensi dell’articolo 12 capoverso 2<sup>bis</sup> la FINMA può accordare alle banche termini adeguati tenendo conto degli standard internazionali riconosciuti.[^51]
+<sup>5</sup> Per l’attuazione delle misure ai sensi dell’articolo 12 capoverso 2<sup>bis</sup> la FINMA può accordare alle banche termini adeguati tenendo conto degli standard internazionali riconosciuti.[^69]
 
 ###### Art. 70 Entrata in vigore
 
@@ -1178,7 +1210,7 @@ L’allegato deve essere strutturato come segue:
   - 19. indicazione dei crediti e degli impegni nei confronti delle parti correlate,
   - 20. indicazione dei titolari di partecipazioni significative,
   - 21. indicazioni sulle proprie quote del capitale e sulla composizione del capitale proprio,
-  - 22. indicazioni ai sensi dell’ordinanza del 20 novembre 2013[^52] contro le retribuzioni abusive nelle società anonime quotate in borsa e dell’articolo 663*c* capoverso 3 CO[^53] per le banche i cui titoli di partecipazione sono quotati,
+  - 22. indicazioni ai sensi dell’ordinanza del 20 novembre 2013[^70] contro le retribuzioni abusive nelle società anonime quotate in borsa e dell’articolo 663*c* capoverso 3 CO[^71] per le banche i cui titoli di partecipazione sono quotati,
   - 23. presentazione della struttura delle scadenze degli strumenti finanziari,
   - 24. presentazione degli attivi e dei passivi, suddivisi in attivi e passivi nazionali ed esteri secondo il principio della localizzazione,
   - 25. suddivisione del totale degli attivi per Paesi o per gruppi di Paesi (principio della localizzazione),
@@ -1210,7 +1242,7 @@ Allegato 2
 
 Le ordinanze qui appresso sono modificate come segue:
 
-...[^54]
+...[^72]
 
 Allegato 3
 
@@ -1245,53 +1277,71 @@ Allegato 3
 [^2]: Nuovo testo giusta il n. I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 5229).
 [^3]: Abrogato dal n. I dell’O del 30 nov. 2018, con effetto dal 1° gen. 2019 (RU 2018 5229).
 [^4]: Nuovo testo giusta il n. I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 5229).
-[^5]: Introdotto dal n. 1 dell’appendice all’O dell’11 mag. 2015, in vigore dal 1° lug. 2016 (RU 2016 1725).
-[^6]: Introdotto dal n. 1 dell’appendice all’O dell’11 mag. 2015, in vigore dal 1° lug. 2016 (RU 2016 1725).
+[^5]: Introdotto dall’appendice n. 1 dell’O dell’11 mag. 2015, in vigore dal 1° lug. 2016 (RU 2016 1725).
+[^6]: Introdotto dall’appendice n. 1 dell’O dell’11 mag. 2015, in vigore dal 1° lug. 2016 (RU 2016 1725).
 [^7]: Nuova espr. giusta il n. I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 5229). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
 [^8]: Introdotto dall’all. 1 n. 11 dell’O del 25 nov. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5413).
-[^9]: Introdotta dal n. III dell’O del 21 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 5241).
-[^10]: RS 952.03
-[^11]: Nuovo testo giusta l’all. 11 n. 2 dell’O del 6 nov. 2019 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4459).
-[^12]: RS 950.1
-[^13]: Nuovo testo giusta il n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017 (RU 2017 3823).
-[^14]: RS 831.40
-[^15]: Nuovo testo giusta il n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017 (RU 2017 3823).
-[^16]: Nuovo testo giusta il n. I dell’O del 30 nov. 2018, in vigore dal 1° apr. 2019 (RU 2018 5229).
-[^17]: Abrogato dal n. I dell’O del 30 nov. 2018, con effetto dal 1° apr. 2019 (RU 2018 5229).
-[^18]: Introdotto dal n. I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 5229).
-[^19]: Nuovo testo giusta il n. I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 5229).
-[^20]: Nuovo testo giusta il n. I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 5229).
-[^21]: Introdotto dal n. I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 5229).
-[^22]: Nuovo testo giusta il n. I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 5229).
-[^23]: Nuovo testo del rimando giusta l’all. 1 n. 11 dell’O del 25 nov. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5413).
-[^24]: Introdotto dall’all. 1 n. 11 dell’O del 25 nov. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5413).
-[^25]: Introdotta dal n. I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 5229).
-[^26]: RS 952.06
-[^27]: Nuovo testo giusta il n. I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 5229).
-[^28]: RS 952.03
-[^29]: Introdotto dal n. I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 5229).
-[^30]: RS 952.03
-[^31]: RS 952.06
-[^32]: Introdotto dal n. I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 5229).
-[^33]: RS 220
-[^34]: RS 220
-[^35]: RS 220
-[^36]: RS 220
-[^37]: RS 220
-[^38]: RS 220
-[^39]: Nuovo testo giusta il n. I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 5229).
-[^40]: RS 952.03
-[^41]: Nuovo testo giusta il n. 1 dell’appendice all’O dell’11 mag. 2015, in vigore dal 1° lug. 2016 (RU 2016 1725).
-[^42]: Introdotto dal n. 1 dell’appendice all’O dell’11 mag. 2015, in vigore dal 1° lug. 2016 (RU 2016 1725).
-[^43]: Nuovo testo giusta il n. 1 dell’appendice all’O dell’11 mag. 2015, in vigore dal 1° lug. 2016 (RU 2016 1725).
-[^44]: Nuovo testo giusta il n. 1 dell’appendice all’O dell’11 mag. 2015, in vigore dal 1° lug. 2016 (RU 2016 1725).
+[^9]: Nuovo testo giusta il n. I 5 dell’O del 18 giu. 2021 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 400).
+[^10]: Nuovo testo giusta il n. I 5 dell’O del 18 giu. 2021 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 400).
+[^11]: Introdotta dal n. III dell’O del 21 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 5241).
+[^12]: RS 952.03
+[^13]: Nuovo testo giusta l’all. 11 n. 2 dell’O del 6 nov. 2019 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4459).
+[^14]: RS 950.1
+[^15]: Nuovo testo giusta il n. I 5 dell’O del 18 giu. 2021 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 400).
+[^16]: Nuovo testo giusta il n. I 5 dell’O del 18 giu. 2021 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 400).
+[^17]: RS 958.1
+[^18]: RS 831.40
+[^19]: Introdotto dal n. I 5 dell’O del 18 giu. 2021 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 400).
+[^20]: Nuovo testo giusta il n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017 (RU 2017 3823).
+[^21]: Nuovo testo giusta il n. I 5 dell’O del 18 giu. 2021 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 400).
+[^22]: Nuovo testo giusta il n. I 5 dell’O del 18 giu. 2021 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 400).
+[^23]: Nuovo testo giusta il n. I 5 dell’O del 18 giu. 2021 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 400).
+[^24]: Nuovo testo giusta il n. I dell’O del 30 nov. 2018, in vigore dal 1° apr. 2019 (RU 2018 5229).
+[^25]: Abrogato dal n. I dell’O del 30 nov. 2018, con effetto dal 1° apr. 2019 (RU 2018 5229).
+[^26]: Nuovo testo giusta il n. I 5 dell’O del 18 giu. 2021 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 400).
+[^27]: Introdotto dal n. I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 5229).
+[^28]: Nuovo testo giusta il n. I 5 dell’O del 18 giu. 2021 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 400).
+[^29]: Nuovo testo giusta il n. I 5 dell’O del 18 giu. 2021 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 400).
+[^30]: Introdotto dal n. I 5 dell’O del 18 giu. 2021 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 400).
+[^31]: RS 950.1
+[^32]: Nuovo testo giusta il n. I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 5229).
+[^33]: Nuovo testo giusta il n. I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 5229).
+[^34]: Introdotto dal n. I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 5229).
+[^35]: Nuovo testo giusta il n. I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 5229).
+[^36]: Nuovo testo del rimando giusta l’all. 1 n. 11 dell’O del 25 nov. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5413).
+[^37]: Introdotto dall’all. 1 n. 11 dell’O del 25 nov. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5413).
+[^38]: Introdotta dal n. I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 5229).
+[^39]: Nuovo testo giusta il n. I 5 dell’O del 18 giu. 2021 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 400).
+[^40]: Nuovo testo giusta il n. I 5 dell’O del 18 giu. 2021 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 400).
+[^41]: RS 952.06
+[^42]: Nuovo testo giusta il n. I 5 dell’O del 18 giu. 2021 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 400).
+[^43]: Introdotto dal n. I 5 dell’O del 18 giu. 2021 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 400).
+[^44]: Nuovo testo giusta il n. I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 5229).
 [^45]: RS 952.03
-[^46]: RS 952.0
-[^47]: Nuovo testo giusta l’all. 1 n. 11 dell’Acc. del 25 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5413).
-[^48]: [RU 1972 752, 1989 1772, 1995 253, 1996 45 3094, 1997 85 art. 57 n. 1, 1998 16 2828, 2003 4077, 2004 2777 2875, 2005 4849, 2006 4307 all. 7 n. 1, 2008 1199 5363 all. n. 7, 2009 5279, 2011 931, 2012 5435 5441 all. 6 n. 2 7251 art. 32]
-[^49]: RS 952.03
-[^50]: Nuovo testo giusta il n. III 1 dell’O dell’11 mag. 2015, in vigore dal 1° lug. 2016 (RU 2016 1725).
-[^51]: Introdotto dall’all. 1 n. 11 dell’O del 25 nov. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5413).
-[^52]: RS 221.331
+[^46]: Introdotto dal n. I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 5229).
+[^47]: Nuovo testo giusta il n. I 5 dell’O del 18 giu. 2021 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 400).
+[^48]: RS 952.03
+[^49]: RS 952.06
+[^50]: Introdotto dal n. I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 5229).
+[^51]: RS 220
+[^52]: RS 220
 [^53]: RS 220
-[^54]: Le mod. possono essere consultate alla RU 2014 1269.
+[^54]: RS 220
+[^55]: RS 220
+[^56]: RS 220
+[^57]: Nuovo testo giusta il n. I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 5229).
+[^58]: RS 952.03
+[^59]: Nuovo testo giusta l’appendice n. 1 dell’O dell’11 mag. 2015, in vigore dal 1° lug. 2016 (RU 2016 1725).
+[^60]: Introdotto dall’appendice n. 1 dell’O dell’11 mag. 2015, in vigore dal 1° lug. 2016 (RU 2016 1725).
+[^61]: Nuovo testo giusta l’appendice n. 1 dell’O dell’11 mag. 2015, in vigore dal 1° lug. 2016 (RU 2016 1725).
+[^62]: Nuovo testo giusta l’appendice n. 1 dell’O dell’11 mag. 2015, in vigore dal 1° lug. 2016 (RU 2016 1725).
+[^63]: RS 952.03
+[^64]: RS 952.0
+[^65]: Nuovo testo giusta l’all. 1 n. 11 dell’Acc. del 25 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5413).
+[^66]: [RU 1972 752, 1989 1772, 1995 253, 1996 45 3094, 1997 85 art. 57 n. 1, 1998 16 2828, 2003 4077, 2004 2777 2875, 2005 4849, 2006 4307 all. 7 n. 1, 2008 1199 5363 all. n. 7, 2009 5279, 2011 931, 2012 5435 5441 all. 6 n. 2 7251 art. 32]
+[^67]: RS 952.03
+[^68]: Nuovo testo giusta il n. III 1 dell’O dell’11 mag. 2015, in vigore dal 1° lug. 2016 (RU 2016 1725).
+[^69]: Introdotto dall’all. 1 n. 11 dell’O del 25 nov. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5413).
+[^70]: RS 221.331
+[^71]: RS 220
+[^72]: Le mod. possono essere consultate alla RU 2014 1269.
