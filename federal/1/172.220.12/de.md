@@ -4,8 +4,8 @@ sr: "172.220.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/30"
 title: "Verordnung vom 19. Dezember 2003 über die Entlöhnung und weitere Vertragsbedingungen der obersten Kader und Leitungsorgane von Unternehmen und Anstalten des Bundes (Kaderlohnverordnung)"
 lang: "de"
-version: "2015-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/30/20150801/de/xml/fedlex-data-admin-ch-eli-cc-2004-30-20150801-de-xml-1.xml"
+version: "2021-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/30/20210801/de/xml/fedlex-data-admin-ch-eli-cc-2004-30-20210801-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -15,11 +15,11 @@ Verordnung <br>über die Entlöhnung und weitere Vertragsbedingungen <br>der obe
 
 (Kaderlohnverordnung)
 
-vom 19. Dezember 2003 (Stand am 1. August 2015)
+vom 19. Dezember 2003 (Stand am 1. August 2021)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf die Artikel 6*a* und 15 Absatz 6 des Bundespersonalgesetzes <br>vom 24. März 2000[^1] (BPG),<br>die Artikel 4 Absatz 5 und 8 Absatz 3 des Bundesgesetzes vom 24. März 1995[^2] <br>über Statut und Aufgaben des Eidgenössischen Instituts für Geistiges Eigentum,<br>die Artikel 30 Absatz 4 und 33 Absatz 3 des Revisionsaufsichtsgesetzes <br>vom 16. Dezember 2005[^3], <br>die Artikel 34 Absatz 6 und 39 Absatz 3 des Kulturförderungsgesetzes <br>vom 11. Dezember 2009[^4],<br>die Artikel 6 Absatz 4 und 9 Absatz 2 des Bundesgesetzes vom 22. Juni 2007[^5] <br>über das Eidgenössische Nuklearsicherheitsinspektorat, <br>Artikel 9 Absatz 4 des Postorganisationsgesetzes vom 17. Dezember 2010[^6],<br>die Artikel 71 Absatz 2 und 75 Absatz 2 des Heilmittelgesetzes <br>vom 15. Dezember 2000[^7], <br>die Artikel 63 Absätze 2 und 3 des Bundesgesetzes vom 20. März 1981[^8] über die Unfallversicherung, <br>die Artikel 24 Absatz 5 und 27 Absatz 3 des Exportrisikoversicherungsgesetzes <br>vom 16. Dezember 2005[^9] <br>und die Artikel 9 Absatz 3 und 13 Absatz 3 des Finanzmarktaufsichtsgesetzes <br>vom 22. Juni 2007[^10],[^11]
+gestützt auf die Artikel 6*a* und 15 Absatz 6 des Bundespersonalgesetzes <br>vom 24. März 2000[^1] (BPG),<br>die Artikel 4 Absatz 5 und 8 Absatz 3 des Bundesgesetzes vom 24. März 1995[^2] <br>über Statut und Aufgaben des Eidgenössischen Instituts für Geistiges Eigentum, <br>die Artikel 30 Absatz 4 und 33 Absatz 3 des Revisionsaufsichtsgesetzes <br>vom 16. Dezember 2005[^3], <br>die Artikel 34 Absatz 6 und 39 Absatz 3 des Kulturförderungsgesetzes <br>vom 11. Dezember 2009[^4], <br>die Artikel 6 Absatz 4 und 9 Absatz 2 des Bundesgesetzes vom 22. Juni 2007[^5] <br>über das Eidgenössische Nuklearsicherheitsinspektorat, <br>Artikel 9 Absatz 4 des Postorganisationsgesetzes vom 17. Dezember 2010[^6], <br>die Artikel 71 Absatz 2 und 75 Absatz 2 des Heilmittelgesetzes <br>vom 15. Dezember 2000[^7], <br>die Artikel 63 Absätze 2 und 3 des Bundesgesetzes vom 20. März 1981[^8] über die Unfallversicherung, <br>die Artikel 24 Absatz 5 und 27 Absatz 3 des Exportrisikoversicherungsgesetzes <br>vom 16. Dezember 2005[^9] <br>und die Artikel 9 Absatz 3 und 13 Absatz 3 des Finanzmarktaufsichtsgesetzes <br>vom 22. Juni 2007[^10],[^11]
 
 verordnet:
 
@@ -36,7 +36,7 @@ Diese Verordnung gilt für:
 - e.[^13] die Schweizerische Exportrisikoversicherung;
 - f.[^14] das Eidgenössische Nuklearsicherheitsinspektorat;
 - g.[^15] die Eidgenössische Finanzmarktaufsicht;
-- h.[^16] die Revisionsaufsichtsbehörde;
+- h.[^16] die Eidgenössische Revisionsaufsichtsbehörde;
 - i.[^17] Pro Helvetia;
 - j.[^18] die Schweizerische Post und die von ihr beherrschten Unternehmen.
 
@@ -191,7 +191,7 @@ Diese Verordnung tritt am 1. Februar 2004 in Kraft.
 [^13]: Eingefügt durch Art. 30 Ziff. 2 der V vom 25. Okt. 2006 über die Schweizerische Exportrisikoversicherung, in Kraft seit 1. Jan. 2007 (AS 2006 4403).
 [^14]: Eingefügt durch Anhang Ziff. 3 der Finanzmarktprüfverordnung vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5363).
 [^15]: Eingefügt durch Anhang Ziff. 3 der Finanzmarktprüfverordnung vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5363).
-[^16]: Eingefügt durch Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6677).
+[^16]: Eingefügt durch Ziff. I der V vom 21. Nov. 2012 (AS 2012 6677). Fassung gemäss Ziff. I 1 der V vom 18. Juni 2021 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 400).
 [^17]: Eingefügt durch Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6677).
 [^18]: Eingefügt durch Ziff. I der V vom 1. Juli 2015, in Kraft seit 1. Aug. 2015 (AS 2015 2341).
 [^19]: Eingefügt durch Ziff. III 1 der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1515).
