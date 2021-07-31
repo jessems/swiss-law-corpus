@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "411.0"
 title: "Gesetz über die Primarschule"
 lang: "fr"
-version: "2016-12-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/411.0/versions/1721/show_as_json"
+version: "2021-08-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/411.0/versions/2944/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19619"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>sur l'enseignement primaire
 
 (LEP)
 
-du 15.11.2013 (état 01.12.2016)
+du 15.11.2013 (état 01.08.2021)
 
 Le Grand Conseil du canton du Valais
 
@@ -265,6 +265,18 @@ ordonne:[^1]
 
 <sup>1</sup> Le Département édicte des directives pour des activités dites particulières, en lien avec les visées des plans d'études, notamment dans les domaines de la culture, de la religion, de la santé, de la prévention et du sport.
 
+<sup>2</sup> Les activités particulières facultatives peuvent être mises partiellement à la charge des parents. \*
+
+###### Art. 26a \* Excursions, manifestations
+
+<sup>1</sup> Les excursions et les manifestations organisées par l'école pendant le temps scolaire sont obligatoires et gratuites. Seuls les frais de repas peuvent être facturés aux parents.
+
+<sup>2</sup> Les parents, pour des motifs légitimes, peuvent demander une dispense.
+
+<sup>3</sup> Pour un déplacement de plus d'un jour, l'accord préalable des parents est exigé.
+
+<sup>4</sup> Dans tous les cas, les élèves dispensés sont tenus de se rendre en classe où des activités scolaires ou parascolaires doivent être prévues à leur intention.
+
 ###### Art. 27 Ecoles communales et intercommunales
 
 <sup>1</sup> La loi sur les communes définit les modalités de collaboration entre les communes.
@@ -413,7 +425,7 @@ ordonne:[^1]
 
 ###### Art. 46 Organisation
 
-<sup>1</sup> Le cycle 1 se subdivise en deux demi-cycles de deux ans. Le titulaire suit en principe sa classe durant un demi-cycle.
+<sup>1</sup> Le cycle 1 se subdivise en deux demi-cycles de deux ans. \*
 
 <sup>2</sup> L'enfant entre dans la scolarité obligatoire de manière progressive. Durant toute la première année, il suit l'école à mi-temps.
 
@@ -449,7 +461,7 @@ ordonne:[^1]
 
 <sup>1</sup> Le cycle 2 se subdivise en deux demi-cycles de deux ans.
 
-<sup>2</sup> Le titulaire suit en principe sa classe durant un demi-cycle.
+<sup>2</sup> … \*
 
 ###### Art. 52 Classes à degrés multiples
 
@@ -561,9 +573,9 @@ ordonne:[^1]
 
 <sup>2</sup> Dans le cas où l'enfant est scolarisé dans une autre commune que celle du domicile de ses parents, ceux-ci peuvent être appelés à participer aux frais supplémentaires découlant de cette situation conformément à l'ordonnance du Conseil d'Etat (art. 28 de la présente loi).
 
-<sup>3</sup> Les parents fournissent les effets et équipements usuels demandés et nécessaires à leur enfant.
+<sup>3</sup> Les parents fournissent les effets et équipements personnels demandés et nécessaires à leur enfant. Ils sont définis dans un règlement du Conseil d’Etat. \*
 
-<sup>4</sup> Ils peuvent être appelés à participer financièrement, selon le principe de proportionnalité, à hauteur d'un montant raisonnable, pour toute activité particulière définie à l'article 26 de la présente loi.
+<sup>4</sup> Les parents peuvent être appelés à participer financièrement, selon le principe de proportionnalité, à hauteur d'un montant raisonnable, pour toute activité particulière facultative définie à l'article 26 de la présente loi. \*
 
 <sup>5</sup> Les autorités communales ou intercommunales définissent les éventuels frais supportés par les parents lorsque leur enfant bénéficie d'un accueil extrascolaire.
 
@@ -620,6 +632,12 @@ RCV BO/Abl. 51/2013, 8/2015
 | 15.11.2013 | 01.08.2015 | Acte législatif | première version | BO/Abl. 51/2013, 8/2015 |
 | 12.05.2016 | 01.12.2016 | Art. 8 al. 1 | modifié | BO/Abl. 24/2016, 42/2016 |
 | 12.05.2016 | 01.12.2016 | Art. 69 al. 1 | modifié | BO/Abl. 24/2016, 42/2016 |
+| 12.05.2016 | 01.08.2021 | Art. 46 al. 1 | modifié | RO/AGS 2021-020, 2021-021 |
+| 12.05.2016 | 01.08.2021 | Art. 51 al. 2 | abrogé | RO/AGS 2021-020, 2021-021 |
+| 10.09.2020 | 01.08.2021 | Art. 26 al. 2 | introduit | RO/AGS 2021-111, 2021-112 |
+| 10.09.2020 | 01.08.2021 | Art. 26a | introduit | RO/AGS 2021-111, 2021-112 |
+| 10.09.2020 | 01.08.2021 | Art. 67 al. 3 | modifié | RO/AGS 2021-111, 2021-112 |
+| 10.09.2020 | 01.08.2021 | Art. 67 al. 4 | modifié | RO/AGS 2021-111, 2021-112 |
 
 # Tableau des modifications par disposition
 
@@ -627,6 +645,12 @@ RCV BO/Abl. 51/2013, 8/2015
 |---|---|---|---|---|
 | Acte législatif | 15.11.2013 | 01.08.2015 | première version | BO/Abl. 51/2013, 8/2015 |
 | Art. 8 al. 1 | 12.05.2016 | 01.12.2016 | modifié | BO/Abl. 24/2016, 42/2016 |
+| Art. 26 al. 2 | 10.09.2020 | 01.08.2021 | introduit | RO/AGS 2021-111, 2021-112 |
+| Art. 26a | 10.09.2020 | 01.08.2021 | introduit | RO/AGS 2021-111, 2021-112 |
+| Art. 46 al. 1 | 12.05.2016 | 01.08.2021 | modifié | RO/AGS 2021-020, 2021-021 |
+| Art. 51 al. 2 | 12.05.2016 | 01.08.2021 | abrogé | RO/AGS 2021-020, 2021-021 |
+| Art. 67 al. 3 | 10.09.2020 | 01.08.2021 | modifié | RO/AGS 2021-111, 2021-112 |
+| Art. 67 al. 4 | 10.09.2020 | 01.08.2021 | modifié | RO/AGS 2021-111, 2021-112 |
 | Art. 69 al. 1 | 12.05.2016 | 01.12.2016 | modifié | BO/Abl. 24/2016, 42/2016 |
 
 [^1]: Dans la présente loi, toute désignation de personne, de statut ou de fonction vise indifféremment l'homme ou la femme.
