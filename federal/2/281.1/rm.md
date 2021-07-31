@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/11/529_488_529"
 title: "Lescha federala dals 11 d'avrigl 1889 dadavart la scussiun ed il concurs (LSC)"
 short: "LSC"
 lang: "rm"
-version: "2020-10-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/11/529_488_529/20201020/rm/xml/fedlex-data-admin-ch-eli-cc-11-529_488_529-20201020-rm-xml-1.xml"
+version: "2021-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/11/529_488_529/20210801/rm/xml/fedlex-data-admin-ch-eli-cc-11-529_488_529-20210801-rm-xml-1.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Lescha federala<br>davart la scussiun ed il concurs
 
 (LSC)**<sup>[^1]</sup>**
 
-dals 11 d’avrigl 1889 (versiun dals 20 d’october 2020)
+dals 11 d’avrigl 1889 (versiun dal 1. d’avust 2021)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -2781,13 +2781,42 @@ Ils artitgels 8–11, 13, 14 alinea 2 cifras 1, 2 e 4 sco er ils artitgels 17–
 
 <sup>3</sup> Sche la massa pretenda che chaussas moviblas ch’èn en possess u en cumpossess d’in terz, u che bains immobigliars ch’èn inscrits en il register funsil sin il num d’in terz, sajan proprietad dal debitur, sto ella purtar plant cunter il terz.
 
+#### 3a. Consegna da valurs da facultad criptograficas
+
+###### Art. 242a[^438]
+
+<sup>1</sup> L’administraziun dal concurs pronunzia ina disposiziun davart la consegna da valurs da facultad criptograficas, da las qualas il concursit ha la cumpetenza da disponer il mument da la decleraziun da concurs e las qualas vegnan pretendidas d’in terz.
+
+<sup>2</sup>
+
+La pretensiun è motivada, sch’il concursit è s’obligà da tegnair a disposiziun las valurs da facultad criptograficas da tut temp per il terz e sche questas valurs:
+
+- a. èn attribuidas individualmain al terz; u
+- b. èn attribuidas ad ina cuminanza ed igl è determinà cleramain, tge part da la facultad cuminaivla che tutga al terz.
+
+<sup>3</sup> Sche l’administraziun dal concurs è da l’avis che la pretensiun saja nunmotivada, fixescha ella in termin da 20 dis per il terz, entaifer il qual el po purtar plant davant la dretgira dal lieu da concurs. Sch’el n’observa betg quest termin, scada il dretg.
+
+<sup>4</sup> Ils custs per la consegna ston vegnir surpigliads da quel che pretenda la consegna. L’administraziun dal concurs po pretender in pajament anticipà correspundent.
+
+#### 3b. Access a datas e consegna da datas
+
+###### Art. 242b[^439]
+
+<sup>1</sup> Mintga terz che cumprova in dretg legal u contractual sin datas, da las qualas la massa da concurs ha la cumpetenza da disponer, po pretender – tut tenor il tip dal dretg – ch’el survegnia access a questas datas u che la massa da concurs consegnia las datas or da sia cumpetenza da disponer.
+
+<sup>2</sup> Sche l’administraziun dal concurs è da l’avis che la pretensiun saja nunmotivada, fixescha ella in termin da 20 dis per il terz, entaifer il qual el po purtar plant davant la dretgira dal lieu da concurs. Fin ch’ina decisiun legalmain valaivla da la dretgira n’è betg avant maun, na dastgan las datas betg vegnir destruidas u utilisadas.
+
+<sup>3</sup> Ils custs per l’access a las datas u per la consegna da las datas ston vegnir surpigliads da quel che pretenda l’access. L’administraziun dal concurs po pretender in pajament anticipà correspundent.
+
+<sup>4</sup> Resalvà resta il dretg da dar infurmaziuns tenor las disposiziuns davart la protecziun da datas da la Confederaziun u dals chantuns.
+
 #### 4. Pretensiun dals debits. Vendita sfurzada
 
 ###### Art. 243
 
 <sup>1</sup> Dabuns incontestads da la massa ch’èn da pajar vegnan incassads da l’administraziun dal concurs, sche necessari sin via da la scussiun.
 
-<sup>2</sup> L’administraziun dal concurs liquidescha senza retard objects che perdan svelt valur, che dovran in mantegniment custus u che chaschunan custs sproporziunads per tegnair en salv. Plinavant po ella ordinar che vaglias ed auters objects che han in pretsch da bursa u da martgà vegnian liquidads immediatamain.[^438]
+<sup>2</sup> L’administraziun dal concurs liquidescha senza retard objects che perdan svelt valur, che dovran in mantegniment custus u che chaschunan custs sproporziunads per tegnair en salv. Plinavant po ella ordinar che vaglias ed auters objects che han in pretsch da bursa u da martgà vegnian liquidads immediatamain.[^440]
 
 <sup>3</sup> Las autras parts da la massa vegnan liquidadas suenter la segunda radunanza dals crediturs.
 
@@ -2807,7 +2836,7 @@ L’administraziun dal concurs decida davart la renconuschientscha da las preten
 
 ### C. Inscripziuns d’uffizi
 
-###### Art. 246[^439]
+###### Art. 246[^441]
 
 Las pretensiuns che resultan dal register funsil vegnan integradas en las pretensiuns dal concurs ensemen cun il tschains current, er sch’ellas n’èn betg vegnidas inoltradas.
 
@@ -2815,7 +2844,7 @@ Las pretensiuns che resultan dal register funsil vegnan integradas en las preten
 
 #### 1. Elavuraziun
 
-###### Art. 247[^440]
+###### Art. 247[^442]
 
 <sup>1</sup> Entaifer 60 dis suenter la scadenza dal termin d’inoltraziun fa l’administraziun dal concurs il plan per la rangaziun dals crediturs (plan da collocaziun, art. 219 e 220).
 
@@ -2837,19 +2866,19 @@ En il plan da collocaziun vegnan er remartgadas las pretensiuns refusadas, indit
 
 <sup>1</sup> Il plan da collocaziun vegn exponì tar l’uffizi da concurs per l’invista.
 
-<sup>2</sup> L’administraziun dal concurs communitgescha publicamain l’exposiziun[^441].
+<sup>2</sup> L’administraziun dal concurs communitgescha publicamain l’exposiziun[^443].
 
 <sup>3</sup> Ils crediturs, dals quals la pretensiun è vegnida refusada dal tuttafatg u per part u ils quals n’han betg survegnì il rang pretendì, survegnan ina communicaziun separada da l’exposiziun dal plan da collocaziun e da la refusa da lur pretensiuns.
 
 #### 4. Plant da collocaziun
 
-###### Art. 250[^442]
+###### Art. 250[^444]
 
 <sup>1</sup> In creditur che vul contestar il plan da collocaziun, perquai che sia pretensiun è vegnida refusada dal tuttafatg u per part u perquai ch’el n’ha betg survegnì il rang pretendì, sto purtar plant cunter la massa tar il derschader dal lieu da concurs entaifer 20 dis suenter l’exposiziun publica dal plan da collocaziun.
 
 <sup>2</sup> Sch’el vul contestar l’admissiun d’in auter creditur u da ses rang, sto el purtar plant cunter quest creditur. Sch’il derschader approvescha il plant, serva l’import, per il qual la part da l’accusà vi da la massa da concurs vegn reducida, a satisfar l’accusader fin a la cuvrida cumplaina da sia pretensiun, inclusiv ils custs da process. In surpli vegn repartì tenor il plan da collocaziun rectifitgà.
 
-<sup>3</sup> ...[^443]
+<sup>3</sup> ...[^445]
 
 #### 5. Inoltraziuns retardadas
 
@@ -2873,9 +2902,9 @@ En il plan da collocaziun vegnan er remartgadas las pretensiuns refusadas, indit
 
 ###### Art. 252
 
-<sup>1</sup> Suenter l’exposiziun dal plan da collocaziun envida l’administraziun dal concurs ils crediturs, dals quals las pretensiuns n’èn betg gia vegnidas refusadas cun vigur legala, ad ina segunda radunanza. L’invitaziun sto vegnir tramessa almain 20 dis avant la radunanza.[^444]
+<sup>1</sup> Suenter l’exposiziun dal plan da collocaziun envida l’administraziun dal concurs ils crediturs, dals quals las pretensiuns n’èn betg gia vegnidas refusadas cun vigur legala, ad ina segunda radunanza. L’invitaziun sto vegnir tramessa almain 20 dis avant la radunanza.[^446]
 
-<sup>2</sup> Sch’i duai vegnir decidì davart in contract d’accumodament en questa radunanza, vegn quai menziunà en l’invitaziun.[^445]
+<sup>2</sup> Sch’i duai vegnir decidì davart in contract d’accumodament en questa radunanza, vegn quai menziunà en l’invitaziun.[^447]
 
 <sup>3</sup> In commember da l’administraziun dal concurs presidiescha la radunanza. L’artitgel 235 alineas 3 e 4 vegn applitgà correspundentamain.
 
@@ -2889,19 +2918,19 @@ En il plan da collocaziun vegnan er remartgadas las pretensiuns refusadas, indit
 
 #### 3. Inabilitad da decider
 
-###### Art. 254[^446]
+###### Art. 254[^448]
 
 Sche la radunanza n’è betg abla da decider, constatescha l’administraziun dal concurs quest fatg ed orientescha ils crediturs preschents davart il stadi da la massa. L’administraziun actuala dal concurs e la cumissiun dals crediturs restan en uffizi fin a la fin da la procedura.
 
 ### B. Ulteriuras radunanzas dals crediturs
 
-###### Art. 255[^447]
+###### Art. 255[^449]
 
 Ulteriuras radunanzas dals crediturs vegnan convocadas, sch’in quart dals crediturs u la cumissiun dals crediturs pretenda quai u sche l’administraziun dal concurs è da l’avis che quai saja necessari.
 
 ### C. Conclus circular
 
-###### Art. 255a[^448]
+###### Art. 255a[^450]
 
 <sup>1</sup> En cas urgents u sch’ina radunanza dals crediturs n’è betg stada abla da decider, po l’administraziun dal concurs suttametter als crediturs propostas sin via circulara. Ina proposta è acceptada, sche la maioritad dals crediturs l’approvescha explicitamain u taciturnamain entaifer il termin fixà.
 
@@ -2915,9 +2944,9 @@ Ulteriuras radunanzas dals crediturs vegnan convocadas, sch’in quart dals cred
 
 <sup>2</sup> Bains da facultad impegnads dastgan vegnir liquidads mo tras in ingiant public, nun ch’ils crediturs da pegn decidian autramain.
 
-<sup>3</sup> Bains da facultad d’ina valur considerabla e bains immobigliars dastgan mo vegnir vendids sin basa privata, sch’ils crediturs han survegnì precedentamain la pussaivladad da far offertas pli autas.[^449]
+<sup>3</sup> Bains da facultad d’ina valur considerabla e bains immobigliars dastgan mo vegnir vendids sin basa privata, sch’ils crediturs han survegnì precedentamain la pussaivladad da far offertas pli autas.[^451]
 
-<sup>4</sup> Pretensiuns contestablas tenor ils artitgels 286–288 na dastgan betg vegnir ingiantadas ed er betg alienadas en autra moda.[^450]
+<sup>4</sup> Pretensiuns contestablas tenor ils artitgels 286–288 na dastgan betg vegnir ingiantadas ed er betg alienadas en autra moda.[^452]
 
 ### E. Ingiant
 
@@ -2933,15 +2962,15 @@ Ulteriuras radunanzas dals crediturs vegnan convocadas, sch’in quart dals cred
 
 #### 2. Agiudicaziun
 
-###### Art. 258[^451]
+###### Art. 258[^453]
 
 <sup>1</sup> L’object da liquidaziun vegn agiuditgà suenter trais appels al meglier offerent.
 
-<sup>2</sup> Per la liquidaziun d’in bain immobigliar vala l’artitgel 142 alineas 1 e 3. Ultra da quai pon ils crediturs concluder ch’i vegnia fixada in’offerta minimala per l’emprim ingiant.[^452]
+<sup>2</sup> Per la liquidaziun d’in bain immobigliar vala l’artitgel 142 alineas 1 e 3. Ultra da quai pon ils crediturs concluder ch’i vegnia fixada in’offerta minimala per l’emprim ingiant.[^454]
 
 #### 3. Cundiziuns d’ingiant
 
-###### Art. 259[^453]
+###### Art. 259[^455]
 
 Per las cundiziuns d’ingiant valan ils artitgels 128, 129, 132*a*, 134–137 e 143 tenor il senn. Las funcziuns da l’uffizi da scussiun vegnan surpigliadas da l’administraziun dal concurs.
 
@@ -2953,7 +2982,7 @@ Per las cundiziuns d’ingiant valan ils artitgels 128, 129, 132*a*, 134–137 e
 
 <sup>2</sup> Suenter la deducziun dals custs serva il retgav a cuvrir las pretensiuns da quels crediturs, als quals ils dretgs èn vegnids cedids, en la successiun da lur rang. Il surpli è d’attribuir a la massa.
 
-<sup>3</sup> Sche la totalitad dals crediturs desista da far valair pretensiuns da la massa e sch’er nagins crediturs pretendan la cessiun, pon talas pretensiuns vegnir liquidadas tenor l’artitgel 256.[^454]
+<sup>3</sup> Sche la totalitad dals crediturs desista da far valair pretensiuns da la massa e sch’er nagins crediturs pretendan la cessiun, pon talas pretensiuns vegnir liquidadas tenor l’artitgel 256.[^456]
 
 ## VI. Repartiziun
 
@@ -2965,7 +2994,7 @@ Suenter ch’il retgav da l’entira massa da concurs è entrà e suenter ch’i
 
 ### B. Custs da procedura
 
-###### Art. 262[^455]
+###### Art. 262[^457]
 
 <sup>1</sup> Tut ils custs per la decleraziun e per la realisaziun dal concurs sco er per l’inventarisaziun dals bains vegnan cuvrids sco emprim.
 
@@ -2997,25 +3026,25 @@ Suenter ch’il retgav da l’entira massa da concurs è entrà e suenter ch’i
 
 <sup>1</sup> Tar la repartiziun survegn mintga creditur in attest da perdita per l’import betg pajà per sia pretensiun. Quest attest inditgescha, sch’il concursit ha renconuschì u contestà la pretensiun. En l’emprim cas vala l’attest da perdita sco renconuschientscha dal debit en il senn da l’artitgel 82.
 
-<sup>2</sup> L’attest da perdita autorisescha da dumandar la sequestraziun ed ha ils effects giuridics designads en ils artitgels 149 alinea 4 e 149*a*. Sin basa da l’attest da perdita po ina nova scussiun dentant vegnir introducida mo, sch’il debitur ha acquistà nova facultad. Sco nova facultad valan er valurs, dals quals il debitur dispona economicamain.[^456]
+<sup>2</sup> L’attest da perdita autorisescha da dumandar la sequestraziun ed ha ils effects giuridics designads en ils artitgels 149 alinea 4 e 149*a*. Sin basa da l’attest da perdita po ina nova scussiun dentant vegnir introducida mo, sch’il debitur ha acquistà nova facultad. Sco nova facultad valan er valurs, dals quals il debitur dispona economicamain.[^458]
 
-<sup>3</sup> ...[^457]
+<sup>3</sup> ...[^459]
 
 #### 2. Constataziun da la nova facultad
 
-###### Art. 265a[^458]
+###### Art. 265a[^460]
 
-<sup>1</sup> Sch’il debitur fa opposiziun cun la motivaziun ch’el n’haja betg acquistà nova facultad, suttametta l’uffizi da scussiun l’opposiziun al derschader dal lieu da scussiun. Quel decida suenter avair tadlà las partidas; cunter la decisiun n’èn admissibels nagins meds legals.[^459]
+<sup>1</sup> Sch’il debitur fa opposiziun cun la motivaziun ch’el n’haja betg acquistà nova facultad, suttametta l’uffizi da scussiun l’opposiziun al derschader dal lieu da scussiun. Quel decida suenter avair tadlà las partidas; cunter la decisiun n’èn admissibels nagins meds legals.[^461]
 
 <sup>2</sup> Il derschader admetta l’opposiziun, sch’il debitur preschenta sias relaziuns d’entrada e da facultad e renda vardaivel ch’el n’haja betg acquistà nova facultad.
 
 <sup>3</sup> Sch’il derschader n’admetta betg l’opposiziun, determinescha el la dimensiun da la nova facultad (art. 265 al. 2). Valurs da facultad da terzs, da las qualas il debitur dispona economicamain, pon vegnir decleradas dal derschader sco impegnablas, sch’il dretg dal terz è vegnì constituì dal debitur cun l’intenziun renconuschibla per il terz d’impedir l’acquist da nova facultad.
 
-<sup>4</sup> Entaifer 20 dis suenter la communicaziun da la decisiun davart l’opposiziun pon il debitur ed il creditur purtar plant sin contestaziun u sin constataziun da la nova facultad tar il derschader dal lieu da scussiun.[^460]
+<sup>4</sup> Entaifer 20 dis suenter la communicaziun da la decisiun davart l’opposiziun pon il debitur ed il creditur purtar plant sin contestaziun u sin constataziun da la nova facultad tar il derschader dal lieu da scussiun.[^462]
 
 #### 3. Exclusiun da la decleraziun da concurs sin dumonda dal debitur
 
-###### Art. 265b[^461]
+###### Art. 265b[^463]
 
 Sch’il debitur s’oppona ad ina scussiun cun contestar d’avair acquistà nova facultad, na po el betg dumandar sez la decleraziun da concurs (art. 191) durant questa scussiun.
 
@@ -3025,7 +3054,7 @@ Sch’il debitur s’oppona ad ina scussiun cun contestar d’avair acquistà no
 
 <sup>1</sup> Repartiziuns provisoricas pon vegnir fatgas a partir dal mument ch’il termin per contestar il plan da collocaziun è scadì.
 
-<sup>2</sup> L’artitgel 263 vala tenor il senn.[^462]
+<sup>2</sup> L’artitgel 263 vala tenor il senn.[^464]
 
 ### G. Pretensiuns betg inoltradas
 
@@ -3053,7 +3082,7 @@ Las pretensiuns da quels crediturs che n’èn betg sa participads al concurs, �
 
 <sup>1</sup> Sch’i vegnan scuvrids – suenter la terminaziun da la procedura da concurs – bains da facultad che appartegnevan a la massa, ma che n’èn betg vegnids attribuids a tala, prenda l’uffizi da concurs en possess quels, fa senza ulteriuras formalitads la liquidaziun e reparta il retgav sin ils crediturs perdents tenor lur rangaziun.
 
-<sup>2</sup> Da medema maniera proceda l’uffizi da concurs cun imports depositads che daventan disponibels u che n’èn betg vegnids retratgs entaifer 10 onns.[^463]
+<sup>2</sup> Da medema maniera proceda l’uffizi da concurs cun imports depositads che daventan disponibels u che n’èn betg vegnids retratgs entaifer 10 onns.[^465]
 
 <sup>3</sup> Sch’i sa tracta d’ina pretensiun dubitaivla, infurmescha l’uffizi da concurs ils crediturs da concurs tras ina communicaziun publica u tras ina brev; las disposiziuns da l’artitgel 260 vegnan applitgadas correspundentamain.
 
@@ -3061,7 +3090,7 @@ Las pretensiuns da quels crediturs che n’èn betg sa participads al concurs, �
 
 ###### Art. 270
 
-<sup>1</sup> La procedura da concurs duai vegnir terminada entaifer 1 onn suenter la decleraziun da concurs.[^464]
+<sup>1</sup> La procedura da concurs duai vegnir terminada entaifer 1 onn suenter la decleraziun da concurs.[^466]
 
 <sup>2</sup> En cas da basegn po quest termin vegnir prolungà da l’autoritad da surveglianza.
 
@@ -3073,26 +3102,26 @@ Las pretensiuns da quels crediturs che n’èn betg sa participads al concurs, �
 
 <sup>1</sup>
 
-Per ina pretensiun che sto vegnir pajada, ma che n’è betg garantida tras pegn, po il creditur dumandar la sequestraziun da bains da facultad dal debitur che sa chattan en Svizra:[^465]
+Per ina pretensiun che sto vegnir pajada, ma che n’è betg garantida tras pegn, po il creditur dumandar la sequestraziun da bains da facultad dal debitur che sa chattan en Svizra:[^467]
 
 - 1. sch’il debitur n’ha betg in domicil fix;
 - 2. sch’il debitur lascha svanir bains da facultad, fugia u prenda mesiras per fugir cun l’intenziun da mitschar da sias obligaziuns;
 - 3. sch’il debitur è en viadi u appartegna a las persunas che visitan fieras e martgads, per pretensiuns che ston tenor lur natira vegnir pajadas immediatamain;
-- 4.[^466] sch’il debitur n’abita betg en Svizra, sch’i n’èn avant nagins auters motivs da sequestraziun, ma sche la pretensiun ha in connex suffizient cun la Svizra u sa basa sin ina renconuschientscha dal debit en il senn da l’artitgel 82 alinea 1;
-- 5.[^467] sch’il creditur posseda in attest da perdita provisoric u definitiv cunter il debitur;
-- 6.[^468] sch’il creditur posseda in titel definitiv per introducir la procedura da dretg cunter il debitur.
+- 4.[^468] sch’il debitur n’abita betg en Svizra, sch’i n’èn avant nagins auters motivs da sequestraziun, ma sche la pretensiun ha in connex suffizient cun la Svizra u sa basa sin ina renconuschientscha dal debit en il senn da l’artitgel 82 alinea 1;
+- 5.[^469] sch’il creditur posseda in attest da perdita provisoric u definitiv cunter il debitur;
+- 6.[^470] sch’il creditur posseda in titel definitiv per introducir la procedura da dretg cunter il debitur.
 
 <sup>2</sup> En ils cas tenor las cifras 1 e 2 po la sequestraziun vegnir pretendida er per ina pretensiun betg scadida; envers il debitur chaschuna la sequestraziun che la pretensiun sto vegnir pajada.
 
-<sup>3</sup> En ils cas tenor l’alinea 1 cifra 6 che concernan decisiuns estras che ston vegnir exequidas tenor la Convenziun dals 30 d’october 2007[^469] davart la cumpetenza giudiziala, la renconuschientscha e l’execuziun da decisiuns en chaussas civilas e commerzialas, decida la dretgira er davart lur executabilitad.[^470]
+<sup>3</sup> En ils cas tenor l’alinea 1 cifra 6 che concernan decisiuns estras che ston vegnir exequidas tenor la Convenziun dals 30 d’october 2007[^471] davart la cumpetenza giudiziala, la renconuschientscha e l’execuziun da decisiuns en chaussas civilas e commerzialas, decida la dretgira er davart lur executabilitad.[^472]
 
 ## B. Admissiun da la sequestraziun
 
-###### Art. 272[^471]
+###### Art. 272[^473]
 
 <sup>1</sup>
 
-La sequestraziun vegn admessa da la dretgira al lieu da scussiun u al lieu, nua ch’ils bains da facultad sa chattan, sch’il creditur renda vardaivel che:[^472]
+La sequestraziun vegn admessa da la dretgira al lieu da scussiun u al lieu, nua ch’ils bains da facultad sa chattan, sch’il creditur renda vardaivel che:[^474]
 
 - 1. sia pretensiun existia;
 - 2. i saja avant maun in motiv da sequestraziun;
@@ -3102,7 +3131,7 @@ La sequestraziun vegn admessa da la dretgira al lieu da scussiun u al lieu, nua 
 
 ## C. Responsabladad per in donn da sequestraziun
 
-###### Art. 273[^473]
+###### Art. 273[^475]
 
 <sup>1</sup> Il creditur è responsabel tant envers il debitur sco er envers terzs per il donn che resulta d’ina sequestraziun nungiustifitgada. Il derschader al po obligar da prestar ina garanzia.
 
@@ -3112,7 +3141,7 @@ La sequestraziun vegn admessa da la dretgira al lieu da scussiun u al lieu, nua 
 
 ###### Art. 274
 
-<sup>1</sup> La dretgira incarichescha il funcziunari da scussiun u in auter funcziunari u emploià cun l’execuziun da la sequestraziun ed al trametta il cumond da sequestraziun.[^474]
+<sup>1</sup> La dretgira incarichescha il funcziunari da scussiun u in auter funcziunari u emploià cun l’execuziun da la sequestraziun ed al trametta il cumond da sequestraziun.[^476]
 
 <sup>2</sup>
 
@@ -3126,7 +3155,7 @@ Il cumond da sequestraziun cuntegna:
 
 ## E. Execuziun da la sequestraziun
 
-###### Art. 275[^475]
+###### Art. 275[^477]
 
 Ils artitgels 91–109 davart l’impegnaziun valan tenor il senn per l’execuziun da la sequestraziun.
 
@@ -3136,35 +3165,35 @@ Ils artitgels 91–109 davart l’impegnaziun valan tenor il senn per l’execuz
 
 <sup>1</sup> Il funcziunari u l’emploià ch’è incaricà cun l’execuziun redigia il document da sequestraziun, attestond la realisaziun da la sequestraziun sin il cumond da sequestraziun ed inditgond ils objects sequestrads e lur stimaziun, e trametta il document immediatamain a l’uffizi da scussiun.
 
-<sup>2</sup> L’uffizi da scussiun trametta immediatamain ina copia dal document da sequestraziun al creditur ed al debitur ed infurmescha terzs, sche lur dretgs èn pertutgads da la sequestraziun.[^476]
+<sup>2</sup> L’uffizi da scussiun trametta immediatamain ina copia dal document da sequestraziun al creditur ed al debitur ed infurmescha terzs, sche lur dretgs èn pertutgads da la sequestraziun.[^478]
 
 ## G. Garanzia prestada dal debitur
 
 ###### Art. 277
 
-Ils objects sequestrads vegnan laschads a la disposiziun dal debitur, sch’el presta ina garanzia ch’ils objects sequestrads u, empè da quels, auters bains da facultad da la medema valur sajan avant maun en cas d’ina impegnaziun u d’ina decleraziun da concurs. La garanzia sto vegnir prestada tras in deposit, tras ina garanzia solidarica u tras in’autra garanzia equivalenta.[^477]
+Ils objects sequestrads vegnan laschads a la disposiziun dal debitur, sch’el presta ina garanzia ch’ils objects sequestrads u, empè da quels, auters bains da facultad da la medema valur sajan avant maun en cas d’ina impegnaziun u d’ina decleraziun da concurs. La garanzia sto vegnir prestada tras in deposit, tras ina garanzia solidarica u tras in’autra garanzia equivalenta.[^479]
 
 ## H. Opposiziun al cumond da sequestraziun
 
-###### Art. 278[^478]
+###### Art. 278[^480]
 
 <sup>1</sup> Tgi ch’è pertutgà en ses dretgs tras ina sequestraziun, po far protesta tar la dretgira entaifer 10 dis suenter ch’el ha survegnì enconuschientscha da l’ordinaziun da la sequestraziun.
 
 <sup>2</sup> La dretgira dat als participads la pussaivladad da prender posiziun e decida alura senza retard.
 
-<sup>3</sup> La decisiun da protesta po vegnir contestada cun recurs tenor il CPC[^479]. Davant l’instanza da recurs pon las partidas far valair novs fatgs.
+<sup>3</sup> La decisiun da protesta po vegnir contestada cun recurs tenor il CPC[^481]. Davant l’instanza da recurs pon las partidas far valair novs fatgs.
 
 <sup>4</sup> Protestas e recurs n’impedeschan betg l’effect da la sequestraziun.
 
 ## I. Prosecuziun da la sequestraziun
 
-###### Art. 279[^480]
+###### Art. 279[^482]
 
 <sup>1</sup> Sch’il creditur n’ha betg gia introducì ina scussiun u inoltrà in plant avant l’admissiun da la sequestraziun, sto el far quai entaifer 10 dis suenter la consegna dal document da sequestraziun.
 
-<sup>2</sup> Sch’il debitur fa opposiziun, sto il creditur pretender l’avertura da dretg u inoltrar in plant sin renconuschientscha da sia pretensiun, e quai entaifer 10 dis, suenter ch’el ha survegnì la copia da l’avis da pajament dal debitur. Sch’il creditur vegn refusà en la procedura d’avertura da dretg, sto el inoltrar il plant entaifer 10 dis suenter la communicaziun da la decisiun[^481].[^482]
+<sup>2</sup> Sch’il debitur fa opposiziun, sto il creditur pretender l’avertura da dretg u inoltrar in plant sin renconuschientscha da sia pretensiun, e quai entaifer 10 dis, suenter ch’el ha survegnì la copia da l’avis da pajament dal debitur. Sch’il creditur vegn refusà en la procedura d’avertura da dretg, sto el inoltrar il plant entaifer 10 dis suenter la communicaziun da la decisiun[^483].[^484]
 
-<sup>3</sup> Sch’il debitur n’ha betg fatg opposiziun, sto il creditur far la dumonda da cuntinuaziun, e quai entaifer 20 dis, suenter ch’el ha survegnì la copia da l’avis da pajament dal debitur. Sche l’opposiziun vegn annullada posteriuramain, cumenza il termin a currer cur che l’opposiziun vegn annullada cun vigur legala. Tut tenor la persuna dal debitur vegn la scussiun cuntinuada sin via da l’impegnaziun u dal concurs.[^483]
+<sup>3</sup> Sch’il debitur n’ha betg fatg opposiziun, sto il creditur far la dumonda da cuntinuaziun, e quai entaifer 20 dis, suenter ch’el ha survegnì la copia da l’avis da pajament dal debitur. Sche l’opposiziun vegn annullada posteriuramain, cumenza il termin a currer cur che l’opposiziun vegn annullada cun vigur legala. Tut tenor la persuna dal debitur vegn la scussiun cuntinuada sin via da l’impegnaziun u dal concurs.[^485]
 
 <sup>4</sup> Sch’il creditur ha purtà plant davant dretgira per sia pretensiun senza scussiun precedenta, sto el introducir la scussiun entaifer 10 dis suenter la communicaziun da la decisiun.
 
@@ -3173,11 +3202,11 @@ Ils objects sequestrads vegnan laschads a la disposiziun dal debitur, sch’el p
 Ils termins da quest artitgel na curran betg:
 
 - 1. durant la procedura da protesta e durant la procedura da recurs cunter la decisiun da protesta;
-- 2. durant la procedura da decleranza d’executabilitad tenor la Convenziun dals 30 d’october 2007[^484] davart la cumpetenza giudiziala, la renconuschientscha e l’execuziun da decisiuns en chaussas civilas e commerzialas e durant la procedura da recurs cunter la decisiun davart la decleranza d’executabilitad.[^485]
+- 2. durant la procedura da decleranza d’executabilitad tenor la Convenziun dals 30 d’october 2007[^486] davart la cumpetenza giudiziala, la renconuschientscha e l’execuziun da decisiuns en chaussas civilas e commerzialas e durant la procedura da recurs cunter la decisiun davart la decleranza d’executabilitad.[^487]
 
 ## K. Scrudada
 
-###### Art. 280[^486]
+###### Art. 280[^488]
 
 La sequestraziun scroda:
 
@@ -3197,13 +3226,13 @@ La sequestraziun scroda:
 
 # Novavel titel: Disposiziuns spezialas per la locaziun e per la fittanza
 
-###### Art. 282[^487]
+###### Art. 282[^489]
 
 ## Glista da las retenziuns
 
 ###### Art. 283
 
-<sup>1</sup> Er sche la scussiun n’è betg vegnida introducida, pon locaturs ed affittaders da locals da fatschenta dumandar l’agid da l’uffizi da scussiun per defender provisoricamain lur dretg da retenziun (art. 268 ss. e 299*c* DO[^488]).[^489]
+<sup>1</sup> Er sche la scussiun n’è betg vegnida introducida, pon locaturs ed affittaders da locals da fatschenta dumandar l’agid da l’uffizi da scussiun per defender provisoricamain lur dretg da retenziun (art. 268 ss. e 299*c* DO[^490]).[^491]
 
 <sup>2</sup> Sch’in privel resulta dal retard, po vegnir dumandà l’agid da la polizia u da l’autoritad communala.
 
@@ -3213,15 +3242,15 @@ La sequestraziun scroda:
 
 ###### Art. 284
 
-Objects ch’èn vegnids manads davent dascusamain u cun forza pon vegnir purtads enavos cun agid da la polizia en ils locals affittads entaifer 10 dis suenter ch’els èn vegnids manads davent. Ils dretgs da terzs da buna fai restan resalvads. Davart cas dispitaivels decida il derschader.[^490]
+Objects ch’èn vegnids manads davent dascusamain u cun forza pon vegnir purtads enavos cun agid da la polizia en ils locals affittads entaifer 10 dis suenter ch’els èn vegnids manads davent. Ils dretgs da terzs da buna fai restan resalvads. Davart cas dispitaivels decida il derschader.[^492]
 
-# Novavel titel<sup>bis</sup>:[^491] Disposiziuns spezialas en cas da relaziuns da trust
+# Novavel titel<sup>bis</sup>:[^493] Disposiziuns spezialas en cas da relaziuns da trust
 
 ## A. Scussiun per debits d’ina facultad d’in trust
 
 ###### Art. 284a
 
-<sup>1</sup> Sche la facultad d’in trust stat buna per il debit en il senn dal chapitel 9*a* da la Lescha federala dals 18 da december 1987[^492] davart il dretg internaziunal privat (LDIP), sto la scussiun vegnir drizzada cunter in trustee sco represchentant dal trust.
+<sup>1</sup> Sche la facultad d’in trust stat buna per il debit en il senn dal chapitel 9*a* da la Lescha federala dals 18 da december 1987[^494] davart il dretg internaziunal privat (LDIP), sto la scussiun vegnir drizzada cunter in trustee sco represchentant dal trust.
 
 <sup>2</sup> Il lieu da scussiun è la sedia dal trust tenor l’artitgel 21 alinea 3 LDIP. Sch’il lieu designà da l’administraziun na sa chatta betg en Svizra, sto il trust vegnir stumà a quel lieu, nua ch’el vegn effectivamain administrà.
 
@@ -3233,22 +3262,22 @@ Objects ch’èn vegnids manads davent dascusamain u cun forza pon vegnir purtad
 
 En cas d’in concurs d’in trustee vegn la facultad dal trust separada da la massa da concurs, suenter che las pretensiuns dal trustee envers la facultad dal trust èn vegnidas deducidas.
 
-# Dieschavel titel: Contestaziun[^493]
+# Dieschavel titel: Contestaziun[^495]
 
-## A. Princips[^494]
+## A. Princips[^496]
 
 ###### Art. 285
 
-<sup>1</sup> Cun la contestaziun duain vegnir suttamessas a l’execuziun sfurzada valurs da facultad, da las qualas ella è vegnida privada tras in act giuridic tenor ils artitgels 286–288.[^495]
+<sup>1</sup> Cun la contestaziun duain vegnir suttamessas a l’execuziun sfurzada valurs da facultad, da las qualas ella è vegnida privada tras in act giuridic tenor ils artitgels 286–288.[^497]
 
 <sup>2</sup>
 
-Il dretg da far la contestaziun ha:[^496]
+Il dretg da far la contestaziun ha:[^498]
 
-- 1.[^497] mintga creditur che ha survegnì in attest da perdita provisoric u definitiv suenter l’impegnaziun;
+- 1.[^499] mintga creditur che ha survegnì in attest da perdita provisoric u definitiv suenter l’impegnaziun;
 - 2. l’administraziun da concurs u, a norma dals artitgels 260 e 269 alinea 3, mintga singul creditur da concurs.
 
-<sup>3</sup> Ils acts giuridics che han gì lieu durant in moratori d’accumodament na pon betg vegnir contestads, premess ch’els sajan vegnids approvads d’ina dretgira d’accumodament u d’ina cumissiun dals crediturs (art. 295*a*).[^498]
+<sup>3</sup> Ils acts giuridics che han gì lieu durant in moratori d’accumodament na pon betg vegnir contestads, premess ch’els sajan vegnids approvads d’ina dretgira d’accumodament u d’ina cumissiun dals crediturs (art. 295*a*).[^500]
 
 ## B. Differents cas
 
@@ -3256,16 +3285,16 @@ Il dretg da far la contestaziun ha:[^496]
 
 ###### Art. 286
 
-<sup>1</sup> Tut las donaziuns e tut las disposiziuns gratuitas – cun excepziun da regals occasiunals usitads – ch’il debitur ha fatg durant l’ultim onn avant l’impegnaziun u avant la decleraziun da concurs èn contestablas.[^499]
+<sup>1</sup> Tut las donaziuns e tut las disposiziuns gratuitas – cun excepziun da regals occasiunals usitads – ch’il debitur ha fatg durant l’ultim onn avant l’impegnaziun u avant la decleraziun da concurs èn contestablas.[^501]
 
 <sup>2</sup>
 
 Il medem status giuridic sco donaziuns han:
 
 - 1. acts giuridics, tar ils quals il debitur ha acceptà ina cuntraprestaziun che stat en ina disproporziun cun sia atgna prestaziun;
-- 2.[^500] acts giuridics, tras ils quals il debitur ha acquistà per sai u per in terz ina renta vitalizia, in vitalizi, ina giudida u in dretg d’abitar.
+- 2.[^502] acts giuridics, tras ils quals il debitur ha acquistà per sai u per in terz ina renta vitalizia, in vitalizi, ina giudida u in dretg d’abitar.
 
-<sup>3</sup> Sch’in act a favur d’ina persuna da confidenza dal debitur vegn contestà, porta quella la chargia da cumprova che la prestaziun e la cuntraprestaziun na stettian betg en ina disproporziun ina cun l’autra. Sco persunas da confidenza valan er societads d’in concern.[^501]
+<sup>3</sup> Sch’in act a favur d’ina persuna da confidenza dal debitur vegn contestà, porta quella la chargia da cumprova che la prestaziun e la cuntraprestaziun na stettian betg en ina disproporziun ina cun l’autra. Sco persunas da confidenza valan er societads d’in concern.[^503]
 
 ### 2. Contestaziun da l’insolvenza
 
@@ -3273,32 +3302,32 @@ Il medem status giuridic sco donaziuns han:
 
 <sup>1</sup>
 
-Ils suandants acts giuridics èn contestabels, sch’il debitur als ha fatg entaifer l’ultim onn avant l’impegnaziun u avant la decleraziun da concurs e sch’el è gia stà insolvent il mument che quests acts giuridics èn vegnids fatgs:[^502]
+Ils suandants acts giuridics èn contestabels, sch’il debitur als ha fatg entaifer l’ultim onn avant l’impegnaziun u avant la decleraziun da concurs e sch’el è gia stà insolvent il mument che quests acts giuridics èn vegnids fatgs:[^504]
 
-- 1.[^503] la constituziun da garanzias per obligaziuns ch’existivan gia e las qualas il debitur n’era betg obligà gia pli baud da las garantir;
+- 1.[^505] la constituziun da garanzias per obligaziuns ch’existivan gia e las qualas il debitur n’era betg obligà gia pli baud da las garantir;
 - 2. l’amortisaziun d’in debit en daners en autra moda che cun daners bluts u cun auters meds da pajament usitads;
 - 3. il pajament d’in debit betg scadì.
 
-<sup>2</sup> La contestaziun è però exclusa, sch’il benefiziari cumprova ch’el n’haja betg enconuschì e ch’el n’haja er betg stuì enconuscher l’insolvenza dal debitur.[^504]
+<sup>2</sup> La contestaziun è però exclusa, sch’il benefiziari cumprova ch’el n’haja betg enconuschì e ch’el n’haja er betg stuì enconuscher l’insolvenza dal debitur.[^506]
 
 <sup>3</sup>
 
 La contestaziun è exclusa en spezial, sche vaglias, vaglias contabilisadas ed auters instruments finanzials negoziads sin in martgà represchentativ èn vegnids constituids sco garanzias ed il debitur è gia pli baud:
 
 - 1. s’obligà d’augmentar la garanzia, sche la valur da la garanzia u sche l’import da l’obligaziun garantida sa mida; u
-- 2. sa laschà conceder il dretg da remplazzar ina garanzia tras ina garanzia da la medema valur.[^505]
+- 2. sa laschà conceder il dretg da remplazzar ina garanzia tras ina garanzia da la medema valur.[^507]
 
 ### 3. Contestaziun da l’intenziun
 
-###### Art. 288[^506]
+###### Art. 288[^508]
 
 <sup>1</sup> Contestabels èn la finala tut ils acts giuridics ch’il debitur ha fatg entaifer ils ultims 5 onns avant l’impegnaziun u avant la decleraziun da concurs cun l’intenziun percurschibla per l’autra part da dischavantagiar ses crediturs u da benefiziar singuls crediturs a disfavur dals auters.
 
-<sup>2</sup> Sch’in act a favur d’ina persuna da confidenza dal debitur vegn contestà, porta quella la chargia da cumprova ch’ella n’haja betg pudì percorscher l’intenziun da chaschunar in dischavantatg. Sco persunas da confidenza valan er societads d’in concern.[^507]
+<sup>2</sup> Sch’in act a favur d’ina persuna da confidenza dal debitur vegn contestà, porta quella la chargia da cumprova ch’ella n’haja betg pudì percorscher l’intenziun da chaschunar in dischavantatg. Sco persunas da confidenza valan er societads d’in concern.[^509]
 
 ### 4. Calculaziun dals termins
 
-###### Art. 288a[^508]
+###### Art. 288a[^510]
 
 Per ils termins dals artitgels 286–288 na vegnan betg quintads:
 
@@ -3310,13 +3339,13 @@ Per ils termins dals artitgels 286–288 na vegnan betg quintads:
 
 ### 1. Dretgira cumpetenta
 
-###### Art. 289[^509]
+###### Art. 289[^511]
 
 Il plant da contestaziun sto vegnir inoltrà al derschader al domicil da l’accusà. Sche l’accusà n’ha nagin domicil en Svizra, po il plant vegnir inoltrà al derschader al lieu da l’impegnaziun u dal concurs.
 
 ### 2. Legitimaziun passiva
 
-###### Art. 290[^510]
+###### Art. 290[^512]
 
 Il plant da contestaziun sa drizza cunter las persunas che han fatg ils acts giuridics contestabels cun il debitur u ch’èn vegnids benefiziads dad el en moda contestabla, sco er cunter lur ertavels u cunter auters successurs universals e cunter terzs da mala fai. Ils dretgs da terzs da buna fai na vegnan betg pertutgads dal plant da contestaziun.
 
@@ -3332,7 +3361,7 @@ Il plant da contestaziun sa drizza cunter las persunas che han fatg ils acts giu
 
 ## E. Surannaziun
 
-###### Art. 292[^511]
+###### Art. 292[^513]
 
 <sup>1</sup>
 
@@ -3342,15 +3371,15 @@ Il dretg da contestar surannescha:
 - 2. sche 3 onns èn passads dapi la decleraziun da concurs (art. 285 al. 2 cifra 2);
 - 3. sche 3 onns èn passads dapi la conferma dal contract d’accumodament cun cessiun da facultad.
 
-<sup>2</sup> En cas da la renconuschientscha d’in decret da concurs da l’exteriur na vegn betg quintà il temp tranter la dumonda da renconuschientscha e la publicaziun tenor l’artitgel 169 LDIP[^512].
+<sup>2</sup> En cas da la renconuschientscha d’in decret da concurs da l’exteriur na vegn betg quintà il temp tranter la dumonda da renconuschientscha e la publicaziun tenor l’artitgel 169 LDIP[^514].
 
-# Indeschavel titel:[^513] Procedura d’accumodament
+# Indeschavel titel:[^515] Procedura d’accumodament
 
 ## I. Moratori d’accumodament
 
 ### A. Introducziun
 
-###### Art. 293[^514]
+###### Art. 293[^516]
 
 La procedura d’accumodament vegn introducida tras:
 
@@ -3362,17 +3391,17 @@ La procedura d’accumodament vegn introducida tras:
 
 #### 1. Concessiun
 
-###### Art. 293a[^515]
+###### Art. 293a[^517]
 
 <sup>1</sup> La dretgira d’accumodament conceda immediatamain in moratori provisoric e prenda d’uffizi ulteriuras mesiras ch’èn necessarias per mantegnair la facultad dal debitur. Sin dumonda po il moratori provisoric vegnir prolungà da la dretgira d’accumodament.
 
-<sup>2</sup> La durada dal moratori provisoric na dastga betg surpassar 4 mais. Sin dumonda dal cumissari u – sch’in tal n’è betg vegnì nominà – sin dumonda dal debitur po il moratori provisoric vegnir prolungà en cas motivads per maximalmain 4 mais.[^516]
+<sup>2</sup> La durada dal moratori provisoric na dastga betg surpassar 4 mais. Sin dumonda dal cumissari u – sch’in tal n’è betg vegnì nominà – sin dumonda dal debitur po il moratori provisoric vegnir prolungà en cas motivads per maximalmain 4 mais.[^518]
 
 <sup>3</sup> Sch’i n’exista apparentamain nagina perspectiva sin sanaziun u sin conferma d’in concordat, declera la dretgira d’accumodament d’uffizi il concurs.
 
 #### 2. Cumissari provisoric
 
-###### Art. 293b[^517]
+###### Art. 293b[^519]
 
 <sup>1</sup> Per examinar pli detagliadamain la perspectiva sin sanaziun u sin conferma d’in contract d’accumodament installescha la dretgira d’accumodament in u plirs cumissaris provisorics. L’artitgel 295 vala tenor il senn.
 
@@ -3380,7 +3409,7 @@ La procedura d’accumodament vegn introducida tras:
 
 #### 3. Effects dal moratori provisoric
 
-###### Art. 293c[^518]
+###### Art. 293c[^520]
 
 <sup>1</sup> Il moratori provisoric ha ils medems effects sco in moratori definitiv.
 
@@ -3395,7 +3424,7 @@ En cas motivads poi vegnir renunzià a la communicaziun publica fin ch’il mora
 
 #### 4. Meds legals
 
-###### Art. 293d[^519]
+###### Art. 293d[^521]
 
 La concessiun dal moratori provisoric e l’installaziun dal cumissari provisoric n’èn betg contestablas.
 
@@ -3403,7 +3432,7 @@ La concessiun dal moratori provisoric e l’installaziun dal cumissari provisori
 
 #### 1. Tractativa e decisiun
 
-###### Art. 294[^520]
+###### Art. 294[^522]
 
 <sup>1</sup> Sch’i sa mussa durant il moratori provisoric ch’i existan perspectivas sin sanaziun u sin conferma d’in contract d’accumodament, conceda la dretgira d’accumodament il moratori definitivamain per ulteriurs 4 fin 6 mais; ella decida d’uffizi avant la scadenza dal moratori provisoric.
 
@@ -3413,7 +3442,7 @@ La concessiun dal moratori provisoric e l’installaziun dal cumissari provisori
 
 #### 2. Cumissari
 
-###### Art. 295[^521]
+###### Art. 295[^523]
 
 <sup>1</sup> La dretgira d’accumodament nominescha in u plirs cumissaris.
 
@@ -3430,7 +3459,7 @@ Il cumissari ha en spezial las suandantas incumbensas:
 
 #### 3. Cumissiun dals crediturs
 
-###### Art. 295a[^522]
+###### Art. 295a[^524]
 
 <sup>1</sup> Nua che las circumstanzas pretendan quai, installescha la dretgira d’accumodament ina cumissiun dals crediturs; en quella ston differentas categorias da crediturs esser represchentadas adequatamain.
 
@@ -3440,7 +3469,7 @@ Il cumissari ha en spezial las suandantas incumbensas:
 
 #### 4. Prolungaziun dal moratori
 
-###### Art. 295b[^523]
+###### Art. 295b[^525]
 
 <sup>1</sup> Sin dumonda dal cumissari po il moratori vegnir prolungà a 12 mais, en cas spezialmain cumplexs a maximalmain 24 mais.
 
@@ -3450,31 +3479,31 @@ Il cumissari ha en spezial las suandantas incumbensas:
 
 #### 5. Meds legals
 
-###### Art. 295c[^524]
+###### Art. 295c[^526]
 
-<sup>1</sup> Il debitur ed ils crediturs pon contestar la decisiun da la dretgira d’accumodament cun in recurs tenor il CPC[^525].
+<sup>1</sup> Il debitur ed ils crediturs pon contestar la decisiun da la dretgira d’accumodament cun in recurs tenor il CPC[^527].
 
 <sup>2</sup> Al recurs cunter la concessiun dal moratori d’accumodament na po vegnir concedì nagin effect suspensiv.
 
 #### 6. Communicaziun publica
 
-###### Art. 296[^526]
+###### Art. 296[^528]
 
 La concessiun dal moratori vegn publitgada da la dretgira d’accumodament e communitgada immediatamain a l’uffizi da scussiun, a l’uffizi dal register da commerzi ed a l’uffizi dal register funsil. Il moratori d’accumodament sto vegnir remartgà en il register funsil il pli tard 2 dis suenter la concessiun.
 
 #### 7. Aboliziun
 
-###### Art. 296a[^527]
+###### Art. 296a[^529]
 
 <sup>1</sup> Sche la sanaziun gartegia avant ch’il moratori è scadì, abolescha la dretgira d’accumodament d’uffizi il moratori d’accumodament. L’artitgel 296 vala tenor il senn.
 
 <sup>2</sup> Il debitur ed eventualmain il creditur proponent ston vegnir envidads ad ina tractativa. Il cumissari fa in rapport a bucca u en scrit. La dretgira po tadlar ulteriurs crediturs.
 
-<sup>3</sup> La decisiun davart l’aboliziun po vegnir contestada cun in recurs tenor il CPC[^528].
+<sup>3</sup> La decisiun davart l’aboliziun po vegnir contestada cun in recurs tenor il CPC[^530].
 
 #### 8. Decleraziun da concurs
 
-###### Art. 296b[^529]
+###### Art. 296b[^531]
 
 Avant la scadenza dal moratori vegn declerà d’uffizi il concurs, sche:
 
@@ -3486,7 +3515,7 @@ Avant la scadenza dal moratori vegn declerà d’uffizi il concurs, sche:
 
 #### 1. Sin ils dretgs dals crediturs
 
-###### Art. 297[^530]
+###### Art. 297[^532]
 
 <sup>1</sup> Durant il moratori na dastga ni vegnir introducida ni cuntinuada ina scussiun cunter il debitur. Exceptada è la scussiun sin liquidaziun dal pegn per pretensiuns garantidas tras pegn immobigliar; la liquidaziun dal pegn immobigliar resta percunter exclusa.
 
@@ -3508,13 +3537,13 @@ Avant la scadenza dal moratori vegn declerà d’uffizi il concurs, sche:
 
 #### 2. Sin relaziuns da debit constantas dal debitur
 
-###### Art. 297a[^531]
+###### Art. 297a[^533]
 
 Il debitur po – cun il consentiment dal cumissari – disdir da tut temp sin tge termin ch’i saja ina relaziun da debit constanta cun indemnisar la cuntrapartida, sche l’intent da la sanaziun vegniss impedì uschiglio; l’indemnisaziun vala sco pretensiun d’accumodament. Resalvadas restan las disposiziuns spezialas davart la schliaziun da contracts da lavur.
 
 #### 3. Sin la cumpetenza da disponer dal debitur
 
-###### Art. 298[^532]
+###### Art. 298[^534]
 
 <sup>1</sup> Il debitur po cuntinuar cun sias activitads commerzialas sut la surveglianza dal cumissari. La dretgira d’accumodament po però ordinar che tschertas acziuns dastgan vegnir exequidas cun vigur legala mo en cooperaziun cun il cumissari, u autorisar il cumissari da surpigliar la gestiun empè dal debitur.
 
@@ -3524,9 +3553,9 @@ Il debitur po – cun il consentiment dal cumissari – disdir da tut temp sin t
 
 <sup>4</sup> Sch’il debitur cuntrafa a questa disposiziun u a las directivas dal cumissari, po la dretgira d’accumodament – sin denunzia dal cumissari – privar il debitur da l’autorisaziun da disponer da sia facultad u declerar d’uffizi il concurs.
 
-### E. Procedura da moratori[^533]
+### E. Procedura da moratori[^535]
 
-#### 1. Inventari e stimaziun dal pegn[^534]
+#### 1. Inventari e stimaziun dal pegn[^536]
 
 ###### Art. 299
 
@@ -3540,7 +3569,7 @@ Il debitur po – cun il consentiment dal cumissari – disdir da tut temp sin t
 
 ###### Art. 300
 
-<sup>1</sup> Il cumissari envida cun ina communicaziun publica (art. 35 e 296) ils crediturs d’inoltrar lur pretensiuns entaifer 1 mais, cun la smanatscha ch’els n’hajan betg il dretg da votar tar las tractativas davart il contract d’accumodament, sch’els tralaschan l’inoltraziun. A mintga creditur, dal qual il num ed il domicil èn enconuschents, trametta il cumissari in exemplar da la communicaziun cun ina brev betg recumandada.[^535]
+<sup>1</sup> Il cumissari envida cun ina communicaziun publica (art. 35 e 296) ils crediturs d’inoltrar lur pretensiuns entaifer 1 mais, cun la smanatscha ch’els n’hajan betg il dretg da votar tar las tractativas davart il contract d’accumodament, sch’els tralaschan l’inoltraziun. A mintga creditur, dal qual il num ed il domicil èn enconuschents, trametta il cumissari in exemplar da la communicaziun cun ina brev betg recumandada.[^537]
 
 <sup>2</sup> Il cumissari dumonda la decleraziun dal debitur davart las pretensiuns inoltradas.
 
@@ -3550,13 +3579,13 @@ Il debitur po – cun il consentiment dal cumissari – disdir da tut temp sin t
 
 <sup>1</sup> Uschespert ch’il sboz dal contract d’accumodament è fatg, convochescha il cumissari cun ina communicaziun publica ina radunanza dals crediturs cun render attent ch’i possia vegnir prendì invista da las actas durant 20 dis avant la radunanza. La communicaziun sto vegnir publitgada almain 1 mais avant la radunanza.
 
-<sup>2</sup> A mintga creditur, dal qual il num ed il domicil èn enconuschents, trametta il cumissari in exemplar da la communicaziun cun ina brev betg recumandada.[^536]
+<sup>2</sup> A mintga creditur, dal qual il num ed il domicil èn enconuschents, trametta il cumissari in exemplar da la communicaziun cun ina brev betg recumandada.[^538]
 
 ###### Art. 301a–301d
 
 Abolì
 
-### F. Radunanza dals crediturs[^537]
+### F. Radunanza dals crediturs[^539]
 
 ###### Art. 302
 
@@ -3568,17 +3597,17 @@ Abolì
 
 <sup>4</sup> *Abolì*
 
-### G. Dretgs envers cunobligads[^538]
+### G. Dretgs envers cunobligads[^540]
 
 ###### Art. 303
 
 <sup>1</sup> In creditur che n’ha betg approvà il contract d’accumodament, mantegna tut ils dretgs envers cundebiturs, garants ed auters obligads envers il debitur (art. 216).
 
-<sup>2</sup> In creditur che ha approvà il contract d’accumodament, mantegna ses dretgs envers las persunas numnadas, premess ch’el haja communitgà ad ellas almain 10 dis avant la radunanza dals crediturs il lieu, nua ch’ella ha lieu, ed il temp e sch’el ha offrì ad ellas da ceder sias pretensiuns cunter pajament (art. 114, 147, 501 DO[^539]).
+<sup>2</sup> In creditur che ha approvà il contract d’accumodament, mantegna ses dretgs envers las persunas numnadas, premess ch’el haja communitgà ad ellas almain 10 dis avant la radunanza dals crediturs il lieu, nua ch’ella ha lieu, ed il temp e sch’el ha offrì ad ellas da ceder sias pretensiuns cunter pajament (art. 114, 147, 501 DO[^541]).
 
 <sup>3</sup> Il creditur po er, senza pregiuditgar ses dretgs, autorisar cundebiturs, garants ed auters obligads envers il debitur, da decider empè dad el davart la participaziun al contract d’accumodament.
 
-### H. Rapport dal cumissari; communicaziun publica da la tractativa davant la dretgira d’accumodament[^540]
+### H. Rapport dal cumissari; communicaziun publica da la tractativa davant la dretgira d’accumodament[^542]
 
 ###### Art. 304
 
@@ -3599,17 +3628,17 @@ Abolì
 Il contract d’accumodament è acceptà, sch’el è vegnì approvà fin a la decisiun da conferma:
 
 - a. da la maioritad dals crediturs che represchentan il medem mument almain dus terzs da la summa totala da las pretensiuns; u
-- b. d’in quart dals crediturs che represchentan almain trais quarts da la summa totala da las pretensiuns.[^541]
+- b. d’in quart dals crediturs che represchentan almain trais quarts da la summa totala da las pretensiuns.[^543]
 
-<sup>2</sup> Ils crediturs privilegiads, il conjugal, il partenari registrà dal debitur na vegnan quintads ni per lur persuna ni per lur pretensiun. Pretensiuns garantidas tras pegn vegnan quintadas mo per quella summa che n’è betg cuvrida tenor la stimaziun dal cumissari.[^542]
+<sup>2</sup> Ils crediturs privilegiads, il conjugal, il partenari registrà dal debitur na vegnan quintads ni per lur persuna ni per lur pretensiun. Pretensiuns garantidas tras pegn vegnan quintadas mo per quella summa che n’è betg cuvrida tenor la stimaziun dal cumissari.[^544]
 
-<sup>3</sup> La dretgira d’accumodament decida, sche e per tge import che pretensiuns suttamessas a cundiziuns e talas cun in temp da scadenza intschert sco er pretensiuns contestadas ston er vegnir quintadas. La decisiun giudiziala davart la validitad giuridica da las pretensiuns na vegn betg pregiuditgada uschia.[^543]
+<sup>3</sup> La dretgira d’accumodament decida, sche e per tge import che pretensiuns suttamessas a cundiziuns e talas cun in temp da scadenza intschert sco er pretensiuns contestadas ston er vegnir quintadas. La decisiun giudiziala davart la validitad giuridica da las pretensiuns na vegn betg pregiuditgada uschia.[^545]
 
 ### B. Decisiun da conferma
 
 #### 1. Premissas
 
-###### Art. 306[^544]
+###### Art. 306[^546]
 
 <sup>1</sup>
 
@@ -3641,15 +3670,15 @@ La dretgira d’accumodament revochescha la suspensiun da la liquidaziun sin dum
 
 #### 3. Recurs
 
-###### Art. 307[^545]
+###### Art. 307[^547]
 
-<sup>1</sup> La decisiun davart il contract d’accumodament po vegnir contestada cun in recurs tenor il CPC[^546].
+<sup>1</sup> La decisiun davart il contract d’accumodament po vegnir contestada cun in recurs tenor il CPC[^548].
 
 <sup>2</sup> Il recurs ha in effect suspensiv, nun che l’instanza da recurs disponia insatge auter.
 
 #### 4. Communicaziun e publicaziun
 
-###### Art. 308[^547]
+###### Art. 308[^549]
 
 <sup>1</sup>
 
@@ -3664,7 +3693,7 @@ La decisiun davart il contract d’accumodament vegn, uschespert ch’ella è ex
 
 #### 1. Refusa
 
-###### Art. 309[^548]
+###### Art. 309[^550]
 
 Sch’il contract d’accumodament vegn refusà, declera la dretgira d’accumodament d’uffizi il concurs.
 
@@ -3672,7 +3701,7 @@ Sch’il contract d’accumodament vegn refusà, declera la dretgira d’accumod
 
 ##### a. Obligaziun per ils crediturs
 
-###### Art. 310[^549]
+###### Art. 310[^551]
 
 <sup>1</sup> Il contract d’accumodament confermà è liant per tut ils crediturs, dals quals las pretensiuns èn naschidas avant la concessiun dal moratori u dapi lura senza il consentiment dal cumissari (pretensiuns d’accumodament). Exceptads da quai èn las pretensiuns garantidas tras pegn immobigliar, uschenavant ch’ellas èn cuvridas tras quest pegn.
 
@@ -3688,13 +3717,13 @@ Cun la conferma dal contract d’accumodament scadan tut las scussiuns ch’èn 
 
 ###### Art. 312
 
-Mintga empermischun, cun la quala il debitur garantescha ad in creditur dapli che quai ch’el ha il dretg da survegnir tenor contract d’accumodament, è nunvalaivla (art. 20 DO[^550]).
+Mintga empermischun, cun la quala il debitur garantescha ad in creditur dapli che quai ch’el ha il dretg da survegnir tenor contract d’accumodament, è nunvalaivla (art. 20 DO[^552]).
 
 ### D. Revocaziun dal contract d’accumodament
 
 ###### Art. 313
 
-<sup>1</sup> Mintga creditur po pretender tar la dretgira d’accumodament ch’in contract d’accumodament, ch’è vegnì obtegnì en moda malonesta, vegnia revocà (art. 20, 28, 29 DO[^551]).
+<sup>1</sup> Mintga creditur po pretender tar la dretgira d’accumodament ch’in contract d’accumodament, ch’è vegnì obtegnì en moda malonesta, vegnia revocà (art. 20, 28, 29 DO[^553]).
 
 <sup>2</sup> Ils artitgels 307–309 vegnan applitgads tenor il senn.
 
@@ -3706,7 +3735,7 @@ Mintga empermischun, cun la quala il debitur garantescha ad in creditur dapli ch
 
 <sup>1</sup> En il contract d’accumodament stoi vegnir inditgà, quant enavant ch’ils crediturs renunzian a lur pretensiuns e co che las obligaziuns dal debitur vegnan ademplidas ed eventualmain garantidas.
 
-<sup>1bis</sup> La dividenda d’accumodament po consister dal tuttafatg u per part da dretgs da participaziun u da commembranza vi dal debitur u vi d’ina societad da salvament.[^552]
+<sup>1bis</sup> La dividenda d’accumodament po consister dal tuttafatg u per part da dretgs da participaziun u da commembranza vi dal debitur u vi d’ina societad da salvament.[^554]
 
 <sup>2</sup> A l’anteriur cumissari u ad in terz pon vegnir surdadas cumpetenzas da surveglianza, da gestiun e da liquidaziun per realisar e per garantir l’adempliment dal contract d’accumodament.
 
@@ -3747,9 +3776,9 @@ Il contract d’accumodament cuntegna disposiziuns davart:
 - 1. la renunzia dals crediturs a l’import pretendì che n’è betg cuvrì tar la liquidaziun u tras il retgav or da la cessiun da la facultad u ina reglamentaziun precisa dals dretgs reservads en quest connex;
 - 2. la designaziun dals liquidaturs ed il dumber da commembers da la cumissiun dals crediturs sco er la cunfinaziun da las cumpetenzas da tals;
 - 3. la moda e maniera da la liquidaziun, uschenavant ch’ella n’è betg reglada en la lescha, sco er la moda e la garanzia da la realisaziun da questa cessiun, uschenavant che la facultad vegn cedida ad in terz;
-- 4. ils organs da publicaziun ch’èn – ultra dals fegls uffizials – destinads per ils crediturs.[^553]
+- 4. ils organs da publicaziun ch’èn – ultra dals fegls uffizials – destinads per ils crediturs.[^555]
 
-<sup>1bis</sup> La dividenda d’accumodament po consister dal tuttafatg u per part da dretgs da participaziun u da commembranza vi dal debitur u vi d’ina societad da salvament.[^554]
+<sup>1bis</sup> La dividenda d’accumodament po consister dal tuttafatg u per part da dretgs da participaziun u da commembranza vi dal debitur u vi d’ina societad da salvament.[^556]
 
 <sup>2</sup> Sch’i na vegn betg includida tut la facultad dal debitur en la procedura, ston las parts pertutgadas vegnir determinadas precisamain en il contract d’accumodament.
 
@@ -3805,7 +3834,7 @@ Cun excepziun dals cas, en ils quals la facultad e vegnida cedida ad in terz, po
 
 <sup>1</sup> Ils crediturs da pegn cun dretgs da pegns manuals n’èn betg obligads da surdar lur pegn als liquidaturs. Premess ch’in moratori cuntegnì en il contract d’accumodament na s’opponia betg a quai, han els il dretg da liquidar ils pegns manuals tras scussiun sin liquidaziun dal pegn il mument che als para dad esser bun u, sch’els èn stads autorisads tras il contract da pegn da far quai, da liquidar quels sin basa privata u a la bursa.
 
-<sup>2</sup> Sch’igl è però en l’interess da la massa ch’in pegn vegnia liquidà, pon ils liquidaturs fixar per il creditur da pegn in termin d’almain 6 mais, entaifer il qual el sto liquidar il pegn. Els al intimeschan il medem mument d’als conceder il pegn, sch’il termin per liquidar il pegn è passà senza ch’il pegn saja vegnì liquidà, ed al rendan attent a las consequenzas penalas (art. 324 cifra 4 CP[^555]) sco er al fatg che ses dretg da preferenza extinguia, sch’el na consegna betg il pegn senza giustifitgar quai.
+<sup>2</sup> Sch’igl è però en l’interess da la massa ch’in pegn vegnia liquidà, pon ils liquidaturs fixar per il creditur da pegn in termin d’almain 6 mais, entaifer il qual el sto liquidar il pegn. Els al intimeschan il medem mument d’als conceder il pegn, sch’il termin per liquidar il pegn è passà senza ch’il pegn saja vegnì liquidà, ed al rendan attent a las consequenzas penalas (art. 324 cifra 4 CP[^557]) sco er al fatg che ses dretg da preferenza extinguia, sch’el na consegna betg il pegn senza giustifitgar quai.
 
 #### 4. Cessiun da pretensiuns als crediturs
 
@@ -3859,7 +3888,7 @@ Il medem mument cun la glista da repartiziun definitiva sto er vegnir exponì in
 
 <sup>1</sup> Ils acts giuridics ch’il debitur ha fatg avant la conferma dal contract d’accumodament pon vegnir contestads tenor ils princips dals artitgels 285–292.
 
-<sup>2</sup> Per calcular ils termins tenor ils artitgels 286–288 è decisiva la concessiun dal moratori d’accumodament empè da l’impegnaziun u da la decleraziun da concurs.[^556]
+<sup>2</sup> Per calcular ils termins tenor ils artitgels 286–288 è decisiva la concessiun dal moratori d’accumodament empè da l’impegnaziun u da la decleraziun da concurs.[^558]
 
 <sup>3</sup> Uschenavant che pretensiuns contestablas da la massa chaschunan ina refusa cumplaina u parziala da pretensiuns, èn ils liquidaturs autorisads ed obligads da far valair il dretg sin via da l’objecziun.
 
@@ -3867,7 +3896,7 @@ Il medem mument cun la glista da repartiziun definitiva sto er vegnir exponì in
 
 ###### Art. 332
 
-<sup>1</sup> Il debitur u in creditur po proponer in contract d’accumodament. L’administraziun da concurs giuditgescha la proposta per mauns da la radunanza dals crediturs. Quest contract d’accumodament vegn tractà il pli baud en la segunda radunanza dals crediturs.[^557]
+<sup>1</sup> Il debitur u in creditur po proponer in contract d’accumodament. L’administraziun da concurs giuditgescha la proposta per mauns da la radunanza dals crediturs. Quest contract d’accumodament vegn tractà il pli baud en la segunda radunanza dals crediturs.[^559]
 
 <sup>2</sup> Ils artitgels 302–307 e 310–331 valan tenor il senn. Il cumissari vegn però remplazzà tras l’administraziun da concurs. La liquidaziun vegn suspendida fin che la dretgira d’accumodament ha decidì davart la conferma dal contract d’accumodament.
 
@@ -3893,7 +3922,7 @@ Il medem mument cun la glista da repartiziun definitiva sto er vegnir exponì in
 
 <sup>3</sup> Durant il moratori po il debitur vegnir stumà mo per contribuziuns periodicas da mantegniment e da sustegn sin basa dal dretg da famiglia. Ils termins tenor ils artitgels 88, 93 alinea 2, 116 e 154 vegnan suspendids.
 
-<sup>4</sup> La decisiun da la dretgira d’accumodament vegn communitgada als crediturs; l’artitgel 294 alineas 3 e 4[^558] valan tenor il senn.
+<sup>4</sup> La decisiun da la dretgira d’accumodament vegn communitgada als crediturs; l’artitgel 294 alineas 3 e 4[^560] valan tenor il senn.
 
 ### 3. Incumbensas dal cumissari
 
@@ -3911,7 +3940,7 @@ Il medem mument cun la glista da repartiziun definitiva sto er vegnir exponì in
 
 En ina procedura d’accumodament suandanta vegn la durada dal moratori tenor ils artitgels 333 ss. quintada tar la durada dal moratori d’accumodament.
 
-# Dudeschavel titel:[^559] Moratori extraordinari
+# Dudeschavel titel:[^561] Moratori extraordinari
 
 ## A. Applitgabladad
 
@@ -3945,15 +3974,15 @@ En cas da relaziuns extraordinarias, en spezial en cas d’ina crisa economica d
 
 <sup>4</sup> La dretgira d’accumodament prenda sia decisiun en moda speditiva. En la concessiun dal moratori po ella adossar al debitur da prestar in u plirs pajaments a quint.
 
-### 3. Recurs[^560]
+### 3. Recurs[^562]
 
 ###### Art. 340
 
-<sup>1</sup> Il debitur e mintga creditur pon contestar la decisiun cun in recurs tenor il CPC[^561].[^562]
+<sup>1</sup> Il debitur e mintga creditur pon contestar la decisiun cun in recurs tenor il CPC[^563].[^564]
 
 <sup>2</sup> A la tractativa ston vegnir envidads il debitur e quels crediturs ch’èn stads preschents u represchentads a la tractativa d’emprima instanza.
 
-<sup>3</sup> In moratori extraordinari concedì da la dretgira d’accumodament vala fin a la decisiun definitiva da l’instanza da recurs.[^563]
+<sup>3</sup> In moratori extraordinari concedì da la dretgira d’accumodament vala fin a la decisiun definitiva da l’instanza da recurs.[^565]
 
 ### 4. Mesiras da segirezza
 
@@ -3977,7 +4006,7 @@ La concessiun dal moratori vegn communitgada a l’uffizi da scussiun e, sch’i
 
 <sup>1</sup> Entant ch’il moratori dura pon scussiuns cunter il debitur vegnir introducidas e cuntinuadas fin a l’impegnaziun u fin a la smanatscha da concurs. Salaris sequestrads ston vegnir incassads er durant il moratori. Il medem vala per tschains da locaziun e da fittanza, sche la garanzia ipotecara s’extenda sin quests tschains sin basa d’ina scussiun sin liquidaziun dal pegn ch’è vegnida introducida avant u durant il moratori. Percunter na dastga vegnir dada nagina suatientscha ad ina dumonda da liquidaziun u ad ina dumonda da concurs.
 
-<sup>2</sup> Ils termins dals artitgels 116, 154, 166, 188, 219, 286, 287 e 288 sa prolungheschan per la durada dal moratori. Er la garanzia dal pegn ipotecar per ils tschains dal debit ipotecar (art. 818 al. 1 cifra 3 CCS[^564]) sa prolunghescha per la durada dal moratori.
+<sup>2</sup> Ils termins dals artitgels 116, 154, 166, 188, 219, 286, 287 e 288 sa prolungheschan per la durada dal moratori. Er la garanzia dal pegn ipotecar per ils tschains dal debit ipotecar (art. 818 al. 1 cifra 3 CCS[^566]) sa prolunghescha per la durada dal moratori.
 
 ### 2. Sin la cumpetenza da disponer dal debitur
 
@@ -4029,7 +4058,7 @@ Il moratori sto vegnir revocà da la dretgira d’accumodament sin dumonda d’i
 - 2. sch’el cuntrafa a las directivas dal cumissari u pregiuditgescha interess giustifitgads dals crediturs u benefiziescha singuls crediturs a disfavur d’auters;
 - 3. sch’in creditur cumprova che las indicaziuns ch’il debitur ha fatg envers la dretgira d’accumodament èn faussas u ch’el è en cas d’ademplir tut sias obligaziuns.
 
-<sup>2</sup> Davart questa dumonda sto il debitur vegnir interrogà a bucca u en scrit. Suenter che la dretgira d’accumodament ha fatg las retschertgas ch’èn eventualmain anc necessarias, decida ella sin basa da las actas, il medem fa l’instanza da recurs en cas d’in recurs.[^565] La revocaziun dal moratori vegn communitgada publicamain da medema maniera sco la concessiun.
+<sup>2</sup> Davart questa dumonda sto il debitur vegnir interrogà a bucca u en scrit. Suenter che la dretgira d’accumodament ha fatg las retschertgas ch’èn eventualmain anc necessarias, decida ella sin basa da las actas, il medem fa l’instanza da recurs en cas d’in recurs.[^567] La revocaziun dal moratori vegn communitgada publicamain da medema maniera sco la concessiun.
 
 <sup>3</sup> Sch’il moratori tenor las cifras 2 u 3 vegn revocà, na po vegnir concedì ni in moratori d’accumodament ni in ulteriur moratori extraordinari.
 
@@ -4043,9 +4072,9 @@ Il moratori sto vegnir revocà da la dretgira d’accumodament sin dumonda d’i
 
 <sup>3</sup> Il debitur, che ha retratg la dumonda per in moratori extraordinari u dal qual la dumonda è vegnida refusada, na po pretender pli nagin moratori extraordinari avant ch’in mez onn è passà.
 
-###### Art. 350[^566]
+###### Art. 350[^568]
 
-# Tredeschavel titel:[^567][^568] Disposiziuns finalas
+# Tredeschavel titel:[^569][^570] Disposiziuns finalas
 
 ## A. Entrada en vigur
 
@@ -4061,9 +4090,9 @@ Il moratori sto vegnir revocà da la dretgira d’accumodament sin dumonda d’i
 
 ###### Art. 352
 
-Il Cussegl federal vegn incumbensà da publitgar questa lescha sin basa da las disposiziuns da la Lescha federala dals 17 da zercladur 1874[^569] concernent la votaziun dal pievel davart leschas federalas e davart conclus federals.
+Il Cussegl federal vegn incumbensà da publitgar questa lescha sin basa da las disposiziuns da la Lescha federala dals 17 da zercladur 1874[^571] concernent la votaziun dal pievel davart leschas federalas e davart conclus federals.
 
-# Disposiziuns finalas da la midada dals 16 da december 1994[^570]
+# Disposiziuns finalas da la midada dals 16 da december 1994[^572]
 
 ## A. Disposiziuns executivas
 
@@ -4083,7 +4112,7 @@ Il Cussegl federal, il Tribunal federal ed ils chantuns decreteschan las disposi
 
 <sup>4</sup> La part privilegiada da la pretensiun dal bain da la dunna vegn collocada en ils suandants cas en ina classa speziala tranter la segunda e la terza classa:
 
-- a. sch’ils conjugals vivan vinavant sut l’uniun dals bains u sut la cuminanza dals bains externa tenor ils artitgels 211 e 224 CCS[^571] en la versiun da l’onn 1907;
+- a. sch’ils conjugals vivan vinavant sut l’uniun dals bains u sut la cuminanza dals bains externa tenor ils artitgels 211 e 224 CCS[^573] en la versiun da l’onn 1907;
 - b. sch’ils conjugals vivan sut la participaziun als acquists tenor l’artitgel 9*c*dal titel final tar il CCS en la versiun da l’onn 1984.
 
 <sup>5</sup> La surannaziun da las pretensiuns ch’èn vegnidas documentadas publicamain cun attest da perdita avant l’entrada en vigur da questa lescha cumenza a currer cun l’entrada en vigur da questa lescha.
@@ -4100,23 +4129,23 @@ Questa lescha è suttamessa al referendum facultativ.
 
 Il Cussegl federal fixescha l’entrada en vigur.
 
-# Disposiziun finala da la midada dals 24 da mars 2000[^572]
+# Disposiziun finala da la midada dals 24 da mars 2000[^574]
 
 Ils privilegis ch’il dretg vertent cuntegna (art. 146 e 219) valan vinavant, sch’il concurs è vegnì declerà, sche l’impegnaziun è vegnida exequida u sch’il moratori d’accumodament è vegnì concedì avant l’entrada en vigur da questa lescha.
 
-# Disposiziun finala da la midada dals 19 da december 2003[^573]
+# Disposiziun finala da la midada dals 19 da december 2003[^575]
 
 Ils privilegis dal dretg vertent valan vinavant, sch’il concurs è vegnì declerà, sche l’impegnaziun è vegnida exequida u sch’il moratori d’accumodament è vegnì concedì avant l’entrada en vigur da questa midada.
 
-# Disposiziun finala da la midada dals 17 da zercladur 2005[^574] [^575]
+# Disposiziun finala da la midada dals 17 da zercladur 2005[^576] [^577]
 
 Las ordinaziuns executivas dal Tribunal federal restan en vigur, uschenavant che lur cuntegn na cuntradi betg al dretg nov ed uscheditg ch’il Cussegl federal na dispona betg autramain.
 
-# Disposiziun transitorica da la midada dals 18 da zercladur 2010[^576]
+# Disposiziun transitorica da la midada dals 18 da zercladur 2010[^578]
 
 Ils privilegis dal dretg vertent valan vinavant, sch’il concurs è vegnì declerà, sche l’impegnaziun è vegnida exequida u sch’il moratori d’accumodament è vegnì concedì avant l’entrada en vigur da questa midada.
 
-# Disposiziun transitorica da la midada dals 21 da zercladur 2013[^577]
+# Disposiziun transitorica da la midada dals 21 da zercladur 2013[^579]
 
 Sche la dumonda per in moratori d’accumodament è vegnida inoltrada avant l’entrada en vigur da la midada dals 21 da zercladur 2013, vala il dretg vertent per la procedura d’accumodament.
 
@@ -4151,20 +4180,20 @@ Disposiziun transitorica da la midada dals 21 da zercladur 2013
 [^19]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^20]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^21]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^22]: Versiun tenor la cifra 6 da l’agiunta da la LF dals 17 da zer. 2005 davart il Tribunal federal, en vigur dapi il 1. da schan. 2007 (AS 2006 1205; BBl 2001 4202).
+[^22]: Versiun tenor la cifra 6 da l’agiunta da la LF dals 17 da zer. 2005 davart il TF, en vigur dapi il 1. da schan. 2007 (AS 2006 1205; BBl 2001 4202).
 [^23]: Abolì tras la cifra II 17 da l’agiunta 1 dal Cudesch da procedura civila dals 19 da dec. 2008, cun effect dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
 [^24]: Integrà tras la cifra II 17 da l’agiunta 1 dal Cudesch da procedura civila dals 19 da dec. 2008, en vigur dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
 [^25]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^26]: Integrà tras la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^27]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^28]: Versiun tenor la cifra 6 da l’agiunta da la LF dals 17 da zer. 2005 davart il Tribunal federal, en vigur dapi il 1. da schan. 2007 (AS 2006 1205; BBl 2001 4202).
+[^28]: Versiun tenor la cifra 6 da l’agiunta da la LF dals 17 da zer. 2005 davart il TF, en vigur dapi il 1. da schan. 2007 (AS 2006 1205; BBl 2001 4202).
 [^29]: SR 173.110
-[^30]: Versiun tenor la cifra 6 da l’agiunta da la LF dals 17 da zer. 2005 davart il Tribunal federal, en vigur dapi il 1. da schan. 2007 (AS 2006 1205; BBl 2001 4202).
+[^30]: Versiun tenor la cifra 6 da l’agiunta da la LF dals 17 da zer. 2005 davart il TF, en vigur dapi il 1. da schan. 2007 (AS 2006 1205; BBl 2001 4202).
 [^31]: Integrà tras la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^32]: Abolì tras la cifra 6 da l’agiunta da la LF dals 17 da zer. 2005 davart il Tribunal federal, cun effect dapi il 1. da schan. 2007 (AS 2006 1205; BBl 2001 4202).
-[^33]: Versiun tenor la cifra 6 da l’agiunta da la LF dals 17 da zer. 2005 davart il Tribunal federal, en vigur dapi il 1. da schan. 2007 (AS 2006 1205; BBl 2001 4202).
+[^32]: Abolì tras la cifra 6 da l’agiunta da la LF dals 17 da zer. 2005 davart il TF, cun effect dapi il 1. da schan. 2007 (AS 2006 1205; BBl 2001 4202).
+[^33]: Versiun tenor la cifra 6 da l’agiunta da la LF dals 17 da zer. 2005 davart il TF, en vigur dapi il 1. da schan. 2007 (AS 2006 1205; BBl 2001 4202).
 [^34]: Versiun tenor la cifra I 6 da l’O da l’AF dals 20 da dec. 2006 davart l’adattaziun da decrets a las disposiziuns da la LF davart il TF e da la LF davart il TAF, en vigur dapi il 1. da schan. 2007 (AS 2006 5599; BBl 2006 7759).
-[^35]: Integrà tras la cifra 6 da l’agiunta da la LF dals 17 da zer. 2005 davart il Tribunal federal, en vigur dapi il 1. da schan. 2007 (AS 2006 1205; BBl 2001 4202).
+[^35]: Integrà tras la cifra 6 da l’agiunta da la LF dals 17 da zer. 2005 davart il TF, en vigur dapi il 1. da schan. 2007 (AS 2006 1205; BBl 2001 4202).
 [^36]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^37]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^38]: Abolì tras la cifra II 17 da l’agiunta 1 dal Cudesch da procedura civila dals 19 da dec. 2008, cun effect dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
@@ -4567,143 +4596,145 @@ Disposiziun transitorica da la midada dals 21 da zercladur 2013
 [^435]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^436]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^437]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^438]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^439]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
+[^438]: Integrà tras la cifra I 2 da la LF dals 25 da sett. 2020 davart l’adattaziun dal dretg federal als svilups da la tecnologia dals registers electronics distribuids, en vigur dapi il 1. d’avust 2021 (AS 2021 33, 399; BBl 2020 233).
+[^439]: Integrà tras la cifra I 2 da la LF dals 25 da sett. 2020 davart l’adattaziun dal dretg federal als svilups da la tecnologia dals registers electronics distribuids, en vigur dapi il 1. d’avust 2021 (AS 2021 33, 399; BBl 2020 233).
 [^440]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^441]: Designaziun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1). Questa midada è resguardada en l’entir decret.
+[^441]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^442]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^443]: Abolì tras la cifra II 17 da l’agiunta 1 dal Cudesch da procedura civila dals 19 da dec. 2008, cun effect dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^443]: Designaziun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1). Questa midada è resguardada en l’entir decret.
 [^444]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^445]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
+[^445]: Abolì tras la cifra II 17 da l’agiunta 1 dal Cudesch da procedura civila dals 19 da dec. 2008, cun effect dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
 [^446]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^447]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^448]: Integrà tras la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^449]: Integrà tras la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
+[^448]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
+[^449]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^450]: Integrà tras la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^451]: Versiun tenor l’art. 16 da la LF dals 28 da sett. 1949, en vigur dapi il 1. da favr. 1950 (AS 1950 I 57; BBl 1948 I 1218).
-[^452]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^453]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^454]: Integrà tras la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
+[^451]: Integrà tras la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
+[^452]: Integrà tras la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
+[^453]: Versiun tenor l’art. 16 da la LF dals 28 da sett. 1949, en vigur dapi il 1. da favr. 1950 (AS 1950 I 57; BBl 1948 I 1218).
+[^454]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^455]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^456]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^457]: Abolì tras la cifra I da la LF dals 16 da dec. 1994, cun effect dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^458]: Integrà tras la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^459]: Versiun tenor la cifra II 17 da l’agiunta 1 dal Cudesch da procedura civila dals 19 da dec. 2008, en vigur dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
-[^460]: Versiun tenor la cifra II 17 da l’agiunta 1 dal Cudesch da procedura civila dals 19 da dec. 2008, en vigur dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
-[^461]: Integrà tras la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^462]: Integrà tras la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^463]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^464]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^465]: Versiun tenor l’art. 3 cifra 2 dal COF dals 11 da dec. 2009 (approvaziun e realisaziun da la Convenziun da Lugano), en vigur dapi il 1. da schan. 2011 (AS 2010 5601; BBl 2009 1777).
-[^466]: Versiun tenor l’art. 3 cifra 2 dal COF dals 11 da dec. 2009 (approvaziun e realisaziun da la Convenziun da Lugano), en vigur dapi il 1. da schan. 2011 (AS 2010 5601; BBl 2009 1777).
-[^467]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^468]: Integrà tras l’art. 3 cifra 2 dal COF dals 11 da dec. 2009 (approvaziun e realisaziun da la Convenziun da Lugano), en vigur dapi il 1. da schan. 2011 (AS 2010 5601; BBl 2009 1777).
-[^469]: SR 0.275.12
-[^470]: Versiun tenor l’art. 3 cifra 2 dal COF dals 11 da dec. 2009 (approvaziun e realisaziun da la Convenziun da Lugano), en vigur dapi il 1. da schan. 2011 (AS 2010 5601; BBl 2009 1777).
-[^471]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
+[^456]: Integrà tras la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
+[^457]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
+[^458]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
+[^459]: Abolì tras la cifra I da la LF dals 16 da dec. 1994, cun effect dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
+[^460]: Integrà tras la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
+[^461]: Versiun tenor la cifra II 17 da l’agiunta 1 dal Cudesch da procedura civila dals 19 da dec. 2008, en vigur dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^462]: Versiun tenor la cifra II 17 da l’agiunta 1 dal Cudesch da procedura civila dals 19 da dec. 2008, en vigur dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^463]: Integrà tras la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
+[^464]: Integrà tras la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
+[^465]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
+[^466]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
+[^467]: Versiun tenor l’art. 3 cifra 2 dal COF dals 11 da dec. 2009 (approvaziun e realisaziun da la Convenziun da Lugano), en vigur dapi il 1. da schan. 2011 (AS 2010 5601; BBl 2009 1777).
+[^468]: Versiun tenor l’art. 3 cifra 2 dal COF dals 11 da dec. 2009 (approvaziun e realisaziun da la Convenziun da Lugano), en vigur dapi il 1. da schan. 2011 (AS 2010 5601; BBl 2009 1777).
+[^469]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
+[^470]: Integrà tras l’art. 3 cifra 2 dal COF dals 11 da dec. 2009 (approvaziun e realisaziun da la Convenziun da Lugano), en vigur dapi il 1. da schan. 2011 (AS 2010 5601; BBl 2009 1777).
+[^471]: SR 0.275.12
 [^472]: Versiun tenor l’art. 3 cifra 2 dal COF dals 11 da dec. 2009 (approvaziun e realisaziun da la Convenziun da Lugano), en vigur dapi il 1. da schan. 2011 (AS 2010 5601; BBl 2009 1777).
 [^473]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^474]: Versiun tenor l’art. 3 cifra 2 dal COF dals 11 da dec. 2009 (approvaziun e realisaziun da la Convenziun da Lugano), en vigur dapi il 1. da schan. 2011 (AS 2010 5601; BBl 2009 1777).
 [^475]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^476]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^477]: Versiun da la frasa tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^478]: Versiun tenor l’art. 3 cifra 2 dal COF dals 11 da dec. 2009 (approvaziun e realisaziun da la Convenziun da Lugano), en vigur dapi il 1. da schan. 2011 (AS 2010 5601; BBl 2009 1777).
-[^479]: SR 272
-[^480]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^481]: Rectifitgà da la Cumissiun da redacziun da l’AF (art. 58 al. 1 LParl; SR 171.10).
-[^482]: Versiun tenor l’art. 3 cifra 2 dal COF dals 11 da dec. 2009 (approvaziun e realisaziun da la Convenziun da Lugano), en vigur dapi il 1. da schan. 2011 (AS 2010 5601; BBl 2009 1777).
-[^483]: Versiun tenor l’art. 3 cifra 2 dal COF dals 11 da dec. 2009 (approvaziun e realisaziun da la Convenziun da Lugano), en vigur dapi il 1. da schan. 2011 (AS 2010 5601; BBl 2009 1777).
-[^484]: SR 0.275.12
-[^485]: Integrà tras l’art. 3 cifra 2 dal COF dals 11 da dec. 2009 (approvaziun e realisaziun da la Convenziun da Lugano), en vigur dapi il 1. da schan. 2011 (AS 2010 5601; BBl 2009 1777).
-[^486]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^487]: Abolì tras la cifra II art. 3 da la LF dals 15 da dec. 1989 davart la midada dal DO (locaziun e fittanza), cun effect dapi il 1. da fan. 1990 (AS 1990 802, disposiziuns finalas dals titels VIII ed VIIIbis; BBl 1985 I 1389).
-[^488]: SR 220
-[^489]: Rectifitgà tenor la cifra II art. 3 da la LF dals 15 da dec. 1989 davart la midada dal DO (locaziun e fittanza), en vigur dapi il 1. da fan. 1990 (AS 1990 802; BBl 1985 I 1389, disposiziuns finalas dals titels VIII ed VIIIbis).
-[^490]: Versiun da la terza frasa tenor la cifra II 17 da l’agiunta 1 dal Cudesch da procedura civila dals 19 da dec. 2008, en vigur dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
-[^491]: Integrà tras l’art. 3 dal COF dals 20 da dec. 2006 davart l’approvaziun da la convenziun da Den Haag concernent la lescha applitgabla per trusts e lur renconuschientscha, en vigur dapi il 1. da fan. 2007 (AS 2007 2849; BBl 2006 551).
-[^492]: SR 291
-[^493]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^494]: Versiun tenor la cifra I da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2014 (AS 2013 4111; BBl 2010 6455).
+[^476]: Versiun tenor l’art. 3 cifra 2 dal COF dals 11 da dec. 2009 (approvaziun e realisaziun da la Convenziun da Lugano), en vigur dapi il 1. da schan. 2011 (AS 2010 5601; BBl 2009 1777).
+[^477]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
+[^478]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
+[^479]: Versiun da la frasa tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
+[^480]: Versiun tenor l’art. 3 cifra 2 dal COF dals 11 da dec. 2009 (approvaziun e realisaziun da la Convenziun da Lugano), en vigur dapi il 1. da schan. 2011 (AS 2010 5601; BBl 2009 1777).
+[^481]: SR 272
+[^482]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
+[^483]: Rectifitgà da la Cumissiun da redacziun da l’AF (art. 58 al. 1 LParl; SR 171.10).
+[^484]: Versiun tenor l’art. 3 cifra 2 dal COF dals 11 da dec. 2009 (approvaziun e realisaziun da la Convenziun da Lugano), en vigur dapi il 1. da schan. 2011 (AS 2010 5601; BBl 2009 1777).
+[^485]: Versiun tenor l’art. 3 cifra 2 dal COF dals 11 da dec. 2009 (approvaziun e realisaziun da la Convenziun da Lugano), en vigur dapi il 1. da schan. 2011 (AS 2010 5601; BBl 2009 1777).
+[^486]: SR 0.275.12
+[^487]: Integrà tras l’art. 3 cifra 2 dal COF dals 11 da dec. 2009 (approvaziun e realisaziun da la Convenziun da Lugano), en vigur dapi il 1. da schan. 2011 (AS 2010 5601; BBl 2009 1777).
+[^488]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
+[^489]: Abolì tras la cifra II art. 3 da la LF dals 15 da dec. 1989 davart la midada dal DO (locaziun e fittanza), cun effect dapi il 1. da fan. 1990 (AS 1990 802, disposiziuns finalas dals titels VIII ed VIIIbis; BBl 1985 I 1389).
+[^490]: SR 220
+[^491]: Rectifitgà tenor la cifra II art. 3 da la LF dals 15 da dec. 1989 davart la midada dal DO (locaziun e fittanza), en vigur dapi il 1. da fan. 1990 (AS 1990 802; BBl 1985 I 1389, disposiziuns finalas dals titels VIII ed VIIIbis).
+[^492]: Versiun da la terza frasa tenor la cifra II 17 da l’agiunta 1 dal Cudesch da procedura civila dals 19 da dec. 2008, en vigur dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^493]: Integrà tras l’art. 3 dal COF dals 20 da dec. 2006 davart l’approvaziun da la convenziun da Den Haag concernent la lescha applitgabla per trusts e lur renconuschientscha, en vigur dapi il 1. da fan. 2007 (AS 2007 2849; BBl 2006 551).
+[^494]: SR 291
 [^495]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^496]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
+[^496]: Versiun tenor la cifra I da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2014 (AS 2013 4111; BBl 2010 6455).
 [^497]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^498]: Integrà tras la cifra I da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2014 (AS 2013 4111; BBl 2010 6455).
+[^498]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^499]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^500]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^501]: Integrà tras la cifra I da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2014 (AS 2013 4111; BBl 2010 6455).
+[^500]: Integrà tras la cifra I da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2014 (AS 2013 4111; BBl 2010 6455).
+[^501]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^502]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^503]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
+[^503]: Integrà tras la cifra I da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2014 (AS 2013 4111; BBl 2010 6455).
 [^504]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^505]: Integrà tras la cifra 4 da l’agiunta da la LF dals 3 d’oct. 2008 davart las vaglias contabilisadas, en vigur dapi il 1. da schan. 2010 (AS 2009 3577; BBl 2006 9315).
+[^505]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^506]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^507]: Integrà tras la cifra I da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2014 (AS 2013 4111; BBl 2010 6455).
-[^508]: Integrà tras la cifra I da la LF dals 16 da dec. 1994 (AS 1995 1227; BBl 1991 III 1). Versiun tenor la cifra I da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2014 (AS 2013 4111; BBl 2010 6455).
-[^509]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^510]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^511]: Versiun tenor la cifra III da la LF dals 15 da zer. 2018 (revisiun dal dretg da surannaziun), en vigur dapi il 1. da schan. 2020 (AS 2018 5343; BBl 2014 235).
-[^512]: SR 291
-[^513]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^514]: Versiun tenor la cifra I da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2014 (AS 2013 4111; BBl 2010 6455).
-[^515]: Integrà tras la cifra I da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2014 (AS 2013 4111; BBl 2010 6455).
-[^516]: Versiun tenor la cifra 4 da l’agiunta da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi ils 20 d’oct. 2020 (AS 2020 4005 4145; BBl 2017 399).
+[^507]: Integrà tras la cifra 4 da l’agiunta da la LF dals 3 d’oct. 2008 davart las vaglias contabilisadas, en vigur dapi il 1. da schan. 2010 (AS 2009 3577; BBl 2006 9315).
+[^508]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
+[^509]: Integrà tras la cifra I da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2014 (AS 2013 4111; BBl 2010 6455).
+[^510]: Integrà tras la cifra I da la LF dals 16 da dec. 1994 (AS 1995 1227; BBl 1991 III 1). Versiun tenor la cifra I da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2014 (AS 2013 4111; BBl 2010 6455).
+[^511]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
+[^512]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
+[^513]: Versiun tenor la cifra III da la LF dals 15 da zer. 2018 (revisiun dal dretg da surannaziun), en vigur dapi il 1. da schan. 2020 (AS 2018 5343; BBl 2014 235).
+[^514]: SR 291
+[^515]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
+[^516]: Versiun tenor la cifra I da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2014 (AS 2013 4111; BBl 2010 6455).
 [^517]: Integrà tras la cifra I da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2014 (AS 2013 4111; BBl 2010 6455).
-[^518]: Integrà tras la cifra I da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2014 (AS 2013 4111; BBl 2010 6455).
+[^518]: Versiun tenor la cifra 4 da l’agiunta da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi ils 20 d’oct. 2020 (AS 2020 4005 4145; BBl 2017 399).
 [^519]: Integrà tras la cifra I da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2014 (AS 2013 4111; BBl 2010 6455).
-[^520]: Versiun tenor la cifra I da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2014 (AS 2013 4111; BBl 2010 6455).
-[^521]: Versiun tenor la cifra I da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2014 (AS 2013 4111; BBl 2010 6455).
-[^522]: Integrà tras la cifra I da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2014 (AS 2013 4111; BBl 2010 6455).
-[^523]: Integrà tras la cifra I da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2014 (AS 2013 4111; BBl 2010 6455).
+[^520]: Integrà tras la cifra I da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2014 (AS 2013 4111; BBl 2010 6455).
+[^521]: Integrà tras la cifra I da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2014 (AS 2013 4111; BBl 2010 6455).
+[^522]: Versiun tenor la cifra I da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2014 (AS 2013 4111; BBl 2010 6455).
+[^523]: Versiun tenor la cifra I da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2014 (AS 2013 4111; BBl 2010 6455).
 [^524]: Integrà tras la cifra I da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2014 (AS 2013 4111; BBl 2010 6455).
-[^525]: SR 272
-[^526]: Versiun tenor la cifra I da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2014 (AS 2013 4111; BBl 2010 6455).
-[^527]: Integrà tras la cifra I da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2014 (AS 2013 4111; BBl 2010 6455).
-[^528]: SR 272
+[^525]: Integrà tras la cifra I da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2014 (AS 2013 4111; BBl 2010 6455).
+[^526]: Integrà tras la cifra I da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2014 (AS 2013 4111; BBl 2010 6455).
+[^527]: SR 272
+[^528]: Versiun tenor la cifra I da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2014 (AS 2013 4111; BBl 2010 6455).
 [^529]: Integrà tras la cifra I da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2014 (AS 2013 4111; BBl 2010 6455).
-[^530]: Versiun tenor la cifra I da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2014 (AS 2013 4111; BBl 2010 6455).
+[^530]: SR 272
 [^531]: Integrà tras la cifra I da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2014 (AS 2013 4111; BBl 2010 6455).
 [^532]: Versiun tenor la cifra I da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2014 (AS 2013 4111; BBl 2010 6455).
-[^533]: Versiun tenor la cifra I da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2014 (AS 2013 4111; BBl 2010 6455).
+[^533]: Integrà tras la cifra I da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2014 (AS 2013 4111; BBl 2010 6455).
 [^534]: Versiun tenor la cifra I da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2014 (AS 2013 4111; BBl 2010 6455).
 [^535]: Versiun tenor la cifra I da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2014 (AS 2013 4111; BBl 2010 6455).
 [^536]: Versiun tenor la cifra I da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2014 (AS 2013 4111; BBl 2010 6455).
 [^537]: Versiun tenor la cifra I da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2014 (AS 2013 4111; BBl 2010 6455).
 [^538]: Versiun tenor la cifra I da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2014 (AS 2013 4111; BBl 2010 6455).
-[^539]: SR 220
+[^539]: Versiun tenor la cifra I da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2014 (AS 2013 4111; BBl 2010 6455).
 [^540]: Versiun tenor la cifra I da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2014 (AS 2013 4111; BBl 2010 6455).
-[^541]: Versiun tenor la cifra I da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2014 (AS 2013 4111; BBl 2010 6455).
-[^542]: Versiun tenor la cifra 16 da l’agiunta da la LF da partenadi dals 18 da zer. 2004, en vigur dapi il 1. da schan. 2007 (AS 2005 5685; BBl 2003 1288).
-[^543]: BS 3 3
-[^544]: Versiun tenor la cifra I da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2014 (AS 2013 4111; BBl 2010 6455).
-[^545]: Versiun tenor la cifra I da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2014 (AS 2013 4111; BBl 2010 6455).
-[^546]: SR 272
+[^541]: SR 220
+[^542]: Versiun tenor la cifra I da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2014 (AS 2013 4111; BBl 2010 6455).
+[^543]: Versiun tenor la cifra I da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2014 (AS 2013 4111; BBl 2010 6455).
+[^544]: Versiun tenor la cifra 16 da l’agiunta da la LF da partenadi dals 18 da zer. 2004, en vigur dapi il 1. da schan. 2007 (AS 2005 5685; BBl 2003 1288).
+[^545]: BS 3 3
+[^546]: Versiun tenor la cifra I da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2014 (AS 2013 4111; BBl 2010 6455).
 [^547]: Versiun tenor la cifra I da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2014 (AS 2013 4111; BBl 2010 6455).
-[^548]: Versiun tenor la cifra I da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2014 (AS 2013 4111; BBl 2010 6455).
+[^548]: SR 272
 [^549]: Versiun tenor la cifra I da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2014 (AS 2013 4111; BBl 2010 6455).
-[^550]: SR 220
-[^551]: SR 220
-[^552]: Integrà tras la cifra I da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2014 (AS 2013 4111; BBl 2010 6455).
-[^553]: Versiun tenor la cifra I da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2014 (AS 2013 4111; BBl 2010 6455).
+[^550]: Versiun tenor la cifra I da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2014 (AS 2013 4111; BBl 2010 6455).
+[^551]: Versiun tenor la cifra I da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2014 (AS 2013 4111; BBl 2010 6455).
+[^552]: SR 220
+[^553]: SR 220
 [^554]: Integrà tras la cifra I da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2014 (AS 2013 4111; BBl 2010 6455).
-[^555]: SR 311.0
-[^556]: Versiun tenor la cifra I da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2014 (AS 2013 4111; BBl 2010 6455).
-[^557]: Versiun tenor la cifra I da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2014 (AS 2013 4111; BBl 2010 6455).
-[^558]: Oz: Art. 295c.
-[^559]: Integrà tras la cifra IV da la LF dals 3 d’avr. 1924 (AS 40 391; BBl 1921 I 507). Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^560]: Versiun tenor la cifra II 17 da l’agiunta 1 dal Cudesch da procedura civila dals 19 da dec. 2008, en vigur dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
-[^561]: SR 272
+[^555]: Versiun tenor la cifra I da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2014 (AS 2013 4111; BBl 2010 6455).
+[^556]: Integrà tras la cifra I da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2014 (AS 2013 4111; BBl 2010 6455).
+[^557]: SR 311.0
+[^558]: Versiun tenor la cifra I da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2014 (AS 2013 4111; BBl 2010 6455).
+[^559]: Versiun tenor la cifra I da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2014 (AS 2013 4111; BBl 2010 6455).
+[^560]: Oz: Art. 295c.
+[^561]: Integrà tras la cifra IV da la LF dals 3 d’avr. 1924 (AS 40 391; BBl 1921 I 507). Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^562]: Versiun tenor la cifra II 17 da l’agiunta 1 dal Cudesch da procedura civila dals 19 da dec. 2008, en vigur dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
-[^563]: Versiun tenor la cifra II 17 da l’agiunta 1 dal Cudesch da procedura civila dals 19 da dec. 2008, en vigur dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
-[^564]: SR 210
-[^565]: Versiun da la segunda frasa tenor la cifra II 17 da l’agiunta 1 dal Cudesch da procedura civila dals 19 da dec. 2008, en vigur dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
-[^566]: Abolì tras la cifra I da la LF dals 21 da zer. 2013, cun effect dapi il 1. da schan. 2014 (AS 2013 4111; BBl 2010 6455).
-[^567]: Numeraziun tenor la cifra V da la LF dals 3 d’avr. 1924, en vigur dapi il 1. da schan. 1925 (AS 40 391; BBl 1921 I 507).
-[^568]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^569]: [BS 1 173; AS 1962 789 art. 11 al. 3. AS 1978 688 art. 89 lit. b]
-[^570]: AS 1995 1227; BBl 1991 III 1
-[^571]: SR 210
-[^572]: AS 2000 2531; BBl 1999 9126 9547
-[^573]: AS 2004 4031; BBl 2003 6369 6377
-[^574]: Rectifitgà da la Cumissiun da redacziun da l’AF (art. 58 al. 1 LParl; SR 171.10).
-[^575]: AS 2006 1205; BBl 2001 4202
-[^576]: AS 2010 4921; BBl 2009 7979 7989
-[^577]: AS 2013 4111; BBl 2010 6455
+[^563]: SR 272
+[^564]: Versiun tenor la cifra II 17 da l’agiunta 1 dal Cudesch da procedura civila dals 19 da dec. 2008, en vigur dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^565]: Versiun tenor la cifra II 17 da l’agiunta 1 dal Cudesch da procedura civila dals 19 da dec. 2008, en vigur dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^566]: SR 210
+[^567]: Versiun da la segunda frasa tenor la cifra II 17 da l’agiunta 1 dal Cudesch da procedura civila dals 19 da dec. 2008, en vigur dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^568]: Abolì tras la cifra I da la LF dals 21 da zer. 2013, cun effect dapi il 1. da schan. 2014 (AS 2013 4111; BBl 2010 6455).
+[^569]: Numeraziun tenor la cifra V da la LF dals 3 d’avr. 1924, en vigur dapi il 1. da schan. 1925 (AS 40 391; BBl 1921 I 507).
+[^570]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
+[^571]: [BS 1 173; AS 1962 789 art. 11 al. 3. AS 1978 688 art. 89 lit. b]
+[^572]: AS 1995 1227; BBl 1991 III 1
+[^573]: SR 210
+[^574]: AS 2000 2531; BBl 1999 9126 9547
+[^575]: AS 2004 4031; BBl 2003 6369 6377
+[^576]: Rectifitgà da la Cumissiun da redacziun da l’AF (art. 58 al. 1 LParl; SR 171.10).
+[^577]: AS 2006 1205; BBl 2001 4202
+[^578]: AS 2010 4921; BBl 2009 7979 7989
+[^579]: AS 2013 4111; BBl 2010 6455

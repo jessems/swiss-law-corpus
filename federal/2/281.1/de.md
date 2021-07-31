@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/11/529_488_529"
 title: "Bundesgesetz vom 11. April 1889 über Schuldbetreibung und Konkurs (SchKG)"
 short: "SchKG"
 lang: "de"
-version: "2020-10-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/11/529_488_529/20201020/de/xml/fedlex-data-admin-ch-eli-cc-11-529_488_529-20201020-de-xml-1.xml"
+version: "2021-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/11/529_488_529/20210801/de/xml/fedlex-data-admin-ch-eli-cc-11-529_488_529-20210801-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über Schuldbetreibung und Konkurs
 
 (SchKG)**<sup>[^1]</sup>**
 
-vom 11. April 1889 (Stand am 20. Oktober 2020)
+vom 11. April 1889 (Stand am 1. August 2021)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -2779,13 +2779,42 @@ Die Artikel 8–11, 13, 14 Absatz 2 Ziffern 1, 2 und 4 sowie die Artikel 17–19
 
 <sup>3</sup> Beansprucht die Masse bewegliche Sachen, die sich im Gewahrsam oder Mitgewahrsam eines Dritten befinden, oder Grundstücke, die im Grundbuch auf den Namen eines Dritten eingetragen sind, als Eigentum des Schuldners, so muss sie gegen den Dritten klagen.
 
+#### 3a. Herausgabe kryptobasierter Vermögenswerte
+
+###### Art. 242a[^438]
+
+<sup>1</sup> Die Konkursverwaltung trifft eine Verfügung über die Herausgabe kryptobasierter Vermögenswerte, über die der Gemeinschuldner zum Zeitpunkt der Konkurseröffnung die Verfügungsmacht innehat und die von einem Dritten beansprucht werden.
+
+<sup>2</sup>
+
+Der Anspruch ist begründet, wenn der Gemeinschuldner sich verpflichtet hat, die kryptobasierten Vermögenswerte für den Dritten jederzeit bereitzuhalten und diese:
+
+- a. dem Dritten individuell zugeordnet sind; oder
+- b. einer Gemeinschaft zugeordnet sind und ersichtlich ist, welcher Anteil am Gemeinschaftsvermögen dem Dritten zusteht.
+
+<sup>3</sup> Hält die Konkursverwaltung den Anspruch für unbegründet, so setzt sie dem Dritten eine Frist von 20 Tagen, innert der er beim Gericht am Konkursort Klage einreichen kann. Hält er diese Frist nicht ein, so ist der Anspruch verwirkt.
+
+<sup>4</sup> Die Kosten für die Herausgabe sind von demjenigen zu übernehmen, der diese verlangt. Die Konkursverwaltung kann einen entsprechenden Vorschuss verlangen.
+
+#### 3b. Zugang zu Daten und deren Herausgabe
+
+###### Art. 242b[^439]
+
+<sup>1</sup> Befinden sich Daten in der Verfügungsmacht der Konkursmasse, so kann jeder Dritte, der eine gesetzliche oder vertragliche Berechtigung an den Daten nachweist, je nach Art der Berechtigung den Zugang zu diesen Daten oder deren Herausgabe aus der Verfügungsmacht der Konkursmasse verlangen.
+
+<sup>2</sup> Hält die Konkursverwaltung den Anspruch für unbegründet, so setzt sie dem Dritten eine Frist von 20 Tagen, innert der er beim Gericht am Konkursort Klage einreichen kann. Bis zum rechtskräftigen Entscheid des Gerichts dürfen die Daten nicht vernichtet oder verwertet werden.
+
+<sup>3</sup> Die Kosten für den Zugang zu den Daten oder für deren Herausgabe sind von demjenigen zu übernehmen, der den Zugang verlangt. Die Konkursverwaltung kann einen entsprechenden Vorschuss verlangen.
+
+<sup>4</sup> Vorbehalten bleibt das Auskunftsrecht nach den Datenschutzbestimmungen des Bundes oder der Kantone.
+
 #### 4. Forderungseinzug. <br>Notverkauf
 
 ###### Art. 243
 
 <sup>1</sup> Unbestrittene fällige Guthaben der Masse werden von der Konkursverwaltung, nötigenfalls auf dem Betreibungswege, eingezogen.
 
-<sup>2</sup> Die Konkursverwaltung verwertet ohne Aufschub Gegenstände, die schneller Wertverminderung ausgesetzt sind, einen kostspieligen Unterhalt erfordern oder unverhältnismässig hohe Aufbewahrungskosten verursachen. Zudem kann sie anordnen, dass Wertpapiere und andere Gegenstände, die einen Börsen- oder einen Marktpreis haben, sofort verwertet werden.[^438]
+<sup>2</sup> Die Konkursverwaltung verwertet ohne Aufschub Gegenstände, die schneller Wertverminderung ausgesetzt sind, einen kostspieligen Unterhalt erfordern oder unverhältnismässig hohe Aufbewahrungskosten verursachen. Zudem kann sie anordnen, dass Wertpapiere und andere Gegenstände, die einen Börsen- oder einen Marktpreis haben, sofort verwertet werden.[^440]
 
 <sup>3</sup> Die übrigen Bestandteile der Masse werden verwertet, nachdem die zweite Gläubigerversammlung stattgefunden hat.
 
@@ -2805,7 +2834,7 @@ Die Konkursverwaltung entscheidet über die Anerkennung der Forderungen. Sie ist
 
 ### C. Aufnahme <br>von Amtes <br>wegen
 
-###### Art. 246[^439]
+###### Art. 246[^441]
 
 Die aus dem Grundbuch ersichtlichen Forderungen werden samt dem laufenden Zins in die Konkursforderungen aufgenommen, auch wenn sie nicht eingegeben worden sind.
 
@@ -2813,7 +2842,7 @@ Die aus dem Grundbuch ersichtlichen Forderungen werden samt dem laufenden Zins i
 
 #### 1. Erstellung
 
-###### Art. 247[^440]
+###### Art. 247[^442]
 
 <sup>1</sup> Innert 60 Tagen nach Ablauf der Eingabefrist erstellt die Konkursverwaltung den Plan für die Rangordnung der Gläubiger (Kollokationsplan, Art. 219 und 220).
 
@@ -2835,19 +2864,19 @@ Im Kollokationsplan werden auch die abgewiesenen Forderungen, mit Angabe des Abw
 
 <sup>1</sup> Der Kollokationsplan wird beim Konkursamte zur Einsicht aufgelegt.
 
-<sup>2</sup> Die Konkursverwaltung macht die Auflage[^441] öffentlich bekannt.
+<sup>2</sup> Die Konkursverwaltung macht die Auflage[^443] öffentlich bekannt.
 
 <sup>3</sup> Jedem Gläubiger, dessen Forderung ganz oder teilweise abgewiesen worden ist oder welcher nicht den beanspruchten Rang erhalten hat, wird die Auflage des Kollokationsplanes und die Abweisung seiner Forderung besonders angezeigt.
 
 #### 4. Kollokationsklage
 
-###### Art. 250[^442]
+###### Art. 250[^444]
 
 <sup>1</sup> Ein Gläubiger, der den Kollokationsplan anfechten will, weil seine Forderung ganz oder teilweise abgewiesen oder nicht im beanspruchten Rang zugelassen worden ist, muss innert 20 Tagen nach der öffentlichen Auflage des Kollokationsplanes beim Richter am Konkursort gegen die Masse klagen.
 
 <sup>2</sup> Will er die Zulassung eines anderen Gläubigers oder dessen Rang bestreiten, so muss er die Klage gegen den Gläubiger richten. Heisst der Richter die Klage gut, so dient der Betrag, um den der Anteil des Beklagten an der Konkursmasse herabgesetzt wird, zur Befriedigung des Klägers bis zur vollen Deckung seiner Forderung einschliesslich der Prozesskosten. Ein Überschuss wird nach dem berichtigten Kollokationsplan verteilt.
 
-<sup>3</sup> ...[^443]
+<sup>3</sup> ...[^445]
 
 #### 5. Verspätete <br>Konkurseingaben
 
@@ -2871,9 +2900,9 @@ Im Kollokationsplan werden auch die abgewiesenen Forderungen, mit Angabe des Abw
 
 ###### Art. 252
 
-<sup>1</sup> Nach der Auflage des Kollokationsplanes lädt die Konkursverwaltung die Gläubiger, deren Forderungen nicht bereits rechtskräftig abgewiesen sind, zu einer zweiten Versammlung ein. Die Einladung muss mindestens 20 Tage vor der Versammlung verschickt werden.[^444]
+<sup>1</sup> Nach der Auflage des Kollokationsplanes lädt die Konkursverwaltung die Gläubiger, deren Forderungen nicht bereits rechtskräftig abgewiesen sind, zu einer zweiten Versammlung ein. Die Einladung muss mindestens 20 Tage vor der Versammlung verschickt werden.[^446]
 
-<sup>2</sup> Soll in dieser Versammlung über einen Nachlassvertrag verhandelt werden, so wird dies in der Einladung angezeigt.[^445]
+<sup>2</sup> Soll in dieser Versammlung über einen Nachlassvertrag verhandelt werden, so wird dies in der Einladung angezeigt.[^447]
 
 <sup>3</sup> Ein Mitglied der Konkursverwaltung führt in der Versammlung den Vorsitz. Der Artikel 235 Absätze 3 und 4 findet entsprechende Anwendung.
 
@@ -2887,19 +2916,19 @@ Im Kollokationsplan werden auch die abgewiesenen Forderungen, mit Angabe des Abw
 
 #### 3. Beschlussunfähigkeit
 
-###### Art. 254[^446]
+###### Art. 254[^448]
 
 Ist die Versammlung nicht beschlussfähig, so stellt die Konkursverwaltung dies fest und orientiert die anwesenden Gläubiger über den Stand der Masse. Die bisherige Konkursverwaltung und der Gläubigerausschuss bleiben bis zum Schluss des Verfahrens im Amt.
 
 ### B. Weitere Gläubigerversammlungen
 
-###### Art. 255[^447]
+###### Art. 255[^449]
 
 Weitere Gläubigerversammlungen werden einberufen, wenn ein Viertel der Gläubiger oder der Gläubigerausschuss es verlangt oder wenn die Konkursverwaltung es für notwendig hält.
 
 ### C. Zirkularbeschluss
 
-###### Art. 255a[^448]
+###### Art. 255a[^450]
 
 <sup>1</sup> In dringenden Fällen, oder wenn eine Gläubigerversammlung nicht beschlussfähig gewesen ist, kann die Konkursverwaltung den Gläubigern Anträge auf dem Zirkularweg stellen. Ein Antrag ist angenommen, wenn die Mehrheit der Gläubiger ihm innert der angesetzten Frist ausdrücklich oder stillschweigend zustimmt.
 
@@ -2913,9 +2942,9 @@ Weitere Gläubigerversammlungen werden einberufen, wenn ein Viertel der Gläubig
 
 <sup>2</sup> Verpfändete Vermögensstücke dürfen nur mit Zustimmung der Pfandgläubiger anders als durch Verkauf an öffentlicher Steigerung verwertet werden.
 
-<sup>3</sup> Vermögensgegenstände von bedeutendem Wert und Grundstücke dürfen nur freihändig verkauft werden, wenn die Gläubiger vorher Gelegenheit erhalten haben, höhere Angebote zu machen.[^449]
+<sup>3</sup> Vermögensgegenstände von bedeutendem Wert und Grundstücke dürfen nur freihändig verkauft werden, wenn die Gläubiger vorher Gelegenheit erhalten haben, höhere Angebote zu machen.[^451]
 
-<sup>4</sup> Anfechtungsansprüche nach den Artikeln 286–288 dürfen weder versteigert noch sonstwie veräussert werden.[^450]
+<sup>4</sup> Anfechtungsansprüche nach den Artikeln 286–288 dürfen weder versteigert noch sonstwie veräussert werden.[^452]
 
 ### E. Versteigerung
 
@@ -2931,15 +2960,15 @@ Weitere Gläubigerversammlungen werden einberufen, wenn ein Viertel der Gläubig
 
 #### 2. Zuschlag
 
-###### Art. 258[^451]
+###### Art. 258[^453]
 
 <sup>1</sup> Der Verwertungsgegenstand wird nach dreimaligem Aufruf dem Meistbietenden zugeschlagen.
 
-<sup>2</sup> Für die Verwertung eines Grundstücks gilt Artikel 142 Absätze 1 und 3. Die Gläubiger können zudem beschliessen, dass für die erste Versteigerung ein Mindestangebot festgesetzt wird.[^452]
+<sup>2</sup> Für die Verwertung eines Grundstücks gilt Artikel 142 Absätze 1 und 3. Die Gläubiger können zudem beschliessen, dass für die erste Versteigerung ein Mindestangebot festgesetzt wird.[^454]
 
 #### 3. Steigerungsbedingungen
 
-###### Art. 259[^453]
+###### Art. 259[^455]
 
 Für die Steigerungsbedingungen gelten die Artikel 128, 129, 132*a*, 134–137 und 143 sinngemäss. An die Stelle des Betreibungsamtes tritt die Konkursverwaltung.
 
@@ -2951,7 +2980,7 @@ Für die Steigerungsbedingungen gelten die Artikel 128, 129, 132*a*, 134–137 u
 
 <sup>2</sup> Das Ergebnis dient nach Abzug der Kosten zur Deckung der Forderungen derjenigen Gläubiger, an welche die Abtretung stattgefunden hat, nach dem unter ihnen bestehenden Range. Der Überschuss ist an die Masse abzuliefern.
 
-<sup>3</sup> Verzichtet die Gesamtheit der Gläubiger auf die Geltendmachung und verlangt auch kein Gläubiger die Abtretung, so können solche Ansprüche nach Artikel 256 verwertet werden.[^454]
+<sup>3</sup> Verzichtet die Gesamtheit der Gläubiger auf die Geltendmachung und verlangt auch kein Gläubiger die Abtretung, so können solche Ansprüche nach Artikel 256 verwertet werden.[^456]
 
 ## VI. Verteilung
 
@@ -2963,7 +2992,7 @@ Nach Eingang des Erlöses der ganzen Konkursmasse und nachdem der Kollokationspl
 
 ### B. Verfahrenskosten
 
-###### Art. 262[^455]
+###### Art. 262[^457]
 
 <sup>1</sup> Sämtliche Kosten für Eröffnung und Durchführung des Konkurses sowie für die Aufnahme eines Güterverzeichnisses werden vorab gedeckt.
 
@@ -2995,25 +3024,25 @@ Nach Eingang des Erlöses der ganzen Konkursmasse und nachdem der Kollokationspl
 
 <sup>1</sup> Bei der Verteilung erhält jeder Gläubiger für den ungedeckt bleibenden Betrag seiner Forderung einen Verlustschein. In demselben wird angegeben, ob die Forderung vom Gemeinschuldner anerkannt oder bestritten worden ist. Im ersteren Falle gilt der Verlustschein als Schuldanerkennung im Sinne des Artikels 82.
 
-<sup>2</sup> Der Verlustschein berechtigt zum Arrest und hat die in den Artikeln 149 Absatz 4 und 149*a* bezeichneten Rechtswirkungen. Jedoch kann gestützt auf ihn eine neue Betreibung nur eingeleitet werden, wenn der Schuldner zu neuem Vermögen gekommen ist. Als neues Vermögen gelten auch Werte, über die der Schuldner wirtschaftlich verfügt.[^456]
+<sup>2</sup> Der Verlustschein berechtigt zum Arrest und hat die in den Artikeln 149 Absatz 4 und 149*a* bezeichneten Rechtswirkungen. Jedoch kann gestützt auf ihn eine neue Betreibung nur eingeleitet werden, wenn der Schuldner zu neuem Vermögen gekommen ist. Als neues Vermögen gelten auch Werte, über die der Schuldner wirtschaftlich verfügt.[^458]
 
-<sup>3</sup> ...[^457]
+<sup>3</sup> ...[^459]
 
 #### 2. Feststellung <br>des neuen <br>Vermögens
 
-###### Art. 265a[^458]
+###### Art. 265a[^460]
 
-<sup>1</sup> Erhebt der Schuldner Rechtsvorschlag mit der Begründung, er sei nicht zu neuem Vermögen gekommen, so legt das Betreibungsamt den Rechtsvorschlag dem Richter des Betreibungsortes vor. Dieser hört<br>die Parteien an und entscheidet; gegen den Entscheid ist kein Rechtsmittel zulässig.[^459]
+<sup>1</sup> Erhebt der Schuldner Rechtsvorschlag mit der Begründung, er sei nicht zu neuem Vermögen gekommen, so legt das Betreibungsamt den Rechtsvorschlag dem Richter des Betreibungsortes vor. Dieser hört<br>die Parteien an und entscheidet; gegen den Entscheid ist kein Rechtsmittel zulässig.[^461]
 
 <sup>2</sup> Der Richter bewilligt den Rechtsvorschlag, wenn der Schuldner seine Einkommens- und Vermögensverhältnisse darlegt und glaubhaft macht, dass er nicht zu neuem Vermögen gekommen ist.
 
 <sup>3</sup> Bewilligt der Richter den Rechtsvorschlag nicht, so stellt er den Umfang des neuen Vermögens fest (Art. 265 Abs. 2). Vermögenswerte Dritter, über die der Schuldner wirtschaftlich verfügt, kann der Richter pfändbar erklären, wenn das Recht des Dritten auf einer Handlung beruht, die der Schuldner in der dem Dritten erkennbaren Absicht vorgenommen hat, die Bildung neuen Vermögens zu vereiteln.
 
-<sup>4</sup> Der Schuldner und der Gläubiger können innert 20 Tagen nach der Eröffnung des Entscheides über den Rechtsvorschlag beim Richter des Betreibungsortes Klage auf Bestreitung oder Feststellung des neuen Vermögens einreichen.[^460]
+<sup>4</sup> Der Schuldner und der Gläubiger können innert 20 Tagen nach der Eröffnung des Entscheides über den Rechtsvorschlag beim Richter des Betreibungsortes Klage auf Bestreitung oder Feststellung des neuen Vermögens einreichen.[^462]
 
 #### 3. Ausschluss der Konkurseröffnung auf <br>Antrag des <br>Schuldners
 
-###### Art. 265b[^461]
+###### Art. 265b[^463]
 
 Widersetzt sich der Schuldner einer Betreibung, indem er bestreitet, neues Vermögen zu besitzen, so kann er während der Dauer dieser Betreibung nicht selbst die Konkurseröffnung (Art. 191) beantragen.
 
@@ -3023,7 +3052,7 @@ Widersetzt sich der Schuldner einer Betreibung, indem er bestreitet, neues Verm�
 
 <sup>1</sup> Abschlagsverteilungen können vorgenommen werden, sobald die Frist zur Anfechtung des Kollokationsplanes abgelaufen ist.
 
-<sup>2</sup> Artikel 263 gilt sinngemäss.[^462]
+<sup>2</sup> Artikel 263 gilt sinngemäss.[^464]
 
 ### G. Nicht <br>eingegebene Forderungen
 
@@ -3051,7 +3080,7 @@ Die Forderungen derjenigen Gläubiger, welche am Konkurse nicht teilgenommen hab
 
 <sup>1</sup> Werden nach Schluss des Konkursverfahrens Vermögensstücke entdeckt, welche zur Masse gehörten, aber nicht zu derselben gezogen wurden, so nimmt das Konkursamt dieselben in Besitz und besorgt ohne weitere Förmlichkeit die Verwertung und die Verteilung des Erlöses an die zu Verlust gekommenen Gläubiger nach deren Rangordnung.
 
-<sup>2</sup> Auf gleiche Weise verfährt das Konkursamt mit hinterlegten Beträgen, die frei werden oder nach zehn Jahren nicht bezogen worden sind.[^463]
+<sup>2</sup> Auf gleiche Weise verfährt das Konkursamt mit hinterlegten Beträgen, die frei werden oder nach zehn Jahren nicht bezogen worden sind.[^465]
 
 <sup>3</sup> Handelt es sich um einen zweifelhaften Rechtsanspruch, so bringt das Konkursamt den Fall durch öffentliche Bekanntmachung oder briefliche Mitteilung zur Kenntnis der Konkursgläubiger, und es finden die Bestimmungen des Artikels 260 entsprechende Anwendung.
 
@@ -3059,7 +3088,7 @@ Die Forderungen derjenigen Gläubiger, welche am Konkurse nicht teilgenommen hab
 
 ###### Art. 270
 
-<sup>1</sup> Das Konkursverfahren soll innert einem Jahr nach der Eröffnung des Konkurses durchgeführt sein.[^464]
+<sup>1</sup> Das Konkursverfahren soll innert einem Jahr nach der Eröffnung des Konkurses durchgeführt sein.[^466]
 
 <sup>2</sup> Diese Frist kann nötigenfalls durch die Aufsichtsbehörde verlängert werden.
 
@@ -3071,26 +3100,26 @@ Die Forderungen derjenigen Gläubiger, welche am Konkurse nicht teilgenommen hab
 
 <sup>1</sup>
 
-Der Gläubiger kann für eine fällige Forderung, soweit diese nicht durch ein Pfand gedeckt ist, Vermögensstücke des Schuldners, die sich in der Schweiz befinden, mit Arrest belegen lassen:[^465]
+Der Gläubiger kann für eine fällige Forderung, soweit diese nicht durch ein Pfand gedeckt ist, Vermögensstücke des Schuldners, die sich in der Schweiz befinden, mit Arrest belegen lassen:[^467]
 
 - 1. wenn der Schuldner keinen festen Wohnsitz hat;
 - 2. wenn der Schuldner in der Absicht, sich der Erfüllung seiner Verbindlichkeiten zu entziehen, Vermögensgegenstände beiseite schafft, sich flüchtig macht oder Anstalten zur Flucht trifft;
 - 3. wenn der Schuldner auf der Durchreise begriffen ist oder zu den Personen gehört, welche Messen und Märkte besuchen, für Forderungen, die ihrer Natur nach sofort zu erfüllen sind;
-- 4.[^466] wenn der Schuldner nicht in der Schweiz wohnt, kein anderer Arrestgrund gegeben ist, die Forderung aber einen genügenden Bezug zur Schweiz aufweist oder auf einer Schuldanerkennung im Sinne von Artikel 82 Absatz 1 beruht;
-- 5.[^467] wenn der Gläubiger gegen den Schuldner einen provisorischen oder einen definitiven Verlustschein besitzt;
-- 6.[^468] wenn der Gläubiger gegen den Schuldner einen definitiven Rechtsöffnungstitel besitzt.
+- 4.[^468] wenn der Schuldner nicht in der Schweiz wohnt, kein anderer Arrestgrund gegeben ist, die Forderung aber einen genügenden Bezug zur Schweiz aufweist oder auf einer Schuldanerkennung im Sinne von Artikel 82 Absatz 1 beruht;
+- 5.[^469] wenn der Gläubiger gegen den Schuldner einen provisorischen oder einen definitiven Verlustschein besitzt;
+- 6.[^470] wenn der Gläubiger gegen den Schuldner einen definitiven Rechtsöffnungstitel besitzt.
 
 <sup>2</sup> In den unter den Ziffern 1 und 2 genannten Fällen kann der Arrest auch für eine nicht verfallene Forderung verlangt werden; derselbe bewirkt gegenüber dem Schuldner die Fälligkeit der Forderung.
 
-<sup>3</sup> Im unter Absatz 1 Ziffer 6 genannten Fall entscheidet das Gericht bei ausländischen Entscheiden, die nach dem Übereinkommen vom 30. Oktober 2007[^469] über die gerichtliche Zuständigkeit und die Anerkennung und Vollstreckung von Entscheidungen in Zivil- und Handelssachen zu vollstrecken sind, auch über deren Vollstreckbarkeit.[^470]
+<sup>3</sup> Im unter Absatz 1 Ziffer 6 genannten Fall entscheidet das Gericht bei ausländischen Entscheiden, die nach dem Übereinkommen vom 30. Oktober 2007[^471] über die gerichtliche Zuständigkeit und die Anerkennung und Vollstreckung von Entscheidungen in Zivil- und Handelssachen zu vollstrecken sind, auch über deren Vollstreckbarkeit.[^472]
 
 ## B. Arrestbewilligung
 
-###### Art. 272[^471]
+###### Art. 272[^473]
 
 <sup>1</sup>
 
-Der Arrest wird vom Gericht am Betreibungsort oder am Ort, wo die Vermögensgegenstände sich befinden, bewilligt, wenn der Gläubiger glaubhaft macht, dass:[^472]
+Der Arrest wird vom Gericht am Betreibungsort oder am Ort, wo die Vermögensgegenstände sich befinden, bewilligt, wenn der Gläubiger glaubhaft macht, dass:[^474]
 
 - 1. seine Forderung besteht;
 - 2. ein Arrestgrund vorliegt;
@@ -3100,7 +3129,7 @@ Der Arrest wird vom Gericht am Betreibungsort oder am Ort, wo die Vermögensgege
 
 ## C. Haftung für <br>Arrestschaden
 
-###### Art. 273[^473]
+###### Art. 273[^475]
 
 <sup>1</sup> Der Gläubiger haftet sowohl dem Schuldner als auch Dritten für den aus einem ungerechtfertigten Arrest erwachsenden Schaden. Der Richter kann ihn zu einer Sicherheitsleistung verpflichten.
 
@@ -3110,7 +3139,7 @@ Der Arrest wird vom Gericht am Betreibungsort oder am Ort, wo die Vermögensgege
 
 ###### Art. 274
 
-<sup>1</sup> Das Gericht beauftragt den Betreibungsbeamten oder einen anderen Beamten oder Angestellten mit dem Vollzug des Arrestes und stellt ihm den Arrestbefehl zu.[^474]
+<sup>1</sup> Das Gericht beauftragt den Betreibungsbeamten oder einen anderen Beamten oder Angestellten mit dem Vollzug des Arrestes und stellt ihm den Arrestbefehl zu.[^476]
 
 <sup>2</sup>
 
@@ -3124,7 +3153,7 @@ Der Arrestbefehl enthält:
 
 ## E. Arrestvollzug
 
-###### Art. 275[^475]
+###### Art. 275[^477]
 
 Die Artikel 91–109 über die Pfändung gelten sinngemäss für den Arrestvollzug.
 
@@ -3134,35 +3163,35 @@ Die Artikel 91–109 über die Pfändung gelten sinngemäss für den Arrestvollz
 
 <sup>1</sup> Der mit dem Vollzug betraute Beamte oder Angestellte verfasst die Arresturkunde, indem er auf dem Arrestbefehl die Vornahme des Arrestes mit Angabe der Arrestgegenstände und ihrer Schätzung bescheinigt, und übermittelt dieselbe sofort dem Betreibungsamte.
 
-<sup>2</sup> Das Betreibungsamt stellt dem Gläubiger und dem Schuldner sofort eine Abschrift der Arresturkunde zu und benachrichtigt Dritte, die durch den Arrest in ihren Rechten betroffen werden.[^476]
+<sup>2</sup> Das Betreibungsamt stellt dem Gläubiger und dem Schuldner sofort eine Abschrift der Arresturkunde zu und benachrichtigt Dritte, die durch den Arrest in ihren Rechten betroffen werden.[^478]
 
 ## G. Sicherheitsleistung des <br>Schuldners
 
 ###### Art. 277
 
-Die Arrestgegenstände werden dem Schuldner zur freien Verfügung überlassen, sofern er Sicherheit leistet, dass im Falle der Pfändung oder der Konkurseröffnung die Arrestgegenstände oder an ihrer Stelle andere Vermögensstücke von gleichem Werte vorhanden sein werden. Die Sicherheit ist durch Hinterlegung, durch Solidarbürgschaft oder durch eine andere gleichwertige Sicherheit zu leisten.[^477]
+Die Arrestgegenstände werden dem Schuldner zur freien Verfügung überlassen, sofern er Sicherheit leistet, dass im Falle der Pfändung oder der Konkurseröffnung die Arrestgegenstände oder an ihrer Stelle andere Vermögensstücke von gleichem Werte vorhanden sein werden. Die Sicherheit ist durch Hinterlegung, durch Solidarbürgschaft oder durch eine andere gleichwertige Sicherheit zu leisten.[^479]
 
 ## H. Einsprache <br>gegen den <br>Arrestbefehl
 
-###### Art. 278[^478]
+###### Art. 278[^480]
 
 <sup>1</sup> Wer durch einen Arrest in seinen Rechten betroffen ist, kann innert zehn Tagen, nachdem er von dessen Anordnung Kenntnis erhalten hat, beim Gericht Einsprache erheben.
 
 <sup>2</sup> Das Gericht gibt den Beteiligten Gelegenheit zur Stellungnahme und entscheidet ohne Verzug.
 
-<sup>3</sup> Der Einspracheentscheid kann mit Beschwerde nach der ZPO[^479] angefochten werden. Vor der Rechtsmittelinstanz können neue Tatsachen geltend gemacht werden.
+<sup>3</sup> Der Einspracheentscheid kann mit Beschwerde nach der ZPO[^481] angefochten werden. Vor der Rechtsmittelinstanz können neue Tatsachen geltend gemacht werden.
 
 <sup>4</sup> Einsprache und Beschwerde hemmen die Wirkung des Arrestes nicht.
 
 ## I. Arrestprosequierung
 
-###### Art. 279[^480]
+###### Art. 279[^482]
 
 <sup>1</sup> Hat der Gläubiger nicht schon vor der Bewilligung des Arrestes Betreibung eingeleitet oder Klage eingereicht, so muss er dies innert zehn Tagen nach Zustellung der Arresturkunde tun.
 
-<sup>2</sup> Erhebt der Schuldner Rechtsvorschlag, so muss der Gläubiger innert zehn Tagen, nachdem ihm das Gläubigerdoppel des Zahlungsbefehls zugestellt worden ist, Rechtsöffnung verlangen oder Klage auf Anerkennung seiner Forderung einreichen. Wird er im Rechtsöffnungsverfahren abgewiesen, so muss er die Klage innert zehn Tagen nach Eröffnung des Entscheids[^481] einreichen.[^482]
+<sup>2</sup> Erhebt der Schuldner Rechtsvorschlag, so muss der Gläubiger innert zehn Tagen, nachdem ihm das Gläubigerdoppel des Zahlungsbefehls <br><br><br><br><br><br>zugestellt worden ist, Rechtsöffnung verlangen oder Klage auf Anerkennung seiner Forderung einreichen. Wird er im Rechtsöffnungsverfahren abgewiesen, so muss er die Klage innert zehn Tagen nach Eröffnung des Entscheids[^483] einreichen.[^484]
 
-<sup>3</sup> Hat der Schuldner keinen Rechtsvorschlag erhoben, so muss der Gläubiger innert 20 Tagen, nachdem ihm das Gläubigerdoppel des Zahlungsbefehls zugestellt worden ist, das Fortsetzungsbegehren stellen. Wird der Rechtsvorschlag nachträglich beseitigt, so beginnt die Frist mit der rechtskräftigen Beseitigung des Rechtsvorschlags. Die Betreibung wird, je nach der Person des Schuldners, auf dem Weg der Pfändung oder des Konkurses fortgesetzt.[^483]
+<sup>3</sup> Hat der Schuldner keinen Rechtsvorschlag erhoben, so muss der Gläubiger innert 20 Tagen, nachdem ihm das Gläubigerdoppel des Zahlungsbefehls zugestellt worden ist, das Fortsetzungsbegehren stellen. Wird der Rechtsvorschlag nachträglich beseitigt, so beginnt die Frist mit der rechtskräftigen Beseitigung des Rechtsvorschlags. Die Betreibung wird, je nach der Person des Schuldners, auf dem Weg der Pfändung oder des Konkurses fortgesetzt.[^485]
 
 <sup>4</sup> Hat der Gläubiger seine Forderung ohne vorgängige Betreibung gerichtlich eingeklagt, so muss er die Betreibung innert zehn Tagen nach Eröffnung des Entscheids einleiten.
 
@@ -3171,11 +3200,11 @@ Die Arrestgegenstände werden dem Schuldner zur freien Verfügung überlassen, s
 Die Fristen dieses Artikels laufen nicht:
 
 - 1. während des Einspracheverfahrens und bei Weiterziehung des Einsprachenentscheides;
-- 2. während des Verfahrens auf Vollstreckbarerklärung nach dem Übereinkommen vom 30. Oktober 2007[^484] über die gerichtliche Zuständigkeit und die Anerkennung und Vollstreckung von Entscheidungen in Zivil- und Handelssachen und bei Weiterziehung des Entscheides über die Vollstreckbarerklärung.[^485]
+- 2. während des Verfahrens auf Vollstreckbarerklärung nach dem Übereinkommen vom 30. Oktober 2007[^486] über die gerichtliche Zuständigkeit und die Anerkennung und Vollstreckung von Entscheidungen in Zivil- und Handelssachen und bei Weiterziehung des Entscheides über die Vollstreckbarerklärung.[^487]
 
 ## K. Dahinfallen
 
-###### Art. 280[^486]
+###### Art. 280[^488]
 
 Der Arrest fällt dahin, wenn der Gläubiger:
 
@@ -3195,13 +3224,13 @@ Der Arrest fällt dahin, wenn der Gläubiger:
 
 # Neunter Titel: Besondere Bestimmungen über Miete und Pacht
 
-###### Art. 282[^487]
+###### Art. 282[^489]
 
 ## Retentionsverzeichnis
 
 ###### Art. 283
 
-<sup>1</sup> Vermieter und Verpächter von Geschäftsräumen können, auch wenn die Betreibung nicht angehoben ist, zur einstweiligen Wahrung ihres Retentionsrechtes (Art. 268 ff. und 299*c* OR[^488]) die Hilfe des Betreibungsamtes in Anspruch nehmen.[^489]
+<sup>1</sup> Vermieter und Verpächter von Geschäftsräumen können, auch wenn die Betreibung nicht angehoben ist, zur einstweiligen Wahrung ihres Retentionsrechtes (Art. 268 ff. und 299*c* OR[^490]) die Hilfe des Betreibungsamtes in Anspruch nehmen.[^491]
 
 <sup>2</sup> Ist Gefahr im Verzuge, so kann die Hilfe der Polizei oder der Gemeindebehörde nachgesucht werden.
 
@@ -3211,15 +3240,15 @@ Der Arrest fällt dahin, wenn der Gläubiger:
 
 ###### Art. 284
 
-Wurden Gegenstände heimlich oder gewaltsam fortgeschafft, so können dieselben in den ersten zehn Tagen nach der Fortschaffung mit Hilfe der Polizeigewalt in die vermieteten oder verpachteten Räumlichkeiten zurückgebracht werden. Rechte gutgläubiger Dritter bleiben vorbehalten. Über streitige Fälle entscheidet der Richter.[^490]
+Wurden Gegenstände heimlich oder gewaltsam fortgeschafft, so können dieselben in den ersten zehn Tagen nach der Fortschaffung mit Hilfe der Polizeigewalt in die vermieteten oder verpachteten Räumlichkeiten zurückgebracht werden. Rechte gutgläubiger Dritter bleiben vorbehalten. Über streitige Fälle entscheidet der Richter.[^492]
 
-# Neunter Titel<sup>bis</sup>:[^491] Besondere Bestimmungen bei Trustverhältnissen
+# Neunter Titel<sup>bis</sup>:[^493] Besondere Bestimmungen bei Trustverhältnissen
 
 ## A. Betreibung für Schulden eines Trustvermögens
 
 ###### Art. 284a
 
-<sup>1</sup> Haftet für die Schuld das Vermögen eines Trusts im Sinne von Kapitel 9*a* des Bundesgesetzes vom 18. Dezember 1987[^492] über das Internationale Privatrecht (IPRG), so ist die Betreibung gegen einen Trustee als Vertreter des Trusts zu richten.
+<sup>1</sup> Haftet für die Schuld das Vermögen eines Trusts im Sinne von Kapitel 9*a* des Bundesgesetzes vom 18. Dezember 1987[^494] über das Internationale Privatrecht (IPRG), so ist die Betreibung gegen einen Trustee als Vertreter des Trusts zu richten.
 
 <sup>2</sup> Betreibungsort ist der Sitz des Trusts nach Artikel 21 Absatz 3 IPRG. Befindet sich der bezeichnete Ort der Verwaltung nicht in der Schweiz, so ist der Trust an dem Ort zu betreiben, an dem er tatsächlich verwaltet wird.
 
@@ -3231,22 +3260,22 @@ Wurden Gegenstände heimlich oder gewaltsam fortgeschafft, so können dieselben 
 
 Im Konkurs eines Trustees wird nach Abzug seiner Ansprüche gegen das Trustvermögen dieses aus der Konkursmasse ausgeschieden.
 
-# Zehnter Titel: Anfechtung[^493]
+# Zehnter Titel: Anfechtung[^495]
 
-## A. Grundsätze[^494]
+## A. Grundsätze[^496]
 
 ###### Art. 285
 
-<sup>1</sup> Mit der Anfechtung sollen Vermögenswerte der Zwangsvollstreckung zugeführt werden, die ihr durch eine Rechtshandlung nach den Artikeln 286–288 entzogen worden sind.[^495]
+<sup>1</sup> Mit der Anfechtung sollen Vermögenswerte der Zwangsvollstreckung zugeführt werden, die ihr durch eine Rechtshandlung nach den Artikeln 286–288 entzogen worden sind.[^497]
 
 <sup>2</sup>
 
-Zur Anfechtung sind berechtigt:[^496]
+Zur Anfechtung sind berechtigt:[^498]
 
-- 1.[^497] jeder Gläubiger, der einen provisorischen oder definitiven Pfändungsverlustschein erhalten hat;
+- 1.[^499] jeder Gläubiger, der einen provisorischen oder definitiven Pfändungsverlustschein erhalten hat;
 - 2. die Konkursverwaltung oder, nach Massgabe der Artikel 260 und 269 Absatz 3, jeder einzelne Konkursgläubiger.
 
-<sup>3</sup> Nicht anfechtbar sind Rechtshandlungen, die während einer Nachlassstundung stattgefunden haben, sofern sie von einem Nachlassgericht oder von einem Gläubigerausschuss (Art. 295*a*) genehmigt worden sind.[^498]
+<sup>3</sup> Nicht anfechtbar sind Rechtshandlungen, die während einer Nachlassstundung stattgefunden haben, sofern sie von einem Nachlassgericht oder von einem Gläubigerausschuss (Art. 295*a*) genehmigt worden sind.[^500]
 
 ## B. Arten
 
@@ -3254,16 +3283,16 @@ Zur Anfechtung sind berechtigt:[^496]
 
 ###### Art. 286
 
-<sup>1</sup> Anfechtbar sind mit Ausnahme üblicher Gelegenheitsgeschenke alle Schenkungen und unentgeltlichen Verfügungen, die der Schuldner innerhalb des letzten Jahres vor der Pfändung oder Konkurseröffnung vorgenommen hat.[^499]
+<sup>1</sup> Anfechtbar sind mit Ausnahme üblicher Gelegenheitsgeschenke alle Schenkungen und unentgeltlichen Verfügungen, die der Schuldner innerhalb des letzten Jahres vor der Pfändung oder Konkurseröffnung vorgenommen hat.[^501]
 
 <sup>2</sup>
 
 Den Schenkungen sind gleichgestellt:
 
 - 1. Rechtsgeschäfte, bei denen der Schuldner eine Gegenleistung angenommen hat, die zu seiner eigenen Leistung in einem Missverhältnisse steht;
-- 2.[^500] Rechtsgeschäfte, durch die der Schuldner für sich oder für einen Dritten eine Leibrente, eine Pfrund, eine Nutzniessung oder ein Wohnrecht erworben hat.
+- 2.[^502] Rechtsgeschäfte, durch die der Schuldner für sich oder für einen Dritten eine Leibrente, eine Pfrund, eine Nutzniessung oder ein Wohnrecht erworben hat.
 
-<sup>3</sup> Bei der Anfechtung einer Handlung zugunsten einer nahestehenden Person des Schuldners trägt diese die Beweislast dafür, dass kein Missverhältnis zwischen Leistung und Gegenleistung vorliegt. Als nahestehende Personen gelten auch Gesellschaften eines Konzerns.[^501]
+<sup>3</sup> Bei der Anfechtung einer Handlung zugunsten einer nahestehenden Person des Schuldners trägt diese die Beweislast dafür, dass kein Missverhältnis zwischen Leistung und Gegenleistung vorliegt. Als nahestehende Personen gelten auch Gesellschaften eines Konzerns.[^503]
 
 ### 2. Überschuldungsanfechtung
 
@@ -3271,32 +3300,32 @@ Den Schenkungen sind gleichgestellt:
 
 <sup>1</sup>
 
-Die folgenden Rechtshandlungen sind anfechtbar, wenn der Schuldner sie innerhalb des letzten Jahres vor der Pfändung oder Konkurseröffnung vorgenommen hat und im Zeitpunkt der Vornahme bereits überschuldet war:[^502]
+Die folgenden Rechtshandlungen sind anfechtbar, wenn der Schuldner sie innerhalb des letzten Jahres vor der Pfändung oder Konkurseröffnung vorgenommen hat und im Zeitpunkt der Vornahme bereits überschuldet war:[^504]
 
-- 1.[^503] Bestellung von Sicherheiten für bereits bestehende Verbindlichkeiten, zu deren Sicherstellung der Schuldner nicht schon früher verpflichtet war;
+- 1.[^505] Bestellung von Sicherheiten für bereits bestehende Verbindlichkeiten, zu deren Sicherstellung der Schuldner nicht schon früher verpflichtet war;
 - 2. Tilgung einer Geldschuld auf andere Weise als durch Barschaft oder durch anderweitige übliche Zahlungsmittel;
 - 3. Zahlung einer nicht verfallenen Schuld.
 
-<sup>2</sup> Die Anfechtung ist indessen ausgeschlossen, wenn der Begünstigte beweist, dass er die Überschuldung des Schuldners nicht gekannt hat und auch nicht hätte kennen müssen.[^504]
+<sup>2</sup> Die Anfechtung ist indessen ausgeschlossen, wenn der Begünstigte beweist, dass er die Überschuldung des Schuldners nicht gekannt hat und auch nicht hätte kennen müssen.[^506]
 
 <sup>3</sup>
 
 Die Anfechtung ist insbesondere ausgeschlossen, wenn Effekten, Bucheffekten oder andere an einem repräsentativen Markt gehandelte Finanzinstrumente als Sicherheit bestellt wurden und der Schuldner sich bereits früher:
 
 - 1. verpflichtet hat, die Sicherheit bei Änderungen im Wert der Sicherheit oder im Betrag der gesicherten Verbindlichkeit aufzustocken; oder
-- 2. das Recht einräumen liess, eine Sicherheit durch eine Sicherheit gleichen Werts zu ersetzen.[^505]
+- 2. das Recht einräumen liess, eine Sicherheit durch eine Sicherheit gleichen Werts zu ersetzen.[^507]
 
 ### 3. Absichtsanfechtung
 
-###### Art. 288[^506]
+###### Art. 288[^508]
 
 <sup>1</sup> Anfechtbar sind endlich alle Rechtshandlungen, welche der Schuldner innerhalb der letzten fünf Jahre vor der Pfändung oder Konkurseröffnung in der dem andern Teile erkennbaren Absicht vorgenommen hat, seine Gläubiger zu benachteiligen oder einzelne Gläubiger zum Nachteil anderer zu begünstigen.
 
-<sup>2</sup> Bei der Anfechtung einer Handlung zugunsten einer nahestehenden Person des Schuldners trägt diese die Beweislast dafür, dass sie die Benachteiligungsabsicht nicht erkennen konnte. Als nahestehende Personen gelten auch Gesellschaften eines Konzerns.[^507]
+<sup>2</sup> Bei der Anfechtung einer Handlung zugunsten einer nahestehenden Person des Schuldners trägt diese die Beweislast dafür, dass sie die Benachteiligungsabsicht nicht erkennen konnte. Als nahestehende Personen gelten auch Gesellschaften eines Konzerns.[^509]
 
 ### 4. Berechnung <br>der Fristen
 
-###### Art. 288a[^508]
+###### Art. 288a[^510]
 
 Bei den Fristen der Artikel 286–288 werden nicht mitberechnet:
 
@@ -3308,13 +3337,13 @@ Bei den Fristen der Artikel 286–288 werden nicht mitberechnet:
 
 ### 1. Gerichtsstand
 
-###### Art. 289[^509]
+###### Art. 289[^511]
 
 Die Anfechtungsklage ist beim Richter am Wohnsitz des Beklagten einzureichen. Hat der Beklagte keinen Wohnsitz in der Schweiz, so kann die Klage beim Richter am Ort der Pfändung oder des Konkurses eingereicht werden.
 
 ### 2. Passivlegitimation
 
-###### Art. 290[^510]
+###### Art. 290[^512]
 
 Die Anfechtungsklage richtet sich gegen die Personen, die mit dem Schuldner die anfechtbaren Rechtsgeschäfte abgeschlossen haben oder von ihm in anfechtbarer Weise begünstigt worden sind, sowie gegen ihre Erben oder andere Gesamtnachfolger und gegen bösgläubige Dritte. Die Rechte gutgläubiger Dritter werden durch die Anfechtungsklage nicht berührt.
 
@@ -3330,7 +3359,7 @@ Die Anfechtungsklage richtet sich gegen die Personen, die mit dem Schuldner die 
 
 ## E. Verjährung
 
-###### Art. 292[^511]
+###### Art. 292[^513]
 
 <sup>1</sup>
 
@@ -3340,15 +3369,15 @@ Das Anfechtungsrecht verjährt:
 - 2. nach Ablauf von drei Jahren seit der Konkurseröffnung (Art. 285 Abs. 2 Ziff. 2);
 - 3. nach Ablauf von drei Jahren seit Bestätigung des Nachlassvertrages mit Vermögensabtretung.
 
-<sup>2</sup> Bei der Anerkennung eines ausländischen Konkursdekretes wird die Zeit zwischen dem Anerkennungsantrag und der Publikation nach Artikel 169 IPRG[^512] nicht mitberechnet.
+<sup>2</sup> Bei der Anerkennung eines ausländischen Konkursdekretes wird die Zeit zwischen dem Anerkennungsantrag und der Publikation nach Artikel 169 IPRG[^514] nicht mitberechnet.
 
-# Elfter Titel:[^513] Nachlassverfahren
+# Elfter Titel:[^515] Nachlassverfahren
 
 ## I. Nachlassstundung
 
 ### A. Einleitung
 
-###### Art. 293[^514]
+###### Art. 293[^516]
 
 Das Nachlassverfahren wird eingeleitet durch:
 
@@ -3360,17 +3389,17 @@ Das Nachlassverfahren wird eingeleitet durch:
 
 #### 1. Bewilligung
 
-###### Art. 293a[^515]
+###### Art. 293a[^517]
 
 <sup>1</sup> Das Nachlassgericht bewilligt unverzüglich eine provisorische Stundung und trifft von Amtes wegen weitere Massnahmen, die zur Erhaltung des schuldnerischen Vermögens notwendig sind. Die provisorische Stundung kann vom Nachlassgericht auf Antrag verlängert werden.
 
-<sup>2</sup> Die Dauer der provisorischen Stundung darf vier Monate nicht überschreiten. Auf Antrag des Sachwalters oder, wenn kein solcher eingesetzt wurde, des Schuldners kann die provisorische Stundung in begründeten Fällen um höchstens vier Monate verlängert werden.[^516]
+<sup>2</sup> Die Dauer der provisorischen Stundung darf vier Monate nicht überschreiten. Auf Antrag des Sachwalters oder, wenn kein solcher eingesetzt wurde, des Schuldners kann die provisorische Stundung in begründeten Fällen um höchstens vier Monate verlängert werden.[^518]
 
 <sup>3</sup> Besteht offensichtlich keine Aussicht auf Sanierung oder Bestätigung eines Nachlassvertrages, so eröffnet das Nachlassgericht von Amtes wegen den Konkurs.
 
 #### 2. Provisorischer Sachwalter
 
-###### Art. 293b[^517]
+###### Art. 293b[^519]
 
 <sup>1</sup> Zur näheren Prüfung der Aussicht auf Sanierung oder Bestätigung eines Nachlassvertrages setzt das Nachlassgericht einen oder mehrere provisorische Sachwalter ein. Artikel 295 gilt sinngemäss.
 
@@ -3378,7 +3407,7 @@ Das Nachlassverfahren wird eingeleitet durch:
 
 #### 3. Wirkungen der provisorischen Stundung
 
-###### Art. 293c[^518]
+###### Art. 293c[^520]
 
 <sup>1</sup> Die provisorische Stundung hat die gleichen Wirkungen wie eine definitive Stundung.
 
@@ -3393,7 +3422,7 @@ In begründeten Fällen kann auf die öffentliche Bekanntmachung bis zur Beendig
 
 #### 4. Rechtsmittel
 
-###### Art. 293d[^519]
+###### Art. 293d[^521]
 
 Die Bewilligung der provisorischen Stundung und die Einsetzung des provisorischen Sachwalters sind nicht anfechtbar.
 
@@ -3401,7 +3430,7 @@ Die Bewilligung der provisorischen Stundung und die Einsetzung des provisorische
 
 #### 1. Verhandlung und Entscheid
 
-###### Art. 294[^520]
+###### Art. 294[^522]
 
 <sup>1</sup> Ergibt sich während der provisorischen Stundung, dass Aussicht auf Sanierung oder Bestätigung eines Nachlassvertrages besteht, so bewilligt das Nachlassgericht die Stundung definitiv für weitere vier bis sechs Monate; es entscheidet von Amtes wegen vor Ablauf der provisorischen Stundung.
 
@@ -3411,7 +3440,7 @@ Die Bewilligung der provisorischen Stundung und die Einsetzung des provisorische
 
 #### 2. Sachwalter
 
-###### Art. 295[^521]
+###### Art. 295[^523]
 
 <sup>1</sup> Das Nachlassgericht ernennt einen oder mehrere Sachwalter.
 
@@ -3428,7 +3457,7 @@ Dem Sachwalter stehen insbesondere folgende Aufgaben zu:
 
 #### 3. Gläubigerausschuss
 
-###### Art. 295a[^522]
+###### Art. 295a[^524]
 
 <sup>1</sup> Wo es die Umstände erfordern, setzt das Nachlassgericht einen Gläubigerausschuss ein; verschiedene Gläubigerkategorien müssen darin angemessen vertreten sein.
 
@@ -3438,7 +3467,7 @@ Dem Sachwalter stehen insbesondere folgende Aufgaben zu:
 
 #### 4. Verlängerung der Stundung
 
-###### Art. 295b[^523]
+###### Art. 295b[^525]
 
 <sup>1</sup> Auf Antrag des Sachwalters kann die Stundung auf zwölf, in besonders komplexen Fällen auf höchstens 24 Monate verlängert werden.
 
@@ -3448,31 +3477,31 @@ Dem Sachwalter stehen insbesondere folgende Aufgaben zu:
 
 #### 5. Rechtsmittel
 
-###### Art. 295c[^524]
+###### Art. 295c[^526]
 
-<sup>1</sup> Der Schuldner und die Gläubiger können den Entscheid des Nachlassgerichts mit Beschwerde nach der ZPO[^525] anfechten.
+<sup>1</sup> Der Schuldner und die Gläubiger können den Entscheid des Nachlassgerichts mit Beschwerde nach der ZPO[^527] anfechten.
 
 <sup>2</sup> Der Beschwerde gegen die Bewilligung der Nachlassstundung kann keine aufschiebende Wirkung erteilt werden.
 
 #### 6. Öffentliche <br>Bekanntmachung
 
-###### Art. 296[^526]
+###### Art. 296[^528]
 
 Die Bewilligung der Stundung wird durch das Nachlassgericht öffentlich bekannt gemacht und dem Betreibungs-, dem Handelsregister- und dem Grundbuchamt unverzüglich mitgeteilt. Die Nachlassstundung ist spätestens zwei Tage nach Bewilligung im Grundbuch anzumerken.
 
 #### 7. Aufhebung
 
-###### Art. 296a[^527]
+###### Art. 296a[^529]
 
 <sup>1</sup> Gelingt die Sanierung vor Ablauf der Stundung, so hebt das Nachlassgericht die Nachlassstundung von Amtes wegen auf. Artikel 296 gilt sinngemäss.
 
 <sup>2</sup> Der Schuldner und gegebenenfalls der antragstellende Gläubiger sind zu einer Verhandlung vorzuladen. Der Sachwalter erstattet mündlich oder schriftlich Bericht. Das Gericht kann weitere Gläubiger anhören.
 
-<sup>3</sup> Der Entscheid über die Aufhebung kann mit Beschwerde nach der ZPO[^528] angefochten werden.
+<sup>3</sup> Der Entscheid über die Aufhebung kann mit Beschwerde nach der ZPO[^530] angefochten werden.
 
 #### 8. Konkurseröffnung
 
-###### Art. 296b[^529]
+###### Art. 296b[^531]
 
 Vor Ablauf der Stundung wird der Konkurs von Amtes wegen eröffnet, wenn:
 
@@ -3484,7 +3513,7 @@ Vor Ablauf der Stundung wird der Konkurs von Amtes wegen eröffnet, wenn:
 
 #### 1. Auf die <br>Rechte der <br>Gläubiger
 
-###### Art. 297[^530]
+###### Art. 297[^532]
 
 <sup>1</sup> Während der Stundung kann gegen den Schuldner eine Betreibung weder eingeleitet noch fortgesetzt werden. Ausgenommen ist die Betreibung auf Pfandverwertung für grundpfandgesicherte Forderungen; die Verwertung des Grundpfandes bleibt dagegen ausgeschlossen.
 
@@ -3506,13 +3535,13 @@ Vor Ablauf der Stundung wird der Konkurs von Amtes wegen eröffnet, wenn:
 
 #### 2. Auf Dauerschuldverhältnisse des Schuldners
 
-###### Art. 297a[^531]
+###### Art. 297a[^533]
 
 Der Schuldner kann mit Zustimmung des Sachwalters ein Dauerschuldverhältnis unter Entschädigung der Gegenpartei jederzeit auf einen beliebigen Zeitpunkt kündigen, sofern andernfalls der Sanierungszweck vereitelt würde; die Entschädigung gilt als Nachlassforderung. Vorbehalten bleiben die besonderen Bestimmungen über die Auflösung von Arbeitsverträgen.
 
 #### 3. Auf die Verfügungsbefugnis des Schuldners
 
-###### Art. 298[^532]
+###### Art. 298[^534]
 
 <sup>1</sup> Der Schuldner kann seine Geschäftstätigkeit unter Aufsicht des Sachwalters fortsetzen. Das Nachlassgericht kann jedoch anordnen, dass gewisse Handlungen rechtsgültig nur unter Mitwirkung des Sachwalters vorgenommen werden können, oder den Sachwalter ermächtigen, die Geschäftsführung anstelle des Schuldners zu übernehmen.
 
@@ -3522,9 +3551,9 @@ Der Schuldner kann mit Zustimmung des Sachwalters ein Dauerschuldverhältnis unt
 
 <sup>4</sup> Handelt der Schuldner dieser Bestimmung oder den Weisungen des Sachwalters zuwider, so kann das Nachlassgericht auf Anzeige des Sachwalters dem Schuldner die Verfügungsbefugnis über sein Vermögen entziehen oder von Amtes wegen den Konkurs eröffnen.
 
-### E. Stundungsverfahren[^533]
+### E. Stundungsverfahren[^535]
 
-#### 1. Inventar <br>und Pfandschätzung[^534]
+#### 1. Inventar <br>und Pfandschätzung[^536]
 
 ###### Art. 299
 
@@ -3538,7 +3567,7 @@ Der Schuldner kann mit Zustimmung des Sachwalters ein Dauerschuldverhältnis unt
 
 ###### Art. 300
 
-<sup>1</sup> Der Sachwalter fordert durch öffentliche Bekanntmachung (Art. 35 und 296) die Gläubiger auf, ihre Forderungen innert eines Monats einzugeben, mit der Androhung, dass sie im Unterlassungsfall bei den Verhandlungen über den Nachlassvertrag nicht stimmberechtigt sind. Jedem Gläubiger, dessen Name und Wohnort bekannt sind, stellt der Sachwalter ein Exemplar der Bekanntmachung durch uneingeschriebenen Brief zu.[^535]
+<sup>1</sup> Der Sachwalter fordert durch öffentliche Bekanntmachung (Art. 35 und 296) die Gläubiger auf, ihre Forderungen innert eines Monats einzugeben, mit der Androhung, dass sie im Unterlassungsfall bei den Verhandlungen über den Nachlassvertrag nicht stimmberechtigt sind. Jedem Gläubiger, dessen Name und Wohnort bekannt sind, stellt der Sachwalter ein Exemplar der Bekanntmachung durch uneingeschriebenen Brief zu.[^537]
 
 <sup>2</sup> Der Sachwalter holt die Erklärung des Schuldners über die eingegebenen Forderungen ein.
 
@@ -3548,13 +3577,13 @@ Der Schuldner kann mit Zustimmung des Sachwalters ein Dauerschuldverhältnis unt
 
 <sup>1</sup> Sobald der Entwurf des Nachlassvertrages erstellt ist, beruft der Sachwalter durch öffentliche Bekanntmachung eine Gläubigerversammlung ein mit dem Hinweis, dass die Akten während 20 Tagen vor der Versammlung eingesehen werden können. Die öffentliche Bekanntmachung muss mindestens einen Monat vor der Versammlung erfolgen.
 
-<sup>2</sup> Jedem Gläubiger, dessen Name und Wohnort bekannt sind, stellt der Sachwalter ein Exemplar der Bekanntmachung durch uneingeschriebenen Brief zu.[^536]
+<sup>2</sup> Jedem Gläubiger, dessen Name und Wohnort bekannt sind, stellt der Sachwalter ein Exemplar der Bekanntmachung durch uneingeschriebenen Brief zu.[^538]
 
 ###### Art. 301a–301d
 
 Aufgehoben
 
-### F. Gläubigerversammlung[^537]
+### F. Gläubigerversammlung[^539]
 
 ###### Art. 302
 
@@ -3566,17 +3595,17 @@ Aufgehoben
 
 <sup>4</sup> *Aufgehoben*
 
-### G. Rechte gegen Mitverpflichtete[^538]
+### G. Rechte gegen Mitverpflichtete[^540]
 
 ###### Art. 303
 
 <sup>1</sup> Ein Gläubiger, welcher dem Nachlassvertrag nicht zugestimmt hat, wahrt sämtliche Rechte gegen Mitschuldner, Bürgen und Gewährspflichtige (Art. 216).
 
-<sup>2</sup> Ein Gläubiger, welcher dem Nachlassvertrag zugestimmt hat, wahrt seine Rechte gegen die genannten Personen, sofern er ihnen mindestens zehn Tage vor der Gläubigerversammlung deren Ort und Zeit mitgeteilt und ihnen die Abtretung seiner Forderung gegen Zahlung angeboten hat (Art. 114, 147, 501 OR[^539]).
+<sup>2</sup> Ein Gläubiger, welcher dem Nachlassvertrag zugestimmt hat, wahrt seine Rechte gegen die genannten Personen, sofern er ihnen mindestens zehn Tage vor der Gläubigerversammlung deren Ort und Zeit mitgeteilt und ihnen die Abtretung seiner Forderung gegen Zahlung angeboten hat (Art. 114, 147, 501 OR[^541]).
 
 <sup>3</sup> Der Gläubiger kann auch, unbeschadet seiner Rechte, Mitschuldner, Bürgen und Gewährspflichtige ermächtigen, an seiner Stelle über den Beitritt zum Nachlassvertrag zu entscheiden.
 
-### H. Sachwalterbericht; öffentliche Bekanntmachung der Verhandlung vor dem Nachlassgericht[^540]
+### H. Sachwalterbericht; öffentliche Bekanntmachung der Verhandlung vor dem Nachlassgericht[^542]
 
 ###### Art. 304
 
@@ -3597,17 +3626,17 @@ Aufgehoben
 Der Nachlassvertrag ist angenommen, wenn ihm bis zum Bestätigungsentscheid zugestimmt hat:
 
 - a. die Mehrheit der Gläubiger, die zugleich mindestens zwei Drittel des Gesamtbetrages der Forderungen vertreten; oder
-- b. ein Viertel der Gläubiger, die mindestens drei Viertel des Gesamtbetrages der Forderungen vertreten.[^541]
+- b. ein Viertel der Gläubiger, die mindestens drei Viertel des Gesamtbetrages der Forderungen vertreten.[^543]
 
-<sup>2</sup> Die privilegierten Gläubiger, der Ehegatte, die eingetragene Partnerin oder der eingetragene Partner des Schuldners werden weder für ihre Person noch für ihre Forderung mitgerechnet. Pfandgesicherte Forderungen zählen nur zu dem Betrag mit, der nach der Schätzung des Sachwalters ungedeckt ist.[^542]
+<sup>2</sup> Die privilegierten Gläubiger, der Ehegatte, die eingetragene Partnerin oder der eingetragene Partner des Schuldners werden weder für ihre Person noch für ihre Forderung mitgerechnet. Pfandgesicherte Forderungen zählen nur zu dem Betrag mit, der nach der Schätzung des Sachwalters ungedeckt ist.[^544]
 
-<sup>3</sup> Das Nachlassgericht entscheidet, ob und zu welchem Betrage bedingte Forderungen und solche mit ungewisser Verfallzeit sowie bestrittene Forderungen mitzuzählen sind. Dem gerichtlichen Entscheide über den Rechtsbestand der Forderungen wird dadurch nicht vorgegriffen.[^543]
+<sup>3</sup> Das Nachlassgericht entscheidet, ob und zu welchem Betrage bedingte Forderungen und solche mit ungewisser Verfallzeit sowie bestrittene Forderungen mitzuzählen sind. Dem gerichtlichen Entscheide über den Rechtsbestand der Forderungen wird dadurch nicht vorgegriffen.[^545]
 
 ### B. Bestätigungsentscheid
 
 #### 1. Voraussetzungen
 
-###### Art. 306[^544]
+###### Art. 306[^546]
 
 <sup>1</sup>
 
@@ -3639,15 +3668,15 @@ Das Nachlassgericht widerruft die Einstellung der Verwertung auf Antrag eines be
 
 #### 3. Weiterziehung
 
-###### Art. 307[^545]
+###### Art. 307[^547]
 
-<sup>1</sup> Der Entscheid über den Nachlassvertrag kann mit Beschwerde nach der ZPO[^546] angefochten werden.
+<sup>1</sup> Der Entscheid über den Nachlassvertrag kann mit Beschwerde nach der ZPO[^548] angefochten werden.
 
 <sup>2</sup> Die Beschwerde hat aufschiebende Wirkung, sofern die Rechtsmittelinstanz nichts anderes verfügt.
 
 #### 4. Mitteilung <br>und öffentliche <br>Bekanntmachung
 
-###### Art. 308[^547]
+###### Art. 308[^549]
 
 <sup>1</sup>
 
@@ -3662,7 +3691,7 @@ Der Entscheid über den Nachlassvertrag wird, sobald er vollstreckbar ist:
 
 #### 1. Ablehnung
 
-###### Art. 309[^548]
+###### Art. 309[^550]
 
 Wird der Nachlassvertrag abgelehnt, so eröffnet das Nachlassgericht den Konkurs von Amtes wegen.
 
@@ -3670,7 +3699,7 @@ Wird der Nachlassvertrag abgelehnt, so eröffnet das Nachlassgericht den Konkurs
 
 ##### a. Verbindlichkeit für die Gläubiger
 
-###### Art. 310[^549]
+###### Art. 310[^551]
 
 <sup>1</sup> Der bestätigte Nachlassvertrag ist für sämtliche Gläubiger verbindlich, deren Forderungen vor der Bewilligung der Stundung oder seither ohne Zustimmung des Sachwalters entstanden sind (Nachlassforderungen). Ausgenommen sind die Pfandforderungen, soweit sie durch das Pfand gedeckt sind.
 
@@ -3686,13 +3715,13 @@ Mit der Bestätigung des Nachlassvertrages fallen alle vor der Stundung gegen de
 
 ###### Art. 312
 
-Jedes Versprechen, durch welches der Schuldner einem Gläubiger mehr zusichert als ihm gemäss Nachlassvertrag zusteht, ist nichtig (Art. 20 OR[^550]).
+Jedes Versprechen, durch welches der Schuldner einem Gläubiger mehr zusichert als ihm gemäss Nachlassvertrag zusteht, ist nichtig (Art. 20 OR[^552]).
 
 ### D. Widerruf <br>des Nachlassvertrages
 
 ###### Art. 313
 
-<sup>1</sup> Jeder Gläubiger kann beim Nachlassgericht den Widerruf eines auf unredliche Weise zustandegekommenen Nachlassvertrages verlangen (Art. 20, 28, 29 OR[^551]).
+<sup>1</sup> Jeder Gläubiger kann beim Nachlassgericht den Widerruf eines auf unredliche Weise zustandegekommenen Nachlassvertrages verlangen (Art. 20, 28, 29 OR[^553]).
 
 <sup>2</sup> Die Artikel 307–309 finden sinngemässe Anwendung.
 
@@ -3704,7 +3733,7 @@ Jedes Versprechen, durch welches der Schuldner einem Gläubiger mehr zusichert a
 
 <sup>1</sup> Im Nachlassvertrag ist anzugeben, wieweit die Gläubiger auf ihre Forderungen verzichten und wie die Verpflichtungen des Schuldners erfüllt und allenfalls sichergestellt werden.
 
-<sup>1bis</sup> Die Nachlassdividende kann ganz oder teilweise aus Anteils- oder Mitgliedschaftsrechten an der Schuldnerin oder an einer Auffanggesellschaft bestehen.[^552]
+<sup>1bis</sup> Die Nachlassdividende kann ganz oder teilweise aus Anteils- oder Mitgliedschaftsrechten an der Schuldnerin oder an einer Auffanggesellschaft bestehen.[^554]
 
 <sup>2</sup> Dem ehemaligen Sachwalter oder einem Dritten können zur Durchführung und zur Sicherstellung der Erfüllung des Nachlassvertrages Überwachungs-, Geschäftsführungs- und Liquidationsbefugnisse übertragen werden.
 
@@ -3745,9 +3774,9 @@ Der Nachlassvertrag enthält Bestimmungen über:
 - 1. den Verzicht der Gläubiger auf den bei der Liquidation oder durch den Erlös aus der Abtretung des Vermögens nicht gedeckten Forderungsbetrag oder die genaue Ordnung eines Nachforderungsrechts;
 - 2. die Bezeichnung der Liquidatoren und die Anzahl der Mitglieder des Gläubigerausschusses sowie die Abgrenzung der Befugnisse derselben;
 - 3. die Art und Weise der Liquidation, soweit sie nicht im Gesetz geordnet ist, sowie die Art und die Sicherstellung der Durchführung dieser Abtretung, sofern das Vermögen an einen Dritten abgetreten wird;
-- 4. die neben den amtlichen Blättern für die Gläubiger bestimmten Publikationsorgane.[^553]
+- 4. die neben den amtlichen Blättern für die Gläubiger bestimmten Publikationsorgane.[^555]
 
-<sup>1bis</sup> Die Nachlassdividende kann ganz oder teilweise aus Anteils- oder Mitgliedschaftsrechten an der Schuldnerin oder an einer Auffanggesellschaft bestehen.[^554]
+<sup>1bis</sup> Die Nachlassdividende kann ganz oder teilweise aus Anteils- oder Mitgliedschaftsrechten an der Schuldnerin oder an einer Auffanggesellschaft bestehen.[^556]
 
 <sup>2</sup> Wird nicht das gesamte Vermögen des Schuldners in das Verfahren einbezogen, so ist im Nachlassvertrag eine genaue Ausscheidung vorzunehmen.
 
@@ -3803,7 +3832,7 @@ Mit Ausnahme der Fälle, in denen das Vermögen einem Dritten abgetreten wurde, 
 
 <sup>1</sup> Die Pfandgläubiger mit Faustpfandrechten sind nicht verpflichtet, ihr Pfand an die Liquidatoren abzuliefern. Sie sind, soweit keine im Nachlassvertrag enthaltene Stundung entgegensteht, berechtigt, die Faustpfänder in dem ihnen gut scheinenden Zeitpunkt durch Betreibung auf Pfandverwertung zu liquidieren oder, wenn sie dazu durch den Pfandvertrag berechtigt waren, freihändig oder börsenmässig zu verwerten.
 
-<sup>2</sup> Erfordert es jedoch das Interesse der Masse, dass ein Pfand verwertet wird, so können die Liquidatoren dem Pfandgläubiger eine Frist von mindestens sechs Monaten setzen, innert der er das Pfand verwerten muss. Sie fordern ihn gleichzeitig auf, ihnen das Pfand nach unbenutztem Ablauf der für die Verwertung gesetzten Frist abzuliefern, und weisen ihn auf die Straffolge (Art. 324 Ziff. 4 StGB[^555]) sowie darauf hin, dass sein Vorzugsrecht erlischt, wenn er ohne Rechtfertigung das Pfand nicht abliefert.
+<sup>2</sup> Erfordert es jedoch das Interesse der Masse, dass ein Pfand verwertet wird, so können die Liquidatoren dem Pfandgläubiger eine Frist von mindestens sechs Monaten setzen, innert der er das Pfand verwerten muss. Sie fordern ihn gleichzeitig auf, ihnen das Pfand nach unbenutztem Ablauf der für die Verwertung gesetzten Frist abzuliefern, und weisen ihn auf die Straffolge (Art. 324 Ziff. 4 StGB[^557]) sowie darauf hin, dass sein Vorzugsrecht erlischt, wenn er ohne Rechtfertigung das Pfand nicht abliefert.
 
 #### 4. Abtretung <br>von Ansprüchen an die Gläubiger
 
@@ -3857,7 +3886,7 @@ Gleichzeitig mit der endgültigen Verteilungsliste ist auch eine Schlussrechnung
 
 <sup>1</sup> Die vom Schuldner vor der Bestätigung des Nachlassvertrages vorgenommenen Rechtshandlungen unterliegen der Anfechtung nach den Grundsätzen der Artikel 285–292.
 
-<sup>2</sup> Massgebend für die Berechnung der Fristen nach den Artikeln <br>286–288 ist anstelle der Pfändung oder Konkurseröffnung die Bewilligung der Nachlassstundung.[^556]
+<sup>2</sup> Massgebend für die Berechnung der Fristen nach den Artikeln <br>286–288 ist anstelle der Pfändung oder Konkurseröffnung die Bewilligung der Nachlassstundung.[^558]
 
 <sup>3</sup> Soweit Anfechtungsansprüche der Masse zur ganzen oder teilweisen Abweisung von Forderungen führen, sind die Liquidatoren zur einredeweisen Geltendmachung befugt und verpflichtet.
 
@@ -3865,7 +3894,7 @@ Gleichzeitig mit der endgültigen Verteilungsliste ist auch eine Schlussrechnung
 
 ###### Art. 332
 
-<sup>1</sup> Der Schuldner oder ein Gläubiger kann einen Nachlassvertrag vorschlagen. Die Konkursverwaltung begutachtet den Vorschlag zuhanden der Gläubigerversammlung. Die Verhandlung über denselben findet frühestens in der zweiten Gläubigerversammlung statt.[^557]
+<sup>1</sup> Der Schuldner oder ein Gläubiger kann einen Nachlassvertrag vorschlagen. Die Konkursverwaltung begutachtet den Vorschlag zuhanden der Gläubigerversammlung. Die Verhandlung über denselben findet frühestens in der zweiten Gläubigerversammlung statt.[^559]
 
 <sup>2</sup> Die Artikel 302–307 und 310–331 gelten sinngemäss. An die Stelle des Sachwalters tritt jedoch die Konkursverwaltung. Die Verwertung wird eingestellt, bis das Nachlassgericht über die Bestätigung des Nachlassvertrages entschieden hat.
 
@@ -3891,7 +3920,7 @@ Gleichzeitig mit der endgültigen Verteilungsliste ist auch eine Schlussrechnung
 
 <sup>3</sup> Während der Stundung kann der Schuldner nur für periodische familienrechtliche Unterhalts- und Unterstützungsbeiträge betrieben werden. Die Fristen nach den Artikeln 88, 93 Absatz 2, 116 und 154 stehen still.
 
-<sup>4</sup> Der Entscheid des Nachlassgerichts wird den Gläubigern mitgeteilt; Artikel 294 Absätze 3 und 4[^558] gilt sinngemäss.
+<sup>4</sup> Der Entscheid des Nachlassgerichts wird den Gläubigern mitgeteilt; Artikel 294 Absätze 3 und 4[^560] gilt sinngemäss.
 
 ### 3. Aufgaben <br>des Sachwalters
 
@@ -3909,7 +3938,7 @@ Gleichzeitig mit der endgültigen Verteilungsliste ist auch eine Schlussrechnung
 
 In einem nachfolgenden Nachlassverfahren wird die Dauer der Stundung nach den Artikeln 333 ff. auf die Dauer der Nachlassstundung angerechnet.
 
-# Zwölfter Titel:[^559] Notstundung
+# Zwölfter Titel:[^561] Notstundung
 
 ## A. Anwendbarkeit
 
@@ -3943,15 +3972,15 @@ Die Bestimmungen dieses Titels können unter ausserordentlichen Verhältnissen, 
 
 <sup>4</sup> Das Nachlassgericht trifft beförderlich seinen Entscheid. Es kann in der Stundungsbewilligung dem Schuldner die Leistung einer oder mehrerer Abschlagszahlungen auferlegen.
 
-### 3. Beschwerde[^560]
+### 3. Beschwerde[^562]
 
 ###### Art. 340
 
-<sup>1</sup> Der Schuldner und jeder Gläubiger können den Entscheid mit Beschwerde nach der ZPO[^561] anfechten.[^562]
+<sup>1</sup> Der Schuldner und jeder Gläubiger können den Entscheid mit Beschwerde nach der ZPO[^563] anfechten.[^564]
 
 <sup>2</sup> Zur Verhandlung sind der Schuldner und diejenigen Gläubiger vorzuladen, die an der erstinstanzlichen Verhandlung anwesend oder vertreten waren.
 
-<sup>3</sup> Eine vom Nachlassgericht bewilligte Notstundung besitzt Wirksamkeit bis zum endgültigen Entscheid der Rechtsmittelinstanz.[^563]
+<sup>3</sup> Eine vom Nachlassgericht bewilligte Notstundung besitzt Wirksamkeit bis zum endgültigen Entscheid der Rechtsmittelinstanz.[^565]
 
 ### 4. Sichernde <br>Massnahmen
 
@@ -3975,7 +4004,7 @@ Die Bewilligung der Stundung wird dem Betreibungsamt und, falls der Schuldner de
 
 <sup>1</sup> Während der Dauer der Stundung können Betreibungen gegen den Schuldner angehoben und bis zur Pfändung oder Konkursandrohung fortgesetzt werden. Gepfändete Lohnbeträge sind auch während der Stundung einzufordern. Dasselbe gilt für Miet- und Pachtzinse, sofern auf Grund einer vor oder während der Stundung angehobenen Betreibung auf Pfandverwertung die Pfandhaft sich auf diese Zinse erstreckt. Dagegen darf einem Verwertungs- oder einem Konkursbegehren keine Folge gegeben werden.
 
-<sup>2</sup> Die Fristen der Artikel 116, 154, 166, 188, 219, 286, 287 und 288 verlängern sich um die Dauer der Stundung. Ebenso erstreckt sich die Haftung des Grundpfandes für die Zinsen der Grundpfandschuld (Art. 818 Abs. 1 Ziff. 3 ZGB[^564]) um die Dauer der Stundung.
+<sup>2</sup> Die Fristen der Artikel 116, 154, 166, 188, 219, 286, 287 und 288 verlängern sich um die Dauer der Stundung. Ebenso erstreckt sich die Haftung des Grundpfandes für die Zinsen der Grundpfandschuld (Art. 818 Abs. 1 Ziff. 3 ZGB[^566]) um die Dauer der Stundung.
 
 ### 2. Auf die Verfügungsbefugnis des Schuldners
 
@@ -4027,7 +4056,7 @@ Die Stundung ist auf Antrag eines Gläubigers oder des Sachwalters vom Nachlassg
 - 2. wenn er den Weisungen des Sachwalters zuwiderhandelt oder die berechtigten Interessen der Gläubiger beeinträchtigt oder einzelne Gläubiger zum Nachteil anderer begünstigt;
 - 3. wenn ein Gläubiger den Nachweis erbringt, dass die vom Schuldner dem Nachlassgericht gemachten Angaben falsch sind, oder dass er imstande ist, alle seine Verbindlichkeiten zu erfüllen.
 
-<sup>2</sup> Über den Antrag ist der Schuldner mündlich oder schriftlich einzuvernehmen. Das Nachlassgericht entscheidet nach Vornahme der allfällig noch notwendigen Erhebungen auf Grund der Akten, ebenso die Rechtsmittelinstanz im Fall der Beschwerde.[^565] Der Widerruf der Stundung wird wie die Bewilligung bekanntgemacht.
+<sup>2</sup> Über den Antrag ist der Schuldner mündlich oder schriftlich einzuvernehmen. Das Nachlassgericht entscheidet nach Vornahme der allfällig noch notwendigen Erhebungen auf Grund der Akten, ebenso die Rechtsmittelinstanz im Fall der Beschwerde.[^567] Der Widerruf der Stundung wird wie die Bewilligung bekanntgemacht.
 
 <sup>3</sup> Wird die Stundung nach Ziffer 2 oder 3 widerrufen, so kann weder eine Nachlassstundung noch eine weitere Notstundung bewilligt werden.
 
@@ -4041,9 +4070,9 @@ Die Stundung ist auf Antrag eines Gläubigers oder des Sachwalters vom Nachlassg
 
 <sup>3</sup> Der Schuldner, der ein Gesuch um Notstundung zurückgezogen hat oder dessen Gesuch abgewiesen ist, kann vor Ablauf eines halben Jahres keine Notstundung mehr verlangen.
 
-###### Art. 350[^566]
+###### Art. 350[^568]
 
-# Dreizehnter Titel:[^567][^568] Schlussbestimmungen
+# Dreizehnter Titel:[^569][^570] Schlussbestimmungen
 
 ## A. Inkrafttreten
 
@@ -4059,9 +4088,9 @@ Die Stundung ist auf Antrag eines Gläubigers oder des Sachwalters vom Nachlassg
 
 ###### Art. 352
 
-Der Bundesrat wird beauftragt, gemäss den Bestimmungen des Bundesgesetzes vom 17. Juni 1874[^569] betreffend Volksabstimmung über Bundesgesetze und Bundesbeschlüsse, die Bekanntmachung dieses Gesetzes zu veranstalten.
+Der Bundesrat wird beauftragt, gemäss den Bestimmungen des Bundesgesetzes vom 17. Juni 1874[^571] betreffend Volksabstimmung über Bundesgesetze und Bundesbeschlüsse, die Bekanntmachung dieses Gesetzes zu veranstalten.
 
-# Schlussbestimmungen der Änderung <br>vom 16. Dezember 1994[^570]
+# Schlussbestimmungen der Änderung <br>vom 16. Dezember 1994[^572]
 
 ## A. Ausführungsbestimmungen
 
@@ -4081,7 +4110,7 @@ Der Bundesrat, das Bundesgericht und die Kantone erlassen die Ausführungsbestim
 
 <sup>4</sup> Der privilegierte Teil der Frauengutsforderung wird in folgenden Fällen in einer besonderen Klasse zwischen der zweiten und der dritten Klasse kolloziert:
 
-- a. wenn die Ehegatten weiter unter Güterverbindung oder externer Gütergemeinschaft nach den Artikeln 211 und 224 ZGB[^571] in der Fassung von 1907 leben;
+- a. wenn die Ehegatten weiter unter Güterverbindung oder externer Gütergemeinschaft nach den Artikeln 211 und 224 ZGB[^573] in der Fassung von 1907 leben;
 - b. wenn die Ehegatten unter Errungenschaftsbeteiligung nach Artikel 9*c*des Schlusstitels zum ZGB in der Fassung von 1984 leben.
 
 <sup>5</sup> Die Verjährung der vor Inkrafttreten dieses Gesetzes durch Verlustschein verurkundeten Forderungen beginnt mit dem Inkrafttreten dieses Gesetzes zu laufen.
@@ -4098,23 +4127,23 @@ Dieses Gesetz untersteht dem fakultativen Referendum.
 
 Der Bundesrat bestimmt das Inkrafttreten.
 
-# Schlussbestimmung zur Änderung vom 24. März 2000[^572]
+# Schlussbestimmung zur Änderung vom 24. März 2000[^574]
 
 Die im bisherigen Recht enthaltenen Privilegien (Art. 146 und 219) gelten weiter, wenn vor dem Inkrafttreten dieses Gesetzes der Konkurs eröffnet, die Pfändung vollzogen oder die Nachlassstundung bewilligt worden ist.
 
-# Schlussbestimmung der Änderung vom <br>19. Dezember 2003[^573]
+# Schlussbestimmung der Änderung vom <br>19. Dezember 2003[^575]
 
 Die Privilegien des bisherigen Rechts gelten weiter, wenn vor dem Inkrafttreten dieser Änderung der Konkurs eröffnet, die Pfändung vollzogen oder die Nachlassstundung bewilligt worden ist.
 
-# Schlussbestimmung zur Änderung vom 17. Juni 2005[^574] [^575]
+# Schlussbestimmung zur Änderung vom 17. Juni 2005[^576] [^577]
 
 Die Ausführungsverordnungen des Bundesgerichts bleiben in Kraft, soweit sie dem neuen Recht inhaltlich nicht widersprechen und solange der Bundesrat nichts anderes bestimmt.
 
-# Übergangsbestimmung der Änderung vom 18. Juni 2010[^576]
+# Übergangsbestimmung der Änderung vom 18. Juni 2010[^578]
 
 Die Privilegien des bisherigen Rechts gelten weiter, wenn vor dem Inkrafttreten dieser Änderung der Konkurs eröffnet, die Pfändung vollzogen oder die Nachlassstundung bewilligt worden ist.
 
-# Übergangsbestimmung zur Änderung vom 21. Juni 2013[^577]
+# Übergangsbestimmung zur Änderung vom 21. Juni 2013[^579]
 
 Wurde das Gesuch um Nachlassstundung vor dem Inkrafttreten der Änderung vom 21. Juni 2013 eingereicht, so gilt für das Nachlassverfahren das bisherige Recht.
 
@@ -4555,143 +4584,145 @@ Wurde das Gesuch um Nachlassstundung vor dem Inkrafttreten der Änderung vom 21.
 [^435]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^436]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^437]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^438]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^439]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
+[^438]: Eingefügt durch Ziff. I 2 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
+[^439]: Eingefügt durch Ziff. I 2 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
 [^440]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^441]: Bezeichnung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1). Diese Änd. ist im ganzen Erlass berücksichtigt.
+[^441]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^442]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^443]: Aufgehoben durch Anhang 1 Ziff. II 17 der Zivilprozessordnung vom 19. Dez. 2008, mit Wirkung seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^443]: Bezeichnung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1). Diese Änd. ist im ganzen Erlass berücksichtigt.
 [^444]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^445]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
+[^445]: Aufgehoben durch Anhang 1 Ziff. II 17 der Zivilprozessordnung vom 19. Dez. 2008, mit Wirkung seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
 [^446]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^447]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^448]: Eingefügt durch Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^449]: Eingefügt durch Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
+[^448]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
+[^449]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^450]: Eingefügt durch Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^451]: Fassung gemäss Art. 16 des BG vom 28. Sept. 1949, in Kraft seit 1. Febr. 1950 (AS 1950 I 57; BBl 1948 I 1218).
-[^452]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^453]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^454]: Eingefügt durch Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
+[^451]: Eingefügt durch Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
+[^452]: Eingefügt durch Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
+[^453]: Fassung gemäss Art. 16 des BG vom 28. Sept. 1949, in Kraft seit 1. Febr. 1950 (AS 1950 I 57; BBl 1948 I 1218).
+[^454]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^455]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^456]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^457]: Aufgehoben durch Ziff. I des BG vom 16. Dez. 1994, mit Wirkung seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^458]: Eingefügt durch Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^459]: Fassung gemäss Anhang 1 Ziff. II 17 der Zivilprozessordnung vom 19. Dez. 2008, in Kraft seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-[^460]: Fassung gemäss Anhang 1 Ziff. II 17 der Zivilprozessordnung vom 19. Dez. 2008, in Kraft seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-[^461]: Eingefügt durch Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^462]: Eingefügt durch Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^463]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^464]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^465]: Fassung gemäss Art. 3 Ziff. 2 des BB vom 11. Dez. 2009 (Genehmigung und Umsetzung des Lugano-Übereink.), in Kraft seit 1. Jan. 2011 (AS 2010 5601; BBl 2009 1777).
-[^466]: Fassung gemäss Art. 3 Ziff. 2 des BB vom 11. Dez. 2009 (Genehmigung und Umsetzung des Lugano-Übereink.), in Kraft seit 1. Jan. 2011 (AS 2010 5601; BBl 2009 1777).
-[^467]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^468]: Eingefügt durch Art. 3 Ziff. 2 des BB vom 11. Dez. 2009 (Genehmigung und Umsetzung des Lugano-Übereink.), in Kraft seit 1. Jan. 2011 (AS 2010 5601; BBl 2009 1777).
-[^469]: SR 0.275.12
-[^470]: Fassung gemäss Art. 3 Ziff. 2 des BB vom 11. Dez. 2009 (Genehmigung und Umsetzung des Lugano-Übereink.), in Kraft seit 1. Jan. 2011 (AS 2010 5601; BBl 2009 1777).
-[^471]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
+[^456]: Eingefügt durch Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
+[^457]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
+[^458]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
+[^459]: Aufgehoben durch Ziff. I des BG vom 16. Dez. 1994, mit Wirkung seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
+[^460]: Eingefügt durch Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
+[^461]: Fassung gemäss Anhang 1 Ziff. II 17 der Zivilprozessordnung vom 19. Dez. 2008, in Kraft seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^462]: Fassung gemäss Anhang 1 Ziff. II 17 der Zivilprozessordnung vom 19. Dez. 2008, in Kraft seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^463]: Eingefügt durch Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
+[^464]: Eingefügt durch Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
+[^465]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
+[^466]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
+[^467]: Fassung gemäss Art. 3 Ziff. 2 des BB vom 11. Dez. 2009 (Genehmigung und Umsetzung des Lugano-Übereink.), in Kraft seit 1. Jan. 2011 (AS 2010 5601; BBl 2009 1777).
+[^468]: Fassung gemäss Art. 3 Ziff. 2 des BB vom 11. Dez. 2009 (Genehmigung und Umsetzung des Lugano-Übereink.), in Kraft seit 1. Jan. 2011 (AS 2010 5601; BBl 2009 1777).
+[^469]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
+[^470]: Eingefügt durch Art. 3 Ziff. 2 des BB vom 11. Dez. 2009 (Genehmigung und Umsetzung des Lugano-Übereink.), in Kraft seit 1. Jan. 2011 (AS 2010 5601; BBl 2009 1777).
+[^471]: SR 0.275.12
 [^472]: Fassung gemäss Art. 3 Ziff. 2 des BB vom 11. Dez. 2009 (Genehmigung und Umsetzung des Lugano-Übereink.), in Kraft seit 1. Jan. 2011 (AS 2010 5601; BBl 2009 1777).
 [^473]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^474]: Fassung gemäss Art. 3 Ziff. 2 des BB vom 11. Dez. 2009 (Genehmigung und Umsetzung des Lugano-Übereink.), in Kraft seit 1. Jan. 2011 (AS 2010 5601; BBl 2009 1777).
 [^475]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^476]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^477]: Fassung des Satzes gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^478]: Fassung gemäss Art. 3 Ziff. 2 des BB vom 11. Dez. 2009 (Genehmigung und Umsetzung des Lugano-Übereink.), in Kraft seit 1. Jan. 2011 (AS 2010 5601; BBl 2009 1777).
-[^479]: SR 272
-[^480]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^481]: Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG; SR 171.10).
-[^482]: Fassung gemäss Art. 3 Ziff. 2 des BB vom 11. Dez. 2009 (Genehmigung und Umsetzung des Lugano-Übereink.), in Kraft seit 1. Jan. 2011 (AS 2010 5601; BBl 2009 1777).
-[^483]: Fassung gemäss Art. 3 Ziff. 2 des BB vom 11. Dez. 2009 (Genehmigung und Umsetzung des Lugano-Übereink.), in Kraft seit 1. Jan. 2011 (AS 2010 5601; BBl 2009 1777).
-[^484]: SR 0.275.12
-[^485]: Eingefügt durch Art. 3 Ziff. 2 des BB vom 11. Dez. 2009 (Genehmigung und Umsetzung des Lugano-Übereink.), in Kraft seit 1. Jan. 2011 (AS 2010 5601; BBl 2009 1777).
-[^486]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^487]: Aufgehoben durch Ziff. II Art. 3 des BG vom 15. Dez. 1989 über die Änderung des OR (Miete und Pacht), mit Wirkung seit 1. Juli 1990 (AS 1990 802, SchlB zu den Tit. VIII und VIIIbis; BBl 1985 I 1389).
-[^488]: SR 220
-[^489]: Bereinigt gemäss Ziff. II Art. 3 des BG vom 15. Dez. 1989 über die Änderung des OR (Miete und Pacht), in Kraft seit 1. Juli 1990 (AS 1990 802; BBl 1985 I 1389, SchlB zu den Tit. VIII und VIIIbis).
-[^490]: Fassung des dritten Satzes gemäss Anhang 1 Ziff. II 17 der Zivilprozessordnung vom 19. Dez. 2008, in Kraft seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-[^491]: Eingefügt durch Art. 3 des BB vom 20. Dez. 2006 über die Genehmigung und Umsetzung des Haager Übereink. über das auf Trusts anzuwendende Recht und über ihre Anerkennung, in Kraft seit 1. Juli 2007 (AS 2007 2849; BBl 2006 551).
-[^492]: SR 291
-[^493]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^494]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4111; BBl 2010 6455).
+[^476]: Fassung gemäss Art. 3 Ziff. 2 des BB vom 11. Dez. 2009 (Genehmigung und Umsetzung des Lugano-Übereink.), in Kraft seit 1. Jan. 2011 (AS 2010 5601; BBl 2009 1777).
+[^477]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
+[^478]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
+[^479]: Fassung des Satzes gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
+[^480]: Fassung gemäss Art. 3 Ziff. 2 des BB vom 11. Dez. 2009 (Genehmigung und Umsetzung des Lugano-Übereink.), in Kraft seit 1. Jan. 2011 (AS 2010 5601; BBl 2009 1777).
+[^481]: SR 272
+[^482]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
+[^483]: Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG; SR 171.10).
+[^484]: Fassung gemäss Art. 3 Ziff. 2 des BB vom 11. Dez. 2009 (Genehmigung und Umsetzung des Lugano-Übereink.), in Kraft seit 1. Jan. 2011 (AS 2010 5601; BBl 2009 1777).
+[^485]: Fassung gemäss Art. 3 Ziff. 2 des BB vom 11. Dez. 2009 (Genehmigung und Umsetzung des Lugano-Übereink.), in Kraft seit 1. Jan. 2011 (AS 2010 5601; BBl 2009 1777).
+[^486]: SR 0.275.12
+[^487]: Eingefügt durch Art. 3 Ziff. 2 des BB vom 11. Dez. 2009 (Genehmigung und Umsetzung des Lugano-Übereink.), in Kraft seit 1. Jan. 2011 (AS 2010 5601; BBl 2009 1777).
+[^488]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
+[^489]: Aufgehoben durch Ziff. II Art. 3 des BG vom 15. Dez. 1989 über die Änderung des OR (Miete und Pacht), mit Wirkung seit 1. Juli 1990 (AS 1990 802, SchlB zu den Tit. VIII und VIIIbis; BBl 1985 I 1389).
+[^490]: SR 220
+[^491]: Bereinigt gemäss Ziff. II Art. 3 des BG vom 15. Dez. 1989 über die Änderung des OR (Miete und Pacht), in Kraft seit 1. Juli 1990 (AS 1990 802; BBl 1985 I 1389, SchlB zu den Tit. VIII und VIIIbis).
+[^492]: Fassung des dritten Satzes gemäss Anhang 1 Ziff. II 17 der Zivilprozessordnung vom 19. Dez. 2008, in Kraft seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^493]: Eingefügt durch Art. 3 des BB vom 20. Dez. 2006 über die Genehmigung und Umsetzung des Haager Übereink. über das auf Trusts anzuwendende Recht und über ihre Anerkennung, in Kraft seit 1. Juli 2007 (AS 2007 2849; BBl 2006 551).
+[^494]: SR 291
 [^495]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^496]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
+[^496]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4111; BBl 2010 6455).
 [^497]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^498]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4111; BBl 2010 6455).
+[^498]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^499]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^500]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^501]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4111; BBl 2010 6455).
+[^500]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4111; BBl 2010 6455).
+[^501]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^502]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^503]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
+[^503]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4111; BBl 2010 6455).
 [^504]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^505]: Eingefügt durch Anhang Ziff. 4 des Bucheffektengesetzes vom 3. Okt. 2008, in Kraft seit 1. Jan. 2010 (AS 2009 3577; BBl 2006 9315).
+[^505]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^506]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^507]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4111; BBl 2010 6455).
-[^508]: Eingefügt durch Ziff. I des BG vom 16. Dez. 1994 (AS 1995 1227; BBl 1991 III 1). Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4111; BBl 2010 6455).
-[^509]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^510]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^511]: Fassung gemäss Ziff. III des BG vom 15. Juni 2018 (Revision des Verjährungsrechts), in Kraft seit 1. Jan. 2020 (AS 2018 5343; BBl 2014 235).
-[^512]: SR 291
-[^513]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^514]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4111; BBl 2010 6455).
-[^515]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4111; BBl 2010 6455).
-[^516]: Fassung gemäss Anhang Ziff. 4 des BG vom 19. Juni 2020 (Aktienrecht), in Kraft seit 20. Okt. 2020 (AS 2020 4005 4145; BBl 2017 399).
+[^507]: Eingefügt durch Anhang Ziff. 4 des Bucheffektengesetzes vom 3. Okt. 2008, in Kraft seit 1. Jan. 2010 (AS 2009 3577; BBl 2006 9315).
+[^508]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
+[^509]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4111; BBl 2010 6455).
+[^510]: Eingefügt durch Ziff. I des BG vom 16. Dez. 1994 (AS 1995 1227; BBl 1991 III 1). Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4111; BBl 2010 6455).
+[^511]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
+[^512]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
+[^513]: Fassung gemäss Ziff. III des BG vom 15. Juni 2018 (Revision des Verjährungsrechts), in Kraft seit 1. Jan. 2020 (AS 2018 5343; BBl 2014 235).
+[^514]: SR 291
+[^515]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
+[^516]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4111; BBl 2010 6455).
 [^517]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4111; BBl 2010 6455).
-[^518]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4111; BBl 2010 6455).
+[^518]: Fassung gemäss Anhang Ziff. 4 des BG vom 19. Juni 2020 (Aktienrecht), in Kraft seit 20. Okt. 2020 (AS 2020 4005 4145; BBl 2017 399).
 [^519]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4111; BBl 2010 6455).
-[^520]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4111; BBl 2010 6455).
-[^521]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4111; BBl 2010 6455).
-[^522]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4111; BBl 2010 6455).
-[^523]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4111; BBl 2010 6455).
+[^520]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4111; BBl 2010 6455).
+[^521]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4111; BBl 2010 6455).
+[^522]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4111; BBl 2010 6455).
+[^523]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4111; BBl 2010 6455).
 [^524]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4111; BBl 2010 6455).
-[^525]: SR 272
-[^526]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4111; BBl 2010 6455).
-[^527]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4111; BBl 2010 6455).
-[^528]: SR 272
+[^525]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4111; BBl 2010 6455).
+[^526]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4111; BBl 2010 6455).
+[^527]: SR 272
+[^528]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4111; BBl 2010 6455).
 [^529]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4111; BBl 2010 6455).
-[^530]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4111; BBl 2010 6455).
+[^530]: SR 272
 [^531]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4111; BBl 2010 6455).
 [^532]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4111; BBl 2010 6455).
-[^533]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4111; BBl 2010 6455).
+[^533]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4111; BBl 2010 6455).
 [^534]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4111; BBl 2010 6455).
 [^535]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4111; BBl 2010 6455).
 [^536]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4111; BBl 2010 6455).
 [^537]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4111; BBl 2010 6455).
 [^538]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4111; BBl 2010 6455).
-[^539]: SR 220
+[^539]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4111; BBl 2010 6455).
 [^540]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4111; BBl 2010 6455).
-[^541]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4111; BBl 2010 6455).
-[^542]: Fassung gemäss Anhang Ziff. 16 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
-[^543]: BS 3 3
-[^544]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4111; BBl 2010 6455).
-[^545]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4111; BBl 2010 6455).
-[^546]: SR 272
+[^541]: SR 220
+[^542]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4111; BBl 2010 6455).
+[^543]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4111; BBl 2010 6455).
+[^544]: Fassung gemäss Anhang Ziff. 16 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
+[^545]: BS 3 3
+[^546]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4111; BBl 2010 6455).
 [^547]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4111; BBl 2010 6455).
-[^548]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4111; BBl 2010 6455).
+[^548]: SR 272
 [^549]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4111; BBl 2010 6455).
-[^550]: SR 220
-[^551]: SR 220
-[^552]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4111; BBl 2010 6455).
-[^553]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4111; BBl 2010 6455).
+[^550]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4111; BBl 2010 6455).
+[^551]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4111; BBl 2010 6455).
+[^552]: SR 220
+[^553]: SR 220
 [^554]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4111; BBl 2010 6455).
-[^555]: SR 311.0
-[^556]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4111; BBl 2010 6455).
-[^557]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4111; BBl 2010 6455).
-[^558]: Heute: Art. 295c.
-[^559]: Eingefügt durch Ziff. IV des BG vom 3. April 1924 (AS 40 391; BBl 1921 I 507). Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^560]: Fassung gemäss Anhang 1 Ziff. II 17 der Zivilprozessordnung vom 19. Dez. 2008, in Kraft seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-[^561]: SR 272
+[^555]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4111; BBl 2010 6455).
+[^556]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4111; BBl 2010 6455).
+[^557]: SR 311.0
+[^558]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4111; BBl 2010 6455).
+[^559]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4111; BBl 2010 6455).
+[^560]: Heute: Art. 295c.
+[^561]: Eingefügt durch Ziff. IV des BG vom 3. April 1924 (AS 40 391; BBl 1921 I 507). Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^562]: Fassung gemäss Anhang 1 Ziff. II 17 der Zivilprozessordnung vom 19. Dez. 2008, in Kraft seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-[^563]: Fassung gemäss Anhang 1 Ziff. II 17 der Zivilprozessordnung vom 19. Dez. 2008, in Kraft seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-[^564]: SR 210
-[^565]: Fassung des zweiten Satzes gemäss Anhang 1 Ziff. II 17 der Zivilprozessordnung vom 19. Dez. 2008, in Kraft seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-[^566]: Aufgehoben durch Ziff. I des BG vom 21. Juni 2013, mit Wirkung seit 1. Jan. 2014 (AS 2013 4111; BBl 2010 6455).
-[^567]: Nummerierung gemäss Ziff. V des BG vom 3. April 1924, in Kraft seit 1. Jan. 1925 (AS 40 391; BBl 1921 I 507).
-[^568]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^569]: [BS 1 173; AS 1962 789 Art. 11 Abs. 3. AS 1978 688 Art. 89 Bst. b]
-[^570]: AS 1995 1227; BBl 1991 III 1
-[^571]: SR 210
-[^572]: AS 2000 2531; BBl 1999 9126 9547
-[^573]: AS 2004 4031; BBl 2003 6369 6377
-[^574]: Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG; SR 171.10).
-[^575]: AS 2006 1205; BBl 2001 4202
-[^576]: AS 2010 4921; BBl 2009 7979 7989
-[^577]: AS 2013 4111; BBl 2010 6455
+[^563]: SR 272
+[^564]: Fassung gemäss Anhang 1 Ziff. II 17 der Zivilprozessordnung vom 19. Dez. 2008, in Kraft seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^565]: Fassung gemäss Anhang 1 Ziff. II 17 der Zivilprozessordnung vom 19. Dez. 2008, in Kraft seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^566]: SR 210
+[^567]: Fassung des zweiten Satzes gemäss Anhang 1 Ziff. II 17 der Zivilprozessordnung vom 19. Dez. 2008, in Kraft seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^568]: Aufgehoben durch Ziff. I des BG vom 21. Juni 2013, mit Wirkung seit 1. Jan. 2014 (AS 2013 4111; BBl 2010 6455).
+[^569]: Nummerierung gemäss Ziff. V des BG vom 3. April 1924, in Kraft seit 1. Jan. 1925 (AS 40 391; BBl 1921 I 507).
+[^570]: Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
+[^571]: [BS 1 173; AS 1962 789 Art. 11 Abs. 3. AS 1978 688 Art. 89 Bst. b]
+[^572]: AS 1995 1227; BBl 1991 III 1
+[^573]: SR 210
+[^574]: AS 2000 2531; BBl 1999 9126 9547
+[^575]: AS 2004 4031; BBl 2003 6369 6377
+[^576]: Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG; SR 171.10).
+[^577]: AS 2006 1205; BBl 2001 4202
+[^578]: AS 2010 4921; BBl 2009 7979 7989
+[^579]: AS 2013 4111; BBl 2010 6455
