@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/892_892_892"
 title: "Federal Act of 10 October 1997 on Combating Money Laundering and Terrorist Financing in the Financial Sector (Anti-Money Laundering Act, AMLA)"
 short: "AMLA"
 lang: "en"
-version: "2021-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/892_892_892/20210701/en/xml/fedlex-data-admin-ch-eli-cc-1998-892_892_892-20210701-en-xml-1.xml"
+version: "2021-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/892_892_892/20210801/en/xml/fedlex-data-admin-ch-eli-cc-1998-892_892_892-20210801-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act<br>on Combating Money Laundering and<br>Terrorist Financing
 
 (Anti-Money Laundering Act, AMLA)**<sup>[^1]</sup>**
 
-of 10 October 1997 (Status as of 1 July 2021)
+of 10 October 1997 (Status as of 1 August 2021)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -52,11 +52,12 @@ Financial intermediaries are:
 - b.[^13] fund management companies as defined in Article 2 paragraph 1 letter d FinIA;
 - b<sup>bis</sup>.[^14] investment companies with variable capital, limited partnerships for collective investment and investment companies with fixed capital in accordance with the Collective Investment Schemes Act of 23 June 2006[^15], as well as the managers of collective assets in accordance with Article 2 paragraph 1 letter c FinIA;
 - c.[^16] insurance institutions as defined in the Insurance Supervision Act of 17 December 2004[^17] that deal in direct life insurance or offer or distribute shares in collective investment schemes;
-- d.[^18] securities firms in accordance with Article 2 paragraph 1 letter e FinIA
-- [tab] d<sup>bis</sup>.[^19] central counterparties and central securities depositories in accordance with the Financial Market Infrastructure Act of 19 June 2015[^20];
-- d<sup>ter</sup>.[^21] payment systems that require authorisation from the Swiss Financial Market Supervisory Authority (FINMA) in accordance with Article 4 paragraph 2 of the Financial Market Infrastructure Act of 19 June 2015;
-- e.[^22] casinos as defined in the Gambling Act of 29 September 2017[^23] (GamblA);
-- f.[^24] promoters of large-scale games under the GamblA.
+- d.[^18] securities firms in accordance with Article 2 paragraph 1 letter e FinIA;
+- [tab] d<sup>bis</sup>.[^19] central counterparties and central securities depositories in accordance with the Financial Market Infrastructure Act of 19 June 2015[^20] (FinMIA);
+- d<sup>ter</sup>.[^21] payment systems that require authorisation from the Swiss Financial Market Supervisory Authority (FINMA) in accordance with Article 4 paragraph 2 FinMIA;
+- d<sup>quater</sup>.[^22] trading facilities for DLT securities in accordance with Article 73*a* FinMIA (DLT trading facilities);
+- e.[^23] casinos as defined in the Gambling Act of 29 September 2017[^24] (GamblA);
+- f.[^25] promoters of large-scale games under the GamblA.
 
 <sup>3</sup>
 
@@ -65,8 +66,8 @@ Financial intermediaries are also persons who on a professional basis accept or 
 - a. carry out credit transactions (in particular in relation to consumer loans or mortgages, factoring, commercial financing or financial leasing);
 - b. provide services related to payment transactions, in particular by carrying out electronic transfers on behalf of other persons, or who issue or manage means of payment such as credit cards and travellers’ cheques;
 - c. trade for their own account or for the account of others in banknotes and coins, money market instruments, foreign exchange, precious metals, commodities and securities (stocks and shares and value rights) as well as their derivatives;
-- d.[^25] ...
-- e.[^26] ...
+- d.[^26] ...
+- e.[^27] ...
 - f. make investments as investment advisers;
 - g. hold securities on deposit or manage securities.
 
@@ -79,7 +80,7 @@ This Act does not apply to:
 - c. persons who provide their services solely to tax-exempt occupational pension institutions;
 - d. financial intermediaries within the meaning of paragraph 3 who provide their services solely to financial intermediaries within the meaning of paragraph 2 or to foreign financial intermediaries who are subject to equivalent supervision.
 
-###### Art. 2a[^27] Definitions
+###### Art. 2a[^28] Definitions
 
 <sup>1</sup>
 
@@ -97,21 +98,21 @@ Politically exposed persons in terms of this Act are:
 
 - [tab] <sup>5</sup> An international sports federation in terms of paragraph 1 letter c is the International Olympic Committee and the non-governmental organisations that it recognised that regulate one or more official sports at global level.
 
-# Chapter 2 Duties[^28]
+# Chapter 2 Duties[^29]
 
-## Section 1 Financial Intermediaries Duty of Due Diligence[^29]
+## Section 1 Financial Intermediaries Duty of Due Diligence[^30]
 
 ###### Art. 3 Verification of the identity of the customer
 
-<sup>1</sup> When establishing a business relationship, the financial intermediary must verify the identity of the customer on the basis of a document of evidentiary value. Where the customer is a legal entity, the financial intermediary must acknowledge the provisions regulating the power to bind the legal entity, and verify the identity of the persons who enter into the business relationship on behalf of the legal entity.[^30]
+<sup>1</sup> When establishing a business relationship, the financial intermediary must verify the identity of the customer on the basis of a document of evidentiary value. Where the customer is a legal entity, the financial intermediary must acknowledge the provisions regulating the power to bind the legal entity, and verify the identity of the persons who enter into the business relationship on behalf of the legal entity.[^31]
 
 <sup>2</sup> In the case of cash transactions with a customer whose identity has not yet been identified, the duty to verify identity applies only if one transaction, or two or more transactions that appear to be connected, involve a considerable financial value.
 
 <sup>3</sup> Insurance institutions must verify the identity of the customer if the amount of a single premium, the regular premium or the total of the premiums involves a considerable financial value.
 
-<sup>4</sup> If in cases under paragraphs 2 or 3 there is any suspicion of money laundering or terrorist financing, the identity of the customer must be verified even if the relevant amounts have not been reached.[^31]
+<sup>4</sup> If in cases under paragraphs 2 or 3 there is any suspicion of money laundering or terrorist financing, the identity of the customer must be verified even if the relevant amounts have not been reached.[^32]
 
-<sup>5</sup> FINMA, the Federal Gaming Board (FGB)[^32] and the self-regulatory organisations shall determine what constitutes a considerable financial value within the meaning of paragraphs 2 and 3 in their respective fields and adjust such values as required.[^33]
+<sup>5</sup> FINMA, the Federal Gaming Board (FGB), the Federal Department of Justice and Police (FDJP), the Federal Customs Administration (FCA) and the self-regulatory organisations shall determine what constitutes a considerable financial value within the meaning of paragraphs 2 and 3 in their respective fields and adjust such values as required.[^33]
 
 ###### Art. 4[^34] Establishing the identity of the beneficial owner
 
@@ -144,7 +145,7 @@ The financial intermediary must clarify the economic background and the purpose 
 - a. the transaction or the business relationship appears unusual, unless its legality is clear;
 - b.[^36] there are indications that assets are the proceeds of a felony or an aggravated tax misdemeanour under Article 305<sup>bis</sup> number 1<sup>bis</sup> SCC[^37] or are subject to the power of disposal of a criminal or terrorist organisation (Art. 260<sup>ter</sup> SCC) or serve the financing of terrorism (Art. 260<sup>quinquies</sup> para. 1 SCC);
 - c. the transaction or the business relationship carries a higher risk;
-- d.[^38] the data on a customer, a beneficial owner or an authorised signatory in a business relationship or transaction are identical or very similar to the data provided to the financial intermediary by FINMA under Article 22*a* paragraph 2 letter a, by a supervisory organisation under Article 22*a* paragraph 2 letter b, by a self-regulatory organisation under Article 22*a* paragraph 2 letter c, or by the FGB under Article 22*a* paragraph 3.
+- d.[^38] the data on a customer, a beneficial owner or an authorised signatory in a business relationship or transaction are identical or very similar to the data provided to the financial intermediary by FINMA under Article 22*a* paragraph 2 letter a, by a supervisory organisation under Article 22*a* paragraph 2 letter b, by a self-regulatory organisation under Article 22*a* paragraph 2 letter c, or by the FGB[^39] under Article 22*a* paragraph 3.
 
 <sup>3</sup> Business relationships with foreign politically exposed persons and their family members or close associates in terms of Article 2*a* paragraph 2 are deemed in every case to be business relationships with a higher risk.
 
@@ -158,15 +159,15 @@ The financial intermediary must clarify the economic background and the purpose 
 
 <sup>3</sup> After the termination of the business relationship or after completion of the transaction, the financial intermediary must retain the records for a minimum of ten years.
 
-###### Art. 7a[^39] Assets of low value
+###### Art. 7a[^40] Assets of low value
 
 The financial intermediary may dispense with complying with the duties of due diligence (Art. 3–7) if the business relationship only involves assets of low value and there is no suspicion of money laundering or terrorist financing.
 
 ###### Art. 8 Organisational measures
 
-Financial intermediaries must take the measures that are required to prevent money laundering and terrorist financing in their field of business.[^40] They must in particular ensure that their staff receive adequate training and that checks are carried out.
+Financial intermediaries must take the measures that are required to prevent money laundering and terrorist financing in their field of business.[^41] They must in particular ensure that their staff receive adequate training and that checks are carried out.
 
-## Section 1a[^41] Dealers’ Duties of Due Diligence
+## Section 1a[^42] Dealers’ Duties of Due Diligence
 
 ###### Art. 8a
 
@@ -183,7 +184,7 @@ Dealers under Article 2 paragraph 1 letter b must fulfil the following duties if
 They must clarify the economic background and purpose of a transaction if:
 
 - a. it appears unusual, unless its legality is clear;
-- b.[^42] there are indications that assets are the proceeds of a felony or an aggravated tax misdemeanour under Article 305<sup>bis</sup> number 1<sup>bis</sup> SCC[^43] or are subject to the power of disposal of a criminal or terrorist organisation (Art. 260<sup>ter</sup> SCC) or serve the financing of terrorism (Art. 260<sup>quinquies</sup> para. 1 SCC).
+- b.[^43] there are indications that assets are the proceeds of a felony or an aggravated tax misdemeanour under Article 305<sup>bis</sup> number 1<sup>bis</sup> SCC[^44] or are subject to the power of disposal of a criminal or terrorist organisation (Art. 260<sup>ter</sup> SCC) or serve the financing of terrorism (Art. 260<sup>quinquies</sup> para. 1 SCC).
 
 <sup>3</sup> Dealers are subject to the duties under paragraphs 1 and 2 even if the cash payment is made in two or more instalments and the individual instalments are less than 100,000 francs, but when added together exceed this amount.
 
@@ -201,74 +202,74 @@ A financial intermediary must immediately file a report with the Money Launderin
 
 - a.
   knows or has reasonable grounds to suspect that assets involved in the business relationship:
-  - 1.[^44] are connected to an offence in terms of Article 260<sup>ter</sup> or 305<sup>bis</sup> SCC[^45],
-  - 2.[^46] are the proceeds of a felony or an aggravated tax misdemeanour under Article 305<sup>bis</sup> number 1<sup>bis</sup> SCC,
-  - 3.[^47] are subject to the power of disposal of a criminal or terrorist organisation, or
+  - 1.[^45] are connected to an offence in terms of Article 260<sup>ter</sup> or 305<sup>bis</sup> SCC[^46],
+  - 2.[^47] are the proceeds of a felony or an aggravated tax misdemeanour under Article 305<sup>bis</sup> number 1<sup>bis</sup> SCC,
+  - 3.[^48] are subject to the power of disposal of a criminal or terrorist organisation, or
   - 4. serve the financing of terrorism (Art. 260<sup>quinquies</sup> para. 1 SCC);
 - b. terminates negotiations aimed at establishing a business relationship because of a reasonable suspicion as defined in letter a;
-- c.[^48] knows or has reason to assume based on the clarifications carried out under Article 6 paragraph 2 letter d that the data passed on by FINMA, the FGB, a supervisory organisation or a self-regulatory organisation relating to a person or organisation corresponds to the data of a customer, a beneficial owner or an authorised signatory in a business relationship or transaction.[^49]
+- c.[^49] knows or has reason to assume based on the clarifications carried out under Article 6 paragraph 2 letter d that the data passed on by FINMA, the FGB, a supervisory organisation or a self-regulatory organisation relating to a person or organisation corresponds to the data of a customer, a beneficial owner or an authorised signatory in a business relationship or transaction.[^50]
 
 <sup>1bis</sup>
 
 A dealer must immediately file a report with the Reporting Office if it knows or has reasonable grounds to suspect that cash payments made in the course of a commercial transaction:
 
-- a.[^50] are connected to an offence under Article 260<sup>ter</sup> or 305<sup>bis</sup> SCC;
+- a.[^51] are connected to an offence under Article 260<sup>ter</sup> or 305<sup>bis</sup> SCC;
 - b. are the proceeds of a felony or an aggravated tax misdemeanour under Article 305<sup>bis</sup> number 1<sup>bis</sup> SCC;
-- c.[^51] are subject to the power of disposal of a criminal organisation; or
-- d.[^52] serve the financing of terrorism (Art. 260<sup>quinquies</sup> para. 1 SCC).[^53]
+- c.[^52] are subject to the power of disposal of a criminal organisation; or
+- d.[^53] serve the financing of terrorism (Art. 260<sup>quinquies</sup> para. 1 SCC).[^54]
 
-<sup>1ter</sup> The name of the financial intermediary or dealer must appear in any report in accordance with paragraph 1. The identity of the financial intermediary’s or dealer’s staff who are in charge of the case may be made anonymous in the report, provided it is guaranteed that the Reporting Office and the competent prosecution authority are able to contact them without delay.[^54]
+<sup>1ter</sup> The name of the financial intermediary or dealer must appear in any report in accordance with paragraph 1. The identity of the financial intermediary’s or dealer’s staff who are in charge of the case may be made anonymous in the report, provided it is guaranteed that the Reporting Office and the competent prosecution authority are able to contact them without delay.[^55]
 
 <sup>2</sup> Lawyers and notaries are not subject to the duty to report insofar as they are bound in their activities by professional secrecy in terms of Article 321 SCC.
 
-###### Art. 9a[^55] Customer orders relating to the reported assets
+###### Art. 9a[^56] Customer orders relating to the reported assets
 
-During the analysis conducted by the Reporting Office under Article 23 paragraph 2, the financial intermediary shall execute customer orders relating to the assets reported under Article 9 paragraph 1 letter a of this Act or under Article 305<sup>ter</sup> paragraph 2 SCC[^56].
+During the analysis conducted by the Reporting Office under Article 23 paragraph 2, the financial intermediary shall execute customer orders relating to the assets reported under Article 9 paragraph 1 letter a of this Act or under Article 305<sup>ter</sup> paragraph 2 SCC[^57].
 
-###### Art. 10[^57] Freezing of assets
+###### Art. 10[^58] Freezing of assets
 
-<sup>1</sup> The financial intermediary shall freeze the assets entrusted to it that are related to the report under Article 9 paragraph 1 letter a of this Act or under Article 305<sup>ter</sup> paragraph 2 SCC[^58] as soon as the Reporting Office informs it that it has forwarded the report to the prosecution authority.
+<sup>1</sup> The financial intermediary shall freeze the assets entrusted to it that are related to the report under Article 9 paragraph 1 letter a of this Act or under Article 305<sup>ter</sup> paragraph 2 SCC[^59] as soon as the Reporting Office informs it that it has forwarded the report to the prosecution authority.
 
 <sup>1bis</sup> It shall without delay freeze the assets entrusted to it that are related to the report under Article 9 paragraph 1 letter c.
 
 <sup>2</sup> It shall continue to freeze the assets until it receives a ruling from the competent prosecution authority, but at most for five working days from the date on which the Reporting Office gives notice of forwarding the report under paragraph 1 or on which it filed the report with the Reporting Office under paragraph 1<sup>bis</sup>.
 
-###### Art. 10a[^59] Prohibition of information
+###### Art. 10a[^60] Prohibition of information
 
-<sup>1</sup> The financial intermediary is prohibited from informing the persons concerned or third parties that it has filed a report under Article 9 of this Act or under Article 305<sup>ter</sup> paragraph 2 SCC[^60]. The self-regulatory organisation to which the financial intermediary is affiliated is not regarded as a third party. The same applies to FINMA and the FGB in relation to the financial intermediaries under their supervision.[^61]
+<sup>1</sup> The financial intermediary is prohibited from informing the persons concerned or third parties that it has filed a report under Article 9 of this Act or under Article 305<sup>ter</sup> paragraph 2 SCC[^61]. The self-regulatory organisation to which the financial intermediary is affiliated is not regarded as a third party. The same applies to FINMA and the FGB in relation to the financial intermediaries under their supervision.[^62]
 
 <sup>2</sup> If the financial intermediary itself is unable to freeze the assets, it may inform the financial intermediary that is able to do so and which is subject to this Act.
 
 <sup>3</sup>
 
-It may also inform another financial intermediary subject to this Act that a report has been submitted under Article 9, provided this is required in order to comply with duties under this Act and provided both financial intermediaries:[^62]
+It may also inform another financial intermediary subject to this Act that a report has been submitted under Article 9, provided this is required in order to comply with duties under this Act and provided both financial intermediaries:[^63]
 
 - a. provide joint services for one customer in connection with the management of that customer's assets on the basis of a contractual agreement to cooperate; or
 - b. are part of the same corporate group.
 
 <sup>4</sup> The financial intermediary who has been informed on the basis of paragraph 2 or 3 is subject to the prohibition of information in paragraph 1.
 
-<sup>5</sup> The dealer is prohibited from informing the persons concerned or third parties that it has filed a report under Article 9.[^63]
+<sup>5</sup> The dealer is prohibited from informing the persons concerned or third parties that it has filed a report under Article 9.[^64]
 
-<sup>6</sup> The prohibition on providing information under paragraphs 1 and 5 does not apply to protecting personal interests in the context of a civil action or criminal or administrative proceedings.[^64]
+<sup>6</sup> The prohibition on providing information under paragraphs 1 and 5 does not apply to protecting personal interests in the context of a civil action or criminal or administrative proceedings.[^65]
 
-###### Art. 11[^65] Exclusion of criminal and civil liability
+###### Art. 11[^66] Exclusion of criminal and civil liability
 
 <sup>1</sup> Any person who in good faith files a report under Article 9 of this Act or who freezes assets in accordance with Article 10 may not be prosecuted for a breach of official, profession or trade secrecy or be held liable for breach of contract.
 
-<sup>2</sup> This exclusion of prosecution and liability also applies to financial intermediaries that file a report under Article 305<sup>ter</sup> paragraph 2 SCC[^66] or to self-regulatory organisations that file a report under Article 27 paragraph 4.
+<sup>2</sup> This exclusion of prosecution and liability also applies to financial intermediaries that file a report under Article 305<sup>ter</sup> paragraph 2 SCC[^67] or to self-regulatory organisations that file a report under Article 27 paragraph 4.
 
-## Section 3[^67] Provision of Information
+## Section 3[^68] Provision of Information
 
 ###### Art. 11a
 
-<sup>1</sup> If the Reporting Office requires additional information in order to analyse a report that it has received in accordance with Article 9 of this Act or Article 305<sup>ter</sup> paragraph 2 SCC[^68], the financial intermediary making the report must on request provide such information that is in its possession.
+<sup>1</sup> If the Reporting Office requires additional information in order to analyse a report that it has received in accordance with Article 9 of this Act or Article 305<sup>ter</sup> paragraph 2 SCC[^69], the financial intermediary making the report must on request provide such information that is in its possession.
 
 <sup>2</sup> If, based on this analysis, it becomes apparent that in addition to the financial intermediary making the report, other financial intermediaries are or were involved in a transaction or business relationship, the financial intermediaries involved must on request provide the Reporting Office with all related information that is in their possession.
 
-<sup>2bis</sup> If, on the basis of the analysis of information from a foreign reporting office, it becomes apparent that financial intermediaries subject to this Act are or have been involved in a transaction or business relationship in connection with this information, the financial intermediaries involved must, on request, disclose to MROS all related information to the extent that it is available to them.[^69]
+<sup>2bis</sup> If, on the basis of the analysis of information from a foreign reporting office, it becomes apparent that financial intermediaries subject to this Act are or have been involved in a transaction or business relationship in connection with this information, the financial intermediaries involved must, on request, disclose to MROS all related information to the extent that it is available to them.[^70]
 
-<sup>3</sup> The Reporting Office shall specify a deadline for the provision of information by the financial intermediaries concerned under paragraphs 1–2<sup>bis</sup>.[^70]
+<sup>3</sup> The Reporting Office shall specify a deadline for the provision of information by the financial intermediaries concerned under paragraphs 1–2<sup>bis</sup>.[^71]
 
 <sup>4</sup> The financial intermediaries are subject to the prohibition of information under Article 10*a* paragraph 1.
 
@@ -278,18 +279,18 @@ It may also inform another financial intermediary subject to this Act that a rep
 
 ## Section 1 General Provisions
 
-###### Art. 12[^71] Responsibility
+###### Art. 12[^72] Responsibility
 
-The following bodies shall supervise compliance by financial intermediaries with the duties set out in Chapter 2:[^72]
+The following bodies shall supervise compliance by financial intermediaries with the duties set out in Chapter 2:[^73]
 
-- a.[^73] for financial intermediaries under Article 2 paragraph 2 letters a to d<sup>ter</sup>, FINMA;
-- b.[^74] for financial intermediaries under Article 2 paragraph 2 letter e, the FGB;
-- b<sup>bis</sup>.[^75] under Article 2 paragraph 2 letter f: the Intercantonal Supervisory and Executive Authority under Article 105 GamblA[^76];
-- c.[^77] for financial intermediaries under Article 2 paragraph 3, the recognised self-regulatory organisations (Art. 24).
+- a.[^74] for financial intermediaries under Article 2 paragraph 2 letters a to d<sup>qua</sup><sup>ter</sup>, FINMA;
+- b.[^75] for financial intermediaries under Article 2 paragraph 2 letter e, the FGB;
+- b<sup>bis</sup>.[^76] under Article 2 paragraph 2 letter f: the Intercantonal Supervisory and Executive Authority under Article 105 GamblA[^77];
+- c.[^78] for financial intermediaries under Article 2 paragraph 3, the recognised self-regulatory organisations (Art. 24).
 
-###### Art. 13[^78]
+###### Art. 13[^79]
 
-###### Art. 14[^79] Licensing and affiliation requirement
+###### Art. 14[^80] Licensing and affiliation requirement
 
 <sup>1</sup> Financial intermediaries within the meaning of Article 2 paragraph 3 must be affiliated to a self-regulatory organisation.
 
@@ -304,11 +305,11 @@ A financial intermediary within the meaning of Article 2 paragraph 3 is entitled
 
 <sup>3</sup> The self-regulatory organisation may make affiliation conditional on the financial intermediary operating in specific sectors.
 
-###### Art. 15[^80] Dealers’ duty to verify
+###### Art. 15[^81] Dealers’ duty to verify
 
 <sup>1</sup> Dealers who must fulfil the duties of due diligence under Article 8*a* shall appoint an audit firm to verify that they are complying with their duties under Chapter Two.
 
-<sup>2</sup> Auditors under Article 5 or audit firms under Article 6 of the Auditor Oversight Act of 16 December 2005[^81] which have the required technical expertise and experience may be appointed as the audit firm.
+<sup>2</sup> Auditors under Article 5 or audit firms under Article 6 of the Auditor Oversight Act of 16 December 2005[^82] which have the required technical expertise and experience may be appointed as the audit firm.
 
 <sup>3</sup> The dealers are obliged to provide the audit firm with all the information and documents required to conduct the audit.
 
@@ -316,57 +317,57 @@ A financial intermediary within the meaning of Article 2 paragraph 3 is entitled
 
 <sup>5</sup>
 
-If a dealer fails to comply with its duty to report, the audit firm shall immediately file a report with the Reporting Office if it has reasonable grounds to suspect that:[^82]
+If a dealer fails to comply with its duty to report, the audit firm shall immediately file a report with the Reporting Office if it has reasonable grounds to suspect that:[^83]
 
-- a.[^83] an offence under Article 260<sup>ter</sup> or 305<sup>bis</sup> SCC[^84] has been committed;
+- a.[^84] an offence under Article 260<sup>ter</sup> or 305<sup>bis</sup> SCC[^85] has been committed;
 - b. assets are the proceeds of a felony or an aggravated tax misdemeanour under Article 305<sup>bis</sup> number 1<sup>bis</sup> SCC;
-- c.[^85] assets are subject to the power of disposal of a criminal or terrorist organisation; or
-- d.[^86] assets serve the financing of terrorism (Art. 260<sup>quinquies</sup> para. 1 SCC).
+- c.[^86] assets are subject to the power of disposal of a criminal or terrorist organisation; or
+- d.[^87] assets serve the financing of terrorism (Art. 260<sup>quinquies</sup> para. 1 SCC).
 
-## Section 2[^87] <br>Duty to Report of the Supervisory Authorities and the Supervisory Organisation[^88]
+## Section 2[^88] <br>Duty to Report of the Supervisory Authorities and the Supervisory Organisation[^89]
 
 ###### Art. 16
 
 <sup>1</sup>
 
-FINMA, the FGB, the Intercantonal Supervisory and Executive Authority under Article 105 GamblA[^89] and the supervisory organisation in accordance with Article 43*a* of the Financial Market Supervision Act of 22 June 2007[^90]shall immediately submit a report to the Reporting Office if they have reasonable grounds to suspect that:[^91]
+FINMA, the FGB, the Intercantonal Supervisory and Executive Authority under Article 105 GamblA[^90] and the supervisory organisation in accordance with Article 43*a* of the Financial Market Supervision Act of 22 June 2007[^91]shall immediately submit a report to the Reporting Office if they have reasonable grounds to suspect that:[^92]
 
-- a.[^92] a criminal offence under Article 260<sup>ter</sup>, 305<sup>bis</sup> or 305<sup>ter</sup> SCC[^93] has been committed;
-- b.[^94] assets are the proceeds of a felony or an aggravated tax misdemeanour under Article 305<sup>bis</sup> number 1<sup>bis</sup> SCC;
-- c.[^95] assets are subject to the power of disposal of a criminal or terrorist organisation; or
-- d.[^96] assets serve the financing of terrorism (Art. 260<sup>quinquies</sup> para. 1 SCC).
+- a.[^93] a criminal offence under Article 260<sup>ter</sup>, 305<sup>bis</sup> or 305<sup>ter</sup> SCC[^94] has been committed;
+- b.[^95] assets are the proceeds of a felony or an aggravated tax misdemeanour under Article 305<sup>bis</sup> number 1<sup>bis</sup> SCC;
+- c.[^96] assets are subject to the power of disposal of a criminal or terrorist organisation; or
+- d.[^97] assets serve the financing of terrorism (Art. 260<sup>quinquies</sup> para. 1 SCC).
 
 <sup>2</sup> This duty applies only if the financial intermediary or the self-regulatory organisation has not already submitted a report.
 
-<sup>3</sup> The supervisory organisation shall submit a copy of the report to FINMA at the same time.[^97]
+<sup>3</sup> The supervisory organisation shall submit a copy of the report to FINMA at the same time.[^98]
 
-## Section 3[^98] Supervision of Financial Intermediaries under Article 2 paragraph 2
+## Section 3[^99] Supervision of Financial Intermediaries under Article 2 paragraph 2
 
-###### Art. 17[^99]
+###### Art. 17[^100]
 
 In the absence of recognised self-regulation, the duties of due diligence defined in Chapter 2 and their fulfilment shall be regulated by:
 
-- a. FINMA for financial intermediaries under Article 2 paragraph 2 letters a and b to d<sup>ter</sup>;
-- b. the competent supervisory authority in accordance with the FINMASA for financial intermediaries under Article 2 paragraph 2 letter a<sup>bis</sup>;
-- c. the FGB for financial intermediaries under Article 2 paragraph 2 letter e.
+- a.[^101] FINMA for financial intermediaries under Article 2 paragraph 2 letters a–d<sup>quater</sup>;
+- b. the FGB for financial intermediaries under Article 2 paragraph 2 letter e;
+- c.[^102] the FDJP for financial intermediaries under Article 2 paragraph 2 letter f.
 
-## Section 3a Supervision of Financial Intermediaries under Article 2 paragraph 3[^100]
+## Section 3a Supervision of Financial Intermediaries under Article 2 paragraph 3[^103]
 
-###### Art. 18 Duties of FINMA[^101]
+###### Art. 18 Duties of FINMA[^104]
 
 <sup>1</sup>
 
-FINMA shall have the following duties in terms of its supervision of the financial intermediaries under Article 2 paragraph 3:[^102]
+FINMA shall have the following duties in terms of its supervision of the financial intermediaries under Article 2 paragraph 3:[^105]
 
 - a. it recognises the self-regulatory organisations or withdraws such recognition;
-- b.[^103] it supervises the self-regulatory organisations;
+- b.[^106] it supervises the self-regulatory organisations;
 - c. it approves the regulations issued by the self-regulatory organisations in accordance with Article 25 and any amendments thereto;
 - d. it ensures that the self-regulatory organisations enforce their regulations;
-- e. and f.[^104] ...
+- e. and f.[^107] ...
 
-<sup>2</sup> ...[^105]
+<sup>2</sup> ...[^108]
 
-<sup>3</sup> In order to preserve professional secrecy, self-regulatory organisations shall arrange for inspections under this Act (AMLA inspections) to be carried out on lawyers by lawyers and on notaries by notaries.[^106]
+<sup>3</sup> In order to preserve professional secrecy, self-regulatory organisations shall arrange for inspections under this Act (AMLA inspections) to be carried out on lawyers by lawyers and on notaries by notaries.[^109]
 
 <sup>4</sup>
 
@@ -375,36 +376,36 @@ The lawyers and notaries instructed to carry out AMLA inspections must meet the 
 - a. lawyer’s or notary’s practising certificate;
 - b. guarantee of that inspections will be carried out properly;
 - c. proof of the relevant knowledge of AMLA, practical experience and continuing professional development;
-- d. independence from the member being checked.[^107]
+- d. independence from the member being checked.[^110]
 
-###### Art. 18a[^108] Public directory
+###### Art. 18a[^111] Public directory
 
 <sup>1</sup> FINMA shall maintain a directory of the financial intermediaries under Article 2 paragraph 3 that are affiliated to a self-regulatory organisation. This directory shall be publicly accessible online.
 
 <sup>2</sup> FINMA shall make the data available via remote access.
 
-###### Art. 19[^109]
+###### Art. 19[^112]
 
-###### Art. 19a[^110]
+###### Art. 19a[^113]
 
-###### Art. 19b[^111]
+###### Art. 19b[^114]
 
-###### Art. 20[^112]
+###### Art. 20[^115]
 
-###### Art. 21 and 22[^113]
+###### Art. 21 and 22[^116]
 
-## Section 3b[^114] Passing on Data on Terrorist Activities
+## Section 3b[^117] Passing on Data on Terrorist Activities
 
 ###### Art. 22a
 
-<sup>1</sup> The Federal Department of Finance (FDF) shall pass on to FINMA and the FGB data that it has received from another State and which has been published by that State on persons and organisations that have been placed on a list in the State concerned due to terrorist activities or their support for terrorist activities on the basis of Resolution 1373 (2001)[^115] of the UN Security Council.
+<sup>1</sup> The Federal Department of Finance (FDF) shall pass on to FINMA and the FGB data that it has received from another State and which has been published by that State on persons and organisations that have been placed on a list in the State concerned due to terrorist activities or their support for terrorist activities on the basis of Resolution 1373 (2001)[^118] of the UN Security Council.
 
 <sup>2</sup>
 
 FINMA shall pass on the data received from the FDF to:
 
-- a.[^116] the financial intermediaries under its supervision in accordance with Article 2 paragraph 2 letters a and b–d<sup>ter</sup>;
-- b.[^117] the supervisory organisations for the attention of the financial intermediaries in accordance with Article 2 letter a<sup>bis</sup>that are subject to their ongoing supervision;
+- a.[^119] the financial intermediaries under its supervision in accordance with Article 2 paragraph 2 letters a and b–d<sup>quater</sup>;
+- b.[^120] the supervisory organisations for the attention of the financial intermediaries in accordance with Article 2 letter a<sup>bis</sup>that are subject to their ongoing supervision;
 - c. the self-regulatory organisations for the attention of the financial intermediaries affiliated to them.
 
 <sup>3</sup> The duty to pass on data under paragraph 2 letter a also applies to the FGB.
@@ -415,9 +416,9 @@ FINMA shall pass on the data received from the FDF to:
 
 ###### Art. 23
 
-<sup>1</sup> The Federal Office of Police[^118] shall manage the Money Laundering Reporting Office Switzerland (the Reporting Office).
+<sup>1</sup> The Federal Office of Police[^121] shall manage the Money Laundering Reporting Office Switzerland (the Reporting Office).
 
-<sup>2</sup> The Reporting Office shall examine and analyse the reports received. If necessary, it shall obtain additional information in accordance with Article 11*a*.[^119].
+<sup>2</sup> The Reporting Office shall examine and analyse the reports received. If necessary, it shall obtain additional information in accordance with Article 11*a*.[^122].
 
 <sup>3</sup> It shall maintain its own data processing system in relation to money laundering.
 
@@ -425,14 +426,14 @@ FINMA shall pass on the data received from the FDF to:
 
 It must notify the responsible prosecution authority immediately if it has reasonable grounds to suspect that:
 
-- a.[^120] an offence as defined in Articles 260<sup>ter</sup> Number 1, 305<sup>bis</sup> or 305<sup>ter</sup> SCC[^121] has been committed;
-- b.[^122] assets are the proceeds of a felony or an aggravated tax misdemeanour under Article 305<sup>bis</sup> number 1<sup>bis</sup> SCC;
-- c.[^123] assets are subject to the power of disposal of a criminal or terrorist organisation; or
-- d. assets serve the financing of terrorism (Art. 260<sup>quinquies</sup> para. 1 SCC).[^124]
+- a.[^123] an offence as defined in Articles 260<sup>ter</sup> Number 1, 305<sup>bis</sup> or 305<sup>ter</sup> SCC[^124] has been committed;
+- b.[^125] assets are the proceeds of a felony or an aggravated tax misdemeanour under Article 305<sup>bis</sup> number 1<sup>bis</sup> SCC;
+- c.[^126] assets are subject to the power of disposal of a criminal or terrorist organisation; or
+- d. assets serve the financing of terrorism (Art. 260<sup>quinquies</sup> para. 1 SCC).[^127]
 
-<sup>5</sup> The Reporting Office shall inform the financial intermediary concerned within 20 working days whether it will pass on the report under Article 9 paragraph 1 letter a to a prosecution authority or not.[^125]
+<sup>5</sup> The Reporting Office shall inform the financial intermediary concerned within 20 working days whether it will pass on the report under Article 9 paragraph 1 letter a to a prosecution authority or not.[^128]
 
-<sup>6</sup> It shall inform the financial intermediary concerned whether it will pass the report under Article 305<sup>ter</sup> paragraph 2 SCC to a prosecution authority or not.[^126]
+<sup>6</sup> It shall inform the financial intermediary concerned whether it will pass the report under Article 305<sup>ter</sup> paragraph 2 SCC to a prosecution authority or not.[^129]
 
 ## Section 5 Self-Regulatory Organisations
 
@@ -445,15 +446,15 @@ Organisations are recognised as self-regulatory organisations if they:
 - a. have regulations in accordance with Article 25;
 - b. supervise their affiliated financial intermediaries with regard to compliance with their duties in terms of Chapter 2; and
 - c.
-  provide the guarantee of irreproachable business conduct and ensure that the persons and audit firms they instruct to carry out inspections:[^127]
+  provide the guarantee of irreproachable business conduct and ensure that the persons and audit firms they instruct to carry out inspections:[^130]
   - 1. possess the required specialist knowledge,
   - 2. provide the required guarantees that inspections will be carried out properly, and
   - 3. are independent of the management and administration of financial intermediaries being inspected;
-- d.[^128] ensure that the audit firms they instruct to carry out inspections and lead auditors fulfil the requirements under Article 24*a*.
+- d.[^131] ensure that the audit firms they instruct to carry out inspections and lead auditors fulfil the requirements under Article 24*a*.
 
-<sup>2</sup> The self-regulatory organisations of the licensed transport undertakings under the Public Transport Act of 20 March 2009[^129] must be independent of their respective managements.[^130]
+<sup>2</sup> The self-regulatory organisations of the licensed transport undertakings under the Public Transport Act of 20 March 2009[^132] must be independent of their respective managements.[^133]
 
-**Art. 24**a*[^131]* Licensing of audit firms and lead auditors
+**Art. 24**a*[^134]* Licensing of audit firms and lead auditors
 
 <sup>1</sup> The self-regulatory organisation shall grant the audit firms and lead auditors the necessary licence and supervise their activity.
 
@@ -461,9 +462,9 @@ Organisations are recognised as self-regulatory organisations if they:
 
 The audit firm shall be licensed if:
 
-- a. it is licensed as an auditor by the Federal Audit Oversight Authority in accordance with Article 6 of the Auditor Oversight Act of 16 December 2005[^132];
+- a. it is licensed as an auditor by the Federal Audit Oversight Authority in accordance with Article 6 of the Auditor Oversight Act of 16 December 2005[^135];
 - b. it is adequately organised for this audit; and
-- c. it does not perform any other activity requiring authorisation under the financial market acts in accordance with Article 1 paragraph 1 of the Financial Market Supervision Act of 22 June 2007[^133] (FINMASA).
+- c. it does not perform any other activity requiring authorisation under the financial market acts in accordance with Article 1 paragraph 1 of the Financial Market Supervision Act of 22 June 2007[^136] (FINMASA).
 
 <sup>3</sup>
 
@@ -492,15 +493,15 @@ They shall further stipulate:
 
 <sup>1</sup> The self-regulatory organisations must maintain lists of their affiliated financial intermediaries and of persons to whom they refuse affiliation.
 
-<sup>2</sup> They must notify FINMA of these lists and of any amendments thereto.[^134]
+<sup>2</sup> They must notify FINMA of these lists and of any amendments thereto.[^137]
 
-###### Art. 26a[^135] Swiss group companies
+###### Art. 26a[^138] Swiss group companies
 
-<sup>1</sup> FINMA may provide for financial intermediaries in accordance with Article 2 paragraph 3 that are Swiss group companies of a financial intermediary in accordance with Article 2 paragraph 2 letters a–d<sup>ter</sup> that proof of compliance with the obligations specified in Chapter 2 may be provided in the audit report for the group.
+<sup>1</sup> FINMA may provide for financial intermediaries in accordance with Article 2 paragraph 3 that are Swiss group companies of a financial intermediary in accordance with Article 2 paragraph 2 letters a–d<sup>quater</sup> that proof of compliance with the obligations specified in Chapter 2 may be provided in the audit report for the group.[^139]
 
 <sup>2</sup> FINMA shall publish a list of group companies in accordance with paragraph 1.
 
-###### Art. 27[^136] Exchange of information and duty to notify
+###### Art. 27[^140] Exchange of information and duty to notify
 
 <sup>1</sup> The self-regulatory organisations and FINMA may mutually exchange any information or documents that they require in order to fulfil their duties.
 
@@ -519,50 +520,50 @@ The self-regulatory organisations shall notify FINMA of:
 
 They shall submit a report immediately to the Reporting Office if they have reasonable grounds to suspect that:
 
-- a.[^137] a criminal offence under Article 260<sup>ter</sup> or 305<sup>bis</sup> of the Swiss Criminal Code[^138] has been committed;
-- b.[^139] assets are the proceeds of a felony or an aggravated tax misdemeanour under Article 305<sup>bis</sup> number 1<sup>bis</sup> SCC;
-- c.[^140] assets are subject to the power of disposal of a criminal or terrorist organisation; or
-- d.[^141] assets serve the financing of terrorism (Art. 260<sup>quinquies</sup> para. 1 SCC).
+- a.[^141] a criminal offence under Article 260<sup>ter</sup> or 305<sup>bis</sup> of the Swiss Criminal Code[^142] has been committed;
+- b.[^143] assets are the proceeds of a felony or an aggravated tax misdemeanour under Article 305<sup>bis</sup> number 1<sup>bis</sup> SCC;
+- c.[^144] assets are subject to the power of disposal of a criminal or terrorist organisation; or
+- d.[^145] assets serve the financing of terrorism (Art. 260<sup>quinquies</sup> para. 1 SCC).
 
 <sup>5</sup> The duty under paragraph 4 does not apply if a report has already been filed by a financial intermediary affiliated to a self-regulatory organisation.
 
-###### Art. 28[^142] Withdrawal of recognition
+###### Art. 28[^146] Withdrawal of recognition
 
-<sup>1</sup> FINMA shall not withdraw recognition from a self-regulatory organisation under Article 37 of the Financial Market Supervision Act of 22 June 2007[^143] without prior warning.
+<sup>1</sup> FINMA shall not withdraw recognition from a self-regulatory organisation under Article 37 of the Financial Market Supervision Act of 22 June 2007[^147] without prior warning.
 
-<sup>2</sup> If a self-regulatory organisation has its recognition withdrawn, its affiliated financial intermediaries must submit a request for affiliation with another self-regulatory organisation within two months.[^144]
+<sup>2</sup> If a self-regulatory organisation has its recognition withdrawn, its affiliated financial intermediaries must submit a request for affiliation with another self-regulatory organisation within two months.[^148]
 
-<sup>3</sup> and<sup>4</sup> ...[^145]
+<sup>3</sup> and<sup>4</sup> ...[^149]
 
 # Chapter 4 Administrative Assistance
 
 ## Section 1 Cooperation among Domestic Authorities
 
-###### Art. 29 Exchange of information among authorities[^146]
+###### Art. 29 Exchange of information among authorities[^150]
 
-<sup>1</sup> FINMA, the FGB, the Intercantonal Supervisory and Executive Authority under Article 105 GamblA[^147] and the Reporting Office may provide each other with any information or documents required for the enforcement of this Act.[^148]
+<sup>1</sup> FINMA, the FGB, the Intercantonal Supervisory and Executive Authority under Article 105 GamblA[^151] and the Reporting Office may provide each other with any information or documents required for the enforcement of this Act.[^152]
 
-<sup>2</sup> The federal, cantonal and communal authorities shall if requested by the Reporting Office or the central offices of the Federal Criminal Police pass on to the Reporting Office or the said central offices all the data required for the analyses in relation to combating money laundering, its predicate offences, organised crime or the financing of terrorism. The data includes in particular financial information and other sensitive personal data and personality profiles obtained in criminal, administrative criminal and administrative proceedings, including those from pending proceedings.[^149]
+<sup>2</sup> The federal, cantonal and communal authorities shall if requested by the Reporting Office or the central offices of the Federal Criminal Police pass on to the Reporting Office or the said central offices all the data required for the analyses in relation to combating money laundering, its predicate offences, organised crime or the financing of terrorism. The data includes in particular financial information and other sensitive personal data and personality profiles obtained in criminal, administrative criminal and administrative proceedings, including those from pending proceedings.[^153]
 
-<sup>2bis</sup> The Reporting Office may provide, on a case by case basis, the authorities referred to in paragraph 2 with information in individual cases provided the authorities use the information exclusively for combating money laundering, its predicate offences, organised crime or the financing of terrorism. Article 30 paragraphs 2–5 applies by analogy.[^150]
+<sup>2bis</sup> The Reporting Office may provide, on a case by case basis, the authorities referred to in paragraph 2 with information in individual cases provided the authorities use the information exclusively for combating money laundering, its predicate offences, organised crime or the financing of terrorism. Article 30 paragraphs 2–5 applies by analogy.[^154]
 
-<sup>2ter</sup> The Reporting Office may only pass on information from foreign reporting offices with their express consent to the authorities referred to in paragraph 2 for the purposes mentioned in paragraph 2<sup>bis</sup>.[^151]
+<sup>2ter</sup> The Reporting Office may only pass on information from foreign reporting offices with their express consent to the authorities referred to in paragraph 2 for the purposes mentioned in paragraph 2<sup>bis</sup>.[^155]
 
-<sup>3</sup> The Reporting Office shall inform FINMA, the FGB and the Intercantonal Supervisory and Executive Authority under Article 105 GamblA of the decisions of the cantonal prosecution authorities.[^152]
+<sup>3</sup> The Reporting Office shall inform FINMA, the FGB and the Intercantonal Supervisory and Executive Authority under Article 105 GamblA of the decisions of the cantonal prosecution authorities.[^156]
 
-###### Art. 29a[^153] Prosecution authorities
+###### Art. 29a[^157] Prosecution authorities
 
-<sup>1</sup> The prosecution authorities shall notify the Reporting Office without delay of any pending proceedings connected with Articles 260<sup>ter</sup>, 260<sup>quinquies</sup> paragraph 1, 305<sup>bis</sup> and 305<sup>ter</sup> paragraph 1 SCC[^154].[^155] They shall provide the Reporting Office without delay with judgements and decisions on the closure of proceedings, including the grounds therefor.
+<sup>1</sup> The prosecution authorities shall notify the Reporting Office without delay of any pending proceedings connected with Articles 260<sup>ter</sup>, 260<sup>quinquies</sup> paragraph 1, 305<sup>bis</sup> and 305<sup>ter</sup> paragraph 1 SCC[^158].[^159] They shall provide the Reporting Office without delay with judgements and decisions on the closure of proceedings, including the grounds therefor.
 
 <sup>2</sup> They shall also notify the Reporting Office without delay of rulings that they have issued on the basis of a report from the Reporting Office.
 
-<sup>3</sup> They may provide FINMA, the FGB and the Intercantonal Supervisory and Executive Authority under Article 105 GamblA[^156] with any information and documents that they require in order to fulfil their duties, provided that this is not prejudicial to the criminal proceedings.[^157]
+<sup>3</sup> They may provide FINMA, the FGB and the Intercantonal Supervisory and Executive Authority under Article 105 GamblA[^160] with any information and documents that they require in order to fulfil their duties, provided that this is not prejudicial to the criminal proceedings.[^161]
 
-<sup>4</sup> FINMA, the FGB and the Intercantonal Supervisory and Executive Authority under Article 105 GamblA shall coordinate any intervention in relation to a financial intermediary with the competent prosecution authorities.[^158] They shall consult with the competent prosecution authorities before passing on any information or documents received.
+<sup>4</sup> FINMA, the FGB and the Intercantonal Supervisory and Executive Authority under Article 105 GamblA shall coordinate any intervention in relation to a financial intermediary with the competent prosecution authorities.[^162] They shall consult with the competent prosecution authorities before passing on any information or documents received.
 
 ## Section 2 Cooperation with Foreign Authorities
 
-###### Art. 30[^159] Cooperation with foreign reporting offices
+###### Art. 30[^163] Cooperation with foreign reporting offices
 
 <sup>1</sup>
 
@@ -578,7 +579,7 @@ The Reporting Office may pass on the personal data and other information that ar
 
 It may pass on the following information in particular:
 
-- [tab] a.[^160]the name of the financial intermediary or the dealer, provided the anonymity is preserved of the person making the report or who has complied with a duty to provide information under this Act;
+- [tab] a.[^164]the name of the financial intermediary or the dealer, provided the anonymity is preserved of the person making the report or who has complied with a duty to provide information under this Act;
 - b. account holders, account numbers and account balances;
 - c. beneficial owners;
 - d. details of transactions.
@@ -601,7 +602,7 @@ The Reporting Office may consent to information being passed on by the foreign r
 
 <sup>6</sup> The Reporting Office is entitled to make more detailed arrangements on the modalities of cooperation with foreign reporting offices.
 
-###### Art. 31[^161] Refusal to provide information
+###### Art. 31[^165] Refusal to provide information
 
 A request for information from a foreign reporting office shall not be granted if:
 
@@ -609,41 +610,41 @@ A request for information from a foreign reporting office shall not be granted i
 - b. the request requires the application of procedural compulsion or other measures or acts for which Swiss law stipulates mutual assistance procedures or another procedure regulated in special legislation or an international treaty;
 - c. national interests or public security and order will be prejudiced.
 
-###### Art. 31a[^162] Applicable provisions of the Federal Act of 7 October 1994 on Central Offices of the Federal Criminal Police
+###### Art. 31a[^166] Applicable provisions of the Federal Act of 7 October 1994 on Central Offices of the Federal Criminal Police
 
-Unless this Act provides otherwise in relation to data processing and administrative assistance provided by the Reporting Office, the first and fourth sections of the Federal Act of 7 October 1994[^163] on the Central Offices of the Federal Criminal Police apply by analogy.
+Unless this Act provides otherwise in relation to data processing and administrative assistance provided by the Reporting Office, the first and fourth sections of the Federal Act of 7 October 1994[^167] on the Central Offices of the Federal Criminal Police apply by analogy.
 
-###### Art. 32 Cooperation with foreign prosecution authorities[^164]
+###### Art. 32 Cooperation with foreign prosecution authorities[^168]
 
-<sup>1</sup> The cooperation of the Reporting Office with foreign prosecution authorities is governed by Article 13 paragraph 2 of the Federal Act of 7 October 1994[^165] on the Central Offices of the Federal Criminal Police.
+<sup>1</sup> The cooperation of the Reporting Office with foreign prosecution authorities is governed by Article 13 paragraph 2 of the Federal Act of 7 October 1994[^169] on the Central Offices of the Federal Criminal Police.
 
-<sup>2</sup> ...[^166]
+<sup>2</sup> ...[^170]
 
-<sup>3</sup> The name of the person who made the report on behalf of the financial intermediary or the dealer or who complied with the duty to provide information under Article 11*a* may not be passed on by the Reporting Office to foreign prosecution authorities.[^167]
+<sup>3</sup> The name of the person who made the report on behalf of the financial intermediary or the dealer or who complied with the duty to provide information under Article 11*a* may not be passed on by the Reporting Office to foreign prosecution authorities.[^171]
 
 # Chapter 5 Processing of Personal Data
 
 ###### Art. 33 Principle
 
-The processing of personal data is governed by the Federal Act of 19 June 1992[^168] on Data Protection.
+The processing of personal data is governed by the Federal Act of 19 June 1992[^172] on Data Protection.
 
 ###### Art. 34 Data collections in connection with the duty to report
 
 <sup>1</sup> Financial intermediaries must maintain separate data collections containing all the documents connected with the report filed.
 
-<sup>2</sup> Data from these data collections may be passed on only to FINMA, the FGB, the Intercantonal Supervisory and Executive Authority under Article 105 GamblA[^169], the supervisory organisation, self-regulatory organisations, the Reporting Office and the prosecution authorities.[^170]
+<sup>2</sup> Data from these data collections may be passed on only to FINMA, the FGB, the Intercantonal Supervisory and Executive Authority under Article 105 GamblA[^173], the supervisory organisation, self-regulatory organisations, the Reporting Office and the prosecution authorities.[^174]
 
-<sup>3</sup> The right to information of persons concerned in accordance with Article 8 of the Federal Act of 19 June 1992[^171] on Data Protection shall be suspended from the filing of a report under Article 9 paragraph 1 of this Act or under Article 305<sup>ter</sup> paragraph 2 SCC[^172] until the time when the Reporting Office informs the financial intermediary under Article 23 paragraph 5 or 6 and for as long as assets are frozen in accordance with Article 10.[^173]
+<sup>3</sup> The right to information of persons concerned in accordance with Article 8 of the Federal Act of 19 June 1992[^175] on Data Protection shall be suspended from the filing of a report under Article 9 paragraph 1 of this Act or under Article 305<sup>ter</sup> paragraph 2 SCC[^176] until the time when the Reporting Office informs the financial intermediary under Article 23 paragraph 5 or 6 and for as long as assets are frozen in accordance with Article 10.[^177]
 
 <sup>4</sup> The data must be destroyed five years after the report is filed.
 
 ###### Art. 35 Processing by the Reporting Office
 
-<sup>1</sup> The processing of personal data by the Reporting Office is governed by the Federal Act of 7 October 1994[^174] on the Central Offices of the Federal Criminal Police. The right of private individuals to information is governed by Article 8 of the Federal Act of 13 June 2008[^175] on Federal Police Information Systems.[^176]
+<sup>1</sup> The processing of personal data by the Reporting Office is governed by the Federal Act of 7 October 1994[^178] on the Central Offices of the Federal Criminal Police. The right of private individuals to information is governed by Article 8 of the Federal Act of 13 June 2008[^179] on Federal Police Information Systems.[^180]
 
-<sup>2</sup> They may on pass on data from these data files to FINMA, the FGB, the Intercantonal Supervisory and Executive Authority under Article 105 GamblA[^177], self-regulatory organisations, the Reporting Office and prosecution authorities.[^178]
+<sup>2</sup> They may on pass on data from these data files to FINMA, the FGB, the Intercantonal Supervisory and Executive Authority under Article 105 GamblA[^181], self-regulatory organisations, the Reporting Office and prosecution authorities.[^182]
 
-###### Art. 35a[^179] Verification
+###### Art. 35a[^183] Verification
 
 <sup>1</sup>
 
@@ -659,33 +660,33 @@ In order to fulfil its duties, the Reporting Office may by means of a computeris
 
 # Chapter 6 Criminal Provisions and Procedure
 
-###### Art. 36[^180]
+###### Art. 36[^184]
 
-###### Art. 37[^181] Violation of the duty to report
+###### Art. 37[^185] Violation of the duty to report
 
 <sup>1</sup> Any person who fails to comply with the duty to report in terms of Article 9 shall be liable to a fine not exceeding 500,000 francs.
 
 <sup>2</sup> If the offender acts through negligence, he or she shall be liable to a fine not exceeding 150,000 francs.
 
-<sup>3</sup> ...[^182]
+<sup>3</sup> ...[^186]
 
-###### Art. 38[^183] Violation of the duty to verify
+###### Art. 38[^187] Violation of the duty to verify
 
 <sup>1</sup> Any dealer that wilfully violates its duty under Article 15 to appoint an audit firm, shall be liable to a fine not exceeding 100,000 francs.
 
 <sup>2</sup> If it acts through negligence, it shall be liable to a fine not exceeding 10,000 francs.
 
-###### Art. 39 and 40[^184]
+###### Art. 39 and 40[^188]
 
 # Chapter 7 Final Provisions
 
-###### Art. 41[^185] Implementation
+###### Art. 41[^189] Implementation
 
 1 The Federal Council shall issue the provisions required for the implementation of this Act.
 
-2 It may authorise FINMA and the FGB to issue implementing provisions on matters of limited importance and in particular on matters of a primarily technical nature.
+2 It may authorise FINMA, the FGB, the FDJP and the FCA to issue implementing provisions on matters of limited importance and in particular on matters of a primarily technical nature.[^190]
 
-###### Art. 42[^186] Transitional provision to the Amendment of 15 June 2018
+###### Art. 42[^191] Transitional provision to the Amendment of 15 June 2018
 
 Financial intermediaries as defined in Article 2 paragraph 3 which at the time of the entry into force of the amendment to this Act of 15 June 2018 have FINMA authorisation in accordance with Article 14 must join a recognised self-regulatory organisation. They must submit their request within one year. They may continue to perform their activity until a decision has been made concerning their request.
 
@@ -699,7 +700,7 @@ Relevant to the French Text only
 
 <sup>2</sup> The Federal Council determines the date on which this Act comes into force.
 
-Commencement Date: 1 April 1998360[^187]
+Commencement Date: 1 April 1998[^192]
 
 [^1]: Amended by No I 7 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revision of the Recommendations of the Financial Action Task Force, in force since 1 Jan. 2016 (AS 2015 1389; BBl 2014 605).
 [^2]: SR 101
@@ -719,172 +720,177 @@ Commencement Date: 1 April 1998360[^187]
 [^16]: Amended by Annex No II 9 of the Collective Investment Schemes Act of 23 June 2006, in force since 1 Jan. 2007 (AS 2006 5379; BBl 2005 6395).
 [^17]: SR 961.01
 [^18]: Amended by Annex No II 15 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^19]: Inserted by Annex No 12 of the Financial Market Infrastructure Act of 19 June 2015, in force since 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
+[^19]: Inserted by Annex No 12 of the Financial Market Infrastructure Act of 19 June 2015 (AS 2015 5339; BBl 2014 7483). Amended by No I 8 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
 [^20]: SR 958.1
-[^21]: Inserted by Annex No 12 of the Financial Market Infrastructure Act of 19 June 2015, in force since 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
-[^22]: Inserted by Annex No 4 of the Gambling Act of 18 Dec. 1998 (AS 2000 677; BBl 1997 III 145). Amended by Annex No II 8 of the Gambling Act of 29 Sept. 2017, in force since 1 Jan. 2019 (AS 2018 5103; BBl 2015 8387).
-[^23]: SR 935.51
-[^24]: Inserted by Annex No II 8 of the Gambling Act of 29 Sept. 2017, in force since 1 Jan. 2019 (AS 2018 5103; BBl 2015 8387).
-[^25]: Repealed by Annex No II 8 of the Insurance Supervision Act of 17 Dec. 2004, with effect from 1 Jan. 2006 (AS 2005 5269; BBl 2003 3789).
-[^26]: Repealed by Annex No II 15 of the Financial Institutions Act of 15 June 2018, with effect from 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^27]: Inserted by No I 7 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revision of the Recommendations of the Financial Action Task Force, in force since 1 Jan. 2016 (AS 2015 1389; BBl 2014 605).
-[^28]: Amended by No I 7 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revision of the Recommendations of the Financial Action Task Force, in force since 1 Jan. 2016 (AS 2015 1389; BBl 2014 605).
+[^21]: Inserted by Annex No 12 of the Financial Market Infrastructure Act of 19 June 2015 (AS 2015 5339; BBl 2014 7483). Amended by No I 8 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
+[^22]: Inserted by No I 8 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
+[^23]: Inserted by Annex No 4 of the Gambling Act of 18 Dec. 1998 (AS 2000 677; BBl 1997 III 145). Amended by Annex No II 8 of the Gambling Act of 29 Sept. 2017, in force since 1 Jan. 2019 (AS 2018 5103; BBl 2015 8387).
+[^24]: SR 935.51
+[^25]: Inserted by Annex No II 8 of the Gambling Act of 29 Sept. 2017, in force since 1 Jan. 2019 (AS 2018 5103; BBl 2015 8387).
+[^26]: Repealed by Annex No II 8 of the Insurance Supervision Act of 17 Dec. 2004, with effect from 1 Jan. 2006 (AS 2005 5269; BBl 2003 3789).
+[^27]: Repealed by Annex No II 15 of the Financial Institutions Act of 15 June 2018, with effect from 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^28]: Inserted by No I 7 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revision of the Recommendations of the Financial Action Task Force, in force since 1 Jan. 2016 (AS 2015 1389; BBl 2014 605).
 [^29]: Amended by No I 7 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revision of the Recommendations of the Financial Action Task Force, in force since 1 Jan. 2016 (AS 2015 1389; BBl 2014 605).
-[^30]: Second sentence inserted by No I 4 of the FA of 3 Oct. 2008 on the Implementation of the revised Recommendations of the Financial Action Task Force, in force since 1 Feb. 2009 (AS 2009 361; BBl 2007 6269).
-[^31]: Amended by No I 4 of the FA of 3 Oct. 2008 on the Implementation of the revised Recommendations of the Financial Action Task Force, in force since 1 Feb. 2009 (AS 2009 361; BBl 2007 6269).
-[^32]: Name corrected by the Federal Assembly Drafting Committee on 31 Jan. 2020, published on 18 Feb. 2020 (AS 2020 501). This modification has been made in the provisions mentioned in the AS.
-[^33]: Amended by Annex No II 15 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^30]: Amended by No I 7 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revision of the Recommendations of the Financial Action Task Force, in force since 1 Jan. 2016 (AS 2015 1389; BBl 2014 605).
+[^31]: Second sentence inserted by No I 4 of the FA of 3 Oct. 2008 on the Implementation of the revised Recommendations of the Financial Action Task Force, in force since 1 Feb. 2009 (AS 2009 361; BBl 2007 6269).
+[^32]: Amended by No I 4 of the FA of 3 Oct. 2008 on the Implementation of the revised Recommendations of the Financial Action Task Force, in force since 1 Feb. 2009 (AS 2009 361; BBl 2007 6269).
+[^33]: Amended by No I 8 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
 [^34]: Amended by No I 7 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revision of the Recommendations of the Financial Action Task Force, in force since 1 Jan. 2016 (AS 2015 1389; BBl 2014 605).
 [^35]: Amended by No I 7 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revision of the Recommendations of the Financial Action Task Force, in force since 1 Jan. 2016 (AS 2015 1389; BBl 2014 605).
 [^36]: Amended by Annex No II 6 of the FedD of 25 Sept. 2020 on the Approval and Implementation of the Council of Europe Convention on the Prevention of Terrorism and its Additional Protocol and the Strengthening of Criminal Justice Instruments for combating Terrorism and Organised Crime, in force since 1 July 2021 (AS 2021 360; BBl 2018 6427).
 [^37]: SR 311.0
 [^38]: Amended by Annex No II 15 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^39]: Inserted by No I 4 of the FA of 3 Oct. 2008 on the Implementation of the revised Recommendations of the Financial Action Task Force, in force since 1 Feb. 2009 (AS 2009 361; BBl 2007 6269).
-[^40]: Amended by No I 4 of the FA of 3 Oct. 2008 on the Implementation of the revised Recommendations of the Financial Action Task Force, in force since 1 Feb. 2009 (AS 2009 361; BBl 2007 6269).
-[^41]: Inserted by No I 7 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revision of the Recommendations of the Financial Action Task Force, in force since 1 Jan. 2016 (AS 2015 1389; BBl 2014 605).
-[^42]: Amended by Annex No II 6 of the FedD of 25 Sept. 2020 on the Approval and Implementation of the Council of Europe Convention on the Prevention of Terrorism and its Additional Protocol and the Strengthening of Criminal Justice Instruments for combating Terrorism and Organised Crime, in force since 1 July 2021 (AS 2021 360; BBl 2018 6427).
-[^43]: SR 311.0
-[^44]: Amended by Annex No II 6 of the FedD of 25 Sept. 2020 on the Approval and Implementation of the Council of Europe Convention on the Prevention of Terrorism and its Additional Protocol and the Strengthening of Criminal Justice Instruments for combating Terrorism and Organised Crime, in force since 1 July 2021 (AS 2021 360; BBl 2018 6427).
-[^45]: SR 311.0
-[^46]: Amended by No I 7 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revision of the Recommendations of the Financial Action Task Force, in force since 1 Jan. 2016 (AS 2015 1389; BBl 2014 605).
-[^47]: Amended by Annex No II 6 of the FedD of 25 Sept. 2020 on the Approval and Implementation of the Council of Europe Convention on the Prevention of Terrorism and its Additional Protocol and the Strengthening of Criminal Justice Instruments for combating Terrorism and Organised Crime, in force since 1 July 2021 (AS 2021 360; BBl 2018 6427).
-[^48]: Inserted by No I 7 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revision of the Recommendations of the Financial Action Task Force (AS 2015 1389; BBl 2014 605) Amended by Annex No II 15 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^49]: Amended by No I 4 of the FA of 3 Oct. 2008 on the Implementation of the 2012 revision of the Recommendations of the Financial Action Task Force, in force since 1 Feb. 2009 (AS 2009 361; BBl 2007 6269).
-[^50]: Amended by Annex No II 6 of the FedD of 25 Sept. 2020 on the Approval and Implementation of the Council of Europe Convention on the Prevention of Terrorism and its Additional Protocol and the Strengthening of Criminal Justice Instruments for combating Terrorism and Organised Crime, in force since 1 July 2021 (AS 2021 360; BBl 2018 6427).
+[^39]: Name corrected by the Federal Assembly Drafting Committee on 31 Jan. 2020, published on 18 Feb. 2020 (AS 2020 501). This modification has been made in the provisions mentioned in the AS
+[^40]: Inserted by No I 4 of the FA of 3 Oct. 2008 on the Implementation of the revised Recommendations of the Financial Action Task Force, in force since 1 Feb. 2009 (AS 2009 361; BBl 2007 6269).
+[^41]: Amended by No I 4 of the FA of 3 Oct. 2008 on the Implementation of the revised Recommendations of the Financial Action Task Force, in force since 1 Feb. 2009 (AS 2009 361; BBl 2007 6269).
+[^42]: Inserted by No I 7 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revision of the Recommendations of the Financial Action Task Force, in force since 1 Jan. 2016 (AS 2015 1389; BBl 2014 605).
+[^43]: Amended by Annex No II 6 of the FedD of 25 Sept. 2020 on the Approval and Implementation of the Council of Europe Convention on the Prevention of Terrorism and its Additional Protocol and the Strengthening of Criminal Justice Instruments for combating Terrorism and Organised Crime, in force since 1 July 2021 (AS 2021 360; BBl 2018 6427).
+[^44]: SR 311.0
+[^45]: Amended by Annex No II 6 of the FedD of 25 Sept. 2020 on the Approval and Implementation of the Council of Europe Convention on the Prevention of Terrorism and its Additional Protocol and the Strengthening of Criminal Justice Instruments for combating Terrorism and Organised Crime, in force since 1 July 2021 (AS 2021 360; BBl 2018 6427).
+[^46]: SR 311.0
+[^47]: Amended by No I 7 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revision of the Recommendations of the Financial Action Task Force, in force since 1 Jan. 2016 (AS 2015 1389; BBl 2014 605).
+[^48]: Amended by Annex No II 6 of the FedD of 25 Sept. 2020 on the Approval and Implementation of the Council of Europe Convention on the Prevention of Terrorism and its Additional Protocol and the Strengthening of Criminal Justice Instruments for combating Terrorism and Organised Crime, in force since 1 July 2021 (AS 2021 360; BBl 2018 6427).
+[^49]: Inserted by No I 7 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revision of the Recommendations of the Financial Action Task Force (AS 2015 1389; BBl 2014 605) Amended by Annex No II 15 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^50]: Amended by No I 4 of the FA of 3 Oct. 2008 on the Implementation of the 2012 revision of the Recommendations of the Financial Action Task Force, in force since 1 Feb. 2009 (AS 2009 361; BBl 2007 6269).
 [^51]: Amended by Annex No II 6 of the FedD of 25 Sept. 2020 on the Approval and Implementation of the Council of Europe Convention on the Prevention of Terrorism and its Additional Protocol and the Strengthening of Criminal Justice Instruments for combating Terrorism and Organised Crime, in force since 1 July 2021 (AS 2021 360; BBl 2018 6427).
-[^52]: Inserted by Annex No II 6 of the FedD of 25 Sept. 2020 on the Approval and Implementation of the Council of Europe Convention on the Prevention of Terrorism and its Additional Protocol and the Strengthening of Criminal Justice Instruments for combating Terrorism and Organised Crime, in force since 1 July 2021 (AS 2021 360; BBl 2018 6427).
-[^53]: Inserted by No I 4 of the FA of 3 Oct. 2008 on the Implementation of the revised Recommendations of the Financial Action Task Force (AS 2009 361; BBl 2007 6269). Amended by No I 7 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revision of the Recommendations of the Financial Action Task Force, in force since 1 Jan. 2016 (AS 2015 1389; BBl 2014 605).
-[^54]: Inserted by No I 7 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revision of the Recommendations of the Financial Action Task Force, in force since 1 Jan. 2016 (AS 2015 1389; BBl 2014 605).
+[^52]: Amended by Annex No II 6 of the FedD of 25 Sept. 2020 on the Approval and Implementation of the Council of Europe Convention on the Prevention of Terrorism and its Additional Protocol and the Strengthening of Criminal Justice Instruments for combating Terrorism and Organised Crime, in force since 1 July 2021 (AS 2021 360; BBl 2018 6427).
+[^53]: Inserted by Annex No II 6 of the FedD of 25 Sept. 2020 on the Approval and Implementation of the Council of Europe Convention on the Prevention of Terrorism and its Additional Protocol and the Strengthening of Criminal Justice Instruments for combating Terrorism and Organised Crime, in force since 1 July 2021 (AS 2021 360; BBl 2018 6427).
+[^54]: Inserted by No I 4 of the FA of 3 Oct. 2008 on the Implementation of the revised Recommendations of the Financial Action Task Force (AS 2009 361; BBl 2007 6269). Amended by No I 7 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revision of the Recommendations of the Financial Action Task Force, in force since 1 Jan. 2016 (AS 2015 1389; BBl 2014 605).
 [^55]: Inserted by No I 7 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revision of the Recommendations of the Financial Action Task Force, in force since 1 Jan. 2016 (AS 2015 1389; BBl 2014 605).
-[^56]: SR 311.0
-[^57]: Amended by No I 7 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revision of the Recommendations of the Financial Action Task Force, in force since 1 Jan. 2016 (AS 2015 1389; BBl 2014 605).
-[^58]: SR 311.0
-[^59]: Inserted by No I 4 of the FA of 3 Oct. 2008 on the Implementation of the revised Recommendations of the Financial Action Task Force, in force since 1 Feb. 2009 (AS 2009 361; BBl 2007 6269).
-[^60]: SR 311.0
-[^61]: Amended by No I 7 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revision of the Recommendations of the Financial Action Task Force, in force since 1 Jan. 2016 (AS 2015 1389; BBl 2014 605).
+[^56]: Inserted by No I 7 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revision of the Recommendations of the Financial Action Task Force, in force since 1 Jan. 2016 (AS 2015 1389; BBl 2014 605).
+[^57]: SR 311.0
+[^58]: Amended by No I 7 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revision of the Recommendations of the Financial Action Task Force, in force since 1 Jan. 2016 (AS 2015 1389; BBl 2014 605).
+[^59]: SR 311.0
+[^60]: Inserted by No I 4 of the FA of 3 Oct. 2008 on the Implementation of the revised Recommendations of the Financial Action Task Force, in force since 1 Feb. 2009 (AS 2009 361; BBl 2007 6269).
+[^61]: SR 311.0
 [^62]: Amended by No I 7 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revision of the Recommendations of the Financial Action Task Force, in force since 1 Jan. 2016 (AS 2015 1389; BBl 2014 605).
-[^63]: Inserted by No I 7 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revision of the Recommendations of the Financial Action Task Force, in force since 1 Jan. 2016 (AS 2015 1389; BBl 2014 605).
+[^63]: Amended by No I 7 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revision of the Recommendations of the Financial Action Task Force, in force since 1 Jan. 2016 (AS 2015 1389; BBl 2014 605).
 [^64]: Inserted by No I 7 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revision of the Recommendations of the Financial Action Task Force, in force since 1 Jan. 2016 (AS 2015 1389; BBl 2014 605).
-[^65]: Amended by No I 4 of the FA of 3 Oct. 2008 on the Implementation of the revised Recommendations of the Financial Action Task Force, in force since 1 Feb. 2009 (AS 2009 361; BBl 2007 6269).
-[^66]: SR 311.0
-[^67]: Inserted by No I of the FA of 21 June 2013, in force since 1 Nov. 2013 (AS 2013 3493; BBl 2012 6941).
-[^68]: SR 311.0
-[^69]: Inserted by Annex No II 6 of the FedD of 25 Sept. 2020 on the Approval and Implementation of the Council of Europe Convention on the Prevention of Terrorism and its Additional Protocol and the Strengthening of Criminal Justice Instruments for combating Terrorism and Organised Crime, in force since 1 July 2021 (AS 2021 360; BBl 2018 6427).
-[^70]: Amended by Annex No II 6 of the FedD of 25 Sept. 2020 on the Approval and Implementation of the Council of Europe Convention on the Prevention of Terrorism and its Additional Protocol and the Strengthening of Criminal Justice Instruments for combating Terrorism and Organised Crime, in force since 1 July 2021 (AS 2021 360; BBl 2018 6427).
-[^71]: Amended by Annex No 17 of the Financial Market Supervision Act of 22 June 2007, in force since 1 Jan. 2009 (AS 2008 5207; BBl 2006 2829).
-[^72]: Amended by Annex No II 15 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^73]: Amended by Annex No 12 of the Financial Market Infrastructure Act of 19 June 2015, in force since 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
-[^74]: Amended by Annex No II 8 of the Gambling Act of 29 Sept. 2017, in force since 1 Jan. 2019 (AS 2018 5103; BBl 2015 8387).
-[^75]: Inserted by Annex No II 8 of the Gambling Act of 29 Sept. 2017, in force since 1 Jan. 2019 (AS 2018 5103; BBl 2015 8387).
-[^76]: SR 935.51
-[^77]: Amended by Annex No II 15 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^78]: Repealed by Annex No 17 of the Financial Market Supervision Act of 22 June 2007, with effect from 1 Jan. 2009 (AS 2008 5207; BBl 2006 2829).
-[^79]: Amended by Annex No II 15 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^80]: Amended by No I 7 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revision of the Recommendations of the Financial Action Task Force, in force since 1 Jan. 2016 (AS 2015 1389; BBl 2014 605).
-[^81]: SR 221.302
-[^82]: Amended by Annex No II 6 of the FedD of 25 Sept. 2020 on the Approval and Implementation of the Council of Europe Convention on the Prevention of Terrorism and its Additional Protocol and the Strengthening of Criminal Justice Instruments for combating Terrorism and Organised Crime, in force since 1 July 2021 (AS 2021 360; BBl 2018 6427).
+[^65]: Inserted by No I 7 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revision of the Recommendations of the Financial Action Task Force, in force since 1 Jan. 2016 (AS 2015 1389; BBl 2014 605).
+[^66]: Amended by No I 4 of the FA of 3 Oct. 2008 on the Implementation of the revised Recommendations of the Financial Action Task Force, in force since 1 Feb. 2009 (AS 2009 361; BBl 2007 6269).
+[^67]: SR 311.0
+[^68]: Inserted by No I of the FA of 21 June 2013, in force since 1 Nov. 2013 (AS 2013 3493; BBl 2012 6941).
+[^69]: SR 311.0
+[^70]: Inserted by Annex No II 6 of the FedD of 25 Sept. 2020 on the Approval and Implementation of the Council of Europe Convention on the Prevention of Terrorism and its Additional Protocol and the Strengthening of Criminal Justice Instruments for combating Terrorism and Organised Crime, in force since 1 July 2021 (AS 2021 360; BBl 2018 6427).
+[^71]: Amended by Annex No II 6 of the FedD of 25 Sept. 2020 on the Approval and Implementation of the Council of Europe Convention on the Prevention of Terrorism and its Additional Protocol and the Strengthening of Criminal Justice Instruments for combating Terrorism and Organised Crime, in force since 1 July 2021 (AS 2021 360; BBl 2018 6427).
+[^72]: Amended by Annex No 17 of the Financial Market Supervision Act of 22 June 2007, in force since 1 Jan. 2009 (AS 2008 5207; BBl 2006 2829).
+[^73]: Amended by Annex No II 15 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^74]: Amended by No I 8 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
+[^75]: Amended by Annex No II 8 of the Gambling Act of 29 Sept. 2017, in force since 1 Jan. 2019 (AS 2018 5103; BBl 2015 8387).
+[^76]: Inserted by Annex No II 8 of the Gambling Act of 29 Sept. 2017, in force since 1 Jan. 2019 (AS 2018 5103; BBl 2015 8387).
+[^77]: SR 935.51
+[^78]: Amended by Annex No II 15 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^79]: Repealed by Annex No 17 of the Financial Market Supervision Act of 22 June 2007, with effect from 1 Jan. 2009 (AS 2008 5207; BBl 2006 2829).
+[^80]: Amended by Annex No II 15 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^81]: Amended by No I 7 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revision of the Recommendations of the Financial Action Task Force, in force since 1 Jan. 2016 (AS 2015 1389; BBl 2014 605).
+[^82]: SR 221.302
 [^83]: Amended by Annex No II 6 of the FedD of 25 Sept. 2020 on the Approval and Implementation of the Council of Europe Convention on the Prevention of Terrorism and its Additional Protocol and the Strengthening of Criminal Justice Instruments for combating Terrorism and Organised Crime, in force since 1 July 2021 (AS 2021 360; BBl 2018 6427).
-[^84]: SR 311.0
-[^85]: Amended by Annex No II 6 of the FedD of 25 Sept. 2020 on the Approval and Implementation of the Council of Europe Convention on the Prevention of Terrorism and its Additional Protocol and the Strengthening of Criminal Justice Instruments for combating Terrorism and Organised Crime, in force since 1 July 2021 (AS 2021 360; BBl 2018 6427).
-[^86]: Inserted by Annex No II 6 of the FedD of 25 Sept. 2020 on the Approval and Implementation of the Council of Europe Convention on the Prevention of Terrorism and its Additional Protocol and the Strengthening of Criminal Justice Instruments for combating Terrorism and Organised Crime, in force since 1 July 2021 (AS 2021 360; BBl 2018 6427).
-[^87]: Amended by Annex No 17 of the Financial Market Supervision Act of 22 June 2007, in force since 1 Jan. 2009 (AS 2008 5207; BBl 2006 2829).
-[^88]: Amended by Annex No II 15 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^89]: SR 935.51
-[^90]: SR 956.1
-[^91]: Amended by Annex No II 15 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901). Corrected by the FA Drafting Committee on 31 Jan. 2020, published on 18 Feb. 2020 (AS 2020 501).
-[^92]: Amended by Annex No II 6 of the FedD of 25 Sept. 2020 on the Approval and Implementation of the Council of Europe Convention on the Prevention of Terrorism and its Additional Protocol and the Strengthening of Criminal Justice Instruments for combating Terrorism and Organised Crime, in force since 1 July 2021 (AS 2021 360; BBl 2018 6427).
-[^93]: SR 311.0
-[^94]: Amended by No I 7 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revision of the Recommendations of the Financial Action Task Force, in force since 1 Jan. 2016 (AS 2015 1389; BBl 2014 605).
-[^95]: Amended by Annex No II 6 of the FedD of 25 Sept. 2020 on the Approval and Implementation of the Council of Europe Convention on the Prevention of Terrorism and its Additional Protocol and the Strengthening of Criminal Justice Instruments for combating Terrorism and Organised Crime, in force since 1 July 2021 (AS 2021 360; BBl 2018 6427).
-[^96]: Inserted by No I 4 of the FA of 3 Oct. 2008 on the Implementation of the revised Recommendations of the Financial Action Task Force, in force since 1 Feb. 2009 (AS 2009 361; BBl 2007 6269).
-[^97]: Inserted by Annex No II 15 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^98]: Amended by Annex No 17 of the Financial Market Supervision Act of 22 June 2007, in force since 1 Jan. 2009 (AS 2008 5207; BBl 2006 2829).
-[^99]: Amended by Annex No II 15 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901). Corrected by the Federal Assembly Drafting Committee on 24 Sept. 2019 (AS 2019 5065).
-[^100]: Inserted by Annex No 17 of the Financial Market Supervision Act of 22 June 2007, in force since 1 Jan. 2009 (AS 2008 5207; BBl 2006 2829).
-[^101]: Amended by Annex No 17 of the Financial Market Supervision Act of 22 June 2007, in force since 1 Jan. 2009 (AS 2008 5207; BBl 2006 2829).
-[^102]: Amended by Annex No 17 of the Financial Market Supervision Act of 22 June 2007, in force since 1 Jan. 2009 (AS 2008 5207; BBl 2006 2829).
-[^103]: Amended by Annex No II 15 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^104]: Repealed by Annex No II 15 of the Financial Institutions Act of 15 June 2018, with effect from 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^105]: Repealed by Annex No 7 of the FA of 20 June 2014 (Consolidation of Oversight of Audit Companies), with effect from 1 Jan. 2015 (AS 2014 4073; BBl 2013 6857).
+[^84]: Amended by Annex No II 6 of the FedD of 25 Sept. 2020 on the Approval and Implementation of the Council of Europe Convention on the Prevention of Terrorism and its Additional Protocol and the Strengthening of Criminal Justice Instruments for combating Terrorism and Organised Crime, in force since 1 July 2021 (AS 2021 360; BBl 2018 6427).
+[^85]: SR 311.0
+[^86]: Amended by Annex No II 6 of the FedD of 25 Sept. 2020 on the Approval and Implementation of the Council of Europe Convention on the Prevention of Terrorism and its Additional Protocol and the Strengthening of Criminal Justice Instruments for combating Terrorism and Organised Crime, in force since 1 July 2021 (AS 2021 360; BBl 2018 6427).
+[^87]: Inserted by Annex No II 6 of the FedD of 25 Sept. 2020 on the Approval and Implementation of the Council of Europe Convention on the Prevention of Terrorism and its Additional Protocol and the Strengthening of Criminal Justice Instruments for combating Terrorism and Organised Crime, in force since 1 July 2021 (AS 2021 360; BBl 2018 6427).
+[^88]: Amended by Annex No 17 of the Financial Market Supervision Act of 22 June 2007, in force since 1 Jan. 2009 (AS 2008 5207; BBl 2006 2829).
+[^89]: Amended by Annex No II 15 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^90]: SR 935.51
+[^91]: SR 956.1
+[^92]: Amended by Annex No II 15 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901). Corrected by the FA Drafting Committee on 31 Jan. 2020, published on 18 Feb. 2020 (AS 2020 501).
+[^93]: Amended by Annex No II 6 of the FedD of 25 Sept. 2020 on the Approval and Implementation of the Council of Europe Convention on the Prevention of Terrorism and its Additional Protocol and the Strengthening of Criminal Justice Instruments for combating Terrorism and Organised Crime, in force since 1 July 2021 (AS 2021 360; BBl 2018 6427).
+[^94]: SR 311.0
+[^95]: Amended by No I 7 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revision of the Recommendations of the Financial Action Task Force, in force since 1 Jan. 2016 (AS 2015 1389; BBl 2014 605).
+[^96]: Amended by Annex No II 6 of the FedD of 25 Sept. 2020 on the Approval and Implementation of the Council of Europe Convention on the Prevention of Terrorism and its Additional Protocol and the Strengthening of Criminal Justice Instruments for combating Terrorism and Organised Crime, in force since 1 July 2021 (AS 2021 360; BBl 2018 6427).
+[^97]: Inserted by No I 4 of the FA of 3 Oct. 2008 on the Implementation of the revised Recommendations of the Financial Action Task Force, in force since 1 Feb. 2009 (AS 2009 361; BBl 2007 6269).
+[^98]: Inserted by Annex No II 15 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^99]: Amended by Annex No 17 of the Financial Market Supervision Act of 22 June 2007, in force since 1 Jan. 2009 (AS 2008 5207; BBl 2006 2829).
+[^100]: Amended by Annex No II 15 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901). Corrected by the Federal Assembly Drafting Committee on 24 Sept. 2019 (AS 2019 5065).
+[^101]: Amended by No I 8 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
+[^102]: Amended by No I 8 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
+[^103]: Inserted by Annex No 17 of the Financial Market Supervision Act of 22 June 2007, in force since 1 Jan. 2009 (AS 2008 5207; BBl 2006 2829).
+[^104]: Amended by Annex No 17 of the Financial Market Supervision Act of 22 June 2007, in force since 1 Jan. 2009 (AS 2008 5207; BBl 2006 2829).
+[^105]: Amended by Annex No 17 of the Financial Market Supervision Act of 22 June 2007, in force since 1 Jan. 2009 (AS 2008 5207; BBl 2006 2829).
 [^106]: Amended by Annex No II 15 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^107]: Inserted by Annex No 7 of the FA of 20 June 2014 (Consolidation of Oversight of Audit Companies), in force since 1 Jan. 2015 (AS 2014 4073; BBl 2013 6857).
-[^108]: Inserted by Annex No 17 of the Financial Market Supervision Act of 22 June 2007, in force since 1 Jan. 2009 (AS 2008 5207; BBl 2006 2829).
-[^109]: Repealed by Annex No 17 of the Financial Market Supervision Act of 22 June 2007, with effect from 1 Jan. 2009 (AS 2008 5207; BBl 2006 2829).
-[^110]: Inserted by Annex No 17 of the Financial Market Supervision Act of 22 June 2007 (AS 2008 5207; BBl 2006 2829). Repealed by Annex No II 15 of the Financial Institutions Act of 15 June 2018, with effect from 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^111]: Inserted by Annex No 17 of the Financial Market Supervision Act of 22 June 2007, (AS 2008 5207; BBl 2006 2829). Repealed by Annex No 7 of the FA of 20 June 2014 (Consolidation of Oversight of Audit Companies), with effect from 1 Jan. 2015 (AS 2014 4073; BBl 2013 6857).
-[^112]: Repealed by Annex No II 15 of the Financial Institutions Act of 15 June 2018, with effect from 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^113]: Repealed by Annex No 17 of the Financial Market Supervision Act of 22 June 2007, with effect from 1 Jan. 2009 (AS 2008 5207; BBl 2006 2829).
-[^114]: Inserted by No I 7 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revision of the Recommendations of the Financial Action Task Force, in force since 1 Jan. 2016 (AS 2015 1389; BBl 2014 605).
-[^115]: www.un.org > English > Security Council > Security Council Resolutions > 2001 > 5/RES/1373 (2001)
-[^116]: Amended by Annex No II 15 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^117]: Amended by Annex No II 15 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^118]: The title of this administrative entity has been amended in application of Art. 16 para. 3 of the Publication O of 17 Nov. 2004 (AS 2004 4937).
-[^119]: Amended by No I of the FA of 21 June 2013, in force since 1 Nov. 2013 (AS 2013 3493; BBl 2012 6941).
-[^120]: Amended by Annex No II 6 of the FedD of 25 Sept. 2020 on the Approval and Implementation of the Council of Europe Convention on the Prevention of Terrorism and its Additional Protocol and the Strengthening of Criminal Justice Instruments for combating Terrorism and Organised Crime, in force since 1 July 2021 (AS 2021 360; BBl 2018 6427).
-[^121]: SR 311.0
-[^122]: Amended by No I 7 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revision of the Recommendations of the Financial Action Task Force, in force since 1 Jan. 2016 (AS 2015 1389; BBl 2014 605).
+[^107]: Repealed by Annex No II 15 of the Financial Institutions Act of 15 June 2018, with effect from 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^108]: Repealed by Annex No 7 of the FA of 20 June 2014 (Consolidation of Oversight of Audit Companies), with effect from 1 Jan. 2015 (AS 2014 4073; BBl 2013 6857).
+[^109]: Amended by Annex No II 15 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^110]: Inserted by Annex No 7 of the FA of 20 June 2014 (Consolidation of Oversight of Audit Companies), in force since 1 Jan. 2015 (AS 2014 4073; BBl 2013 6857).
+[^111]: Inserted by Annex No 17 of the Financial Market Supervision Act of 22 June 2007, in force since 1 Jan. 2009 (AS 2008 5207; BBl 2006 2829).
+[^112]: Repealed by Annex No 17 of the Financial Market Supervision Act of 22 June 2007, with effect from 1 Jan. 2009 (AS 2008 5207; BBl 2006 2829).
+[^113]: Inserted by Annex No 17 of the Financial Market Supervision Act of 22 June 2007 (AS 2008 5207; BBl 2006 2829). Repealed by Annex No II 15 of the Financial Institutions Act of 15 June 2018, with effect from 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^114]: Inserted by Annex No 17 of the Financial Market Supervision Act of 22 June 2007, (AS 2008 5207; BBl 2006 2829). Repealed by Annex No 7 of the FA of 20 June 2014 (Consolidation of Oversight of Audit Companies), with effect from 1 Jan. 2015 (AS 2014 4073; BBl 2013 6857).
+[^115]: Repealed by Annex No II 15 of the Financial Institutions Act of 15 June 2018, with effect from 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^116]: Repealed by Annex No 17 of the Financial Market Supervision Act of 22 June 2007, with effect from 1 Jan. 2009 (AS 2008 5207; BBl 2006 2829).
+[^117]: Inserted by No I 7 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revision of the Recommendations of the Financial Action Task Force, in force since 1 Jan. 2016 (AS 2015 1389; BBl 2014 605).
+[^118]: www.un.org > English > Security Council > Security Council Resolutions > 2001 > 5/RES/1373 (2001)
+[^119]: Amended by No I 8 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
+[^120]: Amended by Annex No II 15 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^121]: The title of this administrative entity has been amended in application of Art. 16 para. 3 of the Publication O of 17 Nov. 2004 (AS 2004 4937).
+[^122]: Amended by No I of the FA of 21 June 2013, in force since 1 Nov. 2013 (AS 2013 3493; BBl 2012 6941).
 [^123]: Amended by Annex No II 6 of the FedD of 25 Sept. 2020 on the Approval and Implementation of the Council of Europe Convention on the Prevention of Terrorism and its Additional Protocol and the Strengthening of Criminal Justice Instruments for combating Terrorism and Organised Crime, in force since 1 July 2021 (AS 2021 360; BBl 2018 6427).
-[^124]: Amended by No I 4 of the FA of 3 Oct. 2008 on the Implementation of the revised Recommendations of the Financial Action Task Force, in force since 1 Feb. 2009 (AS 2009 361; BBl 2007 6269).
-[^125]: Inserted by No I 7 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revision of the Recommendations of the Financial Action Task Force, in force since 1 Jan. 2016 (AS 2015 1389; BBl 2014 605).
-[^126]: Inserted by No I 7 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revision of the Recommendations of the Financial Action Task Force, in force since 1 Jan. 2016 (AS 2015 1389; BBl 2014 605).
-[^127]: Amended by Annex No II 15 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^128]: Inserted by Annex No 7 of the FA of 20 June 2014 (Consolidation of Oversight of Audit Companies) (AS 2014 4073; BBl 2013 6857). Amended by Annex No II 15 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^129]: SR 745.1
-[^130]: Amended by Annex No II 3 of the Postal Services Organisation Act of 17 Dec. 2010, in force since 1 Oct. 2012 (AS 2012 5043; BBl 2009 5265).
-[^131]: Inserted by Annex No II 15 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^132]: SR 221.302
-[^133]: SR 956.1
-[^134]: Amended by Annex No 17 of the Financial Market Supervision Act of 22 June 2007, in force since 1 Jan. 2009 (AS 2008 5207; BBl 2006 2829).
-[^135]: Inserted by Annex No II 15 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^136]: Amended by Annex No 17 of the Financial Market Supervision Act of 22 June 2007, in force since 1 Jan. 2009 (AS 2008 5207; BBl 2006 2829).
-[^137]: Amended by Annex No II 6 of the FedD of 25 Sept. 2020 on the Approval and Implementation of the Council of Europe Convention on the Prevention of Terrorism and its Additional Protocol and the Strengthening of Criminal Justice Instruments for combating Terrorism and Organised Crime, in force since 1 July 2021 (AS 2021 360; BBl 2018 6427).
-[^138]: SR 311.0
-[^139]: Amended by No I 7 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revision of the Recommendations of the Financial Action Task Force, in force since 1 Jan. 2016 (AS 2015 1389; BBl 2014 605).
-[^140]: Amended by Annex No II 6 of the FedD of 25 Sept. 2020 on the Approval and Implementation of the Council of Europe Convention on the Prevention of Terrorism and its Additional Protocol and the Strengthening of Criminal Justice Instruments for combating Terrorism and Organised Crime, in force since 1 July 2021 (AS 2021 360; BBl 2018 6427).
-[^141]: Inserted by No I 4 of the FA of 3 Oct. 2008 on the Implementation of the revised Recommendations of the Financial Action Task Force, in force since 1 Feb. 2009 (AS 2009 361; BBl 2007 6269).
-[^142]: Amended by Annex No 17 of the Financial Market Supervision Act of 22 June 2007, in force since 1 Jan. 2009 (AS 2008 5207; BBl 2006 2829).
-[^143]: SR 956.1
-[^144]: Amended by Annex No II 15 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^145]: Repealed by Annex No II 15 of the Financial Institutions Act of 15 June 2018, with effect from 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^146]: Inserted by No I 4 of the FA of 3 Oct. 2008 on the Implementation of the revised Recommendations of the Financial Action Task Force, in force since 1 Feb. 2009 (AS 2009 361; BBl 2007 6269).
-[^147]: SR 935.51
-[^148]: Amended by Annex No II 8 of the Gambling Act of 29 Sept. 2017, in force since 1 Jan. 2019 (AS 2018 5103; BBl 2015 8387).
-[^149]: Amended by No I 7 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revision of the Recommendations of the Financial Action Task Force, in force since 1 Jan. 2016 (AS 2015 1389; BBl 2014 605).
-[^150]: Inserted by No I 7 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revision of the Recommendations of the Financial Action Task Force, in force since 1 Jan. 2016 (AS 2015 1389; BBl 2014 605).
-[^151]: Inserted by No I 7 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revision of the Recommendations of the Financial Action Task Force, in force since 1 Jan. 2016 (AS 2015 1389; BBl 2014 605).
+[^124]: SR 311.0
+[^125]: Amended by No I 7 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revision of the Recommendations of the Financial Action Task Force, in force since 1 Jan. 2016 (AS 2015 1389; BBl 2014 605).
+[^126]: Amended by Annex No II 6 of the FedD of 25 Sept. 2020 on the Approval and Implementation of the Council of Europe Convention on the Prevention of Terrorism and its Additional Protocol and the Strengthening of Criminal Justice Instruments for combating Terrorism and Organised Crime, in force since 1 July 2021 (AS 2021 360; BBl 2018 6427).
+[^127]: Amended by No I 4 of the FA of 3 Oct. 2008 on the Implementation of the revised Recommendations of the Financial Action Task Force, in force since 1 Feb. 2009 (AS 2009 361; BBl 2007 6269).
+[^128]: Inserted by No I 7 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revision of the Recommendations of the Financial Action Task Force, in force since 1 Jan. 2016 (AS 2015 1389; BBl 2014 605).
+[^129]: Inserted by No I 7 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revision of the Recommendations of the Financial Action Task Force, in force since 1 Jan. 2016 (AS 2015 1389; BBl 2014 605).
+[^130]: Amended by Annex No II 15 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^131]: Inserted by Annex No 7 of the FA of 20 June 2014 (Consolidation of Oversight of Audit Companies) (AS 2014 4073; BBl 2013 6857). Amended by Annex No II 15 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^132]: SR 745.1
+[^133]: Amended by Annex No II 3 of the Postal Services Organisation Act of 17 Dec. 2010, in force since 1 Oct. 2012 (AS 2012 5043; BBl 2009 5265).
+[^134]: Inserted by Annex No II 15 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^135]: SR 221.302
+[^136]: SR 956.1
+[^137]: Amended by Annex No 17 of the Financial Market Supervision Act of 22 June 2007, in force since 1 Jan. 2009 (AS 2008 5207; BBl 2006 2829).
+[^138]: Inserted by Annex No II 15 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^139]: Amended by No I 8 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
+[^140]: Amended by Annex No 17 of the Financial Market Supervision Act of 22 June 2007, in force since 1 Jan. 2009 (AS 2008 5207; BBl 2006 2829).
+[^141]: Amended by Annex No II 6 of the FedD of 25 Sept. 2020 on the Approval and Implementation of the Council of Europe Convention on the Prevention of Terrorism and its Additional Protocol and the Strengthening of Criminal Justice Instruments for combating Terrorism and Organised Crime, in force since 1 July 2021 (AS 2021 360; BBl 2018 6427).
+[^142]: SR 311.0
+[^143]: Amended by No I 7 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revision of the Recommendations of the Financial Action Task Force, in force since 1 Jan. 2016 (AS 2015 1389; BBl 2014 605).
+[^144]: Amended by Annex No II 6 of the FedD of 25 Sept. 2020 on the Approval and Implementation of the Council of Europe Convention on the Prevention of Terrorism and its Additional Protocol and the Strengthening of Criminal Justice Instruments for combating Terrorism and Organised Crime, in force since 1 July 2021 (AS 2021 360; BBl 2018 6427).
+[^145]: Inserted by No I 4 of the FA of 3 Oct. 2008 on the Implementation of the revised Recommendations of the Financial Action Task Force, in force since 1 Feb. 2009 (AS 2009 361; BBl 2007 6269).
+[^146]: Amended by Annex No 17 of the Financial Market Supervision Act of 22 June 2007, in force since 1 Jan. 2009 (AS 2008 5207; BBl 2006 2829).
+[^147]: SR 956.1
+[^148]: Amended by Annex No II 15 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^149]: Repealed by Annex No II 15 of the Financial Institutions Act of 15 June 2018, with effect from 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^150]: Inserted by No I 4 of the FA of 3 Oct. 2008 on the Implementation of the revised Recommendations of the Financial Action Task Force, in force since 1 Feb. 2009 (AS 2009 361; BBl 2007 6269).
+[^151]: SR 935.51
 [^152]: Amended by Annex No II 8 of the Gambling Act of 29 Sept. 2017, in force since 1 Jan. 2019 (AS 2018 5103; BBl 2015 8387).
-[^153]: Inserted by No I 4 of the FA of 3 Oct. 2008 on the Implementation of the revised Recommendations of the Financial Action Task Force, in force since 1 Feb. 2009 (AS 2009 361; BBl 2007 6269).
-[^154]: SR 311.0
-[^155]: Amended by Annex No II 6 of the FedD of 25 Sept. 2020 on the Approval and Implementation of the Council of Europe Convention on the Prevention of Terrorism and its Additional Protocol and the Strengthening of Criminal Justice Instruments for combating Terrorism and Organised Crime, in force since 1 July 2021 (AS 2021 360; BBl 2018 6427).
-[^156]: SR 935.51
-[^157]: Amended by Annex No II 8 of the Gambling Act of 29 Sept. 2017, in force since 1 Jan. 2019 (AS 2018 5103; BBl 2015 8387).
-[^158]: Amended by Annex No II 8 of the Gambling Act of 29 Sept. 2017, in force since 1 Jan. 2019 (AS 2018 5103; BBl 2015 8387).
-[^159]: Amended by No I of the FA of 21 June 2013, in force since 1 Nov. 2013 (AS 2013 3493; BBl 2012 6941).
-[^160]: Amended by No I 7 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revision of the Recommendations of the Financial Action Task Force, in force since 1 Jan. 2016 (AS 2015 1389; BBl 2014 605).
-[^161]: Amended by No I of the FA of 21 June 2013, in force since 1 Nov. 2013 (AS 2013 3493; BBl 2012 6941).
-[^162]: Inserted by No I of the FA of 21 June 2013, in force since 1 Nov. 2013 (AS 2013 3493; BBl 2012 6941).
-[^163]: SR 360
-[^164]: Amended by No I of the FA of 21 June 2013, in force since 1 Nov. 2013 (AS 2013 3493; BBl 2012 6941).
-[^165]: SR 360
-[^166]: Repealed by No I of the FA of 21 June 2013, with effect from 1 Nov. 2013 (AS 2013 3493; BBl 2012 6941).
-[^167]: Inserted by No I 4 of the FA of 3 Oct. 2008 on the Implementation of the revised Recommendations of the Financial Action Task Force (AS 2009 361; BBl 2007 6269). Amended by No I 7 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revision of the Recommendations of the Financial Action Task Force, in force since 1 Jan. 2016 (AS 2015 1389; BBl 2014 605).
-[^168]: SR 235.1
-[^169]: SR 935.51
-[^170]: Amended by Annex No II 15 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901). Corrected by the Federal Assembly Drafting Committee on 31 Jan. 2020, published on 18 Feb. 2020 (AS 2020 501).
-[^171]: SR 235.1
-[^172]: SR 311.0
-[^173]: Amended by No I 7 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revision of the Recommendations of the Financial Action Task Force, in force since 1 Jan. 2016 (AS 2015 1389; BBl 2014 605).
-[^174]: SR 360
-[^175]: SR 361
-[^176]: Amended by Annex 1 No 9 of the FA of 13 June 2008 on Federal Police Information Systems, in force since 5 Dec. 2008 (AS 2008 4989; BBl 2006 5061).
-[^177]: SR 935.51
-[^178]: Amended by Annex No II 8 of the Gambling Act of 29 Sept. 2017, in force since 1 Jan. 2019 (AS 2018 5103; BBl 2015 8387).
-[^179]: Inserted by Annex 1 No 9 of the FA of 13 June 2008 on Federal Police Information Systems, in force since 5 Dec. 2008 (AS 2008 4989; BBl 2006 5061).
-[^180]: Repealed by Annex No 17 of the Financial Market Supervision Act of 22 June 2007, with effect from 1 Jan. 2009 (AS 2008 5207; BBl 2006 2829).
-[^181]: Amended by Annex No 17 of the Financial Market Supervision Act of 22 June 2007, in force since 1 Jan. 2009 (AS 2008 5207; BBl 2006 2829).
-[^182]: Repealed by Annex No 12 of the Financial Market Infrastructure Act of 19 June 2015, with effect from 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
-[^183]: Amended by No I 7 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revision of the Recommendations of the Financial Action Task Force, in force since 1 Jan. 2016 (AS 2015 1389; BBl 2014 605).
+[^153]: Amended by No I 7 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revision of the Recommendations of the Financial Action Task Force, in force since 1 Jan. 2016 (AS 2015 1389; BBl 2014 605).
+[^154]: Inserted by No I 7 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revision of the Recommendations of the Financial Action Task Force, in force since 1 Jan. 2016 (AS 2015 1389; BBl 2014 605).
+[^155]: Inserted by No I 7 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revision of the Recommendations of the Financial Action Task Force, in force since 1 Jan. 2016 (AS 2015 1389; BBl 2014 605).
+[^156]: Amended by Annex No II 8 of the Gambling Act of 29 Sept. 2017, in force since 1 Jan. 2019 (AS 2018 5103; BBl 2015 8387).
+[^157]: Inserted by No I 4 of the FA of 3 Oct. 2008 on the Implementation of the revised Recommendations of the Financial Action Task Force, in force since 1 Feb. 2009 (AS 2009 361; BBl 2007 6269).
+[^158]: SR 311.0
+[^159]: Amended by Annex No II 6 of the FedD of 25 Sept. 2020 on the Approval and Implementation of the Council of Europe Convention on the Prevention of Terrorism and its Additional Protocol and the Strengthening of Criminal Justice Instruments for combating Terrorism and Organised Crime, in force since 1 July 2021 (AS 2021 360; BBl 2018 6427).
+[^160]: SR 935.51
+[^161]: Amended by Annex No II 8 of the Gambling Act of 29 Sept. 2017, in force since 1 Jan. 2019 (AS 2018 5103; BBl 2015 8387).
+[^162]: Amended by Annex No II 8 of the Gambling Act of 29 Sept. 2017, in force since 1 Jan. 2019 (AS 2018 5103; BBl 2015 8387).
+[^163]: Amended by No I of the FA of 21 June 2013, in force since 1 Nov. 2013 (AS 2013 3493; BBl 2012 6941).
+[^164]: Amended by No I 7 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revision of the Recommendations of the Financial Action Task Force, in force since 1 Jan. 2016 (AS 2015 1389; BBl 2014 605).
+[^165]: Amended by No I of the FA of 21 June 2013, in force since 1 Nov. 2013 (AS 2013 3493; BBl 2012 6941).
+[^166]: Inserted by No I of the FA of 21 June 2013, in force since 1 Nov. 2013 (AS 2013 3493; BBl 2012 6941).
+[^167]: SR 360
+[^168]: Amended by No I of the FA of 21 June 2013, in force since 1 Nov. 2013 (AS 2013 3493; BBl 2012 6941).
+[^169]: SR 360
+[^170]: Repealed by No I of the FA of 21 June 2013, with effect from 1 Nov. 2013 (AS 2013 3493; BBl 2012 6941).
+[^171]: Inserted by No I 4 of the FA of 3 Oct. 2008 on the Implementation of the revised Recommendations of the Financial Action Task Force (AS 2009 361; BBl 2007 6269). Amended by No I 7 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revision of the Recommendations of the Financial Action Task Force, in force since 1 Jan. 2016 (AS 2015 1389; BBl 2014 605).
+[^172]: SR 235.1
+[^173]: SR 935.51
+[^174]: Amended by Annex No II 15 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901). Corrected by the Federal Assembly Drafting Committee on 31 Jan. 2020, published on 18 Feb. 2020 (AS 2020 501).
+[^175]: SR 235.1
+[^176]: SR 311.0
+[^177]: Amended by No I 7 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revision of the Recommendations of the Financial Action Task Force, in force since 1 Jan. 2016 (AS 2015 1389; BBl 2014 605).
+[^178]: SR 360
+[^179]: SR 361
+[^180]: Amended by Annex 1 No 9 of the FA of 13 June 2008 on Federal Police Information Systems, in force since 5 Dec. 2008 (AS 2008 4989; BBl 2006 5061).
+[^181]: SR 935.51
+[^182]: Amended by Annex No II 8 of the Gambling Act of 29 Sept. 2017, in force since 1 Jan. 2019 (AS 2018 5103; BBl 2015 8387).
+[^183]: Inserted by Annex 1 No 9 of the FA of 13 June 2008 on Federal Police Information Systems, in force since 5 Dec. 2008 (AS 2008 4989; BBl 2006 5061).
 [^184]: Repealed by Annex No 17 of the Financial Market Supervision Act of 22 June 2007, with effect from 1 Jan. 2009 (AS 2008 5207; BBl 2006 2829).
-[^185]: Amended by No I 4 of the FA of 3 Oct. 2008 on the Implementation of the revised Recommendations of the Financial Action Task Force, in force since 1 Jan. 2010 (AS 2009 361 6401; BBl 2007 6269).
-[^186]: Amended by Annex No II 15 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^187]: FCD of 16 March 1998.
+[^185]: Amended by Annex No 17 of the Financial Market Supervision Act of 22 June 2007, in force since 1 Jan. 2009 (AS 2008 5207; BBl 2006 2829).
+[^186]: Repealed by Annex No 12 of the Financial Market Infrastructure Act of 19 June 2015, with effect from 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
+[^187]: Amended by No I 7 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revision of the Recommendations of the Financial Action Task Force, in force since 1 Jan. 2016 (AS 2015 1389; BBl 2014 605).
+[^188]: Repealed by Annex No 17 of the Financial Market Supervision Act of 22 June 2007, with effect from 1 Jan. 2009 (AS 2008 5207; BBl 2006 2829).
+[^189]: Amended by No I 4 of the FA of 3 Oct. 2008 on the Implementation of the revised Recommendations of the Financial Action Task Force, in force since 1 Jan. 2010 (AS 2009 361 6401; BBl 2007 6269).
+[^190]: Amended by No I 8 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
+[^191]: Amended by Annex No II 15 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^192]: FCD of 16 March 1998.
