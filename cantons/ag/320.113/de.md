@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "320.113"
 title: "Sonderverordnung 1 zur Begegnung von Störungen der öffentlichen Ordnung und Sicherheit sowie sozialen Notständen infolge des Coronavirus"
 lang: "de"
-version: "2021-02-18"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/320.113/versions/2956/show_as_json"
+version: "2021-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/320.113/versions/3011/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32395"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Sonderverordnung 1 zur Begegnung von Störungen der öffentlichen Ordnung und Si
 
 (SonderV 20-1)
 
-Vom 01.04.2020 (Stand 18.02.2021)
+Vom 01.04.2020 (Stand 01.08.2021)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -87,17 +87,23 @@ beschliesst:
 
 ###### § 8 \* …
 
+## 5<sup>bis</sup> Massnahmen im Bereich des Gastgewerbes \*
+
+###### § 8a \* Erlass Alkoholabgabe
+
+<sup>1</sup> Die auf dem Kleinhandel mit Spirituosen gemäss § 11 des Gesetzes über das Gastgewerbe und den Kleinhandel mit alkoholhaltigen Getränken (Gastgewerbegesetz, GGG) vom 25. November 1997[^4] erhobene kantonale Abgabe, die 2 % des Umsatzes mit Spirituosen, mindestens aber Fr. 100.– pro Jahr beträgt, wird gegenüber Gastwirtschaftsbetrieben, die im Jahr 2021 von behördlichen Schliessungen betroffen sind, für das Jahr 2021 vollumfänglich erlassen.
+
 # 6. Massnahmen im Bereich des Steuerrechts
 
 ###### § 9 \* …
 
 ###### § 9a \* Berufskosten während der COVID-19-Pandemie
 
-<sup>1</sup> Unselbständig erwerbende Personen können die Berufskosten gemäss § 35 Abs. 1 lit. a und b des Steuergesetzes (StG) vom 15. Dezember 1998[^4] weiterhin so geltend machen, wie sie ohne Massnahmen zur Bekämpfung der COVID-19-Pandemie angefallen wären.
+<sup>1</sup> Unselbständig erwerbende Personen können die Berufskosten gemäss § 35 Abs. 1 lit. a und b des Steuergesetzes (StG) vom 15. Dezember 1998[^5] weiterhin so geltend machen, wie sie ohne Massnahmen zur Bekämpfung der COVID-19-Pandemie angefallen wären.
 
 <sup>2</sup> Die Berufskosten gemäss § 35 Abs. 1 lit. a und b StG werden nicht um die COVID-19-bedingten Homeoffice-Tage gekürzt.
 
-<sup>3</sup> Personen, die übrige Berufskosten für private Arbeitszimmer und Nebenkosten gemäss § 35 Abs. 1 lit. c StG und über die Pauschalansätze gemäss Ziff. 1 des Anhangs zur Verordnung des EFD über den Abzug der Berufskosten unselbstständig Erwerbstätiger bei der direkten Bundessteuer (Berufskostenverordnung) vom 10. Februar 1993[^5] hinausgehend geltend machen, können nicht gleichzeitig die administrative Erleichterung gemäss den Absätzen 1 und 2 anrufen.
+<sup>3</sup> Personen, die übrige Berufskosten für private Arbeitszimmer und Nebenkosten gemäss § 35 Abs. 1 lit. c StG und über die Pauschalansätze gemäss Ziff. 1 des Anhangs zur Verordnung des EFD über den Abzug der Berufskosten unselbstständig Erwerbstätiger bei der direkten Bundessteuer (Berufskostenverordnung) vom 10. Februar 1993[^6] hinausgehend geltend machen, können nicht gleichzeitig die administrative Erleichterung gemäss den Absätzen 1 und 2 anrufen.
 
 <sup>4</sup> Steuerpflichtige, die mit dem Auto anstatt mit öffentlichen Verkehrsmitteln an den Arbeitsplatz gefahren sind, können hierfür die Autokosten zum Abzug bringen (Maximalbetrag Fr. 7'000.–), wenn bei ihnen aufgrund der behördlichen Massnahmen eine Nutzung des öffentlichen Verkehrs nicht als zumutbar erachtet werden kann. Das Steueramt kann eine Arbeitgeberbestätigung verlangen, um zu prüfen, ob die Arbeitnehmerin oder der Arbeitnehmer während dieser Zeit am bisherigen Arbeitsort tätig war.
 
@@ -121,7 +127,7 @@ beschliesst:
 
 ###### § 11a \* Einsatz von mobilen Heizungen im Freien
 
-<sup>1</sup> In Abänderung von § 25 Abs. 1 lit. c der Energieverordnung (EnergieV) vom 4. Juli 2012[^6] ist es den Restaurant- und Barbetrieben gestattet, mobile Heizungen im Freien einzusetzen.
+<sup>1</sup> In Abänderung von § 25 Abs. 1 lit. c der Energieverordnung (EnergieV) vom 4. Juli 2012[^7] ist es den Restaurant- und Barbetrieben gestattet, mobile Heizungen im Freien einzusetzen.
 
 # 8. Massnahmen auf kommunaler Ebene
 
@@ -162,7 +168,7 @@ beschliesst:
 
 ###### § 17 Dringliche Verpflichtungskredite
 
-<sup>1</sup> Lässt eine Ausgabe, für die kein Verpflichtungskredit gemäss § 90f Abs. 2 des Gesetzes über die Einwohnergemeinden (Gemeindegesetz, GG) vom 19. Dezember 1978[^7] vorliegt, keinen Aufschub zu, kann der Gemeinderat den Verpflichtungskredit mit Zustimmung der Finanzkommission beschliessen. Der Ausgabenbeschluss richtet sich nach § 90d GG.
+<sup>1</sup> Lässt eine Ausgabe, für die kein Verpflichtungskredit gemäss § 90f Abs. 2 des Gesetzes über die Einwohnergemeinden (Gemeindegesetz, GG) vom 19. Dezember 1978[^8] vorliegt, keinen Aufschub zu, kann der Gemeinderat den Verpflichtungskredit mit Zustimmung der Finanzkommission beschliessen. Der Ausgabenbeschluss richtet sich nach § 90d GG.
 
 ###### § 18 \* …
 
@@ -184,7 +190,7 @@ beschliesst:
 
 <sup>7</sup> Die Massnahmen gemäss den §§ 4a, 6a, 10–12b und 17 gelten bis zum 30. Juni 2021. \*
 
-<sup>8</sup> Die Massnahme gemäss § 9a gilt bis 31. Dezember 2021. \*
+<sup>8</sup> Die Massnahmen gemäss den §§ 8a und 9a gelten bis 31. Dezember 2021. \*
 
 Aarau, 1. April 2020
 
@@ -251,6 +257,9 @@ Trivigno
 | 09.12.2020 | 18.12.2020 | § 19 Abs. 7 | eingefügt | 2020/15-27 |
 | 17.02.2021 | 18.02.2021 | § 9a | eingefügt | AGS 2021/02-08 |
 | 17.02.2021 | 18.02.2021 | § 19 Abs. 8 | eingefügt | AGS 2021/02-08 |
+| 30.06.2021 | 01.08.2021 | Titel 5<sup>bis</sup> | eingefügt | 2021/08-01 |
+| 30.06.2021 | 01.08.2021 | § 8a | eingefügt | 2021/08-01 |
+| 30.06.2021 | 01.08.2021 | § 19 Abs. 8 | geändert | 2021/08-01 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -280,6 +289,8 @@ Trivigno
 | § 6a | 09.12.2020 | 18.12.2020 | eingefügt | 2020/15-27 |
 | § 7 | 24.06.2020 | 25.06.2020 | aufgehoben | 2020/10-01 |
 | § 8 | 24.06.2020 | 25.06.2020 | aufgehoben | 2020/10-01 |
+| Titel 5<sup>bis</sup> | 30.06.2021 | 01.08.2021 | eingefügt | 2021/08-01 |
+| § 8a | 30.06.2021 | 01.08.2021 | eingefügt | 2021/08-01 |
 | § 9 | 09.12.2020 | 01.01.2021 | aufgehoben | AGS 2020/15-27 |
 | § 9a | 17.02.2021 | 18.02.2021 | eingefügt | AGS 2021/02-08 |
 | § 11 Abs. 2 | 09.12.2020 | 18.12.2020 | geändert | 2020/15-27 |
@@ -303,11 +314,13 @@ Trivigno
 | § 19 Abs. 6 | 24.06.2020 | 25.06.2020 | aufgehoben | 2020/10-01 |
 | § 19 Abs. 7 | 09.12.2020 | 18.12.2020 | eingefügt | 2020/15-27 |
 | § 19 Abs. 8 | 17.02.2021 | 18.02.2021 | eingefügt | AGS 2021/02-08 |
+| § 19 Abs. 8 | 30.06.2021 | 01.08.2021 | geändert | 2021/08-01 |
 
 [^1]: SAR 331.215
 [^2]: SAR 851.200
 [^3]: SAR 851.211
-[^4]: SAR 651.100
-[^5]: SR 642.118.1
-[^6]: SAR 773.211
-[^7]: SAR 171.100
+[^4]: SAR 970.100
+[^5]: SAR 651.100
+[^6]: SR 642.118.1
+[^7]: SAR 773.211
+[^8]: SAR 171.100
