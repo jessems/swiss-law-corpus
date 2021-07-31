@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "643.31"
 title: "Verordnung über die Abschlussprüfungen der Fachmittelschule an den Gymnasien"
 lang: "de"
-version: "2018-08-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/643.31/versions/3052/show_as_json"
+version: "2021-08-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/643.31/versions/3055/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2010"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Abschlussprüfungen der Fachmittelschule an den Gymnasien \*
 
-Vom 18.12.2007 (Stand 01.08.2018)
+Vom 18.12.2007 (Stand 01.08.2021)
 
 Der Regierungsrat,
 
@@ -81,69 +81,119 @@ beschliesst:
 
 ###### § 7 Obligatorische Fächer und Noten
 
-<sup>1</sup> Für den Prüfungserfolg sind die Noten in den folgenden Fächern sowie im Berufsfeld und in der Selbständigen Arbeit massgebend:
+<sup>1</sup> Für den Prüfungserfolg sind die Noten in den folgenden Fächern und in der Selbständigen Arbeit massgebend: \*
 
-- a. Deutsch;
-- b. Französisch;
-- c. Mathematik;
-- d. Englisch;
-- e. Biologie;
-- f. Sport;
-- g. \* Geschichte;
-- h. \* Geographie;
-- i. \* Bildnerisches Gestalten (Noten aus dem 2. Schuljahr);
-- j. \* Musik (Noten aus dem 2. Schuljahr);
-- k. \* Berufsfeld;
-- l. \* Selbständige Arbeit.
+- a. \* für alle Berufsfelder:
+  -  Deutsch;
+  -  Französisch;
+  -  Mathematik;
+  -  Englisch;
+  -  Biologie;
+  -  Sport;
+  -  Geschichte;
+  -  Geografie;
+  -  Selbständige Arbeit;
+- b. \* zusätzlich im Berufsfeld Gesundheit/Naturwissenschaften:
+  -  Bildnerisches Gestalten (aus dem 2. Schuljahr);
+  -  Humanbiologie;
+  -  Chemie;
+  -  Physik;
+  -  Berufsfeld-Plus-Kurse (Durchschnitt);
+- c. \* zusätzlich im Berufsfeld Soziale Arbeit:
+  -  Bildnerisches Gestalten und Musik (Durchschnitt aus dem 2. Schuljahr);
+  -  Wirtschaft und Recht;
+  -  Pädagogik/Psychologie;
+  -  Soziologie;
+  -  Berufsfeld-Plus-Kurse (Durchschnitt);
+- d. \* zusätzlich im Berufsfeld Pädagogik:
+  -  Bildnerisches Gestalten (aus dem berufsfeldbezogenen Unterricht);
+  -  Chemie;
+  -  Physik;
+  -  Musik;
+  -  Berufsfeld-Plus-Kurs;
+- e. \* zusätzlich im Berufsfeld Gestaltung und Kunst:
+  -  Bildnerisches Gestalten (aus dem berufsfeldbezogenen Unterricht);
+  -  Musik (aus dem 2. Schuljahr);
+  -  Kunstbetrachtung (aus dem 2. Schuljahr);
+  -  Kunstprojekt;
+  -  Berufsfeld-Plus-Kurse (Durchschnitt);
+- f. \* zusätzlich im Berufsfeld Musik:
+  -  Bildnerisches Gestalten (aus dem 2. Schuljahr);
+  -  Musik;
+  -  Instrument;
+  -  Kunstprojekt;
+  -  Berufsfeld-Plus-Kurse (Durchschnitt);
+- g. \* …
+- h. \* …
+- i. \* …
+- j. \* …
+- k. \* …
+- l. \* …
 
 ###### § 8 Prüfungsfächer, Art und Dauer der Prüfungen
 
-<sup>1</sup> Prüfungen finden in den folgenden Stammfächern statt: \*
+<sup>1</sup> Es finden Prüfungen in 4 Stammfächern statt. Folgende Stammfachprüfungen sind obligatorisch: \*
 
 - a. Deutsch
 - b. Französisch
 - c. Mathematik
-- d. Englisch
-- e. Biologie
-- f. Geschichte
-- g. Geographie
-- h. \* ...
-- i. \* ...
-- j. Sport
-- k. \* ...
+- d. \* …
+- e. \* …
+- f. \* …
+- g. \* …
+- h. \* …
+- i. \* …
+- j. \* …
+- k. \* …
 
-<sup>2</sup> Jede Kandidatin und jeder Kandidat wird in 4 Stammfächern geprüft. \*
+<sup>2</sup> Die 4. Prüfung kann von der Kandidatin oder dem Kandidaten aus den folgenden Stammfächern gewählt werden: \*
 
-<sup>3</sup> Die Prüfungen in den Fächern Deutsch, Französisch und Mathematik sind obligatorisch.
+- a. \* Englisch
+- b. \* Biologie
+- c. \* Geschichte
+- d. \* Geografie
+- e. \* Sport
 
-<sup>4</sup> Für die 4. Prüfung wird das Stammfach von dem Kandidaten oder der Kandidatin gewählt. Dabei sind folgende Kombinationen ausgeschlossen: \*
+<sup>3</sup> … \*
 
-- a. Biologie im Berufsfeld Gesundheit;
-- b. Musik oder Bildnerisches Gestalten in den Berufsfeldern Kunst und Pädagogik.
+<sup>4</sup> Im Berufsfeld Gesundheit/Naturwissenschaften kann die 4. Prüfung nicht im Fach Biologie abgelegt werden. \*
 
-<sup>5</sup> Prüfungen finden in den folgenden Berufsfeldern statt: \*
-
-- a. Berufsfeld Pädagogik:
-  -  Bildnerisches Gestalten
-  -  Musik
-- b. Berufsfeld Gesundheit
-  -  Biologie Gesundheit
-  -  Physik oder Chemie
-- c. Berufsfeld Kunst:
-  -  Bildnerisches Gestalten
-  -  Kunstbetrachtung
-  -  Musik
-  -  Instrument
-- d. Berufsfeld Soziales:
-  -  Wirtschaft und Recht
-  -  Pädagogik /Psychologie oder Soziale Fragestellungen
-
-<sup>6</sup> Die Kandidaten und Kandidatinnen werden in 2 Fächern ihres Berufsfeldes geprüft. Dabei haben sie folgende Wahlmöglichkeiten: \*
-
-- a. in den Berufsfeldern Gesundheit und Soziales das mündliche Prüfungsfach;
+- a. \* …
 - b. \* …
 
-<sup>7</sup> Über die Integration des Instruments in die Prüfung gemäss Absatz 5 Buchstabe a Ziffer 2 entscheidet der Kandidat oder die Kandidatin. \*
+<sup>5</sup> Prüfungen finden weiter in den folgenden berufsfeldbezogenen Fächern statt: \*
+
+- a. \* im Berufsfeld Pädagogik:
+  -  Bildnerisches Gestalten oder Musik
+  -  Chemie oder Physik
+- b. \* im Berufsfeld Gesundheit/Naturwissenschaften
+  -  2 Fächer aus Humanbiologie, Chemie oder Physik
+  -  …
+- c. \* im Berufsfeld Gestaltung und Kunst:
+  -  Bildnerisches Gestalten
+  -  Kunstbetrachtung
+  -  …
+  -  …
+- d. \* im Berufsfeld Soziale Arbeit
+  -  2 Fächer aus Wirtschaft und Recht, Psychologie/Pädagogik oder Soziologie
+  -  …
+- e. \* im Berufsfeld Musik
+  -  Musik
+  -  Instrument
+
+<sup>6</sup> … \*
+
+<sup>7</sup> Falls das Freifach Instrument besucht wurde, kann das Instrument in die Prüfung im Fach Musik gemäss Abs. 5 Bst. a Ziff. 1 integriert werden. Über die Integration entscheidet die Kandidatin oder der Kandidat. \*
+
+###### § 8a \* Selbständige Arbeit
+
+<sup>1</sup> Im Rahmen der Selbständigen Arbeit sollen die Schülerinnen und Schüler nachweisen, dass sie fähig sind, eine anspruchsvolle Aufgabenstellung aus dem berufsfeldbezogenen Bereich selbständig zu lösen und zu präsentieren.
+
+<sup>2</sup> Das Verfassen der Selbständigen Arbeit und die Präsentation erfolgen innerhalb eines klar definierten Zeitraums und werden von einer oder mehreren Lehrpersonen begleitet.
+
+<sup>3</sup> Eine verspätete Abgabe kann zu einer Reduktion der erreichten Note der schriftlichen Arbeit von bis zu 3 Notenpunkten führen. Schülerinnen und Schüler, die ihre Selbständige Arbeit wegen Krankheit, Unfall oder anderen zwingenden Gründen nicht fristgerecht einreichen können, melden dies unverzüglich der Prüfungsleitung. Diese entscheidet über begründete Ausnahmen und legt den Termin einer späteren Abgabe fest.
+
+<sup>4</sup> Die Schulleitungskonferenz erlässt die Ausführungsbestimmungen zu den Selbständigen Arbeiten.
 
 ###### § 9 Prüfungsinhalte
 
@@ -252,10 +302,11 @@ beschliesst:
 
 ###### § 20 \* Erteilung des Fachmittelschul-Ausweises
 
-<sup>1</sup> Der Fachmittelschul-Ausweis wird erteilt, wenn:
+<sup>1</sup> Der Fachmittelschul-Ausweis wird erteilt, wenn die 3 nachfolgenden Bedingungen erfüllt sind : \*
 
-- a. in den 12 Abschlussnoten die doppelte Summe aller Notenabweichungen von 4 nach unten nicht grösser ist als die Summe aller Notenabweichungen von 4 nach oben;
-- b. in den 12 Abschlussnoten nicht mehr als 3 Noten unter 4 erteilt wurden.
+- a. \* höchstens 3 Noten unter 4;
+- b. \* der Durchschnitt aus allen Noten beträgt mindestens 4.0;
+- c. \* die Summe der Notenabweichungen von 4.0 nach unten beträgt nicht mehr als 2.0 Punkte.
 
 ###### § 21 Nichtbestehen der Abschlussprüfungen
 
@@ -281,6 +332,7 @@ beschliesst:
 - b. die Bezeichnung der Schule, die ihn ausstellt;
 - c. den Namen, Vornamen, Bürgerort (für Ausländer und Ausländerinnen: Staatsangehörigkeit und Geburtsort) und das Geburtsdatum der Inhaberin oder des Inhabers;
 - d. \* die Angabe der Zeit, während welcher die Fachmittelschule regelmässig besucht wurde, mit Datum des Ein- und Austritts;
+- d<sup>bis</sup>. \* die Bezeichnung des Berufsfelds;
 - e. die Bestätigung und Bewertung der Fächer der Allgemeinbildung;
 - f. die Bestätigung und Bewertung der belegten berufsfeldbezogenen Fächer;
 - g. das Thema und die Bewertung der Selbständigen Arbeit;
@@ -293,11 +345,13 @@ beschliesst:
 
 ###### § 25 Zweck
 
-<sup>1</sup> Durch die nach dem Erwerb des Fachmittelschul-Ausweises zusätzlich erbrachten Leistungen weisen sich die Schülerinnen und Schüler der Berufsfelder Gesundheit, Soziales und Kunst über die Reife aus, die der Besuch einer dem Berufsfeld entsprechenden Fachhochschule erfordert. Die Schülerinnen und Schüler des Berufsfelds Pädagogik erbringen mit dem erfolgreichen Abschluss des Fachmaturitätskurses Pädagogik den Nachweis über die geforderte Reife und weisen sich über die zusätzlich zum Fachmittelschul-Ausweis geforderte erweiterte Allgemeinbildung aus.
+<sup>1</sup> Durch die nach dem Erwerb des Fachmittelschul-Ausweises zusätzlich erbrachten Leistungen weisen sich die Schülerinnen und Schüler der Berufsfelder Gesundheit/Naturwissenschaften, Soziale Arbeit, Gestaltung und Kunst sowie Musik über die Reife aus, die der Besuch einer dem Berufsfeld entsprechenden Fachhochschule erfordert. Die Schülerinnen und Schüler des Berufsfelds Pädagogik erbringen mit dem erfolgreichen Abschluss des Fachmaturitätskurses Pädagogik den Nachweis über die geforderte Reife und weisen sich über die zusätzlich zum Fachmittelschul-Ausweis geforderte erweiterte Allgemeinbildung aus. \*
 
 ###### § 26 Zeitpunkt der Prüfungen
 
-<sup>1</sup> Die zusätzlichen praktischen Leistungen für die Fachmaturitäten in den Berufsfeldern Gesundheit, Kunst und Soziales sowie die zusätzliche Allgemeinbildung für Pädagogik sowie das Verfassen der Fachmaturitätsarbeit werden in der Regel nach dem Erwerb des Fachmittelschul-Ausweises erbracht.
+<sup>1</sup> Die zusätzlichen praktischen Leistungen für die Fachmaturitäten in den Berufsfeldern Gesundheit/Naturwissenschaften, Soziale Arbeit, Musik, Gestaltung und Kunst sowie die zusätzliche Allgemeinbildung für Pädagogik und das Verfassen der Fachmaturitätsarbeit werden in der Regel nach dem Erwerb des Fachmittelschul-Ausweises erbracht. \*
+
+<sup>1<sup>bis</sup></sup> In begründeten Fällen kann ein zeitlicher Unterbruch von höchstens 3 Jahren nach Erhalt des Fachmittelschulausweise akzeptiert werden. \*
 
 <sup>2</sup> ... \*
 
@@ -310,29 +364,31 @@ beschliesst:
 - a. die Hauptaufschrift: Kanton Basel Landschaft; als Untertitel «Fachmaturitätszeugnis», mit dem Vermerk «gesamtschweizerisch anerkanntes Fachmaturitätszeugnis»;
 - b. die Bezeichnung der Schule, die ihn ausstellt;
 - c. den Namen, Vornamen, Bürgerort (für Ausländerinnen und Ausländer: Staatsangehörigkeit und Geburtsort) und das Geburtsdatum der Inhaberin oder des Inhabers;
+- c<sup>bis</sup>. \* das gewählte Berufsfeld;
 - d. die Bestätigung und Bewertung der Fächer der Allgemeinbildung;
 - e. die Bestätigung und Bewertung der belegten berufsfeldbezogenen Fächer;
 - f. das Thema und die Bewertung der Selbständigen Arbeit;
-- g. die Bestätigung und Beurteilung der praktischen Leistungen oder der ergänzten Allgemeinbildung für den Zugang zu den Pädagogischen Hochschulen;
+- g. \* die Bestätigung und Beurteilung der zusätzlichen Leistungen oder der ergänzten Allgemeinbildung für den Zugang zu den Pädagogischen Hochschulen;
 - h. das Thema und die Beurteilung der Fachmaturitätsarbeit;
 - i. die Unterschrift der Schulleitung und der Vorsteherin oder des Vorstehers der Bildungs-, Kultur- und Sportdirektion sowie
 - k. \* den Ort der Fachmittelschule und das Datum.
 
-# 2.2 Fachmaturität für die Berufsfelder Gesundheit, Kunst und Soziales
+# 2.2 Fachmaturität für die Berufsfelder Gesundheit/Naturwissenschaften, Soziale Arbeit, Gestaltung und Kunst sowie Musik \*
 
-###### § 28 Praktische Leistungen
+###### § 28 Zusätzliche Leistungen \*
 
-<sup>1</sup> Als praktische Leistungen gelten:
+<sup>1</sup> Als zusätzliche Leistungen gelten: \*
 
-- a. für das Berufsfeld Gesundheit: ein berufsspezifisches Praktikum;
-- b. für das Berufsfeld Soziales: eine qualifizierte Arbeitspraxis;
-- c. für das Berufsfeld Kunst: gestalterischer Vorkurs, gestalterische Arbeitspraxis oder Instrumental-, Gesangs- und Theaterunterricht.
+- a. \* für das Berufsfeld Gesundheit/Naturwissenschaften: ein berufsspezifisches Praktikum;
+- b. \* für das Berufsfeld Soziale Arbeit: eine qualifizierte Arbeitspraxis;
+- c. \* für das Berufsfeld Gestaltung und Kunst: ein gestalterischer Vorkurs oder eine gestalterische Arbeitspraxis;
+- d. \* für das Berufsfeld Musik: Instrumental-, Gesangs- oder Theaterunterricht oder das Absolvieren des jeweiligen Vorkurses.
 
-<sup>2</sup> Über die Anerkennung der praktischen Leistungen entscheidet die SLK auf der Grundlage der Vorgaben der Schweizerischen Erziehungsdirektoren Konferenz (EDK) für die Fachmaturität.
+<sup>2</sup> Über die Dauer und Anerkennung der zusätzlichen Leistungen entscheidet die SLK auf der Grundlage der Vorgaben der Schweizerischen Erziehungsdirektoren Konferenz (EDK) für die Fachmaturität. \*
 
-<sup>3</sup> Für die praktischen Leistungen kann die SLK Kooperationsvereinbarungen eingehen.
+<sup>3</sup> Für die zusätzlichen Leistungen kann die SLK Kooperationsvereinbarungen eingehen. \*
 
-<sup>4</sup> Die Leiterkonferenz der Fachmittelschule überwacht in Zusammenarbeit mit Praktikums- und Ausbildungsinstitutionen die praktischen Leistungen der Schülerinnen und Schüler. \*
+<sup>4</sup> Die Leiterkonferenz der Fachmittelschule überwacht in Zusammenarbeit mit Praktikums- und Ausbildungsinstitutionen die zusätzlichen Leistungen der Schülerinnen und Schüler. \*
 
 ###### § 29 Fachmaturitätsarbeit
 
@@ -375,9 +431,9 @@ beschliesst:
 
 # 2.3 Fachmaturität für das Berufsfeld Pädagogik
 
-###### § 33 Praktische Leistungen
+###### § 33 Zusätzliche Leistung \*
 
-<sup>1</sup> Als praktische Leistung gilt im Berufsfeld Pädagogik ein einsemestriger Unterricht in allgemeinbildenden Fächern.
+<sup>1</sup> Als zusätzliche Leistung gilt im Berufsfeld Pädagogik ein einsemestriger Unterricht in allgemeinbildenden Fächern. \*
 
 ###### § 34 Fachmaturitätsarbeit
 
@@ -544,6 +600,12 @@ beschliesst:
 
 <sup>2</sup> Für Schülerinnen und Schüler, welche die Abschlussprüfung am Ende des Schuljahres 2011/2012 nicht bestehen, gelten die Bestimmungen dieser Verordnung gemäss der Änderung vom 17. Mai 2011[^5].
 
+###### § 51b \* Übergangsbestimmungen zur Änderung vom 29. Juni 2021
+
+<sup>1</sup> Für die Schülerinnen und Schüler, die bis und mit Schuljahr 2020/21 in die FMS eingetreten sind, gelten die Bestimmungen gemäss der am 1. August 2018 gültigen Fassung.
+
+<sup>2</sup> Bei Remotionen oder anderen Verzögerungen der schulischen Laufbahn sowie bei Beschleunigungen derselben kommen die Bestimmungen für die entsprechenden Jahrgangsstufe zur Anwendung.
+
 ###### § 52 Inkrafttreten
 
 <sup>1</sup> Diese Verordnung tritt rückwirkend auf den 1. August 2007 in Kraft.
@@ -631,6 +693,113 @@ GS 36.0457
 | 14.03.2017 | 01.08.2017 | § 34 Abs. 5, Bst. a. | eingefügt | GS 2017.018 |
 | 14.03.2017 | 01.08.2017 | § 34 Abs. 5, Bst. b. | eingefügt | GS 2017.018 |
 | 15.05.2018 | 01.08.2018 | § 30 | aufgehoben | GS 2018.033 |
+| 29.06.2021 | 01.08.2021 | § 7 Abs. 1 | geändert | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 7 Abs. 1, Bst. a. | geändert | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 7 Abs. 1, Bst. a., 1. | eingefügt | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 7 Abs. 1, Bst. a., 2. | eingefügt | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 7 Abs. 1, Bst. a., 3. | eingefügt | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 7 Abs. 1, Bst. a., 4. | eingefügt | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 7 Abs. 1, Bst. a., 5. | eingefügt | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 7 Abs. 1, Bst. a., 6. | eingefügt | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 7 Abs. 1, Bst. a., 7. | eingefügt | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 7 Abs. 1, Bst. a., 8. | eingefügt | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 7 Abs. 1, Bst. a., 9. | eingefügt | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 7 Abs. 1, Bst. b. | geändert | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 7 Abs. 1, Bst. b., 1. | eingefügt | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 7 Abs. 1, Bst. b., 2. | eingefügt | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 7 Abs. 1, Bst. b., 3. | eingefügt | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 7 Abs. 1, Bst. b., 4. | eingefügt | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 7 Abs. 1, Bst. b., 5. | eingefügt | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 7 Abs. 1, Bst. c. | geändert | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 7 Abs. 1, Bst. c., 1. | eingefügt | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 7 Abs. 1, Bst. c., 2. | eingefügt | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 7 Abs. 1, Bst. c., 3. | eingefügt | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 7 Abs. 1, Bst. c., 4. | eingefügt | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 7 Abs. 1, Bst. c., 5. | eingefügt | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 7 Abs. 1, Bst. d. | geändert | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 7 Abs. 1, Bst. d., 1. | eingefügt | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 7 Abs. 1, Bst. d., 2. | eingefügt | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 7 Abs. 1, Bst. d., 3. | eingefügt | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 7 Abs. 1, Bst. d., 4. | eingefügt | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 7 Abs. 1, Bst. d., 5. | eingefügt | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 7 Abs. 1, Bst. e. | geändert | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 7 Abs. 1, Bst. e., 1. | eingefügt | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 7 Abs. 1, Bst. e., 2. | eingefügt | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 7 Abs. 1, Bst. e., 3. | eingefügt | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 7 Abs. 1, Bst. e., 4. | eingefügt | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 7 Abs. 1, Bst. e., 5. | eingefügt | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 7 Abs. 1, Bst. f. | geändert | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 7 Abs. 1, Bst. f., 1. | eingefügt | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 7 Abs. 1, Bst. f., 2. | eingefügt | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 7 Abs. 1, Bst. f., 3. | eingefügt | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 7 Abs. 1, Bst. f., 4. | eingefügt | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 7 Abs. 1, Bst. f., 5. | eingefügt | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 7 Abs. 1, Bst. g. | aufgehoben | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 7 Abs. 1, Bst. h. | aufgehoben | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 7 Abs. 1, Bst. i. | aufgehoben | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 7 Abs. 1, Bst. j. | aufgehoben | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 7 Abs. 1, Bst. k. | aufgehoben | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 7 Abs. 1, Bst. l. | aufgehoben | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 8 Abs. 1 | geändert | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 8 Abs. 1, Bst. d. | aufgehoben | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 8 Abs. 1, Bst. e. | aufgehoben | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 8 Abs. 1, Bst. f. | aufgehoben | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 8 Abs. 1, Bst. g. | aufgehoben | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 8 Abs. 1, Bst. h. | aufgehoben | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 8 Abs. 1, Bst. i. | aufgehoben | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 8 Abs. 1, Bst. j. | aufgehoben | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 8 Abs. 1, Bst. k. | aufgehoben | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 8 Abs. 2 | geändert | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 8 Abs. 2, Bst. a. | eingefügt | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 8 Abs. 2, Bst. b. | eingefügt | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 8 Abs. 2, Bst. c. | eingefügt | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 8 Abs. 2, Bst. d. | eingefügt | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 8 Abs. 2, Bst. e. | eingefügt | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 8 Abs. 3 | aufgehoben | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 8 Abs. 4 | geändert | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 8 Abs. 4, Bst. a. | aufgehoben | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 8 Abs. 4, Bst. b. | aufgehoben | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 8 Abs. 5 | geändert | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 8 Abs. 5, Bst. a. | geändert | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 8 Abs. 5, Bst. a., 1. | geändert | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 8 Abs. 5, Bst. a., 2. | geändert | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 8 Abs. 5, Bst. b. | geändert | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 8 Abs. 5, Bst. b., 1. | geändert | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 8 Abs. 5, Bst. b., 2. | aufgehoben | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 8 Abs. 5, Bst. c. | geändert | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 8 Abs. 5, Bst. c., 2. | geändert | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 8 Abs. 5, Bst. c., 3. | aufgehoben | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 8 Abs. 5, Bst. c., 4. | aufgehoben | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 8 Abs. 5, Bst. d. | geändert | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 8 Abs. 5, Bst. d., 1. | geändert | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 8 Abs. 5, Bst. d., 2. | aufgehoben | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 8 Abs. 5, Bst. e. | eingefügt | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 8 Abs. 6 | aufgehoben | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 8 Abs. 7 | geändert | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 8a | eingefügt | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 20 Abs. 1 | geändert | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 20 Abs. 1, Bst. a. | geändert | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 20 Abs. 1, Bst. b. | geändert | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 20 Abs. 1, Bst. c. | eingefügt | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 24 Abs. 1, Bst. d<sup>bis</sup>. | eingefügt | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 25 Abs. 1 | geändert | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 26 Abs. 1 | geändert | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 26 Abs. 1<sup>bis</sup> | eingefügt | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 27 Abs. 1, Bst. c<sup>bis</sup>. | eingefügt | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 27 Abs. 1, Bst. g. | geändert | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | Titel 2.2 | geändert | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 28 | Titel geändert | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 28 Abs. 1 | geändert | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 28 Abs. 1, Bst. a. | geändert | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 28 Abs. 1, Bst. b. | geändert | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 28 Abs. 1, Bst. c. | geändert | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 28 Abs. 1, Bst. d. | eingefügt | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 28 Abs. 2 | geändert | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 28 Abs. 3 | geändert | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 28 Abs. 4 | geändert | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 33 | Titel geändert | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 33 Abs. 1 | geändert | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 51b | eingefügt | GS 2021.064 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -646,22 +815,106 @@ GS 36.0457
 | § 5a | 14.03.2017 | 01.08.2017 | eingefügt | GS 2017.018 |
 | § 6 Abs. 1<sup>bis</sup> | 14.03.2017 | 01.08.2017 | eingefügt | GS 2017.018 |
 | § 6 Abs. 3 | 14.03.2017 | 01.08.2017 | geändert | GS 2017.018 |
+| § 7 Abs. 1 | 29.06.2021 | 01.08.2021 | geändert | GS 2021.064 |
+| § 7 Abs. 1, Bst. a. | 29.06.2021 | 01.08.2021 | geändert | GS 2021.064 |
+| § 7 Abs. 1, Bst. a., 1. | 29.06.2021 | 01.08.2021 | eingefügt | GS 2021.064 |
+| § 7 Abs. 1, Bst. a., 2. | 29.06.2021 | 01.08.2021 | eingefügt | GS 2021.064 |
+| § 7 Abs. 1, Bst. a., 3. | 29.06.2021 | 01.08.2021 | eingefügt | GS 2021.064 |
+| § 7 Abs. 1, Bst. a., 4. | 29.06.2021 | 01.08.2021 | eingefügt | GS 2021.064 |
+| § 7 Abs. 1, Bst. a., 5. | 29.06.2021 | 01.08.2021 | eingefügt | GS 2021.064 |
+| § 7 Abs. 1, Bst. a., 6. | 29.06.2021 | 01.08.2021 | eingefügt | GS 2021.064 |
+| § 7 Abs. 1, Bst. a., 7. | 29.06.2021 | 01.08.2021 | eingefügt | GS 2021.064 |
+| § 7 Abs. 1, Bst. a., 8. | 29.06.2021 | 01.08.2021 | eingefügt | GS 2021.064 |
+| § 7 Abs. 1, Bst. a., 9. | 29.06.2021 | 01.08.2021 | eingefügt | GS 2021.064 |
+| § 7 Abs. 1, Bst. b. | 29.06.2021 | 01.08.2021 | geändert | GS 2021.064 |
+| § 7 Abs. 1, Bst. b., 1. | 29.06.2021 | 01.08.2021 | eingefügt | GS 2021.064 |
+| § 7 Abs. 1, Bst. b., 2. | 29.06.2021 | 01.08.2021 | eingefügt | GS 2021.064 |
+| § 7 Abs. 1, Bst. b., 3. | 29.06.2021 | 01.08.2021 | eingefügt | GS 2021.064 |
+| § 7 Abs. 1, Bst. b., 4. | 29.06.2021 | 01.08.2021 | eingefügt | GS 2021.064 |
+| § 7 Abs. 1, Bst. b., 5. | 29.06.2021 | 01.08.2021 | eingefügt | GS 2021.064 |
+| § 7 Abs. 1, Bst. c. | 29.06.2021 | 01.08.2021 | geändert | GS 2021.064 |
+| § 7 Abs. 1, Bst. c., 1. | 29.06.2021 | 01.08.2021 | eingefügt | GS 2021.064 |
+| § 7 Abs. 1, Bst. c., 2. | 29.06.2021 | 01.08.2021 | eingefügt | GS 2021.064 |
+| § 7 Abs. 1, Bst. c., 3. | 29.06.2021 | 01.08.2021 | eingefügt | GS 2021.064 |
+| § 7 Abs. 1, Bst. c., 4. | 29.06.2021 | 01.08.2021 | eingefügt | GS 2021.064 |
+| § 7 Abs. 1, Bst. c., 5. | 29.06.2021 | 01.08.2021 | eingefügt | GS 2021.064 |
+| § 7 Abs. 1, Bst. d. | 29.06.2021 | 01.08.2021 | geändert | GS 2021.064 |
+| § 7 Abs. 1, Bst. d., 1. | 29.06.2021 | 01.08.2021 | eingefügt | GS 2021.064 |
+| § 7 Abs. 1, Bst. d., 2. | 29.06.2021 | 01.08.2021 | eingefügt | GS 2021.064 |
+| § 7 Abs. 1, Bst. d., 3. | 29.06.2021 | 01.08.2021 | eingefügt | GS 2021.064 |
+| § 7 Abs. 1, Bst. d., 4. | 29.06.2021 | 01.08.2021 | eingefügt | GS 2021.064 |
+| § 7 Abs. 1, Bst. d., 5. | 29.06.2021 | 01.08.2021 | eingefügt | GS 2021.064 |
+| § 7 Abs. 1, Bst. e. | 29.06.2021 | 01.08.2021 | geändert | GS 2021.064 |
+| § 7 Abs. 1, Bst. e., 1. | 29.06.2021 | 01.08.2021 | eingefügt | GS 2021.064 |
+| § 7 Abs. 1, Bst. e., 2. | 29.06.2021 | 01.08.2021 | eingefügt | GS 2021.064 |
+| § 7 Abs. 1, Bst. e., 3. | 29.06.2021 | 01.08.2021 | eingefügt | GS 2021.064 |
+| § 7 Abs. 1, Bst. e., 4. | 29.06.2021 | 01.08.2021 | eingefügt | GS 2021.064 |
+| § 7 Abs. 1, Bst. e., 5. | 29.06.2021 | 01.08.2021 | eingefügt | GS 2021.064 |
+| § 7 Abs. 1, Bst. f. | 29.06.2021 | 01.08.2021 | geändert | GS 2021.064 |
+| § 7 Abs. 1, Bst. f., 1. | 29.06.2021 | 01.08.2021 | eingefügt | GS 2021.064 |
+| § 7 Abs. 1, Bst. f., 2. | 29.06.2021 | 01.08.2021 | eingefügt | GS 2021.064 |
+| § 7 Abs. 1, Bst. f., 3. | 29.06.2021 | 01.08.2021 | eingefügt | GS 2021.064 |
+| § 7 Abs. 1, Bst. f., 4. | 29.06.2021 | 01.08.2021 | eingefügt | GS 2021.064 |
+| § 7 Abs. 1, Bst. f., 5. | 29.06.2021 | 01.08.2021 | eingefügt | GS 2021.064 |
 | § 7 Abs. 1, Bst. g. | 17.05.2011 | 01.08.2011 | geändert | GS 37.533 |
+| § 7 Abs. 1, Bst. g. | 29.06.2021 | 01.08.2021 | aufgehoben | GS 2021.064 |
 | § 7 Abs. 1, Bst. h. | 17.05.2011 | 01.08.2011 | geändert | GS 37.533 |
+| § 7 Abs. 1, Bst. h. | 29.06.2021 | 01.08.2021 | aufgehoben | GS 2021.064 |
 | § 7 Abs. 1, Bst. i. | 17.05.2011 | 01.08.2011 | geändert | GS 37.533 |
+| § 7 Abs. 1, Bst. i. | 29.06.2021 | 01.08.2021 | aufgehoben | GS 2021.064 |
 | § 7 Abs. 1, Bst. j. | 17.05.2011 | 01.08.2011 | geändert | GS 37.533 |
+| § 7 Abs. 1, Bst. j. | 29.06.2021 | 01.08.2021 | aufgehoben | GS 2021.064 |
 | § 7 Abs. 1, Bst. k. | 17.05.2011 | 01.08.2011 | geändert | GS 37.533 |
+| § 7 Abs. 1, Bst. k. | 29.06.2021 | 01.08.2021 | aufgehoben | GS 2021.064 |
 | § 7 Abs. 1, Bst. l. | 17.05.2011 | 01.08.2011 | eingefügt | GS 37.533 |
+| § 7 Abs. 1, Bst. l. | 29.06.2021 | 01.08.2021 | aufgehoben | GS 2021.064 |
 | § 8 Abs. 1 | 17.05.2011 | 01.08.2011 | geändert | GS 37.533 |
+| § 8 Abs. 1 | 29.06.2021 | 01.08.2021 | geändert | GS 2021.064 |
+| § 8 Abs. 1, Bst. d. | 29.06.2021 | 01.08.2021 | aufgehoben | GS 2021.064 |
+| § 8 Abs. 1, Bst. e. | 29.06.2021 | 01.08.2021 | aufgehoben | GS 2021.064 |
+| § 8 Abs. 1, Bst. f. | 29.06.2021 | 01.08.2021 | aufgehoben | GS 2021.064 |
+| § 8 Abs. 1, Bst. g. | 29.06.2021 | 01.08.2021 | aufgehoben | GS 2021.064 |
 | § 8 Abs. 1, Bst. h. | 17.05.2011 | 01.08.2011 | aufgehoben | GS 37.533 |
+| § 8 Abs. 1, Bst. h. | 29.06.2021 | 01.08.2021 | aufgehoben | GS 2021.064 |
 | § 8 Abs. 1, Bst. i. | 17.05.2011 | 01.08.2011 | aufgehoben | GS 37.533 |
+| § 8 Abs. 1, Bst. i. | 29.06.2021 | 01.08.2021 | aufgehoben | GS 2021.064 |
+| § 8 Abs. 1, Bst. j. | 29.06.2021 | 01.08.2021 | aufgehoben | GS 2021.064 |
 | § 8 Abs. 1, Bst. k. | 17.05.2011 | 01.08.2011 | aufgehoben | GS 37.533 |
+| § 8 Abs. 1, Bst. k. | 29.06.2021 | 01.08.2021 | aufgehoben | GS 2021.064 |
 | § 8 Abs. 2 | 17.05.2011 | 01.08.2011 | geändert | GS 37.533 |
+| § 8 Abs. 2 | 29.06.2021 | 01.08.2021 | geändert | GS 2021.064 |
+| § 8 Abs. 2, Bst. a. | 29.06.2021 | 01.08.2021 | eingefügt | GS 2021.064 |
+| § 8 Abs. 2, Bst. b. | 29.06.2021 | 01.08.2021 | eingefügt | GS 2021.064 |
+| § 8 Abs. 2, Bst. c. | 29.06.2021 | 01.08.2021 | eingefügt | GS 2021.064 |
+| § 8 Abs. 2, Bst. d. | 29.06.2021 | 01.08.2021 | eingefügt | GS 2021.064 |
+| § 8 Abs. 2, Bst. e. | 29.06.2021 | 01.08.2021 | eingefügt | GS 2021.064 |
+| § 8 Abs. 3 | 29.06.2021 | 01.08.2021 | aufgehoben | GS 2021.064 |
 | § 8 Abs. 4 | 17.05.2011 | 01.08.2011 | geändert | GS 37.533 |
+| § 8 Abs. 4 | 29.06.2021 | 01.08.2021 | geändert | GS 2021.064 |
+| § 8 Abs. 4, Bst. a. | 29.06.2021 | 01.08.2021 | aufgehoben | GS 2021.064 |
+| § 8 Abs. 4, Bst. b. | 29.06.2021 | 01.08.2021 | aufgehoben | GS 2021.064 |
 | § 8 Abs. 5 | 17.05.2011 | 01.08.2011 | geändert | GS 37.533 |
+| § 8 Abs. 5 | 29.06.2021 | 01.08.2021 | geändert | GS 2021.064 |
+| § 8 Abs. 5, Bst. a. | 29.06.2021 | 01.08.2021 | geändert | GS 2021.064 |
+| § 8 Abs. 5, Bst. a., 1. | 29.06.2021 | 01.08.2021 | geändert | GS 2021.064 |
+| § 8 Abs. 5, Bst. a., 2. | 29.06.2021 | 01.08.2021 | geändert | GS 2021.064 |
+| § 8 Abs. 5, Bst. b. | 29.06.2021 | 01.08.2021 | geändert | GS 2021.064 |
+| § 8 Abs. 5, Bst. b., 1. | 29.06.2021 | 01.08.2021 | geändert | GS 2021.064 |
+| § 8 Abs. 5, Bst. b., 2. | 29.06.2021 | 01.08.2021 | aufgehoben | GS 2021.064 |
+| § 8 Abs. 5, Bst. c. | 29.06.2021 | 01.08.2021 | geändert | GS 2021.064 |
+| § 8 Abs. 5, Bst. c., 2. | 29.06.2021 | 01.08.2021 | geändert | GS 2021.064 |
+| § 8 Abs. 5, Bst. c., 3. | 29.06.2021 | 01.08.2021 | aufgehoben | GS 2021.064 |
+| § 8 Abs. 5, Bst. c., 4. | 29.06.2021 | 01.08.2021 | aufgehoben | GS 2021.064 |
+| § 8 Abs. 5, Bst. d. | 29.06.2021 | 01.08.2021 | geändert | GS 2021.064 |
+| § 8 Abs. 5, Bst. d., 1. | 29.06.2021 | 01.08.2021 | geändert | GS 2021.064 |
+| § 8 Abs. 5, Bst. d., 2. | 29.06.2021 | 01.08.2021 | aufgehoben | GS 2021.064 |
+| § 8 Abs. 5, Bst. e. | 29.06.2021 | 01.08.2021 | eingefügt | GS 2021.064 |
 | § 8 Abs. 6 | 17.05.2011 | 01.08.2011 | geändert | GS 37.533 |
+| § 8 Abs. 6 | 29.06.2021 | 01.08.2021 | aufgehoben | GS 2021.064 |
 | § 8 Abs. 6, Bst. b. | 14.03.2017 | 01.08.2017 | aufgehoben | GS 2017.018 |
 | § 8 Abs. 7 | 14.03.2017 | 01.08.2017 | geändert | GS 2017.018 |
+| § 8 Abs. 7 | 29.06.2021 | 01.08.2021 | geändert | GS 2021.064 |
+| § 8a | 29.06.2021 | 01.08.2021 | eingefügt | GS 2021.064 |
 | § 9 Abs. 1 | 17.05.2011 | 01.08.2011 | geändert | GS 37.533 |
 | § 9a | 14.03.2017 | 01.08.2017 | eingefügt | GS 2017.018 |
 | § 10 | 17.05.2011 | 01.08.2011 | aufgehoben | GS 37.533 |
@@ -684,14 +937,34 @@ GS 36.0457
 | § 18 Abs. 2 | 14.03.2017 | 01.08.2017 | geändert | GS 2017.018 |
 | § 19 | 14.03.2017 | 01.08.2017 | aufgehoben | GS 2017.018 |
 | § 20 | 17.05.2011 | 01.08.2011 | totalrevidiert | GS 37.533 |
+| § 20 Abs. 1 | 29.06.2021 | 01.08.2021 | geändert | GS 2021.064 |
+| § 20 Abs. 1, Bst. a. | 29.06.2021 | 01.08.2021 | geändert | GS 2021.064 |
+| § 20 Abs. 1, Bst. b. | 29.06.2021 | 01.08.2021 | geändert | GS 2021.064 |
+| § 20 Abs. 1, Bst. c. | 29.06.2021 | 01.08.2021 | eingefügt | GS 2021.064 |
 | § 21 Abs. 1 | 14.03.2017 | 01.08.2017 | geändert | GS 2017.018 |
 | § 22 Abs. 2 | 17.05.2011 | 01.08.2011 | geändert | GS 37.533 |
 | § 23 Abs. 2 | 14.03.2017 | 01.01.2017 | aufgehoben | GS 2017.018 |
 | § 24 Abs. 1, Bst. d. | 17.05.2011 | 01.08.2011 | geändert | GS 37.533 |
+| § 24 Abs. 1, Bst. d<sup>bis</sup>. | 29.06.2021 | 01.08.2021 | eingefügt | GS 2021.064 |
 | § 24 Abs. 1, Bst. i. | 17.05.2011 | 01.08.2011 | geändert | GS 37.533 |
+| § 25 Abs. 1 | 29.06.2021 | 01.08.2021 | geändert | GS 2021.064 |
+| § 26 Abs. 1 | 29.06.2021 | 01.08.2021 | geändert | GS 2021.064 |
+| § 26 Abs. 1<sup>bis</sup> | 29.06.2021 | 01.08.2021 | eingefügt | GS 2021.064 |
 | § 26 Abs. 2 | 19.11.2013 | 01.08.2013 | aufgehoben | GS 38.304 |
+| § 27 Abs. 1, Bst. c<sup>bis</sup>. | 29.06.2021 | 01.08.2021 | eingefügt | GS 2021.064 |
+| § 27 Abs. 1, Bst. g. | 29.06.2021 | 01.08.2021 | geändert | GS 2021.064 |
 | § 27 Abs. 1, Bst. k. | 17.05.2011 | 01.08.2011 | geändert | GS 37.533 |
+| Titel 2.2 | 29.06.2021 | 01.08.2021 | geändert | GS 2021.064 |
+| § 28 | 29.06.2021 | 01.08.2021 | Titel geändert | GS 2021.064 |
+| § 28 Abs. 1 | 29.06.2021 | 01.08.2021 | geändert | GS 2021.064 |
+| § 28 Abs. 1, Bst. a. | 29.06.2021 | 01.08.2021 | geändert | GS 2021.064 |
+| § 28 Abs. 1, Bst. b. | 29.06.2021 | 01.08.2021 | geändert | GS 2021.064 |
+| § 28 Abs. 1, Bst. c. | 29.06.2021 | 01.08.2021 | geändert | GS 2021.064 |
+| § 28 Abs. 1, Bst. d. | 29.06.2021 | 01.08.2021 | eingefügt | GS 2021.064 |
+| § 28 Abs. 2 | 29.06.2021 | 01.08.2021 | geändert | GS 2021.064 |
+| § 28 Abs. 3 | 29.06.2021 | 01.08.2021 | geändert | GS 2021.064 |
 | § 28 Abs. 4 | 17.05.2011 | 01.08.2011 | geändert | GS 37.533 |
+| § 28 Abs. 4 | 29.06.2021 | 01.08.2021 | geändert | GS 2021.064 |
 | § 29 Abs. 4 | 14.03.2017 | 01.08.2017 | geändert | GS 2017.018 |
 | § 29 Abs. 5 | 14.03.2017 | 01.08.2017 | geändert | GS 2017.018 |
 | § 29 Abs. 5, Bst. a. | 14.03.2017 | 01.08.2017 | eingefügt | GS 2017.018 |
@@ -700,6 +973,8 @@ GS 36.0457
 | § 30 Abs. 2 | 14.03.2017 | 01.08.2017 | aufgehoben | GS 2017.018 |
 | § 30a | 14.03.2017 | 01.08.2017 | eingefügt | GS 2017.018 |
 | § 32 Abs. 1 | 14.03.2017 | 01.08.2017 | geändert | GS 2017.018 |
+| § 33 | 29.06.2021 | 01.08.2021 | Titel geändert | GS 2021.064 |
+| § 33 Abs. 1 | 29.06.2021 | 01.08.2021 | geändert | GS 2021.064 |
 | § 34 Abs. 4 | 14.03.2017 | 01.08.2017 | geändert | GS 2017.018 |
 | § 34 Abs. 5 | 14.03.2017 | 01.08.2017 | geändert | GS 2017.018 |
 | § 34 Abs. 5, Bst. a. | 14.03.2017 | 01.08.2017 | eingefügt | GS 2017.018 |
@@ -713,6 +988,7 @@ GS 36.0457
 | § 47 | 19.11.2013 | 01.08.2013 | aufgehoben | GS 38.304 |
 | § 50 | 19.11.2013 | 01.08.2013 | totalrevidiert | GS 38.304 |
 | § 51a | 17.05.2011 | 01.08.2011 | eingefügt | GS 37.533 |
+| § 51b | 29.06.2021 | 01.08.2021 | eingefügt | GS 2021.064 |
 
 [^1]: SGS 100
 [^2]: SGS 640
