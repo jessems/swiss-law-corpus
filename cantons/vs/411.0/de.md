@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "411.0"
 title: "Gesetz über die Primarschule"
 lang: "de"
-version: "2016-12-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/411.0/versions/1721/show_as_json"
+version: "2021-08-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/411.0/versions/2944/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19619"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Primarschule
 
 (GPS)
 
-vom 15.11.2013 (Stand 01.12.2016)
+vom 15.11.2013 (Stand 01.08.2021)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -265,6 +265,18 @@ verordnet:[^1]
 
 <sup>1</sup> Das Departement erlässt Weisungen für so genannte besondere Aktivitäten im Zusammenhang mit den Vorgaben der Lehrpläne, namentlich in den Bereichen Kultur, Religion, Gesundheit, Prävention und Sport
 
+<sup>2</sup> Die freiwilligen besonderen Aktivitäten können zum Teil zulasten der Eltern gehen. \*
+
+###### Art. 26a \* Ausflüge, Veranstaltungen
+
+<sup>1</sup> Die von der Schule während der Schulzeit organisierten Ausflüge und Veranstaltungen sind obligatorisch und unentgeltlich. Nur die Verpflegungskosten können den Eltern in Rechnung gestellt werden.
+
+<sup>2</sup> Die Eltern können aus stichhaltigen Gründen einen Dispens verlangen.
+
+<sup>3</sup> Für eine Reise, die länger als einen Tag dauert, ist das vorherige Einverständnis der Eltern erforderlich.
+
+<sup>4</sup> Dispensierte Schüler müssen in jedem Fall die Schule besuchen, wo für sie schulische oder ausserschulische Tätigkeiten geplant werden müssen.
+
 ###### Art. 27 Kommunale und interkommunale Schulen
 
 <sup>1</sup> Das Gemeindegesetz legt die Modalitäten der Zusammenarbeit zwischen den Gemeinden fest.
@@ -413,7 +425,7 @@ verordnet:[^1]
 
 ###### Art. 46 Organisation
 
-<sup>1</sup> Der 1. Zyklus ist in zwei Halbzyklen von je zwei Jahren unterteilt. Grundsätzlich betreut die Klassenlehrperson ihre Klasse während eines Halbzyklus.
+<sup>1</sup> Der 1. Zyklus ist in zwei Halbzyklen von je zwei Jahren unterteilt. \*
 
 <sup>2</sup> Das Kind tritt schrittweise in die obligatorische Schule ein. Während des gesamten ersten Jahres besucht es die Schule halbtags.
 
@@ -449,7 +461,7 @@ verordnet:[^1]
 
 <sup>1</sup> Der 2. Zyklus ist in zwei Halbzyklen von je zwei Jahren unterteilt.
 
-<sup>2</sup> Grundsätzlich betreut die Klassenlehrperson ihre Klasse während eines Halbzyklus.
+<sup>2</sup> … \*
 
 ###### Art. 52 Mehrjahrgangsklassen
 
@@ -561,9 +573,9 @@ verordnet:[^1]
 
 <sup>2</sup> Für den Fall, dass das Kind in einer anderen Gemeinde als in der Wohnsitzgemeinde seiner Eltern eingeschult wird, können diese gemäss Verordnung des Staatsrates zu einer Beteiligung an den dadurch entstehenden zusätzlichen Kosten verpflichtet werden (Art. 28 des vorliegenden Gesetzes).
 
-<sup>3</sup> Die Eltern statten ihr Kind mit den üblich erforderlichen und notwendigen Schulmaterialien und -ausrüstungen aus.
+<sup>3</sup> Die Eltern versorgen ihr Kind mit den geforderten und benötigten persönlichen Gegenständen und Ausstattungen. Diese werden in einem Reglement des Staatsrats festgelegt. \*
 
-<sup>4</sup> Von den Eltern kann verlangt werden, dass sie sich in einem vernünftigen Rahmen finanziell an den besonderen Aktivitäten, die in Artikel 26 des vorliegenden Gesetzes definiert sind, beteiligen, wobei der Grundsatz der Verhältnismässigkeit gilt.
+<sup>4</sup> Von den Eltern kann verlangt werden, dass sie sich in einem vernünftigen Rahmen finanziell an den freiwilligen besonderen Aktivitäten, die in Artikel 26 des vorliegenden Gesetzes definiert sind, beteiligen, wobei der Grundsatz der Verhältnismässigkeit gilt. \*
 
 <sup>5</sup> Die kommunalen und interkantonalen Behörden legen die möglichen Kosten fest, die von den Eltern, deren Kind ausserschulisch betreut wird, zu tragen sind.
 
@@ -620,6 +632,12 @@ CSW BO/Abl. 51/2013, 8/2015
 | 15.11.2013 | 01.08.2015 | Erlass | Erstfassung | BO/Abl. 51/2013, 8/2015 |
 | 12.05.2016 | 01.12.2016 | Art. 8 Abs. 1 | geändert | BO/Abl. 24/2016, 42/2016 |
 | 12.05.2016 | 01.12.2016 | Art. 69 Abs. 1 | geändert | BO/Abl. 24/2016, 42/2016 |
+| 12.05.2016 | 01.08.2021 | Art. 46 Abs. 1 | geändert | RO/AGS 2021-020, 2021-021 |
+| 12.05.2016 | 01.08.2021 | Art. 51 Abs. 2 | aufgehoben | RO/AGS 2021-020, 2021-021 |
+| 10.09.2020 | 01.08.2021 | Art. 26 Abs. 2 | eingefügt | RO/AGS 2021-111, 2021-112 |
+| 10.09.2020 | 01.08.2021 | Art. 26a | eingefügt | RO/AGS 2021-111, 2021-112 |
+| 10.09.2020 | 01.08.2021 | Art. 67 Abs. 3 | geändert | RO/AGS 2021-111, 2021-112 |
+| 10.09.2020 | 01.08.2021 | Art. 67 Abs. 4 | geändert | RO/AGS 2021-111, 2021-112 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -627,6 +645,12 @@ CSW BO/Abl. 51/2013, 8/2015
 |---|---|---|---|---|
 | Erlass | 15.11.2013 | 01.08.2015 | Erstfassung | BO/Abl. 51/2013, 8/2015 |
 | Art. 8 Abs. 1 | 12.05.2016 | 01.12.2016 | geändert | BO/Abl. 24/2016, 42/2016 |
+| Art. 26 Abs. 2 | 10.09.2020 | 01.08.2021 | eingefügt | RO/AGS 2021-111, 2021-112 |
+| Art. 26a | 10.09.2020 | 01.08.2021 | eingefügt | RO/AGS 2021-111, 2021-112 |
+| Art. 46 Abs. 1 | 12.05.2016 | 01.08.2021 | geändert | RO/AGS 2021-020, 2021-021 |
+| Art. 51 Abs. 2 | 12.05.2016 | 01.08.2021 | aufgehoben | RO/AGS 2021-020, 2021-021 |
+| Art. 67 Abs. 3 | 10.09.2020 | 01.08.2021 | geändert | RO/AGS 2021-111, 2021-112 |
+| Art. 67 Abs. 4 | 10.09.2020 | 01.08.2021 | geändert | RO/AGS 2021-111, 2021-112 |
 | Art. 69 Abs. 1 | 12.05.2016 | 01.12.2016 | geändert | BO/Abl. 24/2016, 42/2016 |
 
 [^1]: Im vorliegenden Gesetz gilt jede Bezeichnung der Person, des Status oder der Funktion in gleicher Weise für Mann oder Frau.
