@@ -1,46 +1,81 @@
 ---
 jurisdiction: "BL"
 number: "640.71"
-title: "Verordnung für die Sonderschulung"
+title: "Verordnung über die Spezielle Förderung, die Sonderschulung und die heilpädagogische Früherziehung"
 lang: "de"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/7499/de"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/207887/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2061"
 format: "pdf"
 ---
 
-1
-
 640.71
 
+1
+
 Verordnung
-für die Sonderschulung
-Vom 13. Mai 2003 (Stand 1. August 2016)
+über die Spezielle Förderung, die Sonderschulung und die
+heilpädagogische Früherziehung (Verordnung
+Sonderpädagogik, Vo SoPä)
+Vom 22. Juni 2021 (Stand 1. August 2021)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
-gestützt auf § 74 Absatz 2 der Verfassung des Kantons Basel-Landschaft vom
-17. Mai 19841),
+gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
+17. Mai 19841) und § 44 Abs. 3 des Bildungsgesetzes vom 6. Juni 20022),
 beschliesst:
 
 1 Allgemeine Bestimmungen
 § 1
 Geltungsbereich
 1
-Diese Verordnung regelt den Vollzug des Bildungsgesetzes im Bereich der
-Sonderschulung.
+Diese Verordnung regelt den Vollzug der Interkantonalen Vereinbarung über
+die Zusammenarbeit im Bereich der Sonderpädagogik vom 25. Oktober 20073)
+sowie des Bildungsgesetzes vom 6. Juni 20024) im Bereich der Speziellen Förderung an der Volksschule, der Sonderschulung und der heilpädagogischen
+Früherziehung. Sie enthält überdies Bestimmungen für die Logopädie auf der
+Sekundarstufe II.
 2
 Soweit diese Verordnung keine speziellen Bestimmungen enthält, gelten für
-die Sonderschulung sinngemäss die Bestimmungen der Bildungsgesetzgebung
-für die öffentlichen Volksschulen.
-
-2 Inanspruchnahme
-2.1 Anspruch, Abklärung, Bewilligung
+die Spezielle Förderung und die Sonderschulung sinngemäss die weiteren Bestimmungen der Bildungsgesetzgebung für die öffentlichen Volksschulen.
 § 2
+Besonderer Bildungsbedarf
+1
+Ein besonderer Bildungsbedarf liegt vor bei:
+a.
+Kindern vor der Einschulung, bei denen festgestellt wird, dass ihre Entwicklung eingeschränkt oder gefährdet ist;
+b.
+Schülerinnen und Schülern mit Beeinträchtigungen im Lern- oder Leistungsvermögen bzw. in der sozialen und emotionalen Kompetenz, die
+dem Unterricht der Regelschule nicht folgen können;
+1)
+2)
+3)
+4)
+
+SGS 100
+SGS 640
+SGS 649.12
+SGS 640
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2021.058
+
+2
+
+640.71
+
+c.
+
+Schülerinnen und Schülern mit einer besonderen kognitiven, musischen
+oder sportlichen Begabung;
+Schülerinnen und Schülern mit einer Behinderung.
+
+d.
+
+§ 3
 Behinderungen
 1
-Als Behinderungen gelten voraussichtlich bleibende oder länger dauernde
-Beeinträchtigungen, welche durch Geburt, Krankheit oder Unfall verursacht
-worden sind. Darunter fallen insbesondere:
+Als Behinderungen gelten voraussichtlich bleibende oder länger andauernde
+Beeinträchtigungen. Darunter fallen insbesondere:
 a.
 geistige Behinderungen;
 b.
@@ -53,369 +88,1082 @@ e.
 psychische Behinderungen;
 f.
 schwere Verhaltensstörungen;
-1) GS 29.276, SGS 100
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.1018
-
-640.71
-
-2
 g.
-
 Mehrfachbehinderungen.
-
-§ 3
-Anspruch
+§ 4
+Abklärende Fachstellen
 1
-Anspruch auf Leistungen der Sonderschulung haben Schülerinnen und Schüler, welche infolge einer Behinderung nur mit zusätzlichen Massnahmen zur integrativen Schulung einen öffentlichen Kindergarten oder eine öffentliche Primar- oder Sekundarschule besuchen können oder auf den Unterricht an
-Sonderschulen oder in teil- oder ganzstationären Einrichtungen angewiesen
-sind. *
-2
-Der Nachweis einer Behinderung gemäss § 2 dieser Verordnung ist Vorraussetzung für die Zulassung zu den folgenden Angeboten der Sonderschulung: *
-a. * Unterricht an Sonderschulen oder in teil- oder ganzstationären Einrichtungen;
-*
+Folgende Fachstellen führen Abklärungen durch:
+a.
+der Schulpsychologische Dienst (SPD) und die Kinder- und Jugendpsychiatrie (KJP) für Angebote der Speziellen Förderung (ausser den
+pädagogisch-therapeutischen Massnahmen) und Sonderschulung;
 b.
-Massnahmen zur integrativen Schulung an den öffentlichen Schulen des
-Kantons und der Einwohnergemeinden;
+die Logopädischen Dienste und das Fachzentrum für Psychomotorik für
+pädagogisch-therapeutische Massnahmen;
 c.
-Therapien der Sonderschulung;
-d.
-ausserschulische Betreuung und Verpflegung in Tageseinrichtungen;
-e.
-Transport zum Unterricht.
-3
-Für den Unterricht in stationären Einrichtungen kann von der Erfüllung der
-Anspruchsvoraussetzungen gemäss § 3 Absatz 2 dieser Verordnung abgesehen werden, wenn eine fachliche Indikation einer vom Kanton bestimmten
-Fachstelle vorliegt. *
-4
-... *
-§ 4*
-Prüfung integrativer Schulungsmöglichkeiten
-1
-Schülerinnen und Schüler mit einer Behinderung haben Anspruch darauf,
-dass vor einem Entscheid über den Eintritt in eine Sonderschule oder in eine
-stationäre Einrichtung der Sonderschulung geprüft wird, ob sie mit Massnahmen zur integrativen Schulung den öffentlichen Kindergarten oder die öffentliche Primar- oder Sekundarschule besuchen können.
+die Fachzentren für heilpädagogische Früherziehung für Massnahmen
+der heilpädagogischen Früherziehung.
 2
-Besuchen sie eine Sonderschule oder stationäre Einrichtung der Sonderschulung, haben sie Anspruch darauf, dass die Möglichkeit ihres Übertritts in eine
-Klasse des öffentlichen Kindergartens oder der öffentlichen Primar- oder Sekundarschule regelmässig überprüft wird.
+Die Abklärungen gemäss Abs. 1 sind unentgeltlich.
+3
+Fallführend ist:
+a.
+für schulische Abklärungen der SPD, für kinder- und jugendpsychiatrische
+Abklärungen oder für Schülerinnen und Schüler, die bereits bei ihr in Behandlung sind, die KJP;
+b.
+für pädagogisch-therapeutische Massnahmen der kommunale Logopädische Dienst oder das Fachzentrum für Psychomotorik.
+4
+Grundsätzlich ist die fallführende Fachstelle zuständig für die Empfehlungen
+an die zuweisende Schulleitung oder Dienststelle.
+5
+Bei musischer Hochbegabung bestimmt das Amt für Volksschulen, Hauptabteilung Sonderpädagogik, nach erfolgter Abklärung des SPD im Einzelfall eine
+Fachperson oder eine Fachstelle mit speziellen Kenntnissen und beauftragt sie
+mit der fachlichen Abklärung.
+6
+Die Kommission Leistungssportförderung ist für die Aufnahme in die Angebote der Leistungssportförderung zuständig.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2021.058
+
+3
+
+640.71
+
+2 Spezielle Förderung
+2.1 Anspruch
 § 5
-Abklärung
+Anspruch auf Leistungen der Speziellen Förderung
 1
-Der Anspruch auf Leistungen der Sonderschulung wird durch die zuständige
-Fachstelle abgeklärt. Vor einem Wechsel der Schulart oder der Sonderschuleinrichtung ist eine neue Abklärung notwendig. *
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.1018
-
-3
-
-640.71
-
+Schülerinnen und Schüler haben Anspruch auf ausreichende, angemessene
+Deckung des ausgewiesenen besonderen Bildungsbedarfs.
 2
-
-Die Abklärungsberichte sind mit einer Zusammenfassung der Indikation und
-einer Empfehlung über Art, Umfang und Dauer der Sonderschulmassnahme
-einzureichen: *
-a.
-bei einer Empfehlung für Massnahmen zur integrativen Schulung oder für
-den Unterricht an Sonderschulen an das Amt für Volksschulen;
-b.
-bei einer Empfehlung für den Unterricht in einer stationären Einrichtung
-oder zur heilpädagogischen Früherziehung an das Amt für Kind, Jugend
-und Behindertenangebote.
-3
-Bei der Abklärung von Massnahmen zur integrativen Schulung, die den Besuch eines öffentlichen Kindergartens oder einer öffentlichen Primar- oder Sekundarschule ermöglichen sollen, wird die Stellungnahme der zuständigen
-Schulleitung eingeholt. *
-4
-Die zuständige Fachstelle begleitet die Massnahmen der Sonderschulung. *
+Es besteht kein Anspruch auf eine bestimmte pädagogische Massnahme
+oder die Wahl einer bestimmten Schulungsform.
+2.2 Angebot
 § 6
-Zuständige Fachstellen *
+Integrative Spezielle Förderung (ISF)
 1
-Mit der Abklärung beauftragte zuständige kantonale Fachstellen zur Prüfung
-des Anspruchs auf Leistungen der Sonderschulung sind: *
-a. * der Schulpsychologische Dienst für den Unterricht und die ausserschulische Betreuung in Sonderschulen und stationären Einrichtungen der
-Sonderschulung sowie für Massnahmen zur integrativen Schulung und
-Therapien, soweit sie über eine Beratung hinausgehen;
-b. * der Kinder- und Jugendpsychiatrische Dienst bei kinder- und jugendpsychiatrischen Indikationen oder für Schüler und Schülerinnen, die bereits durch diesen Dienst betreut werden. Dies umfasst den Unterricht
-und die ausserschulische Betreuung in Sonderschulen und stationären
-Einrichtungen der Sonderschulung sowie die Massnahmen zur integrativen Schulung und Therapien, soweit sie über eine Beratung hinausgehen.
+Schülerinnen und Schüler mit besonderem Bildungsbedarf können mit Integrativer Spezieller Förderung mit oder ohne individuelle Lernziele integrativ in
+der Regelschule gefördert und unterstützt werden.
 2
-Die Abklärungsstellen können Dritte für fachspezifische Untersuchungen beiziehen.
+Bei Integrativer Spezieller Förderung ohne individuelle Lernziele arbeiten die
+Schülerinnen und Schüler innerhalb der Bezugsnorm und erreichen die vorgegebenen Stufenziele.
 3
-Für die Aufnahme in die heilpädagogische Früherziehung und die Psychomotoriktherapie sowie für den Transport zum Unterricht oder zu den Therapien
-gelten die besonderen Bestimmungen dieser Verordnung. *
-§ 7*
-Dauer und Ort
-1
-Die Leistungen der Sonderschulung werden in der Regel bis zum Ende der
-obligatorischen Schulzeit, bis zum Eintritt in die Sekundarstufe II gewährt.
-2
-Sie dauern längstens bis zur Vollendung des 20. Altersjahres.
-3
-Die Sonderschulung erfolgt gemäss den Bestimmungen des Bildungsgesetzes über den Schulort. Beim Besuch von Sonderschulen erfolgt der Schulbesuch in der dem Aufenthaltsort der Schülerin oder des Schülers nächstgelegenen, geeigneten Sonderschuleinrichtung. *
+Bei Integrativer Spezieller Förderung mit individuellen Lernzielen muss nachgewiesen werden, dass die vorgegebenen Stufenziele aufgrund des besonderen Bildungsbedarfs nicht erreicht werden können oder übertroffen werden.
+4
+Bei reduzierten individuellen Lernzielen arbeiten die Schülerinnen und Schüler ausserhalb der Bezugsnorm und erreichen die vorgegebenen Stufenziele
+nicht. Reduzierte individuelle Lernziele können nur in der Primarstufe und im
+Leistungszug A der Sekundarstufe I angeordnet werden.
+5
+Bei erweiterten individuellen Lernzielen arbeiten die Schülerinnen und Schüler ausserhalb der Bezugsnorm und erreichen bzw. übertreffen die vorgegebenen Stufenziele.
+6
+Integrative Spezielle Förderung findet vorzugsweise im Klassenunterricht
+statt.
+7
+Für die Förderung von Schülerinnen und Schülern mit einer besonderen
+sportlichen Leistungsfähigkeit kommen für Individuallösungen die Bestimmungen der Verordnung über die spezielle Förderung von sportbegabten Jugendlichen vom 31. August 20041) zur Anwendung.
+
+1) SGS 640.51
+
 * Änderungstabellen am Schluss des Erlasses
 
-GS 34.1018
+GS 2021.058
 
 4
 
 640.71
 
-§ 8*
-Einreichen der Gesuche
+§ 7
+Einführungsklasse (EK)
 1
-Gesuche für Massnahmen zur integrativen Schule, soweit diese über eine Beratung hinausgehen, sowie für den Unterricht in Sonderschulen sind vor Beginn
-der Massnahme durch die Erziehungsberechtigten bzw. durch die volljährige
-Schülerin oder den volljährigen Schüler mit der Empfehlung der Abklärungsstelle an das Amt für Volksschulen einzureichen. *
-1bis
-Gesuche für den Unterricht in stationären Einrichtungen sind vor Beginn der
-Massnahme durch die Erziehungsberechtigten bzw. durch die volljährige Schülerin oder den volljährigen Schüler mit der Empfehlung der Abklärungsstelle an
-das Amt für Kind, Jugend und Behindertenangebote einzureichen. *
+Schülerinnen und Schüler mit körperlichen, kognitiven, motivationalen oder
+sozialen Entwicklungsverzögerungen können beim Übergang in die Primarschule an Stelle von Integrativer Spezieller Förderung in einer Einführungsklasse beschult werden.
 2
-Die zuständige Schulleitung am Wohnort der Schülerin oder des Schülers
-wird über den Unterrichtsbesuch in einer Sonderschule oder in einer stationären Einrichtung informiert.
+Die Einführungsklasse bereitet Schülerinnen und Schüler während 2 Schuljahren auf den Übertritt in die 2. Klasse der Primarschule vor.
 3
-Bei Massnahmen zur integrativen Schulung, soweit diese über eine Beratungsleistung hinausgehen, ist dem Antrag der Erziehungsberechtigten oder
-demjenigen der volljährigen Schülerinnen und Schüler eine Stellungnahme der
-zuständigen Schulleitung am Wohnort der Schülerin oder des Schülers anzufügen. *
-§ 9*
-
-Bewilligung von Massnahmen zur integrativen Schulung und
-zum Besuch von Sonderschulen
+Eine Einführungsklasse kann nur gebildet werden, wenn sie von Anfang an
+mindestens 6 Schülerinnen und Schüler aufweist.
+4
+Sinkt die Klassengrösse bei einstufigen Einführungsklassen auf 7 Schülerinnen und Schüler, ist eine Pensenreduktion vorzunehmen.
+5
+Die Abteilungsgrösse im Textilen Gestalten, im Nichttextilen Gestalten und im
+Musikalischen Grundkurs beträgt maximal 9 Schülerinnen und Schüler.
+§ 8
+Kleinklasse (KK)
 1
-Das Amt für Volksschulen bewilligt Massnahmen zur integrativen Schulung
-und den Besuch des Unterrichts in Sonderschulen, wenn damit eine finanzielle
-Leistung des Kantons verbunden ist.
+Schülerinnen und Schüler, die aufgrund von Beeinträchtigungen im Lernoder Leistungsvermögen bzw. in der Sozialkompetenz im Rahmen der Integrativen Speziellen Förderung nicht ausreichend unterstützt werden können, können in einer Kleinklasse beschult werden.
 2
-Es kann die Bewilligung befristen.
+Die Abschlussklasse der Kleinklasse an der Sekundarschule bereitet Schülerinnen und Schüler auf eine berufliche Grundausbildung vor.
 3
-Für Beratung als Massnahme zur integrativen Schulung ist keine Bewilligung
-des Amtes für Volksschulen erforderlich.
-§ 9a *
-Bewilligung für den Unterricht in stationären Einrichtungen
+Die Kleinklasse kann als altersgemischte Klasse an der Primarschule und an
+der Sekundarschule geführt werden.
+4
+Eine Kleinklasse kann nur gebildet werden, wenn sie von Anfang an mindestens 6 Schülerinnen und Schüler aufweist.
+5
+Sinkt die Klassengrösse bei einstufigen Kleinklassen auf 7 Schülerinnen und
+Schüler, ist eine Pensenreduktion vorzunehmen.
+6
+Die Abteilungsgrösse im Textilen Gestalten, im Nichttextilen Gestalten und im
+Musikalischen Grundkurs in der Primarschule bzw. im Textilen Gestalten, im
+Werken und in Hauswirtschaft in der Sekundarschule beträgt maximal 9 Schülerinnen und Schüler.
+7
+Den Kleinklassen der Sekundarschule stehen für individuelle Betreuungsaufgaben wie Hausaufgabenhilfe und Berufswahlvorbereitung 5 Lektionen pro
+Kleinklasse zur Verfügung.
+§ 9
+Logopädie
 1
-Das Amt für Kind, Jugend und Behindertenangebote bewilligt den Besuch des
-Unterrichts in stationären Einrichtungen, wenn damit eine finanzielle Leistung
-des Kantons verbunden ist.
-2
-Die Bewilligung wird nur erteilt, wenn gleichzeitig die Voraussetzungen für
-eine Unterbringung in einer stationären Einrichtung gemäss den Bestimmungen der Kinder- und Jugendhilfe der Sozialhilfegesetzgebung erfüllt sind.
-3
-Es kann die Bewilligung befristen.
+Schülerinnen und Schüler bis Ende der Sekundarstufe II sowie Kinder vor der
+Einschulung mit einer diagnostizierten Störung in der Sprach- und Kommunikationsentwicklung können mit der pädagogisch-therapeutischen Massnahme Logopädie unterstützt werden.
 
 * Änderungstabellen am Schluss des Erlasses
 
-GS 34.1018
+GS 2021.058
 
 5
 
 640.71
 
-2.2 Massnahmen zur integrativen Schulung und Therapien *
-§ 10 *
-Massnahmen zur integrativen Schulung
-1
-Massnahmen zur integrativen Schulung sind ambulante Massnahmen zur
-Sonderschulung, welche integrative, wohnortsnahe Schulungsformen in öffentlichen Volksschulen ermöglichen und unterstützen. Sie dienen der direkten
-Förderung von Schülerinnen und Schülern mit einer Behinderung sowie der
-Unterstützung und Entlastung der Lehrerinnen und Lehrer.
 2
-Massnahmen zur integrativen Schulung für Schülerinnen und Schüler mit Sinnesbehinderungen, Körperbehinderungen oder geistigen Behinderungen, die
-einen durchschnittlichen zeitlichen Aufwand von 3 Stunden pro Schulwoche
-und Schülerin oder Schüler in einem Semester unterschreiten, gelten als Beratungsleistung und können auf Antrag der Erziehungsberechtigten ohne Bewilligung des Amtes für Volksschulen durch die dafür bestimmten Leistungserbringerinnen und -erbringer der Sonderschulung durchgeführt werden. *
+
+Logopädie dauert je nach diagnostizierter Störung maximal 3 Jahre. Über
+Ausnahmen entscheidet die Schulleitung.
 3
-Die Einrichtung der Sonderschulung informiert die zuständige Schulleitung
-über die Beratungsleistung.
+Logopädie kann auch für Schülerinnen und Schüler, die als Selbstzahlende
+eine Privatschule besuchen, bewilligt werden.
+§ 10
+Deutsch als Zweitsprache im Regelunterricht (DaZ)
+1
+Schülerinnen und Schüler, die über geringe oder keine Deutschkenntnisse
+verfügen, können mit Deutsch als Zweitsprache integrativ an der Regelschule
+gefördert und in der Integration unterstützt werden.
+2
+Fremdsprachige Schülerinnen und Schüler mit Förderbedarf werden in der
+Regel in die ihrem Jahrgang entsprechende Klasse aufgenommen.
+3
+Die Lektionendotation orientiert sich an den schulischen und sprachlichen
+Vorkenntnissen und dauert in der Regel 3 Jahre. Über eine Weiterführung bis
+maximal 5 Jahre entscheidet die Schulleitung.
 4
-In Ausnahmefällen können Massnahmen zur integrativen Schulung auch für
-Schülerinnen und Schüler bewilligt werden, die wegen ihrer Behinderung während der obligatorischen Schulzeit eine Privatschule besuchen.
-5
-Die Durchführung der Massnahmen zur integrativen Schulung erfolgt durch
-anerkannte Einrichtungen der Sonderschulung.
-6
-Massnahmen zur integrativen Schulung können in Form der Integration einzelner Schülerinnen oder Schüler oder in Form der gruppenweisen Integration
-von Schülerinnen und Schülern erfolgen.
-§ 11 *
-Therapien
+Unterricht, der auf der Primarstufe besucht wurde, wird an den maximalen
+Anspruch auf der Sekundarstufe I angerechnet.
+§ 11
+
+Deutsch als Zweitsprache in der Fremdsprachenintegrationsklasse (FSK)
 1
-Therapien der Sonderschulung sind spezielle pädagogische Massnahmen zur
-Unterstützung von Kindern mit einer Behinderung, welche eine Volksschule besuchen oder auf den Eintritt in eine solche vorbereitet werden.
+Schülerinnen und Schüler ohne Deutschkenntnisse bzw. mit hohem Integrationsbedarf können in einer Fremdsprachenintegrationsklasse beschult werden.
 2
-In der Sonderschulung werden ausserhalb der Sonderschulen und stationären Einrichtungen folgende pädagogische Therapien angeboten: *
-a.
-heilpädagogische Früherziehung;
-b.
-Psychomotoriktherapie.
+Im Übrigen gelten die Bestimmungen für die Kleinklassen gemäss § 8.
 3
-Behinderte Schülerinnen und Schüler, die den Unterricht in einer Sonderschule oder in einer stationären Einrichtung besuchen, erhalten dort die notwendigen Therapien. *
+Der Besuch einer Fremdsprachenintegrationsklasse dauert in der Regel
+1 Jahr. Ein Eintritt ist jederzeit möglich.
+§ 12
+Förderangebot Französisch (FaZ)
+1
+Schülerinnen und Schüler, die bei Wohnsitznahme im Kanton aufgrund der
+Vorbildung über ungenügende Französischkenntnisse verfügen, werden im
+Förderangebot Französisch gefördert.
+2
+Die Lektionendotation orientiert sich an den sprachlichen Vorkenntnissen und
+dauert maximal 1 Jahr.
+§ 13
+Spezielle Förderung an Privatschulen und in Spezialangeboten
+1
+Schülerinnen und Schülern mit ausgeprägten Beeinträchtigungen in der Sozialkompetenz bzw. schweren Verhaltensauffälligkeiten können, sofern alle
+Angebote der Speziellen Förderung an der öffentlichen Primarstufe und der
+Sekundarstufe l ausgeschöpft sind, an einer dem besonderen Bildungsbedarf
+entsprechend qualifizierten Privatschule beschult werden.
 
 * Änderungstabellen am Schluss des Erlasses
 
-GS 34.1018
+GS 2021.058
 
 6
 
 640.71
 
-§ 12 *
-Heilpädagogische Früherziehung
-1
-Heilpädagogische Früherziehung ist eine Therapie für Kinder, die in ihrer Entwicklung erheblich gefährdet, gestört oder behindert sind. Sie umfasst auch die
-Früherfassung und -förderung für Kinder mit Seh- und Hörbehinderungen.
 2
-Heilpädagogische Früherziehung erfolgt in Form von Beratung und Förderung:
+
+Schülerinnen und Schülern mit einer besonderen kognitiven oder musischen
+Leistungsfähigkeit können, sofern alle Angebote der Speziellen Förderung an
+der öffentlichen Primarstufe und der Sekundarstufe l ausgeschöpft sind, an einer dem besonderen Bildungsbedarf entsprechend qualifizierten Privatschule
+oder einer Bildungsinstitution in privater oder öffentlicher Trägerschaft beschult
+werden.
+3
+Für die Förderung von Schülerinnen und Schülern der Sekundarstufe I mit einer besonderen sportlichen Leistungsfähigkeit kommen die Bestimmungen der
+Verordnung über die spezielle Förderung von sportbegabten Jugendlichen vom
+31. August 2004[1) zur Anwendung.
+2.3 Ressourcen
+§ 14
+
+Lektionen-Pool Integrative Spezielle Förderung (ISF), Platzzahlen Einführungs- und Kleinklasse (EK und KK)
+1
+Für Integrative Spezielle Förderung steht der Schulleitung ein Lektionen-Pool
+ISF nach der Anzahl Schülerinnen und Schüler wie folgt zur Verfügung:
 a.
-Beratung umfasst die Abklärung und die Unterstützung von Kindern, ihrer
-Erziehungsberechtigten und ihres Betreuungsumfeldes, soweit sie einen
-durchschnittlichen zeitlichen Aufwand von 20 Stunden in 6 Monaten pro
-Kind nicht überschreiten.
+Primarstufe: Für je 10 Schülerinnen und Schüler stehen der Schule entsprechend den Vorgaben im Schulprogramm zur Verfügung:
+1.
+3 Lektionen Spezielle Förderung, wenn zusätzlich Einführungs- und
+Kleinklassen (EK und KK) am Schulstandort geführt werden oder in
+der Regel EK- und KK-Zuweisungen an andere Schulstandorte erfolgen (Datenbasis Lektionen Schuljahr 2017/18);
+2.
+4,3 Lektionen Spezielle Förderung, wenn keine Einführungs- und
+Kleinklassen (EK und KK) am Schulstandort geführt werden und in
+der Regel keine EK- und KK-Zuweisungen an andere Schulstandorte erfolgen (Datenbasis: Lektionen Schuljahr 2017/18).
 b.
-Förderung umfasst die heilpädagogische Früherziehung von Kindern sowie die Beratung ihrer Erziehungsberechtigten und ihres Betreuungsumfeldes. Die Förderung kann in Einzel- oder Gruppentherapien erfolgen.
-3
-Heilpädagogische Früherziehung setzt nach der Geburt ein und dauert bis
-zum Eintritt in den öffentlichen Kindergarten oder in eine Einrichtung der
-Sonderschulung. In Ausnahmefällen kann sie nach dem Eintritt in den öffentlichen Kindergarten um längstens 1 Jahr verlängert werden.
-§ 12a * Gesuche zur heilpädagogischen Früherziehung
-1
-Gesuche zur heilpädagogischen Früherziehung sind vor Beginn der Massnahme durch die Erziehungsberechtigten mit einer Empfehlung des zuständigen Fachzentrums für Früherziehung gestützt auf eine ärztliche Zuweisung an
-das Amt für Kind, Jugend und Behindertenangebote einzureichen.
-§ 13 *
-Psychomotoriktherapie
-1
-Psychomotoriktherapie ist eine Therapie für Kinder mit Bewegungs- und
-Wahrnehmungsstörungen, welche den Kindergarten oder die Primarschule besuchen. Als Abschluss einer bereits begonnen Therapie kann die Psychomotoriktherapie in der Sekundarschule zu Ende geführt werden.
-2
-Psychomotoriktherapie umfasst die Förderung der Schülerinnen und Schüler
-und die Beratung der Erziehungsberechtigten und der Schule. Sie kann als
-Therapie einzeln oder in Gruppen erfolgen.
-3
-Die Bildungs-, Kultur- und Sportdirektion sorgt für eine angemessene regionale Verteilung des Therapieangebotes.
-4
-Für je 3000 Schülerinnen und Schüler des öffentlichen Kindergartens und der
-öffentlichen Primarschule steht ein Vollpensum für Psychomotoriktherapie zur
-Verfügung.
+Sekundarstufe I: Für je 10 Schülerinnen und Schüler der Leistungszüge A
+und E stehen dem Sekundarschulstandort entsprechend den Vorgaben
+im Schulprogramm zur Verfügung:
+1.
+3,5 Lektionen Spezielle Förderung, wenn zusätzlich Kleinklassen
+(KK) am Schulstandort geführt werden oder in der Regel KK-Zuweisungen an andere Schulstandorte erfolgen (Datenbasis: Lektionen
+Schuljahr 2017/18);
+2.
+4,7 Lektionen Spezielle Förderung, wenn keine Kleinklassen (KK)
+am Schulstandort geführt werden und in der Regel keine KK-Zuweisungen an andere Schulstandorte erfolgen (Datenbasis: Lektionen
+Schuljahr 2017/18).
+
+1) SGS 640.51
 
 * Änderungstabellen am Schluss des Erlasses
 
-GS 34.1018
+GS 2021.058
 
 7
 
 640.71
 
-§ 13a *
+2
 
-Gesuche für Psychomotoriktherapie ausserhalb der Sonderschulen und der stationären Einrichtungen *
-1
-Die Psychomotoriktherapie erfolgt auf Grund einer Indikation durch Kinderärztinnen und Kinderärzte, Kinderpsychiaterinnen und Kinderpsychiater, Kinderneurologinnen und Kinderneurologen oder durch den Schulpsychologischen
-Dienst nach einer psychomotorischen Abklärung beim Fachzentrum für
-Psychomotorik.
-2
-Gesuche für Psychomotoriktherapie sind vor Beginn der Massnahme durch
-die Erziehungsberechtigten mit einer Empfehlung des zuständigen Fachzentrums für Psychomotorik an das Amt für Volksschulen einzureichen. *
+Für Einführungs- und Kleinklassen (EK und KK) stehen Plätze entsprechend
+dem ausgewiesenen Bedarf gemäss Klassenbildung zur Verfügung. Insgesamt
+stehen als kantonaler Richtwert 4 % aller Schulplätze gemäss der jeweiligen
+Berechnungsgrundlage für die Lektionen-Pools zur Verfügung.
 3
-Können in Folge der Pensenbegrenzung Schülerinnen und Schüler nicht sofort in die Therapie aufgenommen werden, entscheidet das Fachzentrum über
-den Zeitpunkt der Aufnahme der Therapie nach dem Kriterium der behinderungsbedingten Dringlichkeit.
-2.3 Ausserschulische Betreuung, Transport und Sozialberatung *
-§ 14 *
-Mittagstisch
-1
-Die Sonderschulen bieten Betreuung und Verpflegung zwischen der Unterrichtszeit am Vormittag und der Unterrichtszeit am Nachmittag an.
-2
-Im Fall der gruppenweisen Integration von Schülerinnen und Schülern gemäss § 10 dieser Verordnung gehört die Betreuung zu den Massnahmen zur
-integrativen Schulung, die von der damit beauftragten Sonderschuleinrichtung
-durchgeführt werden. Diese arbeitet dabei mit der öffentlichen Schule zusammen.
-§ 14a * Ausserschulische Betreuung
-1
-Die Sonderschulen können während der Schultage eine Betreuung nach der
-Unterrichtszeit am Nachmittag sowie an unterrichtsfreien Nachmittagen bis um
-18 Uhr anbieten. *
-2
-Gesuche für die Nutzung der ausserschulischen Betreuung sind vor Beginn
-der Massnahme durch die Erziehungsberechtigten an das Amt für Volksschulen einzureichen. *
-§ 15 *
-Kostenbeteiligung der Erziehungsberechtigten
-1
-Die Erziehungsberechtigten beteiligen sich an den Kosten der ausserschulischen Betreuung und Verpflegung sowie an Schullagern wie folgt: *
-a. * für die Verpflegung und Betreuung über die Mittagszeit mit CHF 5 pro Mittagsverpflegung;
+Bei der Ausgestaltung der zur Verfügung stehenden Lektionen können unterschiedliche Lehr- und Fachfunktionen zum Einsatz kommen, sofern sie die Unterstützung angemessen und kostenoptimiert sicherstellen.
+4
+Die Schulleitung entscheidet über die Ausgestaltung und die Festsetzung der
+einzelnen Angebote im Rahmen des Schulprogramms. Dabei achtet sie darauf,
+dass:
+a.
+auf der Sekundarstufe I vorrangig Schülerinnen und Schüler des Leistungszugs A unterstützt werden;
 b.
-für die Betreuung nach der Unterrichtszeit und an unterrichtsfreien Nachmittagen mit CHF 7 pro Betreuungstag;
+die Unterstützung in den Leistungszügen E und P der Sekundarstufe I
+nicht zum Niveauerhalt genutzt wird.
+5
+Sie meldet dem Amt für Volksschulen, Hauptabteilung Sonderpädagogik, die
+budgetierten ISF-Lektionen sowie Plätze in Einführungs- und Kleinklassen anhand der Vorgaben gemäss Abs. 1.
+6
+Das Amt für Volksschulen, Hauptabteilung Sonderpädagogik, beaufsichtigt
+auf der Primarstufe und bewilligt auf der Sekundarstufe I die Bildung von Einführungs- und Kleinklassen im Rahmen der Klassenbildung.
+7
+Der Lektionen-Pool ISF und die Platzzahlen für Einführungs- und Kleinklassen werden grundsätzlich nur so weit ausgeschöpft, wie es zur Deckung des
+besonderen Bildungsbedarfs der Schülerinnen und Schüler notwendig ist.
+8
+Der Lektionen-Pool ISF kann in begründeten Fällen, insbesondere bei besonders hohem Förderbedarf von ISF-Schülerinnen und -Schülern überschritten
+werden, sofern:
+a.
+auf der Primarstufe eine fachliche Beurteilung durch das Amt für Volksschulen, Hauptabteilung Sonderpädagogik, und die Kostengutsprache
+durch die Gemeinde vorliegt;
+b.
+auf der Sekundarstufe I eine Bewilligung durch das Amt für Volksschulen,
+Hauptabteilung Sonderpädagogik, vorliegt.
+§ 15
+
+Lektionen-Pool Deutsch als Zweitsprache (DaZ) und Förderangebot Französisch (FaZ), Platzzahlen Fremdsprachenintegrationsklassen (FSK)
+1
+Für Deutsch als Zweitsprache (DaZ) und Förderangebot Französisch (FaZ)
+steht der Schulleitung insgesamt ein Lektionen-Pool DaZ bzw. FaZ zur Verfügung.
+
 * Änderungstabellen am Schluss des Erlasses
 
-GS 34.1018
+GS 2021.058
 
 8
 
 640.71
 
-c.
+2
 
-für Schullager, die im Rahmen des Schulprogramms durchgeführt werden, mit CHF 15 pro Lagertag. Sind die Kosten pro Tag tiefer als CHF 15,
-entrichten die Erziehungsberechtigten den Beitrag gemäss den effektiven
-Kosten.
-2
-Als Betreuungstag gilt die Zeit, die über die Betreuung zwischen den Unterrichtsblöcken am Vormittag und am Nachmittag hinausgeht.
-3
-Die Kostenbeteiligung wird den Erziehungsberechtigten von der Einrichtung
-der Sonderschulung in Rechnung gestellt.
-§ 16 *
-Transport zur Bewältigung des Schulwegs
-1
-Schülerinnen und Schüler, die wegen ihrer Behinderung den Weg zur Sonderschulung nicht selbständig zurücklegen können, haben Anspruch auf Organisation und Finanzierung der Fahrten.
-2
-Über Gesuche zur Übernahme von Transportkosten entscheidet auf Antrag
-der Erziehungsberechtigten oder der volljährigen Schülerinnen oder Schüler: *
+Der Lektionen-Pool richtet sich nach der Anzahl fremdsprachiger Schülerinnen und Schüler mit Förderbedarf wie folgt:
 a.
-im Falle von Massnahmen zur integrativen Schulung oder des Unterrichts
-an Sonderschulen das Amt für Volksschulen;
+Primarstufe: Für jede fremdsprachige Schülerin und jeden fremdsprachigen Schüler mit Förderbedarf stehen der Schule 0,7 Lektionen Deutsch
+als Zweitsprache (DaZ) bzw. Förderangebot Französisch (FaZ) zur Verfügung.
 b.
-im Falle des Unterrichts in stationären Einrichtungen das Amt für Kind,
-Jugend und Behindertenangebote.
-2 bis
-Die Berechtigung wird vom zuständigen Amt in Abständen von höchstens
-2 Jahren überprüft. *
+Sekundarstufe I: Für jede fremdsprachige Schülerin und jeden fremdsprachigen Schüler mit Förderbedarf stehen dem Sekundarschulstandort
+0,9 Lektionen Deutsch als Zweitsprache (DaZ) bzw. Förderangebot Französisch (FaZ) zur Verfügung.
 3
-Das zuständige Amt stützt sich bei seinen Entscheiden auf eine Stellungnahme: *
-a.
-der abklärenden Fachstelle zu Beginn einer Massnahme;
-b.
-der Schulleitung der besuchten Schule oder der stationären Einrichtung
-bei der regelmässigen Überprüfung laufender Massnahmen.
+Für Fremdsprachenintegrationsklassen (FSK) stehen Plätze entsprechend
+dem ausgewiesenen Bedarf gemäss Klassenbildung zur Verfügung.
 4
-Als Beurteilungskriterien dienen das Alter der behinderten Person, die Art der
-Behinderung sowie die Länge und Beschaffenheit des Schulwegs.
+Die Schulleitungen melden dem Amt für Volksschulen, Hauptabteilung Sonderpädagogik, die budgetierten Lektionen anhand der Vorgaben gemäss
+Abs. 2.
 5
-Für die Organisation der Fahrten sind die Einrichtungen der Sonderschulung
-zuständig.
-§ 17
-Sozialberatung *
+Das Amt für Volksschulen, Hauptabteilung Sonderpädagogik, beaufsichtigt
+auf der Primarstufe und bewilligt auf der Sekundarstufe I die Bildung von
+Fremdsprachenintegrationsklassen im Rahmen der Klassenbildung und bei
+Bedarf unterjährig. Auf der Primarstufe muss die Kostengutsprache der
+Gemeinde vorliegen.
+6
+Der Lektionen-Pool DaZ bzw. FaZ wird nur so weit ausgeschöpft, wie es zur
+Deckung des besonderen Bildungsbedarfs der Schülerinnen und Schüler notwendig ist.
+7
+Er kann in begründeten Fällen überschritten werden, sofern:
+a.
+auf der Primarstufe eine fachliche Beurteilung durch das Amt für Volksschulen, Hauptabteilung Sonderpädagogik, und die Kostengutsprache
+durch die Gemeinde vorliegt;
+b.
+auf der Sekundarstufe I eine Bewilligung durch das Amt für Volksschulen,
+Hauptabteilung Sonderpädagogik, vorliegt.
+§ 16
+Lektionen-Pool Logopädie
 1
-Die Beratung von Schülerinnen und Schülern mit einer Behinderung sowie ihrer Erziehungsberechtigten im Sinne von § 57 des Bildungsgesetzes wird von
-einer spezialisierten Sozialberatungsstelle durchgeführt. *
+Für die Logopädie steht der Schulleitung am Ort des zuständigen Logopädischen Dienstes ein Lektionen-Pool zur Verfügung.
 2
-Die Bildungs-, Kultur- und Sportdirektion kann die Aufgabe einer privaten,
-gemeinnützigen Institution übertragen.
+Der Lektionen-Pool richtet sich nach der Anzahl Schülerinnen und Schüler.
+Für je 570 Schülerinnen und Schüler der Primarstufe und der Sekundarstufe I
+stehen dem zuständigen logopädischen Dienst 27 Lektionen zur Verfügung
+(Datenbasis: Lektionen Schuljahr 2017/18).
+3
+Die Schulleitungen melden dem Amt für Volksschulen, Hauptabteilung Sonderpädagogik, die budgetierten Lektionen anhand der Vorgaben gemäss
+Abs. 2.
 
 * Änderungstabellen am Schluss des Erlasses
 
-GS 34.1018
+GS 2021.058
 
 9
 
 640.71
 
-3 Sonderschulen *
-3.1 Kantonale Sonderschulen *
-§ 17a * Unterstellung, Voraussetzungen, Zuständigkeit
+4
+
+Der Lektionen-Pool kann in begründeten Fällen, bei Vorliegen einer fachlichen Beurteilung durch das Amt für Volksschulen, Hauptabteilung Sonderpädagogik, und der Kostengutsprache durch die Gemeinde, überschritten werden.
+5
+Logopädische Massnahmen für Kinder vor der Einschulung und auf der Sekundarstufe II werden vom zuständigen Logopädischen Dienst durchgeführt.
+Sie sind im Lektionen-Pool mitberücksichtigt.
+6
+Für die logopädischen Massnahmen für Schülerinnen und Schüler auf den
+Sekundarstufen I und II sowie der Integrativen Sonderschulung werden den
+Gemeinden vom Kanton semesterweise die Lohnkosten zuzüglich einer Infrastrukturpauschale von CHF 250.– abgegolten.
+§ 17
+
+Ressourcen für die Spezielle Förderung an Privatschulen und
+in Spezialangeboten
+1
+Schulplätze für die Spezielle Förderung an Privatschulen und in Spezialangeboten stehen entsprechend dem indizierten Bedarf subsidiär zu den Massnahmen innerhalb der öffentlichen Schulen zur Verfügung.
+§ 18
+Überprüfung der Lektionen-Pools
+1
+Das Amt für Volksschulen, Hauptabteilung Sonderpädagogik, überprüft die
+Lektionen-Pools alle 5 Jahre. Die Bildungs-, Kultur- und Sportdirektion beantragt dem Regierungsrat bei Bedarf deren Anpassung.
+2.4 Inanspruchnahme
+§ 19
+Zuweisung ohne Abklärung
+1
+Kann eine Schülerin oder ein Schüler im Rahmen des Regelunterrichts nicht
+ausreichend gefördert werden, legt die Schulleitung im Rahmen des zur Verfügung stehenden Lektionen-Pools Massnahmen der Integrativen Speziellen
+Förderung ohne individuelle Lernziele, von Deutsch als Zweitsprache bzw. Förderangebot Französisch fest.
+2
+Schülerinnen oder Schüler mit einer Entwicklungsverzögerung können für das
+1. Primarschuljahr von der Schulleitung einer Einführungsklasse zugewiesen
+werden.
+3
+Die Schulleitung trifft den Entscheid aufgrund der Empfehlung der Kindergartenlehrperson, gegebenenfalls unter Beizug einer Fachperson und in der Regel
+im Einverständnis mit den Erziehungsberechtigten.
+4
+Die Zuweisung zur Einführungsklasse erfolgt mittels Verfügung.
+5
+Die zugewiesenen Massnahmen werden regelmässig überprüft. Bei der Einführungsklasse erfolgt die Überprüfung im 4. Semester im Hinblick auf den
+Übertritt in die 2. Primarschulklasse.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2021.058
+
+10
+
+640.71
+
+§ 20
+Abklärung durch eine Fachstelle
+1
+Für die Inanspruchnahme von Integrativer Spezieller Förderung mit individuellen Lernzielen, Logopädie, der Beschulung in einer Kleinklasse, einer Privatschule oder einem Spezialangebot melden in der Regel die Erziehungsberechtigten ihr Kind bei einer Fachstelle gemäss § 4 zur Abklärung an.
+2
+Die abklärende Fachstelle erhebt den Förderbedarf anhand von differenzialdiagnostischen Abklärungen. Sie kann Dritte für fachspezifische Untersuchungen beiziehen.
+3
+Zur Prüfung einer allfällig notwendigen Beschulung an einer Privatschule oder
+einem Spezialangebot wird über das Amt für Volksschulen, Hauptabteilung
+Sonderpädagogik, ein Fachkonvent einberufen. An ihm beteiligt sind das Amt
+für Volksschulen, Hauptabteilung Sonderpädagogik, die abklärende Fachstelle,
+die zuständige Schulleitung und bereits involvierte Fachpersonen. Die Erziehungsberechtigten haben die Möglichkeit, ihre Anliegen vorgängig schriftlich
+oder telefonisch einzubringen.
+4
+Die abklärende Fachstelle überweist die Empfehlungen zur Umsetzung von
+schulischen bzw. logopädischen Massnahmen den Erziehungsberechtigten
+und der zuständigen Schulleitung und bei Empfehlungen für eine Privatschule
+oder ein Spezialangebot dem Amt für Volksschulen, Hauptabteilung Sonderpädagogik.
+5
+Für die Förderung von Schülerinnen und Schülern mit einer besonderen
+sportlichen Leistungsfähigkeit kommen die Bestimmungen der Verordnung
+über die spezielle Förderung von sportbegabten Jugendlichen vom 31. August 20041) zur Anwendung.
+§ 21
+Angeordnete Abklärung durch SPD und KJP
+1
+Wird die Abklärung auf Antrag der Schulleitung vom Amt für Volksschulen,
+Hauptabteilung Sonderpädagogik, angeordnet, erfolgt die Anmeldung durch
+dieses.
+2
+Bei angeordneter Abklärung können die Erziehungsberechtigten dem Amt für
+Volksschulen, Hauptabteilung Sonderpädagogik, eine Abklärung bei der von
+ihnen gewünschten kantonalen Fachstelle beantragen.
+3
+Mit der Anordnung der Abklärung verfügt das Amt für Volksschulen, Hauptabteilung Sonderpädagogik, den Zeitrahmen, in welchem sich die Erziehungsberechtigten bei der abklärenden Fachstelle melden müssen.
+4
+Zur Prüfung einer allfällig notwendigen Beschulung an einer Privatschule oder
+einem Spezialangebot wird über das Amt für Volksschulen, Hauptabteilung
+Sonderpädagogik, ein Fachkonvent einberufen. An ihm beteiligt sind das Amt
+für Volksschulen, Hauptabteilung Sonderpädagogik, die abklärende Fachstelle,
+die zuständige Schulleitung und bereits involvierte Fachpersonen. Die Erziehungsberechtigten haben die Möglichkeit, ihre Anliegen vorgängig schriftlich
+oder telefonisch einzubringen.
+1) SGS 640.51
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2021.058
+
+11
+
+640.71
+
+5
+
+Die abklärende Fachstelle überweist die Empfehlungen zur Umsetzung von
+schulischen Massnahmen den Erziehungsberechtigten, der zuständigen Schulleitung und bei Empfehlungen für eine Privatschule oder ein Spezialangebot
+dem Amt für Volksschulen, Hauptabteilung Sonderpädagogik. Für Massnahmen im Zuständigkeitsbereich der Schulleitungen informiert sie das Amt für
+Volksschulen, Hauptabteilung Sonderpädagogik, über die Auftragserledigung.
+§ 22
+Zuweisung mit Abklärung
+1
+Bei indiziertem Förderbedarf von Integrativer Spezieller Förderung mit individuellen Lernzielen, Logopädie, der Beschulung in einer Kleinklasse legt die
+Schulleitung, gestützt auf die Empfehlungen der Abklärungsstelle, angemessene Massnahmen fest und weist sie zu.
+2
+Bei Logopädie auf den Sekundarstufen I und II und der Integrativen Sonderschulung nimmt die Schulleitung vorgängig zum Entscheid Rücksprache mit
+der zuständigen Dienststelle bezüglich der Kostengutsprache.
+3
+Bei indiziertem Förderbedarf an einer Privatschule oder in einem Spezialangebot kann das Amt für Volksschulen, Hauptabteilung Sonderpädagogik, auf
+Antrag der Erziehungsberechtigten, der Empfehlung der abklärenden Fachstelle und unter Berücksichtigung der Ergebnisse des Fachkonvents eine Spezielle
+Förderung an einer Privatschule oder in einem Spezialangebot bewilligen. Eine
+Bewilligung kann dann erteilt werden, wenn alle Möglichkeiten der Speziellen
+Förderung an der öffentlichen Schule ausgeschöpft sind und auf der Primarstufe nach vorgängiger Rücksprache mit dem zuständigen Schulrat und Vorliegen
+der Kostengutsprache der Gemeinde.
+4
+Eine gleichzeitige Zuweisung zu einer Privatschule in Kombination mit einer
+Heimunterbringung ist nicht möglich. Bei bestehender Heimunterbringung ist
+die Bewilligung einer Speziellen Förderung an einer Privatschule oder in einem
+Spezialangebot entsprechend den Vorgaben von Abs. 3 möglich.
+5
+Die zuweisende Stelle holt bei den Erziehungsberechtigten eine Stellungnahme zu den empfohlenen Massnahmen ein.
+6
+Die Zuweisungen gemäss Abs. 1 und 2 erfolgen mittels Verfügung.
+7
+Die zugewiesenen Massnahmen werden von der zuweisenden Stelle jährlich
+überprüft.
+8
+Massnahmen für Logopädie werden für höchstens 2 Jahre verfügt. Sie können auf Antrag des Logopädischen Dienstes, im Einverständnis mit den Erziehungsberechtigten um maximal 1 Jahr verlängert werden. Bei Schülerinnen
+und Schülern der Sekundarstufen I und II und der Integrativen Sonderschulung
+meldet die zuweisende Schulleitung dem Amt für Volksschulen, Hauptabteilung
+Sonderpädagogik, die Zuweisungsentscheide.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2021.058
+
+12
+
+640.71
+
+3 Sonderschulung
+3.1 Anspruch
+§ 23
+Anspruch auf Leistungen der Sonderschulung
+1
+Anspruch auf Leistungen der Sonderschulung haben Schülerinnen und Schüler, welche infolge einer Behinderung nur mit zusätzlichen Massnahmen der integrativen Schulung den Kindergarten, die Primar- oder die Sekundarschule
+besuchen können oder auf den Unterricht an Sonderschulen oder in stationären Einrichtungen angewiesen sind.
+2
+Der Nachweis einer Behinderung gemäss § 3 dieser Verordnung ist Voraussetzung für die Bewilligung von Leistungen der Sonderschulung.
+3
+Vom Nachweis einer Behinderung kann abgesehen werden, wenn die Kindes- und Erwachsenenschutzbehörde (KESB) eine Unterbringung in einer stationären Einrichtung anordnet oder das Amt für Kind, Jugend und Behindertenangebote eine solche gestützt auf eine soziale Indikation einer indizierenden
+Stelle bewilligt. Zudem muss eine Empfehlung einer abklärenden Fachstelle für
+eine Beschulung in einer stationären Einrichtung vorliegen.
+§ 24
+Dauer der Sonderschulung
+1
+Die Leistungen der Sonderschulung werden in der Regel bis zum Ende der
+Volksschule gewährt.
+2
+Ist eine Anschlusslösung auf Sekundarstufe II oder ein Übertritt in eine Einrichtung der Behindertenhilfe nicht möglich, können die Leistungen der Sonderschulung an Sonderschulen und in stationären Einrichtungen längstens bis zur
+Vollendung des 20. Altersjahrs dauern.
+3
+Diese Bestimmungen gelten nicht für die Beschulung in stationären Einrichtungen von Kindern und Jugendlichen ohne Behinderung gemäss § 23 Abs. 3.
+§ 25
+Prüfung der integrativen Schulungsmöglichkeiten
+1
+Bei Schülerinnen oder Schülern, die Anspruch auf Sonderschulung haben,
+sind die Möglichkeiten der integrativen Schulung vor einem Entscheid auf eine
+separative Sonderschulung zu prüfen.
+2
+Besuchen sie ein separatives Angebot, haben sie Anspruch darauf, dass die
+Möglichkeit einer Integration regelmässig überprüft wird.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2021.058
+
+13
+
+640.71
+
+3.2 Angebot
+§ 26
+Integrative Sonderschulung
+1
+Schülerinnen und Schüler mit einer Behinderung werden vorzugsweise mit
+Massnahmen der Integrativen Sonderschulung wohnortsnah und integrativ in
+der Regelschule der öffentlichen Volksschule beschult.
+2
+Massnahmen zur Integrativen Sonderschulung können in Form der gruppenweisen Integration von Schülerinnen und Schülern (Integrationsklasse) oder in
+Form der Integration einzelner Schülerinnen oder Schüler (Einzel- oder Doppelintegration) erfolgen.
+3
+Ein Anspruch auf Integrative Sonderschulung am Wohnort besteht nicht.
+4
+Mit der Durchführung oder Begleitung der Massnahmen zur Integrativen
+Sonderschulung können Heilpädagogische Fachzentren beauftragt werden.
+5
+Massnahmen der Integrativen Sonderschulung können für Schülerinnen und
+Schüler bewilligt werden, die als Selbstzahlende eine Privatschule besuchen.
+§ 27
+Unterricht an Sonderschulen und in stationären Einrichtungen
+1
+Mit dem Unterricht an Sonderschulen und in stationären Einrichtungen werden Schülerinnen und Schüler mit einer Behinderung je nach Alter und Schweregrad der Behinderung so weit wie möglich im Rahmen des Lehrplans individuell in ihren persönlichen, sozialen und kognitiven Kompetenzen beschult.
+2
+Der Unterricht in stationären Einrichtungen für Schülerinnen und Schüler gemäss § 23 Abs. 3 erfolgt so weit wie möglich nach Lehrplan.
+3
+Bei Schulung in einer Sonderschule erfolgt der Schulbesuch in der Regel in
+der dem Aufenthaltsort der Schülerin oder des Schülers nächstgelegenen, geeigneten Sonderschuleinrichtung.
+4
+Bei Beschulung in einer stationären Einrichtung richtet sich diese nach dem
+individuellen sozial indizierten bzw. behinderungsbedingten Bedarf der Schülerin oder des Schülers. Ein Anspruch auf wohnortsnahe Beschulung besteht
+nicht.
+§ 28
+Mittagsbetreuung
+1
+Bei Sonderschulung stehen Betreuung und Verpflegung zwischen der Unterrichtszeit am Vormittag und der Unterrichtszeit am Nachmittag als Teil der
+Massnahme zur Verfügung.
+2
+Die Erziehungsberechtigten beteiligen sich grundsätzlich mit CHF 5.– (bis
+13 Jahre) bzw. CHF 7.50 (ab 14 Jahren) an den Kosten für die Mittagsverpflegung.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2021.058
+
+14
+
+640.71
+
+3
+
+In stationären Einrichtungen erfolgt die Mittagsbetreuung im Rahmen des Gesamtauftrags. Die Kostenbeteiligung der Erziehungsberechtigten richtet sich
+nach den Bestimmungen über die Jugendhilfe gemäss Sozialhilfegesetz vom
+21. Juni 20011).
+4
+Bei Integrativer Sonderschulung werden Betreuung und Verpflegung von der
+Schule bzw. der beauftragten Sonderschuleinrichtung verantwortet und in Zusammenarbeit mit der Regelschule organisiert.
+§ 29
+Ausserschulische Betreuung an Sonderschulen
+1
+Die Sonderschulen können bei nachgewiesenem Bedarf während der Schultage eine Betreuung nach der Unterrichtszeit am Nachmittag sowie an unterrichtsfreien Nachmittagen bis um 18 Uhr anbieten. Dabei gilt als Betreuungstag
+die Zeit, die über die Betreuung zwischen den Unterrichtsblöcken am Vormittag
+und am Nachmittag hinausgeht.
+2
+Die Erziehungsberechtigten beteiligen sich an den Kosten für die Betreuung
+nach der Unterrichtszeit mit CHF 10.– und an unterrichtsfreien Nachmittagen
+mit CHF 20.– pro Betreuungstag.
+3
+Für Schullager und Schulveranstaltungen, die im Rahmen des Schulprogramms der Sonderschulen durchgeführt werden, beteiligen sich die Erziehungsberechtigten mit höchstens CHF 16.– pro Tag.
+§ 30
+Transport und Bewältigung des Schulwegs
+1
+Für die Organisation und Unterstützung der Schülerinnen und Schüler bei der
+Bewältigung des Schulwegs sind in erster Linie die Erziehungsberechtigten
+verantwortlich.
+2
+Schülerinnen und Schüler, die wegen ihrer Behinderung den Weg zwischen
+Wohnort und Schule bzw. zu den Therapien der Sonderschulung nicht selbständig zurücklegen oder nicht wohnortsnah beschult werden können, haben
+Anspruch auf Organisation und Finanzierung des Transports.
+3
+Transport zur Bewältigung des Schulwegs kann auch für Schülerinnen und
+Schüler, die als Selbstzahlende eine Privatschule besuchen und dabei Massnahmen der Integrativer Sonderschulung erhalten, bewilligt werden.
+4
+Sofern möglich, erfolgt der Transport mittels öffentlicher Verkehrsmittel.
+5
+Für die Organisation der Transporte ist die mit der Durchführung der Massnahme beauftragte Sonderschuleinrichtung bzw. die Privatschule zuständig.
+§ 31
+Psychomotorik
+1
+In der Psychomotorik werden psychomotorische Entwicklungsauffälligkeiten
+und -störungen diagnostiziert sowie Therapiemassnahmen geplant, durchgeführt und ausgewertet.
+1) SGS 850
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2021.058
+
+15
+
+640.71
+
+2
+
+Psychomotorik kann auch für Schülerinnen und Schüler, die als Selbstzahlende eine Privatschule besuchen, bewilligt werden.
+§ 32
+Weitere therapeutische Massnahmen
+1
+Schülerinnen und Schüler, die in einer Sonderschule oder in einer stationären
+Einrichtung beschult werden, erhalten dort Logopädie und weitere notwendige
+Therapien.
+§ 33
+Sozialberatung
+1
+Die Beratung von Schülerinnen und Schülern mit einer Behinderung sowie ihrer Erziehungsberechtigten wird von einer spezialisierten Sozialberatungsstelle
+durchgeführt.
+2
+Das Amt für Kind, Jugend und Behindertenangebote kann die Aufgabe einer
+privaten Institution übertragen.
+3.3 Ressourcen
+§ 34
+Ressourcen für die Sonderschulung
+1
+Das Amt für Volksschulen, Hauptabteilung Sonderpädagogik, kann bei der Integrativen Sonderschulung als Einzel- oder Doppelintegration eine zusätzliche
+Unterstützung bis maximal 8 Lektionen Schulische Heilpädagogik (SHP) pro
+Schülerin oder Schüler bewilligen.
+2
+Es kann bei Integrativer Sonderschulung in einer Integrationsklasse mit 3–5
+integrierten Schülerinnen und Schülern eine zusätzliche Unterstützung bis maximal 28 (Primarstufe) bzw. 27 (Sekundarstufe I) Lektionen Schulische
+Heilpädagogik (SHP) sowie bis maximal ein 100-%-Pensum Klassenassistenz
+bewilligen.
+3
+Bei der Ausgestaltung der zur Verfügung stehenden Ressourcen gemäss den
+Abs. 1 und 2 können unterschiedliche Lehr- und Fachfunktionen zum Einsatz
+kommen, sofern sie die Unterstützung angemessen und kostenoptimiert sicherstellen.
+4
+Für die interdisziplinäre Zusammenarbeit im Rahmen der Integrativen
+Sonderschulung stehen der Schule bei Einzel- und Doppelintegrationen
+pauschal 1 zusätzliche Lektion, bei Integrationsklassen 2 zusätzliche Lektionen
+zur Verfügung.
+5
+Für Schülerinnen und Schüler, die als Selbstzahlende eine Privatschule besuchen, kann das Amt für Volksschulen, Hauptabteilung Sonderpädagogik, bei
+entsprechender Indikation für die Integrative Sonderschulung bis maximal die
+durchschnittlichen Kosten für eine Einzelintegration bewilligen.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2021.058
+
+16
+
+640.71
+
+6
+
+Für Leistungen der Sonderschulung (ohne stationäre Sonderschulung) stehen für Schülerinnen und Schüler mit einer Behinderung insgesamt als kantonaler Richtwert 2,1 % aller Schulplätze der Primarstufe und der Sekundarstufe I zur Verfügung. Gestützt auf den behinderungsbedingten Bedarf werden zusätzliche Schulplätze zur Verfügung gestellt.
+7
+Das Amt für Volksschulen, Hauptabteilung Sonderpädagogik, überprüft den
+kantonalen Richtwert alle 5 Jahre. Die Bildungs-, Kultur- und Sportdirektion beantragt dem Regierungsrat bei Bedarf dessen Anpassung.
+8
+Leistungen der stationären Sonderschulung stehen entsprechend dem behinderungsbedingten Bedarf in Verbindung mit einer entsprechenden kindesschutzrechtlichen angeordneten oder sozial indizierten Unterbringung zur Verfügung. Diese umfassen auch Schülerinnen und Schüler ohne Behinderung
+gemäss § 23 Abs. 3.
+§ 35
+Ressourcen für Psychomotorik
+1
+Für die Psychomotorik steht dem Amt für Volksschulen, Hauptabteilung Sonderpädagogik, als zuweisende Stelle ein Lektionen-Pool zur Verfügung.
+2
+Der Lektionen-Pool richtet sich nach der Anzahl Schülerinnen und Schüler.
+Für je 2'500 Schülerinnen und Schüler der Primarstufe steht dem Amt für
+Volksschulen, Hauptabteilung Sonderpädagogik, ein Lektionen-Pool von
+27 Lektionen zur Verfügung (Datenbasis: Lektionen Schuljahr 2017/18).
+3
+Der Lektionen-Pool kann in begründeten Fällen auf Antrag des Fachzentrums
+für Psychomotorik überschritten werden. Die Bewilligung für die Überschreitung der verfügbaren Ressourcen erteilt das Amt für Volksschulen, Hauptabteilung Sonderpädagogik.
+4
+Psychomotorik für Kinder vor der Einschulung sind im Lektionenpool mitberücksichtigt.
+3.4 Inanspruchnahme
+§ 36
+Abklärung für die Sonderschulung
+1
+In der Regel melden die Erziehungsberechtigten ihr Kind bei der abklärenden
+Fachstelle gemäss § 4 Abs. 1 Bst. a zur Abklärung an.
+2
+Die abklärende Fachstelle erhebt den Sonderschulbedarf über das Standardisierte Abklärungsverfahren (SAV). Sie kann Dritte für fachspezifische Untersuchungen beiziehen.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2021.058
+
+17
+
+640.71
+
+3
+
+Zur Prüfung der Möglichkeiten der Integrativen Schulung wird in der Regel in
+Absprache mit dem Amt für Volksschulen, Hauptabteilung Sonderpädagogik,
+durch die Schulleitung ein Fachkonvent einberufen. An ihm beteiligt sind das
+Amt für Volksschulen, Hauptabteilung Sonderpädagogik, die abklärende Fachstelle, die zuständige Schulleitung, das heilpädagogische Fachzentrum und bereits involvierte Fachpersonen. Die Erziehungsberechtigten haben die Möglichkeit, ihre Anliegen vorgängig schriftlich oder telefonisch einzubringen.
+4
+Die abklärende Fachstelle überweist den Abklärungsbericht mit Empfehlungen zur Umsetzung von schulischen Massnahmen entsprechend dem besonderen Bildungsbedarf nach dem Fachkonvent an die Erziehungsberechtigten
+und unter Vorbehalt von § 38 Abs. 1 an das Amt für Volksschulen, Hauptabteilung Sonderpädagogik,.
+5
+Die abklärende Fachstelle begleitet die schulischen Massnahmen.
+§ 37
+Angeordnete Abklärung
+1
+Wird die Abklärung auf Antrag der Schulleitung vom Amt für Volksschulen,
+Hauptabteilung Sonderpädagogik, angeordnet, erfolgt die Anmeldung durch
+dieses.
+2
+Bei angeordneter Abklärung können die Erziehungsberechtigten dem Amt für
+Volksschulen, Hauptabteilung Sonderpädagogik, eine Abklärung bei der von
+ihnen gewünschten kantonalen Fachstelle beantragen.
+3
+Mit der Anordnung der Abklärung verfügt das Amt für Volksschulen, Hauptabteilung Sonderpädagogik, den Zeitrahmen, in welchem sich die Erziehungsberechtigten bei der abklärenden Fachstelle melden müssen.
+4
+Die abklärende Fachstelle erhebt den Sonderschulbedarf über das Standardisierte Abklärungsverfahren (SAV). Sie kann Dritte für fachspezifische Untersuchungen beiziehen.
+5
+Zur Prüfung der Möglichkeiten der Integrativen Schulung wird in der Regel
+über das Amt für Volksschulen, Hauptabteilung Sonderpädagogik, ein Fachkonvent einberufen. An ihm beteiligt sind das Amt für Volksschulen, Hauptabteilung Sonderpädagogik, die abklärende Fachstelle, die zuständige Schulleitung, das heilpädagogische Fachzentrum und bereits involvierte Fachpersonen.
+6
+Die abklärende Fachstelle überweist den Abklärungsbericht mit Empfehlungen zur Umsetzung von schulischen Massnahmen den Erziehungsberechtigten, dem Amt für Volksschulen, Hauptabteilung Sonderpädagogik, und gegebenenfalls gemäss § 38 Abs. 1 dem Amt für Kind, Jugend und Behindertenangebote.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2021.058
+
+18
+
+640.71
+
+§ 38
+
+Abklärung für schulische Massnahmen bei Unterbringung in
+stationären Einrichtungen
+1
+Ist eine stationäre Unterbringung mit stationärer Beschulung notwendig, überweist die abklärende Fachstelle den Abklärungsbericht mit der Empfehlung zur
+Umsetzung von schulischen Massnahmen entsprechend dem besonderen Bildungsbedarf, mit Angaben zur Dauer der schulischen Massnahme, den Erziehungsberechtigten und dem Amt für Kind, Jugend und Behindertenangebote.
+2
+Die Überweisung von Abklärungsbericht und Empfehlung erfolgt nach Rücksprache betreffend die Unterbringung der Schülerin oder des Schülers mit der
+Kindesschutzbehörde oder der indizierenden Stelle gemäss § 25 der Verordnung über die Kinder- und Jugendhilfe vom 3. Dezember 20131). Sie muss vor
+Beginn der Massnahme erfolgen.
+3
+Erlaubt es die soziale Situation und ist eine Beschulung in der Regelschule
+mit ihrer Speziellen Förderung oder in der Integrativen Sonderschulung nicht
+ausgeschlossen, wird ein Fachkonvent analog zu § 36 Abs. 3 unter Beizug der
+Kindesschutzbehörde oder der betreffend die Unterbringung der Schülerin oder
+des Schülers indizierenden Stelle und der Schulleitung der vorgesehenen Regelschule durchgeführt. Die Erziehungsberechtigten haben die Möglichkeit,
+ihre Anliegen vorgängig schriftlich oder telefonisch einzubringen.
+4
+Die abklärende Fachstelle begleitet die schulischen bzw. sonderschulischen
+Massnahmen.
+§ 39
+Zuweisung zu Sonderschulung
+1
+Das Amt für Volksschulen, Hauptabteilung Sonderpädagogik, prüft, ob die
+Massnahmen der Speziellen Förderung ausgeschöpft sind und ob beziehungsweise inwieweit der Unterstützungs- oder Förderbedarf integrativ angemessen
+gedeckt werden kann, und weist entsprechend dem Bedarf Massnahmen der
+integrativen Sonderschulung oder der Beschulung an einer Sonderschule zu.
+2
+Das Amt für Volksschulen, Hauptabteilung Sonderpädagogik, holt bei den Erziehungsberechtigten eine Stellungnahme zu den empfohlenen Massnahmen
+ein.
+3
+Die Zuweisungen gemäss Abs. 1 erfolgen mittels Verfügung.
+4
+Die Zuweisung erfolgt grundsätzlich auf Schuljahres- bzw. Semesterbeginn,
+wobei das Amt für Volksschulen, Hauptabteilung Sonderpädagogik, bei ausgewiesener, den besonderen Bildungsbedarf betreffender Dringlichkeit Sofortmassnahmen für das laufende Semester anordnen kann.
+5
+Die Zuweisung erfolgt befristet, maximal auf 3 Jahre und spätestens auf Ende
+Kindergarten, Ende der 3. Primarschulklasse, Ende der Primarstufe und Ende
+Sekundarstufe I.
+
+1) SGS 850.15
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2021.058
+
+19
+
+640.71
+
+§ 40
+Zuweisung zu stationärer Sonderschulung
+1
+Das Amt für Kind, Jugend und Behindertenangebote prüft in seinem Zuständigkeitsbereich die Empfehlung der abklärenden Fachstelle und weist entsprechend dem Bedarf die Beschulung in stationären Einrichtungen zu.
+2
+Eine Zuweisung wird nur vorgenommen, wenn gleichzeitig die Voraussetzungen für die Unterbringung gemäss den Bestimmungen der Kinder- und Jugendhilfe der Sozialhilfegesetzgebung erfüllt sind.
+3
+Das Amt für Kind, Jugend und Behindertenangebote holt bei den Erziehungsberechtigten eine Stellungnahme zu den empfohlenen schulischen Massnahmen ein.
+4
+Die Zuweisungen gemäss Abs. 1 erfolgen mittels Verfügung.
+5
+Die Zuweisung erfolgt nach Bedarf der Schülerin oder des Schülers und der
+schulischen Situation bzw. nach Dringlichkeit. In planbaren Situationen erfolgt
+die Zuweisung auf Schuljahres- oder Semesterbeginn.
+6
+Die Zuweisung erfolgt befristet, maximal auf 3 Jahre und spätestens auf Ende
+Kindergarten, Ende der 3. Primarschulklasse, Ende der Primarstufe und Ende
+Sekundarstufe I.
+§ 41
+Überprüfung des Bedarfs
+1
+Die Verlängerung oder Änderung der Zuweisung erfolgt gestützt auf eine
+Empfehlung der abklärenden Fachstelle und auf einen Lernbericht der Institution bzw. der Schule, die mit der Durchführung der Massnahme beauftragt ist.
+2
+Die zuweisende Dienststelle überprüft den Bedarf, gibt den Erziehungsberechtigten die Möglichkeit einer Stellungnahme und entscheidet mittels Verfügung.
+§ 42
+
+Spezielle Bestimmungen zur Abklärung und Zuweisung der
+Psychomotorik
+1
+Für die Inanspruchnahmen von Psychomotorik melden die Erziehungsberechtigten ihr Kind gestützt auf eine fachärztliche bzw. eine SPD oder KJP Indikation beim Fachzentrum für Psychomotorik gemäss § 4 zur Abklärung an.
+2
+Bei abgeklärtem Förderbedarf reichen die Erziehungsberechtigten ein Gesuch für Psychomotorik mit einer Empfehlung des Fachzentrums für Psychomotorik an das Amt für Volksschulen, Hauptabteilung Sonderpädagogik, ein.
+3
+Das Amt für Volksschulen, Hauptabteilung Sonderpädagogik, bewilligt die
+Psychomotorik, erteilt dem Fachzentrum für Psychomotorik den Therapieauftrag und informiert die Schulleitung.
+4
+Können auf Grund der verfügbaren Ressourcen Schülerinnen und Schüler
+nicht sofort in die Psychomotorik aufgenommen werden, entscheidet das Fachzentrum für Psychomotorik über den Zeitpunkt der Aufnahme nach dem Kriterium der Dringlichkeit.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2021.058
+
+20
+
+640.71
+
+5
+
+Psychomotorik wird für höchstens 2 Jahre verfügt. Sie kann auf Antrag des
+Fachzentrums für Psychomotorik, im Einverständnis mit den Erziehungsberechtigten und in Rücksprache mit der Schulleitung um maximal 1 Jahr verlängert werden.
+§ 43
+
+Spezielle Zuweisungsbestimmungen für die Integrative Sonderschulung
+1
+Heilpädagogische Fachzentren, welche zur Prüfung von Möglichkeiten der Integrativen Sonderschulung in den Fachkonvent einbezogen werden, sind je
+nach besonderem Bildungsbedarf insbesondere:
+a.
+das Heilpädagogische Zentrum Baselland;
+b.
+das Therapie- und Schulzentrum Münchenstein;
+c.
+der audiopädagogische Dienst der GSR.
+2
+Im Hinblick auf eine Integrative Sonderschulung holt das Amt für Volksschulen, Hauptabteilung Sonderpädagogik, vor der Bewilligung der Massnahme bei
+der Schulleitung der aufnehmenden Regelschule eine Stellungnahme ein.
+§ 44
+
+Spezielle Bewilligungsbestimmungen für die Integrative
+Sonderschulung
+1
+Massnahmen zur Integrativen Sonderschulung können als Beratungs- oder
+Unterstützungsleistungen erfolgen.
+2
+Sie werden durch die Heilpädagogischen Fachzentren durchgeführt.
+3
+Beratungsleistungen bis maximal 30 Stunden pro Semester und Schülerin
+oder Schüler sind bewilligungsfrei.
+4
+Sie können auf Antrag der Erziehungsberechtigten, der Lehrpersonen oder
+der Schulleitung an das Heilpädagogische Fachzentrum und ohne Abklärung
+durch den SPD bzw. die KJP durchgeführt werden.
+5
+Alle Massnahmen mit einem höheren Zeitbedarf gelten als Unterstützungsleistung und werden gemäss §§ 36 bzw. 37 und 39 zugewiesen.
+6
+Die Heilpädagogischen Fachzentren informieren die zuständige Schulleitung
+der Regelschule über die Beratungsleistungen.
+§ 45
+
+Spezielle Bewilligungsbestimmungen für die Inanspruchnahme
+von Transport und Bewältigung des Schulwegs
+1
+Auf Antrag der Erziehungsberechtigten entscheidet die zuweisende Dienststelle über die Übernahme der Kosten für Transport und Bewältigung des
+Schulwegs.
+2
+Die zuweisende Dienststelle holt vor ihrem Entscheid eine Stellungnahme der
+mit der Massnahme beauftragten Einrichtung der Sonderschulung ein.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2021.058
+
+21
+
+640.71
+
+§ 46
+
+Spezielle Bewilligungsbestimmungen für die Inanspruchnahme
+der ausserschulischen Betreuung an Sonderschulen
+1
+Auf Antrag der Erziehungsberechtigten entscheidet das Amt für Volksschulen,
+Hauptabteilung Sonderpädagogik, in Rücksprache mit der Sonderschule über
+die Bewilligung der ausserschulischen Betreuung an Sonderschulen.
+
+4 Heilpädagogische Früherziehung
+4.1 Anspruch
+§ 47
+
+Anspruch auf Leistungen der heilpädagogischen Früherziehung
+1
+Kinder von Geburt bis zum Schuleintritt, die in ihrer Entwicklung gefährdet
+oder eingeschränkt sind, haben Anspruch auf angemessene Förderung im
+Rahmen der verfügbaren Ressourcen.
+2
+Es besteht kein Anspruch auf ein bestimmtes Förderangebot.
+3
+Heilpädagogische Früherziehung kann nach der Geburt einsetzen und bis
+zum Schuleintritt dauern. Der Übergang in den Kindergarten kann durch die
+heilpädagogische Früherziehung begleitet werden. In Ausnahmefällen kann sie
+nach Schuleintritt um längstens 1 Jahr verlängert werden.
+4.2 Angebot
+§ 48
+Beratung und Förderung
+1
+Heilpädagogische Früherziehung erfolgt in Form von Beratung und Förderung.
+2
+Die Beratung umfasst die Information und Beratung von Familien, Betreuungsinstitutionen und Fachpersonen ohne Abklärungsauftrag mit dem Ziel der
+Integration.
+3
+Die Förderung umfasst die heilpädagogische Einzel- oder Gruppenförderung
+von Kindern sowie die Beratung ihrer Erziehungsberechtigten und ihres
+Betreuungsumfeldes.
+4
+Die Förderung kann einzeln oder in Gruppen sowie integrativ in Spielgruppen,
+Kindertagesstätten und anderen Angeboten der allgemeinen Frühen Förderung
+wie beispielsweise in Familienzentren erfolgen.
+5
+Sind aufgrund der Beeinträchtigungen des Kindes unterschiedliche Fachzentren mit der Durchführung der Förderung beauftragt, arbeiten diese interdisziplinär zusammen.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2021.058
+
+22
+
+640.71
+
+§ 49
+Transport zur Förderung
+1
+Für die Bewältigung des Wegs des zu fördernden Kindes zur heilpädagogischen Früherziehung sind grundsätzlich die Erziehungsberechtigten verantwortlich.
+2
+Aufgrund der familiären Situation oder behinderungsbedingter Notwendigkeit
+des zu fördernden Kindes können die Erziehungsberechtigten die Übernahme
+der Kosten für Transport und Bewältigung des Wegs zur heilpädagogischen
+Früherziehung beantragen.
+3
+Für die Organisation des Transports sind die Fachzentren für heilpädagogische Früherziehung zuständig.
+4.3 Ressourcen
+§ 50
+Ressourcen für die heilpädagogische Früherziehung
+1
+Für die heilpädagogische Früherziehung steht dem Amt für Kind, Jugend und
+Behindertenangebote ein Ressourcen-Pool zur Verfügung.
+2
+Der Ressourcen-Pool umfasst je 1'000 Kinder zwischen 0 und 4 Jahren
+1'400 Stunden heilpädagogische Früherziehung pro Jahr.
+3
+Bei der Ausgestaltung der Angebote können unterschiedliche Fachfunktionen
+zum Einsatz kommen, sofern sie die Beratung und Förderung angemessen sicherstellen.
+4
+Das Amt für Kind, Jugend und Behindertenangebote kann in begründeten
+Fällen zusätzliche Ressourcen für die Beratung und Förderung zur Verfügung
+stellen.
+4.4 Inanspruchnahme
+§ 51
+Abklärung
+1
+Für die Inanspruchnahme von Förderung und gegebenenfalls Transport melden die Erziehungsberechtigten ihr Kind gestützt auf eine fachärztliche Zuweisung bei einem Fachzentrum für heilpädagogische Früherziehung zur Abklärung an.
+2
+Das abklärende Fachzentrum für heilpädagogische Früherziehung erhebt den
+Förderbedarf anhand eines standardisierten Abklärungsprozesses. Es kann
+Dritte für fachspezifische Fragestellungen beiziehen.
+3
+Es erstellt einen Abklärungsbericht mit Empfehlungen zur Umsetzung der
+Förderung und allenfalls des Transports zu Handen der Erziehungsberechtigten.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2021.058
+
+23
+
+640.71
+
+§ 52
+Zuweisung
+1
+Die Erziehungsberechtigten reichen beim Amt für Kind, Jugend und Behindertenangebote ein Gesuch um Förderung mit den Empfehlungen des abklärenden Fachzentrums für heilpädagogische Früherziehung ein.
+2
+Das Amt für Kind, Jugend und Behindertenangebote bewilligt bei abgeklärtem
+Förderbedarf die Förderung und gegebenenfalls die Transportkosten.
+3
+Können in Folge der Ressourcenbegrenzung nicht alle Kinder sofort in die
+Förderung aufgenommen werden, entscheiden die Fachzentren für
+heilpädagogische Früherziehung über den Zeitpunkt der Aufnahme der Förderung nach dem Kriterium der Dringlichkeit.
+4
+Beratungsleistungen bis maximal 20 Stunden pro 6 Monate und Kind sind bewilligungsfrei.
+
+5 Kantonale Schulen
+§ 53
+
+Aufgaben, Schulbeteiligte, Leitung und Aufsicht sowie Disziplinarwesen
+1
+Soweit diese Verordnung keine speziellen Regelungen vorsieht, gelten für die
+kantonalen Sonderschulen sinngemäss die Bestimmungen der Kapitel 4–7 der
+Verordnung für die Sekundarschule vom 13. Mai 20031).
+2
+Das Schulprogramm enthält über die in § 28 der Verordnung für die Sekundarschule genannten Inhalte zusätzlich die Grundsätze der Förderplanung für
+jedes Kind, jede Schülerin und jeden Schüler bezüglich der individuellen Entwicklungs-, Lern- und Therapieziele sowie deren Erreichung und Überprüfung
+unter Einbezug der Erziehungsberechtigten.
+3
+Der Lehrerinnen- und Lehrerkonvent setzt sich in Abweichung von § 40 der
+Verordnung für die Sekundarschule aus allen an der Sonderschulung beteiligten Lehr- und Fachpersonen zusammen.
+4
+Die Kostenrechnung erfolgt gemäss den Vorgaben der Interkantonalen Vereinbarung für soziale Einrichtungen (IVSE) vom 13. Dezember 20022).
+5
+Der Schulrat mit 7 Mitgliedern wird durch den Regierungsrat gewählt.
+
+1) SGS 642.11
+2) SGS 855.2
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2021.058
+
+640.71
+
+24
+
+§ 54
+Unterstellung, Voraussetzungen, Zuständigkeit
 1
 Das zuständige Amt unterstellt kantonale Sonderschulen der Interkantonalen
-Vereinbarung vom 13. Dezember 2002 1) für soziale Einrichtungen (IVSE), sofern diese:
+Vereinbarung für soziale Einrichtungen (IVSE) vom 13. Dezember 20021), sofern diese:
 a.
-Leistungen anbietet, die auf die Schulung und Förderung von Kindern,
-Schülerinnen und Schülern mit Behinderungen gemäss § 2 dieser Verordnung ausgerichtet sind;
+Leistungen anbieten, die auf die Schulung und Förderung von Kindern,
+Schülerinnen und Schülern mit Behinderungen gemäss § 3 ausgerichtet
+sind;
 b.
 über ein Angebot und ein Schul- oder Therapieprogramm verfügen, die
 dem qualitativen und quantitativen Bedarf des Kantons Basel-Landschaft
@@ -430,286 +1178,358 @@ Es erteilt den Leistungsauftrag.
 3
 Über die Unterstellung und den Leistungsauftrag entscheidet:
 a.
-für Sonderschulen das Amt für Volksschulen;
-b.
+für Sonderschulen das Amt für Volksschulen, Hauptabteilung Sonderpädagogik;
+b,
 für stationäre Einrichtungen der Sonderschulung das Amt für Kind, Jugend und Behindertenangebote.
 4
 Das zuständige Amt überprüft die Einhaltung der Voraussetzungen und die
 Erfüllung des Leistungsauftrags regelmässig.
-§ 17b *
 
-Aufgaben, Schulbeteiligte, Leitung und Aufsicht sowie Disziplinarwesen
+6 Anerkennung von Einrichtungen und Leistungsvereinbarungen
+6.1 Leistungsvereinbarungen mit Privatschulen und Spezialangeboten
+§ 55
+Leistungsvereinbarungen
 1
-Soweit diese Verordnung keine speziellen Regelungen vorsieht, gelten für die
-kantonalen Sonderschulen sinngemäss die Bestimmungen der Kapitel 4 bis 7
-der Verordnung vom 13. Mai 20032) für die Sekundarschulen.
+Der Kanton schliesst Leistungsvereinbarungen mit Leistungserbringerinnen
+und -erbringern der Speziellen Förderung an Privatschulen oder in Spezialangeboten ab.
 2
-Das Schulprogramm enthält über die in § 28 der Verordnung für die Sekundarschule genannten Inhalte zusätzlich die Grundsätze der Förderplanung für
-jedes Kind, jede Schülerin und jeden Schüler bezüglich der individuellen Entwicklungs-, Lern- und Therapieziele sowie deren Erreichung und Überprüfung
-unter Einbezug der Erziehungsberechtigten.
+Privatschulen müssen über eine Bewilligung des Standortkantons verfügen.
 3
-Der Lehrerinnen- und Lehrerkonvent setzt sich in Abweichung von § 40 der
-Verordnung für die Sekundarschule aus allen an der Sonderschulung beteiligten Lehr- und Fachpersonen zusammen.
-4
-Die Kostenrechnung erfolgt gemäss den Vorgaben der IVSE.
-1) GS 35.0726, SGS 855.2
-2) GS 34.0968, SGS 642.11
+Für den Abschluss der Leistungsvereinbarungen ist das Amt für Volksschulen, Hauptabteilung Sonderpädagogik, zuständig.
+
+1) SGS 855.2
 
 * Änderungstabellen am Schluss des Erlasses
 
-GS 34.1018
+GS 2021.058
 
-10
-5
+25
 
 640.71
 
-Der Schulrat mit sieben Mitgliedern wird durch den Regierungsrat gewählt.
+6.2 Innerkantonale Anerkennung von Leistungserbringerinnen und –
+erbringern der Sonderschulung und der heilpädagogischen
+Früherziehung
+§ 56
 
-3.1a Innerkantonale Sonderschulen in anderer Trägerschaft *
-§ 18 *
-Anerkennung, Voraussetzung, Zuständigkeit
+Anerkennungsvoraussetzung für Leistungserbringerinnen und
+-erbringer der Sonderschulung
 1
-Die Anerkennung als Leistungserbringerin oder -erbringer der Sonderschulung kann erteilt werden, wenn: *
+Leistungserbringerinnen oder -erbringer der Sonderschulung können anerkannt werden, wenn:
 a.
 sie von einer öffentlichen Trägerschaft geführt sind oder eine Bewilligung
 des Kantons Basel-Landschaft zur Führung einer Privatschule besitzen;
 b.
-sie Leistungen anbieten, die auf die Schulung und Förderung von Kindern, Schülerinnen und Schülern mit Behinderungen gemäss § 2 dieser
-Verordnung ausgerichtet sind;
+sie Leistungen anbieten, die auf die Schulung und Förderung von Kindern, Schülerinnen und Schülern mit Behinderungen gemäss § 3 dieser
+Verordnung ausgerichtet sind bzw., sofern sie Leistungen für Schülerinnen und Schüler ohne Behinderung gemäss § 23 Abs. 3 anbieten;
 c.
 sie über ein Angebot und ein Schul- oder Therapieprogramm verfügen,
 die dem qualitativen und quantitativen Bedarf des Kantons Basel-Landschaft entsprechen;
 d.
-deren Lehrpersonen und Personen, die spezielle pädagogische Massnahmen durchführen, die Qualifikationsvoraussetzungen gemäss den Zulassungs- und Diplomanerkennungsbestimmungen der Schweiz. Konferenz
-der kantonalen Erziehungsdirektoren EDK und gemäss kantonalen Bestimmungen für das Ausüben einer Tätigkeit an öffentlichen Schulen erfüllen;
-e. * sie die Förderplanung für jedes Kind, jede Schülerin und jeden Schüler
-bezüglich der individuellen Entwicklungs-, Lern- und Therapieziele festhalten sowie deren Erreichung und Überprüfung unter Einbezug der Erziehungsberechtigten überprüfen;
+sie für jedes Kind, jede Schülerin und jeden Schüler in einer Förderplanung unter Einbezug der Erziehungsberechtigten individuelle Entwicklungs-, Lern- und Therapieziele festhalten und deren Erreichung überprüfen;
+e.
+ihre Lehrpersonen und Personen, die Massnahmen der Sonderschulung
+durchführen, die Qualifikationsvoraussetzungen gemäss den Zulassungsund Diplomanerkennungsbestimmungen der Schweiz. Konferenz der
+kantonalen Erziehungsdirektoren (EDK) bzw. gemäss kantonalen Bestimmungen für das Ausüben einer Tätigkeit an öffentlichen Schulen erfüllen;
 f.
 sie die Betriebsrechnung offen legen, eine Kostenrechnung führen und
 einen wirtschaftlichen Betrieb gewährleisten.
 2
-Für die heilpädagogische Früherziehung, die Psychomotoriktherapie und für
-die Durchführung von Massnahmen zur integrativen Schulung kann eine
-Sonderschuleinrichtung als Fachzentrum anerkannt werden, wenn sie *
+Eine Sonderschuleinrichtung kann als Fachzentrum für die Durchführung von
+Massnahmen zur Integrativen Sonderschulung anerkannt werden, wenn:
 a.
-die Leistungen für eine bestimmte Gruppe von Kindern, Schülerinnen und
-Schülern im ganzen Kantonsgebiet anbietet;
+sie die Leistungen für eine bestimmte Gruppe von Kindern, Schülerinnen
+und Schülern im ganzen Kantonsgebiet anbietet;
 b.
-die Voraussetzungen gemäss Absatz 1 erfüllt.
+sie die Voraussetzungen gemäss Abs. 1 erfüllt.
 3
-Über die Anerkennung entscheidet: *
-a.
-für Sonderschulen, Fachzentren für die Durchführung von Massnahmen
-zur integrativen Schulung und Fachzentren der Psychomotoriktherapie
-das Amt für Volksschulen;
-b.
-für stationäre Einrichtungen der Sonderschulung und Fachzentren für die
-Heilpädagogische Früherziehung das Amt für Kind, Jugend und Behindertenangebote.
-3 bis
-Das zuständige Amt überprüft die Einhaltung der Anerkennungsvoraussetzungen regelmässig. *
+Die Anerkennung von stationären Einrichtungen im Sinne des Heimbetriebs
+richtet sich nach der Verordnung über die Kinder- und Jugendhilfe vom 3. Dezember 20131).
+
+1) SGS 850.15
+
 * Änderungstabellen am Schluss des Erlasses
 
-GS 34.1018
+GS 2021.058
 
-11
+26
 
 640.71
 
-4
+§ 57
 
-Das zuständige Amt unterstellt anerkannte Sonderschuleinrichtungen der Interkantonalen Vereinbarung vom 13. Dezember 2002 1) für soziale Einrichtungen, sofern diese deren Bedingungen erfüllen und die Aufnahme von ausserkantonalen Kindern sowie Schülerinnen und Schülern vorsehen. *
-§ 19 *
+Anerkennungsvoraussetzung für Leistungserbringerinnen und
+-erbringer der heilpädagogischen Früherziehung und der
+Psychomotorik
+1
+Ein Therapiezentrum kann als Fachzentrum für die Durchführung der
+heilpädagogischen Früherziehung und der Psychomotorik anerkannt werden,
+wenn:
+a.
+es die Leistungen für eine bestimmte Gruppe von Kindern, Schülerinnen
+und Schülern im ganzen Kantonsgebiet oder in einem definierten Teil des
+Kantonsgebietes anbietet;
+b.
+es über ein Angebot und ein Therapieprogramm verfügt, die dem qualita tiven und quantitativen Bedarf des Kantons Basel-Landschaft entsprechen;
+c.
+es für jedes Kind, jede Schülerin und jeden Schüler in einer Förderplanung unter Einbezug der Erziehungsberechtigten individuelle Entwicklungs- und Therapieziele festhält und deren Erreichung überprüft;
+d.
+seine Fachpersonen die Qualifikationsvoraussetzungen gemäss den Zulassungs- und Diplomanerkennungsbestimmungen der EDK bzw. gemäss
+kantonalen Bestimmungen für das Ausüben einer Tätigkeit an einem
+Therapiezentrum erfüllen;
+e.
+es die Betriebsrechnung offen legt, eine Kostenrechnung führt und einen
+wirtschaftlichen Betrieb gewährleistet.
+§ 58
+Zuständigkeit
+1
+Über die Anerkennung entscheidet:
+a.
+für Sonderschulen und Fachzentren für die Durchführung von Massnahmen zur Integrativen Sonderschulung und Fachzentren der Psychomotorik das Amt für Volksschulen, Hauptabteilung Sonderpädagogik;
+b.
+für stationäre Einrichtungen der Sonderschulung und Fachzentren für die
+heilpädagogische Früherziehung das Amt für Kind, Jugend und Behindertenangebote.
+2
+Das zuständige Amt überprüft die Einhaltung der Anerkennungsvoraussetzungen regelmässig.
+3
+Das zuständige Amt kann anerkannte Sonderschuleinrichtungen sowie Fachzentren der heilpädagogischen Früherziehung der Interkantonalen Vereinbarung für soziale Einrichtungen (IVSE) vom 13. Dezember 20021) unterstellen,
+sofern diese deren Bedingungen erfüllen und die Aufnahme von ausserkantonalen Kindern sowie Schülerinnen und Schülern vorsehen.
+
+1) SGS 855.2
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2021.058
+
+27
+
+640.71
+
+§ 59
 Leistungsvereinbarungen
 1
-Der Kanton schliesst mit den anerkannten, innerkantonalen Leistungserbringerinnen und -erbringern der Sonderschulung Leistungsvereinbarungen ab.
+Der Kanton schliesst mit den anerkannten, innerkantonalen Leistungserbringerinnen und -erbringern der Sonderschulung, der stationären Einrichtungen
+sowie der heilpädagogischen Früherziehung und der Psychomotorik Leistungsvereinbarungen ab, sofern er sie nicht selber führt.
 2
-Für den Abschluss zuständig ist:
-a.
-für Sonderschulen und Fachzentren für die Durchführung von Massnahmen zur integrativen Schulung und der Psychomotoriktherapie das Amt
-für Volksschulen;
-b.
-für stationäre Einrichtungen der Sonderschulung und für Fachzentren für
-die heilpädagogische Früherziehung das Amt für Kind, Jugend und Behindertenangebote.
-3.2 Ausserkantonale Sonderschulen *
-§ 20
+Für den Abschluss der Leistungsvereinbarungen ist die anerkennende
+Dienststelle zuständig.
+§ 60
+Reglemente
+1
+Die anerkennende Dienststelle kann zur einheitlichen Ausgestaltung der Leistungserbringung im Rahmen von Leistungsvereinbarungen inklusive Infrastruktur Reglemente erlassen.
+6.3 Ausserkantonale Anerkennung von Leistungserbringerinnen und erbringern der Sonderschulung
+§ 61
 Anerkennung aufgrund interkantonaler Vereinbarungen
 1
-Der Kanton anerkennt ausserkantonale Einrichtungen der Sonderschulung,
+Der Kanton anerkennt ausserkantonale Leistungserbringerinnen und -erbringer der Sonderschulung in stationären Einrichtungen und Sonderschulen,
 wenn diese durch den Standortkanton einer interkantonalen Vereinbarung unterstellt sind, welcher auch der Kanton Basel-Landschaft beigetreten ist.
 2
 Die Anerkennung kann in Ausnahmefällen verweigert oder widerrufen werden.
-§ 21 *
-
-Anerkennung ausserkantonaler Einrichtungen, Voraussetzungen, Zuständigkeit
-1
-Ausserkantonale Leistungserbringerinnen und -erbringer der Sonderschulung,
-die nicht einer interkantonalen Vereinbarung unterstellt sind, können anerkannt
-werden, wenn: *
-a.
-sie von einer öffentlichen Trägerschaft geführt sind oder eine Bewilligung
-des Standortkantons zur Führung einer Privatschule besitzen;
-b.
-sie Leistungen anbieten, die auf die Schulung und Förderung von Kindern, Schülerinnen und Schülern mit Behinderungen gemäss § 2 dieser
-Verordnung ausgerichtet sind;
-c.
-sie über ein Angebot und ein Konzept oder Schulprogramm verfügen, die
-dem qualitativen und quantitativen Bedarf des Kantons Basel-Landschaft
-entsprechen;
-
-1) GS 35.726, SGS 855.2
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.1018
-
-12
-
-640.71
-
-d.
-
-deren Lehrpersonen und Personen, die spezielle pädagogische Massnahmen durchführen, die Qualifikationsvoraussetzungen gemäss den Zulassungs- und Diplomanerkennungsbestimmungen der Schweiz. Konferenz
-der kantonalen Erziehungsdirektoren EDK und gemäss kantonaler Bestimmungen für das Ausüben einer Tätigkeit an öffentlichen Schulen erfüllen;
-e. * sie die Förderplanung für jedes Kind, jede Schülerin und jeden Schüler
-bezüglich der individuellen Entwicklungs-, Lern- und Therapieziele festhalten sowie deren Erreichung und Überprüfung unter Einbezug der Erziehungsberechtigten überprüfen;
-f.
-sie die Betriebsrechnung offen legen, eine Kostenrechnung führen und
-einen wirtschaftlichen Betrieb gewährleisten.
-2
-Über die Anerkennung entscheidet: *
-a.
-für Sonderschulen und Fachzentren für die Durchführung von Massnahmen zur integrativen Schulung das Amt für Volksschulen;
-b.
-für stationäre Einrichtungen der Sonderschulung und Fachzentren für die
-heilpädagogische Früherziehung das Amt für Kind, Jugend und Behindertenangebote.
 3
-Das zuständige Amt überprüft die Einhaltung der Anerkennungsvoraussetzungen regelmässig. *
-§ 22 *
-Abschluss von Leistungsvereinbarungen
-1
-Der Kanton schliesst mit den anerkannten ausserkantonalen Leistungserbringerinnen und -erbringern der Sonderschulung Leistungsvereinbarungen ab.
-2
-Für den Abschluss zuständig ist:
-a.
-für Sonderschulen und Fachzentren für die Durchführung von Massnahmen zur integrativen Schulung das Amt für Volksschulen;
-b.
-für stationäre Einrichtungen der Sonderschulung und Fachzentren für die
-heilpädagogische Früherziehung das Amt für Kind, Jugend und Behindertenangebote.
+Die Anerkennung von stationären Einrichtungen im Sinne des Heimbetriebs
+richtet sich nach der Verordnung über die Kinder- und Jugendhilfe vom 3. Dezember 20131).
+§ 62
 
-4 Organisation und Aufsicht
-§ 23 *
-Amt für Kind, Jugend- und Behindertenangebote
+Anerkennungsvoraussetzung für Leistungserbringerinnen und
+-erbringer der Sonderschulung
 1
-Das Amt für Kind, Jugend und Behindertenangebote hat in der Sonderschulung insbesondere folgende Aufgaben:
+Ausserkantonale Leistungserbringerinnen und -erbringer der Sonderschulung, die nicht einer interkantonalen Vereinbarung unterstellt sind, können anerkannt werden, wenn sie:
 a.
-es ist zuständig für die Planung und Organisation der stationären Angebote der Sonderschulung und der heilpädagogischen Früherziehung im
-Kanton;
+von einer öffentlichen Trägerschaft geführt sind oder eine Bewilligung des
+Standortkantons zur Führung einer Privatschule besitzen;
+b.
+die Voraussetzungen gemäss § 56 Abs. 1 Bst. b–f erfüllen.
+2
+Für die Durchführung von Massnahmen zur Integrativen Sonderschulung
+kann eine Sonderschuleinrichtung als Fachzentrum anerkannt werden, wenn
+sie:
+a.
+die Leistungen für eine bestimmte Gruppe von Kindern, Schülerinnen und
+Schülern im ganzen Kantonsgebiet anbietet;
+1) SGS 850.15
 
 * Änderungstabellen am Schluss des Erlasses
 
-GS 34.1018
+GS 2021.058
 
-13
+28
 
 640.71
 
 b.
+die Voraussetzungen gemäss Abs. 1 erfüllt.
+3
+Die Anerkennung von stationären Einrichtungen im Sinne des Heimbetriebes
+richtet sich nach der Verordnung über die Kinder- und Jugendhilfe vom 3. Dezember 20132).
+§ 63
+Zuständigkeit
+1
+Die Zuständigkeit für die Anerkennung ausserkantonaler Leistungserbringerinnen und -erbringer richtet sich nach § 58.
+§ 64
+Leistungsvereinbarungen
+1
+Der Kanton schliesst mit den anerkannten, ausserkantonalen Leistungserbringerinnen und -erbringern der Sonderschulung und der stationären Einrichtungen Leistungsvereinbarungen ab, sofern sie nicht der Interkantonalen Vereinbarung über soziale Einrichtungen unterstellt sind.
+2
+Für den Abschluss der Leistungsvereinbarungen ist die anerkennende
+Dienststelle zuständig.
 
-es bewilligt und anerkennt stationäre Einrichtungen der Sonderschulung
-sowie Fachzentren für die heilpädagogische Früherziehung und schliesst
-mit ihnen Leistungsvereinbarungen ab;
-es ist Verbindungsstelle zur Interkantonalen Vereinbarung für soziale Einrichtungen IVSE;
-es erteilt die Bewilligungen für den Unterricht in stationären Einrichtungen
-und für die heilpädagogische Früherziehung;
-es bewilligt beim Unterricht in stationären Einrichtungen und in der
-heilpädagogischen Früherziehung die Inanspruchnahme von Transporten, wenn damit Leistungen des Kantons verbunden sind;
-es beaufsichtigt die stationären Einrichtungen der Sonderschulung und
-die Fachzentren für die heilpädagogische Früherziehung;
-es überprüft die Erfüllung der Leistungsaufträge sowie der Leistungsvereinbarungen regelmässig, insbesondere die Einhaltung der Erlasse, die
-interne Qualitätssicherung sowie das Rechnungswesen der stationären
-Sonderschuleinrichtungen und der Fachzentren für heilpädagogische Früherziehung.
-
+7 Organisation und Aufsicht
+§ 65
+Amt für Volksschulen
+1
+Das Amt für Volksschulen hat insbesondere folgende Aufgaben:
+a.
+Es ist zuständig für die Steuerung, Bedarfsplanung und Qualitätsentwicklung der Speziellen Förderung, der Integrativen Sonderschulung und der
+Sonderschulen.
+b.
+Es anerkennt Sonderschulen, Fachzentren für die Durchführung von
+Massnahmen zur integrativen Schulung sowie Fachzentren für Psychomotorik.
 c.
+Es schliesst Leistungsvereinbarungen im Rahmen der Speziellen Förderung mit Privatschulen, im Rahmen der Sonderschulung mit Sonderschulen, Fachzentren für die Durchführung von Massnahmen zur Integrativen
+Sonderschulung sowie Fachzentren für Psychomotorik ab.
 d.
+Es ist zuständig für die Planung und Organisation der Angebote der
+Speziellen Förderung an Privatschulen, der Integrativen Sonderschulung,
+der Sonderschulen sowie der Psychomotorik im Kanton.
 e.
+Es weist Massnahmen zur Speziellen Förderung an Privatschulen, der Integrativen Sonderschulung und an Sonderschulen sowie die Psychomotorik zu.
+
+2) SGS 850.15
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2021.058
+
+29
+
+640.71
 
 f.
-g. *
 
-§ 23a * Amt für Volksschulen
+Es bewilligt die Inanspruchnahme von Transporten zu Angeboten der Integrativen Sonderschulung, zu Psychomotorik sowie zum Unterricht in
+Sonderschulen und die ausserschulische Betreuung an Sonderschulen.
+Es beaufsichtigt die Sonderschulen sowie die Fachzentren für die Durchführung von Massnahmen zur Integrativen Sonderschulung und der
+Psychomotorik.
+Es überprüft die Erfüllung der Leistungsaufträge, die Einhaltung der Erlasse, die interne Qualitätssicherung sowie das Rechnungswesen der Privatschulen und Spezialangebote im Rahmen der Speziellen Förderung,
+der Sonderschulen, der Fachzentren für die Durchführung von Massnahmen zur Integrativen Sonderschulung und der Psychomotorik.
+Es ist zuständig für die Umsetzung der Massnahmen im Bereich D (externe Sonderschulung) der Interkantonalen Vereinbarung für soziale Einrichtungen (IVSE) vom 13. Dezember 20021).
+
+g.
+
+h.
+
+i.
+
+§ 66
+Amt für Kind, Jugend und Behindertenangebote
 1
-Das Amt für Volksschulen hat in der Sonderschulung insbesondere folgende
-Aufgaben:
+Das Amt für Kind, Jugend und Behindertenangebote hat insbesondere folgende Aufgaben:
 a.
-es bewilligt und anerkennt Sonderschulen sowie Leistungsanbieterinnen
-und -anbieter der Psychomotoriktherapie und schliesst mit ihnen Leistungsvereinbarungen ab;
+Es ist zuständig für die Steuerung, Bedarfsplanung und Qualitätsentwicklung der Sonderschulung in stationären Einrichtungen.
 b.
-es ist zuständig für die Planung und Organisation der Angebote der integrativen Massnahmen und der Sonderschule sowie der Psychomotoriktherapie im Kanton;
+Es anerkennt Sonderschulen in stationären Einrichtungen und Fachzentren für die heilpädagogische Früherziehung.
 c.
-es bewilligt die Inanspruchnahme von Massnahmen zur integrativen
-Schulung und Psychomotoriktherapien sowie den Unterricht in Sonderschulen;
+Es schliesst Leistungsvereinbarungen mit stationären Einrichtungen der
+Sonderschulung, Fachzentren für die heilpädagogische Früherziehung
+und Anbietern der Sozialberatung ab.
 d.
-es bewilligt die Inanspruchnahme von Transporten zu Angeboten der integrativen Schulung, zu Psychomotoriktherapien sowie zum Unterricht in
-Sonderschulen, wenn damit Leistungen des Kantons verbunden sind;
+Es ist zuständig für die Planung und Organisation der stationären
+Angebote der Sonderschulung und der heilpädagogischen Früherziehung
+im Kanton.
 e.
-es beaufsichtigt die Sonderschulen;
-f. * es überprüft die Erfüllung der Leistungsaufträge sowie der Leistungsvereinbarungen regelmässig, insbesondere die Einhaltung der Erlasse, die
-interne Qualitätssicherung sowie das Rechnungswesen der Sonderschulen und der Fachzentren für Psychomotoriktherapie.
+Es weist in Übereinstimmung mit dem Entscheid betreffend die Unterbringung gemäss der Verordnung über die Kinder- und Jugendhilfe vom
+3. Dezember 20132) den Unterricht in Sonderschulen in stationären Einrichtungen sowie Leistungen der heilpädagogischen Früherziehung zu.
+f.
+Es bewilligt die Inanspruchnahme von Transporten zum Unterricht in stationären Einrichtungen und in der heilpädagogischen Früherziehung,
+wenn damit Leistungen des Kantons verbunden sind.
+g.
+Es beaufsichtigt die stationären Einrichtungen der Sonderschulung sowie
+die Fachzentren für die heilpädagogische Früherziehung.
+
+1) SGS 855.2
+2) SGS 850.15
 
 * Änderungstabellen am Schluss des Erlasses
 
-GS 34.1018
+GS 2021.058
 
-14
+30
 
 640.71
 
-§ 24
+h.
+
+Es überprüft die Erfüllung der Leistungsaufträge, die Einhaltung der Erlasse, die interne Qualitätssicherung sowie das Rechnungswesen der
+stationären Einrichtungen der Sonderschulung sowie der Fachzentren für
+heilpädagogische Früherziehung.
+Es ist Verbindungsstelle zur Interkantonalen Vereinbarung für soziale Einrichtungen (IVSE) vom 13. Dezember 20023) in den Bereichen A, B und
+D.
+
+i.
+
+§ 67
+Organisation der Logopädischen Dienste
+1
+Die Schulen einer oder mehrerer Gemeinden führen einen Logopädischen
+Dienst.
+2
+Die Logopädinnen und Logopäden unterstehen der Schulleitung. Bei gemeinsamen Logopädischen Diensten ist die Unterstellung im Vertrag geregelt.
+3
+Umfasst ein Logopädischer Dienst 2 Logopädinnen und Logopäden oder
+mehr, wird einer Logopädin oder einem Logopäden die Leitung übertragen.
+4
+Die Leitungszeit für die Leitung Logopädie besteht aus einer Entlastung. Sie
+beträgt grundsätzlich 2 Lektionen und wird ab 101 Stellenprozenten für den gesamten Logopädischen Dienst um jeweils 0,5 Lektionen pro weitere 50 Stellenprozente erhöht.
+5
+Besteht keine Leitung Logopädie, beträgt die Entlastung für Administration
+1 Lektion.
+6
+Die Anstellung der Mitarbeitenden des Logopädischen Dienstes richtet sich
+grundsätzlich nach den Bestimmungen für die Lehrpersonen.
+7
+Besteht eine Leitung Logopädie, sind die Logopädinnen und Logopäden derselben unterstellt.
+§ 68
 Sonderschulleitungskonferenz
 1
-Die Leitungen der Sonderschulen und Einrichtungen der Sonderschulung im
-Kanton sowie von regionalen Sonderschuleinrichtungen, mit welchen der
-Kanton eine Leistungsvereinbarung abgeschlossen hat, bilden die kantonale
-Sonderschulleitungskonferenz. *
+Die Leitungen der Sonderschulen, der Fachzentren für Integrative Sonderschulung und der Psychomotorik, der stationären Einrichtungen der Sonderschulung im Kanton, mit welchen der Kanton eine Leistungsvereinbarung abgeschlossen hat oder die er selber führt, bilden die Sonderschulleitungskonferenz.
 2
-Die Konferenz koordiniert Massnahmen zur Qualitätssicherung und nimmt
-Stellung zu aktuellen Fragen der Sonderschulung.
+Ihr gehören je eine Vertretung der Leitung pro Einrichtung an.
 3
-Ihr gehören je Sonderschuleinrichtung eine Vertretung der Leitung der Einrichtung an.
+Je eine Vertretung des Amts für Volksschulen und des Amts für Kind, Jugend
+und Behindertenangebote nehmen an den Konferenzen teil.
 4
-Sie konstituiert sich selbst.
+Die Schulleitungskonferenz gehört der Schulleitungskonferenz Primarstufe
+oder Sekundarstufe I an. Im Übrigen konstituiert sie sich selbst.
 
-5 Übergangsbestimmung zur Änderung vom 7. Dezember 2010 *
-§ 24a * Übergangsbestimmung
-1
-Leistungen der Sonderschulung, welche vor dem 1. Januar 2008 ohne kantonale Mitwirkung gewährt wurden, werden bis zum Abschluss der Behandlung,
-spätestens jedoch bis zum 1. Juli 2011 zu den bisherigen Bedingungen übernommen.
-2
-Leistungen für die medizinische, ambulante Logopädie für Kinder im Vorschulalter und Schülerinnen und Schüler der Volksschule, die vor dem 1. Januar 2008 von der eidgenössischen Invalidenversicherung gewährt wurden, werden längstens bis zum 31. Dezember 2011 übernommen, sofern keine Sozialversicherung diese Leistungen übernimmt.
-
-VI. Schlussbestimmungen *
-§ 25
-Aufhebung bisherigen Rechts
-1
-Die Verordnung über die Beiträge an Sonderschulen vom 27. Dezember
-19771) wird aufgehoben.
-§ 26
-Inkrafttreten
-1
-Diese Verordnung tritt am 1. August 2003 in Kraft.
-2
-§ 16 Absatz 1 Buchstabe b tritt auf den 1. Januar 2004 in Kraft.
-
-1) GS 26.648, SGS 368.42
+3) SGS 855.2
 
 * Änderungstabellen am Schluss des Erlasses
 
-GS 34.1018
+GS 2021.058
+
+31
 
 640.71
 
-15
+8 Übergangsbestimmungen
+§ 69
+
+Übergangsbestimmungen zu den Ressourcen für Massnahmen
+der Speziellen Förderung
+1
+Für das Schuljahr 2021/22 gilt, in Abweichung zu den Bestimmungen in
+Abschnitt 2.3 betreffend Ressourcen für Massnahmen der Speziellen Förderung, der Aufwand aus dem Schuljahr 2020/21 als Referenzwert der Ressourcen für die Speziellen Förderung.
+2
+Die Lektionen-Pools der Speziellen Förderung werden alle 5 Jahre gestützt
+auf den effektiven Aufwand und Bedarf überprüft, erstmals gestützt auf die Datenlage des Schuljahres 2021/22 per Schuljahr 2022/23.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2021.058
+
+640.71
+
+32
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -722,847 +1542,23 @@ Wirkung
 
 Publiziert mit
 
-13.05.2003
+22.06.2021
 
-01.08.2003
+01.08.2021
 
 Erlass
 
 Erstfassung
 
-GS 34.1018
-
-23.10.2007
-
-01.01.2008
-
-§ 3 Abs. 2
-
-geändert
-
-GS 36.335
-
-23.10.2007
-
-01.01.2008
-
-§ 3 Abs. 3
-
-geändert
-
-GS 36.335
-
-23.10.2007
-
-01.01.2008
-
-§ 3 Abs. 4
-
-aufgehoben
-
-GS 36.335
-
-23.10.2007
-
-01.01.2008
-
-§ 5 Abs. 1
-
-geändert
-
-GS 36.335
-
-23.10.2007
-
-01.01.2008
-
-§ 5 Abs. 4
-
-geändert
-
-GS 36.335
-
-23.10.2007
-
-01.01.2008
-
-§6
-
-Titel geändert
-
-GS 36.335
-
-23.10.2007
-
-01.01.2008
-
-§ 6 Abs. 1
-
-geändert
-
-GS 36.335
-
-23.10.2007
-
-01.01.2008
-
-§ 6 Abs. 3
-
-geändert
-
-GS 36.335
-
-23.10.2007
-
-01.01.2008
-
-§7
-
-totalrevidiert
-
-GS 36.335
-
-23.10.2007
-
-01.01.2008
-
-§ 11
-
-totalrevidiert
-
-GS 36.335
-
-23.10.2007
-
-01.01.2008
-
-§ 12
-
-totalrevidiert
-
-GS 36.335
-
-23.10.2007
-
-01.01.2008
-
-§ 13
-
-totalrevidiert
-
-GS 36.335
-
-23.10.2007
-
-01.01.2008
-
-§ 13a
-
-eingefügt
-
-GS 36.335
-
-23.10.2007
-
-01.01.2008
-
-Titel 2.3
-
-geändert
-
-GS 36.335
-
-23.10.2007
-
-01.01.2008
-
-§ 14a
-
-eingefügt
-
-GS 36.335
-
-23.10.2007
-
-01.01.2008
-
-§ 15
-
-totalrevidiert
-
-GS 36.335
-
-23.10.2007
-
-01.01.2008
-
-§ 16
-
-totalrevidiert
-
-GS 36.335
-
-23.10.2007
-
-01.01.2008
-
-§ 17
-
-Titel geändert
-
-GS 36.335
-
-23.10.2007
-
-01.01.2008
-
-§ 17 Abs. 1
-
-geändert
-
-GS 36.335
-
-23.10.2007
-
-01.01.2008
-
-§ 18
-
-totalrevidiert
-
-GS 36.335
-
-23.10.2007
-
-01.01.2008
-
-§ 21
-
-totalrevidiert
-
-GS 36.335
-
-23.10.2007
-
-01.01.2008
-
-Titel VI.
-
-eingefügt
-
-GS 36.335
-
-03.02.2009
-
-01.08.2009
-
-§ 15 Abs. 1
-
-geändert
-
-GS 36.943
-
-07.12.2010
-
-01.01.2011
-
-§ 3 Abs. 1
-
-geändert
-
-GS 37.280
-
-07.12.2010
-
-01.01.2011
-
-§ 3 Abs. 2, lit. a.
-
-geändert
-
-GS 37.280
-
-07.12.2010
-
-01.01.2011
-
-§ 3 Abs. 2, lit. b.
-
-geändert
-
-GS 37.280
-
-07.12.2010
-
-01.01.2011
-
-§4
-
-totalrevidiert
-
-GS 37.280
-
-07.12.2010
-
-01.01.2011
-
-§ 5 Abs. 3
-
-geändert
-
-GS 37.280
-
-07.12.2010
-
-01.01.2011
-
-§ 6 Abs. 1, lit. a.
-
-geändert
-
-GS 37.280
-
-07.12.2010
-
-01.01.2011
-
-§ 6 Abs. 1, lit. b.
-
-geändert
-
-GS 37.280
-
-07.12.2010
-
-01.01.2011
-
-§ 7 Abs. 3
-
-geändert
-
-GS 37.280
-
-07.12.2010
-
-01.01.2011
-
-§8
-
-totalrevidiert
-
-GS 37.280
-
-07.12.2010
-
-01.01.2011
-
-Titel 2.2
-
-geändert
-
-GS 37.280
-
-07.12.2010
-
-01.01.2011
-
-§ 10
-
-totalrevidiert
-
-GS 37.280
-
-07.12.2010
-
-01.01.2011
-
-§ 11 Abs. 2
-
-geändert
-
-GS 37.280
-
-07.12.2010
-
-01.01.2011
-
-§ 11 Abs. 3
-
-geändert
-
-GS 37.280
-
-07.12.2010
-
-01.01.2011
-
-§ 14
-
-totalrevidiert
-
-GS 37.280
+GS 2021.058
 
 * Änderungstabellen am Schluss des Erlasses
 
-GS 34.1018
+GS 2021.058
 
 640.71
 
-16
-Beschluss
-
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
-
-07.12.2010
-
-01.01.2011
-
-§ 14a Abs. 1
-
-geändert
-
-GS 37.280
-
-07.12.2010
-
-01.01.2011
-
-§ 18 Abs. 2
-
-geändert
-
-GS 37.280
-
-07.12.2010
-
-01.01.2011
-
-§ 24 Abs. 1
-
-geändert
-
-GS 37.280
-
-07.12.2010
-
-01.01.2011
-
-Titel 5
-
-geändert
-
-GS 37.280
-
-07.12.2010
-
-01.01.2011
-
-§ 24a
-
-totalrevidiert
-
-GS 37.280
-
-18.10.2011
-
-01.01.2012
-
-§ 5 Abs. 2
-
-geändert
-
-GS 37.649
-
-18.10.2011
-
-01.01.2012
-
-§9
-
-totalrevidiert
-
-GS 37.649
-
-18.10.2011
-
-01.01.2012
-
-§ 9a
-
-eingefügt
-
-GS 37.649
-
-18.10.2011
-
-01.01.2012
-
-§ 10 Abs. 2
-
-geändert
-
-GS 37.649
-
-18.10.2011
-
-01.01.2012
-
-§ 12a
-
-totalrevidiert
-
-GS 37.649
-
-18.10.2011
-
-01.01.2012
-
-§ 13a
-
-Titel geändert
-
-GS 37.649
-
-18.10.2011
-
-01.01.2012
-
-§ 13a Abs. 2
-
-geändert
-
-GS 37.649
-
-18.10.2011
-
-01.01.2012
-
-§ 14a Abs. 2
-
-geändert
-
-GS 37.649
-
-18.10.2011
-
-01.01.2012
-
-§ 16 Abs. 2
-
-geändert
-
-GS 37.649
-
-18.10.2011
-
-01.01.2012
-
-§ 16 Abs. 2 bis
-
-eingefügt
-
-GS 37.649
-
-18.10.2011
-
-01.01.2012
-
-§ 16 Abs. 3
-
-geändert
-
-GS 37.649
-
-18.10.2011
-
-01.01.2012
-
-§ 18 Abs. 1
-
-geändert
-
-GS 37.649
-
-18.10.2011
-
-01.01.2012
-
-§ 18 Abs. 3
-
-geändert
-
-GS 37.649
-
-18.10.2011
-
-01.01.2012
-
-§ 18 Abs. 3 bis
-
-eingefügt
-
-GS 37.649
-
-18.10.2011
-
-01.01.2012
-
-§ 18 Abs. 4
-
-geändert
-
-GS 37.649
-
-18.10.2011
-
-01.01.2012
-
-§ 19
-
-totalrevidiert
-
-GS 37.649
-
-18.10.2011
-
-01.01.2012
-
-§ 21 Abs. 1
-
-geändert
-
-GS 37.649
-
-18.10.2011
-
-01.01.2012
-
-§ 21 Abs. 2
-
-geändert
-
-GS 37.649
-
-18.10.2011
-
-01.01.2012
-
-§ 21 Abs. 3
-
-eingefügt
-
-GS 37.649
-
-18.10.2011
-
-01.01.2012
-
-§ 22
-
-totalrevidiert
-
-GS 37.649
-
-18.10.2011
-
-01.01.2012
-
-§ 23
-
-totalrevidiert
-
-GS 37.649
-
-18.10.2011
-
-01.01.2012
-
-§ 23a
-
-eingefügt
-
-GS 37.649
-
-03.07.2012
-
-01.08.2012
-
-§ 15 Abs. 1, lit. a.
-
-geändert
-
-GS 37.1001
-
-04.12.2012
-
-01.01.2013
-
-§ 8 Abs. 1
-
-geändert
-
-wg. GS 37.1145
-
-04.12.2012
-
-01.01.2013
-
-§ 8 Abs. 1bis
-
-geändert
-
-wg. GS 37.1145
-
-04.12.2012
-
-01.01.2013
-
-§ 8 Abs. 3
-
-geändert
-
-wg. GS 37.1145
-
-04.12.2012
-
-01.01.2013
-
-§ 16 Abs. 2
-
-geändert
-
-wg. GS 37.1145
-
-14.06.2016
-
-01.08.2016
-
-Titel 3
-
-geändert
-
-GS 2016.018
-
-14.06.2016
-
-01.08.2016
-
-Titel 3.1
-
-geändert
-
-GS 2016.018
-
-14.06.2016
-
-01.08.2016
-
-§ 17a
-
-eingefügt
-
-GS 2016.018
-
-14.06.2016
-
-01.08.2016
-
-§ 17b
-
-eingefügt
-
-GS 2016.018
-
-14.06.2016
-
-01.08.2016
-
-Titel 3.1a
-
-eingefügt
-
-GS 2016.018
-
-14.06.2016
-
-01.08.2016
-
-§ 18 Abs. 1, lit. e.
-
-geändert
-
-GS 2016.018
-
-14.06.2016
-
-01.08.2016
-
-Titel 3.2
-
-geändert
-
-GS 2016.018
-
-14.06.2016
-
-01.08.2016
-
-§ 21 Abs. 1, lit. e.
-
-geändert
-
-GS 2016.018
-
-14.06.2016
-
-01.08.2016
-
-§ 23 Abs. 1, lit. g.
-
-geändert
-
-GS 2016.018
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.1018
-
-640.71
-
-17
-Beschluss
-
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
-
-14.06.2016
-
-01.08.2016
-
-§ 23a Abs. 1, lit. f.
-
-geändert
-
-GS 2016.018
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.1018
-
-640.71
-
-18
+33
 
 Änderungstabelle - Nach Artikel
 Element
@@ -1577,838 +1573,14 @@ Publiziert mit
 
 Erlass
 
-13.05.2003
+22.06.2021
 
-01.08.2003
+01.08.2021
 
 Erstfassung
 
-GS 34.1018
-
-§ 3 Abs. 1
-
-07.12.2010
-
-01.01.2011
-
-geändert
-
-GS 37.280
-
-§ 3 Abs. 2
-
-23.10.2007
-
-01.01.2008
-
-geändert
-
-GS 36.335
-
-§ 3 Abs. 2, lit. a.
-
-07.12.2010
-
-01.01.2011
-
-geändert
-
-GS 37.280
-
-§ 3 Abs. 2, lit. b.
-
-07.12.2010
-
-01.01.2011
-
-geändert
-
-GS 37.280
-
-§ 3 Abs. 3
-
-23.10.2007
-
-01.01.2008
-
-geändert
-
-GS 36.335
-
-§ 3 Abs. 4
-
-23.10.2007
-
-01.01.2008
-
-aufgehoben
-
-GS 36.335
-
-§4
-
-07.12.2010
-
-01.01.2011
-
-totalrevidiert
-
-GS 37.280
-
-§ 5 Abs. 1
-
-23.10.2007
-
-01.01.2008
-
-geändert
-
-GS 36.335
-
-§ 5 Abs. 2
-
-18.10.2011
-
-01.01.2012
-
-geändert
-
-GS 37.649
-
-§ 5 Abs. 3
-
-07.12.2010
-
-01.01.2011
-
-geändert
-
-GS 37.280
-
-§ 5 Abs. 4
-
-23.10.2007
-
-01.01.2008
-
-geändert
-
-GS 36.335
-
-§6
-
-23.10.2007
-
-01.01.2008
-
-Titel geändert
-
-GS 36.335
-
-§ 6 Abs. 1
-
-23.10.2007
-
-01.01.2008
-
-geändert
-
-GS 36.335
-
-§ 6 Abs. 1, lit. a.
-
-07.12.2010
-
-01.01.2011
-
-geändert
-
-GS 37.280
-
-§ 6 Abs. 1, lit. b.
-
-07.12.2010
-
-01.01.2011
-
-geändert
-
-GS 37.280
-
-§ 6 Abs. 3
-
-23.10.2007
-
-01.01.2008
-
-geändert
-
-GS 36.335
-
-§7
-
-23.10.2007
-
-01.01.2008
-
-totalrevidiert
-
-GS 36.335
-
-§ 7 Abs. 3
-
-07.12.2010
-
-01.01.2011
-
-geändert
-
-GS 37.280
-
-§8
-
-07.12.2010
-
-01.01.2011
-
-totalrevidiert
-
-GS 37.280
-
-§ 8 Abs. 1
-
-04.12.2012
-
-01.01.2013
-
-geändert
-
-wg. GS 37.1145
-
-§ 8 Abs. 1bis
-
-04.12.2012
-
-01.01.2013
-
-geändert
-
-wg. GS 37.1145
-
-§ 8 Abs. 3
-
-04.12.2012
-
-01.01.2013
-
-geändert
-
-wg. GS 37.1145
-
-§9
-
-18.10.2011
-
-01.01.2012
-
-totalrevidiert
-
-GS 37.649
-
-§ 9a
-
-18.10.2011
-
-01.01.2012
-
-eingefügt
-
-GS 37.649
-
-Titel 2.2
-
-07.12.2010
-
-01.01.2011
-
-geändert
-
-GS 37.280
-
-§ 10
-
-07.12.2010
-
-01.01.2011
-
-totalrevidiert
-
-GS 37.280
-
-§ 10 Abs. 2
-
-18.10.2011
-
-01.01.2012
-
-geändert
-
-GS 37.649
-
-§ 11
-
-23.10.2007
-
-01.01.2008
-
-totalrevidiert
-
-GS 36.335
-
-§ 11 Abs. 2
-
-07.12.2010
-
-01.01.2011
-
-geändert
-
-GS 37.280
-
-§ 11 Abs. 3
-
-07.12.2010
-
-01.01.2011
-
-geändert
-
-GS 37.280
-
-§ 12
-
-23.10.2007
-
-01.01.2008
-
-totalrevidiert
-
-GS 36.335
-
-§ 12a
-
-18.10.2011
-
-01.01.2012
-
-totalrevidiert
-
-GS 37.649
-
-§ 13
-
-23.10.2007
-
-01.01.2008
-
-totalrevidiert
-
-GS 36.335
-
-§ 13a
-
-23.10.2007
-
-01.01.2008
-
-eingefügt
-
-GS 36.335
-
-§ 13a
-
-18.10.2011
-
-01.01.2012
-
-Titel geändert
-
-GS 37.649
-
-§ 13a Abs. 2
-
-18.10.2011
-
-01.01.2012
-
-geändert
-
-GS 37.649
-
-Titel 2.3
-
-23.10.2007
-
-01.01.2008
-
-geändert
-
-GS 36.335
+GS 2021.058
 
 * Änderungstabellen am Schluss des Erlasses
 
-GS 34.1018
-
-640.71
-
-19
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
-§ 14
-
-07.12.2010
-
-01.01.2011
-
-totalrevidiert
-
-GS 37.280
-
-§ 14a
-
-23.10.2007
-
-01.01.2008
-
-eingefügt
-
-GS 36.335
-
-§ 14a Abs. 1
-
-07.12.2010
-
-01.01.2011
-
-geändert
-
-GS 37.280
-
-§ 14a Abs. 2
-
-18.10.2011
-
-01.01.2012
-
-geändert
-
-GS 37.649
-
-§ 15
-
-23.10.2007
-
-01.01.2008
-
-totalrevidiert
-
-GS 36.335
-
-§ 15 Abs. 1
-
-03.02.2009
-
-01.08.2009
-
-geändert
-
-GS 36.943
-
-§ 15 Abs. 1, lit. a.
-
-03.07.2012
-
-01.08.2012
-
-geändert
-
-GS 37.1001
-
-§ 16
-
-23.10.2007
-
-01.01.2008
-
-totalrevidiert
-
-GS 36.335
-
-§ 16 Abs. 2
-
-18.10.2011
-
-01.01.2012
-
-geändert
-
-GS 37.649
-
-§ 16 Abs. 2
-
-04.12.2012
-
-01.01.2013
-
-geändert
-
-wg. GS 37.1145
-
-§ 16 Abs. 2 bis
-
-18.10.2011
-
-01.01.2012
-
-eingefügt
-
-GS 37.649
-
-§ 16 Abs. 3
-
-18.10.2011
-
-01.01.2012
-
-geändert
-
-GS 37.649
-
-§ 17
-
-23.10.2007
-
-01.01.2008
-
-Titel geändert
-
-GS 36.335
-
-§ 17 Abs. 1
-
-23.10.2007
-
-01.01.2008
-
-geändert
-
-GS 36.335
-
-Titel 3
-
-14.06.2016
-
-01.08.2016
-
-geändert
-
-GS 2016.018
-
-Titel 3.1
-
-14.06.2016
-
-01.08.2016
-
-geändert
-
-GS 2016.018
-
-§ 17a
-
-14.06.2016
-
-01.08.2016
-
-eingefügt
-
-GS 2016.018
-
-§ 17b
-
-14.06.2016
-
-01.08.2016
-
-eingefügt
-
-GS 2016.018
-
-Titel 3.1a
-
-14.06.2016
-
-01.08.2016
-
-eingefügt
-
-GS 2016.018
-
-§ 18
-
-23.10.2007
-
-01.01.2008
-
-totalrevidiert
-
-GS 36.335
-
-§ 18 Abs. 1
-
-18.10.2011
-
-01.01.2012
-
-geändert
-
-GS 37.649
-
-§ 18 Abs. 1, lit. e.
-
-14.06.2016
-
-01.08.2016
-
-geändert
-
-GS 2016.018
-
-§ 18 Abs. 2
-
-07.12.2010
-
-01.01.2011
-
-geändert
-
-GS 37.280
-
-§ 18 Abs. 3
-
-18.10.2011
-
-01.01.2012
-
-geändert
-
-GS 37.649
-
-§ 18 Abs. 3 bis
-
-18.10.2011
-
-01.01.2012
-
-eingefügt
-
-GS 37.649
-
-§ 18 Abs. 4
-
-18.10.2011
-
-01.01.2012
-
-geändert
-
-GS 37.649
-
-§ 19
-
-18.10.2011
-
-01.01.2012
-
-totalrevidiert
-
-GS 37.649
-
-Titel 3.2
-
-14.06.2016
-
-01.08.2016
-
-geändert
-
-GS 2016.018
-
-§ 21
-
-23.10.2007
-
-01.01.2008
-
-totalrevidiert
-
-GS 36.335
-
-§ 21 Abs. 1
-
-18.10.2011
-
-01.01.2012
-
-geändert
-
-GS 37.649
-
-§ 21 Abs. 1, lit. e.
-
-14.06.2016
-
-01.08.2016
-
-geändert
-
-GS 2016.018
-
-§ 21 Abs. 2
-
-18.10.2011
-
-01.01.2012
-
-geändert
-
-GS 37.649
-
-§ 21 Abs. 3
-
-18.10.2011
-
-01.01.2012
-
-eingefügt
-
-GS 37.649
-
-§ 22
-
-18.10.2011
-
-01.01.2012
-
-totalrevidiert
-
-GS 37.649
-
-§ 23
-
-18.10.2011
-
-01.01.2012
-
-totalrevidiert
-
-GS 37.649
-
-§ 23 Abs. 1, lit. g.
-
-14.06.2016
-
-01.08.2016
-
-geändert
-
-GS 2016.018
-
-§ 23a
-
-18.10.2011
-
-01.01.2012
-
-eingefügt
-
-GS 37.649
-
-§ 23a Abs. 1, lit. f.
-
-14.06.2016
-
-01.08.2016
-
-geändert
-
-GS 2016.018
-
-§ 24 Abs. 1
-
-07.12.2010
-
-01.01.2011
-
-geändert
-
-GS 37.280
-
-Titel 5
-
-07.12.2010
-
-01.01.2011
-
-geändert
-
-GS 37.280
-
-§ 24a
-
-07.12.2010
-
-01.01.2011
-
-totalrevidiert
-
-GS 37.280
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.1018
-
-640.71
-
-20
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
-Titel VI.
-
-23.10.2007
-
-01.01.2008
-
-eingefügt
-
-GS 36.335
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.1018
+GS 2021.058
