@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "439.15-1"
 title: "Vereinbarung zwischen den Kantonen Bern, Jura und Neuenburg über die Beiträge an die Unterrichtskosten"
 lang: "de"
-version: "2020-08-01"
-source: "https://www.lexfind.ch/tolv/189562/de"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/208624/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24042"
 format: "pdf"
 ---
@@ -13,9 +13,9 @@ format: "pdf"
 
 439.15-1
 
-Vereinbarung zwischen den Kantonen Bern, Jura und Neuenburg über die
-Beiträge an die Unterrichtskosten (BEJUNE-Vereinbarung)
-vom 01.07.2015 (Stand 01.08.2020)
+Vereinbarung zwischen den Kantonen Bern, Jura und Neuenburg über
+die Beiträge an die Unterrichtskosten (BEJUNE-Vereinbarung)
+vom 01.07.2015 (Stand 01.08.2021)
 
 Der Regierungsrat des Kantons Bern, der Staatsrat des Kantons Neuenburg,
 die Regierung des Kantons Jura,
@@ -66,8 +66,7 @@ die im Kanton der angestrebten Ausbildung geltenden Zulassungsbedingungen erfül
 
 c
 
-vor Beginn der Ausbildung über eine durch den Wohnsitzkanton erlassene
-Bewilligung verfügen.
+vor Beginn der Ausbildung über eine durch den Wohnsitzkanton erlassene Bewilligung verfügen.
 2
 Die zugelassenen Schülerinnen und Schüler aus den Vereinbarungskantonen
 geniessen dieselben Rechte wie jene aus dem Schulortskanton, namentlich in
@@ -90,10 +89,8 @@ a
 
 die Person in Ausbildung in einem Vereinbarungskanton ein Ausbildungsangebot nutzen kann, für das es in ihrem Wohnsitzkanton keine Entsprechung gibt,
 b
-der Schulweg der Person in Ausbildung wesentlich verkürzt wird, wenn sie
-eine Einrichtung in einem anderen Vereinbarungskanton besucht, wobei
-namentlich der Entfernung und dem Fahrplan des öffentlichen Verkehrs
-Rechnung zu tragen ist,
+der Schulweg der Person in Ausbildung wesentlich verkürzt wird, wenn
+sie eine Einrichtung in einem anderen Vereinbarungskanton besucht, wobei namentlich der Entfernung und dem Fahrplan des öffentlichen Verkehrs Rechnung zu tragen ist,
 c
 der Besuch einer Einrichtung in einem anderen Vereinbarungskanton aus
 zwingenden persönlichen und erhärteten Gründen nötig wird.
@@ -127,8 +124,7 @@ d
 e
 
 Als Wohnsitzkanton gilt:
-der Heimatkanton für Schweizerinnen und Schweizer in Ausbildung, deren
-Eltern im Ausland wohnen oder die elternlos im Ausland wohnen; bei
+der Heimatkanton für Schweizerinnen und Schweizer in Ausbildung, deren Eltern im Ausland wohnen oder die elternlos im Ausland wohnen; bei
 mehreren Heimatkantonen gilt das zuletzt erworbene Bürgerrecht, vorbehalten bleibt Buchstabe d;
 der zugewiesene Kanton für mündige Flüchtlinge und Staatenlose, die elternlos sind oder deren Eltern im Ausland wohnen, vorbehalten bleibt
 Buchstabe d;
@@ -137,17 +133,16 @@ und Ausländer, die elternlos sind oder deren Eltern im Ausland wohnen,
 vorbehalten bleibt Buchstabe d;
 der Kanton, in dem mündige Lernende mindestens zwei Jahre ununterbrochen gewohnt haben und, ohne gleichzeitig in Ausbildung zu sein, finanziell unabhängig gewesen sind; als Erwerbstätigkeit gelten auch die
 Führung eines Familienhaushalts und das Leisten von Militärdienst;
-in allen übrigen Fällen der Kanton, in dem sich der zivilrechtliche Wohnsitz
-der Eltern bzw. der Sitz der zuletzt zuständigen Vormundschaftsbehörde
-befindet.
+in allen übrigen Fällen der Kanton, in dem sich der zivilrechtliche Wohnsitz der Eltern bzw. der Sitz der zuletzt zuständigen Vormundschaftsbehörde befindet.
 
 Art. 5
 Beiträge an die Unterrichtskosten
 1
 Ein Anhang legt die Beiträge an die Unterrichtskosten fest, dies auf der
-Grundlage der um 35 Prozent reduzierten Tarife, die in der interkantonalen Vereinbarung über den Besuch einer ausserkantonalen Schule (CIIP) und in der
-interkantonalen Vereinbarung über die Beiträge an die Ausbildungskosten in
-der beruflichen Grundbildung (Berufsfachschulvereinbarung, BFSV) {fn|BSG
+Grundlage der um 35 Prozent reduzierten Tarife, die in der interkantonalen
+Vereinbarung über den Besuch einer ausserkantonalen Schule (CIIP) und in
+der interkantonalen Vereinbarung über die Beiträge an die Ausbildungskosten
+in der beruflichen Grundbildung (Berufsfachschulvereinbarung, BFSV) {fn|BSG
 439.16}} festgelegt sind.
 2
 
@@ -270,7 +265,8 @@ Diese Vereinbarung tritt nach dem entsprechenden Entscheid der drei Kantone auf 
 A1 Anhang zur BEJUNE-Vereinbarung
 Art. A1-1
 1
-Der Anhang zur BEJUNE-Vereinbarung wird nur in Form eines Verweises veröffentlicht.
+Der Anhang zur BEJUNE-Vereinbarung wird nur in Form eines Verweises
+veröffentlicht.
 Er kann bei folgender Stelle bezogen werden:
 Erziehungsdirektion des Kantons Bern
 Generalsekretariat
@@ -280,8 +276,8 @@ Er ist auch auf Internet verfügbar unter: http://www.erz.be.ch > Formation prof
 
 Art. A1-2 *
 1
-Die Änderung vom 5. April 2017 des Anhangs zur BEJUNE-Vereinbarung wird
-nur in Form eines Verweises veröffentlicht.
+Die Änderung vom 5. April 2017 des Anhangs zur BEJUNE-Vereinbarung
+wird nur in Form eines Verweises veröffentlicht.
 Er kann bei folgender Stelle bezogen werden:
 Erziehungsdirektion des Kantons Bern
 Generalsekretariat
@@ -293,9 +289,10 @@ Er ist auch auf Internet verfügbar unter
 
 439.15-1
 
-http://www.erz.be.ch/erz/de/index/mittelschule/mittelschule/ausserkantonalersc
-hulbesuchundschulgeldabkommen/bejunevereinbarung.assetref/dam/documen
-ts/ERZ/MBA/de/AMS/ams_bejune_tarifliste.pdf
+http://www.erz.be.ch/erz/de/index/mittelschule/mittelschule/
+ausserkantonalerschulbesuchundschulgeldabkommen/
+bejunevereinbarung.assetref/dam/documents/ERZ/MBA/de/AMS/
+ams_bejune_tarifliste.pdf
 Art. A1-3 *
 1
 Die Änderung vom 20. April 2018 des Anhangs zur BEJUNE-Vereinbarung
@@ -315,11 +312,12 @@ Erziehungsdirektion des Kantons Bern
 Generalsekretariat
 Sulgeneckstrasse 70
 3005 Bern
-Er ist auch auf Internet verfügbar unter: http://www.erz.be.ch > Formation professionnelle > Ecoles professionnelles > Fréquentation d’une école extracantonale > Conventions sur les contributions aux frais d'enseignement
 
 439.15-1
 
 8
+
+Er ist auch auf Internet verfügbar unter: http://www.erz.be.ch > Formation professionnelle > Ecoles professionnelles > Fréquentation d’une école extracantonale > Conventions sur les contributions aux frais d'enseignement
 
 Art. A1-5 *
 1
@@ -330,6 +328,23 @@ Generalsekretariat
 Sulgeneckstrasse 70
 3005 Bern
 Er ist auch auf Internet verfügbar unter: http://www.erz.be.ch > Mittelschule >
+Ausserkantonaler Schulbesuch > BEJUNE-Vereinbarung
+Art. A1-6 *
+1
+Die Änderung vom 26. April 2021 des Anhangs zur BEJUNE-Vereinbarung
+wird nur in Form eines Verweises veröffentlicht.
+Es kann bei folgender Stelle bezogen werden:
+Bildungs- und Kulturdirektion des Kantons Bern
+Mittelschul- und Berufsbildungsamt
+Kasernenstrasse 27
+Postfach
+3000 Bern 22
+
+9
+
+439.15-1
+
+Er ist auch auf Internet verfügbar unter: http://www.bkd.be.ch > Mittelschule >
 Ausserkantonaler Schulbesuch > BEJUNE-Vereinbarung
 
 Neuenburg, 6. Juli 2015
@@ -345,9 +360,9 @@ Im Namen des Regierungsrates
 Der Präsident: Hans-Jürg Käser
 Der Staatsschreiber: Christoph Auer
 
-9
-
 439.15-1
+
+10
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -356,6 +371,8 @@ Beschluss
 20.04.2018
 28.01.2019
 17.02.2020
+17.02.2020
+26.04.2021
 
 Inkrafttreten
 01.08.2015
@@ -363,6 +380,8 @@ Inkrafttreten
 01.08.2018
 01.08.2019
 01.08.2020
+01.08.2020
+01.08.2021
 
 Element
 Erlass
@@ -370,9 +389,13 @@ Art. A1-2
 Art. A1-3
 Art. A1-4
 Art. A1-5
+Art. A1-6
+Art. A1-6
 
 Änderung
 Erstfassung
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -384,10 +407,12 @@ BAG-Fundstelle
 18-046
 19-024
 20-045
+20-045
+21-051
+
+11
 
 439.15-1
-
-10
 
 Änderungstabelle - nach Artikel
 Element
@@ -396,6 +421,8 @@ Art. A1-2
 Art. A1-3
 Art. A1-4
 Art. A1-5
+Art. A1-6
+Art. A1-6
 
 Beschluss
 01.07.2015
@@ -403,6 +430,8 @@ Beschluss
 20.04.2018
 28.01.2019
 17.02.2020
+17.02.2020
+26.04.2021
 
 Inkrafttreten
 01.08.2015
@@ -410,9 +439,13 @@ Inkrafttreten
 01.08.2018
 01.08.2019
 01.08.2020
+01.08.2020
+01.08.2021
 
 Änderung
 Erstfassung
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -424,3 +457,5 @@ BAG-Fundstelle
 18-046
 19-024
 20-045
+20-045
+21-051

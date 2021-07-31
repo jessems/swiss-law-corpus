@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "439.15-1"
 title: "Vereinbarung zwischen den Kantonen Bern, Jura und Neuenburg über die Beiträge an die Unterrichtskosten"
 lang: "fr"
-version: "2020-08-01"
-source: "https://www.lexfind.ch/tolv/189562/fr"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/208624/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24042"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Convention entre Berne, Jura et Neuchâtel sur les contributions aux frais
 d'enseignement (Convention BEJUNE)
-du 01.07.2015 (état au 01.08.2020)
+du 01.07.2015 (état au 01.08.2021)
 
 Le Conseil-exécutif du Canton de Berne, Le Gouvernement de la République
 et Canton du Jura, Le Conseil d'Etat de la République et canton de Neuchâtel,
@@ -57,7 +57,7 @@ a
 b
 c
 
-remplir les conditions d’admission du canton de formation précédente;
+remplir les conditions d’admission du canton de domicile;
 remplir les conditions d’admission du canton de formation pour la formation visée et
 bénéficier, avant le début de la formation, d'une autorisation délivrée par
 le canton de domicile.
@@ -279,8 +279,8 @@ début de l’année scolaire suivante, mais au plus tôt le 1er août 2015.
 A1 Annexe à la Convention BEJUNE
 Art. A1-1
 1
-L’annexe à la Convention BEJUNE est uniquement publiée sous la forme d’un
-renvoi.
+L’annexe à la Convention BEJUNE est uniquement publiée sous la forme
+d’un renvoi.
 Elle peut être obtenue à l’adresse suivante:
 Direction de l’instruction publique du canton de Berne
 
@@ -303,9 +303,10 @@ Secrétariat général
 Sulgeneckstrasse 70
 3005 Berne
 Elle est également disponible sur Internet à l’adresse suivante:
-http://www.erz.be.ch/erz/de/index/mittelschule/mittelschule/ausserkantonalersc
-hulbesuchundschulgeldabkommen/bejunevereinbarung.assetref/dam/documen
-ts/ERZ/MBA/de/AMS/ams_bejune_tarifliste.pdf
+http://www.erz.be.ch/erz/de/index/mittelschule/mittelschule/
+ausserkantonalerschulbesuchundschulgeldabkommen/
+bejunevereinbarung.assetref/dam/documents/ERZ/MBA/de/AMS/
+ams_bejune_tarifliste.pdf
 
 Art. A1-3 *
 1
@@ -354,7 +355,21 @@ Elle est également disponible sur Internet à l’adresse suivante:
 http://www.erz.be.ch > Formation professionnelle > Ecoles professionnelles >
 Fréquentation d’une école extracantonale > Conventions sur les contributions
 aux frais d'enseignement
+Art. A1-6 *
+1
+La modification du 26 avril 2021 de l’annexe à la Convention BEJUNE est uniquement publiée sous la forme d’un renvoi.
+Elle peut être obtenue à l’adresse suivante:
+Direction de l’instruction publique et de la culture du canton de Berne
+Office des écoles moyennes et de la formation professionnelle
+Kasernenstrasse 27
+Case postale
+3000 Berne 22
+Elle est également disponible sur Internet à l’adresse suivante:
+http://www.bkd.be.ch > Ecoles moyennes > Fréquentation d’une école extracantonale > Convention BEJUNE
 
+9
+
+439.15-1
 Neuchâtel, le 6 juillet 2015
 Au nom du Conseil d’Etat,
 la présidente: Monika Maire-Hefti
@@ -368,9 +383,9 @@ Au nom du Conseil-exécutif,
 le président: Hans-Jürg Käser
 le chancelier: Christoph Auer
 
-9
-
 439.15-1
+
+10
 
 Tableau des modifications par date de décision
 Décision
@@ -379,6 +394,8 @@ Décision
 20.04.2018
 28.01.2019
 17.02.2020
+17.02.2020
+26.04.2021
 
 Entrée en vigueur
 01.08.2015
@@ -386,6 +403,8 @@ Entrée en vigueur
 01.08.2018
 01.08.2019
 01.08.2020
+01.08.2020
+01.08.2021
 
 Elément
 
@@ -398,8 +417,12 @@ Art. A1-2
 Art. A1-3
 Art. A1-4
 Art. A1-5
+Art. A1-6
+Art. A1-6
 
 première version
+introduit
+introduit
 introduit
 introduit
 introduit
@@ -410,10 +433,12 @@ introduit
 18-046
 19-024
 20-045
+20-045
+21-051
+
+11
 
 439.15-1
-
-10
 
 Tableau des modifications par disposition
 Elément
@@ -425,12 +450,16 @@ Art. A1-2
 Art. A1-3
 Art. A1-4
 Art. A1-5
+Art. A1-6
+Art. A1-6
 
 01.07.2015
 05.04.2017
 20.04.2018
 28.01.2019
 17.02.2020
+17.02.2020
+26.04.2021
 
 Entrée en vigueur
 01.08.2015
@@ -438,6 +467,8 @@ Entrée en vigueur
 01.08.2018
 01.08.2019
 01.08.2020
+01.08.2020
+01.08.2021
 
 Modification
 
@@ -448,9 +479,13 @@ introduit
 introduit
 introduit
 introduit
+introduit
+introduit
 
 15-51
 17-037
 18-046
 19-024
 20-045
+20-045
+21-051
