@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "440.110"
 title: "Statut der Universität Basel"
 lang: "de"
-version: "2014-02-20"
-source: "https://www.lexfind.ch/tolv/187298/de"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/223123/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4034"
 format: "pdf"
 ---
@@ -15,10 +15,10 @@ Universitätsstatut
 
 Statut der Universität Basel
 (Universitätsstatut)
-Vom 3. Mai 2012 (Stand 20. Februar 2014)
-Der Universitätsrat,
+Vom 3. Mai 2012 (Stand 1. August 2021)
+Der Universitätsrat der Universität Basel,
 gestützt auf § 25 lit. c des Vertrags zwischen den Kantonen Basel-Landschaft und Basel-Stadt über
-die gemeinsame Trägerschaft der Universität Basel vom 27. Juni 2006 1),
+die gemeinsame Trägerschaft der Universität Basel vom 27. Juni 2006 1), 2)
 beschliesst:
 
 1. Teil: Allgemeine Bestimmungen
@@ -53,32 +53,33 @@ einer Affiliation an mehrere Fakultäten oder Institutionen eingerichtet werden.
 1
 
 § 3
-1
 
 Fakultäten
+
+1
 
 Es bestehen folgende Fakultäten:
 a)
 Theologische Fakultät,
-b) Juristische Fakultät,
+b)
+Juristische Fakultät,
 c)
 Medizinische Fakultät,
-d) Philosophisch-Historische Fakultät,
+d)
+Philosophisch-Historische Fakultät,
 e)
 Philosophisch-Naturwissenschaftliche Fakultät,
 f)
 Wirtschaftswissenschaftliche Fakultät,
-g) Fakultät für Psychologie.
-
-§ 4
-1
+g)
+Fakultät für Psychologie.
 
 1)
 
-Mitbestimmung und Information
-
-Angehörige der Universität sind Studierende und Mitarbeitende der Universität Basel.
 SG 442.400.
+Fassung vom 17. Dezember 2020, in Kraft seit 1. August 2021 (KB 05.06.2021)
+
+2)
 
 1
 
@@ -86,30 +87,36 @@ SG 442.400.
 
 Universitätsstatut
 
+§ 4
+
+Mitbestimmung und Information
+
+Angehörige der Universität sind Studierende und Mitarbeitende der Universität Basel.
 Die Angehörigen der Universität haben Anspruch auf angemessene Information und Mitbestimmung.
+3
 Sie sind in der Regenz sowie in den Versammlungen der Fakultäten und Departemente nach Massgabe der Bestimmungen dieses Statuts vertreten. Wahlorgane sind die Gruppierungen.
 4
 Die Universitätsangehörigen nehmen ihre Mitbestimmung in Gruppierungen wahr.
 5
 Die Universitätsangehörigen können folgenden Gruppierungen angehören:
+1
 2
-3
 
 Gruppierung I:
 
 Inhaberinnen und Inhaber von Professuren, Assistenzprofessorinnen und Assistenzprofessoren mit Tenure
-Track, Förderungsprofessorinnen und Förderungsprofessoren des SNF;
+Track, Förderungsprofessorinnen und Förderungsprofessoren des Schweizerischen Nationalfonds; 3)
 
 Gruppierung II:
 
 Assistenzprofessorinnen und Assistenzprofessoren ohne Tenure Track, Universitätsdozierende, Titularprofessorinnen und Titularprofessoren, Privatdozentinnen und Privatdozenten sowie wissenschaftliche Mitarbeiterinnen
 und Mitarbeiter mit Lehrverpflichtung;
 
-Gruppierung III: Doktorierende und Postdoktorierende der Universität Basel; 2)
+Gruppierung III: Doktorierende und Postdoktorierende der Universität Basel; 4)
 Gruppierung IV: Wissenschaftliche, technische und administrative Mitarbeiterinnen und Mitarbeiter ohne Lehrverpflichtung;
 Gruppierung V:
 
-Studierende in BA und MA-Studiengängen. 3)
+Studierende in BA und MA-Studiengängen. 5)
 
 Universitätsangehörige können nur einer Gruppierung angehören.
 Die zuständigen Organe sorgen dafür, dass die Personalverbände zu Personalfragen von grundsätzlicher Bedeutung frühzeitig in den Entscheidungsprozess miteinbezogen werden.
@@ -160,13 +167,13 @@ Organisation der Medizinischen Fakultät
 Trägerin der medizinischen Lehre und Forschung ist die Universität. Die Leistungen werden sowohl
 in universitären Departementen und Instituten als auch in den Universitätsspitälern und Spitälern mit
 universitären Kliniken erbracht.
-2
-Zuständig für die strategische Steuerung der Lehre, Forschung und Dienstleistung ist der Steuerungsausschuss Medizin (SAM), dessen Zusammensetzung, Aufgaben und Kompetenzen in einer Vereinbarung zwischen den Regierungen der Vertragskantone und dem Universitätsrat geregelt wird.
 1
 
-2)
 3)
+4)
+5)
 
+Fassung vom 17. Dezember 2020, in Kraft seit 1. August 2021 (KB 05.06.2021)
 § 4 Abs. 5 Gruppierung III in der Fassung des Universitätsratsbeschlusses vom 25. 4. 2013 (wirksam seit 16. 5. 2013).
 § 4 Abs. 5 Gruppierung V in der Fassung des Universitätsratsbeschlusses vom 25. 4. 2013 (wirksam seit 16. 5. 2013).
 
@@ -175,6 +182,9 @@ Zuständig für die strategische Steuerung der Lehre, Forschung und Dienstleistu
 440.110
 
 Universitätsstatut
+
+Zuständig für die strategische Steuerung der Lehre, Forschung und Dienstleistung ist der Steuerungsausschuss Medizin (SAM), dessen Zusammensetzung, Aufgaben und Kompetenzen in einer Vereinbarung zwischen den Regierungen der Vertragskantone und dem Universitätsrat geregelt wird.
+2
 
 2. Teil: Organisation der Universität
 I. Aufgaben und Kompetenzen der Organe
@@ -189,12 +199,15 @@ Universitätsvertrag und Leistungsauftrag übertragenen Aufgaben.
 Der Universitätsrat
 a)
 ist verantwortlich für die Umsetzung des Leistungsauftrages;
-b) definiert in Absprache mit dem Rektorat und nach Anhörung der betroffenen Fakultäten und
-der Regenz die strategische Ausrichtung und die Entwicklungsschwerpunkte der Universität;
+b)
+definiert in Absprache mit dem Rektorat und nach Anhörung der betroffenen Fakultäten
+und der Regenz die strategische Ausrichtung und die Entwicklungsschwerpunkte der Universität;
 c)
-regelt die Organisation der Universität in einem Statut, das insbesondere die Zusammensetzung und Kompetenzen der verschiedenen universitären Organe und die Ausgestaltung der
-inneruniversitären Rechtswege festlegt;
-d) legt die Personalpolitik fest und regelt die Anstellungsverhältnisse. Er unterbreitet den Regierungen der Vertragskantone die Eckwerte der Anstellungsbedingungen zur Genehmigung;
+regelt die Organisation der Universität in einem Statut, das insbesondere die Zusammensetzung und Kompetenzen der verschiedenen universitären Organe und die Ausgestaltung
+der inneruniversitären Rechtswege festlegt;
+d)
+legt die Personalpolitik fest und regelt die Anstellungsverhältnisse. Er unterbreitet den
+Regierungen der Vertragskantone die Eckwerte der Anstellungsbedingungen zur Genehmigung;
 e)
 überwacht die Qualität der Leistungen der Universität;
 f)
@@ -204,19 +217,21 @@ fa)
 fb)
 nach Anhörung der entsprechenden Fakultäten über die Schaffung und Aufhebung von
 strukturellen Professuren;
-g) ist Wahlbehörde für
+g)
+ist Wahlbehörde für
 ga)
 Inhaberinnen und Inhaber von strukturellen Professuren;
-gb)
-die Verwaltungsdirektorin bzw. den Verwaltungsdirektor auf Antrag des Rektorats;
+gb) 6)
+die Direktorin bzw. den Direktor Finanzen sowie die Direktorin bzw. den Direktor Infrastruktur und Betrieb auf Antrag des Rektorats;
 gc)
 die Sekretärin oder den Sekretär des Universitätsrates;
 gd)
 die Rekurskommission für Verfügungen aller inneruniversitären Instanzen;
 ge)
 die Revisionsstelle;
-h) kann nach Anhörung der Fakultäten die von ihm gewählten Personen aus wichtigen Gründen
-abberufen, resp. die Professur aberkennen;
+h)
+kann nach Anhörung der Fakultäten die von ihm gewählten Personen aus wichtigen
+Gründen abberufen, resp. die Professur aberkennen;
 i)
 erlässt die notwendigen Ordnungen, insbesondere
 ia)
@@ -235,13 +250,13 @@ von geistigem Eigentum im Rahmen der universitären Tätigkeit;
 ig)
 eine Visums- und Unterschriftsregelung;
 j)
-verfügt im Rahmen des Leistungsauftrags mittels der Budgetierung über die Mittel der Universität;
-k) beschliesst über das Budget, den Jahresabschluss, den Geschäftsbericht und die Berichterstattung zum Leistungsauftrag und bringt diese den Regierungen der Vertragskantone zur Kenntnis;
-l)
-entscheidet im Rahmen der strategischen Ausrichtung der Universität und der Zweckbestimmung des Immobilienfonds über die Verwendung des Fonds;
-m) bestellt eine Fachkommission für den Immobilienfonds;
-n) nimmt den Bericht der Finanzkontrollen der Vertragskantone zur Kenntnis;
+verfügt im Rahmen des Leistungsauftrags mittels der Budgetierung über die Mittel der
+Universität;
 1
+
+6)
+
+Fassung vom 17. Dezember 2020, in Kraft seit 1. August 2021 (KB 05.06.2021)
 
 3
 
@@ -249,27 +264,36 @@ n) nimmt den Bericht der Finanzkontrollen der Vertragskantone zur Kenntnis;
 
 Universitätsstatut
 
+k)
+l)
+m)
+n)
 o)
 
 p)
 q)
 r)
 
-genehmigt
 oa)
+ob)
+oc)
+od)
+oe)
+
+beschliesst über das Budget, den Jahresabschluss, den Geschäftsbericht und die Berichterstattung zum Leistungsauftrag und bringt diese den Regierungen der Vertragskantone zur
+Kenntnis;
+entscheidet im Rahmen der strategischen Ausrichtung der Universität und der Zweckbestimmung des Immobilienfonds über die Verwendung des Fonds;
+bestellt eine Fachkommission für den Immobilienfonds;
+nimmt den Bericht der Finanzkontrollen der Vertragskantone zur Kenntnis;
+genehmigt
 das Wahlverfahren und die Wahl des Rektors bzw. der Rektorin und der Vizerektoren
 bzw. Vizerektorinnen auf Antrag der Regenz;
-ob)
 die Studierenden-Ordnung auf Antrag der Regenz;
-oc)
 die Studienordnungen;
-od)
 die Ordnung über die Weiterbildung;
-oe)
 die Ernennung von Titularprofessorinnen und Titularprofessoren;
 schliesst Vereinbarungen ab;
-stellt den Regierungen und den Finanzkontrollen der Vertragskantone den Revisionsbericht
-zu;
+stellt den Regierungen und den Finanzkontrollen der Vertragskantone den Revisionsbericht zu;
 erfüllt die weiteren Aufgaben, die ihm durch den Universitätsvertrag zugewiesen sind.
 
 Der Universitätsrat entscheidet über die Wahl der Vorsorgeinstitution für die berufliche Vorsorge des
@@ -280,7 +304,8 @@ Personals der Universität im Einverständnis mit dem Universitätspersonal oder
 
 Rektorat
 
-Das Rektorat setzt sich zusammen aus der Rektorin bzw. dem Rektor, den zwei oder drei Vizerektorinnen bzw. Vizerektoren sowie der Verwaltungsdirektorin bzw. dem Verwaltungsdirektor.
+Das Rektorat setzt sich zusammen aus der Rektorin bzw. dem Rektor, den zwei oder drei Vizerektorinnen bzw. Vizerektoren sowie der Direktorin bzw. dem Direktor Finanzen sowie der Direktorin bzw.
+dem Direktor Infrastruktur und Betrieb. 7)
 2
 Als Rektorin bzw. Rektor und als Vizerektorinnen bzw. Vizerektoren wählbar sind in der Regel Professorinnen und Professoren von Universitäten des In- und Auslandes. Diese Stellen werden jeweils in
 Verbindung mit einer Professur an der Universität Basel vergeben. Die Amtszeit beträgt vier Jahre.
@@ -298,56 +323,69 @@ Die Generalsekretärin bzw. der Generalsekretär der Universität koordiniert di
 § 11
 1
 
+7)
+
 Aufgaben des Rektorats
 
 Das Rektorat führt die gesamtuniversitären Geschäfte. Es ist insbesondere zuständig für
 a)
-die Repräsentation der Universität nach aussen und ihre Vertretung in den schweizerischen
-sowie in den internationalen akademischen Hochschulgremien;
-b) die Einrichtung, Veränderung und Aufhebung von Departementen sowie der Genehmigung
-von Veränderungen in der Departementsbildung;
+die Repräsentation der Universität nach aussen und ihre Vertretung in den schweizerischen sowie in den internationalen akademischen Hochschulgremien;
+b)
+die Einrichtung, Veränderung und Aufhebung von Departementen sowie der Genehmigung von Veränderungen in der Departementsbildung;
 c)
-die Erarbeitung des lang- und des kurzfristigen Investitionsplans, des Finanzplans, des Budgets und der Jahresrechnung sowie des Jahresberichts zuhanden des Universitätsrates;
-d) die Genehmigung der Organisationsreglemente der Gliederungseinheiten der Universität;
+die Erarbeitung des lang- und des kurzfristigen Investitionsplans, des Finanzplans, des
+Budgets und der Jahresrechnung sowie des Jahresberichts zuhanden des Universitätsrates;
+d)
+die Genehmigung der Organisationsreglemente der Gliederungseinheiten der Universität;
 e)
-die Berufungsverhandlungen unter Beizug der Dekanin resp. des Dekans der betroffenen Fakultät;
-f)
-die Anstellung von Assistenzprofessorinnen und Assistenzprofessoren sowie von Universitätsdozierenden auf Antrag der Fakultäten;
-g) die Genehmigung von Forschungs- und Weiterbildungssemestern sowie von Urlauben auf
-Antrag der Fakultäten; es erlässt zu diesem Zweck ein Reglement;
-h) die Regelung der Zulassung zum Studium in Zusammenarbeit mit den Fakultäten, das Lehrprogramm sowie die Grundlagen zum Erwerb bzw. Entzug von Graden und Titeln;
-i)
-den Erlass von speziellen Regelungen für die Zulassung zu Weiterbildungsveranstaltungen;
-j)
-die Verwendung der Mittel aus den Stiftungen und Fonds des Universitätsvermögens;
-k) die Information über gesamtuniversitäre Fragen, die Organisation und Durchführung gesamtuniversitärer Veranstaltungen sowie für die gesamtuniversitären Wahlen;
+die Berufungsverhandlungen unter Beizug der Dekanin resp. des Dekans der betroffenen
+Fakultät;
+Fassung vom 17. Dezember 2020, in Kraft seit 1. August 2021 (KB 05.06.2021)
+
 4
 
 440.110
 
 Universitätsstatut
 
+f)
+g)
+h)
+i)
+j)
+k)
 l)
 m)
 n)
 o)
-p)
+p) 8)
+q) 9)
 2
 
-den Erlass von gesamtuniversitären Reglementen akademischen Inhalts, unter Vorbehalt der
-Genehmigung durch die Regenz;
+die Anstellung von Assistenzprofessorinnen und Assistenzprofessoren sowie von Universitätsdozierenden auf Antrag der Fakultäten;
+die Genehmigung von Forschungs- und Weiterbildungssemestern sowie von Urlauben auf
+Antrag der Fakultäten; es erlässt zu diesem Zweck ein Reglement;
+die Regelung der Zulassung zum Studium in Zusammenarbeit mit den Fakultäten, das
+Lehrprogramm sowie die Grundlagen zum Erwerb bzw. Entzug von Graden und Titeln;
+den Erlass von speziellen Regelungen für die Zulassung zu Weiterbildungsveranstaltungen;
+die Verwendung der Mittel aus den Stiftungen und Fonds des Universitätsvermögens;
+die Information über gesamtuniversitäre Fragen, die Organisation und Durchführung gesamtuniversitärer Veranstaltungen sowie für die gesamtuniversitären Wahlen;
+den Erlass von gesamtuniversitären Reglementen akademischen Inhalts, unter Vorbehalt
+der Genehmigung durch die Regenz;
 die Archivierung der Dokumente der Universität unter Berücksichtigung der Archivgesetzgebung der Vertragskantone;
 die Einhaltung der disziplinarischen Regeln;
 die Planung der räumlichen Entwicklung der Universität in Abstimmung mit dem Universitätsrat und den Trägerkantonen;
-die Genehmigung der Reglemente für die Weiterbildungsstudiengänge.
+die Genehmigung der Reglemente für die Weiterbildungsstudiengänge;
+die Genehmigung der Studienpläne.
 
 Das Rektorat
 a)
-hat ein Mitspracherecht bei der Zusammensetzung der Kommissionen für Entwicklungs- und
-Strukturpläne sowie für Berufungen und kann ein stimmberechtigtes Mitglied in diese Kommissionen delegieren;
-4)
-b) kann universitäre Einheiten ausserhalb der Fakultät ermächtigen, akademische Grade zu verleihen;
-5)
+hat ein Mitspracherecht bei der Zusammensetzung der Kommissionen für Entwicklungsund Strukturpläne sowie für Berufungen und kann ein stimmberechtigtes Mitglied in diese Kommissionen delegieren;
+10)
+b)
+kann universitäre Einheiten ausserhalb der Fakultät ermächtigen, akademische Grade zu
+verleihen;
+11)
 c)
 verfügt über das Hausrecht in sämtlichen Räumlichkeiten der Universität.
 
@@ -356,13 +394,14 @@ Zu Handen des Universitätsrates bereitet das Rektorat insbesondere folgende Ges
 Anträge:
 a)
 Entwicklungs- und Strukturpläne der Fakultäten;
-b) die Schaffung neuer oder die Aufhebung bestehender Studiengänge;
+b)
+die Schaffung neuer oder die Aufhebung bestehender Studiengänge;
 c)
 die Wahl oder Anstellung der Inhaberinnen und Inhaber von strukturellen Professuren;
-d) die Nichtwahl oder Kündigung von Inhaberinnen und Inhabern von strukturellen Professuren;
+d)
+die Nichtwahl oder Kündigung von Inhaberinnen und Inhabern von strukturellen Professuren;
 e)
-die Regelung der Erhebung von Universitätsgebühren unter Berücksichtigung der Grundsätze
-von § 14 Universitätsvertrag;
+die Regelung der Erhebung von Universitätsgebühren unter Berücksichtigung der Grundsätze von § 14 Universitätsvertrag;
 f)
 die Regelung für die Zusammenarbeit mit Dritten.
 3
@@ -376,29 +415,15 @@ Rektoratskonferenz
 
 Die Rektoratskonferenz setzt sich zusammen aus den Mitgliedern des Rektorats, den Dekaninnen und
 Dekanen sowie der oder dem Vorsitzenden der Regenz.
-2
-Die Rektoratskonferenz dient der gemeinsamen Meinungsbildung und Entscheidvorbereitung in gesamtuniversitären Angelegenheiten sowie dem Informationsaustausch zwischen Rektorat und den Fakultäten.
-3
-Die Rektoratskonferenz tritt unter dem Vorsitz der Rektorin oder des Rektors während den Vorlesungszeiten in der Regel einmal im Monat zusammen.
 1
 
-§ 13
+8)
+9)
+10)
+11)
 
-Regenz
-
-Die Regenz setzt sich aus 77 Mitgliedern zusammen, nämlich aus den Mitgliedern des Rektorats (ex
-officio), den 7 Dekaninnen und Dekanen (ex officio) sowie aus den folgenden Vertreterinnen und Vertretern der Gruppierungen:
-a)
-30 Inhaberinnen und Inhabern von Professuren (2 theol., 3 iur., 6 med., 7 phil.-hist., 7 phil.nat., 3 oek., 2 psych.);
-b) je 1 Mitgliedern der Gruppierung II pro Fakultät;
-c)
-je 1 Assistentin oder Assistenten pro Fakultät;
-d) je 2 Mitgliedern der Studierenden pro Fakultät sowie;
-1
-
-4)
-5)
-
+Fassung vom 17. Dezember 2020, in Kraft seit 1. August 2021 (KB 05.06.2021)
+Eingefügt am 17. Dezember 2020, in Kraft seit 1. August 2021 (KB 05.06.2021)
 § 11 Abs. 2 lit. b eingefügt durch Universitätsratsbeschluss vom 19. 12. 2013 (wirksam seit 20. 2. 2014); dadurch wurde die bisherige lit. b zu lit.
 c).
 § 11 Abs. 2 lit. c: Durch Einfügen von lit. b wurde die bisherige lit. b zu lit. c.
@@ -409,9 +434,30 @@ c).
 
 Universitätsstatut
 
-e)
+Die Rektoratskonferenz dient der gemeinsamen Meinungsbildung und Entscheidvorbereitung in gesamtuniversitären Angelegenheiten sowie dem Informationsaustausch zwischen Rektorat und den Fakultäten.
+3
+Die Rektoratskonferenz tritt unter dem Vorsitz der Rektorin oder des Rektors während den Vorlesungszeiten in der Regel einmal im Monat zusammen.
+2
 
+§ 13
+
+Regenz
+
+Die Regenz setzt sich aus 79 Mitgliedern zusammen, nämlich aus den Mitgliedern des Rektorats (ex
+officio), den 7 Dekaninnen und Dekanen (ex officio) sowie aus den folgenden Vertreterinnen und Vertretern der Gruppierungen: 12)
+a)
+30 Inhaberinnen und Inhabern von Professuren (2 theol., 3 iur., 6 med., 7 phil.-hist., 7
+phil.-nat., 3 oek., 2 psych.);
+13)
+b)
+je 1 Mitglied der Gruppierung II pro Fakultät;
+c)
+je 1 Assistentin oder Assistenten pro Fakultät;
+d)
+je 2 Mitgliedern der Studierenden pro Fakultät sowie;
+e)
 8 wissenschaftlichen, technischen und administrativen Mitarbeiterinnen und Mitarbeitern.
+1
 
 Die Regenz wählt als Vorsitzende bzw. Vorsitzenden eine Person aus ihrem Kreis für eine Amtszeit
 von vier Jahren. Wiederwahl ist möglich. Das Rektorat vereinbart mit dem resp. der Vorsitzenden eine
@@ -422,8 +468,8 @@ für eine Amtszeit von vier Jahren gewählt. Wiederwahl ist möglich.
 4
 Die Sitzungen der Regenz werden von einem Ausschuss vorbereitet.
 5
-Die Generalsekretärin bzw. der Generalsekretär der Universität nimmt die Funktion der Schreiberin
-bzw. des Schreibers der Regenz wahr.
+Die Stv. Generalsekretärin bzw. der Stv. Generalsekretär der Universität nimmt die Funktion der
+Schreiberin bzw. des Schreibers der Regenz wahr. 14)
 2
 
 § 14
@@ -433,27 +479,54 @@ Aufgaben der Regenz
 
 Zu den Aufgaben der Regenz gehören:
 a)
-Die Regenz nimmt Stellung zu gesamtuniversitären akademischen Fragen sowie zu Entwick lungsschwerpunkten und Zielvorgaben; sie befasst sich mit strategischen Projekten;
-b) sie fördert Lehre und Forschung und insbesondere die fächer- und fakultätsübergreifende Zusammenarbeit;
+Die Regenz nimmt Stellung zu gesamtuniversitären akademischen Fragen sowie zu Entwicklungsschwerpunkten und Zielvorgaben; sie befasst sich mit strategischen Projekten;
+b)
+sie fördert Lehre und Forschung und insbesondere die fächer- und fakultätsübergreifende
+Zusammenarbeit;
 c)
 sie wird angehört bei Änderungen des Universitätsstatuts;
-d) sie erteilt die Venia docendi;
+d)
+sie erteilt die Venia docendi;
+15)
 e)
-sie beantragt dem Universitätsrat die Verleihung des Titels Professorin bzw. Professor;
+sie beantragt dem Universitätsrat für Titularprofessorinnen bzw. Titularprofessoren die
+Verleihung des Titels Professorin bzw. Professor;
 f)
 sie hat bei der Wahl eines stimmberechtigten Mitglieds des Universitätsrates das Vorschlagsrecht an die Regierungen;
-g) sie wählt die Rektorin bzw. den Rektor sowie die Vizerektorinnen bzw. die Vizerektoren unter dem Vorbehalt der Genehmigung durch den Universitätsrat. Sie legt ein Verfahren fest,
-das dem Universitätsrat zur Genehmigung vorzulegen ist;
-h) sie wählt die Mitglieder in die ihr zugeordneten Kommissionen und kontrolliert deren Tätigkeiten;
+g)
+sie wählt die Rektorin bzw. den Rektor sowie die Vizerektorinnen bzw. die Vizerektoren
+unter dem Vorbehalt der Genehmigung durch den Universitätsrat. Sie legt ein Verfahren
+fest, das dem Universitätsrat zur Genehmigung vorzulegen ist;
+h)
+sie wählt die Mitglieder in die ihr zugeordneten Kommissionen und kontrolliert deren Tätigkeiten;
 i)
 sie bezeichnet eine inneruniversitäre Ombudsstelle;
 j)
 sie wählt die Vertretungen der Universität in die ihr zugeordneten externen Gremien;
-k) sie gibt sich ein Geschäftsreglement, welches die weiteren Organe, die Verfahrensabläufe
+k)
+sie gibt sich ein Geschäftsreglement, welches die weiteren Organe, die Verfahrensabläufe
 und das Wahlprozedere regelt;
+
+12)
+13)
+14)
+15)
+
+Fassung vom 17. Dezember 2020, in Kraft seit 1. August 2021 (KB 05.06.2021)
+Fassung vom 17. Dezember 2020, in Kraft seit 1. August 2021 (KB 05.06.2021)
+Fassung vom 17. Dezember 2020, in Kraft seit 1. August 2021 (KB 05.06.2021)
+Fassung vom 17. Dezember 2020, in Kraft seit 1. August 2021 (KB 05.06.2021)
+
+6
+
+440.110
+
+Universitätsstatut
+
 l)
-sie erlässt eine Ordnung für die Studierenden unter Vorbehalt der Genehmigung durch den
-Universitätsrat.
+
+sie erlässt eine Ordnung für die Studierenden unter Vorbehalt der Genehmigung durch
+den Universitätsrat.
 
 II. Aufgaben und Kompetenzen der universitären Gliederungseinheiten
 § 15
@@ -472,34 +545,24 @@ in einem fakultätsübergreifenden Fachzusammenhang abdecken. Sie sind direkt de
 Das Rektorat legt bei der Gründung der Institute die Modalitäten der Konstituierung, Organisation,
 Zuständigkeit und Mitbestimmung fest. Der Leistungsaustausch zwischen Institut und Fakultäten wird
 in Leistungsvereinbarungen geregelt.
-1
-2
-
-6
-
-440.110
-
-Universitätsstatut
-
+5
 Universitäre Gliederungseinheiten können mit Genehmigung durch den Universitätsrat ihre Arbeit
 unter strategischen Zielsetzungen interdisziplinär und in der Regel fakultätsübergreifend in Kompetenzzentren koordinieren.
 6
-Die Organisationsreglemente der Fakultäten und Departemente sehen als Organe die Vorsteherin
-bzw. den Vorsteher (im Falle der Fakultäten die Dekanin bzw. den Dekan) sowie die Versammlung
-und gegebenenfalls weitere Organe vor.
+Die Organisationsreglemente der Fakultäten, Departemente und Institute sehen als Organe die Vorsteherin bzw. den Vorsteher (im Falle der Fakultäten die Dekanin bzw. den Dekan) sowie die Ver sammlung und gegebenenfalls weitere Organe vor. 16)
 7
 Die Versammlungen repräsentieren die Gesamtheit der Universitätsangehörigen der Gliederungseinheiten. Die Gruppierungen sind in den Versammlungen nach den in diesem Statut für die konstituierenden Versammlungen festgelegten Schlüsseln vertreten. Änderungen in der prozentualen Verteilung
 können mit der Zustimmung aller Gruppierungen beschlossen werden.
 8
-Die Fakultäts- und Departementsversammlungen erlassen unter Vorbehalt der Genehmigung durch
-das Rektorat Organisationsreglemente. Diese regeln die Zuweisung der in den §§ 16–18 erwähnten
-Kompetenzen und Aufgaben an die Organe im Einzelnen. Sie setzen die prozentualen Anteile der
-Gruppierungen in den Organen fest und ordnen das Verfahren für die Wahl der Gruppierungsvertre tungen. Ausserdem definieren sie Stellung, Amtszeit, Kompetenzen und Aufgaben der Vorsteherinnen
-und Vorsteher bzw. Dekaninnen und Dekane, die aus dem Kreis der Inhaberinnen und Inhaber hauptamtlicher Professuren gewählt werden.
+Die Fakultäts-, Departements- und Institutsversammlungen erlassen unter Vorbehalt der Genehmigung durch das Rektorat Organisationsreglemente. Diese regeln die Zuweisung der in den §§ 16 - 18
+erwähnten Kompetenzen und Aufgaben an die Organe im Einzelnen. Sie setzen die prozentualen An teile der Gruppierungen in den Organen fest und ordnen das Verfahren für die Wahl der Gruppie rungsvertretungen. Ausserdem definieren sie Stellung, Amtszeit, Kompetenzen und Aufgaben der
+Vorsteherinnen und Vorsteher bzw. Dekaninnen und Dekane, die aus dem Kreis der Inhaberinnen und
+Inhaber hauptamtlicher Professuren gewählt werden. 17)
 9
 Die Verantwortung für den Inhalt von Lehre und Forschung liegt bei den einzelnen Professorinnen
 und Professoren.
-5
+1
+2
 
 § 16
 1
@@ -509,39 +572,22 @@ Fakultät
 Die Fakultät
 a)
 verleiht akademische Grade;
-b) stellt der Regenz Antrag auf Erteilung und Entzug der Venia docendi und auf Verleihung des
-Titels Professorin bzw. Professor aufgrund spezifischer Qualifikationsverfahren;
+b)
+stellt der Regenz Antrag auf Erteilung und Entzug der Venia docendi und auf Verleihung
+des Titels Professorin bzw. Professor aufgrund spezifischer Qualifikationsverfahren;
 c)
 erteilt Lehraufträge;
-d) erlässt Studienordnungen, die vom Universitätsrat genehmigt werden; 6)
+d)
+erlässt Studienordnungen, die vom Universitätsrat genehmigt werden; 18)
 e)
 wird angehört bei der Schaffung und Aufhebung von Studienangeboten sowie von strukturellen Professuren in ihrem Bereich;
-f)
-erarbeitet unter Beizug ihrer Gliederungseinheiten einen fakultären Entwicklungs- und Strukturplan. Sie formuliert zuhanden des Rektorates den Ausschreibungstext für die Berufung auf
-eine Professur aufgrund der vom Universitätsrat bewilligten Stellenfreigabe;
-g) evaluiert die Bewerbungen und erstellt unter Berücksichtigung der Vorgaben des Rektorats
-bezüglich der akademischen Ausrichtung und des finanziellen Rahmens eine Liste ausgewählter Bewerberinnen und Bewerber zuhanden des Rektorats;
-h) wählt die Dekanin bzw. den Dekan und die Vize-Dekaninnen und Vize-Dekane im Einvernehmen mit dem Rektorat für eine Amtszeit von mindestens zwei Jahren;
-i)
-beantragt die Gewährung von Forschungs- und Weiterbildungssemestern sowie von Urlauben
-von Lehrverantwortlichen;
-j)
-stellt in ihrem Bereich die Qualität von Lehre, Forschung und Dienstleistung sicher,
-k) genehmigt im Rahmen ihrer Verantwortung zu Handen des Rektorats das Fakultätsbudget sowie die Budgets der ihr unterstellten Departemente.
 
-§ 17
+16)
+17)
+18)
 
-Departement
-
-Das Departement ist eine Budgetierungs- und Verwaltungseinheit und ist organisatorisch der Fakultät
-unterstellt. Es
-a)
-kann im Rahmen der bewilligten Personal- und Sachmittel frei disponieren;
-b) erarbeitet das Departementsbudget zu Handen der Fakultät und beantragt beim Rektorat Investitionsmittel;
-1
-
-6)
-
+Fassung vom 17. Dezember 2020, in Kraft seit 1. August 2021 (KB 05.06.2021)
+Fassung vom 17. Dezember 2020, in Kraft seit 1. August 2021 (KB 05.06.2021)
 § 16 lit. d: Sämtliche Studien- und Prüfungsordnungen können beim Rechtsdienst der Universität Basel oder unter www.unibas.ch eingesehen
 werden.
 
@@ -551,16 +597,45 @@ werden.
 
 Universitätsstatut
 
-c)
-d)
-e)
 f)
 
+g)
+h)
+i)
+j)
+k)
+
+§ 17
+
+erarbeitet unter Beizug ihrer Gliederungseinheiten einen fakultären Entwicklungs- und
+Strukturplan. Sie formuliert zuhanden des Rektorates den Ausschreibungstext für die
+Berufung auf eine Professur aufgrund der vom Universitätsrat bewilligten Stellenfreigabe;
+evaluiert die Bewerbungen und erstellt unter Berücksichtigung der Vorgaben des Rektorats bezüglich der akademischen Ausrichtung und des finanziellen Rahmens eine Liste
+ausgewählter Bewerberinnen und Bewerber zuhanden des Rektorats;
+wählt die Dekanin bzw. den Dekan und die Vize-Dekaninnen und Vize-Dekane im Einvernehmen mit dem Rektorat für eine Amtszeit von mindestens zwei Jahren;
+beantragt die Gewährung von Forschungs- und Weiterbildungssemestern sowie von Urlauben von Lehrverantwortlichen;
+stellt in ihrem Bereich die Qualität von Lehre, Forschung und Dienstleistung sicher,
+genehmigt im Rahmen ihrer Verantwortung zu Handen des Rektorats das Fakultätsbudget
+sowie die Budgets der ihr unterstellten Departemente.
+Departement
+
+Das Departement ist eine Budgetierungs- und Verwaltungseinheit und ist organisatorisch der Fakultät
+unterstellt. Es
+a)
+kann im Rahmen der bewilligten Personal- und Sachmittel frei disponieren;
+b)
+erarbeitet das Departementsbudget zu Handen der Fakultät und beantragt beim Rektorat
+Investitionsmittel;
+c)
 wirkt mit bei der Schaffung, Gestaltung und Aufhebung von Studienangeboten;
+d)
 verwaltet die gemeinsame technische, räumliche und administrative Infrastruktur;
-beteiligt sich unter der Leitung der Fakultät an der Erarbeitung des fakultären Entwicklungsund Strukturplans;
+e)
+beteiligt sich unter der Leitung der Fakultät an der Erarbeitung des fakultären Entwicklungs- und Strukturplans;
+f)
 beantragt der Fakultät zuhanden des Rektorats unter Berücksichtigung von § 16 lit. i die
 Gewährung von Forschungs- und Weiterbildungssemestern sowie von Urlauben;
+1
 
 Departemente können sich im Einverständnis mit der Fakultät und mit Genehmigung des Rektorats
 erweitern, neu formieren oder anders gruppieren.
@@ -574,17 +649,42 @@ Das Institut ist eine Budgetierungs- und Verwaltungseinheit und ist organisatori
 angemessen einzubeziehen. Es
 a)
 kann im Rahmen der bewilligten Personal- und Sachmittel frei disponieren;
-b) erteilt Lehraufträge;
+b)
+erteilt Lehraufträge;
 c)
 erarbeitet das Institutsbudget zu Handen des Rektorats und beantragt beim Rektorat Investitionsmittel;
-d) stimmt im Rahmen von Leistungsvereinbarungen in Lehre, Forschung und Dienstleistungen
-mit den involvierten Fakultäten ab;
+19)
+d)
+stimmt sich im Rahmen von Leistungsvereinbarungen in Lehre, Forschung und Dienstleistungen mit den involvierten Fakultäten ab;
 e)
 verwaltet die technische, räumliche und administrative Infrastruktur des Instituts;
+20)
 f)
-beantragt dem Rektorat die Gewährung von Forschungs- und Weiterbildungssemestern sowie
-von Urlauben.
+beantragt dem Rektorat die Gewährung von Forschungs- und Weiterbildungssemestern
+sowie von Urlauben;
+21)
+g)
+erlässt Studienordnungen, die vom Universitätsrat genehmigt werden;
+h) 22)
+wird angehört bei der Schaffung und Aufhebung von Studiengangangeboten sowie von
+strukturellen Professuren in seinem Bereich.
 1
+
+19)
+20)
+21)
+22)
+
+Fassung vom 17. Dezember 2020, in Kraft seit 1. August 2021 (KB 05.06.2021)
+Fassung vom 17. Dezember 2020, in Kraft seit 1. August 2021 (KB 05.06.2021)
+Eingefügt am 17. Dezember 2020, in Kraft seit 1. August 2021 (KB 05.06.2021)
+Eingefügt am 17. Dezember 2020, in Kraft seit 1. August 2021 (KB 05.06.2021)
+
+8
+
+440.110
+
+Universitätsstatut
 
 Die Institutsleitung wird unter angemessenem Einbezug der involvierten Fakultäten vom Rektorat
 bestimmt.
@@ -594,24 +694,20 @@ bestimmt.
 
 Gesamtuniversitäre akademische und administrative Dienste
 
-Die gesamtuniversitären akademischen und administrativen Dienste werden im Rahmen der Gesamt verantwortung des Rektorats von der Rektorin bzw. vom Rektor, den Vizerektorinnen bzw. Vizerektoren oder der Verwaltungsdirektorin bzw. dem Verwaltungsdirektor geleitet. Das Rektorat entscheidet
-über die Zuordnung der einzelnen Rektoratsbereiche.
+Die gesamtuniversitären akademischen und administrativen Dienste werden im Rahmen der Gesamt verantwortung des Rektorats von der Rektorin bzw. vom Rektor, den Vizerektorinnen bzw. Vizerektoren oder der Direktorin bzw. dem Direktor Finanzen sowie der Direktorin bzw. dem Direktor Infrastruktur und Betrieb geleitet. Das Rektorat entscheidet über die Zuordnung der einzelnen Rektoratsbereiche. 23)
 2
-Die zentrale Universitätsverwaltung wird von der Verwaltungsdirektorin bzw. dem Verwaltungsdirektor geleitet. Diese bzw. dieser wird vom Universitätsrat auf Antrag des Rektorats gewählt.
+… 24)
 1
 
-§ 20
+§ 20 25)
 
-Zentrale wissenschaftliche Dienste und Einrichtungen
+…
 
-Zentrale wissenschaftliche Dienste und gesamtuniversitäre akademische Einrichtungen sind in der
-Regel der Rektorin bzw. dem Rektor, einzelnen Vizerektoraten oder der Verwaltungsdirektion unterstellt. Sie führen eine gesonderte Rechnung.
-1
-
-III. Die studentische Körperschaft, die Assistierendenvereinigung und die Rekurskommission
+III. Die studentische Körperschaft, die Assistierendenvereinigung, die Dozierendenvereinigung und
+die Rekurskommission 26)
 § 21
 
-Studentische Körperschaft
+Studentische Körperschaft (skuba) 27)
 
 Unter dem Namen Studentische Körperschaft Universität Basel («skuba») besteht eine studentische
 Körperschaft. Sie organisiert sich nach dem Vereinsrecht (Art. 60 ZGB).
@@ -621,14 +717,7 @@ Mit ihrer Immatrikulation werden die Studierenden der Universität Basel automat
 3
 Studierende, die der «skuba» nicht angehören wollen, teilen dies dem Rektorat schriftlich mit. Sie
 verzichten damit auf ihre Mitwirkungsrechte.
-1
-
-8
-
-440.110
-
-Universitätsstatut
-
+4
 Die „skuba“ vertritt studierenden-, universitäts- und bildungspolitische Interessen in der Regenz und,
 in Übereinstimmung mit deren Reglementen, den Fakultäts- und Departementsgremien und den universitären Kommissionen sowie gegenüber den Behörden und der Öffentlichkeit. Weitere Aufgaben
 werden in einer Leistungsvereinbarung mit dem Rektorat festgelegt.
@@ -637,49 +726,93 @@ Die «skuba» bietet Dienstleistungen für die Studierenden an.
 6
 Die «skuba» verfügt zur Erfüllung ihrer Aufgaben über Mittel aus dem Globalbudget der Universität,
 aus den Beiträgen ihrer Mitglieder sowie aus sonstigen Einnahmen.
-4
+1
 
 § 22
 
 Assistierendenvereinigung (avuba)
 
 Unter dem Namen Assistierendenvereinigung der Universität Basel («avuba») besteht eine Körper schaft der Doktorierenden und Postdoktorierenden der Universität Basel. Sie organisiert sich nach dem
-Vereinsrecht gemäss ZGB. 7)
+Vereinsrecht gemäss ZGB. 28)
 2
-Mit ihrer Anstellung bzw. Immatrikulation werden Doktorierende und Postdoktorierende der Universität Basel automatisch Mitglied der «avuba». 8)
+Mit ihrer Anstellung bzw. Immatrikulation werden Doktorierende und Postdoktorierende der Universität Basel automatisch Mitglied der «avuba». 29)
 3
-Doktorierende und Postdoktorierende, die der «avuba» nicht angehören wollen, teilen dies dem Rek torat schriftlich mit. Sie verzichten damit auf ihre Mitwirkungsrechte. 9)
+Doktorierende und Postdoktorierende, die der «avuba» nicht angehören wollen, teilen dies dem Rek torat schriftlich mit. Sie verzichten damit auf ihre Mitwirkungsrechte. 30)
 4
 Die «avuba» vertritt die Interessen Ihrer Mitglieder und des wissenschaftlichen Nachwuchses in der
 Regenz und, in Übereinstimmung mit deren Reglementen, den Fakultäts- und Departementsgremien
 und den universitären Kommissionen sowie gegenüber den Behörden und der Öffentlichkeit. Weitere
 Aufgaben werden in einer Leistungsvereinbarung mit dem Rektorat festgelegt.
 5
-Die «avuba» bietet Dienstleistungen für Doktorierende und Postdoktorierende an. 10)
-6
-Die «avuba» verfügt zur Erfüllung ihrer Aufgaben über Mittel aus dem Globalbudget der Universität,
-aus den Beiträgen ihrer Mitglieder sowie aus sonstigen Einnahmen.
+Die «avuba» bietet Dienstleistungen für Doktorierende und Postdoktorierende an. 31)
 1
 
-§ 23 11)
+23)
+24)
+25)
+26)
+27)
+28)
+29)
+30)
+31)
+
+Fassung vom 17. Dezember 2020, in Kraft seit 1. August 2021 (KB 05.06.2021)
+Aufgehoben am 17. Dezember 2020, in Kraft seit 1. August 2021 (KB 05.06.2021)
+Aufgehoben am 17. Dezember 2020, in Kraft seit 1. August 2021 (KB 05.06.2021)
+Fassung vom 17. Dezember 2020, in Kraft seit 1. August 2021 (KB 05.06.2021)
+Fassung vom 17. Dezember 2020, in Kraft seit 1. August 2021 (KB 05.06.2021)
+§ 22 Abs. 1 in der Fassung des Universitätsratsbeschlusses vom 25. 4. 2013 (wirksam seit 16. 5. 2013).
+§ 22 Abs. 2 in der Fassung des Universitätsratsbeschlusses vom 25. 4. 2013 (wirksam seit 16. 5. 2013).
+§ 22 Abs. 3 in der Fassung des Universitätsratsbeschlusses vom 25. 4. 2013 (wirksam seit 16. 5. 2013).
+§ 22 Abs. 5 in der Fassung des Universitätsratsbeschlusses vom 25. 4. 2013 (wirksam seit 16. 5. 2013).
+
+9
+
+440.110
+
+Universitätsstatut
+
+Die «avuba» verfügt zur Erfüllung ihrer Aufgaben über Mittel aus dem Globalbudget der Universität,
+aus den Beiträgen ihrer Mitglieder sowie aus sonstigen Einnahmen.
+6
+
+§ 22a 32)
+
+Dozierendenvereinigung (dozuba)
+
+Unter dem Namen Vereinigung der Dozierenden der Gruppierung II der Universität Basel (dozuba)
+besteht eine Körperschaft der Angehörigen der Gruppierung II. Sie organisiert sich nach dem Vereinsrecht gemäss ZGB.
+2
+Wer durch Anstellung oder Erteilung eines Lehrauftrags bzw. einer Lehrverpflichtung Mitglied der
+Gruppierung II der Universität Basel wird, ist automatisch Mitglied der «dozuba».
+3
+Angehörige der Gruppierung II, die der «dozuba» nicht angehören wollen, teilen dies dem Rektorat
+schriftlich mit. Sie verzichten damit auf ihre Mitwirkungsrechte.
+4
+Die «dozuba» vertritt die Interessen ihrer Mitglieder in der Regenz und, in Übereinstimmung mit deren Reglementen, den Fakultäts- und Departementsgremien und den universitären Kommissionen so wie gegenüber den Behörden und der Öffentlichkeit. Weitere Aufgaben werden in einer Leistungsvereinbarung mit dem Rektorat festgelegt.
+5
+Die «dozuba» bietet Dienstleistungen für Angehörige der Gruppierung II an.
+1
+
+§ 23 33)
 
 Rekurskommission
 
 Die Rekurskommission ist eine weisungsungebundene Gerichtsinstanz, welche für Beschwerden gegen Verfügungen aller inneruniversitären Organe zuständig ist.
 2
 Sie setzt sich aus 6 Mitgliedern zusammen, von denen 5 stimmberechtigt sind und eines beratend
-mitwirkt. Sie werden vom Universitätsrat auf eine Amtsdauer von je 4 Jahren gewählt und dürfen
-nicht der Universität angehören. Die juristische Sekretärin bzw. der juristische Sekretär ist Mitglied
-mit beratender Stimme. Die Rekurskommission bestimmt das juristische Sekretariat.
+mitwirkt. Die stimmberechtigten Mitglieder werden vom Universitätsrat auf eine Amtsdauer von je 4
+Jahren gewählt und dürfen nicht der Universität angehören. Die juristische Sekretärin bzw. der juristische Sekretär ist Mitglied mit beratender Stimme. Die Rekurskommission bestimmt das juristische Sekretariat. 34)
 3
 Die Leitung der Rekurskommission obliegt einer Gerichtspräsidentin bzw. einem Gerichtspräsidenten.
 4
 Die Rekurskommission ist beschlussfähig mit mindestens 3 stimmberechtigten Mitgliedern.
 1
 
-§ 24 12)
+§ 24 35)
 
-Rekurskommission 2 – Examenssachen
+…
 
 3. Teil: Berufungen, Wahlen und Abstimmungen, Konstituierende Versammlung von
 universitären Gliederungseinheiten
@@ -688,32 +821,29 @@ universitären Gliederungseinheiten
 Berufungsverfahren
 
 Die Verfahren zur Berufung von Professorinnen und Professoren werden von der Fakultät in Abspra che mit dem Rektorat und auf der Basis von Freigabebeschlüsse des Universitätsrates aus der Behandlung der Entwicklungs- und Strukturplänen ausgelöst. Verantwortlich für die Durchführung der Berufungsverfahren sind die Fakultäten. Die Wahl der Inhaberinnen bzw. Inhaber von strukturellen Professuren erfolgt durch den Universitätsrat.
+2
+Der Ablauf des Berufungsverfahrens ist in einer Ordnung 36) geregelt, die vom Universitätsrat erlassen wird.
+3
+Für die klinischen Professuren in der Medizinischen Fakultät werden Berufungsabläufe mit den an stellenden Spitälern koordiniert.
 1
 
-7)
-8)
-9)
-10)
-11)
-12)
+32)
+33)
+34)
+35)
+36)
 
-§ 22 Abs. 1 in der Fassung des Universitätsratsbeschlusses vom 25. 4. 2013 (wirksam seit 16. 5. 2013).
-§ 22 Abs. 2 in der Fassung des Universitätsratsbeschlusses vom 25. 4. 2013 (wirksam seit 16. 5. 2013).
-§ 22 Abs. 3 in der Fassung des Universitätsratsbeschlusses vom 25. 4. 2013 (wirksam seit 16. 5. 2013).
-§ 22 Abs. 5 in der Fassung des Universitätsratsbeschlusses vom 25. 4. 2013 (wirksam seit 16. 5. 2013).
+Eingefügt am 17. Dezember 2020, in Kraft seit 1. August 2021 (KB 05.06.2021)
 § 23 samt Titel in der Fassung des Universitätsratsbeschlusses vom 25. 4. 2013 (wirksam seit 16. 5. 2013).
+Fassung vom 17. Dezember 2020, in Kraft seit 1. August 2021 (KB 05.06.2021)
 § 24 aufgehoben durch Universitätsratsbeschluss vom 25. 4. 2013 (wirksam seit 16. 5. 2013)
+§ 25 Abs. 2: Berufungsordnung der Universität Basel vom 25. 4. 2013, einzusehen unter http://www.unibs.ch, "Dokumente", "Rechtserlasse".
 
-9
+10
 
 440.110
 
 Universitätsstatut
-
-Der Ablauf des Berufungsverfahrens ist in einer Ordnung 13) geregelt, die vom Universitätsrat erlassen wird.
-3
-Für die klinischen Professuren in der Medizinischen Fakultät werden Berufungsabläufe mit den an stellenden Spitälern koordiniert.
-2
 
 § 26
 
@@ -744,12 +874,14 @@ aa)
 entspricht die Gesamtzahl der Professuren 55% der Sitze;
 ab)
 entfallen 25% der Sitze auf die Gruppierung II und
-ac) 14) je 10% der Sitze auf die Doktorierenden/Postdoktorierenden und die Studierenden.
-b) In der konstituierenden Versammlung des Departements
+37)
+ac)
+je 10% der Sitze auf die Doktorierenden/Postdoktorierenden und die Studierenden.
+b)
+In der konstituierenden Versammlung des Departements
 ba)
 entspricht die Gesamtzahl der Professuren 60% der Sitze;
-15)
-bb)
+bb) 38)
 entfallen je 10% der Sitze auf die Gruppierung II, die Doktorierenden und Postdoktorierenden, die administrativen und technischen Mitarbeiterinnen und Mitarbeiter sowie
 die Studierenden.
 1
@@ -777,20 +909,6 @@ Bei Änderungen in der prozentualen Verteilung darf eine Minimalgrenze von 10% p
 nicht unterschritten werden.
 1
 
-13)
-14)
-15)
-
-§ 25 Abs. 2: Berufungsordnung der Universität Basel vom 25. 4. 2013, einzusehen unter http://www.unibs.ch, "Dokumente", "Rechtserlasse".
-§ 27 Abs. 2 lit. ac in der Fassung des Universitätsratsbeschlusses vom 25. 4. 2013 (wirksam seit 16. 5. 2013).
-§ 27 Abs. 2 lit. bb in der Fassung des Universitätsratsbeschlusses vom 25. 4. 2013 (wirksam seit 16. 5. 2013).
-
-10
-
-440.110
-
-Universitätsstatut
-
 4. Teil: Schlussbestimmungen
 § 29
 
@@ -800,6 +918,18 @@ Universitätsstatut
 2
 Der Universitätsrat unterbreitet Änderungen zum vorliegenden Statut der Regenz zur Stellungnahme.
 1
+
+37)
+38)
+
+§ 27 Abs. 2 lit. ac in der Fassung des Universitätsratsbeschlusses vom 25. 4. 2013 (wirksam seit 16. 5. 2013).
+§ 27 Abs. 2 lit. bb in der Fassung des Universitätsratsbeschlusses vom 25. 4. 2013 (wirksam seit 16. 5. 2013).
+
+11
+
+440.110
+
+Universitätsstatut
 
 § 30
 
@@ -814,4 +944,4 @@ Schlussbestimmung
 Dieses Statut ist zu publizieren; es wird auf den 1. August 2012 wirksam. Auf den gleichen Zeitpunkt
 wird das Statut der Universität Basel vom 12. Dezember 2007 aufgehoben.
 
-11
+12
