@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/461"
 title: "Verordnung vom 23. Mai 2012 über die Förderung von Sport und Bewegung (Sportförderungsverordnung, SpoFöV)"
 short: "SpoFöV"
 lang: "de"
-version: "2020-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/461/20201201/de/xml/fedlex-data-admin-ch-eli-cc-2012-461-20201201-de-xml-1.xml"
+version: "2021-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/461/20210801/de/xml/fedlex-data-admin-ch-eli-cc-2012-461-20210801-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Förderung von Sport und Bewegung
 
 (Sportförderungsverordnung, SpoFöV)
 
-vom 23. Mai 2012 (Stand am 1. Dezember 2020)
+vom 23. Mai 2012 (Stand am 1. August 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -320,18 +320,13 @@ Zusätzliche Beiträge können ausgerichtet werden an:
 
 <sup>1</sup> Das BASPO kann im Rahmen der bewilligten Kredite Organisatoren von J+S-Angeboten mit Sonderbeiträgen unterstützen.
 
-<sup>2</sup>
-
-Einen Sonderbeitrag erhalten:
-
-- a. Organisatoren von J+S-Angeboten der Nutzergruppen 1 und 2 sowie nationale Sportverbände der Nutzergruppe 4, die ein J+S-Angebot für die Durchführung im Zeitraum zwischen dem 13. März 2020 und dem 31. Dezember 2020 abgeschlossen haben;
-- b. auf Gesuch hin Organisatoren von J+S-Angeboten der Nutzergruppe 3, die den Nachweis erbringen, dass sie mindestens ein J+S-Lager mit Beginn zwischen dem 13. März 2020 und dem 31. Dezember 2020 geplant haben.
+<sup>2</sup> Einen Sonderbeitrag erhalten Organisatoren von J+S-Angeboten der Nutzergruppen 1, 2 und 3 sowie nationale Sportverbände der Nutzergruppe 4, die ein J+S-Angebot mit Aktivitäten im Zeitraum zwischen dem 1. Januar 2021 und dem 26. Dezember 2021 abgeschlossen haben.
 
 <sup>3</sup> Der Sonderbeitrag errechnet sich als Prozentsatz auf den Beiträgen, die der Organisator für seine im Jahr 2019 abgeschlossenen J+S-Angebote erhalten hat. Der Prozentsatz ist für alle Organisatoren identisch; er beträgt höchstens 50 Prozent der im Jahr 2019 bezogenen Beiträge.
 
-<sup>4</sup> Haben Organisatoren nach Absatz 2 Buchstabe b im Jahr 2019 keine J+S-Angebote abgeschlossen, so errechnet sich der Beitrag auf Basis der im Jahr 2018 abgeschlossenen Angebote.
+<sup>4</sup> Für Organisatoren nach Absatz 2, die im Jahr 2019 keine J+S-Angebote abgeschlossen haben, errechnet sich der Beitrag auf Basis der im Jahr 2018 abgeschlossenen Angebote.
 
-<sup>5</sup> Die J+S-Coaches der Organisatoren nach Absatz 2 Buchstabe b müssen ihr Gesuch bis zum 31. Oktober 2020 beim BASPO einreichen.
+<sup>5</sup> Für Organisatoren nach Absatz 2, die erstmals im Jahr 2020 ein J+S-Angebot abgeschlossen haben, errechnet sich der Beitrag auf der Basis der im Jahr 2020 abgeschlossenen Angebote.
 
 ###### Art. 24 Umfang der Beiträge für J+S-Coaches
 
@@ -1235,7 +1230,7 @@ Verfälschung oder versuchte Verfälschung mit dem Ziel, die Integrität und Gü
 [^27]: Eingefügt durch Ziff. I der V vom 20. Aug. 2014, in Kraft seit 1. Okt. 2014 (AS 2014 2841).
 [^28]: Aufgehoben durch Ziff. I der V vom 15. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6589).
 [^29]: Aufgehoben durch Ziff. I der V vom 15. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6589).
-[^30]: Eingefügt durch Ziff. I der V vom 20. Mai 2020, in Kraft vom 1. Juni 2020 bis zum 31. Dez. 2021 (AS 2020 1757).
+[^30]: Eingefügt durch Ziff. I der V vom 20. Mai 2020 (AS 2020 1757). Fassung gemäss Ziff. I der V vom 30. Juni 2021, in Kraft vom 1. Aug. 2021 bis zum 31. Dez. 2022 (AS 2021 417).
 [^31]: Satz aufgehoben durch Ziff. I der V vom 15. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6589).
 [^32]: Eingefügt durch Ziff. I der V vom 3. April 2020, in Kraft seit 1. Juli 2020 (AS 2020 1513).
 [^33]: Fassung gemäss Ziff. I der V vom 3. April 2020, in Kraft seit 1. Juli 2020 (AS 2020 1513).
