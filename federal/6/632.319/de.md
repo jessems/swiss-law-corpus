@@ -4,8 +4,8 @@ sr: "632.319"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695"
 title: "Verordnung vom 27. Juni 1995 über die Zollansätze für Waren im Verkehr mit Freihandelspartnern (ausgenommen EU- und EFTA-Mitgliedstaaten) (Freihandelsverordnung 2)"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695/20210101/de/xml/fedlex-data-admin-ch-eli-cc-1995-2695_2695_2695-20210101-de-xml-1.xml"
+version: "2021-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695/20210801/de/xml/fedlex-data-admin-ch-eli-cc-1995-2695_2695_2695-20210801-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung<br>über die Zollansätze für Waren im Verkehr mit <br>Freihandelspa
 
 (Freihandelsverordnung 2)**<sup>[^1]</sup>**
 
-vom 27. Juni 1995 (Stand am 1. Januar 2021)
+vom 27. Juni 1995 (Stand am 1. August 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -89,7 +89,7 @@ Anhang 1
 # Liste der Abkommen und der Vereinbarungen <br>in Form von Briefwechseln
 
 - 1. Abkommen vom 10. Dezember 1991[^32] zwischen den EFTA-Ländern und der Türkei (Art. 3–6) sowie Vereinbarung in Form eines Briefwechsels vom 10. Dezember 1991[^33] zwischen der Schweiz und der Türkei über Abmachungen im Agrarbereich,
-- 2. Abkommen vom 17. September 1992[^34] zwischen den EFTA-Staaten und Israel (Art. 3–6) sowie Vereinbarung in Form eines Briefwechsels vom 17. September 1992[^35] zwischen der Schweiz und Israel über den Handel mit landwirtschaftlichen Erzeugnissen,
+- 2. Abkommen vom 17. September 1992[^34] zwischen den EFTA-Staaten und Israel (Art. 3–6) sowie Landwirtschaftsabkommen vom 22. November 2018[^35] zwischen der Schweiz und Israel,
 - 3. Abkommen vom 12. Januar 1994[^36] zwischen der Schweizerischen Regierung einerseits und der Regierung von Dänemark und der Landesregierung der Färöer andererseits über den Freihandel zwischen der Schweiz und den Färöern (Art. 3–4),
 - 4. Abkommen vom 19. Juni 1997[^37] zwischen den EFTA-Staaten und dem Königreich Marokko (Art. 3–7) sowie Vereinbarung in Form eines Briefwechsels vom 19. Juni 1997[^38] zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Marokko über Abmachungen im Agrarbereich,
 - 5. Interimsabkommen vom 30. November 1998[^39] zwischen den EFTA-Staaten und der PLO, handelnd zu Gunsten der Palästinensischen Behörde (Art. 3–7) sowie Vereinbarung in Form eines Briefwechsels vom 30. November 1998[^40] zwischen der Schweizerischen Eidgenossenschaft und der Palästinensischen Behörde über Abmachungen im Agrarbereich,
@@ -121,7 +121,6 @@ Anhang 1
 - 31. Freihandelsabkommen vom 28. April 2016[^86] zwischen den EFTA-Staaten und den Philippinen (Art. 1.3–3.2).
 - 32. Umfassendes Wirtschaftspartnerschaftsabkommen vom 25. Juni 2018[^87] zwischen den EFTA-Staaten und Ecuador (Art. 1.2–2.22).
 - 33. Handelsabkommen vom 11. Februar 2019[^88] zwischen der Schweizerischen Eidgenossenschaft und dem Vereinigten Königreich von Grossbritannien und Nordirland (mit Anhängen).
-- [tab]
 
 Anhang 2
 
@@ -172,20 +171,20 @@ Anhang 2
 |  | 1200/1500 | frei |  | AL, BA, CL, CN, CO, EC, GCC, GE, HK, JP, KR, ME, PE, RS, SACU, SG |  |
 |  | 9400 | 7.20 |  | CN |  |
 |  | 9900 | frei |  | CN, CO, CR, GCC, GE, JP, KR, PE, SACU |  |
-| 0106. | 1100 | frei |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MX, PE, PH, RS, SACU, SG, TR |  |
-|  | 1200 | frei |  | AL, BA, CAS, CL, CN, CO, EC, GE, HK, IL, ME, MX, PE, PH, RS, SACU, SG, TR |  |
-|  | 1300 | frei |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, ME, MX, PE, PH, RS, SACU, SG, TR |  |
+| 0106. | 1100 | frei |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MX, PE, PH, RS, SACU, SG, TR |  |
+|  | 1200 | frei |  | AL, BA, CAS, CL, CN, CO, EC, GE, HK, ME, MX, PE, PH, RS, SACU, SG, TR |  |
+|  | 1300 | frei |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, ME, MX, PE, PH, RS, SACU, SG, TR |  |
 |  | 1400 | frei |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, ME, MX, PE, PH, RS, SACU, SG |  |
-|  | 1900 | frei |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, ME, MX, PE, PH, RS, SACU, SG, TR |  |
-|  | 2000 | frei |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MX, PE, PH, RS, SACU, SG, TR |  |
-|  | 3100 | frei |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, ME, MX, PE, PH, RS, SACU, SG, TR |  |
-|  | 3200 | frei |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MX, PE, PH, RS, SACU, SG, TR |  |
+|  | 1900 | frei |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, ME, MX, PE, PH, RS, SACU, SG, TR |  |
+|  | 2000 | frei |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MX, PE, PH, RS, SACU, SG, TR |  |
+|  | 3100 | frei |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, ME, MX, PE, PH, RS, SACU, SG, TR |  |
+|  | 3200 | frei |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MX, PE, PH, RS, SACU, SG, TR |  |
 |  | 3300 | frei |  | CN |  |
 |  | 3910 | frei |  | CN, PH |  |
-|  | 3990 | frei |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MX, PE, PH, RS, SACU, SG, TR |  |
-|  | 4100 | frei |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, ME, PE, PH, RS, SACU, SG, TR |  |
-|  | 4900 | frei |  | AL, BA, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, ME, PE, PH, RS, SACU, SG, TR |  |
-|  | 9000 | frei |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, ME, MX, PE, PH, RS, SACU, SG, TR |  |
+|  | 3990 | frei |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MX, PE, PH, RS, SACU, SG, TR |  |
+|  | 4100 | frei |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, ME, PE, PH, RS, SACU, SG, TR |  |
+|  | 4900 | frei |  | AL, BA, CL, CN, CO, EC, GCC, GE, HK, JP, KR, ME, PE, PH, RS, SACU, SG, TR |  |
+|  | 9000 | frei |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, ME, MX, PE, PH, RS, SACU, SG, TR |  |
 | 0201. | 1011 | 85.— |  | CL, CO, GE, JP, KR, PE, SACU, UA |  |
 |  |  | 84.60 |  | CN |  |
 |  | 1091 |  | 9.— | CL, CN, CO, GE, JP, KR, PE, RS, SACU, UA |  |
@@ -386,7 +385,7 @@ Anhang 2
 |  |  | frei |  | CN, GE, SACU |  |
 |  | 5000 | frei |  | CN, CO, PE |  |
 |  | 6000 | frei |  | CN, EC, GCC, GE, KR, SACU, TN |  |
-|  | 9010 | frei |  | EG, TN | von Straussen |
+|  | 9010 | frei |  | EG, IL, TN | von Straussen |
 |  |  | frei |  | LB | von Straussen; von Rebhühnern |
 |  |  | frei |  | SACU | von Straussen; von Springböcken und Oryxantilopen |
 |  |  | frei |  | CA | von Wapitis |
@@ -395,7 +394,7 @@ Anhang 2
 |  | 9090 | frei |  | KR, SACU | andere als Froschschenkel |
 |  |  |  | 15.— | TR | Froschschenkel |
 |  |  | 6.— |  | SACU | Froschschenkel |
-|  |  | frei |  | CN, GCC |  |
+|  |  | frei |  | CN, GCC, IL |  |
 | 0209. | 9000 | frei |  | CN |  |
 | 0210. | 1110 | frei |  | BA, CL, CN, CO, EC, GE, KR, PE, SACU |  |
 |  |  | 20.— |  | CR |  |
@@ -409,7 +408,7 @@ Anhang 2
 |  |  | 135.— |  | CN |  |
 |  |  | 180.— |  | CR |  |
 |  | 2010 | 238.— |  | AL, BA, GE, RS |  |
-|  |  | frei |  | SACU | jährliches Zollkontingent von 20 t (Tarif-Nrn. 0210.2010 und ex9990) |
+|  |  | frei |  | SACU | jährliches Zollkontingent von 20 t <br>(Tarif-Nrn. 0210.2010 und ex9990) |
 |  |  | 225.— |  | CN |  |
 |  | 9100 | frei |  | CN |  |
 |  | 9200 | frei |  | CN | von Walen, Delfinen und Tümmlern (Säugetieren der Ordnung der Cetacea); von Sirenen und Seekühen (Säugetieren der Ordnung der Sirenen) |
@@ -418,7 +417,7 @@ Anhang 2
 |  | 9912 | frei |  | CN |  |
 |  | 9951 |  | 3.— | CN |  |
 |  | 9981 |  | 3.— | CN |  |
-|  | 9990 | frei |  | SACU | von Wild: jährliches Zollkontingent von 20 t (Tarif-Nrn. 0210.2010 und ex9990) |
+|  | 9990 | frei |  | SACU | von Wild: jährliches Zollkontingent von 20 t <br>(Tarif-Nrn. 0210.2010 und ex9990) |
 | 0301. | 1100/ 0308.9000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 | 0401. | 1010 | 16.20 |  | CN |  |
 |  | 2010 | 16.20 |  | CN |  |
@@ -426,25 +425,25 @@ Anhang 2
 |  |  | 45.— |  | CN |  |
 |  | 2911 | 45.— |  | CN |  |
 |  | 9110 |  | 5.— | CO, PE |  |
-| 0403. | 1010 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+| 0403. | 1010 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  |  |  | 10.— | CN |  |
-|  | 1020 | 100.— |  | IL, JO, MA, TN |  |
-|  |  | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 1020 | 100.— |  | JO, MA, TN |  |
+|  |  | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  |  |  | 10.— | CN |  |
 |  | 1091 | 16.20 |  | CN |  |
-|  | 9031 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 9031 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  |  |  | 10.— | CN |  |
-|  | 9041 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 9041 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  |  |  | 10.— | CN |  |
-|  | 9049 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 9049 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  |  |  | 10.— | CN |  |
 |  | 9051 | 10.80 |  | CN |  |
-|  | 9061 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 9061 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  |  |  | 10.— | CN |  |
 |  | 9069 | 1211.40 |  | CN |  |
-|  | 9072 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 9072 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  |  |  | 10.— | CN |  |
-|  | 9079 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 9079 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  |  |  | 10.— | CN |  |
 | 0404. | 9081 | 15.— |  | CN |  |
 | 0405. | 2011 | bT |  | CA, TR |  |
@@ -510,7 +509,7 @@ Anhang 2
 |  | 9910 |  | 8.— | MX | ohne Zusatz von Zucker oder anderen Süssstoffen |
 |  |  | 71.— |  | CL, CN, CO, CR, EC, GE, PE, SACU |  |
 |  |  | 71.— |  | KR, UA | ohne Zusatz von Zucker oder anderen Süssstoffen |
-| 0409. | 0000 |  | 5.— | IL, TR |  |
+| 0409. | 0000 |  | 5.— | TR |  |
 |  |  |  | 12.— | MK |  |
 |  |  | 19.— |  | PS | in Behältnissen aus Keramik von nicht mehr als 1 kg |
 |  |  | 38.— |  | PS |  |
@@ -520,46 +519,46 @@ Anhang 2
 |  |  | frei |  | GE, GT |  |
 |  |  | 8.— |  | AL, BA, ME, RS, SACU | Akazienhonig |
 | 0410. | 0000 | frei |  | BA, CAS, CL, CN, CO, EC, GCC, GE, JP, KR, ME, MX, PE, SACU, SG |  |
-| 0501. | 0000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-| 0502. | 1000/9000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+| 0501. | 0000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+| 0502. | 1000/9000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 | 0504. | 0010 | frei |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MX, PE, RS, SACU, SG, UA |  |
 |  | 0031 | frei |  | CN |  |
 |  | 0039 |  | 0.50 | CO, GCC, JP, KR, LB, PE, SACU |  |
-|  |  | frei |  | AL, BA, CAS, CL, CN, GE, IL, ME, MX, RS, SG, TR |  |
-|  | 0090 | frei |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MX, PE, RS, SACU, SG, TR, UA |  |
-| 0505. | 1010/1090 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  | 9019/9090 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-| 0506. | 1000/9000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MX, PE, RS, SACU, SG, TR, UA |  |
-| 0507. | 1000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  | 9000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-| 0508. | 0010 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  | 0091 |  | 10.— | CO, IL, TR |  |
+|  |  | frei |  | AL, BA, CAS, CL, CN, GE, ME, MX, RS, SG, TR |  |
+|  | 0090 | frei |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MX, PE, RS, SACU, SG, TR, UA |  |
+| 0505. | 1010/1090 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 9019/9090 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+| 0506. | 1000/9000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MX, PE, RS, SACU, SG, TR, UA |  |
+| 0507. | 1000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 9000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+| 0508. | 0010 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 0091 |  | 10.— | CO, TR |  |
 |  |  | frei |  | KR |  |
-|  | 0099 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-| 0510. | 0000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-| 0511. | 1010 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, ME, PE, RS, SACU, TR, UA |  |
-|  | 9190 | frei |  | CA, CAS, CL, CN, EC, GCC, GE, IL, KR, MX, PH, PS, SACU, SG, TR, UA |  |
+|  | 0099 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+| 0510. | 0000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+| 0511. | 1010 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, ME, PE, RS, SACU, TR, UA |  |
+|  | 9190 | frei |  | CA, CAS, CL, CN, EC, GCC, GE, KR, MX, PH, PS, SACU, SG, TR, UA |  |
 |  |  | frei |  | AL, BA, CO, HK, JP, ME, MK, PE, RS | nicht zu Futterzwecken |
 |  | 9911 |  | 2.— | CN |  |
 |  | 9919 |  | 2.— | CN |  |
 |  | 9980 | frei |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
-|  |  | frei |  | CA, EG, PS | Rosshaar und Rosshaarabfälle, Meerschwämme |
+|  |  | frei |  | CA, PS | Rosshaar und Rosshaarabfälle, Meerschwämme |
 | 0601. | 1010 |  | 17.— | AL, BA, CL, CN, CO, CR, EC, EG, GE, GT, JO, JP, KR, MK, PE, RS, SACU |  |
-|  |  | frei |  | HK |  |
+|  |  | frei |  | HK, IL |  |
 |  | 1090 | frei |  | AL, BA, CL, CO, CR, EC, EG, GCC, GE, GT, HK, IL, JO, JP, KR, ME, MK, MX, PE, RS, SACU, SG, TR, UA |  |
 |  |  | 19.50 |  | CN |  |
 |  | 2010 |  | 1.40 | AL, BA, CL, CO, EC, EG, GCC, GE, GT, JP, KR, ME, PE, RS, SACU |  |
 |  |  |  | 0.70 | CN |  |
 |  |  | frei |  | CR, HK |  |
-|  | 2020 |  | 20.— | IL, TR |  |
+|  | 2020 |  | 20.— | TR |  |
 |  |  | 11.— |  | CN |  |
 |  |  | frei |  | AL, BA, CL, CO, CR, EC, EG, GCC, GE, GT, HK, JP, KR, ME, MX, PE, RS, SACU |  |
-|  | 2091 | frei |  | AL, BA, CL, CO, CR, EC, EG, GCC, GE, GT, HK, IL, JP, KR, ME, MK, PE, RS, SACU, TR, UA |  |
+|  | 2091 | frei |  | AL, BA, CL, CO, CR, EC, EG, GCC, GE, GT, HK, JP, KR, ME, MK, PE, RS, SACU, TR, UA |  |
 |  |  | 36.50 |  | CN |  |
-|  | 2099 | frei |  | AL, BA, CL, CO, CR, EC, EG, GCC, GE, GT, HK, IL, JP, KR, ME, MK, MX, PE, PH, RS, SACU, TR, UA |  |
+|  | 2099 | frei |  | AL, BA, CL, CO, CR, EC, EG, GCC, GE, GT, HK, JP, KR, ME, MK, MX, PE, PH, RS, SACU, TR, UA |  |
 |  |  | 19.50 |  | CN |  |
-| 0602. | 1000 |  | 0.04 | IL, TR |  |
-|  |  | frei |  | AL, BA, CAS, CL, CO, EC, EG, GCC, GE, HK, JP, KR, ME, PE, PH, RS, SACU |  |
+| 0602. | 1000 |  | 0.04 | TR |  |
+|  |  | frei |  | AL, BA, CAS, CL, CO, EC, EG, GCC, GE, HK, IL, JP, KR, ME, PE, PH, RS, SACU |  |
 |  |  | 3.40 |  | CN |  |
 |  | 2011 | frei |  | SACU | jährliches Zollkontingent von 30 000 Pflanzen (Tarif-Nrn. 0602.2011, 2039, 2071, 2072, 2081 und 2082) |
 |  |  | frei |  | JP | Bonsai zu Zierzwecken |
@@ -575,57 +574,57 @@ Anhang 2
 |  | 2039 | frei |  | SACU | jährliches Zollkontingent von 30 000 Pflanzen (Tarif-Nrn. 0602.2011, 2039, 2071, 2072, 2081 und 2082) |
 |  |  | frei |  | JP | Bonsai zu Zierzwecken |
 |  |  |  | 160.— | CN, EC |  |
-|  | 2041/2049 | frei |  | CN, EC, GE, JP, SACU |  |
-|  | 2051 | frei |  | CN, CO, CR, EC, GE, GT, JP, PE, SACU |  |
-|  | 2059 |  | 5.20 | CO, EC, GT, PA, PE, SACU |  |
+|  | 2041/2049 | frei |  | CN, EC, GE, IL, JP, SACU |  |
+|  | 2051 | frei |  | CN, CO, CR, EC, GE, GT, IL, JP, PE, SACU |  |
+|  | 2059 |  | 5.20 | CO, EC, GT, IL, PA, PE, SACU |  |
 |  |  | frei |  | JP | Bonsai zu Zierzwecken |
 |  |  | frei |  | CN, CR, GE |  |
 |  | 2071/2072 | frei |  | SACU | jährliches Zollkontingent von 30 000 Pflanzen (Tarif-Nrn. 0602.2011, 2039, 2071, 2072, 2081 und 2082) |
 |  |  | frei |  | JP | Bonsai zu Zierzwecken |
-|  | 2079 | frei |  | CAS, CO, EC, GE, JP, PE, SACU |  |
+|  | 2079 | frei |  | CAS, CO, EC, GE, IL, JP, PE, SACU |  |
 |  |  | 11.— |  | CN |  |
 |  | 2081/2082 | frei |  | SACU | jährliches Zollkontingent von 30 000 Pflanzen (Tarif-Nrn. 0602.2011, 2039, 2071, 2072, 2081 und 2082) |
 |  |  | frei |  | JP | Bonsai zu Zierzwecken |
-|  | 2089 | frei |  | CO, CR, EC, GE, GT, JP, PE, SACU |  |
+|  | 2089 | frei |  | CO, CR, EC, GE, GT, IL, JP, PE, SACU |  |
 |  |  | 9.80 |  | CN |  |
-|  | 3000 | frei |  | AL, BA, CAS, CN, CO, EC, GE, HK, JP, ME, PE, RS, SACU |  |
+|  | 3000 | frei |  | AL, BA, CAS, CN, CO, EC, GE, HK, IL, JP, ME, PE, RS, SACU |  |
 |  | 4010 |  | 5.20 | AL, BA, CO, CR, EC, GT, ME, PE, RS, SACU |  |
 |  |  |  | 2.60 | CN |  |
-|  |  | frei |  | GE, HK |  |
+|  |  | frei |  | GE, HK, IL |  |
 |  |  | frei |  | JP | Bonsai zu Zierzwecken |
 |  | 4091 |  | 20.— | JO, MK |  |
-|  |  | 3.80 |  | CO, CR, EG, GE, GT, KR, PE, SACU |  |
+|  |  | 3.80 |  | CO, CR, EG, GE, GT, IL, KR, PE, SACU |  |
 |  |  | frei |  | JP | Bonsai zu Zierzwecken |
 |  |  | 11.90 |  | CN |  |
 |  |  | frei |  | EC |  |
 |  | 4099 |  | 20.— | JO, MK |  |
-|  |  | 3.80 |  | CAS, CO, EG, GE, KR, PE, SACU |  |
+|  |  | 3.80 |  | CAS, CO, EG, GE, IL, KR, PE, SACU |  |
 |  |  | frei |  | JP | Bonsai zu Zierzwecken |
 |  |  | 11.90 |  | CN |  |
 |  |  | frei |  | EC |  |
-|  | 9011 |  | 1.40 | EC, JP, KR, PH, SACU |  |
+|  | 9011 |  | 1.40 | EC, IL, JP, KR, PH, SACU |  |
 |  |  |  | 0.70 | CN |  |
 |  |  | frei |  | GE |  |
 |  | 9012 |  | 0.20 | AL, BA, CR, EC, JP, KR, ME, RS, SACU |  |
 |  |  |  | 0.10 | CN |  |
-|  |  | frei |  | GE, HK |  |
-|  | 9019 |  | 5.20 | CO, CR, EC, JP, KR, PE, SACU |  |
+|  |  | frei |  | GE, HK, IL |  |
+|  | 9019 |  | 5.20 | CO, CR, EC, IL, JP, KR, PE, SACU |  |
 |  |  |  | 2.60 | CN |  |
 |  |  | frei |  | GE, GT |  |
-|  | 9091 |  | 18.— | IL, MK, TR | Zierpflanzen |
-|  |  |  | 4.— | IL, TR | andere als Zierpflanzen |
+|  | 9091 |  | 18.— | MK, TR | Zierpflanzen |
+|  |  |  | 4.— | TR | andere als Zierpflanzen |
 |  |  | 2.— |  | CL, CO, EG, PE, SACU | Zierpflanzen |
 |  |  | 15.— |  | CL, CO, EG, PE, SACU | andere als Zierpflanzen |
 |  |  | 4.— |  | LB | Zierpflanzen |
 |  |  | 18.— |  | LB | andere als Zierpflanzen |
 |  |  | 18.— |  | GE, KR |  |
 |  |  | frei |  | JP | Bonsai zu Zierzwecken |
-|  |  | frei |  | EC, GT |  |
+|  |  | frei |  | EC, GT, IL |  |
 |  |  | 13.20 |  | CN |  |
 |  |  | 10.— |  | CR | Zierpflanzen |
 |  |  | 20.— |  | CR | andere als Zierpflanzen |
 |  | 9099 |  | 15.— | MK |  |
-|  |  |  | 3.— | IL, TR |  |
+|  |  |  | 3.— | TR |  |
 |  |  | 4.60 |  | AL, BA, CL, CO, CR, EG, GE, KR, LB, ME, PE, RS, SACU |  |
 |  |  | frei |  | JP | Bonsai zu Zierzwecken |
 |  |  | frei |  | CN, EC, GT, PH |  |
@@ -695,44 +694,45 @@ Anhang 2
 |  | 9010 |  | 3.— | AL, BA, CAS, CL, CO, EC, GE, JO, KR, LB, MA, ME, MK, PE, PS, RS, SACU |  |
 |  |  | frei |  | TN | jährliches Zollkontingent von 1500 t |
 |  |  |  | 6.— | EG | jährliches Zollkontingent von 2690 t |
-|  |  | frei |  | CN |  |
-| 0702. | 0010 | frei |  | IL, TR | 1.11.–31.3. |
-|  |  | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, MA, ME, MK, MX, PE, PS, RS, SACU, TN, UA |  |
-|  | 0011 | frei |  | GE, ME |  |
+|  |  | frei |  | CN, IL |  |
+| 0702. | 0010 | frei |  | TR | 1.11.–31.3. |
+|  |  | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PS, RS, SACU, TN, UA |  |
+|  | 0011 | frei |  | GE, IL, ME |  |
 |  |  | 3.— |  | CN |  |
-|  | 0020 | frei |  | IL, TR | 1.11.–31.3. |
-|  |  | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, MA, ME, MK, MX, PE, PS, RS, SACU, TN, UA |  |
-|  | 0021 | frei |  | GE, ME |  |
+|  | 0020 | frei |  | TR | 1.11.–31.3. |
+|  |  | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PS, RS, SACU, TN, UA |  |
+|  | 0021 | frei |  | GE, IL, ME |  |
 |  |  | 3.— |  | CN |  |
-|  | 0030 | frei |  | IL, TR | 1.11.–31.3. |
-|  |  | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, MA, ME, MK, MX, PE, PS, RS, SACU, TN, UA |  |
-|  | 0031 | frei |  | GE, ME |  |
+|  | 0030 | frei |  | TR | 1.11.–31.3. |
+|  |  | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PS, RS, SACU, TN, UA |  |
+|  | 0031 | frei |  | GE, IL, ME |  |
 |  |  | 3.— |  | CN |  |
-|  | 0090 | frei |  | IL, TR | 1.11.–31.3. |
-|  |  | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, MA, ME, MK, MX, PE, PS, RS, SACU, TN, UA |  |
+|  | 0090 | frei |  | TR | 1.11.–31.3. |
+|  |  | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PS, RS, SACU, TN, UA |  |
 |  | 0091 | 3.— |  | CN |  |
 | 0703. | 1011/1013 | frei |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, RS, SACU, SG, UA |  |
-|  | 1020/1021 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, RS, SACU, TR, UA |  |
-|  | 1030/1031 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, RS, SACU, TR, UA |  |
-|  | 1040/1041 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, RS, SACU, TR, UA |  |
-|  | 1050/1051 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, RS, SACU, TR, UA |  |
-|  | 1060/1061 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, RS, SACU, TR, UA |  |
-|  | 1070/1071 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, RS, SACU, TR, UA |  |
-|  | 1080 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, RS, SACU, TR, UA |  |
+|  | 1020/1021 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JO, JP, KR, LB, MA, ME, MK, MX, PE, RS, SACU, TR, UA |  |
+|  | 1030/1031 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JO, JP, KR, LB, MA, ME, MK, MX, PE, RS, SACU, TR, UA |  |
+|  | 1040/1041 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JO, JP, KR, LB, MA, ME, MK, MX, PE, RS, SACU, TR, UA |  |
+|  | 1050/1051 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JO, JP, KR, LB, MA, ME, MK, MX, PE, RS, SACU, TR, UA |  |
+|  | 1060/1061 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JO, JP, KR, LB, MA, ME, MK, MX, PE, RS, SACU, TR, UA |  |
+|  | 1070/1071 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JO, JP, KR, LB, MA, ME, MK, MX, PE, RS, SACU, TR, UA |  |
+|  | 1080 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JO, JP, KR, LB, MA, ME, MK, MX, PE, RS, SACU, TR, UA |  |
 |  | 2000 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JO, JP, KR, LB, MA, ME, MX, PE, RS, SACU, SG, TN, UA |  |
 |  | 9010 | 5.— |  | AL, BA, CAS, CL, JO, JP, KR, LB, MA, ME, MK, PE, RS, SACU, TR, UA |  |
-|  |  | frei |  | CN, CO, EC, EG, GE |  |
+|  |  | frei |  | CN, CO, EC, EG, GE, IL |  |
 |  | 9011 | 5.— |  | AL, BA, CL, CR, JO, JP, KR, LB, MA, ME, MK, PA, RS, SACU, TR, UA |  |
-|  |  | frei |  | CN, CO, EC, EG, GE, GT, PE |  |
+|  |  | frei |  | CN, CO, EC, EG, GE, GT, IL, PE |  |
 |  | 9020 | 5.— |  | AL, BA, CAS, JO, JP, KR, LB, MA, ME, MK, PE, RS, SACU, TR, UA |  |
-|  |  | frei |  | CN, CO, EC, EG, GE |  |
+|  |  | frei |  | CN, CO, EC, EG, GE, IL |  |
 |  | 9021 | 5.— |  | AL, BA, CR, JO, JP, KR, LB, MA, ME, MK, PA, RS, SACU, TR, UA |  |
-|  |  | frei |  | CN, CO, EC, EG, GE, GT, PE |  |
+|  |  | frei |  | CN, CO, EC, EG, GE, GT, IL, PE |  |
 |  | 9090 |  | 5.— | MA, MK, TR |  |
 |  |  | 3.50 |  | AL, BA, JO, ME, RS |  |
 |  |  | 5.— |  | JP, KR, SACU |  |
-|  |  | frei |  | CN, CO, EC, EG, GE, GT, PE |  |
-| 0704. | 1010/1011 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, MA, ME, MX, PE, RS, SACU, UA |  |
+|  |  | frei |  | CN, CO, EC, EG, GE, GT, IL, PE |  |
+| 0704. | 1010 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, IL, JO, JP, KR, LB, MA, ME, MX, PE, RS, SACU, UA |  |
+|  | 1011 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, MA, ME, MX, PE, RS, SACU, UA |  |
 |  | 1020/1021 | frei |  | AL, BA, CAS, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, MA, ME, MX, PE, RS, SACU, UA |  |
 |  | 1090/1091 | frei |  | AL, BA, CAS, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, MA, ME, MX, PE, PS, RS, SACU, UA |  |
 |  | 2010/2011 | 5.— |  | AL, BA, CAS, CL, CO, JO, JP, KR, LB, MA, ME, PE, RS, SACU, UA |  |
@@ -741,14 +741,12 @@ Anhang 2
 |  | 9020/9021 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, RS, SACU, UA |  |
 |  | 9030/9031 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, RS, SACU, UA |  |
 |  | 9040/9041 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, RS, SACU, UA |  |
-|  | 9050 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, IL, JO, JP, KR, LB, MA, ME, MX, PE, PH, RS, SACU, TR, UA |  |
+|  | 9050 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, MA, ME, MX, PE, PH, RS, SACU, TR, UA |  |
 |  | 9051 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, MA, ME, MX, PE, PH, RS, SACU, TR, UA |  |
-|  |  | frei |  | IL | 1.11.–30.11. |
-|  | 9060 | 5.— |  | AL, BA, CAS, CL, CO, IL, JO, JP, KR, LB, MA, ME, MK, PE, PS, RS, SACU, UA |  |
-|  |  | frei |  | CN, EC, EG, GE, PH |  |
-|  | 9061 | 5.— |  | IL | 1.1.–1.3./10.4.–31.5. |
-|  |  | 5.— |  | AL, BA, CAS, CL, CO, JO, JP, KR, LB, MA, ME, MK, PE, PS, RS, SACU, UA |  |
-|  |  | frei |  | CN, EC, EG, GE, PH |  |
+|  | 9060 | 5.— |  | AL, BA, CAS, CL, CO, JO, JP, KR, LB, MA, ME, MK, PE, PS, RS, SACU, UA |  |
+|  |  | frei |  | CN, EC, EG, GE, IL, PH |  |
+|  | 9061 | 5.— |  | AL, BA, CAS, CL, CO, JO, JP, KR, LB, MA, ME, MK, PE, PS, RS, SACU, UA |  |
+|  |  | frei |  | CN, EC, EG, GE, IL, PH |  |
 |  | 9063/9064 | 5.— |  | AL, BA, CAS, CL, CO, JO, JP, KR, LB, MA, ME, PE, RS, SACU, UA |  |
 |  |  | frei |  | CN, EC, EG, GE, PH |  |
 |  | 9070/9071 | 5.— |  | AL, BA, CAS, CL, CO, JO, JP, KR, LB, MA, ME, PE, RS, SACU, UA |  |
@@ -760,14 +758,12 @@ Anhang 2
 | 0705. | 1111 | 3.50 |  | AL, BA, CL, CR, GT, IL, JO, JP, KR, LB, MA, ME, PE, PS, RS, SACU, UA |  |
 |  |  | frei |  | CN, EC, EG, GE |  |
 |  |  | 5.— |  | CO |  |
-|  | 1118 | 3.50 |  | IL | 1.3.–31.3./1.11.–31.12. |
-|  |  | 3.50 |  | AL, BA, CL, CR, GT, JO, JP, KR, LB, MA, ME, PE, PS, RS, SACU, UA |  |
+|  | 1118 | 3.50 |  | AL, BA, CL, CR, GT, IL, JO, JP, KR, LB, MA, ME, PE, PS, RS, SACU, UA |  |
 |  |  | frei |  | CN, EC, EG, GE |  |
 |  |  | 5.— |  | CO |  |
 |  | 1120 | 3.50 |  | AL, BA, CL, CO, CR, GT, IL, JO, JP, KR, LB, MA, ME, PE, RS, SACU, UA |  |
 |  |  | frei |  | CN, EC, EG, GE |  |
-|  | 1121 | 3.50 |  | IL | 1.3.–31.3./1.11.–31.12. |
-|  |  | 3.50 |  | AL, BA, CL, CO, CR, GT, JO, JP, KR, LB, MA, ME, PE, RS, SACU, UA |  |
+|  | 1121 | 3.50 |  | AL, BA, CL, CO, CR, GT, IL, JO, JP, KR, LB, MA, ME, PE, RS, SACU, UA |  |
 |  |  | frei |  | CN, EC, EG, GE |  |
 |  | 1191/1198 | 5.— |  | AL, BA, CL, CO, CR, GT, JO, JP, KR, LB, MA, ME, PE, PS, RS, SACU, UA |  |
 |  |  | frei |  | CN, EC, EG, GE |  |
@@ -796,37 +792,37 @@ Anhang 2
 | 0706. | 1010 |  | 2.10 | MA |  |
 |  |  | 1.90 |  | CL, JO |  |
 |  |  | 2.— |  | AL, BA, CO, CR, GT, JP, KR, ME, PE, RS, SACU |  |
-|  |  | frei |  | CN, EC, EG, GE |  |
+|  |  | frei |  | CN, EC, EG, GE, IL |  |
 |  | 1011 |  | 2.10 | MA |  |
 |  |  | 1.90 |  | CL, JO |  |
 |  |  | 2.— |  | AL, BA, CO, CR, JP, KR, ME, PE, RS, SACU |  |
-|  |  | frei |  | CN, EC, EG, GE, GT |  |
+|  |  | frei |  | CN, EC, EG, GE, GT, IL |  |
 |  | 1020 |  | 2.10 | MA |  |
 |  |  | 1.90 |  | CL, JO |  |
 |  |  | 2.— |  | AL, BA, CO, CR, GT, JP, KR, ME, PE, RS, SACU |  |
-|  |  | frei |  | CN, EC, EG, GE |  |
+|  |  | frei |  | CN, EC, EG, GE, IL |  |
 |  | 1021 |  | 2.10 | MA |  |
 |  |  | 1.90 |  | CL, JO |  |
 |  |  | 2.— |  | AL, BA, CO, CR, JP, KR, ME, PE, RS, SACU |  |
-|  |  | frei |  | CN, EC, EG, GE, GT |  |
+|  |  | frei |  | CN, EC, EG, GE, GT, IL |  |
 |  | 1030/1031 |  | 2.10 | MA |  |
 |  |  | 1.90 |  | CL |  |
 |  |  | 2.— |  | AL, BA, CO, CR, GT, JP, KR, ME, PE, RS, SACU |  |
-|  |  | frei |  | CN, EC, EG, GE |  |
+|  |  | frei |  | CN, EC, EG, GE, IL |  |
 |  | 9011/9018 | 2.— |  | AL, BA, CL, CO, CR, GT, JO, JP, KR, MA, ME, PE, RS, SACU |  |
-|  |  | frei |  | CN, EC, EG, GE |  |
+|  |  | frei |  | CN, EC, EG, GE, IL |  |
 |  | 9021/9028 | 3.50 |  | AL, BA, CL, CO, CR, GT, JO, JP, KR, MA, ME, PE, RS, SACU |  |
-|  |  | frei |  | CN, EC, EG, GE |  |
+|  |  | frei |  | CN, EC, EG, GE, IL |  |
 |  | 9030/9031 | 5.— |  | AL, BA, CL, CO, CR, GT, JO, JP, KR, MA, ME, PE, RS, SACU |  |
-|  |  | frei |  | CN, EC, EG, GE |  |
+|  |  | frei |  | CN, EC, EG, GE, IL |  |
 |  | 9040/9041 | 5.— |  | AL, BA, CL, CO, CR, GT, JO, JP, KR, MA, ME, PE, RS, SACU |  |
-|  |  | frei |  | CN, EC, EG, GE |  |
+|  |  | frei |  | CN, EC, EG, GE, IL |  |
 |  | 9050/9051 | 5.— |  | AL, BA, CL, CO, CR, GT, JO, JP, KR, MA, ME, PE, RS, SACU |  |
-|  |  | frei |  | CN, EC, EG, GE |  |
+|  |  | frei |  | CN, EC, EG, GE, IL |  |
 |  | 9060/9061 | 5.— |  | AL, BA, CL, CO, CR, GT, JO, JP, KR, MA, ME, PE, RS, SACU |  |
-|  |  | frei |  | CN, EC, EG, GE |  |
+|  |  | frei |  | CN, EC, EG, GE, IL |  |
 |  | 9090 | 5.— |  | AL, BA, CL, CO, CR, EC, EG, GT, JO, JP, KR, MA, ME, PE, RS, SACU |  |
-|  |  | frei |  | CN, GE |  |
+|  |  | frei |  | CN, GE, IL |  |
 | 0707. | 0010/0011 | 5.— |  | AL, BA, CAS, CL, CO, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PS, RS, SACU, TN, TR |  |
 |  |  | frei |  | CN, EC, EG, GE |  |
 |  | 0020/0021 | 5.— |  | AL, BA, CAS, CL, CO, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PS, RS, SACU, TN, TR |  |
@@ -842,110 +838,108 @@ Anhang 2
 |  | 0050 |  | 5.— | IL, MA, MK, TR |  |
 |  |  | 3.50 |  | AL, BA, CR, JO, JP, KR, LB, ME, PE, RS |  |
 |  |  | frei |  | CN, CO, EC, EG, GE |  |
-| 0708. | 1010 | frei |  | IL, TR | 1.11.–31.3. |
+| 0708. | 1010 | frei |  | TR | 1.11.–31.3. |
 |  |  | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JP, KR, MA, ME, PE, RS, SACU, UA |  |
 |  | 1011 | 5.— |  | AL, BA, CL, JP, KR, MA, ME, RS, SACU |  |
 |  |  | frei |  | CN, CO, EC, EG, GE, GT, PE, UA |  |
-|  | 1020 | frei |  | IL, TR | 1.11.–31.3. |
+|  | 1020 | frei |  | TR | 1.11.–31.3. |
 |  |  | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JP, KR, MA, ME, PE, RS, SACU, TN, UA |  |
 |  | 1021 | 5.— |  | AL, BA, CL, CO, JP, KR, MA, ME, RS, SACU, TN |  |
 |  |  | frei |  | CN, EC, EG, GE, GT, PE, UA |  |
-|  | 2010 | frei |  | IL, TR | 1.11.–31.3. |
+|  | 2010 | frei |  | TR | 1.11.–31.3. |
 |  |  | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, UA |  |
-|  | 2021 | frei |  | IL, TR | 16.11.–31.3. |
+|  | 2021 | frei |  | TR | 16.11.–31.3. |
 |  |  | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, UA |  |
-|  | 2028 | frei |  | IL, TR | 1.11.–15.11. |
+|  | 2028 | frei |  | TR | 1.11.–15.11. |
 |  |  | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, UA |  |
-|  | 2031 | frei |  | IL, TR | 16.11.–31.3. |
+|  | 2031 | frei |  | TR | 16.11.–31.3. |
 |  |  | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, UA |  |
-|  | 2038 | frei |  | IL, TR | 1.11.–15.11. |
+|  | 2038 | frei |  | TR | 1.11.–15.11. |
 |  |  | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, UA |  |
-|  | 2041 | frei |  | IL, TR | 16.11.–31.3. |
+|  | 2041 | frei |  | TR | 16.11.–31.3. |
 |  |  | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, UA |  |
-|  | 2048 | frei |  | IL, TR | 1.11.–15.11. |
+|  | 2048 | frei |  | TR | 1.11.–15.11. |
 |  |  | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, UA |  |
-|  | 2091 | frei |  | IL, TR | 16.11.–31.3. |
+|  | 2091 | frei |  | TR | 16.11.–31.3. |
 |  |  | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, UA |  |
-|  | 2098 | frei |  | IL, TR | 1.11.–15.11. |
+|  | 2098 | frei |  | TR | 1.11.–15.11. |
 |  |  | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, UA |  |
-|  | 9010 |  | 10.— | IL, TR | 1.11.–31.3. |
+|  | 9010 |  | 10.— | TR | 1.11.–31.3. |
 |  |  |  | 10.— | CO, MA |  |
-|  | 9080 | frei |  | IL, TR | 1.11.–31.3. |
+|  | 9080 | frei |  | TR | 1.11.–31.3. |
 |  |  | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JP, KR, LB, MA, ME, PE, RS, SACU, TN, UA |  |
 |  | 9081 | 5.— |  | AL, BA, CL, CO, JP, KR, LB, MA, ME, PE, RS, SACU, TN |  |
 |  |  | frei |  | CN, EC, EG, GE, GT, UA |  |
-|  | 9090 | frei |  | IL, TR | 1.11.–31.3. |
+|  | 9090 | frei |  | TR | 1.11.–31.3. |
 |  |  | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JP, KR, LB, MA, ME, PE, RS, SACU, TN, UA |  |
-| 0709. | 2010/2011 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, MA, ME, MX, PE, RS, SACU, UA |  |
+| 0709. | 2010/2011 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, IL, JO, JP, KR, LB, MA, ME, MX, PE, RS, SACU, UA |  |
 |  | 2090 |  | 3.50 | MA |  |
 |  |  | 2.50 |  | AL, BA, CL, CO, GT, JO, KR, LB, ME, PE, RS, SACU, UA |  |
-|  |  | frei |  | CN, EC, EG, GE |  |
-|  | 3010 | frei |  | IL, TR | 1.11.–31.3. |
-|  |  | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, MA, ME, PE, RS, SACU, UA |  |
-|  |  | 5.— |  | IL, TR | 1.4.–31.5./16.10.–31.10. |
+|  |  | frei |  | CN, EC, EG, GE, IL |  |
+|  | 3010 | frei |  | TR | 1.11.–31.3. |
+|  |  | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, IL, JO, JP, KR, LB, MA, ME, PE, RS, SACU, UA |  |
+|  |  | 5.— |  | TR | 1.4.–31.5./16.10.–31.10. |
 |  |  | 5.— |  | PS |  |
-|  | 3011 | 5.— |  | AL, BA, CAS, CL, CO, IL, JO, KR, LB, MA, ME, PE, PS, RS, SACU, TR, UA |  |
-|  |  | frei |  | CN, EC, EG, GE, PH |  |
-|  | 4010/4011 | 5.— |  | AL, CAS, CL, CO, IL, JO, JP, KR, LB, MA, PE, PS, RS, SACU, UA |  |
-|  |  | frei |  | BA, CN, EC, EG, GE, ME, PH |  |
-|  | 4020/4021 | 5.— |  | AL, CAS, CL, CO, IL, JO, JP, KR, LB, MA, PE, RS, SACU, UA |  |
-|  |  | frei |  | BA, CN, EC, EG, GE, ME, PH |  |
-|  | 4090/4091 | 5.— |  | AL, CAS, CL, CO, IL, JO, JP, KR, LB, MA, PE, RS, SACU, UA |  |
-|  |  | frei |  | BA, CN, EC, EG, GE, ME, PH |  |
-|  | 5100 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, MA, ME, MK, MX, PE, RS, SACU, SG, UA |  |
-|  | 5900 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, RS, SG, UA |  |
+|  | 3011 | 5.— |  | AL, BA, CAS, CL, CO, JO, KR, LB, MA, ME, PE, PS, RS, SACU, TR, UA |  |
+|  |  | frei |  | CN, EC, EG, GE, IL, PH |  |
+|  | 4010/4011 | 5.— |  | AL, CAS, CL, CO, JO, JP, KR, LB, MA, PE, PS, RS, SACU, UA |  |
+|  |  | frei |  | BA, CN, EC, EG, GE, IL, ME, PH |  |
+|  | 4020/4021 | 5.— |  | AL, CAS, CL, CO, JO, JP, KR, LB, MA, PE, RS, SACU, UA |  |
+|  |  | frei |  | BA, CN, EC, EG, GE, IL, ME, PH |  |
+|  | 4090/4091 | 5.— |  | AL, CAS, CL, CO, JO, JP, KR, LB, MA, PE, RS, SACU, UA |  |
+|  |  | frei |  | BA, CN, EC, EG, GE, IL, ME, PH |  |
+|  | 5100 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, RS, SACU, SG, UA |  |
+|  | 5900 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, RS, SG, UA |  |
 |  |  | frei |  | SACU | andere als Trüffeln |
 |  | 6011 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, RS, SACU, SG, TR, UA |  |
-|  | 6012 | 5.— |  | AL, BA, CAS, CO, IL, JO, JP, MA, ME, MK, MX, RS |  |
+|  | 6012 | 5.— |  | AL, BA, CAS, CO, JO, JP, MA, ME, MK, MX, RS |  |
 |  |  |  | 8.60 | EC, GE, PH, UA |  |
 |  |  |  | 5.— | PE |  |
-|  |  | frei |  | CN |  |
+|  |  | frei |  | CN, IL |  |
 |  | 6090 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, IL, JO, JP, KR, LB, MA, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
 |  | 7010/7011 | 5.— |  | AL, BA, CAS, CL, CO, JO, JP, KR, LB, MA, ME, PE, RS, SACU, UA |  |
-|  |  | frei |  | CN, EC, EG, GE, PH |  |
+|  |  | frei |  | CN, EC, EG, GE, IL, PH |  |
 |  | 7090 |  | 5.— | MA |  |
 |  |  | 3.50 |  | AL, BA, CAS, CL, CO, JO, JP, KR, LB, ME, PE, RS, SACU, UA |  |
-|  |  | frei |  | CN, EC, EG, GE, PH |  |
-|  | 9110 | frei |  | IL, TR | 1.11.–31.3. |
-|  |  | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, MA, ME, PE, RS, SACU, TN, UA |  |
+|  |  | frei |  | CN, EC, EG, GE, IL, PH |  |
+|  | 9110 | frei |  | TR | 1.11.–31.3. |
+|  |  | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, IL, JO, JP, KR, LB, MA, ME, PE, RS, SACU, TN, UA |  |
 |  | 9120 | 5.— |  | AL, BA, CAS, CL, CO, JO, JP, KR, LB, MA, ME, PE, RS, SACU, TN, UA |  |
-|  |  | frei |  | CN, EC, EG, GE |  |
-|  | 9200 |  | 5.— | IL, MA, TN, TR |  |
+|  |  | frei |  | CN, EC, EG, GE, IL |  |
+|  | 9200 |  | 5.— | MA, TN, TR |  |
 |  |  | 3.50 |  | AL, BA, CAS, CL, CO, JO, JP, KR, LB, ME, PE, RS, SACU, UA |  |
-|  |  | frei |  | CN, EC, EG, GE |  |
+|  |  | frei |  | CN, EC, EG, GE, IL |  |
 |  | 9300 | 3.50 |  | AL, BA, CL, CO, CR, JP, KR, LB, ME, PA, PE, RS, SACU, UA |  |
-|  |  | frei |  | CN, EC, EG, GE, GT |  |
+|  |  | frei |  | CN, EC, EG, GE, GT, IL |  |
 |  | 9911 | frei |  | CN |  |
-|  | 9918 | frei |  | CN, CO, EC, PE |  |
+|  | 9918 | frei |  | CN, CO, EC, IL, PE |  |
 |  | 9920/9921 | frei |  | CN |  |
 |  | 9930 | frei |  | CN, EC |  |
 |  | 9931 | frei |  | CN |  |
-|  | 9940/9941 | 5.— |  | AL, BA, CAS, CL, CO, IL, JO, JP, KR, LB, MA, ME, PE, PS, RS, SACU, UA |  |
-|  |  | frei |  | CN, EC, EG, GE, PH |  |
-|  | 9950/9951 | 5.— |  | AL, BA, CL, CO, CR, IL, JP, KR, LB, MA, ME, PA, PE, RS, SACU, TR, UA |  |
+|  | 9940/9941 | 5.— |  | AL, BA, CAS, CL, CO, JO, JP, KR, LB, MA, ME, PE, PS, RS, SACU, UA |  |
+|  |  | frei |  | CN, EC, EG, GE, IL, PH |  |
+|  | 9950/9951 | 5.— |  | AL, BA, CL, CO, CR, JP, KR, LB, MA, ME, PA, PE, RS, SACU, TR, UA |  |
 |  |  | frei |  | JO | Typ Baladi |
-|  |  | frei |  | CN, EC, EG, GE, GT, PH |  |
+|  |  | frei |  | CN, EC, EG, GE, GT, IL, PH |  |
 |  | 9960/9961 | frei |  | CN |  |
 |  | 9970/9971 | frei |  | CN |  |
-|  | 9980 |  | 5.— | IL | Brunnenkresse |
-|  |  |  | 5.— | MA |  |
+|  | 9980 |  | 5.— | MA |  |
 |  |  | 3.50 |  | AL, BA, CAS, CL, CO, JP, KR, LB, ME, PE, RS, SACU, UA |  |
-|  |  | frei |  | CN, EC, EG, GE, PH |  |
-|  | 9999 |  | 5.— | IL | Dill, Gartenmajoran, Sauerampfer, Kerbel, Koriander, Bohnenkraut, Liebstöckel, Rauke, Estragon |
-|  |  |  | 5.— | PS | Zuckermais |
+|  |  | frei |  | CN, EC, EG, GE, IL, PH |  |
+|  | 9999 |  | 5.— | PS | Zuckermais |
 |  |  | 3.50 |  | JO | Koriander |
 |  |  | 3.50 |  | LB | andere als Molochia |
 |  |  | 3.50 |  | AL, BA, CAS, CL, CO, JP, KR, ME, PE, RS, SACU, UA |  |
 |  |  | frei |  | JO | Okra; Molochia |
 |  |  | frei |  | LB | Molochia |
-|  |  | frei |  | CN, EC, EG, GE, PH |  |
+|  |  | frei |  | CN, EC, EG, GE, IL, PH |  |
 | 0710. | 1010 | 49.50 |  | CN |  |
 |  | 2110 | 33.— |  | CN, EC |  |
 |  | 2210 | 49.50 |  | CN, EC |  |
 |  | 2900 | 42.10 |  | CN |  |
 |  |  | 23.40 |  | EC |  |
 |  | 3090 | 42.10 |  | CN, EC |  |
-|  | 4000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 4000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  | 8011 | 49.50 |  | CN |  |
 |  |  | 27.50 |  | EC |  |
 |  |  | 22.50 |  | EC | Broccoli |
@@ -963,34 +957,31 @@ Anhang 2
 |  | 4000 | frei |  | AL, BA, CAS, CN, CO, EC, EG, GE, HK, JO, JP, KR, LB, MA, ME, MX, PE, RS, UA |  |
 |  |  | frei |  | TN | Gurken |
 |  | 5100/5900 | frei |  | AL, BA, CAS, CN, CO, EC, EG, GE, HK, JP, KR, LB, ME, PE, RS, SACU, TR, UA |  |
-|  | 9010 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 9010 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  | 9020 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
-|  | 9090 | frei |  | IL, JO, PS, RS, TR | Früchte der Gattungen Capsicum oder Pimenta |
+|  | 9090 | frei |  | JO, PS, RS, TR | Früchte der Gattungen Capsicum oder Pimenta |
 |  |  | frei |  | EG, MA, PE | Früchte der Gattungen Capsicum oder Pimenta; Speisezwiebeln |
 |  |  | frei |  | LB, MX, SG | Speisezwiebeln |
 |  |  | frei |  | KR | Spargelbohnen (Vigna ungauiculata spp.), Erbsen, Gemüsemischungen, keine Kartoffeln, Zwiebeln und Früchte der Gattungen Capsicum oder Pimenta enthaltend; Speisezwiebeln |
 |  |  | frei |  | JP | gesalzene Yamswurzeln |
-|  |  | frei |  | CN, CO, EC, PH |  |
-| 0712. | 2000 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JP, KR, MA, MK, MX, PE, RS, SACU, TR, UA |  |
-|  | 3100 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JP, KR, MA, ME, MX, PE, RS, SACU, SG, TR, UA |  |
-|  | 3200 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JP, KR, MA, ME, MX, PE, PH, RS, SACU, SG, TR |  |
-|  | 3300 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JP, KR, MA, ME, MX, PE, RS, SACU, SG, TR |  |
-|  | 3900 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JP, KR, MA, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
-|  | 9021 | 10.— |  | AL, BA, CL, CN, CO, EC, EG, GE, KR, MK, PE, PH, RS, SACU |  |
+|  |  | frei |  | CN, CO, EC, IL, PH |  |
+| 0712. | 2000 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, MA, MK, MX, PE, RS, SACU, TR, UA |  |
+|  | 3100 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, MA, ME, MX, PE, RS, SACU, SG, TR, UA |  |
+|  | 3200 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, MA, ME, MX, PE, PH, RS, SACU, SG, TR |  |
+|  | 3300 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, MA, ME, MX, PE, RS, SACU, SG, TR |  |
+|  | 3900 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, MA, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
+|  | 9021 | 10.— |  | AL, BA, CL, CN, CO, EC, EG, GE, IL, KR, MK, PE, PH, RS, SACU |  |
 |  |  |  | 10.— | MA, TN |  |
 |  | 9070 |  | 15.— | AL, MA, MK, RS |  |
-|  | 9081 | frei |  | AL, BA, CO, EG, GCC, IL, JP, KR, MA, MK, PE, RS, SACU, TN, TR | Knoblauch und Tomaten, unvermischt |
+|  | 9081 | frei |  | AL, BA, CO, EG, GCC, JP, KR, MA, MK, PE, RS, SACU, TN, TR | Knoblauch und Tomaten, unvermischt |
 |  |  | frei |  | CL | Tomaten |
-|  |  |  | 10.— | IL | Kerbel, Rauke, Estragon, Petersilie |
-|  |  | frei |  | CN, EC |  |
-|  | 9089 | frei |  | AL, BA, CO, IL, MA, PE, RS, SACU, TN, TR | Knoblauch und Tomaten, unvermischt |
-|  |  | frei |  | CL | Tomaten |
+|  |  | frei |  | CN, EC, IL |  |
+|  | 9089 | frei |  | AL, BA, CO, MA, PE, RS, SACU, TN, TR | Knoblauch und Tomaten, unvermischt |
+|  |  | frei |  | CL, IL | Tomaten |
 |  |  | frei |  | GE | Tomaten, Karotten (Möhren), Knoblauch, Randen |
-|  |  |  | 20.— | IL | Kerbel, Rauke, Estragon, Petersilie |
 |  |  |  | 20.— | MK |  |
-|  |  |  | 15.— | IL | Zuckermais |
 |  |  | 14.— |  | KR | Knoblauch und Tomaten, unvermischt |
-|  |  | 14.— |  | EC, EG, GE, PH |  |
+|  |  | 14.— |  | EC, EG, GE, IL, PH |  |
 |  |  | 14.— |  | JP | Rettiche der Gattung Raphanus sativus |
 |  |  | 17.— |  | CN |  |
 | 0713. | 1012/1013 | frei |  | CN |  |
@@ -999,16 +990,16 @@ Anhang 2
 |  | 1099 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JP, KR, LB, MA, ME, PE, RS, SACU, TN, UA |  |
 |  | 2012/2013 | frei |  | CN |  |
 |  | 2019 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, ME, MX, PE, RS, SACU, SG, UA |  |
-|  | 2091 |  | 2.25 | IL, TR |  |
-|  | 2092 |  | 2.25 | IL, TR |  |
+|  | 2091 |  | 2.25 | TR |  |
+|  | 2092 |  | 2.25 | TR |  |
 |  |  | frei |  | CN |  |
-|  | 2099 |  | 2.25 | IL, TR |  |
-|  |  | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, MA, ME, PE, RS, SACU, UA |  |
+|  | 2099 |  | 2.25 | TR |  |
+|  |  | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, IL, JO, JP, KR, LB, MA, ME, PE, RS, SACU, UA |  |
 |  | 3112 | frei |  | CN, EC |  |
 |  | 3113 | frei |  | CN |  |
 |  | 3119 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, ME, MX, PE, RS, SACU, SG, UA |  |
-|  | 3191 |  | 4.50 | IL, TR |  |
-|  | 3192 |  | 4.50 | IL, TR, UA |  |
+|  | 3191 |  | 4.50 | TR |  |
+|  | 3192 |  | 4.50 | TR, UA |  |
 |  |  | frei |  | CN |  |
 |  | 3199 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, IL, JO, JP, KR, LB, MA, ME, MX, PE, RS, SACU, TR, UA |  |
 |  | 3212 | frei |  | CN, EC |  |
@@ -1016,11 +1007,8 @@ Anhang 2
 |  | 3219 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, MA, ME, MX, PE, RS, SACU, UA |  |
 |  | 3292 | frei |  | CN |  |
 |  | 3299 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, MA, ME, PE, RS, SACU, UA |  |
-|  | 3311 |  | 0.90 | IL |  |
-|  | 3312 |  | 0.90 | IL |  |
-|  |  | frei |  | CN, EC |  |
-|  | 3313 |  | 0.90 | IL |  |
-|  |  | frei |  | CN |  |
+|  | 3312 | frei |  | CN, EC |  |
+|  | 3313 | frei |  | CN |  |
 |  | 3319 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, IL, JO, JP, KR, LB, MA, ME, MX, PE, RS, SACU, UA |  |
 |  | 3392 | frei |  | CN |  |
 |  | 3399 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, MA, ME, PE, RS, SACU, UA |  |
@@ -1057,55 +1045,55 @@ Anhang 2
 |  | 9029 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, ME, MX, PE, RS, SACU, SG, UA |  |
 |  | 9082 | frei |  | CN |  |
 |  | 9089 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, MA, ME, PE, PH, RS, SACU, UA |  |
-| 0714. | 1010 |  | 0.15 | IL, TR |  |
+| 0714. | 1010 |  | 0.15 | TR |  |
 |  |  |  | 0.75 | MA |  |
-|  | 1090 | 0.60 |  | IL, TR |  |
+|  | 1090 | 0.60 |  | TR |  |
 |  |  |  | 0.75 | MA |  |
 |  |  | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, LB, ME, PE, PH, RS, SACU, UA |  |
 |  | 2010 |  | 0.75 | MA |  |
 |  | 2090 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, LB, ME, MX, PE, RS, SACU, UA |  |
 |  |  |  | 0.75 | MA, PS |  |
-|  | 3010 |  | 0.15 | IL, TR |  |
+|  | 3010 |  | 0.15 | TR |  |
 |  |  |  | 0.75 | MA |  |
-|  | 3090 | 0.60 |  | IL, TR |  |
+|  | 3090 | 0.60 |  | TR |  |
 |  |  |  | 0.75 | EC, MA |  |
 |  |  | frei |  | AL, BA, CAS, CL, CN, CO, EG, GCC, GE, HK, JP, KR, LB, ME, PE, PH, RS, SACU, UA |  |
-|  | 4010 |  | 0.15 | IL, TR |  |
+|  | 4010 |  | 0.15 | TR |  |
 |  |  |  | 0.75 | MA |  |
-|  | 4090 | 0.60 |  | IL, TR |  |
+|  | 4090 | 0.60 |  | TR |  |
 |  |  |  | 0.75 | EC, MA |  |
 |  |  | frei |  | AL, BA, CAS, CL, CN, CO, EG, GCC, GE, HK, JP, KR, LB, ME, PE, RS, SACU, UA |  |
-|  | 5010 |  | 0.15 | IL, TR |  |
+|  | 5010 |  | 0.15 | TR |  |
 |  |  |  | 0.75 | MA |  |
-|  | 5090 | 0.60 |  | IL, TR |  |
+|  | 5090 | 0.60 |  | TR |  |
 |  |  |  | 0.75 | EC, MA |  |
 |  |  | frei |  | AL, BA, CAS, CL, CN, CO, EG, GCC, GE, HK, JP, KR, LB, ME, PE, RS, SACU, UA |  |
-|  | 9020 |  | 0.15 | IL, TR |  |
+|  | 9020 |  | 0.15 | TR |  |
 |  |  |  | 0.75 | MA |  |
-|  | 9080 | 0.60 |  | IL, TR |  |
+|  | 9080 | 0.60 |  | TR |  |
 |  |  |  | 0.75 | EC, MA |  |
 |  |  | frei |  | AL, BA, CAS, CL, CN, CO, EG, GCC, GE, HK, JP, KR, LB, ME, PE, PH, RS, SACU, UA |  |
-| 0801. | 1100 | frei |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
-|  | 1200 | frei |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MX, PE, RS, SACU, SG, TR |  |
-|  | 1900 | frei |  | AL, BA, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MX, PE, PH, RS, SACU, SG, TR |  |
-|  | 2100/2200 | frei |  | AL, BA, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MX, PE, RS, SACU, SG, TR |  |
-|  | 3100 | frei |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MX, PE, RS, SACU, SG, TR |  |
-|  | 3200 | frei |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
-| 0802. | 1100 | frei |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MX, PE, PS, RS, SACU, TN, TR, UA |  |
+| 0801. | 1100 | frei |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
+|  | 1200 | frei |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MX, PE, RS, SACU, SG, TR |  |
+|  | 1900 | frei |  | AL, BA, CL, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MX, PE, PH, RS, SACU, SG, TR |  |
+|  | 2100/2200 | frei |  | AL, BA, CL, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MX, PE, RS, SACU, SG, TR |  |
+|  | 3100 | frei |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MX, PE, RS, SACU, SG, TR |  |
+|  | 3200 | frei |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
+| 0802. | 1100 | frei |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MX, PE, PS, RS, SACU, TN, TR, UA |  |
 |  |  | frei |  | MA | für die menschliche Ernährung |
-|  | 1200 | frei |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MX, PE, PH, PS, RS, SACU, TN, TR, UA |  |
+|  | 1200 | frei |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MX, PE, PH, PS, RS, SACU, TN, TR, UA |  |
 |  |  | frei |  | MA | für die menschliche Ernährung |
 |  | 2120 | frei |  | CN |  |
-|  | 2190 | frei |  | CL | jährliches Zollkontingent von 100 t (Tarif-Nrn. 0802.2190 und 2290) |
-|  |  | frei |  | SACU | jährliches Zollkontingent von 100 t (Tarif-Nrn. 0802.2190 und 2290) |
+|  | 2190 | frei |  | CL | jährliches Zollkontingent von 100 t <br>(Tarif-Nrn. 0802.2190 und 2290) |
+|  |  | frei |  | SACU | jährliches Zollkontingent von 100 t <br>(Tarif-Nrn. 0802.2190 und 2290) |
 |  |  | frei |  | BA, CN |  |
 |  | 2210 |  | 12.— | TR |  |
 |  | 2220 |  | 12.— | TR |  |
 |  |  | frei |  | CN |  |
 |  | 2290 | frei |  | BA, CN, CO, EC, GE, PE, PH, TR |  |
 |  |  | frei |  | MA, SG | für die menschliche Ernährung |
-|  |  | frei |  | CL | jährliches Zollkontingent von 100 t (Tarif-Nrn. 0802.2190 und 2290) |
-|  |  | frei |  | SACU | jährliches Zollkontingent von 100 t (Tarif-Nrn. 0802.2190 und 2290) |
+|  |  | frei |  | CL | jährliches Zollkontingent von 100 t <br>(Tarif-Nrn. 0802.2190 und 2290) |
+|  |  | frei |  | SACU | jährliches Zollkontingent von 100 t <br>(Tarif-Nrn. 0802.2190 und 2290) |
 |  | 3120 | frei |  | CN |  |
 |  | 3190 | frei |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MX, PE, RS, SACU, UA |  |
 |  |  | frei |  | MA, SG | für die menschliche Ernährung |
@@ -1115,38 +1103,38 @@ Anhang 2
 |  | 3290 | frei |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MX, PE, RS, SACU, TR, UA |  |
 |  |  | frei |  | MA, SG | für die menschliche Ernährung |
 |  | 4100/4200 | frei |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MX, PE, RS, SACU, SG, UA |  |
-|  | 5100/5200 | frei |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MX, PE, RS, SACU, SG, TR, UA |  |
+|  | 5100/5200 | frei |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MX, PE, RS, SACU, SG, TR, UA |  |
 |  |  | frei |  | MA | für die menschliche Ernährung |
-|  | 6100/9030 | frei |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MX, PE, RS, SACU, SG, TR, UA |  |
+|  | 6100/9030 | frei |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MX, PE, RS, SACU, SG, TR, UA |  |
 |  | 9090 | frei |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MX, PE, RS, SACU, UA |  |
 | 0803. | 1000 | frei |  | CN, CO, CR, EC, GCC, GE, GT, MX, PE, PH |  |
 |  | 9000 | frei |  | CAS, CN, CO, EC, GCC, GE, MX, PE, PH |  |
 | 0804. | 1000 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MX, PE, PH, RS, SACU, SG, TN, TR, UA |  |
 |  | 2010 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
-|  | 2020 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JO, JP, KR, LB, MA, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
-|  | 3000 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JP, KR, LB, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
+|  | 2020 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
+|  | 3000 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, LB, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
 |  | 4000 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JP, KR, LB, MA, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
 |  | 5000 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
-| 0805. | 1000 |  | 5.— | IL, MA, PS, TR |  |
+| 0805. | 1000 |  | 5.— | MA, PS, TR |  |
 |  |  | 2.— |  | CL, JO, JP, KR |  |
-|  |  | frei |  | AL, BA, CN, CO, EC, EG, GE, HK, LB, ME, MX, PA, PE, PH, RS, SACU, TN |  |
-|  | 2100 |  | 5.— | IL, MA, PS, TR |  |
+|  |  | frei |  | AL, BA, CN, CO, EC, EG, GE, HK, IL, LB, ME, MX, PA, PE, PH, RS, SACU, TN |  |
+|  | 2100 |  | 5.— | MA, PS, TR |  |
 |  |  | 2.— |  | CL, JO, JP, KR |  |
-|  |  | frei |  | AL, BA, CN, CO, EC, EG, GE, HK, LB, ME, MX, PA, PE, PH, RS, SACU, TN |  |
-|  | 2200 |  | 5.— | IL, MA, PS, TR |  |
+|  |  | frei |  | AL, BA, CN, CO, EC, EG, GE, HK, IL, LB, ME, MX, PA, PE, PH, RS, SACU, TN |  |
+|  | 2200 |  | 5.— | MA, PS, TR |  |
 |  |  | 2.— |  | CL, JO, JP, KR |  |
-|  |  | frei |  | AL, BA, CN, CO, EC, EG, GE, HK, LB, ME, MX, PA, PE, PH, RS, SACU, TN |  |
-|  | 2900 |  | 5.— | IL, MA, PS, TR |  |
+|  |  | frei |  | AL, BA, CN, CO, EC, EG, GE, HK, IL, LB, ME, MX, PA, PE, PH, RS, SACU, TN |  |
+|  | 2900 |  | 5.— | MA, PS, TR |  |
 |  |  | 2.— |  | CL, JO, JP, KR |  |
-|  |  | frei |  | AL, BA, CN, CO, EC, EG, GE, HK, LB, ME, MX, PA, PE, PH, RS, SACU, TN |  |
-|  | 4000 |  | 1.50 | IL, PS, TR |  |
-|  |  | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JO, JP, KR, LB, MA, ME, MX, PE, PH, RS, SACU, SG, UA |  |
-|  | 5000 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MX, PE, PH, RS, SACU, SG, TN, TR, UA |  |
-|  | 9000 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JO, JP, KR, LB, ME, MX, PE, PH, RS, SACU, UA |  |
+|  |  | frei |  | AL, BA, CN, CO, EC, EG, GE, HK, IL, LB, ME, MX, PA, PE, PH, RS, SACU, TN |  |
+|  | 4000 |  | 1.50 | PS, TR |  |
+|  |  | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MX, PE, PH, RS, SACU, SG, UA |  |
+|  | 5000 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JO, JP, KR, LB, MA, ME, MX, PE, PH, RS, SACU, SG, TN, TR, UA |  |
+|  | 9000 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, ME, MX, PE, PH, RS, SACU, UA |  |
 | 0806. | 1011 | 10.— |  | PS |  |
 |  |  | frei |  | ME | 15.7.–31.8.: jährliches Zollkontingent von 100 t |
 |  |  | frei |  | JP | «Geschenkfrüchte»: jährliches Zollkontingent von 50 t |
-|  |  | frei |  | CO, EC |  |
+|  |  | frei |  | CO, EC, IL |  |
 |  |  | 6.— |  | CN |  |
 |  | 1012 | 15.— |  | PS |  |
 |  |  | frei |  | MX | 1.5.–14.7. |
@@ -1157,14 +1145,14 @@ Anhang 2
 |  |  | frei |  | EG | 1.1.–14.7.: jährliches Zollkontingent von 1200 t |
 |  |  | frei |  | JP | «Geschenkfrüchte»: jährliches Zollkontingent von 50 t |
 |  |  | frei |  | PE | 1.12.–14.7. |
-|  |  | frei |  | CO, EC |  |
+|  |  | frei |  | CO, EC, IL |  |
 |  |  | frei |  | ME | 1.6.–14.7.: jährliches Zollkontingent von 100 t |
 |  |  | frei |  | BA | jährliches Zollkontingent von 500 t |
 |  |  | 9.— |  | CN |  |
 |  | 1021 | frei |  | CN |  |
-|  | 2000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EG, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MX, PE, PS, RS, SACU, TN, TR, UA |  |
+|  | 2000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EG, GCC, GE, HK, JO, JP, KR, LB, MA, ME, MX, PE, PS, RS, SACU, TN, TR, UA |  |
 | 0807. | 1100/1900 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, RS, SACU, TN, TR, UA |  |
-|  | 2000 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JP, KR, LB, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
+|  | 2000 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, LB, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
 | 0808. | 1011 | frei |  | AL, BA, CN, CO, GE, HK, MA, ME, MK, RS, SACU, UA |  |
 |  |  |  | 2.— | CL, EC, KR, LB, PE |  |
 |  | 1021 | frei |  | AL, BA, CN, CO, GE, HK, JP, MA, ME, MK, RS, SACU, UA |  |
@@ -1191,9 +1179,9 @@ Anhang 2
 |  | 4031/4032 | 2.50 |  | MA, MK |  |
 |  |  |  | 2.50 | AL, BA, CL, CO, EC, EG, KR, LB, ME, PE, RS, SACU |  |
 |  |  | frei |  | CN, GE, HK, JP, UA |  |
-| 0809. | 1011/1018 | frei |  | AL, BA, CAS, CL, CN, GE, HK, JP, MA, ME, MK, MX, PS, RS, SACU, SG, TN, TR, UA |  |
+| 0809. | 1011/1018 | frei |  | AL, BA, CAS, CL, CN, GE, HK, IL, JP, MA, ME, MK, MX, PS, RS, SACU, SG, TN, TR, UA |  |
 |  |  |  | 3.— | CO, EC, EG, KR, LB, PE |  |
-|  | 1091/1098 | frei |  | AL, BA, CAS, CL, CN, GE, HK, JP, MA, ME, MK, MX, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 1091/1098 | frei |  | AL, BA, CAS, CL, CN, GE, HK, IL, JP, MA, ME, MK, MX, PS, RS, SACU, SG, TN, TR, UA |  |
 |  |  |  | 5.— | CO, EC, EG, KR, LB, PE |  |
 |  | 2110 | frei |  | AL, BA, CA, CL, CN, GE, HK, JP, MA, ME, MK, RS, SACU, UA |  |
 |  |  |  | 3.— | CO, EC, EG, KR, LB, PE |  |
@@ -1206,11 +1194,11 @@ Anhang 2
 |  | 3010 | frei |  | EG | jährliches Zollkontingent von 500 t <br>(Tarif-Nrn. 0809.3010 und 3020) |
 |  |  | frei |  | BA, ME | jährliches Zollkontingent von 200 t <br>(Tarif-Nrn. 0809.3010 und 3020) |
 |  |  | frei |  | JP | «Geschenkfrüchte»: jährliches Zollkontingent von 50 t |
-|  |  | frei |  | CN |  |
+|  |  | frei |  | CN, IL |  |
 |  | 3020 | frei |  | EG | jährliches Zollkontingent von 500 t <br>(Tarif-Nrn. 0809.3010 und 3020) |
 |  |  | frei |  | BA, ME | jährliches Zollkontingent von 200 t <br>(Tarif-Nrn. 0809.3010 und 3020) |
 |  |  | frei |  | JP | «Geschenkfrüchte»: jährliches Zollkontingent von 50 t |
-|  |  | frei |  | CN, EC |  |
+|  |  | frei |  | CN, EC, IL |  |
 |  | 4012/4013 | frei |  | AL, BA, CAS, CL, CN, GE, HK, IL, JO, JP, MA, ME, MK, MX, PS, RS, SACU, TR, UA |  |
 |  |  |  | 3.— | CO, EC, EG, GCC, KR, LB, PE |  |
 |  | 4015 | frei |  | AL, BA, CAS, CL, CN, GE, HK, IL, JO, JP, MA, ME, MK, MX, PS, RS, SACU, TR, UA |  |
@@ -1232,11 +1220,11 @@ Anhang 2
 |  |  | 5.— |  | JP |  |
 |  | 4000 | frei |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, LB, MA, ME, MX, PE, PH, RS, SACU, SG, UA |  |
 |  | 5000 | frei |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, LB, MA, ME, MX, PE, PH, RS, SACU, UA |  |
-|  | 6000 | frei |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, MA, ME, MK, MX, PE, PH, RS, SACU, SG, TR, UA |  |
+|  | 6000 | frei |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, LB, MA, ME, MK, MX, PE, PH, RS, SACU, SG, TR, UA |  |
 |  | 7000 | frei |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, RS, SACU, SG |  |
 |  | 9092 | frei |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, MA, ME, MK, MX, PE, PH, RS, SACU, SG, TN, TR, UA |  |
-|  | 9098 | frei |  | IL, TN | Granatäpfel |
-|  |  | frei |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, RS, SACU, SG |  |
+|  | 9098 | frei |  | TN | Granatäpfel |
+|  |  | frei |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, RS, SACU, SG |  |
 | 0811. | 1000 |  | 22.50 | MA, MX | für die industrielle Weiterverarbeitung, ohne Zusatz von Zucker oder anderen Süssstoffen |
 |  |  | 15.50 |  | BA, CL, RS | für die industrielle Weiterverarbeitung, ohne Zusatz von Zucker oder anderen Süssstoffen |
 |  |  | 15.50 |  | CO, CR, JP, KR, PE, SACU |  |
@@ -1255,18 +1243,18 @@ Anhang 2
 |  |  | frei |  | GE | für die industrielle Weiterverarbeitung, ohne Zusatz von Zucker oder anderen Süssstoffen |
 |  |  | 15.— |  | EC |  |
 |  | 9010 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, JP, KR, MA, ME, PE, PH, RS, SACU |  |
-|  | 9021/9029 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JP, KR, MA, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
+|  | 9021/9029 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, MA, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
 |  | 9090 | frei |  | MA, MK, SG | für die industrielle Weiterverarbeitung, ohne Zusatz von Zucker oder anderen Süssstoffen |
 |  |  | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, JP, KR, ME, MX, PE, PH, RS, SACU |  |
 | 0812. | 1000 | frei |  | CN |  |
-|  | 9010 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JP, KR, MA, ME, MX, PE, RS, SACU, SG, TR, UA |  |
+|  | 9010 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, MA, ME, MX, PE, RS, SACU, SG, TR, UA |  |
 |  | 9080 |  | 2.— | MA, MX | Erdbeeren |
-|  |  |  | 5.— | IL, TN | Zitrusfrüchte |
+|  |  |  | 5.— | TN | Zitrusfrüchte |
 |  |  |  | 5.— | MA | Zitrusfrüchte; Himbeeren, Johannisbeeren |
 |  |  |  | 5.— | MX |  |
 |  |  | 6.50 |  | AL, CL, EG, RS, SACU | Erdbeeren |
 |  |  | 3.50 |  | AL, CL, CO, EG, KR, PE, RS, SACU | andere als Erdbeeren |
-|  |  | frei |  | CN, EC |  |
+|  |  | frei |  | CN, EC, IL |  |
 | 0813. | 1000 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GE, IL, JP, LB, MA, ME, MK, MX, PE, RS, SACU, SG, TN, TR, UA |  |
 |  | 2010/2090 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, LB, MA, ME, MX, PE, PH, RS, SACU, SG, UA |  |
 |  | 3000 |  | 9.— | MK |  |
@@ -1278,8 +1266,8 @@ Anhang 2
 |  | 4019 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, LB, ME, MX, PE, PH, RS, SACU, SG, UA |  |
 |  | 4020 | frei |  | CN |  |
 |  | 4089 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, LB, ME, MX, PE, PH, RS, SACU, SG, UA |  |
-|  | 4092 |  | 8.— | IL, TR | tropische Früchte |
-|  | 4099 |  | 8.— | IL, MK, TR | tropische Früchte |
+|  | 4092 |  | 8.— | TR | tropische Früchte |
+|  | 4099 |  | 8.— | MK, TR | tropische Früchte |
 |  |  | frei |  | JP, KR | Persimonen |
 |  |  | 2.— |  | CO, EG, KR, LB, PE, SACU | tropische Früchte |
 |  |  | frei |  | CN, EC, PH |  |
@@ -1288,8 +1276,8 @@ Anhang 2
 |  |  | 1.— |  | AL, RS |  |
 |  |  | frei |  | PE | tropische Früchte enthaltend |
 |  |  | frei |  | CN, EC, GE |  |
-|  | 5021 |  | 2.— | IL, JP, TR | tropische Früchte enthaltend |
-|  | 5029 |  | 2.— | IL, TR | tropische Früchte enthaltend |
+|  | 5021 |  | 2.— | JP, TR | tropische Früchte enthaltend |
+|  | 5029 |  | 2.— | TR | tropische Früchte enthaltend |
 |  |  |  | 2.40 | MK |  |
 |  |  | 1.— |  | CO, EG, JP, KR, LB, SACU | tropische Früchte enthaltend |
 |  |  | 1.— |  | AL, RS |  |
@@ -1298,36 +1286,33 @@ Anhang 2
 |  | 5089 | frei |  | CN |  |
 |  | 5099 | frei |  | CN, PH |  |
 | 0814. | 0000 | frei |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JO, JP, KR, MA, ME, MX, PE, RS, SACU, SG, TN, TR, UA |  |
-| 0901. | 1100 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  | 1200 |  | 21.— | IL |  |
-|  |  | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  | 2100 |  | 35.— | IL |  |
-|  |  | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  | 2200 |  | 35.— | IL |  |
-|  |  | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  | 9011 | frei |  | AL, CA, CL, EG, GCC, JP, KR, PS, RS, SACU, SG, TR |  |
-|  | 9019 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  | 9020 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-| 0902. | 1000/4000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+| 0901. | 1100 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 1200 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 2100 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 2200 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 9011 | frei |  | AL, CA, CL, GCC, JP, KR, PS, RS, SACU, SG, TR |  |
+|  | 9019 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 9020 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+| 0902. | 1000/4000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 | 0903. | 0000 | frei |  | CA, CAS, CL, CN, EC, GCC, GE, JP, KR, LB, MX, SACU, SG, TR, UA |  |
 | 0904. | 1100/1200 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
 |  | 2100/2200 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, RS, SACU, SG, TR, UA |  |
-| 0905. | 1000/2000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MX, PE, RS, SACU, SG, TR, UA |  |
-| 0906. | 1100/1900 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JP, KR, ME, MX, PE, RS, SACU, SG, TR, UA |  |
-|  | 2000 | frei |  | AL, BA, CAS, CL, CN, CO, EG, GCC, GE, HK, IL, JP, KR, ME, PE, RS, SACU, SG, TR, UA |  |
-| 0907. | 1000/2000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JP, KR, ME, MX, PE, RS, SACU, SG, TR, UA |  |
-| 0908. | 1100 | frei |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
-|  | 1200 | frei |  | AL, BA, CAS, CL, CN, CO, GCC, GE, HK, IL, JP, KR, ME, PE, PH, RS, SACU, TR, UA |  |
-|  | 2100 | frei |  | AL, BA, CAS, CN, CO, EC, GCC, GE, HK, IL, JP, KR, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
-|  | 2200 | frei |  | AL, BA, CAS, CN, CO, GCC, GE, HK, IL, JP, KR, ME, PE, PH, RS, SACU, TR, UA |  |
-|  | 3100 | frei |  | AL, BA, CAS, CN, CO, EC, GCC, GE, HK, IL, JP, KR, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
-|  | 3200 | frei |  | AL, BA, CAS, CN, CO, GCC, GE, HK, IL, JP, KR, ME, PE, PH, RS, SACU, TR, UA |  |
+| 0905. | 1000/2000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MX, PE, RS, SACU, SG, TR, UA |  |
+| 0906. | 1100/1900 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, ME, MX, PE, RS, SACU, SG, TR, UA |  |
+|  | 2000 | frei |  | AL, BA, CAS, CL, CN, CO, EG, GCC, GE, HK, JP, KR, ME, PE, RS, SACU, SG, TR, UA |  |
+| 0907. | 1000/2000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, ME, MX, PE, RS, SACU, SG, TR, UA |  |
+| 0908. | 1100 | frei |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
+|  | 1200 | frei |  | AL, BA, CAS, CL, CN, CO, GCC, GE, HK, JP, KR, ME, PE, PH, RS, SACU, TR, UA |  |
+|  | 2100 | frei |  | AL, BA, CAS, CN, CO, EC, GCC, GE, HK, JP, KR, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
+|  | 2200 | frei |  | AL, BA, CAS, CN, CO, GCC, GE, HK, JP, KR, ME, PE, PH, RS, SACU, TR, UA |  |
+|  | 3100 | frei |  | AL, BA, CAS, CN, CO, EC, GCC, GE, HK, JP, KR, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
+|  | 3200 | frei |  | AL, BA, CAS, CN, CO, GCC, GE, HK, JP, KR, ME, PE, PH, RS, SACU, TR, UA |  |
 | 0909. | 2100/2200 | frei |  | AL, BA, CAS, CN, CO, EG, GCC, GE, HK, IL, JP, KR, LB, MA, ME, MX, PE, RS, SACU, SG, TR, UA |  |
-|  | 3100/6110 | frei |  | AL, BA, CAS, CL, CN, CO, EG, GCC, GE, HK, IL, JP, KR, LB, ME, MX, PE, RS, SACU, SG, TR, UA |  |
-|  | 6120 | frei |  | AL, BA, CAS, CL, CN, CO, EG, GCC, GE, HK, IL, JP, KR, LB, ME, PE, RS, SACU, TR, UA |  |
+|  | 3100/6110 | frei |  | AL, BA, CAS, CL, CN, CO, EG, GCC, GE, HK, JP, KR, LB, ME, MX, PE, RS, SACU, SG, TR, UA |  |
+|  | 6120 | frei |  | AL, BA, CAS, CL, CN, CO, EG, GCC, GE, HK, JP, KR, LB, ME, PE, RS, SACU, TR, UA |  |
 |  |  | frei |  | MX, SG | Fenchelfrüchte; Wacholderbeeren |
-|  | 6210 | frei |  | AL, BA, CAS, CL, CN, CO, EG, GCC, GE, HK, IL, JP, KR, LB, ME, MX, PE, RS, SACU, SG, TR, UA |  |
-|  | 6220 | frei |  | AL, BA, CAS, CL, CN, CO, EG, GCC, GE, HK, IL, JP, KR, LB, ME, PE, RS, SACU, TR, UA |  |
+|  | 6210 | frei |  | AL, BA, CAS, CL, CN, CO, EG, GCC, GE, HK, JP, KR, LB, ME, MX, PE, RS, SACU, SG, TR, UA |  |
+|  | 6220 | frei |  | AL, BA, CAS, CL, CN, CO, EG, GCC, GE, HK, JP, KR, LB, ME, PE, RS, SACU, TR, UA |  |
 |  |  | frei |  | MX, SG | Fenchelfrüchte; Wacholderbeeren |
 | 0910. | 1100/1200 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JP, KR, LB, ME, PE, RS, SACU, TR, UA |  |
 |  | 2000 | frei |  | AL, BA, CAS, CN, CO, EC, EG, GCC, GE, IL, JP, KR, LB, MA, ME, PE, RS, SACU, TR, UA |  |
@@ -1356,22 +1341,22 @@ Anhang 2
 |  | 9021 | frei |  | PH |  |
 |  | 9040 | frei |  | CN, PH |  |
 |  | 9090 | frei |  | AL, BA, CN, CO, EC, GE, HK, KR, ME, PE, PH, RS, UA |  |
-| 1006. | 1010 |  | 0.60 | IL, TR |  |
+| 1006. | 1010 |  | 0.60 | TR |  |
 |  |  | frei |  | CN |  |
-|  | 1021/1029 |  | 0.60 | IL, TR |  |
-|  | 1090 | frei |  | AL, BA, CN, EC, EG, GE, HK, IL, KR, LB, ME, PH, RS, SACU, TR |  |
-|  | 2010 |  | 0.60 | IL, TR |  |
+|  | 1021/1029 |  | 0.60 | TR |  |
+|  | 1090 | frei |  | AL, BA, CN, EC, EG, GE, HK, KR, LB, ME, PH, RS, SACU, TR |  |
+|  | 2010 |  | 0.60 | TR |  |
 |  |  | frei |  | CN |  |
-|  | 2021/2029 |  | 0.60 | IL, TR |  |
-|  | 2090 | frei |  | AL, BA, CAS, CN, CO, EC, EG, GE, HK, IL, KR, LB, ME, PE, RS, SACU, TR |  |
-|  | 3010 |  | 3.— | CO, IL, PE, TR |  |
+|  | 2021/2029 |  | 0.60 | TR |  |
+|  | 2090 | frei |  | AL, BA, CAS, CN, CO, EC, EG, GE, HK, KR, LB, ME, PE, RS, SACU, TR |  |
+|  | 3010 |  | 3.— | CO, PE, TR |  |
 |  |  | frei |  | CN |  |
-|  | 3021/3029 |  | 3.— | IL, TR |  |
-|  | 3090 | frei |  | AL, BA, CN, CO, CR, EC, EG, GE, HK, IL, LB, ME, MK, PA, PE, PH, RS, SACU, TR |  |
-|  | 4010 |  | 3.— | CO, IL, PE, TR |  |
+|  | 3021/3029 |  | 3.— | TR |  |
+|  | 3090 | frei |  | AL, BA, CN, CO, CR, EC, EG, GE, HK, LB, ME, MK, PA, PE, PH, RS, SACU, TR |  |
+|  | 4010 |  | 3.— | CO, PE, TR |  |
 |  |  | frei |  | CN |  |
-|  | 4021/4029 |  | 3.— | IL, TR |  |
-|  | 4090 | frei |  | AL, BA, CN, CO, CR, EC, EG, GE, HK, IL, LB, ME, PA, PE, PH, RS, SACU, TR |  |
+|  | 4021/4029 |  | 3.— | TR |  |
+|  | 4090 | frei |  | AL, BA, CN, CO, CR, EC, EG, GE, HK, LB, ME, PA, PE, PH, RS, SACU, TR |  |
 | 1007. | 1000 | frei |  | CN, CO, CR, GE, JP, KR, PE, UA |  |
 |  | 9010 | frei |  | CN |  |
 |  | 9021 |  | 1.90 | CN |  |
@@ -1421,9 +1406,9 @@ Anhang 2
 |  | 1310 | frei |  | CN |  |
 |  | 1911 | frei |  | CN |  |
 |  | 1921 | frei |  | CN |  |
-|  | 1931 |  | 0.50 | IL, TR |  |
+|  | 1931 |  | 0.50 | TR |  |
 |  |  | frei |  | CN |  |
-|  | 1932 |  | 0.50 | IL, TR |  |
+|  | 1932 |  | 0.50 | TR |  |
 |  | 1939 |  | 6.50 | CN |  |
 |  | 1991 | frei |  | CN |  |
 |  | 2011 | frei |  | CN |  |
@@ -1452,10 +1437,9 @@ Anhang 2
 |  | 2011 | 27.— |  | CN |  |
 |  | 2090 | 45.90 |  | CN |  |
 | 1106. | 1090 | frei |  | CN, CO, EC, GE, PE, SACU |  |
-|  | 2010 |  | 1.— | IL, TR |  |
-|  | 2090 | frei |  | AL, BA, CAS, CN, CO, EC, GE, HK, IL, KR, ME, PE, RS, SACU, TR |  |
+|  | 2010 |  | 1.— | TR |  |
+|  | 2090 | frei |  | AL, BA, CAS, CN, CO, EC, GE, HK, KR, ME, PE, RS, SACU, TR |  |
 |  | 3090 | frei |  | TR | Bananenmehl; von Haselnüssen |
-|  |  | frei |  | IL | Bananenmehl |
 |  |  | frei |  | AL, BA, CN, CO, EC, GE, HK, JP, KR, LB, ME, PE, PH, RS, SACU |  |
 | 1107. | 1011 | frei |  | CN |  |
 |  | 1019 | frei |  | CN, CO, CR, PE |  |
@@ -1465,39 +1449,39 @@ Anhang 2
 |  | 2019 | frei |  | CN, CO, CR, PE |  |
 |  | 2091 | frei |  | CN |  |
 |  | 2099 | frei |  | CN |  |
-| 1108. | 1110 |  | 5.— | CO, IL, PE, TR, UA |  |
+| 1108. | 1110 |  | 5.— | CO, PE, TR, UA |  |
 |  |  | frei |  | CN |  |
-|  | 1120 |  | 5.— | IL, TR |  |
-|  | 1190 | frei |  | AL, BA, CAS, CO, EC, GCC, GE, HK, IL, JP, KR, ME, PE, RS, SACU, TR, UA |  |
+|  | 1120 |  | 5.— | TR |  |
+|  | 1190 | frei |  | AL, BA, CAS, CO, EC, GCC, GE, HK, JP, KR, ME, PE, RS, SACU, TR, UA |  |
 |  |  | 2.40 |  | CN |  |
-|  | 1210 |  | 5.— | CO, IL, PE, TR, UA |  |
+|  | 1210 |  | 5.— | CO, PE, TR, UA |  |
 |  |  | frei |  | CN |  |
-|  | 1220 |  | 5.— | IL, TR |  |
-|  | 1290 | frei |  | AL, BA, CAS, CN, CO, EC, EG, GCC, GE, HK, IL, JP, KR, ME, PE, PH, RS, SACU, TR, UA |  |
-|  | 1310 |  | 3.— | CO, IL, PE, TR, UA |  |
+|  | 1220 |  | 5.— | TR |  |
+|  | 1290 | frei |  | AL, BA, CAS, CN, CO, EC, EG, GCC, GE, HK, JP, KR, ME, PE, PH, RS, SACU, TR, UA |  |
+|  | 1310 |  | 3.— | CO, PE, TR, UA |  |
 |  |  | frei |  | CN |  |
-|  | 1320 |  | 3.— | IL, TR |  |
-|  | 1390 | frei |  | AL, BA, CAS, CO, EC, GCC, GE, HK, IL, JP, KR, ME, PE, RS, SACU, TR, UA |  |
+|  | 1320 |  | 3.— | TR |  |
+|  | 1390 | frei |  | AL, BA, CAS, CO, EC, GCC, GE, HK, JP, KR, ME, PE, RS, SACU, TR, UA |  |
 |  |  | 1.60 |  | CN |  |
-|  | 1410 |  | 6.— | CO, IL, PE, TR |  |
+|  | 1410 |  | 6.— | CO, PE, TR |  |
 |  |  | frei |  | CN |  |
-|  | 1420 |  | 6.— | IL, TR |  |
-|  | 1490 | frei |  | AL, BA, CAS, CO, EC, GCC, GE, HK, IL, JP, KR, ME, PE, PH, RS, SACU, TR |  |
+|  | 1420 |  | 6.— | TR |  |
+|  | 1490 | frei |  | AL, BA, CAS, CO, EC, GCC, GE, HK, JP, KR, ME, PE, PH, RS, SACU, TR |  |
 |  |  | 1.60 |  | CN |  |
-|  | 1911 |  | 3.— | CO, IL, PE, TR |  |
+|  | 1911 |  | 3.— | CO, PE, TR |  |
 |  |  | frei |  | CN |  |
-|  | 1912 |  | 3.— | IL, TR |  |
-|  | 1919 | frei |  | AL, BA, CAS, CO, EC, GCC, GE, HK, IL, JP, KR, ME, PE, PH, RS, SACU, TR |  |
+|  | 1912 |  | 3.— | TR |  |
+|  | 1919 | frei |  | AL, BA, CAS, CO, EC, GCC, GE, HK, JP, KR, ME, PE, PH, RS, SACU, TR |  |
 |  |  | 1.60 |  | CN |  |
-|  | 1991 |  | 5.— | CO, IL, PE, TR |  |
+|  | 1991 |  | 5.— | CO, PE, TR |  |
 |  |  | frei |  | CN |  |
-|  | 1992 |  | 5.— | IL, TR |  |
-|  | 1999 | frei |  | AL, BA, CAS, CO, EC, GCC, GE, HK, IL, JP, KR, ME, PE, PH, RS, SACU, TR |  |
+|  | 1992 |  | 5.— | TR |  |
+|  | 1999 | frei |  | AL, BA, CAS, CO, EC, GCC, GE, HK, JP, KR, ME, PE, PH, RS, SACU, TR |  |
 |  |  | 2.40 |  | CN |  |
-|  | 2010 |  | 5.— | CO, IL, PE, TR, UA |  |
+|  | 2010 |  | 5.— | CO, PE, TR, UA |  |
 |  |  | frei |  | CN |  |
-|  | 2020 |  | 5.— | IL, TR |  |
-|  | 2090 | frei |  | AL, BA, CAS, CO, EC, GCC, GE, HK, IL, JP, KR, ME, PE, RS, SACU, TR, UA |  |
+|  | 2020 |  | 5.— | TR |  |
+|  | 2090 | frei |  | AL, BA, CAS, CO, EC, GCC, GE, HK, JP, KR, ME, PE, RS, SACU, TR, UA |  |
 |  |  | 2.40 |  | CN |  |
 | 1109. | 0000 | 1.20 |  | CN |  |
 | 1201. | 1000 |  | 0.10 | CO, CR, GT, PE |  |
@@ -1506,27 +1490,27 @@ Anhang 2
 |  | 9091 | frei |  | CN |  |
 |  | 9099 |  | 0.10 | CO, CR, GT, PE |  |
 |  |  |  | 0.05 | CN |  |
-| 1202. | 3000 | frei |  | AL, BA, CA, CAS, EG, IL, ME, RS, SG, TR, UA |  |
+| 1202. | 3000 | frei |  | AL, BA, CA, CAS, EG, ME, RS, SG, TR, UA |  |
 |  |  |  | 0.10 | CO, EC, GCC, GE, JP, KR, PE, SACU |  |
 |  |  |  | 0.05 | CN |  |
 |  | 4123 |  | 5.10 | CN |  |
 |  | 4124 |  | 4.35 | CN |  |
 |  | 4126/4127 |  | 0.05 | CN |  |
-|  | 4191 | frei |  | AL, BA, CA, CAS, CN, CO, EC, EG, GCC, GE, HK, IL, JP, KR, ME, MX, PE, RS, SACU, SG, TR, UA |  |
-|  | 4199 | frei |  | AL, BA, CA, CAS, EG, IL, ME, RS, SG, TR, UA |  |
+|  | 4191 | frei |  | AL, BA, CA, CAS, CN, CO, EC, EG, GCC, GE, HK, JP, KR, ME, MX, PE, RS, SACU, SG, TR, UA |  |
+|  | 4199 | frei |  | AL, BA, CA, CAS, EG, ME, RS, SG, TR, UA |  |
 |  |  |  | 0.10 | CO, EC, GCC, GE, JP, KR, PE, SACU |  |
 |  |  |  | 0.05 | CN |  |
 |  | 4223 | frei |  | CN |  |
 |  | 4224 |  | 5.70 | CN |  |
 |  | 4226/4227 |  | 0.05 | CN |  |
-|  | 4291 | frei |  | AL, BA, CA, CAS, CN, CO, EC, EG, GCC, GE, HK, IL, JP, KR, ME, MX, PE, RS, SACU, SG, TR, UA |  |
-|  | 4299 | frei |  | AL, BA, CA, CAS, EG, IL, ME, RS, SG, TR, UA |  |
+|  | 4291 | frei |  | AL, BA, CA, CAS, CN, CO, EC, EG, GCC, GE, HK, JP, KR, ME, MX, PE, RS, SACU, SG, TR, UA |  |
+|  | 4299 | frei |  | AL, BA, CA, CAS, EG, ME, RS, SG, TR, UA |  |
 |  |  |  | 0.10 | CO, EC, GCC, GE, JP, KR, PE, SACU |  |
 |  |  |  | 0.05 | CN |  |
 | 1203. | 0023 |  | 8.30 | CN |  |
 |  | 0024 |  | 7.70 | CN |  |
 |  | 0026/0027 |  | 0.05 | CN |  |
-|  | 0090 | 0.08 |  | IL, TR |  |
+|  | 0090 | 0.08 |  | TR |  |
 |  |  |  | 0.10 | CO, CR, GE, PE, PH |  |
 |  |  |  | 0.05 | CN |  |
 | 1204. | 0023 |  | 5.05 | CN |  |
@@ -1570,20 +1554,20 @@ Anhang 2
 |  | 1024 |  | 5.30 | CN |  |
 |  | 1026 |  | 0.25 | CN |  |
 |  | 1027 |  | 0.30 | CN |  |
-|  | 1091/1099 | frei |  | IL, TR |  |
+|  | 1091/1099 | frei |  | TR |  |
 |  |  |  | 0.10 | GE, JP, KR, LB, SACU |  |
 |  |  |  | 0.05 | CN |  |
-|  | 2100 |  | 0.10 | CO, CR, GE, GT, JP, KR, LB, PE, SACU |  |
+|  | 2100 |  | 0.10 | CO, CR, GE, GT, IL, JP, KR, LB, PE, SACU |  |
 |  |  |  | 0.05 | CN |  |
 |  | 2923 |  | 2.85 | CN |  |
 |  | 2924 |  | 2.15 | CN |  |
 |  | 2926/2927 |  | 0.05 | CN |  |
-|  | 2991/2999 |  | 0.10 | CO, CR, GE, GT, JP, KR, LB, PE, SACU |  |
+|  | 2991/2999 |  | 0.10 | CO, CR, GE, GT, IL, JP, KR, LB, PE, SACU |  |
 |  |  |  | 0.05 | CN |  |
 |  | 3023 |  | 6.40 | CN |  |
 |  | 3024 |  | 5.75 | CN |  |
 |  | 3026/3027 |  | 0.05 | CN |  |
-|  | 3091/3099 | frei |  | IL, TR |  |
+|  | 3091/3099 | frei |  | TR |  |
 |  |  |  | 0.10 | GE, JP, KR, LB, SACU |  |
 |  |  |  | 0.05 | CN |  |
 |  | 4023 |  | 7.10 | CN |  |
@@ -1597,10 +1581,10 @@ Anhang 2
 |  | 5023 |  | 2.85 | CN |  |
 |  | 5024 |  | 2.15 | CN |  |
 |  | 5026/5027 |  | 0.05 | CN |  |
-|  | 5091 | frei |  | CA, IL, TR |  |
+|  | 5091 | frei |  | CA, TR |  |
 |  |  |  | 0.10 | CO, GE, JP, KR, LB, PE, SACU |  |
 |  |  |  | 0.05 | CN |  |
-|  | 5099 | frei |  | IL, TR |  |
+|  | 5099 | frei |  | TR |  |
 |  |  |  | 0.10 | CO, GE, JP, KR, LB, PE, SACU |  |
 |  |  |  | 0.05 | CN |  |
 |  | 6023 |  | 3.55 | CN |  |
@@ -1611,7 +1595,7 @@ Anhang 2
 |  | 7023 |  | 7.15 | CN |  |
 |  | 7024 |  | 6.45 | CN |  |
 |  | 7026/7027 |  | 0.05 | CN |  |
-|  | 7091/7099 | frei |  | IL, TR |  |
+|  | 7091/7099 | frei |  | TR |  |
 |  |  |  | 0.10 | CO, GE, JP, KR, LB, PE, SACU |  |
 |  |  |  | 0.05 | CN |  |
 |  | 9114 |  | 5.75 | CN |  |
@@ -1622,7 +1606,7 @@ Anhang 2
 |  | 9923 |  | 5.05 | CN |  |
 |  | 9924 |  | 4.30 | CN |  |
 |  | 9925/9926 |  | 0.05 | CN |  |
-|  | 9927/9929 | frei |  | IL, TR |  |
+|  | 9927/9929 | frei |  | TR |  |
 |  |  |  | 0.10 | CO, CR, GE, GT, JP, KR, LB, PE, SACU |  |
 |  |  |  | 0.05 | CN |  |
 |  | 9984 |  | 7.15 | CN |  |
@@ -1630,40 +1614,40 @@ Anhang 2
 |  | 9986 |  | 0.05 | CN |  |
 |  |  | frei |  | EC |  |
 |  | 9987 |  | 0.05 | CN |  |
-|  | 9988/9989 | frei |  | EC, IL, TR |  |
+|  | 9988/9989 | frei |  | EC, TR |  |
 |  |  |  | 0.10 | CO, CR, GE, GT, JP, KR, LB, PE, SACU |  |
 |  |  |  | 0.05 | CN |  |
 | 1208. | 1090 | frei |  | AL, BA, CO, GE, HK, JP, KR, LB, ME, PE, PH, RS, SACU |  |
 |  |  | 0.50 |  | CN |  |
-|  | 9010 |  | 0.50 | IL, TR |  |
-|  | 9090 |  | 0.50 | IL, TR |  |
+|  | 9010 |  | 0.50 | TR |  |
+|  | 9090 |  | 0.50 | TR |  |
 |  |  | frei |  | AL, BA, CO, GE, HK, JP, KR, LB, ME, PE, PH, RS, SACU |  |
 |  |  | 0.50 |  | CN |  |
 | 1209. | 1090 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, LB, ME, MX, PE, RS, SACU, UA |  |
-|  | 2100 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, IL, JP, KR, LB, ME, PE, RS, SACU, TR, UA |  |
-|  | 2200/2300 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, IL, JP, KR, LB, ME, PE, RS, SACU, TR |  |
-|  | 2400 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, IL, JP, KR, LB, ME, PE, RS, SACU, TR, UA |  |
-|  | 2500 | frei |  | AL, BA, CA, CAS, CN, CO, EC, GCC, GE, IL, JP, KR, ME, PE, RS, SACU, TR, UA |  |
+|  | 2100 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, JP, KR, LB, ME, PE, RS, SACU, TR, UA |  |
+|  | 2200/2300 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, JP, KR, LB, ME, PE, RS, SACU, TR |  |
+|  | 2400 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, JP, KR, LB, ME, PE, RS, SACU, TR, UA |  |
+|  | 2500 | frei |  | AL, BA, CA, CAS, CN, CO, EC, GCC, GE, JP, KR, ME, PE, RS, SACU, TR, UA |  |
 |  | 2912 | frei |  | CN |  |
-|  | 2919 | frei |  | AL, BA, CAS, CN, CO, EC, GCC, GE, IL, JP, KR, ME, PE, RS, SACU, TR, UA |  |
-|  | 2960 | frei |  | AL, BA, CA, CAS, CN, CO, EC, GCC, GE, IL, JP, KR, ME, PE, RS, SACU, TR, UA |  |
+|  | 2919 | frei |  | AL, BA, CAS, CN, CO, EC, GCC, GE, JP, KR, ME, PE, RS, SACU, TR, UA |  |
+|  | 2960 | frei |  | AL, BA, CA, CAS, CN, CO, EC, GCC, GE, JP, KR, ME, PE, RS, SACU, TR, UA |  |
 |  | 2970 | frei |  | CN |  |
-|  | 2980 | frei |  | AL, BA, CA, CAS, CN, CO, EC, EG, GCC, GE, IL, JP, KR, LB, ME, PE, RS, SACU, TR, UA |  |
-|  | 2990 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JP, KR, LB, ME, MX, PE, RS, SACU, TR, UA |  |
+|  | 2980 | frei |  | AL, BA, CA, CAS, CN, CO, EC, EG, GCC, GE, JP, KR, LB, ME, PE, RS, SACU, TR, UA |  |
+|  | 2990 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, LB, ME, MX, PE, RS, SACU, TR, UA |  |
 |  | 3000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, LB, ME, MX, PE, RS, SACU, UA |  |
 |  | 9100 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, LB, ME, MX, PE, PH, RS, SACU, UA |  |
 |  | 9912 | frei |  | CN |  |
 |  | 9919 | frei |  | CN |  |
 |  | 9999 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, LB, ME, MX, PE, PH, RS, SACU, SG, UA |  |
 | 1210. | 1000/2000 | frei |  | AL, BA, CAS, CN, CO, EC, GCC, GE, HK, JP, KR, ME, MX, PE, RS, SACU, UA |  |
-| 1211. | 2000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JP, KR, LB, ME, MX, PE, RS, SACU, SG, TR, UA |  |
-|  | 3000/4000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JP, KR, LB, MA, ME, MX, PE, RS, SACU, SG, TR, UA |  |
+| 1211. | 2000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, LB, ME, MX, PE, RS, SACU, SG, TR, UA |  |
+|  | 3000/4000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, LB, MA, ME, MX, PE, RS, SACU, SG, TR, UA |  |
 |  | 5000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, HK, IL, JP, KR, LB, MA, ME, MX, PE, RS, SACU, SG, TR, UA |  |
 |  | 9000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JP, KR, LB, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
 |  |  | frei |  | MA | andere als Süssholzwurzeln |
-| 1212. | 2100 | frei |  | AL, BA, CA, CAS, CL, CN, EC, EG, GCC, GE, HK, IL, JP, KR, LB, MA, ME, MX, PH, RS, SACU, SG, TR, UA |  |
-|  | 2910 |  | 0.50 | IL, MA, TR |  |
-|  | 2990 | frei |  | AL, BA, CA, CAS, CL, CN, EC, EG, GCC, GE, HK, IL, JP, KR, LB, MA, ME, MX, PH, RS, SACU, SG, TR, UA |  |
+| 1212. | 2100 | frei |  | AL, BA, CA, CAS, CL, CN, EC, EG, GCC, GE, HK, JP, KR, LB, MA, ME, MX, PH, RS, SACU, SG, TR, UA |  |
+|  | 2910 |  | 0.50 | MA, TR |  |
+|  | 2990 | frei |  | AL, BA, CA, CAS, CL, CN, EC, EG, GCC, GE, HK, JP, KR, LB, MA, ME, MX, PH, RS, SACU, SG, TR, UA |  |
 |  | 9190 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, LB, ME, MX, PE, RS, SACU, UA |  |
 |  | 9210 | frei |  | AL, BA, CAS, CN, CO, EC, EG, GCC, GE, HK, JP, KR, LB, MA, ME, MX, PE, RS, SACU, SG, TR, UA |  |
 |  | 9299 | frei |  | AL, BA, CAS, CN, CO, EC, EG, GCC, GE, HK, JP, KR, LB, MA, ME, MX, PE, RS, SACU, TR, UA |  |
@@ -1678,63 +1662,62 @@ Anhang 2
 | 1214. | 1090 | frei |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MX, PE, RS, SACU, UA |  |
 |  | 9090 | frei |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MX, PE, RS, SACU, UA |  |
 | 1301. | 2000 | frei |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, ME, MX, PE, RS, SACU, SG |  |
-|  | 9010 | frei |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
-|  | 9080 | frei |  | AL, BA, CAS, CN, CO, EC, GCC, GE, HK, IL, JP, KR, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
+|  | 9010 | frei |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
+|  | 9080 | frei |  | AL, BA, CAS, CN, CO, EC, GCC, GE, HK, JP, KR, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
 |  |  | frei |  | CL | andere als Schellack |
-| 1302. | 1100 | frei |  | CN, EC, EG, GE, IL, JP, MA, MX, SACU, TR, UA |  |
+| 1302. | 1100 | frei |  | CN, EC, EG, GE, JP, MA, MX, SACU, TR, UA |  |
 |  | 1200/1300 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  | 1400 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, HK, JP, KR, LB, ME, MK, MX, PE, PS, RS, SACU, SG, TR, UA |  |
-|  |  | frei |  | IL | für die Zubereitung von Getränken |
-|  | 1900 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  |  | frei |  | IL | für die Zubereitung von Getränken; von Pyrethrum oder von rotenonhaltigen Wurzeln |
+|  | 1400 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, HK, IL, JP, KR, LB, ME, MK, MX, PE, PS, RS, SACU, SG, TR, UA |  |
+|  | 1900 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  |  | frei |  | MA | von Pyrethrum oder von rotenonhaltigen Wurzeln |
-|  | 2011 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, UA |  |
+|  | 2011 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, UA |  |
 |  | 2019 |  | 26.— | MX |  |
-|  |  | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
-|  | 2021/2029 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, UA |  |
-|  | 2090 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  | 3100/3900 | frei |  | IL, JO, MA, TN | chemisch modifiziert |
-|  |  | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-| 1401. | 1000/9000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-| 1404. | 2010/2090 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-|  | 9080 | frei |  | MA | pflanzliche Stoffe der hauptsächlich zur Herstellung von Besen oder Bürsten verwendeten Art (z.B. Sorgho, Piassava, Reiswurzel, Istel) |
+|  |  | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
+|  | 2021/2029 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, UA |  |
+|  | 2090 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 3100/3900 | frei |  | JO, MA, TN | chemisch modifiziert |
 |  |  | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+| 1401. | 1000/9000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+| 1404. | 2010/2090 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 9080 | frei |  | MA | pflanzliche Stoffe der hauptsächlich zur Herstellung von Besen oder Bürsten verwendeten Art (z.B. Sorgho, Piassava, Reiswurzel, Istel) |
+|  |  | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 | 1504. | 1010 | frei |  | CA | in Kapselform für den Einzelverkauf aufgemacht |
+|  |  | frei |  | IL |  |
 |  |  |  | 6.— | CN, EC |  |
 |  | 1091 | frei |  | AL, BA, CA, CAS, CL, CO, EC, EG, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  | 1098 | frei |  | AL, BA, CA, CAS, CL, CO, EC, EG, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA | zu technischen Zwecken |
 |  |  |  | 14.55 | CN, EC |  |
-|  | 1099 | frei |  | AL, BA, CAS, CL, CO, EC, EG, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA | zu technischen Zwecken |
-|  |  | frei |  | CA | zu technischen Zwecken oder für die menschliche Ernährung in Kapselform für den Einzelverkauf aufgemacht |
+|  | 1099 | frei |  | AL, BA, CAS, CL, CO, EC, EG, FO, GCC, GE, HK, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA | zu technischen Zwecken |
+|  |  | frei |  | CA, IL | zu technischen Zwecken oder für die menschliche Ernährung in Kapselform für den Einzelverkauf aufgemacht |
 |  |  |  | 15.70 | CN, EC |  |
-|  | 2010 | frei |  | AL, BA, CA, CAS, CL, CO, EC, EG, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-|  | 2091 | frei |  | AL, BA, CA, CAS, CL, CO, EC, EG, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA | zu technischen Zwecken |
+|  | 2010 | frei |  | AL, BA, CA, CAS, CL, CO, EC, EG, FO, GCC, GE, HK, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 2091 | frei |  | AL, BA, CA, CAS, CL, CO, EC, EG, FO, GCC, GE, HK, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA | zu technischen Zwecken |
 |  |  |  | 14.55 | CN, EC |  |
-|  | 2099 | frei |  | AL, BA, CAS, CL, CO, EC, EG, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA | zu technischen Zwecken |
+|  | 2099 | frei |  | AL, BA, CAS, CL, CO, EC, EG, FO, GCC, GE, HK, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA | zu technischen Zwecken |
 |  |  | frei |  | CA | zu technischen Zwecken oder für die menschliche Ernährung in Kapselform für den Einzelverkauf aufgemacht |
 |  |  |  | 15.70 | CN, EC |  |
-|  | 3010 | frei |  | AL, BA, CA, CAS, CL, CO, EC, EG, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-|  | 3091 | frei |  | AL, BA, CA, CAS, CL, CO, EC, EG, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA | zu technischen Zwecken |
+|  | 3010 | frei |  | AL, BA, CA, CAS, CL, CO, EC, EG, FO, GCC, GE, HK, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 3091 | frei |  | AL, BA, CA, CAS, CL, CO, EC, EG, FO, GCC, GE, HK, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA | zu technischen Zwecken |
 |  |  |  | 14.55 | CN |  |
-|  | 3099 | frei |  | AL, BA, CAS, CL, CO, EC, EG, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA | zu technischen Zwecken |
+|  | 3099 | frei |  | AL, BA, CAS, CL, CO, EC, EG, FO, GCC, GE, HK, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA | zu technischen Zwecken |
 |  |  | frei |  | CA | zu technischen Zwecken oder für die menschliche Ernährung in Kapselform für den Einzelverkauf aufgemacht |
 |  |  |  | 15.70 | CN |  |
-| 1505. | 0019 | frei |  | CN, EC, EG, GCC, GE, IL, JP, KR, SACU, TR, UA |  |
-|  | 0099 | frei |  | EG, GCC, GE, IL, JP, KR, SACU, TR, UA |  |
+| 1505. | 0019 | frei |  | CN, EC, EG, GCC, GE, JP, KR, SACU, TR, UA |  |
+|  | 0099 | frei |  | EG, GCC, GE, JP, KR, SACU, TR, UA |  |
 |  |  | 1.50 |  | CN |  |
 | 1506. | 0091 | frei |  | CO, GE, JP, KR, PE, UA | zu technischen Zwecken |
-|  |  | frei |  | CR, IL, TR | Klauenöl, Knochenfett und Knochenöl, zu technischen Zwecken |
+|  |  | frei |  | CR, TR | Klauenöl, Knochenfett und Knochenöl, zu technischen Zwecken |
 |  |  |  | 148.— | EG, LB | zu technischen Zwecken |
 |  |  |  | 14.15 | CN |  |
 |  | 0099 | frei |  | CO, GE, JP, KR, PE, UA | zu technischen Zwecken |
-|  |  | frei |  | IL, TR | Klauenöl, Knochenfett und Knochenöl, zu technischen Zwecken |
+|  |  | frei |  | TR | Klauenöl, Knochenfett und Knochenöl, zu technischen Zwecken |
 |  |  |  | 158.20 | EG, LB | zu technischen Zwecken |
 |  |  |  | 15.70 | CN |  |
-| 1508. | 1090 | frei |  | AL, BA, CO, CR, GE, IL, KR, ME, PE, RS, TR | zu technischen Zwecken |
-|  | 9018/9019 | frei |  | AL, BA, CO, CR, GE, HK, IL, KR, ME, PE, RS, TR | zu technischen Zwecken |
-|  | 9098 | frei |  | AL, BA, CO, CR, GE, HK, IL, KR, ME, PE, RS, TR | zu technischen Zwecken |
-|  | 9099 | frei |  | AL, BA, CO, CR, EC, GE, HK, IL, KR, ME, PE, RS, TR | zu technischen Zwecken |
-| 1509. | 1010 |  | 5.50 | IL, JO, JP, MA, PS, TR |  |
+| 1508. | 1090 | frei |  | AL, BA, CO, CR, GE, KR, ME, PE, RS, TR | zu technischen Zwecken |
+|  | 9018/9019 | frei |  | AL, BA, CO, CR, GE, HK, KR, ME, PE, RS, TR | zu technischen Zwecken |
+|  | 9098 | frei |  | AL, BA, CO, CR, GE, HK, KR, ME, PE, RS, TR | zu technischen Zwecken |
+|  | 9099 | frei |  | AL, BA, CO, CR, EC, GE, HK, KR, ME, PE, RS, TR | zu technischen Zwecken |
+| 1509. | 1010 |  | 5.50 | JO, JP, MA, PS, TR |  |
 |  | 1091 | frei |  | AL, BA, CR, GE, IL, JO, LB, MA, ME, PA, RS, TN, TR, UA | zu technischen Zwecken |
 |  |  | frei |  | JO | für die menschliche Ernährung: jährliches Zollkontingent von 200 t |
 |  |  | frei |  | AL | für die menschliche Ernährung: jährliches Zollkontingent von 500 t |
@@ -1757,7 +1740,7 @@ Anhang 2
 |  |  |  | 57.30 | GE, JP, KR, PH, SACU |  |
 |  |  | 87.— |  | CO, PE |  |
 |  |  |  | 28.30 | CN |  |
-|  | 9010 |  | 5.50 | IL, JO, JP, MA, PS, TR |  |
+|  | 9010 |  | 5.50 | JO, JP, MA, PS, TR |  |
 |  | 9091 | frei |  | AL, BA, CR, EG, GE, IL, JO, LB, MA, ME, PA, RS, TN, TR, UA | zu technischen Zwecken |
 |  |  |  | 5.50 | EG, IL, JO, LB, MA, TN, TR | nicht zu technischen Zwecken |
 |  |  |  | 5.50 | PS |  |
@@ -1771,67 +1754,67 @@ Anhang 2
 |  |  |  | 57.30 | GE, JP, KR, SACU |  |
 |  |  | 87.— |  | CO, PE |  |
 |  |  |  | 29.10 | CN |  |
-| 1510. | 0091 | frei |  | AL, BA, CAS, CO, GE, IL, JP, KR, LB, MA, ME, PE, RS, TN, TR, UA | zu technischen Zwecken |
+| 1510. | 0091 | frei |  | AL, BA, CAS, CO, GE, JP, KR, LB, MA, ME, PE, RS, TN, TR, UA | zu technischen Zwecken |
 |  |  |  | 13.40 | CN |  |
-|  | 0099 | frei |  | AL, BA, CAS, CO, GE, IL, JP, KR, LB, MA, ME, PE, RS, TN, TR, UA | zu technischen Zwecken |
+|  | 0099 | frei |  | AL, BA, CAS, CO, GE, JP, KR, LB, MA, ME, PE, RS, TN, TR, UA | zu technischen Zwecken |
 |  |  |  | 14.55 | CN |  |
-| 1511. | 1090 | frei |  | AL, BA, CAS, CO, EC, GE, IL, JP, KR, ME, PE, PH, RS, TR, UA | zu technischen Zwecken |
+| 1511. | 1090 | frei |  | AL, BA, CAS, CO, EC, GE, JP, KR, ME, PE, PH, RS, TR, UA | zu technischen Zwecken |
 |  |  | frei |  | GT | zur Herstellung von Produkten der Tarifnummer 2104.1000 |
 |  |  | frei |  | GT | zur industriellen Herstellung von Produkten der Tarifnummer 2103.9000 |
-|  | 9018 | frei |  | AL, BA, CAS, CO, EC, GE, IL, JP, KR, ME, PE, PH, RS, TR, UA | zu technischen Zwecken |
-|  | 9019 | frei |  | AL, BA, CAS, CO, EC, GE, IL, JP, KR, ME, PE, RS, TR, UA | zu technischen Zwecken |
-|  | 9098 | frei |  | AL, BA, CAS, CO, EC, GE, IL, JP, KR, ME, PE, PH, RS, TR, UA | zu technischen Zwecken |
-|  | 9099 | frei |  | AL, BA, CAS, CO, EC, GE, IL, JP, KR, ME, PE, RS, TR, UA | zu technischen Zwecken |
-| 1512. | 1190 | frei |  | AL, BA, CO, GE, IL, KR, LB, ME, PE, RS, TR, UA | zu technischen Zwecken |
+|  | 9018 | frei |  | AL, BA, CAS, CO, EC, GE, JP, KR, ME, PE, PH, RS, TR, UA | zu technischen Zwecken |
+|  | 9019 | frei |  | AL, BA, CAS, CO, EC, GE, JP, KR, ME, PE, RS, TR, UA | zu technischen Zwecken |
+|  | 9098 | frei |  | AL, BA, CAS, CO, EC, GE, JP, KR, ME, PE, PH, RS, TR, UA | zu technischen Zwecken |
+|  | 9099 | frei |  | AL, BA, CAS, CO, EC, GE, JP, KR, ME, PE, RS, TR, UA | zu technischen Zwecken |
+| 1512. | 1190 | frei |  | AL, BA, CO, GE, KR, LB, ME, PE, RS, TR, UA | zu technischen Zwecken |
 |  |  | frei |  | UA | für die menschliche Ernährung, in Flaschen von nicht mehr als 2 l, genussfertig: jährliches Zollkontingent von 200 t |
 |  |  | frei |  | BA, UA | zur industriellen Herstellung von Produkten der Tarifnummer 2103.9000 |
-|  | 1918/1919 | frei |  | AL, BA, CO, GE, IL, KR, LB, ME, PE, RS, TR | zu technischen Zwecken |
-|  | 1998 | frei |  | AL, BA, CO, GE, IL, KR, LB, ME, PE, RS, TR | zu technischen Zwecken |
-|  | 1999 | frei |  | AL, BA, CO, EC, GE, IL, KR, LB, ME, PE, PH, RS, TR | zu technischen Zwecken |
-|  | 2190 | frei |  | AL, BA, CO, CR, GE, IL, KR, LB, ME, PA, PE, RS, TR, UA | zu technischen Zwecken |
+|  | 1918/1919 | frei |  | AL, BA, CO, GE, KR, LB, ME, PE, RS, TR | zu technischen Zwecken |
+|  | 1998 | frei |  | AL, BA, CO, GE, KR, LB, ME, PE, RS, TR | zu technischen Zwecken |
+|  | 1999 | frei |  | AL, BA, CO, EC, GE, KR, LB, ME, PE, PH, RS, TR | zu technischen Zwecken |
+|  | 2190 | frei |  | AL, BA, CO, CR, GE, KR, LB, ME, PA, PE, RS, TR, UA | zu technischen Zwecken |
 |  |  |  | 13.40 | CN |  |
-|  | 2991 | frei |  | AL, BA, CO, CR, GE, IL, KR, LB, ME, PA, PE, RS, TR, UA | zu technischen Zwecken |
+|  | 2991 | frei |  | AL, BA, CO, CR, GE, KR, LB, ME, PA, PE, RS, TR, UA | zu technischen Zwecken |
 |  |  |  | 14.55 | CN |  |
-|  | 2999 | frei |  | AL, BA, CO, CR, GE, IL, KR, LB, ME, PA, PE, RS, TR, UA | zu technischen Zwecken |
+|  | 2999 | frei |  | AL, BA, CO, CR, GE, KR, LB, ME, PA, PE, RS, TR, UA | zu technischen Zwecken |
 |  |  |  | 15.70 | CN |  |
-| 1513. | 1190 | frei |  | AL, BA, CAS, CO, EC, GE, IL, JP, KR, ME, PE, PH, RS, TR, UA | zu technischen Zwecken |
+| 1513. | 1190 | frei |  | AL, BA, CAS, CO, EC, GE, JP, KR, ME, PE, PH, RS, TR, UA | zu technischen Zwecken |
 |  |  | frei |  | GT, PH | zur industriellen Herstellung von Produkten der Tarifnummer 2103.9000 |
-|  | 1918 | frei |  | AL, BA, CAS, CO, EC, GE, IL, JP, KR, ME, PE, RS, TR, UA | zu technischen Zwecken |
-|  | 1919 | frei |  | AL, BA, CAS, CO, EC, GE, IL, JP, KR, ME, PE, PH, RS, TR, UA | zu technischen Zwecken |
+|  | 1918 | frei |  | AL, BA, CAS, CO, EC, GE, JP, KR, ME, PE, RS, TR, UA | zu technischen Zwecken |
+|  | 1919 | frei |  | AL, BA, CAS, CO, EC, GE, JP, KR, ME, PE, PH, RS, TR, UA | zu technischen Zwecken |
 |  |  | frei |  | PH | zur industriellen Herstellung von Produkten der Tarifnummer 2103.9000 |
-|  | 1998 | frei |  | AL, BA, CAS, CO, EC, GE, IL, JP, KR, ME, PE, PH, RS, TR, UA | zu technischen Zwecken |
+|  | 1998 | frei |  | AL, BA, CAS, CO, EC, GE, JP, KR, ME, PE, PH, RS, TR, UA | zu technischen Zwecken |
 |  |  | frei |  | PH | zur industriellen Herstellung von Produkten der Tarifnummer 2103.9000 |
-|  | 1999 | frei |  | AL, BA, CAS, CO, EC, GE, IL, JP, KR, ME, PE, PH, RS, TR, UA | zu technischen Zwecken |
+|  | 1999 | frei |  | AL, BA, CAS, CO, EC, GE, JP, KR, ME, PE, PH, RS, TR, UA | zu technischen Zwecken |
 |  |  | frei |  | PH | zur industriellen Herstellung von Produkten der Tarifnummer 2103.9000 |
-|  | 2190 | frei |  | AL, BA, CAS, CO, EC, GE, IL, JP, KR, ME, PE, PH, RS, TR, UA | zu technischen Zwecken |
+|  | 2190 | frei |  | AL, BA, CAS, CO, EC, GE, JP, KR, ME, PE, PH, RS, TR, UA | zu technischen Zwecken |
 |  |  | frei |  | GT, PH | zur industriellen Herstellung von Produkten der Tarifnummer 2103.9000 |
-|  | 2918 | frei |  | AL, BA, CAS, CO, EC, GE, IL, JP, KR, ME, PE, PH, RS, TR, UA | zu technischen Zwecken |
+|  | 2918 | frei |  | AL, BA, CAS, CO, EC, GE, JP, KR, ME, PE, PH, RS, TR, UA | zu technischen Zwecken |
 |  |  | frei |  | PH | zur industriellen Herstellung von Produkten der Tarifnummer 2103.9000 |
-|  | 2919 | frei |  | AL, BA, CAS, CO, EC, GE, IL, JP, KR, ME, PE, RS, TR, UA | zu technischen Zwecken |
-|  | 2998 | frei |  | AL, BA, CAS, CO, EC, GE, IL, JP, KR, ME, PE, RS, TR, UA | zu technischen Zwecken |
-|  | 2999 | frei |  | AL, BA, CAS, CO, EC, GE, IL, JP, KR, ME, PE, RS, TR, UA | zu technischen Zwecken |
+|  | 2919 | frei |  | AL, BA, CAS, CO, EC, GE, JP, KR, ME, PE, RS, TR, UA | zu technischen Zwecken |
+|  | 2998 | frei |  | AL, BA, CAS, CO, EC, GE, JP, KR, ME, PE, RS, TR, UA | zu technischen Zwecken |
+|  | 2999 | frei |  | AL, BA, CAS, CO, EC, GE, JP, KR, ME, PE, RS, TR, UA | zu technischen Zwecken |
 |  |  | frei |  | GT | zur industriellen Herstellung von Produkten der Tarifnummer 2103.9000 |
-| 1514. | 1190 | frei |  | AL, BA, CA, CO, CR, GE, IL, KR, ME, PE, RS, TR | zu technischen Zwecken |
-|  | 1991/1999 | frei |  | AL, BA, CA, CO, CR, GE, IL, KR, ME, PE, RS, TR | zu technischen Zwecken |
-|  | 9190 | frei |  | AL, BA, CA, CO, CR, GE, IL, KR, ME, PE, RS, TR | zu technischen Zwecken |
-|  | 9991/9999 | frei |  | AL, BA, CA, CO, CR, GE, IL, KR, ME, PE, RS, TR | zu technischen Zwecken |
+| 1514. | 1190 | frei |  | AL, BA, CA, CO, CR, GE, KR, ME, PE, RS, TR | zu technischen Zwecken |
+|  | 1991/1999 | frei |  | AL, BA, CA, CO, CR, GE, KR, ME, PE, RS, TR | zu technischen Zwecken |
+|  | 9190 | frei |  | AL, BA, CA, CO, CR, GE, KR, ME, PE, RS, TR | zu technischen Zwecken |
+|  | 9991/9999 | frei |  | AL, BA, CA, CO, CR, GE, KR, ME, PE, RS, TR | zu technischen Zwecken |
 | 1515. | 1190 | frei |  | AL, BA, EG, GE, KR, ME, RS | zu technischen Zwecken |
 |  |  |  | 13.40 | CN, PH |  |
 |  | 1991 |  | 14.55 | CN |  |
 |  |  | frei |  | GE | zu technischen Zwecken |
 |  | 1999 |  | 15.70 | CN |  |
 |  |  | frei |  | GE | zu technischen Zwecken |
-|  | 2190 | frei |  | AL, BA, CO, EG, GE, IL, KR, LB, ME, PE, RS, TR | zu technischen Zwecken |
-|  | 2991/2999 | frei |  | AL, BA, CAS, CO, EG, GE, IL, KR, LB, ME, PE, RS, TR, UA | zu technischen Zwecken |
-|  | 3091 | frei |  | AL, BA, CA, CAS, CO, EG, GE, IL, JP, KR, LB, ME, PE, RS, TR, UA | zu technischen Zwecken |
+|  | 2190 | frei |  | AL, BA, CO, EG, GE, KR, LB, ME, PE, RS, TR | zu technischen Zwecken |
+|  | 2991/2999 | frei |  | AL, BA, CAS, CO, EG, GE, KR, LB, ME, PE, RS, TR, UA | zu technischen Zwecken |
+|  | 3091 | frei |  | AL, BA, CA, CAS, CO, EG, GE, JP, KR, LB, ME, PE, RS, TR, UA | zu technischen Zwecken |
 |  |  |  | 14.55 | CN |  |
-|  | 3099 | frei |  | AL, BA, CA, CAS, CO, EG, GE, IL, JP, KR, LB, ME, PE, RS, TR, UA | zu technischen Zwecken |
+|  | 3099 | frei |  | AL, BA, CA, CAS, CO, EG, GE, JP, KR, LB, ME, PE, RS, TR, UA | zu technischen Zwecken |
 |  |  |  | 15.70 | CN, PH |  |
-|  | 5019 | frei |  | AL, BA, CAS, CO, EG, GE, HK, IL, JP, KR, LB, ME, PE, RS, TR, UA | zu technischen Zwecken |
+|  | 5019 | frei |  | AL, BA, CAS, CO, EG, GE, HK, JP, KR, LB, ME, PE, RS, TR, UA | zu technischen Zwecken |
 |  |  |  | 13.40 | CN |  |
-|  | 5091 | frei |  | AL, BA, CAS, CO, EG, GE, HK, IL, JP, KR, LB, ME, PE, RS, TR, UA | zu technischen Zwecken |
+|  | 5091 | frei |  | AL, BA, CAS, CO, EG, GE, HK, JP, KR, LB, ME, PE, RS, TR, UA | zu technischen Zwecken |
 |  |  |  | 14.55 | CN |  |
-|  | 5099 | frei |  | AL, BA, CAS, CO, EG, GE, HK, IL, JP, KR, LB, ME, PE, RS, TR, UA | zu technischen Zwecken |
+|  | 5099 | frei |  | AL, BA, CAS, CO, EG, GE, HK, JP, KR, LB, ME, PE, RS, TR, UA | zu technischen Zwecken |
 |  |  |  | 15.70 | CN |  |
 |  | 9013 | frei |  | AL, BA, CAS, CO, EG, GE, IL, JP, KR, LB, ME, PE, RS, TR, UA | zu technischen Zwecken |
 |  |  |  | 13.10 | CN, EC |  |
@@ -1840,11 +1823,12 @@ Anhang 2
 |  | 9019 | frei |  | AL, BA, CAS, CO, EG, GE, IL, JP, KR, LB, ME, PE, RS, TR, UA | zu technischen Zwecken |
 |  |  |  | 15.70 | CN, EC |  |
 |  | 9021 |  | 12.— | IL |  |
-|  | 9028 | frei |  | AL, BA, CAS, CO, EG, GE, JP, KR, LB, MA, ME, PE, RS, TR, UA | zu technischen Zwecken |
-|  |  |  | 12.— | IL, PH |  |
+|  | 9028 | frei |  | AL, BA, CAS, CO, EG, GE, IL, JP, KR, LB, MA, ME, PE, RS, TR, UA | zu technischen Zwecken |
+|  |  |  | 12.— | PH |  |
+|  |  |  | 12.— | IL | nicht zu technischen Zwecken |
 |  |  |  | 14.55 | CN, EC, GE |  |
-|  | 9029 | frei |  | AL, BA, CAS, CO, EG, GE, JP, KR, LB, MA, ME, PE, RS, TR | zu technischen Zwecken |
-|  |  |  | 12.— | IL |  |
+|  | 9029 | frei |  | AL, BA, CAS, CO, EG, GE, IL, JP, KR, LB, MA, ME, PE, RS, TR | zu technischen Zwecken |
+|  |  |  | 12.— | IL | nicht zu technischen Zwecken |
 |  |  |  | 15.70 | CN, EC, GE, PH |  |
 |  | 9038 | frei |  | AL, BA, EG, GE, IL, JP, KR, LB, ME, RS, TR, UA | zu technischen Zwecken |
 |  |  |  | 14.55 | CN, EC |  |
@@ -1855,45 +1839,45 @@ Anhang 2
 |  | 9099 | frei |  | AL, BA, CAS, CO, EG, GE, IL, JP, KR, LB, ME, PE, PH, RS, TR, UA | zu technischen Zwecken |
 |  |  | frei |  | KR | Perilla-Öl, in galenischer Form aufgemacht |
 |  |  |  | 15.70 | CN, EC |  |
-| 1516. | 1010 | frei |  | AL, BA, CA, CAS, CL, CO, EG, FO, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA | vollständig aus Fischen oder Meeressäugetieren hergestellt |
+| 1516. | 1010 | frei |  | AL, BA, CA, CAS, CL, CO, EG, FO, GCC, GE, HK, JO, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA | vollständig aus Fischen oder Meeressäugetieren hergestellt |
 |  |  | frei |  | JP | vollständig aus Fischen hergestellt |
-|  | 1091 | frei |  | AL, BA, FO, GE, IL, ME, RS, TR | zu technischen Zwecken |
+|  | 1091 | frei |  | AL, BA, FO, GE, ME, RS, TR | zu technischen Zwecken |
 |  |  | frei |  | CAS, CL, CO, EC, EG, GCC, HK, JO, KR, LB, MA, MK, MX, PE, PH, PS, SACU, SG, TN, UA | zu technischen Zwecken, vollständig aus Fischen oder Meeressäugetieren hergestellt |
 |  |  | frei |  | CA | vollständig aus Fischen oder Meeressäugetieren hergestellt, zu technischen Zwecken oder für die menschliche Ernährung in Kapselform für den Einzelverkauf aufgemacht |
 |  |  | frei |  | JP | zu technischen Zwecken, vollständig aus Fischen hergestellt |
 |  |  |  | 16.45 | CN |  |
-|  | 1099 | frei |  | AL, BA, FO, GE, IL, ME, RS, TR | zu technischen Zwecken |
+|  | 1099 | frei |  | AL, BA, FO, GE, ME, RS, TR | zu technischen Zwecken |
 |  |  | frei |  | CAS, CL, CO, EC, EG, GCC, HK, JO, KR, LB, MA, MK, MX, PE, PH, PS, SACU, SG, TN, UA | zu technischen Zwecken, vollständig aus Fischen oder Meeressäugetieren hergestellt |
 |  |  | frei |  | CA | vollständig aus Fischen oder Meeressäugetieren hergestellt, zu technischen Zwecken oder für die menschliche Ernährung in Kapselform für den Einzelverkauf aufgemacht |
 |  |  | frei |  | JP | zu technischen Zwecken, vollständig aus Fischen hergestellt |
 |  |  |  | 17.60 | CN |  |
-|  | 2010 | frei |  | AL, CA, CAS, CL, CO, EG, GCC, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PS, RS, SACU, SG, TN, TR, UA | hydriertes Rizinusöl (sog. Opalwachs) |
-|  | 2092 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-|  | 2093 | frei |  | AL, BA, CAS, CO, EC, EG, GE, IL, JP, KR, LB, ME, PE, PH, RS, TR, UA | zu technischen Zwecken |
-|  | 2097 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-|  | 2098 | frei |  | AL, BA, CAS, CO, EC, EG, GE, IL, JP, KR, LB, ME, PE, PH, RS, TR, UA | zu technischen Zwecken |
+|  | 2010 | frei |  | AL, CA, CAS, CL, CO, GCC, HK, JO, JP, KR, LB, MA, ME, MK, PE, PS, RS, SACU, SG, TN, TR, UA | hydriertes Rizinusöl (sog. Opalwachs) |
+|  | 2092 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 2093 | frei |  | AL, BA, CAS, CO, EC, EG, GE, JP, KR, LB, ME, PE, PH, RS, TR, UA | zu technischen Zwecken |
+|  | 2097 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 2098 | frei |  | AL, BA, CAS, CO, EC, EG, GE, JP, KR, LB, ME, PE, PH, RS, TR, UA | zu technischen Zwecken |
 |  |  | frei |  | KR | Perilla-Öl, in galenischer Form aufgemacht |
-| 1517. | 1062 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+| 1517. | 1062 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  |  |  | 10.— | CN |  |
-|  | 1067 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 1067 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  |  |  | 10.— | CN |  |
-|  | 1072 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 1072 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  |  |  | 10.— | CN |  |
-|  | 1077 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 1077 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  |  |  | 10.— | CN |  |
-|  | 1082 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 1082 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  |  |  | 10.— | CN |  |
-|  | 1087 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 1087 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  |  |  | 10.— | CN |  |
-|  | 1092 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 1092 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  |  |  | 10.— | CN |  |
-|  | 1097 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 1097 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  |  |  | 10.— | CN |  |
-|  | 9020 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  | 9062 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 9020 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 9062 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  |  |  | 10.— | CN |  |
 |  | 9063 |  | 24.50 | CN, EC |  |
-|  | 9067 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 9067 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  |  |  | 10.— | CN |  |
 |  | 9068 |  | 24.45 | CN, EC |  |
 |  |  | frei |  | EC | zu technischen Zwecken |
@@ -1909,20 +1893,20 @@ Anhang 2
 |  |  | frei |  | EC | zu technischen Zwecken |
 |  | 9099 |  | 19.15 | CN, EC, PH |  |
 |  |  | frei |  | EC | zu technischen Zwecken |
-| 1518. | 0011 |  | 2.— | IL, TR |  |
-|  | 0019 | frei |  | AL, BA, CAS, CO, EG, IL, JP, KR, LB, ME, PE, RS, SG, TR, UA | zu technischen Zwecken |
+| 1518. | 0011 |  | 2.— | TR |  |
+|  | 0019 | frei |  | AL, BA, CAS, CO, EG, JP, KR, LB, ME, PE, RS, SG, TR, UA | zu technischen Zwecken |
 |  |  | 9.— |  | CN |  |
-|  | 0081 |  | 5.— | IL, TR |  |
-|  | 0089 | frei |  | AL, BA, CO, EG, GE, IL, JP, KR, LB, ME, PE, RS, TR, UA |  |
+|  | 0081 |  | 5.— | TR |  |
+|  | 0089 | frei |  | AL, BA, CO, EG, GE, JP, KR, LB, ME, PE, RS, TR, UA |  |
 |  |  | 2.— |  | CN |  |
-|  | 0092 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-|  | 0093 |  | 40.— | IL, TR |  |
-|  | 0097 | frei |  | GE, IL, TR |  |
+|  | 0092 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 0093 |  | 40.— | TR |  |
+|  | 0097 | frei |  | GE, TR |  |
 |  |  | 27.20 |  | CN |  |
 | 1520. | 0000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 | 1521. | 1010/9020 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-| 1522. | 0000 | frei |  | IL, TR | Gerberfett (Degras) |
-|  |  | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, UA |  |
+| 1522. | 0000 | frei |  | TR | Gerberfett (Degras) |
+|  |  | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, UA |  |
 | 1601. | 0021 | 110.— |  | AL, CL, CN, CO, EC, GE, KR, LB, ME, PE, RS, SACU, UA |  |
 |  | 0031 |  | 15.— | CL, CN, CO, EC, GE, PE, RS, UA |  |
 |  |  | 60.— |  | AL, KR, LB, ME, SACU |  |
@@ -1932,11 +1916,11 @@ Anhang 2
 |  | 2010 | frei |  | CAS, CN, CO, EC, GCC, GE, IL, JP, KR, LB, ME, MX, PE, RS, SACU, UA |  |
 |  |  |  | 26.— | TR |  |
 |  | 2089 | 153.— |  | CN |  |
-|  | 3110 | 25.— |  | IL |  |
+|  | 3110 | frei |  | IL |  |
 |  |  |  | 25.— | CL, CN, CO, EC, GE, KR, LB, ME, PE, RS, SACU, UA |  |
-|  | 3210 |  | 25.— | CL, CO, EC, GE, KR, LB, ME, PA, PE, PH, RS, SACU, UA |  |
+|  | 3210 |  | 25.— | CL, CO, EC, GE, IL, KR, LB, ME, PA, PE, PH, RS, SACU, UA |  |
 |  |  |  | 10.— | CN |  |
-|  | 3910 | 25.— |  | IL | Gänsebrüste, geräuchert |
+|  | 3910 | frei |  | IL |  |
 |  |  |  | 25.— | CL, CO, EC, GE, KR, LB, ME, PE, RS, SACU, UA |  |
 |  |  |  | 10.— | CN |  |
 |  | 4111 |  | 52.— | CO, EC, GE, KR, LB, ME, PE, SACU, UA |  |
@@ -1947,21 +1931,22 @@ Anhang 2
 |  |  | 90.— |  | GE, PA, UA |  |
 |  | 5091 |  | 40.— | GE, ME, SACU, UA |  |
 |  | 9011 | 90.— |  | CN |  |
-| 1603. | 0000 | frei |  | CN, EC, GE, HK, IL, KR, MX, PH, TR |  |
-|  |  | frei |  | AL, BA, CA, CAS, CL, CO, EG, FO, GCC, JO, LB, MA, ME, MK, PE, PS, RS, SACU, SG, TN, UA | Extrakte und Säfte aus Fleisch von Walen, Fischen, Krebstieren, Weichtieren oder anderen wirbellosen Wassertieren |
+| 1603. | 0000 | frei |  | CN, EC, GE, HK, KR, MX, PH, TR |  |
+|  |  | frei |  | AL, BA, CA, CAS, CL, CO, EG, FO, GCC, IL, JO, LB, MA, ME, MK, PE, PS, RS, SACU, SG, TN, UA | Extrakte und Säfte aus Fleisch von Walen, Fischen, Krebstieren, Weichtieren oder anderen wirbellosen Wassertieren |
 |  |  | frei |  | JP | vollständig aus Fischen hergestellt |
 | 1604. | 1100/ 1605.6900 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-| 1701. | 1200 |  | 22.— | IL, KR, SACU, TR |  |
-|  | 1300/1400 |  | 22.— | IL, KR, MX, SACU, TR |  |
+| 1701. | 1200 |  | 22.— | KR, SACU, TR |  |
+|  | 1300/1400 |  | 22.— | KR, MX, SACU, TR |  |
 |  |  | frei |  | PH | brauner Rohrzucker «Muscovado», nicht zur Raffination, zu Speisezwecken, nicht granuliert, in Aufmachung für den Einzelverkauf mit einem Gewicht von nicht mehr als 1 kg: jährliches Zollkontingent von 100 t (Tarif-Nrn. 1701.1300 und 1400) |
 |  |  | frei |  | EC | brauner Rohrzucker «Panela», nicht zur Raffination, zu Speisezwecken, nicht granuliert und granuliert, in Aufmachung für den Einzelverkauf mit einem Gewicht von nicht mehr als 2 kg: jährliches Zollkontingent von 100 t (Tarif-Nrn. 1701.1300 und 1400) |
 |  | 9190 | 76.50 |  | CN |  |
 |  |  | 76.— |  | EC |  |
-|  | 9999 |  | 22.— | IL, KR, MX, SACU, TR | Kristallzucker, unbearbeitet |
-| 1702. | 2010 | 16.80 |  | CN |  |
+|  | 9999 |  | 22.— | KR, MX, SACU, TR | Kristallzucker, unbearbeitet |
+| 1702. | 1100/1900 | frei |  | IL | jährliches Zollkontingent von 500 t <br>(Tarif-Nrn. 1702.1100 und 1900) |
+|  | 2010 | 16.80 |  | CN |  |
 |  | 2020 | frei |  | AL, BA, CA, CAS, CN, CO, EC, GE, HK, KR, ME, MX, PE, RS, SACU, SG, UA |  |
 |  | 3029 |  | 0.40 | CN, EC |  |
-|  | 5000 | frei |  | AL, BA, CA, CAS, CO, EC, EG, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 5000 | frei |  | AL, BA, CA, CAS, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  |  | frei |  | CL | nicht zu Futterzwecken |
 |  |  | 3.40 |  | CN |  |
 |  | 6010 | 16.80 |  | CN |  |
@@ -1971,213 +1956,213 @@ Anhang 2
 |  | 9023 |  | 18.70 | EC, GE, KR, SACU |  |
 |  |  |  | 12.10 | CO, GCC, PE |  |
 |  |  |  | 0.50 | CN |  |
-|  | 9024 | frei |  | CAS, CL, EC, EG, FO, IL, JO, KR, MA, MX, SG, TN, TR |  |
-|  |  | frei |  | AL, BA, CA, CO, GCC, GE, HK, LB, ME, MK, PE, PH, PS, RS, SACU, UA | nicht zu Futterzwecken |
+|  | 9024 | frei |  | CAS, CL, EC, FO, JO, KR, MA, MX, SG, TN, TR |  |
+|  |  | frei |  | AL, BA, CA, CO, GCC, GE, HK, IL, LB, ME, MK, PE, PH, PS, RS, SACU, UA | nicht zu Futterzwecken |
 |  |  |  | 9.35 | CN |  |
 |  | 9028 |  | 18.70 | CO, CR, EC, GCC, GE, PE, PH, SACU |  |
-| 1704. | 1010 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+| 1704. | 1010 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  |  |  | 41.— | MX |  |
 |  |  |  | 49.— | CN |  |
-|  | 1020 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 1020 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  |  |  | 41.— | MX |  |
 |  |  |  | 48.— | CN |  |
-|  | 1030 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 1030 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  |  |  | 41.— | MX |  |
 |  |  |  | 47.— | CN |  |
-|  | 9010 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 9010 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  |  |  | 53.— | CN |  |
-|  | 9020 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 9020 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  |  |  | 58.— | CN |  |
-|  | 9031 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 9031 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  |  |  | 53.— | CN |  |
-|  | 9032 | frei |  | IL, TR |  |
-|  |  | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
+|  | 9032 | frei |  | TR |  |
+|  |  | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
 |  |  |  | 1.— | CN |  |
-|  | 9041 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 9041 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  |  |  | 61.— | CN |  |
-|  | 9042 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 9042 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  |  |  | 60.— | CN |  |
-|  | 9043 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 9043 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  |  |  | 58.— | CN |  |
-|  | 9050 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 9050 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  |  |  | 66.— | CN |  |
-|  | 9060 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 9060 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  |  |  | 53.— | CN |  |
-|  | 9091 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 9091 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  |  |  | 62.— | CN |  |
-|  | 9092 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 9092 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  |  |  | 53.— | CN |  |
-|  | 9093 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 9093 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  |  |  | 57.— | CN |  |
-| 1801. | 0000 | frei |  | AL, BA, CA, CAS, CN, CO, EC, GCC, GE, HK, IL, JP, KR, ME, MX, PE, RS, SACU, SG, TR, UA |  |
-| 1802. | 0090 | frei |  | AL, BA, CAS, CN, CO, EC, GCC, GE, HK, IL, JP, KR, ME, MX, PE, RS, SACU, TR, UA |  |
+| 1801. | 0000 | frei |  | AL, BA, CA, CAS, CN, CO, EC, GCC, GE, HK, JP, KR, ME, MX, PE, RS, SACU, SG, TR, UA |  |
+| 1802. | 0090 | frei |  | AL, BA, CAS, CN, CO, EC, GCC, GE, HK, JP, KR, ME, MX, PE, RS, SACU, TR, UA |  |
 | 1803. | 1000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  | 2000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 2000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 | 1804. | 0000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 | 1805. | 0000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-| 1806. | 1010/1020 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+| 1806. | 1010/1020 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  |  |  | 10.— | CN |  |
-|  | 2011/2019 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 2011/2019 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  |  |  | 1.— | CN |  |
-|  | 2071/9069 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 2071/9069 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  |  |  | 10.— | CN |  |
-| 1901. | 1011/1019 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+| 1901. | 1011/1019 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  |  |  | 10.— | CN |  |
-|  | 1021/1022 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 1021/1022 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  |  |  | 20.— | CN |  |
-|  | 2011/2019 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 2011/2019 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  |  |  | 5.— | CN |  |
-|  | 2081/2089 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 2081/2089 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  |  |  | 10.— | CN |  |
-|  | 2091/2098 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 2091/2098 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  |  |  | 20.— | CN |  |
-|  | 9011/9019 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 9011/9019 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  |  |  | 5.— | CN |  |
-|  | 9021/9022 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 9021/9022 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  |  |  | 20.— | CN |  |
-|  | 9031 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 9031 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL,KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  |  |  | 1.35 | CN |  |
-|  | 9032 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 9032 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL,KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  |  |  | 3.— | CN |  |
-|  | 9033 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 9033 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL,KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  |  |  | 25.— | CN |  |
-|  | 9034 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 9034 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL,KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  |  |  | 37.— | CN |  |
-|  | 9035 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 9035 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL,KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  |  |  | 31.— | CN |  |
-|  | 9036 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 9036 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL,KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  |  |  | 41.— | CN |  |
-|  | 9037 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 9037 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL,KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  |  |  | 1.— | CN |  |
-|  | 9041/9047 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 9041/9047 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  |  |  | 44.— | CN |  |
-|  | 9081/9089 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 9081/9089 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  |  |  | 10.— | CN |  |
-|  | 9091/9096 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 9091/9096 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  |  |  | 20.— | CN |  |
-|  | 9099 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-| 1902. | 1110/1910 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 9099 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+| 1902. | 1110/1910 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  |  |  | 3.— | CN |  |
-|  | 1990 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 1990 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  |  |  | 9.— | CN |  |
-|  | 2000 | bT |  | CAS, EC, GE, IL, JO, MA, PH, TN |  |
-|  |  | bT |  | AL, BA, CA, CL, CO, EG, GCC, HK, KR, LB, ME, MK, PE, PS, RS, SACU, SG, TR, UA | nicht mehr als 20 % Wurst, Fleisch, Schlachtnebenprodukte, Blut oder Kombinationen davon enthaltend |
+|  | 2000 | bT |  | CAS, EC, GE, JO, MA, PH, TN |  |
+|  |  | bT |  | AL, BA, CA, CL, CO, GCC, HK, IL, KR, LB, ME, MK, PE, PS, RS, SACU, SG, TR, UA | nicht mehr als 20 % Wurst, Fleisch, Schlachtnebenprodukte, Blut oder Kombinationen davon enthaltend |
 |  |  |  | 44.— | CN |  |
-|  | 3000 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 3000 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  |  |  | 55.— | CN |  |
-|  | 4011 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 4011 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  |  |  | 3.— | CN |  |
-|  | 4019 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 4019 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  |  |  | 3.— | CN |  |
-|  | 4090 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 4090 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  |  |  | 44.— | CN |  |
-| 1903. | 0000 | 1.80 |  | IL, JO, MA, TN |  |
-|  |  | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-| 1904. | 1010 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+| 1903. | 0000 | 1.80 |  | JO, MA, TN |  |
+|  |  | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+| 1904. | 1010 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  |  |  | 44.— | CN |  |
-|  | 1090 | 18.— |  | IL, JO, MA, TN |  |
-|  |  | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 1090 | 18.— |  | JO, MA, TN |  |
+|  |  | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  |  |  | 4.— | CN |  |
-|  | 2000 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 2000 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  |  |  | 44.— | CN |  |
-|  | 3000 | 110.— |  | IL, JO, MA, TN |  |
-|  |  | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 3000 | 110.— |  | JO, MA, TN |  |
+|  |  | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  |  |  | 10.— | CN |  |
-|  | 9010 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 9010 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  |  |  | 5.— | CN |  |
-|  | 9020 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-|  | 9090 | 4.80 |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA | Getreidekörner, gebrochen und zubereitet für die Herstellung von Cornflakes und dergleichen |
-|  |  | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA | andere als Getreidekörner, gebrochen und zubereitet für die Herstellung von Cornflakes und dergleichen |
+|  | 9020 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 9090 | 4.80 |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA | Getreidekörner, gebrochen und zubereitet für die Herstellung von Cornflakes und dergleichen |
+|  |  | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA | andere als Getreidekörner, gebrochen und zubereitet für die Herstellung von Cornflakes und dergleichen |
 |  |  |  | 50.— | CN |  |
-| 1905. | 1010 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+| 1905. | 1010 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  |  |  | 15.— | CN |  |
-|  | 1020/3194 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 1020/3194 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  |  |  | 60.— | CN |  |
-|  | 3210 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 3210 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  |  |  | 27.— | CN |  |
-|  | 3220 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 3220 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  |  |  | 60.— | CN |  |
-|  | 4010 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 4010 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  |  |  | 27.— | CN |  |
-|  | 4021/4029 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 4021/4029 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  |  |  | 60.— | CN |  |
-|  | 9025/9029 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 9025/9029 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  |  |  | 1.— | CN |  |
-|  | 9031/9032 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 9031/9032 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  |  |  | 15.— | CN |  |
-|  | 9039 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 9039 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  |  |  | 31.— | CN |  |
-|  | 9040 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-|  | 9071/9078 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 9040 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 9071/9078 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL,JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  |  |  | 5.— | CN |  |
-|  | 9079 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 9079 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL,JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  |  |  | 20.— | CN |  |
-|  | 9081 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 9081 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  |  |  | 27.— | CN |  |
-|  | 9082 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 9082 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  |  |  | 47.— | CN |  |
-|  | 9083 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 9083 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  |  |  | 84.— | CN |  |
-|  | 9084 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 9084 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  |  |  | 60.— | CN |  |
-|  | 9085 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 9085 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  |  |  | 80.— | CN |  |
-|  | 9086 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 9086 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  |  |  | 60.— | CN |  |
-|  | 9089 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 9089 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  |  |  | 71.— | CN |  |
-| 2001. | 9011 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, ME, MK, MX, PE, PH, RS, SACU, SG, TR, UA |  |
+| 2001. | 9011 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JO, JP, KR, ME, MK, MX, PE, PH, RS, SACU, SG, TR, UA |  |
 |  | 9019 | 28.80 |  | CN |  |
 |  |  | frei |  | PH |  |
 |  |  | 16.— |  | EC |  |
-|  | 9020 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 9020 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  | 9031 | 45.— |  | CN |  |
 |  | 9091 | 17.70 |  | CN |  |
 |  |  | 14.— |  | EC |  |
 |  | 9092 | frei |  | CAS, CN, CO, EC, GE, PE, PH |  |
-|  |  | frei |  | AL, BA, CA, CL, EG, GCC, HK, LB, ME, MK, PS, RS, SACU, SG, TR, UA | Palmherzen; Yamswurzeln, Süsskartoffeln und ähnliche geniessbare Pflanzenteile mit einem Gehalt an Stärke von 5 Gewichtsprozent oder mehr |
+|  |  | frei |  | AL, BA, CA, CL, GCC, HK, IL, LB, ME, MK, PS, RS, SACU, SG, TR, UA | Palmherzen; Yamswurzeln, Süsskartoffeln und ähnliche geniessbare Pflanzenteile mit einem Gehalt an Stärke von 5 Gewichtsprozent oder mehr |
 |  |  | frei |  | JP | Palmherzen |
-|  | 9098 | frei |  | IL, JO, PS | Oliven |
+|  | 9098 | frei |  | JO, PS | Oliven |
 |  |  | frei |  | MA, TR | Oliven und Kapern |
 |  |  | frei |  | MK, SACU | Oliven und Kapern; Pilze |
 |  |  | frei |  | JP | Ingwer und Schalotten |
 |  |  |  | 25.— | TR | Früchte der Gattungen Capsicum oder Pimenta; Pilze |
 |  |  |  | 25.— | MA, MX | Früchte der Gattungen Capsicum oder Pimenta |
-|  |  |  | 25.— | IL, PS | Früchte der Gattung Capsicum |
+|  |  |  | 25.— | PS | Früchte der Gattung Capsicum |
 |  |  | 17.50 |  | KR, RS | Früchte der Gattungen Capsicum oder Pimenta |
 |  |  | frei |  | CO, PE | Früchte der Gattungen Capsicum oder Pimenta, Oliven, Kapern und Artischocken |
 |  |  | 17.50 |  | BA | Früchte der Gattungen Capsicum oder Pimenta, Pilze und Oliven |
-|  |  | frei |  | CN, EC, GE, PH |  |
-| 2002. | 1010 |  | 6.50 | IL, MA, MK, TR |  |
+|  |  | frei |  | CN, EC, GE, IL, PH |  |
+| 2002. | 1010 |  | 6.50 | MA, MK, TR |  |
 |  |  | 2.50 |  | AL, BA, CO, EC, JO, JP, ME, PE, RS, SACU, UA |  |
-|  |  | frei |  | CN, GE |  |
+|  |  | frei |  | CN, GE, IL |  |
 |  | 1020 |  | 11.50 | IL, MA, MK, TR |  |
 |  |  | 4.50 |  | AL, BA, CO, EC, JO, JP, ME, PE, RS, SACU, UA |  |
 |  |  | frei |  | CN, GE |  |
-|  | 9010 |  | 6.50 | IL, MA |  |
+|  | 9010 |  | 6.50 | MA |  |
 |  |  | 2.50 |  | JO |  |
-|  |  | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  |  | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  | 9021 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  | 9029 |  | 11.50 | IL, MA, MX |  |
+|  | 9029 |  | 11.50 | MA, MX |  |
 |  |  | 4.50 |  | JO |  |
-|  |  | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  |  | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 | 2003. | 1000 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JP, KR, MA, ME, MK, MX, PE, RS, SACU, SG, UA |  |
 |  | 9010 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, ME, MX, PE, RS, SACU, UA |  |
 |  | 9090 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JP, KR, MA, ME, MK, MX, PE, RS, SACU, SG, UA |  |
-| 2004. | 1012 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+| 2004. | 1012 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  |  |  | 10.— | CN |  |
-|  | 1014 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 1014 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  |  |  | 10.— | CN |  |
-|  | 1092 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 1092 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  |  |  | 10.— | CN |  |
-|  | 1094 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 1094 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  |  |  | 10.— | CN |  |
 |  | 9011 |  | 8.40 | MA, MX |  |
 |  |  | 20.60 |  | AL, JP, KR, ME, RS, SACU |  |
 |  |  | 21.— |  | CO, PE, PH |  |
 |  |  | frei |  | CN, EC, GE |  |
 |  | 9012 | frei |  | AL, CAS, CN, CO, EC, EG, GCC, GE, IL, JO, JP, KR, MA, ME, PE, PH, PS, RS, SACU, TR, UA |  |
-|  | 9013 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 9013 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  | 9018 |  | 10.— | MA, MK | Erbsen, Bohnen und Zwiebeln |
 |  |  | 32.50 |  | AL, CO, EC, GE, JP, KR, ME, PE, PH, RS |  |
 |  |  | 34.— |  | CN |  |
@@ -2187,13 +2172,13 @@ Anhang 2
 |  |  |  | 10.— | MK | Erbsen, Bohnen und Zwiebeln; Mischungen aus Tomaten und Peperoni «Ajvar» |
 |  |  | 32.50 |  | AL, CO, JP, KR, ME, PE, PH, RS |  |
 |  |  | 25.50 |  | CN, EC, GE |  |
-|  | 9041 |  | 6.— | IL, MA, MX, TR |  |
+|  | 9041 |  | 6.— | MA, MX, TR |  |
 |  |  | 11.— |  | AL, CL, CO, GT, JP, ME, PE, PH, RS, SACU |  |
 |  |  | 20.60 |  | KR |  |
 |  |  | 10.20 |  | CN, EC |  |
 |  |  | frei |  | GE |  |
 |  | 9042 | frei |  | AL, CAS, CN, CO, EC, GCC, GE, IL, JO, JP, KR, MA, ME, PE, PH, PS, RS, SACU, TR |  |
-|  | 9043 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 9043 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  | 9049 |  | 14.— | MA, MK | Erbsen, Bohnen und Zwiebeln |
 |  |  | 45.50 |  | AL, CO, JP, KR, ME, PE, PH, RS |  |
 |  |  | 35.70 |  | CN, EC, GE |  |
@@ -2203,7 +2188,7 @@ Anhang 2
 |  |  | 35.70 |  | CN, EC, GE, PH |  |
 | 2005. | 1000 | frei |  | CO, EC, PH |  |
 |  |  | 44.10 |  | CN |  |
-|  | 2011/2012 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 2011/2012 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  |  |  | 10.— | CN |  |
 |  | 2021 | 45.— |  | CN, EC, PH |  |
 |  | 2092 | 45.— |  | CN, EC, PH |  |
@@ -2215,18 +2200,18 @@ Anhang 2
 |  |  | 35.70 |  | CN, EC, GE, PH |  |
 |  | 6010 | 15.50 |  | PE |  |
 |  |  | frei |  | CN, EC |  |
-|  | 6090 |  | 6.— | IL, MA, MX, TR |  |
+|  | 6090 |  | 6.— | MA, MX, TR |  |
 |  |  | 8.— |  | AL, BA, CL, CO, GT, ME, RS |  |
 |  |  | 9.80 |  | KR, SACU |  |
 |  |  | 7.— |  | PE |  |
 |  |  | frei |  | CN, EC, GE |  |
 |  | 7010/7090 | frei |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, IL, JO, JP, KR, LB, MA, ME, PE, PS, RS, SACU, TR, UA |  |
-|  | 8000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 8000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  | 9110 | 17.50 |  | CO, EC, GE, PE |  |
 |  |  | frei |  | CN |  |
 |  | 9190 | 24.50 |  | CO, EC, GE, PE |  |
 |  |  | frei |  | CN, PH |  |
-|  | 9911 |  | 25.— | IL, MK, PS, TR | Früchte der Gattung Capsicum, Kapern und Artischocken |
+|  | 9911 |  | 25.— | MK, PS, TR | Früchte der Gattung Capsicum, Kapern und Artischocken |
 |  |  |  | 25.— | MA | Früchte der Gattungen Capsicum oder Pimenta, Kapern und Artischocken (ohne andere Gemüse) |
 |  |  |  | 25.— | MX | Früchte der Gattungen Capsicum oder Pimenta |
 |  |  | 17.50 |  | KR | Früchte der Gattungen Capsicum oder Pimenta, Kapern und Artischocken (ohne andere Gemüse) |
@@ -2234,28 +2219,34 @@ Anhang 2
 |  |  | 17.50 |  | BA, CO | Früchte der Gattungen Capsicum oder Pimenta, Kapern und Artischocken |
 |  |  | 10.— |  | PE | Früchte der Gattungen Capsicum oder Pimenta, Kapern und Artischocken |
 |  |  | frei |  | GE | Früchte der Gattungen Capsicum oder Pimenta, Karotten (Möhren), Knoblauch, Kohl, Broccoli |
+|  |  | frei |  | IL | Früchte der Gattungen Capsicum oder Pimenta, Kapern und Artischocken |
+|  |  | 17.50 |  | IL | andere als Früchte der Gattungen Capsicum oder Pimenta, Kapern und Artischocken |
 |  |  | 21.25 |  | CN |  |
 |  |  | 17.50 |  | GE, PH |  |
 |  |  | 10.— |  | EC |  |
 |  | 9921 | 45.— |  | CN, EC |  |
 |  |  | 40.— |  | PH |  |
-|  | 9939 |  | 25.— | IL, TR | Früchte der Gattung Capsicum, Kapern und Artischocken |
+|  | 9939 |  | 25.— | TR | Früchte der Gattung Capsicum, Kapern und Artischocken |
 |  |  |  | 25.— | MA | Früchte der Gattungen Capsicum oder Pimenta, Kapern und Artischocken (ohne andere Gemüse) |
 |  |  |  | 25.— | MK | Mischungen aus Tomaten und Peperoni «Ajvar»; Früchte der Gattung Capsicum, Kapern und Artischocken |
 |  |  | 17.50 |  | KR | Früchte der Gattungen Capsicum oder Pimenta, Kapern und Artischocken (ohne andere Gemüse) |
 |  |  | 17.50 |  | LB | Früchte der Gattungen Capsicum oder Pimenta |
+|  |  | frei |  | IL | Früchte der Gattungen Capsicum oder Pimenta, Kapern und Artischocken |
+|  |  | 17.50 |  | IL | andere als Früchte der Gattungen Capsicum oder Pimenta, Kapern und Artischocken |
 |  |  | 17.50 |  | BA, CO | Früchte der Gattungen Capsicum oder Pimenta, Kapern und Artischocken |
 |  |  | 10.— |  | PE | Früchte der Gattungen Capsicum oder Pimenta, Kapern und Artischocken |
 |  |  | frei |  | BA | Mischungen aus Tomaten und Peperoni «Ajvar» |
 |  |  | frei |  | GE | Früchte der Gattungen Capsicum oder Pimenta, Tomaten, Gurken, Karotten (Möhren), Knoblauch, Randen, Kohl, ohne andere Gemüse |
 |  |  | 21.25 |  | CN |  |
 |  |  | 17.50 |  | EC, GE, PH |  |
-|  | 9941 |  | 35.— | IL, MK, PS, TR | Früchte der Gattung Capsicum, Kapern und Artischocken |
+|  | 9941 |  | 35.— | MK, PS, TR | Früchte der Gattung Capsicum, Kapern und Artischocken |
 |  |  |  | 35.— | MA | Früchte der Gattungen Capsicum oder Pimenta, Kapern und Artischocken (ohne andere Gemüse) |
 |  |  |  | 35.— | MX | Früchte der Gattungen Capsicum oder Pimenta |
 |  |  | 24.50 |  | KR | Früchte der Gattungen Capsicum oder Pimenta, Kapern und Artischocken (ohne andere Gemüse) |
 |  |  | 24.50 |  | LB | Früchte der Gattungen Capsicum oder Pimenta |
 |  |  | 24.50 |  | BA, CO | Früchte der Gattungen Capsicum oder Pimenta, Kapern und Artischocken |
+|  |  | frei |  | IL | Früchte der Gattungen Capsicum oder Pimenta, Kapern und Artischocken |
+|  |  | 24.50 |  | IL | andere als Früchte der Gattungen Capsicum oder Pimenta, Kapern und Artischocken |
 |  |  | 24.50 |  | GT | Früchte der Gattungen Capsicum oder Pimenta, Palmherzen, Knoblauch und Pacaya |
 |  |  | 15.— |  | PE | Früchte der Gattungen Capsicum oder Pimenta, Kapern und Artischocken |
 |  |  | frei |  | GE | Früchte der Gattungen Capsicum oder Pimenta, Gurken, Karotten (Möhren), Knoblauch, Kohl |
@@ -2263,13 +2254,15 @@ Anhang 2
 |  |  | 24.50 |  | GE, PH |  |
 |  |  | 15.— |  | EC |  |
 |  | 9951 | 63.— |  | CN, EC |  |
-|  | 9969 |  | 35.— | IL, TR | Früchte der Gattung Capsicum, Kapern und Artischocken |
+|  | 9969 |  | 35.— | TR | Früchte der Gattung Capsicum, Kapern und Artischocken |
 |  |  |  | 35.— | MK | Mischungen aus Tomaten und Peperoni «Ajvar»; Früchte der Gattung Capsicum, Kapern und Artischocken |
 |  |  |  | 35.— | MA | Früchte der Gattungen Capsicum oder Pimenta, Kapern und Artischocken (ohne andere Gemüse) |
 |  |  |  | 35.— | MX | Früchte der Gattungen Capsicum oder Pimenta |
 |  |  | 24.50 |  | KR | Früchte der Gattungen Capsicum oder Pimenta, Kapern und Artischocken (ohne andere Gemüse) |
 |  |  | 24.50 |  | LB | Früchte der Gattungen Capsicum oder Pimenta |
 |  |  | 24.50 |  | BA, CO | Früchte der Gattungen Capsicum oder Pimenta, Kapern und Artischocken |
+|  |  | frei |  | IL | Früchte der Gattungen Capsicum oder Pimenta, Kapern und Artischocken |
+|  |  | 24.50 |  | IL | andere als Früchte der Gattungen Capsicum oder Pimenta, Kapern und Artischocken |
 |  |  | 24.50 |  | GT | Früchte der Gattungen Capsicum oder Pimenta, Palmherzen, Knoblauch, Maiskölbchen und Pacaya |
 |  |  | 15.— |  | PE | Früchte der Gattungen Capsicum oder Pimenta, Kapern und Artischocken |
 |  |  | frei |  | KR | gegorener Kohl oder Rettich, gewürzt (sog. «Kimchi»), in Aufmachungen für den Einzelverkauf |
@@ -2277,10 +2270,10 @@ Anhang 2
 |  |  | frei |  | GE | Früchte der Gattungen Capsicum oder Pimenta, Tomaten, Karotten (Möhren), Knoblauch, Randen, Kohl, ohne andere Gemüse |
 |  |  | 29.75 |  | CN |  |
 |  |  | 24.50 |  | EC, GE, PH |  |
-| 2006. | 0010 | frei |  | AL, BA, CL, CN, CO, CR, EC, GCC, GE, GT, IL, JP, KR, LB, MA, ME, MK, MX, PE, PH, RS, SACU, SG, TR, UA |  |
+| 2006. | 0010 | frei |  | AL, BA, CL, CN, CO, CR, EC, GCC, GE, GT, JP, KR, LB, MA, ME, MK, MX, PE, PH, RS, SACU, SG, TR, UA |  |
 |  | 0020 |  | 22.50 | MA |  |
-|  |  | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  | 0080 |  | 9.— | IL, TR | Ananas |
+|  |  | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 0080 |  | 9.— | TR | Ananas |
 |  |  |  | 22.50 | IL | Zitrusfrüchte |
 |  |  |  | 22.50 | MA, MK | andere als Äpfel und Birnen |
 |  |  | 9.50 |  | JO, KR | Zitrusfrüchte |
@@ -2289,34 +2282,35 @@ Anhang 2
 |  |  | frei |  | CO, SACU | Ananas |
 |  |  | frei |  | PE | andere als Äpfel und Birnen |
 |  |  | frei |  | CN, EC, GE, PH |  |
-| 2007. | 1000 | frei |  | IL, TR | aus Ananas oder tropischen Früchten |
+| 2007. | 1000 | frei |  | TR | aus Ananas oder tropischen Früchten |
 |  |  | frei |  | CL, EG, LB | aus tropischen Früchten |
-|  |  | bT |  | AL, BA, CA, CAS, CO, EC, GCC, GE, HK, JP, KR, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
-|  |  | bT |  | CL, EG, LB | andere als aus tropischen Früchten |
+|  |  | bT |  | AL, BA, CA, CAS, CO, EC, GCC, GE, HK, IL, JP, KR, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
+|  |  | bT |  | CL, LB | andere als aus tropischen Früchten |
 |  |  |  | 10.— | CN |  |
-|  | 9110 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
-|  | 9120 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
+|  | 9110 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
+|  | 9120 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
 |  |  |  | 10.— | CN |  |
 |  | 9911 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  | 9919 | frei |  | TR | Kastanien- und Haselnusspaste, Passionsfrüchte, Litchis und Jackfruits |
-|  |  | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JO, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
-|  | 9921 | frei |  | CL, EG, IL, JO, LB, MK, SG, TR |  |
-|  |  | bT |  | AL, BA, CA, CAS, CO, EC, GCC, GE, HK, JP, KR, ME, PE, PH, PS, RS, SACU, UA |  |
+|  |  | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
+|  | 9921 | frei |  | CL, EG, JO, LB, MK, SG, TR |  |
+|  |  | bT |  | AL, BA, CA, CAS, CO, EC, GCC, GE, HK, IL, JP, KR, ME, PE, PH, PS, RS, SACU, UA |  |
 |  |  |  | 10.— | CN |  |
-|  | 9929 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
+|  | 9929 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
 |  |  |  | 14.— | CN |  |
 |  |  | frei |  | TR | Ananas |
-| 2008. | 1110 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+| 2008. | 1110 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  |  |  | 44.— | MX |  |
 |  |  |  | 59.— | CN |  |
 |  | 1190 | frei |  | CAS, CL, CN, EC, EG, GCC, GE, IL, JP, KR, LB, MA, MK, MX, PH, SACU, SG, TR, UA |  |
 |  |  | frei |  | AL, BA, CA, CO, HK, ME, PE, PS, RS | geröstete Erdnüsse |
-|  | 1910 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JP, KR, LB, MA, ME, MK, MX, PE, PH, RS, SACU, SG, TR, UA |  |
-|  | 1990 |  | 7.50 | IL, MA, MK, TR | Haselnüsse, Pistazien |
+|  | 1910 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, LB, MA, ME, MK, MX, PE, PH, RS, SACU, SG, TR, UA |  |
+|  | 1990 |  | 7.50 | MA, MK, TR | Haselnüsse, Pistazien |
 |  |  |  | 7.50 | MX |  |
 |  |  | 3.50 |  | AL, BA, CL, CO, EC, EG, GT, JP, KR, LB, ME, PE, RS, SACU |  |
 |  |  | frei |  | CN, GE, PH |  |
-|  | 2000 |  | 10.— | IL, MA, MX, TR |  |
+|  |  | frei |  | IL | Haselnüsse, Pistazien |
+|  | 2000 |  | 10.— | MA, MX, TR |  |
 |  |  | 8.— |  | UA |  |
 |  |  | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JP, KR, LB, ME, MK, PE, PH, RS, SACU, SG |  |
 |  | 3010 |  | 12.50 | IL, MA, MK, MX |  |
@@ -2349,74 +2343,74 @@ Anhang 2
 |  |  | 8.— |  | AL, BA, CO, EC, GT, KR, ME, PE, PH, RS, SACU |  |
 |  |  | 16.80 |  | CN |  |
 |  |  | frei |  | GE |  |
-|  | 9911 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JP, KR, LB, MA, ME, MK, MX, PE, PH, RS, SACU, SG, TR, UA |  |
+|  | 9911 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, LB, MA, ME, MK, MX, PE, PH, RS, SACU, SG, TR, UA |  |
 |  | 9919 |  | 5.— | MA, MK |  |
-|  |  |  | 6.— | IL, TR | aus Bananen |
+|  |  |  | 6.— | TR | aus Bananen |
 |  |  | 13.— |  | AL, BA, CO, GT, KR, ME, PE, RS |  |
 |  |  | frei |  | CR, SACU | aus Bananen |
 |  |  | 10.80 |  | CN, EC, GE |  |
 |  |  | frei |  | EC | nicht auf der Grundlage von Kernobst, Kirschen oder Zwetschgen |
 |  |  | frei |  | PH |  |
-|  | 9996 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, IL, JP, KR, LB, MA, ME, MK, MX, PE, PH, RS, SACU, SG, TR, UA |  |
+|  | 9996 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JP, KR, LB, MA, ME, MK, MX, PE, PH, RS, SACU, SG, TR, UA |  |
 |  | 9997 |  | 6.— | MA |  |
 |  |  |  | 5.— | MK |  |
 |  |  | 20.— |  | AL, BA, CO, CR, GT, KR, ME, PE, RS, SACU |  |
 |  |  | 15.30 |  | CN, GE, PH |  |
 |  |  | 10.80 |  | EC |  |
-|  | 9998 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 9998 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  | 9999 | frei |  | HK | Ingwer |
 |  |  | 69.30 |  | CN |  |
 |  |  | 61.60 |  | PH |  |
 |  |  | 50.— |  | EC |  |
-| 2009. | 1110 | frei |  | AL, BA, CAS, GCC, IL, JO, JP, KR, MA, ME, PS, RS, SG, TR, UA | eingedickt |
-|  |  | frei |  | CL, CN, CO, EC, EG, GE, LB, MX, PE, SACU |  |
-|  | 1120 |  | 14.— | IL, MA, PS | eingedickt |
+| 2009. | 1110 | frei |  | AL, BA, CAS, GCC, JO, JP, KR, MA, ME, PS, RS, SG, TR, UA | eingedickt |
+|  |  | frei |  | CL, CN, CO, EC, EG, GE, IL, LB, MX, PE, SACU |  |
+|  | 1120 |  | 14.— | MA, PS | eingedickt |
 |  |  |  | 14.— | MX |  |
 |  |  | 35.— |  | JO, KR, UA | eingedickt |
-|  |  | 35.— |  | AL, CAS, CO, EC, EG, GE, LB, ME, PE, RS, SACU |  |
+|  |  | 35.— |  | AL, CAS, CO, EC, EG, GE, IL, LB, ME, PE, RS, SACU |  |
 |  |  | frei |  | BA, CN |  |
-|  | 1210 | frei |  | AL, BA, CAS, CN, CO, EC, EG, GCC, GE, JP, LB, ME, MX, PE, PH, RS, SACU |  |
+|  | 1210 | frei |  | AL, BA, CAS, CN, CO, EC, EG, GCC, GE, IL, JP, LB, ME, MX, PE, PH, RS, SACU |  |
 |  | 1220 |  | 14.— | MX |  |
-|  |  | 35.— |  | AL, CAS, CO, EG, GE, LB, ME, PE, RS, SACU |  |
+|  |  | 35.— |  | AL, CAS, CO, EG, GE, IL, LB, ME, PE, RS, SACU |  |
 |  |  | frei |  | BA, CN, EC, PH |  |
 |  | 1930 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, IL, JO, JP, KR, LB, MA, ME, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  | 1940 |  | 14.— | IL, MA, PS | eingedickt |
+|  | 1940 |  | 14.— | MA, PS | eingedickt |
 |  |  |  | 14.— | MX |  |
 |  |  | 35.— |  | JO, KR | eingedickt |
-|  |  | 35.— |  | AL, CAS, CO, EC, EG, GE, LB, ME, PE, RS, SACU |  |
+|  |  | 35.— |  | AL, CAS, CO, EC, EG, GE, IL, LB, ME, PE, RS, SACU |  |
 |  |  | frei |  | BA, CN, PH |  |
-|  | 2110 | frei |  | BA, CN |  |
+|  | 2110 | frei |  | BA, CN, IL |  |
 |  | 2120 |  | 14.— | MX |  |
-|  |  | 35.— |  | AL, CO, EC, EG, GE, GT, JO, KR, LB, ME, PA, PE, RS, SACU |  |
+|  |  | 35.— |  | AL, CO, EC, EG, GE, GT, IL, JO, KR, LB, ME, PA, PE, RS, SACU |  |
 |  |  | frei |  | BA, CN |  |
 |  | 2910 | frei |  | AL, BA, CAS, CN, CO, EC, EG, GCC, GE, IL, JO, JP, KR, LB, MA, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
-|  | 2920 |  | 14.— | IL, MA | eingedickt |
+|  | 2920 |  | 14.— | MA | eingedickt |
 |  |  |  | 14.— | MX |  |
-|  |  | 35.— |  | AL, CO, EC, EG, GE, GT, JO, KR, LB, ME, PA, PE, RS, SACU |  |
+|  |  | 35.— |  | AL, CO, EC, EG, GE, GT, IL, JO, KR, LB, ME, PA, PE, RS, SACU |  |
 |  |  | frei |  | BA, CN, PH |  |
-|  | 3111 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, JP, KR, LB, MA, ME, MX, PE, RS, SACU, SG, UA |  |
+|  | 3111 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, IL, JP, KR, LB, MA, ME, MX, PE, RS, SACU, SG, UA |  |
 |  | 3119 |  | 14.— | MX |  |
-|  |  | 6.— |  | AL, CO, ME, RS, SACU |  |
+|  |  | 6.— |  | AL, CO, IL, ME, RS, SACU |  |
 |  |  | frei |  | PE | Zitronen- und Limettensaft |
 |  |  | frei |  | BA, CN, EC, GE |  |
 |  | 3120 | frei |  | BA, CN, EC |  |
 |  | 3911 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, IL, JP, KR, LB, MA, ME, MX, PE, PH, RS, SACU, TR, UA |  |
-|  | 3919 |  | 14.— | IL, MA, MX, TR |  |
+|  | 3919 |  | 14.— | MA, MX, TR |  |
 |  |  | 6.— |  | AL, CA, CAS, CO, EG, JO, KR, LB, ME, RS, SACU, UA |  |
 |  |  | frei |  | PE | Zitronen- und Limettensaft |
-|  |  | frei |  | BA, CN, EC, GE, PH |  |
+|  |  | frei |  | BA, CN, EC, GE, IL, PH |  |
 |  | 3920 | frei |  | BA, CN, EC |  |
-|  | 4110 |  | 11.— | IL, MA, TR |  |
+|  | 4110 |  | 11.— | MA, TR |  |
 |  |  | 3.— |  | GT, UA |  |
 |  |  | frei |  | AL, BA, CA, CL, CN, CO, CR, EC, EG, GCC, GE, JP, KR, LB, ME, MX, PA, PE, PH, RS, SACU, SG |  |
-|  | 4120 |  | 28.— | IL, MA, TR |  |
+|  | 4120 |  | 28.— | MA, TR |  |
 |  |  | 7.— |  | UA |  |
 |  |  | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, JP, KR, LB, ME, MX, PE, PH, RS, SACU |  |
-|  | 4910 |  | 11.— | IL, MA, TR |  |
+|  | 4910 |  | 11.— | MA, TR |  |
 |  |  | 3.— |  | UA |  |
 |  |  | frei |  | AL, BA, CA, CL, CN, CO, EC, EG, GCC, GE, JP, KR, LB, ME, MX, PA, PE, PH, RS, SACU, SG |  |
 |  |  | 5.— |  | CR, GT |  |
-|  | 4920 |  | 28.— | IL, MA, TR |  |
+|  | 4920 |  | 28.— | MA, TR |  |
 |  |  | 7.— |  | UA |  |
 |  |  | frei |  | AL, BA, CA, CL, CN, CO, EC, EG, GCC, GE, GT, JP, KR, LB, ME, MX, PA, PE, PH, RS, SACU |  |
 |  |  | 10.— |  | CR |  |
@@ -2427,8 +2421,8 @@ Anhang 2
 |  |  | 20.40 |  | CN |  |
 |  | 6122 | 40.— |  | BA |  |
 |  |  | 30.— |  | CN |  |
-|  | 6910 | 50.— |  | AL, CAS, CL, CN, CO, EG, GE, IL, KR, LB, MA, ME, MK, PE, PS, RS, SACU, TR, UA |  |
-|  |  | frei |  | BA, EC |  |
+|  | 6910 | 50.— |  | AL, CAS, CL, CN, CO, EG, GE, KR, LB, MA, ME, MK, PE, PS, RS, SACU, TR, UA |  |
+|  |  | frei |  | BA, EC, IL |  |
 |  | 7111 | 18.— |  | CN |  |
 |  | 7121 | 30.— |  | CN |  |
 |  | 7910 | 50.— |  | CN |  |
@@ -2448,15 +2442,15 @@ Anhang 2
 |  | 8921 | 18.— |  | CN |  |
 |  | 8931 | 30.— |  | CN |  |
 |  | 8941 | 50.— |  | CN |  |
-|  | 8981 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, IL, JP, KR, LB, MA, ME, MK, MX, PE, PH, RS, SACU, SG, TR, UA |  |
-|  | 8989 | frei |  | IL, MA, SACU, TR | von Datteln |
+|  | 8981 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JP, KR, LB, MA, ME, MK, MX, PE, PH, RS, SACU, SG, TR, UA |  |
+|  | 8989 | frei |  | MA, SACU, TR | von Datteln |
 |  |  |  | 5.60 | MK, MX |  |
 |  |  | 14.40 |  | EG, LB |  |
 |  |  | 14.— |  | CO, PE |  |
 |  |  | frei |  | AL, BA, EC, GE, ME, PH, RS, UA |  |
 |  |  | 10.— |  | CN |  |
-|  | 8991 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, IL, JP, KR, LB, MA, ME, MK, MX, PE, PH, RS, SACU, SG, TR, UA |  |
-|  | 8999 | frei |  | IL, MA, SACU, TR | von Datteln |
+|  | 8991 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JP, KR, LB, MA, ME, MK, MX, PE, PH, RS, SACU, SG, TR, UA |  |
+|  | 8999 | frei |  | MA, SACU, TR | von Datteln |
 |  |  |  | 14.— | MK, MX |  |
 |  |  | 45.50 |  | AL, BA, CO, EG, GE, LB, ME, PA, PE, PH, RS |  |
 |  |  | frei |  | RS | von Himbeeren oder Sauerkirschen |
@@ -2472,8 +2466,8 @@ Anhang 2
 |  | 9031 | 50.— |  | CN |  |
 |  | 9041 | 14.— |  | CN |  |
 |  | 9051 | 25.20 |  | CN |  |
-|  | 9061 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, IL, JP, KR, LB, ME, MK, MX, PE, PH, RS, SACU, SG, TR, UA |  |
-|  | 9069 | frei |  | IL, TR | auf der Grundlage von Ananas |
+|  | 9061 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JP, KR, LB, ME, MK, MX, PE, PH, RS, SACU, SG, TR, UA |  |
+|  | 9069 | frei |  | TR | auf der Grundlage von Ananas |
 |  |  | frei |  | AL, BA, CO, EC, EG, GE, KR, LB, ME, MX, PH, RS |  |
 |  |  | frei |  | SACU | von Datteln |
 |  |  | frei |  | PE | keinen Trauben- oder Erdbeersaft enthaltend |
@@ -2481,86 +2475,83 @@ Anhang 2
 |  |  | 5.60 |  | CN |  |
 |  | 9071 | 35.— |  | CN |  |
 |  | 9081 | 63.— |  | CN |  |
-|  | 9098 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, IL, JP, KR, LB, ME, MK, MX, PE, PH, RS, SACU, SG, TR, UA |  |
-|  | 9099 | frei |  | IL, TR | auf der Grundlage von Ananas |
+|  | 9098 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JP, KR, LB, ME, MK, MX, PE, PH, RS, SACU, SG, TR, UA |  |
+|  | 9099 | frei |  | TR | auf der Grundlage von Ananas |
 |  |  | frei |  | AL, BA, CO, EC, EG, GE, KR, LB, ME, MX, PH, RS |  |
 |  |  | frei |  | SACU | von Datteln |
 |  |  | frei |  | PE | keinen Trauben- oder Erdbeersaft enthaltend |
 |  |  |  | 14.— | MK |  |
 |  |  | 14.40 |  | CN |  |
-| 2101. | 1100 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  |  | 150.— |  | IL |  |
-|  | 1211 | 150.— |  | IL |  |
-|  |  | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA | CL Maximum 127.50 |
+| 2101. | 1100 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 1211 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA | CL Maximum 127.50 |
 |  |  |  | 44.— | CN |  |
-|  | 1219 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  |  | 150.— |  | IL |  |
-|  | 1291 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 1219 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 1291 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  |  |  | 44.— | CN |  |
-|  | 1299 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EG, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 1299 | frei |  | AL, BA, CA, CAS, CL, CN, CO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  |  | bT |  | EC |  |
-|  | 2011 | frei |  | CL, IL, MX, SG, TR |  |
-|  |  | bT |  | AL, BA, CA, CAS, CO, EC, EG, GCC, GE, HK, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, UA |  |
+|  | 2011 | frei |  | CL, MX, SG, TR |  |
+|  |  | bT |  | AL, BA, CA, CAS, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, UA |  |
 |  |  |  | 44.— | CN |  |
-|  | 2019 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  | 2091 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 2019 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 2091 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  |  |  | 44.— | CN |  |
-|  | 2099 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-|  | 3000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  |  | frei |  | IL, JO, MA, TN | andere als geröstete Zichorie und ihre Auszüge, Essenzen und Konzentrate |
-| 2102. | 1091 |  | 10.— | IL, TR |  |
-|  | 1099 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  | 2011 |  | 6.— | IL, TR | Hefen, natürliche, abgestorben |
-|  | 2019 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  |  | frei |  | IL, JO, MA, TN | Hefen, natürliche, abgestorben |
-|  | 2029 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  | 3000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-| 2103. | 1000/2000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-|  | 3011 |  | 5.— | IL, JP, TR |  |
-|  | 3018/3019 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  | 9000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 2099 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 3000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  |  | frei |  | JO, MA, TN | andere als geröstete Zichorie und ihre Auszüge, Essenzen und Konzentrate |
+| 2102. | 1091 |  | 10.— | TR |  |
+|  | 1099 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 2011 |  | 6.— | TR | Hefen, natürliche, abgestorben |
+|  | 2019 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  |  | frei |  | JO, MA, TN | Hefen, natürliche, abgestorben |
+|  | 2029 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 3000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+| 2103. | 1000/2000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 3011 |  | 5.— | JP, TR |  |
+|  | 3018/3019 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 9000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  |  | frei |  | JP | andere als flüssiges Mango-Chutney |
-| 2104. | 1000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+| 2104. | 1000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  | 2000 | frei |  | LB, MX |  |
-|  |  | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, JP, KR, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  |  | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JP, KR, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  |  |  | 2.— | CN |  |
-| 2105. | 0010/0053 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+| 2105. | 0010/0053 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  |  |  | 10.— | CN |  |
-| 2106. | 1011 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+| 2106. | 1011 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  |  |  | 72.— | CN |  |
-|  | 1019 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-|  | 9010 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 1019 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 9010 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  | 9021/9023 | bT |  | CAS, CL, EC, GE, IL, JO, JP, MA, PH, TN |  |
-|  |  | bT |  | AL, BA, CA, CO, EG, GCC, HK, KR, LB, ME, MK, PE, PS, RS, SACU, SG, TR, UA | andere als gefärbte oder aromatisierte Zuckersirupe |
+|  |  | bT |  | AL, BA, CA, CO, GCC, HK, KR, LB, ME, MK, PE, PS, RS, SACU, SG, TR, UA | andere als gefärbte oder aromatisierte Zuckersirupe |
 |  |  |  | 120.— | CN |  |
-|  | 9024 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-|  | 9029 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  | 9030 | 20.— |  | IL, JO, MA, TN |  |
-|  |  | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 9024 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 9029 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 9030 | 20.— |  | JO, MA, TN |  |
+|  |  | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  | 9040 | bT |  | IL, JO, JP, MA, TN |  |
-|  |  | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  | 9050 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  |  | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 9050 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  |  |  | 44.— | CN |  |
-|  | 9060/9073 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 9060/9073 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  |  |  | 44.— | CN |  |
-|  | 9074 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 9074 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  |  |  | 44.— | CN |  |
-|  | 9075 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 9075 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  |  |  | 44.— | CN |  |
-|  | 9076 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 9076 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  |  |  | 44.— | CN |  |
-|  | 9094 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 9094 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  |  | frei |  | CN |  |
-|  | 9095 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 9095 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  |  |  | 44.— | CN |  |
-|  | 9096 | bT |  | AL, BA, CA, CAS, CL, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 9096 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  |  |  | 44.— | CN |  |
-|  | 9099 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-| 2201. | 1000/9000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, IL, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-| 2202. | 1000 | 2.— |  | IL, JO, MA, TN |  |
-|  |  | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  | 9100 | 2.— |  | IL, JO, MA, TN |  |
-|  |  | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 9099 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+| 2201. | 1000/9000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, IL, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+| 2202. | 1000 | 2.— |  | JO, MA, TN |  |
+|  |  | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 9100 | 2.— |  | JO, MA, TN |  |
+|  |  | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  | 9911 | frei |  | CN |  |
 |  | 9921 | 45.— |  | CN |  |
 |  | 9931 | 22.95 |  | CN, PH |  |
@@ -2575,38 +2566,38 @@ Anhang 2
 |  | 9971 | 18.— |  | CN |  |
 |  | 9989 | 15.30 |  | CN |  |
 |  |  | frei |  | EC |  |
-|  | 9990 | 2.— |  | IL, JO, MA, TN |  |
-|  |  | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-| 2203. | 0010 | 6.— |  | IL, MA, TN |  |
-|  |  | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  | 0020 | 3.50 |  | IL, MA, TN |  |
-|  |  | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  | 0031 | 6.— |  | IL, MA, TN |  |
-|  |  | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  | 0039 | 8.— |  | IL, MA, TN |  |
-|  |  | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 9990 | 2.— |  | JO, MA, TN |  |
+|  |  | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+| 2203. | 0010 | 6.— |  | MA, TN |  |
+|  |  | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 0020 | 3.50 |  | MA, TN |  |
+|  |  | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 0031 | 6.— |  | MA, TN |  |
+|  |  | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 0039 | 8.— |  | MA, TN |  |
+|  |  | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 | 2204. | 1000 |  | 26.— | IL, MA, MK, TR |  |
 |  |  | 65.— |  | AL, BA, CA, CO, GE, JP, KR, ME, PE, RS, SACU, TN |  |
 |  |  | 72.80 |  | CN |  |
-|  | 2150 |  | 17.50 | IL, MA, MK |  |
+|  | 2150 |  | 17.50 | MA, MK |  |
 |  |  | 7.50 |  | BA, CA, CO, JP, KR, PE, TN |  |
-|  |  | frei |  | GE, ME, RS, SACU |  |
+|  |  | frei |  | GE, IL, ME, RS, SACU |  |
 |  |  | 20.— |  | CN |  |
-|  | 2241/2242 | frei |  | GE, ME, SACU |  |
-|  | 2250 |  | 15.— | IL, TR |  |
+|  | 2241/2242 | frei |  | GE, IL, ME, SACU |  |
+|  | 2250 |  | 15.— | TR |  |
 |  |  |  | 17.50 | MA, MK |  |
 |  |  | 10.— |  | UA |  |
 |  |  | 7.50 |  | AL, BA, CO, PE |  |
 |  |  | 8.— |  | CA, JP, KR, TN |  |
-|  |  | frei |  | GE, ME, RS, SACU |  |
+|  |  | frei |  | GE, IL, ME, RS, SACU |  |
 |  |  | 20.40 |  | CN |  |
-|  | 2943/2944 | frei |  | GE, ME, SACU |  |
-|  | 2960 |  | 15.— | IL, TR |  |
+|  | 2943/2944 | frei |  | GE, IL, ME, SACU |  |
+|  | 2960 |  | 15.— | TR |  |
 |  |  |  | 17.50 | MA, MK |  |
 |  |  | 10.— |  | UA |  |
 |  |  | 7.50 |  | AL, BA, CO, PE |  |
 |  |  | 8.— |  | CA, JP, KR, TN |  |
-|  |  | frei |  | GE, ME, RS, SACU |  |
+|  |  | frei |  | GE, IL, ME, RS, SACU |  |
 |  |  | 20.40 |  | CN |  |
 |  | 3000 | frei |  | CN, CO, GE, JP, KR, PE, SACU |  |
 | 2205. | 1010/9020 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
@@ -2617,55 +2608,55 @@ Anhang 2
 |  |  | frei |  | CN, PH |  |
 | 2207. | 1000 | frei |  | AL, BA, CA, CAS, CL, CN, EC, GE, IL, JP, MA, MX, RS, SACU, SG, TR, UA |  |
 |  | 2000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-| 2208. | 2011/3020 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  | 4010/4020 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  | 5011/6020 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  | 7000 | frei |  | IL, MA, TN | gezuckert oder Eier enthaltend |
-|  |  | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+| 2208. | 2011/3020 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 4010/4020 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 5011/6020 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 7000 | frei |  | MA, TN | gezuckert oder Eier enthaltend |
+|  |  | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  | 9010/9022 | frei |  | AL, BA, CA, CL, CN, CO, CR, EC, GCC, GE, HK, JP, KR, LB, ME, MK, MX, PA, PE, PS, RS, SACU, SG, TR, UA |  |
 |  | 9091 | 451.80 |  | CN |  |
 |  | 9099 | frei |  | AL, BA, CA, CL, CN, CO, CR, EC, GCC, GE, HK, JP, KR, LB, ME, MK, PA, PE, PS, RS, SACU, SG, TR, UA |  |
-|  |  | 45.— |  | IL, MA, TN | gesüsste, auch aromatisierte gebrannte Wasser: gezuckert oder Eier enthaltend |
-| 2209. | 0000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-| 2301. | 1090 | frei |  | CA, CR, FO, GT, IL, JO, LB, MA, MK, PS, TN, TR, UA | von Walen |
+|  |  | 45.— |  | MA, TN | gesüsste, auch aromatisierte gebrannte Wasser: gezuckert oder Eier enthaltend |
+| 2209. | 0000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+| 2301. | 1090 | frei |  | CA, CR, FO, GT, JO, LB, MA, MK, PS, TN, TR, UA | von Walen |
 |  |  | frei |  | AL, BA, CL, CN, CO, EC, GCC, GE, HK, KR, ME, MX, PA, PE, RS, SACU, SG |  |
 |  |  | frei |  | JP | vollständig aus Fischen hergestellt |
 |  | 2090 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
-| 2302. | 1090 | frei |  | AL, BA, CA, CAS, CN, CO, EC, GCC, GE, HK, IL, JP, KR, ME, MX, PE, RS, SACU, TR |  |
+| 2302. | 1090 | frei |  | AL, BA, CA, CAS, CN, CO, EC, GCC, GE, HK, JP, KR, ME, MX, PE, RS, SACU, TR |  |
 |  | 3010 | 81.— |  | CN |  |
-|  | 3090 | frei |  | AL, BA, CAS, CN, CO, EC, GCC, GE, HK, IL, JP, KR, ME, MX, PE, RS, SACU, TR |  |
+|  | 3090 | frei |  | AL, BA, CAS, CN, CO, EC, GCC, GE, HK, JP, KR, ME, MX, PE, RS, SACU, TR |  |
 |  | 4010 | 81.— |  | CN |  |
-|  | 4080 | frei |  | AL, BA, CAS, CN, CO, EC, GCC, GE, HK, IL, JP, KR, ME, MX, PE, RS, SACU, TR |  |
-|  | 4099 | frei |  | AL, BA, CAS, CN, CO, EC, GCC, GE, HK, IL, JP, KR, ME, MX, PE, RS, SACU, TR |  |
-|  | 5090 | frei |  | AL, BA, CAS, CN, CO, EC, GCC, GE, HK, IL, JP, KR, ME, MX, PE, RS, SACU, TR |  |
+|  | 4080 | frei |  | AL, BA, CAS, CN, CO, EC, GCC, GE, HK, JP, KR, ME, MX, PE, RS, SACU, TR |  |
+|  | 4099 | frei |  | AL, BA, CAS, CN, CO, EC, GCC, GE, HK, JP, KR, ME, MX, PE, RS, SACU, TR |  |
+|  | 5090 | frei |  | AL, BA, CAS, CN, CO, EC, GCC, GE, HK, JP, KR, ME, MX, PE, RS, SACU, TR |  |
 | 2303. | 1090 | frei |  | AL, BA, CN, CO, EC, GCC, GE, HK, JP, KR, ME, MX, PE, RS, SACU, SG |  |
 |  | 2090 | frei |  | AL, BA, CL, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MX, PE, RS, SACU |  |
 |  | 3090 | frei |  | AL, BA, CN, CO, EC, GCC, GE, HK, JP, KR, ME, MX, PE, RS, SACU, SG |  |
-| 2304. | 0090 | frei |  | AL, BA, CAS, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MX, PE, RS, SACU, SG, TR |  |
-| 2305. | 0090 | frei |  | AL, BA, CAS, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MX, PE, RS, SACU, TR |  |
-| 2306. | 1090 | frei |  | AL, BA, CAS, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MX, PE, RS, SACU, TR |  |
-|  | 2090 | frei |  | AL, BA, CAS, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MX, PE, RS, SACU, TR, UA |  |
-|  | 3090 | frei |  | AL, BA, CAS, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MX, PE, RS, SACU, SG, TR |  |
-|  | 4190 | frei |  | AL, BA, CAS, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MX, PE, RS, SACU, TR |  |
-|  | 4990 | frei |  | AL, BA, CAS, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MX, PE, RS, SACU, TR |  |
-|  | 5090 | frei |  | AL, BA, CAS, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MX, PE, PH, RS, SACU, TR |  |
-|  | 6090 | frei |  | AL, BA, CAS, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MX, PE, RS, SACU, TR |  |
-|  | 9019 | frei |  | AL, BA, CAS, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MX, PE, RS, SACU, SG, TR |  |
-|  | 9029 | frei |  | AL, BA, CAS, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MX, PE, RS, SACU, SG, TR |  |
+| 2304. | 0090 | frei |  | AL, BA, CAS, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MX, PE, RS, SACU, SG, TR |  |
+| 2305. | 0090 | frei |  | AL, BA, CAS, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MX, PE, RS, SACU, TR |  |
+| 2306. | 1090 | frei |  | AL, BA, CAS, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MX, PE, RS, SACU, TR |  |
+|  | 2090 | frei |  | AL, BA, CAS, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MX, PE, RS, SACU, TR, UA |  |
+|  | 3090 | frei |  | AL, BA, CAS, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MX, PE, RS, SACU, SG, TR |  |
+|  | 4190 | frei |  | AL, BA, CAS, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MX, PE, RS, SACU, TR |  |
+|  | 4990 | frei |  | AL, BA, CAS, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MX, PE, RS, SACU, TR |  |
+|  | 5090 | frei |  | AL, BA, CAS, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MX, PE, PH, RS, SACU, TR |  |
+|  | 6090 | frei |  | AL, BA, CAS, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MX, PE, RS, SACU, TR |  |
+|  | 9019 | frei |  | AL, BA, CAS, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MX, PE, RS, SACU, SG, TR |  |
+|  | 9029 | frei |  | AL, BA, CAS, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MX, PE, RS, SACU, SG, TR |  |
 | 2307. | 0000 | frei |  | AL, BA, CL, CN, CO, EC, GCC, GE, HK, JP, KR, ME, MX, PE, RS, SACU |  |
 | 2308. | 0090 | frei |  | AL, BA, CN, CO, EC, GCC, GE, HK, JP, KR, ME, MX, PE, PH, RS, SACU |  |
 | 2309. | 1010 | frei |  | CA, EC, GE, PH |  |
 |  |  | 4.70 |  | CN |  |
-|  | 1021 |  | 7.50 | EC, IL, PH, TR |  |
+|  | 1021 |  | 7.50 | EC, PH, TR |  |
 |  |  | 6.40 |  | GE, SACU |  |
 |  |  | 10.20 |  | CN |  |
 |  | 1029 | frei |  | CA | jährliches Zollkontingent von 1000 t |
-|  |  |  | 7.50 | EC, IL, PH, TR |  |
+|  |  |  | 7.50 | EC, PH, TR |  |
 |  |  | 8.80 |  | CN |  |
 |  | 1091 | 10.20 |  | CN |  |
 |  | 1099 | 5.50 |  | EC, GE, PH, SACU |  |
 |  |  | 8.40 |  | CN |  |
-|  | 9020 | frei |  | AL, BA, CN, CO, EC, FO, GCC, GE, HK, IL, JP, KR, ME, MX, PE, RS, SACU, SG |  |
+|  | 9020 | frei |  | AL, BA, CN, CO, EC, FO, GCC, GE, HK, JP, KR, ME, MX, PE, RS, SACU, SG |  |
 |  | 9030 | frei |  | CN, JP, KR, MX, SG |  |
 |  | 9049 | frei |  | AL, CA, CAS, CL, EG, GCC, HK, JO, KR, LB, MA, ME, MK, MX, PH, PS, RS, SACU, SG, TN, UA | Solubles von Fischen |
 |  |  | frei |  | BA, CN, CO, EC, GE, JP, PE |  |
@@ -2673,11 +2664,11 @@ Anhang 2
 |  |  |  | 12.— | PE |  |
 |  | 9089 | frei |  | EC |  |
 |  | 9090 | frei |  | AL, BA, CL, CN, CO, EC, GCC, GE, HK, JP, KR, ME, MX, PE, PH, RS, SACU, SG |  |
-| 2401. | 1010 | frei |  | AL, BA, CAS, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
+| 2401. | 1010 | frei |  | AL, BA, CAS, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
 |  | 1090 | frei |  | CN, EC, PH |  |
-|  | 2010 | frei |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
+|  | 2010 | frei |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
 |  | 2090 | frei |  | CN, EC, PH |  |
-|  | 3010 | frei |  | AL, BA, CAS, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
+|  | 3010 | frei |  | AL, BA, CAS, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
 |  | 3090 | frei |  | CN, EC, PH |  |
 | 2402. | 1000 |  | 290.— | MX |  |
 |  |  | 1155.— |  | CO, CR |  |
@@ -2700,7 +2691,7 @@ Anhang 2
 |  |  | 884.— |  | CN |  |
 |  | 9920 | frei |  | CN, CO, GCC, GE, JP, KR, PE, SACU |  |
 |  | 9930 | frei |  | AL, BA, CN, CO, EC, GCC, GE, HK, JP, KR, ME, PE, RS, SACU, SG |  |
-|  | 9940 | frei |  | AL, BA, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MX, PE, RS, SACU, SG, TR, UA |  |
+|  | 9940 | frei |  | AL, BA, CL, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MX, PE, RS, SACU, SG, TR, UA |  |
 |  | 9990 | 497.70 |  | CN |  |
 | 2501. | 0010/ 2904.9900 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 | 2905. | 1110/4200 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
@@ -2712,43 +2703,40 @@ Anhang 2
 | 3501. | 1010 | frei |  | GE, JP, SACU |  |
 |  |  | 3.20 |  | CN |  |
 |  | 1090 | bT |  | JP |  |
-|  | 9011 | 4.— |  | FO, IL, JO, MA |  |
+|  | 9011 | 4.— |  | FO, JO, MA |  |
 |  |  | frei |  | GE, JP, SACU |  |
 |  |  | 3.20 |  | CN |  |
 |  | 9019 | bT |  | JP |  |
 |  |  | 3.60 |  | CN |  |
-|  | 9091 | 15.— |  | FO, IL, JO, MA |  |
+|  | 9091 | 15.— |  | FO, JO, MA |  |
 |  |  | frei |  | JP |  |
 |  | 9099 | bT |  | JP |  |
-| 3502. | 1110 |  | 80.— | FO, IL, JO, MA | ungeniessbar oder ungeniessbar gemacht |
+| 3502. | 1110 |  | 80.— | FO, JO, MA | ungeniessbar oder ungeniessbar gemacht |
 |  |  | 175.— |  | GE, SACU |  |
-|  | 1190 |  | 80.— | FO, IL, JO, MA | ungeniessbar oder ungeniessbar gemacht |
-|  | 1910 | frei |  | FO, IL, JO, MA | ungeniessbar oder ungeniessbar gemacht |
+|  | 1190 |  | 80.— | FO, JO, MA | ungeniessbar oder ungeniessbar gemacht |
+|  | 1910 | frei |  | FO, JO, MA | ungeniessbar oder ungeniessbar gemacht |
 |  |  | frei |  | GE, SACU |  |
-|  | 1990 |  | 80.— | FO, IL, JO, MA | ungeniessbar oder ungeniessbar gemacht |
-|  | 2000 | frei |  | FO, IL, JO, MA, TR | ungeniessbar oder ungeniessbar gemacht |
-|  |  | frei |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
+|  | 1990 |  | 80.— | FO, JO, MA | ungeniessbar oder ungeniessbar gemacht |
+|  | 2000 | frei |  | FO, JO, MA, TR | ungeniessbar oder ungeniessbar gemacht |
+|  |  | frei |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
 |  |  | 1.60 |  | CN |  |
 |  | 9000 | frei |  | AL, BA, CA, CAS, CL, CO, EC, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  |  | 1.60 |  | CN |  |
 | 3503. | 0000/ 3504.0000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-| 3505. | 1090 | frei |  | CN, CO, EC, FO, GE, IL, JO, JP, LB, MA, MK, PE, SACU, TN |  |
+| 3505. | 1090 | frei |  | CN, CO, EC, FO, GE, JO, JP, LB, MA, MK, PE, SACU, TN |  |
 |  | 2090 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 | 3506. | 1000/9180 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  | 9910 | frei |  | AL, BA, CA, CAS, CL, CO, EC, EG, FO, GCC, GE, HK, IL, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  | 9990 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 | 3507. | 1010/ 3808.9900 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-| 3809. | 1010 |  | 4.50 | FO, IL, MA |  |
+| 3809. | 1010 |  | 4.50 | FO, MA |  |
 |  | 1090 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  | 9100/9300 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 | 3810. | 1000/ 3822.0000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-| 3823. | 1110 |  | 1.— | IL |  |
-|  | 1190 |  | 1.— | IL, TR |  |
+| 3823. | 1190 |  | 1.— | IL, TR |  |
 |  |  | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, JO, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
-|  | 1210 |  | 0.50 | IL |  |
 |  | 1290 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  | 1300 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-|  | 1910 |  | 0.50 | IL |  |
 |  | 1990/7000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 | 3824. | 1010 | frei |  | AL, BA, CA, CAS, CL, CO, EC, EG, FO, GCC, GE, HK, IL, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  | 1090/5000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
@@ -3039,7 +3027,7 @@ Anhang 6
 [^32]: SR 0.632.317.631
 [^33]: SR 0.632.317.631.1
 [^34]: SR 0.632.314.491
-[^35]: SR 0.632.314.491.1
+[^35]: SR 0.632.314.491.1; AS 2021 435
 [^36]: SR 0.946.293.142
 [^37]: SR 0.632.315.491
 [^38]: SR 0.632.315.491.1
