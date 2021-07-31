@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "421.391"
 title: "Verordnung über den Instrumentalunterricht"
 lang: "de"
-version: "2014-08-01"
-source: "https://www.lexfind.ch/tolv/193691/de"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/207851/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/246"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über den Instrumentalunterricht
-Vom 27. Juni 2001 (Stand 1. August 2014)
+Vom 27. Juni 2001 (Stand 1. August 2021)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 13 Abs. 2 und 91 Abs. 1 des Schulgesetzes vom 17. März 1981 1),
@@ -22,26 +22,25 @@ beschliesst:
 Instrumentalunterricht nach Lehrplan
 1
 Der lehrplanmässige Instrumentalunterricht wird in der 6. Klasse der Primarschule
-sowie an der Oberstufe erteilt. Sologesang gehört nicht zum lehrplanmässigen Instrumentalunterricht. *
+sowie an der Oberstufe erteilt. Gesang gehört zum lehrplanmässigen Instrumentalunterricht. *
 § 2
 Aufteilung der Lektionen
 1
 Der Unterricht wird in Gruppen mit drei Schülerinnen oder Schülern mit einer Lektion pro Woche erteilt. Anstelle des Gruppenunterrichts können einzelne Schülerinnen und Schüler in einer Drittelslektion pro Woche unterrichtet werden.
 2
 Sofern mindestens sechs Schülerinnen oder Schüler teilnehmen, kann überdies eine
-wöchentliche Zusammenspiellektion (Ensemble) erteilt werden. Bei mehr als
-20 Schülerinnen beziehungsweise Schülern kann das Departement Bildung, Kultur
-und Sport eine weitere Zusammenspiellektion bewilligen.
+wöchentliche Zusammenspiellektion oder gemeinsame Lektion Gesang (Ensemble)
+erteilt werden. Bei mehr als 20 Schülerinnen beziehungsweise Schülern kann das
+Departement Bildung, Kultur und Sport eine weitere Zusammenspiellektion oder
+gemeinsame Lektion Gesang bewilligen. *
 § 3
 Anspruch auf unentgeltlichen Instrumentalunterricht; Umfang und Inhalt
 1
 Schülerinnen und Schüler der 6. Klasse der Primarschule sowie der Oberstufe haben im Rahmen von § 2 Anspruch auf unentgeltlichen Instrumentalunterricht. *
 2
-Sie können ein Instrument wählen, für das ein Fachhochschulabschluss oder ein
-Diplom beim Schweizerischen Musikpädagogischen Verband (SMPV) erworben
-werden kann, soweit es die konkreten schulorganisatorischen Umstände ohne unverhältnismässigen Zusatzaufwand erlauben.
-3
-Die zuständige Schulpflege sorgt nach Möglichkeit für das entsprechende Angebot.
+Sie können ein Instrument, für das ein Fachhochschulabschluss oder ein Diplom
+beim Schweizerischen Musikpädagogischen Verband (SMPV) erworben werden
+kann, oder Gesang wählen, soweit es die konkreten schulorganisatorischen Umstände ohne unverhältnismässigen Zusatzaufwand erlauben. *
 1)
 
 SAR 401.100
@@ -52,6 +51,10 @@ SAR 401.100
 1
 
 421.391
+3
+
+Die zuständige Schulpflege sorgt nach Möglichkeit für das entsprechende Angebot.
+
 § 4
 Zulassung
 1
@@ -87,30 +90,45 @@ Beschluss
 27.06.2012
 27.06.2012
 27.06.2012
+04.03.2020
+04.03.2020
+04.03.2020
 
 Inkrafttreten
 01.08.2014
 01.08.2014
 01.08.2014
 01.08.2014
+01.08.2021
+01.08.2021
+01.08.2021
 
 Element
 § 1 Abs. 1
 § 3 Abs. 1
 § 4 Abs. 1
 § 5 Abs. 3
+§ 1 Abs. 1
+§ 2 Abs. 2
+§ 3 Abs. 2
 
 Änderung
 geändert
 geändert
 geändert
 aufgehoben
+geändert
+geändert
+geändert
 
 AGS Fundstelle
 2014/3-02
 2014/3-02
 2014/3-02
 2014/3-02
+2021/04-02
+2021/04-02
+2021/04-02
 
 3
 
@@ -119,7 +137,10 @@ AGS Fundstelle
 Änderungstabelle - Nach Paragraph
 Element
 § 1 Abs. 1
+§ 1 Abs. 1
+§ 2 Abs. 2
 § 3 Abs. 1
+§ 3 Abs. 2
 § 4 Abs. 1
 § 5 Abs. 3
 
@@ -127,13 +148,19 @@ Element
 
 Beschluss
 27.06.2012
+04.03.2020
+04.03.2020
 27.06.2012
+04.03.2020
 27.06.2012
 27.06.2012
 
 Inkrafttreten
 01.08.2014
+01.08.2021
+01.08.2021
 01.08.2014
+01.08.2021
 01.08.2014
 01.08.2014
 
@@ -141,10 +168,16 @@ Inkrafttreten
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
 aufgehoben
 
 AGS Fundstelle
 2014/3-02
+2021/04-02
+2021/04-02
 2014/3-02
+2021/04-02
 2014/3-02
 2014/3-02
