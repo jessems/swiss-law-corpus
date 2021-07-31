@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "740.025"
 title: "Verordnung über den Jagdbetrieb"
 lang: "rm"
-version: "2020-08-01"
-source: "https://www.lexfind.ch/tolv/189614/rm"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/207839/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9925"
 format: "pdf"
 ---
@@ -12,13 +12,13 @@ format: "pdf"
 740.025
 
 Ordinaziun davart l'exercizi da la chatscha (Prescripziuns
-da chatscha; OECh)
-dals 30-06-2020 (versiun dals 01-08-2020)
+da chatscha, OECh)
+dals 29-06-2021 (versiun dals 01-08-2021)
 
 Sa basond sin l'art. 45 al. 1 da la Constituziun chantunala 1), sin l'art. 19, l'art. 28 e
 l'art. 38 da la Lescha chantunala da chatscha 2) sco er sin l'art. 34 al. 2 da la Lescha
 chantunala davart il guaud3)
-relaschada da la Regenza ils 30 da zercladur 2020
+relaschada da la Regenza ils 29 da zercladur 2021
 
 1. Disposiziuns generalas
 Art. 1
@@ -64,18 +64,18 @@ chatscha betg vegnir depositadas en il territori da chatscha.
 Art. 5
 3. muniziun
 1
-Cun resalva da disposiziuns transitoricas divergentas (art. 99) èsi scumandà da
-prender cun sai e da duvrar ballas cun plum per ir a chatscha auta, a chatscha
-speziala ed a chatscha da capricorns.
+Igl è scumandà da prender cun sai e da duvrar ballas cun plum per ir a chatscha
+auta, a chatscha speziala ed a chatscha da capricorns.
 2
 Igl è scumandà da prender cun sai e da duvrar ballas per flintas a chatscha. Flintas
 èn permessas mo cun ils calibers 12, 16 e 20.
 Art. 6
 4. meds d'agid tecnics
 1
-Igl è scumandà da prender cun sai e da duvrar rinforzaders da la glisch restanta,
-apparats supplementars cun camera termica per perspectivs da mira, traplas
-fotograficas e dronas a chatscha.
+Igl è scumandà da prender cun sai e da duvrar a chatscha rinforzaders da la glisch
+restanta, apparats supplementars cun camera termica per perspectivs da mira, traplas
+fotograficas, dronas, sensurs da moviments, sensurs a radis infracotschens, barrieras
+fotoelectricas e cameras d'observaziun.
 Art. 7
 5. distanzas da tir
 1
@@ -127,22 +127,22 @@ cun la tavla "P chatschaders" u "Chatschaders".
 3
 Las suandantas plazzas da parcar èn exceptadas dal scumond da parcar:
 a)
-district da chatscha I: pass dal Lucmagn (gallaria da lavinas, sortida sid);
-Medel/Lucmagn (punt a Fuorns); Laus (Hettas); Schlans (sur il vitg); Dardin
-(chasa da scola);
+district da chatscha I: pass dal Lucmagn (gallaria da lavinas, sortida sid); pass
+dal Lucmagn (gallaria da lavinas; portal nord); Medel/Lucmagn (punt a
+Fuorns); Laus (Hettas); Schlans (sur il vitg); Dardin (chasa da scola);
 b)
 district da chatscha II: Zervreila (plazza da parcar da l'ustaria); Lunschania
 (plazza da parcar tar la via chantunala, gallaria Schöntobel); Peiden (Peiden
 Bogn); Arezen (Fatscha); Valendau (Oberdutjen); Glion (Tischinas); Vattiz
 (Davos Munts);
 c)
-district da chatscha III: Stussavgia-Camana (tar la resgia, pt. 1643);
+district da chatscha III: Stussavgia-Camana (tar la resgia, punct 1643);
 Stussavgia-Egschi (tar il mir da fermada Egschi); Stussavgia-Neukirch
 (Treuschbach); Stussavgia-Acla; Ausserglas; Preaz (cumenzament da la via da
 l'alp da Preaz); Seglias (anteriura staziun da la Viafier retica); Scharàns (tar il
-stan da tir); Pignieu (Vitali); Vargistagn (Lavanos); Ziràn-Reschen (campadi
-Rania); Avras-Juppa (plazza da parcar tar il ponilift); mo durant la chatscha
-auta: Scharàns (via da guaud per il Meir vegl, pt. 995)2); Seglias (Versasca);
+stan da tir); Pignieu (Vitali); Vargistagn (Lavanos); Avras-Juppa (plazza da
+parcar tar il ponilift); mo durant la chatscha auta: Scharàns (via da guaud per il
+Meir vegl, punct 995)2); Seglias (Versasca);
 
 1)
 
@@ -163,10 +163,13 @@ f)
 g)
 h)
 i)
-
 j)
 
 k)
+
+l)
+
+4
 
 district da chatscha IV: San Bernardino (Du Lac); San Bernardino (cantina
 Toscano, campadi); Mesauc (plazza da parcar tar la sortida da la A13
@@ -189,34 +192,34 @@ parcar da la staziun); Beiva (plazza da parcar Tua, Sportanlagen SA); Beiva
 parcar tar la gallaria dal Lai da Murmarera); Rona-Mulegns (plazza da parcar
 tar il spartavias da Nascharegnas); Cunter (Burvagn, plazza da parcar tar il
 silo da sal);
-district da chatscha VII: Bever (plazza da parcar tar la deponia, pt. 1693);
+district da chatscha VII: Bever (plazza da parcar tar la deponia, punct 1693);
+district da chatscha VIII-1: Malögia (Capolago, 2'774'205/1'142'362), Malögia
+(Kulm, 2'773'481/1'140'946); Bondo (Crot Alt, 2'762'593/1'133'428);
 district da chatscha VIII-2: La Rösa; Sfazù; Pozzolascio (plazza da parcar da
 l'ustaria);
 district da chatscha IX: Zernez (deponia Tantermozza); Ardez (spartavias Sur
 En – Val Sampuoir);
-district da chatscha X: S-charl; Sent (chasa da cura Val Sinestra); Val Fenga
-(tar il cunfin naziunal); Acla da Fans; Vinadi; Tschlin (stan da tir
-Sclamischot); Tarasp (Nairs, chasa Carola); Ramosch (ruinas Serviezel);
-Valsot (San Niclà);
+district da chatscha X: S-charl (plazza da parcar); Sent (chasa da cura Val
+Sinestra); Tarasp (Nairs Chasa Corola); Val Fenga (plazza da parcar tar il
+cunfin naziunal); San Niclà (plazza da parcar dals chatschaders); Ramosch
+(ruinas Serviezel); Sclamischot (plazza da parcar tar il stan da tir); Tschlin
+(Zavranza); plazza da parcar Vinadi; plazza da parcar Acla da Fans;
 district da chatscha XI: Ascharina (plazza da parcar da l'hotel Bellawiese);
 Pany (staziun da val dal runal); Fideris (Strahlegg); Jenaz (en l'Au); Furna
-(Riedji, pt. 1404); Furna (Ronggji); Seewis (plazza da parcar Ganda); Cunter
-en il Partenz (Eierloch); Claustra Vitg, via da Schlappin Ober Ganda;
+(Riedji, punct 1404); Furna (Ronggji); Seewis (plazza da parcar Ganda);
+Cunter en il Partenz (Eierloch); Claustra Vitg, via da Schlappin Ober Ganda;
 district da chatscha XII: Cuira (stabiliment da protecziun civila Meiersboden);
 Langwies (plazza da parcar communala tar la basa tecnica); Churwalden
 (Passugg, spartavias da la via dals Polacs); Mastrils (Saga); ils ultims 4 dis da
 la chatscha auta: Panaduz (Sigl Ault sin l'autezza dal spartavias Scardanal –
-Sculms, 2'746'166 / 1'184'816).
+Sculms, 2'746'166 / 1'184'816); Trin (Coma).
 
+740.025
 Art. 12
 5. transportar davent selvaschina d'ungla durant dis senza chatscha
 1
 Tgi che vul transportar davent durant in di senza chatscha selvaschina d'ungla
 sajettada, sto annunziar quai ordavant a la surveglianza da chatscha.
-
-4
-
-740.025
 Art. 13
 Campar
 1
@@ -228,9 +231,9 @@ sco er da far deposits, provisiuns e chaussas sumegliantas.
 Art. 14
 Tractament dal dadens d'animals sajettads
 1
-Las parts dal dadens che pudessan esser contaminadas cun restanzas da plum ston
-vegnir dismessas uschia, ch'ellas n'èn betg cuntanschiblas per utschels da preda e per
-selvaschina da rapina.
+Las parts dal dadens da selvaschina manidla che pudessan esser contaminadas cun
+restanzas da plum ston vegnir dismessas uschia, ch'ellas n'èn betg cuntanschiblas per
+utschels da preda e per selvaschina da rapina.
 Art. 15
 
 Controlla dals animals sajettads
@@ -250,8 +253,9 @@ Art. 16
 2. consegna da las glistas da prelevaziun
 1
 Tut las glistas da prelevaziun da la chatscha respectiva ston vegnir consegnadas
-entaifer 5 dis suenter la fin dal gener da chatscha respectiv per posta A Plus a quel
-post d'emissiun da patentas, nua che la patenta da chatscha era vegnida retratga.
+entaifer 5 dis suenter la fin dal gener da chatscha (data dal bul postal) respectiv per
+posta A Plus a quel post d'emissiun da patentas, nua che la patenta da chatscha era
+vegnida retratga.
 Art. 17
 3. obligaziun da segnar ils animals
 1
@@ -260,7 +264,12 @@ chatschader liar ina plumba da material sintetic (UCP GR/GL e numer current) vi
 d'ina tarschola d'Achilles da l'animal sajettà. Quai pertutga tut la selvaschina d'ungla,
 independentamain da ses intent d'utilisaziun. La plumba da material sintetic dastga
 vegnir allontanada pir, cur ch'il corp da l'animal vegn staglià.
+
+5
+
+740.025
 2
+
 Las plumbas vegnan consegnadas a mintga chatschadra e chatschader a chaschun
 da l'emissiun annuala da la patenta. Ulteriuras plumbas pon vegnir retratgas durant
 la chatscha tar la surveglianza da chatscha, tar ils posts d'evaluaziun da l'uffizi e tar
@@ -268,10 +277,6 @@ il Museum da la natira dal Grischun.
 3
 Animals sajettads che vegnan stagliads en la cuntrada u en chamonas da chatscha
 ston vegnir annunziads ordavant a la surveglianza da chatscha.
-
-5
-
-740.025
 Art. 18
 4. elavuraziun ed utilisaziun da charn, decleraziun persunala
 1
@@ -313,6 +318,10 @@ Sche la surveglianza da chatscha giuditgescha ch'ina selvaschina sajettada n'è 
 permessa e sche questa decisiun na vegn betg renconuschida, lascha l'uffizi far
 in'expertisa, en cas che la chatschadra u il chatschader dumonda quai en scrit. La
 renunzia a l'expertisa vala sco renconuschientscha da la decisiun.
+
+6
+
+740.025
 Art. 22
 3. pretschs da charn da selvaschina
 1
@@ -333,18 +342,12 @@ capricorns
 e)
 portgs selvadis
 8.– fr./kg
-6
-
-740.025
 f)
-g)
-
 muntanellas sur 3 kg
-muntanellas sut 3 kg
-
 20.– fr./toc
+g)
+muntanellas sut 3 kg
 10.– fr./toc
-
 Art. 23
 Multas disciplinaras
 1
@@ -374,18 +377,6 @@ Sajettar animals che fan donn
 Per sajettar animals che fan donn pon vegnir engaschads chatschadras e
 chatschaders. L'uffizi conceda las permissiuns correspundentas.
 
-2. Chatscha auta
-2.1. TEMPS DA CHATSCHA ED URAS DA TIR
-Art. 27
-Temps da chatscha
-1
-La chatscha auta 2020 vegn realisada en duas fasas. Ella dura dals 3 fin e cun ils 13
-da settember 2020 sco er dals 21 fin e cun ils 30 da settember 2020. Dals 14 fin e
-cun ils 20 da settember 2020 vegn interrutta la chatscha.
-2
-Tschiervs, chavriels, portgs selvadis, muntanellas, vulps, tais, ursets americans e
-chauns-vulp dastgan vegnir sajettads durant l'entir temp da chatscha.
-
 1)
 
 DG 740.030
@@ -393,22 +384,34 @@ DG 740.030
 7
 
 740.025
+2. Chatscha auta
+2.1. TEMPS DA CHATSCHA ED URAS DA TIR
+Art. 27
+Temps da chatscha
+1
+La chatscha auta 2021 vegn realisada en duas fasas. Ella dura dals 3 fin e cun ils 12
+da settember 2021 sco er dals 20 fin e cun ils 30 da settember 2021. Dals 13 fin e
+cun ils 19 da settember 2021 vegn interrutta la chatscha.
+2
+Tschiervs, chavriels, portgs selvadis, muntanellas, vulps, tais, ursets americans e
+chauns-vulp dastgan vegnir sajettads durant l'entir temp da chatscha.
 3
-
-Chamutschs dastgan vegnir sajettads dals 3 fin e cun ils 13 da settember 2020 e
-dals 21 fin e cun ils 26 da settember 2020. En parts dals districts da chatscha III Rain
-posteriur – Mantogna e IV Moesa (secturs D03 – D10) dastgan chamutschs feminins
-vegnir sajettads mo fin e cun ils 22 da settember 2020. *
+Chamutschs dastgan vegnir sajettads dals 3 fin e cun ils 12 da settember 2021 e
+dals 20 fin e cun ils 26 da settember 2021. En ils districts da chatscha I Rain anteriur
+e II Glogn, en parts dals districts da chatscha III Rain posteriur – Mantogna e IV
+Moesa (secturs C02 – C07, D01, D03 – D10) sco er dal district da chatscha XII
+Plaun – Plessur – V Vitgs (sectur C01) dastgan chamutschs feminins vegnir sajettads
+mo fin e cun ils 22 da settember 2021.
 Art. 28
 Uras da tir
 1
 Valair valan las suandantas uras da tir:
 a)
-dals 3 fin e cun ils 13 da settember 2020 da las 06.00 fin las 20.30;
+dals 3 fin e cun ils 12 da settember 2021 da las 06.00 fin las 20.30;
 b)
-dals 21 fin e cun ils 25 da settember 2020 da las 06.30 fin las 20.00;
+dals 20 fin e cun ils 26 da settember 2021 da las 06.30 fin las 20.00;
 c)
-dals 26 fin e cun ils 30 da settember 2020 da las 06.30 fin las 19.45.
+dals 27 fin e cun ils 30 da settember 2021 da las 06.30 fin las 19.45.
 
 2.2. TSCHIERVS
 Art. 29
@@ -423,12 +426,17 @@ curuna tenor l'artitgel 30 e da tschiervs lantschets tenor l'artitgel 31 alinea 
 Art. 30
 Tschierv cun curuna
 1
-Dals 7 fin e cun ils 9 da settember 2020 dastgan vegnir sajettads er tschiervs cun
+Dals 8 fin e cun ils 10 da settember 2021 dastgan vegnir sajettads er tschiervs cun
 curuna dad omaduas varts, dals quals las cornas han ina lunghezza da 60 cm e dapli.
 Durant quests dis dastga mintga chatschadra e chatschader sajettar totalmain mo in
-tschierv cun curuna dad ina vart u dad omaduas varts, independentamain da la
-lunghezza da las cornas.
+tschierv cun curuna dad ina vart u dad omaduas varts, dal qual las cornas han ina
+lunghezza da 60 cm e dapli.
+
+8
+
+740.025
 2
+
 D'in tschierv cun curuna dad omaduas varts sa tracti, sch'il tschierv ha vi da tuttas
 duas cornas trais pizs u dapli sur il piz d'amez. D'in tschierv cun curuna dad ina vart
 sa tracti, sch'il tschierv ha vi d'ina corna trais pizs u dapli sur il piz d'amez.
@@ -446,10 +454,6 @@ cun chatscha prioritara St. Antönien.
 Independentamain da la lunghezza da las cornas ston tut ils tschiervs cun curuna
 dad ina vart u dad omaduas varts vegnir preschentads a la surveglianza da chatscha
 en stadi frestg.
-
-8
-
-740.025
 Art. 31
 Tschierv lantschet
 1
@@ -459,12 +463,12 @@ vegnan smatgadas las ureglias cunter las cornas.
 Per giuditgar, sche tschiervs lantschets dastgan vegnir sajettads, vala la mesira da la
 corna pli curta.
 3
-Dals 27 fin e cun ils 30 da settember 2020 è il tschierv lantschet permess,
+Dals 29 fin e cun ils 30 da settember 2021 è il tschierv lantschet permess,
 independentamain da la lunghezza da las cornas; valair vala in contingent total dad
 in tschierv lantschet per chatschadra u chatschader.
 Art. 32
 
-Mesiras da gestiun en asils da selvaschina
+Mesiras da regulaziun en asils da selvaschina
 1. sajettar tschiervs
 1
 Per auzar la preda da chatscha auta fa l'uffizi – ordaifer il temp da chatscha –
@@ -484,6 +488,13 @@ colur blaua e cotschna.
 Uschenavant ch'il cumenzament e la fin dals cunfins "permeabels" vegnan
 marcads, vegn quai fatg cun colur cotschna (vart serrada) e cun colur blaua (vart
 averta).
+5
+Per sajettar animals en asils federals da selvaschina valan las disposiziuns spezialas
+tenor l'agiunta 2 litera f.
+
+9
+
+740.025
 Art. 32a
 2. excepziuns dal scumond d'access
 1
@@ -501,15 +512,7 @@ Art. 34
 Tut ils animals che vegnan sajettads en il rom da las mesiras en asils da selvaschina
 tenor l'artitgel 32, ston vegnir annunziads immediatamain a la surveglianza da
 chatscha cumpetenta.
-1)
-
-http://www.wildasyl.gr.ch
-
-9
-
-740.025
 2
-
 Per las averturas parzialas cun scumond d'access sto vegnir contactada la
 surveglianza da chatscha, avant ch'entrar en l'asil per ir tar in animal sajettà u per ir
 al lieu, nua che l'animal è vegnì tutgà. Sche colliaziuns per telefon n'èn betg
@@ -539,7 +542,16 @@ l'agricultura vegnan determinads – en las regiuns grondas Surselva e Grischun
 central – differents territoris cun chatscha prioritara (agiunta 3). Per quels valan
 prescripziuns areguard il dumber minimal d'animals feminins che ston vegnir
 sajettads.
+
+1)
+
+10
+
+http://www.wildasyl.gr.ch
+
+740.025
 2
+
 En il district da chatscha XI valan per il territori St. Antönien prescripziuns
 facilitadas per evitar problems da donns da selvaschina en guauds da protecziun
 (agiunta 3).
@@ -558,18 +570,11 @@ chavriels furtgets e chavriels lantschets cun in'autezza da las cornas da main
 che 16 cm;
 c)
 chauras-chavriel betg lactantas.
-
-10
-
-740.025
 2
-
 Durant ils ultims 4 dis da la chatscha auta dastga mintga chatschadra e chatschader
-sajettar en tut il chantun in ansiel-chavriel sco er sterlas-chavriel en il rom dal
-contingent da chavriels. Durant quests dis da chatscha è la chaura-chavriel
-protegida; il buc-chavriel e la sterla-chavriel dastgan percunter vegnir sajettads. Las
-sterlas-chavriel ed ils ansiels-chavriel sajettads ston vegnir preschentads a la
-surveglianza da chatscha en stadi frestg.
+sajettar en tut il chantun in ansiel-chavriel en il rom dal contingent da chavriels. Las
+chauras-chavriel, las sterlas-chavriel ed ils ansiels-chavriel sajettads ston vegnir
+preschentads a la surveglianza da chatscha en stadi frestg.
 3
 Chavriels cun marcaziun sajettads ston vegnir preschentads durant l'entira chatscha
 a la surveglianza da chatscha en stadi frestg. Per tals chavriels vegn pajada ina
@@ -594,6 +599,10 @@ b)
 chauras-chamutsch betg lactantas;
 c)
 chamutschs dad 1 onn.
+
+11
+
+740.025
 Art. 40
 Giudicament, sche chamutschs dastgan vegnir sajettads
 1
@@ -609,10 +618,6 @@ en stadi frestg ed èn da laschar marcar. Chamutschs sajettads che vegnan
 transportads or dal territori da chatscha pir suenter la fin da la chatscha da
 chamutschs, ston vegnir annunziads l'ultim di da la chatscha da chamutschs a la
 surveglianza da chatscha.
-
-11
-
-740.025
 Art. 42
 Curvas d'autezza per la chatscha da chamutschs
 1
@@ -653,11 +658,15 @@ Sche las cifras da prelevaziun na vegnan betg cuntanschidas durant la chatscha a
 respectivamain sche la chatscha vegn exercitada nunsuffizientamain, sajetta la
 surveglianza da chatscha ils animals mancants.
 3
-En ils secturs P01 fin P06 sco er P13, R03 ed R04 dal district da chatscha XI
-Signuradi-Partenz dastgan bucs-chamutsch e bucs-chamutsch dad 1 onn vegnir
-sajettads fin ils 30 da settember 2020 sut la limita d'autezza da 1600 m s.m. en il rom
+En ils territoris cun chatscha prioritara tenor alinea 1 litera a fin litera c, en il sectur
+J09, en ils secturs P01 fin P06 sco er P13, R03 ed R04 dal district da chatscha XI
+Signuradi – Partenz dastgan bucs-chamutsch e bucs-chamutsch dad 1 onn vegnir
+sajettads fin ils 30 da settember 2021 sut la limita d'autezza da 1600 m s.m. en il rom
 dal contingent da chamutschs.
 
+12
+
+740.025
 2.3.3. Contingents
 Art. 43
 Contingent da chavriels
@@ -675,12 +684,7 @@ chamutschs dastga mintga chatschadra e chatschader sajettar ubain in animal
 masculin R1 ubain in animal masculin G1.
 2
 Las prescripziuns per il contingent da chamutschs èn cuntegnidas en l'agiunta 6.
-
-12
-
-740.025
 3
-
 Per fixar ils contingents vegnan attribuids a quels er animals che duain vegnir
 sajettads da preferenza ord vista da la planisaziun da la chatscha, sco animals cun
 sutpaisa (prelevaziuns da tgira), animals en territoris forestals problematics (bucschamutsch dad 1 onn sut la curva d'autezza) u ansiels-chavriel durant ils ultims
@@ -697,9 +701,26 @@ Obligaziun da preschentaziun
 1
 Ils animals sajettads ston vegnir preschentads a la surveglianza da chatscha cun
 pail. La charn dals animals sajettads vegn dada libra per mangiar pir, suenter ch'il
-resultat da la controlla da trichinas è avant maun. Questa controlla è obligatorica ed
-ils custs correspundents ston vegnir surpigliads da la chatschadra u dal chatschader.
-En la Mesolcina vegnan da nov er prendidas provas per mesirar la radioactivitad.
+resultat da la controlla da trichinas e da la mesiraziun da la radioactivitad è avant
+maun. Questas controllas èn obligatoricas. Ils custs respectivs vegnan surpigliads dal
+chantun.
+2
+Ils animals sajettads che ston vegnir sequestrads e dismess, perquai che la limita
+decisiva vegn surpassada en la mesiraziun da radioactivitad, vegnan indemnisads
+pauschalmain tenor la vegliadetgna. L'indemnisaziun importa:
+a)
+per animals da quest onn
+100.– francs
+b)
+per animals dad 1 onn
+150.– francs
+c)
+per animals da 2 onns e pli vegls
+200.– francs
+
+13
+
+740.025
 Art. 47
 Scumond da pavlar
 1
@@ -719,9 +740,6 @@ En cas da muntanellas che chaschunan donns sin prads e sin pastgiras po la
 surveglianza da chatscha conceder permissiuns excepziunalas per sajettar dapli che
 otg animals.
 
-13
-
-740.025
 2.6. VULPS, TAIS, URSETS AMERICANS E CHAUNS-VULP
 Art. 50
 Animals permess
@@ -750,6 +768,9 @@ luminusas, giaccas luminusas u chapitschas e chapels luminus per chatschas en
 gruppas, per tschertgas posteriuras sco er en las parts dals asils da selvaschina ch'èn
 avertas tenor l'agiunta 2 litera a e litera b. In bindel luminus enturn il chapè na basta
 betg.
+14
+
+740.025
 Art. 53
 Pavel per attrair selvaschina
 1
@@ -766,20 +787,16 @@ ston las trofeas e las missellas sut da quests animals betg pli vegnir consegnad
 3
 Suenter la chatscha auta ston las missellas sut cumplettas dals tschiervs, dals
 chavriels e dals chamutschs sajettads sco er las trofeas dals chavriels e dals
-chamutschs sajettads vegnir preschentadas dals 23 d'october fin ils 31 d'october
-2020 a la surveglianza da chatscha ch'è responsabla per il lieu da la sajettada; quai
+chamutschs sajettads vegnir preschentadas dals 22 d'october fin ils 30 d'october
+2021 a la surveglianza da chatscha ch'è responsabla per il lieu da la sajettada; quai
 suenter che las missellas sut e las trofeas èn vegnidas buglidas ora e nettegiadas en
 urden.
-14
-
-740.025
 4
-
 L'uffizi organisescha durant quest temp posts da consegna regiunals. Il lieu e las
 uras da la preschentaziun vegnan communitgads da l'uffizi.
 5
 En cas d'impediment sto il material d'examinaziun vegnir tramess fin il pli tard ils 4
-da november 2020 sco spediziun recumandada a la surveglianza da chatscha ch'è
+da november 2021 sco spediziun recumandada a la surveglianza da chatscha ch'è
 responsabla per il lieu da la sajettada.
 6
 Per l'inscripziun da las missellas sut e da las trofeas ston vegnir duvradas ed
@@ -800,18 +817,22 @@ chantunals da selvaschina po la chatscha speziala medemamain vegnir permessa.
 3
 La decisiun ed ils plans da prelevaziun vegnan publitgads en il Fegl uffizial dal
 chantun Grischun.
+
+15
+
+740.025
 Art. 56
 Temp e durada da las chatschas
 1
 Las chatschas spezialas da tschiervs, da chavriels e da portgs selvadis han lieu dals
-7 da november fin e cun ils 20 da december 2020. Entaifer ina regiun pon il
+30 d'october fin e cun ils 19 da december 2021. Entaifer ina regiun pon il
 cumenzament, l'interrupziun e la fin avair lieu en etappas tenor territoris.
 2
 La chatscha cumenza ina mesemna u ina sonda. Per ils tschiervs e per ils chavriels
 finescha ella, cur ch'il plan da prelevaziun è ademplì. Eventualmain po la chatscha
 vegnir terminada gia suenter in sulet di. En singulas regiuns po il departament
-ordinar la chatscha speziala da portgs selvadis er suenter ch'ils plans da prelevaziun
-per ils tschiervs e per ils chavriels èn ademplids.
+ordinar la chatscha speziala da portgs selvadis er independentamain dal fatg ch'ils
+plans da prelevaziun per ils tschiervs e per ils chavriels èn ademplids.
 3
 Il departament fixescha il cumenzament, eventualas interrupziuns, l'augment dal
 plan da prelevaziun en las regiuns e la fin da las chatschas en las regiuns
@@ -823,16 +844,13 @@ Dis da chatscha, uras da tir
 Las chatschas han mintgamai lieu la mesemna, la sonda e la dumengia. Las uras da
 tir vegnan fixadas sco suonda:
 a)
-dals 7 fin ils 15 da november 2020 da las 06.45 fin las 14.00;
-15
-
-740.025
+ils 30 d'october da las 07.45 fin las 14.00;
 b)
+dals 31 d'october fin ils 15 da november 2021 da las 06.45 fin las 14.00;
 c)
-
-dals 16 fin ils 30 da november 2020 da las 07.00 fin las 14.00;
-dal 1. fin ils 20 da december 2020 da las 07.15 fin las 14.00.
-
+dals 16 fin ils 30 da november 2021 da las 07.00 fin las 14.00;
+d)
+dal 1. fin ils 19 da december 2021 da las 07.15 fin las 14.00.
 Art. 58
 Premissas da participaziun
 1
@@ -853,10 +871,16 @@ Sche memia bleras chatschadras e memia blers chatschaders s'annunzian per ina
 regiun, vegn tratga la sort.
 4
 L'annunzia sto vegnir fatga, cur ch'i vegn retratga la patenta da chatscha auta u da
-chatscha da capricorns. Annunzias posteriuras na pon betg pli vegnir resguardadas.
-Posts d'annunzia èn ils posts d'emissiun da patentas designads da l'uffizi. Ils
-formulars d'annunzia pon vegnir retratgs tar ils posts d'annunzia.
+chatscha da capricorns. Annunzias posteriuras na pon betg pli vegnir resguardadas. I
+n'è betg pussaivel da barattar posteriuramain las regiuns d'annunzia. Posts
+d'annunzia èn ils posts d'emissiun da patentas designads da l'uffizi. Ils formulars
+d'annunzia pon vegnir retratgs tar ils posts d'annunzia.
+
+16
+
+740.025
 5
+
 Las chatschadras ed ils chatschaders ston inditgar la regiun, en la quala ellas ed els
 vulan ir a chatscha speziala. Chatschadras e chatschaders che s'annunzian per ina
 regiun da tschiervs, en la quala ina chatscha speziala ha gì lieu ils ultims onns mo en
@@ -869,14 +893,15 @@ Mantogna, Rain posteriur e Scanvetg han las chatschadras ed ils chatschaders mo 
 il dretg d'ir a chatscha speziala en ina regiun parziala. A chaschun da l'annunzia ston
 ellas ed els sa decider per la regiun parziala preferida:
 a)
-regiun da tschiervs Surselva: district da chatscha I u district da chatscha II;
+regiun da tschiervs Surselva: district da chatscha I Sursassiala, I Sutsassiala,
+II Nord u II Sid;
 b)
 regiun da tschiervs Mantogna: areal Nolla / Panaduz (incl. alps Verdus e
 Carnusa dal sectur C06) u regiun parziala Stussavgia – Panaduz (incl. sectur
 C06 senza alps Verdus e Carnusa);
 c)
-regiun da tschiervs Term Bel: areal Tumleastga u areal Cuira – Domat –
-Churwalden;
+regiun da tschiervs Term Bel: areal Tumleastga Nord, Tumleastga Sid u areal
+Cuira – Domat – Churwalden;
 d)
 regiun da tschiervs Rain posteriur: areal Schons u regiun parziala Valragn /
 Farera – Avras;
@@ -884,12 +909,7 @@ e)
 regiun da tschiervs Grischun central: areal Tavau (senza Wiesen), vischnanca
 da Bravuogn Filisur, Val d'Alvra – Brinzauls – Vaz (senza vischnanca da
 Bravuogn Filisur) u areal Surses;
-
-16
-
-740.025
 f)
-
 regiun da tschiervs Scanvetg: Scanvetg dadora (secturs T01, T02 e T07) e
 Scanvetg dadens (secturs T03, T04, T05 e T06).
 7
@@ -916,7 +936,11 @@ taxa da prelevaziun
 1
 Ils animals sajettads ston vegnir preschentads il medem di a la surveglianza da
 chatscha responsabla directamain suenter la fin da la chatscha.
+17
+
+740.025
 2
+
 La selvaschina vegn surlaschada a la chatschadra u al chatschader, uschespert
 ch'ella u el ha confermà cun sia suttascripziun la paisa ch'è da metter a quint ed
 uschia l'autezza da la taxa da prelevaziun. Per eruir la paisa che vegn messa a quint,
@@ -936,20 +960,14 @@ Taxa fundamentala
 La taxa fundamentala per ir a chatscha speziala importa per tut las regiuns
 100 francs, independentamain da las spezias da selvaschina permessas.
 Art. 64
-
 Disposiziuns spezialas
-
-17
-
-740.025
 1
-
-Il mardi ed il venderdi avant in di da chatscha speziala po la chatschadra u il
-chatschader consultar a partir da las 13.30 sur in numer da telefon uffizial 1) sco er sur
+Il glindesdi e la gievgia avant in di da chatscha speziala po la chatschadra u il
+chatschader consultar a partir da las 16.00 sur in numer da telefon uffizial 1) sco er sur
 la pagina d'internet da l'uffizi 2), en tge regiuns che la chatscha speziala ha lieu.
-Durant quels dis dastgan ils alloschis vegnir retratgs a partir da las 16.00 en mondura
-da chatscha. Meds da transport motorisads dastgan vegnir duvrads per il viadi en il
-territori da chatscha fin al cumenzament da las uras da tir.
+Durant il di avant la chatscha dastgan ils alloschis vegnir retratgs a partir da las
+16.00 en mondura da chatscha. Meds da transport motorisads dastgan vegnir duvrads
+per il viadi en il territori da chatscha fin al cumenzament da las uras da tir.
 2
 Il departament è autorisà da relaschar disposiziuns spezialas per il diever da
 vehichels a motor en las regiuns da tschiervs. Questas disposiziuns concernan
@@ -965,10 +983,21 @@ transport – a la represa da la chatscha – mo pli tenor las disposiziuns che 
 chatscha auta ordinaria.
 5
 Animals sajettads ston vegnir inscrits immediatamain en la glista da prelevaziun.
-Fin il pli tard ils 28 da december da l'onn chalendar current sto questa glista vegnir
-tramessa per posta A Plus a quel post d'emissiun da patentas, nua che la patenta da
-chatscha era vegnida retratga.
+Fin il pli tard ils 27 da december da l'onn chalendar current (data dal bul postal) sto
+questa glista vegnir tramessa per posta A Plus a quel post d'emissiun da patentas,
+nua che la patenta da chatscha era vegnida retratga.
+
+1)
+2)
+
+18
+
+Numer da telefon 0900 820 844 (tudestg) u 0900 820 845 (talian)
+http://www.ajf.gr.ch
+
+740.025
 6
+
 La surveglianza da chatscha procura ch'i stettian a disposiziun chauns da sang. Ils
 protocols da la tschertga posteriura ston vegnir consegnads entaifer 4 dis suenter la
 fin da la chatscha speziala en la regiun correspundenta a la surveglianza da chatscha
@@ -988,16 +1017,6 @@ Territori da chatscha
 Chatschas spezialas vegnan realisadas en regiuns, nua ch'il dumber d'animals
 feminins ch'è necessari per regular la populaziun, n'è betg vegnì sajettà durant la
 chatscha auta ordinaria.
-
-1)
-2)
-
-18
-
-Numer da telefon 0900 820 844 (tudestg) u 0900 820 845 (talian)
-http://www.ajf.gr.ch
-
-740.025
 Art. 66
 Plans da prelevaziun
 1
@@ -1011,7 +1030,7 @@ resguardà tar la planisaziun. Sch'i vegnan dads libers excepziunalmain mo vadel
 la chatscha, vegni partì d'ina quota da preda d'animals feminins da 50 pertschient.
 3
 En tut ils areals da tschiervs po il departament auzar il plan da prelevaziun per la
-chatscha speziala per fin a 20 animals.
+chatscha speziala.
 Art. 67
 Tschiervs permess
 1
@@ -1021,15 +1040,8 @@ tschiervs malsauns e blessads;
 b)
 vatgas-tschierv, sterlas-tschierv e vadels;
 c)
-tschiervs lantschets, dals quals las cornas n'èn betg pli lungas che las ureglias;
-d)
-tschiervs furtgets.
+tschiervs lantschets, dals quals las cornas n'èn betg pli lungas che las ureglias.
 2
-Chatschadras e chatschaders che han sajettà dus vadels-tschierv dastgan sajettar in
-taur-tschierv tenor las disposiziuns da la chatscha auta. Exceptads da quai e
-protegids èn tschiervs cun curuna dad ina u dad omaduas varts, dals quals las cornas
-han ina lunghezza da 60 cm e dapli.
-3
 Sche la differenza envers il plan da prelevaziun è pitschna en ina regiun, po vegnir
 limità il contingent dal di da las chatschadras e dals chatschaders sco er vegnir
 restrenschida la glista dals tschiervs permess.
@@ -1039,19 +1051,22 @@ Taxas da prelevaziun
 La taxa da prelevaziun importa:
 a)
 per vadels
+
 2.– fr./kg
+19
+
+740.025
 b)
-per tschiervs dad 1 onn
-4.– fr./kg
 c)
-per tschiervs feminins da 2 onns e pli vegls
-4.– fr./kg
 d)
-per tschiervs masculins da 2 onns e pli vegls
-6.– fr./kg
-2
-Per animals malsauns e blessads che n'èn betg utilisabels na sto vegnir pajada
-nagina taxa da prelevaziun.
+
+per tschiervs dad 1 onn
+per tschiervs feminins da 2 onns e pli vegls
+per animals malsauns e blessads che n'èn betg utilisabels
+
+4.– fr./kg
+4.– fr./kg
+nagina taxa
 
 3.3. CHAVRIELS
 Art. 69
@@ -1060,10 +1075,6 @@ Territori da chatscha
 Chatschas spezialas da chavriels vegnan realisadas en quellas regiuns ed en quels
 areals, nua ch'ils plans da prelevaziun n'èn betg gia vegnids ademplids durant la
 chatscha auta ordinaria.
-
-19
-
-740.025
 Art. 70
 Plans da prelevaziun
 1
@@ -1081,7 +1092,8 @@ s'avischina al dumber maximal d'animals sajettads ils ultims 25 onns u surpassa
 quest dumber. Per fixar il plan da prelevaziun vegni tegnì quint da las differenzas
 regiunalas areguard il squitsch da chatscha sin il buc-chavriel. En territoris cun
 problems da donns da selvaschina po il plan da prelevaziun vegnir augmentà
-supplementarmain per auzar il squitsch da chatscha.
+supplementarmain per auzar il squitsch da chatscha e realisà sin plaun regiunal en il
+senn d'ina chatscha prioritara.
 Art. 71
 Chavriels permess
 1
@@ -1104,16 +1116,19 @@ per ansiels-chavriel
 c)
 per animals malsauns e blessads che n'èn betg utilisabels
 
-6.– fr./kg
+20
+
+4.– fr./kg
 nagina taxa
 nagina taxa
 
+740.025
 3.4. PORTGS SELVADIS
 Art. 73
 Territori da chatscha, portgs selvadis permess
 1
-En las regiuns, nua che la chatscha speziala vegn realisada, dastgan portgs selvadis
-vegnir sajettads, cun excepziun da las portgas selvadias lactantas.
+En las regiuns, nua che la chatscha speziala vegn realisada, dastgan vegnir sajettads
+tut ils portgs selvadis.
 Art. 74
 Dretg d'ir a chatscha, obligaziun da preschentaziun
 1
@@ -1121,24 +1136,12 @@ A chatscha dastga ir, tgi che posseda ina permissiun dad ir a chatscha speziala.
 2
 Ils animals sajettads ston vegnir preschentads a la surveglianza da chatscha
 responsabla directamain suenter la fin da la chatscha.
-
-20
-
-740.025
+3
+L'artitgel 46 vala confurm al senn er per la chatscha speziala.
 Art. 75
 Taxas da prelevaziun
 1
-La taxa da prelevaziun importa:
-a)
-per animals sur 40 kg
-b)
-per animals fin 40 kg
-c)
-per animals malsauns e blessads che n'èn betg utilisabels
-
-2.– fr./kg
-nagina taxa
-nagina taxa
+Per portgs selvadis sajettads na vegnan incassadas naginas taxas da prelevaziun.
 
 4. Chatscha da capricorns
 Art. 76
@@ -1150,11 +1153,11 @@ plirs dis.
 2
 Valair valan las suandantas uras da tir:
 a)
-dals 5 fin ils 15 d'october 2020 da las 07.00 fin las 19.30;
+dals 5 fin ils 15 d'october 2021 da las 07.00 fin las 19.30;
 b)
-dals 16 fin ils 24 d'october 2020 da las 07.15 fin las 19.00;
+dals 16 fin ils 30 d'october 2021 da las 07.15 fin las 19.00;
 c)
-dals 25 d'october fin ils 5 da november 2020 da las 06.45 fin las 17.30.
+dals 31 d'october fin ils 5 da november 2021 da las 06.45 fin las 17.30.
 Art. 77
 Persunas autorisadas d'ir a chatscha
 1
@@ -1170,7 +1173,14 @@ Plan da prelevaziun
 En il plan da prelevaziun vegn fixà tenor regiuns da capricorns il dumber d'animals
 feminins e masculins ch'èn da prelevar da las populaziuns. Tar ils animals masculins
 è il plan dividì supplementarmain en classas da vegliadetgna. Il plan da prelevaziun
-2020, ch'è vegnì approvà da l'Uffizi federal d'ambient1), è cuntegnì en l'agiunta 8.
+2021, ch'è vegnì approvà da l'Uffizi federal d'ambient1), è cuntegnì en l'agiunta 8.
+1)
+
+Approvà ils 20 d'avrigl 2021
+
+21
+
+740.025
 Art. 79
 Animals marcads
 1
@@ -1181,31 +1191,25 @@ Disposiziuns spezialas
 1
 Charrar sin vias da guaud per ir a chatscha da capricorns è permess senza
 permissiun confurm a l'utilisaziun per la selvicultura e per l'economia forestala.
-
-1)
-
-Approvà ils 17 d'avrigl 2020
-
-21
-
-740.025
 Art. 81
 Transmissiun da l'autorisaziun da participaziun
 1
-Sch'ina chatschadra u in chatschader sa retira da la chatscha da capricorns fin ils 31
-da fanadur, vegn transferida sia autorisaziun da participaziun senza restricziuns sin
-l'onn proxim.
+Sch'ina chatschadra u in chatschader sa retira da la chatscha da capricorns fin ils 30
+da zercladur, vegn transferida sia autorisaziun da participaziun senza restricziuns sin
+l'onn proxim. Sch'ella u el na va betg a chatscha l'onn suandant, vala la chatscha sco
+betg exequida e l'autorisaziun scroda.
 2
 Sch'ina chatschadra u in chatschader sa retira da la chatscha da capricorns a partir
-dal 1. d'avust, vegn transferida sia autorisaziun da participaziun mo pli en cas da
-malsogna u d'accident. L'autorisaziun vala 3 onns e po vegnir transferida ina giada
-durant quest temp.
+dal 1. da fanadur, vegn transferida sia autorisaziun da participaziun mo pli en cas da
+malsogna u d'accident, preschentond in attest dal medi. Sch'ella u el na va betg a
+chatscha l'onn suandant, vala la chatscha sco betg exequida e l'autorisaziun scroda.
 3
 Sch'ina chatschadra u in chatschader sto smetter cun la chatscha pervia da
-malsogna u d'accident, vegn transferida l'autorisaziun da sa participar a la chatscha
-da capricorns mo pli per ils dis da chatscha betg utilisads, uschenavant che la
-chatscha vegn smessa avant il terzultim di da chatscha. L'autorisaziun vala 3 onns e
-po vegnir transferida ina giada durant quest temp.
+malsogna u d'accident, vegn l'autorisaziun da sa participar a la chatscha da
+capricorns transferida sin l'onn suandant mo pli per ils dis da chatscha betg utilisads,
+uschenavant che la chatscha vegn smessa avant il terzultim di da chatscha. Sch'ella u
+el na va betg a chatscha l'onn suandant, vala la chatscha sco exequida e terminada en
+la classa da vegliadetgna attribuida.
 
 5. Chatscha bassa
 5.1. DISPOSIZIUNS CUMINAIVLAS
@@ -1216,33 +1220,34 @@ La chatscha bassa dura dal 1. d'october fin e cun ils 30 da november.
 2
 Valair valan las suandantas uras da tir:
 a)
-dals 1 fin ils 15 d'october 2020 da las 07.00 fin las 19.30;
+dals 1 fin ils 15 d'october 2021 da las 07.00 fin las 19.30;
 b)
-dals 16 fin ils 24 d'october 2020 da las 07.15 fin las 19.00;
+dals 16 fin ils 30 d'october 2021 da las 07.15 fin las 19.00;
 c)
-dals 25 d'october fin ils 15 da november 2020 da las 06.45 fin las 17.30;
+dals 31 d'october fin ils 15 da november 2021 da las 06.45 fin las 17.30;
 d)
-dals 16 fin ils 30 da november 2020 da las 07.00 fin las 17.30.
+dals 16 fin ils 30 da november 2021 da las 07.00 fin las 17.30.
+
+22
+
+740.025
 Art. 83
 Selvaschina permessa
 1
 Vegnir sajettads dastgan lieurs brinas, lieurs alvas, vulps, tais, fiergnas noblas,
-fiergnas alvas, chauns-vulp, ursets americans, ratuns-mustgat (undatras), cots da
+fiergnas alvas, chauns-vulp, ursets americans, ratuns-mustgat (ondatras), cots da
 draussa, urblaunas, tiduns, columbas da chasa daventadas selvadias, corvs gronds,
 corvs nairs, corvs grischs, giazlas, sgragias, cormorans, pernischs da l'aua ed andas
 selvadias.
 Art. 84
 Restricziuns localas
 1
-Dal 1. fin e cun ils 10 d'october e dals 23 fin e cun ils 31 d'october 2020 dastgan
-vulps, tais, fiergnas noblas, fiergnas alvas, ursets americans, chauns-vulp e ratunsmustgat (undatras) vegnir sajettads senza restricziuns da temp en ils districts da
-chatscha I, II, III, V, VI, X, XI e XII.
+Dals 13 fin e cun ils 28 d'october 2021 dastgan vulps, tais, fiergnas noblas, fiergnas
+alvas, ursets americans, chauns-vulp e ratuns-mustgat (ondatras) vegnir sajettads
+senza restricziuns da temp en ils districts da chatscha I, II, III, V, VI, X, XI e XII.
 2
 Ils districts da chatscha respectivamain las regiuns da chatscha correspundan a la
 divisiun tenor l'agiunta 4.
-22
-
-740.025
 Art. 85
 Diever da chauns da chatscha, grondezza da la gruppa
 1
@@ -1264,7 +1269,7 @@ l'agiunta 1.
 Art. 87
 Restricziun temporala, contingent
 1
-Dals 21 da november fin e cun ils 30 da november 2020 na dastgan vegnir
+Dals 21 da november fin e cun ils 30 da november 2021 na dastgan vegnir
 sajettadas naginas lieurs.
 2
 Mintga chatschadra e chatschader dastga sajettar totalmain otg lieurs, il medem di
@@ -1275,11 +1280,15 @@ Art. 88
 Restricziun temporala, contingent ed obligaziun da preschentaziun
 1
 Cots da draussa dastgan vegnir sajettads a partir dals 16 d'october.
+23
+
+740.025
 2
+
 Mintga chatschadra e chatschader dastga sajettar in cot da draussa.
-3
 Ils cots da draussa sajettads ston vegnir preschentads a la surveglianza da chatscha
 en stadi frestg per als laschar examinar.
+3
 
 5.4. URBLAUNAS
 Art. 89
@@ -1289,18 +1298,14 @@ Urblaunas dastgan vegnir sajettadas a partir dals 16 d'october.
 2
 Mintga chatschadra e chatschader dastga sajettar il medem di maximalmain duas
 urblaunas e durant l'entira chatscha bassa maximalmain diesch urblaunas.
-
-23
-
-740.025
 3
-
 Da mintga urblauna sajettada ston vegnir consegnadas provas da plimas (alas,
 plimas da las alas u pliras plimas dal corp). Questas provas ston mintgamai vegnir
 conservadas separadamain en in satg da plastic; las alas ston vegnir schelentadas e
-vegnir tramessas fin e cun ils 7 da december 2020 a la surveglianza da chatscha
-ensemen cun las indicaziuns davart la data ed il lieu da la sajettada. Il formular
-uffizial dal protocol1) sto vegnir emplenì cumplettamain, cun las coordinatas.
+vegnir tramessas entaifer 5 dis suenter la fin da la chatscha bassa a la surveglianza
+da chatscha ensemen cun las indicaziuns davart la data ed il lieu da la sajettada. Il
+formular uffizial dal protocol 1) sto vegnir emplenì cumplettamain, cun las
+coordinatas.
 
 5.5. UTSCHELS DA L'AUA
 Art. 90
@@ -1324,11 +1329,18 @@ Contingent
 Mintga chatschadra e chatschader dastga sajettar il medem di maximalmain quatter
 sgragias.
 
+1)
+
+24
+
+Formular da protocol per consegnar provas da plimas d'urblaunas sajettadas
+
+740.025
 6. Chatscha da guetta
 Art. 92
 Temps da chatscha ed uras da tir
 1
-La chatscha da guetta dura dal 1. da november 2020 fin e cun ils 28 da favrer 2021,
+La chatscha da guetta dura dal 1. da november 2021 fin e cun ils 28 da favrer 2022,
 cun ina interrupziun durant Nadal (24 da december fin e cun ils 26 da december). La
 chatscha da guetta dastga vegnir exercitada da las 17.30 fin las 06.30.
 Art. 93
@@ -1339,19 +1351,12 @@ patenta da chatscha auta, da chatscha bassa u da chatscha da capricorns per l'on
 chatscha current sco er chatschadras e chatschaders che retiran ina patenta da
 chatscha da guetta. La chatschadra u il chatschader sto avair cun sai la glista da
 prelevaziun valaivla.
-1)
-
-24
-
-Formular da protocol per consegnar provas da plimas d'urblaunas sajettadas
-
-740.025
 Art. 94
 Selvaschina permessa, restricziun temporala e locala
 1
-Vegnir sajettads dastgan vulps (fin ils 28 da favrer 2021), tais (fin ils 15 da schaner
-2021), fiergnas noblas e fiergnas alvas (fin ils 15 da favrer 2021), chauns-vulp,
-ursets americans e ratuns-mustgat (undatras) (fin ils 28 da favrer 2021).
+Vegnir sajettads dastgan vulps (fin ils 28 da favrer 2022), tais (fin ils 15 da schaner
+2022), fiergnas noblas e fiergnas alvas (fin ils 15 da favrer 2022), chauns-vulp,
+ursets americans e ratuns-mustgat (ondatras) (fin ils 28 da favrer 2022).
 2
 En zonas da paus per la selvaschina ch'èn determinadas cun vigur legala è
 scumandada la chatscha da guetta. En territoris cun populaziuns permanentas da lufs
@@ -1362,7 +1367,7 @@ Annunzia
 1
 Chatschadras e chatschaders che van a chatscha da guetta ston annunziar ordavant
 ils lieus da guetta en scrit a la surveglianza da chatscha responsabla il pli tard fin ils
-31 d'october da l'onn chalendar respectiv. En tut pon vegnir designads dus lieus.
+31 d'october da l'onn chalendar respectiv. En tut pon vegnir designads trais lieus.
 2
 Las chatschadras ed ils chatschaders pon s'infurmar a partir dal 1. d'avust tar la
 surveglianza da chatscha davart l'admissibladad d'in lieu da guetta.
@@ -1375,6 +1380,10 @@ chatscha da guetta.
 Cun l'annunzia conferma la chatschadra u il chatschader ch'ella u el haja fatg per
 l'entir temp da chatscha in'assicuranza da responsabladad valaivla. A medem temp
 sto vegnir inoltrada ina copia dal document da tir "ballins".
+
+25
+
+740.025
 Art. 96
 Plazzas d'estga
 1
@@ -1395,21 +1404,11 @@ d'animals sin la glista da prelevaziun, vegn chastià cun ina multa disciplinara
 l'agiunta 1.
 
 7. Disposiziuns finalas
-
-25
-
-740.025
 Art. 98
 Disposiziuns penalas
 1
 Cuntravenziuns cunter disposiziuns da questa ordinaziun vegnan chastiadas tenor
 ils artitgels 47 ss. da la Lescha chantunala da chatscha1).
-Art. 99
-Disposiziuns transitoricas
-1
-Il scumond da prender cun sai e da duvrar ballas cun plum per ir a chatscha auta, a
-chatscha speziala ed a chatscha da capricorns tenor l'artitgel 5 alinea 1 vala a partir
-dal 1. da settember 2021.
 
 1)
 
@@ -1421,24 +1420,19 @@ DG 740.000
 
 Tabella da las modificaziuns - tenor conclus
 Conclus
-30-06-2020
-03-07-2020
+29-06-2021
 
 Entrada en vigur
-01-08-2020
-01-08-2020
+01-08-2021
 
 Element
 relasch
-Art. 27 al. 3
 
 Modificaziun
 emprima versiun
-midada
 
 Publicaziun en la CUL
-2020-036
-2020-037
+2021-026
 
 27
 
@@ -1447,30 +1441,25 @@ Publicaziun en la CUL
 Tabella da las modificaziuns - tenor element
 Element
 relasch
-Art. 27 al. 3
 
 28
 
 Conclus
-30-06-2020
-03-07-2020
+29-06-2021
 
 Entrada en vigur
-01-08-2020
-01-08-2020
+01-08-2021
 
 Modificaziun
 emprima versiun
-midada
 
 Publicaziun en la CUL
-2020-036
-2020-037
+2021-026
 
 740.025-A1
 
 Agiunta 1: Multas disciplinaras (art. 23)
-(Versiun dal 1. d'avust 2020)
+(versiun dal 1. d'avust 2021)
 
 I. Disposiziuns generalas
 1. Sajettadas falladas vegnan chastiadas en la procedura da multas disciplinaras, sche
@@ -1483,21 +1472,15 @@ dastgan vegnir sajettads.
 
 II. Dretg da chatscha general
 1.
-2.
 
-3.
-
-4.
-5.
-6.
-7.
-
-Betg avair cun sai durant la chatscha ils attests prescrits,
-per mintga attest mancant (art. 6 ORCh)
+Betg avair cun sai durant la chatscha ils attests prescrits, per
+mintga attest mancant (art. 6 ORCh)
 
 fr.
 
 20.–
+
+2.
 
 Betg avair inscrit en il cudeschet da patentas l'arma ch'è permessa
 per la chatscha correspundenta (art. 13 al. 3 LCC; art. 8 al. 1
@@ -1507,12 +1490,16 @@ fr.
 
 100.–
 
+3.
+
 Indicaziun incorrecta da la spezia d'animal en la glista da prelevaziun da la chatscha bassa u da la chatscha da guetta (art. 86 ed
 art. 97 al. 2 OECh)
 
 fr.
 
 50.–
+
+4.
 
 Transport da selvaschina d'ungla sajettada cun helicopters senza
 permissiun (art. 16 al. 2 ORCh)
@@ -1521,6 +1508,8 @@ fr.
 
 400.–
 
+5.
+
 Pavlada illegala da portgs selvadis (art. 47 OECh) ed installaziun
 da plazzas cun pavel per attrair selvaschina (art. 53 OECh)
 
@@ -1528,12 +1517,16 @@ fr.
 
 300.–
 
+6.
+
 Consegna retardada dals protocols da la tschertga posteriura
 (art. 19 OECh)
 
 fr.
 
 50.–
+
+7.
 
 Consegna tralaschada da material per analisas (art. 89 al. 3 ed
 art. 54 al. 1 fin al. 5 OECh, a partir dal 7. di suenter il termin da
@@ -1548,13 +1541,15 @@ fr.
 740.025-A1
 8.
 
-Consegna incumpletta u retardada da material per analisas,
-per animal (art. 89 al. 3 ed art. 54 al. 1 fin al. 6 OECh,
-fin 6 dis suenter il termin da consegna fixà)
+Consegna incumpletta u retardada da material per analisas, per
+animal (art. 89 al. 3 ed art. 54 al. 1 fin al. 6 OECh, fin 6 dis
+suenter il termin da consegna fixà)
 
 fr.
 
 50.–
+
+9.
 
 Preschentaziun tralaschada da sajettadas che ston vegnir mussadas, per animal (art. 30 al. 6, art. 37 al. 3, art. 41 ed art. 88 al. 3
 OECh)
@@ -1569,16 +1564,18 @@ Sajettada illegala d'in animal marcà (art. 24 al. 1 OECh)
 
 fr.
 
-200.–
+300.–
 
 11.
 
-Consegna retardada da la glista da prelevaziun (art. 16 OECh,
-fin 6 dis suenter il termin da consegna fixà)
+Consegna retardada da la glista da prelevaziun (art. 16 OECh, fin
+6 dis suenter il termin da consegna fixà)
 
 fr.
 
 50.–
+
+12.
 
 Consegna tralaschada da la glista da prelevaziun (art. 16 OECh,
 a partir dal 7. di suenter il termin da consegna fixà)
@@ -1587,18 +1584,25 @@ fr.
 
 150.–
 
-Utilisaziun illegala da vehichels a motor, per chatschadra u chatschader (art. 10 ss. ORCh)
+13.
+
+Utilisaziun illegala da vehichels a motor, per chatschadra u chatschader (art. 10 ss. ORCh; art. 5 al. 2 da l'Ordinaziun davart il
+diever da chauns da chatscha)
 
 fr.
 
 400.–
 
-Cumplicitad a l'utilisaziun illegala da vehichels a motor
-(art. 16 LCC ed art. 10 ss. ORCh)
+14.
+
+Cumplicitad a l'utilisaziun illegala da vehichels a motor (art. 16
+LCC ed art. 10 ss. ORCh)
 
 fr.
 
 200.–
+
+15.
 
 Betg observar las disposiziuns concernent il purtar vestgadira
 luminusa (art. 52 ed art. 64 al. 7 OECh)
@@ -1607,12 +1611,13 @@ fr.
 
 100.–
 
-9.
+16.
 
-12.
-13.
-14.
-15.
+Prender cun sai e duvrar muniziun cun plum (art. 5 OECh)
+
+fr.
+
+150.–
 
 III. Sajettadas falladas a la chatscha auta
 1.
@@ -1628,6 +1633,8 @@ fr.
 
 150.–
 
+1.2
+
 Tschiervs lantschets, dals quals las cornas surpassan las ureglias
 per dapli che 10 cm (art. 29 OECh)
 
@@ -1635,24 +1642,7 @@ fr.
 
 300.–
 
-fr.
-
-300.–
-
-fr.
-
-300.–
-
-fr.
-
-500.–
-
-1.2
 1.3
-
-1.4
-
-2
 
 Tschiervs cun curuna (art. 29 ed art. 30 OECh)
 a) lunghezza da las cornas da tuttas duas varts sut 65 cm
@@ -1663,18 +1653,33 @@ il piz il pli curt dapli che 7 cm e main che 12 cm
 d) lunghezza da las cornas sur 65 cm, corna cun trais pizs,
 il piz il pli curt 12 cm u dapli
 e) lunghezza da las cornas sur 65 cm, auters tschiervs cun curuna
-Vatga-tschierv lactanta (art. 29 OECh)
+
+fr.
+fr.
+
+300.–
+300.–
+
+fr.
+
+500.–
+
+2
 
 denunzia a la
 Procura publica
 denunzia a la
 Procura publica
+
+740.025-A1
+1.4
+
+Vatga-tschierv lactanta (art. 29 OECh)
 
 fr.
 
 150.–
 
-740.025-A1
 1.5
 
 Vadè-tschierv (art. 29 OECh)
@@ -1709,7 +1714,7 @@ Buc-chavriel (art. 37 OECh)
 
 fr.
 
-180.–
+150.–
 
 2.2
 
@@ -1729,21 +1734,12 @@ fr.
 
 2.4
 
-Surpassament dal contingent da chavriels, per animal
-(art. 43 OECh)
+Surpassament dal contingent da chavriels, per animal (art. 43
+OECh)
 
 fr.
 
 200.–
-
-Sajettada d'ina chaura-chavriel empè d'in ansiel-chavriel
-(art. 37 OECh)
-
-fr.
-
-100.–
-
-2.5
 
 3.
 
@@ -1782,12 +1778,16 @@ fr.
 
 300.–
 
+3.5
+
 Buc-chamutsch da 4¼ onns e pli vegl sur 28 kg cun chau e rut si
 cun premura (art. 43 OECh)
 
 fr.
 
 400.–
+
+3.6
 
 Chamutschs dad 1 onn protegids u chauras-chamutsch protegidas
 sur la curva d'autezza fixada (art. 42 ed art. 44 OECh)
@@ -1796,12 +1796,16 @@ fr.
 
 150.–
 
-Surpassament dal contingent da chamutschs, per animal
-(art. 44 OECh)
+3.7
+
+Surpassament dal contingent da chamutschs, per animal (art. 44
+OECh)
 
 fr.
 
 200.–
+
+3.8
 
 Sajettada d'in animal feminin dals 23 fin ils 26 da settember en ils
 districts da chatscha III, IV e X (art. 27 al. 3 OECh)
@@ -1809,15 +1813,6 @@ districts da chatscha III, IV e X (art. 27 al. 3 OECh)
 fr.
 
 200.–
-
-fr.
-
-150.–
-
-3.5
-3.6
-3.7
-3.8
 
 4.
 
@@ -1827,22 +1822,25 @@ Portgs selvadis
 
 Portga selvadia lactanta (art. 45 OECh)
 
+fr.
+
+150.–
+
 3
 
 740.025-A1
 IV. Chatscha bassa e chatscha da guetta
 1.
 
-2.
-3.
-
-Surpassament dal contingent dal di/dal contingent total da cots da
-draussa, d'urblaunas, d'utschels da l'aua u da sgragias (art. 89, art.
-90 ed art. 91 OECh)
+Surpassament dal contingent dal di/dal contingent total da cots
+da draussa, d'urblaunas, d'utschels da l'aua u da sgragias (art. 89,
+art. 90 ed art. 91 OECh)
 
 fr.
 
 100.–
+
+2.
 
 Sbagliada da la spezia d'andas, uschenavant ch'i sa tracta d'ina
 spezia permessa tenor l'artitgel 5 LChP
@@ -1850,6 +1848,8 @@ spezia permessa tenor l'artitgel 5 LChP
 fr.
 
 100.–
+
+3.
 
 Metter cadavers e parts da cadavers d'animals da niz e da selvaschina sajettada sin plazzas d'estga (art. 96 OECh)
 
@@ -1859,8 +1859,6 @@ fr.
 
 V. Sajettadas falladas a la chatscha speziala
 1.
-2.
-3.
 
 Tschiervs lantschets, dals quals las cornas surpassan las
 ureglias fin 10 cm (art. 67 al. 1 OECh)
@@ -1869,6 +1867,8 @@ fr.
 
 150.–
 
+2.
+
 Tschiervs lantschets, dals quals las cornas surpassan las
 ureglias per dapli che 10 cm (art. 67 al. 1 OECh)
 
@@ -1876,17 +1876,7 @@ fr.
 
 300.–
 
-fr.
-
-300.–
-
-fr.
-
-300.–
-
-fr.
-
-500.–
+3.
 
 Tschiervs cun curuna (art. 29 ed art. 67 OECh)
 a) lunghezza da las cornas da tuttas duas varts sut 65 cm
@@ -1899,6 +1889,15 @@ il piz il pli curt 12 cm u dapli
 e) lunghezza da las cornas sur 65 cm, auters tschiervs cun
 curuna
 
+fr.
+fr.
+
+300.–
+300.–
+
+fr.
+
+500.–
 denunzia a la
 Procura publica
 denunzia a la
@@ -1921,6 +1920,8 @@ fr.
 
 100.–
 
+6.
+
 Vatga-tschierv en cas d'ina chatscha da tschiervs limitada
 (art. 67 al. 3 OECh)
 
@@ -1928,12 +1929,16 @@ fr.
 
 200.–
 
-Buc-chavriel cun in'autezza da las cornas sut 10 cm
-(art. 71 al. 1 OECh)
+7.
+
+Buc-chavriel cun in'autezza da las cornas sut 10 cm (art. 71
+al. 1 OECh)
 
 fr.
 
-180.–
+150.–
+
+8.
 
 Buc-chavriel cun in'autezza da las cornas da 10 cm e dapli
 (art. 71 al. 1 OECh)
@@ -1942,16 +1947,13 @@ fr.
 
 300.–
 
+9.
+
 Buc-chavriel che ha bittà giu las cornas (art. 71 al. 1 OECh)
 
 fr.
 
 100.–
-
-6.
-7.
-8.
-9.
 
 4
 
@@ -1967,14 +1969,6 @@ fr.
 
 11.
 
-Portga selvadia lactanta (art. 73 OECh)
-
-fr.
-
-150.–
-
-12.
-
 Surpassament dal contingent dal di, per animal (art. 60, art. 67
 al. 3 ed art. 71 al. 2 OECh)
 
@@ -1982,7 +1976,7 @@ fr.
 
 200.–
 
-13.
+12.
 
 Sajettada d'in tschierv u d'in chavriel en cas d'ina chatscha
 limitada, per animal (limitaziun territoriala u d'autezza; art. 56
@@ -2019,19 +2013,23 @@ fr.
 
 4.
 
-Buc-capricorn fin 1¼ onn empè da chaura-capricorn
-(art. 13 al. 1 OCapr)
+Buc-capricorn fin 1¼ onns empè da chaura-capricorn (art. 13 al. 1
+OCapr)
 
 fr.
 
 200.–
 
-Buc-capricorn fin 2¼ onns empè da chaura-capricorn
-(art. 13 al. 1 OCapr)
+5.
+
+Buc-capricorn fin 2¼ onns empè da chaura-capricorn (art. 13 al. 1
+OCapr)
 
 fr.
 
 300.–
+
+6.
 
 Buc-capricorn fin 3¼ e 4¼ onns empè da chaura-capricorn
 (art. 13 al. 1 OCapr)
@@ -2040,12 +2038,16 @@ fr.
 
 400.–
 
-Buc-capricorn da 5¼ onn e pli vegl empè da chaura-capricorn
+7.
+
+Buc-capricorn da 5¼ onns e pli vegl empè da chaura-capricorn
 (art. 13 al. 1 OCapr)
 
 fr.
 
 500.–
+
+8.
 
 Capricorn d'ina classa da vegliadetgna betg attribuida, 1 onn pli
 giuven u pli vegl (art. 14 ed art. 15 OCapr)
@@ -2054,12 +2056,16 @@ fr.
 
 200.–
 
+9.
+
 Capricorn d'ina classa da vegliadetgna betg attribuida, 2 onns pli
 giuven u pli vegl (art. 14 ed art. 15 OCapr)
 
 fr.
 
 400.–
+
+10.
 
 Capricorn d'ina classa da vegliadetgna betg attribuida, dapli che
 2 onns pli giuven u pli vegl (art. 14 ed art. 15 OCapr)
@@ -2068,6 +2074,8 @@ fr.
 
 500.–
 
+11.
+
 Surpassament dal contingent da prelevaziun attribuì, per animal
 (art. 13 al. 1 ed al. 2 OCapr)
 
@@ -2075,26 +2083,21 @@ fr.
 
 300.–
 
-5.
-6.
-7.
-8.
-9.
-10.
-11.
-
 5
 
 740.025-A2
 
-Agiunta 2: Mesiras da gestiun en asils da selvaschina
+Agiunta 2: Mesiras da regulaziun en asils da selvaschina
 (art. 32 al. 2 ed art. 32a)
-(Versiun dal 1. d'avust 2020)
+(versiun dal 1. d'avust 2021)
 
 a) Averturas totalas u parzialas per la chatscha da
 tschiervs, nagin scumond d'access
 Perioda: entira chatscha auta
 Prescripziuns: vegnir sajettadas dastgan vatgas-tschierv betg lactantas e sterlastschierv
+
+1
+
 -
 
 104. Nalps (Tujetsch)
@@ -2111,9 +2114,9 @@ Cunfins: part vest da l'asil da selvaschina – curva d'autezza da 1700 m s.m.
 
 -
 
-300. Beverin, Stockwald (Val Stussavgia)
-Cunfins: punt sur la Rabiusa (pt. 1672) – cunfin da l'asil da selvaschina – via
-al Chüeberg – marcaziuns – Rabiusa – punct da partenza.
+300. Beverin, Stockwald (Val Stussavgia)1
+Cunfins: punt sur la Rabiusa (punct 1672) – cunfin da l'asil da selvaschina –
+via al Chüeberg – marcaziuns – Rabiusa – punct da partenza.
 
 -
 
@@ -2127,26 +2130,36 @@ viandar – tavla da la senda da viandar Cunigel.
 Cunfins: tavla da la senda (Val Barcli) al nordost da l'alp Tamil – marcaziun
 per lung da la senda a la Val da Raschil.
 
--
-
-400. Trescolmen, part Val Mesolcina (Mesauc)
-Cunfins: Ri d'Anzon (pt. 855) – ponte Cet – sentiero per Pundelon – strada
-carrozzabile – pendio sopra la strada forestale di Nan, orlo piantagione (vedi
-demarcazione sul territorio) – Ri de Nan deviazione per settore sovrastante
-(vedi segnalazione in loco) – sentiero superiore per Quadea – orlo superiore
-pendio Quadea – strada Valineu – Sei – strada forestale direzione sud –
-strada cantonale – Ri d'Anzon (punto di partenza).
+Mesira da regulaziun en in asil federal da selvaschina tenor la litera f.
 
 1
 
 740.025-A2
 -
 
-400. Trescolmen, part Val Calanca (Rossa)
+400. Trescolmen, part Val Mesolcina (Mesauc)1
+Cunfins: Ri d'Anzon (punct 855) – ponte Cet – sentiero per Pundelon –
+strada carrozzabile – pendio sopra la strada forestale di Nan, orlo piantagione (vedi demarcazione sul territorio) – Ri de Nan deviazione per settore
+sovrastante (vedi segnalazione in loco) – sentiero superiore per Quadea –
+orlo superiore pendio Quadea – strada Valineu – Sei – strada forestale
+direzione sud – strada cantonale – Ri d'Anzon (punto di partenza).
+
+-
+
+400. Trescolmen, part Val Calanca (Rossa)1
 Cunfins: Pian d'As – Calancasca – confluenza riale de la Bedoleta (canale
 "Or del Margna") – piede della gronda "La Gareg d'As" (segnalazione sul
 terreno) – canale "Gagliun" (segnalazione sul terreno) – Calancasca – punto
 di partenza.
+Segnalazioni visive verranno apposte sul terreno.
+
+-
+
+400. Trescolmen, part Val Calanca (Pianca Prada)1
+Cunfins: Rià de Pianca Prada – sentiero ufficiale Val Largé – marcazione
+sul terreno – Rià de Campalesc – sentiero pecore – marcazione sul terreno –
+Selim de Pianca Prada – orlo bosco gronda Rià de Pianca Prada – punto di
+partenza.
 Segnalazioni visive verranno apposte sul terreno.
 
 -
@@ -2156,11 +2169,14 @@ Avertura totala.
 
 b) Averturas totalas u parzialas per la chatscha da
 tschiervs, nagin scumond d'access
-Perioda: dals 3 fin e cun ils 13 da settember 2020 (1. fasa)
+Perioda: dals 3 fin e cun ils 12 da settember 2021 (1. fasa)
 Prescripziuns: vegnir sajettadas dastgan vatgas-tschierv betg lactantas e sterlastschierv
+
+1
+
 -
 
-100. Asil federal da selvaschina Piz Vial (Sumvitg)
+100. Asil federal da selvaschina Piz Vial (Sumvitg)1
 Cunfins: part nordost da l'asil federal da selvaschina – curva d'autezza da
 1600 m s.m. (punct da partenza e punct final marcà).
 
@@ -2176,6 +2192,11 @@ Cunfins: part vest da l'asil da selvaschina – curva d'autezza da 1850 m s.m.
 Cunfins: part ost da l'asil da selvaschina – curva d'autezza da 2000 m s.m.
 (punct da partenza e punct final marcà).
 
+Mesira da regulaziun en in asil federal da selvaschina tenor la litera f.
+
+2
+
+740.025-A2
 -
 
 115. Garvera (Sumvitg)
@@ -2187,83 +2208,25 @@ Scumond d'access avant las uras da tir.
 
 -
 
-2
-
-500. Ela (Bravuogn Filisur)
+500. Ela (Bravuogn Filisur)1
 Avertura parziala: Fuorcla Mulix Dadora (2869) – punct 3046 – Piz Bleis
 Marscha (3127) – punct 2789 – punct 2873 – Piz Mulix (2887) – punct 2770
 – fil – funtaunas Foras d'Nes – marcaziun Fallò – punct 2252 – marcaziun en
 direcziun da la Val Rots – Ava da Rots – lingia da la Viafier retica – viaduct
 Alvra II (km 81,210) – Alvra – La Rabgiugsa – punt sur Naz – via da l'alp
 Mulix – punct da partenza.
+Scumond d'access avant las uras da tir.
 
-740.025-A2
--
-
-502. Dischma (Tavau)
-Avertura parziala da la part nord, alp Rüedischtälli: marcaziun (tavla
-cotschna/blaua) al Dischmabach – marcaziun en direcziun dal fil – punct
-2520 – marcaziun fil – marcaziun en direcziun da la punt da la senda da
-viandar Rüedischtällibach – punt da la senda da viandar (tavla cotschna/
-blaua) – Rüedischtällibach – tavla – marcaziun strivla da grip da la val en –
-marcaziun iral da lavinas – Dischmabach – punct da partenza.
-
--
-
-507. Brunnentöbel-Schaftälli (Tavau)
-Avertura parziala: punt da la senda da viandar sur il Brunnentöbelbach –
-senda en direcziun da Monstein – marcaziun Hüttenzug – tavla – marcaziun
-Brunnentöbel – punct da partenza.
-
--
-
-524. Alp Nova (Tavau)
-Avertura totala.
-
--
-
-603. Murmarera (Surses)
-Avertura parziala: part sid: marcaziun punct il pli al sid da la senda da viandar Murmarera/Alp Flix – senda da viandar – tavla (cotschna/blaua) – aualet
-– marcaziun en direcziun da Muttariel – tavla (cotschna/blaua) – marcaziun
-– punct 2132 (Branclettas) – marcaziun en direcziun dal Lai da Murmarera –
-punct da partenza.
-
--
-
-606. Pizzet (Surses)
-Avertura parziala: part nord, Somma Pare: punt da la senda da viandar sur
-l'Ual da Livizung (tavla cotschna/blaua) – Ual da Livizung – marcaziun
-entagl dal terren nord – marcaziun en direcziun dal Piz Arlos – tavla (cotschna/blaua) – marcaziun en direcziun da l'alp Tscharnoz – senda da viandar –
-punct 1944 – senda da viandar – punct 1856 – punct da partenza.
-
--
-
-623. Piz Mitgel (Surses)
-Avertura parziala: part al vest da la senda da viandar: La Crousch (2036) –
-marcaziun – chamona Spinatscha (2074) – senda Promastgel – marcaziun –
-marcaziun senda da viandar (tavla cotschna/blaua) – senda da viandar en
-direcziun da Plang la Curvanera – marcaziun senda da viandar (tavla cotschna/blaua) – marcaziun – punct da partenza.
-
--
-
-630. Rasgliung (Surses)
-Avertura parziala: part sidvest, Schanancas: punt da la senda sur l'Ual Pajer
-– marcaziun Val Pajer – tavla (cotschna/blaua) – curva d'autezza da 2200
-m s.m. – tavla (cotschna/blaua) – aual Alp Pitschna – marcaziun – via en
-direcziun da la punt Pajer – punct da partenza.
-
-3
-
-740.025-A2
 c) Averturas parzialas, cun scumond d'entrar, entira chatscha
 auta, animals senza cornas
 Perioda: entira chatscha auta
 Prescripziuns: vegnir sajettadas dastgan vatgas-tschierv betg lactantas e sterlastschierv
-En ils secturs d'asil inditgads qua sutvart respectivamain en il sectur da maximalmain 150 m davent dal cunfin dastgan vegnir sajettads tschiervs durant l'entira chatscha auta d'ordaifer ils cunfins dals asils anen. En ils asils dastgan ins
+En ils secturs d'asil inditgads qua sutvart respectivamain en il sectur da maximalmain 150 m davent dal cunfin dastgan vegnir sajettads tschiervs durant
+l'entira chatscha auta d'ordaifer ils cunfins dals asils anen. En ils asils dastgan ins
 entrar mo per prender ora selvaschina sajettada sco er per controllar in lieu, nua
 che la selvaschina è vegnida tutgada. En cas da basegn vegnan marcads il cumenzament e la fin dals cunfins "permeabels" cun ina tavla cotschna/blaua.
 
-4
+1
 
 -
 
@@ -2273,14 +2236,22 @@ Vart vest.
 -
 
 107. Cristallina (Medel/Lucmagn)
-Punt da Cristallina, punct 1616 – marcaziun – Rein da Cristallina – marcaziun – sbuccada da l'Aua da Garviel en il Rein da Cristallina e part parziala
-da la vart sid (suenter la vart ost existenta – curva d'autezza 1800).
+Punt da Cristallina, punct 1616 – marcaziun – Rein da Cristallina – marcaziun – sbuccada dal Ual da Garviel en il Rein da Cristallina e part parziala da
+la vart sid (suenter la vart ost existenta – curva d'autezza 1800).
 
 -
 
 109. Las Vals (Mustér)
 Vart ost e part parziala da la vart nord (suenter la vart ost existenta – curva
 d'autezza da 1400 m s.m.).
+
+Mesira da regulaziun en in asil federal da selvaschina tenor la litera f.
+
+3
+
+740.025-A2
+
+1
 
 -
 
@@ -2309,24 +2280,8 @@ Part da la vart nord – Val Macorta (marcaziun).
 
 -
 
-209. Botta Burschina (Glion)
-Part da la vart sidvest, punct 1660 – punct 1540.
-
--
-
 211. Ladral (Vuorz)
 Part da la vart vest.
-
--
-
-212. Schmuer (Andiast)
-Part da la vart nordost (cun excepziun da la senda da viandar).
-
-740.025-A2
--
-
-213. Draus (Pigniu, Rueun)
-Punct 2178 (Ruinas) – aual da Ruinas.
 
 -
 
@@ -2340,7 +2295,7 @@ Part da la vart vest, per lung dal Rein da Val S. Pieder.
 
 -
 
-300. Piz Beverin (Tschappina, Flearda)
+300. Piz Beverin (Tschappina, Flearda)1
 Part 1: Wiss Nolla – Mittelberg.
 Part 2: Drostobel – Grosswald.
 
@@ -2377,6 +2332,14 @@ Part 1: Aua Granda – Aua Pintga.
 317. Zes (Ziràn-Reschen)
 Per lung dal cunfin da l'asil.
 
+Mesira da regulaziun en in asil federal da selvaschina tenor la litera f.
+
+4
+
+740.025-A2
+
+1
+
 -
 
 319. Piz Scalottas (Scharàns)
@@ -2389,7 +2352,7 @@ Per lung dal cunfin da l'asil.
 
 -
 
-500. Ela (Bravuogn)
+500. Ela (Bravuogn)1
 Part punt sur l'Ava da Tschitta – pe da la paraid-crap sur la Crappa.
 
 -
@@ -2404,9 +2367,6 @@ Part 2: Dischmabach (Chintsch Hus-Gadmen) – Börterhorn.
 Part 1: Val Mela – Saneva – Fatschel.
 Part 2: Ava da Crealetsch.
 
-5
-
-740.025-A2
 -
 
 505. Val Tisch (Bravuogn)
@@ -2441,19 +2401,26 @@ Part cunfin sidost tranter Joch e Haupt.
 1258. Valaulta (Domat)
 Part da la vart nord.
 
+Mesira da regulaziun en in asil federal da selvaschina tenor la litera f.
+
+5
+
+740.025-A2
+
 d) Averturas parzialas, cun scumond d'access, entira chatscha
 auta, tschiervs tenor las disposiziuns da la chatscha auta
 Perioda: entira chatscha auta
 Prescripziuns: tschiervs tenor las disposiziuns da la chatscha auta
-En ils secturs d'asil inditgads qua sutvart respectivamain en il sectur da maximalmain 150 m davent dal cunfin dastgan vegnir sajettads tschiervs durant l'entira chatscha auta d'ordaifer ils cunfins dals asils anen. En ils asils dastgan ins
+En ils secturs d'asil inditgads qua sutvart respectivamain en il sectur da maximalmain 150 m davent dal cunfin dastgan vegnir sajettads tschiervs durant
+l'entira chatscha auta d'ordaifer ils cunfins dals asils anen. En ils asils dastgan ins
 entrar mo per prender ora selvaschina sajettada sco er per controllar in lieu, nua
 che la selvaschina è vegnida tutgada. En cas da basegn vegnan marcads il cumenzament e la fin dals cunfins "permeabels" cun ina tavla cotschna/blaua.
 
-6
+1
 
 -
 
-400. Trescolmen, part Val Mesolcina (Mesauc – Andrana)
+400. Trescolmen, part Val Mesolcina (Mesauc – Andrana)1
 Andrana: solo zona aperta (2'736'849 / 1'142'770), limite perimetrale (orlo
 bosco), nessuna marcazione in loco.
 Usenich – Cif: lungo la tratta della strada tra Usenich (2'736'261 / 1'143'012)
@@ -2469,7 +2436,6 @@ Part Alp Spinas.
 716. Splars (S-chanf)
 Entir cunfin sut 1900 m s.m.
 
-740.025-A2
 -
 
 721. Cloter (Bever, La Punt-Chamues-ch)
@@ -2483,8 +2449,8 @@ Part Val Lavirun.
 -
 
 808. Falalta (Puschlav, Brusio)
-Fascia a sud-est della ZdP: marcazione strada boschile Golbia – Solcun da
-Golbia – marcazione Salt da la Piscia.
+Fascia a sud-est della ZdP: marcazione strada boschile Golbia – Solcun
+da Golbia – marcazione Salt da la Piscia.
 
 -
 
@@ -2498,6 +2464,11 @@ marcazione Planei.
 Fascia a nord della ZdP: marcazione angolo nord-ovest della ZdP (Val
 Trevisina) – marcazione Grava Puiriva (lungo confine est della ZdP).
 
+Mesira da regulaziun en in asil federal da selvaschina tenor la litera f.
+
+6
+
+740.025-A2
 -
 
 831. Plan Alt (Puschlav)
@@ -2548,12 +2519,6 @@ Cunfin vertical ost: Truoi Vallun Laschadura – Foppinas.
 1001. Tardanna (Scuol)
 Part da la vart nord tranter Val da Cuas Pitschna – Bocca da Tiral.
 
-7
-
-740.025-A2
-
-8
-
 -
 
 1005. Sesvenna (Scuol)
@@ -2580,14 +2545,21 @@ Part Schlappinbach.
 -
 
 1104. Schaniela (Küblis, Luzein)
-Lägertobel (rempar) – Schanielabach.
+Part 1: Lägertobel (rempar) – Schanielabach.
+Part 2: Eggatobel.
+7
+
+740.025-A2
+
+8
 
 -
 
 1105. Buchnertobel (Luzein)
 Part 1: Schaftobel.
 Part 2: Vamalazug.
-Part 3: Gauis.
+Part 3: Plan di Stafel.
+Part 4: Gauis.
 
 -
 
@@ -2632,7 +2604,6 @@ sut Freschidörsch.
 1138. Sardasca (Claustra)
 Part Verstanklabach.
 
-740.025-A2
 -
 
 1139. Badwald (Fideris)
@@ -2650,6 +2621,8 @@ Per lung da l'entir cunfin da l'asil.
 Part marcaziun Brandtobel – Brandtobel – cunfin sut da l'asil Brand –
 Hirzentobel, punct 1701 – cunfin da l'asil – fil, autezza 2000 m s.m.
 
+740.025-A2
+
 e) Excepziuns dal scumond d'access en asils da selvaschina
 Per ils asils da selvaschina inditgads qua sutvart valan las suandantas excepziuns
 dal scumond d'access general per chatschadras e chatschaders.
@@ -2666,19 +2639,84 @@ Excepziun da durada limitada dal scumond da transit per transportar davent
 selvaschina d'ungla da las 10.00 fin las 15.00 sin la senda da viandar marcada Punteglias – alp da Schlans Sut, suenter avair infurmà la surveglianza
 locala da chatscha.
 
+f) Sajettar animals per regular la populaziun en asils federals da
+selvaschina, disposiziuns spezialas
+Per prender mesiras da regulaziun en asils federals da selvaschina tenor l'art. 8
+da l'Ordinaziun davart ils asils da selvaschina (OASel) valan las suandantas
+disposiziuns:
+-
+
+Las mesiras da regulaziun pon avair lieu l'avantmezdi a partir da las uras da
+tir fin a las 12.00. A partir da las 12.00 èsi scumandà d'entrar en l'asil da selvaschina ed i na dastga betg vegnir sajettà viaden.
+
+-
+
+Chatschadras e chatschaders che vulan prender mesiras da regulaziun ston
+s'annunziar fin il pli tard las 18.00 dal di precedent tar il guardiaselvaschina
+responsabel. Permissiuns pon vegnir dadas er per l'entira durada da la chatscha.
+
+-
+
+Il guardiaselvaschina responsabel fa ina glista da las persunas ch'èn autorisadas da sa participar.
+
+-
+
+Chatschadras e chatschaders ch'enconuschan bain il lieu han la preferenza.
+
+-
+
+Ils animals sajettads ston vegnir annunziads immediatamain.
+
 9
+
+740.025-A2
+Glista da las averturas parzialas e dals guardiaselvaschina responsabels:
+-
+
+10
+
+100. Piz Vial/Greina (Sumvitg) (agiunta 2b)
+Guardiaselvaschina Andriu Degonda
+
+079 755 14 76
+
+300. Beverin, Stockwald (agiunta 2a)
+Guardiaselvaschina Paul Gartmann
+
+079 681 66 70
+
+300. Beverin (Tschappina, Flearda) (agiunta 2c)
+Guardiaselvaschina Hans Gartmann
+
+078 615 15 84
+
+400. Trescolmen, part Val Mesolcina (agiuntas 2a e 2b)
+Guardiaselvaschina Nicola De Tann
+
+079 685 06 50
+
+400. Trescolmen, part Val Calanca (agiunta 2a)
+Guardiaselvaschina Fabio Pregaldini
+
+079 440 57 63
+
+500. Piz Ela (Bravuogn Filisur) (agiuntas 2b e 2c)
+Guardiaselvaschina Johannes Tomaschett
+
+079 245 49 22
 
 740.025-A3
 
-Agiunta 3: Chatscha prioritara da tschiervs (art. 36 al. 2)
-(Versiun dal 1. d'avust 2020)
+Agiunta 3: Chatscha prioritara da tschiervs
+(art. 36 al. 2)
+(versiun dal 1. d'avust 2021)
 
 a)
 
 Regiun da tschiervs Surselva, district da chatscha I, areal da
 chatscha 1.1
 Sin il territori da las vischnancas da Medel/Lucmagn e da Mustér ston vegnir
-sajettads almain 50 animals feminins en ils secturs A03 ed A04.
+sajettads almain 60 animals feminins en ils secturs A03 ed A04.
 
 b)
 
@@ -2691,12 +2729,12 @@ c)
 Regiun da tschiervs Surselva, district da chatscha II, areal
 da chatscha 2.2
 Sin l'areal Glion–Rueun ston vegnir sajettads da la vart sanestra da la val
-almain 120 animals feminins en ils secturs A15, A16 ed A17.
+almain 110 animals feminins en ils secturs A15, A16 ed A17.
 
 d)
 
 Areal da tschiervs 3.1 Tumleastga / chatscha prioritara B05
-En il sectur da chatscha B05 ston vegnir sajettads almain 15 tschiervs.
+En il sectur da chatscha B05 ston vegnir sajettads almain 8 animals feminins.
 
 e)
 
@@ -2718,7 +2756,7 @@ tschiervs e da chavriels che ston vegnir sajettads.
 g)
 
 Chatscha prioritara St. Antönien
-Durant l'entira chatscha auta 2020 dastgan vegnir sajettads senza restricziuns e
+Durant l'entira chatscha auta 2021 dastgan vegnir sajettads senza restricziuns e
 senza contingentaziun en il territori parzial da la vischnanca da Luzein inditgà
 qua sutvart tut ils tschiervs masculins, incl. tschiervs lantschets, dals quals las
 cornas èn pli lungas che las ureglias, sco er tschiervs cun curuna dad ina u dad
@@ -2733,16 +2771,16 @@ punct da partenza. Tut ils animals che vegnan sajettads entaifer quest perimeter
 
 Agiunta 4: Regiuns da tschiervs, regiuns da chavriels,
 districts da chatscha, areals da chatscha e plan da
-prelevaziun da tschiervs 2020 (art. 35 al. 3)
-(Versiun dal 1. d'avust 2020)
+prelevaziun da tschiervs 2021 (art. 35 al. 3)
+(versiun dal 1. d'avust 2021)
 
-Regiuns da
-tschiervs e
-da chavriels
+Regiuns
+da tschiervs
+e da chavriels
 Surselva
 
-District da
-chatscha
+District
+da chatscha
 
 Areal da chatscha
 
@@ -2821,7 +2859,7 @@ III
 3.5. Ferrera-Avras
 
 D07-D10
-290
+250
 
 Term Bel
 
@@ -2836,7 +2874,7 @@ XII
 12.5. Cuira-DomatChurwalden
 
 B01-B03
-310 (186**)
+290 (174**)
 
 *Il plan da prelevaziun vegn realisà tenor ils artitgels 35 e 66 da l'Ordinaziun davart l'exercizi da la chatscha
 (Prescripziuns da chatscha)
@@ -2847,12 +2885,12 @@ B01-B03
 
 740.025-A4
 
-Regiuns da
-tschiervs e
-da chavriels
+Regiuns
+da tschiervs
+e da chavriels
 
-District da
-chatscha
+District
+da chatscha
 
 Mesolcina-
 
@@ -2906,7 +2944,7 @@ F19-F27
 
 Calanca
 
-450 (248**)
+450 (270**)
 Grischun central
 
 950 (570**)
@@ -2918,7 +2956,7 @@ VII
 Merla
 
 G01-G11
-80
+70
 
 Suot Funtauna
 Merla
@@ -2937,7 +2975,7 @@ VIII
 H01-H09
 160
 J01-J10
-110 (61**)
+115 (63**)
 
 Val Puschlav
 
@@ -2952,9 +2990,9 @@ IX
 9.1. Zernez-Ardez
 
 K01-K08
-200 (110**)
+220 (121**)
 L01-L17
-220
+230
 
 Val Müstair
 
@@ -2963,7 +3001,7 @@ IX
 9.2. Val Müstair
 
 M01-M08
-140
+160
 
 Tschlin-RamoschSamignun
 
@@ -2972,7 +3010,7 @@ X
 10.1. TschlinRamosch-Samignun
 
 N01-N04
-110
+120
 
 *Il plan da prelevaziun vegn realisà tenor ils artitgels 35 e 66 da l'Ordinaziun davart l'exercizi da la chatscha
 (Prescripziuns da chatscha)
@@ -2983,12 +3021,13 @@ N01-N04
 
 740.025-A4
 
-Regiuns da
-tschiervs e
-da chavriels
+Regiuns
+da tschiervs
+e da chavriels
+Sent-Ftan
 
-District da
-chatscha
+District
+da chatscha
 
 Areal da chatscha
 
@@ -2998,22 +3037,20 @@ tschiervs***
 
 Secturs
 
-Sent-Ftan
-
 X
 
-10.2.1. Sent-Ftan, vart
-sanestra da l'En
+10.2.1. Sent-Ftan,
+vart sanestra da l'En
 
 N05-N07
 
 X
 
-10.2.2. Sent-Ftan, vart
-dretga da l'En
+10.2.2. Sent-Ftan,
+vart dretga da l'En
 
 N08-N13
-190
+200
 
 Signuradi-Seewis
 
@@ -3024,19 +3061,19 @@ XI
 P01-P03
 200 (120**)
 
-Partenz davant
+Partenz Davant
 
 XI
 
-11.2. Partenz davant
+11.2. Partenz Davant
 
 Partenz
-central/davos
+Central/Davos
 
 XI
 
 11.3. Partenz
-central/davos
+Central/Davos
 
 P04
 180 (108**)
@@ -3082,10 +3119,10 @@ XII
 T01-T07
 280 (154**)
 
-Total chantun
-Grischun
+Total
+chantun Grischun
 
-5560 (3154**)
+5565 (3177**)
 tschiervs
 
 *Il plan da prelevaziun vegn realisà tenor ils artitgels 35 e 66 da l'Ordinaziun davart l'exercizi da la chatscha
@@ -3100,71 +3137,68 @@ tschiervs
 Agiunta 5: Curvas d'autezza per la chatscha da chamutschs
 (art. 42 al. 1) e cunfins da chatschas prioritaras da
 chamutschs (art. 42a)
-(Versiun dal 1. d'avust 2020)
+(versiun dal 1. d'avust 2021)
 
 a) Fin e cun 1400 m s.m.
-Las suandantas parts dals districts da chatscha III, IV, VI e XII: confluenza Rain
-posteriur/Rain anteriur – Rain posteriur – Alvra – Güglia – Aua da Nandro –
-Ava da Schmorras – Fuorcla da Saletscha – alp Starlera – Ava da Starlera – Rain
-d'Avras – cunfin naziunal Svizra/Italia – cunfin chantunal GR/TI – Adula –
-Güferhorn – Chilchalphorn – Bärenhorn – cunfin districts da chatscha II/III –
-Rabiusa – Rain anteriur – punct da partenza.
-District da chatscha VIII.2 (Val Puschlav).
+Districts da chatscha IV ed VIII.2.
 b) Fin e cun 1600 m s.m.
 Districts da chatscha I (senza ils territoris Stagias – Muota Pigniel ed Uaul
 Puzzastg), II, V, X, XI sco er territoris dals districts da chatscha III, VI e XII, en
 ils quals la limita d'autezza 1400 m s.m. na vala betg.
 c) Fin e cun 1800 m s.m.
-Districts da chatscha VII, VIII.1 e IX, senza ils secturs M01 ed M02.
-d) Fin e cun 2200 m s.m.
-District da chatscha IX, Val Müstair, secturs M01 ed M02.
-e) Nagina limita d'autezza, chatscha prioritara en il territori forestal problematic Uaul Puzzastg (Sumvitg)
+Districts da chatscha VII, VIII.1 (senza sectur J09) e IX (senza secturs M01 ed
+M02).
+d) Fin e cun 1900 m s.m.
+Districts da chatscha VIII.1 (sectur J09).
+e) Fin e cun 2200 m s.m.
+District da chatscha IX (Val Müstair, secturs M01 ed M02).
+f) Nagina limita d'autezza, chatscha prioritara en il territori forestal problematic Uaul Puzzastg (Sumvitg)
 Punt da lain Val Mulina, coordinatas: 2'713'100 / 1'175'415 – senda – Camaler –
-Punt Gonda – punct 919 – via da Val Sumvitg – Mir Alv, punct 1082 – Cua –
-Encarden, punct 917 – senda – fora – Rein da Sumvitg – sbuccada da l'aual da la
-Val Chischners en il Rein da Sumvitg – Val Chischners – punct 1627 – Fecler
-dil Paster, punct 1840 – Cuolm Davon, coordinatas: 2'714'435 / 1'173'240 – per
+Punt Gonda – punct 919 – via Val Sumvitg – Mir Alv, punct 1082 – Cua –
+Encarden, punct 917 – senda – fora – Rein da Sumvitg – sbuccada da l'aual Val
+Chischners en il Rein da Sumvitg – Val Chischners – punct 1627 – Fecler dil
+Paster, punct 1840 – Cuolm Davon, coordinatas: 2'714'435 / 1'173'240 – per
 lung dal cunfin da l'asil da selvaschina Garvera – trutg dalla Schetga – Plaun
 Grond – per lung da l'aual – Caplazi – per lung da l'aual da la Val Mulina –
 punct da partenza.
-
-1
-
-740.025-A5
-f) Nagina limita d'autezza, territori problematic Stagias – Muota Pigniel
+g) Nagina limita d'autezza, territori problematic Stagias – Muota Pigniel
 Punt da Mutschnengia – via – Mutschnengia – Stagias – via da l'alp Pazzola –
 punct 1706 – senda da viandar Val da Crusch, punct 1726 – aua, punct 1825 –
 via da l'alp Pazzola, punct 1865 – senda – vallun 1780 m s.m. – vallun – Rein
 dalla Val Gierm – sbuccada en il Rain anteriur – Rain anteriur – sbuccada dal
 Rein da Medel – Rein da Medel – punct da partenza.
-g) Cunfin dal Parc naziunal svizzer
+1
+
+740.025-A5
+h) Cunfin dal Parc naziunal svizzer
 Per las suandantas parts dals districts da chatscha VII e IX è decisiva la limita
 d'autezza dal cunfin dal Parc naziunal svizzer: sin il territori da las vischnancas
 da S-chanf e da Zernez, tranter l'Ova da Varusch, l'En, il Spöl ed il cunfin dal
 Parc naziunal.
-h) Nagina limita d'autezza, cunfin da la vischnanca da Roveredo, al sid da la
+i) Nagina limita d'autezza, cunfin da la vischnanca da Roveredo, al sid da la
 Moesa
 Via Monti Loga (TI) – cunfin chantunal TI/GR – Croce Grande – Monte Laura –
 per lung da la via tar il lai da fermada Roggiasca – lai da fermada Roggiasca –
 senda sin il Mont di Lanés – punct 1206 – lingia d'autezza 1200 m s.m. – cunfin
 communal Roveredo/Grono.
-i) Chatscha prioritara en il territori forestal problematic Prau Pign (Razén,
+j) Chatscha prioritara en il territori forestal problematic Prau Pign (Razén,
 Cazas)
 Undrau, Razén, davos la funtauna d'aua minerala – via chantunala en direcziun
 da Tusaun – staziun da l'ovra electrica Giuvaulta – conduct da pressiun Oberer
 Plattawald – Balveins – Lag Miert – Clavadatsch – punct 1212 – Penzas – Val
 Curtgin – punct da partenza.
-j) Nagina limita d'autezza, territori forestal problematic Surmin – Cuolm da
+k) Nagina limita d'autezza, territori forestal problematic Surmin – Cuolm da
 Latsch (vischnanca da Bravuogn Filisur)
-punt sur l'Alvra a Frevgias (pt. 1019) – Alvra en direcziun da Filisur – sbuccada
-da l'aual da Falein – per lung da l'aual dal vallun da Falein – punct 1570 – plazza
-da volver da la via dal Lochwald – via forestala – Curtins dador – via – Plattialas
-– senda da viandar – punct 1778 – senda da viandar – Runsolas (pt. 1724) – Ava
-da Stugl en direcziun da l'alp da Stugl – punt da la senda da viandar da l'alp da
-Stugl – alp Zavretta – punct 2190 – Val Striela – per lung da l'aual en direcziun
-da l'Ava da Tuors – Resgia da Latsch – Ava da Tuors en direcziun da Bravuogn
-– sbuccada en l'Alvra – Alvra en direcziun da Filisur – punct da partenza.
-k) Nagina limita d'autezza, territori forestal problematic God sur Vischnanca,
+Punt sur l'Alvra a Frevgias (punct 1019) – Alvra en direcziun da Filisur –
+sbuccada da l'aual da Falein – per lung da l'aual dal vallun da Falein – punct
+1570 – plazza da volver da la via dal Lochwald – via forestala – Curtins dador –
+via – Plattialas – senda da viandar – punct 1778 – senda da viandar – Runsolas
+(punct 1724) – Ava da Stugl en direcziun da l'alp da Stugl – punt da la senda da
+viandar da l'alp da Stugl – alp Zavretta – punct 2190 – Val Striela – per lung da
+l'aual en direcziun da l'Ava da Tuors – Resgia da Latsch – Ava da Tuors en
+direcziun da Bravuogn – sbuccada en l'Alvra – Alvra en direcziun da Filisur –
+punct da partenza.
+l) Nagina limita d'autezza, territori forestal problematic God sur Vischnanca,
 Tinizong (vischnanca da Surses)
 Sbuccada dal Ragn d'Err en la Gelgia – Gelgia – sbuccada da l'Ual davos Flex
 (Savognin) – Ual davos Flex – Vallatscha – lingia d'autezza 2000 m s.m. (Plang
@@ -3174,16 +3208,18 @@ Begls – Battagliang – Promigiocr) – Ragn da Tigiel – sbuccada en il Ragn
 2
 
 740.025-A5
-l) Nagina limita d'autezza, territori forestal problematic Criepel Calaz –
+m) Nagina limita d'autezza, territori forestal problematic Criepel Calaz –
 Motta Tscharnoz, Tinizong (vischnanca da Surses)
-Centrala EWZ Tinizong (pt. 1200) – Gelgia en direcziun da Rona – sbuccada dal
-Ragn da Livizung – Ragn da Livizung – punt da la senda da viandar sur l'Ual da
-Livizung – punct 1853 – senda da viandar tar l'alp Tscharnoz – via tar l'alp Tarvisch (pt. 1943) – punct 1545 – EWZ conduct da pressiun – punct da partenza.
-m) Prolungaziun da la chatscha da chamutschs masculins en il district da
+Centrala EWZ Tinizong (punct 1200) – Gelgia en direcziun da Rona – sbuccada
+dal Ragn da Livizung – Ragn da Livizung – punt da la senda da viandar sur l'Ual
+da Livizung – punct 1853 – senda da viandar tar l'alp Tscharnoz – via tar l'alp
+Tarvisch (punct 1943) – punct 1545 – EWZ conduct da pressiun – punct da
+partenza.
+n) Prolungaziun da la chatscha da chamutschs masculins en il district da
 chatscha XI pervia dals problems forestals
-En ils secturs P01 fin P06 sco er P13, R03 ed R04 dal district da chatscha XI
+En ils secturs P01-P06 sco er P13, R03 ed R04 dal district da chatscha XI
 Signuradi-Partenz dastgan bucs-chamutsch e bucs-chamutsch dad 1 onn vegnir
-sajettads fin ils 30 da settember 2020 sut la limita d'autezza da 1600 m s.m. en il
+sajettads fin ils 30 da settember 2021 sut la limita d'autezza da 1600 m s.m. en il
 rom dal contingent da chamutschs.
 
 3
@@ -3193,7 +3229,7 @@ rom dal contingent da chamutschs.
 Agiunta 6: Disposiziuns davart la chatscha da chavriels e
 da chamutschs en il rom dal contingent da chavriels e dal
 contingent da chamutschs (art. 43 ed art. 44)
-(Versiun dal 1. d'avust 2020)
+(versiun dal 1. d'avust 2021)
 
 a) Contingent da chavriels
 Entaifer il contingent da chavriels dastga mintga chatschadra e chatschader
@@ -3208,7 +3244,8 @@ Vegnir sajettads dastgan:
 las cornas d'almain 16 cm;
 - chavriels furtgets e chavriels lantschets cun in'autezza da las
 cornas da main che 16 cm.
-Mintga chatschadra e chatschader dastga sajettar totalmain mo:
+Mintga chatschadra e chatschader dastga sajettar totalmain
+mo:
 - in buc-chavriel tenor R1; u
 - in buc-chamutsch tenor G1.
 
@@ -3216,22 +3253,19 @@ R2
 
 1 chaurachavriel
 
-Ina chaura-chavriel betg lactanta fin e cun ils 26 da settember
-u ina sterla-chavriel fin e cun ils 30 da settember.
+Ina chaura-chavriel betg lactanta fin e cun ils 30 da settember.
 
 R3
 
 1 chaurachavriel
 
-Ina chaura-chavriel betg lactanta fin e cun ils 26 da settember
-u ina sterla-chavriel fin e cun ils 30 da settember.
+Ina chaura-chavriel betg lactanta fin e cun ils 30 da settember.
 
 R4
 
 1 chaurachavriel
 
-Ina chaura-chavriel betg lactanta fin e cun ils 26 da settember
-u ina sterla-chavriel fin e cun ils 30 da settember.
+Ina chaura-chavriel betg lactanta fin e cun ils 30 da settember.
 
 R5
 
@@ -3253,6 +3287,7 @@ buc-chavriel dad 1¼ onns u pli vegl, sut 14 kg, e sche la chatschadra u il chat
 u tenor R1. L'animal vegn pasà cun pail e cun chau, suenter ch'el
 è vegnì sbuttatschà cun premura. Decisiv è il pais da l'animal
 sbuttatschà il mument da la preschentaziun.
+
 1
 
 740.025-A6
@@ -3265,19 +3300,27 @@ sajettar:
 G1
 
 1 bucchamutsch
-u bucchamutsch
+u 1 bucchamutsch
 dad 1 onn
 
 In buc-chamutsch u buc-chamutsch dad 1 onn
 Il buc-chamutsch dastga vegnir sajettà pir suenter avair sajettà
-ina chaura-chamutsch permessa (chaura-chamutsch dad 1 onn u
-pli veglia) u in buc-chamutsch dad 1 onn sut 13 kg che vegn renconuschì da la surveglianza da chatscha sco prelevaziun da tgira.
-Cas cuntrari vala el sco sajettà illegalmain.
+ina chaura-chamutsch permessa (chaura-chamutsch dad 1 onn
+u pli veglia) u in buc-chamutsch dad 1 onn sut 13 kg che vegn
+renconuschì da la surveglianza da chatscha sco prelevaziun da
+tgira. Cas cuntrari vala el sco sajettà illegalmain.
 Il buc-chamutsch dad 1 onn dastga er vegnir sajettà sco emprim.
 Bucs-chamutsch dad 1 onn cun cornas da 15 cm e dapli èn protegids sur la curva d'autezza fixada.
 Mintga chatschadra e chatschader dastga sajettar totalmain mo:
 - in buc-chamutsch tenor G1; u
 - in buc-chavriel tenor R1.
+
+G2
+
+1 chaurachamutsch
+u 1 chaurachamutsch
+dad 1 onn
+
 In chamutsch feminin betg lactant u ina chaura-chamutsch
 dad 1 onn
 Chauras-chamutsch dad 1 onn cun cornas da 13 cm e dapli sco er
@@ -3288,12 +3331,6 @@ chamutsch dad 1 onn (masculin u feminin). Sch'ina chatschadra
 u in chatschader sajetta illegalmain in segund chamutsch feminin
 tenor G2, na dastga ella u el betg pli sajettar in buc-chamutsch
 tenor G1 u in buc-chavriel tenor R1.
-
-G2
-
-1 chaurachamutsch
-u chaurachamutsch
-dad 1 onn
 
 G3
 
@@ -3311,20 +3348,19 @@ G4
 1 chamutsch
 sco prelevaziun da tgira
 
-In chamutsch sco prelevaziun da tgira, premess che la glista da
-prelevaziun vegnia preschentada a la surveglianza da chatscha e
-ch'ella confermia la prelevaziun sin la glista, sch'in dals
-suandants criteris è ademplì:
+In chamutsch sco prelevaziun da tgira, premess che la glista
+da prelevaziun vegnia preschentada a la surveglianza da chatscha
+e ch'ella confermia la prelevaziun sin la glista, sch'in dals suandants criteris è ademplì:
 - chaura-chamutsch u buc-chamutsch dad 1 onn sut 13 kg u
 - chaura-chamutsch da 2¼ onns, betg lactanta, sut 16 kg u
-- chaura-chamutsch da 3¼ onns e pli veglia, betg lactanta, sut
-18 kg u
+- chaura-chamutsch da 3¼ onns e pli veglia, betg lactanta,
+sut 18 kg u
+
+740.025-A6
 - buc-chamutsch da 2¼ onns, sut 21 kg, u buc-chamutsch da
 3¼ onns e pli vegl, sut 23 kg, tuttas duas categorias però pir
 suenter avair sajettà in chamutsch feminin permess, e sche la
 chatschadra u il chatschader n'ha anc betg sajettà in buc tenor
-
-740.025-A6
 G1 u tenor R1.
 L'animal vegn pasà cun pail e cun chau. Decisiv è il pais da
 l'animal sbuttatschà il mument da la preschentaziun. In barat
@@ -3333,27 +3369,34 @@ Per ils territoris da chamutschs 1.5 ed 1.6 en la regiun Crap da
 Flem – Calanda (secturs S01 – S05), district da chatscha XII, èn
 ils pais da tgira mintgamai reducids per 1 kg.
 
-c) Disposiziuns spezialas per ils districts da chatscha III, IV,
-V/VI ed XI
-En ils suandants secturs dals districts da chatscha III Rain posteriur-Mantogna e
-IV Moesa (D03 – D10) dura la chatscha da chamutschs feminins dals 3 fin e cun
-ils 13 da settember 2020 e dals 21 fin e cun ils 22 da settember 2020.
-En il district da chatscha V/VI Tavau-Alvra-Surses sco er en il district da chatscha XI, a l'ost da la lingia Grünhorn – Drostobel – Schlappinbach – Büelenbach – Furggabach – Schlappiner Joch, valan las suandantas disposiziuns da
-protecziun che divergeschan da l'ulteriur territori chantunal: chauras-chamutsch
-dad 1 onn cun cornas da 12 cm e dapli, chauras-chamutsch da 2¼ onns cun
-cornas da 16 cm e dapli sco er bucs-chamutsch dad 1 onn cun cornas da 14 cm e
-dapli èn protegids sur la limita d'autezza.
+c) Disposiziuns spezialas per la chatscha da chavriels en il
+district da chatscha I
+En il district da chatscha I Rain anteriur n'èn las plazzas dal contingent R3 ed R4
+betg permessas.
+
+d) Disposiziuns spezialas per la chatscha da chamutschs en ils
+districts da chatscha I, II, III, IV, V/VI, XI e XII
+En ils districts da chatscha I Rain anteriur e II Glogn, en parts dals districts da
+chatscha III Rain posteriur – Mantogna e IV Moesa (secturs C02-C06, D01,
+D03-D10) sco er dal district da chatscha XII Plaun–Plessur–V Vitgs (C01)
+dastgan chamutschs feminins vegnir sajettads mo dals 3 fin e cun ils 12 da
+settember 2021 e dals 20 fin e cun ils 22 da settember 2021. Sur la limita d'autezza è la chaura-chamutsch da 2 onns protegida. Ella na po er betg vegnir
+sajettada sco prelevaziun da tgira.
+En il district da chatscha V/VI Tavau-Alvra-Surses sco er en il district da chatscha XI, a l'ost da la lingia Grünhorn – Drostobel – Schlappinbach – Büelenbach – Furggabach – Schlappiner Joch, valan las suandantas disposiziuns da protecziun che divergeschan da l'ulteriur territori chantunal: chauras-chamutsch dad
+1 onn cun cornas da 12 cm e dapli, chauras-chamutsch da 2¼ onns cun cornas da
+16 cm e dapli sco er bucs-chamutsch dad 1 onn cun cornas da 14 cm e dapli èn
+protegids sur la limita d'autezza.
 
 3
 
 740.025-A7
 
 Agiunta 7: Carta da giasts (art. 51 al. 2)
-(Versiun dal 1. d'avust 2020)
+(versiun dal 1. d'avust 2021)
 
 a) Princip
 Chatschadras grischunas e chatschaders grischuns han il dretg da laschar participar in giast durant maximalmain 2 dis a lur chatscha auta, e quai il pli baud a
-partir dals 5 da settember 2020. Per quest intent sto vegnir retratga ordavant ina
+partir dals 5 da settember 2021. Per quest intent sto vegnir retratga ordavant ina
 carta da giasts. Il giast dastga exercitar la chatscha mo en accumpagnament da la
 chatschadra ospitanta u dal chatschader ospitant. La selvaschina sajettada vegn
 quintada tar il contingent da preda da la chatschadra ospitanta u dal chatschader
@@ -3368,13 +3411,16 @@ dal giast da chatscha:
 - indicaziun dals dis da chatscha cunvegnids (data);
 - copia da l'attest ch'il giast haja fatg l'examen da chatscha en in chantun da la
 Svizra;
+copia da la cumprova valaivla da la segirezza da culp da l'onn chalendar
+respectiv;
 - copia dal certificat d'assicuranza valaivel.
 
 c) Documents necessaris da la chatschadra ospitanta u dal
 chatschader ospitant
 Formulars usitads per chatschadras grischunas e chatschaders grischuns.
 Las cartas da giasts pon vegnir retratgas tar mintga post d'emissiun da patentas
-dals 19 d'avust fin e cun ils 2 da settember 2020 e dals 14 fin e cun ils 18 da settember 2020.
+dals 17 d'avust fin e cun ils 2 da settember 2021 e dals 13 fin e cun ils 17 da
+settember 2021.
 
 1
 
@@ -3382,8 +3428,8 @@ dals 19 d'avust fin e cun ils 2 da settember 2020 e dals 14 fin e cun ils 18 da 
 d) Ir al territori da chatscha
 Il giast da chatscha dastga sa render a l'alloschi da la chatschadra ospitanta u dal
 chatschader ospitant en mondura da chatscha il di avant il di da chatscha a partir
-da las 12.00. Vehichels a motor dastgan vegnir duvrads mo ils 20 da settember
-2020.
+da las 12.00. Vehichels a motor dastgan vegnir duvrads mo ils 19 da settember
+2021.
 I n'è betg pussaivel da midar posteriuramain las datas da chatscha tschernidas.
 
 e) Ir a chatscha
@@ -3396,8 +3442,7 @@ da chatscha). L'animal sajettà è proprietad dal giast.
 Per il giast èsi pussaivel da sa participar a scurrentadas ed a chatschas en gruppas. Tut las prescripziuns legalas concernent l'ir a chatscha valan er per il giast.
 Sch'il giast denunzia sasez, sto quai vegnir remartgà en la glista da prelevaziun
 da la chatschadra ospitanta u dal chatschader ospitant. Il giast è responsabel e
-chastiabel per tut las cuntravenziuns ch'el ha fatg cunter la legislaziun da
-chatscha.
+chastiabel per tut las cuntravenziuns ch'el ha fatg cunter la legislaziun da chatscha.
 
 f) Bandunar il territori da chatscha
 Il giast po bandunar il territori da chatscha sco suonda:
@@ -3415,35 +3460,34 @@ betg sco scurrentadra u scurrentader.
 
 740.025-A8
 
-Agiunta 8: Plan da prelevaziun da capricorns 2020 (art. 78)
-(Versiun dal 1. d'avust 2020)
-
-Chauras
+Agiunta 8: Plan da prelevaziun da capricorns 2021 (art. 78)
+(versiun dal 1. d'avust 2021)
 
 Bucs
 
 Colonias
-1-3
 
-4-5
+FlüelaRätikon
+MacunTerzaSesvenna
 
-6-10
-
-11+
-
-total
+StussavgiaValragnAdulaMesauc
 
 Total
 
-total
+11+
+
+9
+
+Total
+
+Chauras
+Total
+
+Total
 
 15
 
-10
-
-10
-
-15
+12
 
 50
 
@@ -3451,94 +3495,75 @@ total
 
 100
 
-Val Bever
-
 4
 
 3
+
+4
+
+11
+
+11
+
+22
+
+Güglia Sid
+Güglia Nord
+
+4
+5
+
+3
+4
+
+3
+4
+
+10
+13
+
+10
+13
+
+20
+26
+
+Flüela
+Fergen Seetal
+
+15
+1
+
+15
+1
+
+14
+1
+
+45
+3
+
+45
+3
+
+90
+6
+
+1
+
+Falknis
 
 2
 
 1
 
-10
-
-10
-
-20
-
-Güglia sid
-
-4
-
-3
-
 2
-
-1
-
-10
-
-10
-
-20
-
-Güglia nord
 
 5
 
-4
-
-3
-
-2
-
-14
-
-14
-
-28
-
-FlüelaRätikon
-
-Flüela
-
-18
-
-14
+5
 
 10
-
-4
-
-46
-
-46
-
-92
-
-Fergen Seetal
-Falknis
-
-1
-2
-
-1
-2
-
-1
-2
-
-3
-6
-
-3
-6
-
-6
-12
-
-MacunTerzaSesvenna
 
 Macun
 
@@ -3546,9 +3571,7 @@ Macun
 
 3
 
-3
-
-1
+4
 
 13
 
@@ -3558,27 +3581,23 @@ Macun
 
 Sesvenna/Terza
 
-8
+7
 
-4
+5
 
-4
+6
 
-1
+20
 
-17
+20
 
-17
-
-34
+40
 
 4
 
 2
 
-2
-
-1
+3
 
 9
 
@@ -3590,11 +3609,9 @@ Rothorn/Weissfluh
 
 4
 
-2
-
-2
-
 1
+
+3
 
 9
 
@@ -3608,9 +3625,7 @@ Hochwang
 
 3
 
-2
-
-1
+3
 
 10
 
@@ -3618,22 +3633,17 @@ Hochwang
 
 20
 
-StussavgiaValragn
+3
+
+3
 
 4
 
-3
-
-3
-
 10
 
 10
 
 20
-
-Val S. Pieder
-Grenerberg
 
 2
 
@@ -3646,15 +3656,12 @@ Grenerberg
 5
 
 10
-0
-
-Mesauc
 
 3
 
-3
+4
 
-3
+2
 
 9
 
@@ -3664,53 +3671,76 @@ Mesauc
 
 4
 
+3
+
 2
 
-1
+9
 
-1
+9
 
-8
-
-8
-
+18
 16
 
+StussavgiaValragn
+Val S. Pieder
+
+2
 1
 
-18
+Grenerberg
+Mesauc
 
-Albris
-Güglia
-
-Umbrail
-RothornWeissfluhHochwang
-
-StussavgiaValragnAdulaMesauc
+0
 
 Brione
 Caschleglia-Vial
 
 AlpsuTödiCalanda
-Total
+
+6-10
+
+14
+
+Umbrail
+RothornWeissfluhHochwang
+
+4-5
+
+Val Bever
+
+Albris
+Güglia
+
+1-3
 
 0
 
 Alpsu-Frisal
 
-2
+1
 
 3
 
-3
+4
+
+8
+
+8
 
 Crap da Flem
 
-2
-
 1
 
 1
+
+1
+
+3
+
+3
+
+6
 
 Calanda
 
@@ -3720,22 +3750,6 @@ Calanda
 
 1
 
-95
-
-66
-
-57
-
-9
-
-9
-
-4
-
-4
-
-8
-
 1
 
 7
@@ -3744,7 +3758,13 @@ Calanda
 
 14
 
-31
+87
+
+73
+
+75
+
+14
 
 249
 
@@ -3752,6 +3772,6 @@ Calanda
 
 498
 
-Plan approvà da l'Uffizi federal d'ambient ils 17 d'avrigl 2020
+Plan approvà da l'Uffizi federal d'ambient ils 20 d'avrigl 2021
 
 1
