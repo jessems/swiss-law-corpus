@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "400.1"
 title: "Gesetz über das öffentliche Unterrichtswesen"
 lang: "de"
-version: "2015-08-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/400.1/versions/1514/show_as_json"
+version: "2021-08-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/400.1/versions/2943/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19129"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über das öffentliche Unterrichtswesen
 
 (GUW)
 
-vom 04.07.1962 (Stand 01.08.2015)
+vom 04.07.1962 (Stand 01.08.2021)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -149,7 +149,7 @@ beschliesst:
 
 ###### Art. 11 Unentgeltlichkeit des Unterrichts
 
-<sup>1</sup> Der Primar- und der Orientierungsschulunterricht sind in den öffentlichen Schulen für die Schüler unentgeltlich, die im Kanton ihren Wohnsitz haben. \*
+<sup>1</sup> Der Primar- und der Orientierungsschulunterricht ist in den öffentlichen Schulen für die Schüler unentgeltlich, die im Kanton ihren Wohnsitz haben. Die Subvention des Kantons und die Modalitäten der Kostenübernahme durch die Gemeinden werden in einem Reglement des Staatsrates festgelegt. \*
 
 <sup>2</sup> Der Mittelschulunterricht ist in den öffentlichen Schulen für die Schüler unentgeltlich, deren gesetzlicher Vertreter im Kanton seinen Wohnsitz hat. \*
 
@@ -739,21 +739,21 @@ beschliesst:
 
 ###### Art. 114 \* …
 
-###### Art. 115 Schulmaterial
+###### Art. 115 Kauf von Schulbüchern \*
 
 <sup>1</sup> Die Gemeinden beschaffen die Schulbücher, welche für die Primar- und die Sekundarschulen verbindlich sind, bei der für die Lehrmittel zuständigen Stelle. \*
 
-<sup>2</sup> Die von ihr oder von dieser Stelle gelieferten Schulbücher werden vom Staat zum gleichen Ansatz wie die Schulhausbauten subventioniert. \*
+<sup>2</sup> Die von der zuständigen Stelle oder von anerkannten Händlern gelieferten Schulbücher werden vom Staat zu 30 Prozent subventioniert. \*
 
-<sup>3</sup> Die Gemeinden können sich nach Abzug der Kantonsbeiträge einen Teil der Auslagen für die Schulbücher von den Eltern zurückvergüten lassen. \*
+<sup>3</sup> … \*
 
-<sup>4</sup> Sie sind jedoch verpflichtet, die Kosten bis zu 70 Prozent, die Kantonsbeiträge inbegriffen, zu übernehmen, so dass den Eltern höchstens 30 Prozent der Auslagen bleiben.
+<sup>4</sup> … \*
 
-<sup>5</sup> Des Weiteren haben die Gemeinden die Schulbücher an Kinder von Grossfamilien mit bescheidenem Einkommen unentgeltlich abzugeben.
+<sup>5</sup> … \*
 
-<sup>6</sup> Die Kosten für das übrige Schulmaterial sind mit Hilfe der Gemeinden von den Eltern aufzubringen.
+<sup>6</sup> … \*
 
-<sup>7</sup> Der Grosse Rat kann, gestützt auf den vorliegenden Artikel, auf dem Dekretsweg für alle Gemeinden die Unentgeltlichkeit des Unterrichtsmaterials beschliessen.
+<sup>7</sup> Der Grosse Rat kann, gestützt auf den vorliegenden Artikel, auf dem Dekretsweg für alle Gemeinden die Unentgeltlichkeit der Schulbücher beschliessen. \*
 
 ## 5.2 Gesundheitspflege und schulärztlicher Dienst
 
@@ -1148,6 +1148,14 @@ CSW RO/AGS 1962 f 196 | d 196, 1963 f 100 | d 98
 | 15.11.2013 | 01.08.2015 | Art. 125 | aufgehoben | BO/Abl. 51/2013, 8/2015 |
 | 15.11.2013 | 01.08.2015 | Art. 126 Abs. 1 | geändert | BO/Abl. 51/2013, 8/2015 |
 | 15.11.2013 | 01.08.2015 | Art. 127 | totalrevidiert | BO/Abl. 51/2013, 8/2015 |
+| 10.09.2020 | 01.08.2021 | Art. 11 Abs. 1 | geändert | RO/AGS 2021-111, 2021-112 |
+| 10.09.2020 | 01.08.2021 | Art. 115 | Titel geändert | RO/AGS 2021-111, 2021-112 |
+| 10.09.2020 | 01.08.2021 | Art. 115 Abs. 2 | geändert | RO/AGS 2021-111, 2021-112 |
+| 10.09.2020 | 01.08.2021 | Art. 115 Abs. 3 | aufgehoben | RO/AGS 2021-111, 2021-112 |
+| 10.09.2020 | 01.08.2021 | Art. 115 Abs. 4 | aufgehoben | RO/AGS 2021-111, 2021-112 |
+| 10.09.2020 | 01.08.2021 | Art. 115 Abs. 5 | aufgehoben | RO/AGS 2021-111, 2021-112 |
+| 10.09.2020 | 01.08.2021 | Art. 115 Abs. 6 | aufgehoben | RO/AGS 2021-111, 2021-112 |
+| 10.09.2020 | 01.08.2021 | Art. 115 Abs. 7 | geändert | RO/AGS 2021-111, 2021-112 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1179,6 +1187,7 @@ CSW RO/AGS 1962 f 196 | d 196, 1963 f 100 | d 98
 | Art. 10 | 16.05.1986 | 01.09.1987 | totalrevidiert | RO/AGS 1986 f 1, 225 \| d 1, 239 |
 | Art. 11 Abs. 1 | 16.05.1986 | 01.09.1987 | geändert | RO/AGS 1986 f 1, 225 \| d 1, 239 |
 | Art. 11 Abs. 1 | 15.11.2013 | 01.08.2015 | geändert | BO/Abl. 51/2013, 8/2015 |
+| Art. 11 Abs. 1 | 10.09.2020 | 01.08.2021 | geändert | RO/AGS 2021-111, 2021-112 |
 | Art. 11 Abs. 2 | 16.05.1986 | 01.09.1987 | geändert | RO/AGS 1986 f 1, 225 \| d 1, 239 |
 | Art. 11 Abs. 3 | 16.05.1986 | 01.09.1987 | geändert | RO/AGS 1986 f 1, 225 \| d 1, 239 |
 | Art. 12 | 15.09.2011 | 01.01.2012 | Titel geändert | BO/Abl. 38/2011, 52/2011 |
@@ -1367,9 +1376,16 @@ CSW RO/AGS 1962 f 196 | d 196, 1963 f 100 | d 98
 | Art. 105 | 14.09.2011 | 01.09.2012 | aufgehoben | BO/Abl. 38/2011, 52/2011 |
 | Art. 108 Abs. 1 | 15.11.2013 | 01.08.2015 | geändert | BO/Abl. 51/2013, 8/2015 |
 | Art. 114 | 28.06.1989 | 01.01.1991 | aufgehoben | RO/AGS 1990 f 6 \| d 6 |
+| Art. 115 | 10.09.2020 | 01.08.2021 | Titel geändert | RO/AGS 2021-111, 2021-112 |
 | Art. 115 Abs. 1 | 15.11.2013 | 01.08.2015 | geändert | BO/Abl. 51/2013, 8/2015 |
 | Art. 115 Abs. 2 | 15.11.2013 | 01.08.2015 | geändert | BO/Abl. 51/2013, 8/2015 |
+| Art. 115 Abs. 2 | 10.09.2020 | 01.08.2021 | geändert | RO/AGS 2021-111, 2021-112 |
 | Art. 115 Abs. 3 | 15.11.2013 | 01.08.2015 | geändert | BO/Abl. 51/2013, 8/2015 |
+| Art. 115 Abs. 3 | 10.09.2020 | 01.08.2021 | aufgehoben | RO/AGS 2021-111, 2021-112 |
+| Art. 115 Abs. 4 | 10.09.2020 | 01.08.2021 | aufgehoben | RO/AGS 2021-111, 2021-112 |
+| Art. 115 Abs. 5 | 10.09.2020 | 01.08.2021 | aufgehoben | RO/AGS 2021-111, 2021-112 |
+| Art. 115 Abs. 6 | 10.09.2020 | 01.08.2021 | aufgehoben | RO/AGS 2021-111, 2021-112 |
+| Art. 115 Abs. 7 | 10.09.2020 | 01.08.2021 | geändert | RO/AGS 2021-111, 2021-112 |
 | Art. 118 | 15.09.2011 | 01.01.2012 | totalrevidiert | BO/Abl. 38/2011, 52/2011 |
 | Art. 118a | 24.06.1980 | 01.05.1981 | eingefügt | RO/AGS 1980 f 9, 22 \| d 11, 24 |
 | Art. 119 Abs. 1 | 15.09.2011 | 01.01.2012 | geändert | BO/Abl. 38/2011, 52/2011 |
