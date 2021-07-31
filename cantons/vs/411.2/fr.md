@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "411.2"
 title: "Gesetz über die Orientierungsschule"
 lang: "fr"
-version: "2016-12-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/411.2/versions/1726/show_as_json"
+version: "2021-08-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/411.2/versions/2945/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18773"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>sur le cycle d'orientation
 
 (LCO)
 
-du 10.09.2009 (état 01.12.2016)
+du 10.09.2009 (état 01.08.2021)
 
 Le Grand Conseil du canton du Valais
 
@@ -538,9 +538,11 @@ Sinon des mesures d'enseignement spécialisé sont en principe prévues à son i
 
 ###### Art. 64 Excursions, manifestations
 
-<sup>1</sup> Tous les élèves sont tenus de prendre part aux excursions et aux manifestations organisées par l'école. Les parents, pour des motifs légitimes, peuvent demander une dispense.
+<sup>1</sup> Les excursions et les manifestations organisées par l'école pendant le temps scolaire sont obligatoires et gratuites. Seuls les frais de repas peuvent être facturés aux parents. \*
 
-<sup>2</sup> Pour un déplacement de plus d'un jour, l'accord préalable des parents est exigé. Le directeur veille à ce que ces activités n'entraînent pas de dépenses excessives pour les parents.
+<sup>1<sup>bis</sup></sup> Les parents, pour des motifs légitimes, peuvent demander une dispense. \*
+
+<sup>2</sup> Pour un déplacement de plus d'un jour, l'accord préalable des parents est exigé. \*
 
 <sup>3</sup> Dans tous les cas, les élèves dispensés sont tenus de se rendre en classe où des activités scolaires ou parascolaires doivent être prévues à leur intention.
 
@@ -642,6 +644,9 @@ RCV BO/Abl. 39/2009, 37/2010
 | 15.11.2013 | 01.08.2015 | Art. 71a | introduit | BO/Abl. 51/2013, 8/2015 |
 | 12.05.2016 | 01.12.2016 | Art. 44 al. 1, c) | modifié | BO/Abl. 24/2016, 42/2016 |
 | 12.05.2016 | 01.12.2016 | Art. 51 al. 1, b) | modifié | BO/Abl. 24/2016, 42/2016 |
+| 10.09.2020 | 01.08.2021 | Art. 64 al. 1 | modifié | RO/AGS 2021-111, 2021-112 |
+| 10.09.2020 | 01.08.2021 | Art. 64 al. 1<sup>bis</sup> | introduit | RO/AGS 2021-111, 2021-112 |
+| 10.09.2020 | 01.08.2021 | Art. 64 al. 2 | modifié | RO/AGS 2021-111, 2021-112 |
 
 # Tableau des modifications par disposition
 
@@ -663,4 +668,7 @@ RCV BO/Abl. 39/2009, 37/2010
 | Art. 51 al. 1, b) | 12.05.2016 | 01.12.2016 | modifié | BO/Abl. 24/2016, 42/2016 |
 | Art. 57 al. 1 | 15.11.2013 | 01.08.2015 | modifié | BO/Abl. 51/2013, 8/2015 |
 | Art. 62 al. 1 | 15.11.2013 | 01.08.2015 | modifié | BO/Abl. 51/2013, 8/2015 |
+| Art. 64 al. 1 | 10.09.2020 | 01.08.2021 | modifié | RO/AGS 2021-111, 2021-112 |
+| Art. 64 al. 1<sup>bis</sup> | 10.09.2020 | 01.08.2021 | introduit | RO/AGS 2021-111, 2021-112 |
+| Art. 64 al. 2 | 10.09.2020 | 01.08.2021 | modifié | RO/AGS 2021-111, 2021-112 |
 | Art. 71a | 15.11.2013 | 01.08.2015 | introduit | BO/Abl. 51/2013, 8/2015 |
