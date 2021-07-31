@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.41"
 title: "Verordnung über den schulärztlichen Dienst"
 lang: "de"
-version: "2020-03-01"
-source: "https://www.lexfind.ch/tolv/202009/de"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/253573/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21211"
 format: "pdf"
 ---
@@ -15,22 +15,21 @@ format: "pdf"
 
 Verordnung
 über den schulärztlichen Dienst (SDV)
-vom 08.06.1994 (Stand 01.03.2020)
+vom 08.06.1994 (Stand 01.08.2021)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 59 Absatz 2 des Volksschulgesetzes vom 19. März 1992
-(VSG)1), Artikel 69 des Mittelschulgesetzes vom 27. März 2007 (MiSG) 2), Artikel
+(VSG)1), Artikel 69 des Mittelschulgesetzes vom 27. März 2007 (MiSG)2), Artikel
 59 Absatz 1 des Gesetzes vom 14. Juni 2005 über die Berufsbildung, die Weiterbildung und die Berufsberatung (BerG)3), Artikel 11 und 38 Absatz 2 des
 Bundesgesetzes vom 18. Dezember 1970 über die Bekämpfung übertragbarer
-Krankheiten des Menschen (Epidemiengesetz)4), Artikel 6 und 19 des Bundesgesetzes vom 13. Juni 1928 betreffend Massnahmen gegen die Tuberkulose 5)
+Krankheiten des Menschen (Epidemiengesetz)4), Artikel 6 und 19 des Bundesgesetzes vom 13. Juni 1928 betreffend Massnahmen gegen die Tuberkulose5)
 sowie Artikel 4a Absatz 1 des Gesundheitsgesetzes vom 2. Dezember 1984
 (GesG)6),
 auf Antrag der Gesundheits- und Fürsorgedirektion sowie der Erziehungsdirektion,
 beschliesst:
 
 1 Allgemeines
-Art. 1
-Anwendungsbereich
+Art. 1 Anwendungsbereich
 1
 Diese Verordnung gilt für
 a*
@@ -79,8 +78,7 @@ b
 Schulheime, Internate mit eigener Schule sowie von der Invalidenversicherung anerkannten Sonderschulheime,
 öffentlichen und privaten Schulen und Institutionen der Sekundarstufe II.
 
-Art. 2
-Schülerinnen Schüler
+Art. 2 Schülerinnen Schüler
 1
 Als Schülerinnen und Schüler gelten alle voll- und minderjährigen Personen,
 welche an einer Schule oder Institution im Sinne von Artikel 1 den ordentlichen
@@ -88,8 +86,7 @@ Unterricht besuchen. *
 2
 
 Dieser Verordnung nicht unterstellt sind diejenigen, welche Fort-, Weiterbildungs- und Abendkurse besuchen.
-Art. 3 *
-Schulbehörde
+Art. 3 * Schulbehörde
 1
 Als Schulbehörde gilt
 a
@@ -102,13 +99,10 @@ für übrige Schulen oder Institutionen im Sinne von Artikel 1 das zuständige l
 
 2 Einrichtung und Aufgaben des schulärztlichen Dienstes
 2.1 Allgemeines
-Art. 4 *
-Aufgaben der Schulbehörde
+Art. 4 * Aufgaben der Schulbehörde
 1
-Die Schulbehörde organisiert und überwacht den schulärztlichen Dienst für
-jede Schule oder Institution gemäss dieser Verordnung.
-Art. 5 *
-Aufgaben des schulärztlichen Dienstes
+Die Schulbehörde organisiert und überwacht den schulärztlichen Dienst für jede Schule oder Institution gemäss dieser Verordnung.
+Art. 5 * Aufgaben des schulärztlichen Dienstes
 1
 Der schulärztliche Dienst überwacht die gesundheitlichen Verhältnisse in den
 Schulen und Institutionen, insbesondere den Gesundheitszustand der Schülerinnen und Schüler.
@@ -121,56 +115,46 @@ Ihm obliegen ferner folgende Aufgaben:
 
 a
 
-b
-
-c
-d
-
-e*
-
-f
-g
-h
-
 Er veranlasst die vorgeschriebenen oder durch die Umstände gebotenen
 Vorbeugungs- und Bekämpfungsmassnahmen gegen
 1. übertragbare Krankheiten, unter Einschluss von Impfaktionen,
 2. andere Krankheiten,
 3. Unfälle und Gesundheitsschäden, insbesondere arbeitsbedingte
 Schäden;
+b
 er berät die Schülerinnen und Schüler, die Eltern, die Lehrkräfte der
 Volksschule, die Schulleitung, die Schulbehörde und die Lehrbetriebe in
 Fragen der Gesundheitserziehung, der Sozial- und Präventivmedizin sowie der Arbeitsmedizin;
+c
 er führt vorgängig zu den schulärztlichen Untersuchungen Schulbesuche
 durch;
+d
 er steht den Schülerinnen und Schülern auf Wunsch für individuelle Beratungen zur Verfügung und sorgt in Zusammenarbeit mit der Schulbehörde
 dafür, dass Schülerinnen und Schüler von diesem Angebot Kenntnis erhalten;
-er untersucht und berät auf Gesuch der Schulbehörde und mit Zustimmung der gesetzlichen Vertreterin oder des gesetzlichen Vertreters Schülerinnen und Schüler, bei denen Gesundheits-, Entwicklungs- oder Verhaltensstörungen auftreten; bei konkretem Verdacht auf Kindsmisshandlung
+e * er untersucht und berät auf Gesuch der Schulbehörde und mit Zustimmung der gesetzlichen Vertreterin oder des gesetzlichen Vertreters Schülerinnen und Schüler, bei denen Gesundheits-, Entwicklungs- oder Verhaltensstörungen auftreten; bei konkretem Verdacht auf Kindsmisshandlung
 ist die Zustimmung nicht erforderlich;
+f
 er kann an Veranstaltungen zu Gesundheitsfragen und in Projekten der
 Volksschule zur Förderung der Gesundheit mitwirken;
+g
 er verfasst Berichte und Anträge über einzelne Schülerinnen und Schüler
 in den in der Volksschulgesetzgebung vorgesehenen Fällen;
+h
 er setzt sich dafür ein, dass Schulanlagen, Heime, Kindergärten und Lehrbetriebe den Anforderungen der (Arbeits-)Hygiene entsprechen und ihre
 Benützerinnen und Benützer keinen schädlichen Umwelteinflüssen ausgesetzt werden.
-
-Art. 6
-Zusammenarbeit mit anderen Einrichtungen
+Art. 6 Zusammenarbeit mit anderen Einrichtungen
 1
 Die Gemeinden und die Schulbehörden sorgen für die erforderliche Zusammenarbeit zwischen dem schulärztlichen Dienst und den übrigen Einrichtungen
 des Gesundheits- und Erziehungswesens.
 
 2.2 Untersuchungen
-Art. 7 *
-
-…
+Art. 7 * …
 
 430.41
 
 4
 
-Art. 8
-Obligatorische Untersuchung
+Art. 8 Obligatorische Untersuchung
 1
 Schülerinnen und Schüler haben sich schulärztlichen Untersuchungen nach
 Artikel 10 bis 12 zu unterziehen. *
@@ -185,14 +169,12 @@ Bei einer Ausbildungsdauer von einem Jahr oder weniger wird keine Untersuchung d
 
 Die Schulbehörde meldet neueintretende Schülerinnen und Schüler dem
 schulärztlichen Dienst. Dieser holt die fehlende Untersuchung nach, wenn keine Bestätigung gemäss Absatz 2 vorgelegt wird. *
-Art. 9
-Freiwillige Untersuchung, Beratung
+Art. 9 Freiwillige Untersuchung, Beratung
 1
 Auf Wunsch der Schülerin oder des Schülers, der gesetzlichen Vertreterin
 oder des gesetzlichen Vertreters kann der schulärztliche Dienst anlässlich der
 obligatorischen Untersuchung weitere Untersuchungen durchführen sowie beraten.
-Art. 10
-Erste Untersuchung
+Art. 10 Erste Untersuchung
 1
 Die Kinder werden im ersten Semester des zweiten Kindergartenjahres erstmals untersucht; Kinder, die das zweite Kindergartenjahr nicht besuchen, werden im ersten Semester des ersten Primarschuljahres untersucht. *
 2
@@ -200,23 +182,19 @@ Die Kinder werden im ersten Semester des zweiten Kindergartenjahres erstmals unt
 Die Untersuchung umfasst namentlich
 
 a
-b
-c
-d*
-e*
 
 Erhebung einer Anamnese mit den Eltern anhand eines Fragebogens
 oder in einem Gespräch,
+b
 Kontrolle des Impfstatus, allenfalls Empfehlung oder Durchführung (mit
 Einwilligung der gesetzlichen Vertreterin oder des gesetzlichen Vertreters)
 von Impfungen,
+c
 Untersuchung der Augen und des Gehörs (mit Audiometrie),
-Erfassung schulrelevanter Beeinträchtigungen, insbesondere hinsichtlich
+d * Erfassung schulrelevanter Beeinträchtigungen, insbesondere hinsichtlich
 Motorik, Sprache und Entwicklung,
-Messung der Grösse und des Gewichts.
-
-Art. 11
-Zweite Untersuchung
+e * Messung der Grösse und des Gewichts.
+Art. 11 Zweite Untersuchung
 1
 Die zweite Untersuchung findet im vierten Schuljahr der Primarstufe statt. *
 
@@ -227,22 +205,18 @@ Die zweite Untersuchung findet im vierten Schuljahr der Primarstufe statt. *
 Sie umfasst namentlich
 
 a
-b
-c
-d*
-e*
 
 Erhebung einer Anamnese mit den Eltern anhand eines Fragebogens
 oder in einem Gespräch,
+b
 Kontrolle des Impfstatus, allenfalls Empfehlung oder Durchführung (mit
 Einwilligung der gesetzlichen Vertreterin oder des gesetzlichen Vertreters)
 von Impfungen,
+c
 Untersuchung der Augen und des Gehörs (mit Audiometrie),
-Untersuchung des Bewegungsapparats, insbesondere hinsichtlich Skoliose, Beckentiefstand und Haltung,
-Messung der Grösse und des Gewichts.
-
-Art. 12
-Dritte Untersuchung
+d * Untersuchung des Bewegungsapparats, insbesondere hinsichtlich Skoliose, Beckentiefstand und Haltung,
+e * Messung der Grösse und des Gewichts.
+Art. 12 Dritte Untersuchung
 1
 Die dritte Untersuchung findet im zweiten Semester des zweiten Schuljahres
 der Sekundarstufe I statt. *
@@ -250,42 +224,35 @@ der Sekundarstufe I statt. *
 
 Sie umfasst namentlich
 
-a*
+a * Gespräch mit der oder dem Jugendlichen über Gesundheitsfragen und verhalten anhand eines von den Jugendlichen ausgefüllten Fragebogens,
 b
-c
-d
-e*
-
-Gespräch mit der oder dem Jugendlichen über Gesundheitsfragen und
--verhalten anhand eines von den Jugendlichen ausgefüllten Fragebogens,
 Kontrolle des Impfstatus, allenfalls Empfehlung oder Durchführung (mit
 Einwilligung der oder des urteilsfähigen Jugendlichen sowie der gesetzlichen Vertreterin oder des gesetzlichen Vertreters) von Impfungen,
+c
 Untersuchung der Augen und des Gehörs (mit Audiometrie),
+d
 Messung des Blutdrucks im Hinblick auf hohen Blutdruck.
-Messung der Grösse und des Gewichts.
-
-Art. 13
-Freiwillige Untersuchung *
+e * Messung der Grösse und des Gewichts.
+Art. 13 Freiwillige Untersuchung *
 1
 Auszubildende gemäss den Bestimmungen des Bundesgesetztes über die
-Berufsbildung1)können sich freiwillig einer Untersuchung unterziehen. *
+Berufsbildung8)können sich freiwillig einer Untersuchung unterziehen. *
 2
 
 Sie umfasst namentlich
 
 a
-b*
-c
-d
-e
-1)
 
 Erhebung einer Anamnese anhand eines von den Jugendlichen ausgefüllten Fragebogens,
-Kontrolle des Impfstatus, allenfalls Empfehlung oder Durchführung (mit
+b * Kontrolle des Impfstatus, allenfalls Empfehlung oder Durchführung (mit
 Einwilligung der oder des urteilsfähigen Jugendlichen sowie der gesetzlichen Vertreterin oder des gesetzlichen Vertreters) von Impfungen;
+c
 Untersuchung der Augen und des Gehörs (mit Audiometrie),
+d
 Messung des Blutdrucks im Hinblick auf hohen Blutdruck,
+e
 durch den Beruf angezeigte Untersuchungen, diese können die Wirbelsäule, die Beine und Füsse, das Nervensystem und die Haut umfassen.
+8)
 
 SR 412.10
 
@@ -296,12 +263,8 @@ SR 412.10
 
 …*
 
-Art. 14 *
-
-…
-
-Art. 15
-Mitwirkung der Schulorgane und Lehrbetriebe
+Art. 14 * …
+Art. 15 Mitwirkung der Schulorgane und Lehrbetriebe
 1
 Die Untersuchungen gemäss Artikel 8 bis 14 können während der Schul- oder
 Arbeitszeit stattfinden.
@@ -319,8 +282,7 @@ Auskunft über den Entwicklungsstand und allfällige Probleme bestimmter
 Schülerinnen und Schüler zu geben.
 
 2.3 Medizinische Massnahmen
-Art. 16
-Behandlung oder Abklärung
+Art. 16 Behandlung oder Abklärung
 1
 Erweist sich aufgrund der schulärztlichen Untersuchung eine Behandlung
 oder Abklärung als notwendig, wird sie der betreffenden Person oder ihrer gesetzlichen Vertreterin bzw. ihrem gesetzlichen Vertreter durch den schulärztlichen Dienst empfohlen.
@@ -332,8 +294,7 @@ gewählt werden.
 
 Die Lehrkräfte und die Lehrbetriebe sollen auf Verlangen der betroffenen Person, ihrer gesetzlichen Vertreterin oder ihres gesetzlichen Vertreters und des
 schulärztlichen Dienstes die Durchführung der Behandlung unterstützen.
-Art. 17
-Allgemeine Schutzmassnahmen
+Art. 17 Allgemeine Schutzmassnahmen
 1
 Erweisen sich Massnahmen zum Schutz der Schülerinnen und Schüler und
 weiterer an der Schule tätiger Personen als notwendig, teilt die Schulärztin
@@ -350,19 +311,16 @@ Sind Massnahmen zum Schutz anderer im Lehrbetrieb tätiger Personen erforderlich
 
 Die Behörden treffen die von der Schulärztin oder vom Schularzt beantragten
 Massnahmen und überwachen deren Durchführung.
-Art. 18
-Weitere Anzeigen und Massnahmen *
+Art. 18 Weitere Anzeigen und Massnahmen *
 1
 Bei der Bekämpfung übertragbarer Krankheiten richten sich Anzeigen und
-Massnahmen nach der eidgenössischen und kantonalen Epidemien- und Tuberkulosegesetzgebung.
+Massnahmen nach der eidgenössischen und kantonalen Epidemiengesetzgebung. *
 2
 
-Lassen sich Anordnungen der Schulärztin oder des Schularztes, der behandelnden Ärztin oder des behandelnden Arztes nicht durchsetzen, ist das Kantonsarztamt zu benachrichtigen. *
+Lassen sich Anordnungen der Schulärztin oder des Schularztes, der behandelnden Ärztin oder des behandelnden Arztes nicht durchsetzen, ist das Gesundheitsamt (GA) zu benachrichtigen. *
 
 3 Organisation
-Art. 19
-
-Schulärztin, Schularzt
+Art. 19 Schulärztin, Schularzt
 1. Beauftragung oder Anstellung durch die Schulbehörde *
 1
 Die Schulbehörde bestimmt eine bzw. einen oder mehrere Schulärztinnen
@@ -376,8 +334,7 @@ Sozial- und Integrationsdirektion. *
 
 …*
 
-Art. 20
-2. Stellung
+Art. 20 2. Stellung
 1
 Die Schulärztinnen und Schulärzte sind von der Schulbehörde beizuziehen
 und anzuhören, sobald Angelegenheiten aus dem Aufgabenkreis des schulärztlichen Dienstes zu behandeln sind.
@@ -387,10 +344,9 @@ Sie sind berechtigt, Anträge zu stellen.
 
 3
 
-Sie verkehren in medizinischen Fragen direkt mit dem Kantonsarztamt. *
+Sie verkehren in medizinischen Fragen direkt mit dem GA. *
 
-Art. 21
-3. Beizug von Fachpersonen
+Art. 21 3. Beizug von Fachpersonen
 1
 Schulärztinnen und Schulärzte können Aufgaben, insbesondere medizinischtechnische Untersuchungen (namentlich der Augen, des Gehörs, des Blutdrucks), Abklärungen bei Läusebefall unter ihrer Verantwortung an Fachpersonen, wie Krankenpflegepersonal, übertragen.
 
@@ -398,31 +354,25 @@ Schulärztinnen und Schulärzte können Aufgaben, insbesondere medizinischtechni
 
 8
 
-Art. 22
-4. Ausbildung
+Art. 22 4. Ausbildung
 1
 Schulärztinnen und Schulärzte sind verpflichtet, innert der ersten zwei Jahre
-ihrer schulärztlichen Tätigkeit an dem durch das Kantonsarztamt organisierten
-Einführungskurs teilzunehmen. *
+ihrer schulärztlichen Tätigkeit an dem durch das GA organisierten Einführungskurs teilzunehmen. *
 2
 
-Sie sind gehalten, an der durch das Kantonsarztamt jährlich organisierten
-Fortbildungstagung teilzunehmen. *
-Art. 23
-Institutionen
+Sie sind gehalten, an der durch das GA jährlich organisierten Fortbildungstagung teilzunehmen. *
+Art. 23 Institutionen
 1
 Die Gesundheits-, Sozial- und Integrationsdirektion kann öffentliche oder private Institutionen mit Aufgaben zur Bekämpfung übertragbarer Krankheiten betrauen. *
-Art. 24
-Berufsgeheimnis
+Art. 24 Berufsgeheimnis
 1
 Die im schulärztlichen Dienst tätigen Personen haben das Berufsgeheimnis
 auch gegenüber der Schulbehörde sowie gegenüber den Schul- und Heimleitungen und den Lehrkräften zu bewahren, soweit sie nicht zu dessen Offenbarung berechtigt sind.
 2
 
 Sie sind gegenüber den Datenschutzaufsichtsstellen auskunftspflichtig (Art.
-35 Abs. 2 Datenschutzgesetz1)).
-Art. 25
-Weisungen
+35 Abs. 2 Datenschutzgesetz9)).
+Art. 25 Weisungen
 1
 Die Gesundheits-, Sozial- und Integrationsdirektion erlässt im Einvernehmen
 mit der Bildungs- und Kulturdirektion und nach Anhören der kantonalen Kommission (Art. 29) Weisungen für den schulärztlichen Dienst. *
@@ -430,8 +380,7 @@ mit der Bildungs- und Kulturdirektion und nach Anhören der kantonalen Kommissio
 
 Die Verwendung der von der Gesundheits-, Sozial- und Integrationsdirektion
 herausgegebenen Formulare ist obligatorisch. *
-Art. 26
-Gesundheitskarte
+Art. 26 Gesundheitskarte
 1
 Die Schulärztin oder der Schularzt führt für jede Schülerin und jeden Schüler
 eine von der Gesundheits-, Sozial- und Integrationsdirektion herausgegebene
@@ -440,7 +389,7 @@ Gesundheitskarte, in die sie bzw. er die Ergebnisse ihrer bzw. seiner Erhebungen
 
 Bei einem Schulwechsel überweist die bisherige Schulärztin bzw. der bisherige Schularzt die Gesundheitskarte der neuen Schulärztin bzw. dem neuen
 Schularzt.
-1)
+9)
 
 BSG 152.04
 
@@ -452,8 +401,7 @@ BSG 152.04
 
 Die Schulärztinnen und Schulärzte haben die schulärztlichen Akten während
 zehn Jahren nach der letzten Untersuchung aufzubewahren.
-Art. 27
-Auskunfts- und Einsichtsrecht
+Art. 27 Auskunfts- und Einsichtsrecht
 1
 Das Auskunfts- und Einsichtsrecht besteht für schulärztliche Daten wie folgt:
 a
@@ -464,8 +412,7 @@ Informationen urteilsfähig sind, in der Regel mit zwölf Jahren;
 für die gesetzlichen Vertreterinnen und Vertreter, solange ihrem Recht
 nicht die Interessen der Schülerin oder des Schülers entgegenstehen.
 
-Art. 28
-Aufsicht
+Art. 28 Aufsicht
 1
 Die zuständigen Direktionen wachen durch ihre Organe darüber, dass die
 Schulbehörden ihren Pflichten nachkommen.
@@ -474,8 +421,7 @@ Schulbehörden ihren Pflichten nachkommen.
 Die Gesundheits-, Sozial- und Integrationsdirektion führt im Einvernehmen mit
 der Bildungs- und Kulturdirektion die Oberaufsicht über den schulärztlichen
 Dienst. *
-Art. 29
-Kommission
+Art. 29 Kommission
 1
 Die Gesundheits-, Sozial- und Integrationsdirektion bestellt in Absprache mit
 der Bildungs- und Kulturdirektion eine ihr unterstellte kantonale Kommission für
@@ -504,16 +450,14 @@ Das Beschwerdeverfahren richtet sich nach den Vorschriften des Verwaltungsrechts
 10
 
 5 Finanzielle Bestimmungen
-Art. 31 *
-Entschädigung
+Art. 31 * Entschädigung
 1
 Die Schulärztinnen und Schulärzte werden für ihre Verrichtungen gemäss den
 im Anhang 1 festgesetzten Tarifen entschädigt.
 2
 
 Für die Entschädigung von Leistungen, die schulärztliche Dienste für kantonale oder private Schulen erbringen, finden die Tarife nach Anhang 1 sinngemässe Anwendung. *
-Art. 32
-Kostentragung
+Art. 32 Kostentragung
 1
 Die Kosten des schulärztlichen Dienstes gehen mit Ausnahme derjenigen für
 Impfungen zu Lasten des Trägers der Schule oder Institution. *
@@ -522,26 +466,18 @@ Impfungen zu Lasten des Trägers der Schule oder Institution. *
 Sie sind im Schulkostenbeitrag, den die Wohnsitzgemeinde dem Träger der
 Schule oder Institution für auswärtige Schülerinnen und Schüler zu leisten hat,
 inbegriffen.
-Art. 33
-
-…
+Art. 33 …
 
 6 Übergangs- und Schlussbestimmungen
-Art. 34 *
-
-…
-
-Art. 35
-Aufbewahrung bisheriger Akten
+Art. 34 * …
+Art. 35 Aufbewahrung bisheriger Akten
 1
 Gemäss bisherigem Recht von der Schule oder Institution aufbewahrte schulärztliche Akten verbleiben bis zum Ablauf der Aufbewahrungspflicht bei diesen.
-Art. 36
-Aufhebung eines Erlasses
+Art. 36 Aufhebung eines Erlasses
 1
 Die Verordnung vom 3. Juli 1985 über den schulärztlichen Dienst (VSD) wird
 aufgehoben.
-Art. 37
-Inkrafttreten
+Art. 37 Inkrafttreten
 1
 Diese Verordnung tritt auf den 1. August 1994 in Kraft.
 
@@ -847,6 +783,11 @@ Beschluss
 29.01.2020
 29.01.2020
 29.01.2020
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
 
 430.41
 Inkrafttreten
@@ -870,6 +811,11 @@ Inkrafttreten
 01.03.2020
 01.03.2020
 01.03.2020
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
 
 Element
 Art. 11 Abs. 2, d
@@ -892,6 +838,11 @@ Art. 25 Abs. 2
 Art. 26 Abs. 1
 Art. 28 Abs. 2
 Art. 29 Abs. 1
+Art. 18 Abs. 1
+Art. 18 Abs. 2
+Art. 20 Abs. 3
+Art. 22 Abs. 1
+Art. 22 Abs. 2
 
 Änderung
 geändert
@@ -904,6 +855,11 @@ geändert
 Titel geändert
 geändert
 aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -936,6 +892,11 @@ BAG-Fundstelle
 20-015
 20-015
 20-015
+21-057
+21-057
+21-057
+21-057
+21-057
 
 430.41
 
@@ -981,10 +942,10 @@ Art. 13 Abs. 4
 Art. 14
 Art. 15 Abs. 2
 Art. 18
+Art. 18 Abs. 1
+Art. 18 Abs. 2
 Art. 18 Abs. 2
 Art. 19
-Art. 19 Abs. 1
-Art. 19 Abs. 2
 
 Beschluss
 08.06.1994
@@ -1025,10 +986,10 @@ Beschluss
 22.05.2013
 22.05.2013
 29.10.1997
+30.06.2021
 29.10.1997
+30.06.2021
 22.05.2013
-22.05.2013
-29.01.2020
 
 Inkrafttreten
 01.08.1994
@@ -1069,10 +1030,10 @@ Inkrafttreten
 01.08.2013
 01.08.2013
 01.01.1998
+01.08.2021
 01.01.1998
+01.08.2021
 01.08.2013
-01.08.2013
-01.03.2020
 
 Änderung
 Erstfassung
@@ -1114,9 +1075,9 @@ aufgehoben
 geändert
 Titel geändert
 geändert
+geändert
+geändert
 Titel geändert
-geändert
-geändert
 
 BAG-Fundstelle
 94-54
@@ -1157,16 +1118,21 @@ BAG-Fundstelle
 13-51
 13-51
 97-99
+21-057
 97-99
+21-057
 13-51
-13-51
-20-015
 
 15
 Element
+Art. 19 Abs. 1
+Art. 19 Abs. 2
 Art. 19 Abs. 3
 Art. 20 Abs. 3
+Art. 20 Abs. 3
 Art. 22 Abs. 1
+Art. 22 Abs. 1
+Art. 22 Abs. 2
 Art. 22 Abs. 2
 Art. 23 Abs. 1
 Art. 25 Abs. 1
@@ -1188,9 +1154,14 @@ Art. A1-1
 430.41
 Beschluss
 22.05.2013
+29.01.2020
+22.05.2013
 29.10.1997
+30.06.2021
 29.10.1997
+30.06.2021
 29.10.1997
+30.06.2021
 29.01.2020
 09.11.2005
 29.01.2020
@@ -1210,9 +1181,14 @@ Beschluss
 
 Inkrafttreten
 01.08.2013
+01.03.2020
+01.08.2013
 01.01.1998
+01.08.2021
 01.01.1998
+01.08.2021
 01.01.1998
+01.08.2021
 01.03.2020
 01.01.2006
 01.03.2020
@@ -1231,7 +1207,12 @@ Inkrafttreten
 01.01.2014
 
 Änderung
+geändert
+geändert
 aufgehoben
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1254,9 +1235,14 @@ geändert
 
 BAG-Fundstelle
 13-51
+20-015
+13-51
 97-99
+21-057
 97-99
+21-057
 97-99
+21-057
 20-015
 05-136
 20-015
