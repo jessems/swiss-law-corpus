@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "413.011"
 title: "Standeskommissionsbeschluss betreffend Brückenangebote"
 lang: "de"
-version: "2020-08-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/413.011/versions/1746/show_as_json"
+version: "2021-08-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/413.011/versions/1969/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/949"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Standeskommissionsbeschluss betreffend Brückenangebote
 
-vom 26.05.2008 (Stand 01.08.2020)
+vom 26.05.2008 (Stand 01.08.2021)
 
 Die Standeskommission des Kantons Appenzell I.Rh.,
 
@@ -72,7 +72,7 @@ beschliesst:
 
 <sup>3</sup> Der Kanton kann das gesamte Schulgeld des Brückenangebotes übernehmen, sofern dieses als erstes Lehrjahr einer eidgenössischen beruflichen Grundbildung anerkannt wird.
 
-<sup>4</sup> In Härtefällen kann die Standeskommission auf Gesuch hin die Übernahme der Schulkosten bis zum Gesamtbetrag bewilligen.
+<sup>4</sup> … \*
 
 ###### Art. 7 \* Auszahlung
 
@@ -82,14 +82,14 @@ beschliesst:
 - b) eine berufliche Lösung gefunden wurde oder der Nachweis erbracht wird, dass dies trotz grösster Bemühungen nicht gelungen ist;
 - c) eine quittierte Schulgeldrechnung vorgelegt wird.
 
-<sup>2</sup> In Härtefällen kann das Departement den Kantonsbeitrag früher auszahlen, im Regelfall direkt an das Brückenangebot. Es verfügt eine Rückzahlung durch den Jugendlichen oder dessen Eltern, wenn das Angebot nicht ordentlich absolviert wurde oder wenn
+<sup>2</sup> In Härtefällen kann das Departement den Kantonsbeitrag früher auszahlen, im Regelfall direkt an den Anbieter des Brückenangebots. Es verfügt eine Rückzahlung durch den Jugendlichen oder dessen Eltern, wenn das Angebot nicht ordentlich absolviert wurde oder wenn \*
 
 - a) im Falle einer fehlenden beruflichen Lösung kein Nachweis erbracht ist, dass dies trotz grösster Bemühungen nicht gelungen ist;
 - b) im Falle der unterbliebenen Direktzahlung kein quittierte Schulgeldrechnung vorgelegt wird.
 
 ###### Art. 8 Stipendien
 
-<sup>1</sup> Für Brückenangebote werden keine Stipendien ausgerichtet, es sei denn, sie bilden einen anerkannten Teil der beruflichen Ausbildung.
+<sup>1</sup> … \*
 
 ###### Art. 9 Besonderheiten
 
@@ -149,6 +149,9 @@ cGS -
 | 05.11.2019 | 01.08.2020 | Art. A1-1 Abs. 1, 3., a) | geändert | 2019-40 |
 | 05.11.2019 | 01.08.2020 | Art. A1-1 Abs. 1, 3., b) | geändert | 2019-40 |
 | 05.11.2019 | 01.08.2020 | Art. A1-1 Abs. 1, 3., c) | eingefügt | 2019-40 |
+| 26.10.2021 | 01.08.2021 | Art. 6 Abs. 4 | aufgehoben | 2021-33 |
+| 26.10.2021 | 01.08.2021 | Art. 7 Abs. 2 | geändert | 2021-33 |
+| 26.10.2021 | 01.08.2021 | Art. 8 Abs. 1 | aufgehoben | 2021-33 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -159,7 +162,10 @@ cGS -
 | Art. 1 Abs. 1 | 02.11.2010 | 02.11.2010 | geändert | - |
 | Art. 4 Abs. 1, a) | 02.11.2010 | 02.11.2010 | geändert | - |
 | Art. 4 Abs. 2 | 05.11.2019 | 01.08.2020 | geändert | 2019-40 |
+| Art. 6 Abs. 4 | 26.10.2021 | 01.08.2021 | aufgehoben | 2021-33 |
 | Art. 7 | 02.11.2010 | 02.11.2010 | geändert | - |
+| Art. 7 Abs. 2 | 26.10.2021 | 01.08.2021 | geändert | 2021-33 |
+| Art. 8 Abs. 1 | 26.10.2021 | 01.08.2021 | aufgehoben | 2021-33 |
 | Art. A1-1 Abs. 1, 1. | 05.11.2019 | 01.08.2020 | geändert | 2019-40 |
 | Art. A1-1 Abs. 1, 1., b) | 05.11.2019 | 01.08.2020 | aufgehoben | 2019-40 |
 | Art. A1-1 Abs. 1, 1., c) | 05.11.2019 | 01.08.2020 | aufgehoben | 2019-40 |
