@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/153"
 title: "Ordonnance du DFI du 16 décembre 2016 sur l'eau potable et l'eau des installations de baignade et de douche accessibles au public (OPBD)"
 short: "OPBD"
 lang: "fr"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/153/20200701/fr/xml/fedlex-data-admin-ch-eli-cc-2017-153-20200701-fr-xml-2.xml"
+version: "2021-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/153/20210801/fr/xml/fedlex-data-admin-ch-eli-cc-2017-153-20210801-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFI<br>sur l’eau potable et l’eau des installations de baignad
 
 (OPBD)
 
-du 16 décembre 2016 (Etat le 1<sup>er</sup> juillet 2020)
+du 16 décembre 2016 (Etat le 1<sup>er</sup> août 2021)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -106,7 +106,7 @@ Les eaux destinées à entrer en contact avec le corps humain doivent répondre 
 
 ###### Art. 10 Produits désinfectants autorisés
 
-<sup>1</sup> ...[^6]
+<sup>1</sup> …[^6]
 
 <sup>2</sup> L’eau des installations de douche est soumise aux exigences relatives aux substances désinfectantes pour l’eau potable prévues à l’art. 4, al. 4.
 
@@ -126,7 +126,7 @@ Les installations de douche et de régénération des eaux doivent être aménag
 
 <sup>1</sup> Tout bain accessible au public doit disposer d’au moins un titulaire du permis prescrit par l’ordonnance du DFI du 28 juin 2005 relative au permis pour l’emploi des désinfectants pour l’eau des piscines publiques[^7], à l’exception des installations de baignade avec régénération biologique des eaux.
 
-<sup>2</sup> et <sup>3</sup> ...[^8]
+<sup>2</sup> et <sup>3</sup> …[^8]
 
 # Section 4 Actualisation des annexes
 
@@ -158,8 +158,14 @@ Annexe 1
 |---|---|---|---|---|---|
 | 1 | Eau potable |  |  |  |  |
 | 1.1 | au captage, non traitée | Germes aérobies mésophiles | 100/ml | EN/ISO 6222 | Température d’incubation: 30 °C Durée d’incubation: 72 heures |
+|  |  | *Escherichia coli* | nd[^10]/100 ml | EN/ISO 9308-1 |  |
+|  |  | Entérocoques | nd/100 ml | EN/ISO 7899-2 |  |
 | 1.2 | après le traitement | Germes aérobies mésophiles | 20/ml | EN/ISO 6222 | Température d’incubation: 30 °C Durée d’incubation: 72 heures S’applique immédiatement après le traitement de l’eau |
+|  |  | *Escherichia coli* | nd[^11]/100 ml | EN/ISO 9308-1 |  |
+|  |  | Entérocoques | nd/100 ml | EN/ISO 7899-2 |  |
 | 1.3 | dans le réseau de distribution, traitée ou non traitée | Germes aérobies mésophiles | 300/ml | EN/ISO 6222 | Température d’incubation: 30 °C Durée d’incubation: 72 heures |
+|  |  | *Escherichia coli* | nd[^12]/100 ml | EN/ISO 9308-1 |  |
+|  |  | Entérocoques | nd/100 ml | EN/ISO 7899-2 |  |
 | 1.4 | dans le réseau de distribution et dans l’installation domestique | Escherichia coli Entérocoques | nn/100 ml nn/100 ml | EN/ISO 9308-1 EN/ISO 7899-2 |  |
 | 2 | Eau potable (traitée ou non traitée) en récipients ou dans des fontaines à eau (gallons ou réseau de distribution) |  |  |  |  |
 |  |  | *Escherichia coli* | nd/100 ml | EN/ISO 9308-1 |  |
@@ -212,7 +218,6 @@ Annexe 2
 | Fer | 0,2 | mg/l | Total |
 | Fluorure | 1,5 | mg/l |  |
 | Hydrocarbures aromatiques polycycliques | 0,1 | µg/l | Somme de benzo[b]fluoranthène, benzo[k]fluoranthène, benzo[ghi]perylène, indéno[1,2,3-cd]pyrène. |
-| Hydrocarbures halogénés, volatils: somme de toutes les substances halogénées dont la structure fondamentale comporte entre un et trois atomes de carbone et aucun autre groupe fonctionnel | 10 | µg/l | provenant de la contamination de l’environnement |
 | Hydrocarbures halogénés, volatils: somme de toutes les substances halogénées dont la structure fondamentale comporte entre un et trois atomes de carbone et aucun autre groupe fonctionnel | 10 | µg/l | provenant de la contamination de l’environnement, sans trihalométhanes THM. |
 | Indice hydrocarbure C<sub>10</sub>–C<sub>40</sub> | 20 | µg/l | Détermination avec une méthode similaire à la méthode ISO 9377-2, mais avec une limite de quantification plus basse. |
 | Manganèse | 50 | µg/l | Manganèse |
@@ -225,14 +230,15 @@ Annexe 2
 | Perfluorohexanesulfonate (PFHxS) | 0,3 | µg/l |  |
 | Perfluorooctanesulfonate (PFOS) | 0,3 | µg/l |  |
 | Perfluorooctanoate (PFOA) | 0,5 | µg/l |  |
-| Pesticides | 0,1 | µg/l | Par «pesticides», on entend les substances actives définies à l’art. 2, al. 1, let. a de l’ordonnance du DFI du 16 décembre 2016 sur les limites maximales applicables aux résidus de pesticides présents dans ou sur les produits d’origine végétale ou animale (OPOVA)[^10], ainsi que les métabolites pertinents pour l’eau potable. La valeur maximale s’applique à chaque pesticide particulier. En ce qui concerne l’aldrine, la dieldrine, l’heptachlore et l’heptachlorépoxyde, la valeur maximale est de 0,030 *μ*g/l. |
+| Pesticides | 0,1 | µg/l | Par «pesticides», on entend les substances actives définies à l’art. 2, al. 1, let. a de l’ordonnance du DFI du 16 décembre 2016 sur les limites maximales applicables aux résidus de pesticides présents dans ou sur les produits d’origine végétale ou animale (OPOVA)[^13], ainsi que les métabolites pertinents pour l’eau potable. La valeur maximale s’applique à chaque pesticide particulier. En ce qui concerne l’aldrine, la dieldrine, l’heptachlore et l’heptachlorépoxyde, la valeur maximale est de 0,030 *μ*g/l. |
 | Pesticides (somme) | 0,5 | µg/l | Par «pesticides», on entend les substances actives définies à l’art. 2, al. 1, let. a, OPOVA, ainsi que les métabolites pertinents pour l’eau potable. Par la somme des pesticides, on entend la somme de tous les pesticides particuliers détectés et quantifiés dans le cadre de la procédure de contrôle. |
 | Phosphate | 1 | mg/l | Ajouté uniquement pour l’eau chaude, calculée en phosphore. |
 | Plomb | 10 | µg/l | Les échantillons provenant d’installations domestiques doivent être prélevés après avoir fait couler un volume de 500 ml. |
 | Sélénium | 10 | µg/l |  |
 | Silicate | 5 | mg/l | calculé en silicium. |
+| Silicate | 10 | mg/l | ajoutés, pendant 3 mois au maximum, pour la formation d’une couche protectrice. |
 | Sodium | 200 | mg/l |  |
-| Substances figurant à l’annexe 2 de l’ordonnance du 16 décembre 2016 sur les matériaux et objets[^11] | LMS/20 | mg/l | Les valeurs limites de migration (LMS) de ces substances ne doivent pas dépasser les valeurs figurant à l’annexe 2 de l’ordonnance du DFI sur les matériaux et objets divisées par 20 (LMS<sub>eau</sub> = LMS<sub>denrées alimentaires</sub>/20), et en aucun cas la valeur de 0,5 mg/l exprimée en carbone organique total (v. annexe 3, Carbone organique total). Cette valeur (0,5 mg/l) s’applique également aux substances pour lesquelles aucune valeur limite de migration n’est prévue à l’annexe 2 de l’ordonnance sur les matériaux et objets. |
+| Substances figurant à l’annexe 2 de l’ordonnance du 16 décembre 2016 sur les matériaux et objets[^14] | LMS/20 | mg/l | Les valeurs limites de migration (LMS) de ces substances ne doivent pas dépasser les valeurs figurant à l’annexe 2 de l’ordonnance du DFI sur les matériaux et objets divisées par 20 (LMS<sub>eau</sub> = LMS<sub>denrées alimentaires</sub>/20), et en aucun cas la valeur de 0,5 mg/l exprimée en carbone organique total (v. annexe 3, Carbone organique total). Cette valeur (0,5 mg/l) s’applique également aux substances pour lesquelles aucune valeur limite de migration n’est prévue à l’annexe 2 de l’ordonnance sur les matériaux et objets. |
 | Tétra- et trichloroéthylène | 10 | µg/l | Somme des concentrations de paramètres spécifiés |
 | Tétrachlorométhane | 2 | µg/l |  |
 | Trihalométhanes (somme) THM | 50 | µg/l | Somme du chloroforme, du bromoforme, du dibromochlorométhane et du bromodichlorométhane. Une analyse de l’eau potable dans le réseau de distribution n’est pas nécessaire si la concentration en THM ne dépasse pas 10 µg/l au terme du traitement. |
@@ -249,11 +255,11 @@ Annexe 3
 |---|---|---|---|
 | 1 Exigences spécifiques |  |  |  |
 | Carbone organique total (COT) | ≤ 2 | mg/l | Aucun changement anormal. L’augmentation de la concentration peut atteindre 0,5 mg C/l au maximum par rapport à l’entrée du bâtiment. |
-| Valeur indicative de la dose globale selon l’art. 1*a* de l’ordonnance du DFI du 16 décembre 2016 sur les contaminants[^12] |  |  |  |
+| Turbidité | ≤ 1 | UTN | Dans le réseau de distribution |
 | 2 Radioactivité |  |  | La surveillance du radon, du tritium ou de la valeur indicative de la dose globale (DI) n’est pas nécessaire si, par une surveillance représentative ou des informations fiables, il peut être démontré que ces valeurs pour le radon, le tritium ou la DI ne sont pas dépassées. |
 | Radon | ≤100 | Bq/l |  |
 | Tritium | ≤100 | Bq/l | Des niveaux élevés de tritium peuvent indiquer la présence d’autres radionucléides artificiels. Si la concentration de tritium est supérieure à sa valeur indicative, une analyse de la présence d’autres radionucléides artificiels est nécessaire. |
-| Valeur indicative de la dose globale (DI) | ≤0,1 | mSv/an | Dose efficace engagée (pour une année d’ingestion) résultant de tous les radionucléides naturels et artificiels dont la présence a été détectée dans l’eau potable à l’exclusion du tritium, du potassium-40, du radon et des descendants du radon à vie courte. |
+| Valeur indicative de la dose globale (DI) selon l’art. 1*a* de l’ordonnance du 16 décembre 2016 sur les contaminants[^15] | ≤ 0,1 | mSv/an | Dose efficace engagée (pour une année d’ingestion) résultant de tous les radionucléïdes naturels et artificiels dont la présence a été détectée dans l’eau potable, à l’exclusion du tritium, du potassium-40, du radon et des descendants du radon à vie courte. |
 
 Annexe 4
 
@@ -267,7 +273,7 @@ Annexe 4
 |---|---|---|
 | Filtration | Élimination partielle ou totale de particules insolubles par tamisage mécanique ou électrophysique; pour la filtration membranaire des substances insolubles peuvent aussi être éliminées. | Filtration avec des matériaux granuleux: filtration rapide (une couche, deux couche ou plusieurs couches), filtration lente; filtration alluvionnaire; combinaison avec la floculation: filtration par floculation; filtration pré-couche; filtration membranaire: microfiltration, ultrafiltration, nanofiltration, osmose inverse; filtration au charbon actif; |
 |  | Désacidification par filtration par des milieux alcalins |  |
-|  | Élimination de substances par des microorganismes | **Utilisation** du filtre comme support de communautés biologiques |
+|  | Élimination de substances par des microorganismes | Utilisation du filtre comme support de communautés biologiques |
 | Floculation et <br>précipitation | Neutralisation des charges électrique superficielles des particules, afin de pouvoir les filtrer ou les précipiter, resp. des mesures qui convertissent les composants solides ou colloïdales dissous en une forme insoluble sédimentable ou filtrable. | Sédimentation par floculation; filtration par floculation; décarbonisation; déferrisation , démanganisation; élimination de l’arsenic |
 | Sédimentation | Élimination de particules par gravité | Sédimentation; sédimentation par floculation |
 | Échange gazeux/aération | Éliminations des gaz indésirables et/ou apport d’oxygène | Désacidification; déferrisation; démanganisation; stripping pour éliminer un composé organique volatil; élimination de subtances d’odeur et de goût; nitrification |
@@ -306,7 +312,7 @@ Annexe 4
 | Acétate de cellulose | Filtration |  |
 | Acide acétique | Élimination des nitrates | 64-19-7 |
 | Acide chlorhydrique | Correction du pH, régénération d’échangeurs d’ions | 7647-01-0 |
-| Acide phosphonique | Prévention du blocage de membranes | 6419-19-8, ... |
+| Acide phosphonique | Prévention du blocage de membranes | 6419-19-8, … |
 | Acides polycarboxyliques | Prévention du blocage de membranes | 9003-01-4 |
 | Acide sulfurique | Correction du pH, régénération d’échangeurs d’ions | 7664-93-9 |
 | Aluminate de sodium | Floculation | 11138-49-1 |
@@ -333,7 +339,6 @@ Annexe 4
 | Copolymère acrylique modifié par une amine tertiaire | Élimination de l’uranium |  |
 | Copolymère de styrène-divinylbenzène avec des groupes trialkylammonium | Élimination de l’uranium et élimination de nitrate |  |
 | Copolymère de styrène-divinylbenzène avec groupes acide iminodiacétique | Élimination du nickel | 135620-93-8 |
-| Dioxyde de carbone | Correction du pH, correction de la dureté | 124-38-9 |
 | Dioxyde de carbone | Correction du pH, correction de la dureté | 124-38-9 |
 | Dioxyde de manganèse | Démanganisation | 1313-13-9 |
 | Dioxyde de manganèse, calcaire enrobé | Déferrisation, démanganisation et élimination de l’hydrogène sulfuré |  |
@@ -373,7 +378,7 @@ Annexe 4
 | Polyamide (PA) | Filtration |  |
 | Polyéthersulfone (PES) | Filtration |  |
 | Polyhydroxychlorosilicate d’aluminium | Floculation | 94894-80-1 |
-| Polyhydroxychlorure d’aluminium | Floculation, précipitation | 1327-41-9, ... |
+| Polyhydroxychlorure d’aluminium | Floculation, précipitation | 1327-41-9, … |
 | Polyhydroxysulfate d’aluminosilicate | Floculation, précipitation | 131148-05-5 |
 | Polypipérazine | Filtration |  |
 | Polysulfonamide | Filtration |  |
@@ -496,7 +501,7 @@ Annexe 6
 |  |  | pH | 6,0 | 9,0 |
 |  |  | Visibilité/limpidité | > 2,0 m, sur tout le fonds |  |
 | 5 | Eau dans les installations de douche |  |  |  |
-|  | Les substances désinfectantes selon l’annexe 4, ch. 4, et les valeurs maximales correspondantes selon l’annexe 2 s’appliquent. |  |  |  |
+|  | Les substances désinfectantes selon l’annexe 4, ch. 5, et les valeurs maximales correspondantes selon l’annexe 2 s’appliquent.. |  |  |  |
 
 Annexe 7
 
@@ -507,7 +512,7 @@ Annexe 7
 | Ch. | Catégorie | Critères d’examen | Valeurs maximales |
 |---|---|---|---|
 | 1 | Eau dans les bains accessibles au public |  |  |
-|  | Tous les bains | Bromate | 0,2 mg/l[^13] |
+|  | Tous les bains | Bromate | 0,2 mg/l[^16] |
 |  | Tous les bains | Chlorate | 10 mg/l |
 |  | Tous les bains | Ozone | 0,02 mg/l |
 |  | Piscines en plein air | Urée | 3 mg/l |
@@ -531,7 +536,10 @@ Annexe 7
 [^7]: RS 814.812.31
 [^8]: Abrogés par le ch. I de l’O du DFI du 27 mai 2020, avec effet au 1er juil. 2020 (RO 2020 2287).
 [^9]: UFC: unités formant colonie
-[^10]: RS 817.021.23
-[^11]: RS 817.023.21
-[^12]: RS 817.022.15
-[^13]: Provenant du traitement de l’eau de baignade, sans compromettre la désinfection
+[^10]: nd: non décelable
+[^11]: nd: non décelable
+[^12]: nd: non décelable
+[^13]: RS 817.021.23
+[^14]: RS 817.023.21
+[^15]: RS 817.022.15
+[^16]: Provenant du traitement de l’eau de baignade, sans compromettre la désinfection

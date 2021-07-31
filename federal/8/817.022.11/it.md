@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/153"
 title: "Ordinanza del DFI del 16 dicembre 2016 sull'acqua potabile e sull'acqua per piscine e docce accessibili al pubblico (OPPD)"
 short: "OPPD"
 lang: "it"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/153/20200701/it/xml/fedlex-data-admin-ch-eli-cc-2017-153-20200701-it-xml-2.xml"
+version: "2021-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/153/20210801/it/xml/fedlex-data-admin-ch-eli-cc-2017-153-20210801-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFI<br>sull’acqua potabile e sull’acqua per piscine e docce ac
 
 (OPPD)
 
-del 16 dicembre 2016 (Stato 1° luglio 2020) (Stato 1° luglio 2020)
+del 16 dicembre 2016 (Stato 1° agosto 2021)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -106,7 +106,7 @@ L’acqua destinata a entrare in contatto con il corpo umano deve soddisfare i r
 
 ###### Art. 10 Disinfettanti autorizzati
 
-<sup>1</sup> ...[^6]
+<sup>1</sup> …[^6]
 
 <sup>2</sup> Per l’acqua delle docce si applicano i requisiti concernenti i disinfettanti previsti per l’acqua potabile ai sensi dell’articolo 4 capoverso 4.
 
@@ -126,7 +126,7 @@ Gli impianti di trattamento delle acque e gli impianti per docce devono essere a
 
 <sup>1</sup> In ogni impianto di balneazione accessibile al pubblico deve esserci almeno un dipendente che dispone dell’autorizzazione prevista dall’ordinanza del DFI del 28 giugno 2005[^7] concernente l’autorizzazione speciale per la disinfezione dell’acqua negli impianti di balneazione accessibili al pubblico, ad eccezione degli impianti di balneazione con rigenerazione biologica dell’acqua.
 
-<sup>2</sup> e <sup>3</sup> ...[^8]
+<sup>2</sup> e <sup>3</sup> …[^8]
 
 # Sezione 4: Adeguamento degli allegati
 
@@ -157,9 +157,15 @@ Allegato 1
 | Posizione | Prodotto | Parametri | Valori massimi<br>UFC<sup>[^9]</sup> | Metodo di analisi di riferimento | Note |
 |---|---|---|---|---|---|
 | 1 | Acqua potabile |  |  |  |  |
-| 1.1 | alla captazione, non trattata | Germi aerobi mesofili | 100/ml | EN/ISO 6222 | Temperatura d’incubazione: 30 °C Durata dʼincubazione: 72 ore |
-| 1.2 | dopo il trattamento | Germi aerobi mesofili | 20/ml | EN/ISO 6222 | Temperatura d’incubazione: 30 °C Durata dʼincubazione: 72 ore si applica subito dopo la depurazione o il trattamento dell’acqua |
-| 1.3 | nella rete di distribuzione, trattata o non trattata | Germi aerobi mesofili | 300/ml | EN/ISO 6222 | Temperatura d’incubazione: 30 °C Durata dʼincubazione: 72 ore |
+| 1.1 | alla captazione, non trattata | Germi aerobi mesofili | 100/ml | EN/ISO 6222 | Temperatura d’incubazione: 30 °C Durata d’incubazione: 72 ore |
+|  |  | Escherichia coli | nr[^10]/100 ml | EN/ISO 9308-1 |  |
+|  |  | Enterococchi | nr/100 ml | EN/ISO 7899-2 |  |
+| 1.2 | dopo il trattamento | Germi aerobi mesofili | 20/ml | EN/ISO 6222 | Temperatura d’incubazione: 30 °C Durata d’incubazione: 72 ore si applica subito dopo la depurazione o il trattamento dell’acqua |
+|  |  | Escherichia coli | nr/100 ml | EN/ISO 9308-1 |  |
+|  |  | Enterococchi | nr/100 ml | EN/ISO 7899-2 |  |
+| 1.3 | nella rete di distribuzione, trattata o non trattata | Germi aerobi mesofili | 300/ml | EN/ISO 6222 | Temperatura d’incubazione: 30 °C Durata d’incubazione: 72 ore |
+|  |  | Escherichia coli | nr/100 ml | EN/ISO 9308-1 |  |
+|  |  | Enterococchi | nr/100 ml | EN/ISO 7899-2 |  |
 | 1.4 | nella rete di distribuzione e nell’impianto domestico | Escherichia coli Enterococchi | nr/100 ml nr/100 ml | EN/ISO 9308-1 EN/ISO 7899-2 |  |
 | 2 | Acqua potabile (trattata o non trattata) in recipienti o distributori di acqua (galloni o nella rete di distribuzione) |  |  |  |  |
 |  |  | Escherichia coli | nr/100 ml | EN/ISO 9308-1 |  |
@@ -226,7 +232,7 @@ Allegato 2
 | Perfluoroesano sulfonato (PFHxS) | 0,3 | µg/l |  |
 | Perfluoroottanoato (PFOA) | 0,5 | µg/l |  |
 | Perfluorottano sulfonato (PFOS) | 0,3 | µg/l |  |
-| Pesticidi | 0,1 | µg/l | Per «pesticidi» si intendono le sostanze attive definite all’articolo 2 capoverso 1 lettera a dell’ordinanza del DFI del 16 dicembre 2016[^10] concernente i livelli massimi di residui di antiparassitari nei o sui prodotti di origine vegetale e animale (OAOVA), nonché i metaboliti rilevanti per l’acqua potabile. Il valore massimo si applica a ogni singolo pesticida. Per quanto riguarda l’aldrina, la dieldrina, l’eptacloro e l’eptacloreposside, il valore massimo è di 0,030 µg/l. |
+| Pesticidi | 0,1 | µg/l | Per «pesticidi» si intendono le sostanze attive definite all’articolo 2 capoverso 1 lettera a dell’ordinanza del DFI del 16 dicembre 2016[^11] concernente i livelli massimi di residui di antiparassitari nei o sui prodotti di origine vegetale e animale (OAOVA), nonché i metaboliti rilevanti per l’acqua potabile. Il valore massimo si applica a ogni singolo pesticida. Per quanto riguarda l’aldrina, la dieldrina, l’eptacloro e l’eptacloreposside, il valore massimo è di 0,030 µg/l. |
 | Pesticidi (totale) | 0,5 | µg/l | Per «pesticidi» si intendono le sostanze attive definite all’articolo 2 capoverso 1 OAOVA, nonché i metaboliti rilevanti per l’acqua potabile. Per «Pesticidi (totale)» si intende l’insieme di tutti i pesticidi rilevati e quantificati nel quadro della procedura di controllo. |
 | Piombo | 10 | µg/l | Dagli impianti domestici i campioni devono essere prelevati dopo aver fatto scorrere 500 ml di acqua. |
 | Rame | 1 | mg/l | Dagli impianti domestici i campioni devono essere prelevati dopo aver fatto scorrere 500 ml di acqua. |
@@ -234,7 +240,7 @@ Allegato 2
 | Silicato | 5 | mg/l | Calcolato in silicio. |
 | Silicato | 10 | mg/l | Aggiunto, per 3 mesi al massimo, per la formazione di uno strato protettivo; calcolato in silicio. |
 | Sodio | 200 | mg/l |  |
-| Sostanze di cui all’allegato 2 dell’ordinanza del DFI del 16 dicembre 2016[^11] sui materiali e gli oggetti | LMS/20 | mg/l | I valori limite di migrazione (LMS) di queste sostanze non devono superare i valori indicati nell’allegato 2 dell’ordinanza del DFI sui materiali e gli oggetti divisi per 20 (LMS<sub>acqua</sub>=LMS<sub>derrata alimentare</sub>/20) e in ogni caso non devono superare i 0,5 mg/l espressi come carbonio organico totale (v. allegato 3, Carbonio organico totale). Tale valore (0.5 mg/l) si applica anche alle sostanze per le quali l’allegato 2 dell’ordinanza sui materiali e gli oggetti non prevede valori limite di migrazione specifica. |
+| Sostanze di cui all’allegato 2 dell’ordinanza del DFI del 16 dicembre 2016[^12] sui materiali e gli oggetti | LMS/20 | mg/l | I valori limite di migrazione (LMS) di queste sostanze non devono superare i valori indicati nell’allegato 2 dell’ordinanza del DFI sui materiali e gli oggetti divisi per 20 (LMS<sub>acqua</sub>=LMS<sub>derrata alimentare</sub>/20) e in ogni caso non devono superare i 0,5 mg/l espressi come carbonio organico totale (v. allegato 3, Carbonio organico totale). Tale valore (0.5 mg/l) si applica anche alle sostanze per le quali l’allegato 2 dell’ordinanza sui materiali e gli oggetti non prevede valori limite di migrazione specifica. |
 | Tetra- e tricloroetilene | 10 | µg/l | Totale delle concentrazioni dei parametri specificati. |
 | Tetraclorometano | 2 | µg/l |  |
 | Trialometani (totale) THM | 50 | µg/l | Somma di cloroformio, bromoformio, dibromoclorometano e bromodiclorometano. Se al termine del trattamento la concentrazione di THM non è superiore a 10 μg/l, non è necessaria un’analisi dell’acqua potabile nella rete di distribuzione. |
@@ -251,11 +257,11 @@ Allegato 3
 |---|---|---|---|
 | 1 Requisiti specifici |  |  |  |
 | Carbonio organico totale (COT) | ≤ 2 | mg/l | Nessuna variazione anomala. L’aumento della concentrazione dell’acqua che arriva nelle abitazioni non deve essere superiore a 0,5 mg C/l. |
-| Valore indicativo per la dose totale secondo l’articolo 1*a* dell’ordinanza del DFI del 16 dicembre 2016[^12] sui contaminanti |  |  |  |
+| Torbidità | ≤ 1 | NTU | Nella rete di distribuzione |
 | 2 Radioattività |  |  | Il controllo del radon, del trizio o del valore della dose totale indicativa (DTI) non è necessario se si può dimostrare, mediante un altro programma di controllo rappresentativo o indagini affidabili, che questi valori per il radon, il trizio o la DTI non sono superati. |
 | Radon | ≤100 | Bq/l |  |
 | Trizio | ≤100 | Bq/l | Livelli elevati di trizio possono indicare la presenza di altri radionuclidi artificiali. Se la concentrazione di trizio è superiore al relativo valore parametrico, occorre effettuare un’analisi volta ad accertare l’eventuale presenza di altri radionuclidi artificiali. |
-| Dose totale indicativa (DTI) | ≤0,1 | mSv/anno | Dose efficace impegnata (per un anno di ingestione) risultante da tutti i radionuclidi naturali e artificiali la cui presenza è rilevata nell’acqua potabile, a eccezione del trizio, del potassio-40, del radon e dei prodotti di disintegrazione del radon di vita breve. |
+| Valore indicativo per la dose totale secondo l’articolo 1*a* dell’ordinanza del 16 dicembre 2016[^13] sui contaminanti | ≤ 0,1 | mSv/anno | Dose efficace impegnata (per un anno di ingestione) risultante da tutti i radionuclidi naturali e artificiali la cui presenza è rilevata nell’acqua potabile, a eccezione del trizio, del potassio-40, del radon e dei prodotti di disintegrazione del radon di vita breve. |
 
 Allegato 4
 
@@ -301,7 +307,7 @@ Allegato 4
 |  | Un elettrodo in metallo comune impedisce lo sviluppo di una reazione anodica con le strutture in ferro; protezione anticorrosione |  |
 |  | Le strutture in ferro sono utilizzate come catodo per evitare un’ossidazione Utilizzo di un’altra fonte catodica. La soda caustica formata dissolve lentamente il catodo |  |
 
-## 4 El Elenco delle sostanze per il trattamento dell’acqua potabile concernente le proprietà fisico-chimiche
+## 4 Elenco delle sostanze per il trattamento dell’acqua potabile concernente le proprietà fisico-chimiche
 
 | Sostanza | Principali funzioni | Numero CAS |
 |---|---|---|
@@ -309,7 +315,7 @@ Allegato 4
 | Acidi policarbossilici | Prevenzione dell’intasamento delle membrane |  |
 | Acido acetico | Eliminazione dei nitrati | 64-19-7 |
 | Acido cloridrico | Correzione del pH, rigenerazione di scambiatori di ioni | 7647-01-0 |
-| Acido fosfonico | Prevenzione dell’intasamento delle membrane | 6419-19-8, ... |
+| Acido fosfonico | Prevenzione dell’intasamento delle membrane | 6419-19-8, … |
 | Acido solforico | Correzione del pH, rigenerazione di scambiatori di ioni | 7664-93-9 |
 | Acqua ossigenata | Ossidazione | 7722-84-1 |
 | Allumina attivata rivestita di ferro | Adsorbimento, filtrazione, eliminazione dell’arsenico | 11138-49-1 |
@@ -338,7 +344,6 @@ Allegato 4
 | Copolimero acrilico modificato con un gruppo amminico terziario | Eliminazione dell’uranio |  |
 | Copolimero stirene-divinilbenzene con gruppi di trialchilammonio | Eliminazione dell’uranio e di nitrato |  |
 | Copolimero stirene-divinilbenzene con gruppi imminodiacetici | Eliminazione del nichel | 135620-93-8 |
-| Diossido di carbonio | Correzione della durezza, correzione del pH | 124-38-9 |
 | Diossido di manganese | Demanganizzazione | 1313-13-9 |
 | Diossido di manganese, calcare rivestito | Deferrizzazione, demanganizzazione ed eliminazione del solfuro di idrogeno. |  |
 | Dolomite | Correzione della durezza, correzione del pH, eliminazione di particelle, deferrizzazione e demanganizzazione | 83897-84-1 |
@@ -375,7 +380,7 @@ Allegato 4
 | Pietra pomice | Filtrazione, eliminazione di particelle | 1332-09-8 |
 | Poliacrilammide | Flocculazione | 9003-05-08 |
 | Poliammide (PA) | Filtrazione |  |
-| Policloruro di alluminio | Flocculazione, precipitazione | 1327-41-9, ... |
+| Policloruro di alluminio | Flocculazione, precipitazione | 1327-41-9, … |
 | Polietersulfone (PES) | Filtrazione |  |
 | Polipiperazina | Filtrazione |  |
 | Polisolfonammide | Filtrazione |  |
@@ -495,7 +500,7 @@ Allegato 6
 |  |  | pH | 6,0 | 9,0 |
 |  |  | Visibilità/ limpidità | > 2,0 m, su tutto il fondo |  |
 | 5 | Acqua per impianti per docce |  |  |  |
-|  | Sono ammessi i disinfettanti di cui all’allegato 4 cifra 4 e con i relativi valori massimi di cui all’allegato 2. |  |  |  |
+|  | Sono ammessi i disinfettanti di cui all’allegato 4 numero 5 e con i relativi valori massimi di cui all’allegato 2. |  |  |  |
 
 Allegato 7
 
@@ -506,7 +511,7 @@ Allegato 7
 | Posizione | Categoria | Criteri di analisi | Valori massimi |
 |---|---|---|---|
 | 1 | Acqua per stabilimenti accessibili al pubblico |  |  |
-|  | Tutti gli stabilimenti | Bromato | 0,2 mg/l[^13] |
+|  | Tutti gli stabilimenti | Bromato | 0,2 mg/l[^14] |
 |  | Tutti gli stabilimenti | Clorato | 10 mg/l |
 |  | Tutti gli stabilimenti | Ozono | 0,02 mg/l |
 |  | Piscine all’aperto | Urea | 3 mg/l |
@@ -530,7 +535,8 @@ Allegato 7
 [^7]: RS 814.812.31
 [^8]: Abrogati dal n. I dell’O del DFI del 27 mag. 2020, con effetto dal 1° lug. 2020 (RU 2020 2287).
 [^9]: UFC: Unità formanti colonia
-[^10]: RS 817.023.21
+[^10]: nr: non rilevato
 [^11]: RS 817.023.21
-[^12]: RS 817.022.15
-[^13]: Proveniente dal trattamento dell’acqua per piscine, senza compromettere la disinfezione.
+[^12]: RS 817.023.21
+[^13]: RS 817.022.15
+[^14]: Proveniente dal trattamento dell’acqua per piscine, senza compromettere la disinfezione.
