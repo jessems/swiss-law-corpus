@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "213.12"
 title: "Verordnung über den Volksschulunterricht"
 lang: "de"
-version: "2018-08-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/213.12/versions/2422/show_as_json"
+version: "2021-08-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/213.12/versions/3337/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15096"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über den Volksschulunterricht
 
 (VVU)
 
-vom 11.06.1996 (Stand 01.08.2018)
+vom 11.06.1996 (Stand 01.08.2021)
 
 Landammann und Regierung des Kantons St.Gallen
 
@@ -54,10 +54,21 @@ als Verordnung:[^2]
 
 ###### Art. 4 Zeugnis
 
-<sup>1</sup> Im Zeugnis wird je Unterrichtsbereich:
+<sup>1</sup> Im Zeugnis wird je Fach die Leistung mit ganzen und halben Noten beurteilt. Es gelten folgende Notenwerte: 6 (sehr gut), 5 (gut), 4 (genügend), 3 (ungenügend), 2 (schwach) und 1 (sehr schwach).\*
 
-- a)\* die Leistung mit ganzen und halben Noten beurteilt, wobei folgende Notenwerte gelten: 6 (sehr gut), 5 (gut), 4 (genügend), 3 (ungenügend), 2 (schwach) und 1 (sehr schwach);
-- b) die Arbeitshaltung ohne Note (normal) oder mit den Noten 6 (ausserordentlich gut), 4 (nicht immer befriedigend) oder 3 (mangelhaft) bewertet. Halbe Noten sind nicht zulässig.
+- a)\* …
+- b)\* …
+
+<sup>1<sup>bis</sup></sup> Das Arbeits-, Lern- und Sozialverhalten wird im Beurteilungsgespräch bewertet, insbesondere nach folgenden Kriterien:\*
+
+- a) Lernbereitschaft;
+- b) Eigeninitiative;
+- c) Selbständigkeit;
+- d) Selbstreflexion;
+- e) Belastbarkeit;
+- f) Umgangsformen;
+- g) Kommunikation;
+- h) Zusammenarbeit.
 
 <sup>2</sup> Das Betragen kann durch Anmerkung einer schriftlichen Beanstandung[^6] im Zeugnis bewertet werden.\*
 
@@ -268,7 +279,11 @@ nGS 43–88
 |---|---|---|---|---|
 | Erlass | Grunderlass | 43–88 | 11.06.1996 | 01.08.1996 |
 | Art. 3<sup>bis</sup> | eingefügt | 43-87 | 30.10.2007 | *keine Angabe* |
+| Art. 4, Abs. 1 | geändert | 2022-019 | 29.03.2022 | 01.08.2021 |
 | Art. 4, Abs. 1, a) | geändert | 2017-057 | 12.09.2017 | 01.08.2017 |
+| Art. 4, Abs. 1, a) | aufgehoben | 2022-019 | 29.03.2022 | 01.08.2021 |
+| Art. 4, Abs. 1, b) | aufgehoben | 2022-019 | 29.03.2022 | 01.08.2021 |
+| Art. 4, Abs. 1<sup>bis</sup> | eingefügt | 2022-019 | 29.03.2022 | 01.08.2021 |
 | Art. 4, Abs. 2 | geändert | 2017-057 | 12.09.2017 | 01.08.2017 |
 | Art. 6 | geändert | 41-46 | 23.05.2006 | *keine Angabe* |
 | Art. 6 | aufgehoben | 2015-020 | 03.02.2015 | 01.01.2015 |
@@ -351,6 +366,10 @@ nGS 43–88
 | 19.06.2018 | 01.08.2018 | Art. 11<sup>bis</sup>, Abs. 2, b) | eingefügt | 2018-051 |
 | 19.06.2018 | 01.08.2018 | Art. 11<sup>ter</sup>, Abs. 1, b) | geändert | 2018-051 |
 | 19.06.2018 | 01.08.2018 | Art. 11<sup>ter</sup>, Abs. 3 | geändert | 2018-051 |
+| 29.03.2022 | 01.08.2021 | Art. 4, Abs. 1 | geändert | 2022-019 |
+| 29.03.2022 | 01.08.2021 | Art. 4, Abs. 1, a) | aufgehoben | 2022-019 |
+| 29.03.2022 | 01.08.2021 | Art. 4, Abs. 1, b) | aufgehoben | 2022-019 |
+| 29.03.2022 | 01.08.2021 | Art. 4, Abs. 1<sup>bis</sup> | eingefügt | 2022-019 |
 
 [^1]: sGS 213.1.
 [^2]: Abgekürzt VVU. nGS 31–73; nGS 40–35; nGS 42–106; nGS 43–88. Im Amtsblatt veröffentlicht am 8. Juli 1996, ABl 1996, 1547; in Vollzug ab 1. August 1996.
