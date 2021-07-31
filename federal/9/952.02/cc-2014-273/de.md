@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2014/273"
 title: "Verordnung vom 30. April 2014 über die Banken und Sparkassen (Bankenverordnung, BankV)"
 short: "BankV"
 lang: "de"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/273/20200101/de/xml/fedlex-data-admin-ch-eli-cc-2014-273-20200101-de-xml-1.xml"
+version: "2021-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/273/20210801/de/xml/fedlex-data-admin-ch-eli-cc-2014-273-20210801-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Banken und Sparkassen
 
 (Bankenverordnung, BankV)
 
-vom 30. April 2014 (Stand am 1. Januar 2020)
+vom 30. April 2014 (Stand am 1. August 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -43,7 +43,7 @@ Diese Verordnung regelt namentlich:
 
 ###### Art. 2 Banken (Art. 1 Abs. 1 BankG)
 
-<sup>1</sup> …[^3]
+<sup>1</sup> ...[^3]
 
 <sup>2</sup>
 
@@ -64,17 +64,17 @@ Körperschaften und Anstalten des öffentlichen Rechts sowie Kassen, für die ei
 
 Die Funktionen einer Gruppengesellschaft sind für die bewilligungspflichtigen Tätigkeiten wesentlich, wenn sie notwendig sind für die Weiterführung wichtiger Geschäftsprozesse, namentlich in den Bereichen Liquiditätsmanagement, Tresorerie, Risikomanagement, Stammdatenverwaltung und Rechnungswesen, Personal, Informationstechnologie, Handel und Abwicklung sowie Recht und Compliance.
 
-###### Art. 4 Finanzbereich (Art. 3c Abs. 1 Bst. b BankG)
+###### Art. 4 Finanzbereich (Art. 1a, 1b Abs. 1 und 3c Abs. 1 Bst. b BankG)[^9]
 
 <sup>1</sup>
 
 Im Finanzbereich tätig ist, wer:
 
-- a. Finanzdienstleistungen erbringt oder vermittelt, insbesondere für sich selbst oder für Dritte das Einlagen- oder Kreditgeschäft, den Effektenhandel, das Kapitalanlagegeschäft oder die Vermögensverwaltung betreibt;
+- a.[^10] Dienstleistungen für Finanzgeschäfte erbringt oder vermittelt, insbesondere für sich selbst oder für Dritte das Einlagen- oder Kreditgeschäft, den Effektenhandel, das Kapitalanlagegeschäft oder die Vermögensverwaltung betreibt oder kryptobasierte Vermögenswerte nach Artikel 5*a* entgegennimmt;
 - b. qualifizierte Beteiligungen überwiegend an im Finanzbereich tätigen Unternehmen hält (Holdinggesellschaft); oder
-- c.[^9] eine wesentliche Gruppengesellschaft nach Artikel 3*a* ist.
+- c.[^11] eine wesentliche Gruppengesellschaft nach Artikel 3*a* ist.
 
-<sup>2</sup> Die Tätigkeit der Versicherungsunternehmen (Versicherungsbereich) wird der Tätigkeit im Finanzbereich gleichgestellt, sofern diese Verordnung oder die Eigenmittelverordnung vom 1. Juni 2012[^10] (ERV) für diese Unternehmen keine abweichenden Regelungen vorsieht.
+<sup>2</sup> Die Tätigkeit der Versicherungsunternehmen (Versicherungsbereich) wird der Tätigkeit im Finanzbereich gleichgestellt, sofern diese Verordnung oder die Eigenmittelverordnung vom 1. Juni 2012[^12] (ERV) für diese Unternehmen keine abweichenden Regelungen vorsieht.
 
 ###### Art. 5 Publikumseinlagen (Art. 1 Abs. 2 BankG)
 
@@ -100,52 +100,72 @@ Nicht als Publikumseinlagen gelten Einlagen:
 Nicht als Einlagen gelten:
 
 - a. Gelder, die eine Gegenleistung aus einem Vertrag auf Übertragung des Eigentums oder aus einem Dienstleistungsvertrag darstellen oder als Sicherheitsleistung übertragen werden;
-- b.[^11]
-  Anleihensobligationen und andere vereinheitlichte und massenweise ausgegebene Schuldverschreibungen oder nicht verurkundete Rechte mit gleicher Funktion (Wertrechte), wenn die Gläubigerinnen und Gläubiger zum Zeitpunkt des Angebots in einer der Formen nach Artikel 64 Absatz 3 des Finanzdienstleistungsgesetzes vom 15. Juni 2018[^12] Aufschluss erhalten über:
+- b.[^13]
+  Anleihensobligationen und andere vereinheitlichte und massenweise ausgegebene Schuldverschreibungen oder nicht verurkundete Rechte mit gleicher Funktion (Wertrechte), wenn die Gläubigerinnen und Gläubiger zum Zeitpunkt des Angebots in einer der Formen nach Artikel 64 Absatz 3 des Finanzdienstleistungsgesetzes vom 15. Juni 2018[^14] (FIDLEG) Aufschluss erhalten über:[^15]
   - 1. den Namen, den Sitz und den in einer kurzen Umschreibung dargelegten Zweck des Emittenten,
   - 2. den Zinssatz, den Ausgabepreis, die Zeichnungsfrist, das Liberierungsdatum, die Laufzeit und die Rückzahlungsbedingungen,
   - 3. die letzte Jahresrechnung und Konzernrechnung mit dem Revisionsbericht und, wenn der Bilanzstichtag mehr als sechs Monate zurückliegt, über die Zwischenabschlüsse, soweit vorhanden, des Emittenten und des Sicherheitengebers,
   - 4. die bestellten Sicherheiten,
   - 5. die Vertretung der Anleihensgläubiger, soweit in den Anlagebedingungen enthalten;
-- c.[^13]
-  Habensaldi auf Kundenkonti von Effekten- oder Edelmetallhändlern, Vermögensverwaltern oder ähnlichen Unternehmen, die einzig der Abwicklung von Kundengeschäften dienen, wenn:
-  - 1. dafür kein Zins bezahlt wird, und
-  - 2. sofern es sich nicht um Kundenkonti von Effektenhändlern handelt: die Abwicklung innert 60 Tagen erfolgt;
-- d. Gelder, deren Entgegennahme in einem untrennbaren Zusammenhang mit einem Lebensversicherungsvertrag, der beruflichen Vorsorge oder anderen anerkannten Vorsorgeformen nach Artikel 82 des Bundesgesetzes vom 25. Juni 1982[^14] über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge steht;
+- c.[^16]
+  nicht verzinste und einzig der Abwicklung von Kundengeschäften dienende Habensaldi auf Kundenkonti:
+  - 1. von Edelmetallhändlern, Vermögensverwaltern oder ähnlichen Unternehmen, sofern die Abwicklung innert 60 Tagen erfolgt, oder
+  - 2. von Wertpapierhäusern oder von Handelssystemen für Distributed Ledger Technology-Effekten (DLT-Handelssystemen) nach Artikel 73*a* des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015[^17] (FinfraG);
+- d. Gelder, deren Entgegennahme in einem untrennbaren Zusammenhang mit einem Lebensversicherungsvertrag, der beruflichen Vorsorge oder anderen anerkannten Vorsorgeformen nach Artikel 82 des Bundesgesetzes vom 25. Juni 1982[^18] über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge steht;
 - e. Gelder, die in geringem Umfang einem Zahlungsmittel oder Zahlungssystem zugeführt werden und einzig dem künftigen Bezug von Waren oder Dienstleistungen dienen und für die kein Zins bezahlt wird;
 - f. Gelder, deren Rückzahlung und Verzinsung durch eine Bank garantiert werden (Ausfallgarantie).
 
-###### Art. 6[^15] Gewerbsmässigkeit
+###### Art. 5a[^19] Kryptobasierte Vermögenswerte im Sinne von Artikel 1b Absatz 1 BankG (Art. 1b Abs. 1 BankG)
 
-<sup>1</sup> Gewerbsmässig im Sinne des BankG handelt, wer dauernd mehr als 20 Publikumseinlagen entgegennimmt oder sich öffentlich zur Entgegennahme von Publikumseinlagen empfiehlt, selbst wenn daraus weniger als 20 Einlagen resultieren.
+<sup>1</sup> Kryptobasierte Vermögenswerte im Sinne von Artikel 1*b* Absatz 1 Buchstabe a BankG sind Vermögenswerte nach Artikel 16 Ziffer 1<sup>bis</sup> Buchstabe b BankG (sammelverwahrte kryptobasierte Vermögenswerte), die tatsächlich oder nach der Absicht des Organisators oder Herausgebers in einem erheblichen Umfang als Zahlungsmittel für den Erwerb von Waren oder Dienstleistungen oder der Geld- oder Wertübertragung dienen.
 
 <sup>2</sup>
 
-Nicht gewerbsmässig im Sinne des BankG handelt, wer dauernd mehr als 20 Publikumseinlagen entgegennimmt oder sich öffentlich dafür empfiehlt, wenn er:
+Nicht als kryptobasierte Vermögenswerte nach Absatz 1 gelten Vermögenswerte:
 
-- a. Publikumseinlagen von gesamthaft höchstens 1 Million Franken entgegennimmt;
+- a.
+  die als nicht verzinste und einzig der Abwicklung von Kundengeschäften dienende Habensaldi auf Kundenkonti gehalten werden:
+  - 1. von Edelmetallhändlern, Vermögensverwaltern oder ähnlichen Unternehmen, sofern die Abwicklung innert 60 Tagen erfolgt, oder
+  - 2. von Wertpapierhäusern oder von DLT-Handelssystemen;
+- b. von in- und ausländischen Banken oder anderen staatlich beaufsichtigten Unternehmen;
+- c. von institutionellen Anlegern mit professioneller Tresorerie.
+
+###### Art. 6[^20] Gewerbsmässigkeit
+
+<sup>1</sup>
+
+Gewerbsmässig im Sinne des BankG handelt, wer:
+
+- a. dauernd mehr als 20 Publikumseinlagen oder sammelverwahrte kryptobasierte Vermögenswerte entgegennimmt; oder
+- b. sich öffentlich zur Entgegennahme von Publikumseinlagen oder sammelverwahrten kryptobasierten Vermögenswerten empfiehlt, selbst wenn in der Folge weniger als 20 Publikumseinlagen oder kryptobasierte Vermögenswerte entgegengenommen werden.[^21]
+
+<sup>2</sup>
+
+Nicht gewerbsmässig im Sinne des BankG handelt, wer dauernd mehr als 20 Publikumseinlagen oder sammelverwahrte kryptobasierte Vermögenswerte entgegennimmt oder sich öffentlich dafür empfiehlt, wenn er:[^22]
+
+- a.[^23] Publikumseinlagen oder sammelverwahrte kryptobasierte Vermögenswerte von gesamthaft höchstens 1 Million Franken entgegennimmt;
 - b. kein Zinsdifferenzgeschäft betreibt; und
 - c.
   die Einlegerinnen und Einleger, bevor sie die Einlage tätigen, schriftlich oder in einer anderen Form, die den Nachweis durch Text ermöglicht, darüber informiert, dass:
   - 1. er von der FINMA nicht beaufsichtigt wird, und
-  - 2. die Einlage nicht von der Einlagensicherung erfasst wird.[^16]
+  - 2. die Einlage nicht von der Einlagensicherung erfasst wird.[^24]
 
-<sup>3</sup> …[^17]
+<sup>3</sup> ...[^25]
 
 <sup>4</sup> Wird der Schwellenwert nach Absatz 2 Buchstabe a überschritten, so muss dies innerhalb von 10 Tagen der FINMA gemeldet und ihr innerhalb von 30 Tagen ein Bewilligungsgesuch nach den Vorschriften des BankG eingereicht werden. Die FINMA kann, sofern es der Schutzzweck des BankG gebietet, der Gesuchstellerin oder dem Gesuchsteller untersagen, bis zum Entscheid über das Bewilligungsgesuch weitere Publikumseinlagen entgegenzunehmen.
 
-###### Art. 7 Werbung (Art. 1 Abs. 2, 6a Abs. 3 BankG)
+###### Art. 7[^26] Werbung (Art. 1 Abs. 2 und 6a Abs. 3 BankG)
 
-Wem es untersagt ist, gewerbsmässig Publikumseinlagen entgegenzunehmen, der darf auf keine Art und Weise dafür Werbung treiben.
+Wem es untersagt ist, gewerbsmässig Publikumseinlagen oder sammelverwahrte kryptobasierte Vermögenswerte entgegenzunehmen, der darf auf keine Art und Weise dafür Werbung treiben.
 
-###### Art. 7a[^18] Informationspflicht der Personen nach Artikel 1b BankG (Art. 1b BankG)
+###### Art. 7a[^27] Informationspflicht der Personen nach Artikel 1b BankG (Art. 1b BankG)
 
 <sup>1</sup>
 
 Personen nach Artikel 1*b* BankG informieren ihre Kundinnen und Kunden schriftlich oder in einer anderen Form, die den Nachweis der Information durch Text ermöglicht:
 
 - a. über die mit ihrem Geschäftsmodell, ihren Dienstleistungen und den verwendeten Technologien verbundenen Risiken;
-- b. darüber, dass für die Publikumseinlagen keine Einlagensicherung nach dem dreizehnten Abschnitt des BankG besteht.
+- b.[^28] darüber, dass für die Publikumseinlagen oder die sammelverwahrten kryptobasierten Vermögenswerte keine Einlagensicherung nach dem dreizehnten Abschnitt des BankG besteht.
 
 <sup>2</sup> Die Kundinnen und Kunden sind so zu informieren, dass ihnen vor Vertragsschluss genügend Zeit bleibt, um die Informationen mit Blick auf den Vertragsschluss zu verstehen.
 
@@ -155,11 +175,18 @@ Personen nach Artikel 1*b* BankG informieren ihre Kundinnen und Kunden schriftli
 
 <sup>5</sup> Als dauerhafter Datenträger gilt Papier und jedes andere Medium, das die Speicherung und unveränderte Wiedergabe einer Information ermöglicht.
 
+###### Art. 7b[^29] Vertretungen (Art. 2 BankG)
+
+Die Vertretung einer ausländischen Bank, die Finanzdienstleistungen nach Artikel 3 Buchstabe c FIDLEG[^30] erbringt, muss:
+
+- a. die Bestimmungen des FIDLEG einhalten;
+- b. ihre Kundenberaterinnen und -berater in ein Beraterregister nach Artikel 28 FIDLEG eintragen lassen, wenn diese ihre Dienstleistungen in der Schweiz nicht ausschliesslich gegenüber professionellen oder institutionellen Kunden nach Artikel 4 FIDLEG erbringen.
+
 # 2. Kapitel: Bewilligungen
 
-## 1. Abschnitt: Angaben zu Personen und Beteiligten im Bewilligungsgesuch und Änderung von Tatsachen[^19]
+## 1. Abschnitt: Angaben zu Personen und Beteiligten im Bewilligungsgesuch und Änderung von Tatsachen[^31]
 
-###### Art. 8 Angaben zu Personen und Beteiligten (Art. 1b und 3 Abs. 2 Bst. c und c<sup>bis</sup>, Abs. 5 und 6 BankG)[^20]
+###### Art. 8 Angaben zu Personen und Beteiligten (Art. 1b und 3 Abs. 2 Bst. c und c<sup>bis</sup>, Abs. 5 und 6 BankG)[^32]
 
 <sup>1</sup>
 
@@ -180,17 +207,17 @@ Das Gesuch um Bewilligung für eine neue Bank oder Person nach Artikel 1*b* Bank
 
 <sup>2</sup> Personen, die eine qualifizierte Beteiligung besitzen, müssen der FINMA eine Erklärung abgeben, ob sie die Beteiligung für eigene Rechnung oder treuhänderisch für Dritte halten und ob sie für diese Beteiligung Optionen oder ähnliche Rechte eingeräumt haben.
 
-###### Art. 8a[^21] Änderung von Tatsachen (Art. 1b und 3 Abs. 1, 2 und 3 BankG)
+###### Art. 8a[^33] Änderung von Tatsachen (Art. 1b und 3 Abs. 1, 2 und 3 BankG)
 
 <sup>1</sup> Banken und Personen nach Artikel 1*b* BankG melden der FINMA jegliche Änderung von Tatsachen, die der Bewilligung zugrunde liegen.
 
 <sup>2</sup> Sind die Änderungen von wesentlicher Bedeutung, so ist für die Weiterführung der Tätigkeit vorgängig die Bewilligung der FINMA einzuholen.
 
-## 2. Abschnitt: Organisation der Banken[^22]
+## 2. Abschnitt: Organisation der Banken[^34]
 
 ###### Art. 9 Geschäftsbereich (Art. 3 Abs. 2 Bst. a BankG)
 
-<sup>1</sup> Die Bank muss ihren Geschäftsbereich in den Statuten, den Gesellschaftsverträgen oder den Reglementen sachlich und geografisch genau umschreiben.[^23]
+<sup>1</sup> Die Bank muss ihren Geschäftsbereich in den Statuten, den Gesellschaftsverträgen oder den Reglementen sachlich und geografisch genau umschreiben.[^35]
 
 <sup>2</sup> Der Geschäftsbereich und dessen geografische Ausdehnung müssen den finanziellen Möglichkeiten sowie der Verwaltungsorganisation entsprechen.
 
@@ -206,13 +233,13 @@ Die Bank muss tatsächlich von der Schweiz aus geleitet werden. Vorbehalten blei
 
 <sup>3</sup> Die FINMA kann in besonderen Fällen einer Bank eine Ausnahme bewilligen und diese an Bedingungen knüpfen.
 
-###### Art. 12 Funktionentrennung und Risikomanagement (Art. 3 Abs. 2 Bst. a, 3f und 3g BankG)[^24]
+###### Art. 12 Funktionentrennung und Risikomanagement (Art. 3 Abs. 2 Bst. a, 3f und 3g BankG)[^36]
 
 <sup>1</sup> Die Bank sorgt für eine wirksame betriebsinterne Trennung von Kreditgeschäft, Handel, Vermögensverwaltung und Abwicklung. Die FINMA kann in begründeten Einzelfällen Ausnahmen gestatten oder die Trennung weiterer Funktionen anordnen.
 
 <sup>2</sup> Die Bank regelt die Grundzüge des Risikomanagements sowie die Zuständigkeit und das Verfahren für die Bewilligung von mit Risiko verbundenen Geschäften in einem Reglement oder in internen Richtlinien. Sie muss insbesondere Markt-, Kredit-, Ausfall-, Abwicklungs-, Liquiditäts- und Imagerisiken sowie operationelle und rechtliche Risiken erfassen, begrenzen und überwachen.
 
-<sup>2bis</sup> Die Bank stellt auf Stufe Einzelinstitut und Gruppe sicher, dass neue Verträge oder Änderungen an bestehenden Verträgen, die ausländischem Recht unterstehen oder einen ausländischen Gerichtsstand vorsehen, nur vereinbart werden, sofern die Gegenpartei einen Aufschub der Beendigung von Verträgen nach Artikel 30*a* BankG anerkennt.[^25]
+<sup>2bis</sup> Die Bank stellt auf Stufe Einzelinstitut und Gruppe sicher, dass neue Verträge oder Änderungen an bestehenden Verträgen, die ausländischem Recht unterstehen oder einen ausländischen Gerichtsstand vorsehen, nur vereinbart werden, sofern die Gegenpartei einen Aufschub der Beendigung von Verträgen nach Artikel 30*a* BankG anerkennt.[^37]
 
 <sup>3</sup> Die interne Dokumentation der Bank über die Beschlussfassung und Überwachung der mit Risiko verbundenen Geschäfte ist so auszugestalten, dass sie der Prüfgesellschaft erlaubt, sich ein zuverlässiges Urteil über die Geschäftstätigkeit zu bilden.
 
@@ -230,7 +257,7 @@ Die Bank muss tatsächlich von der Schweiz aus geleitet werden. Vorbehalten blei
 
 Die Privatbankiers haben die erforderlichen organisatorischen Bestimmungen in den Gesellschaftsvertrag oder in ein Reglement aufzunehmen.
 
-## 2a. Abschnitt:[^26] Organisation der Personen nach Artikel 1b BankG
+## 2a. Abschnitt:[^38] Organisation der Personen nach Artikel 1b BankG
 
 ###### Art. 14a Rechtsform, Sitz und tatsächliche Verwaltung (Art. 1b und 3 Abs. 2 Bst. d BankG)
 
@@ -283,11 +310,11 @@ Die FINMA kann im Einzelfall Personen nach Artikel 1*b* BankG Erleichterungen vo
 - a. einen Bruttoertrag von weniger als 1,5 Millionen Franken erzielen;
 - b. den Nachweis erbringen, dass sie über ein Geschäftsmodell mit geringen Risiken verfügen.
 
-###### Art. 14f Verwahren der Publikumseinlagen (Art. 1b Abs. 3 Bst. b BankG)
+###### Art. 14f Verwahren der Publikumseinlagen und kryptobasierten Vermögenswerte[^39] (Art. 1b Abs. 3 Bst. b BankG)
 
 <sup>1</sup>
 
-Personen nach Artikel 1*b* BankG müssen die entgegengenommenen Publikumseinlagen:
+Personen nach Artikel 1*b* BankG müssen die entgegengenommenen Publikumseinlagen und sammelverwahrten kryptobasierten Vermögenswerte:[^40]
 
 - a. getrennt von den eigenen Mitteln verwahren; oder
 - b. in ihren Büchern so erfassen, dass diese jederzeit separat von den eigenen Mitteln ausgewiesen werden können; in diesem Fall müssen sie eine ordentliche Revision nach Artikel 727 OR durchführen.
@@ -297,11 +324,18 @@ Personen nach Artikel 1*b* BankG müssen die entgegengenommenen Publikumseinlage
 Die Publikumseinlagen können gehalten werden:
 
 - a. als Sichteinlage bei einer Bank oder einer Person nach Artikel 1*b* BankG;
-- b. als qualitativ hochwertige, liquide Aktiva der Kategorie 1 gemäss Artikel 15*a* der Liquiditätsverordnung vom 30. November 2012[^27] (LiqV).
+- b. als qualitativ hochwertige, liquide Aktiva der Kategorie 1 gemäss Artikel 15*a* der Liquiditätsverordnung vom 30. November 2012[^41] (LiqV).
 
 <sup>3</sup> Sie sind in derjenigen Währung zu halten, in der die jeweiligen Rückforderungsansprüche der Kundinnen und Kunden bestehen.
 
-<sup>4</sup> Soweit Vermögenswerte, die auf elektronischer Verschlüsselung basieren, als Publikumseinlagen gelten, müssen sie in der Form gehalten werden, in der sie entgegengenommen wurden.
+<sup>4</sup>
+
+Kryptobasierte Vermögenswerte müssen wie folgt gehalten werden:
+
+- a. in der Schweiz;
+- b. in der Form, in der sie entgegengenommen wurden.[^42]
+
+<sup>5</sup> Die FINMA kann in begründeten Einzelfällen Ausnahmen von der Pflicht nach Absatz 4 Buchstabe a gewähren.[^43]
 
 ###### Art. 14g Interessenkonflikte (Art. 1b BankG)
 
@@ -317,9 +351,9 @@ Die Publikumseinlagen können gehalten werden:
 
 <sup>2</sup> Bei Sacheinlagegründungen ist der Wert der eingebrachten Aktiven und der Umfang der Passiven durch eine zugelassene Prüfgesellschaft zu überprüfen.
 
-###### Art. 16 Mindestkapital bei Umwandlung eines Unternehmens in eine Bank (Art. 3 Abs. 2 Bst. b BankG)[^28]
+###### Art. 16 Mindestkapital bei Umwandlung eines Unternehmens in eine Bank (Art. 3 Abs. 2 Bst. b BankG)[^44]
 
-<sup>1</sup> Wird ein Unternehmen in eine Bank umgewandelt, so darf das voll einbezahlte Kapital weniger als 10 Millionen Franken betragen, wenn das harte Kernkapital nach Artikel 21 ERV[^29] in Berücksichtigung der Korrekturen nach den Artikeln 31–40 ERV diesen Betrag erreicht. Die FINMA entscheidet darüber im Einzelfall.
+<sup>1</sup> Wird ein Unternehmen in eine Bank umgewandelt, so darf das voll einbezahlte Kapital weniger als 10 Millionen Franken betragen, wenn das harte Kernkapital nach Artikel 21 ERV[^45] in Berücksichtigung der Korrekturen nach den Artikeln 31–40 ERV diesen Betrag erreicht. Die FINMA entscheidet darüber im Einzelfall.
 
 <sup>2</sup> Auf Sacheinlagen ist Artikel 15 Absatz 2 sinngemäss anwendbar.
 
@@ -331,13 +365,13 @@ In besonderen Fällen kann die FINMA Ausnahmen von den Mindestkapitalvorschrifte
 - b. die zentrale Organisation nach Buchstabe a und die ihr angeschlossenen Banken die Vorschriften über die Eigenmittel und die Risikoverteilung auf konsolidierter Basis erfüllen; und
 - c. die Leitung der zentralen Organisation nach Buchstabe a den angeschlossenen Banken verbindliche Weisungen erteilen kann.
 
-###### Art. 17a[^30] Mindestkapital von Personen nach Artikel 1b BankG (Art. 1b Abs. 3 Bst. c und 3 Abs. 2 Bst. b BankG)
+###### Art. 17a[^46] Mindestkapital von Personen nach Artikel 1b BankG (Art. 1b Abs. 3 Bst. c und 3 Abs. 2 Bst. b BankG)
 
-<sup>1</sup> Das Mindestkapital von Personen nach Artikel 1*b* BankG beträgt 3 Prozent der entgegengenommenen Publikumseinlagen gemäss Artikel 5, jedoch mindestens 300 000 Franken. Es muss voll einbezahlt sein und ist dauernd zu halten. Es darf nicht den qualifiziert Beteiligten oder diesen nahestehenden natürlichen oder juristischen Personen ausgeliehen oder in Beteiligungen investiert werden, die von diesen beherrscht werden.
+<sup>1</sup> Das Mindestkapital von Personen nach Artikel 1*b* BankG beträgt 3 Prozent der entgegengenommenen Publikumseinlagen und der entgegengenommenen sammelverwahrten kryptobasierten Vermögenswerte, jedoch mindestens 300 000 Franken. Es muss voll einbezahlt sein und ist dauernd zu halten. Es darf nicht den qualifiziert Beteiligten oder diesen nahestehenden natürlichen oder juristischen Personen ausgeliehen oder in Beteiligungen investiert werden, die von diesen beherrscht werden.[^47]
 
 <sup>2</sup> Die FINMA regelt die Einzelheiten und kann im Einzelfall höhere Anforderungen an das Mindestkapital stellen, wenn dies aufgrund der mit dem Geschäft verbundenen Risiken als geboten erscheint.
 
-<sup>3</sup> Die Bestimmungen der ERV[^31] und der LiqV[^32] finden keine Anwendung auf Personen nach Artikel 1*b* BankG.
+<sup>3</sup> Die Bestimmungen der ERV[^48] und der LiqV[^49] finden keine Anwendung auf Personen nach Artikel 1*b* BankG.
 
 ## 4. Abschnitt: Grenzüberschreitende Sachverhalte
 
@@ -415,7 +449,7 @@ Bei der konsolidierten Aufsicht prüft die FINMA namentlich, ob die Finanzgruppe
 
 <sup>2</sup> Die FINMA kann für die konsolidierte Aufsicht über Finanzkonglomerate von Absatz 1 abweichen, um den Besonderheiten der Tätigkeit im Versicherungsbereich Rechnung zu tragen.
 
-###### Art. 24a[^33] Personen nach Artikel 1b BankG (Art. 1b BankG)
+###### Art. 24a[^50] Personen nach Artikel 1b BankG (Art. 1b BankG)
 
 <sup>1</sup> Bilden mehrere Personen nach Artikel 1*b* BankG eine Gruppe nach Artikel 22, so ist der Schwellenwert von 100 Millionen Franken für Publikumseinlagen nach Artikel 1*b* BankG über die ganze Gruppe zu berechnen.
 
@@ -438,7 +472,7 @@ Die Bank erstellt eine Jahresrechnung. Darin stellt sie ihre wirtschaftliche Lag
 
 <sup>2</sup>
 
-Im statutarischen Einzelabschluss True and Fair View sind die Bestimmungen des OR[^34] zu folgenden Gegenständen nicht anwendbar:
+Im statutarischen Einzelabschluss True and Fair View sind die Bestimmungen des OR[^51] zu folgenden Gegenständen nicht anwendbar:
 
 - a. zur Vornahme von zusätzlichen Abschreibungen und Wertberichtigungen sowie zum Verzicht auf Auflösung nicht mehr begründeter Abschreibungen und Wertberichtigungen (Art. 960*a* Abs. 4 OR);
 - b. zur Bildung von Rückstellungen für Sanierungen von Sachanlagen und für die Sicherung des dauernden Gedeihens des Unternehmens (Art. 960*e* Abs. 3 Ziff. 2 und 4 OR);
@@ -458,7 +492,7 @@ Artikel 962 Absatz 1 Ziffer 2 OR findet keine Anwendung für Genossenschaften, s
 
 ###### Art. 26 Grundlagen und Grundsätze (Art. 6 Abs. 3, 6b Abs. 1 BankG)
 
-<sup>1</sup> Die Grundlagen für die Erstellung der Jahresrechnung sind die Annahme der Fortführung (Art. 958*a* OR[^35]) sowie die zeitliche und sachliche Abgrenzung (Art. 958*b* Abs. 1 OR).
+<sup>1</sup> Die Grundlagen für die Erstellung der Jahresrechnung sind die Annahme der Fortführung (Art. 958*a* OR[^52]) sowie die zeitliche und sachliche Abgrenzung (Art. 958*b* Abs. 1 OR).
 
 <sup>2</sup>
 
@@ -476,7 +510,7 @@ Die Jahresrechnung folgt insbesondere den Grundsätzen der:
 
 ###### Art. 27 Bewertung und Erfassung (Art. 6 Abs. 3, 6b Abs. 1 und 3 BankG)
 
-<sup>1</sup> Aktiven werden in der Regel zum Anschaffungswert abzüglich Abschreibungen oder Wertberichtigungen bilanziert und Verbindlichkeiten zum Nennwert. Die FINMA bestimmt, welche Bilanzpositionen davon abweichend bilanziert werden. Schwankungsreserven nach Artikel 960*b*Absatz 2 OR[^36] sind nicht zulässig.
+<sup>1</sup> Aktiven werden in der Regel zum Anschaffungswert abzüglich Abschreibungen oder Wertberichtigungen bilanziert und Verbindlichkeiten zum Nennwert. Die FINMA bestimmt, welche Bilanzpositionen davon abweichend bilanziert werden. Schwankungsreserven nach Artikel 960*b*Absatz 2 OR[^53] sind nicht zulässig.
 
 <sup>2</sup> Aktiven, Verbindlichkeiten und Ausserbilanzgeschäfte werden in der Regel einzeln bewertet, sofern sie wesentlich sind und aufgrund ihrer Gleichartigkeit für die Bewertung nicht üblicherweise als Gruppe zusammengefasst werden. Beteiligungen, Sachanlagen und immaterielle Werte werden in jedem Fall einzeln bewertet.
 
@@ -486,7 +520,7 @@ Die Gliederung der Jahresrechnung richtet sich nach Anhang 1.
 
 ###### Art. 29 Lagebericht (Art. 6 Abs. 1 Bst. b, 6b Abs. 1 BankG)
 
-Der Lagebericht der Bank richtet sich nach Artikel 961*c* OR[^37].
+Der Lagebericht der Bank richtet sich nach Artikel 961*c* OR[^54].
 
 ###### Art. 30 Inhaltdes Geschäftsberichts (Art. 6b Abs. 1 BankG)
 
@@ -588,7 +622,7 @@ Die FINMA legt in Ausführungsbestimmungen fest:
 
 <sup>4</sup>
 
-Die Personen nach Artikel 961*d* Absatz 2 OR[^38] können verlangen:
+Die Personen nach Artikel 961*d* Absatz 2 OR[^55] können verlangen:
 
 - a. eine vollständige Jahresrechnung und einen Lagebericht;
 - b. die Offenlegung eines Zwischenabschlusses auf Einzelstufe.
@@ -599,7 +633,7 @@ Die FINMA legt die besonderen Gliederungsvorschriften für die Konzernrechnung i
 
 ###### Art. 38 Konzernlagebericht
 
-Der Lagebericht des Konzerns richtet sich nach Artikel 961*c*OR[^39].
+Der Lagebericht des Konzerns richtet sich nach Artikel 961*c*OR[^56].
 
 ###### Art. 39 Inhaltdes Geschäftsberichts (Art. 6b Abs. 1 und 3 BankG)
 
@@ -627,7 +661,7 @@ Die FINMA führt die Bestimmungen dieser Verordnung zur Rechnungslegung näher a
 - b. den Besonderheiten der Konzernrechnung;
 - c. der Offenlegung von Angaben, die im von der Bank angewendeten und von der FINMA anerkannten internationalen Standard nicht vorgesehen, aber für die Beurteilung der wirtschaftlichen Lage nötig sind.
 
-# 5. Kapitel: Einlagensicherung von Banken[^40]
+# 5. Kapitel: Einlagensicherung von Banken[^57]
 
 ###### Art. 43 Auszahlungsplan (Art. 37j BankG)
 
@@ -820,7 +854,7 @@ Die liquidierende Bank oder Person nach Artikel 1*b* BankG bewahrt die Unterlage
 
 <sup>2</sup> Sie beschreibt die notwendigen Massnahmen in einem Notfallplan und weist darin gegenüber der FINMA nach, dass sie nach der allgemeinen Erfahrung und dem aktuellen Wissensstand in der Lage ist, ihrer Pflicht nach Absatz 1 erster Satz nachzukommen.
 
-<sup>3</sup> Der Schweizer Notfallplan ist durch nicht nach Artikel 124*a* ERV[^41] international tätige systemrelevante Banken innert drei Jahren nach der Feststellung ihrer Systemrelevanz durch die SNB umsetzbar zu erstellen. Die FINMA kann diese Frist in begründeten Fällen erstrecken. Massnahmen des Notfallplans sind vorbereitend umzusetzen, soweit dies für die ununterbrochene Weiterführung der systemrelevanten Funktionen notwendig ist.[^42]
+<sup>3</sup> Der Schweizer Notfallplan ist durch nicht nach Artikel 124*a* ERV[^58] international tätige systemrelevante Banken innert drei Jahren nach der Feststellung ihrer Systemrelevanz durch die SNB umsetzbar zu erstellen. Die FINMA kann diese Frist in begründeten Fällen erstrecken. Massnahmen des Notfallplans sind vorbereitend umzusetzen, soweit dies für die ununterbrochene Weiterführung der systemrelevanten Funktionen notwendig ist.[^59]
 
 <sup>4</sup> Die systemrelevante Bank hat den Notfallplan jährlich bis zum Ende des zweiten Quartals zu aktualisieren und der FINMA einzureichen. Aktualisierungen sind auch einzureichen, wenn Veränderungen eine Überarbeitung notwendig machen oder wenn die FINMA dies verlangt.
 
@@ -838,7 +872,7 @@ Die FINMA prüft die Massnahmen des Notfallplans im Hinblick auf deren Wirksamke
 - f. die mit der Weiterführung der systemrelevanten Funktionen zusammenhängenden Verträge innerhalb der Finanzgruppe, insbesondere konzerninterne Garantien und Finanzierungen, und solche Verträge mit Kundinnen und Kunden und anderen Drittparteien, mit den dazugehörenden Geschäftsunterlagen vollständig erfasst sind und die Liste regelmässig aktualisiert wird;
 - g. der Notfallplan mit den wesentlichen ausländischen Gesetzen und Aufsichtsanforderungen zu vereinbaren ist.
 
-<sup>2</sup> Die globale Abwicklungsfähigkeit bildet Teil der Prüfung des Schweizer Notfallplans, soweit sie für dessen Umsetzung massgebend ist.[^43]
+<sup>2</sup> Die globale Abwicklungsfähigkeit bildet Teil der Prüfung des Schweizer Notfallplans, soweit sie für dessen Umsetzung massgebend ist.[^60]
 
 ###### Art. 62 Mängelbehebung und Anordnung von Massnahmen (Art. 10 Abs. 2 BankG)
 
@@ -860,7 +894,7 @@ Behebt die Bank die Mängel nicht innert der angesetzten Frist, so setzt ihr die
 
 Eine systemrelevante Bank erfüllt die Eigenmittelvorschriften nach Artikel 25 Absatz 1 BankG nicht:
 
-- a.[^44] wenn das anrechenbare harte Kernkapital 5 Prozent der risikogewichteten Positionen unterschreitet; oder
+- a.[^61] wenn das anrechenbare harte Kernkapital 5 Prozent der risikogewichteten Positionen unterschreitet; oder
 - b. im Falle von Artikel 42 Absatz 4 ERV.
 
 ## 2. Abschnitt: Verbesserung der Sanier- und Liquidierbarkeit
@@ -877,11 +911,11 @@ Eine systemrelevante Bank erfüllt die Eigenmittelvorschriften nach Artikel 25 A
 
 <sup>5</sup> Sie beschreibt bei der Einreichung, welche der in Artikel 66 aufgeführten Massnahmen zur Verbesserung der Sanier- und Liquidierbarkeit im In- und Ausland sie vorbereitet oder bereits umgesetzt hat.
 
-###### Art. 65[^45] Rabatte auf den zusätzlichen verlustabsorbierenden Mitteln (Art. 10 Abs. 3 BankG)
+###### Art. 65[^62] Rabatte auf den zusätzlichen verlustabsorbierenden Mitteln (Art. 10 Abs. 3 BankG)
 
-<sup>1</sup> Die FINMA gewährt Rabatte auf den zusätzlichen Mitteln nach den Artikeln 132 und 133 ERV[^46], soweit die systemrelevante Bank mit Massnahmen nach Artikel 66 ihre Sanier- und Liquidierbarkeit im In- und Ausland mit hoher Wahrscheinlichkeit verbessert. Sie berücksichtigt dabei, wie weit diese Massnahmen im In- und Ausland umgesetzt worden sind.
+<sup>1</sup> Die FINMA gewährt Rabatte auf den zusätzlichen Mitteln nach den Artikeln 132 und 133 ERV[^63], soweit die systemrelevante Bank mit Massnahmen nach Artikel 66 ihre Sanier- und Liquidierbarkeit im In- und Ausland mit hoher Wahrscheinlichkeit verbessert. Sie berücksichtigt dabei, wie weit diese Massnahmen im In- und Ausland umgesetzt worden sind.
 
-<sup>2</sup> Dies gilt nicht für die Erfüllung der Anforderungen von Artikel 9 Absatz 2 Buchstabe d BankG[^47].
+<sup>2</sup> Dies gilt nicht für die Erfüllung der Anforderungen von Artikel 9 Absatz 2 Buchstabe d BankG[^64].
 
 ###### Art. 66 Massnahmen zur Verbesserung der Sanier- und Liquidierbarkeit (Art. 10 Abs. 3 BankG)
 
@@ -893,7 +927,7 @@ Massnahmen zur Verbesserung der Sanier- und Liquidierbarkeit der Bank können in
   - 2. Bildung rechtlich selbstständiger Dienstleistungseinheiten,
   - 3. Eliminierung oder Verminderung faktischer Beistandszwänge, insbesondere durch Bildung einer unabhängigen Führungsstruktur,
   - 4. Reduktion geografischer oder bilanzieller Asymmetrien;
-- b.[^48]
+- b.[^65]
   finanzielle Entflechtungen zur Begrenzung der Ansteckungsrisiken durch:
   - 1. Reduktion der Kapitalbeteiligungen unter den juristischen Einheiten auf gleicher Ebene,
   - 2. Beschränkung der Gewährung unbesicherter Kredite und Garantien unter juristischen Einheiten auf gleicher Ebene innerhalb der Finanzgruppe,
@@ -908,7 +942,7 @@ Massnahmen zur Verbesserung der Sanier- und Liquidierbarkeit der Bank können in
 
 ###### Art. 67 Aufhebung eines anderen Erlasses
 
-Die Bankenverordnung vom 17. Mai 1972[^49] wird aufgehoben.
+Die Bankenverordnung vom 17. Mai 1972[^66] wird aufgehoben.
 
 ###### Art. 68 Änderung anderer Erlasse
 
@@ -920,11 +954,11 @@ Die Änderung anderer Erlasse wird im Anhang 2 geregelt.
 
 <sup>2</sup> Die Einzelbewertung gemäss Artikel 27 Absatz 2 für Beteiligungen, Sachanlagen und immaterielle Werte muss bis spätestens am 1. Januar 2020 umgesetzt werden. Die nicht erfassten unrealisierten Verluste sind im Anhang zur Jahresrechnung offenzulegen.
 
-<sup>3</sup> Die nach Artikel 124*a* ERV[^50] international tätigen systemrelevanten Banken müssen die Massnahmen des Schweizer Notfallplans nach Artikel 60 Absatz 3 bis zum 31. Dezember 2019 vorbereitend umsetzen, soweit dies für die ununterbrochene Weiterführung systemrelevanter Funktionen notwendig ist. Die FINMA kann diese Frist in begründeten Fällen erstrecken.[^51]
+<sup>3</sup> Die nach Artikel 124*a* ERV[^67] international tätigen systemrelevanten Banken müssen die Massnahmen des Schweizer Notfallplans nach Artikel 60 Absatz 3 bis zum 31. Dezember 2019 vorbereitend umsetzen, soweit dies für die ununterbrochene Weiterführung systemrelevanter Funktionen notwendig ist. Die FINMA kann diese Frist in begründeten Fällen erstrecken.[^68]
 
 <sup>4</sup> Die Erstellung und Publikation des Zwischenabschlusses 2015 ist nach bisherigem Recht erlaubt. Ausgenommen ist die Regelung gemäss Artikel 23*b*Absatz 1 des bisherigen Rechts.
 
-<sup>5</sup> Für die Umsetzung der Massnahmen nach Artikel 12 Absatz 2<sup>bis</sup> kann die FINMA unter Berücksichtigung anerkannter internationaler Standards den Banken angemessene Fristen einräumen.[^52]
+<sup>5</sup> Für die Umsetzung der Massnahmen nach Artikel 12 Absatz 2<sup>bis</sup> kann die FINMA unter Berücksichtigung anerkannter internationaler Standards den Banken angemessene Fristen einräumen.[^69]
 
 ###### Art. 70 Inkrafttreten
 
@@ -1103,7 +1137,7 @@ Der Anhang ist wie folgt zu gliedern:
   - 19. Angabe der Forderungen und Verpflichtungen gegenüber nahestehenden Personen,
   - 20. Angabe der wesentlichen Beteiligten,
   - 21. Angaben über die eigenen Kapitalanteile und die Zusammensetzung des Eigenkapitals,
-  - 22. Angaben gemäss der Verordnung vom 20. November 2013[^53] gegen übermässige Vergütungen bei börsenkotierten Aktiengesellschaften und Artikel 663*c* Absatz 3 OR[^54] für Banken, deren Beteiligungstitel kotiert sind,
+  - 22. Angaben gemäss der Verordnung vom 20. November 2013[^70] gegen übermässige Vergütungen bei börsenkotierten Aktiengesellschaften und Artikel 663*c* Absatz 3 OR[^71] für Banken, deren Beteiligungstitel kotiert sind,
   - 23. Darstellung der Fälligkeitsstruktur der Finanzinstrumente,
   - 24. Darstellung der Aktiven und Passiven aufgegliedert nach In- und Ausland gemäss Domizilprinzip,
   - 25. Aufgliederung des Totals der Aktiven nach Ländern bzw. Ländergruppen (Domizilprinzip),
@@ -1135,7 +1169,7 @@ Anhang 2
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…[^55]
+...[^72]
 
 Anhang 3
 
@@ -1174,50 +1208,67 @@ Anhang 3
 [^6]: Eingefügt durch Beilage Ziff. 1 der V vom 11. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 1725).
 [^7]: Ausdruck gemäss Ziff. I der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5229). Diese Änd. wurde im ganzen Erlass berücksichtigt.
 [^8]: Fassung gemäss Anhang 1 Ziff. 11 der Finanzmarktinfrastrukturverordnung vom 25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5413).
-[^9]: Eingefügt durch Ziff. III der V vom 21. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5241).
-[^10]: SR 952.03
-[^11]: Fassung gemäss Anhang 11 Ziff. 2 der Finanzdienstleistungsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4459).
-[^12]: SR 950.1
-[^13]: Fassung gemäss Ziff. I der V vom 5. Juli 2017, in Kraft seit 1. Aug. 2017 (AS 2017 3823).
-[^14]: SR 831.40
-[^15]: Fassung gemäss Ziff. I der V vom 5. Juli 2017, in Kraft seit 1. Aug. 2017 (AS 2017 3823).
-[^16]: Fassung gemäss Ziff. I der V vom 30. Nov. 2018, in Kraft seit 1. April 2019 (AS 2018 5229).
-[^17]: Aufgehoben durch Ziff. I der V vom 30. Nov. 2018, mit Wirkung seit 1. April 2019 (AS 2018 5229).
-[^18]: Eingefügt durch Ziff. I der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5229).
-[^19]: Fassung gemäss Ziff. I der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5229).
-[^20]: Fassung gemäss Ziff. I der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5229).
-[^21]: Eingefügt durch Ziff. I der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5229).
-[^22]: Fassung gemäss Ziff. I der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5229).
-[^23]: Fassung gemäss Anhang 1 Ziff. 11 der Finanzmarktinfrastrukturverordnung vom 25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5413).
-[^24]: Fassung des Klammerverweises gemäss Anhang 1 Ziff. 11 der Finanzmarktinfrastrukturverordnung vom 25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5413).
-[^25]: Eingefügt durch Anhang 1 Ziff. 11 der Finanzmarktinfrastrukturverordnung vom 25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5413).
-[^26]: Eingefügt durch Ziff. I der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5229).
-[^27]: SR 952.06
-[^28]: Fassung gemäss Ziff. I der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5229).
-[^29]: SR 952.03
-[^30]: Eingefügt durch Ziff. I der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5229).
-[^31]: SR 952.03
-[^32]: SR 952.06
+[^9]: Fassung gemäss Ziff. I 5 der V vom 18. Juni 2021 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 400).
+[^10]: Fassung gemäss Ziff. I 5 der V vom 18. Juni 2021 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 400).
+[^11]: Eingefügt durch Ziff. III der V vom 21. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5241).
+[^12]: SR 952.03
+[^13]: Fassung gemäss Anhang 11 Ziff. 2 der Finanzdienstleistungsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4459).
+[^14]: SR 950.1
+[^15]: Fassung gemäss Ziff. I 5 der V vom 18. Juni 2021 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 400).
+[^16]: Fassung gemäss Ziff. I 5 der V vom 18. Juni 2021 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 400).
+[^17]: SR 958.1
+[^18]: SR 831.40
+[^19]: Eingefügt durch Ziff. I 5 der V vom 18. Juni 2021 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 400).
+[^20]: Fassung gemäss Ziff. I der V vom 5. Juli 2017, in Kraft seit 1. Aug. 2017 (AS 2017 3823).
+[^21]: Fassung gemäss Ziff. I 5 der V vom 18. Juni 2021 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 400).
+[^22]: Fassung gemäss Ziff. I 5 der V vom 18. Juni 2021 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 400).
+[^23]: Fassung gemäss Ziff. I 5 der V vom 18. Juni 2021 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 400).
+[^24]: Fassung gemäss Ziff. I der V vom 30. Nov. 2018, in Kraft seit 1. April 2019 (AS 2018 5229).
+[^25]: Aufgehoben durch Ziff. I der V vom 30. Nov. 2018, mit Wirkung seit 1. April 2019 (AS 2018 5229).
+[^26]: Fassung gemäss Ziff. I 5 der V vom 18. Juni 2021 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 400).
+[^27]: Eingefügt durch Ziff. I der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5229).
+[^28]: Fassung gemäss Ziff. I 5 der V vom 18. Juni 2021 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 400).
+[^29]: Eingefügt durch Ziff. I 5 der V vom 18. Juni 2021 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 400).
+[^30]: SR 950.1
+[^31]: Fassung gemäss Ziff. I der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5229).
+[^32]: Fassung gemäss Ziff. I der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5229).
 [^33]: Eingefügt durch Ziff. I der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5229).
-[^34]: SR 220
-[^35]: SR 220
-[^36]: SR 220
-[^37]: SR 220
-[^38]: SR 220
-[^39]: SR 220
-[^40]: Fassung gemäss Ziff. I der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5229).
-[^41]: SR 952.03
-[^42]: Fassung gemäss Beilage Ziff. 1 der V vom 11. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 1725).
-[^43]: Eingefügt durch Beilage Ziff. 1 der V vom 11. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 1725).
-[^44]: Fassung gemäss Beilage Ziff. 1 der V vom 11. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 1725).
-[^45]: Fassung gemäss Beilage Ziff. 1 der V vom 11. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 1725).
-[^46]: SR 952.03
-[^47]: SR 952.0
-[^48]: Fassung gemäss Anhang 1 Ziff. 11 der Finanzmarktinfrastrukturverordnung vom 25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5413).
-[^49]: [1972 821, 1989 1772, 1995 253, 1996 45 3094, 1997 85 Art. 57 Ziff. 1, 1998 16, 2003 4077, 2004 2777 2875, 2005 4849, 2006 4307 Anhang 7 Ziff. 1, 2008 1199 5363 Anhang Ziff. 7, 2009 5279, 2011 3931, 2012 5435 5441 Anhang 6 Ziff. 2 7251 Art. 32]
-[^50]: SR 952.03
-[^51]: Fassung gemäss Beilage Ziff. 1 der V vom 11. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 1725).
-[^52]: Eingefügt durch Anhang 1 Ziff. 11 der Finanzmarktinfrastrukturverordnung vom 25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5413).
-[^53]: SR 221.331
+[^34]: Fassung gemäss Ziff. I der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5229).
+[^35]: Fassung gemäss Anhang 1 Ziff. 11 der Finanzmarktinfrastrukturverordnung vom 25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5413).
+[^36]: Fassung des Klammerverweises gemäss Anhang 1 Ziff. 11 der Finanzmarktinfrastrukturverordnung vom 25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5413).
+[^37]: Eingefügt durch Anhang 1 Ziff. 11 der Finanzmarktinfrastrukturverordnung vom 25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5413).
+[^38]: Eingefügt durch Ziff. I der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5229).
+[^39]: Fassung gemäss Ziff. I 5 der V vom 18. Juni 2021 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 400).
+[^40]: Fassung gemäss Ziff. I 5 der V vom 18. Juni 2021 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 400).
+[^41]: SR 952.06
+[^42]: Fassung gemäss Ziff. I 5 der V vom 18. Juni 2021 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 400).
+[^43]: Eingefügt durch Ziff. I 5 der V vom 18. Juni 2021 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 400).
+[^44]: Fassung gemäss Ziff. I der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5229).
+[^45]: SR 952.03
+[^46]: Eingefügt durch Ziff. I der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5229).
+[^47]: Fassung gemäss Ziff. I 5 der V vom 18. Juni 2021 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 400).
+[^48]: SR 952.03
+[^49]: SR 952.06
+[^50]: Eingefügt durch Ziff. I der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5229).
+[^51]: SR 220
+[^52]: SR 220
+[^53]: SR 220
 [^54]: SR 220
-[^55]: Die Änderungen können unter AS 2014 1269 konsultiert werden.
+[^55]: SR 220
+[^56]: SR 220
+[^57]: Fassung gemäss Ziff. I der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5229).
+[^58]: SR 952.03
+[^59]: Fassung gemäss Beilage Ziff. 1 der V vom 11. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 1725).
+[^60]: Eingefügt durch Beilage Ziff. 1 der V vom 11. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 1725).
+[^61]: Fassung gemäss Beilage Ziff. 1 der V vom 11. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 1725).
+[^62]: Fassung gemäss Beilage Ziff. 1 der V vom 11. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 1725).
+[^63]: SR 952.03
+[^64]: SR 952.0
+[^65]: Fassung gemäss Anhang 1 Ziff. 11 der Finanzmarktinfrastrukturverordnung vom 25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5413).
+[^66]: [1972 821, 1989 1772, 1995 253, 1996 45 3094, 1997 85 Art. 57 Ziff. 1, 1998 16, 2003 4077, 2004 2777 2875, 2005 4849, 2006 4307 Anhang 7 Ziff. 1, 2008 1199 5363 Anhang Ziff. 7, 2009 5279, 2011 3931, 2012 5435 5441 Anhang 6 Ziff. 2 7251 Art. 32]
+[^67]: SR 952.03
+[^68]: Fassung gemäss Beilage Ziff. 1 der V vom 11. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 1725).
+[^69]: Eingefügt durch Anhang 1 Ziff. 11 der Finanzmarktinfrastrukturverordnung vom 25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5413).
+[^70]: SR 221.331
+[^71]: SR 220
+[^72]: Die Änderungen können unter AS 2014 1269 konsultiert werden.
