@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "631.413"
 title: "Studien- und Prüfungsreglement der Pädagogischen Hochschule Schwyz"
 lang: "de"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/86217/de"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/219125/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17532"
 format: "pdf-layout"
 ---
@@ -27,15 +27,13 @@ beschliesst:
 
 <sup>2</sup> Es gilt für immatrikulierte Vollzeitstudierende, Teilzeitstudierende und flexibel Studierende. Gaststudierende, die an einer anderen Hochschule immatrikuliert sind, nehmen zeitlich begrenzt an einem Bachelorstudiengang teil und unterliegen dafür sinngemäss diesem Reglement.
 
-<sup>3</sup> Hörende sind auf Gesuch hin zu den Veranstaltungen zugelassen, wenn entsprechende Kapazitäten verfügbar sind. Sie erwerben keine Credit Points (gemäss European Credit Transfer System). Die §§ 2-12 dieses Reglements gelten nicht für sie.
+<sup>3</sup> Hörende sind auf Gesuch hin zu den Veranstaltungen zugelassen, wenn entsprechende Kapazitäten verfügbar sind. Sie erwerben keine Credit Points (gemäss European Credit Transfer System). Die §§ 2 –12 dieses Reglements gelten nicht für sie.
 
-###### § 2 Sprachliche Gleichbehandlung
+###### § 2[^3]
 
-Sämtliche Personenbezeichnungen beziehen sich gleichermassen auf Männer und Frauen.
+# II. Zulassungsvoraussetzungen[^4]
 
-# II. Zulassung
-
-###### § 3 Zulassungsvoraussetzungen
+###### § 3[^5] Fachliche Zulassungsvoraussetzungen
 
 Zum Studiengang Kindergarten/Unterstufe oder Primarstufe wird zugelassen, wer eine der nachfolgend aufgeführten Vorbildungen vorweisen kann:
 
@@ -46,17 +44,21 @@ Zum Studiengang Kindergarten/Unterstufe oder Primarstufe wird zugelassen, wer ei
 - e) Berufsmaturität mit bestandener Ergänzungsprüfung gemäss Passerellenreglement;
 - f) bestandene Zulassungsprüfung gemäss § 6.
 
-###### § 4 Leumund
+###### § 4[^6] Persönliche Zulassungsvoraussetzungen
 
-Alle Bewerbenden verfügen über einen guten Leumund. Die Zulassung kann wegen strafrechtlicher Vergehen verweigert werden.
+<sup>1</sup> Zum Schutz der Integrität der ihnen anvertrauten Schülerinnen und Schüler verfügen alle Bewerbenden über einen guten Leumund und bestätigen bei ihrer Anmeldung, dass keine Strafverurteilung vorliegt. Die Zulassung kann wegen strafrechtlicher Vergehen verweigert werden. Die Prorektorin oder der Prorektor Ausbildung kann vor Studienbeginn einen Strafregisterauszug verlangen.
 
-###### § 5 Sprachliche Voraussetzungen
+<sup>2</sup> Alle Bewerbenden bestätigen bei ihrer Anmeldung, dass sie sich sowohl physisch als auch psychisch in der Lage fühlen, den Ansprüchen des Lehrberufs zu genügen. Die Prorektorin oder der Prorektor Ausbildung kann vor Studienbeginn eine vertrauensärztliche Untersuchung verlangen.
+
+<sup>3</sup> Die Aufnahme in einen Studiengang der PHSZ wird verweigert, wenn die persönlichen Zulassungsvoraussetzungen fehlen.
+
+###### § 5[^7] Sprachliche Zulassungsvoraussetzungen
 
 Von Studierenden, deren Muttersprache nicht Deutsch ist, wird der Nachweis der Sprachkompetenz Niveau C2 gemäss dem gemeinsamen europäischen Referenzrahmen verlangt.
 
-###### § 6[^3] Zulassungsprüfung
+###### § 6[^8] Zulassungsprüfung
 
-<sup>1</sup> Als Vorbereitung auf die Zulassungsprüfung bietet die PHSZ einen Vorbereitungskurs an. Der Besuch des Vorbereitungskurses ist für Absolventen einer Fachmittelschule oder einer Handelsmittelschule obligatorisch.
+<sup>1</sup> Als Vorbereitung auf die Zulassungsprüfung bietet die PHSZ einen Vorbereitungskurs an. Der Besuch des Vorbereitungskurses ist für Absolventinnen und Absolventen einer Fachmittelschule oder einer Handelsmittelschule obligatorisch.
 
 <sup>2</sup> Die Zulassung zum Vorbereitungskurs oder zur Zulassungsprüfung setzt voraus:
 
@@ -84,15 +86,15 @@ Vorleistungen können angerechnet werden.
 
 <sup>5</sup> Die Zulassungsprüfung kann einmal zum ordentlichen Termin wiederholt werden. Bei Nichtbestehen der Prüfung ist eine Wiederholung der gesamten Prüfung frühestens nach zwei Jahren möglich.
 
-###### § 7 Zulassungsentscheid
+###### § 7[^9] Zulassungsentscheid
 
-<sup>1</sup> Über die Zulassung entscheidet der Rektor.
+<sup>1</sup> Über die Zulassung entscheidet die Prorektorin oder der Prorektor Ausbildung.
 
-<sup>2</sup> Der Rektor setzt eine Zulassungskommission ein. Sie setzt sich aus dem Prorektor Ausbildung, dem Leiter Vorbereitungskurs und einem Vertreter der Dozierenden zusammen. Für ausgewählte Themen kann die Kommission Vertretungen der Abgeberschulen einladen. Die Zulassungskommission steht dem Rektor beratend zur Verfügung und stellt ihm bezüglich konkreter Aufnahmen Anträge.
+<sup>2</sup> Die Prorektorin oder der Prorektor Ausbildung setzt eine Zulassungskommission ein. Sie setzt sich aus der Prorektorin oder dem Prorektor Ausbildung, der Geschäftsführerin oder dem Geschäftsführer Zulassungen, der Leiterin oder dem Leiter Vorbereitungskurs und mind. einer Vertretung der Dozierenden zusammen. Für ausgewählte Themen kann die Kommission Vertretungen der Abgeberschulen einladen. Die Zulassungskommission steht der Prorektorin oder dem Prorektor Ausbildung beratend zur Verfügung und kann ihr oder ihm bezüglich konkreter Aufnahmen Anträge stellen.
 
 <sup>3</sup> Die Zulassungskommission berät Zulassungs- und Anerkennungsbegehren, die problematisch oder unklar geregelt sind. Sie überprüft periodisch die Zulassungspraxis, die Vergleichbarkeit der Anerkennung von Vorleistungen sowie die Anerkennung von in- und ausländischen Abschlüssen.
 
-<sup>4</sup> In Bezug auf die Anerkennung ausländischer Ausbildungsabschlüsse gelten das Reglement über die Anerkennung ausländischer Ausbildungsabschlüsse der EDK vom 27. Oktober 2006 und die Empfehlungen der CRUS zur Bewertung ausländischer Reifezeugnisse.
+<sup>4</sup> In Bezug auf die Anerkennung ausländischer Ausbildungsabschlüsse gelten das Reglement über die Anerkennung ausländischer Ausbildungsabschlüsse der EDK vom 27. Oktober 2006 und die Empfehlungen von swissuniversities zur Bewertung ausländischer Reifezeugnisse.
 
 # III. Bachelorstudiengänge Kindergarten/Unterstufe und Primarstufe
 
@@ -106,25 +108,29 @@ Vorleistungen können angerechnet werden.
 
 <sup>1</sup> Alle Ausbildungsteile der Bachelorstudiengänge werden gemäss dem European Credit Transfer System mittels Credit Points (CP) erfasst.
 
-<sup>2</sup> Ein CP entspricht einer Studienleistung von 25-30 Arbeitsstunden. Das Studienjahr entspricht im Vollzeitstudium einem Arbeitspensum von annähernd 1800 Stunden bzw. 60 CP. Im Teilzeitstudium umfasst ein Studienjahr entsprechend weniger CP und Arbeitszeit.
+<sup>2</sup> Ein CP entspricht einer Studienleistung von 25 bis 30 Arbeitsstunden. Das Studienjahr entspricht im Vollzeitstudium einem Arbeitspensum von annähernd 1800 Stunden bzw. 60 CP. Im Teilzeitstudium umfasst ein Studienjahr entsprechend weniger CP und Arbeitszeit.
 
 <sup>3</sup> Die Anzahl CP bzw. der zeitliche Aufwand pro Ausbildungsteil wird im Studienplan bzw. Ausbildungsplan ausgewiesen.
 
 <sup>4</sup> CP werden erfasst, wenn die für ein Modul oder Grossmodul definierte Modulprüfung als genügend bzw. erfüllt bewertet worden ist.
 
-###### § 10 Umfang und Dauer
+###### § 10[^10] Umfang und Dauer
 
-<sup>1</sup> Jeder Bachelorstudiengang umfasst mindestens 180 CP.
+<sup>1</sup> Der Umfang des Studiums zum Erwerb eines Lehrdiploms für die Primarstufe entspricht jenem eines Bachelors gemäss den Bologna-Richtlinien und umfasst 180 CP.
 
-<sup>2</sup> Das Studienjahr setzt sich aus 2 Semestern und 2 Zwischensemestern zusammen. Die Semester dauern 14 bis 15 Wochen. Sie setzen sich aus 13 Wochen Lehrveranstaltungen und 1-2 Blockwochen zusammen.
+<sup>2</sup> Das Studienjahr setzt sich aus 2 Semestern und 2 Zwischensemestern zusammen. Die Semester dauern 14 bis 15 Wochen. Sie setzen sich aus 13 Wochen Lehrveranstaltungen und 1– 2 Blockwochen zusammen.
 
-<sup>3</sup> Die Bachelorstudiengänge dauern im Vollzeitpensum 6 Semester bzw. 3 Jahre und können im Teilzeitpensum bis auf max. 12 Semester bzw. 6 Jahre verlängert werden. Der Rektor kann in begründeten Fällen (Studienunterbruch wegen Unfall oder Krankheit, Verpflichtungen in Beruf, Familie, Militär- oder Zivildienst etc.) Ausnahmen bewilligen.
+<sup>3</sup> Die Bachelorstudiengänge dauern im Vollzeitpensum 6 Semester bzw. 3 Jahre und können im Teilzeitpensum oder bei Beurlaubung bis auf max. 12 Semester bzw. 6 Jahre verlängert werden. Die Rektorin oder der Rektor kann in begründeten Fällen (Studienunterbruch wegen Unfall oder Krankheit, Verpflichtungen in Beruf, Familie, Militär- oder Zivildienst etc.) Ausnahmen bewilligen.
 
-###### § 11 Anrechnung von Studienleistungen
+<sup>4</sup> Studierende können sich vom Studiengang beurlauben lassen, dabei zählen die Semester während der Beurlaubung zur gesamten Studiendauer von 12 Semestern.
 
-<sup>1</sup> Die Studierenden können bei der Zulassung zum Studium die Anerkennung ihrer auf Tertiärniveau bereits erbrachten Studienleistungen beantragen. Der Prorektor Ausbildung entscheidet über die Anerkennung dieser Leistungen und den Erlass entsprechender Studienanteile.
+<sup>5</sup> Bei einer Exmatrikulation zählen die Semester nicht zur gesamten Studiendauer, dafür muss bei einer späteren erneuten Immatrikulation ein Studienprogramm mit Anrechnung absolviert werden.
 
-<sup>2</sup> Der Prorektor Ausbildung kann interne und externe Fachleute mit der Abklärung der Anrechnung absolvierter Studienleistungen beauftragen.
+###### § 11[^11] Anrechnung von Studienleistungen
+
+<sup>1</sup> Die Studierenden können bei der Zulassung zum Studium die Anerkennung ihrer auf Tertiärniveau bereits erbrachten Studienleistungen beantragen. Die Prorektorin oder der Prorektor Ausbildung entscheidet über die Anerkennung dieser Leistungen und den Erlass entsprechender Studienanteile.
+
+<sup>2</sup> Die Prorektorin oder der Prorektor Ausbildung kann interne und externe Fachleute mit der Abklärung der Anrechnung absolvierter Studienleistungen beauftragen.
 
 ###### § 12 Studienaufbau
 
@@ -132,19 +138,41 @@ Vorleistungen können angerechnet werden.
 
 <sup>2</sup> Alle Praktika sowie die Bachelorarbeit gelten als Pflichtmodule.
 
-###### § 13 Berufseignung
+###### § 13[^12] Eignungsabklärung
 
-<sup>1</sup> Im ersten Studienjahr findet nach transparenten Kriterien eine Berufseignungsabklärung statt. Durch diese wird festgestellt, ob und inwieweit Studierende über definierte grundlegende berufsrelevante Fähigkeiten verfügen. Die Bewertung erfolgt mit „Berufseignung vorhanden" oder „Berufseignung nicht vorhanden".
+<sup>1</sup> Der Lehrberuf stellt hohe Anforderungen an die Eignung, denen die Studierenden insbesondere mit Blick auf die Integrität der ihnen anvertrauten Schülerinnen und Schüler genügen müssen.
 
-<sup>2</sup> Die Berufseignungsabklärung kann für eine Zweitbeurteilung einmal wiederholt werden. Ein Nichtbestehen bei der Wiederholung hat den Ausschluss aus dem Studium zur Folge.
+<sup>2</sup> 1. Studienjahr:
 
-<sup>3</sup> Der Entscheid wird vom Rektor verfügt.
+Im ersten Studienjahr findet nach transparenten Kriterien eine standardisierte Eignungsabklärung statt. Diese prüft sowohl die berufspraktische als auch die persönliche Eignung für den Lehrberuf. Die Bewertung erfolgt mit «Eignung erfüllt», «Eignung bedingt erfüllt (Mit Auflagen)» oder «Eignung nicht erfüllt». Ist die Eignungsabklärung nicht erfüllt, kann sie einmal wiederholt werden. Ein Nichtbestehen bei der Wiederholung hat den Ausschluss aus dem Studium zur Folge.
 
-<sup>4</sup> Der Rektor kann Studierende, bei denen sich während der weiteren Ausbildung herausstellt, dass die persönliche Eignung für die Berufsausübung fehlt, von der Ausbildung ausschliessen.
+<sup>3</sup> Weitere Praktika:
 
-###### § 14 Pädagogischer Orientierungsrahmen und Studienplan
+Treten im Verlauf der weiteren Praktika Zweifel an der berufspraktischen und/oder persönlichen Eignung für den Lehrberuf auf, kann von der Mentorin oder vom Mentor eine erneute Eignungsabklärung bei der Prorektorin oder dem Prorektor Ausbildung beantragt werden. Diese wird in einem Zusatzpraktikum überprüft und mit «Eignung erfüllt» oder «Eignung nicht erfüllt» beurteilt. Die erneute Eignungsabklärung kann nicht wiederholt werden. Wird sie nicht bestanden, wird die Studentin oder der Student vom Studium ausgeschlossen.
 
-<sup>1</sup> Der Pädagogische Orientierungsrahmen beschreibt die inhaltliche Ausrichtung und die Lehr- und Lernkonzeption an der Hochschule und definiert die Grundsätze guter Lehre.
+<sup>4</sup> Weitere Ausbildung:
+
+Die Prorektorin oder der Prorektor Ausbildung kann darüber hinaus bei Studierenden, bei denen sich während der weiteren Ausbildung herausstellt, dass die berufspraktische und/oder persönliche Eignung für die Berufsausübung fehlt, eine erneute Eignungsabklärung in Rücksprache mit der Prüfungskommission anordnen. Die erneute Eignungsabklärung kann nicht wiederholt werden. Wird sie nicht bestanden, wird die Studentin oder der Student vom Studium ausgeschlossen.
+
+<sup>5</sup> Gesamte Studiendauer:
+
+Während der gesamten Studienzeit kann durch die Prorektorin oder den Prorektor Ausbildung jederzeit eine ausserordentliche Eignungsabklärung eingeleitet werden. Diese umfasst eine vertrauensärztliche Untersuchung und/oder das Einholen eines aktuellen Strafregisterauszugs. Ergibt sich daraus eine Nicht-Eignung für den Lehrberuf, wird die Studentin oder der Student direkt vom weiteren Studium ausgeschlossen.
+
+<sup>6</sup> Der Entscheid über den Ausschluss aus dem Studium wird von der Prorektorin oder dem Prorektor Ausbildung in Rücksprache mit der Prüfungskommission verfügt.
+
+###### § 13a[^13] Nachweis von Sprachkompetenzen
+
+<sup>1</sup> Deutsch:
+
+Die Sprachkompetenz Deutsch wird zu Beginn des Studiums überprüft. Werden die Anforderungen nicht erfüllt, wird die Überprüfung am Ende des zweiten Semesters wiederholt. Werden die Anforderungen wiederum nicht erfüllt, muss das Studium für mindestens ein Jahr unterbrochen werden und kann erst fortgesetzt werden, wenn die erforderte Sprachkompetenz nachgewiesen ist.
+
+<sup>2</sup> Fremdsprachen:
+
+In den gewählten Fremdsprachen muss bis spätestens Ende des zweiten Semesters das Sprachkompetenzniveau B2 nachgewiesen werden. Der Nachweis kann durch ein externes Zertifikat oder im Rahmen einer internen Sprachstanderhebung erfolgen. Wird der Nachweis nicht bis zum vorgegebenen Zeitpunkt erbracht, muss das Studium für mindestens ein Jahr unterbrochen werden und kann erst fortgesetzt werden, wenn ein externes Zertifikat vorliegt.
+
+###### § 14[^14] Pädagogischer Orientierungsrahmen und Studienplan
+
+<sup>1</sup> Der Pädagogische Orientierungsrahmen beschreibt die gemeinsamen Grundlagen, die Lehr- und Lernkonzeption sowie das gemeinsame Lehr- und Lernverständnis.
 
 <sup>2</sup> Der Studienplan definiert die Inhalte und Ziele in den erziehungswissenschaftlichen, fachwissenschaftlichen und fachdidaktischen sowie in den berufspraktischen Studien und enthält den Ausbildungsplan.
 
@@ -152,7 +180,7 @@ Vorleistungen können angerechnet werden.
 
 - a) die Liste der Ausbildungsmodule;
 - b) die Anzahl Credit Points pro Modul;
-- c) die Präsenzlektionen und den Workload pro Modul;
+- c) …
 - d) die Anzahl und Dauer der berufspraktischen Module.
 
 <sup>4</sup> Der Hochschulrat erlässt den Pädagogischen Orientierungsrahmen und den Studienplan.
@@ -167,9 +195,9 @@ Vorleistungen können angerechnet werden.
 
 # IV. Prüfungs- und Promotionswesen
 
-###### § 16 Allgemeine Bestimmungen
+###### § 16[^15] Allgemeine Bestimmungen
 
-<sup>1</sup> Die Module und Grossmodule innerhalb des Pflicht- und Wahlpflichtbereichs werden mit einer Modulprüfung abgeschlossen. Ausnahmen sind Pro- und Begleitseminare sowie die fachdidaktischen Ateliers, die präsenzabhängig mit "erfüllt/ nicht erfüllt" bewertet werden.
+<sup>1</sup> Die Module und Grossmodule innerhalb des Pflicht- und Wahlpflichtbereichs werden mit einer Modulprüfung abgeschlossen. Ausnahmen sind Pro- und Begleitseminare sowie die fachdidaktischen Ateliers, die präsenzabhängig mit «erfüllt/nicht erfüllt» bewertet werden.
 
 <sup>2</sup> Eine Modulprüfung ist ein im Studium erbrachter Nachweis über das Erreichen von festgesetzten Wissens- und Kompetenzzielen.
 
@@ -183,31 +211,35 @@ Vorleistungen können angerechnet werden.
 
 <sup>5</sup> Wird ein Prüfungstermin ohne schwerwiegenden Grund versäumt oder eine Prüfungsarbeit nicht fristgerecht eingereicht, gilt die Modulprüfung als nicht bestanden.
 
-<sup>6</sup> Bei der Einreichung von Seminararbeiten und der Bachelorarbeit haben die Studierenden eine schriftliche Redlichkeitserklärung abzugeben, mit der sie bestätigen, dass sie die Arbeit selbständig, nur mit den angegebenen Quellen, den erlaubten Hilfsmitteln und Hilfen verfasst und dass sie alle Zitate kenntlich gemacht haben.
+<sup>6</sup> Zu Studienbeginn haben die Studierenden eine schriftliche Redlichkeitserklärung abzugeben, mit der sie bestätigen, dass sie alle im Studium anfallenden Arbeiten selbständig, nur mit den angegebenen Quellen, den erlaubten Hilfsmitteln und Hilfen verfasst und dass sie alle Zitate kenntlich gemacht haben.
 
-###### § 17[^4] Leistungsbewertung
+<sup>7</sup> Pro Studienjahr dürfen Regelstudierende maximal vier Module im ersten Versuch nicht bestehen. Sind es mehr als vier Module, welche im ersten Versuch nicht bestanden sind, werden die Studierenden vom Studium ausgeschlossen. Für Teilzeitstudierende gelten angepasste Vorgaben, welche in den Richtlinien Modulprüfungen, Bachelorarbeit und Diplomnoten aufgeführt sind.
+
+<sup>8</sup> Die Prorektorin oder der Prorektor Ausbildung setzt zur Erwahrung der Leistungsbewertungen eine Prüfungskommission ein. Sie setzt sich aus der Prorektorin oder dem Prorektor Ausbildung, der Geschäftsführerin oder dem Geschäftsführer Prüfungs- und Promotionswesen und mind. einer Vertretung der Dozierenden zusammen.
+
+###### § 17[^16] Leistungsbewertung
 
 <sup>1</sup> Die Leistungen der Studierenden werden mit Noten bewertet und erfolgen auf einer Skala von 6 bis 1 mit ganzen und halben Noten. 6 ist die beste, 1 ist die geringste Note; 6, 5, 4 sind Noten für genügende Leistungen (sehr gut, gut, genügend), Noten unter 4 für ungenügende Leistungen (ungenügend, schwach, sehr schwach).
 
-<sup>2</sup> In ausgewählten Modulen, die nicht zum Bachelordiplom gerechnet werden, können die Leistungen der Studierenden auch mit „erfüllt/nicht erfüllt“ beurteilt werden.
+<sup>2</sup> In ausgewählten Modulen, die nicht zum Bachelordiplom gerechnet werden, können die Leistungen der Studierenden auch mit «erfüllt/nicht erfüllt» beurteilt werden.
 
 <sup>3</sup> Die Dozierenden unterstützen den Lernprozess der Studierenden durch formative Rückmeldungen. Diese können in verschiedenen Formen erfolgen.
 
 <sup>4</sup> Formative Rückmeldungen sind interne Daten. Sie dienen Ausbildungszwecken und haben keine Referenzfunktion nach aussen.
 
-<sup>5</sup> Leistungen werden von den zuständigen Dozierenden bewertet. Promotionsentscheide werden vom Prorektor Ausbildung verfügt.
+<sup>5</sup> Leistungen werden von den zuständigen Dozierenden bewertet und von der Prüfungskommission erwahrt. Promotionsentscheide werden von der Prorektorin oder vom Prorektor Ausbildung verfügt.
 
-###### § 18 Bachelordiplom
+###### § 18[^17] Bachelordiplom
 
 <sup>1</sup> Im Bachelordiplom wird in den fachwissenschaftlichen und fachdidaktischen Studien pro Fach das Mittel von mindestens zwei mit einer Note bewerteten Modulprüfungen mit einer Gesamtnote ausgewiesen.
 
 <sup>2</sup> In den erziehungswissenschaftlichen Studien wird das Mittel aller mit einer Note bewerteten Modulprüfungen mit einer Gesamtnote ausgewiesen.
 
-<sup>3</sup> In den berufspraktischen Studien werden die Leistungen aus dem Berufspraktikum (Gewichtung 1/3) und der Diplomlektion (Gewichtung 2/3) mit einer Note ausgewiesen.
+<sup>3</sup> In den berufspraktischen Studien werden die Leistungen aus dem Berufspraktikum (Gewichtung 1/2) und der Diplomlektion (Gewichtung 1/2) mit einer Note ausgewiesen.
 
 <sup>4</sup> Das Mittel der Noten wird gerundet nach der nächsten halben oder ganzen Zahl. Ist der Bruchteil des Mittels eine Viertelnote, wird aufgerundet.
 
-<sup>5</sup> Neben den Noten werden im Bachelordiplom die im Studium erbrachten Leistungen mit "Grades" des European Credit Transfer Systems ausgewiesen. Die Noten werden folgendermassen in die "Grades" A bis F umgesetzt:
+<sup>5</sup> Neben den Noten werden im Bachelordiplom die im Studium erbrachten Leistungen mit «Grades» des European Credit Transfer Systems ausgewiesen. Die Noten werden folgendermassen in die «Grades» A bis F umgesetzt:
 
 A entspricht der Note 6;
 
@@ -221,30 +253,32 @@ E entspricht der Note 4;
 
 F entspricht den Noten unter 4.
 
-###### § 19 Bachelorarbeit
+###### § 19[^18] Bachelorarbeit
 
 <sup>1</sup> Die Studierenden müssen eine eigenständige schriftliche Bachelorarbeit erstellen und präsentieren.
 
 <sup>2</sup> Sie muss für den Studienabschluss fristgerecht eingereicht und mindestens mit einem E bewertet sein.
 
-<sup>3</sup> Eine Fristverlängerung für die Abgabe der Bachelorarbeit kann bis spätestens vier Wochen vor dem Abgabetermin auf der Kanzlei beantragt werden. Die Abgabe der Arbeit nach Fristverlängerung erfolgt innerhalb des Nachprüfungszeitraums.
+<sup>3</sup> Eine Fristverlängerung für die Abgabe der Bachelorarbeit kann bis spätestens vier Wochen vor dem Abgabetermin auf der Kanzlei beantragt werden. Die Prorektorin oder der Prorektor Ausbildung entscheidet über die Fristerstreckung. Die Abgabe der Arbeit nach Fristverlängerung erfolgt innerhalb des nächsten Wiederholungsprüfungszeitraums.
 
-<sup>4</sup> Wird die Bachelorarbeit ohne Vorliegen zwingender Gründe, namentlich Krankheit oder Unfall, nicht innert der festgelegten Frist eingereicht, gilt sie als nicht bestanden und wird mit F beurteilt. Die Abgabe der Arbeit ist erst wieder im nächsten Nachprüfungszeitraum möglich.
+<sup>4</sup> Wird die Bachelorarbeit ohne Vorliegen zwingender Gründe, namentlich Krankheit oder Unfall, nicht innert der festgelegten Frist eingereicht, gilt sie als nicht bestanden und wird mit F beurteilt. Die Abgabe der Arbeit mit demselben Thema und bei derselben Betreuungsperson ist erst wieder im nächsten Wiederholungsprüfungszeitraum möglich.
 
-<sup>5</sup> Die Bachelorarbeit kann einmal wiederholt werden. Eine Nachbesserung gilt als Wiederholung. Muss die Arbeit neu geschrieben werden, muss ein neues Thema gewählt werden.
+<sup>5</sup> Wird die Bachelorarbeit mit FX bewertet (= kann nachgebessert werden), dann steht bei der erneuten Einreichung wieder das gesamte Notenspektrum offen. Die Arbeit kann erst im nächsten Wiederholungsprüfungszeitraum eingereicht werden. Eine Nachbesserung gilt als Wiederholung.
 
-###### § 20[^5] Studienabschluss und Diplomierung
+<sup>6</sup> Muss die Bachelorarbeit neu geschrieben werden, weil sie mit F beurteilt worden ist, muss ein neues Thema gewählt werden und die Abgabe ist erst wieder zum nächsten ordentlichen Termin möglich, vorbehalten bleibt Abs. 4.
+
+###### § 20[^19] Studienabschluss und Diplomierung
 
 <sup>1</sup> Für den Studienabschluss sind die gemäss Ausbildungsplan erforderlichen Pflicht-, Wahlpflicht- und Wahlmodule sowie alle Praktika im Umfang von mindestens 180 CP erfolgreich abzuschliessen und die im Studiengang Primarstufe erforderlichen Sprachkompetenzen und Sprachaufenthalte nachzuweisen. Die Bachelorarbeit muss mindestens mit E bewertet worden sein.
 
 <sup>2</sup> Mindestens 60 CP inkl. Bachelorarbeit müssen an der PHSZ erworben worden sein.
 
-<sup>3</sup> Nach erfolgreichem Abschluss des Studiums wird das Lehrdiplom gemäss Art. 9 des Reglements über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Vorschulstufe und der Primarstufe vom 10. Juni 1999 der EDK erteilt. Die Diplomurkunde enthält die in Art. 10 des Reglements genannten Punkte und trägt den Diplomtitel „Lehrdiplom für die Vorschulstufe und die Primarstufe“ bzw. „Lehrdiplom für die Primarstufe“. Zudem wird der akademische Titel eines „Bachelor of Arts“ verliehen.
+<sup>3</sup> Nach erfolgreichem Abschluss des Studiums wird das Lehrdiplom gemäss Art. 17 des Reglements über die Anerkennung von Lehrdiplomen für den Unterricht auf der Primarstufe, der Sekundarstufe I und an Maturitätsschulen vom 28. März 2019 der EDK erteilt. Die Diplomurkunde enthält die in Art. 17 des Reglements genannten Punkte und trägt den Diplomtitel «Lehrdiplom für die Primarstufe» unter Angabe der jeweiligen Schuljahre (1– 8) für welche das Diplom gilt. Zudem wird der akademische Titel eines «Bachelor of Arts in Primary Education» verliehen.
 
 <sup>4</sup> Gleichzeitig mit dem Lehrdiplom und der Bachelorurkunde werden ausgehändigt:
 
 - a) ein Diplomzusatz / Diploma Supplement nach dem von der Europäischen Kommission, dem Europarat und der UNESCO/CEPES entwickelten Modell, welches über das Profil des Studiengangs, das Bewertungsschema (Noten und/oder ECTS-Grades) und die Hochschule informiert und
-- b) ein „Transcript of records“ mit den bestandenen Modulen sowie den erzielten Leistungsbewertungen und dem Thema der Bachelorarbeit.
+- b) ein «Transcript of records» mit den bestandenen Modulen sowie den erzielten Leistungsbewertungen und dem Thema der Bachelorarbeit.
 
 ###### § 21 Unredlichkeit
 
@@ -252,53 +286,82 @@ F entspricht den Noten unter 4.
 
 <sup>2</sup> Ein allenfalls bereits ausgestellter Nachweis von Studienleistungen wird als ungültig erklärt. Es gelten die Verjährungsfristen des Strafgesetzbuches.
 
-###### § 22[^6] Wiederholung
+###### § 22[^20] Wiederholung
 
 <sup>1</sup> Eine ungenügende Modulprüfung kann maximal zweimal wiederholt werden.
 
 <sup>2</sup> Einmal wiederholt werden können:
 
-- - ein nicht bestandenes Praktikum,
-- - eine nicht bestandene Diplomlektion,
-- - eine nicht bestandene Bachelorarbeit.
+- – ein nicht bestandenes Praktikum,
+- – eine nicht bestandene Diplomlektion,
+- – eine nicht bestandene Bachelorarbeit.
 
-<sup>3</sup> Zum Ausschluss aus der Ausbildung führen:
+<sup>3</sup> Die erste Wiederholung einer Modulprüfung ist zum nächstmöglichen Zeitpunkt zu absolvieren. Den Termin für die zweite Wiederholung der Modulprüfung legt die Prorektorin oder der Prorektor Ausbildung fest.
 
-- - ein dreimaliges Nichtbestehen einer Modulprüfung,
-- - ein zweimaliges Nichtbestehen eines Praktikums,
-- - ein zweimaliges Nichtbestehen der Diplomlektion,
-- - ein zweimaliges Nichtbestehen der Bachelorarbeit.
+<sup>4</sup> Den Termin für die Wiederholung eines obligatorischen Praktikums legt die Prorektorin oder der Prorektor Ausbildung fest.
 
-Ein Wiedereintritt nach dem Ausschluss aus der Ausbildung ist frühestens nach zwei Jahren möglich.
+<sup>5</sup> Bestandene Modulprüfungen können nicht wiederholt werden.
 
-<sup>4</sup> Die erste Wiederholung einer Modulprüfung ist zum nächstmöglichen Zeitpunkt zu absolvieren. Den Termin für die zweite Wiederholung der Modulprüfung legt der Prorektor Ausbildung fest.
+###### § 22a[^21] Ungenügende Leistungen: Ausschluss aus dem Studium
 
-<sup>5</sup> Den Termin für die Wiederholung eines obligatorischen Praktikums legt der Prorektor Ausbildung fest.
+<sup>1</sup> Zum Ausschluss aus dem Studium führen:
 
-<sup>6</sup> Bestandene Modulprüfungen können nicht wiederholt werden.
+- a) ein dreimaliges Nichtbestehen einer Modulprüfung,
+- b) ein zweimaliges Nichtbestehen eines Praktikums,
+- c) ein zweimaliges Nichtbestehen der Diplomlektion,
+- d) ein zweimaliges Nichtbestehen der Bachelorarbeit,
+- e) mehr als vier im ersten Versuch nicht bestandene Modulprüfungen pro Studienjahr.
 
-# V. Gebühren
+<sup>2</sup> Der Ausschluss wird durch die Prorektorin oder den Prorektor Ausbildung verfügt.
 
-###### § 23 Studiengebühren
+<sup>3</sup> Ein Wiedereintritt in die PHSZ nach dem Ausschluss aus dem Studium ist frühestens nach zwei Jahren möglich (Karenzfrist) und ist nur einmal möglich. Dies gilt auch bei Ausschluss wegen Nichtbestehens der Eignungsabklärung.
+
+###### § 22b[^22] Unterbruch des Studiums
+
+<sup>1</sup> Zum Unterbruch von mindestens einem Jahr des Studiums führen:
+
+- a) ein zweimal nicht bestandener Sprachkompetenztest Deutsch am Ende des ersten Studienjahres,
+- b) das nicht erreichte Niveau B2 in einer der beiden Fremdsprachen bis zum vorgegebenen Zeitpunkt.
+
+<sup>2</sup> Das Studium kann erst fortgesetzt werden, wenn der Sprachkompetenztest Deutsch bestanden ist und/oder der Nachweis des Niveaus B2 in einer oder beiden Fremdsprachen vorliegt.
+
+<sup>3</sup> Studierende, welche an einer anderen Hochschule wegen nichtbestandenem Sprachkompetenztest Deutsch ausgeschlossen worden sind bzw. das Studium unterbrechen müssen, können auch an der PHSZ nicht weiterstudieren. Eine Aufnahme erfolgt nur, wenn sie die geforderte Kompetenz nachweisen und den einjährigen Unterbruch vollzogen haben.
+
+# V. Studienprogramm Stufenerweiterung[^23]
+
+###### § 22c[^24] Zulassung
+
+Zum Studienprogramm Stufenerweiterung wird zugelassen, wer über ein Lehrdiplom und einen «Bachelor of Arts PHSZ» gemäss Studienplan 2013 bzw. Studienplan 2010 oder über ein Lehrdiplom und einen Bachelor of Arts einer anderen Pädagogischen Hochschule der Schweiz verfügt.
+
+###### § 22d[^25] Studienprogramm
+
+<sup>1</sup> Je nach vorherigem Abschluss müssen zwischen 40 bis ca. 60 CP im Studienprogramm Stufenerweiterung erworben werden.
+
+<sup>2</sup> Bei Erweiterungsstudien, die für eine zusätzliche Stufe qualifizieren, kann die Erweiterungsqualifikation nicht auf einzelne Fächer beschränkt sein. Für Stufenerweiterungen gilt deshalb zwingend der Grundsatz der generalistischen Befähigung, d.h. bei einer Qualifikation für eine weitere Stufe ist die Befähigung in denselben Fachbereichen bzw. Fächern zu erwerben, wie es für die regulären Diplomstudierenden der Fall ist.
+
+# VI. Gebühren[^26]
+
+###### § 23[^27] Studiengebühren
 
 Die Studiengebühren betragen gemäss Verordnung über die Pädagogische Hochschule Schwyz:
 
-| a) Einschreibegebühr | Fr. 200.-- |
-|---|---|
-| b) Gebühr für Zulassungsprüfung | Fr. 250.-- |
-| c) Studiensemestergebühr | Fr. 650.-- |
-| d) Gebühr für Bachelorprüfung | Fr. 400.-- |
-| e) Gebühr für Vorbereitungskurs | Fr. 500.-- |
-| f) Gebühr für Eignungsabklärung | Fr. 200.-- |
+| a) Einschreibegebühr | Fr. | 200.-- |
+|---|---|---|
+| b) Gebühr für Zulassungsprüfung | Fr. | 250.-- |
+| c) Studiensemestergebühr | Fr. | 650.-- |
+| d) Gebühr für Diplomprüfung | Fr. | 400.-- |
+| e) Gebühr für Vorbereitungskurs | Fr. | 500.-- |
+| f) Gebühr für Eignungsabklärung | Fr. | 200.-- |
+| g) Gebühr für erneute Eignungsabklärung | Fr. | 200.-- |
 
-###### § 24[^7] Weitere Gebühren
+###### § 24[^28] Weitere Gebühren
 
 <sup>1</sup> Es gelten folgende weitere Gebühren an der PHSZ:
 
 | a) Einschreibegebühr Vorbereitungskurs | Fr. 200.-- |
 |---|---|
 | b) Vorbereitungskurs für Teilnehmer mit mind. 2 Jahren Wohnsitz im Kanton Schwyz oder einem Kanton, der Vereinbarungskanton eines regionalen oder bilateralen Abkommens ist. | Fr. 500.-- |
-| c) Vorbereitungskurs für alle übrigen Teilnehmer | Fr. 10‘100.-- |
+| c) Vorbereitungskurs für alle übrigen Teilnehmer | Fr. 10’100.-- |
 | d) Wiederholung Vorbereitungskurs, unabhängig vom Wohnsitz | Fr. 4200.-- |
 | e) Wiederholung Zulassungsprüfung | Fr. 125.-- |
 | f) Gasthörer pro Semesterwochenstunde | Fr. 150.-- |
@@ -313,15 +376,15 @@ Die Studiengebühren betragen gemäss Verordnung über die Pädagogische Hochsch
 
 <sup>3</sup> Geleistete Gebühren werden auch bei Abbruch des Studiums oder des Kurses in der Regel nicht zurückerstattet. Eine Beurlaubung berechtigt nicht zur Reduktion von Gebühren. Bei einem Studienunterbruch sind keine Gebühren geschuldet. Bei Wiederaufnahme des Studiums nach mehr als einjährigem Unterbruch wird die Einschreibegebühr erneut erhoben.
 
-###### § 25[^8] Zahlungspflicht, Erlass von Gebühren
+###### § 25[^29] Zahlungspflicht, Erlass von Gebühren
 
 <sup>1</sup> Die Bezahlung der Einschreibe- und Studien- bzw. Kursgebühr ist Voraussetzung für die Zulassung zum Studium bzw. zum Vorbereitungskurs.
 
 <sup>2</sup> Die Bezahlung der Prüfungsgebühren ist Voraussetzung für die Zulassung zur entsprechenden Prüfung.
 
-<sup>3</sup> In Härtefällen kann der Rektor die Gebühren ganz oder teilweise erlassen oder Teilzahlungen bewilligen. Davon ausgenommen sind die Einschreibegebühren.
+<sup>3</sup> In Härtefällen kann die Rektorin oder der Rektor die Gebühren ganz oder teilweise erlassen oder Teilzahlungen bewilligen. Davon ausgenommen sind die Einschreibegebühren.
 
-# VI. Disziplinarordnung
+# VII. Disziplinarordnung[^30]
 
 ###### § 26 Disziplinarverstösse
 
@@ -343,53 +406,82 @@ Können disziplinarische Schwierigkeiten nicht anders gelöst werden, stehen fol
 - d) vorübergehender Ausschluss aus der PHSZ;
 - e) definitiver Ausschluss aus der PHSZ.
 
-###### § 28 Verfahren
+###### § 28[^31] Verfahren
 
 <sup>1</sup> Dozierende und Praxislehrpersonen sind befugt, Disziplinarmassnahmen gemäss § 27 Bst. a anzuordnen.
 
-<sup>2</sup> Der Prorektor Ausbildung kann Disziplinarmassnahmen gemäss § 27 Bst. a bis b verfügen.
+<sup>2</sup> Die Prorektorin Ausbildung oder der Prorektor Ausbildung kann Disziplinarmassnahmen gemäss § 27 Bst. a bis b verfügen.
 
-<sup>3</sup> Der Rektor kann Disziplinarmassnahmen gemäss § 27 Bst. a bis e verfügen.
+<sup>3</sup> Die Rektorin oder der Rektor kann Disziplinarmassnahmen gemäss § 27 Bst. a bis e verfügen.
 
-# VII. Verfahrens- und Schlussbestimmungen
+# VIII. Verfahrens- und Schlussbestimmungen[^32]
 
-###### § 29[^9] Rechtspflege
+###### § 29[^33] Rechtspflege
 
-<sup>1</sup> Gegen Entscheide des Prorektors Ausbildung kann innert zehn Tagen schriftlich und begründet Beschwerde beim Rektor erhoben werden.
+<sup>1</sup> Gegen Entscheide der Prorektorin oder des Prorektors Ausbildung kann innert zehn Tagen schriftlich und begründet Beschwerde bei der Rektorin oder beim Rektor erhoben werden.
 
 <sup>2</sup> Im Weiteren richtet sich das Verfahren nach § 28 des Hochschulgesetzes.
 
-###### § 30[^10] Übergangsbestimmung
+###### § 30[^34] Übergangsbestimmung
 
-<sup>1</sup> Die im Zeitpunkt des Inkrafttretens des Hochschulgesetzes[^11] laufenden Studiengänge werden nach den Bestimmungen durchgeführt und abgeschlossen, die zu Beginn des jeweiligen Studienganges gültig waren.
+<sup>1</sup> Die im Zeitpunkt des Inkrafttretens des Hochschulgesetzes[^35] laufenden Studiengänge werden nach den Bestimmungen durchgeführt und abgeschlossen, die zu Beginn des jeweiligen Studienganges gültig waren.
 
 <sup>2</sup> Studierende, die ihr Studium an der PHZ nach EDK-anerkanntem Studienplan bis am 31.7.2013 abschliessen, aber im Laufe von 2013 noch Nachprüfungen absolvieren müssen, erhalten ein PHZ-Diplom, welches vom Präsidenten des Hochschulrats und dem Rektor der PHSZ unterzeichnet wird.
 
 <sup>3</sup> Alle anderen Studierenden erhalten ein PHSZ-Diplom, welches vom Präsidenten des Hochschulrats und dem Rektor der PHSZ unterzeichnet wird.
 
-###### § 31 Vollzug
+###### § 31[^36] Vollzug
 
-Der Rektor erlässt die für den Vollzug notwendigen Weisungen und Richtlinien.
+Die Rektorin oder der Rektor erlässt die für den Vollzug notwendigen Weisungen und Richtlinien.
 
 ###### § 32 Inkrafttreten
 
 <sup>1</sup> Dieses Reglement wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>2</sup> Es tritt per 1. August 2013 in Kraft.[^12]
+<sup>2</sup> Es tritt per 1. August 2013 in Kraft.[^37]
 
 ## Übergangsbestimmung zur Änderung vom 18. Juni 2015
 
 Für Zulassungsprüfungen, die vor dem 1. Januar 2017 durchgeführt werden und für deren Wiederholungen gilt der bisherige § 6, auch wenn die Wiederholungsprüfung nach dem 1. Januar 2017 stattfindet.
 
-[^1]: GS 23-73 mit Änderungen vom 29. November 2013 (HRB Anpassung an neue Kantonsverfassung, GS 23-99), vom 22. Mai 2014 (GS 24-11) und vom 18. Juni 2015 (GS 24-38).
+## Übergangsbestimmung zur Änderung vom 8. Juli 2021
+
+Für Studierende, die vor dem Studienjahr 2021/2022 den Studiengang gestartet haben, gilt bis zum Abschluss des Studiums das bisherige Studien- und Prüfungsreglement.
+
+[^1]: GS 23-73 mit Änderungen vom 29. November 2013 (HRB Anpassung an neue Kantonsverfassung, GS 23-99), vom 22. Mai 2014 (GS 24-11), vom 18. Juni 2015 (GS 24-38) und vom 8. Juli 2021 (GS 26-54).
 [^2]: SRSZ 631.410.
-[^3]: Abs. 3 und 4 in der Fassung vom 18. Juni 2015.
-[^4]: Abs. 1 in der Fassung vom 22. Mai 2014; Abs. 5 neu eingefügt am 18. Juni 2015.
-[^5]: Abs. 3 in der Fassung vom 22. Mai 2014.
-[^6]: Abs. 2 und 3 in der Fassung vom 18. Juni 2015.
-[^7]: Abs. 1 Bst. b, c in der Fassung vom und Bst. j, k neu eingefügt am 22. Mai 2014; Abs. 1 Bst. l neu eingefügt am 18. Juni 2015.
-[^8]: Überschrift, Abs. 1 in der Fassung vom und Abs. 2, 3 neu eingefügt am 22. Mai 2014.
-[^9]: Abs. 2 in der Fassung vom 29. November 2013.
-[^10]: Abs. 1 in der Fassung vom 29. November 2013.
-[^11]: Inkraftgetreten am 1. August 2013 als Verordnung über die Hochschulen.
-[^12]: Abl 2013 714; Änderungen vom 29. November 2013 am 1. Januar 2014 (Abl 2014 3), vom 22. Mai 2014 am 1. August 2014 (Abl 2014 1315) und vom 18. Juni 2015 am 1. August 2015 (Abl 2015 1434) in Kraft getreten.
+[^3]: Aufgehoben am 8. Juli 2021.
+[^4]: Haupttitel in der Fassung vom 8. Juli 2021.
+[^5]: Überschrift in der Fassung vom 8. Juli 2021.
+[^6]: Überschrift, Abs. 1 in der Fassung vom, Abs. 2 und 3 neu eingefügt am 8. Juli 2021.
+[^7]: Überschrift in der Fassung vom 8. Juli 2021.
+[^8]: Abs. 3 und 4 in der Fassung vom 18. Juni 2015; Abs. 1 in der Fassung vom 8. Juli 2021.
+[^9]: Abs. 1, 2 und 4 in der Fassung vom 8. Juli 2021.
+[^10]: Abs. 1 und 3 in der Fassung vom, Abs. 4 und 5 neu eingefügt am 8. Juli 2021.
+[^11]: Abs. 1 und 2 in der Fassung vom 8. Juli 2021.
+[^12]: Überschrift, Abs. 1 bis 4 in der Fassung vom, Abs. 5 und 6 neu eingefügt am 8. Juli 2021.
+[^13]: Neu eingefügt am 8. Juli 2021.
+[^14]: Abs. 1 in der Fassung vom, Abs. 3 Bst. c aufgehoben am 8. Juli 2021.
+[^15]: Abs. 6 in der Fassung vom, Abs. 7 und 8 neu eingefügt am 8. Juli 2021.
+[^16]: Abs. 1 in der Fassung vom 22. Mai 2014; Abs. 5 in der Fassung vom 8. Juli 2021.
+[^17]: Abs. 3 in der Fassung vom 8. Juli 2021.
+[^18]: Abs. 3 bis 5 in der Fassung vom, Abs. 6 neu eingefügt am 8. Juli 2021.
+[^19]: Abs. 3 in der Fassung vom 8. Juli 2021.
+[^20]: Abs. 2 in der Fassung vom 18. Juni 2015; Abs. 3 bis 5 in der Fassung vom, Abs. 6 aufgehoben am 8. Juli 2021.
+[^21]: Neu eingefügt am 8. Juli 2021.
+[^22]: Neu eingefügt am 8. Juli 2021.
+[^23]: Haupttitel neu eingefügt am 8. Juli 2021.
+[^24]: Neu eingefügt am 8. Juli 2021.
+[^25]: Neu eingefügt am 8. Juli 2021.
+[^26]: Haupttitel in der Fassung vom 8. Juli 2021.
+[^27]: Bst. d in der Fassung vom, Bst. g neu eingefügt am 8. Juli 2021.
+[^28]: Abs. 1 Bst. b, c in der Fassung vom und Bst. j, k neu eingefügt am 22. Mai 2014; Abs. 1 Bst. l neu eingefügt am 18. Juni 2015.
+[^29]: Überschrift, Abs. 1 in der Fassung vom, Abs. 2 neu eingefügt am 22. Mai 2014; Abs. 3 in der Fassung vom 8. Juli 2021.
+[^30]: Haupttitel in der Fassung vom 8. Juli 2021.
+[^31]: Abs. 2 und 3 in der Fassung vom 8. Juli 2021.
+[^32]: Haupttitel in der Fassung vom 8. Juli 2021.
+[^33]: Abs. 2 in der Fassung vom 29. November 2013; Abs. 1 in der Fassung vom 8. Juli 2021.
+[^34]: Abs. 1 in der Fassung vom 29. November 2013.
+[^35]: Inkraftgetreten am 1. August 2013 als Verordnung über die Hochschulen.
+[^36]: Fassung vom 8. Juli 2021.
+[^37]: Abl 2013 714; Änderungen vom 29. November 2013 am 1. Januar 2014 (Abl 2014 3), vom 22. Mai 2014 am 1. August 2014 (Abl 2014 1315), vom 18. Juni 2015 am 1. August 2015 (Abl 2015 1434) und vom 8. Juli 2021 am 1. August 2021 (Abl 2021 2158) in Kraft getreten.
