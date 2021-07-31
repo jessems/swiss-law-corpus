@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "506"
 title: "Reglement für die Maturitätsprüfungen im Kanton Luzern"
 lang: "de"
-version: "2018-02-01"
-source: "https://www.lexfind.ch/tolv/53324/de"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/237052/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10028"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 506
 Reglement
 für die Maturitätsprüfungen im Kanton Luzern
-vom 15. April 2008 (Stand 1. Februar 2018)
+vom 15. April 2008 (Stand 1. August 2021)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 5 Absatz 1, 25 Unterabsatz a und 31 Absatz 2 des Gesetzes über die
@@ -389,7 +389,7 @@ e.
 die Noten der Maturitätsfächer nach § 7 Unterabsätze a–d und den Durchschnitt,
 f.
 das Thema der Maturaarbeit,
-g. * die Maturitätsnote in den Fächern Sport sowie Wirtschaft und Recht,
+g. * die Maturitätsnote in den Fächern Sport, Wirtschaft und Recht sowie Informatik,
 h.
 die Freifachnoten mit Angabe der besuchten Semesterstunden,
 i.
@@ -452,7 +452,7 @@ Die Maturandinnen und Maturanden sind rechtzeitig auf diese Bestimmungen aufmerk
 
 Rechtsmittel
 Gegen Verfügungen und Entscheide im Zusammenhang mit diesem Reglement kann
-nach den Bestimmungen des Gesetzes über die Gymnasialbildung 4 und des Gesetzes
+nach den Bestimmungen des Gesetzes über die Gymnasialbildung4 und des Gesetzes
 über die Verwaltungsrechtspflege5 schriftlich und begründet Beschwerde geführt werden.
 1
 
@@ -464,7 +464,7 @@ Die Beschwerdefrist beträgt 20 Tage.
 
 Aufhebung eines Erlasses
 
-Das Reglement für die Maturitätsprüfungen im Kanton Luzern vom 27. Mai 1999 6
+Das Reglement für die Maturitätsprüfungen im Kanton Luzern vom 27. Mai 19996
 wird aufgehoben.
 1
 
@@ -472,7 +472,7 @@ wird aufgehoben.
 
 Übergangsbestimmung
 Lernende, die sich im Schuljahr 2008/09 in der letzten oder vorletzten Klasse eines
-Gymnasiums befinden, legen die Maturitätsprüfungen nach den Bestimmungen des Reglementes für die Maturitätsprüfungen im Kanton Luzern vom 27. Mai 1999 7 ab.
+Gymnasiums befinden, legen die Maturitätsprüfungen nach den Bestimmungen des Reglementes für die Maturitätsprüfungen im Kanton Luzern vom 27. Mai 19997 ab.
 1
 
 § 29
@@ -500,6 +500,7 @@ Element
 Erlass
 § 3 Abs. 4
 § 23 Abs. 2, g.
+§ 23 Abs. 2, g.
 § 25 Abs. 1
 § 25 Abs. 1bis
 § 25 Abs. 2
@@ -509,6 +510,7 @@ Beschlussdatum
 15.04.2008
 21.03.2017
 16.01.2018
+18.05.2021
 21.03.2017
 21.03.2017
 21.03.2017
@@ -518,6 +520,7 @@ Inkrafttreten
 01.08.2008
 01.08.2017
 01.02.2018
+01.08.2021
 01.08.2017
 01.08.2017
 01.08.2017
@@ -528,6 +531,7 @@ Erstfassung
 eingefügt
 geändert
 geändert
+geändert
 eingefügt
 geändert
 eingefügt
@@ -536,6 +540,7 @@ Fundstelle G
 G 2008 164
 G 2017-052
 G 2018-008
+G 2021-035
 G 2017-052
 G 2017-052
 G 2017-052
@@ -554,6 +559,7 @@ Beschlussdatum
 21.03.2017
 21.03.2017
 16.01.2018
+18.05.2021
 
 Inkrafttreten
 01.08.2008
@@ -563,6 +569,7 @@ Inkrafttreten
 01.08.2017
 01.08.2017
 01.02.2018
+01.08.2021
 
 Element
 Erlass
@@ -571,6 +578,7 @@ Erlass
 § 25 Abs. 1bis
 § 25 Abs. 2
 § 25 Abs. 5
+§ 23 Abs. 2, g.
 § 23 Abs. 2, g.
 
 Änderung
@@ -581,6 +589,7 @@ eingefügt
 geändert
 eingefügt
 geändert
+geändert
 
 Fundstelle G
 G 2008 164
@@ -590,3 +599,4 @@ G 2017-052
 G 2017-052
 G 2017-052
 G 2018-008
+G 2021-035
