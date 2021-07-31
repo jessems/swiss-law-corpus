@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "213.12"
 title: "Verordnung über den Volksschulunterricht"
 lang: "de"
-version: "2018-08-01"
-source: "https://www.lexfind.ch/tolv/185247/de"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/215304/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15096"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Verordnung
 über den Volksschulunterricht
-vom 11. Juni 1996 (Stand 1. August 2018)
+vom 11. Juni 1996 (Stand 1. August 2021)
 
 Landammann und Regierung des Kantons St.Gallen
 erlassen
@@ -87,12 +87,23 @@ Art. 4
 
 Zeugnis
 
-Im Zeugnis wird je Unterrichtsbereich:
-a)* die Leistung mit ganzen und halben Noten beurteilt, wobei folgende Notenwerte gelten: 6 (sehr gut), 5 (gut), 4 (genügend), 3 (ungenügend), 2 (schwach)
-und 1 (sehr schwach);
-b) die Arbeitshaltung ohne Note (normal) oder mit den Noten 6 (ausserordentlich gut), 4 (nicht immer befriedigend) oder 3 (mangelhaft) bewertet. Halbe
-Noten sind nicht zulässig.
+Im Zeugnis wird je Fach die Leistung mit ganzen und halben Noten beurteilt. Es
+gelten folgende Notenwerte: 6 (sehr gut), 5 (gut), 4 (genügend), 3 (ungenügend), 2
+(schwach) und 1 (sehr schwach).*
+a)* …
+b)* …
 1
+
+Das Arbeits-, Lern- und Sozialverhalten wird im Beurteilungsgespräch bewertet, insbesondere nach folgenden Kriterien:*
+a) Lernbereitschaft;
+b) Eigeninitiative;
+c) Selbständigkeit;
+d) Selbstreflexion;
+e) Belastbarkeit;
+f) Umgangsformen;
+g) Kommunikation;
+h) Zusammenarbeit.
+1bis
 
 Das Betragen kann durch Anmerkung einer schriftlichen Beanstandung 6 im
 Zeugnis bewertet werden.*
@@ -105,6 +116,16 @@ Ausnahmen
 Ordnet der Erziehungsrat Ausnahmen von der Ausstellung eines Zeugnisses an, 7
 regelt er die Schülerbeurteilung und die Information der Eltern.
 1
+
+6
+7
+
+2
+
+Art. 12 Bst. d Satz 2 und Art. 13 Bst. a Satz 2 dieses Erlasses.
+Art. 30 Abs. 1 Satz 2 VSG, sGS 213.1.
+
+213.12
 
 III. Fördernde Massnahmen
 Art. 6*
@@ -119,17 +140,6 @@ Art. 8*
 
 …
 
-6
-7
-
-2
-
-Art. 12 Bst. d Satz 2 und Art. 13 Bst. a Satz 2 dieses Erlasses.
-Art. 30 Abs. 1 Satz 2 VSG, sGS 213.1.
-
-(3.)
-
-213.12
 Art. 9*
 
 …
@@ -144,6 +154,8 @@ Art. 11*
 
 IIIbis. Besuch einer Schule für Hochbegabte*
 Art. 11bis*
+
+(3.)
 
 (3bis.)
 
@@ -173,24 +185,23 @@ a) der Schüler:
 besitzt;
 2. die Aufnahme- oder Promotionsbedingungen nach st.gallischem Recht
 für den Schultyp erfüllt, dem der besuchte Schultyp entspricht;
-b)* die Schule vom Bildungsdepartement im Rahmen der Interkantonalen Vereinbarung für Schulen mit spezifisch-strukturierten Angeboten für Hochbegabte vom 20. Februar 20039 anerkannt ist.
 1
 
-Das Bildungsdepartement kann ausnahmsweise eine Schule ausserhalb der Vereinbarung anerkennen.
-2
-
-3
-
 8
-9
 
-Das Schulgeld je Schüler beträgt jährlich Fr. 15'000.–.*
-sGS 211.83.
 sGS 211.83.
 
 3
 
 213.12
+b)* die Schule vom Bildungsdepartement im Rahmen der Interkantonalen Vereinbarung für Schulen mit spezifisch-strukturierten Angeboten für Hochbegabte vom 20. Februar 20039 anerkannt ist.
+Das Bildungsdepartement kann ausnahmsweise eine Schule ausserhalb der Vereinbarung anerkennen.
+2
+
+3
+
+Das Schulgeld je Schüler beträgt jährlich Fr. 15'000.–.*
+
 Art. 11quater* Intellektuelle Hochbegabung
 Das Bildungsdepartement kann im besonderen Fall den Schulrat ermächtigen
 oder verpflichten, einem intellektuell hochbegabten Schüler den Besuch einer
@@ -229,8 +240,15 @@ bis drei Tage, längstens bis zum Wochenende.
 
 2
 
+9
+
+4
+
 Er erstattet dem Schulrat einen schriftlichen Bericht.
 
+sGS 211.83.
+
+213.12
 Art. 13*
 
 Disziplinarmassnahmen des Schulrates
@@ -243,9 +261,6 @@ c) Androhung des Ausschlusses von der Schule;
 d) Ausschluss von der Schule mit Benachrichtigung der Kindes- und Erwachsenenschutzbehörde und des Bildungsdepartementes.
 1
 
-4
-
-213.12
 Anstelle einer Disziplinarmassnahme kann er den Schüler einer Kleinklasse mit
 einer beschränkten Aufenthaltszeit zuweisen. Das Verfahren richtet sich nach den
 Vorschriften des Volksschulgesetzes vom 13. Januar 198310 über die Zuweisung
@@ -287,6 +302,15 @@ Bericht mit Antrag.
 
 Die Eltern können zu Bericht und Antrag schriftlich Stellung nehmen.
 
+10
+11
+
+sGS 213.1.
+sGS 213.1.
+
+5
+
+213.12
 Art. 15*
 
 d) vorsorgliche Massnahmen
@@ -298,16 +322,6 @@ Unterrichts vorsorgliche Massnahmen verfügen.
 2
 
 Die Eltern werden so rasch als möglich angehört.
-
-10
-11
-
-sGS 213.1.
-sGS 213.1.
-
-5
-
-213.12
 
 V. Abwesenheit
 Art. 16
@@ -362,6 +376,15 @@ Der Schulrat kann aus besonderen Gründen einzelne Tage oder Halbtage für
 schulfrei erklären.
 1
 
+12
+13
+
+6
+
+sGS 213.1.
+sGS 213.1.
+
+213.12
 Der Unterricht wird in der Regel vor- oder nachgeholt, soweit im Schuljahr mehr
 als drei Tage oder sechs Halbtage für schulfrei erklärt werden.
 2
@@ -369,19 +392,10 @@ als drei Tage oder sechs Halbtage für schulfrei erklärt werden.
 Art. 20
 1
 
-Über die Ferien werden keine Hausaufgaben erteilt.
-
-12
-13
-
-6
-
 Hausaufgaben
 
-sGS 213.1.
-sGS 213.1.
+Über die Ferien werden keine Hausaufgaben erteilt.
 
-213.12
 Art. 21
 
 Besondere Veranstaltungen
@@ -436,6 +450,19 @@ Art. 25
 
 16
 
+14
+15
+16
+
+(8.)
+
+Art. 92 ff. VSG, sGS 213.1.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+
+7
+
+213.12
 Art. 26
 
 17
@@ -444,27 +471,11 @@ Art. 27
 
 18
 
-14
-15
-16
-17
-18
-
-(8.)
-
-Art. 92 ff. VSG, sGS 213.1.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-
-7
-
-213.12
 Art. 28
-1
 
 Vollzugsbeginn
+
+1
 
 Diese Verordnung wird ab 1. August 1996 angewendet.
 
@@ -481,11 +492,15 @@ Schülern, denen der Besuch einer Sportschule nach der Verordnung über den
 Volksschulunterricht vom 11. Juni 1996 vor Erlass des VI. Nachtrags gestattet
 wurde und welche die Voraussetzungen nach Art. 11bis in der Fassung nach diesem Nachtrag nicht erfüllen, können den Schulbesuch nach bisherigem Recht abschliessen.
 
+17
+18
 19
 20
 
 8
 
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
 nGS 43–87.
 nGS 47–68.
 
@@ -495,7 +510,11 @@ nGS 47–68.
 Bestimmung
 Erlass
 Art. 3bis
+Art. 4, Abs. 1
 Art. 4, Abs. 1, a)
+Art. 4, Abs. 1, a)
+Art. 4, Abs. 1, b)
+Art. 4, Abs. 1bis
 Art. 4, Abs. 2
 Art. 6
 Art. 6
@@ -529,16 +548,16 @@ Art. 13
 Art. 13
 Art. 13bis
 Art. 13ter
-Art. 14
-Art. 15
-Gliederungstitel 7bis.
-Art. 23bis
 
 Änderungstyp
 Grunderlass
 eingefügt
 geändert
 geändert
+aufgehoben
+aufgehoben
+eingefügt
+geändert
 geändert
 aufgehoben
 geändert
@@ -566,10 +585,6 @@ eingefügt
 geändert
 geändert
 geändert
-eingefügt
-geändert
-geändert
-eingefügt
 eingefügt
 geändert
 geändert
@@ -579,7 +594,11 @@ eingefügt
 nGS-Fundstelle
 43–88
 43-87
+2022-019
 2017-057
+2022-019
+2022-019
+2022-019
 2017-057
 41-46
 2015-020
@@ -613,15 +632,15 @@ nGS-Fundstelle
 48–47
 37–4
 37–4
-37–4
-37–4
-39–105
-39–105
 
 Erlassdatum
 11.06.1996
 30.10.2007
+29.03.2022
 12.09.2017
+29.03.2022
+29.03.2022
+29.03.2022
 12.09.2017
 23.05.2006
 03.02.2015
@@ -655,15 +674,15 @@ Erlassdatum
 11.12.2012
 20.11.2001
 20.11.2001
-20.11.2001
-20.11.2001
-28.09.2004
-28.09.2004
 
 Vollzugsbeginn
 01.08.1996
 keine Angabe
+01.08.2021
 01.08.2017
+01.08.2021
+01.08.2021
+01.08.2021
 01.08.2017
 keine Angabe
 01.01.2015
@@ -697,14 +716,114 @@ keine Angabe
 01.01.2013
 keine Angabe
 keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
 
 9
 
 213.12
+Bestimmung
+Art. 14
+Art. 15
+Gliederungstitel 7bis.
+Art. 23bis
+
+Änderungstyp
+geändert
+geändert
+eingefügt
+eingefügt
+
+nGS-Fundstelle
+37–4
+37–4
+39–105
+39–105
+
+Erlassdatum
+20.11.2001
+20.11.2001
+28.09.2004
+28.09.2004
+
+Vollzugsbeginn
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+
+Änderungstyp
+Grunderlass
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+
+nGS-Fundstelle
+43–88
+37–4
+37–4
+37–4
+37–4
+37–4
+37–4
+39–105
+39–105
+40-34
+41-46
+41-46
+42-7
+42-7
+42-7
+42-7
+43-87
+42-101
+42-101
+42-101
+42–101
+47-68
+47-68
+47-68
+47-68
+48–47
+2015-020
+2015-020
+2015-020
+2015-020
+2015-020
+2015-020
+2017-057
+2017-057
+2018-004
+
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
 11.06.1996
@@ -742,11 +861,6 @@ Erlassdatum
 12.09.2017
 12.09.2017
 05.12.2017
-19.06.2018
-19.06.2018
-19.06.2018
-19.06.2018
-19.06.2018
 
 10
 
@@ -786,11 +900,6 @@ keine Angabe
 01.08.2017
 01.08.2017
 01.01.2018
-01.08.2018
-01.08.2018
-01.08.2018
-01.08.2018
-01.08.2018
 
 Bestimmung
 Erlass
@@ -828,92 +937,61 @@ Art. 11
 Art. 4, Abs. 1, a)
 Art. 4, Abs. 2
 Art. 11bis, Abs. 1, a), 1.
+
+213.12
+Erlassdatum
+19.06.2018
+19.06.2018
+19.06.2018
+19.06.2018
+19.06.2018
+29.03.2022
+29.03.2022
+29.03.2022
+29.03.2022
+
+Vollzugsbeginn
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+
+Bestimmung
 Art. 11bis, Abs. 2
 Art. 11bis, Abs. 2, a)
 Art. 11bis, Abs. 2, b)
 Art. 11ter, Abs. 1, b)
 Art. 11ter, Abs. 3
+Art. 4, Abs. 1
+Art. 4, Abs. 1, a)
+Art. 4, Abs. 1, b)
+Art. 4, Abs. 1bis
 
 Änderungstyp
-Grunderlass
 geändert
 eingefügt
 eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 geändert
 aufgehoben
 aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
 eingefügt
-eingefügt
-geändert
-geändert
 
 nGS-Fundstelle
-43–88
-37–4
-37–4
-37–4
-37–4
-37–4
-37–4
-39–105
-39–105
-40-34
-41-46
-41-46
-42-7
-42-7
-42-7
-42-7
-43-87
-42-101
-42-101
-42-101
-42–101
-47-68
-47-68
-47-68
-47-68
-48–47
-2015-020
-2015-020
-2015-020
-2015-020
-2015-020
-2015-020
-2017-057
-2017-057
-2018-004
 2018-051
 2018-051
 2018-051
 2018-051
 2018-051
+2022-019
+2022-019
+2022-019
+2022-019
+
+11
