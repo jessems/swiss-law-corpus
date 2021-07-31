@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "26b"
 title: "Verordnung über die Informatiksicherheit und über die Nutzung von Informatikmitteln"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/62258/de"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/207832/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11763"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Verordnung
 über die Informatiksicherheit und über die Nutzung
 von Informatikmitteln
 (Informatiksicherheitsverordnung)
-vom 22. November 2016 (Stand 1. Januar 2020)
+vom 22. November 2016 (Stand 1. August 2021)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 2 Absatz 2, 19 Absatz 3, 20 Absätze 2 und 4 des Informatikgesetzes
@@ -67,7 +67,14 @@ Sie gilt jedoch auch für die gemäss Absatz 1 ausgenommenen sowie für weitere 
 3
 
 Soweit diese Verordnung nichts anderes bestimmt, gelten für die Lernenden der kantonalen Schulen sinngemäss dieselben Vorschriften wie für die übrigen Anwenderinnen
-und Anwender.
+und Anwender. Falls Lernenden kantonale Geräte mit erweiterten Benutzerrechten zur
+Verfügung gestellt werden, gelten für diese Geräte die Bestimmungen für nichtkantonale
+Geräte. *
+4
+
+Soweit die in den Absätzen 1–3 genannten Stellen, Körperschaften, Organe und Anwenderinnen und Anwender zur Bearbeitung von Informationen des Kantons Luzern
+nichtkantonale Geräte nutzen, finden für diese Geräte die §§ 4, 7, 8 Absätze 1 und 2, 9–
+16, 18, 20, 24 Absatz 3 und 26 keine Anwendung. *
 
 § 3
 1
@@ -78,8 +85,7 @@ Informationen im Sinn dieser Verordnung sind Sach- und Personendaten.
 2
 
 Der Begriff der Informatikmittel richtet sich nach dem Informatikgesetz vom 7. März
-20054. Informatikmittel sind Geräte, Einrichtungen und Dienste, wie insbesondere Computersysteme, Computerprogramme, Kommunikationsdienste, die der elektronischen Erfassung, Verarbeitung, Speicherung, Übermittlung, Auswertung, Archivierung oder Vernichtung von Informationen dienen. Falls damit Informationen des Kantons Luzern bearbeitet werden, fallen mit Ausnahme der §§ 4, 7, 8 Absätze 1 und 2, 9-16, 18, 20, 24
-Absatz 3 und 26 auch nichtkantonale Geräte darunter.
+20054. Informatikmittel sind Geräte, Einrichtungen und Dienste, wie insbesondere Computersysteme, Computerprogramme, Kommunikationsdienste, die der elektronischen Erfassung, Verarbeitung, Speicherung, Übermittlung, Auswertung, Archivierung oder Vernichtung von Informationen dienen. *
 3
 
 Die Begriffe der Personendaten und der Organe richten sich nach dem Gesetz über den
@@ -96,7 +102,6 @@ Verordnung notwendigen Daten.
 
 Der Begriff der Leistungserbringer richtet sich nach der Informatikverordnung vom
 17. Juni 20166.
-
 4
 5
 6
@@ -810,26 +815,41 @@ Nr. 26b
 Element
 Erlass
 § 2 Abs. 1
+§ 2 Abs. 3
+§ 2 Abs. 4
+§ 3 Abs. 2
 § 35 Abs. 2
 
 Beschlussdatum
 22.11.2016
 20.11.2018
+02.03.2021
+02.03.2021
+02.03.2021
 10.12.2019
 
 Inkrafttreten
 01.01.2017
 01.01.2019
+01.08.2021
+01.08.2021
+01.08.2021
 01.01.2020
 
 Änderung
 Erstfassung
 geändert
 geändert
+eingefügt
+geändert
+geändert
 
 Fundstelle G
 G 2016-54
 G 2018-072
+G 2021-013
+G 2021-013
+G 2021-013
 G 2019-075
 
 Nr. 26b
@@ -841,23 +861,38 @@ Beschlussdatum
 22.11.2016
 20.11.2018
 10.12.2019
+02.03.2021
+02.03.2021
+02.03.2021
 
 Inkrafttreten
 01.01.2017
 01.01.2019
 01.01.2020
+01.08.2021
+01.08.2021
+01.08.2021
 
 Element
 Erlass
 § 2 Abs. 1
 § 35 Abs. 2
+§ 2 Abs. 3
+§ 2 Abs. 4
+§ 3 Abs. 2
 
 Änderung
 Erstfassung
 geändert
+geändert
+geändert
+eingefügt
 geändert
 
 Fundstelle G
 G 2016-54
 G 2018-072
 G 2019-075
+G 2021-013
+G 2021-013
+G 2021-013
