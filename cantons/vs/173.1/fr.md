@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "173.1"
 title: "Gesetz über die Rechtspflege"
 lang: "fr"
-version: "2021-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/173.1/versions/2906/show_as_json"
+version: "2021-08-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/173.1/versions/2908/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19125"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>sur l'organisation de la Justice
 
 (LOJ)
 
-du 11.02.2009 (état 01.01.2021)
+du 11.02.2009 (état 01.08.2021)
 
 Le Grand Conseil du canton du Valais
 
@@ -287,7 +287,7 @@ avec la collaboration de la police judiciaire et du service cantonal de la jeune
 
 <sup>1</sup> Il est institué pour l'ensemble du canton un ministère public indépendant dans l'application du droit.
 
-<sup>2</sup> Le ministère public cantonal comprend un office central dont le siège est à Sion, et trois offices régionaux dont le siège est respectivement à Viège, Sion et St-Maurice.
+<sup>2</sup> Le ministère public cantonal comprend un office central dont le siège est à Sion, et trois offices régionaux dont le siège est respectivement à Brigue-Glis, Sion et St-Maurice. \*
 
 <sup>3</sup> L'office central est dirigé par le procureur général, assisté d'un procureur général adjoint; chaque office régional est dirigé par un premier procureur sous réserve des compétences du procureur général.
 
@@ -623,6 +623,7 @@ RCV BO/Abl. 13/2009, 26/2010
 | 13.09.2019 | 01.01.2021 | Art. 33 al. 4 | modifié | RO/AGS 2020-054 |
 | 13.09.2019 | 01.01.2021 | Art. 33 al. 5 | introduit | RO/AGS 2020-054 |
 | 13.09.2019 | 01.01.2021 | Art. 34 al. 2 | modifié | RO/AGS 2020-054 |
+| 12.12.2019 | 01.08.2021 | Art. 23 al. 2 | modifié | RO/AGS 2020-074, 2020-075 |
 | 12.12.2019 | 01.01.2021 | Art. 38 | titre modifié | RO/AGS 2020-074, 2020-075 |
 | 12.12.2019 | 01.01.2021 | Art. 38 al. 1 | modifié | RO/AGS 2020-074, 2020-075 |
 | 12.12.2019 | 01.01.2021 | Art. 38 al. 1, a) | introduit | RO/AGS 2020-074, 2020-075 |
@@ -651,6 +652,7 @@ RCV BO/Abl. 13/2009, 26/2010
 | Art. 13 al. 3 | 13.09.2019 | 01.01.2021 | modifié | RO/AGS 2020-054 |
 | Art. 13 al. 4 | 12.11.2009 | 01.01.2011 | modifié | BO/Abl. 49/2009, 26/2010 |
 | Art. 13 al. 5 | 12.11.2009 | 01.01.2011 | introduit | BO/Abl. 49/2009, 26/2010 |
+| Art. 23 al. 2 | 12.12.2019 | 01.08.2021 | modifié | RO/AGS 2020-074, 2020-075 |
 | Art. 23 al. 4 | 16.02.2017 | 01.06.2017 | modifié | BO/Abl. 9/2017, 22/2017 |
 | Art. 23 al. 5 | 16.02.2017 | 01.06.2017 | abrogé | BO/Abl. 9/2017, 22/2017 |
 | Art. 24 | 13.09.2019 | 01.01.2021 | titre modifié | RO/AGS 2020-054 |

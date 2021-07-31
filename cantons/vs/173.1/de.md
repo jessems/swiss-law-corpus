@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "173.1"
 title: "Gesetz über die Rechtspflege"
 lang: "de"
-version: "2021-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/173.1/versions/2906/show_as_json"
+version: "2021-08-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/173.1/versions/2908/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19125"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Rechtspflege
 
 (RPflG)
 
-vom 11.02.2009 (Stand 01.01.2021)
+vom 11.02.2009 (Stand 01.08.2021)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -287,7 +287,7 @@ in Zusammenarbeit mit der gerichtlichen Polizei und der kantonalen Dienststelle 
 
 <sup>1</sup> Für den gesamten Kanton wird eine in der Rechtsanwendung unabhängige Staatsanwaltschaft geschaffen.
 
-<sup>2</sup> Die kantonale Staatsanwaltschaft besteht aus einem zentralen Amt mit Sitz in Sitten und drei regionalen Ämtern mit Sitz in Visp, Sitten und St-Maurice.
+<sup>2</sup> Die kantonale Staatsanwaltschaft besteht aus einem zentralen Amt mit Sitz in Sitten und drei regionalen Ämtern mit Sitz in Brig-Glis, Sitten und St-Maurice. \*
 
 <sup>3</sup> Das zentrale Amt wird vom Generalstaatsanwalt, unterstützt von einem Generalstaatsanwalt-Stellvertreter, geleitet. Jedes regionale Amt wird, unter Vorbehalt der Zuständigkeiten des Generalstaatsanwaltes, von einem Oberstaatsanwalt geleitet.
 
@@ -623,6 +623,7 @@ CSW BO/Abl. 13/2009, 26/2010
 | 13.09.2019 | 01.01.2021 | Art. 33 Abs. 4 | geändert | RO/AGS 2020-054 |
 | 13.09.2019 | 01.01.2021 | Art. 33 Abs. 5 | eingefügt | RO/AGS 2020-054 |
 | 13.09.2019 | 01.01.2021 | Art. 34 Abs. 2 | geändert | RO/AGS 2020-054 |
+| 12.12.2019 | 01.08.2021 | Art. 23 Abs. 2 | geändert | RO/AGS 2020-074, 2020-075 |
 | 12.12.2019 | 01.01.2021 | Art. 38 | Titel geändert | RO/AGS 2020-074, 2020-075 |
 | 12.12.2019 | 01.01.2021 | Art. 38 Abs. 1 | geändert | RO/AGS 2020-074, 2020-075 |
 | 12.12.2019 | 01.01.2021 | Art. 38 Abs. 1, a) | eingefügt | RO/AGS 2020-074, 2020-075 |
@@ -651,6 +652,7 @@ CSW BO/Abl. 13/2009, 26/2010
 | Art. 13 Abs. 3 | 13.09.2019 | 01.01.2021 | geändert | RO/AGS 2020-054 |
 | Art. 13 Abs. 4 | 12.11.2009 | 01.01.2011 | geändert | BO/Abl. 49/2009, 26/2010 |
 | Art. 13 Abs. 5 | 12.11.2009 | 01.01.2011 | eingefügt | BO/Abl. 49/2009, 26/2010 |
+| Art. 23 Abs. 2 | 12.12.2019 | 01.08.2021 | geändert | RO/AGS 2020-074, 2020-075 |
 | Art. 23 Abs. 4 | 16.02.2017 | 01.06.2017 | geändert | BO/Abl. 9/2017, 22/2017 |
 | Art. 23 Abs. 5 | 16.02.2017 | 01.06.2017 | aufgehoben | BO/Abl. 9/2017, 22/2017 |
 | Art. 24 | 13.09.2019 | 01.01.2021 | Titel geändert | RO/AGS 2020-054 |
