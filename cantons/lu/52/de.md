@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "52"
 title: "Verordnung zum Personalgesetz"
 lang: "de"
-version: "2021-07-01"
-source: "https://www.lexfind.ch/tolv/207373/de"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/207831/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9965"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 52
 Verordnung
 zum Personalgesetz
 (Personalverordnung, PVO)
-vom 24. September 2002 (Stand 1. Juli 2021)
+vom 24. September 2002 (Stand 1. August 2021)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 1 Absatz 3, 3 Absatz 3, 8 Absatz 3, 21 Absatz 3, 22 Absatz 4, 38 Absatz 1a, 43 Absatz 3, 47, 53 Absatz 2, 57, 59 Absatz 5, 60 Absatz 4, 61 Absatz 1, 66, 69
@@ -2601,6 +2601,9 @@ G 2019-003
 G 2019-003
 
 36
+
+Nr. 52
+
 Element
 § 83a Abs. 2
 § 83b
@@ -2610,15 +2613,8 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
-Anhang 2
-Anhang 2
-Anhang 2
-Anhang 2
-Anhang 2
-Anhang 2
-Anhang 2
+Anhang 1
 
-Nr. 52
 Beschlussdatum
 20.10.2020
 15.01.2019
@@ -2628,13 +2624,7 @@ Beschlussdatum
 10.01.2017
 15.01.2019
 04.02.2020
-04.12.2012
-24.05.2016
-24.05.2016
-15.01.2019
-03.09.2019
-04.02.2020
-10.03.2020
+30.06.2020
 
 Inkrafttreten
 01.01.2021
@@ -2645,13 +2635,7 @@ Inkrafttreten
 01.08.2017
 01.08.2019
 01.08.2020
-01.08.2015
-01.08.2016
-01.01.2017
-01.08.2019
-01.01.2020
-01.08.2020
-01.08.2020
+01.08.2021
 
 Änderung
 geändert
@@ -2662,6 +2646,32 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Name und Inhalt geändert
+Inhalt geändert
+
+Anhang 2
+Anhang 2
+Anhang 2
+Anhang 2
+Anhang 2
+Anhang 2
+Anhang 2
+
+04.12.2012
+24.05.2016
+24.05.2016
+15.01.2019
+03.09.2019
+04.02.2020
+10.03.2020
+
+01.08.2015
+01.08.2016
+01.01.2017
+01.08.2019
+01.01.2020
+01.08.2020
+01.08.2020
+
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -2679,6 +2689,7 @@ G 2016 113
 G 2017-007
 G 2019-003
 G 2020-011
+G 2020-051 | G 2020051k
 G 2012 377
 G 2016 83
 G 2016 83
@@ -2801,8 +2812,8 @@ Inkrafttreten
 01.07.2015
 01.08.2016
 12.06.2016
-01.01.2017
 01.08.2016
+01.01.2017
 01.08.2016
 01.08.2016
 01.08.2016
@@ -3342,12 +3353,41 @@ G 2020-011
 G 2020-011
 
 Nr. 52
+
+39
+
 Beschlussdatum
 10.03.2020
 10.03.2020
 07.04.2020
 07.04.2020
 07.04.2020
+30.06.2020
+
+Inkrafttreten
+01.08.2020
+01.08.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.08.2021
+
+Element
+§ 83b Abs. 1
+Anhang 2
+§ 42 Abs. 2
+§ 43 Abs. 2
+§ 43 Abs. 5
+Anhang 1
+
+Änderung
+geändert
+Name und Inhalt geändert
+geändert
+geändert
+geändert
+Inhalt geändert
+
 20.10.2020
 24.11.2020
 24.11.2020
@@ -3359,13 +3399,6 @@ Beschlussdatum
 08.06.2021
 08.06.2021
 
-39
-Inkrafttreten
-01.08.2020
-01.08.2020
-01.07.2020
-01.07.2020
-01.07.2020
 01.01.2021
 01.01.2021
 01.01.2021
@@ -3377,12 +3410,6 @@ Inkrafttreten
 01.07.2021
 01.07.2021
 
-Element
-§ 83b Abs. 1
-Anhang 2
-§ 42 Abs. 2
-§ 43 Abs. 2
-§ 43 Abs. 5
 § 83a Abs. 2
 § 41 Abs. 2, e.
 § 44 Abs. 8
@@ -3394,12 +3421,6 @@ Anhang 2
 § 46a
 § 46b
 
-Änderung
-geändert
-Name und Inhalt geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -3417,6 +3438,7 @@ G 2020-017
 G 2020-031
 G 2020-031
 G 2020-031
+G 2020-051 | G 2020051k
 G 2020-077
 G 2020-093
 G 2020-093
@@ -3432,11 +3454,12 @@ Nr. 52-A1
 
 1
 Anhang 1
-(Stand 01.08.2020)
+(Stand 01.08.2021)
 
 Unterrichtsverpflichtungen (§ 77 Absatz 4)
 A. Volksschulen
 Die wöchentliche Unterrichtsverpflichtung beträgt für
+–
 –
 –
 –
@@ -3460,8 +3483,10 @@ Lehrpersonen für die Sekundarschule
 Lehrpersonen für die Fächer Textiles und
 29 Lektionen zu 45 Minuten
 Technisches Gestalten sowie Bewegung und Sport
-Lehrpersonen in Gruppen- und Einzelunterricht
-29 Lektionen zu 45 Minuten
+Lehrpersonen in Gruppen- und Einzelunterricht an 30 Lektionen zu 45 Minuten
+Kindergarten, Basisstufe und Primarschule
+Lehrpersonen in Gruppen- und Einzelunterricht an 29 Lektionen zu 45 Minuten
+der Sekundarschule
 Lehrpersonen für Integrative Förderung
 29 Lektionen zu 45 Minuten
 im Kindergarten und in der Primarschule
@@ -3477,7 +3502,7 @@ Gymnasien mit Schwerpunkt-, Ergänzungs- oder
 Grundlagenfach Musik im Hinblick auf die
 Musikmatura
 Lehrpersonen für Musik und Bewegung
-29 Lektionen zu 45 Minuten
+30 Lektionen zu 45 Minuten
 
 Entlastung für Klassenlehrpersonen der Regelklassen
 Entlastung für Klassenlehrpersonen der Sonderschulen
