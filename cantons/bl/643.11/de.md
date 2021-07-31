@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "643.11"
 title: "Verordnung über das Gymnasium (Maturitätsschule und Fachmittelschule)"
 lang: "de"
-version: "2020-08-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/643.11/versions/2728/show_as_json"
+version: "2021-08-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/643.11/versions/3054/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2034"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über das Gymnasium (Maturitätsschule und Fachmittelschule) \*
 
-Vom 13.05.2003 (Stand 01.08.2020)
+Vom 13.05.2003 (Stand 01.08.2021)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -109,9 +109,10 @@ beschliesst:
 <sup>3</sup> Der Kanton Basel-Landschaft bietet an Fachmittelschulen folgende Berufsfelder an: \*
 
 - a. Pädagogik;
-- b. Gesundheit;
-- c. Soziales;
-- d. Kunst.
+- b. \* Gesundheit/Naturwissenschaften;
+- c. \* Soziale Arbeit;
+- d. \* Gestaltung und Kunst;
+- e. \* Musik.
 
 ###### § 8a \* Anmeldung
 
@@ -169,32 +170,37 @@ beschliesst:
 
 <sup>1</sup> Die folgenden Stammfächer werden im Halbklassen-Unterricht von maximal 12 Schülerinnen und Schülern unterrichtet:
 
-- a. Computeranwendungen;
-- b. Biologie-Praktikum;
-- c. Chemie-Praktikum;
-- d. Physik-Praktikum.
+- a. \* …
+- b. \* Biologie-Praktikum.
+- c. \* …
+- d. \* …
 
 <sup>2</sup> ... \*
 
-<sup>3</sup> Bei den Berufsfeldfächern und den Berufsfeld-Ergänzungskursen sind folgende Zahlen einzuhalten:
+<sup>3</sup> Bei den Berufsfeldfächern und den Berufsfeld-Plus-Kursen sind folgende Zahlen einzuhalten: \*
 
-- a. Ein Berufsfeld wird geführt, wenn sich pro Schule mindestens 6 Schülerinnen und Schüler anmelden.
-- b. Die Klassengrösse in Berufsfeld-Fächern und Berufsfeld-Ergänzungskursen, die nicht im Halbklassen-Unterricht geführt werden, beträgt maximal 24 Schülerinnen und Schüler.
-- c. \* Gleiche Berufsfeldfächer verschiedener Berufsfelder können zusammengelegt werden; die Berufsfeld-Ergänzungskurse Werken, Pädagogik / Psychologie werden nach Möglichkeit mit den Berufsfeld-Fächern zusammengelegt.
-- d. Folgende Berufsfeld-Fächer und Berufsfeld-Ergänzungskurse werden im Halbklassen-Unterricht mit maximal 12 Schülerinnen und Schülern geführt:
-  -  Werken (Berufsfeld Pädagogik, Soziales, Kunst),
-  -  Chemie-Praktikum (Berufsfeld Gesundheit),
-  -  Physik-Praktikum (Berufsfeld Gesundheit),
-  -  Gestalten am Computer (Berufsfeld Kunst),
-  -  Hauswirtschaft (Berufsfeld-Ergänzungskurs),
-  -  Textiles Gestalten (Berufsfeld-Ergänzungskurs),
-  -  Laborarbeit (Berufsfeld-Ergänzungskurs).
-- e. Für die Berufsfeld-Ergänzungskurse beträgt die mittlere Teilnehmerzahl über alle Kurse mindestens 10 Schülerinnen und Schüler; Kurse, die mit andern Berufsfeld-Fächern oder Freifächern zusammengelegt werden, werden geführt, falls die entsprechenden Fächer zustande gekommen sind.
-- f. \* Der Berufsfeld-Ergänzungskurs Instrumentalunterricht wird in Abweichung von Bst. e im Einzelunterricht erteilt und zählt nicht mit zur mittleren Teilnehmerzahl.
+- a. \* Ein Berufsfeld wird an einer Schule geführt, wenn sich pro Schule mindestens 6 Schülerinnen und Schüler anmelden.
+- a<sup>bis</sup>. \* Wird die Mindestanzahl Schülerinnen und Schülern an einer Schule gemäss Bst. a nicht erreicht, kann ein Berufsfeld trotzdem geführt werden, sofern sich kantonal mindestens 6 Schülerinnen und Schüler für ein Berufsfeld anmelden.
+- b. \* Die Klassengrösse in Berufsfeld-Fächern und Berufsfeld-Plus-Kursen, die nicht im Halbklassen-Unterricht geführt werden, beträgt maximal 24 Schülerinnen und Schüler.
+- c. \* Gleiche Berufsfeldfächer verschiedener Berufsfelder können nicht zusammengelegt werden. Davon abweichend können im Berufsfeldfach Informatik maximal 2 Berufsfelder gemeinsam unterrichtet werden.
+- d. \* Folgende Berufsfeld-Fächer und Berufsfeld-Plus-Kurse werden im Halbklassen-Unterricht mit maximal 12 Schülerinnen und Schülern geführt:
+  -  Werken (Berufsfeld Pädagogik, Soziale Arbeit, Gestaltung und Kunst);
+  -  Chemie-Praktikum (Berufsfeld Gesundheit/Naturwissenschaften, Pädagogik);
+  -  Physik-Praktikum (Berufsfeld Gesundheit/Naturwissenschaften, Pädagogik);
+  -  Gestalten am Computer (Berufsfeld Gestaltung und Kunst);
+  -  Ernährungslehre (Berufsfeld-Plus-Kurs);
+  -  Textiles Gestalten (Berufsfeld-Plus-Kurs);
+  -  Einführung Laborarbeit (Berufsfeld-Plus-Kurs);
+  -  Informatik (alle Berufsfelder);
+  -  Gehörbildung (Berufsfeld Pädagogik, Musik).
+- e. \* Für die Berufsfeld Plus-Kurse beträgt die mittlere Teilnehmerzahl über alle Kurse mindestens 12 Schülerinnen und Schüler.
+- f. \* …
 
-<sup>4</sup> Für den Methodenzentrierten Unterricht stehen zusätzlich 0,5 Jahreslektionen als Pool für die Arbeit am Portfolio, selbst organisierten Lernen und Lernberatung zur Verfügung. \*
+<sup>4</sup> … \*
 
-<sup>5</sup> Für die Projektarbeit stehen pro 3 laut Stundentafel zu erteilenden Lektionen zusätzlich höchstens 3 weitere zur Verfügung. In diesem Rahmen können neben den Lehrerinnen und Lehrern externe Fachleute zugezogen werden.
+<sup>4<sup>bis</sup></sup> Für den kantonalen Lernbereich «Schulspezifisches» stehen pro 5 laut Stundentafel zu erteilenden Lektionen zusätzlich 4 weitere Lektionen für Projektarbeiten, Arbeit am Portfolio, selbst organisiertes Lernen und die Lernberatung zur Verfügung. In diesem Rahmen können von den Lehrpersonen externe Fachpersonen zugezogen werden. \*
+
+<sup>5</sup> … \*
 
 <sup>6</sup> Für die Freifächer sind zu Beginn des Kurses folgende Schülerzahlen einzuhalten:
 
@@ -563,6 +569,12 @@ beschliesst:
 
 <sup>1</sup> Für Schülerinnen und Schüler, die im Schuljahr 2011/2012 die 3. Klasse der FMS besuchen, gilt § 12a in der Fassung vom 11. Mai 2004[^8].
 
+###### § 44b \* Übergangsbestimmungen zur Änderung vom 29. Juni 2021
+
+<sup>1</sup> Für Schülerinnen und Schüler, die bis und mit Schuljahr 2020/21 in die FMS eingetreten sind, gelten die Bestimmungen gemäss der am 1. August 2020 gültigen Fassung.
+
+<sup>2</sup> Bei Remotionen oder anderen Verzögerungen der schulischen Laufbahn sowie bei Beschleunigungen derselben kommen die Bestimmungen der entsprechenden Jahrgangsstufe zur Anwendung.
+
 ###### § 45 Inkrafttreten
 
 <sup>1</sup> Diese Verordnung tritt am 1. August 2003 in Kraft.
@@ -657,6 +669,35 @@ GS 34.0985
 | 15.09.2020 | 01.08.2020 | § 8a Abs. 2<sup>bis</sup> | eingefügt | GS 2020.072 |
 | 15.09.2020 | 01.08.2020 | § 10 Abs. 1 | geändert | GS 2020.072 |
 | 15.09.2020 | 01.08.2020 | § 10 Abs. 2 | geändert | GS 2020.072 |
+| 29.06.2021 | 01.08.2021 | § 8 Abs. 3, Bst. b. | geändert | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 8 Abs. 3, Bst. c. | geändert | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 8 Abs. 3, Bst. d. | geändert | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 8 Abs. 3, Bst. e. | eingefügt | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 12a Abs. 1, Bst. a. | aufgehoben | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 12a Abs. 1, Bst. b. | geändert | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 12a Abs. 1, Bst. c. | aufgehoben | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 12a Abs. 1, Bst. d. | aufgehoben | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 12a Abs. 3 | geändert | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 12a Abs. 3, Bst. a. | geändert | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 12a Abs. 3, Bst. a<sup>bis</sup>. | eingefügt | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 12a Abs. 3, Bst. b. | geändert | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 12a Abs. 3, Bst. c. | geändert | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 12a Abs. 3, Bst. d. | geändert | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 12a Abs. 3, Bst. d., 1. | geändert | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 12a Abs. 3, Bst. d., 2. | geändert | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 12a Abs. 3, Bst. d., 3. | geändert | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 12a Abs. 3, Bst. d., 4. | geändert | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 12a Abs. 3, Bst. d., 5. | geändert | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 12a Abs. 3, Bst. d., 6. | geändert | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 12a Abs. 3, Bst. d., 7. | geändert | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 12a Abs. 3, Bst. d., 8. | eingefügt | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 12a Abs. 3, Bst. d., 9. | eingefügt | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 12a Abs. 3, Bst. e. | geändert | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 12a Abs. 3, Bst. f. | aufgehoben | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 12a Abs. 4 | aufgehoben | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 12a Abs. 4<sup>bis</sup> | eingefügt | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 12a Abs. 5 | aufgehoben | GS 2021.064 |
+| 29.06.2021 | 01.08.2021 | § 44b | eingefügt | GS 2021.064 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -684,6 +725,10 @@ GS 34.0985
 | § 8 Abs. 1, Bst. j. | 28.01.2014 | 01.01.2015 | eingefügt | GS 2014.010 |
 | § 8 Abs. 2 | 28.01.2014 | 01.01.2015 | eingefügt | GS 2014.010 |
 | § 8 Abs. 3 | 28.01.2014 | 01.01.2015 | eingefügt | GS 2014.010 |
+| § 8 Abs. 3, Bst. b. | 29.06.2021 | 01.08.2021 | geändert | GS 2021.064 |
+| § 8 Abs. 3, Bst. c. | 29.06.2021 | 01.08.2021 | geändert | GS 2021.064 |
+| § 8 Abs. 3, Bst. d. | 29.06.2021 | 01.08.2021 | geändert | GS 2021.064 |
+| § 8 Abs. 3, Bst. e. | 29.06.2021 | 01.08.2021 | eingefügt | GS 2021.064 |
 | § 8a | 28.01.2014 | 01.01.2015 | eingefügt | GS 2014.010 |
 | § 8a Abs. 1 | 22.12.2015 | 01.01.2016 | geändert | GS 2015.098 |
 | § 8a Abs. 1 | 15.09.2020 | 01.08.2020 | geändert | GS 2020.072 |
@@ -714,12 +759,36 @@ GS 34.0985
 | § 12 | 17.05.2011 | 01.08.2011 | aufgehoben | GS 37.530 |
 | § 12a | 11.05.2004 | 01.08.2004 | eingefügt | GS 35.145 |
 | § 12a | 17.05.2011 | 01.08.2011 | Titel geändert | GS 37.530 |
+| § 12a Abs. 1, Bst. a. | 29.06.2021 | 01.08.2021 | aufgehoben | GS 2021.064 |
+| § 12a Abs. 1, Bst. b. | 29.06.2021 | 01.08.2021 | geändert | GS 2021.064 |
+| § 12a Abs. 1, Bst. c. | 29.06.2021 | 01.08.2021 | aufgehoben | GS 2021.064 |
+| § 12a Abs. 1, Bst. d. | 29.06.2021 | 01.08.2021 | aufgehoben | GS 2021.064 |
 | § 12a Abs. 2 | 17.05.2011 | 01.08.2011 | aufgehoben | GS 37.530 |
+| § 12a Abs. 3 | 29.06.2021 | 01.08.2021 | geändert | GS 2021.064 |
+| § 12a Abs. 3, Bst. a. | 29.06.2021 | 01.08.2021 | geändert | GS 2021.064 |
+| § 12a Abs. 3, Bst. a<sup>bis</sup>. | 29.06.2021 | 01.08.2021 | eingefügt | GS 2021.064 |
+| § 12a Abs. 3, Bst. b. | 29.06.2021 | 01.08.2021 | geändert | GS 2021.064 |
 | § 12a Abs. 3, Bst. c. | 17.05.2011 | 01.08.2011 | geändert | GS 37.530 |
+| § 12a Abs. 3, Bst. c. | 29.06.2021 | 01.08.2021 | geändert | GS 2021.064 |
+| § 12a Abs. 3, Bst. d. | 29.06.2021 | 01.08.2021 | geändert | GS 2021.064 |
 | § 12a Abs. 3, Bst. d., 1. | 17.05.2011 | 01.08.2011 | geändert | GS 37.530 |
+| § 12a Abs. 3, Bst. d., 1. | 29.06.2021 | 01.08.2021 | geändert | GS 2021.064 |
+| § 12a Abs. 3, Bst. d., 2. | 29.06.2021 | 01.08.2021 | geändert | GS 2021.064 |
+| § 12a Abs. 3, Bst. d., 3. | 29.06.2021 | 01.08.2021 | geändert | GS 2021.064 |
+| § 12a Abs. 3, Bst. d., 4. | 29.06.2021 | 01.08.2021 | geändert | GS 2021.064 |
+| § 12a Abs. 3, Bst. d., 5. | 29.06.2021 | 01.08.2021 | geändert | GS 2021.064 |
+| § 12a Abs. 3, Bst. d., 6. | 29.06.2021 | 01.08.2021 | geändert | GS 2021.064 |
 | § 12a Abs. 3, Bst. d., 7. | 17.05.2011 | 01.08.2011 | eingefügt | GS 37.530 |
+| § 12a Abs. 3, Bst. d., 7. | 29.06.2021 | 01.08.2021 | geändert | GS 2021.064 |
+| § 12a Abs. 3, Bst. d., 8. | 29.06.2021 | 01.08.2021 | eingefügt | GS 2021.064 |
+| § 12a Abs. 3, Bst. d., 9. | 29.06.2021 | 01.08.2021 | eingefügt | GS 2021.064 |
+| § 12a Abs. 3, Bst. e. | 29.06.2021 | 01.08.2021 | geändert | GS 2021.064 |
 | § 12a Abs. 3, Bst. f. | 17.05.2011 | 01.08.2011 | geändert | GS 37.530 |
+| § 12a Abs. 3, Bst. f. | 29.06.2021 | 01.08.2021 | aufgehoben | GS 2021.064 |
 | § 12a Abs. 4 | 17.05.2011 | 01.08.2011 | geändert | GS 37.530 |
+| § 12a Abs. 4 | 29.06.2021 | 01.08.2021 | aufgehoben | GS 2021.064 |
+| § 12a Abs. 4<sup>bis</sup> | 29.06.2021 | 01.08.2021 | eingefügt | GS 2021.064 |
+| § 12a Abs. 5 | 29.06.2021 | 01.08.2021 | aufgehoben | GS 2021.064 |
 | § 14 Abs. 2, Bst. k. | 22.12.2015 | 01.01.2016 | geändert | GS 2015.095 |
 | § 14 Abs. 2, Bst. l. | 22.12.2015 | 01.01.2016 | eingefügt | GS 2015.095 |
 | § 21 | 11.05.2004 | 01.08.2004 | totalrevidiert | GS 35.145 |
@@ -746,6 +815,7 @@ GS 34.0985
 | § 43b | 16.09.2008 | 01.11.2008 | eingefügt | GS 36.769 |
 | § 43c | 17.05.2011 | 01.08.2011 | totalrevidiert | GS 37.530 |
 | § 44a | 17.05.2011 | 01.08.2011 | eingefügt | GS 37.530 |
+| § 44b | 29.06.2021 | 01.08.2021 | eingefügt | GS 2021.064 |
 
 [^1]: SGS 100
 [^2]: SGS 649.2
