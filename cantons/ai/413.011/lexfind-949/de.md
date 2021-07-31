@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "413.011"
 title: "Standeskommissionsbeschluss betreffend Brückenangebote"
 lang: "de"
-version: "2020-08-01"
-source: "https://www.lexfind.ch/tolv/189527/de"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/210109/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/949"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Appenzell Innerrhoden
 
 Standeskommissionsbeschluss betreffend
 Brückenangebote
-vom 26. Mai 2008 (Stand 1. August 2020)
+vom 26. Mai 2008 (Stand 1. August 2021)
 Die Standeskommission des Kantons Appenzell I.Rh.,
 gestützt auf Art. 3 der Schulverordnung vom 21. Juni 2004 (SchV), *
 beschliesst:
@@ -139,9 +139,9 @@ Der Kanton kann das gesamte Schulgeld des Brückenangebotes übernehmen, sofern 
 Grundbildung anerkannt wird.
 3
 
-In Härtefällen kann die Standeskommission auf Gesuch hin die Übernahme
-der Schulkosten bis zum Gesamtbetrag bewilligen.
 4
+
+…*
 
 Art. 7 *
 
@@ -160,23 +160,23 @@ wird, dass dies trotz grösster Bemühungen nicht gelungen ist;
 eine quittierte Schulgeldrechnung vorgelegt wird.
 
 In Härtefällen kann das Departement den Kantonsbeitrag früher auszahlen,
-im Regelfall direkt an das Brückenangebot. Es verfügt eine Rückzahlung
-durch den Jugendlichen oder dessen Eltern, wenn das Angebot nicht ordentlich absolviert wurde oder wenn
+im Regelfall direkt an den Anbieter des Brückenangebots. Es verfügt eine
+Rückzahlung durch den Jugendlichen oder dessen Eltern, wenn das
+Angebot nicht ordentlich absolviert wurde oder wenn *
 2
 
 a)
 b)
 
 Art. 8
+1
 
 im Falle einer fehlenden beruflichen Lösung kein Nachweis erbracht
 ist, dass dies trotz grösster Bemühungen nicht gelungen ist;
 im Falle der unterbliebenen Direktzahlung kein quittierte Schulgeldrechnung vorgelegt wird.
 Stipendien
 
-Für Brückenangebote werden keine Stipendien ausgerichtet, es sei denn,
-sie bilden einen anerkannten Teil der beruflichen Ausbildung.
-1
+…*
 
 Art. 9
 
@@ -190,6 +190,7 @@ Ausbildungen bewilligen.
 2
 
 Diese werden vom Kanton finanziert.
+
 3
 
 413.011
@@ -446,6 +447,36 @@ eingefügt
 
 2019-40
 
+26.10.2021
+
+01.08.2021
+
+Art. 6 Abs. 4
+
+aufgehoben
+
+2021-33
+
+26.10.2021
+
+01.08.2021
+
+Art. 7 Abs. 2
+
+geändert
+
+2021-33
+
+26.10.2021
+
+01.08.2021
+
+Art. 8 Abs. 1
+
+aufgehoben
+
+2021-33
+
 5
 
 413.011
@@ -513,6 +544,16 @@ geändert
 
 2019-40
 
+Art. 6 Abs. 4
+
+26.10.2021
+
+01.08.2021
+
+aufgehoben
+
+2021-33
+
 Art. 7
 
 02.11.2010
@@ -522,6 +563,26 @@ Art. 7
 geändert
 
 -
+
+Art. 7 Abs. 2
+
+26.10.2021
+
+01.08.2021
+
+geändert
+
+2021-33
+
+Art. 8 Abs. 1
+
+26.10.2021
+
+01.08.2021
+
+aufgehoben
+
+2021-33
 
 Art. A1-1 Abs. 1, 1. 05.11.2019
 
