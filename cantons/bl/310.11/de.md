@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "310.11"
 title: "Finanzhaushaltsverordnung"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192587/de"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/207897/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2778"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 310.11
 
 Finanzhaushaltsverordnung (Vo FHG)
-Vom 14. November 2017 (Stand 1. Januar 2021)
+Vom 14. November 2017 (Stand 1. August 2021)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
@@ -720,7 +720,9 @@ die schulischen Aufgaben- und Leistungschecks;
 e.
 die Kulturvertragspauschale,
 f. * die bedarfsabhängigen Leistungen der Behinderten- und Jugendhilfe,
-g. * die bedarfsabhängigen Leistungen der Sonderschulung und der Leistungen gemäss § 10 Abs. 2, § 12 und § 13 der Verordnung für die Sonderschulung vom 13. Mai 20031).
+g. * die bedarfsabhängigen Leistungen der Speziellen Förderung an einer Privatschule, der integrativen oder separativen Sonderschulung und der
+heilpädagogischen Früherziehung gemäss der Verordnung über die
+Spezielle Förderung, die Sonderschulung und die heilpädagogische Früherziehung vom xx.yy.zzzz1).
 § 40
 Verwaltungsinterne Ausgabenbewilligungen (§ 38 Abs. 3 FHG)
 1
@@ -1919,6 +1921,16 @@ Name geändert
 
 GS 2020.103
 
+22.06.2021
+
+01.08.2021
+
+§ 39 Abs. 5, lit. g.
+
+geändert
+
+GS 2021.058
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2017.064
@@ -2384,6 +2396,16 @@ GS 2020.103
 eingefügt
 
 GS 2020.103
+
+§ 39 Abs. 5, lit. g.
+
+22.06.2021
+
+01.08.2021
+
+geändert
+
+GS 2021.058
 
 § 40 Abs. 2
 
