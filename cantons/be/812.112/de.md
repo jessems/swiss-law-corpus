@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "812.112"
 title: "Spitalversorgungsverordnung"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/202026/de"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/207870/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20136"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 812.112
 
 Spitalversorgungsverordnung (SpVV)
-vom 23.10.2013 (Stand 01.01.2021)
+vom 23.10.2013 (Stand 01.08.2021)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 4, Artikel 5, Artikel 39 Absatz 2, Artikel 54 Absatz 3, Artikel
@@ -47,7 +47,7 @@ Beide Geschlechter sind angemessen vertreten.
 Art. 2
 Organisation
 1
-Das Spitalamt führt das Sekretariat der Kommissionen.
+Das Gesundheitsamt führt das Sekretariat der Kommissionen. *
 2
 
 Es erstellt insbesondere über jede Kommissionssitzung ein Protokoll mit den
@@ -347,9 +347,8 @@ Spitalseelsorge
 Das im Kanton Bern gelegene Listenspital *
 a*
 
-legt dem Spitalamt in einem Konzept dar, wie es die Spitalseelsorge für
-alle Patientinnen und Patienten sowie deren Angehörige sicherstellt,
-b * reicht dem Spitalamt jährlich einen Tätigkeitsbericht ein.
+legt dem Gesundheitsamt in einem Konzept dar, wie es die Spitalseelsorge für alle Patientinnen und Patienten sowie deren Angehörige sicherstellt,
+b * reicht dem Gesundheitsamt jährlich einen Tätigkeitsbericht ein.
 2
 Das Konzept zeigt auf: *
 a*
@@ -436,13 +435,12 @@ Sie erheben mit geeigneten Methoden den Finanzbedarf, um ihre weitere Infrastruk
 Sie liefern die nach den Absätzen 1 bis 3 erhobenen Daten innert der in Anhang 5 genannten Fristen an die Gesundheits-, Sozial- und Integrationsdirektion. *
 5
 
-Das Spitalamt organisiert und finanziert die Ersterhebung der Daten über den
-Zustand der Gebäude.
+Das Gesundheitsamt organisiert und finanziert die Ersterhebung der Daten
+über den Zustand der Gebäude. *
 Art. 19
 3. Auswertung *
 1
-Das Spitalamt wertet die von den Listenspitälern und Listengeburtshäusern
-erhaltenen Daten aus.
+Das Gesundheitsamt wertet die von den Listenspitälern und Listengeburtshäusern erhaltenen Daten aus. *
 2
 
 Die Gesundheits-, Sozial- und Integrationsdirektion fasst ihre Erkenntnisse
@@ -457,7 +455,8 @@ den Dialog, damit diese ihre Investitionsstrategie gegebenenfalls anpassen.
 Art. 20
 *
 1
-Das Spitalamt rechnet die pauschale Abgeltung nach Artikel 58 SpVG im Folgejahr des betreffenden Abrechnungsjahrs durch Verfügung ab.
+Das Gesundheitsamt rechnet die pauschale Abgeltung nach Artikel 58 SpVG
+im Folgejahr des betreffenden Abrechnungsjahrs durch Verfügung ab. *
 
 3.6.2 Ambulante psychiatrische Spitalversorgungsleistungen *
 Art. 20a * Leistungskategorien und einzelne Leistungen
@@ -719,7 +718,7 @@ Listengeburtshauses sowie die Art des finanzierten Vorhabens.
 Vorzeitige Rückzahlungen des gesamten Darlehens oder der jährlichen Rückerstattungsrate sind zulässig.
 Art. 24a * Endabrechnung aus Leistungsverträgen
 1
-Das Spitalamt verfügt die Endabrechnungen aus den Leistungsverträgen spätestens ein Jahr nach Vertragsende.
+Das Gesundheitsamt verfügt die Endabrechnungen aus den Leistungsverträgen spätestens ein Jahr nach Vertragsende. *
 
 4 Rettungswesen
 Art. 25
@@ -728,15 +727,15 @@ Sanitätsnotrufzentrale
 Die Sanitätsnotrufzentrale
 a
 b
-c
-d
+c*
+d*
 e
 
 mobilisiert die für die Rettung und den Transport geeigneten sanitätsdienstlichen Mittel auf der Strasse, auf dem Wasser und in der Luft,
 führt den Einsatz, bis entweder eine sanitätsdienstliche Einsatzleitung vor
 Ort die operative Führung übernimmt oder der Einsatz mit der Hospitalisierung der verletzten oder erkrankten Person abgeschlossen ist,
-unterstützt nach den Vorgaben des Kantonsarztamts die bei Grossereignissen vor Ort tätige Einsatzleitung,
-unterstützt das Kantonsarztamt in allen Lagen als Einsatz- und Datenzentrale,
+unterstützt nach den Vorgaben des Gesundheitsamts die bei Grossereignissen vor Ort tätige Einsatzleitung,
+unterstützt das Gesundheitsamt in allen Lagen als Einsatz- und Datenzentrale,
 betreibt das Informations- und Einsatzsystem Sanität (IES).
 
 Art. 26
@@ -877,7 +876,8 @@ Art. 36
 Aus- und Weiterbildungsleistung
 1. Grundsatz
 1
-Das Spitalamt legt die vom Leistungserbringer geforderte Aus- und Weiterbildungsleistung in Form von Ausbildungspunkten und die entsprechende Abgeltung in Form des Frankenbetrags fest.
+Das Gesundheitsamt legt die vom Leistungserbringer geforderte Aus- und
+Weiterbildungsleistung in Form von Ausbildungspunkten und die entsprechende Abgeltung in Form des Frankenbetrags fest. *
 Art. 37
 2. In Form von Aus- und Weiterbildungspunkten
 1
@@ -918,16 +918,16 @@ Standard gemäss Artikel 33 Absatz 3.
 Art. 39
 Abgeltung der Aus- und Weiterbildungsleistung
 1
-Das Spitalamt entrichtet für die durch den Leistungserbringer erbrachte Ausund Weiterbildungsleistung die Abgeltung gemäss Anhang 4, abzüglich der
-Vergütungen für die Aus- und Weiterbildungsleistung, die der Leistungserbringer gemäss KVG erhält. *
+Das Gesundheitsamt entrichtet für die durch den Leistungserbringer erbrachte Aus- und Weiterbildungsleistung die Abgeltung gemäss Anhang 4, abzüglich
+der Vergütungen für die Aus- und Weiterbildungsleistung, die der Leistungserbringer gemäss KVG erhält. *
 2
 
 Liegt die Summe dieser Abgeltungen für die tatsächlich erbrachte Aus- und
-Weiterbildungsleistung unter der Summe, die der Leistungserbringer nach Artikel 38 Absatz 1 im betreffenden Rechnungsjahr erhalten hat, zahlt der Leistungserbringer die Differenz an das Spitalamt.
+Weiterbildungsleistung unter der Summe, die der Leistungserbringer nach Artikel 38 Absatz 1 im betreffenden Rechnungsjahr erhalten hat, zahlt der Leistungserbringer die Differenz an das Gesundheitsamt. *
 3
 
 Liegt die Summe dieser Abgeltungen für die tatsächlich erbrachte Aus- und
-Weiterbildungsleistung über der Summe, die der Leistungserbringer nach Artikel 38 Absatz 1 im betreffenden Rechnungsjahr erhalten hat, zahlt das Spitalamt die Differenz an den Leistungserbringer.
+Weiterbildungsleistung über der Summe, die der Leistungserbringer nach Artikel 38 Absatz 1 im betreffenden Rechnungsjahr erhalten hat, zahlt das Gesundheitsamt die Differenz an den Leistungserbringer. *
 Art. 40
 Ausgleichszahlung
 1
@@ -943,7 +943,7 @@ betreffenden Rechnungsjahr erhalten hat, entspricht die Ausgleichszahlung
 dem dreifachen Betrag, der sich aus der Multiplikation der prozentualen Abweichung zwischen verfügter und effektiv erbrachter Aus- und Weiterbildungsleistung mit der verfügten Abgeltung ergibt.
 4
 
-Das Spitalamt legt die Ausgleichszahlung durch Verfügung fest.
+Das Gesundheitsamt legt die Ausgleichszahlung durch Verfügung fest. *
 
 19
 
@@ -953,7 +953,7 @@ Das Spitalamt legt die Ausgleichszahlung durch Verfügung fest.
 Art. 40a * Zusammensetzung
 1
 Zur Gewährung von Beiträgen für medizinische Innovationen unterstützt ein
-Beirat das Spitalamt. Dieser besteht aus folgenden acht stimmberechtigten Mitgliedern:
+Beirat das Gesundheitsamt. Dieser besteht aus folgenden acht stimmberechtigten Mitgliedern: *
 a
 b
 
@@ -976,27 +976,25 @@ Der Beirat prüft, ob die Beitragsgesuche die Voraussetzungen für Beiträge
 nach Artikel 116 SpVG erfüllen.
 2
 
-Er gibt zuhanden des Spitalamts begründete Empfehlungen darüber ab, in
-welcher Weise das Spitalamt über die Beitragsgesuche entscheiden soll. Bei
-Stimmengleichheit begründet er beide Standpunkte.
+Er gibt zuhanden des Gesundheitsamts begründete Empfehlungen darüber
+ab, in welcher Weise das Gesundheitsamt über die Beitragsgesuche entscheiden soll. Bei Stimmengleichheit begründet er beide Standpunkte. *
 3
 
-Er legt dem Spitalamt allfällige Minderheitsempfehlungen offen.
+Er legt dem Gesundheitsamt allfällige Minderheitsempfehlungen offen. *
 
 Art. 40d * Entschädigung
 1
 Die Entschädigung der Mitglieder richtet sich sinngemäss nach der Verordnung vom 2. Juli 1980 über die Taggelder und Reiseentschädigungen der Mitglieder staatlicher Kommissionen.
 Art. 40e * Vorsitz und Sekretariat
 1
-Die Vorsteherin oder der Vorsteher des Spitalamts führt von Amtes wegen
-den Vorsitz des Beirats und hat kein Stimmrecht.
+Die Vorsteherin oder der Vorsteher des Gesundheitsamts führt von Amtes wegen den Vorsitz des Beirats und hat kein Stimmrecht. *
 2
 3
 
-Das Spitalamt führt das Sekretariat des Beirats.
+Das Gesundheitsamt führt das Sekretariat des Beirats. *
 
-Es holt bei den Gesuchstellerinnen und Gesuchstellern insbesondere die Zustimmung ein, die beim Spitalamt eingereichten Beitragsgesuche dem Beirat
-zur Prüfung zu unterbreiten.
+Es holt bei den Gesuchstellerinnen und Gesuchstellern insbesondere die Zustimmung ein, die beim Gesundheitsamt eingereichten Beitragsgesuche dem
+Beirat zur Prüfung zu unterbreiten. *
 
 812.112
 
@@ -1118,12 +1116,12 @@ Integrationsdirektion die Daten gemäss Anhang 6. *
 
 3
 
-Das Spitalamt kann weitere Daten erheben, die für die Aufsichtstätigkeit erforderlich sind. Die Daten sind so weit zu anonymisieren, dass Rückschlüsse auf
-andere Personen als die Leistungserbringer ausgeschlossen sind.
+Das Gesundheitsamt kann weitere Daten erheben, die für die Aufsichtstätigkeit erforderlich sind. Die Daten sind so weit zu anonymisieren, dass Rückschlüsse auf andere Personen als die Leistungserbringer ausgeschlossen
+sind. *
 4
 
-Die Leistungserbringer übermitteln dem Spitalamt die Daten gemäss den Ziffern 1, 5, 5a sowie 6 bis 6b des Anhangs 5 auf der elektronischen Plattform, die
-ihnen das Spitalamt zur Verfügung stellt. *
+Die Leistungserbringer übermitteln dem Gesundheitsamt die Daten gemäss
+den Ziffern 1, 5, 5a sowie 6 bis 6b des Anhangs 5 auf der elektronischen Plattform, die ihnen das Gesundheitsamt zur Verfügung stellt. *
 
 8 Übergangsbestimmungen
 Art. 49 *
@@ -1898,14 +1896,137 @@ BAG-Fundstelle
 20-126
 
 27
+Beschluss
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
 
 812.112
+Inkrafttreten
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+
+Element
+Art. 2 Abs. 1
+Art. 15a Abs. 1, a
+Art. 15a Abs. 1, b
+Art. 18a Abs. 5
+Art. 19 Abs. 1
+Art. 20 Abs. 1
+Art. 24a Abs. 1
+Art. 25 Abs. 1, c
+Art. 25 Abs. 1, d
+Art. 36 Abs. 1
+Art. 39 Abs. 1
+Art. 39 Abs. 2
+Art. 39 Abs. 3
+Art. 40 Abs. 4
+Art. 40a Abs. 1
+Art. 40c Abs. 2
+Art. 40c Abs. 3
+Art. 40e Abs. 1
+Art. 40e Abs. 2
+Art. 40e Abs. 3
+Art. 48 Abs. 3
+Art. 48 Abs. 4
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+
+812.112
+
+28
 
 Änderungstabelle - nach Artikel
 Element
 Erlass
 Art. 1 Abs. 1
 Art. 1 Abs. 1a
+Art. 2 Abs. 1
 Art. 3 Abs. 2
 Art. 4
 Art. 5 Abs. 2
@@ -1935,6 +2056,8 @@ Art. 15a
 Art. 15a
 Art. 15a Abs. 1
 Art. 15a Abs. 1, a
+Art. 15a Abs. 1, a
+Art. 15a Abs. 1, b
 Art. 15a Abs. 1, b
 Art. 15a Abs. 2
 Art. 15a Abs. 2, a
@@ -1942,14 +2065,12 @@ Art. 15a Abs. 2, b
 Art. 15a Abs. 2, c
 Art. 15a Abs. 2, d
 Art. 15a Abs. 2, e
-Art. 15a Abs. 2, f
-Art. 15a Abs. 2, g
-Art. 15b
 
 Beschluss
 23.10.2013
 18.11.2020
 23.05.2018
+30.06.2021
 18.11.2020
 18.11.2020
 18.11.2020
@@ -1979,21 +2100,21 @@ Beschluss
 18.11.2020
 18.11.2020
 18.11.2020
+30.06.2021
+18.11.2020
+30.06.2021
 18.11.2020
 18.11.2020
 18.11.2020
 18.11.2020
 18.11.2020
 18.11.2020
-18.11.2020
-18.11.2020
-18.11.2020
-16.09.2015
 
 Inkrafttreten
 01.01.2014
 01.01.2021
 01.07.2018
+01.08.2021
 01.01.2021
 01.01.2021
 01.01.2021
@@ -2023,22 +2144,22 @@ Inkrafttreten
 01.01.2021
 01.01.2021
 01.01.2021
+01.08.2021
+01.01.2021
+01.08.2021
 01.01.2021
 01.01.2021
 01.01.2021
 01.01.2021
 01.01.2021
 01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.12.2015
 
 Änderung
 Erstfassung
 geändert
 eingefügt
 geändert
+geändert
 Titel geändert
 geändert
 geändert
@@ -2067,11 +2188,10 @@ eingefügt
 Titel geändert
 geändert
 eingefügt
-eingefügt
 geändert
 eingefügt
-eingefügt
-eingefügt
+geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -2082,6 +2202,7 @@ BAG-Fundstelle
 13-91
 20-126
 18-043
+21-057
 20-126
 20-126
 20-126
@@ -2111,19 +2232,21 @@ BAG-Fundstelle
 20-126
 20-126
 20-126
+21-057
+20-126
+21-057
 20-126
 20-126
 20-126
 20-126
 20-126
 20-126
-20-126
-20-126
-20-126
-15-69
 
-812.112
+29
 Element
+Art. 15a Abs. 2, f
+Art. 15a Abs. 2, g
+Art. 15b
 Art. 15b
 Art. 15b Abs. 1
 Art. 15b Abs. 2
@@ -2135,10 +2258,13 @@ Art. 18 Abs. 4
 Art. 18 Abs. 5
 Art. 18a
 Art. 18a Abs. 4
+Art. 18a Abs. 5
 Art. 19
+Art. 19 Abs. 1
 Art. 19 Abs. 2
 Titel 3.6.1
 Art. 20
+Art. 20 Abs. 1
 Titel 3.6.2
 Art. 20a
 Art. 20a Abs. 1
@@ -2163,17 +2289,14 @@ Art. 23 Abs. 2
 Art. 24
 Art. 24 Abs. 1
 Art. 24a
-Art. 26 Abs. 1
-Art. 26a
-Art. 26a Abs. 1
-Art. 27
-Art. 27 Abs. 2, b
-Art. 27a
 
-28
+812.112
 Beschluss
 18.11.2020
 18.11.2020
+16.09.2015
+18.11.2020
+18.11.2020
 18.11.2020
 16.09.2015
 16.09.2015
@@ -2183,10 +2306,13 @@ Beschluss
 16.09.2015
 16.09.2015
 18.11.2020
+30.06.2021
 16.09.2015
+30.06.2021
 18.11.2020
 09.11.2016
 09.11.2016
+30.06.2021
 09.11.2016
 09.11.2016
 18.11.2020
@@ -2211,16 +2337,13 @@ Beschluss
 09.11.2016
 18.11.2020
 16.09.2015
-18.11.2020
-16.09.2015
-09.11.2016
-09.11.2016
-04.12.2013
-09.11.2016
 
 Inkrafttreten
 01.01.2021
 01.01.2021
+01.12.2015
+01.01.2021
+01.01.2021
 01.01.2021
 01.12.2015
 01.12.2015
@@ -2230,10 +2353,13 @@ Inkrafttreten
 01.12.2015
 01.12.2015
 01.01.2021
+01.08.2021
 01.12.2015
+01.08.2021
 01.01.2021
 01.01.2017
 01.01.2017
+01.08.2021
 01.01.2017
 01.01.2017
 01.01.2021
@@ -2258,14 +2384,11 @@ Inkrafttreten
 01.01.2017
 01.01.2021
 01.12.2015
-01.01.2021
-01.12.2015
-01.01.2017
-01.01.2017
-01.01.2014
-01.01.2017
 
 Änderung
+eingefügt
+eingefügt
+eingefügt
 Titel geändert
 geändert
 eingefügt
@@ -2277,44 +2400,44 @@ aufgehoben
 aufgehoben
 eingefügt
 geändert
-Titel geändert
-geändert
-eingefügt
-Titel geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-Titel geändert
-geändert
-Titel geändert
 geändert
 Titel geändert
 geändert
 geändert
+eingefügt
 Titel geändert
 geändert
 eingefügt
+eingefügt
 geändert
 eingefügt
 geändert
-aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+Titel geändert
+geändert
+Titel geändert
+geändert
+Titel geändert
+geändert
+geändert
+Titel geändert
 geändert
 eingefügt
 
 BAG-Fundstelle
 20-126
 20-126
+15-69
+20-126
+20-126
 20-126
 15-69
 15-69
@@ -2324,10 +2447,13 @@ BAG-Fundstelle
 15-69
 15-69
 20-126
+21-057
 15-69
+21-057
 20-126
 16-077
 16-077
+21-057
 16-077
 16-077
 20-126
@@ -2352,18 +2478,18 @@ BAG-Fundstelle
 16-077
 20-126
 15-69
-20-126
-15-69
-16-077
-16-077
-14-8
-16-077
-
-29
 
 812.112
-
 Element
+Art. 24a Abs. 1
+Art. 25 Abs. 1, c
+Art. 25 Abs. 1, d
+Art. 26 Abs. 1
+Art. 26a
+Art. 26a Abs. 1
+Art. 27
+Art. 27 Abs. 2, b
+Art. 27a
 Art. 27a Abs. 1
 Art. 27b
 Art. 27b Abs. 1
@@ -2374,19 +2500,227 @@ Art. 30
 Art. 31 Abs. 1
 Art. 31 Abs. 1
 Art. 31 Abs. 2, b
+Art. 36 Abs. 1
 Art. 39 Abs. 1
+Art. 39 Abs. 1
+Art. 39 Abs. 2
+Art. 39 Abs. 3
 Art. 40 Abs. 1
+Art. 40 Abs. 4
 Titel 5a
 Art. 40a
+Art. 40a Abs. 1
 Art. 40a Abs. 2
 Art. 40b
 Art. 40c
+Art. 40c Abs. 2
+Art. 40c Abs. 3
 Art. 40d
 Art. 40e
+Art. 40e Abs. 1
+Art. 40e Abs. 2
+Art. 40e Abs. 3
 Art. 42 Abs. 2, a
 Art. 48 Abs. 1
 Art. 48 Abs. 2
+Art. 48 Abs. 3
 Art. 48 Abs. 4
+Art. 48 Abs. 4
+
+30
+Beschluss
+30.06.2021
+30.06.2021
+30.06.2021
+18.11.2020
+16.09.2015
+09.11.2016
+09.11.2016
+04.12.2013
+09.11.2016
+18.11.2020
+09.11.2016
+18.11.2020
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+16.09.2015
+18.11.2020
+16.09.2015
+30.06.2021
+18.11.2020
+30.06.2021
+30.06.2021
+30.06.2021
+18.11.2020
+30.06.2021
+16.09.2015
+16.09.2015
+30.06.2021
+18.11.2020
+16.09.2015
+16.09.2015
+30.06.2021
+30.06.2021
+16.09.2015
+16.09.2015
+30.06.2021
+30.06.2021
+30.06.2021
+18.11.2020
+18.11.2020
+18.11.2020
+30.06.2021
+18.11.2020
+30.06.2021
+
+Inkrafttreten
+01.08.2021
+01.08.2021
+01.08.2021
+01.01.2021
+01.12.2015
+01.01.2017
+01.01.2017
+01.01.2014
+01.01.2017
+01.01.2021
+01.01.2017
+01.01.2021
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.12.2015
+01.01.2021
+01.12.2015
+01.08.2021
+01.01.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.01.2021
+01.08.2021
+01.12.2015
+01.12.2015
+01.08.2021
+01.01.2021
+01.12.2015
+01.12.2015
+01.08.2021
+01.08.2021
+01.12.2015
+01.12.2015
+01.08.2021
+01.08.2021
+01.08.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.08.2021
+01.01.2021
+01.08.2021
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+Titel geändert
+geändert
+Titel geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+
+BAG-Fundstelle
+21-057
+21-057
+21-057
+20-126
+15-69
+16-077
+16-077
+14-8
+16-077
+20-126
+16-077
+20-126
+16-077
+16-077
+16-077
+16-077
+15-69
+20-126
+15-69
+21-057
+20-126
+21-057
+21-057
+21-057
+20-126
+21-057
+15-69
+15-69
+21-057
+20-126
+15-69
+15-69
+21-057
+21-057
+15-69
+15-69
+21-057
+21-057
+21-057
+20-126
+20-126
+20-126
+21-057
+20-126
+21-057
+
+31
+
+812.112
+
+Element
 Art. 49
 Art. 50a
 Art. 53
@@ -2395,29 +2729,6 @@ Anhang 1
 Anhang 2
 
 Beschluss
-18.11.2020
-09.11.2016
-18.11.2020
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-16.09.2015
-18.11.2020
-16.09.2015
-18.11.2020
-18.11.2020
-16.09.2015
-16.09.2015
-18.11.2020
-16.09.2015
-16.09.2015
-16.09.2015
-16.09.2015
-18.11.2020
-18.11.2020
-18.11.2020
-18.11.2020
 26.10.2016
 09.11.2016
 26.10.2016
@@ -2426,29 +2737,6 @@ Beschluss
 16.09.2015
 
 Inkrafttreten
-01.01.2021
-01.01.2017
-01.01.2021
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.12.2015
-01.01.2021
-01.12.2015
-01.01.2021
-01.01.2021
-01.12.2015
-01.12.2015
-01.01.2021
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
 01.01.2017
 01.01.2017
 01.01.2017
@@ -2505,29 +2793,6 @@ Anhang 6
 01.01.2021
 
 Änderung
-geändert
-eingefügt
-geändert
-Titel geändert
-geändert
-Titel geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
 aufgehoben
 eingefügt
 aufgehoben
@@ -2552,29 +2817,6 @@ Inhalt geändert
 Inhalt geändert
 
 BAG-Fundstelle
-20-126
-16-077
-20-126
-16-077
-16-077
-16-077
-16-077
-15-69
-20-126
-15-69
-20-126
-20-126
-15-69
-15-69
-20-126
-15-69
-15-69
-15-69
-15-69
-20-126
-20-126
-20-126
-20-126
 16-070
 16-077
 16-070
@@ -2592,10 +2834,6 @@ BAG-Fundstelle
 15-69
 16-077
 20-126
-
-812.112
-
-30
 
 1
 
