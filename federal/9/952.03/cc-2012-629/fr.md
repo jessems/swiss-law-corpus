@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/629"
 title: "Ordonnance du 1<sup>er</sup> juin 2012 les fonds propres et la répartition des risques des banques et des maisons de titres (Ordonnance sur les fonds propres, OFR)"
 short: "OFR"
 lang: "fr"
-version: "2020-03-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/629/20200328/fr/xml/fedlex-data-admin-ch-eli-cc-2012-629-20200328-fr-xml-1.xml"
+version: "2021-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/629/20210801/fr/xml/fedlex-data-admin-ch-eli-cc-2012-629-20210801-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les fonds propres et la répartition des risques des banques e
 
 (Ordonnance sur les fonds propres, OFR)**<sup>[^1]</sup>**
 
-du 1<sup>er</sup> juin 2012 (Etat le 28 mars 2020)
+du 1<sup>er</sup> juin 2012 (Etat le 1<sup>er</sup> août 2021)
 
 Le Conseil fédéral suisse,
 
@@ -1953,6 +1953,8 @@ L’exigence énoncée à l’art. 132, al. 2, let. b, se monte:
 
 <sup>1</sup> Jusqu’au 31 décembre 2021, les banques des catégories 4 et 5 selon l’annexe 3 de l’OB[^119] peuvent, dans le cadre des titres 3 et 4, également effectuer la conversion de dérivés en leur équivalent-crédit selon la méthode de la valeur de marché visée à l’art. 57 dans sa teneur du 1<sup>er</sup> juillet 2016[^120].
 
+<sup>1bis</sup> Le délai transitoire prévu à l’al. 1 est prolongé jusqu’au 31 décembre 2023.[^121]
+
 <sup>2</sup> Il en va de même pour les banques de la catégorie 3 selon l’annexe 3 de l’OB dont les positions en dérivés ne sont pas significatives. La FINMA édicte les dispositions d’exécution techniques.
 
 ###### Art. 148l Fonds supplémentaires pour les banques d’importance systémique actives au niveau international
@@ -1972,7 +1974,7 @@ En 2020 et en 2021, les exigences visées à l’art. 133, al. 2, ne doivent pas
 
 ###### Art. 149 Abrogation du droit en vigueur
 
-L’ordonnance du 29 septembre 2006 sur les fonds propres[^121] est abrogée.
+L’ordonnance du 29 septembre 2006 sur les fonds propres[^122] est abrogée.
 
 ###### Art. 150 Modification du droit en vigueur
 
@@ -1984,7 +1986,7 @@ La modification du droit en vigueur est réglée à l’annexe 6.
 
 <sup>2</sup> L’art. 43 entre en vigueur le 1<sup>er</sup> janvier 2016.
 
-<sup>3</sup> Les dispositions du titre 5 entrent en vigueur, à l’exception des art. 126 et 127, sous réserve de leur approbation par l’Assemblée fédérale.[^122]
+<sup>3</sup> Les dispositions du titre 5 entrent en vigueur, à l’exception des art. 126 et 127, sous réserve de leur approbation par l’Assemblée fédérale.[^123]
 
 Annexe 1
 
@@ -2136,7 +2138,7 @@ Annexe 6
 
 # Modification du droit en vigueur
 
-...[^123]
+...[^124]
 
 Annexe 7
 
@@ -2148,17 +2150,17 @@ Annexe 8
 
 (en % des positions pondérées en fonction des risques)
 
-| Catégorie selon l’annexe 3 de l’OB[^124] | 1 et 2 | 3 | 4 | 5 |
+| Catégorie selon l’annexe 3 de l’OB[^125] | 1 et 2 | 3 | 4 | 5 |
 |---|---|---|---|---|
-| Fonds propres minimaux | 8,0 % |  |  |  |
+| **Fonds propres minimaux** | 8,0 % |  |  |  |
 | – dont CET1 | 4,5 % |  |  |  |
 | – dont AT1 ou supérieur | 1,5 % |  |  |  |
 | – dont T2 ou supérieur | 2,0 % |  |  |  |
-| Volant de fonds propres | 4,8 % | 4,0 % | 3,2 % | 2,5 % |
+| **Volant de fonds propres** | 4,8 % | 4,0 % | 3,2 % | 2,5 % |
 | – dont CET1 | 3,7 % | 3,3 % | 2,9 % | 2,5 % |
 | – dont AT1 ou supérieur | 0,5 % | 0,3 % | 0,1 % | – |
 | – dont T2 ou supérieur | 0,6 % | 0,4 % | 0,2 % | – |
-| Ratio total de fonds propres | 12,8 % | 12,0 % | 11,2 % | 10,5 % |
+| **Ratio total de fonds propres** | 12,8 % | 12,0 % | 11,2 % | 10,5 % |
 
 Annexe 9
 
@@ -2316,7 +2318,8 @@ Pour chaque tranche supplémentaire de 215 milliards de francs d’engagement to
 [^118]: Introduite par le ch. I de l’O du 27 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4623).
 [^119]: RS 952.02
 [^120]: RO 2012 5441
-[^121]: [RO 2006 4307, 2008 5363 annexe ch. 8, 2009 6101, 2010 5429 et 2012 3539]
-[^122]: Approuvée par l’Ass. féd. le 18 sept. 2012 (FF 2012 7771).
-[^123]: Les mod. peuvent être consultées au RO 2012 5441.
-[^124]: RS 952.02
+[^121]: Introduit par le ch. I 6 de l’O du 18 juin 2021 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er août 2021 (RO 2021 400).
+[^122]: [RO 2006 4307, 2008 5363 annexe ch. 8, 2009 6101, 2010 5429 et 2012 3539]
+[^123]: Approuvée par l’Ass. féd. le 18 sept. 2012 (FF 2012 7771).
+[^124]: Les mod. peuvent être consultées au RO 2012 5441.
+[^125]: RS 952.02

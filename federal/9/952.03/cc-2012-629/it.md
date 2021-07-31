@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/629"
 title: "Ordinanza del 1° giugno 2012 sui fondi propri e sulla ripartizione dei rischi delle banche e delle società di intermediazione mobiliare (Ordinanza sui fondi propri, OFoP)"
 short: "OFoP"
 lang: "it"
-version: "2020-03-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/629/20200328/it/xml/fedlex-data-admin-ch-eli-cc-2012-629-20200328-it-xml-1.xml"
+version: "2021-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/629/20210801/it/xml/fedlex-data-admin-ch-eli-cc-2012-629-20210801-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sui fondi propri e sulla ripartizione dei rischi delle banche<br>e 
 
 (Ordinanza sui fondi propri, OFoP)
 
-del 1° giugno 2012 (Stato 28 marzo 2020)
+del 1° giugno 2012 (Stato 1° agosto 2021)
 
 Il Consiglio federale svizzero,
 
@@ -1949,6 +1949,8 @@ L’esigenza di cui all’articolo 132 capoverso 2 lettera b ammonta:
 
 <sup>1</sup> Fino al 31 dicembre 2021 le banche delle categorie 4 e 5 di cui all’allegato 3 OBCR[^122] possono effettuare la conversione dei derivati nel loro equivalente di credito nell’ambito dei titoli terzo e quarto anche secondo il metodo del valore di mercato conformemente all’articolo 57 nel tenore del 1° luglio 2016[^123].
 
+<sup>1bis</sup> Il termine transitorio secondo il capoverso 1 è prolungato fino al 31 dicembre 2023.[^124]
+
 <sup>2</sup> Ciò si applica anche alle banche della categoria 3 di cui all’allegato 3 OBCR che hanno posizioni in derivati non rilevanti. La FINMA emana disposizioni di esecuzione tecniche.
 
 ###### Art. 148l Fondi supplementari per le banche di rilevanza sistemica attive a livello internazionale
@@ -1968,7 +1970,7 @@ Negli anni 2020 e 2021 le esigenze di cui all’articolo 133 capoverso 2 non pos
 
 ###### Art. 149 Diritto previgente: abrogazione
 
-L’ordinanza del 29 settembre 2006[^124] sui fondi propri è abrogata.
+L’ordinanza del 29 settembre 2006[^125] sui fondi propri è abrogata.
 
 ###### Art. 150 Modifica del diritto vigente
 
@@ -1980,7 +1982,7 @@ La modifica del diritto vigente è disciplinata nell’allegato 6.
 
 <sup>2</sup> L’articolo 43 entra in vigore il 1° gennaio 2016.
 
-<sup>3</sup> L’entrata in vigore delle disposizioni del titolo quinto, ad eccezione degli articoli 126 e 127, è subordinata all’approvazione da parte dell’Assemblea federale.[^125]
+<sup>3</sup> L’entrata in vigore delle disposizioni del titolo quinto, ad eccezione degli articoli 126 e 127, è subordinata all’approvazione da parte dell’Assemblea federale.[^126]
 
 Allegato 1
 
@@ -2133,7 +2135,7 @@ Allegato 6
 
 # Modifica del diritto vigente
 
-... [^126]
+... [^127]
 
 Allegato 7
 
@@ -2147,17 +2149,17 @@ Allegato 8
 
 (in % delle posizioni ponderate in funzione del rischio)
 
-| Categoria secondo l’allegato 3 OBCR<sup>[^127]</sup> | 1 e 2 | 3 | 4 | 5 |
+| Categoria secondo l’allegato 3 OBCR<sup>[^128]</sup> | 1 e 2 | 3 | 4 | 5 |
 |---|---|---|---|---|
-| Fondi propri minimi | 8,0 % |  |  |  |
+| **Fondi propri minimi** | 8,0 % |  |  |  |
 | – di cui CET1 | 4,5 % |  |  |  |
 | – di cui AT1<br>o esigenze qualitative più elevate | 1,5 % |  |  |  |
 | – di cui T2<br>o esigenze qualitative più elevate | 2,0 % |  |  |  |
-| Cuscinetto di fondi propri | 4,8 % | 4,0 % | 3,2 % | 2,5 % |
+| **Cuscinetto di fondi propri** | 4,8 % | 4,0 % | 3,2 % | 2,5 % |
 | – di cui CET1 | 3,7 % | 3,3 % | 2,9 % | 2,5 % |
 | – di cui AT1<br>o esigenze qualitative più elevate | 0,5 % | 0,3 % | 0,1 % | – |
 | – di cui T2<br>o esigenze qualitative più elevate | 0,6 % | 0,4 % | 0,2 % | – |
-| Quota complessiva di fondi propri | 12,8 % | 12,0 % | 11,2 % | 10,5 % |
+| **Quota complessiva di fondi propri** | 12,8 % | 12,0 % | 11,2 % | 10,5 % |
 
 Allegato 9
 
@@ -2318,7 +2320,8 @@ Per ogni maggiorazione di 215 miliardi di franchi per l’esposizione totale, l�
 [^121]: Introdotta dal n. I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4623).
 [^122]: RS 952.02
 [^123]: RU 2012 5441
-[^124]: [RU 2006 4307, 2007 1073, 2008 5363 all. n. 8, 2009 6101, 2010 5429, 2012 3539]
-[^125]: Approvata dall’AF il 18 set. 2012 (FF 2012 7425).
-[^126]: Le mod. possono essere consultate alla RU 2012 5441.
-[^127]: RS 952.02
+[^124]: Introdotto dal n. I 6 dell’O del 18 giu. 2021 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 400).
+[^125]: [RU 2006 4307, 2007 1073, 2008 5363 all. n. 8, 2009 6101, 2010 5429, 2012 3539]
+[^126]: Approvata dall’AF il 18 set. 2012 (FF 2012 7425).
+[^127]: Le mod. possono essere consultate alla RU 2012 5441.
+[^128]: RS 952.02
