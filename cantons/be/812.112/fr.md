@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "812.112"
 title: "Spitalversorgungsverordnung"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/202026/fr"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/207870/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20136"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur les soins hospitaliers (OSH)
-du 23.10.2013 (état au 01.01.2021)
+du 23.10.2013 (état au 01.08.2021)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 4 et 5, l’article 39, alinéa 2, l’article 54, alinéa 3, l’article 55, alinéa 2, l’article 56, alinéa 4, l’article 72, alinéa 2, les articles 75 et 89, l’article
@@ -48,7 +48,7 @@ Les deux sexes sont représentés équitablement.
 Art. 2
 Organisation
 1
-L’Office des hôpitaux assure le secrétariat des commissions.
+L’Office de la santé (ODS) assure le secrétariat des commissions. *
 2
 
 En particulier, il établit pour chaque séance un procès-verbal présentant les
@@ -354,10 +354,10 @@ Aumônerie hospitalière
 Chaque hôpital répertorié situé dans le canton de Berne *
 a*
 
-élabore, à l’intention de l’Office des hôpitaux, un modèle présentant les
-dispositions prises pour garantir à tous les patients et patientes ainsi qu’à
-leurs proches l’accès à des prestations d’aumônerie;
-b * remet annuellement à l’Office un rapport d’activité en la matière.
+élabore, à l’intention de l’ODS, un modèle présentant les dispositions
+prises pour garantir à tous les patients et patientes ainsi qu’à leurs
+proches l’accès à des prestations d’aumônerie;
+b * remet annuellement à l’ODS un rapport d’activité en la matière.
 2
 Le modèle porte sur les éléments suivants: *
 a*
@@ -449,13 +449,11 @@ Ils remettent les données visées aux alinéas 1 à 3 à la Direction de la san
 des affaires sociales et de l'intégration dans les délais indiqués à l’annexe 5. *
 5
 
-L’Office des hôpitaux organise et finance la première collecte de données sur
-l’état des bâtiments.
+L’ODS organise et finance la première collecte de données sur l’état des bâtiments. *
 Art. 19
 3. Evaluation *
 1
-L’Office des hôpitaux évalue les données que les hôpitaux et les maisons de
-naissance répertoriés lui ont transmises.
+L’ODS évalue les données que les hôpitaux et les maisons de naissance répertoriés lui ont transmises. *
 2
 
 La Direction de la santé, des affaires sociales et de l'intégration condense ses
@@ -474,8 +472,7 @@ ce biais le dialogue avec chacun des hôpitaux et maisons de naissance répertor
 Art. 20
 *
 1
-L’Office des hôpitaux fixe la rémunération forfaitaire selon l’article 58 LSH par
-voie de décision l’année suivant le décompte de l’exercice.
+L’ODS fixe la rémunération forfaitaire selon l’article 58 LSH par voie de décision l’année suivant le décompte de l’exercice. *
 
 3.6.2 Prestations psychiatriques ambulatoires en milieu hospitalier *
 Art. 20a * Catégories de prestations
@@ -734,8 +731,8 @@ Le remboursement anticipé de la totalité du prêt ou des tranches annuelles
 est autorisé.
 Art. 24a * Décompte final résultant des contrats de prestations
 1
-L’Office des hôpitaux établit le décompte final résultant des contrats de prestations par voie de décision au plus tard une année après l’échéance du
-contrat.
+L’ODS établit le décompte final résultant des contrats de prestations par voie
+de décision au plus tard une année après l’échéance du contrat. *
 
 15
 
@@ -748,8 +745,8 @@ Centrale d’appels sanitaires urgents (CASU)
 La centrale d’appels sanitaires urgents (CASU)
 a
 b
-c
-d
+c*
+d*
 e
 
 mobilise les moyens sanitaires de sauvetage et de transport terrestres,
@@ -757,9 +754,8 @@ aquatiques ou aériens appropriés;
 conduit l’intervention jusqu’à ce qu’un ou une responsable sanitaire reprenne la direction opérationnelle sur place ou que l’intervention s’achève
 par l’hospitalisation de la personne blessée ou malade;
 assiste en cas d’événement majeur la direction des opérations sur place
-en suivant les directives de l’Office du médecin cantonal;
-soutient l’Office du médecin cantonal en toute situation en fonctionnant
-comme centrale d’engagement et de renseignement;
+en suivant les directives de l’ODS;
+soutient l’ODS en toute situation en fonctionnant comme centrale d’engagement et de renseignement;
 exploite le système d’information et d’intervention (SII-SSC).
 
 Art. 26
@@ -908,9 +904,8 @@ Art. 36
 Prestation de formation et de perfectionnement
 1. Principe
 1
-L’Office des hôpitaux fixe la prestation de formation ou de perfectionnement
-exigée du fournisseur de prestations sous forme de points de formation et la
-rémunération correspondante sous forme de montant en francs.
+L’ODS fixe la prestation de formation ou de perfectionnement exigée du fournisseur de prestations sous forme de points de formation et la rémunération
+correspondante sous forme de montant en francs. *
 Art. 37
 2. Points de formation et de perfectionnement
 1
@@ -947,7 +942,8 @@ la norme prévue à l’article 33, alinéa 3.
 Art. 39
 Indemnisation
 1
-L’Office des hôpitaux verse les indemnités prévues à l’annexe 4 pour la prestation de formation et de perfectionnement réalisée par le fournisseur de prestations, après déduction des indemnités que celui-ci perçoit en vertu de la LAMal. *
+L’ODS verse les indemnités prévues à l’annexe 4 pour la prestation de formation et de perfectionnement réalisée par le fournisseur de prestations, après
+déduction des indemnités que celui-ci perçoit en vertu de la LAMal. *
 
 19
 
@@ -958,13 +954,13 @@ L’Office des hôpitaux verse les indemnités prévues à l’annexe 4 pour la 
 Si l’indemnisation due pour la prestation de formation et de perfectionnement
 effectivement fournie est inférieure à la somme reçue sur la base de l’article 38,
 alinéa 1 pendant l’exercice, le fournisseur de prestations verse la différence à
-l’Office des hôpitaux.
+l’ODS. *
 3
 
 Si l’indemnisation due pour la prestation de formation et de perfectionnement
 effectivement fournie est supérieure à la somme reçue sur la base de l’article
-38, alinéa 1 pendant l’exercice, l’Office des hôpitaux verse la différence au
-fournisseur de prestations.
+38, alinéa 1 pendant l’exercice, l’ODS verse la différence au fournisseur de
+prestations. *
 Art. 40
 Versement compensatoire
 1
@@ -984,13 +980,12 @@ multipliant la différence en pour cent entre la prestation fixée par décision
 prestation effective par la somme reçue.
 4
 
-L’Office des hôpitaux fixe la compensation par voie de décision.
+L’ODS fixe la compensation par voie de décision. *
 
 5a Comité consultatif sur les innovations médicales *
 Art. 40a * Composition
 1
-Un comité consultatif soutient l’Office des hôpitaux pour l’octroi des subventions à l’innovation médicale. Il se compose de huit membres disposant du droit
-de vote, à savoir
+Un comité consultatif soutient l’ODS pour l’octroi des subventions à l’innovation médicale. Il se compose de huit membres disposant du droit de vote, à savoir *
 a
 
 deux représentants ou représentantes de chacun des deux hôpitaux universitaires,
@@ -1018,11 +1013,11 @@ Le comité consultatif vérifie si les demandes de subvention respectent les
 conditions d’octroi définies à l’article 116 LSH.
 2
 
-Il adresse un préavis motivé à l’Office des hôpitaux. En cas d’égalité des voix,
-il motive les deux opinions.
+Il adresse un préavis motivé à l’ODS. En cas d’égalité des voix, il motive les
+deux opinions. *
 3
 
-Le cas échéant, il présente les avis minoritaires à l’Office des hôpitaux.
+Le cas échéant, il présente les avis minoritaires à l’ODS. *
 
 Art. 40d * Indemnisation
 1
@@ -1030,15 +1025,15 @@ L’ordonnance du 2 juillet 1980 concernant les indemnités journalières et de
 déplacement des membres des commissions cantonales s’applique par analogie.
 Art. 40e * Présidence et secrétariat
 1
-Le comité consultatif est présidé d’office par le chef ou la cheffe de l’Office
-des hôpitaux, qui ne dispose pas du droit de vote.
+Le comité consultatif est présidé d’office par le chef ou la cheffe de l’ODS, qui
+ne dispose pas du droit de vote. *
 2
 
-L’Office des hôpitaux assure le secrétariat du comité.
+L’ODS assure le secrétariat du comité. *
 
 3
 
-Il lui revient en particulier de recueillir le consentement des hôpitaux requérants à ce que les demandes de subvention qui lui sont envoyées soient soumises au comité consultatif.
+Il lui revient en particulier de recueillir le consentement des hôpitaux requérants à ce que les demandes de subvention qui lui sont envoyées soient soumises au comité consultatif. *
 
 6 Surveillance et autorisation d’exploiter
 6.1 Condition générale d’octroi d’une autorisation
@@ -1153,14 +1148,13 @@ Les fournisseurs de prestations de sauvetage remettent les données à la Direct
 l’annexe 6. *
 3
 
-L’Office des hôpitaux est habilité à rassembler d’autres données si celles-ci
-sont nécessaires à son activité de surveillance. Les données sont rendues
-anonymes afin d’exclure tout recoupement avec d’autres personnes que les
-fournisseurs de prestations.
+L’ODS est habilité à rassembler d’autres données si celles-ci sont nécessaires à son activité de surveillance. Les données sont rendues anonymes afin
+d’exclure tout recoupement avec d’autres personnes que les fournisseurs de
+prestations. *
 4
 
-Les fournisseurs de prestations transmettent à l’Office des hôpitaux les données requises selon les chiffres 1, 5, 5a ainsi que 6 à 6b de l’annexe 5 via la
-plateforme électronique mise à leur disposition par l’Office. *
+Les fournisseurs de prestations transmettent à l’ODS les données requises
+selon les chiffres 1, 5, 5a ainsi que 6 à 6b de l’annexe 5 via la plateforme élec tronique mise à leur disposition par l’Office. *
 
 8 Dispositions transitoires
 Art. 49 *
@@ -1942,12 +1936,56 @@ Décision
 18.11.2020
 18.11.2020
 18.11.2020
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
 
 28
 Entrée en vigueur
 01.01.2021
 01.01.2021
 01.01.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
 
 Elément
 
@@ -1958,14 +1996,80 @@ Référence ROB
 Art. 48 al. 4
 Annexe 5
 Annexe 6
+Art. 2 al. 1
+Art. 15a al. 1, a
+Art. 15a al. 1, b
+Art. 18a al. 5
+Art. 19 al. 1
+Art. 20 al. 1
+Art. 24a al. 1
+Art. 25 al. 1, c
+Art. 25 al. 1, d
+Art. 36 al. 1
+Art. 39 al. 1
+Art. 39 al. 2
+Art. 39 al. 3
+Art. 40 al. 4
+Art. 40a al. 1
+Art. 40c al. 2
+Art. 40c al. 3
+Art. 40e al. 1
+Art. 40e al. 2
+Art. 40e al. 3
+Art. 48 al. 3
+Art. 48 al. 4
 
 introduit
 Contenu modifié
 Contenu modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 
 20-126
 20-126
 20-126
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
+21-057
 
 29
 
@@ -1979,6 +2083,7 @@ Décision
 Texte législatif
 Art. 1 al. 1
 Art. 1 al. 1a
+Art. 2 al. 1
 Art. 3 al. 2
 Art. 4
 Art. 5 al. 2
@@ -2008,19 +2113,19 @@ Art. 15a
 Art. 15a
 Art. 15a al. 1
 Art. 15a al. 1, a
+Art. 15a al. 1, a
+Art. 15a al. 1, b
 Art. 15a al. 1, b
 Art. 15a al. 2
 Art. 15a al. 2, a
 Art. 15a al. 2, b
 Art. 15a al. 2, c
 Art. 15a al. 2, d
-Art. 15a al. 2, e
-Art. 15a al. 2, f
-Art. 15a al. 2, g
 
 23.10.2013
 18.11.2020
 23.05.2018
+30.06.2021
 18.11.2020
 18.11.2020
 18.11.2020
@@ -2050,10 +2155,9 @@ Art. 15a al. 2, g
 18.11.2020
 18.11.2020
 18.11.2020
+30.06.2021
 18.11.2020
-18.11.2020
-18.11.2020
-18.11.2020
+30.06.2021
 18.11.2020
 18.11.2020
 18.11.2020
@@ -2064,6 +2168,7 @@ Entrée en vigueur
 01.01.2014
 01.01.2021
 01.07.2018
+01.08.2021
 01.01.2021
 01.01.2021
 01.01.2021
@@ -2093,10 +2198,9 @@ Entrée en vigueur
 01.01.2021
 01.01.2021
 01.01.2021
+01.08.2021
 01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
+01.08.2021
 01.01.2021
 01.01.2021
 01.01.2021
@@ -2111,6 +2215,7 @@ première version
 modifié
 introduit
 modifié
+modifié
 titre modifié
 modifié
 modifié
@@ -2139,11 +2244,10 @@ introduit
 titre modifié
 modifié
 introduit
-introduit
 modifié
 introduit
-introduit
-introduit
+modifié
+modifié
 introduit
 introduit
 introduit
@@ -2152,6 +2256,7 @@ introduit
 13-91
 20-126
 18-043
+21-057
 20-126
 20-126
 20-126
@@ -2181,10 +2286,9 @@ introduit
 20-126
 20-126
 20-126
+21-057
 20-126
-20-126
-20-126
-20-126
+21-057
 20-126
 20-126
 20-126
@@ -2199,6 +2303,9 @@ Elément
 
 Décision
 
+Art. 15a al. 2, e
+Art. 15a al. 2, f
+Art. 15a al. 2, g
 Art. 15b
 Art. 15b
 Art. 15b al. 1
@@ -2211,10 +2318,13 @@ Art. 18 al. 4
 Art. 18 al. 5
 Art. 18a
 Art. 18a al. 4
+Art. 18a al. 5
 Art. 19
+Art. 19 al. 1
 Art. 19 al. 2
 Titre 3.6.1
 Art. 20
+Art. 20 al. 1
 Titre 3.6.2
 Art. 20a
 Art. 20a al. 1
@@ -2237,18 +2347,15 @@ Art. 23
 Art. 23 al. 1
 Art. 23 al. 2
 Art. 24
-Art. 24 al. 1
-Art. 24a
-Art. 26 al. 1
-Art. 26a
-Art. 26a al. 1
-Art. 27
 
-16.09.2015
 18.11.2020
 18.11.2020
 18.11.2020
 16.09.2015
+18.11.2020
+18.11.2020
+18.11.2020
+16.09.2015
 16.09.2015
 16.09.2015
 16.09.2015
@@ -2256,7 +2363,25 @@ Art. 27
 16.09.2015
 16.09.2015
 18.11.2020
+30.06.2021
 16.09.2015
+30.06.2021
+18.11.2020
+09.11.2016
+09.11.2016
+30.06.2021
+09.11.2016
+09.11.2016
+18.11.2020
+09.11.2016
+18.11.2020
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
 18.11.2020
 09.11.2016
 09.11.2016
@@ -2265,36 +2390,18 @@ Art. 27
 18.11.2020
 09.11.2016
 18.11.2020
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
 18.11.2020
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-18.11.2020
-09.11.2016
-18.11.2020
-18.11.2020
-09.11.2016
-18.11.2020
-16.09.2015
-18.11.2020
-16.09.2015
-09.11.2016
 09.11.2016
 
 Entrée en vigueur
-01.12.2015
 01.01.2021
 01.01.2021
 01.01.2021
 01.12.2015
+01.01.2021
+01.01.2021
+01.01.2021
+01.12.2015
 01.12.2015
 01.12.2015
 01.12.2015
@@ -2302,7 +2409,25 @@ Entrée en vigueur
 01.12.2015
 01.12.2015
 01.01.2021
+01.08.2021
 01.12.2015
+01.08.2021
+01.01.2021
+01.01.2017
+01.01.2017
+01.08.2021
+01.01.2017
+01.01.2017
+01.01.2021
+01.01.2017
+01.01.2021
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 01.01.2021
 01.01.2017
 01.01.2017
@@ -2311,28 +2436,7 @@ Entrée en vigueur
 01.01.2021
 01.01.2017
 01.01.2021
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
 01.01.2021
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2021
-01.01.2017
-01.01.2021
-01.01.2021
-01.01.2017
-01.01.2021
-01.12.2015
-01.01.2021
-01.12.2015
-01.01.2017
 01.01.2017
 
 Modification
@@ -2340,6 +2444,9 @@ Modification
 Référence ROB
 
 introduit
+introduit
+introduit
+introduit
 titre modifié
 modifié
 introduit
@@ -2351,44 +2458,44 @@ abrogé
 abrogé
 introduit
 modifié
-titre modifié
-modifié
-introduit
-titre modifié
-introduit
-introduit
-modifié
-introduit
-modifié
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-modifié
-introduit
-titre modifié
-modifié
-titre modifié
 modifié
 titre modifié
 modifié
 modifié
+introduit
 titre modifié
 modifié
 introduit
+introduit
 modifié
 introduit
 modifié
-abrogé
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+introduit
+titre modifié
+modifié
+titre modifié
+modifié
+titre modifié
+modifié
+modifié
+titre modifié
 
-15-69
 20-126
 20-126
 20-126
 15-69
+20-126
+20-126
+20-126
+15-69
 15-69
 15-69
 15-69
@@ -2396,7 +2503,25 @@ abrogé
 15-69
 15-69
 20-126
+21-057
 15-69
+21-057
+20-126
+16-077
+16-077
+21-057
+16-077
+16-077
+20-126
+16-077
+20-126
+16-077
+16-077
+16-077
+16-077
+16-077
+16-077
+16-077
 20-126
 16-077
 16-077
@@ -2405,28 +2530,7 @@ abrogé
 20-126
 16-077
 20-126
-16-077
-16-077
-16-077
-16-077
-16-077
-16-077
-16-077
 20-126
-16-077
-16-077
-16-077
-16-077
-20-126
-16-077
-20-126
-20-126
-16-077
-20-126
-15-69
-20-126
-15-69
-16-077
 16-077
 
 31
@@ -2437,6 +2541,15 @@ Elément
 
 Décision
 
+Art. 24 al. 1
+Art. 24a
+Art. 24a al. 1
+Art. 25 al. 1, c
+Art. 25 al. 1, d
+Art. 26 al. 1
+Art. 26a
+Art. 26a al. 1
+Art. 27
 Art. 27 al. 2, b
 Art. 27a
 Art. 27a al. 1
@@ -2449,26 +2562,39 @@ Art. 30
 Art. 31 al. 1
 Art. 31 al. 1
 Art. 31 al. 2, b
+Art. 36 al. 1
 Art. 39 al. 1
+Art. 39 al. 1
+Art. 39 al. 2
+Art. 39 al. 3
 Art. 40 al. 1
+Art. 40 al. 4
 Titre 5a
 Art. 40a
+Art. 40a al. 1
 Art. 40a al. 2
 Art. 40b
 Art. 40c
+Art. 40c al. 2
+Art. 40c al. 3
 Art. 40d
 Art. 40e
+Art. 40e al. 1
+Art. 40e al. 2
+Art. 40e al. 3
 Art. 42 al. 2, a
 Art. 48 al. 1
 Art. 48 al. 2
-Art. 48 al. 4
-Art. 49
-Art. 50a
-Art. 53
-Annexe 1
-Annexe 1
-Annexe 2
 
+18.11.2020
+16.09.2015
+30.06.2021
+30.06.2021
+30.06.2021
+18.11.2020
+16.09.2015
+09.11.2016
+09.11.2016
 04.12.2013
 09.11.2016
 18.11.2020
@@ -2481,27 +2607,40 @@ Annexe 2
 16.09.2015
 18.11.2020
 16.09.2015
+30.06.2021
+18.11.2020
+30.06.2021
+30.06.2021
+30.06.2021
+18.11.2020
+30.06.2021
+16.09.2015
+16.09.2015
+30.06.2021
+18.11.2020
+16.09.2015
+16.09.2015
+30.06.2021
+30.06.2021
+16.09.2015
+16.09.2015
+30.06.2021
+30.06.2021
+30.06.2021
 18.11.2020
 18.11.2020
-16.09.2015
-16.09.2015
 18.11.2020
-16.09.2015
-16.09.2015
-16.09.2015
-16.09.2015
-18.11.2020
-18.11.2020
-18.11.2020
-18.11.2020
-26.10.2016
-09.11.2016
-26.10.2016
-16.09.2015
-09.11.2016
-16.09.2015
 
 Entrée en vigueur
+01.01.2021
+01.12.2015
+01.08.2021
+01.08.2021
+01.08.2021
+01.01.2021
+01.12.2015
+01.01.2017
+01.01.2017
 01.01.2014
 01.01.2017
 01.01.2021
@@ -2514,19 +2653,156 @@ Entrée en vigueur
 01.12.2015
 01.01.2021
 01.12.2015
+01.08.2021
 01.01.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.01.2021
+01.08.2021
+01.12.2015
+01.12.2015
+01.08.2021
 01.01.2021
 01.12.2015
 01.12.2015
-01.01.2021
+01.08.2021
+01.08.2021
 01.12.2015
 01.12.2015
-01.12.2015
-01.12.2015
+01.08.2021
+01.08.2021
+01.08.2021
 01.01.2021
 01.01.2021
 01.01.2021
+
+Modification
+
+Référence ROB
+
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+abrogé
+modifié
+introduit
+modifié
+introduit
+modifié
+titre modifié
+modifié
+titre modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+modifié
+introduit
+introduit
+modifié
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+
+20-126
+15-69
+21-057
+21-057
+21-057
+20-126
+15-69
+16-077
+16-077
+14-8
+16-077
+20-126
+16-077
+20-126
+16-077
+16-077
+16-077
+16-077
+15-69
+20-126
+15-69
+21-057
+20-126
+21-057
+21-057
+21-057
+20-126
+21-057
+15-69
+15-69
+21-057
+20-126
+15-69
+15-69
+21-057
+21-057
+15-69
+15-69
+21-057
+21-057
+21-057
+20-126
+20-126
+20-126
+
+812.112
+
+32
+
+Elément
+
+Décision
+
+Art. 48 al. 3
+Art. 48 al. 4
+Art. 48 al. 4
+Art. 49
+Art. 50a
+Art. 53
+Annexe 1
+Annexe 1
+Annexe 2
+
+30.06.2021
+18.11.2020
+30.06.2021
+26.10.2016
+09.11.2016
+26.10.2016
+16.09.2015
+09.11.2016
+16.09.2015
+
+Entrée en vigueur
+01.08.2021
 01.01.2021
+01.08.2021
 01.01.2017
 01.01.2017
 01.01.2017
@@ -2569,119 +2845,16 @@ Annexe 5
 
 Annexe 5
 Annexe 6
+Annexe 6
+Annexe 6
 
 18.11.2020
 16.09.2015
-
-01.01.2021
-01.12.2015
-
-Modification
-
-Référence ROB
-
-modifié
-introduit
-modifié
-introduit
-modifié
-titre modifié
-modifié
-titre modifié
-titre modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-modifié
-introduit
-introduit
-introduit
-introduit
-modifié
-modifié
-modifié
-introduit
-abrogé
-introduit
-abrogé
-Contenu modifié
-Contenu modifié
-Titre et contenu
-modifiés
-Contenu modifié
-Titre et contenu
-modifiés
-Contenu modifié
-Titre et contenu
-modifiés
-Contenu modifié
-Titre et contenu
-modifiés
-Titre et contenu
-modifiés
-Contenu modifié
-Contenu modifié
-
-14-8
-16-077
-20-126
-16-077
-20-126
-16-077
-16-077
-16-077
-16-077
-15-69
-20-126
-15-69
-20-126
-20-126
-15-69
-15-69
-20-126
-15-69
-15-69
-15-69
-15-69
-20-126
-20-126
-20-126
-20-126
-16-070
-16-077
-16-070
-15-69
-16-077
-15-69
-16-077
-15-69
-16-077
-15-69
-16-077
-15-69
-16-077
-20-126
-15-69
-
-812.112
-
-32
-
-Elément
-
-Décision
-
-Annexe 6
-Annexe 6
-
 09.11.2016
 18.11.2020
 
-Entrée en vigueur
+01.01.2021
+01.12.2015
 01.01.2017
 01.01.2021
 
@@ -2689,9 +2862,50 @@ Modification
 
 Référence ROB
 
+modifié
+introduit
+modifié
+abrogé
+introduit
+abrogé
+Contenu modifié
+Contenu modifié
+Titre et contenu
+modifiés
+Contenu modifié
+Titre et contenu
+modifiés
+Contenu modifié
+Titre et contenu
+modifiés
+Contenu modifié
+Titre et contenu
+modifiés
+Titre et contenu
+modifiés
+Contenu modifié
+Contenu modifié
 Contenu modifié
 Contenu modifié
 
+21-057
+20-126
+21-057
+16-070
+16-077
+16-070
+15-69
+16-077
+15-69
+16-077
+15-69
+16-077
+15-69
+16-077
+15-69
+16-077
+20-126
+15-69
 16-077
 20-126
 
