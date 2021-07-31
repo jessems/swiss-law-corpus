@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "862.61"
 title: "Verordnung über die kantonalen pädagogischen und sozialpädagogischen Institutionen der Gesundheits-, Sozial- und Integrationsdirektion"
 lang: "fr"
-version: "2021-03-01"
-source: "https://www.lexfind.ch/tolv/200133/fr"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/207861/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19806"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Ordonnance
 sur les institutions pédagogiques et socio-pédagogiques cantonales de
 la Direction de la santé, des affaires sociales et de l’intégration *
 (Ordonnance sur les institutions pédagogiques, OIPS)
-du 08.02.2006 (état au 01.03.2021)
+du 08.02.2006 (état au 01.08.2021)
 
 Le Conseil-exécutif du canton de Berne,
 vu l'article 19 de la loi du 19 mars 1992 sur l'école obligatoire 1) et l'article 60,
@@ -41,8 +41,7 @@ c
 Centre de pédagogie spécialisée Landorf Köniz – Schlössli Kehrsatz
 (CPSKK).
 2
-Elles sont rattachées administrativement à l'Office des personnes âgées et
-des personnes handicapées. *
+Elles sont rattachées administrativement à l'Office de l'intégration et de l'action sociale (OIAS). *
 Art. 2
 Tâches
 1
@@ -89,7 +88,7 @@ dans un programme.
 Art. 4
 Surveillance
 1
-Les institutions sont placées sous la haute surveillance de l'Office des personnes âgées et des personnes handicapées. *
+Les institutions sont placées sous la haute surveillance de l'OIAS. *
 2
 
 Le directeur ou la directrice de la santé, des affaires sociales et de l’intégration *
@@ -107,7 +106,7 @@ e * pilote les prestations dans le cadre des conventions que le directeur ou la
 directrice de la santé, des affaires sociales et de l’intégration conclut avec
 les institutions.
 3
-L'Office des personnes âgées et des personnes handicapées traite les dénonciations faites à l'autorité de surveillance contre les organes des institutions. *
+L'OIAS traite les dénonciations faites à l'autorité de surveillance contre les organes des institutions. *
 
 3
 
@@ -588,6 +587,9 @@ Entrée en vigueur
 16.12.2020
 16.12.2020
 16.12.2020
+30.06.2021
+30.06.2021
+30.06.2021
 
 01.03.2021
 01.03.2021
@@ -612,6 +614,9 @@ Entrée en vigueur
 01.03.2021
 01.03.2021
 01.03.2021
+01.08.2021
+01.08.2021
+01.08.2021
 
 Elément
 
@@ -650,6 +655,9 @@ Art. 11 al. 2
 Art. 11 al. 3
 Art. 14 al. 1
 Art. 14 al. 2
+Art. 1 al. 2
+Art. 4 al. 1
+Art. 4 al. 3
 
 modifié
 modifié
@@ -692,6 +700,9 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
 
 21-001
 21-001
@@ -716,6 +727,9 @@ modifié
 21-001
 21-001
 21-001
+21-057
+21-057
+21-057
 
 9
 
@@ -743,12 +757,14 @@ Titre de l'acte législatif
 Art. 1 al. 1
 Art. 1 al. 1
 Art. 1 al. 2
+Art. 1 al. 2
 Art. 2 al. 1
 Art. 2 al. 2
 Art. 2 al. 3
 Art. 2 al. 3
 Art. 3
 Titre 2.1
+Art. 4 al. 1
 Art. 4 al. 1
 Art. 4 al. 1
 Art. 4 al. 2
@@ -758,6 +774,7 @@ Art. 4 al. 2, c
 Art. 4 al. 2, c
 Art. 4 al. 2, e
 Art. 4 al. 2, e
+Art. 4 al. 3
 Art. 4 al. 3
 Art. 4 al. 3
 Art. 5 al. 1
@@ -773,9 +790,6 @@ Art. 6 al. 2, e
 Art. 6 al. 2, e
 Art. 6 al. 2, f
 Art. 6 al. 2, f
-Art. 6 al. 2, f
-Art. 6 al. 2, g
-Art. 6 al. 2, g
 
 première version
 modifié
@@ -794,6 +808,7 @@ modifié
 01.06.2011
 16.12.2020
 16.12.2020
+30.06.2021
 01.06.2011
 01.06.2011
 01.06.2011
@@ -802,25 +817,24 @@ modifié
 16.12.2020
 01.06.2011
 16.12.2020
-16.12.2020
-01.06.2011
-24.10.2018
-01.06.2011
-24.10.2018
-01.06.2011
-16.12.2020
-01.06.2011
-16.12.2020
-01.06.2011
-01.06.2011
-24.10.2018
-16.12.2020
-01.06.2011
-16.12.2020
-16.12.2020
+30.06.2021
 16.12.2020
 01.06.2011
 24.10.2018
+01.06.2011
+24.10.2018
+01.06.2011
+16.12.2020
+01.06.2011
+16.12.2020
+30.06.2021
+01.06.2011
+01.06.2011
+24.10.2018
+16.12.2020
+01.06.2011
+16.12.2020
+16.12.2020
 16.12.2020
 01.06.2011
 24.10.2018
@@ -831,6 +845,7 @@ modifié
 01.07.2011
 01.03.2021
 01.03.2021
+01.08.2021
 01.07.2011
 01.07.2011
 01.07.2011
@@ -839,25 +854,24 @@ modifié
 01.03.2021
 01.07.2011
 01.03.2021
-01.03.2021
-01.07.2011
-01.01.2019
-01.07.2011
-01.01.2019
-01.07.2011
-01.03.2021
-01.07.2011
-01.03.2021
-01.07.2011
-01.07.2011
-01.01.2019
-01.03.2021
-01.07.2011
-01.03.2021
-01.03.2021
+01.08.2021
 01.03.2021
 01.07.2011
 01.01.2019
+01.07.2011
+01.01.2019
+01.07.2011
+01.03.2021
+01.07.2011
+01.03.2021
+01.08.2021
+01.07.2011
+01.07.2011
+01.01.2019
+01.03.2021
+01.07.2011
+01.03.2021
+01.03.2021
 01.03.2021
 01.07.2011
 01.01.2019
@@ -905,6 +919,7 @@ modifié
 11-57
 21-001
 21-001
+21-057
 11-57
 11-57
 11-57
@@ -913,25 +928,24 @@ modifié
 21-001
 11-57
 21-001
-21-001
-11-57
-18-073
-11-57
-18-073
-11-57
-21-001
-11-57
-21-001
-11-57
-11-57
-18-073
-21-001
-11-57
-21-001
-21-001
+21-057
 21-001
 11-57
 18-073
+11-57
+18-073
+11-57
+21-001
+11-57
+21-001
+21-057
+11-57
+11-57
+18-073
+21-001
+11-57
+21-001
+21-001
 21-001
 11-57
 18-073
@@ -947,6 +961,9 @@ Elément
 
 Décision
 
+Art. 6 al. 2, f
+Art. 6 al. 2, g
+Art. 6 al. 2, g
 Art. 6 al. 2, h
 Art. 6 al. 2, h
 Art. 6 al. 2, h
@@ -980,6 +997,9 @@ Art. 14 al. 1
 Art. 14 al. 1
 Art. 14 al. 2
 
+16.12.2020
+01.06.2011
+24.10.2018
 01.06.2011
 24.10.2018
 16.12.2020
@@ -1014,6 +1034,9 @@ Art. 14 al. 2
 16.12.2020
 
 Entrée en vigueur
+01.03.2021
+01.07.2011
+01.01.2019
 01.07.2011
 01.01.2019
 01.03.2021
@@ -1083,7 +1106,13 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
 
+21-001
+11-57
+18-073
 11-57
 18-073
 21-001
