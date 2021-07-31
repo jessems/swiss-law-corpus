@@ -4,26 +4,26 @@ sr: "451.51"
 eli: "https://fedlex.data.admin.ch/eli/cc/1991/1974_1974_1974"
 title: "Legge federale del 3 maggio 1991 che accorda un aiuto finanziario per la conservazione e la tutela dei paesaggi rurali tradizionali"
 lang: "it"
-version: "2011-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1974_1974_1974/20110801/it/xml/fedlex-data-admin-ch-eli-cc-1991-1974_1974_1974-20110801-it-xml-1.xml"
+version: "2021-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1974_1974_1974/20210801/it/xml/fedlex-data-admin-ch-eli-cc-1991-1974_1974_1974-20210801-it-xml-5.xml"
 format: "akn"
 ---
 
 451.51
 
-Decreto federale<br>che accorda un aiuto finanziario per la conservazione <br>e la tutela dei paesaggi rurali tradizionali
+Legge federale<br>che accorda un aiuto finanziario per la conservazione <br>e la tutela dei paesaggi rurali tradizionali[^1]
 
-del 3 maggio 1991 (Stato 1° agosto 2011)
+del 3 maggio 1991 (Stato 1° agosto 2021)
 
 L’Assemblea federale della Confederazione Svizzera,
 
-visto l’articolo 78 capoverso 3 della Costituzione federale[^1];[^2]<br>esaminata l’iniziativa parlamentare del 26 novembre 1990[^3];<br>visto il parere del Consiglio federale del 4 marzo 1991[^4],
+visto l’articolo 78 capoverso 3 della Costituzione federale[^2];[^3]<br>esaminata l’iniziativa parlamentare del 26 novembre 1990[^4];<br>visto il parere del Consiglio federale del 4 marzo 1991[^5],
 
 decreta:
 
 ###### Art. 1 Principio
 
-<sup>1</sup> La Confederazione accorda, entro i limiti dei mezzi disponibili, un aiuto finanziario a favore di provvedimenti per la conservazione e la tutela dei paesaggi rurali tradizionali.[^5]
+<sup>1</sup> La Confederazione accorda, entro i limiti dei mezzi disponibili, un aiuto finanziario a favore di provvedimenti per la conservazione e la tutela dei paesaggi rurali tradizionali.[^6]
 
 <sup>2</sup> Essa istituisce un fondo apposito.
 
@@ -51,21 +51,23 @@ L’aiuto finanziario ammonta, a seconda dell’importanza del provvedimento, fi
 
 <sup>1</sup> L’aiuto finanziario è concesso su domanda motivata.
 
-<sup>2</sup> Se i costi computabili sono noti soltanto parzialmente al momento della decisione, l’aiuto finanziario è dapprima assegnato in linea di massima, secondo l’articolo 17 capoverso 1 della legge del 5 ottobre 1990[^6] sui sussidi.
+<sup>2</sup> Se i costi computabili sono noti soltanto parzialmente al momento della decisione, l’aiuto finanziario è dapprima assegnato in linea di massima, secondo l’articolo 17 capoverso 1 della legge del 5 ottobre 1990[^7] sui sussidi.
 
-###### Art. 6[^7]
+###### Art. 6[^8]
 
-###### Art. 7 Rapporto con altri sussidi
+###### Art. 7[^9] Rapporto con altri sussidi
 
-L’aiuto finanziario previsto dal presente decreto può essere concesso in complemento di altri sussidi o indennità, a condizione che i relativi atti legislativi non lo escludano.
+L’aiuto finanziario previsto dalla presente legge può essere concesso in complemento di altri sussidi o indennità, a condizione che i relativi atti legislativi non lo escludano.
 
-###### Art. 8[^8]
+###### Art. 8[^10]
 
 ###### Art. 9 Commissione
 
 <sup>1</sup> Le decisioni concernenti la concessione, il rifiuto e la restituzione dell’aiuto finanziario sono prese da una commissione istituita dal Consiglio federale e composta da 9 a 13 membri. La Confederazione, i Cantoni e le organizzazioni di protezione della natura, del paesaggio e del patrimonio culturale vi sono adeguatamente rappresentati.
 
-<sup>2</sup> Il Consiglio federale nomina il presidente della Commissione. Per il resto la Commissione si costituisce da sé, istituisce la propria segreteria ed emana un regolamento di organizzazione, che sottostà all’approvazione del Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni[^9].
+<sup>2</sup> Il Consiglio federale nomina il presidente della Commissione. Per il resto la Commissione si costituisce da sé, istituisce la propria segreteria ed emana un regolamento di organizzazione, che sottostà all’approvazione del Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni[^11].
+
+<sup>3</sup> Il personale della segreteria è assunto in base a contratti di diritto privato e retribuito dal fondo.[^12]
 
 ###### Art. 10 Fondo
 
@@ -75,7 +77,11 @@ L’aiuto finanziario previsto dal presente decreto può essere concesso in comp
 
 <sup>3</sup> Il fondo è gestito dalla Commissione.
 
-<sup>4</sup> Il saldo eventuale del fondo al termine della durata di validità del presente decreto sarà utilizzato per concedere aiuti finanziari o indennità conformemente alla finalità di cui all’articolo 1.
+<sup>4</sup> Il saldo eventuale del fondo al termine della durata di validità della presente legge sarà utilizzato per concedere aiuti finanziari o indennità conformemente alla finalità di cui all’articolo 1.[^13]
+
+###### Art. 10a[^14] Gestione degli attivi
+
+L’Amministrazione federale delle finanze gestisce le liquidità del fondo nell’ambito della sua tesoreria centrale.
 
 ###### Art. 11 Referendum e entrata in vigore
 
@@ -83,18 +89,26 @@ L’aiuto finanziario previsto dal presente decreto può essere concesso in comp
 
 <sup>2</sup> Esso entra retroattivamente in vigore il 1° agosto 1991 con effetto sino al 31 luglio 2001.
 
-<sup>3</sup> La validità del presente decreto è prorogata sino al 31 luglio 2011.[^10]
+<sup>3</sup> La validità del presente decreto è prorogata sino al 31 luglio 2011.[^15]
 
-<sup>4</sup> La validità del presente decreto è prorogata sino al 31 luglio 2021.[^11]
+<sup>4</sup> La validità del presente decreto è prorogata sino al 31 luglio 2021.[^16]
 
-[^1]: RS 101
-[^2]: Nuovo testo giusta il n. I della LF del 18 giu. 2010, in vigore dal 1° ago. 2011 (RU 2010 4999; FF 2009 6587 6603).
-[^3]: FF 1991 I 723
-[^4]: FF 1991 1186
-[^5]: Nuovo testo giusta il n. I della LF del 18 giu. 2010, in vigore dal 1° ago. 2011 (RU 2010 4999; FF 2009 6587 6603).
-[^6]: RS 616.1
-[^7]: Abrogato dal n. I della LF dell’8 ott. 1999 (RU 2000 935; FF 1999 818 837).
-[^8]: Abgrogato dal n. II 22 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-[^9]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
-[^10]: Introdotto dal n. I della LF dell’8 ott. 1999, in vigore dal 1° ago. 2001 (RU 2000 935; FF 1999 818 837).
-[^11]: Introdotto dal n. I della LF del 18 giu. 2010, in vigore dal 1° ago. 2011 (RU 2010 4999; FF 2009 6587 6603).
+<sup>5</sup> La validità della presente legge è prorogata sino al 31 luglio 2031.[^17]
+
+[^1]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° ago. 2021 (RU 2019 2337; FF 2018 5945 5959).
+[^2]: RS 101
+[^3]: Nuovo testo giusta il n. I della LF del 18 giu. 2010, in vigore dal 1° ago. 2011 (RU 2010 4999; FF 2009 6587 6603).
+[^4]: FF 1991 I 723
+[^5]: FF 1991 1186
+[^6]: Nuovo testo giusta il n. I della LF del 18 giu. 2010, in vigore dal 1° ago. 2011 (RU 2010 4999; FF 2009 6587 6603).
+[^7]: RS 616.1
+[^8]: Abrogato dal n. I della LF dell’8 ott. 1999, con effetto dal 1° ago. 2001 (RU 2000 935; FF 1999 818 837).
+[^9]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° ago. 2021 (RU 2019 2337; FF 2018 5945 5959).
+[^10]: Abgrogato dal n. II 22 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[^11]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937).
+[^12]: Introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 1° ago. 2021 (RU 2019 2337; FF 2018 5945 5959).
+[^13]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° ago. 2021 (RU 2019 2337; FF 2018 5945 5959).
+[^14]: Introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 1° ago. 2021 (RU 2019 2337; FF 2018 5945 5959).
+[^15]: Introdotto dal n. I della LF dell’8 ott. 1999, in vigore dal 1° ago. 2001 (RU 2000 935; FF 1999 818 837).
+[^16]: Introdotto dal n. I della LF del 18 giu. 2010, in vigore dal 1° ago. 2011 (RU 2010 4999; FF 2009 6587 6603).
+[^17]: Introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 1° ago. 2021 (RU 2019 2337; FF 2018 5945 5959).
