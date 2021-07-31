@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "516b"
 title: "Studienreglement über die Weiterbildung der Pädagogischen Hochschule Luzern"
 lang: "de"
-version: "2013-08-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/516b/versions/2528/show_as_json"
+version: "2021-08-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/516b/versions/3768/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11846"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Studienreglement<br>über die Weiterbildung der Pädagogischen Hochschule Luzern
 
 (PH-Weiterbildungsreglement)
 
-vom 20.09.2013 (Stand 01.08.2013)
+vom 20.09.2013 (Stand 01.08.2021)
 
 Der Rektor der Pädagogischen Hochschule Luzern,
 
@@ -243,9 +243,9 @@ beschliesst:
 
 ###### Art. 28 Disziplinarkompetenz
 
-<sup>1</sup> Die Programmleitung und die Studiengangsleiterin oder der Studiengangsleiter sind befugt, eine mündliche Verwarnung oder einen schriftlichen Verweis zu erteilen.
+<sup>1</sup> Die Programmleitung und die Studiengangsleiterin oder der Studiengangsleiter sind befugt, die Disziplinarmassnahmen gemäss Artikel 27 Absatz 1a bis d zu erteilen. \*
 
-<sup>2</sup> Der Rektorin oder dem Rektor stehen alle Disziplinarkompetenzen zu.
+<sup>2</sup> Der Prorektorin oder dem Prorektor Weiterbildung stehen alle Disziplinarkompetenzen zu. \*
 
 # 6 Schlussbestimmungen
 
@@ -290,12 +290,16 @@ G 2013 468
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 20.09.2013 | 01.08.2013 | Erstfassung | G 2013 468 |
+| Art. 28 Abs. 1 | 01.06.2021 | 01.08.2021 | geändert | G 2021-050 |
+| Art. 28 Abs. 2 | 01.06.2021 | 01.08.2021 | geändert | G 2021-050 |
 
 # Änderungstabelle - nach Beschlussdatum
 
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 20.09.2013 | 01.08.2013 | Erlass | Erstfassung | G 2013 468 |
+| 01.06.2021 | 01.08.2021 | Art. 28 Abs. 1 | geändert | G 2021-050 |
+| 01.06.2021 | 01.08.2021 | Art. 28 Abs. 2 | geändert | G 2021-050 |
 
 [^1]: SRL Nr. 515
 [^2]: SRL Nr. 516
