@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.72.21"
 title: "Beschluss über die Einreihung der Funktionen des Staatspersonals"
 lang: "de"
-version: "2020-08-01"
-source: "https://www.lexfind.ch/tolv/189596/de"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/207910/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4794"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 122.72.21
 Beschluss über die Einreihung der Funktionen des
 Staatspersonals
-vom 19.11.1990 (Fassung in Kraft getreten am 01.08.2020)
+vom 19.11.1990 (Fassung in Kraft getreten am 01.08.2021)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf die Artikel 4, 13 und 14 des Gesetzes vom 26. Februar 1987 über
@@ -407,6 +407,7 @@ Beschluss
 04.07.2019
 16.06.2020
 29.06.2020
+26.05.2021
 
 Berührtes Element
 Anhang 1
@@ -431,8 +432,10 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
 
 Änderungstyp
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -479,6 +482,7 @@ Inkrafttreten
 01.07.2019
 01.08.2020
 01.08.2020
+01.08.2021
 
 Quelle (ASF seit 2002)
 2014_058
@@ -503,6 +507,7 @@ Quelle (ASF seit 2002)
 2019_063
 2020_078
 2020_084
+2021_056
 
 Inkrafttreten
 01.01.1991
@@ -525,7 +530,6 @@ Inkrafttreten
 01.06.2001
 01.09.2001
 01.01.2002
-01.01.2003
 01.01.2003
 01.01.2003
 
@@ -552,7 +556,6 @@ BL/AGS 2001 f 245 / d 248
 2002_018
 2002_120
 2003_024
-2003_041
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -560,7 +563,6 @@ Erlass
 Art. 4
 Art. 5
 Art. 8
-Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
@@ -603,7 +605,6 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-Inhalt geändert
 
 Beschluss
 19.11.1990
@@ -628,7 +629,6 @@ Beschluss
 04.02.2002
 14.11.2002
 17.12.2002
-18.02.2003
 
 5
 
@@ -685,6 +685,8 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
+Anhang 1
 
 Änderungstyp
 Inhalt geändert
@@ -736,8 +738,11 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 Beschluss
+18.02.2003
 25.02.2003
 24.03.2003
 23.06.2003
@@ -787,10 +792,12 @@ Beschluss
 04.07.2019
 16.06.2020
 29.06.2020
+26.05.2021
 
 6
 
 Inkrafttreten
+01.01.2003
 01.01.2003
 01.01.2004
 01.07.2003
@@ -840,8 +847,10 @@ Inkrafttreten
 01.07.2019
 01.08.2020
 01.08.2020
+01.08.2021
 
 Quelle (ASF seit 2002)
+2003_041
 2003_045
 2003_053
 2003_092
@@ -891,6 +900,7 @@ Quelle (ASF seit 2002)
 2019_063
 2020_078
 2020_084
+2021_056
 
 Staatspersonal, Einreihung der Funktionen – B
 
@@ -990,6 +1000,8 @@ Pädagogische Hochschule Freiburg (HEP-PH FR)
 
 Staatspersonal, Einreihung der Funktionen – B
 
+122.72.21
+
 3 50
 
 Mittelschulen
@@ -1062,8 +1074,6 @@ Allgemeiner technisch-wissenschaftlicher Bereich
 
 Museum – Denkmalpflege
 
-122.72.21
-
 5 25
 
 Archäologie
@@ -1135,7 +1145,7 @@ Betriebs- und Hauswirtschaftspersonal
 
 122.72.21
 
-
+⎯⎯⎯⎯⎯⎯⎯
 Abkürzungen
 AAFR
 Amt für Archäologie
@@ -1226,6 +1236,7 @@ Kantonale Sozialversicherungsanstalt
 KUB
 
 Kantons- und Universitätsbibliothek
+
 3
 
 122.72.21
@@ -1281,7 +1292,7 @@ ZS
 
 Zivilschutz
 
-
+⎯⎯⎯⎯⎯⎯⎯
 Einreihung der Funktionen des Personals des Staates Freiburg
 Die mit dem Buchstaben « a » bezeichneten Funktionen wurden nach dem
 Funktionsbewertungssystem Evalfri bewertet, und der Staatsrat hat die zum
@@ -1500,25 +1511,28 @@ Adjunkt/in des Direktors *
 
 Adjunkt/in des Verwalters *
 
+23–26
+
 550
+570
 
 ...
 Stellvertretende Dienstchefin/
 Stellvertretender Dienstchef
 
-570
-590
+25–32
 
-23–26
+590
 
 Stellvertretende/r Direktor/in *
 
-25–32
 27–30
 
 610
 
 Stellvertretende/r Verwalter/in *
+
+27–30
 
 630
 
@@ -1553,8 +1567,6 @@ Dienstchef/in
 
 a
 
-27–30
-
 a
 
 122.72.21
@@ -1579,13 +1591,13 @@ Institution
 
 Generalsekretär/in
 
-750
-
-Direktor/in *
-
 34
 
 a
+
+750
+
+Direktor/in *
 
 28–36
 
@@ -1595,14 +1607,21 @@ a
 
 Verwalter/in *
 
+30–34
+
 790
 
 Vizeoberamtmann
+
+25–28
 
 810
 
 …
 
+a
+
+* Für die Anstalten gemäss Artikel 2 StPR.
 1 20
 
 Übersetzung
@@ -1725,13 +1744,6 @@ Hauptsteuerkontrolleur/in
 Hilfsrevisor/in
 
 14–16
-
-30–34
-25–28
-
-a
-
-* Für die Anstalten gemäss Artikel 2 StPR.
 
 6
 
@@ -2095,8 +2107,6 @@ Funktionen :
 
 KL
 
-070
-
 Spezialisierter Polizeibeamter/
 Spezialisierte Polizeibeamtin
 
@@ -2124,6 +2134,8 @@ Spezialisierter Polizei-Unteroffizier/
 Spezialisierte Polizei-Unteroffizierin
 Stellvertretender Sektionschef/
 Stellvertretende Sektionschefin
+
+070
 
 290
 
@@ -2216,6 +2228,8 @@ Stellvertretende Brigadenchefin
 
 410
 
+17
+
 23–24
 
 430
@@ -2243,8 +2257,6 @@ Korps-Chef/in
 
 30–32
 9
-
-17
 
 24–26
 
@@ -2662,11 +2674,15 @@ Mittelschullehrer/in
 
 25
 
+a
+
 110
 
 Kollegiumsvorsteher/in
 
-26
+27
+
+a
 
 120
 
@@ -2699,8 +2715,6 @@ Pädagogische Beraterin/Pädagogischer Berater
 
 …
 12
-
-a
 
 122.72.21
 
@@ -3876,6 +3890,8 @@ LIG
 
 a
 
+Mitarbeiter
+
 270
 
 Adjunkt/in des Stationschefs LIG
@@ -4013,8 +4029,6 @@ Sozialarbeiter/in
 160
 
 Sozialarbeiter/in
-
-Mitarbeiter
 
 18–20
 
@@ -4319,6 +4333,7 @@ Leiter Pflege einer Klinik/Abteilung
 Leiterin 21–22
 
 a
+
 a
 
 330
