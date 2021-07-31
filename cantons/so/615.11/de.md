@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "615.11"
 title: "Gebührentarif"
 lang: "de"
-version: "2021-03-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/615.11/versions/5048/show_as_json"
+version: "2021-08-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/615.11/versions/5089/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15444"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gebührentarif
 
 (GT)
 
-Vom 08.03.2016 (Stand 01.03.2021)
+Vom 08.03.2016 (Stand 01.08.2021)
 
 Der Kantonsrat von Solothurn
 
@@ -287,7 +287,9 @@ beschliesst:
 
 <sup>1</sup> Die Anwaltskammer erhebt folgende Gebühren:
 
-- a) Eintragung und Löschung im kantonalen Anwaltsregister oder in einer gesetzlich vorgesehenen Liste
+- a)\* Entscheide betreffend Eintragung oder Löschung im kantonalen Anwaltsregister oder in einer gesetzlich vorgesehenen Liste:
+  -  Eintragung, wenn keine besonderen Abklärungen erforderlich sind, oder Löschung auf eigenes Gesuch
+  -  Eintragung, wenn besondere Abklärungen erforderlich sind, oder Löschung nicht auf eigenes Gesuch
 - b) andere Entscheide
 
 ### 2.2.3. Bildung
@@ -781,9 +783,13 @@ beschliesst:
 
 <sup>1</sup> Die Gebühren betragen für die
 
-- a) Ermächtigung zur Ausübung des Notariates
+- a)\* Ermächtigung zur Ausübung des Notariats:
+  -  wenn keine besonderen Abklärungen erforderlich sind
+  -  wenn besondere Abklärungen erforderlich sind
 - b) Befreiung eines Notars von der Schweigepflicht
-- c) Löschung der Ermächtigung zur Ausübung des Notariats
+- c)\* Löschung der Ermächtigung zur Ausübung des Notariats:
+  -  auf eigenes Gesuch
+  -  nicht auf eigenes Gesuch
 - d) Entgegennahme der Notariatsakten zur Aufbewahrung
 - e)\* Eintragung und Löschung eines Notars im Schweizerischen Register der Urkundspersonen
 
@@ -1673,6 +1679,15 @@ GS 2016, 8
 | 06.05.2020 | 01.03.2021 | § 67 Abs. 1, a) | geändert | GS 2020, 22 |
 | 06.05.2020 | 01.03.2021 | § 69<sup>bis</sup> | eingefügt | GS 2020, 22 |
 | 06.05.2020 | 01.03.2021 | § 73<sup>bis</sup> | eingefügt | GS 2020, 22 |
+| 08.09.2020 | 01.08.2021 | § 31 Abs. 1, a) | geändert | GS 2020, 50 |
+| 08.09.2020 | 01.08.2021 | § 31 Abs. 1, a), 1. | eingefügt | GS 2020, 50 |
+| 08.09.2020 | 01.08.2021 | § 31 Abs. 1, a), 2. | eingefügt | GS 2020, 50 |
+| 08.09.2020 | 01.08.2021 | § 94 Abs. 1, a) | geändert | GS 2020, 50 |
+| 08.09.2020 | 01.08.2021 | § 94 Abs. 1, a), 1. | eingefügt | GS 2020, 50 |
+| 08.09.2020 | 01.08.2021 | § 94 Abs. 1, a), 2. | eingefügt | GS 2020, 50 |
+| 08.09.2020 | 01.08.2021 | § 94 Abs. 1, c) | geändert | GS 2020, 50 |
+| 08.09.2020 | 01.08.2021 | § 94 Abs. 1, c), 1. | eingefügt | GS 2020, 50 |
+| 08.09.2020 | 01.08.2021 | § 94 Abs. 1, c), 2. | eingefügt | GS 2020, 50 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -1685,6 +1700,9 @@ GS 2016, 8
 | § 29 Abs. 1 | 07.05.2019 | 01.10.2019 | geändert | GS 2019, 15 |
 | § 30 | 07.05.2019 | 01.10.2019 | Sachüberschrift geändert | GS 2019, 15 |
 | § 30 Abs. 1 | 07.05.2019 | 01.10.2019 | geändert | GS 2019, 15 |
+| § 31 Abs. 1, a) | 08.09.2020 | 01.08.2021 | geändert | GS 2020, 50 |
+| § 31 Abs. 1, a), 1. | 08.09.2020 | 01.08.2021 | eingefügt | GS 2020, 50 |
+| § 31 Abs. 1, a), 2. | 08.09.2020 | 01.08.2021 | eingefügt | GS 2020, 50 |
 | § 32<sup>bis</sup> | 07.05.2019 | 01.10.2019 | eingefügt | GS 2019, 15 |
 | § 37 Abs. 1, c) | 10.05.2017 | 01.01.2018 | aufgehoben | GS 2017, 23 |
 | § 37 Abs. 1, d) | 10.05.2017 | 01.01.2018 | aufgehoben | GS 2017, 23 |
@@ -1731,6 +1749,12 @@ GS 2016, 8
 | § 72 Abs. 1 | 07.05.2019 | 01.10.2019 | geändert | GS 2019, 15 |
 | § 73<sup>bis</sup> | 06.05.2020 | 01.03.2021 | eingefügt | GS 2020, 22 |
 | § 86<sup>bis</sup> | 19.12.2018 | 01.09.2019 | eingefügt | GS 2018, 35 |
+| § 94 Abs. 1, a) | 08.09.2020 | 01.08.2021 | geändert | GS 2020, 50 |
+| § 94 Abs. 1, a), 1. | 08.09.2020 | 01.08.2021 | eingefügt | GS 2020, 50 |
+| § 94 Abs. 1, a), 2. | 08.09.2020 | 01.08.2021 | eingefügt | GS 2020, 50 |
+| § 94 Abs. 1, c) | 08.09.2020 | 01.08.2021 | geändert | GS 2020, 50 |
+| § 94 Abs. 1, c), 1. | 08.09.2020 | 01.08.2021 | eingefügt | GS 2020, 50 |
+| § 94 Abs. 1, c), 2. | 08.09.2020 | 01.08.2021 | eingefügt | GS 2020, 50 |
 | § 94 Abs. 1, e) | 05.11.2019 | 01.03.2020 | geändert | GS 2019, 46 |
 | Titel 2.2.16.<sup>bis</sup> | 20.12.2017 | 01.01.2018 | eingefügt | GS 2017, 63 |
 | § 99<sup>bis</sup> | 20.12.2017 | 01.01.2018 | eingefügt | GS 2017, 63 |
