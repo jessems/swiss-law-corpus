@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "439.16-1"
 title: "Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten in der beruflichen Grundbildung"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/134238/de"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/207874/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24017"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten
 in der beruflichen Grundbildung (Berufsfachschulvereinbarung, BFSV)
-vom 22.06.2006 (Stand 01.08.2017)
+vom 22.06.2006 (Stand 01.08.2021)
 
 1 Allgemeine Bestimmungen
 Art. 1
@@ -309,6 +309,16 @@ Generalsekretariat
 Sulgeneckstrasse 70
 3005 Bern
 Sie ist auch auf Internet verfügbar unter: http://www.edk.ch/dyn/14354.php
+Art. A1-4 *
+1
+Die Änderung vom 25. Oktober 2019 des Anhangs zur BFSV wird nur in Form
+eines Verweises publiziert.
+Sie kann bei folgender Stelle bezogen werden:
+Bildungs- und Kulturdirektion des Kantons Bern
+Mittelschul- und Berufsbildungsamt
+Kasernenstrasse 27
+3000 Bern 22
+Sie ist auch auf Internet verfügbar unter: http://www.edk.ch/dyn/14354.php
 
 Bern, 22. Juni 2006
 
@@ -328,6 +338,7 @@ Beschluss
 25.10.2013
 30.10.2014
 30.10.2015
+25.10.2019
 
 Inkrafttreten
 01.08.2007
@@ -335,6 +346,7 @@ Inkrafttreten
 01.08.2015
 01.08.2016
 01.08.2017
+01.08.2021
 
 Element
 Erlass
@@ -342,11 +354,13 @@ Titel A1
 Art. A1-1
 Art. A1-2
 Art. A1-3
+Art. A1-4
 
 Änderung
 Erstfassung
 geändert
 geändert
+eingefügt
 eingefügt
 eingefügt
 
@@ -356,6 +370,7 @@ BAG-Fundstelle
 15-34
 15-53
 16-008
+21-024
 
 9
 
@@ -368,6 +383,7 @@ Titel A1
 Art. A1-1
 Art. A1-2
 Art. A1-3
+Art. A1-4
 
 Beschluss
 22.06.2006
@@ -375,6 +391,7 @@ Beschluss
 25.10.2013
 30.10.2014
 30.10.2015
+25.10.2019
 
 Inkrafttreten
 01.08.2007
@@ -382,11 +399,13 @@ Inkrafttreten
 01.08.2015
 01.08.2016
 01.08.2017
+01.08.2021
 
 Änderung
 Erstfassung
 geändert
 geändert
+eingefügt
 eingefügt
 eingefügt
 
@@ -396,3 +415,4 @@ BAG-Fundstelle
 15-34
 15-53
 16-008
+21-024
