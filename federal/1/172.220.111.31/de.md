@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/485"
 title: "Verordnung des EFD vom 6. Dezember 2001 zur Bundespersonalverordnung (VBPV)"
 short: "VBPV"
 lang: "de"
-version: "2021-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/485/20210701/de/xml/fedlex-data-admin-ch-eli-cc-2001-485-20210701-de-xml-1.xml"
+version: "2021-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/485/20210801/de/xml/fedlex-data-admin-ch-eli-cc-2001-485-20210801-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EFD<br>zur Bundespersonalverordnung
 
 (VBPV)
 
-vom 6. Dezember 2001 (Stand am 1. Juli 2021)
+vom 6. Dezember 2001 (Stand am 1. August 2021)
 
 Das Eidgenössische Finanzdepartement (EFD),[^1]
 
@@ -562,34 +562,26 @@ Die Departemente regeln in ihrem Bereich die Vergütung von Auslagen:
 - b. im Zusammenhang mit dem Empfang in- und ausländischer Gäste;
 - c. für die Wahrnehmung der Vertretung des Bundes.
 
-###### Art. 51a[^94] Unterstützung der familienergänzenden Kinderbetreuung <br>durch die Departemente (Art. 75a Abs. 1 Bst. a BPV)
+###### Art. 51a[^94] Familienergänzende Kinderbetreuung (Art. 75a Abs. 1 BPV) [^95]
 
-<sup>1</sup> Der Arbeitgeber beteiligt sich an den Kosten der familienergänzenden Kinderbetreuung.
+<sup>1</sup> Der Arbeitgeber beteiligt sich an den Kosten der familienergänzenden Kinderbetreuung in Form von pauschalen Entschädigungen.[^96]
 
 <sup>2</sup>
 
 Die Departemente können:
 
-- a.[^95] ...
+- a.[^97] ...
 - b. in externen Kinderbetreuungsstätten Krippenplätze finanzieren und für Kinder ihrer Angestellten reservieren.
 
-###### Art. 51b[^96] Vergütung von Kosten der familienergänzenden Kinderbetreuung (Art. 75a Abs. 2 BPV)
+###### Art. 51b[^98] Vergütung von Kosten der familienergänzenden Kinderbetreuung (Art. 75a Abs. 2 BPV)
 
 <sup>1</sup> Die Höhe der Vergütung von Kosten für die familienergänzende Kinderbetreuung bemisst sich nach Anhang 2.
 
-<sup>2</sup> Für die familienergänzende Betreuung eines Kindes unter 18 Monaten werden monatlich höchstens 3600 Franken, für diejenige eines älteren Kindes monatlich höchstens 2400 Franken vergütet.
+<sup>2</sup> und <sup>3</sup> ... [^99]
 
-<sup>3</sup>
+<sup>4</sup> Sind beide Partner einer Lebensgemeinschaft nach Artikel 75*b* Buchstabe a BPV erwerbstätig, so entspricht die anteilsmässige Vergütung pro Kind der Summe der Beschäftigungsgrade abzüglich 100 Prozent.[^100]
 
-Die Vergütung vermindert sich um:
-
-- a.[^97] ...
-- b. Vergütungen anderer Arbeitgeber; und
-- c. die von der Steuerverwaltung pauschal berechneten steuerlichen Einsparungen infolge der Abzüge für die Kinderbetreuung bei der direkten Bundessteuer.
-
-<sup>4</sup> Sind beide Partner einer Lebensgemeinschaft nach Artikel 75*b* Buchstabe a BPV erwerbstätig, so entspricht die anteilsmässige Vergütung pro Kind der Summe der Beschäftigungsgrade abzüglich 100 Prozent.[^98]
-
-###### Art. 51c[^99] Vergütung von Auslagen bei mobilem Arbeiten (Art. 72 Abs. 2 Bst. f BPV)
+###### Art. 51c[^101] Vergütung von Auslagen bei mobilem Arbeiten (Art. 72 Abs. 2 Bst. f BPV)
 
 <sup>1</sup> Angestellte, denen nicht mehr für die ganze vertragliche Sollarbeitszeit ein Arbeitsplatz in den Räumlichkeiten des Arbeitgebers zur Verfügung gestellt wird, erhalten einen jährlichen Pauschalbetrag. Dieser beinhaltet die Abgeltung des Mietanteils der benutzten privaten Räumlichkeiten sowie der Kosten für Mobiliar, erhöhten Stromverbrauch, Kommunikationsmittel und allfälligen weiteren Aufwand.
 
@@ -597,11 +589,11 @@ Die Vergütung vermindert sich um:
 
 ###### Art. 52 Treueprämie (Art. 73 BPV)
 
-<sup>1</sup> Die Treueprämie wird am Tag der Vollendung der erforderlichen Anstellungsjahre fällig.[^100]
+<sup>1</sup> Die Treueprämie wird am Tag der Vollendung der erforderlichen Anstellungsjahre fällig.[^102]
 
 <sup>2</sup> Der bezahlte Urlaub ist ab Fälligkeit innerhalb von fünf Jahren zu beziehen.
 
-<sup>3</sup> Der Barbetrag richtet sich nach den Bestandteilen des versicherbaren Lohnes nach Anhang 2 BPV, die am Tag der Fälligkeit von der angestellten Person bezogen werden. Die Leistungsprämie nach Anhang 2 Buchstabe h BPV wird dabei nicht berücksichtigt.[^101]
+<sup>3</sup> Der Barbetrag richtet sich nach den Bestandteilen des versicherbaren Lohnes nach Anhang 2 BPV, die am Tag der Fälligkeit von der angestellten Person bezogen werden. Die Leistungsprämie nach Anhang 2 Buchstabe h BPV wird dabei nicht berücksichtigt.[^103]
 
 <sup>4</sup> Bei unregelmässiger Arbeit oder unterschiedlichem Beschäftigungsgrad wird die Treueprämie entsprechend dem durchschnittlichen Beschäftigungsgrad der letzten fünf Jahre ausgerichtet. Basis für die Berechnung des Barbetrages ist der im Zeitpunkt der Fälligkeit auf 100 Prozent aufgerechnete Jahreslohn.
 
@@ -609,19 +601,19 @@ Die Vergütung vermindert sich um:
 
 Liegt der Beschäftigungsgrad der angestellten Personen zum Zeitpunkt der Ausrichtung der Treueprämie tiefer als ihr durchschnittlicher Beschäftigungsgrad der letzten fünf Jahre, so kann höchstens die folgende Anzahl Tage bezahlter Urlaub gewährt werden:
 
-- a.[^102] ...
+- a.[^104] ...
 - b. 11 Tage nach zehn oder fünfzehn Anstellungsjahren;
-- c. 22 Tage nach jeweils fünf weiteren Anstellungsjahren.[^103]
+- c. 22 Tage nach jeweils fünf weiteren Anstellungsjahren.[^105]
 
-<sup>6</sup> Der Rest der Treueprämie nach Absatz 5 wird als Barbetrag ausgerichtet.[^104]
+<sup>6</sup> Der Rest der Treueprämie nach Absatz 5 wird als Barbetrag ausgerichtet.[^106]
 
-<sup>7</sup> Bei einer Änderung des Beschäftigungsgrads wird zur Berechnung der Urlaubstage die gesamte Sollarbeitszeit der noch nicht bezogenen Urlaubstage nach altem Beschäftigungsgrad durch die tägliche Sollarbeitszeit nach neuem Beschäftigungsgrad dividiert. Die Absätze 5 und 6 kommen betreffend maximal möglicher Anzahl Urlaubstage sinngemäss zur Anwendung.[^105]
+<sup>7</sup> Bei einer Änderung des Beschäftigungsgrads wird zur Berechnung der Urlaubstage die gesamte Sollarbeitszeit der noch nicht bezogenen Urlaubstage nach altem Beschäftigungsgrad durch die tägliche Sollarbeitszeit nach neuem Beschäftigungsgrad dividiert. Die Absätze 5 und 6 kommen betreffend maximal möglicher Anzahl Urlaubstage sinngemäss zur Anwendung.[^107]
 
-###### Art. 53[^106] Generalabonnement und Halbtaxabonnement der SBB (Art. 76 BPV)
+###### Art. 53[^108] Generalabonnement und Halbtaxabonnement der SBB (Art. 76 BPV)
 
 <sup>1</sup>
 
-Ab einer vertraglichen Anstellungsdauer von mindestens drei Monaten haben die Angestellten Anspruch auf:[^107]
+Ab einer vertraglichen Anstellungsdauer von mindestens drei Monaten haben die Angestellten Anspruch auf:[^109]
 
 - a. ein kostenloses Halbtaxabonnement der SBB; oder
 - b. ein vergünstigtes Generalabonnement «Erwachsene» der SBB.
@@ -631,17 +623,17 @@ Ab einer vertraglichen Anstellungsdauer von mindestens drei Monaten haben die An
 Die Vergünstigungen für das Generalabonnement «Erwachsene» betragen für Angestellte, die damit:
 
 - a. bis zu 59 Dienstreisen pro Jahr absolvieren: 25 Prozent;
-- b. 60 oder mehr Dienstreisen pro Jahr absolvieren: 100 Prozent.[^108]
+- b. 60 oder mehr Dienstreisen pro Jahr absolvieren: 100 Prozent.[^110]
 
-<sup>2bis</sup> Als Dienstreisen gemäss Absatz 2 gelten berufliche Einsätze ausserhalb eines Umkreises von zehn Kilometer Luftdistanz vom Arbeits- und Wohnort der Angestellten.[^109]
+<sup>2bis</sup> Als Dienstreisen gemäss Absatz 2 gelten berufliche Einsätze ausserhalb eines Umkreises von zehn Kilometer Luftdistanz vom Arbeits- und Wohnort der Angestellten.[^111]
 
-<sup>3</sup> Ausnahmsweise können anstelle von Generalabonnementen nach Absatz 2 Buchstabe b Streckenabonnemente oder andere Fahrausweise abgegeben werden, wenn dies für den Bund günstiger ist.[^110]
+<sup>3</sup> Ausnahmsweise können anstelle von Generalabonnementen nach Absatz 2 Buchstabe b Streckenabonnemente oder andere Fahrausweise abgegeben werden, wenn dies für den Bund günstiger ist.[^112]
 
 <sup>4</sup> Das Abonnement ist bei Dienstreisen zu benützen.
 
-<sup>5</sup> Angestellte, die privat ein Generalabonnement erwerben, erhalten eine Gutschrift von 15 Prozent des Preises des Generalabonnements «Erwachsene».[^111]
+<sup>5</sup> Angestellte, die privat ein Generalabonnement erwerben, erhalten eine Gutschrift von 15 Prozent des Preises des Generalabonnements «Erwachsene».[^113]
 
-###### Art. 54[^112]
+###### Art. 54[^114]
 
 ## 7. Abschnitt: Ideenmanagement
 
@@ -663,13 +655,13 @@ Das Ideenmanagement hat zum Ziel, das Kreativitäts- und Innovationspotenzial de
 
 <sup>6</sup> Die Prämien und Leistungen werden aus der Rubrik «Personalbezüge» bezahlt und gehen zu Lasten der Organisationseinheit, welcher die Idee zugute kommt.
 
-###### Art. 57[^113] Zuständigkeiten (Art. 74 BPV)
+###### Art. 57[^115] Zuständigkeiten (Art. 74 BPV)
 
 Die Departemente bestimmen den Teilnehmerkreis, die Organisation, die Zuständigkeiten, das System der Prämien und Leistungen, die finanziellen Kompetenzen und die zu fördernden Innovationsbereiche.
 
 # 5. Kapitel: Pflichten des Personals
 
-###### Art. 58[^114]
+###### Art. 58[^116]
 
 ###### Art. 59 Dienstwohnung (Art. 90 BPV)
 
@@ -681,7 +673,7 @@ Die Departemente bestimmen den Teilnehmerkreis, die Organisation, die Zuständig
 
 <sup>1</sup> Das für die Berechnung des abzuliefernden Betrages anrechenbare Einkommen aus Tätigkeiten zu Gunsten Dritter wird jährlich einmal ermittelt.
 
-<sup>2</sup> Es entspricht den einmaligen und wiederkehrenden Geldleistungen für Tätigkeiten zugunsten Dritter. Spesenentschädigungen werden nicht berücksichtigt.[^115]
+<sup>2</sup> Es entspricht den einmaligen und wiederkehrenden Geldleistungen für Tätigkeiten zugunsten Dritter. Spesenentschädigungen werden nicht berücksichtigt.[^117]
 
 <sup>3</sup> Der abzuliefernde Betrag wird nach Absprache mit den Angestellten von ihrem Monatslohn abgezogen.
 
@@ -691,9 +683,9 @@ Die Departemente bestimmen den Teilnehmerkreis, die Organisation, die Zuständig
 
 <sup>2</sup> Bei Abwesenheiten, die länger als fünf Arbeitstage dauern, reichen sie der zuständigen Stelle ein ärztliches Zeugnis ein. Bei wiederholten krankheitsbedingten Abwesenheiten kann diese Frist verkürzt werden.
 
-<sup>2bis</sup> Bei Pandemien, die eine Bedrohung für die öffentliche Gesundheit darstellen, wird die Frist nach Absatz 2 auf zehn Arbeitstage verlängert. Das EFD legt Anfang und Ende der Massnahme fest.[^116]
+<sup>2bis</sup> Bei Pandemien, die eine Bedrohung für die öffentliche Gesundheit darstellen, wird die Frist nach Absatz 2 auf zehn Arbeitstage verlängert. Das EFD legt Anfang und Ende der Massnahme fest.[^118]
 
-<sup>2ter</sup> Ist die angestellte Person an mindestens drei aufeinanderfolgenden Ferientagen infolge Krankheit oder Unfall arbeitsunfähig, so können die Ferientage nachgeholt werden. Mehr als fünf aufeinanderfolgende Ferientage können nur unter Vorlage eines ärztlichen Zeugnisses nachgeholt werden. Bei wiederholter krankheits- oder unfallbedingter Nachholung von Ferien kann diese Frist verkürzt werden.[^117]
+<sup>2ter</sup> Ist die angestellte Person an mindestens drei aufeinanderfolgenden Ferientagen infolge Krankheit oder Unfall arbeitsunfähig, so können die Ferientage nachgeholt werden. Mehr als fünf aufeinanderfolgende Ferientage können nur unter Vorlage eines ärztlichen Zeugnisses nachgeholt werden. Bei wiederholter krankheits- oder unfallbedingter Nachholung von Ferien kann diese Frist verkürzt werden.[^119]
 
 <sup>3</sup> Verunmöglichen Krankheit oder Unfall im Ausland die Rückreise, so hat ein Arzt oder eine Ärztin zu bescheinigen, wie lange die Reiseunfähigkeit dauert.
 
@@ -703,7 +695,7 @@ Die Departemente bestimmen den Teilnehmerkreis, die Organisation, die Zuständig
 
 <sup>1</sup> Die angestellte Person macht ihrer Organisationseinheit wahrheitsgetreu die für die Festlegung und Ausrichtung von Leistungen des Arbeitgebers erforderlichen Angaben, namentlich den Wohnort, das Alter der Kinder und allfällige bezahlte Tätigkeiten zu Gunsten Dritter.
 
-<sup>2</sup> Ist die angestellte Person aus dem Arbeitsverhältnis ausgeschieden und bezieht sie Leistungen nach Artikel 63 BPV, so meldet sie anderweitige Renten oder Erwerbseinkommen der Organisationseinheit, bei der sie zuletzt angestellt war.[^118]
+<sup>2</sup> Ist die angestellte Person aus dem Arbeitsverhältnis ausgeschieden und bezieht sie Leistungen nach Artikel 63 BPV, so meldet sie anderweitige Renten oder Erwerbseinkommen der Organisationseinheit, bei der sie zuletzt angestellt war.[^120]
 
 <sup>3</sup> Die Angestellten sind in geeigneter Form auf die Meldepflichten nach Absatz 1 und 2 aufmerksam zu machen.
 
@@ -721,11 +713,11 @@ Der Begleitausschuss begleitet die Praxis bei der Entlöhnung sowie bei Arbeitsz
 
 # 7. Kapitel: Schlussbestimmungen
 
-###### Art. 64und 65[^119]
+###### Art. 64und 65[^121]
 
-###### Art. 66[^120]
+###### Art. 66[^122]
 
-###### Art. 67[^121]
+###### Art. 67[^123]
 
 ###### Art. 68 Inkrafttreten
 
@@ -3359,30 +3351,32 @@ Liegen die Betreuungsquoten, wöchentlichen Betreuungstage oder monatlichen Stun
 [^92]: BBl 2012 9491
 [^93]: Fassung gemäss Ziff. I der V des EFD vom 12. Juni 2015, in Kraft seit 1. Aug. 2015 (AS 2015 2249).
 [^94]: Eingefügt durch Ziff. I der V des EFD vom 8. Dez. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5967).
-[^95]: Aufgehoben durch Ziff. I der V des EFD vom 25. Okt. 2018, mit Wirkung seit 1. Jan 2019 (AS 2018 4013).
-[^96]: Eingefügt durch Ziff. I der V des EFD vom 8. Dez. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5967).
-[^97]: Aufgehoben durch Ziff. I der V des EFD vom 30. Nov. 2012, mit Wirkung seit 1. Jan. 2013 (AS 2012 6973).
-[^98]: Fassung gemäss Ziff. I der V des EFD vom 26. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4401).
-[^99]: Eingefügt durch Ziff. I der V des EFD vom 14. Mai 2021, in Kraft seit 1. Juli 2021 (AS 2021 301).
-[^100]: Fassung gemäss Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1605).
-[^101]: Fassung gemäss Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1605).
-[^102]: Aufgehoben durch Ziff. I der V des EFD vom 7. Sept. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 3157).
-[^103]: Eingefügt durch Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1605).
-[^104]: Eingefügt durch Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1605).
-[^105]: Eingefügt durch Ziff. I der V des EFD vom 12. Juni 2015, in Kraft seit 1. Aug. 2015 (AS 2015 2249).
-[^106]: Fassung gemäss Ziff. I der V des EFD vom 11. Dez. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6575).
-[^107]: Fassung gemäss Ziff. I der V des EFD vom 5. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4515).
-[^108]: Fassung gemäss Ziff. I der V des EFD vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5399).
-[^109]: Eingefügt durch Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1605).
-[^110]: Fassung gemäss Ziff. I der V des EFD vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5399). Die Berichtigung vom 8. Juni 2021 betrifft nur den französischen Text (AS 2021 326).
-[^111]: Eingefügt durch Ziff. I der V des EFD vom 31. Mai 2013 (AS 2013 1605). Fassung gemäss Ziff. I der V des EFD vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5399).
-[^112]: Aufgehoben durch Ziff. I der V des EFD vom 31. Mai 2013, mit Wirkung seit 1. Juli 2013 (AS 2013 1605).
-[^113]: Fassung gemäss Ziff. I der V des EFD vom 11. Dez. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6575).
+[^95]: Fassung gemäss Ziff. I der V des EFD vom 18. Nov. 2020, in Kraft seit 1. Aug. 2021 (AS 2020 5399).
+[^96]: Fassung gemäss Ziff. I der V des EFD vom 18. Nov. 2020, in Kraft seit 1. Aug. 2021 (AS 2020 5399).
+[^97]: Aufgehoben durch Ziff. I der V des EFD vom 25. Okt. 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 4013).
+[^98]: Eingefügt durch Ziff. I der V des EFD vom 8. Dez. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5967).
+[^99]: Aufgehoben durch Ziff. I der V des EFD vom 18. Nov. 2020, mit Wirkung seit 1. Aug. 2021 (AS 2020 5399).
+[^100]: Fassung gemäss Ziff. I der V des EFD vom 26. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4401).
+[^101]: Eingefügt durch Ziff. I der V des EFD vom 14. Mai 2021, in Kraft seit 1. Juli 2021 (AS 2021 301).
+[^102]: Fassung gemäss Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1605).
+[^103]: Fassung gemäss Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1605).
+[^104]: Aufgehoben durch Ziff. I der V des EFD vom 7. Sept. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 3157).
+[^105]: Eingefügt durch Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1605).
+[^106]: Eingefügt durch Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1605).
+[^107]: Eingefügt durch Ziff. I der V des EFD vom 12. Juni 2015, in Kraft seit 1. Aug. 2015 (AS 2015 2249).
+[^108]: Fassung gemäss Ziff. I der V des EFD vom 11. Dez. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6575).
+[^109]: Fassung gemäss Ziff. I der V des EFD vom 5. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4515).
+[^110]: Fassung gemäss Ziff. I der V des EFD vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5399).
+[^111]: Eingefügt durch Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1605).
+[^112]: Fassung gemäss Ziff. I der V des EFD vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5399).
+[^113]: Eingefügt durch Ziff. I der V des EFD vom 31. Mai 2013 (AS 2013 1605). Fassung gemäss Ziff. I der V des EFD vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5399).
 [^114]: Aufgehoben durch Ziff. I der V des EFD vom 31. Mai 2013, mit Wirkung seit 1. Juli 2013 (AS 2013 1605).
-[^115]: Fassung gemäss Ziff. I der V des EFD vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3811).
-[^116]: Eingefügt durch Ziff. I der V des EFD vom 22. Sept. 2009, in Kraft seit 1. Okt. 2009 (AS 2009 4771).
-[^117]: Eingefügt durch Ziff. I der V des EFD vom 31. Mai 2013 (AS 2013 1605). Fassung gemäss Ziff. I der V des EFD vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3811).
-[^118]: Fassung gemäss Ziff. I der V des EFD vom 12. Juni 2015, in Kraft seit 1. Aug. 2015 (AS 2015 2249).
-[^119]: Aufgehoben durch Ziff. I der V des EFD vom 31. Mai 2013, mit Wirkung seit 1. Juli 2013 (AS 2013 1605).
-[^120]: Aufgehoben durch Ziff. I 1 der V des EFD vom 16. Juni 2008 über Änderungen des Bundesrechts infolge des Primatwechsels bei PUBLICA, mit Wirkung seit 1. Juli 2008 (AS 2008 2739).
+[^115]: Fassung gemäss Ziff. I der V des EFD vom 11. Dez. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6575).
+[^116]: Aufgehoben durch Ziff. I der V des EFD vom 31. Mai 2013, mit Wirkung seit 1. Juli 2013 (AS 2013 1605).
+[^117]: Fassung gemäss Ziff. I der V des EFD vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3811).
+[^118]: Eingefügt durch Ziff. I der V des EFD vom 22. Sept. 2009, in Kraft seit 1. Okt. 2009 (AS 2009 4771).
+[^119]: Eingefügt durch Ziff. I der V des EFD vom 31. Mai 2013 (AS 2013 1605). Fassung gemäss Ziff. I der V des EFD vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3811).
+[^120]: Fassung gemäss Ziff. I der V des EFD vom 12. Juni 2015, in Kraft seit 1. Aug. 2015 (AS 2015 2249).
 [^121]: Aufgehoben durch Ziff. I der V des EFD vom 31. Mai 2013, mit Wirkung seit 1. Juli 2013 (AS 2013 1605).
+[^122]: Aufgehoben durch Ziff. I 1 der V des EFD vom 16. Juni 2008 über Änderungen des Bundesrechts infolge des Primatwechsels bei PUBLICA, mit Wirkung seit 1. Juli 2008 (AS 2008 2739).
+[^123]: Aufgehoben durch Ziff. I der V des EFD vom 31. Mai 2013, mit Wirkung seit 1. Juli 2013 (AS 2013 1605).
