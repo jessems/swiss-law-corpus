@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.4.22"
 title: "Reglement über die Abschlussprüfungen an Fachmittelschulen"
 lang: "de"
-version: "2020-08-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.4.22/versions/6437/show_as_json"
+version: "2021-08-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.4.22/versions/6844/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5605"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über die Abschlussprüfungen an Fachmittelschulen
 
 (FMSPR)
 
-vom 10.06.2008 (Fassung in Kraft getreten am 01.08.2020)
+vom 10.06.2008 (Fassung in Kraft getreten am 01.08.2021)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -84,20 +84,9 @@ beschliesst:
 
 <sup>1</sup> Die Mitglieder der Prüfungskommission sind in Bezug auf alles, was die Prüfungen betrifft, an die Schweigepflicht gebunden, namentlich in Bezug auf die Prüfungsfragen, die Beratungen der Prüfungskommission und die Zwischenresultate der Kandidatinnen und Kandidaten.
 
-###### Art. 8 Kantonale Prüfungskommission der Sekundarstufe 2 – Zusammensetzung
+###### Art. 8 …
 
-<sup>1</sup> Der kantonalen Prüfungskommission der Sekundarstufe 2 gehören die Präsidentin oder der Präsident der Prüfungskommission, die Direktorin oder der Direktor und die Sekretärin oder der Sekretär der Prüfungskommission der FMSF und der FMS des Kollegiums des Südens an.
-
-###### Art. 9 Kantonale Prüfungskommission der Sekundarstufe 2 – Befugnisse
-
-<sup>1</sup> In Bezug auf den Fachmittelschulausweis hat die kantonale Prüfungskommission folgende Befugnisse:
-
-- a) Sie kontrolliert die Anwendung des Reglements in der FMSF und in der FMS des Kollegiums des Südens.
-- b) Sie bestimmt, welche Nachschlagewerke und Hilfsmittel bei den schriftlichen Prüfungen erlaubt sind.
-- c) Sie vergewissert sich der Gleichwertigkeit der Prüfungsanforderungen in den Schulen.
-- d) Sie legt die Daten der ordentlichen Prüfungssession fest.
-- e) Sie setzt die Dauer des Vorbereitungsurlaubs für die Kandidatinnen und Kandidaten fest.
-- f) Sie beantragt der Direktion allfällige Änderungen des vorliegenden Reglements.
+###### Art. 9 …
 
 ###### Art. 10 Prüfungsort
 
@@ -475,6 +464,8 @@ beschliesst:
 | 07.01.2020 | Art. A1-1 | eingefügt | 01.08.2020 | 2020_004 |
 | 07.01.2020 | Art. A1-2 | eingefügt | 01.08.2020 | 2020_004 |
 | 07.01.2020 | Art. A1-3 | eingefügt | 01.08.2020 | 2020_004 |
+| 26.05.2021 | Art. 8 | aufgehoben | 01.08.2021 | 2021_056 |
+| 26.05.2021 | Art. 9 | aufgehoben | 01.08.2021 | 2021_056 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -489,7 +480,9 @@ beschliesst:
 | Art. 3 Abs. 1, a) | geändert | 07.01.2020 | 01.08.2020 | 2020_004 |
 | Art. 4 Abs. 2 | geändert | 07.01.2020 | 01.08.2020 | 2020_004 |
 | Art. 5 Abs. 1 | geändert | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. 8 | aufgehoben | 26.05.2021 | 01.08.2021 | 2021_056 |
 | Art. 8 Abs. 1 | geändert | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. 9 | aufgehoben | 26.05.2021 | 01.08.2021 | 2021_056 |
 | Art. 9 Abs. 1, a) | geändert | 07.01.2020 | 01.08.2020 | 2020_004 |
 | Art. 11 Abs. 1, b) | geändert | 07.01.2020 | 01.08.2020 | 2020_004 |
 | Art. 11 Abs. 1, d) | geändert | 07.01.2020 | 01.08.2020 | 2020_004 |
