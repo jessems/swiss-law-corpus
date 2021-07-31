@@ -1,117 +1,67 @@
 ---
 jurisdiction: "JU"
 number: "410.210.1"
-title: "Loi sur la Haute Ecole pédagogique (HEP-BEJUNE)"
+title: "Loi sur la Haute Ecole Pédagogique (HEP-BEJUNE)"
 lang: "fr"
-version: "2001-03-01"
-source: "https://www.lexfind.ch/tolv/48018/fr"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/207970/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9043"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-410.210.1
+Loi sur la Haute Ecole Pédagogique (HEP-BEJUNE)
 
-Loi
-sur la Haute Ecole pédagogique (HEP-BEJUNE)
-du 6 décembre 2000
+du 9 décembre 2020
 
 Le Parlement de la République et Canton du Jura,
-vu les articles 35, 37, 39, 40 et 78 de la Constitution cantonale 1),
-vu le concordat intercantonal du 5 juin 2000 créant une Haute Ecole
-pédagogique commune aux cantons de Berne, du Jura et de Neuchâtel (HEPBEJUNE) (dénommé ci-après : "concordat"),
-vu l'arrêté du 15 novembre 2000 portant adhésion de la République et Canton
-du Jura au concordat intercantonal créant une Haute Ecole pédagogique
-commune aux cantons de Berne, du Jura et de Neuchâtel (HEP-BEJUNE)2),
+
+vu le concordat intercantonal du 14 novembre 2019 instituant la Haute Ecole Pédagogique commune aux cantons de Berne, Jura et Neuchâtel (HEP-BEJUNE) (dénommé ci-après : "concordat"),
+
+vu l'arrêté du 18 novembre 2020 portant adhésion de la République et Can-ton du Jura au concordat intercantonal instituant la Haute Ecole Pédagogique commune aux cantons de Berne, Jura et Neuchâtel (HEP-BEJUNE)[^1],
+
 arrête :
-Missions de
-la HEP
 
-Article premier Conformément au concordat, les missions de la Haute Ecole
-pédagogique sont :
-a) la formation initiale du personnel enseignant des écoles enfantines,
-primaires et secondaires des niveaux 1 et 2;
-b) la formation continue de l'ensemble du personnel enseignant;
-c) la recherche;
-d) la mise à disposition de ressources documentaires et multimédias.
+###### Article premier But
 
-Site cantonal
+La présente loi contient les dispositions d'exécution du concordat.
 
-Art. 2 Le site cantonal de la Haute Ecole pédagogique est localisé à
-Porrentruy.
+###### Art. 2 Terminologie
 
-Financement
+Les termes utilisés dans la présente loi pour désigner des personnes s'appliquent indifféremment aux femmes et aux hommes.
 
-Art. 3 1 Le Gouvernement arrête les contributions financières de la
-République et Canton du Jura à la Haute Ecole pédagogique, sous réserve
-des compétences budgétaires du Parlement.
-2 Il peut déléguer partiellement ou totalement cette compétence au chef du
+###### Art. 3 Site cantonal
 
-Département de l'Education.
-Collaboration
-des écoles
+Le site cantonal de la Haute Ecole Pédagogique est localisé à Delémont.
 
-Art. 4 1 Les écoles publiques doivent fournir à la Haute Ecole pédagogique
-un nombre suffisant de formatrices et formateurs en établissement.
-2 Le Département de l'Education veille à l'application de cette disposition.
+###### Art. 4 Financement
 
-1
+<sup>1</sup> Le Gouvernement arrête les contributions financières de la République et Canton du Jura à la Haute Ecole Pédagogique, sous réserve des compétences budgétaires du Parlement.
 
-410.210.1
-Dénonciation
+<sup>2</sup> Il peut déléguer cette compétence au Département de la formation, de la culture et des sports (ci-après : "le Département").
 
-Art. 5 Le Gouvernement est habilité à dénoncer le concordat conformément
-aux dispositions prévues à son article 44.
+###### Art. 5 Collaboration des écoles
 
-Dispositions
-transitoires
+Le Département veille à ce que les écoles publiques fournissent un nombre suffisant de formateurs en établissement à la Haute Ecole Pédagogique.
 
-Art. 6 1 Les étudiantes et étudiants qui ont commencé leurs études dans le
-Canton avant l'entrée en vigueur du concordat peuvent les mener à terme
-selon l'ancien droit.
-2
+###### Art. 6 Dénonciation
 
-Les étudiantes et étudiants jurassiens qui ont commencé leur formation
-académique au brevet d'enseignement secondaire bernois avant l'entrée en
-vigueur du concordat peuvent la mener à terme selon l'ancien droit et les
-adaptations arrêtées par le Comité stratégique de la Haute Ecole
-pédagogique.
-Modification
+Le Gouvernement est habilité à dénoncer le concordat conformément aux dispositions prévues à son article 67.
 
-Art. 7 La loi du 20 décembre 1990 sur l'école enfantine, l'école primaire et
-l'école secondaire (loi scolaire)3) est modifiée comme il suit :
-Article 84 (nouvelle teneur)
-…4)
+###### Art. 7 Abrogation
 
-Abrogation
+La loi du 6 décembre 2000 sur la Haute Ecole pédagogique (HEP-BEJUNE) est abrogée.
 
-Art. 8 La loi du 26 mai 1982 sur la formation du corps enseignant est
-abrogée, sous réserve de la disposition transitoire mentionnée à l'article 6.
+###### Art. 8 Référendum
 
-Référendum
+La présente loi est soumise au référendum facultatif.
 
-Art. 9 La présente loi est soumise au référendum facultatif.
+###### Art. 9 Entrée en vigueur
 
-Entrée en
-vigueur
+Le Gouvernement fixe l'entrée en vigueur[^2] de la présente loi.
 
-Art. 10 Le Gouvernement fixe l'entrée en vigueur5) de la présente loi.
-Delémont, le 6 décembre 2000
+Delémont, le 9 décembre 2020
 
-AU NOM DU PARLEMENT DE LA
-REPUBLIQUE ET CANTON DU JURA
-La présidente : Elisabeth Baume-Schneider
-Le vice-chancelier : Jean-Claude Montavon
+AU NOM DU PARLEMENT DE LA REPUBLIQUE ET CANTON DU JURA Le président : Eric Dobler Le secrétaire : Jean-Baptiste Maître
 
-1)
-2)
-3)
-4)
-5)
-
-RSJU 101
-RSJU 410.210
-RSJU 410.11
-Texte inséré dans ladite loi
-1er mars 2001
-
-2
+[^1]: RSJU 410.210
+[^2]: 1er août 2021
