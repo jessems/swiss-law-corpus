@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "414.131"
 title: "Promotionsordnung für das Langzeitgymnasium der Kantonsschule Zug"
 lang: "de"
-version: "2020-08-01"
-source: "https://www.lexfind.ch/tolv/189650/de"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/207780/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20141"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Zug
 Promotionsordnung für das Langzeitgymnasium der
 Kantonsschule Zug
 (PO LZG KSZ)
-Vom 26. März 2015 (Stand 1. August 2020)
+Vom 26. März 2015 (Stand 1. August 2021)
 
 Die Schulkommission der kantonalen Mittelschulen des Kantons Zug,
 gestützt auf § 4 Abs. 4 Bst. c des Gesetzes über die kantonalen Schulen vom
@@ -51,8 +51,8 @@ GS 2015/025
 Beurteilungszeitpunkt
 1
 Die promotionswirksame Beurteilung der Schülerinnen und Schüler mittels Zeugnis erfolgt:
-a) in der 1. bis 4. Klasse am Ende beider Semester;
-b) in der 5. und 6. Klasse am Ende jeden Schuljahrs.
+a) * in der 1. bis 3. Klasse am Ende beider Semester;
+b) * in der 4. bis 6. Klasse am Ende jeden Schuljahrs.
 § 4
 Inhalt
 1
@@ -146,28 +146,21 @@ Praktikum oder Latein, Religionskunde;
 b) * 2. Klasse: Deutsch, Französisch, Englisch, Mathematik, Biologie, Geschichte, Geografie, Bildnerisches Gestalten, Musik, Programmieren
 und Technik oder Latein, Naturwissenschaftliches Propädeutikum, Religionskunde;
 c) * 3. Klasse: Deutsch, zweite Sprache (Französisch oder Italienisch),
-dritte Sprache (Englisch oder Französisch oder Latein oder Italienisch), Mathematik, Informatik, Biologie, Chemie, Physik, Geschichte, Geografie, Bildnerisches Gestalten oder Musik, Schwerpunktfach 1);
+dritte Sprache (Englisch oder Französisch oder Latein oder Italienisch), Mathematik, Informatik, Biologie, Chemie, Physik, Geschichte, Geografie, Bildnerisches Gestalten oder Musik, Schwerpunktfach;
 d) * 4. Klasse: Deutsch, zweite Sprache (Französisch oder Italienisch),
-dritte Sprache (Englisch oder Französisch oder Latein oder Italienisch), Mathematik2), Informatik, Biologie, Chemie, Physik, Geschichte, Geografie, Wirtschaft und Recht, Bildnerisches Gestalten
-oder Musik, Schwerpunktfach, Medien;
+dritte Sprache (Englisch oder Französisch oder Latein oder Italienisch), Mathematik, Informatik, Biologie, Chemie, Physik, Geschichte, Geografie, Wirtschaft und Recht, Bildnerisches Gestalten oder Musik, Schwerpunktfach, Medien;
 e) 5. Klasse: Deutsch, zweite Sprache (Französisch oder Italienisch),
 dritte Sprache (Englisch oder Französisch oder Latein oder Italienisch), Mathematik, Biologie, Chemie, Physik, Geschichte, Geografie,
 Wirtschaft und Recht, Bildnerisches Gestalten oder Musik, Schwerpunktfach;
 f)
 6. Klasse: Deutsch, zweite Sprache (Französisch oder Italienisch),
 dritte Sprache (Englisch oder Französisch oder Latein oder Italienisch), Mathematik, Physik, Geschichte, Schwerpunktfach, Ergänzungsfach, Kunst und Kultur.
-
-1)
-
-2)
+2
+In der 4. Klasse zählt das Fach Medien als eigenständige Note mit der
+Gewichtung 0.5, da dieses jeweils nur während eines Semesters unterrichtet
+wird. *
 
 4
-
-In der 3. Klasse fliessen die Leistungen im obligatorischen Fach Informatik entweder in die
-Note im Schwerpunktfach oder in die Mathematiknote ein. Die Einzelheiten werden von
-der Schulleitung jeweils vor Beginn des Schuljahres geregelt.
-In der 4. Klasse fliessen die Leistungsbewertungen im obligatorischen Fach Informatik in
-die Note des Faches Mathematik ein.
 
 414.131
 3.3. Promotionsbedingungen
@@ -180,19 +173,20 @@ b) nicht mehr als drei Noten unter 4 erteilt wurden.
 § 12
 Rückversetzung
 1
-Die Schülerinnen und Schüler der 1. bis 4. Klasse werden zurückversetzt,
-wenn innerhalb von drei aufeinanderfolgenden Semestern die Promotionsbedingungen zwei Mal nicht erfüllt sind.
+Die Schülerinnen und Schüler der 1. bis 3. Klasse werden zurückversetzt,
+wenn innerhalb von drei aufeinanderfolgenden Semestern die Promotionsbedingungen zwei Mal nicht erfüllt sind. *
 2
-Schülerinnen und Schüler der 4. Klasse werden aufgrund ihrer Leistungen
-während beider Semester der 4. Klasse beurteilt, wenn sie am Ende des
-2. Semesters die Promotionsbedingungen nicht erfüllen. Eine Rückversetzung erfolgt, wenn in den beiden Zeugnissen der 4. Klasse:
+Schülerinnen und Schüler der 3. Klasse werden aufgrund ihrer Leistungen
+während beider Semester der 3. Klasse beurteilt, wenn sie am Ende des
+2. Semesters die Promotionsbedingungen nicht erfüllen. Eine Rückversetzung erfolgt, wenn in den beiden Zeugnissen der 3. Klasse: *
 a) insgesamt die doppelte Summe aller Notenabweichungen von 4 nach
 unten grösser ist als die Summe aller Notenabweichungen von 4 nach
 oben;
 b) insgesamt mehr als sechs Noten unter 4 erteilt wurden.
 3
-Die Schülerinnen und Schüler der 5. Klasse werden zurückversetzt, wenn
-am Ende des Schuljahrs die Promotionsbedingungen nicht erfüllt sind.
+Die Schülerinnen und Schüler der 4. und 5. Klasse werden zurückversetzt,
+wenn am Ende des Schuljahrs die Promotionsbedingungen nicht erfüllt
+sind. *
 4
 Schülerinnen und Schüler, die am Ende der 6. Klasse die Promotionsbedingungen nicht erfüllen, sind zu den Maturitätsprüfungen zugelassen.
 5
@@ -219,8 +213,8 @@ Schülerinnen und Schüler, die aufgrund von § 13 Abs. 1 des Reglements
 betreffend das Übertrittverfahren1) bis am 1. Dezember in die 1. Klasse eingetreten sind, werden von der Schule weggewiesen, wenn sie am Ende der
 1. Klasse die Promotionsbedingungen nicht erfüllen.
 3
-Die Schülerinnen und Schüler der 1. bis 4. Klasse werden von der Schule
-weggewiesen, wenn sie bei einer Rückversetzung oder freiwilligen Repetition im ersten oder zweiten Semester nach Eintritt in die neue Klasse die Promotionsbedingungen nicht erfüllen.
+Die Schülerinnen und Schüler der 1. bis 3. Klasse werden von der Schule
+weggewiesen, wenn sie bei einer Rückversetzung oder freiwilligen Repetition im ersten oder zweiten Semester nach Eintritt in die neue Klasse die Promotionsbedingungen nicht erfüllen. *
 4
 Die Schülerinnen und Schüler werden von der Schule weggewiesen, wenn
 sie zum zweiten Mal zurückversetzt werden müssten. Dies gilt auch bei freiwilliger Repetition.
@@ -232,18 +226,19 @@ Semester.
 § 15
 Übergangsbestimmungen
 1
-Die Promotionsordnung gilt erstmals für Schülerinnen und Schüler, die im
-Schuljahr 2015/16 die 1. bis 5. Klasse besuchen.
+…*
 2
-Wechselt eine Schülerin oder ein Schüler aufgrund einer Repetition oder
-eines Austauschjahres in eine Klasse, für die bereits diese Promotionsordnung gilt, so werden die neuen Bestimmungen angewendet. Ergeben sich
-daraus im Einzelfall Unklarheiten, so sind diese von der zuständigen Rektorin oder dem zuständigen Rektor zusammen mit der Leiterin oder dem
-Leiter des Amts für Mittelschulen und Pädagogische Hochschule zu lösen.
+…*
 3
-Negative Promotionsentscheide, Rückversetzungen und freiwillige Repetitionen bleiben nach dem Inkrafttreten der vorliegenden Promotionsordnung
-oder nach einem Wechsel zur vorliegenden Promotionsordnung bestehen.
+…*
 4
-Das Promotionsfach Informatik wird per Schuljahr 2020/21 in den 3. Klassen mit Schwerpunktfach Physik und Anwendungen der Mathematik unterrichtet. *
+Das Promotionsfach Informatik wird per Schuljahr 2021/22 in den 4. Klassen mit Schwerpunktfach Physik und Anwendungen der Mathematik unterrichtet. *
+5
+…*
+6
+Im Schuljahr 2021/22 fliessen in der 4. Klasse die Leistungsbewertungen
+im Fach Informatik in die Note des Fachs Mathematik ein. *
+
 1)
 
 6
@@ -251,86 +246,81 @@ Das Promotionsfach Informatik wird per Schuljahr 2020/21 in den 3. Klassen mit S
 BGS 412.114
 
 414.131
-5
+7
 
-Das Promotionsfach Informatik wird per Schuljahr 2021/22 in allen
-3. Klassen eingeführt. *
-§ 16
-Schlussbestimmung
-1
-Die Promotionsordnung für das Gymnasium der Kantonsschule Zug1) wird
-per 1. August 2016 aufgehoben.
+Schülerinnen und Schüler, die im Schuljahr 2020/21 im 2. Semester der 3.
+Klasse die Promotionsbestimmungen nicht erfüllt haben, müssen am Ende
+des 1. Semesters der 4. Klasse des Schuljahres 2021/22 die Promotionsbestimmungen gemäss § 11 erfüllen. Der Zwischenbericht gemäss § 7 Abs. 3
+ist für sie promotionswirksam. Erfüllen sie die Promotionsbestimmungen
+nicht, werden sie in die 3. Klasse zurückversetzt. Bei Schülerinnen und
+Schülern, die bereits einmal zurückversetzt wurden, gilt § 14 Abs. 4. *
+8
+Für Schülerinnen und Schüler der 4. Klasse wird im Schuljahr 2021/22 das
+Fach Medien bei der Ermittlung des Notenstandes nach dem 1. Semester
+nicht mitgerechnet. *
+§ 16 *
 
-1)
-
-BGS 414.13
+…
 
 7
 
 414.131
 
 Änderungstabelle - Nach Beschluss
-
-8
-
 Beschluss
 26.03.2015
 16.12.2016
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+14.06.2021
+14.06.2021
+14.06.2021
+14.06.2021
+14.06.2021
+14.06.2021
+14.06.2021
+14.06.2021
+14.06.2021
+14.06.2021
+14.06.2021
+14.06.2021
+14.06.2021
+14.06.2021
+14.06.2021
+14.06.2021
+14.06.2021
+14.06.2021
+
+8
 
 Inkrafttreten
 01.08.2015
 01.08.2017
-
-23.10.2019
-
-01.08.2020
-
-23.10.2019
-
-01.08.2020
-
-23.10.2019
-23.10.2019
-
 01.08.2020
 01.08.2020
+01.08.2020
+01.08.2020
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
 
-Element
-Erlass
-§ 10 Abs. 1,
-b)
-§ 10 Abs. 1,
-c)
-§ 10 Abs. 1,
-d)
-§ 15 Abs. 4
-§ 15 Abs. 5
-
-Änderung
-Erstfassung
-geändert
-
-GS Fundstelle
-GS 2015/025
-GS 2017/003
-
-geändert
-
-GS 2020/036
-
-geändert
-
-GS 2020/036
-
-eingefügt
-eingefügt
-
-GS 2020/036
-GS 2020/036
-
-414.131
-
-Änderungstabelle - Nach Artikel
 Element
 Erlass
 § 10 Abs. 1, b)
@@ -338,22 +328,24 @@ Erlass
 § 10 Abs. 1, d)
 § 15 Abs. 4
 § 15 Abs. 5
-
-Beschluss
-26.03.2015
-16.12.2016
-23.10.2019
-23.10.2019
-23.10.2019
-23.10.2019
-
-Inkrafttreten
-01.08.2015
-01.08.2017
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
+§ 3 Abs. 1, a)
+§ 3 Abs. 1, b)
+§ 10 Abs. 1, c)
+§ 10 Abs. 1, d)
+§ 10 Abs. 2
+§ 12 Abs. 1
+§ 12 Abs. 2
+§ 12 Abs. 3
+§ 14 Abs. 3
+§ 15 Abs. 1
+§ 15 Abs. 2
+§ 15 Abs. 3
+§ 15 Abs. 4
+§ 15 Abs. 5
+§ 15 Abs. 6
+§ 15 Abs. 7
+§ 15 Abs. 8
+§ 16
 
 Änderung
 Erstfassung
@@ -362,6 +354,24 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
 
 GS Fundstelle
 GS 2015/025
@@ -370,5 +380,156 @@ GS 2020/036
 GS 2020/036
 GS 2020/036
 GS 2020/036
+GS 2021/036
+GS 2021/036
+GS 2021/036
+GS 2021/036
+GS 2021/036
+GS 2021/036
+GS 2021/036
+GS 2021/036
+GS 2021/036
+GS 2021/036
+GS 2021/036
+GS 2021/036
+GS 2021/036
+GS 2021/036
+GS 2021/036
+GS 2021/036
+GS 2021/036
+GS 2021/036
+
+414.131
+
+Änderungstabelle - Nach Artikel
+Element
+Erlass
+§ 3 Abs. 1, a)
+§ 3 Abs. 1, b)
+§ 10 Abs. 1, b)
+§ 10 Abs. 1, c)
+§ 10 Abs. 1, c)
+§ 10 Abs. 1, d)
+§ 10 Abs. 1, d)
+§ 10 Abs. 2
+§ 12 Abs. 1
+§ 12 Abs. 2
+§ 12 Abs. 3
+§ 14 Abs. 3
+§ 15 Abs. 1
+§ 15 Abs. 2
+§ 15 Abs. 3
+§ 15 Abs. 4
+§ 15 Abs. 4
+§ 15 Abs. 5
+§ 15 Abs. 5
+§ 15 Abs. 6
+§ 15 Abs. 7
+§ 15 Abs. 8
+§ 16
+
+Beschluss
+26.03.2015
+14.06.2021
+14.06.2021
+16.12.2016
+23.10.2019
+14.06.2021
+23.10.2019
+14.06.2021
+14.06.2021
+14.06.2021
+14.06.2021
+14.06.2021
+14.06.2021
+14.06.2021
+14.06.2021
+14.06.2021
+23.10.2019
+14.06.2021
+23.10.2019
+14.06.2021
+14.06.2021
+14.06.2021
+14.06.2021
+14.06.2021
+
+Inkrafttreten
+01.08.2015
+01.08.2021
+01.08.2021
+01.08.2017
+01.08.2020
+01.08.2021
+01.08.2020
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2020
+01.08.2021
+01.08.2020
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+
+Änderung
+Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+geändert
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+
+GS Fundstelle
+GS 2015/025
+GS 2021/036
+GS 2021/036
+GS 2017/003
+GS 2020/036
+GS 2021/036
+GS 2020/036
+GS 2021/036
+GS 2021/036
+GS 2021/036
+GS 2021/036
+GS 2021/036
+GS 2021/036
+GS 2021/036
+GS 2021/036
+GS 2021/036
+GS 2020/036
+GS 2021/036
+GS 2020/036
+GS 2021/036
+GS 2021/036
+GS 2021/036
+GS 2021/036
+GS 2021/036
 
 9
