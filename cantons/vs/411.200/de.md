@@ -3,1658 +3,617 @@ jurisdiction: "VS"
 number: "411.200"
 title: "Verordnung über die überregionalen Strukturen der Orientierungsschule"
 lang: "de"
-version: "2019-08-01"
-source: "https://www.lexfind.ch/tolv/94590/de"
+version: "2021-08-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/411.200/versions/2950/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18757"
-format: "pdf"
+format: "lexwork"
 ---
 
 411.200
 
-Verordnung
-über die überregionalen Strukturen der
-Orientierungsschule
-vom 12.01.2011 (Stand 01.08.2019)
+Verordnung<br>über die überregionalen Strukturen der Orientierungsschule
+
+vom 12.01.2011 (Stand 01.08.2021)
 
 Der Staatsrat des Kantons Wallis
+
 eingesehen die Artikel 8, 43, 56, 58 und 59 des Gesetzes über die Orientierungsschule vom 10. September 2009;
-auf Antrag des für die Bildung zuständigen Departements, *
+
+auf Antrag des für die Bildung zuständigen Departements, \*
+
 verordnet:
 
-1 Allgemeines
-Art. 1
+# 1 Allgemeines
 
-Anwendungsbereich
+###### Art. 1 Anwendungsbereich
 
-Die vorliegende Verordnung ist auf alle Orientierungsschulen des Kantons
-Wallis anwendbar. Sie regelt die überregionalen Strukturen.
-1
+<sup>1</sup> Die vorliegende Verordnung ist auf alle Orientierungsschulen des Kantons Wallis anwendbar. Sie regelt die überregionalen Strukturen.
 
-Art. 2
+###### Art. 2 Grundsatz
 
-Grundsatz
+<sup>1</sup> Jeder Schüler wird in der Orientierungsschule seiner Wohngemeinde eingeschult. \*
 
-Jeder Schüler wird in der Orientierungsschule seiner Wohngemeinde eingeschult. *
-1
+<sup>2</sup> In Ausnahmefällen kann einem Schüler von der zuständigen Behörde der Besuch einer anderen Orientierungsschule erlaubt oder vorgeschrieben werden.
 
-In Ausnahmefällen kann einem Schüler von der zuständigen Behörde der
-Besuch einer anderen Orientierungsschule erlaubt oder vorgeschrieben
-werden.
-2
+###### Art. 3 Definition
 
-Art. 3
+<sup>1</sup> Unter "überregionaler Struktur" versteht man jede schulische Organisationsform, die eine Zusammenführung von Schülern aus mehreren Orientierungsschulen oder eine Koordination von mehreren Orientierungsschulen erfordert, damit besondere Aufgaben wahrgenommen werden können.
 
-Definition
+###### Art. 4 Aufgaben und Ziele
 
-Unter "überregionaler Struktur" versteht man jede schulische Organisationsform, die eine Zusammenführung von Schülern aus mehreren Orientierungsschulen oder eine Koordination von mehreren Orientierungsschulen
-erfordert, damit besondere Aufgaben wahrgenommen werden können.
-1
+<sup>1</sup> Eine überregionale Struktur hat die Aufgabe, auf besondere und spezifische Bedürfnisse im Bereich Erziehung, Schule oder anerkannter, persönlicher Projekte zu antworten.
 
-* Änderungstabellen am Schluss des Erlasses
+###### Art. 5 Kompetenzen des Kantons
 
-1
+<sup>1</sup> Der Staatsrat beschliesst die Schaffung einer überregionalen Struktur.
 
-411.200
-Art. 4
+<sup>2</sup> Der Staatsrat definiert die Beteiligung des Kantons, der Gemeinden, der Eltern und der Partner.
 
-Aufgaben und Ziele
+<sup>3</sup> Das für die Bildung zuständige Departement (nachstehend: das Departement) beschliesst Weisungen und/oder Leistungsaufträge für jede überregionale Struktur und bezeichnet die betroffenen Orientierungsschulen. \*
 
-Eine überregionale Struktur hat die Aufgabe, auf besondere und spezifische Bedürfnisse im Bereich Erziehung, Schule oder anerkannter, persönlicher Projekte zu antworten.
-1
+###### Art. 6 \* Schulgeld
 
-Art. 5
-1
+<sup>1</sup> Das Schulgeld geht ausschliesslich zulasten der Gemeinden.
 
-Kompetenzen des Kantons
+###### Art. 7 Zusammenarbeit
 
-Der Staatsrat beschliesst die Schaffung einer überregionalen Struktur.
+<sup>1</sup> Das Departement und Gemeinden arbeiten bei der Organisation der überregionalen Strukturen zusammen. \*
 
-Der Staatsrat definiert die Beteiligung des Kantons, der Gemeinden, der
-Eltern und der Partner.
-2
+# 2 Überregionale Strukturen für die Entwicklung der Persönlichkeit \*
 
-Das für die Bildung zuständige Departement (nachstehend: das Departement) beschliesst Weisungen und/oder Leistungsaufträge für jede überregionale Struktur und bezeichnet die betroffenen Orientierungsschulen. *
-3
+## 2.1 Beteiligung der Partner \*
 
-Art. 6 *
-1
+###### Art. 7a \* Beteiligung der Wohngemeinde
 
-Schulgeld
+<sup>1</sup> Die Wohngemeinde entrichtet der Gemeinde respektive der Gemeindevereinigung, welche Schüler in einer Partnerschule des Sports (nachfolgend: PSS) oder in einer immersiven Unterrichtsform aufnimmt, im Sinne eines Schulgeldes einen jährlichen Beitrag von 2'000 Franken pro Schüler sowie den vom Staatsrat festgesetzten Pauschalbetrag pro Schüler im Sinne von Artikel 7 Absatz 1 des Reglements betreffend die Übernahme von Kosten für Schulmaterial und kulturelle und sportliche Aktivitäten in Zusammenhang mit der obligatorischen Schule. Die Wohngemeinde übernimmt die Transportkosten des Schülers und beteiligt sich an den Essenskosten gemäss der auf Gemeindeebene geltenden Regelung. \*
 
-Das Schulgeld geht ausschliesslich zulasten der Gemeinden.
+###### Art. 7b \* Beteiligung der Gast-Orientierungsschule
 
-Art. 7
+<sup>1</sup> Die Gast-Orientierungsschule übernimmt die allfälligen Schulgelder, welche den von der Wohngemeinde bezahlten jährlichen Beitrag und Pauschalbetrag übersteigen, die in Artikel 7a Absatz 1 erster Satz der vorliegenden Verordnung aufgeführt sind. \*
 
-Zusammenarbeit
+<sup>2</sup> Die Gast-Orientierungsschule stellt den aufgenommenen Schülern ihre Infrastruktur sowie ihre Verwaltungsstruktur zur Verfügung.
 
-Das Departement und Gemeinden arbeiten bei der Organisation der überregionalen Strukturen zusammen. *
-1
+###### Art. 7c \* Beteiligung der Eltern
 
-2 Überregionale Strukturen für die Entwicklung der
-Persönlichkeit *
-2.1 Beteiligung der Partner *
-Art. 7a *
+<sup>1</sup> Die Eltern übernehmen die Essenskosten gemäss der auf Gemeindeebene geltenden Regelung sowie allfällige zusätzliche Kosten.
 
-Beteiligung der Wohngemeinde
+## 2.2 Struktur Sport-Kunst-Ausbildung \*
 
-Die Wohngemeinde entrichtet der Gemeinde respektive der Gemeindevereinigung, welche Schüler in einer Partnerschule des Sports (nachfolgend: PSS) oder in einer immersiven Unterrichtsform unterrichtet, im Sinne
-eines Schulgeldes einen jährlichen Betrag von 2'000 Franken und übernimmt die Transportkosten des Schülers. Sie beteiligt sich an den Essenskosten gemäss der auf Gemeindeebene geltenden Regelung.
-1
+###### Art. 8 Ziele
 
-2
+<sup>1</sup> Die Struktur Sport-Kunst-Ausbildung (nachstehend: S-K-A) richtet sich an Schüler, die im Bereich Sport oder Kunst besonders begabt sind. Sie ermöglicht es, die Anforderungen des normalen Schulalltags mit dem Praktizieren einer sportlichen oder künstlerischen Tätigkeit auf hohem Niveau zu vereinbaren.
 
-411.200
-Art. 7b *
+###### Art. 9 \* Massnahmen S-K-A
 
-Beteiligung der Gast-Orientierungsschule
+<sup>1</sup> Unter den möglichen S-K-A-Massnahmen versteht man "individuelle Massnahmen" (nachfolgend: IM) oder den Besuch einer PSS.
 
-Die Gast-Orientierungsschule übernimmt das allfällige Schulgeld, welches
-die von der Wohngemeinde bezahlten 2'000 Franken übersteigt.
-1
+###### Art. 10 Individualisierte Massnahmen \*
 
-Die Gast-Orientierungsschule stellt den aufgenommenen Schülern ihre Infrastruktur sowie ihre Verwaltungsstruktur zur Verfügung.
-2
+<sup>1</sup> Als IM bezeichnet man die Anpassung der Schulzeit für Schüler, die im Bereich Sport oder Kunst als besonders begabt gelten.
 
-Art. 7c *
+<sup>2</sup> Die Gewährung von IM unterliegt der Kompetenz der Kommission S-K-A.
 
-Beteiligung der Eltern
+<sup>3</sup> Jede Orientierungsschule, die einen oder mehrere Schüler mit IM unterrichtet, muss die Organisation dieser Massnahmen regeln. \*
 
-Die Eltern übernehmen die Essenskosten gemäss der auf Gemeindeebene geltenden Regelung sowie allfällige zusätzliche Kosten.
-1
+<sup>4</sup> IM werden als prioritäre Massnahmen angesehen, da sie es ermöglichen, den Schüler weiterhin in seinem sozialen und schulischen Umfeld zu betreuen.
 
-2.2 Struktur Sport-Kunst-Ausbildung *
-Art. 8
+###### Art. 11 Partnerschule des Sports - PSS
 
-Ziele
+<sup>1</sup> Das Departement bestimmt die PSS und teilt ihnen einen Leistungsauftrag zu. \*
 
-Die Struktur Sport-Kunst-Ausbildung (nachstehend: S-K-A) richtet sich an
-Schüler, die im Bereich Sport oder Kunst besonders begabt sind. Sie ermöglicht es, die Anforderungen des normalen Schulalltags mit dem Praktizieren einer sportlichen oder künstlerischen Tätigkeit auf hohem Niveau zu
-vereinbaren.
-1
+<sup>2</sup> Der Besuch einer PSS wird nur dann erlaubt, wenn die IM nicht eine zufrieden stellende künstlerische oder sportliche Entwicklung des betroffenen Schülers garantieren.
 
-Art. 9 *
+<sup>3</sup> Der Besuch einer PSS unterliegt der Zustimmung der Kommission S-K-A.
 
-Massnahmen S-K-A
+<sup>4</sup> Die PSS setzt die Klauseln des Leistungsauftrags um, der mit dem Departement vereinbart wurde, und hält sich an diese. \*
 
-Unter den möglichen S-K-A-Massnahmen versteht man "individuelle
-Massnahmen" (nachfolgend: IM) oder den Besuch einer PSS.
-1
+###### Art. 12 Aufgaben der Sportverbände und der Kunstausbildungsstätten
 
-Art. 10
+<sup>1</sup> Die Sportverbände und die Kunstausbildungsstätten legen der S-K-A-Kommission ein Konzept vor, in dem mindestens die Kriterien definiert sind, welche Anspruch auf Massnahmen geben. \*
 
-Individualisierte Massnahmen *
+<sup>2</sup> Die Kommission S-K-A gibt ihre Stellungnahme zum Konzept ab.
 
-Als IM bezeichnet man die Anpassung der Schulzeit für Schüler, die im
-Bereich Sport oder Kunst als besonders begabt gelten.
-1
+<sup>3</sup> Das Konzept muss vom Departement genehmigt werden. \*
 
-2
+<sup>4</sup> Die Sportverbände und die Kunstausbildungsstätten arbeiten primär mit der S-K-A-Kommission, danach mit den Schuldirektionen der Orientierungsschulen und den PSS zusammen. \*
 
-Die Gewährung von IM unterliegt der Kompetenz der Kommission S-K-A.
+###### Art. 13 Kompetenzen der Kommission S-K-A
 
-Jede Orientierungsschule, die einen oder mehrere Schüler mit IM unterrichtet, muss die Organisation dieser Massnahmen regeln. *
-3
+<sup>1</sup> Die Kommission S-K-A wird vom Staatsrat ernannt.
 
-IM werden als prioritäre Massnahmen angesehen, da sie es ermöglichen,
-den Schüler weiterhin in seinem sozialen und schulischen Umfeld zu
-betreuen.
-4
+<sup>2</sup> Sie setzt sich aus Vertretern des Departements zusammen. \*
 
-3
+<sup>3</sup> Die S-K-A-Kommission hat insbesondere folgende Kompetenzen:
 
-411.200
-Art. 11
+- a) sie setzt das vom Staatsrat angenommene kantonale S-K-A-Konzept um;
+- b) \* sie gibt dem Departement Vormeinungen ab zu den Konzepten der Sportverbände und der Kunstausbildungsstätten;
+- c) sie kontrolliert deren Anwendung;
+- d) sie entscheidet über die Massnahmen, die zugunsten eines Schülers umgesetzt werden;
+- e) sie stellt die Information an die verschiedenen Partner sicher.
 
-Partnerschule des Sports - PSS
+###### Art. 14 \* …
 
-Das Departement bestimmt die PSS und teilt ihnen einen Leistungsauftrag zu. *
-1
+###### Art. 15 \* …
 
-Der Besuch einer PSS wird nur dann erlaubt, wenn die IM nicht eine zufrieden stellende künstlerische oder sportliche Entwicklung des betroffenen
-Schülers garantieren.
-2
+###### Art. 16 \* …
 
-3
+###### Art. 17 Beteiligung des Kantons
 
-Der Besuch einer PSS unterliegt der Zustimmung der Kommission S-K-A.
+<sup>1</sup> Der Kanton gewährt jeder PSS Hilfe, um für die Umsetzung der Massnahmen S-K-A eine optimale Ausgangslage zu schaffen.
 
-Die PSS setzt die Klauseln des Leistungsauftrags um, der mit dem Departement vereinbart wurde, und hält sich an diese. *
-4
+<sup>2</sup> Die Auswirkung der Einschulung von Schülern in die PSS wird vom Departement in der Stundendotation der OS der Wohngemeinde gewichtet. \*
 
-Art. 12
+###### Art. 18 Verhalten des Schülers
 
-Aufgaben der Sportverbände und der Kunstausbildungsstätten
+<sup>1</sup> Der Schüler verpflichtet sich, das Schulreglement einzuhalten und im schulischen und sportlichen beziehungsweise künstlerischen Bereich seine Leistungen zu erbringen. \*
 
-Die Sportverbände und die Kunstausbildungsstätten legen der S-K-AKommission ein Konzept vor, in dem mindestens die Kriterien definiert sind,
-welche Anspruch auf Massnahmen geben. *
-1
+<sup>2</sup> Zeigt sich der Schüler undiszipliniert oder unmotiviert, können die Massnahmen S-K-A aufgehoben werden.
 
-2
+<sup>3</sup> Der Schüler, dessen Massnahmen S-K-A aufgehoben wurden, beendet das Schuljahr grundsätzlich an der von ihm zu diesem Zeitpunkt besuchten Schule.
 
-Die Kommission S-K-A gibt ihre Stellungnahme zum Konzept ab.
+###### Art. 19 Zulassungsbedingungen für die Struktur S-K-A
 
-3
+<sup>1</sup> Um in den Genuss von Massnahmen S-K-A zu kommen, muss der Schüler als besonders begabt gelten.
 
-Das Konzept muss vom Departement genehmigt werden. *
+<sup>2</sup> Das vom Staatsrat angenommene Konzept S-K-A regelt die Details der Anwendung.
 
-Die Sportverbände und die Kunstausbildungsstätten arbeiten primär mit
-der S-K-A-Kommission, danach mit den Schuldirektionen der Orientierungsschulen und den PSS zusammen. *
-4
+###### Art. 20 Information
 
-Art. 13
+<sup>1</sup> Die Information in Bezug auf die Strukturen S-K-A untersteht der alleinigen Kompetenz der Kommission S-K-A.
 
-Kompetenzen der Kommission S-K-A
+###### Art. 21 Kontrolle
 
-1
+<sup>1</sup> Die Kommission S-K-A beauftragt den Schulinspektor des Schulkreises, Kontrollen durchzuführen.
 
-Die Kommission S-K-A wird vom Staatsrat ernannt.
+## 2.3 Immersiver Unterricht \*
 
-2
+###### Art. 22 Definition
 
-Sie setzt sich aus Vertretern des Departements zusammen. *
+<sup>1</sup> Unter immersivem Unterricht versteht man die Verwendung einer Fremdsprache in der Klasse als Lernmittel für traditionelle schulische Fächer und als Kommunikationsmittel.
 
-3
+###### Art. 23 Ziele
 
-Die S-K-A-Kommission hat insbesondere folgende Kompetenzen:
+<sup>1</sup> Der immersive Unterricht will das Sprechen und das Lernen einer Sprache fördern und die kulturellen Besonderheiten einer anderen Region in den Unterricht einbringen.
 
-a)
+<sup>2</sup> Schüler, die eine Form von immersivem Unterricht besucht haben, erhalten von der Schuldirektion eine Bestätigung.
 
-sie setzt das vom Staatsrat angenommene kantonale S-K-A-Konzept
-um;
-b) * sie gibt dem Departement Vormeinungen ab zu den Konzepten der
-Sportverbände und der Kunstausbildungsstätten;
-c)
-sie kontrolliert deren Anwendung;
-d)
-sie entscheidet über die Massnahmen, die zugunsten eines Schülers
-umgesetzt werden;
-e)
-sie stellt die Information an die verschiedenen Partner sicher.
-Art. 14 *
-4
+###### Art. 24 Bewilligte Zielsprachen
 
-…
+<sup>1</sup> Bewilligte Zielsprachen sind Französisch, Deutsch und Englisch.
 
-411.200
-Art. 15 *
+<sup>2</sup> Der immersive Unterricht in englischer Sprache ist nur in Form eines Sprachaufenthaltes im Ausland möglich.
 
-…
+###### Art. 25 Aufgaben des Büros für Schüleraustausch
 
-Art. 16 *
+<sup>1</sup> Folgende Aufgaben fallen in den Bereich des Büros für Schüleraustausch (nachstehend: BSA):
 
-…
+- a) Kontaktaufnahme mit den verschiedenen Partnern, um die Möglichkeit eines immersiven Unterrichts zu fördern;
+- b) Gewährleistung der Kommunikation mit den Partnern;
+- c) Aktualisierung der Statistik.
 
-Art. 17
+###### Art. 26 Mögliche Formen immersiven Unterrichts
 
-Beteiligung des Kantons
+<sup>1</sup> Es gibt folgende Formen immersiven Unterrichts: ganzjähriger Besuch einer Immersionsklasse, darin eingeschlossen der immersive Sprachaustausch; immersiver Sprachaufenthalt; bilingualer Studiengang.
 
-Der Kanton gewährt jeder PSS Hilfe, um für die Umsetzung der Massnahmen S-K-A eine optimale Ausgangslage zu schaffen.
-1
+###### Art. 27 Immersionsklasse
 
-Die Auswirkung der Einschulung von Schülern in die PSS wird vom Departement in der Stundendotation der OS der Wohngemeinde gewichtet. *
-2
+<sup>1</sup> Unter dem Begriff Immersionsklasse versteht man eine Regelklasse, in die bis zu vier Schüler der anderen Sprachregion des Kantons integriert werden. \*
 
-Art. 18
+<sup>2</sup> Alle Schüler im Orientierungsschulalter können einen Antrag auf die Eingliederung in eine Immersionsklasse stellen.
 
-Verhalten des Schülers
+<sup>3</sup> Auf Antrag der Eltern kann ein Schüler seine obligatorische Schulzeit verlängern und ein 12. Schuljahr in einer 11OS der anderen Sprachregion des Kantons absolvieren. \*
 
-Der Schüler verpflichtet sich, das Schulreglement einzuhalten und im
-schulischen und sportlichen beziehungsweise künstlerischen Bereich seine
-Leistungen zu erbringen. *
-1
+<sup>4</sup> Der Besuch einer Immersionsklasse ist grundsätzlich nur im Kanton Wallis möglich.
 
-Zeigt sich der Schüler undiszipliniert oder unmotiviert, können die Massnahmen S-K-A aufgehoben werden.
-2
+<sup>5</sup> Die Dauer des Besuchs einer Immersionsklasse ist auf ein Schuljahr beschränkt. \*
 
-Der Schüler, dessen Massnahmen S-K-A aufgehoben wurden, beendet
-das Schuljahr grundsätzlich an der von ihm zu diesem Zeitpunkt besuchten
-Schule.
-3
+<sup>6</sup> Am Ende des Schuljahres in Immersion, kann der Schüler mit dem Einverständnis der Schuldirektion der Gastschule seine obligatorische Schulzeit in der anderen Sprachregion des Kantons weiterführen. Er gilt ab dann als normaler Schüler. Der Schüler profitiert in diesem Fall von den Leistungen, welche in den Artikeln 7a bis 7c der vorliegenden Verordnung beschrieben sind. \*
 
-Art. 19
+###### Art. 28 Verantwortung in der Immersionsklasse
 
-Zulassungsbedingungen für die Struktur S-K-A
+<sup>1</sup> Der Schüler wird der Verantwortung der Schule unterstellt, die eine Immersionsklasse führt und dafür sorgt, optimale Bedingungen für den Empfang und die Integration des Schülers in sein neues schulisches Umfeld zu schaffen.
 
-Um in den Genuss von Massnahmen S-K-A zu kommen, muss der Schüler als besonders begabt gelten.
-1
+<sup>2</sup> Die Eltern sind für die Lebensbedingungen (Transport, Mahlzeiten, evt. Wohnsituation, usw.) des Schülers zuständig, der eine Immersionsklasse besucht.
 
-Das vom Staatsrat angenommene Konzept S-K-A regelt die Details der
-Anwendung.
-2
+###### Art. 29 Evaluation und Promotionsbedingungen in der Immersionsklasse
 
-Art. 20
+<sup>1</sup> Auf Antrag der Eltern kann ein Beurteilungsgespräch die Benotung des 1. Semesters ersetzen; in diesem Fall werden für die Promotion einzig die Noten des 2. Semesters und die Jahresprüfungen berücksichtigt.
 
-Information
+<sup>2</sup> Die Jahresprüfungen sind in der Sprache der Immersionsklasse zu absolvieren.
 
-Die Information in Bezug auf die Strukturen S-K-A untersteht der alleinigen Kompetenz der Kommission S-K-A.
-1
+<sup>3</sup> Die Promotionsbedingungen sind die gleichen wie für die anderen Schüler.
 
-Art. 21
+###### Art. 30 Immersionsklasse in Form eines Sprachaustausches
 
-Kontrolle
+<sup>1</sup> Von einem Sprachaustausch spricht man, wenn zwei Schüler aus verschiedenen Sprachregionen die Schule des jeweils anderen besuchen. \*
 
-Die Kommission S-K-A beauftragt den Schulinspektor des Schulkreises,
-Kontrollen durchzuführen.
-1
+<sup>2</sup> Das Vorgehen für die Organisation eines Sprachaustausches beinhaltet die Vormeinung der Direktion der Orientierungsschulen des laufenden Schuljahres.
 
-5
+<sup>3</sup> Die Familien der betroffenen Schüler organisieren sich selbstständig.
 
-411.200
-2.3 Immersiver Unterricht *
-Art. 22
+<sup>4</sup> Eine Kopie des Dossiers wird dem Büro für Schüleraustausch übermittelt.
 
-Definition
+<sup>5</sup> Die Finanzierung eines Sprachaustausches basiert auf dem Prinzip eines gegenseitigen guten Dienstes. Zwischen den Gemeinden werden keine Beträge in Rechnung gestellt.
 
-Unter immersivem Unterricht versteht man die Verwendung einer Fremdsprache in der Klasse als Lernmittel für traditionelle schulische Fächer und
-als Kommunikationsmittel.
-1
+<sup>6</sup> Allfällige zusätzliche Auslagen sind von den Eltern zu tragen.
 
-Art. 23
+###### Art. 31 Immersionsklasse ohne Austausch
 
-Ziele
+<sup>1</sup> Das Zulassungsverfahren für die Immersionsklasse ohne Austausch erfordert die Vormeinung der Direktion der Orientierungsschule, die im laufenden Schuljahr besucht wird, und einen formellen Antrag an die Direktion der Orientierungsschule, welche den Schüler aufnimmt, mit einer Kopie an das BSA. Nachdem die Vormeinung der aktuell besuchten Orientierungsschule geprüft und die Eltern angehört wurden, erlaubt die Direktion der Gast-OS dem Schüler, die Immersionsklasse zu besuchen. \*
 
-Der immersive Unterricht will das Sprechen und das Lernen einer Sprache
-fördern und die kulturellen Besonderheiten einer anderen Region in den
-Unterricht einbringen.
-1
+<sup>2</sup> … \*
 
-Schüler, die eine Form von immersivem Unterricht besucht haben, erhalten von der Schuldirektion eine Bestätigung.
-2
+<sup>3</sup> … \*
 
-Art. 24
-1
+<sup>4</sup> … \*
 
-Bewilligte Zielsprachen
+<sup>5</sup> … \*
 
-Bewilligte Zielsprachen sind Französisch, Deutsch und Englisch.
+<sup>6</sup> … \*
 
-Der immersive Unterricht in englischer Sprache ist nur in Form eines
-Sprachaufenthaltes im Ausland möglich.
-2
+###### Art. 32 Immersiver Sprachaufenthalt
 
-Art. 25
+<sup>1</sup> Unter dem Begriff Immersiver Sprachaufenthalt versteht man einen Aufenthalt ausserhalb des Kantons Wallis, ohne Begleitung der Familie, bei dem eine zertifizierten Bestätigung einer anerkannten Instanz erworben wird. \*
 
-Aufgaben des Büros für Schüleraustausch
+<sup>2</sup> Die Bestätigung wird nach Ende des Aufenthalts der Schuldirektion der Orientierungsschule vorgelegt.
 
-Folgende Aufgaben fallen in den Bereich des Büros für Schüleraustausch
-(nachstehend: BSA):
-1
+<sup>3</sup> Der immersive Sprachaufenthalt kann ebenfalls in Form eines Sprachaustausches organisiert werden. \*
 
-a)
-b)
-c)
+<sup>4</sup> Die Sprachaufenthalte finden ausserhalb der Schulzeit in den Schulferien statt. \*
 
-Kontaktaufnahme mit den verschiedenen Partnern, um die Möglichkeit eines immersiven Unterrichts zu fördern;
-Gewährleistung der Kommunikation mit den Partnern;
-Aktualisierung der Statistik.
+<sup>5</sup> Aus organisatorischen und effizienztechnischen Gründen können gemäss den vom Departement festgelegten Modalitäten und entsprechend dem Reglement betreffend Urlaube und die im Rahmen der obligatorischen Schulpflicht anwendbaren Disziplinarmassnahmen Urlaubstage gewährt werden. 27 Halbtage dürfen nicht überschritten werden. \*
 
-Art. 26
+<sup>6</sup> Um Anspruch auf Urlaubstage zu erhalten, wird der zuständigen Behörde ein Programm des immersiven Sprachaufenthalts unterbreitet. \*
 
-Mögliche Formen immersiven Unterrichts
+<sup>7</sup> Das BSA informiert die Schuldirektionen über die den Schülern offen stehenden Möglichkeiten.
 
-Es gibt folgende Formen immersiven Unterrichts: ganzjähriger Besuch einer Immersionsklasse, darin eingeschlossen der immersive Sprachaustausch; immersiver Sprachaufenthalt; bilingualer Studiengang.
-1
+<sup>8</sup> Die Organisation eines immersiven Sprachaufenthaltes liegt in der Verantwortung der Eltern des Schülers, welche die damit verbundenen Kosten tragen. \*
 
-6
+<sup>9</sup> Die vorliegende Verordnung regelt einzig die immersiven Sprachaufenthalte. Andere Formen für Sprachaustausche oder Sprachaufenthalte (Aktivitäten in einer Klasse, Gruppe, Schulprojekte, usw.) innerhalb des Kantons, in der Schweiz oder im Ausland können an der Orientierungsschule vorgeschlagen und organisiert werden. \*
 
-411.200
-Art. 27
+###### Art. 33 Bilingualer Studiengang
 
-Immersionsklasse
+<sup>1</sup> Die bilingualen Studiengänge sind Projekte der Schulen, die sich über die gesamte obligatorische Schulzeit erstrecken.
 
-Unter dem Begriff Immersionsklasse versteht man eine Regelklasse, in
-die bis zu vier Schüler der anderen Sprachregion des Kantons integriert
-werden. *
-1
+<sup>2</sup> Um in eine solche Struktur aufgenommen zu werden, muss der Schüler sie bereits auf der Primarstufe besucht haben.
 
-Alle Schüler im Orientierungsschulalter können einen Antrag auf die Eingliederung in eine Immersionsklasse stellen.
-2
+<sup>3</sup> Der Unterricht wird zur Hälfte in der Sprache der jeweilig anderen Sprachregion des Kantons gehalten.
 
-Auf Antrag der Eltern kann ein Schüler seine obligatorische Schulzeit verlängern und ein 12. Schuljahr in einer 11OS der anderen Sprachregion des
-Kantons absolvieren. *
-3
+<sup>4</sup> Die Zulassung zum bilingualen Studiengang liegt in der Zuständigkeit der Wohngemeinde.
 
-Der Besuch einer Immersionsklasse ist grundsätzlich nur im Kanton Wallis
-möglich.
-4
+###### Art. 34 Kontrolle \*
 
-Die Dauer des Besuchs einer Immersionsklasse ist auf ein Schuljahr beschränkt. *
-5
+<sup>1</sup> Der Inspektor des Schulkreises wacht in Zusammenarbeit mit dem BSA, den Schuldirektionen und den Klassenlehrern über den reibungslosen Ablauf des immersiven Unterrichts.
 
-Am Ende des Schuljahres in Immersion, kann der Schüler mit dem Einverständnis der Schuldirektion der Gastschule seine obligatorische Schulzeit in der anderen Sprachregion des Kantons weiterführen. Er gilt ab dann
-als normaler Schüler. Der Schüler profitiert in diesem Fall von den Leistungen, welche in den Artikeln 7a bis 7c der vorliegenden Verordnung beschrieben sind. *
-6
+# 3 Überregionale Strukturen mit pädagogischem Auftrag \*
 
-Art. 28
+## 3.1 Vorlehrklassen \*
 
-Verantwortung in der Immersionsklasse
+###### Art. 35 Vorlehrklassen
 
-Der Schüler wird der Verantwortung der Schule unterstellt, die eine Immersionsklasse führt und dafür sorgt, optimale Bedingungen für den Empfang und die Integration des Schülers in sein neues schulisches Umfeld zu
-schaffen.
-1
+<sup>1</sup> Die Vorlehrklasse ist eine überregionale Struktur, die dem Amt für Sonderschulwesen angegliedert ist.
 
-Die Eltern sind für die Lebensbedingungen (Transport, Mahlzeiten, evt.
-Wohnsituation, usw.) des Schülers zuständig, der eine Immersionsklasse
-besucht.
-2
+###### Art. 36 Ziele
 
-Art. 29
+<sup>1</sup> Die Vorlehrklasse soll die schulischen Fähigkeiten von Schülern mit Schwierigkeiten fördern und ihnen eine harmonische Integration in die Berufswelt ermöglichen.
 
-Evaluation und Promotionsbedingungen in der Immersionsklasse
+###### Art. 37 Kompetenzen
 
-Auf Antrag der Eltern kann ein Beurteilungsgespräch die Benotung des 1.
-Semesters ersetzen; in diesem Fall werden für die Promotion einzig die
-Noten des 2. Semesters und die Jahresprüfungen berücksichtigt.
-1
+<sup>1</sup> Das Departement entscheidet über den Standort und die Anzahl der Vorlehrklassen. \*
 
-Die Jahresprüfungen sind in der Sprache der Immersionsklasse zu absolvieren.
-2
+<sup>2</sup> Die Organisation und die Verwaltung einer Vorlehrklasse überträgt das Departement der Direktion der betroffenen Orientierungsschule. \*
 
-7
+###### Art. 38 Organisation
 
-411.200
-3
+<sup>1</sup> Die Vorlehrklassen sind Bestandteil der obligatorischen Schulzeit und können nur während eines Schuljahres besucht werden.
 
-Die Promotionsbedingungen sind die gleichen wie für die anderen Schüler.
+<sup>2</sup> Der Schülerbestand einer Vorlehrklasse entspricht dem einer Beobachtungsklasse.
 
-Art. 30
+<sup>3</sup> Die Schulzeit der Vorlehrklasse sieht Schultage und Schnupperlehren / Praktika in Betrieben vor.
 
-Immersionsklasse in Form eines Sprachaustausches
+<sup>4</sup> Damit die Chancen auf einen Lehrvertrag erhöht werden, wird das Praktikum wenn möglich im selben Betrieb absolviert.
 
-Von einem Sprachaustausch spricht man, wenn zwei Schüler aus verschiedenen Sprachregionen die Schule des jeweils anderen besuchen. *
-1
+###### Art. 39 Lehrpersonal
 
-Das Vorgehen für die Organisation eines Sprachaustausches beinhaltet
-die Vormeinung der Direktion der Orientierungsschulen des laufenden
-Schuljahres.
-2
+<sup>1</sup> Als Klassenlehrer für die Vorlehrklasse werden grundsätzlich Hilfs- und Sonderschullehrer eingesetzt.
 
-3
+###### Art. 40 Verantwortungen
 
-Die Familien der betroffenen Schüler organisieren sich selbstständig.
+<sup>1</sup> Der Schüler wird in administrativer und pädagogischer Hinsicht der Orientierungsschule unterstellt, welche die Vorlehrklasse beherbergt.
 
-4
+###### Art. 41 Schüler
 
-Eine Kopie des Dossiers wird dem Büro für Schüleraustausch übermittelt.
+<sup>1</sup> Die Vorlehrklasse richtet sich in erster Linie an Schüler des Hilfs- und Sonderschulwesens und an Schüler der 10OS, die ihre obligatorische Schulzeit absolviert haben und nicht promoviert wurden. \*
 
-Die Finanzierung eines Sprachaustausches basiert auf dem Prinzip eines
-gegenseitigen guten Dienstes. Zwischen den Gemeinden werden keine Beträge in Rechnung gestellt.
-5
+###### Art. 42 Zulassung
 
-6
+<sup>1</sup> Die Schuldirektion verlangt von den Eltern und dem betroffenen Schüler die Hinterlegung eines Dossiers für die Zulassung in die Vorlehrklasse.
 
-Allfällige zusätzliche Auslagen sind von den Eltern zu tragen.
+<sup>2</sup> Auf Vormeinung der Direktion der Orientierungsschule des Schülers, des Berufsberaters und der Lehrperson der Vorlehrklasse entscheidet das Amt für Sonderschulwesen über die Zulassung eines Schülers in die Vorlehrklasse.
 
-Art. 31
+###### Art. 43 Finanzierung
 
-Immersionsklasse ohne Austausch
+<sup>1</sup> Die Wohngemeinde des Schülers übernimmt die Schulkosten. Der Betrag entspricht jenem, den die Gemeinden an die Orientierungsschule bezahlen, der die Vorlehrklasse angegliedert ist. \*
 
-Das Zulassungsverfahren für die Immersionsklasse ohne Austausch erfordert die Vormeinung der Direktion der Orientierungsschule, die im laufenden Schuljahr besucht wird, und einen formellen Antrag an die Direktion der
-Orientierungsschule, welche den Schüler aufnimmt, mit einer Kopie an das
-BSA. Nachdem die Vormeinung der aktuell besuchten Orientierungsschule
-geprüft und die Eltern angehört wurden, erlaubt die Direktion der Gast-OS
-dem Schüler, die Immersionsklasse zu besuchen. *
-1
+<sup>2</sup> Die Transportkosten zum Schulort gehen zulasten der Wohngemeinde, welche ebenfalls 70 Prozent der Essenskosten übernimmt. \*
 
-2
+<sup>3</sup> Die Transportkosten zum Praktikumsort werden von der Wohngemeinde übernommen. \*
 
-…*
+<sup>4</sup> Die Eltern beteiligen sich zu 30 Prozent an den Essenskosten. \*
 
-3
+<sup>5</sup> Die Gemeinde, welche die Vorlehrklasse beherbergt, stellt ihre Räumlichkeiten und ihre administrative Infrastruktur zur Verfügung.
 
-…*
+<sup>6</sup> Die Schuldirektion der OS, welche die Vorlehrklasse organisiert, informiert die Wohngemeinde des Schülers über die Schul- und die Transportkosten und über die Beteiligung an den Kosten für Mahlzeiten. \*
 
-4
+## 3.2 Besondere Platzierung \*
 
-…*
+###### Art. 44 Sonderplatzierung
 
-5
+<sup>1</sup> Die Sonderplatzierung ist eine vom Inspektor des Schulkreises vorgeschlagene erzieherische Massnahme.
 
-…*
+<sup>2</sup> Die Sonderplatzierung kann für eine befristete Zeit in Form einer Platzierung in einer Anschlussklasse, oder, falls es die Situation erfordert, in Form einer Überweisung in eine andere OS bis zum Ende des Schuljahres realisiert werden.
 
-6
+<sup>3</sup> Dem Schüler und den Eltern können andere Arten von Massnahmen vorgeschlagen werden.
 
-…*
+<sup>4</sup> Um die Schuldirektionen bei der Betreuung von verhaltensauffälligen Schülern zu unterstützen, stehen ihnen drei Organe zur Verfügung: Fachpersonen für Verhaltensauffälligkeiten, Anschlussklassen und die kantonale Einheit.
 
-Art. 32
+###### Art. 45 Fachperson für Verhaltensauffälligkeiten
 
-Immersiver Sprachaufenthalt
+<sup>1</sup> Eine Fachperson für Verhaltensauffälligkeiten erstellt im Auftrag des Inspektors eine erste Standortbestimmung und unterstützt die Direktion und die Lehrpersonen, die von verhaltensauffälligen Schülern verursachten Schwierigkeiten zu meistern.
 
-Unter dem Begriff Immersiver Sprachaufenthalt versteht man einen Aufenthalt ausserhalb des Kantons Wallis, ohne Begleitung der Familie, bei
-dem eine zertifizierten Bestätigung einer anerkannten Instanz erworben
-wird. *
-1
+###### Art. 46 Kantonale Einheit
 
-8
+<sup>1</sup> Die kantonale Einheit wird von der Fachperson für Verhaltensauffälligkeiten aktiviert.
 
-411.200
-Die Bestätigung wird nach Ende des Aufenthalts der Schuldirektion der
-Orientierungsschule vorgelegt.
-2
+<sup>2</sup> Die kantonale Einheit wird von einem pädagogischen Berater geleitet und umfasst mindestens die Schuldirektion und die Fachperson für Verhaltensauffälligkeiten. Je nach Bedarf und Fall kann sie mit Lehrpersonen oder Spezialisten vervollständigt werden.
 
-Der immersive Sprachaufenthalt kann ebenfalls in Form eines Sprachaustausches organisiert werden. *
-3
+###### Art. 47 Aufgaben der kantonalen Einheit
 
-Die Sprachaufenthalte finden ausserhalb der Schulzeit in den Schulferien
-statt. *
-4
+<sup>1</sup> Folgende Aufgaben fallen unter die Zuständigkeit der kantonalen Einheit:
 
-Aus organisatorischen und effizienztechnischen Gründen können gemäss
-den vom Departement festgelegten Modalitäten und entsprechend dem Reglement betreffend Urlaube und die im Rahmen der obligatorischen Schulpflicht anwendbaren Disziplinarmassnahmen Urlaubstage gewährt werden.
-27 Halbtage dürfen nicht überschritten werden. *
-5
+- a) rasche Intervention im Fall einer besonders schweren Krise;
+- b) Beratung und Unterstützung der betroffenen Personen;
+- c) Anbieten von erzieherischen Massnahmen;
+- d) Koordination der Umsetzung der erzieherischen Massnahmen zwischen den verschiedenen betroffenen Organen.
 
-Um Anspruch auf Urlaubstage zu erhalten, wird der zuständigen Behörde
-ein Programm des immersiven Sprachaufenthalts unterbreitet. *
-6
+###### Art. 48 Anschlussklasse
 
-Das BSA informiert die Schuldirektionen über die den Schülern offen stehenden Möglichkeiten.
-7
+<sup>1</sup> Die Anschlussklasse nimmt verhaltensauffällige und den Unterricht störende Schüler für eine gewisse Zeit ausserhalb ihres gewohnten schulischen Umfelds auf.
 
-Die Organisation eines immersiven Sprachaufenthaltes liegt in der Verantwortung der Eltern des Schülers, welche die damit verbundenen Kosten
-tragen. *
-8
+<sup>2</sup> Sie hilft ihnen, sich ein neues Verhalten anzugewöhnen und sich damit mittelfristig wieder in ihr gewohntes schulisches Umfeld zu integrieren.
 
-Die vorliegende Verordnung regelt einzig die immersiven Sprachaufenthalte. Andere Formen für Sprachaustausche oder Sprachaufenthalte (Aktivitäten in einer Klasse, Gruppe, Schulprojekte, usw.) innerhalb des Kantons, in
-der Schweiz oder im Ausland können an der Orientierungsschule vorgeschlagen und organisiert werden. *
-9
+###### Art. 49 Organisation der Anschlussklasse
 
-Art. 33
+<sup>1</sup> Das Departement entscheidet über die Schaffung einer Anschlussklasse. \*
 
-Bilingualer Studiengang
+<sup>2</sup> Der Schülerbestand der Anschlussklasse ist begrenzt.
 
-Die bilingualen Studiengänge sind Projekte der Schulen, die sich über die
-gesamte obligatorische Schulzeit erstrecken.
-1
+<sup>3</sup> Der Besuch einer Anschlussklasse wird auf vier bis neun Wochen festgesetzt.
 
-Um in eine solche Struktur aufgenommen zu werden, muss der Schüler
-sie bereits auf der Primarstufe besucht haben.
-2
+<sup>4</sup> Ein Schüler kann nicht mehr als einmal jährlich in eine Anschlussklasse platziert werden.
 
-Der Unterricht wird zur Hälfte in der Sprache der jeweilig anderen Sprachregion des Kantons gehalten.
-3
+<sup>5</sup> Die Schulzeit der Anschlussklasse teilt sich auf in Unterrichtseinheiten, sportliche Aktivitäten und Schnupperlehren / Praktika in einem Betrieb und umfasst auch den Mittwochnachmittag.
 
-Die Zulassung zum bilingualen Studiengang liegt in der Zuständigkeit der
-Wohngemeinde.
-4
+###### Art. 50 Verantwortungen
 
-9
+<sup>1</sup> Während der Mittagszeit bleibt der Schüler unter der Aufsicht der Anschlussklasse.
 
-411.200
-Art. 34
+<sup>2</sup> Die Reise vom Wohnort zum Schulort der Anschlussklasse unterliegt der Verantwortung der Eltern, die den Klassenlehrer der Anschlussklasse sowie die Direktion der ursprünglichen Orientierungsschule über die Transportmodalitäten informieren.
 
-Kontrolle *
+<sup>3</sup> Der Schüler, der eine Anschlussklasse besucht, bleibt in administrativer Hinsicht der OS seiner Gemeinde unterstellt.
 
-Der Inspektor des Schulkreises wacht in Zusammenarbeit mit dem BSA,
-den Schuldirektionen und den Klassenlehrern über den reibungslosen Ablauf des immersiven Unterrichts.
-1
+###### Art. 51 Zulassung zur Anschlussklasse
 
-3 Überregionale Strukturen mit pädagogischem Auftrag *
-3.1 Vorlehrklassen *
-Art. 35
+<sup>1</sup> Nach Umsetzung der adäquaten erzieherischen Massnahmen meldet die Schuldirektion einer Orientierungsschule dem Inspektor des Schulkreises Situationen, welche die Intervention einer Fachperson für Verhaltensauffälligkeiten beziehungsweise der kantonalen Einheit erfordert.
 
-Vorlehrklassen
+<sup>2</sup> In Zusammenarbeit mit der Fachperson für Verhaltensauffälligkeiten, der kantonalen Einheit und der Schuldirektion der Orientierungsschule und nach Anhörung der Eltern und des Schülers schlägt der Inspektor des Schulkreises den Eltern die Platzierung des Schülers in die Anschlussklasse vor.
 
-Die Vorlehrklasse ist eine überregionale Struktur, die dem Amt für Sonderschulwesen angegliedert ist.
-1
+<sup>3</sup> Lehnen die Eltern die Platzierung ab, entscheidet das Departement. \*
 
-Art. 36
+###### Art. 52 Lehrpersonal der Anschlussklasse und der kantonalen Einheit
 
-Ziele
+<sup>1</sup> Die Fachlehrpersonen und die Lehrpersonen der Anschlussklasse erhalten das gleiche Statut wie die Lehrpersonen der obligatorischen Schulzeit. Sie unterstehen der administrativen Verantwortung und der pädagogischen Aufsicht des Amts für Sonderschulwesen. \*
 
-Die Vorlehrklasse soll die schulischen Fähigkeiten von Schülern mit
-Schwierigkeiten fördern und ihnen eine harmonische Integration in die
-Berufswelt ermöglichen.
-1
+<sup>2</sup> … \*
 
-Art. 37
+###### Art. 53 Übernahme der Kosten für eine besondere Platzierung
 
-Kompetenzen
+<sup>1</sup> Eine Sonderplatzierung muss ohne finanzielle Nachteile für die Eltern durchführbar sein.
 
-Das Departement entscheidet über den Standort und die Anzahl der Vorlehrklassen. *
-1
+<sup>2</sup> Die Wohngemeinde übernimmt die Transportkosten und subventioniert die Essenskosten zu 70 Prozent. \*
 
-Die Organisation und die Verwaltung einer Vorlehrklasse überträgt das
-Departement der Direktion der betroffenen Orientierungsschule. *
-2
+<sup>2<sup>bis</sup></sup> Die Eltern übernehmen 30 Prozent der Essenskosten. \*
 
-Art. 38
+<sup>3</sup> Für einen reibungslosen Ablauf der Anschlussklasse stellt das Departement die nötigen Räumlichkeiten zur Verfügung. \*
 
-Organisation
+<sup>4</sup> Die Besoldung des Lehrpersonals der kantonalen Einheit und der Anschlussklasse sowie die Kosten der Betreuung und Verwaltung der Schüler gehen zu Lasten des ordentlichen Kantonsbudgets.
 
-Die Vorlehrklassen sind Bestandteil der obligatorischen Schulzeit und können nur während eines Schuljahres besucht werden.
-1
+<sup>5</sup> Der Kanton entschädigt jene Betriebe, die einem Schüler der Anschlussklasse einen Praktikumsplatz bieten.
 
-Der Schülerbestand einer Vorlehrklasse entspricht dem einer Beobachtungsklasse.
-2
+###### Art. 54 Evaluation
 
-Die Schulzeit der Vorlehrklasse sieht Schultage und Schnupperlehren /
-Praktika in Betrieben vor.
-3
+<sup>1</sup> Wird ein Schüler in eine Anschlussklasse platziert, wird seiner ursprünglichen OS am Ende der Platzierung eine schriftliche Beurteilung oder eine Beurteilung in Noten für die in Niveaus unterrichteten Fächer und die erste Fremdsprache/L2 zugestellt.
 
-Damit die Chancen auf einen Lehrvertrag erhöht werden, wird das Praktikum wenn möglich im selben Betrieb absolviert.
-4
+<sup>2</sup> Wird ein Schüler in eine andere Orientierungsschule versetzt, werden die Zwischenresultate der neuen OS zugestellt, die danach die administrative Verantwortung für den Schüler übernimmt.
 
-10
+###### Art. 55 Ende einer Platzierung in einer Anschlussklasse
 
-411.200
-Art. 39
+<sup>1</sup> Am Ende einer Platzierung in der Anschlussklasse wird in Gegenwart eines Vertreters der kantonalen Einheit, der Schuldirektion, des Klassenlehrers und der Eltern eine Schlussbilanz gezogen. Falls nötig, können zu diesem Gespräch weitere Personen hinzugezogen werden.
 
-Lehrpersonal
+# 4 Schlussbestimmungen \*
 
-Als Klassenlehrer für die Vorlehrklasse werden grundsätzlich Hilfs- und
-Sonderschullehrer eingesetzt.
-1
+###### Art. 56 Streitigkeiten
 
-Art. 40
+<sup>1</sup> Die Schwierigkeiten, die bei der Auslegung oder bei der Anwendung dieser Verordnung entstehen können, werden unter Vorbehalt der Beschwerde an den Staatsrat innert dreissig Tagen vom Departement entschieden. \*
 
-Verantwortungen
+<sup>2</sup> Das Beschwerdeverfahren wird im Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege geregelt.
 
-Der Schüler wird in administrativer und pädagogischer Hinsicht der Orientierungsschule unterstellt, welche die Vorlehrklasse beherbergt.
-1
+###### Art. 57 Aufhebung
 
-Art. 41
+<sup>1</sup> Das Allgemeine Reglement über die Orientierungsschule vom 16. September 1987 wird aufgehoben.
 
-Schüler
+###### Art. 58 Zeitpunkt des Inkrafttretens
 
-Die Vorlehrklasse richtet sich in erster Linie an Schüler des Hilfs- und
-Sonderschulwesens und an Schüler der 10OS, die ihre obligatorische
-Schulzeit absolviert haben und nicht promoviert wurden. *
-1
+<sup>1</sup> Das Departement ist mit der Ausführung der vorliegenden Verordnung beauftragt.
 
-Art. 42
+<sup>2</sup> Die vorliegende Verordnung wird im Amtsblatt veröffentlicht und tritt auf das Schuljahr 2011-2012 in Kraft.
 
-Zulassung
+CSW BO/Abl. 8/2011
 
-Die Schuldirektion verlangt von den Eltern und dem betroffenen Schüler
-die Hinterlegung eines Dossiers für die Zulassung in die Vorlehrklasse.
-1
+# Änderungstabelle - Nach Beschluss
 
-Auf Vormeinung der Direktion der Orientierungsschule des Schülers, des
-Berufsberaters und der Lehrperson der Vorlehrklasse entscheidet das Amt
-für Sonderschulwesen über die Zulassung eines Schülers in die Vorlehrklasse.
-2
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 12.01.2011 | 01.09.2011 | Erlass | Erstfassung | BO/Abl. 8/2011 |
+| 20.06.2012 | 01.09.2012 | Art. 5 Abs. 3 | geändert | BO/Abl. 27/2012 |
+| 20.06.2012 | 01.09.2012 | Art. 6 | totalrevidiert | BO/Abl. 27/2012 |
+| 20.06.2012 | 01.09.2012 | Titel 2 | geändert | BO/Abl. 27/2012 |
+| 20.06.2012 | 01.09.2012 | Titel 2 | geändert | BO/Abl. 27/2012 |
+| 20.06.2012 | 01.09.2012 | Titel 2 | geändert | BO/Abl. 27/2012 |
+| 20.06.2012 | 01.09.2012 | Titel 2.1 | eingefügt | BO/Abl. 27/2012 |
+| 20.06.2012 | 01.09.2012 | Art. 7a | eingefügt | BO/Abl. 27/2012 |
+| 20.06.2012 | 01.09.2012 | Art. 7b | eingefügt | BO/Abl. 27/2012 |
+| 20.06.2012 | 01.09.2012 | Art. 7c | eingefügt | BO/Abl. 27/2012 |
+| 20.06.2012 | 01.09.2012 | Titel 2.2 | eingefügt | BO/Abl. 27/2012 |
+| 20.06.2012 | 01.09.2012 | Art. 9 | totalrevidiert | BO/Abl. 27/2012 |
+| 20.06.2012 | 01.09.2012 | Art. 10 | Titel geändert | BO/Abl. 27/2012 |
+| 20.06.2012 | 01.09.2012 | Art. 10 Abs. 3 | geändert | BO/Abl. 27/2012 |
+| 20.06.2012 | 01.09.2012 | Art. 11 Abs. 4 | eingefügt | BO/Abl. 27/2012 |
+| 20.06.2012 | 01.09.2012 | Art. 12 Abs. 1 | geändert | BO/Abl. 27/2012 |
+| 20.06.2012 | 01.09.2012 | Art. 12 Abs. 4 | geändert | BO/Abl. 27/2012 |
+| 20.06.2012 | 01.09.2012 | Art. 14 | aufgehoben | BO/Abl. 27/2012 |
+| 20.06.2012 | 01.09.2012 | Art. 15 | aufgehoben | BO/Abl. 27/2012 |
+| 20.06.2012 | 01.09.2012 | Art. 16 | aufgehoben | BO/Abl. 27/2012 |
+| 20.06.2012 | 01.09.2012 | Art. 18 Abs. 1 | geändert | BO/Abl. 27/2012 |
+| 20.06.2012 | 01.09.2012 | Titel 2.3 | geändert | BO/Abl. 27/2012 |
+| 20.06.2012 | 01.09.2012 | Art. 27 Abs. 1 | geändert | BO/Abl. 27/2012 |
+| 20.06.2012 | 01.09.2012 | Art. 30 Abs. 1 | geändert | BO/Abl. 27/2012 |
+| 20.06.2012 | 01.09.2012 | Art. 31 Abs. 1 | geändert | BO/Abl. 27/2012 |
+| 20.06.2012 | 01.09.2012 | Art. 31 Abs. 2 | aufgehoben | BO/Abl. 27/2012 |
+| 20.06.2012 | 01.09.2012 | Art. 31 Abs. 3 | aufgehoben | BO/Abl. 27/2012 |
+| 20.06.2012 | 01.09.2012 | Art. 31 Abs. 4 | aufgehoben | BO/Abl. 27/2012 |
+| 20.06.2012 | 01.09.2012 | Art. 31 Abs. 5 | aufgehoben | BO/Abl. 27/2012 |
+| 20.06.2012 | 01.09.2012 | Art. 31 Abs. 6 | aufgehoben | BO/Abl. 27/2012 |
+| 20.06.2012 | 01.09.2012 | Art. 32 Abs. 1 | geändert | BO/Abl. 27/2012 |
+| 20.06.2012 | 01.09.2012 | Art. 32 Abs. 3 | geändert | BO/Abl. 27/2012 |
+| 20.06.2012 | 01.09.2012 | Art. 32 Abs. 4 | geändert | BO/Abl. 27/2012 |
+| 20.06.2012 | 01.09.2012 | Art. 32 Abs. 6 | geändert | BO/Abl. 27/2012 |
+| 20.06.2012 | 01.09.2012 | Art. 32 Abs. 8 | geändert | BO/Abl. 27/2012 |
+| 20.06.2012 | 01.09.2012 | Art. 32 Abs. 9 | eingefügt | BO/Abl. 27/2012 |
+| 20.06.2012 | 01.09.2012 | Art. 34 | Titel geändert | BO/Abl. 27/2012 |
+| 20.06.2012 | 01.09.2012 | Titel 3 | geändert | BO/Abl. 27/2012 |
+| 20.06.2012 | 01.09.2012 | Titel 3.1 | eingefügt | BO/Abl. 27/2012 |
+| 20.06.2012 | 01.09.2012 | Art. 43 Abs. 2 | geändert | BO/Abl. 27/2012 |
+| 20.06.2012 | 01.09.2012 | Art. 43 Abs. 4 | geändert | BO/Abl. 27/2012 |
+| 20.06.2012 | 01.09.2012 | Titel 3.2 | geändert | BO/Abl. 27/2012 |
+| 20.06.2012 | 01.09.2012 | Art. 52 Abs. 1 | geändert | BO/Abl. 27/2012 |
+| 20.06.2012 | 01.09.2012 | Art. 52 Abs. 2 | aufgehoben | BO/Abl. 27/2012 |
+| 20.06.2012 | 01.09.2012 | Art. 53 Abs. 2 | geändert | BO/Abl. 27/2012 |
+| 20.06.2012 | 01.09.2012 | Art. 53 Abs. 2<sup>bis</sup> | eingefügt | BO/Abl. 27/2012 |
+| 20.06.2012 | 01.09.2012 | Titel 4 | geändert | BO/Abl. 27/2012 |
+| 20.06.2017 | 01.09.2012 | Art. 13 Abs. 3, b) | geändert | BO/Abl. 27/2012 |
+| 15.05.2019 | 01.08.2019 | Ingress | geändert | RO/AGS 2019-047 |
+| 15.05.2019 | 01.08.2019 | Art. 2 Abs. 1 | geändert | RO/AGS 2019-047 |
+| 15.05.2019 | 01.08.2019 | Art. 5 Abs. 3 | geändert | RO/AGS 2019-047 |
+| 15.05.2019 | 01.08.2019 | Art. 7 Abs. 1 | geändert | RO/AGS 2019-047 |
+| 15.05.2019 | 01.08.2019 | Art. 11 Abs. 1 | geändert | RO/AGS 2019-047 |
+| 15.05.2019 | 01.08.2019 | Art. 11 Abs. 4 | geändert | RO/AGS 2019-047 |
+| 15.05.2019 | 01.08.2019 | Art. 12 Abs. 3 | geändert | RO/AGS 2019-047 |
+| 15.05.2019 | 01.08.2019 | Art. 13 Abs. 2 | geändert | RO/AGS 2019-047 |
+| 15.05.2019 | 01.08.2019 | Art. 13 Abs. 3, b) | geändert | RO/AGS 2019-047 |
+| 15.05.2019 | 01.08.2019 | Art. 17 Abs. 2 | geändert | RO/AGS 2019-047 |
+| 15.05.2019 | 01.08.2019 | Art. 27 Abs. 3 | geändert | RO/AGS 2019-047 |
+| 15.05.2019 | 01.08.2019 | Art. 27 Abs. 5 | geändert | RO/AGS 2019-047 |
+| 15.05.2019 | 01.08.2019 | Art. 27 Abs. 6 | eingefügt | RO/AGS 2019-047 |
+| 15.05.2019 | 01.08.2019 | Art. 32 Abs. 5 | geändert | RO/AGS 2019-047 |
+| 15.05.2019 | 01.08.2019 | Art. 37 Abs. 1 | geändert | RO/AGS 2019-047 |
+| 15.05.2019 | 01.08.2019 | Art. 37 Abs. 2 | geändert | RO/AGS 2019-047 |
+| 15.05.2019 | 01.08.2019 | Art. 41 Abs. 1 | geändert | RO/AGS 2019-047 |
+| 15.05.2019 | 01.08.2019 | Art. 43 Abs. 1 | geändert | RO/AGS 2019-047 |
+| 15.05.2019 | 01.08.2019 | Art. 49 Abs. 1 | geändert | RO/AGS 2019-047 |
+| 15.05.2019 | 01.08.2019 | Art. 51 Abs. 3 | geändert | RO/AGS 2019-047 |
+| 15.05.2019 | 01.08.2019 | Art. 53 Abs. 3 | geändert | RO/AGS 2019-047 |
+| 15.05.2019 | 01.08.2019 | Art. 56 Abs. 1 | geändert | RO/AGS 2019-047 |
+| 01.09.2021 | 01.08.2021 | Art. 7a Abs. 1 | geändert | RO/AGS 2021-113 |
+| 01.09.2021 | 01.08.2021 | Art. 7b Abs. 1 | geändert | RO/AGS 2021-113 |
+| 01.09.2021 | 01.08.2021 | Art. 43 Abs. 3 | geändert | RO/AGS 2021-113 |
+| 01.09.2021 | 01.08.2021 | Art. 43 Abs. 6 | geändert | RO/AGS 2021-113 |
 
-Art. 43
+# Änderungstabelle - Nach Artikel
 
-Finanzierung
-
-Die Wohngemeinde des Schülers übernimmt die Schulkosten. Der Betrag
-entspricht jenem, den die Gemeinden an die Orientierungsschule bezahlen,
-der die Vorlehrklasse angegliedert ist. *
-1
-
-Die Transportkosten zum Schulort gehen zulasten der Wohngemeinde,
-welche ebenfalls 70 Prozent der Essenskosten übernimmt. *
-2
-
-Die Transportkosten zum Praktikumsort werden von den Eltern übernom men.
-3
-
-4
-
-Die Eltern beteiligen sich zu 30 Prozent an den Essenskosten. *
-
-Die Gemeinde, welche die Vorlehrklasse beherbergt, stellt ihre Räumlichkeiten und ihre administrative Infrastruktur zur Verfügung.
-5
-
-Die Schuldirektion der OS, welche die Vorlehrklasse organisiert, informiert
-die Wohngemeinde des Schülers über die Schul- und die Transportkosten
-und über die Beteiligung an den Kosten für Mahlzeiten.
-6
-
-11
-
-411.200
-3.2 Besondere Platzierung *
-Art. 44
-
-Sonderplatzierung
-
-Die Sonderplatzierung ist eine vom Inspektor des Schulkreises vorgeschlagene erzieherische Massnahme.
-1
-
-Die Sonderplatzierung kann für eine befristete Zeit in Form einer Platzierung in einer Anschlussklasse, oder, falls es die Situation erfordert, in Form
-einer Überweisung in eine andere OS bis zum Ende des Schuljahres realisiert werden.
-2
-
-Dem Schüler und den Eltern können andere Arten von Massnahmen vorgeschlagen werden.
-3
-
-Um die Schuldirektionen bei der Betreuung von verhaltensauffälligen
-Schülern zu unterstützen, stehen ihnen drei Organe zur Verfügung: Fachpersonen für Verhaltensauffälligkeiten, Anschlussklassen und die kantonale
-Einheit.
-4
-
-Art. 45
-
-Fachperson für Verhaltensauffälligkeiten
-
-Eine Fachperson für Verhaltensauffälligkeiten erstellt im Auftrag des Inspektors eine erste Standortbestimmung und unterstützt die Direktion und
-die Lehrpersonen, die von verhaltensauffälligen Schülern verursachten
-Schwierigkeiten zu meistern.
-1
-
-Art. 46
-
-Kantonale Einheit
-
-Die kantonale Einheit wird von der Fachperson für Verhaltensauffälligkeiten aktiviert.
-1
-
-Die kantonale Einheit wird von einem pädagogischen Berater geleitet und
-umfasst mindestens die Schuldirektion und die Fachperson für Verhaltensauffälligkeiten. Je nach Bedarf und Fall kann sie mit Lehrpersonen oder
-Spezialisten vervollständigt werden.
-2
-
-Art. 47
-1
-
-Folgende Aufgaben fallen unter die Zuständigkeit der kantonalen Einheit:
-
-a)
-b)
-c)
-12
-
-Aufgaben der kantonalen Einheit
-
-rasche Intervention im Fall einer besonders schweren Krise;
-Beratung und Unterstützung der betroffenen Personen;
-Anbieten von erzieherischen Massnahmen;
-
-411.200
-d)
-
-Koordination der Umsetzung der erzieherischen Massnahmen zwischen den verschiedenen betroffenen Organen.
-
-Art. 48
-
-Anschlussklasse
-
-Die Anschlussklasse nimmt verhaltensauffällige und den Unterricht störende Schüler für eine gewisse Zeit ausserhalb ihres gewohnten schulischen
-Umfelds auf.
-1
-
-Sie hilft ihnen, sich ein neues Verhalten anzugewöhnen und sich damit
-mittelfristig wieder in ihr gewohntes schulisches Umfeld zu integrieren.
-2
-
-Art. 49
-
-Organisation der Anschlussklasse
-
-1
-
-Das Departement entscheidet über die Schaffung einer Anschlussklasse. *
-
-2
-
-Der Schülerbestand der Anschlussklasse ist begrenzt.
-
-Der Besuch einer Anschlussklasse wird auf vier bis neun Wochen festgesetzt.
-3
-
-Ein Schüler kann nicht mehr als einmal jährlich in eine Anschlussklasse
-platziert werden.
-4
-
-Die Schulzeit der Anschlussklasse teilt sich auf in Unterrichtseinheiten,
-sportliche Aktivitäten und Schnupperlehren / Praktika in einem Betrieb und
-umfasst auch den Mittwochnachmittag.
-5
-
-Art. 50
-
-Verantwortungen
-
-Während der Mittagszeit bleibt der Schüler unter der Aufsicht der Anschlussklasse.
-1
-
-Die Reise vom Wohnort zum Schulort der Anschlussklasse unterliegt der
-Verantwortung der Eltern, die den Klassenlehrer der Anschlussklasse sowie
-die Direktion der ursprünglichen Orientierungsschule über die Transportmodalitäten informieren.
-2
-
-Der Schüler, der eine Anschlussklasse besucht, bleibt in administrativer
-Hinsicht der OS seiner Gemeinde unterstellt.
-3
-
-13
-
-411.200
-Art. 51
-
-Zulassung zur Anschlussklasse
-
-Nach Umsetzung der adäquaten erzieherischen Massnahmen meldet die
-Schuldirektion einer Orientierungsschule dem Inspektor des Schulkreises
-Situationen, welche die Intervention einer Fachperson für Verhaltensauffälligkeiten beziehungsweise der kantonalen Einheit erfordert.
-1
-
-In Zusammenarbeit mit der Fachperson für Verhaltensauffälligkeiten, der
-kantonalen Einheit und der Schuldirektion der Orientierungsschule und
-nach Anhörung der Eltern und des Schülers schlägt der Inspektor des
-Schulkreises den Eltern die Platzierung des Schülers in die Anschlussklasse vor.
-2
-
-3
-
-Lehnen die Eltern die Platzierung ab, entscheidet das Departement. *
-
-Art. 52
-
-Lehrpersonal der Anschlussklasse und der kantonalen Einheit
-
-Die Fachlehrpersonen und die Lehrpersonen der Anschlussklasse erhalten das gleiche Statut wie die Lehrpersonen der obligatorischen Schulzeit.
-Sie unterstehen der administrativen Verantwortung und der pädagogischen
-Aufsicht des Amts für Sonderschulwesen. *
-1
-
-2
-
-…*
-
-Art. 53
-
-Übernahme der Kosten für eine besondere Platzierung
-
-Eine Sonderplatzierung muss ohne finanzielle Nachteile für die Eltern
-durchführbar sein.
-1
-
-Die Wohngemeinde übernimmt die Transportkosten und subventioniert die
-Essenskosten zu 70 Prozent. *
-2
-
-2bis
-
-Die Eltern übernehmen 30 Prozent der Essenskosten. *
-
-Für einen reibungslosen Ablauf der Anschlussklasse stellt das Departement die nötigen Räumlichkeiten zur Verfügung. *
-3
-
-Die Besoldung des Lehrpersonals der kantonalen Einheit und der Anschlussklasse sowie die Kosten der Betreuung und Verwaltung der Schüler
-gehen zu Lasten des ordentlichen Kantonsbudgets.
-4
-
-Der Kanton entschädigt jene Betriebe, die einem Schüler der Anschlussklasse einen Praktikumsplatz bieten.
-5
-
-14
-
-411.200
-Art. 54
-
-Evaluation
-
-Wird ein Schüler in eine Anschlussklasse platziert, wird seiner ursprünglichen OS am Ende der Platzierung eine schriftliche Beurteilung oder eine
-Beurteilung in Noten für die in Niveaus unterrichteten Fächer und die erste
-Fremdsprache/L2 zugestellt.
-1
-
-Wird ein Schüler in eine andere Orientierungsschule versetzt, werden die
-Zwischenresultate der neuen OS zugestellt, die danach die administrative
-Verantwortung für den Schüler übernimmt.
-2
-
-Art. 55
-
-Ende einer Platzierung in einer Anschlussklasse
-
-Am Ende einer Platzierung in der Anschlussklasse wird in Gegenwart eines Vertreters der kantonalen Einheit, der Schuldirektion, des Klassenlehrers und der Eltern eine Schlussbilanz gezogen. Falls nötig, können zu diesem Gespräch weitere Personen hinzugezogen werden.
-1
-
-4 Schlussbestimmungen *
-Art. 56
-
-Streitigkeiten
-
-Die Schwierigkeiten, die bei der Auslegung oder bei der Anwendung dieser
-Verordnung entstehen können, werden unter Vorbehalt der Beschwerde an
-den Staatsrat innert dreissig Tagen vom Departement entschieden. *
-1
-
-Das Beschwerdeverfahren wird im Gesetz über das Verwaltungsverfahren
-und die Verwaltungsrechtspflege geregelt.
-2
-
-Art. 57
-
-Aufhebung
-
-Das Allgemeine Reglement über die Orientierungsschule vom 16. September 1987 wird aufgehoben.
-1
-
-Art. 58
-
-Zeitpunkt des Inkrafttretens
-
-Das Departement ist mit der Ausführung der vorliegenden Verordnung beauftragt.
-1
-
-Die vorliegende Verordnung wird im Amtsblatt veröffentlicht und tritt auf
-das Schuljahr 2011-2012 in Kraft.
-2
-
-15
-
-411.200
-
-16
-
-411.200
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-12.01.2011
-20.06.2012
-20.06.2012
-20.06.2012
-20.06.2012
-20.06.2012
-20.06.2012
-20.06.2012
-20.06.2012
-20.06.2012
-20.06.2012
-20.06.2012
-20.06.2012
-20.06.2012
-20.06.2012
-20.06.2012
-20.06.2012
-20.06.2012
-20.06.2012
-20.06.2012
-20.06.2012
-20.06.2012
-20.06.2012
-20.06.2012
-20.06.2012
-20.06.2012
-20.06.2012
-20.06.2012
-20.06.2012
-20.06.2012
-20.06.2012
-20.06.2012
-20.06.2012
-20.06.2012
-20.06.2012
-20.06.2012
-20.06.2012
-20.06.2012
-20.06.2012
-20.06.2012
-20.06.2012
-20.06.2012
-20.06.2012
-20.06.2012
-20.06.2012
-20.06.2012
-20.06.2012
-20.06.2017
-15.05.2019
-15.05.2019
-15.05.2019
-
-Inkrafttreten
-01.09.2011
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.08.2019
-01.08.2019
-01.08.2019
-
-Element
-Erlass
-Art. 5 Abs. 3
-Art. 6
-Titel 2
-Titel 2
-Titel 2
-Titel 2.1
-Art. 7a
-Art. 7b
-Art. 7c
-Titel 2.2
-Art. 9
-Art. 10
-Art. 10 Abs. 3
-Art. 11 Abs. 4
-Art. 12 Abs. 1
-Art. 12 Abs. 4
-Art. 14
-Art. 15
-Art. 16
-Art. 18 Abs. 1
-Titel 2.3
-Art. 27 Abs. 1
-Art. 30 Abs. 1
-Art. 31 Abs. 1
-Art. 31 Abs. 2
-Art. 31 Abs. 3
-Art. 31 Abs. 4
-Art. 31 Abs. 5
-Art. 31 Abs. 6
-Art. 32 Abs. 1
-Art. 32 Abs. 3
-Art. 32 Abs. 4
-Art. 32 Abs. 6
-Art. 32 Abs. 8
-Art. 32 Abs. 9
-Art. 34
-Titel 3
-Titel 3.1
-Art. 43 Abs. 2
-Art. 43 Abs. 4
-Titel 3.2
-Art. 52 Abs. 1
-Art. 52 Abs. 2
-Art. 53 Abs. 2
-Art. 53 Abs. 2bis
-Titel 4
-Art. 13 Abs. 3, b)
-Ingress
-Art. 2 Abs. 1
-Art. 5 Abs. 3
-
-Änderung
-Erstfassung
-geändert
-totalrevidiert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-totalrevidiert
-Titel geändert
-geändert
-eingefügt
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-Titel geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-
-Quelle Publikation
-BO/Abl. 8/2011
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-RO/AGS 2019-047
-RO/AGS 2019-047
-RO/AGS 2019-047
-
-17
-
-411.200
-Beschluss
-15.05.2019
-15.05.2019
-15.05.2019
-15.05.2019
-15.05.2019
-15.05.2019
-15.05.2019
-15.05.2019
-15.05.2019
-15.05.2019
-15.05.2019
-15.05.2019
-15.05.2019
-15.05.2019
-15.05.2019
-15.05.2019
-15.05.2019
-15.05.2019
-15.05.2019
-
-18
-
-Inkrafttreten
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-
-Element
-Art. 7 Abs. 1
-Art. 11 Abs. 1
-Art. 11 Abs. 4
-Art. 12 Abs. 3
-Art. 13 Abs. 2
-Art. 13 Abs. 3, b)
-Art. 17 Abs. 2
-Art. 27 Abs. 3
-Art. 27 Abs. 5
-Art. 27 Abs. 6
-Art. 32 Abs. 5
-Art. 37 Abs. 1
-Art. 37 Abs. 2
-Art. 41 Abs. 1
-Art. 43 Abs. 1
-Art. 49 Abs. 1
-Art. 51 Abs. 3
-Art. 53 Abs. 3
-Art. 56 Abs. 1
-
-Änderung
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-Quelle Publikation
-RO/AGS 2019-047
-RO/AGS 2019-047
-RO/AGS 2019-047
-RO/AGS 2019-047
-RO/AGS 2019-047
-RO/AGS 2019-047
-RO/AGS 2019-047
-RO/AGS 2019-047
-RO/AGS 2019-047
-RO/AGS 2019-047
-RO/AGS 2019-047
-RO/AGS 2019-047
-RO/AGS 2019-047
-RO/AGS 2019-047
-RO/AGS 2019-047
-RO/AGS 2019-047
-RO/AGS 2019-047
-RO/AGS 2019-047
-RO/AGS 2019-047
-
-411.200
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-Ingress
-Art. 2 Abs. 1
-Art. 5 Abs. 3
-Art. 5 Abs. 3
-Art. 6
-Art. 7 Abs. 1
-Titel 2
-Titel 2
-Titel 2
-Titel 2.1
-Art. 7a
-Art. 7b
-Art. 7c
-Titel 2.2
-Art. 9
-Art. 10
-Art. 10 Abs. 3
-Art. 11 Abs. 1
-Art. 11 Abs. 4
-Art. 11 Abs. 4
-Art. 12 Abs. 1
-Art. 12 Abs. 3
-Art. 12 Abs. 4
-Art. 13 Abs. 2
-Art. 13 Abs. 3, b)
-Art. 13 Abs. 3, b)
-Art. 14
-Art. 15
-Art. 16
-Art. 17 Abs. 2
-Art. 18 Abs. 1
-Titel 2.3
-Art. 27 Abs. 1
-Art. 27 Abs. 3
-Art. 27 Abs. 5
-Art. 27 Abs. 6
-Art. 30 Abs. 1
-Art. 31 Abs. 1
-Art. 31 Abs. 2
-Art. 31 Abs. 3
-Art. 31 Abs. 4
-Art. 31 Abs. 5
-Art. 31 Abs. 6
-Art. 32 Abs. 1
-Art. 32 Abs. 3
-Art. 32 Abs. 4
-Art. 32 Abs. 5
-Art. 32 Abs. 6
-Art. 32 Abs. 8
-Art. 32 Abs. 9
-
-Beschluss
-12.01.2011
-15.05.2019
-15.05.2019
-20.06.2012
-15.05.2019
-20.06.2012
-15.05.2019
-20.06.2012
-20.06.2012
-20.06.2012
-20.06.2012
-20.06.2012
-20.06.2012
-20.06.2012
-20.06.2012
-20.06.2012
-20.06.2012
-20.06.2012
-15.05.2019
-20.06.2012
-15.05.2019
-20.06.2012
-15.05.2019
-20.06.2012
-15.05.2019
-20.06.2017
-15.05.2019
-20.06.2012
-20.06.2012
-20.06.2012
-15.05.2019
-20.06.2012
-20.06.2012
-20.06.2012
-15.05.2019
-15.05.2019
-15.05.2019
-20.06.2012
-20.06.2012
-20.06.2012
-20.06.2012
-20.06.2012
-20.06.2012
-20.06.2012
-20.06.2012
-20.06.2012
-20.06.2012
-15.05.2019
-20.06.2012
-20.06.2012
-20.06.2012
-
-Inkrafttreten
-01.09.2011
-01.08.2019
-01.08.2019
-01.09.2012
-01.08.2019
-01.09.2012
-01.08.2019
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.08.2019
-01.09.2012
-01.08.2019
-01.09.2012
-01.08.2019
-01.09.2012
-01.08.2019
-01.09.2012
-01.08.2019
-01.09.2012
-01.09.2012
-01.09.2012
-01.08.2019
-01.09.2012
-01.09.2012
-01.09.2012
-01.08.2019
-01.08.2019
-01.08.2019
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.08.2019
-01.09.2012
-01.09.2012
-01.09.2012
-
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-geändert
-totalrevidiert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-totalrevidiert
-Titel geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-
-Quelle Publikation
-BO/Abl. 8/2011
-RO/AGS 2019-047
-RO/AGS 2019-047
-BO/Abl. 27/2012
-RO/AGS 2019-047
-BO/Abl. 27/2012
-RO/AGS 2019-047
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-RO/AGS 2019-047
-BO/Abl. 27/2012
-RO/AGS 2019-047
-BO/Abl. 27/2012
-RO/AGS 2019-047
-BO/Abl. 27/2012
-RO/AGS 2019-047
-BO/Abl. 27/2012
-RO/AGS 2019-047
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-RO/AGS 2019-047
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-RO/AGS 2019-047
-RO/AGS 2019-047
-RO/AGS 2019-047
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-RO/AGS 2019-047
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-
-19
-
-411.200
-Element
-Art. 34
-Titel 3
-Titel 3.1
-Art. 37 Abs. 1
-Art. 37 Abs. 2
-Art. 41 Abs. 1
-Art. 43 Abs. 1
-Art. 43 Abs. 2
-Art. 43 Abs. 4
-Titel 3.2
-Art. 49 Abs. 1
-Art. 51 Abs. 3
-Art. 52 Abs. 1
-Art. 52 Abs. 2
-Art. 53 Abs. 2
-Art. 53 Abs. 2bis
-Art. 53 Abs. 3
-Titel 4
-Art. 56 Abs. 1
-
-20
-
-Beschluss
-20.06.2012
-20.06.2012
-20.06.2012
-15.05.2019
-15.05.2019
-15.05.2019
-15.05.2019
-20.06.2012
-20.06.2012
-20.06.2012
-15.05.2019
-15.05.2019
-20.06.2012
-20.06.2012
-20.06.2012
-20.06.2012
-15.05.2019
-20.06.2012
-15.05.2019
-
-Inkrafttreten
-01.09.2012
-01.09.2012
-01.09.2012
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.09.2012
-01.09.2012
-01.09.2012
-01.08.2019
-01.08.2019
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.08.2019
-01.09.2012
-01.08.2019
-
-Änderung
-Titel geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-eingefügt
-geändert
-geändert
-geändert
-
-Quelle Publikation
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-RO/AGS 2019-047
-RO/AGS 2019-047
-RO/AGS 2019-047
-RO/AGS 2019-047
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-RO/AGS 2019-047
-RO/AGS 2019-047
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-BO/Abl. 27/2012
-RO/AGS 2019-047
-BO/Abl. 27/2012
-RO/AGS 2019-047
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 12.01.2011 | 01.09.2011 | Erstfassung | BO/Abl. 8/2011 |
+| Ingress | 15.05.2019 | 01.08.2019 | geändert | RO/AGS 2019-047 |
+| Art. 2 Abs. 1 | 15.05.2019 | 01.08.2019 | geändert | RO/AGS 2019-047 |
+| Art. 5 Abs. 3 | 20.06.2012 | 01.09.2012 | geändert | BO/Abl. 27/2012 |
+| Art. 5 Abs. 3 | 15.05.2019 | 01.08.2019 | geändert | RO/AGS 2019-047 |
+| Art. 6 | 20.06.2012 | 01.09.2012 | totalrevidiert | BO/Abl. 27/2012 |
+| Art. 7 Abs. 1 | 15.05.2019 | 01.08.2019 | geändert | RO/AGS 2019-047 |
+| Titel 2 | 20.06.2012 | 01.09.2012 | geändert | BO/Abl. 27/2012 |
+| Titel 2 | 20.06.2012 | 01.09.2012 | geändert | BO/Abl. 27/2012 |
+| Titel 2 | 20.06.2012 | 01.09.2012 | geändert | BO/Abl. 27/2012 |
+| Titel 2.1 | 20.06.2012 | 01.09.2012 | eingefügt | BO/Abl. 27/2012 |
+| Art. 7a | 20.06.2012 | 01.09.2012 | eingefügt | BO/Abl. 27/2012 |
+| Art. 7a Abs. 1 | 01.09.2021 | 01.08.2021 | geändert | RO/AGS 2021-113 |
+| Art. 7b | 20.06.2012 | 01.09.2012 | eingefügt | BO/Abl. 27/2012 |
+| Art. 7b Abs. 1 | 01.09.2021 | 01.08.2021 | geändert | RO/AGS 2021-113 |
+| Art. 7c | 20.06.2012 | 01.09.2012 | eingefügt | BO/Abl. 27/2012 |
+| Titel 2.2 | 20.06.2012 | 01.09.2012 | eingefügt | BO/Abl. 27/2012 |
+| Art. 9 | 20.06.2012 | 01.09.2012 | totalrevidiert | BO/Abl. 27/2012 |
+| Art. 10 | 20.06.2012 | 01.09.2012 | Titel geändert | BO/Abl. 27/2012 |
+| Art. 10 Abs. 3 | 20.06.2012 | 01.09.2012 | geändert | BO/Abl. 27/2012 |
+| Art. 11 Abs. 1 | 15.05.2019 | 01.08.2019 | geändert | RO/AGS 2019-047 |
+| Art. 11 Abs. 4 | 20.06.2012 | 01.09.2012 | eingefügt | BO/Abl. 27/2012 |
+| Art. 11 Abs. 4 | 15.05.2019 | 01.08.2019 | geändert | RO/AGS 2019-047 |
+| Art. 12 Abs. 1 | 20.06.2012 | 01.09.2012 | geändert | BO/Abl. 27/2012 |
+| Art. 12 Abs. 3 | 15.05.2019 | 01.08.2019 | geändert | RO/AGS 2019-047 |
+| Art. 12 Abs. 4 | 20.06.2012 | 01.09.2012 | geändert | BO/Abl. 27/2012 |
+| Art. 13 Abs. 2 | 15.05.2019 | 01.08.2019 | geändert | RO/AGS 2019-047 |
+| Art. 13 Abs. 3, b) | 20.06.2017 | 01.09.2012 | geändert | BO/Abl. 27/2012 |
+| Art. 13 Abs. 3, b) | 15.05.2019 | 01.08.2019 | geändert | RO/AGS 2019-047 |
+| Art. 14 | 20.06.2012 | 01.09.2012 | aufgehoben | BO/Abl. 27/2012 |
+| Art. 15 | 20.06.2012 | 01.09.2012 | aufgehoben | BO/Abl. 27/2012 |
+| Art. 16 | 20.06.2012 | 01.09.2012 | aufgehoben | BO/Abl. 27/2012 |
+| Art. 17 Abs. 2 | 15.05.2019 | 01.08.2019 | geändert | RO/AGS 2019-047 |
+| Art. 18 Abs. 1 | 20.06.2012 | 01.09.2012 | geändert | BO/Abl. 27/2012 |
+| Titel 2.3 | 20.06.2012 | 01.09.2012 | geändert | BO/Abl. 27/2012 |
+| Art. 27 Abs. 1 | 20.06.2012 | 01.09.2012 | geändert | BO/Abl. 27/2012 |
+| Art. 27 Abs. 3 | 15.05.2019 | 01.08.2019 | geändert | RO/AGS 2019-047 |
+| Art. 27 Abs. 5 | 15.05.2019 | 01.08.2019 | geändert | RO/AGS 2019-047 |
+| Art. 27 Abs. 6 | 15.05.2019 | 01.08.2019 | eingefügt | RO/AGS 2019-047 |
+| Art. 30 Abs. 1 | 20.06.2012 | 01.09.2012 | geändert | BO/Abl. 27/2012 |
+| Art. 31 Abs. 1 | 20.06.2012 | 01.09.2012 | geändert | BO/Abl. 27/2012 |
+| Art. 31 Abs. 2 | 20.06.2012 | 01.09.2012 | aufgehoben | BO/Abl. 27/2012 |
+| Art. 31 Abs. 3 | 20.06.2012 | 01.09.2012 | aufgehoben | BO/Abl. 27/2012 |
+| Art. 31 Abs. 4 | 20.06.2012 | 01.09.2012 | aufgehoben | BO/Abl. 27/2012 |
+| Art. 31 Abs. 5 | 20.06.2012 | 01.09.2012 | aufgehoben | BO/Abl. 27/2012 |
+| Art. 31 Abs. 6 | 20.06.2012 | 01.09.2012 | aufgehoben | BO/Abl. 27/2012 |
+| Art. 32 Abs. 1 | 20.06.2012 | 01.09.2012 | geändert | BO/Abl. 27/2012 |
+| Art. 32 Abs. 3 | 20.06.2012 | 01.09.2012 | geändert | BO/Abl. 27/2012 |
+| Art. 32 Abs. 4 | 20.06.2012 | 01.09.2012 | geändert | BO/Abl. 27/2012 |
+| Art. 32 Abs. 5 | 15.05.2019 | 01.08.2019 | geändert | RO/AGS 2019-047 |
+| Art. 32 Abs. 6 | 20.06.2012 | 01.09.2012 | geändert | BO/Abl. 27/2012 |
+| Art. 32 Abs. 8 | 20.06.2012 | 01.09.2012 | geändert | BO/Abl. 27/2012 |
+| Art. 32 Abs. 9 | 20.06.2012 | 01.09.2012 | eingefügt | BO/Abl. 27/2012 |
+| Art. 34 | 20.06.2012 | 01.09.2012 | Titel geändert | BO/Abl. 27/2012 |
+| Titel 3 | 20.06.2012 | 01.09.2012 | geändert | BO/Abl. 27/2012 |
+| Titel 3.1 | 20.06.2012 | 01.09.2012 | eingefügt | BO/Abl. 27/2012 |
+| Art. 37 Abs. 1 | 15.05.2019 | 01.08.2019 | geändert | RO/AGS 2019-047 |
+| Art. 37 Abs. 2 | 15.05.2019 | 01.08.2019 | geändert | RO/AGS 2019-047 |
+| Art. 41 Abs. 1 | 15.05.2019 | 01.08.2019 | geändert | RO/AGS 2019-047 |
+| Art. 43 Abs. 1 | 15.05.2019 | 01.08.2019 | geändert | RO/AGS 2019-047 |
+| Art. 43 Abs. 2 | 20.06.2012 | 01.09.2012 | geändert | BO/Abl. 27/2012 |
+| Art. 43 Abs. 3 | 01.09.2021 | 01.08.2021 | geändert | RO/AGS 2021-113 |
+| Art. 43 Abs. 4 | 20.06.2012 | 01.09.2012 | geändert | BO/Abl. 27/2012 |
+| Art. 43 Abs. 6 | 01.09.2021 | 01.08.2021 | geändert | RO/AGS 2021-113 |
+| Titel 3.2 | 20.06.2012 | 01.09.2012 | geändert | BO/Abl. 27/2012 |
+| Art. 49 Abs. 1 | 15.05.2019 | 01.08.2019 | geändert | RO/AGS 2019-047 |
+| Art. 51 Abs. 3 | 15.05.2019 | 01.08.2019 | geändert | RO/AGS 2019-047 |
+| Art. 52 Abs. 1 | 20.06.2012 | 01.09.2012 | geändert | BO/Abl. 27/2012 |
+| Art. 52 Abs. 2 | 20.06.2012 | 01.09.2012 | aufgehoben | BO/Abl. 27/2012 |
+| Art. 53 Abs. 2 | 20.06.2012 | 01.09.2012 | geändert | BO/Abl. 27/2012 |
+| Art. 53 Abs. 2<sup>bis</sup> | 20.06.2012 | 01.09.2012 | eingefügt | BO/Abl. 27/2012 |
+| Art. 53 Abs. 3 | 15.05.2019 | 01.08.2019 | geändert | RO/AGS 2019-047 |
+| Titel 4 | 20.06.2012 | 01.09.2012 | geändert | BO/Abl. 27/2012 |
+| Art. 56 Abs. 1 | 15.05.2019 | 01.08.2019 | geändert | RO/AGS 2019-047 |
