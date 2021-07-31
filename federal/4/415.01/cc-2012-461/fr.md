@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/461"
 title: "Ordonnance du 23 mai 2012 sur l'encouragement du sport et de l'activité physique (Ordonnance sur l'encouragement du sport, OESp)"
 short: "OESp"
 lang: "fr"
-version: "2020-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/461/20201201/fr/xml/fedlex-data-admin-ch-eli-cc-2012-461-20201201-fr-xml-1.xml"
+version: "2021-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/461/20210801/fr/xml/fedlex-data-admin-ch-eli-cc-2012-461-20210801-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’encouragement du sport et de l’activité physique
 
 (Ordonnance sur l’encouragement du sport, OESp)
 
-du 23 mai 2012 (Etat le 1<sup>er</sup> décembre 2020)
+du 23 mai 2012 (Etat le 1<sup>er</sup> août 2021)
 
 Le Conseil fédéral suisse,
 
@@ -319,18 +319,13 @@ Des subventions supplémentaires peuvent être allouées:
 
 <sup>1</sup> L’OFSPO peut, dans le cadre des crédits alloués, soutenir les organisateurs d’offres J+S avec des subventions spéciales.
 
-<sup>2</sup>
-
-Une subvention spéciale peut être versée:
-
-- a. aux organisateurs d’offres J+S des groupes d’utilisateurs 1 et 2 ainsi qu’aux fédérations sportives nationales du groupe d’utilisateurs 4 qui ont clôturé une offre J+S devant être réalisée entre le 13 mars et le 31 décembre 2020;
-- b. à leur demande, aux organisateurs d’offres J+S du groupe d’utilisateurs 3 qui peuvent attester qu’ils ont planifié au moins un camp J+S devant débuter entre le 13 mars et le 31 décembre 2020.
+<sup>2</sup> Une subvention spéciale peut être versée aux organisateurs d’offres J+S des groupes d’utilisateurs 1, 2 et 3 ainsi qu’aux fédérations sportives nationales du groupe d’utilisateurs 4 qui ont clôturé une offre J+S comportant des activités réalisées entre le 1<sup>er</sup> janvier et le 26 décembre 2021.
 
 <sup>3</sup> La subvention spéciale est calculée sur la base d’un pourcentage des subventions reçues par l’organisateur pour les offres J+S qu’il a clôturées en 2019. Le pourcentage est le même pour tous les organisateurs; il est plafonné à 50 % des subventions reçues en 2019.
 
-<sup>4</sup> Si les organisateurs au sens de l’al. 2, let. b, n’ont clôturé aucune offre J+S en 2019, la subvention spéciale est calculée sur la base des offres clôturées en 2018.
+<sup>4</sup> Pour les organisateurs au sens de l’al. 2 qui n’ont clôturé aucune offre J+S en 2019, la subvention spéciale est calculée sur la base des offres clôturées en 2018.
 
-<sup>5</sup> Les coachs J+S des organisateurs au sens de l’al. 2, let. b doivent adresser leur demande à l’OFSPO d’ici au 31 octobre 2020.
+<sup>5</sup> Pour les organisateurs au sens de l’al. 2 qui ont clôturé une offre J+S pour la première fois en 2020, la subvention spéciale est calculée sur la base des offres clôturées en 2020.
 
 ###### Art. 24 Montant des subventions pour les coachs J+S
 
@@ -1235,7 +1230,7 @@ Le transfert d’acides nucléiques ou de séquences d’acides nucléiques et/o
 [^28]: Introduite par le ch. I de l’O du 20 août 2014, en vigueur depuis le 1er oct. 2014 (RO 2014 2841).
 [^29]: Abrogée par le ch. I de l’O du 15 nov. 2017, avec effet au 1er janv. 2018 (RO 2017 6589).
 [^30]: Abrogé par le ch. I de l’O du 15 nov. 2017, avec effet au 1er janv. 2018 (RO 2017 6589).
-[^31]: Introduit par le ch. I de l’O du 20 mai 2020, en vigueur du 1er juin 2020 au 31 déc. 2021 (RO 2020 1757).
+[^31]: Introduit par le ch. I de l’O du 20 mai 2020 (RO 2020 1757). Nouvelle teneur selon le ch. I de l’O du 30 juin 2021, en vigueur du 1er août 2021 au 31 déc. 2022 (RO 2021 417).
 [^32]: Phrase abrogée par le ch. I de l’O du 15 nov. 2017, avec effet au 1er janv. 2018 (RO 2017 6589).
 [^33]: Introduit par le ch. I de l’O du 3 avr. 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 1513).
 [^34]: Nouvelle teneur selon le ch. I de l’O du 3 avr. 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 1513).
