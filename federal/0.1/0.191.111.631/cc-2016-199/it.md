@@ -4,8 +4,8 @@ sr: "0.191.111.631"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/199"
 title: "Accordo del 3 dicembre 2015 fra il Consiglio federale svizzero e il Governo della Repubblica d'Austria sulla collaborazione in affari consolari (con all.)"
 lang: "it"
-version: "2019-10-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/199/20191015/it/xml/fedlex-data-admin-ch-eli-cc-2016-199-20191015-it-xml-1.xml"
+version: "2021-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/199/20210801/it/xml/fedlex-data-admin-ch-eli-cc-2016-199-20210801-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -17,11 +17,9 @@ Traduzione
 
 Accordo<br>fra il Consiglio federale svizzero e<br>il Governo della Repubblica d’Austria<br>sulla collaborazione in affari consolari
 
-Concluso il 3 dicembre 2015
+Concluso il 3 dicembre 2015 <br>Entrato in vigore mediante scambio di note il 1° aprile 2016
 
-Entrato in vigore mediante scambio di note il 1° aprile 2016
-
-(Stato 15 ottobre 2019)
+(Stato 1° agosto 2021)
 
 Il Consiglio federale svizzero,
 
@@ -224,24 +222,24 @@ Le Parti contraenti valutano la possibilità di cooperare nel settore del rileva
 
 Appendice II
 
-# Elenco dei Paesi ospitanti in cui è assicurato il trasferimento di funzioni consolari
+# Elenco dei paesi ospitanti in cui è assicurato il trasferimento <br>di funzioni consolari
 
 ## A) Preso in carica dall’Austria
 
-|  | Rappresentato dall’Ambasciata | Rappresentato da un CO | Rappresentanza ad hoc/Emergenza |
+|  | Rappresentato dall’Ambasciata | Rappresentato da un CO | Rappresentanza ad hoc/<br>Emergenza |
 |---|---|---|---|
-| Europa |  | Creta (Grecia) Madeira (Portogallo) | Chisinau (Moldavia) |
-| Africa |  | Banjul (Gambia) |  |
+| Europa |  | Creta (Grecia) Madeira (Portogallo) Parikia (Grecia) | Chisinau (Moldavia) |
+| Africa |  | Banjul (Gambia) | São Tomé <br>(São Tomé e Príncipe) |
 | America |  | Scarborough (Tobago) Basseterre (St. Kitts & Nevis) |  |
 
 ## B) Preso in carica dalla Svizzera
 
-|  | Rappresentato dall’Ambasciata | Rappresentato da un CO | Rappresentanza ad hoc/Emergenza |
+|  | Rappresentato dall’Ambasciata | Rappresentato da un CO | Rappresentanza ad hoc/<br>Emergenza |
 |---|---|---|---|
-| Africa | Dar-es-Salaam (Tanzania) | Bissau (Guinea Bissau) Freetown (Sierra Leone) Monrovia (Liberia) |  |
+| Africa | Dar-es-Salaam (Tanzania) | Bissau (Guinea Bissau) Freetown (Sierra Leone) Monrovia (Liberia) | Praia (Cabo Verde) |
 | America |  |  | San José (Costa Rica) Port of Spain (Trinidad) Maracaibo (Venezuela) Caracas (Venezuela) |
 | Asia |  |  | Bali (Indonesia) |
-| Oceania |  | Apia (Samoa) Papeete (Tahiti) Suva (Fiji) | Wellington (Nuova Zelanda) |
+| Oceania |  | Apia (Samoa) Papeete (Thaiti) Suva (Fidji) | Wellington <br>(Nuova Zelanda) |
 
 [^1]: RS 0.191.02
 [^2]: [RU 1980 593]
