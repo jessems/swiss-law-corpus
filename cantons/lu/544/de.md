@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "544"
 title: "Verordnung über die Schul- und Studiengelder sowie die Gebühren an kantonalen Schulen, privaten Berufsfachschulen und den Hochschulen des Kantons Luzern"
 lang: "de"
-version: "2021-02-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/544/versions/3713/show_as_json"
+version: "2021-08-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/544/versions/3779/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9855"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Schul- und Studiengelder sowie die Gebühren an kantonal
 
 (Schulgeldverordnung)
 
-vom 03.03.2015 (Stand 01.02.2021)
+vom 03.03.2015 (Stand 01.08.2021)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -161,9 +161,9 @@ beschliesst:
   -  Lernende ohne Lehrvertrag
 - b. \* Schulbesuch
   -  Lernende mit einem Lehrvertrag
-  -  Lernende ohne Lehrvertrag mit einer Zulassung zum Qualifikationsverfahren und Wohnsitz im Kanton Luzern oder einem Vereinbarungskanton: Fr. 150.– pro Jahreswochenlektion (max. Fr. 1000.– pro Jahr)
+  -  Lernende ohne Lehrvertrag mit einer Zulassung zum Qualifikationsverfahren und Wohnsitz im Kanton Luzern oder einem Vereinbarungskanton:
   -  Lernende des Lehrgangs Allgemeinbildung für Erwachsene mit Wohnsitz im Kanton Luzern und einer Bewilligung der Dienststelle Berufs- und Weiterbildung
-  -  übrige Lernende: nebst einem allfälligen Schulgeld den Betrag pro Semester- oder Jahreswochenlektion der anwendbaren Schulgeldvereinbarung, sofern der zuständige Kanton diese Kosten nicht übernimmt.
+  -  übrige Lernende: Betrag pro Semester- oder Jahreswochenlektion der anwendbaren Schulgeldvereinbarung, sofern der zuständige Kanton diese Kosten nicht übernimmt.
 
 <sup>2</sup> Durch die Berufsfachschulen werden für die Berufsmaturität folgende Schulgelder und Gebühren erhoben: \*
 
@@ -201,8 +201,12 @@ beschliesst:
 
 <sup>1</sup> Der Kostgeld- und Betreuungsbeitrag der Eltern für Lernende, die in kantonalen, kommunalen oder vom Kanton unterstützten privaten Sonderschulen gefördert und betreut werden, beträgt:
 
-- a. für Lernende ohne Hilflosenentschädigung pro Monat
-- b. für Lernende mit Hilflosenentschädigungim Tagesaufenthalt pro Monat
+- a. \* für Lernende ohne Hilflosenentschädigung:
+  -  für Verpflegung und Betreuung am Mittag pro Monat
+  -  für Betreuung nach dem Unterricht in Tagesstrukturen pro Stunde
+- b. \* für Lernende mit Hilflosenentschädigung:
+  -  für Verpflegung und Betreuung am Mittag pro Monat
+  -  für Betreuung nach dem Unterricht in Tagesstrukturen pro Stunde
 
 ###### § 8 Höhere Berufsbildung und Weiterbildung
 
@@ -310,9 +314,7 @@ beschliesst:
 
 # 4 Schlussbestimmungen
 
-###### § 22a \* Übergangsbestimmung der Änderung vom 19. September 2017
-
-<sup>1</sup> Für Lernende, welche die Nachholbildung vor dem 1. August 2018 an einer Berufsfachschule begonnen haben, gilt § 6 Absatz 1b in der Fassung vom 1. August 2017.
+###### § 22a \* …
 
 ###### § 23 Aufhebung eines Erlasses
 
@@ -367,8 +369,11 @@ G 2015 94
 | § 6 Abs. 1, a. | 31.05.2016 | 01.08.2016 | eingefügt | G 2016 90 |
 | § 6 Abs. 1, b. | 31.05.2016 | 01.08.2016 | eingefügt | G 2016 90 |
 | § 6 Abs. 1, b., 2. | 19.09.2017 | 01.08.2018 | geändert | G 2017-095 |
+| § 6 Abs. 1, b., 2. | 18.05.2021 | 01.08.2021 | geändert | G 2021-036 |
 | § 6 Abs. 1, b., 3. | 19.09.2017 | 01.08.2018 | geändert | G 2017-095 |
+| § 6 Abs. 1, b., 3. | 18.05.2021 | 01.08.2021 | geändert | G 2021-036 |
 | § 6 Abs. 1, b., 4. | 19.09.2017 | 01.08.2018 | geändert | G 2017-095 |
+| § 6 Abs. 1, b., 4. | 18.05.2021 | 01.08.2021 | geändert | G 2021-036 |
 | § 6 Abs. 2 | 31.05.2016 | 01.08.2016 | geändert | G 2016 90 |
 | § 6 Abs. 2, a. | 31.05.2016 | 01.08.2016 | geändert | G 2016 90 |
 | § 6 Abs. 2, a., 1. | 31.05.2016 | 01.08.2016 | aufgehoben | G 2016 90 |
@@ -388,6 +393,12 @@ G 2015 94
 | § 6 Abs. 4 | 31.05.2016 | 01.08.2016 | aufgehoben | G 2016 90 |
 | § 6 Abs. 5 | 31.05.2016 | 01.08.2016 | aufgehoben | G 2016 90 |
 | § 6 Abs. 6 | 31.05.2016 | 01.08.2016 | aufgehoben | G 2016 90 |
+| § 7 Abs. 1, a. | 07.04.2020 | 01.08.2021 | geändert | G 2020-030 |
+| § 7 Abs. 1, a., 1. | 07.04.2020 | 01.08.2021 | eingefügt | G 2020-030 |
+| § 7 Abs. 1, a., 2. | 07.04.2020 | 01.08.2021 | eingefügt | G 2020-030 |
+| § 7 Abs. 1, b. | 07.04.2020 | 01.08.2021 | geändert | G 2020-030 |
+| § 7 Abs. 1, b., 1. | 07.04.2020 | 01.08.2021 | eingefügt | G 2020-030 |
+| § 7 Abs. 1, b., 2. | 07.04.2020 | 01.08.2021 | eingefügt | G 2020-030 |
 | § 8 Abs. 2 | 25.08.2020 | 01.09.2020 | eingefügt | G 2020-069 |
 | § 10 Abs. 1, a., 3.<sup>bis</sup> | 07.04.2020 | 01.08.2020 | eingefügt | G 2020-030 |
 | § 10 Abs. 1, c.<sup>bis</sup> | 13.03.2018 | 01.08.2018 | eingefügt | G 2018-021 |
@@ -401,6 +412,7 @@ G 2015 94
 | § 20 Abs. 1 | 13.03.2018 | 01.08.2018 | geändert | G 2018-021 |
 | § 20 Abs. 1 | 10.03.2020 | 01.08.2020 | geändert | G 2020-017 |
 | § 22a | 19.09.2017 | 01.08.2018 | eingefügt | G 2017-095 |
+| § 22a | 18.05.2021 | 01.08.2021 | aufgehoben | G 2021-036 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -476,9 +488,19 @@ G 2015 94
 | 10.03.2020 | 01.08.2020 | § 14a | aufgehoben | G 2020-017 |
 | 10.03.2020 | 01.08.2020 | § 19 Abs. 1 | geändert | G 2020-017 |
 | 10.03.2020 | 01.08.2020 | § 20 Abs. 1 | geändert | G 2020-017 |
+| 07.04.2020 | 01.08.2021 | § 7 Abs. 1, a. | geändert | G 2020-030 |
+| 07.04.2020 | 01.08.2021 | § 7 Abs. 1, a., 1. | eingefügt | G 2020-030 |
+| 07.04.2020 | 01.08.2021 | § 7 Abs. 1, a., 2. | eingefügt | G 2020-030 |
+| 07.04.2020 | 01.08.2021 | § 7 Abs. 1, b. | geändert | G 2020-030 |
+| 07.04.2020 | 01.08.2021 | § 7 Abs. 1, b., 1. | eingefügt | G 2020-030 |
+| 07.04.2020 | 01.08.2021 | § 7 Abs. 1, b., 2. | eingefügt | G 2020-030 |
 | 07.04.2020 | 01.08.2020 | § 10 Abs. 1, a., 3.<sup>bis</sup> | eingefügt | G 2020-030 |
 | 25.08.2020 | 01.09.2020 | § 8 Abs. 2 | eingefügt | G 2020-069 |
 | 22.01.2021 | 01.02.2021 | § 2 Abs. 3<sup>ter</sup> | eingefügt | G 2021-011 |
+| 18.05.2021 | 01.08.2021 | § 6 Abs. 1, b., 2. | geändert | G 2021-036 |
+| 18.05.2021 | 01.08.2021 | § 6 Abs. 1, b., 3. | geändert | G 2021-036 |
+| 18.05.2021 | 01.08.2021 | § 6 Abs. 1, b., 4. | geändert | G 2021-036 |
+| 18.05.2021 | 01.08.2021 | § 22a | aufgehoben | G 2021-036 |
 
 [^1]: SRL Nr. 680
 [^2]: SRL Nr. 400a
