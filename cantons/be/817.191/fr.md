@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "817.191"
 title: "Fleischkontrollverordnung"
 lang: "fr"
-version: "2021-04-01"
-source: "https://www.lexfind.ch/tolv/201990/fr"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/253503/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20085"
 format: "pdf"
 ---
@@ -15,11 +15,11 @@ format: "pdf"
 
 Ordonnance
 sur le contrôle des viandes (OCoV)
-du 23.10.1996 (état au 01.04.2021)
+du 23.10.1996 (état au 01.08.2021)
 
 Le Conseil-exécutif du canton de Berne,
-vu les articles 47, 50 et 69 de la loi fédérale du 20 juin 2014 sur les denrées alimentaires et les objets usuels (loi sur les denrées alimentaires, LDAI) 1), l'article
-42 de l’ordonnance fédérale du 16 décembre 2016 concernant l’abattage d’animaux et le contrôle des viandes (OAbCV) 2) et l’article 188, alinéa 1 de l’ordonnance fédérale du 23 avril 2008 sur la protection des animaux (OPAn) 3),
+vu les articles 47, 50 et 69 de la loi fédérale du 20 juin 2014 sur les denrées alimentaires et les objets usuels (loi sur les denrées alimentaires, LDAI)1), l'article
+42 de l’ordonnance fédérale du 16 décembre 2016 concernant l’abattage d’animaux et le contrôle des viandes (OAbCV)2) et l’article 188, alinéa 1 de l’ordonnance fédérale du 23 avril 2008 sur la protection des animaux (OPAn)3),
 sur proposition de la Direction de l’économie publique, *
 arrête:
 
@@ -31,14 +31,14 @@ bétail de boucherie et des viandes dans les abattoirs et les établissements
 de traitement du gibier. *
 
 2 Organisation
-Art. 2
-Surveillance et coordination
+Art. 2 Surveillance et coordination
 1
 L'Office des affaires vétérinaires exécute les dispositions de la législation sur
 les denrées alimentaires relevant du champ d'application de la présente ordonnance. *
 2
 
-L'Office des affaires vétérinaires, le Laboratoire cantonal et l'Office du médecin cantonal coordonnent leur activité d'exécution. *
+Le Service vétérinaire cantonal, le Laboratoire cantonal et l'Office de la santé
+coordonnent leur activité d'exécution. *
 3
 
 Pour des tâches de contrôle spéciales, il peut être fait appel à la collaboration
@@ -60,44 +60,30 @@ RS 455.1
 4
 
 Le Laboratoire cantonal ou d'autres laboratoires appropriés effectuent les
-analyses chimiques et microbiologiques.
-Art. 3
-
-Organes de contrôle
+analyses chimiques et microbiologiques. *
+Art. 3 Organes de contrôle
 1. Vétérinaire cantonal(e)
 1
-Le ou la vétérinaire cantonal(e) est l’organe de contrôle dirigeant. Lui sont subordonnés les vétérinaires officiels selon l’article 53 OAbCV, les vétérinaires officiellement chargés de l’inspection du bétail de boucherie et des viandes selon
-l’article 5 de l’ordonnance fédérale du 16 novembre 2011 concernant la formation de base, la formation qualifiante et la formation continue des personnes
-travaillant dans le secteur vétérinaire public1), ainsi que les auxiliaires officiels
+Le ou la vétérinaire cantonal(e) est l’organe de contrôle dirigeant. Lui sont subordonnés les vétérinaires officiels selon l’article 53 OAbCV, les vétérinaires
+officiellement chargés de l’inspection du bétail de boucherie et des viandes selon l’article 5 de l’ordonnance fédérale du 16 novembre 2011 concernant la formation de base, la formation qualifiante et la formation continue des personnes
+travaillant dans le secteur vétérinaire public4), ainsi que les auxiliaires officiels
 affectés au contrôle des animaux avant l’abattage et au contrôle des viandes
 selon l’article 54 OAbCV. *
 2
 
 Le ou la vétérinaire cantonal(e) dirige l'Office des affaires vétérinaires et assume notamment les tâches et les fonctions suivantes: *
-a*
+a * autorisation pour abattoirs et établissements de traitement du gibier,
 b
-c*
-d*
-
-e*
-f*
-
-autorisation pour abattoirs et établissements de traitement du gibier,
 décision et coordination d'inspections, de prélèvements d'échantillons et
 d'analyses confiés aux organes de contrôle,
-décision de mesures selon les articles 34 à 37 LDAl 2),
-formation de base, formation qualifiante, formation continue et examen
+c * décision de mesures selon les articles 34 à 37 LDAl5),
+d * formation de base, formation qualifiante, formation continue et examen
 des organes de contrôle, dans la mesure où ce n’est pas l’Office fédéral
 de la sécurité alimentaire et des affaires vétérinaires (OSAV) qui est compétent,
-information de la population selon l'article 54 LDAl,
-…
-
-Art. 4 *
-Art. 5 *
-
-…
-
-2. Organes chargés de l’inspection du bétail de boucherie et des
+e * information de la population selon l'article 54 LDAl,
+f* …
+Art. 4 * …
+Art. 5 * 2. Organes chargés de l’inspection du bétail de boucherie et des
 viandes *
 1
 Afin d'assurer l’inspection du bétail de boucherie et des viandes, l'Office des
@@ -105,8 +91,8 @@ affaires vétérinaires fixe pour chaque abattoir et établissement de traitemen
 gibier l’effectif nécessaire de vétérinaires officiels et d’auxiliaires officiels affectés au contrôle des animaux avant l’abattage et au contrôle des viandes ainsi
 que de suppléants et suppléantes. Il définit leur cahier des charges. *
 
-1)
-2)
+4)
+5)
 
 RS 916.402
 RS 817.0
@@ -147,22 +133,18 @@ agréés pour la formation pratique. *
 Art. 9
 1
 L'exploitant ou l'exploitante de l'abattoir évalue le poids mort net conformément aux dispositions de l'ordonnance fédérale du DEFR du 7 avril 2017 sur le
-pesage des animaux abattus (OPAAb)1). *
+pesage des animaux abattus (OPAAb)6). *
 2
 
 …*
 
 5…*
-Art. 10 *
-
-…
+Art. 10 * …
 
 6 Compensation des charges et voies de droit *
-Art. 11 *
+Art. 11 * … *
 
-1)
-
-…*
+6)
 
 RS 916.341.1
 
@@ -170,16 +152,16 @@ RS 916.341.1
 
 4
 
-Art. 11a * Compensation des charges
+Art. 11a *
+Compensation des charges
 1
 Les coûts non couverts de l’inspection du bétail de boucherie et des viandes,
 ainsi que les coûts de formation, d’équipement et d’infrastructure pour la mise
 en place du contrôle cantonal des viandes d’un montant total annuel de 580
 000 francs sont portés à la compensation des charges, en vertu de l’article 22
 de la loi du 27 novembre 2000 sur la péréquation financière et la compensation
-des charges (LPFC)1).
-Art. 12
-Voies de droit
+des charges (LPFC)7).
+Art. 12 Voies de droit
 1
 Les décisions des vétérinaires officiels ou des vétérinaires officiellement chargés de l’inspection du bétail de boucherie et des viandes relatives aux mesures
 et aux certificats de conformité prévus par la LDAI peuvent être attaquées par
@@ -195,13 +177,10 @@ Les délais d’opposition et de recours sont régis par la LDAl. *
 4
 
 Pour le reste, la procédure de recours est régie par la loi du 23 mai 1989 sur
-la procédure et la juridiction administratives (LPJA) 2). *
-Art. 13
+la procédure et la juridiction administratives (LPJA)8). *
+Art. 13 Poursuites pénales
 1
 …*
-
-Poursuites pénales
-
 2
 
 L'Office des affaires vétérinaires dénonce à l'autorité de poursuite pénale les
@@ -209,21 +188,17 @@ infractions aux dispositions du droit régissant les denrées alimentaires. Dans
 les cas d’infraction de peu de gravité, les organes de contrôle peuvent renoncer à dénoncer l’acte. *
 
 7 Dispositions transitoire et finales
-Art. 14 *
-
-…
-
-Art. 15
-Modification de textes législatifs
+Art. 14 * …
+Art. 15 Modification de textes législatifs
 1
 Les textes législatifs suivants sont modifiés:
 1.
-1)
-2)
-3)
+7)
+8)
+9)
 
 Ordonnance du 21 septembre 1994 portant introduction de la loi fédérale
-sur les denrées alimentaires3):
+sur les denrées alimentaires9):
 RSB 631.1
 RSB 155.21
 RSB 817.0
@@ -235,22 +210,20 @@ RSB 817.0
 2.
 
 Ordonnance du 25 novembre 1981 d'exécution de la législation fédérale
-sur les épizooties1):
+sur les épizooties10):
 Ordonnance du 24 avril 1985 portant introduction de la législation fédérale
-sur la protection des animaux2):
+sur la protection des animaux11):
 Ordonnance du 22 février 1995 fixant les émoluments de l'administration
-cantonale3):
+cantonale12):
 
 3.
 4.
 
-Art. 16
-Abrogation d'un texte législatif
+Art. 16 Abrogation d'un texte législatif
 1
-L'ordonnance du 2 mai 1958 portant exécution de l'ordonnance fédérale du 11
-octobre 1957 sur le contrôle des viandes est abrogée.
-Art. 17
-Entrée en vigueur
+L'ordonnance du 2 mai 1958 portant exécution de l'ordonnance fédérale du
+11 octobre 1957 sur le contrôle des viandes est abrogée.
+Art. 17 Entrée en vigueur
 1
 La présente ordonnance entre en vigueur le 1er janvier 1997.
 
@@ -274,9 +247,7 @@ qui seraient apparues entre le budget et le compte annuel 2014.
 
 Berne, le 23 octobre 1996
 
-1)
-2)
-3)
+10)
 
 Au nom du Conseil-exécutif,
 le président: Lauri
@@ -284,7 +255,9 @@ le chancelier: Nuspliger
 
 Abrogée par O cantonale du 3. 11. 1999 sur les épizooties; RSB 916.51
 Abrogée par O cantonale du 21. 1. 2009 sur la protection des animaux (OCPA); RSB 916.812
+12)
 RSB 154.21
+11)
 
 817.191
 
@@ -435,11 +408,11 @@ modifié
 modifié
 modifié
 abrogé
-modifié
 titre modifié
+modifié
 abrogé
-titre modifié
 modifié
+titre modifié
 modifié
 modifié
 modifié
@@ -540,6 +513,8 @@ Décision
 17.02.2021
 17.02.2021
 17.02.2021
+30.06.2021
+30.06.2021
 
 817.191
 Entrée en vigueur
@@ -572,6 +547,8 @@ Entrée en vigueur
 01.04.2021
 01.04.2021
 01.04.2021
+01.08.2021
+01.08.2021
 
 Elément
 
@@ -608,6 +585,8 @@ Art. 8 al. 2
 Art. 12 al. 1
 Art. 12 al. 2
 Art. 13 al. 2
+Art. 2 al. 2
+Art. 2 al. 4
 
 modifié
 modifié
@@ -638,6 +617,8 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
 
 18-082
 18-082
@@ -668,6 +649,8 @@ modifié
 21-016
 21-016
 21-016
+21-057
+21-057
 
 817.191
 
@@ -688,6 +671,8 @@ Art. 1 al. 1
 Art. 2 al. 1
 Art. 2 al. 1
 Art. 2 al. 2
+Art. 2 al. 2
+Art. 2 al. 4
 Art. 3 al. 1
 Art. 3 al. 1
 Art. 3 al. 2
@@ -717,8 +702,6 @@ Art. 7 al. 1
 Titre 3
 Art. 8
 Art. 8 al. 1
-Art. 8 al. 2
-Art. 8 al. 2
 
 23.10.1996
 21.10.2009
@@ -730,6 +713,8 @@ Art. 8 al. 2
 22.10.2003
 17.02.2021
 17.02.2021
+30.06.2021
+30.06.2021
 21.10.2009
 14.11.2018
 17.02.2021
@@ -758,8 +743,6 @@ Art. 8 al. 2
 04.07.2012
 21.10.2009
 21.10.2009
-14.11.2018
-04.07.2012
 14.11.2018
 
 Entrée en vigueur
@@ -773,6 +756,8 @@ Entrée en vigueur
 01.01.2004
 01.04.2021
 01.04.2021
+01.08.2021
+01.08.2021
 01.01.2010
 01.01.2019
 01.04.2021
@@ -801,8 +786,6 @@ Entrée en vigueur
 01.01.2013
 01.01.2010
 01.01.2010
-01.01.2019
-01.01.2013
 01.01.2019
 
 Modification
@@ -829,6 +812,8 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
 abrogé
 abrogé
 titre modifié
@@ -845,8 +830,6 @@ abrogé
 modifié
 titre modifié
 abrogé
-modifié
-modifié
 modifié
 modifié
 modifié
@@ -861,6 +844,8 @@ modifié
 03-97
 21-016
 21-016
+21-057
+21-057
 09-125
 18-082
 21-016
@@ -889,8 +874,6 @@ modifié
 12-60
 09-125
 09-125
-18-082
-12-60
 18-082
 
 9
@@ -901,6 +884,8 @@ Elément
 
 Décision
 
+Art. 8 al. 2
+Art. 8 al. 2
 Art. 8 al. 2
 Art. 8 al. 3
 Art. 9 al. 1
@@ -931,6 +916,8 @@ Art. T1-1
 Titre T2
 Art. T2-1
 
+04.07.2012
+14.11.2018
 17.02.2021
 04.07.2012
 14.11.2018
@@ -962,6 +949,8 @@ Art. T2-1
 04.07.2012
 
 Entrée en vigueur
+01.01.2013
+01.01.2019
 01.04.2021
 01.01.2013
 01.01.2019
@@ -997,6 +986,8 @@ Modification
 Référence ROB
 
 modifié
+modifié
+modifié
 abrogé
 modifié
 modifié
@@ -1026,6 +1017,8 @@ introduit
 introduit
 introduit
 
+12-60
+18-082
 21-016
 12-60
 18-082
