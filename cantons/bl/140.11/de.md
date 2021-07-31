@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "140.11"
 title: "Verordnung zum Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192564/de"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/207893/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3700"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ zum Regierungs- und Verwaltungsorganisationsgesetz
 Basel-Landschaft (Regierungs- und
 Verwaltungsorganisationsverordnung Basel-Landschaft,
 RVOV BL)
-Vom 19. Dezember 2017 (Stand 1. Januar 2021)
+Vom 19. Dezember 2017 (Stand 1. August 2021)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 24 des Gesetzes vom 28. September 20171) über die Organisation des Regierungsrats und der Verwaltung des Kantons Basel-Landschaft (Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft, RVOG BL),
@@ -157,13 +157,9 @@ Amt für Kultur;
 e.
 Amt für Volksschulen;
 f. * Dienststelle Berufsbildung, Mittelschulen und Hochschulen;
-g.
-Fachstelle Erwachsenenbildung;
-h.
-Schulpsychologischer Dienst;
-*
-i.
-…
+g. * …
+h. * …
+i. * …
 j.
 Sportamt.
 § 9
@@ -480,6 +476,26 @@ aufgehoben
 
 GS 2020.092
 
+29.06.2021
+
+01.08.2021
+
+§ 8 Abs. 1, lit. g.
+
+aufgehoben
+
+GS 2021.062
+
+29.06.2021
+
+01.08.2021
+
+§ 8 Abs. 1, lit. h.
+
+aufgehoben
+
+GS 2021.062
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2017.086
@@ -578,6 +594,26 @@ GS 2018.026
 geändert
 
 GS 2018.026
+
+§ 8 Abs. 1, lit. g.
+
+29.06.2021
+
+01.08.2021
+
+aufgehoben
+
+GS 2021.062
+
+§ 8 Abs. 1, lit. h.
+
+29.06.2021
+
+01.08.2021
+
+aufgehoben
+
+GS 2021.062
 
 § 8 Abs. 1, lit. i.
 
