@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/460"
 title: "Verordnung vom 27. Mai 2020 über den Vollzug der Lebensmittelgesetzgebung (LMVV)"
 short: "LMVV"
 lang: "de"
-version: "2020-07-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/460/20200714/de/xml/fedlex-data-admin-ch-eli-cc-2020-460-20200714-de-xml-1.xml"
+version: "2021-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/460/20210801/de/xml/fedlex-data-admin-ch-eli-cc-2020-460-20210801-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über den Vollzug der Lebensmittelgesetzgebung
 
 (LMVV)
 
-vom 27. Mai 2020 (Stand am 14. Juli 2020)
+vom 27. Mai 2020 (Stand am 1. August 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -1428,7 +1428,7 @@ Anhang 2
 
 # Lebensmittel nicht tierischer Herkunft aus bestimmten Ländern, die vorübergehend verstärkten amtlichen Kontrollen nach den Artikeln 37−43 unterliegen
 
-- 1. Sämtliche Lebensmittel, die im Anhang I der Durchführungsverordnung (EU) 2019/1793[^47] aufgeführt sind.
+- 1. Sämtliche Lebensmittel, die in Anhang I der Durchführungsverordnung (EU) 2019/1793[^47] aufgeführt sind.
 - 2. Probenahme und Analytik richtet sich nach Anhang III der Durchführungsverordnung, falls in Anhang I der Durchführungsverordnung darauf verwiesen wird.
 
 Anhang 3
@@ -1640,7 +1640,7 @@ Anhang 9
 [^44]: SR 817.02
 [^45]: [AS 2017 359, 2018 1251]
 [^46]: Die Änderungen können unter AS 2020 2465 konsultiert werden.
-[^47]: Durchführungsverordnung (EU) 2019/1793 vom 22. Oktober 2019 über die vorübergehende Verstärkung der amtlichen Kontrollen und über Sofortmassnahmen beim Eingang bestimmter Waren aus bestimmten Drittländern in die Union zur Durchführung der Verordnungen (EU) 2017/625 und (EG) Nr. 178/2002 des Europäischen Parlaments und des Rates und zur Aufhebung der Verordnungen (EG) Nr. 669/2009, (EU) Nr. 884/2014, (EU) 2015/175, (EU) 2017/186 und (EU) 2018/1660 der Kommission, ABl. L 277 vom 29.10.2019, S. 89.
+[^47]: Durchführungsverordnung (EU) 2019/1793 vom 22. Oktober 2019 über die vorübergehende Verstärkung der amtlichen Kontrollen und über Sofortmassnahmen beim Eingang bestimmter Waren aus bestimmten Drittländern in die Union zur Durchführung der Verordnungen (EU) 2017/625 und (EG) Nr. 178/2002 des Europäischen Parlaments und des Rates und zur Aufhebung der Verordnungen (EG) Nr. 669/2009, (EU) Nr. 884/2014, (EU) 2015/175, (EU) 2017/186 und (EU) 2018/1660 der Kommission, ABl. L 277 vom 29.10.2019, S. 89; zuletzt geändert durch die Durchführungsverordnung (EU) 2021/608, ABl. L 129 vom 15.04.2021, S. 119.
 [^48]: Siehe Fussnote zu Anhang 2.
 [^49]: SR 817.02
 [^50]: Verordnung (EG) Nr. 1882/2006 der Kommission vom 19. Dezember 2006 zur Festlegung der Probenahmeverfahren und Analysemethoden für die amtliche Kontrolle des Nitratgehalts von bestimmten Lebensmitteln, ABl. L 364 vom 20.12.2006, S. 25.

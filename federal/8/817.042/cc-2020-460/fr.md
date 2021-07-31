@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/460"
 title: "Ordonnance du 27 mai 2020 sur l'exécution de la législation sur les denrées alimentaires (OELDAl)"
 short: "OELDAl"
 lang: "fr"
-version: "2020-07-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/460/20200714/fr/xml/fedlex-data-admin-ch-eli-cc-2020-460-20200714-fr-xml-1.xml"
+version: "2021-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/460/20210801/fr/xml/fedlex-data-admin-ch-eli-cc-2020-460-20210801-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’exécution de la législation sur les denrées alimentaire
 
 (OELDAl)
 
-du 27 mai 2020 (Etat le 14 juillet 2020)
+du 27 mai 2020 (Etat le 1<sup>er</sup> août 2021)
 
 Le Conseil fédéral suisse,
 
@@ -1641,7 +1641,7 @@ Annexe 9
 [^44]: RS 817.02
 [^45]: [RO 2017 359, 2018 1251]
 [^46]: Les mod. peuvent être consultées au RO 2020 2465.
-[^47]: Règlement d’exécution (UE) 2019/1793 de la Commission du 22 octobre 2019 relatif au renforcement temporaire des contrôles officiels et aux mesures d’urgence régissant l’entrée dans l’Union de certains biens provenant de certains pays tiers, mettant en œuvre les règlements (UE) 2017/625 et (CE) n° 178/2002 du Parlement européen et du Conseil et abrogeant les règlements (CE) n° 669/2009, (UE) n° 884/2014, (UE) 2015/175, (UE) 2017/186 et (UE) 2018/1660 de la Commission, JO L 277 du 29.10.2019, p. 89
+[^47]: Règlement d’exécution (UE) 2019/1793 de la Commission du 22 octobre 2019 relatif au renforcement temporaire des contrôles officiels et aux mesures d’urgence régissant l’entrée dans l’Union de certains biens provenant de certains pays tiers, mettant en œuvre les règlements (UE) 2017/625 et (CE) no 178/2002 du Parlement européen et du Conseil et abrogeant les règlements (CE) no 669/2009, (UE) no 884/2014, (UE) 2015/175, (UE) 2017/186 et (UE) 2018/1660 de la Commission, JO L 277 du 29.10.2019, p. 89; modifié en dernier lieu par le règlement d’exécution (UE) 2021/608, JO L 129 du 15.4.2021, p. 119.
 [^48]: Cf. note de bas de page relative à l’annexe 2.
 [^49]: RS 817.02
 [^50]: Règlement (CE) n° 1882/2006 de la Commission du 19 décembre 2006 portant fixation des méthodes de prélèvement et d’analyse d’échantillons utilisées pour le contrôle officiel des teneurs en nitrates de certaines denrées alimentaires, JO L 364 du 20.12.2006, p. 25
