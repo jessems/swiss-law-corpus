@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/853"
 title: "Loi fédérale du 19 juin 2015 sur les infrastructures des marchés financiers et le comportement sur le marché en matière de négociation de valeurs mobilières et de dérivés (Loi sur l'infrastructure des marchés financiers, LIMF)"
 short: "LIMF"
 lang: "fr"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/853/20200101/fr/xml/fedlex-data-admin-ch-eli-cc-2015-853-20200101-fr-xml-4.xml"
+version: "2021-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/853/20210801/fr/xml/fedlex-data-admin-ch-eli-cc-2015-853-20210801-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur les infrastructures des marchés financiers et le comporte
 
 (Loi sur l’infrastructure des marchés financiers, LIMF)
 
-du 19 juin 2015 (État le 1<sup>er</sup> janvier 2020)
+du 19 juin 2015 (État le 1<sup>er</sup> août 2021)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -43,8 +43,13 @@ Au sens de la présente loi, on entend par:
   - 3. une contrepartie centrale (art. 48),
   - 4. un dépositaire central (art. 61),
   - 5. un référentiel central (art. 74),
+  - 5*a*.[^4] un système de négociation pour les valeurs mobilières fondées sur la technologie des registres distribués (système de négociation fondé sur la TRD; art. 73*a*),
   - 6. un système de paiement (art. 81);
-- b. *valeurs mobilières:* les papiers-valeurs, les droits-valeurs, les dérivés et les titres intermédiés standardisés susceptibles d’être diffusés en grand nombre sur le marché;
+- b.[^5] *valeurs mobilières:* les papiers-valeurs, les droits-valeurs (en particulier les droits-valeurs simples au sens de l’art. 973*c* du code des obligations (CO)[^6] et les droits-valeurs inscrits au sens de l’art. 973*d* CO), les dérivés et les titres intermédiés qui sont standardisés et susceptibles d’être diffusés en grand nombre sur le marché;
+- b<sup>bis</sup>.[^7]
+  *valeurs mobilières fondées sur la technologie des registres distribués (TRD):* les valeurs mobilières sous forme:
+  - 1. de droits-valeurs inscrits (art. 973*d* CO), ou
+  - 2. d’autres droits-valeurs qui sont détenus dans des registres électroniques distribués et qui, au moyen de procédés techniques, donnent aux créanciers, mais non au débiteur, le pouvoir de disposer de leurs droits;
 - c. *dérivés ou opérations sur dérivés:* les contrats financiers dont la valeur fluctue en fonction d’un ou de plusieurs actifs sous-jacents et qui ne sont pas des opérations de caisse;
 - d. *participant:* toute personne qui recourt directement aux services d’une infrastructure des marchés financiers;
 - e*.* *participant indirect:*toute personne qui recourt indirectement aux services d’une infrastructure des marchés financiers, par l’intermédiaire d’un participant;
@@ -57,7 +62,7 @@ Au sens de la présente loi, on entend par:
   - 4. l’appariement et la confirmation des paiements et des transferts de valeurs mobilières à effectuer;
 - h. *règlement (settlement):* la réalisation des obligations acceptées lors de la conclusion du contrat, notamment par le versement d’espèces ou le transfert de valeurs mobilières;
 - i. *offre publique d’acquisition:* toute offre d’achat ou d’échange présentée publiquement aux détenteurs d’actions, de bons de participation, de bons de jouissance ou d’autres titres de participation (titres de participation);
-- j. *information d’initié:* toute information confidentielle dont la divulgation est susceptible d’influencer notablement le cours de valeurs mobilières admises à la négociation sur une plate-forme de négociation en Suisse.
+- j.[^8] *information d’initié:*toute information confidentielle dont la divulgation est susceptible d’influencer notablement le cours de valeurs mobilières admises à la négociation sur une plate-forme de négociation ou auprès d’un système de négociation fondé sur la TRD ayant son siège en Suisse.
 
 ###### Art. 3 Sociétés mères et sociétés du groupe significatives
 
@@ -130,7 +135,7 @@ En plus des conditions fixées à l’art. 5, les infrastructures des marchés f
 
 <sup>1</sup> Une personne morale ne peut exploiter qu’une seule infrastructure des marchés financiers. Est exceptée de cette règle l’exploitation d’un système multilatéral de négociation par une bourse.
 
-<sup>2</sup> La fourniture de services auxiliaires soumis à autorisation ou à approbation en vertu des lois sur les marchés financiers visées à l’art. 1 de la loi du 22 juin 2007 sur la surveillance des marchés financiers[^4] (lois sur les marchés financiers) doit être autorisée ou approuvée par la FINMA et satisfaire aux conditions d’autorisation complémentaires.
+<sup>2</sup> La fourniture de services auxiliaires soumis à autorisation ou à approbation en vertu des lois sur les marchés financiers visées à l’art. 1 de la loi du 22 juin 2007 sur la surveillance des marchés financiers[^9] (lois sur les marchés financiers) doit être autorisée ou approuvée par la FINMA et satisfaire aux conditions d’autorisation complémentaires.
 
 <sup>3</sup> Lorsque la fourniture de services auxiliaires non soumis à autorisation ou à approbation en vertu des lois sur les marchés financiers augmente les risques de l’infrastructure des marchés financiers, la FINMA peut exiger la mise en place de mesures organisationnelles ou la constitution de fonds propres supplémentaires et de liquidités suffisantes.
 
@@ -178,13 +183,13 @@ Deux ou plusieurs entreprises constituent un groupe financier au sens de la pré
 - b. elles sont principalement actives dans le domaine financier;
 - c. elles forment une unité économique ou d’autres circonstances laissent supposer qu’une ou plusieurs des entreprises sous surveillance individuelle sont de fait ou juridiquement tenues de prêter assistance à des sociétés du groupe.
 
-<sup>3</sup> Les dispositions de la loi du 8 novembre 1934 sur les banques[^5] relatives aux groupes financiers sont applicables par analogie.
+<sup>3</sup> Les dispositions de la loi du 8 novembre 1934 sur les banques[^10] relatives aux groupes financiers sont applicables par analogie.
 
 ###### Art. 16 Protection contre la confusion et la tromperie
 
 <sup>1</sup> La dénomination de l’infrastructure des marchés financiers ne doit pas prêter à confusion ni induire en erreur.
 
-<sup>2</sup> Les dénominations «bourse», «système multilatéral de négociation», «Multilateral Trading Facility», «MTF», «contrepartie centrale», «Central Counterparty», «CCP», «système de règlement des opérations sur valeurs mobilières», «Securities Settlement System», «SSS», «dépositaire central», «Central Securities Depository», «CSD», «référentiel central», «Trade Repository» et «TR» ne doivent désigner, dans le contexte de la fourniture de services financiers, que les infrastructures des marchés financiers correspondantes soumises à la présente loi.
+<sup>2</sup> Les dénominations «bourse», «système multilatéral de négociation», «Multilateral Trading Facility», «MTF», «contrepartie centrale», «Central Counterparty», «CCP», «système de règlement des opérations sur valeurs mobilières», «Securities Settlement System», «SSS», «dépositaire central», «Central Securities Depository», «CSD», «référentiel central», «Trade Repository», «TR», «système de négociation fondé sur la TRD», «DLT Trading System», «DLT Trading Facility» et «DLT Exchange» ne doivent désigner, dans le contexte de la fourniture de services financiers, que les infrastructures des marchés financiers correspondantes soumises à la présente loi.[^11]
 
 ###### Art. 17 Activités à l’étranger
 
@@ -230,7 +235,7 @@ L’infrastructure des marchés financiers publie à intervalles réguliers tout
 
 <sup>1</sup>
 
-Une contrepartie centrale, un dépositaire central ou un système de paiement est d’importance systémique s’il remplit l’une des conditions suivantes:
+Une contrepartie centrale, un dépositaire central, un système de paiement ou un système de négociation fondé sur la TRD qui offre des services dans le domaine de la conservation centralisée, de la compensation ou du règlement est d’importance systémique s’il remplit l’une des conditions suivantes:[^12]
 
 - a. sa non-disponibilité, découlant en particulier de problèmes techniques ou opérationnels ou de difficultés financières, peut causer de lourdes pertes ou de graves problèmes de liquidités ou opérationnels à des intermédiaires financiers ou à d’autres infrastructures des marchés financiers, ou provoquer des perturbations graves sur les marchés financiers;
 - b. des difficultés de paiement ou de livraison chez certains de ses participants peuvent se répercuter sur d’autres participants ou sur des infrastructures des marchés financiers liées, et peuvent causer à ceux-ci de lourdes pertes ou de graves problèmes de liquidités ou opérationnels, ou provoquer des perturbations graves sur les marchés financiers.
@@ -252,10 +257,10 @@ Un processus opérationnel d’une infrastructure des marchés financiers visée
 
 <sup>4</sup>
 
-La BNS peut, après avoir consulté la FINMA, libérer de l’obligation de satisfaire aux exigences spéciales des infrastructures des marchés financiers d’importance systémique dont le siège se trouve à l’étranger et qui sont soumises à sa propre surveillance en vertu de l’art. 19, al. 2, de la loi du 3 octobre 2003 sur la Banque nationale (LBN)[^6]:
+La BNS peut, après avoir consulté la FINMA, libérer de l’obligation de satisfaire aux exigences spéciales des infrastructures des marchés financiers d’importance systémique dont le siège se trouve à l’étranger et qui sont soumises à sa propre surveillance en vertu de l’art. 19, al. 2, de la loi du 3 octobre 2003 sur la Banque nationale (LBN)[^13]:
 
 - a. si elles sont soumises à une surveillance équivalente à l’étranger, et
-- b. si les autorités de surveillance compétentes collaborent avec la BNS conformément à l’art. 21, al. 2, LBN[^7].
+- b. si les autorités de surveillance compétentes collaborent avec la BNS conformément à l’art. 21, al. 2, LBN[^14].
 
 ###### Art. 24 Plan de stabilisation et plan de liquidation
 
@@ -271,7 +276,7 @@ La BNS peut, après avoir consulté la FINMA, libérer de l’obligation de sati
 
 ###### Art. 25
 
-<sup>1</sup> La FINMA informe la BNS des demandes d’autorisation déposées par des contreparties centrales, des dépositaires centraux et des exploitants de systèmes de paiement.
+<sup>1</sup> La FINMA informe la BNS des demandes d’autorisation déposées par des contreparties centrales, des dépositaires centraux, des exploitants de systèmes de paiement et des systèmes de négociation fondés sur la TRD qui offrent des services dans le domaine de la conservation centralisée, de la compensation ou du règlement.[^15]
 
 <sup>2</sup> Après avoir consulté la FINMA, la BNS désigne par voie décisionnelle les infrastructures des marchés financiers d’importance systémique et leurs processus opérationnels d’importance systémique au sens de l’art. 22. Elle précise de surcroît par voie décisionnelle à quelles exigences spéciales au sens de l’art. 23 chacune des infrastructures des marchés financiers d’importance systémique doit satisfaire et vérifie si celles-ci les respectent.
 
@@ -376,8 +381,8 @@ Les organes de surveillance suisses de la négociation peuvent convenir d’un �
 
 Peuvent être admis en tant que participants à une bourse ou à un système multilatéral de négociation:
 
-- a.[^8] les maisons de titres au sens de l’art. 41 de la loi fédérale du 15 juin 2018 sur les établissements financiers (LEFin)[^9];
-- b. d’autres assujettis à la surveillance de la FINMA au sens de l’art. 3 de la loi du 22 juin 2007 sur la surveillance des marchés financiers (LFINMA)[^10], pour autant que la plate-forme de négociation garantisse qu’ils remplissent des conditions techniques et opérationnelles équivalentes à celles des maisons de titres[^11];
+- a.[^16] les maisons de titres au sens de l’art. 41 de la loi fédérale du 15 juin 2018 sur les établissements financiers (LEFin)[^17];
+- b. d’autres assujettis à la surveillance de la FINMA au sens de l’art. 3 de la loi du 22 juin 2007 sur la surveillance des marchés financiers (LFINMA)[^18], pour autant que la plate-forme de négociation garantisse qu’ils remplissent des conditions techniques et opérationnelles équivalentes à celles des maisons de titres[^19];
 - c. les participants étrangers autorisés par la FINMA conformément à l’art. 40;
 - d. la BNS.
 
@@ -389,22 +394,22 @@ Peuvent être admis en tant que participants à une bourse ou à un système mul
 
 Le règlement tient compte des normes internationales reconnues et contient en particulier des prescriptions sur:
 
-- a.[^12] les exigences régissant les valeurs mobilières et les émetteurs, ainsi que les obligations de l’émetteur, de son mandataire et des tiers en matière de cotation ou d’admission des valeurs mobilières à la négociation;
+- a.[^20] les exigences régissant les valeurs mobilières et les émetteurs, ainsi que les obligations de l’émetteur, de son mandataire et des tiers en matière de cotation ou d’admission des valeurs mobilières à la négociation;
 - b. la publication des informations à fournir aux investisseurs pour leur permettre d’apprécier les caractéristiques des valeurs mobilières et la qualité de l’émetteur;
 - c. les obligations de l’émetteur, de ses mandataires et de tiers pour toute la durée de la cotation ou de l’admission des valeurs mobilières à la négociation;
-- d. l’obligation, concernant l’admission de titres de participation et d’emprunts par obligations, de respecter les art. 7 et 8[^13] de la loi du 16 décembre 2005 sur la surveillance de la révision (LSR)[^14].
+- d. l’obligation, concernant l’admission de titres de participation et d’emprunts par obligations, de respecter les art. 7 et 8[^21] de la loi du 16 décembre 2005 sur la surveillance de la révision (LSR)[^22].
 
-<sup>2bis</sup> L’obligation de publier un prospectus est régie exclusivement par les art. 35 à 57 de la loi fédérale du 15 juin 2018 sur les services financiers[^15].[^16]
+<sup>2bis</sup> L’obligation de publier un prospectus est régie exclusivement par les art. 35 à 57 de la loi fédérale du 15 juin 2018 sur les services financiers[^23].[^24]
 
 <sup>3</sup> La bourse surveille le respect du règlement et prend les sanctions prévues contractuellement en cas d’infraction.
 
 ###### Art. 36 Admission de valeurs mobilières par un système multilatéral de négociation
 
-<sup>1</sup> Le système multilatéral de négociation édicte un règlement sur l’admission des valeurs mobilières à la négociation. Il y détermine en particulier les exigences régissant les valeurs mobilières et les émetteurs ou les tiers en matière d’admission à la négociation.[^17]
+<sup>1</sup> Le système multilatéral de négociation édicte un règlement sur l’admission des valeurs mobilières à la négociation. Il y détermine en particulier les exigences régissant les valeurs mobilières et les émetteurs ou les tiers en matière d’admission à la négociation.[^25]
 
 <sup>2</sup> Il surveille le respect du règlement et prend les sanctions prévues contractuellement en cas d’infraction.
 
-<sup>3</sup> L’obligation de publier un prospectus est régie exclusivement par les art. 35 à 57 de la loi fédérale du 15 juin 2018 sur les services financiers[^18].[^19]
+<sup>3</sup> L’obligation de publier un prospectus est régie exclusivement par les art. 35 à 57 de la loi fédérale du 15 juin 2018 sur les services financiers[^26].[^27]
 
 ###### Art. 37 Instance de recours
 
@@ -491,7 +496,7 @@ On entend par système organisé de négociation toute organisation exerçant:
 
 ###### Art. 43 Obligation d’obtenir une autorisation ou une reconnaissance
 
-<sup>1</sup> Quiconque exploite un système organisé de négociation doit obtenir une autorisation en tant que banque ou maison de titres ou une reconnaissance en tant que plate-forme de négociation.
+<sup>1</sup> Quiconque exploite un système organisé de négociation doit obtenir une autorisation en tant que banque, maison de titre ou système de négociation fondé sur la TRD, ou une reconnaissance en tant que plate-forme de négociation.[^28]
 
 <sup>2</sup>
 
@@ -822,6 +827,107 @@ L’établissement d’accès par liaison en vertu desquels un dépositaire cent
 
 <sup>4</sup> Le participant à un dépositaire central rend publics les coûts et les particularités du niveau de protection conféré par le type de gestion des comptes au sens de l’al. 2.
 
+## Chapitre 4a[^29] Systèmes de négociation fondés sur la TRD
+
+###### Art. 73a Définitions
+
+<sup>1</sup>
+
+Est réputée système de négociation fondé sur la TRD une organisation exploitée à titre professionnel destinée à la négociation multilatérale de valeurs mobilières fondées sur la TRD, visant l’échange simultané d’offres entre plusieurs participants ainsi que la conclusion de contrats selon des règles non discrétionnaires, et remplissant au moins une des conditions suivantes:
+
+- a. elle admet les participants visés à l’art. 73*c*, al. 1, let. e;
+- b. elle assure la conservation centralisée de valeurs mobilières fondées sur la TRD en se fondant sur des règles et des procédures communes;
+- c. elle compense et règle des opérations sur valeurs mobilières fondées sur la TRD en se fondant sur des règles et des procédures communes.
+
+<sup>2</sup> Est considérée comme exercée à titre professionnel toute activité économique indépendante exercée en vue d’obtenir un revenu régulier.
+
+###### Art. 73b Applicabilité de certaines exigences imposées aux plates-formes <br>de négociation
+
+Les systèmes de négociation fondés sur la TRD sont soumis aux exigences imposées aux plates-formes de négociation concernant:
+
+- a. l’autorégulation (art. 27);
+- b. l’organisation de la négociation (art. 28);
+- c. la transparence pré-négociation et post-négociation (art. 29);
+- d. la garantie d’une négociation ordonnée (art. 30);
+- e. la surveillance de la négociation (art. 31);
+- f. la collaboration entre les organes de surveillance de la négociation (art. 32);
+- g. la suspension de la négociation (art. 33, al. 2);
+- h. l’instance de recours (art. 37).
+
+###### Art. 73c Admission et obligations des participants
+
+<sup>1</sup>
+
+Peuvent être admis en tant que participants d’un système de négociation fondé sur la TRD:
+
+- a. les maisons de titres au sens de l’art. 41 LEFin[^30];
+- b. d’autres assujettis à la surveillance de la FINMA au sens de l’art. 3 LFINMA[^31] ainsi qu’à la surveillance d’une autorité étrangère, pour autant que le système de négociation fondé sur la TRD garantisse qu’ils remplissent des conditions techniques et opérationnelles équivalentes à celles des maisons de titres;
+- c. la BNS;
+- d. la Banque des règlements internationaux;
+- e. d’autres personnes physiques ou morales, pour autant qu’elles déclarent participer en leur nom propre et pour leur propre compte.
+
+<sup>2</sup> Les participants ayant leur siège en Suisse doivent fournir à la FINMA tous les renseignements et documents dont elle a besoin pour accomplir ses tâches. Le système de négociation fondé sur la TRD doit veiller à ce que les participants ayant leur siège à l’étranger lui fournissent les renseignements et documents correspondants lorsque la FINMA l’ordonne.
+
+<sup>3</sup> Les dispositions concernant l’obligation d’enregistrer (art. 38) et l’obligation de déclarer (art. 39) s’appliquent aussi aux participants d’un système de négociation fondé sur la TRD. Le Conseil fédéral peut prévoir des dérogations pour les participants visés à l’al. 1, let. e.
+
+<sup>4</sup> Le Conseil fédéral arrête les modalités concernant l’admission, les obligations et l’exclusion des participants.
+
+<sup>5</sup> Le système de négociation fondé sur la TRD édicte un règlement sur l’admission, les obligations et l’exclusion des participants, en veillant à respecter en particulier le principe de l’égalité de traitement.
+
+<sup>6</sup> Il surveille le respect du règlement et prend les sanctions prévues contractuellement en cas d’infraction.
+
+###### Art. 73d Admission de valeurs mobilières fondées sur la TRD <br>et d’autres valeurs patrimoniales
+
+<sup>1</sup> Le système de négociation fondé sur la TRD édicte un règlement sur l’admission de valeurs mobilières fondées sur la TRD à la négociation et aux autres services qu’il propose. Il y détermine en particulier les exigences auxquelles les valeurs mobilières fondées sur la TRD ainsi que les émetteurs ou les tiers doivent satisfaire en relation avec l’admission. L’obligation de publier un prospectus est exclusivement régie par les art. 35 à 57 de la loi fédérale du 15 juin 2018 sur les services financiers[^32].
+
+<sup>2</sup> Tout système de négociation fondé sur la TRD qui, en plus des valeurs mobilières fondées sur la TRD, admet d’autres valeurs patrimoniales à la négociation ou aux autres services qu’il propose, doit régler l’admission de ces valeurs patrimoniales dans un règlement.
+
+<sup>3</sup>
+
+Le Conseil fédéral peut:
+
+- a. prévoir que les valeurs mobilières fondées sur la TRD ne peuvent être admises auprès d’un système de négociation fondé sur la TRD que lorsqu’elles remplissent certaines exigences minimales, notamment en matière d’intégrité et de publicité;
+- b. désigner des valeurs mobilières fondées sur la TRD et d’autres valeurs patrimoniales qui ne peuvent pas être admises auprès de systèmes de négociation fondés sur la TRD, afin de préserver les participants aux marchés financiers, la stabilité ou l’intégrité du système financier.
+
+<sup>4</sup> Le système de négociation fondé sur la TRD surveille le respect des règlements et prend les sanctions prévues contractuellement en cas d’infraction.
+
+###### Art. 73e Autres exigences
+
+<sup>1</sup> En plus des exigences prévues aux art. 73*b* à 73*d*, le Conseil fédéral peut imposer des exigences supplémentaires aux systèmes de négociation fondés sur la TRD qui admettent des participants visés à l’art. 73*c*, al. 1, let. e, afin de protéger ces participants.
+
+<sup>2</sup>
+
+En plus des exigences prévues aux art. 73*a* à 73*d*, il fixe des exigences supplémentaires pour les systèmes de négociation fondés sur la TRD qui offrent des services dans le domaine de la conservation centralisée, de la compensation ou du règlement, notamment en ce qui concerne:
+
+- a. la conservation centralisée, la compensation et le règlement de valeurs mobilières fondées sur la TRD;
+- b. les sûretés;
+- c. les fonds propres;
+- d. la répartition des risques;
+- e. les services auxiliaires;
+- f. les liquidités;
+- g. la procédure à appliquer en cas de défaillance d’un participant;
+- h. la ségrégation.
+
+<sup>3</sup> Il se fonde sur les exigences concernant les dépositaires centraux (art. 61 à 73) pour déterminer les exigences visées à l’al. 2.
+
+<sup>4</sup> Il peut habiliter la FINMA à déterminer les exigences visées à l’al. 2 lorsque cela est nécessaire pour pouvoir tenir compte des risques liés à la technologie.
+
+<sup>5</sup> La compétence de la BNS, visée à l’art. 23, d’imposer des exigences spéciales aux systèmes de négociation fondés sur la TRD d’importance systémique est réservée.
+
+###### Art. 73f Allégements pour les petits systèmes de négociation fondés <br>sur la TRD
+
+<sup>1</sup>
+
+En vertu du principe de proportionnalité et compte tenu du but de protection visé par la présente loi, le Conseil fédéral peut prévoir des allégements pour les petits systèmes de négociation fondés sur la TRD, concernant les exigences prévues aux art. 6 à 21, 27 à 33 et 37, et notamment les dispositions touchant:
+
+- a. la séparation de l’organe responsable de la gestion d’une part et des organes responsables de la haute direction, de la surveillance et du contrôle d’autre part (art. 8);
+- b. la fourniture de services auxiliaires non soumis à autorisation ou à approbation en vertu des lois sur les marchés financiers (art. 10);
+- c. les obligations d’indépendance applicables à l’organisme d’autorégulation (art. 27, al. 2) et à l’instance de recours (art. 37, al. 1).
+
+<sup>2</sup> Un système de négociation fondé sur la TRD est considéré comme petit lorsqu’il présente de faibles risques pour la protection des participants aux marchés financiers et pour le bon fonctionnement et la stabilité du système financier, notamment parce que le nombre des participants, le volume de négociation, le volume des valeurs qu’il conserve ou le volume de compensation et de règlement est limité. Le Conseil fédéral fixe les valeurs seuils.
+
+<sup>3</sup> Les systèmes de négociation fondés sur la TRD qui bénéficient d’allègements au sens du présent article doivent en informer les clients. Le Conseil fédéral règle les détails.
+
 ## Chapitre 5 Référentiels centraux
 
 ### Section 1 Dispositions générales
@@ -860,7 +966,7 @@ Le référentiel central garantit aux autorités ci-après l’accès gratuit au
 Le référentiel central garantit à une autorité étrangère de surveillance des marchés financiers l’accès gratuit aux données dont elle a besoin pour accomplir ses tâches, pour autant qu’un accord de coopération entre les autorités de surveillance compétentes suisses et étrangères confirme que les conditions suivantes sont remplies:
 
 - a. l’autorité étrangère de surveillance des marchés financiers est soumise à une obligation légale de garder le secret;
-- b. la transmission des données par l’autorité étrangère de surveillance des marchés financiers à d’autres autorités étrangères n’est autorisée que si, en cas de transfert à une autorité pénale, l’entraide judiciaire est possible en vertu de la loi du 20 mars 1981 sur l’entraide pénale internationale[^20];
+- b. la transmission des données par l’autorité étrangère de surveillance des marchés financiers à d’autres autorités étrangères n’est autorisée que si, en cas de transfert à une autorité pénale, l’entraide judiciaire est possible en vertu de la loi du 20 mars 1981 sur l’entraide pénale internationale[^33];
 - c. les autorités suisses mentionnées à l’art. 77, al. 1, ont un accès immédiat aux référentiels centraux dans l’État de l’autorité étrangère de surveillance des marchés financiers.
 
 <sup>2</sup> Le Conseil fédéral règle, en tenant compte des normes internationales reconnues, l’accès aux données qui concernent les transactions de banques centrales.
@@ -919,9 +1025,9 @@ Le Conseil fédéral peut imposer des obligations spécifiques aux systèmes de 
 
 ###### Art. 84 Audit
 
-<sup>1</sup> Les infrastructures des marchés financiers et les groupes financiers mandatent une société d’audit agréée par l’Autorité fédérale de surveillance en matière de révision conformément à l’art. 9*a*, al. 1, LSR[^21], pour effectuer un audit en vertu de l’art. 24 LFINMA[^22].
+<sup>1</sup> Les infrastructures des marchés financiers et les groupes financiers mandatent une société d’audit agréée par l’Autorité fédérale de surveillance en matière de révision conformément à l’art. 9*a*, al. 1, LSR[^34], pour effectuer un audit en vertu de l’art. 24 LFINMA[^35].
 
-<sup>2</sup> Ils doivent faire réviser leurs comptes annuels et, le cas échéant, leurs comptes consolidés par une entreprise de révision soumise à la surveillance de l’État, selon les principes du contrôle ordinaire prévus par le code des obligations (CO)[^23].
+<sup>2</sup> Ils doivent faire réviser leurs comptes annuels et, le cas échéant, leurs comptes consolidés par une entreprise de révision soumise à la surveillance de l’État, selon les principes du contrôle ordinaire prévus par le code des obligations (CO)[^36].
 
 <sup>3</sup> La FINMA peut effectuer des audits directs auprès des infrastructures des marchés financiers.
 
@@ -947,7 +1053,7 @@ Le plan de liquidation contient des indications sur:
 
 <sup>1</sup>
 
-En complément à l’art. 37 LFINMA[^24], la FINMA peut retirer l’autorisation ou la reconnaissance à une infrastructure des marchés financiers si celle-ci:
+En complément à l’art. 37 LFINMA[^37], la FINMA peut retirer l’autorisation ou la reconnaissance à une infrastructure des marchés financiers si celle-ci:
 
 - a. n’exploite pas l’autorisation dans un délai de douze mois;
 - b. n’a pas fourni de services autorisés uniquement en vertu de l’autorisation au cours des six mois précédents;
@@ -959,17 +1065,17 @@ En complément à l’art. 37 LFINMA[^24], la FINMA peut retirer l’autorisatio
 
 ###### Art. 88 Mesures applicables en cas d’insolvabilité
 
-<sup>1</sup> Les art. 24 à 37 et 37*d* à 37*g*, à l’exception de l’art. 37*g*, al. 4<sup>bis</sup>, de la loi du 8 novembre 1934 sur les banques[^25] s’appliquent par analogie aux infrastructures des marchés financiers, sauf disposition contraire de la présente loi.[^26]
+<sup>1</sup> Les art. 24 à 37 et 37*d* à 37*g*, à l’exception de l’art. 37*g*, al. 4<sup>bis</sup>, de la loi du 8 novembre 1934 sur les banques[^38] s’appliquent par analogie aux infrastructures des marchés financiers, sauf disposition contraire de la présente loi.[^39]
 
 <sup>2</sup> En cas d’insolvabilité d’une infrastructure des marchés financiers d’importance systémique, la FINMA consulte la BNS avant de prendre toute mesure.
 
 ###### Art. 89 Protection du système
 
-<sup>1</sup> La FINMA informe, pour autant que cela soit possible et dans la mesure où ils sont concernés, les contreparties centrales, les dépositaires centraux et les exploitants de systèmes de paiement en Suisse et à l’étranger des mesures applicables en cas d’insolvabilité qu’elle entend prendre contre un participant et qui limitent le pouvoir de disposer de ce dernier; elle les informe aussi du moment précis de l’entrée en vigueur des mesures.
+<sup>1</sup> La FINMA informe, pour autant que cela soit possible et dans la mesure où ils sont concernés, les contreparties centrales, les dépositaires centraux, les systèmes de paiement et les systèmes de négociation fondés sur la TRD qui fournissent des services comparables dans le domaine de la conservation centralisée, de la compensation ou du règlement, en Suisse et à l’étranger, des mesures applicables en cas d’insolvabilité qu’elle entend prendre contre un participant et qui limitent le pouvoir de disposer de ce dernier; elle les informe aussi du moment précis de l’entrée en vigueur des mesures.[^40]
 
 <sup>2</sup>
 
-Les ordres donnés à une contrepartie centrale, à un dépositaire central ou à un système de paiement par un participant contre lequel une mesure applicable en cas d’insolvabilité a été prise sont juridiquement valables et opposables aux tiers dans l’un des cas suivants:
+Les ordres donnés à une contrepartie centrale, à un dépositaire central, à un système de paiement ou à un système de négociation fondé sur la TRD qui fournit des services comparables dans le domaine de la conservation centralisée, de la compensation ou du règlement par un participant contre lequel une mesure applicable en cas d’insolvabilité a été prise, sont juridiquement valables et opposables aux tiers dans l’un des cas suivants:[^41]
 
 - a. ils ont été introduits avant que la mesure ne soit ordonnée et ne sont plus modifiables selon les règles de l’infrastructure des marchés financiers;
 - b. ils ont été exécutés le jour ouvrable, défini par les règles de l’infrastructure des marchés financiers, où la mesure a été ordonnée, et l’infrastructure des marchés financiers prouve qu’elle n’a pas ni n’est censée avoir eu connaissance de cette mesure.
@@ -1031,13 +1137,13 @@ Lorsque la FINMA ajourne la résiliation de contrats et l’exercice de droits d
 
 Sont réputés contreparties financières:
 
-- a. les banques au sens de l’art. 1, al. 1, de la loi du 8 novembre 1934 sur les banques<sup>[^27]</sup>;
-- b.[^28] les maisons de titres au sens de l’art. 41 LEFin[^29];
-- c. les entreprises d’assurance et de réassurance au sens de l’art. 2, al. 1, let. a, de la loi du 17 décembre 2004 sur la surveillance des assurances<sup>[^30]</sup>;
+- a. les banques au sens de l’art. 1, al. 1, de la loi du 8 novembre 1934 sur les banques<sup>[^42]</sup>;
+- b.[^43] les maisons de titres au sens de l’art. 41 LEFin[^44];
+- c. les entreprises d’assurance et de réassurance au sens de l’art. 2, al. 1, let. a, de la loi du 17 décembre 2004 sur la surveillance des assurances<sup>[^45]</sup>;
 - d. les sociétés mères d’un groupe financier ou d’assurance, ou d’un conglomérat financier ou d’assurance;
-- e.[^31] les gestionnaires de fortune collective et les directions de fonds au sens de l’art. 2, al. 1, let. c et d, LEFin;
+- e.[^46] les gestionnaires de fortune collective et les directions de fonds au sens de l’art. 2, al. 1, let. c et d, LEFin;
 - f. les placements collectifs de capitaux conformément à la loi du 23 juin 2006 sur les placements collectifs;
-- g. les institutions de prévoyance et les fondations de placement au sens des art. 48 à 53*k* de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité<sup>[^32]</sup>.
+- g. les institutions de prévoyance et les fondations de placement au sens des art. 48 à 53*k* de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité<sup>[^47]</sup>.
 
 <sup>3</sup> Sont réputées contreparties non financières les entreprises qui ne constituent pas des contreparties financières.
 
@@ -1211,7 +1317,7 @@ Pour chaque opération, doivent être au moins déclarés:
 
 ###### Art. 106 Conservation des pièces justificatives
 
-Les contreparties doivent conserver les pièces justificatives relatives à leurs opérations sur dérivés conformément à l’art. 958*f* CO[^33].
+Les contreparties doivent conserver les pièces justificatives relatives à leurs opérations sur dérivés conformément à l’art. 958*f* CO[^48].
 
 ### Section 4 Réduction des risques
 
@@ -1224,7 +1330,7 @@ Les contreparties doivent conserver les pièces justificatives relatives à leur
 Ces obligations ne s’appliquent pas:
 
 - a. aux opérations sur dérivés avec des contreparties au sens des art. 93, al. 4, et 94, al. 1;
-- b.[^34] aux swaps de devises et opérations à terme sur devises qui sont dénoués simultanément selon le principe «paiement contre paiement»;
+- b.[^49] aux swaps de devises et opérations à terme sur devises qui sont dénoués simultanément selon le principe «paiement contre paiement»;
 - c. aux opérations sur dérivés compensées volontairement par une contrepartie centrale autorisée ou reconnue par la FINMA.
 
 <sup>3</sup> Le Conseil fédéral peut, pour des raisons de proportionnalité et compte tenu des normes internationales reconnues, exempter entièrement ou partiellement d’autres opérations.
@@ -1317,7 +1423,7 @@ L’obligation prévue à l’art. 112 ne s’applique pas dans les cas suivants
 
 ###### Art. 116 Compétences
 
-<sup>1</sup> Les organes de révision au sens des art. 727 et 727*a*CO[^35] vérifient, dans le cadre de leur révision, que les contreparties respectent les dispositions du présent chapitre.
+<sup>1</sup> Les organes de révision au sens des art. 727 et 727*a*CO[^50] vérifient, dans le cadre de leur révision, que les contreparties respectent les dispositions du présent chapitre.
 
 <sup>2</sup> L’audit des assujettis est régi par les lois sur les marchés financiers.
 
@@ -1327,7 +1433,7 @@ L’obligation prévue à l’art. 112 ne s’applique pas dans les cas suivants
 
 <sup>1</sup> Les sociétés d’audit rendent compte à la FINMA.
 
-<sup>2</sup> Si un organe de révision constate une quelconque infraction aux obligations du présent chapitre, il s’acquitte des obligations d’avis visées à l’art. 728*c*, al. 1 et 2, CO[^36].
+<sup>2</sup> Si un organe de révision constate une quelconque infraction aux obligations du présent chapitre, il s’acquitte des obligations d’avis visées à l’art. 728*c*, al. 1 et 2, CO[^51].
 
 <sup>3</sup> Si l’entreprise ainsi dénoncée omet de prendre les mesures qui s’imposent, l’organe de révision déclare l’infraction au Département fédéral des finances.
 
@@ -1439,7 +1545,7 @@ Dans la mesure où le droit suisse et le droit étranger s’appliquent simultan
 
 <sup>3</sup> Avant que leurs titres de participation ne soient cotés en bourse selon les conditions prévues à l’al. 1, les sociétés peuvent prévoir dans leurs statuts qu’un offrant n’est pas tenu de présenter une offre publique d’acquisition conformément aux art. 135 et 163.
 
-<sup>4</sup> Une société peut prévoir en tout temps dans ses statuts une disposition correspondant à l’al. 3, pour autant qu’il n’en résulte pas pour les actionnaires un préjudice au sens de l’art. 706 CO[^37].
+<sup>4</sup> Une société peut prévoir en tout temps dans ses statuts une disposition correspondant à l’al. 3, pour autant qu’il n’en résulte pas pour les actionnaires un préjudice au sens de l’art. 706 CO[^52].
 
 ###### Art. 126 Commission des offres publiques d’acquisition
 
@@ -1465,7 +1571,7 @@ Dans la mesure où le droit suisse et le droit étranger s’appliquent simultan
 
 ###### Art. 128 Contrôle de l’offre
 
-<sup>1</sup> L’offrant soumet l’offre, avant sa publication, au contrôle d’une société d’audit agréée par l’Autorité fédérale de surveillance en matière de révision conformément à l’art. 9*a*, al. 1, LSR[^38] ou d’un négociant.
+<sup>1</sup> L’offrant soumet l’offre, avant sa publication, au contrôle d’une société d’audit agréée par l’Autorité fédérale de surveillance en matière de révision conformément à l’art. 9*a*, al. 1, LSR[^53] ou d’un négociant.
 
 <sup>2</sup> L’organe de contrôle vérifie si l’offre est conforme à la loi et aux dispositions d’exécution.
 
@@ -1486,7 +1592,7 @@ La commission édicte des dispositions additionnelles sur:
 - a. l’annonce d’une offre avant sa publication;
 - b. le contenu et la publication du prospectus de l’offre ainsi que les conditions auxquelles une offre peut être soumise;
 - c. les règles de loyauté en matière d’OPA;
-- d. le contrôle de l’offre par une société d’audit agréée par l’Autorité fédérale de surveillance en matière de révision conformément à l’art. 9*a*, al. 1, LSR[^39] ou par un négociant;
+- d. le contrôle de l’offre par une société d’audit agréée par l’Autorité fédérale de surveillance en matière de révision conformément à l’art. 9*a*, al. 1, LSR[^54] ou par un négociant;
 - e. le délai de l’offre et sa prolongation, les conditions de sa révocation et de sa modification ainsi que le délai de retrait du vendeur;
 - f. l’action de concert avec des tiers;
 - g. sa procédure.
@@ -1576,7 +1682,7 @@ La commission peut, dans des cas justifiés, accorder une dérogation à l’obl
 
 ###### Art. 139 Procédure devant la commission
 
-<sup>1</sup> La loi du 20 décembre 1968 sur la procédure administrative[^40] s’applique à la procédure devant la commission, sous réserve des exceptions ci-après.
+<sup>1</sup> La loi du 20 décembre 1968 sur la procédure administrative[^55] s’applique à la procédure devant la commission, sous réserve des exceptions ci-après.
 
 <sup>2</sup>
 
@@ -1602,7 +1708,7 @@ Ont qualité de partie à la procédure en matière d’OPA:
 
 ###### Art. 141 Procédure de recours devant le Tribunal administratif fédéral
 
-<sup>1</sup> Les décisions de la FINMA en matière d’OPA peuvent faire l’objet d’un recours devant le Tribunal administratif fédéral conformément à la loi du 17 juin 2005 sur le Tribunal administratif fédéral[^41].
+<sup>1</sup> Les décisions de la FINMA en matière d’OPA peuvent faire l’objet d’un recours devant le Tribunal administratif fédéral conformément à la loi du 17 juin 2005 sur le Tribunal administratif fédéral[^56].
 
 <sup>2</sup> Le recours doit être déposé dans les dix jours qui suivent la notification de la décision. Il n’a pas d’effet suspensif.
 
@@ -1616,9 +1722,9 @@ Ont qualité de partie à la procédure en matière d’OPA:
 
 Agit de manière illicite toute personne qui, détenant une information d’initié dont elle sait ou doit savoir qu’il s’agit d’une information d’initié, ou une recommandation dont elle sait ou doit savoir qu’elle repose sur une information d’initié:
 
-- a. l’exploite pour acquérir ou aliéner des valeurs mobilières admises à la négociation sur une plate-forme de négociation en Suisse, ou pour utiliser des dérivés relatifs à ces valeurs;
+- a.[^57] l’exploite pour acquérir ou aliéner des valeurs mobilières admises à la négociation sur une plate-forme de négociation ou auprès d’un système de négociation fondé sur la TRD ayant son siège en Suisse, ou pour utiliser des dérivés relatifs à ces valeurs;
 - b. la divulgue à un tiers;
-- c. l’exploite pour recommander à un tiers l’achat ou la vente de valeurs mobilières admises à la négociation sur une plate-forme de négociation en Suisse ou l’utilisation de dérivés relatifs à ces valeurs.
+- c.[^58] l’exploite pour recommander à un tiers l’achat ou la vente de valeurs mobilières admises à la négociation sur une plate-forme de négociation ou auprès d’un système de négociation fondé sur la TRD ayant son siège en Suisse, ou pour lui recommander l’utilisation de dérivés relatifs à ces valeurs.
 
 <sup>2</sup>
 
@@ -1633,8 +1739,8 @@ Le Conseil fédéral édicte des dispositions concernant l’utilisation licite 
 
 Agit de manière illicite toute personne qui:
 
-- a. diffuse publiquement des informations dont elle sait ou doit savoir qu’elles donnent des signaux inadéquats ou trompeurs sur l’offre, la demande ou le cours de valeurs mobilières admises à la négociation sur une plate-forme de négociation en Suisse;
-- b. exécute des opérations ou des ordres d’achat ou de vente dont elle sait ou doit savoir qu’ils donnent des signaux inadéquats ou trompeurs sur l’offre, la demande ou le cours de valeurs mobilières admises à la négociation sur une plate-forme de négociation en Suisse.
+- a. diffuse publiquement des informations dont elle sait ou doit savoir qu’elles donnent des signaux inadéquats ou trompeurs sur l’offre, la demande ou le cours de valeurs mobilières admises à la négociation sur une plate-forme de négociation ou auprès d’un système de négociation fondé sur la TRD ayant son siège en Suisse;
+- b. exécute des opérations ou des ordres d’achat ou de vente dont elle sait ou doit savoir qu’ils donnent des signaux inadéquats ou trompeurs sur l’offre, la demande ou le cours de valeurs mobilières admises à la négociation sur une plate-forme de négociation ou auprès d’un système de négociation fondé sur la TRD ayant son siège en Suisse.[^59]
 
 <sup>2</sup>
 
@@ -1654,7 +1760,7 @@ Lorsque des indices suffisants laissent supposer qu’une personne ne respecte p
 
 ###### Art. 145 Instruments de surveillance prévus par la loi sur la surveillance des marchés financiers
 
-Les instruments de surveillance prévus aux art. 29, al. 1, 30, 32, 34 et 35, LFINMA[^42] sont applicables à toute personne qui viole les art. 120, 121, 124, 142 ou 143 de la présente loi.
+Les instruments de surveillance prévus aux art. 29, al. 1, 30, 32, 34 et 35, LFINMA[^60] sont applicables à toute personne qui viole les art. 120, 121, 124, 142 ou 143 de la présente loi.
 
 ###### Art. 146 Obligation de renseigner
 
@@ -1676,7 +1782,7 @@ Est puni d’une peine privative de liberté de trois ans au plus ou d’une pei
 
 <sup>2</sup> Est puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire quiconque obtient pour lui-même ou pour un tiers un avantage pécuniaire en commettant un acte décrit à l’al. 1, let a ou c.
 
-<sup>3</sup> Si l’auteur agit par négligence, il est puni d’une amende de 250 000 francs au plus.[^43]
+<sup>3</sup> Si l’auteur agit par négligence, il est puni d’une amende de 250 000 francs au plus.[^61]
 
 <sup>4</sup> La violation du secret professionnel demeure punissable alors même que la charge, l’emploi ou l’exercice de la profession a pris fin.
 
@@ -1737,21 +1843,21 @@ Est puni d’une amende de 500 000 francs au plus quiconque, intentionnellement:
 
 Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire quiconque, en qualité d’organe ou de membre d’un organe de direction ou de surveillance d’un émetteur ou d’une société contrôlant l’émetteur ou contrôlée par celui-ci, ou en tant que personne qui a accès à des informations d’initiés en raison de sa participation ou de son activité, obtient pour lui-même ou pour un tiers un avantage pécuniaire en utilisant une information d’initié comme suit:
 
-- a. en l’exploitant pour acquérir ou aliéner des valeurs mobilières admises à la négociation sur une plate-forme de négociation en Suisse, ou pour utiliser des dérivés relatifs à ces valeurs;
+- a.[^62] en l’exploitant pour acquérir ou aliéner des valeurs mobilières admises à la négociation sur une plate-forme de négociation ou auprès d’un système de négociation fondé sur la TRD ayant son siège en Suisse, ou pour utiliser des dérivés relatifs à ces valeurs;
 - b. en la divulguant à un tiers;
-- c. en l’exploitant pour recommander à un tiers l’achat ou la vente de valeurs mobilières admises à la négociation sur une plate-forme de négociation en Suisse ou l’utilisation de dérivés relatifs à ces valeurs.
+- c.[^63] en l’exploitant pour recommander à un tiers l’achat ou la vente de valeurs mobilières admises à la négociation sur une plate-forme de négociation ou auprès d’un système de négociation fondé sur la TRD ayant son siège en Suisse, ou pour lui recommander l’utilisation de dérivés relatifs à ces valeurs.
 
 <sup>2</sup> Est puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire quiconque obtient un avantage pécuniaire de plus de 1 million de francs en commettant un acte visé à l’al. 1.
 
-<sup>3</sup> Est puni d’une peine privative de liberté d’un an au plus ou d’une peine pécuniaire quiconque obtient pour lui-même ou pour un tiers un avantage pécuniaire en exploitant une information d’initié ou une recommandation fondée sur cette information que lui a communiquée ou donnée une des personnes visées à l’al. 1, ou qu’il s’est procurée par un crime ou un délit, afin d’acquérir ou d’aliéner des valeurs mobilières admises à la négociation sur une plate-forme de négociation en Suisse, ou d’utiliser des dérivés relatifs à ces valeurs.
+<sup>3</sup> Est puni d’une peine privative de liberté d’un an au plus ou d’une peine pécuniaire quiconque obtient pour lui-même ou pour un tiers un avantage pécuniaire en exploitant une information d’initié ou une recommandation fondée sur cette information que lui a communiquée ou donnée une des personnes visées à l’al. 1, ou qu’il s’est procurée par un crime ou un délit, afin d’acquérir ou d’aliéner des valeurs mobilières admises à la négociation sur une plate-forme de négociation ou auprès d’un système de négociation fondé sur la TRD ayant son siège en Suisse, ou afin d’utiliser des dérivés relatifs à ces valeurs.[^64]
 
-<sup>4</sup> Est punie d’une amende toute personne qui, n’étant pas visée aux al. 1 à 3, obtient pour elle-même ou pour un tiers un avantage pécuniaire en exploitant une information d’initié ou une recommandation fondée sur cette information afin d’acquérir ou d’aliéner des valeurs mobilières admises à la négociation sur une plate-forme de négociation en Suisse, ou d’utiliser des dérivés relatifs à ces valeurs.
+<sup>4</sup> Est punie d’une amende toute personne qui, n’étant pas visée aux al. 1 à 3, obtient pour elle-même ou pour un tiers un avantage pécuniaire en exploitant une information d’initié ou une recommandation fondée sur cette information afin d’acquérir ou d’aliéner des valeurs mobilières admises à la négociation sur une plate-forme de négociation ou auprès d’un système de négociation fondé sur la TRD ayant son siège en Suisse, ou afin d’utiliser des dérivés relatifs à ces valeurs.[^65]
 
 ###### Art. 155 Manipulation de cours
 
 <sup>1</sup>
 
-Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire quiconque, dans le but d’influencer notablement le cours de valeurs mobilières admises à la négociation sur une plate-forme de négociation en Suisse afin d’obtenir pour lui-même ou pour un tiers un avantage pécuniaire:
+Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire quiconque, dans le but d’influencer notablement le cours de valeurs mobilières admises à la négociation sur une plate-forme de négociation ou auprès d’un système de négociation fondé sur la TRD ayant son siège en Suisse afin d’obtenir pour lui-même ou pour un tiers un avantage pécuniaire:[^66]
 
 - a. diffuse sciemment des informations fausses ou trompeuses;
 - b. effectue des achats et des ventes de ces valeurs mobilières, imputés directement ou indirectement à la même personne ou à des personnes liées dans ce but.
@@ -1818,9 +1924,9 @@ Le Conseil fédéral détermine quelles opérations sur dérivés encore ouverte
 
 <sup>3</sup> Il ne met en vigueur les art. 112 à 115 (obligation de négocier sur une plate-forme de négociation ou un système organisé de négociation) que si le contexte international l’exige.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2016[^44]
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2016[^67]
 
-Art. 112 à 115[^45]: 1<sup>er</sup> août 2017
+Art. 112 à 115[^68]: 1<sup>er</sup> août 2017
 
 Annexe
 
@@ -1830,51 +1936,74 @@ Annexe
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-...[^46]
+…[^69]
 
 [^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 101
 [^3]: FF 2014 7235
-[^4]: RS 956.1
-[^5]: RS 952.0
-[^6]: RS 951.11
-[^7]: Actuellement «à l’art. 21, let. b, LBN».
-[^8]: Nouvelle teneur selon l’annexe ch. II 18 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^9]: RS 954.1
-[^10]: RS 956.1
-[^11]: Nouvelle expression selon l’annexe ch. II 18 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101). Il a été tenu compte de cette mod. dans tout le texte.
-[^12]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 15 juin 2018 sur les services financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
-[^13]: L’art. 8, al. 1, let. c et d ne sont pas encore en vigueur.
-[^14]: RS 221.302
-[^15]: RS 950.1
-[^16]: Introduit par l’annexe ch. 5 de la LF du 15 juin 2018 sur les services financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
-[^17]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 15 juin 2018 sur les services financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
-[^18]: RS 950.1
-[^19]: Introduit par l’annexe ch. 5 de la LF du 15 juin 2018 sur les services financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
-[^20]: RS 351.1
-[^21]: RS 221.302
-[^22]: RS 956.1
-[^23]: RS 220
-[^24]: RS 956.1
-[^25]: RS 952.0
-[^26]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 16 mars 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3263; FF 2017 3863).
-[^27]: RS 952.0
-[^28]: Nouvelle teneur selon l’annexe ch. II 18 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^29]: RS 954.1
-[^30]: RS 961.01
-[^31]: Nouvelle teneur selon l’annexe ch. II 18 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^32]: RS 831.40
-[^33]: RS 220
-[^34]: Nouvelle teneur selon l’annexe ch. II 18 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^35]: RS 220
+[^4]: Introduit par le ch. I 10 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er août 2021 (RO 2021 33, 399; FF 2020 223).
+[^5]: Nouvelle teneur selon le ch. I 10 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er août 2021 (RO 2021 33, 399; FF 2020 223).
+[^6]: RS 220
+[^7]: Introduite par le ch. I 10 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er août 2021 (RO 2021 33, 399; FF 2020 223).
+[^8]: Nouvelle teneur selon le ch. I 10 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er août 2021 (RO 2021 33, 399; FF 2020 223).
+[^9]: RS 956.1
+[^10]: RS 952.0
+[^11]: Nouvelle teneur selon le ch. I 10 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er août 2021 (RO 2021 33, 399; FF 2020 223).
+[^12]: Nouvelle teneur selon le ch. I 10 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er août 2021 (RO 2021 33, 399; FF 2020 223).
+[^13]: RS 951.11
+[^14]: Actuellement «à l’art. 21, let. b, LBN».
+[^15]: Nouvelle teneur selon le ch. I 10 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er août 2021 (RO 2021 33, 399; FF 2020 223).
+[^16]: Nouvelle teneur selon l’annexe ch. II 18 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
+[^17]: RS 954.1
+[^18]: RS 956.1
+[^19]: Nouvelle expression selon l’annexe ch. II 18 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101). Il a été tenu compte de cette mod. dans tout le texte.
+[^20]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 15 juin 2018 sur les services financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
+[^21]: L’art. 8, al. 1, let. c et d ne sont pas encore en vigueur.
+[^22]: RS 221.302
+[^23]: RS 950.1
+[^24]: Introduit par l’annexe ch. 5 de la LF du 15 juin 2018 sur les services financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
+[^25]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 15 juin 2018 sur les services financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
+[^26]: RS 950.1
+[^27]: Introduit par l’annexe ch. 5 de la LF du 15 juin 2018 sur les services financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
+[^28]: Nouvelle teneur selon le ch. I 10 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er août 2021 (RO 2021 33, 399; FF 2020 223).
+[^29]: Introduit par le ch. I 10 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er août 2021 (RO 2021 33, 399; FF 2020 223).
+[^30]: RS 954.1
+[^31]: RS 956.1
+[^32]: RS 950.1
+[^33]: RS 351.1
+[^34]: RS 221.302
+[^35]: RS 956.1
 [^36]: RS 220
-[^37]: RS 220
-[^38]: RS 221.302
-[^39]: RS 221.302
-[^40]: RS 172.021
-[^41]: RS 173.32
-[^42]: RS 956.1
+[^37]: RS 956.1
+[^38]: RS 952.0
+[^39]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 16 mars 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3263; FF 2017 3863).
+[^40]: Nouvelle teneur selon le ch. I 10 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er août 2021 (RO 2021 33, 399; FF 2020 223).
+[^41]: Nouvelle teneur selon le ch. I 10 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er août 2021 (RO 2021 33, 399; FF 2020 223).
+[^42]: RS 952.0
 [^43]: Nouvelle teneur selon l’annexe ch. II 18 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^44]: ACF du 25 nov. 2015
-[^45]: O du 5 juil. 2017 (RO 2017 3713).
-[^46]: Les mod. peuvent être consultées au RO 2015 5339.
+[^44]: RS 954.1
+[^45]: RS 961.01
+[^46]: Nouvelle teneur selon l’annexe ch. II 18 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
+[^47]: RS 831.40
+[^48]: RS 220
+[^49]: Nouvelle teneur selon l’annexe ch. II 18 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
+[^50]: RS 220
+[^51]: RS 220
+[^52]: RS 220
+[^53]: RS 221.302
+[^54]: RS 221.302
+[^55]: RS 172.021
+[^56]: RS 173.32
+[^57]: Nouvelle teneur selon le ch. I 10 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er août 2021 (RO 2021 33, 399; FF 2020 223).
+[^58]: Nouvelle teneur selon le ch. I 10 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er août 2021 (RO 2021 33, 399; FF 2020 223).
+[^59]: Nouvelle teneur selon le ch. I 10 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er août 2021 (RO 2021 33, 399; FF 2020 223).
+[^60]: RS 956.1
+[^61]: Nouvelle teneur selon l’annexe ch. II 18 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
+[^62]: Nouvelle teneur selon le ch. I 10 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er août 2021 (RO 2021 33, 399; FF 2020 223).
+[^63]: Nouvelle teneur selon le ch. I 10 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er août 2021 (RO 2021 33, 399; FF 2020 223).
+[^64]: Nouvelle teneur selon le ch. I 10 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er août 2021 (RO 2021 33, 399; FF 2020 223).
+[^65]: Nouvelle teneur selon le ch. I 10 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er août 2021 (RO 2021 33, 399; FF 2020 223).
+[^66]: Nouvelle teneur selon le ch. I 10 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er août 2021 (RO 2021 33, 399; FF 2020 223).
+[^67]: ACF du 25 nov. 2015
+[^68]: O du 5 juil. 2017 (RO 2017 3713).
+[^69]: Les mod. peuvent être consultées au RO 2015 5339.
