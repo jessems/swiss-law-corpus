@@ -3,129 +3,99 @@ jurisdiction: "SH"
 number: "410.407"
 title: "Verordnung über die Intensivweiterbildung der Lehrpersonen"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/70979/de"
+version: "2021-08-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/410.407/versions/1259/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14056"
-format: "pdf"
+format: "lexwork"
 ---
 
 410.407
 
-Verordnung
-über die Intensivweiterbildung der
-Lehrpersonen 3)
-vom 25. April 1995
+Verordnung über die Intensivweiterbildung der Lehrpersonen
+
+Vom 06.07.2021 (Stand 01.08.2021)
 
 Der Regierungsrat des Kantons Schaffhausen,
-gestützt auf Art. 64, 65, 67 und 88 des Schulgesetzes vom 27. April
-1981 sowie § 40 Abs. 4 der Lehrerverordnung vom 25. Oktober
-2005, 3)
+
+gestützt auf Art. 64, 65, 67 und 88 des Schulgesetzes vom 27. April 1981 sowie § 40 Abs. 4 der Lehrerverordnung vom 25. Oktober 2005,
+
 verordnet:
-§ 1 3)
-1 Diese Verordnung regelt die Intensivweiterbildung der Lehrperso- Gegenstand
-nen an den öffentlichen Schulen im Sinne des Schulgesetzes, deren
-Träger der Kanton oder die Gemeinden sind.
-2 Die Intensivweiterbildung erfolgt in Vollzeitkursen. Sie ermöglicht
-es, sich mit beruflichen Themen vertieft zu befassen.
 
-§ 2
-Die Intensivfortbildung soll Lehrkräften nach einer längeren Zeit der Zweck
-beruflichen Aktivität ermöglichen,
-a) sich mit ihrer Tätigkeit kritisch auseinanderzusetzen;
-b) sich mit persönlichkeitsbildenden und berufsspezifischen Fragen
-zu beschäftigen;
-c) pädagogische, didaktische und fachliche Kompetenzen zu überprüfen und in ausgewählten ausserschulischen Arbeitsfeldern
-Erfahrungen zu sammeln;
-d) neue Kräfte, Ideen und Anregungen zu sammeln;
-e) sich zusammen mit Kolleginnen und Kollegen beruflich und persönlich weiterzubilden; 3)
-f) die Fortsetzung der Berufstätigkeit mit neuen Handlungsperspektiven vorzubereiten.
+###### § 1 Gegenstand
 
-Amtsblatt 1995, S. 609; Rechtsbuch 1964, Nr. 68e.
-Schaffhauser Rechtsbuch 1997
+<sup>1</sup> Diese Verordnung regelt die Intensivweiterbildung der Lehrpersonen an den öffentlichen Schulen der Primar- und Sekundarstufe I.
 
-1/2018
+<sup>2</sup> Die Intensivweiterbildung erfolgt durch den Besuch eines Vollzeitkurses Langzeitweiterbildung oder durch ein Wirtschaftspraktikum im Rahmen des Projekts «Lehrpersonen in die Wirtschaft». Sie ermöglicht es, sich mit beruflichen Themen vertieft zu befassen.
 
-1
+###### § 2 Zweck
 
-410.407
+<sup>1</sup> Die Intensivweiterbildung soll den Lehrpersonen nach einer längeren Zeit der beruflichen Aktivität ermöglichen:
 
-Intensivweiterbildung der Lehrpersonen
+- a) sich mit ihrer Tätigkeit kritisch auseinanderzusetzen
+- b) sich mit persönlichkeitsbildenden und berufsspezifischen Fragen zu beschäftigen
+- c) pädagogische, didaktische und fachliche Kompetenzen zu überprüfen und in ausgewählten ausserschulischen Arbeitsfeldern Erfahrungen zu sammeln
+- d) neue Kräfte, Ideen und Anregungen zu sammeln
+- e) sich zusammen mit Kolleginnen und Kollegen beruflich und persönlich weiterzubilden
+- f) die Fortsetzung der Berufstätigkeit mit neuen Handlungsperspektiven vorzubereiten
 
-Voraussetzungen
+###### § 3 Voraussetzungen
 
-Die Mindestvoraussetzungen für die Absolvierung einer Intensivfortbildung sind:
-a) mindestens zehn Jahre Lehrtätigkeit im Kanton Schaffhausen;
-b) Nachweis der freiwilligen Weiterbildung während der vorhergehenden fünf Jahre; 3)
-c) Platz in einem Intensivweiterbildungskurs der EDK-Ost, eines
-anderen Kantons oder einer anerkannten Weiterbildungsinstitution mit gleichwertigen Weiterbildungsprogrammen. 3)
-2 Es besteht kein Rechtsanspruch auf Gewährung des Urlaubs.
+<sup>1</sup> Die Mindestvoraussetzungen für die Absolvierung einer Intensivweiterbildung sind kumulativ:
 
-§ 3
-1
+- a) Mindestens zehn Jahre Lehrtätigkeit im Kanton Schaffhausen für den Besuch eines Vollzeitkurses Langzeitweiterbildung bzw. fünf Jahre Lehrtätigkeit im Kanton Schaffhausen für den Besuch eines Wirtschaftspraktikums
+- b) Nachweis der freiwilligen Weiterbildung während der vorhergehenden fünf Jahre
+- c) Platz in einem Angebot für einen Vollzeitkurs Langzeitweiterbildung einer Pädagogischen Hochschule oder einem gleichwertigen Programm einer anerkannten Weiterbildungsinstitution bzw. Platz an einem Wirtschaftspraktikum im Rahmen des Projekts «Lehrpersonen in die Wirtschaft»
 
-§ 4 3)
-Dauer
+<sup>2</sup> Es besteht kein Rechtsanspruch auf Gewährung einer Intensivweiterbildung.
 
-Die Intensivweiterbildung dauert in der Regel drei Monate (ein Schulquartal).
+###### § 4 Dauer
 
-Verfahren
+<sup>1</sup> Der Besuch eines Vollzeitkurses Langzeitweiterbildung dauert in der Regel zwischen vier und zwölf Wochen.
 
-Gesuche sind spätestens sechs Monate vor Beginn des Weiterbildungskurses über die Schulbehörde bzw. Schulleitung resp. die
-Schul- bzw. die Geschäftsleitung an das Erziehungsdepartement
-einzureichen. 4)
-2
-Das Erziehungsdepartement entscheidet auf Antrag des Schulträgers über die Gewährung von bezahltem Urlaub zur Intensivfortbildung. Das Departement berücksichtigt bei seinem Entscheid:
-a) die Zahl der dem Kanton Schaffhausen von der EDK-Ost und
-anderen Kantonen zur Verfügung gestellten Weiterbildungsplätze, 3)
-b) die gemäss Staatsvoranschlag zur Verfügung stehenden Kredite.
+<sup>2</sup> Das Wirtschaftspraktikum dauert mindestens eine und maximal vier Wochen.
 
-§ 5
-1
+###### § 5 Verfahren
 
-§ 6 3)
-Kostenregelung
+<sup>1</sup> Gesuche sind spätestens sechs Monate vor Beginn der Intensivweiterbildung über die Schulbehörde bzw. Schulleitung an das Erziehungsdepartement einzureichen.
 
-1 Die Besoldungs- und die Stellvertretungskosten während der Intensivweiterbildung werden vom Kanton und den Gemeinden entsprechend der Kostenteilung bei den Besoldungen gemäss Schulgesetz
-und -dekret getragen.
-2 Die Kurskosten trägt der Kanton. Die Ansätze der Spesenentschädigungen richten sich nach der Verordnung über die Weiterbildung
-der Lehrpersonen vom 19. Juni 2001.
+<sup>2</sup> Die Dienststelle Primar- und Sekundarstufe I entscheidet über das Gesuch unter Berücksichtigung der zur Verfügung stehenden Mittel im Rahmen des bewilligten Budgets.
 
-§ 7 3)
-Rückzahlungspflicht
+###### § 6 Kostenregelung
 
-2
+<sup>1</sup> Die Besoldungs- und die Stellvertretungskosten während der Intensivweiterbildung werden vom Kanton und von den Gemeinden entsprechend der Kostenteilung bei den Besoldungen gemäss Schulgesetz getragen.
 
-1 Die Lehrperson hat sich vor dem Urlaub schriftlich zur allfälligen
-Rückzahlung der Aufwendungen von Kanton und Gemeinde für die
-Intensivweiterbildung zu verpflichten.
+<sup>2</sup> Die Kurskosten trägt der Kanton. Die Ansätze der Spesenentschädigungen richten sich nach der Verordnung über die Weiterbildung der Lehrpersonen.
 
-Schaffhauser Rechtsbuch 1997
+###### § 7 Rückzahlungspflicht
 
-Intensivweiterbildung der Lehrpersonen
+<sup>1</sup> Beim Besuch eines Vollzeitkurses Langzeitweiterbildung entsteht die Rückzahlungspflicht gemäss § 50 der Personalverordnung, wenn die Lehrperson den Schuldienst innert drei Jahren nach Beendigung des Vollzeitkurses Langzeitweiterbildung aus eigenem Antrieb verlässt. Es ist eine schriftliche Vereinbarung abzuschliessen.
 
-410.407
+<sup>2</sup> Im Übrigen gilt § 50 der Personalverordnung.
 
-2 Die Rückzahlungspflicht gemäss § 50 der Personalverordnung entsteht, wenn die Lehrperson den Schuldienst in der Gemeinde resp.
-an der Kantonsschule, der Pädagogischen Hochschule bzw. an den
-Schaffhauser Sonderschulen innert fünf Jahren nach Beendigung
-der Intensivweiterbildung aus eigenem Antrieb verlässt.
+###### § 8 Berichterstattung
 
-§ 8 4)
-Am Ende der Intensivweiterbildung ist der Schulbehörde bzw. Schul- Berichtleitung resp. der Schul- bzw. der Geschäftsleitung zuhanden des Er- erstattung
-ziehungsdepartementes ein schriftlicher Schlussbericht einzureichen.
-§ 9
-Diese Verordnung tritt am 1. August 1995 in Kraft. Sie ist im Amts- Inkrafttreten
-blatt zu veröffentlichen 2) und in die kantonale Gesetzessammlung
-aufzunehmen.
+<sup>1</sup> Am Ende der Intensivweiterbildung ist der Schulbehörde bzw. Schulleitung zuhanden der Dienststelle Primar- und Sekundarstufe I ein schriftlicher Schlussbericht einzureichen.
 
-Fussnoten:
-2) Amtsblatt 1995, S. 609.
-3) Fassung gemäss RRB vom 25. Oktober 2005, in Kraft getreten am 1.
-November 2005 (Amtsblatt 2005, S. 1436.
-4) Fassung gemäss RRB vom 20. Juni 2017, in Kraft getreten am 1. August 2017 (Amtsblatt 2017, S. 1020).
+###### § 9 Inkrafttreten
 
-Schaffhauser Rechtsbuch 1997
+<sup>1</sup> Diese Verordnung tritt am 1. August 2021 in Kraft.
 
-1/2018
+<sup>2</sup> Sie ersetzt die Verordnung über die Intensivweiterbildung der Lehrpersonen vom 25. April 1995.
 
-3
+<sup>3</sup> Sie ist im Amtsblatt zu veröffentlichen[^1] und in die kantonale Gesetzessammlung aufzunehmen.
+
+Abl. 2021, S. 1301
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 06.07.2021 | 01.08.2021 | Erlass | Erstfassung | Abl. 2021, S. 1301 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 06.07.2021 | 01.08.2021 | Erstfassung | Abl. 2021, S. 1301 |
+
+[^1]: Amtsblatt 2021, S. 1301.
