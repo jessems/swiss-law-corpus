@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "645.21"
 title: "Verordnung über den Schulpsychologischen Dienst"
 lang: "de"
-version: "2008-08-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/645.21/versions/257/show_as_json"
+version: "2021-08-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/645.21/versions/3042/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1989"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über den Schulpsychologischen Dienst
 
-Vom 22.04.2008 (Stand 01.08.2008)
+Vom 22.04.2008 (Stand 01.08.2021)
 
 Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 74 Absatz 2 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1], beschliesst:
 
@@ -41,9 +41,11 @@ Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 74 Absatz 2 der
 
 <sup>2</sup> Sie entscheiden über die zur Beratung notwendigen psychologischen Abklärungen und Methoden.
 
-<sup>3</sup> Die Inanspruchnahme schulpsychologischer Leistungen ist freiwillig und kostenlos.
+<sup>3</sup> Die Inanspruchnahme schulpsychologischer Leistungen ist in der Regel freiwillig und kostenlos. \*
 
 <sup>4</sup> Die Anmeldung einer Schülerin oder eines Schülers erfolgt durch die Erziehungsberechtigten, mit deren Einwilligung durch die Lehrperson oder Dritte.
+
+<sup>4<sup>bis</sup></sup> Bei angeordneten Abklärungen erfolgt die Anmeldung durch das Amt für Volksschulen \*
 
 <sup>5</sup> Urteilsfähige Jugendliche können sich auch selbst anmelden.
 
@@ -72,12 +74,16 @@ GS 36.0636
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 22.04.2008 | 01.08.2008 | Erlass | Erstfassung | GS 36.0636 |
+| 22.06.2021 | 01.08.2021 | § 3 Abs. 3 | geändert | GS 2021.058 |
+| 22.06.2021 | 01.08.2021 | § 3 Abs. 4<sup>bis</sup> | eingefügt | GS 2021.058 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 22.04.2008 | 01.08.2008 | Erstfassung | GS 36.0636 |
+| § 3 Abs. 3 | 22.06.2021 | 01.08.2021 | geändert | GS 2021.058 |
+| § 3 Abs. 4<sup>bis</sup> | 22.06.2021 | 01.08.2021 | eingefügt | GS 2021.058 |
 
 [^1]: GS 29.276, SGS 100
 [^2]: GS 30.572, SGS 645.21
