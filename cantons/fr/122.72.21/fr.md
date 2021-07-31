@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.72.21"
 title: "Beschluss über die Einreihung der Funktionen des Staatspersonals"
 lang: "fr"
-version: "2020-08-01"
-source: "https://www.lexfind.ch/tolv/189596/fr"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/207910/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4794"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 122.72.21
 Arrêté concernant la classification des fonctions du
 personnel de l'Etat
-du 19.11.1990 (version entrée en vigueur le 01.08.2020)
+du 19.11.1990 (version entrée en vigueur le 01.08.2021)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu les articles 4, 13 et 14 de la loi du 26 février 1987 sur les traitements du
@@ -410,7 +410,9 @@ Elément touché
 04.07.2019
 16.06.2020
 29.06.2020
+26.05.2021
 
+Annexe 1
 Annexe 1
 Annexe 1
 Annexe 1
@@ -437,6 +439,7 @@ Annexe 1
 
 Type de
 modification
+contenu modifié
 contenu modifié
 contenu modifié
 contenu modifié
@@ -486,6 +489,7 @@ vigueur
 01.07.2019
 01.08.2020
 01.08.2020
+01.08.2021
 
 Source (ROF depuis 2002)
 
@@ -510,7 +514,6 @@ vigueur
 01.07.2001
 01.06.2001
 01.09.2001
-01.01.2002
 
 Source (ROF depuis 2002)
 
@@ -537,6 +540,7 @@ Source (ROF depuis 2002)
 2019_063
 2020_078
 2020_084
+2021_056
 
 Tableau des modifications – Par article
 Elément touché
@@ -544,7 +548,6 @@ Acte
 Art. 4
 Art. 5
 Art. 8
-Annexe 1
 Annexe 1
 Annexe 1
 Annexe 1
@@ -582,7 +585,6 @@ contenu modifié
 contenu modifié
 contenu modifié
 contenu modifié
-contenu modifié
 
 Adoption
 19.11.1990
@@ -604,7 +606,6 @@ Adoption
 24.04.2001
 01.05.2001
 29.05.2001
-04.02.2002
 
 5
 
@@ -627,7 +628,6 @@ BL/AGS 2000 f 630 / d 606
 BL/AGS 2001 f 207 / d 212
 BL/AGS 2001 f 223 / d 226
 BL/AGS 2001 f 245 / d 248
-2002_018
 
 122.72.21
 
@@ -740,6 +740,7 @@ contenu modifié
 contenu modifié
 
 Adoption
+04.02.2002
 14.11.2002
 17.12.2002
 18.02.2003
@@ -790,12 +791,12 @@ Adoption
 20.11.2018
 30.04.2019
 04.07.2019
-16.06.2020
 
 6
 
 Entrée en
 vigueur
+01.01.2002
 01.01.2003
 01.01.2003
 01.01.2003
@@ -846,9 +847,9 @@ vigueur
 01.12.2018
 01.03.2019
 01.07.2019
-01.08.2020
 
 Source (ROF depuis 2002)
+2002_018
 2002_120
 2003_024
 2003_041
@@ -899,29 +900,38 @@ Source (ROF depuis 2002)
 2018_109
 2019_028
 2019_063
-2020_078
 
 122.72.21
 
 Personnel de l'Etat, classification des fonctions – A
 Elément touché
 Annexe 1
+Annexe 1
+Annexe 1
 
 Type de
 modification
 contenu modifié
+contenu modifié
+contenu modifié
 
 Adoption
+16.06.2020
 29.06.2020
+26.05.2021
 
 7
 
 Entrée en
 vigueur
 01.08.2020
+01.08.2020
+01.08.2021
 
 Source (ROF depuis 2002)
+2020_078
 2020_084
+2021_056
 
 Personnel de l'Etat, classification des fonctions – A
 
@@ -1017,6 +1027,8 @@ Haute Ecole pédagogique Fribourg (HEP-PH FR)
 
 Personnel de l'Etat, classification des fonctions – A
 
+122.72.21
+
 3 47
 
 …
@@ -1104,8 +1116,6 @@ Forêts
 5 35
 
 Laboratoire
-
-122.72.21
 
 5 37
 
@@ -1245,6 +1255,7 @@ HEP
 Haute Ecole fribourgeoise de technique et de gestion
 
 Haute Ecole pédagogique
+
 3
 
 122.72.21
@@ -1342,6 +1353,7 @@ Huissier/ière
 Secrétaire
 
 08–10
+
 4
 
 m
@@ -1505,9 +1517,13 @@ Adjoint/e du chef de service
 
 Adjoint/e du directeur *
 
+23–26
+
 530
 
 Adjoint/e de l’administrateur *
+
+23–26
 
 550
 
@@ -1517,18 +1533,19 @@ Adjoint/e de l’administrateur *
 
 Chef/fe de service adjoint/e
 
+25–32
+
 590
 
 Directeur/trice adjoint/e *
 
-23–26
-23–26
-25–32
 27–30
 
 610
 
 Administrateur/trice adjoint/e *
+
+27–30
 
 630
 
@@ -1543,8 +1560,6 @@ Conseiller/ère scientifique
 26–30
 
 5
-
-27–30
 
 m
 
@@ -1588,15 +1603,13 @@ culturelle
 
 Secrétaire général/e
 
-750
-
-Directeur/trice *
-
-m
-
 34
 
 m
+
+750
+
+Directeur/trice *
 
 28–36
 
@@ -1606,14 +1619,23 @@ m
 
 Administrateur/trice *
 
+30–34
+
 790
 
 Lieutenant/e de préfet
+
+25–28
 
 810
 
 …
 
+m
+
+m
+
+* Pour les établissements selon l’article 2 RPers.
 1 20
 
 Traduction
@@ -1727,13 +1749,6 @@ Contrôleur/euse fiscal/e
 Taxateur/trice fiscal/e principal/e
 
 16–17
-
-30–34
-25–28
-
-m
-
-* Pour les établissements selon l’article 2 RPers.
 
 6
 
@@ -1999,7 +2014,7 @@ m
 
 110
 
-Greffier/ière de 1re instance
+Greffier/ière de 1 re instance
 
 21–24
 
@@ -2060,7 +2075,7 @@ cantonal
 
 320
 
-Magistrat/e de 1re instance
+Magistrat/e de 1 re instance
 
 330
 
@@ -2685,11 +2700,15 @@ Enseignant/e DSS
 
 25
 
+m
+
 110
 
 Proviseur/e de collège
 
-26
+27
+
+m
 
 120
 
@@ -2697,6 +2716,10 @@ Directeur/trice d’une
 secondaire supérieur
 
 école
+
+degré 30
+
+m
 
 3 60
 
@@ -2772,12 +2795,7 @@ Professeur/e non diplômé/e CF
 
 du
 
-degré 30
-
 11–16
-
-m
-m
 
 m
 
@@ -3165,6 +3183,7 @@ Contremaître/sse forestier/ière
 4 50
 
 Cuisines
+
 14
 
 122.72.21
