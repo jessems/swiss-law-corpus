@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "411.200"
 title: "Verordnung über die überregionalen Strukturen der Orientierungsschule"
 lang: "de"
-version: "2019-08-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/411.200/versions/2529/show_as_json"
+version: "2021-08-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/411.200/versions/2950/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18757"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die überregionalen Strukturen der Orientierungsschule
 
-vom 12.01.2011 (Stand 01.08.2019)
+vom 12.01.2011 (Stand 01.08.2021)
 
 Der Staatsrat des Kantons Wallis
 
@@ -65,11 +65,11 @@ verordnet:
 
 ###### Art. 7a \* Beteiligung der Wohngemeinde
 
-<sup>1</sup> Die Wohngemeinde entrichtet der Gemeinde respektive der Gemeindevereinigung, welche Schüler in einer Partnerschule des Sports (nachfolgend: PSS) oder in einer immersiven Unterrichtsform unterrichtet, im Sinne eines Schulgeldes einen jährlichen Betrag von 2'000 Franken und übernimmt die Transportkosten des Schülers. Sie beteiligt sich an den Essenskosten gemäss der auf Gemeindeebene geltenden Regelung.
+<sup>1</sup> Die Wohngemeinde entrichtet der Gemeinde respektive der Gemeindevereinigung, welche Schüler in einer Partnerschule des Sports (nachfolgend: PSS) oder in einer immersiven Unterrichtsform aufnimmt, im Sinne eines Schulgeldes einen jährlichen Beitrag von 2'000 Franken pro Schüler sowie den vom Staatsrat festgesetzten Pauschalbetrag pro Schüler im Sinne von Artikel 7 Absatz 1 des Reglements betreffend die Übernahme von Kosten für Schulmaterial und kulturelle und sportliche Aktivitäten in Zusammenhang mit der obligatorischen Schule. Die Wohngemeinde übernimmt die Transportkosten des Schülers und beteiligt sich an den Essenskosten gemäss der auf Gemeindeebene geltenden Regelung. \*
 
 ###### Art. 7b \* Beteiligung der Gast-Orientierungsschule
 
-<sup>1</sup> Die Gast-Orientierungsschule übernimmt das allfällige Schulgeld, welches die von der Wohngemeinde bezahlten 2'000 Franken übersteigt.
+<sup>1</sup> Die Gast-Orientierungsschule übernimmt die allfälligen Schulgelder, welche den von der Wohngemeinde bezahlten jährlichen Beitrag und Pauschalbetrag übersteigen, die in Artikel 7a Absatz 1 erster Satz der vorliegenden Verordnung aufgeführt sind. \*
 
 <sup>2</sup> Die Gast-Orientierungsschule stellt den aufgenommenen Schülern ihre Infrastruktur sowie ihre Verwaltungsstruktur zur Verfügung.
 
@@ -337,13 +337,13 @@ verordnet:
 
 <sup>2</sup> Die Transportkosten zum Schulort gehen zulasten der Wohngemeinde, welche ebenfalls 70 Prozent der Essenskosten übernimmt. \*
 
-<sup>3</sup> Die Transportkosten zum Praktikumsort werden von den Eltern übernommen.
+<sup>3</sup> Die Transportkosten zum Praktikumsort werden von der Wohngemeinde übernommen. \*
 
 <sup>4</sup> Die Eltern beteiligen sich zu 30 Prozent an den Essenskosten. \*
 
 <sup>5</sup> Die Gemeinde, welche die Vorlehrklasse beherbergt, stellt ihre Räumlichkeiten und ihre administrative Infrastruktur zur Verfügung.
 
-<sup>6</sup> Die Schuldirektion der OS, welche die Vorlehrklasse organisiert, informiert die Wohngemeinde des Schülers über die Schul- und die Transportkosten und über die Beteiligung an den Kosten für Mahlzeiten.
+<sup>6</sup> Die Schuldirektion der OS, welche die Vorlehrklasse organisiert, informiert die Wohngemeinde des Schülers über die Schul- und die Transportkosten und über die Beteiligung an den Kosten für Mahlzeiten. \*
 
 ## 3.2 Besondere Platzierung \*
 
@@ -534,6 +534,10 @@ CSW BO/Abl. 8/2011
 | 15.05.2019 | 01.08.2019 | Art. 51 Abs. 3 | geändert | RO/AGS 2019-047 |
 | 15.05.2019 | 01.08.2019 | Art. 53 Abs. 3 | geändert | RO/AGS 2019-047 |
 | 15.05.2019 | 01.08.2019 | Art. 56 Abs. 1 | geändert | RO/AGS 2019-047 |
+| 01.09.2021 | 01.08.2021 | Art. 7a Abs. 1 | geändert | RO/AGS 2021-113 |
+| 01.09.2021 | 01.08.2021 | Art. 7b Abs. 1 | geändert | RO/AGS 2021-113 |
+| 01.09.2021 | 01.08.2021 | Art. 43 Abs. 3 | geändert | RO/AGS 2021-113 |
+| 01.09.2021 | 01.08.2021 | Art. 43 Abs. 6 | geändert | RO/AGS 2021-113 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -551,7 +555,9 @@ CSW BO/Abl. 8/2011
 | Titel 2 | 20.06.2012 | 01.09.2012 | geändert | BO/Abl. 27/2012 |
 | Titel 2.1 | 20.06.2012 | 01.09.2012 | eingefügt | BO/Abl. 27/2012 |
 | Art. 7a | 20.06.2012 | 01.09.2012 | eingefügt | BO/Abl. 27/2012 |
+| Art. 7a Abs. 1 | 01.09.2021 | 01.08.2021 | geändert | RO/AGS 2021-113 |
 | Art. 7b | 20.06.2012 | 01.09.2012 | eingefügt | BO/Abl. 27/2012 |
+| Art. 7b Abs. 1 | 01.09.2021 | 01.08.2021 | geändert | RO/AGS 2021-113 |
 | Art. 7c | 20.06.2012 | 01.09.2012 | eingefügt | BO/Abl. 27/2012 |
 | Titel 2.2 | 20.06.2012 | 01.09.2012 | eingefügt | BO/Abl. 27/2012 |
 | Art. 9 | 20.06.2012 | 01.09.2012 | totalrevidiert | BO/Abl. 27/2012 |
@@ -598,7 +604,9 @@ CSW BO/Abl. 8/2011
 | Art. 41 Abs. 1 | 15.05.2019 | 01.08.2019 | geändert | RO/AGS 2019-047 |
 | Art. 43 Abs. 1 | 15.05.2019 | 01.08.2019 | geändert | RO/AGS 2019-047 |
 | Art. 43 Abs. 2 | 20.06.2012 | 01.09.2012 | geändert | BO/Abl. 27/2012 |
+| Art. 43 Abs. 3 | 01.09.2021 | 01.08.2021 | geändert | RO/AGS 2021-113 |
 | Art. 43 Abs. 4 | 20.06.2012 | 01.09.2012 | geändert | BO/Abl. 27/2012 |
+| Art. 43 Abs. 6 | 01.09.2021 | 01.08.2021 | geändert | RO/AGS 2021-113 |
 | Titel 3.2 | 20.06.2012 | 01.09.2012 | geändert | BO/Abl. 27/2012 |
 | Art. 49 Abs. 1 | 15.05.2019 | 01.08.2019 | geändert | RO/AGS 2019-047 |
 | Art. 51 Abs. 3 | 15.05.2019 | 01.08.2019 | geändert | RO/AGS 2019-047 |
