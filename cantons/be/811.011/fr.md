@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "811.011"
 title: "Verordnung über die Rechte und Pflichten der Patientinnen und Patienten und der Gesundheitsfachpersonen"
 lang: "fr"
-version: "2021-03-01"
-source: "https://www.lexfind.ch/tolv/201996/fr"
+version: "2021-08-01"
+source: "https://www.lexfind.ch/tolv/207877/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20192"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Ordonnance
 sur les droits et les devoirs des patients et patientes et des
 professionnels et professionnelles de la santé (Ordonnance sur les
 patients et les professionnels de la santé, OPat)
-du 23.10.2002 (état au 01.03.2021)
+du 23.10.2002 (état au 01.08.2021)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 38 et 40c de la loi du 2 décembre 1984 sur la santé publique
@@ -73,8 +73,7 @@ dans les lois citées à l'alinéa 2, les dispositions du CCS et de la loi féd�
 Art. 2
 Compétence
 1
-L'Office du médecin cantonal est compétent pour ordonner l'exécution par
-substitution au sens de l'article 26, alinéa 5 LSP.
+L'Office de la santé (ODS) est compétent pour ordonner l'exécution par substitution au sens de l'article 26, alinéa 5 LSP. *
 Art. 3
 Formes des dossiers médicaux
 1
@@ -156,8 +155,8 @@ Art. 7–10 * …
 information de la population
 Art. 11
 1
-L'Office du médecin cantonal informe régulièrement la population des conditions régissant le prélèvement d'organes et de tissus sur des personnes décédées, notamment par le biais de publications dans les feuilles officielles
-d'avis. *
+L'ODS informe régulièrement la population des conditions régissant le prélèvement d'organes et de tissus sur des personnes décédées, notamment par le
+biais de publications dans les feuilles officielles d'avis. *
 
 811.011
 
@@ -311,6 +310,8 @@ Décision
 24.10.2012
 24.10.2012
 16.12.2020
+30.06.2021
+30.06.2021
 
 Entrée en vigueur
 01.01.2003
@@ -324,6 +325,8 @@ Entrée en vigueur
 01.01.2013
 01.01.2013
 01.03.2021
+01.08.2021
+01.08.2021
 
 Elément
 
@@ -342,6 +345,8 @@ Art. 8
 Art. 9
 Art. 10
 Art. 12 al. 3
+Art. 2 al. 1
+Art. 11 al. 1
 
 première version
 modifié
@@ -353,6 +358,8 @@ abrogé
 abrogé
 abrogé
 abrogé
+modifié
+modifié
 modifié
 
 02-74
@@ -366,6 +373,8 @@ modifié
 12-97
 12-97
 21-001
+21-057
+21-057
 
 811.011
 
@@ -380,11 +389,13 @@ Texte législatif
 Préambule
 Art. 1 al. 1, b
 Art. 1 al. 3
+Art. 2 al. 1
 Titre 3
 Art. 7
 Art. 8
 Art. 9
 Art. 10
+Art. 11 al. 1
 Art. 11 al. 1
 Art. 12 al. 3
 
@@ -392,12 +403,14 @@ Art. 12 al. 3
 24.10.2012
 24.10.2012
 24.10.2012
+30.06.2021
 24.10.2012
 24.10.2012
 24.10.2012
 24.10.2012
 24.10.2012
 25.08.2010
+30.06.2021
 16.12.2020
 
 Entrée en vigueur
@@ -405,12 +418,14 @@ Entrée en vigueur
 01.01.2013
 01.01.2013
 01.01.2013
+01.08.2021
 01.01.2013
 01.01.2013
 01.01.2013
 01.01.2013
 01.01.2013
 01.11.2010
+01.08.2021
 01.03.2021
 
 Modification
@@ -421,11 +436,13 @@ première version
 modifié
 abrogé
 modifié
+modifié
 abrogé
 abrogé
 abrogé
 abrogé
 abrogé
+modifié
 modifié
 modifié
 
@@ -433,10 +450,12 @@ modifié
 12-97
 12-97
 12-97
+21-057
 12-97
 12-97
 12-97
 12-97
 12-97
 10-68
+21-057
 21-001
