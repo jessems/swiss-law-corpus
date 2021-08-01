@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Ordinance 3 of 19 June 2020 on Measures to Combat the Coronavirus (COVID-19) (COVID-19 Ordinance 3)"
 lang: "en"
-version: "2021-07-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210721/en/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210721-en-xml-1.xml"
+version: "2021-08-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210802/en/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210802-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ Ordinance 3<br>on Measures to Combat the <br>Coronavirus (COVID-19)
 
 (COVID-19 Ordinance 3)
 
-of 19 June 2020 (Status as of 21 July 2021)
+of 19 June 2020 (Status as of 2 August 2021)
 
 The Swiss Federal Council,
 
@@ -83,7 +83,7 @@ The following persons are exempt from this ban on entry:
 
 <sup>2quater</sup> The State Secretariat for Migration (SEM) shall issue the required directives on exceptions to the ban on entry.[^16]
 
-<sup>3</sup> Decisions taken by the competent authorities may be enforced immediately. Article 65 of the FNIA applies *mutatis m**u**tandis*. An appeal may be filed against the SEM decision within 30 days of notification. The appeal does not have suspensive effect.
+<sup>3</sup> Decisions taken by the competent authorities may be enforced immediately. Article 65 of the FNIA applies *mutatis mutandis*. An appeal may be filed against the SEM decision within 30 days of notification. The appeal does not have suspensive effect.
 
 <sup>4</sup> The criminal provisions of Article 115 FNIA apply *mutatis mutandis*. In the event of any violation of the provision on entry, a ban on entry may also be imposed.
 
@@ -520,7 +520,7 @@ Personal protective equipment that was permitted under Article 24 of the previou
 
 Annex 1
 
-(Art. 3 para. 3, Art. 4 para. 2<sup>ter</sup> and Art. 5)
+(Art. 3 para. 3, 4 para. 2<sup>ter</sup> and 5)
 
 # List of high-risk countries and regions
 
@@ -555,14 +555,13 @@ All countries and regions outside the Schengen area, with the exception of:
 - – North Macedonia
 - – Qatar
 - – Romania
-- – Rwanda
 - – San Marino
 - – Saudi Arabia
 - – Serbia
 - – South Korea
 - – Singapore
 - – Taiwan
-- – Thailand
+- – Ukraine
 - – United States of America
 
 ## 2. High-risk countries and regions with a variant of the Sars-CoV-2 virus that carries a higher risk of infection or causes a more severe form of the disease in comparison with the variant of the virus prevalent in the Schengen area (Art. 3 para. 2 let. b)
@@ -913,8 +912,8 @@ Annex 6
 
 ### 1.3 Analyses for Sars-CoV-2 antibodies
 
-- 1.3.1
-  The Confederation shall pay the costs of analyses for Sars-CoV-2 antibodies:
+- [tab]
+  1.3.1 The Confederation shall pay the costs of analyses for Sars-CoV-2 antibodies:
   - a. if instructed to do so by the responsible cantonal body;
   - b. if instructed to do so by a doctor four weeks after the second vaccination in the case of person with severe immosuppression;
   - c. if instructed to do so by a doctor with a view to deicding whether a specific person should undergo therapy with monoclonal antibodies.
