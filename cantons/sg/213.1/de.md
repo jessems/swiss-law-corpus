@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "213.1"
 title: "Volksschulgesetz"
 lang: "de"
-version: "2021-08-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/213.1/versions/3213/show_as_json"
+version: "2021-08-03"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/213.1/versions/3214/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16116"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Volksschulgesetz
 
 (VSG)
 
-vom 13.01.1983 (Stand 01.08.2021)
+vom 13.01.1983 (Stand 03.08.2021)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -364,7 +364,7 @@ als Gesetz:[^3]
 
 <sup>2</sup> Der Kanton sorgt für behinderungsspezifische Beratung und Unterstützung.\*
 
-<sup>3</sup> Sind die Voraussetzungen nach Abs. 1 dieser Bestimmung nicht erfüllt, besuchen Schülerinnen und Schüler mit besonderem Bildungsbedarf eine Sonderschule.\*
+<sup>3</sup> Sind die Voraussetzungen nach Abs. 1 dieser Bestimmung nicht erfüllt, besuchen Schülerinnen und Schüler mit besonderem Bildungsbedarf eine Sonderschule. Das zuständige Departement und die Sonderschulen stellen gemeinsam sicher, dass jeder Schülerin und jedem Schüler, für die oder den der Besuch einer Sonderschule verfügt wurde, ein entsprechender Platz zur Verfügung steht.\*
 
 ###### Art. 35<sup>ter</sup>\* c) Regelschule oder Schule für Hochbegabte
 
@@ -1421,6 +1421,7 @@ nGS 18–9
 | Art. 35<sup>bis</sup>, Abs. 1, c) | eingefügt | 2014-061 | 19.11.2013 | 01.01.2015 |
 | Art. 35<sup>bis</sup>, Abs. 2 | geändert | 2014-061 | 19.11.2013 | 01.01.2015 |
 | Art. 35<sup>bis</sup>, Abs. 3 | geändert | 2014-061 | 19.11.2013 | 01.01.2015 |
+| Art. 35<sup>bis</sup>, Abs. 3 | geändert | 2021-070 | 03.08.2021 | 03.08.2021 |
 | Art. 35<sup>ter</sup> | eingefügt | 2014-061 | 19.11.2013 | 01.01.2015 |
 | Art. 36 | Artikeltitel geändert | 2014-061 | 19.11.2013 | 01.01.2015 |
 | Art. 36, Abs. 1 | geändert | 2014-061 | 19.11.2013 | 01.01.2015 |
@@ -2253,6 +2254,7 @@ nGS 18–9
 | 04.08.2020 | 01.08.2021 | Art. 115, Abs. 1 | geändert | 2020-095 |
 | 04.08.2020 | 01.08.2021 | Art. 120, Abs. 2 | geändert | 2020-095 |
 | 04.08.2020 | 01.08.2021 | Art. 124, Abs. 1 | geändert | 2020-095 |
+| 03.08.2021 | 03.08.2021 | Art. 35<sup>bis</sup>, Abs. 3 | geändert | 2021-070 |
 
 [^1]: ABl 1981, 1073.
 [^2]: Aufgehoben; siehe nunmehr Art. 2 Bst. m sowie Art. 3 Bst. a und b KV, sGS 111.1.
