@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/380"
 title: "Verordnung vom 23. Juni 2021 über Massnahmen zur Bekämpfung der Covid-19-Epidemie im Bereich des internationalen Personenverkehrs (Covid-19-Verordnung internationaler Personenverkehr)"
 lang: "de"
-version: "2021-06-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/380/20210626/de/xml/fedlex-data-admin-ch-eli-cc-2021-380-20210626-de-xml-1.xml"
+version: "2021-08-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/380/20210804/de/xml/fedlex-data-admin-ch-eli-cc-2021-380-20210804-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Verordnung <br>über Massnahmen zur Bekämpfung <br>des Coronavirus (Covid-19) i
 
 (Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs)
 
-vom 23. Juni 2021 (Stand am 26. Juni 2021)
+vom 23. Juni 2021 (Stand am 4. August 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -252,17 +252,15 @@ Anhang 1
 
 (Art. 2 Abs. 2 und 3, 3 Abs. 1 Bst. a, 4 Abs. 2, 7 Abs. 6, 8 Abs. 1 und 2 Bst. e und f sowie 12 Abs. 1)
 
-# Liste der Staaten und Gebiete mit einer besorgniserregenden Virusvariante<sup>[^7]</sup>
+# Liste der Staaten und Gebiete mit einer besorgniserregenden Virusvariante[^7]
 
 ## 1. Staaten und Gebiete mit einer besorgniserregenden Virusvariante, die immunevasiv ist oder von der noch nicht klar ist, ob sie immunevasiv ist (Art. 2 Abs. 1 und 2)
 
+Diese Liste enthält zurzeit keine Einträge.
+
 ## 2. Staaten und Gebiete mit einer besorgniserregenden Virusvariante, die nicht immunevasiv ist (Art. 2 Abs. 1 und 3)
 
-Indien
-
-Nepal
-
-Vereinigtes Königreich
+Diese Liste enthält zurzeit keine Einträge.
 
 Anhang 2
 
