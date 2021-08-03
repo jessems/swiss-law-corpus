@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/380"
 title: "Ordinanza del 23 giugno 2021 sui provvedimenti per combattere l'epidemia di COVID-19 nel settore del traffico internazionale viaggiatori (Ordinanza COVID-19 traffico internazionale viaggiatori)"
 lang: "it"
-version: "2021-06-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/380/20210626/it/xml/fedlex-data-admin-ch-eli-cc-2021-380-20210626-it-xml-1.xml"
+version: "2021-08-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/380/20210804/it/xml/fedlex-data-admin-ch-eli-cc-2021-380-20210804-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza <br>sui provvedimenti per combattere <br>il coronavirus (COVID-19) nel
 
 (Ordinanza COVID-19 provvedimenti nel settore del traffico internazionale viaggiatori)
 
-del 23 giugno 2021 (Stato 26 giugno 2021)
+del 23 giugno 2021 (Stato 4 agosto 2021)
 
 Il Consiglio federale svizzero,
 
@@ -250,19 +250,17 @@ La presente ordinanza entra in vigore il 26 giugno 2021 alle ore 00.00.
 
 Allegato 1
 
-(art. 2 cpv. 2 e 3, 3 cpv. 1 lett. a, 4 cpv. 2, 7 cpv. 6, 8 cpv. 1 e 2 lett. e f, 12 cpv. 1)
+(art. 2 cpv. 2 e 3, 3 cpv. 1 lett. a, 4 cpv. 2, 7 cpv. 6, 8 cpv. 1 e 2 lett. e nonché f,<br>12 cpv. 1)
 
-# Elenco degli Stati e delle regioni con una variante preoccupante del virus<sup>[^7]</sup>
+# Elenco degli Stati e delle regioni con una variante preoccupante del virus[^7]
 
 ## 1. Stati e regioni con una variante preoccupante del virus immunoevasiva o la cui immunoevasività non è ancora stata chiarita (art. 2 cpv. 1 e 2)
 
+Questo elenco attualmente non contiene voci.
+
 ## 2. Stati e regioni con una variante preoccupante del virus non immunoevasiva (art. 2 cpv. 1 e 3)
 
-India
-
-Nepal
-
-Regno Unito
+Questo elenco attualmente non contiene voci.
 
 Allegato 2
 

@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/380"
 title: "Ordinance of 23 June 2021 on Measures to Combat the COVID-19 epidemic in International Travel (COVID-19 Ordinance on International Travel)"
 lang: "en"
-version: "2021-06-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/380/20210626/en/xml/fedlex-data-admin-ch-eli-cc-2021-380-20210626-en-xml-1.xml"
+version: "2021-08-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/380/20210804/en/xml/fedlex-data-admin-ch-eli-cc-2021-380-20210804-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinance <br>on Measures to Combat <br>the Coronavirus (COVID-19) in <br>Intern
 
 (COVID-19 Ordinance on International Passenger Transport Measures)
 
-of 23 June 2021 (Status as of 26 June 2021)
+of 23 June 2021 (Status as of 4 August 2021)
 
 The Swiss Federal Council,
 
@@ -252,19 +252,17 @@ This Ordinance comes into force on 26 June 2021 at 00.00.
 
 Annex 1
 
-(Art. 2 para. 2 and 3, 3 para. 1 let. a, 4 para. 2, 7 para. 6, 8 para. 1 and 2 let. e and f and 12 para. 1)
+(Art. 2 paras. 2 and 3, 3 para. 1 let. a, 4 para. 2, 7 para. 6, 8 paras. 1 and 2 let. e and f and 12 para. 1)
 
 # List of countries and regions with a variant of the virus of concern<sup>[^7]</sup>
 
-## 1. Countries and regions with a variant of the virus of concern that is immune evasive is or the immune evasive status of which is unclear (Art. 2 para. 1 and 2)
+## 1. Countries and regions with a variant of the virus of concern that is immune evasive is or the immune evasive status of which is unclear (Art. 2 paras. 1 and 2)
 
-## 2. Countries and regions with a variant of the virus of concern that is not immune evasive (Art. 2 para. 1 and 3)
+There are no entries currently on this list
 
-India
+## 2. Countries and regions with a variant of the virus of concern that is not immune evasive (Art. 2 paras. 1 and 3)
 
-Nepal
-
-United Kingdom
+There are no entries currently on this list
 
 Annex 2
 
@@ -280,7 +278,7 @@ Annex 2
   - b. has been authorised by the European Medicines Agency for the European Union and has been administered in full in accordance with the requirements or recommendations of the country in which the vaccination was administered; or
   - c. is authorised under the WHO Emergency Use Listing and has been administered in full in accordance with the requirements or recommendations of the country in which the vaccination was administered.
 - 1.2 The vaccination is regarded as being effective for 12 months from the date on which it was administered in full; the Janssen vaccine is regarded as being effective for 12 months from the 22nd day after it was administered in full.
-- 1.3 Proof of vaccination may be provided in the form of a COVID-19 certificate in accordance with Article 1 letter a number 1 of the COVID-19 Ordinance on Certificates of 4 June 2021[^8] or a recognised foreign certificate in accordance with Section 7 of the COVID-19 Ordinance on Certificates.
+- 1.3 Proof of vaccination may be provided in the form of a COVID-19 certificate in accordance with Article 1 letter a number 1 of the COVID-19 Certificates Ordinance of 4 June 2021[^8] or a recognised foreign certificate in accordance with Section 7 of the COVID-19 Certificates Ordinance.
 - 1.4
   Proof may also be provided in a different form from that in number 1.3. It must be a form of proof that is customary at the time. In addition to the surname, forename and date of birth of the person concerned, it must include the following information:
   - a. the date of vaccination;
@@ -289,7 +287,7 @@ Annex 2
 ## 2 Persons who have recovered
 
 - 2.1 Proof of recovery remains valid for 6 months from the 11th day following confirmation of the infection.
-- 2.2 Proof of recovery may be provided in the form of a COVID-19 certificate in accordance with Article 1 letter a number 2 of the COVID-19 Ordinance on Certificates of 4 June 2021 or a recognised foreign certificate in accordance with Section 7 of the COVID-19 Ordinance on Certificates.
+- 2.2 Proof of recovery may be provided in the form of a COVID-19 certificate in accordance with Article 1 letter a number 2 of the COVID-19 Certificates Ordinance of 4 June 2021 or a recognised foreign certificate in accordance with Section 7 of the COVID-19 Certificates Ordinance.
 - 2.3
   Proof may also be provided in a different form from that in number 2.2. It must be a form of proof that is customary at the time. In addition to the surname, forename and date of birth of the person concerned, it must include the following information:
   - a. confirmation of the infection including the name and address of the confirming body (test centre, doctor, pharmacy, hospital);
