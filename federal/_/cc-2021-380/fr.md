@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/380"
 title: "Ordonnance du 23 juin 2021 sur les mesures destinées à lutter contre la pandémie de COVID-19 dans le domaine du transport international de voyageurs (Ordonnance COVID-19 transport international de voyageurs)"
 lang: "fr"
-version: "2021-06-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/380/20210626/fr/xml/fedlex-data-admin-ch-eli-cc-2021-380-20210626-fr-xml-1.xml"
+version: "2021-08-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/380/20210804/fr/xml/fedlex-data-admin-ch-eli-cc-2021-380-20210804-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance<br>sur les mesures destinées à lutter contre le coronavirus (COVID-
 
 (Ordonnance COVID-19 mesures dans le domaine du transport international de voyageurs)
 
-du 23 juin 2021 (Etat le 26 juin 2021)
+du 23 juin 2021 (Etat le 4 août 2021)
 
 Le Conseil fédéral suisse,
 
@@ -252,17 +252,15 @@ Annexe 1
 
 (art. 2, al. 2 et 3, 3, al. 1, let. a, 4, al. 2, 7, al. 6, 8, al. 1 et 2, let. e et f, et 12, al. 1)
 
-# Liste des États et zones avec un variant préoccupant du virus<sup>[^7]</sup>
+# Liste des États et zones avec un variant préoccupant du virus[^7]
 
-## 1. États et zones avec un variant préoccupant du virus résistant aux anticorps ou dont on ne sait pas encore s’il résiste aux anticorps (art. 2, al. 1 et 2)
+## 1. états ou zones avec un variant préoccupant du virus résistant aux anticorps ou dont on ne sait pas encore s’il résiste aux anticorps (art. 2, al. 1 et 2)
 
-## 2. États ou zones avec un variant préoccupant du virus qui n’est pas résistant aux anticorps (art. 2, al. 1 et 3)
+La liste ne contient actuellement aucune entrée.
 
-Inde
+## 2. états ou zones avec un variant préoccupant du virus qui n’est pas résistant aux anticorps (art. 2, al. 1 et 3)
 
-Népal
-
-Royaume-Uni
+La liste ne contient actuellement aucune entrée.
 
 Annexe 2
 
