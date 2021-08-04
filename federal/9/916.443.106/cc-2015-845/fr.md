@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordonnance du DFI du 18 novembre 2015 réglant les échanges d'importation, de transit et d'exportation d'animaux et de produits animaux avec les pays tiers (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "fr"
-version: "2021-06-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20210604/fr/xml/fedlex-data-admin-ch-eli-cc-2015-845-20210604-fr-xml-1.xml"
+version: "2021-08-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20210805/fr/xml/fedlex-data-admin-ch-eli-cc-2015-845-20210805-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFI<br>réglant les échanges d’importation, de transit et d’e
 
 (OITE-PT-DFI)
 
-du 18 novembre 2015 (Etat le 4 juin 2021)
+du 18 novembre 2015 (Etat le 5 août 2021)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -109,7 +109,7 @@ Annexe 1
 | 10. Directive 96/22/CE | Directive 96/22/CE du Conseil, du 29 avril 1996, concernant l’interdiction d’utilisation de certaines substances à effet hormonal ou thyréostatique et des substances β-agonistes dans les spéculations animales et abrogeant les directives 81/602/CEE, 88/146/CEE et 88/299/CEE, JO L 125 du 23.5.1996, p. 3; modifiée en dernier lieu par la directive 2008/97/CE, JO L 318 du 28.11.2008, p. 9 |
 | 11. ... |  |
 | 12. Décision 2000/572/CE | Décision 2000/572/CE de la Commission du 8 septembre 2000 définissant les conditions de police sanitaire, les conditions sanitaires et la certification vétérinaire pour les importations de viande hachée et de préparations de viandes en provenance de pays tiers et abrogeant la décision 97/29/CE, JO L 240 du 23.9.2000, p. 19; modifiée en dernier lieu par la décision d’exécution (UE) 2017/622, JO L 89 du 1.4.2017, p. 11 |
-| 13. Règlement (CE) n<sup>o</sup> 999/2001 | Règlement (CE) n<sup>o</sup> 999/2001 du Parlement européen et du Conseil du 22 mai 2001 fixant des règles pour la prévention, le contrôle <br>et l’éradication de certaines encéphalopathies spongiformes transmissibles, JO L 147 du 31.5.2001, p. 1; modifié en dernier lieu par le règlement (UE) 2020/1593, JO L 360 du 30.10.2020, p. 13 |
+| 13. Règlement (CE) <br>n<sup>o</sup> 999/2001 | Règlement (CE) no 999/2001 du Parlement européen et du Conseil du 22 mai 2001 fixant des règles pour la prévention, le contrôle et l’éradication de certaines encéphalopathies spongiformes transmissibles, JO L 147 du 31.5.2001, p. 1; modifié en dernier lieu par le règlement (UE) 2021/1176, JO L 256 du 19.7.2021, p. 56 |
 | 14. Règlement (CE) n<sup>o</sup> 178/2002 | Règlement (CE) n<sup>o</sup> 178/2002 du Parlement européen et du Conseil du 28 janvier 2002 établissant les principes généraux et les prescriptions générales de la législation alimentaire, instituant l’Autorité européenne de sécurité des aliments et fixant des procédures relatives à la sécurité des denrées alimentaires, JO L 31 du 1.2.2002, p. 1; modifié en dernier lieu par le règlement (UE) 2019/1381, JO L 231 du 6.9.2019, p. 1 |
 | 15. Décision 2002/805/CE | Décision 2002/805/CE de la Commission du 15 octobre 2002 relative à certaines mesures de protection à l’égard de certains produits d’origine animale destinés à l’alimentation animale et importés d’Ukraine, version du JO L 278 du 16.10.2002, p. 24 |
 | 16. Directive 2002/99/CE | Directive 2002/99/CE du Conseil du 16 décembre 2002 fixant les règles de police sanitaire régissant la production, la transformation, la distribution et l’introduction des produits d’origine animale destinés à la consommation humaine, JO L 18 du 23.1.2003, p. 11 ; modifiée en dernier lieu par la décision d’exécution 2013/417/UE, JO L 206 du 2.8.2013, p. 13 |
@@ -197,7 +197,7 @@ Annexe 1
 | 100. Règlement <br>d’exécution (UE) 2020/2236 | Règlement d’exécution (UE) 2020/2236 de la Commission du 16 décembre 2020 portant modalités d’application des règlements (UE) 2016/429 et (UE) 2017/625 du Parlement européen et du Conseil en ce qui concerne les modèles de certificat zoosanitaire pour l’entrée dans l’Union et les mouvements au sein de l’Union d’envois d’animaux aquatiques et de certains produits d’origine animale issus d’animaux aquatiques, ainsi qu’en ce qui concerne la certification officielle relative à ces certificats, et abrogeant le règlement (CE) n<sup>o</sup> 1251/2008, JO L 442 du 30.12.2020, p. 410; modifié en dernier lieu par le règlement d’exécution (UE) 2021/619, JO L 131 du 16.4.2021, p. 72 |
 | 101. Décision <br>d’exécution (UE) 2021/361 | Décision d’exécution (UE) 2021/361 de la Commission du 22 février 2021 établissant des mesures d’urgence pour les mouvements entre États membres et l’entrée dans l’Union d’envois de salamandres en rapport avec une infection à Batrachochytrium salamandrivorans, version du JO L 69 du 26.2.2021, p. 12 |
 | 102. Règlement <br>d’exécution (UE) 2021/403 | Règlement d’exécution (UE) 2021/403 de la Commission du 24 mars 2021 portant modalités d’application des règlements (UE) 2016/429 et (UE) 2017/625 du Parlement européen et du Conseil en ce qui concerne les modèles de certificat zoosanitaire et les modèles de certificat zoosanitaire/officiel pour l’entrée dans l’Union et les mouvements entre les États membres d’envois de certaines catégories d’animaux terrestres et de leurs produits germinaux, ainsi qu’en ce qui concerne la certification officielle relative à ces certificats, et abrogeant la décision 2010/470/UE, JO L 113 du 31.3.2021, p. 1; modifié en dernier lieu par le règlement d’exécution (UE) 2021/619, JO L 131 du 16.4.2021, p. 72 |
-| 103. Règlement <br>d’exécution (UE) 2021/404 | Règlement d’exécution (UE) 2021/404 de la Commission du 24 mars 2021 établissant les listes des pays tiers, territoires et zones de pays tiers et territoires en provenance desquels l’entrée dans l’Union d’animaux, de produits germinaux et de produits d’origine animale est autorisée conformément au règlement (UE) 2016/429 du Parlement européen et du Conseil, JO L 114 du 31.3.2021, p. 1; modifié en dernier lieu par le règlement d’exécution (UE) 2021/634, JO L 132 du 19.4.2021, p. 108 |
+| 103. Règlement <br>d’exécution <br>(UE) 2021/404 | Règlement d’exécution (UE) 2021/404 de la Commission du 24 mars 2021 établissant les listes des pays tiers, territoires et zones <br>de pays tiers et territoires en provenance desquels l’entrée dans l’Union d’animaux, de produits germinaux et de produits d’origine animale est autorisée conformément au règlement (UE) 2016/429 <br>du Parlement européen et du Conseil, JO L 114 du 31.3.2021, p. 1; modifié en dernier lieu par le règlement d’exécution (UE) 2021/1178, JO L 256 du 19.7.2021, p. 63 |
 | 104. Règlement <br>d’exécution (UE) 2021/405 | Règlement d’exécution (UE) 2021/405 de la Commission du 24 mars 2021 établissant les listes des pays tiers ou régions de pays tiers en provenance desquels l’entrée dans l’Union de certains animaux et biens destinés à la consommation humaine est autorisée conformément au règlement (UE) 2017/625 du Parlement européen et du Conseil, JO L 114 du 31.3.2021, p. 118; modifié en dernier lieu par le règlement d’exécution (UE) 2021/606, JO L 129 du 15.4.2021, p. 65 |
 
 Annexe 2
