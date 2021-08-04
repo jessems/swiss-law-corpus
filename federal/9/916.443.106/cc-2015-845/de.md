@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Verordnung des EDI vom 18. November 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten (EDAV-DS-EDI)"
 short: "EDAV-DS-EDI"
 lang: "de"
-version: "2021-06-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20210604/de/xml/fedlex-data-admin-ch-eli-cc-2015-845-20210604-de-xml-1.xml"
+version: "2021-08-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20210805/de/xml/fedlex-data-admin-ch-eli-cc-2015-845-20210805-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI<br>über die Ein-, Durch- und Ausfuhr von Tieren und <br>Tier
 
 (EDAV-DS-EDI)
 
-vom 18. November 2015 (Stand am 4. Juni 2021) (Stand am 4. Juni 2021)
+vom 18. November 2015 (Stand am 5. August 2021) (Stand am 5. August 2021)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -109,7 +109,7 @@ Anhang 1
 | 10. Richtlinie 96/22/EG | Richtlinie 96/22/EG des Rates vom 29. April 1996 über das Verbot der Verwendung bestimmter Stoffe mit hormonaler bzw. thyreostatischer Wirkung und von β-Agonisten in der tierischen Erzeugung und zur Aufhebung der Richtlinien 81/602/EWG, 88/146/EWG und 88/299/EWG, ABl. L 125 vom 23.5.1996, S. 3; zuletzt geändert durch Richtlinie 2008/97/EG, ABl. L 318 vom 28.11.2008, S. 9. |
 | 11. ... |  |
 | 12. Entscheidung 2000/572/EG | Entscheidung 2000/572/EG der Kommission vom 8. September 2000 zur Festlegung der Veterinärbedingungen und der Veterinärbescheini-gungen für die Einfuhr von Hackfleisch/Faschiertem und Fleischzu-bereitungen aus Drittländern und zur Aufhebung der Entscheidung 97/29/EG, ABl. L 240 vom 23.9.2000, S. 19; zuletzt geändert durch Durchführungsbeschluss (EU) 2017/622, ABl. L 89 vom 1.4.2017, S. 11. |
-| 13. Verordnung (EG) Nr. 999/2001 | Verordnung (EG) Nr. 999/2001 des Europäischen Parlaments und <br>des Rates vom 22. Mai 2001 mit Vorschriften zur Verhütung, <br>Kontrolle und Tilgung bestimmter transmissibler spongiformer Enzephalopathien, ABl. L 147 vom 31.5.2001, S. 1; zuletzt geändert durch Verordnung (EU) 2020/1593, ABl. L 360 vom 30.10.2020, S. 13. |
+| 13. Verordnung (EG) Nr. 999/2001 | Verordnung (EG) Nr. 999/2001 des Europäischen Parlaments und des Rates vom 22. Mai 2001 mit Vorschriften zur Verhütung, Kontrolle und Tilgung bestimmter transmissibler spongiformer Enzephalopathien, ABl. L 147 vom 31.5.2001, S. 1; zuletzt geändert durch Verordnung (EU) 2021/1176, ABl. L 256 vom 19.7.2021, S. 56. |
 | [tab]14. Verordnung (EG) Nr. 178/2002 | Verordnung (EG) Nr. 178/2002 des Europäischen Parlaments und des Rates vom 28. Januar 2002 zur Festlegung der allgemeinen Grundsätze und Anforderungen des Lebensmittelrechts, zur Errichtung der Europäischen Behörde für Lebensmittelsicherheit und zur Festlegung von Verfahren zur Lebensmittelsicherheit, ABl. L 31 vom 1.2.2002, S. 1; zuletzt geändert durch Verordnung (EU) 2019/1381, ABl. L 231 vom 6.9.2019, S. 1. |
 | 15. Entscheidung 2002/805/EG | Entscheidung 2002/805/EG der Kommission vom 15. Oktober 2002 über Schutzmassnahmen betreffend für die Tierernährung bestimmte und aus der Ukraine eingeführte Erzeugnisse tierischen Ursprungs, Fassung gemäss ABl. L 278 vom 16.10.2002, S. 24. |
 | 16. Richtlinie 2002/99/EG | Richtlinie 2002/99/EG des Rates vom 16. Dezember 2002 zur Festlegung von tierseuchenrechtlichen Vorschriften für das Herstellen, die Verarbeitung, den Vertrieb und die Einfuhr von Lebensmitteln tierischen Ursprungs, ABl. L 18 vom 23.1.2003, S. 11; zuletzt geändert durch Durchführungsbeschluss 2013/417/EU, ABl. L 206 vom 2.8.2013, S. 13. |
@@ -197,7 +197,7 @@ Anhang 1
 | 100. Durchführungsverordnung (EU) 2020/2236 | Durchführungsverordnung (EU) 2020/2236 der Kommission vom 16. Dezember 2020 mit Durchführungsbestimmungen zu den Verordnungen (EU) 2016/429 und (EU) 2017/625 des Europäischen Parlaments und des Rates hinsichtlich der Muster für Veterinärbescheinigungen für den Eingang in die Union von Sendungen von Wassertieren und von bestimmten Erzeugnissen tierischen Ursprungs aus Wassertieren und für deren Verbringungen innerhalb der Union sowie hinsichtlich der amtlichen Bescheinigungstätigkeit im Zusammenhang mit derartigen Bescheinigungen und zur Aufhebung der Verordnung (EG) Nr. 1251/2008, ABl. L 442 vom 30.12.2020, S. 410, zuletzt geändert durch Durchführungsverordnung (EU) 2021/619, ABl. L 131 vom 16.4.2021, S. 72. |
 | [tab]101. Durchführungsbeschluss (EU) 2021/361 | Durchführungsbeschluss (EU) 2021/361 der Kommission vom 22. Februar 2021 zur Festlegung von Sofortmassnahmen für Verbringungen zwischen Mitgliedstaaten und den Eingang in die Union von Sendungen mit Salamandern im Zusammenhang mit der Infektion mit Batrachochytrium salamandrivorans, Fassung gemäss ABl. L 69 vom 26.2.2021, S. 12. |
 | [tab]102. Durchführungsverordnung (EU) 2021/403 | Durchführungsverordnung (EU) 2021/403 der Kommission vom 24. März 2021 mit Durchführungsbestimmungen zu den Verordnungen (EU) 2016/429 und (EU) 2017/625 des Europäischen Parlaments und des Rates hinsichtlich der Muster für Veterinärbescheinigungen, der Muster für amtliche Bescheinigungen und der Muster für Veterinär-/amtliche Bescheinigungen für den Eingang in die Union von Sendungen bestimmter Kategorien von Landtieren und ihres Zuchtmaterials und für deren Verbringungen zwischen Mitgliedstaaten, hinsichtlich der amtlichen Bescheinigungstätigkeit im Zusammenhang mit derartigen Bescheinigungen sowie zur Aufhebung des Beschlusses 2010/470/EU, ABl. L 113 vom 31.3.2021, S. 1, zuletzt geändert durch Durchführungsverordnung (EU) 2021/619, ABl. L 131 vom 16.4.2021, S. 72 |
-| [tab]103. Durchführungsverordnung (EU) 2021/404 | Durchführungsverordnung (EU) 2021/404 der Kommission vom 24. März 2021 zur Festlegung der Listen von Drittländern, Gebieten und Zonen derselben, aus denen der Eingang in die Union von Tieren, Zuchtmaterial und Erzeugnissen tierischen Ursprungs gemäss der Verordnung (EU) 2016/429 des Europäischen Parlaments und des Rates zulässig ist, ABl. L 114 vom 31.3.2021, S. 1, zuletzt geändert durch Durchführungsverordnung (EU) 2021/634, ABl. L 132 vom 19.4.2021, S. 108. |
+| 103. Durchführungsverordnung (EU) 2021/404 | Durchführungsverordnung (EU) 2021/404 der Kommission vom 24. März 2021 zur Festlegung der Listen von Drittländern, Gebieten und Zonen derselben, aus denen der Eingang in die Union von Tieren, Zuchtmaterial und Erzeugnissen tierischen Ursprungs gemäss der Verordnung (EU) 2016/429 des Europäischen Parlaments und des Rates zulässig ist, ABl. L 114 vom 31.3.2021, S. 1; zuletzt geändert durch Durchführungsverordnung (EU) 2021/1178, ABl. L 256 vom 19.7.2021, S. 63. |
 | 104. Durchführungsverordnung (EU) 2021/405 | Durchführungsverordnung (EU) 2021/405 der Kommission vom 24. März 2021 zur Festlegung der Listen der Drittländer oder Drittlandsgebiete, aus denen gemäss der Verordnung (EU) 2017/625 des Europäischen Parlaments und des Rates der Eingang bestimmter für den menschlichen Verzehr bestimmter Tiere und Waren in die Union zulässig ist, ABl. L 114 vom 31.3.2021, S. 118; zuletzt geändert durch Durchführungsverordnung (EU) 2021/606, ABl. L 129 vom 15.4.2021, S. 65. |
 
 Anhang 2
