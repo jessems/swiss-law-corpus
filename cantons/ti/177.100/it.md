@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "177.100"
 title: "Legge sull’organizzazione giudiziaria"
 lang: "it"
-version: "2021-05-21"
-source: "https://www.lexfind.ch/tolv/206562/it"
+version: "2021-08-06"
+source: "https://www.lexfind.ch/tolv/207987/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32191"
 format: "pdf"
 ---
@@ -1008,20 +1008,19 @@ quali l’arresto e il sequestro di documenti e oggetti, dandone immediato avvis
 Capitolo VI
 Ufficio del giudice dei provvedimenti coercitivi92
 Organizzazione
-Art. 7093 1Vi sono tre giudici dei provvedimenti coercitivi, compreso il presidente, con giurisdizione
-sull’intero territorio del Cantone, i quali costituiscono un Ufficio che ha sede a Lugano.
+Art. 7093 1Vi sono quattro giudici dei provvedimenti coercitivi, compreso il presidente, con
+giurisdizione sull’intero territorio del Cantone, i quali costituiscono un Ufficio che ha sede a Lugano.94
 2I componenti dell’Ufficio del giudice dei provvedimenti coercitivi si sostituiscono a vicenda in caso di
 esclusione o di ricusa.
 3In caso di esclusione o di ricusa di tutti i membri dell’Ufficio, la Corte dei reclami penali designa un
 giudice straordinario, che deve avere i requisiti per essere giudice dei provvedimenti coercitivi.
 Competenze
 a) in generale
-Art. 7194 1I giudici dei provvedimenti coercitivi esercitano le competenze previste dal codice di
+Art. 7195 1I giudici dei provvedimenti coercitivi esercitano le competenze previste dal codice di
 procedura penale e dalle altre leggi; essi sono competenti a selezionare le informazioni secondo l’art.
-271 cpv. 1 CPP.95
+271 cpv. 1 CPP.96
 2I giudici dei provvedimenti coercitivi decidono collegialmente i criteri di ripartizione interna dei
 procedimenti.
-
 Cpv. modificato dalla L 23.9.2014; in vigore dal 14.11.2014 - BU 2014, 486.
 Art. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 245.
 90 Lett. modificata dalla L 23.9.2014; in vigore dal 14.11.2014 - BU 2014, 486.
@@ -1029,8 +1028,9 @@ Art. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 245.
 92 Titolo modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 245.
 93 Art. modificato dalla L 20.9.2016; in vigore dal 7.3.2017 - BU 2017, 31; precedente modifica: BU 2010,
 245.
-94 Art. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 245.
-95 Cpv. modificato dalla L 15.3.2011; in vigore dal 1.1.2011 - BU 2011, 265.
+94 Cpv. modificato dalla L 1.6.2021; in vigore dal 6.8.2021 - BU 2021, 242.
+95 Art. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 245.
+96 Cpv. modificato dalla L 15.3.2011; in vigore dal 1.1.2011 - BU 2011, 265.
 88
 89
 
@@ -1041,7 +1041,7 @@ Art. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 245.
 
 competenza.
 b) del presidente
-Art. 7296 Il presidente ha le seguenti attribuzioni:
+Art. 7297 Il presidente ha le seguenti attribuzioni:
 a) coordina l’attività dell’Ufficio e vigila sul suo funzionamento;
 b) riunisce e presiede il collegio dei giudici dei provvedimenti coercitivi;
 c) vigila sull’applicazione dei criteri di ripartizione dei procedimenti;
@@ -1049,12 +1049,12 @@ d) dirime i conflitti di competenza;
 e) decide le sostituzioni ai sensi dell’art. 70 cpv. 2;
 f) rappresenta l’Ufficio del giudice dei provvedimenti coercitivi.
 c) in materia di applicazione della pena
-Art. 7397 1I giudici dei provvedimenti coercitivi fungono da giudici dell’applicazione della pena, con
+Art. 7398 1I giudici dei provvedimenti coercitivi fungono da giudici dell’applicazione della pena, con
 giurisdizione sull’intero territorio del Cantone, nei casi stabiliti dalla legge.
 2Per la ricusazione, si applicano per analogia le disposizioni del CPP; la relativa decisione spetta, se
 del caso, alla Corte di appello e di revisione penale.
 Capitolo VII
-…98
+…99
 Capitolo VIII
 Consiglio della magistratura
 Competenze e sede
@@ -1088,14 +1088,14 @@ altri magistrati, ex magistrati o altri cittadini attivi; non più di due membri
 essere scelti fra avvocati iscritti all’Ordine degli avvocati del Cantone Ticino.
 Dichiarazione di fedeltà
 
-96
 97
+98
 
 Art. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 245.
 Art. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 245; precedente modifica: BU 2007,
 
 5.
-98 Capitolo abrogato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 245; precedenti modifiche: BU
+99 Capitolo abrogato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 245; precedenti modifiche: BU
 2007, 5 e 21.
 
 17
@@ -1117,15 +1117,15 @@ b) la segnalazione al Dipartimento delle istituzioni di eventuali problemi di na
 c) l’adozione di sanzioni disciplinari nei confronti dei magistrati;
 d) l’esonero dei magistrati quando per malattia fisica o psichica o per altre cause non possono
 adempiere convenientemente ai doveri della carica;
-e) lo svincolo del magistrato dal segreto d’ufficio;99
+e) lo svincolo del magistrato dal segreto d’ufficio;100
 f) il preavviso sulle candidature di coloro che sono già in carica in una funzione sottoposta alla sua
-vigilanza.100
+vigilanza.101
 3In caso di esonero per malattia fisica o psichica o per altre cause, si applicano al magistrato le norme
 relative alla disdetta del rapporto d’impiego previste dagli art. 60 cpv. 1, 2, 3 lett. b, c, d, e cpv. 5, 60a
-cpv. 2 e 3 e 61 della legge sull’ordinamento degli impiegati dello Stato e dei docenti.101
-4…102
+cpv. 2 e 3 e 61 della legge sull’ordinamento degli impiegati dello Stato e dei docenti.102
+4…103
 Sanzioni disciplinari
-Art. 80103 1Nei confronti del magistrato inadempiente nell’esercizio delle sue funzioni o che, con il
+Art. 80104 1Nei confronti del magistrato inadempiente nell’esercizio delle sue funzioni o che, con il
 suo comportamento, offende la dignità della magistratura, il Consiglio può infliggere le seguenti
 sanzioni disciplinari:
 a) l’ammonimento;
@@ -1137,7 +1137,7 @@ grado di colpa e il comportamento anteriore del magistrato.
 3Il magistrato destituito diventa ineleggibile a qualsiasi carica giudiziaria.
 4Al magistrato destituito viene versata unicamente la prestazione di libero passaggio conformemente
 al regolamento di previdenza dell’Istituto di previdenza del Cantone Ticino: in caso di evento a partire
-dai 60 anni, il magistrato ha diritto alle prestazioni per pensionamento per limiti di età.104
+dai 60 anni, il magistrato ha diritto alle prestazioni per pensionamento per limiti di età.105
 Avvio del procedimento
 1Il procedimento disciplinare è avviato dal Consiglio della magistratura d’ufficio o su
 Art. 81
@@ -1157,13 +1157,12 @@ Art. 83
 infondate, dandone avviso al magistrato interessato, al denunciante e agli altri membri del Consiglio.
 Lett. introdotta dalla L 27.2.2007; in vigore dal 1.9.2007 - BU 2007, 603.
 Lett. introdotta dalla L 27.2.2007; in vigore dal 1.9.2007 - BU 2007, 603.
-101 Cpv. modificato dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 308.
-102 Cpv. abrogato dalla L 27.2.2007; in vigore dal 1.9.2007 - BU 2007, 603.
-103 Art. modificato dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 308.
-104 Cpv. introdotto dalla L 6.11.2012; in vigore dal 1.1.2013 - BU 2012, 635.
-99
-
+102 Cpv. modificato dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 308.
+103 Cpv. abrogato dalla L 27.2.2007; in vigore dal 1.9.2007 - BU 2007, 603.
+104 Art. modificato dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 308.
+105 Cpv. introdotto dalla L 6.11.2012; in vigore dal 1.1.2013 - BU 2012, 635.
 100
+101
 
 18
 
@@ -1181,13 +1180,13 @@ questo compito ad un suo membro.
 mesi dall’apertura dell’istruzione, l’esistenza di un procedimento penale contro un magistrato. Le
 autorità giudiziarie e amministrative informano il Consiglio della magistratura sulle decisioni di
 condanna per infrazioni di carattere penale o amministrativo pronunciate a carico di un magistrato in
-Svizzera o all’estero nella misura in cui ne vengano a conoscenza.105
+Svizzera o all’estero nella misura in cui ne vengano a conoscenza.106
 Sentenza
 1Il Consiglio della magistratura, riservato l’art. 83 cpv. 1, delibera a numero completo e a
 Art. 85
 maggioranza dei voti.
 2La sentenza del Consiglio deve essere motivata.
-3…106
+3…107
 4La sentenza è intimata al magistrato, al Consiglio di Stato e al Gran Consiglio, per il tramite del suo
 presidente. Essa è intimata al solo Consiglio di Stato se concerne magistrati di elezione popolare. È
 inoltre intimata al denunciante, se del caso, per estratto.
@@ -1195,21 +1194,21 @@ inoltre intimata al denunciante, se del caso, per estratto.
 particolari lo giustificano.
 Commissione di ricorso
 1Contro la sentenza del Consiglio della magistratura è dato ricorso a una commissione
-Art. 85a107
+Art. 85a108
 di ricorso sulla magistratura entro il termine di trenta giorni; la decisione della commissione di ricorso
-è inappellabile e immediatamente esecutiva.108
+è inappellabile e immediatamente esecutiva.109
 2La commissione di ricorso si compone di un presidente, due membri e due supplenti eletti dal Gran
 Consiglio che devono adempiere ai requisiti di eleggibilità ai sensi dell’art. 17 cpv. 1. Per il resto, sono
 applicabili per analogia le norme sul Consiglio della magistratura.
 3È applicabile l’art. 85 cpv. 4 e 5.
 Prescrizione
-Art. 86109 1Il diritto di punire disciplinarmente si prescrive in un anno dal giorno in cui l’autorità di
+Art. 86110 1Il diritto di punire disciplinarmente si prescrive in un anno dal giorno in cui l’autorità di
 sorveglianza è venuta a conoscenza dei fatti contestati.
 2La prescrizione è interrotta da qualsiasi atto istruttorio dell’autorità di sorveglianza.
 3L’azione disciplinare decade definitivamente dieci anni dopo la commissione dei fatti contestati.
 4È riservata la maggior prescrizione per atti penalmente perseguibili.
 Ricusa
-Art. 87110 1Per la ricusa dei membri e dei supplenti del Consiglio della magistratura e della
+Art. 87111 1Per la ricusa dei membri e dei supplenti del Consiglio della magistratura e della
 commissione di ricorso si applicano per analogia le disposizioni del CPC.
 2Il Consiglio della magistratura e la commissione di ricorso decidono sulla ricusa, senza il membro
 ricusato e completandosi con i supplenti.
@@ -1221,22 +1220,22 @@ Norme suppletorie
 
 Cpv. modificato dalla L 4.6.2012; in vigore dal 10.8.2012 - BU 2012, 364.
 Cpv. abrogato dalla L 27.2.2007; in vigore dal 1.9.2007 - BU 2007, 603.
-107 Art. introdotto dalla L 27.2.2007; in vigore dal 1.9.2007 - BU 2007, 603 e 608.
-108 Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 472.
-109 Art. modificato dalla L 27.2.2007; in vigore dal 1.9.2007 - BU 2007, 603.
-110 Art. modificato dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 314.
-105
+108 Art. introdotto dalla L 27.2.2007; in vigore dal 1.9.2007 - BU 2007, 603 e 608.
+109 Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 472.
+110 Art. modificato dalla L 27.2.2007; in vigore dal 1.9.2007 - BU 2007, 603.
+111 Art. modificato dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 314.
 106
+107
 
 19
 
 177.100
-Art. 88111 Le norme della legge sulla procedura amministrativa del 24 settembre 2013 sono
+Art. 88112 Le norme della legge sulla procedura amministrativa del 24 settembre 2013 sono
 applicabili per analogia nei casi non espressamente previsti dalla presente legge.
 TITOLO III
 Disposizioni transitorie e finali
 Disposizione transitoria sugli assessori-giurati di primo grado e di appello
-Art. 89112 1Il periodo di nomina degli assessori-giurati di primo grado e di appello eletti con la
+Art. 89113 1Il periodo di nomina degli assessori-giurati di primo grado e di appello eletti con la
 revisione legislativa concernente l’istituzione della figura di assessore-giurato del Tribunale penale
 cantonale e della Corte di appello e di revisione penale termina al momento del rinnovo integrale del
 Tribunale di appello.
@@ -1256,7 +1255,7 @@ Entrata in vigore
 Art. 92
 Decorsi i termini per l’esercizio del diritto di referendum, la presente legge con il relativo
 allegato è pubblicata nel Bollettino ufficiale delle leggi e degli atti esecutivi ed entra immediatamente
-in vigore.113
+in vigore.114
 Pubblicata nel BU 2006, 216 e 279.
 Diritto transitorio della legge di applicazione del codice di diritto processuale civile svizzero del 24
 giugno 2010 (LACPC) - BU 2010, 311.
@@ -1271,8 +1270,8 @@ processuale civile svizzero del 19 dicembre 2008.
 Art. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 481.
 Art. reintrodotto dalla L 15.12.2011; in vigore dal 7.2.2012 - BU 2012, 69; precedente modifica: BU
 2009, 159.
-113 Entrata in vigore: 14 luglio 2006 - BU 2006, 232.
-111
+114 Entrata in vigore: 14 luglio 2006 - BU 2006, 232.
 112
+113
 
 20
