@@ -4,8 +4,8 @@ sr: "0.631.242.04"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/308_308_308"
 title: "Convenzione del 20 maggio 1987 relativa ad un regime comune di transito (con appendici e Protocollo addizionale)"
 lang: "it"
-version: "2021-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/308_308_308/20210601/it/xml/fedlex-data-admin-ch-eli-cc-1988-308_308_308-20210601-it-xml-2.xml"
+version: "2021-08-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/308_308_308/20210810/it/xml/fedlex-data-admin-ch-eli-cc-1988-308_308_308-20210810-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convenzione<br>relativa ad un regime comune di transito[^1]
 
 Conclusa il 20 maggio 1987<br>Approvata dall’Assemblea federale l’8 ottobre 1987[^2]<br>Strumento di ratificazione depositato dalla Svizzera il 28 ottobre 1987<br>Entrata in vigore il 1° gennaio 1988
 
-(Stato 1° giugno 2021)
+(Stato 10 agosto 2021)
 
 La Repubblica d’Austria, la Repubblica di Finlandia, la Repubblica d’Islanda,<br>il Regno di Norvegia, il Regno di Svezia, la Confederazione Svizzera (in seguito <br>denominati «Paesi AELS») e la Comunità economica europea (in seguito denominata «Comunità»),
 
@@ -1993,13 +1993,13 @@ dell’appendice I
   La dichiarazione di transito utilizzata per la procedura di continuità operativa deve essere riconoscibile da tutte le parti interessate dall’operazione di transito al fine di evitare problemi all’ufficio doganale di passaggio, all’ufficio doganale di destinazione e al momento dell’arrivo presso il destinatario autorizzato. Pertanto l’utilizzazione dei documenti è limitata nel modo seguente:
   - – un documento amministrativo unico (DAU); o
   - – un DAU stampato su carta normale dal sistema informatico dell’operatore economico, come previsto nell’appendice III, allegato B6, o
-  - a decorrere dalla data di introduzione dell’aggiornamento del NCTS di cui all’allegato della decisione di esecuzione (UE) 2016/578 della Commissione, dell’11 aprile 2016, che stabilisce il programma di lavoro relativo allo sviluppo e all’utilizzazione dei sistemi elettronici previsti dal codice doganale dell’Unione (GU L 99 del 15.4.2016, pag. 6), un DAU stampato su carta normale dal sistema informatico dell’operatore economico, come previsto nell’appendice III, allegato B6 *bis*; o
+  - a decorrere dalla data di introduzione dell’aggiornamento del NCTS di cui all’allegato della decisione di esecuzione (UE) 2016/578, un DAU stampato su carta normale dal sistema informatico dell’operatore economico, come previsto nell’appendice III, allegato B6 *bis*; o
   - – un documento di accompagnamento transito (DAT), integrato, se necessario, dall’elenco degli articoli (EdA),
-  - a decorrere dalla data di introduzione dell’aggiornamento del NCTS di cui all’allegato della decisione di esecuzione (UE) 2016/578 della Commissione, dell’11 aprile 2016, che stabilisce il programma di lavoro relativo allo sviluppo e all’utilizzazione dei sistemi elettronici previsti dal codice doganale dell’Unione (GU L 99 del 15.4.2016, pag. 6), un documento di accompagnamento transito (DAT) integrato dall’elenco degli articoli (EdA).
+  - a decorrere dalla data di introduzione dell’aggiornamento del NCTS di cui all’allegato della decisione di esecuzione (UE) 2016/578, un documento di accompagnamento transito (DAT) integrato dall’elenco degli articoli (EdA);
 - 2.2. La dichiarazione di transito può essere completata con uno o più formulari complementari, utilizzando il formulario di cui all’allegato I, appendice 3, della Convenzione relativa alla semplificazione delle formalità negli scambi di merci, firmata a Interlaken il 20 maggio 1987 («Convenzione DAU»). I formulari costituiscono parte integrante della dichiarazione. Distinte di carico conformi all’appendice III, allegato B5, e fornite utilizzando il modello di cui all’appendice III, allegato B4, possono essere utilizzate come parte descrittiva di una dichiarazione di transito scritta, di cui formano parte integrante, al posto dei formulari complementari.
-- A decorrere dalla data di introduzione dell’aggiornamento del NCTS di cui all’allegato della decisione di esecuzione (UE) 2016/578 della Commissione, dell’11 aprile 2016, che stabilisce il programma di lavoro relativo allo sviluppo e all’utilizzazione dei sistemi elettronici previsti dal codice doganale dell’Unione (GU L 99 del 15.4.2016, pag. 6), distinte di carico conformi all’appendice III, allegato B5 *bis*, e redatte utilizzando il modello che figura nell’appendice III, allegato B4 *bis*, possono essere utilizzate come parte descrittiva di una dichiarazione di transito scritta, di cui formano parte integrante, al posto dei formulari complementari.
+- A decorrere dalla data di introduzione dell’aggiornamento del NCTS di cui all’allegato della decisione di esecuzione (UE) 2016/578, distinte di carico conformi all’appendice III, allegato B5 *bis*, e redatte utilizzando il modello che figura nell’appendice III, allegato B4 *bis*, possono essere utilizzate come parte descrittiva di una dichiarazione di transito scritta, di cui formano parte integrante, al posto dei formulari complementari.
 - 2.3. Ai fini dell’applicazione del punto 2.1 del presente allegato, la dichiarazione di transito è compilata conformemente all’appendice III, allegato B6.
-- A decorrere dalla data di introduzione dell’aggiornamento del NCTS di cui all’allegato della decisione di esecuzione (UE) 2016/578 della Commissione, dell’11 aprile 2016, che stabilisce il programma di lavoro relativo allo sviluppo e all’utilizzazione dei sistemi elettronici previsti dal codice doganale dell’Unione (GU L 99 del 15.4.2016, pag. 6), ai fini dell’applicazione del punto 2.1 del presente allegato, la dichiarazione di transito è compilata conformemente all’appendice III, allegato B6 *bis.*
+- A decorrere dalla data di introduzione dell’aggiornamento del NCTS di cui all’allegato della decisione di esecuzione (UE) 2016/578, ai fini dell’applicazione del punto 2.1 del presente allegato, la dichiarazione di transito è compilata conformemente all’appendice III, allegato B6 *bis*.
 
 ## Capitolo II: Modalità di applicazione
 
@@ -2007,7 +2007,7 @@ dell’appendice I
 - 3.1.
   Le modalità di applicazione sono le seguenti:
   - – la dichiarazione di transito è compilata e presentata all’ufficio doganale di partenza negli esemplari 1, 4 e 5 del DAU in conformità della Convenzione DAU, o in due esemplari del DAT, integrati, se necessario, dall’elenco degli articoli, in conformità dell’appendice III, allegati A3, A4, A5 e A6;
-  - a decorrere dalla data di introduzione dell’aggiornamento del NCTS di cui all’allegato della decisione di esecuzione (UE) 2016/578 della Commissione, dell’11 aprile 2016, che stabilisce il programma di lavoro relativo allo sviluppo e all’utilizzazione dei sistemi elettronici previsti dal codice doganale dell’Unione (GU L 99 del 15.4.2016, pag. 6), la dichiarazione di transito è compilata e presentata all’ufficio doganale di partenza negli esemplari 1, 4 e 5 del DAU in conformità della Convenzione DAU, o in due esemplari del DAT, integrati, se necessario, dall’elenco degli articoli, in conformità dell’appendice III, allegati A3 *bis*, A4 *bis*, A5 *bis* e A6 *bis*;
+  - a decorrere dalla data di introduzione dell’aggiornamento del NCTS di cui all’allegato della decisione di esecuzione (UE) 2016/578, la dichiarazione di transito è compilata e presentata all’ufficio doganale di partenza negli esemplari 1, 4 e 5 del DAU in conformità della Convenzione DAU, o in due esemplari del DAT, integrati, se necessario, dall’elenco degli articoli, in conformità dell’appendice III, allegati A3 *bis*, A4 *bis*, A5 *bis* e A6 *bis*;
   - – la dichiarazione di transito è registrata nella casella C con un sistema di numerazione diverso da quello del sistema di transito elettronico;
   - – la procedura di continuità operativa è indicata sugli esemplari della dichiarazione di transito con uno dei timbri di cui all’appendice III, allegato B7, nella casella A del DAU o al posto dell’MRN e del codice a barre nel DAT;
   - – lo speditore autorizzato rispetta tutti gli obblighi e le condizioni relativi alle diciture da riportare nella dichiarazione e all’uso del timbro speciale di cui ai punti 22-25 del presente allegato, utilizzando rispettivamente le caselle C e D;
@@ -2086,13 +2086,13 @@ dell’appendice I
 - 19.5 Ciascun paese trasmette alla Commissione informazioni sugli elementi identificativi dei certificati in corso di validità che non sono stati restituiti o che sono stati dichiarati rubati, perduti o falsificati. La Commissione ne dà di conseguenza notizia agli altri paesi.
 - 20. Distinte di carico speciali
 - 20.1. L’autorità doganale può accettare la dichiarazione di transito integrata da distinte di carico che non rispondono a tutte le condizioni di cui all’appendice III, allegato B5.
-- A decorrere dalla data di introduzione dell’aggiornamento del NCTS di cui all’allegato della decisione di esecuzione (UE) 2016/578 della Commissione, dell’11 aprile 2016, che stabilisce il programma di lavoro relativo allo sviluppo e all’utilizzazione dei sistemi elettronici previsti dal codice doganale dell’Unione (GU L 99 del 15.4.2016, pag. 6), l’autorità doganale può accettare la dichiarazione di transito integrata da distinte di carico che non rispondono a tutte le condizioni di cui all’appendice III, allegato B5 *bis*.
+- A decorrere dalla data di introduzione dell’aggiornamento del NCTS di cui all’allegato della decisione di esecuzione (UE) 2016/578, l’autorità doganale può accettare la dichiarazione di transito integrata da distinte di carico che non rispondono a tutte le condizioni di cui all’appendice III, allegato B5 *bis*.
 -
   Tali distinte possono essere utilizzate unicamente:
   - – se sono stilate da imprese le cui scritture sono basate su un sistema di trattamento elettronico dei dati;
   - – se sono concepite e compilate in modo da poter essere utilizzate senza difficoltà dall’autorità doganale;
   - – se citano, per ogni articolo, le informazioni richieste nell’appendice III, allegato B5;
-  - a decorrere dalla data di introduzione dell’aggiornamento del NCTS di cui all’allegato della decisione di esecuzione (UE) 2016/578 della Commissione, dell’11 aprile 2016, che stabilisce il programma di lavoro relativo allo sviluppo e all’utilizzazione dei sistemi elettronici previsti dal codice doganale dell’Unione (GU L 99 del 15.4.2016, pag. 6), se citano, per ogni articolo, le informazioni richieste nell’appendice III, allegato B5 *bis*.
+  - a decorrere dalla data di introduzione dell’aggiornamento del NCTS di cui all’allegato della decisione di esecuzione (UE) 2016/578, l’autorità doganale può accettare la dichiarazione di transito integrata da distinte di carico che non rispondono a tutte le condizioni di cui all’appendice III, allegato B5 *bis*.
 - 20.2. Può inoltre essere autorizzato l’uso, come distinte di carico di cui al punto 20.1 del presente allegato, di elenchi descrittivi stilati ai fini dell’espletamento delle formalità di spedizione/esportazione, anche se tali elenchi sono stilati dalle imprese le cui scritture non sono basate su un sistema di trattamento elettronico dei dati.
 - 20.3. Il titolare del regime le cui scritture sono basate su un sistema di trattamento elettronico dei dati e che già utilizza distinte di carico speciali può essere autorizzato a utilizzare tali distinte anche per le operazioni di transito comune concernenti un solo tipo di merci, nella misura in cui tale semplificazione sia necessaria in funzione del sistema informatico del suddetto titolare.
 - 21. Utilizzazione di sigilli di un modello speciale.
