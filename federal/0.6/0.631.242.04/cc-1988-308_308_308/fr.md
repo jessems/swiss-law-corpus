@@ -4,8 +4,8 @@ sr: "0.631.242.04"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/308_308_308"
 title: "Convention du 20 mai 1987 relative à un régime de transit commun (avec appendices et prot. add.)"
 lang: "fr"
-version: "2021-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/308_308_308/20210601/fr/xml/fedlex-data-admin-ch-eli-cc-1988-308_308_308-20210601-fr-xml-2.xml"
+version: "2021-08-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/308_308_308/20210810/fr/xml/fedlex-data-admin-ch-eli-cc-1988-308_308_308-20210810-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 28 octobre 1987
 
 Entrée en vigueur le 1<sup>er</sup> janvier 1988
 
-(État le 1<sup>er</sup> juin 2021)
+(État le 10 août 2021)
 
 La République d’Autriche, la République de Finlande, la République d’Islande, le Royaume de Norvège, le Royaume de Suède, la Confédération suisse <br>(ci-après dénommés «pays de l’AELE»)<br>et<br>la Communauté économique européenne <br>(ci-après dénommée «Communauté»),
 
@@ -1995,19 +1995,19 @@ de l’appendice I
 - 2.1
   La déclaration de transit papier utilisée dans le cadre d’un plan de continuité des opérations est reconnaissable par toutes les parties concernées par l’opération de transit afin d’éviter des problèmes au bureau de douane de passage, au bureau de douane de destination et lors de l’arrivée dans les locaux du destinataire agréé. Pour cette raison, les documents utilisés sont limités de la manière suivante:
   - – un document administratif unique (DAU), ou
-  - – un DAU imprimé sur un papier ordinaire par le système informatique de l’opérateur économique comme prévu à l’annexe B6 de l’appendice III; <br> à partir des dates du déploiement de la mise à niveau du système de transit électronique visé à l’art. 4, mentionnées à l’annexe de la décision (UE) 2016/578 du 11 avril 2016 établissant le programme de travail portant sur la conception et le déploiement des systèmes électroniques prévus dans le code des douanes de l’Union (JO L 99 du 15.4.2016, p. 6), un DAU imprimé sur un papier ordinaire par le système informatique de l’opérateur économique comme prévu à l’annexe B6*bis* de l’appendice III, ou
-  - – un document d’accompagnement transit (TAD), complété si nécessaire par la liste d’articles (Lol); à partir des dates du déploiement de la mise à niveau du système de transit électronique visé à l’art. 4, mentionnées à l’annexe de la décision (UE) 2016/578 du 11 avril 2016 établissant le programme de travail portant sur la conception et le déploiement des systèmes électroniques prévus dans le code des douanes de l’Union (JO L 99 du 15.4.2016, p. 6), un document d’accompagnement transit (TAD), complété par la liste d’articles (LoI).
+  - – un DAU imprimé sur un papier ordinaire par le système informatique de l’opérateur économique comme prévu à l’annexe B6 de l’appendice III; <br> à partir des dates de déploiement de la mise à niveau du NSTI mentionnées à l’annexe de la décision d’exécution (UE) 2016/578, un DAU imprimé sur un papier ordinaire par le système informatique de l’opérateur économique comme prévu à l’annexe B6<sup>bis</sup> de l’appendice III, ou
+  - – un document d’accompagnement transit (TAD), complété si nécessaire par la liste d’articles (Lol); à partir des dates de déploiement de la mise à niveau du NSTI mentionnées à l’annexe de la décision d’exécution (UE) 2016/578, un document d’accompagnement transit (TAD), complété par la liste d’articles (LoI).
 - 2.2 La déclaration de transit peut être complétée par un ou plusieurs formulaires complémentaires à l’aide du formulaire figurant à l’appendice 3 de l’annexe I de la convention sur la simplification des formalités dans les échanges de marchandises conclue à Interlaken le 20 mai 1987 («la convention DAU»). Les formulaires font partie intégrante de la déclaration. Des listes de chargement établies conformément à l’annexe B5 de l’appendice III et au moyen du formulaire figurant à l’annexe B4 de l’appendice III peuvent être utilisées en lieu et place des formulaires complémentaires, comme partie descriptive de la déclaration de transit établie par écrit, dont elles font partie intégrante.
-- À partir des dates du déploiement de la mise à niveau du système de transit électronique visé à l’art. 4, mentionnées à l’annexe de la décision (UE) 2016/578 du 11 avril 2016 établissant le programme de travail portant sur la conception et le déploiement des systèmes électroniques prévus dans le code des douanes de l’Union (JO L 99 du 15.4.2016, p. 6), des listes de chargement établies conformément à l’annexe B5<sup>bis</sup> de l’appendice III et au moyen du formulaire figurant à l’annexe B4*bis* de l’appendice III peuvent être utilisées en lieu et place des formulaires complémentaires, comme partie descriptive de la déclaration de transit établie par écrit, dont elles font partie intégrante.
+- À partir des dates de déploiement de la mise à niveau du NSTI mentionnées à l’annexe de la décision d’exécution (UE) 2016/578, des listes de chargement établies conformément à l’annexe B5<sup>bis</sup> de l’appendice III et au moyen du formulaire figurant à l’annexe B4<sup>bis</sup> de l’appendice III peuvent être utilisées en lieu et place des formulaires complémentaires, comme partie descriptive de la déclaration de transit établie par écrit, dont elles font partie intégrante.
 - 2.3 Aux fins de l’application du point 2.1 de la présente annexe, la déclaration de transit est complétée conformément à l’ annexe B6 de l’appendice III.
-- À partir des dates du déploiement de la mise à niveau du système de transit électronique visé à l’art. 4, mentionnées à l’annexe de la décision (UE) 2016/578 du 11 avril 2016 établissant le programme de travail portant sur la conception et le déploiement des systèmes électroniques prévus dans le code des douanes de l’Union (JO L 99 du 15.4.2016, p. 6), aux fins de l’application du point 2.1 de la présente annexe, la déclaration de transit est complétée conformément à l’annexe B6*bis* de l’appendice III.
+- À partir des dates de déploiement de la mise à niveau du NSTI mentionnées à l’annexe de la décision d’exécution (UE) 2016/578, aux fins de l’application du point 2.1 de la présente annexe, la déclaration de transit est complétée conformément à l’annexe B6<sup>bis</sup> de l’appendice III.
 
 ## Chapitre II Modalités d’application
 
 - 3. Indisponibilité du système de transit électronique
 - 3.1
   Les modalités d’application sont les suivantes:
-  - – la déclaration de transit est complétée et présentée au bureau de douane de départ accompagnée des exemplaires n<sup>os</sup> 1, 4 et 5 du DAU conformément à la convention DAU ou accompagnée de deux exemplaires du TAD, complétés si nécessaire par la Lol, conformément aux annexes A3, A4, A5 et A6 de l’appendice III; à partir des dates du déploiement de la mise à niveau du système de transit électronique visé à l’art. 4, mentionnées à l’annexe de la décision (UE) 2016/578 du 11 avril 2016 établissant le programme de travail portant sur la conception et le déploiement des systèmes électroniques prévus dans le code des douanes de l’Union (JO L 99 du 15.4.2016, p. 6), la déclaration de transit est complétée et présentée au bureau de douane de départ accompagnée des exemplaires n<sup>os</sup> 1, 4 et 5 du DAU conformément à la convention DAU ou accompagnée de deux exemplaires du TAD, complétés si nécessaire par la Lol, conformément aux annexes A3*bis*, A4*bis*, A5*bis* et A6*bis* de l’appendice III;
+  - – la déclaration de transit est complétée et présentée au bureau de douane de départ accompagnée des exemplaires n<sup>os</sup> 1, 4 et 5 du DAU conformément à la convention DAU ou accompagnée de deux exemplaires du TAD, complétés si nécessaire par la Lol, conformément aux annexes A3, A4, A5 et A6 de l’appendice III; à partir des dates de déploiement de la mise à niveau du NSTI mentionnées à l’annexe de la décision d’exécution (UE) 2016/578, la déclaration de transit est complétée et présentée au bureau de douane de départ accompagnée des exemplaires n<sup>o</sup> 1, n<sup>o</sup> 4 et n<sup>o</sup> 5 du DAU conformément à la convention DAU ou accompagnée de deux exemplaires du TAD, complétés si nécessaire par la LoI, conformément aux annexes A3<sup>bis</sup>, A4<sup>bis</sup>, A5<sup>bis</sup> et A6<sup>bis</sup> de l’appendice III;
   - – la déclaration de transit est enregistrée dans la case C à l’aide d’un système de numérotation différent de celui du système de transit électronique;
   - – le plan de continuité des opérations est mentionné sur les copies de la déclaration de transit avec l’un des cachets à l’aide des formulaires figurant à l’annexe B7 de l’appendice III, dans la case A du document administratif unique (DAU) ou à la place du MRN et du code à barres pour le TAD;
   - – l’expéditeur agréé remplit toutes les obligations et conditions concernant les inscriptions à porter dans la déclaration et l’utilisation du cachet spécial visé aux points 22 à 25 de la présente annexe, en utilisant respectivement les cases C et D;
@@ -2086,12 +2086,12 @@ de l’appendice I
 - 19.5 Chaque pays fournit à la Commission des informations sur les éléments d’identification des certificats en cours de validité qui n’ont pas été restitués ou qui ont été déclarés volés, perdus ou falsifiés. La Commission en informe les autres pays en conséquence.
 - 20. Listes de chargement spéciales
 - 20.1 L’autorité douanière peut accepter la déclaration de transit complétée par des listes de chargement qui ne respectent pas toutes les exigences établies à l’annexe B5 de l’appendice III.
-- À partir des dates du déploiement de la mise à niveau du système de transit électronique visé à l’art. 4, mentionnées à l’annexe de la décision (UE) 2016/578 du 11 avril 2016 établissant le programme de travail portant sur la conception et le déploiement des systèmes électroniques prévus dans le code des douanes de l’Union (JO L 99 du 15.4.2016, p. 6), l’autorité douanière peut accepter la déclaration de transit complétée par des listes de chargement qui ne respectent pas toutes les exigences établies à l’annexe B5<sup>bis</sup> de l’appendice III.
+- À partir des dates de déploiement de la mise à niveau du NSTI mentionnées à l’annexe de la décision d’exécution (UE) 2016/578, l’autorité douanière peut accepter la déclaration de transit complétée par des listes de chargement qui ne respectent pas toutes les exigences établies à l’annexe B5<sup>bis</sup> de l’appendice III.
 -
   Ces listes ne peuvent être utilisées que:
   - – si elles sont émises par des entreprises dont les écritures sont basées sur un système de traitement électronique des données;
   - – si elles sont conçues et remplies de façon qu’elles puissent être exploitées sans difficultés par l’autorité douanière;
-  - – si elles incluent, pour chaque article, les informations requises en vertu de l’annexe B5 de l’appendice III; à partir des dates du déploiement de la mise à niveau du système de transit électronique visé à l’art. 4, mentionnées à l’annexe de la décision (UE) 2016/578 du 11 avril 2016 établissant le programme de travail portant sur la conception et le déploiement des systèmes électroniques prévus dans le code des douanes de l’Union (JO L 99 du 15.4.2016, p. 6), elles incluent, pour chaque article, les informations requises en vertu de l’annexe B5<sup>bis</sup> de l’appendice III.
+  - – si elles incluent, pour chaque article, les informations requises en vertu de l’annexe B5 de l’appendice III; à partir des dates de déploiement de la mise à niveau du NSTI mentionnées à l’annexe de la décision d’exécution (UE) 2016/578, elles incluent, pour chaque article, les informations requises en vertu de l’annexe B5<sup>bis</sup> de l’appendice III.
 - 20.2 Peut également être autorisée, l’utilisation, en tant que listes de chargement visées au point 20.1 de la présente annexe, de listes descriptives qui sont établies aux fins de l’accomplissement des formalités d’expédition/d’exportation, même si ces listes sont émises par des entreprises dont les écritures ne sont pas basées sur un système de traitement électronique des données.
 - 20.3 Le titulaire du régime dont les écritures sont basées sur un système de traitement électronique des données et qui utilise déjà des listes de chargement spéciales peut les utiliser également pour les opérations de transit commun ne portant que sur un seul type de marchandises, si cette facilité est rendue nécessaire compte tenu du système du titulaire du régime.
 - 21. Utilisation de scellés d’un modèle spécial
@@ -5280,7 +5280,6 @@ Engagement de la caution approuvé le
 - (3) Les références à la Principauté d’Andorre et à la République de Saint-Marin ne valent qu’à l’égard des opérations de transit de l’Union.
 - (4) Lorsque la possibilité d’élection de domicile n’est pas prévue dans la législation du pays, la caution désigne, dans ce pays, un mandataire autorisé à recevoir toute communication qui lui est destinée et les engagements prévus au point 4, deuxième et quatrième alinéas, doivent être stipulés *mutatis mutandis*. Les juridictions respectives des lieux de domicile de la caution ou de ses mandataires sont compétentes pour connaître des litiges concernant le présent cautionnement.
 - (5) Le signataire doit faire précéder sa signature de la mention manuscrite suivante: «Bon à titre de caution».
-- [tab]
 
 Annexe C3 de l’appendice III
 

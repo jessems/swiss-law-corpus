@@ -4,8 +4,8 @@ sr: "0.631.242.04"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/308_308_308"
 title: "Übereinkommen vom 20. Mai 1987 über ein gemeinsames Versandverfahren (mit Anlagen und Zusatzprotokoll)"
 lang: "de"
-version: "2021-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/308_308_308/20210601/de/xml/fedlex-data-admin-ch-eli-cc-1988-308_308_308-20210601-de-xml-2.xml"
+version: "2021-08-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/308_308_308/20210810/de/xml/fedlex-data-admin-ch-eli-cc-1988-308_308_308-20210810-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Originaltext
 
 Abgeschlossen am 20. Mai 1987 <br>Von der Bundesversammlung genehmigt am 8. Oktober 1987[^2] <br>Schweizerische Ratifikationsurkunde hinterlegt am 28. Oktober 1987 <br>In Kraft getreten am 1. Januar 1988
 
-(Stand am 1. Juni 2021)
+(Stand am 10. August 2021)
 
 Die Republik Österreich, die Republik Finnland, die Republik Island, <br>das Königreich Norwegen, das Königreich Schweden und die Schweizerische <br>Eidgenossenschaft (nachstehend «EFTA-Länder» genannt) und die Europäische Wirtschaftsgemeinschaft (nachstehend «Gemeinschaft» genannt),
 
@@ -82,7 +82,7 @@ Im Sinne dieses Übereinkommens gelten als:
 - c) «Drittland»: jeder Staat, der nicht Vertragspartei dieses Übereinkommens ist;
 - d)[^14] «Land des gemeinsamen Versandverfahrens» ein Land, das nicht zu den Mitgliedstaaten der Gemeinschaft gehört und das eine Vertragspartei dieses Übereinkommens ist.
 
-<sup>(2)</sup> …[^15]
+<sup>(2)</sup> ...[^15]
 
 <sup>(3)</sup> Für die Anwendung der in diesem Übereinkommen festgelegten Bestimmungen über das T1‑ oder T2‑Verfahren haben die Länder des gemeinsamen Versandverfahrens[^16] sowie die Gemeinschaft und ihre Mitgliedstaaten die gleichen Rechte und Pflichten.
 
@@ -148,7 +148,7 @@ Werden Waren nach Lagerung in einem Zolllagerverfahren aus einem Land des gemein
 - a) untereinander zu vereinbaren, bei nur ihr Gebiet berührenden T1‑ oder T2‑Verfahren auf die Sicherheitsleistung zu verzichten;
 - b)[^34] für die Beförderungsstrecke zwischen der Abgangszollstelle und der ersten Durchgangszollstelle eines T1‑ oder T2‑Verfahrens keine Sicherheit zu verlangen.
 
-<sup>(3)</sup> …[^35]
+<sup>(3)</sup> ...[^35]
 
 ###### Art. 11[^36]
 
@@ -174,7 +174,7 @@ Die Abgangszollstelle erkennt Beförderungsmittel und Behälter als verschlusssi
 
 ###### Art. 12
 
-<sup>(1)</sup> und (2) …[^41]
+<sup>(1)</sup> und (2) ...[^41]
 
 <sup>(3)</sup> Der Inhaber des Verfahrens oder sein bevollmächtigter Vertreter erteilen auf Verlangen den für die Durchfuhrstatistik zuständigen nationalen Dienststellen alle Auskünfte im Zusammenhang mit Versandanmeldungen T1 oder T2, die für die statistische Erhebung notwendig sind.[^42]
 
@@ -240,9 +240,9 @@ Er empfiehlt insbesondere:
 Der Gemischte Ausschuss beschliesst:
 
 - a) Änderungen der Anlagen;
-- b)[^47] …
+- b)[^47] ...
 - c) sonstige Änderungen dieses Übereinkommens, die infolge von Änderungen der Anlagen notwendig werden;
-- [tab] …[^48]
+- [tab] ...[^48]
 - d)[^49] Übergangsmassnahmen[^50] im Falle des Beitritts neuer Mitgliedstaaten zur Gemeinschaft;
 - e)[^51] Einladungen an Drittländer im Sinne von Artikel 3 Absatz 1 Buchstabe c, diesem Übereinkommen nach dem Verfahren von Artikel 15*a*beizutreten.
 
@@ -1006,10 +1006,6 @@ Ist eine Schuld entstanden, ergreift die Zollbehörde des Abgangslandes folgende
 
 <sup>2.</sup> Die für diesen Ort zuständige Zollbehörde bestätigt den Eingang der Unterlagen und teilt der Zollbehörde des Abgangslandes mit, ob sie für die Erhebung zuständig ist. Erhält die Zollbehörde des Abgangslandes diese Antwort nicht innerhalb von 28 Tagen, setzt sie das Suchverfahren unverzüglich fort oder leitet die Erhebung ein.
 
-<sup>3.</sup> Erhält die an einem gemeinsamen Versandverfahren beteiligte Zollbehörde eines Landes vor Ablauf der Frist nach Artikel 114 Absatz 2 Buchstabe a den Nachweis, dass der Ort, an dem der Sachverhalt eintrat, der die Zollschuld entstehen liess, in ihrem Gebiet liegt, übermittelt diese Behörde der Zollbehörde des Abgangslandes unverzüglich und in jedem Fall innerhalb dieser Frist ein hinreichend begründetes Ersuchen um Übertragung der Zuständigkeit für die Einleitung der Erhebung an die ersuchende Zollbehörde.
-
-<sup>4.</sup> Die Zollbehörde des Abgangslandes bestätigt den Eingang des Ersuchens gemäss Absatz 3 und teilt der ersuchenden Zollbehörde innerhalb von 28 Tagen nach Absenden des Ersuchens mit, ob sie dem Ersuchen nachkommen und der ersuchenden Behörde die Zuständigkeit für die Einleitung der Erhebung übertragen wird.
-
 ###### Art. 51 Alternativnachweis für die Beendigung des gemeinsamen Versandverfahrens
 
 <sup>1.</sup>
@@ -1092,7 +1088,7 @@ Die Bewilligungen gemäss Artikel 1 Buchstabe i zur Verwendung einer Zollanmeldu
 
 <sup>3.</sup> Bis zu den im Anhang des Durchführungsbeschlusses (EU) 2016/578 der Kommission vom 11. April 2016 zur Festlegung des Arbeitsprogramms für die Entwicklung und Inbetriebnahme der elektronischen Systeme gemäss dem Zollkodex der Union (ABl. L 99 vom 15.4.2016, S. 6) angegebenen Zeitpunkten der Inbetriebnahme der aufgerüsteten Version des elektronischen Versandsystems gemäss Artikel 4 gilt das papiergestützte gemeinsame Versandverfahren für auf dem Luftweg beförderte Waren gemäss Absatz 1 Buchstabe e oder das papiergestützte gemeinsame Versandverfahren speziell für im Eisenbahnverkehr beförderte Waren gemäss Absatz 1 Buchstabe f. Nach diesen Zeitpunkten finden diese gemeinsamen Versandverfahren keine Anwendung mehr.
 
-…
+...
 
 Bis zu den im Anhang des Durchführungsbeschlusses (EU) 2016/578 der Kommission vom 11. April 2016 zur Festlegung des Arbeitsprogramms für die Entwicklung und Inbetriebnahme der elektronischen Systeme gemäss dem Zollkodex der Union (ABl. L 99 vom 15.4.2016, S. 6) angegebenen Zeitpunkten der Inbetriebnahme der aufgerüsteten Version des elektronischen Versandsystems gemäss Artikel 4 findet die Vereinfachung gemäss Absatz 1 Buchstabe i keine Anwendung.
 
@@ -1131,7 +1127,7 @@ Die Bewilligungen gemäss Artikel 55 Absatz 1 Buchstaben b, c, d und i werden nu
 Die Bewilligungen gemäss Artikel 55 Absatz 1 Buchstabe e werden nur Antragstellern gewährt, die die folgenden Voraussetzungen erfüllen:
 
 - (a) im Fall des papiergestützten gemeinsamen Versandverfahrens für auf dem Luftweg beförderte Waren ist der Antragsteller eine Fluggesellschaft und im Zollgebiet einer Vertragspartei ansässig;
-- (b) …
+- (b) ...
 - (c) der Antragsteller nimmt das gemeinsame Versandverfahren regelmässig in Anspruch, oder die zuständige Zollbehörde weiss, dass er seinen Verpflichtungen aus dem Verfahren nachkommen kann;
 - (d) der Antragsteller hat keine schwerwiegenden oder wiederholten Zuwiderhandlungen gegen die Zoll- oder Steuervorschriften begangen.
 
@@ -1354,7 +1350,7 @@ Der Betrag der Gesamtsicherheit wird verringert auf:
   - iii) der Antragsteller befindet sich nicht in einem Insolvenzverfahren;
   - iv) in den letzten drei Jahren vor Antragstellung ist der Antragsteller seinen finanziellen Verpflichtungen in Bezug auf die Zahlung von Schulden, die bei oder im Zusammenhang mit der Einfuhr oder der Ausfuhr von Waren erhoben wurden, nachgekommen;
   - v) der Antragsteller weist anhand von Aufzeichnungen und Daten der letzten drei Jahre vor Antragstellung nach, dass er über eine ausreichende finanzielle Leistungsfähigkeit verfügt, um seinen Verpflichtungen in Bezug auf Art und Umfang seiner Geschäftstätigkeit nachzukommen, und vor allem keinen Negativsaldo bei den Aktiva ausweist, es sei denn, dieser kann ausgeglichen werden;
-  - vi) …
+  - vi) ...
 - (b)
   30 Prozent des gemäss Artikel 74 festgesetzten Betrags, wenn die folgenden Voraussetzungen erfüllt sind:
   - i) der Antragsteller verwendet ein Buchführungssystem, das den allgemein anerkannten Buchführungsgrundsätzen der Vertragspartei, in der die Bücher geführt werden, entspricht, das auf Buchprüfungen basierende Zollkontrollen ermöglicht und in dem die Daten so archiviert werden, dass zum Zeitpunkt der Dateneingabe ein Prüfpfad entsteht;
@@ -1363,7 +1359,7 @@ Der Betrag der Gesamtsicherheit wird verringert auf:
   - iv) der Antragsteller befindet sich nicht in einem Insolvenzverfahren;
   - v) in den letzten drei Jahren vor Antragstellung ist der Antragsteller seinen finanziellen Verpflichtungen in Bezug auf die Zahlung von Schulden, die bei oder im Zusammenhang mit der Einfuhr oder Ausfuhr von Waren erhoben wurden, nachgekommen;
   - vi) der Antragsteller weist anhand von Aufzeichnungen und Daten der letzten drei Jahre vor Antragstellung nach, dass er über eine ausreichende finanzielle Leistungsfähigkeit verfügt, um seinen Verpflichtungen in Bezug auf Art und Umfang seiner Geschäftstätigkeit nachzukommen, und vor allem keinen Negativsaldo bei den Aktiva ausweist, es sei denn, dieser kann ausgeglichen werden;
-  - vii) …
+  - vii) ...
 - (c)
   0 Prozent des gemäss Artikel 74 festgesetzten Betrags, wenn die folgenden Voraussetzungen erfüllt sind:
   - i) der Antragsteller verwendet ein Buchführungssystem, das den allgemein anerkannten Buchführungsgrundsätzen der Vertragspartei, in der die Bücher geführt werden, entspricht, das auf Buchprüfungen basierende Zollkontrollen ermöglicht und in dem die Daten so archiviert werden, dass zum Zeitpunkt der Dateneingabe ein Prüfpfad entsteht;
@@ -1377,7 +1373,7 @@ Der Betrag der Gesamtsicherheit wird verringert auf:
   - ix) der Antragsteller befindet sich nicht in einem Insolvenzverfahren;
   - x) in den letzten drei Jahren vor Antragstellung ist der Antragsteller seinen finanziellen Verpflichtungen in Bezug auf die Zahlung von Schulden, die bei oder im Zusammenhang mit der Einfuhr oder Ausfuhr von Waren erhoben wurden, nachgekommen;
   - xi) der Antragsteller weist anhand von Aufzeichnungen und Daten der letzten drei Jahre vor Antragstellung nach, dass er über eine ausreichende finanzielle Leistungsfähigkeit verfügt, um seinen Verpflichtungen in Bezug auf Art und Umfang seiner Geschäftstätigkeit nachzukommen, und vor allem keinen Negativsaldo bei den Aktiva ausweist, es sei denn, dieser kann ausgeglichen werden;
-  - xii) …
+  - xii) ...
 
 <sup>3.</sup> Bei der Prüfung, ob der Antragsteller über eine ausreichende finanzielle Leistungsfähigkeit verfügt, sodass eine Bewilligung für die Anwendung einer Gesamtsicherheit mit verringertem Betrag oder eine Befreiung von der Sicherheitsleistung gemäss Absatz 2 Buchstabe a Ziffer v, Absatz 2 Buchstabe b Ziffer vi und Absatz 2 Buchstabe c Ziffer xi erteilt werden kann, berücksichtigen die Zollbehörden, ob der Antragsteller seinen Verpflichtungen zur Begleichung seiner Schulden und anderer Abgaben, die möglicherweise entstehen und von der Sicherheitsleistung nicht abgedeckt sind, nachkommen kann.
 
@@ -1411,11 +1407,7 @@ Die besonderen Umstände, umfangreicher Betrug und die Verfahrensregeln für das
 
 <sup>1.</sup> Auf der Grundlage der Bewilligung erhält der Inhaber des Verfahrens von der Zollstelle der Sicherheitsleistung eine oder mehrere unter Verwendung des Formulars in Anhang C5 der Anlage III ausgestellte Gesamtsicherheitsbescheinigung oder eine oder mehrere nach dem Formular in Anhang C6 der Anlage III ausgestellte Bescheinigungen über die Befreiung von der Sicherheitsleistung, anhand deren der Inhaber des Verfahrens die Leistung einer Gesamtsicherheit oder die Befreiung von der Sicherheitsleistung gemäss Artikel 26 Absatz 1 Buchstabe b nachweisen kann.
 
-<sup>2.</sup> Die Geltungsdauer einer Gesamtsicherheitsbescheinigung oder einer Bescheinigung über die Befreiung von der Sicherheitsleistung ist auf fünf Jahre befristet. Sie kann jedoch von der Zollstelle der Sicherheitsleistung einmal um höchstens fünf Jahre verlängert werden.[^65]
-
-<sup>3.</sup> Wird der Zollstelle der Sicherheitsleistung während der Gültigkeitsdauer der Bescheinigung mitgeteilt, dass die Bescheinigung infolge zahlreicher Änderungen nicht ausreichend lesbar ist und von der Abgangszollstelle abgelehnt werden könnte, so erklärt die Zollstelle der Sicherheitsleistung die Bescheinigung für ungültig und stellt gegebenenfalls eine neue Bescheinigung aus.[^66]
-
-<sup>4.</sup> Bescheinigungen mit einer Gültigkeitsdauer von zwei Jahren behalten ihre Gültigkeit. Ihre Gültigkeitsdauer kann jedoch von der Zollstelle der Sicherheitsleistung einmalig um höchstens fünf Jahre verlängert werden.[^67]
+<sup>2.</sup> Die Geltungsdauer einer Bescheinigung ist auf zwei Jahre befristet. Sie kann jedoch von der Zollstelle der Sicherheitsleistung einmal um höchstens zwei Jahre verlängert werden.
 
 ###### Art. 80 Rücknahme und Widerruf der Bewilligung der Anwendung der Gesamtsicherheit oder der Verpflichtungserklärung des Bürgen
 
@@ -1717,7 +1709,7 @@ Das Exemplar Nr. 2 des Frachtbriefs CIM ist ferner mit dem Sichtvermerk des Eise
 
 ###### Art. 108 Verwendung eines Manifests als Versandanmeldung für die Inanspruchnahme des papiergestützten gemeinsamen Versandverfahrens für auf dem Luftweg beförderte Waren
 
-<sup>1.</sup> Einer Luftverkehrsgesellschaft kann bewilligt werden, das Warenmanifest als Versandanmeldung zu verwenden, wenn es inhaltlich dem Vordruck in Anhang 9 Anlage 3 des am 7. Dezember 1944[^68] in Chicago geschlossenen Abkommens über die internationale Zivilluftfahrt entspricht.
+<sup>1.</sup> Einer Luftverkehrsgesellschaft kann bewilligt werden, das Warenmanifest als Versandanmeldung zu verwenden, wenn es inhaltlich dem Vordruck in Anhang 9 Anlage 3 des am 7. Dezember 1944[^65] in Chicago geschlossenen Abkommens über die internationale Zivilluftfahrt entspricht.
 
 <sup>2.</sup> In der Bewilligung gemäss Artikel 55 Absatz 1 Buchstabe e für die Inanspruchnahme des papiergestützten gemeinsamen Versandverfahrens für auf dem Luftweg beförderte Waren sind die Form des Manifests sowie die Abgangs- und Bestimmungsflughäfen für gemeinsame Versandvorgänge anzugeben. Die Luftverkehrsgesellschaft, der die Bewilligung gemäss Artikel 55 Absatz 1 Buchstabe e für dieses Verfahren erteilt wurde, übermittelt den zuständigen Zollbehörden jedes betroffenen Flughafens eine beglaubigte Kopie der Bewilligung.
 
@@ -1802,7 +1794,7 @@ Sollen Waren in das gemeinsame Versandverfahren übergeführt werden, so trägt 
 
 - a) «T1» – Waren ohne den zollrechtlichen Status von Unionswaren, die in das gemeinsame Versandverfahren übergeführt werden;
 - b) «T2» – Waren mit dem zollrechtlichen Status von Unionswaren, die in das gemeinsame Versandverfahren übergeführt werden;
-- c) «T2F» – Waren mit dem zollrechtlichen Status von Unionswaren, die zwischen einem Teil des Zollgebiets der Union, in dem die Bestimmungen der Richtlinie 2006/112/EG des Rates[^69] oder der Richtlinie 2008/118/EG des Rates[^70] keine Anwendung finden, und einem Land des gemeinsamen Versandverfahrens befördert werden;
+- c) «T2F» – Waren mit dem zollrechtlichen Status von Unionswaren, die zwischen einem Teil des Zollgebiets der Union, in dem die Bestimmungen der Richtlinie 2006/112/EG des Rates[^66] oder der Richtlinie 2008/118/EG des Rates[^67] keine Anwendung finden, und einem Land des gemeinsamen Versandverfahrens befördert werden;
 - d) «C» – Nicht in ein Versandverfahren übergeführte Unionswaren;
 - e) «TD» – Waren, die bereits in ein Versandverfahren übergeführt wurden;
 - f) «X» – Unionswaren, deren Ausfuhr beendet und deren Ausgang bestätigt wurde und die nicht in ein Versandverfahren übergeführt werden.
@@ -1977,13 +1969,13 @@ zu Anlage I
   Die für das Betriebskontinuitätsverfahren verwendete Versandanmeldung muss von allen an dem Versandvorgang beteiligten Parteien erkennbar sein, um Probleme bei der Durchgangszollstelle, der Bestimmungszollstelle und beim Eintreffen der Waren beim zugelassenen Empfänger zu vermeiden. Aus diesem Grund werden dafür nur die folgenden Unterlagen verwendet:
   - – das Einheitspapier oder
   - – das vom EDV-System des Wirtschaftsbeteiligten formlos auf Papier gedruckte Einheitspapier, wie in Anhang B6 der Anlage III vorgesehen, oder
-  - ab den im Anhang des Durchführungsbeschlusses (EU) 2016/578 der Kommission vom 11. April 2016 zur Festlegung des Arbeitsprogramms für die Entwicklung und Inbetriebnahme der elektronischen Systeme gemäss dem Zollkodex der Union (ABl. L 99 vom 15.4.2016, S. 6) angegebenen Zeitpunkten der Inbetriebnahme der aufgerüsteten Version des elektronischen Versandsystems gemäss Artikel 4 das vom EDV-System des Wirtschaftsbeteiligten formlos auf Papier gedruckte Einheitspapier, wie in Anhang B6a der Anlage III vorgesehen, oder
+  - ab den im Anhang des Durchführungsbeschlusses (EU) 2016/578 angegebenen Zeitpunkten der Inbetriebnahme der aufgerüsteten Version des NCTS das vom EDV-System des Wirtschaftsbeteiligten formlos auf Papier gedruckte Einheitspapier, wie in Anhang B6a der Anlage III vorgesehen, oder
   - – ein Versandbegleitdokument, erforderlichenfalls ergänzt durch die Liste der Warenpositionen;
-  - ab den im Anhang des Durchführungsbeschlusses (EU) 2016/578 der Kommission vom 11. April 2016 zur Festlegung des Arbeitsprogramms für die Entwicklung und Inbetriebnahme der elektronischen Systeme gemäss dem Zollkodex der Union (ABl. L 99 vom 15.4.2016, S. 6) angegebenen Zeitpunkten der Inbetriebnahme der aufgerüsteten Version des elektronischen Versandsystems gemäss Artikel 4 ein Versandbegleitdokument, erforderlichenfalls ergänzt durch die Liste der Warenpositionen.
+  - ab den im Anhang des Durchführungsbeschlusses (EU) 2016/578 angegebenen Zeitpunkten der Inbetriebnahme der aufgerüsteten Version des NCTS ein Versandbegleitdokument, erforderlichenfalls ergänzt durch die Liste der Warenpositionen.
 - 2.2 Die papiergestützte Versandanmeldung kann durch einen oder mehrere Ergänzungsformulare gemäss Anhang I Anlage 3 des am 20. Mai 1987 in Interlaken geschlossenen Übereinkommens über die Vereinfachung der Förmlichkeiten im Warenverkehr (im Folgenden «Übereinkommen über das Einheitspapier») ergänzt werden. Die Formulare sind Bestandteil der Anmeldung. Anstelle von Ergänzungsformularen können als beschreibender Teil einer schriftlichen Versandanmeldung Ladelisten gemäss Anhang B5 der Anlage III verwendet werden, die unter Verwendung des Formulars in Anhang B4 der Anlage III zu erstellen und Bestandteil der Anmeldung sind.
-- Ab den im Anhang des Durchführungsbeschlusses (EU) 2016/578 der Kommission vom 11. April 2016 zur Festlegung des Arbeitsprogramms für die Entwicklung und Inbetriebnahme der elektronischen Systeme gemäss dem Zollkodex der Union (ABl. L 99 vom 15.4.2016, S. 6) angegebenen Zeitpunkten der Inbetriebnahme der aufgerüsteten Version des elektronischen Versandsystems gemäss Artikel 4 können anstelle von Ergänzungsformularen als beschreibender Teil einer schriftlichen Versandanmeldung Ladelisten gemäss Anhang B5a der Anlage III verwendet werden, die unter Verwendung des Formulars in Anhang B4a der Anlage III zu erstellen und Bestandteil der Anmeldung sind.
+- Ab den im Anhang des Durchführungsbeschlusses (EU) 2016/578 der Kommission angegebenen Zeitpunkten der Inbetriebnahme der aufgerüsteten Version des NCTS können anstelle von Ergänzungsformularen als beschreibender Teil einer schriftlichen Versandanmeldung Ladelisten gemäss Anhang B5a der Anlage III verwendet werden, die unter Verwendung des Formulars in Anhang B4a der Anlage III zu erstellen und Bestandteil der Anmeldung sind.
 - 2.3 Für die Anwendung der Nummer 2.1 dieses Anhangs wird die Versandanmeldung gemäss Anhang B6 der Anlage III ausgefüllt.
-- Ab den im Anhang des Durchführungsbeschlusses (EU) 2016/578 der Kommission vom 11. April 2016 zur Festlegung des Arbeitsprogramms für die Entwicklung und Inbetriebnahme der elektronischen Systeme gemäss dem Zollkodex der Union (ABl. L 99 vom 15.4.2016, S. 6) angegebenen Zeitpunkten der Inbetriebnahme der aufgerüsteten Version des elektronischen Versandsystems gemäss Artikel 4 wird für die Anwendung der Nummer 2.1 dieses Anhangs die Versandanmeldung gemäss Anhang B6a der Anlage III ausgefüllt.
+- Ab den im Anhang des Durchführungsbeschlusses (EU) 2016/578 der Kommission angegebenen Zeitpunkten der Inbetriebnahme der aufgerüsteten Version des NCTS wird für die Anwendung der Nummer 2.1 dieses Anhangs die Versandanmeldung gemäss Anhang B6a der Anlage III ausgefüllt.
 
 ### Kapitel II: Durchführungsvorschriften
 
@@ -1991,7 +1983,7 @@ zu Anlage I
 - 3.1
   Die Vorschriften werden wie folgt umgesetzt:
   - – Die Versandanmeldung wird bei der Abgangszollstelle in den Exemplaren Nr. 1, 4 und 5 des Einheitspapiers gemäss dem Übereinkommen über das Einheitspapier oder in zwei Exemplaren des Versandbegleitdokuments, gegebenenfalls ergänzt durch die Liste der Warenpositionen, gemäss den Anhängen A3, A4, A5 und A6 der Anlage III abgegeben.
-  - Ab den im Anhang des Durchführungsbeschlusses (EU) 2016/578 der Kommission vom 11. April 2016 zur Festlegung des Arbeitsprogramms für die Entwicklung und Inbetriebnahme der elektronischen Systeme gemäss dem Zollkodex der Union (ABl. L 99 vom 15.4.2016, S. 6) angegebenen Zeitpunkten der Inbetriebnahme der aufgerüsteten Version des elektronischen Versandsystems gemäss Artikel 4 wird die Versandanmeldung bei der Abgangszollstelle in den Exemplaren Nr. 1, 4 und 5 des Einheitspapiers gemäss dem Übereinkommen über das Einheitspapier oder in zwei Exemplaren des Versandbegleitdokuments, gegebenenfalls ergänzt durch die Liste der Warenpositionen, gemäss den Anhängen A3a, A4a, A5a und A6a der Anlage III ausgefüllt und abgegeben.
+  - Ab den im Anhang des Durchführungsbeschlusses (EU) 2016/578 der Kommission angegebenen Zeitpunkten der Inbetriebnahme der aufgerüsteten Version des NCTS wird die Versandanmeldung bei der Abgangszollstelle in den Exemplaren Nr. 1, 4 und 5 des Einheitspapiers gemäss dem Übereinkommen über das Einheitspapier oder in zwei Exemplaren des Versandbegleitdokuments, gegebenenfalls ergänzt durch die Liste der Warenpositionen, gemäss den Anhängen A3a, A4a, A5a und A6a der Anlage III ausgefüllt und abgegeben.
   - – Die Versandanmeldung wird in Feld C unter Verwendung eines Nummerierungssystem registriert, das sich von dem bei der Registrierung im elektronischen Versandsystem unterscheidet.
   - – Auf das Betriebskontinuitätsverfahren wird auf den Exemplaren der Versandanmeldung in Feld A des Einheitspapiers mit einem der Stempel unter Verwendung der Muster in Anhang B7 der Anlage III oder auf dem Versandbegleitdokument anstelle der MRN und des Strichcodes hingewiesen.
   - – Der zugelassene Versender erfüllt alle Bedingungen und Auflagen für die Eintragungen in die Anmeldung und die Verwendung des unter den Nummern 22 bis 25 dieses Anhangs genannten Sonderstempels unter Verwendung der Felder C und D.
@@ -2034,10 +2026,10 @@ zu Anlage I
 - 13.2 Das Versandverfahren kann bei einer anderen als der auf der Versandanmeldung angegebenen Zollstelle beendet werden. Diese Zollstelle wird dann zur tatsächlichen Bestimmungszollstelle.
 -
   Gehört die tatsächliche Bestimmungszollstelle zu einer anderen Vertragspartei als die ursprünglich angegebene Bestimmungszollstelle, so bringt die tatsächliche Bestimmungszollstelle im Feld («I. Prüfung durch die Bestimmungszollstelle») der Versandanmeldung zusätzlich zu ihren sonstigen üblichen Vermerken den folgenden Vermerk an:
-  - – Unstimmigkeiten: Zollstelle, bei der die Gestellung erfolgte … (Kennnummer der Zollstelle) – 99203.
+  - – Unstimmigkeiten: Zollstelle, bei der die Gestellung erfolgte ... (Kennnummer der Zollstelle) – 99203.
 - 13.3
   Enthält die Versandanmeldung in dem Fall nach Nummer 13.2 dieses Anhangs den nachstehenden Vermerk, so bleibt die Ware unter der Kontrolle der tatsächlichen Bestimmungszollstelle und kann ohne ausdrückliche Genehmigung der Abgangszollstelle nicht einer anderen Bestimmung zugeführt werden als der Beförderung in die Vertragspartei, zu der die Abgangszollstelle gehört:
-  - – Ausgang aus der Union – gemäss Verordnung/Richtlinie/Beschluss Nr. … Beschränkungen oder Abgaben unterworfen … – 99204.
+  - – Ausgang aus der Union – gemäss Verordnung/Richtlinie/Beschluss Nr. ... Beschränkungen oder Abgaben unterworfen ... – 99204.
 - 14. Eingangsbescheinigung
 - Die Eingangsbescheinigung kann auf der Rückseite des Exemplars Nr. 5 des Einheitspapiers oder auf dem Formular nach Anhang B10 der Anlage III ausgestellt werden.
 - 15. Rücksendung des Exemplars Nr. 5 des Einheitspapiers oder des Exemplars des Versandbegleitdokuments
@@ -2062,20 +2054,18 @@ zu Anlage I
   - – Bescheinigung über die Befreiung von der Sicherheitsleistung in der in Anhang C6 der Anlage III festgelegten Form;
   - – Einzelsicherheitstitel in der in Anhang C3 der Anlage III festgelegten Form.
 - 19.2 In der Versandanmeldung muss auf die Bescheinigungen und den Sicherheitstitel hingewiesen werden.
-- 19.3[^71] Die Geltungsdauer einer Gesamtsicherheitsbescheinigung oder einer Bescheinigung über die Befreiung von der Sicherheitsleistung ist auf fünf Jahre befristet. Sie kann jedoch von der Zollstelle der Sicherheitsleistung einmal um höchstens fünf Jahre verlängert werden.
-- Wird der Zollstelle der Sicherheitsleistung während der Gültigkeitsdauer der Bescheinigung mitgeteilt, dass die Bescheinigung infolge zahlreicher Änderungen nicht ausreichend lesbar ist und von der Abgangszollstelle abgelehnt werden könnte, so erklärt die Zollstelle der Sicherheitsleistung die Bescheinigung für ungültig und stellt gegebenenfalls eine neue Bescheinigung aus.
-- Bescheinigungen mit einer Gültigkeitsdauer von zwei Jahren behalten ihre Gültigkeit. Ihre Gültigkeitsdauer kann jedoch von der Zollstelle der Sicherheitsleistung einmalig um höchstens fünf Jahre verlängert werden.
+- 19.3 Die Geltungsdauer einer Gesamtsicherheitsbescheinigung oder einer Bescheinigung über die Befreiung von Sicherheitsleistungen ist auf zwei Jahre befristet. Sie kann jedoch von der Zollstelle der Sicherheitsleistung einmal um höchstens zwei Jahre verlängert werden.
 - 19.4 Ab dem Tag des Wirksamwerdens der Rücknahme einer Bewilligung zur Anwendung einer Gesamtsicherheit oder der Rücknahme und des Widerrufs einer Verpflichtungserklärung im Fall einer Gesamtsicherheit dürfen bereits ausgestellte Bescheinigungen nicht mehr für die Überführung von Waren in das gemeinsame Versandverfahren verwendet werden und sind unverzüglich vom Inhaber des Verfahrens der Zollstelle der Sicherheitsleistung zurückzugeben.
 - 19.5 Jedes Land teilt der Europäischen Kommission die näheren Angaben zur Identifizierung der weiterhin gültigen Bescheinigungen mit, die noch nicht zurückgegeben oder als gestohlen, abhandengekommen oder gefälscht gemeldet worden sind. Die Kommission setzt die anderen Länder davon in Kenntnis.
 - 20. Besondere Ladelisten
 - 20.1 Die Zollbehörde kann Versandanmeldungen annehmen, denen Ladelisten beigefügt sind, die nicht alle in Anhang B5 der Anlage III aufgeführten Voraussetzungen erfüllen.
-- Ab den im Anhang des Durchführungsbeschlusses (EU) 2016/578 der Kommission vom 11. April 2016 zur Festlegung des Arbeitsprogramms für die Entwicklung und Inbetriebnahme der elektronischen Systeme gemäss dem Zollkodex der Union (ABl. L 99 vom 15.4.2016, S. 6) angegebenen Zeitpunkten der Inbetriebnahme der aufgerüsteten Version des elektronischen Versandsystems gemäss Artikel 4 kann die Zollbehörde Versandanmeldungen annehmen, denen Ladelisten beigefügt sind, die nicht alle in Anhang B5a der Anlage III aufgeführten Voraussetzungen erfüllen.
+- Ab den im Anhang des Durchführungsbeschlusses (EU) 2016/578 angegebenen Zeitpunkten der Inbetriebnahme der aufgerüsteten Version des NCTS kann die Zollbehörde Versandanmeldungen annehmen, denen Ladelisten beigefügt sind, die nicht alle in Anhang B5a der Anlage III aufgeführten Voraussetzungen erfüllen.
 -
   Solche Listen dürfen nur verwendet werden, wenn sie:
   - – von Unternehmen ausgestellt werden, deren Geschäftsunterlagen mit einem elektronischen Datenverarbeitungssystem erstellt werden;
   - – so gestaltet sind und ausgefüllt werden, dass sie ohne Schwierigkeiten von der Zollbehörde ausgewertet werden können;
   - – für jede Warenposition die Angaben gemäss Anhang B5 der Anlage III enthalten;
-  - ab den im Anhang des Durchführungsbeschlusses (EU) 2016/578 der Kommission vom 11. April 2016 zur Festlegung des Arbeitsprogramms für die Entwicklung und Inbetriebnahme der elektronischen Systeme gemäss dem Zollkodex der Union (ABl. L 99 vom 15.4.2016, S. 6) angegebenen Zeitpunkten der Inbetriebnahme der aufgerüsteten Version des elektronischen Versandsystems gemäss Artikel 4 für jede Warenposition die Angaben gemäss Anhang B5a der Anlage III enthalten.
+  - ab den im Anhang des Durchführungsbeschlusses (EU) 2016/578 angegebenen Zeitpunkten der Inbetriebnahme der aufgerüsteten Version des NCTS für jede Warenposition die Angaben gemäss Anhang B5a der Anlage III enthalten.
 - 20.2 Als Ladelisten nach Nummer 20.1 dieses Anhangs können auch zur Erfüllung der Versand- oder Ausfuhrförmlichkeiten verwendete Listen mit einer Beschreibung der Waren zugelassen werden, auch wenn diese Listen von Unternehmen ausgestellt werden, deren Geschäftsunterlagen nicht mit einem elektronischen Datenverarbeitungssystem erstellt werden.
 - 20.3 Verwendet ein Inhaber des Verfahrens, dessen Geschäftsunterlagen mit einem elektronischen Datenverarbeitungssystem erstellt werden, bereits besondere Ladelisten, kann er diese Listen auch für gemeinsame Versandverfahren verwenden, die nur eine Warenart betreffen, sofern das System des Inhabers des Verfahrens dies erforderlich macht.
 - 21. Verwendung besonderer Verschlüsse
@@ -2163,7 +2153,7 @@ Sofern die Voraussetzungen für seine Erteilung erfüllt sind, kann das Papier z
 
 ###### Art. 5 Begriffsbestimmung
 
-<sup>1.</sup> Der Nachweis des Gemeinschaftscharakters von Waren wird unter den nachstehenden Voraussetzungen durch die Vorlage eines Versandpapiers T2L erbracht.
+<sup>1.</sup> Der Nachweis des «des zollrechtlichen Status von Unionswaren wird unter den nachstehenden Voraussetzungen durch die Vorlage eines Versandpapiers T2L erbracht.
 
 <sup>2.</sup> Ein Versandpapier T2L ist mit dem Code «T2L» oder «T2LF» zu versehen.
 
@@ -3444,7 +3434,7 @@ Die von der Zollstelle der Sicherheitsleistung zur Kennzeichnung jeder Sicherhei
 | Feld | Inhalt | Feldtyp | Beispiele |
 |---|---|---|---|
 | 1 | Die beiden letzten Stellen des Jahres, in dem die Sicherheitsleistung angenommen wurde (JJ) | Numerisch 2 | 97 |
-| 2 | Kennung des Landes, in dem die <br>Sicherheitsleistung angenommen <br>wurde (Ländercode gemäss Anhang A2) | Alphabetisch 2 | IT |
+| 2 | Kennung des Landes, in dem die <br>Sicherheitsleistung angenommen <br>wurde (ISO-Alpha‑2-Ländercode) | Alphabetisch 2 | IT |
 | 3 | Von der Zollstelle der Sicherheitsleistung pro Jahr und Land vergebene einmalige Kennziffer für die Annahme | alphanumerisch 12 | 1234AB788966 |
 | 4 | Prüfziffer | alphanumerisch 1 | 8 |
 | 5 | Kennung der Einzelsicherheit durch Sicherheitstitel (1 Buchstabe + 6 Ziffern) oder NULL für andere Arten der Sicherheitsleistung | alphanumerisch 7 | A001017 |
@@ -3503,8 +3493,6 @@ Dieser Anhang wird ab dem im Anhang des Durchführungsbeschlusses (EU) 2016/578 
 
 Es ist der «ISO-Alpha‑2-Ländercode» gemäss ISO-3166‑1 von 1997 in der zuletzt aktualisierten Fassung zu verwenden.
 
-XI wird für Nordirland verwendet. Die Verwendung des Codes XI ist den Vertragsparteien für die Datenelemente Land (Feld 8 und ex Feld 8) und Bestimmungsland (Feld 17a und ex Feld 17a) freigestellt.[^72]
-
 ## 2. Sprachencode
 
 Es wird die ISO-Alpha-2-Kodifizierung nach ISO-639 von 1988 angewendet.
@@ -3517,7 +3505,7 @@ Es wird die ISO-Alpha-2-Kodifizierung nach ISO-639 von 1988 angewendet.
 
 Es ist der sechsstellige Code des Harmonisierten Systems (HS6) zu verwenden. Die Warennummer kann für einzelstaatliche Zwecke auf 8 Stellen erweitert werden.
 
-## 4. …
+## 4. ...
 
 ## 5. Verpackungscodes
 
@@ -3916,7 +3904,7 @@ Es sind die folgenden Codes zu verwenden:
 | T2L | = | Einheitspapier zum Nachweis des zollrechtlichen Status von Unionswaren |
 | T2LF | = | Einheitspapier zum Nachweis des zollrechtlichen Status von Unionswaren im Verkehr zwischen Teilen des Zollgebiets der Union, in denen die Mehrwertsteuer-Vorschriften der Union Anwendung finden, und Teilen dieses Gebiets, in denen sie keine Anwendung finden. |
 | T1 | = | Versandanmeldung für ein gemeinsames Versandverfahren mit Nicht-Unionswaren |
-| *…… |  | ……………………………………………………………………… |
+| *...... |  | ................................................................................. |
 
 - * jedes andere Vorpapier (an..5)
 
@@ -4052,7 +4040,7 @@ Die Angabe erfolgt alphanumerisch mit 18 Zeichen nach folgendem Muster:
 | Feld | Inhalt | Feldtyp | Beispiel |
 |---|---|---|---|
 | 1 | Die beiden letzten Stellen des Jahres der förmlichen Annahme der Versandanmeldung (JJ) | Numerisch 2 | 97 |
-| 2 | Kennung des Landes, in dem der Versand beginnt (Ländercode gemäss Anhang A2) | Alphabetisch 2 | IT |
+| 2 | Kennung des Landes, in dem der Versand beginnt (ISO‑Alpha‑2‑Ländercode) | Alphabetisch 2 | IT |
 | 3 | Einmalige Kennung für Versandvorgang pro Jahr und Land | alphanumerisch, 13 | 9876AB8890123 |
 | 4 | Prüfziffer | alphanumerisch, 1 | 5 |
 
@@ -4210,7 +4198,7 @@ Folgende Codes sind zu verwenden:
 - ES Spanien
 - FI Finnland
 - FR Frankreich
-- GB Vereinigtes Königreich (ohne Nordirland)[^73]
+- GB Vereinigtes Königreich
 - GR Griechenland
 - HR Kroatien
 - HU Ungarn
@@ -4232,7 +4220,6 @@ Folgende Codes sind zu verwenden:
 - SI Slowenien
 - SK Slowakei
 - TR Türkei
-- XI Nordirland[^74]
 
 ### Feld 53: Bestimmungsstelle (und Land)
 
@@ -4628,7 +4615,7 @@ Die Durchgangszollstellen sind in der Liste der für gemeinsame Versandverfahren
 
 Anzugeben ist die Art der Sicherheitsleistung oder die Befreiung von der Sicherheitsleistung für das betreffende Versandverfahren nach dem hierfür vorgesehenen Code; ferner sind gegebenenfalls anzugeben die Nummer der Bürgschaftsbescheinigung, der Bescheinigung über die Befreiung von der Sicherheitsleistung oder des Einzelsicherheitstitels sowie die Zollstelle der Sicherheitsleistung.
 
-Ist die Gesamtbürgschaft, die Befreiung von der Sicherheitsleistung oder die Einzelsicherheit durch Bürgschaft nicht für alle Vertragsparteien gültig, so sind nach «nicht gültig für …» die Vertragspart(en) nach dem hierfür vorgesehenen Code anzugeben.
+Ist die Gesamtbürgschaft, die Befreiung von der Sicherheitsleistung oder die Einzelsicherheit durch Bürgschaft nicht für alle Vertragsparteien gültig, so sind nach «nicht gültig für ...» die Vertragspart(en) nach dem hierfür vorgesehenen Code anzugeben.
 
 #### Feld 53: Bestimmungszollstelle (und Land)
 
@@ -5180,7 +5167,7 @@ leistet hiermit bei der Zollstelle der Sicherheitsleistung
 
 bis zu einem Höchstbetrag von
 
-selbstschuldnerische Bürgschaft gegenüber der Europäischen Union (bestehend aus dem Königreich Belgien, der Republik Bulgarien, der Tschechischen Republik, dem Königreich Dänemark, der Bundesrepublik Deutschland, der Republik Estland, der Hellenischen Republik, der Republik Kroatien, dem Königreich Spanien, der Französischen Republik, Irland, der Italienischen Republik, der Republik Zypern, der Republik Lettland, der Republik Litauen, dem Grossherzogtum Luxemburg, Ungarn, der Republik Malta, dem Königreich der Niederlande, der Republik Österreich, der Republik Polen, der Portugiesischen Republik, Rumänien, der Republik Slowenien, der Slowakischen Republik, der Republik Finnland, dem Königreich Schweden), sowie gegenüber der Republik Island, der Republik Nordmazedonien, dem Königreich Norwegen, der Republik Serbien, der Schweizerischen Eidgenossenschaft, der Republik Türkei, dem Vereinigten Königreich Grossbritannien und Nordirland (2a) (3), dem Fürstentum Andorra und der Republik San Marino (4) für alle Beträge, die der Bürge (5):
+selbstschuldnerische Bürgschaft gegenüber der Europäischen Union (bestehend aus dem Königreich Belgien, der Republik Bulgarien, der Tschechischen Republik, dem Königreich Dänemark, der Bundesrepublik Deutschland, der Republik Estland, der Hellenischen Republik, der Republik Kroatien, dem Königreich Spanien, der Französischen Republik, Irland, der Italienischen Republik, der Republik Zypern, der Republik Lettland, der Republik Litauen, dem Grossherzogtum Luxemburg, Ungarn, der Republik Malta, dem Königreich der Niederlande, der Republik Österreich, der Republik Polen, der Portugiesischen Republik, Rumänien, der Republik Slowenien, der Slowakischen Republik, der Republik Finnland, dem Königreich Schweden), sowie gegenüber der Republik Island, der ehemaligen jugoslawischen Republik Mazedonien, dem Königreich Norwegen, der Republik Serbien, der Schweizerischen Eidgenossenschaft, der Republik Türkei, dem Vereinigten Königreich Grossbritannien und Nordirland (3), dem Fürstentum Andorra und der Republik San Marino (4) für alle Beträge, die der Bürge (5):
 
 den genannten Ländern an Zöllen und anderen Abgaben (6) für die nachstehend bezeichneten Waren schuldet oder schulden wird, die folgendem Zollvorgang (7) unterliegen:
 
@@ -5217,7 +5204,6 @@ Verpflichtungserklärung des Bürgen genehmigt am ................ für das Zoll
 
 - (1) Name und Vorname oder Firmenbezeichnung.
 - (2) Vollständige Anschrift.
-- (2a) Gemäss dem Protokoll zu Irland/Nordirland zum Abkommen über den Austritt des Vereinigten Königreichs Grossbritannien und Nordirland aus der Europäischen Union und der Europäischen Atomgemeinschaft ist Nordirland für die Zwecke dieser Sicherheitsleistung als Teil der Europäischen Union anzusehen. Daher muss ein im Zollgebiet der Europäischen Union ansässiger Bürge in Nordirland ein Wahldomizil angeben oder einen Beauftragten benennen, falls die Sicherheitsleistung dort verwendet werden darf. Wird jedoch im Rahmen des gemeinsamen Versandverfahrens eine Sicherheitsleistung in der Europäischen Union und im Vereinigten Königreich für gültig erklärt, so kann ein einziges Wahldomizil oder ein benannter Beauftragter im Vereinigten Königreich alle Teile des Vereinigten Königreichs einschliesslich Nordirland abdecken.
 - (3) Die Namen der Staaten, in deren Gebiet die Sicherheit nicht verwendet werden darf, sind zu streichen.
 - (4) Bezugnahmen auf das Fürstentum Andorra oder die Republik San Marino gelten nur für Unionsversandverfahren.
 - (5) Name und Vorname oder Firmenbezeichnung und vollständige Anschrift des Bürgen.
@@ -5237,7 +5223,7 @@ Verpflichtungserklärung des Bürgen genehmigt am ................ für das Zoll
   - k) vorübergehende Verwendung mit teilweiser Befreiung von den Einfuhrabgaben,
   - l) anderer Zollvorgang – bitte Art des Vorgangs angeben.
 - (8) Sehen die Rechtsvorschriften eines dieser Länder ein Wahldomizil nicht vor, so hat der Bürge in dem betreffenden Land einen Zustellungsbevollmächtigten zu benennen; die unter Nummer 4 Absätze 2 und 4 vorgesehenen Anerkenntnisse bzw. Verpflichtungen sind entsprechend zu vereinbaren. Für Rechtsstreitigkeiten aus dieser Sicherheit sind die Gerichte zuständig, in deren Bezirk sich das Wahldomizil oder der Wohnsitz (Sitz) des Bürgen bzw. der Zustellungsbevollmächtigten befindet.
-- (9) Vor der Unterschrift muss der/die Unterzeichnete handschriftlich vermerken: «Für die Übernahme der Sicherheit in Höhe von …», wobei der Betrag in Worten anzugeben ist.
+- (9) Vor der Unterschrift muss der/die Unterzeichnete handschriftlich vermerken: «Für die Übernahme der Sicherheit in Höhe von ...», wobei der Betrag in Worten anzugeben ist.
 - (10) Von der Zollstelle auszufüllen, bei der die Waren in das Verfahren oder die vorübergehende Verwahrung übergeführt wurden.
 
 Anhang C2 zu Anlage III
@@ -5252,7 +5238,7 @@ mit Wohnsitz (Sitz) in (2)
 
 leistet hiermit bei der Zollstelle der Sicherheitsleistung
 
-selbstschuldnerische Bürgschaft gegenüber der Europäischen Union (bestehend aus dem Königreich Belgien, der Republik Bulgarien, der Tschechischen Republik, dem Königreich Dänemark, der Bundesrepublik Deutschland, der Republik Estland, der Hellenischen Republik, der Republik Kroatien, dem Königreich Spanien, der Französischen Republik, Irland, der Italienischen Republik, der Republik Zypern, der Republik Lettland, der Republik Litauen, dem Grossherzogtum Luxemburg, Ungarn, der Republik Malta, dem Königreich der Niederlande, der Republik Österreich, der Republik Polen, der Portugiesischen Republik, Rumänien, der Republik Slowenien, der Slowakischen Republik, der Republik Finnland, dem Königreich Schweden), sowie gegenüber der Republik Island, der Republik Nordmazedonien, dem Königreich Norwegen, der Republik Serbien, der Schweizerischen Eidgenossenschaft, der Republik Türkei, dem Vereinigten Königreich Grossbritannien und Nordirland (2a), dem Fürstentum Andorra und der Republik San Marino (3) für alle Beträge, die der Inhaber des Verfahrens den genannten Ländern an Zöllen und anderen Abgaben im Zusammenhang mit der Einfuhr oder der Ausfuhr der in das Unionsversandverfahren oder gemeinsame Versandverfahren übergeführten Waren schuldet oder schulden wird, wobei sich der/die Unterzeichnete zur Ausstellung von Einzelsicherheitstiteln bis zu einem Höchstbetrag von 10 000 EUR je Sicherheitstitel verpflichtet hat.
+selbstschuldnerische Bürgschaft gegenüber der Europäischen Union (bestehend aus dem Königreich Belgien, der Republik Bulgarien, der Tschechischen Republik, dem Königreich Dänemark, der Bundesrepublik Deutschland, der Republik Estland, der Hellenischen Republik, der Republik Kroatien, dem Königreich Spanien, der Französischen Republik, Irland, der Italienischen Republik, der Republik Zypern, der Republik Lettland, der Republik Litauen, dem Grossherzogtum Luxemburg, Ungarn, der Republik Malta, dem Königreich der Niederlande, der Republik Österreich, der Republik Polen, der Portugiesischen Republik, Rumänien, der Republik Slowenien, der Slowakischen Republik, der Republik Finnland, dem Königreich Schweden), sowie gegenüber der Republik Island, der ehemaligen jugoslawischen Republik Mazedonien, dem Königreich Norwegen, der Republik Serbien, der Schweizerischen Eidgenossenschaft, der Republik Türkei, dem Vereinigten Königreich Grossbritannien und Nordirland, dem Fürstentum Andorra und der Republik San Marino (3) für alle Beträge, die der Inhaber des Verfahrens den genannten Ländern an Zöllen und anderen Abgaben im Zusammenhang mit der Einfuhr oder der Ausfuhr der in das Unionsversandverfahren oder gemeinsame Versandverfahren übergeführten Waren schuldet oder schulden wird, wobei sich der/die Unterzeichnete zur Ausstellung von Einzelsicherheitstiteln bis zu einem Höchstbetrag von 10 000 EUR je Sicherheitstitel verpflichtet hat.
 
 2. Der/Die Unterzeichnete verpflichtet sich, binnen einer Frist von dreissig Tagen nach der ersten schriftlichen Aufforderung durch die zuständigen Behörden der in Nummer 1 genannten Länder die geforderten Beträge bis zu dem angeführten Höchstbetrag von 10 000 EUR je Einzelsicherheitstitel ohne Aufschub zu zahlen, sofern nicht er/sie oder ein anderer Beteiligter vor Ablauf dieser Frist den zuständigen Behörden gegenüber nachgewiesen hat, dass das betreffende Verfahren ordnungsgemäss erledigt wurde.
 
@@ -5285,7 +5271,6 @@ Verpflichtungserklärung des Bürgen genehmigt am
 
 - (1) Name und Vorname oder Firmenbezeichnung.
 - (2) Vollständige Anschrift.
-- (2a) Gemäss dem Protokoll zu Irland/Nordirland zum Abkommen über den Austritt des Vereinigten Königreichs Grossbritannien und Nordirland aus der Europäischen Union und der Europäischen Atomgemeinschaft ist Nordirland für die Zwecke dieser Sicherheitsleistung als Teil der Europäischen Union anzusehen. Daher muss ein im Zollgebiet der Europäischen Union ansässiger Bürge in Nordirland ein Wahldomizil angeben oder einen Beauftragten benennen, falls die Sicherheitsleistung dort verwendet werden darf. Wird jedoch im Rahmen des gemeinsamen Versandverfahrens eine Sicherheitsleistung in der Europäischen Union und im Vereinigten Königreich für gültig erklärt, so kann ein einziges Wahldomizil oder ein benannter Beauftragter im Vereinigten Königreich alle Teile des Vereinigten Königreichs einschliesslich Nordirland abdecken.
 - (3) Bezugnahmen auf das Fürstentum Andorra oder die Republik San Marino gelten nur für Unionsversandverfahren.
 - (4) Sehen die Rechtsvorschriften eines dieser Länder ein Wahldomizil nicht vor, so hat der Bürge in dem betreffenden Land einen Zustellungsbevollmächtigten zu benennen; die unter Nummer 4 Absätze 2 und 4 vorgesehenen Anerkenntnisse bzw. Verpflichtungen sind entsprechend zu vereinbaren. Für Rechtsstreitigkeiten aus dieser Sicherheit sind die Gerichte zuständig, in deren Bezirk sich das Wahldomizil oder der Wohnsitz (Sitz) des Bürgen bzw. der Zustellungsbevollmächtigten befindet.
 - (5) Vor der Unterschrift muss der/die Unterzeichnete handschriftlich vermerken: «Für die Übernahme der Sicherheit».
@@ -5319,7 +5304,7 @@ leistet hiermit bei der Zollstelle der Sicherheitsleistung
 
 bis zu einem Höchstbetrag von
 
-selbstschuldnerische Bürgschaft gegenüber der Europäischen Union (bestehend aus dem Königreich Belgien, der Republik Bulgarien, der Tschechischen Republik, dem Königreich Dänemark, der Bundesrepublik Deutschland, der Republik Estland, der Hellenischen Republik, der Republik Kroatien, dem Königreich Spanien, der Französischen Republik, Irland, der Italienischen Republik, der Republik Zypern, der Republik Lettland, der Republik Litauen, dem Grossherzogtum Luxemburg, Ungarn, der Republik Malta, dem Königreich der Niederlande, der Republik Österreich, der Republik Polen, der Portugiesischen Republik, Rumänien, der Republik Slowenien, der Slowakischen Republik, der Republik Finnland, dem Königreich Schweden), sowie gegenüber der Republik Island, der Republik Nordmazedonien, dem Königreich Norwegen, der Republik Serbien, der Schweizerischen Eidgenossenschaft, der Republik Türkei, dem Vereinigten Königreich Grossbritannien und Nordirland (2a) (3), dem Fürstentum Andorra und der Republik San Marino (4) für alle Beträge, die der Bürge (5)
+selbstschuldnerische Bürgschaft gegenüber der Europäischen Union (bestehend aus dem Königreich Belgien, der Republik Bulgarien, der Tschechischen Republik, dem Königreich Dänemark, der Bundesrepublik Deutschland, der Republik Estland, der Hellenischen Republik, der Republik Kroatien, dem Königreich Spanien, der Französischen Republik, Irland, der Italienischen Republik, der Republik Zypern, der Republik Lettland, der Republik Litauen, dem Grossherzogtum Luxemburg, Ungarn, der Republik Malta, dem Königreich der Niederlande, der Republik Österreich, der Republik Polen, der Portugiesischen Republik, Rumänien, der Republik Slowenien, der Slowakischen Republik, der Republik Finnland, dem Königreich Schweden), sowie gegenüber der Republik Island, der ehemaligen jugoslawischen Republik Mazedonien, dem Königreich Norwegen, der Republik Serbien, der Schweizerischen Eidgenossenschaft, der Republik Türkei, dem Vereinigten Königreich Grossbritannien und Nordirland (3), dem Fürstentum Andorra und der Republik San Marino (4) für alle Beträge, die der Bürge (5)
 
 den genannten Ländern an Zöllen und anderen Abgaben (6) schuldet oder schulden wird, die für die Waren entstanden sind oder möglicherweise entstehen, die den unter Nummer 1a und/oder 1b aufgeführten Zollvorgängen unterliegen.
 
@@ -5331,23 +5316,23 @@ Der Höchstbetrag der Sicherheitsleistung setzt sich zusammen aus einem Betrag i
 
 (1a) Die nachstehend für die einzelnen Vorgänge aufgeführten Beträge bilden den Teil des Referenzbetrages, der einem Zollschuldbetrag und gegebenenfalls anderen möglicherweise entstehenden Abgaben entspricht (8):
 
-- a) vorübergehende Verwahrung – …,
-- b) Unionsversandverfahren/gemeinsames Versandverfahren – …,
-- c) Zolllagerverfahren – …,
-- d) vorübergehende Verwendung mit vollständiger Befreiung von den Einfuhrabgaben – …,
-- e) aktive Veredelung – …,
-- f) Endverwendung – … (9),
-- g) anderer Zollvorgang – bitte Art des Vorgangs angeben – ….
+- a) vorübergehende Verwahrung – ...,
+- b) Unionsversandverfahren/gemeinsames Versandverfahren – ...,
+- c) Zolllagerverfahren – ...,
+- d) vorübergehende Verwendung mit vollständiger Befreiung von den Einfuhrabgaben – ...,
+- e) aktive Veredelung – ...,
+- f) Endverwendung – ... (9),
+- g) anderer Zollvorgang – bitte Art des Vorgangs angeben – ....
 
 (1b) Die nachstehend für die einzelnen Vorgänge aufgeführten Beträge bilden den Teil des Referenzbetrages, der einem Zollschuldbetrag und gegebenenfalls anderen entstandenen Abgaben entspricht (8):
 
-- a) Überlassung zum zollrechtlich freien Verkehr mit normaler Zollanmeldung ohne Zahlungsaufschub – …,
-- b) Überlassung zum zollrechtlich freien Verkehr mit normaler Zollanmeldung mit Zahlungsaufschub – …,
-- c) Überlassung zum zollrechtlich freien Verkehr mit vereinfachter Zollanmeldung nach Artikel 166 der Verordnung (EU) Nr. 952/2013 des Europäischen Parlaments und des Rates vom 9. Oktober 2013 zur Festlegung des Zollkodex der Union – …,
-- d) Überlassung zum zollrechtlich freien Verkehr mit vereinfachter Zollanmeldung nach Artikel 182 der Verordnung (EU) Nr. 952/2013 des Europäischen Parlaments und des Rates vom 9. Oktober 2013 zur Festlegung des Zollkodex der Union – …,
-- e) vorübergehende Verwendung mit teilweiser Befreiung von den Einfuhrabgaben – …,
-- f) Endverwendung – … (9),
-- g) anderer Zollvorgang – bitte Art des Vorgangs angeben – ….
+- a) Überlassung zum zollrechtlich freien Verkehr mit normaler Zollanmeldung ohne Zahlungsaufschub – ...,
+- b) Überlassung zum zollrechtlich freien Verkehr mit normaler Zollanmeldung mit Zahlungsaufschub – ...,
+- c) Überlassung zum zollrechtlich freien Verkehr mit vereinfachter Zollanmeldung nach Artikel 166 der Verordnung (EU) Nr. 952/2013 des Europäischen Parlaments und des Rates vom 9. Oktober 2013 zur Festlegung des Zollkodex der Union – ...,
+- d) Überlassung zum zollrechtlich freien Verkehr mit vereinfachter Zollanmeldung nach Artikel 182 der Verordnung (EU) Nr. 952/2013 des Europäischen Parlaments und des Rates vom 9. Oktober 2013 zur Festlegung des Zollkodex der Union – ...,
+- e) vorübergehende Verwendung mit teilweiser Befreiung von den Einfuhrabgaben – ...,
+- f) Endverwendung – ... (9),
+- g) anderer Zollvorgang – bitte Art des Vorgangs angeben – ....
 
 2. Der/Die Unterzeichnete verpflichtet sich, binnen einer Frist von dreissig Tagen nach der ersten schriftlichen Aufforderung durch die zuständigen Behörden der unter Nummer 1 genannten Staaten die geforderten Beträge bis zu dem angeführten Höchstbetrag ohne Aufschub zu zahlen, sofern nicht er/sie oder ein anderer Beteiligter vor Ablauf dieser Frist den Zollbehörden gegenüber nachgewiesen hat, dass das besondere Verfahren (mit Ausnahme der Endverwendung) erledigt, die zollamtliche Überwachung der Waren in der Endverwendung oder die vorübergehende Verwahrung ordnungsgemäss beendet oder bei anderen Zollvorgängen als besonderen Verfahren der Status der Waren geregelt wurde.
 
@@ -5382,7 +5367,6 @@ Verpflichtungserklärung des Bürgen genehmigt am
 
 - (1) Name und Vorname oder Firmenbezeichnung.
 - (2) Vollständige Anschrift.
-- (2a) Gemäss dem Protokoll zu Irland/Nordirland zum Abkommen über den Austritt des Vereinigten Königreichs Grossbritannien und Nordirland aus der Europäischen Union und der Europäischen Atomgemeinschaft ist Nordirland für die Zwecke dieser Sicherheitsleistung als Teil der Europäischen Union anzusehen. Daher muss ein im Zollgebiet der Europäischen Union ansässiger Bürge in Nordirland ein Wahldomizil angeben oder einen Beauftragten benennen, falls die Sicherheitsleistung dort verwendet werden darf. Wird jedoch im Rahmen des gemeinsamen Versandverfahrens eine Sicherheitsleistung in der Europäischen Union und im Vereinigten Königreich für gültig erklärt, so kann ein einziges Wahldomizil oder ein benannter Beauftragter im Vereinigten Königreich alle Teile des Vereinigten Königreichs einschliesslich Nordirland abdecken.
 - (3) Die Namen der Länder, in deren Gebiet die Sicherheit nicht verwendet werden darf, sind zu streichen.
 - (4) Bezugnahmen auf das Fürstentum Andorra oder die Republik San Marino gelten nur für Unionsversandverfahren.
 - (5) Name und Vorname oder Firmenbezeichnung und vollständige Anschrift des Bürgen.
@@ -5391,7 +5375,7 @@ Verpflichtungserklärung des Bürgen genehmigt am
 - (8) Andere Verfahren als das gemeinsame Versandverfahren gelten ausschliesslich in der Union.
 - (9) Für Beträge, die in einer Zollanmeldung für die zur Endverwendung angemeldeten Waren angegeben wurden.
 - (10) Sehen die Rechtsvorschriften eines dieser Länder ein Wahldomizil nicht vor, so hat der Bürge in dem betreffenden Land einen Zustellungsbevollmächtigten zu benennen; die unter Nummer 4 Absätze 2 und 4 vorgesehenen Anerkenntnisse bzw. Verpflichtungen sind entsprechend zu vereinbaren. Für Rechtsstreitigkeiten aus dieser Sicherheit sind die Gerichte zuständig, in deren Bezirk sich das Wahldomizil oder der Wohnsitz (Sitz) des Bürgen bzw. der Zustellungsbevollmächtigten befindet.
-- (11) Vor der Unterschrift muss der/die Unterzeichnete handschriftlich vermerken: «Für die Übernahme der Sicherheit in Höhe von …», wobei der Betrag in Worten anzugeben ist.
+- (11) Vor der Unterschrift muss der/die Unterzeichnete handschriftlich vermerken: «Für die Übernahme der Sicherheit in Höhe von ...», wobei der Betrag in Worten anzugeben ist.
 - [tab]
 
 Anhang C5 zu Anlage III
@@ -5406,12 +5390,11 @@ Anhang C5 zu Anlage III
 | 4. Bürge (Name und Vorname oder Firmenbezeichnung sowie vollständige Anschrift) |  |  |  |  |
 | 5. Zollstelle der Sicherheitsleistung (Kennnummer) |  |  |  |  |
 | 6. Referenzbetrag Währungscode | in Ziffern | in Worten |  |  |
-| 7. Die Zollstelle der Sicherheitsleistung bescheinigt, dass der oben genannte Inhaber des Verfahrens eine Gesamtsicherheit geleistet hat, die für Unionsversandverfahren/gemeinsame Versandverfahren in den nachstehenden Zollgebieten gültig ist, deren Namen nicht gestrichen sind: EUROPÄISCHE UNION, ISLAND – DIE REPUBLIK NORDMAZEDONIEN – NORWEGEN – SERBIEN – SCHWEIZ – TÜRKEI – VEREINIGTES KÖNIGREICH<sup>(</sup>**<sup>)</sup> – ANDORRA<sup>(</sup>*<sup>)</sup> – SAN MARINO<sup>(</sup>*<sup>)</sup> |  |  |  |  |
+| 7. Die Zollstelle der Sicherheitsleistung bescheinigt, dass der oben genannte Inhaber des Verfahrens eine Gesamtsicherheit geleistet hat, die für Unionsversandverfahren/gemeinsame Versandverfahren in den nachstehenden Zollgebieten gültig ist, deren Namen nicht gestrichen sind: EUROPÄISCHE UNION, ISLAND – DIE REPUBLIK NORDMAZEDONIEN – NORWEGEN – SERBIEN – SCHWEIZ – TÜRKEI – VEREINIGTES KÖNIGREICH – ANDORRA<sup>(</sup>*<sup>)</sup> – SAN MARINO<sup>(</sup>*<sup>)</sup> |  |  |  |  |
 | 8. Besondere Vermerke |  |  |  |  |
 | 9. Gültigkeit verlängert bis einschliesslich TT/MM/JJ (Ort) , den (Unterschrift und Stempel der Zollstelle der Sicherheitsleistung) | (Ort) , den (Unterschrift und Stempel der Zollstelle der Sicherheitsleistung) |  |  |  |
 
-- [tab] <sup>(</sup>*<sup>)</sup> Nur für Unionsversandverfahren.
-- [tab] <sup>(</sup>**<sup>)</sup> Gemäss dem Protokoll zu Irland/Nordirland zum Abkommen über den Austritt des Vereinigten Königreichs Grossbritannien und Nordirland aus der Europäischen Union und der Europäischen Atomgemeinschaft ist Nordirland für die Zwecke dieser Sicherheitsleistung als Teil der Europäischen Union anzusehen.
+- <sup>(</sup>*<sup>)</sup> Nur für Unionsversandverfahren
 
 *(Rückseite)*
 
@@ -5433,12 +5416,11 @@ Anhang C6 zu Anlage III
 | 3. Inhaber des Verfahrens (Name und Vorname oder Firmenbezeichnung sowie vollständige Anschrift) |  |  |  |  |
 | 4. Zollstelle der Sicherheitsleistung (Kennnummer) |  |  |  |  |
 | 5. Referenzbetrag Währungscode | in Ziffern | in Worten |  |  |
-| 6. Die Zollstelle der Sicherheitsleistung bescheinigt, dass dem oben genannten Inhaber des Verfahrens für die von ihm durchgeführten Unionsversandverfahren/gemeinsamen Versandverfahren in den nachstehenden Zollgebieten, deren Namen nicht gestrichen sind, eine Befreiung von der Sicherheitsleistung bewilligt wurde: EUROPÄISCHE UNION, ISLAND, DIE REPUBLIK NORDMAZEDONIEN, NORWEGEN, SERBIEN, SCHWEIZ, TÜRKEI, VEREINIGTES KÖNIGREICH<sup>(</sup>**<sup>)</sup>, ANDORRA<sup>(</sup>*<sup>)</sup>, SAN MARINO<sup>(</sup>*<sup>)</sup> |  |  |  |  |
+| 6. Die Zollstelle der Sicherheitsleistung bescheinigt, dass dem oben genannten Inhaber des Verfahrens für die von ihm durchgeführten Unionsversandverfahren/gemeinsamen Versandverfahren in den nachstehenden Zollgebieten, deren Namen nicht gestrichen sind, eine Befreiung von der Sicherheitsleistung bewilligt wurde: EUROPÄISCHE UNION, ISLAND, DIE REPUBLIK NORDMAZEDONIEN, NORWEGEN, SERBIEN, SCHWEIZ, TÜRKEI, VEREINIGTES KÖNIGREICH, ANDORRA<sup>(</sup>*<sup>)</sup>, SAN MARINO<sup>(</sup>*<sup>)</sup> |  |  |  |  |
 | 7. Besondere Vermerke |  |  |  |  |
 | 8. Gültigkeit verlängert bis einschliesslich TT/MM/JJ (Ort) , den (Unterschrift und Stempel der Zollstelle der Sicherheitsleistung) | (Ort) , den (Unterschrift und Stempel der Zollstelle der Sicherheitsleistung) |  |  |  |
 
-- [tab] <sup>(</sup>*<sup>)</sup> Nur für Unionsversandverfahren.
-- [tab] <sup>(</sup>**<sup>)</sup> Gemäss dem Protokoll zu Irland/Nordirland zum Abkommen über den Austritt des Vereinigten Königreichs Grossbritannien und Nordirland aus der Europäischen Union und der Europäischen Atomgemeinschaft ist Nordirland für die Zwecke dieser Sicherheitsleistung als Teil der Europäischen Union anzusehen.
+- <sup>(</sup>*<sup>)</sup> Nur für Unionsversandverfahren
 
 *(Rückseite)*
 
@@ -5704,7 +5686,7 @@ Im Zusammenhang mit dem Versand zu verwendende Codes:
 - T Gemischte Sendungen im gemeinsamen Versandverfahren, die sowohl Waren mit dem zollrechtlichen Status von Unionswaren als auch ohne den zollrechtlichen Status von Unionswaren enthalten.
 - T1 Waren ohne den zollrechtlichen Status von Unionswaren, die in das gemeinsame Versandverfahren übergeführt werden.
 - T2 Waren mit dem zollrechtlichen Status von Unionswaren, die in das gemeinsame Versandverfahren übergeführt werden.
-- T2F Waren mit dem zollrechtlichen Status von Unionswaren, die zwischen einem Teil des Zollgebiets der Union, in dem die Bestimmungen der Richtlinie 2006/112/EG des Rates[^75] oder der Richtlinie 2008/118/EG des Rates[^76] keine Anwendung finden, und einem Land des gemeinsamen Versandverfahrens befördert werden.
+- T2F Waren mit dem zollrechtlichen Status von Unionswaren, die zwischen einem Teil des Zollgebiets der Union, in dem die Bestimmungen der Richtlinie 2006/112/EG des Rates[^68] oder der Richtlinie 2008/118/EG des Rates[^69] keine Anwendung finden, und einem Land des gemeinsamen Versandverfahrens befördert werden.
 - C Unionswaren, die im Rahmen der Anwendung des Artikels 55 Absatz 1 Buchstabe h der Anlage I nicht in ein gemeinsames Versandverfahren übergeführt werden.
 - TD Waren, die im Rahmen der Anwendung des Artikels 55 Absatz 1 Buchstabe h der Anlage I bereits in ein Versandverfahren übergeführt wurden.
 - X Zur Ausfuhr bestimmte Unionswaren, die im Rahmen der Anwendung des Artikels 55 Absatz 1 Buchstabe h der Anlage I nicht in ein Versandverfahren übergeführt werden.
@@ -5901,7 +5883,7 @@ Die Codes (an8) haben folgende Struktur:
 - – die ersten beiden Zeichen (a2) geben das Land an (und entsprechen dem für die Kennnummer des Ausführers festgelegten Ländercode);
 - – die nächsten sechs Zeichen (an6) stehen für die betreffende Zollstelle in diesem Land. Hierfür wird folgende Struktur empfohlen:
 
-Die ersten drei Zeichen (an3) sind der UN/LOCODE[^77] (Ortscode), gefolgt von einer dreistelligen nationalen alphanumerischen Unterteilung (an3). Wird die Unterteilung nicht in Anspruch genommen, ist «000» anzugeben.
+Die ersten drei Zeichen (an3) sind der UN/LOCODE[^70] (Ortscode), gefolgt von einer dreistelligen nationalen alphanumerischen Unterteilung (an3). Wird die Unterteilung nicht in Anspruch genommen, ist «000» anzugeben.
 
 Beispiel: BEBRU000: BE = ISO 3166 für Belgien, BRU = UN/LOCODE für die Stadt Brüssel, 000 für die nicht in Anspruch genommene Unterteilung.
 
@@ -6078,6 +6060,38 @@ Feld Andere Ereignisse bei der Beförderung (7/19)
 Dieses Feld ist unter Beachtung der Verpflichtungen im Rahmen des Versandverfahrens auszufüllen.
 
 Wurden die Waren auf einen Auflieger verladen und wird während der Beförderung die Zugmaschine (ohne Behandlung oder Umladung der Waren) ausgewechselt, so sind in diesem Feld Kennzeichen und Staatszugehörigkeit der neuen Zugmaschine anzugeben. In derartigen Fällen ist ein Sichtvermerk der Zollbehörden nicht erforderlich.
+
+Anhang A5a zu Anlage IIIa
+
+# Liste der Warenpositionen
+
+Dieser Anhang gilt ab dem im Anhang des Durchführungsbeschlusses (EU) 2016/578 der Kommission vom 11. April 2016 zur Festlegung des Arbeitsprogramms für die Entwicklung und Inbetriebnahme der elektronischen Systeme gemäss dem Zollkodex der Union (ABl. L 99 vom 15.4.2016, S. 6) angegebenen Zeitpunkt der Anpassung des NCTS.»
+
+Muster der Liste der Warenpositionen
+
+[Bild]
+
+Anhang A6a zu Anlage IIIa
+
+# Anmerkungen zur Liste der Warenpositionen mit den erforderlichen Angaben (Daten)
+
+Dieser Anhang gilt ab dem im Anhang des Durchführungsbeschlusses (EU) 2016/578 der Kommission vom 11. April 2016 zur Festlegung des Arbeitsprogramms für die Entwicklung und Inbetriebnahme der elektronischen Systeme gemäss dem Zollkodex der Union (ABl. L 99 vom 15.4.2016, S. 6) angegebenen Zeitpunkt der Anpassung des NCTS.
+
+Die in diesem Anhang verwendete Kurzform «BKP» («Betriebskontinuitätsplan») bezieht sich auf Situationen, in denen das Betriebskontinuitätsverfahren nach Artikel 26 Anlage I angewandt wird.
+
+Die Felder der Liste der Warenpositionen sind vertikal erweiterbar. Abgesehen von den Bestimmungen in den Erläuterungen zu den Anhängen A1a und B6a gilt, dass die Daten wie folgt aufzudrucken sind, gegebenenfalls unter Verwendung von Codes:
+
+1. Feld MRN – gemäss der Festlegung in Anhang A3a. Die MRN ist auf der ersten Seite und auf allen Listen der Warenpositionen aufzudrucken, es sei denn, die Vordrucke werden im Rahmen des BKP verwendet, bei dem keine MRN zugewiesen wird.
+
+2. In den einzelnen Feldern sind die Daten zu den jeweiligen Positionen wie folgt aufzudrucken:
+
+- a) Feld Art der Anmeldung (1/3) – dieses Feld ist nicht zu verwenden, wenn alle Waren der Anmeldung denselben Status haben, bei gemischten Sendungen ist der tatsächliche Status T1, T2 oder T2F anzugeben;
+- b)
+  Feld Vordrucke (1/4):
+  - – Erstes Unterfeld: laufende Nummer des ausgedruckten Blattes,
+  - – Zweites Unterfeld: Gesamtzahl der ausgedruckten Blätter;
+- c) Feld Positionsnummer (1/6) – laufende Nummer der jeweiligen Ware;
+- d) Feld Beförderungskosten, Code für die Zahlungsweise (4/2) – Code für die Zahlungsweise der Beförderungskosten eintragen.
 
 Anhang B2a zu Anlage IIIa
 
@@ -6516,38 +6530,6 @@ Wird dieses Datenelement auf Papier ausgedruckt, ist es in eckige Klammern zu se
 
 - 0 Nicht in Containern beförderte Waren
 - 1 In Containern beförderte Waren.
-
-Anhang A5a zu Anlage IIIa
-
-# Liste der Warenpositionen
-
-Dieser Anhang gilt ab dem im Anhang des Durchführungsbeschlusses (EU) 2016/578 der Kommission vom 11. April 2016 zur Festlegung des Arbeitsprogramms für die Entwicklung und Inbetriebnahme der elektronischen Systeme gemäss dem Zollkodex der Union (ABl. L 99 vom 15.4.2016, S. 6) angegebenen Zeitpunkt der Anpassung des NCTS.»
-
-Muster der Liste der Warenpositionen
-
-[Bild]
-
-Anhang A6a zu Anlage IIIa
-
-# Anmerkungen zur Liste der Warenpositionen mit den erforderlichen Angaben (Daten)
-
-Dieser Anhang gilt ab dem im Anhang des Durchführungsbeschlusses (EU) 2016/578 der Kommission vom 11. April 2016 zur Festlegung des Arbeitsprogramms für die Entwicklung und Inbetriebnahme der elektronischen Systeme gemäss dem Zollkodex der Union (ABl. L 99 vom 15.4.2016, S. 6) angegebenen Zeitpunkt der Anpassung des NCTS.
-
-Die in diesem Anhang verwendete Kurzform «BKP» («Betriebskontinuitätsplan») bezieht sich auf Situationen, in denen das Betriebskontinuitätsverfahren nach Artikel 26 Anlage I angewandt wird.
-
-Die Felder der Liste der Warenpositionen sind vertikal erweiterbar. Abgesehen von den Bestimmungen in den Erläuterungen zu den Anhängen A1a und B6a gilt, dass die Daten wie folgt aufzudrucken sind, gegebenenfalls unter Verwendung von Codes:
-
-1. Feld MRN – gemäss der Festlegung in Anhang A3a. Die MRN ist auf der ersten Seite und auf allen Listen der Warenpositionen aufzudrucken, es sei denn, die Vordrucke werden im Rahmen des BKP verwendet, bei dem keine MRN zugewiesen wird.
-
-2. In den einzelnen Feldern sind die Daten zu den jeweiligen Positionen wie folgt aufzudrucken:
-
-- a) Feld Art der Anmeldung (1/3) – dieses Feld ist nicht zu verwenden, wenn alle Waren der Anmeldung denselben Status haben, bei gemischten Sendungen ist der tatsächliche Status T1, T2 oder T2F anzugeben;
-- b)
-  Feld Vordrucke (1/4):
-  - – Erstes Unterfeld: laufende Nummer des ausgedruckten Blattes,
-  - – Zweites Unterfeld: Gesamtzahl der ausgedruckten Blätter;
-- c) Feld Positionsnummer (1/6) – laufende Nummer der jeweiligen Ware;
-- d) Feld Beförderungskosten, Code für die Zahlungsweise (4/2) – Code für die Zahlungsweise der Beförderungskosten eintragen.
 
 Anhang B5a zu Anlage IIIa
 
@@ -7143,7 +7125,7 @@ Anzugeben ist die Nummer der Sicherheitsleistung und gegebenenfalls der Zugriffs
 
 Versandanmeldung und Versandanmeldung mit verringerten Datenanforderungen
 
-Ist eine Sicherheitsleistung für eine oder mehrere Vertragsparteien nicht gültig, so sind nach «nicht gültig für …» die für die betreffende Vertragspartei oder die betreffenden Vertragsparteien entsprechenden Codes anzugeben.
+Ist eine Sicherheitsleistung für eine oder mehrere Vertragsparteien nicht gültig, so sind nach «nicht gültig für ...» die für die betreffende Vertragspartei oder die betreffenden Vertragsparteien entsprechenden Codes anzugeben.
 
 Anlage IV
 
@@ -7558,8 +7540,8 @@ Zustellungsbescheinigung
 
 Der unterzeichnete Beamte bescheinigt hiermit,
 
-- – dass die dem umseitig bezeichneten Ersuchen beigefügte Verfügung/Entscheidung[^78] am an den in diesem Ersuchen genannten Empfänger zugestellt worden ist. Die Zustellung ist wie folgt vorgenommen worden[^79]:
-- – dass die dem umseitig bezeichneten Ersuchen beigefügte Verfügung/Entscheidung[^80] aus folgenden Gründen nicht an den in diesem Ersuchen genannten Empfänger zugestellt werden konnte.
+- – dass die dem umseitig bezeichneten Ersuchen beigefügte Verfügung/Entscheidung[^71] am an den in diesem Ersuchen genannten Empfänger zugestellt worden ist. Die Zustellung ist wie folgt vorgenommen worden[^72]:
+- – dass die dem umseitig bezeichneten Ersuchen beigefügte Verfügung/Entscheidung[^73] aus folgenden Gründen nicht an den in diesem Ersuchen genannten Empfänger zugestellt werden konnte.
 
 |  |  | (Datum) |
 |---|---|---|
@@ -7677,23 +7659,16 @@ Geltungsbereich am 25. Februar 2021
 [^58]: Fassung gemäss Art. 1 Ziff. 5 des Beschlusses 3/97 des Gemischten Ausschusses vom 23. Juli 1997, in Kraft seit 1. Okt. 1997 (AS 1998 258).
 [^59]: Ausdruck gemäss Art. 1 Ziff. 1 des Beschlusses Nr. 1/2016 des Gemischten Ausschusses vom 28. April 2016, in Kraft seit 1. Mai 2016 (AS 2016 1951).
 [^60]: SR 0.631.112.514
-[^61]: [AS 1974 281; 1977 981, 987, 2182, 2184; 1978 807, 815; 1979 2102, 2114; 1980 647, 651, 1828, 1833, 2104; 1981 2113; 1982 1198, 1202, 2015; 1983 320, 1839; 1984 1574, 1575; 1985 858; 1986 609, 620, 747, 1430; 1987 503]
+[^61]: [AS 1974 281, 1977 981 987 2182 2184, 1978 807 815, 1979 2102 2114, 1980 647 651 1828 1833 2104, 1981 2113, 1982 1198 1202 2015, 1983 320 1839, 1984 1574 1575, 1985 858, 1986 609 620 747 1430, 1987 503]
 [^62]: [AS 1978 235]
 [^63]: [AS 1986 2035], [AS 1986 2042], [AS 1986 2028]
 [^64]: Verordnung (EU) 2016/679 des Europäischen Parlaments und des Rates vom 27. April 2016 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung) (ABl. L 119 vom 4.5.2016, S. 1).
-[^65]: Gilt ab dem 30. Juni 2020 (AS 2022 590).
-[^66]: Gilt ab dem 30. Juni 2020 (AS 2022 590).
-[^67]: Gilt ab dem 30. Juni 2020 (AS 2022 590).
-[^68]: SR 0.748.0
-[^69]: Richtlinie 2006/112/EG des Rates vom 28. November 2006 über das gemeinsame Mehrwertsteuersystem (ABl. L 347 vom 11.12.2006, S. 1).
-[^70]: Richtlinie 2008/118/EG des Rates vom 16. Dezember 2008 über das allgemeine Verbrauchsteuersystem und zur Aufhebung der Richtlinie 92/12/EWG (ABl. L 9 vom 14.1.2009, S. 12).
-[^71]: Gilt ab dem 30. Juni 2020 (AS 2022 590).
-[^72]: Satz aus Art. 1 Ziff. 2 des Beschlusses Nr. 1/2021 des Gemischten Ausschusses vom 1. Juni 2021, in Kraft für die Schweiz seit 1. Juni 2021 (AS 2022 590).
-[^73]: Satz aus Art. 1 Ziff. 2 des Beschlusses Nr. 1/2021 des Gemischten Ausschusses vom 1. Juni 2021, in Kraft für die Schweiz seit 1. Juni 2021 (AS 2022 590).
-[^74]: Satz aus Art. 1 Ziff. 2 des Beschlusses Nr. 1/2021 des Gemischten Ausschusses vom 1. Juni 2021, in Kraft für die Schweiz seit 1. Juni 2021 (AS 2022 590).
-[^75]: Richtlinie 2006/112/EG des Rates vom 28. November 2006 über das gemeinsame Mehrwertsteuersystem (ABl. L 347 vom 11.12.2006, S. 1).
-[^76]: Richtlinie 2008/118/EG des Rates vom 16. Dezember 2008 über das allgemeine Verbrauchsteuersystem und zur Aufhebung der Richtlinie 92/12/EWG (ABl. L 9 vom 14.1.2009, S. 12).
-[^77]: Empfehlung 16: UN/LOCODE – CODE FÜR HÄFEN UND ANDERE ORTE.
-[^78]: Nichtzutreffendes streichen
-[^79]: Genaue Angabe, ob an den Empfänger persönlich oder gemäss einem anderen Verfahren zugestellt worden ist.
-[^80]: Nichtzutreffendes streichen
+[^65]: SR 0.748.0
+[^66]: Richtlinie 2006/112/EG des Rates vom 28. November 2006 über das gemeinsame Mehrwertsteuersystem (ABl. L 347 vom 11.12.2006, S. 1).
+[^67]: Richtlinie 2008/118/EG des Rates vom 16. Dezember 2008 über das allgemeine Verbrauchsteuersystem und zur Aufhebung der Richtlinie 92/12/EWG (ABl. L 9 vom 14.1.2009, S. 12).
+[^68]: Richtlinie 2006/112/EG des Rates vom 28. November 2006 über das gemeinsame Mehrwertsteuersystem (ABl. L 347 vom 11.12.2006, S. 1).
+[^69]: Richtlinie 2008/118/EG des Rates vom 16. Dezember 2008 über das allgemeine Verbrauchsteuersystem und zur Aufhebung der Richtlinie 92/12/EWG (ABl. L 9 vom 14.1.2009, S. 12).
+[^70]: Empfehlung 16: UN/LOCODE – CODE FÜR HÄFEN UND ANDERE ORTE.
+[^71]: Nichtzutreffendes streichen
+[^72]: Genaue Angabe, ob an den Empfänger persönlich oder gemäss einem anderen Verfahren zugestellt worden ist.
+[^73]: Nichtzutreffendes streichen
