@@ -4,8 +4,8 @@ sr: "946.231.158.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/470"
 title: "Verordnung vom 24. Juni 2020 über Massnahmen gegenüber Nicaragua"
 lang: "de"
-version: "2020-08-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/470/20200825/de/xml/fedlex-data-admin-ch-eli-cc-2020-470-20200825-de-xml-1.xml"
+version: "2021-08-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/470/20210813/de/xml/fedlex-data-admin-ch-eli-cc-2020-470-20210813-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung<br>über Massnahmen gegenüber Nicaragua
 
-vom 24. Juni 2020 (Stand am 25. August 2020)
+vom 24. Juni 2020 (Stand am 13. August 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -119,7 +119,8 @@ Anhang
 
 (Art. 2 Abs. 1 Bst. a, 3 Abs. 1, 4 Bst. a und 8)
 
-# Natürliche Personen, gegen die sich die Finanzsanktionen und das Ein- und Durchreiseverbot richten, sowie Unternehmen und Organisationen, gegen die sich die Finanzsanktionen richten
+# Natürliche Personen, gegen die sich die Finanzsanktionen und das Ein- und Durchreiseverbot richten, sowie Unternehmen und Organisationen, gegen die sich die Finanzsanktionen richten[^3]
 
 [^1]: SR 946.231
 [^2]: Die Berichtigung vom 25. Aug. 2020 betrifft nur den französischen und italienischen Text (AS 2020 3607).
+[^3]: Dieser Anhang wird in der AS nicht veröffentlicht. Der Inhalt des Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden oder unter www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Wirtschaftsbeziehungen > Exportkontrollen und Sanktionen > Sanktionen/Embargos > Sanktionsmassnahmen eingesehen werden.
