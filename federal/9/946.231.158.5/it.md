@@ -4,8 +4,8 @@ sr: "946.231.158.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/470"
 title: "Ordinanza del 24 giugno 2020 che istituisce provvedimenti nei confronti del Nicaragua"
 lang: "it"
-version: "2020-08-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/470/20200825/it/xml/fedlex-data-admin-ch-eli-cc-2020-470-20200825-it-xml-1.xml"
+version: "2021-08-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/470/20210813/it/xml/fedlex-data-admin-ch-eli-cc-2020-470-20210813-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>che istituisce provvedimenti nei confronti <br>del Nicaragua
 
-del 24 giugno 2020 (Stato 25 agosto 2020) (Stato 25 agosto 2020)
+del 24 giugno 2020 (Stato 13 agosto 2021)
 
 Il Consiglio federale svizzero,
 
@@ -119,7 +119,8 @@ Allegato
 
 (art. 2 cpv. 1 lett. a, 3 cpv. 1, 4 lett. a e 8)
 
-# Persone fisiche soggette alle sanzioni finanziarie e al divieto di entrata e di transito e imprese e organizzazioni soggette alle sanzioni finanziarie
+# Persone fisiche soggette alle sanzioni finanziarie e al divieto di entrata e di transito e imprese e organizzazioni soggette alle sanzioni finanziarie[^3]
 
 [^1]: RS 946.231
 [^2]: Correzione del 25 ago. 2020 (RU 2020 3607).
+[^3]: Non pubblicato nella RU. È possibile ordinare il contenuto dell’allegato presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Politica esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni/Embarghi > Sanzioni della Svizzera.
