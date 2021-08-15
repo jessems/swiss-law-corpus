@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "411.110"
 title: "Règlement des études des lycées cantonaux (admission, promotion et examens)"
 lang: "fr"
-version: "2021-05-01"
-source: "https://www.lexfind.ch/tolv/207711/fr"
+version: "2021-08-16"
+source: "https://www.lexfind.ch/tolv/208644/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11286"
 format: "pdf"
 ---
@@ -18,8 +18,8 @@ Règlement
 des études des lycées cantonaux (admission, promotion
 et examens)
 
-Etat au
-1er mai 2021
+Etat en
+août 2021
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu le décret du Grand Conseil, du 9 avril 1997;
@@ -62,7 +62,7 @@ d) comptabiliser au minimum 34 points dans les 5 disciplines à niveaux du cycle
 FO 1997 No 36
 1) RSN 411.11
 2) RS 413.11
-3) Teneur selon A 3 juillet 2019 (FO 2019 N° 27) avec effet au 1er janvier 2021
+3) Teneur selon A 3 juillet 2019 (FO 2019 N° 27) avec effet au 1 er janvier 2021
 4) Teneur selon A du 20 juin 2018 (FO 2018 N° 25) avec effet immédiat, A du 3 juillet 2019 avec
 effet au 1er janvier 2021 et A du 22 février 2021 (FO 2021 N° 8) avec effet au 1 er mars 2021
 
@@ -297,6 +297,8 @@ selon la grille horaire de chaque lycée:
 a) les branches fondamentales:
 -
 
+10)
+
 le français (langue 1);
 l'allemand ou l'italien (langue 2);
 l'anglais ou l'italien ou le grec (langue 3);
@@ -309,24 +311,25 @@ la géographie;
 la philosophie;
 les arts visuels ou la musique;
 
-b) l'option spécifique, soit l'une des disciplines suivantes: latin, italien, espagnol,
-physique et applications des mathématiques, biologie et chimie, économie et
-droit, philosophie, arts visuels, musique;
-10)
-
 Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire 20082009 et A du 20 juin 2018 (FO 2018 N° 25) avec effet immédiat.
 11) Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 9 avril 2008 (FO 2008 N° 21) avec
 effet au début de l'année scolaire 2008-2009
-12) Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire 20082009 et A du 26 mai 2015 (FO 2015 N° 21) avec effet au début de l'année scolaire 2015-2016
+12) Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire 20082009, A du 26 mai 2015 (FO 2015 N° 21) avec effet au début de l'année scolaire 2015-2016
+et A du 6 juillet 2020 (FO 2020 N° 28) avec effet au début de l’année scolaire 2021-2022
 
 4
 
 411.110
+b) l'option spécifique, soit l'une des disciplines suivantes: latin, italien, espagnol,
+physique et applications des mathématiques, biologie et chimie, économie et
+droit, philosophie, arts visuels, musique;
 c) l'option complémentaire, soit l'une des disciplines suivantes: physique,
 chimie, biologie, applications des mathématiques, informatique, histoire,
 géographie, philosophie, économie et droit, sport. D'autres options
 complémentaires peuvent être offertes selon la liste de l'ORM (art. 9, al. 4);
-d) l'introduction à l'économie et au droit.
+d) les branches obligatoires:
+- l’introduction à l'économie et au droit;
+- l’informatique.
 2
 
 Sont réservées les combinaisons exclues par l'article 9, alinéa 5, de l'ORM.
@@ -380,12 +383,6 @@ branches langue 1, langue 2, mathématiques, et option spécifique;
 a) le double de la somme de tous les écarts vers le bas par rapport à la note
 4 n'est pas supérieur à la somme simple de tous les écarts vers le haut
 par rapport à cette même note;
-b) quatre notes au plus sont inférieures à 4;
-c) aucune note n'est inférieure à 3.
-
-Pouvoir de
-décision
-
 13)
 
 Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire 20082009
@@ -395,8 +392,14 @@ Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année
 5
 
 411.110
+b) quatre notes au plus sont inférieures à 4;
+c) aucune note n'est inférieure à 3.
+Pouvoir de
+décision
+
 Art. 1216) La conférence décide de la promotion ou de la non-promotion en se
 référant au présent règlement.
+
 Exception
 
 Art. 1317) 1La conférence peut accorder la promotion lorsque, pour cause de
@@ -448,12 +451,7 @@ La disposition peut s'appliquer aux disciplines suivantes:
 – celles dont l'enseignement se termine à la fin de l'année de répétition;
 – celles enseignées en troisième année qui ne font pas l'objet d'un examen,
 sauf l'éducation physique.
-En cas de répétition de la troisième année, l’élève peut être dispensé du travail
-de maturité s’il le désire.
-3
 
-Changement
-d'orientation
 16)
 
 Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire 20082009
@@ -466,6 +464,13 @@ et A du 20 juin 2018 (FO 2018 N° 25) avec effet immédiat
 6
 
 411.110
+En cas de répétition de la troisième année, l’élève peut être dispensé du travail
+de maturité s’il le désire.
+3
+
+Changement
+d'orientation
+
 Art. 1721) 1L'élève qui désire changer d'option spécifique, de branche dans les
 disciplines fondamentales ou de niveau de mathématiques ne peut le faire qu'au
 terme de la première année. A la fin du premier semestre de cette année-là, les
@@ -526,19 +531,17 @@ Les épreuves tiennent compte des objectifs fixés par l'article 5 de l'ORM et
 correspondent aux plans d'études définis à l'article 8 de l'ORM.
 Fraude
 
-Art. 2224) 1Le candidat qui a recours à des moyens frauduleux est renvoyé de
-la session. Ce renvoi est considéré comme un échec.
-
 21)
 
 Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire 20082009
 22) Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire 20082009 et A du 20 juin 2018 (FO 2018 N° 25) avec effet immédiat
 23) Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire 20082009
-24) Teneur selon A du 11 décembre 2019 (FO 2019 N° 50) avec effet au 1 er juillet 2020
 
 7
 
 411.110
+Art. 2224) 1Le candidat qui a recours à des moyens frauduleux est renvoyé de
+la session. Ce renvoi est considéré comme un échec.
 2
 
 La fraude, notamment le plagiat, portant sur le travail de maturité entraîne aussi
@@ -610,18 +613,20 @@ Cas particuliers
 Art. 26 Les examens des options spécifiques et des options complémentaires
 peuvent prendre des formes adaptées au plan d'étude de ces disciplines.
 
-Notes de maturité
-et d'examen
+24)
 
-25)
-
+Teneur selon A du 11 décembre 2019 (FO 2019 N° 50) avec effet au 1 er juillet 2020
 Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire 20082009 et A du 11 décembre 2019 (FO 2019 N° 50) avec effet au 1 er juillet 2020
 26) Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire 20082009
 27) Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire 20082009
+25)
 
 8
 
 411.110
+Notes de maturité
+et d'examen
+
 Art. 2728) Les notes sont données:
 a) dans les disciplines qui font l'objet d'un examen, sur la base des résultats de
 la dernière année enseignée et des résultats obtenus à l'examen. Ces deux
@@ -629,6 +634,7 @@ la dernière année enseignée et des résultats obtenus à l'examen. Ces deux
 b) dans les autres disciplines et domaines, sur la base des résultats de la
 dernière année enseignée;
 c) au travail de maturité.
+
 Notation
 
 Art. 2829) Les résultats dans les disciplines de maturité sont exprimés en points
@@ -672,8 +678,6 @@ Aval
 Art. 3132) Le Conseil du lycée prend acte des résultats des examens et entérine
 la réussite ou l'échec des candidats.
 
-Mention
-
 28)
 
 Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire 20082009
@@ -685,11 +689,14 @@ Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année
 9
 
 411.110
+Mention
+
 Art. 3233) La mention "Très bien" est décernée aux candidats obtenant le
 certificat avec une moyenne exacte d'au moins 5,5 dans les quatorze disciplines
 de maturité et la mention "Bien" à ceux dont la moyenne exacte est de 5 au
 moins, mais inférieure à 5,5. La mention fait l'objet d'une attestation jointe au
 certificat de maturité.
+
 Notes de maturité
 
 Art. 33 Les notes inscrites sur le certificat de maturité correspondent aux notes
@@ -736,11 +743,10 @@ formation avant la rentrée 2018-2019 et qui ne répètent pas une année au cou
 de leur cursus.
 3
 
-Dernières
-maturités à types
-
-Art. 3739)
-
+Disposition
+transitoire relative
+à l’enseignement
+de l’informatique
 33)
 
 Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire 20082009
@@ -751,22 +757,28 @@ au 1er janvier 2011
 36) RSN 152.130
 37) Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire 20082009
 38) Introduit par A du 20 juin 2018 (FO 2018 N° 25) avec effet immédiat
-39) Abrogé par A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire 20082009
 
 10
 
 411.110
-Art. 3840)
+Art. 36b39) L’article 7, alinéa 1, lettre d, du présent règlement, qui prévoit la
+branche obligatoire informatique, est applicable dès la rentrée scolaire 20212022 pour le degré 12, puis dès la rentrée scolaire 2022-2023 pour le degré 13.
+Dernières
+maturités à types
+
+Art. 3740)
+Art. 3841)
+
 Cas du type E
 
-Art. 3941)
+Art. 3942)
 
 Redoublements
 dans le nouveau
 système
 
-Art. 4042)
-Art. 4143)
+Art. 4043)
+Art. 4144)
 
 Publication et
 abrogations
@@ -778,27 +790,28 @@ sera inséré au Recueil de la législation neuchâteloise.
 A son entrée en vigueur, il abroge les règlements suivants:
 
 – règlement des examens du Gymnase cantonal de Neuchâtel, du 20 juin
-198944);
+198945);
 – règlement des examens du Gymnase cantonal de La Chaux-de-Fonds, du 31
-mai 199045);
+mai 199046);
 – règlement interne de l'Ecole supérieure de commerce de Neuchâtel, du 28
-mars 199646);
-– règlement interne de l'Ecole supérieure de commerce de La Chaux-deFonds, du 2 juillet 199047);
+mars 199647);
+– règlement interne de l'Ecole supérieure de commerce de La Chaux-deFonds, du 2 juillet 199048);
 – règlement des examens, section maturité, du Gymnase Numa-Droz de
-Neuchâtel, du 24 février 198948);
-– règlement du Gymnase du Val-de-Travers, du 7 novembre 198949).
+Neuchâtel, du 24 février 198949);
+– règlement du Gymnase du Val-de-Travers, du 7 novembre 198950).
 
-40)
-
-Abrogé par A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire 20082009
+Introduit par A du 6 juillet 2020 (FO 2020 N° 28) avec effet au début l’année scolaire 20212022
+40) Abrogé par A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire 20082009
 41) Abrogé par A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire 20082009
 42) Abrogé par A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire 20082009
 43) Abrogé par A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire 20082009
-44) RLN XIV 282
-45) RLN XV 72
-46) Non publié
+44) Abrogé par A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire 20082009
+45) RLN XIV 282
+46) RLN XV 72
 47) Non publié
 48) Non publié
 49) Non publié
+50) Non publié
+39)
 
 11
