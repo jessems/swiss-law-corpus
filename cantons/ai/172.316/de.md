@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "172.316"
 title: "Reglement über Spesen und weitere Vergütungen"
 lang: "de"
-version: "2020-10-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/172.316/versions/1857/show_as_json"
+version: "2021-08-16"
+source: "https://ai.clex.ch/api/de/texts_of_law/172.316/versions/1939/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1666"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement über Spesen und weitere Vergütungen
 
-vom 21.11.2017 (Stand 01.10.2020)
+vom 21.11.2017 (Stand 16.08.2021)
 
 Das Finanzdepartement des Kantons Appenzell I. Rh.,
 
@@ -68,6 +68,8 @@ beschliesst:
 <sup>1</sup> Die Mitarbeitenden haben einen Anspruch auf Entschädigung der Auslagen für die Verpflegungskosten von Gästen, die mit Bewilligung des Departementsvorstehers oder der Departementsvorsteherin auf Kosten des Kantons eingeladen werden.
 
 <sup>2</sup> Sie können bei dieser Gelegenheit für sich die gleichen Verpflegungskosten geltend machen.
+
+<sup>3</sup> Zudem sind bei dieser Gelegenheit Trinkgelder bis zu einer Höhe von 5% der Summe spesenberechtigt; ein Beleg ist nicht erforderlich. \*
 
 ###### Art. 8 Entschädigung für die Ausrüstung
 
@@ -141,11 +143,13 @@ cGS -
 | 21.11.2017 | 01.01.2018 | Erlass | Erstfassung | - |
 | 01.09.2020 | 01.10.2020 | Art. 15a | eingefügt | 2020-33 |
 | 01.09.2020 | 01.10.2020 | Art. 15b | eingefügt | 2020-33 |
+| 16.08.2021 | 16.08.2021 | Art. 7 Abs. 3 | eingefügt | 2021-24 |
 
 # Änderungstabelle – Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
 |---|---|---|---|---|
 | Erlass | 21.11.2017 | 01.01.2018 | Erstfassung | - |
+| Art. 7 Abs. 3 | 16.08.2021 | 16.08.2021 | eingefügt | 2021-24 |
 | Art. 15a | 01.09.2020 | 01.10.2020 | eingefügt | 2020-33 |
 | Art. 15b | 01.09.2020 | 01.10.2020 | eingefügt | 2020-33 |
