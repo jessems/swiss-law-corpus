@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "172.316"
 title: "Reglement über Spesen und weitere Vergütungen"
 lang: "de"
-version: "2020-10-01"
-source: "https://www.lexfind.ch/tolv/191554/de"
+version: "2021-08-16"
+source: "https://www.lexfind.ch/tolv/208707/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1666"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Appenzell Innerrhoden
 
 Reglement über Spesen und weitere
 Vergütungen
-vom 21. November 2017 (Stand 1. Oktober 2020)
+vom 21. November 2017 (Stand 16. August 2021)
 Das Finanzdepartement des Kantons Appenzell I. Rh.,
 gestützt auf Art. 64 Abs. 2 des Standeskommissionsbeschlusses zur Personalverordnung vom 13. April 1999,
 beschliesst:
@@ -121,9 +121,14 @@ Sie können bei dieser Gelegenheit für sich die gleichen Verpflegungskosten gel
 2
 
 Kanton Appenzell Innerrhoden
-Art. 8
 
 172.316
+
+Zudem sind bei dieser Gelegenheit Trinkgelder bis zu einer Höhe von 5%
+der Summe spesenberechtigt; ein Beleg ist nicht erforderlich. *
+3
+
+Art. 8
 
 Entschädigung für die Ausrüstung
 
@@ -173,15 +178,17 @@ Jedes Departement führt jährlich einen Anlass mit allen Mitarbeitenden
 durch. Dafür steht je Teilnehmer oder Teilnehmerin ein Betrag von Fr. 100.-zur Verfügung. Die nicht teilnehmenden Mitarbeitenden haben keinen Anspruch auf Vergütung dieses Betrags.
 1
 
-Der Departementsvorsteher oder die Departementsvorsteherin kann zusätzlich für Teamanlässe, insbesondere für Teamentwicklung und Teambildung, pro Jahr Kosten bis Fr. 40.-- je Teilnehmer oder Teilnehmerin bewilligen.
-2
-
 3
 
 172.316
-Art. 13
 
 Kanton Appenzell Innerrhoden
+
+Der Departementsvorsteher oder die Departementsvorsteherin kann zusätzlich für Teamanlässe, insbesondere für Teamentwicklung und Teambildung, pro Jahr Kosten bis Fr. 40.-- je Teilnehmer oder Teilnehmerin bewilligen.
+2
+
+Art. 13
+
 Geschenkgutscheine
 
 Im Rahmen der Dienstaltersehrung erhalten Mitarbeitende, denen eine
@@ -297,6 +304,16 @@ eingefügt
 
 2020-33
 
+16.08.2021
+
+16.08.2021
+
+Art. 7 Abs. 3
+
+eingefügt
+
+2021-24
+
 6
 
 172.316
@@ -323,6 +340,16 @@ Erlass
 Erstfassung
 
 -
+
+Art. 7 Abs. 3
+
+16.08.2021
+
+16.08.2021
+
+eingefügt
+
+2021-24
 
 Art. 15a
 
