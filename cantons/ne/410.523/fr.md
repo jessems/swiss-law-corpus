@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.523"
 title: "Règlement de la 8e année de la scolarité obligatoire"
 lang: "fr"
-version: "2017-11-13"
-source: "https://www.lexfind.ch/tolv/64560/fr"
+version: "2021-08-16"
+source: "https://www.lexfind.ch/tolv/208721/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12393"
 format: "pdf"
 ---
@@ -17,8 +17,8 @@ juin
 Règlement
 de la 8e année de la scolarité obligatoire
 
-Etat au
-13 novembre 2017
+Etat en
+août 2021
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi concernant les autorités scolaires (LAS), du 18 octobre 19831);
@@ -46,8 +46,7 @@ l'année scolaire
 Art. 2 L'année scolaire est divisée en deux semestres:
 
 Enseignement en
-e
-8 année
+8e année
 
 Art. 3 Les abréviations utilisées pour les domaines disciplinaires ou les
 disciplines définis dans le Plan d'études romand (ci-après: PER) sont les
@@ -97,13 +96,9 @@ Anglais
 ALL
 ANG
 
-o
-
-FO 2015 N 23
-1)
-RSN 410.23
-2)
-RSN 410.10
+FO 2015 No 23
+1) RSN 410.23
+2) RSN 410.10
 
 1
 
@@ -188,90 +183,100 @@ Abrogé par A du 6 novembre 2017 (FO 2017 N° 45) avec effet au 13 novembre 2017
 410.523
 Promotion
 
-Art. 12 1La promotion d'un élève lui permet d'accéder à l’enseignement du
-cycle 3.
+Art. 124) 1La promotion d'un ou une élève lui permet d'accéder à
+l’enseignement du cycle 3.
+Pour être promu-e au terme de la 8e année, l’élève doit, sur l'ensemble des
+disciplines évaluées:
 2
 
-Pour être promu au terme de la 8e année, l’élève doit, sur l'ensemble des
-disciplines évaluées:
 a) obtenir une moyenne générale de 4,0 au moins;
 b) obtenir la somme de 8 points au moins en français et en mathématiques;
 c) ne pas avoir de moyenne annuelle inférieure à 3.
 Promotion par
 dérogation
 
-Art. 13 1La promotion par dérogation permet à un élève ne répondant pas
-aux conditions de promotion d'accéder à l’enseignement du cycle 3.
+Art. 135) 1La promotion par dérogation permet à un ou une élève ne
+répondant pas aux conditions de promotion d'accéder à l’enseignement du
+cycle 3.
 2
 
 Au terme de la 8e année, une promotion par dérogation peut être décidée
 dans les cas particuliers suivants:
-a) un élève ayant obtenu la somme de 7,5 points au moins en français et en
-mathématiques ainsi qu'une moyenne générale de 3,9 au moins;
-b) un élève non francophone et/ou externe scolarisé dans le canton depuis
-une durée inférieure à deux ans;
-c) un élève non promu à l'issue de la 8e année mais ayant déjà deux ans de
-retard.
-3
-
+a) un ou une élève ayant obtenu la somme de 7,5 points au moins en français
+et en mathématiques ainsi qu'une moyenne générale de 3,9 au moins;
+b) un ou une élève non francophone et/ou externe scolarisé-e dans le canton
+depuis une durée inférieure à deux ans;
+c) un ou une élève non promu-e à l'issue de la 8e année mais ayant déjà deux
+ans de retard.
 Lorsque les intérêts de l’élève le commandent, une promotion par dérogation
 dans une autre situation que celles prévues à l’alinéa 2 peut être envisagée.
+3
+
 4
 
-Avant toute décision de promotion par dérogation, le titulaire de classe avise
-les représentants légaux de la situation au cours d'un entretien personnel.
+Avant toute décision de promotion par dérogation, le ou la titulaire de classe
+avise les représentants légaux de la situation au cours d'un entretien
+personnel.
 Passage de
 l’élève relevant de
 l’enseignement
 spécialisé
 
-Art. 14 Le passage permet à un élève, relevant de l'enseignement spécialisé
-et bénéficiant d'un projet pédagogique individualisé pour l'ensemble des
-disciplines, de poursuivre sa scolarité au cycle 3.
+Art. 146) Le passage permet à un ou une élève, relevant de l'enseignement
+spécialisé et bénéficiant d'un projet pédagogique individualisé pour l'ensemble
+des disciplines, de poursuivre sa scolarité au cycle 3.
 
 Non-promotion
 
-Art. 15 1Sous réserve des situations de promotion par dérogation et de
-passage, l’élève qui ne répond pas aux conditions de promotion est non promu
-et répète la 8e année.
+Art. 157) 1Sous réserve des situations de promotion par dérogation et de
+passage, l’élève qui ne répond pas aux conditions de promotion est non
+promu-e et répète la 8e année.
 2
 
-Avant toute décision de non-promotion, le titulaire de classe prend contact
-avec les représentants légaux et les avise de la situation au cours d’un
+Avant toute décision de non-promotion, le ou la titulaire de classe prend
+contact avec les représentants légaux et les avise de la situation au cours d’un
 entretien personnel.
 
 CHAPITRE 2
 Admission dans les niveaux de la 9e année
 Disciplines à
-e
-niveaux en 9
+niveaux en 9e
 année
 
 Art. 16 L'enseignement du français et des mathématiques se fait à niveaux
 dès la 9e année. On entend par niveaux 1 et 2 au sens du présent règlement:
 a) Niveau 1: un enseignement basé sur l'atteinte des objectifs fondamentaux,
 soit le niveau 2 décrit dans le PER pour le français et les mathématiques.
-b) Niveau 2: un enseignement basé sur l'atteinte des objectifs de niveaux plus
-élevés, soit le niveau 3 décrit dans le PER pour le français et les
-mathématiques.
+
+4)
+5)
+6)
+7)
+
+Teneur selon A du 19 mai 2021 (FO 2021 N° 20) avec effet à la rentrée scolaire 2021-2022
+Teneur selon A du 19 mai 2021 (FO 2021 N° 20) avec effet à la rentrée scolaire 2021-2022
+Teneur selon A du 19 mai 2021 (FO 2021 N° 20) avec effet à la rentrée scolaire 2021-2022
+Teneur selon A du 19 mai 2021 (FO 2021 N° 20) avec effet à la rentrée scolaire 2021-2022
 
 3
 
 410.523
+b) Niveau 2: un enseignement basé sur l'atteinte des objectifs de niveaux plus
+élevés, soit le niveau 3 décrit dans le PER pour le français et les
+mathématiques.
 Admission dans
-e
-les niveaux de 9
+les niveaux de 9e
 année
 
-Art. 174) L'admission dans les niveaux de 9e année en français et en
+Art. 178) L'admission dans les niveaux de 9e année en français et en
 mathématiques, se fait comme suit en fonction de la moyenne annuelle de 8e
-année de la discipline concernée arrondie au centième:
-a) niveau 2 si la moyenne annuelle est égale ou supérieure à 4,75;
-b) niveau 1 si la moyenne annuelle est inférieure à 4,50;
-c) niveau 2 si la moyenne annuelle est comprise entre 4,50 et 4,74 et si les
-avis de l’enseignant ou de l’enseignante de la discipline concernée ainsi
-que des représentants légaux sont favorables au niveau 2. En cas de
-divergence, l’avis des représentants légaux est prépondérant.
+année de la discipline concernée arrondie au dixième :
+a) niveau 2 si la moyenne annuelle est égale ou supérieure à 4,9 ;
+b) niveau 1 si la moyenne annuelle est inférieure à 4,7 ;
+c) niveau 2 si la moyenne annuelle est de 4,7 ou 4,8 et si les avis de
+l’enseignant ou de l’enseignante de la discipline concernée ainsi que des
+représentants légaux sont favorables au niveau 2. En cas de divergence,
+l’avis des représentants légaux est prépondérant.
 
 TITRE 3
 Communication avec les parents
@@ -283,25 +288,25 @@ l’année scolaire.
 
 Agenda scolaire
 
-Art. 19 1L'agenda scolaire, dans lequel les enseignants inscrivent les notes,
-fait le lien entre l’école et la famille.
+Art. 199) 1L'agenda scolaire, dans lequel les enseignants et les enseignantes
+inscrivent les notes, fait le lien entre l’école et la famille.
 2
 
-La direction, les enseignants, les représentants légaux et l’élève peuvent y
-consigner régulièrement les observations, les communications et les
-remarques ponctuelles.
+La direction, les enseignants et les enseignantes, les représentants légaux et
+l’élève peuvent y consigner régulièrement les observations, les
+communications et les remarques ponctuelles.
 3
 
 Il sert également à aviser rapidement les représentants légaux des
 observations importantes concernant l'élève.
 Bulletin scolaire
 
-Art. 20 1Un bulletin scolaire donnant des informations globales sous forme de
-notes, d’évaluations et/ou de commentaires est remis à l’élève au semestre et
-à la fin de l'année.
-2
-
+Art. 2010) 1Un bulletin scolaire donnant des informations globales sous forme
+de notes, d’évaluations et/ou de commentaires est remis à l’élève au semestre
+et à la fin de l'année.
 A la fin de l’année scolaire, il indique notamment:
+
+2
 
 a) la moyenne générale et les moyennes annuelles;
 b) la promotion, la promotion par dérogation, le passage ou la non-promotion
@@ -310,40 +315,42 @@ c) les niveaux qui seront suivis par l’élève en 9e année pour le français 
 mathématiques.
 3
 
-Pour tout élève bénéficiant d'un projet pédagogique individualisé dans le
-cadre de l’enseignement spécialisé, il indique que la scolarité se poursuit en 9e
-année.
+Pour tout ou toute élève bénéficiant d'un projet pédagogique individualisé
+dans le cadre de l’enseignement spécialisé, il indique que la scolarité se
+poursuit en 9e année.
 4
 
-Un espace y est ouvert aux enseignants des cours de langue et de culture
-d’origine.
+Un espace y est ouvert aux enseignants et aux enseignantes des cours de
+langue et de culture d’origine.
+
+8)
+
+Teneur selon A du 6 novembre 2017 (FO 2017 N° 45) avec effet au 13 novembre 2017 et A
+du 19 mai 2021 (FO 2021 N° 20) avec effet à la rentrée scolaire 2021-2022
+9) Teneur selon A du 19 mai 2021 (FO 2021 N° 20) avec effet à la rentrée scolaire 2021-2022
+10) Teneur selon A du 19 mai 2021 (FO 2021 N° 20) avec effet à la rentrée scolaire 2021-2022
+
+4
+
+410.523
 Rapport
 d'évaluation
 
-Art. 215) 1A la fin du deuxième semestre, le titulaire de classe établit un
-rapport d’évaluation pour chacun de ses élèves dont la moyenne annuelle en
-français et/ou mathématiques se situe entre 4,50 et 4,74.
+Art. 2111) 1A la fin du deuxième semestre, le ou la titulaire de classe établit un
+rapport d’évaluation pour chacun-e de ses élèves dont la moyenne annuelle en
+français ou mathématiques est de 4,7 ou 4,8.
 2
 
 Ce rapport consigne les différents critères permettant de définir l'admission,
 dans les niveaux 1 et 2 de 9e année, soit:
-4)
-5)
-
-4
-
-Teneur selon A du 6 novembre 2017 (FO 2017 N° 45) avec effet au 13 novembre 2017
-Teneur selon A du 6 novembre 2017 (FO 2017 N° 45) avec effet au 13 novembre 2017
-
-410.523
 a) les résultats scolaires comprenant:
 - la moyenne annuelle en français et en mathématiques, indiquée une fois
-au centième et une fois au demi-point;
+au dixième et une fois au demi-point;
 - la moyenne générale.
-b) l'avis des enseignants concernés;
+b) l'avis des enseignants et des enseignantes concerné-e-s;
 c) abrogée;
 d) l'avis des représentants légaux de l'élève dont la moyenne annuelle en
-français et/ou en mathématiques se situe entre 4,50 et 4,74.
+français ou en mathématiques est de 4,7 ou 4,8.
 3
 
 Ce rapport est présenté aux représentants légaux pour avis avant que la
@@ -362,7 +369,8 @@ Dispositions finales
 Abrogation
 
 Art. 22 L'arrêté concernant l’évaluation des apprentissages de l’élève en 8e
-année et les conditions de promotion au cycle 3, du 21 mai 20146), est abrogé.
+année et les conditions de promotion au cycle 3, du 21 mai 201412), est
+abrogé.
 
 Entrée en vigueur
 
@@ -373,8 +381,10 @@ Publication
 Art. 24 Il est publié dans la Feuille officielle et inséré au Recueil de la
 législation neuchâteloise.
 
-6)
+11)
 
-FO 2014 N° 21
+Teneur selon A du 6 novembre 2017 (FO 2017 N° 45) avec effet au 13 novembre 2017 et A
+du 19 mai 2021 (FO 2021 N° 20) avec effet à la rentrée scolaire 2021-2022
+12) FO 2014 N° 21
 
 5
