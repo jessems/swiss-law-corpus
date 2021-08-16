@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.73"
 title: "Verordnung über kantonale Massnahmen zur Eindämmung der Ausbreitung des Coronavirus"
 lang: "de"
-version: "2021-06-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.73/versions/6838/show_as_json"
+version: "2021-08-17"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.73/versions/6895/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32750"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über kantonale Massnahmen zur Eindämmung der Ausbreitung des Coronavirus
 
-vom 10.11.2020 (Fassung in Kraft getreten am 01.06.2021)
+vom 10.11.2020 (Fassung in Kraft getreten am 17.08.2021)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -60,7 +60,7 @@ beschliesst:
 
 <sup>2</sup> …
 
-<sup>3</sup> Die gemäss Artikel 6 der COVID-19-Verordnung besondere Lage des Bundes erlaubten Veranstaltungen müssen über ein von der Oberamtsperson genehmigtes Schutzkonzept verfügen, das namentlich das ständige Tragen einer Gesichtsmaske, die durchgehende Einhaltung des Abstands zwischen den Teilnehmenden und die obligatorische Händedesinfektion vorsieht. Die Organisatorin oder der Organisator stellt die Ausarbeitung und Umsetzung des Schutzkonzepts sicher und sorgt für die elektronische Erfassung der Kontaktdaten der Teilnehmenden, wenn es das Bundesrecht oder das kantonale Recht verlangt; er oder sie bewahrt die Daten 14 Tage auf und vernichtet sie dann.
+<sup>3</sup> Die gemäss Artikel 6 der COVID-19-Verordnung besondere Lage des Bundes erlaubten Veranstaltungen müssen über ein Schutzkonzept verfügen, das ein System für klare Information, die Steuerung der Besucherströme und die obligatorische Händedesinfektion vorsieht. Die Organisatorin oder der Organisator sorgt für die Ausarbeitung und Umsetzung des Schutzkonzepts, das für die Behörden jederzeit verfügbar sein muss. Sie oder er kann vorsehen, die Kontaktdaten der Teilnehmenden elektronisch zu erfassen, sie 14 Tage aufzubewahren und sie dann zu vernichten.
 
 <sup>3a</sup> …
 
@@ -103,55 +103,17 @@ beschliesst:
 
 <sup>1</sup> Die familienergänzenden Tagesbetreuungseinrichtungen bleiben geöffnet, wenn ein Schutzkonzept eingehalten wird.
 
-###### Art. 6 Bildungsbereich – Allgemeine Bestimmungen (alle Bildungsstufen)
+###### Art. 6 …
 
-<sup>1</sup> Für alle Studierenden sowie sämtliche Schülerinnen und Schüler ab Orientierungsstufe besteht auf dem gesamten Gelände der Bildungseinrichtung, auch in den Pausen, und auf dem Weg von einer Haltestelle des öffentlichen Verkehrs zur Bildungseinrichtung eine Maskenpflicht, wenn der Abstand nicht eingehalten werden kann. Die Direktion für Erziehung, Kultur und Sport kann das Tragen einer Gesichtsmaske für Schülerinnen und Schüler der Primarschule für obligatorisch erklären, sofern die gesundheitliche Lage es gebietet.
+###### Art. 7 …
 
-<sup>2</sup> Das gesamte Personal (Lehrpersonal, pädagogisch-therapeutisches Fachpersonal sowie administratives, technisches und Hauswartpersonal) und alle Personen, die gelegentlich in der Bildungseinrichtung tätig sind, müssen auf dem gesamten Gelände der Bildungseinrichtung, auch in den Pausen, eine Gesichtsmaske tragen und sich wenn immer möglich an die Abstandsregeln halten.
+###### Art. 8 …
 
-<sup>3</sup> Die spezifischen Schutzmassnahmen für jede Schulstufe und jeden Bildungsgang werden in Schutzkonzepten festgelegt, die von der zuständigen Direktion nach Anhören des Büros des kantonalen Führungsorgans (KFO) erarbeitet und verabschiedet werden. In diesen Konzepten werden auch die Verfahren beschrieben, die bei Verdacht auf eine Ansteckung oder bei Diagnose einer Erkrankung zu durchlaufen sind.
+###### Art. 9 …
 
-<sup>4</sup> Reisen ins Ausland mit Ausnahme von individuellen Auslandreisen zum Schüleraustausch sind bis zum Ende des Schuljahres 2020/21 verboten. Individuelle Berufspraktika im Ausland können weiterhin durchgeführt werde.
+###### Art. 10 …
 
-###### Art. 7 Bildungsbereich – Obligatorische Schule und Mittelschulunterricht (S2 und Berufsbildung, einschliesslich überbetrieblicher Kurse)
-
-<sup>1</sup> Der Präsenzunterricht wird beibehalten, sofern ein Schutzkonzept im Sinne von Artikel 4 der COVID-19-Verordnung besondere Lage des Bundes eingehalten wird.
-
-<sup>2</sup> Auf Vorschlag der Gesundheitsbehörden können die zuständigen Direktionen den Unterricht in einer anderen Form organisieren, beispielsweise indem Klassen aufgeteilt werden oder durch die Umstellung auf teilweisen oder vollständigen Fernunterricht.
-
-<sup>3</sup> Schullager und Studienreisen sowie ähnliche Aktivitäten mit Übernachtung sind bis Ende des Schuljahres 2020/21 verboten.
-
-<sup>4</sup> Die Schutzmassnahmen für den Bewegungs- und Sportunterricht werden auf der Website des Sportamtes veröffentlicht.
-
-<sup>5</sup> Bei den von den Gemeinden organisierten Schülertransporten ist das Tragen einer Gesichtsmaske für Schülerinnen und Schüler ab 12 Jahren obligatorisch. Den Umständen entsprechend können die Gemeinden das Tragen einer Gesichtsmaske für jüngere Schülerinnen und Schüler obligatorisch erklären.
-
-###### Art. 8 Bildungsbereich – Tertiärstufe
-
-<sup>1</sup> Die Ausbildung im Tertiärbereich richtet sich nach den Bestimmungen von Artikel 6d der COVID-19-Verordnung besondere Lage des Bundes.
-
-###### Art. 9 Bildungsbereich – Konservatorium
-
-<sup>1</sup> Für das gesamte Personal (Lehrpersonal sowie administratives, technisches und Hauswartpersonal) und für die Schülerinnen und Schüler ab 12 Jahren gilt auf dem gesamten Gelände des Konservatoriums eine Maskenpflicht; besondere Fälle bleiben vorbehalten.
-
-###### Art. 10 Bildungsbereich – Bereitstellung von Gesichtsmasken und Kostenübernahme
-
-<sup>1</sup> Die Schülerinnen und Schüler oder ihre Eltern und die Studierenden beschaffen sich die Gesichtsmasken, die als persönliche Gegenstände gelten, auf eigene Kosten.
-
-<sup>2</sup> Ausgenommen davon sind bestimmte besondere Unterrichtssituationen (z. B. an der Hochschule für Gesundheit oder Labor- und Werkstattarbeiten), für welche die Gesichtsmasken oder anderes Schutzmaterial von der Schule bereitgestellt werden.
-
-<sup>3</sup> Dem Personal (Lehrpersonal, pädagogisch-therapeutisches Fachpersonal sowie administratives, technisches und Hauswartpersonal) werden Gesichtsmasken kostenlos zur Verfügung gestellt.
-
-<sup>4</sup> Die betreffenden Direktionen und das Amt für Berufsbildung sind dafür verantwortlich, bei den für sie bezeichneten Lieferfirmen die Gesichtsmasken und gegebenenfalls alles andere Schutzmaterial für das Personal und für die besonderen Unterrichtssituationen nach Absatz 2 zu bestellen. Reicht der Budgetbetrag nicht aus, so beantragen sie ihrer Direktion einen Zusatzkredit gemäss der Gesetzgebung über den Finanzhaushalt des Staates.
-
-###### Art. 11 Andere Bildungsgänge und Kurse
-
-<sup>1</sup> Bei den übrigen Bildungsgängen, insbesondere im Freizeitbereich, richtet sich der Unterricht nach den Bestimmungen von Artikel 6d der COVID-19-Verordnung besondere Lage des Bundes. Fernunterricht ist möglich.
-
-<sup>2</sup> …
-
-<sup>3</sup> …
-
-<sup>4</sup> In Anwendung von Artikel 7 der COVID-19-Verordnung besondere Lage des Bundes können Ausnahmen bewilligt werden.
+###### Art. 11 …
 
 ###### Art. 12 …
 
@@ -165,7 +127,7 @@ beschliesst:
 
 ###### Art. 14 Geltungsdauer
 
-<sup>1</sup> Diese Massnahmen gelten bis 19. August 2021. Je nach gesundheitlicher Situation können die Massnahmen angepasst oder kann ihre Gültigkeitsdauer verlängert werden. Allfällige spätere bundesrechtliche Massnahmen bleiben vorbehalten.
+<sup>1</sup> Diese Massnahmen gelten bis zu ihrer Aufhebung. Je nach gesundheitlicher Situation können die Massnahmen angepasst werden. Allfällige spätere bundesrechtliche Massnahmen bleiben vorbehalten.
 
 <sup>2</sup> Sie ersetzen die Massnahmen gemäss Beschluss vom 3. November 2020 über kantonale Massnahmen zur Eindämmung der Ausbreitung des Coronavirus, der im Amtsblatt vom 6. November 2020 veröffentlicht wurde.
 
@@ -294,6 +256,14 @@ beschliesst:
 | 01.06.2021 | Art. 3a Abs. 6 | eingefügt | 01.06.2021 | 2021_063 |
 | 01.06.2021 | Art. 4 Abs. 1 | geändert | 01.06.2021 | 2021_063 |
 | 01.06.2021 | Art. 14 Abs. 1 | geändert | 01.06.2021 | 2021_063 |
+| 17.08.2021 | Art. 2 Abs. 3 | geändert | 17.08.2021 | 2021_090 |
+| 17.08.2021 | Art. 6 | aufgehoben | 17.08.2021 | 2021_090 |
+| 17.08.2021 | Art. 7 | aufgehoben | 17.08.2021 | 2021_090 |
+| 17.08.2021 | Art. 8 | aufgehoben | 17.08.2021 | 2021_090 |
+| 17.08.2021 | Art. 9 | aufgehoben | 17.08.2021 | 2021_090 |
+| 17.08.2021 | Art. 10 | aufgehoben | 17.08.2021 | 2021_090 |
+| 17.08.2021 | Art. 11 | aufgehoben | 17.08.2021 | 2021_090 |
+| 17.08.2021 | Art. 14 Abs. 1 | geändert | 17.08.2021 | 2021_090 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -317,6 +287,7 @@ beschliesst:
 | Art. 2 Abs. 2, g) | geändert | 04.12.2020 | 10.12.2020 | 2020_173 |
 | Art. 2 Abs. 3 | geändert | 19.01.2021 | 19.01.2021 | 2021_006 |
 | Art. 2 Abs. 3 | geändert | 01.06.2021 | 01.06.2021 | 2021_063 |
+| Art. 2 Abs. 3 | geändert | 17.08.2021 | 17.08.2021 | 2021_090 |
 | Art. 2 Abs. 3a | eingefügt | 19.01.2021 | 19.01.2021 | 2021_006 |
 | Art. 2 Abs. 3a | aufgehoben | 15.04.2021 | 19.04.2021 | 2021_046 |
 | Art. 2 Abs. 4 | geändert | 19.01.2021 | 19.01.2021 | 2021_006 |
@@ -374,8 +345,14 @@ beschliesst:
 | Art. 4 Abs. 1 | geändert | 24.11.2020 | 01.12.2020 | 2020_160 |
 | Art. 4 Abs. 1 | geändert | 04.12.2020 | 10.12.2020 | 2020_173 |
 | Art. 4 Abs. 1 | geändert | 01.06.2021 | 01.06.2021 | 2021_063 |
+| Art. 6 | aufgehoben | 17.08.2021 | 17.08.2021 | 2021_090 |
 | Art. 6 Abs. 1 | geändert | 08.02.2021 | 22.02.2021 | 2021_014 |
+| Art. 7 | aufgehoben | 17.08.2021 | 17.08.2021 | 2021_090 |
 | Art. 7 Abs. 3 | geändert | 08.02.2021 | 22.02.2021 | 2021_014 |
+| Art. 8 | aufgehoben | 17.08.2021 | 17.08.2021 | 2021_090 |
+| Art. 9 | aufgehoben | 17.08.2021 | 17.08.2021 | 2021_090 |
+| Art. 10 | aufgehoben | 17.08.2021 | 17.08.2021 | 2021_090 |
+| Art. 11 | aufgehoben | 17.08.2021 | 17.08.2021 | 2021_090 |
 | Art. 11 Abs. 1 | geändert | 06.01.2021 | 09.01.2021 | 2021_001 |
 | Art. 11 Abs. 1 | geändert | 02.03.2021 | 01.03.2021 | 2021_028 |
 | Art. 11 Abs. 1 | geändert | 15.04.2021 | 19.04.2021 | 2021_046 |
@@ -418,3 +395,4 @@ beschliesst:
 | Art. 14 Abs. 1 | geändert | 22.03.2021 | 01.04.2021 | 2021_039 |
 | Art. 14 Abs. 1 | geändert | 15.04.2021 | 19.04.2021 | 2021_046 |
 | Art. 14 Abs. 1 | geändert | 01.06.2021 | 01.06.2021 | 2021_063 |
+| Art. 14 Abs. 1 | geändert | 17.08.2021 | 17.08.2021 | 2021_090 |
