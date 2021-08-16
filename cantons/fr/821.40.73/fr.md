@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.73"
 title: "Verordnung über kantonale Massnahmen zur Eindämmung der Ausbreitung des Coronavirus"
 lang: "fr"
-version: "2021-06-01"
-source: "https://www.lexfind.ch/tolv/206792/fr"
+version: "2021-08-17"
+source: "https://www.lexfind.ch/tolv/208128/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32750"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 821.40.73
 Ordonnance relative aux mesures cantonales pour freiner la
 propagation du coronavirus
-du 10.11.2020 (version entrée en vigueur le 01.06.2021)
+du 10.11.2020 (version entrée en vigueur le 17.08.2021)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi fédérale du 28 septembre 2012 sur les épidémies (LEp);
@@ -61,10 +61,9 @@ Rassemblements et manifestations
 2
 …
 3
-Les événements et manifestations autorisés en vertu de l'article 6 de l'ordonnance fédérale COVID-19 situation particulière doivent avoir un plan de protection, agréé par le préfet, qui prévoit notamment le port du masque facial et
-la distance interpersonnelle en permanence entre les participants et participantes ainsi que la désinfection obligatoire des mains. L'organisateur doit garantir l'élaboration et la mise en œuvre du plan de protection et doit prévoir
-de collecter de manière électronique les coordonnées des participants et participantes lorsque cela est exigé par le droit fédéral ou cantonal, les conserver
-durant quatorze jours, puis les détruire.
+Les événements et manifestations autorisés en vertu de l'article 6 de l'ordonnance fédérale COVID-19 situation particulière doivent avoir un plan de protection, qui prévoit un système d'information clair, la gestion des flux ainsi
+que la désinfection obligatoire des mains. L'organisateur doit garantir l'élaboration et la mise en œuvre du plan de protection, qui doit en tout temps être
+disponible pour les autorités. Il peut prévoir de collecter de manière électronique les coordonnées des participants et participantes, de les conserver durant quatorze jours, puis de les détruire.
 3a
 …
 4
@@ -78,23 +77,21 @@ de délégué-e-s, quel que soit le nombre prévu de participants et participant
 sans respecter le délai de convocation et à la condition que l'objet s'y prête,
 imposer aux délégué-e-s d'exercer leurs droits exclusivement:
 a) par écrit ou sous forme électronique, ou
-
+b) par l'intermédiaire d'un ou d'une délégué-e unique assurant la représentation des voix de la commune.
 2
 
 821.40.73
 
 COVID-19, mesures cantonales – O
 
-b)
-
-par l'intermédiaire d'un ou d'une délégué-e unique assurant la représentation des voix de la commune.
-6
 Lorsque, sur l'espace public et dans une situation de forte affluence, les mesures de prévention ne sont pas respectées, les communes peuvent définir des
 zones de forte affluence au sens de l'article 3c al. 2 de l'ordonnance fédérale
 COVID-19 situation particulière, dans lesquelles le port du masque facial est
 obligatoire en vertu de cette disposition. Elles fixent le périmètre ainsi que les
 horaires auxquels cette obligation s'applique, en coordination avec la Police
 cantonale. Les zones concernées ainsi que l'obligation du port du masque facial sont dûment signalées.
+6
+
 Art. 2a
 
 …
@@ -133,118 +130,42 @@ Etablissements de soins
 1
 Les visites dans les établissements de soins sont adaptées selon les directives du Service du médecin cantonal. Les hôpitaux et la maison de naissance
 se conforment aux directives de la cellule de coordination hospitalière validées par le Service du médecin cantonal.
-
-3
-
-821.40.73
-
-COVID-19, mesures cantonales – O
-
 Art. 5
 Structures d'accueil extrafamilial de jour
 1
 Les structures d'accueil extrafamilial de jour restent ouvertes, moyennant un
 plan de protection.
+
+3
+
+821.40.73
+
+COVID-19, mesures cantonales – O
+
 Art. 6
 
-Enseignement – Dispositions générales (pour tous les degrés
-d'enseignement)
-1
-Le port d'un masque facial est obligatoire pour tous les étudiants et étudiantes ainsi que pour tous les élèves dès le niveau du cycle d'orientation sur
-tout le périmètre de l'établissement de formation, y compris pendant les
-pauses, ainsi que lors des déplacements entre l'arrêt de transport public et
-l'établissement de formation lorsque la distance interpersonnelle ne peut pas
-être respectée. La Direction de l'instruction publique, de la culture et du sport
-peut décider du port obligatoire d'un masque facial pour les élèves de l'école
-primaire si la situation sanitaire le justifie.
-2
-L'ensemble du personnel (enseignant, pédago-thérapeutique, administratif,
-technique et d'intendance) ou toute autre personne intervenant ponctuellement dans l'établissement de formation doit porter un masque facial et respecter les règles en matière de distance interpersonnelle dans la mesure du
-possible, sur tout le périmètre de l'établissement de formation, y compris pendant les pauses.
-3
-Les mesures de protection spécifiques de chaque degré voire filière d'enseignement sont fixées par des concepts de protection élaborés et adoptés par la
-Direction compétente, après consultation du bureau de l'Organe cantonal de
-conduite (OCC). Les procédures à suivre en cas de suspicion ou de constatation de cas de maladie figurent également dans ces concepts.
-4
-Les voyages à l'étranger, autres que les voyages individuels d'échange, sont
-interdits jusqu'à la fin de l'année scolaire 2020/21. Les stages professionnels
-individuels à l'étranger peuvent être maintenus.
+…
+
 Art. 7
 
-Enseignement – Scolarité obligatoire et enseignement secondaire
-supérieur (S2 et formation professionnelle, y compris cours interentreprises)
-1
-L'enseignement présentiel est maintenu, moyennant un plan de protection,
-au sens de l'article 4 de l'ordonnance fédérale COVID-19 situation particulière.
-2
-Sur la proposition des autorités sanitaires, les Directions compétentes
-peuvent organiser l'enseignement sous une autre forme, notamment en divisant les classes ou en dispensant l'enseignement partiellement ou totalement à
-distance.
-
-4
-
-821.40.73
-
-COVID-19, mesures cantonales – O
-
-Les camps scolaires et voyages d'études, ainsi que d'autres activités similaires comprenant une nuitée, sont interdits jusqu'au terme de l'année scolaire
-2020/21.
-4
-Les mesures de protection applicables à l'enseignement de l'éducation physique et du sport sont publiées sur le site Internet du Service du sport.
-5
-Dans les transports scolaires organisés par les communes, le port du masque
-facial est obligatoire dès 12 ans. Selon les circonstances, les communes
-peuvent rendre le port du masque facial obligatoire pour des élèves plus
-jeunes.
-3
+…
 
 Art. 8
-Enseignement – Tertiaire
-1
-L'enseignement de niveau tertiaire s'effectue conformément aux modalités
-fixées à l'article 6d de l'ordonnance fédérale COVID-19 situation particulière.
+
+…
+
 Art. 9
-Enseignement – Au sein du Conservatoire
-1
-Le port du masque facial est obligatoire pour l'ensemble du personnel (enseignant, administratif, technique et d'intendance) et les élèves dès 12 ans sur
-tout le périmètre du Conservatoire, sauf cas particuliers.
+
+…
+
 Art. 10
 
-Enseignement – Fourniture et prise en charge des masques faciaux
-1
-Les élèves, ou leurs parents, ainsi que les étudiants et étudiantes se procurent les masques faciaux, qui sont des effets personnels, à leurs propres
-frais.
-2
-Sont réservées certaines situations d'enseignement spécifique (p. ex. au sein
-de la Haute Ecole de santé ou pour des travaux en laboratoire ou en atelier)
-pour lesquelles les masques faciaux ou tout autre matériel de protection sont
-fournis par l'école.
-3
-Les masques faciaux sont fournis gratuitement au personnel (enseignant, pédago-thérapeutique, administratif, technique et d'intendance).
-4
-Les Directions concernées ou le Service de la formation professionnelle
-sont responsables de la commande des masques faciaux et, le cas échéant, de
-tout autre matériel de protection pour le personnel ainsi que pour les situations d'enseignement spécifiques au sens de l'alinéa 2 auprès du fournisseur
-désigné pour elles. En cas de montant insuffisant à leur budget, elles transmettent à leur Direction une demande de crédit complémentaire, conformément à la législation sur les finances de l'Etat.
-
-5
-
-821.40.73
-
-COVID-19, mesures cantonales – O
+…
 
 Art. 11
-Autres formations et cours
-1
-L'enseignement relatif aux autres formations, en particulier dans le domaine
-des loisirs, s'effectue conformément aux modalités fixées à l'article 6d de l'ordonnance fédérale COVID-19 situation particulière. L'enseignement peut être
-donné à distance.
-2
+
 …
-3
-…
-4
-Des dérogations peuvent être octroyées en application de l'article 7 de l'ordonnance fédérale COVID-19 situation particulière.
+
 Art. 12
 
 …
@@ -266,15 +187,14 @@ conduite et des Directions concernées.
 Art. 14
 Durée de validité
 1
-Les présentes mesures portent effet jusqu'au 19 août 2021. En fonction de la
-situation sanitaire, elles peuvent être adaptées ou leur durée de validité, prolongée. Sont réservées les éventuelles mesures ultérieures prévues par le droit
-fédéral.
+Les présentes mesures portent effet jusqu'à leur abrogation. En fonction de
+la situation sanitaire, elles peuvent être adaptées. Sont réservées les éventuelles mesures ultérieures prévues par le droit fédéral.
 2
 Elles remplacent les mesures consignées dans l'arrêté du 3 novembre 2020,
 publié dans la Feuille officielle du 6 novembre 2020, concernant les mesures
 cantonales pour freiner la propagation du coronavirus.
 
-6
+4
 
 821.40.73
 
@@ -488,7 +408,7 @@ vigueur
 18.12.2020
 27.12.2020
 
-7
+5
 
 Source (ROF depuis 2002)
 2020_145
@@ -760,7 +680,7 @@ vigueur
 01.03.2021
 01.04.2021
 
-8
+6
 
 Source (ROF depuis 2002)
 2020_186
@@ -841,6 +761,14 @@ Elément touché
 01.06.2021
 01.06.2021
 01.06.2021
+17.08.2021
+17.08.2021
+17.08.2021
+17.08.2021
+17.08.2021
+17.08.2021
+17.08.2021
+17.08.2021
 
 Art. 1 al. 2, a)
 Art. 2 al. 3a
@@ -861,6 +789,14 @@ Art. 3a al. 4
 Art. 3a al. 6
 Art. 4 al. 1
 Art. 14 al. 1
+Art. 2 al. 3
+Art. 6
+Art. 7
+Art. 8
+Art. 9
+Art. 10
+Art. 11
+Art. 14 al. 1
 
 Type de
 modification
@@ -883,6 +819,14 @@ abrogé
 introduit
 modifié
 modifié
+modifié
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+modifié
 
 Entrée en
 vigueur
@@ -905,6 +849,14 @@ vigueur
 01.06.2021
 01.06.2021
 01.06.2021
+17.08.2021
+17.08.2021
+17.08.2021
+17.08.2021
+17.08.2021
+17.08.2021
+17.08.2021
+17.08.2021
 
 Source (ROF depuis 2002)
 
@@ -926,14 +878,6 @@ vigueur
 10.12.2020
 18.12.2020
 10.12.2020
-19.01.2021
-01.06.2021
-19.01.2021
-19.04.2021
-19.01.2021
-12.12.2020
-27.12.2020
-10.12.2020
 
 Source (ROF depuis 2002)
 
@@ -956,6 +900,14 @@ Source (ROF depuis 2002)
 2021_063
 2021_063
 2021_063
+2021_090
+2021_090
+2021_090
+2021_090
+2021_090
+2021_090
+2021_090
+2021_090
 
 Tableau des modifications – Par article
 Elément touché
@@ -975,14 +927,6 @@ Art. 2 al. 2, b)
 Art. 2 al. 2, c)
 Art. 2 al. 2, c)
 Art. 2 al. 2, g)
-Art. 2 al. 3
-Art. 2 al. 3
-Art. 2 al. 3a
-Art. 2 al. 3a
-Art. 2 al. 4
-Art. 2a
-Art. 2a
-Art. 3
 
 Type de
 modification
@@ -1002,14 +946,6 @@ modifié
 modifié
 modifié
 modifié
-modifié
-modifié
-introduit
-abrogé
-modifié
-introduit
-abrogé
-abrogé
 
 Adoption
 10.11.2020
@@ -1028,16 +964,8 @@ Adoption
 04.12.2020
 14.12.2020
 04.12.2020
-19.01.2021
-01.06.2021
-19.01.2021
-15.04.2021
-19.01.2021
-14.12.2020
-22.12.2020
-04.12.2020
 
-9
+7
 
 2020_145
 2020_173
@@ -1055,19 +983,20 @@ Adoption
 2020_173
 2020_180
 2020_173
-2021_006
-2021_063
-2021_006
-2021_046
-2021_006
-2020_180
-2020_186
-2020_173
 
 821.40.73
 
 COVID-19, mesures cantonales – O
 Elément touché
+Art. 2 al. 3
+Art. 2 al. 3
+Art. 2 al. 3
+Art. 2 al. 3a
+Art. 2 al. 3a
+Art. 2 al. 4
+Art. 2a
+Art. 2a
+Art. 3
 Art. 3a
 Art. 3a al. 1
 Art. 3a al. 1
@@ -1110,18 +1039,18 @@ Art. 3b al. 1a
 Art. 3b al. 1a
 Art. 3b al. 2
 Art. 3b al. 2
-Art. 3b al. 2
-Art. 3b al. 3
-Art. 3b al. 4
-Art. 3b al. 4
-Art. 3c
-Art. 3c
-Art. 4 al. 1
-Art. 4 al. 1
-Art. 4 al. 1
 
 Type de
 modification
+modifié
+modifié
+modifié
+introduit
+abrogé
+modifié
+introduit
+abrogé
+abrogé
 introduit
 modifié
 modifié
@@ -1161,20 +1090,20 @@ introduit
 modifié
 abrogé
 introduit
-modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
-modifié
-introduit
-abrogé
 modifié
 modifié
 modifié
 
 Adoption
+19.01.2021
+01.06.2021
+17.08.2021
+19.01.2021
+15.04.2021
+19.01.2021
+14.12.2020
+22.12.2020
+04.12.2020
 04.12.2020
 22.12.2020
 15.04.2021
@@ -1217,20 +1146,20 @@ Adoption
 06.01.2021
 14.12.2020
 22.12.2020
-06.01.2021
-14.12.2020
-14.12.2020
-06.01.2021
-19.01.2021
-15.04.2021
-24.11.2020
-04.12.2020
-01.06.2021
 
-10
+8
 
 Entrée en
 vigueur
+19.01.2021
+01.06.2021
+17.08.2021
+19.01.2021
+19.04.2021
+19.01.2021
+12.12.2020
+27.12.2020
+10.12.2020
 10.12.2020
 27.12.2020
 19.04.2021
@@ -1273,17 +1202,17 @@ vigueur
 09.01.2021
 18.12.2020
 27.12.2020
-09.01.2021
-18.12.2020
-18.12.2020
-09.01.2021
-19.01.2021
-19.04.2021
-01.12.2020
-10.12.2020
-01.06.2021
 
 Source (ROF depuis 2002)
+2021_006
+2021_063
+2021_090
+2021_006
+2021_046
+2021_006
+2020_180
+2020_186
+2020_173
 2020_173
 2020_186
 2021_046
@@ -1326,22 +1255,28 @@ Source (ROF depuis 2002)
 2021_001
 2020_180
 2020_186
-2021_001
-2020_180
-2020_180
-2021_001
-2021_006
-2021_046
-2020_160
-2020_173
-2021_063
 
 821.40.73
 
 COVID-19, mesures cantonales – O
 Elément touché
+Art. 3b al. 2
+Art. 3b al. 3
+Art. 3b al. 4
+Art. 3b al. 4
+Art. 3c
+Art. 3c
+Art. 4 al. 1
+Art. 4 al. 1
+Art. 4 al. 1
+Art. 6
 Art. 6 al. 1
+Art. 7
 Art. 7 al. 3
+Art. 8
+Art. 9
+Art. 10
+Art. 11
 Art. 11 al. 1
 Art. 11 al. 1
 Art. 11 al. 1
@@ -1376,6 +1311,228 @@ Art. 13a
 Art. 13a al. 1
 Art. 13a al. 2
 Art. 14 al. 1
+
+Type de
+modification
+modifié
+abrogé
+modifié
+modifié
+introduit
+abrogé
+modifié
+modifié
+modifié
+abrogé
+modifié
+abrogé
+modifié
+abrogé
+abrogé
+abrogé
+abrogé
+modifié
+modifié
+modifié
+abrogé
+abrogé
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+introduit
+introduit
+modifié
+introduit
+modifié
+
+Adoption
+06.01.2021
+14.12.2020
+14.12.2020
+06.01.2021
+19.01.2021
+15.04.2021
+24.11.2020
+04.12.2020
+01.06.2021
+17.08.2021
+08.02.2021
+17.08.2021
+08.02.2021
+17.08.2021
+17.08.2021
+17.08.2021
+17.08.2021
+06.01.2021
+02.03.2021
+15.04.2021
+15.04.2021
+15.04.2021
+02.03.2021
+14.12.2020
+19.01.2021
+14.12.2020
+06.01.2021
+06.01.2021
+14.12.2020
+06.01.2021
+06.01.2021
+04.12.2020
+06.01.2021
+06.01.2021
+06.01.2021
+06.01.2021
+06.01.2021
+02.03.2021
+14.12.2020
+19.01.2021
+14.12.2020
+14.12.2020
+04.12.2020
+14.12.2020
+14.12.2020
+04.12.2020
+04.12.2020
+24.11.2020
+04.12.2020
+04.12.2020
+24.11.2020
+
+9
+
+Entrée en
+vigueur
+09.01.2021
+18.12.2020
+18.12.2020
+09.01.2021
+19.01.2021
+19.04.2021
+01.12.2020
+10.12.2020
+01.06.2021
+17.08.2021
+22.02.2021
+17.08.2021
+22.02.2021
+17.08.2021
+17.08.2021
+17.08.2021
+17.08.2021
+09.01.2021
+01.03.2021
+19.04.2021
+19.04.2021
+19.04.2021
+01.03.2021
+18.12.2020
+19.01.2021
+18.12.2020
+09.01.2021
+09.01.2021
+18.12.2020
+09.01.2021
+09.01.2021
+10.12.2020
+09.01.2021
+09.01.2021
+09.01.2021
+09.01.2021
+09.01.2021
+01.03.2021
+18.12.2020
+19.01.2021
+18.12.2020
+18.12.2020
+10.12.2020
+18.12.2020
+18.12.2020
+10.12.2020
+10.12.2020
+01.12.2020
+10.12.2020
+10.12.2020
+01.12.2020
+
+Source (ROF depuis 2002)
+2021_001
+2020_180
+2020_180
+2021_001
+2021_006
+2021_046
+2020_160
+2020_173
+2021_063
+2021_090
+2021_014
+2021_090
+2021_014
+2021_090
+2021_090
+2021_090
+2021_090
+2021_001
+2021_028
+2021_046
+2021_046
+2021_046
+2021_028
+2020_180
+2021_006
+2020_180
+2021_001
+2021_001
+2020_180
+2021_001
+2021_001
+2020_173
+2021_001
+2021_001
+2021_001
+2021_001
+2021_001
+2021_028
+2020_180
+2021_006
+2020_180
+2020_180
+2020_173
+2020_180
+2020_180
+2020_173
+2020_173
+2020_160
+2020_173
+2020_173
+2020_160
+
+821.40.73
+
+COVID-19, mesures cantonales – O
+Elément touché
+Art. 14 al. 1
 Art. 14 al. 1
 Art. 14 al. 1
 Art. 14 al. 1
@@ -1392,83 +1549,12 @@ modifié
 modifié
 modifié
 modifié
-abrogé
-abrogé
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-introduit
-introduit
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
 modifié
 modifié
 modifié
 modifié
 
 Adoption
-08.02.2021
-08.02.2021
-06.01.2021
-02.03.2021
-15.04.2021
-15.04.2021
-15.04.2021
-02.03.2021
-14.12.2020
-19.01.2021
-14.12.2020
-06.01.2021
-06.01.2021
-14.12.2020
-06.01.2021
-06.01.2021
-04.12.2020
-06.01.2021
-06.01.2021
-06.01.2021
-06.01.2021
-06.01.2021
-02.03.2021
-14.12.2020
-19.01.2021
-14.12.2020
-14.12.2020
-04.12.2020
-14.12.2020
-14.12.2020
-04.12.2020
-04.12.2020
-24.11.2020
-04.12.2020
-04.12.2020
-24.11.2020
 04.12.2020
 22.12.2020
 06.01.2021
@@ -1477,47 +1563,12 @@ Adoption
 22.03.2021
 15.04.2021
 01.06.2021
+17.08.2021
 
-11
+10
 
 Entrée en
 vigueur
-22.02.2021
-22.02.2021
-09.01.2021
-01.03.2021
-19.04.2021
-19.04.2021
-19.04.2021
-01.03.2021
-18.12.2020
-19.01.2021
-18.12.2020
-09.01.2021
-09.01.2021
-18.12.2020
-09.01.2021
-09.01.2021
-10.12.2020
-09.01.2021
-09.01.2021
-09.01.2021
-09.01.2021
-09.01.2021
-01.03.2021
-18.12.2020
-19.01.2021
-18.12.2020
-18.12.2020
-10.12.2020
-18.12.2020
-18.12.2020
-10.12.2020
-10.12.2020
-01.12.2020
-10.12.2020
-10.12.2020
-01.12.2020
 10.12.2020
 27.12.2020
 09.01.2021
@@ -1526,44 +1577,9 @@ vigueur
 01.04.2021
 19.04.2021
 01.06.2021
+17.08.2021
 
 Source (ROF depuis 2002)
-2021_014
-2021_014
-2021_001
-2021_028
-2021_046
-2021_046
-2021_046
-2021_028
-2020_180
-2021_006
-2020_180
-2021_001
-2021_001
-2020_180
-2021_001
-2021_001
-2020_173
-2021_001
-2021_001
-2021_001
-2021_001
-2021_001
-2021_028
-2020_180
-2021_006
-2020_180
-2020_180
-2020_173
-2020_180
-2020_180
-2020_173
-2020_173
-2020_160
-2020_173
-2020_173
-2020_160
 2020_173
 2020_186
 2021_001
@@ -1572,3 +1588,4 @@ Source (ROF depuis 2002)
 2021_039
 2021_046
 2021_063
+2021_090

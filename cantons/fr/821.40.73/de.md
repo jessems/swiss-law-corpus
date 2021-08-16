@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.73"
 title: "Verordnung über kantonale Massnahmen zur Eindämmung der Ausbreitung des Coronavirus"
 lang: "de"
-version: "2021-06-01"
-source: "https://www.lexfind.ch/tolv/206792/de"
+version: "2021-08-17"
+source: "https://www.lexfind.ch/tolv/208128/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32750"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 821.40.73
 Verordnung über kantonale Massnahmen zur Eindämmung
 der Ausbreitung des Coronavirus
-vom 10.11.2020 (Fassung in Kraft getreten am 01.06.2021)
+vom 10.11.2020 (Fassung in Kraft getreten am 17.08.2021)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 28. September 2012 über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz; EpG);
@@ -60,11 +60,12 @@ Versammlungen und Veranstaltungen
 2
 …
 3
-Die gemäss Artikel 6 der COVID-19-Verordnung besondere Lage des Bundes erlaubten Veranstaltungen müssen über ein von der Oberamtsperson genehmigtes Schutzkonzept verfügen, das namentlich das ständige Tragen einer
-Gesichtsmaske, die durchgehende Einhaltung des Abstands zwischen den
-Teilnehmenden und die obligatorische Händedesinfektion vorsieht. Die Organisatorin oder der Organisator stellt die Ausarbeitung und Umsetzung des
-Schutzkonzepts sicher und sorgt für die elektronische Erfassung der Kontaktdaten der Teilnehmenden, wenn es das Bundesrecht oder das kantonale Recht
-verlangt; er oder sie bewahrt die Daten 14 Tage auf und vernichtet sie dann.
+Die gemäss Artikel 6 der COVID-19-Verordnung besondere Lage des Bundes erlaubten Veranstaltungen müssen über ein Schutzkonzept verfügen, das
+ein System für klare Information, die Steuerung der Besucherströme und die
+obligatorische Händedesinfektion vorsieht. Die Organisatorin oder der Organisator sorgt für die Ausarbeitung und Umsetzung des Schutzkonzepts, das
+für die Behörden jederzeit verfügbar sein muss. Sie oder er kann vorsehen,
+die Kontaktdaten der Teilnehmenden elektronisch zu erfassen, sie 14 Tage
+aufzubewahren und sie dann zu vernichten.
 3a
 …
 4
@@ -143,105 +144,28 @@ Die familienergänzenden Tagesbetreuungseinrichtungen bleiben geöffnet,
 wenn ein Schutzkonzept eingehalten wird.
 Art. 6
 
-Bildungsbereich – Allgemeine Bestimmungen (alle Bildungsstufen)
-1
-Für alle Studierenden sowie sämtliche Schülerinnen und Schüler ab Orientierungsstufe besteht auf dem gesamten Gelände der Bildungseinrichtung,
-auch in den Pausen, und auf dem Weg von einer Haltestelle des öffentlichen
-Verkehrs zur Bildungseinrichtung eine Maskenpflicht, wenn der Abstand
-nicht eingehalten werden kann. Die Direktion für Erziehung, Kultur und
-Sport kann das Tragen einer Gesichtsmaske für Schülerinnen und Schüler der
-Primarschule für obligatorisch erklären, sofern die gesundheitliche Lage es
-gebietet.
-2
-Das gesamte Personal (Lehrpersonal, pädagogisch-therapeutisches Fachpersonal sowie administratives, technisches und Hauswartpersonal) und alle Personen, die gelegentlich in der Bildungseinrichtung tätig sind, müssen auf dem
-gesamten Gelände der Bildungseinrichtung, auch in den Pausen, eine Gesichtsmaske tragen und sich wenn immer möglich an die Abstandsregeln halten.
-3
-Die spezifischen Schutzmassnahmen für jede Schulstufe und jeden Bildungsgang werden in Schutzkonzepten festgelegt, die von der zuständigen
-Direktion nach Anhören des Büros des kantonalen Führungsorgans (KFO) erarbeitet und verabschiedet werden. In diesen Konzepten werden auch die
-Verfahren beschrieben, die bei Verdacht auf eine Ansteckung oder bei Diagnose einer Erkrankung zu durchlaufen sind.
-4
-Reisen ins Ausland mit Ausnahme von individuellen Auslandreisen zum
-Schüleraustausch sind bis zum Ende des Schuljahres 2020/21 verboten. Individuelle Berufspraktika im Ausland können weiterhin durchgeführt werde.
-
-4
-
-821.40.73
-
-COVID-19, kantonale Massnahmen – V
+…
 
 Art. 7
 
-Bildungsbereich – Obligatorische Schule und Mittelschulunterricht (S2 und Berufsbildung, einschliesslich überbetrieblicher
-Kurse)
-1
-Der Präsenzunterricht wird beibehalten, sofern ein Schutzkonzept im Sinne
-von Artikel 4 der COVID-19-Verordnung besondere Lage des Bundes eingehalten wird.
-2
-Auf Vorschlag der Gesundheitsbehörden können die zuständigen Direktionen den Unterricht in einer anderen Form organisieren, beispielsweise indem
-Klassen aufgeteilt werden oder durch die Umstellung auf teilweisen oder
-vollständigen Fernunterricht.
-3
-Schullager und Studienreisen sowie ähnliche Aktivitäten mit Übernachtung
-sind bis Ende des Schuljahres 2020/21 verboten.
-4
-Die Schutzmassnahmen für den Bewegungs- und Sportunterricht werden
-auf der Website des Sportamtes veröffentlicht.
-5
-Bei den von den Gemeinden organisierten Schülertransporten ist das Tragen
-einer Gesichtsmaske für Schülerinnen und Schüler ab 12 Jahren obligatorisch. Den Umständen entsprechend können die Gemeinden das Tragen einer
-Gesichtsmaske für jüngere Schülerinnen und Schüler obligatorisch erklären.
+…
+
 Art. 8
-Bildungsbereich – Tertiärstufe
-1
-Die Ausbildung im Tertiärbereich richtet sich nach den Bestimmungen von
-Artikel 6d der COVID-19-Verordnung besondere Lage des Bundes.
+
+…
+
 Art. 9
-Bildungsbereich – Konservatorium
-1
-Für das gesamte Personal (Lehrpersonal sowie administratives, technisches
-und Hauswartpersonal) und für die Schülerinnen und Schüler ab 12 Jahren
-gilt auf dem gesamten Gelände des Konservatoriums eine Maskenpflicht; besondere Fälle bleiben vorbehalten.
+
+…
+
 Art. 10
 
-Bildungsbereich – Bereitstellung von Gesichtsmasken und
-Kostenübernahme
-1
-Die Schülerinnen und Schüler oder ihre Eltern und die Studierenden beschaffen sich die Gesichtsmasken, die als persönliche Gegenstände gelten,
-auf eigene Kosten.
-2
-Ausgenommen davon sind bestimmte besondere Unterrichtssituationen
-(z. B. an der Hochschule für Gesundheit oder Labor- und Werkstattarbeiten),
-für welche die Gesichtsmasken oder anderes Schutzmaterial von der Schule
-bereitgestellt werden.
-
-5
-
-821.40.73
-
-COVID-19, kantonale Massnahmen – V
-
-Dem Personal (Lehrpersonal, pädagogisch-therapeutisches Fachpersonal sowie administratives, technisches und Hauswartpersonal) werden Gesichtsmasken kostenlos zur Verfügung gestellt.
-4
-Die betreffenden Direktionen und das Amt für Berufsbildung sind dafür
-verantwortlich, bei den für sie bezeichneten Lieferfirmen die Gesichtsmasken
-und gegebenenfalls alles andere Schutzmaterial für das Personal und für die
-besonderen Unterrichtssituationen nach Absatz 2 zu bestellen. Reicht der
-Budgetbetrag nicht aus, so beantragen sie ihrer Direktion einen Zusatzkredit
-gemäss der Gesetzgebung über den Finanzhaushalt des Staates.
-3
+…
 
 Art. 11
-Andere Bildungsgänge und Kurse
-1
-Bei den übrigen Bildungsgängen, insbesondere im Freizeitbereich, richtet
-sich der Unterricht nach den Bestimmungen von Artikel 6d der COVID-19Verordnung besondere Lage des Bundes. Fernunterricht ist möglich.
-2
+
 …
-3
-…
-4
-In Anwendung von Artikel 7 der COVID-19-Verordnung besondere Lage
-des Bundes können Ausnahmen bewilligt werden.
+
 Art. 12
 
 …
@@ -260,11 +184,10 @@ und der betroffenen Direktionen Abweichungen von den Massnahmen gemäss dieser V
 Art. 14
 Geltungsdauer
 1
-Diese Massnahmen gelten bis 19. August 2021. Je nach gesundheitlicher Situation können die Massnahmen angepasst oder kann ihre Gültigkeitsdauer
-verlängert werden. Allfällige spätere bundesrechtliche Massnahmen bleiben
-vorbehalten.
+Diese Massnahmen gelten bis zu ihrer Aufhebung. Je nach gesundheitlicher
+Situation können die Massnahmen angepasst werden. Allfällige spätere bundesrechtliche Massnahmen bleiben vorbehalten.
 
-6
+4
 
 821.40.73
 
@@ -274,7 +197,7 @@ Sie ersetzen die Massnahmen gemäss Beschluss vom 3. November 2020
 über kantonale Massnahmen zur Eindämmung der Ausbreitung des Coronavirus, der im Amtsblatt vom 6. November 2020 veröffentlicht wurde.
 2
 
-7
+5
 
 821.40.73
 
@@ -436,7 +359,7 @@ eingefügt
 geändert
 aufgehoben
 
-8
+6
 
 Inkrafttreten
 10.11.2020
@@ -707,7 +630,7 @@ geändert
 geändert
 aufgehoben
 
-9
+7
 
 Inkrafttreten
 27.12.2020
@@ -838,6 +761,14 @@ Beschluss
 01.06.2021
 01.06.2021
 01.06.2021
+17.08.2021
+17.08.2021
+17.08.2021
+17.08.2021
+17.08.2021
+17.08.2021
+17.08.2021
+17.08.2021
 
 Berührtes Element
 Art. 3a Abs. 1
@@ -856,6 +787,14 @@ Art. 3a Abs. 3
 Art. 3a Abs. 4
 Art. 3a Abs. 6
 Art. 4 Abs. 1
+Art. 14 Abs. 1
+Art. 2 Abs. 3
+Art. 6
+Art. 7
+Art. 8
+Art. 9
+Art. 10
+Art. 11
 Art. 14 Abs. 1
 
 Änderungstyp
@@ -876,6 +815,14 @@ aufgehoben
 eingefügt
 geändert
 geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
 
 Inkrafttreten
 19.04.2021
@@ -895,6 +842,14 @@ Inkrafttreten
 01.06.2021
 01.06.2021
 01.06.2021
+17.08.2021
+17.08.2021
+17.08.2021
+17.08.2021
+17.08.2021
+17.08.2021
+17.08.2021
+17.08.2021
 
 Quelle (ASF seit 2002)
 2021_046
@@ -914,6 +869,14 @@ Quelle (ASF seit 2002)
 2021_063
 2021_063
 2021_063
+2021_090
+2021_090
+2021_090
+2021_090
+2021_090
+2021_090
+2021_090
+2021_090
 
 Inkrafttreten
 10.11.2020
@@ -934,16 +897,8 @@ Inkrafttreten
 10.12.2020
 19.01.2021
 01.06.2021
+17.08.2021
 19.01.2021
-19.04.2021
-19.01.2021
-12.12.2020
-27.12.2020
-10.12.2020
-10.12.2020
-27.12.2020
-19.04.2021
-01.06.2021
 
 Quelle (ASF seit 2002)
 2020_145
@@ -964,16 +919,8 @@ Quelle (ASF seit 2002)
 2020_173
 2021_006
 2021_063
+2021_090
 2021_006
-2021_046
-2021_006
-2020_180
-2020_186
-2020_173
-2020_173
-2020_186
-2021_046
-2021_063
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -995,16 +942,8 @@ Art. 2 Abs. 2, c)
 Art. 2 Abs. 2, g)
 Art. 2 Abs. 3
 Art. 2 Abs. 3
+Art. 2 Abs. 3
 Art. 2 Abs. 3a
-Art. 2 Abs. 3a
-Art. 2 Abs. 4
-Art. 2a
-Art. 2a
-Art. 3
-Art. 3a
-Art. 3a Abs. 1
-Art. 3a Abs. 1
-Art. 3a Abs. 1
 
 Änderungstyp
 Grunderlass
@@ -1025,16 +964,8 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-aufgehoben
 geändert
 eingefügt
-aufgehoben
-aufgehoben
-eingefügt
-geändert
-geändert
-aufgehoben
 
 Beschluss
 10.11.2020
@@ -1055,23 +986,24 @@ Beschluss
 04.12.2020
 19.01.2021
 01.06.2021
+17.08.2021
 19.01.2021
-15.04.2021
-19.01.2021
-14.12.2020
-22.12.2020
-04.12.2020
-04.12.2020
-22.12.2020
-15.04.2021
-01.06.2021
 
-10
+8
 
 821.40.73
 
 COVID-19, kantonale Massnahmen – V
 Berührtes Element
+Art. 2 Abs. 3a
+Art. 2 Abs. 4
+Art. 2a
+Art. 2a
+Art. 3
+Art. 3a
+Art. 3a Abs. 1
+Art. 3a Abs. 1
+Art. 3a Abs. 1
 Art. 3a Abs. 2
 Art. 3a Abs. 2
 Art. 3a Abs. 2
@@ -1115,17 +1047,17 @@ Art. 3b Abs. 3
 Art. 3b Abs. 4
 Art. 3b Abs. 4
 Art. 3c
-Art. 3c
-Art. 4 Abs. 1
-Art. 4 Abs. 1
-Art. 4 Abs. 1
-Art. 6 Abs. 1
-Art. 7 Abs. 3
-Art. 11 Abs. 1
-Art. 11 Abs. 1
-Art. 11 Abs. 1
 
 Änderungstyp
+aufgehoben
+geändert
+eingefügt
+aufgehoben
+aufgehoben
+eingefügt
+geändert
+geändert
+aufgehoben
 geändert
 geändert
 aufgehoben
@@ -1169,17 +1101,17 @@ aufgehoben
 geändert
 geändert
 eingefügt
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 
 Beschluss
+15.04.2021
+19.01.2021
+14.12.2020
+22.12.2020
+04.12.2020
+04.12.2020
+22.12.2020
+15.04.2021
+01.06.2021
 14.12.2020
 22.12.2020
 15.04.2021
@@ -1223,19 +1155,19 @@ Beschluss
 14.12.2020
 06.01.2021
 19.01.2021
-15.04.2021
-24.11.2020
-04.12.2020
-01.06.2021
-08.02.2021
-08.02.2021
-06.01.2021
-02.03.2021
-15.04.2021
 
-11
+9
 
 Inkrafttreten
+19.04.2021
+19.01.2021
+12.12.2020
+27.12.2020
+10.12.2020
+10.12.2020
+27.12.2020
+19.04.2021
+01.06.2021
 12.12.2020
 27.12.2020
 19.04.2021
@@ -1279,17 +1211,17 @@ Inkrafttreten
 18.12.2020
 09.01.2021
 19.01.2021
-19.04.2021
-01.12.2020
-10.12.2020
-01.06.2021
-22.02.2021
-22.02.2021
-09.01.2021
-01.03.2021
-19.04.2021
 
 Quelle (ASF seit 2002)
+2021_046
+2021_006
+2020_180
+2020_186
+2020_173
+2020_173
+2020_186
+2021_046
+2021_063
 2020_180
 2020_186
 2021_046
@@ -1333,20 +1265,26 @@ Quelle (ASF seit 2002)
 2020_180
 2021_001
 2021_006
-2021_046
-2020_160
-2020_173
-2021_063
-2021_014
-2021_014
-2021_001
-2021_028
-2021_046
 
 821.40.73
 
 COVID-19, kantonale Massnahmen – V
 Berührtes Element
+Art. 3c
+Art. 4 Abs. 1
+Art. 4 Abs. 1
+Art. 4 Abs. 1
+Art. 6
+Art. 6 Abs. 1
+Art. 7
+Art. 7 Abs. 3
+Art. 8
+Art. 9
+Art. 10
+Art. 11
+Art. 11 Abs. 1
+Art. 11 Abs. 1
+Art. 11 Abs. 1
 Art. 11 Abs. 2
 Art. 11 Abs. 3
 Art. 12
@@ -1384,11 +1322,24 @@ Art. 14 Abs. 1
 Art. 14 Abs. 1
 Art. 14 Abs. 1
 Art. 14 Abs. 1
-Art. 14 Abs. 1
-Art. 14 Abs. 1
 
 Änderungstyp
 aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
 aufgehoben
 aufgehoben
 geändert
@@ -1418,8 +1369,6 @@ eingefügt
 eingefügt
 geändert
 eingefügt
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -1429,6 +1378,21 @@ geändert
 geändert
 
 Beschluss
+15.04.2021
+24.11.2020
+04.12.2020
+01.06.2021
+17.08.2021
+08.02.2021
+17.08.2021
+08.02.2021
+17.08.2021
+17.08.2021
+17.08.2021
+17.08.2021
+06.01.2021
+02.03.2021
+15.04.2021
 15.04.2021
 15.04.2021
 02.03.2021
@@ -1466,12 +1430,25 @@ Beschluss
 19.01.2021
 02.03.2021
 22.03.2021
-15.04.2021
-01.06.2021
 
-12
+10
 
 Inkrafttreten
+19.04.2021
+01.12.2020
+10.12.2020
+01.06.2021
+17.08.2021
+22.02.2021
+17.08.2021
+22.02.2021
+17.08.2021
+17.08.2021
+17.08.2021
+17.08.2021
+09.01.2021
+01.03.2021
+19.04.2021
 19.04.2021
 19.04.2021
 01.03.2021
@@ -1509,10 +1486,23 @@ Inkrafttreten
 19.01.2021
 01.03.2021
 01.04.2021
-19.04.2021
-01.06.2021
 
 Quelle (ASF seit 2002)
+2021_046
+2020_160
+2020_173
+2021_063
+2021_090
+2021_014
+2021_090
+2021_014
+2021_090
+2021_090
+2021_090
+2021_090
+2021_001
+2021_028
+2021_046
 2021_046
 2021_046
 2021_028
@@ -1550,5 +1540,33 @@ Quelle (ASF seit 2002)
 2021_006
 2021_028
 2021_039
+
+821.40.73
+
+COVID-19, kantonale Massnahmen – V
+Berührtes Element
+Art. 14 Abs. 1
+Art. 14 Abs. 1
+Art. 14 Abs. 1
+
+Änderungstyp
+geändert
+geändert
+geändert
+
+Beschluss
+15.04.2021
+01.06.2021
+17.08.2021
+
+11
+
+Inkrafttreten
+19.04.2021
+01.06.2021
+17.08.2021
+
+Quelle (ASF seit 2002)
 2021_046
 2021_063
+2021_090
