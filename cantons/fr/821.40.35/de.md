@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.35"
 title: "Verordnung über die Massnahmen des Wiederankurbelungsplans zur Bewältigung der Auswirkungen der COVID-19-Epidemie im Zuständigkeitsbereich der Direktion für Erziehung, Kultur und Sport"
 lang: "de"
-version: "2021-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.35/versions/6879/show_as_json"
+version: "2021-08-17"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.35/versions/6896/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33056"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Massnahmen des Wiederankurbelungsplans zur Bewältigung der Auswirkungen der COVID-19-Epidemie im Zuständigkeitsbereich der Direktion für Erziehung, Kultur und Sport
 
-vom 24.11.2020 (Fassung in Kraft getreten am 01.07.2021)
+vom 24.11.2020 (Fassung in Kraft getreten am 17.08.2021)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -226,10 +226,10 @@ beschliesst:
 
 <sup>1</sup> Für den Vollzug dieser Verordnung werden zwei Fonds geschaffen:
 
-- a) ein Fonds von 8'750'000 Franken für die Finanzhilfen, der zur Hälfte vom Bund (Art. 11 Abs. 3 des COVID-19-Gesetzes des Bundes) und zur Hälfte vom Staat gespiesen wird;
+- a) ein Fonds von 17'990'000 Franken für die Finanzhilfen, der zur Hälfte vom Bund (Art. 11 Abs. 3 des Covid-19-Gesetzes des Bundes) und zur Hälfte vom Staat gespiesen wird;
 - b) ein Fonds für die zusätzlichen kantonalen Unterstützungsbeiträge (Art. 22b), zu dem der Staat 25'000 Franken und die kantonale Kommission der Loterie Romande 175'000 Franken beisteuert, wobei ein allfälliger Restbetrag an diese zurückfliesst.
 
-<sup>2</sup> Der Anteil des Staates an diesen beiden Fonds wird aus dem Wiederankurbelungsfonds, mit dem Betrag von 4'400'000 für den Kulturbereich gemäss Dekret, finanziert.
+<sup>2</sup> Der Anteil des Staates an diesen beiden Fonds wird aus dem Wiederankurbelungsfonds, mit dem Betrag von 4'400'000 für den Kulturbereich gemäss Dekret, finanziert. Dieser Betrag wurde per Staatsratsbeschluss vom 26. Mai 2021 um 4'620'000 Franken aufgestockt.
 
 # 5 Massnahmen im Bereich des Sports
 
@@ -389,6 +389,8 @@ beschliesst:
 | 26.01.2021 | Art. 23 Abs. 1, b) | eingefügt | 26.01.2021 | 2021_009 |
 | 26.01.2021 | Art. 23 Abs. 2 | geändert | 26.01.2021 | 2021_009 |
 | 28.06.2021 | Art. 25 Abs. 4 | geändert | 01.07.2021 | 2021_083 |
+| 17.08.2021 | Art. 23 Abs. 1, a) | geändert | 17.08.2021 | 2021_091 |
+| 17.08.2021 | Art. 23 Abs. 2 | geändert | 17.08.2021 | 2021_091 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -404,6 +406,8 @@ beschliesst:
 | Art. 22b | eingefügt | 26.01.2021 | 26.01.2021 | 2021_009 |
 | Art. 23 Abs. 1 | geändert | 26.01.2021 | 26.01.2021 | 2021_009 |
 | Art. 23 Abs. 1, a) | eingefügt | 26.01.2021 | 26.01.2021 | 2021_009 |
+| Art. 23 Abs. 1, a) | geändert | 17.08.2021 | 17.08.2021 | 2021_091 |
 | Art. 23 Abs. 1, b) | eingefügt | 26.01.2021 | 26.01.2021 | 2021_009 |
 | Art. 23 Abs. 2 | geändert | 26.01.2021 | 26.01.2021 | 2021_009 |
+| Art. 23 Abs. 2 | geändert | 17.08.2021 | 17.08.2021 | 2021_091 |
 | Art. 25 Abs. 4 | geändert | 28.06.2021 | 01.07.2021 | 2021_083 |

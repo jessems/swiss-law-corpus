@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.35"
 title: "Verordnung über die Massnahmen des Wiederankurbelungsplans zur Bewältigung der Auswirkungen der COVID-19-Epidemie im Zuständigkeitsbereich der Direktion für Erziehung, Kultur und Sport"
 lang: "fr"
-version: "2021-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.35/versions/6879/show_as_json"
+version: "2021-08-17"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.35/versions/6896/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33056"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance relative aux mesures du plan de relance pour contrer les effets du coronavirus relevant de la Direction de l'instruction publique, de la culture et du sport
 
-du 24.11.2020 (version entrée en vigueur le 01.07.2021)
+du 24.11.2020 (version entrée en vigueur le 17.08.2021)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -226,10 +226,10 @@ Arrête:
 
 <sup>1</sup> Deux fonds sont créés pour l'application de la présente ordonnance:
 
-- a) un fonds de 8'750'000 francs pour les aides financières, alimenté pour moitié par la Confédération (art. 11 al. 3 de la loi fédérale COVID-19) et pour moitié par l'Etat;
+- a) un fonds de 17'990'000 francs pour les aides financières, alimenté pour moitié par la Confédération (art. 11 al. 3 de la loi fédérale COVID-19) et pour moitié par l'Etat;
 - b) un fonds pour des soutiens cantonaux supplémentaires (art. 22b), alimenté par l'Etat à raison de 25'000 francs ainsi que par la Commission cantonale de la Loterie romande à raison de 175'000 francs, étant précisé qu'un éventuel solde lui sera restitué.
 
-<sup>2</sup> La part de l'Etat à ces deux fonds est financée par le fonds de relance, dans la limite du montant de 4'400'000 francs prévu pour le domaine de la culture par le décret.
+<sup>2</sup> La part de l'Etat à ces deux fonds est financée par le fonds de relance, dans la limite du montant de 4'400'000 francs prévu pour le domaine de la culture par le décret. Par arrêté du Conseil d'Etat du 26 mai 2021, ce montant a été complété de 4'620'000 francs.
 
 # 5 Mesures dans le domaine du sport
 
@@ -389,6 +389,8 @@ Arrête:
 | 26.01.2021 | Art. 23 al. 1, b) | introduit | 26.01.2021 | 2021_009 |
 | 26.01.2021 | Art. 23 al. 2 | modifié | 26.01.2021 | 2021_009 |
 | 28.06.2021 | Art. 25 al. 4 | modifié | 01.07.2021 | 2021_083 |
+| 17.08.2021 | Art. 23 al. 1, a) | modifié | 17.08.2021 | 2021_091 |
+| 17.08.2021 | Art. 23 al. 2 | modifié | 17.08.2021 | 2021_091 |
 
 # Tableau des modifications – Par article
 
@@ -404,6 +406,8 @@ Arrête:
 | Art. 22b | introduit | 26.01.2021 | 26.01.2021 | 2021_009 |
 | Art. 23 al. 1 | modifié | 26.01.2021 | 26.01.2021 | 2021_009 |
 | Art. 23 al. 1, a) | introduit | 26.01.2021 | 26.01.2021 | 2021_009 |
+| Art. 23 al. 1, a) | modifié | 17.08.2021 | 17.08.2021 | 2021_091 |
 | Art. 23 al. 1, b) | introduit | 26.01.2021 | 26.01.2021 | 2021_009 |
 | Art. 23 al. 2 | modifié | 26.01.2021 | 26.01.2021 | 2021_009 |
+| Art. 23 al. 2 | modifié | 17.08.2021 | 17.08.2021 | 2021_091 |
 | Art. 25 al. 4 | modifié | 28.06.2021 | 01.07.2021 | 2021_083 |
