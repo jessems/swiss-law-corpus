@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.35"
 title: "Verordnung über die Massnahmen des Wiederankurbelungsplans zur Bewältigung der Auswirkungen der COVID-19-Epidemie im Zuständigkeitsbereich der Direktion für Erziehung, Kultur und Sport"
 lang: "de"
-version: "2021-07-01"
-source: "https://www.lexfind.ch/tolv/207631/de"
+version: "2021-08-17"
+source: "https://www.lexfind.ch/tolv/208216/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33056"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Wiederankurbelungsplans zur Bewältigung der
 Auswirkungen der COVID-19-Epidemie im
 Zuständigkeitsbereich der Direktion für Erziehung, Kultur
 und Sport
-vom 24.11.2020 (Fassung in Kraft getreten am 01.07.2021)
+vom 24.11.2020 (Fassung in Kraft getreten am 17.08.2021)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 25. September 2020 über die gesetzlichen
@@ -358,16 +358,17 @@ Art. 23
 Fonds
 1
 Für den Vollzug dieser Verordnung werden zwei Fonds geschaffen:
-a) ein Fonds von 8'750'000 Franken für die Finanzhilfen, der zur Hälfte
-vom Bund (Art. 11 Abs. 3 des COVID-19-Gesetzes des Bundes) und
-zur Hälfte vom Staat gespiesen wird;
+a) ein Fonds von 17'990'000 Franken für die Finanzhilfen, der zur Hälfte
+vom Bund (Art. 11 Abs. 3 des Covid-19-Gesetzes des Bundes) und zur
+Hälfte vom Staat gespiesen wird;
 b) ein Fonds für die zusätzlichen kantonalen Unterstützungsbeiträge (Art.
 22b), zu dem der Staat 25'000 Franken und die kantonale Kommission
 der Loterie Romande 175'000 Franken beisteuert, wobei ein allfälliger
 Restbetrag an diese zurückfliesst.
 2
 Der Anteil des Staates an diesen beiden Fonds wird aus dem Wiederankurbelungsfonds, mit dem Betrag von 4'400'000 für den Kulturbereich gemäss
-Dekret, finanziert.
+Dekret, finanziert. Dieser Betrag wurde per Staatsratsbeschluss vom 26. Mai
+2021 um 4'620'000 Franken aufgestockt.
 5
 
 Massnahmen im Bereich des Sports
@@ -386,7 +387,6 @@ eine Finanzhilfe zur Wiederankurbelung ihrer Aktivitäten beantragen:
 a) sie sind einem nationalen Sportdachverband angeschlossen;
 b) sie verfolgen keine gewinnorientierten Ziele;
 c) sie fördern den Nachwuchs im Bereich des Freizeit- und Leistungssports.
-
 9
 
 COVID-19, Wiederankurbelungsplan – EKSD-Massnahmen – V
@@ -636,6 +636,8 @@ Beschluss
 26.01.2021
 26.01.2021
 28.06.2021
+17.08.2021
+17.08.2021
 
 Berührtes Element
 Erlass
@@ -651,6 +653,8 @@ Art. 23 Abs. 1, a)
 Art. 23 Abs. 1, b)
 Art. 23 Abs. 2
 Art. 25 Abs. 4
+Art. 23 Abs. 1, a)
+Art. 23 Abs. 2
 
 Änderungstyp
 Grunderlass
@@ -666,6 +670,8 @@ eingefügt
 eingefügt
 geändert
 geändert
+geändert
+geändert
 
 Inkrafttreten
 01.11.2020
@@ -681,6 +687,8 @@ Inkrafttreten
 26.01.2021
 26.01.2021
 01.07.2021
+17.08.2021
+17.08.2021
 
 Quelle (ASF seit 2002)
 2020_159
@@ -696,6 +704,8 @@ Quelle (ASF seit 2002)
 2021_009
 2021_009
 2021_083
+2021_091
+2021_091
 
 Inkrafttreten
 01.11.2020
@@ -708,8 +718,10 @@ Inkrafttreten
 26.01.2021
 26.01.2021
 26.01.2021
+17.08.2021
 26.01.2021
 26.01.2021
+17.08.2021
 01.07.2021
 
 Quelle (ASF seit 2002)
@@ -723,8 +735,10 @@ Quelle (ASF seit 2002)
 2021_009
 2021_009
 2021_009
+2021_091
 2021_009
 2021_009
+2021_091
 2021_083
 
 Änderungstabelle – Nach Artikel
@@ -739,7 +753,9 @@ Art. 22a
 Art. 22b
 Art. 23 Abs. 1
 Art. 23 Abs. 1, a)
+Art. 23 Abs. 1, a)
 Art. 23 Abs. 1, b)
+Art. 23 Abs. 2
 Art. 23 Abs. 2
 Art. 25 Abs. 4
 
@@ -754,7 +770,9 @@ eingefügt
 eingefügt
 geändert
 eingefügt
+geändert
 eingefügt
+geändert
 geändert
 geändert
 
@@ -769,8 +787,10 @@ Beschluss
 26.01.2021
 26.01.2021
 26.01.2021
+17.08.2021
 26.01.2021
 26.01.2021
+17.08.2021
 28.06.2021
 
 16

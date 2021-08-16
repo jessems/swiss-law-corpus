@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.35"
 title: "Verordnung über die Massnahmen des Wiederankurbelungsplans zur Bewältigung der Auswirkungen der COVID-19-Epidemie im Zuständigkeitsbereich der Direktion für Erziehung, Kultur und Sport"
 lang: "fr"
-version: "2021-07-01"
-source: "https://www.lexfind.ch/tolv/207631/fr"
+version: "2021-08-17"
+source: "https://www.lexfind.ch/tolv/208216/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33056"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance relative aux mesures du plan de relance pour
 contrer les effets du coronavirus relevant de la Direction de
 l'instruction publique, de la culture et du sport
-du 24.11.2020 (version entrée en vigueur le 01.07.2021)
+du 24.11.2020 (version entrée en vigueur le 17.08.2021)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi fédérale du 25 septembre 2020 sur les bases légales des ordonnances du Conseil fédéral visant à surmonter l'épidémie de COVID-19 (Loi
@@ -368,7 +368,7 @@ Art. 23
 Fonds
 1
 Deux fonds sont créés pour l'application de la présente ordonnance:
-a) un fonds de 8'750'000 francs pour les aides financières, alimenté pour
+a) un fonds de 17'990'000 francs pour les aides financières, alimenté pour
 moitié par la Confédération (art. 11 al. 3 de la loi fédérale COVID-19)
 et pour moitié par l'Etat;
 
@@ -385,7 +385,8 @@ cantonale de la Loterie romande à raison de 175'000 francs, étant précisé qu
 2
 La part de l'Etat à ces deux fonds est financée par le fonds de relance, dans
 la limite du montant de 4'400'000 francs prévu pour le domaine de la culture
-par le décret.
+par le décret. Par arrêté du Conseil d'Etat du 26 mai 2021, ce montant a été
+complété de 4'620'000 francs.
 5
 
 Mesures dans le domaine du sport
@@ -414,18 +415,19 @@ d) la politique sportive et le concept du sport de l'Etat.
 3
 Sont davantage favorisées les disciplines sportives dont les athlètes et les
 entraîneurs et entraîneuses évoluent au plus haut niveau national.
-4
-L'aide financière couvre au maximum 80 % des pertes en lien avec l'épidémie de COVID-19 et se monte au maximum à 400'000 francs par saison et
-par association ou club sportifs.
+
 9
 
 COVID-19, plan de relance – Mesures DICS – O
 
 821.40.35
 
+L'aide financière couvre au maximum 80 % des pertes en lien avec l'épidémie de COVID-19 et se monte au maximum à 400'000 francs par saison et
+par association ou club sportifs.
+5
 Aucune aide financière n'est octroyée si la perte de la saison respective se
 situe en dessous de 5000 francs.
-5
+4
 
 Art. 26
 
@@ -459,23 +461,24 @@ Les organisateurs de manifestations sportives peuvent demander une aide financi�
 manifestations d'envergure au sens de l'article 9 al. 2 LSport, organisées sur
 le sol fribourgeois durant les saisons 2020/21 et 2021/22, à l'exception de
 celles qui poursuivent un but commercial et/ou touristique exclusif ou prépondérant.
-2
-Pour la fixation du montant de l'aide financière, les critères prévus à l'article 23 al. 2 RSport ainsi que le montant des pertes en lien avec le COVID19 sont pris en compte.
-3
-Sont favorisées davantage les manifestations qui ont un programme pour la
-jeunesse et le sport populaire en plus de ceux pour les licencié-e-s.
+
 10
 
 COVID-19, plan de relance – Mesures DICS – O
 
 821.40.35
 
+Pour la fixation du montant de l'aide financière, les critères prévus à l'article 23 al. 2 RSport ainsi que le montant des pertes en lien avec le COVID19 sont pris en compte.
+3
+Sont favorisées davantage les manifestations qui ont un programme pour la
+jeunesse et le sport populaire en plus de ceux pour les licencié-e-s.
+4
 L'aide financière couvre au maximum 50 % des pertes en lien avec le COVID-19 et se monte au maximum à 100'000 francs par manifestation sportive.
 Un éventuel manque à gagner n'est pas pris en compte.
 5
 Aucune aide n'est octroyée si la perte de la manifestation se situe en dessous
 de 5000 francs.
-4
+2
 
 Art. 29
 
@@ -508,22 +511,21 @@ cumulatives suivantes:
 a) ils sont affiliés à une fédération sportive nationale;
 b) ils ne poursuivent aucun but lucratif;
 c) ils promeuvent la relève dans le sport de loisirs et de performance;
-d) ils présentent un projet sur sol fribourgeois dont la viabilité à moyen
-terme, voire à long terme est garantie.
-2
-Pour la fixation du montant de l'aide financière, les critères suivants notamment sont pris en compte:
-a) le nombre de participants et participantes bénéficiant du projet;
 11
 
 COVID-19, plan de relance – Mesures DICS – O
 
 821.40.35
 
-b)
-c)
+d)
 
-la mise en valeur des activités bénévoles du projet;
-l'intérêt public de la discipline sportive pour le canton et sa reconnaissance;
+ils présentent un projet sur sol fribourgeois dont la viabilité à moyen
+terme, voire à long terme est garantie.
+2
+Pour la fixation du montant de l'aide financière, les critères suivants notamment sont pris en compte:
+a) le nombre de participants et participantes bénéficiant du projet;
+b) la mise en valeur des activités bénévoles du projet;
+c) l'intérêt public de la discipline sportive pour le canton et sa reconnaissance;
 d) la politique sportive et le concept du sport de l'Etat.
 3
 Sont davantage favorisés les projets sportifs innovants et favorisant le sport
@@ -552,15 +554,16 @@ et véridiques.
 2
 En outre, les associations et les clubs sportifs, les organisateurs de manifestations sportives ainsi que les propriétaires d'infrastructures sportives sont tenus de fournir leurs comptes annuels révisés ou approuvés et les jeunes sportifs et sportives de talent, leurs décomptes des frais et de soutien pour les
 deux dernières années. Sur demande du Service du sport, les précités fournissent ces justificatifs pour les quatre dernières années.
-3
-Pour la contribution de formation (art. 27), une description de la formation
-visée, les justificatifs de frais de formation et l'inscription auprès de l'établissement de formation doivent être joints à la demande.
 
 12
 
 COVID-19, plan de relance – Mesures DICS – O
 
 821.40.35
+
+Pour la contribution de formation (art. 27), une description de la formation
+visée, les justificatifs de frais de formation et l'inscription auprès de l'établissement de formation doivent être joints à la demande.
+3
 
 Art. 33
 Autorités de décision
@@ -601,12 +604,6 @@ En cas de versement d'un montant indu sur la base de fausses déclarations,
 l'Etat peut en exiger la restitution.
 2
 Une poursuite pénale est réservée.
-Art. 37
-Voies de droit
-1
-Les décisions rendues par le Service du sport et le Service de la culture en
-application de la présente ordonnance peuvent faire l'objet d'une réclamation,
-dans les trente jours, auprès de la Direction.
 
 13
 
@@ -614,13 +611,18 @@ COVID-19, plan de relance – Mesures DICS – O
 
 821.40.35
 
+Art. 37
+Voies de droit
+1
+Les décisions rendues par le Service du sport et le Service de la culture en
+application de la présente ordonnance peuvent faire l'objet d'une réclamation,
+dans les trente jours, auprès de la Direction.
+2
 Les décisions rendues dans le domaine des bourses sont sujettes à réclamation auprès de la Commission des subsides de formation.
 3
 Les décisions rendues sur réclamation ainsi que celles qui sont prises par la
 Direction ou le Conseil d'Etat sont sujettes à recours conformément au code
 de procédure et de juridiction administrative.
-2
-
 Art. 38
 Durée de validité
 1
@@ -653,6 +655,8 @@ Elément touché
 26.01.2021
 26.01.2021
 28.06.2021
+17.08.2021
+17.08.2021
 
 Acte
 Art. 17 al. 1
@@ -667,6 +671,8 @@ Art. 23 al. 1, a)
 Art. 23 al. 1, b)
 Art. 23 al. 2
 Art. 25 al. 4
+Art. 23 al. 1, a)
+Art. 23 al. 2
 
 Type de
 modification
@@ -681,6 +687,8 @@ introduit
 modifié
 introduit
 introduit
+modifié
+modifié
 modifié
 modifié
 
@@ -699,6 +707,8 @@ vigueur
 26.01.2021
 26.01.2021
 01.07.2021
+17.08.2021
+17.08.2021
 
 Source (ROF depuis 2002)
 
@@ -714,8 +724,10 @@ vigueur
 26.01.2021
 26.01.2021
 26.01.2021
+17.08.2021
 26.01.2021
 26.01.2021
+17.08.2021
 01.07.2021
 
 Source (ROF depuis 2002)
@@ -733,6 +745,8 @@ Source (ROF depuis 2002)
 2021_009
 2021_009
 2021_083
+2021_091
+2021_091
 
 Tableau des modifications – Par article
 Elément touché
@@ -746,7 +760,9 @@ Art. 22a
 Art. 22b
 Art. 23 al. 1
 Art. 23 al. 1, a)
+Art. 23 al. 1, a)
 Art. 23 al. 1, b)
+Art. 23 al. 2
 Art. 23 al. 2
 Art. 25 al. 4
 
@@ -762,7 +778,9 @@ introduit
 introduit
 modifié
 introduit
+modifié
 introduit
+modifié
 modifié
 modifié
 
@@ -777,8 +795,10 @@ Adoption
 26.01.2021
 26.01.2021
 26.01.2021
+17.08.2021
 26.01.2021
 26.01.2021
+17.08.2021
 28.06.2021
 
 15
@@ -793,6 +813,8 @@ Adoption
 2021_009
 2021_009
 2021_009
+2021_091
 2021_009
 2021_009
+2021_091
 2021_083
