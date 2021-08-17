@@ -4,8 +4,8 @@ sr: "946.231.143.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/15"
 title: "Ordonnance du 11 novembre 2015 instituant des mesures à l'encontre de la République islamique d'Iran"
 lang: "fr"
-version: "2021-04-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20210428/fr/xml/fedlex-data-admin-ch-eli-cc-2016-15-20210428-fr-xml-1.xml"
+version: "2021-08-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20210818/fr/xml/fedlex-data-admin-ch-eli-cc-2016-15-20210818-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance<br>instituant des mesures à l’encontre de la République islamique d’Iran
 
-du 11 novembre 2015 (Etat le 28 avril 2021)
+du 11 novembre 2015 (Etat le 18 août 2021)
 
 Le Conseil fédéral suisse,
 
@@ -480,21 +480,21 @@ Annexe 5
 
 **Remarque**
 
-1. La présente annexe correspond aux listes des personnes physiques, entreprises et entités désignées par le Conseil de sécurité des Nations Unies[^30].
+1. La présente annexe correspond aux listes des personnes physiques, entreprises et entités désignées par le Conseil de sécurité des Nations Unies*[^30]*.
 
-2. En règle générale, les listes sont saisies par le SECO dans la banque de données SESAM (SECO Sanctions Management) le jour ouvré qui suit leur communication par les Nations Unies[^31].
+2. En règle générale, les listes sont saisies par le SECO dans la banque de données SESAM (SECO Sanctions Management) le jour ouvré qui suit leur communication par les Nations Unies*[^31]*.
 
 Annexe 6
 
 (art. 7, al. 1, 10, al. 1 et 3, et 11, let. b)
 
-# Personnes physiques visées par les sanctions financières et par l’interdiction d’entrée et de transit, et entreprises et entités visées par les sanctions financières
+# Personnes physiques visées par les sanctions financières et par l’interdiction d’entrée et de transit, et entreprises et entités visées par les sanctions financières[^32]
 
 Annexe 7
 
 (art. 7, al. 1, et 11, let. b)
 
-# Personnes physiques visées par les sanctions financières
+# Personnes physiques visées par les sanctions financières[^33]
 
 [^1]: RS 946.231
 [^2]: Erratum du 25 août 2020 (RO 2020 3607).
@@ -513,12 +513,12 @@ Annexe 7
 [^15]: Le texte du Plan d’action global commun figure à l’annexe A de la résolution 2231 (2015) du Conseil de sécurité des Nations Unies. Les textes des résolutions du Conseil de sécurité sont accessibles en ligne en versions française et anglaise à l’adresse: www.un.org > Paix et sécurité > Conseil de sécurité > Documents > Résolutions.
 [^16]: Les textes des résolutions du Conseil de sécurité des Nations Unies sont accessibles en ligne en versions française et anglaise à l’adresse: www.un.org > Notre action > Paix et sécurité > Conseil de sécurité > Documents > Résolutions.
 [^17]: Le texte du Plan d’action global commun figure à l’annexe A de la résolution 2231 (2015) du Conseil de sécurité des Nations Unies. Les textes des résolutions du Conseil de sécurité sont accessibles en ligne en versions française et anglaise à l’adresse: www.un.org > Paix et sécurité > Conseil de sécurité > Documents > Résolutions.
-[^18]: [RO 2011 383, 2012 3869, 2013 255 ch. I 15 955 2155 3285 5499,2014 30553365 4697, 2015 1369 2727 2843]
-[^19]: [RO 2007 403, 2008 1821 4101, 2010 2879 3569]
+[^18]: [RO 2011 383; 2012 3869; 2013 255 ch. I 15, 955, 2155, 3285, 5499;2014 3055,3365, 4697; 2015 1369, 2727, 2843]
+[^19]: [RO 2007 403; 2008 1821, 4101; 2010 2879, 3569]
 [^20]: Nouvelle teneur selon le ch. I 12 de l’O du 4 mars 2016 sur la reprise automatique des listes de sanctions du Conseil de sécurité des Nations Unies, en vigueur depuis le 4 mars 2016 (RO 2016 671).
 [^21]: Nouvelle teneur selon le ch. I 12 de l’O du 4 mars 2016 sur la reprise automatique des listes de sanctions du Conseil de sécurité des Nations Unies, en vigueur depuis le 4 mars 2016 (RO 2016 671).
 [^22]: Introduit par le ch. I 12 de l’O du 4 mars 2016 sur la reprise automatique des listes de sanctions du Conseil de sécurité des Nations Unies, en vigueur depuis le 4 mars 2016 (RO 2016 671).
-[^23]: [RO 2011 383, 2012 3869, 2013 255 ch. I 15 955 2155 3285 5499,2014 30553365 4697,2015 1369 2727 2843]
+[^23]: [RO 2011 383; 2012 3869; 2013 255 ch. I 15, 955, 2155, 3285, 5499;2014 3055,3365, 4697;2015 1369, 2727, 2843]
 [^24]: RS 946.202.1
 [^25]: RS 514.511
 [^26]: RS 732.11
@@ -527,3 +527,5 @@ Annexe 7
 [^29]: RS 946.202.1. L’annexe 3 peut être consultée sur le site du SECO: www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Produits industriels et biens militaires spécifiques > Bases légales et listes des biens.
 [^30]: La liste peut être consultée Internet, à l’adresse suivante: www.un.org/fr/sc > 2231 (2015) > Liste établie en application de la résolution 2231 (2015).
 [^31]: La banque de données SESAM est librement accessible Internet: www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Sanctions / Embargos. Une version imprimée de la liste peut être commandée auprès du SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne.
+[^32]: Cette annexe n’est pas publiée au RO. Le texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consultée sur www.seco.admin.ch > Economie extérieure et Coopération économique > Relations économiques > Contrôles à l’exportation et sanctions > Sanctions/Embargos > Sanctions de la Suisse.
+[^33]: Cette annexe n’est pas publiée au RO. Le texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur www.seco.admin.ch > Economie extérieure et Coopération économique > Relations économiques > Contrôles à l’exportation et sanctions > Sanctions/Embargos > Sanctions de la Suisse.

@@ -4,8 +4,8 @@ sr: "946.231.143.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/15"
 title: "Ordinanza dell' 11 novembre 2015 che istituisce provvedimenti nei confronti della Repubblica Islamica dell'Iran"
 lang: "it"
-version: "2021-04-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20210428/it/xml/fedlex-data-admin-ch-eli-cc-2016-15-20210428-it-xml-1.xml"
+version: "2021-08-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20210818/it/xml/fedlex-data-admin-ch-eli-cc-2016-15-20210818-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>che istituisce provvedimenti nei confronti della<br>Repubblica Islamica dell’Iran
 
-dell’11 novembre 2015 (Stato 28 aprile 2021)
+dell’11 novembre 2015 (Stato 18 agosto 2021) (Stato 18 agosto 2021)
 
 Il Consiglio federale svizzero,
 
@@ -489,13 +489,13 @@ Allegato 6
 
 (art. 7 cpv. 1, 10 cpv. 1 e 3, 11 lett. b)
 
-# Persone fisiche interessate dalle sanzioni finanziarie e dal divieto di ingresso e di transito nonché imprese e organizzazioni interessate dalle sanzioni finanziarie
+# Persone fisiche interessate dalle sanzioni finanziarie e dal divieto di ingresso e di transito nonché imprese e organizzazioni interessate dalle sanzioni finanziarie[^32]
 
 Allegato 7
 
 (art. 7 cpv. 1 e 11 lett. b)
 
-# Persone fisiche interessate dalle sanzioni finanziarie
+# Persone fisiche interessate dalle sanzioni finanziarie[^33]
 
 [^1]: RS 946.231
 [^2]: Correzione del 25 ago. 2020 (RU 2020 3607).
@@ -514,12 +514,12 @@ Allegato 7
 [^15]: Il testo del piano d’azione congiunto globale è contenuto nell’allegato A della risoluzione dell’ONU 2231 (2015). I testi delle risoluzioni del Consiglio di sicurezza delle Nazioni Unite sono consultabili in francese e in inglese al seguente indirizzo Internet: www.un.org > Peace and Security > Security Council > Documents > Resolutions.
 [^16]: I testi delle risoluzioni del Consiglio di sicurezza delle Nazioni Unite sono consultabili in francese e in inglese al seguente indirizzo Internet: www.un.org > Peace and Security > Security Council > Documents > Resolutions.
 [^17]: Il testo del piano d’azione congiunto globale è contenuto nell’allegato A della risoluzione dell’ONU 2231 (2015). I testi delle risoluzioni del Consiglio di sicurezza delle Nazioni Unite sono consultabili in francese e in inglese al seguente indirizzo Internet: www.un.org > Peace and Security > Security Council > Documents > Resolutions.
-[^18]: [RU 2011 383, 2012 3869, 2013 255 n. I 1 955 2155 3285 5499,2014 30553365 4697,2015 1369 2727 2843]
-[^19]: [RU 2007 403, 2008 1821 4101, 2010 2879 3569]
+[^18]: [RU 2011 383; 2012 3869; 2013 255 n. I 1, 955, 2155, 3285, 5499;2014 3055,3365, 4697;2015 1369, 2727, 2843]
+[^19]: [RU 2007 403; 2008 1821, 4101; 2010 2879, 3569]
 [^20]: Nuovo testo giusta il n. I 12 dell’O del 4 mar. 2016 sul recepimento automatico delle liste di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016 (RU 2016 671).
 [^21]: Nuovo testo giusta il n. I 12 dell’O del 4 mar. 2016 sul recepimento automatico delle liste di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016 (RU 2016 671).
 [^22]: Introdotto dal n. I 12 dell’O del 4 mar. 2016 sul recepimento automatico delle liste di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016 (RU 2016 671).
-[^23]: [RU 2011 383, 2012 3869, 2013 255 n. I 1 955 2155 3285 5499,2014 30553365 4697,2015 1369 2727 2843]
+[^23]: [RU 2011 383; 2012 3869; 2013 255 n. I 1, 955, 2155, 3285, 5499;2014 3055,3365, 4697;2015 1369, 2727, 2843]
 [^24]: RS 946.202.1
 [^25]: RS 514.511
 [^26]: RS 732.11
@@ -528,3 +528,5 @@ Allegato 7
 [^29]: RS 946.202.1. L’all. 3 OBDI può essere consultato sul seguente indirizzo Internet: www.seco.admin.ch > Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Prodotti industriali e beni militari speciali > Legge e elenchi dei beni.
 [^30]: La lista è consultabile ai seguenti indirizzi Internet: www.un.org/en/sc/ > 2231 (2015) > 2231 list.
 [^31]: La banca dati SESAM è liberamente accessibile su Internet: www.seco.admin.ch > Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Sanzioni / Embarghi. È possibile ordinare la lista in formato cartaceo a: SECO, settore Sanzioni, Holzikofenweg 36, 3003 Berna.
+[^32]: Non pubblicato nella RU. È possibile ordinare il contenuto dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Politica esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni/Embarghi > Sanzioni della Svizzera.
+[^33]: È possibile ordinare il contenuto dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Politica esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni/Embarghi > Sanzioni della Svizzera.
