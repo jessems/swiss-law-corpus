@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "916.120.1"
 title: "Arrêté concernant l'appellation d'origine contrôlée des vins de Neuchâtel"
 lang: "fr"
-version: "2020-08-01"
-source: "https://www.lexfind.ch/tolv/190947/fr"
+version: "2021-08-18"
+source: "https://www.lexfind.ch/tolv/213451/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11510"
 format: "pdf"
 ---
@@ -19,15 +19,15 @@ concernant l'appellation d'origine contrôlée des vins de
 Neuchâtel
 
 État au
-1er août 2020
+18 août 2021
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu l’ordonnance sur la viticulture et l'importation de vin (ordonnance sur le vin),
 du 14 novembre 20071) ;
 vu l’ordonnance du DFI sur les boissons alcooliques, du 29 novembre 20132) ;
 vu la loi sur la promotion de l'agriculture (LPAgr), du 28 janvier 20093) ;
-vu le règlement d'exécution de la loi sur la promotion de l'agriculture
-(RELPAgr), du 22 juin 20094) ;
+vu le règlement d'exécution de la loi sur la promotion de l'agriculture (RELPAgr),
+du 22 juin 20094) ;
 vu la demande de l’interprofession viti-vinicole neuchâteloise ;
 sur la proposition du conseiller d'État, chef du Département du développement
 territorial et de l'environnement,
@@ -39,8 +39,8 @@ qualité, le présent arrêté règle le droit à l'appellation d’origine cont
 
 Principe
 
-Art. 2 Pour bénéficier de l'AOC Neuchâtel, les vins doivent être conformes
-aux règles fixées dans le présent arrêté.
+Art. 2 Pour bénéficier de l'AOC Neuchâtel, les vins doivent être conformes aux
+règles fixées dans le présent arrêté.
 
 Classification
 
@@ -125,21 +125,21 @@ c) pour le secteur géographique :
 Champréveyres
 3
 
-Les limites de l'AOC Neuchâtel sont définies par les limites politiques du
-canton. Les limites des communes, localités, régions et secteur géographique
-sont définies sur des plans déposés au service de l’agriculture.
+Les limites de l'AOC Neuchâtel sont définies par les limites politiques du canton.
+Les limites des communes, localités, régions et secteur géographique sont
+définies sur des plans déposés au service de l’agriculture.
 Dénominations
 cadastrales
 
-Art. 5 L'étiquetage d'un vin peut porter un nom cadastral si ce vin est issu à
-95 pourcent de la récolte de parcelles cadastrées sous ce nom.
+Art. 5 L'étiquetage d'un vin peut porter un nom cadastral si ce vin est issu à 95
+pourcent de la récolte de parcelles cadastrées sous ce nom.
 
 Indication de
 cépage
 
-Art. 6 1Les vins AOC, à l'exception des vins élaborés à partir de Chasselas
-ou de Pinot noir et des vins mousseux, doivent mentionner le nom du cépage
-sur l'étiquette.
+Art. 6 1Les vins AOC, à l'exception des vins élaborés à partir de Chasselas ou
+de Pinot noir et des vins mousseux, doivent mentionner le nom du cépage sur
+l'étiquette.
 Les vins d’assemblage, à l'exception des vins mousseux, doivent porter sur
 l'étiquette la mention "assemblage de cépages" ou la liste des cépages
 concernés dans l’ordre pondéral décroissant.
@@ -147,8 +147,8 @@ concernés dans l’ordre pondéral décroissant.
 
 Qualité
 
-Art. 7 Les teneurs minimales en sucre naturel des raisins sont fixées à
-l'annexe 2.
+Art. 7 Les teneurs minimales en sucre naturel des raisins sont fixées à l'annexe
+2.
 
 Quantités
 
@@ -161,22 +161,19 @@ service de l’agriculture.
 Vinification
 
 Art. 9 1Les vins issus d'une vendange récoltée sur le territoire du canton ont
-droit à l'AOC Neuchâtel pour autant qu'ils satisfassent aux exigences
-suivantes :
+droit à l'AOC Neuchâtel pour autant qu'ils satisfassent aux exigences suivantes :
 a) les raisins utilisés pour leur élaboration proviennent de vignes respectant la
-législation et les directives relatives au cadastre viticole et à
-l'encépagement ;
+législation et les directives relatives au cadastre viticole et à l'encépagement ;
 b) ils sont vinifiés dans le respect des pratiques et traitements œnologiques
-admis selon l’annexe 2 de l’ordonnance du DFI sur les boissons
-alcooliques ;
-c) l'utilisation des morceaux ou des copeaux de chêne n'est pas autorisée à
-des fins d’aromatisation ;
+admis selon l’annexe 2 de l’ordonnance du DFI sur les boissons alcooliques ;
+c) l'utilisation des morceaux ou des copeaux de chêne n'est pas autorisée à des
+fins d’aromatisation ;
+d) ils sont conformes aux exigences analytiques fixées par le droit fédéral et les
+annexes 4 et 5 ;
 
 2
 
 916.120.1
-d) ils sont conformes aux exigences analytiques fixées par le droit fédéral et
-les annexes 4 et 5 ;
 e) ils n'ont pas été déclassés par la commission de dégustation des vins
 d'appellation d'origine contrôlée.
 2
@@ -191,15 +188,13 @@ Le vin non filtré est défini à l'annexe 7.
 Coupage des vins
 AOC
 
-Art. 10 1Le coupage des vins blancs et rouges, à l'exception du Pinot noir,
-n'est autorisé qu'avec des raisins, moûts ou vins de même cépage et même
-catégorie.
+Art. 10 1Le coupage des vins blancs et rouges, à l'exception du Pinot noir, n'est
+autorisé qu'avec des raisins, moûts ou vins de même cépage et même catégorie.
 2
 
-Le coupage du Pinot noir n'est autorisé qu'avec des raisins, moûts ou vins
-issus du même cépage et des raisins, moûts ou vins issus des cépages
-mentionnés à l'annexe 6, lettre a, provenant exclusivement du vignoble
-neuchâtelois.
+Le coupage du Pinot noir n'est autorisé qu'avec des raisins, moûts ou vins issus
+du même cépage et des raisins, moûts ou vins issus des cépages mentionnés
+à l'annexe 6, lettre a, provenant exclusivement du vignoble neuchâtelois.
 Assemblage des
 vins AOC
 
@@ -207,9 +202,9 @@ Art. 11 1L'assemblage de cépages consiste à mélanger des raisins, moûts ou
 vins de même couleur et de même appellation.
 2
 
-Pour tous les vins, avec ou sans mention de cépage, à l'exception du Pinot
-noir et des vins d'assemblage, l'assemblage ne peut dépasser 10 pourcent
-d'autres cépages.
+Pour tous les vins, avec ou sans mention de cépage, à l'exception du Pinot noir
+et des vins d'assemblage, l'assemblage ne peut dépasser 10 pourcent d'autres
+cépages.
 3
 
 Pour le Pinot noir, seuls peuvent être utilisés les cépages mentionnés à
@@ -226,9 +221,9 @@ Art. 13 1La mention "château" s'applique à la récolte d'une ou plusieurs
 parcelles voisines, formant une unité d'exploitation homogène, faisant partie de
 la propriété comprenant un bâtiment historiquement ou traditionnellement
 désigné comme château. Elle peut également être utilisée pour des vignes qui
-ont fait partie de l'exploitation d'un bâtiment historiquement ou
-traditionnellement désigné comme château. La mention "château" doit être
-associée au nom historique ou traditionnel du bâtiment considéré.
+ont fait partie de l'exploitation d'un bâtiment historiquement ou traditionnellement
+désigné comme château. La mention "château" doit être associée au nom
+historique ou traditionnel du bâtiment considéré.
 2
 
 Un vin AOC peut porter la mention "sélection de grains nobles" s'il est élaboré
@@ -237,9 +232,9 @@ sucre doit être de 27,0°Brix (114,9°Oe). Tout enrichissement ou concentration
 est interdit.
 3
 
-Un vin AOC peut porter la mention "vendange tardive" s'il est élaboré avec
-des raisins récoltés vingt jours après la date de levée des bans. La teneur
-naturelle minimale en sucre doit être de 26,0°Brix (110,2°Oe).
+Un vin AOC peut porter la mention "vendange tardive" s'il est élaboré avec des
+raisins récoltés vingt jours après la date de levée des bans. La teneur naturelle
+minimale en sucre doit être de 26,0°Brix (110,2°Oe).
 4
 
 Un vin AOC peut porter la mention "sélection" s'il est élaboré avec des raisins
@@ -251,15 +246,15 @@ Grand Cru
 
 Art. 14 1La dénomination Grand cru est réglée par un règlement spécifique
 édicté par l'interprofession viti-vinicole neuchâteloise (IVN).
+2
+
+Seuls les vins tranquilles d'AOC Neuchâtel élaborés exclusivement avec les
+cépages Chardonnay, Chasselas et Pinot noir (vinifié en rouge) peuvent utiliser
+la dénomination Grand cru.
 
 3
 
 916.120.1
-2
-
-Seuls les vins tranquilles d'AOC Neuchâtel élaborés exclusivement avec les
-cépages Chardonnay, Chasselas et Pinot noir (vinifié en rouge) peuvent
-utiliser la dénomination Grand cru.
 3
 
 Toute autre désignation de qualité (1er Cru, 1er Grand cru, Grand cru classé,
@@ -284,8 +279,8 @@ b) en cas de refus de la part de l'encavage du prélèvement AOC.
 Abrogation
 
 Art. 16 Sont abrogés :
-a) l'arrêté concernant les appellations d'origine contrôlée des vins de
-Neuchâtel, du 15 septembre 20105) ;
+a) l'arrêté concernant les appellations d'origine contrôlée des vins de Neuchâtel,
+du 15 septembre 20105) ;
 b) l'arrêté concernant la définition du vin non filtré de Neuchâtel, du
 30 novembre 2009 ;
 c) l'arrêté fixant les degrés limites de la vendange, du 23 juin 20086) ;
@@ -295,8 +290,8 @@ neuchâteloise, du 4 juillet 20077).
 
 Application
 
-Art. 17 1Le Département du développement territorial et de l'environnement
-est chargé de l’exécution du présent arrêté.
+Art. 17 1Le Département du développement territorial et de l'environnement est
+chargé de l’exécution du présent arrêté.
 2
 
 Il est compétent pour procéder aux modifications des annexes au présent
@@ -329,8 +324,8 @@ FO 2007 N° 50
 ANNEXES
 Annexe 1
 (art. 3)
-Cépages permettant l'élaboration des vins tranquilles et mousseux,
-d'AOC Neuchâtel
+Cépages permettant l'élaboration des vins tranquilles et mousseux, d'AOC
+Neuchâtel
 a) cépages blancs :
 –
 –
@@ -453,18 +448,18 @@ Pinot noir
 Sauvignon
 Viognier
 
-0,9
-0,9
-0,9
-0,9
-0,9
-0,9
-0,9
-0,9
-0,9
 0,8
 0,9
+0,8
+0,8
+0,8
+0,8
 0,9
+0,8
+0,8
+0,8
+0,8
+0,8
 
 b) Pour les vins mousseux, la limitation de production est fixée pour tous les
 cépages à 1,0 kg/m2, pour autant que les parcelles destinées à cette
@@ -473,7 +468,8 @@ juillet.
 
 8)
 
-Teneur selon A du 18 août 2020 (FO 2020 N° 34) avec effet rétroactif au 1er août 2020
+Teneur selon A du 18 août 2020 (FO 2020 N° 34) avec effet rétroactif au 1 er août 2020 et A du
+18 août 2021 (FO 2021 N° 33) avec effet immédiat
 
 7
 
@@ -490,9 +486,9 @@ de sucre résiduel ne peut dépasser 400 mg/l.
 Annexe 5
 (art. 9)
 Teneur en acidité volatile
-La teneur en acidité volatile des vins tranquilles contenant plus de 45 g/l de
-sucre résiduel ne peut dépasser 30 milliéquivalents par litre, soit 1,8 g/l
-exprimés en acide acétique.
+La teneur en acidité volatile des vins tranquilles contenant plus de 45 g/l de sucre
+résiduel ne peut dépasser 30 milliéquivalents par litre, soit 1,8 g/l exprimés en
+acide acétique.
 
 9
 
