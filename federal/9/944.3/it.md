@@ -4,8 +4,8 @@ sr: "944.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/3152_3152_3152"
 title: "Legge federale del 18 giugno 1993 concernente i viaggi «tutto compreso»"
 lang: "it"
-version: "1994-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3152_3152_3152/19940701/it/xml/fedlex-data-admin-ch-eli-cc-1993-3152_3152_3152-19940701-it-xml-1.xml"
+version: "2021-08-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3152_3152_3152/20210820/it/xml/fedlex-data-admin-ch-eli-cc-1993-3152_3152_3152-20210820-it-xml-7.xml"
 format: "akn"
 ---
 
@@ -13,11 +13,11 @@ format: "akn"
 
 Legge federale<br>concernente i viaggi «tutto compreso»
 
-del 18 giugno 1993 (Stato 1° luglio 1994)
+del 18 giugno 1993 (Stato 20 agosto 2021)
 
 L’Assemblea federale della Confederazione Svizzera,
 
-visti gli articoli 31<sup>sexies</sup> e 64 della Costituzione federale[^1]; <br>visto il messaggio del Consiglio federale del 24 febbraio 1993[^2],
+visti gli articoli 31<sup>sexies</sup> e 64 della Costituzione federale[^1];<br>visto il messaggio del Consiglio federale del 24 febbraio 1993[^2],
 
 decreta:
 
@@ -182,7 +182,7 @@ Se, dopo la partenza, non è fornita una parte essenziale delle prestazioni conv
 - a. predisporre soluzioni alternative affinché il viaggio «tutto compreso» possa essere continuato;
 - b. risarcire al consumatore eventuali danni; l’importo risarcito è la differenza tra il prezzo delle prestazioni previste e quello delle prestazioni fornite.
 
-<sup>2</sup> Se sono possibili alternative o se il consumatore non le accetta per validi motivi, l’organizzatore deve adoperarsi per fornirgli un mezzo di trasporto equivalente per il ritorno al luogo di partenza o ad altro luogo convenuto. Inoltre l’organizzatore è tenuto a risarcirgli il danno.
+<sup>2</sup> Se non sono possibili alternative o se il consumatore non le accetta per validi motivi, l’organizzatore deve adoperarsi per fornirgli un mezzo di trasporto equivalente per il ritorno al luogo di partenza o ad altro luogo convenuto.[^3] Inoltre l’organizzatore è tenuto a risarcirgli il danno.
 
 <sup>3</sup> I provvedimenti di cui nel presente articolo non danno diritto ad alcun supplemento di prezzo.
 
@@ -244,8 +244,9 @@ Non si può derogare alle disposizioni della presente legge a detrimento del con
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° luglio 1994[^3]
+Data dell’entrata in vigore: 1° luglio 1994[^4]
 
 [^1]: RS 101
 [^2]: FF 1993 I 609
-[^3]: DCF del 30 nov. 1993
+[^3]: Correzione della Commissione di redazione dell’AF del 20 ago. 2021 (RU 2021 496).
+[^4]: DCF del 30 nov. 1993
