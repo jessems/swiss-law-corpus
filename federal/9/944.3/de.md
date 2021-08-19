@@ -4,8 +4,8 @@ sr: "944.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/3152_3152_3152"
 title: "Bundesgesetz vom 18. Juni 1993 über Pauschalreisen"
 lang: "de"
-version: "1994-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3152_3152_3152/19940701/de/xml/fedlex-data-admin-ch-eli-cc-1993-3152_3152_3152-19940701-de-xml-1.xml"
+version: "2021-08-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3152_3152_3152/20210820/de/xml/fedlex-data-admin-ch-eli-cc-1993-3152_3152_3152-20210820-de-xml-7.xml"
 format: "akn"
 ---
 
@@ -13,11 +13,11 @@ format: "akn"
 
 Bundesgesetz<br>über Pauschalreisen
 
-vom 18. Juni 1993 (Stand am 1. Juli 1994)
+vom 18. Juni 1993 (Stand am 20. August 2021)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
-gestützt auf die Artikel 31<sup>sexies</sup> und 64 der Bundesverfassung[^1],<br>nach Einsicht in die Botschaft des Bundesrates vom 24. Februar 1993[^2],
+gestützt auf die Artikel 31<sup>sexies</sup> und 64 der Bundesverfassung[^1], <br>nach Einsicht in die Botschaft des Bundesrates vom 24. Februar 1993[^2],
 
 beschliesst:
 
@@ -182,7 +182,7 @@ Wird nach der Abreise ein erheblicher Teil der vereinbarten Leistungen nicht erb
 - a. angemessene Vorkehrungen zu treffen, damit die Pauschalreise weiter durchgeführt werden kann;
 - b. den dem Konsumenten daraus entstandenen Schaden zu ersetzen; die Höhe des Schadenersatzes entspricht dem Unterschied zwischen dem Preis der vorgesehenen und jenem der erbrachten Dienstleistungen.
 
-<sup>2</sup> Können diese Vorkehrungen nicht getroffen werden oder lehnt sie der Konsument aus wichtigen Gründen ab, so hat der Veranstalter für eine gleichwertige Beförderungsmöglichkeit zu sorgen, mit welcher der Konsument zum Ort der Abreise zurückkehren oder an einen anderen mit ihm vereinbarten Ort reisen kann. Ausserdem hat er den dem Konsumenten daraus entstandenen Schaden zu ersetzen.
+<sup>2</sup> Können diese Vorkehrungen nicht getroffen werden oder lehnt sie der Konsument aus wichtigen Gründen ab, so hat der Veranstalter für eine gleichwertige Beförderungsmöglichkeit zu sorgen, mit welcher der Konsument zum Ort der Abreise zurückkehren oder an einen anderen mit ihm vereinbarten Ort reisen kann.[^6] Ausserdem hat er den dem Konsumenten daraus entstandenen Schaden zu ersetzen.
 
 <sup>3</sup> Die Massnahmen dieses Artikels begründen keinen Preisaufschlag.
 
@@ -244,11 +244,12 @@ Von den Bestimmungen dieses Gesetzes kann zuungunsten des Konsumenten nur dort a
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Juli 1994[^6]
+Datum des Inkrafttretens: 1. Juli 1994[^7]
 
 [^1]: SR 101
 [^2]: BBl 1993 I 805
 [^3]: Da die durchgehende Verwendung von Paarformen die Lesbarkeit des vorliegenden Erlasses erschwert, wird im folgenden die männliche Personenbezeichnung als Ausdruck gewählt, der sich auf Personen beider Geschlechter bezieht.
 [^4]: Da die durchgehende Verwendung von Paarformen die Lesbarkeit des vorliegenden Erlasses erschwert, wird im folgenden die männliche Personenbezeichnung als Ausdruck gewählt, der sich auf Personen beider Geschlechter bezieht.
 [^5]: Da die durchgehende Verwendung von Paarformen die Lesbarkeit des vorliegenden Erlasses erschwert, wird im folgenden die männliche Personenbezeichnung als Ausdruck gewählt, der sich auf Personen beider Geschlechter bezieht.
-[^6]: BRB vom 30. Nov. 1993
+[^6]: Die Berichtigung der RedK der BVers vom 20. Aug. 2021 betrifft nur den italienischen Text (AS 2021 496).
+[^7]: BRB vom 30. Nov. 1993
