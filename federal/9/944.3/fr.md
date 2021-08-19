@@ -4,8 +4,8 @@ sr: "944.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/3152_3152_3152"
 title: "Loi fédérale du 18 juin 1993 sur les voyages à forfait"
 lang: "fr"
-version: "1994-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3152_3152_3152/19940701/fr/xml/fedlex-data-admin-ch-eli-cc-1993-3152_3152_3152-19940701-fr-xml-1.xml"
+version: "2021-08-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3152_3152_3152/20210820/fr/xml/fedlex-data-admin-ch-eli-cc-1993-3152_3152_3152-20210820-fr-xml-7.xml"
 format: "akn"
 ---
 
@@ -13,11 +13,11 @@ format: "akn"
 
 Loi fédérale<br>sur les voyages à forfait
 
-du 18 juin 1993 (Etat le 1<sup>er</sup> juillet 1994)
+du 18 juin 1993 (État le 20 août 2021)
 
 L’Assemblée fédérale de la Confédération suisse,
 
-vu les articles 31<sup>sexies</sup> et 64 de la constitution fédérale[^1]; <br>vu le message du Conseil fédéral du 24 février 1993[^2],
+vu les articles 31<sup>sexies</sup> et 64 de la constitution fédérale[^1];<br>vu le message du Conseil fédéral du 24 février 1993[^2],
 
 arrête:
 
@@ -182,7 +182,7 @@ Lorsque, après le départ du consommateur, une part importante des prestations 
 - a. prendre d’autres dispositions appropriées pour la continuation du voyage à forfait et
 - b. réparer le dommage subi par le consommateur à concurrence de la différence entre le prix des prestations prévues et celles effectivement fournies.
 
-<sup>2</sup> Lorsqu’il n’est pas possible de prendre les arrangements prévus au 1<sup>er</sup> alinéa ou que le consommateur les refuse pour de justes motifs, l’organisateur doit, le cas échéant, s’efforcer de fournir au consommateur un moyen de transport équivalent qui ramènera celui-ci au lieu de départ ou à un autre lieu de retour convenu, et réparer le dommage qu’il a subi.
+<sup>2</sup> Lorsqu’il n’est pas possible de prendre les arrangements prévus au 1<sup>er</sup> alinéa ou que le consommateur les refuse pour de justes motifs, l’organisateur doit, le cas échéant, s’efforcer de fournir au consommateur un moyen de transport équivalent qui ramènera celui-ci au lieu de départ ou à un autre lieu de retour convenu, et réparer le dommage qu’il a subi.[^3]
 
 <sup>3</sup> Les mesures prévues aux 1<sup>er</sup> et 2<sup>e</sup> alinéas ne donnent lieu à aucun supplément de prix.
 
@@ -226,7 +226,7 @@ L’organisateur et le détaillant ne sont pas responsables envers le consommate
 
 <sup>1</sup> L’organisateur ou le détaillant partie au contrat doit garantir le remboursement des montants payés et le rapatriement du consommateur en cas d’insolvabilité ou de faillite.
 
-<sup>2</sup> Il doit apporter la preuve de cette garantie à la demande du consommateur. A défaut, le consommateur peut résilier le contrat.
+<sup>2</sup> Il doit apporter la preuve de cette garantie à la demande du consommateur. À défaut, le consommateur peut résilier le contrat.
 
 <sup>3</sup> Le consommateur doit communiquer par écrit la résiliation à l’organisateur ou au détaillant avant la date du départ.
 
@@ -244,8 +244,9 @@ Il ne peut être dérogé aux dispositions de la présente loi au détriment du 
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> juillet 1994[^3]
+Date de l’entrée en vigueur: 1<sup>er</sup> juillet 1994[^4]
 
 [^1]: RS 101
 [^2]: FF 1993 I 757
-[^3]: ACF du 30 nov. 1993
+[^3]: Erratum de la CdR de l’Ass. féd. du 20 août 2021, ne concerne que le texte italien (RO 2021 496).
+[^4]: ACF du 30 nov. 1993
