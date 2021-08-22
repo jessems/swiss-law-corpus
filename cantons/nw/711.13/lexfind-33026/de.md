@@ -3,109 +3,92 @@ jurisdiction: "NW"
 number: "711.13"
 title: "Verordnung zur Bekämpfung der Verbreitung des Coronavirus"
 lang: "de"
-version: "2021-06-28"
-source: "https://www.lexfind.ch/tolv/207374/de"
+version: "2021-08-23"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/711.13/versions/576/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33026"
-format: "pdf"
+format: "lexwork"
 ---
 
 711.13
-Verordnung
-zur Bekämpfung der Verbreitung des Coronavirus
+
+Verordnung<br>zur Bekämpfung der Verbreitung des Coronavirus
+
 (Kantonale Covid-19-Verordnung)
-vom 3. November 20201
 
-Der R e g ier u ngs r a t v on N i d wa ld e n,
-gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 40
-des Bundesgesetzes vom 28. September 2012 über die Bekämpfung
-übertragbarer Krankheiten des Menschen (Epidemiengesetz, EpG)2,
-Art. 8 der Verordnung vom 19. Juni 2020 über Massnahmen in der besonderen Lage zur Bekämpfung der Covid-19-Epidemie (Covid-19-Verordnung besondere Lage)3 und Art. 74 Ziff. 3 des Gesetzes vom
-30. Mai 2007 zur Erhaltung und Förderung der Gesundheit (Gesundheitsgesetz, GesG)4,
-bes c h l ies s t:
-§1
+vom 03.11.2020 (Stand 23.08.2021)
 
-Gegenstand, Zweck
+Der Regierungsrat von Nidwalden,
 
-1 Diese Verordnung ordnet zusätzliche Massnahmen an gegenüber der
-Bevölkerung und bestimmten Personengruppen zur Bekämpfung der Covid-19-Epidemie.
-2 Die Massnahmen dienen dazu, die Verbreitung des Coronavirus (Covid-19) zu bekämpfen und Übertragungsketten zu unterbrechen.
+gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 40 des Bundesgesetzes vom 28. September 2012 über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz, EpG)[^1], Art. 8 der Verordnung vom 19. Juni 2020 über Massnahmen in der besonderen Lage zur Bekämpfung der Covid-19-Epidemie (Covid-19-Verordnung besondere Lage)[^2] und Art. 74 Ziff. 3 des Gesetzes vom 30. Mai 2007 zur Erhaltung und Förderung der Gesundheit (Gesundheitsgesetz, GesG)[^3],
 
-§2
+beschliesst:
 
-Aufgehoben11
+###### § 1 Gegenstand, Zweck
 
-§ 2a
+<sup>1</sup> Diese Verordnung ordnet zusätzliche Massnahmen an gegenüber der Bevölkerung und bestimmten Personengruppen zur Bekämpfung der Covid-19-Epidemie.
 
-Aufgehoben11
+<sup>2</sup> Die Massnahmen dienen dazu, die Verbreitung des Coronavirus (Covid-19) zu bekämpfen und Übertragungsketten zu unterbrechen.
 
-§3
+###### § 2 \* Angebot der Schulen für repetitive Covid-19-Tests
 
-Aufgehoben8
+<sup>1</sup> Alle Schulen im Kanton haben ein Angebot für die repetitive Covid-19- Testung von Schülerinnen und Schülern, Lehrpersonen und weitere im Schulhaus tätigen Personen anzubieten.
 
-§4
+<sup>2</sup> Die Teilnahme an den Tests ist freiwillig.
 
-Aufgehoben10
+<sup>3</sup> Die Gesundheits- und Sozialdirektion kann gegenüber den Schulen bei Bedarf Weisungen zu den Covid-19-Tests erteilen.
 
-Stand: 28. Juni 2021
+###### § 2a–4 \* …
 
-1
+###### § 4a \* Covid-19-Impfungen durch Apothekerinnen und Apotheker
 
-711.13
-§ 4a
+<sup>1</sup> Das Amt ist für die Beauftragung der Apothekerinnen und Apotheker, die Covid-19-Impfungen durchführen dürfen, gemäss Art. 64a Abs. 2 lit. b der Verordnung über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemienverordnung, EpV)[^4] zuständig.
 
-Kantonale Covid-19-Verordnung
+<sup>2</sup> Das Amt führt eine Liste der beauftragten Apothekerinnen und Apotheker und stellt diese der Gemeinsamen Einrichtung KVG (GEKVG) zu.
 
-Covid-19-Impfungen durch Apothekerinnen und Apotheker8
+###### § 5 Evaluation
 
-1 Das Amt ist für die Beauftragung der Apothekerinnen und Apotheker,
-die Covid-19-Impfungen durchführen dürfen, gemäss Art. 64a Abs. 2 lit. b
-der Verordnung über die Bekämpfung übertragbarer Krankheiten des
-Menschen (Epidemienverordnung, EpV)9 zuständig.
-2 Das Amt führt eine Liste der beauftragten Apothekerinnen und Apotheker und stellt diese der Gemeinsamen Einrichtung KVG (GEKVG) zu.
+<sup>1</sup> Der Regierungsrat überprüft die Erforderlichkeit der Massnahmen gemäss dieser Verordnung regelmässig, mindestens alle zwei Wochen.
 
-§5
-Evaluation
-Der Regierungsrat überprüft die Erforderlichkeit der Massnahmen gemäss dieser Verordnung regelmässig, mindestens alle zwei Wochen.
-§6
-1
+###### § 6 Inkrafttreten, Publikation
 
-Inkrafttreten, Publikation
+<sup>1</sup> Diese Verordnung tritt am 4. November 2020 in Kraft.
 
-Diese Verordnung tritt am 4. November 2020 in Kraft.
+<sup>2</sup> Sie wird gemäss Art. 11 des Gesetzes über die amtlichen Publikationen (Publikationsgesetz)[^5] ausserordentlich veröffentlicht. Die ausserordentliche Veröffentlichung erfolgt insbesondere durch Abgabe einer Medienmitteilung und Bekanntmachung im Online-Verfahren.
 
-2 Sie wird gemäss Art. 11 des Gesetzes über die amtlichen Publikationen (Publikationsgesetz)5 ausserordentlich veröffentlicht. Die ausserordentliche Veröffentlichung erfolgt insbesondere durch Abgabe einer Medienmitteilung und Bekanntmachung im Online-Verfahren.
-3
-
-Die ordentliche Publikation ist sobald als möglich nachzuholen.
-
-____________________
-1
+<sup>3</sup> Die ordentliche Publikation ist sobald als möglich nachzuholen.
 
 A 2020, 2224
-SR 818.101
-3
-SR 818.101.26
-4
-NG 711.1
-5
-NG 141.1
-6
-Fassung gemäss Regierungsratsbeschluss vom 7. Dezember 2020, A 2020, 2404; in
-Kraft seit 10. Dezember 2020
-7
-Fassung gemäss Regierungsratsbeschluss vom 15. Dezember 2020, A 2021, 6; in Kraft
-seit 1. Januar 2021
-8
-Fassung gemäss Regierungsratsbeschluss vom 23. Februar 2021, A 2021, 394; in Kraft
-seit 1. März 2021
-9
-SR 818.101.1
-10
-Fassung gemäss Regierungsratsbeschluss vom 27. April 2021, A 2021, 825; in Kraft
-seit 29. April 2021
-11
-Fassung gemäss Regierungsratsbeschluss vom 25. Juni 2021, A 2021, ….; in Kraft seit
-28. Juni 2021
-2
 
-2
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 03.11.2020 | 04.11.2020 | Erlass | Erstfassung | A 2020, 2224 |
+| 07.12.2020 | 10.12.2020 | § 3 Abs. 2 | geändert | A 2020, 2404 |
+| 15.12.2020 | 01.01.2021 | § 2a | eingefügt | A 2021, 6 |
+| 23.02.2021 | 01.03.2021 | § 3 | aufgehoben | A 2021, 394 |
+| 23.02.2021 | 01.03.2021 | § 4a | eingefügt | A 2021, 394 |
+| 27.04.2021 | 29.04.2021 | § 4 | aufgehoben | A 2021, 825 |
+| 25.06.2021 | 28.06.2021 | § 2 | aufgehoben | A 2021, 1268 |
+| 25.06.2021 | 28.06.2021 | § 2a | aufgehoben | A 2021, 1268 |
+| 20.08.2021 | 23.08.2021 | § 2 | totalrevidiert | A 2021, 1572 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 03.11.2020 | 04.11.2020 | Erstfassung | A 2020, 2224 |
+| § 2 | 25.06.2021 | 28.06.2021 | aufgehoben | A 2021, 1268 |
+| § 2 | 20.08.2021 | 23.08.2021 | totalrevidiert | A 2021, 1572 |
+| § 2a | 15.12.2020 | 01.01.2021 | eingefügt | A 2021, 6 |
+| § 2a | 25.06.2021 | 28.06.2021 | aufgehoben | A 2021, 1268 |
+| § 3 | 23.02.2021 | 01.03.2021 | aufgehoben | A 2021, 394 |
+| § 3 Abs. 2 | 07.12.2020 | 10.12.2020 | geändert | A 2020, 2404 |
+| § 4 | 27.04.2021 | 29.04.2021 | aufgehoben | A 2021, 825 |
+| § 4a | 23.02.2021 | 01.03.2021 | eingefügt | A 2021, 394 |
+
+[^1]: SR 818.101
+[^2]: SR 818.101.26
+[^3]: NG 711.1
+[^4]: SR 818.101.1
+[^5]: NG 141.1
