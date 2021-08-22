@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "451.201.00"
 title: "Règlement concernant le système de thésaurisation personnelle proposé au personnel enseignant du Conservatoire neuchâtelois"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/59331/fr"
+version: "2021-08-23"
+source: "https://www.lexfind.ch/tolv/213159/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11226"
 format: "pdf"
 ---
@@ -20,8 +20,7 @@ proposé au personnel enseignant du Conservatoire
 neuchâtelois1)
 
 Etat au
-er
-1 août 2013
+23 août 2021
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le Conservatoire neuchâtelois, du 27 juin 19952),
@@ -64,20 +63,13 @@ différée à la demande de celui ou de celle qui l'a accomplie;
 1)
 
 Teneur selon A du 19 décembre 2007 (FO 2007 N° 97) avec effet rétroactif au 27 août 2007
-o
-FO 2003 N 30
-2)
-FO 1995 N° 60; actuellement L du 27 juin 2006 (RSN 451.20)
-3)
-FO 1996 N° 50; actuellement R du 19 décembre 2007 (RSN 451.200.1 et RSN 451.200.5)
-4)
-FO 1996 N° 50; actuellement A du 19 décembre 2007 (RSN 451.201.0)
-5)
-Teneur selon A du 19 décembre 2007 (FO 2007 N° 97) avec effet rétroactif au 27 août 2007
-6)
-Teneur selon A du 19 décembre 2007 (FO 2007 N° 97) avec effet rétroactif au 27 août 2007
-7)
-Teneur selon A du 19 décembre 2007 (FO 2007 N° 97) avec effet rétroactif au 27 août 2007
+FO 2003 No 30
+2) FO 1995 N° 60; actuellement L du 27 juin 2006 (RSN 451.20)
+3) FO 1996 N° 50; actuellement R du 19 décembre 2007 (RSN 451.200.1 et RSN 451.200.5)
+4) FO 1996 N° 50; actuellement A du 19 décembre 2007 (RSN 451.201.0)
+5) Teneur selon A du 19 décembre 2007 (FO 2007 N° 97) avec effet rétroactif au 27 août 2007
+6) Teneur selon A du 19 décembre 2007 (FO 2007 N° 97) avec effet rétroactif au 27 août 2007
+7) Teneur selon A du 19 décembre 2007 (FO 2007 N° 97) avec effet rétroactif au 27 août 2007
 
 1
 
@@ -95,33 +87,23 @@ commencer, le nombre de périodes qu'il souhaite thésauriser ou récupérer.
 b) maximum
 admis au total
 
-Art. 5 L'enseignant(e) peut thésauriser au total et au maximum vingt
-périodes-semestre, soit l'équivalent d'un tiers de poste réparti sur l'année.
+Art. 58)
 
 c) maximum
 admis par
 semestre
 
-Art. 68) 1Pour autant que sa thésaurisation totale ne dépasse pas le maximum
-fixé à l'article 5 du présent règlement, l'enseignant(e) peut librement
-thésauriser jusqu'à quatre périodes par semestre. Ce nombre peut être porté à
-sept périodes par semestre si son taux d'activité devait fortement augmenter, à
-condition toutefois que le taux d'activité rémunéré total, y compris les autres
-activités liées au Conservatoire, ne soit pas de ce fait inférieur à celui du
-semestre précédent.
-2
+Art. 69)
 
-En aucun cas il n'est possible de thésauriser plus de périodes que le nombre
-de périodes effectivement dispensées.
 Activité à temps
 complet
 
-Art. 7 Dans le but de rendre possible le maintien dans la durée d'un salaire
-correspondant à un poste complet, l'enseignant(e) peut être autorisé(e) à
-dispenser, par semestre, au maximum quatre périodes de plus que l'indice
-horaire correspondant au temps complet et à les thésauriser, dans les limites
-maximales fixées à l'article 5 du présent règlement. L'activité rémunérée ne
-peut, par contre, pas dépasser le taux d'activité à temps complet.
+Art. 710) Dans le but de rendre possible le maintien dans la durée d'un salaire
+correspondant à un poste complet, l’enseignant(e) peut être autorisé(e) à
+dispenser, par semestre, au maximum quatre périodes de plus que l’indice
+horaire correspondant au temps complet et à les thésauriser. L’activité
+rémunérée ne peut, par contre, pas dépasser le taux d’activité à temps
+complet.
 
 Récupération
 a) rétribution
@@ -140,29 +122,31 @@ c) base fiscale
 Art. 10 L'attestation de revenu destinée à l'administration des contributions
 tient compte du salaire effectivement versé dans l'année.
 
-d) maximum admis Art. 119) 1L'enseignant(e) peut librement récupérer jusqu'à quatre périodes
-par semestre
-par semestre. Ce nombre peut être porté à dix périodes par semestre si son
+d) maximum
+admis par
+semestre
 
+Art. 1111) 1L'enseignant(e) peut librement récupérer jusqu'à quatre périodes
+par semestre. Ce nombre peut être porté à dix périodes par semestre si son
 taux d'activité devait fortement diminuer, à condition toutefois que le taux
 d'activité rémunéré total, y compris les autres activités liées au Conservatoire,
 ne soit pas de ce fait supérieur à celui du semestre précédent.
+
+1
+
+Abrogé.
+
+2
+
+En aucun cas il n'est possible de thésauriser plus de périodes que le nombre
+de périodes effectivement dispensées.
+
 2
 
 Si un nombre élevé d'enseignant(e)s demande simultanément à bénéficier de
 périodes récupérées, la direction du Conservatoire peut décider d'un
 échelonnement dans le temps, pour des raisons d'organisation de
 l'enseignement.
-
-8)
-9)
-
-2
-
-Teneur selon A du 19 décembre 2007 (FO 2007 N° 97) avec effet rétroactif au 27 août 2007
-Teneur selon A du 19 décembre 2007 (FO 2007 N° 97) avec effet rétroactif au 27 août 2007
-
-451.201.00
 e) baisse
 volontaire du
 taux d'activité
@@ -171,10 +155,28 @@ Art. 12 En cas de baisse volontaire du taux d'activité et si la réduction ne
 résulte pas d'une diminution du nombre d'élèves, le nombre de périodes
 récupérées est de quatre au maximum.
 
+8)
+
+Abrogé par A du 29 mars 2021 (FO 2021 N° 13) avec effet au 23 août 2021
+Teneur selon A du 19 décembre 2007 (FO 2007 N° 97) avec effet rétroactif au 27 août 2007
+et A du 29 mars 2021 (FO 2021 N° 13) avec effet au 23 août 2021
+10) Teneur selon A du 29 mars 2021 (FO 2021 N° 13) avec effet au 23 août 2021
+11) Teneur selon A du 19 décembre 2007 (FO 2007 N° 97) avec effet rétroactif au 27 août 2007
+9)
+
+2
+
+451.201.00
+D’un commun accord, la direction du Conservatoire et
+l’enseignant(e) peuvent prévoir un nombre de périodes supérieur à celui prévu
+aux articles 11, alinéa 1 et 12.
+
+f) commun accord Art. 12a12)
+
 Gestion
 administrative
 
-Art. 1310) 1La gestion de la thésaurisation est assurée par l'administration du
+Art. 1313) 1La gestion de la thésaurisation est assurée par l'administration du
 Conservatoire qui tient à jour la situation personnelle de chaque enseignant(e)
 auquel il remet une attestation semestrielle indiquant:
 a) le nombre de périodes effectivement dispensées;
@@ -184,6 +186,10 @@ c) l'état de thésaurisation totale.
 
 L'enseignant(e) est tenu(e) de contrôler cette attestation et d'en confirmer
 l'exactitude au secrétariat du Conservatoire.
+Art. 13a14) Le taux d’activité effectif est pris en considération pour la
+détermination des droits dépendant du taux d’activité qui sont prévus aux
+articles 4a, 21 et 28 du règlement général d’application de la loi sur le statut de
+la fonction publique dans l’enseignement, du 21 décembre 200515).
 Retraite
 
 Art. 14 1Durant les trois années scolaires précédant son départ à la retraite,
@@ -218,16 +224,20 @@ législation neuchâteloise.
 
 Exécution
 
-Art. 1811) Le Département de l'éducation et de la famille est chargé de
-l'application du présent règlement.
+Art. 1816) Le Département de la formation, de la digitalisation et des sports est
+chargé de l'application du présent règlement.
 
-10)
-11)
+12)
 
+Introduit par A du 29 mars 2021 (FO 2021 N° 13) avec effet au 23 août 2021
 Teneur selon A du 19 décembre 2007 (FO 2007 N° 97) avec effet rétroactif au 27 août 2007
-La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013.
+14) Introduit par A du 29 mars 2021 (FO 2021 N° 13) avec effet au 23 août 2021
+15) RSN 152.513
+16) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation
+des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+immédiat.
+13)
 
 3
