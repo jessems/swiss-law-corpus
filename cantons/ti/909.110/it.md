@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "909.110"
 title: "Regolamento concernente l’adozione di misure a favore dei casi di rigore ai sensi dell’ordinanza COVID-19 sui casi di rigore"
 lang: "it"
-version: "2021-05-14"
-source: "https://www.lexfind.ch/tolv/206514/it"
+version: "2021-08-24"
+source: "https://www.lexfind.ch/tolv/208154/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33311"
 format: "pdf"
 ---
@@ -148,7 +148,10 @@ Cpv. modificato dal DE 10.3.2021; in vigore dal 12.3.2021 - BU 2021, 87.
 b)
 
 l’inoltro, in caso di esito positivo del processo di autocertificazione, della richiesta di contributo
-o di fideiussione tramite il sito internet dedicato entro il 31 agosto 2021.17
+o di fideiussione tramite il sito internet dedicato entro il 31 agosto 2021 o, per le misure ai sensi
+dell’art. 15 dell’ordinanza sui provvedimenti per i casi di rigore concernenti le imprese in
+relazione all’epidemia di COVID-19 del 25 novembre 2020 (di seguito: ordinanza COVID-19
+casi di rigore), entro il 15 ottobre 2021.17
 
 Procedura ordinaria
 Art. 10
@@ -159,7 +162,8 @@ b) rivolgersi, in caso di esito positivo del processo di autocertificazione, a u
 con abilitazione dell’ASR che effettuerà le verifiche secondo le direttive emanate dalla Divisione
 dell’economia;
 c) inoltrare la richiesta di contributo o di fideiussione tramite il sito internet dedicato entro il 31
-agosto 2021.19
+agosto 2021 o, per le misure ai sensi dell’art. 15 dell’ordinanza COVID-19 casi di rigore, entro
+il 15 ottobre 2021.19
 Procedura per imprese con cifra d’affari superiore a 5 milioni di franchi
 Art. 10a20 Le imprese con una cifra d’affari superiore a 5 milioni di franchi devono:
 a) attestare il rispetto dei requisiti di legge mediante la compilazione di un modulo di
@@ -168,7 +172,8 @@ b) rivolgersi, in caso di esito positivo del processo di autocertificazione, a u
 con abilitazione dell’ASR, che effettuerà le verifiche previste dall’ordinanza federale secondo
 le direttive emanate dalla Divisione dell’economia;
 c) inoltrare la richiesta di contributo o di fideiussione tramite il sito internet dedicato entro il 31
-agosto 2021.21
+agosto 2021 o, per le misure ai sensi dell’art. 15 dell’ordinanza COVID-19 casi di rigore, entro
+il 15 ottobre 2021.21
 Entrata in vigore
 Art. 11
 Il presente decreto esecutivo è pubblicato nel Bollettino ufficiale delle leggi ed entra in
@@ -185,15 +190,6 @@ Negozi (compresi baracconisti), mercati
 all’aperto (tranne alimentare)
 Attività sportive e per il benessere, di
 intrattenimento e di divertimento
-Organizzazione di convegni e fiere
-Agenzie di viaggio
-Trasporti terrestri non regolari
-Servizi di alloggio (turismo degli affari e
-strutture senza ristorazione)
-Lavanderie
-Fornitori I
-(servizi di catering, fornitura e noleggio
-di infrastrutture / materiale / macchinari,
 
 Fideiussione
 
@@ -237,6 +233,43 @@ in franchi
 
 650'000
 
+Lett. modificata dal R 18.8.2021; in vigore dal 24.8.2021 - BU 2021, 252; precedente modifica: BU 2021,
+155.
+18 Frase modificata dal DE 14.4.2021; in vigore dal 16.4.2021 - BU 2021, 123.
+19 Lett. modificata dal R 18.8.2021; in vigore dal 24.8.2021 - BU 2021, 252; precedente modifica: BU 2021,
+155.
+20 Art. introdotto dal DE 14.4.2021; in vigore dal 16.4.2021 - BU 2021, 123.
+21 Lett. modificata dal R 18.8.2021; in vigore dal 24.8.2021 - BU 2021, 252; precedente modifica: BU 2021,
+155.
+22 Entrata in vigore: 29 gennaio 2021 - BU 2021, 49.
+23 Allegato modificato dal DE 12.5.2021; in vigore dal 14.5.2021 - BU 2021, 155; precedenti modifiche:
+BU 2021, 87 e 123.
+17
+
+3
+
+909.110
+Organizzazione di convegni e fiere
+Agenzie di viaggio
+Trasporti terrestri non regolari
+Servizi di alloggio (turismo degli affari e
+strutture senza ristorazione)
+Lavanderie
+Fornitori I
+(servizi di catering, fornitura e noleggio
+di infrastrutture / materiale / macchinari,
+produzione di bevande, altre attività
+professionali)
+Fornitori II
+(commercio interaziendale)
+Ristoranti e bar che
+raggiungono i 40 giorni
+di chiusura ordinata dal
+1° novembre 2020 solo a partire dal 19
+aprile 2021
+Commercio al dettaglio
+di autoveicoli e motocicli
+
 13
 10
 20
@@ -276,32 +309,6 @@ in franchi
 15
 
 650'000
-
-Lett. modificata dal DE 12.5.2021; in vigore dal 14.5.2021 - BU 2021, 155.
-Frase modificata dal DE 14.4.2021; in vigore dal 16.4.2021 - BU 2021, 123.
-19 Lett. modificata dal DE 12.5.2021; in vigore dal 14.5.2021 - BU 2021, 155.
-20 Art. introdotto dal DE 14.4.2021; in vigore dal 16.4.2021 - BU 2021, 123.
-21 Lett. modificata dal DE 12.5.2021; in vigore dal 14.5.2021 - BU 2021, 155.
-22 Entrata in vigore: 29 gennaio 2021 - BU 2021, 49.
-23 Allegato modificato dal DE 12.5.2021; in vigore dal 14.5.2021 - BU 2021, 155; precedenti modifiche:
-BU 2021, 87 e 123.
-17
-18
-
-3
-
-909.110
-produzione di bevande, altre attività
-professionali)
-Fornitori II
-(commercio interaziendale)
-Ristoranti e bar che
-raggiungono i 40 giorni
-di chiusura ordinata dal
-1° novembre 2020 solo a partire dal 19
-aprile 2021
-Commercio al dettaglio
-di autoveicoli e motocicli
 
 6
 
