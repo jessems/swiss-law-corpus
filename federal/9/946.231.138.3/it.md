@@ -4,8 +4,8 @@ sr: "946.231.138.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/374"
 title: "Ordinanza del 1° giugno 2012 che istituisce provvedimenti nei confronti della Guinea-Bissau"
 lang: "it"
-version: "2020-08-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/374/20200825/it/xml/fedlex-data-admin-ch-eli-cc-2012-374-20200825-it-xml-1.xml"
+version: "2021-08-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/374/20210824/it/xml/fedlex-data-admin-ch-eli-cc-2012-374-20210824-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>che istituisce provvedimenti nei confronti <br>della Guinea-Bissau
 
-del 1° giugno 2012 (Stato 25 agosto 2020) (Stato 25 agosto 2020)
+del 1° giugno 2012 (Stato 24 agosto 2021)
 
 Il Consiglio federale svizzero,
 
@@ -119,7 +119,7 @@ Allegato 2
 
 (art. 1 cpv. 1 e 3 cpv. 1 e 3)
 
-# Persone fisiche interessate dalle sanzioni finanziarie e dal divieto di entrata e di transito nonché imprese e organizzazioni interessate dalle sanzioni finanziarie
+# Persone fisiche interessate dalle sanzioni finanziarie e dal divieto di entrata e di transito nonché imprese e organizzazioni interessate dalle sanzioni finanziarie[^12]
 
 [^1]: RS 946.231
 [^2]: Nuovo testo giusta il n. I dell’O del 15 giu. 2012, in vigore dal 16 giu. 2012 (RU 2012 3589).
@@ -132,3 +132,4 @@ Allegato 2
 [^9]: Introdotta dal n. I 14 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
 [^10]: La lista è consultabile ai seguenti indirizzi Internet: www.un.org/en/sc/ > Subsidiary Organs > Sanctions > Guinea-Bissau Sanctions Committee > Sanctions List Materials.
 [^11]: La banca dati SESAM è liberamente accessibile su Internet: www.seco.admin.ch > Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Sanzioni / Embarghi. È possibile ordinare la lista in formato cartaceo a: SECO, settore Sanzioni, Holzikofenweg 36, 3003 Berna.
+[^12]: Non pubblicato nella RU. È possibile ordinare il contenuto dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarli al seguente indirizzo Internet: www.seco.admin.ch > Temi > Politica economica esterna > Sanzioni / Embarghi.
