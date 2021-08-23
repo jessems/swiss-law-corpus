@@ -1,19 +1,19 @@
 ---
 jurisdiction: "FR"
 number: "111.13"
-title: "Verordnung über den Bestand der zivilrechtlichen Bevölkerung der Gemeinden im Kanton Freiburg am 31. Dezember 2019"
+title: "Verordnung über den Bestand der zivilrechtlichen Bevölkerung der Gemeinden im Kanton Freiburg am 31. Dezember 2020"
 lang: "fr"
-version: "2020-09-08"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/111.13/versions/6597/show_as_json"
+version: "2021-08-24"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/111.13/versions/6900/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4911"
 format: "lexwork"
 ---
 
 111.13
 
-Ordonnance indiquant les effectifs au 31 décembre 2019 de la population dite légale des communes du canton de Fribourg
+Ordonnance indiquant les effectifs au 31 décembre 2020 de la population dite légale des communes du canton de Fribourg
 
-du 08.09.2020 (version entrée en vigueur le 08.09.2020)
+du 24.08.2021 (version entrée en vigueur le 24.08.2021)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -27,47 +27,45 @@ Arrête:
 
 ###### Art. 1
 
-<sup>1</sup> Les effectifs au 31 décembre 2019 de la population dite légale des communes du canton de Fribourg sont publiés dans l'Annexe 1.
+<sup>1</sup> Les effectifs au 31 décembre 2020 de la population dite légale des communes du canton de Fribourg sont publiés dans l'Annexe 1.
 
-# A1 ANNEXE 1 – Population dite légale au 31 décembre 2019 (art. 1)
+# A1 ANNEXE 1 – Population dite légale au 31 décembre 2020 (art. 1)
 
-###### Art. A1-1 DISTRICT DE LA SARINE – 30 communes
+###### Art. A1-1 DISTRICT DE LA SARINE – 28 communes
 
 <sup>1</sup> La population dite légale des communes du district de la Sarine est la suivante:
 
 | Communes | Population dite légale |
 |---|---|
-| Arconciel | 1'038 |
-| Autigny | 796 |
-| Avry | 1'925 |
-| Belfaux | 3'280 |
-| La Brillaz | 2'052 |
-| Chénens | 842 |
-| Corminbœuf | 2'717 |
-| Corserey | 413 |
-| Cottens | 1'504 |
-| Ependes | 1'085 |
-| Ferpicloz | 266 |
-| Fribourg/Freiburg | 38'098 |
-| Gibloux | 7'606 |
-| Givisiez | 3'177 |
-| Granges-Paccot | 3'773 |
-| Grolley | 1'939 |
-| Hauterive | 2'531 |
-| Marly | 8'138 |
-| Matran | 1'493 |
-| Le Mouret | 3'135 |
-| Neyruz | 2'664 |
-| Noréaz | 707 |
-| Pierrafortscha | 160 |
-| Ponthaux | 750 |
-| Prez-vers-Noréaz | 1'126 |
+| Arconciel | 1'044 |
+| Autigny | 782 |
+| Avry | 1'911 |
+| Belfaux | 3'342 |
+| La Brillaz | 2'080 |
+| Chénens | 843 |
+| Corminbœuf | 2'794 |
+| Cottens | 1'482 |
+| Ependes | 1'118 |
+| Ferpicloz | 267 |
+| Fribourg/Freiburg | 37'953 |
+| Gibloux | 7'622 |
+| Givisiez | 3'143 |
+| Granges-Paccot | 3'839 |
+| Grolley | 2'043 |
+| Hauterive | 2'597 |
+| Marly | 8'222 |
+| Matran | 1'584 |
+| Le Mouret | 3'148 |
+| Neyruz | 2'757 |
+| Pierrafortscha | 157 |
+| Ponthaux | 779 |
+| Prez | 2'345 |
 | Senèdes | 150 |
-| La Sonnaz | 1'173 |
-| Treyvaux | 1'483 |
-| Villars-sur-Glâne | 12'228 |
-| Villarsel-sur-Marly | 72 |
-| TOTAL | 106'321 |
+| La Sonnaz | 1'233 |
+| Treyvaux | 1'466 |
+| Villars-sur-Glâne | 12'219 |
+| Villarsel-sur-Marly | 75 |
+| TOTAL | 106'995 |
 
 ###### Art. A1-2 DISTRICT DE LA SINGINE – 17 communes
 
@@ -75,24 +73,24 @@ Arrête:
 
 | Communes | Population dite légale |
 |---|---|
-| Alterswil | 2'050 |
-| Bösingen | 3'409 |
-| Brünisried | 653 |
-| Düdingen | 8'181 |
-| Giffers | 1'638 |
-| Heitenried | 1'402 |
-| Plaffeien | 3'621 |
-| Plasselb | 1'013 |
-| Rechthalten | 1'108 |
-| St. Antoni | 2'079 |
-| St. Silvester | 971 |
-| St. Ursen | 1'345 |
-| Schmitten | 4'037 |
-| Tafers | 3'510 |
-| Tentlingen | 1'338 |
-| Ueberstorf | 2'379 |
-| Wünnewil-Flamatt | 5'569 |
-| TOTAL | 44'303 |
+| Alterswil | 2'046 |
+| Bösingen | 3'421 |
+| Brünisried | 670 |
+| Düdingen | 8'300 |
+| Giffers | 1'664 |
+| Heitenried | 1'395 |
+| Plaffeien | 3'613 |
+| Plasselb | 1'010 |
+| Rechthalten | 1'106 |
+| St. Antoni | 2'065 |
+| St. Silvester | 952 |
+| St. Ursen | 1'365 |
+| Schmitten | 4'166 |
+| Tafers | 3'532 |
+| Tentlingen | 1'348 |
+| Ueberstorf | 2'382 |
+| Wünnewil-Flamatt | 5'559 |
+| TOTAL | 44'594 |
 
 ###### Art. A1-3 DISTRICT DE LA GRUYÈRE – 25 communes
 
@@ -100,32 +98,32 @@ Arrête:
 
 | Communes | Population dite légale |
 |---|---|
-| Bas-Intyamon | 1'549 |
-| Botterens | 616 |
-| Broc | 2'627 |
-| Bulle | 23'871 |
-| Châtel-sur-Montsalvens | 295 |
-| Corbières | 908 |
-| Crésuz | 398 |
-| Echarlens | 829 |
-| Grandvillard | 847 |
-| Gruyères | 2'212 |
-| Hauteville | 681 |
-| Haut-Intyamon | 1'559 |
-| Jaun | 643 |
-| Marsens | 1'959 |
-| Morlon | 638 |
-| Le Pâquier | 1'336 |
-| Pont-en-Ogoz | 1'920 |
-| Pont-la-Ville | 595 |
-| Riaz | 2'791 |
-| La Roche | 1'744 |
-| Sâles | 1'441 |
-| Sorens | 1'119 |
-| Val-de-Charmey | 2'538 |
-| Vaulruz | 1'071 |
-| Vuadens | 2'435 |
-| TOTAL | 56'622 |
+| Bas-Intyamon | 1'555 |
+| Botterens | 670 |
+| Broc | 2'647 |
+| Bulle | 24'412 |
+| Châtel-sur-Montsalvens | 317 |
+| Corbières | 919 |
+| Crésuz | 415 |
+| Echarlens | 847 |
+| Grandvillard | 845 |
+| Gruyères | 2'205 |
+| Hauteville | 678 |
+| Haut-Intyamon | 1'588 |
+| Jaun | 633 |
+| Marsens | 2'034 |
+| Morlon | 643 |
+| Le Pâquier | 1'338 |
+| Pont-en-Ogoz | 1'951 |
+| Pont-la-Ville | 609 |
+| Riaz | 2'815 |
+| La Roche | 1'821 |
+| Sâles | 1'452 |
+| Sorens | 1'105 |
+| Val-de-Charmey | 2'548 |
+| Vaulruz | 1'085 |
+| Vuadens | 2'472 |
+| TOTAL | 57'604 |
 
 ###### Art. A1-4 DISTRICT DU LAC – 17 communes
 
@@ -133,51 +131,50 @@ Arrête:
 
 | Communes | Population dite légale |
 |---|---|
-| Courgevaux | 1'428 |
-| Courtepin | 5'468 |
-| Cressier | 1'003 |
-| Fräschels | 454 |
-| Galmiz | 727 |
-| Gempenach | 313 |
-| Greng | 173 |
-| Gurmels | 4'404 |
-| Kerzers | 5'029 |
-| Kleinbösingen | 702 |
-| Meyriez | 573 |
-| Misery-Courtion | 2'116 |
-| Mont-Vully | 4'015 |
-| Muntelier | 954 |
-| Murten/Morat | 8'259 |
-| Ried bei Kerzers | 1'160 |
-| Ulmiz | 449 |
-| TOTAL | 37'227 |
+| Courgevaux | 1'438 |
+| Courtepin | 5'503 |
+| Cressier | 1'015 |
+| Fräschels | 456 |
+| Galmiz | 749 |
+| Gempenach | 314 |
+| Greng | 178 |
+| Gurmels | 4'487 |
+| Kerzers | 5'037 |
+| Kleinbösingen | 699 |
+| Meyriez | 590 |
+| Misery-Courtion | 2'225 |
+| Mont-Vully | 4'123 |
+| Muntelier | 976 |
+| Murten/Morat | 8'244 |
+| Ried bei Kerzers | 1'229 |
+| Ulmiz | 432 |
+| TOTAL | 37'695 |
 
-###### Art. A1-5 DISTRICT DE LA GLÂNE – 19 communes
+###### Art. A1-5 DISTRICT DE LA GLÂNE – 18 communes
 
 <sup>1</sup> La population dite légale des communes du district de la Glâne est la suivante:
 
 | Communes | Population dite légale |
 |---|---|
-| Auboranges | 282 |
-| Billens-Hennens | 786 |
-| Chapelle | 302 |
-| Le Châtelard | 364 |
-| Châtonnaye | 830 |
-| Ecublens | 335 |
-| La Folliaz | 988 |
-| Grangettes | 222 |
-| Massonnens | 533 |
-| Mézières | 1'044 |
-| Montet | 394 |
-| Romont | 5'366 |
-| Rue | 1'524 |
-| Siviriez | 2'281 |
-| Torny | 973 |
-| Ursy | 3'271 |
-| Villaz-Saint-Pierre | 1'315 |
-| Villorsonnens | 1'498 |
-| Vuisternens-devant-Romont | 2'330 |
-| TOTAL | 24'638 |
+| Auboranges | 293 |
+| Billens-Hennens | 791 |
+| Chapelle | 320 |
+| Le Châtelard | 349 |
+| Châtonnaye | 858 |
+| Ecublens | 356 |
+| Grangettes | 218 |
+| Massonnens | 548 |
+| Mézières | 1'062 |
+| Montet | 444 |
+| Romont | 5'417 |
+| Rue | 1'537 |
+| Siviriez | 2'346 |
+| Torny | 988 |
+| Ursy | 3'299 |
+| Villorsonnens | 1'483 |
+| Vuisternens-devant-Romont | 2'338 |
+| Villaz | 2'310 |
+| TOTAL | 24'957 |
 
 ###### Art. A1-6 DISTRICT DE LA BROYE – 19 communes
 
@@ -185,26 +182,26 @@ Arrête:
 
 | Communes | Population dite légale |
 |---|---|
-| Belmont-Broye | 5'559 |
-| Châtillon | 484 |
-| Cheiry | 390 |
-| Cheyres-Châbles | 2'317 |
-| Cugy | 1'767 |
-| Delley-Portalban | 1'173 |
-| Estavayer | 9'696 |
-| Fétigny | 1'068 |
-| Gletterens | 1'097 |
-| Lully | 1'178 |
-| Ménières | 437 |
-| Montagny | 2'677 |
-| Les Montets | 1'520 |
-| Nuvilly | 446 |
-| Prévondavaux | 72 |
-| Saint-Aubin | 1'835 |
-| Sévaz | 304 |
-| Surpierre | 725 |
-| Vallon | 455 |
-| TOTAL | 33'200 |
+| Belmont-Broye | 5'635 |
+| Châtillon | 520 |
+| Cheiry | 396 |
+| Cheyres-Châbles | 2'320 |
+| Cugy | 1'847 |
+| Delley-Portalban | 1'222 |
+| Estavayer | 9'988 |
+| Fétigny | 1'080 |
+| Gletterens | 1'094 |
+| Lully | 1'156 |
+| Ménières | 427 |
+| Montagny | 2'712 |
+| Les Montets | 1'535 |
+| Nuvilly | 471 |
+| Prévondavaux | 83 |
+| Saint-Aubin | 1'886 |
+| Sévaz | 318 |
+| Surpierre | 747 |
+| Vallon | 464 |
+| TOTAL | 33'901 |
 
 ###### Art. A1-7 DISTRICT DE LA VEVEYSE – 9 communes
 
@@ -212,16 +209,16 @@ Arrête:
 
 | Communes | Population dite légale |
 |---|---|
-| Attalens | 3'562 |
-| Bossonnens | 1'512 |
-| Châtel-Saint-Denis | 7'216 |
-| Le Flon | 1'201 |
-| Granges | 864 |
-| Remaufens | 1'152 |
-| Saint-Martin | 1'028 |
-| Semsales | 1'435 |
-| La Verrerie | 1'254 |
-| TOTAL | 19'224 |
+| Attalens | 3'580 |
+| Bossonnens | 1'501 |
+| Châtel-Saint-Denis | 7'449 |
+| Le Flon | 1'223 |
+| Granges | 854 |
+| Remaufens | 1'212 |
+| Saint-Martin | 1'026 |
+| Semsales | 1'426 |
+| La Verrerie | 1'301 |
+| TOTAL | 19'572 |
 
 ###### Art. A1-8 RÉCAPITULATION GÉNÉRALE – 136 communes
 
@@ -229,25 +226,25 @@ Arrête:
 
 | Districts | Population dite légale |
 |---|---|
-| District de la Sarine | 106'321 |
-| District de la Singine | 44'303 |
-| District de la Gruyère | 56'622 |
-| District du Lac | 37'227 |
-| District de la Glâne | 24'638 |
-| District de la Broye | 33'200 |
-| District de la Veveyse | 19'224 |
-| CANTON DE FRIBOURG | 321'535 |
+| District de la Sarine | 106'995 |
+| District de la Singine | 44'594 |
+| District de la Gruyère | 57'604 |
+| District du Lac | 37'695 |
+| District de la Glâne | 24'957 |
+| District de la Broye | 33'901 |
+| District de la Veveyse | 19'572 |
+| CANTON DE FRIBOURG | 325'318 |
 
-2020_109
+2021_096
 
 # Tableau des modifications – Par date d'adoption
 
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
-| 08.09.2020 | Acte | acte de base | 08.09.2020 | 2020_109 |
+| 24.08.2021 | Acte | acte de base | 24.08.2021 | 2021_096 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
-| Acte | acte de base | 08.09.2020 | 08.09.2020 | 2020_109 |
+| Acte | acte de base | 24.08.2021 | 24.08.2021 | 2021_096 |
