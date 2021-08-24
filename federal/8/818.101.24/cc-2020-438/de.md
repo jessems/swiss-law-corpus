@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Verordnung 3 vom 19. Juni 2020 über Massnahmen zur Bekämpfung des Coronavirus (Covid-19) (Covid-19-Verordnung 3)"
 lang: "de"
-version: "2021-08-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210802/de/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210802-de-xml-1.xml"
+version: "2021-08-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210825/de/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210825-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung 3 <br>über Massnahmen zur Bekämpfung des Coronavirus (Covid-19)
 
 (Covid-19-Verordnung 3)
 
-vom 19. Juni 2020 (Stand am 2. August 2021)
+vom 19. Juni 2020 (Stand am 25. August 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -597,9 +597,9 @@ Der Personenverkehr aus folgenden Staaten in die Schweiz ist untersagt:
 
 Anhang 4
 
-(Art. 11 Abs. 1, 19 Abs. 1 und 21 Abs. 2)
+(Art. 11 Abs. 1, 19 Abs. 1 sowie 21 Abs. 2)
 
-# Liste der wichtigen Arzneimittel, Medizinprodukte <br>und Schutzausrüstungen (wichtige medizinische Güter)
+# Liste der wichtigen Arzneimittel, Medizinprodukte und Schutzausrüstungen (wichtige medizinische Güter)
 
 ## 1. Wirkstoffe sowie Arzneimittel mit den aufgeführten Wirkstoffen
 
@@ -651,6 +651,7 @@ Anhang 4
 - 46. Bamlanivimab/Etesevimab
 - 47. Medizinischer Sauerstoff
 - 48. Infusionslösungen
+- 49. Sotrovimab
 
 ## 2. Medizinprodukte im Sinne der Medizinprodukteverordnung <br>vom 17. Oktober 2001[^98]
 
@@ -691,6 +692,8 @@ Anhang 5
 
 - 1. Casirivimab/Imdevimab
 - 2. Bamlanivimab/Etesevimab
+- 3. Sotrovimab
+- [tab]
 
 Anhang 5a
 
