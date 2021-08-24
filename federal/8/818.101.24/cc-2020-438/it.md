@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Ordinanza 3 del 19 giugno 2020 sui provvedimenti per combattere il coronavirus (COVID-19) (Ordinanza 3 COVID-19)"
 lang: "it"
-version: "2021-08-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210802/it/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210802-it-xml-1.xml"
+version: "2021-08-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210825/it/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210825-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza 3<br>sui provvedimenti per combattere il coronavirus<br>(COVID-19)
 
 (Ordinanza 3 COVID-19)
 
-del 19 giugno 2020 (Stato 2 agosto 2021)
+del 19 giugno 2020 (Stato 25 agosto 2021)
 
 Il Consiglio federale svizzero,
 
@@ -326,7 +326,7 @@ I capoversi 1–4 non si applicano ai test rapidi per il SARS-CoV-2 eseguiti:
 - a. dai laboratori autorizzati secondo l’articolo 16 LEp e dai centri di prelievo di campioni da essi gestiti;
 - b. da strutture che non sono laboratori, nelle quali però un contratto disciplina la vigilanza e la responsabilità diretta e attiva di un laboratorio autorizzato e l’attività è gestita da quest’ultimo.[^62]
 
-###### Art. 24b[^63] Comunicazione del risultato positivo del test al Cantone<br>in assenza di un test diagnostico di conferma
+###### Art. 24b[^63] Comunicazione del risultato positivo del test al Cantone in assenza di un test diagnostico di conferma
 
 Se dopo il risultato positivo di un test rapido SARS-CoV-2 non è eseguito un test diagnostico di conferma e il DFI non ha stabilito la dichiarazione dei risultati dei test rapidi SARS-CoV-2 secondo l’articolo 19 dell’ordinanza del 29 aprile 2015[^64] sulle epidemie, la struttura o la persona responsabile dell’esecuzione del test deve comunicare il risultato positivo al servizio cantonale competente in materia di tracciamento dei contatti.
 
@@ -597,9 +597,9 @@ Allegato 4
 
 (art. 11 cpv. 1, 19 cpv. 1 e 21 cpv. 2)
 
-# Elenco dei medicamenti, dei dispositivi medici e dei dispositivi <br>di protezione importanti (materiale medico importante)
+# Elenco dei medicamenti, dei dispositivi medici e dei dispositivi di protezione importanti (materiale medico importante)
 
-## 1. Principi attivi nonché medicamenti contenenti<br>i principi attivi elencati
+## 1. Principi attivi nonché medicamenti contenenti i principi attivi elencati
 
 - 1. Tocilizumab
 - 2. Remdesivir
@@ -649,8 +649,9 @@ Allegato 4
 - 46. Bamlanivimab/Etesevimab
 - 47. Ossigeno medicinale
 - 48. Soluzioni per infusioni
+- 49. Sotrovimab
 
-## 2. Dispositivi medici ai sensi dell’ordinanza del 17 ottobre 2001[^98] <br>relativa ai dispositivi medici
+## 2. Dispositivi medici ai sensi dell’ordinanza del 17 ottobre 2001[^98]relativa ai dispositivi medici
 
 - 1. Respiratori
 - 2. Apparecchi di monitoraggio per la medicina intensiva
@@ -665,7 +666,7 @@ Allegato 4
 
 ## 3. Dispositivi di protezione individuale e altri dispositivi
 
-### 3.1 Dispositivi di protezione individuale ai sensi dell’ordinanza <br>del 25 ottobre 2017[^99] sui DPI
+### 3.1 Dispositivi di protezione individuale ai sensi dell’ordinanzadel 25 ottobre 2017[^99] sui DPI
 
 - 1. Mascherine di protezione delle vie respiratorie (FFP 2 e FFP3)
 - 2. Camici protettivi
@@ -682,18 +683,19 @@ Allegato 4
 
 Allegato 5
 
-(art. 21 cpv. 1 e 3, 22 cpv. 1)
+(art. 21 cpv. 1 e 3 e 22 cpv. 1)
 
 # Elenco dei principi attivi per il trattamento del COVID-19
 
 - 1. Casirivimab/Imdevimab
 - 2. Bamlanivimab/Etesevimab
+- 3. Sotrovimab
 
 Allegato 5a
 
 (art. 23*a* cpv. 2 lett. e, 24 cpv. 4<sup>bis</sup>lett. b e 24*a* cpv. 1)
 
-# Criteri minimi per determinare l’affidabilità e la prestazione<br>dei test rapidi SARS-CoV-2
+# Criteri minimi per determinare l’affidabilità e la prestazione dei test rapidi SARS-CoV-2
 
 ## 1 In generale
 
@@ -717,7 +719,7 @@ Allegato 5a
   - – per 10e5 copie/ml: 80 %
 - 2.2.3 La specificità deve attestarsi almeno al 99 per cento.
 
-## 3 Criteri di validazione clinica per i test rapidi SARS-CoV-2<br>per uso professionale secondo lo standard di screening e i test autodiagnostici SARS-CoV-2
+## 3 Criteri di validazione clinica per i test rapidi SARS-CoV-2 per uso professionale secondo lo standard di screening e i test autodiagnostici SARS-CoV-2
 
 ### 3.1 Sensibilità
 
@@ -735,7 +737,7 @@ Allegato 6
 
 (art. 26, 26*a*, 26*b* e 26*c*)
 
-# Prestazioni assunte e importi massimi <br>per le analisi per il SARS-CoV-2
+# Prestazioni assunte e importi massimi per le analisi per il SARS-CoV-2
 
 ## 1 Tariffe ordinarie per i test orientati ai sintomi e ai casi
 
@@ -892,7 +894,7 @@ Allegato 6
 | – per l’analisi e la dichiarazione alle autorità secondo l’articolo 12 capoverso 2 LEp | 25 fr. |
 | – per il disbrigo dell’incarico, i costi generali e il materiale necessario per il prelievo del campione | 5 fr. |
 
-### 1.4 Analisi immunologiche degli antigeni SARS-CoV-2 <br>e test rapidi SARS-CoV-2 per uso professionale
+### 1.4 Analisi immunologiche degli antigeni SARS-CoV-2 e test rapidi SARS-CoV-2 per uso professionale
 
 - 1.4.1
   La Confederazione assume le spese per le analisi immunologiche degli antigeni SARS-CoV-2 e per i test rapidi SARS-CoV-2 per uso professionale secondo lo standard diagnostico soltanto nei seguenti casi:
@@ -981,7 +983,7 @@ Allegato 6
 
 ## 2 Tariffe ridotte per i test mirati e ripetuti
 
-### 2.1 Test rapidi SARS-CoV-2 per uso professionale secondo<br>lo standard diagnostico e lo standard di screening
+### 2.1 Test rapidi SARS-CoV-2 per uso professionale secondo lo standard diagnostico e lo standard di screening
 
 - 2.1.1
   La Confederazione assume le spese per i test rapidi SARS-CoV-2 per uso professionale secondo lo standard diagnostico e lo standard di screening solo nei seguenti casi:
@@ -1141,7 +1143,7 @@ Allegato 7
 
 (art. 27*a* cpv. 10 e 11)
 
-# Malattie e anomalie genetiche <br>che rendono le persone interessate particolarmente a rischio
+# Malattie e anomalie genetiche che rendono le persone interessate particolarmente a rischio
 
 Secondo lo stato attuale delle conoscenze scientifiche, si presume un rischio particolare soltanto per determinate categorie di persone adulte. I criteri seguenti si riferiscono pertanto unicamente a persone adulte.
 
