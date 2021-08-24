@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Ordonnance 3 du 19 juin 2020 sur les mesures destinées à lutter contre le coronavirus (COVID-19) (Ordonnance 3 COVID-19)"
 lang: "fr"
-version: "2021-08-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210802/fr/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210802-fr-xml-1.xml"
+version: "2021-08-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210825/fr/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210825-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance 3<br>sur les mesures destinées à lutter contre le coronavirus<br>(C
 
 (Ordonnance 3 COVID-19)
 
-du 19 juin 2020 (Etat le 2 août 2021)
+du 19 juin 2020 (Etat le 25 août 2021)
 
 Le Conseil fédéral suisse,
 
@@ -697,6 +697,8 @@ Annexe 4
 
 48. Solutions de perfusion
 
+49. Sotrovimab
+
 ## 2. Dispositifs médicaux au sens de l’ordonnance du 17 octobre 2001 <br>sur les dispositifs médicaux[^98]
 
 1. Appareils de respiration
@@ -744,6 +746,7 @@ Annexe 5
 
 - 1. Casirivimab/imdévimab
 - 2. Bamlanivimab/étésevimab
+- 3. Sotrovimab
 
 Annexe 5a
 
