@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 06"
 title: "Loi sur le revenu déterminant unifié"
 lang: "fr"
-version: "2017-05-10"
-source: "https://www.lexfind.ch/tolv/201623/fr"
+version: "2021-08-28"
+source: "https://www.lexfind.ch/tolv/208232/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31752"
 format: "pdf"
 ---
@@ -12,13 +12,15 @@ format: "pdf"
 rsGE J 4 06: Loi sur le revenu déterminant unifié(7) (LRDU)
 
 Texte en vigueur
-Dernières modifications au 10 mai 2017
+Dernières modifications au 28 août 2021
 
 Loi sur le revenu déterminant
-unifié(7)
+unifié
 (LRDU)
 
 J 4 06
+
+(7)
 
 du 19 mai 2005
 (Entrée en vigueur : 1er janvier 2007)
@@ -26,7 +28,9 @@ du 19 mai 2005
 Le GRAND CONSEIL de la République et canton de Genève
 décrète ce qui suit :
 
-Chapitre I(7)
+Chapitre I
+
+(7)
 
 Dispositions générales
 
@@ -38,6 +42,8 @@ b) les éléments entrant dans le calcul du revenu déterminant unifié et son p
 c) la hiérarchie des prestations sociales sous condition de ressources.
 2 Elle vise à faciliter les relations avec l’administration par la mise en place d’un système transparent et
 équitable, qui simplifie l’accès aux prestations sociales cantonales et allège les procédures.
+3 Elle a également pour but de renforcer l’entraide administrative afin de prévenir les versements indus de
+prestations sociales cantonales et de faciliter les procédures de recouvrement. (9)
 Art. 2(7)
 Champ d’application
 1 La présente loi s’applique à toutes les prestations sociales sous condition de ressources qui font l’objet de
@@ -57,26 +63,31 @@ Art. 3(7)
 Principes et définitions
 1 Le revenu déterminant unifié sert de base pour le calcul du droit à une prestation au sens des articles 8 à 10.
 2 Les éléments énoncés aux articles 4 à 7 constituent le socle du revenu déterminant unifié. Ils se définissent
-conformément à la législation fiscale genevoise, en particulier la loi sur l'imposition des personnes physiques,
-du 27 septembre 2009 (ci-après : LIPP). Sont réservées les exceptions prévues par la loi sur l'insertion et l'aide
-sociale individuelle, du 22 mars 2007, et par la présente loi. (8)
+conformément à la législation fiscale genevoise, en particulier la loi sur l’imposition des personnes physiques,
+du 27 septembre 2009 (ci-après : LIPP). Sont réservées les exceptions prévues par la loi sur l’insertion et l’aide
+sociale individuelle, du 22 mars 2007, par la loi d’application de la loi fédérale sur l’assurance-maladie, du 29
+mai 1997, et par la présente loi.(9)
 3 Les prestations mentionnées à l’article 13 s’ajoutent au socle du revenu déterminant unifié, selon l’article 8,
 alinéa 3.
 4 Pour la définition de l’unité économique de référence dont fait partie le demandeur, la loi spéciale fondant la
 prestation demandée s’applique.
 Art. 3A(7) Organe d’exécution
 Le département chargé des politiques sociales est l’organe d’exécution de la présente loi.
-Art. 3B(7) Organe responsable de l’exploitation du dispositif du revenu déterminant unifié
-1 Le centre de compétences du revenu déterminant unifié assure la pérennité et l’évolution de son dispositif
-organisationnel.
+Art. 3B(7)
+
+Organe responsable de l’exploitation du dispositif du revenu déterminant unifié
 silgeneve, 1
 
 rsGE J 4 06: Loi sur le revenu déterminant unifié(7) (LRDU)
-2 Le Conseil d’Etat adopte les dispositions réglementaires relatives aux attributions et à l’organisation du centre
+1 Le centre de compétences du revenu déterminant unifié assure la pérennité et l’évolution de son dispositif
 
+organisationnel.
+2 Le Conseil d’Etat adopte les dispositions réglementaires relatives aux attributions et à l’organisation du centre
 de compétences du revenu déterminant unifié.
 
-Chapitre II(7)
+Chapitre II
+
+(7)
 
 Eléments composant le socle du revenu déterminant unifié
 
@@ -104,15 +115,14 @@ sens de l'article 27, lettre c, LIPP;(1)
 k) les dévolutions de fortune ensuite d'une succession, d'un legs, d'une donation, de la liquidation du régime
 matrimonial ou de la liquidation des rapports patrimoniaux des partenaires enregistrés, au sens des
 articles 8, alinéa 2, et 27, lettre d, LIPP;(1)
-(7)
-l)
+l) (7)
 m) les prestations reçues en vertu d'une obligation d'entretien ou d'assistance fondée sur le droit de la famille
 au sens de l'article 27, lettre f, LIPP;(1)
 n) les prestations de l’assurance militaire, de même que la solde du service militaire et l’indemnité de fonction
 pour service de protection civile, ainsi que l’argent de poche des personnes astreintes au service civil, au
 sens de l’article 27, lettre g, LIPP et la solde des sapeurs-pompiers de milice, au sens de l’article 27, lettre
 m, LIPP;(6)
-o) les versements pour tort moral au sens de l'article 27, lettre h, LIPP; (1)
+o) les versements pour tort moral au sens de l'article 27, lettre h, LIPP;(1)
 p) (7)
 q) le gain en capital réalisé lors de l'aliénation d'éléments de la fortune privée au sens de l'article 27, lettre j,
 LIPP;(1)
@@ -136,11 +146,10 @@ institution de prévoyance professionnelle au sens de l'article 31, lettre b, LI
 d) les frais professionnels au sens de l'article 29, alinéas 1 et 2, LIPP et les frais de formation et de
 perfectionnement à des fins professionnelles, frais de reconversion compris, au sens et dans la limite de
 l'article 36B LIPP; les frais justifiés par l'usage commercial et professionnel au sens de l'article 30 LIPP
-pour les personnes exerçant une activité lucrative indépendante, à l'exception des pertes reportées et des
-
 silgeneve, 2
 
 rsGE J 4 06: Loi sur le revenu déterminant unifié(7) (LRDU)
+pour les personnes exerçant une activité lucrative indépendante, à l'exception des pertes reportées et des
 intérêts des dettes finançant les participations d'au moins 20% au capital-actions ou au capital social d'une
 société de capitaux ou d'une société coopérative déclarées volontairement comme fortune commerciale; (8)
 e) les frais de garde des enfants au sens de l'article 35 LIPP;(1)
@@ -175,7 +184,9 @@ a) (1)
 b) les dettes chirographaires et hypothécaires;
 c) les passifs et découverts commerciaux.
 
-Chapitre IIA(7)
+Chapitre IIA
+
+(7)
 
 Calcul du revenu déterminant unifié
 
@@ -221,13 +232,15 @@ réglementaire pour les 2 groupes de prestations suivants :
 a) les prestations fédérales et cantonales complémentaires à l’AVS et à l’AI, les prestations complémentaires
 familiales et l’aide sociale aux rentiers AVS/AI, en raison de leur dépendance ou connexité avec le droit
 fédéral;
-b) l’aide sociale, en raison de son exigence d’actualisation continue.(8)
+b) l’aide sociale, en raison de son exigence d’actualisation continue. (8)
 6 Un contrôle du revenu déterminant actualisé intervient ultérieurement dès que le revenu déterminant unifié
 calculé selon l’article 9, alinéa 1, est disponible dans la base de données visée à l’article 13B. Ce contrôle
 permet de vérifier les informations fournies par l’intéressé lors de l’actualisation de son revenu déterminant
 unifié.(8)
 
-Chapitre III(7)
+Chapitre III
+
+(7)
 
 Hiérarchie des prestations sociales et lien avec les prestations
 tarifaires
@@ -285,8 +298,13 @@ l'article 10, alinéa 3, 2e phrase.(8)
 4 Le Conseil d’Etat détermine par règlement les conditions d’accès au revenu déterminant unifié par les
 institutions et services concernés.
 
-Chapitre IIIA(7) Base unique de données du revenu déterminant unifié et protection
+Chapitre IIIA
+
+(7)
+
+Base unique de données du revenu déterminant unifié et protection
 des données
+
 Art. 13B(7) Base unique de données du revenu déterminant unifié
 1 Les données nécessaires à l’accomplissement de la présente loi sont répertoriées dans une base unique de
 données.
@@ -333,19 +351,43 @@ rsGE J 4 06: Loi sur le revenu déterminant unifié(7) (LRDU)
 a) toutes les données qu’ils ont obtenues de l’intéressé dans l’examen de la demande de prestation et qui
 sont indispensables au calcul du revenu déterminant unifié au sens de l’article 9 de la présente loi;
 b) la décision de prestation établie sur la base du revenu déterminant unifié et notifiée à l’intéressé.
+Art. 13F(9) Entraide administrative
+1 Les services et institutions délivrant des prestations visées à l’article 13, l’office cantonal de la population et
+des migrations et l’administration fiscale cantonale en qualité de services fournisseurs de données au sens de
+l’article 13C, ainsi que le centre de compétences du revenu déterminant unifié en qualité d’organe responsable
+de l’exploitation du dispositif au sens de l’article 3B, sont autorisés à communiquer spontanément entre eux les
+pièces et informations nécessaires et pertinentes pour accomplir les tâches suivantes :
+a) établir le droit aux prestations;
+b) calculer et verser les prestations;
+c) prévenir les versements indus;
+d) demander la restitution des prestations indûment versées et faciliter les procédures de recouvrement y
+relatives.
+2 Ils sont autorisés à signaler spontanément aux autres services de l’administration cantonale, qui sont amenés
+à rendre des décisions en matière de prestations des assurances sociales, les pièces et informations
+nécessaires et aptes à atteindre leur objectif de contrôle dans le cadre de la délivrance de leurs prestations.
+3 Le département chargé des politiques sociales, soit pour lui l’office de l’action, de l’insertion et de l’intégration
+sociales, tient à jour un fichier des services autorisés à consulter et transmettre les pièces et informations au
+sens de l’alinéa 1.
+4 Toute personne qui sollicite et perçoit des prestations sociales cantonales est informée par écrit que les
+services et institutions visés à l’alinéa 1 peuvent s’échanger les pièces et informations qu’elle a fournies.
 
-Chapitre IIIB(7) Emoluments, restitution et sanctions
-Art. 13F(7) Emoluments
+Chapitre IIIB
+
+(7)
+
+Emoluments, restitution et sanctions
+
+Art. 13G(9) Emoluments
 1 La communication de données entre institutions soumises à la présente loi ne donne pas lieu à la perception
 d’un émolument.
 2 Les dispositions de la loi sur l’information du public, l’accès aux documents et la protection des données
 personnelles, du 5 octobre 2001, et de son règlement d’application, du 21 décembre 2011, sont applicables aux
 institutions non soumises à la présente loi.
-Art. 13G(7) Restitution
+Art. 13H(9) Restitution
 La restitution des prestations, ainsi que la remise de l’obligation de rembourser les prestations perçues
 indûment, sont régies par les dispositions des lois spéciales des services et institutions soumis à la présente
 loi.
-Art. 13H(7) Sanctions
+Art. 13I(9) Sanctions
 Le fait de donner sciemment des renseignements inexacts ou incomplets, de même que le manquement à
 l’obligation de communiquer les éléments permettant le calcul et l’actualisation du revenu déterminant unifié
 sont réprimés selon les dispositions prévues par la loi spéciale régissant l’octroi de la prestation.
@@ -370,29 +412,45 @@ Dispositions transitoires
 1 La présente loi régit les demandes de prestations sociales introduites après son entrée en vigueur ainsi que
 celles qui sont pendantes au moment de son entrée en vigueur.
 Modification du 5 juin 2014
+silgeneve, 6
+
+rsGE J 4 06: Loi sur le revenu déterminant unifié(7) (LRDU)
 2 Les prestations versées en application de l’article 60, alinéas 3 à 8, de la loi sur l’insertion et l’aide sociale
+
 individuelle, du 22 mars 2007, sont exclues du champ d’application de la présente loi. (7)
 
 RSG
+J 4 06
 
 Intitulé
 
-J 4 06
-L sur le revenu déterminant unifié
+L sur le revenu déterminant
+unifié
 Modifications :
 1. n. : 4/b phr. 2, 4/d phr. 2, 4/r, 4/s;
-n.t. : 3/1, 4/a, 4/b, 4/d, 4/e, 4/f, 4/g, 4/i, 4/j, 4/k,
-4/l, 4/m, 4/n, 4/o, 4/p, 4/q, 5/a, 5/c, 5/d, 5/e,
-5/f, 6 phr.1, 6/g, 7 phr. 1;
+n.t. : 3/1, 4/a, 4/b, 4/d, 4/e, 4/f, 4/g, 4/i,
+4/j, 4/k, 4/l, 4/m, 4/n, 4/o, 4/p, 4/q, 5/a,
+5/c, 5/d, 5/e, 5/f, 6 phr.1, 6/g, 7 phr. 1;
 a. : 7/a
 2. n. : 13/1a 4°
 3. n. : (d. : 2/2b >> 2/2c) 2/2b; n.t. : 4/p
 4. n.t. : 13/2
-5. n.t. : rectification selon 7C/1, B 2 05 (13/2)
+5. n.t. : rectification selon 7C/1, B 2 05
+(13/2)
 6. n.t. : 4/n
-7. n. : 3A, 3B, 5/1h, 5/2, chap. IIA, 13A, chap.
-IIIA, 13B, 13C, 13D, 13E, chap. IIIB, 13F,
-13G, 13H, 17/2;
+7. n. : 3A, 3B, 5/1h, 5/2, chap. IIA, 13A,
+chap. IIIA, 13B, 13C, 13D, 13E,
+chap. IIIB, 13F, 13G, 13H, 17/2;
+n.t. : intitulé de la loi, chap. I, 1, 2, 3,
+chap. II, 4 phr. 1, 4/c, 4/f, 4/h, 5/1 phr. 1,
+5/1a, 5/1d, 5/1g, 6 phr. 1, 7 phr. 1, 8, 9,
+10, chap. III, 11/2, 12/c, 13;
+a. : 4/l, 4/p, 14/2 (d. : 14/3 >> 14/2)
+8. n. : 4/2, (d. : 10/3-4 >> 10/5-6) 10/3, 10/4;
+n.t. : 2/2, 3/2, 5/1d, 5/1h, 5/2, 9, 10/1,
+13A/1, 13E/1
+9. n. : 1/3, (d. : 13F-13H >> 13G-13I) 13F;
+n.t. : 3/2
 
 Date
 d'adoption
@@ -412,30 +470,24 @@ vigueur
 11.02.2011
 18.03.2011
 03.06.2013
-29.08.2013
-05.06.2014
 
 01.06.2012
 01.11.2012
 01.01.2012
 03.06.2013
+
+29.08.2013
+05.06.2014
+
 01.01.2014
 06.09.2014
-
-silgeneve, 6
-
-rsGE J 4 06: Loi sur le revenu déterminant unifié(7) (LRDU)
-n.t. : intitulé de la loi, chap. I, 1, 2, 3, chap. II,
-4 phr. 1, 4/c, 4/f, 4/h, 5/1 phr. 1, 5/1a, 5/1d,
-5/1g, 6 phr. 1, 7 phr. 1, 8, 9, 10, chap. III,
-11/2, 12/c, 13;
-a. : 4/l, 4/p, 14/2 (d. : 14/3 >> 14/2)
-8. n. : 4/2, (d. : 10/3-4 >> 10/5-6) 10/3, 10/4;
-n.t. : 2/2, 3/2, 5/1d, 5/1h, 5/2, 9, 10/1, 13A/1,
-13E/1
 
 27.01.2017
 
 10.05.2017
+
+03.06.2021
+
+28.08.2021
 
 silgeneve, 7
