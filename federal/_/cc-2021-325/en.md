@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/325"
 title: "Ordinance of 4 June 2021 on Certificates to Prove COVID-19 Vaccination, COVID-19 Recovery or a COVID-19 Test Result (COVID-19 Certificates Ordinance)"
 lang: "en"
-version: "2021-07-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20210712/en/xml/fedlex-data-admin-ch-eli-cc-2021-325-20210712-en-xml-1.xml"
+version: "2021-08-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20210830/en/xml/fedlex-data-admin-ch-eli-cc-2021-325-20210830-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinance <br>on Certificates to Prove <br>COVID-19 Vaccination, COVID-19 Recove
 
 (COVID-19 Certificates Ordinance)
 
-of 4 June 2021 (Status as of 12 July 2021)
+of 4 June 2021 (Status as of 30 August 2021)
 
 The Swiss Federal Council,
 
@@ -225,7 +225,7 @@ In addition to the general content of all COVID-19 certificates, COVID-19 recove
 A COVID-19 test certificate shall be issued in the event of a negative result of:
 
 - a. a molecular-biological analysis for Sars-CoV-2;
-- b.[^7] a Sars-CoV-2 rapid test for specialist use in accordance with Article 24*a* of the COVID-19 Ordinance 3 of 19 June 2020[^8], provided that it is approved in the EU for issuing an EU Digital COVID Certificate.
+- b.[^7] a Sars-CoV-2 rapid test for specialist use in accordance with Article 24*a* of the COVID-19 Ordinance 3 of 19 June 2020[^8].
 
 <sup>1bis</sup> The FOPH shall maintain an updated list of Sars-CoV-2 rapid tests in accordance with paragraph 1 letter b, and publish it on its website[^9].[^10]
 
@@ -499,7 +499,7 @@ Annex 5
 [^4]: SR 0.818.103
 [^5]: Amended by No I of the O of 30 June 2021, in force since 3 July 2021 (AS 2021 410).
 [^6]: Amended by No I of the O of 30 June 2021, in force since 3 July 2021 (AS 2021 410).
-[^7]: Amended by No I of the O of 30 June 2021, in force since 3 July 2021 (AS 2021 410).
+[^7]: Amended by No IV of the O of 25 Aug. 2021, in force since 30 Aug. 2021 (AS 2021 507).
 [^8]: SR 818.101.24
 [^9]: www.bag.admin.ch > Diseases > Infectious diseases: Outbreaks, Epidemics, Pandemics > Current outbreaks and epidemics > Coronavirus > Information for healthcare professionals > Specialist information on COVID-19 testing
 [^10]: Inserted by No I of the O of 30 June 2021, in force since 3 July 2021 (AS 2021 410).
