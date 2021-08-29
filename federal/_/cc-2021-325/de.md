@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/325"
 title: "Verordnung vom 4. Juni 2021 über Zertifikate zum Nachweis einer Covid-19-Impfung, einer Covid-19-Genesung oder eines Covid-19-Testergebnisses (Covid-19-Verordnung Zertifikate)"
 lang: "de"
-version: "2021-07-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20210712/de/xml/fedlex-data-admin-ch-eli-cc-2021-325-20210712-de-xml-1.xml"
+version: "2021-08-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20210830/de/xml/fedlex-data-admin-ch-eli-cc-2021-325-20210830-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Verordnung<br>über Zertifikate zum Nachweis einer <br>Covid-19-Impfung, einer C
 
 (Covid-19-Verordnung Zertifikate)
 
-vom 4. Juni 2021 (Stand am 12. Juli 2021)
+vom 4. Juni 2021 (Stand am 30. August 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -223,7 +223,7 @@ Covid-19-Genesungszertifikate enthalten neben dem allgemeinen Inhalt aller Covid
 Ein Covid-19-Testzertifikat wird ausgestellt bei einem negativen Ergebnis:
 
 - a. einer molekularbiologischen Analyse auf Sars-CoV-2;
-- b.[^7] eines Sars-CoV-2-Schnelltests zur Fachanwendung nach Artikel 24*a* der Covid-19-Verordnung 3 vom 19. Juni 2020[^8], sofern dieser in der EU für die Ausstellung eines digitalen COVID-Zertifikats der EU zugelassen ist.
+- b.[^7] eines Sars-CoV-2-Schnelltests zur Fachanwendung nach Artikel 24*a* Absatz 1 der Covid-19-Verordnung 3 vom 19. Juni 2020<sup>[^8]</sup>.
 
 <sup>1bis</sup> Das BAG führt eine aktualisierte Liste der Sars-CoV-2-Schnelltests nach Absatz 1 Buchstabe b und veröffentlicht sie auf seiner Website[^9].[^10]
 
@@ -497,7 +497,7 @@ Anhang 5
 [^4]: SR 0.818.103
 [^5]: Fassung gemäss Ziff. I der V vom 30. Juni 2021, in Kraft seit 3. Juli 2021 (AS 2021 410).
 [^6]: Fassung gemäss Ziff. I der V vom 30. Juni 2021, in Kraft seit 3. Juli 2021 (AS 2021 410).
-[^7]: Fassung gemäss Ziff. I der V vom 30. Juni 2021, in Kraft seit 3. Juli 2021 (AS 2021 410).
+[^7]: Fassung gemäss Ziff. IV der V vom 25. Aug. 2021, in Kraft seit 30. Aug. 2021 (AS 2021 507).
 [^8]: SR 818.101.24
 [^9]: www.bag.admin.ch > Krankheiten > Infektionskrankheiten: Ausbrüche, Epidemien, Pandemien > Aktuelle Ausbrüche und Epidemien > Coronavirus > Informationen für Gesundheitsfachpersonen > Fachinformationen über die Covid-19-Testung.
 [^10]: Eingefügt durch Ziff. I der V vom 30. Juni 2021, in Kraft seit 3. Juli 2021 (AS 2021 410).
