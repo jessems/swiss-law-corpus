@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Ordinance 3 of 19 June 2020 on Measures to Combat the Coronavirus (COVID-19) (COVID-19 Ordinance 3)"
 lang: "en"
-version: "2021-08-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210825/en/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210825-en-xml-1.xml"
+version: "2021-08-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210830/en/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210830-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ Ordinance 3<br>on Measures to Combat the <br>Coronavirus (COVID-19)
 
 (COVID-19 Ordinance 3)
 
-of 19 June 2020 (Status as of 25 August 2021)
+of 19 June 2020 (Status as of 30 August 2021)
 
 The Swiss Federal Council,
 
@@ -236,7 +236,7 @@ The Confederation may sell the essential medical goods on the market in return f
 
 <sup>4</sup> After submitting its application for authorisation for a COVID-19 vaccine and for an operating licence under Article 10 paragraph 1 letter b of the Therapeutic Products Act of 15 December 2000, the applicant may instruct a company with a wholesale or import licence to import the COVID-19 vaccine before its authorisation and to store the vaccine until authorisation is granted. The company instructed must comply with the international rules on good distribution practice in accordance with Annex 4 of the Medicinal Products Licensing Ordinance of 14 November 2018[^36].[^37]
 
-###### Art. 23 Exceptions for medical devices. General[^38]
+###### Art. 23 Exceptions for medical devices[^38]
 
 <sup>1</sup> In response to an application, Swissmedic may authorise the placing on the market and use of medical devices that have not undergone a conformity assessment procedure in accordance with Article 23 the Medical Devices Ordinance of 1 July 2020[^39][^40] (MedDO), provided their use for preventing and combating the coronavirus in Switzerland is in the interests of public health or patient safety or health and provided, taking account of their intended purpose, their fulfilment of the essential requirements and their effectiveness and performance are adequately proven.
 
@@ -283,66 +283,43 @@ Non-automated single-patient rapid tests for direct detection of Sars-CoV-2 (Sar
 
 <sup>1bis</sup> They may also be carried out in and by organisations that provide nursing services and other assistance at home as well as by assistants as defined in the Federal Act of 19 June 1959[^53] on Invalidity Insurance (InvIA).[^54]
 
-<sup>2</sup> Sars-CoV-2 rapid tests may be carried out outside the facilities mentioned in paragraph 1, provided a laboratory manager, a doctor or a pharmacist accepts responsibility for complying with the requirements of Articles 24–24*b*.
+<sup>2</sup> Sars-CoV-2 rapid tests may also be carried out at a location outside the facilities mentioned in paragraph 1 provided a laboratory manager, a doctor or a pharmacist accepts responsibility for complying with the requirements of this article and Articles 24*a* and 24*b*.[^55]
 
-<sup>3</sup>
-
-Sars-CoV-2 rapid tests based on molecular-biological detection procedures may only be carried out:
-
-- a. in facilities under paragraph 1 letter a;
-- b. outside such facilities if a laboratory manager for such a facility accepts responsibility for carrying out the tests.
+<sup>3</sup> If facilities under paragraph 1 letter a offer Sars-CoV-2 rapid tests at a location outside the facilities, they must notify the canton of their offer.[^56]
 
 <sup>4</sup>
 
-Facilities under paragraphs 1 letter b and 1<sup>bis</sup> may carry out Sars-CoV-2 rapid tests for specialist use without a licence under Article 16 EpidA and outside closed systems provided they comply with the following conditions:[^55]
+Facilities under paragraphs 1 letter b and 1<sup>bis</sup> may carry out Sars-CoV-2 rapid tests for specialist use without a licence under Article 16 EpidA and outside closed systems provided they comply with the following conditions:[^57]
 
 - a. Suitable safety measures and precautionary measures plans to protect persons, animals, the environment and biological diversity have been prepared and implemented.
-- b.[^56] The tests are only carried out by persons specifically trained for this purpose according to the instructions provided by the test manufacturer.
+- b.[^58] The tests are only carried out by persons specifically trained for this purpose according to the instructions provided by the test manufacturer.
 - c. The test results are interpreted under the supervision of persons with the required expertise; external experts may also be consulted.
 - d. The facilities keep records that permit the traceability and prove the quality of the test systems used. The records must be preserved.
 - e. The facilities are authorised by the canton to carry out such tests.
 
-<sup>4bis</sup>
+<sup>4bis</sup> Sars-CoV-2 rapid tests for self-testing by the public (Sars-CoV-2 self-tests) may be supplied and used if they are intended for self-testing by the manufacturer and certified accordingly.[^59]
 
-Sars-CoV-2 rapid tests for self-testing by the public (Sars-CoV-2 self-tests) may be supplied and used if they:
+<sup>5</sup> Sars-CoV-2 rapid tests are direct detection methods that detect the antigens to Sars-CoV-2. The tests are not automated and are carried out with the minimum of instruments; only the reading of the test result may be automated.[^60]
 
-- a. are intended for self-testing by the manufacturer and certified accordingly or authorised by Swissmedic under Article 23*a*;
-- b. meet the requirements of Article 24*a* and the minimum criteria in Annex 5*a* number 3.[^57]
+###### Art. 24a[^61] Permitted Sars-CoV-2 rapid tests for specialist use
 
-<sup>5</sup> Sars-CoV-2 rapid tests are direct detection methods that detect the antigens to or the ribonucleic acids of Sars-CoV-2. The tests are not automated and are carried out with the minimum of instruments; only the reading of the test result may be automated.
+<sup>1</sup> The only test systems that may be used for Sars-CoV-2 rapid tests for specialist use are those authorised in the EU for issuing the EU’s digital COVID certificate.
 
-###### Art. 24a[^58] Permitted Sars-CoV-2 rapid tests[^59]
+<sup>2</sup> In derogation from paragraph 1, other test systems may also be used provided the Sars-CoV-2 rapid tests are carried out by laboratories licensed under Article 16 EpidA and the sample collection stations that they operate.
 
-<sup>1</sup> The only test systems that may be used for Sars-CoV-2 rapid tests are those whose reliability and performance have been proven to meet the minimum criteria under Annex 5*a* by independent validation carried out by a laboratory licensed under Article 16 EpidA.[^60]
+###### Art. 24b[^62] Notifying the canton of a positives test result in the absence of a confirmatory diagnosis
 
-<sup>2</sup> Instead of the test systems under paragraph 1, in specific cases test systems may also be used that have been validated by a laboratory or facility with European recognition, provided the FOPH recognises this validation.[^61]
+If no confirmatory diagnosis is made following a positive result for a Sars-CoV-2 rapid test and if the FDHA has not required a report on the result of Sars-CoV-2 rapid tests on the basis of Article 19 of the Epidemics Ordinance of 29 April 2015[^63], the facility or person responsible for conducting the tests must notify the cantonal authority or organisation responsible for contact tracing of the positive test result.
 
-<sup>3</sup> The test systems referred to in paragraphs 1 and 2 may only are used insofar as this does not jeopardise an adequate supply of test materials to the laboratories under Article 24 paragraph 1 letter a.
+###### Art. 24c[^64] Lists of Sars-CoV-2 rapid tests
 
-<sup>4</sup> The FDHA may amend Annex 5*a* to take account of technical and scientific developments.
+The FOPH shall maintain continuously updated lists of Sars-CoV-2 rapid tests for specialist use in accordance with Article 24*a*and the Sars-CoV-2 self-tests in accordance with Article 24 paragraph 4<sup>bis</sup> and shall publish the lists on its website.
 
-<sup>5</sup>
-
-Paragraphs 1–4 do not apply to Sars-CoV-2 rapid tests that are carried out by:
-
-- a. laboratories licensed under Article 16 EpidA and the sample collection stations that they operate;
-- b. facilities that are not laboratories but which are under the direct, active and contractually regulated supervision of a licenced laboratory and whose activities are run by that laboratory.[^62]
-
-###### Art. 24b[^63] Notifying the canton of a positives test result in the absence of a confirmatory diagnosis
-
-If no confirmatory diagnosis is made following a positive result for a Sars-CoV-2 rapid test and if the FDHA has not required a report on the result of Sars-CoV-2 rapid tests on the basis of Article 19 of the Epidemics Ordinance of 29 April 2015[^64], the facility or person responsible for conducting the tests must notify the cantonal authority or organisation responsible for contact tracing of the positive test result.
-
-###### Art. 24c[^65] List of Sars-CoV-2 rapid tests
-
-<sup>1</sup> The FOPH shall maintain a list of the Sars-CoV-2 rapid tests that may be used.
-
-<sup>2</sup> It shall publish the list on its website and keep it up to date.
-
-###### Art. 24d[^66] Responsibility of the cantons for carrying out Sars-CoV-2 rapid tests
+###### Art. 24d[^65] Responsibility of the cantons for carrying out Sars-CoV-2 rapid tests
 
 The cantons are responsible for monitoring and enforcing compliance with the conditions in Articles 24–24*b* for Sars-CoV-2 rapid tests that are not carried out at the facilities referred to in Article 24 paragraph 1 letter a.
 
-###### Art. 24e[^67] Disclosure of data
+###### Art. 24e[^66] Disclosure of data
 
 Swissmedic may disclose data on essential medical goods to the federal offices and organisations mentioned in Article 12 paragraph 1, provided this is required in order to implement this Ordinance. The data must not include sensitive personal data.
 
@@ -361,7 +338,7 @@ For this purpose, they may require hospitals and clinics:
 
 <sup>3</sup> The hospitals and clinics must ensure that supplies of medicinal products for COVID-19 patients and for other urgently required medical examinations and treatments is guaranteed in their outpatient and inpatient departments.
 
-###### Art. 26[^68] Payment of costs for analyses for Sars-CoV-2
+###### Art. 26[^67] Payment of costs for analyses for Sars-CoV-2
 
 <sup>1</sup> The Confederation shall pay the costs of analyses for Sars-CoV-2 subject to the requirements and maximum amounts set out in Annex 6*.*
 
@@ -369,9 +346,11 @@ For this purpose, they may require hospitals and clinics:
 
 <sup>3</sup> For analyses for Sars-CoV-2 under Annex 6, the order to the laboratory must include the information required for electronic invoicing, in particular the tested person’s health insurance number or client number.
 
-<sup>4</sup> Persons tested as specified in Annex 6 shall not be required to pay a share of the costs in accordance with Article 64 of the Federal Act of 18 March 1994[^69] on Health Insurance (HIA).
+<sup>4</sup> Persons tested as specified in Annex 6 shall not be required to pay a share of the costs in accordance with Article 64 of the Federal Act of 18 March 1994[^68] on Health Insurance (HIA).
 
 <sup>5</sup> Service providers shall not charge persons tested as specified in Annex 6 any additional costs. They must pass on any sums that directly or indirectly cover any part of the cost shares in accordance with Annex 6 to the reimbursement debtor.
+
+<sup>6</sup> If the service provider offers services in accordance with Annex 6 that must be paid for by the person tested, it must inform the person concerned before carrying out the test that the costs may be covered under Article 26*b*.[^69]
 
 ###### Art. 26a[^70] Persons liable to pay for the services
 
@@ -508,15 +487,19 @@ Personal protective equipment that was permitted under Article 24 of the previou
 
 <sup>3</sup> Applications that are pending when the Amendment of 23 June 2021 comes into force shall be processed in accordance with Article 23*a* of the previous law.
 
+###### Art. 28c[^94] Transitional provision to the Amendment of 25 August 2021
+
+Sars-CoV-2 rapid tests for specialist use that are permitted based on Article 24*a* of the previous law may continue to be used until 25 October 2021 provided the requirements of Article 24 are met.
+
 ###### Art. 29 Commencement and term
 
 <sup>1</sup> This Ordinance comes into force on 22 June 2020 at 00.00.
 
-<sup>2</sup> It applies until 13 September 2020.[^94]
+<sup>2</sup> It applies until 13 September 2020.[^95]
 
-<sup>3</sup> ...[^95]
+<sup>3</sup> ...[^96]
 
-<sup>4</sup> The term of application of this Ordinance shall be extended to 31 December 2021.[^96]
+<sup>4</sup> The term of application of this Ordinance shall be extended to 31 December 2021.[^97]
 
 Annex 1
 
@@ -578,7 +561,7 @@ Annex 1a
   - b. has been authorised by the European Medicines Agency for the European Union and has been administered in full in accordance with the requirements or recommendations of the country in which the vaccination was administered; or
   - c. has been authorised under the WHO Emergency Use Listing and has been administered in full in accordance with the requirements or recommendations of the country in which the vaccination was administered.
 - 2 The period during which persons who have been vaccinated are exempt from the ban on entry under Article 4 paragraph 1 amounts to 12 months from the date of vaccination in full; the Janssen vaccine is regarded as being effective for 12 months from the 22nd day after it was administered in full.
-- 3 Proof of vaccination may be provided in the form of a COVID-19 certificate in accordance with Article 1 letter a number 1 of the COVID-19 Ordinance on Certificates of 4 June 2021[^97] or a recognised foreign certificate in accordance with Section 7 of the COVID-19 Ordinance on Certificates.
+- 3 Proof of vaccination may be provided in the form of a COVID-19 certificate in accordance with Article 1 letter a number 1 of the COVID-19 Ordinance on Certificates of 4 June 2021[^98] or a recognised foreign certificate in accordance with Section 7 of the COVID-19 Ordinance on Certificates.
 - 4
   Proof may also be provided in a different form from that in number 3. It must be a form of proof that is customary at the time. In addition to the surname, forename and date of birth of the person concerned, it must include the following information:
   - a. the date of vaccination;
@@ -700,7 +683,7 @@ Annex 4
 
 49. Sotrovimab
 
-## 2. Medical devices within the meaning of the Medical Devices Ordinance of 17 October 2001[^98]
+## 2. Medical devices within the meaning of the Medical Devices Ordinance of 17 October 2001[^99]
 
 1. Ventilators
 
@@ -724,7 +707,7 @@ Annex 4
 
 ## 3. Personal protective equipment and other equipment
 
-### 3.1 Personal protective equipment within the meaning of the PPE Ordinance of 25 October 2017[^99]
+### 3.1 Personal protective equipment within the meaning of the PPE Ordinance of 25 October 2017[^100]
 
 1. Respirators (FFP2 and FFP3)
 
@@ -758,46 +741,6 @@ Annex 5
 
 Annex 5a
 
-(Art. 23*a* para. 2 let. e, 24 para. 4<sup>bis</sup>let. b and 24*a* para. 1)
-
-# Minimum criteria for the reliability and performance of Sars-CoV-2 rapid tests
-
-## 1 General Remarks
-
-- 1.1 The tests to be validated must be compared with a real-time reverse transcription polymerase chain reaction (RT-PCR) from a nasopharyngeal swab. For calculating the specificity of Sars-CoV-2 rapid tests of saliva samples based on molecular-biological detection procedures, the test to be validated can be compared with an RT-PCR from a saliva sample.
-- 1.2 Independent validation is required for the use of Sars-CoV-2 rapid tests.
-
-## 2 Criteria for Sars-CoV-2 rapid tests for specialist use according to the diagnostic standard
-
-### 2.1 Criteria for clinical validation
-
-- 2.1.1 The investigation of sensitivity and specificity in the clinical validation must be based on a minimum of 100 Sars-CoV-2-positive and 300 Sars-CoV-2-negative samples. The samples used must come from patients with symptoms in accordance with the FOPH clinical criteria who have been tested within 0–4 days of becoming symptomatic.
-- 2.1.2 The sensitivity of the tests must be at least 85 per cent and the specificity at least 99 per cent.
-
-### 2.2 Criteria for the technical validation of Sars-CoV-2-rapid antigen tests from a nasopharyngeal swab
-
-- 2.2.1 The sensitivity and specificity in the technical validation must be determined on the basis of a minimum of 100 Sars-CoV-2 positive and 300 Sars-CoV-2 negative samples, including at least 50 samples with a viral load of at least 10e5 virus copies/ml.
-- 2.2.2
-  The Sars-CoV-2 rapid antigen tests to be validated must meet the following minimum requirements relating to sensitivity based on the number of copies of the starting material:
-  - – for 10e7 copies/ml: 95 %
-  - – for 10e6 copies/ml: 90 %
-  - – for 10e5 copies/ml: 80 %
-- 2.2.3 The specificity of the test must be at least 99 per cent.
-
-## 3 Criteria for the clinical validation of Sars-CoV-2 rapid tests for specialist use according to the screening standard and of Sars-CoV-2 self-tests
-
-### 3.1 Sensitivity
-
-- 3.1.1 The assessment of sensitivity must be based on at least 100 Sars-CoV-2-positive samples. The samples used must come from patients with symptoms who were tested within 0–7 days of developing symptoms.
-- 3.1.2 The sensitivity of the test must be at least 80 per cent.
-
-### 3.2 Specificity
-
-- 3.2.1 The assessment of specificity must be based on at least 100 Sars-CoV-2-negative samples. The samples used must come from patients with no symptoms and patients with no specific risk of exposure.
-- 3.2.2 The specificity of the test must be at least 97 per cent.
-- 3.3 Cross reactivity: Testing also of samples with high concentrations of related human coronaviruses, at least including human coronavirus 229E, human coronavirus OC43, human coronavirus NL63 or human coronavirus HKU1.
-- 3.4 Interference: Testing also of pathogen-positive samples in which the pathogen can cause analogous symptoms (influenza A, B; RSV) or could interfere with the test principle (protein A-positive *Staphylococcus aureus* in nasal swabs as sample matrix).
-
 Annex 6
 
 (Art. 26, 26*a*, 26*b* and 26*c*)
@@ -812,32 +755,32 @@ Annex 6
   The Confederation shall pay the costs of molecular-biological analyses for Sars-CoV-2 in following cases only:
   - a. persons who have symptoms;
   - b. contact persons who are in quarantine;
-  - c. persons who wish to leave contact quarantine under Article 3*e* of the COVID-19 Special Situation Ordinance of 19 June 2020[^100] within 10 days;
-  - d. persons who wish to leave quarantine on entry under Article 7 paragraph 4 of the COVID-19 Ordinance on International Passenger Transport Measures of 27 January 2021[^101] within 10 days;
+  - c. persons who wish to leave contact quarantine under Article 3*e* of the COVID-19 Special Situation Ordinance of 19 June 2020[^101] within 10 days;
+  - d. persons who wish to leave quarantine on entry under Article 7 paragraph 4 of the COVID-19 Ordinance on International Passenger Transport Measures of 27 January 2021[^102] within 10 days;
   - e. persons who have been notified by the SwissCovid app that they have potentially been in close contact with a person infected with Sars-CoV-2; the Confederation shall pay the costs of a single test that is carried out at the earliest on the fifth day following notification by the SwissCovid app;
   - f. persons resident abroad who work, study or train in Switzerland, in cases where they are required to produce a negative molecular-biological test result for Sars-CoV-2 when entering their foreign country of residence and no other authority will cover the costs;
   - g. persons resident in Switzerland who work, study or train abroad where they are required to produce a negative molecular-biological test result for Sars-CoV-2 when entering the foreign country concerned and no other authority will cover the costs;
   - h.
     following a positive result from a:
-    - – Sars-CoV-2-rapid test for specialist use in accordance with numbers 1.4.1 letters d and j, 2.1 or 3.1, irrespective of whether the test carried out was a Sars-CoV-2 rapid test that meets the diagnostic standard or the screening standard,
-    - – Sars-CoV-2 self-test in accordance with Number 3.3;
-  - i. following a positive result from a pooled molecular-biological analysis in accordance with numbers 1.2, 2.2 or 3.2;
+    - – Sars-CoV-2-rapid test for specialist use,
+    - – Sars-CoV-2 self-test;
+  - i. following a positive result from a pooled molecular-biological analysis;
   - j. as part of outbreak investigation and control procedures ordered by a doctor.
 - 1.1.2
   It shall pay the costs only if the services are provided:
   - a.
     when taking a sample, by:
     - 1.
-      the following service providers under the HIA<sup>[^102]</sup>:
+      the following service providers under the HIA<sup>[^103]</sup>:
       - – doctors
       - – pharmacists
       - – hospitals
-      - – laboratories under Article 54 paragraph 3 of the Ordinance of 27 June 1995[^103] on Health Insurance (HIO) and hospital laboratories under Article 54 paragraph 2 HIO that are licensed under Article 16 paragraph 1 EpidA
+      - – laboratories under Article 54 paragraph 3 of the Ordinance of 27 June 1995[^104] on Health Insurance (HIO) and hospital laboratories under Article 54 paragraph 2 HIO that are licensed under Article 16 paragraph 1 EpidA
       - – care homes
       - – organisations that provide nursing services and other assistance at home,
     - 2. test centres operated by or on behalf of a canton,
     - 3. socio-medical institutions that admit persons for treatment or care, for rehabilitation or for socio-professional rehabilitation or employment,
-    - 4. assistants as defined in the InvIA[^104];
+    - 4. assistants as defined in the InvIA[^105];
   - b. when an analysis is conducted, by laboratories under Article 54 paragraph 3 HIO and hospital laboratories under Article 54 paragraph 2 HIO that are licensed under Article 16 paragraph 1 EpidA.
 - 1.1.3
   It shall pay a maximum of 153.50 francs of the cost of molecular-biological analyses for Sars-CoV-2. This amount covers the following services and cost components:
@@ -846,7 +789,9 @@ Annex 6
 | Service | Maximum amount |
 |---|---|
 | Patient consultation and taking sample, including protective materials | 22.50 Fr. |
-| Reporting the test result to the person tested and to the responsible authorities under Article 12 paragraph 1 EpidA, and requesting the activation code generated by the Proximity Tracing System for the Coronavirus Sars-CoV-2 (PT System) when infection is detected | 2.50 Fr. |
+| For supervising the taking of the sample by the person tested and assigning the sample to the <br>person concerned 15 Fr. | 15 Fr. |
+| For supervising the taking of the sample by the person tested and assigning the sample to the <br>person concerned | 15 Fr. |
+| Reporting the test result to the person tested and to the responsible authorities under Article 12 paragraph 1 EpidA, and requesting the activation code generated by the Proximity Tracing System for the Coronavirus Sars-CoV-2 (PT System) when infection is detected and for issuing the COVID-19 test certificate | 2.50 Fr. |
 | Detailed doctor-patient consultation on the indications, where such is carried out | 22.50 Fr. |
 
 - b. for the molecular-biological analysis:
@@ -886,13 +831,13 @@ Annex 6
     - 4. assistants as defined in the InvIA;
   - b. when an analysis is conducted, by laboratories under Article 54 paragraph 3 HIO and hospital laboratories under Article 54 paragraph 2 HIO that are licensed under Article 16 paragraph 1 EpidA.
 - 1.2.3
-  It shall pay a maximum of 337.50 francs for pooled molecular-biological analyses for Sars-CoV-2. This amount covers the following services and cost components:
+  It shall pay a maximum of 315 francs for pooled molecular-biological analyses for Sars-CoV-2. This amount covers the following services and cost components:
   - a. for taking a sample:
 
 | Service | Maximum amount |
 |---|---|
 | Patient consultation and taking sample, including protective materials | 22.50 Fr. |
-| Detailed doctor-patient consultation on the indications, where such is carried out | 22.50 Fr. |
+| For supervising the taking of the sample by the person tested and assigning the sample to the <br>person concerned | 15 Fr. |
 
 - b. for the pooled molecular-biological analysis:
 
@@ -918,7 +863,7 @@ Annex 6
 - 1.3.1
   The Confederation shall pay the costs of analyses for Sars-CoV-2 antibodies:
   - a. if instructed to do so by the responsible cantonal body;
-  - b. if instructed to do so by a doctor four weeks after the second vaccination in the case of person with severe immosuppression;
+  - b. if instructed to do so by a doctor four weeks after the second vaccination in the case of persons with severe immosuppression;
   - c. if instructed to do so by a doctor with a view to deciding whether a specific person should undergo therapy with monoclonal antibodies.
 - 1.3.2
   It shall pay the costs only if the services are provided:
@@ -968,12 +913,12 @@ Annex 6
   - e. persons who have been notified by the SwissCovid app that they have potentially been in close contact with a person infected with Sars-CoV-2; the Confederation shall pay the costs of a single test that is carried out at the earliest on the fifth day following notification by the SwissCovid app;
   - f. persons resident abroad who work, study or train in Switzerland, in cases where they are required to produce a negative molecular-biological test result for Sars-CoV-2 when entering their foreign country of residence and no other authority will cover the costs;
   - g. persons resident in Switzerland who work, study or train abroad where they are required to produce a negative molecular-biological test result for Sars-CoV-2 when entering the foreign country concerned and no other authority will cover the costs;
-  - h. following a positive result from a pooled molecular-biological analysis in accordance with numbers 1.2, 2.2 or 3.2;
+  - h. following a positive result from a pooled molecular-biological analysis;
   - i. as part of outbreak investigation and control procedures ordered by a doctor;
-  - j.[^105] any persons who do not fall within letters a–i.
-- 1.4.2 It shall also pay the costs of Sars-CoV-2 rapid tests for specialist use according to the screening standard in cases under number 1.4.1 letters f, g and j.
+  - j.[^106] any persons who do not fall within letters a–i.
+- 1.4.2 ...
 - 1.4.3
-  It shall pay the costs of immunological analyses for Sars-CoV-2 antigens and for Sars-CoV-2 rapid tests for specialist use according to the diagnostic standard and according to the screening standard only if the services are provided:
+  It shall pay the costs only if the services are provided:
   - a.
     when taking a sample and conducting an analysis, by:
     - 1.
@@ -988,16 +933,16 @@ Annex 6
   - 3. socio-medical institutions that admit persons for treatment or care, for rehabilitation or for socio-professional rehabilitation or employment,
   - 4. assistants as defined in the InvIA.
 - 1.4.4
-  It shall pay a maximum of 88.50 francs for immunological analyses for Sars-CoV-2 antigens and for Sars-CoV-2 rapid tests for specialist use according to the diagnostic standard and according to the screening standard. This amount includes the following services and cost components:
+  It shall pay a maximum of 88.50 francs for immunological analyses for Sars-CoV-2 antigens and for Sars-CoV-2 rapid tests for specialist use. This amount includes the following services and cost components:
   - a. for taking a sample:
 
 | Service | Maximum amount |
 |---|---|
 | Patient consultation and taking sample, including protective materials | 22.50 Fr. |
-| Reporting the test result to the person tested and to the responsible authorities under Article 12 paragraph 1 EpidA and requesting the activation code generated by the PT system when infection is detected | 2.50 Fr. |
+| Reporting the test result to the person tested and to the responsible authorities under Article 12 paragraph 1 EpidA and requesting the activation code generated by the PT system when infection is detected and for issuing the COVID-19 test certificate | 2.50 Fr. |
 | Detailed doctor-patient consultation on the indications, where such is carried out | 22.50 Fr. |
 
-- b. for the immunological analysis for Sars-CoV-2 antigens and for a Sars-CoV-2 rapid test for specialist use according to the diagnostic standard and according to the screening standard:
+- b. for the immunological analysis for Sars-CoV-2 antigens and for a Sars-CoV-2 rapid test for specialist use:
 
 | Service | Maximum amount |
 |---|---|
@@ -1046,10 +991,10 @@ Annex 6
 
 ## 2 Reduced tariff for targeted and repetitive testing
 
-### 2.1 Sars-CoV-2 rapid tests rapid tests for specialist use according to the diagnostic standard and according to the screening standard
+### 2.1 Sars-CoV-2 rapid tests rapid tests for specialist use
 
 - 2.1.1
-  The Confederation shall pay the costs of Sars-CoV-2 rapid tests for specialist use according to the diagnostic standard and according to the screening standard only in following cases:
+  The Confederation shall pay the costs of Sars-CoV-2 rapid tests for specialist use only in following cases:
   - a. in the case of targeted and repetitive testing in schools, universities and training centres in order to prevent and detect outbreaks, provided the responsible authority or organisation in the canton makes provision for this and submits a plan to the FOPH;
   - b. in situations with a significantly higher probability of transmission, provided the responsible authority or organisation in the canton makes provision for this and submits a plan to the FOPH;
   - c. in relation to testing over a limited period in connection with uncontrolled outbreaks of infection, provided the responsible authority or organisation in the canton makes provision for this;
@@ -1069,7 +1014,7 @@ Annex 6
     - 2. test centres operated by or on behalf of a canton,
     - 3. socio-medical institutions that admit persons for treatment or care, for rehabilitation or for socio-professional rehabilitation or employment,
     - 4. assistants as defined in the InvIA.
-- 2.1.3 It shall pay shall pay a maximum of 28 francs for a Sars-CoV-2-rapid test for specialist use according to the diagnostic standard or according to the screening standard. The amount covers the following services and cost components:
+- 2.1.3 It shall pay shall pay a maximum of 28 francs for a Sars-CoV-2-rapid test for specialist use. The amount covers the following services and cost components:
 
 | Service | Maximum amount |
 |---|---|
@@ -1080,9 +1025,9 @@ Annex 6
 
 - 2.2.1
   The Confederation shall pay the costs of pooled molecular-biological analyses for Sars-CoV-2 only in following cases:
-  - a. in the case of targeted and repetitive testing in schools, universities and training centres in order to prevent and detect outbreaks, provided the responsible authority or organisation in the canton makes provision for this and submits a plan to the FOPH;
-  - b. in situations with a significantly higher probability of transmission, provided the responsible authority or organisation in the canton makes provision for this and submits a plan to the FOPH;
-  - c. in relation to testing over a limited period in connection with uncontrolled outbreaks of infection, provided the responsible authority or organisation in the canton makes provision for this.
+  - a. in the case of targeted and repetitive testing in schools, universities and training centres in order to prevent and detect outbreaks, provided the responsible authority or organisation in the canton makes provision for this and submits a plan to the FOPH or provided the testing is coordinated via a platform made available by the Confederation;
+  - b. in situations with a significantly higher probability of transmission, provided the responsible authority or organisation in the canton makes provision for this and submits a plan to the FOPH or provided the testing is coordinated via a platform made available by the Confederation;
+  - c. in relation to testing over a limited period in connection with uncontrolled outbreaks of infection, provided the responsible authority or organisation in the canton makes provision for this or provided the testing is coordinated via a platform made available by the Confederation.
 - 2.2.2
   It shall pay the costs only if the services are provided:
   - a.
@@ -1105,7 +1050,7 @@ Annex 6
 
 | Service | Maximum amount |
 |---|---|
-| Taking the sample, including the protective materials, working time and order processing | 16.50 Fr. |
+| Taking the sample, including the protective materials and working time | 16.50 Fr. |
 
 - b. for the pooled molecular-biological analysis:
 
@@ -1114,8 +1059,8 @@ Annex 6
 | If conducted on behalf of another service provider, comprising: | 274 Fr. |
 | – analysis with a minimum pool size of 4 | 82 Fr. |
 | – ordering processing, overheads and sampling material | 24 Fr. |
-| – surcharge for additional sampling up to <br>a maximum pool size of 25 | 8 Fr. |
-| If conducted without being requested by another <br>service provider, comprising: | 255 Fr. |
+| – surcharge for additional sampling up to a maximum pool size of 25 | 8 Fr. |
+| If conducted without being requested by another service provider, comprising: | 255 Fr. |
 | – analysis with a minimum pool size of 4 | 82 Fr. |
 | – ordering processing, overheads and sampling material | 5 Fr. |
 | – surcharge for additional sampling up to a maximum pool size of 25 | 8 Fr. |
@@ -1135,10 +1080,10 @@ Annex 6
   - a. where targeted and repetitive testing is carried out in hospitals, homes for the elderly and care homes and other socio-medical institutions that admit persons for treatment or care, for rehabilitation or for socio-professional rehabilitation or employment;
   - b. where targeted and repetitive testing is carried out in businesses and clubs, provided the responsible authority or organisation in the canton submits a plan to the FOPH;
   - c. where a contact person is in quarantine and targeted and repetitive testing is carried in the business where the contact person works, with at least one test per week;
-  - d. in the case of events with entry restrictions in accordance with Article 15 of the COVID-19 Special Situation Ordinance of 23 June 2021[^106] or, if applicable, Article 6*b*<sup>quater</sup> of the COVID-19 Special Situation Ordinance of 19 June 2020 in its version following the Amendment of 26 May 2021[^107].
-- 3.1.2 It shall also pay the costs of Sars-CoV-2 rapid tests for specialist use according to the screening standard in cases under number 3.1.1 letters b and d.
+  - d. in the case of events with entry restrictions in accordance with Article 15 of the COVID-19 Special Situation Ordinance of 23 June 2021[^107] or, if applicable, Article 6*b*<sup>quater</sup> of the COVID-19 Special Situation Ordinance of 19 June 2020 in its version following the Amendment of 26 May 2021[^108].
+- 3.1.2 ...
 - 3.1.3
-  It shall pay the costs of Sars-CoV-2 rapid tests for specialist use under sections 3.1.1 and 3.1.2 only if the services are provided by:
+  It shall pay the costs of Sars-CoV-2 rapid tests for specialist use under section 3.1.1 only if the services are provided by:
   - 1.
     the following service providers under the Health Insurance Act:
     - – doctors
@@ -1150,7 +1095,7 @@ Annex 6
   - 2. test centres operated by or on behalf of a canton;
   - 3. socio-medical institutions that admit persons for treatment or care, for rehabilitation or for socio-professional rehabilitation or employment;
   - 4. assistants as defined in the InvIA.
-- 3.1.4 It shall pay a maximum of 6.50 francs for a Sars-CoV-2 rapid test for specialist use under sections 3.1.1 and 3.1.2. This amount covers the following services and cost components:
+- 3.1.4 It shall pay a maximum of 6.50 francs for a Sars-CoV-2 rapid test for specialist use under section 3.1.1. This amount covers the following services and cost components:
 
 | Service | Maximum amount |
 |---|---|
@@ -1162,14 +1107,14 @@ Annex 6
 - 3.2.1
   The Confederation shall pay the costs of pooled molecular-biological analyses for Sars-CoV-2 only in following cases:
   - a. where targeted and repetitive testing is carried out in hospitals, homes for the elderly and care homes and other socio-medical institutions that admit persons for treatment or care, for rehabilitation or for socio-professional rehabilitation or employment;
-  - b. where targeted and repetitive testing is carried out in businesses and clubs, provided the responsible authority or organisation in the canton submits a plan to the FOPH;
+  - b. where targeted and repetitive testing is carried out in businesses and clubs, provided the responsible authority or organisation in the canton submits a plan to the FOPH or provided the testing is coordinated via a platform made available by the Confederation;
   - c. where a contact person is in quarantine and targeted and repetitive testing is carried out in the business where the contact person works, with at least one test per week.
 - 3.2.2 It shall pay the costs only if the services are provided by laboratories under Article 54 paragraph 3 HIO and hospital laboratories under Article 54 paragraph 2 HIO that are licensed under Article 16 paragraph 1 EpidA.
 - 3.2.3 It shall pay a maximum of 292.50 francs for pooled molecular-biological analyses for Sars-CoV-2. The amount covers the following services and cost components:
 
 | Service | Maximum amount |
 |---|---|
-| If conducted on behalf of another service provider, <br>comprising: | 274 Fr. |
+| If conducted on behalf of another service provider, comprising: | 274 Fr. |
 | – analysis with a minimum pool size of 4 | 82 Fr. |
 | – order processing, overheads and sampling materials | 24 Fr. |
 | – surcharge for additional sampling up to a maximum pool size of 25– for conducting a centralised pool in cases under number 3.2.1 letters b and c for the creation of each pool | <br> 8 Fr. 18.50 Fr. |
@@ -1178,19 +1123,19 @@ Annex 6
 | – order processing, overheads and sampling materials | 5 Fr. |
 | – surcharge for additional sampling up to a maximum pool size of 25– for conducting a centralised pool in cases under number 3.2.1 letters b and c for the creation of each pool[tab] | 8 Fr. 18.50 Fr. |
 
-### 3.3 Sars-CoV-2 self-tests
+### 3.3[^109] Sars-CoV-2 self-tests
 
 - 3.3.1 The Confederation shall pay the costs of a maximum of five Sars-CoV-2 self-tests per person within any period of 30 days, provided they are supplied by pharmacies.
-- 3.3.2 The Confederation shall pay a maximum of 10 francs for a Sars-CoV-2 self-test. The amount covers the following services and cost components:
+- 3.3.2 The Confederation shall pay a maximum of 7.20 francs for a Sars-CoV-2 self-test. The amount covers the following services and cost components:
 
 | Service | Maximum amount |
 |---|---|
-| For the Sars-CoV-2 self-test if supplied directly with person contact with the customer, test materials only, comprising: price ex factory, surcharge of 80 % on the price ex factory and Value Added Tax at a rate of 7.7 % | 10 Fr. |
-| For the Sars-CoV-2 self-test if sent out, test materials only, comprising: price ex factory, surcharge of 60 % on the price ex factory and Value Added Tax at a rate of 7.7 % | 9 Fr. |
+| For the Sars-CoV-2 self-test if supplied directly with person contact with the customer, test materials only, comprising: price ex factory, surcharge of 80% on the price ex factory and Value Added Tax at a rate of 7.7% | 7.20 Fr. |
+| For the Sars-CoV-2 self-test if sent out, test materials only, comprising: price ex factory, surcharge of 60% on the price ex factory and Value Added Tax at a rate of 7.7% | 9 Fr. |
 
 - 3.3.3
   The following persons are not entitled to have the costs of Sars-CoV-2 self-tests covered:
-  - a. persons who have been vaccinated as defined in Annex 2 number 1.1 of the COVID-19 Special Situation Ordinance of 23 June 2021[^108], provided the final dose of the vaccine was administered less than 365 days prior to the test; in the case of the Janssen vaccine, the period is 365 days from the 22 day after the vaccine is administered in full;
+  - a. persons who have been vaccinated as defined in Annex 2 number 1.1 of the COVID-19 Special Situation Ordinance of 23 June 2021[^110], provided the final dose of the vaccine was administered less than 365 days prior to the test; in the case of the Janssen vaccine, the period is 365 days from the 22 day after the vaccine is administered in full;
   - b. persons who have been infected with Sars-CoV-2 and who have recovered, for 6 months from the 11th day after confirmation of the infection.
 
 ## 4 Limitations
@@ -1345,7 +1290,7 @@ According to the current state of science, a high risk can only be assumed for c
 [^35]: Amended by No I of the O of 12 May 2021, in force since 26 April 2021 (AS 2021 274).
 [^36]: SR 812.212.1
 [^37]: Inserted by No I of the O of 18 Dec. 2020 (Sars-CoV-2 Rapid Tests), in force since 21 Dec. 2020 (AS 2020 5801).
-[^38]: Amended by No I of the O of 12 March 2021, in force since 15 March 2021 (AS 2021 145).
+[^38]: Amended by No I of the O of 25 Aug. 2021, in force since 30 Aug. 2021 (AS 2021 507).
 [^39]: SR 812.213
 [^40]: The reference was amended on 26 May 2021 pursuant to Art. 12 para. 2 of the Publications Act of 18 June 2004 (SR 170.512). The amendment has been made throughout the text.
 [^41]: SR 818.101.25
@@ -1362,21 +1307,21 @@ According to the current state of science, a high risk can only be assumed for c
 [^52]: Amended by No I of the O of 27 Jan. 2021 (Tests for Sars-CoV-2 and FFP Masks), in force since 28 Jan. 2021 (AS 2021 54).
 [^53]: SR 831.20
 [^54]: Inserted by No I of the O of 27 Jan. 2021 (Tests for Sars-CoV-2 and FFP Masks) (AS 2021 54). Amended by No I of the O of 12 March 2021, in force since 15 March 2021 (AS 2021 145).
-[^55]: Amended by No I of the O of 12 March 2021, in force since 15 March 2021 (AS 2021 145).
-[^56]: Amended by No I of the O of 12 March 2021, in force since 15 March 2021 (AS 2021 145).
-[^57]: Inserted by No I of the O of 12 March 2021 (AS 2021 145). Amended by No I of the O of 23 June 2021, in force since 26 June 2021 (AS 2021 378).
-[^58]: Inserted by No I of the O of 18 Dec. 2020 (Sars-CoV-2 Rapid Tests), in force since 21 Dec. 2020 (AS 2020 5801).
-[^59]: Amended by No I of the O of 12 March 2021, in force since 15 March 2021 (AS 2021 145).
-[^60]: Amended by No I of the O of 27 Jan. 2021 (Tests for Sars-CoV-2 and FFP Masks), in force since 28 Jan. 2021 (AS 2021 54).
-[^61]: Amended by No I of the O of 12 March 2021, in force since 15 March 2021 (AS 2021 145).
-[^62]: Inserted by No I of the O of 27 Jan. 2021 (Tests for Sars-CoV-2 and FFP Masks), in force since 28 Jan. 2021 (AS 2021 54).
-[^63]: Inserted by No I of the O of 18 Dec. 2020 (Sars-CoV-2 Rapid Tests) (AS 2020 5801). Amended by No I of the O of 12 March 2021, in force since 15 March 2021 (AS 2021 145).
-[^64]: SR 818.101.1
-[^65]: Inserted by No I of the O of 18 Dec. 2020 (Sars-CoV-2 Rapid Tests), in force since 21 Dec. 2020 (AS 2020 5801).
-[^66]: Inserted by No I of the O of 18 Dec. 2020 (Sars-CoV-2 Rapid Tests) (AS 2020 5801). Amended by No I of the O of 27 Jan. 2021 (Tests for Sars-CoV-2 and FFP Masks), in force since 28 Jan. 2021 (AS 2021 54).
-[^67]: Inserted by No I of the O of 18 Dec. 2020 (Sars-CoV-2 Rapid Tests), in force since 21 Dec. 2020 (AS 2020 5801).
-[^68]: Amended by No I of the O of 12 March 2021, in force since 15 March 2021 (AS 2021 145).
-[^69]: SR 832.10
+[^55]: Amended by No I of the O of 25 Aug. 2021, in force since 30 Aug. 2021 (AS 2021 507).
+[^56]: Amended by No I of the O of 25 Aug. 2021, in force since 30 Aug. 2021 (AS 2021 507).
+[^57]: Amended by No I of the O of 12 March 2021, in force since 15 March 2021 (AS 2021 145).
+[^58]: Amended by No I of the O of 12 March 2021, in force since 15 March 2021 (AS 2021 145).
+[^59]: Inserted by No I of the O of 12 March 2021 (AS 2021 145). Amended by No I of the O of 25 Aug. 2021, in force since 30 Aug. 2021 (AS 2021 507).
+[^60]: Amended by No I of the O of 25 Aug. 2021, in force since 30 Aug. 2021 (AS 2021 507).
+[^61]: Inserted by No I of the O of 18 Dec. 2020 (Sars-CoV-2 Rapid Tests) (AS 2020 5801). Amended by No I of the O of 25 Aug. 2021, in force since 30 Aug. 2021 (AS 2021 507).
+[^62]: Inserted by No I of the O of 18 Dec. 2020 (Sars-CoV-2 Rapid Tests) (AS 2020 5801). Amended by No I of the O of 12 March 2021, in force since 15 March 2021 (AS 2021 145).
+[^63]: SR 818.101.1
+[^64]: Inserted by No I of the O of 18 Dec. 2020 (Sars-CoV-2 Rapid Tests) (AS 2020 5801). Amended by No I of the O of 25 Aug. 2021, in force since 30 Aug. 2021 (AS 2021 507).
+[^65]: Inserted by No I of the O of 18 Dec. 2020 (Sars-CoV-2 Rapid Tests) (AS 2020 5801). Amended by No I of the O of 27 Jan. 2021 (Tests for Sars-CoV-2 and FFP Masks), in force since 28 Jan. 2021 (AS 2021 54).
+[^66]: Inserted by No I of the O of 18 Dec. 2020 (Sars-CoV-2 Rapid Tests), in force since 21 Dec. 2020 (AS 2020 5801).
+[^67]: Amended by No I of the O of 12 March 2021, in force since 15 March 2021 (AS 2021 145).
+[^68]: SR 832.10
+[^69]: Inserted by No I of the O of 25 Aug. 2021, in force since 30 Aug. 2021 (AS 2021 507).
 [^70]: Inserted by No I of the O of 24 June 2020 (AS 2020 2549). Amended by No I of the O of 12 March 2021, in force since 15 March 2021 (AS 2021 145).
 [^71]: SR 832.10
 [^72]: SR 832.12
@@ -1390,7 +1335,7 @@ According to the current state of science, a high risk can only be assumed for c
 [^80]: Inserted by No I of the O of 27 Jan. 2021 (Tests for Sars-CoV-2 and FFP Masks) (AS 2021 54). Amended by No I of the O of 12 March 2021, in force since 15 March 2021 (AS 2021 145).
 [^81]: SR 832.112.31
 [^82]: Amended by No I of the O of 11 Sept. 2020 (Extension; Test Costs), in force since 14 Sept. 2020 (AS 2020 3695).
-[^83]: Inserted by No I of the O of 13 Jan. 2021 (Employees at High Risk), in force from 18 Jan. 2021 to 31 Aug. 2021 (AS 2021 5, 109, 167, 218, 296, 378).
+[^83]: Inserted by No I of the O of 13 Jan. 2021 (Employees at High Risk), in force from 18 Jan. 2021 to 30 Sept. 2021 (AS 2021 5, 109, 167, 218, 296, 378, 507).
 [^84]: SR 830.31
 [^85]: Amended by No I of the O of 23 June 2021, in force since 26 June 2021 (AS 2021 378).
 [^86]: Inserted by No I of the O of 12 May 2021 (AS 2021 274). Amended by No I of the O of 23 June 2021, in force since 26 June 2021 (AS 2021 378).
@@ -1401,18 +1346,20 @@ According to the current state of science, a high risk can only be assumed for c
 [^91]: [AS 2020 773, 783, 841, 863, 867, 1059, 1065, 1101, 1131, 1137, 1155, 1199, 1245, 1249, 1333, 1401, 1501, 1505, 1585, 1751, 1815, 1823, 1835, 2097, 2099, 2213 art. 14 n. II]
 [^92]: Inserted by No I of the O of 11 Sept. 2020 (Extension; Test Costs), in force since 18 Sept. 2020 (AS 2020 3695).
 [^93]: Inserted by No I of the O of 23 June 2021, in force since 26 June 2021 (AS 2021 378).
-[^94]: Amended by No II of the O of 12 Aug. 2020 (Requirement to wear Masks in Aircraft; Large-scale Events), in force since 15 Aug. 2020 (AS 2020 3547).
-[^95]: Repealed by No II of the O of 12 Aug. 2020 (Requirement to wear Masks in Aircraft; Large-scale Events), with effect from 15 Aug. 2020 (AS 2020 3547).
-[^96]: Inserted by No I of the O of 11 Sept. 2020 (Extension; Test Costs), in force since 14 Sept. 2020 (AS 2020 3695).
-[^97]: SR 818.102.2
-[^98]: SR 812.213
-[^99]: SR 930.115
-[^100]: SR 818.101.26
-[^101]: SR 818.101.27
-[^102]: SR 832.10
-[^103]: SR 832.102
-[^104]: SR 831.20
-[^105]: In force until 31 Aug. 2021 (AS 2021 145).
-[^106]: SR 818.101.26
-[^107]: AS 2021 297
-[^108]: SR 818.101.26
+[^94]: Inserted by No I of the O of 25 Aug. 2021, in force since 30 Aug. 2021 (AS 2021 507).
+[^95]: Amended by No II of the O of 12 Aug. 2020 (Requirement to wear Masks in Aircraft; Large-scale Events), in force since 15 Aug. 2020 (AS 2020 3547).
+[^96]: Repealed by No II of the O of 12 Aug. 2020 (Requirement to wear Masks in Aircraft; Large-scale Events), with effect from 15 Aug. 2020 (AS 2020 3547).
+[^97]: Inserted by No I of the O of 11 Sept. 2020 (Extension; Test Costs), in force since 14 Sept. 2020 (AS 2020 3695).
+[^98]: SR 818.102.2
+[^99]: SR 812.213
+[^100]: SR 930.115
+[^101]: SR 818.101.26
+[^102]: SR 818.101.27
+[^103]: SR 832.10
+[^104]: SR 832.102
+[^105]: SR 831.20
+[^106]: In force until 30 Sept. 2021 (AS 2021 145, 507).
+[^107]: SR 818.101.26
+[^108]: AS 2021 297
+[^109]: In force until 30 Sept. 2021 (AS 2021 507).
+[^110]: SR 818.101.26

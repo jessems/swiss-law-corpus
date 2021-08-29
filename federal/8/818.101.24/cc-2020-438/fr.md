@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Ordonnance 3 du 19 juin 2020 sur les mesures destinées à lutter contre le coronavirus (COVID-19) (Ordonnance 3 COVID-19)"
 lang: "fr"
-version: "2021-08-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210825/fr/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210825-fr-xml-1.xml"
+version: "2021-08-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210830/fr/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210830-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance 3<br>sur les mesures destinées à lutter contre le coronavirus<br>(C
 
 (Ordonnance 3 COVID-19)
 
-du 19 juin 2020 (Etat le 25 août 2021)
+du 19 juin 2020 (Etat le 30 août 2021)
 
 Le Conseil fédéral suisse,
 
@@ -234,7 +234,7 @@ La Confédération peut distribuer contre paiement sur le marché, par elle-mêm
 
 <sup>4</sup> Après avoir déposé une demande d’autorisation pour un vaccin contre le COVID-19 et une demande d’autorisation d’exploitation au sens de l’art. 10, al. 1, let. b, de la loi du 15 décembre 2000 sur les produits thérapeutiques, le requérant peut charger une entreprise titulaire d’une autorisation d’importer ou de faire le commerce de gros d’importer le vaccin contre le COVID-19 avant même son autorisation et de le stocker jusqu’à que cette dernière soit délivrée. L’entreprise mandatée doit respecter les règles internationales de bonnes pratiques de distribution au sens de l’annexe 4 de l’ordonnance du 14 novembre 2018 sur les autorisations dans le domaine des médicaments[^36].[^37]
 
-###### Art. 23 Exceptions pour les dispositifs médicaux: généralités[^38]
+###### Art. 23 Exceptions pour les dispositifs médicaux[^38]
 
 <sup>1</sup> Swissmedic peut, sur demande, autoriser la mise sur le marché et la mise en service de dispositifs médicaux pour lesquels aucune procédure d’évaluation de la conformité au sens de l’art. 23 de l’ordonnance du 1<sup>er</sup> juillet 2020 sur les dispositifs médicaux (ODim)[^39] [^40] n’a été réalisée, si leur utilisation en vue de prévenir et de combattre le coronavirus en Suisse relève de l’intérêt de la santé publique ou de la sécurité ou de la santé des patients et si, compte tenu de leur destination, il est démontré de façon suffisante qu’ils remplissent les exigences fondamentales et qu’ils sont efficaces et performants.
 
@@ -281,66 +281,43 @@ Les tests rapides non automatisés à usage individuel pour la détection direct
 
 <sup>1bis</sup> Ils peuvent également être effectués au sein et par des organisations de soins et d’aide ou par celles-ci à domicile ainsi que par des assistants au sens de la loi fédérale du 19 juin 1959 sur l’assurance-invalidité (LAI)[^53].[^54]
 
-<sup>2</sup> Les tests rapides SARS-CoV-2 peuvent aussi être effectués en dehors des établissements visés à l’al. 1, à condition qu’un responsable de laboratoire, un médecin ou un pharmacien assume la responsabilité du respect des exigences fixées aux art. 24 à 24*b*.
+<sup>2</sup> Les tests rapides SARS-CoV-2 peuvent aussi être effectués en dehors du site des établissements visés à l’al. 1, à condition qu’un responsable de laboratoire, un médecin ou un pharmacien assume la responsabilité du respect des exigences prévues au présent article ainsi qu’aux art. 24 et 24*b*.[^55]
 
-<sup>3</sup>
-
-Les tests rapides SARS-CoV-2 basés sur des analyses de biologie moléculaire peuvent être effectués uniquement:
-
-- a. dans les établissements visés à l’al. 1, let. a;
-- b. en dehors de ces établissements, à condition que le chef de laboratoire d’un tel établissement assume la responsabilité de la réalisation des tests.
+<sup>3</sup> Les établissements au sens de l’al 1, let. a, qui effectuent des tests rapides SARS-CoV-2 en dehors de leur site doivent déclarer cette offre au canton.[^56]
 
 <sup>4</sup>
 
-Les établissements visés aux al. 1, let. b, et 1<sup>bis</sup> peuvent effectuer des tests rapides SARS-CoV-2 avec application par un professionnel sans autorisation au sens de l’art. 16 LEp et en dehors du milieu confiné si les conditions suivantes sont remplies:[^55]
+Les établissements visés aux al. 1, let. b, et 1<sup>bis</sup> peuvent effectuer des tests rapides SARS-CoV-2 avec application par un professionnel sans autorisation au sens de l’art. 16 LEp et en dehors du milieu confiné si les conditions suivantes sont remplies:[^57]
 
 - a. des mesures de sécurité ainsi que des plans de protection appropriés pour la protection de l’être humain, des animaux, de l’environnement et de la diversité biologique sont prévus et respectés;
-- b.[^56] les tests sont effectués uniquement par des personnes spécifiquement instruites à cette fin et selon les instructions du fabricant du test;
+- b.[^58] les tests sont effectués uniquement par des personnes spécifiquement instruites à cette fin et selon les instructions du fabricant du test;
 - c. les résultats sont interprétés sous la supervision de personnes possédant l’expertise spécifique nécessaire; il est possible de faire appel à des spécialistes externes;
 - d. les établissements établissent une documentation prouvant la traçabilité et la qualité des systèmes de test mis en place; ils doivent conserver cette documentation;
 - e. les établissements sont habilités à effectuer de tels tests par le canton.
 
-<sup>4bis</sup>
+<sup>4bis</sup> Les tests rapides SARS-CoV-2 destinés à l’usage personnel par le public (autotests SARS-CoV-2) peuvent être remis et utilisés à condition qu’ils soient prévus et certifiés pour l’usage personnel conformément aux indications du fabricant.[^59]
 
-Les tests rapides SARS-CoV-2 destinés à l’usage personnel par le public (autotests SARS-CoV-2) peuvent être remis et utilisés à condition qu’ils:
+<sup>5</sup> Par tests rapides SARS-CoV-2, on entend des méthodes directes qui détectent les antigènes du SARS-CoV-2. Les tests ne sont pas automatisés et sont effectués avec un minimum d’instruments; seule la lecture des résultats peut être automatisée.[^60]
 
-- a. soient prévus et certifiés pour l’usage personnel conformément aux indications du fabricant;
-- b. remplissent les exigences de l’art. 24*a* et les critères minimaux fixés à l’annexe 5*a*, ch. 3.[^57]
+###### Art. 24a[^61] Tests rapides SARS-CoV-2 autorisés avec application par un professionnel
 
-<sup>5</sup> Par tests rapides SARS-CoV-2, on entend des méthodes qui détectent directement les antigènes ou l’acide ribonucléique du SARS-CoV-2. Les tests ne sont pas automatisés et sont effectués avec un minimum d’instruments; seule la lecture des résultats peut être automatisée.
+<sup>1</sup> Pour les tests rapides SARS-CoV-2 avec application par un professionnel, seuls peuvent être utilisés les systèmes de test qui ont été autorisés dans l’UE pour établir le certificat COVID numérique de l’UE.
 
-###### Art. 24a[^58] Tests rapides SARS-CoV-2 autorisés[^59]
+<sup>2</sup> En dérogation à l’al. 1, d’autres systèmes de test peuvent être utilisés si les tests rapides SARS-CoV-2 sont effectués par des laboratoires autorisés au sens de l’art. 16 LEp et par des points de prélèvement de l’échantillon exploités par ces mêmes laboratoires.
 
-<sup>1</sup> Pour les tests rapides SARS-CoV-2, seuls peuvent être utilisés les systèmes de test pour lesquels la validation indépendante d’un laboratoire autorisé au sens de l’art. 16 LEp a démontré que la fiabilité et la performance satisfont aux critères minimaux visés par l’annexe 5*a*.[^60]
+###### Art. 24b[^62] Information du canton quant au résultat de test positif en l’absence d’un diagnostic de confirmation
 
-<sup>2</sup> En lieu et place des systèmes de test visés à l’al. 1, il est possible, dans des cas d’espèce, d’utiliser des systèmes validés par des établissements ou des laboratoires européens reconnus, pour autant que l’OFSP reconnaisse cette validation.[^61]
+Lorsque, après un résultat positif, le test rapide SARS-CoV-2 ne donne pas lieu à un diagnostic de confirmation et que le DFI n’a pas fixé la déclaration du résultat du test rapide SARS-CoV-2 au sens de l’art. 19 de l’ordonnance du 29 avril 2015 sur les épidémies[^63], l’établissement ou la personne responsable de l’exécution du test doit informer le service cantonal chargé du traçage des contacts quant au résultat positif.
 
-<sup>3</sup> Les systèmes de test visés aux al. 1 et 2 ne peuvent être utilisés que dans la mesure où cela ne compromet pas l’approvisionnement en matériel de test des laboratoires visés à l’art. 24, al. 1, let. a.
+###### Art. 24c[^64] Listes des tests rapides SARS-CoV-2
 
-<sup>4</sup> Le DFI peut adapter l’annexe 5*a* aux développements techniques et scientifiques.
+L’OFSP établit des listes actualisées des tests rapides SARS-CoV-2 avec application par un professionnel visés à l’art. 24*a* et des autotests SARS-CoV-2 visés à l’art. 24, al. 4<sup>bis</sup>, et les publie sur son site Internet.
 
-<sup>5</sup>
-
-Les al. 1 à 4 ne s’appliquent pas aux tests rapides SARS-CoV-2 effectués par:
-
-- a. les laboratoires autorisés au sens de l’art. 16 LEp et les points de prélèvement de l’échantillon exploités par ceux-ci;
-- b. les établissements qui ne sont pas des laboratoires, mais qui sont contractuellement sous la surveillance et la responsabilité directes et actives d’un laboratoire autorisé et dont l’activité est exploitée par celui-ci.[^62]
-
-###### Art. 24b[^63] Information du canton quant au résultat de test positif en l’absence d’un diagnostic de confirmation
-
-Lorsque, après un résultat positif, le test rapide SARS-CoV-2 ne donne pas lieu à un diagnostic de confirmation et que le DFI n’a pas fixé la déclaration du résultat du test rapide SARS-CoV-2 au sens de l’art. 19 de l’ordonnance du 29 avril 2015 sur les épidémies[^64], l’établissement ou la personne responsable de l’exécution du test doit informer le service cantonal chargé du traçage des contacts quant au résultat positif.
-
-###### Art. 24c[^65] Liste des tests rapides SARS-CoV-2
-
-<sup>1</sup> L’OFSP établit une liste des tests rapides SARS-CoV-2 qui peuvent être utilisés.
-
-<sup>2</sup> Il publie la liste sur son site Internet et l’actualise.
-
-###### Art. 24d[^66] Compétence des cantons dans la réalisation des tests rapides SARS-CoV-2
+###### Art. 24d[^65] Compétence des cantons dans la réalisation des tests rapides SARS-CoV-2
 
 Les cantons sont responsables du contrôle du respect des exigences fixées aux art. 24 à 24*b*et de leur mise en œuvre pour les tests rapides SARS-CoV-2 qui ne sont pas effectués dans les établissements visés à l’art. 24, al. 1, let. a.
 
-###### Art. 24e[^67] Communication de données
+###### Art. 24e[^66] Communication de données
 
 Swissmedic peut communiquer aux services fédéraux visés à l’art. 12, al. 1, les données relatives aux biens médicaux importants, dans la mesure où elles sont nécessaires à l’exécution de la présente ordonnance. Ces données ne doivent pas contenir de données personnelles sensibles.
 
@@ -359,7 +336,7 @@ Swissmedic peut communiquer aux services fédéraux visés à l’art. 12, al. 1
 
 <sup>3</sup> Les hôpitaux et cliniques doivent veiller à ce que l’approvisionnement en médicaments pour les patients atteints du COVID-19 ainsi que pour les examens et traitements urgents soit garanti dans les domaines stationnaire et ambulatoire.
 
-###### Art. 26[^68] Prise en charge des coûts des analyses pour le SARS-CoV-2
+###### Art. 26[^67] Prise en charge des coûts des analyses pour le SARS-CoV-2
 
 <sup>1</sup> La Confédération prend en charge les coûts des analyses pour le SARS-CoV-2 aux conditions prévues à l’annexe 6 et jusqu’à concurrence des montants maximaux fixés à l’annexe 6.
 
@@ -367,9 +344,11 @@ Swissmedic peut communiquer aux services fédéraux visés à l’art. 12, al. 1
 
 <sup>3</sup> Pour les analyses pour le SARS-CoV-2 visées à l’annexe 6, la demande adressée au laboratoire doit contenir les indications nécessaires à la facturation électronique, notamment le numéro d’assuré ou de client de la personne testée auprès de l’assureur.
 
-<sup>4</sup> Aucune participation aux coûts au sens de l’art. 64 de la loi fédérale du 18 mars 1994 sur l’assurance-maladie (LAMal)[^69] n’est prélevée pour les prestations énumérées à l’annexe 6.
+<sup>4</sup> Aucune participation aux coûts au sens de l’art. 64 de la loi fédérale du 18 mars 1994 sur l’assurance-maladie (LAMal)[^68] n’est prélevée pour les prestations énumérées à l’annexe 6.
 
 <sup>5</sup> Dans le cadre des prestations énumérées à l’annexe 6, les fournisseurs de prestations ne peuvent facturer aucun coût supplémentaire aux personnes testées. En outre, ils doivent répercuter sur le débiteur de la rémunération les avantages directs ou indirects sur la base des montants énumérés à l’annexe 6.
+
+<sup>6</sup> Si le fournisseur de prestations propose des prestations visées à l’annexe 6 devant être payées par la personne testée, il doit informer celle-ci, avant la réalisation du test, de la possibilité de prise en charge des coûts en vertu de l’art. 26*b*.[^69]
 
 ###### Art. 26a[^70] Débiteurs de la rémunération des prestations
 
@@ -506,15 +485,19 @@ Les équipements de protection individuelle autorisés en vertu de l’art. 24 d
 
 <sup>3</sup> Les demandes en suspens au moment de l’entrée en vigueur de la modification du 23 juin 2021 sont traitées conformément à l’art. 23*a* de l’ancien droit.
 
+###### Art. 28c[^94] Disposition transitoire relative de la modification du 25 août 2021
+
+Les tests rapides SARS-CoV-2 avec application par un professionnel autorisés en vertu de l’art. 24*a* du droit en vigueur peuvent continuer à être utilisés jusqu’au 25 octobre 2021 dans le respect des exigences visées à l’art. 24.
+
 ###### Art. 29 Entrée en vigueur et durée de validité
 
 <sup>1</sup> La présente ordonnance entre en vigueur le 22 juin 2020 à 0 h 00.
 
-<sup>2</sup> Elle a effet jusqu’au 13 septembre 2020.[^94]
+<sup>2</sup> Elle a effet jusqu’au 13 septembre 2020.[^95]
 
-<sup>3</sup> ...[^95]
+<sup>3</sup> ...[^96]
 
-<sup>4</sup> La durée de validité de la présente ordonnance est prolongée jusqu’au 31 décembre 2021.[^96]
+<sup>4</sup> La durée de validité de la présente ordonnance est prolongée jusqu’au 31 décembre 2021.[^97]
 
 Annexe 1
 
@@ -576,7 +559,7 @@ Annexe 1a
   - b. autorisé par l’Agence européenne des médicaments pour l’Union européenne et complètement administré, conformément aux prescriptions ou aux recommandations de l’État dans lequel la vaccination a été effectuée, ou
   - c. autorisé selon la liste des situations d’urgences de l’OMS et complètement administré, conformément aux prescriptions ou aux recommandations de l’État dans lequel la vaccination a été effectuée.
 - 2 La durée pendant laquelle les personnes vaccinées sont exemptées de l’interdiction d’entrée au sens de l’art. 4, al. 1, est de 12 mois à compter de la vaccination complète; pour le vaccin Janssen, la durée est de 12 mois à compter du 22e jour qui suit la vaccination complète.
-- 3 La vaccination peut être prouvée au moyen du certificat COVID-19 au sens de l’art. 1, let. a, ch. 1, de l’ordonnance COVID-19 du 4 juin 2021 certificats[^97] ou d’un certificat étranger reconnu conformément à la section 7 de l’ordonnance COVID-19 certificats.
+- 3 La vaccination peut être prouvée au moyen du certificat COVID-19 au sens de l’art. 1, let. a, ch. 1, de l’ordonnance COVID-19 du 4 juin 2021 certificats[^98] ou d’un certificat étranger reconnu conformément à la section 7 de l’ordonnance COVID-19 certificats.
 - 4
   La preuve peut aussi être fournie d’une autre manière que selon le ch. 3. Elle doit correspondre à une forme actuellement usuelle. Outre le nom, le prénom et la date de naissance de la personne concernée, elle doit contenir les informations suivantes:
   - a. la date du vaccin;
@@ -699,7 +682,7 @@ Annexe 4
 
 49. Sotrovimab
 
-## 2. Dispositifs médicaux au sens de l’ordonnance du 17 octobre 2001 <br>sur les dispositifs médicaux[^98]
+## 2. Dispositifs médicaux au sens de l’ordonnance du 17 octobre 2001 <br>sur les dispositifs médicaux[^99]
 
 1. Appareils de respiration
 
@@ -723,7 +706,7 @@ Annexe 4
 
 ## 3. Équipements de protection individuelle et autres équipements
 
-### 3.1 Équipements de protection individuelle au sens de l’ordonnance <br>du 25 octobre 2017 sur les EPI[^99]
+### 3.1 Équipements de protection individuelle au sens de l’ordonnance <br>du 25 octobre 2017 sur les EPI[^100]
 
 - 1. Masques de protection respiratoire (FFP2 et FFP3)
 - 2. Surblouses
@@ -750,46 +733,6 @@ Annexe 5
 
 Annexe 5a
 
-(art. 23*a*, al. 2, let. e, 24, al. 4<sup>bis</sup>, let. b, et 24*a*, al. 1)
-
-# Critères minimaux relatifs à la fiabilité et à la performance <br>des tests rapides SARS-CoV-2
-
-## 1 Généralités
-
-- 1.1 Les tests à valider doivent être comparés à une amplification en chaîne par polymérase en temps réel après transcription inverse (RT-PCR) réalisée à partir d’un prélèvement nasopharyngé. Pour calculer la spécificité de tests rapides SARS-CoV-2 basés sur des analyses de biologie moléculaire et effectués à partir d’un échantillon de salive, il est également possible de comparer le test à valider avec une RT-PCR réalisée à partir dʼun prélèvement salivaire.
-- 1.2 Une validation indépendante est requise pour l’utilisation de tests rapides SARS-CoV-2.
-
-## 2 Critères pour les tests rapides SARS-CoV-2 avec application par un professionnel selon le «standard diagnostic»
-
-### 2.1 Critères de la validation clinique
-
-- 2.1.1 L’examen de la sensibilité et de la spécificité dans la validation clinique doit se baser sur au moins 100 échantillons positifs et 300 échantillons négatifs au SARS-CoV-2. Les échantillons utilisés doivent provenir de patients symptomatiques au sens des critères cliniques de l’OFSP et ayant été testés au cours des 4 premiers jours suivant le début des symptômes.
-- 2.1.2 La sensibilité du test doit être d’au moins 85 % et sa spécificité d’au moins 99 %.
-
-### 2.2 Critères de validation technique des tests rapides antigéniques SARS-CoV-2 effectués par prélèvement nasopharyngé
-
-- 2.2.1 L’examen de la sensibilité et de la spécificité dans la validation technique doit se baser sur au moins 100 échantillons positifs et 300 échantillons négatifs au SARS-CoV-2, dont au moins 50 échantillons avec une charge virale d’au moins 10e5 copies/ml.
-- 2.2.2
-  Les tests rapides antigéniques SARS-CoV-2 à valider doivent atteindre les valeurs de sensibilité minimales suivantes en fonction du nombre de copies du virus:
-  - – pour 10e7 copies/ml: 95 %
-  - – pour 10e6 copies/ml: 90 %
-  - – pour 10e5 copies/ml: 80 %
-- 2.2.3 La spécificité du test doit atteindre au minimum 99 %.
-
-## 3 Critères de validation clinique des tests rapides SARS-CoV-2 avec application par un professionnel selon le «standard screening» et des autotests SARS-CoV-2
-
-### 3.1 Sensibilité
-
-- 3.1.1 L’examen de la sensibilité doit se baser sur au moins 100 échantillons positifs au SARS-CoV-2. Les échantillons utilisés doivent provenir de patients symptomatiques ayant été testés au cours des 7 premiers jours suivant le début des symptômes.
-- 3.1.2 La sensibilité du test doit être d’au moins 80 %.
-
-### 3.2 Spécificité
-
-- 3.2.1 L’examen de la spécificité doit se baser sur au moins 100 échantillons négatifs au SARS-CoV-2. Les échantillons utilisés doivent provenir de patients asymptomatiques sans risque concret d’exposition.
-- 3.2.2 La spécificité du test doit être d’au moins 97 %.
-- 3.3 Réactivité croisée: des échantillons présentant une forte concentration de coronavirus humains apparentés, dont au moins le coronavirus humain 229E, le coronavirus humain OC43, le coronavirus humain NL63 ou le coronavirus humain HKU1, sont également examinés.
-- 3.4 Interférence: des échantillons positifs à des agents pathogènes lorsque ceux-ci peuvent provoquer des symptômes analogues (Influenza A, B; VRS) ou peuvent interférer avec le principe du test (*Staphylococcus aureus* positif à la protéine A avec prélèvement nasal comme matrice de l’échantillon) sont également examinés.
-
 Annexe 6
 
 (art. 26, 26*a*, 26*b* et 26*c*)
@@ -804,33 +747,33 @@ Annexe 6
   La Confédération ne prend en charge les coûts des analyses de biologie moléculaire pour le SARS-CoV-2 que dans les cas suivants:
   - a. pour les personnes symptomatiques;
   - b. pour les personnes-contacts qui sont en quarantaine;
-  - c. pour les personnes souhaitant mettre fin de manière anticipée à une quarantaine-contact en vertu de l’art. 3*e* de l’ordonnance COVID-19 du 19 juin 2020 situation particulière[^100];
-  - d. pour les personnes souhaitant mettre fin de manière anticipée à la quarantaine-voyage visée à l’art. 7, al. 4, de l’ordonnance COVID-19 du 27 janvier 2021 mesures dans le domaine du transport international de voyageurs[^101];
+  - c. pour les personnes souhaitant mettre fin de manière anticipée à une quarantaine-contact en vertu de l’art. 3*e* de l’ordonnance COVID-19 du 19 juin 2020 situation particulière[^101];
+  - d. pour les personnes souhaitant mettre fin de manière anticipée à la quarantaine-voyage visée à l’art. 7, al. 4, de l’ordonnance COVID-19 du 27 janvier 2021 mesures dans le domaine du transport international de voyageurs[^102];
   - e. pour les personnes qui reçoivent une notification de l’application SwissCovid selon laquelle elles ont potentiellement eu un contact étroit avec une personne infectée au SARS-CoV-2; la Confédération prend en charge les coûts pour un test unique, qui peut être effectué au plus tôt le 5<sup>e</sup> jour après la notification de l’application SwissCovid;
   - f. pour les personnes domiciliées à l’étranger qui travaillent ou suivent une formation en Suisse, à condition qu’elles aient l’obligation, à l’entrée dans leur pays de domicile, de présenter un résultat négatif à un test de biologie moléculaire pour le SARS-CoV-2 et que les coûts ne soient pas pris en charge autrement;
   - g. pour les personnes domiciliées en Suisse qui travaillent ou suivent une formation à l’étranger, à condition qu’elles aient l’obligation, à l’entrée dans le pays étranger, de présenter un résultat négatif à un test de biologie moléculaire pour le SARS-CoV-2 et que les coûts ne soient pas pris en charge autrement;
   - h.
     après un résultat positif d’un:
-    - – test rapide SARS-CoV-2 avec application par un professionnel, que le test ait été effectué avec un test rapide SARS-CoV-2 selon le «standard diagnostic» ou selon le «standard screening»,
+    - – test rapide SARS-CoV-2 avec application par un professionnel,
     - – autotest SARS-CoV-2;
-  - i. après un résultat positif d’une analyse poolée de biologie moléculaire conformément au ch. 1.2, 2.2 ou 3.2;
+  - i. après un résultat positif d’une analyse poolée de biologie moléculaire;
   - j. pour un contrôle et une enquête d’entourage ordonnés par un médecin.
 - 1.1.2
   Elle ne prend en charge les coûts que si les prestations ont été fournies par les fournisseurs suivants:
   - a.
     pour le prélèvement de l’échantillon par:
     - 1.
-      les fournisseurs de prestations suivants visés par la LAMal<sup>[^102]</sup>:
+      les fournisseurs de prestations suivants visés par la LAMal<sup>[^103]</sup>:
       - – médecins
       - – pharmaciens
       - – hôpitaux
-      - – laboratoires visés à l’art. 54, al. 3, de l’ordonnance du 27 juin 1995 sur l’assurance-maladie (OAMal)<sup>[^103]</sup> et laboratoires d’hôpitaux visés à l’art. 54, al. 2, OAMal, qui disposent d’une autorisation conformément à l’art. 16, al. 1, LEp
+      - – laboratoires visés à l’art. 54, al. 3, de l’ordonnance du 27 juin 1995 sur l’assurance-maladie (OAMal)<sup>[^104]</sup> et laboratoires d’hôpitaux visés à l’art. 54, al. 2, OAMal, qui disposent d’une autorisation conformément à l’art. 16, al. 1, LEp
       - – établissements médico-sociaux
       - – organisations de soins et d’aide à domicile,
     - 2. les centres de tests exploités par le canton ou sur son mandat,
     - 3. les institutions médico-sociales qui admettent des personnes en vue de traitements ou de soins, de mesures de réadaptation ou de réadaptation socioprofessionnelle ou d’occupation,
-    - 4. les assistants au sens de la LAI[^104];
-- b. pour l’analyse par les laboratoires visés à l’art. 54, al. 3, OAMal<sup>[^105]</sup> et les laboratoires d’hôpitaux visés à l’art. 54, al. 2, OAMal, qui disposent d’une autorisation conformément à l’art. 16, al. 1, LEp.
+    - 4. les assistants au sens de la LAI[^105];
+- b. pour l’analyse par les laboratoires visés à l’art. 54, al. 3, OAMal<sup>[^106]</sup> et les laboratoires d’hôpitaux visés à l’art. 54, al. 2, OAMal, qui disposent d’une autorisation conformément à l’art. 16, al. 1, LEp.
 - 1.1.3
   Elle prend en charge au maximum 153,50 francs pour les analyses de biologie moléculaire pour le SARS-CoV-2. Ce montant comprend les prestations et les coûts suivants:
   - a. pour le prélèvement de l’échantillon:
@@ -838,6 +781,7 @@ Annexe 6
 | Prestation | Montant maximal |
 |---|---|
 | Pour la réalisation de l’entretien avec le patient, le prélèvement de l’échantillon, y compris le matériel de protection | 22,50 francs |
+| Pour la surveillance du prélèvement de l’échantillon par la personne à tester et l’attribution de l’échantillon à la personne | 15 francs |
 | Pour la transmission du résultat de l’analyse à la personne testée et aux autorités compétentes selon l’art. 12, al. 1, LEp, pour la demande du code d’autorisation généré par l’application de traçage de proximité pour le coronavirus SARS-CoV-2 (système TP) en cas d’infection avérée et pour l’établissement du certificat de test COVID-19 | 2,50 francs |
 | Pour un entretien détaillé médecin-patient avec pose de l’indication par le médecin, pour autant qu’un tel entretien soit effectué | 22,50 francs |
 
@@ -879,13 +823,13 @@ Annexe 6
     - 4. les assistants visés par la LAI;
   - b. pour l’analyse par les laboratoires visés à l’art. 54, al. 3, OAMal et les laboratoires d’hôpitaux visés à l’art. 54, al. 2, OAMal, qui disposent d’une autorisation conformément à l’art. 16, al. 1, LEp.
 - 1.2.3
-  Elle prend en charge au maximum 337,50 francs pour les analyses poolées de biologie moléculaire pour le SARS-CoV-2. Ce montant comprend les prestations et les coûts suivants:
+  Elle prend en charge au maximum 315 francs pour les analyses poolées de biologie moléculaire pour le SARS-CoV-2. Ce montant comprend les prestations et les coûts suivants:
   - a. pour le prélèvement de l’échantillon:
 
 | Prestation | Montant maximal |
 |---|---|
 | Pour la réalisation de l’entretien avec le patient, le prélèvement de l’échantillon, y compris le matériel de protection | 22,50 francs |
-| Pour un entretien détaillé médecin-patient avec pose de l’indication par le médecin, pour autant qu’un tel entretien soit effectué | 22,50 francs |
+| Pour la surveillance du prélèvement de l’échantillon par la personne à tester et l’attribution de l’échantillon à la personne | 15 francs |
 
 - b. pour l’analyse poolée de biologie moléculaire:
 
@@ -953,7 +897,7 @@ Annexe 6
 ### 1.4 Analyses des antigènes du SARS-CoV-2 par immunologie et tests rapides SARS-CoV-2 avec application par un professionnel
 
 - 1.4.1
-  La Confédération prend en charge les coûts pour les analyses des antigènes du SARS-CoV-2 par immunologie et pour les tests rapides SARS-CoV-2 avec application par un professionnel selon le «standard diagnostic» uniquement dans les cas suivants:
+  La Confédération prend en charge les coûts pour les analyses des antigènes du SARS-CoV-2 par immunologie et pour les tests rapides SARS-CoV-2 avec application par un professionnel uniquement dans les cas suivants:
   - a. pour les personnes symptomatiques;
   - b. pour les personnes-contacts qui sont en quarantaine,
   - c. pour les personnes souhaitant mettre fin de manière anticipée à une quarantaine-contact en vertu de l’art. 3*e* de l’ordonnance COVID-19 situation particulière;
@@ -961,12 +905,12 @@ Annexe 6
   - e. pour les personnes qui reçoivent une notification de l’application SwissCovid selon laquelle elles ont potentiellement eu un contact étroit avec une personne infectée au SARS-CoV-2; la Confédération prend en charge les coûts pour un test unique, qui peut être effectué au plus tôt le 5<sup>e</sup> jour après la notification de l’application SwissCovid;
   - f. pour les personnes domiciliées à l’étranger qui travaillent ou suivent une formation en Suisse, à condition qu’elles aient l’obligation, à l’entrée dans leur pays de domicile, de présenter un résultat négatif à une analyse des antigènes du SARS-CoV-2 par immunologie ou à un test rapide SARS-CoV-2 avec application par un professionnel et que les coûts ne soient pas pris en charge autrement;
   - g. pour les personnes domiciliées en Suisse qui travaillent ou suivent une formation à l’étranger, à condition qu’elles aient l’obligation, à l’entrée dans le pays étranger, de présenter un résultat négatif à une analyse des antigènes du SARS-CoV-2 par immunologie ou à un test rapide SARS-CoV-2 avec application par un professionnel et que les coûts ne soient pas pris en charge autrement;
-  - h. après un résultat positif d’une analyse poolée de biologie moléculaire au sens du ch. 1.2, 2.2 ou 3.2;
+  - h. après un résultat positif d’une analyse poolée de biologie moléculaire;
   - i. pour un contrôle et une enquête d’entourage ordonnés par un médecin;
-  - j. pour toutes les personnes qui ne remplissent pas les critères des let. a à i.
-- 1.4.2 En outre, elle prend en charge les coûts pour les tests rapides SARS-CoV-2 avec application par un professionnel selon le «standard screening» dans les cas visés au ch. 1.4.1, let. f, g et j.
+  - j.[^107] pour toutes les personnes qui ne remplissent pas les critères des let. a à i.
+- 1.4.2 ...
 - 1.4.3
-  Elle prend en charge les coûts pour les analyses des antigènes du SARS-CoV-2 par immunologie et pour les tests rapides SARS-CoV-2 avec application par un professionnel selon le «standard diagnostic» et selon le «standard screening» uniquement si les prestations sont fournies par les fournisseurs de prestations suivants:
+  Elle prend en charge les coûts uniquement si les prestations sont fournies par les fournisseurs de prestations suivants:
   - a.
     pour le prélèvement de l’échantillon et l’analyse par :
     - 1.
@@ -981,7 +925,7 @@ Annexe 6
     - 3. les institutions médico-sociales qui admettent des personnes en vue de traitements ou de soins, de mesures de réadaptation ou de réadaptation socioprofessionnelle ou d’occupation,
     - 4. les assistants visés par la LAI.
 - 1.4.4
-  Elle prend en charge au maximum 88,50 francs pour les analyses des antigènes du SARS-CoV-2 et pour les tests rapides SARS-CoV-2 avec application par un professionnel selon le «standard diagnostic» ou le «standard screening». Ce montant comprend les prestations et les coûts suivants:
+  Elle prend en charge au maximum 88,50 francs pour les analyses des antigènes du SARS-CoV-2 par immunologie et pour les tests rapides SARS-CoV-2 avec application par un professionnel. Ce montant comprend les prestations et les coûts suivants:
   - a. pour le prélèvement de l’échantillon:
 
 | Prestation | Montant maximal |
@@ -990,7 +934,7 @@ Annexe 6
 | Pour la transmission du résultat de l’analyse à la personne testée et aux autorités compétentes selon l’art. 12, al. 1, LEp, pour la demande du code d’autorisation généré par le système TP en cas d’infection avérée et pour l’établissement du certificat de test COVID-19 | 2,50 francs |
 | Pour l’entretien détaillé médecin-patient avec pose de l’indication par le médecin, pour autant qu’un tel entretien soit effectué | 22,50 francs |
 
-- b. pour l’analyse des antigènes du SARS-CoV-2 par immunologie et un test rapide SARS-CoV-2 avec application par un professionnel selon le «standard diagnostic» ou le «standard screening»:
+- b. pour l’analyse des antigènes du SARS-CoV-2 par immunologie et pour un test rapide SARS-CoV-2 avec application par un professionnel:
 
 | Prestation | Montant maximal |
 |---|---|
@@ -1037,10 +981,10 @@ Annexe 6
 
 ## 2 Tarif réduit pour les dépistages ciblés et répétitifs
 
-### 2.1 Tests rapides SARS-CoV-2 avec application par un professionnel selon le «standard diagnostic» et selon le «standard screening»
+### 2.1 Tests rapides SARS-CoV-2 avec application par un professionnel
 
 - 2.1.1
-  La Confédération prend en charge les coûts pour les tests rapides SARS-CoV-2 avec application par un professionnel selon le «standard diagnostic» et selon le «standard screening» uniquement dans les cas suivants:
+  La Confédération prend en charge les coûts pour les tests rapides SARS-CoV-2 avec application par un professionnel uniquement dans les cas suivants:
   - a. en cas de tests ciblés et répétitifs dans les écoles, les universités et les établissements de formation en vue de prévenir et de détecter les foyers, pour autant que le service cantonal compétent le prévoie et présente un projet à lʼOFSP;
   - b. dans des situations à fort risque de transmission, pour autant que le service cantonal compétent le prévoie et présente un projet à l’OFSP;
   - c. dans le cadre des tests limités dans le temps, dans l’environnement des foyers dʼinfection incontrôlés, pour autant que le service cantonal compétent le prévoie;
@@ -1060,7 +1004,7 @@ Annexe 6
     - 2. les centres de tests exploités par le canton ou sur son mandat,
     - 3. les institutions médico-sociales qui admettent des personnes en vue de traitements ou de soins, de mesures de réadaptation ou de réadaptation socioprofessionnelle ou d’occupation,
     - 4. les assistants visés par la LAI.
-- 2.1.3 Elle prend en charge au maximum 28 francs pour un test rapide SARS-CoV-2 avec application par un professionnel selon le «standard diagnostic» ou selon le «standard screening». Ce montant comprend les prestations et les coûts suivants:
+- 2.1.3 Elle prend en charge au maximum 28 francs pour un test rapide SARS-CoV-2 avec application par un professionnel. Ce montant comprend les prestations et les coûts suivants:
 
 | Prestation | Montant maximal |
 |---|---|
@@ -1071,10 +1015,10 @@ Annexe 6
 
 - 2.2.1
   La Confédération prend en charge les coûts des analyses poolées de biologie moléculaire pour le SARS-CoV-2 uniquement dans les cas suivants:
-  - a. en cas de tests ciblés et répétitifs dans les écoles, les universités et les établissements de formation en vue de prévenir et de détecter les foyers, pour autant que le service cantonal compétent le prévoie et présente un projet à lʼOFSP;
-  - b. dans des situations à fort risque de transmission, pour autant que le service cantonal compétent le prévoie et présente un projet à l’OFSP;
+  - a. en cas de tests ciblés et répétitifs dans les écoles, les universités et les établissements de formation en vue de prévenir et de détecter les foyers, pour autant que le service cantonal compétent le prévoie et présente un projet à lʼOFSP ou que les tests soient coordonnés via une plateforme mise à disposition par la Confédération;
+  - b. dans des situations à fort risque de transmission, pour autant que le service cantonal compétent le prévoie et présente un projet à l’OFSP ou que les tests soient coordonnés via une plateforme mise à disposition par la Confédération;
   - c. dans le cadre des tests limités dans le temps, dans l’environnement des foyers dʼinfection incontrôlés, pour autant que le service cantonal compétent le prévoie;
-  - d. en cas de tests effectués avant et pendant les camps sur les participants et les accompagnants, pour autant que le service cantonal compétent présente un projet à l’OFSP.
+  - d. en cas de tests effectués avant et pendant les camps sur les participants et les accompagnants, pour autant que le service cantonal compétent présente un projet à l’OFSP ou que les tests soient coordonnés via une plateforme mise à disposition par la Confédération.
 - 2.2.2
   Elle prend en charge les coûts uniquement si les prestations sont fournies par les fournisseurs de prestations suivants:
   - a.
@@ -1097,7 +1041,7 @@ Annexe 6
 
 | Prestation | Montant maximal |
 |---|---|
-| Pour le prélèvement de l’échantillon, y compris le matériel de protection, le temps de travail et le traitement du mandat | 16,50 francs |
+| Pour le prélèvement de l’échantillon, y compris le matériel de protection et le temps de travail | 16,50 francs |
 
 - b. pour l’analyse poolée de biologie moléculaire:
 
@@ -1123,14 +1067,14 @@ Annexe 6
 ### 3.1 Tests rapides SARS-CoV-2 avec application par un professionnel
 
 - 3.1.1
-  La Confédération prend en charge les coûts pour les tests rapides SARS-CoV-2 avec application par un professionnel selon le «standard diagnostic» uniquement dans les cas suivants:
+  La Confédération prend en charge les coûts pour les tests rapides SARS-CoV-2 avec application par un professionnel uniquement dans les cas suivants:
   - a. lors de tests ciblés et répétitifs dans des hôpitaux, des maisons pour personnes âgées, des établissements médicaux-sociaux ainsi que d’autres institutions médico-sociales qui admettent des personnes en vue de traitements ou de soins, de mesures de réadaptation ou de réadaptation socioprofessionnelle ou d’occupation;
   - b. lors de tests ciblés et répétitifs dans des entreprises et des associations, dans la mesure où le service cantonal compétent présente un projet à l’OFSP.
   - c. lorsqu’une personne-contact est en quarantaine et qu’un dépistage ciblé et répétitif est effectué au moins une fois par semaine dans l’entreprise dans laquelle travaille la personne-contact;
-  - d. lors de manifestations dont l’accès est restreint en vertu de l’art. 15 de l’ordonnance COVID-19 du 23 juin 2021 situation particulière[^106] ou en vertu de l’art. 6*b*<sup>quater</sup> de l’ordonnance COVID-19 du 19 juin 2020 situation particulière dans la version de la modification du 26 mai 2021[^107].
-- 3.1.2 En outre, elle prend en charge les coûts pour les tests rapides SARS-CoV-2 avec application par un professionnel selon le «standard screening» dans les cas visés au ch. 3.1.1, let. b et d.
+  - d. lors de manifestations dont l’accès est restreint en vertu de l’art. 15 de l’ordonnance COVID-19 du 23 juin 2021 situation particulière[^108] ou en vertu de l’art. 6*b*<sup>quater</sup> de l’ordonnance COVID-19 du 19 juin 2020 situation particulière dans la version de la modification du 26 mai 2021[^109].
+- 3.1.2 ...
 - 3.1.3
-  Elle prend en charge les coûts pour les tests rapides SARS-CoV-2 avec application par un professionnel selon les ch. 3.1.1 et 3.1.2 uniquement si les prestations sont fournies par les fournisseurs de prestations suivants:
+  Elle prend en charge les coûts pour les tests rapides SARS-CoV-2 avec application par un professionnel selon le ch. 3.1.1 uniquement si les prestations sont fournies par les fournisseurs de prestations suivants:
   - 1.
     les fournisseurs de prestations suivants visés par la LAMal:
     - – médecins
@@ -1142,7 +1086,7 @@ Annexe 6
   - 2. les centres de tests exploités par le canton ou sur son mandat,
   - 3. les institutions médico-sociales qui admettent des personnes en vue de traitements ou de soins, de mesures de réadaptation ou de réadaptation socioprofessionnelle ou d’occupation,
   - 4. les assistants visés par la LAI.
-- 3.1.4 Elle prend en charge au maximum 6,50 francs pour un test rapide SARS-CoV-2 avec application par un professionnel selon les ch. 3.1.1 et 3.1.2. Ce montant comprend les prestations et les coûts suivants:
+- 3.1.4 Elle prend en charge au maximum 6,50 francs pour un test rapide SARS-CoV-2 avec application par un professionnel selon le ch. 3.1.1. Ce montant comprend les prestations et les coûts suivants:
 
 | Prestation | Montant maximal |
 |---|---|
@@ -1153,7 +1097,7 @@ Annexe 6
 - 3.2.1
   La Confédération prend en charge les coûts des analyses poolées de biologie moléculaire pour le SARS-CoV-2 uniquement dans les cas suivants:
   - a. lors de tests ciblés et répétitifs dans des hôpitaux, des maisons pour personnes âgées, des établissements médicaux-sociaux ainsi que d’autres institutions médico-sociales qui admettent des personnes en vue de traitements ou de soins, de mesures de réadaptation ou de réadaptation socioprofessionnelle ou d’occupation;
-  - b. lors de tests ciblés et répétitifs dans des entreprises, dans la mesure où le service cantonal compétent présente un projet à l’OFSP;
+  - b. lors de tests ciblés et répétitifs dans des entreprises, pour autant que le service cantonal compétent présente un projet à l’OFSP ou que les tests soient coordonnés via une plateforme mise à disposition par la Confédération;
   - c. lorsqu’une personne-contact est en quarantaine et qu’un dépistage ciblé et répétitif est effectué au moins une fois par semaine auprès du personnel de l’entreprise dans laquelle travaille la personne-contact.
 - 3.2.2 Elle prend en charge les coûts uniquement si les prestations sont fournies par les laboratoires visés à l’art. 54, al. 3, OAMal et les laboratoires d’hôpitaux visés à l’art. 54, al. 2, OAMal, qui disposent d’une autorisation conformément à l’art. 16, al. 1, LEp.
 - 3.2.3 Elle prend en charge au maximum 292,50 francs pour les analyses poolées de biologie moléculaire pour le SARS-CoV-2. Ce montant comprend les prestations et les coûts suivants:
@@ -1171,19 +1115,19 @@ Annexe 6
 | – supplément par prélèvement supplémentaire jusqu’à une taille maximale du pool = 25 | 8 francs |
 | – Pour la réalisation d’un pooling centralisé dans les cas visés au ch. 3.2.1, let. b et c, par création de pool | 18,50 francs |
 
-### 3.3 Autotests SARS-CoV-2
+### 3.3[^110] Autotests SARS-CoV-2
 
 - 3.3.1 La Confédération prend en charge les coûts pour 5 autotests SARS-CoV-2 au maximum par personne sur 30 jours, à condition qu’ils aient été remis par une pharmacie.
-- 3.3.2 Elle prend en charge au maximum 10 francs pour un autotest SARS-CoV-2. Ce montant comprend les prestations et les coûts suivants:
+- 3.3.2 Elle prend en charge au maximum 7,20 francs pour un autotest SARS-CoV-2. Ce montant comprend les prestations et les coûts suivants:
 
 | Prestation | Montant maximal |
 |---|---|
-| Pour l’autotest SARS-CoV-2 remis directement et personnellement au client, uniquement le matériel de test incluant le prix de fabrique, un supplément de 80 % sur le prix de fabrique et la taxe sur la valeur ajoutée au taux de 7,7 % | 10 francs |
-| Pour l’autotest SARS-CoV-2 envoyé par la poste, uniquement le matériel de test incluant le prix de fabrique, un supplément de 60 % sur le prix de fabrique et la taxe sur la valeur ajoutée au taux de 7,7 % | 9 francs |
+| Pour l’autotest SARS-CoV-2 remis directement et personnellement au client, uniquement le matériel de test incluant le prix de fabrique, un supplément de 80 % sur le prix de fabrique et la taxe sur la valeur ajoutée au taux de 7,7 % | 7,20 francs |
+| Pour l’autotest SARS-CoV-2 envoyé par la poste, uniquement le matériel de test incluant le prix de fabrique, un supplément de 60 % sur le prix de fabrique et la taxe sur la valeur ajoutée au taux de 7,7 % | 6,40 francs |
 
 - 3.3.3
   Les personnes suivantes n’ont pas droit à la prise en charge des coûts des autotests SARS-CoV-2:
-  - a. les personnes vaccinées selon l’annexe 2, ch. 1.1, de l’ordonnance COVID-19 du 23 juin 2021 situation particulière[^108], pour autant que la vaccination remonte à moins de 365 jours à compter de l’administration de la deuxième dose; pour le vaccin Janssen, la durée est de 365 jours à compter du 22<sup>e</sup> jour suivant la vaccination;
+  - a. les personnes vaccinées selon l’annexe 2, ch. 1.1, de l’ordonnance COVID-19 du 23 juin 2021 situation particulière[^111], pour autant que la vaccination remonte à moins de 365 jours à compter de l’administration de la deuxième dose; pour le vaccin Janssen, la durée est de 365 jours à compter du 22<sup>e</sup> jour suivant la vaccination;
   - b. les personnes qui ont contracté le SARS-CoV-2 et qui sont considérées comme guéries, durant 6 mois à compter du 11<sup>e</sup> jour suivant la confirmation de l’infection.
 
 ## 4 Limitations
@@ -1338,7 +1282,7 @@ Selon l’état actuel de la science, seules certaines catégories d’adultes s
 [^35]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2021, en vigueur depuis le 26 avr. 2021 (RO 2021 274).
 [^36]: RS 812.212.1
 [^37]: Introduit par le ch. I de l’O du 18 déc. 2020 (Tests rapides SARS-CoV-2), en vigueur depuis le 21 déc. 2020 (RO 2020 5801).
-[^38]: Nouvelle teneur selon le ch. I de l’O du 12 mars 2021, en vigueur depuis le 15 mars 2021 (RO 2021 145).
+[^38]: Nouvelle teneur selon le ch. I de l’O du 25 août 2021, en vigueur depuis le 30 août 2021 (RO 2021 507).
 [^39]: RS 812.213
 [^40]: Le renvoi a été adapté au 26 mai 2021 en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur les publications officielles (RS 170.512). Il a été tenu compte de cette mod. dans tout le texte.
 [^41]: RS 818.101.25
@@ -1355,21 +1299,21 @@ Selon l’état actuel de la science, seules certaines catégories d’adultes s
 [^52]: Nouvelle teneur selon le ch. I de l’O du 27 janv. 2021 (Tests pour le SARS-CoV-2 et masques de protection respiratoire), en vigueur depuis le 28 janv. 2021 (RO 2021 54).
 [^53]: RS 831.20
 [^54]: Introduit par le ch. I de l’O du 27 janv. 2021 (Tests pour le SARS-CoV-2 et masques de protection respiratoire) (RO 2021 54). Nouvelle teneur selon le ch. I de l’O du 12 mars 2021, en vigueur depuis le 15 mars 2021 (RO 2021 145).
-[^55]: Nouvelle teneur selon le ch. I de l’O du 12 mars 2021, en vigueur depuis le 15 mars 2021 (RO 2021 145).
-[^56]: Nouvelle teneur selon le ch. I de l’O du 12 mars 2021, en vigueur depuis le 15 mars 2021 (RO 2021 145).
-[^57]: Introduit par le ch. I de l’O du 12 mars 2021 (RO 2021 145). Nouvelle teneur selon le ch. I de l’O du 23 juin 2021, en vigueur depuis le 26 juin 2021 (RO 2021 378).
-[^58]: Introduit par le ch. I de l’O du 18 déc. 2020 (Tests rapides SARS-CoV-2), en vigueur depuis le 21 déc. 2020 (RO 2020 5801).
-[^59]: Nouvelle teneur selon le ch. I de l’O du 12 mars 2021, en vigueur depuis le 15 mars 2021 (RO 2021 145).
-[^60]: Nouvelle teneur selon le ch. I de l’O du 27 janv. 2021 (Tests pour le SARS-CoV-2 et masques de protection respiratoire), en vigueur depuis le 28 janv. 2021 (RO 2021 54).
-[^61]: Nouvelle teneur selon le ch. I de l’O du 12 mars 2021, en vigueur depuis le 15 mars 2021 (RO 2021 145).
-[^62]: Introduit par le ch. I de l’O du 27 janv. 2021 (Tests pour le SARS-CoV-2 et masques de protection respiratoire), en vigueur depuis le 28 janv. 2021 (RO 2021 54).
-[^63]: Introduit par le ch. I de l’O du 18 déc. 2020 (Tests rapides SARS-CoV-2) (RO 2020 5801). Nouvelle teneur selon le ch. I de l’O du 12 mars 2021, en vigueur depuis le 15 mars 2021 (RO 2021 145).
-[^64]: RS 818.101.1
-[^65]: Introduit par le ch. I de l’O du 18 déc. 2020 (Tests rapides SARS-CoV-2), en vigueur depuis le 21 déc. 2020 (RO 2020 5801).
-[^66]: Introduit par le ch. I de l’O du 18 déc. 2020 (Tests rapides SARS-CoV-2) (RO 2020 5801). Nouvelle teneur selon le ch. I de l’O du 27 janv. 2021 (Tests pour le SARS-CoV-2 et masques de protection respiratoire), en vigueur depuis le 28 janv. 2021 (RO 2021 54).
-[^67]: Introduit par le ch. I de l’O du 18 déc. 2020 (Tests rapides SARS-CoV-2), en vigueur depuis le 21 déc. 2020 (RO 2020 5801).
-[^68]: Nouvelle teneur selon le ch. I de l’O du 12 mars 2021, en vigueur depuis le 15 mars 2021 (RO 2021 145).
-[^69]: RS 832.10
+[^55]: Nouvelle teneur selon le ch. I de l’O du 25 août 2021, en vigueur depuis le 30 août 2021 (RO 2021 507).
+[^56]: Nouvelle teneur selon le ch. I de l’O du 25 août 2021, en vigueur depuis le 30 août 2021 (RO 2021 507).
+[^57]: Nouvelle teneur selon le ch. I de l’O du 12 mars 2021, en vigueur depuis le 15 mars 2021 (RO 2021 145).
+[^58]: Nouvelle teneur selon le ch. I de l’O du 12 mars 2021, en vigueur depuis le 15 mars 2021 (RO 2021 145).
+[^59]: Introduit par le ch. I de l’O du 12 mars 2021 (RO 2021 145). Nouvelle teneur selon le ch. I de l’O du 25 août 2021, en vigueur depuis le 30 août 2021 (RO 2021 507).
+[^60]: Nouvelle teneur selon le ch. I de l’O du 25 août 2021, en vigueur depuis le 30 août 2021 (RO 2021 507).
+[^61]: Introduit par le ch. I de l’O du 18 déc. 2020 (Tests rapides SARS-CoV-2) (RO 2020 5801). Nouvelle teneur selon le ch. I de l’O du 25 août 2021, en vigueur depuis le 30 août 2021 (RO 2021 507).
+[^62]: Introduit par le ch. I de l’O du 18 déc. 2020 (Tests rapides SARS-CoV-2) (RO 2020 5801). Nouvelle teneur selon le ch. I de l’O du 12 mars 2021, en vigueur depuis le 15 mars 2021 (RO 2021 145).
+[^63]: RS 818.101.1
+[^64]: Introduit par le ch. I de l’O du 18 déc. 2020 (Tests rapides SARS-CoV-2) (RO 2020 5801). Nouvelle teneur selon le ch. I de l’O du 25 août 2021, en vigueur depuis le 30 août 2021 (RO 2021 507).
+[^65]: Introduit par le ch. I de l’O du 18 déc. 2020 (Tests rapides SARS-CoV-2) (RO 2020 5801). Nouvelle teneur selon le ch. I de l’O du 27 janv. 2021 (Tests pour le SARS-CoV-2 et masques de protection respiratoire), en vigueur depuis le 28 janv. 2021 (RO 2021 54).
+[^66]: Introduit par le ch. I de l’O du 18 déc. 2020 (Tests rapides SARS-CoV-2), en vigueur depuis le 21 déc. 2020 (RO 2020 5801).
+[^67]: Nouvelle teneur selon le ch. I de l’O du 12 mars 2021, en vigueur depuis le 15 mars 2021 (RO 2021 145).
+[^68]: RS 832.10
+[^69]: Introduit par le ch. I de l’O du 25 août 2021, en vigueur depuis le 30 août 2021 (RO 2021 507).
 [^70]: Introduit par le ch. I de l’O du 24 juin 2020 (RO 2020 2549). Nouvelle teneur selon le ch. I de l’O du 12 mars 2021, en vigueur depuis le 15 mars 2021 (RO 2021 145).
 [^71]: RS 832.10
 [^72]: RS 832.12
@@ -1383,7 +1327,7 @@ Selon l’état actuel de la science, seules certaines catégories d’adultes s
 [^80]: Introduit par le ch. I de l’O du 27 janv. 2021 (Tests pour le SARS-CoV-2 et masques de protection respiratoire) (RO 2021 54). Nouvelle teneur selon le ch. I de l’O du 12 mars 2021, en vigueur depuis le 15 mars 2021 (RO 2021 145).
 [^81]: RS 832.112.31
 [^82]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2020 (Prorogation; coûts des tests), en vigueur depuis le 14 sept. 2020 (RO 2020 3695).
-[^83]: Introduit par le ch. I de l’O du 13 janv. 2021 (Employés vulnérables), en vigueur du 18 janv. au 31 août 2021 (RO 2021 5, 109, 167, 218, 296, 378).
+[^83]: Introduit par le ch. I de l’O du 13 janv. 2021 (Employés vulnérables), en vigueur du 18 janv. au 30 sept. 2021 (RO 2021 5, 109, 167, 218, 296, 378, 507).
 [^84]: RS 830.31
 [^85]: Nouvelle teneur selon le ch. I de l’O du 23 juin 2021, en vigueur depuis le 26 juin 2021 (RO 2021 378).
 [^86]: Introduit par le ch. I de l’O du 12 mai 2021 (RO 2021 274). Nouvelle teneur selon le ch. I de l’O du 23 juin 2021, en vigueur depuis le 26 juin 2021 (RO 2021 378).
@@ -1394,18 +1338,21 @@ Selon l’état actuel de la science, seules certaines catégories d’adultes s
 [^91]: [RO 2020 773, 783, 841, 863, 867, 1059, 1065, 1101, 1131, 1137, 1155, 1199, 1245, 1249, 1333, 1401, 1501, 1505, 1585, 1751, 1815, 1823, 1835, 2097, 2099, 2213 art. 14 ch. 2]
 [^92]: Introduit par le ch. I de l’O du 11 sept. 2020 (Prorogation; coûts des tests), en vigueur depuis le 18 sept. 2020 (RO 2020 3695).
 [^93]: Introduit par le ch. I de l’O du 23 juin 2021, en vigueur depuis le 26 juin 2021 (RO 2021 378).
-[^94]: Nouvelle teneur selon le ch. II de l’O du 12 août 2020 (Port du masque obligatoire dans les aéronefs; grandes manifestations), en vigueur depuis le 15 août 2020 (RO 2020 3547).
-[^95]: Abrogé par le ch. II de l’O du 12 août 2020 (Port du masque obligatoire dans les aéronefs; grandes manifestations), avec effet au 15 août 2020 (RO 2020 3547).
-[^96]: Introduit par le ch. I de l’O du 11 sept. 2020 (Prorogation; coûts des tests), en vigueur depuis le 14 sept. 2020 (RO 2020 3695).
-[^97]: RS 818.102.2
-[^98]: RS 812.213
-[^99]: RS 930.115
-[^100]: RS 818.101.26
-[^101]: RS 818.101.27
-[^102]: RS 832.10
-[^103]: RS 832.102
-[^104]: RS 831.20
-[^105]: RS 832.102
-[^106]: RS 818.101.26
-[^107]: RO 2021 297
+[^94]: Introduit par le ch. I de l’O du 25 août 2021, en vigueur depuis le 30 août 2021 (RO 2021 507).
+[^95]: Nouvelle teneur selon le ch. II de l’O du 12 août 2020 (Port du masque obligatoire dans les aéronefs; grandes manifestations), en vigueur depuis le 15 août 2020 (RO 2020 3547).
+[^96]: Abrogé par le ch. II de l’O du 12 août 2020 (Port du masque obligatoire dans les aéronefs; grandes manifestations), avec effet au 15 août 2020 (RO 2020 3547).
+[^97]: Introduit par le ch. I de l’O du 11 sept. 2020 (Prorogation; coûts des tests), en vigueur depuis le 14 sept. 2020 (RO 2020 3695).
+[^98]: RS 818.102.2
+[^99]: RS 812.213
+[^100]: RS 930.115
+[^101]: RS 818.101.26
+[^102]: RS 818.101.27
+[^103]: RS 832.10
+[^104]: RS 832.102
+[^105]: RS 831.20
+[^106]: RS 832.102
+[^107]: En vigueur jusqu’au 30 sept. 2021 (RO 2021 145, 507).
 [^108]: RS 818.101.26
+[^109]: RO 2021 297
+[^110]: En vigueur jusqu'au 30 sept. 2021 (RO 2021 507).
+[^111]: RS 818.101.26
