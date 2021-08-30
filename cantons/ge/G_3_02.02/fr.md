@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "G 3 02.02"
 title: "Règlement d'application de la loi fédérale sur l'approvisionnement économique du pays"
 lang: "fr"
-version: "2019-05-14"
-source: "https://www.lexfind.ch/tolv/201462/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/218569/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31642"
 format: "pdf"
 ---
 
 rsGE G 3 02.02: Règlement d'application de la loi fédérale sur l'approvisionnement ...
 
-Texte en vigueur
-Dernières modifications au 14 mai 2019
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 31 août 2021
 
 Règlement d'application de la loi
 fédérale sur l'approvisionnement
@@ -46,10 +47,10 @@ Office cantonal
 Art. 2
 Organisation
 1 Il est institué un office cantonal de l'approvisionnement économique du pays (ci-après : l'office cantonal) qui
-dépend du département de la sécurité, de l’emploi et de la santé (12).
+dépend du département de la sécurité, de la population et de la santé (13).
 2 L'office cantonal est dirigé par le délégué cantonal à l'approvisionnement économique du pays (ci-après :
-délégué cantonal), à défaut par son remplaçant, qui dépendent du chef du département de la sécurité, de
-l’emploi et de la santé(12).
+délégué cantonal), à défaut par son remplaçant, qui dépendent du chef du département de la sécurité, de la
+population et de la santé(13).
 3 Le délégué cantonal dirige l'organisation de l'approvisionnement économique du pays, en collaboration avec
 les services de l'administration cantonale ainsi que les communes qui sont engagés dans les processus de
 réglementation et de rationnement, en particulier :
@@ -72,17 +73,17 @@ fédérales;
 e) renseigner les autorités et la population sur les mesures cantonales d'application en matière de
 réglementation et de rationnement.
 
+Source SILGENEVE PUBLIC, 1
+
+rsGE G 3 02.02: Règlement d'application de la loi fédérale sur l'approvisionnement ...
+
 Chapitre III
-Art. 4
 
 Offices communaux d'approvisionnement économique du pays
 
+Art. 4
 Organisation
-silgeneve, 1
-
-rsGE G 3 02.02: Règlement d'application de la loi fédérale sur l'approvisionnement ...
 1 Les communes instituent un office communal pour l'approvisionnement économique du pays (ci-après : office
-
 communal).
 2 Elles désignent le responsable de l'office communal et son remplaçant.
 Art. 5
@@ -146,6 +147,8 @@ Modifications :
 (2/3a)
 12. n.t. : rectification selon 7C/1, B 2 05 (2/1,
 2/2)
+13. n.t. : rectification selon 7C/1, B 2 05 (2/1,
+2/2)
 
 Date
 d'adoption
@@ -197,4 +200,8 @@ vigueur
 
 14.05.2019
 
-silgeneve, 2
+31.08.2021
+
+31.08.2021
+
+Source SILGENEVE PUBLIC, 2
