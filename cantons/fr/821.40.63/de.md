@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.63"
 title: "Verordnung über wirtschaftliche Massnahmen zur Abfederung der Auswirkungen des Coronavirus durch Beiträge für Härtefälle"
 lang: "de"
-version: "2021-06-19"
-source: "https://www.lexfind.ch/tolv/207527/de"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/208502/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32489"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung über wirtschaftliche Massnahmen zur
 Abfederung der Auswirkungen des Coronavirus durch
 Beiträge für Härtefälle (WMHV-COVID-19)
-vom 16.11.2020 (Fassung in Kraft getreten am 19.06.2021)
+vom 16.11.2020 (Fassung in Kraft getreten am 31.08.2021)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf Artikel 12 des Bundesgesetzes vom 25. September 2020 über die
@@ -581,7 +581,7 @@ der Steuererklärung, die Steuerzahlungen und das Inkasso der Quellensteuern sei
 g) einen aktueller Betreibungsregisterauszug;
 h) …
 i)
-die Steuerveranlagung der wirtschaftlich Berechtigten, deren Beteiligung am Kapital der Gesellschaft im Sinne von Artikel 12 Abs. 2 mindestens einen Drittel erreicht;
+…
 j)
 eine Bestätigung, dass das Unternehmen über keine private Versicherung verfügt, die den Umsatzrückgang ganz oder teilweise deckt,
 oder den Beleg über die Zahlung einer Entschädigung durch eine derartige Versicherung.
@@ -595,6 +595,10 @@ erteilt, die für die Bearbeitung des Gesuchs benötigt werden. Werden die verla
 Rückzug des Gesuchs gewertet. Diese Auskunftspflicht bleibt über die Dauer
 des Unterstützungszeitraums hinaus bestehen, damit die nötigen Kontrollen
 durchgeführt werden können.
+5
+Mit dem Einreichen des Gesuchs ermächtigt das gesuchstellende Unternehmen das Amt, sämtliche im Gesuch enthaltenen Daten mit anderen Behörden
+(Bund, Kanton und Gemeinde) auszutauschen. Zu diesem Zweck entbindet es
+diese von ihrem Amts- und Steuergeheimnis im Zusammenhang mit der Bearbeitung des Gesuches.
 2
 
 14
@@ -603,15 +607,11 @@ durchgeführt werden können.
 
 COVID-19, Beiträge für Härtefälle – V
 
-Mit dem Einreichen des Gesuchs ermächtigt das gesuchstellende Unternehmen das Amt, sämtliche im Gesuch enthaltenen Daten mit anderen Behörden
-(Bund, Kanton und Gemeinde) auszutauschen. Zu diesem Zweck entbindet es
-diese von ihrem Amts- und Steuergeheimnis im Zusammenhang mit der Bearbeitung des Gesuches.
-6
 Das Amt kann für die Bearbeitung der Gesuche in Zusammenarbeit mit der
 Kantonalen Steuerverwaltung (KSTV) einen Dritten beauftragen.
 7
 Artikel 7 des kantonalen Genehmigungsgesetzes bleibt vorbehalten.
-5
+6
 
 Art. 17a Gesuch – Erleichtertes Verfahren
 1
@@ -637,6 +637,7 @@ Die folgenden Informationen werden durch eine Selbstdeklaration bestätigt:
 a) dass das Unternehmen regelmässig die selbst geschuldeten und im Namen der Angestellten zu bezahlenden Sozialversicherungsbeiträge gezahlt hat;
 b) dass das Unternehmen seine Betriebsgebühren gemäss ÖGG regelmässig bezahlt hat, falls für die Ausübung seiner Tätigkeit ein Patent nach
 diesem Gesetz erforderlich ist;
+c) dass das Unternehmen hinsichtlich seiner Steuersituation auf dem aktuellen Stand ist, insbesondere was die Einhaltung der Frist für die Abgabe der Steuererklärung, die Steuerzahlungen und das Inkasso der Quellensteuern seiner Angestellten betrifft;
 
 15
 
@@ -644,10 +645,9 @@ diesem Gesetz erforderlich ist;
 
 COVID-19, Beiträge für Härtefälle – V
 
-c)
+d)
 
-dass das Unternehmen hinsichtlich seiner Steuersituation auf dem aktuellen Stand ist, insbesondere was die Einhaltung der Frist für die Abgabe der Steuererklärung, die Steuerzahlungen und das Inkasso der Quellensteuern seiner Angestellten betrifft;
-d) dass das Unternehmen über keine private Versicherung verfügt, die den
+dass das Unternehmen über keine private Versicherung verfügt, die den
 Umsatzrückgang ganz oder teilweise deckt, oder falls eine derartige
 Versicherung vorhanden ist, dass sich das Unternehmen verpflichtet,
 den Beleg über die Zahlung einer Entschädigung durch diese Versicherung vorzulegen.
@@ -677,13 +677,6 @@ zuständigen Behörden geprüft wird.
 4
 Unternehmen, die weniger als 50 % ihres Gesamtumsatzes im Kulturbereich
 erwirtschaften, können ein Gesuch um Härtefallhilfe im Sinne dieser Verordnung stellen.
-
-16
-
-821.40.63
-
-COVID-19, Beiträge für Härtefälle – V
-
 Art. 17d Unternehmen mit einem Umsatz über 5 Millionen Franken
 1
 Für Unternehmen mit einem durchschnittlichen Jahresumsatz über 5 Millionen Franken im Sinne von Artikel 5 Abs. 1 Bst. b gelten die Anforderungen
@@ -691,11 +684,18 @@ des Bundes und insbesondere Artikel 12 des COVID-19-Gesetzes des Bundes und Arti
 Anerkennung als Härtefall, die Berechnung der Beiträge, die geltenden
 Höchstgrenzen, die Eigenleistung, die Gewinnbeteiligung, die Belege und die
 Bewirtschaftung von Darlehen, Garantien oder Bürgschaften.
-2
+16
+
+821.40.63
+
+COVID-19, Beiträge für Härtefälle – V
+
 Das Amt ist dafür zuständig, die entsprechenden Gesuche ohne Ausnahmen
 in strikter Anwendung der Bundesvorschriften zu bearbeiten.
 3
 Die Artikel 20 bis 26 bleiben vorbehalten.
+2
+
 Art. 18
 Fristen
 1
@@ -712,9 +712,8 @@ nach vorangehendem Absatz eingereicht werden.
 Gesuche im erleichterten Verfahren im Sinne von Artikel 17a müssen bis
 am 30. Juni 2021 eingereicht werden.
 4
-Für Unternehmen die ein Gesuch im ordentlichen Verfahren für einen Zeitraum stellen, der auf eine Härtefallhilfe im erleichterten Verfahren folgt, gilt
-die Frist nach Absatz 1 ab Empfang der Schlussabrechnung gemäss Artikel
-13a Abs. 3 Bst. c.
+Für Unternehmen, die ein Gesuch im ordentlichen Verfahren für einen Zeitraum stellen, der auf eine Härtefallhilfe im erleichterten Verfahren folgt, gilt
+eine Frist von zehn Tagen ab Empfang der Schlussabrechnung gemäss Artikel 13a Abs. 3 Bst. c.
 Art. 19
 Entscheid- und Finanzkompetenzen
 1
@@ -725,16 +724,17 @@ Entscheid über das Gesuch.
 3
 Für die Gewährung der Beiträge im Sinne dieser Verordnung werden die Finanzkompetenzen wie folgt festgelegt:
 a) bis 200'000 Franken ist die Volkswirtschaftsdirektion (VWD) zuständig;
+b) für höhere Beträge ist der Staatsrat zuständig.
+4
+Die Verfügungen der VWD und des Staatsrats sind können mit Beschwerde
+gemäss dem Gesetz über die Verwaltungsrechtspflege angefochten werden.
+
 17
 
 821.40.63
 
 COVID-19, Beiträge für Härtefälle – V
 
-b) für höhere Beträge ist der Staatsrat zuständig.
-4
-Die Verfügungen der VWD und des Staatsrats sind können mit Beschwerde
-gemäss dem Gesetz über die Verwaltungsrechtspflege angefochten werden.
 Art. 19a Verfahren und Modalitäten der Darlehen
 1
 Wird der Beitrag in Form eines Darlehens gewährt, so stellt die für die Bearbeitung des Gesuchs zuständige Behörde der Wirtschaftsförderung Kanton
@@ -772,20 +772,20 @@ Die gemäss Artikel 19 zuständige Behörde kann gestützt auf Artikel 37
 SubG den Entscheid über die Gewährung widerrufen, den öffentlich-rechtlichen Vertrag über ein Darlehen und/oder eine Bürgschaft kündigen, die Entschädigung oder die Subvention kürzen und/oder die zu Unrecht ausgezahlten Beiträge ganz oder teilweise zurückfordern.
 3
 Im Übrigen gelten die Strafbestimmungen gemäss Artikel 41 SubG.
+4
+Das Finanzinspektorat kann jederzeit, auch nach der Zahlung der Beiträge,
+Kontrollen durchführen. Dasselbe gilt für die Behörden, welche die Einhaltung der Massnahmen zum Schutz der Gesundheit und/oder der öffentlichen
+Sicherheit kontrollieren.
 18
 
 821.40.63
 
 COVID-19, Beiträge für Härtefälle – V
 
-Das Finanzinspektorat kann jederzeit, auch nach der Zahlung der Beiträge,
-Kontrollen durchführen. Dasselbe gilt für die Behörden, welche die Einhaltung der Massnahmen zum Schutz der Gesundheit und/oder der öffentlichen
-Sicherheit kontrollieren.
-5
 Sind die Massnahmen administrativer Art, richtet sich das Verfahren nach
 dem Gesetz über die Verwaltungsrechtspflege, sind sie strafrechtlicher Art,
 richtet sich das Verfahren mit Verweis auf das Justizgesetz nach der Schweizerischen Strafprozessordnung.
-4
+5
 
 Art. 22
 Anspruch auf die finanzielle Unterstützung
@@ -815,27 +815,26 @@ Pflichten des begünstigten Unternehmens, Widerruf des Entscheids und Rückersta
 1
 Die Pflichten des begünstigten Unternehmens, der Widerruf des Entscheids
 und die Rückerstattung des Beitrags richten sich nach dem SubG.
-
-19
-
-821.40.63
-
-COVID-19, Beiträge für Härtefälle – V
-
+2
 Falls die gesamte Unterstützung den im Unterstützungszeitraum tatsächlich
 verzeichneten finanziellen Verlust im Sinne von Artikel 15 Abs. 1b übersteigt (Überentschädigung), kann die Rückerstattung der finanziellen Unterstützung verlangt werden, unabhängig davon, ob sie als Individualbeitrag
 oder als Entschädigung gilt.
 3
 Dasselbe gilt, falls die Bedingungen dieser Verordnung sowie des COVID19-Gesetzes des Bundes und seiner Ausführungsverordnung nicht erfüllt sind
 oder sich die eingereichten Informationen als unrichtig oder falsch erweisen.
-4
+19
+
+821.40.63
+
+COVID-19, Beiträge für Härtefälle – V
+
 Bei Auszahlung einer Entschädigung durch eine private Versicherung, die
 den Umsatzrückgang, auf den sich die Unterstützung in Anwendung dieser
 Verordnung bezieht, ganz oder teilweise deckt, und über deren Existenz nicht
 informiert wurde, verpflichtet sich das begünstigte Unternehmen, dem Staat
 den Betrag, der dem Härtefallbeitrag entspricht, höchstens aber 75 % der von
 der privaten Versicherung gezahlten Entschädigung, zurückzuzahlen.
-2
+4
 
 6 Schlussbestimmungen
 Art. 24a Übergangsrecht über die Änderung vom 8. Februar 2021
@@ -858,19 +857,18 @@ Art. 24b Übergangsrecht über die Änderung vom 4. Mai 2021
 Die am 4. Mai 2021 geänderten oder eingeführten Bestimmungen dieser
 Verordnung gelten für alle neuen und bei Inkrafttreten der Änderungen hängigen Gesuche. Die am 1. April 2021 in Kraft getretenen Änderungen des
 Bundesrechts bleiben vorbehalten.
+2
+Bei Unternehmen, für die neu in Anwendung von Artikel 17d die Bestimmungen des Bundes gelten, die aber bereits einen Beitrag gestützt auf diese
+Verordnung erhalten haben, wird das Gesuch anhand der Daten des ersten
+Halbjahres 2021 neu geprüft.
+3
+Die Entscheide werden von Amtes wegen oder auf Antrag des Unternehmens revidiert. Bei Bedarf verlangt das Amt zusätzliche Unterlagen.
 
 20
 
 821.40.63
 
 COVID-19, Beiträge für Härtefälle – V
-
-Bei Unternehmen, für die neu in Anwendung von Artikel 17d die Bestimmungen des Bundes gelten, die aber bereits einen Beitrag gestützt auf diese
-Verordnung erhalten haben, wird das Gesuch anhand der Daten des ersten
-Halbjahres 2021 neu geprüft.
-3
-Die Entscheide werden von Amtes wegen oder auf Antrag des Unternehmens revidiert. Bei Bedarf verlangt das Amt zusätzliche Unterlagen.
-2
 
 Art. 25
 Bundesrecht
@@ -1750,6 +1748,8 @@ Beschluss
 04.05.2021
 04.05.2021
 28.06.2021
+31.08.2021
+31.08.2021
 
 Berührtes Element
 Art. 13a Abs. 1a
@@ -1787,6 +1787,8 @@ Art. 21 Abs. 5
 Art. 24 Abs. 2
 Art. 24b
 Art. 15 Abs. 1c
+Art. 17 Abs. 2, i)
+Art. 18 Abs. 4
 
 Änderungstyp
 eingefügt
@@ -1824,6 +1826,8 @@ eingefügt
 geändert
 eingefügt
 eingefügt
+aufgehoben
+geändert
 
 Inkrafttreten
 14.05.2021
@@ -1861,6 +1865,8 @@ Inkrafttreten
 14.05.2021
 14.05.2021
 19.06.2021
+31.08.2021
+31.08.2021
 
 Quelle (ASF seit 2002)
 2021_049
@@ -1898,6 +1904,8 @@ Quelle (ASF seit 2002)
 2021_049
 2021_049
 2021_074
+2021_101
+2021_101
 
 Inkrafttreten
 16.11.2020
@@ -1908,8 +1916,6 @@ Inkrafttreten
 12.02.2021
 01.12.2020
 12.02.2021
-01.12.2020
-12.02.2021
 
 Quelle (ASF seit 2002)
 2020_148
@@ -1917,8 +1923,6 @@ Quelle (ASF seit 2002)
 2021_015
 2021_015
 2021_015
-2021_015
-2020_170
 2021_015
 2020_170
 2021_015
@@ -1933,8 +1937,6 @@ Art. 2 Abs. 1a
 Art. 2 Abs. 1b
 Art. 2 Abs. 2
 Art. 2 Abs. 2
-Art. 2 Abs. 3
-Art. 2 Abs. 3
 
 Änderungstyp
 Grunderlass
@@ -1945,8 +1947,6 @@ eingefügt
 eingefügt
 geändert
 geändert
-geändert
-aufgehoben
 
 Beschluss
 16.11.2020
@@ -1957,8 +1957,6 @@ Beschluss
 08.02.2021
 01.12.2020
 08.02.2021
-01.12.2020
-08.02.2021
 
 25
 
@@ -1966,6 +1964,8 @@ Beschluss
 
 COVID-19, Beiträge für Härtefälle – V
 Berührtes Element
+Art. 2 Abs. 3
+Art. 2 Abs. 3
 Art. 2 Abs. 4
 Art. 3 Abs. 1
 Art. 3 Abs. 1a
@@ -2016,10 +2016,10 @@ Art. 10 Abs. 2, b)
 Art. 10 Abs. 3
 Art. 10 Abs. 3
 Art. 10 Abs. 3
-Art. 11 Abs. 1
-Art. 11 Abs. 1a
 
 Änderungstyp
+geändert
+aufgehoben
 eingefügt
 geändert
 eingefügt
@@ -2070,10 +2070,10 @@ geändert
 geändert
 geändert
 geändert
-geändert
-eingefügt
 
 Beschluss
+01.12.2020
+08.02.2021
 08.02.2021
 08.02.2021
 16.03.2021
@@ -2124,12 +2124,12 @@ Beschluss
 08.02.2021
 16.03.2021
 04.05.2021
-01.12.2020
-08.02.2021
 
 26
 
 Inkrafttreten
+01.12.2020
+12.02.2021
 12.02.2021
 12.02.2021
 05.03.2021
@@ -2180,10 +2180,10 @@ Inkrafttreten
 12.02.2021
 05.03.2021
 14.05.2021
-01.12.2020
-12.02.2021
 
 Quelle (ASF seit 2002)
+2020_170
+2021_015
 2021_015
 2021_015
 2021_037
@@ -2234,13 +2234,13 @@ Quelle (ASF seit 2002)
 2021_015
 2021_037
 2021_049
-2020_170
-2021_015
 
 821.40.63
 
 COVID-19, Beiträge für Härtefälle – V
 Berührtes Element
+Art. 11 Abs. 1
+Art. 11 Abs. 1a
 Art. 11 Abs. 1a
 Art. 11 Abs. 2
 Art. 11 Abs. 3
@@ -2291,11 +2291,11 @@ Art. 14 Abs. 4
 Art. 14 Abs. 6
 Art. 14 Abs. 6
 Art. 14 Abs. 7
-Art. 14 Abs. 7
-Art. 15 Abs. 1
 
 Änderungstyp
 geändert
+eingefügt
+geändert
 aufgehoben
 geändert
 eingefügt
@@ -2345,10 +2345,10 @@ aufgehoben
 geändert
 aufgehoben
 eingefügt
-aufgehoben
-geändert
 
 Beschluss
+01.12.2020
+08.02.2021
 04.05.2021
 01.12.2020
 01.12.2020
@@ -2399,12 +2399,12 @@ Beschluss
 08.02.2021
 04.05.2021
 08.02.2021
-04.05.2021
-01.12.2020
 
 27
 
 Inkrafttreten
+01.12.2020
+12.02.2021
 14.05.2021
 01.12.2020
 01.12.2020
@@ -2455,10 +2455,10 @@ Inkrafttreten
 12.02.2021
 14.05.2021
 12.02.2021
-14.05.2021
-01.12.2020
 
 Quelle (ASF seit 2002)
+2020_170
+2021_015
 2021_049
 2020_170
 2020_170
@@ -2509,13 +2509,13 @@ Quelle (ASF seit 2002)
 2021_015
 2021_049
 2021_015
-2021_049
-2020_170
 
 821.40.63
 
 COVID-19, Beiträge für Härtefälle – V
 Berührtes Element
+Art. 14 Abs. 7
+Art. 15 Abs. 1
 Art. 15 Abs. 1
 Art. 15 Abs. 1
 Art. 15 Abs. 1
@@ -2547,6 +2547,7 @@ Art. 17 Abs. 2, h)
 Art. 17 Abs. 2, h)
 Art. 17 Abs. 2, i)
 Art. 17 Abs. 2, i)
+Art. 17 Abs. 2, i)
 Art. 17 Abs. 2, j)
 Art. 17 Abs. 7
 Art. 17a
@@ -2565,11 +2566,10 @@ Art. 18 Abs. 1, a)
 Art. 18 Abs. 1, b)
 Art. 18 Abs. 1, b)
 Art. 18 Abs. 1, c)
-Art. 18 Abs. 1, c)
-Art. 18 Abs. 1, d)
-Art. 18 Abs. 1, d)
 
 Änderungstyp
+aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -2601,6 +2601,7 @@ geändert
 aufgehoben
 eingefügt
 geändert
+aufgehoben
 eingefügt
 geändert
 eingefügt
@@ -2619,11 +2620,10 @@ aufgehoben
 geändert
 aufgehoben
 geändert
-aufgehoben
-eingefügt
-aufgehoben
 
 Beschluss
+04.05.2021
+01.12.2020
 08.02.2021
 16.03.2021
 04.05.2021
@@ -2655,6 +2655,7 @@ Beschluss
 08.02.2021
 01.12.2020
 08.02.2021
+31.08.2021
 08.02.2021
 08.02.2021
 08.02.2021
@@ -2673,13 +2674,12 @@ Beschluss
 08.02.2021
 04.05.2021
 08.02.2021
-04.05.2021
-08.02.2021
-04.05.2021
 
 28
 
 Inkrafttreten
+14.05.2021
+01.12.2020
 12.02.2021
 05.03.2021
 14.05.2021
@@ -2711,6 +2711,7 @@ Inkrafttreten
 12.02.2021
 01.12.2020
 12.02.2021
+31.08.2021
 12.02.2021
 12.02.2021
 12.02.2021
@@ -2729,11 +2730,10 @@ Inkrafttreten
 12.02.2021
 14.05.2021
 12.02.2021
-14.05.2021
-12.02.2021
-14.05.2021
 
 Quelle (ASF seit 2002)
+2021_049
+2020_170
 2021_015
 2021_037
 2021_049
@@ -2765,6 +2765,7 @@ Quelle (ASF seit 2002)
 2021_015
 2020_170
 2021_015
+2021_101
 2021_015
 2021_015
 2021_015
@@ -2783,15 +2784,16 @@ Quelle (ASF seit 2002)
 2021_015
 2021_049
 2021_015
-2021_049
-2021_015
-2021_049
 
 821.40.63
 
 COVID-19, Beiträge für Härtefälle – V
 Berührtes Element
+Art. 18 Abs. 1, c)
+Art. 18 Abs. 1, d)
+Art. 18 Abs. 1, d)
 Art. 18 Abs. 3
+Art. 18 Abs. 4
 Art. 18 Abs. 4
 Art. 19 Abs. 3, a)
 Art. 19 Abs. 4
@@ -2816,8 +2818,12 @@ Art. 25 Abs. 1b
 Art. 26 Abs. 1
 
 Änderungstyp
+aufgehoben
+eingefügt
+aufgehoben
 eingefügt
 eingefügt
+geändert
 geändert
 eingefügt
 eingefügt
@@ -2841,8 +2847,12 @@ eingefügt
 geändert
 
 Beschluss
+04.05.2021
 08.02.2021
 04.05.2021
+08.02.2021
+04.05.2021
+31.08.2021
 08.02.2021
 08.02.2021
 08.02.2021
@@ -2868,8 +2878,12 @@ Beschluss
 29
 
 Inkrafttreten
+14.05.2021
 12.02.2021
 14.05.2021
+12.02.2021
+14.05.2021
+31.08.2021
 12.02.2021
 12.02.2021
 12.02.2021
@@ -2893,8 +2907,12 @@ Inkrafttreten
 12.02.2021
 
 Quelle (ASF seit 2002)
+2021_049
 2021_015
 2021_049
+2021_015
+2021_049
+2021_101
 2021_015
 2021_015
 2021_015
