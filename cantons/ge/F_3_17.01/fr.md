@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "F 3 17.01"
 title: "Règlement d’application de la loi concernant la facturation des frais de sécurité lors de manifestations"
 lang: "fr"
-version: "2019-05-14"
-source: "https://www.lexfind.ch/tolv/201440/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/218547/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32024"
 format: "pdf"
 ---
 
 rsGE F 3 17.01: Règlement d’application de la loi concernant la facturation des frais ...
 
-Texte en vigueur
-Dernières modifications au 14 mai 2019
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 31 août 2021
 
 Règlement d’application de la loi
 concernant la facturation des
@@ -51,7 +52,7 @@ ou populaires utilisant le domaine public, telles que le Triathlon international
 l'Escalade, la Fête de la musique ou les Fêtes de Genève;
 d) manifestations à caractère politique (art. 2, lettre d, de la loi), les réunions, rassemblements et cortèges
 qui bénéficient des libertés de réunion et d'opinion, et qui sont soumis à une autorisation du département
-de la sécurité, de l’emploi et de la santé(3) (ci-après : département), en application de la loi sur les
+de la sécurité, de la population et de la santé(4) (ci-après : département), en application de la loi sur les
 manifestations sur le domaine public, du 26 juin 2008;
 e) manifestations internationales (art. 2, lettre e, de la loi), notamment les sommets, réunions et forums ayant
 pour cadre la Genève internationale;
@@ -66,14 +67,12 @@ mandatée et le nombre d'agents de sécurité disposant d’une carte de légiti
 2 Pour les manifestations visées à l'article 2, alinéas 1 et 2, lettres d, e et f, le département peut accorder des
 exceptions, notamment en cas d'événements exceptionnels et de manifestations planifiées moins d'un mois
 avant leur déroulement.(1)
-Art. 4
-
-Emolument
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE F 3 17.01: Règlement d’application de la loi concernant la facturation des frais ...
+Art. 4
+Emolument
 1 Le montant de l'émolument prévu à l'article 4 de la loi est déterminé et facturé par la police conformément aux
-
 dispositions du règlement sur les émoluments et frais des services de police, du 24 août 2016. Il tient notamment
 compte des heures effectuées par les membres du personnel de la police engagé, des véhicules utilisées et
 des panneaux de signalisation mis à disposition.
@@ -109,6 +108,8 @@ Modifications :
 (2/2d)
 3. n.t. : rectification selon 7C/1, B 2 05
 (2/2d)
+4. n.t. : rectification selon 7C/1, B 2 05
+(2/2d)
 
 Date
 d'adoption
@@ -130,4 +131,8 @@ vigueur
 
 14.05.2019
 
-silgeneve, 2
+31.08.2021
+
+31.08.2021
+
+Source SILGENEVE PUBLIC, 2
