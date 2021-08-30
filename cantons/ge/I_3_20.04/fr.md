@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "I 3 20.04"
 title: "Règlement relatif à l’organisation de tirs aux armes à feu, à air comprimé, à traits ou à flèches"
 lang: "fr"
-version: "2019-05-14"
-source: "https://www.lexfind.ch/tolv/201551/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/218650/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31088"
 format: "pdf"
 ---
 
 rsGE I 3 20.04: Règlement relatif à l’organisation de tirs aux armes à feu, à air ...
 
-Texte en vigueur
-Dernières modifications au 14 mai 2019
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 31 août 2021
 
 Règlement relatif à l’organisation
 de tirs aux armes à feu, à air
@@ -33,7 +34,7 @@ Dispositions générales
 
 Art. 1
 Autorisation
-1 Nul ne peut, sans l’autorisation du département de la sécurité, de l’emploi et de la santé (9) (ci-après :
+1 Nul ne peut, sans l’autorisation du département de la sécurité, de la population et de la santé (10) (ci-après :
 département), organiser un tir ou procéder à des essais de tir.
 2 Est considérée comme tir, au sens du présent règlement, l’utilisation à but récréatif ou sportif d’armes à feu,
 à air comprimé, à traits ou à flèches, par des groupements organisés ou dans le cadre d’exercices ou de
@@ -71,11 +72,12 @@ a) pour les communes de Genève et Carouge
 30 francs(2)
 b) pour les autres communes
 50 francs(2)
-2 Les expertises qui nécessitent le concours de plusieurs experts sont soumises à une taxe spéciale, fixée dans
-chaque cas.
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE I 3 20.04: Règlement relatif à l’organisation de tirs aux armes à feu, à air ...
+2 Les expertises qui nécessitent le concours de plusieurs experts sont soumises à une taxe spéciale, fixée dans
+
+chaque cas.
 
 Chapitre II
 
@@ -143,8 +145,6 @@ Modifications :
 5. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 6. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 7. n.t. : rectification selon 7C/1, B 2 05 (1/1)
-8. n.t. : rectification selon 7C/1, B 2 05 (1/1)
-9. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 
 Date
 d'adoption
@@ -163,8 +163,6 @@ vigueur
 18.05.2010
 03.09.2012
 15.05.2014
-04.09.2018
-14.05.2019
 
 01.09.1977
 06.11.1980
@@ -173,10 +171,19 @@ vigueur
 18.05.2010
 03.09.2012
 15.05.2014
-04.09.2018
-14.05.2019
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
 
 rsGE I 3 20.04: Règlement relatif à l’organisation de tirs aux armes à feu, à air ...
+8. n.t. : rectification selon 7C/1, B 2 05 (1/1)
+9. n.t. : rectification selon 7C/1, B 2 05 (1/1)
+10. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 
-silgeneve, 3
+04.09.2018
+14.05.2019
+31.08.2021
+
+04.09.2018
+14.05.2019
+31.08.2021
+
+Source SILGENEVE PUBLIC, 3
