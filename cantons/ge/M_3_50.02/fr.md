@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "M 3 50.02"
 title: "Règlement d'application de la loi fédérale sur la protection des animaux"
 lang: "fr"
-version: "2019-05-14"
-source: "https://www.lexfind.ch/tolv/201847/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/218933/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31474"
 format: "pdf"
 ---
 
 rsGE M 3 50.02: Règlement d'application de la loi fédérale sur la protection des ...
 
-Texte en vigueur
-Dernières modifications au 14 mai 2019
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 31 août 2021
 
 Règlement d'application de la loi
 fédérale sur la protection des
@@ -51,9 +52,9 @@ Dispositions générales
 
 Art. 1
 Autorités compétentes
-Le département de la sécurité, de l’emploi et de la santé(8) et le département du territoire(6) sont compétents pour
-l'application de la loi fédérale, de l'ordonnance fédérale et des autres ordonnances du Département fédéral de
-l’intérieur(2) et de l'Office fédéral de la sécurité alimentaire et des affaires vétérinaires(5) relatives à la protection
+Le département de la sécurité, de la population et de la santé(9) et le département du territoire(6) sont compétents
+pour l'application de la loi fédérale, de l'ordonnance fédérale et des autres ordonnances du Département fédéral
+de l’intérieur(2) et de l'Office fédéral de la sécurité alimentaire et des affaires vétérinaires(5) relatives à la protection
 des animaux, et du présent règlement.
 Art. 2
 Autorités d'exécution
@@ -70,11 +71,12 @@ vétérinaires, service cantonal spécialisé en matière de protection des anim
 2 La direction générale de la santé est chargée de l'exécution de la législation sur la protection des animaux en
 matière d'expérimentation animale et d'animaux génétiquement modifiés ainsi que des autorisations ou refus
 qui en découlent, sous réserve des dispositions fédérales et cantonales.
-3 Dans tous les autres cas, le service de la consommation et des affaires vétérinaires est chargé de l'exécution
-de la législation sur la protection des animaux, de l'octroi ou du refus des autorisations qui en découlent et de
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE M 3 50.02: Règlement d'application de la loi fédérale sur la protection des ...
+3 Dans tous les autres cas, le service de la consommation et des affaires vétérinaires est chargé de l'exécution
+
+de la législation sur la protection des animaux, de l'octroi ou du refus des autorisations qui en découlent et de
 leur révocation, sous réserve des dispositions fédérales et cantonales, notamment sur la faune et sur
 l'agriculture.
 4 Le service de la consommation et des affaires vétérinaires et la direction générale de la santé encouragent
@@ -136,11 +138,11 @@ Commission cantonale pour les expériences sur les animaux
 générale de la santé.
 Composition
 2 Le Conseil d'Etat désigne 7 membres :
-a) 1 représentant de l'Université de Genève;
-b) 1 représentant des laboratoires privés;
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
 
 rsGE M 3 50.02: Règlement d'application de la loi fédérale sur la protection des ...
+a) 1 représentant de l'Université de Genève;
+b) 1 représentant des laboratoires privés;
 c) 1 spécialiste des méthodes alternatives;
 d) 1 bioéthicien;
 e) 1 représentant de la société genevoise des vétérinaires;
@@ -202,11 +204,12 @@ commerces d'animaux
 1 Le service de la consommation et des affaires vétérinaires inspecte les conditions de détention des animaux
 de compagnie et des animaux sauvages, les refuges et les pensions d'animaux ainsi que les commerces
 d'animaux conformément aux exigences de la loi fédérale et de l'ordonnance fédérale en vigueur.
-2 La commission cantonale pour la protection des animaux peut contrôler les établissements mentionnés à
-l'article 5, alinéa 3, lettre c, conformément au planning annuel des contrôles soumis par son président à
-silgeneve, 3
+Source SILGENEVE PUBLIC, 3
 
 rsGE M 3 50.02: Règlement d'application de la loi fédérale sur la protection des ...
+2 La commission cantonale pour la protection des animaux peut contrôler les établissements mentionnés à
+
+l'article 5, alinéa 3, lettre c, conformément au planning annuel des contrôles soumis par son président à
 l'approbation du service de la consommation et des affaires vétérinaires, au plus tard le 30 novembre de chaque
 année pour les contrôles à effectuer l'année suivante.
 3 Le service de la consommation et des affaires vétérinaires définit le nombre minimum de contrôles annuels à
@@ -265,13 +268,15 @@ Recours
 Les décisions prises en application de la législation sur la protection des animaux sont susceptibles de recours
 à la chambre administrative de la Cour de justice, dans un délai de 30 jours.
 Art. 17
+
 Communication
+
+Source SILGENEVE PUBLIC, 4
+
+rsGE M 3 50.02: Règlement d'application de la loi fédérale sur la protection des ...
 Les jugements pénaux et les arrêts administratifs rendus en vertu de la législation fédérale sur la protection des
 animaux doivent être communiqués au Ministère public de la Confédération, à l'Office fédéral de la sécurité
 alimentaire et des affaires vétérinaires(5) et au service de la consommation et des affaires vétérinaires.
-silgeneve, 4
-
-rsGE M 3 50.02: Règlement d'application de la loi fédérale sur la protection des ...
 
 Chapitre V
 
@@ -302,6 +307,7 @@ Modifications :
 7. n.t. : rectification selon 7C/1, B 2 05 (2/c,
 5/2a, 8/1, 8/3, 8/4, 12)
 8. n.t. : rectification selon 7C/1, B 2 05 (1)
+9. n.t. : rectification selon 7C/1, B 2 05 (1)
 
 Date
 d'adoption
@@ -334,7 +340,9 @@ vigueur
 18.02.2019
 
 14.05.2019
+31.08.2021
 
 14.05.2019
+31.08.2021
 
-silgeneve, 5
+Source SILGENEVE PUBLIC, 5
