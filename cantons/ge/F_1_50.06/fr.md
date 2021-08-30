@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "F 1 50.06"
 title: "Règlement relatif à l’identification des détenus"
 lang: "fr"
-version: "2019-05-14"
-source: "https://www.lexfind.ch/tolv/201416/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/218523/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31440"
 format: "pdf"
 ---
 
 rsGE F 1 50.06: Règlement relatif à l’identification des détenus (RID)
 
-Texte en vigueur
-Dernières modifications au 14 mai 2019
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 31 août 2021
 
 Règlement relatif à l’identification
 des détenus
@@ -27,7 +28,7 @@ Le CONSEIL D’ÉTAT de la République et canton de Genève
 arrête :
 Art. 1
 Tout détenu doit se soumettre aux mesures nécessaires pour le contrôle de son identité. Le département de la
-sécurité, de l’emploi et de la santé(7) est chargé de l’exécution du présent règlement qui entre en vigueur
+sécurité, de la population et de la santé(8) est chargé de l’exécution du présent règlement qui entre en vigueur
 immédiatement.
 Art. 2
 L’arrêté du 10 juin 1891 portant création d’un service d’identification des détenus par le système
@@ -47,6 +48,7 @@ Modifications :
 5. n.t. : rectification selon 7C/1, B 2 05 (1)
 6. n.t. : rectification selon 7C/1, B 2 05 (1)
 7. n.t. : rectification selon 7C/1, B 2 05 (1)
+8. n.t. : rectification selon 7C/1, B 2 05 (1)
 
 Date
 d'adoption
@@ -65,6 +67,7 @@ vigueur
 15.05.2014
 04.09.2018
 14.05.2019
+31.08.2021
 
 01.01.1994
 28.02.2006
@@ -73,5 +76,6 @@ vigueur
 15.05.2014
 04.09.2018
 14.05.2019
+31.08.2021
 
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
