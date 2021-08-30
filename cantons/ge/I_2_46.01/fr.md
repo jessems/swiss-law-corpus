@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "I 2 46.01"
 title: "Règlement d’application de la loi sur les traducteurs-jurés"
 lang: "fr"
-version: "2019-05-14"
-source: "https://www.lexfind.ch/tolv/201539/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/218638/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31936"
 format: "pdf"
 ---
 
 rsGE I 2 46.01: Règlement d’application de la loi sur les traducteurs-jurés (RTJ)
 
-Texte en vigueur
-Dernières modifications au 14 mai 2019
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 31 août 2021
 
 Règlement d’application de la loi
 sur les traducteurs-jurés
@@ -35,8 +36,8 @@ Art. 1
 Déroulement
 L’admission comme traducteur-juré comprend les phases suivantes :
 a) dépôt de la requête par le candidat;
-b) instruction de la requête par la chancellerie d’Etat, préavis du département de la sécurité, de l’emploi et de
-la santé(4) et admissibilité de la candidature;
+b) instruction de la requête par la chancellerie d’Etat, préavis du département de la sécurité, de la population
+et de la santé(5) et admissibilité de la candidature;
 c) paiement d’un émolument;
 d) examen d’aptitude;
 e) admission ou refus de la candidature par le Conseil d’Etat;
@@ -57,11 +58,11 @@ d’assermentation complémentaire.
 Art. 3
 Instruction
 1 Après s'être assurée que le dossier est complet et que les conditions énumérées à l'article 2 de la loi sont
-remplies, la chancellerie d'Etat soumet la candidature au département de la sécurité, de l’emploi et de la santé (4)
-pour préavis. En cas de non-réalisation des conditions légales et réglementaires, la chancellerie d’Etat déclare
-la candidature irrecevable et rend une décision.
-2 Si le préavis du département de la sécurité, de l’emploi et de la santé (4) est positif, la chancellerie d'Etat soumet
-le dossier de candidature à la commission d'examen des traducteurs-jurés (ci-après : la commission).
+remplies, la chancellerie d'Etat soumet la candidature au département de la sécurité, de la population et de la
+santé(5) pour préavis. En cas de non-réalisation des conditions légales et réglementaires, la chancellerie d’Etat
+déclare la candidature irrecevable et rend une décision.
+2 Si le préavis du département de la sécurité, de la population et de la santé (5) est positif, la chancellerie d'Etat
+soumet le dossier de candidature à la commission d'examen des traducteurs-jurés (ci-après : la commission).
 3 La commission vérifie l’admissibilité du candidat à l’examen d’aptitude, au regard des documents produits et
 visés à l’article 2 du présent règlement. Si la commission refuse d’admettre un candidat à l’examen d’aptitude,
 la chancellerie d’Etat rend une décision.
@@ -69,12 +70,12 @@ Art. 4
 Emolument
 1 Le candidat doit s’acquitter, préalablement à l’examen d’aptitude, d’un émolument.
 2 L’émolument s’élève à :
+Source SILGENEVE PUBLIC, 1
+
+rsGE I 2 46.01: Règlement d’application de la loi sur les traducteurs-jurés (RTJ)
 a) émolument de base pour la première combinaison
 300 fr.
 linguistique
-silgeneve, 1
-
-rsGE I 2 46.01: Règlement d’application de la loi sur les traducteurs-jurés (RTJ)
 b) émolument complémentaire pour chaque combinaison
 150 fr.
 linguistique supplémentaire
@@ -137,7 +138,7 @@ Toutefois, pour les langues idéographiques, le décompte des lignes est effectu
 déterminant pour le calcul. Les fourchettes suivantes sont applicables :
 Langues indo-européennes
 
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
 
 rsGE I 2 46.01: Règlement d’application de la loi sur les traducteurs-jurés (RTJ)
 
@@ -185,7 +186,7 @@ Commission d'examen des traducteurs-jurés
 1 Les membres de la commission sont nommés par le Conseil d'Etat.
 2 La commission se compose de 3 membres ayant chacun un suppléant, soit :
 a) 1 représentant de la faculté de traduction et d’interprétation de l’Université de Genève;
-b) 1 représentant du département de la sécurité, de l’emploi et de la santé(4);
+b) 1 représentant du département de la sécurité, de la population et de la santé(5);
 c) 1 représentant de l'Association suisse des traducteurs-jurés.
 3 La chancellerie d’Etat assure le secrétariat de la commission.
 4 La commission a pour tâche d'examiner l'aptitude des candidats à exercer l'activité de traducteur-juré et
@@ -234,13 +235,15 @@ vigueur
 
 15.05.2014
 
-silgeneve, 3
+Source SILGENEVE PUBLIC, 3
 
 rsGE I 2 46.01: Règlement d’application de la loi sur les traducteurs-jurés (RTJ)
 2. n.t. : 9
 3. n.t. : rectification selon 7C/1, B 2 05 (1/b,
 3/1, 3/2, 12/2b)
 4. n.t. : rectification selon 7C/1, B 2 05 (1/b,
+3/1, 3/2, 12/2b)
+5. n.t. : rectification selon 7C/1, B 2 05 (1/b,
 3/1, 3/2, 12/2b)
 
 07.12.2016
@@ -253,4 +256,8 @@ rsGE I 2 46.01: Règlement d’application de la loi sur les traducteurs-jurés 
 
 14.05.2019
 
-silgeneve, 4
+31.08.2021
+
+31.08.2021
+
+Source SILGENEVE PUBLIC, 4
