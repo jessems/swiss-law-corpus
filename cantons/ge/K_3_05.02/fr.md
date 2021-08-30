@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "K 3 05.02"
 title: "Règlement d'application de la loi fédérale sur la procréation médicalement assistée"
 lang: "fr"
-version: "2019-05-14"
-source: "https://www.lexfind.ch/tolv/201722/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/218811/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31563"
 format: "pdf"
 ---
 
 rsGE K 3 05.02: Règlement d'application de la loi fédérale sur la procréation médicalement ...
 
-Texte en vigueur
-Dernières modifications au 14 mai 2019
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 31 août 2021
 
 Règlement d'application de la loi
 fédérale sur la procréation
@@ -36,7 +37,7 @@ Le présent règlement a pour objet de mettre en œuvre les dispositions de la l
 Art. 2
 Autorités compétentes
 1 L’octroi des autorisations prévues par les articles 8 et suivants de la loi fédérale est de la compétence du
-département de la sécurité, de l’emploi et de la santé(7) (ci-après : département).
+département de la sécurité, de la population et de la santé(8) (ci-après : département).
 2 Le département, soit pour lui la direction générale de la santé, est chargé de la surveillance telle que prévue
 par l’article 12 de la loi fédérale.
 Art. 3
@@ -65,14 +66,14 @@ Art. 5
 Autorisation d’exploiter un laboratoire
 1 Toute création de laboratoire développant les activités nécessaires à la procréation médicalement assistée
 doit être autorisée par le département, sur préavis du médecin cantonal délégué.
-2 Le laboratoire doit être dirigé par un médecin ou une personne ayant une formation universitaire adéquate en
-médecine vétérinaire, médecine dentaire, pharmacie, chimie, physique, biochimie, biologie ou microbiologie,
-conformément à l’article 4 de l’ordonnance.
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE K 3 05.02: Règlement d'application de la loi fédérale sur la procréation médicalement ...
-3 Tout changement de responsable ou changement notable dans l’organisation du laboratoire, survenant au
+2 Le laboratoire doit être dirigé par un médecin ou une personne ayant une formation universitaire adéquate en
 
+médecine vétérinaire, médecine dentaire, pharmacie, chimie, physique, biochimie, biologie ou microbiologie,
+conformément à l’article 4 de l’ordonnance.
+3 Tout changement de responsable ou changement notable dans l’organisation du laboratoire, survenant au
 cours de son exploitation, doit être annoncé au médecin cantonal délégué.
 Art. 6
 Surveillance
@@ -126,6 +127,7 @@ Modifications :
 5. n.t. : rectification selon 7C/1, B 2 05 (2/1)
 6. n.t. : rectification selon 7C/1, B 2 05 (2/1)
 7. n.t. : rectification selon 7C/1, B 2 05 (2/1)
+8. n.t. : rectification selon 7C/1, B 2 05 (2/1)
 
 Date
 d'adoption
@@ -150,9 +152,11 @@ vigueur
 15.05.2014
 04.09.2018
 14.05.2019
+31.08.2021
 
 15.05.2014
 04.09.2018
 14.05.2019
+31.08.2021
 
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
