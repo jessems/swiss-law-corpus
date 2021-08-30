@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "K 1 65.01"
 title: "Règlement d’exécution de la loi sur les cimetières"
 lang: "fr"
-version: "2019-05-14"
-source: "https://www.lexfind.ch/tolv/201691/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/218780/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30960"
 format: "pdf"
 ---
 
 rsGE K 1 65.01: Règlement d’exécution de la loi sur les cimetières (RCim)
 
-Texte en vigueur
-Dernières modifications au 14 mai 2019
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 31 août 2021
 
 Règlement d’exécution de la loi
 sur les cimetières
@@ -43,8 +44,7 @@ Tranquillité
 Art. 2
 Entrée
 L’entrée des cimetières est interdite aux enfants non accompagnés de personnes adultes.
-Art. 3(14)
-Personnel responsable des inhumations
+Art. 3(14) Personnel responsable des inhumations
 Le personnel responsable des inhumations est placé sous la surveillance du magistrat communal chargé des
 cimetières. Il pourvoit au bon ordre et à l'entretien des cimetières.
 Art. 4
@@ -67,14 +67,15 @@ profondeur.
 3 Les fosses des enfants de moins de 3 ans doivent avoir 1,25 m de longueur, 0,50 m de largeur et 1 m de
 profondeur.
 Art. 6
+
 Ordre des fosses
-1 Les inhumations doivent avoir lieu dans des fosses établies à la suite les unes des autres, dans un ordre
-régulier et déterminé d’avance, sans distinction de culte ni autre quelconque.
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE K 1 65.01: Règlement d’exécution de la loi sur les cimetières (RCim)
-2 Ne sont pas compris dans cette règle :
+1 Les inhumations doivent avoir lieu dans des fosses établies à la suite les unes des autres, dans un ordre
 
+régulier et déterminé d’avance, sans distinction de culte ni autre quelconque.
+2 Ne sont pas compris dans cette règle :
 a) les dispositions adoptées pour séparer les adultes des enfants et respecter les concessions accordées par
 l’autorité municipale;
 b) les systèmes de sépulture, tels que caveaux, monuments et tombeaux;(1)
@@ -134,15 +135,11 @@ et le Ministère public.(14)
 Art. 12(14) Confirmation de l'annonce d'un décès
 L'officier de l'état civil délivre la confirmation de l'annonce d'un décès sur la base des originaux du certificat de
 décès et de l'annonce de décès.
-Art. 13(2)
-
-Inhumation
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
 
 rsGE K 1 65.01: Règlement d’exécution de la loi sur les cimetières (RCim)
-1 L’heure
-
-de l’inhumation est fixée par l’administration municipale du lieu de sépulture, selon l’ordre
+Art. 13(2) Inhumation
+1 L’heure de l’inhumation est fixée par l’administration municipale du lieu de sépulture, selon l’ordre
 chronologique des décès.(14)
 2 Le personnel responsable des inhumations doit toujours exiger la confirmation de l'annonce d'un décès
 délivrée par l'officier de l'état civil et la retourner ensuite à la mairie.(14)
@@ -177,7 +174,8 @@ Aucun transport de cadavre ne peut avoir lieu dans le canton autrement que dans 
 ou corbillard.
 Art. 20
 Transport hors du canton
-1 Le laissez-passer est délivré sur demande par le département de la sécurité, de l’emploi et de la santé (18) (ciaprès : département).(14)
+1 Le laissez-passer est délivré sur demande par le département de la sécurité, de la population et de la santé (19)
+(ci-après : département).(14)
 2 Le département(11) délègue à cet effet un fonctionnaire qui assiste, s’il y a lieu, à la mise en bière et délivre un
 certificat constatant que toutes les formalités prévues par les lois et règlements ont été observées.(14)
 Art. 21(14) Ouverture d’un cercueil
@@ -202,14 +200,15 @@ L'entrepreneur de pompes funèbres doit être au bénéfice d'un brevet fédéra
 pompes funèbres délivré par le Secrétariat d’Etat à la formation, à la recherche et à l’innovation, ou au bénéfice
 d'une expérience d'au moins 5 ans dans une entreprise de pompes funèbres.
 Art. 25
+
 Registre
-1 L’entrepreneur tient régulièrement à jour un registre des personnes décédées de l’inhumation desquelles il
-est chargé.
-silgeneve, 3
+Source SILGENEVE PUBLIC, 3
 
 rsGE K 1 65.01: Règlement d’exécution de la loi sur les cimetières (RCim)
-2 Ce registre doit contenir :
+1 L’entrepreneur tient régulièrement à jour un registre des personnes décédées de l’inhumation desquelles il
 
+est chargé.
+2 Ce registre doit contenir :
 a) les nom, prénoms, profession, âge et domicile de la personne décédée;
 b) le lieu du décès;
 c) la date et le lieu de l’inhumation.
@@ -268,8 +267,6 @@ a. : chap. III, 16-17, chap. V, 23
 (13/1)
 14. n. : 4/6, 6/2c;
 n.t. : 3, 4/2, 11/2, 11/4, 11/6, 11/7, 12,
-13/2, 14, 18, 20/1, 21;
-a. : 7/2 (d. : 7/3-4 >> 7/2-3), 9, 10, 11/3
 
 Date
 d'adoption
@@ -322,10 +319,11 @@ vigueur
 21.08.2013
 
 01.10.2013
-
-silgeneve, 4
+Source SILGENEVE PUBLIC, 4
 
 rsGE K 1 65.01: Règlement d’exécution de la loi sur les cimetières (RCim)
+13/2, 14, 18, 20/1, 21;
+a. : 7/2 (d. : 7/3-4 >> 7/2-3), 9, 10, 11/3
 (d. : 11/4-8 >> 11/3-7), 13/1 (d. : 13/2-3
 >> 13/1-2), 15, 20/1 (d. : 20/2-3 >>
 20/1-2), 22, 24, 26, 28
@@ -335,6 +333,8 @@ rsGE K 1 65.01: Règlement d’exécution de la loi sur les cimetières (RCim)
 17. n.t. : rectification selon 7C/1, B 2 05
 (20/1)
 18. n.t. : rectification selon 7C/1, B 2 05
+(20/1)
+19. n.t. : rectification selon 7C/1, B 2 05
 (20/1)
 
 15.05.2014
@@ -351,4 +351,8 @@ rsGE K 1 65.01: Règlement d’exécution de la loi sur les cimetières (RCim)
 
 14.05.2019
 
-silgeneve, 5
+31.08.2021
+
+31.08.2021
+
+Source SILGENEVE PUBLIC, 5
