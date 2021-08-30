@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "B 5 15.34"
 title: "Règlement instituant une commission paritaire chargée d’examiner l’amélioration générale des prestations offertes aux usagers des établissements publics médicaux"
 lang: "fr"
-version: "2019-05-14"
-source: "https://www.lexfind.ch/tolv/201137/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/218251/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31587"
 format: "pdf"
 ---
 
 rsGE B 5 15.34: Règlement instituant une commission paritaire chargée d’examiner ...
 
-Texte en vigueur
-Dernières modifications au 14 mai 2019
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 31 août 2021
 
 Règlement instituant une
 commission paritaire chargée
@@ -40,13 +41,13 @@ Art. 2
 Composition
 1 La commission est composée d’un président et de 12 membres, soit :
 a) 5 représentants désignés par les 5 commissions administratives des établissements publics médicaux;
-b) 1 représentant désigné par le département de la sécurité, de l’emploi et de la santé (6);
+b) 1 représentant désigné par le département de la sécurité, de la population et de la santé (7);
 c) 6 représentants désignés par les organisations syndicales, dont 5 au moins travaillent dans les
 établissements publics médicaux. Le sixième peut être choisi à l’extérieur des établissements publics
 médicaux en fonction de ses connaissances spécifiques des problèmes de la santé.
-2 Elle est présidée par le conseiller d’Etat chargé du département de la sécurité, de l’emploi et de la santé (6).
-3 Le secrétariat de la commission est assuré par la direction des hôpitaux du département de la sécurité, de
-l’emploi et de la santé(6).
+2 Elle est présidée par le conseiller d’Etat chargé du département de la sécurité, de la population et de la santé (7).
+3 Le secrétariat de la commission est assuré par la direction des hôpitaux du département de la sécurité, de la
+population et de la santé(7).
 Art. 3
 Désignation
 1 Le Conseil d’Etat nomme par arrêté les 12 membres de la commission.
@@ -66,7 +67,6 @@ Intitulé
 B 5 15.34 R instituant une commission
 paritaire chargée d’examiner
 l’amélioration générale des
-prestations offertes aux usagers
 
 Date
 d'adoption
@@ -78,9 +78,10 @@ vigueur
 
 17.10.1991
 
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE B 5 15.34: Règlement instituant une commission paritaire chargée d’examiner ...
+prestations offertes aux usagers
 des établissements publics
 médicaux
 Modifications :
@@ -94,6 +95,8 @@ Modifications :
 5. n.t. : rectification selon 7C/1, B 2 05
 (2/1b, 2/2, 2/3)
 6. n.t. : rectification selon 7C/1, B 2 05
+(2/1b, 2/2, 2/3)
+7. n.t. : rectification selon 7C/1, B 2 05
 (2/1b, 2/2, 2/3)
 
 22.12.1993
@@ -118,4 +121,8 @@ Modifications :
 
 14.05.2019
 
-silgeneve, 2
+31.08.2021
+
+31.08.2021
+
+Source SILGENEVE PUBLIC, 2
