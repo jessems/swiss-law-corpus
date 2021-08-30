@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "J 4 04.04"
 title: "Règlement instituant une commission consultative de la politique d'asile"
 lang: "fr"
-version: "2019-05-14"
-source: "https://www.lexfind.ch/tolv/201621/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/218715/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31855"
 format: "pdf"
 ---
 
 rsGE J 4 04.04: Règlement instituant une commission consultative de la politique ...
 
-Texte en vigueur
-Dernières modifications au 14 mai 2019
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 31 août 2021
 
 Règlement instituant une
 commission consultative de la
@@ -42,9 +43,9 @@ Art. 3
 Composition et nomination
 1 La commission se compose de la manière suivante :
 a) 1 représentant du département de la cohésion sociale;(4)
-b) 1 représentant du département de la sécurité, de l’emploi et de la santé (7);
+b) 1 représentant du département de la sécurité, de la population et de la santé(8);
 c) 1 représentant du département de l’instruction publique, de la formation et de la jeunesse; (4)
-d) 1 représentant du département auquel est rattaché l’office cantonal des bâtiments (5);
+d) 1 représentant du département auquel est rattaché l’office cantonal des bâtiments(5);
 e) 1 représentant de l'Hospice général;
 f) 1 représentant du département de médecine communautaire et de premier recours des Hôpitaux
 universitaires de Genève;
@@ -57,7 +58,7 @@ Art. 4
 Présidence et rattachement administratif
 1 La commission est présidée par le représentant du département de la cohésion sociale. (4)
 2 Elle est assistée par un secrétariat.
-3 Elle est rattachée administrativement à l’office de l’action, de l’insertion et de l’intégration sociales(6).
+3 Elle est rattachée administrativement à l’office de l’action, de l’insertion et de l’intégration sociales (6).
 Art. 5
 Fonctionnement
 1 La commission se réunit à fréquence régulière, aussi souvent que l'exige l'accomplissement des tâches qui
@@ -67,8 +68,7 @@ au plus tard 20 jours avant la date fixée pour la séance.
 Art. 6
 
 Comité de suivi
-
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE J 4 04.04: Règlement instituant une commission consultative de la politique ...
 1 Le comité de suivi de la politique d'asile est composé par les membres de la commission représentant les
@@ -109,6 +109,8 @@ Modifications :
 6. n.t. : rectification selon 7C/1, B 2 05 (4/3)
 7. n.t. : rectification selon 7C/1, B 2 05
 (3/1b)
+8. n.t. : rectification selon 7C/1, B 2 05
+(3/1b)
 
 Date
 d'adoption
@@ -142,4 +144,8 @@ vigueur
 18.02.2019
 14.05.2019
 
-silgeneve, 2
+31.08.2021
+
+31.08.2021
+
+Source SILGENEVE PUBLIC, 2
