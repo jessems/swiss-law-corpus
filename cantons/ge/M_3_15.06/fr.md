@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "M 3 15.06"
 title: "Règlement concernant l’estivage"
 lang: "fr"
-version: "2019-05-14"
-source: "https://www.lexfind.ch/tolv/201840/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/218926/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31672"
 format: "pdf"
 ---
 
 rsGE M 3 15.06: Règlement concernant l’estivage (REstiv)
 
-Texte en vigueur
-Dernières modifications au 14 mai 2019
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 31 août 2021
 
 Règlement concernant l’estivage
 (REstiv)
@@ -66,13 +67,12 @@ Art. 7
 Agrément
 Le lieu d’estivage doit être agréé par le vétérinaire cantonal, conformément aux accords internationaux; il
 surveille l’exportation.
+Source SILGENEVE PUBLIC, 1
+
+rsGE M 3 15.06: Règlement concernant l’estivage (REstiv)
 Art. 8
 Bureau de douane
 Les animaux doivent être exportés et réimportés par le même bureau de douane.
-silgeneve, 1
-
-rsGE M 3 15.06: Règlement concernant l’estivage (REstiv)
-
 Art. 9
 Identification
 Chaque animal doit être identifié au moyen d’une marque auriculaire ou d’un numéro de tatouage correspondant
@@ -129,11 +129,10 @@ Art. 19
 Rhinotrachéite infectieuse des bovidés, vulvo-vaginite infectieuse
 Seuls les animaux provenant d’exploitations officiellement libres d’IBR-IPV peuvent être montés en estivage.
 Les bovins d’autres cantons estivés avec du bétail genevois doivent, en outre, être accompagnés d’une
-attestation vétérinaire certifiant que leur sang a donné un résultat négatif concernant cette maladie lors de
-
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
 
 rsGE M 3 15.06: Règlement concernant l’estivage (REstiv)
+attestation vétérinaire certifiant que leur sang a donné un résultat négatif concernant cette maladie lors de
 l’analyse effectuée dans les 60 jours précédant leur montée au pâturage. Le vétérinaire cantonal peut donner
 des dérogations en veillant aux mesures de sécurité.
 Art. 20(5)
@@ -191,11 +190,10 @@ chaque chalet.
 5 Les animaux sont contrôlés par le vétérinaire cantonal pour déceler s’il n’y a pas de tumeurs varonnées.
 6 Les constatations et les dispositions prises font l’objet d’un rapport du vétérinaire cantonal à l’intention de
 l’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (10).
-Art. 28(5)
-silgeneve, 3
+Source SILGENEVE PUBLIC, 3
 
 rsGE M 3 15.06: Règlement concernant l’estivage (REstiv)
-
+Art. 28(5)
 Art. 29(5) Bétail en provenance d’autres cantons
 1 L'estivage en commun avec du bétail d'un canton voisin n'est autorisé que sur présentation au vétérinaire
 cantonal intéressé des pièces justificatives et sanitaires exigées par le présent règlement.
@@ -241,18 +239,20 @@ d'exécution, du 27 juin 1995.(5)
 alimentaire et des affaires vétérinaires(10) en cas de défaut de l’autorisation d’importation, de l’attestation du
 maire ou lors de doute sur l’identification des animaux.
 Art. 36(5) Autres sanctions
-Dans tous les cas, le département de la sécurité, de l’emploi et de la santé (12) et le département du territoire(11)
-peuvent appliquer par voie administrative d'autres sanctions (notamment réduction ou suppression d'indemnités
-et de subventions diverses).
+Dans tous les cas, le département de la sécurité, de la population et de la santé (13) et le département du
+territoire(11) peuvent appliquer par voie administrative d'autres sanctions (notamment réduction ou suppression
+d'indemnités et de subventions diverses).
 Art. 37(5) Application
-1 Le département de la sécurité, de l’emploi et de la santé(12) est chargé de l'application du présent règlement.
+1 Le département de la sécurité, de la population et de la santé (13) est chargé de l'application du présent
+règlement.
 2 Demeurent réservées les dispositions de la loi fédérale du 1 er juillet 1966 sur les épizooties.
 Art. 38
+
 Clause abrogatoire
-Le règlement concernant l’estivage, du 29 janvier 1963, est abrogé.
-silgeneve, 4
+Source SILGENEVE PUBLIC, 4
 
 rsGE M 3 15.06: Règlement concernant l’estivage (REstiv)
+Le règlement concernant l’estivage, du 29 janvier 1963, est abrogé.
 
 RSG
 
@@ -282,6 +282,8 @@ a. : 17, 18, 20, 28
 11. n.t. : rectification selon 7C/1, B 2 05 (36,
 37/1)
 12. n.t. : rectification selon 7C/1, B 2 05 (36,
+37/1)
+13. n.t. : rectification selon 7C/1, B 2 05 (36,
 37/1)
 
 Date
@@ -336,4 +338,8 @@ vigueur
 
 14.05.2019
 
-silgeneve, 5
+31.08.2021
+
+31.08.2021
+
+Source SILGENEVE PUBLIC, 5
