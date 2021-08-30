@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "F 4 05.08"
 title: "Règlement fixant le tarif des émoluments applicables aux interventions effectuées par l’office cantonal de la protection de la population et des affaires militaires et la direction de l’inspectorat de la construction"
 lang: "fr"
-version: "2019-05-14"
-source: "https://www.lexfind.ch/tolv/201451/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/218558/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30950"
 format: "pdf"
 ---
 
 rsGE F 4 05.08: Règlement fixant le tarif des émoluments applicables aux interventions ...
 
-Texte en vigueur
-Dernières modifications au 14 mai 2019
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 31 août 2021
 
 Règlement fixant le tarif des
 émoluments applicables aux
@@ -58,8 +59,7 @@ par heure :
 e) travaux de secrétariat,
 par heure :
 80 francs
-Art. 2(10)
-Gratuité
+Art. 2(10) Gratuité
 Les inspections et les contrôles décidés par l’office cantonal et l’inspectorat de la construction ainsi que ceux
 demandés par des services et organismes officiels sont effectués gratuitement.
 Art. 3
@@ -67,21 +67,24 @@ Interventions ultérieures
 1 L’émolument pour les contrôles supplémentaires, déplacements compris, ainsi que pour chaque intervention
 qui n’a pu être effectuée du fait de l’exploitant, est en principe calculé sur la base du tarif fixé à l’article 1. (3)
 2 Toutefois, un émolument minimum est fixé à 150 francs.
-Art. 3A(2) Cours d’instruction des équipes d’entreprises
+Art. 3A(2)
+
+Cours d’instruction des équipes d’entreprises
+
+Source SILGENEVE PUBLIC, 1
+
+rsGE F 4 05.08: Règlement fixant le tarif des émoluments applicables aux interventions ...
 1 Les émoluments des cours d'instruction donnés par l’office cantonal (8) sont calculés en fonction du type de
+
 cours et de sa durée, mais s'élèvent au minimum à 100 francs.(5)
 2 Un émolument supplémentaire est facturé à l’entreprise dont le personnel astreint ne s’est pas présenté au
 cours d’instruction; il correspond au minimum au montant du prix demandé pour le cours.
-silgeneve, 1
-
-rsGE F 4 05.08: Règlement fixant le tarif des émoluments applicables aux interventions ...
-
 Art. 4(6)
 Remboursement de frais
-Le département du territoire(11) et le département de la sécurité, de l’emploi et de la santé(12) peuvent exiger des
-entreprises, des responsables ou des propriétaires d’établissements ou d’installations, le remboursement de
-tout ou partie des frais engagés pour des cours d’instruction, des travaux d’études, expertises, notamment, non
-prévus dans le présent règlement.
+Le département du territoire(11) et le département de la sécurité, de la population et de la santé(13) peuvent exiger
+des entreprises, des responsables ou des propriétaires d’établissements ou d’installations, le remboursement
+de tout ou partie des frais engagés pour des cours d’instruction, des travaux d’études, expertises, notamment,
+non prévus dans le présent règlement.
 
 RSG
 
@@ -109,6 +112,7 @@ Modifications :
 10. n.t. : intitulé du règlement, 1 phr. 1, 2
 11. n.t. : rectification selon 7C/1, B 2 05 (4)
 12. n.t. : rectification selon 7C/1, B 2 05 (4)
+13. n.t. : rectification selon 7C/1, B 2 05 (4)
 
 Date
 d'adoption
@@ -144,10 +148,12 @@ vigueur
 12.04.2017
 04.09.2018
 14.05.2019
+31.08.2021
 
 15.05.2014
 22.04.2017
 04.09.2018
 14.05.2019
+31.08.2021
 
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
