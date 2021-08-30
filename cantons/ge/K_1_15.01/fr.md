@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "K 1 15.01"
 title: "Règlement d’exécution de la loi d’application de la loi fédérale sur la lutte contre les maladies transmissibles de l’homme (loi sur les épidémies)"
 lang: "fr"
-version: "2019-05-14"
-source: "https://www.lexfind.ch/tolv/201669/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/218760/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31147"
 format: "pdf"
 ---
 
 rsGE K 1 15.01: Règlement d’exécution de la loi d’application de la loi fédérale ...
 
-Texte en vigueur
-Dernières modifications au 14 mai 2019
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 31 août 2021
 
 Règlement d’exécution de la loi
 d’application de la loi fédérale
@@ -42,9 +43,9 @@ propagation
 
 Art. 1
 Département compétent
-Le département de la sécurité, de l'emploi et de la santé(16) (ci-après : département) est désigné pour l’application
-dans le canton de la loi fédérale sur les épidémies (ci-après : la loi fédérale) et des ordonnances qui la
-complètent.
+Le département de la sécurité, de la population et de la santé (17) (ci-après : département) est désigné pour
+l’application dans le canton de la loi fédérale sur les épidémies (ci-après : la loi fédérale) et des ordonnances
+qui la complètent.
 Art. 2
 Organe d’exécution : médecin cantonal
 Le département charge le service médical et prophylactique de l’institut d’hygiène, représenté par le médecin
@@ -58,8 +59,8 @@ l’ordonnance précitée.
 Art. 4
 Coordination
 Le médecin cantonal et le chimiste cantonal (institut d’hygiène) collaborent avec le vétérinaire cantonal
-(département de la sécurité, de l'emploi et de la santé(16)) pour coordonner leurs activités dans le sens de l’article
-25 de la loi fédérale.
+(département de la sécurité, de la population et de la santé (17)) pour coordonner leurs activités dans le sens de
+l’article 25 de la loi fédérale.
 Art. 5
 Surveillance médicale
 Le médecin cantonal s’assure que les personnes pouvant propager une maladie transmissible sont placées
@@ -69,8 +70,7 @@ Mesures contre la propagation des maladies transmissibles
 1 En vertu de l’article 2 de la loi cantonale d’application, le médecin cantonal est compétent pour ordonner les
 contrôles médicaux et les mesures éventuelles d’interdiction prévus aux articles 15, 16, 17, 19 et 21 de la loi
 fédérale.
-
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE K 1 15.01: Règlement d’exécution de la loi d’application de la loi fédérale ...
 2 Le médecin cantonal veille à ce que soient effectués les contrôles d’entourage; il fait exécuter les enquêtes
@@ -138,14 +138,14 @@ et prophylactique de l’institut d’hygiène (médecin cantonal).
 de la jeunesse(15)) collabore avec le centre de vaccination BCG pour tout ce qui concerne la vaccination contre
 la tuberculose.
 3 Un service cantonal de radiophotographie est rattaché à la policlinique de médecine de l’hôpital cantonal
-universitaire, de même que le centre antituberculeux pour les tâches cliniques et de contrôle. (1)
+universitaire, de même que le centre antituberculeux pour les tâches cliniques et de contrôle.(1)
 Art. 13
 Activités coordonnées
 1 D’une manière générale, le service médical et prophylactique et son centre de vaccination BCG, le service de
 santé de l’enfance et de la jeunesse(13), le centre antituberculeux et le service cantonal de radiophotographie
 coordonnent leurs activités en vue de l’exécution des dispositions de l’article 6 de la loi fédérale sur la lutte
 contre la tuberculose, du 13 juin 1928, et des mesures prescrites aux chapitres V et VII de l’ordonnance
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
 
 rsGE K 1 15.01: Règlement d’exécution de la loi d’application de la loi fédérale ...
 d’exécution de ladite loi, du 20 juin 1930, à savoir notamment les mesures à prendre dans les écoles,
@@ -230,7 +230,7 @@ vigueur
 21.01.1981
 
 29.01.1981
-silgeneve, 3
+Source SILGENEVE PUBLIC, 3
 
 rsGE K 1 15.01: Règlement d’exécution de la loi d’application de la loi fédérale ...
 2. n.t. : 6/2, 10/3
@@ -256,6 +256,8 @@ santé de l'enfance et de la jeunesse » :
 15. n.t. : rectification selon 7C/1, B 2 05 (1,
 4, 11/1, 12/2, 17)
 16. n.t. : rectification selon 7C/1, B 2 05 (1,
+4)
+17. n.t. : rectification selon 7C/1, B 2 05 (1,
 4)
 
 15.03.1982
@@ -302,4 +304,8 @@ santé de l'enfance et de la jeunesse » :
 
 14.05.2019
 
-silgeneve, 4
+31.08.2021
+
+31.08.2021
+
+Source SILGENEVE PUBLIC, 4
