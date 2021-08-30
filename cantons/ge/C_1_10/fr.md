@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10"
 title: "Loi sur l’instruction publique"
 lang: "fr"
-version: "2020-09-02"
-source: "https://www.lexfind.ch/tolv/201162/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/208323/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31331"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 rsGE C 1 10: Loi sur l’instruction publique (LIP)
 
 Texte en vigueur
-Dernières modifications au 2 septembre 2020
+Dernières modifications au 31 août 2021
 
 Loi sur l’instruction publique
 (LIP)
@@ -1195,8 +1195,8 @@ Formation continue des adultes
 
 Art. 104 Rôle du département et d’autres départements
 1 Le département est chargé de l’application de la loi sur la formation continue des adultes, du 18 mai 2000.
-2 Demeurent réservées les compétences dévolues au département de la sécurité, de l’emploi et de la santé (9),
-en application de la loi sur la formation professionnelle, du 15 juin 2007.
+2 Demeurent réservées les compétences dévolues au département de l’économie et de l’emploi (14), en
+application de la loi sur la formation professionnelle, du 15 juin 2007.
 Art. 105 Financement
 Les dépenses affectées à la formation continue figurent au budget de l’Etat. Des émoluments peuvent être
 perçus.
@@ -1753,6 +1753,8 @@ a. : chap. XVI, 108, 109, 110, 111, 112,
 12. n.t. : 63/1
 13. n.t. : rectification selon 7C/1, B 2 05
 (84/1b, 84/4, 84/5)
+14. n.t. : rectification selon 7C/1, B 2 05
+(104/2)
 
 22.03.2019
 
@@ -1771,5 +1773,9 @@ a. : chap. XVI, 108, 109, 110, 111, 112,
 04.07.2020
 04.07.2020
 02.09.2020
+
+31.08.2021
+
+31.08.2021
 
 silgeneve, 27
