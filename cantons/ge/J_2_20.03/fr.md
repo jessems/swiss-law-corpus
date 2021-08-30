@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "J 2 20.03"
 title: "Règlement relatif à la caisse cantonale genevoise de chômage"
 lang: "fr"
-version: "2019-05-14"
-source: "https://www.lexfind.ch/tolv/201589/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/218682/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31892"
 format: "pdf"
 ---
 
 rsGE J 2 20.03: Règlement relatif à la caisse cantonale genevoise de chômage (RCCGC)
 
-Texte en vigueur
-Dernières modifications au 14 mai 2019
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 31 août 2021
 
 Règlement relatif à la caisse
 cantonale genevoise de chômage
@@ -37,8 +38,8 @@ Constitution et surveillance
 1 Le canton de Genève institue, sous le nom de caisse cantonale genevoise de chômage (ci-après : la caisse),
 une caisse de chômage publique, conformément à l'article 77 de la loi fédérale.
 2 La caisse est placée sous la surveillance de l'organe de compensation de l'assurance-chômage ainsi que du
-Conseil d'Etat, soit pour lui du département de la sécurité, de l'emploi et de la santé(5) (ci-après : département),
-lequel constitue pour l'exécution de cette tâche un conseil de surveillance. (3)
+Conseil d'Etat, soit pour lui du département de l’économie et de l’emploi(6) (ci-après : département), lequel
+constitue pour l'exécution de cette tâche un conseil de surveillance. (3)
 Art. 1A(3) Conseil de surveillance
 1 Les membres du conseil de surveillance sont nommés par le département pour une durée de 5 ans,
 renouvelable.
@@ -66,11 +67,12 @@ des établissements publics médicaux, du 4 décembre 1997. Le directeur de la c
 dévolues au directeur général.(3)
 3 En matière de prévoyance professionnelle, le personnel de la caisse est affilié à la caisse de prévoyance du
 personnel enseignant de l'instruction publique et des fonctionnaires de l'administration du canton de Genève.
-4 La gestion des salaires des membres du personnel de la caisse est déléguée à l'office du personnel de l'Etat
-sous forme d'un contrat de prestations.
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE J 2 20.03: Règlement relatif à la caisse cantonale genevoise de chômage (RCCGC)
+4 La gestion des salaires des membres du personnel de la caisse est déléguée à l'office du personnel de l'Etat
+
+sous forme d'un contrat de prestations.
 
 Chapitre II
 
@@ -137,29 +139,28 @@ RSG
 
 Intitulé
 
-J 2 20.03 R relatif à la caisse cantonale
-genevoise de chômage
-Modifications :
-
 Date
 d'adoption
 
 Entrée en
 vigueur
-
-27.07.2011
-
-01.01.2012
-
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
 
 rsGE J 2 20.03: Règlement relatif à la caisse cantonale genevoise de chômage (RCCGC)
+J 2 20.03 R relatif à la caisse cantonale
+genevoise de chômage
+Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (1/2,
 3/2, 6/3)
 2. n.t. : 8
 3. n. : 1A; n.t. : 1/2, 3/2, 6/3
 4. n.t. : rectification selon 7C/1, B 2 05 (1/2)
 5. n.t. : rectification selon 7C/1, B 2 05 (1/2)
+6. n.t. : rectification selon 7C/1, B 2 05 (1/2)
+
+27.07.2011
+
+01.01.2012
 
 15.05.2014
 
@@ -169,10 +170,12 @@ rsGE J 2 20.03: Règlement relatif à la caisse cantonale genevoise de chômage 
 13.01.2016
 04.09.2018
 14.05.2019
+31.08.2021
 
 01.06.2014
 20.01.2016
 04.09.2018
 14.05.2019
+31.08.2021
 
-silgeneve, 3
+Source SILGENEVE PUBLIC, 3
