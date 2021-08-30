@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "F 3 10"
 title: "Loi sur les manifestations sur le domaine public"
 lang: "fr"
-version: "2019-05-14"
-source: "https://www.lexfind.ch/tolv/201437/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/218544/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31796"
 format: "pdf"
 ---
 
 rsGE F 3 10: Loi sur les manifestations sur le domaine public (LMDPu)
 
-Texte en vigueur
-Dernières modifications au 14 mai 2019
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 31 août 2021
 
 Loi sur les manifestations sur le
 domaine public
@@ -23,26 +24,8 @@ F 3 10
 du 26 juin 2008
 (Entrée en vigueur : 1er novembre 2008)
 
-Le
-GRAND
+Le GRAND CONSEIL de la République et canton de Genève
 décrète ce qui suit :
-
-CONSEIL
-
-de
-
-la
-
-République
-
-et
-
-canton
-
-de
-
-Genève
-
 Art. 1
 But
 Dans le respect des droits fondamentaux garantis par la Constitution fédérale et la Convention européenne des
@@ -54,7 +37,7 @@ sur le domaine public.
 Art. 3
 Principe de l'autorisation
 L'organisation d'une manifestation sur le domaine public est soumise à une autorisation délivrée par le
-département de la sécurité, de l’emploi et de la santé(7) (ci-après : département).
+département de la sécurité, de la population et de la santé(8) (ci-après : département).
 Art. 4
 Procédure d'autorisation
 1 Les demandes d’autorisation doivent être présentées au département par une ou plusieurs personnes
@@ -65,7 +48,7 @@ un délai fixé par voie de règlement.
 pour s’y conformer. A défaut, la demande peut être refusée.
 4 Le département peut percevoir un émolument par autorisation.
 5 Le bénéficiaire de l’autorisation ou une personne responsable désignée par lui est tenu de se tenir à disposition
-de la police pendant toute la manifestation et de se conformer à ses injonctions. (2)
+de la police pendant toute la manifestation et de se conformer à ses injonctions.(2)
 Art. 5
 Délivrance, conditions et refus de l'autorisation
 1 Lorsqu'il est saisi d'une demande d'autorisation, le département évalue l'ensemble des intérêts touchés, et
@@ -82,12 +65,13 @@ prescrire que la manifestation se tient en un lieu déterminé, sans déplacemen
 requérant la mise en place d’un service d’ordre. L’ampleur du service d’ordre est proportionnée au risque
 d’atteinte à l’ordre public. Le département s’assure avant la manifestation de la capacité du requérant à remplir
 la charge. Le service d’ordre est tenu de collaborer avec la police et de se conformer à ses injonctions. (2)
-5 Lorsque la pose de conditions ou de charges ne permet pas d’assurer le respect de l’ordre public ou d’éviter
-une atteinte disproportionnée à d’autres intérêts, le département refuse l’autorisation de manifester. (2)
-6 Le département peut modifier ou retirer une autorisation en cas de circonstances nouvelles.(2)
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE F 3 10: Loi sur les manifestations sur le domaine public (LMDPu)
+5 Lorsque la pose de conditions ou de charges ne permet pas d’assurer le respect de l’ordre public ou d’éviter
+
+une atteinte disproportionnée à d’autres intérêts, le département refuse l’autorisation de manifester. (2)
+6 Le département peut modifier ou retirer une autorisation en cas de circonstances nouvelles. (2)
 Art. 6
 Sauvegarde de l'ordre public
 1 Il est interdit à quiconque participe à une manifestation :
@@ -142,25 +126,17 @@ Art. 12
 Entrée en vigueur
 Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi.
 
+Source SILGENEVE PUBLIC, 2
+
+rsGE F 3 10: Loi sur les manifestations sur le domaine public (LMDPu)
+
 RSG
 F 3 10
 
 Intitulé
+
 L sur les manifestations sur le
 domaine public
-
-Date
-d'adoption
-
-Entrée en
-vigueur
-
-26.06.2008
-
-01.11.2008
-silgeneve, 2
-
-rsGE F 3 10: Loi sur les manifestations sur le domaine public (LMDPu)
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (3)
 2. n. : 4/5, (d. : 5/4 >> 5/6) 5/4, 5/5,
@@ -171,6 +147,17 @@ n.t. : 5/3, 6/4, 10
 5. n.t. : rectification selon 7C/1, B 2 05 (3)
 6. n.t. : rectification selon 7C/1, B 2 05 (3)
 7. n.t. : rectification selon 7C/1, B 2 05 (3)
+8. n.t. : rectification selon 7C/1, B 2 05 (3)
+
+Date
+d'adoption
+
+Entrée en
+vigueur
+
+26.06.2008
+
+01.11.2008
 
 18.05.2010
 09.06.2011
@@ -183,11 +170,13 @@ n.t. : 5/3, 6/4, 10
 15.05.2014
 04.09.2018
 14.05.2019
+31.08.2021
 
 03.09.2012
 10.07.2013
 15.05.2014
 04.09.2018
 14.05.2019
+31.08.2021
 
-silgeneve, 3
+Source SILGENEVE PUBLIC, 3
