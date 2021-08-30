@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "E 6 15"
 title: "Loi sur la profession d'huissier judiciaire"
 lang: "fr"
-version: "2019-05-14"
-source: "https://www.lexfind.ch/tolv/201388/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/218495/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31871"
 format: "pdf"
 ---
 
 rsGE E 6 15: Loi sur la profession d'huissier judiciaire (LHJ)
 
-Texte en vigueur
-Dernières modifications au 14 mai 2019
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 31 août 2021
 
 Loi sur la profession d'huissier
 judiciaire
@@ -69,7 +70,7 @@ Obligation de procéder personnellement
 2 Ils peuvent toutefois se faire remplacer aux audiences des tribunaux par un clerc majeur agréé par le président
 de la juridiction.
 3 Ils peuvent également, sous leur responsabilité, faire dresser les protêts, faire notifier des actes et citer des
-témoins par un clerc majeur, autorisé par le département de la sécurité, de l’emploi et de la santé(6).
+témoins par un clerc majeur, autorisé par le département de la sécurité, de la population et de la santé(7).
 Art. 3
 Nomination
 Le Conseil d’Etat nomme les huissiers judiciaires et en fixe le nombre.
@@ -85,12 +86,14 @@ e) n’être l’objet d’aucun acte de défaut de biens ni être en état de f
 f) ne faire l’objet d’aucune condamnation pour un crime ou un délit relatif à des faits portant atteinte à la
 probité et à l’honneur.
 Art. 5
+
 Incompatibilités
-1 Les fonctions d’huissier judiciaire sont incompatibles avec celles d’avocat et de notaire.
-2 Les huissiers ne peuvent exercer une profession inconciliable avec les devoirs ou la dignité de leur charge.
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE E 6 15: Loi sur la profession d'huissier judiciaire (LHJ)
+1 Les fonctions d’huissier judiciaire sont incompatibles avec celles d’avocat et de notaire.
+2 Les huissiers ne peuvent exercer une profession inconciliable avec les devoirs ou la dignité de leur charge.
+
 Art. 6
 Serment
 Avant d’entrer en fonction, les huissiers font devant le Conseil d’Etat la promesse ou le serment suivant :
@@ -126,7 +129,7 @@ e) de 3 membres et de 3 suppléants désignés par le Conseil d’Etat.
 Art. 9
 Organisation
 1 La commission est présidée par le procureur général ou par le magistrat désigné par lui.
-2 Son secrétariat est assuré par le département de la sécurité, de l’emploi et de la santé(6).
+2 Son secrétariat est assuré par le département de la sécurité, de la population et de la santé(7).
 Art. 10
 Compétences
 1 La commission statue sur tout manquement aux devoirs professionnels.
@@ -157,20 +160,14 @@ Le Conseil d'Etat édicte les dispositions nécessaires à l'application de la p
 Art. 14
 Entrée en vigueur
 Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
-
-RSG
-
-Intitulé
-
-Date
-d'adoption
-
-Entrée en
-vigueur
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
 
 rsGE E 6 15: Loi sur la profession d'huissier judiciaire (LHJ)
+
+RSG
 E 6 15
+
+Intitulé
 
 L sur la profession d'huissier
 judiciaire
@@ -185,6 +182,14 @@ Modifications :
 5. n.t. : rectification selon 7C/1, B 2 05 (1/4)
 6. n.t. : rectification selon 7C/1, B 2 05 (2/3,
 9/2)
+7. n.t. : rectification selon 7C/1, B 2 05 (2/3,
+9/2)
+
+Date
+d'adoption
+
+Entrée en
+vigueur
 
 19.03.2010
 
@@ -210,4 +215,8 @@ Modifications :
 18.02.2019
 14.05.2019
 
-silgeneve, 3
+31.08.2021
+
+31.08.2021
+
+Source SILGENEVE PUBLIC, 3
