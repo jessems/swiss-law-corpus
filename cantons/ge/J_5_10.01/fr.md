@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 5 10.01"
 title: "Règlement d’exécution de la loi sur les allocations familiales"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/201643/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/208413/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31679"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 rsGE J 5 10.01: Règlement d’exécution de la loi sur les allocations familiales (RAF)
 
 Texte en vigueur
-Dernières modifications au 1er janvier 2019
+Dernières modifications au 31 août 2021
 
 Règlement d’exécution de la loi
 sur les allocations familiales
@@ -86,9 +86,8 @@ allocations touchées depuis le début de l'empêchement de travailler, en appli
 allocations familiales, du 24 mars 2006, et de ses dispositions d'application.
 2 La femme qui, au moment de l'accouchement, est au chômage a droit aux allocations versées par la caisse
 d'allocations familiales pour personnes sans activité (CAFNA) pour la période pendant laquelle elle touche des
-allocations de maternité en vertu de la loi fédérale sur les allocations pour perte de gain en cas de service et
-de maternité, du 25 septembre 1952, et/ou de la loi instituant une assurance en cas de maternité et d'adoption,
-du 21 avril 2005.
+allocations de maternité en vertu de la loi fédérale sur les allocations pour perte de gain(17), du 25 septembre
+1952, et/ou de la loi instituant une assurance en cas de maternité et d'adoption, du 21 avril 2005.
 3 Les prestations de la caisse d'allocations familiales pour personnes sans activité (CAFNA), prévues par les
 alinéas 1 et 2 ci-dessus, ne sont dues que si aucune autre personne ne peut prétendre pour le même enfant
 aux allocations en tant que personne exerçant une active lucrative.
@@ -103,7 +102,9 @@ Restitution des prestations perçues sans droit (art. 12, al. 2, de la loi)
 Les articles 3 à 5 de l'ordonnance fédérale sur la partie générale du droit des assurances sociales, du 11
 septembre 2002, s'appliquent en cas de demande de restitution de prestations perçues sans droit.
 
-Chapitre IIA(6)
+Chapitre IIA
+
+(6)
 
 Relation avec le droit européen
 
@@ -130,6 +131,8 @@ Chapitre III
 
 Organisation des caisses d'allocations familiales privées
 
+Art. 5
+
 Procédure d’autorisation pour une caisse d’allocations familiales privée (art. 14, al. 1, de la
 loi)
 1 Les associations qui veulent obtenir une autorisation de pratiquer pour une caisse d’allocations familiales au
@@ -139,9 +142,8 @@ b) la liste de ses représentants;
 c) la liste contenant nom, prénom, raison sociale et adresse des employeurs et personnes exerçant une
 activité indépendante qu’elle regroupe;
 d) l’indication du nombre des salariés occupés par chaque employeur mentionné à la lettre c.
-2 Le département de la cohésion sociale(15) (ci-après : département) statue par écrit dans les 3 mois dès la
+2 Le département de la cohésion sociale (15) (ci-après : département) statue par écrit dans les 3 mois dès la
 réception de la demande complète.(2)
-Art. 5
 
 silgeneve, 2
 
@@ -161,7 +163,7 @@ de ces conditions.(2)
 Art. 7
 Devoir d'information des caisses d'allocations familiales privées (art. 16 de la loi)
 1 Les caisses portent sans délai à la connaissance du département toutes les modifications des statuts et
-règlements, ainsi que tous les changements dans la liste de leurs représentants.(2)
+règlements, ainsi que tous les changements dans la liste de leurs représentants. (2)
 2 Les caisses privées au sens de l'article 14, alinéa 1, de la loi, lui remettent, dans le délai prévu à l’article 17,
 alinéa 3, de la loi, la liste de leurs affiliés et indiquent le nombre de salariés occupés par ces derniers.
 Art. 8
@@ -304,7 +306,7 @@ a) la démarche ne paraît pas vouée à l'échec;
 b) la complexité de l'affaire l'exige;
 c) l'intéressé est dans le besoin.
 3 Le refus de l'assistance juridique gratuite fait l'objet d'une décision susceptible d'être attaquée par la voie du
-recours auprès de la chambre des assurances sociales de la Cour de justice (3).
+recours auprès de la chambre des assurances sociales de la Cour de justice(3).
 
 Chapitre VIII
 
@@ -336,7 +338,8 @@ allocations familiales
 Modifications :
 1. n. : 2/2, 2/3, 11A
 2. n.t. : 5/2, 6/3, 7/1, 10
-3. n.t. : rectification selon 7C/1, B 2 05 (19/3)
+3. n.t. : rectification selon 7C/1, B 2 05
+(19/3)
 4. n.t. : 12/1
 5. n. : 2A, 3A; n.t. : 2, 14/1e
 6. n. : chap. IIA, 4A, 4B
@@ -346,8 +349,6 @@ Modifications :
 10. n.t. : rectification selon 7C/1, B 2 05 (5/2)
 11. n.t. : 12/1
 12. n.t. : 12/1
-13. n.t. : 12/2
-14. n.t. : 12/2
 
 Date
 d'adoption
@@ -362,6 +363,11 @@ vigueur
 09.03.2009
 03.11.2010
 01.01.2011
+
+01.01.2009
+11.11.2010
+01.01.2011
+
 27.07.2011
 16.11.2011
 21.03.2012
@@ -371,12 +377,7 @@ vigueur
 15.02.2014
 12.11.2014
 11.11.2015
-25.11.2015
-01.11.2017
 
-01.01.2009
-11.11.2010
-01.01.2011
 01.01.2012
 01.01.2012
 01.04.2012
@@ -386,19 +387,25 @@ vigueur
 15.02.2014
 01.01.2015
 01.01.2016
-01.01.2016
-01.01.2018
-
 silgeneve, 5
 
 rsGE J 5 10.01: Règlement d’exécution de la loi sur les allocations familiales (RAF)
+13. n.t. : 12/2
+14. n.t. : 12/2
 15. n.t. : rectification selon 7C/1, B 2 05 (5/2)
 16. n.t. : 14/1e
+17. n.t. : rectification selon 7C/1, B 2 05 (3/2)
 
+25.11.2015
+01.11.2017
 04.09.2018
 21.11.2018
+31.08.2021
 
+01.01.2016
+01.01.2018
 04.09.2018
 01.01.2019
+31.08.2021
 
 silgeneve, 6
