@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "F 1 05.08"
 title: "Règlement sur l'organe de médiation de la police"
 lang: "fr"
-version: "2019-05-14"
-source: "https://www.lexfind.ch/tolv/201397/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/218504/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32001"
 format: "pdf"
 ---
 
 rsGE F 1 05.08: Règlement sur l'organe de médiation de la police (RMédPol)
 
-Texte en vigueur
-Dernières modifications au 14 mai 2019
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 31 août 2021
 
 Règlement sur l'organe de
 médiation de la police
@@ -45,8 +46,8 @@ Indépendance
 1 L’indépendance de l’organe de médiation est garantie.
 2 L’organe de médiation ne reçoit ni ordres ni injonctions relatifs aux affaires dont il est saisi ou pourrait être
 saisi.
-3 L’organe de médiation est administrativement rattaché au département de la sécurité, de l’emploi et de la
-santé(4) (ci-après : département).
+3 L’organe de médiation est administrativement rattaché au département de la sécurité, de la population et de
+la santé(5) (ci-après : département).
 Art. 4
 Nomination du médiateur principal et de ses adjoints
 1 Le médiateur principal est nommé par le Conseil d’Etat, sur proposition du chef du département, pour une
@@ -65,12 +66,12 @@ Art. 5(2)
 Incompatibilités
 Les membres et anciens membres du personnel de la police et des polices municipales ne peuvent être investis
 des qualités de médiateur principal ou d'adjoint au médiateur principal.
+Source SILGENEVE PUBLIC, 1
+
+rsGE F 1 05.08: Règlement sur l'organe de médiation de la police (RMédPol)
 Art. 6
 Serment
 Le médiateur principal et ses adjoints prêtent le serment suivant devant le chef du département :
-silgeneve, 1
-
-rsGE F 1 05.08: Règlement sur l'organe de médiation de la police (RMédPol)
 « Je jure ou je promets solennellement :
 d'exercer ma mission dans le respect des lois, avec honneur, compétence et humanité;
 de sauvegarder l'indépendance inhérente à ma mission;
@@ -128,12 +129,14 @@ copie.
 réglementations en vigueur ou aux règles de bonne conduite qui serait parvenue à sa connaissance. L'identité
 des personnes concernées ne figure pas dans les renseignements transmis, ni d'aucune manière des éléments
 qui permettraient de les identifier.
-5 Le commandant peut soumettre au médiateur principal, pour avis, toute situation générale ou particulière
-éventuellement contraire aux réglementations en vigueur ou aux règles de bonne conduite qui parviendrait à
-sa connaissance ou lui serait signalée. L’identité des personnes concernées ne figure pas dans les
-silgeneve, 2
+
+Source SILGENEVE PUBLIC, 2
 
 rsGE F 1 05.08: Règlement sur l'organe de médiation de la police (RMédPol)
+5 Le commandant peut soumettre au médiateur principal, pour avis, toute situation générale ou particulière
+
+éventuellement contraire aux réglementations en vigueur ou aux règles de bonne conduite qui parviendrait à
+sa connaissance ou lui serait signalée. L’identité des personnes concernées ne figure pas dans les
 renseignements transmis au médiateur principal, ni d’aucune manière des éléments qui permettraient de les
 identifier.
 Art. 12A(2) Relations avec les magistrats communaux
@@ -190,15 +193,16 @@ c) s’entretenir avec des tiers dont l’audition est nécessaire.
 médiateur, en particulier en lui fournissant tous les renseignements ou documents nécessaires, ainsi qu'en lui
 donnant accès aux données ou en lui facilitant un tel accès. Le secret de fonction n’est pas opposable à l'organe
 de médiation dans les limites de l'objet du litige.
-3 Si l'objet du différend concerne un membre d'une police municipale, le médiateur peut requérir des
+Source SILGENEVE PUBLIC, 3
+
+rsGE F 1 05.08: Règlement sur l'organe de médiation de la police (RMédPol)
+3 Si
+
+l'objet du différend concerne un membre d'une police municipale, le médiateur peut requérir des
 renseignements oraux ou écrits auprès du magistrat chargé de la police municipale ou de la personne désignée
 par celui-ci, selon le même processus.(2)
 4 En cas de procédure pénale, l'accord préalable de la direction de la procédure doit être recueilli. (2)
-silgeneve, 3
-
-rsGE F 1 05.08: Règlement sur l'organe de médiation de la police (RMédPol)
 5 En outre, les dispositions de la loi sur l’information du public, l’accès aux documents et la protection des
-
 données personnelles, du 5 octobre 2001, sont réservées.(2)
 Art. 15
 Fin de la procédure
@@ -227,6 +231,7 @@ Modifications :
 n.t. : 1, 2/1, 5, 11 (note), 13/1a, 13/3
 3. n.t. : rectification selon 7C/1, B 2 05 (3/3)
 4. n.t. : rectification selon 7C/1, B 2 05 (3/3)
+5. n.t. : rectification selon 7C/1, B 2 05 (3/3)
 
 Date
 d'adoption
@@ -246,8 +251,10 @@ vigueur
 
 04.09.2018
 14.05.2019
+31.08.2021
 
 04.09.2018
 14.05.2019
+31.08.2021
 
-silgeneve, 4
+Source SILGENEVE PUBLIC, 4
