@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "K 3 02.05"
 title: "Règlement sur les techniciens-dentistes"
 lang: "fr"
-version: "2019-05-14"
-source: "https://www.lexfind.ch/tolv/201719/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/218808/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31763"
 format: "pdf"
 ---
 
 rsGE K 3 02.05: Règlement sur les techniciens-dentistes (RTD)
 
-Texte en vigueur
-Dernières modifications au 14 mai 2019
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 31 août 2021
 
 Règlement sur les techniciensdentistes
 (RTD)
@@ -27,8 +28,8 @@ vu la loi sur la santé, du 7 avril 2006,
 arrête :
 Art. 1
 Autorité compétente
-L'autorité compétente pour l'exécution du présent règlement est le département de la sécurité, de l’emploi et de
-la santé(6), soit pour lui le médecin cantonal.
+L'autorité compétente pour l'exécution du présent règlement est le département de la sécurité, de la population
+et de la santé(7), soit pour lui le médecin cantonal.
 Art. 2
 Titre
 L’exercice de la profession de technicien-dentiste est réservé aux titulaires d’un certificat fédéral de capacité
@@ -39,8 +40,8 @@ Inscription au registre de la profession
 1 Les techniciens-dentistes qui veulent exercer leur profession dans le canton de Genève doivent s'annoncer
 par écrit au médecin cantonal en produisant le titre visé à l'article 2. Celui-ci leur délivre une attestation
 d'inscription dans le registre de la profession, contre émolument.
-2 Le département de la sécurité, de l’emploi et de la santé(6) peut déléguer à un tiers, notamment sous forme de
-mandat de prestations, la tenue du registre.
+2 Le département de la sécurité, de la population et de la santé (7) peut déléguer à un tiers, notamment sous
+forme de mandat de prestations, la tenue du registre.
 Art. 4
 Droits
 1 Les techniciens-dentistes inscrits ont le droit de confectionner des pièces prothétiques et orthodontiques sur
@@ -65,12 +66,11 @@ loi sur la santé, du 7 avril 2006.
 Art. 9(2)
 Entrée en vigueur
 Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
-Art. 10(2)
-
-Disposition transitoire
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE K 3 02.05: Règlement sur les techniciens-dentistes (RTD)
+
+Art. 10(2) Disposition transitoire
 Les personnes qui exercent la profession de technicien-dentiste sans être titulaires d’un certificat fédéral de
 capacité de technicien-dentiste ou d'un titre jugé équivalent doivent se mettre en conformité avec le présent
 règlement en faisant valider leurs acquis dans un délai de 2 ans après l'entrée en vigueur de ce dernier.
@@ -90,6 +90,8 @@ Modifications :
 5. n.t. : rectification selon 7C/1, B 2 05 (1,
 3/2)
 6. n.t. : rectification selon 7C/1, B 2 05 (1,
+3/2)
+7. n.t. : rectification selon 7C/1, B 2 05 (1,
 3/2)
 
 Date
@@ -122,4 +124,8 @@ vigueur
 
 14.05.2019
 
-silgeneve, 2
+31.08.2021
+
+31.08.2021
+
+Source SILGENEVE PUBLIC, 2
