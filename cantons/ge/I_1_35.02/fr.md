@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "I 1 35.02"
 title: "Règlement d'application de la loi fédérale sur le commerce itinérant"
 lang: "fr"
-version: "2019-05-14"
-source: "https://www.lexfind.ch/tolv/201503/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/218610/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31065"
 format: "pdf"
 ---
 
 rsGE I 1 35.02: Règlement d'application de la loi fédérale sur le commerce itinérant ...
 
-Texte en vigueur
-Dernières modifications au 14 mai 2019
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 31 août 2021
 
 Règlement d'application de la loi
 fédérale sur le commerce
@@ -30,8 +31,8 @@ vu l'ordonnance fédérale sur le commerce itinérant, du 4 septembre 2002 (ci-a
 arrête :
 Art. 1
 Autorité cantonale
-1 Le département de la sécurité, de l'emploi et de la santé(8) est l'autorité compétente pour l'exécution des tâches
-dévolues au canton par la loi fédérale.
+1 Le département de l’économie et de l’emploi(9) est l'autorité compétente pour l'exécution des tâches dévolues
+au canton par la loi fédérale.
 2 Il délègue cette compétence au service de police du commerce et de lutte contre le travail au noir (6) (ci-après :
 service).(2)
 Art. 2(2)
@@ -65,7 +66,6 @@ Modifications :
 5. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 6. n.t. : rectification selon 7C/1, B 2 05 (1/2)
 7. n.t. : rectification selon 7C/1, B 2 05 (1/1)
-8. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 
 Date
 d'adoption
@@ -84,7 +84,6 @@ vigueur
 15.05.2014
 01.01.2017
 04.09.2018
-14.05.2019
 
 28.02.2006
 01.12.2007
@@ -93,6 +92,16 @@ vigueur
 15.05.2014
 01.01.2017
 04.09.2018
-14.05.2019
+Source SILGENEVE PUBLIC, 1
 
-silgeneve, 1
+rsGE I 1 35.02: Règlement d'application de la loi fédérale sur le commerce itinérant ...
+8. n.t. : rectification selon 7C/1, B 2 05 (1/1)
+9. n.t. : rectification selon 7C/1, B 2 05 (1/1)
+
+14.05.2019
+31.08.2021
+
+14.05.2019
+31.08.2021
+
+Source SILGENEVE PUBLIC, 2
