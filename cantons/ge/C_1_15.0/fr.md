@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "C 1 15.0"
 title: "Loi autorisant le Conseil d’Etat à adhérer à l’accord intercantonal sur la reconnaissance des diplômes de fin d’études"
 lang: "fr"
-version: "2019-05-14"
-source: "https://www.lexfind.ch/tolv/201191/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/218305/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31099"
 format: "pdf"
 ---
 
 rsGE C 1 15.0: Loi autorisant le Conseil d’Etat à adhérer à l’accord intercantonal ...
 
-Texte en vigueur
-Dernières modifications au 14 mai 2019
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 31 août 2021
 
 Loi autorisant le Conseil d’Etat à
 adhérer à l’accord intercantonal
@@ -46,8 +47,8 @@ Exécution
 1 Le Conseil d’Etat ainsi que les départements dans l’exercice des compétences que leur confèrent les lois et
 règlements sont chargés de l’exécution de l’accord dont le texte est annexé à la présente loi.
 2 La conseillère ou le conseiller d’Etat chargé du département de l’instruction publique, de la formation et de la
-jeunesse(9), respectivement la conseillère ou le conseiller d’Etat chargé du département de la sécurité, de
-l’emploi et de la santé(10), exerce le droit que lui attribue l’article 4, respectivement 5, de l’accord.
+jeunesse(9), respectivement la conseillère ou le conseiller d’Etat chargé du département de la sécurité, de la
+population et de la santé(11), exerce le droit que lui attribue l’article 4, respectivement 5, de l’accord.
 Art. 3(2)
 Rapport d’évaluation
 Le Conseil d’Etat dépose, d’ici le 1er janvier 2010, un rapport d’évaluation de sa participation au présent accord.
@@ -64,24 +65,19 @@ RSG
 
 Intitulé
 
-C 1 15.0 L autorisant le Conseil d’Etat à
-adhérer à l’accord intercantonal
-sur la reconnaissance des
-diplômes de fin d’études
-
 Date
 d'adoption
 
 Entrée en
 vigueur
 
-24.06.1994
-
-01.01.1995
-
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE C 1 15.0: Loi autorisant le Conseil d’Etat à adhérer à l’accord intercantonal ...
+C 1 15.0 L autorisant le Conseil d’Etat à
+adhérer à l’accord intercantonal
+sur la reconnaissance des
+diplômes de fin d’études
 Modifications et commentaire :
 a. ad 3 : (modification à une autre loi)
 1. n.t. : rectification selon 7C/1, B 2 05 (2)
@@ -96,6 +92,11 @@ a. ad 3 : (modification à une autre loi)
 9. n.t. : rectification selon 7C/1, B 2 05 (2/2,
 3A/1)
 10. n.t. : rectification selon 7C/1, B 2 05 (2/2)
+11. n.t. : rectification selon 7C/1, B 2 05 (2/2)
+
+24.06.1994
+
+01.01.1995
 
 24.06.1994
 30.05.2006
@@ -122,7 +123,9 @@ a. ad 3 : (modification à une autre loi)
 04.09.2018
 
 14.05.2019
+31.08.2021
 
 14.05.2019
+31.08.2021
 
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
