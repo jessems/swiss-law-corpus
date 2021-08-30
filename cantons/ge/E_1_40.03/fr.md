@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "E 1 40.03"
 title: "Règlement concernant les objets trouvés"
 lang: "fr"
-version: "2019-05-14"
-source: "https://www.lexfind.ch/tolv/201319/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/218427/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30915"
 format: "pdf"
 ---
 
 rsGE E 1 40.03: Règlement concernant les objets trouvés (RObjT)
 
-Texte en vigueur
-Dernières modifications au 14 mai 2019
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 31 août 2021
 
 Règlement concernant les objets
 trouvés
@@ -29,8 +30,8 @@ matière civile, du 11 octobre 2012(15),
 arrête :
 Art. 1
 Autorité compétente
-Le département de la sécurité, de l’emploi et de la santé(18) (ci-après : département) est compétent pour toutes
-les mesures à prendre concernant les choses trouvées.
+Le département de la sécurité, de la population et de la santé (19) (ci-après : département) est compétent pour
+toutes les mesures à prendre concernant les choses trouvées.
 Art. 2
 Publicité et recherches
 1 Celui qui trouve une chose perdue est tenu soit d’informer le propriétaire s’il le connaît, soit de la déposer
@@ -66,26 +67,23 @@ participation aux frais de garde et de dossier.
 et de 2 francs pour celles résidant à l’étranger, sous réserve du barème postal en vigueur. (6)
 4 Les frais pour l'envoi de récompense par bulletin postal sont facturés 20 francs, port en sus.(11)
 5 Le paiement des frais effectués au moyen d'un mandat ou virement international est facturé 20 francs.(11)
-6 La participation pour prise en charge et expédition, port en sus, est facturée comme suit :
-a) à destination de la Suisse
-30 francs
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE E 1 40.03: Règlement concernant les objets trouvés (RObjT)
+6 La participation pour prise en charge et expédition, port en sus, est facturée comme suit :
+
+a) à destination de la Suisse
+30 francs
 b) à destination de l'étranger
-
 40 francs(11)
-
 7 Toute demande écrite de recherche est facturée 40 francs. Elle fait l'objet d'une ouverture de dossier valable
-
 1 mois suivie d'une réponse.(11)
 8 Les recherches et convocations par téléphone, télécopie ou correspondance en vue de déterminer le domicile
 du propriétaire ou de l’inventeur sont facturées 10 francs pour la Suisse et 20 francs pour les autres pays.(9)
 9 Toute demande de livraison d'objet à domicile (possible uniquement en ville de Genève, ainsi que dans la
 zone aéroportuaire, et sous réserve de la disponibilité du service compétent) est facturée 70 francs, en plus des
 autres frais.(11)
-Art. 5(11)
-Frais d’expertise et d’estimation
+Art. 5(11) Frais d’expertise et d’estimation
 Le département est autorisé à percevoir un émolument destiné à amortir les frais occasionnés pour les travaux
 d'estimation et d'expertise lors de la restitution de bijoux, d'ouvrages en métaux précieux ou autres objets de
 valeur, selon le barème suivant :
@@ -148,7 +146,6 @@ Modifications :
 7. n.t. : 6A/1
 8. n. : 3/6; n.t. : 3/5
 9. n. : 4/9; n.t. : 4/2, 4/8
-10. n.t. : rectification selon 7C/1, B 2 05 (1)
 
 Date
 d'adoption
@@ -169,7 +166,6 @@ vigueur
 26.07.1995
 10.01.1996
 23.03.1999
-28.02.2006
 
 04.10.1990
 05.01.1990
@@ -180,10 +176,10 @@ vigueur
 05.08.1995
 18.01.1996
 27.03.1999
-28.02.2006
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
 
 rsGE E 1 40.03: Règlement concernant les objets trouvés (RObjT)
+10. n.t. : rectification selon 7C/1, B 2 05 (1)
 11. n.t. : 4/2, 4/4, 4/5, 4/6, 4/7, 4/9, 5, 6A
 12. n.t. : rectification selon 7C/1, B 2 05 (1)
 13. n.t. : rectification selon 7C/1, B 2 05
@@ -194,11 +190,14 @@ rsGE E 1 40.03: Règlement concernant les objets trouvés (RObjT)
 16. n.t. : rectification selon 7C/1, B 2 05 (1)
 17. n.t. : rectification selon 7C/1, B 2 05 (1)
 18. n.t. : rectification selon 7C/1, B 2 05 (1)
+19. n.t. : rectification selon 7C/1, B 2 05 (1)
 
+28.02.2006
 13.12.2006
 18.05.2010
 01.01.2011
 
+28.02.2006
 01.01.2007
 18.05.2010
 01.01.2011
@@ -212,9 +211,11 @@ rsGE E 1 40.03: Règlement concernant les objets trouvés (RObjT)
 15.05.2014
 04.09.2018
 14.05.2019
+31.08.2021
 
 15.05.2014
 04.09.2018
 14.05.2019
+31.08.2021
 
-silgeneve, 3
+Source SILGENEVE PUBLIC, 3
