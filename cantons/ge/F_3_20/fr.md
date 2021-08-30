@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "F 3 20"
 title: "Loi sur les procédés de réclame"
 lang: "fr"
-version: "2020-07-04"
-source: "https://www.lexfind.ch/tolv/201444/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/218551/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31230"
 format: "pdf"
 ---
 
 rsGE F 3 20: Loi sur les procédés de réclame (LPR)
 
-Texte en vigueur
-Dernières modifications au 4 juillet 2020
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 31 août 2021
 
 Loi sur les procédés de réclame
 (LPR)
@@ -69,16 +70,17 @@ Sécurité routière et signalisation
 1 Tout procédé de réclame doit être placé de manière à ne pas masquer ou limiter la perception de plaques
 indicatrices de rue, numéros de bâtiment, signaux routiers, plaques de signalisation, et à ne pas gêner la pose
 éventuelle de toute nouvelle signalisation.
-2 Sont réservées les dispositions de la loi fédérale sur la circulation routière, du 19 décembre 1958, et ses
-ordonnances d’application.
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE F 3 20: Loi sur les procédés de réclame (LPR)
-3 La commune peut solliciter un préavis du département de la sécurité, de l’emploi et de la santé(15) pour tout
+2 Sont réservées les dispositions de la loi fédérale sur la circulation routière, du 19 décembre 1958, et ses
 
-procédé de réclame susceptible de créer une gêne pour la circulation ou une confusion avec la signalisation.
-4 Dans tous les cas, la commune notifie sa décision au département de la sécurité, de l’emploi et de la santé(15),
-qui a qualité pour recourir.
+ordonnances d’application.
+3 La commune peut solliciter un préavis du département de la sécurité, de la population et de la santé (17) pour
+tout procédé de réclame susceptible de créer une gêne pour la circulation ou une confusion avec la
+signalisation.
+4 Dans tous les cas, la commune notifie sa décision au département de la sécurité, de la population et de la
+santé(17), qui a qualité pour recourir.
 Art. 7
 Protection du patrimoine et des sites
 1 L’office du patrimoine et des sites doit être consulté préalablement par l’autorité de décision pour les procédés
@@ -131,14 +133,14 @@ de réclame autorisé.
 Art. 14
 Emoluments
 1 Les autorisations sont délivrées contre paiement d’un émolument administratif.
+Source SILGENEVE PUBLIC, 2
+
+rsGE F 3 20: Loi sur les procédés de réclame (LPR)
 2 Le montant de l’émolument administratif varie de 10 francs à 500 francs, en fonction de la complexité et de la
+
 durée d’examen du dossier.
 3 La limite maximale fixée à l’alinéa 2 est adaptée à l’évolution du coût de la vie, calculée à partir de la date
 d’entrée en vigueur de la présente loi selon l’indice genevois des prix à la consommation.
-silgeneve, 2
-
-rsGE F 3 20: Loi sur les procédés de réclame (LPR)
-
 Art. 15
 Taxes et redevances
 1 Les autorisations concernant les procédés de réclame situés, diffusés ou faisant saillie sur le domaine public,
@@ -150,7 +152,7 @@ qu’une fois lors de la délivrance de l’autorisation.
 4 Les redevances annuelles sont dues chaque année pendant toute la durée du procédé de réclame. Elles se
 fractionnent par trimestre de l’année civile pour la première année. Pour les années suivantes, elles restent
 dues pour l’année entière, même si le procédé de réclame n’a existé qu’une partie de l’année.
-5 Le montant des taxes fixes et des redevances annuelles varie entre 10 francs et 500 francs le m 2. Les
+5 Le montant des taxes fixes et des redevances annuelles varie entre 10 francs et 500 francs le m2. Les
 procédés de réclame sonores, olfactifs ou autres, font l’objet de taxes fixes ou de redevances annuelles d’un
 montant déterminé variant entre 100 francs et 1000 francs.
 6 Après une mise en demeure, le défaut de paiement de la redevance annuelle ou de la taxe fixe entraîne de
@@ -201,15 +203,14 @@ en totems. Ceux-ci doivent être situés à proximité du ou des bâtiments abri
 entreprises.
 
 Chapitre II
-Art. 21
 
 Procédés de réclame pour comptes de tiers
-
-Définition
-
-silgeneve, 3
+Source SILGENEVE PUBLIC, 3
 
 rsGE F 3 20: Loi sur les procédés de réclame (LPR)
+
+Art. 21
+Définition
 Les procédés de réclame pour compte de tiers ne présentent aucun rapport de lieu et de connexité entre leur
 emplacement et les entreprises, les produits, les prestations de services ou les manifestations pour lesquels ils
 font de la réclame.
@@ -228,7 +229,7 @@ autorisés à cet effet par l’autorité compétente. La concession octroyée p
 Emplacements réservés par les communes
 2 Dans la mesure du possible, les communes créent en nombre approprié des emplacements réservés à
 l'apposition d'affiches pour des manifestations organisées dans le canton de Genève par des institutions,
-associations ou groupements locaux sans but lucratif. Leur utilisation est gratuite. (2)
+associations ou groupements locaux sans but lucratif. Leur utilisation est gratuite.(2)
 Art. 23A(2) Exécution par autrui
 Celui qui fait appel à autrui pour installer ou apposer un procédé de réclame veille à ce qu'il respecte les
 dispositions de la présente loi. Il répond des agissements de celui-ci.
@@ -271,20 +272,17 @@ du 5 septembre 1979.
 Titre III
 
 Mesures, sanctions, recouvrement et recours
+Source SILGENEVE PUBLIC, 4
+
+rsGE F 3 20: Loi sur les procédés de réclame (LPR)
 
 Chapitre I
 
 Mesures administratives
 
 Art. 28
-
 Nature des mesures
-silgeneve, 4
-
-rsGE F 3 20: Loi sur les procédés de réclame (LPR)
-1 En cas de violation de la présente loi ou de ses règlements d’application, la commune
-
-peut prendre les
+1 En cas de violation de la présente loi ou de ses règlements d’application, la commune peut prendre les
 mesures suivantes :
 a) l’interdiction d’utiliser un procédé de réclame;
 b) la remise en état, la réparation ou la modification du procédé de réclame;
@@ -296,7 +294,7 @@ Procédure
 pour leur exécution, à moins qu’il n’y ait urgence.
 2 Elle peut procéder elle-même à la suppression immédiate des procédés de réclame installés sans autorisation
 sur le domaine public communal et cantonal qui relève de sa compétence au sens de la présente loi, sur son
-domaine privé et sur les parcelles privées propriétés des fondations communales sises sur son territoire.(2)
+domaine privé et sur les parcelles privées propriétés des fondations communales sises sur son territoire. (2)
 Art. 30
 Travaux d’office
 1 Si le délai d’exécution est expiré sans résultat, il n’est procédé d’office aux mesures ordonnées qu’à l’échéance
@@ -342,14 +340,13 @@ majoritaire ou minoritaire;
 b) les personnes morales de droit public, à l’exception des corporations territoriales;
 c) les sociétés;
 d) les entreprises en raison individuelle.
-Art. 33
-
-Procès-verbaux
-silgeneve, 5
+Source SILGENEVE PUBLIC, 5
 
 rsGE F 3 20: Loi sur les procédés de réclame (LPR)
-1 Les amendes sont infligées par la commune sans préjudice de plus fortes peines en cas de crimes ou de
 
+Art. 33
+Procès-verbaux
+1 Les amendes sont infligées par la commune sans préjudice de plus fortes peines en cas de crimes ou de
 délits et de tous dommages-intérêts.
 2 Les contraventions sont constatées par les agents de la force publique et tous autres agents ayant mandat de
 veiller à l’observation de la loi.
@@ -411,14 +408,12 @@ autorisations dans les limites fixées aux articles 14 et 15.
 Art. 41
 Entrée en vigueur
 Le Conseil d’Etat fixe l’entrée en vigueur de la présente loi.
-Art. 42
-
-Dispositions transitoires
-silgeneve, 6
+Source SILGENEVE PUBLIC, 6
 
 rsGE F 3 20: Loi sur les procédés de réclame (LPR)
+Art. 42
+Dispositions transitoires
 1 Les procédés de réclame installés selon la législation antérieure, mais non conformes à la présente loi, doivent
-
 être supprimés dans un délai maximum de 2 ans, sous réserve de l’obtention d’une autorisation.
 2 Les procédés de réclame non conformes à la présente loi, mais au bénéfice d’un contrat d’une durée
 supérieure à 2 ans au moment de l’adoption de la présente loi peuvent être maintenus jusqu’à l’échéance du
@@ -455,6 +450,8 @@ n.t. : 23/2, 32, 34/1, 35, 36
 15. n.t. : rectification selon 7C/1, B 2 05 (6/3,
 6/4)
 16. n.t. : 9/2
+17. n.t. : rectification selon 7C/1, B 2 05 (6/3,
+6/4)
 
 Date
 d'adoption
@@ -513,7 +510,9 @@ vigueur
 14.05.2019
 
 17.01.2020
+31.08.2021
 
 04.07.2020
+31.08.2021
 
-silgeneve, 7
+Source SILGENEVE PUBLIC, 7
