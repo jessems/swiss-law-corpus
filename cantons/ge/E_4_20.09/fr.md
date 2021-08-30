@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "E 4 20.09"
 title: "Règlement sur le sort des pièces à conviction de peu de valeur"
 lang: "fr"
-version: "2019-05-14"
-source: "https://www.lexfind.ch/tolv/201364/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/218471/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31543"
 format: "pdf"
 ---
 
 rsGE E 4 20.09: Règlement sur le sort des pièces à conviction de peu de valeur (RPCPV)
 
-Texte en vigueur
-Dernières modifications au 14 mai 2019
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 31 août 2021
 
 Règlement sur le sort des pièces
 à conviction de peu de valeur
@@ -38,8 +39,8 @@ conformément aux dispositions des articles 3 à 5.
 Art. 3
 Vente
 1 Les objets peuvent être vendus de gré à gré ou aux enchères.
-2 Ils ne peuvent être vendus de gré à gré à un magistrat ou à un membre du département de la sécurité, de
-l’emploi et de la santé(8).
+2 Ils ne peuvent être vendus de gré à gré à un magistrat ou à un membre du département de la sécurité, de la
+population et de la santé(9).
 Art. 4
 Don
 Les vêtements peuvent être donnés à des œuvres de bienfaisance.
@@ -65,6 +66,7 @@ Modifications :
 6. n.t. : rectification selon 7C/1, B 2 05 (3/2)
 7. n.t. : rectification selon 7C/1, B 2 05 (3/2)
 8. n.t. : rectification selon 7C/1, B 2 05 (3/2)
+9. n.t. : rectification selon 7C/1, B 2 05 (3/2)
 
 Date
 d'adoption
@@ -88,6 +90,7 @@ vigueur
 15.05.2014
 04.09.2018
 14.05.2019
+31.08.2021
 
 18.05.2010
 14.04.2011
@@ -95,5 +98,9 @@ vigueur
 15.05.2014
 04.09.2018
 14.05.2019
+31.08.2021
+Source SILGENEVE PUBLIC, 1
 
-silgeneve, 1
+rsGE E 4 20.09: Règlement sur le sort des pièces à conviction de peu de valeur (RPCPV)
+
+Source SILGENEVE PUBLIC, 2
