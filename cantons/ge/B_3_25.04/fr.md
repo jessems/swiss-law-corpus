@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "B 3 25.04"
 title: "Règlement sur les cartes de légitimation attestant un pouvoir d’autorité"
 lang: "fr"
-version: "2019-05-14"
-source: "https://www.lexfind.ch/tolv/201097/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/218212/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31552"
 format: "pdf"
 ---
 
 rsGE B 3 25.04: Règlement sur les cartes de légitimation attestant un pouvoir d’autorité ...
 
-Texte en vigueur
-Dernières modifications au 14 mai 2019
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 31 août 2021
 
 Règlement sur les cartes de
 légitimation attestant un pouvoir
@@ -65,13 +66,14 @@ a) au recto :
 2° le mot « Police », respectivement les mots « Police municipale », en caractères gras bien visibles,
 3° le grade, le matricule et la photographie du titulaire,
 4° pour les polices municipales, en supplément, l'indication de la commune,
+
+Source SILGENEVE PUBLIC, 1
+
+rsGE B 3 25.04: Règlement sur les cartes de légitimation attestant un pouvoir d’autorité ...
 5° l’indication que le titulaire de la carte de police est habilité à exercer toutes les prérogatives attachées
 à sa fonction;
 b) au verso :
 1° l'identité (nom, prénoms, date de naissance), la photographie et la signature du titulaire,
-silgeneve, 1
-
-rsGE B 3 25.04: Règlement sur les cartes de légitimation attestant un pouvoir d’autorité ...
 2° l’indication précise et la signature de l’autorité ayant établi la carte de police,
 3° la date d'établissement et la date d'expiration de validité de la carte de police,
 4° pour la police cantonale, le logo de la police cantonale.
@@ -129,18 +131,19 @@ les conditions fixées à l’article 6, alinéas 1 et 2.
 3 Si la chancellerie d’Etat devait avoir connaissance qu’une demande ne remplit pas les conditions requises,
 elle est autorisée à refuser la délivrance de la carte.
 4 La chancellerie d’Etat tient à jour un registre central des cartes de légitimation qu’elle délivre.
-5 La chancellerie d’Etat est chargée de veiller à l’application du présent règlement, concernant les cartes
+Source SILGENEVE PUBLIC, 2
+
+rsGE B 3 25.04: Règlement sur les cartes de légitimation attestant un pouvoir d’autorité ...
+5 La
+
+chancellerie d’Etat est chargée de veiller à l’application du présent règlement, concernant les cartes
 ordinaires de légitimation, en collaboration et sur la base des informations fournies par les départements et
 autorités concernés. Ces derniers désignent à cette fin un interlocuteur chargé d’assurer cette collaboration.
 Cartes de police
-silgeneve, 2
-
-rsGE B 3 25.04: Règlement sur les cartes de légitimation attestant un pouvoir d’autorité ...
-6 Les cartes de police régies par le présent règlement sont délivrées par le département de la sécurité, de
-
-l’emploi et de la santé(5).
-7 Le département de la sécurité, de l’emploi et de la santé (5) tient à jour un registre central des cartes de police
-qu’il délivre. Il veille à l’application du présent règlement concernant lesdites cartes.
+6 Les cartes de police régies par le présent règlement sont délivrées par le département de la sécurité, de la
+population et de la santé(6).
+7 Le département de la sécurité, de la population et de la santé (6) tient à jour un registre central des cartes de
+police qu’il délivre. Il veille à l’application du présent règlement concernant lesdites cartes.
 Autres documents
 8 La délivrance des autres documents visés à l’article 7 est de la compétence du département ou des autorités
 chargés du domaine concerné.
@@ -179,6 +182,8 @@ n.t. : 2°cons., 3°cons., 4, 5/2, 6/1
 (10/6, 10/7)
 5. n.t. : rectification selon 7C/1, B 2 05
 (10/6, 10/7)
+6. n.t. : rectification selon 7C/1, B 2 05
+(10/6, 10/7)
 
 Date
 d'adoption
@@ -208,4 +213,8 @@ vigueur
 
 14.05.2019
 
-silgeneve, 3
+31.08.2021
+
+31.08.2021
+
+Source SILGENEVE PUBLIC, 3
