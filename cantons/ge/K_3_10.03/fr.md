@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "K 3 10.03"
 title: "Règlement sur les activités pouvant mettre en danger la santé"
 lang: "fr"
-version: "2019-05-14"
-source: "https://www.lexfind.ch/tolv/201726/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/218815/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31764"
 format: "pdf"
 ---
 
 rsGE K 3 10.03: Règlement sur les activités pouvant mettre en danger la santé (RAMDS)
 
-Texte en vigueur
-Dernières modifications au 14 mai 2019
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 31 août 2021
 
 Règlement sur les activités
 pouvant mettre en danger la
@@ -32,8 +33,8 @@ articles de farces et attrapes, du 23 novembre 2005 (ci-après : l'ordonnance f�
 arrête :
 Art. 1
 Autorité compétente
-L'autorité compétente pour l'exécution du présent règlement est le département de la sécurité, de l'emploi et de
-la santé(5), soit pour lui la direction générale de la santé.
+L'autorité compétente pour l'exécution du présent règlement est le département de la sécurité, de la population
+et de la santé(6), soit pour lui la direction générale de la santé.
 Art. 2
 Assujettissement
 1 Sont soumises au présent règlement les activités suivantes :
@@ -65,11 +66,12 @@ Art. 5
 Mesures administratives, sanctions et voies de droit
 1 La direction générale de la santé peut prendre les mesures et sanctions visées aux articles 126 et 127, alinéa
 1, lettre c, de la loi sur la santé, du 7 avril 2006.
-2 Les décisions administratives prises dans le cadre du présent règlement peuvent faire l'objet d'un recours à
-la chambre administrative de la Cour de justice(2), conformément à l’article 132 de la loi sur l'organisation
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE K 3 10.03: Règlement sur les activités pouvant mettre en danger la santé (RAMDS)
+2 Les décisions administratives prises dans le cadre du présent règlement peuvent faire l'objet d'un recours à
+
+la chambre administrative de la Cour de justice(2), conformément à l’article 132 de la loi sur l'organisation
 judiciaire, du 26 septembre 2010(2), et de la loi sur la procédure administrative, du 12 septembre 1985, dans un
 délai de 30 jours dès leur notification.
 Art. 6
@@ -95,6 +97,7 @@ Modifications :
 3. n.t. : rectification selon 7C/1, B 2 05 (1)
 4. n.t. : rectification selon 7C/1, B 2 05 (1)
 5. n.t. : rectification selon 7C/1, B 2 05 (1)
+6. n.t. : rectification selon 7C/1, B 2 05 (1)
 
 Date
 d'adoption
@@ -111,11 +114,13 @@ vigueur
 15.05.2014
 04.09.2018
 14.05.2019
+31.08.2021
 
 18.05.2010
 01.01.2011
 15.05.2014
 04.09.2018
 14.05.2019
+31.08.2021
 
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
