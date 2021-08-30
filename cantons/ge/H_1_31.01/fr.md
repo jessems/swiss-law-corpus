@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "H 1 31.01"
 title: "Règlement d'exécution de la loi sur les taxis et les voitures de transport avec chauffeur"
 lang: "fr"
-version: "2019-04-03"
-source: "https://www.lexfind.ch/tolv/201476/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/218583/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32029"
 format: "pdf"
 ---
 
 rsGE H 1 31.01: Règlement d'exécution de la loi sur les taxis et les voitures de ...
 
-Texte en vigueur
-Dernières modifications au 3 avril 2019
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 31 août 2021
 
 Règlement d'exécution de la loi
 sur les taxis et les voitures de
@@ -39,8 +40,8 @@ modalités d'exécution de celle-ci, fixe le montant de la taxe annuelle pour us
 montant des émoluments.
 Art. 2
 Autorités compétentes
-1 Le département de la sécurité, de l'emploi et de la santé (4) (ci-après : département) est chargé de l'exécution
-de la loi et du présent règlement.
+1 Le département de l’économie et de l’emploi(6) (ci-après : département) est chargé de l'exécution de la loi et
+du présent règlement.
 2 Il délègue cette compétence au service de police du commerce et de lutte contre le travail au noir (ci-après :
 service).
 3 Sont réservées les dispositions spéciales de la loi et du présent règlement attribuant des compétences à
@@ -73,11 +74,12 @@ toutes les pièces nécessaires à son examen.
 2 La formule officielle indique les documents à joindre parmi ceux visés à l’article 5.
 3 La requête ne réalisant pas les conditions de l'alinéa 1 est retournée au requérant, sans fixation d’un délai
 pour la compléter.
-4 Le service peut néanmoins statuer sur une requête incomplète s'il apparaît d'emblée que celle-ci devra être
-rejetée, même une fois complétée.
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE H 1 31.01: Règlement d'exécution de la loi sur les taxis et les voitures de ...
+4 Le service peut néanmoins statuer sur une requête incomplète s'il apparaît d'emblée que celle-ci devra être
+
+rejetée, même une fois complétée.
 Art. 5
 Documents nécessaires à l’instruction de la requête
 1 Les documents nécessaires à l’instruction de la requête sont les suivants :
@@ -133,20 +135,20 @@ d) de 4 experts en matière :
 1° de droit,
 2° de sécurité routière,
 3° de conduite écologique,
-4° d'accueil des familles avec enfants, des personnes âgées et des personnes en situation de handicap. (3)
+4° d'accueil des familles avec enfants, des personnes âgées et des personnes en situation de handicap.(3)
 2 La commission d'examens est présidée par la direction du service.
 Attributions
 3 Elle a notamment les attributions suivantes :
 a) élaborer le plan d'études des examens théoriques et pratiques visés aux articles 8 et 9 du présent
 règlement;
+Art. 7
+
+Source SILGENEVE PUBLIC, 2
+
+rsGE H 1 31.01: Règlement d'exécution de la loi sur les taxis et les voitures de ...
 b) préparer les épreuves d'examen;
 c) déterminer les conditions-cadre des examens, en particulier le temps et les supports à la disposition des
 candidats durant les épreuves écrites;
-Art. 7
-
-silgeneve, 2
-
-rsGE H 1 31.01: Règlement d'exécution de la loi sur les taxis et les voitures de ...
 d) évaluer les épreuves et statuer sur le résultat d'ensemble de chaque candidat;
 e) statuer sur les demandes visées aux articles 10, 11 et 15, alinéa 3, du présent règlement;
 f) prononcer les sanctions visées à l'article 16 du présent règlement;
@@ -203,12 +205,14 @@ Reconnaissance de titres ou d'acquis
 alinéas 2 à 4.
 2 La commission d’examens peut soumettre la reconnaissance du titre à la condition que l'offreur externe
 réussisse un ou plusieurs examens.
-3 Lorsque le titre est reconnu, l'offreur externe peut solliciter la délivrance d'une carte professionnelle de
-chauffeur en suivant la procédure prévue aux articles 4 à 6; l'alinéa 4 ci-après est réservé.
-4 Les offreurs confédérés bénéficient d'une procédure simplifiée.
-silgeneve, 3
+Source SILGENEVE PUBLIC, 3
 
 rsGE H 1 31.01: Règlement d'exécution de la loi sur les taxis et les voitures de ...
+3 Lorsque
+
+le titre est reconnu, l'offreur externe peut solliciter la délivrance d'une carte professionnelle de
+chauffeur en suivant la procédure prévue aux articles 4 à 6; l'alinéa 4 ci-après est réservé.
+4 Les offreurs confédérés bénéficient d'une procédure simplifiée.
 Art. 12
 Plan d’études
 Le plan d'études des examens théoriques et pratiques élaboré par la commission d’examens est assorti d'une
@@ -266,15 +270,13 @@ la commission d’examens, selon la gravité du cas :
 a) diminution de la note de l’épreuve, respectivement des épreuves concernées;
 b) attribution de la note 0 à l’épreuve, respectivement aux épreuves concernées;
 c) échec à la session d’examens.
-Art. 17
-
-Contestation des décisions de la commission d'examens
-
-silgeneve, 4
+Source SILGENEVE PUBLIC, 4
 
 rsGE H 1 31.01: Règlement d'exécution de la loi sur les taxis et les voitures de ...
-1 Les décisions de la commission d’examens peuvent faire l’objet d’une réclamation dans les 30 jours à compter
 
+Art. 17
+Contestation des décisions de la commission d'examens
+1 Les décisions de la commission d’examens peuvent faire l’objet d’une réclamation dans les 30 jours à compter
 de leur notification, aux conditions prévues aux articles 50 à 52 de la loi sur la procédure administrative, du
 12 septembre 1985.
 2 Dans le même délai, sur demande écrite, le candidat est autorisé à consulter ses épreuves écrites corrigées.
@@ -337,11 +339,11 @@ ressortissant étranger;
 c) copie de la carte professionnelle de chauffeur de taxi en cours de validité;
 d) extrait original du casier judiciaire suisse du requérant datant de moins de 3 mois et, s'il ne réside pas en
 Suisse, extrait original du casier judiciaire du pays de domicile;
-e) certificat original de bonne vie et mœurs datant de moins de 3 mois ou, si le requérant ne réside pas en
-Suisse, tout document équivalent.
-silgeneve, 5
+Source SILGENEVE PUBLIC, 5
 
 rsGE H 1 31.01: Règlement d'exécution de la loi sur les taxis et les voitures de ...
+e) certificat original de bonne vie et mœurs datant de moins de 3 mois ou, si le requérant ne réside pas en
+Suisse, tout document équivalent.
 Le requérant est dispensé de produire ces pièces, si celles-ci ont été produites à l'appui d'une requête en
 délivrance de la carte professionnelle de chauffeur de taxi déposée simultanément.
 3 Si le requérant est un exploitant d'une entreprise de transport, la formule doit être signée par la ou les
@@ -399,13 +401,13 @@ a) 50% si l'équipement permet la prise en charge d'une personne en fauteuil rou
 dispositif équivalent);
 b) 25% si l'équipement permet la prise en charge d'une personne à mobilité réduite (verticalisateurs, sièges
 pivotants, marchepieds ou dispositifs équivalents).
-6 Le non-paiement de la taxe annuelle entraîne les mesures prévues à l'article 37 de la loi. L'article 38 de la loi
-est réservé.
-silgeneve, 6
+Source SILGENEVE PUBLIC, 6
 
 rsGE H 1 31.01: Règlement d'exécution de la loi sur les taxis et les voitures de ...
-7 Il est créé un fonds de mise en œuvre de la loi géré par le département, conformément au but défini à l'alinéa
+6 Le non-paiement de la taxe annuelle entraîne les mesures prévues à l'article 37 de la loi. L'article 38 de la loi
 
+est réservé.
+7 Il est créé un fonds de mise en œuvre de la loi géré par le département, conformément au but défini à l'alinéa
 1, 2e phrase, du présent article.
 
 Section 5
@@ -474,8 +476,7 @@ Droits et obligations spécifiques aux taxis
 
 Marquage et équipement des voitures de taxis
 Signes distinctifs
-
-silgeneve, 7
+Source SILGENEVE PUBLIC, 7
 
 rsGE H 1 31.01: Règlement d'exécution de la loi sur les taxis et les voitures de ...
 1 Les voitures de taxis immatriculées à Genève se distinguent par des numéros d'immatriculation qui leur sont
@@ -498,8 +499,8 @@ a) que le taxi est libre et en service, respectivement qu'il est occupé et en s
 b) que le tarif I ou II au sens de l'article 32, alinéa 2, est appliqué à la course.
 6 Lorsque le taxi n’est pas en service ou est utilisé pour l'usage privé, l’enseigne lumineuse doit être masquée
 ou démontée.
-7 Seules les entreprises agréées par l’office cantonal des véhicules(4) sont autorisées à monter et/ou réparer
-ces appareils. La liste des entreprises concernées est fournie sur demande.
+7 Seules les entreprises agréées par l’office cantonal des véhicules (4) sont autorisées à monter et/ou réparer ces
+appareils. La liste des entreprises concernées est fournie sur demande.
 Art. 32
 Tarifs maximaux
 1 Les tarifs des taxis sont fixés librement dans les limites définies aux alinéas 2 et 3. L'alinéa 6 est réservé.
@@ -511,7 +512,8 @@ b) prise en charge dans le périmètre de
 l'Aéroport international de Genève :
 7,80 francs
 c) kilomètre parcouru / tarif I :
-(de 6 h 31 à 20 h 30, sauf le samedi dès 18 h,
+(de 6 h 31 à 20 h 30, sauf le samedi dès
+18 h,
 le dimanche et les jours fériés) :
 3,20 francs
 d) kilomètre parcouru / tarif II :
@@ -546,7 +548,7 @@ b) les lieux de prise en charge et de destination;
 c) le prix de la course, suppléments compris;
 d) le numéro d’immatriculation du véhicule;
 e) le numéro d'identification de la carte professionnelle et la signature du chauffeur.
-silgeneve, 8
+Source SILGENEVE PUBLIC, 8
 
 rsGE H 1 31.01: Règlement d'exécution de la loi sur les taxis et les voitures de ...
 3 Les chauffeurs de taxis, respectivement les exploitants d'entreprises de transport, doivent conserver une copie
@@ -614,7 +616,7 @@ Art. 39
 
 Autorisations d'usage accru du domaine public temporaires et exceptionnelles
 
-silgeneve, 9
+Source SILGENEVE PUBLIC, 9
 
 rsGE H 1 31.01: Règlement d'exécution de la loi sur les taxis et les voitures de ...
 1 Le service peut accorder des autorisations exceptionnelles et temporaires d'usage accru du domaine public à
@@ -690,7 +692,7 @@ septembre 1965, est applicable.
 Chapitre V
 
 Emoluments et taxe
-silgeneve, 10
+Source SILGENEVE PUBLIC, 10
 
 rsGE H 1 31.01: Règlement d'exécution de la loi sur les taxis et les voitures de ...
 
@@ -766,7 +768,7 @@ sous réserve de l'alinéa 8 :
 b) décisions de dispense de tout ou partie des
 80 francs
 examens :
-silgeneve, 11
+Source SILGENEVE PUBLIC, 11
 
 rsGE H 1 31.01: Règlement d'exécution de la loi sur les taxis et les voitures de ...
 c)
@@ -807,7 +809,7 @@ Art. 50
 Suspension ou retrait de l'autorisation d'usage accru du domaine public
 1 En cas de suspension de l'autorisation d'usage accru du domaine public, au sens de l'article 37, alinéa 1, lettre
 a, de la loi, le titulaire de l'autorisation doit, dès l'entrée en force de la décision, déposer les plaques
-d'immatriculation correspondantes auprès de l’office cantonal des véhicules(4). L’enseigne lumineuse doit être
+d'immatriculation correspondantes auprès de l’office cantonal des véhicules (4). L’enseigne lumineuse doit être
 masquée ou démontée pendant la durée de la mesure. Le chauffeur peut poursuivre son activité en tant que
 chauffeur de voiture de transport avec chauffeur, sur la base d'une nouvelle immatriculation.
 2 En cas de retrait de l'autorisation d'usage accru du domaine public, au sens de l'article 37, alinéa 1, lettre b,
@@ -841,7 +843,7 @@ Art. 53
 Dispositions finales et transitoires
 
 Clause abrogatoire
-silgeneve, 12
+Source SILGENEVE PUBLIC, 12
 
 rsGE H 1 31.01: Règlement d'exécution de la loi sur les taxis et les voitures de ...
 Le règlement d'exécution de la loi sur les taxis et limousines (transport professionnel de personnes au moyen
@@ -889,7 +891,7 @@ sur le site Internet du service, dûment complétée et signée.
 3 Les articles 22, alinéas 1 à 4, et 23 du présent règlement sont applicables pour le surplus. Si les conditions
 d'octroi sont réalisées, le service délivre l'autorisation sollicitée et procède, le cas échéant, à la radiation de son
 ayant-droit de la liste d'attente visée à l'article 21, alinéa 3, de la loi sur les taxis et limousines.
-4 La carte professionnelle de chauffeur de taxi est considérée avoir été délivrée avant le 1 er juin 2015 lorsque
+4 La carte professionnelle de chauffeur de taxi est considérée avoir été délivrée avant le 1er juin 2015 lorsque
 la requête en délivrance a été déposée avant cette date et que les conditions d'octroi étaient réunies.
 Art. 61
 Marquage et équipement des voitures
@@ -904,7 +906,7 @@ de la taxe unique ou du montant compensatoire doivent déposer leur demande dans
 par la loi, sous peine de péremption. La requête doit être faite au moyen de la formule officielle ad hoc publiée
 sur le site Internet du service, dûment complétée et signée; les éléments de preuve permettant de déterminer
 le montant à restituer doivent être joints à l'appui de la requête.
-silgeneve, 13
+Source SILGENEVE PUBLIC, 13
 
 rsGE H 1 31.01: Règlement d'exécution de la loi sur les taxis et les voitures de ...
 2 Le service procède au remboursement du montant dû dans les 12 mois à compter du dépôt d'une requête
@@ -959,7 +961,7 @@ B. Impression du logo sur support magnétique
 Les supports magnétiques doivent être garantis en stabilité pour une vitesse de 180 km/h à une température
 comprise entre -20° C et +50° C.
 
-silgeneve, 14
+Source SILGENEVE PUBLIC, 14
 
 rsGE H 1 31.01: Règlement d'exécution de la loi sur les taxis et les voitures de ...
 
@@ -967,17 +969,18 @@ RSG
 
 Intitulé
 
-H 1 31.01 R d'exécution de la loi sur les taxis
-et les voitures de transport avec
-chauffeur
+H 1 31.01 R d'exécution de la loi sur les
+taxis et les voitures de transport
+avec chauffeur
 Modifications :
 1. n.t. : 21, annexe
 2. n.t. : rectification selon 7C/1, B 2 05 (2/1)
 3. n.t. : 7/1, 21
 4. n.t. : rectification selon 7C/1, B 2 05 (2/1,
-23/3, 31/7, 36/4, 39/2, 48/4, 50/1, 50/2, 52/2,
-52/4)
+23/3, 31/7, 36/4, 39/2, 48/4, 50/1, 50/2,
+52/2, 52/4)
 5. n.t. : 21
+6. n.t. : rectification selon 7C/1, B 2 05 (2/1)
 
 Date
 d'adoption
@@ -1000,7 +1003,9 @@ vigueur
 18.02.2019
 
 27.03.2019
+31.08.2021
 
 03.04.2019
+31.08.2021
 
-silgeneve, 15
+Source SILGENEVE PUBLIC, 15
