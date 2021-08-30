@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "B 3 15.04"
 title: "Règlement relatif à la légalisation des signatures"
 lang: "fr"
-version: "2019-05-14"
-source: "https://www.lexfind.ch/tolv/201095/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/218210/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31425"
 format: "pdf"
 ---
 
 rsGE B 3 15.04: Règlement relatif à la légalisation des signatures (RLS)
 
-Texte en vigueur
-Dernières modifications au 14 mai 2019
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 31 août 2021
 
 Règlement relatif à la légalisation
 des signatures
@@ -25,13 +26,11 @@ du 20 novembre 1953
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève
 arrête :
-Art. 1(13)
-Autorité compétente
-Le département de la sécurité, de l’emploi et de la santé(15), soit pour lui le service état civil et légalisations de
-l’office cantonal de la population et des migrations (ci-après : service), est désigné comme autorité compétente
-pour légaliser les signatures des documents qui lui sont présentés.
-Art. 2(13)
-Conditions
+Art. 1(13) Autorité compétente
+Le département de la sécurité, de la population et de la santé (16), soit pour lui le service état civil et légalisations
+de l’office cantonal de la population et des migrations (ci-après : service), est désigné comme autorité
+compétente pour légaliser les signatures des documents qui lui sont présentés.
+Art. 2(13) Conditions
 1 Toute personne qui désire faire légaliser sa signature est tenue de se présenter auprès du service, munie
 d'une pièce d'identité officielle.
 2 Ne peut être légalisée que la signature apposée personnellement par l'intéressé auprès du service. Cette
@@ -48,8 +47,7 @@ Art. 5(8)
 Taxes
 La taxe de légalisation, non compris le droit de timbre, est de 30 francs. Il est perçu, en outre, un émolument
 de 8 francs pour toute signature supplémentaire apposée sur le même document.
-Art. 6(13)
-Dérogations
+Art. 6(13) Dérogations
 Le service est autorisé à déroger aux dispositions des articles 2, 4 et 5 si les circonstances l'exigent ou lui
 permettent d'attester l'authenticité de la signature.
 Art. 7
@@ -67,22 +65,16 @@ RSG
 
 Intitulé
 
-B 3 15.04 R relatif à la légalisation des
-signatures
-
 Date
 d'adoption
 
 Entrée en
 vigueur
-
-20.11.1953
-
-02.12.1953
-
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE B 3 15.04: Règlement relatif à la légalisation des signatures (RLS)
+B 3 15.04 R relatif à la légalisation des
+signatures
 Modifications :
 1. n.t. : 7/b
 Création du rs/GE
@@ -100,6 +92,11 @@ Création du rs/GE
 13. n.t. : 1, 2, 4/1, 6
 14. n.t. : rectification selon 7C/1, B 2 05 (1)
 15. n.t. : rectification selon 7C/1, B 2 05 (1)
+16. n.t. : rectification selon 7C/1, B 2 05 (1)
+
+20.11.1953
+
+02.12.1953
 
 30.12.1958
 
@@ -119,6 +116,7 @@ Création du rs/GE
 25.06.2014
 04.09.2018
 14.05.2019
+31.08.2021
 
 01.01.1968
 01.07.1975
@@ -134,5 +132,6 @@ Création du rs/GE
 02.07.2014
 04.09.2018
 14.05.2019
+31.08.2021
 
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
