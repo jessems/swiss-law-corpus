@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "K 1 15.08"
 title: "Règlement concernant les vaccinations obligatoires et facultatives"
 lang: "fr"
-version: "2019-05-14"
-source: "https://www.lexfind.ch/tolv/201671/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/218762/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31677"
 format: "pdf"
 ---
 
 rsGE K 1 15.08: Règlement concernant les vaccinations obligatoires et facultatives (RVOF)
 
-Texte en vigueur
-Dernières modifications au 14 mai 2019
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 31 août 2021
 
 Règlement concernant les
 vaccinations obligatoires et
@@ -30,8 +31,8 @@ décembre 1978, et son règlement d’exécution, du 28 février 1979,
 arrête :
 Art. 1
 Département et service compétents
-1 Le département de la sécurité, de l'emploi et de la santé (9) charge le service médical et prophylactique de
-l’institut d’hygiène (médecin cantonal) de l’organisation dans le canton des vaccinations obligatoires et des
+1 Le département de la sécurité, de la population et de la santé (10) charge le service médical et prophylactique
+de l’institut d’hygiène (médecin cantonal) de l’organisation dans le canton des vaccinations obligatoires et des
 vaccinations facultatives, conformément aux dispositions de l’article 23 de la loi fédérale sur la lutte contre les
 maladies transmissibles de l’homme (loi sur les épidémies), du 18 décembre 1970.
 Fourniture des vaccins
@@ -42,9 +43,9 @@ Vaccinations obligatoires des enfants
 2 L’obligation de faire vacciner l’enfant incombe au détenteur de la puissance paternelle.
 3 La vaccination contre la diphtérie doit être pratiquée en règle générale avant l’âge de 12 mois révolus, mais
 au plus tard à l’âge de 24 mois révolus.
-4 Si les circonstances l’exigent, le département de la sécurité, de l'emploi et de la santé (9), soit pour lui le médecin
-cantonal, peut étendre au-delà du 24e mois révolu et sans limite d’âge l’obligation d’être vacciné contre la
-diphtérie.(1)
+4 Si les circonstances l’exigent, le département de la sécurité, de la population et de la santé (10), soit pour lui le
+médecin cantonal, peut étendre au-delà du 24e mois révolu et sans limite d’âge l’obligation d’être vacciné contre
+la diphtérie.(1)
 Art. 3
 Dispenses
 1 Les dispenses de vaccinations pour des raisons médicales sont délivrées par le médecin cantonal ou son
@@ -54,8 +55,8 @@ médical à l’appui.
 Art. 4
 Vaccinations gratuites
 Les détenteurs de la puissance paternelle ont la faculté de faire vacciner gratuitement leurs enfants à la
-policlinique de pédiatrie et par les organisations sanitaires reconnues par le département de la sécurité, de
-l'emploi et de la santé(9).
+policlinique de pédiatrie et par les organisations sanitaires reconnues par le département de la sécurité, de la
+population et de la santé(10).
 Art. 5
 Carnet de vaccinations et notice
 Les officiers de l’état civil délivrent, lors de chaque déclaration de naissance, un carnet de vaccinations et une
@@ -65,12 +66,11 @@ Art. 6
 Contrôle
 Le service médical et prophylactique de l’institut d’hygiène contrôle les carnets de vaccinations et tient à jour le
 fichier des enfants vaccinés.
-Art. 7
-
-Circonstances particulières
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE K 1 15.08: Règlement concernant les vaccinations obligatoires et facultatives (RVOF)
+Art. 7
+Circonstances particulières
 Si des circonstances particulières l’exigent, la vaccination et la revaccination contre la variole ou la revaccination
 contre la diphtérie peuvent être rendues obligatoires par le Conseil d’Etat.
 Art. 8
@@ -130,7 +130,6 @@ Intitulé
 
 K 1 15.08 R concernant les vaccinations
 obligatoires et facultatives
-Modifications :
 
 Date
 d'adoption
@@ -141,10 +140,10 @@ vigueur
 28.02.1979
 
 10.03.1979
-
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
 
 rsGE K 1 15.08: Règlement concernant les vaccinations obligatoires et facultatives (RVOF)
+Modifications :
 1. n. : 2/4
 2. n.t. : 10/2, 14
 3. n.t. : dénomination du département (1/1,
@@ -162,6 +161,8 @@ santé de l'enfance et de la jeunesse » :
 8. n.t. : rectification selon 7C/1, B 2 05 (1/1,
 2/4, 4)
 9. n.t. : rectification selon 7C/1, B 2 05 (1/1,
+2/4, 4)
+10. n.t. : rectification selon 7C/1, B 2 05 (1/1,
 2/4, 4)
 
 18.03.1981
@@ -196,4 +197,8 @@ santé de l'enfance et de la jeunesse » :
 
 14.05.2019
 
-silgeneve, 3
+31.08.2021
+
+31.08.2021
+
+Source SILGENEVE PUBLIC, 3
