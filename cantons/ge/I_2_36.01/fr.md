@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "I 2 36.01"
 title: "Règlement d’application de la loi instituant le dépôt légal"
 lang: "fr"
-version: "2019-05-14"
-source: "https://www.lexfind.ch/tolv/201535/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/218635/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30895"
 format: "pdf"
 ---
 
 rsGE I 2 36.01: Règlement d’application de la loi instituant le dépôt légal (RIDL)
 
-Texte en vigueur
-Dernières modifications au 14 mai 2019
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 31 août 2021
 
 Règlement d’application de la loi
 instituant le dépôt légal
@@ -66,16 +67,15 @@ Art. 4
 Editeurs non établis
 1 Tout éditeur établi hors du canton est soumis pour ceux de ses ouvrages portant mention d’un lieu d’édition
 sis dans le canton à l’obligation prévue à l’article 3, alinéa 2.
-2 Le fichier est tenu par le représentant de l’éditeur dans le canton.
-Art. 5
-
-Auteurs-éditeurs
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE I 2 36.01: Règlement d’application de la loi instituant le dépôt légal (RIDL)
+2 Le fichier est tenu par le représentant de l’éditeur dans le canton.
+
+Art. 5
+Auteurs-éditeurs
 1 Les auteurs qui s’éditent eux-mêmes sont soumis à toutes les obligations des éditeurs.
 2 Toutefois, les auteurs qui éditent occasionnellement, c’est-à-dire non régulièrement, leurs propres ouvrages,
-
 ne sont pas astreints à la tenue d’un fichier; ils doivent cependant déposer leurs œuvres comme un éditeur.
 Art. 6
 Imprimeurs
@@ -131,15 +131,12 @@ les dispositions de l’article 8, alinéas 2 et 3.
 ouvrage exécuté entièrement à l’étranger ou pour partie dans le canton et pour l’autre partie à l’étranger, sont
 soumis aux obligations prévues aux articles 3 à 7 et 10, quelles que soient les obligations du dépôt légal qui
 leur sont applicables à l’étranger.
-Art. 10
-
-Dépôt
-
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
 
 rsGE I 2 36.01: Règlement d’application de la loi instituant le dépôt légal (RIDL)
+Art. 10
+Dépôt
 1 Le dépôt doit être effectué au plus tard le 15 du mois suivant la date prévue aux articles 3, 4, 5 ou 6. Les
-
 auteurs visés à l’article 5, alinéa 1, doivent effectuer le dépôt dans les 30 jours de la mise en circulation de leur
 ouvrage.
 2 Le dépôt consiste dans la remise à la bibliothèque de Genève même ou dans l’envoi à celle-ci par la poste
@@ -164,7 +161,7 @@ Contrôle
 1 Les préposés de la bibliothèque de Genève sont habilités à consulter en tout temps les fichiers prévus aux
 articles 3 à 6 et à se faire présenter les fiches timbrées.
 2 En cas de différence entre le fichier et la collection des fiches timbrées, ils établissent un rapport à l’intention
-du département de la sécurité, de l’emploi et de la santé(10).
+du département de la sécurité, de la population et de la santé(11).
 Art. 13
 Mise en demeure; achat
 1 Dès que la bibliothèque de Genève a connaissance de la parution d’un imprimé qui n’a pas été déposé, en
@@ -179,10 +176,10 @@ Art. 14
 Dispositions pénales
 1 Les auteurs des infractions à la loi et au règlement, notamment ceux qui ne déposent pas un imprimé dans le
 délai prévu, sont passibles des peines de police.
-2 Les contraventions sont prononcées par le chef du département de la sécurité, de l’emploi et de la santé(10),
-sauf recours au Tribunal pénal(6).
-3 Dans les cas graves, le chef du département de la sécurité, de l’emploi et de la santé(10) transmet les rapports
-au Ministère public(6) aux fins de poursuite.
+2 Les contraventions sont prononcées par le chef du département de la sécurité, de la population et de la
+santé(11), sauf recours au Tribunal pénal(6).
+3 Dans les cas graves, le chef du département de la sécurité, de la population et de la santé (11) transmet les
+rapports au Ministère public(6) aux fins de poursuite.
 Art. 15
 Entrée en vigueur
 La loi du 19 mai 1967 instituant le dépôt légal et le présent règlement entrent en vigueur le 1 er avril 1969.
@@ -216,8 +213,7 @@ vigueur
 22.12.1993
 
 01.01.1994
-
-silgeneve, 3
+Source SILGENEVE PUBLIC, 3
 
 rsGE I 2 36.01: Règlement d’application de la loi instituant le dépôt légal (RIDL)
 3. n.t. : rectification selon 7C/1, B 2 05
@@ -234,6 +230,8 @@ rsGE I 2 36.01: Règlement d’application de la loi instituant le dépôt léga
 9. n.t. : rectification selon 7C/1, B 2 05
 (12/2, 14/2, 14/3)
 10. n.t. : rectification selon 7C/1, B 2 05
+(12/2, 14/2, 14/3)
+11. n.t. : rectification selon 7C/1, B 2 05
 (12/2, 14/2, 14/3)
 
 30.05.2006
@@ -266,4 +264,8 @@ rsGE I 2 36.01: Règlement d’application de la loi instituant le dépôt léga
 
 14.05.2019
 
-silgeneve, 4
+31.08.2021
+
+31.08.2021
+
+Source SILGENEVE PUBLIC, 4
