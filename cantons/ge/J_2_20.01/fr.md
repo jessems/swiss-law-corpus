@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "J 2 20.01"
 title: "Règlement d'exécution de la loi en matière de chômage"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/201588/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/218681/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31112"
 format: "pdf"
 ---
 
 rsGE J 2 20.01: Règlement d’exécution de la loi en matière de chômage (RMC)
 
-Texte en vigueur
-Dernières modifications au 1er janvier 2020
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 31 août 2021
 
 Règlement d’exécution de la loi
 en matière de chômage
@@ -41,8 +42,8 @@ b) définir les autres dispositions d'exécution de la loi cantonale, notamment 
 complémentaires cantonales de chômage.(5)
 Art. 2
 Département compétent
-Le département de la sécurité, de l'emploi et de la santé(13) (ci-après : département) est le département
-compétent chargé de l'application de la loi cantonale et du présent règlement.
+Le département de l’économie et de l’emploi(15) (ci-après : département) est le département compétent chargé
+de l'application de la loi cantonale et du présent règlement.
 Art. 3
 Autorité cantonale compétente et office régional de placement
 1 L'office cantonal de l'emploi (ci-après : l'office) est l'autorité cantonale compétente au sens de la loi fédérale
@@ -61,19 +62,20 @@ Commission tripartite
 Le conseil de surveillance du marché de l'emploi, institué par la loi sur le service de l'emploi et la location de
 services, du 18 septembre 1992, est désigné en qualité de commission tripartite au sens de l'article 85d de la
 loi fédérale.
-Art. 6(5) Caisse cantonale genevoise de chômage
+Art. 6(5)
+Caisse cantonale genevoise de chômage
 L'organisation et les compétences de la caisse cantonale genevoise de chômage sont régies par le règlement
 relatif à la caisse cantonale genevoise de chômage, du 27 juillet 2011.
 Art. 7(5)
 
 Titre II
-Art. 8
 
 Placement et autres mesures
-Stage de requalification(7)
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE J 2 20.01: Règlement d’exécution de la loi en matière de chômage (RMC)
+Art. 8
+Stage de requalification(7)
 Les stages effectués en entreprises privées ou en entreprises d'entraînement, ainsi que les programmes
 d'emploi temporaire fédéraux, collectifs ou individuels, sont considérés comme activité professionnelle, au sens
 de l'article 6E, alinéa 2, de la loi cantonale.
@@ -86,8 +88,7 @@ cantonales de chômage
 
 Chapitre I
 
-Prestations en cas d'incapacité passagère, totale ou partielle de
-travail
+Prestations en cas d'incapacité passagère, totale ou partielle de travail
 
 Art. 10
 Gain intermédiaire
@@ -136,7 +137,7 @@ lorsque, dans les trois mois suivant la décision de suspension, l'assuré peut 
 empêché d'agir en temps utile pour une cause indépendante de sa volonté, le versement des prestations
 intervient rétroactivement.
 
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
 
 rsGE J 2 20.01: Règlement d’exécution de la loi en matière de chômage (RMC)
 5 Si la demande ou d'autres documents sont adressés par erreur à une autorité ou caisse incompétente, ces
@@ -197,7 +198,7 @@ Montant des prestations
 indemnités de chômage fédérales nettes perçues immédiatement avant l'incapacité de travail.
 2 Le gain intermédiaire net retiré d'une activité réalisée par l'assuré est déduit du montant maximum des
 prestations auxquelles il a droit durant la période de contrôle concernée.
-silgeneve, 3
+Source SILGENEVE PUBLIC, 3
 
 rsGE J 2 20.01: Règlement d’exécution de la loi en matière de chômage (RMC)
 Art. 20
@@ -230,7 +231,7 @@ Allocation de retour en emploi
 Art. 23(7) Conditions d'octroi
 1 Pour que le chômeur puisse bénéficier d'une allocation de retour en emploi, il doit, avec l'employeur, remplir
 les conditions énumérées aux articles 31 à 34 de la loi cantonale et présenter par écrit une demande d'allocation
-de retour en emploi à l'office, accompagnée d'un contrat de travail d'une durée indéterminée.(11)
+de retour en emploi à l'office, accompagnée d'un contrat de travail d'une durée indéterminée. (11)
 2 L'office transmet la demande pour préavis à la commission tripartite pour l'économie. (11)
 3 Sur la base de ce préavis, dont il ne s'écarte pas sans raison dûment justifiée, l'office rend une décision écrite
 et motivée concernant l'octroi ou le refus de l'allocation de retour en emploi.
@@ -261,7 +262,7 @@ code des obligations, ainsi que les fondations de droit privé et les associatio
 Art. 25
 
 Promotion de la mesure
-silgeneve, 4
+Source SILGENEVE PUBLIC, 4
 
 rsGE J 2 20.01: Règlement d’exécution de la loi en matière de chômage (RMC)
 L'office est chargé de promouvoir la mesure auprès des entreprises et d'inciter ces dernières à offrir des places
@@ -299,7 +300,9 @@ Le chômeur qui, sans motifs sérieux et justifiés, refuse une allocation de re
 l'article 30 de la loi cantonale n'a droit à aucune autre proposition, ni à aucune autre mesure cantonale prévue
 au titre de ladite loi.
 
-Chapitre III(7)
+Chapitre III
+
+(7)
 
 Stage de requalification cantonal
 
@@ -323,7 +326,7 @@ manière cumulative.
 Art. 34
 
 Durée et fin du contrat de travail
-silgeneve, 5
+Source SILGENEVE PUBLIC, 5
 
 rsGE J 2 20.01: Règlement d’exécution de la loi en matière de chômage (RMC)
 1 La durée du contrat de travail est équivalente à celle du stage de requalification cantonal, telle que définie à
@@ -373,7 +376,9 @@ Suspension des prestations
 Le contrat de travail rappelle expressément le contenu de l'article 48A de la loi cantonale, qui vaut à titre de
 peine conventionnelle.
 
-Chapitre IV(9)
+Chapitre IV
+
+(9)
 
 Emplois de solidarité sur le marché complémentaire de l'emploi
 
@@ -384,7 +389,7 @@ Art. 39(7) Conditions d'octroi
 ordinaire de l'emploi, rencontrer des difficultés pour répondre aux exigences de ce marché. (9)
 3 L'office analyse les demandes formulées en tenant compte du nombre de places en emploi de solidarité
 disponibles et de l'aptitude des candidats à répondre aux exigences de ces emplois. Il soumet les candidatures
-silgeneve, 6
+Source SILGENEVE PUBLIC, 6
 
 rsGE J 2 20.01: Règlement d’exécution de la loi en matière de chômage (RMC)
 retenues aux institutions partenaires qui en font la demande, lesquelles ne sont toutefois pas tenues d'engager
@@ -441,7 +446,7 @@ Art. 44A(9) Compensation financière
 emplois de solidarité.
 2 Lorsque le bénéficiaire d'un emploi de solidarité reprend une autre activité salariée sur le marché ordinaire, et
 pour autant que l'encadrement et la formation accordée aient été adéquats, l'autorité compétente accorde à
-silgeneve, 7
+Source SILGENEVE PUBLIC, 7
 
 rsGE J 2 20.01: Règlement d’exécution de la loi en matière de chômage (RMC)
 l'institution partenaire une compensation financière équivalente à 2 mois de contribution au salaire qui doit être
@@ -497,8 +502,8 @@ RSG
 
 Intitulé
 
-J 2 20.01 R d’exécution de la loi en matière de
-chômage
+J 2 20.01 R d’exécution de la loi en
+matière de chômage
 Modifications :
 1. n.t. : 48/2, 48/3
 2. n.t. : 11/2
@@ -507,10 +512,9 @@ Modifications :
 5. n.t. : 6; a. : 1/b (d. : 1/c >> 1/b), 7
 6. n. : (d. : 3/2 >> 3/3) 3/2
 7. n. : 24A, 34A, 34B, 39A, 42A, 44A/3;
-n.t. : 8 (note), 23, chap. III du titre III, 32, 34/1,
-36, 37, 39, 41/1, 44/1;
+n.t. : 8 (note), 23, chap. III du titre III, 32,
+34/1, 36, 37, 39, 41/1, 44/1;
 a. : 9, 24/3, 26
-8. n.t. : rectification selon 7C/1, B 2 05 (2, 45/b)
 
 Date
 d'adoption
@@ -538,14 +542,13 @@ vigueur
 01.02.2012
 01.08.2012
 
-15.05.2014
-
-15.05.2014
-
-silgeneve, 8
+Source SILGENEVE PUBLIC, 8
 
 rsGE J 2 20.01: Règlement d’exécution de la loi en matière de chômage (RMC)
-9. n.t. : chap. IV du titre III, 39/2, 39/3, 43, 44A;
+8. n.t. : rectification selon 7C/1, B 2 05 (2,
+45/b)
+9. n.t. : chap. IV du titre III, 39/2, 39/3, 43,
+44A;
 a. : 44
 10. a. : 41
 11. n. : 14A, 14B, 24B, 27A;
@@ -553,6 +556,11 @@ n.t. : 11/2, 23/1, 23/2, 24, 27, 28, 30
 12. n.t. : rectification selon 7C/1, B 2 05 (2)
 13. n.t. : rectification selon 7C/1, B 2 05 (2)
 14. n. : 42/3; n.t. : 43/2
+15. n.t. : rectification selon 7C/1, B 2 05 (2)
+
+15.05.2014
+
+15.05.2014
 
 20.01.2016
 
@@ -567,9 +575,11 @@ n.t. : 11/2, 23/1, 23/2, 24, 27, 28, 30
 04.09.2018
 14.05.2019
 25.09.2019
+31.08.2021
 
 04.09.2018
 14.05.2019
 01.01.2020
+31.08.2021
 
-silgeneve, 9
+Source SILGENEVE PUBLIC, 9
