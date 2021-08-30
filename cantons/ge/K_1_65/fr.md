@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "K 1 65"
 title: "Loi sur les cimetières"
 lang: "fr"
-version: "2019-05-14"
-source: "https://www.lexfind.ch/tolv/201690/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/218779/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31386"
 format: "pdf"
 ---
 
 rsGE K 1 65: Loi sur les cimetières (LCim)
 
-Texte en vigueur
-Dernières modifications au 14 mai 2019
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 31 août 2021
 
 Loi sur les cimetières
 (LCim)
@@ -33,8 +34,8 @@ disposition peuvent bénéficier, pour leur extension sur le territoire du canto
 le Conseil d’Etat.(6)
 Art. 2
 Surveillance(9)
-Tous les lieux de sépulture sont soumis à la surveillance du département de la sécurité, de l’emploi et de la
-santé(14) (ci-après : département), pour tout ce qui concerne la police des inhumations.
+Tous les lieux de sépulture sont soumis à la surveillance du département de la sécurité, de la population et de
+la santé(15) (ci-après : département), pour tout ce qui concerne la police des inhumations.
 Art. 3
 Sépultures extraordinaires(9)
 Aucune inhumation ne peut être faite hors des lieux ordinaires de sépulture sans une autorisation spéciale du
@@ -60,16 +61,18 @@ régis par cet accord. Les transports vers les autres pays sont effectués en re
 aux articles 3 et 7 de ce même accord.
 3 Les dispositions résultant d'accords bilatéraux, concernant notamment les transports entre régions
 frontalières, sont expressément réservées.
-Art. 3C(9) Enfants mort-nés(9)
-1 L'enfant mort-né dont le poids est d'au moins 500 grammes ou dont la gestation a duré au moins 22 semaines
-fait l'objet d'un certificat de décès établi par un médecin et est enregistré auprès de l'arrondissement de l'état
-civil; sur demande, le centre universitaire délivre une autorisation d'inhumer ou d'incinérer.
+Art. 3C(9)
 
-silgeneve, 1
+Enfants mort-nés(9)
+
+Source SILGENEVE PUBLIC, 1
 
 rsGE K 1 65: Loi sur les cimetières (LCim)
-2 L'enfant mort-né de moins de 500 grammes ou dont la gestation a duré moins de 22 semaines ne fait pas
+1 L'enfant mort-né dont le poids est d'au moins 500 grammes ou dont la gestation a duré au moins 22 semaines
 
+fait l'objet d'un certificat de décès établi par un médecin et est enregistré auprès de l'arrondissement de l'état
+civil; sur demande, le centre universitaire délivre une autorisation d'inhumer ou d'incinérer.
+2 L'enfant mort-né de moins de 500 grammes ou dont la gestation a duré moins de 22 semaines ne fait pas
 l'objet d'un certificat de décès et n'est pas inscrit dans le registre de l'état civil; exceptionnellement, pour des
 raisons majeures, compte tenu de l'ensemble des circonstances, le centre universitaire peut également délivrer
 une autorisation en vue de son inhumation ou de son incinération.
@@ -126,11 +129,11 @@ Inhumations(9)
 1 Les inhumations doivent avoir lieu dans des fosses établies à la suite les unes des autres, dans un ordre
 régulier et déterminé d’avance, sans aucune distinction de culte ou autre.
 2 Ne sont pas compris dans cette règle :
-a) les dispositions adoptées pour séparer les adultes des enfants et respecter les concessions accordées par
-l’autorité municipale;
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
 
 rsGE K 1 65: Loi sur les cimetières (LCim)
+a) les dispositions adoptées pour séparer les adultes des enfants et respecter les concessions accordées par
+l’autorité municipale;
 b) les systèmes de sépulture, tels que caveaux, monuments ou tombeaux, (1) qui peuvent être autorisés par le
 Conseil d’Etat;
 c) les systèmes de sépulture nécessitant une orientation ou un aménagement des fosses différent, qui
@@ -186,16 +189,13 @@ l'amende est de 60 000 francs.
 Art. 10
 Clause abrogatoire(9)
 Sont abrogées toutes les dispositions contraires à la présente loi.
+Source SILGENEVE PUBLIC, 3
+
+rsGE K 1 65: Loi sur les cimetières (LCim)
 Art. 11
 Exécution(9)
 Le Conseil d’Etat édicte les dispositions réglementaires nécessaires à l’exécution de la présente loi.
-silgeneve, 3
-
-rsGE K 1 65: Loi sur les cimetières (LCim)
-
-Art. 12(11)
-
-Dispositions transitoires
+Art. 12(11) Dispositions transitoires
 Modification du 4 novembre 2016
 Les personnes concernées par la modification du 4 novembre 2016 ont un délai de 3 mois, dès son entrée en
 vigueur, pour s'y conformer.
@@ -204,8 +204,7 @@ RSG
 
 Intitulé
 
-K 1 65
-L sur les cimetières
+K 1 65 L sur les cimetières
 Modifications :
 1. n.t. : 8/2b
 Création du rs/GE
@@ -227,6 +226,7 @@ n.t. : 3A, 3B, 3C, 6
 12. a. : 6/2
 13. n.t. : rectification selon 7C/1, B 2 05 (2)
 14. n.t. : rectification selon 7C/1, B 2 05 (2)
+15. n.t. : rectification selon 7C/1, B 2 05 (2)
 
 Date
 d'adoption
@@ -265,11 +265,13 @@ vigueur
 03.11.2017
 04.09.2018
 14.05.2019
+31.08.2021
 
 15.05.2014
 01.02.2017
 01.02.2018
 04.09.2018
 14.05.2019
+31.08.2021
 
-silgeneve, 4
+Source SILGENEVE PUBLIC, 4
