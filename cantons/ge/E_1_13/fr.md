@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "E 1 13"
 title: "Loi sur l’état civil"
 lang: "fr"
-version: "2019-05-14"
-source: "https://www.lexfind.ch/tolv/201309/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/218417/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30948"
 format: "pdf"
 ---
 
 rsGE E 1 13: Loi sur l’état civil (LEC)
 
-Texte en vigueur
-Dernières modifications au 14 mai 2019
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 31 août 2021
 
 Loi sur l’état civil
 (LEC)
@@ -62,20 +63,19 @@ Les autorités communales doivent mettre à la disposition des officiers de l’
 les locaux nécessaires.
 Art. 5(3)
 Autorité de surveillance
-Le département de la sécurité, de l’emploi et de la santé(18) (ci-après : département) constitue l’autorité de
+Le département de la sécurité, de la population et de la santé(19) (ci-après : département) constitue l’autorité de
 surveillance de l’état civil.
-Art. 6(14)
-Délégation de compétence
+Art. 6(14) Délégation de compétence
 La compétence attribuée au Conseil d'Etat par l'article 234, alinéa 1, lettre c, de la loi d'application du code civil
 suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012 (autorisations pour la célébration du
 mariage d'un étranger, art. 43, al. 2, et 44, al. 2, de la loi fédérale sur le droit international privé, du 18 décembre
 1987), peut être déléguée à l'un des départements.
-Art. 7(3)
-
-Attributions du département de la sécurité, de l’emploi et de la santé(18)
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE E 1 13: Loi sur l’état civil (LEC)
+
+Art. 7(3)
+Attributions du département de la sécurité, de la population et de la santé (19)
 Le département est l’autorité compétente dans les cas suivants :
 a) demande de rectification (art. 50, al. 2, ordonnance fédérale);(9)
 b) communication des changements de bourgeoisie et de nom (art. 131, ordonnance fédérale).(15)
@@ -137,8 +137,6 @@ Modifications :
 n.t. : 2°cons., 5, 7-9, 12, 14-15;
 a. : 3/2
 4. n.t. : 6
-5. n.t. : 1, 2/3, 9, 11
-6. n.t. : 2/3, 6, 9
 
 Date
 d'adoption
@@ -159,15 +157,13 @@ vigueur
 01.01.1978
 
 07.05.1981
-15.10.1987
-08.06.1989
 
 01.01.1982
-01.01.1988
-05.08.1989
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
 
 rsGE E 1 13: Loi sur l’état civil (LEC)
+5. n.t. : 1, 2/3, 9, 11
+6. n.t. : 2/3, 6, 9
 7. n.t. : 9
 8. n.t. : dénomination du département (5,
 7 note)
@@ -187,10 +183,16 @@ rsGE E 1 13: Loi sur l’état civil (LEC)
 7 (note))
 18. n.t. : rectification selon 7C/1, B 2 05 (5,
 7 (note), 9)
+19. n.t. : rectification selon 7C/1, B 2 05 (5,
+7 (note))
 
+15.10.1987
+08.06.1989
 13.03.1992
 28.04.1994
 
+01.01.1988
+05.08.1989
 09.05.1992
 25.06.1994
 
@@ -226,4 +228,8 @@ rsGE E 1 13: Loi sur l’état civil (LEC)
 
 14.05.2019
 
-silgeneve, 3
+31.08.2021
+
+31.08.2021
+
+Source SILGENEVE PUBLIC, 3
