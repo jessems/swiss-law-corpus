@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "G 2 05.01"
 title: "Règlement d’exécution de la loi d’application des dispositions fédérales en matière de protection civile"
 lang: "fr"
-version: "2019-05-14"
-source: "https://www.lexfind.ch/tolv/201460/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/218567/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31021"
 format: "pdf"
 ---
 
 rsGE G 2 05.01: Règlement d’exécution de la loi d’application des dispositions fédérales ...
 
-Texte en vigueur
-Dernières modifications au 14 mai 2019
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 31 août 2021
 
 Règlement d’exécution de la loi
 d’application des dispositions
@@ -37,9 +38,9 @@ Autorités
 
 Art. 1
 Département compétent
-L'application de la législation sur la protection civile est du ressort du département de la sécurité, de l’emploi et
-de la santé(7) (ci-après : département) chargé de l’office cantonal de la protection de la population et des affaires
-militaires(4) (ci-après : l’office cantonal(4)) qui exerce les compétences en la matière.
+L'application de la législation sur la protection civile est du ressort du département de la sécurité, de la
+population et de la santé(8) (ci-après : département) chargé de l’office cantonal de la protection de la population
+et des affaires militaires(4) (ci-après : l’office cantonal(4)) qui exerce les compétences en la matière.
 Art. 2
 Prescriptions en matière de protection civile
 L’office cantonal(4) édicte, après approbation du chef du département, des prescriptions d’ordre technique,
@@ -69,14 +70,12 @@ département.
 a) planification de l’organisation régionale ou communale;
 b) constitution de l’organisation régionale ou communale de protection civile;
 c) réalisation, équipement et entretien des abris publics;
-d) surveillance des mesures incombant aux propriétaires d’immeubles;
-e) création d’un office régional ou communal de protection civile.
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE G 2 05.01: Règlement d’exécution de la loi d’application des dispositions fédérales ...
-3 Les
-
-groupements de communes sont constitués conformément aux articles 51 et suivants de la loi sur
+d) surveillance des mesures incombant aux propriétaires d’immeubles;
+e) création d’un office régional ou communal de protection civile.
+3 Les groupements de communes sont constitués conformément aux articles 51 et suivants de la loi sur
 l'administration des communes, du 13 avril 1984.
 Art. 5
 Délégation
@@ -138,11 +137,12 @@ a) tenue du contrôle des personnels;
 b) gestion administrative du matériel;
 c) gestion administrative des ouvrages de protection;
 d) secrétariat de l’organisation régionale ou communale de protection civile.
-3 Son cahier des charges est annexé à la « Planification générale de la protection civile » de l’organisation de
-protection civile.
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
 
 rsGE G 2 05.01: Règlement d’exécution de la loi d’application des dispositions fédérales ...
+3 Son cahier des charges est annexé à la « Planification générale de la protection civile » de l’organisation de
+
+protection civile.
 
 Chapitre III
 
@@ -209,14 +209,15 @@ d’experts.
 2 Il est présidé par l’un des représentants de l’office cantonal(4).
 3 L’office cantonal(4) assure le secrétariat.
 Art. 20
+
 Rôle
-1 Le groupe technique formule à l’intention du département des propositions en matière de matériel cantonal
-standardisé.
-silgeneve, 3
+Source SILGENEVE PUBLIC, 3
 
 rsGE G 2 05.01: Règlement d’exécution de la loi d’application des dispositions fédérales ...
-2 Il émet également des avis sur les propositions qui lui sont adressées.
+1 Le groupe technique formule à l’intention du département des propositions en matière de matériel cantonal
 
+standardisé.
+2 Il émet également des avis sur les propositions qui lui sont adressées.
 Art. 21
 Acquisition et répartition du matériel standardisé
 L’office cantonal(4) assure l’acquisition du matériel cantonal standardisé et de pièces détachées. Il en assure la
@@ -277,12 +278,12 @@ Art. 31
 Contrôle
 1 Les personnes chargées du contrôle des mesures prescrites sont autorisées à pénétrer dans les bâtiments et
 locaux concernés.
-2 Tout premier contrôle est gratuit. Un émolument de 150 francs à 300 francs sera perçu pour tout contrôle
-supplémentaire effectué par l’office cantonal(4) et rendu nécessaire par suite d’une carence du propriétaire.
-silgeneve, 4
+Source SILGENEVE PUBLIC, 4
 
 rsGE G 2 05.01: Règlement d’exécution de la loi d’application des dispositions fédérales ...
+2 Tout premier contrôle est gratuit. Un émolument de 150 francs à 300 francs sera perçu pour tout contrôle
 
+supplémentaire effectué par l’office cantonal(4) et rendu nécessaire par suite d’une carence du propriétaire.
 Art. 32
 Désaffectation
 L’office cantonal(4) statue sur les demandes de désaffectation d’abris privés et publics.
@@ -348,8 +349,6 @@ G 2 05.01 R d’exécution de la loi
 d’application des dispositions
 fédérales en matière de
 protection civile
-Modifications :
-1. n.t. : rectification selon 7C/1, B 2 05 (1)
 
 Date
 d'adoption
@@ -361,12 +360,11 @@ vigueur
 
 03.09.2009
 
-18.05.2010
-
-18.05.2010
-silgeneve, 5
+Source SILGENEVE PUBLIC, 5
 
 rsGE G 2 05.01: Règlement d’exécution de la loi d’application des dispositions fédérales ...
+Modifications :
+1. n.t. : rectification selon 7C/1, B 2 05 (1)
 2. n.t. : rectification selon 7C/1, B 2 05 (1)
 3. n.t. : rectification selon 7C/1, B 2 05 (1)
 4. n.t. : rectification selon 7C/1, B 2 05 (1,
@@ -377,11 +375,14 @@ rsGE G 2 05.01: Règlement d’exécution de la loi d’application des disposit
 5. n.t. : rectification selon 7C/1, B 2 05 (1)
 6. n.t. : rectification selon 7C/1, B 2 05 (1)
 7. n.t. : rectification selon 7C/1, B 2 05 (1)
+8. n.t. : rectification selon 7C/1, B 2 05 (1)
 
+18.05.2010
 31.08.2010
 03.09.2012
 04.03.2013
 
+18.05.2010
 31.08.2010
 03.09.2012
 04.03.2013
@@ -389,9 +390,11 @@ rsGE G 2 05.01: Règlement d’exécution de la loi d’application des disposit
 15.05.2014
 04.09.2018
 14.05.2019
+31.08.2021
 
 15.05.2014
 04.09.2018
 14.05.2019
+31.08.2021
 
-silgeneve, 6
+Source SILGENEVE PUBLIC, 6
