@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "F 2 12.09"
 title: "Règlement de l'établissement de détention administrative de Favra"
 lang: "fr"
-version: "2019-05-14"
-source: "https://www.lexfind.ch/tolv/201432/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/218539/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32035"
 format: "pdf"
 ---
 
 rsGE F 2 12.09: Règlement de l'établissement de détention administrative de Favra (RFavra)
 
-Texte en vigueur
-Dernières modifications au 14 mai 2019
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 31 août 2021
 
 Règlement de l'établissement de
 détention administrative de Favra
@@ -66,18 +67,18 @@ Régime de détention
 la protection de la personne détenue ou celle d'un tiers, ou comme sanction disciplinaire.
 
 Chapitre II
+Art. 4
 
 Régime de détention
 
-Art. 4
 Placement, transfert et mise en liberté
-1 Nul ne peut être placé dans l'établissement s'il ne fait pas l'objet d'un ordre de placement écrit et signé, délivré
-par l'autorité cantonale compétente.
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE F 2 12.09: Règlement de l'établissement de détention administrative de Favra (RFavra)
-2 Tout transfert, toute mise à disposition de la police, par exemple en vue du refoulement, ou toute remise en
+1 Nul ne peut être placé dans l'établissement s'il ne fait pas l'objet d'un ordre de placement écrit et signé, délivré
 
+par l'autorité cantonale compétente.
+2 Tout transfert, toute mise à disposition de la police, par exemple en vue du refoulement, ou toute remise en
 liberté doit faire l'objet d'un ordre écrit et signé.
 3 Seules les autorités expressément désignées par les législations cantonales sont autorisées à placer des
 étrangers en détention administrative dans l'établissement.
@@ -130,19 +131,19 @@ Dénonciation et pétition
 En général
 1 En tout temps, la personne détenue peut adresser, sous pli fermé, une dénonciation ou une pétition au
 directeur de l'établissement, à l'autorité de placement, au directeur général de l'office cantonal de la détention,
-au chef du département de la sécurité, de l’emploi et de la santé(2) ou encore à la Conférence. L'autorité saisie
-est compétente pour connaître de la dénonciation ou de la pétition, sous réserve des alinéas 2 et 4.
+au chef du département de la sécurité, de la population et de la santé(3) ou encore à la Conférence. L'autorité
+saisie est compétente pour connaître de la dénonciation ou de la pétition, sous réserve des alinéas 2 et 4.
 Contre le directeur de l'établissement
 2 Le directeur général de l'office cantonal de la détention est compétent pour connaître d'une dénonciation ou
 d'une pétition à l'encontre du directeur de l'établissement.
-3 A réception de la dénonciation ou de la pétition, le directeur de l'établissement a 20 jours pour formuler ses
-observations et produire toute pièce en rapport avec les faits dénoncés.
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
 
 rsGE F 2 12.09: Règlement de l'établissement de détention administrative de Favra (RFavra)
+3 A réception de la dénonciation ou de la pétition, le directeur de l'établissement a 20 jours pour formuler ses
+
+observations et produire toute pièce en rapport avec les faits dénoncés.
 Contre le personnel
 4 Le directeur de l'établissement est compétent pour connaître d'une dénonciation ou d'une pétition à l'encontre
-
 du personnel affecté à l'établissement.
 Procédure de traitement
 5 L'autorité compétente établit les faits dans la mesure du nécessaire.
@@ -200,13 +201,14 @@ Effets et objets personnels
 ou qui lui permettent de s’occuper.
 2 Ces effets personnels et objets sont inventoriés. Ils doivent être compatibles avec un contrôle adéquat de
 l’ordre de la cellule et avec le but de la détention.
-3 Par mesure d’hygiène, les objets et les marchandises périssables peuvent être détruits et consignés à
-l’inventaire; la personne détenue en est informée préalablement.
-silgeneve, 3
+Source SILGENEVE PUBLIC, 3
 
 rsGE F 2 12.09: Règlement de l'établissement de détention administrative de Favra (RFavra)
-4 La direction de l’établissement peut confisquer les objets dangereux, notamment ceux qui peuvent servir à
+3 Par
 
+mesure d’hygiène, les objets et les marchandises périssables peuvent être détruits et consignés à
+l’inventaire; la personne détenue en est informée préalablement.
+4 La direction de l’établissement peut confisquer les objets dangereux, notamment ceux qui peuvent servir à
 une évasion et ceux qui sont de nature à perturber sérieusement l'ordre intérieur et la sécurité des personnes.
 Art. 17
 Usage de la cellule
@@ -267,12 +269,12 @@ Soins dentaires
 par l’établissement. Les dispositions de l’article 20, alinéa 4, sont applicables par analogie.
 2 Seuls les soins dentaires indispensables et urgents sont dispensés, c’est-à-dire ceux qui suppriment la douleur
 et conservent l’activité masticatoire.
-Art. 22
-
-Dossier de santé
-silgeneve, 4
+Source SILGENEVE PUBLIC, 4
 
 rsGE F 2 12.09: Règlement de l'établissement de détention administrative de Favra (RFavra)
+
+Art. 22
+Dossier de santé
 Les données concernant la santé de chaque personne détenue sont réunies dans un dossier géré par l’équipe
 médicale, en collaboration avec les professionnels de la santé concernés.
 Art. 23
@@ -335,16 +337,16 @@ conditions qu’elle fixe, des occupations rémunérées et des activités diver
 prévue à l'article 15.
 4 Les personnes détenues ont l'obligation d'utiliser avec soin les vêtements de travail, de même que les outils,
 les machines et le matériel qui leur sont confiés, et d'éviter tout dommage.
+
+Source SILGENEVE PUBLIC, 5
+
+rsGE F 2 12.09: Règlement de l'établissement de détention administrative de Favra (RFavra)
 Art. 30
 Promenades et exercices physiques
 1 La personne détenue a droit à au moins une heure de promenade par jour, dès le premier jour de la détention.
-silgeneve, 5
-
-rsGE F 2 12.09: Règlement de l'établissement de détention administrative de Favra (RFavra)
 2 Dans la mesure du possible, la direction de l’établissement favorise un accès plus étendu à la promenade.
 3 Les personnes détenues peuvent se livrer à des exercices physiques à l'intérieur et à l'extérieur du bâtiment.
 4 La possibilité est donnée de s'adonner au sport et d'avoir ainsi accès à la salle de gymnastique. Les conditions
-
 d'utilisation sont fixées par la direction de l’établissement.
 Art. 31
 Correspondance
@@ -398,15 +400,14 @@ l’établissement.
 2 Les représentants d'œuvres d'entraide et d'organisations de défense des droits de l'homme bénéficient des
 mêmes facilités, sur la base d'une liste nominative adoptée par la direction générale de l’office cantonal de la
 détention.
-Art. 37
-
-Cadeaux et versements en espèces
-silgeneve, 6
+Source SILGENEVE PUBLIC, 6
 
 rsGE F 2 12.09: Règlement de l'établissement de détention administrative de Favra (RFavra)
+
+Art. 37
+Cadeaux et versements en espèces
 1 Les cadeaux en espèces destinés aux personnes détenues doivent être remis au personnel contre quittance.
 2 Le 20% des cadeaux et versements en espèces est crédité sur le compte bloqué de la personne détenue
-
 bénéficiaire et le solde de 80% porté sur son compte libre.
 Art. 38
 Dons en nature
@@ -463,13 +464,13 @@ Assistance spirituelle
 1 Toute personne détenue peut, sur demande et dans la mesure du possible, s'entretenir avec un ministre de
 sa religion, librement et sans témoin.
 2 Des aumôniers des Eglises reconnues par l'Etat ainsi qu'un imam visitent régulièrement l'établissement.
-3 A sa demande, la personne détenue peut, dans la mesure du possible, recevoir la visite d'un représentant
-d'une autre confession que la sienne.
-silgeneve, 7
+Source SILGENEVE PUBLIC, 7
 
 rsGE F 2 12.09: Règlement de l'établissement de détention administrative de Favra (RFavra)
-4 Les représentants mentionnés aux alinéas 1 à 3 doivent être reconnus par les autorités confessionnelles ou
+3 A sa demande, la personne détenue peut, dans la mesure du possible, recevoir la visite d'un représentant
 
+d'une autre confession que la sienne.
+4 Les représentants mentionnés aux alinéas 1 à 3 doivent être reconnus par les autorités confessionnelles ou
 religieuses compétentes.
 5 La direction de l’établissement fixe les conditions de temps et de lieu de ces visites, qui peuvent être limitées
 ou suspendues pour des raisons de sécurité.
@@ -532,8 +533,7 @@ Art. 47
 
 Sanctions disciplinaires
 Compétence
-
-silgeneve, 8
+Source SILGENEVE PUBLIC, 8
 
 rsGE F 2 12.09: Règlement de l'établissement de détention administrative de Favra (RFavra)
 1 Si une personne détenue enfreint le présent règlement, le directeur de l’établissement, ou son suppléant en
@@ -596,6 +596,8 @@ Modifications :
 (11/1)
 2. n.t. : rectification selon 7C/1, B 2 05
 (11/1)
+3. n.t. : rectification selon 7C/1, B 2 05
+(11/1)
 
 Date
 d'adoption
@@ -615,4 +617,8 @@ vigueur
 
 14.05.2019
 
-silgeneve, 9
+31.08.2021
+
+31.08.2021
+
+Source SILGENEVE PUBLIC, 9
