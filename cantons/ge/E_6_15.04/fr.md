@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "E 6 15.04"
 title: "Règlement sur l’exercice de la profession d’huissier judiciaire"
 lang: "fr"
-version: "2019-05-14"
-source: "https://www.lexfind.ch/tolv/201389/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/218496/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31416"
 format: "pdf"
 ---
 
 rsGE E 6 15.04: Règlement sur l’exercice de la profession d’huissier judiciaire (RHJ)
 
-Texte en vigueur
-Dernières modifications au 14 mai 2019
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 31 août 2021
 
 Règlement sur l’exercice de la
 profession d’huissier judiciaire
@@ -35,8 +36,8 @@ Art. 1(1)
 Nombre
 Les huissiers judiciaires sont au nombre de 9.
 Art. 1A(13) Compétence
-Le département de la sécurité, de l’emploi et de la santé (18) (ci-après : département) est l’autorité compétente
-pour appliquer la loi et le présent règlement.
+Le département de la sécurité, de la population et de la santé (19) (ci-après : département) est l’autorité
+compétente pour appliquer la loi et le présent règlement.
 Art. 2(8)
 Vacance
 En cas de vacance, une inscription est ouverte pendant 15 jours au moins, au département; elle est annoncée
@@ -70,12 +71,13 @@ Nature de l’examen
 2 N’est pas admis à subir les épreuves orales le candidat qui n’a pas obtenu aux épreuves écrites une moyenne
 de 4 ou dont une épreuve a été appréciée par une note inférieure à 1.
 Art. 6
+
 Epreuves écrites
-Les épreuves écrites comprennent :
-a) une composition sur un sujet en rapport avec les connaissances que doit posséder un huissier judiciaire;
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE E 6 15.04: Règlement sur l’exercice de la profession d’huissier judiciaire (RHJ)
+Les épreuves écrites comprennent :
+a) une composition sur un sujet en rapport avec les connaissances que doit posséder un huissier judiciaire;
 b) la rédaction d’actes de poursuite.
 Art. 7
 Epreuves orales
@@ -132,12 +134,11 @@ Secret de fonction
 de mesures provisionnelles.
 2 Il leur est interdit de donner connaissance, directement ou indirectement, à la partie contre laquelle ils sont
 chargés d’instrumenter, des mesures requises contre elle avant leur exécution.
-Art. 14
-
-Légitimation
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
 
 rsGE E 6 15.04: Règlement sur l’exercice de la profession d’huissier judiciaire (RHJ)
+Art. 14
+Légitimation
 Toutes les fois qu’ils exécutent les actes de leur ministère, les huissiers doivent, sur demande, exhiber leur
 carte de légitimation avant de commencer leur mission.
 Art. 15(3) Ventes aux enchères
@@ -203,7 +204,6 @@ Modifications :
 4. n.t. : dénomination du département (3/1,
 3/3, 10/2, 11, 19/2)
 5. n. : 9A, 10/3
-6. n.t. : 17
 
 Date
 d'adoption
@@ -226,13 +226,12 @@ vigueur
 01.01.1994
 
 15.03.2000
-06.03.2002
 
 23.03.2000
-14.03.2002
-silgeneve, 3
+Source SILGENEVE PUBLIC, 3
 
 rsGE E 6 15.04: Règlement sur l’exercice de la profession d’huissier judiciaire (RHJ)
+6. n.t. : 17
 7. n.t. : rectification selon 7C/1, B 2 05 (3,
 10, 11, 19)
 8. n. : 1A, 11A;
@@ -251,9 +250,12 @@ a. : 9A
 16. n. : (d. : 10/4 >> 10/5) 10/4; n.t. : 3/2, 3/3
 17. n.t. : rectification selon 7C/1, B 2 05 (1A)
 18. n.t. : rectification selon 7C/1, B 2 05 (1A)
+19. n.t. : rectification selon 7C/1, B 2 05 (1A)
 
+06.03.2002
 28.02.2006
 
+14.03.2002
 28.02.2006
 
 18.12.2008
@@ -279,11 +281,13 @@ a. : 9A
 28.06.2017
 04.09.2018
 14.05.2019
+31.08.2021
 
 03.09.2012
 15.05.2014
 05.07.2017
 04.09.2018
 14.05.2019
+31.08.2021
 
-silgeneve, 4
+Source SILGENEVE PUBLIC, 4
