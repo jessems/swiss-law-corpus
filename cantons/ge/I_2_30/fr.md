@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "I 2 30"
 title: "Loi sur les ventes volontaires aux enchères publiques"
 lang: "fr"
-version: "2019-05-14"
-source: "https://www.lexfind.ch/tolv/201532/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/247138/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30909"
 format: "pdf"
 ---
 
 rsGE I 2 30: Loi sur les ventes volontaires aux enchères publiques (LVVE)
 
-Texte en vigueur
-Dernières modifications au 14 mai 2019
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 31 août 2021
 
 Loi sur les ventes volontaires aux
 enchères publiques
@@ -35,8 +36,8 @@ Art. 1
 Principe
 1 Toute vente volontaire aux enchères publiques d’objets mobiliers doit être faite par l’intermédiaire d’un huissier
 judiciaire, agissant en qualité d’officier public.
-2 L’huissier peut, sous sa responsabilité, se faire assister par un crieur autorisé par le département de la
-sécurité, de l'emploi et de la santé(8) (ci-après : département).
+2 L’huissier peut, sous sa responsabilité, se faire assister par un crieur autorisé par le département de
+l’économie et de l’emploi(9) (ci-après : département).
 Art. 2
 Exception
 1 Les corporations de droit public peuvent être autorisées par le département à procéder elles-mêmes aux
@@ -72,8 +73,7 @@ Publicité
 a) d’une publicité suffisante faite à différentes reprises, au moins 8 jours à l’avance, par affiches ou par
 insertion d’annonces dans les journaux, mais en tout cas une fois par la voie de la Feuille d’avis officielle;
 b) d’une exposition publique des objets à vendre, sauf dispense accordée par le département.
-
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE I 2 30: Loi sur les ventes volontaires aux enchères publiques (LVVE)
 2 Toute annonce publicitaire doit faire apparaître clairement qu’il s’agit d’une vente volontaire aux enchères
@@ -138,7 +138,7 @@ conformément à la loi sur les droits d’enregistrement, du 9 octobre 1969.
 Art. 13
 
 Emoluments
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
 
 rsGE I 2 30: Loi sur les ventes volontaires aux enchères publiques (LVVE)
 1 Un tarif édicté par le Conseil d’Etat fixe les émoluments dus à l’huissier pour les prestations qu’il fournit dans
@@ -197,7 +197,7 @@ Responsabilité
 L’huissier répond à titre personnel de toute faute commise dans l’exercice de ses fonctions.
 Art. 20
 Sanctions pénales et disciplinaires(3)
-1 Les contrevenants à la présente loi sont passibles de l'amende.(3)
+1 Les contrevenants à la présente loi sont passibles de l'amende. (3)
 2 Ceux qui ont entravé ou faussé le libre jeu des enchères sont également passibles de l'amende. (3)
 3 Les sanctions disciplinaires prévues par la loi sur la profession d’huissier judiciaire, du 19 mars 2010, sont
 réservées.(5)
@@ -212,7 +212,7 @@ Le Conseil d’Etat édicte les dispositions d’application nécessaires.
 Art. 22
 
 Clause abrogatoire
-silgeneve, 3
+Source SILGENEVE PUBLIC, 3
 
 rsGE I 2 30: Loi sur les ventes volontaires aux enchères publiques (LVVE)
 Le chapitre V de la loi sur l’exercice des professions ou industries permanentes, ambulantes et temporaires et
@@ -237,6 +237,7 @@ Modifications :
 6. n.t. : rectification selon 7C/1, B 2 05 (1/2)
 7. n.t. : rectification selon 7C/1, B 2 05 (1/2)
 8. n.t. : rectification selon 7C/1, B 2 05 (1/2)
+9. n.t. : rectification selon 7C/1, B 2 05 (1/2)
 
 Date
 d'adoption
@@ -256,6 +257,7 @@ vigueur
 15.05.2014
 04.09.2018
 14.05.2019
+31.08.2021
 
 25.06.1994
 30.05.2006
@@ -265,5 +267,6 @@ vigueur
 15.05.2014
 04.09.2018
 14.05.2019
+31.08.2021
 
-silgeneve, 4
+Source SILGENEVE PUBLIC, 4
