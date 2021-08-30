@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "F 4 15.01"
 title: "Règlement sur les caisses de secours et primes d’ancienneté des sapeurs-pompiers des trois arrondissements ruraux du canton de Genève : lac et Arve, Arve et Rhône, Rhône et lac"
 lang: "fr"
-version: "2019-05-14"
-source: "https://www.lexfind.ch/tolv/201453/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/218560/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30916"
 format: "pdf"
 ---
 
 rsGE F 4 15.01: Règlement sur les caisses de secours et primes d’ancienneté des sapeurs-pompiers ...
 
-Texte en vigueur
-Dernières modifications au 14 mai 2019
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 31 août 2021
 
 Règlement sur les caisses de
 secours et primes d’ancienneté
@@ -66,12 +67,12 @@ d) à tout sapeur, sous-officier et officier sapeur-pompier ayant accompli 10 an
 Cette prime est unique et son montant ne doit pas être supérieur à 20% de celle qui est versée sous lettre
 a.
 2 L’assemblée générale des comités fixe le montant des diverses prestations annuelles. (1)
-Art. 6(2)
-
-De l’obligation de service
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE F 4 15.01: Règlement sur les caisses de secours et primes d’ancienneté des sapeurs-pompiers ...
+
+Art. 6(2)
+De l’obligation de service
 Pour bénéficier des primes prévues à l’article 5, alinéa 1, lettres a, c et d, l’ayant droit ne peut quitter, sauf cas
 de force majeure (maladie, invalidité) le service actif avant l’âge minimum de 50 ans, alors même qu’il a déjà
 accompli 25 ans de service.
@@ -95,8 +96,7 @@ l’organisation et l’intervention des sapeurs-pompiers, du 25 janvier 1990).(
 Art. 10
 Administration
 1 Les caisses de secours et primes d'ancienneté des sapeurs-pompiers des trois arrondissements ruraux sont
-placées sous la surveillance et le contrôle du département de la sécurité, de l’emploi et de la santé(18) (ci-après :
-département).(12)
+placées sous la surveillance et le contrôle du département de la sécurité, de la population et de la santé(19) (ciaprès : département).(12)
 2 Elles sont chacune administrées par un comité ayant à sa tête un bureau de 4 membres, soit : un président,
 un vice-président, un trésorier et un secrétaire. Les comités comprennent un délégué de chaque compagnie (2
 pour les corps de plus de 50 hommes). Les membres des comités sont élus pour 5 ans et sont rééligibles.
@@ -127,13 +127,13 @@ la demande d’au moins 3 délégués, remise au président 5 jours avant l’as
 6 Les convocations des comités sont faites 8 jours à l’avance par cartes ou lettres.
 7 Les membres des comités touchent une indemnité de présence aux assemblées et réunions des bureaux.
 Art. 12
+
 Obligation des compagnies
-Chaque compagnie a l’obligation de se faire représenter aux assemblées. Son mandataire possédant la
-signature de la compagnie a plein pouvoir.
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
 
 rsGE F 4 15.01: Règlement sur les caisses de secours et primes d’ancienneté des sapeurs-pompiers ...
-
+Chaque compagnie a l’obligation de se faire représenter aux assemblées. Son mandataire possédant la
+signature de la compagnie a plein pouvoir.
 Art. 13
 Réciprocité
 Les sapeurs-pompiers permutant d’une compagnie d’un arrondissement dans celle d’un autre arrondissement,
@@ -191,9 +191,6 @@ Modifications :
 4. n.t. : 9
 5. n.t. : dénomination du département
 (10/1)
-6. n. : (d. : 10/3-4 >> 10/5-6) 10/3-4, 10A;
-n.t. : 3, 10/1
-7. n.t. : 10/1, 10A/2; a. : 10A/4
 
 Date
 d'adoption
@@ -219,16 +216,12 @@ vigueur
 06.09.1990
 01.01.1994
 
-14.05.1997
-
-22.05.1997
-
-22.05.2002
-
-30.05.2002
-silgeneve, 3
+Source SILGENEVE PUBLIC, 3
 
 rsGE F 4 15.01: Règlement sur les caisses de secours et primes d’ancienneté des sapeurs-pompiers ...
+6. n. : (d. : 10/3-4 >> 10/5-6) 10/3-4, 10A;
+n.t. : 3, 10/1
+7. n.t. : 10/1, 10A/2; a. : 10A/4
 8. n.t. : 10/5
 9. n.t. : rectification selon 7C/1, B 2 05 (10)
 10. n.t. : 17
@@ -244,7 +237,14 @@ rsGE F 4 15.01: Règlement sur les caisses de secours et primes d’ancienneté 
 (10/1)
 18. n.t. : rectification selon 7C/1, B 2 05
 (10/1)
+19. n.t. : rectification selon 7C/1, B 2 05
+(10/1)
 
+14.05.1997
+
+22.05.1997
+
+22.05.2002
 25.08.2004
 30.05.2006
 22.07.2009
@@ -252,6 +252,7 @@ rsGE F 4 15.01: Règlement sur les caisses de secours et primes d’ancienneté 
 29.06.2011
 03.09.2012
 
+30.05.2002
 02.09.2004
 30.05.2006
 30.07.2009
@@ -275,4 +276,8 @@ rsGE F 4 15.01: Règlement sur les caisses de secours et primes d’ancienneté 
 
 14.05.2019
 
-silgeneve, 4
+31.08.2021
+
+31.08.2021
+
+Source SILGENEVE PUBLIC, 4
