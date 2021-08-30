@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "L 5 05.08"
 title: "Règlement concernant les ascenseurs et monte-charges"
 lang: "fr"
-version: "2019-05-14"
-source: "https://www.lexfind.ch/tolv/201802/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/218890/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31261"
 format: "pdf"
 ---
 
 rsGE L 5 05.08: Règlement concernant les ascenseurs et monte-charges(3) (RAsc)
 
-Texte en vigueur
-Dernières modifications au 14 mai 2019
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 31 août 2021
 
 Règlement concernant les
 ascenseurs et monte-charges
@@ -54,7 +55,7 @@ du 14 avril 1988, et de son règlement d'application, du 27 février 1978, sont 
 Art. 4(6)
 Requête en autorisation d'installer
 Aucun équipement au sens de l'article 2 ne peut être installé ou transformé sans une autorisation du
-département de la sécurité, de l’emploi et de la santé(14) (ci-après : département).
+département de la sécurité, de la population et de la santé(15) (ci-après : département).
 Art. 5
 Pièces à fournir
 Les demandes d’autorisation d'installer doivent être adressées au département, accompagnées des pièces
@@ -69,15 +70,15 @@ Autorisation d'installer
 est motivé. Aucun travail, sauf le gros œuvre, ne doit être commencé avant que l’autorisation d'installer ait été
 délivrée.
 Conditions d’autorisation
-2 L'autorisation est délivrée sauf si le projet nuit à la valeur historique d'un ascenseur ou si l'installation projetée
-n'est pas adaptée aux caractéristiques du bâtiment, notamment pour une utilisation par les sapeurs-pompiers
-ou par les personnes à mobilité réduite.(11)
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE L 5 05.08: Règlement concernant les ascenseurs et monte-charges(3) (RAsc)
+2 L'autorisation est délivrée sauf si le projet nuit à la valeur historique d'un ascenseur ou si l'installation projetée
+
+n'est pas adaptée aux caractéristiques du bâtiment, notamment pour une utilisation par les sapeurs-pompiers
+ou par les personnes à mobilité réduite.(11)
 Autorisation périmée
 3 L’autorisation d'installer est périmée si, dans le délai de 2 ans, les travaux d’installation n’ont pas commencé;
-
 sur demande motivée, présentée un mois avant son échéance, le département peut en prolonger la validité
 d’une année.
 Art. 7(11)
@@ -137,15 +138,13 @@ Les propriétaires d'ascenseurs et monte-charges(3) existant au moment de l'entr
 règlement sont tenus de faire modifier, adapter ou remplacer leurs installations de manière à garder un niveau
 de sécurité optimal lorsque :
 a) par sa vétusté, une installation n'offre plus la sécurité requise;
-b) un accident est dû au fait que l'installation ne répond pas aux exigences en vigueur en matière de sécurité.
-Art. 15
-
-Assainissement
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
 
 rsGE L 5 05.08: Règlement concernant les ascenseurs et monte-charges(3) (RAsc)
+b) un accident est dû au fait que l'installation ne répond pas aux exigences en vigueur en matière de sécurité.
+Art. 15
+Assainissement
 1 Les vitrages des regards des portes palières d'ascenseurs et monte-charges(3) dont les dimensions ne sont
-
 pas conformes à la norme SIA 370/10, édition 1979, doivent être remplacés par un matériau garantissant une
 sécurité optimale.
 2 Les ascenseurs à faces lisses doivent être équipés de portes de cabine.
@@ -199,12 +198,13 @@ Mise hors service
 2 Le département peut mettre hors service toutes installations dangereuses, aussi longtemps que les
 transformations ou réparations nécessaires n’ont pas été exécutées.
 Renseignements
-3 Les intéressés, propriétaires, mandataires et locataires sont tenus de laisser procéder aux contrôles et essais
-spécifiés à l’alinéa 1. Ils doivent accorder toutes facilités aux fonctionnaires chargés de l’application du présent
-règlement pour l’exercice de leur mandat et leur fournir les renseignements dont ils peuvent avoir besoin.
-silgeneve, 3
+Source SILGENEVE PUBLIC, 3
 
 rsGE L 5 05.08: Règlement concernant les ascenseurs et monte-charges(3) (RAsc)
+3 Les intéressés, propriétaires, mandataires et locataires sont tenus de laisser procéder aux contrôles et essais
+
+spécifiés à l’alinéa 1. Ils doivent accorder toutes facilités aux fonctionnaires chargés de l’application du présent
+règlement pour l’exercice de leur mandat et leur fournir les renseignements dont ils peuvent avoir besoin.
 Art. 19
 Accident
 1 En cas d’accident, le propriétaire et son mandataire sont tenus d’avertir immédiatement le département et la
@@ -253,6 +253,7 @@ a. : 7
 12. n.t. : rectification selon 7C/1, B 2 05 (4)
 13. n.t. : rectification selon 7C/1, B 2 05 (4)
 14. n.t. : rectification selon 7C/1, B 2 05 (4)
+15. n.t. : rectification selon 7C/1, B 2 05 (4)
 
 Date
 d'adoption
@@ -293,9 +294,11 @@ vigueur
 04.09.2018
 18.02.2019
 14.05.2019
+31.08.2021
 
 04.09.2018
 18.02.2019
 14.05.2019
+31.08.2021
 
-silgeneve, 4
+Source SILGENEVE PUBLIC, 4
