@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "E 6 05.01"
 title: "Règlement d’exécution de la loi sur le notariat"
 lang: "fr"
-version: "2019-02-18"
-source: "https://www.lexfind.ch/tolv/201384/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/218491/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30929"
 format: "pdf"
 ---
 
 rsGE E 6 05.01: Règlement d’exécution de la loi sur le notariat (RNot)
 
-Texte en vigueur
-Dernières modifications au 18 février 2019
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 31 août 2021
 
 Règlement d’exécution de la loi
 sur le notariat
@@ -33,10 +34,9 @@ Dispositions générales
 
 (9)
 
-Art. 1(13)
-Compétence
-1 Le département de la sécurité, de l’emploi et de la santé (22) (ci-après : département) est l’autorité compétente
-pour appliquer la loi et le présent règlement.
+Art. 1(13) Compétence
+1 Le département de la sécurité, de la population et de la santé (23) (ci-après : département) est l’autorité
+compétente pour appliquer la loi et le présent règlement.
 2 Le département tient à jour les données relatives aux notaires du canton figurant dans le registre suisse des
 personnes habilitées à dresser des actes authentiques, conformément à l'ordonnance fédérale sur l'acte
 authentique électronique, du 23 septembre 2011.(15)
@@ -73,15 +73,15 @@ L'expédition peut être délivrée sous forme matérialisée (papier) ou élect
 doit recourir à une signature électronique qualifiée au sens de la loi fédérale sur les services de certification
 dans le domaine de la signature électronique, du 19 décembre 2003.
 Art. 3(15)
+
 Sceau
-1 Le notaire dispose d’un sceau portant ses nom et qualité, ainsi que les armes de la République et canton de
-Genève.
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE E 6 05.01: Règlement d’exécution de la loi sur le notariat (RNot)
-2 Le sceau peut également revêtir une forme électronique. Il consiste alors
+1 Le notaire dispose d’un sceau portant ses nom et qualité, ainsi que les armes de la République et canton de
 
-en une signature électronique
+Genève.
+2 Le sceau peut également revêtir une forme électronique. Il consiste alors en une signature électronique
 qualifiée (au sens de la loi fédérale sur les services de certification dans le domaine de la signature électronique,
 du 19 décembre 2003) assortie d'une représentation graphique portant les mêmes indications que celles
 figurant à l'alinéa 1.
@@ -102,8 +102,7 @@ certification de conformité à sa signature électronique qualifiée au sens de
 certification dans le domaine de la signature électronique, du 19 décembre 2003.
 Art. 3C(15) Modalités de la conservation des minutes
 Le notaire conserve avec ordre et soin les minutes de ses actes.
-Art. 4(18)
-Remplacement d’un notaire
+Art. 4(18) Remplacement d’un notaire
 Dans le cas prévu à l'article 29 de la loi, il est dressé en 2 exemplaires un état sommaire des pièces transmises.
 Le notaire en prend charge par une déclaration mise au pied de cet état, dont il garde un des exemplaires et
 dont l'autre est déposé au département.
@@ -112,8 +111,7 @@ Chapitre II
 
 Stage
 
-Art. 5(17)
-Certificat
+Art. 5(17) Certificat
 Peut demander un certificat officiel de stage le candidat qui s’est fait inscrire au début de son stage sur un
 registre tenu par le département et qui justifie de l’accomplissement de ses obligations par des attestations qui
 lui sont délivrées tant par le ou les notaires dans les études desquels le stage s’est accompli que par le directeur
@@ -126,10 +124,10 @@ a) être citoyen suisse;
 b) être domicilié en Suisse;
 c) avoir l’exercice des droits civils;
 d) être âgé de 20 ans révolus;
-e) être titulaire d'une maîtrise universitaire en droit délivrée par une université suisse;(7)
+e) être titulaire d'une maîtrise universitaire en droit délivrée par une université suisse; (7)
 f) ne pas faire l’objet d’un jugement de faillite ou d’un acte de défaut de biens;
 g) n’avoir pas fait l’objet d’une condamnation à une peine privative de liberté en raison de faits contraires à
-la probité et à l’honneur, sauf si la condamnation a été radiée du casier judiciaire. (4)
+la probité et à l’honneur, sauf si la condamnation a été radiée du casier judiciaire.(4)
 2 Le stagiaire doit consacrer tout son temps à l’étude où il travaille et aux administrations dans lesquelles il
 effectue les périodes de stage prévues par la loi; il ne peut avoir une autre occupation permanente.
 
@@ -139,25 +137,23 @@ Chapitre III
 
 Examen
 
-Art. 7(21)
-Admission
+Art. 7(21) Admission
 1 Ne peut être admis à subir l'examen prévu à l'article 41 de la loi que le candidat au bénéfice du certificat officiel
 de stage, délivré par le département et justifiant que le candidat satisfait aux conditions de l'article 6.
-2 Une session d’examen est organisée entre le 1er mars et le 31 mai de chaque année, à condition que 2
+2 Une session d’examen est organisée entre le 1 er mars et le 31 mai de chaque année, à condition que 2
 candidats au moins le demandent.
-3 Un émolument de 800 francs doit être versé au département, préalablement à chaque session d’examen.
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
 
 rsGE E 6 05.01: Règlement d’exécution de la loi sur le notariat (RNot)
-Art. 8(21)
-Nature de l'examen
+3 Un émolument de 800 francs doit être versé au département, préalablement à chaque session d’examen.
+
+Art. 8(21) Nature de l'examen
 1 L'examen est de nature professionnelle. Il comprend l’épreuve de droit notarial et des épreuves orales et
 écrites portant sur les connaissances juridiques et pratiques des candidats.
 2 L'examen se déroule à huis clos.
 3 L’épreuve de droit notarial de même que les épreuves orales font l’objet d’un enregistrement sonore, à des
 fins de preuve quant au déroulement des épreuves, dans la mesure où le candidat ne s’y oppose pas.
-Art. 9(21)
-Modalités et notation
+Art. 9(21) Modalités et notation
 1 Les modalités de l'examen sont fixées par la commission d'examens (ci-après : la commission) sous la forme
 d'une directive et les candidats en sont informés.
 2 Pour chaque épreuve, la note maximale est 6.
@@ -204,8 +200,7 @@ Nomination des notaires
 Art. 14(9) Choix des notaires et délivrance du brevet
 1 Nul n'a un droit acquis à obtenir l'ouverture d'une inscription en vue de la nomination aux fonctions de notaire;
 aucun candidat, même s'il a subi l'examen avec succès, ne peut exiger sa nomination.
-
-silgeneve, 3
+Source SILGENEVE PUBLIC, 3
 
 rsGE E 6 05.01: Règlement d’exécution de la loi sur le notariat (RNot)
 2 Le département est seul compétent pour examiner les requêtes en ce sens; s'il estime que les conditions
@@ -229,7 +224,7 @@ a) déposer à la caisse de l’Etat un montant en espèces de 500 000 francs ou
 b) fournir, pour le montant minimum de 500 000 francs, une garantie accordée par une institution assujettie
 à la loi fédérale sur les banques et les caisses d’épargne, du 8 novembre 1934;
 c) présenter un contrat d’assurance de sa responsabilité civile conclu à concurrence de 2 000 000 de francs
-au minimum auprès d’une institution d’assurance soumise à la surveillance fédérale. (2)
+au minimum auprès d’une institution d’assurance soumise à la surveillance fédérale.(2)
 3 La valeur des titres déposés est appréciée par le département dont la décision est définitive.
 4 La banque ou l’institution d’assurance doit prendre l’engagement d’aviser le département, moyennant un
 préavis de 3 mois, de toute révocation ou dénonciation de la garantie ou de l’assurance.
@@ -277,7 +272,7 @@ registre du stage.
 aux examens.
 Modification du 27 août 2008
 3 Les dispositions du chapitre III s'appliquent, dès leur entrée en vigueur, à tous les candidats. (8)
-silgeneve, 4
+Source SILGENEVE PUBLIC, 4
 
 rsGE E 6 05.01: Règlement d’exécution de la loi sur le notariat (RNot)
 Modification du 29 mars 2017
@@ -330,6 +325,7 @@ n.t. : chap. III, 7, 8, 9, 10, 12/1, 12/2a, 13,
 13A
 22. n.t. : rectification selon 7C/1, B 2 05 (1/1,
 5)
+23. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 
 Date
 d'adoption
@@ -405,4 +401,8 @@ vigueur
 
 18.02.2019
 
-silgeneve, 5
+31.08.2021
+
+31.08.2021
+
+Source SILGENEVE PUBLIC, 5
