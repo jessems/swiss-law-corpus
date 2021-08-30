@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "F 1 25"
 title: "Loi sur les renseignements et les dossiers de police et la délivrance des certificats de bonne vie et mœurs"
 lang: "fr"
-version: "2019-09-03"
-source: "https://www.lexfind.ch/tolv/201409/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/220709/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30984"
 format: "pdf"
 ---
 
-rsGE F 1 25: Loi sur les renseignements et les dossiers de police et la délivrance ...
+rsGE F 1 25: Loi sur les renseignements et les dossiers de police et la délivrance des certificats ...
 
-Texte en vigueur
-Dernières modifications au 3 septembre 2019
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 31 août 2021
 
 Loi sur les renseignements et les
 dossiers de police et la
@@ -49,28 +50,27 @@ renseignements, indiquant notamment les suites judiciaires qui leur ont le cas �
 Art. 1A(2) Secret
 Les dossiers de police sont rigoureusement secrets. Aucun renseignement contenu dans les dossiers ou
 fichiers de police ne peut être communiqué à des tiers, à l’exception des autorités désignées par les articles 2,
-4 et 6 (art. 320 du code pénal).
+4 et 6 (art. 320 du code pénal suisse, du 21 décembre 1937).
 Art. 1B(14)
 Art. 2
 Consultation des dossiers
 1 Les dossiers de police ne peuvent être remis en communication qu’aux policiers (30), qui doivent les consulter
 sur place, c’est-à-dire dans les locaux de la police judiciaire, au conseiller d’Etat chargé du département de la
-sécurité, de l’emploi et de la santé(35), au secrétaire général et aux secrétaires adjoints de ce département. (14)
+sécurité, de la population et de la santé(37), au secrétaire général et aux secrétaires adjoints de ce département.(14)
 2 Ils peuvent aussi être communiqués au Ministère public, au juge du Tribunal des mineurs ainsi qu’au président
-de la chambre pénale de recours de la Cour de justice dans le cas prévu à l’article 3C. (18)
-3 Le département de la sécurité, de l’emploi et de la santé (35), sur préavis du commandant(30) de la police, statue
-sur toute demande de consultation du dossier provenant du Département fédéral de justice et police ainsi que
-d’autorités de police ou judiciaires pénales d’autres cantons ou d’un Etat étranger.
+de la chambre pénale de recours de la Cour de justice dans le cas prévu à l’article 3C.(18)
+3 Le département de la sécurité, de la population et de la santé (37), sur préavis du commandant(30) de la police,
+statue sur toute demande de consultation du dossier provenant du Département fédéral de justice et police
+ainsi que d’autorités de police ou judiciaires pénales d’autres cantons ou d’un Etat étranger.
 Art. 3
 Formalités
 1 Toute demande de consultation ou de communication d’un dossier doit être faite par écrit. Quiconque reçoit
 un dossier en communication est tenu de signer un récépissé, qui tient lieu de fiche de contrôle.
 2 Aucun dossier ne quitte les locaux de la sûreté sans avoir été inventorié.
 Art. 3A(14) Droits de la personne concernée
+Source SILGENEVE PUBLIC, 1
 
-silgeneve, 1
-
-rsGE F 1 25: Loi sur les renseignements et les dossiers de police et la délivrance ...
+rsGE F 1 25: Loi sur les renseignements et les dossiers de police et la délivrance des certificats ...
 1 A l’égard des données personnelles la concernant qui sont contenues dans les dossiers et fichiers de police,
 
 toute personne a le droit d’accès et les autres prétentions prévus par la loi sur l’information du public, l’accès
@@ -88,12 +88,12 @@ requérant en personne ou par son avocat, et être adressée par écrit au comma
 2 Le commandant(30) de la police peut consulter le préposé cantonal à la protection des données et à la
 transparence.
 3 Il statue sur la requête par voie de décision, qu’il notifie au requérant ou le cas échéant à son avocat.
-4 S’il fait droit à une requête autre qu’une demande d’accès, le commandant(30) de la police communique sa
+4 S’il fait droit à une requête autre qu’une demande d’accès, le commandant (30) de la police communique sa
 décision, une fois devenue définitive, aux autorités et organes auxquels les données considérées avaient le cas
 échéant été communiquées par ses services en application de l’article 2, alinéa 2, ainsi que des articles 4 et 6,
 à moins que le requérant n’y ait manifestement aucun intérêt légitime.
 Art. 3C(18) Recours
-1 Les décisions prises par le commandant(30) de la police en application des articles 3A et 3B peuvent être
+1 Les décisions prises par le commandant (30) de la police en application des articles 3A et 3B peuvent être
 déférées dans les 30 jours dès leur notification à la chambre administrative de la Cour de justice.
 2 La chambre administrative de la Cour de justice saisie d’un recours peut ordonner d’office ou sur requête
 l’appel en cause de tiers dont les intérêts légitimes sont susceptibles d’être affectés par la communication des
@@ -113,29 +113,30 @@ Communication des renseignements
 
 Art. 4
 Communication des renseignements
-1 Le service de police compétent en matière de renseignements (28) est autorisé à renseigner par écrit les
+1 Le service de police compétent en matière de renseignements(28) est autorisé à renseigner par écrit les
 administrations suivantes :
 a) le secrétariat général du Grand Conseil pour les recours en grâce;
 b) le secteur passeports de l'office cantonal de la population et des migrations(36) lors de perte de passeport;
 c) le service chargé des naturalisations;
-d) la direction de l’office cantonal de la population et des migrations(26);
+d) la direction de l’office cantonal de la population et des migrations (26);
 e) l’office cantonal des véhicules(34);
 f) l’office cantonal de la détention(24);
-g) l’office cantonal de la protection de la population et des affaires militaires (24) en exécution des prescriptions
+g) l’office cantonal de la protection de la population et des affaires militaires(24) en exécution des prescriptions
 légales fédérales;
 h) les services désignés par le Conseil d’Etat qui sont chargés d’effectuer les enquêtes sur les candidats à
 certaines fonctions publiques ou à certains emplois dans des institutions publiques;
 i) les communes genevoises pour les naturalisations;
 j) le Tribunal de protection de l’adulte et de l’enfant, l’office de l’enfance et de la jeunesse et le service de
-protection de l’adulte, en vue de l’application du code civil suisse, de la loi sur l’enfance et la jeunesse, du
-1er mars 2018, et de la loi sur les violences domestiques, du 16 septembre 2005; (32)
-k) les institutions visées aux articles 8 à 11 de la loi sur les violences domestiques, du 16 septembre 2005; (17)
+protection de l’adulte, en vue de l’application du code civil suisse, du 10 décembre 1907, de la loi sur
+l’enfance et la jeunesse, du 1er mars 2018, et de la loi sur les violences domestiques, du 16 septembre
+2005;(32)
+k) les institutions visées aux articles 8 à 11 de la loi sur les violences domestiques, du 16 septembre 2005;(17)
 l) le service de la consommation et des affaires vétérinaires.(20)
 2 Ne peuvent être communiquées aux autorités citées à l’alinéa 1 que les données nécessaires à l’exécution
 des tâches qui leur sont confiées par la loi.(2)
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
 
-rsGE F 1 25: Loi sur les renseignements et les dossiers de police et la délivrance ...
+rsGE F 1 25: Loi sur les renseignements et les dossiers de police et la délivrance des certificats ...
 3 La fiche de renseignements doit rester au dossier ouvert par l’administration qui a sollicité la communication
 
 de renseignements.(2)
@@ -151,7 +152,7 @@ Communication à d’autres autorités
 1 Est réservé au commandant(30) de la police et au chef de la police judiciaire(30) le droit de renseigner directement
 le Département fédéral de justice et police ainsi que les autorités de police ou judiciaires pénales d’un autre
 canton ou d’un Etat étranger.
-2 Le conseiller d’Etat chargé du département de la sécurité, de l’emploi et de la santé (35) examine toutes
+2 Le conseiller d’Etat chargé du département de la sécurité, de la population et de la santé (37) examine toutes
 demandes de renseignements provenant d’autres autorités et y donne suite si nécessaire.
 3 La transmission à l’étranger de données personnelles en vue de prévenir des infractions n’est autorisée que
 si, au vu des circonstances réelles, la commission d’un crime ou d’un délit est très probable. (2)
@@ -198,19 +199,18 @@ peuvent ne pas être retenues. Il peut en être de même des condamnations en ra
 intentionnelle;
 b) à celui dont l’honorabilité peut être déniée avec certitude en raison soit d’une ou plusieurs plaintes fondées
 concernant son comportement, soit de contraventions encourues par lui à réitérées reprises, notamment
-pour ivrognerie ou toxicomanie, ou encore s’il s’agit d’un failli inexcusable. (3)
+pour ivrognerie ou toxicomanie, ou encore s’il s’agit d’un failli inexcusable.(3)
 2 Les faits de peu d’importance ou ceux qui sont contestés et non établis ne sont pas pris en considération.
 Art. 11
 
 Délai d’attente
+Source SILGENEVE PUBLIC, 3
 
-silgeneve, 3
-
-rsGE F 1 25: Loi sur les renseignements et les dossiers de police et la délivrance ...
+rsGE F 1 25: Loi sur les renseignements et les dossiers de police et la délivrance des certificats ...
 1 Celui qui tombe sous le coup de l’article 10, alinéa 1, lettre a, peut néanmoins recevoir un certificat de bonne
 
 vie et mœurs si la moitié de la durée déterminante pour l'élimination de l'inscription en vertu de l'article 369 du
-code pénal suisse est écoulée.(11)
+code pénal suisse, du 21 décembre 1937, est écoulée.(11)
 2 Celui qui tombe sous le coup de l’article 10, alinéa 1, lettre b, peut recevoir un certificat de bonne vie et mœurs
 si dans les 2 ans qui précèdent la demande, sa conduite n’a donné lieu à aucun fait pouvant porter atteinte à
 son honorabilité.(3)
@@ -304,9 +304,9 @@ vigueur
 01.03.2002
 28.02.2006
 30.05.2006
-silgeneve, 4
+Source SILGENEVE PUBLIC, 4
 
-rsGE F 1 25: Loi sur les renseignements et les dossiers de police et la délivrance ...
+rsGE F 1 25: Loi sur les renseignements et les dossiers de police et la délivrance des certificats ...
 11. n.t. : 10/1a phr.1, 11/1, 14/1; a. : 12, 14/3
 12. n.t. : rectification selon 7C/1, B 2 05
 (4/1i)
@@ -349,6 +349,8 @@ a. : 1/5, 1/6, 1A/2, 1A/3, 1B
 2/3, 6/2)
 36. n.t. : rectification selon 7C/1, B 2 05
 (4/1b)
+37. n.t. : rectification selon 7C/1, B 2 05 (2/1,
+2/3, 6/2)
 
 17.11.2006
 20.02.2007
@@ -430,4 +432,8 @@ a. : 1/5, 1/6, 1A/2, 1A/3, 1B
 
 03.09.2019
 
-silgeneve, 5
+31.08.2021
+
+31.08.2021
+
+Source SILGENEVE PUBLIC, 5
