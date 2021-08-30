@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "J 3 05.50"
 title: "Règlement d'application de l'ordonnance fédérale sur la limitation de l'admission des fournisseurs de prestations à pratiquer à la charge de l'assurance-maladie obligatoire"
 lang: "fr"
-version: "2019-05-14"
-source: "https://www.lexfind.ch/tolv/201613/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/218707/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31847"
 format: "pdf"
 ---
 
 rsGE J 3 05.50: Règlement d'application de l'ordonnance fédérale sur la limitation ...
 
-Texte en vigueur
-Dernières modifications au 14 mai 2019
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 31 août 2021
 
 Règlement d'application de
 l'ordonnance fédérale sur la
@@ -46,9 +47,9 @@ prestations à pratiquer à la charge de l'assurance obligatoire des soins au se
 et de l'ordonnance fédérale y relative.
 Art. 2
 Autorité compétente
-1 Sur délégation du département de la sécurité, de l'emploi et de la santé (2) (ci-après : département), la direction
-générale de la santé (ci-après : la direction générale) est chargée de l'exécution de l'ordonnance fédérale, sous
-réserve des compétences que la législation fédérale et cantonale attribue à une autre instance.
+1 Sur délégation du département de la sécurité, de la population et de la santé (3) (ci-après : département), la
+direction générale de la santé (ci-après : la direction générale) est chargée de l'exécution de l'ordonnance
+fédérale, sous réserve des compétences que la législation fédérale et cantonale attribue à une autre instance.
 2 Une commission quadripartite consultative assiste le département en émettant des préavis non contraignants
 à son intention dans le cadre de la limitation de l'admission à pratiquer à la charge de l'assurance obligatoire
 des soins.
@@ -70,15 +71,13 @@ dans un établissement suisse de formation reconnu en présentant :
 a) des certificats FMH établis au cours de la formation postgraduée au sein d'établissements suisses
 reconnus;
 b) ou des attestations de travail établies par des établissements suisses de formation postgraduée reconnus.
-Art. 5
 
-Limitation de l'admission
-
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE J 3 05.50: Règlement d'application de l'ordonnance fédérale sur la limitation ...
+Art. 5
+Limitation de l'admission
 1 Une admission à pratiquer à la charge de l'assurance obligatoire des soins ne peut être délivrée que si le
-
 nombre maximum de médecins par domaine de spécialité, fixé par l'annexe 1 de l'ordonnance fédérale, n'est
 pas atteint.
 2 En fonction des besoins en soins de la population, la direction générale a la possibilité de délivrer des
@@ -140,8 +139,7 @@ fins de consultation, les représentants des principaux partenaires de la santé
 Art. 11
 Compétences
 1 La commission émet des préavis non contraignants, à l'intention du département.
-
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
 
 rsGE J 3 05.50: Règlement d'application de l'ordonnance fédérale sur la limitation ...
 2 Elle
@@ -211,7 +209,7 @@ Dispositions transitoires
 cabinet, en leur propre nom et sous leur propre responsabilité, à la charge de l'assurance obligatoire des soins
 avant le 5 juillet 2013 ne sont pas soumis à limitation.
 
-silgeneve, 3
+Source SILGENEVE PUBLIC, 3
 
 rsGE J 3 05.50: Règlement d'application de l'ordonnance fédérale sur la limitation ...
 2 Sur demande de la direction générale, les médecins, n'ayant pas exercé pendant au moins 3 ans dans un
@@ -248,6 +246,7 @@ obligatoire
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (2/1)
 2. n.t. : rectification selon 7C/1, B 2 05 (2/1)
+3. n.t. : rectification selon 7C/1, B 2 05 (2/1)
 
 Date
 d'adoption
@@ -261,8 +260,10 @@ vigueur
 
 04.09.2018
 14.05.2019
+31.08.2021
 
 04.09.2018
 14.05.2019
+31.08.2021
 
-silgeneve, 4
+Source SILGENEVE PUBLIC, 4
