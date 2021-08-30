@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 1 60.01"
 title: "Règlement d’application de la loi sur le tourisme"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/201516/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/208384/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31620"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 rsGE I 1 60.01: Règlement d’application de la loi sur le tourisme (RTour)
 
 Texte en vigueur
-Dernières modifications au 1er janvier 2021
+Dernières modifications au 31 août 2021
 
 Règlement d’application de la loi
 sur le tourisme
@@ -35,7 +35,7 @@ Art. 1(11)
 
 Autorités compétentes
 Autorité d'application
-1 L'autorité compétente en matière de tourisme est le département du développement économique (23) (ci-après :
+1 L'autorité compétente en matière de tourisme est le département de l’économie et de l’emploi (29) (ci-après :
 département).
 Autorité de perception
 2 L'autorité compétente pour percevoir la taxe de séjour et la taxe de promotion du tourisme est le département
@@ -144,8 +144,8 @@ Secteurs géographiques et localisation(11)
 1 Le canton de Genève est divisé en deux secteurs A et B en vue de la perception de la taxe de promotion du
 tourisme prévue par l'article 25 de la loi.(11)
 2 La taxe de promotion du tourisme fait l'objet de taxations différenciées selon le secteur géographique, à
-l'exception des activités économiques visées par l'article 26, alinéa 3 du présent règlement. (11)
-3 Le périmètre du secteur A figure sur les plans annexés au présent règlement et qui en font partie intégrante.(1)
+l'exception des activités économiques visées par l'article 26, alinéa 3 du présent règlement.(11)
+3 Le périmètre du secteur A figure sur les plans annexés au présent règlement et qui en font partie intégrante. (1)
 4 Le secteur B comprend le reste du canton de Genève (y compris Céligny).
 silgeneve, 2
 
@@ -180,9 +180,9 @@ Taxe de promotion du tourisme
 
 Art. 24(1) Assujettissement
 1 Sont assujettis à la taxe de promotion du tourisme en fonction de leur localisation géographique ceux qui
-exercent une activité économique incluse dans la liste de l'article 26, alinéas 2 et 3.(11)
+exercent une activité économique incluse dans la liste de l'article 26, alinéas 2 et 3. (11)
 2 Les établissements principaux et les succursales sont assujettis et taxés séparément, chaque établissement
-ou succursale faisant l’objet d’une taxation selon les caractéristiques qui lui sont propres.(11)
+ou succursale faisant l’objet d’une taxation selon les caractéristiques qui lui sont propres. (11)
 Art. 25(11)
 Art. 26(1)
 
@@ -513,7 +513,6 @@ Modifications du 24 juillet 2013
 2 Le premier mandat des membres de la commission consultative du tourisme commence le 1 er janvier 2013 et
 dure jusqu’au 31 mai de l’année suivant le renouvellement du Grand Conseil et du Conseil d’Etat.
 Annexes
-Plan secteur A aéroport
 
 RSG
 
@@ -544,6 +543,9 @@ n.t. : 1, 6, 9, 10, titre IV, 12 (note), 12/1,
 chap. II du titre V, 32/1, 33/1, 33/3, 34,
 36/1;
 a. : 2, chap. II du titre IV, chap. III du titre
+IV, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22,
+23, 24/2, 24/3 (d. : 24/4 >> 24/2), 25, 36A
+12. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 
 Date
 d'adoption
@@ -585,12 +587,12 @@ vigueur
 01.01.2007
 01.01.2007
 
+18.05.2010
+
+18.05.2010
 silgeneve, 7
 
 rsGE I 1 60.01: Règlement d’application de la loi sur le tourisme (RTour)
-IV, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22,
-23, 24/2, 24/3 (d. : 24/4 >> 24/2), 25, 36A
-12. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 13. n.t. : rectification selon 7C/1, B 2 05
 (6 (note), 6/1)
 14. n.t. : 10/1
@@ -616,11 +618,10 @@ a. : 9
 27. n.t. : 27/a, 27/b, 27/c, 27/d, 27/e, 27/f
 28. n.t. : 26/3 38°, 26/3 54°, 26/3 55°, 26/3
 61°, 26/3 62°
+29. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 
-18.05.2010
 31.08.2010
 
-18.05.2010
 31.08.2010
 
 27.07.2011
@@ -664,5 +665,9 @@ a. : 9
 01.01.2020
 01.01.2021
 01.01.2021
+
+31.08.2021
+
+31.08.2021
 
 silgeneve, 8
