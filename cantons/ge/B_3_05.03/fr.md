@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "B 3 05.03"
 title: "Règlement relatif aux documents d'identité"
 lang: "fr"
-version: "2019-05-14"
-source: "https://www.lexfind.ch/tolv/201094/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/218209/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31506"
 format: "pdf"
 ---
 
 rsGE B 3 05.03: Règlement relatif aux documents d'identité (RDId)
 
-Texte en vigueur
-Dernières modifications au 14 mai 2019
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 31 août 2021
 
 Règlement relatif aux documents
 d'identité
@@ -64,12 +65,12 @@ Mineurs
 mère ou représentant légal. En règle générale, cette autorisation est donnée par une signature apposée à la
 commune de domicile ou au service. En cas d'empêchement, une autorisation écrite et légalisée doit être
 produite.(8)
-2 Si les parents sont séparés ou divorcés, le jugement statuant sur l’attribution de l’autorité parentale doit être
-produit.
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE B 3 05.03: Règlement relatif aux documents d'identité (RDId)
+2 Si les parents sont séparés ou divorcés, le jugement statuant sur l’attribution de l’autorité parentale doit être
 
+produit.
 Art. 7(3)
 Changement de nom ou de sexe
 Un nouveau document d'identité doit être requis en cas de changement de nom ou de sexe.
@@ -119,8 +120,8 @@ Art. 12
 Exonération
 1 Les personnes indigentes sont exonérées du paiement des taxes, moyennant la présentation d’une
 justification.
-2 Les cas non prévus par le présent règlement sont tranchés par le département de la sécurité, de l’emploi et
-de la santé(12).
+2 Les cas non prévus par le présent règlement sont tranchés par le département de la sécurité, de la population
+et de la santé(13).
 Art. 13
 Recours
 Toute décision prise en application du présent règlement peut faire l’objet d’un recours à la chambre
@@ -132,18 +133,14 @@ Art. 15
 Entrée en vigueur
 Le présent règlement entre en vigueur le 1er janvier 2003.
 
+Source SILGENEVE PUBLIC, 2
+
+rsGE B 3 05.03: Règlement relatif aux documents d'identité (RDId)
+
 RSG
 
 Intitulé
 
-Date
-d'adoption
-
-Entrée en
-vigueur
-silgeneve, 2
-
-rsGE B 3 05.03: Règlement relatif aux documents d'identité (RDId)
 B 3 05.03 R relatif aux documents
 d'identité
 Modifications :
@@ -166,6 +163,14 @@ ch. 2/c
 (12/2)
 12. n.t. : rectification selon 7C/1, B 2 05
 (12/2)
+13. n.t. : rectification selon 7C/1, B 2 05
+(12/2)
+
+Date
+d'adoption
+
+Entrée en
+vigueur
 
 05.02.2003
 
@@ -207,4 +212,8 @@ ch. 2/c
 
 14.05.2019
 
-silgeneve, 3
+31.08.2021
+
+31.08.2021
+
+Source SILGENEVE PUBLIC, 3
