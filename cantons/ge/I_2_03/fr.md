@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "I 2 03"
 title: "Loi sur l’exercice des professions ou industries permanentes, ambulantes et temporaires"
 lang: "fr"
-version: "2020-07-04"
-source: "https://www.lexfind.ch/tolv/201518/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/218618/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31330"
 format: "pdf"
 ---
 
 rsGE I 2 03: Loi sur l’exercice des professions ou industries permanentes, ambulantes ...
 
-Texte en vigueur
-Dernières modifications au 4 juillet 2020
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 31 août 2021
 
 Loi sur l’exercice des
 professions ou industries
@@ -66,7 +67,7 @@ Professions ambulantes et temporaires
 
 Art. 4(11)
 1 L’exercice de toute profession ambulante ou temporaire est assujetti à l’obtention préalable d’une patente
-délivrée par le département de la sécurité, de l'emploi et de la santé(18) (ci-après : département).
+délivrée par le département de l’économie et de l’emploi(20) (ci-après : département).
 2 La vente ambulante ou temporaire d’alcool, de produits du tabac et de produits assimilés au tabac est régie
 par la loi sur la remise à titre gratuit et la vente à l’emporter de boissons alcooliques, de produits du tabac et de
 produits assimilés au tabac, du 17 janvier 2020.(19)
@@ -77,13 +78,14 @@ Professions ambulantes
 
 Art. 5
 1 Sont considérés comme professions ambulantes :
+
+Source SILGENEVE PUBLIC, 1
+
+rsGE I 2 03: Loi sur l’exercice des professions ou industries permanentes, ambulantes ...
 a) le colportage, c’est-à-dire la profession consistant à circuler de maison en maison ou de rue en rue pour y
 vendre ou y offrir en vente des marchandises que le marchand transporte avec lui et dont il fait livraison
 immédiate;
 b) la profession consistant à circuler de maison en maison ou de rue en rue pour y acheter des objets;
-silgeneve, 1
-
-rsGE I 2 03: Loi sur l’exercice des professions ou industries permanentes, ambulantes ...
 c) la profession d’artisan se rendant de localité en localité pour y pratiquer un métier, notamment vannier,
 rémouleur, vitrier, étameur, potier, de même que, entre autres, l’exploitation des machines à battre, à
 distiller, à corder, des tracteurs, broyeurs et scies mécaniques, les recherches de commandes
@@ -145,12 +147,14 @@ Durée de la patente
 Art. 8
 1 Les patentes sont délivrées pour une durée déterminée, variant suivant le genre et l’importance des
 professions auxquelles elles s’appliquent.
-2 Leur durée est annuelle, semestrielle, trimestrielle, mensuelle ou journalière, comme indiqué au tableau ciaprès.
-3 Les patentes annuelles, semestrielles, trimestrielles et mensuelles prennent date du 1 er du mois dans lequel
-elles sont délivrées.
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
 
 rsGE I 2 03: Loi sur l’exercice des professions ou industries permanentes, ambulantes ...
+2 Leur durée est annuelle, semestrielle, trimestrielle, mensuelle ou journalière, comme indiqué au tableau ci-
+
+après.
+3 Les patentes annuelles, semestrielles, trimestrielles et mensuelles prennent date du 1 er du mois dans lequel
+elles sont délivrées.
 4 La nature de la marchandise et les numéros des catégories et classes doivent être indiqués sur la patente.
 
 Section 4
@@ -213,13 +217,13 @@ patentes exigées pour l’exercice des professions prévues à l’article 6, a
 a, de cet article;
 c) à ceux qui ont encouru, dans les 5 ans qui précèdent leur demande, une condamnation pour crime, délit,
 contravention de mendicité ou de vagabondage;
+Source SILGENEVE PUBLIC, 3
+
+rsGE I 2 03: Loi sur l’exercice des professions ou industries permanentes, ambulantes ...
 d) à ceux qui, majeurs, ne jouissent pas de leur capacité civile;
 e) lorsque l’exercice de la profession ou du métier, pour lequel la patente est demandée, est contraire à l’ordre
 public, aux bonnes moeurs, à l’hygiène, à la santé ou à la sécurité publique. Sont, dans tous les cas,
 interdites les professions de somnambule, tireur de cartes, diseur de bonne aventure et autres analogues,
-silgeneve, 3
-
-rsGE I 2 03: Loi sur l’exercice des professions ou industries permanentes, ambulantes ...
 le colportage des titres, valeurs à lots, bons-primes du système dit boule de neige et autres analogues,
 ainsi que les distributeurs automatiques basés sur le jeu d’argent. Toutefois, de tels distributeurs peuvent
 être autorisés, si leur exploitation est assurée par une société au bénéfice d’une autorisation d’exploiter un
@@ -277,12 +281,12 @@ voiture à bras ou bicyclette, sous réserve des dispositions spéciales concern
 5 La quatrième classe comprend les colporteurs qui portent eux-mêmes leurs marchandises.
 6 Le prix de la patente, dans chaque classe, est proportionné à l’importance de l’exploitation. Son paiement ne
 peut être fractionné.
+Source SILGENEVE PUBLIC, 4
+
+rsGE I 2 03: Loi sur l’exercice des professions ou industries permanentes, ambulantes ...
 Art. 18(4)
 Première catégorie : tissus de soie, de laine, de coton, de chanvre ou de lin, dentelles, rubans, gants, articles
 de mode, vêtements neufs, fourrures, couvertures, meubles et articles pour meubles, tapis, maroquinerie,
-silgeneve, 4
-
-rsGE I 2 03: Loi sur l’exercice des professions ou industries permanentes, ambulantes ...
 articles de voyage et de sport, instruments d’optique et de précision, instruments et fournitures pour la
 photographie, articles orthopédiques, porcelaines, cristaux, glaces, autos, motos, vélos, machines à coudre,
 machines agricoles et industrielles, pierres fines, bijouterie, orfèvrerie, argenterie, horlogerie (sous réserve des
@@ -311,8 +315,7 @@ pour 1 semestre
 275 fr.
 pour 1 année
 475 fr.
-e
-IV classe :
+IVe classe :
 par année
 900 fr.
 Art. 19(19)
@@ -369,7 +372,8 @@ pour 1 semestre
 170 fr.
 pour 1 année
 300 fr.
-IIIe classe :
+e
+III classe :
 par mois
 12 fr.
 pour 3 mois
@@ -381,18 +385,16 @@ pour 1 année
 IVe classe :
 par mois
 4 fr.
+Source SILGENEVE PUBLIC, 5
+
+rsGE I 2 03: Loi sur l’exercice des professions ou industries permanentes, ambulantes ...
 pour 3 mois
 10 fr.
 pour 1 semestre
 16 fr.
 pour 1 année
 25 fr.
-silgeneve, 5
-
-rsGE I 2 03: Loi sur l’exercice des professions ou industries permanentes, ambulantes ...
-2 Une
-
-réduction de moitié sur le prix de patente indiqué au tableau ci-dessus est accordée à toutes les
+2 Une réduction de moitié sur le prix de patente indiqué au tableau ci-dessus est accordée à toutes les
 personnes de nationalité genevoise, ainsi qu’aux étrangers au canton qui justifient, par la production de leur
 permis de séjour ou d’établissement, être domiciliés dans le canton depuis trois ans au moins lorsqu’ils
 sollicitent la patente.
@@ -493,12 +495,13 @@ Section 4
 Patente pour la vente de spiritueux
 
 Art. 26(4)
-1 Le prix des patentes pour la vente des spiritueux est fixé à 150 francs.
-2 Toutefois, ces patentes peuvent être délivrées à prix réduit ou gratuitement aux négociants non établis dans
-le canton de Genève qui prouvent, par une déclaration officielle, qu’ils possèdent une patente de vente au détail
-silgeneve, 6
+Source SILGENEVE PUBLIC, 6
 
 rsGE I 2 03: Loi sur l’exercice des professions ou industries permanentes, ambulantes ...
+1 Le prix des patentes pour la vente des spiritueux est fixé à 150 francs.
+2 Toutefois, ces patentes peuvent être délivrées à prix réduit ou gratuitement aux négociants non établis dans
+
+le canton de Genève qui prouvent, par une déclaration officielle, qu’ils possèdent une patente de vente au détail
 des spiritueux dans leur canton de domicile et que ce canton accorde la même faveur dans des cas analogues
 aux négociants genevois.
 3 Elles sont, d’autre part, toujours délivrées gratuitement aux négociants, établis dans le canton de Genève, qui
@@ -516,9 +519,9 @@ La taxe annuelle, non fractionnable, est de 30 à 100 francs; toutefois, pour le
 sur le jeu d’argent autorisé en vertu de l’article 14, alinéa 1, lettre e, de la présente loi, la taxe est de 500 à
 1 500 francs.
 
-Section 6
-
 Patentes pour marchandises énumérées à l’article 6, alinéa 2, lettre b
+
+Section 6
 
 Art. 28(4)
 1 La taxe est annuelle. Elle est délivrée au nom du tenancier du commerce principal, alors même que le
@@ -569,12 +572,12 @@ Art. 38(4)
 2 En outre, toutes les fois qu’une contravention est dressée en ce qui concerne les professions ambulantes et
 temporaires, il peut être immédiatement procédé, s’il n’est pas fourni de garanties suffisantes par le
 contrevenant, au séquestre des marchandises offertes en vente, de la recette provenant des entrées, du travail
+Source SILGENEVE PUBLIC, 7
+
+rsGE I 2 03: Loi sur l’exercice des professions ou industries permanentes, ambulantes ...
 ou de la vente, ainsi que des instruments ou objets d’art qui sont en la possession du contrevenant; et cela
 jusqu’à solution définitive de la contravention dressée. En cas de non-paiement de l’amende, des droits et des
 frais, arrêtés par transaction ou par jugement, les objets séquestrés peuvent être vendus, dans un délai d’une
-silgeneve, 7
-
-rsGE I 2 03: Loi sur l’exercice des professions ou industries permanentes, ambulantes ...
 année, aux enchères publiques, jusqu’à due concurrence, par les soins du département. Ce délai peut être
 abrégé quand les marchandises séquestrées sont susceptibles de détériorations.
 
@@ -589,7 +592,6 @@ Art. 40(4)
 Le Conseil d’Etat est autorisé à édicter les règlements nécessaires à l’application de la présente loi.
 
 RSG
-I 2 03
 
 Intitulé
 
@@ -621,6 +623,8 @@ articles 18-40
 4)
 18. n.t. : rectification selon 7C/1, B 2 05 (4)
 19. n. : 4/2; n.t. : 6/2b, 19
+20. n.t. : rectification selon 7C/1, B 2 05 (4/1)
+I 2 03
 
 Date
 d'adoption
@@ -678,8 +682,10 @@ vigueur
 
 14.05.2019
 17.01.2020
+31.08.2021
 
 14.05.2019
 04.07.2020
+31.08.2021
 
-silgeneve, 8
+Source SILGENEVE PUBLIC, 8
