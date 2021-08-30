@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 04.01"
 title: "Règlement d'exécution de la loi sur l'insertion et l'aide sociale individuelle"
 lang: "fr"
-version: "2021-08-01"
-source: "https://www.lexfind.ch/tolv/207973/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/208284/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31755"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 rsGE J 4 04.01: Règlement d'exécution de la loi sur l'insertion et l'aide sociale ...
 
 Texte en vigueur
-Dernières modifications au 1er août 2021
+Dernières modifications au 31 août 2021
 
 Règlement d'exécution de la loi
 sur l'insertion et l'aide sociale
@@ -194,7 +194,7 @@ pas pris en compte pour l'octroi d'une allocation pour frais de régime.(28)
 Aide ménagère et familiale
 4 Une participation aux frais d'aide ménagère et familiale pour 4 heures par semaine au maximum, à
 concurrence de 4 800 francs par année civile, est accordée en cas de besoin attesté par certificat médical et
-sur présentation de la facture de l’Institution genevoise de maintien à domicile(29) (IMAD), après déduction de la
+sur présentation de la facture de l’Institution genevoise de maintien à domicile (29) (IMAD), après déduction de la
 participation de l'assurance-maladie ou accidents.(28)
 Frais liés à une activité rémunérée
 5 Le bénéficiaire qui exerce une activité lucrative rémunérée est mis au bénéfice d'une indemnité forfaitaire
@@ -347,7 +347,7 @@ silgeneve, 5
 
 rsGE J 4 04.01: Règlement d'exécution de la loi sur l'insertion et l'aide sociale ...
 d) les frais de repas ou de restaurant scolaire, à hauteur de 50% maximum du coût facturé, si les deux parents
-sont dans l’incapacité, pour des raisons professionnelles ou sociales, de s’occuper de l’enfant;(28)
+sont dans l’incapacité, pour des raisons professionnelles ou sociales, de s’occuper de l’enfant; (28)
 e) les frais effectifs d’accueil parascolaire, après réception de la décision de réduction accordée par
 l’organisme chargé du parascolaire, si les deux parents sont dans l’incapacité, pour des raisons
 professionnelles ou sociales, de s’occuper de l’enfant;(28)
@@ -406,7 +406,7 @@ b) le loyer correspond au montant du loyer réel, à concurrence du montant maxi
 présent règlement pour le nombre de personnes de la communauté, multiplié par le nombre de personnes
 assistées et divisé par le nombre de personnes de la communauté.
 3 La présente disposition s'applique au concubin exclu du groupe familial en application de l'article 14 du
-règlement relatif aux prestations complémentaires familiales, du 27 juin 2012.(11)
+règlement relatif aux prestations complémentaires familiales, du 27 juin 2012. (11)
 Art. 11
 
 Cohabitation
@@ -758,7 +758,7 @@ d) le service est l'interlocuteur des prestataires pour ce qui est du suivi indi
 les mesures.
 3 Le service pilote l'ensemble des flux, des délais, et des trajectoires individuelles. A cet effet, il met en place
 des instruments de monitoring et de reporting appropriés. Les statistiques et indicateurs de résultat sont établis
-trimestriellement et communiqués au département de la sécurité, de l’emploi et de la santé(24).
+trimestriellement et communiqués au département de l’économie et de l’emploi(30).
 
 Section 2(21)
 
@@ -784,7 +784,7 @@ pour la même personne de le cumuler avec un autre supplément d'intégration.(2
 Art. 23E(7) Déroulement du stage d'évaluation à l'emploi
 1 Le stage d'évaluation à l'emploi est d'une durée maximale de 4 semaines. Il doit en principe être suivi à plein
 temps. De manière exceptionnelle, les personnes ayant une disponibilité comprise entre 50% et 100% peuvent
-le suivre à temps partiel. Les personnes ayant une disponibilité inférieure à 50% ne suivent pas le stage. (21)
+le suivre à temps partiel. Les personnes ayant une disponibilité inférieure à 50% ne suivent pas le stage.(21)
 2 Il consiste à observer la personne dans l'exercice d'une activité professionnelle à raison de 4 journées et
 demie par semaine. La demi-journée restante est consacrée à un entretien entre la personne et son référent.
 3 Une grille d'évaluation des compétences est complétée chaque semaine par le prestataire. A l'issue du stage,
@@ -1009,7 +1009,7 @@ donnant droit à l'aide d'urgence.(28)
 silgeneve, 15
 
 rsGE J 4 04.01: Règlement d'exécution de la loi sur l'insertion et l'aide sociale ...
-4 La durée de l'aide correspond à la durée de la validité du document de contrôle établi par l'office.(28)
+4 La durée de l'aide correspond à la durée de la validité du document de contrôle établi par l'office. (28)
 
 Art. 32
 Information
@@ -1025,7 +1025,7 @@ est versée au moment du départ effectif.
 Art. 34
 Evaluation
 L'évaluation mise en place par le Secrétariat d'Etat aux migrations (25) (monitoring) est placée sous la
-responsabilité conjointe de l'Hospice général et de l'office cantonal de la population et des migrations(17). Elle
+responsabilité conjointe de l'Hospice général et de l'office cantonal de la population et des migrations (17). Elle
 porte notamment sur les données statistiques des personnes ayant demandé des prestations d'aide d'urgence
 au sens des articles 43 et suivants de la loi.
 
@@ -1160,7 +1160,7 @@ leur contrat d'assurance permettant une prise en charge selon la prime cantonale
 frais de santé peu élevés et en l'absence de revenus les plaçant à la limite des barèmes d'aide sociale. Dès le
 1er janvier 2019, le nouveau droit s'applique, et les contrats d'assurance sont adaptés dans cette perspective
 durant l'année 2018.(22)
-6 Pour les personnes qui sont mises au bénéfice de prestations d'aide sociale dès le 1 er janvier 2017, le nouveau
+6 Pour les personnes qui sont mises au bénéfice de prestations d'aide sociale dès le 1er janvier 2017, le nouveau
 droit s'applique dès son entrée en vigueur.(22)
 7 En application de l'article 60, alinéa 14, de la loi, si un bénéficiaire identifié au 31 décembre 2016 perd son
 droit à l'aide sociale en raison de l'application de la prime cantonale de référence, son droit à l'aide sociale est
@@ -1300,6 +1300,8 @@ n.t. : 2/1 phr. 1, 3/5, 4A/3, 5/2, 5/7, 9/4,
 13/1, 13/2, 13/3, 20/4c, 23G/1, 23G/3,
 23H, 30/2, 30/3
 29. n.t. : rectification selon 7C/1, B 2 05 (5/3)
+30. n.t. : rectification selon 7C/1, B 2 05
+(23C/3)
 
 12.03.2014
 15.05.2014
@@ -1342,7 +1344,9 @@ n.t. : 2/1 phr. 1, 3/5, 4A/3, 5/2, 5/7, 9/4,
 01.08.2021
 
 27.03.2021
+31.08.2021
 
 27.03.2021
+31.08.2021
 
 silgeneve, 19
