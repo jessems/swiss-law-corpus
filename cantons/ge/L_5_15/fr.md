@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "L 5 15"
 title: "Loi sur les obligations des entrepreneurs de chantiers en cas d’accidents"
 lang: "fr"
-version: "2019-05-14"
-source: "https://www.lexfind.ch/tolv/201809/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/218897/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31528"
 format: "pdf"
 ---
 
 rsGE L 5 15: Loi sur les obligations des entrepreneurs de chantiers en cas d’accidents(1) ...
 
-Texte en vigueur
-Dernières modifications au 14 mai 2019
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 31 août 2021
 
 Loi sur les obligations des
 entrepreneurs de chantiers en
@@ -31,7 +32,8 @@ décrète ce qui suit :
 Article unique
 Tout entrepreneur est tenu d’avertir immédiatement l’autorité locale compétente de chaque accident survenu
 dans son chantier; cette autorité doit procéder sans délai à une enquête d’office sur les causes et les
-circonstances de l’accident et en informer tout de suite le département de la sécurité, de l’emploi et de la santé (8).
+circonstances de l’accident et en informer tout de suite le département de la sécurité, de la population et de la
+santé(9).
 
 RSG
 L 5 15
@@ -57,6 +59,8 @@ Création du rs/GE
 7. n.t. : rectification selon 7C/1, B 2 05
 (article unique)
 8. n.t. : rectification selon 7C/1, B 2 05
+(article unique)
+9. n.t. : rectification selon 7C/1, B 2 05
 (article unique)
 
 Date
@@ -101,4 +105,8 @@ vigueur
 
 14.05.2019
 
-silgeneve, 1
+31.08.2021
+
+31.08.2021
+
+Source SILGENEVE PUBLIC, 1
