@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "E 1 13.09"
 title: "Règlement fixant le tarif des émoluments en matière de changement de nom"
 lang: "fr"
-version: "2019-05-14"
-source: "https://www.lexfind.ch/tolv/201311/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/218419/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31270"
 format: "pdf"
 ---
 
 rsGE E 1 13.09: Règlement fixant le tarif des émoluments en matière de changement ...
 
-Texte en vigueur
-Dernières modifications au 14 mai 2019
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 31 août 2021
 
 Règlement fixant le tarif des
 émoluments en matière de
@@ -29,9 +30,9 @@ vu l’article 10 de la loi sur l’état civil, du 19 décembre 1953,
 arrête :
 Art. 1
 Disposition générale
-Le département de la sécurité, de l’emploi et de la santé (9) perçoit des taxes et émoluments conformément aux
-articles 1 à 6 du règlement sur les émoluments de l’administration cantonale, du 15 septembre 1975, et au tarif
-prévu à l’article 2.
+Le département de la sécurité, de la population et de la santé(10) perçoit des taxes et émoluments conformément
+aux articles 1 à 6 du règlement sur les émoluments de l’administration cantonale, du 15 septembre 1975, et au
+tarif prévu à l’article 2.
 Art. 2(3)
 Changement de nom
 Changement de nom en application de l'article 30, alinéa 1, du code civil :
@@ -40,9 +41,9 @@ a) changement de prénom
 b) changement de nom d'un enfant
 350 francs
 c) option de nom conformément à la loi
-fédérale sur le droit international
+fédérale sur le droit international privé,
 250 francs
-privé, du 18 décembre 1987
+du 18 décembre 1987
 d) autres cas
 600 francs
 Art. 3
@@ -70,8 +71,6 @@ E 1 13.09 R fixant le tarif des émoluments
 en matière de changement de
 nom
 Modifications :
-1. a. : 2/2
-2. n.t. : rectification selon 7C/1, B 2 05 (1)
 
 Date
 d'adoption
@@ -83,14 +82,11 @@ vigueur
 
 01.01.2000
 
-19.09.2001
-28.02.2006
-
-27.09.2001
-28.02.2006
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE E 1 13.09: Règlement fixant le tarif des émoluments en matière de changement ...
+1. a. : 2/2
+2. n.t. : rectification selon 7C/1, B 2 05 (1)
 3. n.t. : 2
 4. n.t. : rectification selon 7C/1, B 2 05 (1)
 5. n.t. : rectification selon 7C/1, B 2 05 (1)
@@ -99,12 +95,17 @@ rsGE E 1 13.09: Règlement fixant le tarif des émoluments en matière de change
 7. n.t. : 4/1
 8. n.t. : rectification selon 7C/1, B 2 05 (1)
 9. n.t. : rectification selon 7C/1, B 2 05 (1)
+10. n.t. : rectification selon 7C/1, B 2 05 (1)
 
+19.09.2001
+28.02.2006
 13.12.2006
 18.05.2010
 03.09.2012
 15.05.2014
 
+27.09.2001
+28.02.2006
 01.01.2007
 18.05.2010
 03.09.2012
@@ -113,9 +114,11 @@ rsGE E 1 13.09: Règlement fixant le tarif des émoluments en matière de change
 17.12.2014
 04.09.2018
 14.05.2019
+31.08.2021
 
 01.01.2015
 04.09.2018
 14.05.2019
+31.08.2021
 
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
