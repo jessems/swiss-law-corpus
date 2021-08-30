@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "E 6 10"
 title: "Loi sur la profession d’avocat"
 lang: "fr"
-version: "2019-05-14"
-source: "https://www.lexfind.ch/tolv/201386/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/218493/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31362"
 format: "pdf"
 ---
 
 rsGE E 6 10: Loi sur la profession d’avocat (LPAv)
 
-Texte en vigueur
-Dernières modifications au 14 mai 2019
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 31 août 2021
 
 Loi sur la profession d’avocat
 (LPAv)
@@ -67,12 +68,12 @@ de fin d’apprentissage de clerc ou du brevet professionnel de clerc.
 2 L’autorisation de pratiquer est délivrée par la commission du barreau sur proposition de l’avocat employeur.
 La commission du barreau tient un tableau des clercs autorisés, qui mentionne pour chacun d’eux le nom de
 son employeur.
+Source SILGENEVE PUBLIC, 1
+
+rsGE E 6 10: Loi sur la profession d’avocat (LPAv)
 Art. 7
 Incompatibilités
 L’exercice de la profession d’avocat est incompatible avec :
-silgeneve, 1
-
-rsGE E 6 10: Loi sur la profession d’avocat (LPAv)
 a) la fonction de magistrat du pouvoir judiciaire, à l’exception de celle de juge prud’homme, de juge
 conciliateur et de juge conciliateur-assesseur du Tribunal des prud’hommes, de juge à la Cour d’appel du
 pouvoir judiciaire, de juge assesseur et de juge suppléant; (14)
@@ -129,14 +130,13 @@ Art. 12
 Secret professionnel
 1 L’avocat est soumis au secret professionnel pour toutes les affaires qui lui sont confiées par ses clients dans
 l’exercice de sa profession ou dont il a connaissance dans l’exercice de celle-ci. Cette obligation n’est pas
+Source SILGENEVE PUBLIC, 2
+
+rsGE E 6 10: Loi sur la profession d’avocat (LPAv)
 limitée dans le temps et est applicable à l’égard des tiers. Il veille à ce que ses auxiliaires respectent le secret
 professionnel.
 2 Sans en avoir l’obligation, l’avocat peut toutefois révéler un secret si l’intéressé y consent.
-silgeneve, 2
-
-rsGE E 6 10: Loi sur la profession d’avocat (LPAv)
 3 Il en est de même si l’avocat obtient l’autorisation écrite de la commission du barreau. Cette autorisation peut
-
 être donnée par le bureau de la commission. En cas de refus, l’avocat peut demander que sa requête soit
 soumise à la commission plénière qui statue par une décision non susceptible d’un recours. Dans ce dernier
 cas, les membres du bureau participent également à la délibération.
@@ -193,14 +193,13 @@ Art. 19
 Suppléance
 En cas d’empêchement, de demande de récusation ou de récusation admise, les membres de la commission
 sont remplacés par un suppléant.
+Source SILGENEVE PUBLIC, 3
+
+rsGE E 6 10: Loi sur la profession d’avocat (LPAv)
 Art. 20
 Réunion
 1 La commission est convoquée par son président.
-silgeneve, 3
-
-rsGE E 6 10: Loi sur la profession d’avocat (LPAv)
 2 Celui-ci est tenu de la réunir chaque fois que la demande lui en est faite par un membre de la commission,
-
 par une autorité judiciaire ou par le Conseil d’Etat. La demande doit être motivée.
 
 Chapitre III
@@ -227,14 +226,14 @@ requise, à la commission du barreau.
 2 L’article 21, alinéa 2, est applicable par analogie.
 Art. 23
 Avocats étrangers non membres de l’UE ou de l’AELE
-1 Le département de la sécurité, de l’emploi et de la santé (17) (ci-après : département) peut autoriser un avocat
-d'un Etat non membre de l'Union européenne ou de l'Association européenne de libre échange à assister une
-partie devant les tribunaux du canton.(4) L’autorisation est spéciale pour chaque cas particulier. Elle est donnée
-sur présentation d’une attestation délivrée par l’autorité compétente du pays dans lequel cet avocat exerce
-régulièrement sa profession, certifiant qu’il est autorisé à l’exercer devant les juridictions de même nature que
-celle devant laquelle il désire intervenir et qu’il présente des garanties d’honorabilité. L’intéressé peut, le cas
-échéant, être appelé à justifier de sa connaissance de la langue française. La preuve de la réciprocité peut être
-requise.
+1 Le département de la sécurité, de la population et de la santé (18) (ci-après : département) peut autoriser un
+avocat d'un Etat non membre de l'Union européenne ou de l'Association européenne de libre échange à assister
+une partie devant les tribunaux du canton.(4) L’autorisation est spéciale pour chaque cas particulier. Elle est
+donnée sur présentation d’une attestation délivrée par l’autorité compétente du pays dans lequel cet avocat
+exerce régulièrement sa profession, certifiant qu’il est autorisé à l’exercer devant les juridictions de même nature
+que celle devant laquelle il désire intervenir et qu’il présente des garanties d’honorabilité. L’intéressé peut, le
+cas échéant, être appelé à justifier de sa connaissance de la langue française. La preuve de la réciprocité peut
+être requise.
 2 L’avocat autorisé ne peut se présenter en justice ou ne peut rendre visite à son client, s’il est détenu, qu’aux
 côtés d’un avocat inscrit à un registre cantonal. Il peut intervenir en cours de procédure et plaider, sans pouvoir
 représenter la partie qu’il est appelé à assister.
@@ -264,13 +263,12 @@ c) avoir l'exercice des droits civils;
 d) ne pas avoir fait l'objet d'une condamnation pénale pour des faits incompatibles avec l'exercice de la
 profession, à moins que cette condamnation ne figure plus sur l'extrait privé du casier judiciaire;
 e) ne pas faire l'objet d'un acte de défaut de biens;
+Source SILGENEVE PUBLIC, 4
+
+rsGE E 6 10: Loi sur la profession d’avocat (LPAv)
 f) être titulaire d’une licence en droit suisse, d’un bachelor en droit suisse délivré par une université suisse
 ou avoir obtenu 180 crédits ECTS en droit, dont 120 crédits ECTS en droit suisse, ces derniers ayant été
 délivrés par une université suisse et acquis dans le cadre de la formation de base.
-silgeneve, 4
-
-rsGE E 6 10: Loi sur la profession d’avocat (LPAv)
-
 Art. 26(2) Conditions d'admission au stage
 1 Pour être admis au stage, il faut remplir les conditions prévues à l'article 25 et être au bénéfice d'un
 engagement auprès d'un maître de stage.
@@ -309,8 +307,7 @@ visée à l'article 30.
 a) les autorités devant lesquelles l'avocat stagiaire exerce son activité;
 b) l'avocat stagiaire, pour les indications qui le concernent.
 6 La commission du barreau tient une liste publique des avocats stagiaires inscrits au registre.
-Art. 29(2)
-Inscription et radiation
+Art. 29(2) Inscription et radiation
 1 L’avocat stagiaire qui ne remplit plus l’une des conditions d’inscription est radié du registre.
 2 La commission du barreau radie du registre l’inscription de l’avocat stagiaire après l’expiration du délai prévu
 à l’article 33B ainsi que dans le cas où l’intéressé a abandonné sa formation ou a échoué définitivement à
@@ -323,21 +320,22 @@ Art. 30(2) Formation approfondie
 1 La formation approfondie comporte un enseignement dans les domaines procéduraux et de la pratique du
 droit, dispensés par des membres du corps professoral de la faculté de droit de l'Université de Genève ou des
 enseignants titulaires du brevet d'avocat chargés d'enseignement ou de cours de cette faculté.
-2 Cette formation est d'une durée d'un semestre universitaire et validée par un examen approfondi, comportant
-des épreuves écrites et orales; toutes les épreuves doivent être présentées lors de la session qui suit
-immédiatement la fin des enseignements.
-silgeneve, 5
+
+Source SILGENEVE PUBLIC, 5
 
 rsGE E 6 10: Loi sur la profession d’avocat (LPAv)
-3 Le candidat à l'examen approfondi peut se représenter une fois en cas d'échec, lors de la session suivant
+2 Cette formation est d'une durée d'un semestre universitaire et validée par un examen approfondi, comportant
 
+des épreuves écrites et orales; toutes les épreuves doivent être présentées lors de la session qui suit
+immédiatement la fin des enseignements.
+3 Le candidat à l'examen approfondi peut se représenter une fois en cas d'échec, lors de la session suivant
 immédiatement la première tentative.
 Art. 30A(2) Ecole d'avocature
 1 La formation approfondie et l'examen y relatif sont organisés par une Ecole d'avocature, rattachée à la faculté
 de droit de l'Université de Genève.
 2 Le conseil de l'Ecole d'avocature est composé de représentants de la faculté de droit, du département de
-l'instruction publique, de la formation et de la jeunesse(16), du département de la sécurité, de l’emploi et de la
-santé(17), du pouvoir judiciaire, ainsi que d'avocats inscrits au registre cantonal.
+l'instruction publique, de la formation et de la jeunesse(16), du département de la sécurité, de la population et de
+la santé(18), du pouvoir judiciaire, ainsi que d'avocats inscrits au registre cantonal.
 3 La taxe d'inscription à l'Ecole d'avocature, dont le montant ne peut être supérieur à 3 500 francs par semestre
 et par étudiant, est fixée par le Conseil d'Etat, sur proposition de l'Ecole.
 4 L’Ecole d’avocature peut accorder un prêt ou une exonération de taxe, totale ou partielle, aux étudiants en
@@ -358,15 +356,13 @@ d’une administration publique. Cette activité ne peut dépasser la moitié de
 dans un autre canton ou à l’étranger, doit requérir préalablement une autorisation à cet effet auprès de la
 commission du barreau, qui apprécie si et dans quelle mesure l’activité envisagée peut être prise en
 considération.
-Art. 32(2)
-Droits et obligations
+Art. 32(2) Droits et obligations
 L’avocat stagiaire inscrit au registre peut intervenir en justice conformément à l’article 33. Il est tenu d’observer
 les obligations générales incombant aux avocats ainsi que les obligations spécifiques concernant
 l’accomplissement du stage, qui sont fixées par le règlement d’application de la présente loi. Sa responsabilité
 civile professionnelle, dans le cadre des mandats d’office, est couverte par une assurance contractée par le
 chef de l’étude ou par une assurance collective contractée par l’Etat.
-Art. 33(2)
-Intervention en justice
+Art. 33(2) Intervention en justice
 L’avocat stagiaire ne peut faire des actes de procédure et d’instruction, se présenter ou plaider au civil, au pénal
 et en matière administrative qu’au nom et sous la responsabilité de l’avocat chez lequel il accomplit son stage. (8)
 Art. 33A(2) Examen final
@@ -382,14 +378,16 @@ de la commission doivent être titulaires du brevet d'avocat.
 pratiques des avocats stagiaires.
 4 Le candidat à l'examen final peut se représenter deux fois en cas d'échec.
 5 La taxe d'inscription à l'examen final s'élève à 500 francs par tentative.
-6 L’organisation de la commission d'examens et les modalités d’examen sont fixées par le règlement
-d’application de la présente loi.
-Art. 33B(2) Délai pour réussir l'examen final
-silgeneve, 6
+
+Source SILGENEVE PUBLIC, 6
 
 rsGE E 6 10: Loi sur la profession d’avocat (LPAv)
-1 L'avocat stagiaire dispose d'un délai d'une durée maximale de 5 ans dès sa prestation de serment pour réussir
+6 L’organisation
 
+de la commission d'examens et les modalités d’examen sont fixées par le règlement
+d’application de la présente loi.
+Art. 33B(2) Délai pour réussir l'examen final
+1 L'avocat stagiaire dispose d'un délai d'une durée maximale de 5 ans dès sa prestation de serment pour réussir
 l'examen final.
 2 Si, à l’expiration du délai prévu à l’alinéa 1, l’intéressé n’a pas subi avec succès l’examen final, il peut, pour
 autant qu’il justifie de justes motifs, obtenir une prolongation de ce délai. La commission du barreau statue à ce
@@ -406,8 +404,7 @@ Chapitre V
 
 Honoraires
 
-Art. 34(8)
-Principe
+Art. 34(8) Principe
 Les honoraires sont fixés par l’avocat lui-même compte tenu du travail qu’il a effectué, de la complexité et de
 l’importance de l’affaire, de la responsabilité qu’il a assumée, du résultat obtenu et de la situation de son client.
 Art. 35
@@ -440,12 +437,13 @@ Art. 40(8) Arbitrage
 Si les parties en ont convenu ou le requièrent, les membres de la commission se constituent en tribunal arbitral
 et statuent sur l’existence et le montant de la créance.
 Art. 41(8)
+Source SILGENEVE PUBLIC, 7
+
+rsGE E 6 10: Loi sur la profession d’avocat (LPAv)
+
 Art. 41A(11) Garantie de l’indemnisation du défenseur de permanence
 L’Etat garantit à l’avocat intervenant dans le cadre de la permanence visée à l’article 8A une indemnité pour
 ses honoraires basée sur le tarif de l’assistance juridique majoré de 50%.
-silgeneve, 7
-
-rsGE E 6 10: Loi sur la profession d’avocat (LPAv)
 
 Chapitre VI
 
@@ -507,12 +505,12 @@ Procédure
 La loi sur la procédure administrative, du 12 septembre 1985, s’applique à la présente loi, dans la mesure où
 cette dernière n’y déroge pas.
 Art. 49A(2) Frais et émoluments
+Source SILGENEVE PUBLIC, 8
+
+rsGE E 6 10: Loi sur la profession d’avocat (LPAv)
 Le règlement d’application de la présente loi fixe les frais et émoluments de procédure, de tenue du registre et
 la rémunération des membres de la commission du barreau.
 Art. 50(7)
-silgeneve, 8
-
-rsGE E 6 10: Loi sur la profession d’avocat (LPAv)
 
 Chapitre VIII
 
@@ -574,13 +572,13 @@ dans sa teneur au 1er janvier 2009.(2)
 9 L’examen final du brevet d’avocat mentionné à l’alinéa 6, lettre a, et à l’alinéa 8 ci-dessus est organisé par la
 commission constituée à cet effet par le Conseil d’Etat et autonome de l’Ecole d’avocature. Cette commission
 sera dissoute de plein droit lorsqu’il n’y aura plus de candidat. En dérogation à l’article 8, alinéa 1, lettre a, de
+Source SILGENEVE PUBLIC, 9
+
+rsGE E 6 10: Loi sur la profession d’avocat (LPAv)
 la loi sur les commissions officielles, du 18 septembre 2009, des magistrats du pouvoir judiciaire peuvent siéger
 au sein de la commission d’examens; en application de l’article 16, alinéa 1, in fine, de la loi sur les commissions
 officielles, du 18 septembre 2009, les magistrats du pouvoir judiciaire ne sont pas rémunérés, sauf pour la
 préparation et la correction des examens écrits.(2)
-silgeneve, 9
-
-rsGE E 6 10: Loi sur la profession d’avocat (LPAv)
 
 Liste des infractions devant être considérées comme graves au sens de l’article 8A(15)
 1.
@@ -615,8 +613,6 @@ Liste des infractions devant être considérées comme graves au sens de l’art
 
 24.
 25.
-
-26.
 
 CP, art. 111 (meurtre)
 CP, art. 112 (assassinat)
@@ -667,13 +663,11 @@ CP, art. 140 ch. 3 (brigandage en bande ou auteur
 particulièrement dangereux)
 CP, art. 140 ch. 4 (brigandage lorsque l’auteur a mis la
 victime en danger de mort, lui a fait subir
-une lésion corporelle grave ou l’a traitée
-avec cruauté)
-CP, art. 144 al. 3 (dommages à la propriété)
-
-silgeneve, 10
+Source SILGENEVE PUBLIC, 10
 
 rsGE E 6 10: Loi sur la profession d’avocat (LPAv)
+
+26.
 27.
 
 28.
@@ -710,9 +704,10 @@ rsGE E 6 10: Loi sur la profession d’avocat (LPAv)
 54.
 55.
 56.
-57.
-58.
 
+une lésion corporelle grave ou l’a traitée
+avec cruauté)
+CP, art. 144 al. 3 (dommages à la propriété)
 CP, art. 146 al. 1 (escroquerie) en-dessous du plancher de
 100 000 francs lorsque le prévenu est
 étranger et titulaire d'un titre de séjour
@@ -767,11 +762,11 @@ CP, art. 191 (actes d’ordre sexuel commis sur une personne
 incapable de discernement ou de résistance)
 CP, art. 192 (actes d’ordre sexuel avec des personnes
 hospitalisées, détenues ou prévenues)
-CP, art. 193 (abus de la détresse)
-CP, art. 195 (encouragement à la prostitution)
-silgeneve, 11
+Source SILGENEVE PUBLIC, 11
 
 rsGE E 6 10: Loi sur la profession d’avocat (LPAv)
+57.
+58.
 59.
 
 60.
@@ -807,10 +802,8 @@ rsGE E 6 10: Loi sur la profession d’avocat (LPAv)
 85.
 86.
 
-87.
-
-88.
-
+CP, art. 193 (abus de la détresse)
+CP, art. 195 (encouragement à la prostitution)
 CP, art. 197 al. 4, 2e phrase (pornographie) lorsque le
 prévenu est étranger et titulaire
 d'un titre de séjour
@@ -865,13 +858,13 @@ est étranger et titulaire d'un titre de séjour
 CP, art. 264c (infractions graves aux conventions de
 Genève) lorsque le prévenu est étranger et
 titulaire d'un titre de séjour
-CP, art. 264d à 264h (autres crimes de guerre) lorsque le
-prévenu est étranger et titulaire d'un titre
-de séjour
-CP, art. 265 (haute trahison)
-silgeneve, 12
+
+Source SILGENEVE PUBLIC, 12
 
 rsGE E 6 10: Loi sur la profession d’avocat (LPAv)
+87.
+
+88.
 89.
 90.
 91.
@@ -903,9 +896,10 @@ rsGE E 6 10: Loi sur la profession d’avocat (LPAv)
 
 115.
 
-116.
-117.
-
+CP, art. 264d à 264h (autres crimes de guerre) lorsque le
+prévenu est étranger et titulaire d'un titre
+de séjour
+CP, art. 265 (haute trahison)
 CP, art. 266 (atteinte à l’indépendance de la Confédération)
 CP, art. 266 bis (entreprises et menées de l’étranger contre
 la sécurité de la Suisse)
@@ -958,17 +952,21 @@ LStup, art. 19 al. 2 avec plancher de la quantité de 70 g pour
 la cocaïne, de 120 g pour l’héroïne, de
 100 kg pour le cannabis et de 1 000 pilules
 pour l’ecstasy
+
+Source SILGENEVE PUBLIC, 13
+
+rsGE E 6 10: Loi sur la profession d’avocat (LPAv)
+116.
+117.
+
+RSG
+
 LStup, art. 20 al. 2 lorsque le prévenu est étranger et titulaire
 d'un titre de séjour
 fraude fiscale, détournement de l’impôt à la source ou autre
 infraction en matière de contributions de droit public passible
 d’une peine privative de liberté maximale d’un an ou plus
 lorsque le prévenu est étranger et titulaire d'un titre de séjour
-silgeneve, 13
-
-rsGE E 6 10: Loi sur la profession d’avocat (LPAv)
-
-RSG
 
 Intitulé
 
@@ -1002,6 +1000,8 @@ n.t. : 41A
 16. n.t. : rectification selon 7C/1, B 2 05
 (23/1, 30A/2)
 17. n.t. : rectification selon 7C/1, B 2 05
+(23/1, 30A/2)
+18. n.t. : rectification selon 7C/1, B 2 05
 (23/1, 30A/2)
 
 Date
@@ -1063,4 +1063,8 @@ vigueur
 
 14.05.2019
 
-silgeneve, 14
+31.08.2021
+
+31.08.2021
+
+Source SILGENEVE PUBLIC, 14
