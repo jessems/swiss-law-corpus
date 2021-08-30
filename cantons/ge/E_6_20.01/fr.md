@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "E 6 20.01"
 title: "Règlement sur l’exercice de la profession d’agent d’affaires"
 lang: "fr"
-version: "2019-05-14"
-source: "https://www.lexfind.ch/tolv/201392/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/218499/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31526"
 format: "pdf"
 ---
 
 rsGE E 6 20.01: Règlement sur l’exercice de la profession d’agent d’affaires (RPAA)
 
-Texte en vigueur
-Dernières modifications au 14 mai 2019
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 31 août 2021
 
 Règlement sur l’exercice de la
 profession d’agent d’affaires
@@ -48,50 +49,46 @@ des articles du tarif.
 Art. 3(3)
 Commission de taxation(18)
 1 Ils sont également tenus, si le client le demande, de soumettre leur note à la taxation d’une commission
-composée du président du Tribunal civil(19), qui la préside, du préposé à l’office cantonal des poursuites(24) et d’un
+composée du président du Tribunal civil(19), qui la préside, du préposé à l’office cantonal des poursuites (24) et d’un
 agent d’affaires. Ce dernier ainsi que son suppléant sont nommés par le Conseil d'Etat. (16)
 2 En cas d’empêchement ou de récusation, le président du tribunal est remplacé par un juge de ce tribunal
 désigné par lui, le préposé à l’office cantonal des poursuites (24) par le substitut de l’office cantonal des
 poursuites(24), et l’agent d’affaires par son suppléant.
 3 La commission juge en dernier ressort après avoir entendu les parties.
 4 Les fonctions sont gratuites. Un procès-verbal d’audience est soumis régulièrement au département de la
-sécurité, de l’emploi et de la santé(24).
+sécurité, de la population et de la santé(25).
 
 Chapitre II
 
 Exercice de la profession d’agent d’affaires – Conditions d’admission
 
-Art. 4(18)
-Autorité compétente
-Le département de la sécurité, de l’emploi et de la santé (24) (ci-après : département) est l’autorité compétente
-pour appliquer la loi et le présent règlement.
-Art. 5(13)
-Requête
+Art. 4(18) Autorité compétente
+Le département de la sécurité, de la population et de la santé (25) (ci-après : département) est l’autorité
+compétente pour appliquer la loi et le présent règlement.
+Art. 5(13) Requête
 1 Celui qui désire exercer la profession d'agent d'affaires doit adresser sa requête au département, en y
 joignant :
 a) un bref curriculum vitae, dans lequel il indique notamment, par ordre chronologique, ses diverses activités
 professionnelles antérieures;
 b) un acte de naissance;
-c) un extrait de son casier judiciaire suisse; les étrangers peuvent être invités à produire en outre un extrait
-de leur casier judiciaire étranger;
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE E 6 20.01: Règlement sur l’exercice de la profession d’agent d’affaires (RPAA)
+c) un extrait de son casier judiciaire suisse; les étrangers peuvent être invités à produire en outre un extrait
+de leur casier judiciaire étranger;
 d) un certificat de bonne vie et mœurs délivré par l'autorité compétente de son dernier domicile;
-e) une attestation délivrée par le Tribunal de protection de l’adulte et de l’enfant(21) certifiant qu'il a le plein
+e) une attestation délivrée par le Tribunal de protection de l’adulte et de l’enfant (21) certifiant qu'il a le plein
 exercice des droits civils;
 f) une attestation des offices compétents constatant qu'il ne tombe pas sous le coup de l'article 4, lettre g, de
 la loi.
 2 Si le département juge la requête recevable, le requérant doit subir avec succès un examen portant sur ses
 connaissances théoriques et pratiques.
-Art. 6(13)
-Dispense
+Art. 6(13) Dispense
 Sont dispensés de l'obligation de solliciter cette autorisation :
 a) ceux qui, sans en faire profession, agissent exceptionnellement en qualité de mandataire des parties
 auprès des offices;
 b) ceux qui, étant domiciliés dans un autre canton, y exercent la profession d'agent d'affaires.
-Art. 7(13)
-Cautionnement
+Art. 7(13) Cautionnement
 1 Le cautionnement des agents d'affaires est fixé à 10 000 francs. Il doit être fourni dès que l'examen prévu à
 l'article 5, alinéa 2, a été subi avec succès, ainsi que dans le cas de dispense d'examen.
 2 Le cautionnement consiste soit en argent ou en valeurs acceptées par le département, soit en une hypothèque
@@ -99,13 +96,11 @@ sur biens suffisants, soit en une assurance individuelle ou collective contract�
 reconnue en Suisse. S'il est constitué en espèces, il est déposé à la caisse des consignations de l'Etat et
 productif du taux d'intérêt pratiqué par ladite caisse.(14)
 3 Sur le vu de l'acte de cautionnement, le département décide si la garantie fournie est admissible.
-Art. 8(13)
-But du cautionnement
+Art. 8(13) But du cautionnement
 Le cautionnement garantit la gestion de l'agent d'affaires. Si celui-ci cesse d'exercer sa profession ou en cas
 de décès, le cautionnement ne peut être restitué qu'après un an. Si le cautionnement consiste en une
 assurance, l'agent d'affaires doit justifier périodiquement du paiement des primes.
-Art. 9(13)
-Emolument
+Art. 9(13) Emolument
 1 Le département perçoit un émolument de 500 francs pout toute autorisation délivrée.
 2 L'émolument est réduit à 20 francs s'il s'agit d'un changement d'adresse ou de qualités.
 
@@ -135,12 +130,14 @@ En cas d’échec, le candidat peut recourir contre le résultat de l’examen a
 la Cour de justice(19). Cette dernière ne peut contrôler que la légalité du résultat contesté, l’établissement
 arbitraire d’un fait étant assimilé à une violation du droit.
 Art. 11
+
 Commission d’examens(24)
-1 La commission d'examens, nommée par le Conseil d'Etat, se compose de 7 à 9 membres et de 2 suppléants,
-pris parmi les magistrats du pouvoir judiciaire, les professeurs ou chargés de cours à la faculté de droit, les
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
 
 rsGE E 6 20.01: Règlement sur l’exercice de la profession d’agent d’affaires (RPAA)
+1 La commission d'examens, nommée par le Conseil d'Etat, se compose de 7 à 9 membres et de 2 suppléants,
+
+pris parmi les magistrats du pouvoir judiciaire, les professeurs ou chargés de cours à la faculté de droit, les
 avocats inscrits au tableau et de 2 agents d'affaires au moins. Les préposés aux offices cantonaux des
 poursuites et des faillites(24) en font partie de droit.(16)
 2 La commission est présidée par le conseiller d'Etat chargé du département ou par un des membres de la
@@ -201,12 +198,14 @@ La commission de surveillance peut être convoquée par le département toutes l
 ou que la demande lui en est faite par un membre de la commission ou par une autorité judiciaire. Ces
 demandes doivent être motivées.
 Art. 23
+
 Compétences(18)
-1 La commission peut, suivant la gravité du cas, prononcer un avertissement, la censure, la suspension pour
-six mois au plus (retrait temporaire de l’autorisation) ou la destitution (retrait définitif de l’autorisation). Aucune
-silgeneve, 3
+Source SILGENEVE PUBLIC, 3
 
 rsGE E 6 20.01: Règlement sur l’exercice de la profession d’agent d’affaires (RPAA)
+1 La commission peut, suivant la gravité du cas, prononcer un avertissement, la censure, la suspension pour
+
+six mois au plus (retrait temporaire de l’autorisation) ou la destitution (retrait définitif de l’autorisation). Aucune
 de ces peines ne peut être prononcée contre l’agent d’affaires qu’après l’avoir entendu ou dûment appelé et
 par une décision motivée.
 2 Ces peines doivent être ratifiées par le département. Celui-ci n'est pas lié par le préavis de la commission de
@@ -259,6 +258,8 @@ n.t. : 4
 4)
 24. n.t. : rectification selon 7C/1, B 2 05 (3/1,
 3/2, 3/4, 4, 11 (note), 11/1)
+25. n.t. : rectification selon 7C/1, B 2 05 (3/4,
+4)
 
 Date
 d'adoption
@@ -344,4 +345,8 @@ vigueur
 
 14.05.2019
 
-silgeneve, 4
+31.08.2021
+
+31.08.2021
+
+Source SILGENEVE PUBLIC, 4
