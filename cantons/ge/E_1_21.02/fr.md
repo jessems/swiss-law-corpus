@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "E 1 21.02"
 title: "Règlement d’application de l’ordonnance fédérale sur l’activité à titre professionnel de mandataire visant à la conclusion d’un mariage ou à l’établissement d’un partenariat stable entre des personnes venant de l’étranger ou s’y rendant"
 lang: "fr"
-version: "2019-05-14"
-source: "https://www.lexfind.ch/tolv/201313/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/218421/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31713"
 format: "pdf"
 ---
 
 rsGE E 1 21.02: Règlement d’application de l’ordonnance fédérale sur l’activité à ...
 
-Texte en vigueur
-Dernières modifications au 14 mai 2019
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 31 août 2021
 
 Règlement d’application de
 l’ordonnance fédérale sur
@@ -36,11 +37,11 @@ ou à l’établissement d’un partenariat stable entre des personnes venant de
 arrête :
 Art. 1(5)
 Autorité compétente
-Le département de la sécurité, de l'emploi et de la santé(8), soit pour lui le service de police du commerce et de
-lutte contre le travail au noir(6) (ci-après : service), est chargé, en collaboration avec les services de police, de
-l'application de l'ordonnance fédérale et de la surveillance de l'activité à titre professionnel de mandataire visant
-à la conclusion d'un mariage ou à l'établissement d'un partenariat stable entre des personnes venant de
-l'étranger ou s'y rendant.
+Le département de l’économie et de l’emploi(9), soit pour lui le service de police du commerce et de lutte contre
+le travail au noir(6) (ci-après : service), est chargé, en collaboration avec les services de police, de l'application
+de l'ordonnance fédérale et de la surveillance de l'activité à titre professionnel de mandataire visant à la
+conclusion d'un mariage ou à l'établissement d'un partenariat stable entre des personnes venant de l'étranger
+ou s'y rendant.
 Art. 2(2)
 Procédure
 Les requêtes doivent être présentées au moins 2 mois à l'avance au moyen de la formule adéquate édictée par
@@ -63,14 +64,15 @@ Art. 6(2)
 Autorisation
 L'autorisation est accordée pour une durée de 5 ans et peut être renouvelée sur demande.
 Art. 7(2)
+
 Poursuite pénale
-1 En cas de violation des dispositions de l'ordonnance fédérale, le service dénonce l'infraction aux autorités
-pénales.
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE E 1 21.02: Règlement d’application de l’ordonnance fédérale sur l’activité à ...
-2 La procédure pénale est régie par le code de procédure pénale suisse, du 5 octobre 2007, et par l’article 11
+1 En cas de violation des dispositions de l'ordonnance fédérale, le service dénonce l'infraction aux autorités
 
+pénales.
+2 La procédure pénale est régie par le code de procédure pénale suisse, du 5 octobre 2007, et par l’article 11
 de la loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale, du 27 août 2009. (4)
 Art. 8
 Entrée en vigueur
@@ -97,6 +99,7 @@ Modifications :
 6. n.t. : rectification selon 7C/1, B 2 05 (1)
 7. n.t. : rectification selon 7C/1, B 2 05 (1)
 8. n.t. : rectification selon 7C/1, B 2 05 (1)
+9. n.t. : rectification selon 7C/1, B 2 05 (1)
 
 Date
 d'adoption
@@ -116,6 +119,7 @@ vigueur
 01.01.2017
 04.09.2018
 14.05.2019
+31.08.2021
 
 30.05.2006
 01.12.2007
@@ -125,5 +129,6 @@ vigueur
 01.01.2017
 04.09.2018
 14.05.2019
+31.08.2021
 
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
