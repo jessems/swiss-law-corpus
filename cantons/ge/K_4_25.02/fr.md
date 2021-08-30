@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "K 4 25.02"
 title: "Règlement d’exécution de la loi fédérale sur les produits chimiques"
 lang: "fr"
-version: "2019-05-14"
-source: "https://www.lexfind.ch/tolv/201730/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/218819/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31100"
 format: "pdf"
 ---
 
 rsGE K 4 25.02: Règlement d’exécution de la loi fédérale sur les produits chimiques ...
 
-Texte en vigueur
-Dernières modifications au 14 mai 2019
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 31 août 2021
 
 Règlement d’exécution de la loi
 fédérale sur les produits
@@ -39,21 +40,21 @@ Autorités d'exécution et procédure
 
 Art. 1
 Autorités compétentes
-1 Le département de la sécurité, de l'emploi et de la santé (11), soit pour lui le pharmacien cantonal, est l'autorité
-compétente pour l'exécution de la loi fédérale et des ordonnances fédérales dans le canton de Genève. Les
-alinéas 2, 3 et 4 du présent article sont réservés.
+1 Le département de la sécurité, de la population et de la santé (12), soit pour lui le pharmacien cantonal, est
+l'autorité compétente pour l'exécution de la loi fédérale et des ordonnances fédérales dans le canton de Genève.
+Les alinéas 2, 3 et 4 du présent article sont réservés.
 2 L’office cantonal de l’agriculture et de la nature (10) du département du territoire(9) est l'autorité compétente pour
 le contrôle des dispositions relatives à l'application des produits phytosanitaires en agriculture et horticulture
 productrice. En cas d'infraction à ces dispositions, il dénonce les faits au pharmacien cantonal afin que ce
 dernier prenne les mesures prévues par la loi fédérale.(7)
 3 Le service de l'air, du bruit et des rayonnements non ionisants du département du territoire (9) est l'autorité
 compétente pour l'application de l'article 87, alinéa 5, de l'ordonnance fédérale sur les produits chimiques. (8)
-4 L'office cantonal de l'inspection et des relations du travail du département de la sécurité, de l'emploi et de la
-santé(11) est l'autorité compétente pour le contrôle des dispositions relatives à la sécurité et à la santé des
-travailleurs découlant de la loi fédérale sur le travail dans l'industrie, l'artisanat et le commerce, du 13 mars
-1964, et de la loi fédérale sur l'assurance-accidents, du 20 mars 1981, dans les entreprises et les
-établissements d'enseignement lors de l'utilisation de substances ou préparations, ainsi que prévu à l'article 25,
-alinéa 2, de la loi fédérale.
+4 L'office cantonal de l'inspection et des relations du travail du département de l’économie et de l’emploi (12) est
+l'autorité compétente pour le contrôle des dispositions relatives à la sécurité et à la santé des travailleurs
+découlant de la loi fédérale sur le travail dans l'industrie, l'artisanat et le commerce, du 13 mars 1964, et de la
+loi fédérale sur l'assurance-accidents, du 20 mars 1981, dans les entreprises et les établissements
+d'enseignement lors de l'utilisation de substances ou préparations, ainsi que prévu à l'article 25, alinéa 2, de la
+loi fédérale.
 Art. 2
 Echange d'informations et collaboration
 Les autorités d'exécution échangent toute information nécessaire à l'accomplissement de leurs tâches et
@@ -68,20 +69,20 @@ des dispositions légales.
 Art. 4
 Prélèvement d'échantillon
 1 A titre d'expertise, les autorités peuvent prélever des échantillons ainsi que prévu à l'article 42 de la loi fédérale.
-2 Elles peuvent les faire analyser, notamment par le service de la consommation et des affaires vétérinaires ou
-le service de l'air, du bruit et des rayonnements non ionisants. Ces services sont consultés au préalable sur le
-choix des campagnes d'analyses.(8)
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE K 4 25.02: Règlement d’exécution de la loi fédérale sur les produits chimiques ...
-3 Les services précités facturent les analyses non conformes directement à la personne auprès de laquelle
+2 Elles peuvent les faire analyser, notamment par le service de la consommation et des affaires vétérinaires ou
 
+le service de l'air, du bruit et des rayonnements non ionisants. Ces services sont consultés au préalable sur le
+choix des campagnes d'analyses.(8)
+3 Les services précités facturent les analyses non conformes directement à la personne auprès de laquelle
 l'échantillon a été prélevé.
 Art. 5
 Décisions et voie de recours
 Les décisions prises par les autorités cantonales d'exécution selon l'article 42 de la loi fédérale peuvent faire
 l'objet d'un recours auprès de la chambre administrative de la Cour de justice (4). Le recours est régi par l’article
-132 de la loi sur l'organisation judiciaire, du 26 septembre 2010 (4), et par la loi sur la procédure administrative,
+132 de la loi sur l'organisation judiciaire, du 26 septembre 2010(4), et par la loi sur la procédure administrative,
 du 12 septembre 1985.
 Art. 6
 Tribunal pénal(4)
@@ -123,6 +124,8 @@ Modifications :
 1/2, 1/3, 1/4)
 10. n.t. : rectification selon 7C/1, B 2 05 (1/2)
 11. n.t. : rectification selon 7C/1, B 2 05 (1/1,
+1/4)
+12. n.t. : rectification selon 7C/1, B 2 05 (1/1,
 1/4)
 
 Date
@@ -171,4 +174,8 @@ vigueur
 18.02.2019
 14.05.2019
 
-silgeneve, 2
+31.08.2021
+
+31.08.2021
+
+Source SILGENEVE PUBLIC, 2
