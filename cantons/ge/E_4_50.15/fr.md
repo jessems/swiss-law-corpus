@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "E 4 50.15"
 title: "Règlement sur le service de probation et d'insertion"
 lang: "fr"
-version: "2019-05-14"
-source: "https://www.lexfind.ch/tolv/201365/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/220677/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31593"
 format: "pdf"
 ---
 
 rsGE E 4 50.15: Règlement sur le service de probation et d'insertion (RSPI)
 
-Texte en vigueur
-Dernières modifications au 14 mai 2019
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 31 août 2021
 
 Règlement sur le service de
 probation et d'insertion
@@ -33,7 +34,7 @@ de justice et police;(8)
 vu les règlements, les décisions et les recommandations de la Conférence latine des autorités cantonales
 compétentes en matière d'exécution des peines et des mesures;(8)
 vu les articles 5, alinéa 2, lettres d, f, g et h, 5, 6, alinéa 1, lettre c, 40 et 42 de la loi d’application du code pénal
-suisse et d’autres lois fédérales en matière pénale, du 27 août 2009, (8)
+suisse et d’autres lois fédérales en matière pénale, du 27 août 2009,(8)
 arrête :
 
 Chapitre I
@@ -47,10 +48,10 @@ règlement sur l’exécution des peines et mesures, du 19 mars 2014.
 Art. 2(8)
 
 Missions
-Missions découlant du code pénal
-1 Les compétences du service découlant du code pénal sont prévues par le règlement sur l’exécution des peines
-et mesures, du 19 mars 2014, et le règlement sur les formes alternatives d'exécution des peines, du 13
-décembre 2017.
+Missions découlant du code pénal suisse
+1 Les compétences du service découlant du code pénal suisse, du 21 décembre 1937, sont prévues par le
+règlement sur l’exécution des peines et mesures, du 19 mars 2014, et le règlement sur les formes alternatives
+d'exécution des peines, du 13 décembre 2017.
 Autres missions
 2 Le service a également pour mission de fournir :
 a) le suivi socio-judiciaire des personnes astreintes à des mesures de substitution à la détention provisoire
@@ -69,12 +70,11 @@ infractions, notamment en favorisant leur intégration sociale.(8)
 sécurité publique.
 3 Le service vérifie régulièrement le respect des conditions spécifiques fixées dans le jugement ou la décision
 instaurant l'assistance de probation et/ou les règles de conduite.
-Art. 4(8)
-
-Exercice de l'assistance sociale en milieu fermé
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE E 4 50.15: Règlement sur le service de probation et d'insertion (RSPI)
+Art. 4(8)
+Exercice de l'assistance sociale en milieu fermé
 L'assistance sociale en milieu fermé est fournie par le service, sous réserve des compétences des cantons du
 siège des établissements.
 
@@ -95,14 +95,14 @@ Société genevoise de probation
 2 La société est une association de droit privé qui apporte son aide aux personnes prévenues d'une infraction
 pénale et aux personnes ayant fait l'objet d'une condamnation pénale afin de favoriser l'intégration sociale ou
 une adaptation à la vie en société. Les statuts de la société sont approuvés par le Conseil d'Etat. Le conseiller
-d'Etat chargé du département de la sécurité, de l’emploi et de la santé(10), ou son délégué, fait partie de droit du
-comité, avec voix délibérative.
+d'Etat chargé du département de la sécurité, de la population et de la santé (11), ou son délégué, fait partie de
+droit du comité, avec voix délibérative.
 Fondation des Ateliers Feux-Verts
 3 La fondation est une fondation de droit privé qui a pour but de gérer des ateliers favorisant des mesures
 éducatives ainsi que la réinsertion sociale. La modification des buts de la fondation doit être approuvée par le
 Conseil d'Etat.
-4 La société et la fondation sont placées sous la surveillance du département de la sécurité, de l’emploi et de la
-santé(10).
+4 La société et la fondation sont placées sous la surveillance du département de la sécurité, de la population et
+de la santé(11).
 Art. 7(8)
 Rapports
 1 A la demande du juge ou de l'autorité d'exécution, dans le cadre de l’examen de la libération conditionnelle,
@@ -139,11 +139,13 @@ avec l’intéressé.
 Art. 10
 Aides accordées et contrôle
 1 Le service tient à la disposition des autorités compétentes le détail des aides financières accordées.
-2 Le contrôle financier et administratif est exercé dans le cadre défini notamment par la loi sur la gestion
-administrative et financière de l'Etat, du 4 octobre 2013, et la loi sur la surveillance de l'Etat, du 13 mars 2014.(6)
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
 
 rsGE E 4 50.15: Règlement sur le service de probation et d'insertion (RSPI)
+2 Le contrôle financier et administratif est exercé dans le cadre défini notamment par
+
+la loi sur la gestion
+administrative et financière de l'Etat, du 4 octobre 2013, et la loi sur la surveillance de l'Etat, du 13 mars 2014.(6)
 
 Chapitre IV
 
@@ -191,6 +193,8 @@ n.t. : 2°cons., 3°cons., 4°cons., 1, 2, 3/1,
 6/4)
 10. n.t. : rectification selon 7C/1, B 2 05 (6/2,
 6/4)
+11. n.t. : rectification selon 7C/1, B 2 05 (6/2,
+6/4)
 
 Date
 d'adoption
@@ -234,4 +238,8 @@ vigueur
 
 14.05.2019
 
-silgeneve, 3
+31.08.2021
+
+31.08.2021
+
+Source SILGENEVE PUBLIC, 3
