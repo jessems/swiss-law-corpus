@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "F 3 30.03"
 title: "Règlement sur les bains publics"
 lang: "fr"
-version: "2019-05-14"
-source: "https://www.lexfind.ch/tolv/201447/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/218554/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30947"
 format: "pdf"
 ---
 
 rsGE F 3 30.03: Règlement sur les bains publics (RBains)
 
-Texte en vigueur
-Dernières modifications au 14 mai 2019
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 31 août 2021
 
 Règlement sur les bains publics
 (RBains)
@@ -25,11 +26,9 @@ du 12 avril 1929
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu l’article 37, chiffre 1, de la loi pénale genevoise, du 20 septembre 1941, (3)
 arrête :
-Art. 1(13)
-Baignade dans le lac
+Art. 1(13) Baignade dans le lac
 Sauf indication expressément signalée, la baignade dans le lac est autorisée.
-Art. 2(13)
-Tenue appropriée(9)
+Art. 2(13) Tenue appropriée(9)
 Il est interdit de se baigner dans le lac (à partir des berges), le Rhône et les rivières sans être vêtu d'un costume
 de bain (maillot ou caleçon).
 Art. 2A
@@ -66,18 +65,18 @@ Les baigneurs doivent se conformer aux recommandations faites par le gardien ou 
 publique, pour l’observation du règlement et la sécurité des personnes. En cas d’infraction à ces
 recommandations, le gardien ou agent en dresse un procès-verbal et, suivant la gravité des circonstances,
 l’entrée des bains peut être interdite aux contrevenants, par l’autorité.
-Art. 6
-
-Horaires d’ouverture(9)
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE F 3 30.03: Règlement sur les bains publics (RBains)
+
+Art. 6
+Horaires d’ouverture(9)
 Il est interdit, dans les bains publics, de se baigner avant l’ouverture ou après la fermeture de l’établissement.
 Art. 7
 Instructions du département(9)
 Pour tout ce qui concerne la sécurité des baigneurs, le bon ordre et la décence dans les bains publics, le gardien
-doit se conformer aux instructions qui peuvent lui être données par le département de la sécurité, de l’emploi et
-de la santé(15).
+doit se conformer aux instructions qui peuvent lui être données par le département de la sécurité, de la
+population et de la santé(16).
 Art. 8
 Sanctions pénales(9)
 Les contrevenants aux dispositions qui précèdent sont passibles de peines de police.
@@ -110,6 +109,7 @@ a. : 1/2
 13. n.t. : 1, 2
 14. n.t. : rectification selon 7C/1, B 2 05 (7)
 15. n.t. : rectification selon 7C/1, B 2 05 (7)
+16. n.t. : rectification selon 7C/1, B 2 05 (7)
 
 Date
 d'adoption
@@ -149,6 +149,7 @@ vigueur
 05.04.2017
 04.09.2018
 14.05.2019
+31.08.2021
 
 18.05.2010
 03.09.2012
@@ -156,5 +157,6 @@ vigueur
 12.04.2017
 04.09.2018
 14.05.2019
+31.08.2021
 
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
