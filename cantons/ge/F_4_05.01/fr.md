@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "F 4 05.01"
 title: "Règlement d’application de la loi sur la prévention des sinistres, l’organisation et l’intervention des sapeurs-pompiers"
 lang: "fr"
-version: "2019-05-14"
-source: "https://www.lexfind.ch/tolv/201450/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/218557/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31343"
 format: "pdf"
 ---
 
 rsGE F 4 05.01: Règlement d’application de la loi sur la prévention des sinistres, ...
 
-Texte en vigueur
-Dernières modifications au 14 mai 2019
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 31 août 2021
 
 Règlement d’application de la loi
 sur la prévention des sinistres,
@@ -34,15 +35,14 @@ Chapitre I
 
 Dispositions générales
 
-Art. 1(19)
-Compétences
-1 Le département du territoire(33) et le département de la sécurité, de l’emploi et de la santé (34) sont chargés de
-l’application de la loi et du présent règlement. Ils agissent en qualité d’autorité de surveillance.
+Art. 1(19) Compétences
+1 Le département du territoire(33) et le département de la sécurité, de la population et de la santé(35) sont chargés
+de l’application de la loi et du présent règlement. Ils agissent en qualité d’autorité de surveillance.
 Département du territoire(33)
 2 Le département du territoire(33) est chargé de la prévention des sinistres (chapitre II).
 3 Il délègue tout ou partie de cette compétence à la direction de l’inspectorat de la construction (30).
-Département de la sécurité, de l’emploi et de la santé(34)
-4 Le département de la sécurité, de l’emploi et de la santé (34) est chargé de la défense contre les sinistres
+Département de la sécurité, de la population et de la santé(35)
+4 Le département de la sécurité, de la population et de la santé (35) est chargé de la défense contre les sinistres
 (chapitres III à V).
 5 Il délègue tout ou partie de cette compétence à l’office cantonal de la protection de la population et des affaires
 militaires(24) (ci-après : l’office cantonal(24)).
@@ -68,17 +68,16 @@ des voix.
 Chapitre II
 
 Prévention des sinistres
+Source SILGENEVE PUBLIC, 1
+
+rsGE F 4 05.01: Règlement d’application de la loi sur la prévention des sinistres, ...
 
 Section 1
 
 Dispositions générales
 
 Art. 4
-
 Définition
-silgeneve, 1
-
-rsGE F 4 05.01: Règlement d’application de la loi sur la prévention des sinistres, ...
 Par prévention, en entend toutes mesures propres à assurer la protection des personnes et des biens, à éviter
 un dommage et à limiter l’extension d’un sinistre.
 Art. 5
@@ -110,8 +109,7 @@ incombent à la direction de l’inspectorat de la construction(30).
 mission d’inspecter, de contrôler ou de surveiller.
 4 Ils sont tenus de conserver le secret vis-à-vis des tiers sur ce qu’ils ont pu apprendre dans l’accomplissement
 de leur tâche.
-Art. 7(15)
-Frais et émoluments
+Art. 7(15) Frais et émoluments
 Le tarif des interventions de l’office cantonal(24) et de la direction de l’inspectorat de la construction(30) est fixé par
 le Conseil d'Etat.
 Art. 8
@@ -135,12 +133,13 @@ notamment, par des contrats passés, en principe, avec les fournisseurs.
 3 Le département du territoire(33) peut exiger du propriétaire ou de l’exploitant le remplacement d’une installation
 ou d’un équipement si son état le justifie.
 Art. 10
+
 Adaptation
-Le propriétaire ou l’exploitant, lors de tout changement d’affectation de locaux, adapte les installations à la
-nouvelle situation.
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
 
 rsGE F 4 05.01: Règlement d’application de la loi sur la prévention des sinistres, ...
+Le propriétaire ou l’exploitant, lors de tout changement d’affectation de locaux, adapte les installations à la
+nouvelle situation.
 Art. 11
 Mise en conformité
 Le département du territoire(33), d’entente avec les autres départements concernés, peut demander des mesures
@@ -159,8 +158,8 @@ Service de défense interne des entreprises
 
 Art. 12
 Champ d’application
-1 L’entreprise peut être astreinte par le département de la sécurité, de l’emploi et de la santé(34) à créer un service
-de défense interne.
+1 L’entreprise peut être astreinte par le département de la sécurité, de la population et de la santé(35) à créer un
+service de défense interne.
 Entreprises soumises aux dispositions relatives à la protection civile
 2 Il en va de même, dès le 1er janvier 1995, pour les entreprises ou exploitations jusqu’alors astreintes à mettre
 sur pied un organisme de protection d’établissement.(2)
@@ -202,26 +201,25 @@ cas, l’accord du chef de corps du lieu de domicile est requis.
 4 Les officiers doivent, dans la mesure du possible, être domiciliés sur le territoire communal.
 Art. 18
 Effectif
-1 L’effectif de chaque corps est fixé par le département de la sécurité, de l’emploi et de la santé (34), après
+1 L’effectif de chaque corps est fixé par le département de la sécurité, de la population et de la santé (35), après
 consultation de la commune.
 2 Il comprend, au minimum :
 a) un chef de corps, son remplaçant et un ou plusieurs officiers;
 b) un sergent-major et un fourrier;
 c) des sergents, caporaux, appointés et sapeurs.
 3 L'organigramme de chaque corps est soumis à l’office cantonal (24).
-Art. 19
-
-Nomination des officiers(28)
-silgeneve, 3
+Source SILGENEVE PUBLIC, 3
 
 rsGE F 4 05.01: Règlement d’application de la loi sur la prévention des sinistres, ...
-1 Les nominations et promotions d’officiers sont proposées au département de la sécurité, de l’emploi et de la
 
-santé(34) par le maire ou le Conseil administratif, conformément à l’article 8 de la loi.
+Art. 19
+Nomination des officiers(28)
+1 Les nominations et promotions d’officiers sont proposées au département de la sécurité, de la population et
+de la santé(35) par le maire ou le Conseil administratif, conformément à l’article 8 de la loi.
 2 Elles interviennent, en principe, le 1er janvier ou le 1er juillet de chaque année.
 Art. 20(28) Nomination des instructeurs
-1 Les nominations à la fonction d’instructeur sont proposées au département de la sécurité, de l’emploi et de la
-santé(34) par l’office cantonal.
+1 Les nominations à la fonction d’instructeur sont proposées au département de la sécurité, de la population et
+de la santé(35) par l’office cantonal.
 2 La Fédération des corps de sapeurs-pompiers (ci-après : la fédération) peut proposer des candidatures à
 l’office cantonal.
 Art. 21
@@ -259,7 +257,7 @@ pour autant que les qualifications le permettent. L’adjudant fonctionne en qua
 Officier
 7 Les officiers doivent avoir subi avec succès un examen devant une commission composée de l’inspecteur
 cantonal du service du feu ou de son remplaçant et d’un officier, chef de corps du comité de la fédération; le
-département de la sécurité, de l’emploi et de la santé (34) fixe les conditions auxquelles les candidats doivent
+département de la sécurité, de la population et de la santé(35) fixe les conditions auxquelles les candidats doivent
 satisfaire pour pouvoir être promus officiers.(12)
 Premier-lieutenant
 8 La promotion au grade de premier-lieutenant intervient après 5 ans de service à titre de lieutenant, pour autant
@@ -268,25 +266,25 @@ Capitaine
 9 La nomination au grade de capitaine ou à la fonction de chef de corps ne peut intervenir qu’après 2 ans de
 service à titre de premier-lieutenant.(4)
 Dérogation
-10 Le département de la sécurité, de l’emploi et de la santé (34) peut accorder une dérogation, sur demande du
-maire ou du Conseil administratif.(4)
-Art. 24A(28) Conditions de promotion et de nomination des instructeurs
-silgeneve, 4
+10 Le département de la sécurité, de la population et de la santé(35) peut accorder une dérogation, sur demande
+du maire ou du Conseil administratif.(4)
+Source SILGENEVE PUBLIC, 4
 
 rsGE F 4 05.01: Règlement d’application de la loi sur la prévention des sinistres, ...
-1 Pour être nommé instructeur, le candidat doit avoir accompli la formation de base pour instructeur dispensée
 
+Art. 24A(28) Conditions de promotion et de nomination des instructeurs
+1 Pour être nommé instructeur, le candidat doit avoir accompli la formation de base pour instructeur dispensée
 par l’office cantonal ou être issu de l’Ecole suisse d’instructeur sapeur-pompier; le département de la sécurité,
-de l’emploi et de la santé(34) fixe les conditions auxquelles doivent satisfaire les candidats pour entrer dans le
-cursus de formation.
+de la population et de la santé(35) fixe les conditions auxquelles doivent satisfaire les candidats pour entrer dans
+le cursus de formation.
 2 Les instructeurs portent les grades de lieutenant, premier-lieutenant ou capitaine.
-3 Le département de la sécurité, de l’emploi et de la santé(34) définit les grades portés en fonction des formations
-accomplies.
+3 Le département de la sécurité, de la population et de la santé (35) définit les grades portés en fonction des
+formations accomplies.
 Art. 25
 Décision du Conseil d’Etat
-Le Conseil d’Etat décide, sur proposition du département de la sécurité, de l’emploi et de la santé (34), des grades
-correspondant à la fonction d’inspecteur cantonal, d’inspecteur cantonal adjoint, de chef de bataillon, de chef
-du service d’incendie et de secours; le grade tient compte des effectifs.
+Le Conseil d’Etat décide, sur proposition du département de la sécurité, de la population et de la santé (35), des
+grades correspondant à la fonction d’inspecteur cantonal, d’inspecteur cantonal adjoint, de chef de bataillon,
+de chef du service d’incendie et de secours; le grade tient compte des effectifs.
 Art. 26
 Absences
 1 Toute absence à un exercice doit faire l’objet d’une excuse écrite auprès du chef de corps avec motif à l’appui.
@@ -302,9 +300,9 @@ de congé, avec motif justificatif, adressée par écrit au chef de corps.
 Art. 28(28) Démissions
 1 Les démissions de sapeurs-pompiers doivent être adressées par écrit au chef de corps qui les transmet,
 dûment visées, au maire ou au Conseil administratif qui, pour les officiers, les fera suivre au département de la
-sécurité, de l’emploi et de la santé(34).
-2 Les démissions d’instructeurs doivent être adressées par écrit au département de la sécurité, de l’emploi et
-de la santé(34).
+sécurité, de la population et de la santé(35).
+2 Les démissions d’instructeurs doivent être adressées par écrit au département de la sécurité, de la population
+et de la santé(35).
 3 En cas de démission, exclusion ou décès, l’équipement reçu doit être restitué au corps, ou à l’office cantonal
 pour les instructeurs.
 Art. 29(28) Mutations
@@ -329,16 +327,15 @@ de corps et par l’office cantonal pour les instructeurs.(28)
 Art. 30A(19) Cartes de légitimation
 1 Sur requête des communes et aux frais de celles-ci, l’office cantonal(24) établit les cartes de légitimation des
 sapeurs-pompiers.
-2 Les cartes de légitimation sont établies pour une durée maximale de 10 ans et doivent être restituées à l’office
-cantonal(24), pour annulation, dans le mois qui suit notamment toute démission, exclusion ou tout changement
-de compagnie.
-silgeneve, 5
+Source SILGENEVE PUBLIC, 5
 
 rsGE F 4 05.01: Règlement d’application de la loi sur la prévention des sinistres, ...
-3 L’office
+2 Les cartes de légitimation sont établies pour une durée maximale de 10 ans et doivent être restituées à l’office
 
-cantonal(24) édicte des directives relatives à l’établissement des cartes de légitimation, après
-approbation du département de la sécurité, de l’emploi et de la santé(34).
+cantonal(24), pour annulation, dans le mois qui suit notamment toute démission, exclusion ou tout changement
+de compagnie.
+3 L’office cantonal(24) édicte des directives relatives à l’établissement des cartes de légitimation, après
+approbation du département de la sécurité, de la population et de la santé (35).
 Art. 31
 Cours, exercices et rapports
 1 Le chef de corps fixe, chaque année, le nombre et la durée des exercices, en fonction de l’importance du
@@ -355,7 +352,7 @@ la fréquence des contrôles.
 Art. 33
 Règlement communal
 Chaque commune peut établir un règlement de détail du corps qui est approuvé par le département de la
-sécurité, de l’emploi et de la santé(34).
+sécurité, de la population et de la santé(35).
 
 Chapitre IV
 
@@ -363,7 +360,7 @@ Matériel et équipement
 
 Art. 34
 Commission de l’équipement et du matériel
-Le département de la sécurité, de l’emploi et de la santé(34) nomme une commission de l’équipement et du
+Le département de la sécurité, de la population et de la santé(35) nomme une commission de l’équipement et du
 matériel chargée d’établir des normes uniformes pour les équipements, le matériel et les véhicules ainsi que
 pour les achats centralisés.
 Art. 35
@@ -378,8 +375,8 @@ Acquisitions
 La procédure pour les achats centralisés d’équipement, de matériel et de véhicules est fixée comme suit :
 a) l’office cantonal(24) soumet à la commission de l'équipement et du matériel des propositions d'acquisition
 pour préavis;(15)
-b) le département de la sécurité, de l’emploi et de la santé(34) propose aux communes la liste des acquisitions
-centralisées possibles ainsi que les conditions d’achat;
+b) le département de la sécurité, de la population et de la santé (35) propose aux communes la liste des
+acquisitions centralisées possibles ainsi que les conditions d’achat;
 c) l’office cantonal(24) est responsable de l'organisation de ces acquisitions et en contrôle l'utilisation.(15)
 Art. 37
 Locaux
@@ -400,24 +397,23 @@ Dispositions générales
 aux normes fixées par les Services industriels de Genève (ci-après : Services industriels) qui en vérifient la
 bonne exécution.
 3 En règle générale, les prises d’eau pour l’incendie sont distantes l’une de l’autre de 80 mètres.
-Art. 39
-
-Nouvelles constructions
-silgeneve, 6
+Source SILGENEVE PUBLIC, 6
 
 rsGE F 4 05.01: Règlement d’application de la loi sur la prévention des sinistres, ...
-1 L’office cantonal(24) détermine, pour les nouvelles constructions, le nombre et l'emplacement des prises d'eau
 
+Art. 39
+Nouvelles constructions
+1 L’office cantonal(24) détermine, pour les nouvelles constructions, le nombre et l'emplacement des prises d'eau
 pour l'incendie.(15)
 2 Il communique sa décision à la commune.
-3 Celle-ci peut recourir dans un délai de 30 jours auprès du département de la sécurité, de l’emploi et de la
-santé(34) qui tranche.
+3 Celle-ci peut recourir dans un délai de 30 jours auprès du département de la sécurité, de la population et de
+la santé(35) qui tranche.
 Art. 40
 Nouveaux aménagements
 Lors de nouvelles poses ou de réparations importantes sur des conduites d’eau, celles-ci sont adaptées afin
 d’assurer la quantité d’eau nécessaire à la lutte contre l’incendie.
 Art. 41(15) Travaux
-Les Services industriels avisent les autorités communales concernées, l’office cantonal(24) et le service d'incendie
+Les Services industriels avisent les autorités communales concernées, l’office cantonal (24) et le service d'incendie
 et de secours avant tout début de travaux sur le réseau hydraulique entraînant une interruption, même
 momentanée, de l'alimentation en eau.
 Art. 42
@@ -467,11 +463,11 @@ a) le dépannage d’ascenseurs ou l’ouverture de portes : de 100 francs à 2 
 b) la récupération d’insectes ou d’autres animaux : de 100 francs à 1 000 francs;
 c) la récupération d’objets : de 100 francs à 500 francs;
 d) le levage et le treuillage : de 400 francs à 2 000 francs;
-e) la lutte contre les inondations qui ne découlent pas des forces de la nature (pompage de l'eau) : de
-200 francs à 5 000 francs;
-silgeneve, 7
+Source SILGENEVE PUBLIC, 7
 
 rsGE F 4 05.01: Règlement d’application de la loi sur la prévention des sinistres, ...
+e) la lutte contre les inondations qui ne découlent pas des forces de la nature (pompage de l'eau) : de
+200 francs à 5 000 francs;
 f) la prévention de la chute de matériaux non consécutive à un phénomène météorologique : de 100 francs
 à 2 000 francs;
 g) le déclenchement erroné d’alarme automatique : de 500 francs à 2 000 francs.
@@ -484,8 +480,8 @@ Directives techniques
 
 (16)
 
-Art. 47(22) Etablissement des directives techniques(22)
-Le département de la sécurité, de l’emploi et de la santé (34) établit les directives techniques nécessaires à
+Art. 47(22) Etablissement des directives techniques (22)
+Le département de la sécurité, de la population et de la santé (35) établit les directives techniques nécessaires à
 l’application du présent règlement.
 
 Chapitre VIII
@@ -541,13 +537,12 @@ de l’inspectorat de la construction(30) avant leur impression.(17)
 1.5.
 
 Consigne pour hôtels, pensions, hôpitaux et assimilés
-
-1.6.
-
-Consigne « réception »
-silgeneve, 8
+Source SILGENEVE PUBLIC, 8
 
 rsGE F 4 05.01: Règlement d’application de la loi sur la prévention des sinistres, ...
+
+1.6.
+Consigne « réception »
 Cette consigne est destinée aux collaborateurs qui occupent ce poste, en permanence ou non. Elle indique
 comment :
 – l’alarme est annoncée depuis les chambres, couloirs ou autres locaux (téléphone, etc.);
@@ -594,7 +589,7 @@ Moyens de lutte contre le feu
 
 (rouge)
 
-silgeneve, 9
+Source SILGENEVE PUBLIC, 9
 
 rsGE F 4 05.01: Règlement d’application de la loi sur la prévention des sinistres, ...
 
@@ -608,7 +603,7 @@ Cheminements de fuite, voies d’évacuation, sorties de secours
 
 Modèle pour un établissement qui n'est pas équipé de détection automatique d'incendie
 
-silgeneve, 10
+Source SILGENEVE PUBLIC, 10
 
 rsGE F 4 05.01: Règlement d’application de la loi sur la prévention des sinistres, ...
 
@@ -616,7 +611,7 @@ rsGE F 4 05.01: Règlement d’application de la loi sur la prévention des sini
 
 Modèle pour un établissement qui est équipé de détection automatique d'incendie
 
-silgeneve, 11
+Source SILGENEVE PUBLIC, 11
 
 rsGE F 4 05.01: Règlement d’application de la loi sur la prévention des sinistres, ...
 
@@ -624,7 +619,7 @@ rsGE F 4 05.01: Règlement d’application de la loi sur la prévention des sini
 
 Modèle pour établissements hospitaliers
 
-silgeneve, 12
+Source SILGENEVE PUBLIC, 12
 
 rsGE F 4 05.01: Règlement d’application de la loi sur la prévention des sinistres, ...
 
@@ -633,7 +628,7 @@ rsGE F 4 05.01: Règlement d’application de la loi sur la prévention des sini
 Modèle à l'intention des responsables des bâtiments scolaires qui ne sont pas équipés de
 détection incendie automatique
 
-silgeneve, 13
+Source SILGENEVE PUBLIC, 13
 
 rsGE F 4 05.01: Règlement d’application de la loi sur la prévention des sinistres, ...
 
@@ -642,7 +637,7 @@ rsGE F 4 05.01: Règlement d’application de la loi sur la prévention des sini
 Modèle à l'intention des responsables des bâtiments scolaires qui sont équipés de
 détection incendie automatique
 
-silgeneve, 14
+Source SILGENEVE PUBLIC, 14
 
 rsGE F 4 05.01: Règlement d’application de la loi sur la prévention des sinistres, ...
 
@@ -651,7 +646,7 @@ rsGE F 4 05.01: Règlement d’application de la loi sur la prévention des sini
 Modèle à l'intention du corps enseignant des bâtiments scolaires qui ne sont pas équipés
 de détection incendie automatique
 
-silgeneve, 15
+Source SILGENEVE PUBLIC, 15
 
 rsGE F 4 05.01: Règlement d’application de la loi sur la prévention des sinistres, ...
 
@@ -660,7 +655,7 @@ rsGE F 4 05.01: Règlement d’application de la loi sur la prévention des sini
 Modèle à l'intention du corps enseignant des bâtiments scolaires qui sont équipés de
 détection incendie automatique
 
-silgeneve, 16
+Source SILGENEVE PUBLIC, 16
 
 rsGE F 4 05.01: Règlement d’application de la loi sur la prévention des sinistres, ...
 
@@ -687,7 +682,7 @@ l’équipe.
 Avant de quitter ce dernier, veillez à ce que les locaux soient vides,
 y compris les communs, vestiaires, toilettes, etc.
 
-silgeneve, 17
+Source SILGENEVE PUBLIC, 17
 
 rsGE F 4 05.01: Règlement d’application de la loi sur la prévention des sinistres, ...
 ¤ Fermez fenêtres, portes et rendez-vous au rapport du responsable
@@ -735,12 +730,11 @@ article 10, lettre d;
 incendie (AEAI).
 
 Intervention
-2.2.
-
-Alarme de l’équipe d’intervention
-silgeneve, 18
+Source SILGENEVE PUBLIC, 18
 
 rsGE F 4 05.01: Règlement d’application de la loi sur la prévention des sinistres, ...
+2.2.
+Alarme de l’équipe d’intervention
 L’alarme est donnée à cette équipe immédiatement lors :
 – du déclenchement d’une détection automatique d’incendie;
 – du déclenchement d’une extinction automatique;
@@ -797,14 +791,15 @@ Un microphone doit pouvoir être utilisé à condition d’être enclenché au m
 Trompes-klaxons
 Le son est intermittent, d’une fréquence d’une seconde environ. Il doit être audible dans l’ensemble des locaux.
 2.6.
+
 Gongs
+
+Source SILGENEVE PUBLIC, 19
+
+rsGE F 4 05.01: Règlement d’application de la loi sur la prévention des sinistres, ...
 Dans les crèches, garderies, écoles enfantines et primaires, l’évacuation est ordonnée par le gong de début et
 de fin de leçon. Les notes sont diffusées par intermittence, avec une fréquence d’une seconde entre chacune.
 La durée de fonctionnement est de 3 minutes.
-silgeneve, 19
-
-rsGE F 4 05.01: Règlement d’application de la loi sur la prévention des sinistres, ...
-
 2.7.
 Recherche de personne
 Ce type d’installation n’est admis que dans certains cas, tels que bâtiments hospitaliers et assimilés. Il doit
@@ -862,12 +857,12 @@ Selon l’importance du bâtiment, plusieurs emplacements de commande peuvent ê
 Pour les établissements scolaires le ou les dispositifs de commande doivent se trouver aux emplacements
 suivants :
 − dans le bureau ou la classe du maître principal ou de la maîtresse principale;
+Source SILGENEVE PUBLIC, 20
+
+rsGE F 4 05.01: Règlement d’application de la loi sur la prévention des sinistres, ...
 − dans la salle des maîtres;
 − dans l’appartement ou la loge du concierge;
 − dans la cabine de l’aula (accessible en tout temps) ou de la salle polyvalente;
-silgeneve, 20
-
-rsGE F 4 05.01: Règlement d’application de la loi sur la prévention des sinistres, ...
 − dans la cuisine lorsque cette dernière est utilisée par les cuisines scolaires.
 Un voyant lumineux doit confirmer la mise en fonction de l’installation.
 L’alarme est sans limite de temps, sauf cas particuliers réglés avec la direction de l’inspectorat de la
@@ -928,12 +923,12 @@ Ce responsable élabore les plans de sécurité correspondant aux particularité
 consignes :
 – pour l’équipe d’intervention;
 – pour l’équipe d’évacuation;
+Source SILGENEVE PUBLIC, 21
+
+rsGE F 4 05.01: Règlement d’application de la loi sur la prévention des sinistres, ...
 – pour l’ensemble du personnel ou des occupants de l’établissement.
 Il veille à la présence permanente de jour ou de nuit de l’effectif minimum de chaque équipe nécessaire à
 pouvoir assurer :
-silgeneve, 21
-
-rsGE F 4 05.01: Règlement d’application de la loi sur la prévention des sinistres, ...
 – rapidement l’alarme;
 – une intervention efficace;
 – une conduite correcte de l’évacuation.
@@ -992,12 +987,12 @@ Matériel
 Le matériel de lutte contre le feu comprend notamment :
 – les extincteurs;
 – les installations fixes, colonnes et postes incendie;
+Source SILGENEVE PUBLIC, 22
+
+rsGE F 4 05.01: Règlement d’application de la loi sur la prévention des sinistres, ...
 – les installations automatiques d’extinction (commande manuelle d’urgence);
 – l’outillage de pionnier;
 – autres matériels d’extinction homologués.
-silgeneve, 22
-
-rsGE F 4 05.01: Règlement d’application de la loi sur la prévention des sinistres, ...
 Ce matériel est contrôlé périodiquement et maintenu en état de fonctionnement.
 3.12.
 Alarme
@@ -1053,14 +1048,14 @@ Dans les établissements hospitaliers et assimilés, il est procédé au transfe
 Equipement
 Les membres de l’équipe d’évacuation sont reconnaissables au port d’un brassard de couleur verte.
 3.20.
-Alarme
-L’équipe d’évacuation doit pouvoir être alarmée en tout temps (directive No 2).
-3.21.
 
-Instruction
-silgeneve, 23
+Alarme
+Source SILGENEVE PUBLIC, 23
 
 rsGE F 4 05.01: Règlement d’application de la loi sur la prévention des sinistres, ...
+L’équipe d’évacuation doit pouvoir être alarmée en tout temps (directive No 2).
+3.21.
+Instruction
 L’instruction est adaptée au genre de l’entreprise, aux risques considérés et à la topographie des lieux. La
 connaissance des moyens d’alarme et des consignes, le dégagement des voies d’évacuation et des sorties de
 secours, y compris côté extérieur, doivent être particulièrement traités et rappelés.
@@ -1121,28 +1116,20 @@ Les communes peuvent commander une garde de préservation pour tout autre genre 
 chaque fois qu’elles le jugent nécessaire.
 L’office cantonal de la protection de la population et des affaires militaires (24) peut exiger une garde de
 préservation en fonction des risques et comme mesure compensatoire.
+Source SILGENEVE PUBLIC, 24
+
+rsGE F 4 05.01: Règlement d’application de la loi sur la prévention des sinistres, ...
 4.5.
 Missions
 Les gardes assument la prévention et la défense incendie.
 Elles contrôlent notamment :
-silgeneve, 24
-
-rsGE F 4 05.01: Règlement d’application de la loi sur la prévention des sinistres, ...
-–
-–
-–
-–
-–
-–
-–
-
-les accès réservés aux véhicules de secours officiels, ambulances et engins des services du feu;
-l’accessibilité des prises d’eau pour l’incendie;
-l’emplacement du ou des moyens d’alarme;
-le matériel mis à leur disposition;
-le dégagement des voies d’évacuation;
-l’ouverture des sorties de secours et, à l’extérieur, leur dégagement;
-la visibilité de la signalisation des premiers moyens d’intervention, des voies d’évacuation et des sorties de
+– les accès réservés aux véhicules de secours officiels, ambulances et engins des services du feu;
+– l’accessibilité des prises d’eau pour l’incendie;
+– l’emplacement du ou des moyens d’alarme;
+– le matériel mis à leur disposition;
+– le dégagement des voies d’évacuation;
+– l’ouverture des sorties de secours et, à l’extérieur, leur dégagement;
+– la visibilité de la signalisation des premiers moyens d’intervention, des voies d’évacuation et des sorties de
 secours.
 Les gardes n’assurent, en aucun cas, l’évacuation du public; cette dernière doit être exécutée par le personnel
 d’exploitation ou d’organisation.
@@ -1197,14 +1184,13 @@ Des dispositions particulières peuvent être exigées dans des constructions sp
 Locaux scolaires ouverts au public
 Les locaux scolaires mis à disposition du public tels que salles de gymnastique, piscines, aulas, salles de
 conférence, salles polyvalentes, théâtres, etc. sont assimilés à la législation sur les établissements recevant du
+Source SILGENEVE PUBLIC, 25
+
+rsGE F 4 05.01: Règlement d’application de la loi sur la prévention des sinistres, ...
 public. Les mêmes dispositions sont applicables pour les locaux d’enseignement occupés en dehors des heures
 normales d’exploitation (cours du soir, par exemple).
 5.4.
-
 Accès
-silgeneve, 25
-
-rsGE F 4 05.01: Règlement d’application de la loi sur la prévention des sinistres, ...
 L’accès aux bâtiments scolaires doit être garanti en tout temps (directive No 7).
 La largeur des portails est de 3 mètres et la hauteur de 4 mètres au minimum afin de permettre le passage des
 véhicules des services du feu.
@@ -1261,12 +1247,12 @@ agréés.
 La consigne officielle « en cas de sinistre » est affichée en permanence à proximité des moyens d’alarme
 (bouton-poussoir, appareil téléphonique).
 5.9.
-Formation du personnel
-Le personnel chargé de l’entretien doit être formé à la lutte contre le feu.
 
-silgeneve, 26
+Formation du personnel
+Source SILGENEVE PUBLIC, 26
 
 rsGE F 4 05.01: Règlement d’application de la loi sur la prévention des sinistres, ...
+Le personnel chargé de l’entretien doit être formé à la lutte contre le feu.
 Le personnel enseignant, le personnel soignant, les concierges et tous les responsables qui ont la charge
 d’élèves, de pensionnaires, de patients doivent être instruits en matière de prévention et de sécurité incendie,
 ainsi qu’aux consignes d’évacuation du bâtiment qu’ils occupent.
@@ -1293,7 +1279,7 @@ Les expositions, kermesses et manifestations similaires publiques ou privées pr
 l'intérieur de bâtiments ainsi que sous des tentes sont soumises notamment aux législations suivantes :
 – loi fédérale sur le commerce itinérant, du 23 mars 2001, et l'ordonnance fédérale sur le commerce itinérant,
 du 4 septembre 2002;
-– lois et règlements d’application du département de la sécurité, de l’emploi et de la santé(34);
+– lois et règlements d’application du département de la sécurité, de la population et de la santé (35);
 – prescriptions de la Ville de Genève et des communes en ce qui concerne l’empiètement sur le domaine
 public;
 – loi sur les constructions et les installations diverses, du 14 avril 1988;
@@ -1328,12 +1314,11 @@ Compétence : Services industriels de Genève (SIG).
 Toute installation électrique, même temporaire, doit être effectuée par un installateur électricien
 concessionnaire qui l’annonce au service d’électricité des SIG.
 Ce dernier contrôle l’installation.
-6.5.
-
-Aménagement décoratif
-silgeneve, 27
+Source SILGENEVE PUBLIC, 27
 
 rsGE F 4 05.01: Règlement d’application de la loi sur la prévention des sinistres, ...
+6.5.
+Aménagement décoratif
 Compétence : office cantonal de la protection de la population et des affaires militaires (24).
 L’office cantonal(24) susmentionné est compétent pour définir les matériaux et matières de décoration
 admissibles.
@@ -1390,16 +1375,16 @@ Divers
 Les expositions périodiques de grande importance peuvent faire l’objet de directives complémentaires aux
 présentes prescriptions.
 
+Source SILGENEVE PUBLIC, 28
+
+rsGE F 4 05.01: Règlement d’application de la loi sur la prévention des sinistres, ...
+
 Directive No 7
 
 Prévention et sécurité incendie
 Accès
 
 (26)
-
-silgeneve, 28
-
-rsGE F 4 05.01: Règlement d’application de la loi sur la prévention des sinistres, ...
 
 7.1.
 Bases légales
@@ -1464,12 +1449,12 @@ interdits,
 – la voie d'accès peut être réalisée en deux bandes de roulement de 1,25 m chacune au minimum et
 d'une bande de verdure centrale de maximum 1 m,
 – si la voie d'accès est réalisée en pavés perforés ou similaire, ses bordures seront clairement délimitées.
-7.5.
-
-Place de travail
-silgeneve, 29
+Source SILGENEVE PUBLIC, 29
 
 rsGE F 4 05.01: Règlement d’application de la loi sur la prévention des sinistres, ...
+
+7.5.
+Place de travail
 a) résistance : la résistance du sol de la zone de travail doit être de 8 kg/cm2 (pose des vérins);
 b) forme :
 – la largeur de la zone de travail doit être de 5 m au minimum,
@@ -1509,7 +1494,7 @@ La végétation ne doit pas gêner la manœuvre des engins de sauvetage du servi
 Schémas de principe
 Accessibilité
 
-silgeneve, 30
+Source SILGENEVE PUBLIC, 30
 
 rsGE F 4 05.01: Règlement d’application de la loi sur la prévention des sinistres, ...
 
@@ -1528,10 +1513,10 @@ Déclivité
 Chemin d’accès : max. 15%
 En position de travail : max. 11%
 
-silgeneve, 31
+Bande de roulement
+Source SILGENEVE PUBLIC, 31
 
 rsGE F 4 05.01: Règlement d’application de la loi sur la prévention des sinistres, ...
-Bande de roulement
 Largeur
 d’une
 bande
@@ -1578,6 +1563,7 @@ sur décision du DIER
 7. n. : 1.1 phr. 3 de la directive N° 1,
 2.1 phr. 6 de la directive N° 2,
 3.1 phr. 5 de la directive N° 3
+4.1 phr. 4 de la directive N° 4,
 
 Date
 d'adoption
@@ -1613,10 +1599,9 @@ vigueur
 
 01.08.1998
 
-silgeneve, 32
+Source SILGENEVE PUBLIC, 32
 
 rsGE F 4 05.01: Règlement d’application de la loi sur la prévention des sinistres, ...
-4.1 phr. 4 de la directive N° 4,
 5.1 phr. 3 de la directive N° 5,
 6.1 phr. 4 de la directive N° 6,
 7.1 phr. 11 de la directive N° 7,
@@ -1676,6 +1661,7 @@ n.t. : chap. VI
 24. n.t. : rectification selon 7C/1, B 2 05 (1/5,
 2/4, 7, 14/3, 15/2, 15/3, 16/2, 18/3, 21/d,
 29, 30A/1, 30A/2, 30A/3, 31/3, 32/2,
+35/1a, 35/2, 36/a, 36/c, 37/3, 39/1, 41,
 
 02.09.1998
 14.02.2003
@@ -1737,10 +1723,9 @@ n.t. : chap. VI
 
 04.03.2013
 
-silgeneve, 33
+Source SILGENEVE PUBLIC, 33
 
 rsGE F 4 05.01: Règlement d’application de la loi sur la prévention des sinistres, ...
-35/1a, 35/2, 36/a, 36/c, 37/3, 39/1, 41,
 45/1, directives 3.4, 3.6, 3.10, 3.13, 3.14,
 3.22, 3.23, 4.2, 4.3, 4.4, 4.8, 5.11, 6.1,
 6.3, 6.5, 6.6, 6.7, 6.9)
@@ -1774,6 +1759,11 @@ directive N° 1
 28/2, 30A/3, 33, 34, 36/b, 39/3, 47,
 directive 6.1)
 34. n.t. : rectification selon 7C/1, B 2 05 (1/1,
+1/4 (sous-note), 1/4, 12/1, 18/1, 19/1,
+20/1, 24/7, 24/10, 24A/1, 24A/3, 25, 28/1,
+28/2, 30A/3, 33, 34, 36/b, 39/3, 47,
+directive 6.1)
+35. n.t. : rectification selon 7C/1, B 2 05 (1/1,
 1/4 (sous-note), 1/4, 12/1, 18/1, 19/1,
 20/1, 24/7, 24/10, 24A/1, 24A/3, 25, 28/1,
 28/2, 30A/3, 33, 34, 36/b, 39/3, 47,
@@ -1815,4 +1805,8 @@ directive 6.1)
 
 14.05.2019
 
-silgeneve, 34
+31.08.2021
+
+31.08.2021
+
+Source SILGENEVE PUBLIC, 34
