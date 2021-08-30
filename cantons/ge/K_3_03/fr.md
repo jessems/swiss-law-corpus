@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "K 3 03"
 title: "Loi sur la commission de surveillance des professions de la santé et des droits des patients"
 lang: "fr"
-version: "2019-05-14"
-source: "https://www.lexfind.ch/tolv/201720/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/220681/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31732"
 format: "pdf"
 ---
 
-rsGE K 3 03: Loi sur la commission de surveillance des professions de la santé et ...
+rsGE K 3 03: Loi sur la commission de surveillance des professions de la santé et des droits des ...
 
-Texte en vigueur
-Dernières modifications au 14 mai 2019
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 31 août 2021
 
 Loi sur la commission de
 surveillance des professions de
@@ -41,8 +42,8 @@ par la loi sur la santé, du 7 avril 2006;
 b) au respect du droit des patients.(6)
 Art. 2
 Rattachement
-1 La commission de surveillance est rattachée administrativement au département de la sécurité, de l’emploi et
-de la santé(12) (ci-après : département).
+1 La commission de surveillance est rattachée administrativement au département de la sécurité, de la
+population et de la santé(13) (ci-après : département).
 2 Elle exerce en toute indépendance les compétences consultatives et décisionnaires que la présente loi lui
 confère.
 
@@ -73,19 +74,18 @@ l) 1 ophtalmologue;
 m) 1 gynécologue.
 4 Les membres titulaires sans droit de vote sont :
 a) le directeur de la direction générale de la santé;
+Source SILGENEVE PUBLIC, 1
+
+rsGE K 3 03: Loi sur la commission de surveillance des professions de la santé et des droits des ...
 b) le médecin cantonal;
 c) le pharmacien cantonal.
-silgeneve, 1
-
-rsGE K 3 03: Loi sur la commission de surveillance des professions de la santé et ...
 5 Lorsque la nature de l'affaire le justifie, la commission de surveillance peut, de cas en cas, associer à ses
-
 travaux, avec droit de vote, tout autre praticien ou spécialiste de la branche concernée par l'affaire en cause.
 6 Pour les affaires vétérinaires, le vétérinaire cantonal assiste aux séances, sans droit de vote.
 Art. 4
 Nomination
 1 Le président et les membres visés par l'article 3, alinéas 3 et 4, de la présente loi sont nommés par le Conseil
-d'Etat, à l'exception des membres visés à l'article 3, alinéa 3, lettre i, qui sont nommés par le Grand Conseil.(9)
+d'Etat, à l'exception des membres visés à l'article 3, alinéa 3, lettre i, qui sont nommés par le Grand Conseil. (9)
 2 Deux des membres visés à l'article 3, alinéa 3, lettres a à c, doivent être choisis hors des établissements
 publics médicaux.(9)
 3 Simultanément à la nomination des membres, il est procédé à la désignation d'un nombre égal de suppléants,
@@ -142,14 +142,12 @@ Art. 9
 Qualité de partie
 Le patient qui saisit la commission de surveillance, la personne habilitée à décider des soins en son nom, le
 professionnel de la santé ou l'institution de santé mis en cause ont la qualité de partie.
+Source SILGENEVE PUBLIC, 2
+
+rsGE K 3 03: Loi sur la commission de surveillance des professions de la santé et des droits des ...
 Art. 10
-
 Bureau
-silgeneve, 2
-
-rsGE K 3 03: Loi sur la commission de surveillance des professions de la santé et ...
 1 La commission de surveillance constitue en son sein un bureau de 5 membres, dont le médecin cantonal et
-
 le pharmacien cantonal, chargé de l’examen préalable des plaintes, dénonciations et dossiers dont elle s’est
 saisie d’office.(7)
 2 Lorsqu’il est saisi d’une plainte, le bureau peut décider :
@@ -213,9 +211,9 @@ qu’elles ont un délai de 3 mois pour négocier un protocole d’accord.
 4 En cas d’accord, les parties signent un protocole qui en atteste, lequel est communiqué pour information au
 bureau ou à la sous-commission précédemment chargée de l’instruction. Dans le cas contraire, le médiateur
 informe le bureau ou la sous-commission de l’échec de la médiation.
-silgeneve, 3
+Source SILGENEVE PUBLIC, 3
 
-rsGE K 3 03: Loi sur la commission de surveillance des professions de la santé et ...
+rsGE K 3 03: Loi sur la commission de surveillance des professions de la santé et des droits des ...
 5 Le médiateur est tenu de garder le secret sur les faits dont il a acquis la connaissance dans l’exercice de la
 
 médiation. Quelle que soit l’issue de celle-ci, aucune des parties ne peut se prévaloir de ce qui a été déclaré
@@ -251,7 +249,7 @@ c) deux médecins dont l'un choisi hors des établissements publics médicaux.
 3 Pour les cas où l'affaire concerne une profession non représentée dans les membres visés à l'alinéa 2, il doit
 également être fait appel à son représentant.
 4 Lorsque la commission de surveillance se prononce sur une question de principe ou change de jurisprudence,
-sa décision doit être entérinée par 7 de ses membres au moins. (6)
+sa décision doit être entérinée par 7 de ses membres au moins.(6)
 Art. 19(1) Préavis
 La commission de surveillance émet un préavis à l’intention du département lorsqu’elle constate, au terme de
 l’instruction, qu’un professionnel de la santé ou qu’une institution de santé a commis une violation de ses
@@ -261,8 +259,8 @@ santé, du 7 avril 2006.
 Art. 20
 Décision
 1 En cas de violation des droits des patients, la commission de surveillance peut émettre une injonction
-impérative au praticien concerné sous menace des peines prévues à l'article 292 du code pénal ou une décision
-constatatoire.
+impérative au praticien concerné sous menace des peines prévues à l'article 292 du code pénal suisse, du 21
+décembre 1937, ou une décision constatatoire.
 2 En cas de violation des dispositions de la loi sur la santé, du 7 avril 2006, la commission de surveillance est
 également compétente pour prononcer un avertissement, un blâme et/ou une amende jusqu'à 20 000 francs.(6)
 3 Si aucune violation n’est constatée, elle procède au classement de la procédure.
@@ -279,9 +277,9 @@ Art. 22
 Recours
 1 Les décisions prises en vertu de l’article 7, alinéas 1, lettres a et b, et 2, peuvent faire l’objet, dans un délai de
 30 jours, d’un recours à la chambre administrative de la Cour de justice (5), laquelle a accès au dossier médical
-silgeneve, 4
+Source SILGENEVE PUBLIC, 4
 
-rsGE K 3 03: Loi sur la commission de surveillance des professions de la santé et ...
+rsGE K 3 03: Loi sur la commission de surveillance des professions de la santé et des droits des ...
 du patient concerné. Il lui appartient de prendre les mesures nécessaires au maintien de la confidentialité des
 données auxquelles elle a ainsi accès.(2)
 2 Le plaignant, au sens de l’article 8, alinéa 1 de la présente loi, ne peut pas recourir contre les sanctions
@@ -382,20 +380,23 @@ vigueur
 19.12.2015
 04.09.2018
 
-silgeneve, 5
+Source SILGENEVE PUBLIC, 5
 
-rsGE K 3 03: Loi sur la commission de surveillance des professions de la santé et ...
+rsGE K 3 03: Loi sur la commission de surveillance des professions de la santé et des droits des ...
 11. n. : (d. : 10/3-4 >> 10/4-5) 10/3;
 n.t. : 10/2, 16, 32;
 a. : 7/1b (d. : 7/1c >> 7/1b)
 12. n.t. : rectification selon 7C/1, B 2 05 (2/1)
+13. n.t. : rectification selon 7C/1, B 2 05 (2/1)
 
 21.09.2018
 
 17.11.2018
 
 14.05.2019
+31.08.2021
 
 14.05.2019
+31.08.2021
 
-silgeneve, 6
+Source SILGENEVE PUBLIC, 6
