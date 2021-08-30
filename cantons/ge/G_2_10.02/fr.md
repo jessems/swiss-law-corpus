@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "G 2 10.02"
 title: "Règlement d’application des dispositions fédérales sur la protection des biens culturels en cas de conflit armé"
 lang: "fr"
-version: "2019-05-14"
-source: "https://www.lexfind.ch/tolv/201461/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/218568/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31478"
 format: "pdf"
 ---
 
 rsGE G 2 10.02: Règlement d’application des dispositions fédérales sur la protection ...
 
-Texte en vigueur
-Dernières modifications au 14 mai 2019
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 31 août 2021
 
 Règlement d’application des
 dispositions fédérales sur la
@@ -37,8 +38,8 @@ Dispositions générales
 
 Art. 1(4)
 Autorité compétente
-Le département de la sécurité, de l’emploi et de la santé(16) (ci-après : département) est chargé de l’application
-des dispositions fédérales sur la protection des biens culturels en cas de conflit armé.
+Le département de la sécurité, de la population et de la santé (17) (ci-après : département) est chargé de
+l’application des dispositions fédérales sur la protection des biens culturels en cas de conflit armé.
 Art. 2
 Organes
 Le département dispose :
@@ -68,15 +69,13 @@ L'office, rattaché à l’office cantonal de la protection de la population et 
 d'exécution du département.
 
 Chapitre II
-Art. 7
 
 Tâches du canton, des communes et des particuliers
-
-Tâches du canton
-
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE G 2 10.02: Règlement d’application des dispositions fédérales sur la protection ...
+Art. 7
+Tâches du canton
 Le canton, assurant la liaison avec le Département fédéral de la défense, de la protection de la population et
 des sports(13), est responsable des tâches principales suivantes :
 a) désignation des biens culturels à protéger se trouvant sur son territoire;
@@ -109,15 +108,15 @@ confiés :
 6° entretien des abris et du matériel,(4)
 7° incorporation et tenue du contrôle des personnes astreintes,(4)
 8° organisation des exercices pour le personnel,(4)
-9° préparation de l’évacuation des biens meubles désignés.(4)
+9° préparation de l’évacuation des biens meubles désignés. (4)
 Art. 9
 Particuliers
 1 Les particuliers, propriétaires de biens culturels désignés sont responsables des tâches principales suivantes :
 a) information à donner au canton sur les biens culturels qui sont leur propriété ou leur sont confiés;
 b) exécution des mesures pour ces biens :
 1° construction des abris ou aménagement des abris de fortune et d’autres installations de protection,
-2° constitution des documents pour les biens meubles et immeubles en collaboration avec l’office et/ou
-les organisations de protection civile,(4)
+2° constitution des documents pour les biens meubles et immeubles en collaboration avec l’office et/ou les
+organisations de protection civile,(4)
 3° acquisition du matériel prescrit,
 4° entretien des abris et du matériel;
 c) préparation de l’évacuation des biens meubles désignés.
@@ -142,7 +141,6 @@ G 2 10.02 R d’application des dispositions
 fédérales sur la protection des
 biens culturels en cas de conflit
 armé
-Modifications :
 
 Date
 d'adoption
@@ -154,9 +152,10 @@ vigueur
 
 04.11.1976
 
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
 
 rsGE G 2 10.02: Règlement d’application des dispositions fédérales sur la protection ...
+Modifications :
 1. n.t. : 12/1
 2. n.t. : dénomination du département (1)
 3. n.t. : dénomination du département (1,
@@ -182,6 +181,7 @@ chap. III), 10 et 12 (d. : 11 >> 10)
 14. n.t. : rectification selon 7C/1, B 2 05 (1)
 15. n.t. : rectification selon 7C/1, B 2 05 (1)
 16. n.t. : rectification selon 7C/1, B 2 05 (1)
+17. n.t. : rectification selon 7C/1, B 2 05 (1)
 
 25.06.1980
 20.12.1989
@@ -222,9 +222,11 @@ chap. III), 10 et 12 (d. : 11 >> 10)
 15.05.2014
 04.09.2018
 14.05.2019
+31.08.2021
 
 15.05.2014
 04.09.2018
 14.05.2019
+31.08.2021
 
-silgeneve, 3
+Source SILGENEVE PUBLIC, 3
