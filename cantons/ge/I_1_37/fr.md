@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "I 1 37"
 title: "Loi sur l'aide aux entreprises"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/201510/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/218612/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31458"
 format: "pdf"
 ---
 
 rsGE I 1 37: Loi sur l'aide aux entreprises (LAE)
 
-Texte en vigueur
-Dernières modifications au 1er janvier 2021
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 31 août 2021
 
 Loi sur l'aide aux entreprises
 (LAE)
@@ -56,7 +57,7 @@ b) elle vise en principe à s’assurer un avantage compétitif clairement ident
 c) le soutien apporté ne crée pas de distorsion de concurrence sur le marché cantonal;
 d) elle respecte les conventions collectives ou l’usage local en matière de conditions de travail;
 e) elle n'est pas l'objet, au moment de l'octroi de l'aide, d'une sanction entrée en force au titre de l'article 13
-de la loi fédérale concernant des mesures en matière de lutte contre le travail au noir, du 17 juin 2005;(2)
+de la loi fédérale concernant des mesures en matière de lutte contre le travail au noir, du 17 juin 2005; (2)
 f) son activité respecte les principes du développement durable.(2)
 Art. 4
 Nature des aides
@@ -66,19 +67,20 @@ b) de prise de participations;
 c) de financement d'un mandat relatif à l'avenir économique et commercial d'une entreprise;
 d) d’avance de liquidités remboursable à court terme;
 e) de contribution sous forme d'un prêt pour la prise en charge d'un différentiel de taux de change;
-f) de contribution sous forme de prêt pour la prise en charge partielle d'intérêts; (8)
+f) de contribution sous forme de prêt pour la prise en charge partielle d'intérêts;(8)
 g) de contribution exceptionnelle, sous forme de prêt, pour soutenir l'économie. (11)
 2 La fondation s’entoure de tous les renseignements nécessaires à l’appréciation du risque et peut solliciter une
 analyse complémentaire du dossier par une banque ou une entité compétente.
+
+Source SILGENEVE PUBLIC, 1
+
+rsGE I 1 37: Loi sur l'aide aux entreprises (LAE)
 3 La fondation peut exiger de l’entreprise sollicitant une aide ou en bénéficiant qu’elle se fasse assister d’un ou
+
 plusieurs experts externes et indépendants susceptibles d’accompagner les dirigeants de l’entreprise
 concernée et/ou procède à un audit.
 Art. 5
-
 Cautionnement
-silgeneve, 1
-
-rsGE I 1 37: Loi sur l'aide aux entreprises (LAE)
 Le cautionnement peut être contracté en général pour 7 ans.
 Art. 6(3)
 Prises de participations
@@ -132,16 +134,15 @@ correspondant à 1,20 franc contre 1 euro, avant le 15 janvier 2015.
 2 Le montant maximal du prêt avancé par la fondation, est de 100 000 francs par entreprise et par an. Il est
 octroyé pour une durée de 2 ans maximum.
 3 Les entreprises bénéficiaires sont cumulativement :
+Source SILGENEVE PUBLIC, 2
+
+rsGE I 1 37: Loi sur l'aide aux entreprises (LAE)
 a) des petites et moyennes entreprises industrielles ou productrices du secteur secondaire;
 b) exportatrices et/ou sous-traitantes d'entreprises exportatrices;
 c) démontrant qu’une part significative du chiffre d'affaires généré par leurs clients et/ou les clients de leurs
 donneurs d'ordres est impactée par la variation de cours du franc suisse;
 d) démontrant une baisse de marge brute sur les contrats en cours au moment du dépôt de la demande.
-silgeneve, 2
-
-rsGE I 1 37: Loi sur l'aide aux entreprises (LAE)
 4 Le prêt octroyé par la fondation est remboursable dès 2 ans après le début de l'aide et sur une période
-
 maximale de 7 ans.
 Art. 7C(8) Prise en charge partielle d'intérêts
 1 Afin de permettre aux entreprises de faire face aux difficultés engendrées par la variation du cours de change
@@ -193,16 +194,15 @@ en déterminant sa solvabilité et sa capacité à faire face à ses engagements
 3 La fondation n’entre pas en matière si :
 a) l’entreprise connaît des difficultés financières chroniques et répétées;
 b) l’entreprise présente des déficiences structurelles menaçant sa viabilité;
-c) la direction et la gestion de l’entreprise présentent des faiblesses évidentes et significatives.
-4 La fondation rend une décision qu’elle communique au requérant ou à son mandataire.
-Art. 11
-
-Obligation générale de renseigner
-silgeneve, 3
+Source SILGENEVE PUBLIC, 3
 
 rsGE I 1 37: Loi sur l'aide aux entreprises (LAE)
-1 Le requérant ou le bénéficiaire de l’aide collabore à l’instruction du dossier et renseigne régulièrement la
+c) la direction et la gestion de l’entreprise présentent des faiblesses évidentes et significatives.
+4 La fondation rend une décision qu’elle communique au requérant ou à son mandataire.
 
+Art. 11
+Obligation générale de renseigner
+1 Le requérant ou le bénéficiaire de l’aide collabore à l’instruction du dossier et renseigne régulièrement la
 fondation afin de lui présenter une image fidèle et transparente de la marche de ses affaires, conformément
 aux exigences de la fondation.
 2 Il permet en tout temps le contrôle du respect des conventions collectives ou usages le cas échéant
@@ -216,9 +216,9 @@ ainsi que les rapports de propriété du capital.
 Art. 12
 Sanctions
 1 En cas de refus de renseigner, d’infraction aux obligations découlant de la présente loi ou des charges et
-conditions assorties à la décision d’aide, la fondation dénonce le cas au département du développement
-économique(10), qui peut infliger à l’entreprise ou à ses dirigeants pris individuellement une amende
-administrative d’un montant maximal de 50 000 francs ou toute autre sanction jugée nécessaire.
+conditions assorties à la décision d’aide, la fondation dénonce le cas au département de l’économie et de
+l’emploi(13), qui peut infliger à l’entreprise ou à ses dirigeants pris individuellement une amende administrative
+d’un montant maximal de 50 000 francs ou toute autre sanction jugée nécessaire.
 2 L’article 357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique. (5)
 Art. 13
 Voies de recours
@@ -258,19 +258,17 @@ la fondation pour pertes sur cautionnements et avances de liquidités. (3)
 4 Le versement de la subvention perdure jusqu’à l’évaluation prévue à l’article 19.
 
 Titre IV
+Art. 17
 
 Dispositions finales et transitoires
-
-Art. 17
 Dispositions d'application
+Source SILGENEVE PUBLIC, 4
+
+rsGE I 1 37: Loi sur l'aide aux entreprises (LAE)
 Le Conseil d'Etat édicte les dispositions nécessaires à l'application de la présente loi.
 Art. 18
 Compétence
-Le département du développement économique(10) est chargé de la mise en œuvre de la présente loi.
-silgeneve, 4
-
-rsGE I 1 37: Loi sur l'aide aux entreprises (LAE)
-
+Le département de l’économie et de l’emploi(13) est chargé de la mise en œuvre de la présente loi.
 Art. 19
 Clause d’évaluation
 1 La présente loi fait l’objet d’une évaluation 2 ans après l’entrée en vigueur de l’article 7A. (3)
@@ -309,6 +307,8 @@ n.t. : 4/1, 6, 7 (note), 7/1, 7/3, 9, 14/1,
 (12/1, 18)
 11. n. : 4/1g, 7D
 12. n. : 7E; n.t. : 14/1
+13. n.t. : rectification selon 7C/1, B 2 05
+(12/1, 18)
 
 Date
 d'adoption
@@ -354,8 +354,10 @@ vigueur
 
 12.03.2020
 29.01.2021
+31.08.2021
 
 12.03.2020
 01.01.2021
+31.08.2021
 
-silgeneve, 5
+Source SILGENEVE PUBLIC, 5
