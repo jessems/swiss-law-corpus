@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "153.11"
 title: "Verordnung zur Arbeitszeit"
 lang: "de"
-version: "2021-05-01"
-source: "https://www.lexfind.ch/tolv/206378/de"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/208276/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3044"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 zur Arbeitszeit
-Vom 4. Januar 2000 (Stand 1. Mai 2021)
+Vom 4. Januar 2000 (Stand 31. August 2021)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 39 Abs. 2 des Gesetzes vom 25. September 19971) über die
@@ -145,8 +145,7 @@ Der Zeitsaldo am Jahresende darf um maximal 80 Plusstunden oder 20 Minusstunden 
 Abweichungen von mehr als 80 Plusstunden am Jahresende verfallen entschädigungslos.
 4bis
 Im Jahr 2020 wird keine Kappung der Stunden vorgenommen, die per
-Jahresende 80 Plusstunden übersteigen. Ende August 2021 verfällt der über
-80 Plusstunden hinausgehende Teil des Zeitsaldos entschädigungslos. *
+Jahresende 80 Plusstunden übersteigen. *
 5
 …*
 6
@@ -159,7 +158,8 @@ Ein verbleibender, negativer Saldo wird bei Auflösung des Arbeitsverhältnisses
 Berichterstattung
 1
 Das Personalamt erstattet dem Regierungsrat jährlich Bericht über die Zeitguthaben.
-
+2
+Die Anstellungsbehörden stellen dem Personalamt die kommentierten Angaben aus ihrem Bereich für den Bericht zur Verfügung. *
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1033
@@ -168,9 +168,6 @@ GS 33.1033
 
 153.11
 
-2
-
-Die Anstellungsbehörden stellen dem Personalamt die kommentierten Angaben aus ihrem Bereich für den Bericht zur Verfügung. *
 § 7b *
 Ampelsteuerung
 1
@@ -1687,6 +1684,16 @@ eingefügt
 
 GS 2021.040
 
+31.08.2021
+
+31.08.2021
+
+§ 7 Abs. 4bis
+
+geändert
+
+GS 2021.073
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1033
@@ -1916,6 +1923,16 @@ eingefügt
 
 GS 2020.108
 
+§ 7 Abs. 4bis
+
+31.08.2021
+
+31.08.2021
+
+geändert
+
+GS 2021.073
+
 § 7 Abs. 5
 
 27.01.2015
@@ -2076,16 +2093,6 @@ geändert
 
 GS 37.1039
 
-§ 14 Abs. 3
-
-03.04.2007
-
-01.01.2007
-
-eingefügt
-
-GS 36.94
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1033
@@ -2102,6 +2109,16 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+§ 14 Abs. 3
+
+03.04.2007
+
+01.01.2007
+
+eingefügt
+
+GS 36.94
 
 § 15
 
@@ -2503,16 +2520,6 @@ aufgehoben
 
 GS 2015.002
 
-§ 30
-
-18.09.2012
-
-01.01.2013
-
-aufgehoben
-
-GS 37.1039
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1033
@@ -2529,6 +2536,16 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+§ 30
+
+18.09.2012
+
+01.01.2013
+
+aufgehoben
+
+GS 37.1039
 
 Titel 6
 
