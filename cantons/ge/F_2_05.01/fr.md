@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "F 2 05.01"
 title: "Règlement d’application de la loi sur le séjour et l’établissement des Confédérés"
 lang: "fr"
-version: "2019-05-14"
-source: "https://www.lexfind.ch/tolv/201424/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/218531/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31069"
 format: "pdf"
 ---
 
 rsGE F 2 05.01: Règlement d’application de la loi sur le séjour et l’établissement ...
 
-Texte en vigueur
-Dernières modifications au 14 mai 2019
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 31 août 2021
 
 Règlement d’application de la loi
 sur le séjour et l’établissement
@@ -71,12 +72,13 @@ de l'application de la loi;
 f) la mention dans le registre cantonal de la population d'une interdiction de divulguer une adresse au public;
 g) l'annulation de toute décision prise par les communes en application de la loi.
 Art. 5
+
 Relations avec les administrations publiques
-L'office est compétent pour traiter avec d'autres administrations publiques des questions relevant du champ
-d'application de la loi.
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE F 2 05.01: Règlement d’application de la loi sur le séjour et l’établissement ...
+L'office est compétent pour traiter avec d'autres administrations publiques des questions relevant du champ
+d'application de la loi.
 Art. 6
 Formules officielles
 L'office est chargé d'établir les formules officielles; il peut procéder en tout temps aux modifications qu'il estime
@@ -121,8 +123,8 @@ vérifiée d'office.
 il est exigé la présentation d'un document de l'état civil mentionné à l'article 7, alinéa 1, de la loi.
 Art. 10
 Registre des habitants
-1 Le département de la sécurité, de l’emploi et de la santé (6) exerce la haute surveillance, par l'intermédiaire de
-l'office, sur la gestion du registre des habitants.
+1 Le département de la sécurité, de la population et de la santé (7) exerce la haute surveillance, par l'intermédiaire
+de l'office, sur la gestion du registre des habitants.
 2 Il décide, par l'intermédiaire de l'office, des données qui doivent figurer dans le registre des habitants.
 3 Tout titulaire d'un certificat de séjour, de domicile ou professionnel est tenu de fournir les renseignements
 permettant de tenir à jour le registre des habitants.
@@ -140,12 +142,13 @@ de la notification de la décision de la commune.
 justice(2), conformément aux dispositions de la loi sur la procédure administrative, du 12 septembre 1985, et de
 la loi sur l'organisation judiciaire, du 26 septembre 2010(2).
 Art. 12
+
 Arbitrage
-1 L'office assume l'arbitrage en cas de différends entre communes.
-2 Il rend sa décision après avoir entendu les communes en litige.
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
 
 rsGE F 2 05.01: Règlement d’application de la loi sur le séjour et l’établissement ...
+1 L'office assume l'arbitrage en cas de différends entre communes.
+2 Il rend sa décision après avoir entendu les communes en litige.
 
 Chapitre V
 
@@ -188,6 +191,8 @@ Modifications :
 (10/1)
 6. n.t. : rectification selon 7C/1, B 2 05
 (10/1)
+7. n.t. : rectification selon 7C/1, B 2 05
+(10/1)
 
 Date
 d'adoption
@@ -223,4 +228,8 @@ vigueur
 
 14.05.2019
 
-silgeneve, 3
+31.08.2021
+
+31.08.2021
+
+Source SILGENEVE PUBLIC, 3
