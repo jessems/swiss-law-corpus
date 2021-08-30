@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "J 1 15.01"
 title: "Règlement d’application de la loi concernant la Chambre des relations collectives de travail"
 lang: "fr"
-version: "2019-05-14"
-source: "https://www.lexfind.ch/tolv/201571/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/218668/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31262"
 format: "pdf"
 ---
 
 rsGE J 1 15.01: Règlement d’application de la loi concernant la Chambre des relations ...
 
-Texte en vigueur
-Dernières modifications au 14 mai 2019
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 31 août 2021
 
 Règlement d’application de la loi
 concernant la Chambre des
@@ -44,7 +45,7 @@ employeur.
 2 Sont notamment considérés comme autorités et ayant qualité pour requérir la réunion de la chambre au sens
 de l’article 8, alinéa 1, de la loi :
 a) le Conseil d’Etat;
-b) le département de la sécurité, de l'emploi et de la santé(8);
+b) le département de l’économie et de l’emploi(9);
 c) l’office cantonal de l’inspection et des relations du travail.
 Art. 2
 Différends d’ordre collectif
@@ -67,14 +68,15 @@ Conciliation
 3 La chambre cherche à concilier les parties. Elle peut tenter autant d’essais de conciliation qu’elle le juge
 nécessaire.
 Art. 5
+
 Administration des preuves
-1 La chambre peut, à la demande des parties ou de sa propre initiative, entendre des témoins ou recourir à
-l’administration d’autres preuves à tous les stades de la procédure.
-2 Au surplus, les dispositions du code de procédure civile, du 19 décembre 2008, sont applicables.(5)
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE J 1 15.01: Règlement d’application de la loi concernant la Chambre des relations ...
+1 La chambre peut, à la demande des parties ou de sa propre initiative, entendre des témoins ou recourir à
 
+l’administration d’autres preuves à tous les stades de la procédure.
+2 Au surplus, les dispositions du code de procédure civile, du 19 décembre 2008, sont applicables.(5)
 Art. 6
 Transaction
 1 A moins que les parties ne s’entendent entre elles, la chambre émet une proposition et invite les intéressés à
@@ -138,12 +140,12 @@ mesure ordonnée. L’opposition n’a pas d’effet suspensif.
 Art. 13
 Procès-verbal des débats
 La chambre dresse un procès-verbal des débats.
-Art. 14
-
-Pouvoir d’examen de la chambre
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
 
 rsGE J 1 15.01: Règlement d’application de la loi concernant la Chambre des relations ...
+
+Art. 14
+Pouvoir d’examen de la chambre
 La chambre statue en droit, à moins que les parties ne l’aient en commun autorisée à statuer en équité, soit
 dans le compromis d’arbitrage, soit par déclaration portée au procès-verbal.
 Art. 15
@@ -206,13 +208,13 @@ l'inspection et les relations du travail, du 12 mars 2004(3).
 propositions faites de part et d’autre par les parties.
 Art. 20(1) Contrats types de travail
 1 La chambre édicte les contrats types de travail conformément aux articles 359 à 360f du code des obligations.
-2 Les décisions de la chambre sont prises à la majorité absolue des voix des membres siégeant, les abstentions
-étant assimilées à des refus.
-silgeneve, 3
+Source SILGENEVE PUBLIC, 3
 
 rsGE J 1 15.01: Règlement d’application de la loi concernant la Chambre des relations ...
-3 Le projet de contrat type de travail, l'abrogation ou la modification d'un contrat type existant font l'objet d'une
+2 Les décisions de la chambre sont prises à la majorité absolue des voix des membres siégeant, les abstentions
 
+étant assimilées à des refus.
+3 Le projet de contrat type de travail, l'abrogation ou la modification d'un contrat type existant font l'objet d'une
 consultation auprès des associations professionnelles et sociétés d'utilité publique intéressées.
 4 Le projet est publié dans la Feuille d'avis officielle avec indication d'un délai de 14 jours pendant lequel tout
 intéressé peut présenter ses observations écrites. La chambre délibère à nouveau s'il y a lieu.
@@ -257,6 +259,8 @@ Modifications :
 (1/2b)
 8. n.t. : rectification selon 7C/1, B 2 05
 (1/2b)
+9. n.t. : rectification selon 7C/1, B 2 05
+(1/2b)
 
 Date
 d'adoption
@@ -294,4 +298,8 @@ vigueur
 
 14.05.2019
 
-silgeneve, 4
+31.08.2021
+
+31.08.2021
+
+Source SILGENEVE PUBLIC, 4
