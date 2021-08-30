@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "J 3 20.06"
 title: "Règlement fixant le tarif des prestations médicales pour la caisse nationale suisse d’assurance en cas d’accidents"
 lang: "fr"
-version: "2019-05-14"
-source: "https://www.lexfind.ch/tolv/201617/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/218711/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31384"
 format: "pdf"
 ---
 
 rsGE J 3 20.06: Règlement fixant le tarif des prestations médicales pour la caisse ...
 
-Texte en vigueur
-Dernières modifications au 14 mai 2019
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 31 août 2021
 
 Règlement fixant le tarif des
 prestations médicales pour la
@@ -44,8 +45,8 @@ respectivement à 20% au-dessous et à 50% au-dessus de la valeur du point contr
 minimale, ni être majorée au-delà de la taxe maximale prévue par le tarif.
 Art. 3
 Tarif
-Un exemplaire du tarif, mis à jour, est conservé au département de la sécurité, de l’emploi et de la santé (8) où il
-peut être consulté.
+Un exemplaire du tarif, mis à jour, est conservé au département de la sécurité, de la population et de la santé (9)
+où il peut être consulté.
 Art. 4(2)
 Valeur du point
 La valeur contractuelle du point est fixée à 3,75 francs dès le 1er octobre 1982.
@@ -66,9 +67,6 @@ médicales pour la caisse
 nationale suisse d’assurance en
 cas d’accidents
 Modifications :
-1. n.t. : 4
-2. n.t. : 4
-3. n.t. : dénomination du département (3)
 
 Date
 d'adoption
@@ -80,32 +78,37 @@ vigueur
 
 01.07.1979
 
-19.12.1979
-29.09.1982
-22.12.1993
-
-29.12.1979
-07.10.1982
-01.01.1994
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE J 3 20.06: Règlement fixant le tarif des prestations médicales pour la caisse ...
+1. n.t. : 4
+2. n.t. : 4
+3. n.t. : dénomination du département (3)
 4. n.t. : rectification selon 7C/1, B 2 05 (3)
 5. n.t. : rectification selon 7C/1, B 2 05 (3)
 6. n.t. : rectification selon 7C/1, B 2 05 (3)
 7. n.t. : rectification selon 7C/1, B 2 05 (3)
 8. n.t. : rectification selon 7C/1, B 2 05 (3)
+9. n.t. : rectification selon 7C/1, B 2 05 (3)
 
+19.12.1979
+29.09.1982
+22.12.1993
 28.02.2006
 18.05.2010
 15.05.2014
 04.09.2018
 14.05.2019
+31.08.2021
 
+29.12.1979
+07.10.1982
+01.01.1994
 28.02.2006
 18.05.2010
 15.05.2014
 04.09.2018
 14.05.2019
+31.08.2021
 
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
