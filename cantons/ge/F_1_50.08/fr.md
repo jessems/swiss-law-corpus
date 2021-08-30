@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 50.08"
 title: "Règlement relatif aux établissements ouverts ou fermés d’exécution des peines et des sanctions disciplinaires"
 lang: "fr"
-version: "2019-05-14"
-source: "https://www.lexfind.ch/tolv/206597/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/208400/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31138"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 rsGE F 1 50.08: Règlement relatif aux établissements ouverts ou fermés d’exécution ...
 
 Texte en vigueur
-Dernières modifications au 14 mai 2019
+Dernières modifications au 31 août 2021
 
 Règlement relatif aux
 établissements ouverts ou
@@ -284,7 +284,7 @@ Art. 26
 Assistance spirituelle
 1 Toute personne détenue peut, sur demande, s'entretenir avec un ministre de sa religion ou de sa pensée
 philosophique, librement et sans témoin. L'interlocuteur retenu doit être agréé par le chef du département de la
-sécurité, de l’emploi et de la santé(12) (ci-après : département).
+sécurité, de la population et de la santé(13) (ci-après : département).
 2 Dans la mesure du possible, elle est autorisée à assister aux offices religieux de sa confession, selon l'horaire
 fixé par le directeur de l'établissement.
 Art. 27
@@ -659,6 +659,8 @@ a. : 2/2d, 4, 6, 16/3, 44/a phr. 2, 53
 11. n. : 3/3; n.t. : 3/2
 12. n.t. : rectification selon 7C/1, B 2 05
 (26/1)
+13. n.t. : rectification selon 7C/1, B 2 05
+(26/1)
 
 13.12.2017
 04.09.2018
@@ -671,5 +673,9 @@ a. : 2/2d, 4, 6, 16/3, 44/a phr. 2, 53
 
 19.12.2018
 14.05.2019
+
+31.08.2021
+
+31.08.2021
 
 silgeneve, 10
