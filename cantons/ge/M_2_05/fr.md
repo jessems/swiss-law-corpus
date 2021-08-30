@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 2 05"
 title: "Loi sur la promotion de l'agriculture"
 lang: "fr"
-version: "2020-01-25"
-source: "https://www.lexfind.ch/tolv/201829/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/208440/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30933"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 rsGE M 2 05: Loi sur la promotion de l'agriculture (LPromAgr)
 
 Texte en vigueur
-Dernières modifications au 25 janvier 2020
+Dernières modifications au 31 août 2021
 
 Loi sur la promotion de
 l'agriculture
@@ -94,7 +94,7 @@ Modes de production
 animales.
 2 Sont en particulier favorisées les reconversions d’exploitations à l’agriculture biologique. (7)
 3 Il soutient également la production animale, le développement de l'élevage et les abattoirs de proximité,
-notamment en application de la législation fédérale en la matière. (7)
+notamment en application de la législation fédérale en la matière.(7)
 
 Chapitre III
 
@@ -317,7 +317,7 @@ Octroi des prestations
 2 Les conditions et charges liées à ces prestations sont définies par voie réglementaire.
 3 Aucune prestation ne peut être octroyée lorsque le bénéficiaire fait l'objet, en vertu de l'article 13 de la loi
 fédérale concernant des mesures en matière de lutte contre le travail au noir, du 17 juin 2005, d'une sanction
-en force prononcée par le département de la sécurité, de l'emploi et de la santé (8).
+en force prononcée par le département de l’économie et de l’emploi(10).
 Art. 35
 Délégation de compétences
 Le canton peut déléguer certaines tâches d’exécution de la présente loi à des organisations professionnelles
@@ -359,7 +359,6 @@ Le Conseil d'Etat édicte les dispositions nécessaires à l'application de la p
 Art. 41
 Clause abrogatoire
 Sont abrogées :
-
 silgeneve, 5
 
 rsGE M 2 05: Loi sur la promotion de l'agriculture (LPromAgr)
@@ -389,21 +388,27 @@ prévues dans le chapitre IX de la présente loi.
 l'évolution de la recherche et des prescriptions du droit fédéral.
 
 RSG
+M 2 05
 
 Intitulé
 
-M 2 05
-L sur la promotion de l’agriculture
+L sur la promotion de
+l’agriculture
 Modifications :
 1. n. : 34/3
 2. n.t. : 33/1
 3. n.t. : 30/1b
-4. n.t. : rectification selon 7C/1, B 2 05 (34/3)
+4. n.t. : rectification selon 7C/1, B 2 05
+(34/3)
 5. n. : 6A
-6. n.t. : rectification selon 7C/1, B 2 05 (34/3)
+6. n.t. : rectification selon 7C/1, B 2 05
+(34/3)
 7. n. : (d. : 8/2 >> 8/3) 8/2
-8. n.t. : rectification selon 7C/1, B 2 05 (34/3)
+8. n.t. : rectification selon 7C/1, B 2 05
+(34/3)
 9. n. : 5A; n.t. : 33
+10. n.t. : rectification selon 7C/1, B 2 05
+(34/3)
 
 Date
 d'adoption
@@ -419,20 +424,28 @@ vigueur
 01.07.2010
 04.10.2013
 15.02.2014
-29.01.2016
-04.09.2018
-23.11.2018
-14.05.2019
-22.11.2019
 
 08.04.2008
 01.01.2011
 01.01.2014
 15.02.2014
+
+29.01.2016
+04.09.2018
+
 30.03.2016
 04.09.2018
+
+23.11.2018
+14.05.2019
+
 26.01.2019
 14.05.2019
+
+22.11.2019
+31.08.2021
+
 25.01.2020
+31.08.2021
 
 silgeneve, 6
