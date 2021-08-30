@@ -3,27 +3,30 @@ jurisdiction: "GE"
 number: "F 2 20.08"
 title: "Règlement relatif à la délivrance de renseignements et de documents, ainsi qu'à la perception de diverses taxes, par l'office cantonal de la population et des migrations et les communes"
 lang: "fr"
-version: "2020-02-26"
-source: "https://www.lexfind.ch/tolv/201435/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/218542/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30871"
 format: "pdf"
 ---
 
 rsGE F 2 20.08: Règlement relatif à la délivrance de renseignements et de documents, ...
 
-Texte en vigueur
-Dernières modifications au 26 février 2020
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 31 août 2021
 
 Règlement relatif à la délivrance
 de renseignements et de
 documents, ainsi qu'à la
 perception de diverses taxes, par
 l'office cantonal de la population
-et des migrations(25) et les
+et des migrations et les
 communes
 (RDROCPMC)
 
 F 2 20.08
+
+(25)
 
 du 23 janvier 1974
 (Entrée en vigueur : 1er février 1974)
@@ -50,7 +53,9 @@ Les renseignements obtenus sur la base du présent règlement sont soumis aux di
 informations traitées par la loi sur l'information du public, l'accès aux documents et la protection des données
 personnelles, du 5 octobre 2001.
 
-Chapitre II(23)
+Chapitre II
+
+(23)
 
 Délivrance de renseignements
 
@@ -65,15 +70,17 @@ ayant quitté le canton, même si elle est décédée depuis lors. (26)
 3 L’office est autorisé à fournir au public, contre paiement d’une taxe et sur demande démontrant un intérêt privé
 légitime à l’obtention du renseignement, les nom et adresse de l’employeur d’un travailleur frontalier ou
 l’adresse du travailleur frontalier.(26)
-Art. 4(23) Communication de données personnelles au bailleur et sous-bailleur
-1 L'office est autorisé à fournir au bailleur, contre paiement d'une taxe et sur présentation du contrat de bail,
-l'adresse et l'état civil du locataire, ainsi que les nom, prénom et adresse de son conjoint ou de son partenaire
-enregistré.
-silgeneve, 1
+Art. 4(23)
+
+Communication de données personnelles au bailleur et sous-bailleur
+Source SILGENEVE PUBLIC, 1
 
 rsGE F 2 20.08: Règlement relatif à la délivrance de renseignements et de documents, ...
-2 L'office est autorisé à fournir au sous-bailleur, contre paiement d'une taxe et sur présentation du contrat de
+1 L'office est autorisé à fournir au bailleur, contre paiement d'une taxe et sur présentation du contrat de bail,
 
+l'adresse et l'état civil du locataire, ainsi que les nom, prénom et adresse de son conjoint ou de son partenaire
+enregistré.
+2 L'office est autorisé à fournir au sous-bailleur, contre paiement d'une taxe et sur présentation du contrat de
 bail principal et du contrat de sous-location, l'adresse et l'état civil du sous-locataire, ainsi que les nom, prénom
 et adresse de son conjoint ou de son partenaire enregistré.
 Art. 5(23) Communication de données personnelles sur une personne décédée
@@ -101,7 +108,9 @@ justice.
 l'alinéa 1. Le bénéficiaire doit cependant démontrer, dans le mois qui suit, que l'interdiction de divulguer son
 adresse est justifiée.
 
-Chapitre III(23)
+Chapitre III
+
+(23)
 
 Liste de données personnelles
 
@@ -127,12 +136,17 @@ Art. 9A(27) Liste des personnes décédées
 contenant des informations sur le nom, le prénom, la date et le lieu de naissance, l'état civil, le sexe, le canton
 d'origine (Suisses) ou la nationalité (étrangers), l'adresse, la date et le lieu de décès, nécessaires à
 l'accomplissement des tâches légales des notaires.
-2 Ces données sont à l'usage exclusif des notaires et leur divulgation à des tiers est interdite.
-
-Chapitre IV(23) Taxes
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
 
 rsGE F 2 20.08: Règlement relatif à la délivrance de renseignements et de documents, ...
+2 Ces données sont à l'usage exclusif des notaires et leur divulgation à des tiers est interdite.
+
+Chapitre IV
+
+(23)
+
+Taxes
+
 Art. 10(23) Dispositions générales
 Compétences
 1 L'office et les communes sont chargés de percevoir les taxes afférentes au séjour et au domicile des
@@ -157,8 +171,8 @@ b) rappel par courrier recommandé
 c) enquête
 100 fr.
 4 Pour un changement d'adresse annoncé tardivement,
-il est perçu une taxe de :
 100 fr.(30)
+il est perçu une taxe de :
 Art. 12(26) Taxes pour communication de données personnelles
 1 La communication de données personnelles au sens des articles 3, alinéa 1, et 4 (par personne trouvée ou
 non) est soumise à une taxe de 20 francs.
@@ -175,8 +189,8 @@ pas perçue lors d'une naissance ou d'un changement
 d'adresse)
 b) la délivrance d'un certificat de séjour ou professionnel
 (la taxe n'est pas perçue lors d'une naissance ou d'un
-changement d'adresse)
 50 fr.
+changement d'adresse)
 c) une déclaration destinée à légitimer le séjour hors du
 canton (déclaration de domicile)
 25 fr.
@@ -189,16 +203,16 @@ Art. 15(23) Taxes pour les étrangers prévues par le droit fédéral
 a) l’autorisation habilitant à délivrer un visa ou pour
 l’assurance d’une autorisation
 95 fr.
-b) l’autorisation de séjour de courte durée, l’autorisation
-de séjour, ou pour de l'autorisation frontalière, ou son
-95 fr.
-renouvellement
-c) l’autorisation de prise d’emploi
-95 fr.
 
-silgeneve, 3
+Source SILGENEVE PUBLIC, 3
 
 rsGE F 2 20.08: Règlement relatif à la délivrance de renseignements et de documents, ...
+b) l’autorisation de séjour de courte durée, l’autorisation
+de séjour, ou pour de l'autorisation frontalière, ou son
+renouvellement
+95 fr.
+c) l’autorisation de prise d’emploi
+95 fr.
 d) la prolongation de l'autorisation de séjour de courte
 durée, de l'autorisation de séjour ou de l'autorisation
 frontalière
@@ -206,32 +220,32 @@ frontalière
 e) l'autorisation d'établissement
 95 fr.
 f) la prolongation de la validité du livret pour étrangers
-établis
 65 fr.
+établis
 g) la prolongation du délai pendant lequel l'autorisation
 d'établissement d'un étranger séjournant hors de
 Suisse demeure valable
 65 fr.
 h) l'examen de toute modification ou le remplacement
-40 fr.
 (duplicata) d'un titre de séjour
+40 fr.
 i) tout changement dans le système d'information
 central sur la migration (SYMIC) qui n'implique pas de
 remplacement du titre de séjour, excepté les
-30 fr.(30)
 changements d'adresse
+30 fr.(30)
 j) la prolongation de l'admission provisoire
 40 fr.(30)
 k) les confirmations d'annonce des travailleurs
 25 fr.(30)
 2 Les tarifs des émoluments liés à l'établissement et à la production de titres de séjour s'élèvent à :
 a) pour l'établissement, le remplacement et toute autre
-22 fr.
 modification d'un titre de séjour biométrique
+22 fr.
 b) pour l'établissement, le remplacement et toute autre
 modification d'un titre de séjour non biométrique,
-10 fr.(30)
 excepté pour les changements d'adresse
+10 fr.(30)
 3 Les tarifs des émoluments liés au relevé et à la saisie des données pour les titres de séjour s'élèvent à :
 a) pour le relevé et la saisie des données biométriques
 nécessaires au titre de séjour biométrique
@@ -263,14 +277,14 @@ ressortissant d’un Etat partie à l’ALCP ou d’un Etat membre de l’AELE, 
 sens de l’annexe I, article 4, de l’ALCP ou de l’annexe K, appendice 1, article 4, de la convention instituant
 l’Association européenne de libre-échange, du 4 janvier 1960, paient un émolument de 65 francs au maximum
 pour l’ensemble des prestations liées, d’une part, à la procédure d’autorisation en vertu de l’alinéa 1, lettres a
+Source SILGENEVE PUBLIC, 4
+
+rsGE F 2 20.08: Règlement relatif à la délivrance de renseignements et de documents, ...
 à g, et, d’autre part, à l’établissement et à la production du titre de séjour visés à l’alinéa 2, lettre a, et à l’alinéa
 3.(26)
 9 Les ressortissants d’un Etat qui n’est ni partie à l’ALCP ni membre de l’AELE, membres de la famille d’un
 ressortissant d’un Etat partie à l’ALCP ou d’un Etat membre de l’AELE, qui sont célibataires, ont moins de 18
 ans et ont obtenu un droit de demeurer au sens de l’annexe I, article 4, de l’ALCP ou de l’annexe K, appendice
-silgeneve, 4
-
-rsGE F 2 20.08: Règlement relatif à la délivrance de renseignements et de documents, ...
 1, article 4, de la convention instituant l’Association européenne de libre-échange, du 4 janvier 1960, paient un
 émolument de 30 francs au maximum pour l’ensemble des prestations liées, d’une part, à la procédure
 d’autorisation en vertu de l’alinéa 1, lettres a à g, et, d’autre part, à l’établissement et à la production du titre de
@@ -288,8 +302,10 @@ voyage
 e) la délivrance d’une autorisation de séjour pour
 l’exercice d’un emploi journalier de durée limitée
 (sans prise de résidence)
-f) (26)
-g) (26)
+(26)
+f)
+(26)
+g)
 h) la prolongation du délai de départ
 
 5 fr.
@@ -315,14 +331,14 @@ b) de 10% dès 25 000 administrés;
 c) de 15% dès 50 000 administrés.(26)
 Réduction pour services publics
 4 Les services des autres cantons, de la Confédération, les communes et les établissements de droit public
-bénéficient d’une réduction de 50% sur les taxes prévues par le présent règlement. (26)
+bénéficient d’une réduction de 50% sur les taxes prévues par le présent règlement.(26)
 Gratuité
 5 La communication de listes d'adresses à la Fédération suisse des parlements des jeunes et aux communes
-genevoises, dans le cadre du programme easyvote, est effectuée à titre gratuit. (30)
+genevoises, dans le cadre du programme easyvote, est effectuée à titre gratuit.(30)
 Autres réductions
 6 Est réservée la communication de listes de données personnelles dont les taxes ou la gratuité sont prévues
-par une loi, un règlement, une convention spéciale ou des directives du département de la sécurité, de l’emploi
-et de la santé(30).
+par une loi, un règlement, une convention spéciale ou des directives du département de la sécurité, de la
+population et de la santé(31).
 7 Les réductions ne sont pas cumulables. Elles ne s’appliquent pas aux taxes perçues en vertu de l’article 19,
 lettre a, chiffre 2.(30)
 Art. 19(23) Tarifs
@@ -330,25 +346,27 @@ Les tarifs sont les suivants pour :
 a) tarif de base :
 1° listes jusqu’à 500 administrés et par tranche de
 500
+
+500 fr.
+Source SILGENEVE PUBLIC, 5
+
+rsGE F 2 20.08: Règlement relatif à la délivrance de renseignements et de documents, ...
 2° listes en application de l’article 9, dans les 3
 mois précédant une opération électorale
 3° listes en application de l'article 9A
 b) suppléments :
 1° travaux de développement informatique,
 par personne et par heure
+2° travaux de traitement informatique, par heure
 
-500 fr.
+Chapitre V
+
+(23)
+
 100 fr.(26)
 50 fr.(27)
 
 250 fr.(30)
-silgeneve, 5
-
-rsGE F 2 20.08: Règlement relatif à la délivrance de renseignements et de documents, ...
-2° travaux de traitement informatique, par heure
-
-Chapitre V(23)
-
 375 fr.(30)
 
 Dispositions finales et transitoires
@@ -368,25 +386,27 @@ RSG
 Intitulé
 
 F 2 20.08 R relatif à la délivrance de
-renseignements et de documents,
-ainsi qu’à la perception de diverses
-taxes, par l’office cantonal de la
-population et des migrations et les
-communes
+renseignements et de
+documents, ainsi qu’à la
+perception de diverses taxes,
+par l’office cantonal de la
+population et des migrations et
+les communes
 Modifications :
 1. n.t. : 4/c
 2. n.t. : 4-5, 7
 3. n.t. : 2°cons., 6; a. : 4/e
 4. n.t. : 1°cons., 4-5
-5. n. : 1A; n.t. : intitulé du règlement, 1-2, 3/1
+5. n. : 1A; n.t. : intitulé du règlement, 1-2,
+3/1
 6. n.t. : 1/1-2
 7. n. : 7A; n.t. : 2°cons., 4, 5/1, 6-7
 8. n. : 3°cons., (d. : 1/2-4 >> 1/3-5) 1/2
 9. n. : (d. : 7/j >> 7/k) 7/j
 10. n.t. : 4/a-b, 5/1, 7/e, 7/g, 7/k
 11. n. : 7/l; n.t. : 7/g, 7/k
-12. n.t. : intitulé du règlement, 1/1-3, 1/5, 2, 3/l,
-4/a, 5/1 phr. 1, 6/1
+12. n.t. : intitulé du règlement, 1/1-3, 1/5, 2,
+3/l, 4/a, 5/1 phr. 1, 6/1
 13. n.t. : 4/d, 7
 14. n.t. : 5, 7
 15. n.t. : 5, 6/1; a. : 7/a, 7/f
@@ -396,21 +416,8 @@ Modifications :
 19. n.t. : 1°cons., 2°cons., 1/4, 6, 7/b, 7A;
 a. : 7/c
 20. n. : (d. : 4/3 >> 4/4) 4/3, 6/1n;
-n.t. : intitulé du règlement, 1, 2, 3, 4/1 phr. 1,
-4/1a, 4/1b, 4/2, 5, 6/1 phr. 1, 6/1c
-21. n.t. : rectification selon 7C/1, B 2 05 (1/5)
-22. n. : 6/1d, 6/4, 6/5, 6/6, 6/7, 6/8, 6/9, 7/a;
-n.t. : 6/1h, 6/1k, 6/2, 6/3;
-a. : 6/1l (d. : 6/1m-n >> 6/1l-m)
-23. n. : chap. IV, 10, 11, 12, 13, 14, 15, 16, 17,
-18, 19;
-n.t. : préambule, 1, 2, chap. II, 3, 4, 5, 6, 7,
-chap. III, 8, 9;
-a. : 1A, 7A;
-Renumérotation des articles et chapitre :
-(d. : 8-9 >> 20-21),
-(d. : chap. III >> chap. V)
-24. n.t. : rectification selon 7C/1, B 2 05 (18/5)
+n.t. : intitulé du règlement, 1, 2, 3, 4/1
+phr. 1, 4/1a, 4/1b, 4/2, 5, 6/1 phr. 1, 6/1c
 
 Date
 d'adoption
@@ -427,6 +434,13 @@ vigueur
 06.07.1983
 12.12.1983
 02.05.1984
+
+10.02.1977
+01.07.1978
+14.07.1983
+20.12.1983
+10.05.1984
+
 24.04.1985
 08.07.1987
 13.01.1988
@@ -435,11 +449,6 @@ vigueur
 08.01.1992
 03.05.1995
 
-10.02.1977
-01.07.1978
-14.07.1983
-20.12.1983
-10.05.1984
 02.05.1985
 01.08.1987
 21.01.1988
@@ -468,6 +477,42 @@ vigueur
 
 27.08.2009
 
+Source SILGENEVE PUBLIC, 6
+
+rsGE F 2 20.08: Règlement relatif à la délivrance de renseignements et de documents, ...
+21. n.t. : rectification selon 7C/1, B 2 05 (1/5)
+22. n. : 6/1d, 6/4, 6/5, 6/6, 6/7, 6/8, 6/9, 7/a;
+n.t. : 6/1h, 6/1k, 6/2, 6/3;
+a. : 6/1l (d. : 6/1m-n >> 6/1l-m)
+23. n. : chap. IV, 10, 11, 12, 13, 14, 15, 16,
+17, 18, 19;
+n.t. : préambule, 1, 2, chap. II, 3, 4, 5, 6,
+7, chap. III, 8, 9;
+a. : 1A, 7A;
+Renumérotation des articles et chapitre :
+(d. : 8-9 >> 20-21),
+(d. : chap. III >> chap. V)
+24. n.t. : rectification selon 7C/1, B 2 05
+(18/5)
+25. n.t. : rectification selon 7C/1, B 2 05
+(intitulé du règlement, 1, 18/5)
+26. n. : (d. : 15/9 >> 15/10) 15/9, 15/11, 18/6;
+n.t. : 3/2, 3/3, 5/1, 10/2, 12, 15/4, 15/5,
+15/7, 15/8, 18 (note), 18/1, 18/2, 18/3,
+18/4, 19/a;
+a. : 16/f, 16/g, 19/c
+27. n. : 9A, 19/a 3°
+28. n.t. : rectification selon 7C/1, B 2 05
+(18/5)
+29. n.t. : rectification selon 7C/1, B 2 05
+(18/5)
+30. n. : 6/2, 11/4, (d. : 18/5-6 >> 18/6-7) 18/5;
+n.t. : 15/1i, 15/2b, 15/3, 15/6, 15/7;
+a. : 15/1j (d. : 15/1k-l >> 15/1j-k), 15/11,
+19/b 1° (d. : 19/b 2°-3° >> 19/b 1°-2°)
+31. n.t. : rectification selon 7C/1, B 2 05
+(18/6)
+
 18.05.2010
 19.01.2011
 
@@ -482,23 +527,6 @@ vigueur
 
 03.09.2012
 
-silgeneve, 6
-
-rsGE F 2 20.08: Règlement relatif à la délivrance de renseignements et de documents, ...
-25. n.t. : rectification selon 7C/1, B 2 05 (intitulé
-du règlement, 1, 18/5)
-26. n. : (d. : 15/9 >> 15/10) 15/9, 15/11, 18/6;
-n.t. : 3/2, 3/3, 5/1, 10/2, 12, 15/4, 15/5, 15/7,
-15/8, 18 (note), 18/1, 18/2, 18/3, 18/4, 19/a;
-a. : 16/f, 16/g, 19/c
-27. n. : 9A, 19/a 3°
-28. n.t. : rectification selon 7C/1, B 2 05 (18/5)
-29. n.t. : rectification selon 7C/1, B 2 05 (18/5)
-30. n. : 6/2, 11/4, (d. : 18/5-6 >> 18/6-7) 18/5;
-n.t. : 15/1i, 15/2b, 15/3, 15/6, 15/7;
-a. : 15/1j (d. : 15/1k-l >> 15/1j-k), 15/11, 19/b
-1° (d. : 19/b 2°-3° >> 19/b 1°-2°)
-
 15.05.2014
 
 15.05.2014
@@ -509,12 +537,20 @@ a. : 15/1j (d. : 15/1k-l >> 15/1j-k), 15/11, 19/b
 
 28.06.2017
 04.09.2018
-14.05.2019
-19.02.2020
 
 05.07.2017
 04.09.2018
+
 14.05.2019
+
+14.05.2019
+
+19.02.2020
+
 26.02.2020
 
-silgeneve, 7
+31.08.2021
+
+31.08.2021
+
+Source SILGENEVE PUBLIC, 7
