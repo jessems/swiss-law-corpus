@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "J 5 07.01"
 title: "Règlement d’application de la loi instituant une assurance en cas de maternité et d’adoption"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/201640/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/218734/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31687"
 format: "pdf"
 ---
 
 rsGE J 5 07.01: Règlement d’application de la loi instituant une assurance en cas ...
 
-Texte en vigueur
-Dernières modifications au 1er janvier 2021
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 31 août 2021
 
 Règlement d’application de la loi
 instituant une assurance en cas
@@ -25,10 +26,9 @@ du 11 mai 2005
 (Entrée en vigueur : 1er juillet 2005)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
-vu l’article 16h de la loi fédérale sur les allocations pour perte de gain en cas de service et de maternité, du 25
-septembre 1952;
+vu l’article 16h de la loi fédérale sur les allocations pour perte de gain(16), du 25 septembre 1952;
 vu le règlement sur les allocations pour perte de gains, du 24 novembre 2004;
-vu la loi instituant une assurance en cas de maternité et d'adoption, du 21 avril 2005, (ci-après : la loi),
+vu la loi instituant une assurance en cas de maternité et d'adoption, du 21 avril 2005 (ci-après : la loi),
 arrête :
 
 Chapitre I
@@ -73,7 +73,7 @@ Art. 5
 Allocation d'adoption
 Les prestations sont accordées dès le jour où le père ou la mère qui adopte prend congé pour aller chercher
 l'enfant dans son pays d'origine.
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE J 5 07.01: Règlement d’application de la loi instituant une assurance en cas ...
 
@@ -146,8 +146,7 @@ genevoise de compensation est compétente à titre supplétif.
 Art. 11
 
 Exercice du droit à l'allocation
-
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
 
 rsGE J 5 07.01: Règlement d’application de la loi instituant une assurance en cas ...
 1 La personne qui entend bénéficier des prestations doit fournir à la caisse de compensation compétente tous
@@ -218,7 +217,7 @@ Le règlement d'application de la loi sur l'assurance-maternité, du 25 avril 20
 Art. 20
 
 Entrée en vigueur
-silgeneve, 3
+Source SILGENEVE PUBLIC, 3
 
 rsGE J 5 07.01: Règlement d’application de la loi instituant une assurance en cas ...
 Le présent règlement entre en vigueur le 1er juillet 2005.
@@ -256,6 +255,8 @@ Modifications :
 14. n.t. : rectification selon 7C/1, B 2 05 (2/4,
 13)
 15. n.t. : 2/2
+16. n.t. : rectification selon 7C/1, B 2 05
+(1°cons.)
 
 Date
 d'adoption
@@ -300,7 +301,9 @@ vigueur
 18.02.2019
 
 28.10.2020
+31.08.2021
 
 01.01.2021
+31.08.2021
 
-silgeneve, 4
+Source SILGENEVE PUBLIC, 4
