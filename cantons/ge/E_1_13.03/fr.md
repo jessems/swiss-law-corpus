@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "E 1 13.03"
 title: "Règlement sur l’état civil"
 lang: "fr"
-version: "2019-05-14"
-source: "https://www.lexfind.ch/tolv/201310/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/218418/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31161"
 format: "pdf"
 ---
 
 rsGE E 1 13.03: Règlement sur l’état civil (REC)
 
-Texte en vigueur
-Dernières modifications au 14 mai 2019
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 31 août 2021
 
 Règlement sur l’état civil
 (REC)
@@ -45,8 +46,8 @@ Un certificat médical émanant d'un médecin autorisé à pratiquer dans le can
 chaque naissance d'un enfant mort-né (art. 35, al. 5, OEC).
 Art. 4(6)
 Service état civil et légalisations(12)
-Le service état civil et légalisations(12) est placé sous la surveillance directe du département de la sécurité, de
-l’emploi et de la santé(15) (ci-après : département).
+Le service état civil et légalisations(12) est placé sous la surveillance directe du département de la sécurité, de la
+population et de la santé(16) (ci-après : département).
 Art. 5
 Office cantonal de l'état civil spécialisé
 L’office cantonal de l’état civil spécialisé est rattaché administrativement au service état civil et légalisations(12).
@@ -67,11 +68,11 @@ e) conserver les dossiers de mariage de tous les arrondissements du canton cél�
 f) conserver les anciens registres des légitimations et en délivrer des extraits sur demande justifiée;
 g) veiller à ce que les arrondissements soient en possession d'originaux lisibles des registres tenus dans leur
 arrondissement depuis au moins 120 ans (art. 92, al. 4, OEC);(3)
-h) (14)
-i) mettre à jour les anciens livrets de famille;
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE E 1 13.03: Règlement sur l’état civil (REC)
+h) (14)
+i) mettre à jour les anciens livrets de famille;
 j) inspecter les arrondissements tous les 2 ans au moins (art. 85, al. 1, OEC);(3)
 k) présenter tous les 2 ans à l’Office fédéral de l’état civil un rapport sur sa propre activité, ainsi que celle des
 offices de l’état civil (art. 85, al. 2, OEC);(3)
@@ -129,14 +130,14 @@ Officiers de l'état civil nommés pour l'ensemble des arrondissements
 Si, à titre exceptionnel, les officiers de l'état civil d'un arrondissement sont tous empêchés, le directeur ou la
 directrice du service état civil et légalisations(12) et, avec son autorisation, les officiers d'un autre arrondissement
 sont habilités à fonctionner en qualité d'officiers d'état civil remplaçants.
+
+Source SILGENEVE PUBLIC, 2
+
+rsGE E 1 13.03: Règlement sur l’état civil (REC)
 Art. 10
 Limite d'âge
 1 La limite d’âge pour être nommé officier de l’état civil est fixée à 65 ans révolus.
-silgeneve, 2
-
-rsGE E 1 13.03: Règlement sur l’état civil (REC)
 2 Cette limite ne concerne pas les magistrats désignés officiers de l’état civil extraordinaires.
-
 Art. 11
 Organisation des arrondissements
 1 Les locaux des arrondissements doivent être installés dans un bâtiment officiel.(3)
@@ -169,7 +170,8 @@ c) d’être abonné à la revue de l’état civil, le coût de l’abonnement 
 d) de classer les pièces justificatives qui ont servi à l'enregistrement de données de l'état civil ou ont été
 produites en vue du mariage ou du partenariat enregistré selon les mêmes prescriptions que pour les
 anciens registres;(3)
-e)(3)
+(3)
+e)
 f) d’avoir un sceau spécial portant les armoiries genevoises avec la légende « Canton de Genève –
 Arrondissement de l’état civil de …. ». Ce sceau doit être apposé sur toutes les pièces ayant un caractère
 officiel et ne peut être utilisé pour les pièces étrangères à l’état civil;
@@ -194,10 +196,10 @@ a) s’il a un intérêt personnel;
 b) s’il est parent ou allié d’une partie en ligne directe ou jusqu’au quatrième degré inclusivement, en ligne
 collatérale ou s’il est uni par mariage, partenariat enregistré, fiançailles, adoption ou par des liens
 nourriciers;(2)
-c) s’il représente une partie ou agi pour une partie dans la même affaire;
-silgeneve, 3
+Source SILGENEVE PUBLIC, 3
 
 rsGE E 1 13.03: Règlement sur l’état civil (REC)
+c) s’il représente une partie ou agi pour une partie dans la même affaire;
 d) s'il existe des circonstances de nature à faire suspecter son impartialité (art. 15, al. 2, de la loi sur la
 procédure administrative, du 12 septembre 1985).
 2 Dans ce cas, les données sont divulguées par un autre officier de l’état civil de son arrondissement ou lorsque
@@ -263,7 +265,7 @@ vigueur
 
 07.12.2004
 
-silgeneve, 4
+Source SILGENEVE PUBLIC, 4
 
 rsGE E 1 13.03: Règlement sur l’état civil (REC)
 1. n.t. : rectification selon 7C/1, B 2 05 (4,
@@ -297,6 +299,7 @@ légalisations » : 1, 2/1, 2/2, 4, 5, 6, 7/a,
 13. n.t. : rectification selon 7C/1, B 2 05 (4)
 14. n.t. : 8/5; a. : 6/h
 15. n.t. : rectification selon 7C/1, B 2 05 (4)
+16. n.t. : rectification selon 7C/1, B 2 05 (4)
 
 28.02.2006
 
@@ -337,9 +340,11 @@ légalisations » : 1, 2/1, 2/2, 4, 5, 6, 7/a,
 04.09.2018
 20.03.2019
 14.05.2019
+31.08.2021
 
 04.09.2018
 27.03.2019
 14.05.2019
+31.08.2021
 
-silgeneve, 5
+Source SILGENEVE PUBLIC, 5
