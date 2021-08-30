@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "F 1 05.07"
 title: "Règlement général sur le personnel de la police"
 lang: "fr"
-version: "2019-07-24"
-source: "https://www.lexfind.ch/tolv/201396/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/218503/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32000"
 format: "pdf"
 ---
 
 rsGE F 1 05.07: Règlement général sur le personnel de la police (RGPPol)
 
-Texte en vigueur
-Dernières modifications au 24 juillet 2019
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 31 août 2021
 
 Règlement général sur le
 personnel de la police
@@ -69,20 +70,19 @@ Art. 3
 Heures supplémentaires des policiers et des assistants de sécurité publique de niveaux 2, 3
 et 4
 1 Constitue une heure supplémentaire une heure effectuée en dépassement de l'horaire de travail fixé,
-respectivement modifié selon l'article 2, alinéa 6. (5)
+respectivement modifié selon l'article 2, alinéa 6.(5)
 2 Chaque heure supplémentaire est majorée de 25%.
 3 Chaque heure supplémentaire effectuée pendant un jour de repos ou de congé est majorée de 100%.
 4 Sauf besoins particuliers des services, les heures supplémentaires sont en principe compensées en temps.
 5 La compensation par paiement des heures supplémentaires des policiers ne peut excéder 200 heures
 supplémentaires par an. La demande doit être formulée jusqu'au mois de novembre de l'année en cours. Le
 paiement est effectué au mois de décembre. Des exceptions sont possibles en cas d'incapacité totale de travail
-due à la maladie ou à un accident empêchant le membre du personnel de présenter sa demande à temps; le
-cas échéant, la demande devra être déposée dès que l'incapacité totale de travail aura cessé.
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE F 1 05.07: Règlement général sur le personnel de la police (RGPPol)
+due à la maladie ou à un accident empêchant le membre du personnel de présenter sa demande à temps; le
+cas échéant, la demande devra être déposée dès que l'incapacité totale de travail aura cessé.
 6 Le solde des heures supplémentaires effectuées pendant une année par les policiers doit être intégralement
-
 repris l'année suivante. Des exceptions sont possibles, notamment en cas de maladie, d'accident, ou de besoins
 du service.
 7 Les cadres supérieurs sont soumis au règlement sur les cadres supérieurs de l’administration cantonale, du
@@ -130,7 +130,7 @@ Indemnité pour responsabilités spéciales
 1 Les policiers et assistants de sécurité publique, hors cadres supérieurs, chargés de responsabilités
 particulières de par leur spécialisation peuvent être mis au bénéfice d'une indemnité.
 2 La liste des responsabilités particulières qui donnent lieu à l'indemnité est approuvée par l'office du personnel
-de l'Etat, sur proposition du département de la sécurité, de l’emploi et de la santé (4) (ci-après : département).
+de l'Etat, sur proposition du département de la sécurité, de la population et de la santé(6) (ci-après : département).
 Elle est revue une fois par année civile.
 3 Le montant de l'indemnité, versée mensuellement, est fixé à 300 francs, au prorata du taux d'activité.
 4 Le versement de l'indemnité cesse après 60 jours d'absence consécutifs.
@@ -141,13 +141,14 @@ unités opérationnelles peuvent être mis au bénéfice d'une indemnité forfai
 échéant, celle-ci est fixée en accord avec l'office du personnel de l'Etat.
 2 Pour le surplus, le règlement fixant les débours, frais de représentation et de déplacement et autres dépenses
 en faveur du personnel de l'administration cantonale, du 21 février 2007, s'applique.
+Source SILGENEVE PUBLIC, 2
+
+rsGE F 1 05.07: Règlement général sur le personnel de la police (RGPPol)
 
 Section 3A(1)
 
 Prise en charge des frais de procédure et honoraires d’avocat
-silgeneve, 2
 
-rsGE F 1 05.07: Règlement général sur le personnel de la police (RGPPol)
 Art. 9A(1) Objet
 1 Les frais de procédure et honoraires d'avocats effectifs à la charge d'un policier ou d'un assistant de sécurité
 publique, en raison d'une procédure de nature civile, pénale ou administrative, initiée contre lui par des tiers
@@ -202,8 +203,7 @@ inexacts peut faire l'objet d'une dénonciation pénale.
 Art. 9E(1) Suppression de la prise en charge
 1 La prise en charge est supprimée lorsque les conditions d'octroi ne sont plus remplies ou qu'il s'avère qu'elles
 ne l'ont jamais été.
-
-silgeneve, 3
+Source SILGENEVE PUBLIC, 3
 
 rsGE F 1 05.07: Règlement général sur le personnel de la police (RGPPol)
 2 Dans cette dernière hypothèse, la personne bénéficiaire restitue les avances reçues du département, lequel
@@ -273,7 +273,7 @@ concernés du personnel et des besoins des services.
 2 Le commandant détermine les critères d'admission dans les différents services et certaines unités
 spécialisées.
 
-silgeneve, 4
+Source SILGENEVE PUBLIC, 4
 
 rsGE F 1 05.07: Règlement général sur le personnel de la police (RGPPol)
 3 De façon à permettre la mobilité du personnel entre les différents services de la police, des modules de
@@ -344,7 +344,7 @@ Déroulement de l'école de police
 3 Les programmes de formation doivent comprendre l’acquisition des connaissances théoriques nécessaires à
 l’exercice de la fonction de policier et comporter un volet d’entraînement pratique.
 
-silgeneve, 5
+Source SILGENEVE PUBLIC, 5
 
 rsGE F 1 05.07: Règlement général sur le personnel de la police (RGPPol)
 4 Durant l'école, les policiers en formation sont régulièrement soumis à des examens sommatifs afin d'évaluer
@@ -412,8 +412,9 @@ Section 3
 Art. 30
 
 Inaptitude à un service de police et reclassement
+
 Inaptitude à un service de police
-silgeneve, 6
+Source SILGENEVE PUBLIC, 6
 
 rsGE F 1 05.07: Règlement général sur le personnel de la police (RGPPol)
 1 L’inaptitude à la fonction de policier entraîne la modification du statut.
@@ -480,7 +481,7 @@ Période probatoire
 Conseil d'Etat, pour 2 ans. Durant cette période, ils sont soumis à des évaluations.
 2 Au terme de la période probatoire, celle-ci peut-être prolongée d'au maximum 1 an.
 
-silgeneve, 7
+Source SILGENEVE PUBLIC, 7
 
 rsGE F 1 05.07: Règlement général sur le personnel de la police (RGPPol)
 3 Si la nomination n’est pas demandée au terme de la période probatoire, l'engagement prend fin d’office.
@@ -554,32 +555,38 @@ d'adoption
 Entrée en
 vigueur
 
-silgeneve, 8
+Source SILGENEVE PUBLIC, 8
 
 rsGE F 1 05.07: Règlement général sur le personnel de la police (RGPPol)
 F 1 05.07 R général sur le personnel de la
 police
 Modifications :
-1. n. : section 3A du chap. I, 9A, 9B, 9C, 9D, 9E
+1. n. : section 3A du chap. I, 9A, 9B, 9C,
+9D, 9E
 2. n. : (d. : 28/4-5 >> 28/6-7) 28/4, 28/5
 3. n.t. : rectification selon 7C/1, B 2 05 (8/2)
 4. n.t. : rectification selon 7C/1, B 2 05 (8/2)
 5. n. : 3A; n.t. : 2, 3/1, 4, 6, 7/2
+6. n.t. : rectification selon 7C/1, B 2 05 (8/2)
 
 16.03.2016
 
 01.05.2016
 
 31.08.2016
+
+01.09.2016
+
 16.05.2018
 04.09.2018
 14.05.2019
 17.07.2019
+31.08.2021
 
-01.09.2016
 23.05.2018
 04.09.2018
 14.05.2019
 24.07.2019
+31.08.2021
 
-silgeneve, 9
+Source SILGENEVE PUBLIC, 9
