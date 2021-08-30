@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "F 3 10.01"
 title: "Règlement d'exécution de la loi sur les manifestations sur le domaine public"
 lang: "fr"
-version: "2019-05-14"
-source: "https://www.lexfind.ch/tolv/201438/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/218545/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31797"
 format: "pdf"
 ---
 
 rsGE F 3 10.01: Règlement d'exécution de la loi sur les manifestations sur le domaine ...
 
-Texte en vigueur
-Dernières modifications au 14 mai 2019
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 31 août 2021
 
 Règlement d'exécution de la loi
 sur les manifestations sur le
@@ -29,8 +30,8 @@ vu les articles 4 et 11 de la loi sur les manifestations sur le domaine public, 
 arrête :
 Art. 1
 Autorité compétente
-Le département de la sécurité, de l’emploi et de la santé(5) (ci-après : département) est chargé de l'application
-du présent règlement.
+Le département de la sécurité, de la population et de la santé(6) (ci-après : département) est chargé de
+l'application du présent règlement.
 Art. 2
 Procédure d'autorisation
 1 Les demandes d'autorisation au sens de l'article 4 de la loi doivent être présentées au département au moins
@@ -66,12 +67,12 @@ fixes.
 Art. 6
 Emolument
 Le département peut percevoir un émolument de 20 francs à 500 francs (art. 4, al. 4, de la loi).
-Art. 7
-
-Entrée en vigueur
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE F 3 10.01: Règlement d'exécution de la loi sur les manifestations sur le domaine ...
+
+Art. 7
+Entrée en vigueur
 Le présent règlement entre en vigueur le 1er novembre 2008.
 
 RSG
@@ -87,6 +88,7 @@ Modifications :
 3. n.t. : rectification selon 7C/1, B 2 05 (1)
 4. n.t. : rectification selon 7C/1, B 2 05 (1)
 5. n.t. : rectification selon 7C/1, B 2 05 (1)
+6. n.t. : rectification selon 7C/1, B 2 05 (1)
 
 Date
 d'adoption
@@ -103,11 +105,13 @@ vigueur
 15.05.2014
 04.09.2018
 14.05.2019
+31.08.2021
 
 18.05.2010
 03.09.2012
 15.05.2014
 04.09.2018
 14.05.2019
+31.08.2021
 
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
