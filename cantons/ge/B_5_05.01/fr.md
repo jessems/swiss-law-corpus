@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 05.01"
 title: "Règlement d’application de la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux"
 lang: "fr"
-version: "2021-07-01"
-source: "https://www.lexfind.ch/tolv/207595/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/208390/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30870"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 rsGE B 5 05.01: Règlement d’application de la loi générale relative au personnel ...
 
 Texte en vigueur
-Dernières modifications au 1er janvier 2021
+Dernières modifications au 31 août 2021
 
 Règlement d’application de la loi
 générale relative au personnel de
@@ -129,7 +129,7 @@ aux conditions édictées par le règlement sur les cadres supérieurs de l'admi
 type d’horaires de travail.
 Art. 8B(35) Service de piquet
 1 Lorsque la fonction l'exige, les membres du personnel peuvent être tenus de rester à disposition les nuits, les
-samedis, les dimanches, les jours fériés, les jours de congé accordés par le Conseil d'Etat, ainsi que le 1er mai.
+samedis, les dimanches, les jours fériés, les jours de congé accordés par le Conseil d'Etat, ainsi que le 1 er mai.
 silgeneve, 2
 
 rsGE B 5 05.01: Règlement d’application de la loi générale relative au personnel ...
@@ -156,7 +156,7 @@ Art. 9
 Incompatibilité
 Personnel à temps plein
 1 Les membres du personnel engagés à plein temps ne peuvent exercer aucune activité rémunérée sans
-autorisation du secrétaire général, respectivement du directeur général.(15)
+autorisation du secrétaire général, respectivement du directeur général. (15)
 2 L’autorisation est refusée lorsque l’activité envisagée est incompatible avec la fonction de l’intéressé ou qu’elle
 peut porter préjudice à l’accomplissement des devoirs de service.
 3 Une réduction de traitement peut être opérée lorsque l’activité accessoire empiète notablement sur l’activité
@@ -401,7 +401,7 @@ employés dès l’âge de 60 ans, ainsi que pour les cadres supérieurs.
 2 Pour les fonctionnaires et les employés bénéficiant d’une sixième semaine de vacances dès l’âge de 60 ans,
 ce droit prend naissance au début de l’année au cours de laquelle la condition d’âge est remplie.
 3 Chaque jour de vacances correspond à un jour de travail.
-4 L’exercice vacances correspond à l’année civile. (35)
+4 L’exercice vacances correspond à l’année civile.(35)
 5 Les membres du personnel qui n’ont été qu’une partie de l’année au service de l’Etat ont droit à des vacances
 annuelles proportionnelles à la durée de leur activité.(35)
 Art. 28
@@ -514,11 +514,10 @@ traitement(37)
 2 Le supérieur direct est compétent pour fixer, d’entente avec l’intéressé, la date du congé.
 Art. 33A(38) Congé spécial pour prise en charge d'un enfant gravement atteint dans sa santé
 1 Si le membre du personnel a droit à une allocation de prise en charge au sens des articles 16n à 16s de la loi
-fédérale sur les allocations pour perte de gain en cas de service, de maternité et de paternité, du 25 septembre
-1952, il a droit à un congé spécial de prise en charge de 14 semaines au plus.
+fédérale sur les allocations pour perte de gain(40), du 25 septembre 1952, il a droit à un congé spécial de prise
+en charge de 14 semaines au plus.
 2 Pendant la durée de ce congé, le traitement est versé à hauteur de l'allocation de prise en charge octroyée
-selon la loi fédérale sur les allocations pour perte de gain en cas de service, de maternité et de paternité, du
-25 septembre 1952.
+selon la loi fédérale sur les allocations pour perte de gain(40), du 25 septembre 1952.
 3 Ce congé doit être pris dans un délai-cadre de 18 mois. Le délai-cadre commence à courir le premier jour de
 l'absence visée à l'alinéa 1.
 Art. 34
@@ -527,18 +526,19 @@ Congé maternité
 qu’elle exerce une activité régulière faisant l’objet d’une rétribution mensuelle.
 2 La durée de ce congé est fixée :
 a) pendant les 6 premiers mois, à 3 semaines. Demeurent réservées les dispositions de la loi fédérale sur les
-allocations pour perte de gain en cas de service, de maternité et de paternité, du 25 septembre 1952, et
-de la loi instituant une assurance en cas de maternité et d'adoption, du 21 avril 2005;(38)
+allocations pour perte de gain(40), du 25 septembre 1952, et de la loi instituant une assurance en cas de
+maternité et d'adoption, du 21 avril 2005;(38)
+b) au-delà du 6e mois, à 20 semaines.(4)
 silgeneve, 8
 
 rsGE B 5 05.01: Règlement d’application de la loi générale relative au personnel ...
-b) au-delà du 6e mois, à 20 semaines.(4)
 3 En cas d’hospitalisation ininterrompue du nouveau-né durant 2 semaines au moins immédiatement après sa
+
 naissance, la durée du congé est prolongée d’une durée équivalente à celle de l’hospitalisation, mais de
 8 semaines au plus.(38)
 4 Le jour de l’accouchement est compté dans la période de congé maternité. (38)
 5 Si pour des raisons médicales attestées par le médecin-conseil de l’Etat, l’absence doit durer plus de 20
-semaines, les dispositions relatives à la maladie sont applicables dès le 1 er jour d’absence.(38)
+semaines, les dispositions relatives à la maladie sont applicables dès le 1er jour d’absence.(38)
 6 Le congé maternité ne peut être cumulé avec celui octroyé selon l'article 34C.(38)
 Art. 34A(37) Congé d'adoption
 1 En cas de placement d’un enfant de moins de 10 ans en vue de son adoption, un congé d’adoption avec
@@ -587,11 +587,12 @@ traitement.
 personnel ne peut prétendre qu’une seule fois au congé parental.
 5 Le supérieur hiérarchique est compétent pour fixer, d'entente avec le membre du personnel concerné, la date
 du congé parental.
+Art. 34D(37) Congé parental sans traitement
 silgeneve, 9
 
 rsGE B 5 05.01: Règlement d’application de la loi générale relative au personnel ...
-Art. 34D(37) Congé parental sans traitement
 1 Un congé parental sans traitement, de 2 ans au maximum, par naissance, adoption ou accueil d'un ou de
+
 plusieurs enfants, non fractionnable, peut être accordé au membre du personnel bénéficiant d'un congé octroyé
 selon les articles 34, 34A, 34B et 34C. Il se termine au plus tard la veille de l'entrée en scolarité de l'enfant.
 2 Le bénéficiaire du congé parental sans traitement peut poursuivre une activité à temps partiel d'entente avec
@@ -620,7 +621,7 @@ Art. 37
 Congés sans salaire d’un an
 1 Si la bonne marche du service le permet, un congé sans traitement d'une durée d'une année, renouvelable
 trois fois au cours d'une carrière et à des intervalles de 4 ans au minimum, peut être accordé par le secrétaire
-général, respectivement le directeur général, à tout fonctionnaire nommé depuis 1 an au moins. (15)
+général, respectivement le directeur général, à tout fonctionnaire nommé depuis 1 an au moins.(15)
 2 La demande de congé doit être présentée 6 mois d’avance, par la voie hiérarchique, sauf cas d’urgence.
 3 Pendant la durée du congé, l’augmentation ordinaire du traitement par le jeu des annuités et la progression
 du droit aux vacances sont interrompues. Elles reprennent dès le retour en fonction. (16)
@@ -707,7 +708,7 @@ lorsque l'entretien a pour objet une infraction aux devoirs du personnel. (20)
 rappelle le droit de se faire accompagner.
 5 A la demande d'un des participants, un compte rendu d'entretien est établi dans les 7 jours. Les divergences
 éventuelles peuvent y figurer ou faire l'objet d'une note rédigée par le membre du personnel dans un délai de
-14 jours, dès réception du compte rendu de l'entretien de service. (20)
+14 jours, dès réception du compte rendu de l'entretien de service.(20)
 Procédure écrite
 6 Le droit d'être entendu est exercé de manière écrite dans les situations où un entretien de service ne peut pas
 se dérouler dans les locaux de l'administration en raison, notamment, de la détention du membre du personnel,
@@ -736,7 +737,7 @@ rsGE B 5 05.01: Règlement d’application de la loi générale relative au pers
 a) avoir, en règle générale, occupé un emploi au sein de l'administration cantonale durant 2 ans et avoir
 accompli à satisfaction les tâches qui lui incombaient à ce titre;(10)
 b) être capable d’exercer ses droits civils;
-c) être, si la fonction occupée ou un intérêt public le commande, domiciliée dans le canton. (15)
+c) être, si la fonction occupée ou un intérêt public le commande, domiciliée dans le canton.(15)
 2 Tout fonctionnaire peut, avec motifs à l’appui, demander son transfert dans un autre service de
 l’administration. Les dispositions relatives à la mise au concours des fonctions permanentes restent réservées.
 3 Le fonctionnaire peut être chargé, dans le cadre de son horaire, de travaux étrangers à sa fonction dans la
@@ -879,7 +880,7 @@ Conditions
 suivantes :
 a) avoir 18 ans révolus;
 b) être capable, en règle générale, d’exercer ses droits civils;
-c) être, si la fonction à occuper ou un intérêt public le commande, domiciliée dans le canton. (15)
+c) être, si la fonction à occuper ou un intérêt public le commande, domiciliée dans le canton.(15)
 Affectation
 2 Tout employé peut, avec motifs à l’appui, demander son transfert dans un autre service de l’administration.
 Les dispositions relatives à la mise au concours des fonctions permanentes restent réservées.
@@ -1198,7 +1199,7 @@ Composition
 1 La commission paritaire est composée d’un président et de 18 membres, soit 9 représentants du Conseil
 d’Etat et 9 représentants du personnel de l’administration.
 2 Elle est présidée par un fonctionnaire rattaché au département responsable de l’office du personnel. Le
-président et son suppléant sont désignés par le Conseil d’Etat. (3)
+président et son suppléant sont désignés par le Conseil d’Etat.(3)
 3 Les membres de la commission paritaire sont choisis au sein de l’administration.
 4 Le secrétariat de la commission est assuré par l’office du personnel.
 Art. 91(3) Congé
@@ -1391,6 +1392,8 @@ a. : 33/1c, 33/1d (d. : 33/1e-o >> 33/1cm)
 38. n. : 33A, (d. : 34/3-5 >> 34/4-6) 34/3;
 n.t. : 34/2a
 39. a. : 93/3
+40. n.t. : rectification selon 7C/1, B 2 05
+(33A/1, 33A/2, 34/2a)
 
 26.03.2014
 26.03.2014
@@ -1425,7 +1428,9 @@ n.t. : 34/2a
 01.07.2021
 
 30.06.2021
+31.08.2021
 
 01.01.2021
+31.08.2021
 
 silgeneve, 20
