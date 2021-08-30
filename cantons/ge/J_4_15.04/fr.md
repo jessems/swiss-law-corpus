@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "J 4 15.04"
 title: "Règlement sur les collectes"
 lang: "fr"
-version: "2019-05-14"
-source: "https://www.lexfind.ch/tolv/201629/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/218723/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31582"
 format: "pdf"
 ---
 
 rsGE J 4 15.04: Règlement sur les collectes (RCollectes)
 
-Texte en vigueur
-Dernières modifications au 14 mai 2019
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 31 août 2021
 
 Règlement sur les collectes
 (RCollectes)
@@ -41,9 +42,9 @@ ouverts au public, soit au moyen de souscriptions ouvertes dans les journaux ou 
 l’envoi de chèques postaux.
 Art. 3
 Autorisation préalable
-1 Nul ne peut organiser ou exploiter une collecte sans l'autorisation préalable du département de la sécurité, de
-l'emploi et de la santé(15), soit pour lui le service de police du commerce et de lutte contre le travail au noir (13)
-(ci-après : service).(9)
+1 Nul ne peut organiser ou exploiter une collecte sans l'autorisation préalable du département de l’économie et
+de l’emploi(16), soit pour lui le service de police du commerce et de lutte contre le travail au noir (13) (ci-après :
+service).(9)
 2 Seules peuvent être autorisées les collectes organisées dans un but de bienfaisance ou d’utilité publique.
 3 Les collectes organisées en faveur de particuliers sont interdites.
 Art. 4
@@ -62,16 +63,16 @@ h) le plan de la collecte, son budget et le projet de répartition des fonds rec
 i) les comptes rendus financiers de l'œuvre pour l'année précédente, notamment le détail des recettes et des
 dépenses.(9)
 2 La requête est signée du bénéficiaire, du responsable, et le cas échéant de l'exploitant. (8)
-3 Le service peut exiger tous autres renseignements qu'il juge utiles. (9)
+3 Le service peut exiger tous autres renseignements qu'il juge utiles.(9)
 Art. 5
 Refus et retrait
 1 L’autorisation peut être refusée, notamment :
 a) si le but de bienfaisance et d’intérêt public n’est pas évident;
-b) s’il peut y avoir doute ou confusion quant à l’œuvre bénéficiaire ou à l’affectation des fonds recueillis;
-c) si une collecte a déjà été autorisée dans l’année en faveur de la même œuvre;
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE J 4 15.04: Règlement sur les collectes (RCollectes)
+b) s’il peut y avoir doute ou confusion quant à l’œuvre bénéficiaire ou à l’affectation des fonds recueillis;
+c) si une collecte a déjà été autorisée dans l’année en faveur de la même œuvre;
 d) si l’œuvre bénéficiaire ou la personne désignée comme responsable n’offre pas les garanties suffisantes,
 notamment au point de vue financier en raison de leurs antécédents ou si les conditions fixées lors d’une
 précédente collecte n’ont pas été observées;
@@ -96,7 +97,7 @@ des conditions fixées.
 Art. 8
 Reddition des comptes
 1 Dans le délai fixé par le service, le responsable lui remet les carnets officiels en vue de contrôle et d'annulation,
-ainsi qu'un compte rendu financier complet et un rapport sur l'exécution de la collecte. (9)
+ainsi qu'un compte rendu financier complet et un rapport sur l'exécution de la collecte.(9)
 2 La production de tous documents justificatifs peut être exigée.
 3 Un émolument de 1% est perçu pour l’Etat sur la somme globale recueillie.
 4 Les résultats de la collecte et le montant des frais sont publiés dans la Feuille d’avis officielle.
@@ -128,14 +129,13 @@ Concours d’enfants
 1 Celui qui désire faire appel, pour une vente d'insignes ou d'objets analogues, au concours d'enfants en âge
 de scolarité obligatoire, doit en obtenir l'autorisation du département de l'instruction publique, de la formation et
 de la jeunesse(14).
-2 Les modalités de la vente doivent être approuvées par le département de l’instruction publique, de la formation
-et de la jeunesse(14).
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
 
 rsGE J 4 15.04: Règlement sur les collectes (RCollectes)
-3 Il est
+2 Les modalités de la vente doivent être approuvées par le département de l’instruction publique, de la formation
 
-interdit de s’adresser directement aux maîtres et maîtresses ou aux directeurs des écoles pour le
+et de la jeunesse(14).
+3 Il est interdit de s’adresser directement aux maîtres et maîtresses ou aux directeurs des écoles pour le
 recrutement de jeunes vendeurs.
 4 Les responsables doivent s'engager à surveiller effectivement les jeunes vendeurs. En particulier, ils doivent
 veiller à ce que ces enfants leur versent intégralement les sommes qu'ils ont encaissées et ne pénètrent ni dans
@@ -185,6 +185,7 @@ a. : 12
 14. n.t. : rectification selon 7C/1, B 2 05 (3/1,
 13/1, 13/2)
 15. n.t. : rectification selon 7C/1, B 2 05 (3/1)
+16. n.t. : rectification selon 7C/1, B 2 05 (3/1)
 
 Date
 d'adoption
@@ -239,7 +240,9 @@ vigueur
 04.09.2018
 
 14.05.2019
+31.08.2021
 
 14.05.2019
+31.08.2021
 
-silgeneve, 3
+Source SILGENEVE PUBLIC, 3
