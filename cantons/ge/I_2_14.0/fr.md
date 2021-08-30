@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "I 2 14.0"
 title: "Loi concernant le concordat sur les entreprises de sécurité"
 lang: "fr"
-version: "2019-05-14"
-source: "https://www.lexfind.ch/tolv/201525/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/218625/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31190"
 format: "pdf"
 ---
 
 rsGE I 2 14.0: Loi concernant le concordat sur les entreprises de sécurité (L-CES)
 
-Texte en vigueur
-Dernières modifications au 14 mai 2019
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 31 août 2021
 
 Loi concernant le concordat sur
 les entreprises de sécurité
@@ -46,8 +47,8 @@ Compétence
 1 Le Conseil d'Etat est compétent pour soumettre aux règles du concordat la protection et la surveillance
 exercée, sous contrat de travail, par les employés engagés par un employeur dans des stades ou des autres
 lieux où sont exercées des activités sportives (art. 5, al. 3, lettre a, du concordat).
-2 Le département de la sécurité, de l’emploi et de la santé(9) (ci-après : département) est chargé de l'application
-du concordat et de la présente loi, ainsi que des relations avec les cantons concordataires.
+2 Le département de la sécurité, de la population et de la santé (10) (ci-après : département) est chargé de
+l'application du concordat et de la présente loi, ainsi que des relations avec les cantons concordataires.
 
 Chapitre II
 
@@ -73,14 +74,13 @@ Art. 5
 Dispositions d’application
 Le Conseil d’Etat édicte, par voie réglementaire, les dispositions complémentaires nécessaires et fixe les
 émoluments dans une limite comprise entre 50 francs et 1 000 francs. La limite maximale est adaptée à
+Source SILGENEVE PUBLIC, 1
+
+rsGE I 2 14.0: Loi concernant le concordat sur les entreprises de sécurité (L-CES)
 l’évolution du coût de la vie, calculée à partir de la date d’entrée en vigueur de la présente loi, selon l’indice
 genevois des prix à la consommation
 Art. 6
-
 Clause abrogatoire
-silgeneve, 1
-
-rsGE I 2 14.0: Loi concernant le concordat sur les entreprises de sécurité (L-CES)
 La loi sur la profession d’agent de sécurité privé, du 15 mars 1985, est abrogée.
 Art. 7
 Entrée en vigueur
@@ -128,6 +128,7 @@ Modifications :
 7. n.t. : 3°cons.
 8. n.t. : rectification selon 7C/1, B 2 05 (2/2)
 9. n.t. : rectification selon 7C/1, B 2 05 (2/2)
+10. n.t. : rectification selon 7C/1, B 2 05 (2/2)
 
 Date
 d'adoption
@@ -148,6 +149,7 @@ vigueur
 23.01.2015
 04.09.2018
 14.05.2019
+31.08.2021
 
 01.09.2004
 30.05.2006
@@ -158,5 +160,6 @@ vigueur
 21.03.2015
 04.09.2018
 14.05.2019
+31.08.2021
 
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
