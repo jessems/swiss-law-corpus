@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "L 5 05.03"
 title: "Règlement sur les chantiers"
 lang: "fr"
-version: "2021-07-14"
-source: "https://www.lexfind.ch/tolv/207665/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/220695/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31576"
 format: "pdf"
 ---
 
 rsGE L 5 05.03: Règlement sur les chantiers (RChant)
 
-Texte en vigueur
-Dernières modifications au 14 juillet 2021
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 31 août 2021
 
 Règlement sur les chantiers
 (RChant)
@@ -69,13 +70,13 @@ l’administration.
 2 Selon la nature et l’importance des travaux, le département du territoire (32) (ci-après : département) peut exiger
 de toute personne astreinte à annoncer l’ouverture d’un chantier le dépôt d’une caution ou la remise de
 garanties d’ordre réel, dont il détermine la nature et le montant.
-3 Il est interdit d’utiliser un échafaudage ou tout autre système de protection qui n’a pas, au préalable, été
-déclaré conforme aux exigences du présent règlement par une personne qualifiée de l’entreprise qui l’a monté
-et par la direction de l’inspectorat de la construction(31).
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE L 5 05.03: Règlement sur les chantiers (RChant)
+3 Il est interdit d’utiliser un échafaudage ou tout autre système de protection qui n’a pas, au préalable, été
 
+déclaré conforme aux exigences du présent règlement par une personne qualifiée de l’entreprise qui l’a monté
+et par la direction de l’inspectorat de la construction(31).
 Art. 5(5)
 Commission de prévention des accidents
 1 Il est institué une commission consultative de prévention des accidents (ci-après : la commission) composée
@@ -105,7 +106,7 @@ de la sécurité au travail et de la protection de la santé, demeurent réserv�
 construction, du 29 mars 2000 (ci-après : ordonnance sur les travaux de construction).
 4 Pour les chantiers importants ou chaque fois qu'elle l'estime nécessaire, la direction de l’inspectorat de la
 construction(31) s'assure que le maître d'ouvrage exerce, à ses frais, en mandatant son représentant ou un
-spécialiste, son rôle de coordonnateur de sécurité et de santé conformément aux dispositions en vigueur.(21)
+spécialiste, son rôle de coordonnateur de sécurité et de santé conformément aux dispositions en vigueur. (21)
 Art. 8
 Règlement d’application
 Un exemplaire du présent règlement doit être tenu à disposition sur chaque chantier.
@@ -130,21 +131,22 @@ démontage.
 5 Les outils, machines et accessoires tels que cordes, liens et clameaux doivent être constamment entretenus
 en parfait état. L’emploi de clameaux en fer plat de moins de 8 mm d’épaisseur est interdit.
 6 Une quantité suffisante de matériel doit se trouver en permanence sur le chantier.
-7 Aux fins d’assurer la sécurité, il faut notamment que les objets tranchants ou pointus soient éliminés ou
-recouverts et que si cela ne s’avère pas possible, des protections adéquates soient installées pour empêcher
-tout risque de blessures.(19)
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
 
 rsGE L 5 05.03: Règlement sur les chantiers (RChant)
-8 Lorsque les fers d’armature saillants ne sont pas recourbés en forme de crochet, le mandataire doit prévoir
+7 Aux fins d’assurer la sécurité, il faut notamment que les objets tranchants ou pointus soient éliminés ou
 
+recouverts et que si cela ne s’avère pas possible, des protections adéquates soient installées pour empêcher
+tout risque de blessures.(19)
+8 Lorsque les fers d’armature saillants ne sont pas recourbés en forme de crochet, le mandataire doit prévoir
 dans la soumission un poste spécifique pour les protéger.(19)
 Art. 11(15) Clôture
 1 Tout chantier présentant un danger doit être clôturé entre les heures de travail.
 Accès au chantier
 2 Il est interdit à toute personne étrangère aux travaux de pénétrer sur le chantier à moins d’y être autorisée par
 l’entreprise.
-3 Tout contrevenant à cette interdiction est passible des peines de l’article 186 du code pénal.
+3 Tout contrevenant à cette interdiction est passible des peines de l’article 186 du code pénal suisse, du 21
+décembre 1937.
 4 L’entreprise doit signaler cette interdiction par écriteaux.
 Art. 12(19) Déchets
 1 Toute destruction de matériaux, d’emballages et déchets divers par le feu est interdite sur les chantiers.
@@ -182,23 +184,24 @@ public.(17)
 2 Sont réservées les dispositions du règlement fixant le tarif des empiétements sur ou sous le domaine public,
 du 21 décembre 1988.(22)
 3 Toute occupation du domaine public doit faire l’objet d’un examen préalable sur place. (11)
-4 Il en est de même pour le domaine privé lorsque la direction de l’inspectorat de la construction (31) le juge utile.(11)
+4 Il en est de même pour le domaine privé lorsque la direction de l’inspectorat de la construction(31) le juge utile.(11)
 
 Section 2
 
 Hygiène et protection de la santé(19)
 
 Art. 19(15) Premiers soins
-1 Toutes dispositions utiles doivent être prises pour que les victimes d’accidents reçoivent rapidement les
+
+Source SILGENEVE PUBLIC, 3
+
+rsGE L 5 05.03: Règlement sur les chantiers (RChant)
+1 Toutes
+
+dispositions utiles doivent être prises pour que les victimes d’accidents reçoivent rapidement les
 premiers soins par les travailleurs chargés de mettre en pratique les mesures pour les premiers secours ou par
 toute autre personne compétente, si possible dans un local destiné aux premiers secours, équipé du matériel
 de premiers secours indispensable.
-
-silgeneve, 3
-
-rsGE L 5 05.03: Règlement sur les chantiers (RChant)
 2 Une boîte de pansement pour les premiers secours doit se trouver en permanence sur le chantier dans un
-
 local ouvert pendant toute la durée du chantier, ainsi que dans tous les endroits où les conditions de travail le
 requièrent. Cette boîte doit faire l’objet d’une signalisation appropriée et doit être facilement accessible.
 3 Cette boîte doit contenir du matériel sanitaire en suffisance, porter le numéro de téléphone du service
@@ -222,15 +225,15 @@ c) Une installation d’eau potable, appropriée, raccordée en permanence à un
 écoulement assurant la bonne évacuation des eaux, à l’abri des intempéries. Des lavabos-rigole
 supplémentaires doivent être installés aux mêmes conditions, à raison d’une unité par 10 travailleurs.(19)
 2 Les roulottes ne sont admises que sur les chantiers dits volants ou de courte durée.
-Art. 21(15) W.C.
-1 Lors de la construction de bâtiments, de travaux de transformation ou de démolition, un W.C. de chantier à
+Art. 21(15) WC
+1 Lors de la construction de bâtiments, de travaux de transformation ou de démolition, un WC de chantier à
 rinçage hydraulique et raccordé à l’égout doit être installé dès le début des travaux et conservé jusqu’à leur
 achèvement. Une unité supplémentaire doit être installée par groupe de 20 travailleurs en plus.
-2 Lors de travaux routiers ou de bâtiment de moindre envergure, l’installation d’un W.C. chimique est acceptée.
-Une dispense peut être accordée par la direction de l’inspectorat de la construction (31) lorsque le chantier est à
-proximité de W.C. publics.
-3 Les W.C. doivent être éclairés, munis d’un plancher et leur accès protégé de la boue. En hiver, les W.C.
-doivent être chauffables.
+2 Lors de travaux routiers ou de bâtiment de moindre envergure, l’installation d’un WC chimique est acceptée.
+Une dispense peut être accordée par la direction de l’inspectorat de la construction(31) lorsque le chantier est à
+proximité de WC publics.
+3 Les WC doivent être éclairés, munis d’un plancher et leur accès protégé de la boue. En hiver, les WC doivent
+être chauffables.
 Art. 21A(15) Entretien
 1 L’entrepreneur mandaté par le maître d’ouvrage doit désigner une personne pour l’entretien journalier des
 locaux et installations sanitaires mis à disposition et de leur accès.
@@ -253,13 +256,16 @@ Infirmités
 Les ouvriers atteints d’épilepsie, surdité, myopie, hernie ou autres infirmités, ou sujets à des faiblesses telles
 que crampes, évanouissements, vertiges, doivent en prévenir leurs chefs avant d’accepter un travail.
 Art. 24
+
 Ivresse
-1 Il est interdit de pénétrer en état d’ivresse sur le chantier.
-2 Si le chef de chantier constate en cours de travail qu’un ouvrier est pris de boisson, il doit le renvoyer
-immédiatement.
-silgeneve, 4
+Source SILGENEVE PUBLIC, 4
 
 rsGE L 5 05.03: Règlement sur les chantiers (RChant)
+1 Il est interdit de pénétrer en état d’ivresse sur le chantier.
+2 Si
+
+le chef de chantier constate en cours de travail qu’un ouvrier est pris de boisson, il doit le renvoyer
+immédiatement.
 Art. 25
 Passage entre échafaudages
 1 Il est interdit de franchir en sautant l’espace libre qui sépare un échafaudage d’un mur, d’une fenêtre ou d’un
@@ -315,12 +321,12 @@ délivrée par l’autorité compétente. Le maître d’ouvrage est tenu d’em
 insonorisés et de limiter la durée des travaux de manière à ne pas interférer sensiblement avec la vie normale,
 aussi bien pour ce qui est de la communication orale ou par téléphone, que du repos et du sommeil des
 habitants.
+Source SILGENEVE PUBLIC, 5
+
+rsGE L 5 05.03: Règlement sur les chantiers (RChant)
 Art. 30D(6) Surveillance et contrôle
 1 Conformément aux articles 330 à 334, la direction de l’inspectorat de la construction (31) exerce une surveillance,
 procède aux contrôles nécessaires et ordonne toutes mesures utiles en tenant compte de l’état de la technique
-silgeneve, 5
-
-rsGE L 5 05.03: Règlement sur les chantiers (RChant)
 en matière de lutte contre le bruit. Elle signale à l’autorité compétente les cas d’exposition des travailleurs à un
 niveau élevé de bruit.(15)
 2 Très exceptionnellement, notamment lorsque l’urgence des travaux et la sécurité publique l’exigent, la
@@ -359,8 +365,7 @@ Différence de niveau des sols et ouvertures dans un plancher (voir croquis) (19
 d’éclairage ou de ventilation, doit être entourée d’un garde-corps réglementaire ou recouverte d’un platelage
 jointif solidement fixé. A l’intérieur des bâtiments, un garde-corps doit être installé lorsque les sols présentent
 des différences de niveau de plus de 50 cm.(19)
-
-silgeneve, 6
+Source SILGENEVE PUBLIC, 6
 
 rsGE L 5 05.03: Règlement sur les chantiers (RChant)
 
@@ -402,7 +407,7 @@ résistant.
 Art. 40(19)
 
 Protection de l’air et poussière
-silgeneve, 7
+Source SILGENEVE PUBLIC, 7
 
 rsGE L 5 05.03: Règlement sur les chantiers (RChant)
 1 Les émissions des chantiers seront limitées notamment par une limitation des émissions des machines et des
@@ -429,7 +434,7 @@ de ferraille.
 Art. 43
 
 Matières nocives
-silgeneve, 8
+Source SILGENEVE PUBLIC, 8
 
 rsGE L 5 05.03: Règlement sur les chantiers (RChant)
 1 Toute personne en contact avec des matières nocives, notamment potasse, acide, bitume, doit porter un
@@ -472,7 +477,7 @@ Art. 48(11) Charpentes métalliques ou de bois
 1 Lors du montage des pièces maîtresses de l’ossature générale des charpentes métalliques, de bois ou de
 béton, les ouvriers ne doivent se trouver qu’à des emplacements sûrs ou être assurés par des moyens de
 protection individuels ou collectifs.
-silgeneve, 9
+Source SILGENEVE PUBLIC, 9
 
 rsGE L 5 05.03: Règlement sur les chantiers (RChant)
 2 Lors de la pose des pièces secondaires et des travaux de toiture, des ponts de travail doivent être construits
@@ -490,7 +495,7 @@ Généralités
 remplacés.
 2 Les échelles verticales et les échelles de corde ou de câbles sont interdites, de même que les cordes à nœuds.
 Les échelles ne peuvent être utilisées comme poste de travail que dans des circonstances où le niveau de
-risque est faible et où les autres moyens de protection ne peuvent être utilisés.(21)
+risque est faible et où les autres moyens de protection ne peuvent être utilisés. (21)
 3 Les échelles de lattes ou de planches clouées sont interdites, sauf si elles sont appuyées sur toute leur
 longueur (échelles de couvreur) et fortement amarrées.
 4 Les montants des échelles doubles doivent être reliés afin d’éviter tout écartement accidentel. Cette liaison
@@ -501,7 +506,7 @@ ne peut se faire que par une corde, un câble ou une sangle.(1)
 dépasser le niveau desservi de 1 m(10) au moins ou être prolongées par un montant de même hauteur formant
 main courante.(1)
 
-silgeneve, 10
+Source SILGENEVE PUBLIC, 10
 
 rsGE L 5 05.03: Règlement sur les chantiers (RChant)
 
@@ -521,7 +526,7 @@ Art. 52
 Echelle mécanique
 1 Les travaux légers et de courte durée exécutés à une hauteur supérieure à 5 m peuvent se faire à l’aide d’une
 échelle mécanique.(19)
-2 L’ouvrier doit alors porter un harnais de sécurité avec mousqueton à fixer à l’échelle.(15)
+2 L’ouvrier doit alors porter un harnais de sécurité avec mousqueton à fixer à l’échelle. (15)
 3 L’échelle mécanique doit être solidement construite et pourvue de vérins ou d’arcs-boutants assurant une
 stabilité suffisante pour qu’elle soit utilisée sans danger à son plus grand développement.
 4 L’échelle mécanique ne peut être utilisée qu’avec le concours d’un spécialiste qui, à terre, est préposé à sa
@@ -529,7 +534,7 @@ surveillance et à sa manœuvre.
 5 Pendant le temps d’utilisation, les roues doivent être freinées, les sabots de sécurité placés et les vérins de
 calage ou les arcs-boutants soigneusement réglés. Les autres prescriptions du constructeur doivent être
 scrupuleusement observées.
-silgeneve, 11
+Source SILGENEVE PUBLIC, 11
 
 rsGE L 5 05.03: Règlement sur les chantiers (RChant)
 Art. 53
@@ -568,18 +573,18 @@ pleine est exigée comme garde-corps.
 construction à l’exclusion des barres à neige.
 Echafaudage (voir art. 55)(15)
 
-silgeneve, 12
+Source SILGENEVE PUBLIC, 12
 
 rsGE L 5 05.03: Règlement sur les chantiers (RChant)
 
-silgeneve, 13
+Source SILGENEVE PUBLIC, 13
 
 rsGE L 5 05.03: Règlement sur les chantiers (RChant)
 
 Art. 56
 Amarrage
 1 A défaut d’échafaudages, les ouvriers doivent être assurés par un harnais de sécurité équipé d’un stop-chute
-avec corde d’amarrage ou par un appareil spécial arrêtant automatiquement la chute. (19)
+avec corde d’amarrage ou par un appareil spécial arrêtant automatiquement la chute.(19)
 2 Les mêmes mesures doivent être prises lors du montage ou du démontage d’un échafaudage sur un toit.
 3 L’outillage de tout couvreur ou ferblantier doit comprendre un harnais de sécurité équipé d’un stop-chute et
 une corde d’amarrage fournis par l’entreprise.(19)
@@ -596,7 +601,7 @@ Vitrage
 sur une partie résistante de la construction.
 2 Les travaux de vitrage doivent s’accompagner de toutes mesures propres à éviter la chute de matériaux et les
 dommages corporels qui peuvent en résulter (plateaux, bâches, interdiction d’accès, surveillance).
-silgeneve, 14
+Source SILGENEVE PUBLIC, 14
 
 rsGE L 5 05.03: Règlement sur les chantiers (RChant)
 Art. 58
@@ -623,7 +628,7 @@ la partie du bâtiment située au-dessus des fenêtres du 1er étage doit être 
 Art. 60
 
 Résistance(17)
-silgeneve, 15
+Source SILGENEVE PUBLIC, 15
 
 rsGE L 5 05.03: Règlement sur les chantiers (RChant)
 1 Avant la démolition, la résistance de toutes les parties de la construction à démolir ainsi que des constructions
@@ -632,7 +637,7 @@ adjacentes doit être examinée en détail.
 Direction générale(17)
 2 La démolition doit se faire sous la direction générale (1) d’une personne qualifiée.
 Avis(17)
-3 La déclaration d’ouverture de chantier doit parvenir à la direction de l’inspectorat de la construction (31) au moins
+3 La déclaration d’ouverture de chantier doit parvenir à la direction de l’inspectorat de la construction(31) au moins
 10 jours avant le début des travaux.(15)
 Art. 61
 Chefs d’équipe(17)
@@ -683,7 +688,7 @@ munie d’un filet de protection.(17)
 Art. 68(15) Poussière
 Des mesures efficaces (notamment bâches, filets, arrosage) doivent être prises pour réduire au minimum le
 dégagement de poussière.
-silgeneve, 16
+Source SILGENEVE PUBLIC, 16
 
 rsGE L 5 05.03: Règlement sur les chantiers (RChant)
 
@@ -747,7 +752,7 @@ Art. 95
 
 Edification des échafaudages
 
-silgeneve, 17
+Source SILGENEVE PUBLIC, 17
 
 rsGE L 5 05.03: Règlement sur les chantiers (RChant)
 1 L’édification,
@@ -805,7 +810,7 @@ minimum de 1,20 m.
 Art. 103 Passage entre échafaudages
 Le passage d’un échafaudage à l’autre ne doit se faire que par un pont d’accès solidement fixé. L’emploi de
 plateaux volants est interdit.
-silgeneve, 18
+Source SILGENEVE PUBLIC, 18
 
 rsGE L 5 05.03: Règlement sur les chantiers (RChant)
 Art. 104 Platelage
@@ -832,7 +837,7 @@ Art. 110 Surélévation interdite
 Toute surélévation des ponts par des moyens tels qu’échelles, caisses ou chevalets est interdite.
 Art. 111 Chevalets(19)
 1 Les échafaudages sur chevalets doivent être assurés contre toute possibilité de renversement.
-2 Ils sont limités à une hauteur totale de 3 m. Toute surélévation est interdite. (19)
+2 Ils sont limités à une hauteur totale de 3 m. Toute surélévation est interdite.(19)
 3 Il est interdit de superposer des chevalets sans établir un plancher intermédiaire jointif et sans les relier entre
 eux.
 4 Les plateaux posés sur chevalets superposés doivent être fixés ou cloués.
@@ -857,19 +862,19 @@ et mesurant 1 m au moins de hauteur sur tout le pourtour extérieur.
 notamment en carton bitumé ou linoléum. Il ne doit y avoir aucun vide entre les ponts de protection et la façade.
 4 Lors du lavage des façades à l’aide d’un élévateur à nacelle ou d’un autre procédé, la sécurité des piétons
 doit être assurée par la construction d’une protection telle qu’un tunnel étanche. (19)
-silgeneve, 19
+Source SILGENEVE PUBLIC, 19
 
 rsGE L 5 05.03: Règlement sur les chantiers (RChant)
 
 Disposition et dimensions (voir art. 114, al. 2)
 
-silgeneve, 20
+Source SILGENEVE PUBLIC, 20
 
 rsGE L 5 05.03: Règlement sur les chantiers (RChant)
 
 Art. 115 Projection de matériaux
 1 Pour les travaux de ravalement, de piquage et autres ouvrages du même genre, des dispositifs spéciaux tels
-que filets doivent être installés pour éviter toute projection de matériaux.(15)
+que filets doivent être installés pour éviter toute projection de matériaux. (15)
 2 Des parois pleines peuvent même être exigées.
 Art. 116 Ouvertures dans les ponts
 1 Toute ouverture dans les ponts des échafaudages doit être protégée par un garde-corps réglementaire.(11)
@@ -886,7 +891,7 @@ Il est interdit de monter un échafaudage ou toute autre installation à proximi
 Art. 118(4) Jet de matériaux, clous
 Lors du démontage des échafaudages, le matériel et les bois ne doivent être ni jetés, ni abattus et les clous
 saillants doivent être soigneusement enlevés.
-silgeneve, 21
+Source SILGENEVE PUBLIC, 21
 
 rsGE L 5 05.03: Règlement sur les chantiers (RChant)
 
@@ -955,11 +960,11 @@ façade.(19)
 2 L’intervalle entre les perches et entre les longrines se mesure d’axe en axe.
 Disposition et dimensions
 
-silgeneve, 22
+Source SILGENEVE PUBLIC, 22
 
 rsGE L 5 05.03: Règlement sur les chantiers (RChant)
 
-silgeneve, 23
+Source SILGENEVE PUBLIC, 23
 
 rsGE L 5 05.03: Règlement sur les chantiers (RChant)
 
@@ -973,7 +978,7 @@ doit alors relier les perches à une hauteur de 2,50 m du sol.
 de plus, lorsque la hauteur des perches est supérieure à 8 m, par un câble fixé à un point solide de la toiture.
 5 Il est interdit d’appuyer la partie supérieure des perches contre les chéneaux.
 
-silgeneve, 24
+Source SILGENEVE PUBLIC, 24
 
 rsGE L 5 05.03: Règlement sur les chantiers (RChant)
 
@@ -987,7 +992,7 @@ Perche prolongée
 
 chaînes ou des câbles, à l’exclusion de cordes ou de fer feuillard. La perche supérieure doit s’appuyer sur un
 taquet de bois solide.
-silgeneve, 25
+Source SILGENEVE PUBLIC, 25
 
 rsGE L 5 05.03: Règlement sur les chantiers (RChant)
 Hauteur maximum
@@ -1064,7 +1069,7 @@ Diamètre : 10
 Art. 139
 
 Ancrages
-silgeneve, 26
+Source SILGENEVE PUBLIC, 26
 
 rsGE L 5 05.03: Règlement sur les chantiers (RChant)
 1 Tous les deux étages, des ancrages doivent être fixés en façade.
@@ -1100,14 +1105,14 @@ Dès que la hauteur du pont de travail atteint 2 m, une échelle d’accès obli
 de l’échafaudage, dans la mesure où un autre système homologué n’a pas été prévu par le fabricant.
 Art. 145 Déplacement échafaudage mobile
 1 Il est interdit de rester sur un échafaudage mobile lors de son déplacement.
-2 Un tel échafaudage ne peut être déplacé que sur un sol compact et régulier.(11)
+2 Un tel échafaudage ne peut être déplacé que sur un sol compact et régulier. (11)
 
 § 4 Echafaudages à consoles en façade
 Art. 146 Autorisation
 1 L’utilisation d’échafaudages à consoles, supportés par des crampons ou des pitons fixés dans le mur, est
-subordonnée à l’autorisation de la direction de l’inspectorat de la construction (31).
+subordonnée à l’autorisation de la direction de l’inspectorat de la construction(31).
 2 Les consoles doivent être d’un modèle agréé par la CNA ou homologué.(19)
-3 Des essais préalables peuvent être exigés par la direction de l’inspectorat de la construction (31).
+3 Des essais préalables peuvent être exigés par la direction de l’inspectorat de la construction(31).
 
 Section 5
 
@@ -1126,7 +1131,7 @@ Si l’échafaudage est employé pour des travaux exigeant la construction d’u
 le matériel utilisé doit avoir la disposition et les dimensions suivantes :
 Ponts :
 Intervalle maximum : 2 m
-silgeneve, 27
+Source SILGENEVE PUBLIC, 27
 
 rsGE L 5 05.03: Règlement sur les chantiers (RChant)
 
@@ -1199,7 +1204,7 @@ Art. 155 Nature des fourrons
 en fer et d’une résistance correspondant à la charge maximum admise.
 2 Lorsque la longueur du porte-à-faux exige des fourrons de section très grosse, des fourrons normaux soutenus
 par des contrefiches (jambes de force) peuvent être utilisés.
-silgeneve, 28
+Source SILGENEVE PUBLIC, 28
 
 rsGE L 5 05.03: Règlement sur les chantiers (RChant)
 3 L’utilisation de poteaux rebutés par les services publics est interdite.
@@ -1255,7 +1260,7 @@ direction de l’inspectorat de la construction(31).
 Art. 164 Appareils de sécurité
 Toute personne occupée sur une plateforme mobile ou procédant à sa suspension doit être assurée par un
 appareil de sécurité arrêtant automatiquement la chute. Cet appareil doit être agréé par la CNA.
-silgeneve, 29
+Source SILGENEVE PUBLIC, 29
 
 rsGE L 5 05.03: Règlement sur les chantiers (RChant)
 [Art. 165, 166, 167, 168, 169, 170, 171, 172, 173, 174, 175,
@@ -1331,7 +1336,7 @@ Longueur
 
 Epaisseur
 
-silgeneve, 30
+Source SILGENEVE PUBLIC, 30
 
 rsGE L 5 05.03: Règlement sur les chantiers (RChant)
 4m
@@ -1382,7 +1387,7 @@ harnais de sécurité équipé d’un stop-chute et une corde solidement ancrée
 Art. 201
 
 Surplomb
-silgeneve, 31
+Source SILGENEVE PUBLIC, 31
 
 rsGE L 5 05.03: Règlement sur les chantiers (RChant)
 Tout banc ou bloc en surplomb doit être abattu à l’aide de barres-à-mine, d’explosifs ou d’autres moyens
@@ -1430,7 +1435,7 @@ machine.
 3 Les parois attaquées en butte ne doivent pas dépasser de plus de 1 m la hauteur maximum de coupe du
 godet.
 Art. 208 Dragline
-Il est interdit d’utiliser sans autorisation de la direction de l’inspectorat de la construction (31) des excavateurs à
+Il est interdit d’utiliser sans autorisation de la direction de l’inspectorat de la construction(31) des excavateurs à
 benne traînante ou dragline pour le creusage de tranchées à parois verticales de plus de 1,50 m de profondeur.
 Art. 209 Exécution du boisage
 1 Dans les fouilles dépassant 1,50 m de profondeur respectivement 1,20 m dans les terrains ébouleux, dès que
@@ -1441,7 +1446,7 @@ emplacements de travail et les extrémités du boisage, à moins que ces derniè
 Art. 210 Modes de boisage (voir croquis)
 La mise en place du boisage doit s’effectuer de la manière suivante :
 avec coffre
-silgeneve, 32
+Source SILGENEVE PUBLIC, 32
 
 rsGE L 5 05.03: Règlement sur les chantiers (RChant)
 a) un boisage rigide et résistant est assemblé hors de l’excavation et mis en place à l’aide d’un engin
@@ -1473,14 +1478,14 @@ Toutes les machines utilisées sur les chantiers ainsi que leurs installations a
 Art. 213 Acquisition
 1 L’acquéreur de nouvelles machines doit s’assurer qu’elles sont conformes au présent règlement ainsi qu’aux
 prescriptions contenues dans la loi fédérale sur la sécurité d’installations et d’appareils techniques, du 19 mars
-1976 et pourvues de tous les organes de protection prescrits.(19)
+1976 et pourvues de tous les organes de protection prescrits. (19)
 2 Des calculs peuvent être exigés.
 Art. 214 Précautions et direction
 Le chargement, le déchargement et la mise en place des machines ne doivent se faire qu’avec toutes les
 précautions utiles et sous la direction d’un chef désigné pour coordonner les opérations.
 Art. 215 Vérification
 1 Chaque nouvelle installation de machine élévatrice doit être vérifiée et éprouvée par un essai de charges, en
-présence de l’utilisateur, après avoir été signalée à la direction de l’inspectorat de la construction(31).
+présence de l’utilisateur, après avoir été signalée à la direction de l’inspectorat de la construction (31).
 2 L’avis à la direction de l’inspectorat de la construction (31), la vérification et l’essai de charge doivent être
 renouvelés chaque fois que les appareils sont démontés ou modifiés ou lorsqu’une de leurs parties est
 remplacée.
@@ -1496,7 +1501,7 @@ Art. 218 Manutention des charges
 1 Il est interdit de déplacer des charges au-dessus d’un endroit accessible au public. Sauf autorisation de la
 direction de l’inspectorat de la construction(31), l’emploi de grues pour des travaux sur un immeuble habité est
 interdit.(19)
-silgeneve, 33
+Source SILGENEVE PUBLIC, 33
 
 rsGE L 5 05.03: Règlement sur les chantiers (RChant)
 2 Aucune charge ne doit rester inutilement suspendue à un appareil de levage quelconque.
@@ -1508,7 +1513,7 @@ les charges ou à proximité des appareils en mouvement.
 renversement.(11)
 Art. 219 Transport de personnes
 1 Le transport de personnes au moyen de machines élévatoires de tout genre et d’engins de terrassement est
-interdit. Un écriteau placé sur la machine doit signaler cette interdiction. (17)
+interdit. Un écriteau placé sur la machine doit signaler cette interdiction.(17)
 2 Dans les cas exceptionnels, une dérogation doit être demandée par écrit à la direction de l’inspectorat de la
 construction(31), respectivement à la CNA.(19)
 Art. 220 Crochets (voir croquis)
@@ -1548,7 +1553,7 @@ la charge, de protections qui mettent à l’abri les alentours de toute chute d
 une hauteur minimum de 2 m.(19)
 2 Ces installations ne peuvent être mises en chantier qu’avec l’assentiment de la direction de l’inspectorat de la
 construction(31).
-silgeneve, 34
+Source SILGENEVE PUBLIC, 34
 
 rsGE L 5 05.03: Règlement sur les chantiers (RChant)
 
@@ -1607,7 +1612,7 @@ a) être affiliés et certifiés à un organisme reconnu par le département en 
 ou conducteurs d’engins et de machines de chantier;
 b) être en mesure de délivrer des permis spéciaux (M1SO);
 c) tenir à disposition du département une base de données relative aux permis délivrés.
-silgeneve, 35
+Source SILGENEVE PUBLIC, 35
 
 rsGE L 5 05.03: Règlement sur les chantiers (RChant)
 3 Le ou les instituts concernés perçoivent un émolument pour la délivrance d’un permis. Cet émolument s’élève
@@ -1633,7 +1638,7 @@ Art. 237 Sous-commission
 – d’un délégué patronal pris dans la commission;
 – d’un délégué ouvrier pris dans la commission.(17)
 2 Cette sous-commission est présidée par le représentant du département (23). Elle établit le programme des
-cours, en fixe les modalités d’application et tranche les cas d’espèce.(17)
+cours, en fixe les modalités d’application et tranche les cas d’espèce. (17)
 3 Elle peut proposer d’accorder l’équivalence partielle ou totale à d’autres titres de capacité.
 Art. 238
 1 (15)
@@ -1667,7 +1672,7 @@ observées.
 Art. 244
 
 Visibilité
-silgeneve, 36
+Source SILGENEVE PUBLIC, 36
 
 rsGE L 5 05.03: Règlement sur les chantiers (RChant)
 1 L’aménagement de la cabine du conducteur doit assurer une bonne visibilité de la zone d’action de la grue,
@@ -1698,7 +1703,7 @@ fournisseur ou d’un spécialiste au courant des conditions statiques de l’en
 Art. 248 Contact avec des fils aériens
 1 Afin de prévenir tout contact avec un fil aérien au cours des évolutions d’une grue, toutes les mesures
 nécessaires doivent être prises lors de son installation.
-2 La direction de l’inspectorat de la construction (31) peut exiger, en plus des moyens usuels, un système de
+2 La direction de l’inspectorat de la construction(31) peut exiger, en plus des moyens usuels, un système de
 blocage qui exclue l’évolution des charges au-dessus du public.
 Art. 249 Contrepoids
 1 La nature, la grandeur et la disposition du ballast et des contrepoids doivent être conformes aux prescriptions
@@ -1722,7 +1727,7 @@ travail empêchant ainsi toute collision.(17)
 Art. 252 Fixation des charges
 1 Les charges à lever doivent être fixées par des câbles, des sangles, des cordes ou des chaînes en nombre
 suffisant. Il est interdit d’employer des pinces à genouillère et de lever des récipients qui pourraient déborder. (15)
-silgeneve, 37
+Source SILGENEVE PUBLIC, 37
 
 rsGE L 5 05.03: Règlement sur les chantiers (RChant)
 2 Les bennes ouvrantes doivent être munies de dispositifs de sécurité empêchant leur ouverture intempestive.
@@ -1779,7 +1784,7 @@ Art. 260
 
 Chemin de roulement
 
-silgeneve, 38
+Source SILGENEVE PUBLIC, 38
 
 rsGE L 5 05.03: Règlement sur les chantiers (RChant)
 1 La direction de l’inspectorat de la construction (31) doit être avisée de chaque établissement d’un chemin de
@@ -1816,9 +1821,8 @@ doivent être préalablement consultées en cas d’utilisation d’un hélicopt
 cadre de l’activité du bâtiment ou du génie civil.
 Engagement
 2 L’engagement d’un hélicoptère ne peut faire l’objet d’un préavis favorable de la direction de l’inspectorat de la
-construction(31) et d’une autorisation du département de la sécurité, de l’emploi et de la santé (34) que s’il n’existe
-pas d’autres moyens techniques adéquats pour effectuer ledit transport ou si le prix de revient de ceux-ci est
-manifestement disproportionné compte tenu des travaux à effectuer. (17)
+construction(31) et d’une autorisation du département de la sécurité, de la population et de la santé (37) que s’il
+n’existe pas d’autres moyens techniques adéquats pour effectuer ledit transport ou si le prix de revient de ceuxci est manifestement disproportionné compte tenu des travaux à effectuer. (17)
 Chute d’installations
 3 L’intervenant doit s’assurer que tout risque de chute d’installations ou de matériaux est éliminé, notamment
 les échafaudages et les toitures provisoires.
@@ -1839,7 +1843,7 @@ chargement et de déchargement doivent être bien éclairées.
 Art. 269
 
 Commandes
-silgeneve, 39
+Source SILGENEVE PUBLIC, 39
 
 rsGE L 5 05.03: Règlement sur les chantiers (RChant)
 La commande des treuils à un seul levier doit être réglée conformément aux prescriptions d’utilisation établies
@@ -1899,7 +1903,7 @@ f) pris toutes les autres précautions pour prévenir tout mouvement inopiné de
 Art. 295
 
 Mise en marche
-silgeneve, 40
+Source SILGENEVE PUBLIC, 40
 
 rsGE L 5 05.03: Règlement sur les chantiers (RChant)
 Avant la mise en marche d’un engin, le conducteur et son aide doivent s’assurer que personne ne se trouve à
@@ -1962,7 +1966,7 @@ par an au moins, par un vérificateur compétent.
 Art. 308
 
 Essais de résistance
-silgeneve, 41
+Source SILGENEVE PUBLIC, 41
 
 rsGE L 5 05.03: Règlement sur les chantiers (RChant)
 1 Les
@@ -2014,7 +2018,7 @@ Art. 317 Vérification
 Tout câble qui a été soumis à une chaleur excessive (incendie, contact avec une ligne à haute tension) doit être
 vérifié avec soin avant d’être réutilisé.
 Art. 318 Graissage
-1 Avant son emploi, tout câble doit être graissé avec un produit lubrifiant neutre. (19)
+1 Avant son emploi, tout câble doit être graissé avec un produit lubrifiant neutre.(19)
 2 Tout lubrifiant ou goudron susceptible de se durcir est proscrit.
 Art. 319(19)
 
@@ -2025,7 +2029,7 @@ Installations électriques
 Art. 320 Installation
 1 Les installations électriques de chantier (éclairage, force motrice, chauffage) doivent être établies, utilisées et
 entretenues conformément aux règles techniques en vigueur (norme technique de l’Association suisse des
-silgeneve, 42
+Source SILGENEVE PUBLIC, 42
 
 rsGE L 5 05.03: Règlement sur les chantiers (RChant)
 électriciens (NIBT) et prescriptions des distributeurs d’électricité de Suisse romande (PDIE), installations
@@ -2082,7 +2086,7 @@ raccordement électrique de leurs appareils et les installations d’éclairage 
 menuisiers, ponceurs, plâtriers, peintres, de raccorder eux-mêmes leurs appareils aux colonnes d’immeubles
 ou aux lignes provisoires de chantier.
 Art. 327A(18) Electrisation ou accident
-silgeneve, 43
+Source SILGENEVE PUBLIC, 43
 
 rsGE L 5 05.03: Règlement sur les chantiers (RChant)
 Toute électrisation ou accident dû à l’électricité et survenu sur un chantier doit être signalé immédiatement par
@@ -2093,8 +2097,8 @@ Chapitre VIII
 Explosifs et liquides inflammables
 
 Art. 328 Explosifs
-1 L’utilisation d’explosifs est subordonnée à une autorisation du département de la sécurité, de l’emploi et de la
-santé(34).
+1 L’utilisation d’explosifs est subordonnée à une autorisation du département de la sécurité, de la population et
+de la santé(37).
 2 Les formules de demande d’autorisation peuvent être obtenues auprès du service des armes, explosifs et
 autorisations de la police.(30)
 Liquides inflammables
@@ -2109,10 +2113,10 @@ Chapitre IX
 Contrôles et sanctions
 
 Art. 330 Inspection
-1 Le personnel assermenté du département, du département de la sécurité, de l’emploi et de la santé, du
-département des infrastructures et de la commune compétente en vertu de l'article 2A de la loi d'application de
-la législation fédérale sur la circulation routière, du 18 décembre 1987, a le droit d’inspecter en tout temps les
-chantiers et de constater et signaler les infractions au présent règlement.(35)
+1 Le personnel assermenté du département, du département de la sécurité, de la population et de la santé (37),
+du département des infrastructures et de la commune compétente en vertu de l'article 2A de la loi d'application
+de la législation fédérale sur la circulation routière, du 18 décembre 1987, a le droit d’inspecter en tout temps
+les chantiers et de constater et signaler les infractions au présent règlement. (35)
 Saisie
 2 Il a le droit de saisir tout objet afin d’assurer la mise hors service de machines ou de choses défectueuses ou
 dangereuses.
@@ -2144,7 +2148,7 @@ Art. 335(17) Application et entrée en vigueur
 Le département(32) est chargé de l’application du présent règlement qui entre vigueur le 1 er octobre 1958.
 Art. 336 Clause abrogatoire
 Sont abrogées toutes dispositions contraires au présent règlement et notamment :
-silgeneve, 44
+Source SILGENEVE PUBLIC, 44
 
 rsGE L 5 05.03: Règlement sur les chantiers (RChant)
 a) le règlement concernant les précautions à prendre pour éviter les accidents sur les chantiers de
@@ -2258,7 +2262,7 @@ vigueur
 27.04.1989
 10.12.1992
 
-silgeneve, 45
+Source SILGENEVE PUBLIC, 45
 
 rsGE L 5 05.03: Règlement sur les chantiers (RChant)
 16. n.t. : dénomination du département (4/2,
@@ -2361,7 +2365,7 @@ section 3 du chap. V, 265, 275-290, 319
 
 03.09.2012
 
-silgeneve, 46
+Source SILGENEVE PUBLIC, 46
 
 rsGE L 5 05.03: Règlement sur les chantiers (RChant)
 28. n.t. : rectification selon 7C/1, B 2 05 (4/2,
@@ -2388,6 +2392,8 @@ construction » : 3/2, 3/3, 3/4, 4/1, 4/3,
 (266/2, 328/1, 330/1)
 35. n.t. : 17/2, 330/1
 36. n.t. : 233, 234, 235, 240; a. : 239
+37. n.t. : rectification selon 7C/1, B 2 05
+(266/2, 328/1, 330/1)
 
 15.05.2014
 
@@ -2415,8 +2421,10 @@ construction » : 3/2, 3/3, 3/4, 4/1, 4/3,
 
 29.01.2020
 07.07.2021
+31.08.2021
 
 01.01.2020
 14.07.2021
+31.08.2021
 
-silgeneve, 47
+Source SILGENEVE PUBLIC, 47
