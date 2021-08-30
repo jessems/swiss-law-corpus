@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "F 1 05.20"
 title: "Règlement instituant le conseil consultatif de sécurité"
 lang: "fr"
-version: "2019-05-14"
-source: "https://www.lexfind.ch/tolv/201400/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/218507/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32003"
 format: "pdf"
 ---
 
 rsGE F 1 05.20: Règlement instituant le conseil consultatif de sécurité (RCCS)
 
-Texte en vigueur
-Dernières modifications au 14 mai 2019
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 31 août 2021
 
 Règlement instituant le conseil
 consultatif de sécurité
@@ -40,7 +41,7 @@ d) le domaine de la sécurité des entreprises, essentiellement provenant du sec
 Art. 2
 Président
 1 Le conseil consultatif de sécurité est présidé par le conseiller d’Etat chargé du département de la sécurité, de
-l’emploi et de la santé(2) (ci-après : département).
+la population et de la santé(3) (ci-après : département).
 2 Le président nomme un secrétaire.
 3 En cas d’absence du président, le secrétaire est chargé d’organiser la séance et de la présider.
 Art. 3
@@ -66,11 +67,10 @@ Art. 7
 Sous-commissions
 1 Le président peut constituer des sous-commissions permanentes ou ad hoc selon un cahier des charges et
 un calendrier établi.
-2 Les sous-commissions sont présidées de droit par le président.
-
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE F 1 05.20: Règlement instituant le conseil consultatif de sécurité (RCCS)
+2 Les sous-commissions sont présidées de droit par le président.
 3 Sur décision du président, les séances des sous-commissions peuvent être élargies à des experts externes,
 
 dans un souci d’enrichissement des travaux.
@@ -92,6 +92,7 @@ consultatif de sécurité
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (2/1)
 2. n.t. : rectification selon 7C/1, B 2 05 (2/1)
+3. n.t. : rectification selon 7C/1, B 2 05 (2/1)
 
 Date
 d'adoption
@@ -105,8 +106,10 @@ vigueur
 
 04.09.2018
 14.05.2019
+31.08.2021
 
 04.09.2018
 14.05.2019
+31.08.2021
 
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
