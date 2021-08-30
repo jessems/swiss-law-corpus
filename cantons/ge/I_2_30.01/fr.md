@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "I 2 30.01"
 title: "Règlement d’exécution de la loi sur les ventes volontaires aux enchères publiques"
 lang: "fr"
-version: "2019-05-14"
-source: "https://www.lexfind.ch/tolv/201533/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/218633/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31371"
 format: "pdf"
 ---
 
 rsGE I 2 30.01: Règlement d’exécution de la loi sur les ventes volontaires aux enchères ...
 
-Texte en vigueur
-Dernières modifications au 14 mai 2019
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 31 août 2021
 
 Règlement d’exécution de la loi
 sur les ventes volontaires aux
@@ -30,9 +31,8 @@ arrête :
 Art. 1
 Autorisation
 1 L'huissier requis de prêter son ministère pour une vente volontaire aux enchères publiques établit la demande
-d'autorisation à l'adresse du département de la sécurité, de l'emploi et de la santé (13), soit pour lui le service de
-police du commerce et de lutte contre le travail au noir (10) (ci-après : service), sur la formule délivrée par ce
-dernier.(6)
+d'autorisation à l'adresse du département de l’économie et de l’emploi(14), soit pour lui le service de police du
+commerce et de lutte contre le travail au noir(10) (ci-après : service), sur la formule délivrée par ce dernier.(6)
 2 Il joint à la requête les documents et attestations établissant qu’aucun des motifs prévus à l’article 3, alinéa 2,
 de la loi ne s’oppose à la vente, notamment les attestations de l’office cantonal des poursuites (12), de l’office
 cantonal des faillites(12), de la Justice de paix, et, en cas de vente d’armes, une copie de l’annonce faite aux
@@ -67,8 +67,7 @@ il l’a requis de prêter son ministère.
 Art. 7(6)
 
 Dispense de l’exposition publique
-
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE I 2 30.01: Règlement d’exécution de la loi sur les ventes volontaires aux enchères ...
 A la demande de l'huissier, le service peut dispenser le vendeur d'exposer publiquement les objets à vendre
@@ -131,7 +130,7 @@ justificatives est subordonnée à l'autorisation préalable du service. (6)
 Art. 16
 
 Communication du procès-verbal
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
 
 rsGE I 2 30.01: Règlement d’exécution de la loi sur les ventes volontaires aux enchères ...
 extraits du procès-verbal ne peuvent être communiqués, sur demande écrite et motivée, qu’aux
@@ -367,7 +366,7 @@ Art. 18
 Honoraires et remboursement des frais
 Sont réservées les prétentions que peut faire valoir l’huissier mandaté aux fins d’assurer en outre l’organisation
 de la vente (art. 4 de la loi).
-silgeneve, 3
+Source SILGENEVE PUBLIC, 3
 
 rsGE I 2 30.01: Règlement d’exécution de la loi sur les ventes volontaires aux enchères ...
 Art. 19(5) Autorisation de crieur
@@ -424,6 +423,7 @@ Modifications :
 11. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 12. n.t. : rectification selon 7C/1, B 2 05 (1/2)
 13. n.t. : rectification selon 7C/1, B 2 05 (1/1)
+14. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 
 Date
 d'adoption
@@ -456,6 +456,7 @@ vigueur
 04.09.2018
 18.02.2019
 14.05.2019
+31.08.2021
 
 06.11.2008
 18.05.2010
@@ -464,5 +465,6 @@ vigueur
 04.09.2018
 18.02.2019
 14.05.2019
+31.08.2021
 
-silgeneve, 4
+Source SILGENEVE PUBLIC, 4
