@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "F 1 05.01"
 title: "Règlement sur l’organisation de la police"
 lang: "fr"
-version: "2019-05-14"
-source: "https://www.lexfind.ch/tolv/201395/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/220675/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31799"
 format: "pdf"
 ---
 
 rsGE F 1 05.01: Règlement sur l’organisation de la police (ROPol)
 
-Texte en vigueur
-Dernières modifications au 14 mai 2019
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 31 août 2021
 
 Règlement sur l’organisation de
 la police
@@ -70,10 +71,10 @@ de major.
 4 Les commissaires de police portent le grade de capitaine.
 5 Les officiers supérieurs portent les grades de capitaine et premier-lieutenant.
 6 Les officiers portent les grades de lieutenant et adjudant.
-7 Les sous-officiers portent les grades de sergent-major, sergent-chef et sergent.
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE F 1 05.01: Règlement sur l’organisation de la police (ROPol)
+7 Les sous-officiers portent les grades de sergent-major, sergent-chef et sergent.
 8 Les
 
 collaborateurs portent les grades de caporal et inspecteur principal, appointé et inspecteur principal
@@ -92,7 +93,7 @@ pénale.
 Art. 7
 Organisation territoriale
 L’emplacement et le secteur des postes de police sont fixés par le Conseil d’Etat, sur proposition du
-département de la sécurité, de l’emploi et de la santé(4) (ci-après : département).
+département de la sécurité, de la population et de la santé(5) (ci-après : département).
 
 Chapitre II
 
@@ -140,14 +141,12 @@ prévues aux articles 47 à 50 de la loi.
 assistants de sécurité publique armés et d’autres membres du personnel de la police peuvent être autorisés
 par le commandant à procéder à la vérification d’identité, aux mesures d’identification et aux fouilles prévues
 aux articles 47 à 50 de la loi.
-Art. 13
-
-Rétention pour des motifs de police
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
 
 rsGE F 1 05.01: Règlement sur l’organisation de la police (ROPol)
+Art. 13
+Rétention pour des motifs de police
 1 Le commandant fixe la procédure relative à la rétention dans les locaux de police en application de l'article 51
-
 de la loi.
 2 En tous les cas, la rétention cesse après 3 heures au maximum, à moins que la personne concernée ne doive
 être retenue pour un autre motif que celui tiré de l’article 51 de la loi.
@@ -188,7 +187,8 @@ a) de l’identité de la personne qui fait l’objet de la mesure;
 b) de la durée de la mesure prononcée;
 c) de la désignation exacte du lieu ou du périmètre dont l’accès est interdit;
 d) des motifs sommairement décrits qui justifient la décision;
-e) de la menace de la peine prévue à l’article 292 du code pénal suisse en cas de non-respect de la mesure;
+e) de la menace de la peine prévue à l’article 292 du code pénal suisse, du 21 décembre 1937, en cas de
+non-respect de la mesure;
 f) de la possibilité de contester la mesure, dans les 30 jours, en déposant un recours à la chambre
 administrative de la Cour de justice;
 g) de l’indication que la mesure est immédiatement exécutoire, nonobstant recours.
@@ -204,13 +204,12 @@ c) lorsqu'une personne, ayant commis un crime grave et présentant un danger gra
 ou l’intégrité corporelle d’autrui, tente de se soustraire par la fuite à l'arrestation ou à une détention en
 cours d'exécution et que l’usage de l’arme constitue l’unique moyen d’empêcher sa fuite;
 d) pour libérer un otage;
-e) pour empêcher une atteinte criminelle grave et imminente à des installations servant à la collectivité et
-dont la destruction lui causerait un important préjudice.
-silgeneve, 3
+Source SILGENEVE PUBLIC, 3
 
 rsGE F 1 05.01: Règlement sur l’organisation de la police (ROPol)
+e) pour empêcher une atteinte criminelle grave et imminente à des installations servant à la collectivité et
+dont la destruction lui causerait un important préjudice.
 2 Les policiers peuvent engager l’arme à feu dans les cas prévus à l’alinéa 1, lettres a à e. Les autres membres
-
 armés du personnel de la police le peuvent dans les cas prévus à l’alinéa 1, lettres a et b.
 3 Si les circonstances le permettent, l'usage d'une arme à feu est précédé d'une sommation.
 4 Pour le surplus, le commandant précise les conditions de l’usage de l’arme à feu et la procédure à suivre
@@ -273,12 +272,13 @@ deviennent effectifs.
 2 Le délai mentionné à l’alinéa 1 est prolongé jusqu’au 31 mars 2017.(2)
 Vidéosurveillance
 3 Le département veille à ce que, d'ici au 30 juin 2018 au plus tard, les locaux fréquentés par les personnes
-placées sous la garde de la police soient équipés de caméras en nombre suffisant. (2)
-4 Le département veille à ce que, d'ici au 30 juin 2018 au plus tard, la capacité du système soit suffisante pour
-garantir la conservation des images enregistrées pendant 100 jours au moins. (2)
-silgeneve, 4
+placées sous la garde de la police soient équipés de caméras en nombre suffisant.(2)
+Source SILGENEVE PUBLIC, 4
 
 rsGE F 1 05.01: Règlement sur l’organisation de la police (ROPol)
+4 Le département veille à ce que, d'ici au 30 juin 2018 au plus tard, la capacité du système soit suffisante pour
+
+garantir la conservation des images enregistrées pendant 100 jours au moins.(2)
 
 RSG
 
@@ -292,6 +292,7 @@ ACST/14/2016)
 2. n. : (d. : 23/2-3 >> 23/3-4) 23/2
 3. n.t. : rectification selon 7C/1, B 2 05 (7)
 4. n.t. : rectification selon 7C/1, B 2 05 (7)
+5. n.t. : rectification selon 7C/1, B 2 05 (7)
 
 Date
 d'adoption
@@ -310,9 +311,11 @@ vigueur
 21.12.2016
 04.09.2018
 14.05.2019
+31.08.2021
 
 28.12.2016
 04.09.2018
 14.05.2019
+31.08.2021
 
-silgeneve, 5
+Source SILGENEVE PUBLIC, 5
