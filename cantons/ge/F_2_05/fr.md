@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "F 2 05"
 title: "Loi sur le séjour et l’établissement des Confédérés"
 lang: "fr"
-version: "2020-07-18"
-source: "https://www.lexfind.ch/tolv/201423/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/218530/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30906"
 format: "pdf"
 ---
 
 rsGE F 2 05: Loi sur le séjour et l’établissement des Confédérés (LSEC)
 
-Texte en vigueur
-Dernières modifications au 18 juillet 2020
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 31 août 2021
 
 Loi sur le séjour et
 l’établissement des Confédérés
@@ -55,7 +56,7 @@ ne sont pas ou plus remplies;
 e) d'établir et de délivrer les attestations de résidence.
 Art. 4
 Office cantonal de la population et des migrations(5)
-1 Le département de la sécurité, de l’emploi et de la santé (7), par l'office cantonal de la population et des
+1 Le département de la sécurité, de la population et de la santé (9), par l'office cantonal de la population et des
 migrations(5), est l'autorité supérieure de surveillance.
 2 L'office agit par voie de directives et d'instructions particulières.
 3 Il est également chargé de l'application de la loi; il peut à cet égard exercer toutes les compétences dévolues
@@ -65,15 +66,15 @@ a) de veiller à ce que toutes les personnes concernées remplissent les obligat
 loi;
 b) de procéder aux contrôles nécessaires;
 c) de statuer sur les contestations portant sur le domicile ou le séjour;
+
+Source SILGENEVE PUBLIC, 1
+
+rsGE F 2 05: Loi sur le séjour et l’établissement des Confédérés (LSEC)
 d) de corriger d'office, si nécessaire en collaborant avec d'autres services de l'Etat, les données inscrites
 dans le registre cantonal de la population, s'il s'avère que les renseignements ne correspondent pas à la
 situation de fait.
 Art. 5
-
 Obligation de renseigner
-silgeneve, 1
-
-rsGE F 2 05: Loi sur le séjour et l’établissement des Confédérés (LSEC)
 Les personnes qui ont l'obligation de s'annoncer doivent fournir aux communes ou à l'office tous les
 renseignements personnels ou professionnels qui sont nécessaires pour déterminer leur statut au sens de la
 présente loi.
@@ -127,18 +128,20 @@ leur état personnel, tel que mariage, divorce, veuvage, naissance, changement d
 3 Les communications doivent parvenir aux communes ou à l’office dans les 14 jours qui suivent la modification
 intervenue.(1)
 Art. 11A(8) Enquêtes domiciliaires
-1 En cas d’indices concrets laissant présumer qu’une personne n’est pas domiciliée à l’adresse indiquée à
+
+Source SILGENEVE PUBLIC, 2
+
+rsGE F 2 05: Loi sur le séjour et l’établissement des Confédérés (LSEC)
+1 En cas d’indices concrets laissant présumer qu’une personne n’est pas domiciliée à
+
+l’adresse indiquée à
 l’office, et si aucune des mesures prévues par la présente loi n’a été probante, l’office peut procéder à une
 enquête domiciliaire.
 2 Les enquêteurs de l’office sont formés à la protection des données et assermentés, au sens de l’article 4,
 alinéa 1, de la loi sur la prestation des serments, du 24 septembre 1965, par le chef du département dont ils
 relèvent.
-silgeneve, 2
-
-rsGE F 2 05: Loi sur le séjour et l’établissement des Confédérés (LSEC)
 3 Chaque enquêteur reçoit une carte de légitimation, qu’il est tenu de présenter d’office.
 4 En cas de doute sur l’adresse effective d’un administré, les enquêteurs de l’office sont autorisés à requérir
-
 des renseignements nécessaires à l’accomplissement de leurs tâches légales auprès des services de l’Etat, de
 la Confédération, des autres cantons et des établissements de droit public autonomes. Ils peuvent également
 solliciter des renseignements auprès des personnes vivant dans le logement indiqué comme étant celui de la
@@ -157,7 +160,7 @@ c) celui qui omet de demander le renouvellement de son certificat de séjour, al
 faire;
 d) celui qui ne communique pas aux communes ou à l'office un changement d'adresse;
 e) celui qui n'annonce pas son départ du canton ou la fin de son activité lucrative indépendante.
-2 Le département de la sécurité, de l’emploi et de la santé(7) prononce l'amende; il peut déléguer cette
+2 Le département de la sécurité, de la population et de la santé (9) prononce l'amende; il peut déléguer cette
 compétence à l'un de ses services.
 3 L’article 357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique. (2)
 Art. 13
@@ -175,7 +178,6 @@ Entrée en vigueur
 Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
 RSG
-F 2 05
 
 Intitulé
 
@@ -192,9 +194,7 @@ Modifications :
 4 (note), 4/1, 12/2)
 6. n.t. : rectification selon 7C/1, B 2 05 (4/1,
 12/2)
-7. n.t. : rectification selon 7C/1, B 2 05 (4/1,
-12/2)
-8. n. : 11A
+F 2 05
 
 Date
 d'adoption
@@ -225,13 +225,23 @@ vigueur
 04.09.2018
 
 04.09.2018
+Source SILGENEVE PUBLIC, 3
+
+rsGE F 2 05: Loi sur le séjour et l’établissement des Confédérés (LSEC)
+7. n.t. : rectification selon 7C/1, B 2 05 (4/1,
+12/2)
+8. n. : 11A
+9. n.t. : rectification selon 7C/1, B 2 05 (4/1,
+12/2)
 
 14.05.2019
 
 14.05.2019
 
 13.03.2020
+31.08.2021
 
 18.07.2020
+31.08.2021
 
-silgeneve, 3
+Source SILGENEVE PUBLIC, 4
