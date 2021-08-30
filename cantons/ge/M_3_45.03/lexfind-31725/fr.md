@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "M 3 45.03"
 title: "Règlement relatif à l'examen pour moniteur canin agréé"
 lang: "fr"
-version: "2019-05-14"
-source: "https://www.lexfind.ch/tolv/201846/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/218932/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31725"
 format: "pdf"
 ---
 
 rsGE M 3 45.03: Règlement relatif à l'examen pour moniteur canin agréé (REMCA)
 
-Texte en vigueur
-Dernières modifications au 14 mai 2019
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 31 août 2021
 
 Règlement relatif à l'examen pour
 moniteur canin agréé
@@ -34,10 +35,10 @@ théoriques et pratiques nécessaires pour enseigner la cynologie aux conducteur
 police et des entreprises de sécurité et pour encadrer les unités cynophiles.
 Art. 2
 Commission d'examen
-1 La commission d'examen (ci-après : la commission), nommée par le département de la sécurité, de l’emploi
-et de la santé(4) (ci-après : département), est composée de 4 membres et 2 suppléants de la brigade des chiens,
-d'un membre et un suppléant du service des armes, explosifs et autorisations (ci-après : service), du vétérinaire
-cantonal et son suppléant.
+1 La commission d'examen (ci-après : la commission), nommée par le département de la sécurité, de la
+population et de la santé(5) (ci-après : département), est composée de 4 membres et 2 suppléants de la brigade
+des chiens, d'un membre et un suppléant du service des armes, explosifs et autorisations (ci-après : service),
+du vétérinaire cantonal et son suppléant.
 2 Elle désigne son président, organise son fonctionnement et se réunit en fonction des besoins.
 3 Elle prépare les directives et les documents d'examens, organise les épreuves et évalue les résultats, qui sont
 rendus le même jour aux candidats.
@@ -66,12 +67,12 @@ loi sur les chiens, du 27 juillet 2011);
 c) le concordat sur les entreprises de sécurité, du 18 octobre 1996;
 d) la directive de la commission concordataire concernant l'autorisation, pour les agents de sécurité, d'utiliser
 un chien.
-2 L'examen théorique doit être réussi avant de se présenter à l'examen pratique. Le résultat est reporté sur une
-attestation motivée, laquelle vaut décision. L'attestation est valable 1 an en cas d'échec à l'examen pratique.
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE M 3 45.03: Règlement relatif à l'examen pour moniteur canin agréé (REMCA)
+2 L'examen théorique doit être réussi avant de se présenter à l'examen pratique. Le résultat est reporté sur une
 
+attestation motivée, laquelle vaut décision. L'attestation est valable 1 an en cas d'échec à l'examen pratique.
 Art. 5
 Examen pratique
 1 L'examen pratique comporte les points suivants :
@@ -117,6 +118,7 @@ Modifications :
 2. n.t. : rectification selon 7C/1, B 2 05 (2/1)
 3. n.t. : rectification selon 7C/1, B 2 05 (2/1)
 4. n.t. : rectification selon 7C/1, B 2 05 (2/1)
+5. n.t. : rectification selon 7C/1, B 2 05 (2/1)
 
 Date
 d'adoption
@@ -132,10 +134,12 @@ vigueur
 15.05.2014
 04.09.2018
 14.05.2019
+31.08.2021
 
 03.09.2012
 15.05.2014
 04.09.2018
 14.05.2019
+31.08.2021
 
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
