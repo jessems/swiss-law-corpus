@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "F 2 25"
 title: "Loi d'application de la loi fédérale sur l'harmonisation des registres des habitants et d'autres registres officiels de personnes"
 lang: "fr"
-version: "2020-07-18"
-source: "https://www.lexfind.ch/tolv/201436/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/218543/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31827"
 format: "pdf"
 ---
 
 rsGE F 2 25: Loi d'application de la loi fédérale sur l'harmonisation des registres ...
 
-Texte en vigueur
-Dernières modifications au 18 juillet 2020
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 31 août 2021
 
 Loi d'application de la loi fédérale
 sur l'harmonisation des registres
@@ -61,18 +62,19 @@ fédérale, les données prévues à l'article 6 de la loi fédérale figurent d
 2 Si les registres mentionnés à l’article 2, alinéa 1, de la loi fédérale ne contiennent pas toutes ces données,
 l’office(3) se limite à faire figurer dans son registre les données fédérales.
 3 L'appartenance à une communauté religieuse, au sens de l'article 6, lettre l, de la loi fédérale, n’est enregistrée
-de manière facultative que si l'administré la fournit à l’office(3) volontairement.
+de manière facultative que si l'administré la fournit à l’office (3) volontairement.
 Art. 4A(7) Modification du registre des habitants
 1 L’office peut corriger d’office les données inscrites dans le registre cantonal des habitants, s’il s’avère que
 celles-ci ne correspondent pas à la situation de fait.
 2 En cas de contestation portant sur l’adresse, la commune d’établissement au sens de l’article 3, lettre b, de la
 loi fédérale, ou la commune de séjour au sens de l’article 3, lettre c, de la loi fédérale, l’office rend une décision
 écrite et motivée.
-3 Les décisions prises en application de l’alinéa 2 peuvent faire l’objet d’un recours auprès de la chambre
-administrative de la Cour de justice, dans un délai de 30 jours dès leur notification.
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE F 2 25: Loi d'application de la loi fédérale sur l'harmonisation des registres ...
+3 Les décisions prises en application de l’alinéa 2 peuvent faire l’objet d’un recours auprès de la chambre
+
+administrative de la Cour de justice, dans un délai de 30 jours dès leur notification.
 
 Chapitre II
 
@@ -91,7 +93,7 @@ communale compétente de son lieu de résidence.
 3 Toute annonce ou communication doit être effectuée dans les 14 jours dès la survenance du fait.
 Art. 6
 Obligation d'annoncer
-Les responsables des ménages collectifs, au sens de l'article 2 de l'ordonnance fédérale, annoncent à l’office(3)
+Les responsables des ménages collectifs, au sens de l'article 2 de l'ordonnance fédérale, annoncent à l’office (3)
 les données, au sens de l'article 6 de la loi fédérale, de toutes les personnes résidant depuis au moins 3 mois
 dans leur établissement à la date de référence du 31 décembre. Cette annonce doit être faite jusqu'au 14 janvier
 de l'année suivante.
@@ -109,7 +111,7 @@ nécessaires à l’office(3), notamment, lorsqu'ils en disposent, le numéro of
 3 Les personnes logeant chez elles des adultes ou des enfants, à titre gratuit ou onéreux, communiquent
 gratuitement à l’office, dans un délai de 14 jours, les données des personnes habitant dans leur ménage, au
 sens de l’article 6, lettres e à k, m et n, de la loi fédérale.(7)
-4 Les employeurs communiquent gratuitement sur demande de l’office (3), dans un délai de 14 jours, les données
+4 Les employeurs communiquent gratuitement sur demande de l’office(3), dans un délai de 14 jours, les données
 de leurs employés, au sens de l'article 6, lettres a, e à k, m et n, de la loi fédérale, conformément à l'article 12,
 alinéa 1, lettre a, de la loi fédérale.
 Art. 7A(7) Enquêtes domiciliaires
@@ -133,12 +135,11 @@ Art. 8
 Echange de données en cas de déménagement
 Lors du départ ou de l'arrivée d'habitants, l’office(3) met à disposition, sur la plateforme informatique fédérale, les
 données énumérées à l'article 6 de la loi fédérale.
-Art. 9
-
-Mise à disposition des données à des fins statistiques
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
 
 rsGE F 2 25: Loi d'application de la loi fédérale sur l'harmonisation des registres ...
+Art. 9
+Mise à disposition des données à des fins statistiques
 L’office(3), en collaboration avec l'office cantonal de la statistique, met gratuitement à la disposition de l'Office
 fédéral de la statistique les données visées à l'article 6 de la loi fédérale. Aucune autre donnée ne peut être
 transmise à l'Office fédéral de la statistique (art. 14 de la loi fédérale).
@@ -162,7 +163,7 @@ b) celui qui, selon l’article 6, n’annonce pas à l’office(3) les personne
 son établissement;
 c) celui qui, selon l’article 7, refuse de fournir à l’office(3) les renseignements nécessaires à l’établissement et
 à la tenue du registre des habitants ou qui lui fournit des renseignements inexacts ou erronés.
-2 Le département de la sécurité, de l’emploi et de la santé (6) prononce l'amende. Il peut déléguer cette
+2 Le département de la sécurité, de la population et de la santé (8) prononce l'amende. Il peut déléguer cette
 compétence à l'un de ses services.
 3 L’article 357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique. (1)
 Art. 12
@@ -176,7 +177,6 @@ Entrée en vigueur
 Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
 RSG
-F 2 25
 
 Intitulé
 
@@ -199,6 +199,9 @@ Modifications :
 6. n.t. : rectification selon 7C/1, B 2 05
 (11/2)
 7. n. : 4A, 7A; n.t. : 7/3
+8. n.t. : rectification selon 7C/1, B 2 05
+(11/2)
+F 2 25
 
 Date
 d'adoption
@@ -233,7 +236,9 @@ vigueur
 14.05.2019
 
 13.03.2020
+31.08.2021
 
 18.07.2020
+31.08.2021
 
-silgeneve, 3
+Source SILGENEVE PUBLIC, 3
