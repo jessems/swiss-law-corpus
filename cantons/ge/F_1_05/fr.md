@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "F 1 05"
 title: "Loi sur la police"
 lang: "fr"
-version: "2019-05-14"
-source: "https://www.lexfind.ch/tolv/201394/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/220680/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31017"
 format: "pdf"
 ---
 
 rsGE F 1 05: Loi sur la police (LPol)
 
-Texte en vigueur
-Dernières modifications au 14 mai 2019
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 31 août 2021
 
 Loi sur la police
 (LPol)
@@ -56,8 +57,8 @@ Subordination, organisation générale, équipement
 
 Art. 2
 Subordination de la police
-1 La police est placée sous l’autorité du Conseil d’Etat, soit pour lui le chef du département de la sécurité, de
-l’emploi et de la santé(5) (ci-après : département).
+1 La police est placée sous l’autorité du Conseil d’Etat, soit pour lui le chef du département de la sécurité, de la
+population et de la santé(6) (ci-après : département).
 2 Elle est soumise à la surveillance et aux instructions du Ministère public dans l’exercice des activités de police
 judiciaire, au sens de l’article 15 du code de procédure pénale suisse, du 5 octobre 2007 (ci-après : code de
 procédure pénale; CPP).
@@ -76,15 +77,14 @@ et adaptations.
 3 Le conseil consultatif de sécurité fait rapport au Conseil d’Etat.
 4 Le fonctionnement du conseil consultatif de sécurité et les moyens mis à sa disposition font l’objet d’un
 règlement du Conseil d’Etat.
-Art. 4
-
-Organisation militaire
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE F 1 05: Loi sur la police (LPol)
+
+Art. 4
+Organisation militaire
 1 La police est organisée militairement.
 2 Elle est dirigée par un commandant de la police (ci-après : commandant) nommé par le Conseil d’Etat.
-
 Art. 5
 Equipement
 Les membres du personnel de la police sont armés et équipés aux frais de l’Etat.
@@ -144,14 +144,12 @@ spécificités sociétales de chacun des secteurs dans lesquels elle est déploy
 2 La police de proximité contribue à la cohésion sociale et procède par une approche de résolution de
 problèmes. Elle assure en outre la récolte du renseignement.
 3 Les postes de police concrétisent l’ancrage territorial de la police de proximité.
-Art. 12
-
-Police internationale
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
 
 rsGE F 1 05: Loi sur la police (LPol)
+Art. 12
+Police internationale
 1 La police internationale assure la sécurité des personnes, des biens et des lieux en lien avec les activités
-
 diplomatiques, consulaires et plus généralement internationales de Genève, ainsi que celle du site
 aéroportuaire.
 2 La police internationale accomplit les missions qui lui sont déléguées par la Confédération dans certains
@@ -218,8 +216,7 @@ Art. 20
 Commission du personnel
 1 Il est institué une commission du personnel dont les membres représentent équitablement les intérêts de
 l’ensemble de celui-ci.
-
-silgeneve, 3
+Source SILGENEVE PUBLIC, 3
 
 rsGE F 1 05: Loi sur la police (LPol)
 2 Le Conseil d’Etat fixe le nombre des membres de la commission, les modalités de l’élection à celle-ci et son
@@ -255,8 +252,8 @@ du 5 octobre 2001, ou les instructions reçues ne lui permettent pas de les comm
 de garder le silence sur les faits qui parviennent à leur connaissance dans l’exercice de leur activité officielle,
 est réservé.
 4 L’obligation de garder le secret subsiste après la cessation des rapports de service.
-5 La violation du secret de fonction est sanctionnée par l’article 320 du code pénal suisse, sans préjudice du
-prononcé de sanctions disciplinaires.
+5 La violation du secret de fonction est sanctionnée par l’article 320 du code pénal suisse, du 21 décembre
+1937, sans préjudice du prononcé de sanctions disciplinaires.
 6 Le chef du département est l’autorité compétente pour lever le secret de fonction.
 7 Dans ses rapports avec les autres autorités de poursuite pénale et avec les tribunaux, au sens des articles 12
 et 13 du code de procédure pénale, le personnel de la police n’est pas tenu au secret de fonction.
@@ -289,7 +286,7 @@ Obsèques
 L’Etat prend en charge les frais d’obsèques des membres du personnel de la police lorsqu’ils décèdent dans
 l’accomplissement de leurs fonctions. L’organisation de la cérémonie est arrêtée d’un commun accord entre les
 proches du défunt et la police.
-silgeneve, 4
+Source SILGENEVE PUBLIC, 4
 
 rsGE F 1 05: Loi sur la police (LPol)
 
@@ -359,7 +356,7 @@ a) le blâme;
 b) les services hors tour;
 c) la réduction de traitement pour une durée déterminée;
 d) la dégradation pour une durée déterminée;
-silgeneve, 5
+Source SILGENEVE PUBLIC, 5
 
 rsGE F 1 05: Loi sur la police (LPol)
 e) la révocation.
@@ -425,7 +422,7 @@ est qualifié, le Conseil d’Etat peut ordonner son transfert, prioritairement 
 autre service de l’Etat, où il servira dans des conditions salariales égales ou adaptées. Dans cette éventualité,
 tout ce qui a trait à la prévoyance professionnelle est réglé conformément au règlement de la caisse de
 prévoyance.
-silgeneve, 6
+Source SILGENEVE PUBLIC, 6
 
 rsGE F 1 05: Loi sur la police (LPol)
 2 Le Conseil d’Etat peut déléguer la compétence de l’alinéa 1 au chef du département agissant d’entente avec
@@ -506,13 +503,14 @@ identité;
 c) lorsque des raisons de sécurité le justifient.
 2 Lorsqu’elle s’avère nécessaire, la fouille doit être adaptée aux circonstances et être aussi prévenante et
 décente que possible.
-silgeneve, 7
+Source SILGENEVE PUBLIC, 7
 
 rsGE F 1 05: Loi sur la police (LPol)
-la sécurité immédiate l’exige, les personnes fouillées ne doivent l’être que par des membres du
-personnel de la police du même sexe.
-3 Sauf si
+3 Sauf si la sécurité immédiate l’exige, les
 
+personnes fouillées ne doivent l’être que par des membres du
+
+personnel de la police du même sexe.
 Art. 50
 Fouille de choses mobilières
 Dans l’exercice de leur fonction, les membres autorisés du personnel de la police peuvent fouiller les véhicules
@@ -587,14 +585,14 @@ b) d’autres mesures de recherche d’information n’ont pas abouti, n’aurai
 seraient excessivement difficiles.
 2 Lors de l’observation, la police peut recourir à des enregistrements audio ou vidéo ou à d’autres moyens
 techniques.
-silgeneve, 8
+Source SILGENEVE PUBLIC, 8
 
 rsGE F 1 05: Loi sur la police (LPol)
 3 La
 
 poursuite d’une observation préventive ordonnée par la police au-delà d’un mois est soumise à
 l’autorisation du Ministère public.(2)
-4 La police informe le Ministère public de la fin de l’observation préventive. (2)
+4 La police informe le Ministère public de la fin de l’observation préventive.(2)
 5 L’article 283 du code de procédure pénale s’applique par analogie. (2)
 Art. 57(a) Recherches préventives secrètes
 1 Afin de détecter la préparation de crimes ou de délits ou d’en empêcher la commission, la police peut engager
@@ -656,7 +654,7 @@ autorité compétente par laquelle ce délai est prolongé.
 Art. 62
 Organe de médiation
 1 L’organe de médiation de la police se compose du médiateur principal et de ses adjoints.
-silgeneve, 9
+Source SILGENEVE PUBLIC, 9
 
 rsGE F 1 05: Loi sur la police (LPol)
 2 Il est chargé :
@@ -700,7 +698,7 @@ Modifications du 25 mai 2018
 2019, par le paiement d’une indemnité forfaitaire mensuelle de 583,30 francs, pour les collaborateurs qui
 remplissent l’une des conditions suivantes :
 a) policiers au bénéfice d’une lettre d’engagement au 1er janvier 2018;
-b) assistants de sécurité publique de niveau 4 au bénéfice d’une lettre d’engagement au 1 er janvier 2018;
+b) assistants de sécurité publique de niveau 4 au bénéfice d’une lettre d’engagement au 1er janvier 2018;
 c) policiers ayant terminé au plus tard le 31 décembre 2018 l’école de police commencée en 2017;
 d) officiers supérieurs et policiers brevetés mis au bénéfice d’une lettre d’engagement entre le 1 er janvier 2018
 et l’entrée en vigueur du présent alinéa.(3)
@@ -744,7 +742,7 @@ vigueur
 
 01.03.2017
 
-silgeneve, 10
+Source SILGENEVE PUBLIC, 10
 
 rsGE F 1 05: Loi sur la police (LPol)
 phr. 1, 58/1a, 58/2, 58/3, 58/4, 58/5;
@@ -752,13 +750,16 @@ a. : 67/2
 3. n. : 67/2, 67/3, 67/4
 4. n.t. : rectification selon 7C/1, B 2 05 (2/1)
 5. n.t. : rectification selon 7C/1, B 2 05 (2/1)
+6. n.t. : rectification selon 7C/1, B 2 05 (2/1)
 
 25.05.2018
 04.09.2018
 14.05.2019
+31.08.2021
 
 28.07.2018
 04.09.2018
 14.05.2019
+31.08.2021
 
-silgeneve, 11
+Source SILGENEVE PUBLIC, 11
