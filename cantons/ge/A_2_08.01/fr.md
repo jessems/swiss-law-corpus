@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "A 2 08.01"
 title: "Règlement d'application de la loi sur l'information du public, l'accès aux documents et la protection des données personnelles"
 lang: "fr"
-version: "2019-07-03"
-source: "https://www.lexfind.ch/tolv/206568/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/218163/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31889"
 format: "pdf"
 ---
 
 rsGE A 2 08.01: Règlement d'application de la loi sur l'information du public, l'accès ...
 
-Texte en vigueur
-Dernières modifications au 3 juillet 2019
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 31 août 2021
 
 Règlement d'application de la loi
 sur l'information du public,
@@ -32,7 +33,7 @@ vu les articles 1 et suivants, notamment 3, 4, 10, 11, 19A, 28, alinéa 7, 36, a
 alinéas 2 et 3, 51, alinéa 1, lettre b, 53, alinéa 3(7), 54, alinéa 3, 55, alinéa 4, 59, lettre d, 65 et 69, alinéa 8, de
 la loi sur l’information du public, l’accès aux documents et la protection des données personnelles, du 5 octobre
 2001;
-vu les articles 1 et suivants, notamment 2, 5, 6, 9, 11, 12, 16 et 21, de la loi sur les archives publiques, du 1 er
+vu les articles 1 et suivants, notamment 2, 5, 6, 9, 11, 12, 16 et 21, de la loi sur les archives publiques, du 1er
 décembre 2000;
 vu l’article 9 de la loi sur l’exercice des compétences du Conseil d’Etat et l’organisation de l’administration, du
 16 septembre 1993;(8)
@@ -67,14 +68,12 @@ application de l’article 50, alinéa 3, de la loi, si les conditions préalabl
 3 Le présent règlement ne s’applique pas au traitement de données personnelles par des institutions visées à
 l’article 3 de la loi, lorsque celles-ci agissent en application de dispositions de droit fédéral, de droit intercantonal
 ou d’une législation spéciale de droit cantonal.
-Art. 3
-
-Liste des entités soumises à la loi
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE A 2 08.01: Règlement d'application de la loi sur l'information du public, l'accès ...
+Art. 3
+Liste des entités soumises à la loi
 1 Les différentes institutions publiques auxquelles s’applique la loi selon l’article 3, alinéa 1, font l’objet d’une
-
 liste établie par le pouvoir dont elles dépendent ou sous la surveillance duquel elles sont placées. Cette liste
 est régulièrement mise à jour et rendue publique.
 2 En ce qui concerne l’administration et les commissions dépendant du pouvoir exécutif, tiennent lieu de liste
@@ -137,7 +136,7 @@ c) le dossier administratif du membre du personnel, au sens des articles 17 du r
 loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements
 publics médicaux, du 24 février 1999, 17 du règlement fixant le statut des membres du corps enseignant
 primaire, secondaire et tertiaire B, du 12 juin 2002, 61 du règlement fixant le statut du corps enseignant
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
 
 rsGE A 2 08.01: Règlement d'application de la loi sur l'information du public, l'accès ...
 HES, du 10 octobre 2001, et 15 du règlement sur la collaboration hospitalo-universitaire et le statut du
@@ -156,8 +155,6 @@ Anonymisation (art. 27, al. 2, de la loi)
 L’éventuelle anonymisation de données soustraites au droit d’accès survenant en application de l’article 27,
 alinéa 2, de la loi intervient indépendamment du fait que le requérant connaisse ou non l’identité de la personne
 concernée.
-Art. 9
-
 Interpellation de tiers ou d’institutions
 (art. 28, al. 4, de la loi)
 1 Ne constitue pas un tiers devant être consulté au sens de l’article 28, alinéa 4, de la loi :
@@ -180,6 +177,8 @@ sur cette conséquence et que l’objet de la requête ait été précisément a
 la réponse est attendue.
 5 Le bref délai prévu à l’article 28, alinéa 4, de la loi doit être fixé en considération de la nature de la requête et
 du temps prévisible pour y répondre. Ce délai ne doit pas excéder en principe une semaine.
+Art. 9
+
 Art. 10
 
 Procédure de médiation (art. 30 de la loi)
@@ -202,7 +201,7 @@ l’article 30, alinéa 1, de la loi que pour celle de l’article 30, alinéa 2
 confirmé par écrit son intention au sens des articles 28, alinéas 5 ou 6, de la loi et sans que l’institution n’ait
 tardé à se déterminer, la requête est renvoyée sans délai par le préposé cantonal pour traitement à l’institution
 concernée.
-silgeneve, 3
+Source SILGENEVE PUBLIC, 3
 
 rsGE A 2 08.01: Règlement d'application de la loi sur l'information du public, l'accès ...
 Déroulement de la médiation
@@ -225,7 +224,7 @@ survenus au cours de la procédure de médiation, ni dévoiler le contenu des do
 contestée. La recommandation doit être rédigée dans le respect des institutions et de la personnalité des
 personnes et institutions concernées.
 12 La recommandation du préposé cantonal ainsi que les décisions liées à la requête ne peuvent être rendues
-publiques qu’une fois prise la décision de l’institution, en application de l’article 30, alinéa 5, de la loi. (11)
+publiques qu’une fois prise la décision de l’institution, en application de l’article 30, alinéa 5, de la loi.(11)
 7 Dès
 
 Chapitre III
@@ -263,13 +262,13 @@ l’administration cantonale, du pouvoir judiciaire et des établissements publi
 c) des directives approuvées par la commission de gouvernance des systèmes d’information et de
 communication;
 d) des règles et mesures de sécurité édictées par les maîtres de fichiers, les responsables départementaux
-de la sécurité de l’information et l’office cantonal des systèmes d’information et du numérique (19), sur la base
+de la sécurité de l’information et l’office cantonal des systèmes d’information et du numérique(19), sur la base
 des compétences définies par les règlements visés aux lettres a et b;
 e) des prescriptions réglementaires et des directives en matière d’archivage.
 Accès aux systèmes d'information
 3 Les institutions publiques tiennent à jour un répertoire des personnes ayant accès aux systèmes d’information
 contenant des données personnelles.
-silgeneve, 4
+Source SILGENEVE PUBLIC, 4
 
 rsGE A 2 08.01: Règlement d'application de la loi sur l'information du public, l'accès ...
 
@@ -334,16 +333,16 @@ c) l’existence de procédures civiles, pénales ou administratives pendantes o
 Art. 16
 
 Vidéosurveillance (art. 42 de la loi)
-silgeneve, 5
+Source SILGENEVE PUBLIC, 5
 
 rsGE A 2 08.01: Règlement d'application de la loi sur l'information du public, l'accès ...
 Planification
 1 Dans le cadre de ses missions légales de maintien de l’ordre et de la sécurité publique, le Conseil d’Etat, sur
 
-proposition du département de la sécurité, de l’emploi et de la santé (21), planifie la vidéosurveillance sur le
+proposition du département de la sécurité, de la population et de la santé (23), planifie la vidéosurveillance sur le
 domaine public du canton.
 Commission consultative de sécurité municipale
-2 Le département de la sécurité, de l’emploi et de la santé (21) informe la commission consultative de sécurité
+2 Le département de la sécurité, de la population et de la santé (23) informe la commission consultative de sécurité
 municipale instaurée par l’article 12 de la loi sur les agents de la police municipale, les contrôleurs municipaux
 du stationnement et les gardes auxiliaires des communes, du 20 février 2009, des décisions du Conseil d'Etat.
 Interconnexion entre systèmes de vidéosurveillance
@@ -369,7 +368,7 @@ ou ses abords immédiats durant les heures des activités scolaires et parascola
 contraire du département de l'instruction publique, de la formation et de la jeunesse (18).
 Surveillance du trafic routier
 8 Les caméras affectées à la vidéosurveillance du trafic routier peuvent enregistrer les images en continu, aux
-fins d’analyses et d’études du trafic. Elles constituent un système de vidéosurveillance sur le domaine public. (13)
+fins d’analyses et d’études du trafic. Elles constituent un système de vidéosurveillance sur le domaine public.(13)
 Délégation à un tiers
 9 La délégation à un tiers par l’institution publique exploitant le système de surveillance de l’enregistrement de
 la visualisation des images ou d’une manière générale de l’exploitation du système de vidéosurveillance n’est
@@ -398,7 +397,7 @@ Notion (art. 4, lettre d, de la loi)
 personnelles, les documents, tableaux, listes ou outils :
 a) synthétisant des informations à caractère scientifique ou technique à des fins internes de contrôle interne
 ou d’analyse;
-silgeneve, 6
+Source SILGENEVE PUBLIC, 6
 
 rsGE A 2 08.01: Règlement d'application de la loi sur l'information du public, l'accès ...
 b) servant à des fins de planification ou de suivi de l’exécution des tâches légales d’une institution;
@@ -461,7 +460,7 @@ intervient sous la forme choisie par le responsable LIPAD, compte tenu du temps 
 disposition, afin de favoriser la transmission et l’actualisation rapide de l’information. Une communication par
 courriel au préposé cantonal suffit à respecter l’exigence légale.
 
-silgeneve, 7
+Source SILGENEVE PUBLIC, 7
 
 rsGE A 2 08.01: Règlement d'application de la loi sur l'information du public, l'accès ...
 Art. 20
@@ -510,7 +509,7 @@ cantonal et du préposé adjoint un appel à candidatures en vue de repourvoir c
 est au moins d'un mois.(10)
 2 L'appel à candidatures est diffusé simultanément dans le bulletin des places vacantes de l'Etat de Genève et
 dans la Feuille d'avis officielle. La chancellerie d’Etat peut prolonger ou renouveler l'appel à candidatures par
-toute voie utile si aucune candidature ne répondant aux exigences légales ne lui parvient dans le délai prescrit. (17)
+toute voie utile si aucune candidature ne répondant aux exigences légales ne lui parvient dans le délai prescrit.(17)
 3 Les titulaires des postes en fonction sont en parallèle interpellés formellement par écrit par le Conseil d'Etat
 sur leur souhait d'être candidat ou non à leur réélection et invités à postuler formellement à ces fins dans le
 même délai que celui prévu par l'appel à candidatures et selon les mêmes modalités.
@@ -529,7 +528,7 @@ divergence, le comité de sélection vote. Le classement est arrêté à la majo
 8 Sur la base du classement opéré en application de l'alinéa 7, le comité de sélection propose au Conseil d'Etat
 une candidature pour chacun des 2 postes au concours, en lui fournissant le tableau récapitulatif des
 candidatures retenues pour le classement final ainsi que leurs dossiers. (17)
-silgeneve, 8
+Source SILGENEVE PUBLIC, 8
 
 rsGE A 2 08.01: Règlement d'application de la loi sur l'information du public, l'accès ...
 Proposition de candidats au Grand Conseil
@@ -538,7 +537,7 @@ Proposition de candidats au Grand Conseil
 pour l'élection aux postes de préposé cantonal et de préposé adjoint en retenant une seule candidature pour
 chacun des postes.(10)
 10 Il communique sa proposition à la présidence du Grand Conseil dans un délai suffisant afin de permettre
-l'élection du préposé cantonal et du préposé adjoint au moins 3 mois avant l'échéance du mandat à repourvoir.(17)
+l'élection du préposé cantonal et du préposé adjoint au moins 3 mois avant l'échéance du mandat à repourvoir. (17)
 11 L'absence d'élection dans le délai prescrit à l'alinéa 10 pour l'un ou l'autre poste à repourvoir n'a pas pour
 effet de prolonger d'office la fin du mandat électif correspondant en cours ni de retarder d'autant le début du
 nouveau.(17)
@@ -594,7 +593,7 @@ implique un traitement informatique, des recherches ou des opérations dont le t
 Dans ce cas, l’émolument est calculé en fonction de la durée des opérations à effectuer, à raison de 50 francs
 par demi-heure supplémentaire. Lorsque le travail nécessaire apparaît disproportionné, l’émolument est
 exigible d’avance. A défaut de son versement préalable, le travail n’est pas effectué.
-silgeneve, 9
+Source SILGENEVE PUBLIC, 9
 
 rsGE A 2 08.01: Règlement d'application de la loi sur l'information du public, l'accès ...
 Communication de données (art. 39 de la loi)
@@ -705,7 +704,7 @@ vigueur
 04.03.2015
 
 11.03.2015
-silgeneve, 10
+Source SILGENEVE PUBLIC, 10
 
 rsGE A 2 08.01: Règlement d'application de la loi sur l'information du public, l'accès ...
 12. n.t. : 6°cons.
@@ -727,6 +726,8 @@ a. : 22A/11 (d. : 22A/12 >> 22A/11)
 21. n.t. : rectification selon 7C/1, B 2 05
 (16/1, 16/2)
 22. a. : 9/6
+23. n.t. : rectification selon 7C/1, B 2 05
+(16/1, 16/2)
 
 20.01.2016
 29.06.2016
@@ -761,7 +762,9 @@ a. : 22A/11 (d. : 22A/12 >> 22A/11)
 14.05.2019
 
 26.06.2019
+31.08.2021
 
 03.07.2019
+31.08.2021
 
-silgeneve, 11
+Source SILGENEVE PUBLIC, 11
