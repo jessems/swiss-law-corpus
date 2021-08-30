@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "E 4 10.04"
 title: "Règlement d’exécution du code pénal suisse en matière d'interruption de grossesse non punissable"
 lang: "fr"
-version: "2019-05-14"
-source: "https://www.lexfind.ch/tolv/201362/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/220673/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31252"
 format: "pdf"
 ---
 
-rsGE E 4 10.04: Règlement d’exécution du code pénal suisse en matière d'interruption ...
+rsGE E 4 10.04: Règlement d’exécution du code pénal suisse en matière d'interruption de grossesse ...
 
-Texte en vigueur
-Dernières modifications au 14 mai 2019
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 31 août 2021
 
 Règlement d’exécution du code
 pénal suisse en matière
@@ -26,16 +27,16 @@ du 26 mars 2003
 (Entrée en vigueur : 3 avril 2003)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève
-vu les articles 119 et 120 du code pénal suisse, du 21 décembre 1937,
+vu les articles 119 et 120 du code pénal suisse, du 21 décembre 1937 (ci˗après : code pénal suisse),
 arrête :
 Art. 1
 Objet
-Le présent règlement a pour objet l'exécution des dispositions du code pénal suisse, du 21 décembre 1937,
-relatives à l'interruption de grossesse non punissable.
+Le présent règlement a pour objet l'exécution des dispositions du code pénal suisse relatives à l'interruption de
+grossesse non punissable.
 Art. 2
 Autorité compétente
-1 Le département de la sécurité, de l’emploi et de la santé (6), soit pour lui la direction générale de la santé, est
-l'autorité compétente visée par les articles 119 et 120 du code pénal suisse.
+1 Le département de la sécurité, de la population et de la santé (7), soit pour lui la direction générale de la santé,
+est l'autorité compétente visée par les articles 119 et 120 du code pénal suisse.
 2 Celle-ci tient un fichier anonymisé des interruptions de grossesses, conformément aux exigences de l'article
 119, alinéa 5, du code pénal suisse.
 Art. 3
@@ -65,12 +66,13 @@ médical de la patiente. Cet avis médical peut également être établi par un 
 à l'interruption de grossesse, à condition qu'il soit inscrit au registre de sa profession ou exerce dans un
 établissement public médical.
 Art. 7
+
 Annonce à la direction générale de la santé
+Source SILGENEVE PUBLIC, 1
+
+rsGE E 4 10.04: Règlement d’exécution du code pénal suisse en matière d'interruption de grossesse ...
 Le médecin gynécologue qui a procédé à l'interruption de grossesse doit l'annoncer à la direction générale de
 la santé sur le formulaire officiel établi par celle-ci.
-silgeneve, 1
-
-rsGE E 4 10.04: Règlement d’exécution du code pénal suisse en matière d'interruption ...
 Art. 8
 Dossier prévu par l'article 120 du code pénal suisse
 La direction générale de la santé établit le dossier prévu par l'article 120, alinéa 1, lettre b, du code pénal suisse.
@@ -102,6 +104,7 @@ Modifications :
 4. n.t. : rectification selon 7C/1, B 2 05 (2/1)
 5. n.t. : rectification selon 7C/1, B 2 05 (2/1)
 6. n.t. : rectification selon 7C/1, B 2 05 (2/1)
+7. n.t. : rectification selon 7C/1, B 2 05 (2/1)
 
 Date
 d'adoption
@@ -119,6 +122,7 @@ vigueur
 15.05.2014
 04.09.2018
 14.05.2019
+31.08.2021
 
 28.02.2006
 01.09.2006
@@ -126,5 +130,6 @@ vigueur
 15.05.2014
 04.09.2018
 14.05.2019
+31.08.2021
 
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
