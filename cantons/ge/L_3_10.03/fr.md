@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "L 3 10.03"
 title: "Règlement d’application de la loi sur les gravières et exploitations assimilées"
 lang: "fr"
-version: "2019-05-14"
-source: "https://www.lexfind.ch/tolv/201788/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/218876/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31094"
 format: "pdf"
 ---
 
 rsGE L 3 10.03: Règlement d’application de la loi sur les gravières et exploitations ...
 
-Texte en vigueur
-Dernières modifications au 14 mai 2019
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 31 août 2021
 
 Règlement d’application de la loi
 sur les gravières et exploitations
@@ -77,12 +78,13 @@ des éléments précisés à l’article 7 de la loi, dont l’élaboration est 
 2 Sur la base de ces documents, il est élaboré un projet de plan d’extraction soit par le requérant et son
 mandataire, soit par le département(7).
 Art. 7
+
 Périmètre du plan
-Le périmètre du plan d’extraction est déterminé en fonction :
-a) des limites du plan directeur;
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE L 3 10.03: Règlement d’application de la loi sur les gravières et exploitations ...
+Le périmètre du plan d’extraction est déterminé en fonction :
+a) des limites du plan directeur;
 b) des distances fixées par rapport aux limites de propriété, aux habitations, aux routes et chemins, aux
 éléments naturels de valeur particulière, notamment les cours d'eau et les forêts, ainsi que par rapport aux
 lignes à haute tension, aux gazoducs et aux conduites souterraines.(7)
@@ -142,8 +144,7 @@ fédéral, des mesures visant à améliorer la qualité du sol.
 Art. 15
 
 Impact sur l’environnement
-
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
 
 rsGE L 3 10.03: Règlement d’application de la loi sur les gravières et exploitations ...
 La notice ou le rapport d’impact doivent contenir toutes les données nécessaires pour permettre d’évaluer
@@ -213,7 +214,7 @@ fonds concernés.
 Art. 20
 
 Publication
-silgeneve, 3
+Source SILGENEVE PUBLIC, 3
 
 rsGE L 3 10.03: Règlement d’application de la loi sur les gravières et exploitations ...
 La requête est publiée une fois dans la Feuille d’avis officielle.
@@ -245,7 +246,7 @@ par des tiers.
 Art. 24
 Décision
 1 L’autorisation d’exploiter est publiée dans la Feuille d’avis officielle.
-2 Si l’autorisation est refusée, le département (12) notifie au requérant une décision motivée.
+2 Si l’autorisation est refusée, le département(12) notifie au requérant une décision motivée.
 3 Les personnes qui ont fait des observations sont informées, par simple avis, de la décision prise.
 
 Section 2
@@ -260,7 +261,7 @@ mis en place et verrouillé en dehors des heures de travail.
 Art. 26
 Explosifs
 L’usage d’explosifs est subordonné dans chaque cas à l’obtention d’une autorisation du département de la
-sécurité, de l’emploi et de la santé(12).
+sécurité, de la population et de la santé(13).
 Art. 27
 Eaux usées
 L’eau de lavage et l’eau ayant servi au nettoiement des roues des véhicules de l’exploitation ne doivent pas
@@ -278,7 +279,7 @@ ouverts à la circulation ne peut être inférieure à 10 m.
 inférieure à 4 m.
 6 La distance minimale par rapport aux habitations est de 100 m. Cette distance est mesurée à partir du centre
 de l’habitation principale. Sont réservées les dispositions dérogatoires fixées par l’article 4, alinéa 4, de la loi.
-silgeneve, 4
+Source SILGENEVE PUBLIC, 4
 
 rsGE L 3 10.03: Règlement d’application de la loi sur les gravières et exploitations ...
 En cas de dérogation, la distance minimale est fixée en tenant compte des valeurs limites d’immission prescrites
@@ -340,7 +341,7 @@ Art. 35(7) Règlement d’exploitation
 1 L'exploitant est tenu d'établir un règlement interne d'exploitation rappelant les prescriptions concernant :
 a) l'exploitation de la gravière, soit notamment la profondeur et les limites d'extraction, la sécurité du chantier
 et les exigences qualitatives concernant les matériaux de remblayage;
-silgeneve, 5
+Source SILGENEVE PUBLIC, 5
 
 rsGE L 3 10.03: Règlement d’application de la loi sur les gravières et exploitations ...
 b) le stockage provisoire et le traitement des matériaux minéraux de provenance extérieure à la gravière.
@@ -356,7 +357,7 @@ les mesures qui s’imposent.
 Art. 37
 Cheminements
 En vue d’assurer la sécurité générale du trafic, de protéger la structure de la route ou de satisfaire à d’autres
-exigences commandées par les conditions locales, le département(12) peut imposer en tout temps des
+exigences commandées par les conditions locales, le département (12) peut imposer en tout temps des
 cheminements déterminés aux camions lourds.
 Art. 38
 Protection de la chaussée
@@ -385,7 +386,7 @@ pondéraux mais auxquels on aurait sciemment adjoint des matières non pierreuse
 de terrassement semi-perméables.
 7 Le remblayage est arrêté aux niveaux définis dans le plan d'extraction, après tassement et mise en place de
 la sous-couche arable et de la terre végétale. La pose de gabarits est nécessaire avant le remblayage final. Les
-exigences particulières figurant dans l'autorisation d'exploiter sont réservées. (7)
+exigences particulières figurant dans l'autorisation d'exploiter sont réservées.(7)
 8 Avant chaque phase de remblayage, l’exploitant demande à l’office cantonal de l'agriculture et de la nature (11)
 de s’assurer qu’aucune espèce méritant protection n’est menacée par le remblayage. Cas échéant, l’office
 cantonal de l'agriculture et de la nature(11) prend les mesures conservatoires qui s’imposent, notamment en
@@ -403,7 +404,7 @@ tenant compte des conditions climatiques.
 fin de travaux, établi conformément aux directives, précisant notamment la phase de remise en culture et les
 éventuelles mesures complémentaires nécessaires pour restituer aux parcelles le contexte relatif à la nature et
 le contexte agricole d'origine.(7)
-silgeneve, 6
+Source SILGENEVE PUBLIC, 6
 
 rsGE L 3 10.03: Règlement d’application de la loi sur les gravières et exploitations ...
 5 A l'issue de la phase de remise en culture et après exécution des mesures complémentaires préconisées,
@@ -471,7 +472,7 @@ commune sur le territoire de laquelle se trouve la gravière, conformément à l
 Art. 47
 
 Clause abrogatoire
-silgeneve, 7
+Source SILGENEVE PUBLIC, 7
 
 rsGE L 3 10.03: Règlement d’application de la loi sur les gravières et exploitations ...
 Le règlement concernant les gravières et exploitations assimilées, du 7 septembre 1977, est abrogé.
@@ -510,6 +511,7 @@ Remplacement de « service » par
 (39/8)
 12. n.t. : rectification selon 7C/1, B 2 05
 (24/2, 26, 36/2, 37)
+13. n.t. : rectification selon 7C/1, B 2 05 (26)
 
 Date
 d'adoption
@@ -559,4 +561,8 @@ vigueur
 
 14.05.2019
 
-silgeneve, 8
+31.08.2021
+
+31.08.2021
+
+Source SILGENEVE PUBLIC, 8
