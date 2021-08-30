@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "I 2 09"
 title: "Loi sur le commerce d’objets usagés ou de seconde main"
 lang: "fr"
-version: "2019-05-14"
-source: "https://www.lexfind.ch/tolv/201520/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/218620/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31152"
 format: "pdf"
 ---
 
 rsGE I 2 09: Loi sur le commerce d’objets usagés ou de seconde main (LCOU)
 
-Texte en vigueur
-Dernières modifications au 14 mai 2019
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 31 août 2021
 
 Loi sur le commerce d’objets
 usagés ou de seconde main
@@ -42,7 +43,7 @@ Les dispositions de la législation sur les armes et les métaux précieux sont 
 Art. 4
 Autorisation préalable
 1 Le commerce professionnel, à titre principal ou accessoire, d’objets usagés ou de seconde main est soumis
-à l’autorisation préalable du département de la sécurité, de l'emploi et de la santé(9) (ci-après : département).
+à l’autorisation préalable du département de l’économie et de l’emploi(10) (ci-après : département).
 Conditions et délivrance
 2 L’autorisation est délivrée à condition que le requérant :
 a) soit de nationalité suisse ou titulaire d’un permis d’établissement;
@@ -67,10 +68,10 @@ situation justifie uniquement le prononcé d’une sanction administrative.
 Art. 7
 
 Obligations du bénéficiaire
-Examen de la marchandise
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE I 2 09: Loi sur le commerce d’objets usagés ou de seconde main (LCOU)
+Examen de la marchandise
 1 Le marchand d’objets usagés ou de seconde main (ci-après : marchand) doit se montrer particulièrement
 
 circonspect en présence de marchandises de valeur.
@@ -129,14 +130,15 @@ Art. 16
 Entrée en vigueur
 Le Conseil d’Etat fixe la date de l’entrée en vigueur de la loi.
 Art. 17
+
 Dispositions finales et transitoires
-1 Les personnes soumises à la loi ont un délai de 6 mois, à compter de son entrée en vigueur, pour requérir
-l’autorisation prévue à l’article 4.
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
 
 rsGE I 2 09: Loi sur le commerce d’objets usagés ou de seconde main (LCOU)
-2 Elles peuvent continuer à exercer leur commerce jusqu’à ce que le département ait statué sur leur requête.
+1 Les personnes soumises à la loi ont un délai de 6 mois, à compter de son entrée en vigueur, pour requérir
 
+l’autorisation prévue à l’article 4.
+2 Elles peuvent continuer à exercer leur commerce jusqu’à ce que le département ait statué sur leur requête.
 Elles sont tenues de respecter les obligations imposées par la loi dès son entrée en vigueur.
 
 RSG
@@ -155,6 +157,7 @@ Modifications :
 7. n.t. : rectification selon 7C/1, B 2 05 (4/1)
 8. n.t. : rectification selon 7C/1, B 2 05 (4/1)
 9. n.t. : rectification selon 7C/1, B 2 05 (4/1)
+10. n.t. : rectification selon 7C/1, B 2 05 (4/1)
 I 2 09
 
 Date
@@ -176,6 +179,7 @@ vigueur
 15.05.2014
 04.09.2018
 14.05.2019
+31.08.2021
 
 01.09.1993
 25.06.1994
@@ -186,5 +190,6 @@ vigueur
 15.05.2014
 04.09.2018
 14.05.2019
+31.08.2021
 
-silgeneve, 3
+Source SILGENEVE PUBLIC, 3
