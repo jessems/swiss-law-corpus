@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "153.11"
 title: "Verordnung zur Arbeitszeit"
 lang: "de"
-version: "2021-05-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/153.11/versions/2985/show_as_json"
+version: "2021-08-31"
+source: "https://bl.clex.ch/api/de/texts_of_law/153.11/versions/3085/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3044"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zur Arbeitszeit
 
-Vom 04.01.2000 (Stand 01.05.2021)
+Vom 04.01.2000 (Stand 31.08.2021)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -98,7 +98,7 @@ beschliesst:
 
 <sup>4</sup> Abweichungen von mehr als 80 Plusstunden am Jahresende verfallen entschädigungslos.
 
-<sup>4<sup>bis</sup></sup> Im Jahr 2020 wird keine Kappung der Stunden vorgenommen, die per Jahresende 80 Plusstunden übersteigen. Ende August 2021 verfällt der über 80 Plusstunden hinausgehende Teil des Zeitsaldos entschädigungslos. \*
+<sup>4<sup>bis</sup></sup> Im Jahr 2020 wird keine Kappung der Stunden vorgenommen, die per Jahresende 80 Plusstunden übersteigen. \*
 
 <sup>5</sup> … \*
 
@@ -536,6 +536,7 @@ GS 33.1033
 | 20.04.2021 | 01.05.2021 | § 6 Abs. 4 | geändert | GS 2021.040 |
 | 20.04.2021 | 01.05.2021 | § 6 Abs. 5 | geändert | GS 2021.040 |
 | 20.04.2021 | 01.05.2021 | § 6 Abs. 5<sup>bis</sup> | eingefügt | GS 2021.040 |
+| 31.08.2021 | 31.08.2021 | § 7 Abs. 4<sup>bis</sup> | geändert | GS 2021.073 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -562,6 +563,7 @@ GS 33.1033
 | § 7 Abs. 2 | 18.09.2012 | 01.01.2013 | geändert | GS 37.1039 |
 | § 7 Abs. 3 | 18.09.2012 | 01.01.2013 | geändert | GS 37.1039 |
 | § 7 Abs. 4<sup>bis</sup> | 08.12.2020 | 01.12.2020 | eingefügt | GS 2020.108 |
+| § 7 Abs. 4<sup>bis</sup> | 31.08.2021 | 31.08.2021 | geändert | GS 2021.073 |
 | § 7 Abs. 5 | 27.01.2015 | 01.03.2015 | aufgehoben | GS 2015.002 |
 | § 7 Abs. 6 | 27.01.2015 | 01.03.2015 | geändert | GS 2015.002 |
 | § 7 Abs. 6 | 10.11.2020 | 01.01.2021 | geändert | GS 2020.087 |
