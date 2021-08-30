@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "I 2 12"
 title: "Loi sur les agents intermédiaires"
 lang: "fr"
-version: "2019-05-14"
-source: "https://www.lexfind.ch/tolv/201522/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/218622/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31476"
 format: "pdf"
 ---
 
 rsGE I 2 12: Loi sur les agents intermédiaires (LAInt)
 
-Texte en vigueur
-Dernières modifications au 14 mai 2019
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 31 août 2021
 
 Loi sur les agents intermédiaires
 (LAInt)
@@ -35,8 +36,9 @@ Champ d’application
 répondant aux définitions de la présente loi :
 a) agents en fonds de commerce;
 b) agents de renseignements (agents de renseignements commerciaux et détectives privés).
-2 Le département de la sécurité, de l’emploi et de la santé (17) (ci-après : département) dresse le tableau officiel
-de chacune de ces professions et veille à ce que celui-ci soit constamment tenu à jour et publié chaque année.(10)
+2 Le département de la sécurité, de la population et de la santé (18) (ci-après : département) dresse le tableau
+officiel de chacune de ces professions et veille à ce que celui-ci soit constamment tenu à jour et publié chaque
+année.(10)
 Art. 2
 Principe de l’autorisation
 1 Nul ne peut exercer, dans le canton de Genève, l'une des professions d'agents intermédiaires, mentionnées
@@ -68,16 +70,15 @@ Protection des agents intermédiaires autorisés
 l’article premier :
 a) usurpe un titre désignant l’une de ces professions;
 b) exerce en fait ou fait croire qu’il exerce l’une de ces professions;
+Source SILGENEVE PUBLIC, 1
+
+rsGE I 2 12: Loi sur les agents intermédiaires (LAInt)
 c) emploie, notamment dans des annonces, circulaires, en-têtes de lettres, enseignes ou de toute autre façon,
 des termes tendant à faire croire qu’il exerce l’une de ces professions,
 est passible de l’amende jusqu’à 20 000 francs.(8)
 2 Le juge peut ordonner la publication du jugement aux frais du condamné, dans la Feuille d’avis officielle.
-silgeneve, 1
-
-rsGE I 2 12: Loi sur les agents intermédiaires (LAInt)
 3 La tentative et la complicité sont également punissables.
 4 Si l’infraction a été commise dans la gestion d’une personne morale, celle-ci répond solidairement du paiement
-
 de l’amende et des frais.
 5 Les organisations professionnelles intéressées peuvent se porter partie civile.
 Art. 6
@@ -109,8 +110,7 @@ derniers cas, l'assuré doit justifier en tout temps du paiement de la prime pou
 suivante.(10)
 2 La garantie couvre la responsabilité professionnelle de l’agent intermédiaire en fonds de commerce. Elle n’est
 libérée qu’à l’expiration d’un délai de deux ans à dater du jour de la radiation du registre de sa profession.
-Art. 9(10)
-Agent d’affaires
+Art. 9(10) Agent d’affaires
 Les agents d'affaires dûment autorisés par le département qui désirent exercer également la profession d'agent
 intermédiaire en fonds de commerce sont dispensés de l'obligation de solliciter une autorisation.
 Art. 10
@@ -132,15 +132,17 @@ Séances
 La commission de surveillance ne peut siéger valablement que lorsque 3 de ses membres au moins sont
 présents.
 Art. 12
+
 Compétences
+Source SILGENEVE PUBLIC, 2
+
+rsGE I 2 12: Loi sur les agents intermédiaires (LAInt)
 1 La commission de surveillance a pour mission de veiller à ce que les agents en fonds de commerce exercent
+
 leur profession dans le respect des lois, règlements, us et coutumes en vigueur dans le canton.
 2 Lorsqu’un agent en fonds de commerce est fautif, la commission peut, suivant la gravité du cas, prononcer
 les sanctions suivantes :
 a) l’avertissement, oral ou écrit;
-silgeneve, 2
-
-rsGE I 2 12: Loi sur les agents intermédiaires (LAInt)
 b) le blâme écrit;
 c) la suspension, c’est-à-dire le retrait temporaire de l’autorisation pour une durée de 3 mois à 3 ans;
 d) la destitution, c’est-à-dire le retrait définitif de l’autorisation.
@@ -202,11 +204,6 @@ I 2 12
 L sur les agents intermédiaires
 Modifications :
 1. d.t. : 19 devenu sans objet
-2. n.t. : 10/3 phr. 1
-3. n.t. : 17/3; a. : 17/2 phr. 2
-4. n. : 12A, 16A
-5. n.t. : dénomination du département (1/2,
-16A)
 
 Date
 d'adoption
@@ -219,19 +216,16 @@ vigueur
 28.06.1950
 
 —
-16.05.1958
-06.12.1968
-29.05.1970
-28.04.1994
 
 28.06.1951
-23.05.1958
-01.03.1969
-21.06.1971
-25.06.1994
-silgeneve, 3
+Source SILGENEVE PUBLIC, 3
 
 rsGE I 2 12: Loi sur les agents intermédiaires (LAInt)
+2. n.t. : 10/3 phr. 1
+3. n.t. : 17/3; a. : 17/2 phr. 2
+4. n. : 12A, 16A
+5. n.t. : dénomination du département (1/2,
+16A)
 6. n.t. : 17/2; a. : 12A, 16A, 17/3
 7. n.t. : rectification selon 7C/1, B 2 05 (1)
 8. n.t. : 5/1
@@ -247,6 +241,17 @@ a. : 11/2 (d. : 11/3 >> 11/2)
 15. n.t. : rectification selon 7C/1, B 2 05 (1/2)
 16. n.t. : rectification selon 7C/1, B 2 05 (1/2)
 17. n.t. : rectification selon 7C/1, B 2 05 (1/2)
+18. n.t. : rectification selon 7C/1, B 2 05 (1/2)
+
+16.05.1958
+06.12.1968
+29.05.1970
+28.04.1994
+
+23.05.1958
+01.03.1969
+21.06.1971
+25.06.1994
 
 11.06.1999
 30.05.2006
@@ -272,10 +277,12 @@ a. : 11/2 (d. : 11/3 >> 11/2)
 15.05.2014
 04.09.2018
 14.05.2019
+31.08.2021
 
 03.09.2012
 15.05.2014
 04.09.2018
 14.05.2019
+31.08.2021
 
-silgeneve, 4
+Source SILGENEVE PUBLIC, 4
