@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "G 1 10.02"
 title: "Règlement d’application des prescriptions fédérales sur le tir hors du service"
 lang: "fr"
-version: "2019-05-14"
-source: "https://www.lexfind.ch/tolv/201456/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/218563/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31233"
 format: "pdf"
 ---
 
 rsGE G 1 10.02: Règlement d’application des prescriptions fédérales sur le tir hors ...
 
-Texte en vigueur
-Dernières modifications au 14 mai 2019
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 31 août 2021
 
 Règlement d’application des
 prescriptions fédérales sur le tir
@@ -50,9 +51,10 @@ la nature et du paysage – les exigences concernant l’emplacement, la constru
 installations de tir à 300, 50 et 25 m servant globalement ou partiellement aux tirs hors du service et où sont
 tirées des munitions d’ordonnance.
 Art. 2
-Compétences et tâches du département de la sécurité, de l’emploi et de la santé (20)
-1 Le département de la sécurité, de l’emploi et de la santé (20) (ci-après : département) est l’autorité responsable
-des tirs hors du service exécutés sur le territoire genevois avec des armes et des munitions d’ordonnance.(1)
+Compétences et tâches du département de la sécurité, de la population et de la santé (21)
+1 Le département de la sécurité, de la population et de la santé (21) (ci-après : département) est l’autorité
+responsable des tirs hors du service exécutés sur le territoire genevois avec des armes et des munitions
+d’ordonnance.(1)
 2 Plus particulièrement, le département :
 a) propose au Conseil d’Etat, après consultation de l’officier fédéral de tir, la nomination du président et des
 membres de la commission cantonale de tir;
@@ -68,12 +70,12 @@ f) délivre, respectivement rapporte – en se fondant sur le rapport d’expert
 autorisations d’exploiter les installations de tir et les attribue aux sociétés utilisatrices;
 g) gère le stand cantonal de Bernex, arrête et perçoit les redevances dues pour son utilisation, désigne et
 rétribue le chef de stand;
+Source SILGENEVE PUBLIC, 1
+
+rsGE G 1 10.02: Règlement d’application des prescriptions fédérales sur le tir hors ...
 h) entérine chaque année le calendrier des tirs obligatoires; en publie les dates et lieux – de même que ceux
 du cours de tir pour retardataires – tant dans la Feuille d’avis officielle que par affiches diffusées aux
 communes pour être apposées aux emplacements réservés à cet effet;
-silgeneve, 1
-
-rsGE G 1 10.02: Règlement d’application des prescriptions fédérales sur le tir hors ...
 i) enregistre dans le système PISA l’accomplissement du tir obligatoire des tireurs l’ayant effectué dans une
 société de tir du canton;
 j) convoque à un cours soldé pour tireurs restés les tireurs qui, après deux répétitions, n’ont pas satisfait aux
@@ -138,14 +140,14 @@ Art. 8
 Soumission aux prescriptions fédérales et cantonales
 1 Les sociétés de tir reconnues doivent se conformer aux dispositions fédérales en matière de tir hors du service
 et au présent règlement.
-2 Le département(5) peut cesser de reconnaître les sociétés qui ne satisfont pas à cette exigence. (1)
-3 Les sociétés de tir peuvent recourir à la chambre administrative de la Cour de justice (10) contre les décisions
-du département(5) relatives à leur reconnaissance et à l’acceptation des places de tir. (1)
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
 
 rsGE G 1 10.02: Règlement d’application des prescriptions fédérales sur le tir hors ...
-4 Les dispositions relatives aux places de tir, à l’utilisation de la munition, aux mesures de sécurité et à la
+2 Le département(5) peut cesser de reconnaître les sociétés qui ne satisfont pas à cette exigence. (1)
+3 Les sociétés de tir peuvent recourir à la chambre administrative de la Cour de justice (10) contre les décisions
 
+du département(5) relatives à leur reconnaissance et à l’acceptation des places de tir. (1)
+4 Les dispositions relatives aux places de tir, à l’utilisation de la munition, aux mesures de sécurité et à la
 compétence de la commission cantonale de tir concernent également les autres groupements pratiquant le tir.
 Art. 9
 Exécution des exercices fédéraux
@@ -204,12 +206,12 @@ c) la construction et l’entretien des installations proprement dites, qui comp
 1° le stand de tir avec l’espace réservé au tir, la possibilité de nettoyer les armes, le bureau, les installations
 sanitaires et le magasin de munitions,
 2° les installations électriques, le cas échéant les liaisons avec la ciblerie (sonnerie ou signaux lumineux),
+Source SILGENEVE PUBLIC, 3
+
+rsGE G 1 10.02: Règlement d’application des prescriptions fédérales sur le tir hors ...
 3° les mesures nécessaires de protection contre le bruit en vertu de l’ordonnance fédérale sur la protection
 contre le bruit, du 15 décembre 1986,
 4° la ciblerie pour cibles mobiles ou électroniques avec toutes les installations annexes,
-silgeneve, 3
-
-rsGE G 1 10.02: Règlement d’application des prescriptions fédérales sur le tir hors ...
 5° les jeux de cadres et de cibles ou les cibles électroniques avec les installations de récupération des
 balles,(8)
 6° la butte et le parapet devant les cibles avec la plaque blindée réglementaire,
@@ -268,12 +270,12 @@ a) en qualité de représentants du canton :
 1° le directeur général de l’office cantonal de la protection de la population et des affaires militaires (qui la
 préside),
 2° le commandant d’arrondissement militaire,
+Source SILGENEVE PUBLIC, 4
+
+rsGE G 1 10.02: Règlement d’application des prescriptions fédérales sur le tir hors ...
 3° le président de la commission cantonale de tir,
 4° un représentant de l’office cantonal des bâtiments(19),
 5° un représentant de l’Association sportive genevoise de tir;(17)
-silgeneve, 4
-
-rsGE G 1 10.02: Règlement d’application des prescriptions fédérales sur le tir hors ...
 b) en qualité de représentants des communes :
 1° le président de l’Association des communes genevoises (ci-après : l’Association),
 2° le directeur général de l’Association,(8)
@@ -297,7 +299,7 @@ décisions en connaissance de cause.(1)
 Art. 19(8) Stand cantonal de Bernex
 1 La gestion du stand cantonal de Bernex, la maintenance de ses installations techniques ainsi que sa
 conformité avec les exigences de la protection de l'environnement sont du ressort du département. La
-maintenance de ses bâtiments est du ressort de l'office cantonal des bâtiments (19) du département des
+maintenance de ses bâtiments est du ressort de l'office cantonal des bâtiments(19) du département des
 infrastructures(18).
 2 L'utilisation des installations du stand précité donne lieu au paiement de redevances, dont les montants et les
 modalités sont arrêtés par le département. Le produit de ces redevances est viré aux fonds constitués en vertu
@@ -306,7 +308,7 @@ de l'article 17 du présent règlement.
 fonds constitués en vertu de l'article 17 du présent règlement.
 Art. 20(1) Autres stands
 Les propriétaires des autres stands du canton sont également habilités à percevoir de telles redevances auprès
-des sociétés qui mettent leurs installations à contribution. L’accord formel du département(5) – compétent pour
+des sociétés qui mettent leurs installations à contribution. L’accord formel du département (5) – compétent pour
 homologuer les tarifs pratiqués – doit toutefois être préalablement requis.
 
 Chapitre V
@@ -333,9 +335,6 @@ Modifications :
 1. n.t. : 1/1, 2/1, 4, 7/1, 7/2b, 7/2g, 8/2-3,
 10, 11/1, 12/3, 14/3, 16/1, 17/2, 18
 (note), 18/2a 1°-2°, 18/7, 19/2, 20, 22/2
-2. n.t. : 15, 17/1, 18/1, 18/6
-3. n.t. : 17/3a
-4. n.t. : 18/2a 2°-3°, 19/1
 
 Date
 d'adoption
@@ -351,16 +350,12 @@ vigueur
 
 01.01.1999
 
-03.05.2000
-24.11.2004
-06.12.2004
-
-01.04.2000
-01.01.2005
-01.01.2005
-silgeneve, 5
+Source SILGENEVE PUBLIC, 5
 
 rsGE G 1 10.02: Règlement d’application des prescriptions fédérales sur le tir hors ...
+2. n.t. : 15, 17/1, 18/1, 18/6
+3. n.t. : 17/3a
+4. n.t. : 18/2a 2°-3°, 19/1
 5. n.t. : rectification selon 7C/1, B 2 05 (2,
 4, 7, 8, 10, 11, 12, 14, 16, 17, 18, 19, 20,
 22)
@@ -392,9 +387,17 @@ a. : 1/3
 (18/2a 4°, 19/1)
 20. n.t. : rectification selon 7C/1, B 2 05
 (2 (note), 2/1, 16/3a, 22/2)
+21. n.t. : rectification selon 7C/1, B 2 05
+(2 (note), 2/1)
 
+03.05.2000
+24.11.2004
+06.12.2004
 30.05.2006
 
+01.04.2000
+01.01.2005
+01.01.2005
 30.05.2006
 
 13.12.2006
@@ -445,4 +448,8 @@ a. : 1/3
 
 14.05.2019
 
-silgeneve, 6
+31.08.2021
+
+31.08.2021
+
+Source SILGENEVE PUBLIC, 6
