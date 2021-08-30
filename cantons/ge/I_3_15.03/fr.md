@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "I 3 15.03"
 title: "Règlement d’exécution de la loi fédérale sur les loteries et les paris professionnels, ainsi que sur la perception du droit des pauvres"
 lang: "fr"
-version: "2019-05-14"
-source: "https://www.lexfind.ch/tolv/201544/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/218643/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31294"
 format: "pdf"
 ---
 
 rsGE I 3 15.03: Règlement d’exécution de la loi fédérale sur les loteries et les ...
 
-Texte en vigueur
-Dernières modifications au 14 mai 2019
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 31 août 2021
 
 Règlement d’exécution de la loi
 fédérale sur les loteries et les
@@ -56,10 +57,9 @@ ou de circonstances inconnues du participant;
 c) l’installation et l’exploitation d’appareils de vente ou de jeu qui ne distribuent ni argent ni objets en tenant
 lieu, si l’acquisition, la nature ou la valeur du prix promis en échange d’un versement ou lors de la
 conclusion d’un contrat dépendent pour une large part du hasard.
-Art. 2(13)
-Requête
-1 L'autorisation doit être demandée par écrit au département de la sécurité, de l'emploi et de la santé (20), soit
-pour lui le service de police du commerce et de lutte contre le travail au noir (18) (ci-après : service).
+Art. 2(13) Requête
+1 L'autorisation doit être demandée par écrit au département de l’économie et de l’emploi (21), soit pour lui le
+service de police du commerce et de lutte contre le travail au noir (18) (ci-après : service).
 2 Le service peut, en tout temps, demander d'autres justifications et exiger des garanties, telles que le contrôle
 effectif d'un officier ministériel et la consignation préalable des lots et l'expertise de ceux-ci aux frais des
 organisateurs.
@@ -69,12 +69,12 @@ l'autorisation du service.
 Art. 4
 Opérations pouvant être autorisées
 Peuvent seules être autorisées, à l’exclusion de toutes opérations à caractère commercial ou professionnel :
+Source SILGENEVE PUBLIC, 1
+
+rsGE I 3 15.03: Règlement d’exécution de la loi fédérale sur les loteries et les ...
 a) les loteries (tombolas) organisées par des groupements régulièrement constitués, à l’occasion d’une
 réunion récréative, lorsque l’émission et le tirage des billets, ainsi que la délivrance des lots sont en
 corrélation directe avec la réunion récréative (art. 2 de la loi fédérale). Dans ces cas, la vente des billets
-silgeneve, 1
-
-rsGE I 3 15.03: Règlement d’exécution de la loi fédérale sur les loteries et les ...
 peut intervenir exceptionnellement 4 semaines au plus tôt avant le tirage pour autant que le montant de
 l’émission s’élève à 40 000 francs. Il ne peut être délivré, ni directement, ni indirectement, plus de 3
 autorisations par année au même groupement;(5)
@@ -101,8 +101,7 @@ d’une subvention des pouvoirs publics ou d’une allocation prise sur le produ
 d’opérations analogues, ou encore s’il procède régulièrement à un appel au public par le moyen d’une
 collecte à domicile, d’une vente sur la voie publique ou d’un appel par l’envoi de chèques postaux ou de
 lettres.
-Art. 7(13)
-Autorisation retirée
+Art. 7(13) Autorisation retirée
 L'autorisation peut être retirée si, postérieurement à sa délivrance, le service apprend qu'il existe à la charge
 des organisateurs des faits qui, s'ils avaient été connus en temps utile, leur auraient fait refuser cette
 autorisation ou si les prescriptions légales relatives aux loteries ou les conditions fixées par le service ne sont
@@ -129,15 +128,13 @@ transparentes, d'un format et d'une couleur identiques.(13)
 manifestation et le prix.(13)
 4 L’offre ou la vente d’enveloppes ouvertes ou mal fermées est interdite.
 Art. 12(12) Emolument
-1 Pour une autorisation de tombola ou de loterie, il est perçu un émolument de 1% de la valeur d'émission, avec
-un minimum de 100 francs.
-
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
 
 rsGE I 3 15.03: Règlement d’exécution de la loi fédérale sur les loteries et les ...
-2 Un
+1 Pour une autorisation de tombola ou de loterie, il est perçu un émolument de 1% de la valeur d'émission, avec
 
-émolument de 50 francs est demandé lors du contrôle par le service des enveloppes destinées à
+un minimum de 100 francs.
+2 Un émolument de 50 francs est demandé lors du contrôle par le service des enveloppes destinées à
 l'organisation de tombolas américaines ou d'attractions nécessitant l'emploi d'enveloppes, au sens de l'article
 11, alinéa 2, du présent règlement.(13)
 Art. 13
@@ -208,8 +205,7 @@ Conditions(12)
 1 L’autorisation n’est accordée, après enquête, que lorsque les conditions suivantes sont remplies :
 a) le requérant doit être établi dans le canton et être inscrit au registre du commerce. Il doit, en outre, justifier
 d’un capital propre suffisant à assurer l’exploitation normale de l’entreprise;
-
-silgeneve, 3
+Source SILGENEVE PUBLIC, 3
 
 rsGE I 3 15.03: Règlement d’exécution de la loi fédérale sur les loteries et les ...
 b) la moralité et les antécédents ainsi que les capacités commerciales du ou des requérants, soit des
@@ -275,7 +271,7 @@ Art. 29(13) Exemption des œuvres de bienfaisance
 1 La taxe n'est pas perçue lorsque les loteries et tombolas de tous genres ainsi que les jeux divers sont
 organisés au profit d'une œuvre de bienfaisance (art. 444, al. 5, de la loi générale sur les contributions
 publiques, du 9 novembre 1887).
-silgeneve, 4
+Source SILGENEVE PUBLIC, 4
 
 rsGE I 3 15.03: Règlement d’exécution de la loi fédérale sur les loteries et les ...
 2 La requête prévue par l'article 2 du présent règlement doit toutefois être accompagnée de l'accord de l'œuvre
@@ -390,7 +386,7 @@ vigueur
 
 01.12.2007
 
-silgeneve, 5
+Source SILGENEVE PUBLIC, 5
 
 rsGE I 3 15.03: Règlement d’exécution de la loi fédérale sur les loteries et les ...
 14. n.t. : rectification selon 7C/1, B 2 05 (2/1)
@@ -401,6 +397,7 @@ rsGE I 3 15.03: Règlement d’exécution de la loi fédérale sur les loteries 
 19. n.t. : rectification selon 7C/1, B 2 05 (2/1,
 21)
 20. n.t. : rectification selon 7C/1, B 2 05 (2/1)
+21. n.t. : rectification selon 7C/1, B 2 05 (2/1)
 
 18.05.2010
 01.01.2011
@@ -417,7 +414,9 @@ rsGE I 3 15.03: Règlement d’exécution de la loi fédérale sur les loteries 
 04.09.2018
 
 14.05.2019
+31.08.2021
 
 14.05.2019
+31.08.2021
 
-silgeneve, 6
+Source SILGENEVE PUBLIC, 6
