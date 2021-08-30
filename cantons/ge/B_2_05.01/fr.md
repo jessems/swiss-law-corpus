@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "B 2 05.01"
 title: "Règlement d’exécution de la loi sur la forme, la publication et la promulgation des actes officiels"
 lang: "fr"
-version: "2019-05-14"
-source: "https://www.lexfind.ch/tolv/201088/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/218203/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31423"
 format: "pdf"
 ---
 
 rsGE B 2 05.01: Règlement d’exécution de la loi sur la forme, la publication et la ...
 
-Texte en vigueur
-Dernières modifications au 14 mai 2019
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 31 août 2021
 
 Règlement d’exécution de la loi
 sur la forme, la publication et la
@@ -68,15 +69,15 @@ En général
 1 L’usage d’abréviations est admis s'il s'agit d'abréviations très courantes d’unités de mesures ou de formules
 de civilité, notamment (mètre, heure, franc, Monsieur, Madame).
 Actes officiels
-2 Dans les actes officiels cités à l'article 1 et dans les textes législatifs, les abréviations et les sigles sont admis
-à condition que leur première apparition y soit accompagnée de leur signification exacte et que leur emploi
-facilite nettement la lecture (notamment dans les tableaux, parenthèses et citations précises).
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE B 2 05.01: Règlement d’exécution de la loi sur la forme, la publication et la ...
+2 Dans les actes officiels cités à l'article 1 et dans les textes législatifs, les abréviations et les sigles sont admis
+
+à condition que leur première apparition y soit accompagnée de leur signification exacte et que leur emploi
+facilite nettement la lecture (notamment dans les tableaux, parenthèses et citations précises).
 Rapports
 3 Dans les rapports, exposés des motifs, commentaires, n'ayant pas force de loi, les abréviations et les sigles
-
 sont admis pour autant que leur signification exacte y soit citée au moins une fois lors de leur première
 apparition.
 Répertoire
@@ -114,8 +115,7 @@ Arrête:
 La loi ci-dessus doit être publiée dans la Feuille d’avis officielle.
 Le délai de référendum expire le ................
 
-Art. 9(10)
-Décisions judiciaires
+Art. 9(10) Décisions judiciaires
 Les décisions de la chambre constitutionnelle de la Cour de justice, du Tribunal fédéral ou du Conseil fédéral
 entraînant la suspension, l'annulation ou la remise en vigueur d'un texte déjà publié dans la Feuille d'avis
 officielle, ou d'une partie de celui-ci, y sont également mentionnées.
@@ -133,13 +133,14 @@ et
 (en cas de non-publication du texte vu son étendue)
 vu l’article 13, alinéa 3, de la loi du 8 décembre 1956 sur la forme, la publication et la promulgation des actes officiels,
 Arrête:
+
+Source SILGENEVE PUBLIC, 2
+
+rsGE B 2 05.01: Règlement d’exécution de la loi sur la forme, la publication et la ...
 La loi constitutionnelle (ou la loi) ci-dessus est promulguée pour être exécutoire dans tout le canton dès le lendemain de la
 publication du présent arrêté, avec effet au ......... (si l’entrée en vigueur ne coïncide pas avec la date où le texte devient
 exécutoire).(1)
 
-silgeneve, 2
-
-rsGE B 2 05.01: Règlement d’exécution de la loi sur la forme, la publication et la ...
 Art. 11
 
 Affichage
@@ -153,7 +154,7 @@ Les communes sont tenues de procéder à l’affichage des actes et avis officie
 Art. 13
 Emplacement
 Les panneaux sont placés aux endroits choisis par les communes d’entente avec le département du territoire (12)
-et, s’il y a lieu, avec le département de la sécurité, de l’emploi et de la santé (13) et la chancellerie d’Etat.
+et, s’il y a lieu, avec le département de la sécurité, de la population et de la santé (14) et la chancellerie d’Etat.
 Art. 14
 Frais
 Les frais d’établissement et d’entretien des panneaux ainsi que les frais d’affichage sont à la charge des
@@ -197,13 +198,13 @@ Art. 20
 Imprimés
 La chancellerie d’Etat fixe la procédure relative à l’impression et à l’expédition des affiches et des communiqués
 officiels.
+Source SILGENEVE PUBLIC, 3
+
+rsGE B 2 05.01: Règlement d’exécution de la loi sur la forme, la publication et la ...
 Art. 21
 Clause abrogatoire
 Sont abrogés :
 a) l’arrêté du Conseil d’Etat, du 21 novembre 1814, relatif au Recueil des lois;
-silgeneve, 3
-
-rsGE B 2 05.01: Règlement d’exécution de la loi sur la forme, la publication et la ...
 b) l’arrêté du Conseil d’Etat, du 24 avril 1848, relatif aux panneaux d’affichage;
 c) l’arrêté du Conseil d’Etat, du 29 juin 1923, sur la promulgation des lois;
 d) l’arrêté du Conseil d’Etat, du 30 août 1940, fixant la réglementation, pour toute l’administration cantonale,
@@ -232,6 +233,7 @@ Modifications :
 10)
 12. n.t. : rectification selon 7C/1, B 2 05 (13)
 13. n.t. : rectification selon 7C/1, B 2 05 (13)
+14. n.t. : rectification selon 7C/1, B 2 05 (13)
 
 Date
 d'adoption
@@ -269,8 +271,10 @@ vigueur
 
 04.09.2018
 14.05.2019
+31.08.2021
 
 04.09.2018
 14.05.2019
+31.08.2021
 
-silgeneve, 4
+Source SILGENEVE PUBLIC, 4
