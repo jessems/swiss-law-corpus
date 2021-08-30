@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "I 1 36"
 title: "Loi en faveur du développement de l’économie et de l’emploi"
 lang: "fr"
-version: "2019-02-18"
-source: "https://www.lexfind.ch/tolv/201504/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/218611/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31223"
 format: "pdf"
 ---
 
 rsGE I 1 36: Loi en faveur du développement de l’économie et de l’emploi (LDévEco)
 
-Texte en vigueur
-Dernières modifications au 18 février 2019
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 31 août 2021
 
 Loi en faveur du développement
 de l’économie et de l’emploi
@@ -69,13 +70,12 @@ définis par la Conférence des chefs de département de l'économie de Suisse o
 b) en contribuant au capital de la Coopérative romande de cautionnement – PME (CRC-PME), en application
 de la loi fédérale sur les aides financières aux organisations de cautionnement en faveur des petites et
 moyennes entreprises, du 6 octobre 2006;
-c) en accordant une aide financière à des organismes supracantonaux à but non lucratif qui effectuent des
-actions de promotion au niveau régional et international.(5)
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE I 1 36: Loi en faveur du développement de l’économie et de l’emploi (LDévEco)
+c) en accordant une aide financière à des organismes supracantonaux à but non lucratif qui effectuent des
+actions de promotion au niveau régional et international.(5)
 3 Il appartient au Conseil d’Etat :
-
 a) d’appliquer et de coordonner les mesures instituées par la présente loi;
 b) de veiller à la collaboration des services de l’administration concernés par les mesures de promotion
 économique;
@@ -92,17 +92,17 @@ Art. 5(5)
 
 Missions
 Missions générales
-1 Le Conseil d’Etat confie au département du développement économique (14) la mise en œuvre de l’ensemble
-des actions destinées à faire connaître et promouvoir l’économie genevoise à l’intérieur et à l’extérieur du
-canton, dans un secteur spécifique ou de manière générale, ainsi que celles visant à valoriser l’image de
-Genève sur le plan économique et touristique, pour ce dernier point, en concertation avec la Fondation Genève
-Tourisme & Congrès. Il tient compte des impératifs liés au développement durable. (9)
+1 Le Conseil d’Etat confie au département de l’économie et de l’emploi (15) la mise en œuvre de l’ensemble des
+actions destinées à faire connaître et promouvoir l’économie genevoise à l’intérieur et à l’extérieur du canton,
+dans un secteur spécifique ou de manière générale, ainsi que celles visant à valoriser l’image de Genève sur
+le plan économique et touristique, pour ce dernier point, en concertation avec la Fondation Genève Tourisme
+& Congrès. Il tient compte des impératifs liés au développement durable. (9)
 2 Ces missions générales sont notamment :
 a) de favoriser la création de nouvelles entreprises dans le canton;
 b) de faciliter le développement des entreprises qui y sont installées;
 c) d’inciter les entreprises extérieures à s'y implanter.
 Missions particulières
-3 Le département du développement économique (14) a notamment pour missions particulières :
+3 Le département de l’économie et de l’emploi(15) a notamment pour missions particulières :
 a) d'assurer la concertation avec les organismes publics et privés actifs dans le domaine de la promotion
 économique;
 b) de développer des actions de promotion de la place économique genevoise, notamment à l’étranger;
@@ -138,13 +138,13 @@ domaines du développement durable et de la recherche.
 les représentants des divers départements intéressés assistent aux séances avec voix consultative. Le conseil
 peut en sus se faire assister d’autres personnes en fonction des objets qu’il aborde. (8)
 Périodicité
-4 Le conseil se réunit au moins une fois par trimestre sur convocation et sous la présidence du conseiller d’Etat
-chargé du département du développement économique (14) ou du suppléant qu’il désigne. 5 membres peuvent
-en tout temps réclamer la réunion extraordinaire du conseil sur la base d’un ordre du jour qu’ils proposent. (8)
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
 
 rsGE I 1 36: Loi en faveur du développement de l’économie et de l’emploi (LDévEco)
+4 Le conseil se réunit au moins une fois par trimestre sur convocation et sous la présidence du conseiller d’Etat
 
+chargé du département de l’économie et de l’emploi(15) ou du suppléant qu’il désigne. 5 membres peuvent en
+tout temps réclamer la réunion extraordinaire du conseil sur la base d’un ordre du jour qu’ils proposent. (8)
 Art. 7
 Information
 1 Chaque année, le Conseil d’Etat fournit un rapport au Grand Conseil portant notamment sur les objets
@@ -210,12 +210,11 @@ Le Conseil d’Etat édicte les dispositions nécessaires à l’application de 
 Art. 17
 Entrée en vigueur
 Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi.
-Art. 18(5)
-
-Dispositions transitoires
-silgeneve, 3
+Source SILGENEVE PUBLIC, 3
 
 rsGE I 1 36: Loi en faveur du développement de l’économie et de l’emploi (LDévEco)
+
+Art. 18(5) Dispositions transitoires
 La participation financière à l'Office genevois de cautionnement mutuel pour commerçants et artisans (OGCM)
 est remplacée par une participation financière de montant identique, soit 1 500 000 francs, à la Coopérative
 romande de cautionnement – PME (CRC-PME).
@@ -248,6 +247,8 @@ a. : 4/3 (d. : 4/4-5 >> 4/3-4), chap. III, 8
 13. n.t. : rectification selon 7C/1, B 2 05 (5/1,
 5/3 phr. 1, 6/4)
 14. n.t. : rectification selon 7C/1, B 2 05 (5/1,
+5/3 phr. 1, 6/4)
+15. n.t. : rectification selon 7C/1, B 2 05 (5/1,
 5/3 phr. 1, 6/4)
 
 Date
@@ -300,4 +301,8 @@ vigueur
 
 18.02.2019
 
-silgeneve, 4
+31.08.2021
+
+31.08.2021
+
+Source SILGENEVE PUBLIC, 4
