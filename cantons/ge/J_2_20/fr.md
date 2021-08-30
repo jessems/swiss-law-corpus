@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "J 2 20"
 title: "Loi en matière de chômage"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/201587/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/220691/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31187"
 format: "pdf"
 ---
 
 rsGE J 2 20: Loi en matière de chômage (LMC)
 
-Texte en vigueur
-Dernières modifications au 14 mai 2019
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 31 août 2021
 
 Loi en matière de chômage
 (LMC)
@@ -55,8 +56,7 @@ dispositions fédérales sur l’assurance-chômage et de la présente loi.(12)
 2 Il détermine les tâches et le fonctionnement de ces organes.
 3 Il veille à l'application de la législation fédérale relative aux exigences professionnelles requises des personnes
 chargées du service de l'emploi, et peut fixer des exigences complémentaires. (12)
-Art. 4(12)
-Collaboration des communes
+Art. 4(12) Collaboration des communes
 L'autorité cantonale compétente peut requérir la collaboration des communes dans l'exécution de la présente
 loi.
 Art. 5
@@ -67,12 +67,10 @@ b) le lundi de Pâques;
 c) le lundi de Pentecôte;
 d) le Jeûne genevois;(a)
 e) le 31 décembre.
-Art. 6(18)
-Compétence du tribunal des prud’hommes
+Art. 6(18) Compétence du tribunal des prud’hommes
 Le tribunal des prud’hommes est compétent pour statuer sur l’action intentée à l’employeur par la caisse
 subrogée dans les droits de l’assuré en vertu de l’article 29 de la loi fédérale.
-
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE J 2 20: Loi en matière de chômage (LMC)
 
@@ -141,10 +139,10 @@ c) les conseils en matière d’orientation professionnelle délivrés en applic
 l’orientation scolaires et professionnelles, du 15 juin 2007;
 d) la reconnaissance et la validation des acquis, conformément au règlement d’application de la loi sur la
 formation continue des adultes, du 13 décembre 2000;
-e) la possibilité de suivre une formation qualifiante et certifiante, telle que définie à l’article 6F. (17)
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
 
 rsGE J 2 20: Loi en matière de chômage (LMC)
+e) la possibilité de suivre une formation qualifiante et certifiante, telle que définie à l’article 6F.(17)
 6 Lorsque la situation personnelle du chômeur le justifie, le stage de requalification peut être remplacé par une
 
 autre mesure d’activation vers l’emploi.(18)
@@ -206,17 +204,16 @@ Les prestations complémentaires cantonales de chômage sont :
 a) les prestations en cas d’incapacité passagère de travail, totale ou partielle;
 b) l’allocation de retour en emploi;(12)
 c) le stage de requalification;(18)
-d) les emplois de solidarité sur le marché complémentaire de l’emploi. (19)
+d) les emplois de solidarité sur le marché complémentaire de l’emploi.(19)
 
 Chapitre II
 
-Prestations en cas d’incapacité passagère, totale ou partielle de
-travail
+Prestations en cas d’incapacité passagère, totale ou partielle de travail
 
 Section 1
 
 Conditions et prestations
-silgeneve, 3
+Source SILGENEVE PUBLIC, 3
 
 rsGE J 2 20: Loi en matière de chômage (LMC)
 
@@ -262,7 +259,7 @@ un gain intermédiaire.
 
 Art. 10A(7) Calcul des cotisations
 1 La cotisation est calculée au début de l’assurance sous la forme d’un pourcentage, fixé par le Conseil d’Etat,
-applicable au montant de l’indemnité de chômage à laquelle l’assuré a normalement droit. (18)
+applicable au montant de l’indemnité de chômage à laquelle l’assuré a normalement droit.(18)
 2 Si l'assuré ne perçoit pas d'indemnité de chômage ou perçoit une indemnité partielle durant une certaine
 période, en raison, notamment, de jours de suspension ou de réalisation d'un gain intermédiaire, la cotisation
 est néanmoins calculée sur la base du montant de l'indemnité de chômage à laquelle l'assuré a normalement
@@ -280,7 +277,7 @@ Incapacité de travail
 1 Les prestations pour cause d’incapacité passagère de travail, totale ou partielle, ne peuvent être versées que
 si elles correspondent à une inaptitude au placement au sens de l’article 28 de la loi fédérale.
 
-silgeneve, 4
+Source SILGENEVE PUBLIC, 4
 
 rsGE J 2 20: Loi en matière de chômage (LMC)
 2 L'assuré n'a pas droit aux prestations s'il séjourne hors du lieu de son domicile, que ce soit en Suisse ou à
@@ -301,7 +298,7 @@ placement et après épuisement du droit aux indemnités journalières au sens d
 Le Conseil d’Etat règle les conséquences de l’inobservation des délais. Il règle également les délais et modalités
 d’information, notamment dans les cas où l’incapacité est la prolongation directe d’une incapacité indemnisée
 selon l’article 28 de la loi fédérale.
-2 Un délai d’attente est applicable lors de chaque demande de prestations.(22)
+2 Un délai d’attente est applicable lors de chaque demande de prestations. (22)
 3 Le Conseil d’Etat détermine la durée du délai d’attente qui ne peut excéder 5 jours.(22)
 Art. 14A(18) Collaboration à l’établissement des faits et certificat médical
 1 L’assuré qui fait valoir son droit aux prestations est tenu de fournir gratuitement tous les renseignements
@@ -337,7 +334,7 @@ Art. 18(7) Coordination des prestations
 1 Le Conseil d'Etat édicte les prescriptions nécessaires afin de coordonner les prestations versées par d'autres
 assurances sociales ou privées et d'éviter qu'un cumul de prestations ne conduise à une surindemnisation de
 l'assuré.
-silgeneve, 5
+Source SILGENEVE PUBLIC, 5
 
 rsGE J 2 20: Loi en matière de chômage (LMC)
 2 L'assuré est tenu de signaler à sa caisse toutes les prestations en espèces destinées à compenser la perte
@@ -363,7 +360,7 @@ Financement
 
 Art. 20
 Mode de perception
-1 La cotisation du chômeur est perçue par les caisses de chômage. (2)
+1 La cotisation du chômeur est perçue par les caisses de chômage.(2)
 2 Le montant de la cotisation des chômeurs est versé mensuellement à l’autorité compétente.
 Art. 21
 Couverture financière
@@ -406,7 +403,7 @@ connaissance des personnes concernées.(15)
 Art. 31(9) Conditions relatives au chômeur(22)
 1 Peuvent bénéficier d'une allocation de retour en emploi, les chômeurs domiciliés dans le canton de Genève
 au moment de l'ouverture du droit.
-silgeneve, 6
+Source SILGENEVE PUBLIC, 6
 
 rsGE J 2 20: Loi en matière de chômage (LMC)
 2 Les étrangers non visés par l'Accord sur la libre circulation des personnes ou la Convention AELE doivent
@@ -422,7 +419,7 @@ c) ne pas avoir subi, pendant le délai-cadre d’indemnisation fédérale, de s
 d) ne pas avoir fait l’objet d’une condamnation pénale ou administrative en raison d’une infraction réprimée
 aux articles 105, 106 et 107 de la loi fédérale et 47 et 48 de la présente loi durant les 2 dernières années;
 e) ne pas avoir occupé de poste chez l’employeur dans les 2 années précédant le dépôt de la demande
-d’allocation de retour en emploi, hormis les stages ou emplois de courte durée. (22)
+d’allocation de retour en emploi, hormis les stages ou emplois de courte durée.(22)
 5 L’allocation de retour en emploi est refusée lorsqu’il résulte des circonstances du cas d’espèce que la relation
 contractuelle est fictive ou lorsque l’employeur est soumis, par ses liens familiaux, à une obligation légale
 d’entretien envers le travailleur.(22)
@@ -465,7 +462,7 @@ Art. 35(22) Durée de la mesure
 a) 12 mois consécutifs pour les chômeurs de moins de 50 ans au moment du dépôt de la demande;
 b) 24 mois consécutifs pour les chômeurs de 50 ans et plus au moment du dépôt de la demande.
 2 Sont réservés les cas d’interruption de mesure sans faute de l’intéressé.
-silgeneve, 7
+Source SILGENEVE PUBLIC, 7
 
 rsGE J 2 20: Loi en matière de chômage (LMC)
 3 Le Conseil d’Etat fixe les critères applicables pour la détermination de la durée de la mesure en veillant à
@@ -524,10 +521,8 @@ une activité indépendante et qui se sont inscrites auprès de l’office canto
 4 Le présent chapitre ne consacre pas un droit pour le chômeur d’obtenir une telle prolongation ni une mesure
 déterminée.(18)
 Art. 40(18)
-Art. 41(18)
-
-Mesures considérées
-silgeneve, 8
+Art. 41(18) Mesures considérées
+Source SILGENEVE PUBLIC, 8
 
 rsGE J 2 20: Loi en matière de chômage (LMC)
 Le contenu du stage de requalification cantonal comprend les mêmes éléments que ceux du stage initié durant
@@ -591,7 +586,7 @@ Chapitre VA
 Emplois de solidarité sur le marché complémentaire de l'emploi
 
 Art. 45D(12) Principe
-silgeneve, 9
+Source SILGENEVE PUBLIC, 9
 
 rsGE J 2 20: Loi en matière de chômage (LMC)
 1 Afin de répondre à certains besoins spécifiques de la population,
@@ -599,7 +594,7 @@ rsGE J 2 20: Loi en matière de chômage (LMC)
 des emplois de solidarité sur le marché
 complémentaire de l’emploi sont institués.(19)
 2 Ils sont destinés aux personnes qui ont épuisé leurs droits à l’assurance-chômage sans que les mesures
-prévues dans la présente loi se soient avérées fructueuses.(19)
+prévues dans la présente loi se soient avérées fructueuses. (19)
 3
 
 (18)
@@ -623,12 +618,12 @@ c) ne pas avoir subi, pendant le délai-cadre d’indemnisation fédérale, de s
 d) ne pas avoir fait l’objet d’une condamnation pénale ou administrative en raison d’une infraction réprimée
 aux articles 105, 106 et 107 de la loi fédérale, ainsi que 47 et 48 de la présente loi.
 Art. 45F(18) Organisation
-1 Le département de la sécurité, de l’emploi et de la santé (24) (ci-après : département) organise la mise à
-disposition de ces emplois auprès d’institutions privées ou associatives, à but non lucratif, poursuivant des
-objectifs d’intérêt collectif et déployant des activités sur le marché complémentaire de l’emploi. Ces emplois
-peuvent également être mis en place au sein de collectivités publiques ou d’institutions de droit public pour
-autant qu’ils servent au développement de prestations nouvelles en faveur de la population et n’entrent pas
-dans le cadre de leurs activités ordinaires.(19)
+1 Le département de l’économie et de l’emploi(25) (ci-après : département) organise la mise à disposition de ces
+emplois auprès d’institutions privées ou associatives, à but non lucratif, poursuivant des objectifs d’intérêt
+collectif et déployant des activités sur le marché complémentaire de l’emploi. Ces emplois peuvent également
+être mis en place au sein de collectivités publiques ou d’institutions de droit public pour autant qu’ils servent au
+développement de prestations nouvelles en faveur de la population et n’entrent pas dans le cadre de leurs
+activités ordinaires.(19)
 2 Les projets retenus doivent répondre à un besoin social et dégager des moyens financiers propres qui
 permettent de couvrir tout ou partie de leurs coûts.(19)
 3 Dans le choix des activités retenues, le département veille à éviter toute concurrence avec les entreprises
@@ -663,7 +658,7 @@ Dispositions pénales et sanctions administratives et disciplinaires
 
 (12)
 
-silgeneve, 10
+Source SILGENEVE PUBLIC, 10
 
 rsGE J 2 20: Loi en matière de chômage (LMC)
 Art. 46(11) Infractions au droit fédéral
@@ -672,7 +667,7 @@ Art. 46(11) Infractions au droit fédéral
 Art. 47(11) Obtention indue de prestations
 1 Celui qui, par des déclarations inexactes ou incomplètes ou de toute autre manière, obtient ou tente d'obtenir
 illicitement des prestations complémentaires cantonales pour lui-même ou pour autrui, sera puni de l'amende,
-à moins d'encourir une peine plus sévère en vertu du code pénal suisse.
+à moins d'encourir une peine plus sévère en vertu du code pénal suisse, du 21 décembre 1937.
 2 Les articles 6 et 7 de la loi fédérale sur le droit pénal administratif, du 22 mars 1974, s'appliquent par analogie
 aux infractions commises dans la gestion d'une entreprise ou d'un établissement analogue.
 Art. 48(11) Autres infractions au droit cantonal
@@ -681,7 +676,7 @@ au plus.
 2 Les articles 6 et 7 de la loi fédérale sur le droit pénal administratif, du 22 mars 1974, s'appliquent par analogie
 aux infractions commises dans la gestion d'une entreprise ou d'un établissement analogue.
 3 L'autorité cantonale compétente prononce l'amende.
-4 L’article 357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique.(14)
+4 L’article 357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique. (14)
 Art. 48A(12) Suspension de prestations
 1 L’autorité compétente suspend le droit aux prestations du bénéficiaire du stage de requalification, notamment
 lorsqu’il est établi que celui-ci :(18)
@@ -726,8 +721,7 @@ Art. 50(3)
 
 Dispositions diverses
 Force exécutoire
-
-silgeneve, 11
+Source SILGENEVE PUBLIC, 11
 
 rsGE J 2 20: Loi en matière de chômage (LMC)
 Les décisions entrées en force sont assimilées à des jugements exécutoires au sens de l’article 80 de la loi
@@ -783,14 +777,14 @@ du droit en vigueur au moment de leur attribution.(12)
 Modifications du 11 mai 2012
 4 Les mesures cantonales octroyées avant l’entrée en vigueur de la loi 10821 du 11 mai 2012 modifiant la loi
 en matière de chômage, du 11 novembre 1983, continuent à être régies, jusqu’à leur échéance, par les
-dispositions du droit en vigueur au moment de leur attribution.(18)
+dispositions du droit en vigueur au moment de leur attribution. (18)
 
-silgeneve, 12
+Source SILGENEVE PUBLIC, 12
 
 rsGE J 2 20: Loi en matière de chômage (LMC)
 5 Dès l’entrée en vigueur de la loi 10821 du 11 mai 2012 modifiant la loi en matière de chômage, du 11 novembre
 
-1983, l’octroi de nouvelles mesures cantonales est régi exclusivement par le nouveau droit.(18)
+1983, l’octroi de nouvelles mesures cantonales est régi exclusivement par le nouveau droit. (18)
 Modifications du 18 septembre 2015
 6 Les conventions de collaboration relatives aux emplois de solidarité conclues avec les institutions partenaires
 avant l’entrée en vigueur de la loi 11541, du 18 septembre 2015, modifiant la loi en matière de chômage, du 11
@@ -801,7 +795,7 @@ Modifications du 1er juin 2017
 en matière de chômage, du 11 novembre 1983, continuent à être régies, jusqu’à leur échéance, par les
 dispositions du droit en vigueur au moment de leur attribution. (22)
 8 Dès l’entrée en vigueur de la loi 11804, du 1 er juin 2017, modifiant la loi en matière de chômage, du 11
-novembre 1983, l’octroi de nouvelles mesures cantonales est régi exclusivement par le nouveau droit. (22)
+novembre 1983, l’octroi de nouvelles mesures cantonales est régi exclusivement par le nouveau droit.(22)
 Art. 56(3) Clause abrogatoire
 1 La loi sur l’assurance-chômage, du 30 mai 1953, est abrogée.
 2 La loi accordant des allocations aux chômeurs, du 30 mai 1975, est abrogée.
@@ -890,7 +884,7 @@ vigueur
 27.01.2007
 01.02.2008
 
-silgeneve, 13
+Source SILGENEVE PUBLIC, 13
 
 rsGE J 2 20: Loi en matière de chômage (LMC)
 19/3, 32, 33, 34, 35/1, 35/2, 36/4, 37/2,
@@ -935,6 +929,8 @@ a. : 45A/1
 (45F/1)
 24. n.t. : rectification selon 7C/1, B 2 05
 (45F/1)
+25. n.t. : rectification selon 7C/1, B 2 05
+(45F/1)
 
 25.01.2008
 27.08.2009
@@ -974,4 +970,8 @@ a. : 45A/1
 
 14.05.2019
 
-silgeneve, 14
+31.08.2021
+
+31.08.2021
+
+Source SILGENEVE PUBLIC, 14
