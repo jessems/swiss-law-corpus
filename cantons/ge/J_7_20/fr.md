@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 7 20"
 title: "Loi sur la gestion des établissements pour personnes âgées"
 lang: "fr"
-version: "2021-03-27"
-source: "https://www.lexfind.ch/tolv/201659/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/208282/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30983"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 rsGE J 7 20: Loi sur la gestion des établissements pour personnes âgées (LGEPA)
 
 Texte en vigueur
-Dernières modifications au 27 mars 2021
+Dernières modifications au 31 août 2021
 
 Loi sur la gestion des
 établissements pour personnes
@@ -64,9 +64,9 @@ Définition
 conformément à la planification cantonale, des personnes qui sont, en principe, en âge de bénéficier des
 prestations selon la loi fédérale sur l'assurance-vieillesse et survivants, du 20 décembre 1946, et dont l'état de
 santé, physique ou mentale, exige des aides et des soins sans justifier un traitement hospitalier.
-2 Les établissements peuvent, moyennant une dérogation du département de la sécurité, de l'emploi et de la
-santé(7) (ci-après : département), accueillir des personnes plus jeunes, dont l'état de santé physique et psychique
-nécessite un encadrement médico-social.
+2 Les établissements peuvent, moyennant une dérogation du département de la sécurité, de la population et de
+la santé(9) (ci-après : département), accueillir des personnes plus jeunes, dont l'état de santé physique et
+psychique nécessite un encadrement médico-social.
 Art. 5
 Compétences cantonales
 1 Le Conseil d'Etat :
@@ -157,7 +157,7 @@ celle-ci devant la personne morale qui détient l'autorisation d'exploitation.
 Art. 14
 Médecin répondant
 1 Le médecin répondant de l’établissement doit être au bénéfice d’un droit de pratiquer dans le canton et
-posséder une formation en gérontologie et/ou en soins palliatifs et/ou une expérience équivalente. (6)
+posséder une formation en gérontologie et/ou en soins palliatifs et/ou une expérience équivalente.(6)
 2 Il est responsable de la bonne organisation des activités médicales et des soins. En particulier, il doit :
 a) organiser, en collaboration directe avec le directeur de l'établissement et l'infirmier-chef, le service médical,
 les mesures préventives et les soins, y compris les soins palliatifs;
@@ -447,7 +447,7 @@ Modifications du 18 mars 2016 – Affiliation à la CPEG
 8 L'abrogation de l'article 17, alinéa 3, de la présente loi n'a pas d'incidence pour les établissements qui, au
 moment de l'entrée en vigueur de cette modification, sont affiliés à la Caisse de prévoyance de l'Etat de Genève
 en raison de leur affiliation antérieure à l'une des caisses de prévoyance ayant fusionné en application de
-l'article 60 de la loi instituant la Caisse de prévoyance de l'Etat de Genève, du 14 septembre 2012.(4)
+l'article 60 de la loi instituant la Caisse de prévoyance de l'Etat de Genève, du 14 septembre 2012. (4)
 
 RSG
 J 7 20
@@ -467,6 +467,7 @@ Modifications :
 6. n.t. : 14/1
 7. n.t. : rectification selon 7C/1, B 2 05 (4/2)
 8. n. : chap. IIIA, 35A, 35B, 35C
+9. n.t. : rectification selon 7C/1, B 2 05 (4/2)
 
 Date
 d'adoption
@@ -489,6 +490,7 @@ vigueur
 21.09.2018
 14.05.2019
 28.01.2021
+31.08.2021
 
 23.03.2013
 15.05.2014
@@ -497,5 +499,6 @@ vigueur
 17.11.2018
 14.05.2019
 27.03.2021
+31.08.2021
 
 silgeneve, 7
