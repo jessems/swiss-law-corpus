@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 6 05"
 title: "Loi sur l’administration des communes"
 lang: "fr"
-version: "2021-03-27"
-source: "https://www.lexfind.ch/tolv/201146/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/208444/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31471"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 rsGE B 6 05: Loi sur l’administration des communes (LAC)
 
 Texte en vigueur
-Dernières modifications au 27 mars 2021
+Dernières modifications au 31 août 2021
 
 Loi sur l’administration des
 communes
@@ -733,7 +733,7 @@ Art. 49
 Compétences de police
 Le conseil administratif, le maire ou les adjoints sont chargés, sous la surveillance du Conseil d’Etat, des
 services de police municipale et rurale ainsi que de l’exécution des mesures de police administratives prises
-par le Conseil d’Etat ou le département de la sécurité, de l’emploi et de la santé (58).
+par le Conseil d’Etat ou le département de la sécurité, de la population et de la santé (63).
 Art. 50
 Représentation
 1 Le conseil administratif ou le maire représente la commune envers les tiers.
@@ -1816,6 +1816,7 @@ titre V >> chap. III-IV du titre V), 94, 95,
 60. n.t. : 9
 61. n. : 60A
 62. n.t. : 131/1
+63. n.t. : rectification selon 7C/1, B 2 05 (49)
 
 27.11.2015
 
@@ -1854,10 +1855,12 @@ titre V >> chap. III-IV du titre V), 94, 95,
 26.06.2020
 30.10.2020
 29.01.2021
+31.08.2021
 
 01.01.2020
 01.06.2020
 01.01.2021
 27.03.2021
+31.08.2021
 
 silgeneve, 25
