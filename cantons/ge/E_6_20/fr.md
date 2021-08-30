@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "E 6 20"
 title: "Loi réglementant la profession d’agent d’affaires"
 lang: "fr"
-version: "2019-05-14"
-source: "https://www.lexfind.ch/tolv/201391/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/218498/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31193"
 format: "pdf"
 ---
 
 rsGE E 6 20: Loi réglementant la profession d’agent d’affaires (LPAA)
 
-Texte en vigueur
-Dernières modifications au 14 mai 2019
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 31 août 2021
 
 Loi réglementant la profession
 d’agent d’affaires
@@ -29,7 +30,8 @@ Art. 1(7)
 Sont seuls admis en qualité de mandataires des parties auprès des offices cantonaux des poursuites et des
 faillites(13) de Genève :
 a) les avocats et les avocats-stagiaires rattachés au barreau de Genève ou à celui d’un autre canton;
-b) les notaires nommés par le département de la sécurité, de l’emploi et de la santé(13) (ci-après : département);
+b) les notaires nommés par le département de la sécurité, de la population et de la santé (14) (ci-après :
+département);
 c) les huissiers judiciaires nommés par le Conseil d’Etat;
 d) les agents d'affaires autorisés par le département à exercer cette profession à Genève;
 e) les mandataires autorisés par le département en application de l'article 27, alinéa 2, de la loi fédérale sur
@@ -60,11 +62,12 @@ g) n’être sous le coup d’aucun acte de défaut de biens délivré ensuite d
 infructueuses.
 Art. 5(7)
 Les autorisations du département sont strictement personnelles et non transmissibles.
-Art. 6(6)
-Celui qui, sans droit, prend le titre d’agent d’affaires ou exerce cette profession sera puni de l'amende.
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE E 6 20: Loi réglementant la profession d’agent d’affaires (LPAA)
+
+Art. 6(6)
+Celui qui, sans droit, prend le titre d’agent d’affaires ou exerce cette profession sera puni de l'amende.
 Art. 7(7)
 Les agents d'affaires sont soumis à la surveillance du département. Ce dernier peut notamment retirer
 l'autorisation de pratiquer à ceux qui ne remplissent plus les conditions prévues par la présente loi ou les
@@ -102,6 +105,7 @@ Modifications :
 12. n.t. : rectification selon 7C/1, B 2 05 (1/b)
 13. n.t. : rectification selon 7C/1, B 2 05
 (1 phr. 1, 1/b, 3, 3A/a)
+14. n.t. : rectification selon 7C/1, B 2 05 (1/b)
 
 Date
 d'adoption
@@ -143,4 +147,8 @@ vigueur
 04.09.2018
 14.05.2019
 
-silgeneve, 2
+31.08.2021
+
+31.08.2021
+
+Source SILGENEVE PUBLIC, 2
