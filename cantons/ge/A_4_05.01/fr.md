@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "A 4 05.01"
 title: "Règlement d’application de la loi sur la nationalité genevoise"
 lang: "fr"
-version: "2019-09-03"
-source: "https://www.lexfind.ch/tolv/201070/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/232848/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31177"
 format: "pdf"
 ---
 
 rsGE A 4 05.01: Règlement d’application de la loi sur la nationalité genevoise (RNat)
 
-Texte en vigueur
-Dernières modifications au 3 septembre 2019
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 31 août 2021
 
 Règlement d’application de la loi
 sur la nationalité genevoise
@@ -32,13 +33,12 @@ Chapitre I
 Autorités compétentes
 
 Art. 1(9)
-Département de la sécurité, de l’emploi et de la santé(28)
-1 Le département de la sécurité, de l’emploi et de la santé(28) (ci-après : département) est chargé de l'application
-de la loi sur la nationalité genevoise, du 13 mars 1992 (ci-après : la loi).(24)
+Département de la sécurité, de la population et de la santé(30)
+1 Le département de la sécurité, de la population et de la santé (30) (ci-après : département) est chargé de
+l'application de la loi sur la nationalité genevoise, du 13 mars 1992 (ci-après : la loi).(24)
 2 Le département délègue cette tâche au service Suisses (secteur naturalisations) (29) sous réserve des
 attributions conférées au service état civil et légalisations (22).
-Art. 2(24)
-Office cantonal de la population et des migrations
+Art. 2(24) Office cantonal de la population et des migrations
 Le service Suisses est l’autorité compétente pour :
 a) déterminer la nationalité genevoise d'une personne;
 b) tenir le registre des citoyens genevois;
@@ -75,11 +75,11 @@ b) (14)
 c) une photographie.
 2 La procédure est engagée si :
 a) la durée de séjour répond aux normes cantonales;
-b) tous les documents requis sont présentés.
-3 Le Conseil d'Etat statue par arrêté.(9)
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE A 4 05.01: Règlement d’application de la loi sur la nationalité genevoise (RNat)
+b) tous les documents requis sont présentés.
+3 Le Conseil d'Etat statue par arrêté.(9)
 
 Art. 6(7)
 Emoluments
@@ -140,11 +140,11 @@ Le département perçoit, au moment du dépôt de la requête, un émolument de 
 a) 300 francs pour l'étranger mineur de 11 à 17 ans (procédure allégée);
 b) 850 francs pour l'étranger majeur de moins de 25 ans (procédure allégée);
 c) 1 250 francs pour l'étranger de plus de 25 ans (procédure individuelle);
-d) 1 360 francs pour les couples, dont l'un des deux membres a moins de 25 ans (procédure pour couple);
-e) 2 000 francs pour les couples de plus de 25 ans (procédure pour couple);
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
 
 rsGE A 4 05.01: Règlement d’application de la loi sur la nationalité genevoise (RNat)
+d) 1 360 francs pour les couples, dont l'un des deux membres a moins de 25 ans (procédure pour couple);
+e) 2 000 francs pour les couples de plus de 25 ans (procédure pour couple);
 f) 300 francs par enfant compris dans les différents types de procédure.
 Art. 13
 Procédure
@@ -199,13 +199,14 @@ Examen par le Conseil d’Etat
 1 Le Conseil d’Etat examine les requêtes en naturalisation suisse et genevoise qui lui sont soumises par le
 département.
 2 Le Conseil d’Etat statue par arrêté.(7)
+Source SILGENEVE PUBLIC, 3
+
+rsGE A 4 05.01: Règlement d’application de la loi sur la nationalité genevoise (RNat)
 
 Section 3
 
 Réintégration
-silgeneve, 3
 
-rsGE A 4 05.01: Règlement d’application de la loi sur la nationalité genevoise (RNat)
 Art. 22
 Procédure et autorités compétentes
 1 Le Confédéré présente sa requête en réintégration dans la nationalité genevoise, dans les cas prévus à
@@ -283,12 +284,12 @@ diplomatique ou consulaire de la Confédération suisse, accompagnée d’actes 
 de la preuve de sa nationalité étrangère acquise ou assurée, d’un certificat de domicile pour lui et sa famille et,
 le cas échéant, d’une déclaration de sa femme et de ses enfants mineurs âgés de plus de 16 ans demandant
 à être compris dans l’acte de libération.
-Art. 29
-
-Examen par le Conseil d’Etat
-silgeneve, 4
+Source SILGENEVE PUBLIC, 4
 
 rsGE A 4 05.01: Règlement d’application de la loi sur la nationalité genevoise (RNat)
+
+Art. 29
+Examen par le Conseil d’Etat
 Le Conseil d’Etat examine la requête et statue par arrêté.
 Art. 30
 Emoluments
@@ -316,6 +317,8 @@ Chapitre V
 
 Dispositions communes
 
+Art. 33
+
 Communication des cas d’acquisition et de perte de la nationalité genevoise par décision de
 l’autorité
 Le département communique les cas d’acquisition et de perte de la nationalité genevoise par décision de
@@ -324,7 +327,6 @@ a) au service état civil et légalisations;(24)
 b) à l’office cantonal de la population et des migrations;(24)
 c) au Secrétariat d’Etat aux migrations;(24)
 d) au service Suisses (secteur passeports).(24)
-Art. 33
 
 Chapitre VI
 
@@ -358,12 +360,10 @@ Modifications :
 1 (note), 1/1b, 3 (note), 3 phr. 1)
 3. n.t. : 13/2
 4. n.t. : 19, annexe
-5. n.t. : 6, 12, 17-18
-6. n.t. : 12; a. : 19-20, Annexe (art. 19)
+5. n.t. : 6, 12, 17, 18
+6. n.t. : 12; a. : 19, 20, Annexe (art. 19)
 7. n.t. : 6, 21/2
 8. n.t. : 5/1 phr. 1, 11/1 phr.1
-9. n. : 33/e;
-n.t. : 1, 2, 3, 5 (note), 5/3, 12/1a, 12/1b,
 
 Date
 d'adoption
@@ -387,7 +387,6 @@ vigueur
 11.10.2000
 31.01.2001
 01.11.2006
-13.12.2006
 
 17.04.1997
 02.07.1998
@@ -395,10 +394,11 @@ vigueur
 28.10.2000
 08.02.2001
 01.01.2007
-01.01.2007
-silgeneve, 5
+Source SILGENEVE PUBLIC, 5
 
 rsGE A 4 05.01: Règlement d’application de la loi sur la nationalité genevoise (RNat)
+9. n. : 33/e;
+n.t. : 1, 2, 3, 5 (note), 5/3, 12/1a, 12/1b,
 33/d;
 a. : 7, 8, 9
 10. n.t. : 12
@@ -434,6 +434,12 @@ a. : 33/a (d. : 33/b-e >> 33/a-d)
 28. n.t. : rectification selon 7C/1, B 2 05
 (1 (note), 1/1)
 29. n.t. : rectification selon 7C/1, B 2 05 (1/2)
+30. n.t. : rectification selon 7C/1, B 2 05
+(1 (note), 1/1)
+
+13.12.2006
+
+01.01.2007
 
 17.12.2007
 04.02.2009
@@ -494,7 +500,9 @@ a. : 33/a (d. : 33/b-e >> 33/a-d)
 14.05.2019
 
 03.09.2019
+31.08.2021
 
 03.09.2019
+31.08.2021
 
-silgeneve, 6
+Source SILGENEVE PUBLIC, 6
