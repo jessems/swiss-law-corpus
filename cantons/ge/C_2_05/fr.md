@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "C 2 05"
 title: "Loi sur la formation professionnelle"
 lang: "fr"
-version: "2019-05-14"
-source: "https://www.lexfind.ch/tolv/201221/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/218334/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31507"
 format: "pdf"
 ---
 
 rsGE C 2 05: Loi sur la formation professionnelle (LFP)
 
-Texte en vigueur
-Dernières modifications au 14 mai 2019
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 31 août 2021
 
 Loi sur la formation
 professionnelle
@@ -68,12 +69,12 @@ intellectuelles ainsi que professionnelles.
 a) offrir à tous les jeunes ainsi qu’aux adultes la possibilité de se former et d’accéder à une qualification
 professionnelle certifiée;
 b) promouvoir et valoriser la formation professionnelle;
+Source SILGENEVE PUBLIC, 1
+
+rsGE C 2 05: Loi sur la formation professionnelle (LFP)
 c) adapter la formation professionnelle à l’évolution sociale, économique et technologique afin de prendre
 notamment en considération la prospérité économique, la compétitivité des entreprises et
 l'épanouissement des travailleurs et travailleuses ainsi que l'accès à l'emploi des individus;
-silgeneve, 1
-
-rsGE C 2 05: Loi sur la formation professionnelle (LFP)
 d) développer les procédures de reconnaissance et de validation des acquis en vue de faciliter l’accès à la
 formation professionnelle ainsi qu’au monde du travail;
 e) faciliter la perméabilité entre les différentes filières du système de formation;
@@ -134,19 +135,17 @@ formation professionnelle initiale.
 Titre III
 
 Formation professionnelle initiale
+Source SILGENEVE PUBLIC, 2
+
+rsGE C 2 05: Loi sur la formation professionnelle (LFP)
 
 Chapitre I
 
 Dispositions générales
 
 Art. 10
-
 Contenus et lieux de formation
-silgeneve, 2
-
-rsGE C 2 05: Loi sur la formation professionnelle (LFP)
 1 La formation professionnelle initiale comprend :
-
 a) une formation à la pratique professionnelle (ci-après : pratique professionnelle);
 b) une formation scolaire composée d’une partie de culture générale et d’une partie spécifique à la profession
 (ci-après : formation scolaire);
@@ -203,15 +202,14 @@ formation et porter sur toute la durée de celle-ci.
 2 Un contrat d’apprentissage peut être conclu pour une partie seulement de la durée de la formation :
 a) lorsque celle-ci s’accomplit successivement dans plusieurs entreprises formatrices qui ne font pas partie
 d’un réseau d’entreprises formatrices (au sens de l’article 12 de la présente loi). L’ensemble des contrats
+Source SILGENEVE PUBLIC, 3
+
+rsGE C 2 05: Loi sur la formation professionnelle (LFP)
 d’apprentissage qui régissent ladite formation doivent être conclus au début de la formation et couvrir la
 durée complète de la formation;
 b) lorsque la formation dans une entreprise formatrice débute par une période prolongée d’enseignement
 (tronc commun) dans une école de métiers (plein temps).
-silgeneve, 3
-
-rsGE C 2 05: Loi sur la formation professionnelle (LFP)
 3 Sont tenues de conclure un contrat d’apprentissage avec une personne en formation les prestataires de
-
 formation suivants :
 a) une entreprise formatrice;
 b) une entreprise formatrice principale d’un réseau d’entreprises;
@@ -264,18 +262,18 @@ Résiliation du contrat d’apprentissage
 Conformément à l’article 346, alinéa 2, du code des obligations, les parties au contrat d’apprentissage ont la
 faculté de le résilier immédiatement pour justes motifs.
 Art. 21
+
 Attestation cantonale
+
+Source SILGENEVE PUBLIC, 4
+
+rsGE C 2 05: Loi sur la formation professionnelle (LFP)
 Le département peut mettre en place, à titre exceptionnel, des procédures de certification cantonale afin de
 reconnaître les connaissances et les compétences acquises dans le cadre d’une filière de formation ou d’une
 expérience professionnelle.
 Art. 22
-
 Responsables de la formation professionnelle
-silgeneve, 4
-
-rsGE C 2 05: Loi sur la formation professionnelle (LFP)
 1 L’office veille à ce que les formateurs ou les formatrices à la pratique professionnelle en entreprise formatrice
-
 remplissent les exigences de formation conformément aux prescriptions fédérales et à l’article 52 de la présente
 loi.
 2 Le département veille à ce que les enseignants ou les enseignantes et les formateurs ou les formatrices des
@@ -332,16 +330,15 @@ candidates visées aux lettres a à c de l’alinéa 1 du présent article poss�
 d’article. Le cas échéant, il propose les mesures propres à leur faciliter la préparation de l’examen.
 4 Demeure réservée la possibilité de recours à la procédure de reconnaissance et de validation des acquis au
 sens de l'article 40 de la présente loi.
+Source SILGENEVE PUBLIC, 5
+
+rsGE C 2 05: Loi sur la formation professionnelle (LFP)
 Art. 27
 Attestation fédérale de formation
 1 La personne candidate ayant réussi l’examen final ou une procédure de qualification équivalente au sens de
 l’article 40 de la présente loi reçoit l’attestation fédérale de formation, munie du sceau officiel et signée par la
 conseillère ou le conseiller d’Etat chargé du département.
-silgeneve, 5
-
-rsGE C 2 05: Loi sur la formation professionnelle (LFP)
 2 L’office tient le rôle des attestations délivrées. Les noms des personnes ayant obtenu cette attestation ainsi
-
 que les noms des prestataires de la formation sont publiés.
 Art. 28
 Encadrement individuel spécialisé
@@ -405,12 +402,13 @@ Certificat fédéral de capacité
 le conseiller d’Etat chargé du département.
 2 L’office tient le rôle des certificats délivrés. Les noms des personnes ayant réussi leur examen final ainsi que
 les noms des prestataires de la formation sont publiés.
+Source SILGENEVE PUBLIC, 6
+
+rsGE C 2 05: Loi sur la formation professionnelle (LFP)
+
 Art. 34
 Admission aux examens
 1 Sont admises à l’examen final :
-silgeneve, 6
-
-rsGE C 2 05: Loi sur la formation professionnelle (LFP)
 a) les personnes ayant suivi une formation dispensée dans une entreprise formatrice au sens de l’article 10,
 alinéa 2, lettre a, de la présente loi;
 b) les personnes ayant suivi une formation dispensée dans une école de métiers au sens de l’article 10,
@@ -472,19 +470,18 @@ exigences minimales définies dans l’ordonnance fédérale y relative.
 de qualifications professionnelles et de formation pédagogique. Il précise au besoin ces exigences.
 
 Titre V
+Art. 39
 
 Examens et procédures de qualification équivalentes
-
-Art. 39
 Principe général
-1 Les qualifications professionnelles sont attestées par un examen global final, par une combinaison d’examens
-partiels ou par des procédures équivalentes permettant de vérifier les qualifications acquises en dehors des
-filières de formation réglementées.
-silgeneve, 7
+Source SILGENEVE PUBLIC, 7
 
 rsGE C 2 05: Loi sur la formation professionnelle (LFP)
-2 Les procédures de qualification sont définies dans les ordonnances fédérales sur la formation professionnelle
+1 Les qualifications professionnelles sont attestées par un examen global final, par une combinaison d’examens
 
+partiels ou par des procédures équivalentes permettant de vérifier les qualifications acquises en dehors des
+filières de formation réglementées.
+2 Les procédures de qualification sont définies dans les ordonnances fédérales sur la formation professionnelle
 y relatives.
 Art. 40
 Reconnaissance et validation des acquis
@@ -541,11 +538,11 @@ commission de formation professionnelle conformément à l’article 79, lettre 
 experts et expertes des branches générales, la désignation s’effectue sur la base des propositions des
 établissements publics d’enseignement professionnel.
 2 Les experts et expertes sont choisis parmi :
-a) les professionnels des branches considérées qui détiennent au moins un certificat fédéral de capacité dans
-le domaine de formation concerné ou possèdent une qualification jugée équivalente;
-silgeneve, 8
+Source SILGENEVE PUBLIC, 8
 
 rsGE C 2 05: Loi sur la formation professionnelle (LFP)
+a) les professionnels des branches considérées qui détiennent au moins un certificat fédéral de capacité dans
+le domaine de formation concerné ou possèdent une qualification jugée équivalente;
 b) les enseignants et enseignantes des établissements publics d’enseignement professionnel dans les
 domaines concernés.
 3 Les experts et expertes doivent remplir les conditions posées à l'article 81, alinéa 1, de la présente loi.
@@ -603,16 +600,18 @@ b) disposent du personnel qualifié et de l’infrastructure adéquate pour gara
 2 L’office peut avoir recours à des spécialistes de la pratique professionnelle ou à des associations
 professionnelles pour exercer cette surveillance.
 Art. 53
+
 Relations avec les instances officielles
-1 Dans l’intérêt de la formation professionnelle, les entreprises formatrices collaborent avec l’office, les
-établissements publics d’enseignement professionnel et les membres des commissions de formation
-professionnelle.
-silgeneve, 9
+Source SILGENEVE PUBLIC, 9
 
 rsGE C 2 05: Loi sur la formation professionnelle (LFP)
+1 Dans
+
+l’intérêt de la formation professionnelle, les entreprises formatrices collaborent avec l’office, les
+établissements publics d’enseignement professionnel et les membres des commissions de formation
+professionnelle.
 2 L’entreprise formatrice informe l’office de tout fait de nature à compromettre la formation.
 3 L’entreprise formatrice facilite l’accomplissement des tâches des membres des commissions de formation
-
 professionnelle conformément à l’article 79 de la présente loi.
 Art. 54
 Cours pour formateurs et formatrices à la pratique professionnelle
@@ -680,11 +679,11 @@ professionnelle et de la formation continue des travailleurs et des travailleuse
 juridique, la fondation est placée sous le contrôle du Conseil d'Etat. (5)
 2 La fondation(5) participe financièrement aux actions visées à l’alinéa 1 qu’entreprennent :
 a) paritairement les associations professionnelles;
-b) les associations professionnelles qui font un effort particulier pour améliorer la formation professionnelle
-et faciliter la formation continue;
-silgeneve, 10
+Source SILGENEVE PUBLIC, 10
 
 rsGE C 2 05: Loi sur la formation professionnelle (LFP)
+b) les associations professionnelles qui font un effort particulier pour améliorer la formation professionnelle
+et faciliter la formation continue;
 c) l’Etat, les collectivités publiques qui en dépendent et les établissements de droit public en faveur de leur
 personnel;
 d) les entreprises privées à titre individuel, dont le secteur d’activité n’est pas couvert par une ou plusieurs
@@ -708,7 +707,7 @@ h) actions de promotion pour la formation professionnelle et continue;
 i) mesures incitatives visant à une qualification professionnelle.
 5 Aucune participation financière ne peut être octroyée en faveur d'un bénéficiaire qui fait l'objet, en vertu de
 l'article 13 de la loi fédérale concernant des mesures en matière de lutte contre le travail au noir, du 17 juin
-2005, d'une sanction en force prononcée par le département de la sécurité, de l'emploi et de la santé (20).
+2005, d'une sanction en force prononcée par le département de l’économie et de l'emploi (21).
 Art. 61
 Ressources de la fondation(5)
 1 Les ressources de la fondation(5) sont constituées par :
@@ -743,14 +742,12 @@ employeur ou une employeuse visé à l’article 62 au mois de décembre de l’
 cotisation par le Conseil d’Etat.
 3 Les modalités nécessaires pour la détermination de l’effectif des salariés et des salariées occupés par les
 employeurs ou les employeuses astreints au paiement de la cotisation sont fixées par le règlement.
-Art. 64
-
-Organes chargés de la perception
-silgeneve, 11
+Source SILGENEVE PUBLIC, 11
 
 rsGE C 2 05: Loi sur la formation professionnelle (LFP)
+Art. 64
+Organes chargés de la perception
 1 La cotisation est perçue par les caisses d’allocations familiales regroupant les employeurs et employeuses
-
 visés à l’article 62.
 2 Le règlement fixe les modalités de la perception et du transfert des montants prélevés à la direction de la
 fondation(5).
@@ -807,13 +804,13 @@ Art. 71A(15) Approbation des statuts
 1er septembre 2013, sont approuvés et remplacent les statuts adoptés par les membres du conseil de fondation
 le 7 octobre 2008.
 2 Le Conseil d’Etat a la compétence d’approuver les modifications ultérieures des statuts de la fondation.
+Source SILGENEVE PUBLIC, 12
+
+rsGE C 2 05: Loi sur la formation professionnelle (LFP)
 
 Titre VIII
 
 Autorités administratives et consultatives
-silgeneve, 12
-
-rsGE C 2 05: Loi sur la formation professionnelle (LFP)
 
 Art. 72
 Département
@@ -874,11 +871,11 @@ Art. 76
 Attributions du conseil interprofessionnel pour la formation
 1 Le conseil interprofessionnel pour la formation a notamment pour attributions :
 a) d’étudier les problèmes généraux découlant des lois et de faire toutes propositions utiles;
-b) de donner son avis lors de l’élaboration des règlements d’exécution relatifs à l’orientation, à la formation
-professionnelle ainsi qu’à la formation continue des adultes;
-silgeneve, 13
+Source SILGENEVE PUBLIC, 13
 
 rsGE C 2 05: Loi sur la formation professionnelle (LFP)
+b) de donner son avis lors de l’élaboration des règlements d’exécution relatifs à l’orientation, à la formation
+professionnelle ainsi qu’à la formation continue des adultes;
 c) de donner son avis lorsqu’il est consulté;
 d) d’analyser l’évolution économique, technique et sociale sous l’angle de l’orientation, de la formation
 professionnelle ainsi que de la formation continue des adultes;
@@ -937,14 +934,13 @@ Membres des commissions de formation professionnelle
 conditions posées par la loi sur les commissions officielles, du 18 septembre 2009, et en outre présenter toute
 garantie de moralité.(9)
 2 L’office prend toutes les mesures nécessaires pour assurer la formation des membres des commissions. (9)
-Art. 82
-
-Commission de validation des acquis
-silgeneve, 14
+Source SILGENEVE PUBLIC, 14
 
 rsGE C 2 05: Loi sur la formation professionnelle (LFP)
-1 Selon les besoins, l’office constitue pour chaque domaine de formation une commission de validation des
 
+Art. 82
+Commission de validation des acquis
+1 Selon les besoins, l’office constitue pour chaque domaine de formation une commission de validation des
 acquis dont la composition est la suivante :
 a) des personnes représentant à part égale les organisations du monde du travail représentatives du domaine
 de formation concerné;
@@ -1010,14 +1006,14 @@ Compétence disciplinaire
 Demeure réservée la compétence disciplinaire des autorités scolaires et des autorités préposées aux examens.
 
 Chapitre III
-Art. 88
 
 Dispositions finales et transitoires
-
-Règlements d’exécution
-silgeneve, 15
+Source SILGENEVE PUBLIC, 15
 
 rsGE C 2 05: Loi sur la formation professionnelle (LFP)
+
+Art. 88
+Règlements d’exécution
 Le Conseil d’Etat édicte les règlements d’exécution de la présente loi.
 Art. 89
 Clause abrogatoire
@@ -1067,6 +1063,8 @@ a. : 81/2, 81/3, 81/5 (d. : 81/4 >> 81/2)
 19. n.t. : rectification selon 7C/1, B 2 05 (4/1,
 60/5)
 20. n.t. : rectification selon 7C/1, B 2 05
+(60/5)
+21. n.t. : rectification selon 7C/1, B 2 05
 (60/5)
 
 Date
@@ -1131,4 +1129,8 @@ vigueur
 
 14.05.2019
 
-silgeneve, 16
+31.08.2021
+
+31.08.2021
+
+Source SILGENEVE PUBLIC, 16
