@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "K 3 07"
 title: "Loi sur le réseau communautaire d'informatique médicale (e-Toile)"
 lang: "fr"
-version: "2019-05-14"
-source: "https://www.lexfind.ch/tolv/201724/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/218813/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31813"
 format: "pdf"
 ---
 
 rsGE K 3 07: Loi sur le réseau communautaire d'informatique médicale (e-Toile) (LRCIM)
 
-Texte en vigueur
-Dernières modifications au 14 mai 2019
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 31 août 2021
 
 Loi sur le réseau communautaire
 d'informatique médicale (e-Toile)
@@ -67,14 +68,14 @@ Communauté
 8 On entend par communauté l'ensemble des prestataires de soins tels que définis à l'alinéa 6 précité et le
 canton de Genève.(4)
 Episode de soins
-9 On entend par épisode de soins la période durant laquelle il existe une relation thérapeutique continue entre
-un prestataire de soins et un patient.
-Exploitant du réseau
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE K 3 07: Loi sur le réseau communautaire d'informatique médicale (e-Toile) (LRCIM)
-10 On entend par exploitant du réseau la personne physique ou morale qui gère et est responsable de la
+9 On entend par épisode de soins la période durant laquelle il existe une relation thérapeutique continue entre
 
+un prestataire de soins et un patient.
+Exploitant du réseau
+10 On entend par exploitant du réseau la personne physique ou morale qui gère et est responsable de la
 fourniture et du bon fonctionnement du réseau.(4)
 Art. 3
 Champ d’application personnel
@@ -130,13 +131,14 @@ réseau.(4)
 ou s'il n'est pas possible de s'adresser au prestataire de soins concerné, la commission de surveillance des
 professions de la santé et des droits des patients est compétente.(4)
 3 Toute modification est consignée, en précisant son auteur et la date de son intervention.
+Source SILGENEVE PUBLIC, 2
+
+rsGE K 3 07: Loi sur le réseau communautaire d'informatique médicale (e-Toile) (LRCIM)
 4 Pour autant qu'un intérêt prépondérant le justifie, tout intéressé peut requérir de consulter une donnée rectifiée
+
 ou bloquée ou de la rendre accessible dans la mesure nécessaire. La commission chargée de statuer sur les
 demandes de levée du secret professionnel, de l'article 12 de la loi sur la santé, du 7 avril 2006, est compétente
 pour se prononcer sur la demande de levée du secret professionnel du prestataire de soins requis.
-silgeneve, 2
-
-rsGE K 3 07: Loi sur le réseau communautaire d'informatique médicale (e-Toile) (LRCIM)
 
 Chapitre II
 
@@ -195,6 +197,9 @@ Clé d’accès du patient(4)
 3 En cas de sortie du réseau ou de décès, la clé d'accès du patient est désactivée par l'exploitant du réseau. (4)
 4 Le prestataire de soins ayant adhéré au réseau doit informer l'exploitant aussitôt qu'il a connaissance du décès
 d'un patient.(4)
+Source SILGENEVE PUBLIC, 3
+
+rsGE K 3 07: Loi sur le réseau communautaire d'informatique médicale (e-Toile) (LRCIM)
 
 Chapitre III
 
@@ -203,11 +208,8 @@ Accès aux données et transmission
 Art. 16
 Catégories de données
 1 Les données concernant le patient sont réparties dans les catégories ci-dessous.
-silgeneve, 3
-
-rsGE K 3 07: Loi sur le réseau communautaire d'informatique médicale (e-Toile) (LRCIM)
 Données administratives
-nom, prénom, adresse et date de naissance du patient, le nom de la caisse-maladie et d’autres
+2 Les nom, prénom, adresse et date de naissance du patient, le nom de la caisse-maladie et d’autres
 assurances maladie ou accidents, l’étendue de la couverture d’assurance.
 Données utilitaires
 3 A sa demande expresse et dans les limites définies par le patient, les directives anticipées, les décisions
@@ -224,8 +226,6 @@ sa propre appréciation ou après avoir pris conseil auprès du médecin de conf
 Données secrètes
 6 Le patient peut demander au prestataire de soins, indépendant par rapport à une équipe de soins, de faire le
 nécessaire afin que ses données médicales ne soient pas accessibles sur le réseau.
-2 Les
-
 Art. 17
 
 Accès aux données
@@ -260,15 +260,17 @@ En cas de cessation d'activité
 13 Il n'y a pas de transfert automatique des droits d'accès en cas de cessation d'activité par le médecin de
 confiance ou tout autre prestataire de soins.(4)
 En cas d'urgence
+
+Source SILGENEVE PUBLIC, 4
+
+rsGE K 3 07: Loi sur le réseau communautaire d'informatique médicale (e-Toile) (LRCIM)
 14 Tout médecin rattaché au réseau, directement ou par le biais d’un établissement de soins, est habilité, avec
+
 sa seule clé d’accès, à consulter les données médicales d’un patient dont la vie ou la santé est menacée d’un
 danger imminent.(4)
 15 Toute consultation de données médicales effectuée dans ces circonstances est signalée automatiquement
 au médecin de confiance du patient qui en contrôle le bien-fondé et tient à disposition du patient le journal
 d’accès à ses données.(4)
-silgeneve, 4
-
-rsGE K 3 07: Loi sur le réseau communautaire d'informatique médicale (e-Toile) (LRCIM)
 
 Chapitre IV
 
@@ -325,20 +327,20 @@ Phase pilote et évaluation
 1 Le réseau communautaire d’informatique médicale fait l’objet d’une phase pilote, conforme à l’article 42a de
 la loi fédérale sur l’assurance-maladie, du 18 mars 1994, et à l’article 16 de l’ordonnance fédérale sur la carte
 d’assuré pour l’assurance obligatoire des soins, du 14 février 2007.
-2 La phase pilote fait l’objet d’un contrat conclu entre le département de la sécurité, de l'emploi et de la santé (5)
-et des partenaires privés. Participent à l’essai pilote des prestataires de soins et des patients volontaires, ainsi
-que les Hôpitaux universitaires de Genève.
+2 La phase pilote fait l’objet d’un contrat conclu entre le département de la sécurité, de la population et de la
+santé(6) et des partenaires privés. Participent à l’essai pilote des prestataires de soins et des patients volontaires,
+ainsi que les Hôpitaux universitaires de Genève.
+Source SILGENEVE PUBLIC, 5
+
+rsGE K 3 07: Loi sur le réseau communautaire d'informatique médicale (e-Toile) (LRCIM)
 3 Le but de la phase pilote est de tester d’une part la technique mise en œuvre, parallèlement à la distribution
+
 obligatoire de la carte d’assuré, d’autre part de documenter l’intérêt et les besoins des partenaires, en vue de
 l’exploitation durable du réseau par de la société d’économie mixte e-Toile.
 4 La phase pilote s’étend sur une durée maximum de 3 ans.
 5 L’organe cantonal compétent au sens de l’article 16 de l’ordonnance fédérale sur la carte d’assuré pour
 l’assurance obligatoire des soins, du 14 février 2007, est la direction générale de la santé.
 6 La phase pilote est soumise à une évaluation externe indépendante dans l’année qui suit la phase pilote.
-silgeneve, 5
-
-rsGE K 3 07: Loi sur le réseau communautaire d'informatique médicale (e-Toile) (LRCIM)
-
 Art. 26A(4) Phase intermédiaire
 1 A l'issue de la phase pilote, le réseau communautaire d’informatique médicale fait l’objet d’une phase
 intermédiaire.
@@ -346,7 +348,7 @@ intermédiaire.
 territoire cantonal, parallèlement à la distribution de la carte permettant l'accès au réseau, d’autre part de
 documenter l’intérêt et les besoins des partenaires, en vue de l’exploitation durable du réseau.
 3 La direction générale de la santé est chargée de promouvoir le réseau pour le compte du département de la
-sécurité, de l’emploi et de la santé(5).
+sécurité, de la population et de la santé(6).
 4 A l’issue de la phase intermédiaire, une évaluation externe indépendante est effectuée et un rapport remis au
 Grand Conseil au plus tard dans un délai de 6 mois après la remise de l'évaluation.
 Art. 27
@@ -377,6 +379,8 @@ n.t. : 2/2, 2/3, 2/8, 3/1, 5/2, 5/3, 7/5, 8/1,
 a. : 11/4, 18/2, 20
 5. n.t. : rectification selon 7C/1, B 2 05
 (26/2, 26A/3)
+6. n.t. : rectification selon 7C/1, B 2 05
+(26/2, 26A/3)
 
 Date
 d'adoption
@@ -406,4 +410,8 @@ vigueur
 
 14.05.2019
 
-silgeneve, 6
+31.08.2021
+
+31.08.2021
+
+Source SILGENEVE PUBLIC, 6
