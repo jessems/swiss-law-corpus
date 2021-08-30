@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "K 1 15.18"
 title: "Règlement fixant le tarif relatif au remboursement des mammographies de dépistage du cancer du sein"
 lang: "fr"
-version: "2019-05-14"
-source: "https://www.lexfind.ch/tolv/201674/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/218765/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31803"
 format: "pdf"
 ---
 
 rsGE K 1 15.18: Règlement fixant le tarif relatif au remboursement des mammographies ...
 
-Texte en vigueur
-Dernières modifications au 14 mai 2019
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 31 août 2021
 
 Règlement fixant le tarif relatif au
 remboursement des
@@ -58,18 +59,18 @@ But
 1 Le présent règlement a pour but de fixer dès le 1 er janvier 2009 le montant du remboursement des
 mammographies de dépistage du cancer du sein, dans le cadre du programme cantonal genevois, par les
 assureurs-maladies, en cas de régime sans convention.
-2 Le département de la sécurité, de l'emploi et de la santé (4) fixe la procédure relative à l’organisation des
+2 Le département de la sécurité, de la population et de la santé (5) fixe la procédure relative à l’organisation des
 mammographies de dépistage du cancer du sein dans le cadre du programme cantonal genevois.
 Art. 2
 Forfait
 Le montant forfaitaire du remboursement pour la réalisation des mammographies de dépistage du cancer du
 sein est fixé à 197,15 francs.
-Art. 3
-
-Négociations
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE K 1 15.18: Règlement fixant le tarif relatif au remboursement des mammographies ...
+
+Art. 3
+Négociations
 Si les partenaires entreprennent à nouveau des pourparlers afin de conclure une convention, ils en informent
 le Conseil d’Etat et le tiennent au courant des résultats des négociations.
 Art. 4
@@ -95,6 +96,7 @@ Modifications :
 2. n.t. : rectification selon 7C/1, B 2 05 (1/2)
 3. n.t. : rectification selon 7C/1, B 2 05 (1/2)
 4. n.t. : rectification selon 7C/1, B 2 05 (1/2)
+5. n.t. : rectification selon 7C/1, B 2 05 (1/2)
 
 Date
 d'adoption
@@ -110,10 +112,12 @@ vigueur
 15.05.2014
 15.11.2018
 14.05.2019
+31.08.2021
 
 18.05.2010
 15.05.2014
 15.11.2018
 14.05.2019
+31.08.2021
 
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
