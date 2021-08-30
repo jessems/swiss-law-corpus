@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "J 2 05.01"
 title: "Règlement d’exécution de la loi sur le service de l’emploi et la location de services"
 lang: "fr"
-version: "2019-05-14"
-source: "https://www.lexfind.ch/tolv/201586/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/218679/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31594"
 format: "pdf"
 ---
 
 rsGE J 2 05.01: Règlement d’exécution de la loi sur le service de l’emploi et la ...
 
-Texte en vigueur
-Dernières modifications au 14 mai 2019
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 31 août 2021
 
 Règlement d’exécution de la loi
 sur le service de l’emploi et la
@@ -35,7 +36,7 @@ Art. 1
 Autorité cantonale compétente
 1 L’office cantonal de l’emploi (ci-après : l’office) est l’autorité cantonale compétente au sens de la législation
 fédérale et cantonale.
-2 L’office est rattaché au département de la sécurité, de l’emploi et de la santé (22) (ci-après : département).(4)
+2 L’office est rattaché au département de l’économie et de l’emploi (23) (ci-après : département).(4)
 
 Chapitre II
 
@@ -74,11 +75,12 @@ d) les professions et branches dans lesquelles s’exercera le placement ou la l
 e) la description des locaux commerciaux;
 f) la liste des activités exercées par des tiers dans les mêmes locaux;
 g) la liste de tous les autres domaines dans lesquels l’entreprise exerce des activités commerciales.
-3 La demande est accompagnée :
-a) d’une formule de renseignement concernant les personnes responsables;
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE J 2 05.01: Règlement d’exécution de la loi sur le service de l’emploi et la ...
+3 La demande est accompagnée :
+
+a) d’une formule de renseignement concernant les personnes responsables;
 b) d’un extrait du registre des poursuites, d’un extrait du casier judiciaire et d’un certificat de bonne vie et
 moeurs des personnes responsables du placement ou de la location de services;
 c) d’une attestation des dettes fiscales concernant les personnes responsables;
@@ -140,11 +142,11 @@ suppression de l’autorisation, pour autant que les travailleurs dont les servi
 créances de salaire à faire valoir contre le bailleur de services.
 2 A cet effet, le bailleur de services fournit à l’office tous les documents nécessaires prouvant qu’il n’est débiteur
 d’aucune créance de salaire de travailleurs dont les services ont été loués, notamment, une attestation de
-non-poursuite émanant de l’office cantonal des poursuites(22) et un certificat de non-instance de la juridiction des
-prud’hommes.
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
 
 rsGE J 2 05.01: Règlement d’exécution de la loi sur le service de l’emploi et la ...
+non-poursuite émanant de l’office cantonal des poursuites(22) et un certificat de non-instance de la juridiction des
+prud’hommes.
 
 Section 3
 
@@ -195,12 +197,14 @@ fédérale), l’office pourvoit à leur réalisation.
 3 L’office procède ensuite au versement des montants dus aux travailleurs loués selon le tableau de distribution,
 sous réserve des droits de recours reconnus à l’assurance-chômage.
 4 Un solde éventuel est restitué au garant.
-Art. 20(6) Subrogation
-Le garant est subrogé aux droits des travailleurs loués dans la faillite, et ce à due concurrence des montants
-versés à ces derniers.
-silgeneve, 3
+Art. 20(6)
+
+Subrogation
+Source SILGENEVE PUBLIC, 3
 
 rsGE J 2 05.01: Règlement d’exécution de la loi sur le service de l’emploi et la ...
+Le garant est subrogé aux droits des travailleurs loués dans la faillite, et ce à due concurrence des montants
+versés à ces derniers.
 
 Section 4(4)
 Art. 21(4)
@@ -257,13 +261,15 @@ Art. 24(16) Commission de réinsertion professionnelle
 1 En application de l'article 16, alinéa 2, lettre b, de la loi, le Conseil d'Etat nomme la commission de réinsertion
 professionnelle (ci-après : la commission).
 Mission
-2 La commission est consultée sur les mesures qui concourent à la réinsertion des demandeurs d'emploi,
+Source SILGENEVE PUBLIC, 4
+
+rsGE J 2 05.01: Règlement d’exécution de la loi sur le service de l’emploi et la ...
+2 La commission est consultée sur les mesures qui concourent
+
+à la réinsertion des demandeurs d'emploi,
 notamment les programmes de formation, de perfectionnement, de reclassement, de stage et d'emploi
 temporaire. Elle émet un préavis à l'attention de la direction de l'office sur l'enveloppe annuelle proposée à
 l'autorité fédérale et son affectation aux différents domaines ainsi que sur toute autre compétence en la matière
-silgeneve, 4
-
-rsGE J 2 05.01: Règlement d’exécution de la loi sur le service de l’emploi et la ...
 dévolue par la loi fédérale sur l’assurance-chômage obligatoire et l’indemnité en cas d’insolvabilité, du 25 juin
 1982.
 Composition
@@ -323,12 +329,12 @@ Art. 33(17) Démarches et recherches de l’employeur
 En outre et en application de la loi fédérale sur les étrangers, du 16 décembre 2005, et de l'ordonnance fédérale
 relative à l'admission, au séjour et à l'exercice d'une activité lucrative, du 24 octobre 2007, l'employeur qui
 sollicite une autorisation de travail en faveur d'un étranger doit prouver :
+Source SILGENEVE PUBLIC, 5
+
+rsGE J 2 05.01: Règlement d’exécution de la loi sur le service de l’emploi et la ...
 a) qu'il a entrepris en temps voulu toutes les démarches nécessaires en vue de recruter un travailleur en
 Suisse ou un ressortissant d'un Etat avec lequel a été conclu un accord sur la libre circulation des
 personnes;
-silgeneve, 5
-
-rsGE J 2 05.01: Règlement d’exécution de la loi sur le service de l’emploi et la ...
 b) qu'il a effectué des recherches suffisantes (notamment insertion d'annonces dans la presse et inscription
 dans les bureaux privés de placement ou d'associations professionnelles).
 Art. 34
@@ -394,24 +400,19 @@ RSG
 
 Intitulé
 
-J 2 05.01 R d’exécution de la loi sur le
-service de l’emploi et la location
-de services
-Modifications et commentaire :
-
 Date
 d'adoption
 
 Entrée en
 vigueur
 
-14.12.1992
-
-22.12.1992
-
-silgeneve, 6
+Source SILGENEVE PUBLIC, 6
 
 rsGE J 2 05.01: Règlement d’exécution de la loi sur le service de l’emploi et la ...
+J 2 05.01 R d’exécution de la loi sur le
+service de l’emploi et la location
+de services
+Modifications et commentaire :
 a. l’annulation de l’art. 8 de la loi J 2 05,
 (anc. J 4 1) a rendu l’art. 21 sans objet
 (ATF 120 Ia 89)
@@ -441,6 +442,11 @@ n.t. : 2/2, 6, 7/2, 11-20, 31
 21. n. : 23A
 22. n.t. : rectification selon 7C/1, B 2 05 (1/2,
 6/2, 10/2, 11, 17/3)
+23. n.t. : rectification selon 7C/1, B 2 05 (1/2)
+
+14.12.1992
+
+22.12.1992
 
 03.03.1994
 
@@ -496,4 +502,8 @@ n.t. : 2/2, 6, 7/2, 11-20, 31
 20.12.2017
 14.05.2019
 
-silgeneve, 7
+31.08.2021
+
+31.08.2021
+
+Source SILGENEVE PUBLIC, 7
