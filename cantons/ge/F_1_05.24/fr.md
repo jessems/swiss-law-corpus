@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "F 1 05.24"
 title: "Règlement relatif aux soins médicaux des fonctionnaires de police et de la prison"
 lang: "fr"
-version: "2019-05-14"
-source: "https://www.lexfind.ch/tolv/201401/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/218508/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30955"
 format: "pdf"
 ---
 
 rsGE F 1 05.24: Règlement relatif aux soins médicaux des fonctionnaires de police ...
 
-Texte en vigueur
-Dernières modifications au 14 mai 2019
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 31 août 2021
 
 Règlement relatif aux soins
 médicaux des fonctionnaires de
@@ -60,15 +61,14 @@ professionnelle peut être légitimement reconnu.
 fédérale sur l’assurance-accidents (LAA) suite à la survenue d’un accident professionnel ou d’une maladie
 professionnelle reconnue au sens de la LAA.
 3 Un mois avant la cessation de l’activité, le médecin traitant du fonctionnaire concerné remet au médecinconseil la liste des affections pouvant entrer dans la définition de l’alinéa 1, à charge pour ce dernier de rédiger
-à l’attention du département de la sécurité, de l’emploi et de la santé (6) un certificat médical indiquant de manière
-précise les affections médicales pour lesquelles l’Etat continuera de prendre en charge la franchise et la
-participation légale aux frais médicaux et pharmaceutiques.
-Art. 5
-
-Accidents
-silgeneve, 1
+à l’attention du département de la sécurité, de la population et de la santé (7) un certificat médical indiquant de
+manière précise les affections médicales pour lesquelles l’Etat continuera de prendre en charge la franchise et
+la participation légale aux frais médicaux et pharmaceutiques.
+Source SILGENEVE PUBLIC, 1
 
 rsGE F 1 05.24: Règlement relatif aux soins médicaux des fonctionnaires de police ...
+Art. 5
+Accidents
 Les accidents professionnels et non professionnels sont pris en charge par le service des assurances de l’Etat,
 conformément à la LAA.
 Art. 6
@@ -83,9 +83,9 @@ RSG
 
 Intitulé
 
-F 1 05.24 R relatif aux soins médicaux
-des fonctionnaires de police et
-de la prison
+F 1 05.24 R relatif aux soins médicaux des
+fonctionnaires de police et de la
+prison
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (4/3)
 2. n.t. : rectification selon 7C/1, B 2 05 (4/3)
@@ -93,6 +93,7 @@ Modifications :
 4. n.t. : rectification selon 7C/1, B 2 05 (4/3)
 5. n.t. : rectification selon 7C/1, B 2 05 (4/3)
 6. n.t. : rectification selon 7C/1, B 2 05 (4/3)
+7. n.t. : rectification selon 7C/1, B 2 05 (4/3)
 
 Date
 d'adoption
@@ -110,6 +111,7 @@ vigueur
 15.05.2014
 04.09.2018
 14.05.2019
+31.08.2021
 
 28.02.2006
 18.05.2010
@@ -117,5 +119,6 @@ vigueur
 15.05.2014
 04.09.2018
 14.05.2019
+31.08.2021
 
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
