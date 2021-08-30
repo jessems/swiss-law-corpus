@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.63"
 title: "Verordnung über wirtschaftliche Massnahmen zur Abfederung der Auswirkungen des Coronavirus durch Beiträge für Härtefälle"
 lang: "de"
-version: "2021-06-19"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.63/versions/6874/show_as_json"
+version: "2021-08-31"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.63/versions/6902/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32489"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über wirtschaftliche Massnahmen zur Abfederung der Auswirkungen des 
 
 (WMHV-COVID-19)
 
-vom 16.11.2020 (Fassung in Kraft getreten am 19.06.2021)
+vom 16.11.2020 (Fassung in Kraft getreten am 31.08.2021)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -336,7 +336,7 @@ beschliesst:
 - f) die Bestätigung, dass das Unternehmen bei den Steuern auf dem aktuellen Stand ist, insbesondere was die Einhaltung der Frist für die Abgabe der Steuererklärung, die Steuerzahlungen und das Inkasso der Quellensteuern seiner Angestellten betrifft;
 - g) einen aktueller Betreibungsregisterauszug;
 - h) …
-- i) die Steuerveranlagung der wirtschaftlich Berechtigten, deren Beteiligung am Kapital der Gesellschaft im Sinne von Artikel 12 Abs. 2 mindestens einen Drittel erreicht;
+- i) …
 - j) eine Bestätigung, dass das Unternehmen über keine private Versicherung verfügt, die den Umsatzrückgang ganz oder teilweise deckt, oder den Beleg über die Zahlung einer Entschädigung durch eine derartige Versicherung.
 
 <sup>3</sup> Bei Erneuerung des Gesuchs müssen nur die Belege nach Absatz 2 Bst. b, c und d erneut eingereicht werden.
@@ -414,7 +414,7 @@ beschliesst:
 
 <sup>3</sup> Gesuche im erleichterten Verfahren im Sinne von Artikel 17a müssen bis am 30. Juni 2021 eingereicht werden.
 
-<sup>4</sup> Für Unternehmen die ein Gesuch im ordentlichen Verfahren für einen Zeitraum stellen, der auf eine Härtefallhilfe im erleichterten Verfahren folgt, gilt die Frist nach Absatz 1 ab Empfang der Schlussabrechnung gemäss Artikel 13a Abs. 3 Bst. c.
+<sup>4</sup> Für Unternehmen, die ein Gesuch im ordentlichen Verfahren für einen Zeitraum stellen, der auf eine Härtefallhilfe im erleichterten Verfahren folgt, gilt eine Frist von zehn Tagen ab Empfang der Schlussabrechnung gemäss Artikel 13a Abs. 3 Bst. c.
 
 ###### Art. 19 Entscheid- und Finanzkompetenzen
 
@@ -719,6 +719,8 @@ beschliesst:
 | 04.05.2021 | Art. 24 Abs. 2 | geändert | 14.05.2021 | 2021_049 |
 | 04.05.2021 | Art. 24b | eingefügt | 14.05.2021 | 2021_049 |
 | 28.06.2021 | Art. 15 Abs. 1c | eingefügt | 19.06.2021 | 2021_074 |
+| 31.08.2021 | Art. 17 Abs. 2, i) | aufgehoben | 31.08.2021 | 2021_101 |
+| 31.08.2021 | Art. 18 Abs. 4 | geändert | 31.08.2021 | 2021_101 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -869,6 +871,7 @@ beschliesst:
 | Art. 17 Abs. 2, h) | aufgehoben | 08.02.2021 | 12.02.2021 | 2021_015 |
 | Art. 17 Abs. 2, i) | eingefügt | 01.12.2020 | 01.12.2020 | 2020_170 |
 | Art. 17 Abs. 2, i) | geändert | 08.02.2021 | 12.02.2021 | 2021_015 |
+| Art. 17 Abs. 2, i) | aufgehoben | 31.08.2021 | 31.08.2021 | 2021_101 |
 | Art. 17 Abs. 2, j) | eingefügt | 08.02.2021 | 12.02.2021 | 2021_015 |
 | Art. 17 Abs. 7 | geändert | 08.02.2021 | 12.02.2021 | 2021_015 |
 | Art. 17a | eingefügt | 08.02.2021 | 12.02.2021 | 2021_015 |
@@ -892,6 +895,7 @@ beschliesst:
 | Art. 18 Abs. 1, d) | aufgehoben | 04.05.2021 | 14.05.2021 | 2021_049 |
 | Art. 18 Abs. 3 | eingefügt | 08.02.2021 | 12.02.2021 | 2021_015 |
 | Art. 18 Abs. 4 | eingefügt | 04.05.2021 | 14.05.2021 | 2021_049 |
+| Art. 18 Abs. 4 | geändert | 31.08.2021 | 31.08.2021 | 2021_101 |
 | Art. 19 Abs. 3, a) | geändert | 08.02.2021 | 12.02.2021 | 2021_015 |
 | Art. 19 Abs. 4 | eingefügt | 08.02.2021 | 12.02.2021 | 2021_015 |
 | Art. 19a | eingefügt | 08.02.2021 | 12.02.2021 | 2021_015 |

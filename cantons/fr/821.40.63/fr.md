@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.63"
 title: "Verordnung über wirtschaftliche Massnahmen zur Abfederung der Auswirkungen des Coronavirus durch Beiträge für Härtefälle"
 lang: "fr"
-version: "2021-06-19"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.63/versions/6874/show_as_json"
+version: "2021-08-31"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.63/versions/6902/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32489"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance sur les mesures économiques destinées à lutter contre les effets d
 
 (OMECR COVID-19)
 
-du 16.11.2020 (version entrée en vigueur le 19.06.2021)
+du 16.11.2020 (version entrée en vigueur le 31.08.2021)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -338,7 +338,7 @@ Arrête:
 - f) l'attestation que l'entreprise est à jour s'agissant de sa situation fiscale, notamment en ce qui concerne le respect des délais de dépôt de ses déclarations fiscales, le paiement de ses impôts et les retenues de l'impôt à la source de ses employé‑e‑s;
 - g) un extrait récent du registre des poursuites;
 - h) …
-- i) l'avis de taxation du ou des ayants droit économiques dont la participation au capital de la société atteint au moins un tiers dudit capital au sens de l'article 12 al. 2;
+- i) …
 - j) une confirmation que l'entreprise ne dispose pas d'une assurance privée permettant de couvrir tout ou partie des pertes de chiffre d'affaires ou une attestation des indemnités obtenues grâce à une telle assurance.
 
 <sup>3</sup> En cas de renouvellement de la demande, seuls les documents prévus à l'alinéa 2 let. b, c, et d doivent être produits à nouveau.
@@ -416,7 +416,7 @@ Arrête:
 
 <sup>3</sup> Pour les demandes en procédure allégée au sens de l'article 17a, la demande d'aide est introduite d'ici au 30 juin 2021.
 
-<sup>4</sup> Pour les entreprises qui déposent une demande en procédure ordinaire pour une période qui suit une aide en procédure allégée, le délai de l'alinéa 1 s'applique à compter de la réception du décompte final selon l'article 13a al. 3 let. c.
+<sup>4</sup> Pour les entreprises qui déposent une demande en procédure ordinaire pour une période qui suit une aide en procédure allégée, un délai de dix jours s'applique à compter de la réception du décompte final selon l'article 13a al. 3 let. c.
 
 ###### Art. 19 Compétences décisionnelle et financières
 
@@ -721,6 +721,8 @@ Arrête:
 | 04.05.2021 | Art. 24 al. 2 | modifié | 14.05.2021 | 2021_049 |
 | 04.05.2021 | Art. 24b | introduit | 14.05.2021 | 2021_049 |
 | 28.06.2021 | Art. 15 al. 1c | introduit | 19.06.2021 | 2021_074 |
+| 31.08.2021 | Art. 17 al. 2, i) | abrogé | 31.08.2021 | 2021_101 |
+| 31.08.2021 | Art. 18 al. 4 | modifié | 31.08.2021 | 2021_101 |
 
 # Tableau des modifications – Par article
 
@@ -871,6 +873,7 @@ Arrête:
 | Art. 17 al. 2, h) | abrogé | 08.02.2021 | 12.02.2021 | 2021_015 |
 | Art. 17 al. 2, i) | introduit | 01.12.2020 | 01.12.2020 | 2020_170 |
 | Art. 17 al. 2, i) | modifié | 08.02.2021 | 12.02.2021 | 2021_015 |
+| Art. 17 al. 2, i) | abrogé | 31.08.2021 | 31.08.2021 | 2021_101 |
 | Art. 17 al. 2, j) | introduit | 08.02.2021 | 12.02.2021 | 2021_015 |
 | Art. 17 al. 7 | modifié | 08.02.2021 | 12.02.2021 | 2021_015 |
 | Art. 17a | introduit | 08.02.2021 | 12.02.2021 | 2021_015 |
@@ -894,6 +897,7 @@ Arrête:
 | Art. 18 al. 1, d) | abrogé | 04.05.2021 | 14.05.2021 | 2021_049 |
 | Art. 18 al. 3 | introduit | 08.02.2021 | 12.02.2021 | 2021_015 |
 | Art. 18 al. 4 | introduit | 04.05.2021 | 14.05.2021 | 2021_049 |
+| Art. 18 al. 4 | modifié | 31.08.2021 | 31.08.2021 | 2021_101 |
 | Art. 19 al. 3, a) | modifié | 08.02.2021 | 12.02.2021 | 2021_015 |
 | Art. 19 al. 4 | introduit | 08.02.2021 | 12.02.2021 | 2021_015 |
 | Art. 19a | introduit | 08.02.2021 | 12.02.2021 | 2021_015 |
