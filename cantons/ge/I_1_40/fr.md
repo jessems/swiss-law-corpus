@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "I 1 40"
 title: "Loi accordant le statut de « JEDI » aux jeunes entreprises développant des innovations"
 lang: "fr"
-version: "2019-02-18"
-source: "https://www.lexfind.ch/tolv/201511/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/247161/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31880"
 format: "pdf"
 ---
 
-rsGE I 1 40: Loi accordant le statut de « JEDI » aux jeunes entreprises développant ...
+rsGE I 1 40: Loi accordant le statut de « JEDI » aux jeunes entreprises développant des innovations ...
 
-Texte en vigueur
-Dernières modifications au 18 février 2019
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 31 août 2021
 
 Loi accordant le statut de
 « JEDI » aux jeunes entreprises
@@ -46,7 +47,7 @@ f) dépensent chaque année, depuis leur constitution, au moins 35% de leurs cha
 recherche, dont au moins la moitié sur le territoire suisse.
 Art. 3
 Autorité compétente
-Le département du développement économique(3) est compétent pour accorder le statut de « JEDI ».
+Le département de l’économie et de l’emploi(4) est compétent pour accorder le statut de « JEDI ».
 Art. 4
 Traitement administratif
 Le statut de « JEDI » n'entraîne aucun droit formateur. Néanmoins, et de manière générale, l'Etat met tout en
@@ -67,6 +68,7 @@ Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (3)
 2. n.t. : rectification selon 7C/1, B 2 05 (3)
 3. n.t. : rectification selon 7C/1, B 2 05 (3)
+4. n.t. : rectification selon 7C/1, B 2 05 (3)
 
 Date
 d'adoption
@@ -81,9 +83,14 @@ vigueur
 15.05.2014
 04.09.2018
 18.02.2019
+31.08.2021
 
 15.05.2014
 04.09.2018
 18.02.2019
+31.08.2021
+Source SILGENEVE PUBLIC, 1
 
-silgeneve, 1
+rsGE I 1 40: Loi accordant le statut de « JEDI » aux jeunes entreprises développant des innovations ...
+
+Source SILGENEVE PUBLIC, 2
