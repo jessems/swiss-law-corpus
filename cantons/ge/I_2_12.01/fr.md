@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "I 2 12.01"
 title: "Règlement d’exécution de la loi sur les agents intermédiaires"
 lang: "fr"
-version: "2019-05-14"
-source: "https://www.lexfind.ch/tolv/201523/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/218623/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31406"
 format: "pdf"
 ---
 
 rsGE I 2 12.01: Règlement d’exécution de la loi sur les agents intermédiaires(7) (RAInt)
 
-Texte en vigueur
-Dernières modifications au 14 mai 2019
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 31 août 2021
 
 Règlement d’exécution de la loi
 sur les agents intermédiaires
@@ -28,12 +29,10 @@ du 31 octobre 1950
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu l’article 18 de la loi sur les agents intermédiaires, du 20 mai 1950 (ci-après : la loi),(7)
 arrête :
-Art. 1(16)
-Autorité compétente
-Le département de la sécurité, de l’emploi et de la santé (23) (ci-après : département) est l’autorité compétente
-pour appliquer la loi et le présent règlement.
-Art. 2(12)
-Demande d'autorisation
+Art. 1(16) Autorité compétente
+Le département de la sécurité, de la population et de la santé (24) (ci-après : département) est l’autorité
+compétente pour appliquer la loi et le présent règlement.
+Art. 2(12) Demande d'autorisation
 1 Celui qui désire exercer l'une des professions définies par la loi doit adresser sa requête au département, en
 y joignant :
 a) un bref curriculum vitae, dans lequel il indique notamment, par ordre chronologique, ses diverses activités
@@ -52,8 +51,7 @@ Autorisation de séjour(16)
 1 Les étrangers au canton doivent justifier qu’ils sont au bénéfice d’une attestation ou d’une autorisation
 régulière de séjour.(6)
 2 Aucune autorisation ne peut être délivrée à ceux qui ne sont pas en règle avec le bureau des permis de séjour.
-Art. 4(12)
-Autorisation préalable
+Art. 4(12) Autorisation préalable
 Nul ne peut commencer son activité comme agent intermédiaire sans être en possession d'une autorisation
 écrite du département et avoir acquitté les émoluments y relatifs.
 Art. 5
@@ -61,21 +59,22 @@ Délai(12)
 1 Le département statue sur toute demande dans le délai d'un mois à partir du jour où tous les renseignements
 lui sont parvenus.(12)
 2 Tout refus est motivé.
-Art. 6(12)
-Emoluments
+Art. 6(12) Emoluments
 1 Le département perçoit pour toute autorisation délivrée un émolument de 500 francs.
 2 L'émolument est réduit à 20 francs s'il s'agit d'un changement d'adresse ou de qualités.
 Art. 7
+
 Agents d’affaires
+
+Source SILGENEVE PUBLIC, 1
+
+rsGE I 2 12.01: Règlement d’exécution de la loi sur les agents intermédiaires(7) (RAInt)
 1 Les agents d'affaires dûment autorisés qui désirent user de la faculté que leur donne l'article 9 de la loi doivent
+
 en informer préalablement et par écrit le département.(12)
 2 Ils figurent sur le tableau officiel des agents en fonds de commerce dressé par le département et sont soumis,
 en tant qu'agents intermédiaires, à toutes les prescriptions applicables à ceux-ci.(12)
-silgeneve, 1
-
-rsGE I 2 12.01: Règlement d’exécution de la loi sur les agents intermédiaires(7) (RAInt)
 3 Si le cautionnement fourni par eux comme agents d’affaires satisfait à tous égards aux exigences de la loi sur
-
 les agents intermédiaires, ils sont dispensés de fournir des garanties supplémentaires. Ce cautionnement
 garantit dans ce cas, en plus de leur gestion comme agents d’affaires, celle en tant qu’agents intermédiaires.
 Art. 8(12)
@@ -129,15 +128,14 @@ renseignements commerciaux, détective privé ou employé). Elle ne doit conteni
 laisser supposer qu’il appartient à la police. Les termes de « police » ou de « policier » sont interdits.
 3 La carte de légitimation est délivrée par le département contre un émolument de 100 francs (60 francs pour
 un duplicata).(12)
-4 En cas de décès du titulaire, ou si celui-ci cesse son activité, la carte doit être immédiatement restituée au
-département.(12)
-Art. 17
-
-Personnel de l’agent de renseignements(16)
-
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
 
 rsGE I 2 12.01: Règlement d’exécution de la loi sur les agents intermédiaires(7) (RAInt)
+4 En cas de décès du titulaire, ou si celui-ci cesse son activité, la carte doit être immédiatement restituée au
+
+département.(12)
+Art. 17
+Personnel de l’agent de renseignements(16)
 Les agents de renseignements ont l’obligation de communiquer au département (11) l’état civil complet des
 personnes qu’ils emploient, ainsi que tout changement survenu dans leur personnel.
 Art. 18
@@ -193,9 +191,6 @@ Modifications :
 3. n.t. : 23/1
 4. n.t. : 15/2
 5. n.t. : 6/1
-6. n.t. : 3/1
-7. n.t. : intitulé du règlement, 1°cons.; a. : 2
-8. n.t. : 16/3
 
 Date
 d'adoption
@@ -212,21 +207,18 @@ vigueur
 22.04.1969
 02.06.1970
 15.09.1975
-12.12.1983
-09.07.1986
-08.03.1993
 
 28.06.1951
 01.12.1957
 29.04.1969
 11.06.1970
 01.01.1976
-22.12.1983
-17.07.1986
-18.03.1993
-silgeneve, 3
+Source SILGENEVE PUBLIC, 3
 
 rsGE I 2 12.01: Règlement d’exécution de la loi sur les agents intermédiaires(7) (RAInt)
+6. n.t. : 3/1
+7. n.t. : intitulé du règlement, 1°cons.; a. : 2
+8. n.t. : 16/3
 9. n.t. : dénomination du département (7/1,
 8, 14/1, 15/1-2, 17, 19, 21, 23/3, 25)
 10. n.t. : 1/1d
@@ -252,9 +244,16 @@ n.t. : 1
 21. n.t. : 19
 22. n.t. : rectification selon 7C/1, B 2 05 (1)
 23. n.t. : rectification selon 7C/1, B 2 05 (1)
+24. n.t. : rectification selon 7C/1, B 2 05 (1)
 
+12.12.1983
+09.07.1986
+08.03.1993
 22.12.1993
 
+22.12.1983
+17.07.1986
+18.03.1993
 01.01.1994
 
 26.01.1996
@@ -291,10 +290,12 @@ n.t. : 1
 16.12.2015
 04.09.2018
 14.05.2019
+31.08.2021
 
 15.05.2014
 19.12.2015
 04.09.2018
 14.05.2019
+31.08.2021
 
-silgeneve, 4
+Source SILGENEVE PUBLIC, 4
