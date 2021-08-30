@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "I 2 09.01"
 title: "Règlement d’exécution de la loi sur le commerce d’objets usagés ou de seconde main"
 lang: "fr"
-version: "2019-05-14"
-source: "https://www.lexfind.ch/tolv/201521/fr"
+version: "2021-08-31"
+source: "https://www.lexfind.ch/tolv/218621/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31078"
 format: "pdf"
 ---
 
 rsGE I 2 09.01: Règlement d’exécution de la loi sur le commerce d’objets usagés ou ...
 
-Texte en vigueur
-Dernières modifications au 14 mai 2019
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 31 août 2021
 
 Règlement d’exécution de la loi
 sur le commerce d’objets usagés
@@ -31,9 +32,9 @@ vu l’article 15 de la loi sur le commerce d’objets usagés ou de seconde mai
 arrête :
 Art. 1(7)
 Département compétent
-Le département de la sécurité, de l'emploi et de la santé(13), soit pour lui le service de police du commerce et de
-lutte contre le travail au noir(11) (ci-après : service), est chargé de l'application des dispositions sur le commerce
-d'objets usagés ou de seconde main.
+Le département de l’économie et de l’emploi(14), soit pour lui le service de police du commerce et de lutte contre
+le travail au noir(11) (ci-après : service), est chargé de l'application des dispositions sur le commerce d'objets
+usagés ou de seconde main.
 Art. 2
 Foires et activités caritatives temporaires
 Sont considérées comme temporaires les foires et les activités caritatives dont la durée n’excède pas 7 jours.
@@ -66,16 +67,15 @@ Art. 7
 Délai de revente
 Le délai de revente prévu par l’article 8, alinéa 1 de la loi court, en cas d’obligation de remplir des fiches
 descriptives, dès leur transmission aux services de police (art. 9, al. 3, de la loi).
+
+Source SILGENEVE PUBLIC, 1
+
+rsGE I 2 09.01: Règlement d’exécution de la loi sur le commerce d’objets usagés ou ...
 Art. 8
 Montant de l’émolument et remise
 1 Le service perçoit un émolument de 150 francs lors du dépôt de la demande d'autorisation et du
 renouvellement de celle-ci.(7)
-silgeneve, 1
-
-rsGE I 2 09.01: Règlement d’exécution de la loi sur le commerce d’objets usagés ou ...
-2 Lorsque
-
-le requérant est dépourvu de ressources suffisantes, l’émolument peut, sur requête, être remis
+2 Lorsque le requérant est dépourvu de ressources suffisantes, l’émolument peut, sur requête, être remis
 partiellement ou totalement.
 Art. 9
 Clause abrogatoire
@@ -106,6 +106,7 @@ Modifications :
 11. n.t. : rectification selon 7C/1, B 2 05 (1)
 12. n.t. : rectification selon 7C/1, B 2 05 (1)
 13. n.t. : rectification selon 7C/1, B 2 05 (1)
+14. n.t. : rectification selon 7C/1, B 2 05 (1)
 
 Date
 d'adoption
@@ -141,10 +142,12 @@ vigueur
 01.01.2017
 04.09.2018
 14.05.2019
+31.08.2021
 
 15.05.2014
 01.01.2017
 04.09.2018
 14.05.2019
+31.08.2021
 
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
