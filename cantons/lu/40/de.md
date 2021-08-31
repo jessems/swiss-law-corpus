@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "40"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "de"
-version: "2019-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/40/versions/3316/show_as_json"
+version: "2021-09-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/40/versions/3793/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10164"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Verwaltungsrechtspflege
 
 (VRG)
 
-vom 03.07.1972 (Stand 01.01.2019)
+vom 03.07.1972 (Stand 01.09.2021)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -1146,6 +1146,10 @@ beschliesst:
 
 <sup>1</sup> Die Behörde legt für jedes Rechtsmittelverfahren ein Aktenheft an, in das alle Rechtsschriften, Protokolle, Beweisurkunden und andere Akten zu legen sind.
 
+###### § 141a \* 15. Veröffentlichung und Zugang zu Rechtsmittelentscheiden
+
+<sup>1</sup> Bei der Veröffentlichung von Rechtsmittelentscheiden und der Gewährung des Zugangs zu Rechtsmittelentscheiden ist dem Persönlichkeits- und Datenschutz insbesondere durch Unkenntlichmachen der Namen der Parteien Rechnung zu tragen.
+
 ## 3.2 Verwaltungsbeschwerde
 
 ###### § 142 \* 1. Anfechtbare Entscheide, Beschwerdeinstanzen
@@ -1792,6 +1796,7 @@ G XVIII 193
 | § 130 | 16.06.2008 | 01.01.2009 | geändert | G 2008 333 |
 | § 133 Abs. 3 | 16.03.2015 | 01.09.2015 | eingefügt | G 2015 197 |
 | § 138 Abs. 1 | 13.03.1995 | 01.01.1997 | geändert | G 1995 169 |
+| § 141a | 10.05.2021 | 01.09.2021 | eingefügt | G 2021-054 |
 | § 142 | 13.03.1995 | 01.01.1997 | geändert | G 1995 169 |
 | § 142 Abs. 1, a. | 19.03.2007 | 01.01.2008 | aufgehoben | G 2007 108 |
 | § 142 Abs. 1, b. | 19.03.2007 | 01.01.2008 | geändert | G 2007 108 |
@@ -1969,6 +1974,7 @@ G XVIII 193
 | 10.09.2018 | 01.01.2019 | § 204 Abs. 3 | geändert | G 2018-063 |
 | 10.09.2018 | 01.01.2019 | § 204 Abs. 4 | eingefügt | G 2018-063 |
 | 10.09.2018 | 01.01.2019 | § 204 Abs. 5 | eingefügt | G 2018-063 |
+| 10.05.2021 | 01.09.2021 | § 141a | eingefügt | G 2021-054 |
 
 [^1]: GR 1972 179
 [^2]: Die Randtitel (Marginalien) wurden aus drucktechnischen Gründen als Sachüberschriften gesetzt.
