@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "261.11"
 title: "Reglement zur Ausführung des Gesetzes vom 20. September 1967 über das Notariat"
 lang: "de"
-version: "2016-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/261.11/versions/5146/show_as_json"
+version: "2021-09-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/261.11/versions/6878/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6152"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement zur Ausführung des Gesetzes vom 20. September 1967 über das Notariat
 
 (NR)
 
-vom 07.10.1986 (Fassung in Kraft getreten am 01.07.2016)
+vom 07.10.1986 (Fassung in Kraft getreten am 01.09.2021)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -36,7 +36,7 @@ beschliesst:
 <sup>1</sup> Wer um die Erteilung eines Notariatspatents ersucht, hat der Notariatskommission (die Kommission) folgende Unterlagen einzureichen:
 
 - a) eine Bestätigung seiner Handlungsfähigkeit;
-- b) ein Leumundszeugnis;
+- b) …
 - c) einen Auszug aus dem Strafregister;
 - d) einen Auszug der Register des Betreibungs- und des Konkursamtes;
 - e) eine Wohnsitzbestätigung.
@@ -303,6 +303,7 @@ BL/AGS 1986 f 281 / d 288
 | 28.06.2016 | Art. 23 | geändert | 01.07.2016 | 2016_091 |
 | 28.06.2016 | Art. 24 | geändert | 01.07.2016 | 2016_091 |
 | 28.06.2016 | Art. 28 | geändert | 01.07.2016 | 2016_091 |
+| 15.06.2021 | Art. 1 Abs. 1, b) | aufgehoben | 01.09.2021 | 2021_082 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -311,6 +312,7 @@ BL/AGS 1986 f 281 / d 288
 | Erlass | Grunderlass | 07.10.1986 | 01.11.1986 | BL/AGS 1986 f 281 / d 288 |
 | Art. 1 | geändert | 03.12.2002 | 01.01.2003 | 2002_132 |
 | Art. 1 | geändert | 28.06.2016 | 01.07.2016 | 2016_091 |
+| Art. 1 Abs. 1, b) | aufgehoben | 15.06.2021 | 01.09.2021 | 2021_082 |
 | Art. 3 | geändert | 03.12.2002 | 01.01.2003 | 2002_132 |
 | Art. 3 | geändert | 28.06.2016 | 01.07.2016 | 2016_091 |
 | Art. 5 | geändert | 03.12.2002 | 01.01.2003 | 2002_132 |
