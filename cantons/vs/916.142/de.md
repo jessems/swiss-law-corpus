@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "916.142"
 title: "Verordnung über den Rebbau und den Wein"
 lang: "de"
-version: "2017-08-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/916.142/versions/2321/show_as_json"
+version: "2021-09-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/916.142/versions/2939/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19214"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über den Rebbau und den Wein
 
 (VRW)
 
-vom 17.03.2004 (Stand 01.08.2017)
+vom 17.03.2004 (Stand 01.09.2021)
 
 Der Staatsrat des Kantons Wallis
 
@@ -659,7 +659,7 @@ beschliesst:
 
 ###### Art. 55 Dôle
 
-<sup>1</sup> Der Dôle ist ein Walliser AOC-Wein, der aus reinem Pinot noir oder einer Mischung von roten Rebsorten stammt. Diese Mischung muss mindestens 85 Prozent Pinot noir und Gamay enthalten. In diesen 85 Prozent muss der Pinot noir überwiegen.
+<sup>1</sup> Der Dôle ist ein Walliser AOC-Wein, der aus reinem Pinot noir oder einer Mischung von roten Rebsorten stammt. Diese Mischung muss mindestens 51 Prozent Pinot noir und Gamay enthalten. In diesen 51 Prozent muss der Pinot noir überwiegen. \*
 
 <sup>2</sup> Jegliche Zugabe ist verboten. \*
 
@@ -675,9 +675,9 @@ beschliesst:
 
 ###### Art. 57a \* Weisser Dôle
 
-<sup>1</sup> Der weisse Dôle ist ein Walliser AOC-Roséwein, der aus reinem Pinot noir oder einer Mischung von roten Rebsorten stammt. Diese Mischung muss mindestens 85 Prozent Pinot noir und Gamay enthalten. In diesen 85 Prozent muss der Pinot noir überwiegen.
+<sup>1</sup> Der weisse Dôle ist ein Walliser AOC-Roséwein, der aus reinem Pinot noir oder einer Mischung von roten Rebsorten stammt. Diese Mischung muss mindestens 51 Prozent Pinot noir und Gamay enthalten. In diesen 51 Prozent muss der Pinot noir überwiegen. \*
 
-<sup>2</sup> Er muss der Definition der Roséweine gemäss Artikel 4 Absatz 2 der Bundesverordnung über alkoholische Getränke (VaG) entsprechen.
+<sup>2</sup> Er muss der Definition der Roséweine gemäss Artikel 27a Absatz 2 der Bundesweinverordnung entsprechen. \*
 
 <sup>3</sup> Der weisse Dôle kann bis zu 10 Prozent mit Walliser AOC-Weissweinen verschnitten werden.
 
@@ -1487,6 +1487,9 @@ CSW BO/Abl. 15/2004
 | 27.04.2016 | 01.01.2017 | Art. 114 Abs. 3 | geändert | BO/Abl. 19/2016 |
 | 09.08.2017 | 01.08.2017 | Art. 114 Abs. 4 | eingefügt | BO/Abl. 34/2017 |
 | 09.08.2017 | 01.08.2017 | Art. 114 Abs. 5 | eingefügt | BO/Abl. 34/2017 |
+| 18.08.2021 | 01.09.2021 | Art. 55 Abs. 1 | geändert | RO/AGS 2021-108 |
+| 18.08.2021 | 01.09.2021 | Art. 57a Abs. 1 | geändert | RO/AGS 2021-108 |
+| 18.08.2021 | 01.09.2021 | Art. 57a Abs. 2 | geändert | RO/AGS 2021-108 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1634,11 +1637,14 @@ CSW BO/Abl. 15/2004
 | Art. 53 Abs. 2 | 27.04.2016 | 01.01.2017 | eingefügt | BO/Abl. 19/2016 |
 | Art. 54a | 20.06.2007 | 01.07.2007 | eingefügt | BO/Abl. 26/2007 |
 | Art. 54b | 19.06.2013 | 01.06.2013 | eingefügt | BO/Abl. 26/2013 |
+| Art. 55 Abs. 1 | 18.08.2021 | 01.09.2021 | geändert | RO/AGS 2021-108 |
 | Art. 55 Abs. 2 | 27.04.2016 | 01.01.2017 | geändert | BO/Abl. 19/2016 |
 | Art. 56 | 18.06.2014 | 01.07.2014 | totalrevidiert | BO/Abl. 26/2014 |
 | Art. 57 Abs. 1 | 18.06.2014 | 01.07.2014 | geändert | BO/Abl. 26/2014 |
 | Art. 57 Abs. 2 | 18.06.2014 | 01.07.2014 | eingefügt | BO/Abl. 26/2014 |
 | Art. 57a | 18.06.2014 | 01.07.2014 | eingefügt | BO/Abl. 26/2014 |
+| Art. 57a Abs. 1 | 18.08.2021 | 01.09.2021 | geändert | RO/AGS 2021-108 |
+| Art. 57a Abs. 2 | 18.08.2021 | 01.09.2021 | geändert | RO/AGS 2021-108 |
 | Art. 57a Abs. 4 | 27.04.2016 | 01.01.2017 | geändert | BO/Abl. 19/2016 |
 | Art. 58 Abs. 1 | 18.06.2014 | 01.07.2014 | geändert | BO/Abl. 26/2014 |
 | Art. 58 Abs. 2 | 18.06.2014 | 01.07.2014 | geändert | BO/Abl. 26/2014 |
