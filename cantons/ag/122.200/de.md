@@ -1,21 +1,21 @@
 ---
 jurisdiction: "AG"
 number: "122.200"
-title: "Gesetz über die Einwohner- und Objektregister sowie das Meldewesen"
+title: "Gesetz über die Register und das Meldewesen"
 lang: "de"
-version: "2018-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/122.200/versions/2580/show_as_json"
+version: "2021-09-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/122.200/versions/3288/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1413"
 format: "lexwork"
 ---
 
 122.200
 
-Gesetz<br>über die Einwohner- und Objektregister sowie das Meldewesen
+Gesetz<br>über die Register und das Meldewesen \*
 
 (Register- und Meldegesetz, RMG)
 
-Vom 18.11.2008 (Stand 01.01.2018)
+Vom 18.11.2008 (Stand 01.09.2021)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -31,7 +31,7 @@ beschliesst:
 
 - a) die Vereinfachung des Verkehrs zwischen Einwohnerinnen und Einwohnern und den öffentlichen Organen gemäss § 3 lit. c des Gesetzes über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen (IDAG) vom 24. Oktober 2006[^2],
 - b) die Regelung des Meldewesens,
-- c) die Registrierung von Einwohnerinnen und Einwohnern sowie von Objekten,
+- c) \* die Registrierung von Einwohnerinnen und Einwohnern sowie die Nachführung des eidgenössischen Gebäude- und Wohnungsregisters (GWR),
 - d) der Vollzug der Registerharmonisierung des Bundes und die Bereitstellung der Grundlagen für statistische Aufgaben des Bundes und des Kantons.
 
 ###### § 2 Hauptwohnsitz
@@ -58,17 +58,17 @@ beschliesst:
 
 <sup>1</sup> Die öffentlichen Organe dürfen die Versichertennummer gemäss Art. 50c des Bundesgesetzes über die Alters- und Hinterlassenenversicherung (AHVG) vom 20. Dezember 1946[^3] zur Erfüllung ihrer Aufgaben verwenden.
 
-<sup>2</sup> Der Kanton kann Objekteigentümerinnen und Objekteigentümern ohne Versichertennummer zur Identifikation eine Zeichenfolge zuordnen, die keine Rückschlüsse auf die Person zulässt. Diese Identifikation darf wie die Versichertennummer gemäss Absatz 1 verwendet werden.
+<sup>2</sup> Der Kanton kann Eigentümerinnen und Eigentümern von Grundstücken, Gebäuden und Wohnungen ohne Versichertennummer zur Identifikation eine Zeichenfolge zuordnen, die keine Rückschlüsse auf die Person zulässt. Diese Identifikation darf wie die Versichertennummer gemäss Absatz 1 verwendet werden. \*
 
-###### § 6 Objektidentifikation
+###### § 6 Grundstück-, Gebäude- und Wohnungsidentifikation \*
 
-<sup>1</sup> Objekte gemäss diesem Gesetz sind Strassen, Grundstücke, Gebäude und Wohnungen.
+<sup>1</sup> … \*
 
 <sup>2</sup> Die Identifikation eines Grundstücks entspricht der Bezeichnung im Grundbuch.
 
-<sup>3</sup> Die Identifikation eines Gebäudes erfolgt durch den Gebäudeidentifikator nach dem Gebäude- und Wohnungsregister (GWR) gemäss Art. 10 Abs. 3<sup>bis</sup> des Bundesstatistikgesetzes (BStatG) vom 9. Oktober 1992[^4] sowie der Verordnung über das eidgenössische Gebäude- und Wohnungsregister (GWR-VO) vom 31. Mai 2000[^5].
+<sup>3</sup> Die Identifikation eines Gebäudes erfolgt durch den Gebäudeidentifikator des BFS (EGID) nach dem GWR gemäss Art. 10 Abs. 3<sup>bis</sup> des Bundesstatistikgesetzes (BStatG) vom 9. Oktober 1992[^4] sowie gemäss der Verordnung über das eidgenössische Gebäude- und Wohnungsregister (VGWR) vom 9. Juni 2017[^5]. \*
 
-<sup>4</sup> Die Identifikation einer Wohnung erfolgt durch den Wohnungsidentifikator nach dem GWR sowie durch eine administrative Wohnungsnummer.
+<sup>4</sup> Die Identifikation einer Wohnung erfolgt durch den Wohnungsidentifikator (EWID) nach dem GWR sowie durch eine administrative Wohnungsnummer. \*
 
 # 2. Melde- und Auskunftspflichten
 
@@ -81,7 +81,18 @@ beschliesst:
 - a) innerhalb der Gemeinde beziehungsweise des Gebäudes umziehen,
 - b) ihren Haupt- oder Nebenwohnsitz aufgeben.
 
-<sup>3</sup> Mit der Erfüllung der Meldepflichten gegenüber der Zuzugs- und Wegzugsgemeinde erfüllen die Einwohnerinnen und Einwohner gleichzeitig allfällige Pflichten zur Mitteilung von Adressänderungen gegenüber den öffentlichen Organen, die an das kantonale Einwohner- beziehungsweise Objektregister angeschlossen sind.
+<sup>3</sup> Mit der Erfüllung der Meldepflichten gegenüber der Zuzugs- und Wegzugsgemeinde erfüllen die Einwohnerinnen und Einwohner gleichzeitig allfällige Pflichten zur Mitteilung von Adressänderungen gegenüber den öffentlichen Organen, die an das kantonale Einwohnerregister angeschlossen sind. \*
+
+###### § 7a \* Elektronische Meldungen
+
+<sup>1</sup> Die Gemeinden sind verpflichtet, in folgenden Bereichen elektronische Meldungen zu ermöglichen:
+
+- a) Umzugsmeldungen,
+- b) Identifikationsprüfung der meldepflichtigen Personen,
+- c) Erstellung und Eingabe der Meldungen Dritter,
+- d) Meldung der GWR-Daten.
+
+<sup>2</sup> Der Regierungsrat regelt die Umsetzung, insbesondere die Anwendung der technischen Standards, durch Verordnung.
 
 ###### § 8 b) Personen mit Grundeigentum
 
@@ -89,18 +100,20 @@ beschliesst:
 
 ###### § 9 Auskunfts- und Hinterlegungspflicht
 
-<sup>1</sup> Die nach diesem Gesetz verpflichteten Personen haben der Gemeinde wahrheitsgemäss Auskunft über die im Einwohner- oder Objektregister zu erfassenden Tatsachen zu geben, falls erforderlich zu belegen und auf Verlangen persönlich vorzusprechen.
+<sup>1</sup> Die gemäss diesem Gesetz verpflichteten Personen haben der Gemeinde wahrheitsgemäss und vollständig Auskunft über die im Einwohnerregister und im GWR zu erfassenden Tatsachen zu geben, falls erforderlich zu belegen und auf Verlangen persönlich vorzusprechen. Die Auskunftspflicht besteht auch bei umstrittener Meldepflicht. \*
 
-<sup>2</sup> Volljährige schweizerische Staatsangehörige haben in der Hauptwohnsitzgemeinde den Heimatschein oder gleichbedeutende Schriften zu hinterlegen.
+<sup>2</sup> … \*
 
-<sup>3</sup> In der Nebenwohnsitzgemeinde haben schweizerische Staatsangehörige mit Hauptwohnsitz in der Schweiz den Heimatausweis oder gleichbedeutende Schriften zu hinterlegen.
+<sup>3</sup> … \*
+
+<sup>4</sup> Der Regierungsrat bestimmt die bei der Anmeldung zu hinterlegenden Dokumente durch Verordnung. \*
 
 ###### § 10 Pflichten bei Vermietung und Logisgabe sowie bei der Führung von Kollektivhaushalten
 
-<sup>1</sup> Personen, die Wohnraum vermieten oder verwalten, Untermietverhältnisse abschliessen oder anderen Personen während mindestens drei aufeinanderfolgenden Monaten oder drei Monaten innerhalb eines Jahrs Logis geben, sind verpflichtet,
+<sup>1</sup> Vermietende, Untervermietende, Liegenschaftsverwaltungen und Logisgebende, bei denen sich dieselben Personen während mindestens drei aufeinanderfolgenden Monaten oder drei Monaten innerhalb eines Jahrs aufhalten, sind verpflichtet, \*
 
-- a) ein-, um- und wegziehende Personen der Einwohnerkontrolle zu melden,
-- b) in Mietverträgen oder Wohnbestätigungen die administrative Wohnungsnummer aufzuführen,
+- a) \* Name, Adresse und Nutzungsbeginn beziehungsweise Nutzungsende ein-, um- und wegziehender Personen der Einwohnerkontrolle zu melden,
+- b) \* in Mietverträgen oder Wohnbestätigungen die Gebäudeadresse und die administrative Wohnungsnummer aufzuführen,
 - c) auf Verlangen Mieter- und Wohnungslisten zur Verfügung zu stellen.
 
 <sup>3</sup> Leiterinnen und Leiter von Kollektivhaushalten melden der Einwohnerkontrolle der Gemeinde alle Bewohnerinnen und Bewohner, die sich seit mindestens drei aufeinanderfolgenden Monaten oder während drei Monaten innerhalb eines Jahrs in ihrem Kollektivhaushalt aufhalten. Der Regierungsrat kann dazu Ausführungsvorschriften erlassen.
@@ -115,47 +128,52 @@ beschliesst:
 
 ###### § 13 Meldepflicht von Gebäudeversicherung und Grundbuchämtern
 
-<sup>1</sup> Aargauische Gebäudeversicherung und Grundbuchämter melden den Gemeinden jede einwohner- und objektregisterrelevante Änderung.
+<sup>1</sup> Aargauische Gebäudeversicherung und Grundbuchämter melden den Gemeinden diejenigen Änderungen, die diese zur Erfüllung ihrer Aufgaben benötigen. \*
 
 ###### § 14 Meldefristen
 
-<sup>1</sup> Für die im 2. Abschnitt dieses Gesetzes genannten Meldepflichten gilt eine Frist von 14 Tagen.
+<sup>1</sup> Für die im 2. Abschnitt dieses Gesetzes genannten Meldepflichten gilt eine Frist von 14 Tagen ab Ereignisdatum. \*
+
+<sup>2</sup> Zieht eine Person ins Ausland, hat die Abmeldung spätestens 14 Tage vor der Ausreise zu erfolgen. \*
 
 # 3. Aufgaben der Gemeinden
 
-###### § 15 Einwohner- und Objektregister
+###### § 15 Registrierung und Nachführung \*
 
 <sup>1</sup> Die Gemeinden registrieren
 
 - a) Einwohnerinnen und Einwohner,
-- b) in der Gemeinde geplante und gelegene Objekte,
-- c) natürliche Personen ohne Haupt- oder Nebenwohnsitz in der Gemeinde und juristische Personen sowie Kollektiv- und Kommandit-gesellschaften, wenn diese über Grundeigentum in der Gemeinde verfügen.
+- b) \* …
+- c) natürliche Personen ohne Haupt- oder Nebenwohnsitz in der Gemeinde und juristische Personen sowie Kollektiv- und Kommanditgesellschaften, wenn diese über Grundeigentum in der Gemeinde verfügen.
 
-<sup>2</sup> Einwohner- und Objektregister werden elektronisch geführt und unter Verwendung der Objektidentifikatoren miteinander verknüpft.
+<sup>1<sup>bis</sup></sup> Sie führen das GWR gemäss den Art. 7 und 8 VGWR nach. \*
 
-<sup>3</sup> Die in den Einwohner- und Objektregistern zu führenden Merkmale sind mit ihren Ausprägungen, Nomenklaturen und Codierungen in den Merkmalskatalogen des Bundes beschrieben. Der Regierungsrat kann zusätzliche Merkmale festlegen, die zur Erfüllung der kantonalen Aufgaben notwendig sind.
+<sup>2</sup> Einwohnerregister und GWR werden elektronisch geführt und unter Verwendung von EGID und EWID miteinander verknüpft. \*
+
+<sup>3</sup> Die in den Einwohnerregistern und im GWR zu führenden Merkmale sind mit ihren Ausprägungen, Nomenklaturen und Codierungen in den Merkmalskatalogen des Bundes beschrieben. Der Regierungsrat kann durch Verordnung zusätzliche Merkmale festlegen, die zur Erfüllung der kantonalen Aufgaben notwendig sind. \*
 
 <sup>4</sup> Die Gemeinden können weitere Merkmale festlegen, die zur Erfüllung der kommunalen Aufgaben notwendig sind.
 
 ###### § 15a \* Zugriff durch öffentliche Organe
 
-<sup>1</sup> Die Gemeinden dürfen kommunalen öffentlichen Organen Zugriff auf das Einwohnerregister ihrer Gemeinde erteilen, soweit dies zur Erfüllung von deren Aufgaben nötig und verhältnismässig ist. Der Gemeinderat ist auf begründeten Antrag des kommunalen öffentlichen Organs für die Erteilung der Nutzungsberechtigung zuständig. Die Vorschriften über die Erteilung der Zugriffsberechtigungen auf das kantonale Einwohner- und Objektregister gelten sinngemäss.
+<sup>1</sup> Die Gemeinden dürfen kommunalen öffentlichen Organen Zugriff auf das Einwohnerregister ihrer Gemeinde erteilen, soweit dies zur Erfüllung von deren Aufgaben nötig und verhältnismässig ist. Der Gemeinderat ist auf begründeten Antrag des kommunalen öffentlichen Organs für die Erteilung der Nutzungsberechtigung zuständig. Die Vorschriften über die Erteilung der Zugriffsberechtigungen auf das kantonale Einwohnerregister und die Verwendung der GWR-Daten gelten sinngemäss. \*
 
 <sup>2</sup> Landeskirchen und Kirchgemeinden dürfen die Daten von Angehörigen ihrer Konfession abrufen oder sich die entsprechenden Mutationen zustellen lassen.
 
-<sup>3</sup> Der Zugriff auf die kommunalen Einwohner- und Objektregister ist unentgeltlich.
+<sup>3</sup> Der Zugriff auf die kommunalen Einwohnerregister und auf das GWR ist unentgeltlich. \*
 
 ###### § 16 Verantwortlichkeit und Aufgaben
 
-<sup>1</sup> Die Gemeinden führen eine Einwohnerkontrolle und organisieren die Objektverwaltung.
+<sup>1</sup> Die Gemeinden führen ein Einwohnerregister und regeln die Nachführung des GWR. \*
 
-<sup>2</sup> Sie bestimmen je eine verantwortliche Person und deren Stellvertretung für die Einwohnerkontrolle und die Objektverwaltung.
+<sup>2</sup> Sie bestimmen dazu je eine verantwortliche Person und deren Stellvertretung. \*
 
-<sup>3</sup> Die Einwohnerkontrolle und die Objektverwaltung
+<sup>3</sup> Die jeweils verantwortlichen Personen \*
 
 - a) nehmen die Meldungen entgegen, verarbeiten sie und treffen die notwendigen Erhebungen,
-- b) sind für Richtigkeit, Vollständigkeit und Aktualität der Einwohner- und Objektregister zuständig,
-- c) leiten die Änderungen der Daten der Einwohner- und Objektregister an das kantonale Einwohner- beziehungsweise Objektregister weiter und transferieren periodisch die gesamten Datenbestände.
+- b) \* sind für Richtigkeit, Vollständigkeit und Aktualität der Einwohnerregister und des GWR zuständig,
+- c) \* leiten die Änderungen der Daten der Einwohnerregister an das kantonale Einwohnerregister weiter und transferieren periodisch die gesamten Datenbestände,
+- d) \* führen die Daten des GWR gemäss den Vorgaben des Bundes und des Kantons nach.
 
 <sup>4</sup> Die Einwohnerkontrolle
 
@@ -165,7 +183,7 @@ beschliesst:
 - d) stellt Bescheinigungen und Bestätigungen sowie die für die Begründung eines Nebenwohnsitzes erforderlichen Dokumente aus,
 - e) bewahrt die hinterlegten Schriften auf.
 
-<sup>5</sup> Die Gemeinden sind verpflichtet, Verfahren, Funktionalität und Anbindung ihrer Einwohner- und Objektregister an die Standards des kantonalen Einwohner- beziehungsweise Objektregisters zu gewährleisten.
+<sup>5</sup> Die Gemeinden sind verpflichtet, Verfahren, Funktionalität und Anbindung ihrer Einwohnerregister und ihrer GWR an die Standards des kantonalen Einwohnerregisters beziehungsweise an das GWR zu gewährleisten. \*
 
 ###### § 17 Übertragung an Dritte
 
@@ -173,17 +191,19 @@ beschliesst:
 
 ###### § 18 Bearbeitungsweise
 
-<sup>1</sup> Die Gemeinden verarbeiten Meldungen, welche die Einwohner- oder Objektregister betreffen, raschestmöglich und melden die Mutationen umgehend an das kantonale Einwohner- beziehungsweise Objektregister.
+<sup>1</sup> Die Gemeinden verarbeiten Meldungen, welche die Einwohnerregister oder das GWR betreffen, schnellstmöglich und melden die Mutationen umgehend an das kantonale Einwohnerregister beziehungsweise an das GWR. \*
 
 # 4. Aufgaben des Kantons
 
-###### § 19 Kantonales Einwohner- und Objektregister
+###### § 19 Einwohnerregister und Datenverwendung GWR-Replikat \*
 
-<sup>1</sup> Der Kanton betreibt ein Einwohner- und ein Objektregister. Diese enthalten die nach den Vorschriften von Bund und Kanton erforderlichen Merkmale und Weitermeldungen der kommunalen Einwohner- und lokal geführten Objektregister als gespiegelte Datensätze. Der Regierungsrat kann einzelne, nach kantonalem Recht erforderliche Merkmale von der Spiegelung auf das kantonale Einwohnerregister ausnehmen.
+<sup>1</sup> Der Kanton betreibt ein Einwohnerregister, das die gemäss den Vorschriften von Bund und Kanton erforderlichen Merkmale und Weitermeldungen der kommunalen Einwohnerregister als gespiegelte Datensätze enthält. Der Regierungsrat kann durch Verordnung einzelne, gemäss kantonalem Recht erforderliche Merkmale von der Spiegelung auf das kantonale Einwohnerregister ausnehmen. \*
 
-<sup>2</sup> Nach Bedarf der Gemeinden stellt ihnen der Kanton entgeltlich das kantonale System zur Führung des Objektregisters zur Verfügung.
+<sup>1<sup>bis</sup></sup> Er bezieht die Daten für das GWR-Replikat vom Bund. Auf begründetes Gesuch hin können kantonale und kommunale öffentliche Organe diese Daten nutzen. \*
 
-<sup>3</sup> Die Daten des kantonalen Einwohnerregisters und des kantonalen Objektregisters werden über die Objektidentifikation miteinander verknüpft.
+<sup>2</sup> … \*
+
+<sup>3</sup> Die Daten des kantonalen Einwohnerregisters und die vom Bund bezogenen Daten des GWR werden unter Verwendung von EGID und EWID miteinander verknüpft. \*
 
 ###### § 20 Verantwortlichkeit und Aufgaben
 
@@ -191,21 +211,22 @@ beschliesst:
 
 - a) Sicherstellung des Datenaustauschs zwischen den Gemeinden im Kanton,
 - b) Sicherstellung des Datenaustauschs über die nationale Datenaustauschplattform zwischen eidgenössischen, kantonalen und kommunalen Behörden und Registern nach den Vorschriften von Bund und Kanton,
-- c) Schnittstelle zu den angeschlossenen kantonalen öffentlichen Organen und den Gemeinden.
+- c) \* Schnittstelle zu den angeschlossenen kantonalen öffentlichen Organen und den Gemeinden,
+- d) \* Information über die angeschlossenen Organe.
 
 ###### § 21 Zugriff und Datenbekanntgabe a) An öffentliche Organe
 
-<sup>1</sup> Die kantonalen und kommunalen öffentlichen Organe dürfen vom kantonalen Einwohner- beziehungsweise Objektregister diejenigen Daten abrufen oder sich diejenigen Mutationen zustellen lassen, die sie zur Erfüllung ihrer gesetzlichen Aufgaben benötigen. Das zuständige Departement teilt auf begründeten Antrag der öffentlichen Organe die Nutzungsberechtigungen zu.
+<sup>1</sup> Die kantonalen und kommunalen öffentlichen Organe dürfen vom kantonalen Einwohnerregister diejenigen Daten abrufen oder sich diejenigen Mutationen zustellen lassen, die sie zur Erfüllung ihrer Aufgaben benötigen. Das zuständige Departement teilt auf begründeten Antrag der öffentlichen Organe die Nutzungsberechtigungen zu. \*
 
 <sup>2</sup> Einwohnerkontrollen und die für die Objektverwaltung zuständigen Stellen dürfen auf alle ihre eigene Gemeinde betreffenden Daten Zugriff nehmen und diese auf eigenen Datenträgern speichern.
 
 <sup>3</sup> Besonders schützenswerte Personendaten dürfen nur abgerufen werden, wenn dies durch ausdrückliche gesetzliche Vorschrift erlaubt ist.
 
-<sup>4</sup> Landeskirchen und Kirchgemeinden dürfen die Daten von Angehörigen ihrer Konfession abrufen oder sich die entsprechenden Mutationen zustellen lassen.
+<sup>4</sup> Anerkannte Landeskirchen und Kirchgemeinden dürfen die Daten von Angehörigen ihrer Konfession abrufen oder sich die entsprechenden Mutationen zustellen lassen. \*
 
 <sup>5</sup> Der für die Erstellung von Statistiken zuständigen kantonalen Behörde dürfen alle, auch besonders schützenswerte, Personendaten im Abrufverfahren bekannt gegeben werden, wenn die Voraussetzungen von § 19 IDAG eingehalten sind.
 
-<sup>6</sup> Der Zugriff auf das kantonale Einwohner- beziehungsweise Objektregister ist unentgeltlich.
+<sup>6</sup> Der Zugriff auf das kantonale Einwohnerregister ist unentgeltlich. \*
 
 ###### § 22 b) An Dritte
 
@@ -218,29 +239,35 @@ beschliesst:
 
 <sup>3</sup> Allfällige Datensperren in den kommunalen Einwohnerregistern gelten auch für das kantonale Einwohnerregister.
 
-<sup>4</sup> Der Regierungsrat regelt den Bezug von Gebühren durch das zuständige Departement. Die maximale Gebühr für eine Einzelauskunft beträgt Fr. 20.–, für Listenauskünfte Fr. –.10 pro Person, mindestens jedoch Fr. 100.–.
+<sup>4</sup> Der Regierungsrat regelt durch Verordnung den Bezug von Gebühren durch das zuständige Departement. Die maximale Gebühr für eine Einzelauskunft beträgt Fr. 20.–, für Listenauskünfte Fr. –.10 pro Person, mindestens jedoch Fr. 100.–. \*
+
+<sup>5</sup> Er kann die Gebühren in besonderen Fällen, wie etwa bei Listenauskünften an gemeinnützige Institutionen oder bei Bedürftigkeit, ermässigen oder erlassen. \*
 
 # 5. Weitere Bestimmungen
 
 ###### § 23 Prüfung der Übereinstimmung
 
-<sup>1</sup> Die Gemeinden arbeiten bei der periodischen Prüfung der Übereinstimmung ihrer Einwohner- und Objektdaten sowie bei allfälligen Korrekturen mit dem Kanton zusammen.
+<sup>1</sup> Die Gemeinden arbeiten bei der periodischen Prüfung der Übereinstimmung ihrer Einwohnerregister- und GWR-Daten sowie bei allfälligen Korrekturen mit Bund und Kanton zusammen. \*
 
 ###### § 24 Kosten der Register
 
-<sup>1</sup> Die Gemeinden tragen die Kosten für die Erhebung und Erfassung der Daten der meldepflichtigen Einwohnerinnen und Einwohner und Objekte.
+<sup>1</sup> Die Gemeinden tragen die Kosten für die Erhebung und Erfassung der Daten der meldepflichtigen Einwohnerinnen und Einwohner sowie für die Nachführung des GWR. \*
 
-<sup>2</sup> Sie bezahlen einen kostendeckenden Betrag für die Führung ihrer Objektdaten im kantonalen System.
+<sup>2</sup> … \*
 
 ###### § 25 Gebühren und Kosten
 
-<sup>1</sup> Der Regierungsrat regelt den Bezug von Gebühren durch die Gemeinde. Die maximale Gebühr für eine Einzelauskunft oder Bescheinigung beträgt Fr. 20.–, für Listenauskünfte Fr. –.10 pro Person, mindestens jedoch Fr. 100.–.
+<sup>1</sup> Der Regierungsrat regelt durch Verordnung den Bezug von Gebühren durch die Gemeinde. Die maximale Gebühr für eine Einzelauskunft oder Bescheinigung beträgt Fr. 20.–, für Listenauskünfte Fr. –.10 pro Person, mindestens jedoch Fr. 50.–. \*
 
 <sup>2</sup> Anmeldungen und Auskünfte gemäss den §§ 7–13 sind unentgeltlich.
 
+###### § 25a \* Ermässigung oder Erlass von Gebühren
+
+<sup>1</sup> Die Gemeinden können die Gebühren in besonderen Fällen, wie etwa bei Listenauskünften an gemeinnützige Institutionen oder bei Bedürftigkeit, ermässigen oder erlassen.
+
 ###### § 26 Strafbestimmungen
 
-<sup>1</sup> Bei Nichtbefolgen der Pflichten nach den §§ 7–10 trotz Aufforderung kann der Gemeinderat Bussen bis Fr. 500.– aussprechen.
+<sup>1</sup> Bei Nichtbefolgen der Pflichten gemäss den §§ 7–10 trotz Aufforderung kann der Gemeinderat Bussen bis Fr. 2'000.– aussprechen. \*
 
 # 6. Schluss- und Übergangsbestimmungen
 
@@ -261,6 +288,10 @@ beschliesst:
 <sup>2</sup> Sie sind verpflichtet, bei der Prüfung des Datenaustauschs und der Meldevorgänge ab 1. Juli 2009 mitzuwirken. Sie haben ihre Einwohner- und Objektdaten bis 31. März 2010 auf Richtigkeit und Vollständigkeit zu überprüfen und zu bereinigen.
 
 <sup>3</sup> Der Regierungsrat kann die Übergangsfrist erstrecken.
+
+###### § 29a \* Übergangsbestimmung für Statistiklieferung
+
+<sup>1</sup> Der Abschluss der ersten Baustatistiklieferung an den Bund nach Inkrafttreten der Änderung vom 17. September 2019 erfolgt gemäss bisherigem Recht.
 
 ###### § 30 Keine Anpassung bestehender Mietverträge
 
@@ -294,13 +325,119 @@ Schmid
 |---|---|---|---|---|
 | 18.11.2008 | 01.05.2009 | Erlass | Erstfassung | 2009 S. 49 |
 | 27.06.2017 | 01.01.2018 | § 15a | eingefügt | 2017/9-09 |
+| 17.09.2019 | 01.09.2021 | Erlasstitel | geändert | 2021/09-01 |
+| 17.09.2019 | 01.09.2021 | § 1 Abs. 1, lit. c) | geändert | 2021/09-01 |
+| 17.09.2019 | 01.09.2021 | § 5 Abs. 2 | geändert | 2021/09-01 |
+| 17.09.2019 | 01.09.2021 | § 6 | Titel geändert | 2021/09-01 |
+| 17.09.2019 | 01.09.2021 | § 6 Abs. 1 | aufgehoben | 2021/09-01 |
+| 17.09.2019 | 01.09.2021 | § 6 Abs. 3 | geändert | 2021/09-01 |
+| 17.09.2019 | 01.09.2021 | § 6 Abs. 4 | geändert | 2021/09-01 |
+| 17.09.2019 | 01.09.2021 | § 7 Abs. 3 | geändert | 2021/09-01 |
+| 17.09.2019 | 01.09.2021 | § 7a | eingefügt | 2021/09-01 |
+| 17.09.2019 | 01.09.2021 | § 9 Abs. 1 | geändert | 2021/09-01 |
+| 17.09.2019 | 01.09.2021 | § 9 Abs. 2 | aufgehoben | 2021/09-01 |
+| 17.09.2019 | 01.09.2021 | § 9 Abs. 3 | aufgehoben | 2021/09-01 |
+| 17.09.2019 | 01.09.2021 | § 9 Abs. 4 | eingefügt | 2021/09-01 |
+| 17.09.2019 | 01.09.2021 | § 10 Abs. 1 | geändert | 2021/09-01 |
+| 17.09.2019 | 01.09.2021 | § 10 Abs. 1, lit. a) | geändert | 2021/09-01 |
+| 17.09.2019 | 01.09.2021 | § 10 Abs. 1, lit. b) | geändert | 2021/09-01 |
+| 17.09.2019 | 01.09.2021 | § 13 Abs. 1 | geändert | 2021/09-01 |
+| 17.09.2019 | 01.09.2021 | § 14 Abs. 1 | geändert | 2021/09-01 |
+| 17.09.2019 | 01.09.2021 | § 14 Abs. 2 | eingefügt | 2021/09-01 |
+| 17.09.2019 | 01.09.2021 | § 15 | Titel geändert | 2021/09-01 |
+| 17.09.2019 | 01.09.2021 | § 15 Abs. 1, lit. b) | aufgehoben | 2021/09-01 |
+| 17.09.2019 | 01.09.2021 | § 15 Abs. 1<sup>bis</sup> | eingefügt | 2021/09-01 |
+| 17.09.2019 | 01.09.2021 | § 15 Abs. 2 | geändert | 2021/09-01 |
+| 17.09.2019 | 01.09.2021 | § 15 Abs. 3 | geändert | 2021/09-01 |
+| 17.09.2019 | 01.09.2021 | § 15a Abs. 1 | geändert | 2021/09-01 |
+| 17.09.2019 | 01.09.2021 | § 15a Abs. 3 | geändert | 2021/09-01 |
+| 17.09.2019 | 01.09.2021 | § 16 Abs. 1 | geändert | 2021/09-01 |
+| 17.09.2019 | 01.09.2021 | § 16 Abs. 2 | geändert | 2021/09-01 |
+| 17.09.2019 | 01.09.2021 | § 16 Abs. 3 | geändert | 2021/09-01 |
+| 17.09.2019 | 01.09.2021 | § 16 Abs. 3, lit. b) | geändert | 2021/09-01 |
+| 17.09.2019 | 01.09.2021 | § 16 Abs. 3, lit. c) | geändert | 2021/09-01 |
+| 17.09.2019 | 01.09.2021 | § 16 Abs. 3, lit. d) | eingefügt | 2021/09-01 |
+| 17.09.2019 | 01.09.2021 | § 16 Abs. 5 | geändert | 2021/09-01 |
+| 17.09.2019 | 01.09.2021 | § 18 Abs. 1 | geändert | 2021/09-01 |
+| 17.09.2019 | 01.09.2021 | § 19 | Titel geändert | 2021/09-01 |
+| 17.09.2019 | 01.09.2021 | § 19 Abs. 1 | geändert | 2021/09-01 |
+| 17.09.2019 | 01.09.2021 | § 19 Abs. 1<sup>bis</sup> | eingefügt | 2021/09-01 |
+| 17.09.2019 | 01.09.2021 | § 19 Abs. 2 | aufgehoben | 2021/09-01 |
+| 17.09.2019 | 01.09.2021 | § 19 Abs. 3 | geändert | 2021/09-01 |
+| 17.09.2019 | 01.09.2021 | § 20 Abs. 1, lit. c) | geändert | 2021/09-01 |
+| 17.09.2019 | 01.09.2021 | § 20 Abs. 1, lit. d) | eingefügt | 2021/09-01 |
+| 17.09.2019 | 01.09.2021 | § 21 Abs. 1 | geändert | 2021/09-01 |
+| 17.09.2019 | 01.09.2021 | § 21 Abs. 4 | geändert | 2021/09-01 |
+| 17.09.2019 | 01.09.2021 | § 21 Abs. 6 | geändert | 2021/09-01 |
+| 17.09.2019 | 01.09.2021 | § 22 Abs. 4 | geändert | 2021/09-01 |
+| 17.09.2019 | 01.09.2021 | § 22 Abs. 5 | eingefügt | 2021/09-01 |
+| 17.09.2019 | 01.09.2021 | § 23 Abs. 1 | geändert | 2021/09-01 |
+| 17.09.2019 | 01.09.2021 | § 24 Abs. 1 | geändert | 2021/09-01 |
+| 17.09.2019 | 01.09.2021 | § 24 Abs. 2 | aufgehoben | 2021/09-01 |
+| 17.09.2019 | 01.09.2021 | § 25 Abs. 1 | geändert | 2021/09-01 |
+| 17.09.2019 | 01.09.2021 | § 25a | eingefügt | 2021/09-01 |
+| 17.09.2019 | 01.09.2021 | § 26 Abs. 1 | geändert | 2021/09-01 |
+| 17.09.2019 | 01.09.2021 | § 29a | eingefügt | 2021/09-01 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 18.11.2008 | 01.05.2009 | Erstfassung | 2009 S. 49 |
+| Erlasstitel | 17.09.2019 | 01.09.2021 | geändert | 2021/09-01 |
+| § 1 Abs. 1, lit. c) | 17.09.2019 | 01.09.2021 | geändert | 2021/09-01 |
+| § 5 Abs. 2 | 17.09.2019 | 01.09.2021 | geändert | 2021/09-01 |
+| § 6 | 17.09.2019 | 01.09.2021 | Titel geändert | 2021/09-01 |
+| § 6 Abs. 1 | 17.09.2019 | 01.09.2021 | aufgehoben | 2021/09-01 |
+| § 6 Abs. 3 | 17.09.2019 | 01.09.2021 | geändert | 2021/09-01 |
+| § 6 Abs. 4 | 17.09.2019 | 01.09.2021 | geändert | 2021/09-01 |
+| § 7 Abs. 3 | 17.09.2019 | 01.09.2021 | geändert | 2021/09-01 |
+| § 7a | 17.09.2019 | 01.09.2021 | eingefügt | 2021/09-01 |
+| § 9 Abs. 1 | 17.09.2019 | 01.09.2021 | geändert | 2021/09-01 |
+| § 9 Abs. 2 | 17.09.2019 | 01.09.2021 | aufgehoben | 2021/09-01 |
+| § 9 Abs. 3 | 17.09.2019 | 01.09.2021 | aufgehoben | 2021/09-01 |
+| § 9 Abs. 4 | 17.09.2019 | 01.09.2021 | eingefügt | 2021/09-01 |
+| § 10 Abs. 1 | 17.09.2019 | 01.09.2021 | geändert | 2021/09-01 |
+| § 10 Abs. 1, lit. a) | 17.09.2019 | 01.09.2021 | geändert | 2021/09-01 |
+| § 10 Abs. 1, lit. b) | 17.09.2019 | 01.09.2021 | geändert | 2021/09-01 |
+| § 13 Abs. 1 | 17.09.2019 | 01.09.2021 | geändert | 2021/09-01 |
+| § 14 Abs. 1 | 17.09.2019 | 01.09.2021 | geändert | 2021/09-01 |
+| § 14 Abs. 2 | 17.09.2019 | 01.09.2021 | eingefügt | 2021/09-01 |
+| § 15 | 17.09.2019 | 01.09.2021 | Titel geändert | 2021/09-01 |
+| § 15 Abs. 1, lit. b) | 17.09.2019 | 01.09.2021 | aufgehoben | 2021/09-01 |
+| § 15 Abs. 1<sup>bis</sup> | 17.09.2019 | 01.09.2021 | eingefügt | 2021/09-01 |
+| § 15 Abs. 2 | 17.09.2019 | 01.09.2021 | geändert | 2021/09-01 |
+| § 15 Abs. 3 | 17.09.2019 | 01.09.2021 | geändert | 2021/09-01 |
 | § 15a | 27.06.2017 | 01.01.2018 | eingefügt | 2017/9-09 |
+| § 15a Abs. 1 | 17.09.2019 | 01.09.2021 | geändert | 2021/09-01 |
+| § 15a Abs. 3 | 17.09.2019 | 01.09.2021 | geändert | 2021/09-01 |
+| § 16 Abs. 1 | 17.09.2019 | 01.09.2021 | geändert | 2021/09-01 |
+| § 16 Abs. 2 | 17.09.2019 | 01.09.2021 | geändert | 2021/09-01 |
+| § 16 Abs. 3 | 17.09.2019 | 01.09.2021 | geändert | 2021/09-01 |
+| § 16 Abs. 3, lit. b) | 17.09.2019 | 01.09.2021 | geändert | 2021/09-01 |
+| § 16 Abs. 3, lit. c) | 17.09.2019 | 01.09.2021 | geändert | 2021/09-01 |
+| § 16 Abs. 3, lit. d) | 17.09.2019 | 01.09.2021 | eingefügt | 2021/09-01 |
+| § 16 Abs. 5 | 17.09.2019 | 01.09.2021 | geändert | 2021/09-01 |
+| § 18 Abs. 1 | 17.09.2019 | 01.09.2021 | geändert | 2021/09-01 |
+| § 19 | 17.09.2019 | 01.09.2021 | Titel geändert | 2021/09-01 |
+| § 19 Abs. 1 | 17.09.2019 | 01.09.2021 | geändert | 2021/09-01 |
+| § 19 Abs. 1<sup>bis</sup> | 17.09.2019 | 01.09.2021 | eingefügt | 2021/09-01 |
+| § 19 Abs. 2 | 17.09.2019 | 01.09.2021 | aufgehoben | 2021/09-01 |
+| § 19 Abs. 3 | 17.09.2019 | 01.09.2021 | geändert | 2021/09-01 |
+| § 20 Abs. 1, lit. c) | 17.09.2019 | 01.09.2021 | geändert | 2021/09-01 |
+| § 20 Abs. 1, lit. d) | 17.09.2019 | 01.09.2021 | eingefügt | 2021/09-01 |
+| § 21 Abs. 1 | 17.09.2019 | 01.09.2021 | geändert | 2021/09-01 |
+| § 21 Abs. 4 | 17.09.2019 | 01.09.2021 | geändert | 2021/09-01 |
+| § 21 Abs. 6 | 17.09.2019 | 01.09.2021 | geändert | 2021/09-01 |
+| § 22 Abs. 4 | 17.09.2019 | 01.09.2021 | geändert | 2021/09-01 |
+| § 22 Abs. 5 | 17.09.2019 | 01.09.2021 | eingefügt | 2021/09-01 |
+| § 23 Abs. 1 | 17.09.2019 | 01.09.2021 | geändert | 2021/09-01 |
+| § 24 Abs. 1 | 17.09.2019 | 01.09.2021 | geändert | 2021/09-01 |
+| § 24 Abs. 2 | 17.09.2019 | 01.09.2021 | aufgehoben | 2021/09-01 |
+| § 25 Abs. 1 | 17.09.2019 | 01.09.2021 | geändert | 2021/09-01 |
+| § 25a | 17.09.2019 | 01.09.2021 | eingefügt | 2021/09-01 |
+| § 26 Abs. 1 | 17.09.2019 | 01.09.2021 | geändert | 2021/09-01 |
+| § 29a | 17.09.2019 | 01.09.2021 | eingefügt | 2021/09-01 |
 
 [^1]: SR 431.02
 [^2]: SAR 150.700
