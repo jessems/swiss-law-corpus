@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "20"
 title: "Gesetz über die Organisation von Regierung und Verwaltung"
 lang: "de"
-version: "2018-02-01"
-source: "https://www.lexfind.ch/tolv/184649/de"
+version: "2021-09-01"
+source: "https://www.lexfind.ch/tolv/236986/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10588"
 format: "pdf"
 ---
@@ -14,10 +14,10 @@ Gesetz
 über die Organisation von Regierung und
 Verwaltung
 (Organisationsgesetz, OG)
-vom 13. März 1995 (Stand 1. Februar 2018)
+vom 13. März 1995 (Stand 1. September 2021)
 
 Der Grosse Rat des Kantons Luzern,
-nach Einsicht in die Botschaft des Regierungsrates vom 24. Mai 1994 1, *
+nach Einsicht in die Botschaft des Regierungsrates vom 24. Mai 19941, *
 beschliesst:
 
 1 Regierung
@@ -68,8 +68,8 @@ Sitzungen des Regierungsrates teil.
 2
 
 Der Regierungsrat kann Behördenmitglieder, Mitarbeiter und Mitarbeiterinnen der
-kantonalen Verwaltung oder andere Sachkundige zu den Sitzungen beiziehen, wenn er es
-zu seiner Information und Meinungsbildung als angezeigt erachtet.
+kantonalen Verwaltung oder andere Sachkundige zu den Sitzungen beiziehen, wenn er
+es zu seiner Information und Meinungsbildung als angezeigt erachtet.
 
 § 4
 
@@ -385,6 +385,18 @@ der Verwaltungstätigkeit ausgerichtetes Controlling sicher.
 Das Weitere regeln das Gesetz über die Steuerung der Finanzen und Leistungen
 (FLG) vom 13. September 20105 und das Personalgesetz vom 26. Juni 20016.
 
+§ 21b * Informations-, Geschäftsverwaltungs- und Dokumentationssysteme, Datenbearbeitung
+Die Verwaltung führt zur Erfüllung ihrer gesetzlichen Aufgaben elektronische Informations-, Geschäftsverwaltungs- und Dokumentationssysteme.
+1
+
+2
+
+Sie bearbeitet Personendaten und Angaben über juristische Personen und Personengesellschaften des Handelsrechts sowie Sachdaten im Rahmen ihrer Aufgabenerfüllung.
+Vorbehalten bleiben die Bestimmungen der Datenschutz-, der Informatik- und der Archivgesetzgebung.
+3
+
+Der Regierungsrat kann weitere Vorschriften erlassen.
+
 2.2 Verwaltungsorganisation
 § 22
 
@@ -408,11 +420,23 @@ b.
 Bildungs- und Kulturdepartement,
 c.
 Finanzdepartement,
-d.
-Gesundheits- und Sozialdepartement,
-e.
-Justiz- und Sicherheitsdepartement.
 1
+
+5
+6
+
+SRL Nr. 600
+SRL Nr. 51
+
+8
+
+Nr. 20
+
+d.
+e.
+
+Gesundheits- und Sozialdepartement,
+Justiz- und Sicherheitsdepartement.
 
 § 24
 
@@ -425,15 +449,6 @@ weist der Regierungsrat den einzelnen Departementen und der Staatskanzlei die Au
 
 Die Zuweisung hat so zu erfolgen, dass die Sachzusammenhänge soweit möglich gewahrt bleiben, die Arbeitsabläufe erleichtert und die Aufgaben möglichst gleichmässig
 auf die Departemente verteilt werden.
-5
-6
-
-SRL Nr. 600
-SRL Nr. 51
-
-8
-
-Nr. 20
 
 § 24a *
 1
@@ -476,6 +491,10 @@ und bezeichnet ein anderes Mitglied als Stellvertreter oder Stellvertreterin. *
 
 Die Departementszuteilung ist zu veröffentlichen.
 
+Nr. 20
+
+9
+
 § 27
 1
 2
@@ -498,20 +517,14 @@ Er oder sie ist insbesondere verantwortlich für *
 a. * die zweckmässige Organisation des Departements,
 b. * die unmittelbare Aufsicht über die Verwaltungseinheiten des Departements,
 c. * die Vorbereitung der Regierungsgeschäfte,
-
-Nr. 20
-
-9
-
-d. *
-
-den Vollzug der Regierungsratsbeschlüsse, soweit in der Rechtsordnung nichts
+d. * den Vollzug der Regierungsratsbeschlüsse, soweit in der Rechtsordnung nichts
 anderes bestimmt ist.
 3
 Er oder sie informiert den Regierungsrat rechtzeitig über *
 a. * Ereignisse und Entwicklungen im Aufgabenbereich des Departements, die für den
 Kanton bedeutsam sein können,
-b. * Verhandlungen über wichtige Verträge und Verhandlungen in interkantonalen Gremien im Aufgabenbereich des Departements,
+b. * Verhandlungen über wichtige Verträge und Verhandlungen in interkantonalen
+Gremien im Aufgabenbereich des Departements,
 c. * wichtige Vorgänge im Departement, insbesondere wenn sie Auswirkungen auf die
 gesamte Verwaltung haben können.
 
@@ -541,6 +554,10 @@ Mitarbeiter und Mitarbeiterinnen ernennen.
 Die persönlichen Mitarbeiter und Mitarbeiterinnen stehen in einem privatrechtlichen
 Arbeitsverhältnis zum Staat. Sie dürfen lediglich Stabsfunktionen übernehmen. *
 
+10
+
+Nr. 20
+
 § 31
 
 Departementssekretariat
@@ -560,10 +577,6 @@ Das Departementssekretariat gilt organisations- und personalrechtlich als Dienst
 Departementale Projektorganisationen
 Der Departementsvorsteher oder die Departementsvorsteherin kann für die Vorbereitung departementaler Aufgaben Arbeitsgruppen, Koordinationsstellen oder Projektleitungen einsetzen.
 1
-
-10
-
-Nr. 20
 
 2
 
@@ -597,6 +610,10 @@ Umfang sind. Sie stellen dafür auf der Basis der Vollkosten und zu marktgerecht
 
 Die Erfüllung der Hauptaufgaben darf dadurch nicht eingeschränkt werden.
 
+Nr. 20
+
+11
+
 § 34
 
 Gliederung
@@ -620,10 +637,6 @@ Dienststellenleiter, Dienststellenleiterinnen
 Die Dienststellenleiter und -leiterinnen führen die Dienststellen nach den Grundsätzen
 der §§ 21 und 21a und im Rahmen der vom Departementsvorsteher oder von der Departementsvorsteherin vorgegebenen Ziele. *
 1
-
-Nr. 20
-
-11
 
 2
 
@@ -657,6 +670,10 @@ Das federführende Departement holt vor dem Entscheid oder der Antragstellung an
 Regierungsrat bei den mitbeteiligten Departementen mündliche oder schriftliche Mitberichte ein.
 1
 
+12
+
+Nr. 20
+
 § 38
 
 Interdepartementale Projektorganisationen
@@ -675,10 +692,6 @@ Es können Sachverständige in Projektorganisationen berufen werden, die der Ver
 § 39 *
 
 …
-
-12
-
-Nr. 20
 
 § 40 *
 
@@ -699,7 +712,7 @@ Soweit von geltenden Gesetzesbestimmungen abgewichen werden soll, hat der
 Kantonsrat die versuchsweise Einführung neuer Formen der Verwaltungsführung mit
 Kantonsratsbeschluss7 zu genehmigen.
 
-3…*
+3… *
 § 42 *
 
 …
@@ -708,8 +721,17 @@ Kantonsratsbeschluss7 zu genehmigen.
 
 …
 
+7
+
+Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in
+den §§ 41, 46, 52, 57 und 62 die Bezeichnung «Grossratsbeschluss» durch «Kantonsratsbeschluss»
+ersetzt.
+
+Nr. 20
+
 § 44 *
 
+13
 …
 
 4 Übertragung kantonaler Aufgaben *
@@ -723,17 +745,7 @@ sowie den Bedarf nach politischer Steuerung zu berücksichtigen.
 
 2
 
-7
-
 Der Regierungsrat überprüft die Übertragung kantonaler Aufgaben periodisch.
-
-Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in
-den §§ 41, 46, 52, 57 und 62 die Bezeichnung «Grossratsbeschluss» durch «Kantonsratsbeschluss»
-ersetzt.
-
-Nr. 20
-
-13
 
 § 46 *
 
@@ -744,8 +756,8 @@ Aufgaben überträgt, mittels Finanz- und Sacheinlagen und mittels Einsitz im st
 
 2
 
-Nicht zu den Beteiligungen nach Absatz 1 gehören Anlagen des Finanzvermögens nach
-§ 58 Absatz 2c der Kantonsverfassung8.
+Nicht zu den Beteiligungen nach Absatz 1 gehören Anlagen des Finanzvermögens
+nach § 58 Absatz 2c der Kantonsverfassung8.
 
 5 Rechtlich selbständige Organisationen *
 5.1 Allgemeines *
@@ -768,7 +780,17 @@ d.
 dem Bedarf an politischer Steuerung,
 e.
 finanzpolitischen Gesichtspunkten.
+
+8
+
+SRL Nr. 1
+
+14
+
+Nr. 20
+
 3
+
 Beabsichtigt der Regierungsrat, neue rechtlich selbständige Organisationen zu schaffen, unterbreitet er dem Kantonsrat in der Regel einen besonderen Planungsbericht gemäss § 77 Absatz 1c des Kantonsratsgesetzes vom 28. Juni 19769.
 
 § 48 *
@@ -783,19 +805,6 @@ kann im strategischen Leitungsorgan von rechtlich selbständigen Organisationen 
 Im strategischen Leitungsorgan von Organisationen des privaten Rechts können sie nur
 Einsitz nehmen, wenn es Organisationen in der Form der Stiftung, des Vereins, der Genossenschaft oder der gemischtwirtschaftlichen Aktiengesellschaft nach Artikel 762 des
 Obligationenrechts10 sind.
-
-8
-9
-10
-
-SRL Nr. 1
-SRL Nr. 30
-SR 220
-
-14
-
-Nr. 20
-
 3
 
 Die Einsitznahme kann an Angestellte des Kantons oder ausnahmsweise an beauftragte
@@ -830,15 +839,29 @@ a.
 den Namen und den Sitz der Anstalt,
 b.
 ihren Zweck und ihre Aufgaben,
+1
+
+9
+10
+11
+
+SRL Nr. 30
+SR 220
+SRL Nr. 600. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+Nr. 20
+
+15
+
 c.
-ihre Organe,
 d.
+
+ihre Organe,
 ihre Autonomie, namentlich im Hinblick auf die Regelung der Rechte und Pflichten der Nutzerinnen und Nutzer der Anstalt und auf die Zusammenarbeit mit Dritten,
 e.
 die Finanzierung.
 2
 Vorbehalten bleiben interkantonale Verträge.
-1
 
 § 52 *
 
@@ -851,18 +874,9 @@ Jede öffentlich-rechtliche Anstalt verfügt über ein strategisches und ein ope
 Das strategische Leitungsorgan nimmt die folgenden Aufgaben wahr:
 a.
 Oberleitung der Anstalt im Rahmen der gesetzlichen Vorgaben und der Eignerstrategie des Regierungsrates,
-11
-
-SRL Nr. 600. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-
-Nr. 20
-
-15
-
 b.
-c.
-
 Wahl des operativen Leitungsorgans und dessen Überwachung,
+c.
 Abschluss von Leistungsvereinbarungen nach § 20i des Gesetzes über die Steuerung der Finanzen und Leistungen,
 d.
 Verabschiedung des Geschäftsberichtes zuhanden des Regierungsrates,
@@ -898,6 +912,11 @@ Leitungsorgans der Anstalt oder genehmigt diese.
 2
 
 Die Anstalt gibt im Geschäftsbericht Auskunft über die Grundzüge der Entschädigungen für das strategische und für das operative Leitungsorgan. *
+
+16
+
+Nr. 20
+
 3
 
 Auszuweisen sind die Gesamtsummen der Entschädigungen aller Mitglieder der einzelnen Leitungsorgane sowie zusätzlich die Entschädigungen für die Leiterinnen und
@@ -915,10 +934,6 @@ Rechnungslegung und internes Kontrollsystem
 Die Rechnungslegung und das interne Kontrollsystem der Anstalten richten sich sinngemäss nach den §§ 20 und 31 ff. des Gesetzes über die Steuerung der Finanzen und
 Leistungen, soweit der Regierungsrat in begründeten Fällen nicht Abweichungen zulässt.
 1
-
-16
-
-Nr. 20
 
 § 57 *
 1
@@ -966,8 +981,11 @@ Der Regierungsrat teilt durch Verordnung jede Anstalt einem Departement zu.
 
 …
 
+Nr. 20
+
 § 68 *
 
+17
 …
 
 6 Übergangs- und Schlussbestimmungen
@@ -977,10 +995,6 @@ Organisationsverordnung
 Der Regierungsrat regelt die Einzelheiten der Organisation, der Führung und der
 Kontrolle der Verwaltung sowie die Information der Öffentlichkeit und das Vernehmlassungsverfahren durch Verordnung. *
 1
-
-Nr. 20
-
-17
 
 § 70 *
 
@@ -1012,10 +1026,6 @@ Gesetzesänderungen
 Das Grossratsgesetz12, das Behördengesetz13, das Personalgesetz14, das Gemeindegesetz15, das Gesetz über die Gerichtsorganisation16, das Gesetz über die Strafprozessordnung17 und das Finanzhaushaltgesetz18 werden gemäss Anhang19 geändert.
 1
 
-§ 72
-1
-
-§ 73 *
 12
 13
 14
@@ -1023,14 +1033,6 @@ Das Grossratsgesetz12, das Behördengesetz13, das Personalgesetz14, das Gemeinde
 16
 17
 18
-19
-
-20
-
-Aufhebung eines Erlasses
-
-Das Organisations-Gesetz des Kantons Luzern vom 8. März 189920 wird aufgehoben.
-…
 
 SRL Nr. 30
 SRL Nr. 50
@@ -1039,17 +1041,21 @@ SRL Nr. 150
 SRL Nr. 260
 SRL Nr. 305
 SRL Nr. 600
-Die Gesetzesänderungen, die der Grosse Rat am 13. März 1995 zusammen mit dem Gesetz über die
-Organisation von Regierung und Verwaltung (Organisationsgesetz) beschlossen hat, bilden gemäss
-§ 71 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am
-18. März 1995 im Luzerner Kantonsblatt (S. 757–765) und in der Gesetzessammlung des Kantons
-Luzern 1995 (G 1995 281–289) veröffentlicht wurde. Bei der vorliegenden Ausgabe wird auf die
-Wiedergabe dieses Anhangs mit den Gesetzesänderungen verzichtet.
-G VIII 71 (SRL Nr. 20)
 
 18
 
 Nr. 20
+
+§ 72
+1
+
+Aufhebung eines Erlasses
+
+Das Organisations-Gesetz des Kantons Luzern vom 8. März 189920 wird aufgehoben.
+
+§ 73 *
+
+…
 
 § 73a *
 
@@ -1059,11 +1065,14 @@ Nr. 20
 
 Inkrafttreten
 Das Gesetz tritt nach Annahme der Verfassungsänderungen im Zusammenhang mit der
-Neuorganisation des Regierungsrates und der kantonalen Verwaltung 21, frühestens jedoch am 1. Juli 1995, in Kraft. Es unterliegt dem fakultativen Referendum 22.
+Neuorganisation des Regierungsrates und der kantonalen Verwaltung21, frühestens jedoch am 1. Juli 1995, in Kraft. Es unterliegt dem fakultativen Referendum22.
 1
 
 2
 
+19
+
+20
 21
 
 22
@@ -1071,6 +1080,13 @@ Neuorganisation des Regierungsrates und der kantonalen Verwaltung 21, frühesten
 
 Der Regierungsrat bestimmt das Inkrafttreten23.
 
+Die Gesetzesänderungen, die der Grosse Rat am 13. März 1995 zusammen mit dem Gesetz über die
+Organisation von Regierung und Verwaltung (Organisationsgesetz) beschlossen hat, bilden gemäss
+§ 71 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am
+18. März 1995 im Luzerner Kantonsblatt (S. 757–765) und in der Gesetzessammlung des Kantons
+Luzern 1995 (G 1995 281–289) veröffentlicht wurde. Bei der vorliegenden Ausgabe wird auf die
+Wiedergabe dieses Anhangs mit den Gesetzesänderungen verzichtet.
+G VIII 71 (SRL Nr. 20)
 Die Verfassungsänderungen wurden in der Volksabstimmung vom 25. Juni 1995 angenommen
 (K 1995 1913).
 Die Referendumsfrist lief am 19. Mai 1995 unbenützt ab (K 1995 1565).
@@ -1102,6 +1118,7 @@ Ingress
 § 21 Abs. 4
 § 21 Abs. 5
 § 21a
+§ 21b
 § 22 Abs. 2
 § 23
 § 24a
@@ -1141,7 +1158,6 @@ Ingress
 Titel 2.6
 § 39
 § 40
-§ 40a
 
 Beschlussdatum
 13.03.1995
@@ -1164,6 +1180,7 @@ Beschlussdatum
 15.05.2017
 15.05.2017
 15.05.2017
+10.05.2021
 10.09.2012
 17.02.2003
 15.05.2017
@@ -1203,7 +1220,6 @@ Beschlussdatum
 13.09.2010
 13.09.2010
 13.09.2010
-13.09.2010
 
 Inkrafttreten
 01.07.1995
@@ -1226,6 +1242,7 @@ Inkrafttreten
 01.09.2017
 01.09.2017
 01.09.2017
+01.09.2021
 01.01.2013
 01.07.2003
 01.09.2017
@@ -1265,7 +1282,6 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.01.2011
-01.01.2011
 
 Änderung
 Erstfassung
@@ -1288,6 +1304,7 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+eingefügt
 geändert
 geändert
 eingefügt
@@ -1324,7 +1341,6 @@ geändert
 eingefügt
 eingefügt
 eingefügt
-aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
@@ -1350,6 +1366,7 @@ G 2017-085
 G 2017-085
 G 2017-085
 G 2017-085
+G 2021-054
 G 2012 247
 G 2003 89
 G 2017-085
@@ -1389,10 +1406,10 @@ G 2017-085
 G 2010 252
 G 2010 252
 G 2010 252
-G 2010 252
 
 20
 Element
+§ 40a
 Titel 3
 § 42
 § 43
@@ -1437,6 +1454,7 @@ Titel 5.2
 
 Nr. 20
 Beschlussdatum
+13.09.2010
 17.06.2013
 17.06.2013
 17.06.2013
@@ -1480,6 +1498,7 @@ Beschlussdatum
 15.05.2017
 
 Inkrafttreten
+01.01.2011
 01.07.2014
 01.07.2014
 01.07.2014
@@ -1527,6 +1546,7 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+aufgehoben
 eingefügt
 eingefügt
 eingefügt
@@ -1566,6 +1586,7 @@ eingefügt
 aufgehoben
 
 Fundstelle G
+G 2010 252
 G 2014 41
 G 2014 41
 G 2014 41
@@ -1966,6 +1987,7 @@ Beschlussdatum
 15.05.2017
 30.10.2017
 30.10.2017
+10.05.2021
 
 Nr. 20
 Inkrafttreten
@@ -2010,6 +2032,7 @@ Inkrafttreten
 01.09.2017
 01.02.2018
 01.02.2018
+01.09.2021
 
 Element
 § 21 Abs. 1, d.
@@ -2053,6 +2076,7 @@ Element
 § 73a
 § 54 Abs. 2
 § 54 Abs. 3
+§ 21b
 
 Änderung
 aufgehoben
@@ -2094,6 +2118,7 @@ geändert
 geändert
 aufgehoben
 aufgehoben
+eingefügt
 eingefügt
 eingefügt
 
@@ -2139,3 +2164,4 @@ G 2017-085
 G 2017-085
 G 2018-001
 G 2018-001
+G 2021-054
