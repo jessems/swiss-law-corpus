@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "37"
 title: "Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen"
 lang: "de"
-version: "2020-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/37/versions/3508/show_as_json"
+version: "2021-09-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/37/versions/3807/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10210"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen
 
-vom 06.05.2003 (Stand 01.01.2020)
+vom 06.05.2003 (Stand 01.09.2021)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -205,7 +205,7 @@ beschliesst:
   -  …
   -  Dienstaufsicht: Staatsanwaltschaft
 - f. Staatskanzlei
-  -  administrativ zugeordnet: Finanzkontrolle, kantonaler Datenschutzbeauftragter oder kantonale Datenschutzbeauftragte
+  -  administrativ zugeordnet: Finanzkontrolle, Beauftragter oder Beauftragte für den Datenschutz
 
 # 4 Schlussbestimmungen
 
@@ -273,6 +273,7 @@ G 2003 127
 | § 8 Abs. 1, e., 14. | 09.12.2011 | 01.01.2012 | aufgehoben | G 2011 395 |
 | § 8 Abs. 1, e., 15. | 14.12.2010 | 01.01.2011 | geändert | G 2010 358 |
 | § 8 Abs. 1, f., 1. | 13.11.2007 | 01.01.2008 | geändert | G 2007 324 |
+| § 8 Abs. 1, f., 1. | 23.08.2021 | 01.09.2021 | geändert | G 2021-055 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -328,6 +329,7 @@ G 2003 127
 | 20.11.2018 | 01.01.2019 | § 8 Abs. 1, d., 5. | aufgehoben | G 2018-075 |
 | 19.11.2019 | 01.01.2020 | § 6 Abs. 1, b<sup>bis</sup>. | eingefügt | G 2019-057 |
 | 19.11.2019 | 01.01.2020 | § 7 Abs. 1, b<sup>bis</sup>. | aufgehoben | G 2019-057 |
+| 23.08.2021 | 01.09.2021 | § 8 Abs. 1, f., 1. | geändert | G 2021-055 |
 
 [^1]: SRL Nr. 20
 [^2]: SRL Nr. 20
