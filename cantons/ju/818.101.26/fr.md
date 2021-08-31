@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "818.101.26"
 title: "Ordonnance portant introduction de l'ordonnance fédérale sur les mesures destinées à lutter contre l’épidémie de COVID-19 en situation particulière"
 lang: "fr"
-version: "2021-06-26"
-source: "https://www.lexfind.ch/tolv/207584/fr"
+version: "2021-09-01"
+source: "https://www.lexfind.ch/tolv/208470/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32710"
 format: "pdf"
 ---
@@ -99,7 +99,7 @@ c) article 6, alinéa 5 : (institutions médico-sociales dans le domaine de l’
 sociale) : Département de l’intérieur;
 d) articles 16 et 17 : (grandes manifestations dans les domaines de la culture
 et du sport) : Département de la formation, de la culture et des sports;
-e) articles 7 à 9, et 11, alinéa 2 : Service de la santé publique.16)
+e) articles 7 à 9, et 11, alinéa 2 : Service de la santé publique. 16)
 2 Pour le surplus, le Département de l’économie et de la santé est compétent
 
 pour prendre les autres décisions et délivrer les autorisations prévues par
@@ -137,15 +137,9 @@ chaque jour entre 8h00 à 20h00.
 
 de la santé publique deux heures au plus tard après une demande de sa part,
 de manière regroupée par jour sous forme électronique.
-b) …
-
 Art. 717)
-
-c) …
-
 Art. 817)
-
-d) Grandes
+b) Grandes
 manifestations,
 grandes foires
 spécialisées et
@@ -155,12 +149,87 @@ Art. 99)12) Les demandes d’autorisation pour les grandes manifestations ainsi
 que pour les grandes foires spécialisées et tout public doivent être adressées
 à la cellule de coordination et de suivi dans un délai d’au moins 30 jours avant
 leur tenue.
-Art. 109)
-Art. 119)
-Art. 128)
-Art. 137)
+
+c) Mesures de
+protection à
+l’égard des
+personnes prises
+en charge dans
+des institutions
+
+Art. 109)18) 1 Sont soumis à des mesures particulières les établissements
+hospitaliers publics et privés, les services publics ou privés d’aide ou de soins
+liés au maintien à domicile, les centres de jour, les appartements protégés, les
+établissements médico-sociaux, les unités de vie de psychogériatrie, ainsi que
+les institutions sociales prenant en charge des personnes vulnérables.
+
+1. Institutions et
+personnes
+concernées
+
+2
+
+Sont soumis à des mesures particulières le personnel et les personnes
+externes intervenant dans les institutions visées à l’alinéa 1, qui sont en contact
+étroit avec les personnes prises en charge par lesdites institutions.
 
 3
+
+818.101.26
+Est considérée comme un contact étroit l’activité qui ne permet pas de
+conserver une distance de 1,50 m avec la personne prise en charge.
+3
+
+2. Mesures
+particulières
+
+Art. 119)18) 1 Le personnel visé à l’article 10, alinéa 2, ne peut exercer son
+activité que s’il est titulaire d’un certificat COVID-19 valide au sens de
+l’ordonnance fédérale sur les certificats attestant la vaccination contre le
+COVID-19, la guérison du COVID-19 ou la réalisation d’un test de dépistage du
+COVID-19 (ordonnance COVID-19 certificats)19) ou dispose d’un résultat
+négatif suite à un test de dépistage du COVID-19 de moins de 7 jours réalisé
+dans le cadre de tests à grande échelle dans les institutions ou en entreprise.
+2 L’institution doit s’assurer du respect de l’alinéa 1.
+3 L’institution peut tenir une liste du personnel qu’il convient de soumettre à un
+
+test de dépistage du COVID-19.
+4 Si l’institution ne procède pas elle-même au test de dépistage, elle fait appel
+
+aux services d’un professionnel habilité à procéder aux dépistages et à émettre
+un certificat COVID-19.
+5 Si
+
+la procédure de test n’est pas réalisée sur site, l’institution libère les
+personnes concernées pour qu’elles effectuent leur test, pour autant qu’elles
+soient employées à plein temps et qu’elles n’aient pas pu obtenir de rendezvous en dehors des heures de travail.
+Tout manquement à l’obligation visée à l’alinéa 1 doit être signalé par
+l’institution au médecin cantonal.
+6
+
+7 Le département auquel est rattaché le Service de la santé publique précise,
+
+par voie de directive, les modalités d’exécution nécessaires.
+3. Certificat
+COVID-19 pour
+les personnes
+externes
+
+Art. 128)18) 1 Les personnes externes visées par l’article 10, alinéa 2, doivent
+présenter à l’entrée d’une institution visée à l’article 10, alinéa 1, un certificat
+COVID-19 valide au sens de l’ordonnance COVID-19 certificats19), ainsi qu’une
+pièce d’identité.
+2 L’institution est responsable du contrôle de l’identité de la personne ainsi que
+
+de la validité de son certificat au moyen des outils mis à disposition au sens de
+l’article 29 de l’ordonnance COVID-19 certificats19).
+4. Visiteurs
+
+Art. 137)18) Les institutions visées par l’article 10, alinéa 1, peuvent exiger des
+visiteurs la présentation d’un certificat COVID-19 valide au sens de
+l’ordonnance COVID-19 certificats19), ainsi que d’une pièce d’identité.
+
+4
 
 818.101.26
 
@@ -181,6 +250,7 @@ Art. 16 1 La présente ordonnance entre en vigueur le 22 décembre 2020.
 
 destinées à lutter contre l’épidémie de COVID-19 en situation particulière2).
 3 Les articles 6 à 13 déploient leurs effets jusqu’au 21 janvier 2021 à minuit.
+4 Les articles 10 à 13 déploient leurs effets jusqu’au 31 mars 2022. 18)
 
 Delémont, le 21 décembre 2020
 
@@ -211,9 +281,18 @@ vigueur immédiatement.
 14) Nouvelle teneur selon ch. I de l’ordonnance du 28 mai 2021, en vigueur depuis le 31 mai
 2021
 15) Introduit par le ch. I de l’ordonnance du 28 mai 2021, en vigueur depuis le 31 mai 2021
-16) Nouvelle teneur selon ch. I de l’ordonnance du 25 juin 2021, en vigueur depuis le 26 juin
-2021
-17) Abrogé par le ch. I de l’ordonnance du 25 juin 2021, en vigueur depuis le 26 juin 2021
 2)
 
-4
+5
+
+818.101.26
+16) Nouvelle teneur selon ch. I de l’ordonnance du 25 juin 2021, en vigueur depuis le 26 juin
+
+2021
+17) Abrogé par le ch. I de l’ordonnance du 25 juin 2021, en vigueur depuis le 26 juin 2021
+18) Introduit par le ch. I de l’ordonnance du 17 août 2021, en vigueur depuis le 1er septembre
+
+2021
+19) RS 818.102.2
+
+6
