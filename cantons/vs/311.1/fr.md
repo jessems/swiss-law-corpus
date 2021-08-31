@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "311.1"
 title: "Einführungsgesetz zum Strafgesetzbuch"
 lang: "fr"
-version: "2020-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/311.1/versions/2616/show_as_json"
+version: "2021-09-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/311.1/versions/2935/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19067"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>d'application du code pénal
 
 (LACP)
 
-du 12.05.2016 (état 01.01.2020)
+du 12.05.2016 (état 01.09.2021)
 
 Le Grand Conseil du canton du Valais
 
@@ -814,6 +814,16 @@ sont tenus d'informer par écrit le médecin psychiatre membre de la commission 
 
 <sup>3</sup> Il est compétent pour adresser à l'Office fédéral de la justice des demandes de transfèrement et pour s'entretenir avec lui des demandes de transfèrement présentées à la Suisse.
 
+## 5.3 Loi fédérale sur la surveillance de la correspondance par poste et télécommunication (LSCPT) \*
+
+###### Art. 86a \* Surveillance de la correspondance par poste et télécommunication
+
+<sup>1</sup> En dehors de la procédure pénale, l’office est compétent pour ordonner la surveillance au sens de la loi fédérale sur la surveillance de la correspondance par poste et télécommunication, d’une personne condamnée se situant sous l’autorité d’exécution du canton du Valais.
+
+<sup>2</sup> Le tribunal des mesures de contrainte est compétent pour autoriser la surveillance.
+
+<sup>3</sup> La décision du tribunal est sujette à recours auprès d’un juge du Tribunal cantonal. Les articles 379 à 397 CPP s’appliquent par analogie.
+
 # 6 Disposition finale
 
 ###### Art. 87
@@ -843,6 +853,8 @@ RCV BO/Abl. 24/2016, 40/2017
 | 13.09.2019 | 01.01.2020 | Art. 28 al. 4 | modifié | RO/AGS 2020-014, 2020-015 |
 | 13.09.2019 | 01.01.2020 | Titre T2 | introduit | RO/AGS 2020-014, 2020-015 |
 | 13.09.2019 | 01.01.2020 | Art. T2-1 | introduit | RO/AGS 2020-014, 2020-015 |
+| 08.06.2021 | 01.09.2021 | Titre 5.3 | introduit | RO/AGS 2021-101, 2021-102 |
+| 08.06.2021 | 01.09.2021 | Art. 86a | introduit | RO/AGS 2021-101, 2021-102 |
 
 # Tableau des modifications par disposition
 
@@ -851,6 +863,8 @@ RCV BO/Abl. 24/2016, 40/2017
 | Acte législatif | 12.05.2016 | 01.01.2018 | première version | BO/Abl. 24/2016, 40/2017 |
 | Art. 28 al. 3 | 13.09.2019 | 01.01.2020 | modifié | RO/AGS 2020-014, 2020-015 |
 | Art. 28 al. 4 | 13.09.2019 | 01.01.2020 | modifié | RO/AGS 2020-014, 2020-015 |
+| Titre 5.3 | 08.06.2021 | 01.09.2021 | introduit | RO/AGS 2021-101, 2021-102 |
+| Art. 86a | 08.06.2021 | 01.09.2021 | introduit | RO/AGS 2021-101, 2021-102 |
 | Titre T2 | 13.09.2019 | 01.01.2020 | introduit | RO/AGS 2020-014, 2020-015 |
 | Art. T2-1 | 13.09.2019 | 01.01.2020 | introduit | RO/AGS 2020-014, 2020-015 |
 

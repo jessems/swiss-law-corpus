@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "311.1"
 title: "Einführungsgesetz zum Strafgesetzbuch"
 lang: "de"
-version: "2020-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/311.1/versions/2616/show_as_json"
+version: "2021-09-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/311.1/versions/2935/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19067"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Strafgesetzbuch
 
 (EGStGB)
 
-vom 12.05.2016 (Stand 01.01.2020)
+vom 12.05.2016 (Stand 01.09.2021)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -814,6 +814,16 @@ sind dazu verpflichtet, den Psychiater, der Mitglied der Kommission zur Beurteil
 
 <sup>3</sup> Sie ist zuständig, um beim Bundesamt für Justiz Ersuchen um Überstellung einzureichen, und sich mit ihm über die der Schweiz gestellten Ersuchen um Überstellung zu beraten.
 
+## 5.3 Bundesgesetz betreffend die Überwachung des Post- und Fernmeldeverkehrs (BÜPF) \*
+
+###### Art. 86a \* Überwachung des Post- und Fernmeldeverkehrs
+
+<sup>1</sup> Ausserhalb eines Strafverfahrens ist das Amt zuständig für die Anordnung der Überwachung des Post- und Fernmeldeverkehrs einer verurteilten Person, die der Vollzugsbehörde des Kantons Wallis untersteht.
+
+<sup>2</sup> Das Zwangsmassnahmengericht ist zuständig für die Genehmigung der Überwachung.
+
+<sup>3</sup> Der Entscheid des Zwangsmassnahmengerichts kann mittels Beschwerde bei einem Richter des Kantonsgerichts angefochten werden. Die Artikel 379 bis 397 StPO gelten sinngemäss.
+
 # 6 Schlussbestimmung
 
 ###### Art. 87
@@ -843,6 +853,8 @@ CSW BO/Abl. 24/2016, 40/2017
 | 13.09.2019 | 01.01.2020 | Art. 28 Abs. 4 | geändert | RO/AGS 2020-014, 2020-015 |
 | 13.09.2019 | 01.01.2020 | Titel T2 | eingefügt | RO/AGS 2020-014, 2020-015 |
 | 13.09.2019 | 01.01.2020 | Art. T2-1 | eingefügt | RO/AGS 2020-014, 2020-015 |
+| 08.06.2021 | 01.09.2021 | Titel 5.3 | eingefügt | RO/AGS 2021-101, 2021-102 |
+| 08.06.2021 | 01.09.2021 | Art. 86a | eingefügt | RO/AGS 2021-101, 2021-102 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -851,6 +863,8 @@ CSW BO/Abl. 24/2016, 40/2017
 | Erlass | 12.05.2016 | 01.01.2018 | Erstfassung | BO/Abl. 24/2016, 40/2017 |
 | Art. 28 Abs. 3 | 13.09.2019 | 01.01.2020 | geändert | RO/AGS 2020-014, 2020-015 |
 | Art. 28 Abs. 4 | 13.09.2019 | 01.01.2020 | geändert | RO/AGS 2020-014, 2020-015 |
+| Titel 5.3 | 08.06.2021 | 01.09.2021 | eingefügt | RO/AGS 2021-101, 2021-102 |
+| Art. 86a | 08.06.2021 | 01.09.2021 | eingefügt | RO/AGS 2021-101, 2021-102 |
 | Titel T2 | 13.09.2019 | 01.01.2020 | eingefügt | RO/AGS 2020-014, 2020-015 |
 | Art. T2-1 | 13.09.2019 | 01.01.2020 | eingefügt | RO/AGS 2020-014, 2020-015 |
 
