@@ -1,159 +1,132 @@
 ---
 jurisdiction: "VD"
 number: "941.21"
-title: "LOI sur les poids et mesures"
+title: "LOI d'application de la législation fédérale sur la métrologie"
 lang: "fr"
-version: "1971-02-26"
-source: "https://www.lexfind.ch/tolv/206241/fr"
+version: "2021-09-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/941.21?id=9d3b2aa3-e94d-42b1-9b6b-d61b937fdb5a"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32162"
-format: "pdf"
+format: "portal-html"
 ---
 
-Entrée en vigueur dès le 01.01.1895 (Actuelle)
-Document généré le : 25.02.2021
-
 LOI
-sur les poids et mesures
-(LPMes)
 
-941.21
+d'application de la législation fédérale sur la métrologie
 
-du 16 mai 1894
+(LVMétr)
+
+du 1 juin 2021
+
 LE GRAND CONSEIL DU CANTON DE VAUD
-vu les dispositions de l'article 40 de la Constitution fédérale [A]
-vu la loi fédérale sur les poids et mesures du 3 juillet 1875 [B] ainsi que les arrêtés et
-règlements fédéraux rendus en application de cette loi
+
+vu la loi fédérale du 17 juin 2011 sur la métrologie (LMétr)[^1]
+
+vu l'ordonnance fédérale sur les compétences en matière de métrologie (OCMétr)[^2]
+
+vu l'ordonnance fédérale du 7 décembre 2012 sur les déclarations de quantité dans la vente en vrac et sur les préemballages (ODqua)[^3]
+
+vu l'ordonnance fédérale du 15 février 2006 sur les instruments de mesure (OIMes)[^4]
+
+vu l'ordonnance fédérale du 23 novembre 2005 sur les émoluments de vérification et de contrôle en matière de métrologie (OEmV)[^5]
+
+vu l'ordonnance fédérale du 11 décembre 1978 sur l'indication des prix (OIP)[^6]
+
+vu la loi du 31 mai 2005 sur l'exercice des activités économiques (LEAE)[^7]
+
 vu le projet de loi présenté par le Conseil d'Etat
+
 décrète
-[A] Constitution fédérale de la Confédération suisse du 18.04.1999 (RS 101)
-[B] Loi fédérale du 09.06.1977 sur la métrologie (RS 941.20)
 
-Art. 1
-1 Les marchands, industriels, fabricants et généralement toutes les personnes ou établissements
+###### Art. 1 But et champ d'application
 
-faisant usage, dans l'exercice de leur industrie ou de leur négoce, de poids ou de mesures sont tenus
-de se conformer aux dispositions légales suivantes et d'employer, pour leurs ventes, achats et
-tractations avec le public, les poids et mesures du système métrique, tels qu'ils sont fixés par la loi
-fédérale du 3 juillet 1875 [B] et par les arrêtés fédéraux.
-2 Toutes les fromageries et laiteries, sans exception, sont tenues de se conformer strictement à ces
+<sup>1</sup> La présente loi règle l'exécution sur le territoire cantonal de la législation fédérale sur la métrologie.
 
-prescriptions.
+<sup>2</sup> Elle régit également l'indication des prix selon l'OIP dans les commerces et entreprises offrant des marchandises en vrac et préemballées ou utilisant un instrument de mesure au sens de la LMétr.
 
-3 Les poids, mesures et engins de pesage doivent être régulièrement vérifiés et étalonnés.
-4 Les vérificateurs ou mesureurs-jurés institués par la loi ont seuls le droit de les vérifier, rectifier et
+###### Art. 2 Terminologie
 
-étalonner.
+<sup>1</sup> Toute désignation de personne, de statut ou de fonction figurant dans la présente loi vise indifféremment une femme ou un homme.
 
-[B] Loi fédérale du 09.06.1977 sur la métrologie (RS 941.20)
+###### Art. 3 Département et service
 
-Art. 2
-1 En conséquence, il sera établi, dans les localités désignées par le Conseil d'Etat, des bureaux de
+<sup>1</sup> Le Conseil d'Etat désigne le département en charge de la métrologie[^8] (ci-après : le département) et le service en charge des poids et mesures[^8] (ci-après : le service).
 
-vérification pourvus d'étalons-types et du matériel nécessaire.
+###### Art. 4 Service en charge des poids et mesures
 
-1
+<sup>1</sup> Le service est l'autorité de surveillance du domaine des poids et mesures dans le canton.
 
-Art. 3
-1 A chaque bureau de vérification est attaché un vérificateur des poids et mesures. Suivant les besoins,
+<sup>2</sup> Le service assure la coordination avec l'Institut fédéral de métrologie (METAS) ainsi qu'avec les autorités concernées du canton et des autres cantons.
 
-le Département de la justice, de la police et des affaires militaires [C] (appelé ci-après le département)
-peut lui attribuer un adjoint. Dans ce cas, il délimite les fonctions de chacun d'eux.
+###### Art. 5 Arrondissements de vérification
 
-2 Le Département de justice et police attribue en outre à chaque vérificateur un suppléant qui est choisi
+<sup>1</sup> Le service divise le territoire cantonal en arrondissements de vérification et en détermine le nombre et les districts qui entrent dans la constitution de chacun d'entre eux. La liste des arrondissements et la constitution de ceux-ci font l'objet d'une publication dans la Feuille des avis officiels.
 
-parmi les vérificateurs en activité et qui remplace le titulaire en cas d'empêchement.
+<sup>2</sup> Pour chaque arrondissement de vérification, le service désigne le vérificateur en charge.
 
-[C] Voir organigramme de l'Etat de Vaud sur https://www.vd.ch/toutes-les-autorites/
+###### Art. 6 Bureau cantonal des poids et mesures
 
-Art. 4
-1 Les communes qui ne possèdent pas de bureau de vérification peuvent instituer des mesureurs-jurés,
+<sup>1</sup> Le Bureau cantonal des poids et mesures (BCPM) est l'organisme spécialisé (office de vérification) en matière de métrologie pour l'ensemble du canton.
 
-moyennant autorisation du département et à leurs frais.
+<sup>2</sup> Il est administrativement rattaché au service en charge des poids et mesures.
 
-Art. 5
-1 Les attributions et devoirs des vérificateurs et des mesureurs-jurés sont déterminés par la loi fédérale
-[B] , les arrêtés, règlements et tarifs, fédéraux et cantonaux.
+<sup>3</sup> Le chef du BCPM est nommé par le service.
 
-[B] Loi fédérale du 09.06.1977 sur la métrologie (RS 941.20)
+###### Art. 7 Compétences du BCPM et des vérificateurs
 
-Art. 6
-1 Les vérificateurs et mesureurs-jurés sont nommés par le Département de justice et police [C] et
+<sup>1</sup> Le BCPM est chargé de la bonne application, dans le canton, de la législation fédérale en matière de métrologie. Les vérifications et tâches qui en découlent sont effectuées par les vérificateurs.
 
-assermentés par le préfet du district dans lequel ils sont domiciliés ; ils sont, quant à leurs fonctions,
-placés sous la surveillance de ce département, des préfets et des municipalités.
-[C] Voir organigramme de l'Etat de Vaud sur https://www.vd.ch/toutes-les-autorites/
+<sup>2</sup> Dans le cadre des vérifications effectuées en application de la LMétr[^1], le BCPM est également compétent pour contrôler l'application correcte de l'OIP. Les vérificateurs assurent ce contrôle auprès des commerces et des entreprises.
 
-Art. 7
-1 Un arrêté du Conseil d'Etat [D] réglera l'établissement et l'organisation des bureaux de vérification, ainsi
+<sup>3</sup> Le BCPM est compétent pour prendre les mesures prévues à l'article 8 OCMétr[^2].
 
-que la surveillance générale à exercer sur les vérificateurs et mesureurs-jurés.
+<sup>4</sup> Le chef du BCPM doit être titulaire du diplôme fédéral de « vérificateur diplômé » lors de sa nomination.
 
-[D] Règlement du 08.01.1895 d'exécution concernant la loi du 16 mai 1894 sur les poids et mesures
+###### Art. 8 Statut des vérificateurs
 
-(BLV 941.21.1)
+<sup>1</sup> Les vérificateurs sont désignés par le service. Ils sont assermentés par le préfet de l'un des districts de l'arrondissement de vérification où ils exercent leur activité.
 
-Art. 8
-1 Les municipalités des communes où sont installés des bureaux de vérification et de mesurage sont
+<sup>2</sup> Les vérificateurs doivent satisfaire aux exigences professionnelles prescrites par la législation fédérale en matière de métrologie.
 
-chargées de veiller à la conservation et au bon entretien du matériel qui leur est remis. Un local
-convenable est fourni gratuitement par les vérificateurs et mesureurs-jurés.
+<sup>3</sup> En cas d'empêchement ponctuel, tel que maladie ou vacances, le vérificateur en charge d'un arrondissement de vérification est provisoirement remplacé par un autre vérificateur du BCPM avec l'autorisation du chef du BCPM. En cas de remplacement prolongé, une autorisation du service est nécessaire.
 
-Art. 9
-1 Les municipalités veillent à ce que les prescriptions des lois, ordonnances et règlements sur les poids
+<sup>4</sup> Le statut des vérificateurs est régi par la loi sur le personnel de l'Etat de Vaud[^9].
 
-et mesures soient observées sur le territoire de leur commune.
+###### Art. 9 Concours d'autres autorités et de l'assujetti
 
-2
+<sup>1</sup> Dans l'accomplissement de leurs tâches, les vérificateurs peuvent solliciter l'assistance gratuite d'autres autorités cantonales et communales, tels que les organes chargés du contrôle des denrées alimentaires, la police du commerce et le registre du commerce.
 
-2 Les poids, mesures et balances employés dans le commerce sont soumis tous les trois ans à une
+<sup>2</sup> Les vérificateurs ont accès aux instruments et à la marchandise afin d'effectuer leurs contrôles. Lorsque l'assujetti y fait opposition, le concours de la force publique peut être requis par l'entremise du préfet.
 
-inspection générale. Sont réservées les dispositions fédérales [B] et cantonales [D] ordonnant des
-inspections périodiques plus fréquentes.
-3 Les ponts bascules, ainsi que les poids, mesures et balances utilisés sur les marchés ou
+###### Art. 10 Émoluments et débours
 
-particulièrement exposés à la détérioration doivent être contrôlés chaque année. Le Département de
-justice et police [C] peut ordonner l'inspection annuelle d'autres engins.
-[B] Loi fédérale du 09.06.1977 sur la métrologie (RS 941.20)
-[C] Voir organigramme de l'Etat de Vaud sur https://www.vd.ch/toutes-les-autorites/
-[D] Règlement du 08.01.1895 d'exécution concernant la loi du 16 mai 1894 sur les poids et mesures
+<sup>1</sup> Le Conseil d'Etat fixe les débours perçus par le BCPM en vertu de l'ordonnance sur les émoluments de vérification et de contrôle en métrologie (OEmV)[^5].
 
-(BLV 941.21.1)
+<sup>2</sup> Les débours sont indiqués séparément sur la décision de fixation des frais.
 
-Art. 10
-1 Si elles ne relèvent pas du Code pénal [E] , les infractions aux prescriptions fédérales et cantonales sur
+###### Art. 11 Poursuite pénale
 
-les poids et mesures sont punies conformément à la loi sur la répression des contraventions [F] .
-[E] Code pénal suisse du 21.12.1937 (RS 311.0)
-[F] Loi du 19.05.2009 sur les contraventions (BLV 312.11)
+<sup>1</sup> Les vérificateurs dénoncent les infractions constatées dans le cadre de l'exécution de leurs tâches à l'autorité pénale compétente. S'agissant des infractions à l'OIP, ils adressent copie de leurs rapports de dénonciation à la police du commerce.
 
-Art. 11
+<sup>2</sup> Les autorités pénales communiquent au service les prononcés et jugements qu'elles rendent en application de la législation sur la métrologie.
 
-…
+###### Art. 12 Voies de droit
 
-Art. 12
+<sup>1</sup> Toute décision rendue en application de la présente loi peut faire l'objet d'une réclamation, dans les trente jours dès sa notification.
 
-…
+###### Art. 13 Abrogation
 
-Art. 13
+<sup>1</sup> La loi du 16 mai 1894 sur les poids et mesures est abrogée.
 
-…
+###### Art. 14 Entrée en vigueur
 
-Art. 14
+<sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 84 alinéa 1, lettre a) de la Constitution cantonale et en fixera, par voie d'arrêté, sa date d'entrée en vigueur.
 
-…
-
-Art. 15
-
-…
-
-Art. 16
-1 Sont abrogées la loi cantonale du 20 mai 1876 sur les poids et mesures, ainsi que toutes les
-
-dispositions qui seraient contraires à la présente loi.
-
-Art. 17
-1 Le Conseil d'Etat est chargé de la publication et de l'exécution de la présente loi qui entrera en vigueur
-
-dès le 1er janvier 1895.
-
-3
+[^1]: Loi fédérale du 09.06.1977 sur la métrologie (RS 941.20)
+[^2]: Ordonnance du 07.12.2012 sur les compétences en matière de métrologie (RS 941.206)
+[^3]: Ordonnance du 07.12.2012 sur les déclarations de quantité dans la vente en vrac et sur les préemballages (RS 941.204)
+[^4]: Ordonnance du 15.02.2006 sur les instruments de mesure (RS 941.210)
+[^5]: Ordonnance du 23.11.2005 sur les émoluments de vérification et de contrôle en métrologie (RS 941.298.1)
+[^6]: Ordonnance du 11.12.1978 sur l’indication des prix (RS 942.211)
+[^7]: Loi du 31.05.2005 sur l'exercice des activités économiques (BLV 930.01)
+[^8]: Voir l'organigramme de l'Etat de Vaud
+[^9]: Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
