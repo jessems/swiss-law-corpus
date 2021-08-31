@@ -4,28 +4,22 @@ sr: "0.632.316.891.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/308"
 title: "Accordo di libero scambio del 26 giugno 2002 tra gli Stati dell'AELS e la Repubblica di Singapore (con Prot. e all.)"
 lang: "it"
-version: "2011-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/308/20111101/it/xml/fedlex-data-admin-ch-eli-cc-2003-308-20111101-it-xml-1.xml"
+version: "2021-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/308/20210901/it/xml/fedlex-data-admin-ch-eli-cc-2003-308-20210901-it-xml-5.xml"
 format: "akn"
 ---
 
 0.632.316.891.1
 
-RU **2003** 2019; FF **2002** 5963
+<sup></sup>RU **2003** 2019; FF **2002** 5963
 
-Traduzione*[^1]*
+Traduzione
 
 Accordo di libero scambio <br>tra gli Stati dell’AELS <br>e la Repubblica di Singapore
 
-Concluso a Egilsstadir il 26 giugno 2002
+Concluso a Egilsstadir il 26 giugno 2002<br>Approvato dall’Assemblea federale il 10 dicembre 2002[^1]<br>Ratificato dalla Svizzera con strumenti depositati il 24 dicembre 2002<br>Entrato in vigore per la Svizzera il 1° gennaio 2003
 
-Approvato dall’Assemblea federale il 10 dicembre 2002[^2]
-
-Ratificato dalla Svizzera con strumenti depositati il 24 dicembre 2002
-
-Entrato in vigore per la Svizzera il 1° gennaio 2003
-
-(Stato 1° novembre 2011)
+(Stato 1° settembre 2021)
 
 La Repubblica d’Islanda, il Principato del Liechtenstein, il Regno di Norvegia<br>e la Confederazione Svizzera,
 
@@ -41,7 +35,7 @@ denominati qui di seguito «le Parti»,
 
 considerata l’importanza dei legami esistenti tra Singapore e gli Stati dell’AELS e riconosciuta la volontà comune delle Parti di rafforzare detti legami, al fine di stabilire tra di esse relazioni strette e durature,
 
-riaffermata la loro adesione ai principi sanciti dalla Carta delle Nazioni Unite[^3] e della Dichiarazione Universale dei Diritti dell’uomo,
+riaffermata la loro adesione ai principi sanciti dalla Carta delle Nazioni Unite[^2] e della Dichiarazione Universale dei Diritti dell’uomo,
 
 desiderosi di contribuire all’espansione e allo sviluppo armonico del commercio mondiale e di promuovere una più stretta cooperazione internazionale, in particolare fra l’Europa e l’Asia,
 
@@ -57,7 +51,7 @@ determinati a garantire che i vantaggi della liberalizzazione del commercio non 
 
 convinti che il presente Accordo creerà le condizioni favorevoli allo sviluppo delle relazioni economiche, commerciali e finanziarie,
 
-fondandosi sui loro rispettivi diritti e obblighi derivanti dall’Accordo di Marrakech che istituisce l’Organizzazione mondiale del commercio[^4] (denominata qui di seguito «l’OMC») e da altri strumenti di cooperazione multilaterali e bilaterali,
+fondandosi sui loro rispettivi diritti e obblighi derivanti dall’Accordo di Marrakech che istituisce l’Organizzazione mondiale del commercio[^3] (denominata qui di seguito «l’OMC») e da altri strumenti di cooperazione multilaterali e bilaterali,
 
 riconoscendo che la liberalizzazione del commercio dovrebbe permettere un’utilizzazione ottimale delle risorse mondiali conformemente all’obiettivo dello sviluppo sostenibile; nonché,
 
@@ -73,10 +67,10 @@ hanno convenuto di concludere il presente Accordo di libero scambio, <br>(denomi
 
 Gli obiettivi del presente Accordo fondato su relazioni commerciali fra economie di mercato sono:
 
-- (a) la liberalizzazione progressiva e reciproca degli scambi di beni, conformemente all’articolo XXIV dell’Accordo generale sulle tariffe doganali e il commercio[^5] (denominato qui di seguito «GATT 1994»);
+- (a) la liberalizzazione progressiva e reciproca degli scambi di beni, conformemente all’articolo XXIV dell’Accordo generale sulle tariffe doganali e il commercio[^4] (denominato qui di seguito «GATT 1994»);
 - (b) la promozione della concorrenza sui loro mercati, in particolare nell’ambito delle relazioni economiche fra le Parti;
 - (c) una liberalizzazione maggiore, su base reciproca, dei mercati degli appalti pubblici;
-- (d) la liberalizzazione del commercio dei servizi, conformemente all’articolo V dell’Accordo generale sugli scambi di servizi[^6] (denominato qui di seguito «GATS»);
+- (d) la liberalizzazione del commercio dei servizi, conformemente all’articolo V dell’Accordo generale sugli scambi di servizi[^5] (denominato qui di seguito «GATS»);
 - (e) il promovimento reciproco di possibilità d’investimento e la garanzia di una protezione durevole degli investitori e degli investimenti;
 - (f) la garanzia di una protezione adeguata ed efficace dei diritti di proprietà intellettuale, conformemente alle norme internazionali in vigore; e
 - (g) di contribuire in tal modo, per mezzo dell’eliminazione degli ostacoli al commercio, all’espansione e allo sviluppo armoniosi del commercio mondiale.
@@ -96,7 +90,7 @@ Fatta salva l’Appendice I, il presente Accordo si applica:
 
 <sup>1.</sup> Le disposizioni del presente Accordo si applicano alle relazioni economiche e commerciali tra ciascuno degli Stati dell’AELS da un lato e Singapore dall’altro, ma non alle relazioni commerciali tra i diversi Stati dell’AELS, fatte salve le disposizioni contrarie previste dal presente Accordo.
 
-<sup>2.</sup> In virtù dell’unione doganale stabilita tra la Svizzera e il Principato del Liechtenstein dal Trattato del 29 marzo 1923[^7], la Svizzera rappresenta il Principato del Liechtenstein in tutte le questioni relative al presente Accordo.
+<sup>2.</sup> In virtù dell’unione doganale stabilita tra la Svizzera e il Principato del Liechtenstein dal Trattato del 29 marzo 1923[^6], la Svizzera rappresenta il Principato del Liechtenstein in tutte le questioni relative al presente Accordo.
 
 ###### Art. 4 Relazione con altri accordi
 
@@ -114,7 +108,7 @@ Ciascuna Parte è interamente responsabile del rispetto di tutti gli obblighi e 
 
 Il presente capitolo si applica:
 
-- (a) ai prodotti compresi nei capitoli 25–97 del Sistema armonizzato di designazione e di codificazione delle merci[^8] (SA);
+- (a) ai prodotti compresi nei capitoli 25–97 del Sistema armonizzato di designazione e di codificazione delle merci[^7] (SA);
 - (b) ai prodotti elencati nell’Appendice III, in virtù delle disposizioni previste nella stessa Appendice;
 - (c) ai pesci e agli altri prodotti del mare elencati nell’Appendice IV.
 
@@ -157,11 +151,11 @@ Le Parti applicano il trattamento nazionale conformemente all’articolo III del
 
 <sup>1.</sup> Le Parti applicano le loro misure sanitarie e fitosanitarie in maniera non discriminatoria e non introducono alcuna nuova misura che possa ostacolare indebitamente il commercio.
 
-<sup>2.</sup> I principi sanciti dal paragrafo 1 si applicano conformemente all’Accordo dell’OMC sull’applicazione di misure sanitarie e fitosanitarie[^9], il quale diviene in tal modo parte integrante del presente Accordo.
+<sup>2.</sup> I principi sanciti dal paragrafo 1 si applicano conformemente all’Accordo dell’OMC sull’applicazione di misure sanitarie e fitosanitarie[^8], il quale diviene in tal modo parte integrante del presente Accordo.
 
 ###### Art. 13 Regolamenti tecnici
 
-<sup>1.</sup> I diritti e gli obblighi delle Parti relativi ai regolamenti tecnici, alle norme e alle procedure di valutazione della conformità sono retti dall’Accordo dell’OMC sugli ostacoli tecnici al commercio[^10].
+<sup>1.</sup> I diritti e gli obblighi delle Parti relativi ai regolamenti tecnici, alle norme e alle procedure di valutazione della conformità sono retti dall’Accordo dell’OMC sugli ostacoli tecnici al commercio[^9].
 
 <sup>2.</sup>
 
@@ -182,19 +176,19 @@ Nel quadro del presente articolo, le Parti si adoperano espressamente a:
 
 ###### Art. 14 Imprese commerciali del settore pubblico
 
-I diritti e gli obblighi delle Parti concernenti le imprese commerciali del settore pubblico sono retti dall’articolo XVII del GATT 1994 e dall’Intesa sull’interpretazione dell’articolo XVII del GATT 1994[^11], i quali divengono in tal modo parte integrante del presente Accordo.
+I diritti e gli obblighi delle Parti concernenti le imprese commerciali del settore pubblico sono retti dall’articolo XVII del GATT 1994 e dall’Intesa sull’interpretazione dell’articolo XVII del GATT 1994[^10], i quali divengono in tal modo parte integrante del presente Accordo.
 
 ###### Art. 15 Sovvenzioni
 
-I diritti e gli obblighi delle Parti relativi alle sovvenzioni e alle misure compensative sono retti dagli articoli VI e XVI del GATT 1994, dall’Accordo dell’OMC sulle sovvenzioni e sulle misure compensative[^12] e dall’Accordo dell’OMC sull’agricoltura[^13].
+I diritti e gli obblighi delle Parti relativi alle sovvenzioni e alle misure compensative sono retti dagli articoli VI e XVI del GATT 1994, dall’Accordo dell’OMC sulle sovvenzioni e sulle misure compensative[^11] e dall’Accordo dell’OMC sull’agricoltura[^12].
 
 ###### Art. 16 Misure antidumping
 
-<sup>1.</sup> Nessuna delle Parti applica misure antidumping conformemente all’Accordo OMC sull’esecuzione dell’articolo VI del GATT 1994[^14], per quanto concerne i prodotti originari delle altre Parti.
+<sup>1.</sup> Nessuna delle Parti applica misure antidumping conformemente all’Accordo OMC sull’esecuzione dell’articolo VI del GATT 1994[^13], per quanto concerne i prodotti originari delle altre Parti.
 
 <sup>2.</sup> Al fine di impedire il dumping, le Parti adottano le misure necessarie previste nel capitolo 5.
 
-###### Art. 17 Misure di salvaguardia concernenti l’importazione <br>di determinati prodotti
+###### Art. 17 Misure di salvaguardia concernenti l’importazione di determinati prodotti
 
 <sup>1.</sup> Qualora, in seguito alla riduzione o all’eliminazione di dazi convenute in virtù del presente Accordo, un prodotto di una Parte sia importato nel territorio dell’altra Parte in quantità talmente elevate e in condizioni tali da provocare o minacciare di provocare un danno grave all’industria nazionale che produce prodotti simili o in concorrenza diretta nel territorio della Parte importatrice, quest’ultima può adottare le misure di salvaguardia strettamente necessarie per porre rimedio al pregiudizio o per prevenirlo.
 
@@ -207,7 +201,7 @@ Tali misure consistono nell’aumento dell’aliquota del dazio applicabile a ta
 
 <sup>3.</sup> La durata delle misure di salvaguardia è di un anno al massimo. In circostanze del tutto eccezionali, tuttavia, e dopo un esame del Comitato misto, la durata può essere estesa a tre anni al massimo. La Parte che adotta tali misure deve presentare un calendario che ne contempli la progressiva eliminazione. Le misure di salvaguardia non si applicano alle importazioni di un prodotto già assoggettato a misure di questo tipo durante i cinque anni precedenti.
 
-<sup>4.</sup> Le misure di salvaguardia possono essere adottate soltanto quando, in seguito a un’inchiesta condotta conformemente alla procedura stabilita dall’Accordo dell’OMC sulle misure di salvaguardia[^15], sia dimostrato chiaramente che l’aumento delle importazioni ha causato o rischia di causare un grave danno.
+<sup>4.</sup> Le misure di salvaguardia possono essere adottate soltanto quando, in seguito a un’inchiesta condotta conformemente alla procedura stabilita dall’Accordo dell’OMC sulle misure di salvaguardia[^14], sia dimostrato chiaramente che l’aumento delle importazioni ha causato o rischia di causare un grave danno.
 
 <sup>5.</sup> La Parte intenzionata ad adottare una misura di salvaguardia in virtù del presente articolo invia immediatamente alle altre Parti e al Comitato misto una notificazione contenente tutte le informazioni pertinenti, quali le prove del danno o del rischio di danno causato dall’aumento delle importazioni, una descrizione precisa del prodotto interessato, una presentazione della misura di salvaguardia proposta, l’indicazione della data proposta per l’introduzione della misura e dell’inchiesta, l’indicazione della durata prevista della misura e dell’inchiesta. A qualsiasi Parte suscettibile di essere colpita dalla misura è offerta una compensazione sotto forma di una liberalizzazione degli scambi sostanzialmente equivalente, in relazione alle importazioni di detta Parte.
 
@@ -223,7 +217,7 @@ Tali misure consistono nell’aumento dell’aliquota del dazio applicabile a ta
 
 <sup>1.</sup> Le Parti si adoperano per evitare l’applicazione di misure restrittive destinate a ovviare a difficoltà inerenti alla bilancia dei pagamenti.
 
-<sup>2.</sup> La Parte che si trova o corre un pericolo imminente di trovarsi in gravi difficoltà inerenti alla bilancia dei pagamenti può, conformemente alle condizioni stabilite nel GATT 1994 e nell’Intesa dell’OMC sulle disposizioni relative alla bilancia dei pagamenti[^16], adottare misure restrittive relative agli scambi commerciali, a condizione che siano di durata limitata, non siano discriminatorie e abbiano una portata non superiore a quanto necessario per ovviare alle difficoltà inerenti alla bilancia dei pagamenti. Le corrispondenti disposizioni del GATT 1994 e dell’Intesa dell’OMC sulle disposizioni relative alla bilancia dei pagamenti divengono pertanto parte integrante del presente Accordo.
+<sup>2.</sup> La Parte che si trova o corre un pericolo imminente di trovarsi in gravi difficoltà inerenti alla bilancia dei pagamenti può, conformemente alle condizioni stabilite nel GATT 1994 e nell’Intesa dell’OMC sulle disposizioni relative alla bilancia dei pagamenti[^15], adottare misure restrittive relative agli scambi commerciali, a condizione che siano di durata limitata, non siano discriminatorie e abbiano una portata non superiore a quanto necessario per ovviare alle difficoltà inerenti alla bilancia dei pagamenti. Le corrispondenti disposizioni del GATT 1994 e dell’Intesa dell’OMC sulle disposizioni relative alla bilancia dei pagamenti divengono pertanto parte integrante del presente Accordo.
 
 <sup>3.</sup> La Parte che adotta misure conformemente al presente articolo ne informa immediatamente le altri parti e il Comitato misto.
 
@@ -259,13 +253,11 @@ Nessuna disposizione del presente capitolo può essere interpretata in modo tale
 
 <sup>1.</sup> Il presente capitolo si applica alle misure prese dai governi e dalle autorità centrali, regionali e locali nonché da istanze non governative nell’esercizio dei poteri conferiti dai governi e dalle autorità centrali, regionali e locali.
 
-<sup>2.</sup>
+2 Relativamente ai servizi di trasporto aereo, il presente capitolo non si applica alle misure concernenti i diritti di traffico, comunque concessi, o alle misure concernenti i servizi direttamente connessi all’esercizio di diritti di traffico, fatta eccezione per le misure concernenti:
 
-Il presente capitolo si applica a tutti i settori dei servizi, esclusi i servizi aerei, compresi i trasporti aerei nazionali e internazionali di linea e fuori linea, nonché i servizi ausiliari ad essi connessi, ad eccezione:
-
-- (a) dei servizi di riparazione e manutenzione degli aeromobili;
-- (b) della vendita e della commercializzazione dei servizi di trasporto aereo;
-- (c) dei servizi di sistemi telematici di prenotazione (CRS)[^17].
+- (a) i servizi di riparazione e manutenzione degli aeromobili;
+- (b) la vendita e la commercializzazione di servizi di trasporto aereo; oppure
+- (c) i sistemi telematici di prenotazione[^16].[^17]
 
 <sup>3.</sup> Gli Stati dell’AELS e Singapore si accordano per riesaminare gli sviluppi nel settore dei trasporti aerei al fine di valutare la necessità di un’ulteriore cooperazione in questo settore.
 
@@ -989,6 +981,7 @@ Fatto a Egilsstadir, il 26 giugno 2002, in un esemplare originale in lingua ingl
 |  | Appendix 7 to Annex XI – Reservations by Switzerland |
 | **Annex XII** | Protection of intellectual property |
 |  | ***Joint Committee Decisions*** |
+| *No 1–11* | Amendment to Article 21 |
 | *No 5–07* | Amendments to Appendices 1-3 to Annex I |
 | *No 4–07* | Amendments to Annex I |
 | *No 3–07* | Amendment to Annex IV |
@@ -1007,36 +1000,36 @@ Fatto a Egilsstadir, il 26 giugno 2002, in un esemplare originale in lingua ingl
 | Singapore | 23 agosto | 2002 | 1° gennaio | 2003 |
 | Svizzera | 24 dicembre | 2002 | 1° gennaio | 2003 |
 
-[^1]: Dal testo originale in lingua inglese.
-[^2]: Art. 1 cpv. 1 lett. a del DF del 10 dic. 2002 (RU 2003 2018).
-[^3]: RS 0.120
-[^4]: RS 0.632.20
-[^5]: RS 0.632.20, All. 1A.1
-[^6]: RS 0.632.20, All. 1.B
-[^7]: RS 0.631.112.514
-[^8]: RS 0.632.11
-[^9]: RS 0.632.20, All. 1A.4
-[^10]: RS 0.632.20, All. 1A.6
-[^11]: RS 0.632.20, All. 1A.1.b
-[^12]: RS 0.632.20, All. 1A.13
-[^13]: RS 0.632.20, All. 1A.3
-[^14]: RS 0.632.20, All. 1A.8
-[^15]: RS 0.632.20, All. 1A.14
-[^16]: RS 0.632.20, All. 1A.1.c
-[^17]: Le nozioni di «servizi di riparazione e manutenzione degli aeromobili», «vendita e commercializzazione dei servizi di trasporto aereo» e «servizi di sistemi telematici di prenotazione (CRS)» sono definite nel paragrafo 6 dell’Appendice sui servizi di trasporto aereo del GATS.
+[^1]: Art. 1 cpv. 1 lett. a del DF del 10 dic. 2002 (RU 2003 2018).
+[^2]: RS 0.120
+[^3]: RS 0.632.20
+[^4]: RS 0.632.20, Allegato 1A.1
+[^5]: RS 0.632.20, Allegato 1B
+[^6]: RS 0.631.112.514
+[^7]: RS 0.632.11
+[^8]: RS 0.632.20, Allegato 1A.4
+[^9]: RS 0.632.20, Allegato 1A.6
+[^10]: RS 0.632.20, Allegato 1A.1.b
+[^11]: RS 0.632.20, Allegato 1A.13
+[^12]: RS 0.632.20, Allegato 1A.3
+[^13]: RS 0.632.20, Allegato 1A.8
+[^14]: RS 0.632.20, Allegato 1A.14
+[^15]: RS 0.632.20, Allegato 1A.1.c
+[^16]: Le definizioni del para. 6 dell’all. sui servizi di trasporto aereo del GATS sono inserite nel presente Acc. e divengono parte integrante del presente cap.
+[^17]: Nuovo testo giusta la Dec. 1/2011 del Comitato misto AELS – Singapore del 23 nov. 2011, in vigore per la Svizzera dal 1° set. 2021 (RU 2021 470).
 [^18]: Nel caso in cui il servizio non venga fornito direttamente da una persona giuridica bensì attraverso altre forme di presenza commerciale, quali una filiale o un ufficio di rappresentanza, al fornitore di servizi (ossia la persona giuridica) è comunque accordato, in virtù di tale presenza, il trattamento previsto per i fornitori di servizi a norma del presente Accordo. Tale trattamento è esteso all’entità attraverso la quale il servizio viene fornito e non necessariamente ad altre parti facenti capo al fornitore al di fuori del territorio dove ha luogo la fornitura del servizio.
 [^19]: Sono incluse anche le persone giuridiche che hanno l’intenzione di effettuare importanti operazioni commerciali come le società «start-up».
 [^20]: Se una Parte assume un impegno in materia di accesso al mercato relativamente alla fornitura di un servizio secondo le modalità di cui all’art. 22, cma o n. i, e se il trasferimento di capitali oltre confine rappresenta una parte essenziale del servizio stesso, la Parte è tenuta a consentire tale movimento di capitali. Se una Parte assume un impegno in relazione alla fornitura di un servizio secondo le modalità di cui all’art. 22, cma o n. iii, essa è tenuta a consentire i relativi trasferimenti di capitale nel suo territorio.
 [^21]: Il par. 2 cma c non riguarda misure adottate da una Parte che limitano i fattori produttivi necessari per la fornitura di servizi.
 [^22]: Gli impegni specifici assunti a norma del presente art. non sono da interpretarsi nel senso di imporre a una Parte di compensare eventuali svantaggi di tipo concorrenziale derivanti dal fatto che i servizi o fornitori pertinenti sono stranieri.
-[^23]: L’espressione «organizzazioni internazionali pertinenti» si riferisce a organismi internazionali ai quali possono aderire gli organi pertinenti delle Parti.
+[^23]: L’espr. «organizzazioni internazionali pertinenti» si riferisce a organismi internazionali ai quali possono aderire gli organi pertinenti delle Parti.
 [^24]: Il solo fatto di richiedere un visto a persone fisiche di determinati Stati e non a quelle di altri non va inteso nel senso di annullare o compromettere i vantaggi derivanti da un impegno particolare.
 [^25]: L’eccezione in materia di ordine pubblico può essere invocata esclusivamente ove uno degli interessi fondamentali della società sia esposto ad un rischio reale e sufficientemente grave.
-[^26]: Le misure finalizzate a garantire l’equa o efficace imposizione o riscossione delle imposte dirette comprendono i provvedimenti adottati da una Parte a norma del suo regime fiscale, che
+[^26]: Le misure finalizzate a garantire l’equa o efficace imposizione o riscossione delle imposte dirette comprendono i provvedimenti adottati da una Parte a norma del suo regime fiscale, che: i) si applicano a fornitori di servizi non residenti, alla luce del fatto che l’imposta dovuta da soggetti non residenti viene determinata con riferimento a elementi imponibili provenienti dal territorio della Parte o ubicati nella stessa; o ii) si applicano a soggetti non residenti al fine di garantire l’imposizione o la riscossione di imposte nel territorio della Parte; o iii) si applicano a soggetti non residenti o residenti, al fine di impedire l’elusione o l’evasione fiscale, ivi comprese misure per garantire l’osservanza degli obblighi; o iv) si applicano agli utilizzatori di servizi forniti nel territorio di un’altra Parte: o provenienti dalla stessa, al fine di garantire l’imposizione o la riscossione di imposte su tali consumatori in relazione a fonti ubicate nel territorio della Parte; o v) operano una distinzione tra fornitori di servizi soggetti a imposizione a livello mondiale e altri fornitori di servizi, alla luce della differenza nella natura della base imponibile; o vi) determinano, attribuiscono o suddividono reddito, utili, guadagni, perdite, deduzioni o crediti di soggetti residenti o filiali o tra soggetti collegati o filiali dello stesso soggetto, al fine di salvaguardare la base imponibile della Parte. I termini o i concetti di natura fiscale contenuti nell’art. 33, par. d e nella presente nota sono determinati in base a definizioni e concetti fiscali, o a definizioni e concetti equivalenti o similari, a norma delle leggi interne della Parte che adotta la misura.
 [^27]: La nota 25 concernente l’art. 33 del cap. III (Servizi) si applica parimenti, mutatis mutandis, al presente cap.
 [^28]: RS 0.975.2
 [^29]: RS 0.632.231.422
-[^30]: RS 0.632.20, All. 1.C
+[^30]: RS 0.632.20, Allegato 1C
 [^31]: I termini «una tale» si riferiscono a «una misura applicata dalla Parte o dalle Parti cui la richiesta è rivolta».
-[^32]: RS 0.632.20, All. 2
-[^33]: Questi doc. (in parte pubblicati nella RU 2003 2019) (con l’eccezione del Prot. d’intesa) non sono pubblicati né nella RU né nella RS (vedi RU 2010 5433, 2012 1151). Sono disponibili solo in inglese e possono essere consultati sul sito Internet dell’AELS, all’indirizzo seguente: http://www.efta.int/free-trade/free-trade-agreements/singapore/
+[^32]: RS 0.632.20, Allegato 2
+[^33]: Questi doc. (in parte pubblicati nella RU 2003 2019) (con l’eccezione del Prot. d’intesa) non sono pubblicati nella RU (vedi RU 2010 5433, 2012 1151). Sono disponibili solo in inglese e possono essere consultati sul sito Internet dell’AELS, all’indirizzo seguente: http://www.efta.int/free-trade/free-trade-agreements/singapore/
