@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/166"
 title: "Ordinanza del 9 marzo 2007 sui servizi di telecomunicazione (OST)"
 short: "OST"
 lang: "it"
-version: "2021-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/166/20210701/it/xml/fedlex-data-admin-ch-eli-cc-2007-166-20210701-it-xml-1.xml"
+version: "2021-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/166/20210901/it/xml/fedlex-data-admin-ch-eli-cc-2007-166-20210901-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sui servizi di telecomunicazione
 
 (OST)
 
-del 9 marzo 2007 (Stato 1° luglio 2021)
+del 9 marzo 2007 (Stato 1° settembre 2021) (Stato 1° settembre 2021)
 
 Il Consiglio federale svizzero,
 
@@ -199,7 +199,12 @@ I fornitori di servizi di telecomunicazione devono:
 - b. consentire ai loro clienti di misurare la qualità del proprio accesso a Internet fisso o mobile, per quanto questi ultimi abbiano accesso agli apparecchi utilizzati per la misurazione;
 - c. consolidare i risultati e informare sia i loro clienti che il pubblico sulla qualità dei servizi di accesso a Internet.
 
-<sup>2</sup> ... [^25]
+<sup>2</sup>
+
+Per ciascuno dei servizi offerti devono almeno:
+
+- a. misurare e pubblicare la velocità effettiva di trasmissione dei dati, la latenza, e per i collegamenti di radiocomunicazione mobile la potenza del segnale;
+- b. misurare e pubblicare la velocità di trasmissione dei dati stipulata per contratto, le variazioni nella latenza e la perdita di pacchetti di dati durante la trasmissione. [^25]
 
 <sup>3</sup> Le informazioni sulla qualità devono consentire confronti tra le offerte dei vari fornitori. Devono essere pubblicate sotto forma di carte geografiche.
 
@@ -833,7 +838,7 @@ Hanno diritto di accedere alle risorse e ai servizi del fornitore che detiene un
 
 ###### Art. 54[^100] Formazione dei prezzi in funzione dei costi: principio
 
-<sup>1</sup> I prezzi di accesso devono corrispondere al massimo ai costi causati dalla concessione dell’accesso a servizi e dispositivi secondo l’articolo 11 capoverso 1 LTC (*rel**e**vant costs*).
+<sup>1</sup> I prezzi di accesso devono corrispondere al massimo ai costi causati dalla concessione dell’accesso a servizi e dispositivi secondo l’articolo 11 capoverso 1 LTC (*relevant costs*).
 
 <sup>2</sup>
 
@@ -869,7 +874,7 @@ Per capitale impiegato si intende il capitale vincolato medio; esso è calcolato
 
 ###### Art. 54c[^104] Formazione dei prezzi in funzione dei costi: prezzi discriminanti
 
-Se con l’applicazione degli articoli 54-54*b* non è possibile realizzare ricavi a copertura dei costi ai sensi dell’articolo 52 capoverso 2<sup>bis</sup>, i relativi prezzi di accesso sono calcolati sottraendo, dalla cifra d’affari che il fornitore che detiene una posizione dominante sul mercato consegue fornendo ai clienti finali servizi basati su una determinata forma d’accesso, i costi a valle per la fornitura di tali servizi e in seguito riportando il risultato ottenuto a un’unità (*retail m**i**nus*).
+Se con l’applicazione degli articoli 54-54*b* non è possibile realizzare ricavi a copertura dei costi ai sensi dell’articolo 52 capoverso 2<sup>bis</sup>, i relativi prezzi di accesso sono calcolati sottraendo, dalla cifra d’affari che il fornitore che detiene una posizione dominante sul mercato consegue fornendo ai clienti finali servizi basati su una determinata forma d’accesso, i costi a valle per la fornitura di tali servizi e in seguito riportando il risultato ottenuto a un’unità (*retail minus*).
 
 ###### Art. 55[^105] Interfacce
 
@@ -1467,7 +1472,7 @@ I fornitori di servizi a valore aggiunto che, all’entrata in vigore della pres
 [^22]: Introdotto dal n. I dell’O del 18 nov. 2020, in vigore dal 1° lug. 2021 (RU 2020 6183).
 [^23]: Introdotto dal n. I dell’O del 18 nov. 2020, in vigore dal 1° lug. 2021 (RU 2020 6183).
 [^24]: Introdotto dal n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
-[^25]: In vigore il 1° set. 2021 rispettivamente il 1° gen. 2024 (RU 2020 6183).
+[^25]: In vigore il 1° set. 2021, ma le informazioni devono essere pubblicate soltanto dal 1° gennaio 2022 (RU 2020 6183).
 [^26]: Introdotto dal n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
 [^27]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
 [^28]: RS 942.211
