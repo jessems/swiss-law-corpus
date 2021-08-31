@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "585"
 title: "Gesetz über das Archivwesen"
 lang: "de"
-version: "2019-07-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/585/versions/3411/show_as_json"
+version: "2021-09-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/585/versions/3797/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9839"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über das Archivwesen
 
 (Archivgesetz)
 
-vom 16.06.2003 (Stand 01.07.2019)
+vom 16.06.2003 (Stand 01.09.2021)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -54,7 +54,7 @@ beschliesst:
 
 <sup>4</sup> Archivgut sind Unterlagen, die das Staatsarchiv zwecks dauernder Aufbewahrung übernommen und für die amtliche und die private Nutzung aufbereitet hat.
 
-<sup>5</sup> Für die Begriffe «besonders schützenswerte Personendaten» und «betroffene Person» gelten die Definitionen des Gesetzes über den Schutz von Personendaten (Datenschutzgesetz) vom 2. Juli 1990[^3].
+<sup>5</sup> Für die Begriffe «Personendaten», «besonders schützenswerte Personendaten» und «betroffene Person» gelten die Definitionen des Gesetzes über den Schutz von Personendaten (Kantonales Datenschutzgesetz) vom 2. Juli 1990[^3]. Sie umfassen in diesem Gesetz auch Angaben über bestimmte oder bestimmbare juristische Personen oder Personengesellschaften des Handelsrechts. \*
 
 <sup>6</sup> Deposita sind nichtstaatliche Unterlagen, die das Staatsarchiv zur Aufbewahrung und Nutzung entgegennimmt.
 
@@ -87,6 +87,8 @@ beschliesst:
 ###### § 6 Anbietepflicht
 
 <sup>1</sup> Die öffentlichen Organe bieten alle Unterlagen, die sie zur Erfüllung ihrer Aufgaben nicht mehr benötigen oder deren Aufbewahrungsfrist abgelaufen ist, dem Staatsarchiv zur Übernahme an.
+
+<sup>2</sup> Sie können dem Staatsarchiv die für die Vorbereitung der Übernahme erforderlichen Zugriffsrechte zu den elektronischen Informations-, Geschäftsverwaltungs- und Dokumentationssystemen einräumen. Die öffentlichen Organe sind für die Zugriffsverwaltung verantwortlich. \*
 
 ###### § 7 Ablieferung und Übernahme von Unterlagen
 
@@ -207,6 +209,8 @@ K 2003 1636 | G 2003 275
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 16.06.2003 | 01.01.2004 | Erstfassung | K 2003 1636 \| G 2003 275 |
+| § 3 Abs. 5 | 10.05.2021 | 01.09.2021 | geändert | G 2021-054 |
+| § 6 Abs. 2 | 10.05.2021 | 01.09.2021 | eingefügt | G 2021-054 |
 | § 11 Abs. 1 | 03.12.2018 | 01.07.2019 | geändert | G 2019-004 |
 | § 11 Abs. 2 | 03.12.2018 | 01.07.2019 | geändert | G 2019-004 |
 | § 11 Abs. 2, a. | 03.12.2018 | 01.07.2019 | eingefügt | G 2019-004 |
@@ -227,6 +231,8 @@ K 2003 1636 | G 2003 275
 | 03.12.2018 | 01.07.2019 | § 11 Abs. 2<sup>bis</sup> | eingefügt | G 2019-004 |
 | 03.12.2018 | 01.07.2019 | § 15 Abs. 4 | eingefügt | G 2019-004 |
 | 03.12.2018 | 01.07.2019 | § 16a | eingefügt | G 2019-004 |
+| 10.05.2021 | 01.09.2021 | § 3 Abs. 5 | geändert | G 2021-054 |
+| 10.05.2021 | 01.09.2021 | § 6 Abs. 2 | eingefügt | G 2021-054 |
 
 [^1]: GR 2003 516
 [^2]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt.
