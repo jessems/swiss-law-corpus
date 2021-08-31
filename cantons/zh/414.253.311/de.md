@@ -1,10 +1,10 @@
 ---
 jurisdiction: "ZH"
 number: "414.253.311"
-title: "Studienordnung für die Bachelorstudiengänge Biotechnologie, Chemie, Lebensmitteltechnologie, Umweltingenieurwesen und Facility Management an der Zürcher Hochschule für Angewandte Wissenschaften"
+title: "Studienordnung für die Bachelorstudiengänge Biomedizinische Labordiagnostik, Biotechnologie, Chemie, Facility Management, Lebensmitteltechnologie und Umweltingenieurwesen an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/193137/de"
+version: "2021-09-01"
+source: "https://www.lexfind.ch/tolv/208275/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23742"
 format: "pdf"
 ---
@@ -14,9 +14,11 @@ Studienordnung für Bachelorstudiengänge an der ZHAW
 414.253.311
 
 Studienordnung
-für die Bachelorstudiengänge Biotechnologie,
-Chemie, Lebensmitteltechnologie, Umweltingenieurwesen und Facility Management an der Zürcher
-Hochschule für Angewandte Wissenschaften
+für die Bachelorstudiengänge Biomedizinische
+Labordiagnostik, Biotechnologie, Chemie,
+Facility Management, Lebensmitteltechnologie
+und Umweltingenieurwesen an der Zürcher
+Hochschule für Angewandte Wissenschaften17
 (vom 12. November 2009)1
 Die Hochschulleitung,
 gestützt auf § 2 der Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der Zürcher Hochschule für Angewandte Wissenschaften (ZHAW) vom 29. Januar 20082,
@@ -29,18 +31,19 @@ der ZHAW vom 29. Januar 2008 (RPO)2 die Bachelorstudiengänge des
 Departements Life Sciences und Facility Management.
 § 2.15 Einzelheiten zu den Studiengängen, zu den zu belegenden Anhang
 Modulen, den Modulgruppen, den Modultypen und der Anzahl ECTSCredits pro Modul, werden in einem Anhang geregelt.
-§ 3. 1 Am Departement Life Sciences und Facility Management Studiengänge
-der ZHAW können in den aufgeführten Bachelorstudiengängen fol- und Studienform
-gende Vertiefungen angeboten werden:
-15
-a. Biotechnologie
+§ 3.17 1 Am Departement Life Sciences und Facility Management Studiengänge
+der ZHAW werden die Bachelorstudiengänge Biomedizinische Labor- und Studiendiagnostik, Biotechnologie, Chemie, Facility Management, Lebensmit- form
+teltechnologie und Umweltingenieurwesen angeboten.
+2 In den nachfolgend aufgeführten Bachelorstudiengängen können
+folgende Vertiefungen angeboten werden:
+a.15 Biotechnologie
 – Bioprozessentwicklung und Bioengineering,
 – Molekular-, Mikro- und Zellbiologie,
 b. Chemie
 – Chemie,
 – Biologische Chemie,
 
-1. 1. 21 - 111
+1. 10. 21 - 114
 
 1
 
@@ -63,7 +66,7 @@ e.8 Umweltingenieurwesen
 – Erneuerbare Energien und Ökotechnologien,
 – Naturmanagement,
 – Urbane Ökosysteme.
-2 Die Bachelorstudiengänge können als Vollzeit- und als Teilzeitstudium angeboten werden.
+3 Die Bachelorstudiengänge können als Vollzeit- und als Teilzeitstudium angeboten werden.
 Anrechnung
 von ECTSCredits15
 
@@ -116,23 +119,31 @@ Dozentin bzw. Dozent auf eine Note zu einigen. Bei Uneinigkeit wird
 wie in § 9 verfahren.
 § 12. Für Leistungsnachweise in der Bachelorarbeit kann eine c. Nacheinmalige Nachbesserung erbracht werden, wenn die Gesamtbewer- besserung
 tung der Bachelorarbeit zwischen 3,5 und 3,9 liegt. Für eine erfolgreiche Nachbesserung wird die Note 4,0 erteilt.
+§ 12 a.16 1 Im Studiengang Biomedizinische Labordiagnostik wer- Praxismodule
+den Praxismodule in ausgewählten Institutionen des Gesundheitswesens
+oder der Industrie durchgeführt (z.B. Laboratorien von Spitälern, Privat- und Industrielaboren).
+2 Die Organisation der Module obliegt der ZHAW.
+3 Die Wiederholung eines Praxismoduls ist ausgeschlossen, wenn
+schwerwiegende Gründe, die in der Person der oder des Studierenden
+liegen, einer Wiederholung des Praktikums entgegenstehen. Die Studienleitung entscheidet.
 
-E. Module und Kurse
-§ 13. Ein Modul ist bestanden, wenn
-Module
-a. die Modulnote 4,00 oder die Modulgruppennote, zu welcher das
-Modul gehört, 4,00 erreicht ist
-und
-b. keine Kursnote unter 2,5 liegt und
-c. alle Kurse, die nicht benotet werden, bestanden sind.
-
-1. 1. 21 - 111
+1. 10. 21 - 114
 
 3
 
 414.253.311
 
 Studienordnung für Bachelorstudiengänge an der ZHAW
+
+E. Module und Kurse
+Module
+
+§ 13. Ein Modul ist bestanden, wenn
+a. die Modulnote 4,00 oder die Modulgruppennote, zu welcher das
+Modul gehört, 4,00 erreicht ist
+und
+b. keine Kursnote unter 2,5 liegt und
+c. alle Kurse, die nicht benotet werden, bestanden sind.
 
 Überzählige
 ECTS-Credits15
@@ -158,26 +169,29 @@ Bewertungen der Leistungsnachweise während des Semesters werden für die Notenb
 F. Studienabschluss und Bachelordiplom
 Titel
 
-§ 16.15 Die Bachelorstudiengänge werden mit folgenden Titeln abgeschlossen:
+§ 16.17 Die Bachelorstudiengänge werden mit folgenden Titeln abgeschlossen:
+– Bachelor of Science ZFH in Biomedizinischer Labordiagnostik,
 – Bachelor of Science ZFH in Biotechnologie mit Vertiefung in [gewählte Vertiefungsrichtung],
 – Bachelor of Science ZFH in Chemie mit Vertiefung in [gewählte
 Vertiefungsrichtung],
 – Bachelor of Science ZFH in Facility Management mit Vertiefung
 in [gewählte Vertiefungsrichtung],
-– Bachelor of Science ZFH in Lebensmitteltechnologie mit Vertiefung in [gewählte Vertiefungsrichtung],
-– Bachelor of Science ZFH in Umweltingenieurwesen mit Vertiefung in [gewählte Vertiefungsrichtung].
-
-Bestehensvoraussetzungen
-
-§ 17. Das Studium ist bestanden, wenn aus Pflicht- und Wahlpflichtmodulen des Studienganges gemäss Anhang 180 ECTS-Credits15
-erworben oder anerkannt wurden.
 
 4
 
 Studienordnung für Bachelorstudiengänge an der ZHAW
 
+–
+–
+
 414.253.311
 
+Bachelor of Science ZFH in Lebensmitteltechnologie mit Vertiefung in [gewählte Vertiefungsrichtung],
+Bachelor of Science ZFH in Umweltingenieurwesen mit Vertiefung
+in [gewählte Vertiefungsrichtung].
+
+§ 17. Das Studium ist bestanden, wenn aus Pflicht- und Wahl- Bestehenspflichtmodulen des Studienganges gemäss Anhang 180 ECTS-Credits15 voraussetzungen
+erworben oder anerkannt wurden.
 § 18.13 Die Abschlussnote setzt sich aus den Noten aller promo- Abschlussnote
 tionsrelevanten Module zusammen. Die Modulnoten werden nach
 ECTS-Credits15 gewichtet.
@@ -199,18 +213,21 @@ H. Übergangsbestimmung zur Änderung vom 26. März 20155
 2016 aufgenommen und dieses bis Ende Frühlingssemester 2017 been- Umweltdet haben, schliessen mit den Vertiefungstiteln gemäss der vor der Än- ingenieurwesen
 derung vom 26. März 2015 geltenden Regelung ab.
 
-I. Übergangsbestimmung zur Änderung vom 10. Mai 20167
-§ 22.7 Für Studierende, die ihr Studium vor dem Herbstsemester Studiengang
-2016/2017 aufgenommen haben, richten sich die Vertiefungstitel nach Umweltingenieurwesen
-den Übergangsbestimmungen gemäss Anhang zur Studienordnung.
-
-1. 1. 21 - 111
+1. 10. 21 - 114
 
 5
 
 414.253.311
 
 Studienordnung für Bachelorstudiengänge an der ZHAW
+
+I. Übergangsbestimmung zur Änderung vom 10. Mai 20167
+Studiengang
+Umweltingenieurwesen
+
+§ 22.7 Für Studierende, die ihr Studium vor dem Herbstsemester
+2016/2017 aufgenommen haben, richten sich die Vertiefungstitel nach
+den Übergangsbestimmungen gemäss Anhang zur Studienordnung.
 
 J. Übergangsbestimmungen zur Änderung vom 23. August 20189
 Studiengang
@@ -243,23 +260,20 @@ vom 22. August 2019 geltenden Regelung ab.
 Vertiefungstiteln gemäss der nach der Änderung vom 22. August 2019
 geltenden Regelung ab.
 
-L. Übergangsbestimmungen zur Änderung vom 20. August 202014
-Studiengang
-Biotechnologie
-
-§ 25.14 1 Studierende im Vollzeitstudium, die ihr Studium vor dem
-Herbstsemester 2021/2022 aufgenommen haben, und Studierende im
-Teilzeitstudium, die ihr Studium vor dem Herbstsemester 2019/2020
-aufgenommen und dieses bis Ende Frühlingssemester 2023 nicht beendet haben, schliessen mit den Vertiefungstiteln gemäss der nach der
-Änderung vom 20. August 2020 geltenden Regelung ab. Ausgenommen
-sind jene Studierende, die im Herbstsemester 2023/2024 lediglich noch
-die Bachelorarbeit bestehen müssen. Diese Studierenden schliessen
 6
 
 Studienordnung für Bachelorstudiengänge an der ZHAW
 
 414.253.311
 
+L. Übergangsbestimmungen zur Änderung vom 20. August 202014
+§ 25.14 1 Studierende im Vollzeitstudium, die ihr Studium vor dem Studiengang
+Herbstsemester 2021/2022 aufgenommen haben, und Studierende im Biotechnologie
+Teilzeitstudium, die ihr Studium vor dem Herbstsemester 2019/2020
+aufgenommen und dieses bis Ende Frühlingssemester 2023 nicht beendet haben, schliessen mit den Vertiefungstiteln gemäss der nach der
+Änderung vom 20. August 2020 geltenden Regelung ab. Ausgenommen
+sind jene Studierende, die im Herbstsemester 2023/2024 lediglich noch
+die Bachelorarbeit bestehen müssen. Diese Studierenden schliessen
 erst dann, wenn sie das Studium auf Ende Herbstsemester 2023/2024
 nicht beendet haben, mit den Vertiefungstiteln gemäss der nach der
 Änderung vom 20. August 2020 geltenden Regelung ab.
@@ -287,7 +301,19 @@ seit 1. August 2016.
 seit 1. Februar 2019.
 10 Fassung gemäss B vom 23. August 2018 (OS 74, 24; ABl 2018-12-07). In Kraft
 seit 1. Februar 2019.
-11 Aufgehoben durch B vom 23. August 2018 (OS 74, 24; ABl 2018-12-07). In Kraft
+2
+
+1. 10. 21 - 114
+
+7
+
+414.253.311
+
+11
+
+Studienordnung für Bachelorstudiengänge an der ZHAW
+
+Aufgehoben durch B vom 23. August 2018 (OS 74, 24; ABl 2018-12-07). In Kraft
 seit 1. Februar 2019.
 12 Eingefügt durch B vom 22. August 2019 (OS 75, 32; ABl 2019-11-01). In Kraft
 seit 1. April 2020.
@@ -297,26 +323,26 @@ seit 1. April 2020.
 seit 1. Januar 2021.
 15 Fassung gemäss B vom 20. August 2020 (OS 75, 574; ABl 2020-10-23). In Kraft
 seit 1. Januar 2021.
-2
+16 Eingefügt durch B vom 20. August 2020 (OS 76, 234; ABl 2021-04-30). In Kraft
+seit 1. September 2021.
+17 Fassung gemäss B vom 20. August 2020 (OS 76, 234; ABl 2021-04-30). In Kraft
+seit 1. September 2021.
 
-1. 1. 21 - 111
-
-7
-
-414.253.311
+8
 
 Studienordnung für Bachelorstudiengänge an der ZHAW
 
-Anhang15
+414.253.311
+
+Anhang17
 zur Studienordnung für die Bachelorstudiengänge
-Biotechnologie, Chemie, Facility Management,
-Lebensmitteltechnologie und Umweltingenieurwesen an
-der Zürcher Hochschule für Angewandte Wissenschaften
-Der Anhang zur Studienordnung für die Bachelorstudiengänge Biotechnologie, Chemie, Facility Management, Lebensmitteltechnologie
-und Umweltingenieurwesen an der Zürcher Hochschule für Angewandte
-Wissenschaften wird weder in die Offizielle Gesetzessammlung (OS)
-noch in die Zürcher Loseblattsammlung (LS) aufgenommen. Er kann
-bei der
+Biomedizinische Labordiagnostik, Biotechnologie,
+Chemie, Facility Management, Lebensmitteltechnologie
+und Umweltingenieurwesen an der Zürcher Hochschule
+für Angewandte Wissenschaften
+Der Anhang zur Studienordnung für die Bachelorstudiengänge Biomedizinische Labordiagnostik, Biotechnologie, Chemie, Facility Management, Lebensmitteltechnologie und Umweltingenieurwesen an der
+Zürcher Hochschule für Angewandte Wissenschaften wird weder in die
+Offizielle Gesetzessammlung (OS) noch in die Zürcher Loseblattsammlung (LS) aufgenommen. Er kann bei der
 Zürcher Hochschule für Angewandte Wissenschaften
 Ressort Lehre
 Gertrudstrasse 15
@@ -324,4 +350,6 @@ Postfach
 8400 Winterthur
 bezogen oder unter (www.zhaw.ch) eingesehen werden.
 
-8
+1. 10. 21 - 114
+
+9
