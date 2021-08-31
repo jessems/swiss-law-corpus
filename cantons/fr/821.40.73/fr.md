@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.73"
 title: "Verordnung über kantonale Massnahmen zur Eindämmung der Ausbreitung des Coronavirus"
 lang: "fr"
-version: "2021-08-17"
-source: "https://www.lexfind.ch/tolv/208128/fr"
+version: "2021-09-01"
+source: "https://www.lexfind.ch/tolv/208503/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32750"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 821.40.73
 Ordonnance relative aux mesures cantonales pour freiner la
 propagation du coronavirus
-du 10.11.2020 (version entrée en vigueur le 17.08.2021)
+du 10.11.2020 (version entrée en vigueur le 01.09.2021)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi fédérale du 28 septembre 2012 sur les épidémies (LEp);
@@ -126,22 +126,93 @@ Art. 3c
 …
 
 Art. 4
-Etablissements de soins
+Institutions à risque – Visites
 1
-Les visites dans les établissements de soins sont adaptées selon les directives du Service du médecin cantonal. Les hôpitaux et la maison de naissance
-se conforment aux directives de la cellule de coordination hospitalière validées par le Service du médecin cantonal.
-Art. 5
-Structures d'accueil extrafamilial de jour
-1
-Les structures d'accueil extrafamilial de jour restent ouvertes, moyennant un
-plan de protection.
-
+Les visites dans les institutions à risque sont adaptées selon les directives du
+Service du médecin cantonal. Les hôpitaux et la maison de naissance se
+conforment aux directives de la cellule de coordination hospitalière validées
+par le Service du médecin cantonal.
+2
+Sont considérées comme institutions à risque au sens de la présente ordonnance les hôpitaux, les cliniques, la maison de naissance, les services d'ambulances, les établissements et foyers de jour pour personnes âgées, les services
+d'aide et de soins à domicile ainsi que les institutions spécialisées pour les
+personnes en situation de handicap et souffrant d'addiction.
 3
 
 821.40.73
 
 COVID-19, mesures cantonales – O
 
+Le certificat COVID-19 est recommandé pour les visites dans les institutions à risque. Celles-ci peuvent en exiger la présentation et doivent prévoir
+des exceptions, notamment pour les situations de fin de vie et les urgences.
+3
+
+Art. 4a
+Institutions à risque – Personnel
+1
+Le personnel en contact avec les personnes prises en charge dans les institutions à risque (ci-après: personnel concerné) doit prouver qu'il est titulaire
+d'un certificat COVID-19 valable au sens de la législation fédérale ou qu'il
+dispose d'un test négatif au COVID-19 réalisé dans le cadre du testing en entreprise.
+2
+L'institution met en place une procédure de tests pour son personnel concerné qui ne dispose pas d'un certificat COVID-19 valable, dans le respect de la
+procédure cantonale relative aux tests répétitifs à large échelle.
+3
+L'institution est responsable de contrôler les exigences prévues à l'alinéa 1.
+4
+L'institution tient une liste du personnel vacciné ou guéri disposant d'un certificat COVID-19 en veillant à respecter la législation sur la protection des
+données. Elle communique régulièrement le nombre de personnes vaccinées
+ou guéries au Service du médecin cantonal.
+5
+Les exigences prévues pour le personnel concerné s'appliquent par analogie
+aux intervenants et intervenantes extérieurs en contact avec les personnes
+prises en charge.
+Art. 4b
+Institutions à risque – Contrôle et sanctions
+1
+Le Service du médecin cantonal est compétent pour contrôler le respect des
+prescriptions de l'article 4a par des moyens appropriés, notamment une vérification sur place.
+2
+La violation des prescriptions de l'article 4a peut faire l'objet d'une sanction
+conformément à la LEp.
+Art. 4c
+Police cantonale – Personnel
+1
+Lorsque les circonstances et les missions l'exigent, tout ou partie du personnel de la Police cantonale peut, par analogie à l'article 4a, être astreint à prouver qu'il est titulaire d'un certificat COVID-19 valable au sens de la législation fédérale ou qu'il dispose d'un test négatif au COVID-19.
+2
+La Police cantonale tient une liste du personnel vacciné ou guéri disposant
+d'un certificat COVID-19 en veillant à respecter la législation sur la protection des données. Elle communique chaque mois le nombre de personnes
+vaccinées ou guéries à la Direction de la sécurité et de la justice.
+
+4
+
+821.40.73
+
+COVID-19, mesures cantonales – O
+
+Art. 4d
+Police cantonale – Contrôle et sanctions
+1
+La Police cantonale est compétente pour contrôler le respect des prescriptions de l'article 4c par des moyens appropriés.
+2
+La violation des prescriptions de l'article 4c peut faire l'objet d'une sanction
+conformément à la LEp.
+Art. 4e
+
+Inspecteurs des autres services intervenant dans le cadre du
+Groupe de coordination contrôles COVID (G3C COVID-19)
+1
+Lorsque les circonstances ou les missions l'exigent et que le certificat COVID-19 est obligatoire pour accéder au lieu contrôlé, ce dernier peut être exigible pour les inspecteurs des autres services intervenant dans le cadre du
+G3C COVID-19.
+2
+Les chefs des services précités sont compétents pour contrôler le respect des
+prescriptions de l'alinéa 1 par des moyens appropriés.
+3
+La violation des prescriptions de l'alinéa 1 peut faire l'objet d'une sanction
+conformément à la LEp.
+Art. 5
+Structures d'accueil extrafamilial de jour
+1
+Les structures d'accueil extrafamilial de jour restent ouvertes, moyennant un
+plan de protection.
 Art. 6
 
 …
@@ -174,6 +245,12 @@ Art. 13
 
 …
 
+5
+
+821.40.73
+
+COVID-19, mesures cantonales – O
+
 Art. 13a Dérogations
 1
 Les allégements visés par l'article 7 de l'ordonnance fédérale COVID-19 situation particulière sont décidés par la Direction de la sécurité et de la justice,
@@ -194,7 +271,7 @@ Elles remplacent les mesures consignées dans l'arrêté du 3 novembre 2020,
 publié dans la Feuille officielle du 6 novembre 2020, concernant les mesures
 cantonales pour freiner la propagation du coronavirus.
 
-4
+6
 
 821.40.73
 
@@ -408,7 +485,7 @@ vigueur
 18.12.2020
 27.12.2020
 
-5
+7
 
 Source (ROF depuis 2002)
 2020_145
@@ -680,7 +757,7 @@ vigueur
 01.03.2021
 01.04.2021
 
-6
+8
 
 Source (ROF depuis 2002)
 2020_186
@@ -769,6 +846,15 @@ Elément touché
 17.08.2021
 17.08.2021
 17.08.2021
+24.08.2021
+24.08.2021
+24.08.2021
+24.08.2021
+24.08.2021
+24.08.2021
+24.08.2021
+24.08.2021
+24.08.2021
 
 Art. 1 al. 2, a)
 Art. 2 al. 3a
@@ -797,6 +883,15 @@ Art. 9
 Art. 10
 Art. 11
 Art. 14 al. 1
+Art. 4
+Art. 4 al. 1
+Art. 4 al. 2
+Art. 4 al. 3
+Art. 4a
+Art. 4b
+Art. 4c
+Art. 4d
+Art. 4e
 
 Type de
 modification
@@ -827,6 +922,15 @@ abrogé
 abrogé
 abrogé
 modifié
+titre modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
 
 Entrée en
 vigueur
@@ -857,6 +961,15 @@ vigueur
 17.08.2021
 17.08.2021
 17.08.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
 
 Source (ROF depuis 2002)
 
@@ -869,15 +982,6 @@ vigueur
 10.12.2020
 18.12.2020
 19.01.2021
-18.12.2020
-19.01.2021
-19.01.2021
-10.12.2020
-27.12.2020
-10.12.2020
-10.12.2020
-18.12.2020
-10.12.2020
 
 Source (ROF depuis 2002)
 
@@ -908,6 +1012,15 @@ Source (ROF depuis 2002)
 2021_090
 2021_090
 2021_090
+2021_097
+2021_097
+2021_097
+2021_097
+2021_097
+2021_097
+2021_097
+2021_097
+2021_097
 
 Tableau des modifications – Par article
 Elément touché
@@ -918,15 +1031,6 @@ Art. 1 al. 2, c)
 Art. 2 al. 1
 Art. 2 al. 1
 Art. 2 al. 1
-Art. 2 al. 1a
-Art. 2 al. 1a
-Art. 2 al. 2
-Art. 2 al. 2, a)
-Art. 2 al. 2, a)
-Art. 2 al. 2, b)
-Art. 2 al. 2, c)
-Art. 2 al. 2, c)
-Art. 2 al. 2, g)
 
 Type de
 modification
@@ -937,15 +1041,6 @@ abrogé
 modifié
 modifié
 abrogé
-introduit
-abrogé
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 
 Adoption
 10.11.2020
@@ -955,17 +1050,8 @@ Adoption
 04.12.2020
 14.12.2020
 19.01.2021
-14.12.2020
-19.01.2021
-19.01.2021
-04.12.2020
-22.12.2020
-04.12.2020
-04.12.2020
-14.12.2020
-04.12.2020
 
-7
+9
 
 2020_145
 2020_173
@@ -974,20 +1060,20 @@ Adoption
 2020_173
 2020_180
 2021_006
-2020_180
-2021_006
-2021_006
-2020_173
-2020_186
-2020_173
-2020_173
-2020_180
-2020_173
 
 821.40.73
 
 COVID-19, mesures cantonales – O
 Elément touché
+Art. 2 al. 1a
+Art. 2 al. 1a
+Art. 2 al. 2
+Art. 2 al. 2, a)
+Art. 2 al. 2, a)
+Art. 2 al. 2, b)
+Art. 2 al. 2, c)
+Art. 2 al. 2, c)
+Art. 2 al. 2, g)
 Art. 2 al. 3
 Art. 2 al. 3
 Art. 2 al. 3
@@ -1030,18 +1116,18 @@ Art. 3b al. 1, k1)
 Art. 3b al. 1, k1)
 Art. 3b al. 1, n)
 Art. 3b al. 1, n)
-Art. 3b al. 1, o)
-Art. 3b al. 1, o)
-Art. 3b al. 1, p)
-Art. 3b al. 1, p)
-Art. 3b al. 1, p)
-Art. 3b al. 1a
-Art. 3b al. 1a
-Art. 3b al. 2
-Art. 3b al. 2
 
 Type de
 modification
+introduit
+abrogé
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -1084,17 +1170,17 @@ introduit
 abrogé
 introduit
 abrogé
-introduit
-abrogé
-introduit
-modifié
-abrogé
-introduit
-modifié
-modifié
-modifié
 
 Adoption
+14.12.2020
+19.01.2021
+19.01.2021
+04.12.2020
+22.12.2020
+04.12.2020
+04.12.2020
+14.12.2020
+04.12.2020
 19.01.2021
 01.06.2021
 17.08.2021
@@ -1137,20 +1223,20 @@ Adoption
 06.01.2021
 14.12.2020
 22.12.2020
-14.12.2020
-22.12.2020
-14.12.2020
-22.12.2020
-06.01.2021
-22.12.2020
-06.01.2021
-14.12.2020
-22.12.2020
 
-8
+10
 
 Entrée en
 vigueur
+18.12.2020
+19.01.2021
+19.01.2021
+10.12.2020
+27.12.2020
+10.12.2020
+10.12.2020
+18.12.2020
+10.12.2020
 19.01.2021
 01.06.2021
 17.08.2021
@@ -1190,20 +1276,20 @@ vigueur
 19.12.2020
 19.12.2020
 18.12.2020
-09.01.2021
-18.12.2020
-27.12.2020
-18.12.2020
-27.12.2020
-18.12.2020
-27.12.2020
-09.01.2021
-27.12.2020
 09.01.2021
 18.12.2020
 27.12.2020
 
 Source (ROF depuis 2002)
+2020_180
+2021_006
+2021_006
+2020_173
+2020_186
+2020_173
+2020_173
+2020_180
+2020_173
 2021_006
 2021_063
 2021_090
@@ -1246,29 +1332,38 @@ Source (ROF depuis 2002)
 2021_001
 2020_180
 2020_186
-2020_180
-2020_186
-2020_180
-2020_186
-2021_001
-2020_186
-2021_001
-2020_180
-2020_186
 
 821.40.73
 
 COVID-19, mesures cantonales – O
 Elément touché
+Art. 3b al. 1, o)
+Art. 3b al. 1, o)
+Art. 3b al. 1, p)
+Art. 3b al. 1, p)
+Art. 3b al. 1, p)
+Art. 3b al. 1a
+Art. 3b al. 1a
+Art. 3b al. 2
+Art. 3b al. 2
 Art. 3b al. 2
 Art. 3b al. 3
 Art. 3b al. 4
 Art. 3b al. 4
 Art. 3c
 Art. 3c
+Art. 4
 Art. 4 al. 1
 Art. 4 al. 1
 Art. 4 al. 1
+Art. 4 al. 1
+Art. 4 al. 2
+Art. 4 al. 3
+Art. 4a
+Art. 4b
+Art. 4c
+Art. 4d
+Art. 4e
 Art. 6
 Art. 6 al. 1
 Art. 7
@@ -1293,6 +1388,227 @@ Art. 12 al. 3, a)
 Art. 12 al. 3, b)
 Art. 12 al. 4
 Art. 12 al. 4
+
+Type de
+modification
+introduit
+abrogé
+introduit
+modifié
+abrogé
+introduit
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+introduit
+abrogé
+titre modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+abrogé
+modifié
+abrogé
+modifié
+abrogé
+abrogé
+abrogé
+abrogé
+modifié
+modifié
+modifié
+abrogé
+abrogé
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+abrogé
+modifié
+modifié
+
+Adoption
+14.12.2020
+22.12.2020
+14.12.2020
+22.12.2020
+06.01.2021
+22.12.2020
+06.01.2021
+14.12.2020
+22.12.2020
+06.01.2021
+14.12.2020
+14.12.2020
+06.01.2021
+19.01.2021
+15.04.2021
+24.08.2021
+24.11.2020
+04.12.2020
+01.06.2021
+24.08.2021
+24.08.2021
+24.08.2021
+24.08.2021
+24.08.2021
+24.08.2021
+24.08.2021
+24.08.2021
+17.08.2021
+08.02.2021
+17.08.2021
+08.02.2021
+17.08.2021
+17.08.2021
+17.08.2021
+17.08.2021
+06.01.2021
+02.03.2021
+15.04.2021
+15.04.2021
+15.04.2021
+02.03.2021
+14.12.2020
+19.01.2021
+14.12.2020
+06.01.2021
+06.01.2021
+14.12.2020
+06.01.2021
+06.01.2021
+04.12.2020
+06.01.2021
+
+11
+
+Entrée en
+vigueur
+18.12.2020
+27.12.2020
+18.12.2020
+27.12.2020
+09.01.2021
+27.12.2020
+09.01.2021
+18.12.2020
+27.12.2020
+09.01.2021
+18.12.2020
+18.12.2020
+09.01.2021
+19.01.2021
+19.04.2021
+01.09.2021
+01.12.2020
+10.12.2020
+01.06.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+17.08.2021
+22.02.2021
+17.08.2021
+22.02.2021
+17.08.2021
+17.08.2021
+17.08.2021
+17.08.2021
+09.01.2021
+01.03.2021
+19.04.2021
+19.04.2021
+19.04.2021
+01.03.2021
+18.12.2020
+19.01.2021
+18.12.2020
+09.01.2021
+09.01.2021
+18.12.2020
+09.01.2021
+09.01.2021
+10.12.2020
+09.01.2021
+
+Source (ROF depuis 2002)
+2020_180
+2020_186
+2020_180
+2020_186
+2021_001
+2020_186
+2021_001
+2020_180
+2020_186
+2021_001
+2020_180
+2020_180
+2021_001
+2021_006
+2021_046
+2021_097
+2020_160
+2020_173
+2021_063
+2021_097
+2021_097
+2021_097
+2021_097
+2021_097
+2021_097
+2021_097
+2021_097
+2021_090
+2021_014
+2021_090
+2021_014
+2021_090
+2021_090
+2021_090
+2021_090
+2021_001
+2021_028
+2021_046
+2021_046
+2021_046
+2021_028
+2020_180
+2021_006
+2020_180
+2021_001
+2021_001
+2020_180
+2021_001
+2021_001
+2020_173
+2021_001
+
+821.40.73
+
+COVID-19, mesures cantonales – O
+Elément touché
 Art. 12 al. 5
 Art. 12 al. 6
 Art. 12 al. 7
@@ -1311,227 +1627,6 @@ Art. 13a
 Art. 13a al. 1
 Art. 13a al. 2
 Art. 14 al. 1
-
-Type de
-modification
-modifié
-abrogé
-modifié
-modifié
-introduit
-abrogé
-modifié
-modifié
-modifié
-abrogé
-modifié
-abrogé
-modifié
-abrogé
-abrogé
-abrogé
-abrogé
-modifié
-modifié
-modifié
-abrogé
-abrogé
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-introduit
-introduit
-modifié
-introduit
-modifié
-
-Adoption
-06.01.2021
-14.12.2020
-14.12.2020
-06.01.2021
-19.01.2021
-15.04.2021
-24.11.2020
-04.12.2020
-01.06.2021
-17.08.2021
-08.02.2021
-17.08.2021
-08.02.2021
-17.08.2021
-17.08.2021
-17.08.2021
-17.08.2021
-06.01.2021
-02.03.2021
-15.04.2021
-15.04.2021
-15.04.2021
-02.03.2021
-14.12.2020
-19.01.2021
-14.12.2020
-06.01.2021
-06.01.2021
-14.12.2020
-06.01.2021
-06.01.2021
-04.12.2020
-06.01.2021
-06.01.2021
-06.01.2021
-06.01.2021
-06.01.2021
-02.03.2021
-14.12.2020
-19.01.2021
-14.12.2020
-14.12.2020
-04.12.2020
-14.12.2020
-14.12.2020
-04.12.2020
-04.12.2020
-24.11.2020
-04.12.2020
-04.12.2020
-24.11.2020
-
-9
-
-Entrée en
-vigueur
-09.01.2021
-18.12.2020
-18.12.2020
-09.01.2021
-19.01.2021
-19.04.2021
-01.12.2020
-10.12.2020
-01.06.2021
-17.08.2021
-22.02.2021
-17.08.2021
-22.02.2021
-17.08.2021
-17.08.2021
-17.08.2021
-17.08.2021
-09.01.2021
-01.03.2021
-19.04.2021
-19.04.2021
-19.04.2021
-01.03.2021
-18.12.2020
-19.01.2021
-18.12.2020
-09.01.2021
-09.01.2021
-18.12.2020
-09.01.2021
-09.01.2021
-10.12.2020
-09.01.2021
-09.01.2021
-09.01.2021
-09.01.2021
-09.01.2021
-01.03.2021
-18.12.2020
-19.01.2021
-18.12.2020
-18.12.2020
-10.12.2020
-18.12.2020
-18.12.2020
-10.12.2020
-10.12.2020
-01.12.2020
-10.12.2020
-10.12.2020
-01.12.2020
-
-Source (ROF depuis 2002)
-2021_001
-2020_180
-2020_180
-2021_001
-2021_006
-2021_046
-2020_160
-2020_173
-2021_063
-2021_090
-2021_014
-2021_090
-2021_014
-2021_090
-2021_090
-2021_090
-2021_090
-2021_001
-2021_028
-2021_046
-2021_046
-2021_046
-2021_028
-2020_180
-2021_006
-2020_180
-2021_001
-2021_001
-2020_180
-2021_001
-2021_001
-2020_173
-2021_001
-2021_001
-2021_001
-2021_001
-2021_001
-2021_028
-2020_180
-2021_006
-2020_180
-2020_180
-2020_173
-2020_180
-2020_180
-2020_173
-2020_173
-2020_160
-2020_173
-2020_173
-2020_160
-
-821.40.73
-
-COVID-19, mesures cantonales – O
-Elément touché
 Art. 14 al. 1
 Art. 14 al. 1
 Art. 14 al. 1
@@ -1547,6 +1642,24 @@ modification
 modifié
 modifié
 modifié
+abrogé
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+introduit
+introduit
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -1555,6 +1668,24 @@ modifié
 modifié
 
 Adoption
+06.01.2021
+06.01.2021
+06.01.2021
+06.01.2021
+02.03.2021
+14.12.2020
+19.01.2021
+14.12.2020
+14.12.2020
+04.12.2020
+14.12.2020
+14.12.2020
+04.12.2020
+04.12.2020
+24.11.2020
+04.12.2020
+04.12.2020
+24.11.2020
 04.12.2020
 22.12.2020
 06.01.2021
@@ -1565,10 +1696,28 @@ Adoption
 01.06.2021
 17.08.2021
 
-10
+12
 
 Entrée en
 vigueur
+09.01.2021
+09.01.2021
+09.01.2021
+09.01.2021
+01.03.2021
+18.12.2020
+19.01.2021
+18.12.2020
+18.12.2020
+10.12.2020
+18.12.2020
+18.12.2020
+10.12.2020
+10.12.2020
+01.12.2020
+10.12.2020
+10.12.2020
+01.12.2020
 10.12.2020
 27.12.2020
 09.01.2021
@@ -1580,6 +1729,24 @@ vigueur
 17.08.2021
 
 Source (ROF depuis 2002)
+2021_001
+2021_001
+2021_001
+2021_001
+2021_028
+2020_180
+2021_006
+2020_180
+2020_180
+2020_173
+2020_180
+2020_180
+2020_173
+2020_173
+2020_160
+2020_173
+2020_173
+2020_160
 2020_173
 2020_186
 2021_001
