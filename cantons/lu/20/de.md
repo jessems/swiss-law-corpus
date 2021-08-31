@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "20"
 title: "Gesetz über die Organisation von Regierung und Verwaltung"
 lang: "de"
-version: "2018-02-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/20/versions/3220/show_as_json"
+version: "2021-09-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/20/versions/3787/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10588"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Organisation von Regierung und Verwaltung
 
 (Organisationsgesetz, OG)
 
-vom 13.03.1995 (Stand 01.02.2018)
+vom 13.03.1995 (Stand 01.09.2021)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -213,6 +213,14 @@ beschliesst:
 <sup>3</sup> Sie stellen ein systematisches, insbesondere auf die festgelegten Ziele und die Risiken der Verwaltungstätigkeit ausgerichtetes Controlling sicher.
 
 <sup>4</sup> Das Weitere regeln das Gesetz über die Steuerung der Finanzen und Leistungen (FLG) vom 13. September 2010[^5] und das Personalgesetz vom 26. Juni 2001[^6].
+
+###### § 21b \* Informations-, Geschäftsverwaltungs- und Dokumentationssysteme, Datenbearbeitung
+
+<sup>1</sup> Die Verwaltung führt zur Erfüllung ihrer gesetzlichen Aufgaben elektronische Informations-, Geschäftsverwaltungs- und Dokumentationssysteme.
+
+<sup>2</sup> Sie bearbeitet Personendaten und Angaben über juristische Personen und Personengesellschaften des Handelsrechts sowie Sachdaten im Rahmen ihrer Aufgabenerfüllung. Vorbehalten bleiben die Bestimmungen der Datenschutz-, der Informatik- und der Archivgesetzgebung.
+
+<sup>3</sup> Der Regierungsrat kann weitere Vorschriften erlassen.
 
 ## 2.2 Verwaltungsorganisation
 
@@ -584,6 +592,7 @@ K 1995 739 | G 1995 263
 | § 21 Abs. 4 | 15.05.2017 | 01.09.2017 | eingefügt | G 2017-085 |
 | § 21 Abs. 5 | 15.05.2017 | 01.09.2017 | eingefügt | G 2017-085 |
 | § 21a | 15.05.2017 | 01.09.2017 | eingefügt | G 2017-085 |
+| § 21b | 10.05.2021 | 01.09.2021 | eingefügt | G 2021-054 |
 | § 22 Abs. 2 | 10.09.2012 | 01.01.2013 | geändert | G 2012 247 |
 | § 23 | 17.02.2003 | 01.07.2003 | geändert | G 2003 89 |
 | § 24a | 15.05.2017 | 01.09.2017 | eingefügt | G 2017-085 |
@@ -771,6 +780,7 @@ K 1995 739 | G 1995 263
 | 15.05.2017 | 01.09.2017 | § 73a | aufgehoben | G 2017-085 |
 | 30.10.2017 | 01.02.2018 | § 54 Abs. 2 | eingefügt | G 2018-001 |
 | 30.10.2017 | 01.02.2018 | § 54 Abs. 3 | eingefügt | G 2018-001 |
+| 10.05.2021 | 01.09.2021 | § 21b | eingefügt | G 2021-054 |
 
 [^1]: GR 1994 855
 [^2]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 252), wurde in den §§ 2, 8–10 und 15 die Bezeichnung «Schultheiss» durch «Regierungspräsident oder Regierungspräsidentin» ersetzt.
