@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "550.1"
 title: "Gesetz über die Kantonspolizei"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/96433/fr"
+version: "2021-09-01"
+source: "https://www.lexfind.ch/tolv/208271/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19018"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Loi
 sur la police cantonale
 (LPol)
-du 11.11.2016 (état 01.01.2020)
+du 11.11.2016 (état 01.09.2021)
 
 Le Grand Conseil du canton du Valais
 vu l'article 57 de la Constitution fédérale;
@@ -669,8 +669,8 @@ Art. 31
 
 Surveillance de la correspondance par poste et télécommunication
 
-L’officier de service est compétent pour ordonner la surveillance, en dehors d’une procédure pénale, de la correspondance limitée à l’identification
-des usagers et aux données relatives au trafic en vue de retrouver une personne disparue au sens de la loi fédérale sur la surveillance de la corres pondance par poste et télécommunication.
+En dehors d’une procédure pénale, l’officier de service est compétent
+pour ordonner, en cas d’urgence, une surveillance au sens de la loi fédérale sur la surveillance de la correspondance par poste et télécommunication en vue de retrouver une personne disparue. *
 1
 
 Le tribunal des mesures de contrainte est compétent pour autoriser la surveillance.
@@ -692,6 +692,7 @@ lieu, respectivement d’un périmètre, ou leur en interdire l’accès:
 a)
 
 si elles sont menacées d’un danger grave et imminent;
+
 11
 
 550.1
@@ -1995,6 +1996,14 @@ Art. T1-1
 
 introduit
 
+08.06.2021
+
+01.09.2021
+
+Art. 31 al. 1
+
+modifié
+
 BO/Abl. 49/2016,
 49/2017
 RO/AGS 2020-007,
@@ -2003,6 +2012,8 @@ RO/AGS 2020-007,
 2020-008
 RO/AGS 2020-007,
 2020-008
+RO/AGS 2021-101,
+2021-102
 
 33
 
@@ -2021,17 +2032,16 @@ Entrée en
 vigueur
 01.01.2018
 
+Art. 31 al. 1
+
+08.06.2021
+
 Art. 71 al. 1, f)
 
 09.05.2019
 
 Titre T1
-
-09.05.2019
-
 Art. T1-1
-
-09.05.2019
 
 34
 
@@ -2039,7 +2049,7 @@ Modification
 
 Source publication
 
-01.01.2020
+01.09.2021
 
 première
 version
@@ -2047,7 +2057,15 @@ modifié
 
 01.01.2020
 
+modifié
+
+09.05.2019
+
+01.01.2020
+
 introduit
+
+09.05.2019
 
 01.01.2020
 
@@ -2055,6 +2073,8 @@ introduit
 
 BO/Abl. 49/2016,
 49/2017
+RO/AGS 2021-101,
+2021-102
 RO/AGS 2020-007,
 2020-008
 RO/AGS 2020-007,

@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "550.1"
 title: "Gesetz über die Kantonspolizei"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/96433/de"
+version: "2021-09-01"
+source: "https://www.lexfind.ch/tolv/208271/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19018"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Gesetz
 über die Kantonspolizei
 (PolG)
-vom 11.11.2016 (Stand 01.01.2020)
+vom 11.11.2016 (Stand 01.09.2021)
 
 Der Grosse Rat des Kantons Wallis
 eingesehen Artikel 57 der Bundesverfassung;
@@ -673,9 +673,9 @@ Art. 31
 
 Überwachung des Post- und Fernmeldeverkehrs
 
-Ausserhalb des Strafverfahrens ist der Dienstoffizier für die Anordnung
-der Überwachung des Post- und Fernmeldeverkehrs zuständig, die sich auf
-die Identifizierung der Teilnehmer und auf die Verkehrsdaten zwecks Auffindens einer vermissten Person gemäss Bundesgesetz betreffend die Überwachung des Post- und Fernmeldeverkehrs beschränkt.
+Ausserhalb eines Strafverfahrens ist der Dienstoffizier zuständig, um im
+Notfall im Sinne des Bundesgesetzes betreffend die Überwachung des
+Post- und Fernmeldeverkehrs, zwecks Auffindens einer vermissten Person, eine Überwachung anzuordnen. *
 1
 
 Das Zwangsmassnahmengericht ist für die Bewilligung der Überwachung
@@ -1969,6 +1969,14 @@ Art. T1-1
 
 eingefügt
 
+08.06.2021
+
+01.09.2021
+
+Art. 31 Abs. 1
+
+geändert
+
 34
 
 Quelle Publikation
@@ -1980,6 +1988,8 @@ RO/AGS 2020-007,
 2020-008
 RO/AGS 2020-007,
 2020-008
+RO/AGS 2021-101,
+2021-102
 
 550.1
 
@@ -1995,6 +2005,14 @@ Inkrafttreten
 
 Änderung
 Erstfassung
+
+Art. 31 Abs. 1
+
+08.06.2021
+
+01.09.2021
+
+geändert
 
 Art. 71 Abs. 1, f)
 
@@ -2023,6 +2041,8 @@ eingefügt
 Quelle Publikation
 BO/Abl. 49/2016,
 49/2017
+RO/AGS 2021-101,
+2021-102
 RO/AGS 2020-007,
 2020-008
 RO/AGS 2020-007,
