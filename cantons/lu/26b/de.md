@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "26b"
 title: "Verordnung über die Informatiksicherheit und über die Nutzung von Informatikmitteln"
 lang: "de"
-version: "2021-08-01"
-source: "https://www.lexfind.ch/tolv/207832/de"
+version: "2021-09-01"
+source: "https://www.lexfind.ch/tolv/208377/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11763"
 format: "pdf"
 ---
@@ -14,21 +14,20 @@ Verordnung
 über die Informatiksicherheit und über die Nutzung
 von Informatikmitteln
 (Informatiksicherheitsverordnung)
-vom 22. November 2016 (Stand 1. August 2021)
+vom 22. November 2016 (Stand 1. September 2021)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 2 Absatz 2, 19 Absatz 3, 20 Absätze 2 und 4 des Informatikgesetzes
-vom 7. März 20051, § 7 Absatz 2 des Datenschutzgesetzes vom 2. Juli 19902 sowie § 81
-des Personalgesetzes vom 26. Juni 20013,
-auf Antrag des Finanzdepartementes,
+vom 7. März 20051, § 7 Absatz 2 des Kantonalen Datenschutzgesetzes vom 2. Juli
+19902 sowie § 81 des Personalgesetzes vom 26. Juni 20013,
+auf Antrag des Finanzdepartementes, *
 beschliesst:
 
 1 Allgemeine Bestimmungen
 § 1
 
 Gegenstand und Zweck
-Die Verordnung bestimmt das Verfahren, die Zuständigkeiten und Verantwortlichkeiten
-sowie den Vollzug zur Gewährleistung der Sicherheit von Informationen, die mit Informatikmitteln bearbeitet werden.
+Die Verordnung bestimmt das Verfahren, die Zuständigkeiten und Verantwortlichkeiten sowie den Vollzug zur Gewährleistung der Sicherheit von Informationen, die mit Informatikmitteln bearbeitet werden.
 1
 
 2
@@ -89,7 +88,7 @@ Der Begriff der Informatikmittel richtet sich nach dem Informatikgesetz vom 7. M
 3
 
 Die Begriffe der Personendaten und der Organe richten sich nach dem Gesetz über den
-Schutz von Personendaten (Datenschutzgesetz) vom 2. Juli 19905.
+Schutz von Personendaten (Kantonales Datenschutzgesetz) vom 2. Juli 1990 5. *
 4
 
 Anonym bedeutet, dass keine Rückschlüsse auf eine einzelne Person möglich sind.
@@ -222,9 +221,9 @@ Die Organe und die Dienststelle Informatik sind befugt, für ihren Zuständigkei
 
 3
 
-Vertrauliche und geheime Informationen, namentlich besonders schützenswerte Personendaten und Persönlichkeitsprofile, dürfen nur verschlüsselt übertragen und auf Endgeräten gespeichert werden. Der oder die kantonale Datenschutzbeauftragte kann für die
+Vertrauliche und geheime Informationen, namentlich besonders schützenswerte Personendaten und Persönlichkeitsprofile, dürfen nur verschlüsselt übertragen und auf Endgeräten gespeichert werden. Der oder die Beauftragte für den Datenschutz kann für die
 Speicherung von Personendaten und Persönlichkeitsprofilen auf Endgeräten Ausnahmen
-bewilligen.
+bewilligen. *
 
 Nr. 26b
 
@@ -284,8 +283,8 @@ mit der Klassifizierung «geheim» oder «Verfügbarkeit während 7x24 Stunden»
 jährlich durch die Organe oder eine unabhängige externe Stelle zu überprüfen.
 3
 
-Der oder die kantonale Datenschutzbeauftragte überprüft periodisch die Sicherheit, die
-Massnahmen und deren Umsetzung bei personenbezogenen Daten.
+Der oder die Beauftragte für den Datenschutz überprüft periodisch die Sicherheit, die
+Massnahmen und deren Umsetzung bei personenbezogenen Daten. *
 
 6
 
@@ -326,7 +325,9 @@ Privilegierte Zugriffsrechte sowie Zugriffsrechte auf vertraulich und geheim kla
 Solche Zugriffe müssen protokolliert und die Zugriffsrechte periodisch überprüft werden.
 5
 
-Im Rahmen der einzelnen Funktionen eines Systems oder einer Anwendung sind die jeweiligen Anforderungen an die Überprüfung der Identität des Benutzers oder der Benutzerin beziehungsweise des Systems direkt zu formulieren und entsprechend in den Systemen und Anwendungen abzubilden.
+Im Rahmen der einzelnen Funktionen eines Systems oder einer Anwendung sind die
+jeweiligen Anforderungen an die Überprüfung der Identität des Benutzers oder der Benutzerin beziehungsweise des Systems direkt zu formulieren und entsprechend in den
+Systemen und Anwendungen abzubilden.
 6
 
 Zur Authentifizierung des Benutzers oder der Benutzerin ist grundsätzlich das zentrale
@@ -339,8 +340,9 @@ Nr. 26b
 § 14
 
 Entzug Zutritts- und Zugriffsrechte
-Zutritts- und Zugriffsrechte von Anwenderinnen und Anwendern, Auftragnehmern oder
-Drittbenutzern müssen von den zuständigen Organen sofort entzogen werden, wenn deren Anstellung, deren Auftrag oder eine entsprechende Nutzungsvereinbarung beendet
+Zutritts- und Zugriffsrechte von Anwenderinnen und Anwendern, Auftragnehmern
+oder Drittbenutzern müssen von den zuständigen Organen sofort entzogen werden, wenn
+deren Anstellung, deren Auftrag oder eine entsprechende Nutzungsvereinbarung beendet
 ist. Ändern Anstellung, Auftrag oder Nutzungsvereinbarung, sind die Zutritts- und Zugriffsrechte umgehend anzupassen.
 1
 
@@ -374,9 +376,8 @@ erfolgen.
 
 2
 
-Die Leistungserbringer ergreifen geeignete Schutzmassnahmen, um unbefugten Zugriff, Missbrauch und Verfälschung der Informationen während des Datenaustausches zu
-verhindern. Der Schutz muss auch beim Austausch über Organisationsgrenzen hinweg
-gewährleistet sein.
+Die Leistungserbringer ergreifen geeignete Schutzmassnahmen, um unbefugten Zugriff, Missbrauch und Verfälschung der Informationen während des Datenaustausches
+zu verhindern. Der Schutz muss auch beim Austausch über Organisationsgrenzen hinweg gewährleistet sein.
 3
 
 Die Kommunikationsteilnehmerinnen und -teilnehmer sind selbst dafür verantwortlich,
@@ -451,8 +452,7 @@ Bei der Verwendung kantonaler Informatikmittel ist zu beachten:
 a.
 Es dürfen nur kantonale Informatikmittel eingesetzt werden, die von den zuständigen Organen zugelassen werden.
 b.
-Die Informatikmittel dürfen grundsätzlich nur zur Erfüllung dienstlicher Aufgaben
-benutzt werden.
+Die Informatikmittel dürfen grundsätzlich nur zur Erfüllung dienstlicher Aufgaben benutzt werden.
 
 Nr. 26b
 
@@ -531,8 +531,8 @@ Diese entscheiden über das weitere Vorgehen.
 2
 
 Vorkommnisse oder Schwachstellen im Zusammenhang mit Personendaten sind von
-den zuständigen Organisations- und Informatikbeauftragten dem oder der kantonalen
-Datenschutzbeauftragten zu melden.
+den zuständigen Organisations- und Informatikbeauftragten dem oder der Beauftragten
+für den Datenschutz zu melden. *
 3
 
 Die zuständigen Organisations- und Informatikbeauftragten müssen ein Verfahren vorsehen, das eine schnelle, planmässige und wirksame Reaktion auf sicherheitsrelevante
@@ -656,14 +656,16 @@ Die Organe und die Dienststelle Informatik haben die Informatikmittel in ihrem Z
 2
 
 Die zuständigen Organe können die Ausführung von Aufgaben im Bereich der Überwachung und Kontrolle an andere Organe oder unabhängige Dritte delegieren. Der
-Leiter oder die Leiterin der Dienststelle Informatik und der oder die Datenschutzbeauftragte sind durch die Organe vor der Delegation rechtzeitig zu orientieren.
+Leiter oder die Leiterin der Dienststelle Informatik und der oder die Beauftragte für den
+Datenschutz sind durch die Organe vor der Delegation rechtzeitig zu orientieren. *
 
 § 29
 
 Überwachungs- und Kontrollmassnahmen
 Informatikmittel werden, soweit wirtschaftlich und technisch sinnvoll, mit geeigneten
-technischen und organisatorischen Massnahmen vor unerwünschten Einwirkungen, technischen Störungen und missbräuchlicher Nutzung geschützt. Die Wirksamkeit der technischen Massnahmen wird mit Systemüberwachungssoftware und mittels Auswertung
-von Protokolldaten gewährleistet.
+technischen und organisatorischen Massnahmen vor unerwünschten Einwirkungen,
+technischen Störungen und missbräuchlicher Nutzung geschützt. Die Wirksamkeit der
+technischen Massnahmen wird mit Systemüberwachungssoftware und mittels Auswertung von Protokolldaten gewährleistet.
 1
 
 2
@@ -723,8 +725,7 @@ Bei begründetem Verdacht auf Missbrauch von Informatikmitteln können die Depar
 und der Präsident oder die Präsidentin des Kantonsgerichtes ausnahmsweise einzelne
 personenbezogene Auswertungen anordnen, welche sich auch auf den Inhalt von EMails und auf Internetzugriffe beziehen. Über personenbezogene Auswertungen, welche
 sich auf den Inhalt von E-Mails und auf Internetzugriffe beziehen, müssen betroffene
-Personen sowie der oder die Datenschutzbeauftragte vorgängig schriftlich informiert
-werden.
+Personen sowie der oder die Beauftragte für den Datenschutz vorgängig schriftlich informiert werden. *
 3
 
 Der Leiter oder die Leiterin der Dienststelle Informatik ist für die Durchführung von
@@ -732,9 +733,10 @@ personenbezogenen Auswertungen zuständig. Die Auswertungen können manuell
 oder mittels spezieller Software durchgeführt werden.
 4
 
-Dem oder der Datenschutzbeauftragten und den betroffenen Personen ist nachträglich über die durchgeführten Auswertungen Bericht zu erstatten. Den betroffenen Personen sind die sie betreffenden Auswertungsresultate mitzuteilen, ausser wenn eine solche
-Auswertung im Rahmen eines Ermittlungs- oder Strafverfahrens erfolgt ist und die
-Strafprozessordnung darauf Anwendung findet.
+Dem oder der Beauftragten für den Datenschutz und den betroffenen Personen ist
+nachträglich über die durchgeführten Auswertungen Bericht zu erstatten. Den betroffenen Personen sind die sie betreffenden Auswertungsresultate mitzuteilen, ausser wenn
+eine solche Auswertung im Rahmen eines Ermittlungs- oder Strafverfahrens erfolgt ist
+und die Strafprozessordnung darauf Anwendung findet. *
 
 § 32
 
@@ -764,8 +766,7 @@ verwendet werden.
 
 Vollzug
 Der Regierungsrat und der Präsident oder die Präsidentin des Kantonsgerichtes sind für
-die Überprüfung des Vollzugs dieser Verordnung mittels Auswertung von Protokolldaten
-zuständig.
+die Überprüfung des Vollzugs dieser Verordnung mittels Auswertung von Protokolldaten zuständig.
 1
 
 2
@@ -775,13 +776,13 @@ Dienststelle Informatik unter den Voraussetzungen gemäss § 30 anonyme Plausibi
 3
 
 Besteht begründeter Verdacht auf Missbrauch von Informatikmitteln, kann die gemäss
-Absatz 1 zuständige Behörde unter den Voraussetzungen gemäss § 31 personenbezogene
-Auswertungen von Protokolldaten durchführen lassen.
+Absatz 1 zuständige Behörde unter den Voraussetzungen gemäss § 31 personenbezogene Auswertungen von Protokolldaten durchführen lassen.
 
 § 34
 
 Sanktionen
-Bei Verstoss gegen die Rechtsordnung im Zusammenhang mit der Nutzung von Informatikmitteln und bei Verstoss gegen diese Verordnung können die personalrechtlich vorgesehenen Sanktionen ergriffen werden, soweit für die betroffenen Personen das Personalrecht des Kantons Luzern anwendbar ist.
+Bei Verstoss gegen die Rechtsordnung im Zusammenhang mit der Nutzung von Informatikmitteln und bei Verstoss gegen diese Verordnung können die personalrechtlich
+vorgesehenen Sanktionen ergriffen werden, soweit für die betroffenen Personen das Personalrecht des Kantons Luzern anwendbar ist.
 1
 
 2
@@ -814,42 +815,82 @@ Nr. 26b
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+Ingress
 § 2 Abs. 1
 § 2 Abs. 3
 § 2 Abs. 4
 § 3 Abs. 2
+§ 3 Abs. 3
+§ 8 Abs. 3
+§ 11 Abs. 3
+§ 23 Abs. 2
+§ 28 Abs. 2
+§ 31 Abs. 2
+§ 31 Abs. 4
 § 35 Abs. 2
 
 Beschlussdatum
 22.11.2016
+23.08.2021
 20.11.2018
 02.03.2021
 02.03.2021
 02.03.2021
+23.08.2021
+23.08.2021
+23.08.2021
+23.08.2021
+23.08.2021
+23.08.2021
+23.08.2021
 10.12.2019
 
 Inkrafttreten
 01.01.2017
+01.09.2021
 01.01.2019
 01.08.2021
 01.08.2021
 01.08.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
 01.01.2020
 
 Änderung
 Erstfassung
 geändert
 geändert
+geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 
 Fundstelle G
 G 2016-54
+G 2021-055
 G 2018-072
 G 2021-013
 G 2021-013
 G 2021-013
+G 2021-055
+G 2021-055
+G 2021-055
+G 2021-055
+G 2021-055
+G 2021-055
+G 2021-055
 G 2019-075
 
 Nr. 26b
@@ -864,6 +905,14 @@ Beschlussdatum
 02.03.2021
 02.03.2021
 02.03.2021
+23.08.2021
+23.08.2021
+23.08.2021
+23.08.2021
+23.08.2021
+23.08.2021
+23.08.2021
+23.08.2021
 
 Inkrafttreten
 01.01.2017
@@ -872,6 +921,14 @@ Inkrafttreten
 01.08.2021
 01.08.2021
 01.08.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
 
 Element
 Erlass
@@ -880,6 +937,14 @@ Erlass
 § 2 Abs. 3
 § 2 Abs. 4
 § 3 Abs. 2
+Ingress
+§ 3 Abs. 3
+§ 8 Abs. 3
+§ 11 Abs. 3
+§ 23 Abs. 2
+§ 28 Abs. 2
+§ 31 Abs. 2
+§ 31 Abs. 4
 
 Änderung
 Erstfassung
@@ -887,6 +952,14 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 
 Fundstelle G
@@ -896,3 +969,11 @@ G 2019-075
 G 2021-013
 G 2021-013
 G 2021-013
+G 2021-055
+G 2021-055
+G 2021-055
+G 2021-055
+G 2021-055
+G 2021-055
+G 2021-055
+G 2021-055
