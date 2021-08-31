@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/914"
 title: "Ordonnance de l'OFCOM du 18 novembre 2020 sur l'utilisation du spectre des fréquences de radiocommunication (OOUS)"
 short: "OOUS"
 lang: "fr"
-version: "2021-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/914/20210501/fr/xml/fedlex-data-admin-ch-eli-cc-2020-914-20210501-fr-xml-1.xml"
+version: "2021-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/914/20210901/fr/xml/fedlex-data-admin-ch-eli-cc-2020-914-20210901-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance de l’OFCOM <br>sur l’utilisation du spectre des fréquences <br>d
 
 (OOUS)
 
-du 18 novembre 2020 (Etat le 1<sup>er</sup> mai 2021)
+du 18 novembre 2020 (Etat le 1<sup>er</sup> septembre 2021)
 
 L’Office fédéral de la communication (OFCOM),
 
@@ -142,7 +142,7 @@ Annexe 1
 
 # Utilisations de fréquences qui, en vertu de l’art. 8, al. 2, let. a, b et d, OUS, ne requièrent aucune concession, ni annonce préalable, ni certificat de capacité[^6]
 
-Version 2 du 23 mars 2021
+Version 3 du 5 juillet 2021
 
 Annexe 2
 
