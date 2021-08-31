@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "261.1"
 title: "Gesetz über das Notariat"
 lang: "fr"
-version: "2016-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/261.1/versions/5756/show_as_json"
+version: "2021-09-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/261.1/versions/7151/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5474"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur le notariat
 
 (LN)
 
-du 20.09.1967 (version entrée en vigueur le 01.07.2016)
+du 20.09.1967 (version entrée en vigueur le 01.09.2021)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -55,7 +55,7 @@ Décrète:
 
 - a) être de nationalité suisse;
 - b) avoir l'exercice des droits civils;
-- c) être de bonnes mœurs;
+- c) …
 - d) ne pas avoir fait l'objet d'une condamnation pénale pour des faits incompatibles avec l'exercice de la profession de notaire, à moins que cette condamnation ne figure plus sur l'extrait privé du casier judiciaire;
 - e) ne pas être en faillite ni être l'objet d'un acte de défaut de biens définitif;
 - f) être titulaire du brevet fribourgeois de capacité de notaire;
@@ -950,6 +950,7 @@ BL/AGS 1967 f 68 / d 69
 | 17.03.2016 | Art. 49 | modifié | 01.07.2016 | 2016_051 |
 | 17.03.2016 | Art. 50 | modifié | 01.07.2016 | 2016_051 |
 | 17.03.2016 | Art. 52 | modifié | 01.07.2016 | 2016_051 |
+| 20.05.2021 | Art. 4 al. 1, c) | abrogé | 01.09.2021 | 2021_053 |
 
 # Tableau des modifications – Par article
 
@@ -964,6 +965,7 @@ BL/AGS 1967 f 68 / d 69
 | Art. 3 | modifié | 17.03.2016 | 01.07.2016 | 2016_051 |
 | Art. 4 | modifié | 18.02.1986 | 01.07.1986 | BL/AGS 1986 f 34 / d 34 |
 | Art. 4 | modifié | 17.03.2016 | 01.07.2016 | 2016_051 |
+| Art. 4 al. 1, c) | abrogé | 20.05.2021 | 01.09.2021 | 2021_053 |
 | Art. 5 | modifié | 18.02.1986 | 01.07.1986 | BL/AGS 1986 f 34 / d 34 |
 | Art. 6 | modifié | 18.02.1986 | 01.07.1986 | BL/AGS 1986 f 34 / d 34 |
 | Art. 6 | modifié | 26.06.2006 | 01.01.2007 | 2006_058 |
@@ -1085,6 +1087,6 @@ BL/AGS 1967 f 68 / d 69
 | Art. 76<sup>bis</sup> | introduit | 18.02.1986 | 01.07.1986 | BL/AGS 1986 f 34 / d 34 |
 | Art. 76<sup>bis</sup> | modifié | 06.10.2006 | 01.01.2007 | 2006_120 |
 
-[^1]: Actuellement: Direction de la sécurité et de la justice.
+[^1]: Actuellement: Direction de la sécurité, de la justice et du sport.
 [^2]: Actuellement: Service de la justice.
 [^3]: Date d'entrée en vigueur: 1<sup>er</sup> février 1968 (ACE 29.12.1967).

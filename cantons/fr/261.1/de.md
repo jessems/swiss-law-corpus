@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "261.1"
 title: "Gesetz über das Notariat"
 lang: "de"
-version: "2016-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/261.1/versions/5756/show_as_json"
+version: "2021-09-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/261.1/versions/7151/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5474"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über das Notariat
 
 (NG)
 
-vom 20.09.1967 (Fassung in Kraft getreten am 01.07.2016)
+vom 20.09.1967 (Fassung in Kraft getreten am 01.09.2021)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -55,7 +55,7 @@ beschliesst:
 
 - a) Schweizerbürger sein;
 - b) handlungsfähig sein;
-- c) einen guten Leumund besitzen;
+- c) …
 - d) nicht wegen strafrechtlicher Handlungen verurteilt worden sein, die mit dem Notariatsberuf unvereinbar sind, es sei denn, diese Verurteilung erscheine nicht mehr im Strafregisterauszug für Privatpersonen;
 - e) weder in Konkurs stehen noch einen endgültigen Verlustschein gegen sich bestehen haben;
 - f) Inhaber des freiburgischen Notariatsfähigkeitsausweises sein;
@@ -950,6 +950,7 @@ BL/AGS 1967 f 68 / d 69
 | 17.03.2016 | Art. 49 | geändert | 01.07.2016 | 2016_051 |
 | 17.03.2016 | Art. 50 | geändert | 01.07.2016 | 2016_051 |
 | 17.03.2016 | Art. 52 | geändert | 01.07.2016 | 2016_051 |
+| 20.05.2021 | Art. 4 Abs. 1, c) | aufgehoben | 01.09.2021 | 2021_053 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -964,6 +965,7 @@ BL/AGS 1967 f 68 / d 69
 | Art. 3 | geändert | 17.03.2016 | 01.07.2016 | 2016_051 |
 | Art. 4 | geändert | 18.02.1986 | 01.07.1986 | BL/AGS 1986 f 34 / d 34 |
 | Art. 4 | geändert | 17.03.2016 | 01.07.2016 | 2016_051 |
+| Art. 4 Abs. 1, c) | aufgehoben | 20.05.2021 | 01.09.2021 | 2021_053 |
 | Art. 5 | geändert | 18.02.1986 | 01.07.1986 | BL/AGS 1986 f 34 / d 34 |
 | Art. 6 | geändert | 18.02.1986 | 01.07.1986 | BL/AGS 1986 f 34 / d 34 |
 | Art. 6 | geändert | 26.06.2006 | 01.01.2007 | 2006_058 |
@@ -1085,6 +1087,6 @@ BL/AGS 1967 f 68 / d 69
 | Art. 76<sup>bis</sup> | eingefügt | 18.02.1986 | 01.07.1986 | BL/AGS 1986 f 34 / d 34 |
 | Art. 76<sup>bis</sup> | geändert | 06.10.2006 | 01.01.2007 | 2006_120 |
 
-[^1]: Heute: Sicherheits- und Justizdirektion.
+[^1]: Heute: Sicherheits-, Justiz- und Sportdirektion.
 [^2]: Heute: Amt für Justiz.
 [^3]: Datum des Inkrafttretens: 1. Februar 1968 (StRB 29.12.1967).
