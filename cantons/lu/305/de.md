@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "305"
 title: "Gesetz über den Justizvollzug"
 lang: "de"
-version: "2016-07-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/305/versions/2816/show_as_json"
+version: "2021-09-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/305/versions/3795/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10309"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über den Justizvollzug
 
 (JVG)
 
-vom 14.09.2015 (Stand 01.07.2016)
+vom 14.09.2015 (Stand 01.09.2021)
 
 Der Kantonsrat des Kantons Luzern,
 
@@ -219,7 +219,7 @@ beschliesst:
 
 ###### § 22 Dateneinsicht für Fachpersonen
 
-<sup>1</sup> Psychiaterinnen und Psychiater, Ärztinnen und Ärzte, Psychologinnen und Psychologen und andere Fachpersonen, die mit einer Begutachtung oder Behandlung betraut sind, dürfen in die Vollzugsakten, einschliesslich besonders schützenswerter Personendaten und Persönlichkeitsprofile, Einsicht nehmen, soweit die Aktenkenntnis für ihre Aufgabenerfüllung erforderlich ist.
+<sup>1</sup> Psychiaterinnen und Psychiater, Ärztinnen und Ärzte, Psychologinnen und Psychologen und andere Fachpersonen, die mit einer Begutachtung oder Behandlung betraut sind, dürfen in die Vollzugsakten, einschliesslich besonders schützenswerter Personendaten, Persönlichkeitsprofile und Ergebnisse von Profilings, Einsicht nehmen, soweit die Aktenkenntnis für ihre Aufgabenerfüllung erforderlich ist. \*
 
 ###### § 23 Datenbekanntgabe an Dritte und Anzeigepflicht
 
@@ -583,12 +583,14 @@ K 2015 2840 | G 2016 21
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 14.09.2015 | 01.07.2016 | Erstfassung | K 2015 2840 \| G 2016 21 |
+| § 22 Abs. 1 | 10.05.2021 | 01.09.2021 | geändert | G 2021-054 |
 
 # Änderungstabelle - nach Beschlussdatum
 
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 14.09.2015 | 01.07.2016 | Erlass | Erstfassung | K 2015 2840 \| G 2016 21 |
+| 10.05.2021 | 01.09.2021 | § 22 Abs. 1 | geändert | G 2021-054 |
 
 [^1]: KR 2015 891
 [^2]: SRL Nr. 260. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
