@@ -3,207 +3,110 @@ jurisdiction: "BS"
 number: "152.500"
 title: "Reglement betreffend Akkreditierung der Medienschaffenden und Zutritt zum Grossen Rat"
 lang: "de"
-version: "2013-02-01"
-source: "https://www.lexfind.ch/tolv/189667/de"
+version: "2021-09-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/152.500/versions/6225/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2955"
-format: "pdf"
+format: "lexwork"
 ---
 
-Akkreditierung Medienschaffender: Reglement
-
 152.500
 
-Reglement betreffend Akkreditierung der Medienschaffenden und Zutritt
-zum Grossen Rat
-Vom 7. Dezember 2005 (Stand 1. Februar 2013)
+Reglement betreffend Akkreditierung der Medienschaffenden und Zutritt zum Grossen Rat
+
+Vom 21. Juni 2021 (Stand 1. September 2021)
+
 Das Büro des Grossen Rates,
-gestützt auf §§ 18 und 19 der Ausführungsbestimmungen zum Gesetz über die Geschäftsordnung
-des Grossen Rates (AB) vom 29. Juni 2006 1),
+
+gestützt auf §§ 18 und 19 der Ausführungsbestimmungen zum Gesetz über die Geschäftsordnung des Grossen Rates (AB) vom 29. Juni 2006[^1],
+
 beschliesst:
 
-A. Akkreditierung der Medienschaffenden
-§ 1
+# 1. Akkreditierung der Medienschaffenden
 
-Form und Wirkung der Akkreditierung
+###### § 1 Form und Wirkung der Akkreditierung
 
-Die Akkreditierung von Medienschaffenden ist persönlich und wird vom Büro des Grossen Rates
-aufgrund eines Akkreditierungsgesuches der Redaktionsleitung des entsprechenden Mediums erteilt.
-Dem Gesuch sind Passfotos der zu akkreditierenden Medienschaffenden beizulegen oder in elektroni scher Form zur Verfügung zu stellen.
-2
-Das Büro entscheidet über die Akkreditierung für die jeweilige Legislaturperiode.
-3
-Akkreditierte Medienschaffende werden zu den Sitzungen des Grossen Rates eingeladen. Ihre Redaktionen erhalten die dem Ratsplenum zugestellten Unterlagen, sofern das Büro nicht in Ausnahmefällen
-etwas anderes bestimmt.
-1
+<sup>1</sup> Die Akkreditierung von Medienschaffenden ist persönlich und wird vom Büro des Grossen Rates aufgrund eines Akkreditierungsgesuches erteilt.
 
-§ 2
+<sup>2</sup> Das Büro entscheidet über die Akkreditierung für die jeweilige Legislaturperiode.
 
-Verfügbare Infrastruktur
+# 2. Zutritt zum Grossen Rat
 
-Akkreditierten Medienschaffenden steht die Pressetribüne sowie ein mit Einrichtungen zur Verfolgung der Verhandlungen versehenes Pressezimmer zur Verfügung.
-2
-Medien, die für ihre Berichterstatterinnen oder Berichterstatter reservierte Plätze im Grossratssaal be anspruchen, haben mit der Akkreditierung ein entsprechendes Gesuch an die Präsidentin oder den Präsidenten des Grossen Rates zuhanden des Büros zu richten.
-3
-Das Büro teilt die reservierten Plätze zu und bestimmt, welche Plätze für weitere akkreditierte Medienschaffende frei verfügbar sind.
-1
+###### § 2 Zugangsbeschränkung
 
-§ 3
+<sup>1</sup> An den Sitzungstagen des Grossen Rates ist der Zugang zu den vom Grossen Rat benützten Gebäudeteilen des Rathauses (Parlamentszone) beschränkt.
 
-Berichtigungspflicht
+###### § 3 Parlamentszone und öffentliche Zone
 
-Die akkreditierten Medien sind zur unentgeltlichen Publikation kurzgefasster Berichtigungen der Präsidentin oder des Präsidenten oder einer Votantin oder eines Votanten verpflichtet.
-1
+<sup>1</sup> Die Parlamentszone erstreckt sich auf folgende Gebäudeteile des Rathauses:
 
-§ 4
-1
+- a) Grossratssaal;
+- b) Vorzimmer des Grossratssaals;
+- c) Garderobe des Grossen Rates;
+- d) Grossrats-Café;
+- e) Innenhof (Hof III) des Rathauses inklusive Treppenaufgänge vom grossen Hof und zum Staatsarchiv;
+- f) Sitzungszimmer 201 und 202 und Radiostudio.
 
-Bildaufnahmen
+<sup>2</sup> Die öffentliche Zone umfasst die für den Zugang zur Tribüne vorgesehenen Treppenhäuser, die Zuschauer-Tribüne und die Vorhallen im ersten und zweiten Stock.
 
-… 2)
+###### § 4 Grossratssaal
 
-B. Zutritt zum Grossen Rat
-§ 5
+<sup>1</sup> Zutritt zum Grossratssaal haben neben den Mitgliedern des Grossen Rates und des Regierungsrates die Mitarbeitenden des Parlamentsdienstes und der Staatskanzlei, soweit dies aus dienstlichen Gründen erforderlich ist.
 
-Zugangsbeschränkung
+<sup>2</sup> Für akkreditierte Medienschaffende stehen Arbeitsplätze auf der Pressetribüne zur Verfügung.
 
-An den Sitzungstagen des Grossen Rates ist der Zugang zu den vom Grossen Rat benützten Gebäudeteilen des Rathauses (Parlamentszone) beschränkt.
-1
+###### § 5 Personenkreis mit uneingeschränktem Zutritt
 
-1)
-2)
+<sup>1</sup> An den Sitzungstagen des Grossen Rates haben lediglich die Mitglieder des Grossen Rates und des Regierungsrates uneingeschränkten Zutritt zur Parlamentszone.
 
-SG 152.110
-§ 4 aufgehoben durch Beschluss des Ratsbüros vom 10.09.2012 (wirksam seit 01.02.2013; Bericht des Ratsbüros Nr. 12.5238.01).
+###### § 6 Personenkreis mit eingeschränktem Zutritt
 
-1
+<sup>1</sup> An den Sitzungstagen des Grossen Rates haben folgende Personen eingeschränkten Zutritt zur Parlamentszone:
 
-Akkreditierung Medienschaffender: Reglement
+- a) die beim Grossen Rat akkreditierten Medienschaffenden;
+- b) Mitarbeitende des Parlamentsdienstes und der Staatskanzlei, soweit dies aus dienstlichen Gründen erforderlich ist;
+- c) die Gerantin oder der Gerant des Grossrats-Cafés;
+- d) Vertreterinnen und Vertreter der Verwaltung oder der politischen Parteien.
 
-§ 6
+<sup>2</sup> Der Parlamentsdienst erstellt und unterhält ein Verzeichnis der Berechtigten mit eingeschränktem Zutritt.
 
-152.500
+<sup>3</sup> Die Ratsweibel kontrollieren den Zutritt zur Parlamentszone. Personen mit eingeschränktem Zutritt müssen sich bei den Ratsweibeln anmelden.
 
-Parlamentszone und öffentliche Zone
+<sup>4</sup> Die Ratsweibel registrieren Zutritte von Personen mit eingeschränktem Zutritt. Nach der Grossratssitzung wird diese Liste gelöscht.
 
-Die Parlamentszone erstreckt sich auf folgende Gebäudeteile des Rathauses:
-– Grossratssaal
-– Vorzimmer zum Grossratssaal
-– Garderobe des Grossen Rates
-– Grossrats-Café
-– Innenhof (Hof III) des Rathauses inklusive Treppenaufgänge vom grossen Hof und zum Staatsarchiv
-– Pressezimmer 201 und 202 und Radiostudio.
-2
-Die öffentliche Zone umfasst die für den Zugang zur Tribüne vorgesehenen Treppenhäuser, die
-Zuschauer-Tribüne und die Vorhallen im ersten und zweiten Stock.
-1
+<sup>5</sup> Personen mit eingeschränktem Zutritt erhalten eine Badge-Kennzeichnung, welche sichtbar getragen werden muss.
 
-§ 7
+###### § 7 Personenkreis ohne Zutritt
 
-Grossratssaal
+<sup>1</sup> Personen ohne uneingeschränkte oder eingeschränkte Zutrittsberechtigung haben an den Sitzungstagen des Grossen Rates keinen Zutritt zur Parlamentszone und werden von den damit beauftragten Ratsweibeln ohne weiteres in den Bereich der öffentlichen Zone weggewiesen.
 
-Zutritt zum Grossratssaal haben neben den Mitgliedern des Grossen Rates und des Regierungsrates
-die Mitarbeitenden des Parlamentsdienstes und der Staatskanzlei, soweit dies aus dienstlichen Gründen erforderlich ist.
-2
-Akkreditierte Medienschaffende halten sich im Grossratsaal aus-schliesslich auf der Pressetribüne
-auf.
-1
+###### § 8 Besucherinnen und Besucher
 
-§ 8
+<sup>1</sup> Besucherinnen und Besucher haben auch in Begleitung von Mitgliedern des Grossen Rates keinen Zutritt zur Parlamentszone. Die Präsidentin bzw. der Präsident kann Ausnahmen beschliessen. Sie melden sich in der Vorhalle beim Ratsweibel an.
 
-Personenkreis mit uneingeschränktem Zutritt
+###### § 9 Vereinfachtes Verfahren
 
-An den Sitzungstagen des Grossen Rates haben lediglich die Mitglieder des Grossen Rates und des
-Regierungsrates uneingeschränkten Zutritt zur Parlamentszone.
-2
-Die Personen mit uneingeschränktem Zutritt sind nicht verpflichtet, eine Kennzeichnung zu tragen.
-1
+<sup>1</sup> In Ausnahmefällen und auf Gesuch hin kann die Präsidentin oder der Präsident Dritten oder Medienschaffenden ohne formelle Akkreditierung für jeweils eine Sitzung (inkl. Fortsetzungssitzungen) den Zutritt zum Parlamentsbereich ermöglichen.
 
-§ 9
+###### § 10 Widerruf der Zutrittsberechtigung
 
-Personenkreis mit eingeschränktem Zutritt
+<sup>1</sup> Das Büro kann akkreditierten Medienschaffenden und anderen Berechtigten den Zutritt zur Parlamentszone befristet oder dauernd untersagen, wenn sie die Bestimmungen dieses Reglements verletzen oder ihre Akkreditierung missbräuchlich verwenden.
 
-An den Sitzungstagen des Grossen Rates haben folgende Personen eingeschränkten Zutritt zur Parla mentszone:
-– die beim Grossen Rat akkreditierten Medienschaffenden;
-– Mitarbeitende des Parlamentsdienstes und der Staatskanzlei, soweit dies aus dienstlichen Gründen
-erforderlich ist;
-– die Gerantin oder der Gerant Grossrats-Cafés;
-– Vertreterinnen und Vertreter der Verwaltung oder der politischen Parteien.
-2
-Die Personen mit eingeschränktem Zutritt sind verpflichtet, eine vom Parlamentsdienst abgegebene
-Kennzeichnung zu tragen.
-1
+*Schlussbestimmung*
 
-§ 10
+Dieses Reglement ist zu publizieren; es tritt am 1. September 2021 in Kraft. Auf den gleichen Zeitpunkt wird das Reglement betreffend Akkreditierung der Medienschaffenden und Zutritt zum Grossen Rat vom 7. Dezember 2005 aufgehoben.
 
-Personenkreis ohne Zutritt
+KB 21.08.2021
 
-Personen ohne uneingeschränkte oder eingeschränkte Zutrittsberechtigung sowie Personen mit eingeschränkter Zutrittsberechtigung ohne Kennzeichnung haben an den Sitzungstagen des Grossen Rates
-keinen Zutritt zur Parlamentszone und werden von den damit beauftragten Weibeln ohne weiteres in
-den Bereich der öffentlichen Zone weggewiesen.
-1
+# Änderungstabelle - Nach Beschluss
 
-§ 11
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 21.06.2021 | 01.09.2021 | Erlass | Erstfassung | KB 21.08.2021 |
 
-Besucherinnen und Besucher
+# Änderungstabelle - Nach Artikel
 
-Besucherinnen und Besucher haben auch in Begleitung von Mitgliedern des Grossen Rates keinen
-Zutritt zur Parlamentszone. Sie melden sich in der Vorhalle beim Ratsweibel an.
-1
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 21.06.2021 | 01.09.2021 | Erstfassung | KB 21.08.2021 |
 
-§ 12
-
-Tragpflicht der Kennzeichnung (Badge)
-
-Die Personen mit eingeschränktem Zutritt erhalten vom Parlamentsdienst eine persönliche Kennzeichnung (Badge), welche gut sichtbar zu tragen ist. Ohne diesen Badge ist der Zutritt zur Parlamentszone nicht gestattet.
-2
-Akkreditierte Medienschaffende tragen einen gelben Badge.
-1
-
-2
-
-Akkreditierung Medienschaffender: Reglement
-
-152.500
-
-Die übrigen Berechtigten der Verwaltung tragen einen grünen Badge, diejenigen der politischen Parteien einen weissen Badge. Gesuche für einen Zutritts-Badge dieser beiden Kategorien sind an das
-Büro zu richten. Dem Gesuch ist ein Passfotos beizulegen oder in elektronischer Form zur Verfügung
-zu stellen.
-4
-Der Parlamentsdienst erstellt und unterhält ein bebildertes Verzeichnis der Berechtigten mit einge schränktem Zutritt und hält dieses im Ratssaal zur Einsichtnahme bereit.
-3
-
-§ 13
-
-Vereinfachtes Verfahren
-
-In Ausnahmefällen und auf Gesuch hin kann die Präsidentin oder der Präsident Dritten oder Medien schaffenden ohne formelle Akkreditierung für jeweils eine Sitzung (inkl. Fortsetzungssitzungen) den
-Zutritt zum Parlamentsbereich ermöglichen. Diesen Personen wird vom Ratssekretariat ein vorüberge hend gültiger Badge in blauer Farbe abgegeben.
-1
-
-§ 14
-
-Widerruf der Zutrittsberechtigung
-
-Das Büro kann akkreditierten Medienschaffenden und anderen Berechtigten den Zutritt zur Parlamentszone befristet oder dauernd untersagen, wenn sie die Bestimmungen dieses Reglements verletzen oder ihre Akkreditierung missbräuchlich verwenden.
-1
-
-C. Schlussbestimmungen
-§ 15
-1
-
-Durch dieses Reglement wird das Reglement für die Medien vom 21. April 1993 aufgehoben.
-
-§ 16
-1
-
-3)
-
-Aufhebung bisherigen Rechts
-
-Wirksamkeit
-
-Dieses Reglement ist zu publizieren; es wird sofort wirksam. 3)
-
-Wirksam seit 11. 12. 2005.
-
-3
+[^1]: SG 152.110.
