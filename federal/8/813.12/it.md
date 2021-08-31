@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/468"
 title: "Ordinanza del 18 maggio 2005 concernente l'immissione sul mercato e l'utilizzazione di biocidi (Ordinanza sui biocidi, OBioc)"
 short: "OBioc"
 lang: "it"
-version: "2020-12-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20201215/it/xml/fedlex-data-admin-ch-eli-cc-2005-468-20201215-it-xml-1.xml"
+version: "2021-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20210901/it/xml/fedlex-data-admin-ch-eli-cc-2005-468-20210901-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente l’immissione sul mercato e <br>l’utilizzazione di b
 
 (Ordinanza sui biocidi, OBioc)
 
-del 18 maggio 2005 (Stato 15 dicembre 2020)
+del 18 maggio 2005 (Stato 1° settembre 2021)
 
 Il Consiglio federale svizzero,
 
@@ -203,7 +203,7 @@ Per i biocidi sono previsti i seguenti tipi di omologazione:
   *omologazione O**<sub>E</sub>* in base a una valutazione completa del biocida: per i biocidi:
   - 1. che contengono almeno un principio attivo iscritto nell’elenco dell’allegato 2 e per il resto contengono esclusivamente principi attivi iscritti nell’elenco dell’allegato 1, oppure
   - 2. che contengono esclusivamente principi attivi iscritti nell’allegato 1 ai quali non può tuttavia essere applicata la procedura di omologazione semplificata secondo l’articolo 25 lettere c e d del regolamento (UE) n. 528/2012[^46];
-- b.[^47] *omologazione O**<sub>nE</sub>* in base a una valutazione completa del biocida e dei relativi principi attivi: per i biocidi contenenti almeno un principio attivo non iscritto né nell’elenco dell’allegato 1 né nell’elenco dell’allegato 2 né in quello dei principi attivi notificati per l’uso nei biocidi secondo l’allegato II del regolamento (UE) n. 1062/2014[^48] (Elenco dei principi attivi notificati);
+- b.[^47] *omolo**gazione O**<sub>nE</sub>* in base a una valutazione completa del biocida e dei relativi principi attivi: per i biocidi contenenti almeno un principio attivo non iscritto né nell’elenco dell’allegato 1 né nell’elenco dell’allegato 2 né in quello dei principi attivi notificati per l’uso nei biocidi secondo l’allegato II del regolamento (UE) n. 1062/2014[^48] (Elenco dei principi attivi notificati);
 - c.
   *omologazione O**<sub>N</sub>*: per i biocidi:
   - 1. che contengono almeno un principio attivo iscritto nell’elenco dei principi attivi notificati di cui non è ancora stata decisa l’iscrizione nell’elenco dell’allegato 1 o 2, e
@@ -865,7 +865,7 @@ Una lettera di accesso deve contenere almeno le seguenti informazioni:
 
 La durata della protezione dei dati trasmessi all’organo di notifica secondo la presente ordinanza è stabilita come segue:
 
-- a. *dati trasmessi ai fini dell’approvazione di un principio attivo esistente*: 10 anni dopo il primo giorno del mese successivo alla data di approvazione del principio attivo per il tipo di prodotto corrispondente da parte della Commissione europea secondo l’articolo 9 del regolamento (UE) n. 528/2012[^134];
+- a. *dati trasmessi ai fini dell’approvazione di**un principio attivo esistente*: 10 anni dopo il primo giorno del mese successivo alla data di approvazione del principio attivo per il tipo di prodotto corrispondente da parte della Commissione europea secondo l’articolo 9 del regolamento (UE) n. 528/2012[^134];
 - b. *dati trasmessi ai fini dell’approvazione di un principio attivo nuovo*: 15 anni dopo il primo giorno del mese successivo alla data di approvazione del principio attivo per il tipo di prodotto corrispondente da parte della Commissione europea secondo l’articolo 9 del regolamento (UE) n. 528/2012;
 - c. *dati trasmessi ai fini della proroga o verifica dell’approvazione di un pri**n**cipio attivo nuovo*: 5 anni dopo il primo giorno del mese successivo alla data di proroga o verifica dell’approvazione da parte della Commissione europea secondo l’articolo 14 paragrafo 4 del regolamento (UE) n. 528/2012;
 - d. *dati trasmessi ai fini dell’omologazione di un biocida contenente unicamente principi attivi esistenti*: 10 anni dopo il primo giorno del mese successivo all’omologazione da parte dell’organo di notifica o dell’autorità competente secondo il regolamento (UE) n. 528/2012;
@@ -1425,13 +1425,13 @@ La presente ordinanza entra in vigore il 1° agosto 2005.
 
 Allegato 1
 
-(art. 7 cpv. 1, 8 cpv. 1, 9 cpv. 1, 10 cpv. 1, 11 cpv. 2 e 3, 11*h* lett. a,<br>22, 31 cpv. 1, 62*c* cpv. 1, 62*d* cpv. 3)
+(art. 7 cpv. 1, 8 cpv. 1, 9 cpv. 1, 10 cpv. 1, 11 cpv. 2 e 3, 11*h* lett. a,<br>22, 31 cpv. 1 e 62*c* cpv. 1)
 
 # Elenco dei principi attivi ai quali può essere applicata la procedura semplificata[^246]
 
 Allegato 2
 
-(art. 7 cpv. 1, 8 cpv. 1, 9 cpv. 1 e 3, 10 cpv. 1, 11 cpv. 2 e 3, 22,<br>31 cpv. 1, 62 cpv. 2, 62*a*cpv. 4, 62*c*cpv. 1)
+(art. 7 cpv. 1, 8 cpv. 1, 9 cpv. 1 e 3, 10 cpv. 1, 11 cpv. 2 e 3, 22,<br>31 cpv. 1, 62 cpv. 2 e 62*c*cpv. 1)
 
 # Elenco dell’Unione contenente i principi attivi approvati[^247]
 
@@ -1778,28 +1778,28 @@ Allegato 10
 
 Da tali tipi di prodotto sono esclusi i prodotti di pulizia non destinati ad avere effetti biocidi, compresi i detersivi liquidi e in polvere e prodotti analoghi.
 
-*Tipo di prodotto 1:*Biocidi per l’igiene umana
+*Tipo di prodotto 1:* Biocidi per l’igiene umana
 
 I prodotti di questo gruppo sono biocidi usati per l’igiene umana, applicati sulla pelle o sul cuoio capelluto o a contatto con essi, allo scopo principale di disinfettare la pelle o il cuoio capelluto.
 
-*Tipo di prodotto 2:*Disinfettanti e alghicidi non destinati all’applicazione diretta sull’uomo o sugli animali
+*Tipo di prodotto 2:* Disinfettanti e alghicidi non destinati all’applicazione diretta sull’uomo o sugli animali
 
 - a. Prodotti usati per la disinfezione di superfici, materiali, attrezzature e mobilio non utilizzati in contatto diretto con alimenti destinati al consumo umano o animale. I settori di impiego comprendono, tra l’altro, piscine, acquari, acque di balneazione e altre; sistemi di condizionamento e muri e pavimenti in aree private, pubbliche e industriali e in altre aree per attività professionali.
 - b. Prodotti usati per la disinfezione dell’aria, dell’acqua non utilizzata per il consumo umano animale, dei gabinetti chimici, delle acque di scarico, dei rifiuti di ospedali e del suolo.
 - c. Prodotti usati come alghicidi per il trattamento di piscine, acquari e altre acque e per la riparazione di materiali da costruzione.
 - d. Prodotti usati per essere incorporati in tessili, tessuti, maschere, vernici e altri articoli o materiali allo scopo di produrre articoli trattati con proprietà disinfettanti.
 
-*Tipo di prodotto 3:*Biocidi per l’igiene veterinaria
+*Tipo di prodotto 3:* Biocidi per l’igiene veterinaria
 
 - a. Prodotti usati per l’igiene veterinaria quali disinfettanti, saponi disinfettanti, prodotti per l’igiene orale o corporale o con funzione antimicrobica.
 - b. Prodotti usati per disinfettare i materiali e le superfici associati al ricovero o al trasporto degli animali.
 
-*Tipo di prodotto 4:*Biocidi per il settore dell’alimentazione umana e animale
+*Tipo di prodotto 4:* Biocidi per il settore dell’alimentazione umana e animale
 
 - a. Prodotti usati per la disinfezione di attrezzature, contenitori, utensili per il consumo, superfici o tubazioni utilizzati per la produzione, il trasporto, la conservazione o il consumo di alimenti o mangimi o per bevande (compresa l’acqua potabile) destinati al consumo umano o animale.
 - b. Prodotti usati per l’assorbimento in materiali che possono entrare in contatto con i prodotti alimentari.
 
-*Tipo di prodotto 5:*Disinfettanti per l’acqua potabile
+*Tipo di prodotto 5:* Disinfettanti per l’acqua potabile
 
 Prodotti usati per la disinfezione dell’acqua potabile per il consumo umano e animale.
 
@@ -1807,79 +1807,79 @@ Prodotti usati per la disinfezione dell’acqua potabile per il consumo umano e 
 
 Salvo disposizioni contrarie, questi tipi di prodotti includono solo i prodotti per prevenire lo sviluppo microbico e algale.
 
-*Tipo di prodotto 6:*Preservanti per i prodotti durante lo stoccaggio
+*Tipo di prodotto 6:* Preservanti per i prodotti durante lo stoccaggio
 
 - a. Prodotti usati per la preservazione di prodotti fabbricati, esclusi gli alimenti destinati al consumo umano o animale, i cosmetici o i medicinali o i dispositivi medici mediante il controllo del deterioramento microbico, per assicurarne la conservabilità;
 - b. prodotti usati come preservanti per lo stoccaggio o l’uso di esche rodenticide, insetticide o di altro tipo.
 
-*Tipo di prodotto 7:*Preservanti per pellicole
+*Tipo di prodotto 7:* Preservanti per pellicole
 
 Prodotti usati per la preservazione di pellicole o rivestimenti mediante il controllo del deterioramento microbico o della crescita algale al fine di conservare le proprietà originarie della superficie di materiali e oggetti quali pitture, materie plastiche, materiali usati per sigillare, adesivi murali, leganti, carta, oggetti d’arte.
 
-*Tipo di prodotto 8:*Preservanti del legno
+*Tipo di prodotto 8:* Preservanti del legno
 
 Prodotti usati per la preservazione del legno, sin da quando è tagliato e lavorato, o dei prodotti in legno mediante il controllo degli organismi che distruggono o alterano l’aspetto del legno, compresi gli insetti.
 
 Questo tipo di prodotto comprende prodotti ad azione sia preventiva che curativa.
 
-*Tipo di prodotto 9:*Preservanti per fibre, cuoio, gomma e materiali polimerizzati
+*Tipo di prodotto 9:* Preservanti per fibre, cuoio, gomma e materiali polimerizzati
 
 - a. Prodotti usati per la preservazione di materiali fibrosi o polimerizzati quali cuoio, gomma, carta o prodotti tessili, mediante il controllo del deterioramento microbiologico;
 - b. questo tipo di prodotto comprende le sostanze che contrastano il deposito di microorganismi sulla superficie dei materiali e quindi inibiscono o precludono lo sviluppo di odori sgradevoli o presentano altri tipi di vantaggi.
 
-*Tipo di prodotto 10:*Preservanti per i materiali da costruzione
+*Tipo di prodotto 10:* Preservanti per i materiali da costruzione
 
 Prodotti usati per la preservazione dei lavori in muratura, di materiali compositi o di altri materiali da costruzione diversi dal legno mediante controllo degli attacchi microbiologici e algali.
 
-*Tipo di prodotto 11:*Preservanti per liquidi nei sistemi di raffreddamento e trattamento industriale
+*Tipo di prodotto 11:* Preservanti per liquidi nei sistemi di raffreddamento e trattamento industriale
 
 Prodotti usati per la preservazione dell’acqua o di altri liquidi usati nei sistemi di raffreddamento e trattamento industriale mediante il controllo degli organismi nocivi quali microrganismi, alghe e molluschi. Sono esclusi i prodotti usati per la disinfezione dell’acqua potabile o dell’acqua per le piscine.
 
-*Tipo di prodotto 12:*Preservanti contro la formazione di sostanze viscide (slimicidi)
+*Tipo di prodotto 12:* Preservanti contro la formazione di sostanze viscide (slimicidi)
 
 Prodotti usati per la prevenzione o per il controllo della formazione di sostanze viscide su materiali, attrezzature e strutture utilizzati in procedimenti industriali, ad esempio su legno e pasta per carta nonché su strati sabbiosi porosi nell’estrazione del petrolio.
 
-*Tipo di prodotto 13:*Preservanti per i fluidi utilizzati nella lavorazione o il taglio
+*Tipo di prodotto 13:* Preservanti per i fluidi utilizzati nella lavorazione o il taglio
 
 Prodotti usati per controllare il deterioramento microbico nei fluidi utilizzati nella lavorazione o il taglio di metalli, vetro o altri materiali.
 
 ## Gruppo 3: Controllo degli animali nocivi
 
-*Tipo di prodotto 14:*Rodenticidi
+*Tipo di prodo**tto 14:* Rodenticidi
 
 Prodotti usati per il controllo di ratti, topi o altri roditori, senza respingerli né attirarli.
 
-*Tipo di prodotto 15:*Avicidi
+*Tipo di prodotto 15:* Avicidi
 
 Prodotti usati per il controllo degli uccelli, senza respingerli né attirarli.
 
-*Tipo di prodotto 16:*Molluschicidi, vermicidi e prodotti destinati al controllo di altri invertebrati
+*Tipo di prodotto 16:* Molluschicidi, vermicidi e prodotti destinati al controllo di altri invertebrati
 
 Prodotti usati per il controllo di molluschi, vermi e invertebrati, non contemplati in altri tipi di prodotti, senza respingerli né attirarli.
 
-*Tipo di prodotto 17:*Pescicidi
+*Tipo di prodotto 17:* Pescicidi
 
 Prodotti usati per il controllo dei pesci, senza respingerli né attirarli.
 
-*Tipo di prodotto 18:*Insetticidi, acaricidi e prodotti destinati al controllo degli altri artropodi
+*Tipo di prodotto 18:* Insetticidi, acaricidi e prodotti destinati al controllo degli altri artropodi
 
 Prodotti usati per il controllo degli artropodi (ad esempio insetti, aracnidi e crostacei), senza respingerli né attirarli.
 
-*Tipo di prodotto 19:*Repellenti e attrattivi
+*Tipo di prodotto 19:* Repellenti e attrattivi
 
 Prodotti usati per controllare organismi nocivi (invertebrati come le pulci, vertebrati come uccelli, pesci e roditori), respingendoli o attirandoli, compresi i prodotti usati per l’igiene umana e veterinaria, direttamente sulla pelle o indirettamente nell’ambiente dell’uomo o degli animali.
 
-*Tipo di prodotto 20:*Controllo di altri vertebrati
+*Tipo di prodotto 20:* Controllo di altri vertebrati
 
 Prodotti usati per il controllo di vertebrati diversi da quelli contemplati dagli altri tipi di prodotto del presente gruppo, senza respingerli né attirarli.
 
 ## Gruppo 4: Altri biocidi
 
-*Tipo di prodotto 21:*Prodotti antincrostazione
+*Tipo di prodotto 21:* Prodotti antincrostazione
 
 Prodotti usati per controllare la formazione e la fissazione di organismi incrostanti (microrganismi e forme superiori di specie vegetali o animali) su imbarcazioni, attrezzature per l’acquacoltura o altre strutture usate nell’acqua.
 
-*Tipo di prodotto 22:*Fluidi usati nell’imbalsamazione e nella tassidermia
+*Tipo di prodotto 22:* Fluidi usati nell’imbalsamazione e nella tassidermia
 
 Prodotti usati per la disinfezione e la preservazione di cadaveri umani o di animali o di loro parti.
 
@@ -2128,8 +2128,8 @@ Prodotti usati per la disinfezione e la preservazione di cadaveri umani o di ani
 [^243]: Nuovo testo giusta il n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 817).
 [^244]: Introdotto dal n. I dell’O del 20 giu. 2014 (RU 2014 2073). Abrogato dal n. I dell’O del 18 nov. 2020, con effetto dal 15 dic. 2020 (RU 2020 5125).
 [^245]: Introdotto dal n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 817).
-[^246]: Il contenuto dell’elenco dei principi attivi cui può essere applicata la procedura semplificata non è pubblicato nella RU. Può essere consultato gratuitamente all’indirizzo www.anmeldestelle.admin.ch > Temi > Diritto in materia di prodotti chimici e guide > Diritto in materia di prodotti chimici > Ordinanza sui biocidi (OBioc) > Allegato 1. Fa stato la versione del 1° aprile 2020.
-[^247]: Il contenuto dell’elenco dell’Unione contenente i principi attivi approvati non è pubblicato nella RU. L’elenco dell’Unione può essere consultato gratuitamente all’indirizzo www.anmeldestelle.admin.ch > Temi > Diritto in materia di prodotti chimici e guide > Diritto in materia di prodotti chimici > Ordinanza sui biocidi > Allegato 2. Fa stato la versione del 15 dicembre 2020.
+[^246]: Il contenuto dell’elenco dei principi attivi cui può essere applicata la procedura semplificata non è pubblicato nella RU. Può essere consultato gratuitamente all’indirizzo www.anmeldestelle.admin.ch > Temi > Diritto in materia di prodotti chimici e guide > Diritto in materia di prodotti chimici > Ordinanza sui biocidi (OBioc) > Allegato 1. Fa stato la versione del 1° set. 2021.
+[^247]: Il contenuto dell’elenco dell’Unione contenente i principi attivi approvati non è pubblicato nella RU. L’elenco dell’Unione può essere consultato gratuitamente all’indirizzo www.anmeldestelle.admin.ch > Temi > Diritto in materia di prodotti chimici e guide > Diritto in materia di prodotti chimici > Ordinanza sui biocidi > Allegato 2. Fa stato la versione del 1° set. 2021.
 [^248]: Cfr. nota a piè di pagina relativa all’art. 1b cpv. 3.
 [^249]: RS 814.600
 [^250]: RS 814.610

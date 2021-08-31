@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/468"
 title: "Ordonnance du 18 mai 2005 concernant la mise sur le marché et l'utilisation des produits biocides (Ordonnance sur les produits biocides, OPBio)"
 short: "OPBio"
 lang: "fr"
-version: "2020-12-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20201215/fr/xml/fedlex-data-admin-ch-eli-cc-2005-468-20201215-fr-xml-1.xml"
+version: "2021-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20210901/fr/xml/fedlex-data-admin-ch-eli-cc-2005-468-20210901-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>concernant la mise sur le marché et l’utilisation<br>des produi
 
 (Ordonnance sur les produits biocides, OPBio)
 
-du 18 mai 2005 (Etat le 15 décembre 2020)
+du 18 mai 2005 (Etat le 1<sup>er</sup> septembre 2021)
 
 Le Conseil fédéral suisse,
 
@@ -214,13 +214,13 @@ On distingue les types d’autorisation suivants:
   - 2. dont les autres substances actives figurent dans l’une desdites listes,
   - 3. pour lesquelles une demande d’autorisation A<sub>C</sub> a été déposée à l’organe de réception des notifications jusqu’au 31 juillet 2006, et
   - 4. qui sont encore sur le marché lors de l’entrée en vigueur de la modification du 20 juin 2014 de la présente ordonnance;
-- e.[^51] *clauses dérogatoire*s: pour les produits biocides utilisés lors de situations exceptionnelles;
+- e.[^51] *claus**es dérogatoire*s: pour les produits biocides utilisés lors de situations exceptionnelles;
 - f. *autorisation simplifiée:* pour les produits biocides qui se prêtent à la procédure simplifiée prévue à l’art. 25 du règlement (UE) n<sup>o</sup> 528/2012[^52];
 - g.
   *reconnaissa**n**ce:* pour les produits biocides:
   - 1.[^53] autorisés dans un État membre de l’UE ou de l’AELE conformément à l’art. 33 du règlement (UE) n<sup>o</sup> 528/2012, ou
   - 2. pour lesquels une demande a été soumise conformément à l’art. 34 du règlement (UE) n<sup>o</sup> 528/2012;
-- h. *reconnaissance d’une autorisation de l’Union:* pour les produits biocides pour lesquels la Commission européenne a accordé une autorisation de l’Union;
+- h. *reconnaissan**ce d’une autorisation de l’Union:* pour les produits biocides pour lesquels la Commission européenne a accordé une autorisation de l’Union;
 - i. *autorisation des mêmes produits biocides:* pour les produits biocides
   - 1. identiques à des produits biocides déjà autorisés,
   - 2. mis sur le marché par le titulaire de l’autorisation ou des tiers aux mêmes conditions que les produits biocides déjà autorisés;
@@ -282,7 +282,7 @@ En accord avec l’OFEV et le SECO, l’OFSP adapte:[^70]
 - a. les annexes 1 à 3;
 - b. le renvoi à la liste des substances actives notifiées figurant à l’art. 7, al. 1, let. b.
 
-## Section 2a Conditions à remplir pour les autorisations AL et AnL<br>et dispositions particulières concernant les familles de produits biocides[^71]
+## Section 2a Conditions à remplir pour les autorisations AL et AnL et dispositions particulières concernant les familles de produits biocides[^71]
 
 ###### Art. 11[^72] Conditions générales
 
@@ -867,8 +867,8 @@ Les durées de protection des données transmises à l’organe de réception de
 
 - a. *pour les données transmises en vue de l’approbation d’une substa**n**ce active existante:* 10 ans après le premier jour du mois qui suit la date de l’approbation de la substance active concernée pour le type de produit en question par la Commission européenne, conformément à l’art. 9 du règlement (UE) n<sup>o</sup> 528/2012[^139];
 - b. *pour les données transmises en vue de l’approbation d’une nouvelle sub**s**tance active:* 15 ans après le premier jour du mois qui suit la date de l’approbation de la substance active concernée pour le type de produit en question par la Commission européenne, conformément à l’art. 9 du règlement (UE) n<sup>o</sup> 528/2012;
-- c. *pour les données transmises en vue de la prolo**n**gation ou du réexamen de l’approbation d’une nouvelle substance active:* 5 ans après le premier jour du mois qui suit la date de prolongation ou du réexamen de l’approbation par la Commission européenne, conformément à l’art. 14, par. 4, du règlement (UE) n<sup>o</sup> 528/2012;
-- d. *pour les données transmises en vue de l’autorisation d’un produit biocide ne contenant que des substances actives existantes:* 10 ans après le premier jour du mois qui suit la date d’octroi de l’autorisation par l’organe de réception des notifications ou par l’autorité compétente en vertu du règlement (UE) n<sup>o</sup> 528/2012;
+- c. *pour les données transmises en vue de la prolo**n**gation ou du réexamen de l’approbation d’une nouvelle substance act**ive:* 5 ans après le premier jour du mois qui suit la date de prolongation ou du réexamen de l’approbation par la Commission européenne, conformément à l’art. 14, par. 4, du règlement (UE) n<sup>o</sup> 528/2012;
+- d. *pour les données transmises en vue de l’autorisation**d’un produit biocide ne contenant que des substances actives existantes:* 10 ans après le premier jour du mois qui suit la date d’octroi de l’autorisation par l’organe de réception des notifications ou par l’autorité compétente en vertu du règlement (UE) n<sup>o</sup> 528/2012;
 - e. *pour les données transmises en vue de l’autorisation d’un produit biocide contenant une nouvelle substance active:* 15 ans après le premier jour du mois qui suit la date d’octroi de l’autorisation par l’organe de réception des notifications ou par l’autorité compétente en vertu du règlement (UE) n<sup>o</sup> 528/2012;
 - f. *pour les données transmises en vue de la prolo**n**gation ou de la modification de l’autorisation d’un produit biocide:* 5 ans après le premier jour du mois qui suit la date d’octroi de l’autorisation par l’organe de réception des notifications ou la date de la décision de prolongation ou de modification de l’autorisation par l’autorité compétente en vertu du règlement (UE) n<sup>o</sup> 528/2012;
 
@@ -990,7 +990,7 @@ Toute personne responsable de la mise sur le marché d’articles traités doit:
 
 Abrogé
 
-# Chapitre 4[^162] Secret de fabrication ou d’affaires, sphère privée<br>et sécurité de la personne concernée
+# Chapitre 4[^162] Secret de fabrication ou d’affaires, sphère privée et sécurité de la personne concernée
 
 ###### Art. 33 Confidentialité
 
@@ -1379,7 +1379,7 @@ Les art. 74 à 76 OChim[^238] s’appliquent par analogie à la transmission des
 
 # Chapitre 8 Dispositions finales
 
-## Section 1 Dispositions transitoires de la modification<br>du 20 juin 2014[^239]
+## Section 1 Dispositions transitoires de la modification du 20 juin 2014[^239]
 
 ###### Art. 62[^240] Demandes pendantes
 
@@ -1425,13 +1425,13 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> août 2005.
 
 Annexe 1
 
-(art. 7, al. 1, 8, al. 1, 9, al. 1, 10, al. 1, 11, al. 2 et 3, 11*h*, let. a,<br>22, 31, al. 1, 62*c*, al. 1, et 62*d*, al. 3)
+(art. 7, al. 1, 8, al. 1, 9, al. 1, 10, al. 1, 11, al. 2 et 3, 11*h*, let. a,<br>22, 31, al. 1, et 62*c*, al. 1)
 
 # Liste des substances actives qui se prêtent à la procédure simplifiée[^248]
 
 Annexe 2
 
-(art. 7, al. 1, 8, al. 1, 9, al. 1 et 3, 10, al. 1, 11, al. 2 et 3, 22,<br>31, al. 1, 62, al. 2, 62*a*, al. 4, et 62*c*, al. 1)
+(art. 7, al. 1, 8, al. 1, 9, al. 1 et 3, 10, al. 1, 11, al. 2 et 3, 22,<br>31, al. 1, 62, al. 2, et 62*c*, al. 1)
 
 # Liste de l’Union des substances actives approuvées[^249]
 
@@ -1766,7 +1766,9 @@ Annexe 8a
 
 Annexe 9
 
-Annexe 10
+Ann
+
+exe 10
 
 (art. 2, al. 1, let. b, 4, al. 1, 50, al. 3, let. a, et annexes 6 à 8)
 
@@ -1819,7 +1821,7 @@ Ce type de produits comprend à la fois les produits de traitement préventifs e
 
 Produits utilisés pour protéger les ouvrages de maçonnerie, les matériaux composites ou les matériaux de construction autres que le bois par la lutte contre les attaques des microorganismes et les algues.
 
-- *Type de produits 11:* Produits de protection des liquides utilisés dans les systèmes de refroidissement et de fabrication
+- *Type**de produits 11:* Produits de protection des liquides utilisés dans les systèmes de refroidissement et de fabrication
 
 Produits utilisés pour protéger l’eau ou les autres liquides utilisés dans les systèmes de refroidissement et de fabrication contre les organismes nuisibles tels que les microbes, les algues et les moules. Les produits utilisés pour désinfecter l’eau potable ou l’eau des piscines ne sont pas compris dans ce type de produits.
 
@@ -1827,7 +1829,7 @@ Produits utilisés pour protéger l’eau ou les autres liquides utilisés dans 
 
 Produits utilisés pour prévenir ou lutter contre la formation de moisissures sur les matériaux, équipements et structures utilisés dans l’industrie, par exemple sur le bois et la pâte à papier ou les strates de sable poreuses dans l’industrie de l’extraction du pétrole.
 
-- *Type de produits 13:* Produits de protection des fluides de travail ou de coupe
+- *Type d**e produits 13:* Produits de protection des fluides de travail ou de coupe
 
 Produits utilisés pour protéger les fluides utilisés pour le travail ou la coupe du métal, du verre ou d’autres matériaux contre les altérations microbiennes.
 
@@ -2118,8 +2120,8 @@ Produits utilisés pour désinfecter et préserver la totalité ou certaines par
 [^245]: Nouvelle teneur selon le ch. I de l’O du 31 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 817).
 [^246]: Introduit par le ch. I de l’O du 20 juin 2014 (RO 2014 2073). Abrogé par le ch. I de l’O du 18 nov. 2020, avec effet au 15 déc. 2020 (RO 2020 5125).
 [^247]: Introduit par le ch. I de l’O du 31 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 817).
-[^248]: Le contenu de la liste des substances actives qui se prêtent à la procédure simplifiée n’est pas publié dans le RO. La liste peut être consultée gratuitement sous www.anmeldestelle.admin.ch > Thèmes > Législation sur les produits chimiques et guides d’application > Législation sur les produits chimiques > Ordonnance sur les produits biocides > Annexe 1. La version en vigueur est celle du 1er avril 2020.
-[^249]: Le contenu de la liste de l’Union des substances actives approuvées n’est pas publié dans le RO. La liste peut être consultée gratuitement sous www.anmeldestelle.admin.ch > Thèmes > Législation sur les produits chimiques et guides d’application > Législation sur les produits chimiques > Ordonnance sur les produits biocides > Annexe 2. La version en vigueur est celle du 15 décembre 2020.
+[^248]: Le contenu de la liste des substances actives qui se prêtent à la procédure simplifiée n’est pas publié dans le RO. La liste peut être consultée gratuitement sous www.anmeldestelle.admin.ch > Thèmes > Législation sur les produits chimiques et guides d’application > Législation sur les produits chimiques > Ordonnance sur les produits biocides > Annexe 1. La version en vigueur est celle du 1er septembre 2021.
+[^249]: Le contenu de la liste de l’Union des substances actives approuvées n’est pas publié dans le RO. La liste peut être consultée gratuitement sous www.anmeldestelle.admin.ch > Thèmes > Législation sur les produits chimiques et guides d’application > Législation sur les produits chimiques > Ordonnance sur les produits biocides > Annexe 2. La version en vigueur est celle du 1er septembre 2021.
 [^250]: Cf. note de bas de page relative à l’art. 1b, al. 3.
 [^251]: RS 814.600
 [^252]: RS 814.610
