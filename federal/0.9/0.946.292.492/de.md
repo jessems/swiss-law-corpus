@@ -4,26 +4,26 @@ sr: "0.946.292.492"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/332"
 title: "Freihandelsabkommen vom 6. Juli 2013 zwischen der Schweizerischen Eidgenossenschaft und der Volksrepublik China (mit Anhängen und Verständigungsvereinbarung)"
 lang: "de"
-version: "2014-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/332/20140701/de/xml/fedlex-data-admin-ch-eli-cc-2014-332-20140701-de-xml-1.xml"
+version: "2021-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/332/20210901/de/xml/fedlex-data-admin-ch-eli-cc-2014-332-20210901-de-xml-8.xml"
 format: "akn"
 ---
 
 0.946.292.492
 
-AS **2014**1783; BBl **2013**8165
+<sup></sup>AS **2014**1783; BBl **2013**8165
 
-Übersetzung*[^1]*
+Übersetzung
 
-Freihandelsabkommen <br>zwischen der Schweizerischen Eidgenossenschaft und <br>der Volksrepublik China**<sup>[^2]</sup>**
+Freihandelsabkommen <br>zwischen der Schweizerischen Eidgenossenschaft und <br>der Volksrepublik China<sup>[^1]</sup>
 
 Unterzeichnet in Peking am 6. Juli 2013
 
-Von der Bundesversammlung genehmigt am 20. März 2014[^3]
+Von der Bundesversammlung genehmigt am 20. März 2014[^2]
 
 In Kraft getreten durch Notenaustausch am 1. Juli 2014
 
-(Stand am 1. Juli 2014)
+(Stand am 1. September 2021)
 
 *Präambel*
 
@@ -51,7 +51,7 @@ in Anerkennung der Bedeutung der guten Unternehmensführung und der sozialen Unt
 
 überzeugt, dass dieses Abkommen die marktwirtschaftlichen Grundsätze festigen und die Wettbewerbsfähigkeit der Unternehmen der Vertragsparteien auf den Weltmärkten stärken wird;
 
-überzeugt von der Bedeutung des multilateralen Handelssystems, wie es im Abkommen von Marrakesch zur Errichtung der Welthandelsorganisation[^4] (nachfolgend als das «WTO-Abkommen» bezeichnet) zum Ausdruck kommt, und entschlossen, dieses zu fördern und weiter zu stärken;
+überzeugt von der Bedeutung des multilateralen Handelssystems, wie es im Abkommen von Marrakesch zur Errichtung der Welthandelsorganisation[^3] (nachfolgend als das «WTO-Abkommen» bezeichnet) zum Ausdruck kommt, und entschlossen, dieses zu fördern und weiter zu stärken;
 
 aufbauend auf ihren jeweiligen Rechten und Pflichten gemäss dem WTO-Abkommen sowie anderen multilateralen, regionalen und bilateralen Abkommen;
 
@@ -61,7 +61,7 @@ haben zur Erreichung dieser Ziele folgendes Freihandelsabkommen (nachfolgend als
 
 ###### Art. 1.1 Ziele
 
-<sup>1.</sup> Basierend auf Artikel XXIV des Allgemeinen Zoll- und Handelsabkommens der WTO[^5] (nachfolgend als «GATT 1994» bezeichnet) und auf Artikel V des Allgemeinen Abkommens über den Handel mit Dienstleistungen der WTO[^6] (nachfolgend als «GATS» bezeichnet) errichten China und die Schweiz durch dieses Abkommen eine Freihandelszone, um den Wohlstand und die nachhaltige Entwicklung zu fördern.
+<sup>1.</sup> Basierend auf Artikel XXIV des Allgemeinen Zoll- und Handelsabkommens der WTO[^4] (nachfolgend als «GATT 1994» bezeichnet) und auf Artikel V des Allgemeinen Abkommens über den Handel mit Dienstleistungen der WTO[^5] (nachfolgend als «GATS» bezeichnet) errichten China und die Schweiz durch dieses Abkommen eine Freihandelszone, um den Wohlstand und die nachhaltige Entwicklung zu fördern.
 
 <sup>2.</sup>
 
@@ -75,7 +75,8 @@ Die Ziele dieses Abkommens, das auf Handelsbeziehungen zwischen Marktwirtschafte
 - (f) die Erreichung eines besseren Verständnisses des öffentlichen Beschaffungswesens der Vertragsparteien und die Schaffung einer Grundlage für eine zukünftige Zusammenarbeit auf diesem Gebiet;
 - (g) der Abbau und die Vermeidung von unnötigen Handelsschranken, einschliesslich gesundheitspolizeilicher und pflanzenschutzrechtlicher Massnahmen;
 - (h) die Entwicklung des internationalen Handels auf eine, die zum Ziel der nachhaltigen Entwicklung beiträgt, und die Gewährleistung, dass dieses Ziel in den Handelsbeziehungen zwischen den Vertragsparteien integriert ist und widerspiegelt wird; und auf diese Weise einen Beitrag zur harmonischen Entwicklung und Ausweitung des Welthandels zu leisten.
-- [tab] 3. Die Auslegung und Anwendung der Bestimmungen dieses Abkommens durch die Vertragsparteien erfolgt im Lichte der Ziele von Absatz 2 und in Übereinstimmung mit den üblichen Auslegungsregeln des Völkerrechts.
+
+<sup>3.</sup> Die Auslegung und Anwendung der Bestimmungen dieses Abkommens durch die Vertragsparteien erfolgt im Lichte der Ziele von Absatz 2 und in Übereinstimmung mit den üblichen Auslegungsregeln des Völkerrechts.
 
 ###### Art. 1.2 Geografischer Anwendungsbereich
 
@@ -98,7 +99,7 @@ Jede Vertragspartei stellt sicher, dass sämtliche Pflichten und Verpflichtungen
 
 <sup>1.</sup> Die Vertragsparteien veröffentlichen oder machen ihre Gesetze, Verordnungen, Gerichtsurteile und allgemeinverbindlichen Verwaltungsentscheide sowie ihre jeweiligen internationalen Abkommen, die sich auf die Durchführung dieses Abkommens auswirken könnten, anderweitig öffentlich zugänglich.
 
-<sup>2.</sup> Die Vertragsparteien beantworten spezifische Fragen und stellen einander auf Ersuchen Informationen zu Angelegenheiten nach Absatz 1 zur Verfügung, soweit möglich innert 30 Tagen[^7] nach dem Antrag.
+<sup>2.</sup> Die Vertragsparteien beantworten spezifische Fragen und stellen einander auf Ersuchen Informationen zu Angelegenheiten nach Absatz 1 zur Verfügung, soweit möglich innert 30 Tagen[^6] nach dem Antrag.
 
 <sup>3.</sup> Die in Absatz 2 erwähnten Informationen gelten als zugestellt, wenn der WTO eine Mitteilung zur selben Angelegenheit gesandt wurde, oder wenn auf die offizielle, öffentliche und kostenlos zugängliche Website der betroffenen Vertragspartei verwiesen wurde.
 
@@ -114,7 +115,7 @@ Keine Bestimmung in diesem Abkommen verpflichtet die Vertragsparteien, Informati
 
 ###### Art. 2.1 Anwendungsbereich
 
-<sup>1.</sup> Dieses Kapitel gilt nach dessen Bestimmungen für jedes Erzeugnis, das zwischen den Zollgebieten der Vertragsparteien gehandelt wird. Dass Zollgebiet der Schweiz schliesst das Hoheitsgebiet des Fürstentums Liechtenstein ein, solange der Vertrag vom 29. März 1923[^8] zwischen der Schweiz und Liechtenstein über den Anschluss des Fürstentums Liechtenstein an das schweizerische Zollgebiet in Kraft bleibt.
+<sup>1.</sup> Dieses Kapitel gilt nach dessen Bestimmungen für jedes Erzeugnis, das zwischen den Zollgebieten der Vertragsparteien gehandelt wird. Dass Zollgebiet der Schweiz schliesst das Hoheitsgebiet des Fürstentums Liechtenstein ein, solange der Vertrag vom 29. März 1923[^7] zwischen der Schweiz und Liechtenstein über den Anschluss des Fürstentums Liechtenstein an das schweizerische Zollgebiet in Kraft bleibt.
 
 <sup>2.</sup> Waren und Erzeugnisse haben die gleiche Bedeutung, sofern der Zusammenhang nichts anderes erfordert.
 
@@ -129,7 +130,7 @@ Die Vertragsparteien gewähren den Erzeugnissen aus dem Zollgebiet der anderen V
 Ein Einfuhrzoll bedeutet jegliche Abgabe oder Gebühr, die im Zusammenhang mit der Wareneinfuhr erhoben wird, beinhaltet jedoch nicht:
 
 - (a) eine Abgabe, die einer internen Steuer gleichkommt und in Übereinstimmung mit Artikel III Absatz 2 GATT 1994 erhoben wird;
-- (b) einen Antidumping- oder Ausgleichszoll, der nach Artikel VI GATT 1994, nach dem WTO-Übereinkommen zur Durchführung des Artikels VI GATT 1994[^9] oder nach dem WTO-Übereinkommen über Subventionen und Ausgleichsmassnahmen[^10] erhoben wird; und
+- (b) einen Antidumping- oder Ausgleichszoll, der nach Artikel VI GATT 1994, nach dem WTO-Übereinkommen zur Durchführung des Artikels VI GATT 1994[^8] oder nach dem WTO-Übereinkommen über Subventionen und Ausgleichsmassnahmen[^9] erhoben wird; und
 - (c) eine Gebühr oder andere Abgabe im Zusammenhang mit der Einfuhr, die dem Aufwand der erbrachten Dienstleistungen entspricht und die in Übereinstimmung mit Artikel VIII GATT 1994 erhoben wird.
 
 <sup>2.</sup> Sofern in diesem Kapitel nicht anders bestimmt, beseitigt oder senkt jede Vertragspartei bei Inkrafttreten dieses Abkommens ihre Zölle im Zusammenhang mit der Einfuhr von Ursprungserzeugnissen beider Vertragsparteien in Übereinstimmung mit den Bestimmungen und Bedingungen ihrer Liste in Anhang I.
@@ -150,7 +151,7 @@ In Bezug auf Ein- und Ausfuhrbeschränkungen ist Artikel XI GATT 1994 anwendbar 
 
 ###### Art. 2.6 Staatliche Handelsunternehmen
 
-Betreffend staatliche Handelsunternehmen sind Artikel XVII GATT 1994 und die Vereinbarung zur Auslegung von Artikel XVII des Allgemeinen Zoll- und Handelsabkommens 1994[^11] anwendbar und werden hiermit *mutatis mutandis* in dieses Abkommen übernommen und zu dessen Bestandteil erklärt werden.
+Betreffend staatliche Handelsunternehmen sind Artikel XVII GATT 1994 und die Vereinbarung zur Auslegung von Artikel XVII des Allgemeinen Zoll- und Handelsabkommens 1994[^10] anwendbar und werden hiermit *mutatis mutandis* in dieses Abkommen übernommen und zu dessen Bestandteil erklärt werden.
 
 ###### Art. 2.7 Ausnahmen
 
@@ -173,9 +174,9 @@ Für die Zwecke dieses Kapitels:
 - (c) bezeichnet «Vormaterial» jegliche Zutaten, Teile, Komponenten, Halbfabrikate und/oder Erzeugnisse, die physisch in ein anderes Erzeugnis integriert wurden oder die bei der Herstellung eines anderen Erzeugnisses verarbeitet wurden;
 - (d) bedeutet «Nicht-Ursprungserzeugnis» oder «Nicht-Ursprungsvormaterial» ein Erzeugnis oder Vormaterial, das keine Ursprungseigenschaft im Sinne dieses Kapitels aufweist;
 - (e) bedeute «Ursprungserzeugnis» oder «Ursprungsvormaterial» ein Erzeugnis oder Vormaterial, das Ursprungseigenschaft im Sinne dieses Kapitels aufweist;
-- (f) ist der «Zollwert» der Wert, der nach dem Übereinkommen zur Durchführung des Artikels VII des Allgemeinen Zoll- und Handelsabkommens von 1994[^12] (WTO-Übereinkommen über den Zollwert) festgelegt wird;
+- (f) ist der «Zollwert» der Wert, der nach dem Übereinkommen zur Durchführung des Artikels VII des Allgemeinen Zoll- und Handelsabkommens von 1994[^11] (WTO-Übereinkommen über den Zollwert) festgelegt wird;
 - (g) ist der «Ab-Werk-Preis» der Preis des Erzeugnisses ab Werk, der dem Hersteller in einer Vertragspartei gezahlt wird, in dessen Unternehmen die letzte Be- oder Verarbeitung durchgeführt wurde, sofern dieser Preis den Wert aller verwendeten Vormaterialien, der Löhne und allfälliger anderer Kosten sowie den Gewinn umfasst, abzüglich allfälliger inländischer Abgaben, die rückerstattet oder zurückbezahlt werden, wenn das hergestellte Erzeugnis ausgeführt wird;
-- (h) steht «Harmonisiertes System» oder «HS» für das Harmonisierte System zur Bezeichnung und Codierung der Waren[^13];
+- (h) steht «Harmonisiertes System» oder «HS» für das Harmonisierte System zur Bezeichnung und Codierung der Waren[^12];
 - (i) bezeichnen «Kapitel», «Nummer» und «Unternummer» das Kapitel (die ersten zwei Stellen der Tarifnummer), die Nummer (die ersten vier Stellen der Tarifnummer) bzw. die Unternummer (die sechs Stellen der Tarifnummer) des Harmonisierten Systems; und
 - (j) bedeutet «autorisierte Behörde» eine Behörde, die nach nationalem Recht einer Vertragspartei oder durch die Regierungsbehörde einer Vertragspartei bezeichnet wurde, um ein Ursprungszeugnis auszustellen.
 
@@ -184,7 +185,7 @@ Für die Zwecke dieses Kapitels:
 Für die Zwecke dieses Abkommens und sofern in diesem Kapitel nichts anderes vorgeschrieben ist, gilt ein Erzeugnis als Ursprungserzeugnis einer Vertragspartei:
 
 - (a) wenn es im Sinne von Artikel 3.3 vollständig in einer Vertragspartei gewonnen oder hergestellt wurde;
-- (b) wenn die in der Be- oder Verarbeitung dieses Erzeugnisses verwendeten Nicht-Ursprungsvormaterialien in einer Vertragspartei[^14] einer substanziellen Verarbeitung im Sinne von Artikel 3.4 unterzogen wurden und die anderen anwendbaren Bestimmungen dieses Kapitels erfüllen; oder
+- (b) wenn die in der Be- oder Verarbeitung dieses Erzeugnisses verwendeten Nicht-Ursprungsvormaterialien in einer Vertragspartei[^13] einer substanziellen Verarbeitung im Sinne von Artikel 3.4 unterzogen wurden und die anderen anwendbaren Bestimmungen dieses Kapitels erfüllen; oder
 - (c) wenn es in einer Vertragspartei ausschliesslich aus Ursprungsvormaterialien aus einer der oder beiden Vertragsparteien hergestellt wurde.
 
 ###### Art. 3.3 Vollständig gewonnene oder hergestellte Erzeugnisse
@@ -319,7 +320,7 @@ Sendungen von Ursprungserzeugnissen können in Nichtvertragsparteien für die We
 
 <sup>3.</sup> Für die Zwecke von Absatz 1 können Ursprungserzeugnisse durch Rohrleitungen in Nichtvertragsparteien geleitet werden.
 
-<sup>4.</sup> Die Zollbehörden der einführenden Vertragspartei können verlangen, dass der Importeur der oben genannten Erzeugnisse mittels geeigneter Nachweise belegt, dass die Bedingungen der Absätze 2 und 3 erfüllt wurden.
+<sup>4.</sup> Die Zollbehörden der einführenden Vertragspartei können verlangen, dass der Importeur der oben genannten Erzeugnisse mittels geeigneter Nachweise belegt, dass die Bedingungen von Absatz 2 erfüllt wurden.[^14]
 
 ## Abschnitt II Durchführungsverfahren
 
@@ -765,7 +766,7 @@ Sofern in diesem Kapitel nicht anders bestimmt, ist zwischen den Vertragsparteie
 
 ###### Art. 6.4 Internationale Normen
 
-- [tab] Für die Anwendung dieses Kapitels werden Normen, die insbesondere von der Internationalen Organisation für Normung (ISO), der Internationalen Elektrotechnischen Kommission (IEC), der Internationalen Fernmeldeunion (ITU) und der Codex Alimentarius Kommission (CAC) erlassen werden, als einschlägige internationale Normen im Sinne von Artikel 2.4 des TBT-Übereinkommens betrachtet.
+Für die Anwendung dieses Kapitels werden Normen, die insbesondere von der Internationalen Organisation für Normung (ISO), der Internationalen Elektrotechnischen Kommission (IEC), der Internationalen Fernmeldeunion (ITU) und der Codex Alimentarius Kommission (CAC) erlassen werden, als einschlägige internationale Normen im Sinne von Artikel 2.4 des TBT-Übereinkommens betrachtet.
 
 ###### Art. 6.5 Technische Zusammenarbeit
 
@@ -965,7 +966,7 @@ Für die Zwecke dieses Kapitels:
   bedeutet der Begriff «gewerbliche Niederlassung» jede Art geschäftlicher oder beruflicher Niederlassung, einschliesslich durch:
   - (i) die Errichtung, den Erwerb oder die Fortführung einer juristischen Person, oder
   - (ii) die Errichtung oder die Fortführung einer Zweigstelle oder einer Vertretung,
-- [tab] im Hoheitsgebiet einer Vertragspartei zum Zweck der Erbringung einer Dienstleistung;
+  - [tab] im Hoheitsgebiet einer Vertragspartei zum Zweck der Erbringung einer Dienstleistung;
 - (h)
   bedeutet der Begriff «Sektor» einer Dienstleistung:
   - (i) in Bezug auf eine spezifische Verpflichtung einen Teilsektor oder mehrere oder alle Teilsektoren der betreffenden Dienstleistung gemäss der Aufstellung in der Liste einer Vertragspartei,
@@ -1830,20 +1831,20 @@ Geschehen zu Peking am 6. Juli 2013 in je zwei Urschriften in englischer, chines
 | Für die <br>Schweizerische Eidgenossenschaft: Christian Etter | Für die <br>Volksrepublik China: Yao Wenliang |
 |---|---|
 
-[^1]: Übersetzung des französischen Originaltextes.
-[^2]: Die Anhänge werden in der AS nicht veröffentlicht. Die Originaltexte des Abkommens und der Anhänge können beim BBL, Verkauf Bundespublikationen, 3003 Bern bezogen oder auf der Internet-Seite des SECO www.seco.admin.ch konsultiert werden.
-[^3]: Art. 1 Abs. 1 Bst. a des BB vom 20. März 2014 (AS 2014 1315)
-[^4]: SR 0.632.20
-[^5]: SR 0.632.20, Anhang 1A.1
-[^6]: SR 0.632.20, Anhang 1B
-[^7]: Im Sinne dieses Abkommens sind unter «Tagen» Kalendertage zu verstehen.
-[^8]: SR 0.631.112.514
-[^9]: SR 0.632.20, Anhang 1A.8
-[^10]: SR 0.632.20, Anhang 1A.13
-[^11]: SR 0.632.20, Anhang 1.b
-[^12]: SR 0.632.20, Anhang 1A.9
-[^13]: SR 0.632.11
-[^14]: Die Be- oder Verarbeitung dieses Erzeugnisses kann in verschiedenen Fabriken innerhalb einer Vertragspartei erfolgt sein.
+[^1]: Die Anhänge werden in der AS nicht veröffentlicht. Die Originaltexte des Abkommens und der Anhänge können beim BBL, Verkauf Bundespublikationen, 3003 Bern bezogen oder auf der Internet-Seite des SECO www.seco.admin.ch konsultiert werden.
+[^2]: Art. 1 Abs. 1 Bst. a des BB vom 20. März 2014 (AS 2014 1315)
+[^3]: SR 0.632.20
+[^4]: SR 0.632.20, Anhang 1A.1
+[^5]: SR 0.632.20, Anhang 1B
+[^6]: Im Sinne dieses Abkommens sind unter «Tagen» Kalendertage zu verstehen.
+[^7]: SR 0.631.112.514
+[^8]: SR 0.632.20, Anhang 1A.8
+[^9]: SR 0.632.20, Anhang 1A.13
+[^10]: SR 0.632.20, Anhang 1B
+[^11]: SR 0.632.20, Anhang 1A.9
+[^12]: SR 0.632.11
+[^13]: Die Be- oder Verarbeitung dieses Erzeugnisses kann in verschiedenen Fabriken innerhalb einer Vertragspartei erfolgt sein.
+[^14]: Fassung gemäss Beschluss des Gemischten Ausschusses Schweiz-China vom 14. Sept. 2016, in Kraft seit 1. Sept. 2021 (AS 2021 471).
 [^15]: Zwecks sichererem Verständnis: Ein Importeur, Exporteur oder Hersteller kann ein Gesuch um eine verbindliche Auskunft über einen ordnungsgemäss befugten Vertreter einreichen.
 [^16]: Ein Gesuchsteller für eine verbindliche Auskunft von China Customs muss bei China Customs registriert sein.
 [^17]: Die Schweiz wendet auf dem Gewicht oder der Menge basierende Zölle statt Wertzölle an (Notifikation an die WTO: G/VAL/N/1/CHE/1 vom 28. August 1995).
