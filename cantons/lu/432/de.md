@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "432"
 title: "Verordnung zum Gesetz über die Berufsbildung und die Weiterbildung"
 lang: "de"
-version: "2021-08-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/432/versions/3775/show_as_json"
+version: "2021-09-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/432/versions/3812/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10095"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Gesetz über die Berufsbildung und die Weiterbildung
 
-vom 06.06.2006 (Stand 01.08.2021)
+vom 06.06.2006 (Stand 01.09.2021)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -668,7 +668,7 @@ beschliesst:
 
 <sup>1</sup> Die Fachpersonen für Information und Beratung arbeiten mit den Bildungspartnern und den kantonalen Stellen zusammen.
 
-<sup>2</sup> Sie dürfen ohne ausdrückliche Zustimmung der Ratsuchenden keine Beratungs- und Abklärungsergebnisse an Dritte weitergeben. Für die Bearbeitung von Personendaten gelten die Bestimmungen des Gesetzes über den Schutz von Personendaten (Datenschutzgesetz) vom 2. Juli 1990[^9].
+<sup>2</sup> Sie dürfen ohne ausdrückliche Zustimmung der Ratsuchenden keine Beratungs- und Abklärungsergebnisse an Dritte weitergeben. Für die Bearbeitung von Personendaten gelten die Bestimmungen des Gesetzes über den Schutz von Personendaten (Kantonales Datenschutzgesetz) vom 2. Juli 1990[^9]. \*
 
 ###### § 73 Kosten
 
@@ -906,6 +906,7 @@ G 2006 116
 | Titel 7 | 19.06.2009 | 01.08.2009 | geändert | G 2009 189 |
 | Titel 7.1 | 19.06.2009 | 01.08.2009 | eingefügt | G 2009 189 |
 | § 71 | 05.07.2013 | 01.01.2014 | geändert | G 2013 305 |
+| § 72 Abs. 2 | 23.08.2021 | 01.09.2021 | geändert | G 2021-055 |
 | § 73 Abs. 1 | 04.09.2018 | 01.10.2018 | geändert | G 2018-053 |
 | § 73 Abs. 2 | 04.09.2018 | 01.10.2018 | geändert | G 2018-053 |
 | Titel 7.2 | 19.06.2009 | 01.08.2009 | eingefügt | G 2009 189 |
@@ -1025,6 +1026,7 @@ G 2006 116
 | 18.05.2021 | 01.08.2021 | § 68 Abs. 3 | geändert | G 2021-036 |
 | 18.05.2021 | 01.08.2021 | § 69 Abs. 3 | geändert | G 2021-036 |
 | 18.05.2021 | 01.08.2021 | § 87a | aufgehoben | G 2021-036 |
+| 23.08.2021 | 01.09.2021 | § 72 Abs. 2 | geändert | G 2021-055 |
 
 [^1]: SRL Nr. 430
 [^2]: SR 412.10. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
