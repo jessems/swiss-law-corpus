@@ -3,141 +3,111 @@ jurisdiction: "AR"
 number: "814.01.1"
 title: "Gebührentarif für die Feuerungskontrolle"
 lang: "de"
-version: "2005-10-01"
-source: "https://www.lexfind.ch/tolv/6864/de"
+version: "2021-09-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/814.01.1/versions/1368/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1892"
-format: "pdf"
+format: "lexwork"
 ---
 
 814.01.1
 
-Gebührentarif
-für die Feuerungskontrolle
-vom 16. August 2005 (Stand 1. Oktober 2005)
+Gebührentarif<br>für die Feuerungskontrolle
+
+vom 16.08.2005 (Stand 01.09.2021)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
-gestützt auf Art. 17 Abs. 2 des Gesetzes vom 16. Februar 2004 über die Einführung der Bundesgesetze über den Umweltschutz und über den Schutz
-der Gewässer1),
+
+gestützt auf Art. 17 Abs. 2 des Gesetzes vom 16. Februar 2004 über die Einführung der Bundesgesetze über den Umweltschutz und über den Schutz der Gewässer[^1],
+
 verordnet:
-Art. 1
 
-Geltungsbereich
+###### Art. 1 Geltungsbereich
 
-1
+<sup>1</sup> Dieser Tarif regelt die Erhebung von Gebühren für die Kontrolle von Feuerungsanlagen gemäss Art. 26 Abs. 2 des Gesetzes.
 
-Dieser Tarif regelt die Erhebung von Gebühren für die Kontrolle von Feuerungsanlagen gemäss Art. 26 Abs. 2 des Gesetzes.
-Art. 2
-1
+###### Art. 2 Bemessung der Gebühren
 
-Bemessung der Gebühren
+<sup>1</sup> Die Gebühren enthalten keine Mehrwertsteuer und werden bemessen:
 
-Die Gebühren enthalten keine Mehrwertsteuer und werden bemessen:
+- a) nach festen Gebührenansätzen gemäss Art. 3–5;
+- b) \* in den übrigen Fällen nach Aufwand.
 
-a)
-b)
+<sup>2</sup> Wenn die Gebühr nach Aufwand bemessen wird, gilt ein Stundenansatz von Fr. 83.–. \*
 
-nach festen Gebührenansätzen gemäss Art. 3–5;
-in den übrigen Fällen nach Aufwand
+###### Art. 3 Grundgebühr: Öl-, Gas- und Holzfeuerungen \*
 
-2
+<sup>1</sup> Zur Deckung der administrativen Kosten wird für sämtliche messpflichtigen Öl-, Gas- und Holzfeuerungen eine pauschale Grundgebühr für die ordentliche Feuerungskontrolle von Fr. 35.– erhoben. \*
 
-Wenn die Gebühr nach Aufwand bemessen wird, gilt ein Stundenansatz
-von Fr. 70.–.
-Art. 3
+<sup>2</sup> Die Grundgebühr bei den der privaten Kontrolle unterstellten Anlagen wird beim privaten Kontrolleur erhoben.
 
-Grundgebühr: Öl-/Gasfeuerungen
+<sup>3</sup> Bei den übrigen Anlagen wird die Grundgebühr bei der Anlageeigentümerin oder bei dem Anlageeigentümer zusammen mit der Messgebühr gemäss Art. 4 bzw. Art. 4a erhoben. \*
 
-1
+###### Art. 4 Messgebühr: Öl- und Gasfeuerungen \*
 
-Zur Deckung der administrativen Kosten wird für sämtliche messpflichtigen
-Öl- und Gasfeuerungen eine pauschale Grundgebühr für die ordentliche
-Feuerungskontrolle von Fr. 35.– erhoben.
-2
+<sup>1</sup> Für ordentliche Messungen oder erste Nachmessungen von Öl- und Gasfeuerungen wird eine pauschale Gebühr von Fr. 55.– erhoben. \*
 
-Die Grundgebühr bei den der privaten Kontrolle unterstellten Anlagen wird
-beim privaten Kontrolleur erhoben.
+<sup>2</sup> Für die Messung an Feuerungsanlagen, bei welchen der Betrieb über mehrere Stufen oder mit den beiden Brennstoffen Öl und Gas zu kontrollieren ist, werden folgende Zuschläge verrechnet:
 
-1)
+- a) \* pro zusätzlich zu messende Leistungsstufe des Brenners (2. Stufe, modulierend)
+- b) \* für den zusätzlichen Brennstoff (Zweistoff-Anlage Öl/Gas)
 
-Umwelt- und Gewässerschutzgesetz (UGsG; bGS 814.0)
+###### Art. 4a \* Messgebühr: Holzfeuerungen
 
-923
+<sup>1</sup> Für ordentliche Kohlenmonoxidmessungen von Holzfeuerungen wird eine pauschale Gebühr von Fr. 240.– erhoben.
 
-1
+###### Art. 5 Kontrollgebühr Feststofffeuerungen
 
-814.01.1
+<sup>1</sup> Für die Sichtkontrolle von Feststofffeuerungen gelten in Verbindung mit der Anlagereinigung folgende Gebühren:
 
-Ausserrhodische Gesetzessammlung
+- a) Abnahme- bzw. Erstkontrolle
+- b) jede weitere Anlage innerhalb des gleichen Haushalts
+- c) Wiederkehrende Kontrolle
+  -  ohne Beanstandung
+  -  mit Beanstandung
 
-3
+###### Art. 6 Ausserordentliche Aufwendungen
 
-Bei den übrigen Anlagen wird die Grundgebühr bei der Anlageeigentümerin
-oder bei dem Anlageeigentümer zusammen mit der Messgebühr gemäss
-Art. 4 erhoben.
-Art. 4
+<sup>1</sup> Ausserordentliche oder zusätzliche Kontrollen, Messungen, Brennstoff- und Ascheanalysen sowie ausserordentliche Aufwendungen für Anordnungen aufgrund von Kontrollen werden nach Aufwand verrechnet. \*
 
-Messgebühr: Öl-/Gasfeuerungen
+###### Art. 7 Inkrafttreten
 
-1
+<sup>1</sup> Dieser Tarif tritt am 1. Oktober 2005 in Kraft. Der Gebührentarif für die Feuerungskontrolle vom 25. Oktober 1994[^2] wird aufgehoben.
 
-Für ordentliche Messungen oder erste Nachmessungen von Öl-/Gasfeuerungen wird eine pauschale Gebühr von Fr. 50.– erhoben.
-2
+Lf. Nr. / Abl. 923
 
-Für die Messung an Feuerungsanlagen, bei welchen der Betrieb über mehrere Stufen oder mit den beiden Brennstoffen Öl und Gas zu kontrollieren ist,
-werden folgende Zuschläge verrechnet:
-a)
-b)
+# Änderungstabelle - Nach Beschluss
 
-pro zusätzlich zu messende Leistungsstufe des Brenners (2. Stufe,
-modulierend)
-Fr. 25.–
-für den zusätzlichen Brennstoff (Zweistoff-Anlage Öl/Gas)
-Fr. 50.–
+| Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| 16.08.2005 | 01.10.2005 | Erlass | Erstfassung | 923 |
+| 17.08.2021 | 01.09.2021 | Art. 2 Abs. 1, b) | geändert | 1435 / 20.08.2021 |
+| 17.08.2021 | 01.09.2021 | Art. 2 Abs. 2 | geändert | 1435 / 20.08.2021 |
+| 17.08.2021 | 01.09.2021 | Art. 3 | Titel geändert | 1435 / 20.08.2021 |
+| 17.08.2021 | 01.09.2021 | Art. 3 Abs. 1 | geändert | 1435 / 20.08.2021 |
+| 17.08.2021 | 01.09.2021 | Art. 3 Abs. 3 | geändert | 1435 / 20.08.2021 |
+| 17.08.2021 | 01.09.2021 | Art. 4 | Titel geändert | 1435 / 20.08.2021 |
+| 17.08.2021 | 01.09.2021 | Art. 4 Abs. 1 | geändert | 1435 / 20.08.2021 |
+| 17.08.2021 | 01.09.2021 | Art. 4 Abs. 2, a) | geändert | 1435 / 20.08.2021 |
+| 17.08.2021 | 01.09.2021 | Art. 4 Abs. 2, b) | geändert | 1435 / 20.08.2021 |
+| 17.08.2021 | 01.09.2021 | Art. 4a | eingefügt | 1435 / 20.08.2021 |
+| 17.08.2021 | 01.09.2021 | Art. 6 Abs. 1 | geändert | 1435 / 20.08.2021 |
 
-Art. 5
+# Änderungstabelle - Nach Artikel
 
-Kontrollgebühr Feststofffeuerungen
+| Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| Erlass | 16.08.2005 | 01.10.2005 | Erstfassung | 923 |
+| Art. 2 Abs. 1, b) | 17.08.2021 | 01.09.2021 | geändert | 1435 / 20.08.2021 |
+| Art. 2 Abs. 2 | 17.08.2021 | 01.09.2021 | geändert | 1435 / 20.08.2021 |
+| Art. 3 | 17.08.2021 | 01.09.2021 | Titel geändert | 1435 / 20.08.2021 |
+| Art. 3 Abs. 1 | 17.08.2021 | 01.09.2021 | geändert | 1435 / 20.08.2021 |
+| Art. 3 Abs. 3 | 17.08.2021 | 01.09.2021 | geändert | 1435 / 20.08.2021 |
+| Art. 4 | 17.08.2021 | 01.09.2021 | Titel geändert | 1435 / 20.08.2021 |
+| Art. 4 Abs. 1 | 17.08.2021 | 01.09.2021 | geändert | 1435 / 20.08.2021 |
+| Art. 4 Abs. 2, a) | 17.08.2021 | 01.09.2021 | geändert | 1435 / 20.08.2021 |
+| Art. 4 Abs. 2, b) | 17.08.2021 | 01.09.2021 | geändert | 1435 / 20.08.2021 |
+| Art. 4a | 17.08.2021 | 01.09.2021 | eingefügt | 1435 / 20.08.2021 |
+| Art. 6 Abs. 1 | 17.08.2021 | 01.09.2021 | geändert | 1435 / 20.08.2021 |
 
-1
-
-Für die Sichtkontrolle von Feststofffeuerungen gelten in Verbindung mit der
-Anlagereinigung folgende Gebühren:
-a)
-b)
-c)
-
-Abnahme- bzw. Erstkontrolle
-jede weitere Anlage innerhalb des gleichen Haushalts
-Wiederkehrende Kontrolle
-1.
-ohne Beanstandung
-2.
-mit Beanstandung
-
-Art. 6
-
-Fr. 35.–
-Fr. 20.–
-Fr. 15.–
-Fr. 35.–
-
-Ausserordentliche Aufwendungen
-
-1
-
-Ausserordentliche oder zusätzliche Kontrollen, Brennstoff- und Ascheanalysen sowie ausserordentliche Aufwendungen für Anordnungen aufgrund
-von Kontrollen werden nach Aufwand verrechnet.
-Art. 7
-
-Inkrafttreten
-
-1
-
-Dieser Tarif tritt am 1. Oktober 2005 in Kraft. Der Gebührentarif für die
-Feuerungskontrolle vom 25. Oktober 19941) wird aufgehoben.
-
-1)
-
-2
-
-bGS 814.01.1 (If. Nr. 506)
+[^1]: Umwelt- und Gewässerschutzgesetz (UGsG; bGS 814.0)
+[^2]: bGS 814.01.1 (If. Nr. 506)
