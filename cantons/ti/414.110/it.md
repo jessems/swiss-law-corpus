@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "414.110"
 title: "Regolamento delle scuole medie superiori"
 lang: "it"
-version: "2021-04-16"
-source: "https://www.lexfind.ch/tolv/206164/it"
+version: "2021-09-01"
+source: "https://www.lexfind.ch/tolv/208342/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22386"
 format: "pdf"
 ---
@@ -288,6 +288,11 @@ scolastico, la direzione di istituto può segnalare l’inadempienza alla Divisi
 escludere l’allievo dagli esami o, nel caso di classi intermedie, decidere la mancata promozione alla
 classe successiva.
 
+Abbandono
+Art. 23a10 1L’abbandono degli studi in corso d’anno scolastico è registrato appena possibile, ma al
+più tardi entro due mesi, nella banca dati GAGI.
+2La direzione di istituto è responsabile della registrazione tempestiva degli abbandoni non
+annunciati, dopo aver chiarito la situazione con l’allievo e la sua famiglia.
 Capitolo secondo
 Sanzioni disciplinari
 Procedura prima della sanzione
@@ -315,6 +320,8 @@ b) l’esclusione dalla scuola.
 minorenne. Esse sono annotate sul registro della scuola e sulla pagella.
 4L’allievo escluso da una scuola non può essere iscritto in nessun altro istituto scolastico cantonale
 senza il consenso del Dipartimento.
+5L’esclusione da una scuola è registrata appena possibile, ma al più tardi entro due mesi, nella
+banca dati GAGI.11
 Azioni illecite durante gli esami
 1La direzione di istituto esclude dagli esami, per una o più discipline, gli allievi colpevoli
 Art. 26
@@ -328,21 +335,24 @@ Funzionamento dell’istituto scolastico
 Capitolo primo
 Organizzazione della scuola
 Anno scolastico
+10
+11
+
+Art. introdotto dal R 26.5.2021; in vigore dal 1.9.2021 - BU 2021, 175.
+Cpv. introdotto dal R 26.5.2021; in vigore dal 1.9.2021 - BU 2021, 175.
+5
+
+414.110
 1L’anno scolastico ha la durata prevista dal calendario scolastico stabilito dal
 Art. 27
 Dipartimento.
 2Esso è diviso in due semestri definiti dalla Sezione; il primo semestre termina di regola a fine
-gennaio, il secondo a giugno.10
+gennaio, il secondo a giugno.12
+
 Durata dell’ora-lezione
 Art. 28
 La durata delle ore-lezione e la loro articolazione sono decise dalla Divisione nel rispetto
 dei limiti definiti dalla legge.
-10
-
-Cpv. modificato dal R 18.3.2020; in vigore dal 1.8.2020 - BU 2020, 88.
-5
-
-414.110
 Composizione delle sezioni
 Art. 29
 Le sezioni sono di regola formate da un massimo di 25 allievi.
@@ -356,7 +366,7 @@ Progetto e scelte qualificanti
 Art. 31
 degli studi liceali e nell’ambito degli orientamenti e delle disposizioni previsti dalle leggi e dai
 regolamenti. La Sezione verifica la conformità del piano di studio di sede con il Piano degli studi
-liceali.11
+liceali.13
 2Per la Scuola cantonale di commercio (SCC) fa stato il piano di studio approvato dal Consiglio di
 Stato di cui all’art. 83.
 3Gli istituti di scuola media superiore si caratterizzano anche attraverso l’elaborazione di un proprio
@@ -372,7 +382,7 @@ l’impegno complessivo annuale previsto dal piano settimanale delle lezioni del
 2Nella distribuzione delle lezioni e delle discipline nell’arco della settimana, la direzione di istituto
 tiene conto prioritariamente delle esigenze didattiche. Per le discipline con laboratorio la
 distribuzione rispetta la dotazione complessiva prevista dal piano settimanale delle lezioni delle
-diverse discipline.12
+diverse discipline.14
 3Nell’assegnazione delle sezioni e dei gruppi di lavoro ai docenti, la direzione di istituto sente i gruppi
 disciplinari e garantisce nel limite del possibile la continuità didattica.
 4L’orario settimanale delle lezioni è comunicato ai docenti e agli allievi.
@@ -393,6 +403,15 @@ essere svolte fuori sede sono concessi due giorni supplementari per classe e per
 2L’onere di preparazione e di svolgimento è a carico della DOI.
 3Il programma delle uscite e attività viene presentato per approvazione dal docente responsabile
 alla direzione di istituto, corredato delle necessarie informazioni.
+Cpv. modificato dal R 18.3.2020; in vigore dal 1.8.2020 - BU 2020, 88.
+Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 464.
+14 Cpv. modificato dal R 18.3.2020; in vigore dal 1.8.2020 - BU 2020, 88.
+12
+13
+
+6
+
+414.110
 4La direzione di istituto autorizza le uscite e le attività sulla base della loro attinenza con il piano di
 studio o della particolare rilevanza culturale e tenendo conto dei crediti disponibili per le indennità ai
 docenti accompagnatori.
@@ -403,21 +422,10 @@ studi;
 c) concessione di eventuali dispense;
 d) limite massimo di spesa per ogni partecipante per tutto il ciclo di studi;
 e) numero dei docenti accompagnatori;
-11
-12
-
-6
-
-Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 464.
-Cpv. modificato dal R 18.3.2020; in vigore dal 1.8.2020 - BU 2020, 88.
-
-414.110
-f)
-
-presentazione di un rapporto consuntivo.
+f) presentazione di un rapporto consuntivo.
 
 Giornate autogestite
-Art. 34a13 1Allo scopo segnatamente di confrontare gli allievi con la responsabilità di informarsi, di
+Art. 34a15 1Allo scopo segnatamente di confrontare gli allievi con la responsabilità di informarsi, di
 scegliere temi di discussione e approfondimento, di studiare tematiche particolari, di animare incontri
 e di confrontarsi con diverse espressioni culturali, sono organizzate almeno due giornate annuali
 autogestite.
@@ -454,14 +462,23 @@ metodologiche e ai criteri di verifica.
 2I docenti che operano nei gruppi disciplinari di istituto applicano le disposizioni della direzione di
 istituto, considerati i piani di studio e le indicazioni del collegio dei direttori e degli esperti di materia.
 3I docenti che operano nei gruppi disciplinari cantonali rappresentano il proprio istituto e seguono le
-disposizioni della Sezione.14
+disposizioni della Sezione.16
 4Alla fine dell’anno scolastico ogni gruppo disciplinare di istituto consegna un rapporto consuntivo
 sull’attività didattica svolta alla direzione di istituto e all’esperto di materia.
 Valutazione
 1Nel corso dell’anno il docente valuta periodicamente il profitto di ogni allievo mediante
 Art. 39
 elementi di verifica documentati, conformemente alle indicazioni contenute nei Piani di studio.
+15
+16
+
+Art. introdotto dal R 8.7.2020; in vigore dal 1.8.2020 - BU 2020, 231.
+Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 464.
+7
+
+414.110
 2Ogni allievo ha diritto a una valutazione individuale; anche qualora l’oggetto della valutazione sia
+
 frutto della collaborazione di più allievi, il docente deve essere in grado di accertare l’apporto
 individuale dei singoli partecipanti.
 3Le prove di verifica devono essere tali da garantire la fondatezza del giudizio relativo al periodo
@@ -471,14 +488,6 @@ prove di verifica sommativa deve essere espressa sotto forma di nota tra l’1 e
 rappresenta il meglio e la nota 4 la sufficienza; sono ammessi i quarti e i mezzi punti.
 5L’allievo deve conoscere i motivi della valutazione e ricevere indicazioni utili per migliorare il proprio
 profitto.
-13
-14
-
-Art. introdotto dal R 8.7.2020; in vigore dal 1.8.2020 - BU 2020, 231.
-Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 464.
-7
-
-414.110
 6La correzione degli elaborati scritti avviene a breve termine dal loro svolgimento, e comunque in
 tempo utile perché gli allievi possano tenerne conto prima delle successive prove di verifica. Il testo
 dell’elaborato scritto resta in consegna all’allievo.
@@ -489,9 +498,8 @@ modo che non si verifichi per quanto possibile la concomitanza di più prove nel
 che l’impegno globale richiesto sia comunque compatibile con le esigenze di una preparazione
 adeguata.
 8Alla metà del primo semestre e alla fine di ogni semestre il consiglio di classe esamina la situazione
-della classe e di ciascun allievo.15
-9…16
-
+della classe e di ciascun allievo.17
+9…18
 Note e pagelle
 1Le note vengono assegnate alla fine di ogni semestre.
 Art. 40
@@ -503,7 +511,7 @@ promozione sono registrate dalla scuola.
 5Duplicati della pagella sono rilasciati dal Dipartimento previa istanza scritta e pagamento di una
 tassa di fr. 50.-.
 Giudizio
-Art. 40a17 La pagella del primo semestre è accompagnata da un giudizio scritto per ogni singola
+Art. 40a19 La pagella del primo semestre è accompagnata da un giudizio scritto per ogni singola
 disciplina.
 Capitolo terzo
 Convitti, case dello studente e mense
@@ -525,6 +533,16 @@ b) gli allievi provenienti da scuole di altri cantoni o da scuole svizzere all�
 sufficientemente la lingua italiana e siano in possesso dei requisiti di ammissione ad un liceo
 riconosciuto ai sensi dell’O/RRM richiesti nel Cantone di provenienza.
 2Sono riservati gli art. 5 e 13 della legge sulle scuole medie superiori del 26 maggio 1982.
+Cpv. modificato dal R 18.3.2020; in vigore dal 1.8.2020 - BU 2020, 88.
+Cpv. abrogato dal R 18.3.2020; in vigore dal 1.8.2020 - BU 2020, 88.
+19 Art. introdotto dal R 18.3.2020; in vigore dal 1.8.2020 - BU 2020, 88.
+17
+18
+
+8
+
+414.110
+
 Ammissione in I classe con esame
 1Possono iscriversi in I classe nelle scuole medie superiori come allievi regolari previo
 Art. 43
@@ -535,17 +553,7 @@ b) gli allievi che, avendo frequentato regolarmente un curricolo scolastico di n
 provengono da scuole estere o da scuole private non parificate del Cantone, da scuole
 pubbliche o private di altri Cantoni o svizzere all’estero non riconosciute ai sensi dell’O/RRM.
 2Il contenuto degli esami di ammissione è definito agli art. 58 e 90.
-Cpv. modificato dal R 18.3.2020; in vigore dal 1.8.2020 - BU 2020, 88.
-Cpv. abrogato dal R 18.3.2020; in vigore dal 1.8.2020 - BU 2020, 88.
-17 Art. introdotto dal R 18.3.2020; in vigore dal 1.8.2020 - BU 2020, 88.
-15
-16
-
-8
-
-414.110
 3Sono riservati gli art. 5 e 13 della legge sulle scuole medie superiori del 26 maggio 1982.
-
 Ammissione in II e III classe
 1Possono iscriversi in II e III classe gli allievi promossi in I rispettivamente in II classe di
 Art. 44
@@ -558,7 +566,7 @@ maturità professionale commerciale e gli allievi che hanno ottenuto l’attesta
 il contenuto degli esami di ammissione e le altre condizioni sono definiti all’art. 90.
 3In eventuali altre situazioni la Sezione, d’intesa con la direzione di istituto, definisce caso per caso
 il numero degli esami e le condizioni di ammissione sulla base della documentazione prodotta
-dall’allievo.18
+dall’allievo.20
 4Sono riservati gli art. 5 e 13 della legge sulle scuole medie superiori del 26 maggio 1982.
 Organizzazione degli esami di ammissione e degli esami integrativi per cambiamento curricolare
 al liceo
@@ -566,7 +574,7 @@ al liceo
 Art. 45
 curricolare al liceo sono organizzati entro l’inizio di ogni anno scolastico, in uno o più istituti.
 2La domanda d’iscrizione agli esami di ammissione dev’essere presentata entro il termine stabilito
-dalla Sezione, di regola il 30 giugno, alla direzione di istituto che l’allievo intende frequentare.19
+dalla Sezione, di regola il 30 giugno, alla direzione di istituto che l’allievo intende frequentare.21
 3Gli esami di ammissione in I classe vertono sul programma di IV media.
 4Gli esami sono scritti e/o orali; gli esami di ammissione scritti durano 3 ore, gli esami orali circa 15
 minuti.
@@ -574,7 +582,7 @@ minuti.
 dell’istituto.
 6Le note degli esami sono assegnate dai docenti esaminatori, tenendo equamente conto dello scritto
 e dell’orale; negli esami integrativi per cambiamento curricolare al liceo i docenti esaminatori
-giudicano l’idoneità̀ dell’allievo a seguire il nuovo curricolo.20
+giudicano l’idoneità̀ dell’allievo a seguire il nuovo curricolo.22
 Capitolo secondo
 Promozioni
 Assegnazione delle note semestrali e finali
@@ -591,45 +599,37 @@ dei consigli di classe.
 nota del primo semestre, il docente per assegnare la nota finale valuta il grado di raggiungimento
 da parte dell’allievo degli obiettivi di apprendimento di quel semestre; mancando la nota del secondo
 semestre, la nota finale non può essere assegnata.
+Cpv. modificato dal R 18.3.2020; in vigore dal 1.8.2020 - BU 2020, 88; precedente modifica: BU 2017,
+464.
+21 Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 464.
+22 Cpv. modificato dal R 18.3.2020; in vigore dal 1.8.2020 - BU 2020, 88.
+20
+
+9
+
+414.110
+
 Condizioni per la promozione
 1Le condizioni per la promozione sono definite agli art. 80 e 98.
 Art. 47
 2Il consiglio di classe può̀ decidere di promuovere un allievo che non ha ottenuto i risultati prescritti,
 tenuto conto dell’evoluzione nel raggiungimento degli obiettivi del piano di studio, se sono soddisfatti
-i criteri degli articoli 80a e 98a.21
+i criteri degli articoli 80a e 98a.23
 3Nei casi di cui al cpv. 2:
-
-Cpv. modificato dal R 18.3.2020; in vigore dal 1.8.2020 - BU 2020, 88; precedente modifica: BU 2017,
-464.
-19 Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 464.
-20 Cpv. modificato dal R 18.3.2020; in vigore dal 1.8.2020 - BU 2020, 88.
-21 Cpv. modificato dal R 18.3.2020; in vigore dal 1.8.2020 - BU 2020, 88.
-18
-
-9
-
-414.110
-a)
-b)
-c)
-d)
-e)
-
-il consiglio di classe è presieduto dal direttore o, in caso di impossibilità, da un vicedirettore. Il
+a) il consiglio di classe è presieduto dal direttore o, in caso di impossibilità, da un vicedirettore. Il
 docente di classe introduce la discussione al consiglio di classe e redige il verbale della seduta,
-che resta agli atti della scuola;22
-ogni docente interviene presentando tutti gli elementi di giudizio a sua conoscenza, in
+che resta agli atti della scuola;24
+b) ogni docente interviene presentando tutti gli elementi di giudizio a sua conoscenza, in
 particolare quelli relativi all’evoluzione dell’allievo; possono intervenire anche i docenti dei corsi
 facoltativi e dei corsi complementari;
-la decisione è presa a maggioranza dei docenti delle discipline che contano per la promozione;
+c) la decisione è presa a maggioranza dei docenti delle discipline che contano per la promozione;
 ogni docente esprime un voto, non è ammessa l’astensione, in caso di parità la promozione è
 concessa;
-qualora per motivi di forza maggiore si verifichino assenze, la discussione sulla promozione ha
+d) qualora per motivi di forza maggiore si verifichino assenze, la discussione sulla promozione ha
 luogo solo nel caso in cui, a giudizio del direttore o di chi ne fa le veci, sussistano le condizioni
-per una decisione;23
-la decisione del consiglio di classe viene iscritta nel registro delle note e nella pagella
+per una decisione;25
+e) la decisione del consiglio di classe viene iscritta nel registro delle note e nella pagella
 dell’allievo; le singole note non vengono modificate.
-
 Limite alle ripetizioni
 1La ripetizione dell’anno scolastico è consentita una sola volta nei primi tre anni; l’anno
 Art. 48
@@ -665,6 +665,15 @@ rispettivamente 99 e 102.
 2Alle decisioni sulle note di maturità è applicabile per analogia l’art. 46.
 3Il consiglio di classe che decide sul rilascio degli attestati è presieduto dal direttore.
 Esami di maturità liceale
+Cpv. modificato dal R 18.3.2020; in vigore dal 1.8.2020 - BU 2020, 88.
+Lett. modificata dal R 18.3.2020; in vigore dal 1.8.2020 - BU 2020, 88.
+25 Lett. modificata dal R 18.3.2020; in vigore dal 1.8.2020 - BU 2020, 88.
+23
+24
+
+10
+
+414.110
 1Gli esami di maturità liceale sono organizzati annualmente nei singoli istituti,
 Art. 51
 conformemente alle direttive per l’organizzazione degli esami di maturità nei licei del Cantone
@@ -673,15 +682,6 @@ dei rispettivi esperti di materia limitatamente agli aspetti disciplinari e scie
 2I temi degli esami scritti e i sussidi ausiliari vengono proposti dai singoli docenti, discussi nell’ambito
 del gruppo disciplinare dell’istituto con i colleghi che insegnano in IV classe, approvati dall’esperto
 di materia e quindi trasmessi alla direzione di istituto.
-22
-23
-
-10
-
-Lett. modificata dal R 18.3.2020; in vigore dal 1.8.2020 - BU 2020, 88.
-Lett. modificata dal R 18.3.2020; in vigore dal 1.8.2020 - BU 2020, 88.
-
-414.110
 3L’esame orale è condotto dai docenti titolari coadiuvati dall’esperto di materia, o da un suo sostituto
 designato dal Dipartimento su proposta della direzione di istituto.
 4La durata dell’esame scritto è di quattro ore per le prove di italiano e matematica e di tre ore per le
@@ -727,7 +727,7 @@ i)
 la geografia;
 j)
 la filosofia;
-k) le arti visive o la musica.24
+k) le arti visive o la musica.26
 3L’opzione specifica è scelta tra le discipline o i gruppi di discipline seguenti:
 a) latino;
 b) greco;
@@ -737,22 +737,19 @@ e) inglese;
 f) spagnolo;
 g) fisica e applicazioni della matematica;
 h) biologia e chimica;
-i)
-economia e diritto;
-j)
-musica;25
-k) arti visive.26
-4L’opzione complementare è scelta tra le discipline seguenti:
-a) fisica;
-Lett. modificata dal R 18.3.2020; in vigore dal 1.8.2020 - BU 2020, 88.
-Cpv. modificato dal R 30.5.2018; in vigore dal 1.8.2018 - BU 2018, 243.
-26 Lett. introdotta dal R 18.3.2020; in vigore dal 1.8.2020 - BU 2020, 88.
-24
-25
+26
 
+Lett. modificata dal R 18.3.2020; in vigore dal 1.8.2020 - BU 2020, 88.
 11
 
 414.110
+i)
+economia e diritto;
+j)
+musica;27
+k) arti visive.28
+4L’opzione complementare è scelta tra le discipline seguenti:
+a) fisica;
 b) chimica;
 c) biologia;
 d) applicazioni della matematica;
@@ -771,14 +768,14 @@ m) sport.
 5Ogni allievo deve effettuare, da solo o in gruppo, un lavoro di maturità; si tratta di un lavoro
 autonomo, di una certa importanza, scritto o commentato per iscritto e presentato oralmente.
 6L’insegnamento della disciplina greco in I classe e come opzione specifica è offerto con un numero
-minimo di iscritti in I e in II classe di 5 allievi.27
+minimo di iscritti in I e in II classe di 5 allievi.29
 7L’insegnamento del francese, disciplina fondamentale a partire dalla I classe, avviene sulla base
 di due corsi: francese 1, per gli allievi che alla scuola media non hanno seguito il corso opzionale di
-francese, e francese 2, per gli allievi che hanno concluso il corso opzionale di francese in IV media.28
-8La musica come opzione specifica è offerta solo nei licei di Bellinzona e di Lugano 1.29
-9Arti visive come opzione specifica è offerta solo al liceo di Mendrisio.30
+francese, e francese 2, per gli allievi che hanno concluso il corso opzionale di francese in IV media.30
+8La musica come opzione specifica è offerta solo nei licei di Bellinzona e di Lugano 1.31
+9Arti visive come opzione specifica è offerta solo al liceo di Mendrisio.32
 Discipline obbligatorie
-Art. 5631 1In base all’O/RRM sono istituiti un corso obbligatorio di economia e diritto e uno di
+Art. 5633 1In base all’O/RRM sono istituiti un corso obbligatorio di economia e diritto e uno di
 informatica.
 2L’educazione fisica e l’introduzione alla storia dell’arte sono obbligatorie per tutti gli allievi.
 Corsi facoltativi
@@ -794,35 +791,36 @@ c) di teatro di due ore settimanali per tutti gli allievi.
 Capitolo secondo
 Contenuto degli esami di ammissione
 Casistica
-Art. 5832 1Gli allievi di cui all’art. 43 cpv. 1 lett. a):
+Art. 5834 1Gli allievi di cui all’art. 43 cpv. 1 lett. a):
 a) devono sostenere un esame di ammissione scritto e orale in italiano, tedesco e matematica;
 l’esame è superato con la sufficienza in tutte le discipline;
-b) se intendono seguire il latino oppure il francese 2, devono superare un esame scritto e orale di
-latino rispettivamente di francese; sono esonerati gli allievi che hanno seguito il latino
-rispettivamente il corso opzionale di francese alla scuola media ottenendo la sufficienza.33
-2Gli allievi di cui all’art. 43 cpv. 1 lett. b) devono sostenere un esame scritto e orale in italiano,
-matematica e in altre due lingue, di cui almeno una nazionale, e un esame orale in storia; l’esame
-è superato con la sufficienza in tutte le discipline o con al massimo un’insufficienza non inferiore al
-3.34
-3Gli allievi di cui all’art. 44 cpv. 1:
-Cpv. modificato dal R 18.3.2020; in vigore dal 1.8.2020 - BU 2020, 88.
-Cpv. modificato dal R 18.3.2020; in vigore dal 1.8.2020 - BU 2020, 88.
-29 Cpv. modificato dal R 18.3.2020; in vigore dal 1.8.2020 - BU 2020, 88; precedente modifica: BU 2018,
-243.
+
+Cpv. modificato dal R 30.5.2018; in vigore dal 1.8.2018 - BU 2018, 243.
+Lett. introdotta dal R 18.3.2020; in vigore dal 1.8.2020 - BU 2020, 88.
+29 Cpv. modificato dal R 18.3.2020; in vigore dal 1.8.2020 - BU 2020, 88.
 30 Cpv. modificato dal R 18.3.2020; in vigore dal 1.8.2020 - BU 2020, 88.
-31 Art. modificato dal R 18.3.2020; in vigore dal 1.8.2020 - BU 2020, 88.
-32 Art. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 464.
-33 Lett. modificata dal R 18.3.2020; in vigore dal 1.8.2020 - BU 2020, 88.
-34 Cpv. modificato dal R 18.3.2020; in vigore dal 1.8.2020 - BU 2020, 88.
+31 Cpv. modificato dal R 18.3.2020; in vigore dal 1.8.2020 - BU 2020, 88; precedente modifica: BU 2018,
+243.
+32 Cpv. modificato dal R 18.3.2020; in vigore dal 1.8.2020 - BU 2020, 88.
+33 Art. modificato dal R 18.3.2020; in vigore dal 1.8.2020 - BU 2020, 88.
+34 Art. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 464.
 27
 28
 
 12
 
 414.110
-a)
+b)
 
-devono superare gli esami scritti e orali definiti caso per caso dalla direzione di istituto d’intesa
+se intendono seguire il latino oppure il francese 2, devono superare un esame scritto e orale di
+latino rispettivamente di francese; sono esonerati gli allievi che hanno seguito il latino
+rispettivamente il corso opzionale di francese alla scuola media ottenendo la sufficienza.35
+2Gli allievi di cui all’art. 43 cpv. 1 lett. b) devono sostenere un esame scritto e orale in italiano,
+matematica e in altre due lingue, di cui almeno una nazionale, e un esame orale in storia; l’esame
+è superato con la sufficienza in tutte le discipline o con al massimo un’insufficienza non inferiore al
+3.36
+3Gli allievi di cui all’art. 44 cpv. 1:
+a) devono superare gli esami scritti e orali definiti caso per caso dalla direzione di istituto d’intesa
 con la Sezione a dipendenza dell’orientamento scelto e del precedente curricolo scolastico;
 b) per l’ammissione in III classe, devono sostenere gli esami definiti dalla direzione di istituto
 d’intesa con la Sezione necessari per il recupero delle note di maturità.
@@ -834,7 +832,7 @@ b) per l’ammissione alla III classe, devono sostenere di regola entro la fine 
 al più tardi entro la fine di agosto un esame scritto e orale per il recupero delle note di maturità
 nella disciplina arti, in fisica per chi segue l’opzione specifica fisica e applicazioni della
 matematica, rispettivamente in chimica per chi segue l’opzione specifica latino, greco, francese,
-tedesco, inglese, spagnolo, biologia e chimica, economia e diritto, musica o arti visive.35
+tedesco, inglese, spagnolo, biologia e chimica, economia e diritto, musica o arti visive.37
 Capitolo terzo
 Lezioni settimanali
 Piano settimanale delle lezioni
@@ -852,7 +850,7 @@ le arti visive o la musica.
 indipendentemente dalla nota conseguita.
 3L’allievo che si iscrive alla I classe può seguire la fisica. Tale scelta è obbligatoria per chi intende
 seguire dalla II classe le opzioni specifiche fisica e applicazioni della matematica o biologia e
-chimica.36
+chimica.38
 Opzione specifica
 1L’allievo al momento dell’iscrizione alla II classe sceglie l’opzione specifica.
 Art. 61
@@ -866,37 +864,35 @@ media e in I classe.
 6Possono scegliere l’opzione specifica spagnolo con francese 2 come seconda o terza lingua
 oppure latino come terza lingua gli allievi che hanno seguito i corsi di spagnolo e francese 2 o latino
 in I classe.
-7Possono scegliere l'opzione specifica musica gli allievi che hanno seguito il corso opzionale di
-educazione musicale alla scuola media e che al liceo hanno scelto musica come disciplina
-fondamentale e seguono un corso di musica strumentale o di tecnica del canto.37
-8Possono scegliere l’opzione specifica fisica e applicazioni della matematica o biologia e chimica gli
-allievi che hanno scelto il corso di disciplina fondamentale fisica in I classe; tale scelta comporta la
-frequenza di un corso di matematica di livello approfondito a partire dalla II classe.38
-9Ogni anno scolastico la direzione di istituto stabilisce quali corsi istituire sulla base del piano degli
-studi liceali, delle iscrizioni e della DOI.39
+
 Lett. modificata dal R 18.3.2020; in vigore dal 1.8.2020 - BU 2020, 88.
-Cpv. introdotto dal R 18.3.2020; in vigore dal 1.8.2020 - BU 2020, 88.
-37 Cpv. modificato dal R 30.5.2018; in vigore dal 1.8.2018 - BU 2018, 243.
-38 Cpv. modificato dal R 18.3.2020; in vigore dal 1.8.2020 - BU 2020, 88; precedente modifica: BU 2018,
-243.
-39 Cpv. modificato dal R 18.3.2020; in vigore dal 1.8.2020 - BU 2020, 88; precedente modifica: BU 2018,
-243.
+Cpv. modificato dal R 18.3.2020; in vigore dal 1.8.2020 - BU 2020, 88.
+37 Lett. modificata dal R 18.3.2020; in vigore dal 1.8.2020 - BU 2020, 88.
+38 Cpv. introdotto dal R 18.3.2020; in vigore dal 1.8.2020 - BU 2020, 88.
 35
 36
 
 13
 
 414.110
+7Possono scegliere l'opzione specifica musica gli allievi che hanno seguito il corso opzionale di
+educazione musicale alla scuola media e che al liceo hanno scelto musica come disciplina
+fondamentale e seguono un corso di musica strumentale o di tecnica del canto.39
+8Possono scegliere l’opzione specifica fisica e applicazioni della matematica o biologia e chimica gli
+allievi che hanno scelto il corso di disciplina fondamentale fisica in I classe; tale scelta comporta la
+frequenza di un corso di matematica di livello approfondito a partire dalla II classe.40
+9Ogni anno scolastico la direzione di istituto stabilisce quali corsi istituire sulla base del piano degli
+studi liceali, delle iscrizioni e della DOI.41
 10Ogni anno scolastico la direzione di istituto stabilisce quali corsi organizzare sulla base del piano
+di studio di sede, delle iscrizioni e della DOI.42
 
-di studio di sede, delle iscrizioni e della DOI.40
 Opzione complementare
 1L’allievo al momento dell’iscrizione alla III classe sceglie l’opzione complementare.
 Art. 62
 2Ogni anno scolastico la direzione di istituto stabilisce quali corsi organizzare sulla base del piano
 di studio di sede, delle iscrizioni e della DOI.
 Insegnamento bilingue italiano-tedesco al Liceo di Locarno
-Art. 62a41 1A partire dalla II classe al Liceo di Locarno è offerta la possibilità di seguire un percorso
+Art. 62a43 1A partire dalla II classe al Liceo di Locarno è offerta la possibilità di seguire un percorso
 bilingue italiano-tedesco.
 2Il percorso bilingue prevede l’insegnamento delle discipline matematica, storia e geografia in lingua
 tedesca.
@@ -909,12 +905,12 @@ Art. 63
 obbligatoria per chi intende seguire dalla II classe un’opzione specifica nel settore delle lingue.
 2La quarta lingua può essere scelta tra francese, tedesco, inglese, spagnolo, latino e greco.
 Limitazioni
-Art. 6442 1Una lingua studiata come disciplina fondamentale non può essere scelta come opzione
+Art. 6444 1Una lingua studiata come disciplina fondamentale non può essere scelta come opzione
 specifica.
 2La stessa disciplina non può essere scelta come opzione specifica e come opzione
 complementare.
 3La scelta della musica o delle arti visive quale opzione specifica esclude quella della musica, delle
-arti visive o dello sport quale opzione complementare.43
+arti visive o dello sport quale opzione complementare.45
 Lavoro di maturità
 a) caratteristiche
 1Il lavoro di maturità consiste in una ricerca su un tema anche a carattere
@@ -930,6 +926,21 @@ i settori di studio.
 b) organizzazione e valutazione
 1Il lavoro di maturità è organizzato in forma seminariale sotto la guida di un docente.
 Art. 66
+Cpv. modificato dal R 30.5.2018; in vigore dal 1.8.2018 - BU 2018, 243.
+Cpv. modificato dal R 18.3.2020; in vigore dal 1.8.2020 - BU 2020, 88; precedente modifica: BU 2018,
+243.
+41 Cpv. modificato dal R 18.3.2020; in vigore dal 1.8.2020 - BU 2020, 88; precedente modifica: BU 2018,
+243.
+42 Cpv. introdotto dal R 30.5.2018; in vigore dal 1.8.2018 - BU 2018, 243.
+43 Art. introdotto dal R 30.5.2018; in vigore dal 1.8.2018 - BU 2018, 243.
+44 Art. modificato dal R 30.5.2018; in vigore dal 1.8.2018 - BU 2018, 243.
+45 Cpv. modificato dal R 18.3.2020; in vigore dal 1.8.2020 - BU 2020, 88.
+39
+40
+
+14
+
+414.110
 2Possono essere previsti lavori a carattere interdisciplinare coordinati da due docenti di diversa
 disciplina, aventi ciascuno due ore in orario; in tal caso l’attività è condotta in compresenza dai
 docenti, i quali concordano la nota di maturità.
@@ -941,17 +952,8 @@ della DOI.
 presentarsi agli esami di maturità.
 6La nota del lavoro di maturità che è stato accettato tiene conto del percorso seguito, dell’elaborato
 scritto e della presentazione orale.
+
 Cambiamenti curricolari
-Cpv. introdotto dal R 30.5.2018; in vigore dal 1.8.2018 - BU 2018, 243.
-Art. introdotto dal R 30.5.2018; in vigore dal 1.8.2018 - BU 2018, 243.
-42 Art. modificato dal R 30.5.2018; in vigore dal 1.8.2018 - BU 2018, 243.
-43 Cpv. modificato dal R 18.3.2020; in vigore dal 1.8.2020 - BU 2020, 88.
-40
-41
-
-14
-
-414.110
 a) dalla I alla II classe
 1L’allievo promosso al termine della I classe passando alla II classe può chiedere di
 Art. 67
@@ -966,17 +968,17 @@ della terza lingua sono possibili a condizione che l’allievo superi un esame i
 nella nuova opzione specifica e in eventuali altre discipline non seguite; inoltre l’allievo che cambia
 da un’opzione specifica latino, greco, francese, tedesco, inglese, spagnolo, economia e diritto,
 musica o arti visive all’opzione specifica fisica e applicazioni della matematica o biologia e chimica
-deve superare un esame integrativo scritto e orale anche nelle discipline matematica e fisica.44
+deve superare un esame integrativo scritto e orale anche nelle discipline matematica e fisica.46
 2L’allievo che cambia da un’opzione specifica latino, greco, francese, tedesco, inglese, spagnolo,
 economia e diritto, musica o arti visive all’opzione specifica fisica e applicazioni della matematica
 deve sostenere un esame scritto e orale nella disciplina fisica per il recupero della nota di maturità.
 L’esame deve essere sostenuto di regola entro la fine dell’anno scolastico e al più tardi entro la fine
-di agosto.45
+di agosto.47
 3È escluso ogni cambiamento nel passaggio dalla III alla IV classe.
 c) modalità
 1La domanda di cambiamento deve essere presentata alla direzione di istituto entro il
 Art. 69
-termine stabilito dalla Sezione, di regola il 30 giugno.46
+termine stabilito dalla Sezione, di regola il 30 giugno.48
 2La direzione di istituto può subordinare l’accettazione del cambiamento alle possibilità
 organizzative relative alle opzioni specifiche e all’insegnamento delle lingue.
 3Gli esami integrativi hanno luogo entro l’inizio dell’anno scolastico successivo.
@@ -989,34 +991,32 @@ definiscono un primo livello di obiettivi interdisciplinari dell’insegnamento.
 2Il settore di studio delle lingue comprende l’italiano, le lingue antiche latino e greco, le lingue
 moderne francese, tedesco, inglese e spagnolo.
 3Il settore di studio della matematica, dell'informatica e delle scienze sperimentali comprende la
-matematica, le applicazioni della matematica, la fisica, la chimica, la biologia, l’informatica.47
+matematica, le applicazioni della matematica, la fisica, la chimica, la biologia, l’informatica.49
 4Il settore di studio delle scienze umane ed economiche comprende la storia, la geografia,
 l’economia e il diritto, la filosofia, la pedagogia e la psicologia, l’insegnamento religioso.
 5Il settore di studio delle arti comprende le arti visive, la musica, l’introduzione alla storia dell’arte.
 Educazione fisica, opzione complementare informatica
 1L’educazione fisica e l’opzione complementare sport costituiscono un settore specifico.
 Art. 71
-2…48
-Insegnamento delle scienze sperimentali
-1Le scienze sperimentali comprendono le discipline fisica, chimica e biologia insegnate
-Art. 72
-in forma coordinata.
-2-3…49
-Insegnamento delle scienze umane
-
 Cpv. modificato dal R 18.3.2020; in vigore dal 1.8.2020 - BU 2020, 88.
 Cpv. modificato dal R 18.3.2020; in vigore dal 1.8.2020 - BU 2020, 88.
-46 Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 464.
-47 Cpv. modificato dal R 18.3.2020; in vigore dal 1.8.2020 - BU 2020, 88.
-48 Cpv. abrogato dal R 18.3.2020; in vigore dal 1.8.2020 - BU 2020, 88.
-49 Cpv. abrogati dal R 18.3.2020; in vigore dal 1.8.2020 - BU 2020, 88.
-44
-45
+48 Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 464.
+49 Cpv. modificato dal R 18.3.2020; in vigore dal 1.8.2020 - BU 2020, 88.
+46
+47
 
 15
 
 414.110
-Art. 7350 1Le scienze umane comprendono le discipline storia, filosofia, geografia, economia e
+2…50
+
+Insegnamento delle scienze sperimentali
+1Le scienze sperimentali comprendono le discipline fisica, chimica e biologia insegnate
+Art. 72
+in forma coordinata.
+2-3…51
+Insegnamento delle scienze umane
+Art. 7352 1Le scienze umane comprendono le discipline storia, filosofia, geografia, economia e
 diritto e sono insegnate in forma coordinata sull’arco del quadriennio.
 2Il settore delle scienze umane comprende parzialmente l’insegnamento dell’educazione civica, alla
 cittadinanza e alla democrazia; le discipline incaricate di questo insegnamento sono:
@@ -1036,7 +1036,7 @@ cittadinanza e alla democrazia è definita dall’art. 23a cpv. 2 della legge de
 particolare in II classe, con l’organizzazione di alcune giornate o mezze giornate riservate a queste
 tematiche in base all’art. 33.
 Insegnamento delle arti
-Art. 7451 Le arti comprendono in I e II classe un insegnamento di arti visive o di musica e in I
+Art. 7453 Le arti comprendono in I e II classe un insegnamento di arti visive o di musica e in I
 classe, per tutti gli allievi, un’introduzione alla storia dell’arte.
 Opzione specifica
 1Le opzioni specifiche fisica e applicazioni della matematica, biologia e chimica,
@@ -1060,24 +1060,26 @@ Note finali
 1Le note finali riguardano le discipline di maturità, le discipline obbligatorie e i corsi
 Art. 78
 facoltativi.
-2…52
-3La nota del lavoro di maturità è assegnata al termine del primo semestre della IV classe.
-Note di maturità
-Art. 7953 1Nel calcolo della nota di maturità delle discipline con esame, i risultati dell’ultimo anno
-d’insegnamento e quelli ottenuti all’esame hanno il medesimo peso. La nota di maturità è la media
-aritmetica tra la nota di fine anno, assegnata secondo i disposti dell’art. 46, e la nota dell’esame,
-arrotondata verso l’alto se la sua parte decimale è uguale o superiore rispettivamente a 0,25 o 0,75.
-Art. modificato dal R 18.3.2020; in vigore dal 1.8.2020 - BU 2020, 88; precedente modifica: BU 2018,
+2…54
+Cpv. abrogato dal R 18.3.2020; in vigore dal 1.8.2020 - BU 2020, 88.
+Cpv. abrogati dal R 18.3.2020; in vigore dal 1.8.2020 - BU 2020, 88.
+52 Art. modificato dal R 18.3.2020; in vigore dal 1.8.2020 - BU 2020, 88; precedente modifica: BU 2018,
 243.
-51 Art. modificato dal R 18.3.2020; in vigore dal 1.8.2020 - BU 2020, 88.
-52 Cpv. abrogato dal R 18.3.2020; in vigore dal 1.8.2020 - BU 2020, 88.
-53 Art. modificato dal R 18.3.2020; in vigore dal 1.8.2020 - BU 2020, 88; precedente modifica: BU 2018,
-243.
+53 Art. modificato dal R 18.3.2020; in vigore dal 1.8.2020 - BU 2020, 88.
+54 Cpv. abrogato dal R 18.3.2020; in vigore dal 1.8.2020 - BU 2020, 88.
 50
+51
 
 16
 
 414.110
+3La nota del lavoro di maturità è assegnata al termine del primo semestre della IV classe.
+
+Note di maturità
+Art. 7955 1Nel calcolo della nota di maturità delle discipline con esame, i risultati dell’ultimo anno
+d’insegnamento e quelli ottenuti all’esame hanno il medesimo peso. La nota di maturità è la media
+aritmetica tra la nota di fine anno, assegnata secondo i disposti dell’art. 46, e la nota dell’esame,
+arrotondata verso l’alto se la sua parte decimale è uguale o superiore rispettivamente a 0,25 o 0,75.
 2La nota dell’esame di scienze umane indirizzo storia fa media con la nota di fine anno di storia; la
 nota dell’esame di scienze umane indirizzo geografia fa media con la nota di fine anno di geografia;
 la nota dell’esame di scienze umane indirizzo filosofia fa media con la nota di fine anno di filosofia.
@@ -1091,9 +1093,8 @@ di III classe di fisica sono note di maturità.
 6Per tutti gli allievi la nota finale di II classe di arti visive o musica è nota di maturità.
 7In caso di cambiamento dell’opzione specifica tra la II e la III classe le note di maturità sono definite
 in base al nuovo indirizzo; è fatto salvo quanto previsto all’art. 68 cpv. 2.
-
 Condizioni di promozione
-Art. 8054 1La promozione alla classe successiva è ottenuta:
+Art. 8056 1La promozione alla classe successiva è ottenuta:
 a) con la sufficienza in tutte le discipline di maturità e nelle discipline obbligatorie e – in I classe –
 nella quarta lingua e/o fisica se scelte dall’allievo;
 b) se nelle discipline di cui alla lettera a) sussistano al massimo due insufficienze, non ci siano
@@ -1102,7 +1103,7 @@ note inferiori al 3 e la media delle note sia almeno pari al 4.
 3La mancata assegnazione della nota finale in una disciplina di maturità o obbligatoria comporta la
 mancata promozione. Fa eccezione il caso in cui sia stato concesso l’esonero dall’educazione fisica.
 Promozione per decisione del consiglio di classe
-Art. 80a55 1Il consiglio di classe può decidere di promuovere un allievo che non ha ottenuto i risultati
+Art. 80a57 1Il consiglio di classe può decidere di promuovere un allievo che non ha ottenuto i risultati
 prescritti, tenuto conto dell’evoluzione nel raggiungimento degli obiettivi del piano di studio, qualora
 siano soddisfatti solo due dei tre criteri dell’art. 80 cpv. 1 lett. b) a condizione che:
 a) manchi al massimo un punto al totale corrispondente alla media del 4, oppure;
@@ -1125,37 +1126,33 @@ a) informatica in II classe;
 b) economia e diritto in II classe;
 c) educazione fisica in IV classe;
 d) insegnamento religioso in IV classe;
-e) corsi facoltativi in IV classe.56
-3Sull’attestato è pure iscritto il titolo del lavoro di maturità.
-4Per gli allievi che hanno seguito l’insegnamento bilingue, sull’attestato figura la menzione «maturità
-bilingue italiano-tedesco».57
-Esami di maturità
-Art. 82
-Sono oggetto di un esame scritto e orale:
-a) l’italiano;
-b) la seconda lingua nazionale (francese o tedesco);
-Art. modificato dal R 18.3.2020; in vigore dal 1.8.2020 - BU 2020, 88.
-Art. introdotto dal R 18.3.2020; in vigore dal 1.8.2020 - BU 2020, 88.
-56 Cpv. modificato dal R 18.3.2020; in vigore dal 1.8.2020 - BU 2020, 88.
-57 Cpv. introdtto dal R 30.5.2018; in vigore dal 1.8.2018 - BU 2018, 243.
-54
+e) corsi facoltativi in IV classe.58
+Art. modificato dal R 18.3.2020; in vigore dal 1.8.2020 - BU 2020, 88; precedente modifica: BU 2018,
+243.
+56 Art. modificato dal R 18.3.2020; in vigore dal 1.8.2020 - BU 2020, 88.
+57 Art. introdotto dal R 18.3.2020; in vigore dal 1.8.2020 - BU 2020, 88.
+58 Cpv. modificato dal R 18.3.2020; in vigore dal 1.8.2020 - BU 2020, 88.
 55
 
 17
 
 414.110
-c)
-d)
-e)
+3Sull’attestato è pure iscritto il titolo del lavoro di maturità.
+4Per gli allievi che hanno seguito l’insegnamento bilingue, sull’attestato figura la menzione «maturità
 
-la matematica;
-l’opzione specifica;
-le scienze umane, indirizzo storia o geografia o filosofia.
+bilingue italiano-tedesco».59
+Esami di maturità
+Art. 82
+Sono oggetto di un esame scritto e orale:
+a) l’italiano;
+b) la seconda lingua nazionale (francese o tedesco);
+c) la matematica;
+d) l’opzione specifica;
+e) le scienze umane, indirizzo storia o geografia o filosofia.
 TITOLO VI
 Studi alla Scuola cantonale di commercio
 Capitolo primo
 In generale
-
 Piano di studio
 1Il piano di studio della Scuola cantonale di commercio è conforme al vigente piano di
 Art. 83
@@ -1184,7 +1181,7 @@ la geografia;
 m) l’educazione fisica;
 n) il progetto interdisciplinare;
 o) l’area di sperimentazione.
-2L’opzione è scelta fra le seguenti proposte:58
+2L’opzione è scelta fra le seguenti proposte:60
 a) francese;
 b) comunicazione;
 c) matematica applicata all’economia;
@@ -1195,33 +1192,29 @@ francese e francese 2, per gli allievi che hanno concluso il corso opzionale di 
 indipendentemente dalla nota conseguita.
 4L’opzione scienze umane riunisce le discipline diritto, economia politica, geografia e storia.
 Economia aziendale
-Art. 8559 La direzione di istituto definisce d’intesa con la Sezione il numero di corsi tematici tenuto
+Art. 8561 La direzione di istituto definisce d’intesa con la Sezione il numero di corsi tematici tenuto
 conto della DOI.
 Progetto interdisciplinare
 1Il progetto interdisciplinare è organizzato secondo i seguenti criteri:
 Art. 86
-a) il numero di gruppi è definito dalla direzione di istituto, tenuto conto della DOI;
-b) di regola i progetti concernono almeno tre discipline;60
-c) …61
-2Gli allievi scelgono il progetto entro la fine della III classe.
-Gruppi ridotti
-Art. 87
-
-1Le lezioni di comunicazione si tengono a gruppi ridotti.
-
+Cpv. introdtto dal R 30.5.2018; in vigore dal 1.8.2018 - BU 2018, 243.
 Cpv. modificato dal R 18.3.2020; in vigore dal 1.8.2020 - BU 2020, 88.
-Art. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 464.
-60 Lett. modificata dal R 18.3.2020; in vigore dal 1.8.2020 - BU 2020, 88.
-61 Lett. abrogata dal R 18.3.2020; in vigore dal 1.8.2020 - BU 2020, 88.
-58
+61 Art. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 464.
 59
+60
 
 18
 
 414.110
+a) il numero di gruppi è definito dalla direzione di istituto, tenuto conto della DOI;
+b) di regola i progetti concernono almeno tre discipline;62
+c) …63
+2Gli allievi scelgono il progetto entro la fine della III classe.
+Gruppi ridotti
+1Le lezioni di comunicazione si tengono a gruppi ridotti.
+Art. 87
 2Le attività svolte nell’ambito dell’Area di sperimentazione sono organizzate di regola coinvolgendo
 due classi coordinate da tre docenti.
-
 Insegnamento bilingue
 1In III e IV classe è offerta la possibilità di seguire un insegnamento bilingue.
 Art. 88
@@ -1231,11 +1224,11 @@ Insegnamento religioso e corsi complementari
 Art. 89
 2A tutti gli allievi è offerto un corso complementare di teatro di due ore settimanali. La direzione di
 istituto, d’intesa con la Sezione, può organizzare nell’ambito della DOI corsi complementari ai fini di
-estendere l’offerta formativa nei settori di studio delle scienze umane, delle arti e delle lingue.62
+estendere l’offerta formativa nei settori di studio delle scienze umane, delle arti e delle lingue.64
 Capitolo secondo
 Contenuto degli esami di ammissione
 Contenuti
-Art. 9063 1Gli allievi di cui all’art. 43 cpv. 1 lett. a):
+Art. 9065 1Gli allievi di cui all’art. 43 cpv. 1 lett. a):
 a) devono sostenere un esame di ammissione scritto e orale in italiano, tedesco e matematica;
 l’esame è superato con la sufficienza in tutte le discipline;
 b) se intendono seguire il corso di francese 2 devono superare un esame scritto e orale; sono
@@ -1267,6 +1260,16 @@ al 3.
 ammissione e recuperare la formazione professionale pratica definiti caso per caso dalla Divisione
 sulla base della documentazione prodotta dall’allievo.
 Capitolo terzo
+Lett. modificata dal R 18.3.2020; in vigore dal 1.8.2020 - BU 2020, 88.
+Lett. abrogata dal R 18.3.2020; in vigore dal 1.8.2020 - BU 2020, 88.
+64 Cpv. modificato dal R 18.3.2020; in vigore dal 1.8.2020 - BU 2020, 88.
+65 Art. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 464.
+62
+63
+
+19
+
+414.110
 Lezioni settimanali
 Piano settimanale delle lezioni
 Art. 91
@@ -1274,14 +1277,6 @@ Il piano settimanale delle ore-lezione obbligatorie è definito negli allegati.
 Capitolo quarto
 Scelte dell’allievo
 Opzione
-62
-63
-
-Cpv. modificato dal R 18.3.2020; in vigore dal 1.8.2020 - BU 2020, 88.
-Art. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 464.
-19
-
-414.110
 1L’allievo al momento dell’iscrizione alla III classe decide l’opzione.
 Art. 92
 2Ogni anno scolastico la direzione di istituto stabilisce quali corsi organizzare sulla base del piano
@@ -1289,12 +1284,11 @@ di studio, delle iscrizioni e della DOI.
 3È escluso il cambiamento dell’opzione nel passaggio dalla III alla IV classe.
 4Possono iscriversi all’opzione di francese gli allievi che hanno seguito il corso di francese 2 o che
 hanno superato un esame di ammissione.
-
 Insegnamento bilingue
 1L’allievo decide di frequentare l’insegnamento bilingue entro la fine della II classe.
 Art. 93
 2La direzione di istituto stabilisce, d’intesa con la Sezione, il numero dei corsi e i criteri di
-ammissione.64
+ammissione.66
 3L’allievo che ha scelto l’insegnamento bilingue è tenuto a frequentarlo anche in IV classe.
 Corsi tematici
 1Nei casi in cui l’insegnamento di una disciplina preveda la possibilità di scelta fra diversi
@@ -1305,7 +1299,7 @@ del piano degli studi, delle iscrizioni e della DOI.
 Capitolo quinto
 Insegnamenti coordinati
 Settori di studio
-Art. 9565 1I settori di studio costituiscono ambiti di collaborazione interdisciplinare e definiscono
+Art. 9567 1I settori di studio costituiscono ambiti di collaborazione interdisciplinare e definiscono
 un primo livello di obiettivi interdisciplinari dell’insegnamento.
 2Il settore di studio delle lingue comprende l’italiano e le lingue francese, tedesco e inglese.
 3Il settore di studio delle scienze umane ed economiche comprende il diritto, l’economia aziendale,
@@ -1331,15 +1325,8 @@ il corso di grafica.
 l’organizzazione di alcune giornate o mezze giornate riservate a queste tematiche in base all’art.
 33.
 Capitolo sesto
-Note finali e condizioni di promozione e di ottenimento dei titoli
-Note finali
-Art. 96
-Le note finali riguardano le discipline obbligatorie, l’insegnamento religioso e i corsi
-complementari.
-Note di maturità
-
-64
-65
+66
+67
 
 20
 
@@ -1347,12 +1334,17 @@ Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 464.
 Art. modificato dal R 30.5.2018; in vigore dal 1.8.2018 - BU 2018, 243.
 
 414.110
+Note finali e condizioni di promozione e di ottenimento dei titoli
+Note finali
+Art. 96
+Le note finali riguardano le discipline obbligatorie, l’insegnamento religioso e i corsi
+complementari.
+Note di maturità
 1Nel computo delle note di maturità per le discipline con esame i risultati dei due semestri
 Art. 97
-dell’ultimo anno e quelli ottenuti agli esami hanno lo stesso peso.66
+dell’ultimo anno e quelli ottenuti agli esami hanno lo stesso peso.68
 2Le note di maturità delle altre discipline sono assegnate sulla base dei risultati dell’ultimo anno
 d’insegnamento tenendo conto delle note semestrali e dei progressi dell’allievo.
-
 Condizioni di promozione
 1Nei primi tre anni la promozione alla classe successiva è data:
 Art. 98
@@ -1367,7 +1359,7 @@ matematica e inglese.
 4La mancata assegnazione della nota finale in una disciplina o obbligatoria comporta la mancata
 promozione. Fa eccezione il caso in cui sia stato concesso l’esonero dall’educazione fisica.
 Promozione per decisione del consiglio di classe
-Art. 98a67 Il consiglio di classe può decidere di promuovere un allievo che non ha ottenuto i risultati
+Art. 98a69 Il consiglio di classe può decidere di promuovere un allievo che non ha ottenuto i risultati
 prescritti, tenuto conto dell’evoluzione nel raggiungimento degli obiettivi del piano di studio, qualora:
 a) sussistendo non più di due insufficienze non inferiori al 3, manca al massimo un punto al totale
 corrispondente alla media del 4, oppure;
@@ -1397,43 +1389,41 @@ a) le note delle seguenti discipline:
 12.educazione fisica e sportiva
 13.progetto interdisciplinare
 14.opzione
-15.area di sperimentazione;68
-b) il titolo del progetto interdisciplinare;
-c) il titolo dei corsi tematici di economia aziendale della IV classe;
-d) la nota di francese conseguita al termine del II anno.
-3Sull’attestato di maturità bilingue sono segnalate le discipline seguite nella lingua seconda.69
-4Sono pure iscritte separatamente le note finali dell’insegnamento religioso e dei corsi
-complementari seguiti dall’allievo.
+15.area di sperimentazione;70
 Cpv. modificato dal R 18.3.2020; in vigore dal 1.8.2020 - BU 2020, 88; precedente modifica: BU 2018,
 243.
-67 Art. introdotto dal R 18.3.2020; in vigore dal 1.8.2020 - BU 2020, 88.
-68 Cpv. modificato dal R 30.5.2018; in vigore dal 1.8.2018 - BU 2018, 243.
-69 Cpv. modificato dal R 30.5.2018; in vigore dal 1.8.2018 - BU 2018, 243.
-66
+69 Art. introdotto dal R 18.3.2020; in vigore dal 1.8.2020 - BU 2020, 88.
+70 Cpv. modificato dal R 30.5.2018; in vigore dal 1.8.2018 - BU 2018, 243.
+68
 
 21
 
 414.110
-
+b) il titolo del progetto interdisciplinare;
+c) il titolo dei corsi tematici di economia aziendale della IV classe;
+d) la nota di francese conseguita al termine del II anno.
+3Sull’attestato di maturità bilingue sono segnalate le discipline seguite nella lingua seconda.71
+4Sono pure iscritte separatamente le note finali dell’insegnamento religioso e dei corsi
+complementari seguiti dall’allievo.
 Provvedimento eccezionale di concessione dell’attestato di maturità
 Art. 100 1Se il consiglio di classe giudica un allievo idoneo all’ottenimento dell’attestato di maturità
 benché non abbia raggiunto i risultati prescritti dall’art. 99, può decidere di concedergli l’attestato
 nel caso in cui sussistano almeno 83 punti, 79 per gli allievi che sono dispensati dall’educazione
 fisica, al massimo 3 insufficienze, di cui 2 al massimo nelle discipline italiano, tedesco, inglese,
-economia aziendale, progetto interdisciplinare e le condizioni per l’ottenimento dell’AFC.70
+economia aziendale, progetto interdisciplinare e le condizioni per l’ottenimento dell’AFC.72
 2La decisione, che non modifica il totale dei punti né le singole note, è iscritta nella tabella della
 scuola e nella pagella dell’allievo.
 3Ai consigli di classe nei quali si discute questo provvedimento partecipano obbligatoriamente e con
 diritto di voto tutti i docenti delle discipline obbligatorie le cui note figurano nell’attestato di maturità
 e il cui insegnamento è stato impartito fino all’ultimo anno; qualora, per motivi di forza maggiore, si
 verifichino assenze, la discussione avrà luogo solo nel caso in cui, a giudizio della direzione di
-istituto, sussistano le condizioni per una decisione.71
+istituto, sussistano le condizioni per una decisione.73
 4Il consiglio di classe è presieduto dal direttore o, in caso di impossibilità, da un vicedirettore. La
 discussione è introdotta dal docente di classe il quale redige il verbale della seduta; ogni docente
-avente diritto di voto deve intervenire presentando tutti gli elementi di giudizio a sua conoscenza.72
+avente diritto di voto deve intervenire presentando tutti gli elementi di giudizio a sua conoscenza.74
 5La decisione è presa a maggioranza dei docenti delle discipline che contano per l’attribuzione della
 maturità; ogni docente esprime un voto indipendentemente dalle discipline che insegna, non è
-ammessa l’astensione, in caso di parità l’attestato di maturità è concesso.73
+ammessa l’astensione, in caso di parità l’attestato di maturità è concesso.75
 Esami di maturità
 Art. 101 1Sono oggetto di un esame scritto e orale:
 a) l’italiano;
@@ -1460,23 +1450,22 @@ competenza effettuati durante il III anno e gli esami orale e scritto.
 dell’esame di dattilografia, le note semestrali di comunicazione del II anno e del primo semestre del
 III anno, nonché l’esame.
 TITOLO VII
-Disposizioni transitorie e finali
-Norma transitoria della modifica del 18 marzo 2020
-Art. 10374 1Durante gli anni scolastici 2020/2021 e 2021/2022, la nota di informatica del primo anno
-non conta ai fini della promozione.
 Cpv. modificato dal R 30.5.2018; in vigore dal 1.8.2018 - BU 2018, 243.
 Cpv. modificato dal R 30.5.2018; in vigore dal 1.8.2018 - BU 2018, 243.
-72 Cpv. modificato dal R 18.3.2020; in vigore dal 1.8.2020 - BU 2020, 88.
-73 Cpv. modificato dal R 18.3.2020; in vigore dal 1.8.2020 - BU 2020, 88; precedente modifica: BU 2018,
+73 Cpv. modificato dal R 30.5.2018; in vigore dal 1.8.2018 - BU 2018, 243.
+74 Cpv. modificato dal R 18.3.2020; in vigore dal 1.8.2020 - BU 2020, 88.
+75 Cpv. modificato dal R 18.3.2020; in vigore dal 1.8.2020 - BU 2020, 88; precedente modifica: BU 2018,
 243.
-74 Art. modificato dal R 18.3.2020; in vigore dal 1.8.2020 - BU 2020, 88; precedente modifica: BU 2020,
-175.
-70
 71
+72
 
 22
 
 414.110
+Disposizioni transitorie e finali
+Norma transitoria della modifica del 18 marzo 2020
+Art. 10376 1Durante gli anni scolastici 2020/2021 e 2021/2022, la nota di informatica del primo anno
+non conta ai fini della promozione.
 2Durante gli anni scolastici 2021/2022 e 2022/2023, la nota di informatica del secondo anno non
 conta ai fini della promozione e non viene iscritta sull’attestato di maturità.
 3Gli articoli 32, 47, 55 cpv. 2 lett. k), 58, 61, 68, 72, 73, 74, 78, 79, 80, 80a, 81 e gli allegati entrano
@@ -1490,7 +1479,6 @@ regolamento con le modifiche del 18 marzo 2020 non conta ai sensi dell’art. 48
 regolamento senza le modifiche del 18 marzo 2020 a quella retta dal medesimo regolamento con le
 modifiche del 18 marzo 2020 a seguito di mancata promozione negli anni scolastici 2021/2022,
 2022/2023 e 2023/2024.
-
 Abrogazioni
 Art. 104 Sono abrogati:
 a) il regolamento della legge sulle scuole medie superiori del 22 settembre 1987;
@@ -1501,10 +1489,15 @@ Art. 105 Il presente regolamento unitamente ai suoi allegati è pubblicato nel B
 delle leggi ed entra in vigore il 1° agosto 2016.
 Pubblicato nel BU 2016, 282.
 
+Art. modificato dal R 18.3.2020; in vigore dal 1.8.2020 - BU 2020, 88; precedente modifica: BU 2020,
+175.
+
+76
+
 23
 
 414.110
-Allegato A75
+Allegato A77
 Liceo - Piano settimanale opzione specifica OS greco
 I
 II
@@ -1673,13 +1666,13 @@ cittadinanza e alla democrazia.
 Una parte della dotazione oraria può essere dedicata alle
 attività di laboratorio.
 
-75 Allegato modificato dal R 14.4.2021; in vigore dal 16.4.2021 - BU 2021, 131; precedente modifica: BU
+77 Allegato modificato dal R 14.4.2021; in vigore dal 16.4.2021 - BU 2021, 131; precedente modifica: BU
 2020, 88.
 
 24
 
 414.110
-Allegato B76
+Allegato B78
 Liceo - Piano settimanale opzione specifica OS latino
 I
 II
@@ -1849,13 +1842,13 @@ cittadinanza e alla democrazia.
 H. Una parte della dotazione oraria può essere dedicata alle
 attività di laboratorio.
 
-76 Allegato modificato dal R 14.4.2021; in vigore dal 16.4.2021 - BU 2021, 131; precedente modifica: BU
+78 Allegato modificato dal R 14.4.2021; in vigore dal 16.4.2021 - BU 2021, 131; precedente modifica: BU
 2020, 88.
 
 25
 
 414.110
-Allegato C77
+Allegato C79
 Liceo - Piano settimanale opzioni specifiche OS francese, OS inglese, OS tedesco, OS
 spagnolo
 I
@@ -2025,13 +2018,13 @@ G. Disciplina di riferimento per la nota di educazione civica, alla
 cittadinanza e alla democrazia.
 H. Una parte della dotazione oraria può essere dedicata alle
 attività di laboratorio.
-77 Allegato modificato dal R 14.4.2021; in vigore dal 16.4.2021 - BU 2021, 131; precedente modifica: BU
+79 Allegato modificato dal R 14.4.2021; in vigore dal 16.4.2021 - BU 2021, 131; precedente modifica: BU
 2020, 88.
 
 26
 
 414.110
-Allegato D78
+Allegato D80
 Liceo - Piano settimanale opzione specifica OS economia e diritto e OS arti visive
 I
 II
@@ -2201,13 +2194,13 @@ cittadinanza e alla democrazia.
 H. Una parte della dotazione oraria può essere dedicata alle
 attività di laboratorio.
 
-78 Allegato modificato dal R 14.4.2021; in vigore dal 16.4.2021 - BU 2021, 131; precedente modifica: BU
+80 Allegato modificato dal R 14.4.2021; in vigore dal 16.4.2021 - BU 2021, 131; precedente modifica: BU
 2020, 88.
 
 27
 
 414.110
-Allegato E79
+Allegato E81
 Liceo - Piano settimanale opzione specifica OS musica
 I
 II
@@ -2380,12 +2373,12 @@ I. Obbligatorio un corso di musica strumentale.
 Allegato modificato dal R 14.4.2021; in vigore dal 16.4.2021 - BU 2021, 131; precedenti modifiche: BU
 2018, 243; BU 2020, 88.
 
-79
+81
 
 28
 
 414.110
-Allegato F80
+Allegato F82
 Liceo - Piano settimanale opzione specifica OS fisica e applicazioni della matematica
 I
 II
@@ -2554,12 +2547,12 @@ cittadinanza e alla democrazia.
 Allegato modificato dal R 14.4.2021; in vigore dal 16.4.2021 - BU 2021, 131; precedenti modifiche: BU
 2018, 243; BU 2020, 88.
 
-80
+82
 
 29
 
 414.110
-Allegato G81
+Allegato G83
 Liceo - Piano settimanale opzione specifica OS biologia e chimica
 I
 II
@@ -2725,13 +2718,13 @@ F. Scelta opzionale.
 G. Disciplina di riferimento per la nota di educazione civica, alla
 cittadinanza e alla democrazia.
 
-81 Allegato modificato dal R 14.4.2021; in vigore dal 16.4.2021 - BU 2021, 131; precedente modifica: BU
+83 Allegato modificato dal R 14.4.2021; in vigore dal 16.4.2021 - BU 2021, 131; precedente modifica: BU
 2020, 88.
 
 30
 
 414.110
-Allegato H82
+Allegato H84
 Scuola cantonale di commercio - Piano settimanale
 I
 II
@@ -2866,7 +2859,7 @@ H. L’insegnamento dell’opzione comunicazione, dell’opzione
 matematica applicata all’economia e dell’opzione scienze
 umane può essere organizzato per blocchi tematici.
 
-82 Allegato modificato dal R 14.4.2021; in vigore dal 16.4.2021 - BU 2021, 131; precedente modifica: BU
+84 Allegato modificato dal R 14.4.2021; in vigore dal 16.4.2021 - BU 2021, 131; precedente modifica: BU
 2018, 243.
 
 31
