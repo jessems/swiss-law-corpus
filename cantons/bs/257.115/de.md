@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "257.115"
 title: "Verordnung über das kantonale Ordnungsbussenverfahren"
 lang: "de"
-version: "2020-07-01"
-source: "https://www.lexfind.ch/tolv/188877/de"
+version: "2021-09-01"
+source: "https://www.lexfind.ch/tolv/240361/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4577"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Ordnungsbussenverordnung
 
 Verordnung über das kantonale Ordnungsbussenverfahren
 (Kantonale Ordnungsbussenverordnung, KOBV)
-Vom 5. Mai 2020 (Stand 1. Juli 2020)
+Vom 5. Mai 2020 (Stand 1. September 2021)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf §§ 23 Abs. 2 und 32 des Übertretungsstrafgesetzes (ÜStG) vom 13. Februar 2019 1),
 unter Verweis auf seine Erläuterungen Nr. P200656,
@@ -31,8 +31,7 @@ Ordnungsbussenliste
 
 Zuständige Polizeiorgane
 
-Ordnungsbussen nach den Ziffern 02.1., 02.2., 02.4., 05.1 und 09.1. der Ordnungsbussenliste können
-auch von Angehörigen der Kantonspolizei in zivil erhoben werden.
+Ordnungsbussen nach den Ziffern 02.1., 02.2., 02.4., 05.1. - 05.04. und 09.1. der Ordnungsbussenliste können auch von Angehörigen der Kantonspolizei in zivil erhoben werden. *
 2
 Ordnungsbussen nach den Ziffern 06.2., 06.3., 12.1., 12.2., 12.3., 12.4., 12.5., 14.1., 14.2., 14.3. und
 14.4. der Ordnungsbussenliste können auch von Angehörigen des Amts für Umwelt und Energie erhoben werden, die durch ihre Kleidung als solche gekennzeichnet sind.
@@ -57,15 +56,18 @@ Quittung
 Die Quittung für die Ordnungsbusse enthält die folgenden Angaben:
 a)
 Bezeichnung des zuständigen Polizeiorgans;
-b) Datum, Zeit und Ort der Widerhandlung;
+b)
+Datum, Zeit und Ort der Widerhandlung;
 c)
 erfüllter Übertretungstatbestand;
-d) Bussenbetrag;
+d)
+Bussenbetrag;
 e)
 Beschreibung der allenfalls eingezogenen Gegenstände und Vermögenswerte;
 f)
 Ort und Datum der Ausstellung;
-g) Name und Vorname der Person, welche die Quittung ausgestellt hat.
+g)
+Name und Vorname der Person, welche die Quittung ausgestellt hat.
 
 § 5
 1
@@ -76,11 +78,12 @@ Bedenkfristformular
 
 Das Bedenkfristformular hat mindestens die folgenden Angaben zu enthalten:
 a)
-Name, Vorname, Geburtsdatum, Heimatort/Staatsangehörigkeit und Wohnort der fehlbaren
-Person;
-b) Datum der Abgabe des Formulars;
+Name, Vorname, Geburtsdatum, Heimatort/Staatsangehörigkeit und Wohnort der fehlbaren Person;
+b)
+Datum der Abgabe des Formulars;
 c)
-Hinweis, dass das ordentliche Strafverfahren durchgeführt wird, sofern die Busse nicht innerhalb von 30 Tagen bezahlt wird; vorbehalten bleibt lit. d;
+Hinweis, dass das ordentliche Strafverfahren durchgeführt wird, sofern die Busse nicht
+innerhalb von 30 Tagen bezahlt wird; vorbehalten bleibt lit. d;
 SG 253.100
 
 1
@@ -99,7 +102,9 @@ k)
 
 257.115
 
-Hinweis, dass der hinterlegte Betrag mit der Ordnungsbusse verrechnet wird, sofern die fehlbare Person die Ordnungsbusse innerhalb von 30 Tagen ausdrücklich akzeptiert oder die Bedenkfrist unbenutzt abläuft;
+Hinweis, dass der hinterlegte Betrag mit der Ordnungsbusse verrechnet wird, sofern die
+fehlbare Person die Ordnungsbusse innerhalb von 30 Tagen ausdrücklich akzeptiert oder
+die Bedenkfrist unbenutzt abläuft;
 Bezeichnung des zuständigen Polizeiorgans;
 Datum, Zeit und Ort der Widerhandlung;
 erfüllter Übertretungstatbestand;
@@ -129,6 +134,100 @@ wird die Verordnung über die direkte Erhebung von Bussen für Übertretungen de
 Rechts (Baselstädtische Ordnungsbussenverordnung) vom 6. Dezember 2005 aufgehoben.
 
 2
+
+257.115
+
+Ordnungsbussenverordnung
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+05.05.2020
+
+01.07.2020
+
+Erlass
+
+Erstfassung
+
+KB 09.05.2020
+
+24.08.2021
+
+01.09.2021
+
+§ 2 Abs. 1
+
+geändert
+
+KB 28.08.2021
+
+24.08.2021
+
+01.09.2021
+
+Anhang 01
+
+Inhalt geändert
+
+KB 28.08.2021
+
+3
+
+257.115
+
+Ordnungsbussenverordnung
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+05.05.2020
+
+01.07.2020
+
+Erstfassung
+
+KB 09.05.2020
+
+§ 2 Abs. 1
+
+24.08.2021
+
+01.09.2021
+
+geändert
+
+KB 28.08.2021
+
+Anhang 01
+
+24.08.2021
+
+01.09.2021
+
+Inhalt geändert
+
+KB 28.08.2021
+
+4
 
 Kantonale Ordnungsbussenverordnung
 
@@ -176,12 +275,12 @@ hinausgeht, trotz behördlicher Mahnung (§ 5 Abs. 1 lit. d ÜStG)
 
 100
 
-5. Strassenmusizieren an verbotenem Ort und/oder zu verbotener Zeit trotz behördlicher Mahnung (§ 5 Abs. 1 lit. d ÜStG und §§ 1, 3 und 6 der Verordnung
-betreffend Strassenmusik und Strassenkunst vom 10. Januar 2012)
+5. Strassenmusizieren an verbotenem Ort und/oder zu verbotener Zeit trotz behördlicher Mahnung (§ 5 Abs. 1 lit. d ÜStG und §§ 1, 3 und 6 der Verordnung betreffend Strassenmusik und Strassenkunst vom 10. Januar 2012)
 
 100
 
-6. Strassenmusizieren länger als eine halbe Stunde am gleichen Ort trotz behördlicher Mahnung (§ 5 Abs. 1 lit. d ÜStG und §§ 2 und 6 der Verordnung betreffend Strassenmusik und Strassenkunst vom 10. Januar 2012)
+6. Strassenmusizieren länger als eine halbe Stunde am gleichen Ort trotz behördlicher Mahnung (§ 5 Abs. 1 lit. d ÜStG und §§ 2 und 6 der Verordnung
+betreffend Strassenmusik und Strassenkunst vom 10. Januar 2012)
 
 100
 
@@ -217,7 +316,7 @@ von allgemein zugänglichen Orten (§ 7 Abs. 1 lit. a ÜStG)
 
 100
 
-In Kraft seit 1. 7. 2020.
+Fassung vom 24. August 2021, in Kraft seit 1. September 2021 (KB 28.08.2021)
 
 1
 
@@ -242,6 +341,19 @@ Fr.
 150
 
 05. 1. Verrichten der Notdurft (§ 8 Abs. 1 ÜStG)
+
+50
+
+2. Betteln (§ 9 Abs. 2 ÜStG) 2)
+
+50
+
+3. Betteln in aufdringlicher oder aggressiver Art und Weise (§ 9 Abs. 2 lit. a) 3)
+
+100
+
+4. Betteln an neuralgischen und besonders sensiblen Örtlichkeiten (§ 9 Abs. 2
+lit. b-g) 4)
 
 50
 
@@ -272,8 +384,9 @@ Tatbestand
 
 Fr.
 
-08. 1. Missachten der Vorschriften über die Beseitigung von Hundekot (§ 21 Abs. 1
-Hundegesetz und § 3 Abs. 1 Hundeverordnung vom 10. Juli 2007)
+08. 1. Missachten der Vorschriften über die Beseitigung von Hundekot
+(§ 21 Abs. 1 Hundegesetz und § 3 Abs. 1 Hundeverordnung vom 10. Juli
+2007)
 
 100
 
@@ -294,7 +407,8 @@ Brunnen (§ 21 Abs. 1 Hundegesetz und § 4 Abs. 2 Hundeverordnung vom
 50
 
 5. Missachten der vorgeschriebenen Hundeführung an der kurzen Leine
-(§ 21 Abs. 1 Hundegesetz und § 4 Abs. 4 Hundeverordnung vom 10. Juli 2007)
+(§ 21 Abs. 1 Hundegesetz und § 4 Abs. 4 Hundeverordnung vom 10.
+Juli 2007)
 
 50
 
@@ -302,6 +416,21 @@ Brunnen (§ 21 Abs. 1 Hundegesetz und § 4 Abs. 2 Hundeverordnung vom
 § 6 Abs. 5 Hundeverordnung vom 10. Juli 2007)
 
 50
+
+2) Fassung vom 24. August 2021, in Kraft seit 1. September 2021 (KB 28.08.2021)
+3)
+4)
+
+Fassung vom 24. August 2021, in Kraft seit 1. September 2021 (KB 28.08.2021)
+Fassung vom 24. August 2021, in Kraft seit 1. September 2021 (KB 28.08.2021)
+
+2
+
+Kantonale Ordnungsbussenverordnung
+
+Anhang
+
+257.115
 
 Gesetz betreffend die Kantonspolizei des Kantons Basel-Stadt (Polizeigesetz, PolG)
 vom 13. November 1996:
@@ -315,14 +444,6 @@ Tatbestand
 Fr.
 150
 
-2
-
-Kantonale Ordnungsbussenverordnung
-
-Anhang
-
-257.115
-
 Gesetz betreffend das Erbringen von Taxidienstleistungen (Taxigesetz)
 vom 3. Juni 2015:
 Ziffer
@@ -331,19 +452,18 @@ Tatbestand
 
 Fr.
 
-10. 1. Aufstellen eines Taxis in unmittelbarer Nähe zu einem öffentlichen Standplatz
-(§ 14a Abs. 1 Taxigesetz und § 3 Abs. 1 Taxiverordnung vom 25. April 2017)
+10. 1. Aufstellen eines Taxis in unmittelbarer Nähe zu einem öffentlichen Standplatz (§ 14a Abs. 1 Taxigesetz und § 3 Abs. 1 Taxiverordnung vom 25. April 2017)
 
 50
 
-2. Aufstellen eines Taxis auf öffentlichem Standplatz, ohne dass die Taxifahrerin
-oder der Taxifahrer anwesend ist
+2. Aufstellen eines Taxis auf öffentlichem Standplatz, ohne dass die Taxifahrerin oder der Taxifahrer anwesend ist
 (§ 14a Abs. 1 Taxigesetz und § 3 Abs. 2 Taxiverordnung vom 25. April 2017)
 
 50
 
 3. Ausführen von Unterhaltsarbeiten auf öffentlichem Standplatz
-(§ 14a Abs. 1 Taxigesetz und § 3 Abs. 2 Taxiverordnung vom 25. April 2017)
+(§ 14a Abs. 1 Taxigesetz und § 3 Abs. 2 Taxiverordnung vom 25. April
+2017)
 
 50
 
@@ -377,6 +497,20 @@ abzudecken (§ 14a Abs. 1 Taxigesetz und § 9 Abs. 2 Taxiverordnung vom
 
 50
 
+3
+
+Kantonale Ordnungsbussenverordnung
+
+Ziffer
+
+Anhang
+
+257.115
+
+Tatbestand
+
+Fr.
+
 10. Verwenden eines Taxifahrzeugs ohne elektronisches Quittierungssystem
 (§ 14a Abs. 1 Taxigesetz und § 10 Abs. 4 Taxiverordnung vom 25. April 2017)
 
@@ -397,29 +531,14 @@ abzudecken (§ 14a Abs. 1 Taxigesetz und § 9 Abs. 2 Taxiverordnung vom
 
 20
 
-3
-
-Kantonale Ordnungsbussenverordnung
-
-Ziffer
-
-Anhang
-
-257.115
-
-Tatbestand
-
-Fr.
-
-14. Nichtmitführen eines Stadtplans des Kantons Basel-Stadt mit eingezeichneter
-Kantonsgrenze
+14. Nichtmitführen eines Stadtplans des Kantons Basel-Stadt mit eingezeichneter Kantonsgrenze
 (§ 14a Abs. 1 Taxigesetz und § 10 Abs. 6 Taxiverordnung vom 25. April 2017)
 
 20
 
-15. Nichtanbringen der Taxifahrbewilligung oder Foto sowie Vor- und Nachname
-der Taxifahrerin oder des Taxifahrers für die Kundschaft nicht gut sichtbar
-(§ 14a Abs. 1 Taxigesetz und § 12 Abs. 1 Taxiverordnung vom 25. April 2017)
+15. Nichtanbringen der Taxifahrbewilligung oder Foto sowie Vor- und Nachname der Taxifahrerin oder des Taxifahrers für die Kundschaft nicht gut
+sichtbar (§ 14a Abs. 1 Taxigesetz und § 12 Abs. 1 Taxiverordnung vom 25.
+April 2017)
 
 50
 
@@ -441,8 +560,7 @@ Ziffer
 
 Tatbestand
 
-11. 1. Besteigen von Trägern elektrischer Leitungen oder öffentlichen Kandelabern
-(§ 37a Abs. 1 lit. b IWB-Gesetz)
+11. 1. Besteigen von Trägern elektrischer Leitungen oder öffentlichen Kandelabern (§ 37a Abs. 1 lit. b IWB-Gesetz)
 
 Fr.
 100
@@ -452,14 +570,26 @@ Ziffer
 
 Tatbestand
 
+12. 1. Nichtaufstellen eines Abfalleimers während den Öffnungszeiten vor der
+Verkaufsstelle (§§ 20a Abs. 4 und 51a Abs. 1 lit. b USG BS)
+
 Fr.
-
-12. 1. Nichtaufstellen eines Abfalleimers während den Öffnungszeiten vor der Verkaufsstelle (§§ 20a Abs. 4 und 51a Abs. 1 lit. b USG BS)
-
 50
 
-2. Unzeitiges Bereitstellen von Abfall auf uneingefriedeten privaten Vorplätzen
-in der Nähe der Allmendgrenze, auf dem Trottoir oder am Strassenrand
+4
+
+Kantonale Ordnungsbussenverordnung
+
+Ziffer
+
+Anhang
+
+Tatbestand
+
+257.115
+Fr.
+
+2. Unzeitiges Bereitstellen von Abfall auf uneingefriedeten privaten Vorplätzen in der Nähe der Allmendgrenze, auf dem Trottoir oder am Strassenrand
 (§§ 28 Abs. 1 und 51a Abs. 1 lit. a USG BS und § 8 Abs. 1 und Abs. 2 der
 Verordnung über Abfallsammlungen in der Stadt Basel vom 11. Mai 1993)
 
@@ -471,26 +601,15 @@ Verordnung über Abfallsammlungen in der Stadt Basel vom 11. Mai 1993)
 100
 
 4. Verbotenes Beseitigen von Haushaltabfällen in Abfallbehältern auf Strassen,
-Plätzen und in öffentlichen Anlagen (§§ 28 Abs. 1 und 51a Abs. 1 lit. g USG
-BS und § 18 Abs. 1 lit. d der Verordnung über Abfallsammlungen in der Stadt
-Basel vom 11. Mai 1993)
+Plätzen und in öffentlichen Anlagen (§§ 28 Abs. 1 und 51a Abs. 1 lit. g
+USG BS und § 18 Abs. 1 lit. d der Verordnung über Abfallsammlungen in
+der Stadt Basel vom 11. Mai 1993)
 
 100
 
-4
-
-Kantonale Ordnungsbussenverordnung
-
-Ziffer
-
-Anhang
-
-Tatbestand
 5. Verbotenes Beseitigen von Haushaltabfällen, Sperrgut und Elektroschrott im
 öffentlichen Raum (§§ 28 Abs. 1 und 51a Abs. 1 lit. g USG BS)
 
-257.115
-Fr.
 200
 
 Waldgesetz Basel-Stadt (WaG BS) vom 16. Februar 2000:
@@ -536,17 +655,24 @@ Basel-Stadt und § 12 Abs. 1 Fischereiverordnung vom 8. Februar 2011)
 
 50
 
+5
+
+Kantonale Ordnungsbussenverordnung
+
+Anhang
+
+257.115
+
 Verordnung über den Strassenverkehr (Strassenverkehrsverordnung, StVO)
 vom 17. Mai 2011:
 Ziffer
 
 Tatbestand
 
-15. 1. Aufstellen von mobilen Einrichtungen zur Signalisation und Abschrankungen
-im Bereich öffentlicher Strassen ohne Anschrift der Eigentümerin oder des
-Eigentümers (§§ 7 Abs. 3 und 25 Abs. 1 StVO)
-
 Fr.
+
+15. 1. Aufstellen von mobilen Einrichtungen zur Signalisation und Abschrankungen im Bereich öffentlicher Strassen ohne Anschrift der Eigentümerin oder
+des Eigentümers (§§ 7 Abs. 3 und 25 Abs. 1 StVO)
 
 100
 
@@ -564,20 +690,9 @@ Anhängern aller Art über Nacht auf der Allmend ausserhalb von dafür besonders
 
 100
 
-5
-
-Kantonale Ordnungsbussenverordnung
-
-Ziffer
-
-Tatbestand
 5. Reparieren von Fahrzeugen auf Allmend ohne Notfallsituation
 (§§ 11 Abs. 2 und 25 Abs. 1 StVO)
 
-Anhang
-
-257.115
-Fr.
 100
 
 6
