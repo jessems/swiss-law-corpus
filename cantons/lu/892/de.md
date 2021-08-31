@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "892"
 title: "Sozialhilfegesetz"
 lang: "de"
-version: "2020-03-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/892/versions/3552/show_as_json"
+version: "2021-09-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/892/versions/3800/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10961"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Sozialhilfegesetz
 
 (SHG)
 
-vom 16.03.2015 (Stand 01.03.2020)
+vom 16.03.2015 (Stand 01.09.2021)
 
 Der Kantonsrat des Kantons Luzern,
 
@@ -432,7 +432,7 @@ beschliesst:
 
 <sup>1</sup> Die Einwohnergemeinde prüft das Gesuch um Bevorschussung auf Vollständigkeit. Sie kontrolliert und ergänzt die Personalien und trägt die zur Berechnung des Anspruchs notwendigen Steuerdaten ein. Zu diesem Zweck kann sie die erforderlichen Daten des Elternteils, in dessen Haushalt das minderjährige Kind lebt, oder die erforderlichen Daten des volljährigen Kindes von der kantonalen Einwohnerplattform gemäss § 9 des Registergesetzes vom 25. Mai 2009[^13] und von der Steuerdatenbank gemäss § 135 des Steuergesetzes vom 22. November 1999[^14] beschaffen, sofern die betroffene Person schriftlich in die Datenbeschaffung einwilligt.
 
-<sup>2</sup> Zugriff auf die Einwohnerplattform und die Steuerdatenbank erhalten nur diejenigen Einwohnergemeinden, welche die Beschränkung der Zugriffsrechte in technischer, organisatorischer, personeller und administrativer Hinsicht gemäss § 7 des Gesetzes über den Schutz von Personendaten vom 2. Juli 1990[^15] gewährleisten.
+<sup>2</sup> Zugriff auf die Einwohnerplattform und die Steuerdatenbank erhalten nur diejenigen Einwohnergemeinden, welche die Beschränkung der Zugriffsrechte in technischer, organisatorischer, personeller und administrativer Hinsicht gemäss § 6 Absatz 1<sup>bis</sup> des Kantonalen Datenschutzgesetzes vom 2. Juli 1990[^15] gewährleisten. \*
 
 # 8 Sozialhilfe für Personen aus dem Asylbereich
 
@@ -541,6 +541,7 @@ K 2015 867 | G 2015 253
 | § 46 Abs. 5 | 02.12.2019 | 01.03.2020 | eingefügt | G 2020-008 |
 | § 46a | 02.12.2019 | 01.03.2020 | eingefügt | G 2020-008 |
 | § 52a | 02.12.2019 | 01.03.2020 | eingefügt | G 2020-008 |
+| § 52a Abs. 2 | 10.05.2021 | 01.09.2021 | geändert | G 2021-054 |
 | § 62a | 02.12.2019 | 01.03.2020 | eingefügt | G 2020-008 |
 
 # Änderungstabelle - nach Beschlussdatum
@@ -556,6 +557,7 @@ K 2015 867 | G 2015 253
 | 02.12.2019 | 01.03.2020 | § 46a | eingefügt | G 2020-008 |
 | 02.12.2019 | 01.03.2020 | § 52a | eingefügt | G 2020-008 |
 | 02.12.2019 | 01.03.2020 | § 62a | eingefügt | G 2020-008 |
+| 10.05.2021 | 01.09.2021 | § 52a Abs. 2 | geändert | G 2021-054 |
 
 [^1]: KR 2015 202
 [^2]: SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
