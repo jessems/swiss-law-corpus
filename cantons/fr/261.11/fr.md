@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "261.11"
 title: "Reglement zur Ausführung des Gesetzes vom 20. September 1967 über das Notariat"
 lang: "fr"
-version: "2016-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/261.11/versions/5146/show_as_json"
+version: "2021-09-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/261.11/versions/6878/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6152"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement d'exécution de la loi du 20 septembre 1967 sur le notariat
 
 (RN)
 
-du 07.10.1986 (version entrée en vigueur le 01.07.2016)
+du 07.10.1986 (version entrée en vigueur le 01.09.2021)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -36,7 +36,7 @@ Arrête:
 <sup>1</sup> Le candidat qui requiert l'octroi d'une patente de notaire doit produire à la Commission du notariat (ci-après: la Commission) les pièces suivantes:
 
 - a) une attestation selon laquelle il a l'exercice des droits civils;
-- b) un certificat de mœurs;
+- b) …
 - c) un extrait du casier judiciaire;
 - d) un extrait des registres de l'office des poursuites et de l'Office cantonal des faillites;
 - e) une attestation de domicile.
@@ -303,6 +303,7 @@ BL/AGS 1986 f 281 / d 288
 | 28.06.2016 | Art. 23 | modifié | 01.07.2016 | 2016_091 |
 | 28.06.2016 | Art. 24 | modifié | 01.07.2016 | 2016_091 |
 | 28.06.2016 | Art. 28 | modifié | 01.07.2016 | 2016_091 |
+| 15.06.2021 | Art. 1 al. 1, b) | abrogé | 01.09.2021 | 2021_082 |
 
 # Tableau des modifications – Par article
 
@@ -311,6 +312,7 @@ BL/AGS 1986 f 281 / d 288
 | Acte | acte de base | 07.10.1986 | 01.11.1986 | BL/AGS 1986 f 281 / d 288 |
 | Art. 1 | modifié | 03.12.2002 | 01.01.2003 | 2002_132 |
 | Art. 1 | modifié | 28.06.2016 | 01.07.2016 | 2016_091 |
+| Art. 1 al. 1, b) | abrogé | 15.06.2021 | 01.09.2021 | 2021_082 |
 | Art. 3 | modifié | 03.12.2002 | 01.01.2003 | 2002_132 |
 | Art. 3 | modifié | 28.06.2016 | 01.07.2016 | 2016_091 |
 | Art. 5 | modifié | 03.12.2002 | 01.01.2003 | 2002_132 |
