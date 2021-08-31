@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "633.0"
 title: "Loi instituant un impôt sur les successions et sur les donations entre vifs"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/58801/fr"
+version: "2021-09-01"
+source: "https://www.lexfind.ch/tolv/226152/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11114"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ instituant un impôt sur les successions et sur les
 donations entre vifs (LSucc)
 
 Etat au
-er
-1 janvier 2018
+1er septembre 2021
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat et de la commission fiscalité, du 15 janvier
@@ -63,8 +62,8 @@ domiciliée à l'étranger s'ouvre dans le canton de Neuchâtel, dans la mesure 
 elle n'est pas imposée au lieu du domicile du défunt.
 3
 
-Demeurent réservées, dans les relations intercantonales et internationales,
-les dispositions du droit fédéral et des conventions internationales.
+Demeurent réservées, dans les relations intercantonales et internationales, les
+dispositions du droit fédéral et des conventions internationales.
 
 CHAPITRE 2
 Objet de l'impôt
@@ -79,17 +78,15 @@ libéralités) sont soumis à l'impôt sur les successions.
 2
 
 Les dévolutions imposables comprennent notamment celles qui sont faites en
-application de la loi ou d'une disposition pour cause de mort, en particulier
-d'une institution d'héritier, d'un legs, d'un pacte successoral, d'une donation ou
-o
-
-FO 2002 N 78
+application de la loi ou d'une disposition pour cause de mort, en particulier d'une
+institution d'héritier, d'un legs, d'un pacte successoral, d'une donation ou de la
+FO 2002 No 78
 
 1
 
 633.0
-de la création d'une fondation pour cause de mort, d'une substitution
-fidéicommissaire et d'une déclaration judiciaire d'absence.
+création d'une fondation pour cause de mort, d'une substitution fidéicommissaire
+et d'une déclaration judiciaire d'absence.
 3
 
 Les prestations d'assurances susceptibles de rachat qui deviennent exigibles
@@ -106,8 +103,8 @@ b) substitution
 fidéicommissaire
 
 Art. 6 1En cas de substitution fidéicommissaire (art. 488 ss CCS)1), l'impôt est
-payable par l'héritier grevé au même titre que s'il n'y avait pas eu de réserve
-de substitution.
+payable par l'héritier grevé au même titre que s'il n'y avait pas eu de réserve de
+substitution.
 2
 
 Au moment où les biens passent de l'héritier grevé à l'héritier appelé, il est
@@ -129,13 +126,13 @@ donations.
 2
 
 Les libéralités imposables comprennent notamment les avancements d'hoirie
-imputables sur la future succession, les donations entre vifs à des héritiers ou
-à des personnes non héritières, l'affectation de biens à la création d'une
-fondation ou à une fondation existante.
+imputables sur la future succession, les donations entre vifs à des héritiers ou à
+des personnes non héritières, l'affectation de biens à la création d'une fondation
+ou à une fondation existante.
 3
 
-Les prestations d'assurances susceptibles de rachat qui sont échues du
-vivant du donateur sont soumises à l'impôt sur les donations.
+Les prestations d'assurances susceptibles de rachat qui sont échues du vivant
+du donateur sont soumises à l'impôt sur les donations.
 4
 
 Toutes remises de dettes faites à titre de donation, ainsi que toutes
@@ -154,8 +151,8 @@ Seuls sont exonérés des impôts, pour les biens qui leur sont dévolus:
 
 a) le conjoint et le partenaire enregistré au sens de la loi fédérale sur le
 partenariat;
-b) le partenaire enregistré au sens de la loi cantonale sur le partenariat, dès
-que le partenariat a duré au moins deux ans;
+b) le partenaire enregistré au sens de la loi cantonale sur le partenariat, dès que
+le partenariat a duré au moins deux ans;
 c) le bénéficiaire de dispositions entre vifs, jusqu'à concurrence de 10.000
 francs par année civile, sous réserve de l'article 16 de la présente loi;
 
@@ -165,8 +162,7 @@ francs par année civile, sous réserve de l'article 16 de la présente loi;
 2
 
 RS 210
-er
-Teneur selon L du 27 janvier 2004 (FO 2004 N° 10) avec effet au 1 juillet 2004 et L du 31
+Teneur selon L du 27 janvier 2004 (FO 2004 N° 10) avec effet au 1 er juillet 2004 et L du 31
 octobre 2006 (FO 2006 N° 85)
 
 633.0
@@ -175,8 +171,8 @@ enfants et leurs descendants ou les parents, jusqu'à concurrence de 10.000
 francs.
 2
 
-L'exonération prévue aux lettres c et d n'est pas effectuée lorsque la
-disposition en faveur du bénéficiaire excède le montant de 10.000 francs.
+L'exonération prévue aux lettres c et d n'est pas effectuée lorsque la disposition
+en faveur du bénéficiaire excède le montant de 10.000 francs.
 2. Personnes
 morales
 
@@ -235,8 +231,8 @@ des biens de ce dernier (art. 546 CCS);
 3
 
 633.0
-f) au moment où la condition se réalise, lorsque la dévolution est soumise à
-une condition suspensive.
+f) au moment où la condition se réalise, lorsque la dévolution est soumise à une
+condition suspensive.
 
 CHAPITRE 6
 Assiette de l'impôt
@@ -246,43 +242,41 @@ Art. 13 1Les biens soumis à l'impôt sont estimés à leur valeur vénale au
 moment défini à l'article 12, sous réserve des dispositions suivantes:
 a) les immeubles et droits immobiliers sont comptés à la valeur de l'estimation
 cadastrale;
-b) les actions, obligations et titres de portefeuille sont estimés au cours du
-jour;
+b) les actions, obligations et titres de portefeuille sont estimés au cours du jour;
 c) les actions, parts sociales des sociétés coopératives et autres droits de
 participation non cotés en bourse sont évalués en fonction de la valeur de
 rendement de l'entreprise et de sa valeur intrinsèque;
-d) les autres créances, y compris celles que le défunt possédait contre
-l'héritier, le donataire ou le légataire sont comptées au pair, à moins que,
-par suite de la solvabilité notoirement douteuse ou de l'insolvabilité
-complète du débiteur, il n'y ait lieu de les considérer comme partiellement
-ou totalement perdues. Dans ce cas, leur évaluation subit une réduction
-proportionnelle;
+d) les autres créances, y compris celles que le défunt possédait contre l'héritier,
+le donataire ou le légataire sont comptées au pair, à moins que, par suite de
+la solvabilité notoirement douteuse ou de l'insolvabilité complète du débiteur,
+il n'y ait lieu de les considérer comme partiellement ou totalement perdues.
+Dans ce cas, leur évaluation subit une réduction proportionnelle;
 e) les biens immatériels et la fortune mobilière qui font partie de la fortune
 commerciale du contribuable sont estimés à la valeur comptable
 déterminante pour l'impôt sur le revenu;
 f) les intérêts de toutes créances, les rentes, les baux à ferme ou à loyer, ainsi
 que les fruits civils produits par les biens dont le défunt était usufruitier, sont
 calculés jusqu'au jour du décès et portés à l'inventaire;
-g) les prestations découlant de contrats d'assurance sont estimées à leur
-valeur de rachat ou à la somme d'assurance versée.
+g) les prestations découlant de contrats d'assurance sont estimées à leur valeur
+de rachat ou à la somme d'assurance versée.
 2
 
 Le mobilier de ménage et les objets personnels d'usage courant ne sont pas
-soumis à l'impôt, à l'exception des objets d'art, des bijoux, des collections et
-des véhicules de tous genres.
+soumis à l'impôt, à l'exception des objets d'art, des bijoux, des collections et des
+véhicules de tous genres.
+Toutes sommes capitales ou rentes exigibles en vertu d'un contrat d'assurance
+de personnes conclu par le défunt ou constitué sur la tête du défunt, et dont ce
+dernier devait faire le service des primes, sont considérées comme faisant partie
+de l'actif de la succession, alors même que le bénéficiaire indiqué dans la police
+est un tiers.
 3
-
-Toutes sommes capitales ou rentes exigibles en vertu d'un contrat
-d'assurance de personnes conclu par le défunt ou constitué sur la tête du
-défunt, et dont ce dernier devait faire le service des primes, sont considérées
-comme faisant partie de l'actif de la succession, alors même que le bénéficiaire
-indiqué dans la police est un tiers.
-4
 
 Si le bénéficiaire de la police reçoit à titre gratuit le montant de l'assurance, il
 est considéré comme légataire dès ce moment. Si, au contraire, la somme
 assurée est versée au bénéficiaire en extinction d'une dette du défunt, cette
 somme est comprise dans le passif de la succession.
+4
+
 Passif
 
 Art. 14
@@ -295,22 +289,21 @@ a) les dettes du défunt et les dettes mises à la charge du bénéficiaire d'un
 libéralité entre vifs;
 b) une somme de 7500 francs à titre de frais funéraires et d'autres frais
 consécutifs au décès.
-
-4
-
-633.0
 2
 
 L'héritier ou le légataire qui prétend à une déduction de dettes doit en fournir
 un état détaillé et se mettre en mesure de le justifier. Lorsque la dette porte
 intérêt, cet intérêt est calculé jusqu'au jour du décès et ajouté au capital.
+4
+
+633.0
 Caution
 
 Art. 15 Les engagements pris par le défunt, pour le compte de tiers, à titre de
-caution simple ou solidaire, les hypothèques consenties et les gages
-constitués sur des biens de la succession en garantie de dettes dues par des
-tiers, ne sont pas considérés comme constituant un passif et ne donnent lieu,
-par conséquent, à aucune déduction.
+caution simple ou solidaire, les hypothèques consenties et les gages constitués
+sur des biens de la succession en garantie de dettes dues par des tiers, ne sont
+pas considérés comme constituant un passif et ne donnent lieu, par conséquent,
+à aucune déduction.
 
 Donations
 
@@ -321,21 +314,22 @@ effectuées dans les cinq années précédant l'ouverture de la succession.
 
 Usufruit
 
-Art. 17 1Lorsque le testateur ou le donateur a disposé de l'usufruit de ses
-biens ou de certains de ceux-ci en faveur d'une personne en laissant la nuepropriété de ces mêmes biens à une autre personne, chacun des bénéficiaires
-doit l'impôt sur la valeur nette actuelle de la libéralité dont il est l'objet, valeur
-calculée conformément aux tables de probabilités de vie généralement admise
-en Suisse, en matière d'assurance.
+Art. 17 1Lorsque le testateur ou le donateur a disposé de l'usufruit de ses biens
+ou de certains de ceux-ci en faveur d'une personne en laissant la nue-propriété
+de ces mêmes biens à une autre personne, chacun des bénéficiaires doit l'impôt
+sur la valeur nette actuelle de la libéralité dont il est l'objet, valeur calculée
+conformément aux tables de probabilités de vie généralement admise en
+Suisse, en matière d'assurance.
 2
 
 La disposition qui précède est également applicable, par analogie, en cas de
 legs ou de donation d'une rente viagère, ou d'un droit d'usage ou d'habitation.
 Nue-propriété
 
-Art. 18 En cas de transmission par succession, donation ou legs de biens
-dont le défunt ou le donateur ne possédait lui-même que la nue-propriété,
-l'impôt est dû par l'héritier, donataire ou légataire sur la valeur nette actuelle
-des biens dont il s'agit, calculée conformément à l'article 17.
+Art. 18 En cas de transmission par succession, donation ou legs de biens dont
+le défunt ou le donateur ne possédait lui-même que la nue-propriété, l'impôt est
+dû par l'héritier, donataire ou légataire sur la valeur nette actuelle des biens dont
+il s'agit, calculée conformément à l'article 17.
 
 Répartition
 a) immeubles
@@ -343,9 +337,9 @@ situés dans le
 canton
 
 Art. 19 Lorsque la succession d'une personne qui, au moment de son décès,
-était domiciliée hors du canton, comprend des immeubles situés dans le
-canton, l'impôt est perçu sur la valeur de ces immeubles, déduction faite d'une
-part proportionnelle des dettes de la succession.
+était domiciliée hors du canton, comprend des immeubles situés dans le canton,
+l'impôt est perçu sur la valeur de ces immeubles, déduction faite d'une part
+proportionnelle des dettes de la succession.
 
 b) immeubles
 situés hors du
@@ -353,32 +347,31 @@ canton
 
 Art. 20 Si une succession soumise à la perception de l'impôt comprend des
 immeubles situés hors du canton, ces immeubles ne sont pas soumis à l'impôt,
-mais ils contribuent au paiement des dettes de la succession, dans la
-proportion de leur valeur.
+mais ils contribuent au paiement des dettes de la succession, dans la proportion
+de leur valeur.
 
 CHAPITRE 7
 Calcul de l'impôt
 Degré de parenté
 
 Art. 21 Le taux de l'impôt est fixé en fonction des degrés de parenté, selon le
-système des parentèles défini par le code civil suisse (art. 457, 458 et 459
-CCS).
+système des parentèles défini par le code civil suisse (art. 457, 458 et 459 CCS).
 
 Déductions
 
-Art. 22 1Pour le calcul de l'impôt, une somme de 50.000 francs est déduite
-sur chaque part héritée, pour les enfants et les parents.
-2
-
+Art. 22 1Pour le calcul de l'impôt, une somme de 50.000 francs est déduite sur
+chaque part héritée, pour les enfants et les parents.
 En cas de prédécès d'un enfant, la déduction de 50.000 francs est accordée,
 par souche, à ses descendants.
+2
+
+Taux
+
 5
 
 633.0
-Taux
-
-Art. 233) 1L'impôt dû à l'Etat est calculé sur la part dévolue, selon les degrés
-de parenté, d'après le barème suivant:
+Art. 233) 1L'impôt dû à l'Etat est calculé sur la part dévolue, selon les degrés de
+parenté, d'après le barème suivant:
 a) pour les héritiers de la 1re parentèle, les pères et mères et les
 grands-parents .........................................................................
 
@@ -402,7 +395,7 @@ descendants des petits-neveux et petites-nièces .................
 
 c) pour les autres héritiers de la 3e parentèle:
 – oncles et tantes ....................................................................
-– cousins et cousines ..............................................................
+– cousins et cousines .............................................................
 – descendants des cousins et cousines ..................................
 
 20%
@@ -417,20 +410,20 @@ e) pour les alliés de la 2e parentèle ........................................
 
 31%
 
-2
-
 Lorsque le bénéficiaire est le partenaire d’un couple non marié ou non lié par
 un partenariat enregistré fédéral ou cantonal, qui vivait ou vit en ménage
 commun depuis au moins cinq ans avec le défunt ou le donateur, l’impôt dû à
 l’Etat est de 20%.
+2
+
 3
 
 Pour les autres bénéficiaires sans degré de parenté avec le défunt ou le
 donateur, l'impôt dû à l'Etat est de 45%.
+Dans tous les cas, lorsqu'un inventaire doit être établi, l’impôt est de 100 francs
+au minimum.
 4
 
-Dans tous les cas, lorsqu'un inventaire doit être établi, l’impôt est de 100
-francs au minimum.
 Règles de calcul
 
 Art. 24 1Si le bénéficiaire n'est imposable dans le canton que sur une partie
@@ -438,13 +431,13 @@ des biens dévolus, l'impôt est calculé au taux correspondant au total de ces
 biens.
 2
 
-Si le paiement de l'impôt est mis par le défunt à la charge de la succession,
-ou si le donateur prend à sa charge le paiement de l'impôt, les dévolutions et
+Si le paiement de l'impôt est mis par le défunt à la charge de la succession, ou
+si le donateur prend à sa charge le paiement de l'impôt, les dévolutions et
 libéralités concernées sont majorées du montant de l'impôt correspondant.
 Donations
 
-Art. 25 Lors de l'ouverture de la succession du donateur, l'impôt déjà payé
-est déduit de l'impôt total dû jusqu'à concurrence de l'impôt déterminé selon la
+Art. 25 Lors de l'ouverture de la succession du donateur, l'impôt déjà payé est
+déduit de l'impôt total dû jusqu'à concurrence de l'impôt déterminé selon la
 présente loi pour les biens remis aux héritiers par le donateur.
 
 Répudiation
@@ -452,13 +445,12 @@ Répudiation
 Art. 26 1Lorsque, lors de l'ouverture d'une succession, un héritier ou un
 légataire répudie la succession ou le legs, cette répudiation ne peut avoir en
 aucun cas pour effet de réduire le taux de l'impôt applicable.
-2
-
 En conséquence, dans les cas prévus aux articles 572, 574, 575, 577 et 578
 CCS, l'impôt doit être calculé au taux applicable à l'héritier en degré inférieur
-bénéficiant de la renonciation. Cet impôt est fixé au contraire au taux
-applicable au renonçant, lorsque celui qui arrive en son lieu et place est plus
-rapproché en degré.
+bénéficiant de la renonciation. Cet impôt est fixé au contraire au taux applicable
+au renonçant, lorsque celui qui arrive en son lieu et place est plus rapproché en
+degré.
+2
 
 3)
 
@@ -474,10 +466,10 @@ a) Communication des
 officiers d'état
 civil
 
-Art. 274) 1Les officiers d'état civil ont l'obligation d'aviser le président du
-tribunal d’instance et le département désigné par le Conseil d'Etat de tous les
-décès survenus dans leur arrondissement, ainsi que des décès survenus hors
-du canton de personnes domiciliées dans leur arrondissement. Ces avis sont
+Art. 274) 1Les officiers d'état civil ont l'obligation d'aviser le président du tribunal
+d’instance et le département désigné par le Conseil d'Etat de tous les décès
+survenus dans leur arrondissement, ainsi que des décès survenus hors du
+canton de personnes domiciliées dans leur arrondissement. Ces avis sont
 envoyés immédiatement après l'inscription du décès.
 2
 
@@ -487,8 +479,7 @@ b) Publication
 
 Art. 28 A réception de ces avis, le département désigné par le Conseil d'Etat
 annonce l'ouverture de la succession par une publication dans la Feuille
-officielle. Cette publication est faite dans la forme prescrite par le Conseil
-d'Etat.
+officielle. Cette publication est faite dans la forme prescrite par le Conseil d'Etat.
 
 c) Obligation de
 collaborer
@@ -522,10 +513,10 @@ renseigner et
 de délivrer des
 attestations
 
-Art. 30 1Les tiers qui avaient la garde ou l'administration de biens du défunt
-ou contre lesquels le défunt avait des droits ou des prétentions appréciables
-en argent sont tenus de donner à l'héritier qui en fait la demande, à l'intention
-de l'autorité fiscale, tous les renseignements écrits s'y rapportant.
+Art. 30 1Les tiers qui avaient la garde ou l'administration de biens du défunt ou
+contre lesquels le défunt avait des droits ou des prétentions appréciables en
+argent sont tenus de donner à l'héritier qui en fait la demande, à l'intention de
+l'autorité fiscale, tous les renseignements écrits s'y rapportant.
 2
 
 Si des motifs sérieux s'opposent à ce que le tiers remplisse l'obligation de
@@ -539,18 +530,15 @@ Art. 31 Dès qu'il reçoit une réquisition de mutation immobilière résultant 
 dévolution à des héritiers hors du canton, ou de la délivrance d'un legs, le
 conservateur du registre foncier doit en informer l'autorité fiscale.
 
+f) Inventaire
+juridique
 4)
 
-er
-
-Teneur selon L du 21 février 2017 (FO 2017 N° 16) avec effet au 1 janvier 2018
+Teneur selon L du 21 février 2017 (FO 2017 N° 16) avec effet au 1er janvier 2018
 
 7
 
 633.0
-f) Inventaire
-juridique
-
 Art. 32 1Lors d'un décès, l'autorité fiscale établit un inventaire juridique de la
 fortune nette du défunt, au jour du décès, ou, s'il s'agit d'un absent, au jour du
 jugement de déclaration d'absence.
@@ -568,8 +556,8 @@ L'inventaire sert de base au calcul de l'impôt de succession.
 
 5
 
-Aucun inventaire n'est établi, lorsque les circonstances permettent de
-présumer que le défunt n'a pas laissé de fortune.
+Aucun inventaire n'est établi, lorsque les circonstances permettent de présumer
+que le défunt n'a pas laissé de fortune.
 g) Délai
 
 Art. 33 1Sans préjudice des mesures conservatoires qui peuvent être prises
@@ -578,8 +566,8 @@ l'inventaire juridique de toute succession doit être dressé en principe dans l
 deux mois à compter du décès par l'autorité fiscale.
 2
 
-Si en vue de l'évaluation il est procédé à une expertise, le délai en question
-est prolongé en cas de besoin et les frais de l'expertise sont à la charge des
+Si en vue de l'évaluation il est procédé à une expertise, le délai en question est
+prolongé en cas de besoin et les frais de l'expertise sont à la charge des
 bénéficiaires.
 h) Expertise
 
@@ -588,8 +576,9 @@ fixer la valeur vénale des biens inventoriés. Elle est tenue de la faire lorsq
 l'héritier le demande.
 2
 
-L'autorité fiscale et l'héritier ont aussi le droit de demander une contreexpertise, à laquelle il est procédé par deux ou trois nouveaux experts
-nommés sans frais et sans présentation par le président du Tribunal du district.
+L'autorité fiscale et l'héritier ont aussi le droit de demander une contre-expertise,
+à laquelle il est procédé par deux ou trois nouveaux experts nommés sans frais
+et sans présentation par le président du Tribunal du district.
 3
 
 Les premiers experts ne participent pas à cette seconde expertise, mais le
@@ -616,10 +605,10 @@ Donations
 
 Art. 36 1Le donateur et le bénéficiaire d'une donation mobilière imposable
 doivent déposer dans les trente jours une déclaration donnant tous les
-renseignements sur la donation, sa valeur, ainsi que l'éventuel degré de
-parenté entre donateur et donataire. Cette disposition est également applicable
-en cas de renonciation contractuelle à titre onéreux au sens de l'article 7 de la
-présente loi.
+renseignements sur la donation, sa valeur, ainsi que l'éventuel degré de parenté
+entre donateur et donataire. Cette disposition est également applicable en cas
+de renonciation contractuelle à titre onéreux au sens de l'article 7 de la présente
+loi.
 2
 
 En cas de donation d'un immeuble sis dans le canton, le notaire instrumentant
@@ -660,8 +649,7 @@ CHAPITRE 9
 Perception
 Échéance
 
-Art. 41 L'impôt est échu au moment de la notification de la décision de
-taxation.
+Art. 41 L'impôt est échu au moment de la notification de la décision de taxation.
 
 Solidarité
 
@@ -708,10 +696,10 @@ successoraux
 dans la procédure
 d'inventaire
 
-Art. 476) 1Celui qui dissimule ou distrait des biens successoraux dont il est
-tenu d'annoncer l'existence dans la procédure d'inventaire, dans le dessein de
-les soustraire à l'inventaire, celui qui incite à un tel acte, y prête assistance ou
-le favorise, sera puni d'une amende.
+Art. 476) 1Celui qui dissimule ou distrait des biens successoraux dont il est tenu
+d'annoncer l'existence dans la procédure d'inventaire, dans le dessein de les
+soustraire à l'inventaire, celui qui incite à un tel acte, y prête assistance ou le
+favorise, sera puni d'une amende.
 2
 
 L'amende est de 10.000 francs au plus; elle est de 50.000 francs au plus dans
@@ -733,8 +721,8 @@ distraction de biens successoraux dans la procédure d’inventaire et pour les
 autres infractions commises dans le cadre de la procédure d’inventaire
 (dénonciation spontanée non punissable), à condition:
 a) qu’aucune autorité fiscale n’ait connaissance de l’infraction;
-b) que la personne concernée collabore sans réserve avec l’administration
-pour corriger l’inventaire.
+b) que la personne concernée collabore sans réserve avec l’administration pour
+corriger l’inventaire.
 Renvoi
 
 Art. 48 Pour le surplus, les dispositions de la loi sur les contributions directes,
@@ -747,12 +735,11 @@ Dispositions
 transitoires
 1. Droit applicable
 
-Art. 49 1La loi concernant la perception d'un droit sur les successions et sur
-les donations entre vifs, du 21 mai 19127), et la loi concernant l'application de
-l'article 551 du code civil suisse et la perception d'un émolument en cas de
-dévolution d'hérédité, du 10 novembre 19208), sont applicables aux faits
-générateurs de l'impôt qui se sont déroulés avant l'entrée en vigueur de la
-présente loi.
+Art. 49 1La loi concernant la perception d'un droit sur les successions et sur les
+donations entre vifs, du 21 mai 19127), et la loi concernant l'application de l'article
+551 du code civil suisse et la perception d'un émolument en cas de dévolution
+d'hérédité, du 10 novembre 19208), sont applicables aux faits générateurs de
+l'impôt qui se sont déroulés avant l'entrée en vigueur de la présente loi.
 2
 
 Les sanctions pénales afférentes à des infractions réalisées avant l'entrée en
@@ -771,31 +758,28 @@ présente loi aux instances encore pendantes.
 
 10
 
-er
-
-Teneur selon L du 21 février 2012 (FO 2012 N° 11) avec effet rétroactif au 1 janvier 2011
+Teneur selon L du 21 février 2012 (FO 2012 N° 11) avec effet rétroactif au 1 er janvier 2011
 RLN I 288
 RLN I 398
 
 633.0
-Art. 51 1Les possibilités de recours et leur régime se déterminent en fonction
+Art. 519) 1Les possibilités de recours et leur régime se déterminent en fonction
 des règles applicables à l'échéance du délai de recours calculé à partir de la
 notification de la décision attaquable.
 2
 
-Les recours pendants devant le Département des finances et des affaires
-sociales au moment de l'entrée en vigueur de la présente loi sont transmis
-d'office, en l'état et sans délai, à l'autorité fiscale afin qu'elle rende une
-décision sur réclamation.
+Les recours pendants devant le Département des finances et de la santé au
+moment de l'entrée en vigueur de la présente loi sont transmis d'office, en l'état
+et sans délai, à l'autorité fiscale afin qu'elle rende une décision sur réclamation.
 Abrogation du
 droit en vigueur
 
 Art. 52 Sont abrogées:
 a) la loi concernant la perception d'un droit sur les successions et sur les
-donations entre vifs, du 21 mai 19129);
+donations entre vifs, du 21 mai 191210);
 b) la loi concernant l'application de l'article 551 du code civil suisse et la
-perception d'un émolument en cas de dévolution d'hérédité, du 10
-novembre 192010).
+perception d'un émolument en cas de dévolution d'hérédité, du 10 novembre
+192011).
 
 Entrée en vigueur
 et exécution
@@ -816,11 +800,12 @@ Le Conseil d'Etat pourvoit, s'il y a lieu, à sa promulgation et à son exécuti
 
 Loi promulguée par le Conseil d'Etat le 2 décembre 2002.
 
-9)
-10)
+9) La désignation du département a été adaptée en application de l'article 40a de la L portant
 
-RLN I 288
-RLN I 398
+modification de la L sur l'organisation du Conseil d'État et de l'administration cantonale, du 29
+juin 2021 (FO 2021 N° 27), avec effet au 1er septembre 2021
+10) RLN I 288
+11) RLN I 398
 
 11
 
@@ -834,7 +819,7 @@ Articles
 CHAPITRE 1
 
 Introduction
-Objet de la loi ....................................................
+Objet de la loi ...................................................
 Mesures de réciprocité .....................................
 Champ d'application .........................................
 
@@ -907,7 +892,7 @@ Passif ...............................................................
 Caution .............................................................
 Donations .........................................................
 Usufruit .............................................................
-Nue-propriété ....................................................
+Nue-propriété ...................................................
 Répartition
 a) immeubles situés dans le canton .................
 b) immeubles situés hors du canton .................
@@ -937,10 +922,10 @@ c) Obligation de collaborer ...............................
 
 633.0
 d) Obligation de renseigner et de délivrer des
-attestations ...................................................
-e) Communication des registres fonciers ..........
+attestations ..................................................
+e) Communication des registres fonciers .........
 f) Inventaire juridique .......................................
-g) Délai .............................................................
+g) Délai ............................................................
 h) Expertise ......................................................
 i) Mesures conservatoires ...............................
 Donations .........................................................
