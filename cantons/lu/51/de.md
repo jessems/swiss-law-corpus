@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "51"
 title: "Gesetz über das öffentlich-rechtliche Arbeitsverhältnis"
 lang: "de"
-version: "2020-08-01"
-source: "https://www.lexfind.ch/tolv/189603/de"
+version: "2021-09-01"
+source: "https://www.lexfind.ch/tolv/236997/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10011"
 format: "pdf"
 ---
@@ -13,10 +13,10 @@ Nr. 51
 Gesetz
 über das öffentlich-rechtliche Arbeitsverhältnis
 (Personalgesetz, PG)
-vom 26. Juni 2001 (Stand 1. August 2020)
+vom 26. Juni 2001 (Stand 1. September 2021)
 
 Der Grosse Rat des Kantons Luzern,
-nach Einsicht in die Botschaft des Regierungsrates vom 19. September 2000 1,
+nach Einsicht in die Botschaft des Regierungsrates vom 19. September 20001,
 beschliesst:
 
 1 Allgemeine Bestimmungen
@@ -60,7 +60,8 @@ Nr. 51
 
 4
 
-Die übrigen Gemeinwesen gemäss § 2 Unterabsatz c können die Arbeitsverhältnisse ihrer Angestellten durch rechtsetzende Erlasse selbständig regeln. Diese Regel gilt nicht
+Die übrigen Gemeinwesen gemäss § 2 Unterabsatz c können die Arbeitsverhältnisse
+ihrer Angestellten durch rechtsetzende Erlasse selbständig regeln. Diese Regel gilt nicht
 für die Lehrpersonen der Volksschulen und der Musikschulen sowie für die Fachpersonen der schulischen Dienste. Die §§ 65, 68 und 70 ff. (Rechtsschutz) sind für die
 Gemeinden und die Gemeindeverbände zwingend, soweit die öffentlich-rechtlichen
 Arbeitsverhältnisse nicht durch öffentlich-rechtlichen Vertrag geregelt werden. *
@@ -145,8 +146,7 @@ Diskriminierungen zustande kommen,
 h.
 die Beschäftigung und Eingliederung von Personen mit reduzierter Leistungsfähigkeit und geringen Arbeitsmarktchancen fördern,
 i.
-die Schaffung von Arbeitsbedingungen fördern, die den Angestellten erlauben,
-ihre Verantwortung in Familie und Gesellschaft wahrzunehmen,
+die Schaffung von Arbeitsbedingungen fördern, die den Angestellten erlauben, ihre Verantwortung in Familie und Gesellschaft wahrzunehmen,
 k.
 die Schaffung von Lehrstellen und Ausbildungsplätzen fördern.
 3
@@ -207,8 +207,8 @@ beruflichen Vorsorge sowie der Beendigung des Arbeitsverhältnisses von diesem G
 abweichen.
 3
 
-Der Regierungsrat bezeichnet die Fälle, in denen ein Vertrag zulässig ist, und regelt das
-Anstellungsverfahren.
+Der Regierungsrat bezeichnet die Fälle, in denen ein Vertrag zulässig ist, und regelt
+das Anstellungsverfahren.
 
 4.2 Dauer
 § 9
@@ -358,6 +358,7 @@ h.
 i.
 
 7
+
 Beendigung auf Gesuch bei auf Amtsdauer gewählten Angestellten,
 Tod.
 
@@ -376,8 +377,7 @@ a.
 in einem unbefristeten Arbeitsverhältnis und in einem befristeten kündbaren
 Arbeitsverhältnis vier Monate auf Ende eines Semesters,
 b.
-in einem kurzfristigen, befristeten Arbeitsverhältnis von bis zu vier Monaten 7
-Tage.
+in einem kurzfristigen, befristeten Arbeitsverhältnis von bis zu vier Monaten 7 Tage.
 3
 Im Einzelfall kann die Frist im gegenseitigen Einvernehmen gekürzt oder verlängert
 werden.
@@ -397,7 +397,8 @@ schriftliche Kündigung der oder des Angestellten.
 Kündigungsgründe
 Die zuständige Behörde kann das Arbeitsverhältnis durch Kündigung insbesondere beenden
 a.
-bei Aufhebung der Stelle oder bei Anpassung der Stelle an geänderte organisatorische oder wirtschaftliche Gegebenheiten und bei mangelnder Bereitschaft zur Verrichtung anderer angebotener sowie zumutbarer Arbeit,
+bei Aufhebung der Stelle oder bei Anpassung der Stelle an geänderte organisatorische oder wirtschaftliche Gegebenheiten und bei mangelnder Bereitschaft zur
+Verrichtung anderer angebotener sowie zumutbarer Arbeit,
 b.
 bei Verletzung gesetzlicher oder vertraglicher Pflichten und bei Mängeln in der
 Leistung oder im Verhalten, die sich trotz schriftlicher Mahnung wiederholen oder
@@ -499,7 +500,7 @@ des Ablaufs der Amtsdauer.
 Es kann auf Gesuch der Angestellten auch während der Amtsdauer mit einer Frist von
 drei Monaten auf das Ende eines Monats beendet werden. Für Angestellte, die nach den
 Bestimmungen des § 7 Absatz 1 (Ersatzrichterinnen und -richter und Fachrichterinnen
-und -richter), der §§ 8 Absatz 1, 38 und 57 des Justizgesetzes vom 10. Mai 2010 3 und
+und -richter), der §§ 8 Absatz 1, 38 und 57 des Justizgesetzes vom 10. Mai 20103 und
 nach § 38 Absatz 1 des Enteignungsgesetzes vom 29. Juni 19704 vom Kantonsrat
 gewählt sind, beträgt die Frist sechs Monate. *
 3
@@ -697,9 +698,8 @@ In Anerkennung besonderer Leistungen kann die zuständige Behörde eine Leistung
 Bei ausserordentlichem Engagement oder Erfolg kann die zuständige Behörde eine Anerkennung in Form von Naturalleistungen gewähren.
 5
 
-Der Regierungsrat regelt das Nähere. Er kann insbesondere die Voraussetzungen für die
-Gewährung der Zulagen regeln, deren Befristung vorsehen sowie die Höhe der Zulagen
-begrenzen.
+Der Regierungsrat regelt das Nähere. Er kann insbesondere die Voraussetzungen für
+die Gewährung der Zulagen regeln, deren Befristung vorsehen sowie die Höhe der Zulagen begrenzen.
 
 § 36 *
 1
@@ -749,8 +749,8 @@ dienstlichen Tätigkeit machen, gehören dem Gemeinwesen.
 
 2
 
-Die oberste Verwaltungsbehörde des Gemeinwesens spricht den Angestellten für Erfindungen von erheblicher wirtschaftlicher Bedeutung eine angemessene Vergütung zu oder
-überträgt ihnen die Erfindung zu Eigentum.
+Die oberste Verwaltungsbehörde des Gemeinwesens spricht den Angestellten für Erfindungen von erheblicher wirtschaftlicher Bedeutung eine angemessene Vergütung zu
+oder überträgt ihnen die Erfindung zu Eigentum.
 
 § 40
 
@@ -784,9 +784,8 @@ Die Angestellten erhalten nach 10, 20, 30 und 40 Dienstjahren 10 Arbeitstage bes
 
 2
 
-Der Regierungsrat regelt das Nähere, namentlich die Anrechnung von Dienstjahren und
-den Anspruch bei Teilzeitbeschäftigung. Er kann die Ausrichtung des Dienstaltersgeschenkes in Form von Geld vorsehen und den Anspruch bei tiefem Beschäftigungsgrad
-abweichend regeln.
+Der Regierungsrat regelt das Nähere, namentlich die Anrechnung von Dienstjahren
+und den Anspruch bei Teilzeitbeschäftigung. Er kann die Ausrichtung des Dienstaltersgeschenkes in Form von Geld vorsehen und den Anspruch bei tiefem Beschäftigungsgrad abweichend regeln.
 
 § 43
 1
@@ -901,14 +900,13 @@ Dauer des Arbeitsverhältnisses zu beschränken.
 § 50
 
 Allgemeine Dienstpflichten
-Die Angestellten sind zur persönlichen Arbeitsleistung verpflichtet. Sie haben die Interessen des Gemeinwesens zu wahren und ihre Dienstleistung gegenüber den Bürgerinnen
-und Bürgern und dem Staat rechtmässig, gewissenhaft, wirtschaftlich, initiativ und kundenfreundlich zu erfüllen.
+Die Angestellten sind zur persönlichen Arbeitsleistung verpflichtet. Sie haben die Interessen des Gemeinwesens zu wahren und ihre Dienstleistung gegenüber den Bürgerinnen und Bürgern und dem Staat rechtmässig, gewissenhaft, wirtschaftlich, initiativ und
+kundenfreundlich zu erfüllen.
 1
 
 2
 
-Sie haben die gesamte Arbeitszeit für die Erfüllung der dienstlichen Aufgaben zu verwenden und sind verpflichtet, ausnahmsweise und in zumutbarem Ausmass Überstunden
-zu leisten.
+Sie haben die gesamte Arbeitszeit für die Erfüllung der dienstlichen Aufgaben zu verwenden und sind verpflichtet, ausnahmsweise und in zumutbarem Ausmass Überstunden zu leisten.
 3
 
 Sie haben auch ausser Dienst jedes Verhalten zu unterlassen, das ihre Vertrauenswürdigkeit hinsichtlich ihrer dienstlichen Tätigkeit beeinträchtigen kann.
@@ -963,8 +961,8 @@ Der Regierungsrat regelt das Nähere.
 § 54
 
 Verbot der Annahme von Geschenken
-Die Angestellten dürfen keine Geschenke oder andere Vorteile für sich oder andere fordern, annehmen oder sich versprechen lassen, wenn es im Hinblick auf ihre dienstliche
-Stellung geschieht.
+Die Angestellten dürfen keine Geschenke oder andere Vorteile für sich oder andere
+fordern, annehmen oder sich versprechen lassen, wenn es im Hinblick auf ihre dienstliche Stellung geschieht.
 1
 
 § 55
@@ -998,8 +996,7 @@ Er regelt die Arbeitszeit. Er erlässt Bestimmungen über Arbeitszeitformen und 
 § 58
 
 Personalförderung
-Die oberste Verwaltungsbehörde des Gemeinwesens fördert die berufliche Entwicklung
-und die Weiterbildung der Angestellten.
+Die oberste Verwaltungsbehörde des Gemeinwesens fördert die berufliche Entwicklung und die Weiterbildung der Angestellten.
 1
 
 18
@@ -1073,9 +1070,9 @@ und einzelner Angestellter
 § 61
 
 Information, Stellungnahme, Vorschlagsrecht
-Das Mitspracherecht der Angestellten in Personalangelegenheiten ist gewährleistet. Die
-Personalorganisationen oder deren Delegationen sind als Verhandlungs- und Gesprächspartner anerkannt. Für Mitsprache und Verhandlungen besteht eine paritätische Personalkommission. Der Regierungsrat regelt in Zusammenarbeit mit den Personalverbänden
-das Nähere.
+Das Mitspracherecht der Angestellten in Personalangelegenheiten ist gewährleistet.
+Die Personalorganisationen oder deren Delegationen sind als Verhandlungs- und Gesprächspartner anerkannt. Für Mitsprache und Verhandlungen besteht eine paritätische
+Personalkommission. Der Regierungsrat regelt in Zusammenarbeit mit den Personalverbänden das Nähere.
 1
 
 2
@@ -1112,17 +1109,21 @@ Die Luzerner Pensionskasse ist
 a.
 eine öffentlich-rechtliche Anstalt mit eigener Rechtspersönlichkeit und mit Sitz in
 Luzern,
+b.
+eine selbständige, registrierte Vorsorgeeinrichtung im Sinn des Bundesgesetzes
+über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG)8.
 1
+
+8
+
+SR 831.40
 
 20
 
 Nr. 51
 
-b.
-
-eine selbständige, registrierte Vorsorgeeinrichtung im Sinn des Bundesgesetzes
-über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) 8.
 2
+
 Die Luzerner Pensionskasse versichert die Angestellten des Kantons und seiner rechtsfähigen Anstalten und Körperschaften sowie die Lehrpersonen und Fachpersonen der
 schulischen Dienste der luzernischen Gemeinden im Sinn der beruflichen Vorsorge gegen die wirtschaftlichen Folgen von Alter, Invalidität und Tod.
 Es gelten folgende Abweichungen:
@@ -1162,20 +1163,15 @@ Im Fall einer Unterdeckung der Kasse können zusätzlich zu den Arbeitgeberbeitr
 gemäss Absatz 1 Sanierungsbeiträge erhoben werden. Diese dürfen 3 Prozent der AHVpflichtigen Lohnsumme aller versicherten Angestellten nicht übersteigen, und die versicherten Angestellten haben jeweils im gleichen Umfang Sanierungsmassnahmen zu
 tragen.
 
-§ 63b *
-
-Versicherte Besoldung
-Die versicherte Besoldung entspricht dem anrechenbaren Jahresverdienst vermindert
-um den Koordinationsabzug.
+§ 63b * Versicherte Besoldung
 1
 
+Die versicherte Besoldung entspricht dem anrechenbaren Jahresverdienst vermindert
+um den Koordinationsabzug.
 2
 
 Der Koordinationsabzug erfolgt unter Berücksichtigung des Beschäftigungsgrades der
 versicherten Angestellten.
-8
-
-SR 831.40
 
 Nr. 51
 
@@ -1220,8 +1216,8 @@ b. * das Kantonsgericht für seine Angestellten und für die Angestellten der de
 Kantonsgericht unterstellten Gerichte und Organisationseinheiten; das Kantonsgericht legt durch Verordnung fest, welche personalrechtlichen Entscheide die ihm
 unterstellten Gerichte und Organisationseinheiten selber vornehmen,
 c.
-die oberste Verwaltungsbehörde eines Gemeinwesens für ihre Angestellten und für
-die Angestellten ihrer öffentlich-rechtlichen rechtsfähigen Anstalten und Körperschaften,
+die oberste Verwaltungsbehörde eines Gemeinwesens für ihre Angestellten und
+für die Angestellten ihrer öffentlich-rechtlichen rechtsfähigen Anstalten und Körperschaften,
 1
 
 9
@@ -1257,9 +1253,9 @@ Entscheide im Sinn von § 70 Absatz 1 erlässt der Regierungsrat.
 3
 
 Wurde die oder der Angestellte von einem gesetzgebenden Organ gewählt, ist die
-oberste Dienstaufsichtsbehörde für die übrigen personalrechtlichen Entscheide zuständig. Ist der Regierungsrat oberste Dienstaufsichtsbehörde, gilt Absatz 2. Für die dem
-Kantonsgericht unterstellten Gerichte und Organisationseinheiten gilt die Verordnung
-des Kantonsgerichtes. *
+oberste Dienstaufsichtsbehörde für die übrigen personalrechtlichen Entscheide zuständig. Ist der Regierungsrat oberste Dienstaufsichtsbehörde, gilt Absatz 2. Für die der
+Staatskanzlei administrativ zugeordneten Funktionen ist der Staatsschreiber oder die
+Staatsschreiberin zuständig. Für die dem Kantonsgericht unterstellten Gerichte und Organisationseinheiten gilt die Verordnung des Kantonsgerichtes. *
 
 9.3 Rechtsschutz
 § 68 *
@@ -1276,8 +1272,7 @@ Die Schlichtungsstelle behandelt auf Gesuch der oder des Angestellten oder der z
 
 2
 
-Sie versucht, zwischen den am Verfahren Beteiligten eine Einigung zu erzielen. Gelingt
-dies nicht, stellt sie dies schriftlich fest und kann Empfehlungen abgeben.
+Sie versucht, zwischen den am Verfahren Beteiligten eine Einigung zu erzielen. Gelingt dies nicht, stellt sie dies schriftlich fest und kann Empfehlungen abgeben.
 3
 
 Die Einleitung des Verfahrens vor der Schlichtungsstelle unterbricht allfällige Rechtsmittelfristen.
@@ -1422,6 +1417,7 @@ Nr. 51
 i.
 
 25
+
 Gesetz über die öffentlichen Beurkundungen (Beurkundungsgesetz) vom 18. September 197322,
 Gesetz über die Gerichtsorganisation vom 28. Januar 191323,
 Gesetz über die Schlichtungsstelle nach dem eidgenössischen Gleichstellungsgesetz vom 29. Juni 199824,
@@ -1449,8 +1445,7 @@ gewählt wurden.
 
 2
 
-Das Arbeitsverhältnis der Beamtinnen und Beamten sowie der gewählten Lehrpersonen
-und der Fachpersonen der schulischen Dienste wird in ein unbefristetes Arbeitsverhältnis umgewandelt, sofern sie nicht von einem gesetzgebenden Organ gewählt wurden.
+Das Arbeitsverhältnis der Beamtinnen und Beamten sowie der gewählten Lehrpersonen und der Fachpersonen der schulischen Dienste wird in ein unbefristetes Arbeitsverhältnis umgewandelt, sofern sie nicht von einem gesetzgebenden Organ gewählt wurden.
 
 § 79
 
@@ -1469,8 +1464,8 @@ den Rechtsschutz die bisherigen Bestimmungen.
 § 81
 
 Vollzug
-Der Regierungsrat erlässt die Vollzugsbestimmungen, soweit nicht andere Behörden als
-zuständig erklärt sind.
+Der Regierungsrat erlässt die Vollzugsbestimmungen, soweit nicht andere Behörden
+als zuständig erklärt sind.
 1
 
 22
@@ -1514,13 +1509,12 @@ Vorstandes der Luzerner Pensionskasse sowie die bei Inkrafttreten der Änderung 
 § 63 Absatz 3d amtierende Präsidentin können ihre Funktionen bis zum Ablauf ihrer
 Amtsdauer am 30. Juni 2015 ausüben.
 
-§ 81b *
+§ 81b * Übergangsbestimmungen der Änderung vom 1. Dezember 2014
+1
 
-Übergangsbestimmungen der Änderung vom 1. Dezember 2014
 Die vor dem 1. Juli 2015 zugesprochenen Zulagen gemäss § 35 enden mit Ablauf ihrer
 Befristung, spätestens aber am 29. Februar 2016 beziehungsweise bei Lehrpersonen und
 Fachpersonen der schulischen Dienste am 31. Juli 2016.
-1
 
 § 82
 
@@ -1528,11 +1522,11 @@ Inkrafttreten
 
 1
 
-Der Regierungsrat bestimmt das Inkrafttreten. 31
+Der Regierungsrat bestimmt das Inkrafttreten.31
 
 2
 
-Das Gesetz unterliegt dem fakultativen Referendum. 32
+Das Gesetz unterliegt dem fakultativen Referendum.32
 
 30
 31
@@ -1585,6 +1579,7 @@ Erlass
 § 66 Abs. 1, d.
 § 66 Abs. 1, d.
 § 67 Abs. 3
+§ 67 Abs. 3
 § 68
 § 70
 § 71
@@ -1625,6 +1620,7 @@ Beschlussdatum
 14.03.2016
 30.10.2017
 10.05.2010
+10.05.2021
 16.06.2008
 14.05.2012
 14.05.2012
@@ -1665,6 +1661,7 @@ Inkrafttreten
 01.08.2016
 01.02.2018
 01.01.2011
+01.09.2021
 01.01.2009
 01.06.2013
 01.06.2013
@@ -1700,6 +1697,7 @@ eingefügt
 geändert
 eingefügt
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -1745,6 +1743,7 @@ G 2007 108
 G 2016 73
 G 2018-004
 G 2010 129
+G 2021-054
 G 2008 333
 G 2012 189
 G 2012 189
@@ -1795,6 +1794,7 @@ Beschlussdatum
 10.09.2018
 10.09.2018
 18.02.2019
+10.05.2021
 
 Inkrafttreten
 01.01.2003
@@ -1835,6 +1835,7 @@ Inkrafttreten
 01.01.2019
 01.01.2019
 01.08.2020
+01.09.2021
 
 Element
 Erlass
@@ -1875,6 +1876,7 @@ Erlass
 § 25 Abs. 4
 § 25 Abs. 6
 § 1 Abs. 4
+§ 67 Abs. 3
 
 Änderung
 Erstfassung
@@ -1914,6 +1916,7 @@ eingefügt
 geändert
 geändert
 eingefügt
+geändert
 geändert
 
 Fundstelle G
@@ -1955,3 +1958,4 @@ G 2018-060
 G 2018-060
 G 2018-060
 G 2019-017
+G 2021-054
