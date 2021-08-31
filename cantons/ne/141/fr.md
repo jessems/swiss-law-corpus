@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "141"
 title: "Loi sur les droits politiques"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/194317/fr"
+version: "2021-09-01"
+source: "https://www.lexfind.ch/tolv/208713/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11869"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Loi
 sur les droits politiques (LDP)
 
 Etat au
-1er janvier 2021
+1er septembre 2021
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 3 novembre 1982, et de la commission
@@ -65,7 +65,7 @@ Art. 33) Sont électrices et électeurs en matière communale, s'ils sont âgés
 a) les Suissesses et les Suisses domiciliés dans la commune;
 
 RLN XI 90
-1) Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 er janvier 2002, L du 4
+1) Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002, L du 4
 septembre 2002 (FO 2002 N° 68) avec effet au 1 er mars 2003 et L du 3 novembre 2009 (FO
 2009 N° 45) avec effet au 1er mai 2011
 2) Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 er janvier 2002
@@ -150,7 +150,7 @@ Le registre peut être consulté par les électrices et électeurs.
 
 2
 
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002 et L du 6
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 er janvier 2002 et L du 6
 novembre 2012 (RSN 213.32; FO 2012 N° 46) avec effet au 1 er janvier 2013
 Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 er mars 2003, L du 31
 octobre 2006 (FO 2006 N° 85) et L du 6 novembre 2012 (RSN 213.32; FO 2012 N° 46) avec
@@ -224,7 +224,7 @@ Délai d'envoi
 9)
 
 Introduit par L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 er mars 2003
-Introduit par L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 er mars 2003 et modifié
+Introduit par L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003 et modifié
 par L du 25 mars 2003 (FO 2003 No 27)
 Introduit par L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 er mars 2003
 
@@ -303,7 +303,7 @@ Matériel de vote
 
 10)
 
-Introduit par L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003
+Introduit par L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 er mars 2003
 Introduit par L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 er mars 2003
 12) Introduit par L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 er mars 2003
 13) Introduit par L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 er mars 2003
@@ -1286,7 +1286,7 @@ juin 2015 (FO 2015 N° 27) avec effet au 1er novembre 2015
 par la Chancellerie de la Confédération, le 26 juin 2014 et L du 21 février 2017 (FO 2017 N°
 14); s’applique pour la première fois à l’élection générale du Grand Conseil de 2021,
 respectivement à l’élection des Conseils généraux de 2020
-61) Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003
+61) Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 er mars 2003
 57)
 
 16
@@ -1356,7 +1356,7 @@ par la Chancellerie de la Confédération, le 26 juin 2014 et L du 21 février 2
 14); s’applique pour la première fois à l’élection générale du Grand Conseil de 2021,
 respectivement à l’élection des Conseils généraux de 2020
 63) Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 er mars 2003, L du 30
-avril 2014 (FO 2014 N° 20) avec effet au 1 er septembre 2014, approuvée par la Chancellerie
+avril 2014 (FO 2014 N° 20) avec effet au 1er septembre 2014, approuvée par la Chancellerie
 de la Confédération, le 26 juin 2014 et L du 21 février 2017 (FO 2017 N° 14); s’applique pour
 la première fois à l’élection générale du Grand Conseil de 2021, respectivement à l’élection
 des Conseils généraux de 2020
@@ -1879,7 +1879,7 @@ législature:
 83)
 
 Teneur selon L du 3 novembre 2009 (FO 2009 N° 45) avec effet au 1 er mai 2011
-Teneur selon L du 3 novembre 2009 (FO 2009 N° 45) avec effet au 1 er mai 2011 et L du 23
+Teneur selon L du 3 novembre 2009 (FO 2009 N° 45) avec effet au 1er mai 2011 et L du 23
 juin 2015 (FO 2015 N° 27) avec effet au 1er novembre 2015
 85) Introduit par L du 3 novembre 2009 (FO 2009 N° 45) avec effet au 1 er mai 2011
 86) Introduit par L du 3 novembre 2009 (FO 2009 N° 45) avec effet au 1 er mai 2011 et modifié par
@@ -2743,14 +2743,14 @@ du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013
 124) Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 er janvier 2002 et modifié par L
 
 du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013
-125) Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 er janvier 2002 et modifié par L
+125) Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002 et modifié par L
 
 du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013
-126) Introduit par L du 18 février 2014(FO 2014 N° 11) avec effet au 1er avril 2015
-127) Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 er avril 2015
+126) Introduit par L du 18 février 2014(FO 2014 N° 11) avec effet au 1 er avril 2015
+127) Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1er avril 2015
 128) Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 er avril 2015
 129) Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 er avril 2015
-130) Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 er avril 2015
+130) Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1er avril 2015
 
 34
 
@@ -2822,7 +2822,7 @@ b) un décret qui entraîne une dépense;
 
 131) Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 er avril 2015
 132) Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 er avril 2015
-133) Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 er janvier 2002
+133) Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
 134) Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 er janvier 2002 et L du 21
 
 février 2017 (FO 2017 N° 14); s’applique pour la première fois dès l’ouverture de la législature
@@ -3046,7 +3046,7 @@ tâche.
 
 140) Introduit par L du 6 novembre 2012 (FO 2012 N° 46) avec effet au 1 er janvier 2017
 141) Teneur selon L du 28 mars 2006 (FO 2006 N o 26)
-142) Teneur selon L du 24 juin 1996 (FO 1996 No 49)
+142) Teneur selon L du 24 juin 1996 (FO 1996 N o 49)
 
 38
 
@@ -3459,21 +3459,28 @@ a) aura accepté des dons anonymes ou sous pseudonymes;
 b) n'aura pas annoncé à la chancellerie d'Etat les dons ou les promesses de
 dons;
 c) n'aura pas respecté le délai d'annonce des dons;
-d) ou aura, de toute autre manière, contrevenu aux dispositions du Titre IV A de
-la présente loi ou à ses dispositions d'exécution;
+d) aura organisé ou fait organiser une récolte de signatures contre rémunération
+pour une initiative ou un référendum communal, cantonal ou fédéral;
+e) ou aura, de n’importe quelle manière, contrevenu aux dispositions du Titre IV
+A de la présente loi ou à ses dispositions d'exécution;
 sera passible de l'amende jusqu'à 40.000 francs.
 2La tentative et la complicité sont punissables.
 
 Confiscation
 
 Art. 138b171) La confiscation au profit de l'Etat des dons qui n'auront pas été
-annoncés à la chancellerie d'Etat est régie par le code de procédure pénale
-suisse (CPP), du 5 octobre 2007172).
+annoncés à la chancellerie d'Etat et des gains provenant de contrats visés par
+l’article 138a, alinéa 1, lettre d, est régie par le code de procédure pénale suisse
+(CPP), du 5 octobre 2007172).
 
 168) Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
 169) Teneur selon L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1 er janvier 2015
-170) Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
-171) Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
+170) Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015 et modifié
+
+par L du 30 juin 2021 (FO 2021 N° 27) avec effet au 1 er septembre 2021
+171) Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015 et modifié
+
+par L du 30 juin 2021 (FO 2021 N° 27) avec effet au 1 er septembre 2021
 172) RS 312.0
 
 43
@@ -3517,7 +3524,7 @@ en vigueur qu'après l'adoption par le peuple des décrets du 19 décembre
 173) RSN 312.0
 174) Texte inséré dans ledit code
 175) Abrogé par L du 27 janvier 2010 (FO 2010 N°5) avec effet au 1 er janvier 2011
-176) Abrogé par L du 27 janvier 2010 (FO 2010 N°5) avec effet au 1er janvier 2011
+176) Abrogé par L du 27 janvier 2010 (FO 2010 N°5) avec effet au 1 er janvier 2011
 177) RSN 171.1
 178) Texte inséré dans ladite loi
 179) Abrogé par L du 27 janvier 2010 (FO 2010 N°5) avec effet au 1 er janvier 2011
