@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "171.01"
 title: "LOI sur le Grand Conseil"
 lang: "fr"
-version: "2021-07-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/ced96b42-0b69-4165-884a-16a7c8df2e64/html"
+version: "2021-09-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/613e21c5-a0ff-4022-b32d-f79683b0d4f1/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19728"
 format: "portal-html"
 ---
@@ -39,7 +39,7 @@ décrète
 
 ###### Art. 3 Election
 
-<sup>1</sup> Les élections générales pour le renouvellement du Grand Conseil ont lieu tous les cinq ans, au printemps, conformément à l'article 92 de la Constitution et aux dispositions de la loi sur l'exercice des droits politiques[^2] .
+<sup>1</sup> Les élections générales pour le renouvellement du Grand Conseil ont lieu tous les cinq ans, au printemps, conformément à l'article 92 de la Constitution[^2] et aux dispositions de la loi sur l'exercice des droits politiques[^3] .
 
 ###### Art. 4 Première séance
 
@@ -65,7 +65,7 @@ décrète
 
 <sup>2</sup> Après le service religieux à la Cathédrale, l'assemblée se lève et le président du Bureau provisoire donne lecture de la formule du serment en ces termes :
 
-"Vous promettez d'être fidèle à la Constitution fédérale et à la Constitution du Canton de Vaud[^1] .
+"Vous promettez d'être fidèle à la Constitution fédérale[^2] et à la Constitution du Canton de Vaud[^1] .
 
 "Vous promettez de maintenir et de défendre, en toute occasion et de tout votre pouvoir, les droits, la liberté et l'indépendance de votre pays ; de procurer et d'avancer son honneur et profit, comme aussi d'éviter ou d'empêcher tout ce qui pourrait lui porter perte ou dommage.
 
@@ -101,7 +101,11 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 <sup>2</sup> Les députés qui ont des intérêts personnels et directs dans un objet traité par le Grand Conseil sont tenus de les signaler quand ils s'expriment à son sujet lors d'une séance du Grand Conseil ou d'une de ses commissions.
 
-###### Art. 10 Droit à l'information des députés[^3]
+###### Art. 9a Interdiction d'accepter ou de solliciter des libéralités ou d'autres avantages[^4]
+
+<sup>1</sup> Les membres du Grand Conseil ne doivent ni accepter, ni solliciter, ni se faire promettre des libéralités ou d'autres avantages directement ou indirectement liés à l'exercice de leur fonction, que ce soit pour eux-mêmes ou pour des tiers. Font exception les libéralités ou les avantages usuels et de faible valeur.
+
+###### Art. 10 Droit à l'information des députés[^5]
 
 <sup>1</sup> Tout député est en droit d'obtenir du Conseil d'Etat les informations utiles à l'exercice de son mandat parlementaire. Il peut également obtenir les renseignements de nature technique directement des collaborateurs de l'administration. En cas de doute, le collaborateur en avise sa hiérarchie qui, si ce dernier n'est pas autorisé à donner les renseignements demandés, désignera la ou les personnes chargées de le faire.
 
@@ -121,9 +125,9 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 <sup>6</sup> Les dispositions particulières relatives au droit à l'information des commissions sont réservées.
 
-###### Art. 11 …[^4]
+###### Art. 11 …[^6]
 
-###### Art. 12 Secret de fonction[^5]
+###### Art. 12 Secret de fonction[^7]
 
 <sup>1</sup> Les députés sont soumis au secret de fonction en leur qualité de député et de membre de commission.
 
@@ -138,7 +142,7 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 <sup>3</sup> Lorsqu'il constate que des faits couverts par le secret de fonction ont été divulgués, le Bureau saisit l'autorité pénale compétente.
 
-###### Art. 13 Secret de fonction des commissions et de leurs membres[^6]
+###### Art. 13 Secret de fonction des commissions et de leurs membres[^8]
 
 <sup>1</sup> L'article 12, alinéa 3 de la présente loi est applicable sans réserve au secret de fonction des commissions. Pour le surplus, l'article 12 de la présente loi régit le secret de fonction des commissions et de leurs membres sous réserve des alinéas 2, 3, 4 et 5 ci-dessous.
 
@@ -148,13 +152,13 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 <sup>3bis</sup> Les renseignements obtenus par les commissions en matière de gestion et de finances sont confidentiels. Ils ne peuvent être communiqués à des députés non membres des commissions qu'avec l'autorisation de ces dernières.
 
-<sup>4</sup> Tous les documents destinés à reproduire ou résumer les déclarations ou propos tenus en commission, telles que les notes de séances, sont confidentiels ; de tels documents ne peuvent être transmis qu'à des personnes soumises au secret de fonction, aux conditions et dans les limites fixées par le règlement[^7] .
+<sup>4</sup> Tous les documents destinés à reproduire ou résumer les déclarations ou propos tenus en commission, telles que les notes de séances, sont confidentiels ; de tels documents ne peuvent être transmis qu'à des personnes soumises au secret de fonction, aux conditions et dans les limites fixées par le règlement[^9] .
 
 <sup>5</sup> Le secret de fonction des commissions d'enquête parlementaires et de leurs membres est régi par l'article 76 de la présente loi.
 
-###### Art. 14 Immunité[^8]
+###### Art. 14 Immunité[^10]
 
-<sup>1</sup> L'immunité des députés est réglée par la loi d'introduction du Code de procédure pénale suisse[^9] .
+<sup>1</sup> L'immunité des députés est réglée par la loi d'introduction du Code de procédure pénale suisse[^11] .
 
 <sup>2</sup> …
 
@@ -172,9 +176,9 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 <sup>2</sup> Est réputé démissionnaire le député qui refuse de prêter serment dans le délai imparti par le Bureau.
 
-<sup>3</sup> Lorsque, en cours de législature, un député perd la qualité de citoyen actif au sens de l'article 74 de la Constitution , le Grand Conseil constate, après enquête du Conseil d'Etat et sur préavis du Bureau, qu'il ne remplit plus les conditions d'éligibilité.
+<sup>3</sup> Lorsque, en cours de législature, un député perd la qualité de citoyen actif au sens de l'article 74 de la Constitution[^2] , le Grand Conseil constate, après enquête du Conseil d'Etat et sur préavis du Bureau, qu'il ne remplit plus les conditions d'éligibilité.
 
-<sup>4</sup> Il y a lieu à élection complémentaire selon la loi sur l'exercice des droits politiques[^2] .
+<sup>4</sup> Il y a lieu à élection complémentaire selon la loi sur l'exercice des droits politiques[^3] .
 
 ## Section II Indemnisation
 
@@ -190,19 +194,19 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 - b. de présence pour leur participation aux séances du Bureau, des commissions ou à d'autres séances ou rencontres officialisées par le Bureau ;
 - c. de déplacement ;
 - d. spéciale lorsqu'ils agissent en tant que président du Grand Conseil, de président de commission, de rapporteur (de majorité et de minorité) de commissions et de sous-commissions pour la rédaction du rapport ;
-- e. de repas et de logement, dans des cas exceptionnels définis par le règlement[^7] ;
+- e. de repas et de logement, dans des cas exceptionnels définis par le règlement[^9] ;
 - f. dans les cas exceptionnels prévus par le règlement ;
 - g. liée aux frais informatiques.
 
 <sup>2</sup> Dans la mesure où tout ou partie des indemnités des députés sont assujetties aux assurances sociales, l'Etat acquitte la totalité des cotisations.
 
-###### Art. 18 Indemnités pour les séances du Grand Conseil[^10]
+###### Art. 18 Indemnités pour les séances du Grand Conseil[^12]
 
 <sup>1</sup> L'indemnité de présence est fixée par séance.
 
 <sup>2</sup> Lorsque, trente minutes après l'heure de convocation d'une séance, le quorum n'est pas atteint, la séance est renvoyée. Les indemnités de présence et de déplacement sont dues aux députés présents.
 
-<sup>3</sup> Le règlement[^7] précise les cas où l'indemnité est supprimée ou réduite en raison de l'absence du député.
+<sup>3</sup> Le règlement[^9] précise les cas où l'indemnité est supprimée ou réduite en raison de l'absence du député.
 
 <sup>4</sup> Les indemnités des séances plénières sont dues aux députés lors d'absence pour maternité, paternité, ou adoption, pour une durée et aux conditions égales aux congés offerts au personnel de l'Etat de Vaud soumis à la loi sur le personnel.
 
@@ -241,13 +245,13 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 <sup>4</sup> Les élections ont lieu à la majorité absolue au premier tour, à la majorité relative au second tour.
 
-<sup>5</sup> Les membres du Bureau peuvent être exceptionnellement remplacés par un autre membre de leur groupe. Le règlement[^7] fixe les modalités de remplacement.
+<sup>5</sup> Les membres du Bureau peuvent être exceptionnellement remplacés par un autre membre de leur groupe. Le règlement[^9] fixe les modalités de remplacement.
 
 <sup>6</sup> En cas de vacance de la présidence avant le 31 décembre, le Grand Conseil élit un nouveau président issu du même groupe politique.
 
 <sup>7</sup> Si la vacance survient après le 31 décembre, l'un des vice-présidents exerce la charge présidentielle, jusqu'au terme du mandat. Il est alors immédiatement éligible à la présidence.
 
-###### Art. 23 Attributions[^11]
+###### Art. 23 Attributions[^13]
 
 <sup>1</sup> Le Bureau veille au bon déroulement des travaux du Grand Conseil.
 
@@ -257,9 +261,9 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 <sup>4</sup> Il veille à une collaboration étroite avec le Conseil d'Etat, notamment la présidence de celui-ci.
 
-<sup>4bis</sup> Il se prononce sur les immunités pénales selon la loi d'introduction du Code de procédure pénale suisse[^9] .
+<sup>4bis</sup> Il se prononce sur les immunités pénales selon la loi d'introduction du Code de procédure pénale suisse[^11] .
 
-<sup>5</sup> Les autres tâches du Bureau sont définies par la présente loi, le règlement[^7] ou par décision du Grand Conseil. Le Bureau exécute en outre les tâches qui ne relèvent pas expressément d'un autre organe du Grand Conseil.
+<sup>5</sup> Les autres tâches du Bureau sont définies par la présente loi, le règlement[^9] ou par décision du Grand Conseil. Le Bureau exécute en outre les tâches qui ne relèvent pas expressément d'un autre organe du Grand Conseil.
 
 ###### Art. 24 Compétence en cas d'absence prolongée d'un député
 
@@ -305,7 +309,7 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 <sup>1</sup> Les services de l'administration apportent leur appui au Secrétariat général du Grand Conseil dans l'accomplissement de sa mission.
 
-###### Art. 30 Secrétaire général du Grand Conseil[^12]
+###### Art. 30 Secrétaire général du Grand Conseil[^14]
 
 <sup>1</sup> Dans les cinq mois suivant son renouvellement intégral, le Grand Conseil désigne son secrétaire général. Il le fait sur préavis du Bureau et pour une période déterminée de cinq ans débutant le premier janvier de l'année suivante. En cas de vacance, un successeur est désigné jusqu'à la fin de la période en cours.
 
@@ -317,15 +321,15 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 - "Vous promettez de ne pas divulguer les faits dont vous aurez connaissance dans l'exercice de vos fonctions et qui ne doivent se révéler, si ce n'est en temps et lieu convenables."
 - "Vous promettez ainsi d'agir en toutes circonstances conformément aux intérêts de l'Etat de Vaud et de vous abstenir de tout ce qui pourrait lui causer perte ou dommage."
 
-###### Art. 31 Statut du secrétaire général[^13]
+###### Art. 31 Statut du secrétaire général[^15]
 
-<sup>1</sup> La loi sur le personnel[^14] est applicable par analogie au secrétaire général du Grand Conseil, sous réserve des dispositions particulières prévues par la présente loi.
+<sup>1</sup> La loi sur le personnel[^16] est applicable par analogie au secrétaire général du Grand Conseil, sous réserve des dispositions particulières prévues par la présente loi.
 
-<sup>2</sup> La rémunération du secrétaire général du Grand Conseil est fixée par voie de décret[^15] .
+<sup>2</sup> La rémunération du secrétaire général du Grand Conseil est fixée par voie de décret[^17] .
 
 ## Section IV Groupes
 
-###### Art. 32 Constitution des groupes politiques en début de législature[^16]
+###### Art. 32 Constitution des groupes politiques en début de législature[^18]
 
 <sup>1</sup> Les députés appartenant au même parti politique ou élus sur une même liste forment d'office un seul groupe politique.
 
@@ -335,7 +339,7 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 <sup>4</sup> Les groupes sont reconnus par le Bureau du Grand Conseil en exercice avant le début de la législature et pour toute la durée de celle-ci.
 
-###### Art. 32a Groupes politiques en cours de législature[^17]
+###### Art. 32a Groupes politiques en cours de législature[^19]
 
 <sup>1</sup> Aucun groupe ne peut être créé en cours de législature.
 
@@ -367,13 +371,13 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 ## Section VI Budget du Grand Conseil
 
-###### Art. 35 Budget, investissement, personnel[^18]
+###### Art. 35 Budget, investissement, personnel[^20]
 
 <sup>1</sup> Le Grand Conseil dispose pour ses besoins propres de ressources financières inscrites au budget.
 
 <sup>2</sup> La procédure budgétaire décidée par le Conseil d'Etat s'applique sous réserve de la présente loi.
 
-<sup>3</sup> Suivant les instructions du Bureau, le Secrétariat général élabore un projet de budget, qui est transmis au Département des finances , pour préavis technique, puis au Bureau.
+<sup>3</sup> Suivant les instructions du Bureau, le Secrétariat général élabore un projet de budget, qui est transmis au Département des finances[^21] , pour préavis technique, puis au Bureau.
 
 <sup>4</sup> Le Bureau présente le projet de budget de fonctionnement du Grand Conseil à ce dernier. Le Conseil d'Etat en est informé.
 
@@ -383,27 +387,27 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 <sup>7</sup> Sur proposition du secrétaire général et après consultation du Conseil d'Etat, le Bureau fixe l'effectif du personnel et les moyens à disposition du Secrétariat général pour accomplir ses missions. Il propose le budget correspondant au Grand Conseil.
 
-###### Art. 36 Crédits supplémentaires au budget du Grand Conseil[^19]
+###### Art. 36 Crédits supplémentaires au budget du Grand Conseil[^22]
 
-<sup>1</sup> Les dispositions de la loi sur les finances[^20] relatives aux crédits supplémentaires s'appliquent à ceux relatifs au budget du Grand Conseil, sous réserve des alinéas 2 et 3 ci-dessous.
+<sup>1</sup> Les dispositions de la loi sur les finances[^23] relatives aux crédits supplémentaires s'appliquent à ceux relatifs au budget du Grand Conseil, sous réserve des alinéas 2 et 3 ci-dessous.
 
 <sup>2</sup> Toute demande de crédit supplémentaire au budget du Grand Conseil est élaborée et traitée conformément à l'article 35, alinéas 3 et 4 de la présente loi.
 
 <sup>3</sup> Lorsque le crédit supplémentaire est compensé, il est octroyé par le Bureau si le montant est inférieur ou égal à un million de francs et par la Commission des finances au-delà.
 
-<sup>4</sup> Lorsque le crédit supplémentaire n'est pas compensé, il est octroyé par la Commission des finances sur proposition du Bureau du Grand Conseil. La Commission des finances est nantie du préavis du Département des finances .
+<sup>4</sup> Lorsque le crédit supplémentaire n'est pas compensé, il est octroyé par la Commission des finances sur proposition du Bureau du Grand Conseil. La Commission des finances est nantie du préavis du Département des finances[^21] .
 
 # Chapitre V Commissions
 
 ## Section I Généralités
 
-###### Art. 37 Type de commissions[^21]
+###### Art. 37 Type de commissions[^24]
 
 <sup>1</sup> Il existe, au sein du Grand Conseil, différents types de commissions. Il s'agit des commissions de surveillance, thématiques ou ad hoc. Il est en outre institué une commission de rédaction.
 
 <sup>2</sup> Dans des cas exceptionnels, une commission d'enquête parlementaire peut être instituée.
 
-###### Art. 38 Tâches générales des commissions[^22]
+###### Art. 38 Tâches générales des commissions[^25]
 
 <sup>1</sup> Les Commissions de gestion et des finances sont des commissions de surveillance.
 
@@ -413,7 +417,7 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 <sup>4</sup> Le traitement des pétitions et des grâces est confié à une commission de type thématique et est régi par les dispositions particulières de la présente loi.
 
-###### Art. 39 Moyens généraux des commissions[^23]
+###### Art. 39 Moyens généraux des commissions[^26]
 
 <sup>1</sup> Les commissions mentionnées à l'article 38 sont en droit d'obtenir du Conseil d'Etat les informations utiles à l'accomplissement de leur mission. Elles peuvent également obtenir les renseignements de nature technique directement des collaborateurs de l'administration ou, par l'intermédiaire du Conseil d'Etat, des personnes exerçant des tâches publiques déléguées par l'Etat. En cas de doute, le collaborateur en avise sa hiérarchie qui, si ce dernier n'est pas autorisé à donner les renseignements demandés, désignera la ou les personnes chargées de le faire.
 
@@ -435,7 +439,7 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 <sup>1</sup> Lorsqu'un siège devient vacant, il reste acquis au groupe auquel appartenait le député à remplacer.
 
-<sup>2</sup> Le règlement[^7] fixe les conditions de remplacement au sein des commissions.
+<sup>2</sup> Le règlement[^9] fixe les conditions de remplacement au sein des commissions.
 
 ###### Art. 42 Observations d'un député
 
@@ -465,7 +469,7 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 ### Sous-section I Dispositions générales et communes aux commissions en matière de gestion et de finances
 
-###### Art. 46 Nombre de membres, élection et composition[^24]
+###### Art. 46 Nombre de membres, élection et composition[^27]
 
 <sup>1</sup> Les commissions en matière de gestion et de finances sont composées de 15 membres chacune, sans suppléants.
 
@@ -483,19 +487,19 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 <sup>1</sup> Chaque fois qu'il l'estime nécessaire, mais une fois par an au moins, le Bureau réunit la conférence des présidents des commissions en matière de gestion et de finances et thématiques pour organiser et coordonner leurs travaux.
 
-###### Art. 49 Présence du Conseil d'Etat[^25] – a) En général
+###### Art. 49 Présence du Conseil d'Etat[^28] – a) En général
 
 <sup>1</sup> Les membres du Conseil d'Etat n'assistent aux séances des commissions en matière de gestion et de finances que s'ils y sont appelés. Cette règle s'applique aux commissions thématiques mandatées par les commissions de surveillance, dans l'exercice dudit mandat.
 
 <sup>2</sup> Si, durant leur activité, elles traitent d'affaires importantes ou découvrent des éléments importants, elles doivent entendre le chef de département intéressé avant de clore leurs travaux.
 
-###### Art. 49a b) Commission de gestion[^26]
+###### Art. 49a b) Commission de gestion[^29]
 
 <sup>1</sup> A leur demande, les membres du Conseil d'Etat sont entendus avant la rédaction finale du rapport de gestion.
 
-###### Art. 49b c) Commission des finances[^27]
+###### Art. 49b c) Commission des finances[^30]
 
-<sup>1</sup> Le chef du département en charge des finances assiste aux séances de la Commission des finances sur les objets relevant de la compétence de cette dernière en vertu de la loi sur les finances[^20].
+<sup>1</sup> Le chef du département en charge des finances assiste aux séances de la Commission des finances sur les objets relevant de la compétence de cette dernière en vertu de la loi sur les finances[^23].
 
 <sup>2</sup> A leur demande, les membres du Conseil d'Etat peuvent être présents lors de la discussion du budget, des comptes et des crédits supplémentaires de leur département.
 
@@ -503,7 +507,7 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 <sup>4</sup> L'article 43 est applicable aux autres objets traités par la Commission des finances.
 
-###### Art. 50 Droit à l'information et moyens[^28]
+###### Art. 50 Droit à l'information et moyens[^31]
 
 <sup>1</sup> Les commissions en matière de gestion et de finances ont le droit, dans le cadre de leur mandat, de procéder à toutes les investigations, et notamment aux auditions, qu'elles jugent utiles.
 
@@ -515,8 +519,8 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 <sup>5</sup> Après en avoir informé le Bureau et le Conseil d'Etat, les commissions en matière de gestion et de finances peuvent en outre :
 
-- mandater le Contrôle cantonal des finances, conformément aux dispositions de la loi sur le Contrôle cantonal des finances[^29] ;
-- proposer au Grand Conseil de mandater la Cour des comptes conformément aux dispositions de la loi sur la Cour des comptes[^30] ;
+- mandater le Contrôle cantonal des finances, conformément aux dispositions de la loi sur le Contrôle cantonal des finances[^32] ;
+- proposer au Grand Conseil de mandater la Cour des comptes conformément aux dispositions de la loi sur la Cour des comptes[^33] ;
 - confier une mission à une commission thématique ;
 - mandater des experts, l'accord du Bureau étant requis dans ce cas ;
 - demander des renseignements à des tiers la législation sur la procédure civile relative au refus de témoigner est applicable par analogie.
@@ -552,7 +556,7 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 ### Sous-section II Commission de gestion
 
-###### Art. 54 Compétences[^31]
+###### Art. 54 Compétences[^34]
 
 <sup>1</sup> La Commission de gestion :
 
@@ -576,14 +580,14 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 ###### Art. 56 Compétence
 
-<sup>1</sup> La Commission des finances exerce ses compétences propres conformément à la loi sur les finances[^20] . Notamment, elle :
+<sup>1</sup> La Commission des finances exerce ses compétences propres conformément à la loi sur les finances[^23] . Notamment, elle :
 
 - préavise sur le budget, la planification financière, le rapport sur l'endettement, les crédits supplémentaires, les comptes de l'Etat, les plafonds d'emprunts, la loi annuelle d'impôt et, le cas échéant, sur les propositions de mesures d'assainissement, conformément à l'article 165 de la Constitution cantonale[^1] ;
 - est un organe consultatif et de préavis ; elle peut être consultée par le Conseil d'Etat ou l'un de ses membres sur toute proposition ayant des conséquences financières ;
 - s'assure qu'il a été tenu compte des observations présentées précédemment ;
 - exécute les mandats spécifiques que le Grand Conseil lui confie.
 
-###### Art. 56a[^32]
+###### Art. 56a[^35]
 
 <sup>1</sup> Dans le cadre de l'élaboration du budget de l'Ordre judiciaire, le Tribunal cantonal communique à la Commission des finances sa détermination sur le projet de budget. Une délégation du Tribunal cantonal a le droit d'être entendue par la Commission des finances ou peut être convoquée par cette dernière. Le représentant du Conseil d'Etat peut apporter ses propres observations.
 
@@ -599,9 +603,9 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 <sup>2</sup> L'article 55 est applicable par analogie.
 
-## Section IIbis Commission de haute surveillance[^33]
+## Section IIbis Commission de haute surveillance[^36]
 
-###### Art. 58a Commission de haute surveillance[^34]
+###### Art. 58a Commission de haute surveillance[^37]
 
 <sup>1</sup> La Commission de haute surveillance est chargée d'exercer pour le Grand Conseil la haute surveillance sur le Tribunal cantonal.
 
@@ -615,15 +619,15 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 ## Section III Commissions thématiques
 
-###### Art. 59 Compétences, constitution et élection[^35]
+###### Art. 59 Compétences, constitution et élection[^38]
 
 <sup>1</sup> Les commissions thématiques se voient attribuer en principe le traitement des exposés des motifs et rapports du Conseil d'Etat ainsi que les interventions parlementaires pour la prise en considération desquelles une commission doit être désignée. Elles peuvent être consultées par le Conseil d'Etat ou l'un de ses membres, ainsi que par tout organe du Parlement.
 
-<sup>2</sup> La liste des commissions thématiques est arrêtée par le Grand Conseil pour la durée de la législature[^36] . A titre exceptionnel, cette liste peut toutefois être modifiée en cours de législature.
+<sup>2</sup> La liste des commissions thématiques est arrêtée par le Grand Conseil pour la durée de la législature[^39] . A titre exceptionnel, cette liste peut toutefois être modifiée en cours de législature.
 
 <sup>3</sup> Les membres des commissions thématiques sont nommés par le Grand Conseil, sur proposition des groupes politiques, au début de chaque législature, et pour la durée de celle-ci. Il est veillé à une représentation équilibrée des groupes. Le Bureau du Grand Conseil est compétent pour pourvoir, en cas de vacance, au remplacement des commissaires par des membres des mêmes groupes.
 
-<sup>4</sup> Les membres des commissions thématiques peuvent être remplacés par un autre membre de leur groupe. Le règlement[^7] fixe les modalités du remplacement.
+<sup>4</sup> Les membres des commissions thématiques peuvent être remplacés par un autre membre de leur groupe. Le règlement[^9] fixe les modalités du remplacement.
 
 <sup>5</sup> Les membres du Bureau du Grand Conseil peuvent être membres des commissions thématiques pour autant qu'ils y aient été nommés par le Grand Conseil.
 
@@ -635,12 +639,12 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 <sup>2</sup> Elle préavise en particulier :
 
-- a. en matière d'exercice par le canton des droits réservés par les articles 141 et 160 de la Constitution fédérale ;
+- a. en matière d'exercice par le canton des droits réservés par les articles 141 et 160 de la Constitution fédérale[^2] ;
 - b. sur le rapport annuel du Conseil d'Etat sur la politique extérieure du canton.
 
 <sup>3</sup> Elle peut être consultée par le Conseil d'Etat ou l'un de ses membres sur tout objet relatif aux relations extérieures du canton.
 
-###### Art. 61 Conclusion de traités et concordats[^37]
+###### Art. 61 Conclusion de traités et concordats[^40]
 
 <sup>1</sup> Avant de conclure ou d'amender un traité avec l'étranger ou une convention intercantonale auquel sont associés plusieurs cantons, et dont l'approbation ou la modification est soumise au référendum obligatoire ou facultatif, le Conseil d'Etat soumet à temps et de manière complète le résultat des négociations au Bureau du Grand Conseil, qui saisit la commission thématique en charge des affaires extérieures.
 
@@ -662,7 +666,7 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 ## Section IVbis Commission des visiteurs du Grand Conseil
 
-###### Art. 63a Composition[^38]
+###### Art. 63a Composition[^41]
 
 <sup>1</sup> La commission des visiteurs est composée de sept députés, sans suppléants.
 
@@ -670,7 +674,7 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 <sup>3</sup> Une fois constituée, la commission s'organise elle-même et désigne son président et son vice-président. Chacune de ces deux fonctions ne peut être occupée par la même personne que pour une durée de cinq ans.
 
-###### Art. 63b Experts[^39]
+###### Art. 63b Experts[^42]
 
 <sup>1</sup> La commission établit une liste d'experts pris en dehors du Grand Conseil et ratifiée par le Conseil d'Etat. Demeure réservé l'article 39, alinéa 5 de la présente loi.
 
@@ -686,21 +690,21 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 <sup>5</sup> Avant d'adresser au Conseil d'Etat pour déterminations le rapport établi en application de l'article 63j de la présente loi, la commission réunit les experts pour discuter de son projet.
 
-###### Art. 63c Présence du Conseil d'Etat[^40]
+###### Art. 63c Présence du Conseil d'Etat[^43]
 
 <sup>1</sup> Les membres du Conseil d'Etat n'assistent aux séances de la commission que s'ils y sont appelés.
 
 <sup>2</sup> A leur demande, ils sont entendus avant la rédaction finale du rapport annuel de la commission.
 
-###### Art. 63d Mission et compétences[^41]
+###### Art. 63d Mission et compétences[^44]
 
-<sup>1</sup> La commission examine les conditions de détention dans tous les lieux de détention situés dans le canton, à la suite d'une décision rendue en vertu d'une disposition pénale ou du chapitre X, section 5 de la loi fédérale sur les étrangers[^42] , privant une personne de sa liberté.
+<sup>1</sup> La commission examine les conditions de détention dans tous les lieux de détention situés dans le canton, à la suite d'une décision rendue en vertu d'une disposition pénale ou du chapitre X, section 5 de la loi fédérale sur les étrangers[^45] , privant une personne de sa liberté.
 
 <sup>2</sup> La commission, ou une délégation de celle-ci, visite également des lieux sis hors du canton où les personnes ayant fait l'objet d'une décision visée par l'alinéa 1er et rendue par une autorité vaudoise sont détenues.
 
 <sup>3</sup> La commission n'est pas compétente pour examiner les demandes ou griefs relatifs à des procédures pénales ou administratives, que ce soit au sujet de l'instruction de celles-ci ou au sujet des décisions ou jugements rendus.
 
-###### Art. 63e Moyens[^43]
+###### Art. 63e Moyens[^46]
 
 <sup>1</sup> La commission a librement accès, en toutes circonstances, à tous les locaux des lieux de détention qu'elle visite ainsi qu'à tous les documents concernant les détenus dont elle surveille les conditions de détention.
 
@@ -712,7 +716,7 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 <sup>5</sup> Si durant son activité, la commission découvre des éléments importants relevant du mandat de la commission de gestion du Grand Conseil, elle adresse des observations à cette dernière.
 
-###### Art. 63f Visites régulières[^44]
+###### Art. 63f Visites régulières[^47]
 
 <sup>1</sup> La commission, ou une délégation de celle-ci, procède, une fois par année en principe, à la visite des établissements sis à l'intérieur et hors du canton où se trouvent des personnes ayant fait l'objet d'une décision visée à l'article 63d, alinéa 1 de la présente loi. Elle établit un programme de visites.
 
@@ -722,7 +726,7 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 <sup>4</sup> Si elle le juge utile, la commission peut se faire accompagner par le chef du Service pénitentiaire ou du directeur de l'établissement pénitentiaire visité, moyennant l'accord du canton dont ils relèvent.
 
-###### Art. 63g Visites inopinées[^45]
+###### Art. 63g Visites inopinées[^48]
 
 <sup>1</sup> La commission, ou une délégation de celle-ci, peut procéder à des visites inopinées des lieux de détention situés dans le canton.
 
@@ -730,7 +734,7 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 <sup>3</sup> Pendant la visite, la commission, ou une délégation de celle-ci, peut se faire accompagner par l'une ou plusieurs des personnes indiquées à l'article 63f, alinéa 4 de la présente loi.
 
-###### Art. 63h Audition des détenus[^46]
+###### Art. 63h Audition des détenus[^49]
 
 <sup>1</sup> Les personnes privées de liberté dans les lieux de détention du canton ou placées hors du canton par une autorité vaudoise sont avisées du fait qu'elles peuvent s'adresser à la commission en s'inscrivant sur une liste en vue d'une visite annoncée ou en lui adressant un courrier.
 
@@ -742,25 +746,25 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 <sup>5</sup> Le rapport annuel fait état des auditions de détenus menées par la commission et ses délégations. Il respecte les règles relatives à la protection des données et à la confidentialité.
 
-###### Art. 63i Confidentialité[^47]
+###### Art. 63i Confidentialité[^50]
 
 <sup>1</sup> Les membres de la commission sont tenus au secret sur toutes les informations relatives à des procédures pénales, aux dossiers personnels des détenus et aux dispositifs de sécurité des lieux de détention dont ils ont connaissance.
 
 <sup>2</sup> Les documents de travail de même que tous documents ou renseignements qui leur sont soumis dans le cadre de leur mandat sont confidentiels et ne peuvent être communiqués, ni leur contenu révélé à des personnes non membres de la commission.
 
-###### Art. 63j Rapport[^48]
+###### Art. 63j Rapport[^51]
 
 <sup>1</sup> Une fois par année, la commission présente un rapport au Grand Conseil mentionnant l'ensemble des visites effectuées ainsi que ses observations et recommandations. Elle l'adresse au préalable au Conseil d'Etat pour déterminations. Ces dernières sont jointes au dit rapport.
 
 <sup>2</sup> Le secrétariat de la commission adresse également le rapport à la direction des lieux de détention visités, ainsi qu'aux chefs des départements chargés des affaires pénitentiaires des cantons dont relèvent ces lieux de détention.
 
-###### Art. 63k Règlement interne[^49]
+###### Art. 63k Règlement interne[^52]
 
 <sup>1</sup> Sous réserve des précédents articles, la commission adopte un règlement interne fixant son organisation. Elle le soumet au Bureau du Grand Conseil pour approbation.
 
 ## Section V Commissions ad hoc
 
-###### Art. 64 Composition, compétence, convocation[^50]
+###### Art. 64 Composition, compétence, convocation[^53]
 
 <sup>1</sup> Les commissions ad hoc sont composées de sept députés au moins désignés par le Bureau sur proposition des groupes politiques.
 
@@ -768,7 +772,7 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 <sup>3</sup> Elles sont convoquées par le premier membre désigné, qui fonctionne comme président rapporteur sauf décision contraire de la commission.
 
-###### Art. 65 Dissolution[^51]
+###### Art. 65 Dissolution[^54]
 
 <sup>1</sup> Le mandat des commissions ad hoc cesse de plein droit dès que le Grand Conseil a statué définitivement sur l'objet dont elles étaient saisies.
 
@@ -787,7 +791,7 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 ## Section VII Commission d'enquête parlementaire
 
-###### Art. 67 Institution et but[^52]
+###### Art. 67 Institution et but[^55]
 
 <sup>1</sup> Si des événements d'une grande portée l'exigent, le Grand Conseil, dans le cadre de ses attributions en matière de surveillance, peut instituer une commission d'enquête parlementaire.
 
@@ -795,7 +799,7 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 <sup>3</sup> Les articles 68, 72, 73, 76 à 79 s'appliquent par analogie aux autorités et aux collaborateurs et collaboratrices judiciaires, ainsi qu'au Ministère public.
 
-###### Art. 68 Constitution et désignation des membres[^53]
+###### Art. 68 Constitution et désignation des membres[^56]
 
 <sup>1</sup> La commission d'enquête est instituée sur requête de vingt députés, après que le Conseil d'Etat aura été entendu, par une décision du Grand Conseil qui en définit le mandat. Cette décision nécessite la majorité absolue des membres du Grand Conseil.
 
@@ -811,15 +815,15 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 <sup>2</sup> En revanche, l'institution d'une commission d'enquête n'empêche pas le déroulement des autres procédures prévues par la loi.
 
-###### Art. 71 Procédure[^54]
+###### Art. 71 Procédure[^57]
 
-<sup>1</sup> La commission d'enquête détermine, conformément à son mandat, à la présente loi et à la loi sur les finances[^20] , les mesures touchant à la procédure et au personnel, nécessitées par ses recherches.
+<sup>1</sup> La commission d'enquête détermine, conformément à son mandat, à la présente loi et à la loi sur les finances[^23] , les mesures touchant à la procédure et au personnel, nécessitées par ses recherches.
 
-<sup>2</sup> Les dispositions de la loi sur la procédure administrative[^55] relatives à la récusation, aux mesures provisionnelles et à l'administration des preuves sont applicables par analogie, et complétées par les dispositions particulières ci-après.
+<sup>2</sup> Les dispositions de la loi sur la procédure administrative[^58] relatives à la récusation, aux mesures provisionnelles et à l'administration des preuves sont applicables par analogie, et complétées par les dispositions particulières ci-après.
 
 <sup>3</sup> Il est tenu procès-verbal des opérations conduites par la commission, sous la responsabilité de son président.
 
-###### Art. 72 Moyens[^56]
+###### Art. 72 Moyens[^59]
 
 <sup>1</sup> Dans le cadre de son mandat, la commission d'enquête peut :
 
@@ -841,19 +845,19 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 <sup>3</sup> Sont cependant exclus les documents et les informations se rapportant à une procédure judiciaire ou à une enquête administrative ou disciplinaire en cours décidée par l'autorité compétente.
 
-###### Art. 74 Dispense de témoigner[^57]
+###### Art. 74 Dispense de témoigner[^60]
 
-<sup>1</sup> Le droit de refuser de témoigner est régi par le Code de procédure civile suisse[^58] .
+<sup>1</sup> Le droit de refuser de témoigner est régi par le Code de procédure civile suisse[^61] .
 
 <sup>2</sup> Le président et le vice-président de la commission peuvent ensemble au surplus dispenser toute personne sur demande ou avec le consentement de celle-ci, de témoigner, notamment sur un fait déshonorant pour elle-même ou pour l'un de ses proches, et lorsque le témoignage pourrait révéler un secret industriel ou commercial. En cas de dispense, ils en informent la commission.
 
 ###### Art. 75 Sanctions
 
-<sup>1</sup> Celui qui, étant témoin, aura fait une déposition fausse ou, étant expert, aura fait un constat ou un rapport faux devant la commission d'enquête, sera puni conformément à l'article 307 du Code pénal suisse .
+<sup>1</sup> Celui qui, étant témoin, aura fait une déposition fausse ou, étant expert, aura fait un constat ou un rapport faux devant la commission d'enquête, sera puni conformément à l'article 307 du Code pénal suisse[^62] .
 
 <sup>2</sup> Celui qui, sans motif légal, refuse de faire une déclaration ou de remettre des documents encourra les sanctions prévues à l'article 292 du Code pénal suisse.
 
-###### Art. 76 Secret de fonction[^59]
+###### Art. 76 Secret de fonction[^63]
 
 <sup>1</sup> L'article 12, alinéa 3 de la présente loi est applicable à la commission d'enquête et à ses membres.
 
@@ -896,7 +900,7 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 <sup>2</sup> En outre, il se réunit en séances extraordinaires si trente de ses membres ou le Conseil d'Etat le demandent, en indiquant l'objet de la convocation.
 
-###### Art. 82 Convocation, liste des matières[^60]
+###### Art. 82 Convocation, liste des matières[^64]
 
 <sup>1</sup> Le Bureau convoque le Grand Conseil par voie officielle.
 
@@ -920,7 +924,7 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 <sup>1</sup> A l'heure fixée dans la convocation, le président ouvre la séance. Il fait référence au serment. Il peut invoquer au nom du Grand Conseil la bénédiction divine sur les travaux de l'assemblée.
 
-###### Art. 86 Présences des députés[^61]
+###### Art. 86 Présences des députés[^65]
 
 <sup>1</sup> Le Secrétariat général du Grand Conseil est chargé d'enregistrer les présences des députés.
 
@@ -954,7 +958,7 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 <sup>4</sup> Par voie règlementaire, d'autres dispositions générales peuvent être prévues dans la stricte mesure nécessaire au bon déroulement et à l'efficacité des travaux de l'assemblée.
 
-###### Art. 91 Motion d'ordre[^62]
+###### Art. 91 Motion d'ordre[^66]
 
 <sup>1</sup> Toute opération du Grand Conseil peut être interrompue par une motion d'ordre.
 
@@ -1018,7 +1022,7 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 <sup>2</sup> Si le nombre des bulletins recueillis est supérieur à celui des bulletins délivrés, le vote est nul.
 
-###### Art. 100 Deuxième débat[^63]
+###### Art. 100 Deuxième débat[^67]
 
 <sup>1</sup> Tout projet de révision constitutionnelle, de loi ou de décret doit faire l'objet de deux débats au moins.
 
@@ -1028,7 +1032,7 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 <sup>4</sup> Sauf décision contraire de l'assemblée, le président peut, le cas échéant, faire voter par chapitre.
 
-###### Art. 101 Troisième débat[^64]
+###### Art. 101 Troisième débat[^68]
 
 <sup>1</sup> Un troisième débat, qui ne peut avoir lieu dans la même séance sauf décision contraire prise à une majorité des trois quarts présents, est nécessaire lorsque des amendements ou des sous-amendements ont été présentés et admis en second débat.
 
@@ -1077,7 +1081,7 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 <sup>3</sup> Le dépôt et le traitement d'une pétition n'a pas en soi d'effet suspensif sur les éventuelles procédures judiciaires ou administratives connexes en cours.
 
-###### Art. 106 Annonce et examen préalable[^65]
+###### Art. 106 Annonce et examen préalable[^69]
 
 <sup>1</sup> Tout dépôt d'une pétition est annoncé lors de la prochaine séance du Grand Conseil. Dès cette annonce, les pétitions sont tenues à la disposition des députés au Secrétariat général du Grand Conseil.
 
@@ -1149,15 +1153,15 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 <sup>3</sup> Après la réponse du Conseil d'Etat, l'auteur de la question peut demander qu'un débat soit inscrit à l'ordre du jour de la séance suivante du Grand Conseil. Cette demande, qui ne fait pas l'objet d'un débat, doit être soutenue par deux tiers des députés présents.
 
-<sup>4</sup> Le règlement[^7] fixe les modalités pratiques.
+<sup>4</sup> Le règlement[^9] fixe les modalités pratiques.
 
 ## Section III Simple question
 
-###### Art. 113 Objet et forme de la question[^66]
+###### Art. 113 Objet et forme de la question[^70]
 
 <sup>1</sup> La simple question consiste en une demande de renseignement écrite sur un objet déterminé du Gouvernement ou de son administration, ou sur des sujets d'actualité.
 
-###### Art. 114 Réponse du Conseil d'Etat[^67]
+###### Art. 114 Réponse du Conseil d'Etat[^71]
 
 <sup>1</sup> Le Conseil d'Etat répond par écrit, dans les quatre semaines suivant la réception de la question.
 
@@ -1193,7 +1197,7 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 <sup>1</sup> Le postulat charge le Conseil d'Etat d'étudier l'opportunité de prendre une mesure ou de légiférer dans un domaine particulier, et de dresser un rapport. Un rapport peut aussi être demandé sur toute autre question.
 
-###### Art. 119 Forme et effet[^68]
+###### Art. 119 Forme et effet[^72]
 
 <sup>1</sup> Motivé, le postulat expose la mesure souhaitée ou l'objet du rapport demandé.
 
@@ -1207,7 +1211,7 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 ## Section VI Motion
 
-###### Art. 120 Objet[^69]
+###### Art. 120 Objet[^73]
 
 <sup>1</sup> La motion est une proposition soumise au Grand Conseil chargeant le Conseil d'Etat ou une commission parlementaire de présenter un projet de loi ou de décret. Elle est motivée et expose le sens de la législation souhaitée.
 
@@ -1217,13 +1221,13 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 <sup>4</sup> …
 
-###### Art. 120a Procédure[^70]
+###### Art. 120a Procédure[^74]
 
 <sup>1</sup> La motion est adressée aux députés avant d'être mise à l'ordre du jour d'une prochaine séance. Lors du développement oral, l'auteur de la motion présente brièvement ses conclusions et une synthèse de ses arguments.
 
 <sup>2</sup> Si l'auteur de la motion souhaite à titre exceptionnel que celle-ci soit traitée par une commission parlementaire après sa prise en considération, il doit l'indiquer expressément dans son développement écrit, adressé au président.
 
-###### Art. 121 Renvoi immédiat à une commission[^71]
+###### Art. 121 Renvoi immédiat à une commission[^75]
 
 <sup>1</sup> La motion est renvoyée à une commission chargée de préaviser sur sa prise en considération :
 
@@ -1234,7 +1238,7 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 <sup>2</sup> La décision par laquelle le Bureau charge une commission de l'examen et du préavis de cette motion est communiquée à tous les députés.
 
-###### Art. 122 Commission[^72]
+###### Art. 122 Commission[^76]
 
 <sup>1</sup> L'auteur de la motion fait partie de droit de la commission, sauf si la motion est renvoyée à l'examen d'une commission thématique dont il n'est pas membre ; dans ce dernier cas, il est invité aux travaux de la commission avec voix consultative.
 
@@ -1246,7 +1250,7 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 <sup>3</sup> Si l'auteur de la motion a requis son traitement par une commission parlementaire, la commission doit, si elle conclut à la prise en considération, également indiquer si elle préavise en faveur d'un renvoi au Conseil d'Etat ou à titre exceptionnel à une commission, conformément à l'article 126a.
 
-###### Art. 123 Transformation en postulat[^73]
+###### Art. 123 Transformation en postulat[^77]
 
 <sup>1</sup> Sur proposition d'un député, de la commission ou du Conseil d'Etat, le Grand Conseil peut, jusqu'à sa prise en considération, transformer une motion en un postulat.
 
@@ -1258,7 +1262,7 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 <sup>1</sup> L'auteur de la motion peut la retirer jusqu'au moment où le Grand Conseil prend sa décision sur sa prise en considération.
 
-###### Art. 125 Prise en considération[^74]
+###### Art. 125 Prise en considération[^78]
 
 <sup>1</sup> Lorsqu'il statue sur la prise en considération, le Grand Conseil peut :
 
@@ -1268,13 +1272,13 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 <sup>2</sup> Lorsqu'il prend la motion en considération, le Grand Conseil décide s'il la renvoie au Conseil d'Etat ou à titre exceptionnel à une commission, si l'auteur a requis expressément cette dernière possibilité.
 
-###### Art. 126 Effet d'une motion renvoyée au Conseil d'Etat[^75]
+###### Art. 126 Effet d'une motion renvoyée au Conseil d'Etat[^79]
 
 <sup>1</sup> Une fois acceptée, la motion est impérative pour le Conseil d'Etat, qui doit présenter un projet de loi ou de décret dans le sens demandé.
 
 <sup>2</sup> Le Conseil d'Etat peut accompagner celui-ci d'un contre-projet, auquel cas la procédure de l'article 132 s'applique.
 
-###### Art. 126a Procédure de traitement de la motion par une commission[^76]
+###### Art. 126a Procédure de traitement de la motion par une commission[^80]
 
 <sup>1</sup> Lorsque la motion prise en considération est renvoyée à une commission, le Bureau du Grand Conseil met en oeuvre cette dernière.
 
@@ -1286,14 +1290,14 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 ## Section VII Initiative
 
-###### Art. 127 Objet[^77]
+###### Art. 127 Objet[^81]
 
 <sup>1</sup> L'initiative consiste à :
 
 - proposer un projet de loi, de décret ou de révision constitutionnelle partielle rédigé de toutes pièces ;
 - proposer d'exercer le droit d'initiative du canton auprès de l'Assemblée fédérale (art. 134).
 
-###### Art. 128 Procédure[^78]
+###### Art. 128 Procédure[^82]
 
 <sup>1</sup> Sous réserve des alinéas qui suivent, les articles 120a à 122, 124 et 125 sont applicables au traitement de l'initiative.
 
@@ -1301,13 +1305,13 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 <sup>3</sup> En cas de prise en considération, le Grand Conseil ne peut renvoyer l'initiative à une commission.
 
-###### Art. 129 …[^79]
+###### Art. 129 …[^83]
 
-###### Art. 130 …[^80]
+###### Art. 130 …[^84]
 
-###### Art. 131 …[^81]
+###### Art. 131 …[^85]
 
-###### Art. 132 Effet de la prise en considération[^82]
+###### Art. 132 Effet de la prise en considération[^86]
 
 <sup>1</sup> Lorsque l'initiative est prise en considération, elle est renvoyée au Conseil d'Etat pour préavis dans le délai que fixe le Grand Conseil.
 
@@ -1319,9 +1323,9 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 <sup>5</sup> L'auteur de l'initiative peut toujours la retirer jusqu'à son acceptation définitive. Un autre député, une commission ou un groupe peut déclarer la reprendre, auquel cas la procédure se poursuit.
 
-###### Art. 133 …[^83]
+###### Art. 133 …[^87]
 
-###### Art. 134 Initiative du canton auprès de l'Assemblée fédérale[^84]
+###### Art. 134 Initiative du canton auprès de l'Assemblée fédérale[^88]
 
 <sup>1</sup> La procédure prévue à l'article 132, alinéas 1 et 3 est applicable à l'exercice des droits attribués au Grand Conseil par l'article 109, alinéa 2 de la Constitution, sous réserve des dispositions ci-après.
 
@@ -1337,7 +1341,7 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 ## Section VIII Résolution
 
-###### Art. 136 Objet et procédure[^85]
+###### Art. 136 Objet et procédure[^89]
 
 <sup>1</sup> Chaque député, chaque commission ou chaque groupe peut proposer au Grand Conseil de formuler une déclaration ou un voeu sous la forme d'une résolution, si vingt députés au moins les soutiennent. Elle est en relation avec un objet traité ou avec l'actualité et n'a pas d'effet contraignant pour son destinataire.
 
@@ -1349,7 +1353,7 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 ###### Art. 137 Participation du Conseil d'Etat
 
-<sup>1</sup> Le Conseil d'Etat a, dans ses relations avec le Grand Conseil, les droits et les devoirs résultant de la Constitution et de la présente loi.
+<sup>1</sup> Le Conseil d'Etat a, dans ses relations avec le Grand Conseil, les droits et les devoirs résultant de la Constitution[^1] et de la présente loi.
 
 <sup>2</sup> Le Conseil d'Etat doit être représenté lorsque le Grand Conseil siège. Ses membres sont présents lors de la discussion de la gestion, du budget et des comptes de leur département.
 
@@ -1395,7 +1399,7 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 <sup>3</sup> Les prises de vues et de son ou leurs retransmissions par les journalistes accrédités sont en principe autorisées. Elles ne doivent pas perturber le déroulement des débats parlementaires, ni porter atteinte à des intérêts importants ou à la protection de la personnalité.
 
-###### Art. 143 Huis clos[^86]
+###### Art. 143 Huis clos[^90]
 
 <sup>1</sup> L'assemblée peut, sur proposition du président, d'un député ou du Conseil d'Etat, décider le huis clos pour la délibération d'une affaire, si la protection d'intérêts majeurs de l'Etat ou des motifs inhérents à la protection de la personnalité l'exigent. Pour les élections des membres de la Commission de présentation, des juges et juges suppléants du Tribunal cantonal, du procureur général et des membres de la Cour des comptes, il y a, d'office, huis clos.
 
@@ -1475,7 +1479,7 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 ## Section I Elections judiciaires
 
-###### Art. 154 Juges cantonaux[^87]
+###### Art. 154 Juges cantonaux[^91]
 
 <sup>1</sup> Au début de la législature, le Grand Conseil élit pour cinq ans les juges et les juges suppléants au Tribunal cantonal, sur préavis de la Commission de présentation.
 
@@ -1487,7 +1491,7 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 <sup>5</sup> Il n'y a qu'un seul tour de scrutin. Le candidat qui a recueilli plus de la moitié des suffrages valables est élu. Celui qui n'a pas recueilli cette majorité peut être candidat à l'élection complémentaire subséquente.
 
-###### Art. 155 Election complémentaire[^88]
+###### Art. 155 Election complémentaire[^92]
 
 <sup>1</sup> Lorsque le siège d'un juge devient vacant et n'est pas repourvu à l'interne (art. 68, al. 1ter LOJV), le Grand Conseil procède à une élection complémentaire sur préavis de la Commission de présentation.
 
@@ -1509,7 +1513,7 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 <sup>6</sup> Exceptionnellement, lorsqu'il n'y a pas de compétition et en cas d'assentiment unanime de l'assemblée, l'élection peut avoir lieu à mains levées.
 
-###### Art. 156 Publicité de l'élection et inscription[^89]
+###### Art. 156 Publicité de l'élection et inscription[^93]
 
 <sup>1</sup> L'élection complémentaire est annoncée par au moins une publication dans la Feuille des avis officiels.
 
@@ -1519,17 +1523,17 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 <sup>4</sup> Les dossiers sont remis à la Commission de présentation, puis tenus à disposition des députés.
 
-## Section Ibis Election du procureur général[^90]
+## Section Ibis Election du procureur général[^94]
 
-###### Art. 156a Procureur général[^91]
+###### Art. 156a Procureur général[^95]
 
-<sup>1</sup> L'élection du procureur général est régie par l'article 7 de la loi sur le Ministère public[^92] .
+<sup>1</sup> L'élection du procureur général est régie par l'article 7 de la loi sur le Ministère public[^96] .
 
 <sup>2</sup> Les articles 155 et 156 de la présente loi sont applicables par analogie à l'élection du procureur général.
 
 ## Section II Election des membres de la Cour des comptes
 
-###### Art. 157 Membres de la Cour des comptes[^93]
+###### Art. 157 Membres de la Cour des comptes[^97]
 
 <sup>1</sup> Le Grand Conseil élit pour six ans les membres de la Cour des comptes, sur préavis de la Commission de présentation.
 
@@ -1541,19 +1545,19 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 <sup>5</sup> …
 
-###### Art. 158 …[^94]
+###### Art. 158 …[^98]
 
-###### Art. 159 …[^95]
+###### Art. 159 …[^99]
 
-## Section IIbis Election des assesseurs[^96]
+## Section IIbis Election des assesseurs[^100]
 
-###### Art. 159a[^97]
+###### Art. 159a[^101]
 
 <sup>1</sup> Les articles 154 à 156 sont applicables par analogie à l'élection des assesseurs à la Cour de droit administratif et public ainsi qu'à la Cour des assurances sociales du Tribunal cantonal ; le préavis des experts de la Commission de présentation n'est toutefois pas requis.
 
 ## Section III Commission de présentation
 
-###### Art. 160 Nomination[^98]
+###### Art. 160 Nomination[^102]
 
 <sup>1</sup> La Commission de présentation est composée de neuf députés et quatre experts indépendants. Les experts ne sont pas les mêmes selon qu'il s'agisse d'une part de l'élection des juges cantonaux et du procureur général et d'autre part de l'élection des membres de la Cour des comptes.
 
@@ -1568,15 +1572,15 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 <sup>5</sup> Le choix des experts indépendants repose sur leurs qualifications, qui doivent être propres à assurer que les juges et juges suppléants du Tribunal cantonal et le procureur général d'une part, et les membres de la Cour des comptes, d'autre part, remplissent les conditions posées par la loi.
 
-###### Art. 161 Audition des candidats[^99] – a) à une élection
+###### Art. 161 Audition des candidats[^103] – a) à une élection
 
-<sup>1</sup> La Commission de présentation peut convoquer les candidats ou requérir des compléments d'informations, aux fins de vérifier si les conditions posées par la présente loi ou la loi sur la Cour des comptes[^30] sont remplies.
+<sup>1</sup> La Commission de présentation peut convoquer les candidats ou requérir des compléments d'informations, aux fins de vérifier si les conditions posées par la présente loi ou la loi sur la Cour des comptes[^33] sont remplies.
 
-###### Art. 162 b) à une réélection[^100]
+###### Art. 162 b) à une réélection[^104]
 
 <sup>1</sup> Au cas où la Commission de présentation envisagerait de donner un préavis négatif à une réélection, elle entend le candidat concerné.
 
-###### Art. 163 Préavis[^101]
+###### Art. 163 Préavis[^105]
 
 <sup>1</sup> La Commission de présentation remet son préavis motivé au Grand Conseil, par l'intermédiaire de son Bureau, une semaine au plus tard avant la date de l'élection.
 
@@ -1588,7 +1592,7 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 ###### Art. 165 Règlement
 
-<sup>1</sup> Sur proposition du Bureau ou d'un député, le Grand Conseil adopte un règlement[^7] qui précise son fonctionnement et qui est publié.
+<sup>1</sup> Sur proposition du Bureau ou d'un député, le Grand Conseil adopte un règlement[^9] qui précise son fonctionnement et qui est publié.
 
 <sup>2</sup> Les articles 92 et suivants sont applicables par analogie.
 
@@ -1605,109 +1609,110 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 <sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 84, alinéa 1, lettre a) de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
 
 [^1]: Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
-[^2]: Loi du 16.05.1989 sur l'exercice des droits politiques (BLV 160.01)
-[^3]: Historique: Modif. 7 du 05.04.2011 (Modification Al. 1,3-6; entrée en vigueur au 01.07.2011; Introduction Al. 1bis; entrée en vigueur au 01.07.2011)
-[^4]: Historique: Modif. 7 du 05.04.2011 (Abrogation Art. 11; entrée en vigueur au 01.07.2011)
-[^5]: Historique: Modif. 7 du 05.04.2011 (Introduction Al. 2bis; entrée en vigueur au 01.07.2011; Modification Al. 3; entrée en vigueur au 01.07.2011)
-[^6]: Historique: Modif. 7 du 05.04.2011 (Modification Al. 1,5; entrée en vigueur au 01.07.2011; Introduction Al. 3bis; entrée en vigueur au 01.07.2011)
-[^7]: Règlement du 29.05.2007 d'application de la loi du 08.05.2007 sur le Grand Conseil ( BLV 171.01.1)
-[^8]: Historique: Modif. 3 du 19.05.2009 (Modification Al. 1; entrée en vigueur au 01.01.2011; Abrogation Al. 2-6; entrée en vigueur au 01.01.2011)
-[^9]: Loi du 19.05.2009 d'introduction du Code de procédure pénale suisse ( BLV 312.01)
-[^10]: Historique: Modif. 18 du 20.04.2021 (Introduction Al. 4; entrée en vigueur au 01.07.2021)
-[^11]: Historique: Modif. 3 du 19.05.2009 (Introduction Al. 4bis; entrée en vigueur au 01.01.2011) / Modif. 21 du 21.12.2022 (Introduction Al. 3bis; entrée en vigueur au 01.04.2023)
-[^12]: Historique: Modif. 17 du 13.12.2017 (Introduction Al. 3; entrée en vigueur au 01.03.2018)
-[^13]: Historique: Modif. 7 du 05.04.2011 (Modification Al. 1; entrée en vigueur au 01.07.2011) / Modif. 11 du 04.06.2013 (Introduction Al. 2; entrée en vigueur au 01.09.2013)
-[^14]: Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
-[^15]: Décret du 05.05.2009 fixant la rémunération du secrétaire général du Grand Conseil pour la législature 2013-2017 (BLV 171.015)
-[^16]: Historique: Modif. 13 du 24.03.2015 (Modification Al. t,1-3; entrée en vigueur au 01.07.2017; Introduction Al. 4; entrée en vigueur au 01.07.2017)
-[^17]: Historique: Modif. 13 du 24.03.2015 (Introduction Art. 32a; entrée en vigueur au 01.07.2017)
-[^18]: Historique: Modif. 7 du 05.04.2011 (Modification Al. 7; entrée en vigueur au 01.07.2011)
-[^19]: Historique: Modif. 23 du 19.11.2024 (Modification Al. 1; entrée en vigueur au 01.03.2025; Introduction Al. 5; entrée en vigueur au 01.03.2025)
-[^20]: Loi du 20.09.2005 sur les finances (BLV 610.11)
-[^21]: Historique: Modif. 7 du 05.04.2011 (Modification Al. 1; entrée en vigueur au 01.07.2011)
-[^22]: Historique: Modif. 7 du 05.04.2011 (Modification Al. 2-3; entrée en vigueur au 01.07.2011)
-[^23]: Historique: Modif. 7 du 05.04.2011 (Modification Al. 1; entrée en vigueur au 01.07.2011; Introduction Al. 2-6; entrée en vigueur au 01.07.2011)
-[^24]: Historique: Modif. 13 du 24.03.2015 (Modification Al. t,3; entrée en vigueur au 01.07.2017)
-[^25]: Historique: Modif. 7 du 05.04.2011 (Modification Art. 49; entrée en vigueur au 01.07.2011)
-[^26]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 49a; entrée en vigueur au 01.07.2011)
-[^27]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 49b; entrée en vigueur au 01.07.2011)
-[^28]: Historique: Modif. 7 du 05.04.2011 (Modification Art. 50; entrée en vigueur au 01.07.2011) / Modif. 10 du 12.03.2013 (Modification Al. 5,7; entrée en vigueur au 01.01.2014)
-[^29]: Loi du 12.03.2013 sur le Contrôle cantonal des finances (BLV 614.11)
-[^30]: Loi du 12.03.2013 sur la Cour des comptes (BLV 614.05)
-[^31]: Historique: Modif. 6 du 08.03.2011 (Modification Al. 1 Tiret 1; entrée en vigueur au 01.06.2011) / Modif. 10 du 12.03.2013 (Modification Al. 1; entrée en vigueur au 01.01.2014)
-[^32]: Historique: Modif. 2 du 05.05.2009 (Introduction Art. 56a; entrée en vigueur au 05.05.2009) / Modif. 12 du 24.09.2013 (Modification Al. 1; entrée en vigueur au 01.01.2014) / Modif. 20 du 24.05.2022 (Modification Al. 1; entrée en vigueur au 01.01.2023; Introduction Art. 59a; entrée en vigueur au 01.01.2023; Introduction Art. 59b; entrée en vigueur au 01.01.2023; Introduction Art. 59c; entrée en vigueur au 01.01.2023; Introduction Art. 160a; entrée en vigueur au 01.01.2023; Introduction Art. 163, Al. 2; entrée en vigueur au 01.01.2023; Introduction Art. 167a; entrée en vigueur au 01.01.2023)
-[^33]: Historique: Modif. 6 du 08.03.2011 (Introduction ; entrée en vigueur au 01.06.2011) / Modif. 20 du 24.05.2022 (Abrogation ; entrée en vigueur au 01.01.2023)
-[^34]: Historique: Modif. 6 du 08.03.2011 (Introduction Art. 58a; entrée en vigueur au 01.06.2011) / Modif. 20 du 24.05.2022 (Abrogation tArt; entrée en vigueur au 01.01.2023; Abrogation Al. 1-5; entrée en vigueur au 01.01.2023; Introduction Art. 59a; entrée en vigueur au 01.01.2023; Introduction Art. 59b; entrée en vigueur au 01.01.2023; Introduction Art. 59c; entrée en vigueur au 01.01.2023; Introduction Art. 160a; entrée en vigueur au 01.01.2023; Introduction Art. 163, Al. 2; entrée en vigueur au 01.01.2023; Introduction Art. 167a; entrée en vigueur au 01.01.2023)
-[^35]: Historique: Modif. 9 du 29.05.2012 (Modification Al. 2; entrée en vigueur au 01.07.2012)
-[^36]: Décret du 29.05.2012 arrêtant la liste des commissions thématiques pour la législature 2012-2017 (BLV 171.013)
-[^37]: Historique: Modif. 5 du 21.09.2010 (Modification Al. 5; entrée en vigueur au 01.12.2010)
-[^38]: Historique: Modif. 8 du 07.02.2012 (Introduction Art. 63a; entrée en vigueur au 01.07.2012)
-[^39]: Historique: Modif. 8 du 07.02.2012 (Introduction Art. 63b; entrée en vigueur au 01.07.2012) / Modif. 14 du 02.02.2016 (Modification Al. 1,5; entrée en vigueur au 01.07.2016; Introduction Al. 1bis, 1ter; entrée en vigueur au 01.07.2016; Abrogation Al. 4; entrée en vigueur au 01.07.2016)
-[^40]: Historique: Modif. 8 du 07.02.2012 (Introduction Art. 63c; entrée en vigueur au 01.07.2012)
-[^41]: Historique: Modif. 8 du 07.02.2012 (Introduction Art. 63d; entrée en vigueur au 01.07.2012)
-[^42]: Loi fédérale du 16.12.2005 sur les étrangers et l'intégration (RS 142.20)
-[^43]: Historique: Modif. 8 du 07.02.2012 (Introduction Art. 63e; entrée en vigueur au 01.07.2012)
-[^44]: Historique: Modif. 8 du 07.02.2012 (Introduction Art. 63f; entrée en vigueur au 01.07.2012)
-[^45]: Historique: Modif. 8 du 07.02.2012 (Introduction Art. 63g; entrée en vigueur au 01.07.2012) / Modif. 24 du 17.12.2025 (Modification Al. 2; entrée en vigueur au 01.04.2026)
-[^46]: Historique: Modif. 8 du 07.02.2012 (Introduction Art. 63h; entrée en vigueur au 01.07.2012) / Modif. 14 du 02.02.2016 (Modification Al. 1-4; entrée en vigueur au 01.07.2016; Introduction Al. 5; entrée en vigueur au 01.07.2016)
-[^47]: Historique: Modif. 8 du 07.02.2012 (Introduction Art. 63i; entrée en vigueur au 01.07.2012)
-[^48]: Historique: Modif. 8 du 07.02.2012 (Introduction Art. 63j; entrée en vigueur au 01.07.2012)
-[^49]: Historique: Modif. 8 du 07.02.2012 (Introduction Art. 63k; entrée en vigueur au 01.07.2012) / Modif. 14 du 02.02.2016 (Modification Al. 1; entrée en vigueur au 01.07.2016)
-[^50]: Historique: Modif. 7 du 05.04.2011 (Modification Al. 1; entrée en vigueur au 01.07.2011)
-[^51]: Historique: Modif. 7 du 05.04.2011 (Modification Al. 1; entrée en vigueur au 01.07.2011)
-[^52]: Historique: Modif. 3 du 19.05.2009 (Modification Al. 3; entrée en vigueur au 01.01.2011)
-[^53]: Historique: Modif. 13 du 24.03.2015 (Modification Al. 2; entrée en vigueur au 01.07.2017)
-[^54]: Historique: Modif. 1 du 28.10.2008 (Modification Al. 2; entrée en vigueur au 01.01.2009)
-[^55]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
-[^56]: Historique: Modif. 3 du 19.05.2009 (Modification Al. 1 c; entrée en vigueur au 01.01.2011)
-[^57]: Historique: Modif. 4 du 16.12.2009 (Modification Al. 1; entrée en vigueur au 01.01.2011)
-[^58]: Code de procédure civile suisse du 19.12.2008 (RS 272)
-[^59]: Historique: Modif. 7 du 05.04.2011 (Modification Al. 1-3; entrée en vigueur au 01.07.2011)
-[^60]: Historique: Modif. 7 du 05.04.2011 (Modification Al. 2; entrée en vigueur au 01.07.2011)
-[^61]: Historique: Modif. 7 du 05.04.2011 (Modification Art. 86; entrée en vigueur au 01.07.2011)
-[^62]: Historique: Modif. 7 du 05.04.2011 (Modification Al. 1-5; entrée en vigueur au 01.07.2011)
-[^63]: Historique: Modif. 7 du 05.04.2011 (Modification Al. 2; entrée en vigueur au 01.07.2011)
-[^64]: Historique: Modif. 7 du 05.04.2011 (Modification Al. 1; entrée en vigueur au 01.07.2011)
-[^65]: Historique: Modif. 16 du 07.02.2017 (Modification Al. 2; entrée en vigueur au 01.07.2017)
-[^66]: Historique: Modif. 7 du 05.04.2011 (Modification Al. 1; entrée en vigueur au 01.07.2011)
-[^67]: Historique: Modif. 7 du 05.04.2011 (Modification Al. 1; entrée en vigueur au 01.07.2011)
-[^68]: Historique: Modif. 7 du 05.04.2011 (Modification Al. 2; entrée en vigueur au 01.07.2011; Introduction Al. 4-5; entrée en vigueur au 01.07.2011)
-[^69]: Historique: Modif. 7 du 05.04.2011 (Modification Al. t,1; entrée en vigueur au 01.07.2011; Abrogation Al. 2-4; entrée en vigueur au 01.07.2011)
-[^70]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 120a; entrée en vigueur au 01.07.2011)
-[^71]: Historique: Modif. 7 du 05.04.2011 (Modification Al. 1; entrée en vigueur au 01.07.2011; Introduction Al. 1bis; entrée en vigueur au 01.07.2011)
-[^72]: Historique: Modif. 7 du 05.04.2011 (Modification Al. 2; entrée en vigueur au 01.07.2011; Introduction Al. 3; entrée en vigueur au 01.07.2011)
-[^73]: Historique: Modif. 7 du 05.04.2011 (Modification Al. 2; entrée en vigueur au 01.07.2011)
-[^74]: Historique: Modif. 7 du 05.04.2011 (Modification Al. 2; entrée en vigueur au 01.07.2011)
-[^75]: Historique: Modif. 7 du 05.04.2011 (Modification Al. 2; entrée en vigueur au 01.07.2011)
-[^76]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 126a; entrée en vigueur au 01.07.2011)
-[^77]: Historique: Modif. 7 du 05.04.2011 (Modification Al. 1; entrée en vigueur au 01.07.2011)
-[^78]: Historique: Modif. 7 du 05.04.2011 (Modification Al. 1-2; entrée en vigueur au 01.07.2011; Introduction Al. 3; entrée en vigueur au 01.07.2011)
-[^79]: Historique: Modif. 7 du 05.04.2011 (Abrogation Art. 129; entrée en vigueur au 01.07.2011)
-[^80]: Historique: Modif. 7 du 05.04.2011 (Abrogation Art. 130; entrée en vigueur au 01.07.2011)
-[^81]: Historique: Modif. 7 du 05.04.2011 (Abrogation Art. 131; entrée en vigueur au 01.07.2011)
-[^82]: Historique: Modif. 7 du 05.04.2011 (Modification Al. t,1,3,5; entrée en vigueur au 01.07.2011)
-[^83]: Historique: Modif. 7 du 05.04.2011 (Abrogation Art. 133; entrée en vigueur au 01.07.2011)
-[^84]: Historique: Modif. 7 du 05.04.2011 (Modification Al. t,2; entrée en vigueur au 01.07.2011; Abrogation Al. 3; entrée en vigueur au 01.07.2011)
-[^85]: Historique: Modif. 7 du 05.04.2011 (Modification Al. 3; entrée en vigueur au 01.07.2011)
-[^86]: Historique: Modif. 3 du 19.05.2009 (Modification Al. 1; entrée en vigueur au 01.01.2011) / Modif. 20 du 24.05.2022 (Introduction Art. 59a; entrée en vigueur au 01.01.2023; Introduction Art. 59b; entrée en vigueur au 01.01.2023; Introduction Art. 59c; entrée en vigueur au 01.01.2023; Modification Al. 1; entrée en vigueur au 01.01.2023; Introduction Art. 160a; entrée en vigueur au 01.01.2023; Introduction Art. 163, Al. 2; entrée en vigueur au 01.01.2023; Introduction Art. 167a; entrée en vigueur au 01.01.2023)
-[^87]: Historique: Modif. 20 du 24.05.2022 (Introduction Art. 59a; entrée en vigueur au 01.01.2023; Introduction Art. 59b; entrée en vigueur au 01.01.2023; Introduction Art. 59c; entrée en vigueur au 01.01.2023; Modification Al. 1-2; entrée en vigueur au 01.01.2023; Introduction Art. 160a; entrée en vigueur au 01.01.2023; Introduction Art. 163, Al. 2; entrée en vigueur au 01.01.2023; Introduction Art. 167a; entrée en vigueur au 01.01.2023)
-[^88]: Historique: Modif. 7 du 05.04.2011 (Modification Al. 2; entrée en vigueur au 01.07.2011; Introduction Al. 2bis-2quater; entrée en vigueur au 01.07.2011) / Modif. 15 du 17.01.2017 (Modification Al. 1; entrée en vigueur au 01.05.2017; Introduction Al. 1bis; entrée en vigueur au 01.05.2017) / Modif. 20 du 24.05.2022 (Introduction Art. 59a; entrée en vigueur au 01.01.2023; Introduction Art. 59b; entrée en vigueur au 01.01.2023; Introduction Art. 59c; entrée en vigueur au 01.01.2023; Modification Al. 1,1bis; entrée en vigueur au 01.01.2023; Introduction Art. 160a; entrée en vigueur au 01.01.2023; Introduction Art. 163, Al. 2; entrée en vigueur au 01.01.2023; Introduction Art. 167a; entrée en vigueur au 01.01.2023)
-[^89]: Historique: Modif. 7 du 05.04.2011 (Modification Al. 2-3; entrée en vigueur au 01.07.2011) / Modif. 20 du 24.05.2022 (Introduction Art. 59a; entrée en vigueur au 01.01.2023; Introduction Art. 59b; entrée en vigueur au 01.01.2023; Introduction Art. 59c; entrée en vigueur au 01.01.2023; Modification Al. 4; entrée en vigueur au 01.01.2023; Introduction Art. 160a; entrée en vigueur au 01.01.2023; Introduction Art. 163, Al. 2; entrée en vigueur au 01.01.2023; Introduction Art. 167a; entrée en vigueur au 01.01.2023)
-[^90]: Historique: Modif. 3 du 19.05.2009 (Introduction ; entrée en vigueur au 01.01.2011) / Modif. 20 du 24.05.2022 (Modification ; entrée en vigueur au 01.01.2023)
-[^91]: Historique: Modif. 3 du 19.05.2009 (Introduction Art. 156a; entrée en vigueur au 01.01.2011) / Modif. 20 du 24.05.2022 (Introduction Art. 59a; entrée en vigueur au 01.01.2023; Introduction Art. 59b; entrée en vigueur au 01.01.2023; Introduction Art. 59c; entrée en vigueur au 01.01.2023; Modification tArt; entrée en vigueur au 01.01.2023; Modification Al. 1-2; entrée en vigueur au 01.01.2023; Introduction Art. 160a; entrée en vigueur au 01.01.2023; Introduction Art. 163, Al. 2; entrée en vigueur au 01.01.2023; Introduction Art. 167a; entrée en vigueur au 01.01.2023)
-[^92]: Loi du 19.05.2009 sur le Ministère public ( BLV 173.21)
-[^93]: Historique: Modif. 7 du 05.04.2011 (Modification Al. 2; entrée en vigueur au 01.07.2011; Abrogation Al. 3-5; entrée en vigueur au 01.07.2011)
-[^94]: Historique: Modif. 7 du 05.04.2011 (Abrogation Art. 158; entrée en vigueur au 01.07.2011)
-[^95]: Historique: Modif. 7 du 05.04.2011 (Abrogation Art. 159; entrée en vigueur au 01.07.2011)
-[^96]: Historique: Modif. 7 du 05.04.2011 (Introduction ; entrée en vigueur au 01.07.2011)
-[^97]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 159a; entrée en vigueur au 01.07.2011)
-[^98]: Historique: Modif. 3 du 19.05.2009 (Modification Al. 1,4,5; entrée en vigueur au 01.01.2011) / Modif. 13 du 24.03.2015 (Modification Al. 2; entrée en vigueur au 01.07.2017) / Modif. 20 du 24.05.2022 (Introduction Art. 59a; entrée en vigueur au 01.01.2023; Introduction Art. 59b; entrée en vigueur au 01.01.2023; Introduction Art. 59c; entrée en vigueur au 01.01.2023; Modification Al. 1,4; entrée en vigueur au 01.01.2023; Abrogation Al. 4, a-b; entrée en vigueur au 01.01.2023; Modification Al. 5; entrée en vigueur au 01.01.2023; Introduction Art. 160a; entrée en vigueur au 01.01.2023; Introduction Art. 163, Al. 2; entrée en vigueur au 01.01.2023; Introduction Art. 167a; entrée en vigueur au 01.01.2023)
-[^99]: Historique: Modif. 20 du 24.05.2022 (Introduction Art. 59a; entrée en vigueur au 01.01.2023; Introduction Art. 59b; entrée en vigueur au 01.01.2023; Introduction Art. 59c; entrée en vigueur au 01.01.2023; Introduction Art. 160a; entrée en vigueur au 01.01.2023; Modification Al. 1; entrée en vigueur au 01.01.2023; Introduction Art. 163, Al. 2; entrée en vigueur au 01.01.2023; Introduction Art. 167a; entrée en vigueur au 01.01.2023)
-[^100]: Historique: Modif. 20 du 24.05.2022 (Introduction Art. 59a; entrée en vigueur au 01.01.2023; Introduction Art. 59b; entrée en vigueur au 01.01.2023; Introduction Art. 59c; entrée en vigueur au 01.01.2023; Introduction Art. 160a; entrée en vigueur au 01.01.2023; Modification Al. 1; entrée en vigueur au 01.01.2023; Introduction Art. 163, Al. 2; entrée en vigueur au 01.01.2023; Introduction Art. 167a; entrée en vigueur au 01.01.2023)
-[^101]: Historique: Modif. 20 du 24.05.2022 (Introduction Art. 59a; entrée en vigueur au 01.01.2023; Introduction Art. 59b; entrée en vigueur au 01.01.2023; Introduction Art. 59c; entrée en vigueur au 01.01.2023; Introduction Art. 160a; entrée en vigueur au 01.01.2023; Introduction Al. 2; entrée en vigueur au 01.01.2023; Introduction Art. 167a; entrée en vigueur au 01.01.2023)
-[^102]: Voir l'organigramme de l'Etat de Vaud
-[^103]: Constitution fédérale de la Confédération suisse du 18.04.1999, RS 101
-[^104]: Règlement du 29.05.2007 d'application de la loi du 08.05.2007 sur le Grand Conseil (BLV 171.01.1)
-[^105]: Loi du 12.11.2001 sur le personnel de l’Etat de Vaud (BLV 172.31)
-[^106]: Code pénal suisse du 21.12.1937, RS 311.0
-[^107]: Loi du 05.10.2021 sur l'exercice des droits politiques (BLV 160.01)
+[^2]: Constitution fédérale de la Confédération suisse du 18.04.1999, RS 101
+[^3]: Loi du 16.05.1989 sur l'exercice des droits politiques (BLV 160.01)
+[^4]: Historique: Modif. 19 du 18.05.2021 (Introduction Art. 9a; entrée en vigueur au 01.09.2021)
+[^5]: Historique: Modif. 7 du 05.04.2011 (Modification Al. 1,3-6; entrée en vigueur au 01.07.2011; Introduction Al. 1bis; entrée en vigueur au 01.07.2011)
+[^6]: Historique: Modif. 7 du 05.04.2011 (Abrogation Art. 11; entrée en vigueur au 01.07.2011)
+[^7]: Historique: Modif. 7 du 05.04.2011 (Introduction Al. 2bis; entrée en vigueur au 01.07.2011; Modification Al. 3; entrée en vigueur au 01.07.2011)
+[^8]: Historique: Modif. 7 du 05.04.2011 (Modification Al. 1,5; entrée en vigueur au 01.07.2011; Introduction Al. 3bis; entrée en vigueur au 01.07.2011)
+[^9]: Règlement du 29.05.2007 d'application de la loi du 08.05.2007 sur le Grand Conseil (BLV 171.01.1)
+[^10]: Historique: Modif. 3 du 19.05.2009 (Modification Al. 1; entrée en vigueur au 01.01.2011; Abrogation Al. 2-6; entrée en vigueur au 01.01.2011)
+[^11]: Loi du 19.05.2009 d'introduction du Code de procédure pénale suisse ( BLV 312.01)
+[^12]: Historique: Modif. 18 du 20.04.2021 (Introduction Al. 4; entrée en vigueur au 01.07.2021)
+[^13]: Historique: Modif. 3 du 19.05.2009 (Introduction Al. 4bis; entrée en vigueur au 01.01.2011) / Modif. 21 du 21.12.2022 (Introduction Al. 3bis; entrée en vigueur au 01.04.2023)
+[^14]: Historique: Modif. 17 du 13.12.2017 (Introduction Al. 3; entrée en vigueur au 01.03.2018)
+[^15]: Historique: Modif. 7 du 05.04.2011 (Modification Al. 1; entrée en vigueur au 01.07.2011) / Modif. 11 du 04.06.2013 (Introduction Al. 2; entrée en vigueur au 01.09.2013)
+[^16]: Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
+[^17]: Décret du 05.05.2009 fixant la rémunération du secrétaire général du Grand Conseil pour la législature 2013-2017 (BLV 171.015)
+[^18]: Historique: Modif. 13 du 24.03.2015 (Modification Al. t,1-3; entrée en vigueur au 01.07.2017; Introduction Al. 4; entrée en vigueur au 01.07.2017)
+[^19]: Historique: Modif. 13 du 24.03.2015 (Introduction Art. 32a; entrée en vigueur au 01.07.2017)
+[^20]: Historique: Modif. 7 du 05.04.2011 (Modification Al. 7; entrée en vigueur au 01.07.2011)
+[^21]: Voir l'organigramme de l'Etat de Vaud
+[^22]: Historique: Modif. 23 du 19.11.2024 (Modification Al. 1; entrée en vigueur au 01.03.2025; Introduction Al. 5; entrée en vigueur au 01.03.2025)
+[^23]: Loi du 20.09.2005 sur les finances (BLV 610.11)
+[^24]: Historique: Modif. 7 du 05.04.2011 (Modification Al. 1; entrée en vigueur au 01.07.2011)
+[^25]: Historique: Modif. 7 du 05.04.2011 (Modification Al. 2-3; entrée en vigueur au 01.07.2011)
+[^26]: Historique: Modif. 7 du 05.04.2011 (Modification Al. 1; entrée en vigueur au 01.07.2011; Introduction Al. 2-6; entrée en vigueur au 01.07.2011)
+[^27]: Historique: Modif. 13 du 24.03.2015 (Modification Al. t,3; entrée en vigueur au 01.07.2017)
+[^28]: Historique: Modif. 7 du 05.04.2011 (Modification Art. 49; entrée en vigueur au 01.07.2011)
+[^29]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 49a; entrée en vigueur au 01.07.2011)
+[^30]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 49b; entrée en vigueur au 01.07.2011)
+[^31]: Historique: Modif. 7 du 05.04.2011 (Modification Art. 50; entrée en vigueur au 01.07.2011) / Modif. 10 du 12.03.2013 (Modification Al. 5,7; entrée en vigueur au 01.01.2014)
+[^32]: Loi du 12.03.2013 sur le Contrôle cantonal des finances (BLV 614.11)
+[^33]: Loi du 12.03.2013 sur la Cour des comptes (BLV 614.05)
+[^34]: Historique: Modif. 6 du 08.03.2011 (Modification Al. 1 Tiret 1; entrée en vigueur au 01.06.2011) / Modif. 10 du 12.03.2013 (Modification Al. 1; entrée en vigueur au 01.01.2014)
+[^35]: Historique: Modif. 2 du 05.05.2009 (Introduction Art. 56a; entrée en vigueur au 05.05.2009) / Modif. 12 du 24.09.2013 (Modification Al. 1; entrée en vigueur au 01.01.2014) / Modif. 20 du 24.05.2022 (Modification Al. 1; entrée en vigueur au 01.01.2023; Introduction Art. 59a; entrée en vigueur au 01.01.2023; Introduction Art. 59b; entrée en vigueur au 01.01.2023; Introduction Art. 59c; entrée en vigueur au 01.01.2023; Introduction Art. 160a; entrée en vigueur au 01.01.2023; Introduction Art. 163, Al. 2; entrée en vigueur au 01.01.2023; Introduction Art. 167a; entrée en vigueur au 01.01.2023)
+[^36]: Historique: Modif. 6 du 08.03.2011 (Introduction ; entrée en vigueur au 01.06.2011) / Modif. 20 du 24.05.2022 (Abrogation ; entrée en vigueur au 01.01.2023)
+[^37]: Historique: Modif. 6 du 08.03.2011 (Introduction Art. 58a; entrée en vigueur au 01.06.2011) / Modif. 20 du 24.05.2022 (Abrogation tArt; entrée en vigueur au 01.01.2023; Abrogation Al. 1-5; entrée en vigueur au 01.01.2023; Introduction Art. 59a; entrée en vigueur au 01.01.2023; Introduction Art. 59b; entrée en vigueur au 01.01.2023; Introduction Art. 59c; entrée en vigueur au 01.01.2023; Introduction Art. 160a; entrée en vigueur au 01.01.2023; Introduction Art. 163, Al. 2; entrée en vigueur au 01.01.2023; Introduction Art. 167a; entrée en vigueur au 01.01.2023)
+[^38]: Historique: Modif. 9 du 29.05.2012 (Modification Al. 2; entrée en vigueur au 01.07.2012)
+[^39]: Décret du 29.05.2012 arrêtant la liste des commissions thématiques pour la législature 2012-2017 (BLV 171.013)
+[^40]: Historique: Modif. 5 du 21.09.2010 (Modification Al. 5; entrée en vigueur au 01.12.2010)
+[^41]: Historique: Modif. 8 du 07.02.2012 (Introduction Art. 63a; entrée en vigueur au 01.07.2012)
+[^42]: Historique: Modif. 8 du 07.02.2012 (Introduction Art. 63b; entrée en vigueur au 01.07.2012) / Modif. 14 du 02.02.2016 (Modification Al. 1,5; entrée en vigueur au 01.07.2016; Introduction Al. 1bis, 1ter; entrée en vigueur au 01.07.2016; Abrogation Al. 4; entrée en vigueur au 01.07.2016)
+[^43]: Historique: Modif. 8 du 07.02.2012 (Introduction Art. 63c; entrée en vigueur au 01.07.2012)
+[^44]: Historique: Modif. 8 du 07.02.2012 (Introduction Art. 63d; entrée en vigueur au 01.07.2012)
+[^45]: Loi fédérale du 16.12.2005 sur les étrangers et l'intégration (RS 142.20)
+[^46]: Historique: Modif. 8 du 07.02.2012 (Introduction Art. 63e; entrée en vigueur au 01.07.2012)
+[^47]: Historique: Modif. 8 du 07.02.2012 (Introduction Art. 63f; entrée en vigueur au 01.07.2012)
+[^48]: Historique: Modif. 8 du 07.02.2012 (Introduction Art. 63g; entrée en vigueur au 01.07.2012) / Modif. 24 du 17.12.2025 (Modification Al. 2; entrée en vigueur au 01.04.2026)
+[^49]: Historique: Modif. 8 du 07.02.2012 (Introduction Art. 63h; entrée en vigueur au 01.07.2012) / Modif. 14 du 02.02.2016 (Modification Al. 1-4; entrée en vigueur au 01.07.2016; Introduction Al. 5; entrée en vigueur au 01.07.2016)
+[^50]: Historique: Modif. 8 du 07.02.2012 (Introduction Art. 63i; entrée en vigueur au 01.07.2012)
+[^51]: Historique: Modif. 8 du 07.02.2012 (Introduction Art. 63j; entrée en vigueur au 01.07.2012)
+[^52]: Historique: Modif. 8 du 07.02.2012 (Introduction Art. 63k; entrée en vigueur au 01.07.2012) / Modif. 14 du 02.02.2016 (Modification Al. 1; entrée en vigueur au 01.07.2016)
+[^53]: Historique: Modif. 7 du 05.04.2011 (Modification Al. 1; entrée en vigueur au 01.07.2011)
+[^54]: Historique: Modif. 7 du 05.04.2011 (Modification Al. 1; entrée en vigueur au 01.07.2011)
+[^55]: Historique: Modif. 3 du 19.05.2009 (Modification Al. 3; entrée en vigueur au 01.01.2011)
+[^56]: Historique: Modif. 13 du 24.03.2015 (Modification Al. 2; entrée en vigueur au 01.07.2017)
+[^57]: Historique: Modif. 1 du 28.10.2008 (Modification Al. 2; entrée en vigueur au 01.01.2009)
+[^58]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^59]: Historique: Modif. 3 du 19.05.2009 (Modification Al. 1 c; entrée en vigueur au 01.01.2011)
+[^60]: Historique: Modif. 4 du 16.12.2009 (Modification Al. 1; entrée en vigueur au 01.01.2011)
+[^61]: Code de procédure civile suisse du 19.12.2008 (RS 272)
+[^62]: Code pénal suisse du 21.12.1937, RS 311.0
+[^63]: Historique: Modif. 7 du 05.04.2011 (Modification Al. 1-3; entrée en vigueur au 01.07.2011)
+[^64]: Historique: Modif. 7 du 05.04.2011 (Modification Al. 2; entrée en vigueur au 01.07.2011)
+[^65]: Historique: Modif. 7 du 05.04.2011 (Modification Art. 86; entrée en vigueur au 01.07.2011)
+[^66]: Historique: Modif. 7 du 05.04.2011 (Modification Al. 1-5; entrée en vigueur au 01.07.2011)
+[^67]: Historique: Modif. 7 du 05.04.2011 (Modification Al. 2; entrée en vigueur au 01.07.2011)
+[^68]: Historique: Modif. 7 du 05.04.2011 (Modification Al. 1; entrée en vigueur au 01.07.2011)
+[^69]: Historique: Modif. 16 du 07.02.2017 (Modification Al. 2; entrée en vigueur au 01.07.2017)
+[^70]: Historique: Modif. 7 du 05.04.2011 (Modification Al. 1; entrée en vigueur au 01.07.2011)
+[^71]: Historique: Modif. 7 du 05.04.2011 (Modification Al. 1; entrée en vigueur au 01.07.2011)
+[^72]: Historique: Modif. 7 du 05.04.2011 (Modification Al. 2; entrée en vigueur au 01.07.2011; Introduction Al. 4-5; entrée en vigueur au 01.07.2011)
+[^73]: Historique: Modif. 7 du 05.04.2011 (Modification Al. t,1; entrée en vigueur au 01.07.2011; Abrogation Al. 2-4; entrée en vigueur au 01.07.2011)
+[^74]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 120a; entrée en vigueur au 01.07.2011)
+[^75]: Historique: Modif. 7 du 05.04.2011 (Modification Al. 1; entrée en vigueur au 01.07.2011; Introduction Al. 1bis; entrée en vigueur au 01.07.2011)
+[^76]: Historique: Modif. 7 du 05.04.2011 (Modification Al. 2; entrée en vigueur au 01.07.2011; Introduction Al. 3; entrée en vigueur au 01.07.2011)
+[^77]: Historique: Modif. 7 du 05.04.2011 (Modification Al. 2; entrée en vigueur au 01.07.2011)
+[^78]: Historique: Modif. 7 du 05.04.2011 (Modification Al. 2; entrée en vigueur au 01.07.2011)
+[^79]: Historique: Modif. 7 du 05.04.2011 (Modification Al. 2; entrée en vigueur au 01.07.2011)
+[^80]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 126a; entrée en vigueur au 01.07.2011)
+[^81]: Historique: Modif. 7 du 05.04.2011 (Modification Al. 1; entrée en vigueur au 01.07.2011)
+[^82]: Historique: Modif. 7 du 05.04.2011 (Modification Al. 1-2; entrée en vigueur au 01.07.2011; Introduction Al. 3; entrée en vigueur au 01.07.2011)
+[^83]: Historique: Modif. 7 du 05.04.2011 (Abrogation Art. 129; entrée en vigueur au 01.07.2011)
+[^84]: Historique: Modif. 7 du 05.04.2011 (Abrogation Art. 130; entrée en vigueur au 01.07.2011)
+[^85]: Historique: Modif. 7 du 05.04.2011 (Abrogation Art. 131; entrée en vigueur au 01.07.2011)
+[^86]: Historique: Modif. 7 du 05.04.2011 (Modification Al. t,1,3,5; entrée en vigueur au 01.07.2011)
+[^87]: Historique: Modif. 7 du 05.04.2011 (Abrogation Art. 133; entrée en vigueur au 01.07.2011)
+[^88]: Historique: Modif. 7 du 05.04.2011 (Modification Al. t,2; entrée en vigueur au 01.07.2011; Abrogation Al. 3; entrée en vigueur au 01.07.2011)
+[^89]: Historique: Modif. 7 du 05.04.2011 (Modification Al. 3; entrée en vigueur au 01.07.2011)
+[^90]: Historique: Modif. 3 du 19.05.2009 (Modification Al. 1; entrée en vigueur au 01.01.2011) / Modif. 20 du 24.05.2022 (Introduction Art. 59a; entrée en vigueur au 01.01.2023; Introduction Art. 59b; entrée en vigueur au 01.01.2023; Introduction Art. 59c; entrée en vigueur au 01.01.2023; Modification Al. 1; entrée en vigueur au 01.01.2023; Introduction Art. 160a; entrée en vigueur au 01.01.2023; Introduction Art. 163, Al. 2; entrée en vigueur au 01.01.2023; Introduction Art. 167a; entrée en vigueur au 01.01.2023)
+[^91]: Historique: Modif. 20 du 24.05.2022 (Introduction Art. 59a; entrée en vigueur au 01.01.2023; Introduction Art. 59b; entrée en vigueur au 01.01.2023; Introduction Art. 59c; entrée en vigueur au 01.01.2023; Modification Al. 1-2; entrée en vigueur au 01.01.2023; Introduction Art. 160a; entrée en vigueur au 01.01.2023; Introduction Art. 163, Al. 2; entrée en vigueur au 01.01.2023; Introduction Art. 167a; entrée en vigueur au 01.01.2023)
+[^92]: Historique: Modif. 7 du 05.04.2011 (Modification Al. 2; entrée en vigueur au 01.07.2011; Introduction Al. 2bis-2quater; entrée en vigueur au 01.07.2011) / Modif. 15 du 17.01.2017 (Modification Al. 1; entrée en vigueur au 01.05.2017; Introduction Al. 1bis; entrée en vigueur au 01.05.2017) / Modif. 20 du 24.05.2022 (Introduction Art. 59a; entrée en vigueur au 01.01.2023; Introduction Art. 59b; entrée en vigueur au 01.01.2023; Introduction Art. 59c; entrée en vigueur au 01.01.2023; Modification Al. 1,1bis; entrée en vigueur au 01.01.2023; Introduction Art. 160a; entrée en vigueur au 01.01.2023; Introduction Art. 163, Al. 2; entrée en vigueur au 01.01.2023; Introduction Art. 167a; entrée en vigueur au 01.01.2023)
+[^93]: Historique: Modif. 7 du 05.04.2011 (Modification Al. 2-3; entrée en vigueur au 01.07.2011) / Modif. 20 du 24.05.2022 (Introduction Art. 59a; entrée en vigueur au 01.01.2023; Introduction Art. 59b; entrée en vigueur au 01.01.2023; Introduction Art. 59c; entrée en vigueur au 01.01.2023; Modification Al. 4; entrée en vigueur au 01.01.2023; Introduction Art. 160a; entrée en vigueur au 01.01.2023; Introduction Art. 163, Al. 2; entrée en vigueur au 01.01.2023; Introduction Art. 167a; entrée en vigueur au 01.01.2023)
+[^94]: Historique: Modif. 3 du 19.05.2009 (Introduction ; entrée en vigueur au 01.01.2011) / Modif. 20 du 24.05.2022 (Modification ; entrée en vigueur au 01.01.2023)
+[^95]: Historique: Modif. 3 du 19.05.2009 (Introduction Art. 156a; entrée en vigueur au 01.01.2011) / Modif. 20 du 24.05.2022 (Introduction Art. 59a; entrée en vigueur au 01.01.2023; Introduction Art. 59b; entrée en vigueur au 01.01.2023; Introduction Art. 59c; entrée en vigueur au 01.01.2023; Modification tArt; entrée en vigueur au 01.01.2023; Modification Al. 1-2; entrée en vigueur au 01.01.2023; Introduction Art. 160a; entrée en vigueur au 01.01.2023; Introduction Art. 163, Al. 2; entrée en vigueur au 01.01.2023; Introduction Art. 167a; entrée en vigueur au 01.01.2023)
+[^96]: Loi du 19.05.2009 sur le Ministère public ( BLV 173.21)
+[^97]: Historique: Modif. 7 du 05.04.2011 (Modification Al. 2; entrée en vigueur au 01.07.2011; Abrogation Al. 3-5; entrée en vigueur au 01.07.2011)
+[^98]: Historique: Modif. 7 du 05.04.2011 (Abrogation Art. 158; entrée en vigueur au 01.07.2011)
+[^99]: Historique: Modif. 7 du 05.04.2011 (Abrogation Art. 159; entrée en vigueur au 01.07.2011)
+[^100]: Historique: Modif. 7 du 05.04.2011 (Introduction ; entrée en vigueur au 01.07.2011)
+[^101]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 159a; entrée en vigueur au 01.07.2011)
+[^102]: Historique: Modif. 3 du 19.05.2009 (Modification Al. 1,4,5; entrée en vigueur au 01.01.2011) / Modif. 13 du 24.03.2015 (Modification Al. 2; entrée en vigueur au 01.07.2017) / Modif. 20 du 24.05.2022 (Introduction Art. 59a; entrée en vigueur au 01.01.2023; Introduction Art. 59b; entrée en vigueur au 01.01.2023; Introduction Art. 59c; entrée en vigueur au 01.01.2023; Modification Al. 1,4; entrée en vigueur au 01.01.2023; Abrogation Al. 4, a-b; entrée en vigueur au 01.01.2023; Modification Al. 5; entrée en vigueur au 01.01.2023; Introduction Art. 160a; entrée en vigueur au 01.01.2023; Introduction Art. 163, Al. 2; entrée en vigueur au 01.01.2023; Introduction Art. 167a; entrée en vigueur au 01.01.2023)
+[^103]: Historique: Modif. 20 du 24.05.2022 (Introduction Art. 59a; entrée en vigueur au 01.01.2023; Introduction Art. 59b; entrée en vigueur au 01.01.2023; Introduction Art. 59c; entrée en vigueur au 01.01.2023; Introduction Art. 160a; entrée en vigueur au 01.01.2023; Modification Al. 1; entrée en vigueur au 01.01.2023; Introduction Art. 163, Al. 2; entrée en vigueur au 01.01.2023; Introduction Art. 167a; entrée en vigueur au 01.01.2023)
+[^104]: Historique: Modif. 20 du 24.05.2022 (Introduction Art. 59a; entrée en vigueur au 01.01.2023; Introduction Art. 59b; entrée en vigueur au 01.01.2023; Introduction Art. 59c; entrée en vigueur au 01.01.2023; Introduction Art. 160a; entrée en vigueur au 01.01.2023; Modification Al. 1; entrée en vigueur au 01.01.2023; Introduction Art. 163, Al. 2; entrée en vigueur au 01.01.2023; Introduction Art. 167a; entrée en vigueur au 01.01.2023)
+[^105]: Historique: Modif. 20 du 24.05.2022 (Introduction Art. 59a; entrée en vigueur au 01.01.2023; Introduction Art. 59b; entrée en vigueur au 01.01.2023; Introduction Art. 59c; entrée en vigueur au 01.01.2023; Introduction Art. 160a; entrée en vigueur au 01.01.2023; Introduction Al. 2; entrée en vigueur au 01.01.2023; Introduction Art. 167a; entrée en vigueur au 01.01.2023)
+[^106]: Règlement du 29.05.2007 d'application de la loi du 08.05.2007 sur le Grand Conseil ( BLV 171.01.1)
+[^107]: Loi du 12.11.2001 sur le personnel de l’Etat de Vaud (BLV 172.31)
+[^108]: Loi du 05.10.2021 sur l'exercice des droits politiques (BLV 160.01)
