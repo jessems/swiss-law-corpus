@@ -1,10 +1,10 @@
 ---
 jurisdiction: "FR"
 number: "137.12"
-title: "Reglement über das Notariatspraktikum und die Anwalts- und Notariatsprüfungen"
+title: "Reglement über das Notariatspraktikum und die Notariatsprüfungen"
 lang: "de"
-version: "2017-07-01"
-source: "https://www.lexfind.ch/tolv/25821/de"
+version: "2021-09-01"
+source: "https://www.lexfind.ch/tolv/220386/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5685"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 137.12
 Reglement über das Notariatspraktikum und die
 Notariatsprüfungen
-vom 13.12.1977 (Fassung in Kraft getreten am 01.07.2017)
+vom 13.12.1977 (Fassung in Kraft getreten am 01.09.2021)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 20. September 1967 über das Notariat;
@@ -26,12 +26,12 @@ Praktikum
 Art. 1
 Bewilligung – Bedingungen
 1
-Die Zulassung zum Notariatspraktikum erfordert eine Bewilligung, die
-von der Notariatskommission erteilt wird.
+Die Zulassung zum Notariatspraktikum erfordert eine Bewilligung, die von
+der Notariatskommission erteilt wird.
 2
 Um diese Bewilligung zu erlangen, muss der Bewerber für ein Notariatspraktikum:
 a) handlungsfähig sein;
-b) einen guten Leumund besitzen;
+b) …
 c) nicht wegen Handlungen verurteilt worden sein, die der Würde des
 Berufs widersprechen, ausser er sei rehabilitiert worden;
 d) das Rechtslizentiat einer schweizerischen Universität besitzen;
@@ -42,10 +42,9 @@ Bewilligung – Gesuch
 1
 Der Bewerber für ein Notariatspraktikum hat ein schriftliches Gesuch einzureichen und folgende Ausweise vorzulegen:
 a) eine Bescheinigung darüber, dass er handlungsfähig ist;
-b) ein Leumundszeugnis;
+b) …
 c) einen Auszug aus dem Strafregister;
 d) sein Rechtslizentiatendiplom oder eine diesbezügliche Bescheinigung;
-
 1
 
 137.12
@@ -72,10 +71,10 @@ Art. 4
 Art. 5
 Dauer des Praktikums – Im Allgemeinen
 1
-Das Praktikum besteht in anhaltender Arbeit während einer Dauer von
-mindestens zwei Jahren.
+Das Praktikum besteht in anhaltender Arbeit während einer Dauer von mindestens zwei Jahren.
 2
-Die Notariatskommission kann jedoch diese Dauer um acht Monate herabsetzen, wenn der Bewerber mindestens ein Jahr lang eine juristische Tätig keit ausgeübt hat, die der Ausbildung zum Notar förderlich ist.
+Die Notariatskommission kann jedoch diese Dauer um acht Monate herabsetzen, wenn der Bewerber mindestens ein Jahr lang eine juristische Tätigkeit
+ausgeübt hat, die der Ausbildung zum Notar förderlich ist.
 Art. 6
 Dauer des Praktikums – Unterbrüche
 1
@@ -88,8 +87,9 @@ Praktikumsstelle
 1
 …
 2
-Das Notariatspraktikum ist während mindestens sechzehn Monaten auf
-dem Büro eines im Kanton niedergelassenen Notars zu absolvieren; der übrige Teil des Praktikums kann bei einem Grundbuchamt geleistet werden.
+Das Notariatspraktikum ist während mindestens sechzehn Monaten auf dem
+Büro eines im Kanton niedergelassenen Notars zu absolvieren; der übrige
+Teil des Praktikums kann bei einem Grundbuchamt geleistet werden.
 3
 Das Praktikum ist in der Regel auf einem einzigen Anwalts- beziehungsweise Notariatsbüro zu absolvieren. Die Notariatskommission kann auf begründetes, schriftliches Gesuch hin Ausnahmen bewilligen.
 Art. 8
@@ -99,10 +99,9 @@ Art. 8
 Art. 9
 Bescheinigung
 1
-Der Bewerber weist sich über sein Praktikum durch eine Bescheinigung
-aus, die von jeder Person, unter deren Leitung er gearbeitet hat, unter Eid
-auszustellen ist. Praktikumsunterbrüche von über zweimonatiger Dauer sind
-in der Bescheinigung zu erwähnen.
+Der Bewerber weist sich über sein Praktikum durch eine Bescheinigung aus,
+die von jeder Person, unter deren Leitung er gearbeitet hat, unter Eid auszustellen ist. Praktikumsunterbrüche von über zweimonatiger Dauer sind in der
+Bescheinigung zu erwähnen.
 2
 
 137.12
@@ -126,8 +125,8 @@ Das Examen umfasst schriftliche Prüfungen und eine mündliche Prüfung.
 Es wird nach der Wahl des Kandidaten in französischer oder in deutscher
 Sprache abgelegt.
 3
-Die mündliche Prüfung ist öffentlich. In zwingenden Fällen kann jedoch
-die Öffentlichkeit ausgeschlossen werden.
+Die mündliche Prüfung ist öffentlich. In zwingenden Fällen kann jedoch die
+Öffentlichkeit ausgeschlossen werden.
 Art. 12
 Sessionen
 1
@@ -140,7 +139,8 @@ Das Amt für Justiz (das Amt) setzt die Prüfungsdaten fest.
 Art. 13
 Zulassung – Bedingungen
 1
-Um zum Examen zugelassen zu werden, muss der Kandidat ein schriftliches Gesuch einreichen und die in Artikel 9 vorgesehenen Praktikumsbe scheinigungen vorlegen.
+Um zum Examen zugelassen zu werden, muss der Kandidat ein schriftliches
+Gesuch einreichen und die in Artikel 9 vorgesehenen Praktikumsbescheinigungen vorlegen.
 2
 Das Zulassungsgesuch muss innert folgender Fristen an das Amt gerichtet
 werden:
@@ -159,25 +159,25 @@ Der zum Examen zugelassene Kandidat hat dem Amt innert der ihm gesetzten Frist e
 137.12
 
 Notariat, Praktika und Examen – R
-2
 
 Diese Gebühr beträgt:
-a) 400 Franken für die schriftlichen Prüfungen an sich, und zusätzlich
-200 Franken pro Prüfung.
+a) 400 Franken für die schriftlichen Prüfungen an sich, und zusätzlich 200
+Franken pro Prüfung.
 b) 600 Franken für die mündliche Prüfung.
 3
-Zieht sich der Kandidat von den Prüfungen zurück, so entscheidet das
-Amt, ob und in welchem Umfang die Gebühr zurückerstattet wird.
+Zieht sich der Kandidat von den Prüfungen zurück, so entscheidet das Amt,
+ob und in welchem Umfang die Gebühr zurückerstattet wird.
+2
+
 Art. 15
 Prüfungskommissionen – Zusammensetzung im Allgemeinen
 1
-Die Prüfungskommission für die Notariatskandidaten (die Prüfungskommission) besteht aus 15 Mitgliedern, die vom Staatsrat ernannt werden; davon sind mindestens 8 Notare, die von der Notariatskammer vorgeschlagen
-werden.
+Die Prüfungskommission für die Notariatskandidaten (die Prüfungskommission) besteht aus 15 Mitgliedern, die vom Staatsrat ernannt werden; davon
+sind mindestens 8 Notare, die von der Notariatskammer vorgeschlagen werden.
 1bis
 …
 2
-Sie gliedert sich in eine französischsprachige und eine deutschsprachige
-Abteilung
+Sie gliedert sich in eine französischsprachige und eine deutschsprachige Abteilung
 3
 Sie hat ihre Adresse beim Amt.
 Art. 16
@@ -188,8 +188,8 @@ Prüfungen
 Die Prüfungskommission setzt sich aus 5 Mitgliedern zusammen, darunter
 mindestens zwei Notare.
 2
-Das Amt bestimmt für jede Session die Zusammensetzung der Prüfungskommission. Es bezeichnet die Urheber der in den schriftlichen Prüfungen
-zu behandelnden Fälle und die Hauptexaminatoren für die Fächer der mündlichen Prüfung.
+Das Amt bestimmt für jede Session die Zusammensetzung der Prüfungskommission. Es bezeichnet die Urheber der in den schriftlichen Prüfungen zu
+behandelnden Fälle und die Hauptexaminatoren für die Fächer der mündlichen Prüfung.
 Art. 17
 Prüfungskommissionen – Sekretariat
 1
@@ -198,18 +198,19 @@ Art. 18
 Prüfungskommissionen – Ausstand
 1
 Es haben in den Ausstand zu treten:
-a) Verwandte und Verschwägerte des Kandidaten in gerader Linie in allen Graden, und in der Seitenlinie bis zum sechsten Grad einschliesslich;
+a) Verwandte und Verschwägerte des Kandidaten in gerader Linie in allen
+Graden, und in der Seitenlinie bis zum sechsten Grad einschliesslich;
 b) Personen, unter deren Verantwortung das Praktikum ganz oder teilweise absolviert wurde.
-
+2
+Zudem muss ein Mitglied oder der Sekretär der Prüfungskommission in den
+übrigen Fällen, die im Gesetz über die Verwaltungsrechtspflege vorgesehen
+sind, in den Ausstand treten.
 4
 
 137.12
 
 Notariat, Praktika und Examen – R
-2
 
-Zudem muss ein Mitglied oder der Sekretär der Prüfungskommission in
-den übrigen Fällen, die im Gesetz über die Verwaltungsrechtspflege vorgesehen sind, in den Ausstand treten.
 Art. 19
 Sitzungen
 1
@@ -219,19 +220,16 @@ müssen anwesend sein.
 1bis
 …
 2
-Die Beschlüsse der Prüfungskommission werden mit der Mehrheit der
-Stimmen gefasst. Jedes Mitglied ist zur Stimmabgabe verpflichtet.
+Die Beschlüsse der Prüfungskommission werden mit der Mehrheit der Stimmen gefasst. Jedes Mitglied ist zur Stimmabgabe verpflichtet.
 Art. 20
 Auskünfte
 1
 Kandidaten, die im Examen durchgefallen sind, können von der Prüfungskommission über die Gründe ihres Misserfolges Auskunft erhalten.
 Art. 21
-3
 
 …
 
-Schriftliche Prüfungen
-
+3 Schriftliche Prüfungen
 Art. 22
 
 …
@@ -251,29 +249,31 @@ Art. 25
 Art. 26
 Gegenstand
 1
-Die schriftlichen Prüfungen bestehen in der Abfassung von sechs notariel len Urkunden.
+Die schriftlichen Prüfungen bestehen in der Abfassung von sechs notariellen
+Urkunden.
 Art. 27
 Bedingungen
 1
-Die Prüfungen werden in zwei Sitzungen abgelegt, in denen je drei Urkun den abzufassen sind. Diese Sitzungen dauern je acht Stunden und finden in
+Die Prüfungen werden in zwei Sitzungen abgelegt, in denen je drei Urkunden abzufassen sind. Diese Sitzungen dauern je acht Stunden und finden in
 der Regel in einem Abstand von einer Woche statt.
 2
 Die Prüfungen erfolgen unter Klausur und ohne Unterbrechung.
 3
-Der Kandidat verfügt über die erforderlichen Gesetzestexte in den übli chen Ausgaben. Er kann zudem die vom Urheber der zu behandelnden Fälle
-bezeichneten Werke benützen.
+Der Kandidat verfügt über die erforderlichen Gesetzestexte in den üblichen
+Ausgaben. Er kann zudem die vom Urheber der zu behandelnden Fälle bezeichneten Werke benützen.
+Art. 28
+Bewertung der Arbeiten
+1
+Die Arbeiten werden allen Examinatoren gleichzeitig zugesandt.
 5
 
 137.12
 
 Notariat, Praktika und Examen – R
 
-Art. 28
-Bewertung der Arbeiten
-1
-Die Arbeiten werden allen Examinatoren gleichzeitig zugesandt.
-2
 Die gemäss Artikel 19 versammelte Prüfungskommission bestimmt bezüglich jeder Urkunde, ob sie der Form nach korrekt und dem Inhalt nach genügend ist.
+2
+
 Art. 29
 Ergebnis
 1
@@ -282,9 +282,10 @@ Der Kandidat hat die Prüfungen bestanden, wenn jede Urkunde angenommen wird.
 Wer nicht bestanden hat und erneut zum Examen antritt, hat wiederum
 sechs Urkunden abzufassen; wurde jedoch nur eine Urkunde nicht angenommen, so sind nur noch drei Urkunden abzufassen.
 3
-Wer ohne genügenden Grund sich vom Examen zurückzieht, zu einer Prüfung nicht antritt oder im Verlauf einer Prüfung aufgibt, gilt als durchgefallen. Die Prüfungskommission entscheidet, ob ein genügender Grund vorliegt und wieviele Urkunden gegebenenfalls noch abgefasst werden müssen.
+Wer ohne genügenden Grund sich vom Examen zurückzieht, zu einer Prüfung nicht antritt oder im Verlauf einer Prüfung aufgibt, gilt als durchgefallen. Die Prüfungskommission entscheidet, ob ein genügender Grund vorliegt
+und wieviele Urkunden gegebenenfalls noch abgefasst werden müssen.
 4
-Nach einem dritten Misserfolg wird der Kandidat nicht mehr zu den Prü fungen zugelassen.
+Nach einem dritten Misserfolg wird der Kandidat nicht mehr zu den Prüfungen zugelassen.
 5
 Der Entscheid der Prüfungskommission wird dem Kandidaten schriftlich
 mitgeteilt.
@@ -311,16 +312,15 @@ b) Obligationen- und Handelsrecht;
 c) Steuerrecht;
 d) Gesetzgebung über das Notariat.
 Die Dauer der Befragung beträgt in der Regel dreissig Minuten pro Fach.
-
+2
+Für Rechtsanwälte, die das Notariatsexamen ablegen, beschränkt sich die
+mündliche Prüfung auf das Steuerrecht und die Gesetzgebung über das Notariat.
 6
 
 137.12
 
 Notariat, Praktika und Examen – R
-2
 
-Für Rechtsanwälte, die das Notariatsexamen ablegen, beschränkt sich die
-mündliche Prüfung auf das Steuerrecht und die Gesetzgebung über das Notariat.
 Art. 33
 Ergebnis
 1
@@ -329,21 +329,18 @@ Der Kandidat hat das Examen bestanden, wenn das Ergebnis der mündlichen Prüfun
 Wer die mündliche Prüfung nicht bestanden hat und erneut dazu antritt, hat
 sie nochmals in vollem Umfang abzulegen.
 3
-Wer ohne genügenden Grund sich vom Examen zurückzieht, zur mündlichen Prüfung nicht antritt oder im Verlauf der Prüfung aufgibt, gilt als
-durchgefallen. Die Prüfungskommission entscheidet, ob ein genügender
-Grund vorliegt.
+Wer ohne genügenden Grund sich vom Examen zurückzieht, zur mündlichen Prüfung nicht antritt oder im Verlauf der Prüfung aufgibt, gilt als durchgefallen. Die Prüfungskommission entscheidet, ob ein genügender Grund
+vorliegt.
 4
-Nach einem dritten Misserfolg wird der Kandidat nicht mehr zur mündli chen Prüfung zugelassen.
+Nach einem dritten Misserfolg wird der Kandidat nicht mehr zur mündlichen Prüfung zugelassen.
 5
 Der Entscheid der Prüfungskommission wird dem Kandidaten noch während der Sitzung mitgeteilt und in der Folge schriftlich bestätigt.
 Art. 34
 Befähigungsausweis
 1
-Die Prüfungskommission stellt dem Kandidaten, der das Examen mit Erfolg bestanden hat, einen Befähigungsausweis aus.
-5
-
-Schlussbestimmungen
-
+Die Prüfungskommission stellt dem Kandidaten, der das Examen mit Erfolg
+bestanden hat, einen Befähigungsausweis aus.
+5 Schlussbestimmungen
 Art. 35
 Aufhebung
 1
@@ -365,7 +362,6 @@ Dieses Reglement ist im Amtsblatt zu veröffentlichen, in die Amtliche Gesetzess
 137.12
 
 Notariat, Praktika und Examen – R
-
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 13.12.1977
@@ -653,6 +649,8 @@ Beschluss
 27.06.2017
 27.06.2017
 27.06.2017
+15.06.2021
+15.06.2021
 
 Berührtes Element
 Art. 23
@@ -665,16 +663,18 @@ Art. 31
 Art. 32
 Art. 33
 Art. 34
+Art. 14
 Art. 1
 Art. 5
 Art. 6
 Art. 7
 Art. 12
 Art. 13
-Art. 14
 Art. 15
 Art. 16
 Art. 17
+Art. 1 Abs. 2, b)
+Art. 2 Abs. 1, b)
 
 Änderungstyp
 aufgehoben
@@ -697,6 +697,8 @@ geändert
 geändert
 geändert
 geändert
+aufgehoben
+aufgehoben
 
 Inkrafttreten
 01.01.2013
@@ -719,6 +721,8 @@ Inkrafttreten
 01.07.2017
 01.07.2017
 01.07.2017
+01.09.2021
+01.09.2021
 
 Quelle (ASF seit 2002)
 2012_121
@@ -731,16 +735,18 @@ Quelle (ASF seit 2002)
 2012_121
 2012_121
 2012_121
-2017_059
-2017_059
-2017_059
-2017_059
-2017_059
-2017_059
 2017_057
 2017_059
 2017_059
 2017_059
+2017_059
+2017_059
+2017_059
+2017_059
+2017_059
+2017_059
+2017_082
+2017_082
 
 Inkrafttreten
 01.01.1978
@@ -754,7 +760,9 @@ Inkrafttreten
 01.01.2003
 01.07.2003
 01.07.2017
+01.09.2021
 01.06.2002
+01.09.2021
 01.01.2003
 01.07.2003
 01.01.2003
@@ -764,10 +772,6 @@ Inkrafttreten
 01.07.2017
 01.01.2003
 01.07.2003
-01.07.2017
-01.10.1985
-01.01.2013
-01.10.1985
 
 Quelle (ASF seit 2002)
 BL/AGS 1977 f 305 / d 312
@@ -781,7 +785,9 @@ BL/AGS 1977 f 305 / d 312
 2002_132
 2003_095
 2017_059
+2017_082
 2002_046
+2017_082
 2002_132
 2003_095
 2002_132
@@ -791,10 +797,6 @@ BL/AGS 1977 f 305 / d 312
 2017_059
 2002_132
 2003_095
-2017_059
-BL/AGS 1985 f 360 / d 367
-2012_121
-BL/AGS 1985 f 360 / d 367
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -809,7 +811,9 @@ Art. 1
 Art. 1
 Art. 1
 Art. 1
+Art. 1 Abs. 2, b)
 Art. 2
+Art. 2 Abs. 1, b)
 Art. 4
 Art. 4
 Art. 5
@@ -819,10 +823,6 @@ Art. 6
 Art. 6
 Art. 7
 Art. 7
-Art. 7
-Art. 8
-Art. 10
-Art. 12
 
 Änderungstyp
 Grunderlass
@@ -836,7 +836,9 @@ geändert
 geändert
 geändert
 geändert
+aufgehoben
 geändert
+aufgehoben
 geändert
 aufgehoben
 geändert
@@ -844,10 +846,6 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-aufgehoben
 geändert
 geändert
 
@@ -863,7 +861,9 @@ Beschluss
 03.12.2002
 01.07.2003
 27.06.2017
+15.06.2021
 04.06.2002
+15.06.2021
 03.12.2002
 01.07.2003
 03.12.2002
@@ -873,10 +873,6 @@ Beschluss
 27.06.2017
 03.12.2002
 01.07.2003
-27.06.2017
-08.10.1985
-11.12.2012
-08.10.1985
 
 9
 
@@ -884,6 +880,10 @@ Beschluss
 
 Notariat, Praktika und Examen – R
 Berührtes Element
+Art. 7
+Art. 8
+Art. 10
+Art. 12
 Art. 12
 Art. 12
 Art. 12
@@ -932,6 +932,10 @@ Art. 34
 
 Änderungstyp
 geändert
+aufgehoben
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -978,6 +982,10 @@ geändert
 geändert
 
 Beschluss
+27.06.2017
+08.10.1985
+11.12.2012
+08.10.1985
 03.12.2002
 11.12.2012
 27.06.2017
@@ -1027,6 +1035,10 @@ Beschluss
 10
 
 Inkrafttreten
+01.07.2017
+01.10.1985
+01.01.2013
+01.10.1985
 01.01.2003
 01.01.2013
 01.07.2017
@@ -1074,6 +1086,10 @@ Inkrafttreten
 01.01.2013
 
 Quelle (ASF seit 2002)
+2017_059
+BL/AGS 1985 f 360 / d 367
+2012_121
+BL/AGS 1985 f 360 / d 367
 2002_132
 2012_121
 2017_059
