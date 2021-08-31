@@ -3,18 +3,18 @@ jurisdiction: "LU"
 number: "800a"
 title: "Spitalgesetz"
 lang: "de"
-version: "2020-06-01"
-source: "https://www.lexfind.ch/tolv/188429/de"
+version: "2021-09-01"
+source: "https://www.lexfind.ch/tolv/237143/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11625"
 format: "pdf"
 ---
 
 Nr. 800a
 Spitalgesetz
-vom 11. September 2006 (Stand 1. Juni 2020)
+vom 11. September 2006 (Stand 1. September 2021)
 
 Der Grosse Rat des Kantons Luzern,
-nach Einsicht in die Botschaft des Regierungsrates vom 27. September 2005 1,
+nach Einsicht in die Botschaft des Regierungsrates vom 27. September 20051,
 beschliesst:
 
 1 Allgemeine Bestimmungen
@@ -42,7 +42,7 @@ Leistungsaufträge und Leistungsvereinbarungen übertragen werden, wie die Siche
 
 Betriebsbewilligung und Aufsicht
 Die Betriebsbewilligung und die Aufsicht über die Spitäler und Geburtshäuser richten
-sich nach den Bestimmungen des Gesundheitsgesetzes vom 13. September 2005 2.
+sich nach den Bestimmungen des Gesundheitsgesetzes vom 13. September 20052.
 1
 
 1
@@ -87,7 +87,7 @@ sind, um die stationäre Spitalversorgung und eine angemessene Wahlfreiheit der 
 In die Spitalliste aufgenommen werden nur Spitäler und Geburtshäuser, die folgende
 Voraussetzungen erfüllen:
 a.
-Nachweis des Erfüllens der Anforderungen von Artikel 39 Absatz 1a–c des Bundesgesetzes über die Krankenversicherung vom 18. März 1994 (KVG) 3 und eines
+Nachweis des Erfüllens der Anforderungen von Artikel 39 Absatz 1a–c des Bundesgesetzes über die Krankenversicherung vom 18. März 1994 (KVG)3 und eines
 Qualitätssicherungskonzeptes, das den Vorgaben des Krankenversicherungsrechts
 genügt,
 b.
@@ -99,7 +99,8 @@ Frage kommende Leistungsspektrum zur Verfügung zu stellen.
 3
 Ausnahmsweise können auch Spitäler und Geburtshäuser in die Spitalliste aufgenommen werden, welche die Anforderungen nach Absatz 2b und c zwar nicht erfüllen, aber
 zur Sicherstellung der Spitalversorgung erforderlich sind. Ergeben sich daraus für das
-Spital oder Geburtshaus finanzielle Vorteile, kann zum Ausgleich eine Ersatzabgabe verlangt werden.
+Spital oder Geburtshaus finanzielle Vorteile, kann zum Ausgleich eine Ersatzabgabe
+verlangt werden.
 4
 
 Auf der Spitalliste wird für jedes Listenspital mindestens das Leistungsspektrum aufgeführt, das dem Leistungsauftrag nach § 5 Absatz 1 entspricht.
@@ -177,7 +178,8 @@ Nr. 800a
 
 Sanktionen
 Bei nachträglichem Wegfall einer der Voraussetzungen nach § 4a Absatz 2, bei Verletzung der Leistungsaufträge und -vereinbarungen im Sinn der §§ 5 und 5a oder der darin
-enthaltenen Auflagen und Bedingungen sowie bei sonstigen Verstössen gegen die Pflichten dieses Gesetzes kann das Gesundheits- und Sozialdepartement gegenüber einem Listenspital folgende Massnahmen anordnen:
+enthaltenen Auflagen und Bedingungen sowie bei sonstigen Verstössen gegen die
+Pflichten dieses Gesetzes kann das Gesundheits- und Sozialdepartement gegenüber einem Listenspital folgende Massnahmen anordnen:
 a.
 Verwarnung,
 b.
@@ -261,7 +263,8 @@ Es sorgt für ein Leistungsmonitoring und ein Kodiercontrolling.
 
 Datenschutz
 Soweit dieses Gesetz keine besonderen Bestimmungen über den Datenschutz enthält,
-kommen bei der Bearbeitung von Personendaten die Bestimmungen des Datenschutzgesetzes vom 2. Juli 19905 zur Anwendung.
+kommen bei der Bearbeitung von Personendaten die Bestimmungen des Kantonalen Gesetzes über den Schutz von Personendaten (Kantonales Datenschutzgesetz) vom 2. Juli
+19905 zur Anwendung. *
 1
 
 2
@@ -305,8 +308,7 @@ Erstellung des Voranschlagsentwurfs.
 § 6i *
 
 Bearbeitete Daten
-Zur Erfüllung der Aufgaben gemäss § 6h dürfen folgende Daten erhoben und bearbeitet
-werden:
+Zur Erfüllung der Aufgaben gemäss § 6h dürfen folgende Daten erhoben und bearbeitet werden:
 a.
 Patientendaten (Name, Geburtsdatum, Geschlecht, Wohnort, Versichertenstatus,
 AHV-Versichertennummer, Art und Umfang der bezogenen medizinischen Leistung),
@@ -407,7 +409,8 @@ Der Kanton Luzern ist alleiniger Aktionär der Unternehmen.
 
 2
 
-Der Regierungsrat übt die Aktionärsrechte des Kantons aus. Ein Mitglied des Regierungsrates kann den Verwaltungsräten der Unternehmen angehören, jedoch nicht als Präsident oder Präsidentin.
+Der Regierungsrat übt die Aktionärsrechte des Kantons aus. Ein Mitglied des Regierungsrates kann den Verwaltungsräten der Unternehmen angehören, jedoch nicht als
+Präsident oder Präsidentin.
 3
 
 Beschlüsse über die Änderung der Statuten bedürfen vor ihrer Verabschiedung in der
@@ -417,8 +420,7 @@ Generalversammlung der Zustimmung des Kantonsrates. Vorbehalten bleiben Änderun
 Der Regierungsrat sorgt dafür, dass die Unternehmen an Spitalbetrieben gemäss § 8
 Absatz 2, die in selbständige Tochtergesellschaften ausgelagert werden, eine Beteiligung
 von 100 Prozent halten. Ausnahmen für einzelne Bereiche dieser Spitalbetriebe kann der
-Regierungsrat zulassen, sofern dies der Versorgungssicherheit dient oder zu einer höheren Qualität oder besseren Wirtschaftlichkeit der Versorgung beiträgt. Er konsultiert
-dazu vorgängig die zuständige Kommission.
+Regierungsrat zulassen, sofern dies der Versorgungssicherheit dient oder zu einer höheren Qualität oder besseren Wirtschaftlichkeit der Versorgung beiträgt. Er konsultiert dazu vorgängig die zuständige Kommission.
 
 § 9*
 
@@ -487,8 +489,9 @@ Sinn eines Beteiligungscontrollings sicher.
 
 2
 
-Es erfüllt alle Aufgaben im Zusammenhang mit den Leistungen, die der Kanton bei den
-Unternehmen einkauft, soweit die Gesetzgebung nicht ausdrücklich etwas anderes bestimmt.
+Es erfüllt alle Aufgaben im Zusammenhang mit den Leistungen, die der Kanton bei
+den Unternehmen einkauft, soweit die Gesetzgebung nicht ausdrücklich etwas anderes
+bestimmt.
 3
 
 Eine Vertretung des Gesundheits- und Sozialdepartementes nimmt in der Regel an den
@@ -737,9 +740,10 @@ Bestimmungen des Privatrechts. *
 
 4 Schlussbestimmungen
 § 35 *
-§ 36
 
 …
+
+§ 36
 
 Übergangsbestimmung zur Änderung vom 27. Januar 2020 *
 Die Sozialpartner unterbreiten dem Personal der Unternehmen innert zwei Jahren seit
@@ -792,7 +796,7 @@ Inkrafttreten
 
 1
 
-Der Regierungsrat bestimmt das Inkrafttreten. 16
+Der Regierungsrat bestimmt das Inkrafttreten.16
 
 2
 
@@ -850,6 +854,7 @@ Titel 2.2
 § 6f
 Titel 2.3
 § 6g
+§ 6g Abs. 1
 § 6h
 § 6i
 § 6j
@@ -887,7 +892,6 @@ Titel 3.2.1
 § 13 Abs. 1, k.
 § 13 Abs. 1, k.
 § 14
-§ 14 Abs. 3
 
 Beschlussdatum
 11.09.2006
@@ -912,6 +916,7 @@ Beschlussdatum
 12.09.2011
 12.09.2011
 12.09.2011
+10.05.2021
 12.09.2011
 12.09.2011
 12.09.2011
@@ -949,7 +954,6 @@ Beschlussdatum
 12.09.2011
 27.01.2020
 12.09.2011
-27.01.2020
 
 Inkrafttreten
 01.07.2007
@@ -974,6 +978,7 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
+01.09.2021
 01.01.2012
 01.01.2012
 01.01.2012
@@ -1011,7 +1016,6 @@ Inkrafttreten
 01.01.2012
 01.06.2020
 01.01.2012
-01.06.2020
 
 Änderung
 Erstfassung
@@ -1036,6 +1040,7 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -1073,7 +1078,6 @@ aufgehoben
 eingefügt
 geändert
 geändert
-eingefügt
 
 Fundstelle G
 K 2006 2129 | G 2007 95
@@ -1098,6 +1102,7 @@ G 2011 290
 G 2011 290
 G 2011 290
 G 2011 290
+G 2021-054
 G 2011 290
 G 2011 290
 G 2011 290
@@ -1135,10 +1140,10 @@ G 2011 290
 G 2011 290
 G 2020-032
 G 2011 290
-G 2020-032
 
 16
 Element
+§ 14 Abs. 3
 § 15
 Titel 3.2.2
 Titel 3.2.2.1
@@ -1204,6 +1209,7 @@ Beschlussdatum
 27.01.2020
 27.01.2020
 27.01.2020
+27.01.2020
 12.09.2011
 12.09.2011
 12.09.2011
@@ -1264,6 +1270,7 @@ Inkrafttreten
 01.06.2020
 01.06.2020
 01.06.2020
+01.06.2020
 01.01.2012
 01.01.2012
 01.01.2012
@@ -1320,6 +1327,7 @@ Inkrafttreten
 01.06.2020
 
 Änderung
+eingefügt
 aufgehoben
 aufgehoben
 aufgehoben
@@ -1380,6 +1388,7 @@ aufgehoben
 geändert
 
 Fundstelle G
+G 2020-032
 G 2020-032
 G 2020-032
 G 2020-032
@@ -1814,6 +1823,7 @@ Beschlussdatum
 27.01.2020
 27.01.2020
 27.01.2020
+10.05.2021
 
 Nr. 800a
 Inkrafttreten
@@ -1875,6 +1885,7 @@ Inkrafttreten
 01.06.2020
 01.06.2020
 01.06.2020
+01.09.2021
 
 Element
 § 7 Abs. 4
@@ -1935,6 +1946,7 @@ Titel 3.8
 § 36 Abs. 2
 § 36 Abs. 3
 § 39 Abs. 1
+§ 6g Abs. 1
 
 Änderung
 aufgehoben
@@ -1994,6 +2006,7 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
 geändert
 
 Fundstelle G
@@ -2055,3 +2068,4 @@ G 2020-032
 G 2020-032
 G 2020-032
 G 2020-032
+G 2021-054
