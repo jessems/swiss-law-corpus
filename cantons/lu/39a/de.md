@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "39a"
 title: "Verordnung zum Gesetz über die Videoüberwachung"
 lang: "de"
-version: "2013-08-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/39a/versions/2650/show_as_json"
+version: "2021-09-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/39a/versions/3809/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11816"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Gesetz über die Videoüberwachung
 
-vom 27.09.2011 (Stand 01.08.2013)
+vom 27.09.2011 (Stand 01.09.2021)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -35,7 +35,7 @@ beschliesst:
 
 ###### § 2 Einsatz
 
-<sup>1</sup> Beim Einsatz von Bildübermittlungs- und Bildaufzeichnungsgeräten müssen die Grundsätze der Verhältnismässigkeit gemäss § 5 der Verordnung zum Datenschutzgesetz vom 26. Februar 1991[^4] beachtet werden.
+<sup>1</sup> Beim Einsatz von Bildübermittlungs- und Bildaufzeichnungsgeräten müssen die Grundsätze der Verhältnismässigkeit gemäss § 5 der Kantonalen Datenschutzverordnung vom 26. Februar 1991[^4] beachtet werden. \*
 
 ###### § 3 Anordnung von Videoüberwachungen durch den Kanton
 
@@ -61,7 +61,7 @@ beschliesst:
 
 ###### § 5 Datensicherung
 
-<sup>1</sup> Die aufgezeichneten Personendaten sind gemäss § 6 der Verordnung zum Datenschutzgesetz zu sichern. Das verantwortliche Organ im Sinn von § 4 Absatz 3 des Gesetzes über die Videoüberwachung instruiert diejenigen Personen entsprechend, die Zugang zu den Daten haben.
+<sup>1</sup> Die aufgezeichneten Personendaten sind gemäss § 6 der Kantonalen Datenschutzverordnung zu sichern. Das verantwortliche Organ im Sinn von § 4 Absatz 3 des Gesetzes über die Videoüberwachung instruiert diejenigen Personen entsprechend, die Zugang zu den Daten haben. \*
 
 ###### § 6 Vernichtung der Aufzeichnungen
 
@@ -83,6 +83,8 @@ G 2011 276
 |---|---|---|---|---|
 | Erlass | 27.09.2011 | 01.01.2012 | Erstfassung | G 2011 276 |
 | § 1 Abs. 2 | 21.05.2013 | 01.08.2013 | geändert | G 2013 266 |
+| § 2 Abs. 1 | 23.08.2021 | 01.09.2021 | geändert | G 2021-055 |
+| § 5 Abs. 1 | 23.08.2021 | 01.09.2021 | geändert | G 2021-055 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -90,6 +92,8 @@ G 2011 276
 |---|---|---|---|---|
 | 27.09.2011 | 01.01.2012 | Erlass | Erstfassung | G 2011 276 |
 | 21.05.2013 | 01.08.2013 | § 1 Abs. 2 | geändert | G 2013 266 |
+| 23.08.2021 | 01.09.2021 | § 2 Abs. 1 | geändert | G 2021-055 |
+| 23.08.2021 | 01.09.2021 | § 5 Abs. 1 | geändert | G 2021-055 |
 
 [^1]: SRL Nr. 39
 [^2]: SRL Nr. 39. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
