@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "37"
 title: "Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/54359/de"
+version: "2021-09-01"
+source: "https://www.lexfind.ch/tolv/208371/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10210"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Verordnung
 über die Aufgaben der Departemente und der
 Staatskanzlei sowie die Gliederung der
 Departemente in Dienststellen
-vom 6. Mai 2003 (Stand 1. Januar 2020)
+vom 6. Mai 2003 (Stand 1. September 2021)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 24 Absatz 1, 27 und 33 Absatz 2 des Organisationsgesetzes vom
@@ -138,6 +138,7 @@ l.
 m.
 
 3
+
 Durchführung von Güterschatzungen,
 zentrale Bewirtschaftung der Verlustscheine,
 Personalwesen,
@@ -251,7 +252,8 @@ a.
 Sekretariat des Regierungsrates,
 b.
 Sekretariat des Kantonsrates3,
-bbis. * …
+bis
+b .* …
 c.
 Rechtsdienst für den Regierungsrat und den Kantonsrat,
 d.
@@ -353,7 +355,8 @@ Nr. 37
 14. * …
 15. * Dienstaufsicht: Staatsanwaltschaft
 Staatskanzlei
-1. * administrativ zugeordnet: Finanzkontrolle, kantonaler Datenschutzbeauftragter oder kantonale Datenschutzbeauftragte
+1. * administrativ zugeordnet: Finanzkontrolle, Beauftragter oder Beauftragte
+für den Datenschutz
 
 f.
 
@@ -431,6 +434,7 @@ Erlass
 § 8 Abs. 1, e., 14.
 § 8 Abs. 1, e., 15.
 § 8 Abs. 1, f., 1.
+§ 8 Abs. 1, f., 1.
 
 Beschlussdatum
 06.05.2003
@@ -483,6 +487,7 @@ Beschlussdatum
 09.12.2011
 14.12.2010
 13.11.2007
+23.08.2021
 
 Inkrafttreten
 01.07.2003
@@ -535,6 +540,7 @@ Inkrafttreten
 01.01.2012
 01.01.2011
 01.01.2008
+01.09.2021
 
 Änderung
 Erstfassung
@@ -585,6 +591,7 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
 geändert
 geändert
 
@@ -639,6 +646,7 @@ G 2014 181
 G 2011 395
 G 2010 358
 G 2007 324
+G 2021-055
 
 8
 
@@ -696,6 +704,7 @@ Beschlussdatum
 20.11.2018
 19.11.2019
 19.11.2019
+23.08.2021
 
 Inkrafttreten
 01.07.2003
@@ -748,6 +757,7 @@ Inkrafttreten
 01.01.2019
 01.01.2020
 01.01.2020
+01.09.2021
 
 Element
 Erlass
@@ -800,6 +810,7 @@ Erlass
 § 8 Abs. 1, d., 5.
 § 6 Abs. 1, bbis.
 § 7 Abs. 1, bbis.
+§ 8 Abs. 1, f., 1.
 
 Änderung
 Erstfassung
@@ -852,6 +863,7 @@ geändert
 aufgehoben
 eingefügt
 aufgehoben
+geändert
 
 Fundstelle G
 G 2003 127
@@ -904,3 +916,4 @@ G 2017-049
 G 2018-075
 G 2019-057
 G 2019-057
+G 2021-055
