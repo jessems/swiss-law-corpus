@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "916.142"
 title: "Verordnung über den Rebbau und den Wein"
 lang: "fr"
-version: "2017-08-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/916.142/versions/2321/show_as_json"
+version: "2021-09-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/916.142/versions/2939/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19214"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance<br>sur la vigne et le vin
 
 (OVV)
 
-du 17.03.2004 (état 01.08.2017)
+du 17.03.2004 (état 01.09.2021)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -659,7 +659,7 @@ arrête:
 
 ###### Art. 55 Dôle
 
-<sup>1</sup> La Dôle est un vin AOC du Valais issu de Pinot noir pur ou d'un assemblage de cépages rouges comprenant au moins 85 pour cent de Pinot noir et de Gamay, part dans laquelle le Pinot noir domine.
+<sup>1</sup> La Dôle est un vin AOC du Valais issu de Pinot noir pur ou d'un assemblage de cépages rouges comprenant au moins 51 pour cent de Pinot noir et de Gamay, part dans laquelle le Pinot noir domine. \*
 
 <sup>2</sup> L'adjonction est interdite. \*
 
@@ -675,9 +675,9 @@ arrête:
 
 ###### Art. 57a \* Dôle blanche
 
-<sup>1</sup> La Dôle blanche est un vin rosé AOC du Valais issu de Pinot noir pur ou d’un assemblage de cépages rouges comprenant au moins 85 pour cent de Pinot noir et de Gamay, part dans laquelle le Pinot noir domine.
+<sup>1</sup> La Dôle blanche est un vin rosé AOC du Valais issu de Pinot noir pur ou d’un assemblage de cépages rouges comprenant au moins 51 pour cent de Pinot noir et de Gamay, part dans laquelle le Pinot noir domine. \*
 
-<sup>2</sup> Elle doit répondre à la définition des vins rosés selon l’article 4 alinéa 2 de l’ordonnance fédérale sur les boissons alcooliques.
+<sup>2</sup> Elle doit répondre à la définition des vins rosés selon l’article 27a alinéa 2 de l'ordonnance fédérale sur le vin. \*
 
 <sup>3</sup> La Dôle blanche peut être coupée avec des vins blancs AOC du Valais à concurrence de 10 pour cent.
 
@@ -1487,6 +1487,9 @@ RCV BO/Abl. 15/2004
 | 27.04.2016 | 01.01.2017 | Art. 114 al. 3 | modifié | BO/Abl. 19/2016 |
 | 09.08.2017 | 01.08.2017 | Art. 114 al. 4 | introduit | BO/Abl. 34/2017 |
 | 09.08.2017 | 01.08.2017 | Art. 114 al. 5 | introduit | BO/Abl. 34/2017 |
+| 18.08.2021 | 01.09.2021 | Art. 55 al. 1 | modifié | RO/AGS 2021-108 |
+| 18.08.2021 | 01.09.2021 | Art. 57a al. 1 | modifié | RO/AGS 2021-108 |
+| 18.08.2021 | 01.09.2021 | Art. 57a al. 2 | modifié | RO/AGS 2021-108 |
 
 # Tableau des modifications par disposition
 
@@ -1634,11 +1637,14 @@ RCV BO/Abl. 15/2004
 | Art. 53 al. 2 | 27.04.2016 | 01.01.2017 | introduit | BO/Abl. 19/2016 |
 | Art. 54a | 20.06.2007 | 01.07.2007 | introduit | BO/Abl. 26/2007 |
 | Art. 54b | 19.06.2013 | 01.06.2013 | introduit | BO/Abl. 26/2013 |
+| Art. 55 al. 1 | 18.08.2021 | 01.09.2021 | modifié | RO/AGS 2021-108 |
 | Art. 55 al. 2 | 27.04.2016 | 01.01.2017 | modifié | BO/Abl. 19/2016 |
 | Art. 56 | 18.06.2014 | 01.07.2014 | révisé totalement | BO/Abl. 26/2014 |
 | Art. 57 al. 1 | 18.06.2014 | 01.07.2014 | modifié | BO/Abl. 26/2014 |
 | Art. 57 al. 2 | 18.06.2014 | 01.07.2014 | introduit | BO/Abl. 26/2014 |
 | Art. 57a | 18.06.2014 | 01.07.2014 | introduit | BO/Abl. 26/2014 |
+| Art. 57a al. 1 | 18.08.2021 | 01.09.2021 | modifié | RO/AGS 2021-108 |
+| Art. 57a al. 2 | 18.08.2021 | 01.09.2021 | modifié | RO/AGS 2021-108 |
 | Art. 57a al. 4 | 27.04.2016 | 01.01.2017 | modifié | BO/Abl. 19/2016 |
 | Art. 58 al. 1 | 18.06.2014 | 01.07.2014 | modifié | BO/Abl. 26/2014 |
 | Art. 58 al. 2 | 18.06.2014 | 01.07.2014 | modifié | BO/Abl. 26/2014 |
