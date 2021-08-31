@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "140.1"
 title: "Gesetz über die Gemeinden"
 lang: "fr"
-version: "2021-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/140.1/versions/6681/show_as_json"
+version: "2021-09-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/140.1/versions/6923/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5456"
 format: "lexwork"
 ---
@@ -15,9 +15,9 @@ Loi sur les communes
 
 (LCo)
 
-du 25.09.1980 (version entrée en vigueur le 01.01.2021)
+du 25.09.1980 (version entrée en vigueur le 01.09.2021)
 
-Le Grand Conseil du canton de Fribourg[^1]
+Le Grand Conseil du canton de Fribourg
 
 Vu la Constitution du canton de Fribourg du 16 mai 2004;
 
@@ -102,7 +102,7 @@ Décrète:
 
 <sup>1</sup> La commune peut modifier ses armoiries dans les limites des législations fédérale et cantonale. Les communes qui fusionnent choisissent les armoiries de la nouvelle commune dans ces mêmes limites.
 
-<sup>2</sup> Les armoiries et leurs modifications sont soumises au Conseil d'Etat pour approbation, sur le préavis du service chargé de la conservation des archives de l'Etat.[^2]
+<sup>2</sup> Les armoiries et leurs modifications sont soumises au Conseil d'Etat pour approbation, sur le préavis du service chargé de la conservation des archives de l'Etat.[^1]
 
 <sup>3</sup> Les armoiries de la commune sont protégées conformément à la législation spéciale.
 
@@ -279,7 +279,7 @@ Décrète:
 
 <sup>2<sup>bis</sup></sup> La demande de l'introduction facultative indique le nombre de conseillers généraux, dans les limites de l'article 27.
 
-<sup>3</sup> Le conseil général est institué pour le renouvellement intégral des autorités communales qui suit le vote. L'introduction du conseil général ne peut toutefois intervenir que si le vote a eu lieu six mois au moins avant le renouvellement intégral des autorités communales.[^3]
+<sup>3</sup> Le conseil général est institué pour le renouvellement intégral des autorités communales qui suit le vote. L'introduction du conseil général ne peut toutefois intervenir que si le vote a eu lieu six mois au moins avant le renouvellement intégral des autorités communales.
 
 ###### Art. 27 Composition
 
@@ -291,7 +291,7 @@ Décrète:
 
 <sup>2</sup> En dérogation à l'alinéa 1, les communes peuvent prévoir le nombre de conseillers généraux qui doit se situer entre 30 et 80 membres.
 
-<sup>3</sup> Tout changement du nombre de conseillers généraux, décidé par le conseil général ou proposé par une initiative, ne peut intervenir que si la décision est entrée en force ou que l'initiative ait été acceptée en votation populaire au moins six mois avant le renouvellement intégral des autorités communales.[^4]
+<sup>3</sup> Tout changement du nombre de conseillers généraux, décidé par le conseil général ou proposé par une initiative, ne peut intervenir que si la décision est entrée en force ou que l'initiative ait été acceptée en votation populaire au moins six mois avant le renouvellement intégral des autorités communales.
 
 <sup>4</sup> Les décisions et les résultats des votes relatifs au nombre de conseillers généraux doivent être communiqués au préfet et au Service des communes.
 
@@ -333,7 +333,7 @@ Décrète:
 
 ###### Art. 32 Organisation – Présidence
 
-<sup>1</sup> Le président et le vice-président sont élus pour une période de douze mois. Ils ne peuvent être réélus dans leur fonction au cours d'une même législature.[^5]
+<sup>1</sup> Le président et le vice-président sont élus pour une période de douze mois. Ils ne peuvent être réélus dans leur fonction au cours d'une même législature.
 
 <sup>2</sup> Le président a les attributions suivantes:
 
@@ -523,7 +523,7 @@ sont soumises au referendum lorsque le dixième des citoyens actifs de la commun
 
 <sup>2</sup> En dérogation à l'alinéa 1, les communes peuvent fixer la taille du conseil communal à cinq, sept ou neuf membres. Les dispositions légales en matière de fusions demeurent réservées.
 
-<sup>3</sup> Tout changement du nombre de conseillers communaux ne peut intervenir que moyennant une décision de l'assemblée communale ou du conseil général entrée en force au moins six mois avant le renouvellement intégral des autorités communales.[^6]
+<sup>3</sup> Tout changement du nombre de conseillers communaux ne peut intervenir que moyennant une décision de l'assemblée communale ou du conseil général entrée en force au moins six mois avant le renouvellement intégral des autorités communales.
 
 <sup>4</sup> En cas de fusion de communes, la convention de fusion peut prévoir le nombre de conseillers communaux de la nouvelle entité communale. En cas de changement du nombre de conseillers communaux, cette décision doit entrer en force au moins six mois avant le renouvellement intégral des autorités communales.
 
@@ -616,7 +616,7 @@ sont soumises au referendum lorsque le dixième des citoyens actifs de la commun
 - e) de veiller à l'ordre et à la sécurité publics sur le territoire de la commune et de prendre les mesures exigées par un état de nécessité;
 - f) d'engager le personnel communal, de fixer son traitement et de surveiller son activité;
 - g) de soutenir les procès auxquels la commune est partie;
-- h) de délivrer les certificats de mœurs et les autres certificats prévus par la loi;
+- h) de délivrer les certificats prévus par la loi;
 - i) de prononcer les amendes prévues par les règlements communaux;
 - j) d'assurer l'information du public;
 - k) de décider de l'octroi du droit de cité communal, conformément à la loi sur le droit de cité fribourgeois;
@@ -1081,7 +1081,7 @@ sont soumises au referendum lorsque le dixième des citoyens actifs de la commun
 
 <sup>1<sup>bis</sup></sup> Toutefois, l'unanimité est requise pour la reprise d'une nouvelle tâche par l'association. L'article 110 demeure réservé.
 
-<sup>2</sup> La modification ne peut entrer en vigueur avant son approbation par la Direction en charge des communes[^7].
+<sup>2</sup> La modification ne peut entrer en vigueur avant son approbation par la Direction en charge des communes[^2].
 
 ###### Art. 114 Association de communes – Organes de l'association
 
@@ -1253,7 +1253,7 @@ sont soumises au referendum lorsque le dixième des citoyens actifs de la commun
 
 ###### Art. 128 Association de communes – Dissolution a) Cas
 
-<sup>1</sup> L'association est dissoute conformément aux statuts ou par décision unanime des communes membres. La décision de dissolution est soumise à la Direction en charge des communes[^8] pour approbation.
+<sup>1</sup> L'association est dissoute conformément aux statuts ou par décision unanime des communes membres. La décision de dissolution est soumise à la Direction en charge des communes[^3] pour approbation.
 
 <sup>2</sup> Pour des motifs d'intérêt public majeur, le Conseil d'Etat peut dissoudre une association, après avoir entendu les intéressés et pris l'avis du préfet.
 
@@ -1319,7 +1319,7 @@ sont soumises au referendum lorsque le dixième des citoyens actifs de la commun
 
 <sup>3</sup> La convention de fusion doit être approuvée par chacune des communes concernées.
 
-<sup>4</sup> La convention de fusion est publiée par les conseils communaux des communes concernées dans la Feuille officielle, dans le délai de trente jours dès la signature de la convention. Les conseils communaux réunis présentent ensuite la convention de fusion et son contenu aux personnes habitant dans le périmètre désigné si possible lors d'une manifestation commune.[^9]
+<sup>4</sup> La convention de fusion est publiée par les conseils communaux des communes concernées dans la Feuille officielle, dans le délai de trente jours dès la signature de la convention. Les conseils communaux réunis présentent ensuite la convention de fusion et son contenu aux personnes habitant dans le périmètre désigné si possible lors d'une manifestation commune.
 
 <sup>5</sup> Le vote aux urnes doit avoir lieu simultanément dans toutes les communes, dans le délai de nonante jours dès la publication de la convention de fusion. Pour le surplus, la loi sur l'exercice des droits politiques est applicable par analogie.
 
@@ -1369,7 +1369,7 @@ sont soumises au referendum lorsque le dixième des citoyens actifs de la commun
 
 <sup>3</sup> Les autorités communales élues de manière anticipée entrent en fonction à la date de l'entrée en vigueur de la fusion et demeurent en fonction jusqu'à la fin de la législature concernée.
 
-###### Art. 136c Régime de transition – Elections générales reportées[^10]
+###### Art. 136c Régime de transition – Elections générales reportées
 
 <sup>1</sup> Lorsqu'une fusion entrant en vigueur le 1<sup>er</sup> janvier de l'année suivant le renouvellement intégral des autorités communales est promulguée au plus tard le 30 novembre de l'année qui précède ce renouvellement, la législature se prolonge pour ces communes, et leurs élus restent en fonction jusqu'à l'entrée en vigueur de la fusion.
 
@@ -1451,7 +1451,7 @@ sont soumises au referendum lorsque le dixième des citoyens actifs de la commun
 
 ###### Art. 145 Autorités – Direction et Service
 
-<sup>1</sup> La Direction en charge des communes[^11] exerce toutes les tâches que la loi ne confère pas expressément à une autre autorité.
+<sup>1</sup> La Direction en charge des communes[^4] exerce toutes les tâches que la loi ne confère pas expressément à une autre autorité.
 
 <sup>2</sup> Le Service des communes exerce les attributions qui lui sont conférées par la législation et celles que la Direction lui délègue. La surveillance financière est définie par la législation sur les finances communales.
 
@@ -1591,7 +1591,7 @@ sont soumises au referendum lorsque le dixième des citoyens actifs de la commun
 
 ###### Art. 154 Décisions communales – Recours du citoyen actif
 
-<sup>1</sup> Toute décision de l'assemblée communale, du conseil général ou de leur bureau peut, dans les trente jours, faire l'objet d'un recours au préfet.[^12]
+<sup>1</sup> Toute décision de l'assemblée communale, du conseil général ou de leur bureau peut, dans les trente jours, faire l'objet d'un recours au préfet.
 
 <sup>2</sup> Ont qualité pour recourir les membres de l'assemblée communale ou du conseil général ainsi que le conseil communal.
 
@@ -1757,7 +1757,7 @@ sont soumises au referendum lorsque le dixième des citoyens actifs de la commun
 
 <sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi.
 
-<sup>2</sup> Il fixe la date de son entrée en vigueur.[^13]
+<sup>2</sup> Il fixe la date de son entrée en vigueur.[^5]
 
 **Approbation**
 
@@ -2243,6 +2243,7 @@ BL/AGS 1980 f 163 / d 165
 | 25.06.2020 | Art. 141 al. 4 | introduit | 01.07.2020 | 2020_086 |
 | 21.08.2020 | Art. 107 al. 2<sup>bis</sup> | abrogé | 01.01.2021 | 2020_098 |
 | 21.08.2020 | Art. 107<sup>bis</sup> al. 1 | modifié | 01.01.2021 | 2020_098 |
+| 20.05.2021 | Art. 60 al. 3, h) | modifié | 01.09.2021 | 2021_053 |
 
 # Tableau des modifications – Par article
 
@@ -2407,6 +2408,7 @@ BL/AGS 1980 f 163 / d 165
 | Art. 60 | modifié | 07.12.2010 | 01.01.2012 | 2010_149 |
 | Art. 60 | modifié | 10.09.2015 | 01.01.2016 | 2015_088 |
 | Art. 60 al. 3, d) | abrogé | 22.03.2018 | 01.01.2021 | 2018_021 |
+| Art. 60 al. 3, h) | modifié | 20.05.2021 | 01.09.2021 | 2021_053 |
 | Art. 61 | modifié | 27.09.1999 | 01.01.2000 | BL/AGS 1999 f 326 / d 331 |
 | Art. 61 | modifié | 16.03.2006 | 01.10.2006 | 2006_021 |
 | Art. 61a | introduit | 16.03.2006 | 01.10.2006 | 2006_021 |
@@ -2723,16 +2725,8 @@ BL/AGS 1980 f 163 / d 165
 | Art. 168 | abrogé | 26.09.1990 | 01.01.1998 | BL/AGS 1990 f 413 / d 419 |
 | Art. 168 | modifié | 25.11.1994 | 01.07.1995 | BL/AGS 1994 f 599 / d 604 |
 
-[^1]: En raison du COVID-19, certains délais de cette loi sont modifiés par l'ordonnance du 3 juin 2020 modifiant temporairement certains délais relevant de la législation sur les communes classée sous le numéro RSF 821.40.52.
-[^2]: Actuellement: Archives de l'Etat.
-[^3]: Dérogation à l'art. 26 al. 3: voir RSF 821.40.52.
-[^4]: Dérogation à l'art. 27 al. 3: voir RSF 821.40.52.
-[^5]: Dérogation à l'art. 32 al. 1: voir RSF 821.40.52.
-[^6]: Dérogation à l'art. 54 al. 3: voir RSF 821.40.52.
-[^7]: Actuellement: Direction des institutions, de l'agriculture et des forêts.
-[^8]: Actuellement: Direction des institutions, de l'agriculture et des forêts.
-[^9]: Voir aussi RSF 821.40.52.
-[^10]: voir aussi RSF 821.40.52.
-[^11]: Actuellement: Direction des institutions, de l'agriculture et des forêts.
-[^12]: Dérogation à l'art. 154 al. 1: voir RSF 821.40.52.
-[^13]: Date d'entrée en vigueur: 1<sup>er</sup> janvier 1982 (ACE 23.06.1981).
+[^1]: Actuellement: Archives de l'Etat.
+[^2]: Actuellement: Direction des institutions, de l'agriculture et des forêts.
+[^3]: Actuellement: Direction des institutions, de l'agriculture et des forêts.
+[^4]: Actuellement: Direction des institutions, de l'agriculture et des forêts.
+[^5]: Date d'entrée en vigueur: 1<sup>er</sup> janvier 1982 (ACE 23.06.1981).
