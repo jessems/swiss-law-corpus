@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "216.15"
 title: "Statut der Pädagogischen Hochschule St.Gallen"
 lang: "de"
-version: "2018-09-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/216.15/versions/2412/show_as_json"
+version: "2021-09-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/216.15/versions/3069/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15231"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Statut<br>der Pädagogischen Hochschule St.Gallen\*
 
-vom 16.08.2007 (Stand 01.09.2018)
+vom 16.08.2007 (Stand 01.09.2021)
 
 Der Rat der Pädagogischen Hochschule des Kantons St.Gallen
 
@@ -62,8 +62,8 @@ als Statut:[^2]
 
 <sup>1</sup> Die Hochschule führt folgende Prorektorate:
 
-- a) Ausbildung Kindergarten- und Primarstufe;
-- b)\* Ausbildung Sekundarstufe I und II;
+- a)\* Ausbildung;
+- b)\* …
 - c)\* …
 - d)\* …
 - e)\* Forschung und Entwicklung;
@@ -71,7 +71,7 @@ als Statut:[^2]
 
 ###### Art. 5 Studienbereiche
 
-<sup>1</sup> Die Hochschule führt organisatorisch mehrere Studienbereiche, die den entsprechenden Prorektoraten Ausbildung unterstellt sind.
+<sup>1</sup> Die Hochschule führt organisatorisch mehrere Studienbereiche, die dem Prorektorat Ausbildung unterstellt sind.\*
 
 <sup>2</sup> Zweck der Studienbereiche ist es, einen die Zielstufen übergreifenden fachlichen Austausch unter den Dozierenden zu fördern sowie die wissenschaftlichen Fachdisziplinen zu vertreten und weiterzuentwickeln.
 
@@ -401,7 +401,7 @@ als Statut:[^2]
 
 <sup>1</sup> Die Wahl der Prorektorinnen oder Prorektoren erfolgt durch den Hochschulrat. Die Wiederwahl ist möglich.\*
 
-###### Art. 45 Aufgaben Prorektorate Ausbildung
+###### Art. 45 Aufgaben Prorektorat Ausbildung\*
 
 <sup>1</sup> Die Prorektorin oder der Prorektor leitet den ihr oder ihm zugewiesenen Verantwortungsbereich. Ihr oder ihm obliegt insbesondere:
 
@@ -715,12 +715,15 @@ nGS 42–112
 | Art. 2, Abs. 1 | aufgehoben | 2013-012 | 19.06.2013 | 01.09.2013 |
 | Art. 2, Abs. 2 | geändert | 2013-012 | 19.06.2013 | 01.09.2013 |
 | Art. 3, Abs. 2 | geändert | 2013-012 | 19.06.2013 | 01.09.2013 |
+| Art. 4, Abs. 1, a) | geändert | 2020-089 | 02.09.2020 | 01.09.2021 |
 | Art. 4, Abs. 1, b) | geändert | 2013-012 | 19.06.2013 | 01.09.2013 |
+| Art. 4, Abs. 1, b) | aufgehoben | 2020-089 | 02.09.2020 | 01.09.2021 |
 | Art. 4, Abs. 1, c) | aufgehoben | 2013-012 | 19.06.2013 | 01.09.2013 |
 | Art. 4, Abs. 1, d) | aufgehoben | 2013-012 | 19.06.2013 | 01.09.2013 |
 | Art. 4, Abs. 1, e) | eingefügt | 2013-012 | 19.06.2013 | 01.09.2013 |
 | Art. 4, Abs. 1, e) | geändert | 2018-045 | 22.09.2017 | 01.09.2018 |
 | Art. 4, Abs. 1, f) | eingefügt | 2018-045 | 22.09.2017 | 01.09.2018 |
+| Art. 5, Abs. 1 | geändert | 2020-089 | 02.09.2020 | 01.09.2021 |
 | Art. 6 | Artikeltitel geändert | 2018-045 | 22.09.2017 | 01.09.2018 |
 | Art. 6, Abs. 2 | geändert | 2013-012 | 19.06.2013 | 01.09.2013 |
 | Art. 6, Abs. 2 | geändert | 2018-045 | 22.09.2017 | 01.09.2018 |
@@ -751,6 +754,7 @@ nGS 42–112
 | Art. 39, Abs. 4 | geändert | 2013-012 | 19.06.2013 | 01.09.2013 |
 | Art. 41, Abs. 1 | geändert | 2018-045 | 22.09.2017 | 01.09.2018 |
 | Art. 44, Abs. 1 | geändert | 2018-045 | 22.09.2017 | 01.09.2018 |
+| Art. 45 | Artikeltitel geändert | 2020-089 | 02.09.2020 | 01.09.2021 |
 | Art. 46 | aufgehoben | 2013-012 | 19.06.2013 | 01.09.2013 |
 | Art. 47 | aufgehoben | 2013-012 | 19.06.2013 | 01.09.2013 |
 | Art. 47a | eingefügt | 2013-012 | 19.06.2013 | 01.09.2013 |
@@ -842,6 +846,10 @@ nGS 42–112
 | 22.09.2017 | 01.09.2018 | Art. 51, Abs. 1, c) | geändert | 2018-045 |
 | 22.09.2017 | 01.09.2018 | Art. 51, Abs. 1, c<sup>bis</sup>) | eingefügt | 2018-045 |
 | 22.09.2017 | 01.09.2018 | Art. 58, Abs. 1, b) | geändert | 2018-045 |
+| 02.09.2020 | 01.09.2021 | Art. 4, Abs. 1, a) | geändert | 2020-089 |
+| 02.09.2020 | 01.09.2021 | Art. 4, Abs. 1, b) | aufgehoben | 2020-089 |
+| 02.09.2020 | 01.09.2021 | Art. 5, Abs. 1 | geändert | 2020-089 |
+| 02.09.2020 | 01.09.2021 | Art. 45 | Artikeltitel geändert | 2020-089 |
 
 [^1]: sGS 216.0.
 [^2]: Von der Regierung genehmigt am 18. September 2007; im Amtsblatt veröffentlicht am 1. Oktober 2007, ABl 2007, 2805 ff.; in Vollzug ab 1. September 2007.
