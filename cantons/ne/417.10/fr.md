@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "417.10"
 title: "Loi sur le sport"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/194339/fr"
+version: "2021-09-01"
+source: "https://www.lexfind.ch/tolv/226093/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11824"
 format: "pdf"
 ---
@@ -17,8 +17,8 @@ octobre
 Loi
 sur le sport (LSport)
 
-État au
-1er janvier 2021
+Etat au
+1er septembre 2021
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu l'article 5, alinéa 1 lettre p de la Constitution de la République et Canton de
@@ -107,7 +107,7 @@ Organisation
 Section 1: Généralités
 Conseil d'Etat
 
-Art. 5 1Le Conseil d'Etat exerce la haute surveillance sur les interventions du
+Art. 53) 1Le Conseil d'Etat exerce la haute surveillance sur les interventions du
 canton et des communes dans les domaines du sport et de l'éducation physique
 et sportive, dont il définit la politique générale, en collaboration avec les
 communes.
@@ -120,18 +120,24 @@ présente loi;
 b) d'appliquer les principes régissant la répartition des subventions fédérales;
 c) d'adopter le concept cantonal du sport;
 d) de nommer les membres de la commission cantonale des sports;
+
+3)
+
+2
+
+La désignation du département a été adaptée en application de l'article 40a de la L portant
+modification de la L sur l'organisation du Conseil d'État et de l'administration cantonale, du 29
+juin 2021 (FO 2021 N° 27), avec effet au 1er septembre 2021.
+
+417.10
 e) de régler les compétences en matière d'enseignement de l'éducation
 physique et sportive pour toutes les écoles publiques et privées (ci-après: les
 écoles);
 f) d'édicter les dispositions d'application dans un règlement d'exécution.
-
-2
-
-417.10
 3
 
-Il agit par l'intermédiaire du Département de la justice, de la sécurité et de la
-culture (ci-après: le département).
+Il agit par l'intermédiaire du Département de la formation, de la digitalisation et
+des sports (ci-après: le département).
 Département
 
 Art. 6 1Le département veille à l'application de la législation fédérale en matière
@@ -155,9 +161,9 @@ Il collabore avec les instances chargées de la santé, de la sécurité et du
 tourisme.
 Service
 
-Art. 7 1Le département, par son service cantonal des sports (ci-après: le
-service), est chargé de l'application de la politique sportive cantonale et est la
-porte d'entrée pour toute question relative au sport.
+Art. 7 1Le département, par son service des sports (ci-après: le service), est
+chargé de l'application de la politique sportive cantonale et est la porte d'entrée
+pour toute question relative au sport.
 2
 
 Il exerce notamment les tâches suivantes:
@@ -186,13 +192,13 @@ k) soutenir les organisateurs de manifestations sportives suprarégionales ou
 d'envergure, qu'il s'agisse d'un tiers ou d'une commune, par des conseils et,
 dans la mesure des moyens à disposition, par un appui technique et
 logistique;
+3
+
+417.10
 l) administrer les fonds provenant de la Confédération, du canton ou de toute
 autre source;
 m) exercer toutes les compétences qui ne sont pas attribuées à une autre
 autorité ou unité administrative.
-3
-
-417.10
 Communes
 
 Art. 8 1Les communes veillent, dans l'accomplissement de leurs tâches, à
@@ -255,15 +261,16 @@ Sont notamment des questions importantes:
 a) le concept cantonal du sport;
 b) les questions de politique sportive et de subventionnement;
 c) la politique d'information en matière de sport.
+
+4
+
+417.10
 3
 
 La commission est aussi une force de proposition qui adresse au Conseil d'Etat,
 par le service et le département, toute idée, projet ou concept visant à favoriser
 le sport et l'activité physique au sein du canton.
 
-4
-
-417.10
 CHAPITRE 3
 Encouragement de l'activité physique et sportive
 Education
@@ -334,12 +341,12 @@ b) le concept des installations sportives d'importance cantonale (ci-après:
 CISIC);
 c) la répartition optimale, coordonnée et équilibrée des installations sportives
 dans le canton;
-d) les mesures de mise en œuvre de la politique du sport;
-e) la coordination avec les divers partenaires et entités sportives en matière de
-promotion des activités sportives.
 5
 
 417.10
+d) les mesures de mise en œuvre de la politique du sport;
+e) la coordination avec les divers partenaires et entités sportives en matière de
+promotion des activités sportives.
 Manifestations
 sportives
 
@@ -408,18 +415,17 @@ installations.
 4. installations
 régionales
 
+6
+
 Art. 22 Le canton incite les communes à se regrouper pour construire
 ensemble de nouvelles installations.
 
+417.10
 5. utilisation
 optimale
 
 Art. 23 1Les communes veillent à une utilisation optimale des installations et
 tiennent compte, dans la mesure du possible, des besoins des entités sportives.
-
-6
-
-417.10
 2
 
 A cette fin, les communes collaborent entre elles.
@@ -496,25 +502,25 @@ Le département fixe les conditions et modalités d'octroi du prix.
 Section 4: Part des bénéfices de la Loterie romande en faveur du sport
 Renvoi
 
-Art. 303) La répartition de la part des bénéfices d'exploitation des grandes
+Art. 304) La répartition de la part des bénéfices d'exploitation des grandes
 loteries attribuée au canton en matière de sport est régie par la loi d’introduction
 de la loi fédérale sur les jeux d’argent (LILJAr), du 26 mai 2020.
-2
-
-Abrogé.
-
-3)
+4)
 
 Teneur selon L du 26 mai 2020 (RSN 933.52 ; FO 2020 N° 24) avec effet au 1er janvier 2021
 
 7
 
 417.10
+2
+
+Abrogé.
+
 CHAPITRE 5
 Dispositions finales
 Abrogation
 
-Art. 31 La loi sur l'éducation physique et les sports, du 27 février 19734), est
+Art. 31 La loi sur l'éducation physique et les sports, du 27 février 19735), est
 abrogée.
 
 Modification du
@@ -539,7 +545,7 @@ présente loi. Il fixe la date de son entrée en vigueur.
 Loi promulguée par le Conseil d'Etat le 20 novembre 2013.
 L'entrée en vigueur est fixée avec effet au 1er décembre 2013.
 
-4)
+5)
 
 8
 
@@ -551,9 +557,9 @@ ANNEXE
 La loi concernant l'exécution de la loi fédérale du 8 juin 1923 sur les
 loteries et les paris professionnels (LE-LFLot), du 19 mai 1924, est
 modifiée comme suit:
-Art. 4b, al. 1 et al. 2 et al. 3 (nouveau)5)
+Art. 4b, al. 1 et al. 2 et al. 3 (nouveau)6)
 
-5)
+6)
 
 Texte inséré dans ladite L
 
