@@ -1,10 +1,10 @@
 ---
 jurisdiction: "FR"
 number: "137.12"
-title: "Reglement über das Notariatspraktikum und die Anwalts- und Notariatsprüfungen"
+title: "Reglement über das Notariatspraktikum und die Notariatsprüfungen"
 lang: "de"
-version: "2017-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/137.12/versions/5082/show_as_json"
+version: "2021-09-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/137.12/versions/6877/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5685"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement über das Notariatspraktikum und die Notariatsprüfungen
 
-vom 13.12.1977 (Fassung in Kraft getreten am 01.07.2017)
+vom 13.12.1977 (Fassung in Kraft getreten am 01.09.2021)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -32,7 +32,7 @@ beschliesst:
 <sup>2</sup> Um diese Bewilligung zu erlangen, muss der Bewerber für ein Notariatspraktikum:
 
 - a) handlungsfähig sein;
-- b) einen guten Leumund besitzen;
+- b) …
 - c) nicht wegen Handlungen verurteilt worden sein, die der Würde des Berufs widersprechen, ausser er sei rehabilitiert worden;
 - d) das Rechtslizentiat einer schweizerischen Universität besitzen;
 - e) für die Dauer des Praktikums auf einem oder mehreren der in Artikel 7 angegebenen Büros angestellt sein.
@@ -42,7 +42,7 @@ beschliesst:
 <sup>1</sup> Der Bewerber für ein Notariatspraktikum hat ein schriftliches Gesuch einzureichen und folgende Ausweise vorzulegen:
 
 - a) eine Bescheinigung darüber, dass er handlungsfähig ist;
-- b) ein Leumundszeugnis;
+- b) …
 - c) einen Auszug aus dem Strafregister;
 - d) sein Rechtslizentiatendiplom oder eine diesbezügliche Bescheinigung;
 - e) Bescheinigungen über seine Anstellung als Praktikant.
@@ -338,6 +338,8 @@ BL/AGS 1977 f 305 / d 312
 | 27.06.2017 | Art. 15 | geändert | 01.07.2017 | 2017_059 |
 | 27.06.2017 | Art. 16 | geändert | 01.07.2017 | 2017_059 |
 | 27.06.2017 | Art. 17 | geändert | 01.07.2017 | 2017_059 |
+| 15.06.2021 | Art. 1 Abs. 2, b) | aufgehoben | 01.09.2021 | 2017_082 |
+| 15.06.2021 | Art. 2 Abs. 1, b) | aufgehoben | 01.09.2021 | 2017_082 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -354,7 +356,9 @@ BL/AGS 1977 f 305 / d 312
 | Art. 1 | geändert | 03.12.2002 | 01.01.2003 | 2002_132 |
 | Art. 1 | geändert | 01.07.2003 | 01.07.2003 | 2003_095 |
 | Art. 1 | geändert | 27.06.2017 | 01.07.2017 | 2017_059 |
+| Art. 1 Abs. 2, b) | aufgehoben | 15.06.2021 | 01.09.2021 | 2017_082 |
 | Art. 2 | geändert | 04.06.2002 | 01.06.2002 | 2002_046 |
+| Art. 2 Abs. 1, b) | aufgehoben | 15.06.2021 | 01.09.2021 | 2017_082 |
 | Art. 4 | geändert | 03.12.2002 | 01.01.2003 | 2002_132 |
 | Art. 4 | aufgehoben | 01.07.2003 | 01.07.2003 | 2003_095 |
 | Art. 5 | geändert | 03.12.2002 | 01.01.2003 | 2002_132 |

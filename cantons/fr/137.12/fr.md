@@ -1,10 +1,10 @@
 ---
 jurisdiction: "FR"
 number: "137.12"
-title: "Reglement über das Notariatspraktikum und die Anwalts- und Notariatsprüfungen"
+title: "Reglement über das Notariatspraktikum und die Notariatsprüfungen"
 lang: "fr"
-version: "2017-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/137.12/versions/5082/show_as_json"
+version: "2021-09-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/137.12/versions/6877/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5685"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Règlement sur le stage et les examens de notaire
 
-du 13.12.1977 (version entrée en vigueur le 01.07.2017)
+du 13.12.1977 (version entrée en vigueur le 01.09.2021)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -32,7 +32,7 @@ Arrête:
 <sup>2</sup> Pour obtenir cette autorisation, le requérant notaire doit:
 
 - a) avoir l'exercice des droits civils;
-- b) être de bonnes mœurs;
+- b) …
 - c) ne pas avoir été condamné pour des actes contraires à la dignité de la profession, à moins d'avoir été réhabilité;
 - d) être titulaire d'une licence en droit d'une université suisse;
 - e) être engagé pour la durée du stage par un ou des maîtres de stage visés à l'article 7.
@@ -42,7 +42,7 @@ Arrête:
 <sup>1</sup> Le requérant notaire doit présenter sa demande par écrit et produire:
 
 - a) une attestation selon laquelle il a l'exercice des droits civils;
-- b) un certificat de mœurs;
+- b) …
 - c) un extrait du casier judiciaire;
 - d) son diplôme de licencié en droit ou une attestation y relative;
 - e) les pièces attestant son engagement comme stagiaire.
@@ -338,6 +338,8 @@ BL/AGS 1977 f 305 / d 312
 | 27.06.2017 | Art. 15 | modifié | 01.07.2017 | 2017_059 |
 | 27.06.2017 | Art. 16 | modifié | 01.07.2017 | 2017_059 |
 | 27.06.2017 | Art. 17 | modifié | 01.07.2017 | 2017_059 |
+| 15.06.2021 | Art. 1 al. 2, b) | abrogé | 01.09.2021 | 2017_082 |
+| 15.06.2021 | Art. 2 al. 1, b) | abrogé | 01.09.2021 | 2017_082 |
 
 # Tableau des modifications – Par article
 
@@ -354,7 +356,9 @@ BL/AGS 1977 f 305 / d 312
 | Art. 1 | modifié | 03.12.2002 | 01.01.2003 | 2002_132 |
 | Art. 1 | modifié | 01.07.2003 | 01.07.2003 | 2003_095 |
 | Art. 1 | modifié | 27.06.2017 | 01.07.2017 | 2017_059 |
+| Art. 1 al. 2, b) | abrogé | 15.06.2021 | 01.09.2021 | 2017_082 |
 | Art. 2 | modifié | 04.06.2002 | 01.06.2002 | 2002_046 |
+| Art. 2 al. 1, b) | abrogé | 15.06.2021 | 01.09.2021 | 2017_082 |
 | Art. 4 | modifié | 03.12.2002 | 01.01.2003 | 2002_132 |
 | Art. 4 | abrogé | 01.07.2003 | 01.07.2003 | 2003_095 |
 | Art. 5 | modifié | 03.12.2002 | 01.01.2003 | 2002_132 |
