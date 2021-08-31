@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/366"
 title: "Ordinance of 5 June 2015 on Protection against Dangerous Substances and Preparations (Chemicals Ordinance, ChemO)"
 short: "ChemO"
 lang: "en"
-version: "2020-12-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/366/20201215/en/xml/fedlex-data-admin-ch-eli-cc-2015-366-20201215-en-xml-1.xml"
+version: "2021-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/366/20210901/en/xml/fedlex-data-admin-ch-eli-cc-2015-366-20210901-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance<br>on Protection against Dangerous Substances and Preparations
 
 (Chemicals Ordinance, ChemO)
 
-of 5 June 2015 (Status as of 15 December 2020)
+of 5 June 2015 (Status as of 1 September 2021)
 
 The Swiss Federal Council,
 
@@ -1419,7 +1419,7 @@ If in this Ordinance reference is made to provisions of the REACH Regulation or 
 
 Annex 2
 
-(Art. 2 para. 5, 3, 6 para. 2 and 4, 14 para. 1 let. b, <br>20 para. 1, 43 para. 1, 84 let. a)
+(Art. 2 para. 5, 3, 6 para. 2 and 4, 14 para. 1 let. b, <br>20 para. 1, 43 para. 1 and 84 let. a)
 
 # List of applicable technical provisions
 
@@ -1483,11 +1483,15 @@ Substances that are listed in Regulation (EU) 2020/217[^155] (14th ATP), and pre
 
 11.2 For substances and preparations for which a safety data sheet has been compiled in accordance with the previous law before the amendment of 19 November 2020 comes into force, a safety data sheet in accordance with Annex II to the EU REACH Regulation must be compiled by 31 December 2022 at the latest.
 
+## 12 Transitional provision to the amendment of 4 August 2021
+
+Substances that are listed in Regulation (EU) 2021/849[^157] (17th ATP) and preparations that contain such substances a may be supplied until 16 December 2022 if their classification and labelling do not meet the requirements of the said Regulation.
+
 Annex 3
 
-(Art. 70 para. 1 and 84 let. b)
+(Art. 5 para. 2 and 3, 19 let. c and d, 70 para. 1 and 84 let. b)
 
-# List of substances of very high concern (candidate list)[^157]
+# List of substances of very high concern (candidate list)[^158]
 
 Annex 4
 
@@ -1521,7 +1525,7 @@ Annex 4
 
 The following information on the substance is to be provided:
 
-- a. data specified in Section 2 of Annex VI to the REACH Regulation[^158];
+- a. data specified in Section 2 of Annex VI to the REACH Regulation[^159];
 - b. for nanomaterials: data on composition and, where available, surface coating and surface functionalisation.
 
 ## 4 Information on manufacture and use
@@ -1539,7 +1543,7 @@ The following information is to be provided:
 
 The following is to be indicated:
 
-- a. the classification of the substance in accordance with Article 6 paragraph 1 for all hazard classes and categories in the CLP Regulation[^159]; if no classification has been given for a hazard class or differentiation of a hazard class, the reasons are to be provided;
+- a. the classification of the substance in accordance with Article 6 paragraph 1 for all hazard classes and categories in the CLP Regulation[^160]; if no classification has been given for a hazard class or differentiation of a hazard class, the reasons are to be provided;
 - b. the labelling of the substance in accordance with Article 10;
 - c. any specific concentration limits resulting from the application of Article 10 of the CLP Regulation.
 
@@ -1619,14 +1623,14 @@ Annex 5
 
 # Substances and preparations in Groups 1 and 2
 
-## 1 Substances and preparations labelled in accordance with the CLP Regulation[^160]
+## 1 Substances and preparations labelled in accordance with the CLP Regulation[^161]
 
 ### 1.1 Group 1
 
-| a. | [Bild] in conjunction with | H300[^161]: Fatal if swallowed, or H310: Fatal in contact with skin, or H330: Fatal if inhaled, or combinations of the above hazard statements |
+| a. | [Bild] in conjunction with | H300[^162]: Fatal if swallowed, or H310: Fatal in contact with skin, or H330: Fatal if inhaled, or combinations of the above hazard statements |
 |---|---|---|
 | b. | [Bild] |  |
-| c. | Substances and preparations labelled as follows in accordance with Annex 1.10 to the ORRChem[^162]: |  |
+| c. | Substances and preparations labelled as follows in accordance with Annex 1.10 to the ORRChem[^163]: |  |
 |  | [Bild] in conjunction with | H340: May cause genetic defects, or H350: May (*if inhaled*) cause cancer, or H360: May damage fertility or the unborn child |
 
 ### 1.2 Group 2
@@ -1644,7 +1648,7 @@ Annex 5
 
 ### 2.1 Group 1
 
-| a. | [Bild] in conjunction with | R28[^163]: Very toxic if swallowed, or R27: Very toxic in contact with skin, or R26: Very toxic by inhalation, or combinations of the above R phrases |
+| a. | [Bild] in conjunction with | R28[^164]: Very toxic if swallowed, or R27: Very toxic in contact with skin, or R26: Very toxic by inhalation, or combinations of the above R phrases |
 |---|---|---|
 | b. | [Bild] |  |
 | c. | Substances and preparations labelled as follows in accordance with Annex 1.10 to the ORRChem: |  |
@@ -1669,7 +1673,7 @@ Annex 6
 
 The following legislation shall be amended as follows:
 
-## ...[^164]
+...[^165]
 
 [^1]: SR 455
 [^2]: SR 813.1
@@ -1810,9 +1814,9 @@ The following legislation shall be amended as follows:
 [^137]: SR 814.82
 [^138]: SR 814.012
 [^139]: SR 941.20
-[^140]: Regulation (EC) No 1272/2008 of the European Parliament and of the Council of 16 December 2008 on classification, labelling and packaging of substances and mixtures, amending and repealing Directives 67/548/EEC and 1999/45/EC and amending Regulation (EC) No 1907/2006, OJ L 353 of 31.12.2008, p. 1; last amended by Regulation (EU) 2020/217, OJ L 44 of 18.2.2020, p.1.
+[^140]: Regulation (EC) No 1272/2008 of the European Parliament and of the Council of 16 December 2008 on classification, labelling and packaging of substances and mixtures, amending and repealing Directives 67/548/EEC and 1999/45/EC and amending Regulation (EC) No 1907/2006, OJ L 353 of 31.12.2008, p. 1; last amended by Regulation (EU) 2021/849, OJ L 188 of 28.5.2021, p. 27.
 [^141]: Commission Regulation (EC) No 440/2008 of 30 May 2008 laying down test methods pursuant to Regulation (EC) No 1907/2006 of the European Parliament and of the Council on the Registration, Evaluation, Authorisation and Restriction of Chemicals (REACH), OJ L 142 of 31.5.2008, p. 1; last amended by Regulation (EU) 2019/1390, OJ L 247 of 26.9.2019, p. 1.
-[^142]: The OECD Guidelines for the Testing of Chemicals are available online free of charge at: www.oecd.org/chemicalsafety/testing/oecdguidelinesforthetestingofchemicals.htm.
+[^142]: The OECD Guidelines for the Testing of Chemicals are available online free of charge at: www.oecd-ilibrary.org/environment/oecd-guidelines-for-the-testing-of-chemicals_72d77764-en.
 [^143]: The Manual (seventh revised edition 2019) is available free of charge online at: www.unece.org/trans/danger/publi/manual/rev7/manrev7-files_e.html
 [^144]: Regulation (EC) No 1907/2006 of the European Parliament and of the Council of 18 December 2006 concerning the Registration, Evaluation, Authorisation and Restriction of Chemicals (REACH), establishing a European Chemicals Agency, amending Directive 1999/45/EC and repealing Council Regulation (EEC) No 793/93 and Commission Regulation (EC) No 1488/94 as well as Council Directive 76/769/EEC and Commission Directives 91/155/EEC, 93/67/EEC, 93/105/EC and 2000/21/EC, OJ L 396 of 30.12.2006, p. 1; last amended by Commission Regulation (EU) 2015/830, OJ L 132 of 29.5.2015, p. 8.
 [^145]: Commission Regulation (EU) No 286/2011 of 10 March 2011 amending, for the purposes of its adaptation to technical and scientific progress, Regulation (EC) No 1272/2008 of the European Parliament and of the Council on classification, labelling and packaging of substances and mixtures, OJ L 83 of 30.3.2011, p. 1.
@@ -1827,11 +1831,12 @@ The following legislation shall be amended as follows:
 [^154]: Commission Regulation (EU) 2018/1480 of 4 October 2018 amending, for the purposes of its adaptation to technical and scientific progress, Regulation (EC) No 1272/2008 of the European Parliament and of the Council on classification, labelling and packaging of substances and mixtures and correcting Commission Regulation (EU) 2017/776, OJ L 251 of 5.10.2018, p. 1.
 [^155]: Commission Delegated Regulation (EU) 2020/217 of 4 October 2019 amending, for the purposes of its adaptation to technical and scientific progress, Regulation (EC) No 1272/2008 of the European Parliament and of the Council on classification, labelling and packaging of substances and mixtures, OJ L 44 of 18.2.2020, p. 1.
 [^156]: Commission Delegated Regulation (EU) 2020/1182 of 19 May 2020 amending, for the purposes of its adaptation to technical and scientific progress, Part 3 of Annex VI to Regulation (EC) No 1272/2008 of the European Parliament and of the Council on classification, labelling and packaging of substances and mixtures, OJ L 261 of 11.8.2020, p. 2.
-[^157]: The content of the candidate list is not published in the AS. The list may be inspected free of charge at www.anmeldestelle.admin.ch > Themen > Chemikalienrecht and Wegleitungen > Chemikalienrecht > Chemikalienverordnung. It has been updated to 15 Dec. 2020 and contains 209 substances and substance groups.
-[^158]: Regulation (EC) No 1907/2006 of the European Parliament and of the Council of 18 December 2006 concerning the Registration, Evaluation, Authorisation and Restriction of Chemicals (REACH), establishing a European Chemicals Agency, amending Directive 1999/45/EC and repealing Council Regulation (EEC) No 793/93 and Commission Regulation (EC) No 1488/94 as well as Council Directive 76/769/EEC and Commission Directives 91/155/EEC, 93/67/EEC, 93/105/EC and 2000/21/EC, OJ L 396 of 30.12.2006, p. 1; last amended by Regulation (EU) No 2017/706, OJ L 104 of 20.04.2017, p. 8.
-[^159]: See footnote to Annex 2 No 1.
-[^160]: See footnote to Art. 2 para. 4.
-[^161]: The number of the hazard statement need not appear in the labelling.
-[^162]: SR 814.81
-[^163]: The number of the R phrase need not appear in the labelling.
-[^164]: The amendments may be consulted under AS 2015 1903..
+[^157]: Commission Delegated Regulation (EU) 2021/849 of 11 March 2021 amending, for the purposes of its adaptation to technical and scientific progress, Part 3 of Annex VI to Regulation (EC) No 1272/2008 of the European Parliament and of the Council on classification, labelling and packaging of substances and mixtures, OJ L 188 of 28.5.2021, p. 27.
+[^158]: The content of the candidate list is not published in the AS. The list may be inspected free of charge at www.anmeldestelle.admin.ch > Themen > Chemikalienrecht and Wegleitungen > Chemikalienrecht > Chemikalienverordnung. It has been updated to 1 Sept. 2021 and contains 211 substances and substance groups.
+[^159]: Regulation (EC) No 1907/2006 of the European Parliament and of the Council of 18 December 2006 concerning the Registration, Evaluation, Authorisation and Restriction of Chemicals (REACH), establishing a European Chemicals Agency, amending Directive 1999/45/EC and repealing Council Regulation (EEC) No 793/93 and Commission Regulation (EC) No 1488/94 as well as Council Directive 76/769/EEC and Commission Directives 91/155/EEC, 93/67/EEC, 93/105/EC and 2000/21/EC, OJ L 396 of 30.12.2006, p. 1; last amended by Regulation (EU) No 2017/706, OJ L 104 of 20.04.2017, p. 8.
+[^160]: See footnote to Annex 2 No 1.
+[^161]: See footnote to Art. 2 para. 4.
+[^162]: The number of the hazard statement need not appear in the labelling.
+[^163]: SR 814.81
+[^164]: The number of the R phrase need not appear in the labelling.
+[^165]: The amendments may be consulted under AS 2015 1903..
