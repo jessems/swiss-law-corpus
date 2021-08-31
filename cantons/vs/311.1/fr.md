@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "311.1"
 title: "Einführungsgesetz zum Strafgesetzbuch"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/182339/fr"
+version: "2021-09-01"
+source: "https://www.lexfind.ch/tolv/208272/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19067"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Loi
 d'application du code pénal
 (LACP)
-du 12.05.2016 (état 01.01.2020)
+du 12.05.2016 (état 01.09.2021)
 
 Le Grand Conseil du canton du Valais
 vu les articles 333, 335, 372 et suivants, 381 et suivants et 391 du code pénal suisse (CP);
@@ -1784,6 +1784,23 @@ Il est compétent pour adresser à l'Office fédéral de la justice des demandes
 transfèrement présentées à la Suisse.
 3
 
+5.3 Loi fédérale sur la surveillance de la correspondance par poste et
+télécommunication (LSCPT) *
+Art. 86a * Surveillance de la correspondance par poste et télécommunication
+En dehors de la procédure pénale, l’office est compétent pour ordonner la
+surveillance au sens de la loi fédérale sur la surveillance de la correspondance par poste et télécommunication, d’une personne condamnée se situant sous l’autorité d’exécution du canton du Valais.
+1
+
+Le tribunal des mesures de contrainte est compétent pour autoriser la surveillance.
+2
+
+La décision du tribunal est sujette à recours auprès d’un juge du Tribunal
+cantonal. Les articles 379 à 397 CPP s’appliquent par analogie.
+3
+
+31
+
+311.1
 6 Disposition finale
 Art. 87
 Le Conseil d'Etat arrête les dispositions nécessaires à l'application du présent acte législatif.
@@ -1798,9 +1815,6 @@ La présente loi s'applique aux affaires et procédures pendantes lors de
 son entrée en vigueur.
 1
 
-31
-
-311.1
 T2 Disposition transitoire de la modification du 13.09.2019 *
 Art. T2-1 *
 Le présent acte législatif s'applique aux affaires et procédures pendantes
@@ -1862,6 +1876,22 @@ Art. T2-1
 
 introduit
 
+08.06.2021
+
+01.09.2021
+
+Titre 5.3
+
+introduit
+
+08.06.2021
+
+01.09.2021
+
+Art. 86a
+
+introduit
+
 BO/Abl. 24/2016,
 40/2017
 RO/AGS 2020-014,
@@ -1872,6 +1902,10 @@ RO/AGS 2020-014,
 2020-015
 RO/AGS 2020-014,
 2020-015
+RO/AGS 2021-101,
+2021-102
+RO/AGS 2021-101,
+2021-102
 
 33
 
@@ -1890,19 +1924,6 @@ Entrée en
 vigueur
 01.01.2018
 
-Art. 28 al. 3
-
-13.09.2019
-
-Art. 28 al. 4
-
-13.09.2019
-
-Titre T2
-Art. T2-1
-
-34
-
 Modification
 
 Source publication
@@ -1917,11 +1938,29 @@ modifié
 
 modifié
 
+08.06.2021
+
+01.09.2021
+
+introduit
+
+Art. 86a
+
+08.06.2021
+
+01.09.2021
+
+introduit
+
+Titre T2
+
 13.09.2019
 
 01.01.2020
 
 introduit
+
+Art. T2-1
 
 13.09.2019
 
@@ -1935,7 +1974,23 @@ RO/AGS 2020-014,
 2020-015
 RO/AGS 2020-014,
 2020-015
+RO/AGS 2021-101,
+2021-102
+RO/AGS 2021-101,
+2021-102
 RO/AGS 2020-014,
 2020-015
 RO/AGS 2020-014,
 2020-015
+
+Art. 28 al. 3
+
+13.09.2019
+
+Art. 28 al. 4
+
+13.09.2019
+
+Titre 5.3
+
+34

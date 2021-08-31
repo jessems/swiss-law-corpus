@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "311.1"
 title: "Einführungsgesetz zum Strafgesetzbuch"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/182339/de"
+version: "2021-09-01"
+source: "https://www.lexfind.ch/tolv/208272/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19067"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Einführungsgesetz zum Strafgesetzbuch
 (EGStGB)
-vom 12.05.2016 (Stand 01.01.2020)
+vom 12.05.2016 (Stand 01.09.2021)
 
 Der Grosse Rat des Kantons Wallis
 eingesehen die Artikel 333, 335, 372 und folgende, 381 und folgende und
@@ -1776,6 +1776,22 @@ anzuordnen (Art. 94 ff. IRSG).
 Sie ist zuständig, um beim Bundesamt für Justiz Ersuchen um Überstellung einzureichen, und sich mit ihm über die der Schweiz gestellten Ersuchen um Überstellung zu beraten.
 3
 
+5.3 Bundesgesetz betreffend die Überwachung des Post- und
+Fernmeldeverkehrs (BÜPF) *
+Art. 86a * Überwachung des Post- und Fernmeldeverkehrs
+Ausserhalb eines Strafverfahrens ist das Amt zuständig für die Anordnung
+der Überwachung des Post- und Fernmeldeverkehrs einer verurteilten Person, die der Vollzugsbehörde des Kantons Wallis untersteht.
+1
+
+Das Zwangsmassnahmengericht ist zuständig für die Genehmigung der
+Überwachung.
+2
+
+Der Entscheid des Zwangsmassnahmengerichts kann mittels Beschwerde
+bei einem Richter des Kantonsgerichts angefochten werden. Die Artikel 379
+bis 397 StPO gelten sinngemäss.
+3
+
 6 Schlussbestimmung
 Art. 87
 Der Staatsrat erlässt die notwendigen Ausführungsbestimmungen zum
@@ -1791,12 +1807,15 @@ Das vorliegende Gesetz findet auf die bei seinem Inkrafttreten hängigen
 Strafsachen und Verfahren Anwendung.
 1
 
+33
+
+311.1
 T2 Übergangsbestimmung der Änderung von 13.09.2019 *
 Art. T2-1 *
 Der vorliegende Rechtserlass findet auf die bei seinem Inkrafttreten hängigen Strafsachen und Verfahren Anwendung.
 1
 
-33
+34
 
 311.1
 
@@ -1845,7 +1864,21 @@ Art. T2-1
 
 eingefügt
 
-34
+08.06.2021
+
+01.09.2021
+
+Titel 5.3
+
+eingefügt
+
+08.06.2021
+
+01.09.2021
+
+Art. 86a
+
+eingefügt
 
 Quelle Publikation
 BO/Abl. 24/2016,
@@ -1858,6 +1891,12 @@ RO/AGS 2020-014,
 2020-015
 RO/AGS 2020-014,
 2020-015
+RO/AGS 2021-101,
+2021-102
+RO/AGS 2021-101,
+2021-102
+
+35
 
 311.1
 
@@ -1890,6 +1929,22 @@ Art. 28 Abs. 4
 
 geändert
 
+Titel 5.3
+
+08.06.2021
+
+01.09.2021
+
+eingefügt
+
+Art. 86a
+
+08.06.2021
+
+01.09.2021
+
+eingefügt
+
 Titel T2
 
 13.09.2019
@@ -1906,6 +1961,8 @@ Art. T2-1
 
 eingefügt
 
+36
+
 Quelle Publikation
 BO/Abl. 24/2016,
 40/2017
@@ -1913,9 +1970,11 @@ RO/AGS 2020-014,
 2020-015
 RO/AGS 2020-014,
 2020-015
+RO/AGS 2021-101,
+2021-102
+RO/AGS 2021-101,
+2021-102
 RO/AGS 2020-014,
 2020-015
 RO/AGS 2020-014,
 2020-015
-
-35
