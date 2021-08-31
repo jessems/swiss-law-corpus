@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.131"
 title: "Loi sur l'enseignement secondaire supérieur"
 lang: "fr"
-version: "2014-08-01"
-source: "https://www.lexfind.ch/tolv/53606/fr"
+version: "2021-09-01"
+source: "https://www.lexfind.ch/tolv/208722/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10090"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Loi
 sur l'enseignement secondaire supérieur
 
 Etat au
-er
-1 août 2014
+1er septembre 2021
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu les articles 74 et 79 de la Constitution cantonale, du 21 novembre 18581);
@@ -61,36 +60,23 @@ b) le Gymnase Numa-Droz, à Neuchâtel;
 c) le Gymnase du Val-de-Travers, à Fleurier;
 
 RLN X 513
-1)
-RLN I 6; actuellement Constitution du 24 septembre 2000 (RSN 101)
-2)
-RSN 410.10
-3)
-RSN 410.23
-4)
-RS 412.10
-5)
-RSN 414.10
-6)
-RS 413.11
-7)
-RO 1972, 2899
-8)
-RSN 171.1
-9)
-RSN 601
-10)
-RSN 152.510; actuellement L du 28 juin 1995
-11)
-er
-Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
+1) RLN I 6; actuellement Constitution du 24 septembre 2000 (RSN 101)
+2) RSN 410.10
+3) RSN 410.23
+4) RS 412.10
+5) RSN 414.10
+6) RS 413.11
+7) RO 1972, 2899
+8) RSN 171.1
+9) RSN 601
+10) RSN 152.510; actuellement L du 28 juin 1995
+11) Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 er janvier 2005
 
 1
 
 410.131
 d) les Ecoles supérieures de commerce, à Neuchâtel, au Locle et à La Chauxde-Fonds;
-e) l'Ecole de préparation aux formations paramédicales et sociales, à
-La Chaux-de-Fonds.
+e) l'Ecole de préparation aux formations paramédicales et sociales, à La Chauxde-Fonds.
 2
 
 Elles dépendent du département.
@@ -99,8 +85,8 @@ Création et
 suppression
 d'écoles
 
-Art. 3 1Le Grand Conseil se prononce sur la création et la suppression de
-toute école soumise à la présente loi.
+Art. 3 1Le Grand Conseil se prononce sur la création et la suppression de toute
+école soumise à la présente loi.
 2
 
 Les communes concernées sont préalablement consultées.
@@ -116,8 +102,8 @@ d) le diplôme de fin d'études (enseignement commercial) et le diplôme
 d'administration.
 2
 
-Elles peuvent délivrer d'autres titres sur autorisation du Département de
-l'éducation et de la famille (ci-après: le département).
+Elles peuvent délivrer d'autres titres sur autorisation du Département de la
+formation, de la digitalisation et des sports (ci-après: le département).
 Durée des études
 
 Art. 5 La durée des études varie de deux à quatre ans, selon le titre délivré.
@@ -126,9 +112,9 @@ CHAPITRE 2
 Autorités scolaires
 Conseil d'Etat
 
-Art. 613) Le Conseil d'Etat établit un règlement général qui contient
-notamment des règles sur la surveillance de l'enseignement, l'organisation et
-la gestion des écoles.
+Art. 613) Le Conseil d'Etat établit un règlement général qui contient notamment
+des règles sur la surveillance de l'enseignement, l'organisation et la gestion des
+écoles.
 
 Département
 
@@ -146,37 +132,28 @@ Conseil et
 commissions
 
 Art. 815) 1Le Conseil d'Etat nomme au début de chaque période législative un
-Conseil cantonal de l'enseignement secondaire supérieur (ci-après: Conseil
-des lycées) ainsi qu'une commission pour chacun des lycées.
+Conseil cantonal de l'enseignement secondaire supérieur (ci-après: Conseil des
+lycées) ainsi qu'une commission pour chacun des lycées.
 
 12)
 
-er
-
-Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005 et L du 25
-janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005. Dans tout le texte, la désignation
-du département a été adaptée en application de l'article 2 de la L portant modification de la
-loi sur l'organisation du Conseil d'Etat et de l'administration cantonale, du 25 juin 2013 (FO
-er
-2013 N° 27), avec effet au 1 août 2013.
-13)
-er
-Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005.
-14)
-er
-Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005 et L du 25
+Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 er janvier 2005 et L du 25
+janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005. La désignation du département a été
+adaptée en application de l'article 40a de la L portant modification de la L sur l'organisation du
+Conseil d'État et de l'administration cantonale, du 29 juin 2021 (FO 2021 N° 27), avec effet au
+1er septembre 2021.
+13) Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 er janvier 2005.
+14) Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 er janvier 2005 et L du 25
 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
-15)
-er
-Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
+15) Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 er janvier 2005
 
 2
 
 410.131
 2
 
-Le Conseil des lycées et les commissions comprennent des membres
-externes représentatifs des milieux et régions concernés.
+Le Conseil des lycées et les commissions comprennent des membres externes
+représentatifs des milieux et régions concernés.
 3
 
 Le Conseil d'Etat détermine la composition, le fonctionnement et les
@@ -220,9 +197,9 @@ Elèves
 Elèves réguliers
 
 Art. 1618) 1Les élèves des écoles du cycle 3 qui ont achevé avec succès leur
-scolarité et qui remplissent les conditions particulières fixées par le
-département sont admis en filière de culture générale, de maturités
-gymnasiale, spécialisée ou professionnelle.
+scolarité et qui remplissent les conditions particulières fixées par le département
+sont admis en filière de culture générale, de maturités gymnasiale, spécialisée
+ou professionnelle.
 2
 
 Des classes de raccordement peuvent être organisées pour les élèves qui ne
@@ -250,20 +227,11 @@ Elles déterminent les conditions d'admission.
 
 16)
 
-er
-
-Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
-er
-Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
-18)
-er
-Teneur selon L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 août 2014
-19)
-er
-Abrogé par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 août 2014
-20)
-er
-Teneur selon L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 août 2014
+Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 er janvier 2005
+Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1er janvier 2005
+18) Teneur selon L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 er août 2014
+19) Abrogé par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 er août 2014
+20) Teneur selon L du 18 février 2014 (FO 2014 N° 11) avec effet au 1er août 2014
 17)
 
 3
@@ -271,9 +239,9 @@ Teneur selon L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 août 2014
 410.131
 Ecolage
 
-Art. 20 1La fréquentation des écoles mentionnées à l'article 2 est gratuite
-pour les élèves dont les parents sont domiciliés dans le canton, sous réserve
-des dispositions de l'article 38 de la présente loi.
+Art. 20 1La fréquentation des écoles mentionnées à l'article 2 est gratuite pour
+les élèves dont les parents sont domiciliés dans le canton, sous réserve des
+dispositions de l'article 38 de la présente loi.
 2
 
 Les élèves dont les parents sont domiciliés hors du canton, ou à l'étranger,
@@ -333,17 +301,10 @@ comptable arrêté par l'Etat.
 
 21)
 
-er
-
-Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
-er
-Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
-23)
-er
-Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
-24)
-er
-Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
+Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 er janvier 2005
+Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 er janvier 2005
+23) Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1er janvier 2005
+24) Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 er janvier 2005
 22)
 
 4
@@ -352,8 +313,8 @@ Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
 Montant des
 écolages
 
-Art. 3625) 1Le Conseil d'Etat fixe le montant des écolages à percevoir pour
-des élèves dont les parents sont domiciliés hors du canton ou à l'étranger.
+Art. 3625) 1Le Conseil d'Etat fixe le montant des écolages à percevoir pour des
+élèves dont les parents sont domiciliés hors du canton ou à l'étranger.
 2
 
 Sont réservées les conventions avec d'autres cantons.
@@ -368,10 +329,10 @@ Art. 39 La présente loi entre en vigueur le 1er janvier 1985.
 
 Abrogation
 
-Art. 40 Sont abrogées, à partir de la mise en vigueur de la présente loi,
-toutes dispositions contraires, notamment les articles:
-3, 3a, 4, alinéa 2, 19, 20, 21, 22, 23, 24, 25, 26, 27, 48, 49, 56a, 58, alinéa 2,
-et 60a de la loi sur l'enseignement secondaire, du 22 avril 191927).
+Art. 40 Sont abrogées, à partir de la mise en vigueur de la présente loi, toutes
+dispositions contraires, notamment les articles:
+3, 3a, 4, alinéa 2, 19, 20, 21, 22, 23, 24, 25, 26, 27, 48, 49, 56a, 58, alinéa 2, et
+60a de la loi sur l'enseignement secondaire, du 22 avril 191927).
 Art. 4128)
 Art. 42
 
@@ -383,8 +344,8 @@ La présente loi est soumise au référendum facultatif.
 
 Le Conseil d'Etat pourvoit, s'il y a lieu, à sa promulgation et à son exécution.
 
-Loi promulguée par arrêté du 20 février 1985. L'entrée en vigueur est fixée
-avec effet au 1er janvier 1985.
+Loi promulguée par arrêté du 20 février 1985. L'entrée en vigueur est fixée avec
+effet au 1er janvier 1985.
 
 Disposition transitoire à la modification du 31 août 2004
 Dans l'attente de sa nouvelle affiliation, le personnel administratif et technique
@@ -394,16 +355,10 @@ de la fonction publique, du 28 juin 1995.
 
 25)
 
-er
-
-Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
-er
-Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
-27)
-RSN 410.131
-28)
-er
-Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
+Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 er janvier 2005
+Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1er janvier 2005
+27) RSN 410.131
+28) Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 er janvier 2005
 26)
 
 5
