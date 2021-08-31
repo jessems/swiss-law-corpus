@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.73"
 title: "Verordnung über kantonale Massnahmen zur Eindämmung der Ausbreitung des Coronavirus"
 lang: "de"
-version: "2021-08-17"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.73/versions/6895/show_as_json"
+version: "2021-09-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.73/versions/6901/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32750"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über kantonale Massnahmen zur Eindämmung der Ausbreitung des Coronavirus
 
-vom 10.11.2020 (Fassung in Kraft getreten am 17.08.2021)
+vom 10.11.2020 (Fassung in Kraft getreten am 01.09.2021)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -95,9 +95,51 @@ beschliesst:
 
 ###### Art. 3c …
 
-###### Art. 4 Einrichtungen des Gesundheitswesens
+###### Art. 4 Risikoinstitutionen – Besuche
 
-<sup>1</sup> Besuche in Gesundheitseinrichtungen werden gemäss den Richtlinien des Kantonsarztamtes angepasst. Die Spitäler und das Geburtshaus halten sich an die vom Kantonsarztamt genehmigten Richtlinien der Spitalkoordinierungsstelle.
+<sup>1</sup> Besuche in Risikoinstitutionen werden gemäss den Richtlinien des Kantonsarztamtes angepasst. Die Spitäler und das Geburtshaus halten sich an die vom Kantonsarztamt genehmigten Richtlinien der Spitalkoordinierungsstelle.
+
+<sup>2</sup> Zu den Risikoinstitutionen im Sinn dieser Verordnung gehören Spitäler, Kliniken, das Geburtshaus, Ambulanzdienste, Einrichtungen und Tagesstrukturen für ältere Personen, Hilfs- und Hauspflegedienste sowie Sondereinrichtungen für Menschen mit Behinderung und für Suchtkranke.
+
+<sup>3</sup> Für Besuche in den Risikoinstitutionen wird das Covid-19-Zertifikat empfohlen. Die Risikoinstitute können das Zertifikat verlangen und müssen Ausnahmen vorsehen, namentlich bei Situationen am Lebensende und bei Notfällen.
+
+###### Art. 4a Risikoinstitutionen – Personal
+
+<sup>1</sup> Das Personal mit Kontakt zu den Personen, die in den Risikoinstitutionen betreut werden (das betroffene Personal), muss den Nachweis eines gültigen Covid-19-Zertifikats im Sinne der Bundesgesetzgebung oder eines negativen Covid-19-Tests, der im Rahmen des Testens für Unternehmen erfolgt, erbringen.
+
+<sup>2</sup> Die Institution führt für ihr betroffenes Personal, das über kein gültiges Covid-19-Zertifikat verfügt, ein Testverfahren ein, wobei sie sich an das kantonale Verfahren für das repetitive und breite Testen hält.
+
+<sup>3</sup> Die Institution ist für die Kontrolle der Anforderungen nach Absatz 1 zuständig.
+
+<sup>4</sup> Die Institution führt eine Liste mit dem geimpften oder genesenen Personal, das über ein Covid-19-Zertifikat verfügt, wobei sie dafür sorgt, dass die Datenschutzgesetzgebung eingehalten wird. Sie kommuniziert die Zahl der geimpften und genesenen Personen regelmässig dem Kantonsarztamt.
+
+<sup>5</sup> Die Anforderungen für das betroffene Personal gelten sinngemäss für externe Akteurinnen und Akteure, die Kontakt mit den betreuten Personen haben.
+
+###### Art. 4b Risikoinstitutionen – Kontrolle und Sanktionen
+
+<sup>1</sup> Das Kantonsarztamt ist für die Überprüfung der Einhaltung der Vorschriften nach Artikel 4a mit geeigneten Mitteln zuständig, namentlich mit der Überprüfung vor Ort.
+
+<sup>2</sup> Der Verstoss gegen die Vorschriften nach Artikel 4a kann mit einer Sanktion gemäss EpG geahndet werden.
+
+###### Art. 4c Kantonspolizei – Personal
+
+<sup>1</sup> Wenn es die Umstände und Einsätze erfordern, kann das gesamte oder ein Teil des Personals der Kantonspolizei analog zu Artikel 4a verpflichtet werden, den Nachweis eines gültigen Covid-19-Zertifikats im Sinne der Bundesgesetzgebung oder eines negativen Covid-19-Tests zu erbringen.
+
+<sup>2</sup> Die Kantonspolizei führt eine Liste mit dem geimpften oder genesenen Personal, das über ein Covid-19-Zertifikat verfügt, wobei sie dafür sorgt, dass die Datenschutzgesetzgebung eingehalten wird. Sie kommuniziert der Sicherheits- und Justizdirektion jeden Monat die Zahl der geimpften und genesenen Personen.
+
+###### Art. 4d Kantonspolizei – Kontrolle und Sanktionen
+
+<sup>1</sup> Die Kantonspolizei ist für die Überprüfung der Einhaltung der Vorschriften nach Artikel 4c mit geeigneten Mitteln zuständig.
+
+<sup>2</sup> Der Verstoss gegen die Vorschriften nach Artikel 4c kann mit einer Sanktion gemäss EpG geahndet werden.
+
+###### Art. 4e Inspektorinnen und Inspektoren anderer Dienststellen, die ihm Rahmen der G3C COVID-19 (Koordinationsgruppe der Covid-Kontrollstelle) zum Einsatz kommen
+
+<sup>1</sup> Wenn es die Umstände und Einsätze erfordern und das Covid-19-Zertifikat für den Zugang zum kontrollierten Ort obligatorisch ist, kann es von den Inspektorinnen und Inspektoren der anderen Dienststellen, die im Rahmen der G3C COVID-19 zum Einsatz kommen, verlangt werden.
+
+<sup>2</sup> Die Vorsteherinnen und Vorsteher der erwähnten Dienststellen sind für die Überprüfung der Einhaltung der Vorschriften nach Absatz 1 mit geeigneten Mitteln zuständig.
+
+<sup>3</sup> Der Verstoss gegen die Vorschriften nach Absatz 1 kann mit einer Sanktion gemäss EpG geahndet werden.
 
 ###### Art. 5 Familienergänzende Tagesbetreuungseinrichtungen
 
@@ -264,6 +306,15 @@ beschliesst:
 | 17.08.2021 | Art. 10 | aufgehoben | 17.08.2021 | 2021_090 |
 | 17.08.2021 | Art. 11 | aufgehoben | 17.08.2021 | 2021_090 |
 | 17.08.2021 | Art. 14 Abs. 1 | geändert | 17.08.2021 | 2021_090 |
+| 24.08.2021 | Art. 4 | Titel geändert | 01.09.2021 | 2021_097 |
+| 24.08.2021 | Art. 4 Abs. 1 | geändert | 01.09.2021 | 2021_097 |
+| 24.08.2021 | Art. 4 Abs. 2 | eingefügt | 01.09.2021 | 2021_097 |
+| 24.08.2021 | Art. 4 Abs. 3 | eingefügt | 01.09.2021 | 2021_097 |
+| 24.08.2021 | Art. 4a | eingefügt | 01.09.2021 | 2021_097 |
+| 24.08.2021 | Art. 4b | eingefügt | 01.09.2021 | 2021_097 |
+| 24.08.2021 | Art. 4c | eingefügt | 01.09.2021 | 2021_097 |
+| 24.08.2021 | Art. 4d | eingefügt | 01.09.2021 | 2021_097 |
+| 24.08.2021 | Art. 4e | eingefügt | 01.09.2021 | 2021_097 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -342,9 +393,18 @@ beschliesst:
 | Art. 3b Abs. 4 | geändert | 06.01.2021 | 09.01.2021 | 2021_001 |
 | Art. 3c | eingefügt | 19.01.2021 | 19.01.2021 | 2021_006 |
 | Art. 3c | aufgehoben | 15.04.2021 | 19.04.2021 | 2021_046 |
+| Art. 4 | Titel geändert | 24.08.2021 | 01.09.2021 | 2021_097 |
 | Art. 4 Abs. 1 | geändert | 24.11.2020 | 01.12.2020 | 2020_160 |
 | Art. 4 Abs. 1 | geändert | 04.12.2020 | 10.12.2020 | 2020_173 |
 | Art. 4 Abs. 1 | geändert | 01.06.2021 | 01.06.2021 | 2021_063 |
+| Art. 4 Abs. 1 | geändert | 24.08.2021 | 01.09.2021 | 2021_097 |
+| Art. 4 Abs. 2 | eingefügt | 24.08.2021 | 01.09.2021 | 2021_097 |
+| Art. 4 Abs. 3 | eingefügt | 24.08.2021 | 01.09.2021 | 2021_097 |
+| Art. 4a | eingefügt | 24.08.2021 | 01.09.2021 | 2021_097 |
+| Art. 4b | eingefügt | 24.08.2021 | 01.09.2021 | 2021_097 |
+| Art. 4c | eingefügt | 24.08.2021 | 01.09.2021 | 2021_097 |
+| Art. 4d | eingefügt | 24.08.2021 | 01.09.2021 | 2021_097 |
+| Art. 4e | eingefügt | 24.08.2021 | 01.09.2021 | 2021_097 |
 | Art. 6 | aufgehoben | 17.08.2021 | 17.08.2021 | 2021_090 |
 | Art. 6 Abs. 1 | geändert | 08.02.2021 | 22.02.2021 | 2021_014 |
 | Art. 7 | aufgehoben | 17.08.2021 | 17.08.2021 | 2021_090 |
