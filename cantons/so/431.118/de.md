@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "431.118"
 title: "Verordnung über Massnahmen im Kulturbereich zur Bewältigung der Covid-19-Epidemie"
 lang: "de"
-version: "2021-04-09"
-source: "https://bgs.so.ch/api/de/texts_of_law/431.118/versions/5071/show_as_json"
+version: "2021-09-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/431.118/versions/5111/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33314"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über Massnahmen im Kulturbereich zur Bewältigung der Covid-19-Epide
 
 (Covid-19-KulturV)
 
-Vom 17.11.2020 (Stand 09.04.2021)
+Vom 17.11.2020 (Stand 01.09.2021)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -42,7 +42,7 @@ beschliesst:
 
 ###### § 2<sup>bis</sup>\* Ausfallentschädigungen
 
-<sup>1</sup> Die Ausfallentschädigung (Art. 4 und 5 Covid-19-Kulturverordnung[^3]) beträgt höchstens 500'000 Franken pro Kulturunternehmen oder Kulturschaffende beziehungsweise Kulturschaffenden und Kalenderjahr.
+<sup>1</sup> Die Ausfallentschädigung (Art. 4 und 5 Covid-19-Kulturverordnung[^3]) beträgt höchstens 1'000'000 Franken pro Kulturunternehmen oder Kulturschaffende beziehungsweise Kulturschaffenden und Kalenderjahr.\*
 
 ###### § 3 Rechtsweg
 
@@ -65,6 +65,7 @@ GS 2020, 71
 | 02.02.2021 | 09.04.2021 | § 2 Abs. 1 | geändert | GS 2021, 7 |
 | 02.02.2021 | 09.04.2021 | § 2 Abs. 2 | aufgehoben | GS 2021, 7 |
 | 02.02.2021 | 09.04.2021 | § 2<sup>bis</sup> | eingefügt | GS 2021, 7 |
+| 28.06.2021 | 01.09.2021 | § 2<sup>bis</sup> Abs. 1 | geändert | GS 2021, 22 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -75,6 +76,7 @@ GS 2020, 71
 | § 2 Abs. 1 | 02.02.2021 | 09.04.2021 | geändert | GS 2021, 7 |
 | § 2 Abs. 2 | 02.02.2021 | 09.04.2021 | aufgehoben | GS 2021, 7 |
 | § 2<sup>bis</sup> | 02.02.2021 | 09.04.2021 | eingefügt | GS 2021, 7 |
+| § 2<sup>bis</sup> Abs. 1 | 28.06.2021 | 01.09.2021 | geändert | GS 2021, 22 |
 
 [^1]: SR 818.102.
 [^2]: SR 442.15.
