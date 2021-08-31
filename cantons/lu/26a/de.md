@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "26a"
 title: "Informatikverordnung"
 lang: "de"
-version: "2019-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/26a/versions/3350/show_as_json"
+version: "2021-09-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/26a/versions/3806/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11705"
 format: "lexwork"
 ---
@@ -13,13 +13,13 @@ format: "lexwork"
 
 Informatikverordnung
 
-vom 17.06.2016 (Stand 01.01.2019)
+vom 17.06.2016 (Stand 01.09.2021)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 2 Absatz 2, 17 Absatz 2 und 21 Absatz 1 des Informatikgesetzes vom 7. März 2005[^1] sowie § 7 Absatz 2 des Datenschutzgesetzes vom 2. Juli 1990[^2],
+gestützt auf die §§ 2 Absatz 2, 17 Absatz 2 und 21 Absatz 1 des Informatikgesetzes vom 7. März 2005[^1] sowie § 7 Absatz 2 des Kantonalen Datenschutzgesetzes vom 2. Juli 1990[^2],
 
-auf Antrag des Finanzdepartementes,
+auf Antrag des Finanzdepartementes, \*
 
 beschliesst:
 
@@ -307,6 +307,7 @@ G 2016 101
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 17.06.2016 | 01.07.2016 | Erstfassung | G 2016 101 |
+| Ingress | 23.08.2021 | 01.09.2021 | geändert | G 2021-055 |
 | § 1 Abs. 1 | 20.11.2018 | 01.01.2019 | geändert | G 2018-071 |
 | § 2 Abs. 2 | 20.11.2018 | 01.01.2019 | geändert | G 2018-071 |
 
@@ -317,6 +318,7 @@ G 2016 101
 | 17.06.2016 | 01.07.2016 | Erlass | Erstfassung | G 2016 101 |
 | 20.11.2018 | 01.01.2019 | § 1 Abs. 1 | geändert | G 2018-071 |
 | 20.11.2018 | 01.01.2019 | § 2 Abs. 2 | geändert | G 2018-071 |
+| 23.08.2021 | 01.09.2021 | Ingress | geändert | G 2021-055 |
 
 [^1]: SRL Nr. 26
 [^2]: SRL Nr. 38
