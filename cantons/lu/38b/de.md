@@ -1,52 +1,48 @@
 ---
 jurisdiction: "LU"
 number: "38b"
-title: "Verordnung zum Datenschutzgesetz"
+title: "Kantonale Datenschutzverordnung"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/184661/de"
+version: "2021-09-01"
+source: "https://www.lexfind.ch/tolv/213943/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10181"
 format: "pdf"
 ---
 
 Nr. 38b
-Verordnung
-zum Datenschutzgesetz
-vom 26. Februar 1991 (Stand 1. August 2013)
+Kantonale Datenschutzverordnung *
+(KDSV)
+vom 26. Februar 1991 (Stand 1. September 2021)
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf die §§ 3 Absatz 1c, 7 Absatz 2, 10 Absatz 3, 12a Absatz 3 und 20 des Datenschutzgesetzes vom 2. Juli 19901, *
+gestützt auf die §§ 6 Absatz 4, 7 Absatz 2, 7a Absatz 4, 7b Absatz 3, 10 Absatz 3, 12a
+Absatz 4 und 20 des Kantonalen Gesetzes über den Schutz von Personendaten (Kantonales Datenschutzgesetz) vom 2. Juli 19901, *
 beschliesst:
 
+1 Bearbeiten von Personendaten *
 § 1
 
 Unbefugtes Bearbeiten
 Das Bearbeiten von Personendaten ist unbefugt, wenn es gegen die Bestimmungen des
-Datenschutzgesetzes2, gegen geschriebenes und ungeschriebenes Verfassungsrecht des
-Bundes und des Kantons oder gegen die übrige Rechtsordnung verstösst.
+Kantonalen Gesetzes über den Schutz von Personendaten (Kantonales Datenschutzgesetz, KDSG) vom 2. Juli 19902, gegen geschriebenes und ungeschriebenes Verfassungsrecht des Bundes oder des Kantons oder gegen die übrige Rechtsordnung verstösst. *
 1
 
-§ 2
+§ 2*
 
-Personengesellschaften
-Personengesellschaften des Handelsrechts sind die Kollektivgesellschaft und die Kommanditgesellschaft.
-1
+…
 
 § 3*
 
-Unterstellte Gemeinwesen
-Neben dem Kanton und den Einwohner-, Kirch- und Korporationsgemeinden sind die
-Gebäudeversicherung Luzern, die Universität Luzern, die Pädagogische Hochschule Luzern, die Lustat Statistik Luzern, der Verkehrsverbund Luzern, das Luzerner Kantonsspital und die Luzerner Psychiatrie als Anstalten dem Datenschutzgesetz unterstellt.
-1
+…
 
 § 4*
+
+…
 
 1
 2
 
 *
-
-…
 
 SRL Nr. 38
 SRL Nr. 38. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
@@ -62,40 +58,183 @@ Nr. 38b
 
 Verhältnismässigkeit des Bearbeitens
 Das Bearbeiten von Personendaten ist verhältnismässig, wenn
-a.
-die Form des Bearbeitens und der Inhalt der Personendaten geeignet sind, die Erfüllung der öffentlichen Aufgabe zu ermöglichen oder unter Vorbehalt von § 5 Absatz 2b des Datenschutzgesetzes zu erleichtern, und
-b.
-von verschiedenen in Frage kommenden Formen und Personendaten jene gewählt
-werden, welche die Persönlichkeit der betroffenen Person möglichst schonen.
+a. * die Form des Bearbeitens und der Inhalt der Personendaten geeignet sind, die Erfüllung der öffentlichen Aufgabe zu ermöglichen oder unter Vorbehalt von § 5
+Absatz 2b KDSG zu erleichtern, und
+b. * von verschiedenen in Frage kommenden Formen des Bearbeitens und Kategorien
+von Personendaten jene gewählt werden, welche die Persönlichkeit der betroffenen Person möglichst schonen; technische Voreinstellungen sind so auszugestalten, dass das Bearbeiten auf das für den Verwendungszweck nötige Mindestmass
+beschränkt wird.
 1
 
 § 6
 
-Datensicherung
+Massnahmen zum Einhalten des Datenschutzes *
 Freien, unbeaufsichtigten Zugang zu Räumen, in denen Personendaten bearbeitet werden, haben nur Personen im Rahmen ihrer Dienstpflichten.
 1
 
 2
 
-Die Organe bestimmen die zum Bearbeiten von Daten befugten Personen und deren
-Zugriffsrecht.
+Die Organe bestimmen die zum Bearbeiten von Personendaten berechtigten Personen
+und deren Zugriffsrechte. Der Zugriff auf Personendaten ist auf denjenigen Personenkreis zu beschränken, der die Daten zur Erfüllung seiner Aufgaben benötigt. *
+2bis
+
+Die Organe legen die weiteren technischen und organisatorischen Massnahmen zur
+Einhaltung des Datenschutzes einschliesslich der Datensicherheit fest. Die Massnahmen
+sind ab der Planung der Datenbearbeitung vorzusehen und die Personendaten insbesondere vor Einsichtnahme, Veränderung, Löschung und Übermittlung durch Unbefugte zu
+schützen. *
 3
 
-Beim Einsatz von Mitteln der Informatik richtet sich die Datensicherung nach den Vorschriften der Informatik-Verordnung3.
+Beim Einsatz von Mitteln der Informatik sind die Vorschriften der Informatiksicherheitsverordnung vom 22. November 20163 zu beachten. *
 4
 
 Jede Bearbeitung von Daten von verknüpften Datenbanken ist zu protokollieren. Die
-Zugriffsprotokolle sind mindestens ein Jahr aufzubewahren. Sie dürfen nur vom Beauftragten für den Datenschutz oder bei Verdacht auf Verstoss gegen Normen der Rechtsordnung von der untersuchenden Stelle eingesehen werden. *
+Zugriffsprotokolle dürfen nur von dem oder der Beauftragten für den Datenschutz oder
+bei Verdacht auf Verstoss gegen Normen der Rechtsordnung von der untersuchenden
+Stelle eingesehen werden. Sie sind sechs Monate beziehungsweise spätestens bis zum
+Abschluss eines Straf-, Zivil- oder Verwaltungsverfahrens aufzubewahren und danach
+zu vernichten *
 
+§ 6a *
+
+Nachweis des Datenschutzes
+Das verantwortliche Organ muss die Einhaltung der Datenschutzbestimmungen nachweisen können. Es kann den Nachweis insbesondere erbringen mit
+a.
+Geschäftsordnungen und anderen allgemeinen Festlegungen zu Geschäftsprozessen und betrieblicher Organisation,
+b.
+Weisungen zu Datenbearbeitungen und zum Umgang mit Personendaten, einschliesslich der Löschung und der Archivierung,
+1
+
+3
+
+SRL Nr. 26b
+
+Nr. 38b
+
+3
+
+c.
+
+Informationssicherheits- und Datenschutzkonzepten gemäss § 9 der Informatiksicherheitsverordnung4,
+d.
+Konzepten für den Zugriff auf Informationen und Informatikmittel gemäss § 13
+der Informatiksicherheitsverordnung,
+e.
+Berichten zur Gewährleistung der Sicherheit von Personendaten, insbesondere
+nach Datenschutzvorfällen (§ 6b),
+f.
+Datenschutz-Folgenabschätzungen (§ 6c),
+g.
+Verzeichnissen, insbesondere dem Verzeichnis der Datenbearbeitungstätigkeiten
+(§ 9),
+h.
+sonstigen Unterlagen und Hilfsmitteln über die sichere Datenbearbeitung.
+2
+Die vorhandenen Unterlagen gemäss Absatz 1 sind dem oder der Beauftragten für den
+Datenschutz auf Anfrage zur Verfügung zu stellen.
+
+§ 6b *
+
+Meldung von Datenschutzvorfällen
+Das verantwortliche Organ ergreift bei unbefugten Datenbearbeitungen Abhilfemassnahmen und beurteilt das Risiko für Persönlichkeits- und Grundrechtsverletzungen. Datenschutzvorfälle sind zu dokumentieren.
+1
+
+2
+
+Ein hohes Risiko gemäss § 7 Absatz 1 KDSG besteht insbesondere, wenn besonders
+schützenswerte Personendaten oder eine grosse Anzahl von Personen betroffen sind oder
+wenn der mögliche Schaden für die betroffenen Personen schwerwiegend ist.
+3
+
+Datenschutzvorfälle mit hohem Risiko sind spätestens nach drei Tagen seit Erkennen
+dem oder der Beauftragten für den Datenschutz zu melden. Die Meldung umfasst mindestens Angaben über
+a.
+die Art der Verletzung der Datensicherheit,
+b.
+die Kategorie der betroffenen Personendaten und der betroffenen Personen sowie,
+soweit möglich, die Anzahl der betroffenen Personen,
+c.
+die wahrscheinlichen Auswirkungen für die betroffenen Personen,
+d.
+umgesetzte oder geplante Schutzmassnahmen oder Massnahmen zur Behebung
+der Folgen der Verletzung der Datensicherheit.
+4
+Auftragsdatenbearbeiter haben Vorkommnisse gemäss Absatz 1 dem verantwortlichen
+Organ zu melden.
+5
+
+Der oder die Beauftragte für den Datenschutz stellt ein Meldeverfahren bereit. Er oder
+sie kann dem verantwortlichen Organ Empfehlungen zu Risikobeurteilungen abgeben.
+
+§ 6c *
+
+Datenschutz-Folgenabschätzung und Vorabkonsultation
+Das verantwortliche Organ nimmt eine Abschätzung der Folgen für den Schutz von
+Personendaten bei Vorhaben zur Datenbearbeitung vor, insbesondere bei der Einführung
+und technischen Weiterentwicklung von Informatikmitteln. Es beurteilt das Risiko für
+Persönlichkeits- und Grundrechtsverletzungen.
+1
+
+4
+
+SRL Nr. 26b
+
+4
+
+Nr. 38b
+
+2
+
+Ein hohes Risiko gemäss § 7a Absatz 1 KDSG besteht insbesondere, wenn für die Datenbearbeitung neue technische Bearbeitungsformen, ein Profiling oder ein Abrufverfahren vorgesehen sind oder wenn besonders schützenswerte Personendaten in grossem
+Umfang oder von mehreren Organen in verknüpften Datenbanken bearbeitet werden.
+3
+
+Die Datenschutz-Folgenabschätzung enthält Angaben über
+a.
+die Datenbearbeitung,
+b.
+die Risiken für die Persönlichkeits- und Grundrechte der betroffenen Personen
+und ihre Bewertung,
+c.
+die technischen und organisatorischen Massnahmen, die vorgesehen sind, um die
+Risiken einer Verletzung der Persönlichkeits- und Grundrechte der betroffenen
+Personen zu verringern.
+4
+Auf Datenschutz-Folgenabschätzung und Vorabkonsultation kann verzichtet werden,
+soweit die Mitwirkung des oder der Beauftragten für den Datenschutz im Sinn von Absatz 3 in der Projektorganisation des Vorhabens oder im Vernehmlassungsverfahren zu
+einem rechtsetzenden Erlass gewährleistet ist.
+
+§ 6d *
+
+Datenschutzberater oder -beraterin
+Die Staatsanwaltschaft, die Luzerner Polizei und für den Aufgabenbereich des Strafvollzugs die Dienststelle Militär, Zivilschutz und Justizvollzug bezeichnen einen Datenschutzberater oder eine Datenschutzberaterin. Die anderen kantonalen Dienststellen können einen Datenschutzberater oder eine Datenschutzberaterin bezeichnen.
+1
+
+2
+
+Der Name und die Kontaktdaten des Datenschutzberaters oder der Datenschutzberaterin sind dem oder der Beauftragten für den Datenschutz bekannt zu geben und zu veröffentlichen.
+3
+
+Der oder die Beauftragte für den Datenschutz sorgt für die Schulung der Datenschutzberaterinnen und -berater.
+
+2 Besondere Formen des Bearbeitens *
 § 7
 
 Bekanntgeben von Personendaten der Polizei
 Soweit nicht ein Rechtssatz dazu verpflichtet oder ermächtigt, dürfen Personendaten,
 die von der Polizei ausserhalb hängiger Strafverfahren zur Verhütung oder Verfolgung
 strafbarer Handlungen bearbeitet werden, nichtpolizeilichen Organen oder Dritten nur
-auf schriftliches Gesuch hin und nur mit Einwilligung des Vorstehers des Justiz- und Sicherheitsdepartementes4 bekanntgegeben werden. Im Gesuch ist darzulegen, dass die
-Voraussetzungen des § 9 Absatz 1b bzw. des § 10 Absatz 1b des Datenschutzgesetzes erfüllt sind.
+auf schriftliches Gesuch hin und nur mit Einwilligung des Vorstehers des Justiz- und Sicherheitsdepartementes5 bekanntgegeben werden. Im Gesuch ist darzulegen, dass die
+Voraussetzungen des § 9 Absatz 1b bzw. des § 10 Absatz 1b des Datenschutzgesetzes
+erfüllt sind.
 1
+
+5
+
+Departementsbezeichnung gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in
+Kraft seit dem 1. Juli 2003 (G 2003 89).
+
+Nr. 38b
+
+5
 
 2
 
@@ -111,20 +250,7 @@ a.
 für Adressbücher und ähnliche Nachschlagewerke: Name, Vorname, Titel, Firma
 und Adresse von Personen und Personengesellschaften sowie deren Eigentum an
 Grundstücken am Wohnort oder Sitz;
-1
-
-3
-4
-
-SRL Nr. 26a
-Departementsbezeichnung gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in
-Kraft seit dem 1. Juli 2003 (G 2003 89).
-
-Nr. 38b
-
-3
-
-für das Verzeichnis der Fahrzeughalter5 und Schiffshalter: Name, Vorname oder
+b. * für das Verzeichnis der Fahrzeughalter6 und Schiffshalter: Name, Vorname oder
 Firma und Adresse von Inhabern eines Kontrollschildes;
 c.
 für den Staatskalender, Behördenverzeichnisse und ähnliche Nachschlagewerke:
@@ -133,10 +259,10 @@ von Personen, die im öffentlichen Dienst stehen oder gestanden haben;
 d.
 für Zeitschriften und andere periodische Veröffentlichungen und Mitteilungen:
 Personendaten im Zusammenhang mit Geburten, Todesfällen, Verkündungen und
-Trauungen nach Massgabe der Verordnung über das Zivilstandswesen6.
+Trauungen nach Massgabe der Verordnung über das Zivilstandswesen7.
 2
 Vorbehalten bleiben die Sperre von Personendaten gemäss § 11 Absatz 4 des Datenschutzgesetzes und andere rechtmässig zugelassene Ausnahmen von der Veröffentlichung.
-b. *
+1
 
 3
 
@@ -145,9 +271,10 @@ Auf das Bekanntgeben der Personendaten gemäss Absatz 1 besteht kein Rechtsanspr
 § 8a *
 
 Grenzüberschreitende Bekanntgabe
-Das bekanntgebende Organ informiert den Beauftragten für den Datenschutz vor der
-grenzüberschreitenden Bekanntgabe über die Garantien nach § 12a Absatz 2a des Datenschutzgesetzes. Ist die vorgängige Information nicht möglich, so hat sie unmittelbar
-nach der Bekanntgabe zu erfolgen.
+Das bekanntgebende Organ informiert den Beauftragten oder die Beauftragte für den
+Datenschutz vor der grenzüberschreitenden Bekanntgabe über die Garantien nach § 12a
+Absatz 2a des Kantonalen Datenschutzgesetzes. Ist die vorgängige Information nicht
+möglich, so hat sie unmittelbar nach der Bekanntgabe zu erfolgen. *
 1
 
 2
@@ -159,52 +286,63 @@ die Datenkategorien unverändert bleiben.
 Das bekanntgebende Organ trifft angemessene Massnahmen, um sicherzustellen, dass
 der Empfänger die Garantien beachtet.
 
-§ 9
-
-Veröffentlichung der Register
-Die Register über die Datensammlungen sind öffentlich. Sie sind periodisch nachzuführen.
-1
-
-§ 10
-
-Kurzfristig geführte Datensammlung
-Kurzfristig geführt wird eine Datensammlung, wenn sie auf die Dauer von höchstens
-drei Monaten angelegt und nach Ablauf der Dauer in jedem Fall aufgelöst wird.
-1
-
-5
-
 6
+
+7
 
 Die Rechtsgrundlage für die Veröffentlichung des Verzeichnisses der Fahrzeughalter findet sich in Artikel 104 Absatz 5 des Strassenverkehrsgesetzes (SVG) vom 19. Dezember 1958 (SR 741.01).
 SRL Nr. 201
 
-4
+6
 
 Nr. 38b
+
+3 Kontrollrechte der betroffenen Personen *
+§ 9
+
+Verzeichnis der Datenbearbeitungstätigkeiten *
+Die Staatsanwaltschaft, die Luzerner Polizei und für den Aufgabenbereich des Strafvollzugs die Dienststelle Militär, Zivilschutz und Justizvollzug führen ein vollständiges
+Verzeichnis der Verfahren, in denen Personendaten bearbeitet werden. *
+1
+
+2
+
+Sie veröffentlichen die Mindestangaben gemäss § 14 Absatz 2 KDSG auf ihrer Webseite. *
+3
+
+Das Verzeichnis kann zusätzlich Angaben enthalten über *
+a.
+die Vornahme von Profilings,
+b.
+die Bekanntgabe von Personendaten ins Ausland,
+c.
+Löschfristen,
+d.
+technische und organisatorische Massnahmen der Datenbearbeitung gemäss § 6.
+4
+Ist das Bearbeiten von Personendaten einem anderen Organ oder Dritten übertragen,
+sorgt das verantwortliche Organ dafür, dass der Auftragsdatenbearbeiter das Verzeichnis
+der Datenbearbeitungstätigkeiten erstellt. *
+
+§ 10 *
+
+…
 
 § 11
 
 Auskunft über Personendaten der Polizei
 Das Gesuch der betroffenen Person um Auskunft über Personendaten der Polizei ist
-schriftlich beim Kommando der Luzerner Polizei7 zu stellen.
+schriftlich beim Kommando der Luzerner Polizei8 zu stellen.
 1
 
 2
 
-Soweit die Auskunft im Sinn von § 19 Absatz 2 des Gesetzes verweigert wird, kann der
-Entscheid dahin lauten, dass keine Personendaten bearbeitet werden, über die Auskunft
-zu erteilen ist.
+Soweit die Auskunft im Sinn von § 19 Absatz 2 des Gesetzes verweigert wird, kann
+der Entscheid dahin lauten, dass keine Personendaten bearbeitet werden, über die Auskunft zu erteilen ist.
 
-§ 12
+§ 12 *
 
-Aufsichtsstelle des Gemeinwesens
-Eine eigene Aufsichtsstelle des Gemeinwesens ist durch Reglement oder Gemeindeordnung zu schaffen.
-1
-
-2
-
-Die Aufsichtsstelle muss fachlich selbständig und unabhängig sein.
+…
 
 § 12a *
 
@@ -218,75 +356,230 @@ Berichtigung oder Beseitigung sind in der Regel kostenfrei.
 Kosten können erhoben werden, wenn die Behandlung eines Gesuchs einen unverhältnismässigen Verwaltungsaufwand erfordert oder wenn die betroffene Person wiederholt
 in dieselben Daten Einsicht nimmt oder darüber Auskunft verlangt.
 
-§ 13
-1
-
-7
-
-Inkrafttreten
-Die Verordnung tritt am 1. März 1991 in Kraft. Sie ist zu veröffentlichen
+8
 
 Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde
 die Bezeichnung «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
 
 Nr. 38b
 
-5
+4 Schlussbestimmungen *
+§ 12b * Übergangsbestimmung zur Änderung vom 23. August 2021
+1
+
+Die Verzeichnisse der Datenbearbeitungstätigkeiten gemäss § 9 sind bis zum 1. September 2022 zu erstellen.
+
+§ 13
+1
+
+Inkrafttreten
+Die Verordnung tritt am 1. März 1991 in Kraft. Sie ist zu veröffentlichen
+
+7
+
+8
+
+Nr. 38b
 
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+Erlasstitel
 Ingress
+Ingress
+Titel 1
+§ 1 Abs. 1
+§2
+§3
 §3
 §4
+§ 5 Abs. 1, a.
+§ 5 Abs. 1, b.
+§6
+§ 6 Abs. 2
+§ 6 Abs. 2bis
+§ 6 Abs. 3
 § 6 Abs. 4
+§ 6 Abs. 4
+§ 6a
+§ 6b
+§ 6c
+§ 6d
+Titel 2
 § 8 Abs. 1, b.
 § 8a
+§ 8a Abs. 1
+Titel 3
+§9
+§ 9 Abs. 1
+§ 9 Abs. 2
+§ 9 Abs. 3
+§ 9 Abs. 4
+§ 10
+§ 12
 § 12a
+Titel 4
+§ 12b
 
 Beschlussdatum
 26.02.1991
+23.08.2021
 04.09.2007
+23.08.2021
+23.08.2021
+23.08.2021
+23.08.2021
 02.07.2013
+23.08.2021
 04.09.2007
+23.08.2021
+23.08.2021
+23.08.2021
+23.08.2021
+23.08.2021
+23.08.2021
 27.11.2009
+23.08.2021
+23.08.2021
+23.08.2021
+23.08.2021
+23.08.2021
+23.08.2021
 25.08.1992
 04.09.2007
+23.08.2021
+23.08.2021
+23.08.2021
+23.08.2021
+23.08.2021
+23.08.2021
+23.08.2021
+23.08.2021
+23.08.2021
 19.11.2002
+23.08.2021
+23.08.2021
 
 Inkrafttreten
 01.03.1991
+01.09.2021
 01.01.2008
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
 01.08.2013
+01.09.2021
 01.01.2008
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
 01.01.2010
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
 01.09.1992
 01.01.2008
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
 01.01.2003
+01.09.2021
+01.09.2021
 
 Änderung
 Erstfassung
 geändert
 geändert
-aufgehoben
+geändert
 eingefügt
 geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+Titel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+eingefügt
 eingefügt
 eingefügt
 
 Fundstelle G
 K 1991 522 | G 1991 106
+G 2021-055
 G 2007 291
+G 2021-055
+G 2021-055
+G 2021-055
+G 2021-055
 G 2013 290
+G 2021-055
 G 2007 291
+G 2021-055
+G 2021-055
+G 2021-055
+G 2021-055
+G 2021-055
+G 2021-055
 G 2009 443
+G 2021-055
+G 2021-055
+G 2021-055
+G 2021-055
+G 2021-055
+G 2021-055
 G 1992 269
 G 2007 291
+G 2021-055
+G 2021-055
+G 2021-055
+G 2021-055
+G 2021-055
+G 2021-055
+G 2021-055
+G 2021-055
+G 2021-055
 G 2002 521
-
-6
+G 2021-055
+G 2021-055
 
 Nr. 38b
+
+9
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -298,6 +591,35 @@ Beschlussdatum
 04.09.2007
 27.11.2009
 02.07.2013
+23.08.2021
+23.08.2021
+23.08.2021
+23.08.2021
+23.08.2021
+23.08.2021
+23.08.2021
+23.08.2021
+23.08.2021
+23.08.2021
+23.08.2021
+23.08.2021
+23.08.2021
+23.08.2021
+23.08.2021
+23.08.2021
+23.08.2021
+23.08.2021
+23.08.2021
+23.08.2021
+23.08.2021
+23.08.2021
+23.08.2021
+23.08.2021
+23.08.2021
+23.08.2021
+23.08.2021
+23.08.2021
+23.08.2021
 
 Inkrafttreten
 01.03.1991
@@ -308,6 +630,35 @@ Inkrafttreten
 01.01.2008
 01.01.2010
 01.08.2013
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
 
 Element
 Erlass
@@ -318,6 +669,35 @@ Ingress
 § 8a
 § 6 Abs. 4
 §3
+Erlasstitel
+Ingress
+Titel 1
+§ 1 Abs. 1
+§2
+§3
+§ 5 Abs. 1, a.
+§ 5 Abs. 1, b.
+§6
+§ 6 Abs. 2
+§ 6 Abs. 2bis
+§ 6 Abs. 3
+§ 6 Abs. 4
+§ 6a
+§ 6b
+§ 6c
+§ 6d
+Titel 2
+§ 8a Abs. 1
+Titel 3
+§9
+§ 9 Abs. 1
+§ 9 Abs. 2
+§ 9 Abs. 3
+§ 9 Abs. 4
+§ 10
+§ 12
+Titel 4
+§ 12b
 
 Änderung
 Erstfassung
@@ -328,6 +708,35 @@ aufgehoben
 eingefügt
 eingefügt
 geändert
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+Titel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
 
 Fundstelle G
 K 1991 522 | G 1991 106
@@ -338,3 +747,32 @@ G 2007 291
 G 2007 291
 G 2009 443
 G 2013 290
+G 2021-055
+G 2021-055
+G 2021-055
+G 2021-055
+G 2021-055
+G 2021-055
+G 2021-055
+G 2021-055
+G 2021-055
+G 2021-055
+G 2021-055
+G 2021-055
+G 2021-055
+G 2021-055
+G 2021-055
+G 2021-055
+G 2021-055
+G 2021-055
+G 2021-055
+G 2021-055
+G 2021-055
+G 2021-055
+G 2021-055
+G 2021-055
+G 2021-055
+G 2021-055
+G 2021-055
+G 2021-055
+G 2021-055
