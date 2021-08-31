@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/307"
 title: "Ordonnance de l'OFCOM du 26 mai 2016 sur les installations de télécommunication (OOIT)"
 short: "OOIT"
 lang: "fr"
-version: "2021-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20210501/fr/xml/fedlex-data-admin-ch-eli-cc-2016-307-20210501-fr-xml-1.xml"
+version: "2021-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20210901/fr/xml/fedlex-data-admin-ch-eli-cc-2016-307-20210901-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance de l’OFCOM<br>sur les installations de télécommunication
 
 (OOIT)
 
-du 26 mai 2016 (Etat le 1<sup>er</sup> mai 2021)
+du 26 mai 2016 (Etat le 1<sup>er</sup> septembre 2021)
 
 L’Office fédéral de la communication (OFCOM),
 
@@ -85,10 +85,10 @@ Les prescriptions techniques et administratives sur la mise en place et l’expl
 
 Les installations émettrices pour radioamateurs disponibles dans le commerce, neuves ou usagées, peuvent être remises uniquement:
 
-- a.[^8] aux titulaires d’une attestation au sens de l’art. 34, al. 2, OUS[^9] contre quittance et présentation de ladite attestation;
+- a.[^8] aux titulaires d’un indicatif d’appel au sens de l’art. 47*f* de l’ordonnance du 6 octobre 1997 sur les ressources d’adressage dans le domaine des télécommunications[^9] contre quittance et contre présentation de la facture de l’année en cours concernant l’émolument perçu pour la gestion de l’indicatif d’appel (art. 46, al. 8, de l’ordonnance du 18 novembre 2020 sur les redevances et émoluments dans le domaine des télécommunications[^10]);
 - b. aux opérateurs économiques, contre quittance.
 
-<sup>3</sup> La quittance doit comporter le nombre, la marque et le type des installations de radiocommunication remises, l’adresse et la signature de la personne à qui les installations ont été remises et, le cas échéant, le numéro de la concession présentée. Elle ne doit pas être signée lorsque les installations sont envoyées par la poste.
+<sup>3</sup> La quittance doit comporter le nombre d’installations de radiocommunication remises, leur marque et leur type, l’adresse et la signature de la personne à qui les installations ont été remises et, le cas échéant, l’indicatif d’appel figurant sur la facture présentée. Elle ne doit pas être signée lorsque les installations sont envoyées par la poste.[^11]
 
 <sup>4</sup> Quiconque remet une installation de radiocommunication, conformément à l’al. 2, let. a, doit conserver la quittance pendant deux ans.
 
@@ -104,9 +104,9 @@ En cas de modification d’une norme technique désignée, l’OFCOM publie dans
 
 ###### Art. 10 Abrogation d’un autre acte
 
-L’ordonnance de l’Office fédéral de la communication du 14 juin 2002 sur les installations de télécommunication[^10] est abrogée.
+L’ordonnance de l’Office fédéral de la communication du 14 juin 2002 sur les installations de télécommunication[^12] est abrogée.
 
-###### Art. 10a[^11] Disposition transitoire relative à la modification du 12 novembre 2019
+###### Art. 10a[^13] Disposition transitoire relative à la modification du 12 novembre 2019
 
 Les téléphones portables possédant des capacités informatiques avancées et ne respectant pas l’exigence essentielle additionnelle de l’art. 7, al. 3, let. g, OIT en relation avec l’annexe 1, ch. 6, peuvent être mis sur le marché jusqu’au 16 mars 2022.
 
@@ -123,7 +123,7 @@ Annexe 1
 | Ch. | Installations de radiocommunication concernées | Exigence(s) essentielle(s) additionnelle(s) applicable(s) | Référence/source |
 |---|---|---|---|
 | 1 | Installations de radiocommunication soumises à l’arrangement régional relatif au service radiotéléphonique sur les voies de navigation intérieure | art. 7, al. 3, let. g, OIT | Décision 2000/637/CE de la Commission du 22 septembre 2000 relative à l’application de l’art. 3, par. 3, pt e), de la directive 1999/5/CE aux équipements hertziens soumis à l’accord régional relatif aux services radiotéléphoniques dans la navigation intérieure Version du JO L 269 du 21.10.2000, p. 50 |
-| 2 | Installations de radiocommunications marines destinées à être utilisées à bord des navires non soumis à la Convention internationale du 1<sup>er</sup> novembre 1974 pour la sauvegarde de la vie humaine en mer (convention SOLAS)[^12], en vue de participer au système mondial de détresse et de sécurité en mer (SMDSM) | art. 7, al. 3, let. g, OIT | Décision 2013/638/UE de la Commission du 12 août 2013 concernant les exigences essentielles relatives aux équipements hertziens marins destinés à être utilisés à bord des navires non soumis à la convention SOLAS en vue de participer au système mondial de détresse et de sécurité en mer (SMDSM) Version du JO L 296 du 7.11.2013, p. 22 |
+| 2 | Installations de radiocommunications marines destinées à être utilisées à bord des navires non soumis à la Convention internationale du 1<sup>er</sup> novembre 1974 pour la sauvegarde de la vie humaine en mer (convention SOLAS)[^14], en vue de participer au système mondial de détresse et de sécurité en mer (SMDSM) | art. 7, al. 3, let. g, OIT | Décision 2013/638/UE de la Commission du 12 août 2013 concernant les exigences essentielles relatives aux équipements hertziens marins destinés à être utilisés à bord des navires non soumis à la convention SOLAS en vue de participer au système mondial de détresse et de sécurité en mer (SMDSM) Version du JO L 296 du 7.11.2013, p. 22 |
 | 3 | Balises d’avalanche avec une fréquence de travail de 457 kHz | art. 7, al. 3, let. g, OIT | Décision 2001/148/CE de la Commission du 21 février 2001 concernant l’application de l’art. 3, par. 3, pt e), de la directive 1999/5/CE sur les balises d’avalanche Version du JO L 55 du 24.2.2001, p. 65 |
 | 4 | Équipements hertziens destinés à équiper des navires non-SOLAS et à participer au système d’identification automatique (AIS) | art. 7, al. 3, let. g, OIT | Décision 2005/53/CE de la Commission du 25 janvier 2005 relative à l’application de l’art. 3, par. 3, pt e), de la directive 1999/5/CE du Parlement européen et du Conseil aux équipements hertziens destinés à participer au système d’identification automatique (*Automatic Identification System:* AIS) Version du JO L22 du 26.1.2005, p. 14 |
 | 5 | Balises de localisation Cospas-Sarsat (406 MHz) | art. 7, al. 3, let. g, OIT | Décision 2005/631/CE de la Commission du 29 août 2005 concernant les exigences essentielles visées par la directive 1999/5/CE du Parlement européen et du Conseil assurant l’accès des services d’urgence aux balises de localisation Cospas-Sarsat Version du JO L 225 du 31.8.2005, p. 28 |
@@ -133,7 +133,7 @@ Annexe 2
 
 (art. 2, al. 1)
 
-# Prescriptions techniques applicables aux interfaces, conformément à l’art. 3, al. 1, OIT[^13]
+# Prescriptions techniques applicables aux interfaces, conformément à l’art. 3, al. 1, OIT[^15]
 
 | N<sup>o</sup> | Titre du document | Édition |
 |---|---|---|
@@ -146,7 +146,7 @@ Annexe 2
 | RIR0201 | Émetteurs de radiodiffusion terrestre | 16 |
 | RIR0203 | Services pour réalisation de programmes et d’événements spéciaux (PMSE) | 21 |
 | RIR0301 | Faisceaux hertziens point à multipoint | 11 |
-| RIR0302 | Faisceaux hertziens point à point | 26 |
+| RIR0302 | Faisceaux hertziens point à point | 27 |
 | RIR0501 | Téléphonie digitale cellulaire | 17 |
 | RIR0503 | Téléphones sans fil | 9 |
 | RIR0504 | Équipements radio pour services d’urgence | 11 |
@@ -171,9 +171,9 @@ Annexe 2
 | RIR1007 | Télécommandes de modèles réduits | 9 |
 | RIR1008 | Applications à courte portée non spécifiques | 22 |
 | RIR1009 | Microphones sans fil | 25 |
-| RIR1010 | Systèmes de transmission de données à large bande | 17 |
+| RIR1010 | Systèmes de transmission de données à large bande | 18 |
 | RIR1011 | Identification par fréquence radio (RFID) | 12 |
-| RIR1012 | Télématique des transports et du trafic (TTT) | 14 |
+| RIR1012 | Télématique des transports et du trafic (TTT) | 15 |
 | RIR1013 | Applications audio sans fil | 16 |
 | RIR1021 | Télécommande, transmission de données et télémétrie à puissance élevée | 12 |
 | RIR1023 | Applications à bande ultra large (UWB) | 11 |
@@ -189,7 +189,7 @@ Annexe 3
 
 | Installations/types d’installations | Prescription |
 |---|---|
-| UHF PMR avec une largeur de bande de 25 kHz (Suppression de la largeur de bande de 25 kHz dans les fréquences UHF suite à la modification de la RIR 0507[^14]) | Sous réserve d’une concession appropriée, l’exploitation n’est plus autorisée depuis le 1<sup>er</sup> janvier 2008. |
+| UHF PMR avec une largeur de bande de 25 kHz (Suppression de la largeur de bande de 25 kHz dans les fréquences UHF suite à la modification de la RIR 0507[^16]) | Sous réserve d’une concession appropriée, l’exploitation n’est plus autorisée depuis le 1<sup>er</sup> janvier 2008. |
 
 Annexe 4
 
@@ -199,7 +199,7 @@ Annexe 4
 
 ## 1 Demande d’homologation
 
-- 1.1 Toute personne qui veut obtenir l’homologation d’une installation de radiocommunication destinée à être exploitée pour assurer la sécurité publique par des autorités doit en faire la demande à l’OFCOM au moyen de la formule ad hoc[^15], accompagnée de la documentation technique prévue à l’art. 14 OIT.
+- 1.1 Toute personne qui veut obtenir l’homologation d’une installation de radiocommunication destinée à être exploitée pour assurer la sécurité publique par des autorités doit en faire la demande à l’OFCOM au moyen de la formule ad hoc[^17], accompagnée de la documentation technique prévue à l’art. 14 OIT.
 - 1.2 Les rapports d’essais (art. 14, al. 4, let. h, OIT) doivent être établis par un laboratoire d’essai reconnu conformément à l’art. 17 OIT.
 - 1.3 Si le requérant se fonde sur un rapport d’essai ou un certificat d’homologation établi pour un tiers, il doit fournir la preuve que son installation de radiocommunication est en tous points identique à celle qui a été essayée ou homologuée initialement.
 
@@ -211,7 +211,7 @@ Annexe 4
 ## 3 Obligation d’aviser
 
 - 3.1 Le titulaire du certificat d’homologation est tenu d’aviser préalablement l’OFCOM lorsqu’il veut modifier la caractérisation (art. 18, al. 4, OIT) ou changer de raison sociale ou d’adresse, ou, dans le cas d’une personne morale, lorsqu’elle va être dissoute.
-- 3.2 Il doit également aviser l’OFCOM de toute modification technique qu’il envisage d’apporter à l’installation au moyen de la formule ad hoc[^16]. L’OFCOM décide ensuite dans les plus brefs délais si la modification envisagée nécessite une nouvelle homologation.
+- 3.2 Il doit également aviser l’OFCOM de toute modification technique qu’il envisage d’apporter à l’installation au moyen de la formule ad hoc[^18]. L’OFCOM décide ensuite dans les plus brefs délais si la modification envisagée nécessite une nouvelle homologation.
 
 ## 4 Durée de l’homologation
 
@@ -233,7 +233,7 @@ Annexe 5
 
 (art. 4, al. 2, et 6)
 
-# Prescriptions techniques et administratives diverses[^17]
+# Prescriptions techniques et administratives diverses[^19]
 
 | N<sup>o</sup> | Titre du document | Édition |
 |---|---|---|
@@ -258,7 +258,7 @@ Annexe 6
 
 <sup>4</sup> Pour une installation de radiocommunication portant la marque étrangère de con-formité selon l’annexe 1, ch. 2, OIT, il mentionne, en dessous ou à côté du symbole figurant à l’al. 2, les abréviations des pays dans lesquels existent des restrictions d’exploitation.
 
-<sup>5</sup> Les abréviations prévues à l’al. 4 sont établies à l’annexe II du règlement d’exécution (UE) 2017/1354[^18], complétée pour les pays suivants:
+<sup>5</sup> Les abréviations prévues à l’al. 4 sont établies à l’annexe II du règlement d’exécution (UE) 2017/1354[^20], complétée pour les pays suivants:
 
 - a. Suisse: CH;
 - b. Liechtenstein: LI;
@@ -284,14 +284,16 @@ Annexe 6
 [^5]: Introduit par le ch. I de l’O de l’OFCOM du 21 nov. 2017, en vigueur depuis le 9 août 2018 (RO 2017 7137).
 [^6]: Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5277).
 [^7]: RS 784.102.1
-[^8]: Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5277).
-[^9]: RS 784.102.1
-[^10]: [RO 2002 2111, 2005 2219 5139, 2007 1001 7081, 2008 1907 6471, 2009 4229 5839 6543, 2010 959 3549 5067, 2011 1391 4339 5265, 2012 1921 4337 6565, 2013 2649 4129, 2014 919 4357, 2015 2771 4977]
-[^11]: Introduit par le ch. I de l’O de l’OFCOM du 12 nov. 2019 (RO 2019 4241). Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 27 juil. 2020, en vigueur depuis le 1er sept. 2020 (RO 2020 3563).
-[^12]: RS 0.747.363.33
-[^13]: Les prescriptions applicables aux interfaces peuvent être obtenues gratuitement auprès de l’Office fédéral de la communication, rue de l’Avenir 44, case postale, 2501 Bienne, ou consultées gratuitement sur son site à l’adresse suivante: www.ofcom.ch > L’OFCOM > Bases légales > Pratique en matière d’exécution > Appareils et installations > Prescriptions techniques d’interface (RIR).
-[^14]: Voir annexe 2.
-[^15]: Cette formule peut être obtenue à l’Office fédéral de la communication, 44, rue de l’Avenir, case postale, 2501 Bienne.
-[^16]: Cette formule peut être obtenue à l’Office fédéral de la communication, 44, rue de l’Avenir, case postale, 2501 Bienne.
-[^17]: Ces prescriptions techniques et administratives peuvent être obtenues gratuitement auprès de l’Office fédéral de la communication, rue de l’Avenir 44, case postale, 2501 Bienne, ou consultées gratuitement sur son site à l’adresse suivante: www.ofcom.ch > L’OFCOM > Bases légales > Pratique en matière d’exécution > Appareils et installations > Autres prescriptions.
-[^18]: Règlement d’exécution (UE) 2017/1354 de la Commission du 20 juillet 2017 précisant comment présenter les informations prévues à l’art. 10, par. 10, de la directive 2014/53/UE du Parlement européen et du Conseil, version du JO L 190 du 21.7.2017, p. 7.
+[^8]: Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 5 juil. 2021, en vigueur depuis le 1er sept. 2021 (RO 2021 475).
+[^9]: RS 784.104
+[^10]: RS 784.106
+[^11]: Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 5 juil. 2021, en vigueur depuis le 1er sept. 2021 (RO 2021 475).
+[^12]: [RO 2002 2111, 2005 2219 5139, 2007 1001 7081, 2008 1907 6471, 2009 4229 5839 6543, 2010 959 3549 5067, 2011 1391 4339 5265, 2012 1921 4337 6565, 2013 2649 4129, 2014 919 4357, 2015 2771 4977]
+[^13]: Introduit par le ch. I de l’O de l’OFCOM du 12 nov. 2019 (RO 2019 4241). Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 27 juil. 2020, en vigueur depuis le 1er sept. 2020 (RO 2020 3563).
+[^14]: RS 0.747.363.33
+[^15]: Les prescriptions applicables aux interfaces peuvent être obtenues gratuitement auprès de l’Office fédéral de la communication, rue de l’Avenir 44, case postale, 2501 Bienne, ou consultées gratuitement sur son site à l’adresse suivante: www.ofcom.ch > L’OFCOM > Bases légales > Pratique en matière d’exécution > Appareils et installations > Prescriptions techniques d’interface (RIR).
+[^16]: Voir annexe 2.
+[^17]: Cette formule peut être obtenue à l’Office fédéral de la communication, 44, rue de l’Avenir, case postale, 2501 Bienne.
+[^18]: Cette formule peut être obtenue à l’Office fédéral de la communication, 44, rue de l’Avenir, case postale, 2501 Bienne.
+[^19]: Ces prescriptions techniques et administratives peuvent être obtenues gratuitement auprès de l’Office fédéral de la communication, rue de l’Avenir 44, case postale, 2501 Bienne, ou consultées gratuitement sur son site à l’adresse suivante: www.ofcom.ch > L’OFCOM > Bases légales > Pratique en matière d’exécution > Appareils et installations > Autres prescriptions.
+[^20]: Règlement d’exécution (UE) 2017/1354 de la Commission du 20 juillet 2017 précisant comment présenter les informations prévues à l’art. 10, par. 10, de la directive 2014/53/UE du Parlement européen et du Conseil, version du JO L 190 du 21.7.2017, p. 7.

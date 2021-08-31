@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/307"
 title: "Ordinanza dell'UFCOM sugli impianti di telecomunicazione (OOIT)"
 short: "OOIT"
 lang: "it"
-version: "2021-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20210501/it/xml/fedlex-data-admin-ch-eli-cc-2016-307-20210501-it-xml-1.xml"
+version: "2021-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20210901/it/xml/fedlex-data-admin-ch-eli-cc-2016-307-20210901-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza dell’UFCOM<br>sugli impianti di telecomunicazione
 
 (OOIT)
 
-del 26 maggio 2016 (Stato 1° maggio 2021)
+del 26 maggio 2016 (Stato 1° settembre 2021)
 
 L’Ufficio federale delle comunicazioni (UFCOM),
 
@@ -84,10 +84,10 @@ Le prescrizioni tecniche e amministrative concernenti l’installazione e l’es
 
 I trasmettitori per radioamatori disponibili in commercio, nuovi o usati, possono essere ceduti unicamente:
 
-- a.[^8] ai titolari di una attestazione ai sensi dell’articolo 34 capoverso 2 OUS[^9] dietro ricevuta e presentazione di tale attestazione;
+- a.[^8] ai titolari di un indicativo di chiamata ai sensi dell’articolo 47*f* dell'ordinanza del 6 ottobre 1997[^9] concernente gli elementi d’indirizzo nel settore delle telecomunicazioni, dietro ricevuta e presentazione della fattura dell'anno in corso in merito alla tassa riscossa per la gestione dell'indicativo di chiamata (art. 46 cpv. 8 dell’ordinanza del 18 novembre 2020[^10] sulle tasse nel settore delle telecomunicazioni);
 - b. agli operatori economici, dietro ricevuta.
 
-<sup>3</sup> La ricevuta deve recare il numero, il marchio e il tipo degli impianti di radiocomunicazione ceduti, l’indirizzo e la firma della persona a cui sono stati ceduti, nonché, eventualmente, il numero della concessione presentata. La ricevuta non dev’essere firmata se la consegna degli impianti avviene per posta.
+<sup>3</sup> La ricevuta deve recare il numero, il marchio e il tipo degli impianti di radiocomunicazione ceduti, l’indirizzo e la firma della persona a cui sono stati ceduti, nonché, eventualmente, l'indicativo di chiamata riportato sulla fattura presentata. La ricevuta non dev’essere firmata se la consegna degli impianti avviene per posta.[^11]
 
 <sup>4</sup> Chiunque cede un impianto di radiocomunicazione conformemente al capoverso 2 lettera a deve conservare la ricevuta per due anni.
 
@@ -103,9 +103,9 @@ In caso di modifica di una norma tecnica designata, l’UFCOM pubblica nel Fogli
 
 ###### Art. 10 Abrogazione di un altro atto normativo
 
-L’ordinanza dell’Ufficio federale delle comunicazioni del 14 giugno 2002[^10] sugli impianti di telecomunicazione è abrogata.
+L’ordinanza dell’Ufficio federale delle comunicazioni del 14 giugno 2002[^12] sugli impianti di telecomunicazione è abrogata.
 
-###### Art. 10a[^11] Disposizione transitoria della modifica del 12 novembre 2019
+###### Art. 10a[^13] Disposizione transitoria della modifica del 12 novembre 2019
 
 I telefoni cellulari con funzionalità informatiche avanzate che non soddisfano il requisito essenziale supplementare di cui all’articolo 7 capoverso 3 lettera g OIT in combinato disposto con l’allegato 1 numero 6 possono essere immessi in commercio fino al 16 marzo 2022.
 
@@ -122,7 +122,7 @@ Allegato 1
 | N. | Impianti di radiocomunicazione ai quali essi si riferiscono | Requisiti essenziali supplementari applicabili | Riferimento/fonte |
 |---|---|---|---|
 | 1 | Impianti di radiocomunicazione sottoposti all’accordo regionale concernente il servizio di radiotelefono nelle vie di navigazione interna | art. 7 cpv. 3 lett. g OIT | Decisione 2000/637/CE della Commissione del 22 settembre 2000 relativa all’applicazione dell’articolo 3 paragrafo 3 lettera e) della Direttiva 1999/5/CE alle apparecchiature radio contemplate dall’accordo regionale concernente il servizio di radiotelefono nelle vie di navigazione interna Versione GU L 269 del 21.10.2000, pag. 50 |
-| 2 | Impianti di radiocomunicazione marittimi che devono essere installati su navi marittime non sottoposte alla Convenzione internazionale del 1° novembre 1974[^12] per la salvaguardia della vita umana in mare (convenzione SOLAS) per partecipare al sistema mondiale di soccorso e sicurezza in mare (SMSSM) | art. 7 cpv. 3 lett. g OIT | Decisione 2013/638/UE della Commissione del 12 agosto 2013 sui requisiti essenziali dell’attrezzatura di radiocomunicazione marittima che deve essere installata su navi marittime non SOLAS e partecipare al Sistema mondiale di soccorso e sicurezza in mare (SMSSM) Versione GU L 296 del 7.11.2013, pag. 22 |
+| 2 | Impianti di radiocomunicazione marittimi che devono essere installati su navi marittime non sottoposte alla Convenzione internazionale del 1° novembre 1974[^14] per la salvaguardia della vita umana in mare (convenzione SOLAS) per partecipare al sistema mondiale di soccorso e sicurezza in mare (SMSSM) | art. 7 cpv. 3 lett. g OIT | Decisione 2013/638/UE della Commissione del 12 agosto 2013 sui requisiti essenziali dell’attrezzatura di radiocomunicazione marittima che deve essere installata su navi marittime non SOLAS e partecipare al Sistema mondiale di soccorso e sicurezza in mare (SMSSM) Versione GU L 296 del 7.11.2013, pag. 22 |
 | 3 | Impianti di ricerca in valanga che operano sulla frequenza 457 kHz | art. 7 cpv. 3 lett. g OIT | Decisione 2001/148/CE della Commissione del 21 febbraio 2001 relativa all’applicazione dell’articolo 3 paragrafo 3 lettera e) della Direttiva 1999/5/CE agli apparecchi di ricerca in valanga Versione GU L 55 del 24.2.2001, pag. 65 |
 | 4 | Impianti di radiocomunicazione del sistema d’identificazione automatico (AIS) installati su imbarcazioni che non sottostanno alla convenzione SOLAS | art. 7 cpv. 3 lett. g OIT | Decisione 2005/53/CE della Commissione, del 25 gennaio 2005, riguardante l’applicazione dell’articolo 3, paragrafo 3, lettera e), della direttiva 1999/5/CE del Parlamento europeo e del Consiglio alle apparecchiature radio destinate a far parte del sistema d’identificazione automatica (AIS) Versione GU L22 del 26.1.2005, pag. 14 |
 | 5 | Luci di localizzazione Cospas-Sarsat (406 MHz) | art. 7 cpv. 3 lett. g OIT | Decisione 2005/631/CE della Commissione del 29 agosto 2005 riguardante i requisiti essenziali di cui alla Direttiva 1999/5/CE del Parlamento europeo e del Consiglio per assicurare ai servizi d’emergenza l’accesso alle luci di localizzazione Cospas-Sarsat Versione GU L 225 del 31.8.2005, pag. 28 |
@@ -132,7 +132,7 @@ Allegato 2
 
 (art. 2 cpv. 1)
 
-# Prescrizioni tecniche applicabili alle interfacce di cui all’articolo 3 capoverso 1 OIT[^13]
+# Prescrizioni tecniche applicabili alle interfacce di cui all’articolo 3 capoverso 1 OIT[^15]
 
 | N. | Titolo del documento | Edizione |
 |---|---|---|
@@ -145,7 +145,7 @@ Allegato 2
 | RIR0201 | Emittenti di radiodiffusione terrestre | 16 |
 | RIR0203 | Servizi per realizzazione di programmi e di eventi speciali (PMSE) | 21 |
 | RIR0301 | Ponti radio punto a multipunto | 11 |
-| RIR0302 | Ponti radio punto a punto | 26 |
+| RIR0302 | Ponti radio punto a punto | 27 |
 | RIR0501 | Telefonia digitale cellulare | 17 |
 | RIR0503 | Telefoni senza filo | 9 |
 | RIR0504 | Impianti di radiocomunicazione del servizio di emergenza | 11 |
@@ -170,9 +170,9 @@ Allegato 2
 | RIR1007 | Telecomandi di modelli ridotti | 9 |
 | RIR1008 | Applicazioni non specifiche a corta portata | 22 |
 | RIR1009 | Microfoni senza filo | 25 |
-| RIR1010 | Sistemi di trasmissione dati a banda larga | 17 |
+| RIR1010 | Sistemi di trasmissione dati a banda larga | 18 |
 | RIR1011 | Identificazione tramite radiofrequenza (RFID) | 12 |
-| RIR1012 | Telematica dei trasporti e del traffico (TTT) | 14 |
+| RIR1012 | Telematica dei trasporti e del traffico (TTT) | 15 |
 | RIR1013 | Applicazioni audio senza filo | 16 |
 | RIR1021 | Telecomando, trasmissione di dati e telemetria a potenza elevata | 12 |
 | RIR1023 | Applicazioni a banda ultra larga (UWB) | 11 |
@@ -188,7 +188,7 @@ Allegato 3
 
 | Impianto/tipo di impianto | Prescrizione |
 |---|---|
-| UHF PMR con un’ampiezza di banda di 25 kHz (Soppressione dell’ampiezza di banda di 25 kHz nelle frequenze UHF a seguito della modifica della RIR 0507[^14]) | Fatta salva una concessione corrispondente, l’esercizio non è più autorizzato dal 1° gennaio 2008. |
+| UHF PMR con un’ampiezza di banda di 25 kHz (Soppressione dell’ampiezza di banda di 25 kHz nelle frequenze UHF a seguito della modifica della RIR 0507[^16]) | Fatta salva una concessione corrispondente, l’esercizio non è più autorizzato dal 1° gennaio 2008. |
 
 Allegato 4
 
@@ -198,7 +198,7 @@ Allegato 4
 
 ## 1 Domanda di omologazione
 
-- 1.1 Chi vuole ottenere l’omologazione di un impianto di radiocomunicazione destinato ad essere impiegato dalle autorità per garantire la sicurezza pubblica deve farne domanda all’UFCOM mediante l’apposito modulo[^15], corredato della documentazione tecnica di cui all’articolo 14 OIT.
+- 1.1 Chi vuole ottenere l’omologazione di un impianto di radiocomunicazione destinato ad essere impiegato dalle autorità per garantire la sicurezza pubblica deve farne domanda all’UFCOM mediante l’apposito modulo[^17], corredato della documentazione tecnica di cui all’articolo 14 OIT.
 - 1.2 Le relazioni sulle prove effettuate (art. 14 cpv. 4 lett. h OIT) vanno allestite da un laboratorio di prova riconosciuto conformemente all’articolo 17 OIT.
 - 1.3 Se il richiedente vuole basarsi su una relazione sulle prove effettuate o un certificato d’omologazione allestiti da terzi, deve provare che il suo impianto di telecomunicazione corrisponde in tutti i punti all’impianto originariamente sottoposto a prova o omologato.
 
@@ -210,7 +210,7 @@ Allegato 4
 ## 3 Obbligo di notifica
 
 - 3.1 Il titolare dell’omologazione deve notificare preventivamente all’UFCOM la sua intenzione di modificare il contrassegno (art. 18 cpv. 4 OIT) o di cambiare la ragione sociale o l’indirizzo, oppure, trattandosi di una persona giuridica, se quest’ultima viene sciolta.
-- 3.2 Deve comunicare all’UFCOM, mediante l’apposito modulo[^16], tutte le modifiche tecniche che intende apportare all’impianto. L’UFCOM decide quanto prima se le modifiche previste necessitano di una nuova omologazione.
+- 3.2 Deve comunicare all’UFCOM, mediante l’apposito modulo[^18], tutte le modifiche tecniche che intende apportare all’impianto. L’UFCOM decide quanto prima se le modifiche previste necessitano di una nuova omologazione.
 
 ## 4 Durata dell’omologazione
 
@@ -232,7 +232,7 @@ Allegato 5
 
 (art. 4 cpv. 2 e art. 6)
 
-# Prescrizioni tecniche e amministrative varie<sup>[^17]</sup>
+# Prescrizioni tecniche e amministrative varie<sup>[^19]</sup>
 
 | N. | Titolo del documento | Edizione |
 |---|---|---|
@@ -257,7 +257,7 @@ Allegato 6
 
 <sup>4</sup> Per un impianto di radiocomunicazione recante il marchio di conformità estero secondo l’allegato 1 numero 2 OIT riporta, sotto o accanto al simbolo di cui al capoverso 2, le abbreviazioni dei Paesi in cui esistono restrizioni d’esercizio.
 
-<sup>5</sup> Le abbreviazioni di cui al capoverso 4 sono definite nell’allegato II del regolamento di esecuzione (UE) 2017/1354[^18]; sono completate dai Paesi seguenti:
+<sup>5</sup> Le abbreviazioni di cui al capoverso 4 sono definite nell’allegato II del regolamento di esecuzione (UE) 2017/1354[^20]; sono completate dai Paesi seguenti:
 
 - a. Svizzera: CH;
 - b. Liechtenstein: LI;
@@ -283,14 +283,16 @@ Allegato 6
 [^5]: Introdotto dal n. I dell’O dell’UFCOM del 21 nov. 2017, in vigore dal 9 ago. 2018 (RU 2017 7137).
 [^6]: Nuovo testo giusta il n. I dell’O dell’UFCOM del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5277).
 [^7]: RS 784.102.1
-[^8]: Nuovo testo giusta il n. I dell’O dell’UFCOM del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5277).
-[^9]: RS 784.102.1
-[^10]: [RU 2002 2111, 2005 2219 5139, 2007 1001 7081, 2008 1907 6471, 2009 4229 5839 6543, 2010 959 3549 5067, 2011 1391 4339 5265, 2012 1921 4337 6565, 2013 2649 4129, 2014 919 4357, 2015 2771 4977]
-[^11]: Introdotto dal n. I dell’O dell’UFCOM del 12 nov. 2019 (RU 2019 4241). Nuovo testo giusta il n. I dell’O dell’UFCOM del 27 lug. 2020, in vigore dal 1° set. 2020 (RU 2020 3563).
-[^12]: RS 0.747.363.33
-[^13]: Le prescrizioni applicabili alle interfacce sono ottenibili gratuitamente presso l’Ufficio federale delle comunicazioni, rue de l’Avenir 44, casella postale, 2501 Bienne oppure consultabili in rete al seguente indirizzo: www.ufcom.ch > L’UFCOM > Basi legali > Prassi d’esecuzione > Apparecchi e impianti > Prescrizioni tecniche delle interfacce (RIR).
-[^14]: Cfr. all. 2.
-[^15]: Questo formulario è ottenibile presso l’Ufficio federale delle comunicazioni, rue de l’Avenir 44, casella postale, 2500 Bienne.
-[^16]: Questo formulario è ottenibile presso l’Ufficio federale delle comunicazioni, rue de l’Avenir 44, casella postale, 2500 Bienne.
-[^17]: Queste prescrizioni tecniche e amministrative sono ottenibili gratuitamente presso l’UFCOM, rue de l’Avenir 44, casella postale, 2501 Bienne, oppure consultabili in rete all’indirizzo: www.ufcom.ch > L’UFCOM > Basi legali > Prassi d’esecuzione > Apparecchi e impianti > Altre prescrizioni.
-[^18]: Regolamento di esecuzione (UE) 2017/1354 della Commissione, del 20 luglio 2017, che specifica le modalità di presentazione delle informazioni di cui all’articolo 10, paragrafo 10, della direttiva 2014/53/UE del Parlamento europeo e del Consiglio, versione GU L 190 del 21.7.2017, pag. 7.
+[^8]: Nuovo testo giusta il n. I dell’O dell’UFCOM del 5 lug. 2021, in vigore dal 1° set. 2021 (RU 2021 475).
+[^9]: RS 784.104
+[^10]: RS 784.106
+[^11]: Nuovo testo giusta il n. I dell’O dell’UFCOM del 5 lug. 2021, in vigore dal 1° set. 2021 (RU 2021 475).
+[^12]: [RU 2002 2111, 2005 2219 5139, 2007 1001 7081, 2008 1907 6471, 2009 4229 5839 6543, 2010 959 3549 5067, 2011 1391 4339 5265, 2012 1921 4337 6565, 2013 2649 4129, 2014 919 4357, 2015 2771 4977]
+[^13]: Introdotto dal n. I dell’O dell’UFCOM del 12 nov. 2019 (RU 2019 4241). Nuovo testo giusta il n. I dell’O dell’UFCOM del 27 lug. 2020, in vigore dal 1° set. 2020 (RU 2020 3563).
+[^14]: RS 0.747.363.33
+[^15]: Le prescrizioni applicabili alle interfacce sono ottenibili gratuitamente presso l’Ufficio federale delle comunicazioni, rue de l’Avenir 44, casella postale, 2501 Bienne oppure consultabili in rete al seguente indirizzo: www.ufcom.ch > L’UFCOM > Basi legali > Prassi d’esecuzione > Apparecchi e impianti > Prescrizioni tecniche delle interfacce (RIR).
+[^16]: Cfr. all. 2.
+[^17]: Questo formulario è ottenibile presso l’Ufficio federale delle comunicazioni, rue de l’Avenir 44, casella postale, 2500 Bienne.
+[^18]: Questo formulario è ottenibile presso l’Ufficio federale delle comunicazioni, rue de l’Avenir 44, casella postale, 2500 Bienne.
+[^19]: Queste prescrizioni tecniche e amministrative sono ottenibili gratuitamente presso l’UFCOM, rue de l’Avenir 44, casella postale, 2501 Bienne, oppure consultabili in rete all’indirizzo: www.ufcom.ch > L’UFCOM > Basi legali > Prassi d’esecuzione > Apparecchi e impianti > Altre prescrizioni.
+[^20]: Regolamento di esecuzione (UE) 2017/1354 della Commissione, del 20 luglio 2017, che specifica le modalità di presentazione delle informazioni di cui all’articolo 10, paragrafo 10, della direttiva 2014/53/UE del Parlamento europeo e del Consiglio, versione GU L 190 del 21.7.2017, pag. 7.
