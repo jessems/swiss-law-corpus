@@ -3,209 +3,142 @@ jurisdiction: "SH"
 number: "932.100"
 title: "Gesetz über Warenhandel und Schaustellungen"
 lang: "de"
-version: "2004-12-01"
-source: "https://www.lexfind.ch/tolv/74384/de"
+version: "2021-09-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/932.100/versions/1080/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14729"
-format: "pdf"
+format: "lexwork"
 ---
 
 932.100
 
-Gesetz
-über Warenhandel und Schaustellungen
-vom 28. Juni 2004
+Gesetz<br>über Warenhandel und Schaustellungen
 
-Der Kantonsrat beschliesst als Gesetz:
+Vom 28.06.2004 (Stand 01.09.2021)
 
-I.
+Der Kantonsrat Schaffhausen,
 
-Marktwesen und Wanderlager
+beschliesst:
 
-Art. 1
-1
-Zuständig für die Ordnung und Beaufsichtigung der Märkte und Aufsicht
-Wanderlager sowie des gewerbsmässigen Anbietens von Waren
-auf öffentlichem und privatem Grund sind die Gemeinden.
-2
-Als Wanderlager gilt die vorübergehende Errichtung eines Warenlagers zum Zwecke des Verkaufs ausserhalb der ordentlichen Geschäftsräume.
-3
-Auf Wanderlager sind die Bestimmungen des Ruhetagsgesetzes1)
-für Verkaufsgeschäfte anwendbar.
+# 1 Marktwesen und Wanderlager
 
-II.
+###### Art. 1 Aufsicht
 
-Hausierwesen
+<sup>1</sup> Zuständig für die Ordnung und Beaufsichtigung der Märkte und Wanderlager sowie des gewerbsmässigen Anbietens von Waren auf öffentlichem und privatem Grund sind die Gemeinden.
 
-Art. 2
-1
-Das Reisendengewerbe richtet sich nach Bundesrecht2).
-2
-Der Vollzug obliegt dem zuständigen kantonalen Departement3).
+<sup>2</sup> Als Wanderlager gilt die vorübergehende Errichtung eines Warenlagers zum Zwecke des Verkaufs ausserhalb der ordentlichen Geschäftsräume.
 
-Zuständigkeit
+<sup>3</sup> Auf Wanderlager sind die Bestimmungen des Ruhetagsgesetzes[^1] für Verkaufsgeschäfte anwendbar.
 
-Art. 3
-An Sonn- und öffentlichen Ruhetagen ist jeder Hausierhandel ver- Ruhetage
-boten. Die Bestimmungen des Ruhetagsgesetzes1) sind sinngemäss anwendbar.
+# 2 Hausierwesen
 
-Amtsblatt 2004, S. 915, S. 1514.
-Schaffhauser Rechtsbuch 1997
+###### Art. 2 Zuständigkeit
 
-1/2005
+<sup>1</sup> Das Reisendengewerbe richtet sich nach Bundesrecht[^2].
 
-1
+<sup>2</sup> Der Vollzug obliegt dem zuständigen kantonalen Organ. \*
 
-932.100
+###### Art. 3 Ruhetage
 
-G über Warenhandel und Schaustellungen
+<sup>1</sup> An Sonn- und öffentlichen Ruhetagen ist jeder Hausierhandel verboten. Die Bestimmungen des Ruhetagsgesetzes[^3] sind sinngemäss anwendbar.
 
-III.
+# 3 Sammlungen
 
-Bewilligungspflicht
+###### Art. 4 Bewilligungspflicht
 
-Bedingungen
-und Auflagen
+<sup>1</sup> Sammlungen von Haus zu Haus, die sich nicht auf die Mitglieder eines Vereins oder einen geschlossenen Kreis von Adressaten beschränken, bedürfen einer Bewilligung, die bei überregionalen, kantonalen und regionalen Sammlungen von der zuständigen kantonalen Dienststelle und bei lokalen Sammlungen von der zuständigen Gemeindebehörde erteilt wird.
 
-Art. 4
-1
-Sammlungen von Haus zu Haus, die sich nicht auf die Mitglieder
-eines Vereins oder einen geschlossenen Kreis von Adressaten beschränken, bedürfen einer Bewilligung, die bei überregionalen, kantonalen und regionalen Sammlungen von der zuständigen kantonalen Dienststelle und bei lokalen Sammlungen von der zuständigen
-Gemeindebehörde erteilt wird.
-2
-Sammlungen werden bewilligt, wenn sie
-a) keinen öffentlichen oder privaten schutzwürdigen Interessen
-zuwiderlaufen,
-b) gemeinnützigen oder ideellen Zwecken dienen und
-c)
-Gewähr für die bestimmungsgemässe Verwendung des
-Sammlungsergebnisses bieten.
-3
-Die zuständige kantonale Dienststelle oder Gemeindebehörde
-kann, soweit erforderlich, Unterlagen verlangen oder Erkundigungen einziehen.
-Art. 5
-Die Bewilligung kann mit Bedingungen und Auflagen verbunden
-werden.
-2
-Die Bewilligung muss während der Ausübung der Geschäftstätigkeit auf sich getragen werden. Auf Verlangen muss sie der Kundschaft und den mit der Kontrolle beauftragten Organen vorgewiesen werden.
-3
-An Sonn- und öffentlichen Ruhetagen ist jede Sammlung verboten. Die Bestimmungen des Ruhetagsgesetzes1) sind sinngemäss
-anwendbar.
-4
-Es ist verboten, die Kundschaft zu bedrängen oder zu belästigen.
-5
-Die Bewilligung kann jederzeit entzogen werden, wenn die Voraussetzungen für die Bewilligungserteilung nicht mehr gegeben
-sind oder gegen die auferlegten Bedingungen oder Auflagen verstossen wird.
-1
+<sup>2</sup> Sammlungen werden bewilligt, wenn sie:
 
-IV.
+- a) keinen öffentlichen oder privaten schutzwürdigen Interessen zuwiderlaufen
+- b) gemeinnützigen oder ideellen Zwecken dienen und
+- c) Gewähr für die bestimmungsgemässe Verwendung des Sammlungsergebnisses bieten
 
-Zuständigkeit
+<sup>3</sup> Die zuständige kantonale Dienststelle oder Gemeindebehörde kann, soweit erforderlich, Unterlagen verlangen oder Erkundigungen einziehen.
 
-2
+###### Art. 5 Bedingungen und Auflagen
 
-Sammlungen
+<sup>1</sup> Die Bewilligung kann mit Bedingungen und Auflagen verbunden werden.
 
-Schaustellungen und Aufführungen
+<sup>2</sup> Die Bewilligung muss während der Ausübung der Geschäftstätigkeit auf sich getragen werden. Auf Verlangen muss sie der Kundschaft und den mit der Kontrolle beauftragten Organen vorgewiesen werden.
 
-Art. 6
-1
-Die Bewilligungen für Schausteller und Betreiber von Zirkussen
-richten sich nach Bundesrecht.
+<sup>3</sup> An Sonn- und öffentlichen Ruhetagen ist jede Sammlung verboten. Die Bestimmungen des Ruhetagsgesetzes[^4] sind sinngemäss anwendbar.
 
-Schaffhauser Rechtsbuch 1997
+<sup>4</sup> Es ist verboten, die Kundschaft zu bedrängen oder zu belästigen.
 
-932.100
+<sup>5</sup> Die Bewilligung kann jederzeit entzogen werden, wenn die Voraussetzungen für die Bewilligungserteilung nicht mehr gegeben sind oder gegen die auferlegten Bedingungen oder Auflagen verstossen wird.
 
-G über Warenhandel und Schaustellungen
-2
+# 4 Schaustellungen und Aufführungen
 
-Der Vollzug betreffend Betriebsbewilligungen obliegt dem zuständigen Departement.
+###### Art. 6 Zuständigkeit
 
-Art. 7
-Schaustellungen und Aufführungen, die geeignet sind, die öffent- Aufsicht
-liche Ruhe, Ordnung oder Sittlichkeit zu stören, oder bei denen eine Gefährdung von Personen oder Sachen nicht ausgeschlossen
-werden kann, müssen vom Veranstalter oder von der Veranstalterin der Gemeinde gemeldet werden.
-2
-Die Einführung einer generellen Meldepflicht durch die Gemeinden bleibt vorbehalten.
-3
-Die Gemeinde verfügt nötigenfalls die zum Schutze von Personen
-und Sachen erforderlichen Massnahmen. Sie kann den Veranstalter oder die Veranstalterin zur Leistung einer angemessenen Barkaution oder zum Abschluss einer genügenden Haftpflichtversicherung zugunsten Dritter anhalten, soweit dies vom Bundesrecht
-nicht bereits vorgeschrieben ist.
-1
+<sup>1</sup> Die Bewilligungen für Schausteller und Betreiber von Zirkussen richten sich nach Bundesrecht.
 
-V.
+<sup>2</sup> Der Vollzug betreffend Betriebsbewilligungen obliegt dem zuständigen kantonalen Organ. \*
 
-Straf- und Schlussbestimmungen
+###### Art. 7 Aufsicht
 
-Art. 8
-1
-Mit Busse von Fr. 50.-- bis Fr. 1'000.-- wird bestraft, wer vorsätz- Sanktionen
-a) Tatbestände
-lich oder fahrlässig:
-a) ohne Bewilligung eine Sammlung veranstaltet oder den in
-diesem Gesetz oder in der Bewilligung enthaltenen Vorschriften, Auflagen oder Bedingungen zuwiderhandelt;
-b) ohne Meldung eine meldepflichtige Schaustellung oder Aufführung veranstaltet oder den diesbezüglichen gesetzlichen
-oder behördlichen Vorschriften, Auflagen oder Bedingungen
-zuwiderhandelt.
-2
-Bei juristischen Personen sind die Strafbestimmungen auf die
-verantwortlichen Organe anzuwenden.
-Art. 9
-Waren und Vermögenswerte, die durch die strafbare Handlung er- b) Einziehung
-langt worden sind, mit denen eine strafbare Handlung begangen
-wurde oder die zur Begehung einer strafbaren Handlung bestimmt
-waren, haften ohne Rücksicht auf die Strafbarkeit einer bestimmten
-Person für Busse und Kosten sowie für rückständige Gebühren und
-sind zu diesem Zwecke, soweit notwendig, einzuziehen.
+<sup>1</sup> Schaustellungen und Aufführungen, die geeignet sind, die öffentliche Ruhe, Ordnung oder Sittlichkeit zu stören, oder bei denen eine Gefährdung von Personen oder Sachen nicht ausgeschlossen werden kann, müssen vom Veranstalter oder von der Veranstalterin der Gemeinde gemeldet werden.
 
-Schaffhauser Rechtsbuch 1997
+<sup>2</sup> Die Einführung einer generellen Meldepflicht durch die Gemeinden bleibt vorbehalten.
 
-1/2005
+<sup>3</sup> Die Gemeinde verfügt nötigenfalls die zum Schutze von Personen und Sachen erforderlichen Massnahmen. Sie kann den Veranstalter oder die Veranstalterin zur Leistung einer angemessenen Barkaution oder zum Abschluss einer genügenden Haftpflichtversicherung zugunsten Dritter anhalten, soweit dies vom Bundesrecht nicht bereits vorgeschrieben ist.
 
-3
+# 5 Straf- und Schlussbestimmungen
 
-932.100
+###### Art. 8 Sanktionen: Tatbestände
 
-c) Zuständigkeit
+<sup>1</sup> Mit Busse von Fr. 50.00 bis Fr. 1'000.00 wird bestraft, wer vorsätzlich oder fahrlässig:
 
-Übergangsbestimmungen
+- a) ohne Bewilligung eine Sammlung veranstaltet oder den in diesem Gesetz oder in der Bewilligung enthaltenen Vorschriften, Auflagen oder Bedingungen zuwiderhandelt
+- b) ohne Meldung eine meldepflichtige Schaustellung oder Aufführung veranstaltet oder den diesbezüglichen gesetzlichen oder behördlichen Vorschriften, Auflagen oder Bedingungen zuwiderhandelt
 
-In-Kraft-Treten
+<sup>2</sup> Bei juristischen Personen sind die Strafbestimmungen auf die verantwortlichen Organe anzuwenden.
 
-G über Warenhandel und Schaustellungen
+###### Art. 9 Sanktionen: Einziehung
 
-Art. 10
-1
-Übertretungen der in die Zuständigkeit der Gemeindebehörde fallenden Bestimmungen sowie die Missachtung der entsprechenden
-Anordnungen werden von den Gemeindebehörden geahndet.
-2
-Alle übrigen Bussen werden von der zuständigen kantonalen Behörde ausgesprochen.
-Art. 11
-Die beim In-Kraft-Treten dieses Gesetzes noch zu Recht bestehenden Patente und Bewilligungen behalten bis zum Ablauf der
-darin vorgesehenen Dauer ihre Gültigkeit.
-Art. 12
-Dieses Gesetz untersteht dem Referendum.
-2
-Der Regierungsrat bestimmt das In-Kraft-Treten 4) .
-3
-Es ist im Amtsblatt zu veröffentlichen 5) und in die kantonale Gesetzessammlung aufzunehmen.
-4
-Es ersetzt das gleichnamige Gesetz vom 21. Februar 1994.
-1
+<sup>1</sup> Waren und Vermögenswerte, die durch die strafbare Handlung erlangt worden sind, mit denen eine strafbare Handlung begangen wurde oder die zur Begehung einer strafbaren Handlung bestimmt waren, haften ohne Rücksicht auf die Strafbarkeit einer bestimmten Person für Busse und Kosten sowie für rückständige Gebühren und sind zu diesem Zwecke, soweit notwendig, einzuziehen.
 
-Fussnoten:
-1)
-2)
-3)
-4)
-5)
+###### Art. 10 Sanktionen: Zuständigkeit
 
-4
+<sup>1</sup> Übertretungen der in die Zuständigkeit der Gemeindebehörde fallenden Bestimmungen sowie die Missachtung der entsprechenden Anordnungen werden von den Gemeindebehörden geahndet.
 
-SHR 900.200.
-SR 943.1 und SR 943.11.
-SHR 172.101.
-In Kraft getreten am 1. Dezember 2004 (Amtsblatt 2004, S. 1514).
-Amtsblatt 2004, S. 915.
+<sup>2</sup> Alle übrigen Bussen werden von der zuständigen kantonalen Behörde ausgesprochen.
 
-Schaffhauser Rechtsbuch 1997
+###### Art. 11 Übergangsbestimmungen
+
+<sup>1</sup> Die beim In-Kraft-Treten dieses Gesetzes noch zu Recht bestehenden Patente und Bewilligungen behalten bis zum Ablauf der darin vorgesehenen Dauer ihre Gültigkeit.
+
+###### Art. 12 In-Kraft-Treten
+
+<sup>1</sup> Dieses Gesetz untersteht dem Referendum.
+
+<sup>2</sup> Der Regierungsrat bestimmt das In-Kraft-Treten[^5].
+
+<sup>3</sup> Es ist im Amtsblatt zu veröffentlichen[^6] und in die kantonale Gesetzessammlung aufzunehmen.
+
+<sup>4</sup> Es ersetzt das gleichnamige Gesetz vom 21. Februar 1994.
+
+Abl. 2004, S. 915, S. 1514
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 28.06.2004 | 01.12.2004 | Erlass | Erstfassung | Abl. 2004, S. 915, S. 1514 |
+| 10.05.2021 | 01.09.2021 | Art. 2 Abs. 2 | geändert | Abl. 2021, S. 873, S. 1540 |
+| 10.05.2021 | 01.09.2021 | Art. 6 Abs. 2 | geändert | Abl. 2021, S. 873, S. 1540 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 28.06.2004 | 01.12.2004 | Erstfassung | Abl. 2004, S. 915, S. 1514 |
+| Art. 2 Abs. 2 | 10.05.2021 | 01.09.2021 | geändert | Abl. 2021, S. 873, S. 1540 |
+| Art. 6 Abs. 2 | 10.05.2021 | 01.09.2021 | geändert | Abl. 2021, S. 873, S. 1540 |
+
+[^1]: SHR 900.200.
+[^2]: SR 943.1 und SR 943.11.
+[^3]: SHR 900.200.
+[^4]: SHR 900.200.
+[^5]: In Kraft getreten am 1. Dezember 2004 (Amtsblatt 2004, S. 1514).
+[^6]: Amtsblatt 2004, S. 915.
