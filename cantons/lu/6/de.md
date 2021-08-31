@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "6"
 title: "Vollziehungsverordnung zum Gesetz über die Niederlassung und den Aufenthalt"
 lang: "de"
-version: "2013-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/6/versions/2237/show_as_json"
+version: "2021-09-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/6/versions/3804/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9824"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Vollziehungsverordnung<br>zum Gesetz über die Niederlassung und den Aufenthalt
 
-vom 23.12.1954 (Stand 01.01.2013)
+vom 23.12.1954 (Stand 01.09.2021)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 9, 13 und 17 des Gesetzes über die Niederlassung und den Aufenthalt vom 1. Dezember 1948[^1] und auf § 9 des Datenschutzgesetzes vom 2. Juli 1990[^2], \*
+gestützt auf die §§ 9, 13 und 17 des Gesetzes über die Niederlassung und den Aufenthalt vom 1. Dezember 1948[^1] und auf § 9 des Kantonalen Datenschutzgesetzes vom 2. Juli 1990[^2], \*
 
 beschliesst:
 
@@ -97,6 +97,7 @@ V XV 116
 |---|---|---|---|---|
 | Erlass | 23.12.1954 | 01.01.1955 | Erstfassung | V XV 116 |
 | Ingress | 27.11.2009 | 01.01.2010 | geändert | G 2009 428 |
+| Ingress | 23.08.2021 | 01.09.2021 | geändert | G 2021-055 |
 | § 3 | 04.12.2012 | 01.01.2013 | geändert | G 2012 353 |
 | § 4a | 27.11.2009 | 01.01.2010 | geändert | G 2009 428 |
 | § 6 | 27.11.2009 | 01.01.2010 | geändert | G 2009 428 |
@@ -114,6 +115,7 @@ V XV 116
 | 27.11.2009 | 01.01.2010 | § 6 | geändert | G 2009 428 |
 | 27.11.2009 | 01.01.2010 | § 6a | geändert | G 2009 428 |
 | 04.12.2012 | 01.01.2013 | § 3 | geändert | G 2012 353 |
+| 23.08.2021 | 01.09.2021 | Ingress | geändert | G 2021-055 |
 
 [^1]: SRL Nr. 5. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^2]: SRL Nr. 38
