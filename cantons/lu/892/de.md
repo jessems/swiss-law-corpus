@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "892"
 title: "Sozialhilfegesetz"
 lang: "de"
-version: "2020-03-01"
-source: "https://www.lexfind.ch/tolv/183092/de"
+version: "2021-09-01"
+source: "https://www.lexfind.ch/tolv/208370/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10961"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 892
 Sozialhilfegesetz
 (SHG)
-vom 16. März 2015 (Stand 1. März 2020)
+vom 16. März 2015 (Stand 1. September 2021)
 
 Der Kantonsrat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 23. September 2014 1,
@@ -104,8 +104,9 @@ Die Organe der Sozialhilfe unterstützen sich gegenseitig bei der Erfüllung ihr
 Akteneinsicht.
 3
 
-Die Organe der Sozialhilfe arbeiten mit den Durchführungsorganen der Arbeitslosenversicherung, der Invalidenversicherung, der Krankenversicherung und der Unfallversicherung zusammen sowie mit anderen privaten und öffentlichen Institutionen, die für die
-Eingliederung von Personen wichtig sind. Sie erteilen im Einzelfall auf schriftlich begründetes Gesuch die notwendigen Auskünfte und gewähren auf Verlangen Akteneinsicht.
+Die Organe der Sozialhilfe arbeiten mit den Durchführungsorganen der Arbeitslosenversicherung, der Invalidenversicherung, der Krankenversicherung und der Unfallversicherung zusammen sowie mit anderen privaten und öffentlichen Institutionen, die für
+die Eingliederung von Personen wichtig sind. Sie erteilen im Einzelfall auf schriftlich
+begründetes Gesuch die notwendigen Auskünfte und gewähren auf Verlangen Akteneinsicht.
 4
 
 Die Organe der Sozialhilfe sind verpflichtet, die hilfebedürftige Person über ihre Rechte und Pflichten aufzuklären und sie zu beraten.
@@ -135,7 +136,8 @@ vom 3. Juli 19722 über die Mitwirkung der Parteien.
 § 8
 
 Einholung von Auskünften
-Die Organe der Sozialhilfe haben die erforderlichen Auskünfte im Rahmen von § 7 Absätze 1 und 3 in erster Linie bei der hilfebedürftigen Person einzuholen. Ist dies nicht
+Die Organe der Sozialhilfe haben die erforderlichen Auskünfte im Rahmen von § 7
+Absätze 1 und 3 in erster Linie bei der hilfebedürftigen Person einzuholen. Ist dies nicht
 möglich oder sinnvoll, können sie die erforderlichen Auskünfte bei Dritten einholen. Die
 hilfebedürftige Person ist darüber in der Regel vorher zu informieren. Vorbehalten bleibt
 § 9.
@@ -256,8 +258,8 @@ oder eines Unfalls, auf ärztliche oder behördliche Anordnung in eine andere Ei
 aus die Zuweisung erfolgte.
 4
 
-Ist die örtliche Zuständigkeit streitig, hat diejenige Einwohnergemeinde, bei der die hilfebedürftige Person das Gesuch um Unterstützung zuerst gestellt hat, die wirtschaftliche
-Sozialhilfe bis zur Klärung der Zuständigkeit als Vorleistung zu gewähren.
+Ist die örtliche Zuständigkeit streitig, hat diejenige Einwohnergemeinde, bei der die
+hilfebedürftige Person das Gesuch um Unterstützung zuerst gestellt hat, die wirtschaftliche Sozialhilfe bis zur Klärung der Zuständigkeit als Vorleistung zu gewähren.
 5
 
 Vorbehalten bleiben die §§ 43 und 44 Absatz 1 über die Zuständigkeit bei den Alimentenhilfen.
@@ -386,10 +388,8 @@ Die Sitz- und Stimmverteilung in den Verbandsorganen richtet sich, soweit mögli
 nach den Beteiligungen der Verbandsmitglieder.
 4
 
-Die Ausgaben des Zweckverbandes werden von den Verbandsmitgliedern im Verhältnis
-ihrer Beteiligungen getragen. Die Verbandsmitglieder sind zur Bezahlung der von der
-Delegiertenversammlung beschlossenen ordentlichen und ausserordentlichen Beiträge
-verpflichtet.
+Die Ausgaben des Zweckverbandes werden von den Verbandsmitgliedern im Verhältnis ihrer Beteiligungen getragen. Die Verbandsmitglieder sind zur Bezahlung der von
+der Delegiertenversammlung beschlossenen ordentlichen und ausserordentlichen Beiträge verpflichtet.
 5
 
 Im Übrigen gilt § 56 Absatz 2 des Gemeindegesetzes vom 4. Mai 2004 6.
@@ -588,10 +588,8 @@ Die Luzerner Einwohnergemeinde, in der die hilfebedürftige Person ihren Unterst
 
 Kostenersatzpflicht bei Verstoss gegen das Verbot der Abschiebung
 Bei Verstoss gegen das Verbot der Abschiebung im Sinn von § 13 bleibt die
-Einwohnergemeinde der fehlbaren Organe für die Kosten der gewährten wirtschaftlichen
-Sozialhilfe der kostenpflichtigen Einwohnergemeinde so lange ersatzpflichtig, als die
-hilfebedürftige Person den Wohnsitz ohne behördliche Beeinflussung nicht gewechselt
-hätte, längstens aber während fünf Jahren.
+Einwohnergemeinde der fehlbaren Organe für die Kosten der gewährten wirtschaftlichen Sozialhilfe der kostenpflichtigen Einwohnergemeinde so lange ersatzpflichtig, als
+die hilfebedürftige Person den Wohnsitz ohne behördliche Beeinflussung nicht gewechselt hätte, längstens aber während fünf Jahren.
 1
 
 Nr. 892
@@ -632,24 +630,17 @@ direkte Auszahlung der rückwirkenden Leistungen in die eigene Kasse verlangen.
 § 39
 
 Rückerstattung bei unrechtmässigem Bezug
-Unrechtmässig erwirkte wirtschaftliche Sozialhilfe ist zurückzuerstatten. Auf die Rückerstattung kann in Härtefällen auf Gesuch hin ganz oder teilweise verzichtet werden.
+Unrechtmässig erwirkte wirtschaftliche Sozialhilfe ist zurückzuerstatten. Auf die
+Rückerstattung kann in Härtefällen auf Gesuch hin ganz oder teilweise verzichtet werden.
 1
 
 2
 
 Wer in ungerechtfertigter Weise wirtschaftliche Sozialhilfe erhalten hat, hat die Bereicherung zurückzuerstatten. Im Übrigen gelten die Artikel 62 Absatz 2 und 63–66 des
-Schweizerischen Obligationenrechts vom 30. März 1911 8 sinngemäss.
+Schweizerischen Obligationenrechts vom 30. März 19118 sinngemäss.
 3
 
 Der zurückzuerstattende Betrag kann mit fälligen Leistungen der wirtschaftlichen Sozialhilfe verrechnet werden.
-
-§ 40
-
-Rückerstattung aus dem Nachlass und aus Lebensversicherungen
-Erben, durch ein Vermächtnis bedachte Personen sowie Begünstigte aus einer Lebensversicherung sind dem anspruchsberechtigten Gemeinwesen so weit zur Rückerstattung
-der von einer verstorbenen Person bezogenen wirtschaftlichen Sozialhilfe verpflichtet,
-als sie aus dem Nachlass oder aus der Lebensversicherung bereichert sind.
-1
 
 8
 
@@ -658,6 +649,14 @@ SR 220
 12
 
 Nr. 892
+
+§ 40
+
+Rückerstattung aus dem Nachlass und aus Lebensversicherungen
+Erben, durch ein Vermächtnis bedachte Personen sowie Begünstigte aus einer Lebensversicherung sind dem anspruchsberechtigten Gemeinwesen so weit zur Rückerstattung
+der von einer verstorbenen Person bezogenen wirtschaftlichen Sozialhilfe verpflichtet,
+als sie aus dem Nachlass oder aus der Lebensversicherung bereichert sind.
+1
 
 § 41
 
@@ -686,8 +685,8 @@ Sozialbehörde in Ausübung amtlicher Verrichtungen von den Voraussetzungen des
 Rückerstattungsanspruchs Kenntnis erhalten hat.
 3
 
-Der Anspruch auf Rückerstattung der bezogenen wirtschaftlichen Sozialhilfe, der durch
-ein Grundpfand sichergestellt ist, unterliegt weder der Verwirkung noch der Verjährung.
+Der Anspruch auf Rückerstattung der bezogenen wirtschaftlichen Sozialhilfe, der
+durch ein Grundpfand sichergestellt ist, unterliegt weder der Verwirkung noch der Verjährung.
 
 7 Alimentenhilfen
 § 43
@@ -701,6 +700,10 @@ Das unterhaltsberechtigte Kind hat gegenüber der Einwohnergemeinde des zivilrec
 Der unterhaltsberechtigte Ehegatte, der eingetragene Partner oder die eingetragene
 Partnerin hat gegenüber der Einwohnergemeinde des zivilrechtlichen Wohnsitzes Anspruch auf unentgeltliche Hilfe bei der Vollstreckung von Unterhaltsbeiträgen des anderen Ehegatten, des eingetragenen Partners oder der eingetragenen Partnerin.
 
+Nr. 892
+
+13
+
 § 44
 
 Anspruch auf Bevorschussung
@@ -711,10 +714,6 @@ nicht, nur teilweise oder nicht rechtzeitig nachkommen.
 2
 
 Die Bevorschussung setzt einen Rechtstitel voraus.
-
-Nr. 892
-
-13
 
 3
 
@@ -762,10 +761,6 @@ des massgebenden Einkommens zu dieser Grenze (Teilbevorschussung), bis der Anspr
 
 Bei minderjährigen Kindern ist für die Teilbevorschussung gemäss Absatz 3 das Einkommen des Elternteils, des Stiefelternteils, des eingetragenen Partners oder der eingetragenen Partnerin oder des Partners oder der Partnerin eines stabilen Konkubinats, in
 deren Haushalt das Kind lebt, zu berücksichtigen, bei volljährigen Kindern deren eigenes Einkommen. *
-5
-
-Der Regierungsrat regelt das Nähere, insbesondere die Einkommensgrenzen, die Berechnung der Teilbevorschussung sowie den Ausschluss der Auszahlung von geringfügigen Beträgen, durch Verordnung. *
-
 9
 
 SR 831.10
@@ -773,6 +768,10 @@ SR 831.10
 14
 
 Nr. 892
+
+5
+
+Der Regierungsrat regelt das Nähere, insbesondere die Einkommensgrenzen, die Berechnung der Teilbevorschussung sowie den Ausschluss der Auszahlung von geringfügigen Beträgen, durch Verordnung. *
 
 § 46a *
 
@@ -822,10 +821,7 @@ Ein Kind, das unrechtmässig Vorschüsse erhalten hat oder den unterhaltspflicht
 3
 
 Auf die Rückerstattung kann in Härtefällen auf Gesuch hin ganz oder teilweise verzichtet werden.
-4
 
-Bevorschussungen, die im Hinblick auf Leistungen einer Sozialversicherung, einer Privatversicherung, haftpflichtiger Dritter oder anderer Dritter während einer Zeitspanne
-gewährt werden und für die rückwirkende Leistungen entrichtet werden, sind zurückzuerstatten. Das vorschussleistende Gemeinwesen kann beim Dritten die direkte Auszahlung der rückwirkenden Leistungen in die eigene Kasse verlangen.
 10
 11
 
@@ -835,6 +831,11 @@ SRL Nr. 866a
 Nr. 892
 
 15
+
+4
+
+Bevorschussungen, die im Hinblick auf Leistungen einer Sozialversicherung, einer Privatversicherung, haftpflichtiger Dritter oder anderer Dritter während einer Zeitspanne
+gewährt werden und für die rückwirkende Leistungen entrichtet werden, sind zurückzuerstatten. Das vorschussleistende Gemeinwesen kann beim Dritten die direkte Auszahlung der rückwirkenden Leistungen in die eigene Kasse verlangen.
 
 § 50
 
@@ -866,6 +867,14 @@ Artikel 217 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937 12 Straf
 Hat der Gemeinderat die Befugnis zum Entscheid über die Ansprüche auf Alimentenhilfen an den Sozialdienst, an einen Gemeindeverband oder an einen Dritten delegiert,
 sind diese anzeigeberechtigt.
 
+12
+
+SR 311.0
+
+16
+
+Nr. 892
+
 § 52a *
 
 Prüfung und Ergänzung der Anmeldung
@@ -875,23 +884,10 @@ notwendigen Steuerdaten ein. Zu diesem Zweck kann sie die erforderlichen Daten d
 Elternteils, in dessen Haushalt das minderjährige Kind lebt, oder die erforderlichen Daten des volljährigen Kindes von der kantonalen Einwohnerplattform gemäss § 9 des Registergesetzes vom 25. Mai 200913 und von der Steuerdatenbank gemäss § 135 des Steuergesetzes vom 22. November 199914 beschaffen, sofern die betroffene Person schriftlich in die Datenbeschaffung einwilligt.
 1
 
-12
-13
-14
-
-SR 311.0
-SRL Nr. 25
-SRL Nr. 620
-
-16
-
-Nr. 892
-
 2
 
 Zugriff auf die Einwohnerplattform und die Steuerdatenbank erhalten nur diejenigen
-Einwohnergemeinden, welche die Beschränkung der Zugriffsrechte in technischer, organisatorischer, personeller und administrativer Hinsicht gemäss § 7 des Gesetzes über den
-Schutz von Personendaten vom 2. Juli 199015 gewährleisten.
+Einwohnergemeinden, welche die Beschränkung der Zugriffsrechte in technischer, organisatorischer, personeller und administrativer Hinsicht gemäss § 6 Absatz 1 bis des Kantonalen Datenschutzgesetzes vom 2. Juli 199015 gewährleisten. *
 
 8 Sozialhilfe für Personen aus dem Asylbereich
 § 53
@@ -919,6 +915,18 @@ Gemeinden, die Höhe der Ersatzabgabe und die Verteilung der Erträge aus der Er
 5
 
 Der Kanton trägt die Kosten der Sozialhilfe für Asylsuchende, vorläufig aufgenommene Personen und Schutzbedürftige, soweit sie nicht vom Bund erstattet werden.
+13
+14
+15
+
+SRL Nr. 25
+SRL Nr. 620
+SRL Nr. 38
+
+Nr. 892
+
+17
+
 6
 
 Halten sich vorläufig aufgenommene Personen mehr als zehn Jahre in der Schweiz auf,
@@ -935,14 +943,6 @@ wirtschaftliche Sozialhilfe. Zur wirtschaftlichen Sozialhilfe gehört insbesonde
 
 Der Kanton kann die Erfüllung dieser Aufgabe ganz oder teilweise Dritten oder, wenn
 die Umstände dies erfordern, den Einwohnergemeinden übertragen.
-15
-
-SRL Nr. 38
-
-Nr. 892
-
-17
-
 3
 
 Das Gesundheits- und Sozialdepartement kann die Einwohnergemeinden insbesondere
@@ -973,8 +973,8 @@ Personen aus dem Asylbereich, die nach Bundesrecht von der Sozialhilfe ausgeschl
 
 2
 
-Der Regierungsrat regelt das Nähere, insbesondere Art und Umfang der Nothilfe, durch
-Verordnung.
+Der Regierungsrat regelt das Nähere, insbesondere Art und Umfang der Nothilfe,
+durch Verordnung.
 
 9 Verfahren
 § 56
@@ -982,6 +982,10 @@ Verordnung.
 Gesuche
 Gesuche um persönliche und wirtschaftliche Sozialhilfe können mündlich oder schriftlich gestellt werden. Vorbehalten bleibt § 28 Absatz 3.
 1
+
+18
+
+Nr. 892
 
 2
 
@@ -994,10 +998,6 @@ Das Gemeinwesen, das Kostenersatz beansprucht, hat die wirtschaftliche Sozialhil
 innert 60 Tagen seit der Gewährung dem kostenersatzpflichtigen Gemeinwesen anzuzeigen. Das Nichtbeachten der Frist bewirkt den Verlust des Kostenersatzes für die weiter
 als 60 Tage zurückliegende Hilfe.
 1
-
-18
-
-Nr. 892
 
 § 58
 
@@ -1026,12 +1026,19 @@ Im Übrigen gelten die Vorschriften des Gesetzes über die Verwaltungsrechtspfle
 § 60
 1
 
+16
+
 Aufhebung eines Erlasses
 
 Das Gesetz über die Betreuung Erwachsener vom 10. März 1981 16 wird aufgehoben.
 
+G 1981 53 (SRL Nr. 209)
+
+Nr. 892
+
 § 61
 
+19
 Änderung von Erlassen
 
 Die folgenden Erlasse werden gemäss Anhang17 geändert:
@@ -1045,28 +1052,6 @@ Prämienverbilligungsgesetz vom 24. Januar 199520,
 d.
 Sozialhilfegesetz vom 24. Oktober 198921.
 1
-
-16
-17
-
-18
-19
-20
-21
-
-G 1981 53 (SRL Nr. 209)
-Die Erlassänderungen, die der Kantonsrat am 16. März 2015 zusammen mit dem Sozialhilfegesetz
-beschlossen hat, bilden gemäss § 61 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang
-wiedergegeben, der am 5. Dezember 2015 in der Gesetzessammlung veröffentlicht wurde (G 2015
-271). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet.
-SRL Nr. 200
-SRL Nr. 800
-SRL Nr. 866
-SRL Nr. 892
-
-Nr. 892
-
-19
 
 § 62
 
@@ -1103,10 +1088,24 @@ Der Regierungsrat bestimmt das Inkrafttreten. 22
 
 Das Gesetz unterliegt dem fakultativen Referendum. 23
 
+17
+
+18
+19
+20
+21
 22
 
 23
 
+Die Erlassänderungen, die der Kantonsrat am 16. März 2015 zusammen mit dem Sozialhilfegesetz
+beschlossen hat, bilden gemäss § 61 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang
+wiedergegeben, der am 5. Dezember 2015 in der Gesetzessammlung veröffentlicht wurde (G 2015
+271). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet.
+SRL Nr. 200
+SRL Nr. 800
+SRL Nr. 866
+SRL Nr. 892
 Der Regierungsrat setzte das Gesetz am 24. November 2015 auf den 1. Januar 2016 in Kraft (K
 2015 3599).
 Die Referendumsfrist lief am 20. Mai 2015 unbenützt ab (K 2015 1579).
@@ -1125,6 +1124,7 @@ Erlass
 § 46 Abs. 5
 § 46a
 § 52a
+§ 52a Abs. 2
 § 62a
 
 Beschlussdatum
@@ -1136,6 +1136,7 @@ Beschlussdatum
 02.12.2019
 02.12.2019
 02.12.2019
+10.05.2021
 02.12.2019
 
 Inkrafttreten
@@ -1147,6 +1148,7 @@ Inkrafttreten
 01.03.2020
 01.03.2020
 01.03.2020
+01.09.2021
 01.03.2020
 
 Änderung
@@ -1158,6 +1160,7 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
 eingefügt
 
 Fundstelle G
@@ -1169,6 +1172,7 @@ G 2020-008
 G 2020-008
 G 2020-008
 G 2020-008
+G 2021-054
 G 2020-008
 
 Nr. 892
@@ -1186,6 +1190,7 @@ Beschlussdatum
 02.12.2019
 02.12.2019
 02.12.2019
+10.05.2021
 
 Inkrafttreten
 01.01.2016
@@ -1197,6 +1202,7 @@ Inkrafttreten
 01.03.2020
 01.03.2020
 01.03.2020
+01.09.2021
 
 Element
 Erlass
@@ -1208,6 +1214,7 @@ Erlass
 § 46a
 § 52a
 § 62a
+§ 52a Abs. 2
 
 Änderung
 Erstfassung
@@ -1219,6 +1226,7 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
 
 Fundstelle G
 K 2015 867 | G 2015 253
@@ -1230,3 +1238,4 @@ G 2020-008
 G 2020-008
 G 2020-008
 G 2020-008
+G 2021-054
