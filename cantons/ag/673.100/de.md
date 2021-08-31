@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "673.100"
 title: "Gesetz über die Gebäudeversicherung"
 lang: "de"
-version: "2017-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/673.100/versions/2302/show_as_json"
+version: "2021-09-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/673.100/versions/3014/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/860"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Gebäudeversicherung
 
 (Gebäudeversicherungsgesetz, GebVG)
 
-Vom 19.09.2006 (Stand 01.01.2017)
+Vom 19.09.2006 (Stand 01.09.2021)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -456,7 +456,7 @@ beschliesst:
 
 ###### § 48 Zusammenarbeit mit den Gemeinden
 
-<sup>1</sup> Der Regierungsrat erlässt durch Verordnung Bestimmungen über den gegenseitigen Datenaustausch und dessen Abgeltung zwischen Gemeinden und Gebäudeversicherung im Bereich der obligatorischen Versicherung.
+<sup>1</sup> … \*
 
 <sup>2</sup> Die Gemeinden haben mit der Erteilung von Baubewilligungen für Gebäude auf die Pflicht zur Anmeldung für die obligatorische Versicherung aufmerksam zu machen. Sie sind zudem zur ersatzweisen Vornahme dieser Anmeldung befugt.
 
@@ -465,6 +465,16 @@ beschliesst:
 ###### § 49 Zusammenarbeit beim Kanton
 
 <sup>1</sup> Für die Zusammenarbeit innerhalb der kantonalen Verwaltung gelten die Bestimmungen des Organisationsgesetzes. Der Regierungsrat regelt durch Verordnung die gegenseitige Abgeltung von Leistungen.
+
+###### § 49a \* Weitergabe von Daten
+
+<sup>1</sup> Die Gemeinden, Grundbuchämter sowie die kantonalen Amtsstellen sind verpflichtet, der Gebäudeversicherung diejenigen gebäudebezogenen Personen-, Grundstücks- und Vermessungsdaten unentgeltlich zur Verfügung zu stellen, die sie zur Erfüllung ihrer Aufgaben benötigt.
+
+<sup>2</sup> Die Gebäudeversicherung teilt den Gemeinden, den Grundbuchämtern und Nachführungsstellen der amtlichen Vermessung und den kantonalen Amtsstellen die bei ihr vorhandenen gebäudebezogenen Daten unentgeltlich mit, die diese zur Erfüllung ihrer Aufgaben benötigen.
+
+###### § 49b \* Gebäudeidentifikator
+
+<sup>1</sup> Die Gebäudeversicherung stellt die Verbindung ihrer gebäudebezogenen Daten zum Gebäudeidentifikator (EGID) gemäss Art. 10 Abs. 3<sup>bis</sup> des Bundesstatistikgesetzes (BStatG) vom 9. Oktober 1992[^1] sowie gemäss der Verordnung über das eidgenössische Gebäude- und Wohnungsregister (VGWR) vom 9. Juni 2017[^2] sicher.
 
 # 5. Verfahren und Rechtsschutz
 
@@ -500,7 +510,7 @@ beschliesst:
 
 ###### § 54 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Das Gesetz über die Gebäudeversicherung (Gebäudeversicherungsgesetz, GebVG) vom 15. Januar 1934[^1] wird aufgehoben.
+<sup>1</sup> Das Gesetz über die Gebäudeversicherung (Gebäudeversicherungsgesetz, GebVG) vom 15. Januar 1934[^3] wird aufgehoben.
 
 ###### § 55 Übergangsbestimmungen
 
@@ -532,7 +542,7 @@ Schmid
 
 *Ablauf der Referendumsfrist: 19. Februar 2007*
 
-*Inkrafttreten: 1. Januar 2008*[^2]
+*Inkrafttreten: 1. Januar 2008*[^4]
 
 2007 S. 156
 
@@ -574,6 +584,9 @@ Schmid
 | 30.06.2015 | 01.01.2016 | § 45 Abs. 1<sup>bis</sup> | eingefügt | 2015/6-10 |
 | 13.09.2016 | 01.01.2017 | § 44a | eingefügt | 2016/7-10 |
 | 13.09.2016 | 01.01.2017 | § 55a | eingefügt | 2016/7-10 |
+| 17.09.2019 | 01.09.2021 | § 48 Abs. 1 | aufgehoben | 2021/09-01 |
+| 17.09.2019 | 01.09.2021 | § 49a | eingefügt | 2021/09-01 |
+| 17.09.2019 | 01.09.2021 | § 49b | eingefügt | 2021/09-01 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -607,6 +620,9 @@ Schmid
 | § 45 Abs. 1 | 15.11.2011 | 01.07.2012 | geändert | 2012/3-06 |
 | § 45 Abs. 1 | 30.06.2015 | 01.01.2016 | geändert | 2015/6-10 |
 | § 45 Abs. 1<sup>bis</sup> | 30.06.2015 | 01.01.2016 | eingefügt | 2015/6-10 |
+| § 48 Abs. 1 | 17.09.2019 | 01.09.2021 | aufgehoben | 2021/09-01 |
+| § 49a | 17.09.2019 | 01.09.2021 | eingefügt | 2021/09-01 |
+| § 49b | 17.09.2019 | 01.09.2021 | eingefügt | 2021/09-01 |
 | § 50 Abs. 1 | 04.12.2007 | 01.01.2009 | geändert | 2008 S. 368 |
 | § 51 Abs. 1 | 04.12.2007 | 01.01.2009 | geändert | 2008 S. 368 |
 | § 51 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
@@ -614,5 +630,7 @@ Schmid
 | § 55 Abs. 5 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 55a | 13.09.2016 | 01.01.2017 | eingefügt | 2016/7-10 |
 
-[^1]: AGS Bd. 2 S. 509; Bd. 13 S. 251, 437; 1996 S. 327; 1998 S. 202; 2000 S. 246; 2006 S. 330
-[^2]: RRB vom 2. Mai 2007
+[^1]: SR 431.01
+[^2]: SR 431.841
+[^3]: AGS Bd. 2 S. 509; Bd. 13 S. 251, 437; 1996 S. 327; 1998 S. 202; 2000 S. 246; 2006 S. 330
+[^4]: RRB vom 2. Mai 2007
