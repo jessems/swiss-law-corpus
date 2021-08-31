@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "900b"
 title: "Verordnung über Härtefallmassnahmen für Luzerner Unternehmen im Zusammenhang mit der Covid-19-Epidemie"
 lang: "de"
-version: "2021-06-19"
-source: "https://srl.lu.ch/api/de/texts_of_law/900b/versions/3748/show_as_json"
+version: "2021-09-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/900b/versions/3818/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33086"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über Härtefallmassnahmen für Luzerner Unternehmen im Zusammenha
 
 (Kantonale Härtefallverordnung Covid-19)
 
-vom 09.12.2020 (Stand 19.06.2021)
+vom 09.12.2020 (Stand 01.09.2021)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -129,7 +129,7 @@ beschliesst:
 
 <sup>1</sup> Der Regierungsrat setzt für den Entscheid über die Gesuche eine Expertengruppe ein. \*
 
-<sup>2</sup> Die Expertengruppe besteht aus je einem unabhängigen Vertreter oder einer unabhängigen Vertreterin aus der Wirtschaft und aus der Treuhandbranche, einem Vertreter oder einer Vertreterin einer gemeinnützigen Organisation, einem unabhängigen externen Juristen oder einer unabhängigen externen Juristin, Vertreterinnen und Vertretern der Dienststellen Raum und Wirtschaft sowie Steuern, der Wirtschaftsförderung, des Sozialversicherungszentrums und des Finanzdepartementes. Das externe Wirtschaftsprüfungsunternehmen hat als Beisitzerin beratende Funktion.
+<sup>2</sup> Die Expertengruppe besteht aus einem unabhängigen Vertreter oder einer unabhängigen Vertreterin aus der Wirtschaft oder aus der Treuhandbranche, einem Vertreter oder einer Vertreterin einer gemeinnützigen Organisation, Vertreterinnen und Vertretern der Dienststellen Raum und Wirtschaft sowie Steuern, der Wirtschaftsförderung, des Sozialversicherungszentrums und des Finanzdepartementes. Das externe Wirtschaftsprüfungsunternehmen und der Rechtsdienst des Finanzdepartementes haben als Beisitzende beratende Funktion. \*
 
 <sup>3</sup> Die Expertengruppe entscheidet gestützt auf den Antrag des externen Wirtschaftsprüfungsunternehmens frei.
 
@@ -276,6 +276,7 @@ G 2020-097
 | § 8 Abs. 3<sup>bis</sup> | 19.01.2021 | 20.01.2021 | eingefügt | G 2021-008 |
 | § 8 Abs. 3<sup>bis</sup> | 20.04.2021 | 21.04.2021 | aufgehoben | G 2021-033 |
 | § 9 Abs. 1 | 18.05.2021 | 19.05.2021 | geändert | G 2021-034 |
+| § 9 Abs. 2 | 31.08.2021 | 01.09.2021 | geändert | G 2021-057 |
 | § 9 Abs. 4 | 18.05.2021 | 19.05.2021 | aufgehoben | G 2021-034 |
 | § 9 Abs. 5 | 18.05.2021 | 19.05.2021 | geändert | G 2021-034 |
 | § 9 Abs. 6 | 19.01.2021 | 20.01.2021 | geändert | G 2021-008 |
@@ -344,6 +345,7 @@ G 2020-097
 | 18.06.2021 | 19.06.2021 | § 3a Abs. 1<sup>bis</sup> | eingefügt | G 2021-044 |
 | 18.06.2021 | 19.06.2021 | § 3b Abs. 1 | geändert | G 2021-044 |
 | 18.06.2021 | 19.06.2021 | § 18c | eingefügt | G 2021-044 |
+| 31.08.2021 | 01.09.2021 | § 9 Abs. 2 | geändert | G 2021-057 |
 
 [^1]: SR 818.102
 [^2]: SR 951.262
