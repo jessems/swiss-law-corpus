@@ -3,777 +3,125 @@ jurisdiction: "AI"
 number: "211.701"
 title: "Standeskommissionsbeschluss über die Stiftungsaufsicht"
 lang: "de"
-version: "2014-09-16"
-source: "https://www.lexfind.ch/tolv/2285/de"
+version: "2021-09-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/211.701/versions/2093/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/794"
-format: "pdf"
+format: "lexwork"
 ---
 
-Kanton Appenzell Innerrhoden
-
 211.701
 
-Standeskommissionsbeschluss über die
-Stiftungsaufsicht *
-vom 26. September 1977 (Stand 16. September 2014)
-Die Standeskommission des Kantons Appenzell I. Rh.,
-gestützt auf Art. 84 des Schweizerischen Zivilgesetzbuches (ZGB) vom
-10. Dezember 1907 und Art. 6 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch (EG ZGB) vom 29. April 2012, *
+Standeskommissionsbeschluss über die Stiftungsaufsicht
+
+(StKB Stiftungsaufsicht)
+
+vom 06.07.2021 (Stand 01.09.2021)
+
+Die Standeskommission des Kantons Appenzell I.Rh.,
+
+gestützt auf Art. 84 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907 (ZGB) und Art. 99 Abs. 3 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 29. April 2012 (EG ZGB),
+
 beschliesst:
-Art. 1 *
-Die Stiftungen im Kanton Appenzell I. Rh., mit Ausnahme der Familienstiftungen und der kirchlichen Stiftungen, stehen unter der Aufsicht des Volkswirtschaftsdepartementes (nachfolgend Departement genannt).
-1
 
-Genehmigung und Nichtgenehmigung der Rechnungen und Berichte sowie
-alle Anordnungen werden auf Antrag seines Sekretariates durch das Departement verfügt.
-2
+# I. Allgemeines
 
-Art. 2 *
+###### Art. 1 Geltungsbereich
 
-*
+<sup>1</sup> Dieser Beschluss regelt die Aufsicht über Stiftungen im Sinne von Art. 80 ff. ZGB.
 
-Der Handelsregisterführer1) hat den Registereintrag gemäss Art. 101–104
-HRegV vorzunehmen.
-1
+<sup>2</sup> Er ist nicht anwendbar auf Vorsorgeeinrichtungen, Familienstiftungen und kirchliche Stiftungen sowie auf Stiftungen, die der Aufsicht des Bundes unterstehen.
 
-Hat der Handelsregisterführer Verdacht oder Zweifel an der Wahrheit der
-Angaben, ist er verpflichtet, den wahren Sachverhalt zu erforschen.
-2
+###### Art. 2 Zuständigkeit
 
-Art. 3 *
-Das Departement hat die der Aufsichtsbehörde in Art. 83 und Art. 84 ZGB
-übertragenen Aufgaben zu erfüllen. Es hat insbesondere dafür zu sorgen,
-dass das Stiftungsvermögen seinem Zweck gemäss verwendet wird und hat
-bei zweckwidriger Verwendung die notwendigen Verfügungen zu erlassen.
-1
+<sup>1</sup> Die Stiftungsaufsicht ist kantonale Aufsichts- und zuständige Kantonsbehörde, soweit das übergeordnete Recht nicht etwas anderes bestimmt.
 
-1)
+# II. Pflichten der Stiftung
 
-Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
+###### Art. 3 Jährliche Berichterstattung
 
-1
-* vgl. Änderungstabelle am Schluss des Erlasses
+<sup>1</sup> Die Stiftung reicht der Aufsichtsbehörde die jährlichen Berichte unaufgefordert innert sechs Monaten nach Abschluss des Geschäftsjahrs ein.
 
-211.701
+<sup>2</sup> Sie stellt zu
 
-Kanton Appenzell Innerrhoden
+- a) Bericht über die Geschäftstätigkeit;
+- b) Jahresrechnung (inkl. Vorjahreszahlen) bestehend aus Bilanz, Erfolgsrechnung und Anhang;
+- c) Wertschriftenverzeichnis;
+- d) Bericht der Revisionsstelle oder, wenn die Stiftung von der Pflicht zur Bezeichnung einer Revisionsstelle befreit ist, eine Vollständigkeitserklärung;
+- e) Protokoll des Stiftungsrats über die Genehmigung der Jahresrechnung.
 
-Art. 4 *
-Die Reglemente der Stiftungen sind dem Departementes zur Kenntnisnahme einzureichen. Diese sind auf Übereinstimmung mit der Stiftungsurkunde
-sowie den gesetzlichen Bestimmungen zu prüfen.
-1
+<sup>3</sup> Die Stiftungsaufsicht kann Einsicht in die Belege nehmen und weitere Unterlagen oder Auskünfte verlangen.
 
-Art. 5 *
-Das Departementes hat von den Stiftungsverwaltungen jährlich Berichterstattung und Rechnungsablegung (Bilanz, Betriebsrechnung und Wertschriftenverzeichnis) zu verlangen (Frist 3 Monate nach Rechnungsabschluss).
-Diese haben sich auf den Vermögensausweis zu erstrecken. Die Betriebsrechnung muss soweit detailliert sein, dass daraus einerseits die Einkünfte
-und anderseits die Verwendung des Stiftungsvermögens und -ertrages ersichtlich ist. Falls notwendig ist das Departement befugt, Einblick in die Belege zu nehmen und von den Stiftungsorganen die erforderlichen Aufschlüsse
-über die Stiftungsleistungen zu verlangen.
-1
+###### Art. 4 Reglemente
 
-Für die Kontrolle der zweckmässigen Verwendung des Stiftungsvermögens
-ist dem Departement ein Verzeichnis der Versicherten und/oder ein Verzeichnis über die ausgerichteten Kassenleistungen einzureichen. Ist ein Verzeichnis einmal eingereicht, sind nur noch Mutationen zu melden.
-2
+<sup>1</sup> Die Stiftung reicht unaufgefordert neue oder geänderte Reglemente ein.
 
-Art. 6 *
-Bei Personalfürsorgestiftungen von Unternehmen hat das Departement dafür zu sorgen, dass das Stiftungsvermögen unter Rücksicht auf die Leistungsfähigkeit des Unternehmens vom Geschäftsvermögen des Unternehmens ausgeschieden und sichergestellt wird. Dabei sind die Richtlinien im
-Anhang verbindlich.
-1
+###### Art. 5 Informationspflicht
 
-Die Personalfürsorgestiftungen, die nicht selbst die nötigen Anforderungen
-treffen, dass die statutarischen Leistungen den vorhandenen Mitteln entsprechen, sind durch das Departement hiezu anzuhalten.
-2
+<sup>1</sup> Die Stiftung informiert die Stiftungsaufsicht unverzüglich über Vorgänge, die auf ihr Vermögen oder auf ihre weitere Tätigkeit wesentlichen Einfluss haben.
 
-Das Departement ist zu diesem Zweck berechtigt, nötigenfalls auf Kosten
-der Stiftung ein Gutachten eines Fachmannes über versicherungstechnische
-Grundlagen einzuholen.
-3
+# III. Aufgaben der Stiftungsaufsicht
 
-2
+###### Art. 6 Grundsatz
 
-Kanton Appenzell Innerrhoden
+<sup>1</sup> Die Stiftungsaufsicht nimmt die ihr von der Gesetzgebung übertragenen Aufgaben wahr.
 
-211.701
+<sup>2</sup> Sie nimmt Einsicht in die eingereichten Unterlagen. Diese Einsichtnahme bewirkt keine Entlastung der verantwortlichen Stiftungsorgane.
 
-Art. 7 *
-Wenn das Departement eine Änderung der Organisation der Stiftung (Art.
-85 ZGB) oder eine Änderung des Stiftungszweckes (Art. 86 ZGB) für notwendig erachtet, hat es von Amtes wegen der Standeskommission Antrag
-zu stellen.
-1
+<sup>3</sup> Sie führt ein Register über die ihr unterstellten Stiftungen und macht dieses der Öffentlichkeit zugänglich.
 
-Art. 8 *
-Ist ein Auflösungsgrund der Stiftung gegeben, so hat das Departement zu
-prüfen, ob der Zweck der Stiftung tatsächlich nicht mehr erreicht werden
-kann. Die Löschung im Handelsregister darf nur mit Zustimmung des Departementes oder auf Weisung des Richters vorgenommen werden.
-1
+###### Art. 7 Verfügungen
 
-Art. 9 *
-Handelt die Stiftungsverwaltung dem Stifterwillen, dem Gesetz oder den
-Vorschriften der Aufsichtsbehörden zuwider, ist das Departement befugt, die
-Stiftungsverwaltung zu mahnen, ihr eine angemessene Busse bis max.
-Fr. 500.-- anzudrohen bzw. aufzuerlegen oder, falls eine pflichtwidrige Unterlassung vorliegt, Ersatzvornahme zu verfügen.
-1
+<sup>1</sup> Die Stiftungsaufsicht erlässt Verfügungen insbesondere über
 
-Erachtet es das Departement als notwendig, ist es ermächtigt, einen Beschluss der Stiftungsverwaltung aufzuheben bzw. abzuändern. In schwerwiegenden Fällen kann es die Stiftungsverwaltung ihrer Funktion entheben
-und, unter Vorbehalt nachträglicher Bestätigung durch den Richter, diese sogar absetzen. Dem Departement steht das Recht zu, gegen die Stiftungsverwaltung Zivilklage zu erheben.
-2
+- a) die Unterstellung der Stiftung unter ihre Aufsicht;
+- b) die Änderung oder Neuschrift der Stiftungsurkunde, soweit das Gesetz nicht eine andere Behörde bezeichnet;
+- c) die Prüfung des Berichts über die Geschäftstätigkeit und der Jahresrechnung;
+- d) die Befreiung von der gesetzlichen Revisionsstellenpflicht;
+- e) die Genehmigung von Vermögensübertragungen und Fusionen;
+- f) die Aufhebung der Stiftung.
 
-Art. 10 *
+###### Art. 8 Aufsichtsmittel
 
-…
+<sup>1</sup> Bei Rechtsverletzungen trifft die Stiftungsaufsicht die erforderlichen Anordnungen, falls notwendig als vorsorgliche Massnahmen.
 
-Art. 11 *
-Das Departement bezieht für die Prüfung der jährlichen Stiftungsrechnungen sowie für andere durch die Stiftung veranlasste Beschlüsse eine Staatsgebühr gemäss dem kantonalen Gebührentarif.
-1
+<sup>2</sup> Sie kann insbesondere
 
-Art. 12 *
-Das Departement ist berechtigt, die buchhalterische Prüfung der Landesbuchhaltung zu übertragen.
-1
+- a) den Stiftungsorganen oder der Revisionsstelle Weisungen erteilen;
+- b) Mahnungen und Verwarnungen aussprechen;
+- c) Beschlüsse der Stiftungsorgane ändern oder aufheben;
+- d) Stiftungsorgane abberufen und eine Sachwalterin oder einen Sachwalter einsetzen;
+- e) Gutachten einholen;
+- f) Ersatzvornahme anordnen;
+- g) Bussen bis Fr. 2'000.-- verhängen.
 
-3
+###### Art. 9 Datenschutz
 
-211.701
-Art. 13 *
+<sup>1</sup> Die Stiftungsaufsicht verwaltet die für die Wahrnehmung der Aufsichtstätigkeit notwendigen Daten. Sie betreffen insbesondere Stiftungszweck, Stiftungsart, Adressen der verantwortlichen Personen, Gründungsdaten, Reglemente, Rechnungsablagen sowie Bilanzzahlen.
 
-Kanton Appenzell Innerrhoden
-…
+<sup>2</sup> Die Bekanntgabe von Daten richtet sich nach den kantonalen Datenschutzbestimmungen.
 
-Art. 14 *
-Dieser Beschluss tritt nach Annahme durch die Standeskommission in
-Kraft.
-1
+###### Art. 10 Gebühren
 
-4
+<sup>1</sup> Die Stiftungsaufsicht erhebt für ihre Tätigkeit wie die Prüfung der jährlichen Berichterstattung eine Gebühr gemäss kantonaler Gebührenregelung.
 
-211.701
+# IV. Schlussbestimmung
 
-Kanton Appenzell Innerrhoden
+###### Art. 11 Inkrafttreten und Aufhebung bisherigen Rechts
 
-Änderungstabelle – Nach Beschluss
-Beschluss
+<sup>1</sup> Der Standeskommissionsbeschluss über die Stiftungsaufsicht vom 26. September 1977 wird aufgehoben.
 
-Inkrafttreten
+<sup>2</sup> Dieser Beschluss tritt am 1. September 2021 in Kraft.
 
-Element
+cGS 2021-18
 
-Änderung
+# Änderungstabelle – Nach Beschluss
 
-cGS Publikation
+| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| 06.07.2021 | 01.09.2021 | Erlass | Erstfassung | 2021-18 |
 
-26.09.1977
+# Änderungstabelle – Nach Artikel
 
-26.09.1977
-
-Erlass
-
-Erstfassung
-
--
-
-06.05.1986
-
-06.05.1986
-
-Art. 13
-
-geändert
-
--
-
-20.12.1994
-
-20.12.1994
-
-Art. 1
-
-geändert
-
--
-
-20.12.1994
-
-20.12.1994
-
-Art. 3
-
-geändert
-
--
-
-20.12.1994
-
-20.12.1994
-
-Art. 4
-
-geändert
-
--
-
-20.12.1994
-
-20.12.1994
-
-Art. 5
-
-geändert
-
--
-
-20.12.1994
-
-20.12.1994
-
-Art. 6
-
-geändert
-
--
-
-20.12.1994
-
-20.12.1994
-
-Art. 7
-
-geändert
-
--
-
-20.12.1994
-
-20.12.1994
-
-Art. 8
-
-geändert
-
--
-
-20.12.1994
-
-20.12.1994
-
-Art. 9
-
-geändert
-
--
-
-20.12.1994
-
-20.12.1994
-
-Art. 10 Abs. 2
-
-eingefügt
-
--
-
-20.12.1994
-
-20.12.1994
-
-Art. 12
-
-geändert
-
--
-
-01.07.2003
-
-01.07.2003
-
-Erlasstitel
-
-geändert
-
--
-
-01.07.2003
-
-01.07.2003
-
-Ingress
-
-geändert
-
--
-
-01.07.2003
-
-01.07.2003
-
-Art. 1
-
-geändert
-
--
-
-01.07.2003
-
-01.07.2003
-
-Art. 2
-
-Titel geändert
-
--
-
-01.07.2003
-
-01.07.2003
-
-Art. 2
-
-geändert
-
--
-
-01.07.2003
-
-01.07.2003
-
-Art. 3
-
-geändert
-
--
-
-01.07.2003
-
-01.07.2003
-
-Art. 4
-
-geändert
-
--
-
-01.07.2003
-
-01.07.2003
-
-Art. 5
-
-geändert
-
--
-
-01.07.2003
-
-01.07.2003
-
-Art. 6
-
-geändert
-
--
-
-01.07.2003
-
-01.07.2003
-
-Art. 7
-
-geändert
-
--
-
-01.07.2003
-
-01.07.2003
-
-Art. 8
-
-geändert
-
--
-
-01.07.2003
-
-01.07.2003
-
-Art. 9
-
-geändert
-
--
-
-01.07.2003
-
-01.07.2003
-
-Art. 10
-
-aufgehoben
-
--
-
-01.07.2003
-
-01.07.2003
-
-Art. 11
-
-geändert
-
--
-
-01.07.2003
-
-01.07.2003
-
-Art. 12
-
-geändert
-
--
-
-01.07.2003
-
-01.07.2003
-
-Art. 13
-
-aufgehoben
-
--
-
-01.07.2003
-
-01.07.2003
-
-Art. 14
-
-geändert
-
--
-
-16.09.2014
-
-16.09.2014
-
-Ingress
-
-geändert
-
--
-
-5
-
-211.701
-
-Kanton Appenzell Innerrhoden
-
-Änderungstabelle – Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-cGS Publikation
-
-Erlass
-
-26.09.1977
-
-26.09.1977
-
-Erstfassung
-
--
-
-Erlasstitel
-
-01.07.2003
-
-01.07.2003
-
-geändert
-
--
-
-Ingress
-
-01.07.2003
-
-01.07.2003
-
-geändert
-
--
-
-Ingress
-
-16.09.2014
-
-16.09.2014
-
-geändert
-
--
-
-Art. 1
-
-20.12.1994
-
-20.12.1994
-
-geändert
-
--
-
-Art. 1
-
-01.07.2003
-
-01.07.2003
-
-geändert
-
--
-
-Art. 2
-
-01.07.2003
-
-01.07.2003
-
-Titel geändert
-
--
-
-Art. 2
-
-01.07.2003
-
-01.07.2003
-
-geändert
-
--
-
-Art. 3
-
-20.12.1994
-
-20.12.1994
-
-geändert
-
--
-
-Art. 3
-
-01.07.2003
-
-01.07.2003
-
-geändert
-
--
-
-Art. 4
-
-20.12.1994
-
-20.12.1994
-
-geändert
-
--
-
-Art. 4
-
-01.07.2003
-
-01.07.2003
-
-geändert
-
--
-
-Art. 5
-
-20.12.1994
-
-20.12.1994
-
-geändert
-
--
-
-Art. 5
-
-01.07.2003
-
-01.07.2003
-
-geändert
-
--
-
-Art. 6
-
-20.12.1994
-
-20.12.1994
-
-geändert
-
--
-
-Art. 6
-
-01.07.2003
-
-01.07.2003
-
-geändert
-
--
-
-Art. 7
-
-20.12.1994
-
-20.12.1994
-
-geändert
-
--
-
-Art. 7
-
-01.07.2003
-
-01.07.2003
-
-geändert
-
--
-
-Art. 8
-
-20.12.1994
-
-20.12.1994
-
-geändert
-
--
-
-Art. 8
-
-01.07.2003
-
-01.07.2003
-
-geändert
-
--
-
-Art. 9
-
-20.12.1994
-
-20.12.1994
-
-geändert
-
--
-
-Art. 9
-
-01.07.2003
-
-01.07.2003
-
-geändert
-
--
-
-Art. 10
-
-01.07.2003
-
-01.07.2003
-
-aufgehoben
-
--
-
-Art. 10 Abs. 2
-
-20.12.1994
-
-20.12.1994
-
-eingefügt
-
--
-
-Art. 11
-
-01.07.2003
-
-01.07.2003
-
-geändert
-
--
-
-Art. 12
-
-20.12.1994
-
-20.12.1994
-
-geändert
-
--
-
-Art. 12
-
-01.07.2003
-
-01.07.2003
-
-geändert
-
--
-
-Art. 13
-
-06.05.1986
-
-06.05.1986
-
-geändert
-
--
-
-Art. 13
-
-01.07.2003
-
-01.07.2003
-
-aufgehoben
-
--
-
-Art. 14
-
-01.07.2003
-
-01.07.2003
-
-geändert
-
--
-
-6
+| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| Erlass | 06.07.2021 | 01.09.2021 | Erstfassung | 2021-18 |
