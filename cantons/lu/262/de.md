@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "262"
 title: "Verordnung zum Gesetz über die Organisation der Gerichte und Behörden in Zivil-, Straf- und verwaltungsgerichtlichen Verfahren"
 lang: "de"
-version: "2021-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/262/versions/3649/show_as_json"
+version: "2021-09-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/262/versions/3815/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10472"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Gesetz über die Organisation der Gerichte und Behörden in Zi
 
 (Justizverordnung, JusV)
 
-vom 26.03.2013 (Stand 01.01.2021)
+vom 26.03.2013 (Stand 01.09.2021)
 
 Das Kantonsgericht des Kantons Luzern,
 
@@ -85,7 +85,7 @@ beschliesst:
 - a. der Präsident oder die Präsidentin,
 - b. die Geschäftsleitung,
 - c. die erweiterte Geschäftsleitung,
-- d. der Leiter oder die Leiterin der Administration.
+- d. \* …
 
 ###### § 5 Präsident oder Präsidentin
 
@@ -103,7 +103,7 @@ beschliesst:
 
 ###### § 6 Geschäftsleitung a. Zusammensetzung
 
-<sup>1</sup> Die Geschäftsleitung besteht aus dem Präsidenten oder der Präsidentin, dem stellvertretenden Präsidenten oder der stellvertretenden Präsidentin und dem Leiter oder der Leiterin der Administration.
+<sup>1</sup> Die Geschäftsleitung besteht aus dem Präsidenten oder der Präsidentin und dem stellvertretenden Präsidenten oder der stellvertretenden Präsidentin. \*
 
 ###### § 7 b. Aufgaben
 
@@ -121,7 +121,7 @@ beschliesst:
 
 <sup>1</sup> Die erweiterte Geschäftsleitung besteht aus je einem Vertreter oder einer Vertreterin der in § 13 Absatz 1 aufgeführten Gerichte, nämlich dem Präsidenten oder der Präsidentin und dem stellvertretenden Präsidenten oder der stellvertretenden Präsidentin der Gruppe sowie den Gerichtspräsidentinnen und -präsidenten der übrigen Gerichte.
 
-<sup>2</sup> Der Leiter oder die Leiterin der Administration hat beratende Stimme.
+<sup>2</sup> … \*
 
 ###### § 9 b. Aufgaben
 
@@ -137,22 +137,24 @@ beschliesst:
 
 ###### § 10 Leiter oder Leiterin der Administration
 
-<sup>1</sup> Der Leiter oder die Leiterin der Administration ist zuständig für
+<sup>1</sup> Der Leiter oder die Leiterin der Administration oder der Stellvertreter oder die Stellvertreterin berät und unterstützt die Geschäftsleitung. \*
 
-- a. den Einsatz der Kanzleimitarbeiterinnen und -mitarbeiter der Gruppe,
-- b. die Koordination der Einreihung von Gerichtsschreiberinnen und Gerichtsschreibern sowie des Kanzleipersonals,
-- c. die Koordination der Berufsausbildung für die Lernenden in den Kanzleien der Gerichte,
-- d. die administrative Zusammenarbeit mit der Dienststelle Personal.
+- a. \* …
+- b. \* …
+- c. \* …
+- d. \* …
+
+<sup>2</sup> Der Leiter oder die Leiterin der Administration oder der Stellvertreter oder die Stellvertreterin hat Antragsrecht und beratende Stimme in der Geschäftsleitung und in der erweiterten Geschäftsleitung. \*
 
 ###### § 11 Führungsebenen
 
 <sup>1</sup> Die Gruppe führt über die der erweiterten Geschäftsleitung angehörenden Gerichtspräsidentinnen und -präsidenten. Diese vertreten ihr Gericht gegenüber der Gruppe. Sie setzen die Entscheidungen der Gruppe um.
 
-###### § 12 Wahl der Organe
+###### § 12 Wahl der Organe und des Leiters und der Leiterin der Administration \*
 
 <sup>1</sup> Das Kantonsgericht wählt den Präsidenten oder die Präsidentin der Gruppe.
 
-<sup>2</sup> Die erweiterte Geschäftsleitung wählt den stellvertretenden Präsidenten oder die stellvertretende Präsidentin und den Leiter oder die Leiterin der Administration.
+<sup>2</sup> Die erweiterte Geschäftsleitung wählt den stellvertretenden Präsidenten oder die stellvertretende Präsidentin und den Leiter oder die Leiterin der Administration und den Stellvertreter oder die Stellvertreterin. \*
 
 <sup>3</sup> Die Amtsdauer beträgt vier Jahre. Sie ist identisch mit der Amtsperiode der erstinstanzlichen Gerichte.
 
@@ -1299,6 +1301,17 @@ G 2013 65
 | Ingress | 12.10.2015 | 01.01.2016 | geändert | G 2015 245 |
 | § 3 Abs. 1, g. | 12.10.2015 | 01.01.2016 | geändert | G 2015 245 |
 | § 3 Abs. 1, h. | 12.10.2015 | 01.01.2016 | eingefügt | G 2015 245 |
+| § 4 Abs. 1, d. | 03.05.2021 | 01.09.2021 | aufgehoben | G 2021-037 |
+| § 6 Abs. 1 | 03.05.2021 | 01.09.2021 | geändert | G 2021-037 |
+| § 8 Abs. 2 | 03.05.2021 | 01.09.2021 | aufgehoben | G 2021-037 |
+| § 10 Abs. 1 | 03.05.2021 | 01.09.2021 | geändert | G 2021-037 |
+| § 10 Abs. 1, a. | 03.05.2021 | 01.09.2021 | aufgehoben | G 2021-037 |
+| § 10 Abs. 1, b. | 03.05.2021 | 01.09.2021 | aufgehoben | G 2021-037 |
+| § 10 Abs. 1, c. | 03.05.2021 | 01.09.2021 | aufgehoben | G 2021-037 |
+| § 10 Abs. 1, d. | 03.05.2021 | 01.09.2021 | aufgehoben | G 2021-037 |
+| § 10 Abs. 2 | 03.05.2021 | 01.09.2021 | eingefügt | G 2021-037 |
+| § 12 | 03.05.2021 | 01.09.2021 | Titel geändert | G 2021-037 |
+| § 12 Abs. 2 | 03.05.2021 | 01.09.2021 | geändert | G 2021-037 |
 | § 60 Abs. 5 | 12.10.2015 | 01.01.2016 | geändert | G 2015 245 |
 | § 60 Abs. 5 | 06.12.2017 | 01.01.2019 | geändert | G 2018-027 |
 | § 61 Abs. 3 | 06.12.2017 | 01.01.2019 | geändert | G 2018-027 |
@@ -1348,6 +1361,17 @@ G 2013 65
 | 06.12.2017 | 01.01.2019 | § 84 Abs. 1, d. | geändert | G 2018-024 |
 | 11.02.2020 | 01.01.2021 | § 81 Abs. 1 | geändert | G 2020-013 |
 | 11.02.2020 | 01.01.2021 | § 81 Abs. 3 | geändert | G 2020-013 |
+| 03.05.2021 | 01.09.2021 | § 4 Abs. 1, d. | aufgehoben | G 2021-037 |
+| 03.05.2021 | 01.09.2021 | § 6 Abs. 1 | geändert | G 2021-037 |
+| 03.05.2021 | 01.09.2021 | § 8 Abs. 2 | aufgehoben | G 2021-037 |
+| 03.05.2021 | 01.09.2021 | § 10 Abs. 1 | geändert | G 2021-037 |
+| 03.05.2021 | 01.09.2021 | § 10 Abs. 1, a. | aufgehoben | G 2021-037 |
+| 03.05.2021 | 01.09.2021 | § 10 Abs. 1, b. | aufgehoben | G 2021-037 |
+| 03.05.2021 | 01.09.2021 | § 10 Abs. 1, c. | aufgehoben | G 2021-037 |
+| 03.05.2021 | 01.09.2021 | § 10 Abs. 1, d. | aufgehoben | G 2021-037 |
+| 03.05.2021 | 01.09.2021 | § 10 Abs. 2 | eingefügt | G 2021-037 |
+| 03.05.2021 | 01.09.2021 | § 12 | Titel geändert | G 2021-037 |
+| 03.05.2021 | 01.09.2021 | § 12 Abs. 2 | geändert | G 2021-037 |
 
 [^1]: SRL Nr. 260
 [^2]: SRL Nr. 730
