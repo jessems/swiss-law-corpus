@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "431.118"
 title: "Verordnung über Massnahmen im Kulturbereich zur Bewältigung der Covid-19-Epidemie"
 lang: "de"
-version: "2021-04-09"
-source: "https://www.lexfind.ch/tolv/201872/de"
+version: "2021-09-01"
+source: "https://www.lexfind.ch/tolv/208262/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33314"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung über Massnahmen im
 Kulturbereich zur Bewältigung der
 Covid-19-Epidemie (Covid-19-KulturV)
-Vom 17. November 2020 (Stand 9. April 2021)
+Vom 17. November 2020 (Stand 1. September 2021)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf Artikel 11 des Bundesgesetzes über die gesetzlichen Grundlagen für Verordnungen des Bundesrates zur Bewältigung der Covid 19-Epidemie (Covid-19-Gesetz) vom 25. September 2020 1) sowie Artikel 6 und 20
@@ -40,7 +40,7 @@ Die Fristen für die Einreichung der Gesuche richten sich nach dem Bundesrecht.*
 …*
 § 2bis* Ausfallentschädigungen
 1
-Die Ausfallentschädigung (Art. 4 und 5 Covid-19-Kulturverordnung 3)) beträgt höchstens 500'000 Franken pro Kulturunternehmen oder Kulturschaffende beziehungsweise Kulturschaffenden und Kalenderjahr.
+Die Ausfallentschädigung (Art. 4 und 5 Covid-19-Kulturverordnung 3)) beträgt höchstens 1'000'000 Franken pro Kulturunternehmen oder Kulturschaffende beziehungsweise Kulturschaffenden und Kalenderjahr.*
 § 3
 Rechtsweg
 1
@@ -75,30 +75,35 @@ Beschluss
 02.02.2021
 02.02.2021
 02.02.2021
+28.06.2021
 
 Inkrafttreten
 09.04.2021
 09.04.2021
 09.04.2021
 09.04.2021
+01.09.2021
 
 Element
 § 1 Abs. 2, a)
 § 2 Abs. 1
 § 2 Abs. 2
 § 2bis
+§ 2bis Abs. 1
 
 Änderung
 geändert
 geändert
 aufgehoben
 eingefügt
+geändert
 
 GS Fundstelle
 GS 2021, 7
 GS 2021, 7
 GS 2021, 7
 GS 2021, 7
+GS 2021, 22
 
 3
 
@@ -109,6 +114,7 @@ Element
 § 2 Abs. 1
 § 2 Abs. 2
 § 2bis
+§ 2bis Abs. 1
 
 4
 
@@ -117,21 +123,25 @@ Beschluss
 02.02.2021
 02.02.2021
 02.02.2021
+28.06.2021
 
 Inkrafttreten
 09.04.2021
 09.04.2021
 09.04.2021
 09.04.2021
+01.09.2021
 
 Änderung
 geändert
 geändert
 aufgehoben
 eingefügt
+geändert
 
 GS Fundstelle
 GS 2021, 7
 GS 2021, 7
 GS 2021, 7
 GS 2021, 7
+GS 2021, 22
