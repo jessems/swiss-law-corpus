@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "28a"
 title: "Statistikgesetz"
 lang: "de"
-version: "2009-08-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/28a/versions/2558/show_as_json"
+version: "2021-09-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/28a/versions/3790/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10393"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Statistikgesetz
 
-vom 13.02.2006 (Stand 01.08.2009)
+vom 13.02.2006 (Stand 01.09.2021)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -69,9 +69,9 @@ beschliesst:
 
 <sup>7</sup> Erhebungsstellen im Sinn dieses Gesetzes sind die in der Anordnung für die Datenbeschaffung als verantwortlich bezeichneten Organisationen.
 
-<sup>8</sup> Die Definitionen von Personendaten und besonders schützenswerten Personendaten gemäss dem Gesetz über den Schutz von Personendaten (Datenschutzgesetz) vom 2. Juli 1990[^4] gelten auch für dieses Gesetz.
+<sup>8</sup> Die Definitionen von Personendaten und besonders schützenswerten Personendaten gemäss dem Kantonalen Gesetz über den Schutz von Personendaten (Kantonales Datenschutzgesetz) vom 2. Juli 1990[^4] gelten auch für dieses Gesetz. Sie umfassen in diesem Gesetz auch Angaben über bestimmte oder bestimmbare juristische Personen oder Personengesellschaften des Handelsrechts. \*
 
-<sup>9</sup> Personenbezogene Daten sind anonymisierte Individualdaten, bei welchen Rückschlüsse auf die natürliche oder juristische Person ohne grossen Aufwand möglich sind.
+<sup>9</sup> Personenbezogene Daten sind anonymisierte Individualdaten, bei welchen Rückschlüsse auf die natürliche oder juristische Person oder auf eine Personengesellschaft des Handelsrechts ohne grossen Aufwand möglich sind. \*
 
 ###### § 4 Aufgaben der kantonalen Statistik
 
@@ -195,7 +195,7 @@ beschliesst:
 
 <sup>1</sup> Der Regierungsrat legt bei der Anordnung einer Erhebung fest, in welchem Ausmass die Gemeinden und andere dem Gesetz unterstellte Stellen bei der Durchführung mitwirken müssen.
 
-<sup>2</sup> Er kann dabei die Übernahme von Daten aus Datensammlungen anordnen, sofern die Rechtsgrundlage der Datensammlungen die Verwendung für statistische Zwecke nicht ausdrücklich ausschliesst. Unterliegen diese Daten einer gesetzlich verankerten Geheimhaltungspflicht, dürfen sie nicht weitergegeben werden.
+<sup>2</sup> Er kann dabei die Übernahme von Daten aus Datenbeständen anordnen, sofern deren Rechtsgrundlage die Verwendung für statistische Zwecke nicht ausdrücklich ausschliesst. Unterliegen diese Daten einer gesetzlich verankerten Geheimhaltungspflicht, dürfen sie nicht weitergegeben werden. \*
 
 <sup>3</sup> Für besondere Aufwendungen oder freiwillig erbrachte zusätzliche Leistungen kann der Regierungsrat eine Entschädigung vorsehen.
 
@@ -243,7 +243,7 @@ beschliesst:
 
 <sup>2</sup> Eine Verwendung zu nicht statistischen Zwecken ist zulässig, wenn eine ausdrückliche gesetzliche Grundlage oder die schriftliche Einwilligung der betroffenen Personen vorliegt.
 
-<sup>3</sup> Personendaten im Sinn des Datenschutzgesetzes dürfen unter Vorbehalt von § 10 Absatz 2 und § 23 Absatz 4 niemandem zugänglich gemacht werden.
+<sup>3</sup> Personendaten dürfen unter Vorbehalt von § 10 Absatz 2 und § 23 Absatz 4 niemandem zugänglich gemacht werden. \*
 
 ###### § 23 Erhebung, Bearbeitung und Weitergabe von Daten
 
@@ -296,6 +296,10 @@ K 2006 343 | G 2006 66
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 13.02.2006 | 01.07.2006 | Erstfassung | K 2006 343 \| G 2006 66 |
+| § 3 Abs. 8 | 10.05.2021 | 01.09.2021 | geändert | G 2021-054 |
+| § 3 Abs. 9 | 10.05.2021 | 01.09.2021 | geändert | G 2021-054 |
+| § 16 Abs. 2 | 10.05.2021 | 01.09.2021 | geändert | G 2021-054 |
+| § 22 Abs. 3 | 10.05.2021 | 01.09.2021 | geändert | G 2021-054 |
 | § 23 Abs. 4 | 25.05.2009 | 01.08.2009 | eingefügt | G 2009 253 |
 | § 26 | 11.09.2006 | 01.01.2007 | geändert | G 2006 277 |
 
@@ -306,6 +310,10 @@ K 2006 343 | G 2006 66
 | 13.02.2006 | 01.07.2006 | Erlass | Erstfassung | K 2006 343 \| G 2006 66 |
 | 11.09.2006 | 01.01.2007 | § 26 | geändert | G 2006 277 |
 | 25.05.2009 | 01.08.2009 | § 23 Abs. 4 | eingefügt | G 2009 253 |
+| 10.05.2021 | 01.09.2021 | § 3 Abs. 8 | geändert | G 2021-054 |
+| 10.05.2021 | 01.09.2021 | § 3 Abs. 9 | geändert | G 2021-054 |
+| 10.05.2021 | 01.09.2021 | § 16 Abs. 2 | geändert | G 2021-054 |
+| 10.05.2021 | 01.09.2021 | § 22 Abs. 3 | geändert | G 2021-054 |
 
 [^1]: GR 2006 65
 [^2]: SRL Nr. 29
