@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "416.633.3"
 title: "Loi sur la Haute école pédagogique (HEP-BEJUNE)"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/60052/fr"
+version: "2021-09-01"
+source: "https://www.lexfind.ch/tolv/226107/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11361"
 format: "pdf"
 ---
@@ -18,17 +18,16 @@ Loi
 sur la Haute école pédagogique (HEP-BEJUNE)
 
 Etat au
-er
-1 août 2013
+1er septembre 2021
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu le concordat intercantonal créant une Haute école pédagogique commune
 aux cantons de Berne, du Jura et de Neuchâtel;
 vu l'arrêté approuvant le concordat créant une Haute école pédagogique
 commune aux cantons de Berne, du Jura et de Neuchâtel, du 3 mai 2000;
-vu le décret portant adhésion du canton de Neuchâtel au concordat
-intercantonal créant une Haute école pédagogique commune aux cantons de
-Berne, du Jura et de Neuchâtel1);
+vu le décret portant adhésion du canton de Neuchâtel au concordat intercantonal
+créant une Haute école pédagogique commune aux cantons de Berne, du Jura
+et de Neuchâtel1);
 sur la proposition du Conseil d'Etat, du 3 mai 2000,
 décrète:
 
@@ -59,8 +58,8 @@ Art. 32) 1Les écoles publiques neuchâteloises doivent fournir à la Haute éco
 pédagogique un nombre suffisant de formateurs en établissement.
 2
 
-Le Département de l'éducation et de la famille veille à l'application de cette
-disposition.
+Le Département de la formation, de la digitalisation et des sports veille à
+l'application de cette disposition.
 Dispositions
 transitoires
 
@@ -70,22 +69,17 @@ dispositions de l'ancien droit.
 
 Abrogation
 
-Art. 5 La présente loi abroge la loi sur la formation du personnel enseignant,
-du 18 décembre 19853), à l'exception de l'article 25, alinéas 1 et 2.
-o
-
-FO 2000 N 49
-1)
-RSN 416.633.2
-2)
-La désignation du département a été adaptée en application de l'article 2 de la L portant
-modification de la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale, du
-er
-25 juin 2013 (FO 2013 N° 27), avec effet au 1 août 2013.
+FO 2000 No 49
+1) RSN 416.633.2
+2) La désignation du département a été adaptée en application de l'article 40a de la L portant
+modification de la L sur l'organisation du Conseil d'État et de l'administration cantonale, du 29
+juin 2021 (FO 2021 N° 27), avec effet au 1er septembre 2021.
 
 1
 
 416.633.3
+Art. 5 La présente loi abroge la loi sur la formation du personnel enseignant,
+du 18 décembre 19853), à l'exception de l'article 25, alinéas 1 et 2.
 Référendum
 
 Art. 6 La présente loi est soumise au référendum facultatif.
@@ -100,9 +94,9 @@ de la présente loi.
 Il fixe la date de son entrée en vigueur.
 
 Loi promulguée par le Conseil d'Etat, le 31 août 2000.
-L'entrée en vigueur est fixée au jour de la publication dans le Recueil officiel
-des lois fédérales du concordat intercantonal créant une Haute école
-pédagogique commune aux cantons de Berne, du Jura et de Neuchâtel (HEPBEJUNE).
+L'entrée en vigueur est fixée au jour de la publication dans le Recueil officiel des
+lois fédérales du concordat intercantonal créant une Haute école pédagogique
+commune aux cantons de Berne, du Jura et de Neuchâtel (HEP-BEJUNE).
 
 3)
 
