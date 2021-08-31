@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Ordonnance 3 du 19 juin 2020 sur les mesures destinées à lutter contre le coronavirus (COVID-19) (Ordonnance 3 COVID-19)"
 lang: "fr"
-version: "2021-08-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210830/fr/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210830-fr-xml-1.xml"
+version: "2021-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210901/fr/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210901-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance 3<br>sur les mesures destinées à lutter contre le coronavirus<br>(C
 
 (Ordonnance 3 COVID-19)
 
-du 19 juin 2020 (Etat le 30 août 2021)
+du 19 juin 2020 (Etat le 1<sup>er</sup> septembre 2021)
 
 Le Conseil fédéral suisse,
 
@@ -214,7 +214,7 @@ La Confédération peut distribuer contre paiement sur le marché, par elle-mêm
 
 ###### Art. 21 Exceptions à l’autorisation de mise sur le marché de médicaments
 
-<sup>1</sup> En attendant la décision de Swissmedic, les médicaments fabriqués avec les substances actives énumérées à l’annexe 5 et destinés à tratier les patients atteints du COVID-19 peuvent être mis sur le marché sans autorisation si une demande d’autorisation correspondante a été déposée. Dans le cadre de l’examen des demandes d’autorisation, Swissmedic peut autoriser des divergences par rapport aux prescriptions de la législation sur les produits thérapeutiques, si une analyse bénéfice-risque a été effectuée pour ces médicaments.
+<sup>1</sup> En attendant la décision de Swissmedic, les médicaments fabriqués avec les substances actives énumérées à l’annexe 5 et destinés à traiter les patients atteints du COVID-19 peuvent être mis sur le marché sans autorisation si une demande d’autorisation correspondante a été déposée. Dans le cadre de l’examen des demandes d’autorisation, Swissmedic peut autoriser des divergences par rapport aux prescriptions de la législation sur les produits thérapeutiques, si une analyse bénéfice-risque a été effectuée pour ces médicaments.
 
 <sup>2</sup> Des modifications de l’autorisation d’un médicament autorisé en Suisse contenant une substance active énumérée à l’annexe 4, ch. 1, qui doivent permettre d’utiliser le médicament pour traiter en Suisse des patients atteints du COVID-19, peuvent être mises en œuvre immédiatement après le dépôt d’une demande correspondante jusqu’à la décision de Swissmedic. Swissmedic peut autoriser des divergences par rapport aux prescriptions de la législation sur les produits thérapeutiques, si une analyse bénéfice-risque a été effectuée pour les modifications de l’autorisation des médicaments contenant une substance active énumérée à l’annexe 4, ch. 1.[^31]
 
@@ -1354,5 +1354,5 @@ Selon l’état actuel de la science, seules certaines catégories d’adultes s
 [^107]: En vigueur jusqu’au 30 sept. 2021 (RO 2021 145, 507).
 [^108]: RS 818.101.26
 [^109]: RO 2021 297
-[^110]: En vigueur jusqu'au 30 sept. 2021 (RO 2021 507).
+[^110]: En vigueur jusqu’au 30 sept. 2021 (RO 2021 507).
 [^111]: RS 818.101.26
