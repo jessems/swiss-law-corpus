@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "253.100"
 title: "Übertretungsstrafgesetz"
 lang: "de"
-version: "2020-07-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/253.100/versions/4908/show_as_json"
+version: "2021-09-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/253.100/versions/5887/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3409"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ format: "lexwork"
 
 (ÜStG)
 
-Vom 13. Februar 2019 (Stand 1. Juli 2020)
+Vom 13. Februar 2019 (Stand 1. September 2021)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -76,9 +76,23 @@ beschliesst:
 
 ###### § 9 Betteln
 
-<sup>1</sup> Mit Busse wird bestraft, wer andere Personen zum Betteln schickt oder als Mitglied einer Bande bettelt.
+<sup>1</sup> Mit Busse wird bestraft, wer: \*
 
-<sup>2</sup> Die durch Betteln erlangten Vermögenswerte können sichergestellt und eingezogen werden.
+- a) \* in organisierter Art und Weise bettelt;
+- b) \* andere Personen zum Betteln schickt;
+- c) \* beim Betteln täuschende oder unlautere Methoden anwendet.
+
+<sup>2</sup> Mit Busse wird bestraft, wer im öffentlichen Raum oder an allgemein zugänglichen Orten bettelt und dabei die öffentliche Sicherheit, Ruhe und Ordnung stört, namentlich wer: \*
+
+- a) \* in aufdringlicher oder aggressiver Art und Weise bettelt;
+- b) \* innerhalb von fünf Metern um Ein- und Ausgänge von Bahnhöfen sowie innerhalb von fünf Metern um Haltestellen des öffentlichen Verkehrs und Schiffsanlegestellen bettelt;
+- c) \* innerhalb von fünf Metern um Geld-, Zahlungs- und Fahrkartenautomaten oder Parkuhren bettelt;
+- d) \* innerhalb von fünf Metern um Ein- und Ausgänge von Ladengeschäften, Banken, Poststellen, Museen, Theatern, Kinos, Wohn- und Bürogebäuden oder öffentlichen Gebäuden und Einrichtungen bettelt;
+- e) \* innerhalb von fünf Metern um Ein- und Ausgänge von Hotels, Restaurants sowie auf oder innerhalb von fünf Metern um deren Boulevardbereiche bettelt;
+- f) \* auf Märkten sowie innerhalb von fünf Metern um Verkaufsstände oder Buvetten bettelt;
+- g) \* in öffentlichen Parks[^3], Gärten, Friedhöfen, Spielplätzen, Schulanlagen, Unterführungen sowie innerhalb von fünf Metern um deren Ein- und Ausgänge bettelt.
+
+<sup>3</sup> Die durch strafbares Betteln nach Abs. 1 erlangten Vermögenswerte können sichergestellt und eingezogen werden. \*
 
 ###### § 10 Strassen- und Salonprostitution
 
@@ -248,7 +262,7 @@ beschliesst:
 
 *Schlussbestimmung*
 
-Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum und der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^3]. Auf den gleichen Zeitpunkt wird das Übertretungsstrafgesetz vom 15. Juni 1978 aufgehoben.
+Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum und der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^4]. Auf den gleichen Zeitpunkt wird das Übertretungsstrafgesetz vom 15. Juni 1978 aufgehoben.
 
 KB 16.02.2019
 
@@ -257,13 +271,40 @@ KB 16.02.2019
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 13.02.2019 | 01.07.2020 | Erlass | Erstfassung | KB 16.02.2019 |
+| 23.06.2021 | 01.09.2021 | § 9 Abs. 1 | geändert | KB 26.06.2021 |
+| 23.06.2021 | 01.09.2021 | § 9 Abs. 1, lit. a) | eingefügt | KB 26.06.2021 |
+| 23.06.2021 | 01.09.2021 | § 9 Abs. 1, lit. b) | eingefügt | KB 26.06.2021 |
+| 23.06.2021 | 01.09.2021 | § 9 Abs. 1, lit. c) | eingefügt | KB 26.06.2021 |
+| 23.06.2021 | 01.09.2021 | § 9 Abs. 2 | geändert | KB 26.06.2021 |
+| 23.06.2021 | 01.09.2021 | § 9 Abs. 2, lit. a) | eingefügt | KB 26.06.2021 |
+| 23.06.2021 | 01.09.2021 | § 9 Abs. 2, lit. b) | eingefügt | KB 26.06.2021 |
+| 23.06.2021 | 01.09.2021 | § 9 Abs. 2, lit. c) | eingefügt | KB 26.06.2021 |
+| 23.06.2021 | 01.09.2021 | § 9 Abs. 2, lit. d) | eingefügt | KB 26.06.2021 |
+| 23.06.2021 | 01.09.2021 | § 9 Abs. 2, lit. e) | eingefügt | KB 26.06.2021 |
+| 23.06.2021 | 01.09.2021 | § 9 Abs. 2, lit. f) | eingefügt | KB 26.06.2021 |
+| 23.06.2021 | 01.09.2021 | § 9 Abs. 2, lit. g) | eingefügt | KB 26.06.2021 |
+| 23.06.2021 | 01.09.2021 | § 9 Abs. 3 | eingefügt | KB 26.06.2021 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 13.02.2019 | 01.07.2020 | Erstfassung | KB 16.02.2019 |
+| § 9 Abs. 1 | 23.06.2021 | 01.09.2021 | geändert | KB 26.06.2021 |
+| § 9 Abs. 1, lit. a) | 23.06.2021 | 01.09.2021 | eingefügt | KB 26.06.2021 |
+| § 9 Abs. 1, lit. b) | 23.06.2021 | 01.09.2021 | eingefügt | KB 26.06.2021 |
+| § 9 Abs. 1, lit. c) | 23.06.2021 | 01.09.2021 | eingefügt | KB 26.06.2021 |
+| § 9 Abs. 2 | 23.06.2021 | 01.09.2021 | geändert | KB 26.06.2021 |
+| § 9 Abs. 2, lit. a) | 23.06.2021 | 01.09.2021 | eingefügt | KB 26.06.2021 |
+| § 9 Abs. 2, lit. b) | 23.06.2021 | 01.09.2021 | eingefügt | KB 26.06.2021 |
+| § 9 Abs. 2, lit. c) | 23.06.2021 | 01.09.2021 | eingefügt | KB 26.06.2021 |
+| § 9 Abs. 2, lit. d) | 23.06.2021 | 01.09.2021 | eingefügt | KB 26.06.2021 |
+| § 9 Abs. 2, lit. e) | 23.06.2021 | 01.09.2021 | eingefügt | KB 26.06.2021 |
+| § 9 Abs. 2, lit. f) | 23.06.2021 | 01.09.2021 | eingefügt | KB 26.06.2021 |
+| § 9 Abs. 2, lit. g) | 23.06.2021 | 01.09.2021 | eingefügt | KB 26.06.2021 |
+| § 9 Abs. 3 | 23.06.2021 | 01.09.2021 | eingefügt | KB 26.06.2021 |
 
 [^1]: Angenommen in der Volksabstimmung vom 24. 11. 2019 mit 21'193 Ja-Stimmen gegen 16'581 Nein-Stimmen.
 [^2]: SR 311.0
-[^3]: In Kraft seit 1. 7. 2020.
+[^3]: Das Wort «Parks» wurde gemäss Urteil des Bundesgerichts vom 13. März 2023 (1C_537/2021) gestrichen.
+[^4]: In Kraft seit 1. 7. 2020.
