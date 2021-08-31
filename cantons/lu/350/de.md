@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "350"
 title: "Gesetz über die Luzerner Polizei"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/54505/de"
+version: "2021-09-01"
+source: "https://www.lexfind.ch/tolv/213969/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10238"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 350
 Gesetz
 über die Luzerner Polizei
 (PolG)
-vom 27. Januar 1998 (Stand 1. Januar 2020)
+vom 27. Januar 1998 (Stand 1. September 2021)
 
 Der Grosse Rat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 20. Juni 1997 1, *
@@ -103,8 +103,9 @@ schützenswerten übergeordneten Interessen entgegenstehen.
 Grundsätze der Datenbearbeitung *
 Die Luzerner Polizei kann zur recht- und zweckmässigen Erfüllung ihrer Aufgaben *
 a. * Personendaten bearbeiten,
-b. * geeignete Datenbearbeitungssysteme sowie Datensammlungen führen,
-c. * besonders schützenswerte Personendaten bearbeiten, soweit dies zur Erfüllung ihrer Aufgaben unentbehrlich ist.
+b. * geeignete Datenbearbeitungssysteme führen,
+c. * besonders schützenswerte Personendaten bearbeiten, soweit dies zur Erfüllung ihrer Aufgaben unentbehrlich ist,
+d. * Profilings vornehmen, insbesondere für kriminalpolizeiliche Zwecke.
 1
 
 3
@@ -132,8 +133,9 @@ Sie kann zur recht- und zweckmässigen Erfüllung ihrer Aufgaben auch nicht veri
 sich die Daten als unrichtig heraus, sind sie zu vernichten oder als unrichtig zu kennzeichnen. *
 3
 
-Soweit dieses Gesetz nichts anderes regelt, gelten die Bestimmungen des Gesetzes über
-den Schutz von Personendaten (Datenschutzgesetz) vom 2. Juli 1990 9. *
+Soweit dieses Gesetz nichts anderes regelt, gelten die Bestimmungen des Kantonalen
+Gesetzes über den Schutz von Personendaten (Kantonales Datenschutzgesetz) vom 2.
+Juli 19909. *
 4
 
 Für die Überwachung von öffentlich zugänglichen Orten durch Bildübermittlungs- und
@@ -142,7 +144,8 @@ Bildaufzeichnungsgeräte gelten die Bestimmungen des Gesetzes über die Videoüb
 § 4bis *
 
 Datenbekanntgabe
-Die Luzerner Polizei kann anderen Behörden und Dritten Personendaten unter den Voraussetzungen des Datenschutzgesetzes11 bekannt geben.
+Die Luzerner Polizei kann anderen Behörden und Dritten Personendaten unter den
+Voraussetzungen des Kantonalen Datenschutzgesetzes bekannt geben. *
 1
 
 2
@@ -154,7 +157,7 @@ ihrer Verpflichtungen zur Leistung von Amts- und Rechtshilfe sowie unter der Vor
 Die Datenbekanntgabe im Abrufverfahren mittels Drittsystems ist den kantonalen Migrations-, Strafverfolgungs- und Strassenverkehrsbehörden erlaubt, sofern
 a.
 das Drittsystem die Regeln des Datenschutzgesetzes und des Informatikgesetzes
-vom 7. März 200512 gewährleistet und
+vom 7. März 200511 gewährleistet und
 b.
 die Datenbekanntgabe protokolliert wird.
 
@@ -169,8 +172,8 @@ Personendaten sind zu vernichten, wenn feststeht, dass sie nicht mehr benötigt 
 Aufzeichnungen von Telefongesprächen mit der Einsatzleitzentrale der Luzerner Polizei sind spätestens nach einem Jahr zu vernichten, soweit sie nicht für ein Straf-, Ziviloder Verwaltungsverfahren beigezogen wurden.
 3
 
-Für Personendaten aus Vorermittlungen gelten folgende Vernichtungsfristen, soweit die
-Daten nicht für ein Straf-, Zivil- oder Verwaltungsverfahren beigezogen wurden:
+Für Personendaten aus Vorermittlungen gelten folgende Vernichtungsfristen, soweit
+die Daten nicht für ein Straf-, Zivil- oder Verwaltungsverfahren beigezogen wurden:
 a.
 Bild- und Tonaufzeichnungen
 spätestens nach 100 Tagen
@@ -184,23 +187,20 @@ spätestens nach 5 Jahren
 9
 10
 11
-12
 
-SRL Nr. 38
+SRL Nr. 38. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 SRL Nr. 39
-SRL Nr. 38
 SRL Nr. 26
 
 4
 
 Nr. 350
 
-§ 4quater *
-
-ViCLAS-Konkordat
-Das Zwangsmassnahmengericht ist zuständig für die Verlängerung der Löschungsfrist
-gemäss Artikel 13 Absatz 1 der Interkantonalen Vereinbarung über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten (ViCLAS-Konkordat) vom 2. April 200913.
+§ 4quater * ViCLAS-Konkordat
 1
+
+Das Zwangsmassnahmengericht ist zuständig für die Verlängerung der Löschungsfrist
+gemäss Artikel 13 Absatz 1 der Interkantonalen Vereinbarung über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten (ViCLAS-Konkordat) vom 2. April 200912.
 
 § 4a *
 
@@ -262,7 +262,7 @@ Die Luzerner Polizei erfüllt ihre Aufgaben unter Beachtung der Gesetzmässigkei
 der Verhältnismässigkeit.
 1
 
-13
+12
 
 SRL Nr. 354
 
@@ -284,8 +284,9 @@ Person verantwortlich ist, welches zu einer Störung oder Gefährdung führt.
 
 2
 
-Geht eine Störung oder Gefährdung der öffentlichen Sicherheit und Ordnung unmittelbar von einem Tier oder einer Sache aus, richtet sich das polizeiliche Handeln gegen diejenige Person, die als Eigentümerin oder Eigentümer oder aus einem anderen Grund die
-tatsächliche Verfügungsgewalt über das Tier oder die Sache ausübt.
+Geht eine Störung oder Gefährdung der öffentlichen Sicherheit und Ordnung unmittelbar von einem Tier oder einer Sache aus, richtet sich das polizeiliche Handeln gegen
+diejenige Person, die als Eigentümerin oder Eigentümer oder aus einem anderen Grund
+die tatsächliche Verfügungsgewalt über das Tier oder die Sache ausübt.
 3
 
 Vorbehalten bleiben anderslautende gesetzliche Bestimmungen.
@@ -348,11 +349,13 @@ ihre Identität an Ort nicht sicher oder nur mit erheblichen Schwierigkeiten fes
 oder wenn sie diese Personen verdächtigt, unrichtige Angaben zu machen.
 
 § 10
-1
-2
 
 Befragung, Vorladung und Vorführung
 Die Luzerner Polizei kann Personen im Rahmen ihrer polizeilichen Aufgaben befragen.
+1
+
+2
+
 Sie kann Personen für Befragungen vorladen.
 
 3
@@ -364,7 +367,7 @@ sie schriftlich auf die Möglichkeit der Vorführung hingewiesen, kann die Luzer
 
 Vermisstensuche
 Das Polizeikommando kann die Überwachung des Fernmeldeverkehrs anordnen, um
-eine vermisste Person zu finden (Art. 35 und 37 Bundesgesetz betreffend die Überwachung des Post- und Fernmeldeverkehrs vom 18. März 201614; bis zu dessen Inkrafttreten Art. 3 in der Fassung vom 16. Juli 2012). *
+eine vermisste Person zu finden (Art. 35 und 37 Bundesgesetz betreffend die Überwachung des Post- und Fernmeldeverkehrs vom 18. März 201613; bis zu dessen Inkrafttreten Art. 3 in der Fassung vom 16. Juli 2012). *
 1
 
 2
@@ -391,7 +394,7 @@ sie vermisst wird.
 Die Ausschreibung wird widerrufen, sobald der Grund entfällt.
 1
 
-14
+13
 
 BBl 2016 1991 und SR 780.1
 
@@ -449,10 +452,10 @@ darauf ansprechen und auf allfällige Straffolgen hinweisen.
 
 Zu diesem Zweck kann sie die Gefährderinnen und Gefährder unter Androhung der
 Straffolgen von Artikel 292 des Schweizerischen Strafgesetzbuches vom 21. Dezember
-193715 vorladen.
+193714 vorladen.
 3
 
-15
+14
 
 Die Polizei kann Gefährderinnen und Gefährder auch schriftlich ansprechen.
 SR 311.0
@@ -461,13 +464,11 @@ SR 311.0
 
 Nr. 350
 
-§ 13b *
-
-Gefährdungsmeldung
-Die Luzerner Polizei kann Personendaten von Gefährderinnen und Gefährdern, insbesondere solche über die Beendigung von administrativen und strafrechtlichen Massnahmen und Sanktionen, gefährdeten Personen, Behörden und Dritten bekannt geben, wenn
-dies zur Abwehr einer unmittelbar drohenden Gefahr erforderlich ist.
+§ 13b * Gefährdungsmeldung
 1
 
+Die Luzerner Polizei kann Personendaten von Gefährderinnen und Gefährdern, insbesondere solche über die Beendigung von administrativen und strafrechtlichen Massnahmen und Sanktionen, gefährdeten Personen, Behörden und Dritten bekannt geben, wenn
+dies zur Abwehr einer unmittelbar drohenden Gefahr erforderlich ist.
 2
 
 Bei der Meldung hat die Luzerner Polizei die Persönlichkeitsrechte der Gefährderin oder des Gefährders soweit möglich zu wahren.
@@ -539,9 +540,9 @@ Die Massnahme wird wenn möglich in Gegenwart der Person vorgenommen, welche
 die Sachherrschaft ausübt. Ist diese Person abwesend, soll eine Vertreterin oder ein Vertreter oder eine Zeugin oder ein Zeuge beigezogen werden.
 1
 
-§ 15bis *
+§ 15bis * Durchsuchung von Grundstücken und Räumen
+1
 
-Durchsuchung von Grundstücken und Räumen
 Die Luzerner Polizei kann private Grundstücke betreten und Räume durchsuchen,
 wenn die Umstände ein sofortiges Handeln nötig machen, um
 a.
@@ -552,29 +553,26 @@ c.
 eine Person in Gewahrsam zu nehmen, sofern hinreichende Anzeichen dafür bestehen, dass sie sich in den zu durchsuchenden Räumen befindet,
 d.
 Waffen gestützt auf das Bundesgesetz über Waffen, Waffenzubehör und Munition
-vom 20. Juni 199716 zu beschlagnahmen.
+vom 20. Juni 199715 zu beschlagnahmen.
 2
 Anwesende Inhaberinnen und Inhaber der zu betretenden Grundstücke und der zu
 durchsuchenden Räume haben der Durchsuchung beizuwohnen. Sind sie abwesend, so
 ist nach Möglichkeit ein volljähriges Familienmitglied, eine Vertretung der kommunalen
 Behörden oder eine andere geeignete Person beizuziehen.
-1
-
 3
 
 Die Luzerner Polizei gibt der an der Sache berechtigten Person oder deren Vertretung
 den Grund der Durchsuchung unverzüglich bekannt, soweit dadurch der Zweck der
 Massnahme nicht vereitelt wird.
 
-§ 15ter *
+§ 15ter * Vorermittlungen
+1
 
-Vorermittlungen
 Die Luzerner Polizei kann aufgrund von Hinweisen oder eigenen Wahrnehmungen im
 Vorfeld eines Strafverfahrens Vorermittlungen durchführen, um eine drohende Gefahr
 für die öffentliche Sicherheit abzuwehren oder um festzustellen, ob Straftaten zu verhindern oder aufzuklären sind.
-1
 
-16
+15
 
 SR 514.54
 
@@ -595,7 +593,7 @@ Die Kommandantin oder der Kommandant der Luzerner Polizei kann im Vorfeld von
 Strafverfahren eine verdeckte Ermittlung anordnen, wenn
 a.
 hinreichende Anzeichen bestehen, dass es zu einer in Artikel 286 Absatz 2 der
-Schweizerischen Strafprozessordnung (StPO)17 genannten Straftat kommen könnte,
+Schweizerischen Strafprozessordnung (StPO)16 genannten Straftat kommen könnte,
 b.
 die Schwere der Straftat die verdeckte Ermittlung rechtfertigt und
 c.
@@ -611,17 +609,14 @@ Die Artikel 151 und 286–298 StPO gelten sinngemäss.
 5
 
 Sobald sich im Rahmen einer verdeckten Ermittlung ein konkreter Tatverdacht gegen
-eine bestimmte Person ergibt, ist ein polizeiliches Ermittlungsverfahren nach Artikel 306
-StPO einzuleiten und, falls die Voraussetzungen nach Artikel 307 Absatz 1 StPO erfüllt
-sind, die Staatsanwaltschaft zu informieren.
+eine bestimmte Person ergibt, ist ein polizeiliches Ermittlungsverfahren nach Artikel 306 StPO einzuleiten und, falls die Voraussetzungen nach Artikel 307 Absatz 1
+StPO erfüllt sind, die Staatsanwaltschaft zu informieren.
 
-§ 15b *
-
-Verdeckte Fahndung im Vorfeld von Strafverfahren
-Verdeckte Fahndung liegt vor, wenn Angehörige der Polizei im Rahmen kurzer Einsätze in einer Art und Weise, dass ihre wahre Identität und Funktion nicht erkennbar ist, die
-Vorbereitung von Verbrechen oder Vergehen zu erkennen oder solche Straftaten zu verhindern versuchen und dabei insbesondere Scheingeschäfte abschliessen oder den Willen zum Abschluss vortäuschen.
+§ 15b * Verdeckte Fahndung im Vorfeld von Strafverfahren
 1
 
+Verdeckte Fahndung liegt vor, wenn Angehörige der Polizei im Rahmen kurzer Einsätze in einer Art und Weise, dass ihre wahre Identität und Funktion nicht erkennbar ist, die
+Vorbereitung von Verbrechen oder Vergehen zu erkennen oder solche Straftaten zu verhindern versuchen und dabei insbesondere Scheingeschäfte abschliessen oder den Willen zum Abschluss vortäuschen.
 2
 
 Die Luzerner Polizei kann im Vorfeld von Strafverfahren eine verdeckte Fahndung anordnen, wenn
@@ -633,7 +628,7 @@ andere Massnahmen erfolglos geblieben sind oder die Ermittlungen sonst aussichts
 3
 Verdeckte Fahnderinnen und Fahnder werden nicht mit einer Legende im Sinn von
 § 15a Absatz 1 ausgestattet. Ihre wahre Identität und Funktion wird in den Verfahrensakten und bei Einvernahmen offengelegt.
-17
+16
 
 SR 312.0
 
@@ -651,13 +646,12 @@ Die Beendigung des Einsatzes erfolgt nach den Bestimmungen von Artikel 297 Absä
 6
 
 Sobald sich im Rahmen einer verdeckten Fahndung ein konkreter Tatverdacht gegen
-eine bestimmte Person ergibt, ist ein polizeiliches Ermittlungsverfahren nach Artikel 306
-StPO einzuleiten und, falls die Voraussetzungen nach Artikel 307 Absatz 1 StPO erfüllt
-sind, die Staatsanwaltschaft zu informieren.
+eine bestimmte Person ergibt, ist ein polizeiliches Ermittlungsverfahren nach Artikel
+306 StPO einzuleiten und, falls die Voraussetzungen nach Artikel 307 Absatz 1 StPO erfüllt sind, die Staatsanwaltschaft zu informieren.
 7
 
 Hat eine verdeckte Fahndung einen Monat gedauert, so bedarf ihre Fortsetzung der Genehmigung durch das Zwangsmassnahmengericht oder sie ist in ein ordentliches Strafverfahren überzuführen. Für die Genehmigung durch das Zwangsmassnahmengericht
-gilt Artikel 289 StPO18 sinngemäss. *
+gilt Artikel 289 StPO17 sinngemäss. *
 8
 
 Für die Mitteilung der verdeckten Fahndung gilt Artikel 298 Absätze 1 und 3 StPO
@@ -673,7 +667,7 @@ könnte, oder wenn dies für die Gewährleistung der öffentlichen Sicherheit er
 b.
 die Ermittlungen oder die Massnahmen zur Gewährleistung der öffentlichen Sicherheit sonst aussichtslos wären oder unverhältnismässig erschwert würden.
 2
-Hat eine Observation einen Monat gedauert, so bedarf ihre Fortsetzung der Genehmigung durch das Zwangsmassnahmengericht oder sie ist in ein ordentliches Strafverfahren überzuführen. Für die Genehmigung durch das Zwangsmassnahmengericht gilt Artikel 289 StPO19 sinngemäss.
+Hat eine Observation einen Monat gedauert, so bedarf ihre Fortsetzung der Genehmigung durch das Zwangsmassnahmengericht oder sie ist in ein ordentliches Strafverfahren überzuführen. Für die Genehmigung durch das Zwangsmassnahmengericht gilt Artikel 289 StPO18 sinngemäss.
 1
 
 3
@@ -681,8 +675,8 @@ Hat eine Observation einen Monat gedauert, so bedarf ihre Fortsetzung der Genehm
 Für die Mitteilung der Observation und den Rechtsschutz gelten die Artikel 283 und
 298 Absatz 3 StPO sinngemäss.
 
+17
 18
-19
 
 SR 312.0
 SR 312.0
@@ -691,16 +685,16 @@ SR 312.0
 
 Nr. 350
 
-§ 15d *
+§ 15d * Überwachung mit technischen Hilfsmitteln im Internet
+1
 
-Überwachung mit technischen Hilfsmitteln im Internet
 Die Kommandantin oder der Kommandant kann im Vorfeld von Strafverfahren die
 Überwachung mit technischen Hilfsmitteln von Internet-Kommunikationsplattformen
 anordnen, die nur einem beschränkten Benutzerkreis zugänglich sind, wenn
 a.
 hinreichende Anzeichen bestehen, dass es zu einer schweren Straftat gegen Leib
-und Leben, das Vermögen oder die sexuelle Integrität kommen könnte, namentlich
-zu Amokläufen, Hooliganismus, schwerer Gewaltausübung an Personen, gewerbsmässigem Betrug oder schweren Sexualstraftaten,
+und Leben, das Vermögen oder die sexuelle Integrität kommen könnte, namentlich zu Amokläufen, Hooliganismus, schwerer Gewaltausübung an Personen,
+gewerbsmässigem Betrug oder schweren Sexualstraftaten,
 b.
 die Schwere der Straftat die Überwachung rechtfertigt und
 c.
@@ -708,9 +702,7 @@ andere Massnahmen zur Erkennung der Vorbereitung oder zur Verhinderung von
 solchen Straftaten erfolglos geblieben sind oder die Ermittlungen sonst aussichtslos wären oder unverhältnismässig erschwert würden.
 2
 Die Überwachung mit technischen Hilfsmitteln im Internet bedarf der vorgängigen Genehmigung durch das Zwangsmassnahmengericht. Für die Genehmigung durch das
-Zwangsmassnahmengericht gilt Artikel 274 StPO20 sinngemäss.
-1
-
+Zwangsmassnahmengericht gilt Artikel 274 StPO19 sinngemäss.
 3
 
 Für das Verfahren, die Mitteilung der Überwachung und den Rechtsschutz gelten die
@@ -738,15 +730,15 @@ Die Person darf nicht länger als unbedingt notwendig in polizeilichem Gewahrsam
 Das Zwangsmassnahmengericht überprüft auf Gesuch der betroffenen Person die
 Rechtmässigkeit des Gewahrsams. Dem Begehren kommt keine aufschiebende Wirkung
 zu. Das Verfahren richtet sich nach dem Gesetz über die Verwaltungsrechtspflege vom
-3. Juli 197221. *
+3. Juli 197220. *
 5
 
 Für den Polizeigewahrsam nach Artikel 8 des Konkordats über Massnahmen gegen
-Gewalt anlässlich von Sportveranstaltungen vom 15. November 2007/2. Februar 201222
+Gewalt anlässlich von Sportveranstaltungen vom 15. November 2007/2. Februar 201221
 gilt Absatz 4 sinngemäss. *
+19
 20
 21
-22
 
 SR 312.0
 SRL Nr. 40
@@ -807,15 +799,15 @@ Monat.
 
 In besonderen Fällen, namentlich wenn eine Person wiederholt von einem Ort weggewiesen oder ferngehalten werden musste, kann die Luzerner Polizei das Verbot unter
 Androhung der Straffolgen von Artikel 292 des Schweizerischen Strafgesetzbuches vom
-21. Dezember 193723 verfügen.
+21. Dezember 193722 verfügen.
 4
 
 Entscheide im Sinn der Absätze 2 und 3 können beim Zwangsmassnahmengericht
 angefochten werden. Das Verfahren richtet sich unter Vorbehalt dieser Bestimmungen
-nach dem Gesetz über die Verwaltungsrechtspflege vom 3. Juli 197224. Der Einreichung
+nach dem Gesetz über die Verwaltungsrechtspflege vom 3. Juli 197223. Der Einreichung
 eines Rechtsmittels kommt keine aufschiebende Wirkung zu. *
+22
 23
-24
 
 SR 311.0
 SRL Nr. 40
@@ -827,8 +819,9 @@ Nr. 350
 5
 
 Für das Rayonverbot und die Meldeauflage nach den Artikeln 5 und 6 des Konkordats
-über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen 25 sowie für die
-Ausreisebeschränkung nach Artikel 24c des Bundesgesetzes über Massnahmen zur Wahrung der inneren Sicherheit vom 21. März 199726 gilt Absatz 4 sinngemäss. *
+über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen 24 sowie für die
+Ausreisebeschränkung nach Artikel 24c des Bundesgesetzes über Massnahmen zur
+Wahrung der inneren Sicherheit vom 21. März 199725 gilt Absatz 4 sinngemäss. *
 
 § 20
 
@@ -865,21 +858,23 @@ darstellen und der Festnahme oder dem Freiheitsentzug zu entfliehen versuchen,
 d.
 zur Befreiung von Geiseln,
 e.
-zur Verhinderung eines unmittelbar drohenden schweren Verbrechens oder schweren Vergehens an Einrichtungen, die für die Allgemeinheit wegen ihres Schadenpotentials eine besondere Gefahr darstellen.
+zur Verhinderung eines unmittelbar drohenden schweren Verbrechens oder
+schweren Vergehens an Einrichtungen, die für die Allgemeinheit wegen ihres
+Schadenpotentials eine besondere Gefahr darstellen.
 3
-Dem Einsatz der Schusswaffe hat eine deutliche Warnung voranzugehen, wenn dies die
-Umstände zulassen.
+Dem Einsatz der Schusswaffe hat eine deutliche Warnung voranzugehen, wenn dies
+die Umstände zulassen.
 
 3 Gemeindepolizeiliche Aufgaben
 § 22 *
 
+24
 25
-26
+
+…
 
 SRL Nr. 353
 SR 120
-
-…
 
 Nr. 350
 
@@ -1044,7 +1039,7 @@ fahrlässiger Begehung, mit Busse bestraft. *
 § 32
 
 Grundsätze *
-Die Luzerner Polizei erhebt Gebühren gemäss den Bestimmungen des Gebührengesetzes vom 14. September 199327.
+Die Luzerner Polizei erhebt Gebühren gemäss den Bestimmungen des Gebührengesetzes vom 14. September 199326.
 1
 
 2
@@ -1064,7 +1059,7 @@ Kostenersatz bei Veranstaltungen
 Bei Veranstaltungen mit kommerziellem Zweck stellt die Luzerner Polizei dem Veranstalter die Kosten des Polizeieinsatzes in Rechnung.
 1
 
-27
+26
 
 SRL Nr. 680
 
@@ -1079,17 +1074,16 @@ im Einvernehmen mit dem Justiz- und Sicherheitsdepartement je nach Anteil des id
 von § 32b auf die Rechnungstellung verzichtet.
 3
 
-Der Regierungsrat bestimmt in der Verordnung die Anzahl Einsatzstunden, die im Rahmen der polizeilichen Grundversorgung unentgeltlich erbracht werden.
+Der Regierungsrat bestimmt in der Verordnung die Anzahl Einsatzstunden, die im
+Rahmen der polizeilichen Grundversorgung unentgeltlich erbracht werden.
 
-§ 32b *
+§ 32b * Kostenersatz bei Veranstaltungen mit Gewaltausübung
+1
 
-Kostenersatz bei Veranstaltungen mit Gewaltausübung
 Bei Veranstaltungen, bei denen Gewalt an Personen oder Sachen verübt wurde, können
 dem Veranstalter und den an der Gewaltausübung beteiligten Personen zusätzlich zum
 Kostenersatz nach § 32a die Kosten des Polizeieinsatzes ab Beginn der Gewaltausübung
 in Rechnung gestellt werden.
-1
-
 2
 
 Die Kosten des Polizeieinsatzes ab Beginn der Gewaltausübung werden zu höchstens
@@ -1104,7 +1098,8 @@ Der Veranstalter wird nur kostenpflichtig, wenn er nicht über die erforderliche
 4a
 
 Der Kostenanteil, der von den an der Gewaltausübung beteiligten Personen zu tragen
-ist, wird unter Berücksichtigung des individuellen Tatbeitrags und der individuellen Verursachung des Polizeieinsatzes auf die einzelnen Personen aufgeteilt. Einer einzelnen
+ist, wird unter Berücksichtigung des individuellen Tatbeitrags und der individuellen
+Verursachung des Polizeieinsatzes auf die einzelnen Personen aufgeteilt. Einer einzelnen
 Person können höchstens 10 000 Franken, in besonders schweren Fällen höchstens
 30 000 Franken in Rechnung gestellt werden. Personen, die sich auf behördliche Aufforderung hin von der gewaltausübenden Gruppe entfernen, bleiben kostenfrei, wenn sie
 weder selbst Gewalt angewendet noch zur Gewaltanwendung aufgefordert haben. *
@@ -1126,7 +1121,7 @@ Nr. 350
 19
 Aufhebung eines Erlasses
 
-Das Gesetz über die Kantonspolizei vom 1. Dezember 1969 28 wird aufgehoben.
+Das Gesetz über die Kantonspolizei vom 1. Dezember 1969 27 wird aufgehoben.
 
 § 35
 
@@ -1134,16 +1129,16 @@ Inkrafttreten
 
 1
 
-Der Regierungsrat bestimmt das Inkrafttreten. 29
+Der Regierungsrat bestimmt das Inkrafttreten. 28
 
 2
 
-Das Gesetz unterliegt dem fakultativen Referendum. 30
+Das Gesetz unterliegt dem fakultativen Referendum. 29
 
+27
 28
-29
 
-30
+29
 
 G XVII 553 (SRL Nr. 350)
 Der Regierungsrat beschloss am 2. Juli 1998 (K 1998 1759), das Gesetz mit Ausnahme der §§ 22
@@ -1173,12 +1168,17 @@ Ingress
 § 4 Abs. 1
 § 4 Abs. 1, a.
 § 4 Abs. 1, b.
+§ 4 Abs. 1, b.
 § 4 Abs. 1, c.
+§ 4 Abs. 1, c.
+§ 4 Abs. 1, d.
 § 4 Abs. 2
+§ 4 Abs. 3
 § 4 Abs. 3
 § 4 Abs. 3
 § 4 Abs. 4
 § 4bis
+§ 4bis Abs. 1
 § 4ter
 § 4quater
 § 4a
@@ -1215,11 +1215,6 @@ Ingress
 § 23
 § 23 Abs. 2
 § 23 Abs. 3
-§ 25 Abs. 2
-§ 25a
-§ 28 Abs. 2
-§ 31 Abs. 2
-§ 31 Abs. 3
 
 Beschlussdatum
 27.01.1998
@@ -1235,12 +1230,17 @@ Beschlussdatum
 30.10.2017
 30.10.2017
 30.10.2017
+10.05.2021
 30.10.2017
+10.05.2021
+10.05.2021
 30.10.2017
 08.11.2010
 30.10.2017
+10.05.2021
 30.10.2017
 30.10.2017
+10.05.2021
 30.10.2017
 30.10.2017
 07.03.2005
@@ -1277,11 +1277,6 @@ Beschlussdatum
 30.10.2017
 10.09.2007
 10.09.2007
-28.04.2008
-30.10.2017
-30.10.2017
-10.05.2010
-11.09.2006
 
 Inkrafttreten
 01.08.1998
@@ -1297,12 +1292,17 @@ Inkrafttreten
 01.02.2018
 01.02.2018
 01.02.2018
+01.09.2021
 01.02.2018
+01.09.2021
+01.09.2021
 01.02.2018
 01.02.2011
 01.02.2018
+01.09.2021
 01.02.2018
 01.02.2018
+01.09.2021
 01.02.2018
 01.02.2018
 01.07.2005
@@ -1339,11 +1339,6 @@ Inkrafttreten
 01.02.2018
 01.01.2008
 01.01.2008
-08.02.2009
-01.02.2018
-01.02.2018
-01.01.2011
-01.01.2007
 
 Änderung
 Erstfassung
@@ -1359,12 +1354,17 @@ Titel geändert
 geändert
 eingefügt
 eingefügt
-eingefügt
 geändert
 eingefügt
 geändert
 eingefügt
+geändert
 eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -1401,11 +1401,6 @@ aufgehoben
 Titel geändert
 aufgehoben
 aufgehoben
-geändert
-eingefügt
-aufgehoben
-geändert
-geändert
 
 Fundstelle G
 K 1998 262 | G 1998 233
@@ -1421,12 +1416,17 @@ G 2018-003
 G 2018-003
 G 2018-003
 G 2018-003
+G 2021-054
 G 2018-003
+G 2021-054
+G 2021-054
 G 2018-003
 G 2011 23
 G 2018-003
+G 2021-054
 G 2018-003
 G 2018-003
+G 2021-054
 G 2018-003
 G 2018-003
 G 2005 87
@@ -1463,14 +1463,14 @@ G 2018-003
 G 2018-003
 G 2007 342
 G 2007 342
-G 2009 19
-G 2018-003
-G 2018-003
-G 2010 129
-G 2006 277
 
 Nr. 350
 Element
+§ 25 Abs. 2
+§ 25a
+§ 28 Abs. 2
+§ 31 Abs. 2
+§ 31 Abs. 3
 § 32
 § 32 Abs. 2
 § 32 Abs. 2, a.
@@ -1483,6 +1483,11 @@ Element
 
 21
 Beschlussdatum
+28.04.2008
+30.10.2017
+30.10.2017
+10.05.2010
+11.09.2006
 22.06.2015
 22.06.2015
 22.06.2015
@@ -1494,6 +1499,11 @@ Beschlussdatum
 30.10.2017
 
 Inkrafttreten
+08.02.2009
+01.02.2018
+01.02.2018
+01.01.2011
+01.01.2007
 01.01.2016
 01.01.2016
 01.01.2016
@@ -1505,6 +1515,11 @@ Inkrafttreten
 01.02.2018
 
 Änderung
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
 Titel geändert
 geändert
 aufgehoben
@@ -1516,6 +1531,11 @@ aufgehoben
 eingefügt
 
 Fundstelle G
+G 2009 19
+G 2018-003
+G 2018-003
+G 2010 129
+G 2006 277
 G 2015 229
 G 2015 229
 G 2015 229
@@ -1852,6 +1872,11 @@ Beschlussdatum
 30.10.2017
 09.09.2019
 09.09.2019
+10.05.2021
+10.05.2021
+10.05.2021
+10.05.2021
+10.05.2021
 
 23
 Inkrafttreten
@@ -1864,6 +1889,11 @@ Inkrafttreten
 01.02.2018
 01.01.2020
 01.01.2020
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
 
 Element
 § 19 Abs. 5
@@ -1875,6 +1905,11 @@ Element
 § 32b Abs. 4a
 § 1a
 § 1a Abs. 1
+§ 4 Abs. 1, b.
+§ 4 Abs. 1, c.
+§ 4 Abs. 1, d.
+§ 4 Abs. 3
+§ 4bis Abs. 1
 
 Änderung
 eingefügt
@@ -1885,6 +1920,11 @@ aufgehoben
 geändert
 eingefügt
 Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
 geändert
 
 Fundstelle G
@@ -1897,3 +1937,8 @@ G 2018-003
 G 2018-003
 G 2019-059
 G 2019-059
+G 2021-054
+G 2021-054
+G 2021-054
+G 2021-054
+G 2021-054
