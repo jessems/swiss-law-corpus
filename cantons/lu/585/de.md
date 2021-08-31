@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "585"
 title: "Gesetz über das Archivwesen"
 lang: "de"
-version: "2019-07-01"
-source: "https://www.lexfind.ch/tolv/52234/de"
+version: "2021-09-01"
+source: "https://www.lexfind.ch/tolv/237060/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9839"
 format: "pdf"
 ---
@@ -13,10 +13,10 @@ Nr. 585
 Gesetz
 über das Archivwesen
 (Archivgesetz)
-vom 16. Juni 2003 (Stand 1. Juli 2019)
+vom 16. Juni 2003 (Stand 1. September 2021)
 
 Der Grosse Rat des Kantons Luzern,
-nach Einsicht in die Botschaft des Regierungsrates vom 28. Januar 2003 1,
+nach Einsicht in die Botschaft des Regierungsrates vom 28. Januar 20031,
 beschliesst:
 
 1 Allgemeine Bestimmungen
@@ -85,8 +85,9 @@ Archivgut sind Unterlagen, die das Staatsarchiv zwecks dauernder Aufbewahrung
 übernommen und für die amtliche und die private Nutzung aufbereitet hat.
 5
 
-Für die Begriffe «besonders schützenswerte Personendaten» und «betroffene Person»
-gelten die Definitionen des Gesetzes über den Schutz von Personendaten (Datenschutzgesetz) vom 2. Juli 19903.
+Für die Begriffe «Personendaten», «besonders schützenswerte Personendaten» und
+«betroffene Person» gelten die Definitionen des Gesetzes über den Schutz von Personendaten (Kantonales Datenschutzgesetz) vom 2. Juli 19903. Sie umfassen in diesem
+Gesetz auch Angaben über bestimmte oder bestimmbare juristische Personen oder Personengesellschaften des Handelsrechts. *
 6
 
 Deposita sind nichtstaatliche Unterlagen, die das Staatsarchiv zur Aufbewahrung und
@@ -97,8 +98,8 @@ Nutzung entgegennimmt.
 
 Aufgaben und Kompetenzen
 Das Staatsarchiv stellt eine dauerhafte Überlieferung für die Bedürfnisse des Staates,
-der Wissenschaft und der Kultur sicher. Es sorgt für die fachgerechte Aufbewahrung und
-die Aufbereitung des Archivguts.
+der Wissenschaft und der Kultur sicher. Es sorgt für die fachgerechte Aufbewahrung
+und die Aufbereitung des Archivguts.
 1
 
 2
@@ -117,10 +118,6 @@ e.
 macht das Archivgut benutzbar,
 f.
 wirkt an der Auswertung seiner Bestände durch Publikationen mit und regt Publikationen an,
-g.
-berät die Gemeinden und Gemeindeverbände in Archivfragen.
-3
-Das Staatsarchiv kann zur Erfüllung seiner Aufgaben Weisungen erteilen.
 3
 
 SRL Nr. 38. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
@@ -128,6 +125,11 @@ SRL Nr. 38. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 Nr. 585
 
 3
+
+g.
+berät die Gemeinden und Gemeindeverbände in Archivfragen.
+3
+Das Staatsarchiv kann zur Erfüllung seiner Aufgaben Weisungen erteilen.
 
 3 Sicherung der Unterlagen
 § 5
@@ -147,6 +149,11 @@ Die öffentlichen Organe bieten alle Unterlagen, die sie zur Erfüllung ihrer Au
 nicht mehr benötigen oder deren Aufbewahrungsfrist abgelaufen ist, dem Staatsarchiv
 zur Übernahme an.
 1
+
+2
+
+Sie können dem Staatsarchiv die für die Vorbereitung der Übernahme erforderlichen
+Zugriffsrechte zu den elektronischen Informations-, Geschäftsverwaltungs- und Dokumentationssystemen einräumen. Die öffentlichen Organe sind für die Zugriffsverwaltung verantwortlich. *
 
 § 7
 
@@ -177,6 +184,10 @@ Unterlagen, die im Rahmen interkantonaler Zusammenarbeit entstehen, sollen nach
 den Grundsätzen dieses Gesetzes archiviert werden.
 1
 
+4
+
+Nr. 585
+
 4 Benutzung des Archivguts
 § 10
 
@@ -184,10 +195,6 @@ Freie Einsichtnahme und ordentliche Schutzfrist
 Das Archivgut steht der Öffentlichkeit nach Ablauf einer ordentlichen Schutzfrist von
 30 Jahren unter Vorbehalt von § 11 zur freien Einsichtnahme zur Verfügung.
 1
-
-4
-
-Nr. 585
 
 2
 
@@ -234,12 +241,6 @@ Die Erteilung von Auskünften an betroffene Personen und die Gewährung der Eins
 
 Bestreitet eine betroffene Person die Richtigkeit von Personendaten, kann sie den Unterlagen eine Gegendarstellung beifügen. Das Archivgut selbst darf nicht verändert werden.
 
-§ 14
-
-Einsichtnahme durch die öffentlichen Organe
-Die öffentlichen Organe können auch während der Schutzfristen in die von ihnen abgelieferten Unterlagen Einsicht nehmen, sofern dies zur Aufgabenerfüllung erforderlich ist.
-1
-
 4
 
 SRL Nr. 800a
@@ -247,6 +248,13 @@ SRL Nr. 800a
 Nr. 585
 
 5
+
+§ 14
+
+Einsichtnahme durch die öffentlichen Organe
+Die öffentlichen Organe können auch während der Schutzfristen in die von ihnen abgelieferten Unterlagen Einsicht nehmen, sofern dies zur Aufgabenerfüllung erforderlich
+ist.
+1
 
 § 15
 
@@ -290,27 +298,25 @@ Internet öffentlich zugänglich machen, wenn die Schutzfrist für das betreffen
 1
 2
 
+5
+
 Gebühren
 Die Benutzung des Staatsarchivs ist unentgeltlich.
 Für besondere Leistungen können Gebühren erhoben werden.
+
+SRL Nr. 822b
+
+6
+
+Nr. 585
 
 5 Rechtsschutz und Strafen
 § 18
 
 Rechtsschutz
-Alle in Anwendung dieses Gesetzes getroffenen Entscheide können nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972 6 angefochten
+Alle in Anwendung dieses Gesetzes getroffenen Entscheide können nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 19726 angefochten
 werden.
 1
-
-5
-6
-
-SRL Nr. 822b
-SRL Nr. 40
-
-6
-
-Nr. 585
 
 § 19
 
@@ -326,7 +332,7 @@ wird mit Busse7 bestraft.
 
 2
 
-Vorbehalten bleiben die Bestimmungen des Schweizerischen Strafgesetzbuches 8.
+Vorbehalten bleiben die Bestimmungen des Schweizerischen Strafgesetzbuches8.
 
 6 Schlussbestimmungen
 § 20
@@ -337,22 +343,15 @@ Der Regierungsrat erlässt die Ausführungsbestimmungen, soweit nicht das Kanton
 
 2
 
-Er regelt durch Verordnung namentlich das Nähere über die Verwaltung der Unterlagen
-durch die öffentlichen Organe, über das Anbieten und Abliefern von Unterlagen zur Archivierung und über die Benutzung des Archivguts.
+Er regelt durch Verordnung namentlich das Nähere über die Verwaltung der Unterlagen durch die öffentlichen Organe, über das Anbieten und Abliefern von Unterlagen zur
+Archivierung und über die Benutzung des Archivguts.
 3
 
 Das Kantonsgericht regelt durch Verordnung das Nähere über die Verwaltung der Unterlagen der Gerichte und der von ihnen beaufsichtigten Behörden sowie über das Anbieten und Abliefern ihrer Unterlagen zur Archivierung.
 
 § 21
 
-Änderung eines Erlasses10
-
-§ 22
-
-Inkrafttreten
-Das Gesetz tritt am 1. Januar 2004 in Kraft. Es unterliegt dem fakultativen Referendum11.
-1
-
+6
 7
 
 8
@@ -360,24 +359,39 @@ Das Gesetz tritt am 1. Januar 2004 in Kraft. Es unterliegt dem fakultativen Refe
 
 10
 
-11
+Änderung eines Erlasses10
 
+SRL Nr. 40
 Gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit
 dem 1. Januar 2007 (G 2006 277), wurde der Ausdruck «Haft oder Busse» durch «Busse» ersetzt.
 SR 311.0
-Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni
-2013 (G 2012 189), wurde die Bezeichnung «oberste Gerichte» durch «Kantonsgericht» ersetzt.
+Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189), wurde die Bezeichnung «oberste Gerichte» durch «Kantonsgericht» ersetzt.
 Gemäss Sammelerlass LexWork XML vom 3. März 2015 (G 2015 91) wurde diese Bestimmung
 betreffend Fremdänderungen aus dem Erlass entfernt.
-Die Referendumsfrist lief am 20. August 2003 unbenützt ab (K 2003 2109).
 
 Nr. 585
 
+§ 22
+
+Inkrafttreten
+Das Gesetz tritt am 1. Januar 2004 in Kraft. Es unterliegt dem fakultativen Referendum11.
+1
+
+11
+
+Die Referendumsfrist lief am 20. August 2003 unbenützt ab (K 2003 2109).
+
 7
+
+8
+
+Nr. 585
 
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+§ 3 Abs. 5
+§ 6 Abs. 2
 § 11 Abs. 1
 § 11 Abs. 2
 § 11 Abs. 2, a.
@@ -388,6 +402,8 @@ Erlass
 
 Beschlussdatum
 16.06.2003
+10.05.2021
+10.05.2021
 03.12.2018
 03.12.2018
 03.12.2018
@@ -398,6 +414,8 @@ Beschlussdatum
 
 Inkrafttreten
 01.01.2004
+01.09.2021
+01.09.2021
 01.07.2019
 01.07.2019
 01.07.2019
@@ -409,6 +427,8 @@ Inkrafttreten
 Änderung
 Erstfassung
 geändert
+eingefügt
+geändert
 geändert
 eingefügt
 eingefügt
@@ -418,6 +438,8 @@ eingefügt
 
 Fundstelle G
 K 2003 1636 | G 2003 275
+G 2021-054
+G 2021-054
 G 2019-004
 G 2019-004
 G 2019-004
@@ -425,10 +447,10 @@ G 2019-004
 G 2019-004
 G 2019-004
 G 2019-004
-
-8
 
 Nr. 585
+
+9
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -440,6 +462,8 @@ Beschlussdatum
 03.12.2018
 03.12.2018
 03.12.2018
+10.05.2021
+10.05.2021
 
 Inkrafttreten
 01.01.2004
@@ -450,6 +474,8 @@ Inkrafttreten
 01.07.2019
 01.07.2019
 01.07.2019
+01.09.2021
+01.09.2021
 
 Element
 Erlass
@@ -460,6 +486,8 @@ Erlass
 § 11 Abs. 2bis
 § 15 Abs. 4
 § 16a
+§ 3 Abs. 5
+§ 6 Abs. 2
 
 Änderung
 Erstfassung
@@ -469,6 +497,8 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+eingefügt
+geändert
 eingefügt
 
 Fundstelle G
@@ -480,3 +510,5 @@ G 2019-004
 G 2019-004
 G 2019-004
 G 2019-004
+G 2021-054
+G 2021-054
