@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "649.212"
 title: "Vertrag über die Aufnahme von Schülerinnen und Schülern des Kantons Aargau an basellandschaftlichen Gymnasien"
 lang: "de"
-version: "1997-08-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/649.212/versions/1493/show_as_json"
+version: "2021-09-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/649.212/versions/3070/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4120"
 format: "lexwork"
 ---
@@ -13,9 +13,9 @@ format: "lexwork"
 
 Vertrag über die Aufnahme von Schülerinnen und Schülern des Kantons Aargau an basellandschaftlichen Gymnasien
 
-Vom 02.06.1998 (Stand 01.08.1997)
+Vom 02.06.1998 (Stand 01.09.2021)
 
-Die Kantone Aargau und Basel-Landschaft, vertreten durch ihre Regierungen, vereinbaren, zur Sicherung des längerfristigen Zugangs von Schülerinnen und Schülern des Kantons Aargau an basellandschaftliche Gymnasien sowie auf dem Weg zur gemeinsamen Trägerschaft über das Gymnasium Muttenz, was folgt:
+Zwischen den Kantonen Basel-Landschaft und Aargau, vertreten durch ihre Regierungsräte, wird folgende Vereinbarung getroffen: \*
 
 ###### Art. 1
 
@@ -63,6 +63,14 @@ Die Kantone Aargau und Basel-Landschaft, vertreten durch ihre Regierungen, verei
 
 <sup>3</sup> Aargauische Schülerinnen und Schüler, die im Zeitpunkt der Kündigung des Vertrages im Kanton Basel-Landschaft in Ausbildung stehen, haben Anspruch darauf, ihre Schulzeit hier zu beenden. Während dieser Zeit bleibt der Kanton Aargau im genannten Umfang kostenpflichtig.
 
+###### Art. 7 \*
+
+<sup>1</sup> Der Vertrag wird im gegenseitigen Einvernehmen per 31. Juli 2025 aufgehoben.
+
+<sup>2</sup> Schülerinnen und Schüler aus dem Kanton Aargau, die im Zeitpunkt der Aufhebung des Vertrages in einem basellandschaftlichen Gymnasium in Ausbildung stehen, haben Anspruch darauf, ihre Schulzeit hier zu beenden. Während dieser Zeit bleibt der Kanton Aargau entsprechend den Vereinbarungen dieses Vertrages zahlungspflichtig.
+
+<sup>3</sup> Der Regierungsrat des Kantons Basel-Landschaft wählt auf Vorschlag des Regierungsrates des Kantons Aargau letztmals für die Amtsperiode vom 1. August 2024 bis 31. Juli 2028 zwei Vertreterinnen oder Vertreter in den Schulrat des Gymnasiums Muttenz.
+
 GS 34.0548
 
 # Änderungstabelle - Nach Beschlussdatum
@@ -70,11 +78,15 @@ GS 34.0548
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 02.06.1998 | 01.08.1997 | Erlass | Erstfassung | GS 34.0548 |
+| 22.06.2021 | 01.09.2021 | Ingress | geändert | GS 2021.070 |
+| 22.06.2021 | 01.09.2021 | Art. 7 | eingefügt | GS 2021.070 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 02.06.1998 | 01.08.1997 | Erstfassung | GS 34.0548 |
+| Ingress | 22.06.2021 | 01.09.2021 | geändert | GS 2021.070 |
+| Art. 7 | 22.06.2021 | 01.09.2021 | eingefügt | GS 2021.070 |
 
 [^1]: In der Gesetzessammlung nicht publiziert.
