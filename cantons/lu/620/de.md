@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "620"
 title: "Steuergesetz"
 lang: "de"
-version: "2021-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/620/versions/3681/show_as_json"
+version: "2021-09-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/620/versions/3811/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9796"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Steuergesetz
 
 (StG)
 
-vom 22.11.1999 (Stand 01.01.2021)
+vom 22.11.1999 (Stand 01.09.2021)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -1571,7 +1571,7 @@ Bei Einkommen über 1 348 900 Franken beträgt die Steuer je Einheit 5,6 Prozent
 
 <sup>4</sup> Die Auskunftspflicht umfasst alle Daten, die zur Feststellung der Steuerpflicht und zur Festsetzung des Einkommens und Vermögens dienen können. Dazu gehören namentlich die Personalien, Angaben über den Zivilstand, den Wohn- und Aufenthaltsort, das Arbeitsverhältnis, die Erwerbstätigkeit, Rechtsgeschäfte, Subventionen und andere Leistungen aus öffentlichen Kassen.
 
-<sup>5</sup> Die Daten dürfen den mit dem Vollzug dieses Gesetzes betrauten Behörden auch auf Listen oder elektronischen Datenträgern weitergegeben oder mittels eines Abrufverfahrens zugänglich gemacht werden. Die Personendaten und die zu deren Bearbeitung verwendeten Datenträger, EDV-Programme und Programmdokumentationen sind vor unbefugtem Bearbeiten, Verändern, Zerstören sowie vor Entwendung zu schützen.
+<sup>5</sup> Die Daten dürfen den mit dem Vollzug dieses Gesetzes betrauten Behörden auch auf Listen oder elektronischen Datenträgern weitergegeben oder mittels eines Abrufverfahrens zugänglich gemacht werden. Die Daten und die zu deren Bearbeitung verwendeten Datenträger, EDV-Programme und Programmdokumentationen sind vor unbefugtem Bearbeiten, Verändern, Zerstören sowie vor Entwendung zu schützen. \*
 
 <sup>6</sup> Verweigert die andere Behörde die Amtshilfe, kann die Steuerbehörde innert 30 Tagen Beschwerde beim Kantonsgericht erheben.
 
@@ -2972,6 +2972,7 @@ K 1999 3078 | G 2000 1
 | § 125 | 25.01.2010 | 01.01.2013 | geändert | G 2010 57 |
 | § 126 Abs. 2 | 17.06.2019 | 01.01.2020 | geändert | G 2019-042 |
 | § 132 Abs. 3 | 16.06.2008 | 01.01.2009 | geändert | G 2008 333 |
+| § 137 Abs. 5 | 10.05.2021 | 01.09.2021 | geändert | G 2021-054 |
 | § 146 Abs. 2 | 12.12.2016 | 01.01.2018 | geändert | G 2017-035 |
 | § 146 Abs. 2, a. | 12.12.2016 | 01.01.2018 | eingefügt | G 2017-035 |
 | § 146 Abs. 2, b. | 12.12.2016 | 01.01.2018 | eingefügt | G 2017-035 |
@@ -3439,6 +3440,7 @@ K 1999 3078 | G 2000 1
 | 17.06.2019 | 01.01.2020 | § 259b | eingefügt | G 2019-042 |
 | 17.06.2019 | 01.01.2020 | Titel 4.3.10 | eingefügt | G 2019-042 |
 | 17.06.2019 | 01.01.2020 | § 259c | eingefügt | G 2019-042 |
+| 10.05.2021 | 01.09.2021 | § 137 Abs. 5 | geändert | G 2021-054 |
 
 [^1]: GR 1999 405
 [^2]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in den §§ 2, 40 und 70 die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt.
