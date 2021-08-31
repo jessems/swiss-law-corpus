@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "II A/2/3"
 title: "Landratsverordnung"
 lang: "de"
-version: "2018-07-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20A/2/3/versions/2048/show_as_json"
+version: "2021-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20A/2/3/versions/2244/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7042"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Landratsverordnung \*
 
 (LRV)
 
-Vom 13.04.1994 (Stand 01.07.2018)
+Vom 13.04.1994 (Stand 01.09.2021)
 
 Der Landrat des Kantons Glarus,
 
@@ -140,6 +140,16 @@ beschliesst:
 
 <sup>2</sup> Bei fortgesetzter Störung und Kundgebungen wird die Tribüne geräumt und wenn erforderlich die Sitzung unterbrochen.
 
+###### Art. 15a \* Aufzeichnung und Übertragung der Beratungen
+
+<sup>1</sup> Die Beratungen des Landrates werden in Bild und Ton aufgezeichnet.
+
+<sup>2</sup> Die Aufzeichnungen öffentlicher Beratungen werden in Echtzeit über das Internet übertragen.
+
+<sup>3</sup> ...[^2]
+
+<sup>4</sup> Das Büro regelt die Einzelheiten.
+
 ###### Art. 16 \* Medien
 
 <sup>1</sup> Über die Zulassung (Akkreditierung) der Medienvertreter in den Landratssaal entscheidet der Präsident zusammen mit dem Ratsschreiber. Die Zulassung beinhaltet die Erlaubnis für Ton- und Bildaufnahmen, soweit sie den Ratsbetrieb nicht stören.
@@ -252,7 +262,7 @@ beschliesst:
 - o. \* die Überwachung der Jahresplanung des Regierungsrates;
 - p. \* die Berichtigung von durch den Landrat verabschiedeten Erlasstexten bei offensichtlichen Versehen oder in einfachen Fällen;
 - q. \* die Bedienung der elektronischen Abstimmungsanlage;
-- r. \* die Prüfung und Weiterleitung eines Auskunftsbegehrens nach Artikel 23 Absatz 3 des Kantonalbankgesetzes[^2] an die Kantonalbank oder ihre Revisionsstelle.
+- r. \* die Prüfung und Weiterleitung eines Auskunftsbegehrens nach Artikel 23 Absatz 3 des Kantonalbankgesetzes[^3] an die Kantonalbank oder ihre Revisionsstelle.
 
 <sup>1a</sup> Es kann Beschlüsse auf dem Zirkularweg fassen. \*
 
@@ -443,7 +453,7 @@ beschliesst:
 
 ###### Art. 44 Finanzaufsichtskommission \*
 
-<sup>1</sup> Die Finanzaufsichtskommission überwacht den gesamten kantonalen Finanzhaushalt gemäss den Grundsätzen der Haushaltführung im Finanzhaushaltgesetz[^3].
+<sup>1</sup> Die Finanzaufsichtskommission überwacht den gesamten kantonalen Finanzhaushalt gemäss den Grundsätzen der Haushaltführung im Finanzhaushaltgesetz[^4].
 
 <sup>2</sup> Sie berät insbesondere den Finanzplan, das Budget inkl. Steuerfuss und gestützt auf den Revisionsbericht die Jahresrechnung.
 
@@ -543,7 +553,7 @@ beschliesst:
 
 <sup>1</sup> Die Untersuchungskommission bestimmt die für ihre Ermittlungen erforderlichen verfahrensmässigen und personellen Vorkehrungen.
 
-<sup>2</sup> Für die Ermittlung des Sachverhaltes und die Beweiserhebung gelten sinngemäss die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege (VRG)[^4]. Anwendbar ist ebenfalls Artikel 292 des Schweizerischen Strafgesetzbuches.
+<sup>2</sup> Für die Ermittlung des Sachverhaltes und die Beweiserhebung gelten sinngemäss die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege (VRG)[^5]. Anwendbar ist ebenfalls Artikel 292 des Schweizerischen Strafgesetzbuches.
 
 <sup>3</sup> Richtet sich eine Untersuchung ganz oder vorwiegend gegen eine bestimmte Person, darf diese nur als Auskunftsperson befragt werden.
 
@@ -973,7 +983,7 @@ beschliesst:
 
 ###### Art. 94 Wortmeldung
 
-<sup>1</sup> Wer zu einem in Beratung stehenden Geschäft sprechen will, meldet sich durch Handaufheben beim Präsidenten. Niemand darf sprechen, ohne das Wort erhalten zu haben.
+<sup>1</sup> Wer zu einem in Beratung stehenden Geschäft sprechen will, meldet sich beim Präsidenten. Niemand darf sprechen, ohne das Wort erhalten zu haben. \*
 
 <sup>2</sup> Kein Ratsmitglied soll mehr als zweimal zum selben Gegenstand sprechen; davon ausgenommen sind die Berichterstatter von Kommissionen.
 
@@ -1225,7 +1235,7 @@ beschliesst:
 
 ###### Art. 125 \* Mitwirkung Verwaltungskommission der Gerichte \*
 
-<sup>1</sup> Die Mitwirkung der Verwaltungskommission der Gerichte an den Beratungen des Landrates über Budget und Rechnung richtet sich nach dem Gerichtsorganisationsgesetz[^5].
+<sup>1</sup> Die Mitwirkung der Verwaltungskommission der Gerichte an den Beratungen des Landrates über Budget und Rechnung richtet sich nach dem Gerichtsorganisationsgesetz[^6].
 
 <sup>2</sup> Im Übrigen kann eine Vertretung der Verwaltungskommission der Gerichte bei der Behandlung von Anträgen und Berichten der Gerichte mit beratender Stimme an den Ratssitzungen teilnehmen.
 
@@ -1266,13 +1276,17 @@ beschliesst:
 - g. \* die Ordnungsrufe;
 - h. \* bei elektronischen Abstimmungen das Abstimmungsverhalten der Stimmenden.
 
-<sup>2</sup> Werden die Verhandlungen auf Tonträger aufgenommen, dienen die Aufnahmen ausschliesslich als Hilfsmittel der Protokollführung.
+<sup>2</sup> … \*
 
 <sup>3</sup> Das Protokoll ist innerhalb einer Amtsdauer fortlaufend zu nummerieren.
 
-###### Art. 128 \* Aufnahme im vollen Wortlaut
+<sup>4</sup> Das schriftliche, vom Büro genehmigte Protokoll ist massgebend. \*
 
-<sup>1</sup> Der Rat kann die Aufnahme der Verhandlungen über besonders wichtige Beratungsgegenstände im vollen Wortlaut beschliessen. Das Ratssekretariat trifft dazu die notwendigen Vorkehrungen. \*
+###### Art. 127a \* Hilfsmittel
+
+<sup>1</sup> Zur Erstellung des Protokolls können technische Hilfsmittel verwendet werden.
+
+###### Art. 128 \* …
 
 ###### Art. 129 Beilagen
 
@@ -1294,7 +1308,7 @@ beschliesst:
 
 ###### Art. 132 Veröffentlichung der Landratsbeschlüsse
 
-<sup>1</sup> Die Beschlüsse des Landrates werden im Amtsblatt nach den Vorschriften der Publikationsverordnung[^6] veröffentlicht.
+<sup>1</sup> Die Beschlüsse des Landrates werden im Amtsblatt nach den Vorschriften der Publikationsverordnung[^7] veröffentlicht.
 
 # 9. Entschädigungen
 
@@ -1308,7 +1322,7 @@ beschliesst:
 
 ###### Art. 138 Notrecht
 
-<sup>1</sup> Bei Versorgungsstörungen oder schweren Mangellagen im Sinne des Bundesgesetzes über die wirtschaftliche Landesversorgung, bei Katastrophen oder kriegerischen Ereignissen ist der Landrat, soweit und solange es die Zwecke des Notrechtsgesetzes[^7] erfordern, an die Vorschriften der Artikel 7 (Fristen), 8 (Ort und Termine), 10 Absatz 2 (Traktandenliste), 11 Absatz 1 (Beschlussfähigkeit), 13 Absatz 1 (Öffentlichkeit), 105 (zweite Lesung), 116 Absatz 3 und 119 Absatz 1 Buchstabe f (Mindestzahl bei Wahlen) nicht gebunden.
+<sup>1</sup> Bei Versorgungsstörungen oder schweren Mangellagen im Sinne des Bundesgesetzes über die wirtschaftliche Landesversorgung, bei Katastrophen oder kriegerischen Ereignissen ist der Landrat, soweit und solange es die Zwecke des Notrechtsgesetzes[^8] erfordern, an die Vorschriften der Artikel 7 (Fristen), 8 (Ort und Termine), 10 Absatz 2 (Traktandenliste), 11 Absatz 1 (Beschlussfähigkeit), 13 Absatz 1 (Öffentlichkeit), 105 (zweite Lesung), 116 Absatz 3 und 119 Absatz 1 Buchstabe f (Mindestzahl bei Wahlen) nicht gebunden.
 
 ###### Art. 139 \* …
 
@@ -1318,7 +1332,7 @@ beschliesst:
 
 ###### Art. 141 Inkrafttreten
 
-<sup>1</sup> Diese Verordnung tritt auf die konstituierende Sitzung des Landrates nach den Gesamterneuerungswahlen 1994 in Kraft.[^8]
+<sup>1</sup> Diese Verordnung tritt auf die konstituierende Sitzung des Landrates nach den Gesamterneuerungswahlen 1994 in Kraft.[^9]
 
 SBE V/7 367
 
@@ -1531,6 +1545,12 @@ SBE V/7 367
 | 29.08.2018 | 01.07.2018 | Art. 127 Abs. 1, h. | eingefügt | SBE 2018 32 |
 | 29.08.2018 | 01.07.2018 | Art. 128 Abs. 1 | geändert | SBE 2018 32 |
 | 29.08.2018 | 01.07.2018 | Art. 130 Abs. 1a | eingefügt | SBE 2018 32 |
+| 04.12.2019 | 01.09.2021 | Art. 15a | eingefügt | SBE 2021 19 |
+| 04.12.2019 | 01.09.2021 | Art. 94 Abs. 1 | geändert | SBE 2021 19 |
+| 04.12.2019 | 01.09.2021 | Art. 127 Abs. 2 | aufgehoben | SBE 2021 19 |
+| 04.12.2019 | 01.09.2021 | Art. 127 Abs. 4 | eingefügt | SBE 2021 19 |
+| 04.12.2019 | 01.09.2021 | Art. 127a | eingefügt | SBE 2021 19 |
+| 04.12.2019 | 01.09.2021 | Art. 128 | aufgehoben | SBE 2021 19 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1546,6 +1566,7 @@ SBE V/7 367
 | Art. 7 Abs. 2 | 29.08.2018 | 01.07.2018 | geändert | SBE 2018 32 |
 | Art. 11 Abs. 1 | 05.05.2010 | 30.06.2010 | geändert | SBE XI/6 423 |
 | Art. 11 Abs. 3 | 05.05.2010 | 30.06.2010 | geändert | SBE XI/6 423 |
+| Art. 15a | 04.12.2019 | 01.09.2021 | eingefügt | SBE 2021 19 |
 | Art. 16 | 05.05.2010 | 30.06.2010 | totalrevidiert | SBE XI/6 423 |
 | Art. 16a | 05.05.2010 | 30.06.2010 | eingefügt | SBE XI/6 423 |
 | Art. 17 | 05.05.2010 | 30.06.2010 | totalrevidiert | SBE XI/6 423 |
@@ -1688,6 +1709,7 @@ SBE V/7 367
 | Titel 5.3.4. | 29.08.2018 | 01.07.2018 | eingefügt | SBE 2018 32 |
 | Art. 92a | 29.08.2018 | 01.07.2018 | eingefügt | SBE 2018 32 |
 | Art. 92b | 29.08.2018 | 01.07.2018 | eingefügt | SBE 2018 32 |
+| Art. 94 Abs. 1 | 04.12.2019 | 01.09.2021 | geändert | SBE 2021 19 |
 | Art. 100 Abs. 1 | 29.08.2018 | 01.07.2018 | geändert | SBE 2018 32 |
 | Art. 100 Abs. 2 | 29.08.2018 | 01.07.2018 | geändert | SBE 2018 32 |
 | Art. 100 Abs. 2, a. | 29.08.2018 | 01.07.2018 | eingefügt | SBE 2018 32 |
@@ -1728,7 +1750,11 @@ SBE V/7 367
 | Art. 126a | 29.08.2018 | 01.07.2018 | eingefügt | SBE 2018 32 |
 | Art. 127 Abs. 1, g. | 29.08.2018 | 01.07.2018 | geändert | SBE 2018 32 |
 | Art. 127 Abs. 1, h. | 29.08.2018 | 01.07.2018 | eingefügt | SBE 2018 32 |
+| Art. 127 Abs. 2 | 04.12.2019 | 01.09.2021 | aufgehoben | SBE 2021 19 |
+| Art. 127 Abs. 4 | 04.12.2019 | 01.09.2021 | eingefügt | SBE 2021 19 |
+| Art. 127a | 04.12.2019 | 01.09.2021 | eingefügt | SBE 2021 19 |
 | Art. 128 | 05.05.2010 | 30.06.2010 | totalrevidiert | SBE XI/6 423 |
+| Art. 128 | 04.12.2019 | 01.09.2021 | aufgehoben | SBE 2021 19 |
 | Art. 128 Abs. 1 | 29.08.2018 | 01.07.2018 | geändert | SBE 2018 32 |
 | Art. 130 Abs. 1a | 29.08.2018 | 01.07.2018 | eingefügt | SBE 2018 32 |
 | Art. 131 | 05.05.2010 | 30.06.2010 | totalrevidiert | SBE XI/6 423 |
@@ -1743,10 +1769,11 @@ SBE V/7 367
 | Art. 139 | 05.05.2010 | 30.06.2010 | aufgehoben | SBE XI/6 423 |
 
 [^1]: GS I A/1,
-[^2]: GS IX B/31/1
-[^3]: GS VI A/1/2
-[^4]: GS III G/1
-[^5]: GS III A/2
-[^6]: GS I D/24/3
-[^7]: GS V H/2
-[^8]: Konstituierende Sitzung des LR nach den Gesamterneuerungswahlen 1994: 29. Juni 1994
+[^2]: Tritt zu einem späteren Zeitpunkt in Kraft.
+[^3]: GS IX B/31/1
+[^4]: GS VI A/1/2
+[^5]: GS III G/1
+[^6]: GS III A/2
+[^7]: GS I D/24/3
+[^8]: GS V H/2
+[^9]: Konstituierende Sitzung des LR nach den Gesamterneuerungswahlen 1994: 29. Juni 1994
