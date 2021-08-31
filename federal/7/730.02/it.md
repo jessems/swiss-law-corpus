@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/765"
 title: "Ordinanza del 1° novembre 2017 concernente le esigenze per l'efficienza energetica di impianti, veicoli e apparecchi prodotti in serie (Ordinanza sull'efficienza energetica, OEEne)"
 short: "OEEne"
 lang: "it"
-version: "2021-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/765/20210701/it/xml/fedlex-data-admin-ch-eli-cc-2017-765-20210701-it-xml-1.xml"
+version: "2021-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/765/20210901/it/xml/fedlex-data-admin-ch-eli-cc-2017-765-20210901-it-xml-1.xml"
 format: "akn"
 ---
 
 730.02
 
-Ordinanzaconcernente le esigenze per l’efficienza energetica di impianti, veicoli e apparecchi prodotti in serie
+Ordinanza<br>concernente le esigenze per l’efficienza energetica di impianti, veicoli e apparecchi prodotti in serie
 
 (Ordinanza sull’efficienza energetica, OEEne)
 
-del 1° novembre 2017 (Stato 1° luglio 2021)
+del 1° novembre 2017 (Stato 1° settembre 2021)
 
 Il Consiglio federale svizzero,
 
@@ -260,7 +260,7 @@ Allegato 1.2
 
 (art. 4 cpv. 1, 5 cpv. 1, 6 cpv. 1, 7 cpv. 1, 8 cpv. 1)
 
-# Esigenze per l’efficienza energetica, la commercializzazione e la cessione di lavatrici per uso domestico e asciugabiancheria per uso domestico con raccordo alla rete
+# Esigenze per l’efficienza energetica, la commercializzazione <br>e la cessione di lavatrici per uso domestico e asciugabiancheria per uso domestico con raccordo alla rete
 
 ## 1 Campo d’applicazione
 
@@ -322,7 +322,7 @@ Allegato 1.5
 
 (art. 4 cpv. 1, 5 cpv. 1, 6 cpv. 1, 7 cpv. 1, 8 cpv. 1)
 
-# Esigenze per l’efficienza energetica, la commercializzazione e la cessione delle lavastoviglie per uso domestico con raccordo alla rete
+# Esigenze per l’efficienza energetica, la commercializzazione <br>e la cessione delle lavastoviglie per uso domestico con raccordo alla rete
 
 ## 1 Campo d’applicazione
 
@@ -433,105 +433,7 @@ Allegato 1.8
 - 3.1 Nel quadro della valutazione della conformità, le caratteristiche degli aspirapolvere rilevanti sotto il profilo del consumo di energia di cui al numero 1 sono misurate e calcolate conformemente alle prescrizioni e ai metodi secondo gli allegati I e II del regolamento (UE) n. 666/2013[^54]; i documenti tecnici devono contenere i risultati delle misurazioni e dei calcoli effettuati.
 - 3.2 Nel quadro della verifica della conformità, l’organo di controllo testa un aspirapolvere conformemente alle prescrizioni e ai metodi di cui al numero 3.1; i valori misurati devono soddisfare le esigenze secondo l’allegato III numero 2 del regolamento (UE) n. 666/2013.
 
-Allegato 1.9
-
-(art. 4 cpv. 1, 5 cpv. 1, 6 cpv. 1, 7 cpv. 1, 8 cpv. 1)
-
-# Esigenze per l’efficienza energetica, la commercializzazione e la cessione di lampade non direzionali per uso domestico con raccordo alla rete
-
-## 1 Campo d’applicazione
-
-- 1.1 Il presente allegato si applica alle lampade non direzionali per uso domestico con raccordo alla rete (lampade a incandescenza e lampade fluorescenti compatte con starter integrato), anche quando sono destinate a uso non domestico, nonché ad altre tecnologie per lampade destinate a uso domestico.
-- 1.2 Sono escluse le lampade di cui all’articolo 1 lettere a–g del regolamento (CE) n. 244/2009[^55].
-- 1.3 Si applicano le definizioni di cui all’articolo 2 e all’allegato I del regolamento (CE) n. 244/2009.
-
-## 2 Esigenze per la commercializzazione e la cessione
-
-- 2.1 Le lampade di cui al numero 1 possono essere commercializzate e cedute se soddisfano le esigenze di cui all’articolo 3 e all’allegato II del regolamento (CE) n. 244/2009[^56].
-- 2.2 Dal 1° settembre 2018 si devono soddisfare le esigenze della sesta fase di cui all’articolo 3 e all’allegato II del regolamento (CE) n. 244/2009.
-
-## 3 Procedura di valutazione della conformità
-
-- 3.1 Nel quadro della valutazione della conformità, le caratteristiche delle lampade rilevanti sotto il profilo del consumo di energia di cui al numero 1 sono misurate e calcolate conformemente alle prescrizioni e ai metodi secondo gli allegati I–II del regolamento (CE) n. 244/2009[^57]; i documenti tecnici devono contenere i risultati delle misurazioni e dei calcoli effettuati.
-- 3.2 Nel quadro della verifica della conformità, l’organo di controllo testa le lampade e gli apparecchi conformemente ai metodi descritti all’allegato III del regolamento (CE) n. 244/2009.
-
-## 4 Indicazione del consumo di energia ed etichettatura
-
-- 4.1 L’indicazione delle caratteristiche rilevanti sotto il profilo del consumo di energia e l’etichettatura devono essere conformi all’allegato 3.1.
-- 4.2 L’indicazione di altre caratteristiche delle lampade deve essere conforme all’allegato II numero 3 del regolamento (CE) n. 244/2009[^58].
-
-## 5 Disposizione transitoria
-
-- Le lampade che non soddisfano le esigenze valide dal 1° settembre 2018 non possono più essere commercializzate a partire da questa data. Possono essere cedute fino al 31 agosto 2019.
-
-Allegato 1.10
-
-(art. 4 cpv. 1, 5 cpv. 1, 6 cpv. 1, 7 cpv. 1, 8 cpv. 1)
-
-# Esigenze per l’efficienza energetica, la commercializzazione e la cessione di lampade fluorescenti senza alimentatore integrato, di lampade a scarica ad alta intensità e di alimentatori e apparecchi di illuminazione
-
-## 1 Campo d’applicazione
-
-- 1.1 Il presente allegato si applica a lampade fluorescenti senza alimentatore integrato, lampade a scarica ad alta intensità e alimentatori e apparecchi di illuminazione, anche se integrati in altri prodotti che consumano energia.
-- 1.2 Sono escluse le lampade di cui all’allegato I del regolamento (CE) n. 245/2009[^59].
-- 1.3 Si applicano le definizioni di cui all’articolo 2 e all’allegato II del regolamento (CE) n. 245/2009.
-
-## 2 Esigenze per la commercializzazione e la cessione
-
-- Le lampade e gli apparecchi di cui al numero 1 possono essere commercializzati se soddisfano le esigenze di cui all’allegato III del regolamento (CE) n. 245/2009[^60].
-
-## 3 Procedura di valutazione della conformità
-
-- 3.1 Nel quadro della valutazione della conformità, le caratteristiche delle lampade e degli apparecchi rilevanti sotto il profilo del consumo di energia di cui al numero 1 sono misurate e calcolate conformemente alle prescrizioni e ai metodi secondo gli allegati II e III del regolamento (CE) n. 245/2009[^61]; i documenti tecnici devono contenere i risultati delle misurazioni e dei calcoli effettuati.
-- 3.2 Nel quadro della verifica della conformità, l’organo di controllo testa le lampade e gli apparecchi conformemente ai metodi descritti all’allegato IV del regolamento (CE) n. 245/2009.
-
-## 4 Indicazione del consumo di energia ed etichettatura
-
-- 4.1 L’indicazione delle caratteristiche rilevanti sotto il profilo del consumo di energia e l’etichettatura devono essere conformi all’allegato 3.1.
-- 4.2 L’indicazione di altre caratteristiche delle lampade e degli apparecchi deve essere conforme all’allegato III numeri 1.3, 2.2 e 3.2 del regolamento (CE) n. 245/2009[^62].
-
-## 5 Disposizione transitoria
-
-- Le lampade e gli apparecchi che non soddisfano le esigenze valide non possono più essere commercializzati. Possono essere ceduti fino al 12 aprile 2019.
-
-Allegato 1.11
-
-(art. 4 cpv. 1, 5 cpv. 1, 6 cpv. 1, 7 cpv. 1, 8 cpv. 1)
-
-# Esigenze per l’efficienza energetica, la commercializzazione e la cessione di lampade direzionali con raccordo alla rete, di lampade LED con raccordo alla rete e relativi apparecchi
-
-## 1 Campo d’applicazione
-
-- 1.1
-  Il presente allegato si applica a:
-  - a. lampade direzionali;
-  - b. lampade LED; e
-  - c. apparecchi progettati per essere installati fra la rete e una o più lampade, segnatamente i dispositivi di controllo delle lampade, gli apparecchi di controllo e di illuminazione.
-- 1.2 Essa si applica anche alle lampade e agli apparecchi di cui al numero 1.1 se sono integrati in maniera fissa in altri prodotti.
-- 1.3
-  Sono esclusi:
-  - a. gli alimentatori e gli apparecchi per lampade fluorescenti e per lampade a scarica ad alta densità;
-  - b. i moduli LED commercializzati come parte di apparecchi di illuminazione immessi sul mercato in quantitativi inferiori a 10 unità l’anno.
-- 1.4 Si applicano le definizioni di cui all’articolo 2 e all’allegato II del regolamento (UE) n. 1194/2012[^63].
-
-## 2 Esigenze per la commercializzazione e la cessione
-
-- Le lampade e gli apparecchi di cui al numero 1 possono essere commercializzati e ceduti se soddisfano le esigenze di cui all’articolo 3 e all’allegato III del regolamento (UE) n. 1194/2012[^64].
-
-## 3 Procedura di valutazione della conformità
-
-- 3.1 Nel quadro della valutazione della conformità, le caratteristiche delle lampade e degli apparecchi rilevanti sotto il profilo del consumo di energia di cui al numero 1 sono misurate e calcolate conformemente alle prescrizioni e ai metodi secondo gli allegati II e III del regolamento (UE) n. 1194/2012[^65]; i documenti tecnici devono contenere i risultati delle misurazioni e dei calcoli effettuati.
-- 3.2 Nel quadro della verifica della conformità, l’organo di controllo testa le lampade e gli apparecchi conformemente ai metodi descritti all’allegato IV del regolamento (UE) n. 1194/2012.
-
-## 4 Indicazione del consumo di energia ed etichettatura
-
-- 4.1 L’indicazione delle caratteristiche rilevanti sotto il profilo del consumo di energia e l’etichettatura devono essere conformi all’allegato 3.1.
-- 4.2 L’indicazione di altre caratteristiche delle lampade deve essere conforme all’allegato III numero 3 del regolamento (UE) n. 1194/2012[^66].
-- 4.3 Le informazioni relative ai prodotti per usi speciali devono essere indicate conformemente all’allegato I del regolamento (UE) n. 1194/2012.
-
-## 5 Disposizione transitoria
-
-- Le lampade e gli apparecchi che non soddisfano le esigenze valide non possono più essere commercializzati. Possono essere ceduti fino al 31 agosto 2018.
+Allegati 1.9 a 1.11
 
 Allegato 1.12
 
@@ -541,7 +443,7 @@ Allegato 1.12
 
 ## 1 Campo d’applicazione
 
-- 1.1 Il presente allegato si applica ai display elettronici di cui all’articolo 1 paragrafo 1 del regolamento (UE) 2019/2021[^67].
+- 1.1 Il presente allegato si applica ai display elettronici di cui all’articolo 1 paragrafo 1 del regolamento (UE) 2019/2021[^55].
 - 1.2 Sono esclusi gli apparecchi di cui all’articolo 1 paragrafo 2 del regolamento (UE) 2019/2021.
 - 1.3 Dalle esigenze secondo l’allegato II lettere A e B sono esclusi gli apparecchi di cui all’articolo 1 paragrafo 3 del regolamento (UE) 2019/2021.
 - 1.4 Si applicano le definizioni di cui all’articolo 2 del regolamento (UE) 2019/2021.
@@ -552,7 +454,7 @@ Allegato 1.12
 
 ## 3 Procedura di valutazione della conformità
 
-- 3.1 Nel quadro della valutazione della conformità, le caratteristiche dei display elettronici rilevanti sotto il profilo del consumo di energia di cui al numero 1 sono misurate e calcolate conformemente alle prescrizioni e ai metodi secondo gli allegati II e III del regolamento (UE) 2019/2021 nonché l’allegato IX numero 2 del regolamento delegato (UE) 2019/2013[^68]; i documenti tecnici devono contenere i risultati delle misurazioni e dei calcoli effettuati.
+- 3.1 Nel quadro della valutazione della conformità, le caratteristiche dei display elettronici rilevanti sotto il profilo del consumo di energia di cui al numero 1 sono misurate e calcolate conformemente alle prescrizioni e ai metodi secondo gli allegati II e III del regolamento (UE) 2019/2021 nonché l’allegato IX numero 2 del regolamento delegato (UE) 2019/2013[^56]; i documenti tecnici devono contenere i risultati delle misurazioni e dei calcoli effettuati.
 - 3.2 Nel quadro della verifica della conformità, l’organo di controllo testa un display elettronico conformemente alle prescrizioni e ai metodi di cui al numero 3.1; i valori misurati devono soddisfare le esigenze secondo l’allegato IV numero 1 del regolamento (UE) 2019/2021 nonché l’allegato IX numero 2 del regolamento delegato (UE) 2019/2013.
 
 ## 4 Indicazione del consumo di energia ed etichettatura
@@ -575,21 +477,21 @@ Allegato 1.13
 ## 1 Campo d’applicazione
 
 - 1.1 Il presente allegato si applica ai condizionatori d’aria con raccordo alla rete con una potenza nominale ≤ 12 kW e ai ventilatori elettrici con raccordo alla rete con potenza elettrica assorbita ≤ 125 W.
-- 1.2 Sono esclusi gli apparecchi di cui all’articolo 1 paragrafo 2 del regolamento (UE) n. 206/2012[^69].
+- 1.2 Sono esclusi gli apparecchi di cui all’articolo 1 paragrafo 2 del regolamento (UE) n. 206/2012[^57].
 - 1.3 Si applicano le definizioni di cui all’articolo 2 e all’allegato I del regolamento (UE) n. 206/2012.
 
 ## 2 Esigenze per la commercializzazione e la cessione
 
-- I condizionatori d’aria e i ventilatori di cui al numero 1 possono essere commercializzati e ceduti se soddisfano le esigenze di cui all’articolo 3 e all’allegato I del regolamento (UE) n. 206/2012[^70].
+- I condizionatori d’aria e i ventilatori di cui al numero 1 possono essere commercializzati e ceduti se soddisfano le esigenze di cui all’articolo 3 e all’allegato I del regolamento (UE) n. 206/2012[^58].
 
 ## 3 Procedura di valutazione della conformità
 
-- 3.1 Nel quadro della valutazione della conformità, le caratteristiche dei condizionatori d’aria e dei ventilatori rilevanti sotto il profilo del consumo di energia di cui al numero 1 sono misurate e calcolate conformemente alle prescrizioni e ai metodi secondo gli allegati I e II del regolamento (UE) n. 206/2012[^71]; i documenti tecnici devono contenere i risultati delle misurazioni e dei calcoli effettuati.
+- 3.1 Nel quadro della valutazione della conformità, le caratteristiche dei condizionatori d’aria e dei ventilatori rilevanti sotto il profilo del consumo di energia di cui al numero 1 sono misurate e calcolate conformemente alle prescrizioni e ai metodi secondo gli allegati I e II del regolamento (UE) n. 206/2012[^59]; i documenti tecnici devono contenere i risultati delle misurazioni e dei calcoli effettuati.
 - 3.2 Nel quadro della verifica della conformità, l’organo di controllo testa un condizionatore d’aria e un ventilatore conformemente alle prescrizioni e ai metodi di cui al numero 3.1; i valori misurati devono soddisfare le esigenze secondo l’allegato III numero 2 del regolamento (UE) n. 206/2012.
 
 ## 4 Indicazione del consumo di energia ed etichettatura
 
-- 4.1 L’indicazione delle caratteristiche rilevanti sotto il profilo del consumo di energia e l’etichettatura, fatta eccezione per il contrassegno UE, devono essere conformi agli allegati II–VII del regolamento delegato (UE) n. 626/2011[^72]. Gli eventuali contrassegni UE già apposti in conformità alle norme UE possono essere mantenuti.
+- 4.1 L’indicazione delle caratteristiche rilevanti sotto il profilo del consumo di energia e l’etichettatura, fatta eccezione per il contrassegno UE, devono essere conformi agli allegati II–VII del regolamento delegato (UE) n. 626/2011[^60]. Gli eventuali contrassegni UE già apposti in conformità alle norme UE possono essere mantenuti.
 - 4.2 Per quanto riguarda il calendario per l’entrata in vigore delle nuove etichette e il loro formato si applicano le disposizioni di cui all’articolo 3 numero 4 del regolamento delegato (UE) n. 626/2011.
 - 4.3 Le modalità determinanti in caso di vendita su Internet sono disciplinate nell’allegato IX del regolamento delegato (UE) n. 626/2011.
 
@@ -612,25 +514,25 @@ Allegato 1.14
   - c. i chiller di processo che funzionano a bassa o media temperatura.
 - 1.2
   Sono esclusi:
-  - a. gli armadi refrigerati di cui all’articolo 1 paragrafo 1 lettere a–o del regolamento (UE) 2015/1095[^73];
+  - a. gli armadi refrigerati di cui all’articolo 1 paragrafo 1 lettere a–o del regolamento (UE) 2015/1095[^61];
   - b. le unità di condensazione di cui all’articolo 1 paragrafo 2 lettere a–c del regolamento (UE) 2015/1095;
   - c. i chiller di processo di cui all’articolo 1 paragrafo 3 lettere a–d del regolamento (UE) 2015/1095.
 - 1.3 Si applicano le definizioni di cui all’articolo 2 e all’allegato I del regolamento (UE) 2015/1095.
 
 ## 2 Esigenze per la commercializzazione e la cessione
 
-- 2.1 Gli apparecchi di cui al numero 1 possono essere commercializzati e ceduti se soddisfano le esigenze dell’articolo 3 del regolamento (UE) 2015/1095[^74].
+- 2.1 Gli apparecchi di cui al numero 1 possono essere commercializzati e ceduti se soddisfano le esigenze dell’articolo 3 del regolamento (UE) 2015/1095[^62].
 - 2.2 Dal 1° luglio 2018 gli apparecchi di cui al numero 1.1 lettere b e c devono soddisfare le esigenze dell’articolo 3 paragrafo 4 lettera c del regolamento (UE) 2015/1095.
 - 2.3 Dal 1° luglio 2019 gli apparecchi di cui al numero 1.1 lettera a devono soddisfare le esigenze dell’articolo 3 paragrafo 4 lettera d del regolamento (UE) 2015/1095.
 
 ## 3 Procedura di valutazione della conformità
 
-- 3.1 Nel quadro della valutazione della conformità, le caratteristiche degli apparecchi rilevanti sotto il profilo del consumo di energia di cui al numero 1 sono misurate e calcolate conformemente alle prescrizioni e ai metodi secondo gli allegati II–VIII del regolamento (UE) 2015/1095[^75]; i documenti tecnici devono contenere i risultati delle misurazioni e dei calcoli effettuati.
+- 3.1 Nel quadro della valutazione della conformità, le caratteristiche degli apparecchi rilevanti sotto il profilo del consumo di energia di cui al numero 1 sono misurate e calcolate conformemente alle prescrizioni e ai metodi secondo gli allegati II–VIII del regolamento (UE) 2015/1095[^63]; i documenti tecnici devono contenere i risultati delle misurazioni e dei calcoli effettuati.
 - 3.2 Nel quadro della verifica della conformità, l’organo di controllo testa un apparecchio conformemente alle prescrizioni e ai metodi di cui al numero 3.1; i valori misurati devono soddisfare le esigenze di cui al numero 2 degli allegati IX, X o XI del regolamento (UE) 2015/1095.
 
 ## 4 Indicazione del consumo di energia ed etichettatura
 
-- 4.1 L’indicazione delle caratteristiche rilevanti sotto il profilo del consumo di energia e l’etichettatura, fatta eccezione per il contrassegno UE, devono essere conformi agli allegati II–VI del regolamento delegato (UE) 2015/1094[^76]. Gli eventuali contrassegni UE già apposti in conformità alle norme UE possono essere mantenuti.
+- 4.1 L’indicazione delle caratteristiche rilevanti sotto il profilo del consumo di energia e l’etichettatura, fatta eccezione per il contrassegno UE, devono essere conformi agli allegati II–VI del regolamento delegato (UE) 2015/1094[^64]. Gli eventuali contrassegni UE già apposti in conformità alle norme UE possono essere mantenuti.
 - 4.2 Per quanto riguarda il calendario per l’entrata in vigore delle nuove etichette e il loro formato si applicano le disposizioni di cui all’articolo 3 numero 2 del regolamento delegato (UE) 2015/1094.
 - 4.3 Le modalità determinanti in caso di vendita su Internet sono disciplinate nell’allegato VII del regolamento delegato (UE) 2015/1094.
 
@@ -648,25 +550,25 @@ Allegato 1.15
 ## 1 Campo d’applicazione
 
 - 1.1 Il presente allegato si applica agli scaldacqua aventi una potenza termica nominale ≤ 400 kW e ai serbatoi di accumulo dell’acqua calda aventi un volume utile ≤ 2000 litri.
-- 1.2 Sono esclusi gli scaldacqua e i serbatoi di accumulo dell’acqua calda di cui all’articolo 1 paragrafo 2 del regolamento (UE) n. 814/2013[^77].
+- 1.2 Sono esclusi gli scaldacqua e i serbatoi di accumulo dell’acqua calda di cui all’articolo 1 paragrafo 2 del regolamento (UE) n. 814/2013[^65].
 - 1.3 Si applicano le definizioni di cui all’articolo 2 e all’allegato I del regolamento (UE) n. 814/2013.
 
 ## 2 Esigenze per la commercializzazione e la cessione
 
-- 2.1 Gli scaldacqua di cui al numero 1 possono essere commercializzati e ceduti se soddisfano le esigenze di cui all’articolo 3 e all’allegato II del regolamento (UE) n. 814/2013[^78].
+- 2.1 Gli scaldacqua di cui al numero 1 possono essere commercializzati e ceduti se soddisfano le esigenze di cui all’articolo 3 e all’allegato II del regolamento (UE) n. 814/2013[^66].
 - 2.2 ...
-- 2.3 I serbatoi di accumulo dell’acqua calda aventi un volume utile ≤ 500 litri possono essere ancora commercializzati e ceduti soltanto se le loro dispersioni non sono superiori ai valori consentiti per gli apparecchi della classe B di cui all’allegato II numero 2 del regolamento delegato (UE) n. 812/2013[^79].
+- 2.3 I serbatoi di accumulo dell’acqua calda aventi un volume utile ≤ 500 litri possono essere ancora commercializzati e ceduti soltanto se le loro dispersioni non sono superiori ai valori consentiti per gli apparecchi della classe B di cui all’allegato II numero 2 del regolamento delegato (UE) n. 812/2013[^67].
 - 2.4 I serbatoi di accumulo dell’acqua calda aventi un volume utile > 500 e ≤ 2000 litri possono essere ancora commercializzati e ceduti soltanto se soddisfano le esigenze di cui all’allegato II numero 2 del regolamento delegato (UE) n. 814/2013.
 
 ## 3 Procedura di valutazione della conformità
 
-- 3.1 Nel quadro della valutazione della conformità, le caratteristiche degli scaldacqua e dei serbatoi di accumulo dell’acqua calda di cui al numero 1 sono misurate e calcolate conformemente alle prescrizioni e ai metodi secondo gli allegati II–IV del regolamento (UE) n. 814/2013[^80]; i documenti tecnici devono contenere i risultati delle misurazioni e dei calcoli effettuati.
+- 3.1 Nel quadro della valutazione della conformità, le caratteristiche degli scaldacqua e dei serbatoi di accumulo dell’acqua calda di cui al numero 1 sono misurate e calcolate conformemente alle prescrizioni e ai metodi secondo gli allegati II–IV del regolamento (UE) n. 814/2013[^68]; i documenti tecnici devono contenere i risultati delle misurazioni e dei calcoli effettuati.
 - 3.2 Nel quadro della verifica della conformità, l’organo di controllo testa uno scaldacqua e un serbatoio di accumulo dell’acqua calda conformemente alle prescrizioni e ai metodi di cui al numero 3.1; i valori misurati devono soddisfare le esigenze secondo l’allegato V numero 2 del regolamento (UE) n. 814/2013.
 
 ## 4 Indicazione del consumo di energia ed etichettatura
 
 -
-  Per gli apparecchi di cui all’articolo 1 del regolamento delegato (UE) n. 812/2013[^81] si applica quanto segue:
+  Per gli apparecchi di cui all’articolo 1 del regolamento delegato (UE) n. 812/2013[^69] si applica quanto segue:
   - a. l’indicazione delle caratteristiche rilevanti sotto il profilo del consumo di energia e l’etichettatura, fatta eccezione per il contrassegno UE, devono essere conformi agli allegati II–VIII del regolamento delegato (UE) n. 812/2013. Gli eventuali contrassegni UE già apposti in conformità alle norme UE possono essere mantenuti;
   - b. per quanto riguarda il calendario per l’entrata in vigore delle nuove etichette e il loro formato si applicano le disposizioni di cui all’articolo 3 del regolamento delegato (UE) n. 812/2013;
   - c. le modalità determinanti in caso di vendita su Internet sono disciplinate nell’allegato X del regolamento delegato (UE) n. 812/2013.
@@ -685,26 +587,26 @@ Allegato 1.16
 ## 1 Campo d’applicazione
 
 - 1.1 Il presente allegato si applica agli apparecchi per il riscaldamento d’ambiente e agli apparecchi di riscaldamento misti (riscaldamento e acqua calda) con una potenza termica nominale ≤ 400 kW.
-- 1.2 Sono esclusi gli apparecchi di riscaldamento e i generatori di calore di cui all’articolo 1 paragrafo 2 del regolamento (UE) n. 813/2013[^82].
+- 1.2 Sono esclusi gli apparecchi di riscaldamento e i generatori di calore di cui all’articolo 1 paragrafo 2 del regolamento (UE) n. 813/2013[^70].
 - 1.3 Si applicano le definizioni di cui all’articolo 2 e all’allegato I del regolamento (UE) n. 813/2013.
 
 ## 2 Esigenze per la commercializzazione e la cessione
 
-- 2.1 Gli apparecchi per il riscaldamento d’ambiente e gli apparecchi di riscaldamento misti di cui al numero 1 possono essere commercializzati e ceduti se soddisfano le esigenze dell’articolo 3 e dell’allegato II del regolamento (UE) n. 813/2013[^83].
+- 2.1 Gli apparecchi per il riscaldamento d’ambiente e gli apparecchi di riscaldamento misti di cui al numero 1 possono essere commercializzati e ceduti se soddisfano le esigenze dell’articolo 3 e dell’allegato II del regolamento (UE) n. 813/2013[^71].
 - 2.2 ...
 
 ## 3 Procedura di valutazione della conformità
 
-- 3.1 Nel quadro della valutazione della conformità, le caratteristiche degli apparecchi per il riscaldamento d’ambiente e degli apparecchi di riscaldamento misti di cui al numero 1 sono misurate e calcolate conformemente alle prescrizioni e ai metodi secondo gli allegati II e III del regolamento (UE) n. 813/2013[^84]; i documenti tecnici devono contenere i risultati delle misurazioni e dei calcoli effettuati.
+- 3.1 Nel quadro della valutazione della conformità, le caratteristiche degli apparecchi per il riscaldamento d’ambiente e degli apparecchi di riscaldamento misti di cui al numero 1 sono misurate e calcolate conformemente alle prescrizioni e ai metodi secondo gli allegati II e III del regolamento (UE) n. 813/2013[^72]; i documenti tecnici devono contenere i risultati delle misurazioni e dei calcoli effettuati.
 - 3.2 Nel quadro della verifica della conformità, l’organo di controllo testa un apparecchio per il riscaldamento d’ambiente e un apparecchio di riscaldamento misto conformemente alle prescrizioni e ai metodi di cui al numero 3.1; i valori misurati devono soddisfare le esigenze secondo l’allegato IV numero 2 del regolamento (UE) n. 813/2013.
 
 ## 4 Indicazione del consumo di energia ed etichettatura
 
 -
-  Per gli apparecchi di cui all’articolo 1 del regolamento delegato (UE) n. 811/2013[^85] si applica quanto segue:
+  Per gli apparecchi di cui all’articolo 1 del regolamento delegato (UE) n. 811/2013[^73] si applica quanto segue:
   - a. l’indicazione delle caratteristiche rilevanti sotto il profilo del consumo di energia e l’etichettatura, fatta eccezione per il contrassegno UE, devono essere conformi agli allegati II, III numeri 1 (apparecchi per il riscaldamento d’ambiente), 2 (apparecchi di riscaldamento misti) e 5–10 nonché IV–VII e IX del regolamento delegato (UE) n. 811/2013. Gli eventuali contrassegni UE già apposti in conformità alle norme UE possono essere mantenuti;
   - b. per quanto riguarda il calendario per l’entrata in vigore delle nuove etichette e il loro formato si applicano le disposizioni di cui all’articolo 3 del regolamento delegato (UE) n. 811/2013;
-  - c. le indicazioni di cui all’allegato II numero 5 lettera c del regolamento (UE) n. 813/2013[^86] devono essere impresse in maniera indelebile sull’apparecchio per il riscaldamento.
+  - c. le indicazioni di cui all’allegato II numero 5 lettera c del regolamento (UE) n. 813/2013[^74] devono essere impresse in maniera indelebile sull’apparecchio per il riscaldamento.
 
 ## 5 Disposizioni transitorie
 
@@ -720,22 +622,22 @@ Allegato 1.17
 ## 1 Campo d’applicazione
 
 - 1.1 Il presente allegato si applica alle unità di ventilazione.
-- 1.2 Sono escluse le unità di ventilazione di cui all’articolo 1 paragrafo 2 del regolamento (UE) n. 1253/2014[^87].
+- 1.2 Sono escluse le unità di ventilazione di cui all’articolo 1 paragrafo 2 del regolamento (UE) n. 1253/2014[^75].
 - 1.3 Si applicano le definizioni di cui all’articolo 2 e all’allegato I del regolamento (UE) n. 1253/2014.
 
 ## 2 Esigenze per la commercializzazione e la cessione
 
-- 2.1 Le unità di ventilazione residenziali di cui al numero 1 possono essere commercializzate e cedute se soddisfano le esigenze di cui all’allegato II del regolamento (UE) n. 1253/2014[^88].
+- 2.1 Le unità di ventilazione residenziali di cui al numero 1 possono essere commercializzate e cedute se soddisfano le esigenze di cui all’allegato II del regolamento (UE) n. 1253/2014[^76].
 - 2.2 Le unità di ventilazione non residenziali di cui al numero 1 possono essere commercializzate e cedute se soddisfano le esigenze di cui all’allegato III del regolamento (UE) n. 1253/2014.
 
 ## 3 Procedura di valutazione della conformità
 
-- 3.1 Nel quadro della valutazione della conformità, le caratteristiche delle unità di ventilazione di cui al numero 1 sono misurate e calcolate conformemente alle prescrizioni e ai metodi secondo gli allegati II, III, VIII e IX del regolamento (UE) n. 1253/2014[^89]; i documenti tecnici devono contenere i risultati delle misurazioni e dei calcoli nonché le informazioni di cui agli allegati IV e V del regolamento (UE) n. 1253/2014.
+- 3.1 Nel quadro della valutazione della conformità, le caratteristiche delle unità di ventilazione di cui al numero 1 sono misurate e calcolate conformemente alle prescrizioni e ai metodi secondo gli allegati II, III, VIII e IX del regolamento (UE) n. 1253/2014[^77]; i documenti tecnici devono contenere i risultati delle misurazioni e dei calcoli nonché le informazioni di cui agli allegati IV e V del regolamento (UE) n. 1253/2014.
 - 3.2 Nel quadro della verifica della conformità, l’organo di controllo testa un’unità di ventilazione conformemente alle prescrizioni e ai metodi di cui al numero 3.1; i valori misurati devono soddisfare le esigenze secondo l’allegato VI numero 2 del regolamento (UE) n. 1253/2014.
 
 ## 4 Indicazione del consumo di energia ed etichettatura
 
-- 4.1 L’indicazione delle caratteristiche rilevanti sotto il profilo del consumo di energia e l’etichettatura, fatta eccezione per il contrassegno UE, devono essere conformi agli allegati II–VIII del regolamento delegato (UE) n. 1254/2014[^90]. Gli eventuali contrassegni UE già apposti in conformità alle norme UE possono essere mantenuti.
+- 4.1 L’indicazione delle caratteristiche rilevanti sotto il profilo del consumo di energia e l’etichettatura, fatta eccezione per il contrassegno UE, devono essere conformi agli allegati II–VIII del regolamento delegato (UE) n. 1254/2014[^78]. Gli eventuali contrassegni UE già apposti in conformità alle norme UE possono essere mantenuti.
 - 4.2 Le modalità determinanti in caso di vendita su Internet sono disciplinate nell’allegato VII del regolamento delegato (UE) n. 1254/2014.
 
 Allegato 1.18
@@ -747,22 +649,22 @@ Allegato 1.18
 ## 1 Campo d’applicazione
 
 - 1.1 Il presente allegato si applica agli apparecchi per il riscaldamento d’ambiente locale per uso domestico con una potenza termica nominale ≤ 50 kW e agli apparecchi per il riscaldamento d’ambiente locale per uso commerciale con una potenza termica nominale del prodotto o di un singolo segmento ≤ 120 kW.
-- 1.2 Sono esclusi gli apparecchi per il riscaldamento d’ambiente locale di cui all’articolo 1 lettere a–g del regolamento (UE) n. 2015/1188[^91].
+- 1.2 Sono esclusi gli apparecchi per il riscaldamento d’ambiente locale di cui all’articolo 1 lettere a–g del regolamento (UE) n. 2015/1188[^79].
 - 1.3 Si applicano le definizioni di cui all’articolo 2 e all’allegato I del regolamento (UE) n. 2015/1188.
 
 ## 2 Esigenze per la commercializzazione e la cessione
 
-- Gli apparecchi per il riscaldamento d’ambiente locale di cui al numero 1 possono essere commercializzati e ceduti se soddisfano le esigenze di cui all’articolo 3 e all’allegato II del regolamento (UE) n. 2015/1188[^92].
+- Gli apparecchi per il riscaldamento d’ambiente locale di cui al numero 1 possono essere commercializzati e ceduti se soddisfano le esigenze di cui all’articolo 3 e all’allegato II del regolamento (UE) n. 2015/1188[^80].
 
 ## 3 Procedura di valutazione della conformità
 
-- 3.1 Nel quadro della valutazione della conformità, le caratteristiche degli apparecchi per il riscaldamento d’ambiente locale di cui al numero 1 sono misurate e calcolate conformemente alle prescrizioni e ai metodi secondo gli allegati II e III del regolamento (UE) n. 2015/1188[^93]; i documenti tecnici devono contenere i risultati delle misurazioni e dei calcoli effettuati.
+- 3.1 Nel quadro della valutazione della conformità, le caratteristiche degli apparecchi per il riscaldamento d’ambiente locale di cui al numero 1 sono misurate e calcolate conformemente alle prescrizioni e ai metodi secondo gli allegati II e III del regolamento (UE) n. 2015/1188[^81]; i documenti tecnici devono contenere i risultati delle misurazioni e dei calcoli effettuati.
 - 3.2 Nel quadro della verifica della conformità, l’organo di controllo testa un apparecchio per il riscaldamento d’ambiente locale conformemente alle prescrizioni e ai metodi di cui al numero 3.1; i valori misurati devono soddisfare le esigenze secondo l’allegato IV numero 2 del regolamento (UE) n. 2015/1188.
 
 ## 4 Indicazione del consumo di energia ed etichettatura
 
 -
-  Per gli apparecchi per il riscaldamento d’ambiente locale con una potenza termica nominale ≤ 50 kW di cui all’articolo 1 del regolamento delegato (UE) n. 2015/1186[^94] si applica quanto segue:
+  Per gli apparecchi per il riscaldamento d’ambiente locale con una potenza termica nominale ≤ 50 kW di cui all’articolo 1 del regolamento delegato (UE) n. 2015/1186[^82] si applica quanto segue:
   - a. l’indicazione delle caratteristiche rilevanti sotto il profilo del consumo di energia e l’etichettatura, fatta eccezione per il contrassegno UE, devono essere conformi agli allegati II–VI e VIII del regolamento delegato (UE) n. 2015/1186. Gli eventuali contrassegni UE già apposti in conformità alle norme UE possono essere mantenuti;
   - b. le modalità determinanti in caso di vendita su Internet sono disciplinate nell’allegato VII del regolamento delegato (UE) n. 2015/1186.
 
@@ -775,22 +677,22 @@ Allegato 1.19
 ## 1 Campo d’applicazione
 
 - 1.1 Il presente allegato si applica agli apparecchi per il riscaldamento d’ambiente locale a combustibile solido con una potenza termica nominale ≤ 50 kW.
-- 1.2 Sono esclusi gli apparecchi per il riscaldamento d’ambiente locale a combustibile solido di cui all’articolo 1 numero 2 del regolamento (UE) n. 2015/1185[^95].
+- 1.2 Sono esclusi gli apparecchi per il riscaldamento d’ambiente locale a combustibile solido di cui all’articolo 1 numero 2 del regolamento (UE) n. 2015/1185[^83].
 - 1.3 Si applicano le definizioni di cui all’articolo 2 e all’allegato I del regolamento (UE) n. 2015/1185.
 
 ## 2 Esigenze per la commercializzazione e la cessione
 
-- Dal 1° gennaio 2022 gli apparecchi per il riscaldamento d’ambiente locale a combustibile solido di cui al numero 1 possono essere commercializzati e ceduti se soddisfano le esigenze di cui all’articolo 3 e all’allegato II del regolamento (UE) n. 2015/1185[^96].
+- Dal 1° gennaio 2022 gli apparecchi per il riscaldamento d’ambiente locale a combustibile solido di cui al numero 1 possono essere commercializzati e ceduti se soddisfano le esigenze di cui all’articolo 3 e all’allegato II del regolamento (UE) n. 2015/1185[^84].
 
 ## 3 Procedura di valutazione della conformità
 
-- 3.1 Nel quadro della valutazione della conformità, le caratteristiche degli apparecchi per il riscaldamento d’ambiente locale a combustibile solido di cui al numero 1 sono misurate e calcolate conformemente alle prescrizioni e ai metodi secondo gli allegati II e III del regolamento (UE) n. 2015/1185[^97]; i documenti tecnici devono contenere i risultati delle misurazioni e dei calcoli effettuati.
+- 3.1 Nel quadro della valutazione della conformità, le caratteristiche degli apparecchi per il riscaldamento d’ambiente locale a combustibile solido di cui al numero 1 sono misurate e calcolate conformemente alle prescrizioni e ai metodi secondo gli allegati II e III del regolamento (UE) n. 2015/1185[^85]; i documenti tecnici devono contenere i risultati delle misurazioni e dei calcoli effettuati.
 - 3.2 Nel quadro della verifica della conformità, l’organo di controllo testa un apparecchio per il riscaldamento d’ambiente locale a combustibile solido conformemente alle prescrizioni e ai metodi di cui al numero 3.1; i valori misurati devono soddisfare le esigenze secondo l’allegato IV numero 2 del regolamento (UE) n. 2015/1185.
 
 ## 4 Indicazione del consumo di energia ed etichettatura
 
 -
-  Per gli apparecchi per il riscaldamento d’ambiente locale a combustibile solido di cui all’articolo 1 del regolamento delegato (UE) n. 2015/1186[^98] si applica quanto segue:
+  Per gli apparecchi per il riscaldamento d’ambiente locale a combustibile solido di cui all’articolo 1 del regolamento delegato (UE) n. 2015/1186[^86] si applica quanto segue:
   - a. l’indicazione delle caratteristiche rilevanti sotto il profilo del consumo di energia e l’etichettatura, fatta eccezione per il contrassegno UE, devono essere conformi agli allegati II–VI e VIII del regolamento delegato (UE) n. 2015/1186. Gli eventuali contrassegni UE già apposti in conformità alle norme UE possono essere mantenuti;
   - b. le modalità determinanti in caso di vendita su Internet sono disciplinate nell’allegato VII del regolamento delegato (UE) n. 2015/1186.
 
@@ -807,7 +709,7 @@ Allegato 1.20
 ## 1 Campo d’applicazione
 
 - 1.1 Il presente allegato si applica alle caldaie a combustibile solido con una potenza termica nominale ≤ 500 kW.
-- 1.2 Sono escluse le caldaie a combustibile solido di cui all’articolo 1 numero 2 del regolamento (UE) n. 2015/1189[^99].
+- 1.2 Sono escluse le caldaie a combustibile solido di cui all’articolo 1 numero 2 del regolamento (UE) n. 2015/1189[^87].
 - 1.3 Si applicano le definizioni di cui all’articolo 2 e all’allegato I del regolamento (UE) n. 2015/1189.
 
 ## 2 Esigenze per la commercializzazione e la cessione
@@ -816,13 +718,13 @@ Allegato 1.20
 
 ## 3 Procedura di valutazione della conformità
 
-- 3.1 Nel quadro della valutazione della conformità, le caratteristiche delle caldaie a combustibile solido di cui al numero 1 sono misurate e calcolate conformemente alle prescrizioni e ai metodi secondo gli allegati II e III del regolamento (UE) n. 2015/1189[^100]; i documenti tecnici devono contenere i risultati delle misurazioni e dei calcoli effettuati.
+- 3.1 Nel quadro della valutazione della conformità, le caratteristiche delle caldaie a combustibile solido di cui al numero 1 sono misurate e calcolate conformemente alle prescrizioni e ai metodi secondo gli allegati II e III del regolamento (UE) n. 2015/1189[^88]; i documenti tecnici devono contenere i risultati delle misurazioni e dei calcoli effettuati.
 - 3.2 Nel quadro della verifica della conformità, l’organo di controllo testa una caldaia a combustibile solido conformemente alle prescrizioni e ai metodi di cui al numero 3.1; i valori misurati devono soddisfare le esigenze secondo l’allegato IV numero 2 del regolamento (UE) n. 2015/1189.
 
 ## 4 Indicazione del consumo di energia ed etichettatura
 
 -
-  Per le caldaie a combustibile solido con una potenza termica nominale ≤ 70 kW di cui all’articolo 1 del regolamento delegato (UE) n. 2015/1187[^101] si applica quanto segue:
+  Per le caldaie a combustibile solido con una potenza termica nominale ≤ 70 kW di cui all’articolo 1 del regolamento delegato (UE) n. 2015/1187[^89] si applica quanto segue:
   - a. l’indicazione delle caratteristiche rilevanti sotto il profilo del consumo di energia e l’etichettatura, fatta eccezione per il contrassegno UE, devono essere conformi agli allegati II–VI, VIII e IX del regolamento delegato (UE) n. 2015/1187. Gli eventuali contrassegni UE già apposti in conformità alle norme UE possono essere mantenuti;
   - b. per il calendario dell’entrata in vigore delle nuove etichette e della loro impostazione si applicano le disposizioni in materia di etichettatura di cui all’articolo 3 del regolamento delegato (UE) n. 2015/1187;
   - c. le modalità determinanti in caso di vendita su Internet sono disciplinate nell’allegato VII del regolamento delegato (UE) n. 2015/1187.
@@ -840,7 +742,7 @@ Allegato 1.21
 
 ## 1 Campo d’applicazione
 
-- 1.1 Il presente allegato si applica agli apparecchi di refrigerazione con funzione di vendita diretta con raccordo alla rete di cui all’articolo 1 paragrafo 1 del regolamento (UE) 2019/2024[^102].
+- 1.1 Il presente allegato si applica agli apparecchi di refrigerazione con funzione di vendita diretta con raccordo alla rete di cui all’articolo 1 paragrafo 1 del regolamento (UE) 2019/2024[^90].
 - 1.2 Sono esclusi gli apparecchi di cui all’articolo 1 paragrafo 2 del regolamento (UE) 2019/2024.
 - 1.3 Dalle esigenze secondo l’allegato II articoli 1 e 3 lettera k sono esclusi gli apparecchi di cui all’articolo 1 paragrafo 3 del regolamento (UE) 2019/2024.
 - 1.4 Si applicano le definizioni di cui all’articolo 2 e all’allegato I del regolamento (UE) 2019/2024.
@@ -855,7 +757,7 @@ Allegato 1.21
 
 ## 3 Procedura di valutazione della conformità
 
-- 3.1 Nel quadro della valutazione della conformità, le caratteristiche degli apparecchi di refrigerazione con funzione di vendita diretta rilevanti sotto il profilo del consumo di energia di cui al numero 1 sono misurate e calcolate conformemente alle prescrizioni e ai metodi secondo gli allegati II e III del regolamento (UE) 2019/2024 nonché gli allegati II e IV del regolamento delegato (UE) 2019/2018[^103]; i documenti tecnici devono contenere i risultati delle misurazioni e dei calcoli effettuati.
+- 3.1 Nel quadro della valutazione della conformità, le caratteristiche degli apparecchi di refrigerazione con funzione di vendita diretta rilevanti sotto il profilo del consumo di energia di cui al numero 1 sono misurate e calcolate conformemente alle prescrizioni e ai metodi secondo gli allegati II e III del regolamento (UE) 2019/2024 nonché gli allegati II e IV del regolamento delegato (UE) 2019/2018[^91]; i documenti tecnici devono contenere i risultati delle misurazioni e dei calcoli effettuati.
 - 3.2 Nel quadro della verifica della conformità, l’organo di controllo testa un apparecchio di refrigerazione con funzione di vendita diretta conformemente alle prescrizioni e ai metodi di cui al numero 3.1; i valori misurati devono soddisfare le esigenze secondo l’allegato IV numero 2 del regolamento (UE) 2019/2024 nonché l’allegato IX numero 2 del regolamento delegato (UE) 2019/2018.
 
 ## 4 Indicazione del consumo di energia ed etichettatura
@@ -869,6 +771,41 @@ Allegato 1.21
 - 5.1 Gli apparecchi di refrigerazione con funzione di vendita diretta che non soddisfano le esigenze valide dal 1° marzo 2021 non possono più essere commercializzati a partire da questa data. Possono essere ceduti fino al 31 dicembre 2021.
 - 5.2 Gli apparecchi di refrigerazione con funzione di vendita diretta che non soddisfano le esigenze valide dal 1° settembre 2023 non possono più essere commercializzati a partire da questa data. Possono essere ceduti fino al 30 giugno 2024.
 
+Allegato 1.22
+
+(art. 4 cpv. 1, 5 cpv. 1, 6 cpv. 1, 7 cpv. 1, 8 cpv. 1)
+
+# Esigenze per l’efficienza energetica, la commercializzazione e la cessione di sorgenti luminose e di unità di alimentazione separate
+
+## 1 Campo d’applicazione
+
+- 1.1 Il presente allegato si applica alle sorgenti luminose e alle unità di alimentazione separate di cui all’articolo 1 paragrafo 1 del regolamento (UE) 2019/2020[^92].
+- 1.2 Sono esclusi gli apparecchi di cui all’articolo 1 paragrafo 2 del regolamento (UE) 2019/2020.
+- 1.3 Agli apparecchi di cui all’articolo 1 paragrafo 3 del regolamento (UE) 2019/2020 si applicano le esigenze definite nell’allegato II articolo 3 lettera e del regolamento (UE) 2019/2020.
+- 1.4 Si applicano le definizioni di cui all’articolo 2 e all’allegato I del regolamento (UE) 2019/2020.
+
+## 2 Esigenze per la commercializzazione e la cessione
+
+- 2.1 Le sorgenti luminose e le unità di alimentazione separate di cui al numero 1 possono essere commercializzate e cedute se soddisfano le esigenze di cui agli articoli 3 e 4 e all’allegato II del regolamento (UE) 2019/2020, ad eccezione del numero 3 lettera b paragrafo 1 lettera n nonché lettera c paragrafo 1 lettera f.
+
+## 3 Procedura di valutazione della conformità
+
+- 3.1 Nel quadro della valutazione della conformità, le caratteristiche delle sorgenti luminose e delle unità di alimentazione separate rilevanti sotto il profilo del consumo di energia di cui al numero 1 sono misurate e calcolate conformemente alle prescrizioni e ai metodi secondo gli allegati II, III e V del regolamento (UE) 2019/2020 nonché l’allegato II del regolamento delegato (UE) 2019/2015[^93]; i documenti tecnici devono contenere i risultati delle misurazioni e dei calcoli effettuati.
+- 3.2 Nel quadro della verifica della conformità, l’organo di controllo testa una sorgente luminosa o un’unità di alimentazione separata conformemente alle prescrizioni e ai metodi di cui al numero 3.1; i valori misurati devono soddisfare le esigenze secondo l’allegato IV numeri 1 e 2 del regolamento (UE) 2019/2020 nonché l’allegato IX numero 2 del regolamento delegato (UE) 2019/2015.
+
+## 4 Indicazione del consumo di energia ed etichettatura
+
+- 4.1 L’indicazione delle caratteristiche rilevanti sotto il profilo del consumo di energia e l’etichettatura, fatta eccezione per il contrassegno UE e il codice QR, devono essere conformi agli allegati I–IV e VI del regolamento dele-gato (UE) 2019/2015. Gli eventuali contrassegni UE e i codici QR già apposti in conformità alle norme UE possono essere mantenuti.
+- 4.2 Le prescrizioni relative alle informazioni da comunicare nei messaggi pubblicitari visivi, nel materiale tecnico-promozionale per la vendita a distanza e la televendita sono disciplinate nell’allegato VII del regolamento delegato (UE) 2019/2015.
+- 4.3 Le modalità determinanti in caso di vendita su Internet sono disciplinate nell’allegato VIII del regolamento delegato (UE) 2019/2015.
+
+## 5 Disposizioni transitorie
+
+- 5.1 Le sorgenti luminose e le unità di alimentazione separate che non soddisfano le esigenze valide dal 1° settembre 2021 non possono più essere commercializzate a partire da questa data. Possono essere cedute fino al 31 dicembre 2022.
+- 5.2 Le sorgenti luminose che non soddisfano le esigenze valide dal 1° settembre 2023 non possono più essere commercializzate a partire da questa data. Possono essere cedute fino al 31 agosto 2025.
+- 5.3 Le sorgenti luminose che non soddisfano le esigenze di etichettatura di cui al numero 4 non possono più essere commercializzate a partire dall’entrata in vigore delle nuove etichette. Possono essere cedute fino al 31 dicembre 2022.
+- [tab]
+
 Allegato 2.1
 
 (art. 4 cpv. 1, 5 cpv. 1, 6 cpv. 1, 7 cpv. 1, 8 cpv. 1)
@@ -877,29 +814,29 @@ Allegato 2.1
 
 ## 1 Campo d’applicazione
 
-- 1.1 Il presente allegato si applica alle apparecchiature elettriche ed elettroniche domestiche e da ufficio conformemente all’articolo 1 del regolamento (CE) n. 1275/2008[^104].
+- 1.1 Il presente allegato si applica alle apparecchiature elettriche ed elettroniche domestiche e da ufficio conformemente all’articolo 1 del regolamento (CE) n. 1275/2008[^94].
 - 1.2
   Sono esclusi:
-  - a. le apparecchiature di tecnologia dell’informazione che non sono conformi alla classe B della norma EN 55022:2006[^105];
+  - a. le apparecchiature di tecnologia dell’informazione che non sono conformi alla classe B della norma EN 55022:2006[^95];
   - b. le apparecchiature di tecnologia dell’informazione che sono progettate per essere usate con una tensione nominale > 300 volt;
   - c. le apparecchiature elettriche ed elettroniche domestiche o da ufficio commercializzate con un alimentatore esterno a bassa tensione, con una tensione di uscita < 6 volt e un’intensità di corrente di uscita ≥ 550 milliampere;
-  - d. i computer da tavolo (desktop), i computer da tavolo integrati (desktop integrati) e i computer portatili (notebook) conformemente all’articolo 4 del regolamento (UE) n. 617/2013[^106];
-  - e. i televisori di cui all’articolo 7 del regolamento (CE) n. 642/2009[^107].
+  - d. i computer da tavolo (desktop), i computer da tavolo integrati (desktop integrati) e i computer portatili (notebook) conformemente all’articolo 4 del regolamento (UE) n. 617/2013[^96];
+  - e. i televisori di cui all’articolo 7 del regolamento (CE) n. 642/2009[^97].
 - 1.3 Si applicano le definizioni di cui all’articolo 2 e all’allegato I del regolamento (CE) n. 1275/2008.
 
 ## 2 Esigenze per la commercializzazione e la cessione
 
-- 2.1 Le apparecchiature domestiche e da ufficio di cui al numero 1 possono essere commercializzate e cedute se soddisfano le esigenze di cui all’allegato II del regolamento (CE) n. 1275/2008[^108].
+- 2.1 Le apparecchiature domestiche e da ufficio di cui al numero 1 possono essere commercializzate e cedute se soddisfano le esigenze di cui all’allegato II del regolamento (CE) n. 1275/2008[^98].
 - 2.2 ...
 
 ## 3 Procedura di valutazione della conformità
 
-- 3.1 Nel quadro della valutazione della conformità, le caratteristiche delle apparecchiature domestiche e da ufficio rilevanti sotto il profilo del consumo di energia di cui al numero 1 sono misurate e calcolate conformemente alle prescrizioni e ai metodi secondo l’allegato II del regolamento (CE) n. 1275/2008[^109]; i documenti tecnici devono contenere i risultati delle misurazioni e dei calcoli effettuati.
+- 3.1 Nel quadro della valutazione della conformità, le caratteristiche delle apparecchiature domestiche e da ufficio rilevanti sotto il profilo del consumo di energia di cui al numero 1 sono misurate e calcolate conformemente alle prescrizioni e ai metodi secondo l’allegato II del regolamento (CE) n. 1275/2008[^99]; i documenti tecnici devono contenere i risultati delle misurazioni e dei calcoli effettuati.
 - 3.2 Nel quadro della verifica della conformità, l’organo di controllo testa un’apparecchiatura domestica e un’apparecchiatura da ufficio conformemente alle prescrizioni e ai metodi di cui al numero 3.1; i valori misurati devono soddisfare le esigenze secondo l’allegato III numero 1 paragrafo 2 e numero 2 del regolamento (CE) n. 1275/2008.
 
 ## 4 Indicazione del consumo di energia
 
-- Le apparecchiature domestiche e da ufficio collegate in rete, ovvero gli apparecchi che possono connettersi a una rete o che dispongono di una o più porte di rete devono soddisfare le esigenze in materia d’informazione sui prodotti dell’allegato II numero 7 del regolamento (CE) n. 1275/2008[^110].
+- Le apparecchiature domestiche e da ufficio collegate in rete, ovvero gli apparecchi che possono connettersi a una rete o che dispongono di una o più porte di rete devono soddisfare le esigenze in materia d’informazione sui prodotti dell’allegato II numero 7 del regolamento (CE) n. 1275/2008[^100].
 
 Allegato 2.2
 
@@ -909,7 +846,7 @@ Allegato 2.2
 
 ## 1 Campo d’applicazione
 
-- 1.1 Il presente allegato si applica agli alimentatori esterni con raccordo alla rete di cui all’articolo 1 paragrafo 1 del regolamento (UE) 2019/1782[^111].
+- 1.1 Il presente allegato si applica agli alimentatori esterni con raccordo alla rete di cui all’articolo 1 paragrafo 1 del regolamento (UE) 2019/1782[^101].
 - 1.2 Sono esclusi gli apparecchi di cui all’articolo 1 paragrafo 2 del regolamento (UE) 2019/1782.
 - 1.3 Si applicano le definizioni di cui all’articolo 2 del regolamento (UE) 2019/1782.
 
@@ -938,7 +875,7 @@ Allegato 2.3
 
 ## 1 Campo d’applicazione
 
-- 1.1 Il presente allegato si applica ai computer di cui all’articolo 1 paragrafo 2 del regolamento (UE) n. 617/2013[^112].
+- 1.1 Il presente allegato si applica ai computer di cui all’articolo 1 paragrafo 2 del regolamento (UE) n. 617/2013[^102].
 - 1.2 Sono esclusi i gruppi di prodotti di cui all’articolo 1 paragrafo 3 del regolamento (UE) n. 617/2013.
 - 1.3 Si applicano le definizioni di cui all’articolo 2 e all’allegato I del regolamento (UE) n. 617/2013.
 
@@ -965,19 +902,19 @@ Allegato 2.4
 
 -
   Il presente allegato si applica agli apparecchi con raccordo alla rete per la ricezione, la decodifica e la registrazione di trasmissioni radiotelevisive nonché per i processi interattivi o per servizi simili. Si applica ai seguenti apparecchi:
-  - a. set top box complessi ai sensi degli allegati B ed F del *Voluntary Industry Agreement to improve the energy consumption of Complex Set Top Boxes within the EU* (versione 3.1) del 19 giugno 2013[^113];
-  - b. ricevitori digitali semplici (set top box) ai sensi degli articoli 1 e 2 del regolamento (CE) n. 107/2009[^114].
+  - a. set top box complessi ai sensi degli allegati B ed F del *Voluntary Industry Agreement to improve the energy consumption of Complex Set Top Boxes within the EU* (versione 3.1) del 19 giugno 2013[^103];
+  - b. ricevitori digitali semplici (set top box) ai sensi degli articoli 1 e 2 del regolamento (CE) n. 107/2009[^104].
 
 ## 2 Esigenze per la commercializzazione e la cessione
 
-- 2.1 I set top box di cui al numero 1 lettera a possono essere commercializzati e ceduti se soddisfano le esigenze del *Voluntary Industry Agreement to improve the energy consumption of Complex Set Top Boxes within the EU* (versione 3.1) del 19 giugno 2013[^115].
+- 2.1 I set top box di cui al numero 1 lettera a possono essere commercializzati e ceduti se soddisfano le esigenze del *Voluntary Industry Agreement to improve the energy consumption of Complex Set Top Boxes within the EU* (versione 3.1) del 19 giugno 2013[^105].
 - 2.2 I set top box di cui al numero 1 lettera a devono inoltre soddisfare le esigenze relative all’efficienza energetica nei modi stand-by e spento definite nell’allegato 2.1 della presente ordinanza.
-- 2.3 I set top box di cui al numero 1 lettera b possono essere commercializzati se soddisfano le esigenze di cui all’allegato I numeri 2–4 e 7 del regolamento (CE) n. 107/2009[^116].
+- 2.3 I set top box di cui al numero 1 lettera b possono essere commercializzati se soddisfano le esigenze di cui all’allegato I numeri 2–4 e 7 del regolamento (CE) n. 107/2009[^106].
 
 ## 3 Procedura di valutazione della conformità
 
-- 3.1 Nel quadro della valutazione della conformità, le caratteristiche dei set top box rilevanti sotto il profilo del consumo di energia di cui al numero 1 lettera a sono misurate e calcolate conformemente alle prescrizioni e ai metodi secondo li allegati C ed E del *Voluntary Industry Agreement to improve the energy consumption of Complex Set Top Boxes within the EU* (versione 3.1) del 19 giugno 2013[^117]; i documenti tecnici devono contenere i risultati delle misurazioni e dei calcoli effettuati.
-- 3.2 Nel quadro della valutazione della conformità, le caratteristiche dei set top box rilevanti sotto il profilo del consumo di energia di cui al numero 1 lettera b sono misurate e calcolate conformemente alle prescrizioni e ai metodi secondo l’allegato I del regolamento (CE) n. 107/2009[^118]; i documenti tecnici devono contenere i risultati delle misurazioni e dei calcoli effettuati.
+- 3.1 Nel quadro della valutazione della conformità, le caratteristiche dei set top box rilevanti sotto il profilo del consumo di energia di cui al numero 1 lettera a sono misurate e calcolate conformemente alle prescrizioni e ai metodi secondo li allegati C ed E del *Voluntary Industry Agreement to improve the energy consumption of Complex Set Top Boxes within the EU* (versione 3.1) del 19 giugno 2013[^107]; i documenti tecnici devono contenere i risultati delle misurazioni e dei calcoli effettuati.
+- 3.2 Nel quadro della valutazione della conformità, le caratteristiche dei set top box rilevanti sotto il profilo del consumo di energia di cui al numero 1 lettera b sono misurate e calcolate conformemente alle prescrizioni e ai metodi secondo l’allegato I del regolamento (CE) n. 107/2009[^108]; i documenti tecnici devono contenere i risultati delle misurazioni e dei calcoli effettuati.
 - 3.3 Nel quadro della verifica della conformità dei set top box di cui al numero 1 lettera a, l’organo di controllo testa un set top box conformemente alle prescrizioni e ai metodi di cui al numero 3.1; i valori misurati non possono superare i valori prescritti del *Voluntary Industry Agreement to improve the energy consumption of Complex Set Top Boxes within the EU* (versione 3.1) del 19 giugno 2013.
 - 3.4 Nel quadro della verifica della conformità dei set top box di cui al numero 1 lettera b, l’organo di controllo testa un set top box conformemente alle prescrizioni e ai metodi di cui al numero 3.2; i valori misurati devono soddisfare le esigenze secondo l’allegato II del regolamento (CE) n. 107/2009.
 
@@ -995,21 +932,21 @@ Allegato 2.5
 
 - 1.1 Il presente allegato si applica ai piani cottura elettrici per uso domestico con raccordo alla rete, compresi quelli venduti per scopi non domestici.
 - 1.2 Sono esclusi i piani cottura per uso domestico che possono essere alimentati anche con altre fonti di energia.
-- 1.3 Si applicano le definizioni di cui all’articolo 2 del regolamento (UE) n. 66/2014[^119].
+- 1.3 Si applicano le definizioni di cui all’articolo 2 del regolamento (UE) n. 66/2014[^109].
 
 ## 2 Esigenze per la commercializzazione e la cessione
 
-- 2.1 I piani cottura per uso domestico di cui al numero 1 possono essere commercializzati e ceduti se soddisfano le esigenze di cui all’allegato I numero 1.2 del regolamento (UE) n. 66/2014[^120].
+- 2.1 I piani cottura per uso domestico di cui al numero 1 possono essere commercializzati e ceduti se soddisfano le esigenze di cui all’allegato I numero 1.2 del regolamento (UE) n. 66/2014[^110].
 - 2.2 ...
 
 ## 3 Procedura di valutazione della conformità
 
-- 3.1 Nel quadro della valutazione della conformità, le caratteristiche dei piani cottura per uso domestico rilevanti sotto il profilo del consumo di energia di cui al numero 1 sono misurate e calcolate conformemente alle prescrizioni e ai metodi secondo gli allegati I numeri 1.2 e 2.2 e II numero 2 del regolamento (UE) n. 66/2014[^121]; i documenti tecnici devono contenere i risultati delle misurazioni e dei calcoli effettuati.
+- 3.1 Nel quadro della valutazione della conformità, le caratteristiche dei piani cottura per uso domestico rilevanti sotto il profilo del consumo di energia di cui al numero 1 sono misurate e calcolate conformemente alle prescrizioni e ai metodi secondo gli allegati I numeri 1.2 e 2.2 e II numero 2 del regolamento (UE) n. 66/2014[^111]; i documenti tecnici devono contenere i risultati delle misurazioni e dei calcoli effettuati.
 - 3.2 Nel quadro della verifica della conformità, l’organo di controllo testa un piano cottura per uso domestico conformemente alle prescrizioni e ai metodi di cui al numero 3.1; i valori misurati devono soddisfare le esigenze secondo l’allegato III numero 2 del regolamento (UE) n. 66/2014.
 
 ## 4 Indicazione del consumo di energia
 
-- L’indicazione delle caratteristiche rilevanti sotto il profilo del consumo di energia e l’etichettatura devono essere conformi all’allegato I numero 2 del regolamento (UE) n. 66/2014[^122].
+- L’indicazione delle caratteristiche rilevanti sotto il profilo del consumo di energia e l’etichettatura devono essere conformi all’allegato I numero 2 del regolamento (UE) n. 66/2014[^112].
 
 Allegato 2.6
 
@@ -1020,21 +957,21 @@ Allegato 2.6
 ## 1 Campo d’applicazione
 
 - 1.1 Il presente allegato si applica ai ventilatori a motore la cui potenza elettrica di ingresso è compresa tra 0,125 e 500 kW.
-- 1.2 Sono esclusi i ventilatori di cui all’articolo 1 numeri 2 e 3 del regolamento (UE) n. 327/2011[^123].
+- 1.2 Sono esclusi i ventilatori di cui all’articolo 1 numeri 2 e 3 del regolamento (UE) n. 327/2011[^113].
 - 1.3 Si applicano le definizioni di cui all’articolo 2 del regolamento (UE) n. 327/2011.
 
 ## 2 Esigenze per la commercializzazione
 
-- I ventilatori di cui al numero 1 possono essere commercializzati e ceduti se soddisfano le esigenze di cui all’articolo 3 e all’allegato I del regolamento (UE) n. 327/2011[^124].
+- I ventilatori di cui al numero 1 possono essere commercializzati e ceduti se soddisfano le esigenze di cui all’articolo 3 e all’allegato I del regolamento (UE) n. 327/2011[^114].
 
 ## 3 Procedura di valutazione della conformità
 
-- 3.1 Nel quadro della valutazione della conformità, le caratteristiche dei ventilatori rilevanti sotto il profilo del consumo di energia di cui al numero 1 sono misurate e calcolate conformemente alle prescrizioni e ai metodi secondo gli allegati I e II del regolamento (UE) n. 327/2011[^125]; i documenti tecnici devono contenere i risultati delle misurazioni e dei calcoli effettuati.
+- 3.1 Nel quadro della valutazione della conformità, le caratteristiche dei ventilatori rilevanti sotto il profilo del consumo di energia di cui al numero 1 sono misurate e calcolate conformemente alle prescrizioni e ai metodi secondo gli allegati I e II del regolamento (UE) n. 327/2011[^115]; i documenti tecnici devono contenere i risultati delle misurazioni e dei calcoli effettuati.
 - 3.2 Nel quadro della verifica della conformità, l’organo di controllo testa un ventilatore conformemente alle prescrizioni e ai metodi di cui al numero 3.1; i valori misurati devono soddisfare le esigenze secondo l’allegato III numero 2 del regolamento (UE) n. 327/2011.
 
 ## 4 Indicazione del consumo di energia
 
-- L’indicazione delle caratteristiche rilevanti sotto il profilo del consumo di energia e l’etichettatura devono essere conformi all’allegato I numero 3 del regolamento (UE) n. 327/2011[^126].
+- L’indicazione delle caratteristiche rilevanti sotto il profilo del consumo di energia e l’etichettatura devono essere conformi all’allegato I numero 3 del regolamento (UE) n. 327/2011[^116].
 
 Allegato 2.7
 
@@ -1044,7 +981,7 @@ Allegato 2.7
 
 ## 1 Campo d’applicazione
 
-- 1.1 Il presente allegato si applica ai motori e ai convertitori di frequenza di cui all’articolo 2 paragrafo 1 del regolamento (UE) 2019/1781[^127].
+- 1.1 Il presente allegato si applica ai motori e ai convertitori di frequenza di cui all’articolo 2 paragrafo 1 del regolamento (UE) 2019/1781[^117].
 - 1.2 Dalle esigenze secondo l’allegato I articoli 1 e 2 numeri 1, 2, 5–11 e 13 sono esclusi gli apparecchi di cui all’articolo 2 paragrafi 2 e 3 del regolamento (UE) 2019/1781.
 - 1.3 Si applicano le definizioni di cui all’articolo 3 del regolamento (UE) 2019/1781.
 
@@ -1077,21 +1014,21 @@ Allegato 2.8
 ## 1 Campo d’applicazione
 
 - 1.1 Il presente allegato si applica ai circolatori senza premistoppa con raccordo alla rete.
-- 1.2 Sono esclusi gli apparecchi di cui all’articolo 1 paragrafo 2 del regolamento (CE) n. 641/2009[^128].
+- 1.2 Sono esclusi gli apparecchi di cui all’articolo 1 paragrafo 2 del regolamento (CE) n. 641/2009[^118].
 - 1.3 Si applicano le definizioni di cui all’articolo 2 del regolamento (CE) n. 641/2009.
 
 ## 2 Esigenze per la commercializzazione
 
-- I circolatori senza premistoppa di cui al numero 1 possono essere commercializzati e ceduti se soddisfano le esigenze di cui all’allegato I del regolamento (CE) n. 641/2009[^129].
+- I circolatori senza premistoppa di cui al numero 1 possono essere commercializzati e ceduti se soddisfano le esigenze di cui all’allegato I del regolamento (CE) n. 641/2009[^119].
 
 ## 3 Procedura di valutazione della conformità
 
-- 3.1 Nel quadro della valutazione della conformità, le caratteristiche dei circolatori senza premistoppa rilevanti sotto il profilo del consumo di energia di cui al numero 1 sono misurate e calcolate conformemente alle prescrizioni e ai metodi secondo l’allegato II del regolamento (CE) n. 641/2009[^130]; i documenti tecnici devono contenere i risultati delle misurazioni e dei calcoli effettuati.
+- 3.1 Nel quadro della valutazione della conformità, le caratteristiche dei circolatori senza premistoppa rilevanti sotto il profilo del consumo di energia di cui al numero 1 sono misurate e calcolate conformemente alle prescrizioni e ai metodi secondo l’allegato II del regolamento (CE) n. 641/2009[^120]; i documenti tecnici devono contenere i risultati delle misurazioni e dei calcoli effettuati.
 - 3.2 Nel quadro della verifica della conformità, l’organo di controllo testa un circolatore senza premistoppa conformemente alle prescrizioni e ai metodi di cui al numero 3.1; i valori misurati devono soddisfare le esigenze secondo l’allegato III numero 2 del regolamento (CE) n. 641/2009.
 
 ## 4 Indicazione del consumo di energia
 
-- L’indicazione delle caratteristiche rilevanti sotto il profilo del consumo di energia e altre informazioni sul prodotto devono essere conformi all’allegato I numero 2 del regolamento (CE) n. 641/2009[^131].
+- L’indicazione delle caratteristiche rilevanti sotto il profilo del consumo di energia e altre informazioni sul prodotto devono essere conformi all’allegato I numero 2 del regolamento (CE) n. 641/2009[^121].
 
 Allegato 2.9
 
@@ -1102,21 +1039,21 @@ Allegato 2.9
 ## 1 Campo d’applicazione
 
 - 1.1 Il presente allegato si applica alle pompe per acqua.
-- 1.2 Sono escluse le pompe per acqua di cui all’articolo 1 numero 2 del regolamento (UE) n. 547/2012[^132].
+- 1.2 Sono escluse le pompe per acqua di cui all’articolo 1 numero 2 del regolamento (UE) n. 547/2012[^122].
 - 1.3 Si applicano le definizioni di cui all’articolo 2 e all’allegato I del regolamento (UE) n. 547/2012.
 
 ## 2 Esigenze per la commercializzazione e la cessione
 
-- Le pompe per acqua di cui al numero 1 possono essere commercializzate e cedute se soddisfano le esigenze di cui all’allegato II del regolamento (UE) n. 547/2012[^133].
+- Le pompe per acqua di cui al numero 1 possono essere commercializzate e cedute se soddisfano le esigenze di cui all’allegato II del regolamento (UE) n. 547/2012[^123].
 
 ## 3 Procedura di valutazione della conformità
 
-- 3.1 Nel quadro della valutazione della conformità, le caratteristiche delle pompe per acqua rilevanti sotto il profilo del consumo di energia di cui al numero 1 sono misurate e calcolate conformemente alle prescrizioni e ai metodi secondo l’allegato III del regolamento (UE) n. 547/2012[^134]; i documenti tecnici devono contenere i risultati delle misurazioni e dei calcoli effettuati.
+- 3.1 Nel quadro della valutazione della conformità, le caratteristiche delle pompe per acqua rilevanti sotto il profilo del consumo di energia di cui al numero 1 sono misurate e calcolate conformemente alle prescrizioni e ai metodi secondo l’allegato III del regolamento (UE) n. 547/2012[^124]; i documenti tecnici devono contenere i risultati delle misurazioni e dei calcoli effettuati.
 - 3.2 Nel quadro della verifica della conformità, l’organo di controllo testa una pompa per acqua conformemente alle prescrizioni e ai metodi di cui al numero 3.1; i valori misurati devono soddisfare le esigenze secondo l’allegato IV numero 2 del regolamento (UE) n. 547/2012.
 
 ## 4 Indicazione del consumo di energia
 
-- L’indicazione delle caratteristiche rilevanti sotto il profilo del consumo di energia e altre informazioni sul prodotto devono essere conformi all’allegato II numero 2 del regolamento (UE) n. 547/2012[^135].
+- L’indicazione delle caratteristiche rilevanti sotto il profilo del consumo di energia e altre informazioni sul prodotto devono essere conformi all’allegato II numero 2 del regolamento (UE) n. 547/2012[^125].
 
 Allegato 2.10
 
@@ -1127,27 +1064,27 @@ Allegato 2.10
 ## 1 Campo d’applicazione
 
 - 1.1 Il presente allegato si applica ai trasformatori di potenza con una potenza nominale minima di 1 kVA utilizzati nelle reti di trasporto e di distribuzione dell’energia elettrica a 50 Hz e nelle applicazioni industriali.
-- 1.2 Sono esclusi i trasformatori di potenza di cui all’articolo 1 paragrafo 2 del regolamento (UE) n. 548/2014[^136].
+- 1.2 Sono esclusi i trasformatori di potenza di cui all’articolo 1 paragrafo 2 del regolamento (UE) n. 548/2014[^126].
 - 1.3 Si applicano le definizioni di cui all’articolo 2 del regolamento (UE) n. 548/2014.
 
 ## 2 Esigenze per la commercializzazione e la cessione
 
-- 2.1 I trasformatori di potenza di cui al numero 1 possono essere commercializzati e ceduti se soddisfano le esigenze di cui all’allegato I del regolamento (UE) n. 548/2014[^137].
+- 2.1 I trasformatori di potenza di cui al numero 1 possono essere commercializzati e ceduti se soddisfano le esigenze di cui all’allegato I del regolamento (UE) n. 548/2014[^127].
 - 2.2 Dal 1° luglio 2021 si devono soddisfare le esigenze della seconda fase di cui all’allegato I del regolamento (UE) n. 548/2014.
 
 ## 3 Procedura di valutazione della conformità
 
-- 3.1 Nel quadro della valutazione della conformità, le caratteristiche dei trasformatori di potenza rilevanti sotto il profilo del consumo di energia di cui al numero 1 sono misurate e calcolate conformemente alle prescrizioni e ai metodi secondo gli allegati I e II del regolamento (UE) n. 548/2014[^138]; i documenti tecnici devono contenere i risultati delle misurazioni e dei calcoli effettuati.
+- 3.1 Nel quadro della valutazione della conformità, le caratteristiche dei trasformatori di potenza rilevanti sotto il profilo del consumo di energia di cui al numero 1 sono misurate e calcolate conformemente alle prescrizioni e ai metodi secondo gli allegati I e II del regolamento (UE) n. 548/2014[^128]; i documenti tecnici devono contenere i risultati delle misurazioni e dei calcoli effettuati.
 - 3.2 Nel quadro della verifica della conformità, l’organo di controllo testa un trasformatore di potenza conformemente alle prescrizioni e ai metodi di cui al numero 3.1; i valori misurati devono soddisfare le esigenze secondo l’allegato III numero 2 del regolamento (UE) n. 548/2014.
 
 ## 4 Indicazione del consumo di energia
 
-- L’indicazione delle caratteristiche rilevanti sotto il profilo del consumo di energia e altre informazioni sul prodotto devono essere indicati conformemente all’allegato I numero 3 del regolamento (UE) n. 548/2014[^139].
+- L’indicazione delle caratteristiche rilevanti sotto il profilo del consumo di energia e altre informazioni sul prodotto devono essere indicati conformemente all’allegato I numero 3 del regolamento (UE) n. 548/2014[^129].
 
 ## 5 Disposizioni transitorie
 
 - 5.1 I trasformatori di potenza che non soddisfano le esigenze di cui al numero 2.1 non possono essere commercializzati né ceduti.
-- 5.2 Sono eccettuati dal numero 5.1 i trasformatori di potenza di cui all’allegato I numeri 1.2–1.4 e 2 del regolamento (UE) n. 548/2014[^140] ordinati in modo vincolante prima del 31 dicembre 2015.
+- 5.2 Sono eccettuati dal numero 5.1 i trasformatori di potenza di cui all’allegato I numeri 1.2–1.4 e 2 del regolamento (UE) n. 548/2014[^130] ordinati in modo vincolante prima del 31 dicembre 2015.
 - 5.3 Gli apparecchi che non soddisfano le esigenze valide dal 1° luglio 2021 non possono più essere commercializzati o ceduti a partire da questa data.
 
 Allegato 2.11
@@ -1158,7 +1095,7 @@ Allegato 2.11
 
 ## 1 Campo d’applicazione
 
-- 1.1 Il presente allegato si applica ai prodotti di riscaldamento dell’aria, ai prodotti di raffrescamento, ai chiller di processo ad alta temperatura e ai ventilconvettori di cui all’articolo 1 paragrafo 1 del regolamento (UE) 2016/2281[^141].
+- 1.1 Il presente allegato si applica ai prodotti di riscaldamento dell’aria, ai prodotti di raffrescamento, ai chiller di processo ad alta temperatura e ai ventilconvettori di cui all’articolo 1 paragrafo 1 del regolamento (UE) 2016/2281[^131].
 - 1.2 Sono esclusi gli apparecchi che soddisfano almeno uno dei criteri di cui all’articolo 1 paragrafo 2 del regolamento (UE) 2016/2281.
 - 1.3 Si applicano le definizioni di cui all’articolo 2 e all’allegato I del regolamento (UE) 2016/2281.
 
@@ -1187,7 +1124,7 @@ Allegato 2.12
 
 ## 1 Campo d’applicazione
 
-- 1.1 Il presente allegato si applica ai server e ai prodotti di archiviazione dati online di cui all’articolo 1 capoverso 1 del regolamento (UE) 2019/424[^142].
+- 1.1 Il presente allegato si applica ai server e ai prodotti di archiviazione dati online di cui all’articolo 1 capoverso 1 del regolamento (UE) 2019/424[^132].
 - 1.2 Sono esclusi gli apparecchi di cui all’articolo 1 paragrafo 2 del regolamento (UE) 2019/424.
 - 1.3 Si applicano le definizioni di cui all’articolo 2 e all’allegato I del regolamento (UE) 2019/424.
 
@@ -1220,7 +1157,7 @@ Allegato 2.13
 
 ## 1 Campo d’applicazione
 
-- 1.1 Il presente allegato si applica alle apparecchiature di saldatura di cui all’articolo 1 paragrafi 1 e 2 del regolamento (UE) 2019/1784[^143].
+- 1.1 Il presente allegato si applica alle apparecchiature di saldatura di cui all’articolo 1 paragrafi 1 e 2 del regolamento (UE) 2019/1784[^133].
 - 1.2 Sono esclusi gli apparecchi di cui all’articolo 1 paragrafo 3 del regolamento (UE) 2019/1784.
 - 1.3 Si applicano le definizioni di cui all’articolo 2 e all’allegato I del regolamento (UE) 2019/1784.
 
@@ -1245,28 +1182,6 @@ Allegato 2.13
 
 Allegato 3.1
 
-(art. 4 cpv. 1, 5 cpv. 1, 6 cpv. 1, 7 cpv. 1, 8 cpv. 1)
-
-# Indicazione del consumo energetico specifico e delle ulteriori caratteristiche di lampade e apparecchi di illuminazione
-
-## 1 Campo d’applicazione
-
-- 1.1
-  Il presente allegato si applica a:
-  - a. lampade a incandescenza;
-  - b. lampade fluorescenti compatte;
-  - c. lampade a scarica ad alta intensità;
-  - d. lampade e moduli LED;
-  - e. apparecchi di illuminazione commercializzati a utenti finali per l’utilizzo con le lampade di cui alle lettere a–d.
-- 1.2 Sono esclusi lampade e moduli LED di cui all’articolo 1 paragrafo 2 del regolamento delegato (UE) n. 874/2012[^144].
-
-## 2 Indicazione del consumo di energia ed etichettatura
-
-- 2.1 L’indicazione delle caratteristiche rilevanti sotto il profilo del consumo di energia e l’etichettatura, fatta eccezione per il contrassegno UE, devono essere conformi agli allegati I–IV, VI e VII del regolamento delegato (UE) n. 874/2012[^145]. Gli eventuali contrassegni UE già apposti in conformità alle norme UE possono essere mantenuti.
-- 2.2 Chiunque commercializza o cede lampade di cui al numero 1 deve provvedere affinché l’etichettaEnergia figuri sull’imballaggio del prodotto.
-- 2.3 Chiunque commercializza o cede apparecchi di illuminazione con lampade che possono essere sostituite dagli utenti finali deve provvedere affinché l’etichettaEnergia di queste lampade figuri sulla parte interna o esterna dell’imballaggio dell’apparecchio di illuminazione.
-- 2.4 Le modalità determinanti in caso di vendita su Internet sono disciplinate nell’allegato VIII del regolamento delegato (UE) n. 874/2012.
-
 Allegato 3.2
 
 (art. 4 cpv. 1, 5 cpv. 1, 6 cpv. 1, 7 cpv. 1, 8 cpv. 1)
@@ -1280,7 +1195,7 @@ Allegato 3.2
 
 ## 2 Procedura di valutazione della conformità
 
-- 2.1 Nel quadro della valutazione della conformità, le caratteristiche delle macchine da caffè per uso domestico rilevanti sotto il profilo del consumo di energia di cui al numero 1 sono misurate e calcolate conformemente alla norma europea EN 60661[^146]. Il consumo annuo di energia è calcolato moltiplicando per 365 il consumo di energia determinato secondo la norma; i documenti tecnici devono contenere i risultati delle misurazioni e dei calcoli effettuati.
+- 2.1 Nel quadro della valutazione della conformità, le caratteristiche delle macchine da caffè per uso domestico rilevanti sotto il profilo del consumo di energia di cui al numero 1 sono misurate e calcolate conformemente alla norma europea EN 60661[^134]. Il consumo annuo di energia è calcolato moltiplicando per 365 il consumo di energia determinato secondo la norma; i documenti tecnici devono contenere i risultati delle misurazioni e dei calcoli effettuati.
 - 2.2 Nel quadro della verifica della conformità, l’organo di controllo testa una macchina da caffè per uso domestico conformemente alle prescrizioni e ai metodi di cui al numero 2.1; i valori misurati non possono superare i valori dichiarati di oltre il 5 per cento.
 
 ## 3 Indicazione del consumo di energia ed etichettatura
@@ -1326,7 +1241,7 @@ Allegato 4.1
 
 ## 1 Disposizioni sul consumo di energia
 
-- 1.1 Il consumo di energia si misura secondo l’articolo 97 capoverso 5 OETV[^147] ed è indicato nell’unità corrente (litri, metri cubi, chilowattora o chilogrammi) per 100 chilometri (l/100 km, m<sup>3</sup>/100 km, kWh/100 km, kg/100 km).
+- 1.1 Il consumo di energia si misura secondo l’articolo 97 capoverso 5 OETV[^135] ed è indicato nell’unità corrente (litri, metri cubi, chilowattora o chilogrammi) per 100 chilometri (l/100 km, m<sup>3</sup>/100 km, kWh/100 km, kg/100 km).
 - 1.2 Per i veicoli non alimentati a benzina, deve essere indicato anche l’equivalente benzina per 100 chilometri.
 - 1.3 Se per un veicolo non esiste né un’approvazione del tipo svizzera, né una scheda tecnica svizzera e neppure un certificato di conformità, possono essere utilizzati valori provvisori. I dati devono essere indicati come provvisori ed essere sostituiti immediatamente non appena sono disponibili un’approvazione svizzera del tipo, una scheda tecnica svizzera o un certificato di conformità.
 
@@ -1353,7 +1268,7 @@ Allegato 4.1
 - 4.6 Gli elenchi di cui all’articolo 11 capoverso 3 devono poter essere visionati presso il punto vendita. Se sono esposti in forma stampata, devono essere aggiornati almeno ogni sei mesi. Un elenco in forma stampata può essere ordinato gratuitamente all’UFE.
 - 4.7 EtichettaEnergia
 - 4.7.1 L’etichettaEnergia deve essere allestita utilizzando il numero di approvazione del tipo o il numero della scheda tecnica mediante lo strumento online messo a disposizione dall’UFE all’indirizzo www.etichetta-energia.ch. La rappresentazione grafica è quella dell’esempio figurante al numero 10.
-- 4.7.2 Se non esiste né un’approvazione del tipo svizzera, né una scheda tecnica svizzera, l’etichettaEnergia deve essere allestita mediante uno strumento online anch’esso messo a disposizione dall’UFE, utilizzando i valori ricavati dal certificato di conformità secondo l’articolo 18 della direttiva 2007/<br> 46/CE[^148]. I dati per l’accesso a questo strumento online devono essere richiesti all’UFE dietro indicazione di una persona responsabile.
+- 4.7.2 Se non esiste né un’approvazione del tipo svizzera, né una scheda tecnica svizzera, l’etichettaEnergia deve essere allestita mediante uno strumento online anch’esso messo a disposizione dall’UFE, utilizzando i valori ricavati dal certificato di conformità secondo l’articolo 18 della direttiva 2007/<br> 46/CE[^136]. I dati per l’accesso a questo strumento online devono essere richiesti all’UFE dietro indicazione di una persona responsabile.
 - 4.7.3 Se per un’automobile non esistono né un’approvazione del tipo svizzera, né una scheda tecnica svizzera e neppure un certificato di conformità, l’etichettaEnergia è allestita utilizzando valori provvisori e indicata come provvisoria. L’etichettaEnergia deve essere sostituita immediatamente non appena sono disponibili un’approvazione del tipo, una scheda tecnica svizzera o un certificato di conformità. L’allestimento dell’etichetta provvisoria è basato sul numero 4.7.2.
 - 4.7.4
   L’etichettaEnergia contiene in particolare le seguenti indicazioni:
@@ -1365,7 +1280,7 @@ Allegato 4.1
   - f. tipo di vettore energetico necessario;
   - g. consumo di energia secondo il numero 1.1;
   - h. emissioni di CO<sub>2</sub> secondo il numero 2.1 o 2.2;
-  - i. l’obiettivo delle emissioni di CO<sub>2</sub> secondo l’articolo 17*b* capoverso 2 lettera a dell’ordinanza del 30 novembre 2012[^149] sul CO<sub>2</sub>;
+  - i. l’obiettivo delle emissioni di CO<sub>2</sub> secondo l’articolo 17*b* capoverso 2 lettera a dell’ordinanza del 30 novembre 2012[^137] sul CO<sub>2</sub>;
   - j. categoria di efficienza energetica con rappresentazione dell’intera scala;
   - k. codice QR con link all’indirizzo Internet www.catalogodeiconsumi.ch.
 - 4.7.5 In forma stampata l’etichettaEnergia deve avere il formato 297 mm × 210 mm (DIN-A4 formato verticale).
@@ -1420,9 +1335,9 @@ Allegato 4.2
 
 ## 1 Campo d’applicazione
 
-- 1.1 Il presente allegato si applica agli pneumatici di classe C1, C2 e C3 di cui all’articolo 2 paragrafo 1 del regolamento (UE) 2020/740[^150].
+- 1.1 Il presente allegato si applica agli pneumatici di classe C1, C2 e C3 di cui all’articolo 2 paragrafo 1 del regolamento (UE) 2020/740[^138].
 - 1.2 Non si applica agli pneumatici di cui all’articolo 2 paragrafo 2 del regolamento (UE) 2020/740.
-- 1.3 Si applicano le definizioni di cui all’articolo 3 numero 1 del regolamento (UE) 2020/740 e all’articolo 8 del regolamento (CE) n. 661/2009[^151].
+- 1.3 Si applicano le definizioni di cui all’articolo 3 numero 1 del regolamento (UE) 2020/740 e all’articolo 8 del regolamento (CE) n. 661/2009[^139].
 
 ## 2 Indicazioni ed etichettatura
 
@@ -1433,7 +1348,7 @@ Allegato 4.2
 
 ## 3 Procedura di valutazione della conformità
 
-- Le informazioni da fornire sui parametri dell’etichettatura degli pneumatici di cui al numero 1 sono determinate conformemente ai metodi di prova e di misurazione di cui all’articolo 9 del regolamento (UE) 2020/740[^152].
+- Le informazioni da fornire sui parametri dell’etichettatura degli pneumatici di cui al numero 1 sono determinate conformemente ai metodi di prova e di misurazione di cui all’articolo 9 del regolamento (UE) 2020/740[^140].
 
 Allegato 5
 
@@ -1441,7 +1356,7 @@ Allegato 5
 
 # Modifica di altri atti normativi
 
-...[^153]
+...[^141]
 
 [^1]: RS 730.0
 [^2]: RS 813.1
@@ -1497,102 +1412,90 @@ Allegato 5
 [^52]: Regolamento (UE) n. 666/2013 della Commissione, dell’8 luglio 2013, recante modalità di applicazione della direttiva 2009/125/CE del Parlamento europeo e del Consiglio in merito alle specifiche per la progettazione ecocompatibile degli aspirapolvere, versione della GUL 192 del 13.7.2013, pag. 24; modificata da ultimo dal regolamento (UE) 2016/2282, GU L 346 del 20.12.2016, pag. 51.
 [^53]: Cfr. nota a piè pagina relativa al n. 1.2.
 [^54]: Cfr. nota a piè pagina relativa al n. 1.2.
-[^55]: Regolamento (CE) n. 244/2009 della Commissione, del 18 marzo 2009, recante modalità di applicazione della direttiva 2005/32/CE del Parlamento europeo e del Consiglio in merito alle specifiche per la progettazione ecocompatibile delle lampade non direzionali per uso domestico, GU L 76 del 24.3.2009, pag. 3; modificato da ultimo dal regolamento (UE) 2015/1428, GU L 224 del 27.8.2015, pag. 1.
-[^56]: Cfr. nota a piè pagina relativa al n. 1.2.
-[^57]: Cfr. nota a piè pagina relativa al n. 1.2.
+[^55]: Regolamento (UE) 2019/2021 della Commissione, dell’1 ottobre 2019, che stabilisce le specifiche per la progettazione ecocompatibile dei display elettronici in applicazione della direttiva 2009/125/CE del Parlamento europeo e del Consiglio, modifica il regolamento (CE) n. 1275/2008 della Commissione e abroga il regolamento (CE) n. 642/2009 della Commissione, GU L 315 del 5.12.2019, pag. 241.
+[^56]: Regolamento delegato (UE) 2019/2013 della Commissione, dell’11 marzo 2019, che integra il regolamento (UE) 2017/1369 del Parlamento europeo e del Consiglio per quanto riguarda l’etichettatura energetica dei display elettronici e abroga il regolamento delegato (UE) n. 1062/2010 della Commissione, GU L 315 del 5.12.2019, pag. 1.
+[^57]: Regolamento (UE) n. 206/2012 della Commissione, del 6 marzo 2012, recante modalità di applicazione della direttiva 2009/125/CE del Parlamento europeo e del Consiglio in merito alle specifiche per la progettazione ecocompatibile dei condizionatori d’aria e dei ventilatori, versione della GU L 72 del 10.3.2012, pag. 7; modificata dal regolamento (UE) 2016/2282, GU L 346 del 20.12.2016, pag. 51.
 [^58]: Cfr. nota a piè pagina relativa al n. 1.2.
-[^59]: Regolamento (CE) n. 245/2009 della Commissione, del 18 marzo 2009, recante modalità di esecuzione della direttiva 2005/32/CE del Parlamento europeo e del Consiglio per quanto riguarda le specifiche per la progettazione ecocompatibile di lampade fluorescenti senza alimentatore integrato, lampade a scarica ad alta intensità e di alimentatori e apparecchi di illuminazione in grado di far funzionare tali lampade, e che abroga la direttiva 2000/55/CE del Parlamento europeo e del Consiglio, GU L 76 del 24.3.2009, pag. 17; modificato da ultimo dal regolamento (UE) 2015/1428, GU L 224 del 27.8.2015, pag. 1.
-[^60]: Cfr. nota a piè pagina relativa al n. 1.2.
-[^61]: Cfr. nota a piè pagina relativa al n. 1.2.
+[^59]: Cfr. nota a piè pagina relativa al n. 1.2.
+[^60]: Regolamento delegato (UE) n. 626/2011 della Commissione, del 4 maggio 2011, che integra la direttiva 2010/30/UE del Parlamento europeo e del Consiglio per quanto riguarda l’etichettatura indicante il consumo d’energia dei condizionatori d’aria, GU L 178 del 6.7.2011, pag. 1; modificato dal regolamento (UE) n. 518/2014, GU L 147 del 17.5.2014, pag. 1.
+[^61]: Regolamento (UE) 2015/1095 della Commissione, del 5 maggio 2015, recante misure di esecuzione della direttiva 2009/125/CE del Parlamento europeo e del Consiglio in merito alle specifiche per la progettazione ecocompatibile degli armadi refrigerati professionali, degli abbattitori, delle unità di condensazione e dei chiller di processo, GU L 177 del 8.7.2015, pag. 19; modificato dal regolamento (UE) 2016/2282, GU L 346 del 20.12.2016, pag. 51.
 [^62]: Cfr. nota a piè pagina relativa al n. 1.2.
-[^63]: Regolamento (UE) n. 1194/2012 della Commissione, del 12 dicembre 2012, recante modalità di applicazione della direttiva 2009/125/CE del Parlamento europeo e del Consiglio in merito alle specifiche per la progettazione ecocompatibile delle lampade direzionali, delle lampade con diodi a emissione luminosa e delle pertinenti apparecchiature, GU L 342 del 14.12.2012, pag. 1; modificato dal regolamento (UE) 2015/1428, GU L 224 del 27.8.2015, pag. 1.
-[^64]: Cfr. nota a piè pagina relativa al n. 1.4.
-[^65]: Cfr. nota a piè pagina relativa al n. 1.4.
-[^66]: Cfr. nota a piè pagina relativa al n. 1.4.
-[^67]: Regolamento (UE) 2019/2021 della Commissione, dell’1 ottobre 2019, che stabilisce le specifiche per la progettazione ecocompatibile dei display elettronici in applicazione della direttiva 2009/125/CE del Parlamento europeo e del Consiglio, modifica il regolamento (CE) n. 1275/2008 della Commissione e abroga il regolamento (CE) n. 642/2009 della Commissione, GU L 315 del 5.12.2019, pag. 241.
-[^68]: Regolamento delegato (UE) 2019/2013 della Commissione, dell’11 marzo 2019, che integra il regolamento (UE) 2017/1369 del Parlamento europeo e del Consiglio per quanto riguarda l’etichettatura energetica dei display elettronici e abroga il regolamento delegato (UE) n. 1062/2010 della Commissione, GU L 315 del 5.12.2019, pag. 1.
-[^69]: Regolamento (UE) n. 206/2012 della Commissione, del 6 marzo 2012, recante modalità di applicazione della direttiva 2009/125/CE del Parlamento europeo e del Consiglio in merito alle specifiche per la progettazione ecocompatibile dei condizionatori d’aria e dei ventilatori, versione della GU L 72 del 10.3.2012, pag. 7; modificata dal regolamento (UE) 2016/2282, GU L 346 del 20.12.2016, pag. 51.
-[^70]: Cfr. nota a piè pagina relativa al n. 1.2.
+[^63]: Cfr. nota a piè pagina relativa al n. 1.2.
+[^64]: Regolamento delegato (UE) 2015/1094 della Commissione, del 5 maggio 2015, che integra la direttiva 2010/30/UE del Parlamento europeo e del Consiglio in merito all’etichettatura energetica degli armadi frigoriferi/congelatori professionali, GU L 177 dell’8.7.2015, pag. 2.
+[^65]: Regolamento (UE) n. 814/2013 della Commissione, del 2 agosto 2013, recante modalità di applicazione della direttiva 2009/125/CE del Parlamento europeo e del Consiglio in merito alle specifiche per la progettazione ecocompatibile degli scaldacqua e dei serbatoi per l’acqua calda, versione della GU L 239 del 6.9.2013, pag. 162; modificata da ultimo dal regolamento (UE) 2016/2282, GU L 346 del 20.12.2016, pag. 51.
+[^66]: Cfr. nota a piè pagina relativa al n. 1.2.
+[^67]: Regolamento delegato (UE) n. 812/2013 della Commissione, del 18 febbraio 2013, che integra la direttiva 2010/30/UE del Parlamento europeo e del Consiglio per quanto concerne l’etichettatura energetica degli scaldacqua, dei serbatoi per l’acqua calda e degli insiemi di scaldacqua e dispositivi solari, GU L 239 del 6.9.2013, pag. 83; modificato dal regolamento delegato (UE) n. 518/2014, GU L 147 del 17.5.2014, pag. 1.
+[^68]: Cfr. nota a piè pagina relativa al n. 1.2.
+[^69]: Cfr. nota a piè pagina relativa al n. 2.3.
+[^70]: Regolamento (UE) n. 813/2013 della Commissione, del 2 agosto 2013, recante modalità di applicazione della direttiva 2009/125/CE del Parlamento europeo e del Consiglio in merito alle specifiche per la progettazione ecocompatibile degli apparecchi per il riscaldamento d’ambiente e degli apparecchi di riscaldamento misti, GU L 239 del 6.9.2013, pag. 136; modificata dal regolamento (UE) 2016/2282, GU L 346 del 20.12.2016, pag. 51.
 [^71]: Cfr. nota a piè pagina relativa al n. 1.2.
-[^72]: Regolamento delegato (UE) n. 626/2011 della Commissione, del 4 maggio 2011, che integra la direttiva 2010/30/UE del Parlamento europeo e del Consiglio per quanto riguarda l’etichettatura indicante il consumo d’energia dei condizionatori d’aria, GU L 178 del 6.7.2011, pag. 1; modificato dal regolamento (UE) n. 518/2014, GU L 147 del 17.5.2014, pag. 1.
-[^73]: Regolamento (UE) 2015/1095 della Commissione, del 5 maggio 2015, recante misure di esecuzione della direttiva 2009/125/CE del Parlamento europeo e del Consiglio in merito alle specifiche per la progettazione ecocompatibile degli armadi refrigerati professionali, degli abbattitori, delle unità di condensazione e dei chiller di processo, GU L 177 del 8.7.2015, pag. 19; modificato dal regolamento (UE) 2016/2282, GU L 346 del 20.12.2016, pag. 51.
+[^72]: Cfr. nota a piè pagina relativa al n. 1.2.
+[^73]: Regolamento delegato (UE) n. 811/2013 della Commissione, del 18 febbraio 2013, che integra la direttiva 2010/30/UE del Parlamento europeo e del Consiglio per quanto riguarda l’etichettatura indicante il consumo d’energia degli apparecchi per il riscaldamento d’ambiente, degli apparecchi di riscaldamento misti, degli insiemi di apparecchi per il riscaldamento d’ambiente, dispositivi di controllo della temperatura e dispositivi solari e degli insiemi di apparecchi di riscaldamento misti, dispositivi di controllo della temperatura e dispositivi solari, GU L 239 del 6.9.2013, pag. 1; modificato dal regolamento (UE) n. 518/2014, GU L 147 del 17.5.2014, pag. 1.
 [^74]: Cfr. nota a piè pagina relativa al n. 1.2.
-[^75]: Cfr. nota a piè pagina relativa al n. 1.2.
-[^76]: Regolamento delegato (UE) 2015/1094 della Commissione, del 5 maggio 2015, che integra la direttiva 2010/30/UE del Parlamento europeo e del Consiglio in merito all’etichettatura energetica degli armadi frigoriferi/congelatori professionali, GU L 177 dell’8.7.2015, pag. 2.
-[^77]: Regolamento (UE) n. 814/2013 della Commissione, del 2 agosto 2013, recante modalità di applicazione della direttiva 2009/125/CE del Parlamento europeo e del Consiglio in merito alle specifiche per la progettazione ecocompatibile degli scaldacqua e dei serbatoi per l’acqua calda, versione della GU L 239 del 6.9.2013, pag. 162; modificata da ultimo dal regolamento (UE) 2016/2282, GU L 346 del 20.12.2016, pag. 51.
-[^78]: Cfr. nota a piè pagina relativa al n. 1.2.
-[^79]: Regolamento delegato (UE) n. 812/2013 della Commissione, del 18 febbraio 2013, che integra la direttiva 2010/30/UE del Parlamento europeo e del Consiglio per quanto concerne l’etichettatura energetica degli scaldacqua, dei serbatoi per l’acqua calda e degli insiemi di scaldacqua e dispositivi solari, GU L 239 del 6.9.2013, pag. 83; modificato dal regolamento delegato (UE) n. 518/2014, GU L 147 del 17.5.2014, pag. 1.
+[^75]: Regolamento (UE) n. 1253/2014 della Commissione, del 7 luglio 2014, recante attuazione della direttiva 2009/125/CE del Parlamento europeo e del Consiglio per quanto riguarda le specifiche per la progettazione ecocompatibile delle unità di ventilazione, versione della GU L 337 del 25.11.2014, pag. 8; modificata dal regolamento (UE) 2016/2282, GU L 346 del 20.12.2016, pag. 51.
+[^76]: Cfr. nota a piè pagina relativa al n. 1.2.
+[^77]: Cfr. nota a piè pagina relativa al n. 1.2.
+[^78]: Regolamento delegato (UE) n. 1254/2014 della Commissione, dell’11 luglio 2014, che integra la direttiva 2010/30/UE del Parlamento europeo e del Consiglio per quanto riguarda l’etichettatura indicante il consumo di energia delle unità di ventilazione residenziali, versione della GU L 337 del 25.11.2014, pag. 27.
+[^79]: Regolamento (UE) n. 2015/1188 della Commissione, del 28 aprile 2015, recante modalità di applicazione della direttiva 2009/125/CE del Parlamento europeo e del Consiglio in merito alle specifiche per la progettazione ecocompatibile degli apparecchi per il riscaldamento d’ambiente locale, GU L 193 del 21.7.2015, pag. 76; modificato da ultimo dal regolamento (UE) 2016/2282, GU L 346 del 20.12.2016, pag. 51.
 [^80]: Cfr. nota a piè pagina relativa al n. 1.2.
-[^81]: Cfr. nota a piè pagina relativa al n. 2.3.
-[^82]: Regolamento (UE) n. 813/2013 della Commissione, del 2 agosto 2013, recante modalità di applicazione della direttiva 2009/125/CE del Parlamento europeo e del Consiglio in merito alle specifiche per la progettazione ecocompatibile degli apparecchi per il riscaldamento d’ambiente e degli apparecchi di riscaldamento misti, GU L 239 del 6.9.2013, pag. 136; modificata dal regolamento (UE) 2016/2282, GU L 346 del 20.12.2016, pag. 51.
-[^83]: Cfr. nota a piè pagina relativa al n. 1.2.
+[^81]: Cfr. nota a piè pagina relativa al n. 1.2.
+[^82]: Regolamento delegato (UE) n. 2015/1186 della Commissione, del 24 aprile 2015, che integra la direttiva 2010/30/UE del Parlamento europeo e del Consiglio per quanto riguarda l’etichettatura energetica degli apparecchi per il riscaldamento d’ambiente locale, GU L 193 del 21.7.2015, pag. 20; modificato da ultimo dal regolamento delegato (UE) n. 2017/254, GU L 38 del 15.2.2017, pag. 1.
+[^83]: Regolamento (UE) n. 2015/1185 della Commissione, del 24 aprile 2015, recante modalità di applicazione della direttiva 2009/125/CE del Parlamento europeo e del Consiglio in merito alle specifiche per la progettazione ecocompatibile degli apparecchi per il riscaldamento d’ambiente locale a combustibile solido, GU L 193 del 21.7.2015, pag. 1; modificato da ultimo dal regolamento (UE) 2016/2282, GU L 346 del 20.12.2016, pag. 51.
 [^84]: Cfr. nota a piè pagina relativa al n. 1.2.
-[^85]: Regolamento delegato (UE) n. 811/2013 della Commissione, del 18 febbraio 2013, che integra la direttiva 2010/30/UE del Parlamento europeo e del Consiglio per quanto riguarda l’etichettatura indicante il consumo d’energia degli apparecchi per il riscaldamento d’ambiente, degli apparecchi di riscaldamento misti, degli insiemi di apparecchi per il riscaldamento d’ambiente, dispositivi di controllo della temperatura e dispositivi solari e degli insiemi di apparecchi di riscaldamento misti, dispositivi di controllo della temperatura e dispositivi solari, GU L 239 del 6.9.2013, pag. 1; modificato dal regolamento (UE) n. 518/2014, GU L 147 del 17.5.2014, pag. 1.
-[^86]: Cfr. nota a piè pagina relativa al n. 1.2.
-[^87]: Regolamento (UE) n. 1253/2014 della Commissione, del 7 luglio 2014, recante attuazione della direttiva 2009/125/CE del Parlamento europeo e del Consiglio per quanto riguarda le specifiche per la progettazione ecocompatibile delle unità di ventilazione, versione della GU L 337 del 25.11.2014, pag. 8; modificata dal regolamento (UE) 2016/2282, GU L 346 del 20.12.2016, pag. 51.
+[^85]: Cfr. nota a piè pagina relativa al n. 1.2.
+[^86]: Regolamento delegato (UE) n. 2015/1186 della Commissione, del 24 aprile 2015, che integra la direttiva 2010/30/UE del Parlamento europeo e del Consiglio per quanto riguarda l’etichettatura energetica degli apparecchi per il riscaldamento d’ambiente locale, GU L 193 del 21.7.2015, pag. 20; modificato da ultimo dal regolamento (UE) n. 2017/254, GU L 38 del 15.2.2017, pag. 1.
+[^87]: Regolamento (UE) n. 2015/1189 della Commissione, del 28 aprile 2015, recante modalità di applicazione della direttiva 2009/125/CE del Parlamento europeo e del Consiglio in merito alle specifiche per la progettazione ecocompatibile delle caldaie a combustibile solido, GU L 193 del 21.7.2015, pag. 100; modificato da ultimo dal regolamento (UE) 2016/2282, GU L 346 del 20.12.2016, pag. 51.
 [^88]: Cfr. nota a piè pagina relativa al n. 1.2.
-[^89]: Cfr. nota a piè pagina relativa al n. 1.2.
-[^90]: Regolamento delegato (UE) n. 1254/2014 della Commissione, dell’11 luglio 2014, che integra la direttiva 2010/30/UE del Parlamento europeo e del Consiglio per quanto riguarda l’etichettatura indicante il consumo di energia delle unità di ventilazione residenziali, versione della GU L 337 del 25.11.2014, pag. 27.
-[^91]: Regolamento (UE) n. 2015/1188 della Commissione, del 28 aprile 2015, recante modalità di applicazione della direttiva 2009/125/CE del Parlamento europeo e del Consiglio in merito alle specifiche per la progettazione ecocompatibile degli apparecchi per il riscaldamento d’ambiente locale, GU L 193 del 21.7.2015, pag. 76; modificato da ultimo dal regolamento (UE) 2016/2282, GU L 346 del 20.12.2016, pag. 51.
-[^92]: Cfr. nota a piè pagina relativa al n. 1.2.
-[^93]: Cfr. nota a piè pagina relativa al n. 1.2.
-[^94]: Regolamento delegato (UE) n. 2015/1186 della Commissione, del 24 aprile 2015, che integra la direttiva 2010/30/UE del Parlamento europeo e del Consiglio per quanto riguarda l’etichettatura energetica degli apparecchi per il riscaldamento d’ambiente locale, GU L 193 del 21.7.2015, pag. 20; modificato da ultimo dal regolamento delegato (UE) n. 2017/254, GU L 38 del 15.2.2017, pag. 1.
-[^95]: Regolamento (UE) n. 2015/1185 della Commissione, del 24 aprile 2015, recante modalità di applicazione della direttiva 2009/125/CE del Parlamento europeo e del Consiglio in merito alle specifiche per la progettazione ecocompatibile degli apparecchi per il riscaldamento d’ambiente locale a combustibile solido, GU L 193 del 21.7.2015, pag. 1; modificato da ultimo dal regolamento (UE) 2016/2282, GU L 346 del 20.12.2016, pag. 51.
-[^96]: Cfr. nota a piè pagina relativa al n. 1.2.
-[^97]: Cfr. nota a piè pagina relativa al n. 1.2.
-[^98]: Regolamento delegato (UE) n. 2015/1186 della Commissione, del 24 aprile 2015, che integra la direttiva 2010/30/UE del Parlamento europeo e del Consiglio per quanto riguarda l’etichettatura energetica degli apparecchi per il riscaldamento d’ambiente locale, GU L 193 del 21.7.2015, pag. 20; modificato da ultimo dal regolamento (UE) n. 2017/254, GU L 38 del 15.2.2017, pag. 1.
-[^99]: Regolamento (UE) n. 2015/1189 della Commissione, del 28 aprile 2015, recante modalità di applicazione della direttiva 2009/125/CE del Parlamento europeo e del Consiglio in merito alle specifiche per la progettazione ecocompatibile delle caldaie a combustibile solido, GU L 193 del 21.7.2015, pag. 100; modificato da ultimo dal regolamento (UE) 2016/2282, GU L 346 del 20.12.2016, pag. 51.
-[^100]: Cfr. nota a piè pagina relativa al n. 1.2.
-[^101]: Regolamento delegato (UE) n. 2015/1187 della Commissione, del 27 aprile 2015, che integra la direttiva 2010/30/UE per quanto riguarda l’etichettatura energetica delle caldaie a combustibile solido e degli insiemi di caldaia a combustibile solido, apparecchi di riscaldamento supplementari, dispositivi di controllo della temperatura e dispositivi solari, GU L 193 del 21.7.2015, pag. 43; modificato da ultimo dal regolamento (UE) n. 2017/254, GU L 38 del 15.2.2017, pag. 1.
-[^102]: Regolamento (UE) 2019/2024 della Commissione, del 1° ottobre 2019, che stabilisce specifiche per la progettazione ecocompatibile degli apparecchi di refrigerazione con funzione di vendita diretta in applicazione della direttiva 2009/125/CE del Parlamento europeo e del Consiglio, GU. L 315 del 5.12.2019, pag. 313.
-[^103]: Regolamento delegato (UE) 2019/2018 della Commissione, dell’11 marzo 2019, che integra il regolamento (UE) 2017/1369 del Parlamento europeo e del Consiglio per quanto riguarda l’etichettatura energetica degli apparecchi di refrigerazione con funzione di vendita diretta, GU L 315 del 5.12.2019, pag. 155.
-[^104]: Regolamento (CE) n. 1275/2008 della Commissione, del 17 dicembre 2008, recante misure di esecuzione della direttiva 2005/32/CE del Parlamento europeo e del Consiglio per quanto riguarda le specifiche di progettazione ecocompatibile relative al consumo di energia elettrica nei modi stand-by e spento e stand-by in rete delle apparecchiature elettriche ed elettroniche domestiche e da ufficio, GU L 339 del 18.12.2008, pag. 45; modificato da ultimo dal regolamento (UE) 2016/2282, GU L 346 del 20.12.2016, pag. 51.
-[^105]: Il testo della norma EN può essere richiesto presso l’Associazione per l’elettrotecnica, la tecnica energetica e l’informatica SEV (Electrosuisse), Luppmenstrasse 1, 8320 Fehraltorf; www.electrosuisse.ch.
-[^106]: Regolamento (UE) N. 617/2013 della Commissione, del 26 giugno 2013, recante misure di esecuzione della direttiva 2009/125/CE del Parlamento europeo e del Consiglio in merito alle specifiche per la progettazione ecocompatibile di computer e server informatici, versione della GU L 175 del 27.6.2013, pag. 13; modificato da ultimo dal regolamento (UE) 2016/2282, GU L 346 del 20.12.2016, pag. 51.
-[^107]: Regolamento (CE) n. 642/2009 della Commissione, del 22 luglio 2009, recante modalità di applicazione della direttiva 2005/32/CE del Parlamento europeo e del Consiglio in merito alle specifiche per la progettazione ecocompatibile dei televisori, GU L 191 del 23.7.2009, pag. 42; modificato da ultimo dal regolamento (UE) 2016/2282, GU L 346 del 20.12.2016, pag. 51.
-[^108]: Cfr. nota a piè pagina relativa al n. 1.1.
-[^109]: Cfr. nota a piè pagina relativa al n. 1.1.
-[^110]: Cfr. nota a piè pagina relativa al n. 1.1.
-[^111]: Regolamento (UE) 2019/1782 della Commissione del 1° ottobre 2019 che stabilisce specifiche per la progettazione ecocompatibile degli alimentatori esterni in applicazione della direttiva 2009/125/CE del Parlamento europeo e del Consiglio e abroga il regolamento (CE) n. 278/2009 della Commissione, GU L 272 del 25.10.2019, pag. 95.
-[^112]: Regolamento (UE) n. 617/2013 della Commissione, del 26 giugno 2013, recante misure di esecuzione della direttiva 2009/125/CE del Parlamento europeo e del Consiglio in merito alle specifiche per la progettazione ecocompatibile di computer e server informatici, GU L 175 del 27.6.2013, pag. 13; modificato da ultimo dal regolamento (UE) 2019/424, GU L 74 del 18.3.2019, pag. 46.
-[^113]: Il Voluntary Industry Agreement può essere scaricato gratuitamente dal sito Internet dell’UFE: www.bfe.admin.ch > Home > Temi > Efficienza energetica > Apparecchi elettrici > Apparecchi elettronici > Elettronica d’intrattenimento.
-[^114]: Regolamento (CE) n. 107/2009 della Commissione, del 4 febbraio 2009, recante misure di esecuzione della direttiva 2005/32/CE del Parlamento europeo e del Consiglio per quanto riguarda le specifiche per la progettazione ecocompatibile dei ricevitori digitali semplici, versione della GU L 36 del 5.2.2009, pag. 8; modificato dal regolamento (UE) 2016/2282, GU L 346 del 20.12.2016, pag. 51.
-[^115]: Cfr. nota a piè pagina relativa al n. 1 lett. a.
-[^116]: Cfr. nota a piè pagina relativa al n. 1 lett. b.
-[^117]: Cfr. nota a piè pagina relativa al n. 1 lett. a.
-[^118]: Cfr. nota a piè pagina relativa al n. 1 lett. b.
-[^119]: Regolamento (UE) n. 66/2014 della Commissione, del 14 gennaio 2014, recante misure di esecuzione della direttiva 2009/125/CE del Parlamento europeo e del Consiglio in merito alle specifiche per la progettazione ecocompatibile di forni, piani cottura e cappe da cucina per uso domestico, GU L 29 del 31.1.2014, pag. 33; modificato dal regolamento (UE) 2016/2282, GU L 346 del 20.12.2016, pag. 51.
+[^89]: Regolamento delegato (UE) n. 2015/1187 della Commissione, del 27 aprile 2015, che integra la direttiva 2010/30/UE per quanto riguarda l’etichettatura energetica delle caldaie a combustibile solido e degli insiemi di caldaia a combustibile solido, apparecchi di riscaldamento supplementari, dispositivi di controllo della temperatura e dispositivi solari, GU L 193 del 21.7.2015, pag. 43; modificato da ultimo dal regolamento (UE) n. 2017/254, GU L 38 del 15.2.2017, pag. 1.
+[^90]: Regolamento (UE) 2019/2024 della Commissione, del 1° ottobre 2019, che stabilisce specifiche per la progettazione ecocompatibile degli apparecchi di refrigerazione con funzione di vendita diretta in applicazione della direttiva 2009/125/CE del Parlamento europeo e del Consiglio, GU. L 315 del 5.12.2019, pag. 313.
+[^91]: Regolamento delegato (UE) 2019/2018 della Commissione, dell’11 marzo 2019, che integra il regolamento (UE) 2017/1369 del Parlamento europeo e del Consiglio per quanto riguarda l’etichettatura energetica degli apparecchi di refrigerazione con funzione di vendita diretta, GU L 315 del 5.12.2019, pag. 155.
+[^92]: Regolamento (UE) 2019/2020 della Commissione, dell’1 ottobre 2019, che stabilisce specifiche per la progettazione ecocompatibile delle sorgenti luminose e delle unità di alimentazione separate a norma della direttiva 2009/125/CE del Parlamento europeo e del Consiglio e abroga i regolamenti (CE) n. 244/2009, (CE) n. 245/2009 e (UE) n. 1194/2012 della Commissione, GU L 315 del 5.12.2019, pag. 209.
+[^93]: Regolamento delegato (UE) 2019/2015 della Commissione, dell’11 marzo 2019, che integra il regolamento (UE) 2017/1369 del Parlamento europeo e del Consiglio per quanto riguarda l’etichettatura energetica delle sorgenti luminose e abroga il regolamento delegato (UE) n. 874/2012 della Commissione, GU L 315 del 5.12.2019, pag. 68.
+[^94]: Regolamento (CE) n. 1275/2008 della Commissione, del 17 dicembre 2008, recante misure di esecuzione della direttiva 2005/32/CE del Parlamento europeo e del Consiglio per quanto riguarda le specifiche di progettazione ecocompatibile relative al consumo di energia elettrica nei modi stand-by e spento e stand-by in rete delle apparecchiature elettriche ed elettroniche domestiche e da ufficio, GU L 339 del 18.12.2008, pag. 45; modificato da ultimo dal regolamento (UE) 2016/2282, GU L 346 del 20.12.2016, pag. 51.
+[^95]: Il testo della norma EN può essere richiesto presso l’Associazione per l’elettrotecnica, la tecnica energetica e l’informatica SEV (Electrosuisse), Luppmenstrasse 1, 8320 Fehraltorf; www.electrosuisse.ch.
+[^96]: Regolamento (UE) N. 617/2013 della Commissione, del 26 giugno 2013, recante misure di esecuzione della direttiva 2009/125/CE del Parlamento europeo e del Consiglio in merito alle specifiche per la progettazione ecocompatibile di computer e server informatici, versione della GU L 175 del 27.6.2013, pag. 13; modificato da ultimo dal regolamento (UE) 2016/2282, GU L 346 del 20.12.2016, pag. 51.
+[^97]: Regolamento (CE) n. 642/2009 della Commissione, del 22 luglio 2009, recante modalità di applicazione della direttiva 2005/32/CE del Parlamento europeo e del Consiglio in merito alle specifiche per la progettazione ecocompatibile dei televisori, GU L 191 del 23.7.2009, pag. 42; modificato da ultimo dal regolamento (UE) 2016/2282, GU L 346 del 20.12.2016, pag. 51.
+[^98]: Cfr. nota a piè pagina relativa al n. 1.1.
+[^99]: Cfr. nota a piè pagina relativa al n. 1.1.
+[^100]: Cfr. nota a piè pagina relativa al n. 1.1.
+[^101]: Regolamento (UE) 2019/1782 della Commissione del 1° ottobre 2019 che stabilisce specifiche per la progettazione ecocompatibile degli alimentatori esterni in applicazione della direttiva 2009/125/CE del Parlamento europeo e del Consiglio e abroga il regolamento (CE) n. 278/2009 della Commissione, GU L 272 del 25.10.2019, pag. 95.
+[^102]: Regolamento (UE) n. 617/2013 della Commissione, del 26 giugno 2013, recante misure di esecuzione della direttiva 2009/125/CE del Parlamento europeo e del Consiglio in merito alle specifiche per la progettazione ecocompatibile di computer e server informatici, GU L 175 del 27.6.2013, pag. 13; modificato da ultimo dal regolamento (UE) 2019/424, GU L 74 del 18.3.2019, pag. 46.
+[^103]: Il Voluntary Industry Agreement può essere scaricato gratuitamente dal sito Internet dell’UFE: www.bfe.admin.ch > Home > Temi > Efficienza energetica > Apparecchi elettrici > Apparecchi elettronici > Elettronica d’intrattenimento.
+[^104]: Regolamento (CE) n. 107/2009 della Commissione, del 4 febbraio 2009, recante misure di esecuzione della direttiva 2005/32/CE del Parlamento europeo e del Consiglio per quanto riguarda le specifiche per la progettazione ecocompatibile dei ricevitori digitali semplici, versione della GU L 36 del 5.2.2009, pag. 8; modificato dal regolamento (UE) 2016/2282, GU L 346 del 20.12.2016, pag. 51.
+[^105]: Cfr. nota a piè pagina relativa al n. 1 lett. a.
+[^106]: Cfr. nota a piè pagina relativa al n. 1 lett. b.
+[^107]: Cfr. nota a piè pagina relativa al n. 1 lett. a.
+[^108]: Cfr. nota a piè pagina relativa al n. 1 lett. b.
+[^109]: Regolamento (UE) n. 66/2014 della Commissione, del 14 gennaio 2014, recante misure di esecuzione della direttiva 2009/125/CE del Parlamento europeo e del Consiglio in merito alle specifiche per la progettazione ecocompatibile di forni, piani cottura e cappe da cucina per uso domestico, GU L 29 del 31.1.2014, pag. 33; modificato dal regolamento (UE) 2016/2282, GU L 346 del 20.12.2016, pag. 51.
+[^110]: Cfr. nota a piè pagina relativa al n. 1.2.
+[^111]: Cfr. nota a piè pagina relativa al n. 1.2.
+[^112]: Cfr. nota a piè pagina relativa al n. 1.2.
+[^113]: Regolamento (UE) n. 327/2011 della Commissione, del 30 marzo 2011, recante modalità di applicazione della direttiva 2009/125/CE del Parlamento europeo e del Consiglio in merito alle specifiche per la progettazione ecocompatibile di ventilatori a motore la cui potenza elettrica di ingresso è compresa tra 125 W e 500 kW, GU L 90 del 6.4.2011, pag. 8; modificato da ultimo dal regolamento delegato (UE) n. 666/2013, GU L 192 del 13.7.2013, pag. 24; modificato da ultimo dal regolamento (UE) 2016/2282, GU L 346 del 20.12.2016, pag. 51.
+[^114]: Cfr. nota a piè pagina relativa al n. 1.2.
+[^115]: Cfr. nota a piè pagina relativa al n. 1.2.
+[^116]: Cfr. nota a piè pagina relativa al n. 1.2.
+[^117]: Regolamento (UE) 2019/1781 della Commissione dell’1 ottobre 2019 che stabilisce specifiche per la progettazione ecocompatibile dei motori elettrici e dei variatori di velocità in applicazione della direttiva 2009/125/CE del Parlamento europeo e del Consiglio recante modifica del regolamento (CE) n. 641/2009 della Commissione per quanto riguarda le specifiche per la progettazione ecocompatibile dei circolatori senza premistoppa indipendenti e dei circolatori senza premistoppa integrati in prodotti e abroga il regolamento (CE) n. 640/2009 della Commissione, GU L 272 del 25.10.2019, pag. 74.
+[^118]: Regolamento (CE) n. 641/2009 della Commissione, del 22 luglio 2009, recante modalità di applicazione della direttiva 2005/32/CE del Parlamento europeo e del Consiglio in merito alle specifiche per la progettazione ecocompatibile dei circolatori senza premistoppa indipendenti e dei circolatori senza premistoppa integrati in prodotti, GU L 191 del 27.3.2009, pag. 35; modificato da ultimo dal regolamento (UE) 2019/1781, GU L 272 del 25.10.2019, pag. 74.
+[^119]: Cfr. nota a piè pagina relativa al n. 1.2.
 [^120]: Cfr. nota a piè pagina relativa al n. 1.2.
 [^121]: Cfr. nota a piè pagina relativa al n. 1.2.
-[^122]: Cfr. nota a piè pagina relativa al n. 1.2.
-[^123]: Regolamento (UE) n. 327/2011 della Commissione, del 30 marzo 2011, recante modalità di applicazione della direttiva 2009/125/CE del Parlamento europeo e del Consiglio in merito alle specifiche per la progettazione ecocompatibile di ventilatori a motore la cui potenza elettrica di ingresso è compresa tra 125 W e 500 kW, GU L 90 del 6.4.2011, pag. 8; modificato da ultimo dal regolamento delegato (UE) n. 666/2013, GU L 192 del 13.7.2013, pag. 24; modificato da ultimo dal regolamento (UE) 2016/2282, GU L 346 del 20.12.2016, pag. 51.
+[^122]: Regolamento (UE) n. 547/2012 della Commissione, del 25 giugno 2012, recante modalità di applicazione della direttiva 2009/125/CE del Parlamento europeo e del Consiglio in merito alle specifiche per la progettazione ecocompatibile delle pompe per acqua, versione della GU L 165 del 26.6.2012, pag. 28; modificato dal regolamento (UE) 2016/2282, GU L 346 del 20.12.2016, pag. 51.
+[^123]: Cfr. nota a piè pagina relativa al n. 1.2.
 [^124]: Cfr. nota a piè pagina relativa al n. 1.2.
 [^125]: Cfr. nota a piè pagina relativa al n. 1.2.
-[^126]: Cfr. nota a piè pagina relativa al n. 1.2.
-[^127]: Regolamento (UE) 2019/1781 della Commissione dell’1 ottobre 2019 che stabilisce specifiche per la progettazione ecocompatibile dei motori elettrici e dei variatori di velocità in applicazione della direttiva 2009/125/CE del Parlamento europeo e del Consiglio recante modifica del regolamento (CE) n. 641/2009 della Commissione per quanto riguarda le specifiche per la progettazione ecocompatibile dei circolatori senza premistoppa indipendenti e dei circolatori senza premistoppa integrati in prodotti e abroga il regolamento (CE) n. 640/2009 della Commissione, GU L 272 del 25.10.2019, pag. 74.
-[^128]: Regolamento (CE) n. 641/2009 della Commissione, del 22 luglio 2009, recante modalità di applicazione della direttiva 2005/32/CE del Parlamento europeo e del Consiglio in merito alle specifiche per la progettazione ecocompatibile dei circolatori senza premistoppa indipendenti e dei circolatori senza premistoppa integrati in prodotti, GU L 191 del 27.3.2009, pag. 35; modificato da ultimo dal regolamento (UE) 2019/1781, GU L 272 del 25.10.2019, pag. 74.
+[^126]: Regolamento (UE) n. 548/2014 della Commissione, del 21 maggio 2014, recante modalità di applicazione della direttiva 2009/125/CE del Parlamento europeo e del Consiglio per quanto riguarda i trasformatori di potenza piccoli, medi e grandi, GU L 152 del 22.05.2014, pag. 1; modificato da ultimo dal regolamento (UE) 2019/1783, GU L 272 del 25.10.2019, pag. 107.
+[^127]: Cfr. nota a piè pagina relativa al n. 1.2.
+[^128]: Cfr. nota a piè pagina relativa al n. 1.2.
 [^129]: Cfr. nota a piè pagina relativa al n. 1.2.
 [^130]: Cfr. nota a piè pagina relativa al n. 1.2.
-[^131]: Cfr. nota a piè pagina relativa al n. 1.2.
-[^132]: Regolamento (UE) n. 547/2012 della Commissione, del 25 giugno 2012, recante modalità di applicazione della direttiva 2009/125/CE del Parlamento europeo e del Consiglio in merito alle specifiche per la progettazione ecocompatibile delle pompe per acqua, versione della GU L 165 del 26.6.2012, pag. 28; modificato dal regolamento (UE) 2016/2282, GU L 346 del 20.12.2016, pag. 51.
-[^133]: Cfr. nota a piè pagina relativa al n. 1.2.
-[^134]: Cfr. nota a piè pagina relativa al n. 1.2.
-[^135]: Cfr. nota a piè pagina relativa al n. 1.2.
-[^136]: Regolamento (UE) n. 548/2014 della Commissione, del 21 maggio 2014, recante modalità di applicazione della direttiva 2009/125/CE del Parlamento europeo e del Consiglio per quanto riguarda i trasformatori di potenza piccoli, medi e grandi, GU L 152 del 22.05.2014, pag. 1; modificato da ultimo dal regolamento (UE) 2019/1783, GU L 272 del 25.10.2019, pag. 107.
-[^137]: Cfr. nota a piè pagina relativa al n. 1.2.
-[^138]: Cfr. nota a piè pagina relativa al n. 1.2.
-[^139]: Cfr. nota a piè pagina relativa al n. 1.2.
-[^140]: Cfr. nota a piè pagina relativa al n. 1.2.
-[^141]: Regolamento (UE) 2016/2281 della Commissione, del 30 novembre 2016, che attua la direttiva 2009/125/CE del Parlamento europeo e del Consiglio, relativa all’istituzione di un quadro per l’elaborazione di specifiche per la progettazione ecocompatibile dei prodotti connessi all’energia, per quanto riguarda le specifiche per la progettazione ecocompatibile dei prodotti di riscaldamento dell’aria, dei prodotti di raffrescamento, dei chiller di processo ad alta temperatura e dei ventilconvettori, versione della GU L 346 del 20.12.2016, pag. 1.
-[^142]: Regolamento (UE) 2019/424 della Commissione, del 15 marzo 2019, che stabilisce specifiche per la progettazione ecocompatibile di server e prodotti di archiviazione dati a norma della direttiva 2009/125/CE del Parlamento europeo e del Consiglio e che modifica il regolamento (UE) n. 617/2013, versione della GU L 74 del 26.6.2019, pag. 46.
-[^143]: Regolamento (UE) 2019/1784 della Commissione dell’1 ottobre 2019 che stabilisce specifiche per la progettazione ecocompatibile delle apparecchiature di saldatura conformemente alla direttiva 2009/125/CE del Parlamento europeo e del Consiglio, GU L 272 del 25.10.2019, pag. 121.
-[^144]: Regolamento delegato (UE) n. 874/2012 della Commissione, del 12 luglio 2012, che integra la direttiva 2010/30/UE del Parlamento europeo e del Consiglio per quanto riguarda l’etichettatura indicante il consumo d’energia delle lampade elettriche e delle apparecchiature d’illuminazione, GU L 258 del 26.9.2012, pag. 1; modificato dal regolamento delegato (UE) n. 518/2014, GU L 147 del 17.5.2014, pag. 1.
-[^145]: Cfr. nota a piè pagina relativa al n. 1.2.
-[^146]: Il testo della norma EN può essere richiesto presso l’Associazione per l’elettrotecnica, la tecnica energetica e l’informatica SEV (Electrosuisse), Luppmenstrasse 1, 8320 Fehraltorf; www.electrosuisse.ch.
-[^147]: RS 741.41
-[^148]: Direttiva 2007/46/CE del Parlamento europeo e del Consiglio, del 5 settembre 2007 che istituisce un quadro per l’omologazione dei veicoli a motore e dei loro rimorchi, nonché dei sistemi, componenti ed entità tecniche destinati a tali veicoli, GU L 263 del 9.10.2007, pag. 1; modificato da ultimo dal regolamento (UE) 2019/318, GU L 58 del 26.2.2019, pag. 1.
-[^149]: RS 641.711
-[^150]: Cfr. nota a piè pagina relativa all’art.13.
-[^151]: Regolamento (CE) n. 661/2009 del Parlamento europeo e del Consiglio, del 13 luglio 2009, sui requisiti dell’omologazione per la sicurezza generale dei veicoli a motore, dei loro rimorchi e sistemi, componenti ed entità tecniche ad essi destinati, GU L 200 del 31.7.2009, pag. 1; modificato da ultimo dal regolamento (UE) 2019/543 della Commissione del 3 aprile 2019, GU L 95 del 4.4.2019, pag. 1.
-[^152]: Cfr. nota a piè pagina relativa all’art. 13.
-[^153]: Le mod. possono essere consultate alla RU 2017 6951.
+[^131]: Regolamento (UE) 2016/2281 della Commissione, del 30 novembre 2016, che attua la direttiva 2009/125/CE del Parlamento europeo e del Consiglio, relativa all’istituzione di un quadro per l’elaborazione di specifiche per la progettazione ecocompatibile dei prodotti connessi all’energia, per quanto riguarda le specifiche per la progettazione ecocompatibile dei prodotti di riscaldamento dell’aria, dei prodotti di raffrescamento, dei chiller di processo ad alta temperatura e dei ventilconvettori, versione della GU L 346 del 20.12.2016, pag. 1.
+[^132]: Regolamento (UE) 2019/424 della Commissione, del 15 marzo 2019, che stabilisce specifiche per la progettazione ecocompatibile di server e prodotti di archiviazione dati a norma della direttiva 2009/125/CE del Parlamento europeo e del Consiglio e che modifica il regolamento (UE) n. 617/2013, versione della GU L 74 del 26.6.2019, pag. 46.
+[^133]: Regolamento (UE) 2019/1784 della Commissione dell’1 ottobre 2019 che stabilisce specifiche per la progettazione ecocompatibile delle apparecchiature di saldatura conformemente alla direttiva 2009/125/CE del Parlamento europeo e del Consiglio, GU L 272 del 25.10.2019, pag. 121.
+[^134]: Il testo della norma EN può essere richiesto presso l’Associazione per l’elettrotecnica, la tecnica energetica e l’informatica SEV (Electrosuisse), Luppmenstrasse 1, 8320 Fehraltorf; www.electrosuisse.ch.
+[^135]: RS 741.41
+[^136]: Direttiva 2007/46/CE del Parlamento europeo e del Consiglio, del 5 settembre 2007 che istituisce un quadro per l’omologazione dei veicoli a motore e dei loro rimorchi, nonché dei sistemi, componenti ed entità tecniche destinati a tali veicoli, GU L 263 del 9.10.2007, pag. 1; modificato da ultimo dal regolamento (UE) 2019/318, GU L 58 del 26.2.2019, pag. 1.
+[^137]: RS 641.711
+[^138]: Cfr. nota a piè pagina relativa all’art.13.
+[^139]: Regolamento (CE) n. 661/2009 del Parlamento europeo e del Consiglio, del 13 luglio 2009, sui requisiti dell’omologazione per la sicurezza generale dei veicoli a motore, dei loro rimorchi e sistemi, componenti ed entità tecniche ad essi destinati, GU L 200 del 31.7.2009, pag. 1; modificato da ultimo dal regolamento (UE) 2019/543 della Commissione del 3 aprile 2019, GU L 95 del 4.4.2019, pag. 1.
+[^140]: Cfr. nota a piè pagina relativa all’art. 13.
+[^141]: Le mod. possono essere consultate alla RU 2017 6951.
