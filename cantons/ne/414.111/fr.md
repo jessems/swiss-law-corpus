@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.111"
 title: "Loi sur le fonds pour la formation et le perfectionnement professionnels"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/57952/fr"
+version: "2021-09-01"
+source: "https://www.lexfind.ch/tolv/226071/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10964"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ sur le fonds pour la formation et le perfectionnement
 professionnels (LFFPP)1)
 
 Etat au
-er
-1 janvier 2016
+1er septembre 2021
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la formation professionnelle (LFPr), du 13 décembre
@@ -78,21 +77,12 @@ fédérale ou cantonale.
 
 1)
 
-er
-
-Introduit par L du 24 février 2010 (FO 2010 N° 10) avec effet au 1 août 2010
-o
-FO 1999 N 66
-2)
-er
-Teneur selon L du 24 février 2010 (FO 2010 N° 10) avec effet au 1 août 2010; RS 412.10
-3)
-er
-Teneur selon L du 24 février 2010 (FO 2010 N° 10) avec effet au 1 août 2010; RSN 414.10
-4)
-Teneur selon L du 22 février 2005 (FO 2005 N° 19) avec effet au 15 août 2005
-5)
-Teneur selon L du 22 février 2005 (FO 2005 N° 19) avec effet au 15 août 2005 et L du 19
+Introduit par L du 24 février 2010 (FO 2010 N° 10) avec effet au 1 er août 2010
+FO 1999 No 66
+2) Teneur selon L du 24 février 2010 (FO 2010 N° 10) avec effet au 1er août 2010; RS 412.10
+3) Teneur selon L du 24 février 2010 (FO 2010 N° 10) avec effet au 1er août 2010; RSN 414.10
+4) Teneur selon L du 22 février 2005 (FO 2005 N° 19) avec effet au 15 août 2005
+5) Teneur selon L du 22 février 2005 (FO 2005 N° 19) avec effet au 15 août 2005 et L du 19
 février 2013 (RSN 418.10; FO 2013 N° 10) avec effet au 15 avril 2013
 
 1
@@ -157,12 +147,9 @@ Les collectivités publiques contribuent à titre d'employeurs assujettis.
 2
 
 Teneur selon L du 22 février 2005 (FO 2005 N° 19) avec effet au 15 août 2005, L du 24
-er
-février 2010 (FO 2010 N° 10) avec effet au 1 août 2010 et L du 4 novembre 2015 (FO 2015
-er
-N° 46) avec effet au 1 janvier 2016
-er
-Teneur selon L du 3 septembre 2008 (RSN 822.10; FO 2008 N° 43) avec effet au 1 janvier
+février 2010 (FO 2010 N° 10) avec effet au 1er août 2010 et L du 4 novembre 2015 (FO 2015
+N° 46) avec effet au 1er janvier 2016
+Teneur selon L du 3 septembre 2008 (RSN 822.10; FO 2008 N° 43) avec effet au 1 er janvier
 2009
 RS 836.2
 
@@ -232,23 +219,14 @@ pour dettes et faillite, du 11 avril 188913).
 
 9)
 
-er
-
-Teneur selon L du 3 septembre 2008 (RSN 822.10; FO 2008 N° 43) avec effet au 1 janvier
-er
-2009 et L du 24 février 2010 (FO 2010 N° 10) avec effet au 1 août 2010
-10)
-er
-Teneur selon L du 3 septembre 2008 (RSN 822.10; FO 2008 N° 43) avec effet au 1 janvier
+Teneur selon L du 3 septembre 2008 (RSN 822.10; FO 2008 N° 43) avec effet au 1 er janvier
+2009 et L du 24 février 2010 (FO 2010 N° 10) avec effet au 1 er août 2010
+10) Teneur selon L du 3 septembre 2008 (RSN 822.10; FO 2008 N° 43) avec effet au 1 er janvier
 2009
-11)
-Teneur selon L du 7 novembre 2007 (FO 2007 N° 86) et L du 27 janvier 2010 (FO 2010 N°
-er
-5) avec effet au 1 janvier 2011
-12)
-RSN 152.130
-13)
-RS 281.1
+11) Teneur selon L du 7 novembre 2007 (FO 2007 N° 86) et L du 27 janvier 2010 (FO 2010 N°
+5) avec effet au 1er janvier 2011
+12) RSN 152.130
+13) RS 281.1
 
 3
 
@@ -318,8 +296,9 @@ fonctionnement de cet organe.
 Recours
 
 Art. 1415) Les décisions du Conseil de direction peuvent faire l'objet de
-recours au Département de l'éducation et de la famille. La loi sur la procédure
-et la juridiction administratives (LPJA), du 27 juin 1979, est applicable.
+recours au Département de la formation, de la digitalisation et des sports. La
+loi sur la procédure et la juridiction administratives (LPJA), du 27 juin 1979, est
+applicable.
 
 Administration
 
@@ -333,35 +312,31 @@ fonctionnellement.
 
 Il est chargé de l'administration et de la promotion du fonds auprès des
 bénéficiaires potentiels.
+
+14)
+15)
+
+4
+
+Teneur selon L du 4 novembre 2015 (FO 2015 N° 46) avec effet au 1 er janvier 2016
+Teneur selon L du 4 novembre 2015 (FO 2015 N° 46) avec effet au 1er janvier 2016. La
+désignation du département a été adaptée en application de l'article 40a de la L portant
+modification de la L sur l'organisation du Conseil d'État et de l'administration cantonale, du
+29 juin 2021 (FO 2021 N° 27), avec effet au 1er septembre 2021.
+
+414.111
 Collaboration et
 accès aux
 données
 
 Art. 15bis16) 1L’administration du Fonds est habilitée à traiter les données
 personnelles nécessaires à l’octroi, au suivi et au contrôle des aides.
-
-14)
-
-er
-
-Teneur selon L du 4 novembre 2015 (FO 2015 N° 46) avec effet au 1 janvier 2016
-er
-Teneur selon L du 4 novembre 2015 (FO 2015 N° 46) avec effet au 1 janvier 2016
-16)
-er
-Introduit par L du 4 novembre 2015 (FO 2015 N° 46) avec effet au 1 janvier 2016
-15)
-
-4
-
-414.111
-2
-
 Elle peut récolter des données auprès des établissements d’enseignement
 public et des autres entités en charge de la formation et du perfectionnement
 professionnels. Le Conseil d'Etat définit les données traitées, les droits
 d'accès, ainsi que les conditions de consultation, d'utilisation et de stockage
 dans un règlement.
+2
 
 V. DISPOSITIONS FINALES
 Disposition pénale
@@ -388,5 +363,9 @@ Il fixe la date de son entrée en vigueur.
 
 Loi promulguée par le Conseil d'Etat le 13 octobre 1999.
 L'entrée en vigueur est immédiate.
+
+16)
+
+Introduit par L du 4 novembre 2015 (FO 2015 N° 46) avec effet au 1 er janvier 2016
 
 5
