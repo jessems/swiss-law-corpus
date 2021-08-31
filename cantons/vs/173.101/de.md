@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "173.101"
 title: "Reglement der Staatsanwaltschaft des Kantons Wallis"
 lang: "de"
-version: "2017-06-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/173.101/versions/2318/show_as_json"
+version: "2021-09-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/173.101/versions/2983/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19474"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>der Staatsanwaltschaft des Kantons Wallis
 
-vom 03.01.2011 (Stand 01.06.2017)
+vom 03.01.2011 (Stand 01.09.2021)
 
 Das Büro der Staatsanwaltschaft
 
@@ -71,7 +71,7 @@ beschliesst:
 
 ###### Art. 2d \* Demission von Magistraten
 
-<sup>1</sup> Die Staatsanwälte und Substituten können jederzeit bei der Ernennungsbehörde ihre Demission einreichen. Sie haben dabei eine Frist von sechs Monaten auf Ende jedes Monats zu beachten.
+<sup>1</sup> Die Staatsanwälte und Substituten können jederzeit bei der Ernennungsbehörde ihre Kündigung einreichen. Sie haben dabei eine Frist von 6 Monaten auf Ende jedes Monats zu beachten. \*
 
 <sup>2</sup> Die Ernennungsbehörde kann diese Frist verkürzen.
 
@@ -100,7 +100,7 @@ beschliesst:
 
 <sup>3</sup> Der Generalstaatsanwalt kann für spezialisierte Bereiche einen kantonalen Koordinator einsetzen.
 
-<sup>4</sup> Das Büro der Staatsanwaltschaft bezeichnet die Staatsanwälte, welche die Aufgaben der Jugendstaatsanwaltschaft wahrnehmen (Art. 21 Jugendstrafprozessordnung; Art. 26 Abs. 2 Bst. c RPflG).
+<sup>4</sup> Das Büro der Staatsanwaltschaft bezeichnet die Staatsanwälte, welche die Aufgaben der Jugendstaatsanwaltschaft wahrnehmen (Art. 21 Schweizerische Jugendstrafprozessordnung und 26b Abs. 2 RPflG). \*
 
 ###### Art. 6 Stellvertretungen
 
@@ -128,7 +128,7 @@ beschliesst:
 
 <sup>1</sup> Der Generalstaatsanwalt regelt die Zusammenarbeit der Staatsanwälte mit der Polizei in den Weisungen näher.
 
-###### Art. 10 Bereitschaftsdienst (Pikett-Dienst)
+###### Art. 10 Bereitschaftsdienst (Pikett-Dienst) \*
 
 <sup>1</sup> Die Staatsanwälte der regionalen Ämter leisten nach einem Turnus Bereitschaftsdienst. Der Generalstaatsanwalt kann einen Bereitschaftsdienst auch für die Zentrale Staatsanwaltschaft vorsehen.
 
@@ -136,11 +136,11 @@ beschliesst:
 
 ###### Art. 11 Internationale Rechtshilfe
 
-<sup>1</sup> Der Generalstaatsanwalt erlässt Weisungen über die Anforderungen an Rechtshilfeersuchen in Fällen internationaler Rechtshilfe (Art. 16 EGStPO und Art. 354 ff. StPO).
+<sup>1</sup> Der Generalstaatsanwalt erlässt Weisungen über die Anforderungen an Rechtshilfeersuchen in Fällen internationaler Rechtshilfe (Art. 16 EGStPO und 54 ff. StPO). \*
 
 ###### Art. 12 Nationale Rechtshilfe
 
-<sup>1</sup> Nationale Rechtshilfebegehren werden grundsätzlich im direkten Geschäftsverkehr zwischen den beteiligten Staatsanwaltschaften ausgeführt (Art. 15 Abs. 1 EGStPO und Art. 46 StPO).
+<sup>1</sup> Nationale Rechtshilfebegehren werden grundsätzlich im direkten Geschäftsverkehr zwischen den beteiligten Staatsanwaltschaften ausgeführt (Art. 15 Abs. 1 EGStPO und Art. 46 StPO). \*
 
 <sup>2</sup> Der Generalstaatsanwalt erlässt diesbezüglich nähere Weisungen.
 
@@ -194,11 +194,11 @@ beschliesst:
 
 <sup>7</sup> Keiner Bewilligung bedürfen die Publikation von wissenschaftlichen Werken, die Beteiligung an wissenschaftlichen Projekten, die Referententätigkeit an wissenschaftlichen Veranstaltungen, die Mitarbeit in wissenschaftlichen Kommissionen oder an Konferenzen und die Rechtsberatung im Familienkreis oder von Privatpersonen aus Gefälligkeit sowie private künstlerische oder wissenschaftliche Tätigkeiten; durch solche Tätigkeiten darf die Arbeitsleistung für das Amt aber nicht leiden.
 
-<sup>8</sup> Übersteigt die jährliche Nettoentschädigung für die Nebenbeschäftigungen 20 Prozent des jährlichen Besoldungsbetrages, so ist der Mehrbetrag der Staatskasse abzuliefern. Diese Ablieferungspflicht gilt nicht für die Entschädigung von Arbeiten, die bei Beurlaubung oder Teilzeitbeschäftigung in der Freizeit geleistet werden, oder für Urheberrechte und Lizenzgebühren aus privater künstlerischer oder wissenschaftlicher Tätigkeit.
+<sup>8</sup> Übersteigt die jährliche Nettoentschädigung für die Nebenbeschäftigungen 20 Prozent des jährlichen Nettobesoldungsbetrages, so ist der Mehrbetrag der Staatskasse abzuliefern. Diese Ablieferungspflicht gilt nicht für die Entschädigung von Arbeiten, die bei Beurlaubung oder Teilzeitbeschäftigung in der Freizeit geleistet werden, oder für Urheberrechte und Lizenzgebühren aus privater künstlerischer oder wissenschaftlicher Tätigkeit. \*
 
-###### Art. 18a \* Register der Interessenverbindungen
+###### Art. 18a \* Register der Interessenverbindungen \*
 
-<sup>1</sup> Das Register der Interessenverbindungen der Magistraten der Staatsanwaltschaft umfasst:
+<sup>1</sup> Das Register der Interessenverbindungen der Magistraten der Staatsanwaltschaft umfasst: \*
 
 - a) seine Zugehörigkeit zu Führungs- und Aufsichtsgremien von Körperschaften, Unternehmen, Anstalten oder Stiftungen des privaten und des öffentlichen Rechts;
 - b) die Funktionen, die er in Kommissionen oder anderen Organen der Eidgenossenschaft, des Kantons und der Gemeinde ausübt;
@@ -250,7 +250,7 @@ beschliesst:
 
 <sup>1</sup> Der Generalstaatsanwalt erlässt zur Gewährleistung einer einheitlichen Kriminalitätsbekämpfung (Art. 6 Abs. 1 EGStPO) Empfehlungen für Strafmasse bei Massendelikten (wie Strassenverkehr, Betäubungsmittel, Ausländerrecht, Internet-Pornographie usw.).
 
-<sup>2</sup> Er folgt dabei den Strafmassempfehlungen nationaler Institutionen, namentlich der Konferenz der Strafverfolgungsbehörden der Schweiz oder der Konferenz der Kantonalen Justiz- und Polizeidirektoren.
+<sup>2</sup> Er folgt dabei den Strafmassempfehlungen nationaler Institutionen, namentlich der Schweizerischen Staatsanwälte-Konferenz (SSK) oder der Konferenz der Kantonalen Justiz- und Polizeidirektorinnen und –direktoren (KKJPD). \*
 
 <sup>3</sup> Der Generalstaatsanwalt kann allgemeine Verfolgungsprioritäten festlegen.
 
@@ -260,7 +260,7 @@ beschliesst:
 
 <sup>1</sup> Die Staatsanwaltschaft kann Behörden, die Strafakten für die Erfüllung ihrer gesetzlichen Aufsichtspflicht benötigen, auf das behördliche Akteneinsichtsrecht nach Artikel 101 Absatz 2 StPO hinweisen.
 
-<sup>2</sup> Der Entscheid über die Akteneinsicht (Art. 102/108 StPO) oder über die Mitteilung an eine andere Behörde (Art. 75 StPO, Art. 22 Abs. 3 Gesetz betreffend die Information der Öffentlichkeit, den Datenschutz und die Archivierung vom 9. Oktober 2008; GIDA) ergeht in der Regel in Form einer beschwerdefähigen Verfügung (Art. 80 und 393 StPO).
+<sup>2</sup> Der Entscheid über die Akteneinsicht (Art. 102 und 108 StPO) oder über die Mitteilung an eine andere Behörde (Art. 75 StPO und 22 Abs. 3 Gesetz betreffend die Information der Öffentlichkeit, den Datenschutz und die Archivierung; GIDA) ergeht in der Regel in Form einer beschwerdefähigen Verfügung (Art. 80 und 393 StPO). \*
 
 ###### Art. 24 Orientierung der Öffentlichkeit
 
@@ -292,25 +292,39 @@ beschliesst:
 
 - a) kontrolliert die Anwendung der Vorschriften über die Archivierung;
 - b) erlässt die zur Vollziehung der Archivierungsvorschriften erforderlichen Weisungen und Massnahmen;
-- c) konsultiert soweit erforderlich das Staatsarchiv als beratendes Organ.
+- c) \* konsultiert soweit erforderlich das Staatsarchiv des Kantons Wallis als spezialisiertes Organ.
 
-###### Art. 26 Archivwürdige Akten und Aufbewahrungsdauer
+###### Art. 26 Aufbewahrungsdauer \*
 
-<sup>1</sup> Die folgenden Prozessakten werden während zehn Jahren nach dem rechtskräftigen Abschluss des Verfahrens in den Archiven der Staatsanwaltschaft aufbewahrt (Art. 369 StGB und 103 Abs. 1 StPO):
+<sup>1</sup> Grundsätzlich werden die Akten mindestens bis zum Ablauf der Verfolgungs- und Vollstreckungsverjährung aufbewahrt (Art. 103 Abs. 1 StPO). \*
 
-- a) die Akten der durch Nichtanhandnahme, Einstellung oder Strafbefehl abgeschlossenen Verfahren, die nicht an die Parteien zurückgesandt werden (Art. 103 Abs. 2 StPO);
-- b) die Akten über selbständige nachträgliche Entscheide (Art. 363 Abs. 2 StPO);
-- c) die Akten, die in Verfahren zur Abgrenzung der Zuständigkeit und zur Festsetzung des Gerichtsstandes sowie in Rechtshilfeverfahren erstellt worden sind;
+- a) \* …
+- b) \* …
+- c) \* …
 
-<sup>2</sup> Die Verwaltungsakten, die für die Geschichte und Entwicklung der Staatsanwaltschaft von Bedeutung sind, werden archiviert, soweit sie archivwürdig sind.
+<sup>2</sup> Folgende Strafakten sind auf jeden Fall in den Archiven der Staatsanwaltschaft während 20 Jahren ab dem rechtskräftigen Abschluss des Verfahrens zu hinterlegen: \*
 
-<sup>3</sup> Ebenfalls archiviert werden die Gesuche um Einsichtnahme in die Akten.
+- a) \* die Akten der Verfahren, welche mit Nichtanhandnahme, Einstellung oder Strafbefehl abgeschlossenen wurden und die nicht an die Parteien zurückgesandt wurden (Art. 103 Abs. 2 StPO);
+- b) \* die Akten der Verfahren, welche mit selbständigen nachträglichen Entscheiden abgeschlossen wurden (Art. 363 Abs. 2 StPO);
+- c) \* Akten in Verfahren zur Abgrenzung der Zuständigkeit und zur Festsetzung des Gerichtsstandes sowie in Rechtshilfeverfahren erstellt worden sind.
 
-###### Art. 27 Vernichtung oder Überführung ins Kantonsarchiv
+<sup>3</sup> Falls die Akten archivwürdig sind, sind diejenigen Strafverfahren während 30 Jahren zu archivieren, welche einen historischen oder wissenschaftlichen Wert haben. Einen solchen Wert haben Akten, welche Morde betreffen sowie sämtliche Verfahren, welche eine Verjährung von 30 Jahren haben. \*
 
-<sup>1</sup> Nach Ablauf der Aufbewahrungsfrist von Artikel 26 Absatz 1 des vorliegenden Reglements sind die betreffenden Akten zu vernichten.
+<sup>4</sup> Unverjährbare Verfahren haben eine eigene archivarische Behandlung. Sie haben eine unbegrenzte Aufbewahrungsdauer, damit eine jederzeitige Wiederaufnahme möglich ist. \*
 
-<sup>2</sup> Akten, die einen historischen Wert haben oder an denen ein wissenschaftliches Interesse besteht, sind nach Ablauf der Aufbewahrungsfrist dem Kantonsarchiv anzubieten (Art. 42 Abs. 1 GIDA).
+<sup>5</sup> Für die Geschichte und Entwicklung der Staatsanwaltschaft wichtige administrative Akten werden dann archiviert, wenn sie archivwürdig sind. \*
+
+###### Art. 27 Vernichtung oder Überführung ins Kantonsarchiv \*
+
+<sup>1</sup> Nach Ablauf der Aufbewahrungsdauer gemäss Artikel 26 des vorliegenden Reglements sind diejenigen Akten, welche nicht ans Staatsarchiv übermittelt werden müssen zu vernichten. \*
+
+<sup>2</sup> Ausser die durch Strafbefehl erledigten Verfahren, sind archivwürde Verfahren, nach einer Aufbewahrungsdauer von 30 Jahren dem Staatsarchiv zu übermitteln (Art. 42 GIDA). \*
+
+<sup>3</sup> Verfahren, welche durch Strafbefehl erledigt wurden, sind nach einer Aufbewahrungsdauer von 20 Jahren für ordentliche Verfahren und nach 30 Jahren bei archivwürdigen Verfahren zu vernichten. \*
+
+<sup>4</sup> Die Vernichtung sämtlicher Verfahrensakten unterliegen der Bewilligung durch das Staatsarchiv Wallis. \*
+
+<sup>5</sup> Aus historischen Gründen, wird eine Auswahl von Verfahrensakten ins Staatsarchiv Wallis nach der Aufbewahrungsdauer, gemäss Artikel 26 des vorliegenden Reglements. Es handelt sich dabei um die ersten 5 Verfahrensakten von jedem Monat von jedem Amt unabhängig von der Art des Verfahrens. Die an die Gerichte übermittelten Verfahren sind in dieser Auswahl nicht enthalten. \*
 
 ###### Art. 28 Einsichtnahme in die archivierten Akten
 
@@ -336,6 +350,35 @@ CSW BO/Abl. 2/2011
 | 01.06.2017 | 01.06.2017 | Art. 2c | eingefügt | BO/Abl. 24/2017 |
 | 01.06.2017 | 01.06.2017 | Art. 2d | eingefügt | BO/Abl. 24/2017 |
 | 01.06.2017 | 01.06.2017 | Art. 18a | eingefügt | BO/Abl. 24/2017 |
+| 01.09.2021 | 01.09.2021 | Art. 2d Abs. 1 | geändert | RO/AGS 2021-154 |
+| 01.09.2021 | 01.09.2021 | Art. 5 Abs. 4 | geändert | RO/AGS 2021-154 |
+| 01.09.2021 | 01.09.2021 | Art. 10 | Titel geändert | RO/AGS 2021-154 |
+| 01.09.2021 | 01.09.2021 | Art. 11 Abs. 1 | geändert | RO/AGS 2021-154 |
+| 01.09.2021 | 01.09.2021 | Art. 12 Abs. 1 | geändert | RO/AGS 2021-154 |
+| 01.09.2021 | 01.09.2021 | Art. 18 Abs. 8 | geändert | RO/AGS 2021-154 |
+| 01.09.2021 | 01.09.2021 | Art. 18a | Titel geändert | RO/AGS 2021-154 |
+| 01.09.2021 | 01.09.2021 | Art. 18a Abs. 1 | geändert | RO/AGS 2021-154 |
+| 01.09.2021 | 01.09.2021 | Art. 22 Abs. 2 | geändert | RO/AGS 2021-154 |
+| 01.09.2021 | 01.09.2021 | Art. 23 Abs. 2 | geändert | RO/AGS 2021-154 |
+| 01.09.2021 | 01.09.2021 | Art. 25 Abs. 5, c) | geändert | RO/AGS 2021-154 |
+| 01.09.2021 | 01.09.2021 | Art. 26 | Titel geändert | RO/AGS 2021-154 |
+| 01.09.2021 | 01.09.2021 | Art. 26 Abs. 1 | geändert | RO/AGS 2021-154 |
+| 01.09.2021 | 01.09.2021 | Art. 26 Abs. 1, a) | aufgehoben | RO/AGS 2021-154 |
+| 01.09.2021 | 01.09.2021 | Art. 26 Abs. 1, b) | aufgehoben | RO/AGS 2021-154 |
+| 01.09.2021 | 01.09.2021 | Art. 26 Abs. 1, c) | aufgehoben | RO/AGS 2021-154 |
+| 01.09.2021 | 01.09.2021 | Art. 26 Abs. 2 | geändert | RO/AGS 2021-154 |
+| 01.09.2021 | 01.09.2021 | Art. 26 Abs. 2, a) | eingefügt | RO/AGS 2021-154 |
+| 01.09.2021 | 01.09.2021 | Art. 26 Abs. 2, b) | eingefügt | RO/AGS 2021-154 |
+| 01.09.2021 | 01.09.2021 | Art. 26 Abs. 2, c) | eingefügt | RO/AGS 2021-154 |
+| 01.09.2021 | 01.09.2021 | Art. 26 Abs. 3 | geändert | RO/AGS 2021-154 |
+| 01.09.2021 | 01.09.2021 | Art. 26 Abs. 4 | eingefügt | RO/AGS 2021-154 |
+| 01.09.2021 | 01.09.2021 | Art. 26 Abs. 5 | eingefügt | RO/AGS 2021-154 |
+| 01.09.2021 | 01.09.2021 | Art. 27 | Titel geändert | RO/AGS 2021-154 |
+| 01.09.2021 | 01.09.2021 | Art. 27 Abs. 1 | geändert | RO/AGS 2021-154 |
+| 01.09.2021 | 01.09.2021 | Art. 27 Abs. 2 | geändert | RO/AGS 2021-154 |
+| 01.09.2021 | 01.09.2021 | Art. 27 Abs. 3 | eingefügt | RO/AGS 2021-154 |
+| 01.09.2021 | 01.09.2021 | Art. 27 Abs. 4 | eingefügt | RO/AGS 2021-154 |
+| 01.09.2021 | 01.09.2021 | Art. 27 Abs. 5 | eingefügt | RO/AGS 2021-154 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -346,4 +389,33 @@ CSW BO/Abl. 2/2011
 | Art. 2b | 01.06.2017 | 01.06.2017 | eingefügt | BO/Abl. 24/2017 |
 | Art. 2c | 01.06.2017 | 01.06.2017 | eingefügt | BO/Abl. 24/2017 |
 | Art. 2d | 01.06.2017 | 01.06.2017 | eingefügt | BO/Abl. 24/2017 |
+| Art. 2d Abs. 1 | 01.09.2021 | 01.09.2021 | geändert | RO/AGS 2021-154 |
+| Art. 5 Abs. 4 | 01.09.2021 | 01.09.2021 | geändert | RO/AGS 2021-154 |
+| Art. 10 | 01.09.2021 | 01.09.2021 | Titel geändert | RO/AGS 2021-154 |
+| Art. 11 Abs. 1 | 01.09.2021 | 01.09.2021 | geändert | RO/AGS 2021-154 |
+| Art. 12 Abs. 1 | 01.09.2021 | 01.09.2021 | geändert | RO/AGS 2021-154 |
+| Art. 18 Abs. 8 | 01.09.2021 | 01.09.2021 | geändert | RO/AGS 2021-154 |
 | Art. 18a | 01.06.2017 | 01.06.2017 | eingefügt | BO/Abl. 24/2017 |
+| Art. 18a | 01.09.2021 | 01.09.2021 | Titel geändert | RO/AGS 2021-154 |
+| Art. 18a Abs. 1 | 01.09.2021 | 01.09.2021 | geändert | RO/AGS 2021-154 |
+| Art. 22 Abs. 2 | 01.09.2021 | 01.09.2021 | geändert | RO/AGS 2021-154 |
+| Art. 23 Abs. 2 | 01.09.2021 | 01.09.2021 | geändert | RO/AGS 2021-154 |
+| Art. 25 Abs. 5, c) | 01.09.2021 | 01.09.2021 | geändert | RO/AGS 2021-154 |
+| Art. 26 | 01.09.2021 | 01.09.2021 | Titel geändert | RO/AGS 2021-154 |
+| Art. 26 Abs. 1 | 01.09.2021 | 01.09.2021 | geändert | RO/AGS 2021-154 |
+| Art. 26 Abs. 1, a) | 01.09.2021 | 01.09.2021 | aufgehoben | RO/AGS 2021-154 |
+| Art. 26 Abs. 1, b) | 01.09.2021 | 01.09.2021 | aufgehoben | RO/AGS 2021-154 |
+| Art. 26 Abs. 1, c) | 01.09.2021 | 01.09.2021 | aufgehoben | RO/AGS 2021-154 |
+| Art. 26 Abs. 2 | 01.09.2021 | 01.09.2021 | geändert | RO/AGS 2021-154 |
+| Art. 26 Abs. 2, a) | 01.09.2021 | 01.09.2021 | eingefügt | RO/AGS 2021-154 |
+| Art. 26 Abs. 2, b) | 01.09.2021 | 01.09.2021 | eingefügt | RO/AGS 2021-154 |
+| Art. 26 Abs. 2, c) | 01.09.2021 | 01.09.2021 | eingefügt | RO/AGS 2021-154 |
+| Art. 26 Abs. 3 | 01.09.2021 | 01.09.2021 | geändert | RO/AGS 2021-154 |
+| Art. 26 Abs. 4 | 01.09.2021 | 01.09.2021 | eingefügt | RO/AGS 2021-154 |
+| Art. 26 Abs. 5 | 01.09.2021 | 01.09.2021 | eingefügt | RO/AGS 2021-154 |
+| Art. 27 | 01.09.2021 | 01.09.2021 | Titel geändert | RO/AGS 2021-154 |
+| Art. 27 Abs. 1 | 01.09.2021 | 01.09.2021 | geändert | RO/AGS 2021-154 |
+| Art. 27 Abs. 2 | 01.09.2021 | 01.09.2021 | geändert | RO/AGS 2021-154 |
+| Art. 27 Abs. 3 | 01.09.2021 | 01.09.2021 | eingefügt | RO/AGS 2021-154 |
+| Art. 27 Abs. 4 | 01.09.2021 | 01.09.2021 | eingefügt | RO/AGS 2021-154 |
+| Art. 27 Abs. 5 | 01.09.2021 | 01.09.2021 | eingefügt | RO/AGS 2021-154 |
