@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "649.212"
 title: "Vertrag über die Aufnahme von Schülerinnen und Schülern des Kantons Aargau an basellandschaftlichen Gymnasien"
 lang: "de"
-version: "1997-08-01"
-source: "https://www.lexfind.ch/tolv/17760/de"
+version: "2021-09-01"
+source: "https://www.lexfind.ch/tolv/252825/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4120"
 format: "pdf"
 ---
@@ -16,13 +16,9 @@ format: "pdf"
 Vertrag über die Aufnahme von Schülerinnen und
 Schülern des Kantons Aargau an basellandschaftlichen
 Gymnasien
-Vom 2. Juni 1998 (Stand 1. August 1997)
-
-Die Kantone Aargau und Basel-Landschaft, vertreten durch ihre Regierungen,
-vereinbaren, zur Sicherung des längerfristigen Zugangs von Schülerinnen und
-Schülern des Kantons Aargau an basellandschaftliche Gymnasien sowie auf
-dem Weg zur gemeinsamen Trägerschaft über das Gymnasium Muttenz, was
-folgt:
+Vom 2. Juni 1998 (Stand 1. September 2021)
+Zwischen den Kantonen Basel-Landschaft und Aargau, vertreten durch ihre
+Regierungsräte, wird folgende Vereinbarung getroffen: *
 Art. 1
 1
 Den Absolventinnen und Absolventen der Bezirksschulen Rheinfelden, Laufenburg, Möhlin und Frick, steht der Zugang zu einem Basellandschaftlichen
@@ -34,16 +30,20 @@ für die Schülerinnen und Schüler des Kantons Basel-Landschaft.
 Art. 2
 1
 Die Schülerinnen und Schüler des Kantons Aargau sind, unter Vorbehalt der
-Absätze 2 und 3, rechtlich den Schülerinnen und Schülern aus dem Kanton Basel-Landschaft gleichgestellt.
+Absätze 2 und 3, rechtlich den Schülerinnen und Schülern aus dem Kanton
+Basel-Landschaft gleichgestellt.
 2
 Der Abschluss der Aargauischen Bezirksschule in ihrer gegenwärtigen Dauer
-und Struktur und mit dem bisher vereinbarten Zusatzunterricht und der Ab schluss der progymnasialen Abteilung der Basellandschaftlichen Sekundarschule sind als Aufnahmevoraussetzung grundsätzlich gleichwertig. Die Übertrittsmodalitäten in die einzelnen Schultypen werden von der Basellandschaftlichen Rektorenkonferenz nach Anhörung des Aargauischen Erziehungsdepartementes festgelegt. Sie orientieren sich an den Aargauischen Übertrittsbedingungen für Mittelschülerinnen und Mittelschüler.
+und Struktur und mit dem bisher vereinbarten Zusatzunterricht und der Abschluss der progymnasialen Abteilung der Basellandschaftlichen Sekundarschule sind als Aufnahmevoraussetzung grundsätzlich gleichwertig. Die Übertrittsmodalitäten in die einzelnen Schultypen werden von der Basellandschaftlichen Rektorenkonferenz nach Anhörung des Aargauischen Erziehungsdepartementes festgelegt. Sie orientieren sich an den Aargauischen Übertrittsbedingungen für Mittelschülerinnen und Mittelschüler.
 3
 Bei Veränderungen der Dauer, der Struktur oder des Anforderungsniveaus
 der Bezirksschulen im Fricktal oder des gymnasialen Ausbildungsgangs im
 Kanton Basel-Landschaft sorgen die Vertragspartner gemeinsam dafür, dass
-die schulischen Voraussetzungen für einen Übertritt ans Gymnasium gewährleistet und die Rahmenbedingungen des MAR eingehalten werden.
-
+die schulischen Voraussetzungen für einen Übertritt ans Gymnasium
+gewährleistet und die Rahmenbedingungen des MAR eingehalten werden.
+Art. 3
+1
+Das Schulgeld beträgt 18'750 Fr. pro Schülerin oder Schüler des Gymnasiums oder der DMS-3.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0548
@@ -52,10 +52,6 @@ GS 34.0548
 
 649.212
 
-Art. 3
-1
-Das Schulgeld beträgt 18'750 Fr. pro Schülerin oder Schüler des Gymnasiums oder der DMS-3.
-2
 Mit diesem Schulgeld sind alle Aufwendungen des Kantons Basel-Landschaft
 für den Schulbesuch, einschliesslich des Zusatzunterrichts im bisherigen Rahmen, abgegolten.
 3
@@ -63,6 +59,8 @@ Der Betrag wird jährlich der Teuerung angepasst. Grundlage für die Anpassung b
 1997 mit 104,0 Punkten (Basis Mai 1993=100 Punkte). Eine Tarif-Anpassung
 erfolgt jeweils auf Beginn eines neuen Schuljahres. Massgebend ist der
 Landesindex des Oktobers des Vorjahres.
+2
+
 Art. 4
 1
 Stichdaten für die Erhebung der Anzahl Schülerinnen und Schüler sind der
@@ -83,7 +81,7 @@ Die beteiligten Direktionen beziehungsweise Departemente informieren sich
 gegenseitig rechtzeitig über sich abzeichnende Änderungen.
 Art. 6
 1
-Das Abkommen vom 22. Dezember 1993/18. Januar 1994 1) wird aufgehoben.
+Das Abkommen vom 22. Dezember 1993/18. Januar 19941) wird aufgehoben.
 2
 Dieser Vertrag tritt rückwirkend auf den Beginn des Wintersemesters des
 Schuljahres 1997/98 in Kraft. Er wird für 3 1/2 Jahre fest abgeschlossen. Danach ist er jeweils per Ende eines Schuljahres, unter Einhaltung einer vierjährigen Frist, kündbar.
@@ -92,6 +90,9 @@ Aargauische Schülerinnen und Schüler, die im Zeitpunkt der Kündigung des
 Vertrages im Kanton Basel-Landschaft in Ausbildung stehen, haben Anspruch
 darauf, ihre Schulzeit hier zu beenden. Während dieser Zeit bleibt der Kanton
 Aargau im genannten Umfang kostenpflichtig.
+Art. 7 *
+1
+Der Vertrag wird im gegenseitigen Einvernehmen per 31. Juli 2025 aufgehoben.
 
 1) In der Gesetzessammlung nicht publiziert.
 
@@ -99,30 +100,18 @@ Aargau im genannten Umfang kostenpflichtig.
 
 GS 34.0548
 
-649.212
-
 3
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+649.212
 
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
-
-02.06.1998
-
-01.08.1997
-
-Erlass
-
-Erstfassung
-
-GS 34.0548
+Schülerinnen und Schüler aus dem Kanton Aargau, die im Zeitpunkt der Aufhebung des Vertrages in einem basellandschaftlichen Gymnasium in Ausbildung stehen, haben Anspruch darauf, ihre Schulzeit hier zu beenden. Während
+dieser Zeit bleibt der Kanton Aargau entsprechend den Vereinbarungen dieses
+Vertrages zahlungspflichtig.
+3
+Der Regierungsrat des Kantons Basel-Landschaft wählt auf Vorschlag des
+Regierungsrates des Kantons Aargau letztmals für die Amtsperiode vom 1. August 2024 bis 31. Juli 2028 zwei Vertreterinnen oder Vertreter in den Schulrat
+des Gymnasiums Muttenz.
+2
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -132,10 +121,59 @@ GS 34.0548
 
 4
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
+
+Inkraft seit
+
 Element
 
-Beschluss
+Wirkung
+
+Publiziert mit
+
+02.06.1998
+
+01.08.1997
+
+Erlass
+
+Erstfassung
+
+GS 34.0548
+
+22.06.2021
+
+01.09.2021
+
+Ingress
+
+geändert
+
+GS 2021.070
+
+22.06.2021
+
+01.09.2021
+
+Art. 7
+
+eingefügt
+
+GS 2021.070
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0548
+
+649.212
+
+5
+
+Änderungstabelle - Nach Paragraf
+Element
+
+Beschlussdatum
 
 Inkraft seit
 
@@ -152,6 +190,26 @@ Erlass
 Erstfassung
 
 GS 34.0548
+
+Ingress
+
+22.06.2021
+
+01.09.2021
+
+geändert
+
+GS 2021.070
+
+Art. 7
+
+22.06.2021
+
+01.09.2021
+
+eingefügt
+
+GS 2021.070
 
 * Änderungstabellen am Schluss des Erlasses
 
