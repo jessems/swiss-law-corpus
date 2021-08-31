@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "902"
 title: "Kantonales Landwirtschaftsgesetz"
 lang: "de"
-version: "2020-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/902/versions/3506/show_as_json"
+version: "2021-09-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/902/versions/3801/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10878"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Kantonales Landwirtschaftsgesetz
 
 (KLwG)
 
-vom 12.09.1995 (Stand 01.01.2020)
+vom 12.09.1995 (Stand 01.09.2021)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -61,7 +61,7 @@ beschliesst:
 
 <sup>2</sup> Die Gemeinden bezeichnen eine verantwortliche Person. Diese kann auch für Kontrollaufgaben (Erstkontrollen) beigezogen werden.
 
-<sup>3</sup> Die Betriebsdaten sind entsprechend den Bestimmungen des Datenschutzgesetzes[^2] den vom Regierungsrat in der Verordnung angeführten Stellen und Organisationen vollständig oder in Teilen zugänglich. \*
+<sup>3</sup> Die Betriebsdaten sind den vom Regierungsrat in der Verordnung angeführten Stellen und Organisationen vollständig oder in Teilen zugänglich. Vorbehalten bleiben die Bestimmungen des Kantonalen Gesetzes über den Schutz von Personendaten (Kantonales Datenschutzgesetz) vom 2. Juli 1990[^2]. \*
 
 <sup>4</sup> Der Regierungsrat kann im Interesse einer effizienten Verwaltung auch Dritten, die mit dem Vollzug der Landwirtschaftsgesetzgebung gemäss § 7 betraut sind, Einsicht in die Daten gewähren. \*
 
@@ -651,6 +651,7 @@ K 1995 2576 | G 1995 421
 | § 5 | 19.01.2004 | 01.04.2004 | geändert | G 2004 150 |
 | § 5 Abs. 4 | 19.03.2007 | 01.01.2008 | eingefügt | G 2007 108 |
 | § 6 Abs. 3 | 19.01.2004 | 01.04.2004 | geändert | G 2004 150 |
+| § 6 Abs. 3 | 10.05.2021 | 01.09.2021 | geändert | G 2021-054 |
 | § 6 Abs. 4 | 19.01.2004 | 01.04.2004 | geändert | G 2004 150 |
 | § 8 | 12.09.2005 | 01.08.2006 | aufgehoben | G 2006 97 |
 | § 9 | 12.09.2005 | 01.08.2006 | aufgehoben | G 2006 97 |
@@ -798,6 +799,7 @@ K 1995 2576 | G 1995 421
 | 22.10.2018 | 01.01.2019 | § 58 Abs. 1, b. | eingefügt | G 2018-102 |
 | 22.10.2018 | 01.01.2019 | § 58 Abs. 1, c. | eingefügt | G 2018-102 |
 | 18.02.2019 | 01.01.2020 | § 63a Abs. 1 | aufgehoben | G 2019-017 |
+| 10.05.2021 | 01.09.2021 | § 6 Abs. 3 | geändert | G 2021-054 |
 
 [^1]: GR 1994 1228
 [^2]: SRL Nr. 38
