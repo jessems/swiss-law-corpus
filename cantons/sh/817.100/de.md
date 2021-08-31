@@ -3,212 +3,116 @@ jurisdiction: "SH"
 number: "817.100"
 title: "Gesetz über die Einführung des Bundesgesetzes über Lebensmittel und Gebrauchsgegenstände"
 lang: "de"
-version: "2010-07-01"
-source: "https://www.lexfind.ch/tolv/74570/de"
+version: "2021-09-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/817.100/versions/1377/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14774"
-format: "pdf"
+format: "lexwork"
 ---
 
 817.100
 
-Gesetz
-über die Einführung des Bundesgesetzes
-über Lebensmittel und Gebrauchsgegenstände
-(Einführungsgesetz zum Lebensmittelgesetz,
-EG LMG)
-vom 17. Dezember 2007
+Gesetz<br>über die Einführung des Bundesgesetzes über Lebensmittel und Gebrauchsgegenstände
+
+(Einführungsgesetz zum Lebensmittelgesetz, EG LMG)
+
+Vom 10.05.2021 (Stand 01.09.2021)
 
 Der Kantonsrat Schaffhausen,
-in Ausführung des Bundesgesetzes vom 9. Oktober 1992 über Lebensmittel und Gebrauchsgegenstände (Lebensmittelgesetz,
-1)
-LMG) , sowie Art. 50 und 79 Abs. 4 der Verfassung des Kantons
-2)
-Schaffhausen vom 17. Juni 2002 (KV) ,
-beschliesst als Gesetz:
 
-I.
+in Ausführung des Bundesgesetzes über Lebensmittel und Gebrauchsgegenstände vom 20. Juni 2014 (Lebensmittelgesetz, LMG)[^1] und der gestützt darauf erlassenen Verordnungen sowie Art. 50 und Art. 79 Abs. 4 der Verfassung des Kantons Schaffhausen vom 17. Juni 2002 (KV)[^2],
 
-Allgemeine Bestimmungen
+beschliesst:
 
-Art. 1
-1
-Dieses Gesetz regelt den Vollzug der Bundesgesetzgebung über Gegenstand
-Lebensmittel und Gebrauchsgegenstände, soweit er dem Kanton und
-Geltungsbereich
-obliegt.
-2
-In örtlicher Hinsicht erstreckt sich der Geltungsbereich dieses Gesetzes neben dem Gebiet des Kantons Schaffhausen auch auf die
-Gemeinde Büsingen am Hochrhein gemäss dem Vertrag zwischen
-der Schweizerischen Eidgenossenschaft und der Bundesrepublik
-Deutschland über die Einbeziehung der Gemeinde Büsingen am
-Hochrhein in das schweizerische Zollgebiet vom 23. November
-3)
-1964 .
-Art. 2
-1
-Die Vollzugsorgane erheben für ihre Verwaltungstätigkeit Gebüh- Gebühren
-ren, soweit das eidgenössische Lebensmittelrecht dies zulässt.
+###### Art. 1 Gegenstand und Geltungsbereich
 
-Amtsblatt 2007, S. 1919
-Schaffhauser Rechtsbuch 1997
+<sup>1</sup> Dieses Gesetz regelt den Vollzug der Bundesgesetzgebung über Lebensmittel und Gebrauchsgegenstände sowie dessen Ausführungserlasse, sofern er dem Kanton obliegt.
 
-1/2011
+<sup>2</sup> In örtlicher Hinsicht erstreckt sich der Geltungsbereich dieses Gesetzes neben dem Gebiet des Kantons Schaffhausen auch auf die Gemeinde Büsingen am Hochrhein gemäss dem Vertrag zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Deutschland über die Einbeziehung der Gemeinde Büsingen am Hochrhein in das schweizerische Zollgebiet vom 23. November 1964[^3].
 
-1
+###### Art. 2 Zuständigkeit des Kantons
 
-817.100
+<sup>1</sup> Der Kanton vollzieht das Bundesrecht über Lebensmittel und Gebrauchsgegenstände, soweit nach eidgenössischem und kantonalem Recht keine anderen Zuständigkeiten festgelegt sind.
 
-Einführungsgesetz zum Lebensmittelgesetz
+###### Art. 3 Zuständigkeit des Regierungsrates
 
-2
-Der Regierungsrat erlässt einen Gebührentarif für die Kontrolle
-von Lebensmitteln und Gebrauchsgegenständen sowie für die
-Schlachttier- und Fleischuntersuchung.
-3
-Die Gebühren für die Kontrolle von Lebensmitteln und
-Gebrauchsgegenständen werden auf der Basis von Aufwandpunkten erhoben, sofern keine festen Ansätze vorgesehen sind.
-4
-Die Gebühren für die Schlachttier- und Fleischuntersuchung werden pro Tierart nach Aufwand oder pro Kilogramm Schlachtgewicht
-erhoben.
+<sup>1</sup> Der Regierungsrat übt die Aufsicht über den Vollzug des Bundesrechts über Lebensmittel und Gebrauchsgegenstände aus.
 
-II.
+<sup>2</sup> Er bezeichnet das für Lebensmittel- und Gebrauchsgegenstände zuständige Departement sowie die kantonalen Behörden und legt deren Aufgaben fest.
 
-Aufsicht
+###### Art. 4 Zusammenarbeit mit anderen Kantonen
 
-Vollzugsorgane
-und Aufgaben
+<sup>1</sup> Der Regierungsrat kann im Rahmen der bestehenden Gesetze mit anderen Kantonen Vereinbarungen abschliessen über eine gemeinsame Lebensmittelkontrolle und den Betrieb gemeinsamer Einrichtungen.
 
-Zusammenarbeit mit
-anderen
-Kantonen
+<sup>2</sup> Die Rechnungslegung hat dabei nach anerkannten Standards zu erfolgen.
 
-2
+<sup>3</sup> Eine gemeinsame Verwaltungsorganisation für die Lebensmittelkontrolle ist von der Konsolidierungspflicht gemäss Art. 32 Abs. 1 des Finanzhaushaltsgesetzes ausgenommen.
 
-Zuständigkeiten
+<sup>4</sup> Das Personal ist dem Personal- und Besoldungsrecht des anstellenden Konkordatskantons zu unterstellen. In Ausnahmefällen kann der Regierungsrat besondere personalrechtliche Bestimmungen treffen, um gemeinsamen Bedürfnissen gerecht zu werden.
 
-Art. 3
-Das zuständige Departement übt die Aufsicht über den Vollzug der
-Gesetzgebung über Lebensmittel und Gebrauchsgegenstände aus.
-Art. 4
-1
-Soweit dieses Gesetz oder andere Erlasse des kantonalen
-Rechts nichts Abweichendes festlegen, wird die Lebensmittelkontrolle (einschliesslich Trinkwasserkontrolle) vollzogen:
-a) vom Interkantonalen Labor 8);
-b) von der Kantonstierärztin oder vom Kantonstierarzt (Veterinäramt).
-2
-In den jeweiligen Zuständigkeitsbereich fallen namentlich folgende Aufgaben:
-a) die Durchführung der Kontrolle gemäss Art. 24 ff. LMG;
-b) die Anordnung von Massnahmen gemäss Art. 28–31 LMG;
-c) die Bewilligungserteilung;
-d) die Aus- und Weiterbildung der mit der Kontrolle betrauten Personen gemäss Art. 41 Abs. 2 LMG;
-e) die Zusammenarbeit mit dem Bund;
-f) die Information der Öffentlichkeit gemäss Art. 43 LMG.
-Art. 5
-Der Regierungsrat kann im Rahmen der bestehenden Gesetze mit
-anderen Kantonen Vereinbarungen abschliessen über eine gemeinsame Lebensmittelkontrolle und den Betrieb gemeinsamer
-Einrichtungen.
+###### Art. 5 Zuständigkeit der Gemeinden
 
-Schaffhauser Rechtsbuch 1997
+<sup>1</sup> Die Gemeinden unterstützen den Kanton in geeigneter Weise bei der Erfüllung der Aufgaben im Bereich der Lebensmittel und Gebrauchsgegenstände.
 
-Einführungsgesetz zum Lebensmittelgesetz
+<sup>2</sup> Die Gemeinden können für die Durchführung der Pilzkontrolle örtliche Pilzkontrolleurinnen und ‑kontrolleure bestellen.
 
-817.100
+###### Art. 6 Veröffentlichung von Ergebnissen von Trinkwasseruntersuchungen
 
-Art. 6
-Die Gemeinden können für die Durchführung der Pilzkontrolle örtli- Zuständigkeit
-che Pilzkontrolleurinnen und –kontrolleure bestellen. Diese sind der Gemeinden
-8)
-dem Interkantonalen Labor zu melden.
-Art. 7
-Bei der Erfüllung ihrer Vollzugsaufgaben kommen den Vollzugsor- Untersuchungsganen sinngemäss die Befugnisse der gerichtlichen Polizei im Sin- handlungen
-ne der Strafprozessordnung für den Kanton Schaffhausen vom 15.
-Dezember 1986 4) zu. Namentlich erforschen sie strafbare Handlungen im Bereich der Lebensmittelgesetzgebung, sammeln die
-Beweismittel und überliefern der Widerhandlung verdächtige Personen dem Richter. Sofern erforderlich, können sie die Mitwirkung
-der Polizei beanspruchen.
-Art. 8
-1
-Das Interkantonale Labor 8) kann Ergebnisse von Trink- und Veröffentlichung
-von
-Grundwasseruntersuchungen in geeigneter Form veröffentlichen.
-Ergebnissen
-2
-Die Wasserversorgerinnen und -versorger informieren die Was- von Trink- und
-Grundwasserserbezügerinnen und -bezüger jährlich mindestens einmal umfas- untersuchungen
-send über die Qualität des auf ihrem Versorgungsgebiet abgegebenen Trinkwassers.
+<sup>1</sup> Die Vollzugsbehörde kann Ergebnisse von Trinkwasseruntersuchungen in geeigneter Form veröffentlichen.
 
-III.
+###### Art. 7 Gebühren
 
-Rechtsschutz
+<sup>1</sup> Für behördliche Verrichtungen wie die Erteilung von Bewilligungen, Inspektionen, Kontrollen und weitere Dienstleistungen erheben die Vollzugsorgane nach Vorgabe des eidgenössischen Rechts Gebühren.
 
-Art. 9
-Gegen Verfügungen über Massnahmen gemäss Art. 28–30 LMG Einsprache
-kann innert 5 Tagen bei der verfügenden Behörde schriftlich Einsprache erhoben werden (Art. 52 in Verbindung mit Art. 55 Abs. 1
-LMG).
-Art. 10
-1
-Gegen Einspracheentscheide und Verfügungen, gegen welche Rekurs
-die Einsprache gemäss Art. 9 dieses Gesetzes nicht zulässig ist,
-kann beim Regierungsrat schriftlich Rekurs erhoben werden. Die
-Rechtsmittelfrist beträgt
-a) bei Rekursen gegen Verfügungen über Massnahmen im Rahmen der Lebensmittelkontrolle 10 Tage nach erfolgter Mitteilung
-(Art. 55 Abs. 2 LMG);
+<sup>2</sup> Der Regierungsrat erlässt einen Gebührentarif für die Kontrolle von Lebensmitteln und Gebrauchsgegenständen sowie für die Schlachttier- und Fleischuntersuchung.
 
-Schaffhauser Rechtsbuch 1997
+<sup>3</sup> Die Gebühren für die Kontrolle von Lebensmitteln und Gebrauchsgegenständen werden auf der Basis von Aufwandpunkten erhoben.
 
-1/2011
+###### Art. 8 Rechtsschutz
 
-3
+<sup>1</sup> Der Rechtsschutz richtet sich nach dem Gesetz über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz)[^4], sofern das Bundesgesetz über Lebensmittel und Gebrauchsgegenstände nichts Abweichendes festlegt.
 
-817.100
+###### Art. 9 Mitteilung von Strafentscheiden
 
-Einführungsgesetz zum Lebensmittelgesetz
+<sup>1</sup> Die Strafbehörden teilen abschliessende Entscheide aus Strafverfahren, welche auf Grund der Strafbestimmungen der Lebensmittelgesetzgebung ergehen, den für den Vollzug des Bundesrechts über Lebensmittel und Gebrauchsgegenstände zuständigen Behörden mit.
 
-b) bei Rekursen gegen Verfügungen im Rahmen der Schlachttierund Fleischuntersuchung 5 Tage nach erfolgter Mitteilung (Art.
-55 Abs. 3 LMG);
-c) bei den übrigen Rekursen 20 Tage nach erfolgter Mitteilung
-5)
-(Art. 20 des Verwaltungsrechtspflegegesetzes )
-2
-Das Verfahren richtet sich nach den Bestimmungen des Verwaltungsrechtspflegegesetzes.
+###### Art. 10 Vollziehungsverordnung
 
-IV.
+<sup>1</sup> Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Ausführungsbestimmungen.
 
-Vollziehungsverordnung
+###### Art. 11 Aufhebung bisherigen Rechts
 
-Inkrafttreten
+<sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes wird aufgehoben:
 
-Schluss- und Übergangsbestimmungen
+- a) Gesetz über die Einführung des Bundesgesetzes über Lebensmittel und Gebrauchsgegenstände vom 17. Dezember 2007 (Einführungsgesetz zum Lebensmittelgesetz, EG LMG
 
-Art. 11
-Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Ausführungsbestimmungen.
-Art. 12
-1
-Dieses Gesetz untersteht dem Referendum.
-2
-Der Regierungsrat bestimmt das Inkrafttreten 6).
-3
-Dieses Gesetz ist im Amtsblatt zu veröffentlichen 7) und in die kantonale Gesetzessammlung aufzunehmen.
+###### Art. 12 Änderung bisherigen Rechts[^5]
 
-Fussnoten:
-1)
-2)
-3)
-4)
-5)
-6)
-7)
-8)
+###### Art. 13 Inkrafttreten
 
-4
+<sup>1</sup> Dieses Gesetz untersteht dem Referendum.
 
-SR 817.0.
-SHR 101.
-SR 0.631.112.136.
-SHR 320.100.
-SHR 172.200.
-In Kraft getreten am 1. Mai 2008 (Amtsblatt 2008, S. 551).
-Amtsblatt 2007, S. 1919.
-Fassung gemäss RRB vom 11. Mai 2010, in Kraft getreten am 1. Juli
-2010 (Amtsblatt 2010, S. 726).
+<sup>2</sup> Der Regierungsrat bestimmt das Inkrafttreten[^6] und bringt dieses Gesetz dem Bund zur Kenntnis.
 
-Schaffhauser Rechtsbuch 1997
+<sup>3</sup> Dieses Gesetz ist im Amtsblatt zu veröffentlichen[^7] und in die kantonale Gesetzessammlung aufzunehmen.
+
+Abl. 2021, S. 873, S. 1540
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 10.05.2021 | 01.09.2021 | Erlass | Erstfassung | Abl. 2021, S. 873, S. 1540 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 10.05.2021 | 01.09.2021 | Erstfassung | Abl. 2021, S. 873, S. 1540 |
+
+[^1]: SR 817.0.
+[^2]: SHR 101.000.
+[^3]: SR 0.631.112.136.
+[^4]: SHR 172.200.
+[^5]: Gegenstandslos.
+[^6]: In Kraft getreten am 1. September 2021 (Amtsblatt 2021, S. 1540).
+[^7]: Amtsblatt 2021, S. 873.
