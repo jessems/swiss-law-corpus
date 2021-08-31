@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "730.01"
 title: "LOI sur l'énergie"
 lang: "fr"
-version: "2020-05-01"
-source: "https://www.lexfind.ch/tolv/208149/fr"
+version: "2021-09-01"
+source: "https://www.lexfind.ch/tolv/209403/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23848"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.05.2020 jusqu'au 31.08.2021 (Actuelle)
-Document généré le : 24.08.2021
+Entrée en vigueur dès le 01.09.2021 (Actuelle)
+Document généré le : 05.10.2021
 
 LOI
 sur l'énergie
@@ -63,7 +63,7 @@ Champ d'application 1
 
 Art. 3
 
-Définitions 1
+Définitions 1, 5
 
 1…
 2…
@@ -71,11 +71,10 @@ Définitions 1
 
 loi et ses dispositions d'exécution.
 
-4 On entend par planification énergétique territoriale la prise en compte et la coordination, dans la
+4 La planification énergétique vise, à l'échelle d'un quartier, d'une commune, d'une agglomération ou
 
-démarche d'aménagement du territoire, des infrastructures, des bâtiments et des systèmes techniques
-de manière à permettre un usage des ressources et une satisfaction des besoins correspondant au
-mieux aux buts de la loi.
+d'une région, à créer les conditions propices à une utilisation efficace et rationnelle de l'énergie ainsi
+qu'à favoriser le recours et une meilleure intégration des énergies renouvelables locales.
 
 Art. 4
 
@@ -124,8 +123,10 @@ Coûts et profits externes
 
 en compte dans la planification et l'évaluation des mesures et projets.
 1
+5
 
 Modifié par la loi du 29.10.2013 entrée en vigueur le 01.07.2014
+Modifié par la loi du 04.05.2021 entrée en vigueur le 01.09.2021
 
 2
 
@@ -156,13 +157,12 @@ photovoltaïques.
 
 Art. 11
 
-Renseignements et confidentialité
+Renseignements et confidentialité 5
 
-1 L'Etat est habilité à recueillir les informations utiles sur les besoins et l'offre d'énergie dans le canton
+1 L'Etat est habilité à requérir les informations utiles sur les besoins et l'offre d'énergie dans le canton
 
 auprès des personnes susceptibles de les détenir, de préparer, de réaliser les mesures nécessaires et
 d'en analyser l'efficacité.
-
 2 Les éléments obtenus dans ce cadre sont confidentiels et soumis au secret de fonction. Les secrets
 
 d'affaire et de fabrication sont garantis.
@@ -190,9 +190,11 @@ et les constructions (BLV 700.11.1)
 
 1
 3
+5
 
 Modifié par la loi du 29.10.2013 entrée en vigueur le 01.07.2014
 Modifié par la loi du 19.06.2018 entrée en vigueur le 01.10.2018
+Modifié par la loi du 04.05.2021 entrée en vigueur le 01.09.2021
 
 3
 
@@ -207,7 +209,7 @@ prestations.
 Titre II
 Art. 14
 
-Autorités compétentes et planification énergétique
+Autorités compétentes 5
 Conseil d'Etat 1
 
 1 Le Conseil d'Etat exerce la haute surveillance en matière d'énergie. Il a en outre pour tâches :
@@ -266,23 +268,25 @@ lors de la délivrance des permis de construire relatifs aux capteurs solaires e
 
 assainissement énergétique.
 
-5 Elle est constituée de sept membres désignés par le Conseil d'Etat, sur proposition du département en
-
-charge de l'énergie (ci-après : le département)[H], pour une durée de 5 ans. Le Conseil d'Etat désigne
-également le président et le vice-président.
+5
 1
 
+Modifié par la loi du 04.05.2021 entrée en vigueur le 01.09.2021
 Modifié par la loi du 29.10.2013 entrée en vigueur le 01.07.2014
 
 4
 
+5 Elle est constituée de sept membres désignés par le Conseil d'Etat, sur proposition du département en
+
+charge de l'énergie (ci-après : le département)[H], pour une durée de 5 ans. Le Conseil d'Etat désigne
+également le président et le vice-président.
 6 Les domaines de l'énergie, de l'architecture, de la protection du patrimoine, de l'aménagement du
 
 territoire et de l'agriculture sont chacun représentés par un professionnel expérimenté. Les communes
 sont représentées par deux membres issus des autorités communales.
 7 L'arrêté du 19 octobre 1977 sur les commissions[I] est applicable par analogie.
 
-[H] Voir organigramme de l'Etat de Vaud sur https://www.vd.ch/toutes-les-autorites/
+[H] Voir l'organigramme de l'Etat de Vaud
 [I] Arrêté du 19.10.1977 sur les commissions (BLV 172.115.5)
 
 Art. 14b
@@ -297,7 +301,7 @@ supervisent leur activité.
 
 Art. 15
 
-Communes 1
+Communes 1, 5
 
 1 Chaque commune, ou groupement de communes, est encouragée à participer à l'application de la
 
@@ -305,8 +309,8 @@ politique énergétique par l'élaboration d'un concept énergétique. Dans ce c
 envisageable.
 2 Lors de travaux réalisés sur leur territoire et relevant de leurs compétences, en particulier selon
 
-l'article 17 LATC[F], les communes vérifient la conformité des projets avec la présente loi.
-
+l'article 4, alinéa 4 LATC[F], les communes requièrent la production d'un rapport des ingénieurs ou des
+architectes mandatés par le maître de l'ouvrage attestant la conformité des projets avec la présente loi.
 [F] Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)
 
 Art. 16
@@ -316,6 +320,10 @@ Commission cantonale de l'énergie
 1 La Commission cantonale de l'énergie est désignée par le Conseil d'Etat qui veille à ce que soient
 
 représentés les milieux politiques, économiques et associatifs. Elle est notamment habilitée à :
+
+1
+5
+
 a.
 
 donner des préavis au Conseil d'Etat sur des questions du domaine de l'énergie ;
@@ -329,25 +337,27 @@ c.
 
 donner son préavis au Conseil d'Etat sur des projets d'une certaine importance.
 
-Art. 16a
-
-Territoire et énergie 1
-
-1 L'Etat et les communes mènent une réflexion de planification énergétique territoriale au sens de
-
-l'article 3.
-
-2 Le Conseil d'Etat veille à la coordination des questions énergétiques dans la démarche
-
-d'aménagement du territoire en adoptant des directives internes ; celles-ci visent à doter les services
-concernés de procédures favorisant la réalisation de projets qui valorisent les énergies renouvelables
-locales et l'efficacité énergétique.
-
-1
-
 Modifié par la loi du 29.10.2013 entrée en vigueur le 01.07.2014
+Modifié par la loi du 04.05.2021 entrée en vigueur le 01.09.2021
 
 5
+
+Titre IIbis
+
+Planification énergétique 5
+
+Chapitre I
+
+Généralités 5
+
+Art. 16a
+
+Territoire et énergie 1, 5
+
+1 La planification énergétique incombe à l'Etat et aux communes.
+2 Les services de l'Etat concernés par la planification énergétique se concertent et se coordonnent
+
+entre eux et dans leurs relations avec les communes.
 
 3 Les installations permettant la production d'énergie renouvelable et leur développement revêtent un
 
@@ -358,6 +368,132 @@ Art. 16b
 Transports 1
 
 1 L'Etat et les communes favorisent le recours à la mobilité durable.
+
+Art. 16c
+
+Études de planification énergétique 5
+
+1 La planification énergétique s'appuie sur des études de base.
+2 Le contenu de ces études est précisé dans le règlement.
+
+Chapitre II
+Art. 16d
+
+Planification énergétique cantonale 5
+
+Plans d'affectation cantonaux 5
+
+1 Le canton réalise une planification énergétique dans le cadre de ses plans d'affectation selon les
+
+enjeux énergétiques et environnementaux en présence.
+
+2 Les plans d'affectation cantonaux peuvent contenir dans leur règlement des mesures et des
+
+dispositions relatives :
+
+5
+1
+
+a.
+
+à la valorisation et au recours à un ou plusieurs agents énergétiques renouvelables présents sur le
+territoire ;
+
+b.
+
+au recours à des technologies particulièrement efficientes telles que des couplages chaleur-force ou
+des géostructures énergétiques ;
+
+c.
+
+à une orientation des nouvelles constructions favorable à l'utilisation de l'énergie solaire ;
+
+d.
+
+à la construction d'une centrale commune de chauffage ;
+
+e.
+
+à l'obligation de raccorder des bâtiments à un réseau de chauffage à distance au sens de l'article 25
+alinéa 2 ;
+
+Modifié par la loi du 04.05.2021 entrée en vigueur le 01.09.2021
+Modifié par la loi du 29.10.2013 entrée en vigueur le 01.07.2014
+
+6
+
+f.
+
+à des mesures conservatoires, telles que la réservation de surfaces pour la pose de conduites,
+permettant le raccordement ultérieur à un réseau thermique et
+
+g.
+
+à la mise en œuvre de technologies intelligentes pour l'exploitation énergétique rationnelle des
+bâtiments et des quartiers.
+
+Chapitre III
+Art. 16e
+
+Planification énergétique communale et intercommunale 5
+
+Plans directeurs 5
+
+1 Le plan directeur intercommunal dans un périmètre compact d'agglomération au sens de l'article 20
+
+LATC[F] doit comprendre une planification énergétique qui en fait partie intégrante.
+2 Les éléments de cette planification énergétique sont précisés dans le règlement.
+
+3 Les études de planification énergétique pour les plans directeurs intercommunaux au sens de l'article
+
+20 LATC[F] peuvent faire l'objet d'une subvention.
+
+4 Dans le cadre de l'élaboration des autres plans directeurs, l'Etat encourage les communes à réaliser
+
+une planification énergétique.
+
+[F] Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)
+
+Art. 16f
+
+Plans d'affectation 5
+
+1 Les plans d'affectation communaux qui concernent, même partiellement, un périmètre compact
+
+d'agglomération, un centre cantonal ou un centre régional tels que définis dans le plan directeur
+cantonal font l'objet d'une planification énergétique dans le cadre de leur élaboration.
+
+2 Les autres plans d'affectation communaux font l'objet d'une planification énergétique dans le cadre
+
+de leur élaboration s'ils comprennent une nouvelle surface brute de plancher de plus de 10'000 m2.
+
+3 Une demande de dispense peut être adressée au service en charge de l'énergie (ci-après : le service)
+
+dans le cadre de l'examen préliminaire.
+
+4 Le service peut dispenser les communes de réaliser une planification énergétique :
+
+a.
+
+sur le territoire communal qui fait déjà l'objet d'une planification énergétique ou ;
+
+b.
+
+si la planification ne comporte pas d'enjeux énergétiques et environnementaux importants.
+
+Art. 16g
+
+Contenu des plans d'affectation 5
+
+1 Les plans d'affectation des communes qui ont réalisé une planification énergétique peuvent contenir
+
+dans leur règlement les mesures et les dispositions prévues à l'article 16d alinéa 2.
+
+5
+
+Modifié par la loi du 04.05.2021 entrée en vigueur le 01.09.2021
+
+7
 
 Titre III
 Art. 17
@@ -412,18 +548,18 @@ hydrauliques, du potentiel de bois-énergie et des sites adaptés à l'énergie 
 
 l'établissement du cadastre.
 
-1
-
-Modifié par la loi du 29.10.2013 entrée en vigueur le 01.07.2014
-
-6
-
 3 Le service gère les données relatives aux cadastres énergétiques, aux inventaires des zones de
 
 dessertes et d'approvisionnement énergétique (ainsi que toute autre donnée relative à la politique
 énergétique cantonale) conformément à la loi sur la géoinformation (LGéo-VD)[J].
-[H] Voir organigramme de l'Etat de Vaud sur https://www.vd.ch/toutes-les-autorites/
+[H] Voir l'organigramme de l'Etat de Vaud
 [J] Loi du 08.05.2012 sur la géoinformation (BLV 510.62)
+
+1
+
+Modifié par la loi du 29.10.2013 entrée en vigueur le 01.07.2014
+
+8
 
 Titre IV
 Art. 21
@@ -475,13 +611,6 @@ Raccordement
 alimenté principalement par des énergies renouvelables ou de récupération sont incités par les
 autorités publiques à s'y raccorder, pour autant que la démarche soit appropriée. Le Conseil d'Etat peut
 prévoir des aides financières à cet effet.
-
-1
-
-Modifié par la loi du 29.10.2013 entrée en vigueur le 01.07.2014
-
-7
-
 2 Les bâtiments neufs mis au bénéfice d'un permis de construire après l'entrée en vigueur de la
 
 présente loi et ceux dont les installations de chauffage subissent des transformations importantes ont
@@ -496,6 +625,12 @@ Potentiel de chauffage à distance
 1 L'Etat tient à jour un inventaire des zones potentiellement intéressantes pour l'installation de
 
 chauffages à distance.
+
+1
+
+Modifié par la loi du 29.10.2013 entrée en vigueur le 01.07.2014
+
+9
 
 Art. 27
 
@@ -560,10 +695,6 @@ i.
 aux installations de capteurs solaires, de biogaz, de pompes à chaleur et d'autres sources d'énergies
 renouvelables ;
 
-Modifié par la loi du 29.10.2013 entrée en vigueur le 01.07.2014
-
-8
-
 j.
 
 aux piscines et aux jacuzzis extérieurs chauffés (réduction des pertes d'énergie et apport d'une
@@ -588,6 +719,10 @@ n.
 o.
 
 à l'accès aux transports publics ;
+
+Modifié par la loi du 29.10.2013 entrée en vigueur le 01.07.2014
+
+10
 
 p.
 
@@ -636,8 +771,6 @@ soumises à immissions excessives.
 
 2 Le règlement[E] prévoit des exceptions aux dispositions du premier alinéa, notamment :
 
-1
-
 a.
 
 en cas d'implantation défavorable de la construction ;
@@ -650,15 +783,17 @@ c.
 
 lorsque les besoins en eau chaude sanitaire sont faibles en raison de l'affectation du bâtiment ;
 
-Modifié par la loi du 29.10.2013 entrée en vigueur le 01.07.2014
-
-9
-
 d.
 
 lorsque la production d'eau chaude sanitaire peut être couverte pour au moins 70% par des rejets de
 chaleur produits sur site.
 [E] Règlement du 04.10.2006 d'application de la loi du 16.05.2006 sur l'énergie (BLV 730.01.1)
+
+1
+
+Modifié par la loi du 29.10.2013 entrée en vigueur le 01.07.2014
+
+11
 
 Art. 28b
 
@@ -684,9 +819,9 @@ surface, eau de la nappe phréatique, etc.) ne sont pas soumises à l'obligation
 
 Art. 28c
 
-Grands consommateurs – Définitions 1
+Grands consommateurs – Définitions 1, 5
 
-1 On entend par "grands consommateurs" les consommateurs finaux, localisés sur un site, dont la
+1 On entend par "grands consommateurs" les consommateurs localisés sur un site, dont la
 
 consommation annuelle réelle ou prévisible de chaleur est supérieure à 5 GWh ou dont la
 consommation annuelle réelle ou prévisible d'électricité est supérieure à 0,5 GWh.
@@ -721,10 +856,12 @@ raisonnablement exigible.
 [F] Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)
 
 1
+5
 
 Modifié par la loi du 29.10.2013 entrée en vigueur le 01.07.2014
+Modifié par la loi du 04.05.2021 entrée en vigueur le 01.09.2021
 
-10
+12
 
 Art. 28e
 
@@ -794,7 +931,7 @@ fixes lorsque le nouveau vecteur énergétique est basé sur une énergie renouv
 
 Modifié par la loi du 29.10.2013 entrée en vigueur le 01.07.2014
 
-11
+13
 
 Art. 30b
 
@@ -857,7 +994,7 @@ entreprises et au public.
 
 Modifié par la loi du 29.10.2013 entrée en vigueur le 01.07.2014
 
-12
+14
 
 Art. 34
 
@@ -915,7 +1052,7 @@ dans le cadre de l'article 13 de la loi sur la préservation et la promotion du 
 
 Art. 39a
 
-Certificat énergétique des bâtiments 1
+Certificat énergétique des bâtiments 1, 5
 
 1 Lors de la vente d'un bâtiment d'habitation, le propriétaire fait établir à ses frais un certificat évaluant
 
@@ -923,16 +1060,18 @@ la qualité énergétique des bâtiments.
 
 2 Le certificat est conforme aux prescriptions uniformes des cantons (CECB).
 3 Il est établi par un expert reconnu par le service.
-4 Il est communiqué à l'acheteur.
 
 1
 2
+5
 
 Modifié par la loi du 29.10.2013 entrée en vigueur le 01.07.2014
 Modifié par la loi du 03.05.2016 entrée en vigueur le 01.01.2018
+Modifié par la loi du 04.05.2021 entrée en vigueur le 01.09.2021
 
-13
+15
 
+4 Il est communiqué à l'acheteur.
 5 L'expert transmet une copie du certificat au service qui peut utiliser ces données à des fins
 
 statistiques et de suivi de la politique énergétique cantonale.
@@ -946,6 +1085,9 @@ certificat sont publiées sur le site Internet de l'Etat de Vaud.
 rendre obligatoire l'établissement du certificat.
 
 8 L'établissement d'un CECB n'est lié à aucune obligation d'assainissement énergétique des bâtiments.
+9 Le service peut accorder des subventions pour l'établissement d'un CECB Plus, même si ce dernier
+
+répond à une obligation légale.
 
 [E] Règlement du 04.10.2006 d'application de la loi du 16.05.2006 sur l'énergie (BLV 730.01.1)
 
@@ -984,23 +1126,24 @@ Principe 1
 
 1 Le département peut subventionner les activités qui répondent à la politique énergétique cantonale.
 
+1
+4
+
+Modifié par la loi du 29.10.2013 entrée en vigueur le 01.07.2014
+Modifié par la loi du 21.01.2020 entrée en vigueur le 01.05.2020
+
+16
+
 Art. 40b
 
-Activités 1
+Activités 1, 5
 
 1 Les mesures prises en application de la présente loi peuvent faire l'objet d'une subvention
 
 notamment :
 a.
-1
-4
 
 les réalisations techniques ;
-
-Modifié par la loi du 29.10.2013 entrée en vigueur le 01.07.2014
-Modifié par la loi du 21.01.2020 entrée en vigueur le 01.05.2020
-
-14
 
 b.
 
@@ -1020,9 +1163,21 @@ e.
 les cours de formation et de perfectionnement.
 
 2 Les subventions sont allouées en fonction des priorités fixées par la politique énergétique cantonale.
-3 Les bâtiments qui sont, de manière directe ou indirecte, majoritairement financés par l'Etat ne peuvent
+3 Ne peuvent pas faire l'objet d'une subvention au sens de la présente loi :
 
-pas recevoir de subvention au sens de la présente loi.
+a.
+
+les mesures concernant les bâtiments dont l'Etat est entièrement ou pour une part majoritaire
+propriétaire ;
+
+b.
+
+les mesures prises dans le cadre de travaux de construction ou de rénovation majoritairement
+financés par l'Etat.
+
+3bis Lorsque le bénéficiaire touche déjà des subventions d'autres services de l'Etat, le service informe
+
+ces derniers de la décision d'octroi de la subvention.
 
 4 Sauf si une disposition particulière de la présente loi ne le prévoit expressément, aucune aide
 
@@ -1030,10 +1185,18 @@ financière ne peut être allouée pour le respect d'obligations légales.
 
 Art. 40c
 
-Demande 1
+Demande 1, 5
 
 1 La procédure de demande de subvention est définie dans le règlement[E].
 2 Les demandes de subvention sont accompagnées de tous les documents utiles ou requis.
+3 Le service peut sélectionner au moyen d'une procédure d'appel d'offres public les projets bénéficiant
+
+de subventions, notamment ceux portant sur l'utilisation rationnelle et économique de l'énergie, la
+production d'énergie électrique ou la production d'énergie thermique.
+
+4 Le Conseil d'Etat fixe le cadre dans lequel les procédures d'appel d'offres public peuvent être mises en
+
+place par le service.
 
 [E] Règlement du 04.10.2006 d'application de la loi du 16.05.2006 sur l'énergie (BLV 730.01.1)
 
@@ -1042,6 +1205,14 @@ Art. 40d
 Bénéficiaires 1
 
 1 Peuvent bénéficier d'une subvention :
+
+1
+5
+
+Modifié par la loi du 29.10.2013 entrée en vigueur le 01.07.2014
+Modifié par la loi du 04.05.2021 entrée en vigueur le 01.09.2021
+
+17
 
 a.
 
@@ -1062,8 +1233,6 @@ Forme 1
 1 Les subventions sont octroyées par décision ou convention.
 2 Elles peuvent revêtir les formes suivantes :
 
-1
-
 a.
 
 prestation pécuniaire ;
@@ -1079,10 +1248,6 @@ prêt sans intérêt ou à taux fixe préférentiel ;
 d.
 
 cautionnement.
-
-Modifié par la loi du 29.10.2013 entrée en vigueur le 01.07.2014
-
-15
 
 Art. 40f
 
@@ -1130,6 +1295,12 @@ supérieure à 18 mois.
 
 demande.
 
+1
+
+Modifié par la loi du 29.10.2013 entrée en vigueur le 01.07.2014
+
+18
+
 Art. 40h
 
 Montant 1
@@ -1153,12 +1324,6 @@ subventionné et sur présentation des justificatifs de paiement.
 
 demande doit être motivée par le bénéficiaire qui fournit toutes les pièces utiles ou requises par le
 service.
-
-1
-
-Modifié par la loi du 29.10.2013 entrée en vigueur le 01.07.2014
-
-16
 
 Art. 40j
 
@@ -1188,6 +1353,12 @@ restitution de celle-ci.
 2 Le service lui adresse un avertissement assorti d'un délai pour remédier à la situation. A défaut
 
 d'exécution, le département statue sur la restitution de la subvention.
+
+1
+
+Modifié par la loi du 29.10.2013 entrée en vigueur le 01.07.2014
+
+19
 
 Titre VIter
 Art. 40l
@@ -1221,16 +1392,10 @@ de l'efficacité énergétique. La décision de refus communale est notifiée au
 qu'au requérant.
 [O] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
 
-1
-
-Modifié par la loi du 29.10.2013 entrée en vigueur le 01.07.2014
-
-17
-
 Titre VII
 Art. 41
 
-Dispositions pénale et finale
+Dispositions pénale, transitoire et finale 5
 Contraventions
 
 1 Les infractions à la présente loi et ses règlements d'exécution[E] sont punies d'amende jusqu'à Fr.
@@ -1252,6 +1417,15 @@ l'intégration de l'énergie solaire et de l'efficacité énergétique, peuvent 
 frs 100.- à frs 10'000.-, pour toute opération ou décision prise en application de la présente loi.
 2 L'émolument est calculé en fonction de l'importance du travail accompli.
 3 Le Conseil d'Etat fixe le tarif des émoluments cantonaux.
+
+1
+5
+
+Modifié par la loi du 29.10.2013 entrée en vigueur le 01.07.2014
+Modifié par la loi du 04.05.2021 entrée en vigueur le 01.09.2021
+
+20
+
 4 Les législatifs communaux adoptent un règlement sur le tarif des émoluments. Le règlement est
 
 soumis à l'approbation du département.
@@ -1266,6 +1440,16 @@ en sus.
 celui-ci a rendu nécessaire l'intervention de l'autorité ou a adopté un comportement téméraire ou
 abusif.
 
+Art. 42a
+
+Dispositions transitoires de la loi modifiante du 4 mai 2021 5
+
+1 Les plans d'affectation communaux qui ont déjà fait l'objet d'un examen préliminaire au sens de
+
+l'article 36 LATC[F] à l'entrée en vigueur de la loi modifiante du 4 mai 2021 ne sont pas soumis aux
+obligations des alinéas 1 et 2 de l'article 16f.
+[F] Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)
+
 Art. 43
 
 Exécution
@@ -1275,8 +1459,8 @@ Exécution
 l'article 84, alinéa 1, lettre a) de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée
 en vigueur.
 
-1
+5
 
-Modifié par la loi du 29.10.2013 entrée en vigueur le 01.07.2014
+Modifié par la loi du 04.05.2021 entrée en vigueur le 01.09.2021
 
-18
+21
