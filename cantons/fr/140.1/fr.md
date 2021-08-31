@@ -3,17 +3,17 @@ jurisdiction: "FR"
 number: "140.1"
 title: "Gesetz über die Gemeinden"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192666/fr"
+version: "2021-09-01"
+source: "https://www.lexfind.ch/tolv/209118/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5456"
 format: "pdf"
 ---
 
 140.1
 Loi sur les communes (LCo)
-du 25.09.1980 (version entrée en vigueur le 01.01.2021)
+du 25.09.1980 (version entrée en vigueur le 01.09.2021)
 
-Le Grand Conseil du canton de Fribourg 1)
+Le Grand Conseil du canton de Fribourg
 Vu la Constitution du canton de Fribourg du 16 mai 2004;
 Vu le message du Conseil d'Etat du 30 décembre 1977;
 Sur la proposition de cette autorité,
@@ -46,22 +46,16 @@ Les modifications de limites communales font l'objet d'une convention passée en
 A défaut de convention entre les communes, les limites communales
 peuvent être modifiées:
 a) par le Conseil d'Etat, lorsqu'il s'agit de modifications de minime importance dictées par des raisons cadastrales;
-1)
-
-En raison du COVID-19, certains délais de cette loi sont modifiés par l'ordonnance du 3 juin
-2020 modifiant temporairement certains délais relevant de la législation sur les communes
-classée sous le numéro RSF 821.40.52.
-
+b) par le Grand Conseil, lorsqu'un intérêt public majeur l'exige.
+4
+Les cas de modifications de limites communales prévues par la législation
+sur la mensuration officielle sont réservés.
 1
 
 140.1
 
 Communes – L
 
-b) par le Grand Conseil, lorsqu'un intérêt public majeur l'exige.
-4
-Les cas de modifications de limites communales prévues par la législation
-sur la mensuration officielle sont réservés.
 Art. 4
 Autonomie
 1
@@ -104,18 +98,16 @@ Les organes de la commune sont:
 a) le corps électoral;
 b) l'assemblée communale ou le conseil général;
 c) le conseil communal.
-
+Art. 7
+Nom
+1
+La commune peut modifier son nom dans les limites des législations fédérale et cantonale. Les communes qui fusionnent choisissent le nom de la nouvelle commune dans ces mêmes limites.
 2
 
 140.1
 
 Communes – L
 
-Art. 7
-Nom
-1
-La commune peut modifier son nom dans les limites des législations fédérale et cantonale. Les communes qui fusionnent choisissent le nom de la nouvelle commune dans ces mêmes limites.
-2
 Les noms des communes figurent dans une ordonnance répertoriant les
 communes fribourgeoises et leur rattachement aux districts administratifs.
 Cette ordonnance règle en outre la procédure applicable aux noms de communes, notamment en ce qui concerne le préavis de la Commission de nomenclature et l'approbation par le Conseil d'Etat.
@@ -123,6 +115,8 @@ Cette ordonnance règle en outre la procédure applicable aux noms de communes, 
 L'orthographe des noms de communes fait l'objet de directives de la Commission de nomenclature approuvées par le Conseil d'Etat.
 4
 Le nom de la commune est protégé conformément à la législation spéciale.
+2
+
 Art. 7a
 Armoiries
 1
@@ -131,7 +125,7 @@ de la nouvelle commune dans ces mêmes limites.
 2
 Les armoiries et leurs modifications sont soumises au Conseil d'Etat pour
 approbation, sur le préavis du service chargé de la conservation des archives
-de l'Etat. 2)
+de l'Etat. 1)
 3
 Les armoiries de la commune sont protégées conformément à la législation
 spéciale.
@@ -155,7 +149,10 @@ Art. 8
 1
 Le corps électoral est l'ensemble des citoyens actifs qui ont leur domicile
 politique dans la commune.
-2)
+2
+Il se prononce par vote aux urnes dans les cas prévus par la présente loi.
+
+1)
 
 Actuellement: Archives de l'Etat.
 
@@ -164,9 +161,6 @@ Actuellement: Archives de l'Etat.
 140.1
 
 Communes – L
-2
-
-Il se prononce par vote aux urnes dans les cas prévus par la présente loi.
 
 2.2
 
@@ -207,23 +201,23 @@ loi du 2 mars 1999 sur les forêts et la protection contre les catastrophes
 naturelles, ainsi que les modifications essentielles des statuts; elle décide de la sortie de l'unité de gestion et de la dissolution de celle-là,
 dans les limites de la législation sur les forêts et la protection contre les
 catastrophes naturelles.
-
-4
-
-140.1
-
-Communes – L
-
 Art. 11
 Séances
 1
 L'assemblée communale est convoquée par le conseil communal au moins
 deux fois par année pour décider notamment du budget et des comptes,
 conformément à la loi sur les finances communales.
-2
+4
+
+140.1
+
+Communes – L
+
 L'assemblée communale doit être réunie dans le délai de trente jours:
 a) lorsque le dixième des citoyens actifs, mais au moins dix, en font la demande écrite en vue de traiter des objets qui ressortissent à l'assemblée;
 b) lorsque le préfet l'ordonne.
+2
+
 Art. 12
 Convocation
 1
@@ -256,6 +250,12 @@ Le président désigne au moins deux scrutateurs chargés de compter les citoyen
 …
 3
 Sa décision est définitive.
+Art. 15
+Bureau
+1
+Le bureau est formé des membres du conseil communal et des scrutateurs.
+2
+Il statue en cas de contestation relative à la procédure, sous réserve de l'article 16 al. 3.
 
 5
 
@@ -263,12 +263,6 @@ Sa décision est définitive.
 
 Communes – L
 
-Art. 15
-Bureau
-1
-Le bureau est formé des membres du conseil communal et des scrutateurs.
-2
-Il statue en cas de contestation relative à la procédure, sous réserve de l'article 16 al. 3.
 Art. 15bis Commissions
 1
 La durée des fonctions des membres élus par l'assemblée communale prend
@@ -306,13 +300,6 @@ Chaque citoyen actif peut également poser au conseil communal des questions sur
 3
 Le texte des propositions et des questions ainsi que les réponses qui leur
 sont données figurent au procès-verbal.
-
-6
-
-140.1
-
-Communes – L
-
 Art. 18
 Décisions – Vote
 1
@@ -320,12 +307,20 @@ L'assemblée vote à main levée.
 2
 Toutefois, le vote a lieu au scrutin secret lorsque la demande qui en est faite
 est admise par le cinquième des membres présents.
-3
+
+6
+
+140.1
+
+Communes – L
+
 Le président et les autres membres du conseil communal peuvent voter.
 Toutefois, ils s'abstiennent lors de l'approbation des comptes par l'assemblée
 et lorsqu'elle décide une délégation de compétence.
 4
 Les décisions sont prises à la majorité des suffrages, les abstentions, les bulletins blancs et les bulletins nuls n'étant pas comptés. En cas d'égalité, le président départage.
+3
+
 Art. 19
 Décisions – Election
 1
@@ -360,6 +355,7 @@ résumé de la discussion. Il est signé par le président et par le secrétaire
 3
 Le procès-verbal doit être rédigé dans les vingt jours. Il est soumis à l'approbation de l'assemblée communale; l'article 103 bis est toutefois applicable dès
 la rédaction.
+
 7
 
 140.1
@@ -406,25 +402,22 @@ La demande de l'introduction facultative indique le nombre de conseillers
 généraux, dans les limites de l'article 27.
 3
 Le conseil général est institué pour le renouvellement intégral des autorités
-communales qui suit le vote. L'introduction du conseil général ne peut toutefois intervenir que si le vote a eu lieu six mois au moins avant le renouvelle ment intégral des autorités communales. 3)
-
-3)
-
-Dérogation à l'art. 26 al. 3: voir RSF 821.40.52.
-
-8
-
-140.1
-
-Communes – L
-
+communales qui suit le vote. L'introduction du conseil général ne peut toutefois intervenir que si le vote a eu lieu six mois au moins avant le renouvelle ment intégral des autorités communales.
 Art. 27
 Composition
 1
 Le conseil général se compose de:
 a) trente membres dans les communes de moins de deux mille cinq cents
 habitants;
-b) cinquante membres dans les communes de deux mille cinq cents à dix
+8
+
+140.1
+
+Communes – L
+
+b)
+
+cinquante membres dans les communes de deux mille cinq cents à dix
 mille habitants;
 c) huitante membres dans les communes de plus de dix mille habitants.
 2
@@ -434,7 +427,7 @@ conseillers généraux qui doit se situer entre 30 et 80 membres.
 Tout changement du nombre de conseillers généraux, décidé par le conseil
 général ou proposé par une initiative, ne peut intervenir que si la décision est
 entrée en force ou que l'initiative ait été acceptée en votation populaire au
-moins six mois avant le renouvellement intégral des autorités communales. 4)
+moins six mois avant le renouvellement intégral des autorités communales.
 4
 Les décisions et les résultats des votes relatifs au nombre de conseillers généraux doivent être communiqués au préfet et au Service des communes.
 Art. 28
@@ -461,9 +454,11 @@ Les conseillers généraux sont assermentés par le préfet dans les trente jour
 qui suivent les élections.
 2
 La formule du serment est la suivante:
-4)
-
-Dérogation à l'art. 27 al. 3: voir RSF 821.40.52.
+«Je jure d'observer fidèlement la Constitution et les lois, de respecter les
+droits des citoyens et de remplir consciencieusement les devoirs de ma
+charge, aussi vrai que je veux que Dieu m'assiste.»
+3
+Pour les conseillers généraux qui remplacent le serment par la promesse solennelle, la formule est la suivante:
 
 9
 
@@ -471,11 +466,6 @@ Dérogation à l'art. 27 al. 3: voir RSF 821.40.52.
 
 Communes – L
 
-«Je jure d'observer fidèlement la Constitution et les lois, de respecter les
-droits des citoyens et de remplir consciencieusement les devoirs de ma
-charge, aussi vrai que je veux que Dieu m'assiste.»
-3
-Pour les conseillers généraux qui remplacent le serment par la promesse solennelle, la formule est la suivante:
 «Je promets sur mon honneur et ma conscience d'observer fidèlement la
 Constitution et les lois, de respecter les droits des citoyens et de remplir
 consciencieusement les devoirs de ma charge.»
@@ -498,7 +488,7 @@ Art. 32
 Organisation – Présidence
 1
 Le président et le vice-président sont élus pour une période de douze mois.
-Ils ne peuvent être réélus dans leur fonction au cours d'une même législature. 5)
+Ils ne peuvent être réélus dans leur fonction au cours d'une même législature.
 2
 Le président a les attributions suivantes:
 a) il dirige les délibérations et veille au maintien de l'ordre;
@@ -515,9 +505,14 @@ Organisation – Scrutateurs
 Les scrutateurs et leurs suppléants sont élus pour la législature. Lors de cette
 élection, il est équitablement tenu compte des partis ou groupes représentés
 au conseil général.
-5)
-
-Dérogation à l'art. 32 al. 1: voir RSF 821.40.52.
+2
+Les scrutateurs établissent une liste de présence, distribuent et recueillent les
+bulletins de vote et dénombrent les suffrages. Les dispositions relatives au
+vote électronique demeurent réservées.
+Art. 34
+Organisation – Bureau
+1
+Le bureau est formé du président, du vice-président et des scrutateurs.
 
 10
 
@@ -525,16 +520,6 @@ Dérogation à l'art. 32 al. 1: voir RSF 821.40.52.
 
 Communes – L
 
-Les scrutateurs établissent une liste de présence, distribuent et recueillent les
-bulletins de vote et dénombrent les suffrages. Les dispositions relatives au
-vote électronique demeurent réservées.
-2
-
-Art. 34
-Organisation – Bureau
-1
-Le bureau est formé du président, du vice-président et des scrutateurs.
-2
 Il a les attributions suivantes:
 a) il fixe les séances du conseil général et leur ordre du jour en accord
 avec le conseil communal, et convoque le conseil général;
@@ -545,6 +530,8 @@ ter
 c ) il assure l'information du public sur les activités du conseil général ainsi
 que la mise en œuvre du droit d'accès aux documents de celui-ci;
 d) il accomplit les autres tâches qui lui sont attribuées par la loi.
+2
+
 Art. 35
 Organisation – Secrétariat
 1
@@ -567,6 +554,13 @@ Le conseil général siège au moins deux fois par année pour décider notammen
 2
 Le conseil général doit être réuni dans le délai de trente jours:
 a) lorsque le conseil communal le demande;
+b) lorsque le cinquième des membres en fait la demande écrite en vue de
+traiter des objets qui ressortissent au conseil général.
+Art. 38
+Séances – Convocation
+1
+Le conseil général est convoqué par lettre adressée à ses membres au moins
+dix jours d'avance.
 
 11
 
@@ -574,17 +568,6 @@ a) lorsque le conseil communal le demande;
 
 Communes – L
 
-b)
-
-lorsque le cinquième des membres en fait la demande écrite en vue de
-traiter des objets qui ressortissent au conseil général.
-
-Art. 38
-Séances – Convocation
-1
-Le conseil général est convoqué par lettre adressée à ses membres au moins
-dix jours d'avance.
-2
 La convocation contient la liste des objets à traiter. Est réservée, s'il s'agit
 d'un impôt, l'exigence de la loi sur les finances communales.
 3
@@ -593,6 +576,8 @@ L'inobservation de ces formalités entraîne l'annulabilité des décisions.
 La convocation et les documents qui l'accompagnent sont mis à la disposition du public et des médias dès leur envoi aux membres; les dates, heures,
 lieux et ordres du jour des séances sont en outre annoncés par un avis dans le
 bulletin communal ou dans la Feuille officielle au moins dix jours à l'avance.
+2
+
 Art. 39
 Séances – Obligation de siéger
 1
@@ -626,17 +611,19 @@ sont données, figurent au procès-verbal.
 Art. 43
 
 …
-12
-
-140.1
-
-Communes – L
 
 Art. 44
 Décisions – Quorum
 1
 Le conseil général ne peut prendre de décisions que si la majorité de ses
 membres sont présents.
+
+12
+
+140.1
+
+Communes – L
+
 Art. 45
 
 Décisions – Vote
@@ -679,6 +666,10 @@ Décisions – Elections
 1
 Sous réserve de l'alinéa 1bis, les élections ont lieu au scrutin de liste et à la
 majorité absolue des bulletins valables au premier tour et à la majorité relative au deuxième tour. En cas d'égalité, le président procède au tirage au sort.
+1bis
+Si le nombre de candidats est égal ou inférieur au nombre de sièges à
+pourvoir, tous les candidats sont élus tacitement, à moins que l'organisation
+d'un scrutin de liste conformément à l'alinéa 1 ne soit demandée par un cinquième des membres présents.
 
 13
 
@@ -686,17 +677,13 @@ majorité absolue des bulletins valables au premier tour et à la majorité rela
 
 Communes – L
 
-Si le nombre de candidats est égal ou inférieur au nombre de sièges à
-pourvoir, tous les candidats sont élus tacitement, à moins que l'organisation
-d'un scrutin de liste conformément à l'alinéa 1 ne soit demandée par un cinquième des membres présents.
-2
 Lors des élections, il est équitablement tenu compte des partis ou groupes
 représentés au conseil général.
 3
 Le règlement d'exécution fixe les modalités des élections.
 4
 …
-1bis
+2
 
 Art. 47
 
@@ -734,6 +721,12 @@ c) la constitution d'une association de communes ou l'adhésion à une telle
 association;
 d) …
 e) le changement du nombre de conseillers généraux.
+2
+L'initiative doit être déposée par écrit. Elle peut prendre la forme d'une proposition faite en termes généraux ou d'un projet entièrement rédigé en ce qui
+concerne les lettres b et e de l'alinéa 1. Elle est considérée comme une proposition faite en termes généraux en ce qui concerne les objets visés aux lettres
+a et c de l'alinéa 1.
+3
+La procédure est réglée par la loi sur l'exercice des droits politiques.
 
 14
 
@@ -741,15 +734,9 @@ e) le changement du nombre de conseillers généraux.
 
 Communes – L
 
-L'initiative doit être déposée par écrit. Elle peut prendre la forme d'une proposition faite en termes généraux ou d'un projet entièrement rédigé en ce qui
-concerne les lettres b et e de l'alinéa 1. Elle est considérée comme une proposition faite en termes généraux en ce qui concerne les objets visés aux lettres
-a et c de l'alinéa 1.
-3
-La procédure est réglée par la loi sur l'exercice des droits politiques.
-4
 L'initiative portant sur une fusion de communes est régie par les articles
 133a et suivants.
-2
+4
 
 Art. 52
 Referendum facultatif
@@ -786,6 +773,7 @@ Lorsque le chiffre de la population légale révèle une population inférieure 
 600 habitants, le conseil général est remplacé d'office par l'assemblée communale.
 3
 La suppression du conseil général prend effet à la fin de la législature.
+
 15
 
 140.1
@@ -810,7 +798,7 @@ de fusions demeurent réservées.
 3
 Tout changement du nombre de conseillers communaux ne peut intervenir
 que moyennant une décision de l'assemblée communale ou du conseil général
-entrée en force au moins six mois avant le renouvellement intégral des autorités communales. 6)
+entrée en force au moins six mois avant le renouvellement intégral des autorités communales.
 4
 En cas de fusion de communes, la convention de fusion peut prévoir le
 nombre de conseillers communaux de la nouvelle entité communale. En cas
@@ -835,9 +823,6 @@ a) les parents en ligne directe;
 b) les conjoints et les partenaires enregistrés;
 c) les alliés au premier degré (beau-père ou belle-mère et gendre ou bru);
 d) les frères et sœurs germains, consanguins et utérins.
-6)
-
-Dérogation à l'art. 54 al. 3: voir RSF 821.40.52.
 
 16
 
@@ -960,8 +945,7 @@ e) de veiller à l'ordre et à la sécurité publics sur le territoire de la com
 f)
 d'engager le personnel communal, de fixer son traitement et de surveiller son activité;
 g) de soutenir les procès auxquels la commune est partie;
-h) de délivrer les certificats de mœurs et les autres certificats prévus par la
-loi;
+h) de délivrer les certificats prévus par la loi;
 i)
 de prononcer les amendes prévues par les règlements communaux;
 j)
@@ -981,15 +965,14 @@ Le conseil communal est une autorité collégiale.
 2
 Les compétences particulières du syndic sont régies par les articles 61a, 150
 et 150a.
-
+3
+Le conseil communal répartit entre ses membres l'examen préalable des affaires et l'exécution de ses décisions.
 19
 
 140.1
 
 Communes – L
 
-Le conseil communal répartit entre ses membres l'examen préalable des affaires et l'exécution de ses décisions.
-4
 Le conseil communal se dote d'un règlement d'organisation qui régit son
 fonctionnement (délibérations, consultation des dossiers, tenue et consultation des procès-verbaux, répartition des affaires, procédure en cas de conflits
 internes, remise des dossiers en fin de mandat). Un exemplaire du règlement
@@ -1002,7 +985,7 @@ s'y rapportent.
 6
 Lorsque les membres du conseil communal exercent leur fonction à plein
 temps, leur nombre et leur statut sont fixés par un règlement de portée générale.
-3
+4
 
 Art. 61a Syndic
 1
@@ -1033,15 +1016,14 @@ Séances – Obligation de siéger
 Le conseiller communal qui, sans motif légitime, manque trois séances du
 conseil en l'espace d'un an, est dénoncé au préfet qui, après l'avoir entendu,
 lui adresse un avertissement écrit.
+2
+En cas de nouvelle absence injustifiée dans l'année qui suit l'avertissement,
+le préfet déclare ce conseiller déchu de sa fonction.
 20
 
 140.1
 
 Communes – L
-
-En cas de nouvelle absence injustifiée dans l'année qui suit l'avertissement,
-le préfet déclare ce conseiller déchu de sa fonction.
-2
 
 Art. 64
 Séances – Décisions et nominations
@@ -1086,15 +1068,15 @@ Celui-là mentionne au moins le nom des membres présents, les objets traités, 
 y faire consigner un résumé de la discussion. Tout membre du conseil a le
 droit de faire mentionner au procès-verbal son opposition à une décision, à
 condition qu'il l'ait motivée avant le vote.
+3
+Le procès-verbal est signé par le président et par le secrétaire. Il est soumis
+à l'approbation du conseil lors de sa prochaine séance.
+
 21
 
 140.1
 
 Communes – L
-
-Le procès-verbal est signé par le président et par le secrétaire. Il est soumis
-à l'approbation du conseil lors de sa prochaine séance.
-3
 
 Art. 67
 Commissions
@@ -1140,6 +1122,7 @@ personnel.
 2
 A défaut d'un règlement communal de portée générale et sous réserve de la
 présente loi, les dispositions de la loi sur le personnel de l'Etat, hormis les articles 4 à 23, 131a, 132 al. 1 et 2 et 133 al. 1, ainsi que ses dispositions d'exécution s'appliquent par analogie au personnel communal à titre de droit communal supplétif.
+
 22
 
 140.1
@@ -1725,7 +1708,7 @@ trait aux articles 111, 112, 114 al. 2, 116 al. 1 et 121 al. 2.
 Toutefois, l'unanimité est requise pour la reprise d'une nouvelle tâche par
 l'association. L'article 110 demeure réservé.
 2
-La modification ne peut entrer en vigueur avant son approbation par la Direction en charge des communes 7).
+La modification ne peut entrer en vigueur avant son approbation par la Direction en charge des communes 2).
 Art. 114 Association de communes – Organes de l'association
 1
 Les organes de l'association sont:
@@ -1735,7 +1718,7 @@ c) …
 2
 Les statuts peuvent prévoir d'autres organes.
 
-7)
+2)
 
 Actuellement: Direction des institutions, de l'agriculture et des forêts.
 
@@ -2004,12 +1987,6 @@ Les citoyens actifs des communes membres peuvent être invités par le
 conseil communal ou le comité de direction à lui adresser, dans un délai déterminé, leur avis en relation avec ces activités.
 2
 
-39
-
-140.1
-
-Communes – L
-
 Art. 126 Association de communes – Autres règles
 1
 Les dispositions de la présente loi relatives au personnel communal (art. 69
@@ -2027,7 +2004,7 @@ Association de communes – Dissolution
 a) Cas
 1
 L'association est dissoute conformément aux statuts ou par décision unanime des communes membres. La décision de dissolution est soumise à la
-Direction en charge des communes 8) pour approbation.
+Direction en charge des communes 3) pour approbation.
 2
 Pour des motifs d'intérêt public majeur, le Conseil d'Etat peut dissoudre une
 association, après avoir entendu les intéressés et pris l'avis du préfet.
@@ -2044,8 +2021,17 @@ L'association cesse d'exister avec l'approbation, par le Conseil d'Etat, de la
 reprise ou de la liquidation. L'arrêté d'approbation est publié dans la Feuille
 officielle.
 Art. 130
+3)
 
 …
+
+Actuellement: Direction des institutions, de l'agriculture et des forêts.
+
+39
+
+140.1
+
+Communes – L
 
 Art. 131 Association de communes – Voies de droit
 1
@@ -2053,17 +2039,6 @@ Les dispositions de la section 9 sur les voies de droit sont applicables par
 analogie aux associations de communes.
 2
 Toutefois, lorsque les parties ne sont pas du même district, un suppléant, désigné par le Conseil d'Etat parmi les préfets des autres districts, statue.
-
-8)
-
-Actuellement: Direction des institutions, de l'agriculture et des forêts.
-
-40
-
-140.1
-
-Communes – L
-
 Art. 132 Collaboration avec des communes d'autres cantons
 1
 Le Conseil d'Etat encourage la collaboration intercommunale avec des communes d'autres cantons.
@@ -2100,19 +2075,20 @@ général
 Lorsque la fusion est demandée par l'assemblée communale ou le conseil
 général, le conseil communal a mandat d'entamer des négociations avec la ou
 les communes concernées.
-2
+
+40
+
+140.1
+
+Communes – L
+
 L'assemblée communale ou le conseil général de la ou des communes
 concernées se prononce sur le principe de la fusion.
 3
 Si le principe de la fusion est accepté par toutes les communes concernées,
 les conseils communaux établissent une convention de fusion. S'ils ne parviennent pas à l'établir dans les douze mois qui suivent le vote le plus récent
 sur la question de principe, le Conseil d'Etat en arrête le texte.
-
-41
-
-140.1
-
-Communes – L
+2
 
 Art. 134b Procédure – Initiative du conseil communal
 1
@@ -2134,7 +2110,7 @@ concernées.
 4
 La convention de fusion est publiée par les conseils communaux des communes concernées dans la Feuille officielle, dans le délai de trente jours dès
 la signature de la convention. Les conseils communaux réunis présentent ensuite la convention de fusion et son contenu aux personnes habitant dans le
-périmètre désigné si possible lors d'une manifestation commune. 9)
+périmètre désigné si possible lors d'une manifestation commune.
 5
 Le vote aux urnes doit avoir lieu simultanément dans toutes les communes,
 dans le délai de nonante jours dès la publication de la convention de fusion.
@@ -2143,6 +2119,13 @@ analogie.
 6
 Une fois acceptée, la convention de fusion est transmise au Grand Conseil
 pour approbation.
+
+41
+
+140.1
+
+Communes – L
+
 Art. 135
 
 Régime de transition – Conseil communal
@@ -2156,22 +2139,11 @@ communes forment chacune un cercle électoral. Les articles 136a al. 2, 2 ter et
 3, 136b et 136c demeurent réservés.
 2
 …
-9)
-
-Voir aussi RSF 821.40.52.
-
-42
-
-140.1
-
-Communes – L
-
+3
 Lorsque la fusion a lieu en cours de législature, les conseillers communaux
 des communes qui fusionnent peuvent entrer sans élection au conseil communal de la nouvelle commune. Sous réserve de l'article 136a al. 4, des élections
 n'ont lieu que dans les communes où le nombre de conseillers communaux
 qui acceptent d'entrer au conseil communal de la nouvelle commune ne correspond pas à celui des sièges à repourvoir.
-3
-
 Art. 135a Régime de transition – Conseil communal
 b) Défaut de candidats ou de personnes élues prêtes à accepter
 l'élection
@@ -2193,18 +2165,19 @@ Lorsque la convention de fusion déroge au nombre de conseillers généraux déc
 2
 Pour cette élection, les communes forment chacune un cercle électoral. Les
 sièges sont répartis entre elles proportionnellement au chiffre de leur population, chaque commune ayant droit au moins à un siège.
-3
+
+42
+
+140.1
+
+Communes – L
+
 Lorsqu'une des communes qui fusionnent a un conseil général et que la fusion prend effet en cours de législature, le conseil général de transition est
 constitué, sous réserve de l'alinéa 1bis, par le conseil général existant, complété par des conseillers généraux des autres communes. Le nombre de ces
 conseillers supplémentaires est déterminé sur la base du rapport entre le
 chiffre de la population de la commune qui a un conseil général et l'effectif
 de celui-ci, chaque commune ayant droit au moins à un siège.
-
-43
-
-140.1
-
-Communes – L
+3
 
 Art. 136a Régime de transition – Clauses dérogatoires de la convention de
 fusion
@@ -2240,20 +2213,20 @@ Lorsqu'une fusion entre en vigueur le 1 er janvier d'une année durant laquelle
 a lieu le renouvellement intégral des autorités communales du canton de Fribourg, les élections générales sont, pour ces communes, remplacées par des
 élections anticipées intervenant à une date antérieure à l'entrée en vigueur de
 la fusion.
-2
-Le Conseil d'Etat convoque les corps électoraux des communes concernées.
-3
-Les autorités communales élues de manière anticipée entrent en fonction à
-la date de l'entrée en vigueur de la fusion et demeurent en fonction jusqu'à la
-fin de la législature concernée.
-
-44
+43
 
 140.1
 
 Communes – L
 
-Art. 136c Régime de transition – Elections générales reportées 10)
+Le Conseil d'Etat convoque les corps électoraux des communes concernées.
+Les autorités communales élues de manière anticipée entrent en fonction à
+la date de l'entrée en vigueur de la fusion et demeurent en fonction jusqu'à la
+fin de la législature concernée.
+2
+3
+
+Art. 136c Régime de transition – Elections générales reportées
 1
 Lorsqu'une fusion entrant en vigueur le 1 er janvier de l'année suivant le renouvellement intégral des autorités communales est promulguée au plus tard
 le 30 novembre de l'année qui précède ce renouvellement, la législature se
@@ -2289,12 +2262,7 @@ l'état civil.
 Art. 140 Effets de la fusion – Patrimoine
 1
 L'actif et le passif des communes qui fusionnent passent à la nouvelle commune.
-
-10)
-
-voir aussi RSF 821.40.52.
-
-45
+44
 
 140.1
 
@@ -2344,7 +2312,7 @@ contributions publiques est prise à la majorité des suffrages valables.
 4
 La décision du conseil général concernant l'abrogation d'une obligation
 conventionnelle n'est pas soumise au referendum facultatif.
-46
+45
 
 140.1
 
@@ -2353,6 +2321,12 @@ Communes – L
 L'abrogation d'une obligation n'est pas soumise à approbation. La commune
 transmet la nouvelle teneur de la convention au Service ainsi qu'au préfet.
 5
+
+46
+
+140.1
+
+Communes – L
 
 8
 
@@ -2380,7 +2354,7 @@ concernant les communes.
 …
 Art. 145 Autorités – Direction et Service
 1
-La Direction en charge des communes 11) exerce toutes les tâches que la loi
+La Direction en charge des communes 4) exerce toutes les tâches que la loi
 ne confère pas expressément à une autre autorité.
 2
 Le Service des communes exerce les attributions qui lui sont conférées par
@@ -2397,7 +2371,11 @@ preuve de célérité.
 3
 Il inspecte l'administration de chaque commune au moins une fois pendant
 la législature et informe la Direction en charge des communes de ses constatations.
-11)
+4
+Il contrôle le bon fonctionnement des associations de communes. S'il exerce
+une fonction au sein de l'association concernée, la surveillance est exercée
+par un autre préfet, désigné par le Conseil d'Etat.
+4)
 
 Actuellement: Direction des institutions, de l'agriculture et des forêts.
 
@@ -2407,16 +2385,12 @@ Actuellement: Direction des institutions, de l'agriculture et des forêts.
 
 Communes – L
 
-Il contrôle le bon fonctionnement des associations de communes. S'il exerce
-une fonction au sein de l'association concernée, la surveillance est exercée
-par un autre préfet, désigné par le Conseil d'Etat.
-5
 Il a le droit d'assister aux séances des organes d'une commune ou d'une association de communes, avec voix consultative.
 6
 Il est informé de toute décision prise par l'autorité cantonale à l'égard d'une
 commune ou d'une association de communes de son district. Il donne, s'il en
 est requis, son préavis à l'autorité cantonale.
-4
+5
 
 Art. 147 Pouvoir d'examen et d'approbation – Devoir de renseigner
 1
@@ -2454,6 +2428,7 @@ générale
 1
 Lorsqu'il constate des irrégularités dans la commune ou dans l'association
 de communes, l'organe compétent en recherche les causes et ordonne les mesures nécessaires.
+
 48
 
 140.1
@@ -2595,7 +2570,7 @@ dossier ou de tout ou partie de son domaine de responsabilités peut, dans les
 trente jours, faire l'objet d'un recours au préfet de la part de l'intéressé.
 Art. 154 Décisions communales – Recours du citoyen actif
 1
-Toute décision de l'assemblée communale, du conseil général ou de leur bureau peut, dans les trente jours, faire l'objet d'un recours au préfet. 12)
+Toute décision de l'assemblée communale, du conseil général ou de leur bureau peut, dans les trente jours, faire l'objet d'un recours au préfet.
 2
 Ont qualité pour recourir les membres de l'assemblée communale ou du
 conseil général ainsi que le conseil communal.
@@ -2622,9 +2597,6 @@ de communes sont tranchés par le préfet.
 Lorsque les parties ne sont pas du même district, ils relèvent de son suppléant, désigné par le Conseil d'Etat parmi les préfets des autres districts.
 3
 Les décisions ainsi rendues sont sujettes à recours au Tribunal cantonal.
-12)
-
-Dérogation à l'art. 154 al. 1: voir RSF 821.40.52.
 
 52
 
@@ -2812,13 +2784,13 @@ Art. 184 Exécution
 1
 Le Conseil d'Etat est chargé de l'exécution de la présente loi.
 2
-Il fixe la date de son entrée en vigueur. 13)
+Il fixe la date de son entrée en vigueur. 5)
 
 Approbation
 La loi du 25 septembre 1980 sur les communes a été approuvée par arrêté du
 Conseil fédéral du 07.05.1981.
 
-13)
+5)
 
 Date d'entrée en vigueur: 1er janvier 1982 (ACE 23.06.1981).
 
@@ -5305,6 +5277,7 @@ Elément touché
 25.06.2020
 21.08.2020
 21.08.2020
+20.05.2021
 
 Art. 105
 Art. 105a
@@ -5323,6 +5296,7 @@ Art. 141 al. 2
 Art. 141 al. 4
 Art. 107 al. 2bis
 Art. 107bis al. 1
+Art. 60 al. 3, h)
 
 Type de
 modification
@@ -5342,6 +5316,7 @@ introduit
 modifié
 introduit
 abrogé
+modifié
 modifié
 
 Entrée en
@@ -5363,6 +5338,7 @@ vigueur
 01.07.2020
 01.01.2021
 01.01.2021
+01.09.2021
 
 Source (ROF depuis 2002)
 
@@ -5393,7 +5369,6 @@ vigueur
 01.01.2000
 01.02.2004
 01.10.2006
-01.07.2008
 
 Source (ROF depuis 2002)
 
@@ -5414,6 +5389,7 @@ Source (ROF depuis 2002)
 2020_086
 2020_098
 2020_098
+2021_053
 
 Tableau des modifications – Par article
 Elément touché
@@ -5433,7 +5409,6 @@ Art. 7b
 Art. 7b
 Art. 9bis
 Art. 9bis
-Art. 10
 Art. 10
 Art. 10
 Art. 10
@@ -5471,7 +5446,6 @@ modifié
 modifié
 modifié
 modifié
-modifié
 
 Adoption
 25.09.1980
@@ -5499,7 +5473,6 @@ Adoption
 27.09.1999
 07.11.2003
 16.03.2006
-09.05.2007
 
 66
 
@@ -5528,12 +5501,12 @@ BL/AGS 1996 f 666 / d 675
 BL/AGS 1999 f 326 / d 331
 2003_161
 2006_021
-2007_055
 
 140.1
 
 Communes – L
 Elément touché
+Art. 10
 Art. 10
 Art. 10
 Art. 10
@@ -5584,63 +5557,63 @@ Art. 29a
 Art. 30
 Art. 31
 Art. 32
-Art. 32
 
 Type de
 modification
 modifié
 modifié
 modifié
-abrogé
-introduit
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
 modifié
 abrogé
+introduit
+introduit
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+abrogé
 modifié
 
 Adoption
+09.05.2007
 11.02.2009
 09.12.2010
 14.12.2017
@@ -5691,12 +5664,12 @@ Adoption
 22.09.1989
 22.09.1989
 22.09.1989
-11.02.2009
 
 67
 
 Entrée en
 vigueur
+01.07.2008
 01.07.2009
 01.01.2012
 01.01.2018
@@ -5747,9 +5720,9 @@ vigueur
 01.02.1990
 01.02.1990
 01.02.1990
-01.07.2009
 
 Source (ROF depuis 2002)
+2007_055
 2009_018
 2010_150
 2017_118
@@ -5800,12 +5773,12 @@ BL/AGS 2001 f 138 / d 141
 BL/AGS 1989 f 327 / d 330
 BL/AGS 1989 f 327 / d 330
 BL/AGS 1989 f 327 / d 330
-2009_018
 
 140.1
 
 Communes – L
 Elément touché
+Art. 32
 Art. 33
 Art. 33
 Art. 33
@@ -5856,7 +5829,6 @@ Art. 52 al. 1, a)
 Art. 52 al. 1, b)
 Art. 53
 Art. 53
-Art. 53
 
 Type de
 modification
@@ -5876,6 +5848,7 @@ modifié
 modifié
 modifié
 modifié
+modifié
 abrogé
 modifié
 abrogé
@@ -5894,7 +5867,6 @@ introduit
 modifié
 modifié
 introduit
-modifié
 modifié
 modifié
 modifié
@@ -5913,6 +5885,7 @@ modifié
 modifié
 
 Adoption
+11.02.2009
 22.09.1989
 11.02.2009
 19.11.2015
@@ -5963,12 +5936,12 @@ Adoption
 22.03.2020
 22.09.1989
 06.04.2001
-11.02.2009
 
 68
 
 Entrée en
 vigueur
+01.07.2009
 01.02.1990
 01.07.2009
 01.07.2016
@@ -6019,9 +5992,9 @@ vigueur
 01.01.2021
 01.02.1990
 01.08.2001
-01.07.2009
 
 Source (ROF depuis 2002)
+2009_018
 BL/AGS 1989 f 327 / d 330
 2009_018
 2015_117
@@ -6072,12 +6045,12 @@ BL/AGS 2001 f 138 / d 141
 2018_021 + 2020_153
 BL/AGS 1989 f 327 / d 330
 BL/AGS 2001 f 138 / d 141
-2009_018
 
 140.1
 
 Communes – L
 Elément touché
+Art. 53
 Art. 53
 Art. 54
 Art. 54
@@ -6109,6 +6082,7 @@ Art. 60
 Art. 60
 Art. 60
 Art. 60 al. 3, d)
+Art. 60 al. 3, h)
 Art. 61
 Art. 61
 Art. 61a
@@ -6127,8 +6101,6 @@ Art. 72
 Art. 73
 Art. 73
 Art. 73
-Art. 74
-Art. 75
 
 Type de
 modification
@@ -6148,21 +6120,9 @@ modifié
 modifié
 modifié
 modifié
-introduit
-modifié
-modifié
 modifié
 introduit
 modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
 modifié
 modifié
 introduit
@@ -6172,6 +6132,20 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 abrogé
 modifié
 modifié
@@ -6181,10 +6155,9 @@ modifié
 abrogé
 modifié
 modifié
-abrogé
-abrogé
 
 Adoption
+11.02.2009
 07.10.2014
 27.09.1999
 14.11.2002
@@ -6216,6 +6189,7 @@ Adoption
 07.12.2010
 10.09.2015
 22.03.2018
+20.05.2021
 27.09.1999
 16.03.2006
 16.03.2006
@@ -6234,13 +6208,12 @@ Adoption
 22.09.1989
 11.12.2002
 26.06.2006
-22.09.1989
-11.12.2002
 
 69
 
 Entrée en
 vigueur
+01.07.2009
 01.07.2015
 01.01.2000
 01.01.2003
@@ -6272,6 +6245,7 @@ vigueur
 01.01.2012
 01.01.2016
 01.01.2021
+01.09.2021
 01.01.2000
 01.10.2006
 01.10.2006
@@ -6290,10 +6264,9 @@ vigueur
 01.02.1990
 01.01.2003
 01.01.2007
-01.02.1990
-01.01.2003
 
 Source (ROF depuis 2002)
+2009_018
 2014_077
 BL/AGS 1999 f 326 / d 331
 2002_120
@@ -6325,6 +6298,7 @@ BL/AGS 1996 f 666 / d 675
 2010_149
 2015_088
 2018_021
+2021_053
 BL/AGS 1999 f 326 / d 331
 2006_021
 2006_021
@@ -6343,13 +6317,13 @@ BL/AGS 1989 f 327 / d 330
 BL/AGS 1989 f 327 / d 330
 2002_149
 2006_058
-BL/AGS 1989 f 327 / d 330
-2002_149
 
 140.1
 
 Communes – L
 Elément touché
+Art. 74
+Art. 75
 Art. 75bis
 Art. 76
 Art. 76
@@ -6399,11 +6373,11 @@ Art. 90
 Art. 90
 Art. 91
 Art. 91
-Art. 91
-Art. 92
 
 Type de
 modification
+abrogé
+abrogé
 introduit
 modifié
 modifié
@@ -6453,10 +6427,10 @@ modifié
 abrogé
 modifié
 modifié
-abrogé
-modifié
 
 Adoption
+22.09.1989
+11.12.2002
 25.11.1994
 22.09.1989
 25.09.1991
@@ -6506,13 +6480,13 @@ Adoption
 22.03.2018
 22.09.1989
 04.05.1995
-22.03.2018
-22.09.1989
 
 70
 
 Entrée en
 vigueur
+01.02.1990
+01.01.2003
 01.07.1995
 01.02.1990
 01.01.1992
@@ -6562,10 +6536,10 @@ vigueur
 01.01.2021
 01.02.1990
 01.11.1995
-01.01.2021
-01.02.1990
 
 Source (ROF depuis 2002)
+BL/AGS 1989 f 327 / d 330
+2002_149
 BL/AGS 1994 f 599 / d 604
 BL/AGS 1989 f 327 / d 330
 BL/AGS 1991 f 448 / d 455
@@ -6615,13 +6589,13 @@ BL/AGS 1989 f 327 / d 330
 2018_021
 BL/AGS 1989 f 327 / d 330
 BL/AGS 1995 f 173 / d 177
-2018_021
-BL/AGS 1989 f 327 / d 330
 
 140.1
 
 Communes – L
 Elément touché
+Art. 91
+Art. 92
 Art. 92
 Art. 93
 Art. 93
@@ -6671,8 +6645,6 @@ Art. 103bis
 Art. 103bis
 Art. 103bis
 Art. 104
-Art. 104
-Art. 104bis
 
 Type de
 modification
@@ -6680,14 +6652,6 @@ abrogé
 modifié
 abrogé
 modifié
-modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-abrogé
-introduit
 abrogé
 modifié
 modifié
@@ -6695,21 +6659,6 @@ modifié
 abrogé
 modifié
 modifié
-abrogé
-introduit
-abrogé
-modifié
-modifié
-abrogé
-introduit
-abrogé
-introduit
-abrogé
-introduit
-abrogé
-introduit
-abrogé
-introduit
 modifié
 abrogé
 introduit
@@ -6719,16 +6668,41 @@ modifié
 modifié
 abrogé
 modifié
+modifié
+abrogé
+introduit
+abrogé
+modifié
+modifié
+abrogé
+introduit
+abrogé
+introduit
+abrogé
+introduit
+abrogé
+introduit
+abrogé
+introduit
+modifié
+abrogé
+introduit
+abrogé
+modifié
+modifié
+modifié
+abrogé
+modifié
 abrogé
 modifié
 introduit
 modifié
 modifié
 modifié
-modifié
-introduit
 
 Adoption
+22.03.2018
+22.09.1989
 22.03.2018
 22.09.1989
 22.03.2018
@@ -6778,13 +6752,13 @@ Adoption
 09.09.2009
 10.09.2015
 22.09.1989
-15.12.2015
-22.09.1989
 
 71
 
 Entrée en
 vigueur
+01.01.2021
+01.02.1990
 01.01.2021
 01.02.1990
 01.01.2021
@@ -6834,10 +6808,10 @@ vigueur
 01.01.2011
 01.01.2016
 01.02.1990
-01.01.2017
-01.02.1990
 
 Source (ROF depuis 2002)
+2018_021
+BL/AGS 1989 f 327 / d 330
 2018_021
 BL/AGS 1989 f 327 / d 330
 2018_021
@@ -6887,13 +6861,13 @@ BL/AGS 1989 f 327 / d 330
 2009_096
 2015_088
 BL/AGS 1989 f 327 / d 330
-2015_145
-BL/AGS 1989 f 327 / d 330
 
 140.1
 
 Communes – L
 Elément touché
+Art. 104
+Art. 104bis
 Art. 105
 Art. 105
 Art. 105a
@@ -6943,12 +6917,12 @@ Art. 117
 Art. 117
 Art. 117
 Art. 118
-Art. 118
-Art. 119
 
 Type de
 modification
 modifié
+introduit
+modifié
 abrogé
 introduit
 modifié
@@ -6990,8 +6964,6 @@ modifié
 abrogé
 abrogé
 abrogé
-modifié
-modifié
 modifié
 modifié
 modifié
@@ -7001,6 +6973,8 @@ modifié
 modifié
 
 Adoption
+15.12.2015
+22.09.1989
 22.09.1989
 22.03.2018
 22.03.2018
@@ -7050,13 +7024,13 @@ Adoption
 07.10.2014
 19.11.2015
 04.05.1995
-11.02.2009
-04.05.1995
 
 72
 
 Entrée en
 vigueur
+01.01.2017
+01.02.1990
 01.02.1990
 01.01.2021
 01.01.2021
@@ -7106,10 +7080,10 @@ vigueur
 01.07.2015
 01.07.2016
 01.11.1995
-01.07.2009
-01.11.1995
 
 Source (ROF depuis 2002)
+2015_145
+BL/AGS 1989 f 327 / d 330
 BL/AGS 1989 f 327 / d 330
 2018_021 + 2020_153
 2018_021 + 2020_153
@@ -7159,13 +7133,13 @@ BL/AGS 1995 f 173 / d 177
 2014_077
 2015_117
 BL/AGS 1995 f 173 / d 177
-2009_018
-BL/AGS 1995 f 173 / d 177
 
 140.1
 
 Communes – L
 Elément touché
+Art. 118
+Art. 119
 Art. 119 al. 3bis
 Art. 119 al. 5
 Art. 120
@@ -7215,11 +7189,11 @@ Art. 131
 Art. 132
 Art. 133a
 Art. 134
-Art. 134a
-Art. 134b
 
 Type de
 modification
+modifié
+modifié
 introduit
 modifié
 modifié
@@ -7269,10 +7243,10 @@ modifié
 modifié
 introduit
 modifié
-introduit
-introduit
 
 Adoption
+11.02.2009
+04.05.1995
 22.03.2018
 22.03.2018
 22.09.1989
@@ -7322,13 +7296,13 @@ Adoption
 04.05.1995
 16.03.2006
 16.03.2006
-16.03.2006
-16.03.2006
 
 73
 
 Entrée en
 vigueur
+01.07.2009
+01.11.1995
 01.01.2021
 01.01.2021
 01.02.1990
@@ -7378,10 +7352,10 @@ vigueur
 01.11.1995
 01.10.2006
 01.10.2006
-01.10.2006
-01.10.2006
 
 Source (ROF depuis 2002)
+2009_018
+BL/AGS 1995 f 173 / d 177
 2018_021
 2018_021
 BL/AGS 1989 f 327 / d 330
@@ -7431,13 +7405,13 @@ BL/AGS 1989 f 327 / d 330
 BL/AGS 1995 f 173 / d 177
 2006_021
 2006_021
-2006_021
-2006_021
 
 140.1
 
 Communes – L
 Elément touché
+Art. 134a
+Art. 134b
 Art. 134c
 Art. 134d
 Art. 134d
@@ -7487,11 +7461,11 @@ Art. 148
 Art. 148 al. 1
 Art. 148 al. 3
 Art. 149
-Art. 149
-Art. 149
 
 Type de
 modification
+introduit
+introduit
 introduit
 introduit
 modifié
@@ -7541,10 +7515,10 @@ modifié
 abrogé
 modifié
 modifié
-modifié
-modifié
 
 Adoption
+16.03.2006
+16.03.2006
 16.03.2006
 16.03.2006
 09.10.2008
@@ -7594,13 +7568,13 @@ Adoption
 22.03.2018
 22.03.2018
 22.09.1989
-14.11.2002
-16.03.2006
 
 74
 
 Entrée en
 vigueur
+01.10.2006
+01.10.2006
 01.10.2006
 01.10.2006
 01.01.2009
@@ -7650,10 +7624,10 @@ vigueur
 01.01.2021
 01.01.2021
 01.02.1990
-01.01.2003
-01.10.2006
 
 Source (ROF depuis 2002)
+2006_021
+2006_021
 2006_021
 2006_021
 2008_118
@@ -7703,13 +7677,13 @@ BL/AGS 1995 f 173 / d 177
 2018_021
 2018_021
 BL/AGS 1989 f 327 / d 330
-2002_120
-2006_021
 
 140.1
 
 Communes – L
 Elément touché
+Art. 149
+Art. 149
 Section 8.2
 Art. 150
 Art. 150a
@@ -7753,6 +7727,8 @@ Art. 168
 
 Type de
 modification
+modifié
+modifié
 introduit
 modifié
 introduit
@@ -7795,6 +7771,8 @@ abrogé
 modifié
 
 Adoption
+14.11.2002
+16.03.2006
 16.03.2006
 16.03.2006
 16.03.2006
@@ -7840,6 +7818,8 @@ Adoption
 
 Entrée en
 vigueur
+01.01.2003
+01.10.2006
 01.10.2006
 01.10.2006
 01.10.2006
@@ -7882,6 +7862,8 @@ vigueur
 01.07.1995
 
 Source (ROF depuis 2002)
+2002_120
+2006_021
 2006_021
 2006_021
 2006_021

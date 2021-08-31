@@ -3,17 +3,17 @@ jurisdiction: "FR"
 number: "140.1"
 title: "Gesetz über die Gemeinden"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192666/de"
+version: "2021-09-01"
+source: "https://www.lexfind.ch/tolv/209118/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5456"
 format: "pdf"
 ---
 
 140.1
 Gesetz über die Gemeinden (GG)
-vom 25.09.1980 (Fassung in Kraft getreten am 01.01.2021)
+vom 25.09.1980 (Fassung in Kraft getreten am 01.09.2021)
 
-Der Grosse Rat des Kantons Freiburg 1)
+Der Grosse Rat des Kantons Freiburg
 gestützt auf die Verfassung des Kantons Freiburg vom 16. Mai 2004;
 nach Einsicht in die Botschaft des Staatsrates vom 30. Dezember 1977;
 auf Antrag dieser Behörde,
@@ -49,23 +49,17 @@ zu unterbreiten.
 Mangels einer Vereinbarung unter den Gemeinden können die Gemeindegrenzen geändert werden:
 a) durch den Staatsrat, wenn es sich nur um geringfügige Änderungen
 handelt;
-1)
-
-Aufgrund des COVID-19 werden bestimmte Fristen dieses Gesetzes durch die Verordnung
-vom 3. Juni 2020 über eine zeitlich begrenzte Änderung bestimmter Fristen der Gesetzgebung über die Gemeinden, klassifiert unter der Nummer SGF 821.40.52, ergänzt.
-
+b) durch den Grossen Rat, wenn ein überwiegendes, öffentliches Interesse
+es erfordert.
 1
 
 140.1
 
 Gemeinden – G
 
-b)
-
-durch den Grossen Rat, wenn ein überwiegendes, öffentliches Interesse
-es erfordert.
-4
 Die in der Gesetzgebung über die amtliche Vermessung vorgesehenen Änderungen von Gemeindegrenzen bleiben vorbehalten.
+4
+
 Art. 4
 Autonomie
 1
@@ -108,6 +102,7 @@ Organe der Gemeinde sind:
 a) die Gesamtheit der Stimmberechtigten;
 b) die Gemeindeversammlung oder der Generalrat;
 c) der Gemeinderat.
+
 2
 
 140.1
@@ -137,7 +132,7 @@ kantonalen Gesetzgebung ändern. Die Gemeinden, die fusionieren, wählen
 das Wappen der neuen Gemeinde im selben Rahmen.
 2
 Das Wappen und an ihm vorgenommene Änderungen werden dem Staatsrat
-nach Stellungnahme des für das Staatsarchiv zuständigen Amts 2) zur Genehmigung unterbreitet.
+nach Stellungnahme des für das Staatsarchiv zuständigen Amts 1) zur Genehmigung unterbreitet.
 3
 Das Gemeindewappen ist gemäss Spezialgesetzgebung geschützt.
 Art. 7b
@@ -160,7 +155,7 @@ Art. 8
 1
 Die Gesamtheit der Stimmberechtigten umfasst alle Aktivbürger, die ihren
 politischen Wohnsitz in der Gemeinde haben.
-2)
+1)
 
 Heute: Staatsarchiv.
 
@@ -419,8 +414,7 @@ Gemeinden – G
 Das Gesuch um freiwillige Einführung nennt die Zahl der Generalräte innerhalb der Grenzen von Artikel 27.
 3
 Der Generalrat wird auf den Zeitpunkt der Gesamterneuerung der Gemeindebehörden eingesetzt, die der Abstimmung folgt. Die Einsetzung des Generalrats kann jedoch nur dann erfolgen, wenn die Abstimmung mindestens 6
-Monate vor der Gesamterneuerung der Gemeindebehörden stattgefunden
-hat. 3)
+Monate vor der Gesamterneuerung der Gemeindebehörden stattgefunden hat.
 2bis
 
 Art. 27
@@ -437,7 +431,7 @@ Die Gemeinden können die Zahl der Generalräte in Abweichung von Absatz 1 auf 3
 Jede Änderung der Zahl der Generalräte, die vom Generalrat beschlossen
 oder durch eine Initiative beantragt wurde, kann nur erfolgen, wenn der Beschluss oder die Initiative mindestens 6 Monate vor der Gesamterneuerung
 der Gemeindebehörden in Kraft getreten, bzw. in der Volksabstimmung
-angenommen worden ist. 4)
+angenommen worden ist.
 4
 Die Beschlüsse und die Abstimmungsergebnisse über die Zahl der Generalräte müssen dem Oberamtmann und dem Amt für Gemeinden mitgeteilt werden.
 Art. 28
@@ -446,19 +440,6 @@ Wählbarkeit und Unvereinbarkeit
 Für die Wählbarkeit in den Generalrat gelten die Bestimmungen des Gesetzes über die Ausübung der politischen Rechte.
 2
 Das Gemeindepersonal, das seine Tätigkeit zu 50 % oder mehr ausübt, sowie die Mitglieder des Gemeinderates, der Gemeindeschreiber und der Finanzverwalter können dem Generalrat nicht angehören. Die Gemeinden können von diesem Absatz abweichen, indem sie ein allgemeinverbindliches Reglement mit strengeren Unvereinbarkeitsregeln erlassen.
-
-3)
-4)
-
-Abweichung von Art. 26 Abs. 3: siehe SGF 821.40.52.
-Abweichung von Art. 27 Abs. 3: siehe SGF 821.40.52.
-
-9
-
-140.1
-
-Gemeinden – G
-
 Art. 29
 Wahl
 1
@@ -466,8 +447,15 @@ Der Generalrat wird gemäss den Bestimmungen des Gesetzes über die Ausübung de
 2
 Die Amtsdauer beträgt fünf Jahre. Nach Vakanzen läuft die Amtsdauer der
 neueingetretenen Ratsmitglieder mit der Legislaturperiode ab.
-3
+9
+
+140.1
+
+Gemeinden – G
+
 Die Gesamterneuerung des Generalrates findet am gleichen Datum wie diejenige des Gemeinderates statt.
+3
+
 Art. 29a Vereidigung
 1
 Die Generalratsmitglieder werden innert dreissig Tagen nach den Wahlen
@@ -500,10 +488,12 @@ Art. 31
 Art. 32
 Organisation – Vorsitz
 1
-Der Präsident und der Vizepräsident werden für eine Dauer von zwölf Monaten gewählt. Sie sind in der gleichen Legislaturperiode nicht wieder als solche wählbar. 5)
-5)
-
-Abweichung von Art. 32 Abs. 1: siehe SGF 821.40.52.
+Der Präsident und der Vizepräsident werden für eine Dauer von zwölf Monaten gewählt. Sie sind in der gleichen Legislaturperiode nicht wieder als solche wählbar.
+2
+Dem Präsidenten obliegen folgende Aufgaben:
+a) Er leitet die Verhandlungen und sorgt für die Aufrechterhaltung der
+Ordnung.
+b) Er führt den Vorsitz im Büro, verfügt über das Sekretariat und beaufsichtigt die Arbeiten der Kommissionen.
 
 10
 
@@ -511,17 +501,13 @@ Abweichung von Art. 32 Abs. 1: siehe SGF 821.40.52.
 
 Gemeinden – G
 
-Dem Präsidenten obliegen folgende Aufgaben:
-a) Er leitet die Verhandlungen und sorgt für die Aufrechterhaltung der
-Ordnung.
-b) Er führt den Vorsitz im Büro, verfügt über das Sekretariat und beaufsichtigt die Arbeiten der Kommissionen.
-c) Er vertritt den Generalrat nach aussen und steht mit dem Gemeinderat
+c)
+
+Er vertritt den Generalrat nach aussen und steht mit dem Gemeinderat
 in Verbindung.
 3
 Der Vizepräsident oder bei seiner Verhinderung ein Stimmenzähler vertreten den Präsidenten, wenn dieser verhindert ist oder sich an der Diskussion
 beteiligen will.
-2
-
 Art. 33
 Organisation – Stimmenzähler
 1
@@ -540,13 +526,16 @@ a) Es setzt im Einvernehmen mit dem Gemeinderat die Sitzungen des Generalrates u
 b) Es entscheidet über Anstände betreffend das Verfahren.
 c) Es erstattet Bericht über die an den Generalrat gerichteten Petitionen.
 cbis) Es nimmt Stellung zu Beschwerden gegen Entscheidungen des Generalrates.
-ter
-c ) Es stellt die Information der Öffentlichkeit über die Tätigkeit des Generalrats sowie die Umsetzung des Rechts auf Zugang zu dessen Dokumenten sicher.
+cter) Es stellt die Information der Öffentlichkeit über die Tätigkeit des Generalrats sowie die Umsetzung des Rechts auf Zugang zu dessen Dokumenten sicher.
 d) Es erfüllt die übrigen ihm durch Gesetz zugewiesenen Aufgaben.
 Art. 35
 Organisation – Sekretariat
 1
 Das Sekretariat des Generalrates und seines Büros wird vom Gemeindeschreiber versehen.
+Art. 36
+Organisation – Kommissionen
+1
+Der Generalrat hat eine Finanzkommission gemäss dem Gesetz über den Finanzhaushalt der Gemeinden.
 
 11
 
@@ -554,15 +543,12 @@ Das Sekretariat des Generalrates und seines Büros wird vom Gemeindeschreiber ve
 
 Gemeinden – G
 
-Art. 36
-Organisation – Kommissionen
-1
-Der Generalrat hat eine Finanzkommission gemäss dem Gesetz über den Finanzhaushalt der Gemeinden.
-1bis
 Der Generalrat kann auf Antrag des Gemeinderates, seines Büros oder eines seiner Mitglieder für die Dauer der Legislaturperiode weitere Kommissionen einsetzen.
 2
 Zur vorgängigen Prüfung wichtiger Vorlagen können der Generalrat oder
 sein Büro besondere Kommissionen einsetzen, die nach Erfüllung ihrer Aufgabe aufgelöst werden.
+1bis
+
 Art. 37
 Sitzungen – Allgemeines
 1
@@ -595,18 +581,17 @@ Ein Mitglied des Generalrates, das ohne einen vom Büro als triftig anerkannten 
 Amtes verlustig.
 2
 Das Büro spricht die Amtsenthebung aus.
-
+Art. 40
+Sitzungen – Anwesenheit des Gemeinderates
+1
+Die Mitglieder des Gemeinderates wohnen den Sitzungen des Generalrates
+mit beratender Stimme bei.
 12
 
 140.1
 
 Gemeinden – G
 
-Art. 40
-Sitzungen – Anwesenheit des Gemeinderates
-1
-Die Mitglieder des Gemeinderates wohnen den Sitzungen des Generalrates
-mit beratender Stimme bei.
 Art. 41
 
 …
@@ -644,13 +629,6 @@ Es wird jedoch geheim abgestimmt, wenn ein Fünftel der anwesenden Mitglieder di
 3
 Die Beschlüsse werden mit der Mehrheit der Stimmen gefasst, wobei die
 Enthaltungen, die leeren und die ungültigen Stimmzettel nicht gezählt werden. Bei Stimmengleichheit fällt der Präsident den Stichentscheid.
-
-13
-
-140.1
-
-Gemeinden – G
-
 Art. 45a
 
 Beschlussfassung – Abstimmung
@@ -659,7 +637,13 @@ b) Elektronische Abstimmung
 Gemeinden, welche die elektronische Abstimmung im Generalrat einführen
 möchten, sehen dies in einem allgemeinverbindlichen Reglement vor, in dem
 die entsprechenden Einzelheiten im Rahmen dieses Gesetzes festgelegt werden.
-2
+
+13
+
+140.1
+
+Gemeinden – G
+
 Die Mitglieder des Generalrats stimmen persönlich mit «Ja» oder «Nein»
 oder «Enthaltung». Das elektronische Abstimmungssystem zählt und registriert die abgegebenen Stimmen.
 3
@@ -675,6 +659,8 @@ Genehmigung des Protokolls rechtskräftig geworden ist.
 Wenn das elektronische System versagt, wird durch Handaufheben abgestimmt, ausser wenn eine geheime Abstimmung verlangt wird.
 6
 Geheim abgestimmt wird immer gemäss dem Verfahren nach Artikel 45.
+2
+
 Art. 46
 Beschlussfassung – Wahlen
 1
@@ -702,12 +688,6 @@ Art. 48
 
 …
 
-14
-
-140.1
-
-Gemeinden – G
-
 Art. 49
 
 …
@@ -719,6 +699,12 @@ Art. 50
 Art. 51
 
 …
+
+14
+
+140.1
+
+Gemeinden – G
 
 Art. 51bis Weitere Vorschriften
 1
@@ -752,17 +738,15 @@ Beschlüsse des Generalrates betreffend:
 a) eine neue Ausgabe, die den nach dem Gesetz über den Finanzhaushalt
 der Gemeinden festgelegten Referendumsbetrag übersteigt, oder eine
 Sicherheitsleistung, die eine solche Ausgabe nach sich ziehen kann;
+b) eine Steuer, eine andere öffentliche Abgabe, oder eine Kompetenzdelegation gemäss Artikel 67 Abs. 3 GFHG;
+c) die Gründung eines Gemeindeverbandes oder den Beitritt zu einem solchen Verband;
+d) …
 15
 
 140.1
 
 Gemeinden – G
 
-b)
-
-eine Steuer, eine andere öffentliche Abgabe, oder eine Kompetenzdelegation gemäss Artikel 67 Abs. 3 GFHG;
-c) die Gründung eines Gemeindeverbandes oder den Beitritt zu einem solchen Verband;
-d) …
 e) ein allgemeinverbindliches Reglement;
 f)
 die Zahl der Generalräte;
@@ -798,19 +782,20 @@ Einwohnern;
 b) sieben Mitgliedern in Gemeinden mit sechshundert bis zu tausendzweihundert Einwohnern;
 c) neun Mitgliedern in Gemeinden mit über tausendzweihundert
 Einwohnern.
+2
+Die Gemeinden können die Grösse des Gemeinderats in Abweichung von
+Absatz 1 auf fünf, sieben oder neun Mitglieder festlegen. Die gesetzlichen
+Bestimmungen im Bereich der Gemeindezusammenschlüsse bleiben vorbehalten.
+
 16
 
 140.1
 
 Gemeinden – G
 
-Die Gemeinden können die Grösse des Gemeinderats in Abweichung von
-Absatz 1 auf fünf, sieben oder neun Mitglieder festlegen. Die gesetzlichen
-Bestimmungen im Bereich der Gemeindezusammenschlüsse bleiben vorbehalten.
-3
 Jede Änderung der Zahl der Gemeinderäte bedarf eines Beschlusses der
 Gemeindeversammlung oder des Generalrates, der spätestens sechs Monate
-vor der Gesamterneuerung der Gemeindebehörden in Kraft treten muss. 6)
+vor der Gesamterneuerung der Gemeindebehörden in Kraft treten muss.
 4
 Bei einem Gemeindezusammenschluss kann die Fusionsvereinbarung die
 Zahl der Gemeinderäte der neuen Gemeinde enthalten. Bei einer Änderung
@@ -819,7 +804,7 @@ sechs Monate vor der Gesamterneuerung der Gemeindebehörden in Kraft treten.
 5
 Die Beschlüsse über die Zahl der Gemeinderäte müssen dem Oberamtmann
 und dem Amt für Gemeinden mitgeteilt werden.
-2
+3
 
 Art. 55
 Wählbarkeit und Unvereinbarkeit
@@ -841,17 +826,6 @@ als gewählt erklärt, die am meisten Stimmen erhalten hat. Bei Stimmengleichhei
 Unvereinbarkeit herbeiführt, muss auf sein Amt verzichten.
 5
 Der Oberamtmann sorgt für die Einhaltung dieser Vorschriften.
-
-6)
-
-Abweichung von Art. 54 Abs. 3: siehe SGF 821.40.52.
-
-17
-
-140.1
-
-Gemeinden – G
-
 Art. 56
 Wahl
 1
@@ -863,8 +837,15 @@ neueingetretenen Ratsmitglieder mit der Legislaturperiode ab.
 3
 Die Gesamterneuerung der Gemeinderäte findet in allen Gemeinden am
 gleichen Datum statt (Gesamterneuerungswahlen).
-4
+17
+
+140.1
+
+Gemeinden – G
+
 Die besonderen Bestimmungen über die Gemeindezusammenschlüsse bleiben vorbehalten.
+4
+
 Art. 57
 Vereidigung und Amtsantritt
 1
@@ -891,6 +872,12 @@ Endgültige Konstituierung des Gemeinderates
 1
 Nach den Gesamterneuerungswahlen versammeln sich die Mitglieder des
 Gemeinderates innerhalb von 10 Tagen nach ihrer Vereidigung auf Einladung des Alterspräsidenten zur konstituierenden Sitzung.
+2
+An dieser Sitzung fasst der Gemeinderat namentlich die folgenden Beschlüsse:
+a) Er wählt für die Dauer von fünf Jahren seinen Präsidenten und seinen
+Vizepräsidenten. Der Präsident trägt den Titel Ammann und der Vizepräsident den Titel Vizeammann.
+b) Er verteilt für die Dauer von fünf Jahren die Zuständigkeitsbereiche unter seinen Mitgliedern. Diese Zuständigkeitsbereiche werden Ressorts
+genannt.
 
 18
 
@@ -898,19 +885,13 @@ Gemeinderates innerhalb von 10 Tagen nach ihrer Vereidigung auf Einladung des Al
 
 Gemeinden – G
 
-An dieser Sitzung fasst der Gemeinderat namentlich die folgenden Beschlüsse:
-a) Er wählt für die Dauer von fünf Jahren seinen Präsidenten und seinen
-Vizepräsidenten. Der Präsident trägt den Titel Ammann und der Vizepräsident den Titel Vizeammann.
-b) Er verteilt für die Dauer von fünf Jahren die Zuständigkeitsbereiche unter seinen Mitgliedern. Diese Zuständigkeitsbereiche werden Ressorts
-genannt.
-3
 Für die Wahlen nach Absatz 2 Bst. a gilt das absolute Mehr der Mitglieder.
 Beim dritten Wahlgang genügt die relative Mehrheit. Bei Stimmengleichheit
 entscheidet das Los, das in Anwesenheit der Betroffenen vom Alterspräsidenten gezogen wird.
 4
 Gegebenenfalls bezeichnet der Gemeinderat das oder die Ratsmitglieder, die
 ihre Tätigkeit vollamtlich ausüben werden.
-2
+3
 
 Art. 58a Provisorische Konstituierung des Gemeinderates
 1
@@ -936,13 +917,7 @@ Art. 60
 Befugnisse
 1
 Der Gemeinderat leitet und verwaltet die Gemeinde. Er vertritt sie nach aussen.
-
-19
-
-140.1
-
-Gemeinden – G
-
+2
 Er übt alle Befugnisse aus, die nicht durch Gesetz einem andern Organ
 übertragen sind.
 3
@@ -951,28 +926,41 @@ des Generalrates namentlich folgende Befugnisse zu:
 a) Er bereitet die Geschäfte der Gemeindeversammlung oder des Generalrates vor und vollzieht deren Beschlüsse.
 b) Er verwaltet die Gemeindegüter.
 c) Er verwaltet die öffentlichen Betriebe und Einrichtungen.
-d) …
-e) Er sorgt für die öffentliche Ruhe und Ordnung auf dem Gemeindegebiet
-und ergreift im Falle eines Notstandes die gebotenen Massnahmen.
+19
+
+140.1
+
+Gemeinden – G
+
+d)
+e)
 f)
+g)
+h)
+i)
+j)
+k)
+l)
+m)
+
+n)
+
+…
+Er sorgt für die öffentliche Ruhe und Ordnung auf dem Gemeindegebiet
+und ergreift im Falle eines Notstandes die gebotenen Massnahmen.
 Er stellt das Gemeindepersonal an, setzt dessen Besoldung fest und
 überwacht seine Tätigkeit.
-g) Er führt die Prozesse, in denen die Gemeinde als Partei auftritt.
-h) Er stellt Leumundszeugnisse und die übrigen gesetzlich vorgesehenen
-Bescheinigungen aus.
-i)
+Er führt die Prozesse, in denen die Gemeinde als Partei auftritt.
+Er stellt die gesetzlich vorgesehenen Bescheinigungen aus.
 Er spricht die in den Gemeindereglementen vorgesehenen Bussen aus.
-j)
 Er stellt die Information der Öffentlichkeit sicher.
-k) Er beschliesst gemäss dem Gesetz über das freiburgische Bürgerrecht
+Er beschliesst gemäss dem Gesetz über das freiburgische Bürgerrecht
 über die Erteilung des Gemeindebürgerrechts.
-l)
 Er beantragt gegebenenfalls einen Gemeindezusammenschluss.
-m) Er entscheidet über die Inbetriebnahme einer Videoüberwachungsanlage auf öffentlichem Grund und über das entsprechende Benutzungsreglement.
-n) Er gewährleistet die Archivierung der von der Gemeinde erstellten oder
+Er entscheidet über die Inbetriebnahme einer Videoüberwachungsanlage auf öffentlichem Grund und über das entsprechende Benutzungsreglement.
+Er gewährleistet die Archivierung der von der Gemeinde erstellten oder
 empfangenen Dokumente und sorgt dafür, dass das historische Archiv
 der Gemeinde gebildet und aufbewahrt wird.
-2
 
 Art. 61
 Organisation
@@ -983,6 +971,12 @@ Die besonderen Zuständigkeiten des Ammans werden in den Artikeln 61a,
 150 und 150a geregelt.
 3
 Der Gemeinderat überträgt die Vorprüfung der Geschäfte und die Ausführung seiner Beschlüsse seinen Mitgliedern.
+4
+Der Gemeinderat gibt sich ein Organisationsreglement, in dem seine Tätigkeit geregelt ist (Beratungen, Akteneinsichtnahme, Führung und Einsichtnahme in die Protokolle, Geschäftsverteilung, Verfahren bei internen Streitigkeiten, Übergabe der Akten am Ende des Mandats). Der Oberamtmann und das
+Amt für Gemeinden erhalten je ein Exemplar des Reglements und werden
+über spätere Änderungen in Kenntnis gesetzt. Der Staatsrat legt die Mindestanforderungen des Organisationsreglements fest.
+5
+Der Gemeinderat kann in seinem Organisationsreglement seinen Mitgliedern, bestimmten Verwaltungskommissionen oder Dienststellen die selbständige Erledigung von Geschäften zweitrangiger Bedeutung und die damit verbundene Beschlussfassung übertragen.
 
 20
 
@@ -990,16 +984,10 @@ Der Gemeinderat überträgt die Vorprüfung der Geschäfte und die Ausführung s
 
 Gemeinden – G
 
-Der Gemeinderat gibt sich ein Organisationsreglement, in dem seine Tätigkeit geregelt ist (Beratungen, Akteneinsichtnahme, Führung und Einsichtnahme in die Protokolle, Geschäftsverteilung, Verfahren bei internen Streitigkeiten, Übergabe der Akten am Ende des Mandats). Der Oberamtmann und das
-Amt für Gemeinden erhalten je ein Exemplar des Reglements und werden
-über spätere Änderungen in Kenntnis gesetzt. Der Staatsrat legt die Mindestanforderungen des Organisationsreglements fest.
-5
-Der Gemeinderat kann in seinem Organisationsreglement seinen Mitgliedern, bestimmten Verwaltungskommissionen oder Dienststellen die selbständige Erledigung von Geschäften zweitrangiger Bedeutung und die damit verbundene Beschlussfassung übertragen.
-6
 Sind die Mitglieder des Gemeinderates vollamtlich tätig, so werden ihre
 Zahl und ihre Rechtsstellung in einem allgemein verbindlichen Reglement
 festgelegt.
-4
+6
 
 Art. 61a Ammann
 1
@@ -1026,13 +1014,6 @@ c) auf Anordnung des Oberamtmannes.
 3
 Seine Sitzungen sind nicht öffentlich; vorbehalten bleiben die Bestimmungen des Gesetzes über die Information und den Zugang zu Dokumenten, die
 den Ausschluss der Öffentlichkeit regeln.
-
-21
-
-140.1
-
-Gemeinden – G
-
 Art. 63
 Sitzungen – Teilnahmepflicht
 1
@@ -1047,7 +1028,13 @@ Sitzungen – Beschlüsse und Ernennungen
 1
 Der Gemeinderat kann nur Beschlüsse fassen oder Ernennungen vornehmen, wenn er ordnungsgemäss einberufen wurde und die Mehrheit seiner
 Mitglieder anwesend ist.
-2
+
+21
+
+140.1
+
+Gemeinden – G
+
 Die Ratsmitglieder sind zur Stimmabgabe verpflichtet. Der Ammann oder
 sein Stellvertreter stimmt mit.
 3
@@ -1063,6 +1050,8 @@ Los.
 5
 Bei Beschlüssen und Ernennungen in geheimer Abstimmung werden die
 Stimmen vom Gemeindeschreiber ausgezählt.
+2
+
 Art. 65
 Sitzungen – Ausstand
 1
@@ -1079,13 +1068,6 @@ Bei Verletzung der Ausstandspflicht ist der Beschluss ungültig.
 5
 Das Ausführungsreglement regelt die Ausstandsgründe und das Verfahren
 im Einzelnen.
-
-22
-
-140.1
-
-Gemeinden – G
-
 Art. 66
 Sitzungen – Protokoll
 1
@@ -1096,6 +1078,13 @@ die anderen Verhandlungen kann der Rat eine Zusammenfassung darin aufnehmen lass
 einen Beschluss im Protokoll vermerken zu lassen, wenn er ihn vor der Abstimmung begründet hat.
 3
 Das Protokoll wird vom Vorsitzenden und dem Protokollführer unterzeichnet. Es ist dem Rat an seiner nächsten Sitzung zur Genehmigung zu unterbreiten.
+
+22
+
+140.1
+
+Gemeinden – G
+
 Art. 67
 Kommissionen
 1
@@ -1129,13 +1118,6 @@ Dieser Abschnitt gilt für Personen, die im Dienst der Gemeinde tätig sind
 und für diese Tätigkeit ein Gehalt beziehen. Absatz 2 bleibt vorbehalten.
 2
 Hingegen fallen durch Volkswahl vergebene Wahlmandate nicht unter diesen Abschnitt.
-
-23
-
-140.1
-
-Gemeinden – G
-
 Art. 70
 Geltendes Recht
 1
@@ -1151,6 +1133,12 @@ Art. 71
 Stellenausschreibung
 1
 Die Stellen der Gemeindeangestellten werden, mit Ausnahme der temporären Stellen, grundsätzlich ausgeschrieben.
+23
+
+140.1
+
+Gemeinden – G
+
 Art. 72
 Pflichtenheft
 1
@@ -1181,16 +1169,8 @@ Stellen
 1
 Jede Gemeinde hat einen Gemeindeschreiber und einen Finanzverwalter.
 Diese beiden Stellen können in der Funktion des Gemeindeverwalters zusammengefasst werden. Die Gemeinde kann weitere Stellen schaffen.
-
-24
-
-140.1
-
-Gemeinden – G
 2
-
 Die Gemeinde erstellt ein Stelleninventar.
-
 Art. 77
 Gemeindeschreiber und Finanzverwalter
 1
@@ -1201,6 +1181,13 @@ Vor ihrem Amtsantritt werden sie vom Gemeinderat vereidigt. Für den Eid
 oder das feierliche Gelübde wird die in Artikel 57 vorgesehene Formel verwendet.
 3
 Das Vorgehen beim Amtsantritt des Gemeindeschreibers und des Finanzverwalters wird im Ausführungsreglement festgelegt.
+
+24
+
+140.1
+
+Gemeinden – G
+
 Art. 78
 Aufgaben des Gemeindeschreibers
 1
@@ -1229,13 +1216,6 @@ Die Aus- und Weiterbildung des Gemeindepersonals ist Sache der Mitarbeiter und d
 2
 Der Staat arbeitet mit den Personal- und Gemeindeverbänden zusammen
 und unterstützt sie in ihren Tätigkeiten zur Aus- und Weiterbildung des Personals.
-
-25
-
-140.1
-
-Gemeinden – G
-
 4
 
 Verwaltung der Gemeinde
@@ -1250,6 +1230,13 @@ Er ergreift alle zur Förderung des Gemeindewohls geeigneten Massnahmen.
 Art. 82a Verwaltungskreise
 1
 Gemeinden mit einem Generalrat können ihr Gebiet mit einem allgemeingültigen Reglement in Verwaltungskreise aufteilen.
+
+25
+
+140.1
+
+Gemeinden – G
+
 Art. 83
 Vertretung
 1
@@ -1276,15 +1263,8 @@ Vorschrift oder eines besonderen Beschlusses geheim bleiben müssen.
 2
 Wer bei einer Sitzung des Gemeinderates anwesend ist, muss über die Beratungen, insbesondere über die dort geäusserten Meinungen, Stillschweigen
 bewahren, es sei denn, der Rat habe ihn von der Schweigepflicht entbunden.
-26
-
-140.1
-
-Gemeinden – G
 3
-
 Diese Pflicht bleibt über das Ende der Amtsausübung hinaus bestehen.
-
 Art. 83c Haftung
 1
 Die Haftung der Gemeinde und ihrer Amtsträger richtet sich nach dem Gesetz über die Haftung der Gemeinwesen und ihrer Amtsträger.
@@ -1296,12 +1276,19 @@ Aufgaben erforderlichen Reglemente.
 2
 Die allgemeinverbindlichen Reglemente können als Strafe eine Geldbusse
 von 20 bis 1000 Franken vorsehen.
-2bis
+26
+
+140.1
+
+Gemeinden – G
+
 Allgemein verbindliche Reglemente und Verwaltungsreglemente sind in
 geeigneter Weise zu veröffentlichen. Sie werden der Öffentlichkeit von der
 Gemeindeschreiberei zur Verfügung gestellt.
 3
 …
+2bis
+
 Art. 84bis
 
 Eintragung und Veröffentlichung der Dokumente über die Zusammenarbeit mit Dritten
@@ -1326,20 +1313,12 @@ Der Gemeinderat spricht die auf Gemeinderecht beruhenden Geldbussen
 und Ersatzfreiheitsstrafen sowie gegebenenfalls die Verrichtung einer
 gemeinnützigen Arbeit durch Strafbefehl aus. Er kann diese Befugnis nur seinen Mitgliedern übertragen. Der Strafbefehl enthält die Angaben nach Artikel
 353 der Strafprozessordnung.
-
-27
-
-140.1
-
-Gemeinden – G
-
+2
 Der Verurteilte kann innert 10 Tagen nach Zustellung des Strafbefehls beim
 Gemeinderat schriftlich Einsprache erheben. Die Staatsanwaltschaft kann
 nicht Einsprache erheben.
 3
 Wird Einsprache erhoben, so werden die Akten dem Polizeirichter überwiesen. Artikel 356 der Strafprozessordnung gilt sinngemäss.
-2
-
 Art. 86a Strafverfahren – Bussenerträge und Verfahrenskosten
 1
 Der Ertrag der Bussen fällt der Gemeinde zu. Bei einem Freispruch gehen
@@ -1347,13 +1326,21 @@ die Kosten zu Lasten der Gemeinde, wenn die Strafprozessordnung es nicht
 erlaubt, sie dem Beschuldigten oder einer Drittperson aufzuerlegen.
 2
 Die Vollzugskosten gehen zu Lasten der Gemeinde. Der Verurteilte beteiligt sich gemäss den Bestimmungen des Bundesrechts daran.
-3
+
+27
+
+140.1
+
+Gemeinden – G
+
 Die Kostenforderungen der Gemeinde verjähren nach zehn Jahren und sind
 verzinslich. Die Bestimmungen des Obligationenrechts gelten sinngemäss.
 4
 Der Gemeinderat kann die Kosten ganz oder teilweise erlassen, wenn sie
 den Kostenpflichtigen übermässig belasten würden. Beim Erlass kann vorbehalten werden, dass der Betrag eingefordert wird, wenn der Schuldner später
 zu hinreichenden Mitteln gelangt.
+3
+
 Art. 86b Strafverfahren – Verrichtung einer gemeinnützigen Arbeit
 1
 Die Gemeinde erlässt die notwendigen Bestimmungen über die Verrichtung
@@ -1394,12 +1381,6 @@ Art. 93
 
 …
 
-28
-
-140.1
-
-Gemeinden – G
-
 Art. 94
 
 …
@@ -1423,6 +1404,12 @@ Art. 97
 Art. 97bis
 
 …
+
+28
+
+140.1
+
+Gemeinden – G
 
 Art. 98
 
@@ -1471,12 +1458,6 @@ Art. 102
 
 …
 
-29
-
-140.1
-
-Gemeinden – G
-
 Art. 103 Archiv
 1
 Die Gemeinden gewährleisten die Führung ihres laufenden Archivs und ihres Zwischenarchivs sowie die Aufbewahrung ihres historischen Archivs
@@ -1489,10 +1470,17 @@ einen Berufsarchivar delegieren.
 3
 Bei einer Gemeindefusion werden die historischen Archivbestände jeder
 Gemeinde als Ganzes erhalten, auch wenn die historischen Archive der fusionierten Gemeinden im gleichen Raum untergebracht werden.
-4
+29
+
+140.1
+
+Gemeinden – G
+
 Die historischen Archive der Gemeinden können beim Staatsarchiv hinterlegt werden. Die Auflagen und Bedingungen der Hinterlegung werden in einer Vereinbarung geregelt.
 5
 Der Inhalt der historischen Archive der Gemeinden wird im Ausführungsreglement näher umschrieben.
+4
+
 Art. 103bis Einsichtsrecht
 1
 Der Zugang der Öffentlichkeit zu den Protokollen der Gemeindeversammlung und des Generalrates, den Voranschlägen und Jahresrechnungen der
@@ -1510,13 +1498,6 @@ der Gemeinden gelten die Bestimmungen der Gesetzgebung über die Information und
 4
 Der Zugang zu den historischen Archiven der Gemeinden richtet sich nach
 der Gesetzgebung über die Archivierung und das Staatsarchiv.
-
-30
-
-140.1
-
-Gemeinden – G
-
 5
 
 Ortsbürgerliche Angelegenheiten
@@ -1530,9 +1511,17 @@ Art. 104bis Bürgerversammlung – Zusammensetzung
 1
 In Gemeinden mit Bürgergütern besteht eine Bürgerversammlung, die sich
 aus den Aktivbürgern mit Bürgerrecht und Wohnsitz in der Gemeinde zusammensetzt.
-2
+
+30
+
+140.1
+
+Gemeinden – G
+
 Hat es in einer Gemeinde weniger als zehn Aktivbürger mit Ortsbürgerrecht, so findet Absatz 1 keine Anwendung, und der Beschluss steht der
 Gemeindeversammlung oder dem Generalrat zu.
+2
+
 Art. 105
 
 …
@@ -1560,13 +1549,6 @@ Rechtsmittel (9. Abschnitt) finden Anwendung. Absatz 3 dieses Artikels
 bleibt vorbehalten. Im Bereich Finanzen gilt die Gesetzgebung über den Finanzhaushalt der Gemeinden soweit darin vorgesehen.
 3
 Gemeinderäte, die nicht Ortsbürger sind, gehören dem Büro nicht an; sie haben weder das Stimm- noch das Wahlrecht.
-
-31
-
-140.1
-
-Gemeinden – G
-
 6 Zusammenarbeit von Gemeinden
 Art. 107 Grundsatz und Formen
 1
@@ -1580,6 +1562,13 @@ eine Gemeindeübereinkunft oder bilden einen Gemeindeverband.
 …
 4
 Die Bestimmungen der Spezialgesetzgebung sind vorbehalten.
+
+31
+
+140.1
+
+Gemeinden – G
+
 Art. 107bis Regionalkonferenz
 1
 Die Regionalkonferenz hat den Zweck, die Tätigkeit mehrerer Gemeinden
@@ -1603,13 +1592,6 @@ anwesenden Gemeindevertreter.
 Die Kosten, die aus der Tätigkeit der Regionalkonferenz oder durch ihre
 Beschlüsse entstehen, werden von allen einberufenen Gemeinden im Verhältnis zu ihrer zivilrechtlichen Bevölkerung übernommen. Die Regionalkonferenz kann jedoch mit einstimmigem Beschluss der anwesenden Mitglieder
 einen anderen Verteilschlüssel vorsehen.
-
-32
-
-140.1
-
-Gemeinden – G
-
 Art. 108 Gemeindeübereinkunft
 1
 Die Gemeindeübereinkunft bildet Gegenstand einer schriftlichen Vereinbarung, die namentlich den Zweck der Übereinkunft, ihre Organisation, die
@@ -1621,8 +1603,16 @@ Der Abschluss der Vereinbarung erfolgt durch die Gemeinderäte der beteiligten G
 3
 Ein Exemplar der Vereinbarung ist dem Amt für Gemeinden und eines dem
 Oberamtmann zu übermitteln.
-4
+
+32
+
+140.1
+
+Gemeinden – G
+
 Der Staatsrat kann eine oder mehrere Gemeinden verpflichten, sich zu denselben Bedingungen und nach demselben Verfahren, wie in Artikel 110 vorgesehen, an einer Übereinkunft zu beteiligen oder eine Übereinkunft zu treffen.
+4
+
 Art. 109 Gemeindeverband – Grundsatz
 1
 Bedingt die Zusammenarbeit erhebliche und dauerhafte Verpflichtungen, so
@@ -1646,20 +1636,12 @@ Rechts obliegen, oder wenn ein überwiegendes regionales Interesse es rechtferti
 2
 Aus den gleichen Gründen kann er einen Verband verpflichten, weitere
 Gemeinden aufzunehmen.
-
-33
-
-140.1
-
-Gemeinden – G
-
+3
 Bei Uneinigkeit über die Bedingungen des Zusammenschlusses oder des
 Beitritts entscheidet der Staatsrat.
 4
 In allen diesen Fällen hört er die Beteiligten an und holt die Ansicht des
 Oberamtmannes ein.
-3
-
 Art. 111
 
 Gemeindeverband – Statuten
@@ -1669,14 +1651,25 @@ Die Statuten bezeichnen:
 a) die Mitgliedgemeinden des Verbandes;
 b) den Namen und den Zweck des Verbandes;
 c) den Ort, an dem der Verband seinen Sitz hat;
-d) die Vertretung der Gemeinden an der Delegiertenversammlung;
-e) die Regeln für die Einberufung der Delegiertenversammlung;
+
+33
+
+140.1
+
+Gemeinden – G
+
+d)
+e)
 f)
+g)
+h)
+
+die Vertretung der Gemeinden an der Delegiertenversammlung;
+die Regeln für die Einberufung der Delegiertenversammlung;
 die Zusammensetzung des Vorstandes;
-g) die Finanzquellen des Verbandes;
-h) die Art der Verteilung der finanziellen Lasten unter den Verbandsgemeinden;
-bis
-h ) die Beträge, von denen an eine neue Ausgabe dem fakultativen oder
+die Finanzquellen des Verbandes;
+die Art der Verteilung der finanziellen Lasten unter den Verbandsgemeinden;
+hbis) die Beträge, von denen an eine neue Ausgabe dem fakultativen oder
 dem obligatorischen Referendum untersteht;
 i)
 die Austrittsbedingungen einer Gemeinde, einschliesslich der Regeln
@@ -1695,13 +1688,6 @@ Verschuldungsgrenze des Verbandes festlegen.
 2
 Wenn die Statuten dies vorsehen, kann der Verband Gemeinden und
 Gemeindeverbänden Dienste mit öffentlich-rechtlichem Vertrag und mindestens zum Selbstkostenpreis anbieten.
-
-34
-
-140.1
-
-Gemeinden – G
-
 Art. 113
 
 Gemeindeverband – Statuten
@@ -1714,12 +1700,22 @@ muss als drei Viertel der zivilrechtlichen Bevölkerung aller Verbandsgemeinden.
 1bis
 Einstimmigkeit ist jedoch erforderlich, wenn der Verband eine neue Aufgabe übernehmen soll. Der Artikel 110 bleibt vorbehalten.
 2
-Vor der Genehmigung durch die für die Gemeinden zuständige Direktion 7)
+Vor der Genehmigung durch die für die Gemeinden zuständige Direktion 2)
 kann die Änderung nicht in Kraft treten.
 Art. 114 Gemeindeverband – Organe des Verbandes
 1
 Die Organe des Verbandes sind:
 a) die Delegiertenversammlung;
+2)
+
+Heute: Direktion der Institutionen und der Land- und Forstwirtschaft.
+
+34
+
+140.1
+
+Gemeinden – G
+
 b) der Vorstand;
 c) …
 2
@@ -1742,17 +1738,7 @@ Der Gemeinderat ernennt die Delegierten grundsätzlich aus seiner Mitte.
 Das Mandat der Delegierten kann sich über eine Legislaturperiode oder über
 einen kürzeren Zeitraum erstrecken. Bei der Ausübung ihres Amtes, insbesondere wenn neue Investitionsausgaben beschlossen werden, richten die Delegierten sich nach dem Standpunkt des Gemeinderats. Der Gemeinderat
 kann einen Delegierten aus wichtigen Gründen abberufen.
-
-7)
-
-Heute: Direktion der Institutionen und der Land- und Forstwirtschaft.
-
-35
-
-140.1
-
-Gemeinden – G
-
+4bis
 Die Amtsdauer der Delegierten endet nach Ablauf der Dauer, für die sie
 ernannt worden sind, spätestens jedoch nach Ablauf der Legislaturperiode.
 Die bisherigen Delegierten bleiben jedoch bis zum Amtsantritt ihrer Nachfolger im Amt.
@@ -1760,8 +1746,6 @@ Die bisherigen Delegierten bleiben jedoch bis zum Amtsantritt ihrer Nachfolger i
 Mitglieder der Versammlung, die in den Vorstand gewählt werden, verlieren ihre Eigenschaft als Delegierte.
 6
 Der Präsident des Vorstandes kann ebenfalls Präsident der Delegiertenversammlung sein, wenn die Statuten dies vorsehen.
-4bis
-
 Art. 116
 
 Gemeindeverband – Delegiertenversammlung
@@ -1772,7 +1756,16 @@ Vizepräsidenten und ihren Sekretär wählt.
 2
 Der Delegiertenversammlung stehen folgende Befugnisse zu:
 a) Sie wählt den Präsidenten und die übrigen Mitglieder des Vorstandes.
-b) Sie übt im Bereich Finanzen und unter Vorbehalt der Bestimmungen
+
+35
+
+140.1
+
+Gemeinden – G
+
+b)
+
+Sie übt im Bereich Finanzen und unter Vorbehalt der Bestimmungen
 der Statuten die in Artikel 67 des Gesetzes vom 22. März 2018 über den
 Finanzhaushalt der Gemeinden aufgeführten Befugnisse aus, abgesehen
 von den Befugnissen in Zusammenhang mit den Steuern.
@@ -1793,13 +1786,7 @@ c) Sitzungen und Beratungen
 1
 Die Delegiertenversammlung ist nur beschlussfähig, wenn die Mehrheit der
 Stimmen vertreten ist.
-
-36
-
-140.1
-
-Gemeinden – G
-
+1bis
 Die Bestimmungen über den Ausstand eines Mitglieds (Art. 21) und über
 die Öffentlichkeit der Sitzungen (Art. 9bis) der Gemeindeversammlung sowie
 die Bestimmungen über die Bekanntmachung der Sitzungen und den öffentlichen Charakter der Dokumente des Generalrats (Art. 38 Abs. 4) gelten sinngemäss.
@@ -1810,8 +1797,6 @@ Beratungen (Art. 16 und 17), die Wahlen (Art. 19), das Rückkommen (Art.
 über die Abstimmung (Art. 45 und 45a) des Generalrats auf die Delegiertenversammlung anwendbar.
 3
 Die Mitglieder des Vorstandes wohnen den Sitzungen der Delegiertenversammlung mit beratender Stimme bei.
-1bis
-
 Art. 118
 
 Gemeindeverband – Vorstand
@@ -1822,6 +1807,12 @@ Mitgliedern.
 2
 Die Mitglieder des Vorstandes werden von der Delegiertenversammlung für
 die Legislaturperiode oder deren Rest gewählt.
+36
+
+140.1
+
+Gemeinden – G
+
 Art. 119
 
 Gemeindeverband – Vorstand
@@ -1847,12 +1838,6 @@ c) Sitzungen
 1
 Die Bestimmungen über die Gemeinderatssitzungen (Art. 62-66) und die
 Kommissionen (Art. 67) sind auf den Vorstand anwendbar. Die Statuten können von den Artikeln 62 Abs. 1 und 2, 63 und 67 abweichen.
-37
-
-140.1
-
-Gemeinden – G
-
 Art. 121 Gemeindeverband – Rechtsbereich des Verbandes
 1
 Die Verbandsbeschlüsse, die von den Verbandsorganen im Rahmen ihrer
@@ -1872,6 +1857,12 @@ die Rechnung, die Kredite und Kontrollen.
 Art. 123
 
 …
+
+37
+
+140.1
+
+Gemeinden – G
 
 Art. 123a Gemeindeverband – Initiative
 a) Fälle
@@ -1893,16 +1884,9 @@ Art. 123b Gemeindeverband – Initiative
 b) Vorgehen
 1
 Das Initiativbegehren und die Unterschriftenbögen werden bei der Gemeindeschreiberei des Verbandssitzes eingereicht.
-38
-
-140.1
-
-Gemeinden – G
-
+2
 Die Unterschriftenbögen werden nach den für das fakultative Referendum
 vorgesehenen Regeln (Art. 123d Abs. 2 und 3) geprüft.
-2
-
 Art. 123c Gemeindeverband – Initiative
 c) Gemeinsame Bestimmungen
 1
@@ -1913,6 +1897,13 @@ Die Initiative bedarf zu ihrer Annahme des doppelten Mehrs der Stimmenden und de
 Im Übrigen gelten die Bestimmungen des Gesetzes über die Ausübung der
 politischen Rechte sinngemäss. Die dem Gemeinderat durch das Gesetz über
 die politischen Rechte übertragenen Aufgaben werden vom Vorstand wahrgenommen, die dem Generalrat übertragenen Aufgaben von der Delegiertenversammlung.
+
+38
+
+140.1
+
+Gemeinden – G
+
 Art. 123d Gemeindeverband – Referendum
 a) Fakultatives Referendum
 1
@@ -1933,13 +1924,6 @@ Im Falle eines Volksreferendums werden die Unterschriftenbögen den
 betreffenden Gemeinden zur Prüfung zugestellt. Diese senden sie mit der für
 kantonale Angelegenheiten vorgesehenen Bestätigung versehen innert 20 Tagen an die Gemeindeschreiberei, die sie übermittelt hat, zur Auszählung der
 Unterschriften zurück.
-
-39
-
-140.1
-
-Gemeinden – G
-
 Art. 123e Gemeindeverband – Referendum
 b) Obligatorisches Referendum
 1
@@ -1956,10 +1940,18 @@ Der Urnengang muss in allen Mitgliedgemeinden gleichzeitig stattfinden.
 2
 Der dem Referendum unterstehende Beschluss bedarf zu seiner Annahme
 des doppelten Mehrs der Stimmenden und der Gemeinden.
-3
+
+39
+
+140.1
+
+Gemeinden – G
+
 Im Übrigen gelten die Bestimmungen des Gesetzes über die Ausübung der
 politischen Rechte sinngemäss. Die dem Gemeinderat durch das Gesetz über
 die politischen Rechte übertragenen Aufgaben werden vom Vorstand wahrgenommen.
+3
+
 Art. 124
 
 …
@@ -1979,13 +1971,6 @@ wird in erster Linie vom Vorstand sichergestellt; die Gemeinderäte sind jedoch 
 Die Aktivbürger der Mitgliedgemeinden können vom Gemeinderat oder
 vom Vorstand aufgefordert werden, ihm innert einer bestimmten Frist ihre
 Meinung zu dieser Tätigkeit mitzuteilen.
-
-40
-
-140.1
-
-Gemeinden – G
-
 Art. 126 Gemeindeverband – Weitere Bestimmungen
 1
 Die Bestimmungen dieses Gesetzes über das Gemeindepersonal (Art. 69–
@@ -2006,9 +1991,21 @@ a) Fälle
 1
 Der Verband wird gemäss den Statuten oder durch einstimmigen Beschluss
 der Mitgliedgemeinden aufgelöst. Der Auflösungsbeschluss ist der für die
-Gemeinden zuständigen Direktion 8) zur Genehmigung zu unterbreiten.
-2
+Gemeinden zuständigen Direktion 3) zur Genehmigung zu unterbreiten.
+
+3)
+
+Heute: Direktion der Institutionen und der Land- und Forstwirtschaft.
+
+40
+
+140.1
+
+Gemeinden – G
+
 Wenn überwiegende öffentliche Interessen es rechtfertigen, kann der Staatsrat einen Verband auflösen, nachdem er die Beteiligten angehört und die Ansicht des Oberamtmannes eingeholt hat.
+2
+
 Art. 129
 
 Gemeindeverband – Auflösung
@@ -2030,16 +2027,6 @@ Die Bestimmungen des Abschnitts 9 über die Rechtsmittel finden auf die
 Gemeindeverbände sinngemäss Anwendung.
 2
 Gehören die Parteien nicht demselben Bezirk an, so entscheidet ein Stellvertreter, den der Staatsrat unter den Oberamtmännern der übrigen Bezirke bezeichnet.
-8)
-
-Heute: Direktion der Institutionen und der Land- und Forstwirtschaft.
-
-41
-
-140.1
-
-Gemeinden – G
-
 Art. 132 Zusammenarbeit mit Gemeinden anderer Kantone
 1
 Der Staatsrat fördert die interkommunale Zusammenarbeit mit Gemeinden
@@ -2053,6 +2040,13 @@ Art. 133 Allgemeines
 Mehrere Gemeinden können sich zu einer einzigen Gemeinde zusammenschliessen.
 2
 Der Staat fördert den Zusammenschluss von Gemeinden.
+
+41
+
+140.1
+
+Gemeinden – G
+
 Art. 133a Initiative
 1
 Ein Zusammenschluss von Gemeinden kann vom Staatsrat, von der
@@ -2078,12 +2072,6 @@ oder Gemeinden entscheiden über den Grundsatz des Zusammenschlusses.
 Wenn dem Zusammenschluss im Grundsatz von allen betroffenen Gemeinden zugestimmt wird, erarbeiten die Gemeinderäte eine Fusionsvereinbarung.
 Kommt diese Vereinbarung innert 12 Monaten seit der letzten Abstimmung
 über die Grundsatzfrage nicht zustande, so legt der Staatsrat den Text fest.
-42
-
-140.1
-
-Gemeinden – G
-
 Art. 134b Verfahren – Auf Initiative des Gemeinderats
 1
 Wird der Zusammenschluss vom Gemeinderat verlangt, so wird direkt über
@@ -2094,6 +2082,13 @@ Wird der Zusammenschluss von einem Zehntel der Aktivbürger verlangt, so
 sind Artikel 134a und die Bestimmungen des Gesetzes über die Ausübung
 der politischen Rechte zur Initiative auf Gemeindeebene mit Ausnahme der
 Bestimmungen über die Weiterleitung und Gültigerklärung der Initiative anwendbar.
+
+42
+
+140.1
+
+Gemeinden – G
+
 Art. 134d Verfahren – Gemeinsame Bestimmungen
 1
 In jedem Fusionsprojekt muss der Fusionsperimeter bezeichnet werden.
@@ -2106,7 +2101,7 @@ Die Fusionsvereinbarung muss von allen betroffenen Gemeinden gutgeheissen werden
 Die Fusionsvereinbarung wird von den Gemeinderäten der betreffenden
 Gemeinden innert 30 Tagen nach Unterzeichnung der Vereinbarung im
 Amtsblatt veröffentlicht. Die Gemeinderäte stellen die Fusionsvereinbarung
-anschliessend den Personen, die im bezeichneten Perimeter wohnen, gemeinsam vor. Wenn möglich wird eine gemeinsame Veranstaltung durchgeführt. 9)
+anschliessend den Personen, die im bezeichneten Perimeter wohnen, gemeinsam vor. Wenn möglich wird eine gemeinsame Veranstaltung durchgeführt.
 5
 Der Urnengang muss in allen Gemeinden gleichzeitig stattfinden. Die Abstimmung muss innert 90 Tagen nach der Veröffentlichung der Fusionsvereinbarung durchgeführt werden. Ausserdem gilt das Gesetz über die Ausübung der politischen Rechte sinngemäss.
 6
@@ -2121,17 +2116,9 @@ Für die Legislaturperiode, zu Beginn oder im Verlauf derer der Zusammenschluss 
 verteilt, wobei jede Gemeinde auf mindestens einen Sitz Anrecht hat. Falls
 Wahlen stattfinden, bildet jede Gemeinde einen Wahlkreis. Die Artikel 136a
 Abs. 2, 2ter und 3, 136b und 136c bleiben vorbehalten.
-9)
-
-Siehe auch SGF 821.40.52.
-
-43
-
-140.1
-
-Gemeinden – G
-
+2
 …
+3
 Findet der Zusammenschluss im Verlaufe der Legislaturperiode statt, so
 können die Mitglieder der Gemeinderäte der sich zusammenschliessenden
 Gemeinden ohne Wahlen in den Gemeinderat der neuen Gemeinde eintreten.
@@ -2139,8 +2126,12 @@ Unter Vorbehalt von Artikel 136a Abs. 4 werden nur in den Gemeinden
 Wahlen durchgeführt, in denen die Zahl der Gemeinderatsmitglieder, die in
 den Gemeinderat der neuen Gemeinde eintreten wollen, nicht mit der Anzahl
 der zu besetzenden Sitze übereinstimmt.
-2
-3
+
+43
+
+140.1
+
+Gemeinden – G
 
 Art. 135a Übergangsordnung – Gemeinderat
 b) Mangel an Kandidaten oder an gewählten Personen, die bereit
@@ -2168,17 +2159,17 @@ Hat eine der beteiligten Gemeinden einen Generalrat und findet der Zusammenschlu
 Übergangsperiode unter Vorbehalt von Absatz 1bis aus dem bestehenden Generalrat gebildet, der durch Mitglieder aus den übrigen Gemeinden ergänzt
 wird. Die Zahl dieser zusätzlichen Ratsmitglieder bestimmt sich nach dem
 Verhältnis zwischen der Bevölkerungszahl der Gemeinde, die einen Generalrat hat, und der Sitzzahl dieses Rates, wobei jede Gemeinde Anrecht auf mindestens einen Sitz hat.
+Art. 136a Übergangsordnung – Abweichende Bestimmungen der Fusionsvereinbarung
+1
+Die Zahl der Gemeinderatssitze kann, wenn es die Fusionsvereinbarung
+vorsieht, von der Zahl nach Artikel 54 Abs. 1 abweichen. Sie darf jedoch weder höher sein als 11, noch darf sie die Gesamtzahl aller Gemeinderatsmitglieder der fusionierenden Gemeinden übersteigen.
+
 44
 
 140.1
 
 Gemeinden – G
 
-Art. 136a Übergangsordnung – Abweichende Bestimmungen der Fusionsvereinbarung
-1
-Die Zahl der Gemeinderatssitze kann, wenn es die Fusionsvereinbarung
-vorsieht, von der Zahl nach Artikel 54 Abs. 1 abweichen. Sie darf jedoch weder höher sein als 11, noch darf sie die Gesamtzahl aller Gemeinderatsmitglieder der fusionierenden Gemeinden übersteigen.
-2
 In Abweichung von Artikel 135 Abs. 1 kann die Fusionsvereinbarung vorsehen, dass sich mehrere Gemeinden zusammenschliessen, um gemeinsam
 Anrecht auf mindestens einen Sitz im Gemeinderat zu haben; diese Gemeinden bilden für die Dauer der Übergangsordnung zusammen einen Wahlkreis.
 Die Fusionsvereinbarung bestimmt auch den Sitz des Wahlbüros der
@@ -2198,6 +2189,8 @@ von einem Wahlkreis in einen anderen innerhalb der neuen Gemeinde verlegt, ihren
 4
 In Abweichung von Artikel 135 Abs. 3 kann die Fusionsvereinbarung vorsehen, dass vor dem Inkrafttreten der Fusion in jedem Wahlkreis Wahlen
 durchgeführt werden müssen.
+2
+
 Art. 136b Übergangsordnung – Vorgezogene Gesamterneuerungswahlen
 1
 Tritt ein Zusammenschluss am 1. Januar eines Jahres in Kraft, in dem eine
@@ -2210,6 +2203,11 @@ Der Staatsrat beruft die Stimmberechtigten der betreffenden Gemeinden ein.
 Die in vorgezogenen Wahlen gewählten Gemeindebehörden treten ihr Amt
 beim Inkrafttreten des Zusammenschlusses an und bleiben bis zum Ende der
 betreffenden Legislaturperiode im Amt.
+Art. 136c Übergangsordnung – Verschiebung der Gesamterneuerungswahlen
+1
+Wird ein Zusammenschluss, der am 1. Januar eines auf eine Gesamterneuerung der Gemeindebehörden folgenden Jahres in Kraft tritt, spätestens am
+30. November des Jahres vor dieser Erneuerung promulgiert, so verlängert
+sich für diese Gemeinden die Legislaturperiode, und ihre gewählten Gemeindebehörden bleiben bis zum Inkrafttreten des Zusammenschlusses im Amt.
 
 45
 
@@ -2217,18 +2215,14 @@ betreffenden Legislaturperiode im Amt.
 
 Gemeinden – G
 
-Art. 136c Übergangsordnung – Verschiebung der Gesamterneuerungswahlen 10)
-1
-Wird ein Zusammenschluss, der am 1. Januar eines auf eine Gesamterneuerung der Gemeindebehörden folgenden Jahres in Kraft tritt, spätestens am
-30. November des Jahres vor dieser Erneuerung promulgiert, so verlängert
-sich für diese Gemeinden die Legislaturperiode, und ihre gewählten Gemeindebehörden bleiben bis zum Inkrafttreten des Zusammenschlusses im Amt.
-2
 In diesen Gemeinden werden die Gesamterneuerungswahlen durch die
 Wahl ihrer Vertreter in den Behörden der neuen Gemeinde ersetzt, die vor
 dem Inkrafttreten des Zusammenschlusses stattfindet. Der Staatsrat beruft die
 Stimmberechtigten der betreffenden Gemeinden ein.
 3
 Die gemäss Absatz 2 gewählten Gemeindebehörden treten ihr Amt beim Inkrafttreten des Zusammenschlusses an und bleiben bis zum Ende der betreffenden Legislaturperiode im Amt.
+2
+
 Art. 137 Übergangsordnung – Verlängerung
 1
 In der Fusionsvereinbarung kann die Übergangsordnung bis zum Ende der
@@ -2251,9 +2245,12 @@ Das Gesuch ist gebührenpflichtig. Es ist bei dem für den Zivilstand zuständig
 Art. 140 Wirkungen des Zusammenschlusses – Vermögen
 1
 Die Aktiven und Passiven der sich zusammenschliessenden Gemeinden gehen auf die neue Gemeinde über.
-10)
-
-Siehe auch SGF 821.40.52.
+Art. 141 Wirkungen des Zusammenschlusses – Gemeindereglemente
+1
+Die neue Gemeinde vereinheitlicht die Reglemente der zusammengeschlossenen Gemeinden innert zwei Jahren ab Rechtskraft des Zusammenschlusses.
+2
+Die früheren Reglemente bleiben bis zu ihrer Vereinheitlichung in Kraft;
+Absatz 4 bleibt vorbehalten.
 
 46
 
@@ -2261,17 +2258,12 @@ Siehe auch SGF 821.40.52.
 
 Gemeinden – G
 
-Art. 141 Wirkungen des Zusammenschlusses – Gemeindereglemente
-1
-Die neue Gemeinde vereinheitlicht die Reglemente der zusammengeschlossenen Gemeinden innert zwei Jahren ab Rechtskraft des Zusammenschlusses.
-2
-Die früheren Reglemente bleiben bis zu ihrer Vereinheitlichung in Kraft;
-Absatz 4 bleibt vorbehalten.
-3
 Das Finanzreglement muss jedoch auf das Datum des Inkrafttretens des Zusammenschlusses vereinheitlicht werden. Wird das Reglement nicht rechtzeitig vereinheitlicht, so gilt in der Zwischenzeit das Finanzreglement der bevölkerungsmässig grössten Gemeinde.
 4
 In Abweichung von Absatz 2 kann die Fusionsvereinbarung spezifische Bestimmungen vorsehen. Die Anwendung der Spezialgesetzgebung gemäss den
 Gemeindebaureglementen bleibt jedoch vorbehalten.
+3
+
 Art. 142
 
 Wirkungen des Zusammenschlusses – Zuordnung zum Verwaltungsbezirk
@@ -2297,13 +2289,7 @@ beschliessen, eine Verpflichtung der Fusionsvereinbarung frühestens 3 Jahre,
 nachdem diese abgeschlossen wurde, aufzuheben.
 2
 Unter Vorbehalt von Absatz 3 wird der Aufhebungsbeschluss mit Dreiviertelmehrheit der gültigen Stimmen gefasst. Im Übrigen sind die Bestimmungen über die Abstimmungen (Art. 18 und 51bis GG) anwendbar.
-
-47
-
-140.1
-
-Gemeinden – G
-
+3
 Der Entscheid, eine Verpflichtung im Zusammenhang mit Steuern oder
 anderen öffentlichen Abgaben aufzuheben, wird mit der Mehrheit der gültigen Stimmen gefasst.
 4
@@ -2312,9 +2298,7 @@ Der Entscheid des Generalrats über die Aufhebung einer vereinbarten Verpflichtu
 Die Aufhebung einer Verpflichtung bedarf keiner Genehmigung. Die
 Gemeinde übermittelt den neuen Wortlaut der Vereinbarung dem Amt und
 der Oberamtsperson.
-3
-
-48
+47
 
 140.1
 
@@ -2347,8 +2331,8 @@ Gemeindeangelegenheiten.
 …
 Art. 145 Behörden – Direktion und Amt
 1
-Die für die Gemeinden zuständige Direktion 11) erfüllt alle Aufgaben, die
-das Gesetz nicht ausdrücklich einer anderen Behörde zuweist.
+Die für die Gemeinden zuständige Direktion 4) erfüllt alle Aufgaben, die das
+Gesetz nicht ausdrücklich einer anderen Behörde zuweist.
 2
 Das Amt für Gemeinden erfüllt die ihm von der Gesetzgebung oder der Direktion übertragenen Aufgaben. Die Finanzaufsicht wird durch die Gesetzgebung über den Finanzhaushalt der Gemeinden definiert.
 Art. 146 Behörden – Oberamtmann
@@ -2361,11 +2345,11 @@ sorgt für ein speditives Vorgehen.
 3
 Er inspiziert mindestens einmal während der Legislaturperiode die Verwaltung jeder Gemeinde und unterrichtet die für die Gemeinden zuständige Direktion über seine Feststellungen.
 
-11)
+4)
 
-Heute: Direktion der Institutionen, der Land- und Forstwirtschaft.
+Heute: Direktion der Institutionen und der Land- und Forstwirtschaft.
 
-49
+48
 
 140.1
 
@@ -2407,7 +2391,7 @@ a) das Allgemeininteresse des Kantons oder schutzwürdige Interessen
 anderer Gemeinden oder Gemeindeverbände unmittelbar berührt werden;
 b) die ordnungsgemässe Verwaltung der Gemeinde oder des Gemeindeverbandes schwer gefährdet ist.
 
-50
+49
 
 140.1
 
@@ -2447,7 +2431,7 @@ Der Präsident des Generalrats und der Präsident des Vorstands können in ihrem
 a) eine Administrativuntersuchung anordnen;
 b) das Eingreifen der Aufsichtsbehörde verlangen.
 
-51
+50
 
 140.1
 
@@ -2486,7 +2470,7 @@ Nach Abschluss der Untersuchung kann der Oberamtmann ausserdem:
 a) eine Verwarnung aussprechen;
 b) die Akten an die Staatsanwaltschaft weiterleiten;
 
-52
+51
 
 140.1
 
@@ -2525,7 +2509,7 @@ Verfügungen können nach Artikel 153, der sinngemäss anwendbar ist,
 angefochten werden. Ist der Grund für ihre Einführung weggefallen, so
 wird die Zwangsverwaltung aufgehoben. Anschliessend werden Neuwahlen durchgeführt.
 
-53
+52
 
 140.1
 
@@ -2559,7 +2543,7 @@ Art. 154 Gemeindeverfügungen – Bürgerbeschwerde
 1
 Jeder Beschluss der Gemeindeversammlung, des Generalrates oder deren
 Büros kann innert dreissig Tagen, durch Beschwerde an den Oberamtmann
-angefochten werden. 12)
+angefochten werden.
 2
 Die Beschwerdebefugnis steht den Mitgliedern der Gemeindeversammlung
 oder des Generalrates sowie dem Gemeinderat zu.
@@ -2567,19 +2551,14 @@ Art. 155 Gemeindeverfügungen – Entscheid des Oberamtmannes
 1
 Der Oberamtmann entscheidet innert sechzig Tagen nach Einreichung der
 Beschwerde.
+2
+Sein Entscheid ist durch Beschwerde gemäss dem Gesetz über die Verwaltungsrechtspflege anfechtbar. Diese Beschwerde kann auch vom Gemeinderat erhoben werden.
 
-12)
-
-Abweichung von Art. 154 Abs. 1: siehe SGF 821.40.52.
-
-54
+53
 
 140.1
 
 Gemeinden – G
-
-Sein Entscheid ist durch Beschwerde gemäss dem Gesetz über die Verwaltungsrechtspflege anfechtbar. Diese Beschwerde kann auch vom Gemeinderat erhoben werden.
-2
 
 Art. 156 Gemeindeverfügungen – Verfahren
 1
@@ -2623,11 +2602,6 @@ Art. 162
 Art. 163
 
 ... (gegenstandslos gewordenes Übergangsrecht)
-55
-
-140.1
-
-Gemeinden – G
 
 Art. 164
 
@@ -2636,6 +2610,11 @@ Art. 164
 Art. 165
 
 …
+54
+
+140.1
+
+Gemeinden – G
 
 Art. 166
 
@@ -2677,17 +2656,17 @@ Art. 173 Änderung des Gesetzes über die Handelspolizei
 Das Gesetz vom 29. November 1900 über die Handelspolizei wird wie folgt
 geändert:
 ...
+Art. 174 Änderung des Sanitätsgesetzes
+1
+Das Sanitätsgesetz vom 6. Mai 1943 wird wie folgt geändert:
+...
 
-56
+55
 
 140.1
 
 Gemeinden – G
 
-Art. 174 Änderung des Sanitätsgesetzes
-1
-Das Sanitätsgesetz vom 6. Mai 1943 wird wie folgt geändert:
-...
 Art. 175 Änderung des Forstgesetzbuches
 1
 Das Forstgesetzbuch des Kantons Freiburg vom 5. Mai 1954 wird wie folgt
@@ -2721,19 +2700,18 @@ Art. 181 Änderung des Strassengesetzes
 1
 Das Strassengesetz vom 15. Dezember 1967 wird wie folgt geändert:
 ...
-
-57
-
-140.1
-
-Gemeinden – G
-
 Art. 182
 
 Änderung des Ausführungsgesetzes betreffend den Gewässerschutz
 1
 Das Ausführungsgesetz vom 22. Mai 1974 zum Bundesgesetz vom 8. Oktober 1971 über den Schutz der Gewässer gegen Verunreinigung wird wie folgt
 geändert:
+56
+
+140.1
+
+Gemeinden – G
+
 Art. 183 Aufhebung
 1
 Das Gesetz vom 19. Mai 1894 über die Gemeinden und Pfarreien wird aufgehoben.
@@ -2768,39 +2746,38 @@ vom 19. Mai 1894;
 l)
 Artikel 4 Absatz 2, 2. Satz, und Absatz 3 des Gesetzes vom 6. März
 1919 über die Krankenversicherung;
-58
+m) Artikel 44 Ziff. 5 der Strafprozessordnung vom 11. Mai 1927;
+n) Artikel 236 des Gesetzes vom 18. Februar 1976 über die Ausübung der
+bürgerlichen Rechte;
+o) das Gesetz vom 16. Mai 1978 betreffend die Änderung des Gesetzes
+vom 19. Mai 1894 über die Gemeinden und Pfarreien.
+
+57
 
 140.1
 
 Gemeinden – G
 
-m)
-n)
-
-Artikel 44 Ziff. 5 der Strafprozessordnung vom 11. Mai 1927;
-Artikel 236 des Gesetzes vom 18. Februar 1976 über die Ausübung der
-bürgerlichen Rechte;
-o) das Gesetz vom 16. Mai 1978 betreffend die Änderung des Gesetzes
-vom 19. Mai 1894 über die Gemeinden und Pfarreien.
-3
 Wird in einem Erlass auf Bestimmungen verwiesen, die in Absatz 1 und 2
 aufgehoben werden, so finden die Bestimmungen des vorliegenden Gesetzes
 Anwendung.
+3
+
 Art. 184 Ausführung
 1
 Der Staatsrat ist mit dem Vollzug dieses Gesetzes beauftragt.
 2
-Er setzt das Datum seines Inkrafttretens fest. 13)
+Er setzt das Datum seines Inkrafttretens fest. 5)
 
 Genehmigung
 Dieses Gesetz ist durch Bundesratsbeschluss vom 07.05.1981 genehmigt
 worden.
 
-13)
+5)
 
 Datum des Inkrafttretens: 1. Januar 1982 (StRB 23.06.1981).
 
-59
+58
 
 140.1
 
@@ -2962,7 +2939,7 @@ geändert
 geändert
 geändert
 
-60
+59
 
 Inkrafttreten
 01.01.1982
@@ -3233,7 +3210,7 @@ geändert
 geändert
 geändert
 
-61
+60
 
 Inkrafttreten
 01.02.1990
@@ -3508,7 +3485,7 @@ geändert
 geändert
 geändert
 
-62
+61
 
 Inkrafttreten
 01.01.1992
@@ -3783,7 +3760,7 @@ geändert
 geändert
 geändert
 
-63
+62
 
 Inkrafttreten
 01.01.2000
@@ -4058,7 +4035,7 @@ eingefügt
 geändert
 eingefügt
 
-64
+63
 
 Inkrafttreten
 01.07.2004
@@ -4333,7 +4310,7 @@ geändert
 geändert
 eingefügt
 
-65
+64
 
 Inkrafttreten
 01.10.2006
@@ -4608,7 +4585,7 @@ geändert
 geändert
 geändert
 
-66
+65
 
 Inkrafttreten
 01.07.2009
@@ -4883,7 +4860,7 @@ aufgehoben
 aufgehoben
 aufgehoben
 
-67
+66
 
 Inkrafttreten
 01.07.2015
@@ -5158,7 +5135,7 @@ geändert
 eingefügt
 geändert
 
-68
+67
 
 Inkrafttreten
 01.01.2021
@@ -5280,6 +5257,7 @@ Beschluss
 25.06.2020
 21.08.2020
 21.08.2020
+20.05.2021
 
 Berührtes Element
 Art. 55 Abs. 2
@@ -5290,6 +5268,7 @@ Art. 141 Abs. 2
 Art. 141 Abs. 4
 Art. 107 Abs. 2bis
 Art. 107bis Abs. 1
+Art. 60 Abs. 3, h)
 
 Änderungstyp
 geändert
@@ -5299,6 +5278,7 @@ eingefügt
 geändert
 eingefügt
 aufgehoben
+geändert
 geändert
 
 Inkrafttreten
@@ -5310,6 +5290,7 @@ Inkrafttreten
 01.07.2020
 01.01.2021
 01.01.2021
+01.09.2021
 
 Quelle (ASF seit 2002)
 2018_074
@@ -5320,6 +5301,7 @@ Quelle (ASF seit 2002)
 2020_086
 2020_098
 2020_098
+2021_053
 
 Inkrafttreten
 01.01.1982
@@ -5358,7 +5340,6 @@ Inkrafttreten
 01.01.2021
 01.02.1990
 01.01.2001
-01.07.2009
 
 Quelle (ASF seit 2002)
 BL/AGS 1980 f 163 / d 165
@@ -5397,7 +5378,6 @@ BL/AGS 1999 f 326 / d 331
 2018_021
 BL/AGS 1989 f 327 / d 330
 BL/AGS 2000 f 267 / d 259
-2009_018
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -5437,7 +5417,6 @@ Art. 11
 Art. 11 Abs. 1
 Art. 12
 Art. 12
-Art. 12
 
 Änderungstyp
 Grunderlass
@@ -5472,7 +5451,6 @@ geändert
 aufgehoben
 eingefügt
 eingefügt
-geändert
 geändert
 geändert
 geändert
@@ -5515,14 +5493,14 @@ Beschluss
 22.03.2018
 22.09.1989
 06.06.2000
-11.02.2009
 
-69
+68
 
 140.1
 
 Gemeinden – G
 Berührtes Element
+Art. 12
 Art. 12 Abs. 2
 Art. 14
 Art. 15
@@ -5574,9 +5552,9 @@ Art. 36 Abs. 1
 Art. 37
 Art. 37
 Art. 37 Abs. 1
-Art. 38
 
 Änderungstyp
+geändert
 geändert
 geändert
 geändert
@@ -5628,9 +5606,9 @@ geändert
 geändert
 geändert
 geändert
-geändert
 
 Beschluss
+11.02.2009
 22.03.2018
 22.09.1989
 09.09.2009
@@ -5682,11 +5660,11 @@ Beschluss
 22.09.1989
 11.02.2009
 22.03.2018
-22.09.1989
 
-70
+69
 
 Inkrafttreten
+01.07.2009
 01.01.2021
 01.02.1990
 01.01.2011
@@ -5738,9 +5716,9 @@ Inkrafttreten
 01.02.1990
 01.07.2009
 01.01.2021
-01.02.1990
 
 Quelle (ASF seit 2002)
+2009_018
 2018_021
 BL/AGS 1989 f 327 / d 330
 2009_096
@@ -5792,12 +5770,12 @@ BL/AGS 1989 f 327 / d 330
 BL/AGS 1989 f 327 / d 330
 2009_018
 2018_021
-BL/AGS 1989 f 327 / d 330
 
 140.1
 
 Gemeinden – G
 Berührtes Element
+Art. 38
 Art. 38
 Art. 38
 Art. 38 Abs. 2
@@ -5849,13 +5827,13 @@ Art. 55
 Art. 55
 Art. 55 Abs. 2
 Art. 55 Abs. 2
-Art. 56
 
 Änderungstyp
 geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 geändert
 aufgehoben
@@ -5874,7 +5852,6 @@ eingefügt
 geändert
 geändert
 eingefügt
-geändert
 geändert
 geändert
 geändert
@@ -5906,6 +5883,7 @@ geändert
 geändert
 
 Beschluss
+22.09.1989
 06.06.2000
 09.09.2009
 22.03.2018
@@ -5957,11 +5935,11 @@ Beschluss
 12.11.2010
 22.03.2018
 12.09.2018
-06.04.2001
 
-71
+70
 
 Inkrafttreten
+01.02.1990
 01.01.2001
 01.01.2011
 01.01.2021
@@ -6013,9 +5991,9 @@ Inkrafttreten
 01.01.2011
 01.01.2021
 01.01.2019
-01.08.2001
 
 Quelle (ASF seit 2002)
+BL/AGS 1989 f 327 / d 330
 BL/AGS 2000 f 267 / d 259
 2009_096
 2018_021
@@ -6067,12 +6045,12 @@ BL/AGS 2001 f 138 / d 141
 2010_118
 2018_021
 2018_074
-BL/AGS 2001 f 138 / d 141
 
 140.1
 
 Gemeinden – G
 Berührtes Element
+Art. 56
 Art. 56
 Art. 57
 Art. 57
@@ -6091,6 +6069,7 @@ Art. 60
 Art. 60
 Art. 60
 Art. 60 Abs. 3, d)
+Art. 60 Abs. 3, h)
 Art. 61
 Art. 61
 Art. 61a
@@ -6123,10 +6102,9 @@ Art. 77 Abs. 3
 Art. 78
 Art. 78
 Art. 79
-Art. 80
-Art. 80a
 
 Änderungstyp
+geändert
 geändert
 geändert
 geändert
@@ -6145,6 +6123,7 @@ geändert
 geändert
 geändert
 aufgehoben
+geändert
 geändert
 geändert
 eingefügt
@@ -6177,10 +6156,9 @@ geändert
 geändert
 geändert
 aufgehoben
-aufgehoben
-eingefügt
 
 Beschluss
+06.04.2001
 11.02.2009
 11.02.2009
 07.10.2014
@@ -6199,6 +6177,7 @@ Beschluss
 07.12.2010
 10.09.2015
 22.03.2018
+20.05.2021
 27.09.1999
 16.03.2006
 16.03.2006
@@ -6231,12 +6210,11 @@ Beschluss
 22.09.1989
 10.09.2015
 11.12.2002
-22.03.2018
-22.03.2018
 
-72
+71
 
 Inkrafttreten
+01.08.2001
 01.07.2009
 01.07.2009
 01.07.2015
@@ -6255,6 +6233,7 @@ Inkrafttreten
 01.01.2012
 01.01.2016
 01.01.2021
+01.09.2021
 01.01.2000
 01.10.2006
 01.10.2006
@@ -6287,10 +6266,9 @@ Inkrafttreten
 01.02.1990
 01.01.2016
 01.01.2003
-01.01.2021
-01.01.2021
 
 Quelle (ASF seit 2002)
+BL/AGS 2001 f 138 / d 141
 2009_018
 2009_018
 2014_077
@@ -6309,6 +6287,7 @@ BL/AGS 1996 f 666 / d 675
 2010_149
 2015_088
 2018_021
+2021_053
 BL/AGS 1999 f 326 / d 331
 2006_021
 2006_021
@@ -6341,13 +6320,13 @@ BL/AGS 1991 f 448 / d 455
 BL/AGS 1989 f 327 / d 330
 2015_088
 2002_149
-2018_021 + 2020_153
-2018_021 + 2020_153
 
 140.1
 
 Gemeinden – G
 Berührtes Element
+Art. 80
+Art. 80a
 Art. 81
 Art. 82a
 Art. 83a
@@ -6398,10 +6377,10 @@ Art. 95
 Art. 95
 Art. 95bis
 Art. 95bis
-Art. 96
-Art. 96
 
 Änderungstyp
+aufgehoben
+eingefügt
 geändert
 eingefügt
 eingefügt
@@ -6452,10 +6431,10 @@ geändert
 aufgehoben
 eingefügt
 aufgehoben
-geändert
-geändert
 
 Beschluss
+22.03.2018
+22.03.2018
 11.12.2002
 13.05.2016
 09.09.2009
@@ -6506,12 +6485,12 @@ Beschluss
 22.03.2018
 22.09.1989
 22.03.2018
-22.09.1989
-10.02.2004
 
-73
+72
 
 Inkrafttreten
+01.01.2021
+01.01.2021
 01.01.2003
 01.07.2016
 01.01.2011
@@ -6562,10 +6541,10 @@ Inkrafttreten
 01.01.2021
 01.02.1990
 01.01.2021
-01.02.1990
-01.07.2004
 
 Quelle (ASF seit 2002)
+2018_021 + 2020_153
+2018_021 + 2020_153
 2002_149
 2016_076
 2009_096
@@ -6616,13 +6595,13 @@ BL/AGS 1989 f 327 / d 330
 2018_021
 BL/AGS 1989 f 327 / d 330
 2018_021
-BL/AGS 1989 f 327 / d 330
-2004_019
 
 140.1
 
 Gemeinden – G
 Berührtes Element
+Art. 96
+Art. 96
 Art. 96
 Art. 96
 Art. 97
@@ -6673,22 +6652,20 @@ Art. 107bis
 Art. 107bis
 Art. 107bis Abs. 1
 Art. 108
-Art. 108
-Art. 108
 
 Änderungstyp
 geändert
-aufgehoben
 geändert
 geändert
-aufgehoben
-eingefügt
 aufgehoben
 geändert
 geändert
 aufgehoben
 eingefügt
 aufgehoben
+geändert
+geändert
+aufgehoben
 eingefügt
 aufgehoben
 eingefügt
@@ -6696,6 +6673,8 @@ aufgehoben
 eingefügt
 aufgehoben
 eingefügt
+aufgehoben
+eingefügt
 geändert
 aufgehoben
 eingefügt
@@ -6713,10 +6692,6 @@ geändert
 geändert
 geändert
 eingefügt
-geändert
-aufgehoben
-eingefügt
-geändert
 geändert
 aufgehoben
 eingefügt
@@ -6726,11 +6701,15 @@ aufgehoben
 eingefügt
 geändert
 geändert
+aufgehoben
+eingefügt
 geändert
 geändert
 geändert
 
 Beschluss
+22.09.1989
+10.02.2004
 11.02.2009
 22.03.2018
 22.09.1989
@@ -6781,12 +6760,12 @@ Beschluss
 19.09.1995
 21.08.2020
 22.09.1989
-04.05.1995
-14.11.2002
 
-74
+73
 
 Inkrafttreten
+01.02.1990
+01.07.2004
 01.07.2009
 01.01.2021
 01.02.1990
@@ -6837,10 +6816,10 @@ Inkrafttreten
 01.01.1997
 01.01.2021
 01.02.1990
-01.11.1995
-01.01.2003
 
 Quelle (ASF seit 2002)
+BL/AGS 1989 f 327 / d 330
+2004_019
 2009_018
 2018_021
 BL/AGS 1989 f 327 / d 330
@@ -6891,13 +6870,13 @@ BL/AGS 1995 f 173 / d 177
 BL/AGS 1995 f 412 / d 415
 2020_098
 BL/AGS 1989 f 327 / d 330
-BL/AGS 1995 f 173 / d 177
-2002_120
 
 140.1
 
 Gemeinden – G
 Berührtes Element
+Art. 108
+Art. 108
 Art. 108 Abs. 1
 Art. 109
 Art. 109
@@ -6948,43 +6927,11 @@ Art. 123a
 Art. 123a
 Art. 123a
 Art. 123a
-Art. 123a Abs. 1, a)
-Art. 123a Abs. 1, b)
 
 Änderungstyp
 geändert
 geändert
 geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 eingefügt
@@ -6994,6 +6941,38 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 aufgehoben
 eingefügt
 aufgehoben
@@ -7002,10 +6981,10 @@ geändert
 geändert
 geändert
 geändert
-geändert
-aufgehoben
 
 Beschluss
+04.05.1995
+14.11.2002
 22.03.2018
 04.05.1995
 16.03.2006
@@ -7056,12 +7035,12 @@ Beschluss
 11.12.2002
 16.03.2006
 07.10.2014
-22.03.2018
-22.03.2018
 
-75
+74
 
 Inkrafttreten
+01.11.1995
+01.01.2003
 01.01.2021
 01.11.1995
 01.10.2006
@@ -7112,10 +7091,10 @@ Inkrafttreten
 01.01.2003
 01.10.2006
 01.07.2015
-01.01.2021
-01.01.2021
 
 Quelle (ASF seit 2002)
+BL/AGS 1995 f 173 / d 177
+2002_120
 2018_021
 BL/AGS 1995 f 173 / d 177
 2006_021
@@ -7166,13 +7145,13 @@ BL/AGS 2001 f 138 / d 141
 2002_149
 2006_021
 2014_077
-2018_021
-2018_021
 
 140.1
 
 Gemeinden – G
 Berührtes Element
+Art. 123a Abs. 1, a)
+Art. 123a Abs. 1, b)
 Art. 123a Abs. 2
 Art. 123b
 Art. 123c
@@ -7223,11 +7202,11 @@ Art. 136a
 Art. 136a Abs. 2ter
 Art. 136b
 Art. 136b
-Art. 136c
-Art. 137
 
 Änderungstyp
 geändert
+aufgehoben
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -7275,12 +7254,12 @@ geändert
 eingefügt
 geändert
 eingefügt
-eingefügt
-geändert
 eingefügt
 geändert
 
 Beschluss
+22.03.2018
+22.03.2018
 22.03.2018
 16.03.2006
 16.03.2006
@@ -7331,12 +7310,12 @@ Beschluss
 25.06.2020
 11.02.2009
 20.11.2014
-20.11.2014
-11.02.2009
 
-76
+75
 
 Inkrafttreten
+01.01.2021
+01.01.2021
 01.01.2021
 01.10.2006
 01.10.2006
@@ -7387,10 +7366,10 @@ Inkrafttreten
 01.07.2020
 01.07.2009
 01.01.2015
-01.01.2015
-01.07.2009
 
 Quelle (ASF seit 2002)
+2018_021
+2018_021
 2018_021 + 2020_153
 2006_021
 2006_021
@@ -7441,13 +7420,13 @@ BL/AGS 1999 f 326 / d 331
 2020_086
 2009_018
 2014_087
-2014_087
-2009_018
 
 140.1
 
 Gemeinden – G
 Berührtes Element
+Art. 136c
+Art. 137
 Art. 137
 Art. 138
 Art. 138
@@ -7498,10 +7477,10 @@ Art. 152
 Art. 152
 Art. 152
 Art. 153
-Art. 153
-Art. 153
 
 Änderungstyp
+eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -7551,11 +7530,11 @@ eingefügt
 geändert
 geändert
 aufgehoben
-geändert
-geändert
 geändert
 
 Beschluss
+20.11.2014
+11.02.2009
 07.10.2014
 07.11.2003
 17.03.2015
@@ -7606,12 +7585,12 @@ Beschluss
 17.09.1998
 16.03.2006
 25.09.1991
-04.05.1995
-06.10.2011
 
-77
+76
 
 Inkrafttreten
+01.01.2015
+01.07.2009
 01.07.2015
 01.02.2004
 01.01.2016
@@ -7662,10 +7641,10 @@ Inkrafttreten
 01.01.1999
 01.10.2006
 01.01.1992
-01.11.1995
-01.07.2012
 
 Quelle (ASF seit 2002)
+2014_087
+2009_018
 2014_077
 2003_161
 2015_029
@@ -7716,13 +7695,13 @@ BL/AGS 1991 f 448 / d 455
 BL/AGS 1998 f 462 / d 469
 2006_021
 BL/AGS 1991 f 448 / d 455
-BL/AGS 1995 f 173 / d 177
-2011_102
 
 140.1
 
 Gemeinden – G
 Berührtes Element
+Art. 153
+Art. 153
 Art. 153a
 Art. 154
 Art. 154
@@ -7746,6 +7725,8 @@ Art. 168
 Art. 168
 
 Änderungstyp
+geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -7769,6 +7750,8 @@ aufgehoben
 geändert
 
 Beschluss
+04.05.1995
+06.10.2011
 16.03.2006
 22.09.1989
 07.10.2014
@@ -7791,9 +7774,11 @@ Beschluss
 26.09.1990
 25.11.1994
 
-78
+77
 
 Inkrafttreten
+01.11.1995
+01.07.2012
 01.10.2006
 01.02.1990
 01.07.2015
@@ -7817,6 +7802,8 @@ Inkrafttreten
 01.07.1995
 
 Quelle (ASF seit 2002)
+BL/AGS 1995 f 173 / d 177
+2011_102
 2006_021
 BL/AGS 1989 f 327 / d 330
 2014_077
