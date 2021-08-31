@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.100"
 title: "Loi sur l'organisation du Conseil d'Etat et de l'administration cantonale"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/58557/fr"
+version: "2021-09-01"
+source: "https://www.lexfind.ch/tolv/208663/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11072"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ sur l'organisation du Conseil d'Etat et de l'administration
 cantonale (LCE)
 
 Etat au
-er
-1 janvier 2018
+1er septembre 2021
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat et de la commission législative,
@@ -36,8 +35,8 @@ Article premier1) 1Le Conseil d'Etat exerce le pouvoir gouvernemental et
 exécutif dans le canton.
 2
 
-Il est autorité de décision ou de recours en matière de juridiction
-administrative dans les cas prévus par la loi.
+Il est autorité de décision ou de recours en matière de juridiction administrative
+dans les cas prévus par la loi.
 Composition
 
 Art. 22) Le Conseil d'Etat est formé de cinq membres élus par le peuple, pour
@@ -71,18 +70,10 @@ au Grand Conseil un programme politique, dans lequel il annonce ce qu'il se
 propose de faire au cours de cette législature.
 
 RLN IX 271
-1)
-er
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
-2)
-er
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
-3)
-er
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
-4)
-er
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
+1) Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 er janvier 2002
+2) Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 er janvier 2002
+3) Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 er janvier 2002
+4) Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 er janvier 2002
 
 1
 
@@ -105,8 +96,8 @@ Il peut également désigner des commissions pour collaborer à la surveillance
 des établissements appartenant à l'Etat ou dépendant de lui.
 3
 
-Il désigne les représentants de l'Etat dans les associations, fondations,
-sociétés et autres institutions auxquelles l'Etat participe. Il peut leur donner des
+Il désigne les représentants de l'Etat dans les associations, fondations, sociétés
+et autres institutions auxquelles l'Etat participe. Il peut leur donner des
 instructions.
 4
 
@@ -126,8 +117,8 @@ b) au Grand Conseil et à ses commissions;
 c) aux membres du Grand Conseil personnellement.
 3
 
-Il avise le bureau du Grand Conseil des consultations fédérales dont il est
-saisi.
+Il avise le bureau du Grand Conseil des consultations fédérales dont il est saisi.
+
 Direction de
 l'administration
 cantonale
@@ -158,12 +149,13 @@ Art. 89) 1Le Conseil d'Etat prépare, en règle générale, les projets de lois 
 décrets.
 2
 
-Il veille à ce que tout projet soit apprécié quant à ses conséquences
-financières et juridiques.
+Il veille à ce que tout projet soit apprécié quant à ses conséquences financières
+et juridiques.
 3
 
 Dans le cadre de la Constitution et des lois, il édicte des ordonnances
 d'exécution sous forme de règlements ou d'arrêtés.
+Traités
 
 5)
 6)
@@ -174,18 +166,12 @@ d'exécution sous forme de règlements ou d'arrêtés.
 2
 
 RSN 601
-er
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
-er
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
-er
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
-er
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 er janvier 2002
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 er janvier 2002
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
 
 152.100
-Traités
-
 Art. 910) 1Le Conseil d'Etat négocie, conclut et ratifie les traités internationaux
 et les traités intercantonaux. Il les soumet à l'approbation du Grand Conseil, à
 moins qu'une loi ou un traité approuvé par le Grand Conseil n'en dispose
@@ -215,12 +201,12 @@ Il décide des dépenses, ainsi que des acquisitions et des aliénations du
 domaine public, dans les limites fixées par la loi sur les finances.
 3
 
-Il demande au Grand Conseil des crédits d'engagement pour les dépenses
-qu'il n'est pas compétent pour engager lui-même.
+Il demande au Grand Conseil des crédits d'engagement pour les dépenses qu'il
+n'est pas compétent pour engager lui-même.
 Exécution
 
-Art. 1112) 1Le Conseil d'Etat veille à la bonne application du droit cantonal,
-ainsi qu'à celle du droit fédéral dans la mesure où elle incombe au canton.
+Art. 1112) 1Le Conseil d'Etat veille à la bonne application du droit cantonal, ainsi
+qu'à celle du droit fédéral dans la mesure où elle incombe au canton.
 2
 
 Il désigne les autorités compétentes.
@@ -249,24 +235,13 @@ g) exerce les autres compétences que lui attribuent les lois.
 
 10)
 
-er
-
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002 et L du 30
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 er janvier 2002 et L du 30
 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013
-11)
-er
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
-12)
-er
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
-13)
-er
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
-14)
-er
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002 et L du 27
-er
-mars 2017 (RSN 131.0; FO 2017 N° 14) avec effet au 1 janvier 2018
+11) Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
+12) Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 er janvier 2002
+13) Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 er janvier 2002
+14) Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002 et L du 27 mars
+2017 (RSN 131.0; FO 2017 N° 14) avec effet au 1er janvier 2018
 
 3
 
@@ -276,9 +251,9 @@ exceptionnels en
 cas de situations
 extraordinaires
 
-Art. 1415) 1En cas de catastrophes ou d'autres situations extraordinaires et si
-le Grand Conseil ne peut exercer ses compétences, le Conseil d'Etat prend
-toutes les mesures nécessaires pour protéger la population.
+Art. 1415) 1En cas de catastrophes ou d'autres situations extraordinaires et si le
+Grand Conseil ne peut exercer ses compétences, le Conseil d'Etat prend toutes
+les mesures nécessaires pour protéger la population.
 2
 
 Ces mesures font l'objet d'un rapport au Grand Conseil.
@@ -295,8 +270,8 @@ Règles d'organisation
 Entrée en fonction
 et rang
 
-Art. 1617) 1Les membres du Conseil d'Etat ne peuvent entrer en fonction
-avant d'avoir été assermentés.
+Art. 1617) 1Les membres du Conseil d'Etat ne peuvent entrer en fonction avant
+d'avoir été assermentés.
 2
 
 Ils prennent rang d'après la date de leur élection.
@@ -313,13 +288,13 @@ en fonction de leur successeur.
 
 Secret de fonction
 
-Art. 1819) 1Les membres du Conseil d'Etat sont tenus de garder secrets les
-faits qui doivent le rester en raison de leur nature et dont ils ont eu
-connaissance dans l'exercice de leurs fonctions.
+Art. 1819) 1Les membres du Conseil d'Etat sont tenus de garder secrets les faits
+qui doivent le rester en raison de leur nature et dont ils ont eu connaissance
+dans l'exercice de leurs fonctions.
 2
 
-Le Conseil d'Etat peut lever le secret de fonction d'office ou à la demande
-d'un tiers.
+Le Conseil d'Etat peut lever le secret de fonction d'office ou à la demande d'un
+tiers.
 Délégation de
 compétence
 
@@ -342,29 +317,14 @@ membres au moins sont présents.
 
 15)
 
-er
-
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
-er
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
-17)
-er
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
-18)
-er
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
-19)
-er
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
-20)
-er
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
-21)
-er
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
-22)
-er
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 er janvier 2002
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 er janvier 2002
+17) Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 er janvier 2002
+18) Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 er janvier 2002
+19) Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 er janvier 2002
+20) Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 er janvier 2002
+21) Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 er janvier 2002
+22) Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 er janvier 2002
 16)
 
 4
@@ -377,8 +337,8 @@ présidente ou le président et la chancelière ou le chancelier d'Etat.
 
 Récusation
 
-Art. 2324) La récusation des membres du Conseil d'Etat est réglée par la loi
-sur la procédure et la juridiction administratives (LPJA), du 27 juin 197925).
+Art. 2324) La récusation des membres du Conseil d'Etat est réglée par la loi sur
+la procédure et la juridiction administratives (LPJA), du 27 juin 197925).
 
 Présidence
 
@@ -391,8 +351,8 @@ Art. 2527) Les séances du Conseil d'Etat ne sont pas publiques.
 
 Opinions
 
-Art. 2628) Les opinions individuelles sur les affaires soumises au Conseil
-d'Etat ne doivent pas être divulguées.
+Art. 2628) Les opinions individuelles sur les affaires soumises au Conseil d'Etat
+ne doivent pas être divulguées.
 
 Procès-verbaux
 
@@ -411,9 +371,9 @@ CHAPITRE PREMIER
 Dispositions générales
 Principes régissant Art. 31 1Les départements, la chancellerie d'Etat et les unités administratives
 l'organisation et
-qui leur sont subordonnées doivent être organisés et dirigés conformément
+qui leur sont subordonnées doivent être organisés et dirigés conformément aux
 l'activité
-aux principes de la légalité, de l'efficacité, de l'économie et du service public.
+principes de la légalité, de l'efficacité, de l'économie et du service public.
 administratives
 2
 
@@ -432,51 +392,31 @@ celui-ci a outrepassé ses compétences.
 
 Le chef du département tranche les conflits de compétence qui surgissent à
 l'intérieur de son département; le chancelier d'Etat ceux de la chancellerie.
-
+Règle hiérarchique
 23)
 
-er
-
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
-er
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
-25)
-RSN 152.130
-26)
-er
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
-27)
-er
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
-28)
-er
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
-29)
-er
-Introduit par L du 22 février 2011 (RSN 442.20; FO 2011 N° 10) avec effet au 1 janvier
-2012
-30)
-er
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
-31)
-er
-Abrogés par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 er janvier 2002
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 er janvier 2002
+25) RSN 152.130
+26) Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 er janvier 2002
+27) Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 er janvier 2002
+28) Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 er janvier 2002
+29) Introduit par L du 22 février 2011 (RSN 442.20; FO 2011 N° 10) avec effet au 1 er janvier 2012
+30) Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 er janvier 2002
+31) Abrogés par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 er janvier 2002
 24)
 
 5
 
 152.100
-Règle hiérarchique Art. 33
-
-Un chef de département ne peut confier directement l'exécution d'une
+Art. 33 Un chef de département ne peut confier directement l'exécution d'une
 tâche à un service ou office dépendant d'un autre département; il doit passer
 par le chef du département dont celui-ci relève.
-
 Signature
 
 Art. 34 1Les actes émanant des départements sont signés par les chefs de
-départements ou leur suppléant, ceux de la chancellerie par le chancelier ou
-son suppléant.
+départements ou leur suppléant, ceux de la chancellerie par le chancelier ou son
+suppléant.
 2
 
 Le Conseil d'Etat règle les modalités de l'exercice du droit de signature ou de
@@ -522,8 +462,7 @@ Il exerce notamment les tâches suivantes:
 
 a) il assiste le Conseil d'Etat dans la planification et la coordination de l'activité
 gouvernementale;
-b) il prépare le rapport annuel du Conseil d'Etat au Grand Conseil sur sa
-gestion;
+b) il prépare le rapport annuel du Conseil d'Etat au Grand Conseil sur sa gestion;
 c) il rédige le protocole des séances du Conseil d'Etat et tient un recueil
 contenant les textes des décisions prises par le Conseil d'Etat;
 d) il informe les départements intéressés des décisions prises par le Conseil
@@ -537,17 +476,14 @@ Abrogé.
 Suppléance du
 chancelier d'Etat
 
-Art. 38 En cas d'empêchement du chancelier d'Etat, le Conseil d'Etat prend
-les mesures utiles à sa suppléance.
+Art. 38 En cas d'empêchement du chancelier d'Etat, le Conseil d'Etat prend les
+mesures utiles à sa suppléance.
 
 32)
 
-er
-
-Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
 RSN 152.130
-34)
-Teneur selon L du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013
+34) Teneur selon L du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013
 33)
 
 6
@@ -579,27 +515,21 @@ Les départements et la chancellerie se subdivisent en services ou offices.
 
 3
 
-Les services et
-administratives.
+Les services et offices peuvent se subdiviser en d'autres unités administratives.
+
+Changement de
+dénomination
+
+Art. 40a36) En cas de changement de dénomination des départements ou des
+unités administratives, le service juridique est chargé d’adapter, sans procédure
+formelle, les textes figurant au Recueil systématique de la législation
+neuchâteloise (RSN).
+
 Répartition des
 départements
 
-offices
-
-peuvent
-
-se
-
-subdiviser
-
-en
-
-d'autres
-
-unités
-
-Art. 4136) 1Le Conseil d'Etat attribue à chacun de ses membres la direction
-d'un département.
+Art. 4137) 1Le Conseil d'Etat attribue à chacun de ses membres la direction d'un
+département.
 2
 
 Il désigne parmi ses membres un suppléant à chaque chef de département.
@@ -622,14 +552,13 @@ Désignation de
 commissions et
 d'experts
 
-Art. 43 1Dans les limites fixées par le Conseil d'Etat, les chefs de
-départements peuvent instituer des commissions ou faire appel à des experts
-pour l'étude de problèmes importants ou difficiles ou pour l'élaboration de
-projets.
+Art. 43 1Dans les limites fixées par le Conseil d'Etat, les chefs de départements
+peuvent instituer des commissions ou faire appel à des experts pour l'étude de
+problèmes importants ou difficiles ou pour l'élaboration de projets.
 2
 
-Le montant des honoraires ou des indemnités des experts ou des membres
-des commissions est fixé selon les règles établies par le Conseil d'Etat.
+Le montant des honoraires ou des indemnités des experts ou des membres des
+commissions est fixé selon les règles établies par le Conseil d'Etat.
 Affaire relevant de
 plusieurs
 départements
@@ -641,32 +570,26 @@ Tâches du chef du
 département
 
 Art. 45 Le chef du département a en particulier les tâches suivantes:
-a) il détermine périodiquement les objectifs à atteindre et les tâches à
-accomplir;
+a) il détermine périodiquement les objectifs à atteindre et les tâches à accomplir;
 b) il planifie les activités du département;
 c) il prépare le budget du département;
-d) il informe le Conseil d'Etat de l'accomplissement des principales tâches du
-département;
-e) il contrôle et coordonne les activités des services et offices qui lui sont
-subordonnés et veille à ce qu'ils collaborent entre eux;
+
 35)
 
-o
-
-o
-
-Teneur selon L du 6 octobre 1993 (FO 1993 N 80) et L du 25 janvier 2005 (FO 2005 N 10)
-er
-avec effet au 31 mai 2005 et L du 25 juin 2013 (FO 2013 N° 27) avec effet au 1 août 2013
-36)
-o
-Teneur selon L du 2 février 1993 (FO 1993 N 12)
+Teneur selon L du 6 octobre 1993 (FO 1993 N o 80) et L du 25 janvier 2005 (FO 2005 No 10)
+avec effet au 31 mai 2005 et L du 25 juin 2013 (FO 2013 N° 27) avec effet au 1er août 2013
+36) Introduit par L du 29 juin 2021 (FO 2021 N° 27) avec effet au 1 er septembre 2021
+37) Teneur selon L du 2 février 1993 (FO 1993 N o 12)
 
 7
 
 152.100
-f) il revoit périodiquement l'organisation de son département en vue de
-l'adapter aux besoins et aux méthodes nouveaux;
+d) il informe le Conseil d'Etat de l'accomplissement des principales tâches du
+département;
+e) il contrôle et coordonne les activités des services et offices qui lui sont
+subordonnés et veille à ce qu'ils collaborent entre eux;
+f) il revoit périodiquement l'organisation de son département en vue de l'adapter
+aux besoins et aux méthodes nouveaux;
 g) il règle le droit à la signature à l'intérieur du département;
 h) il prépare, pour le Conseil d'Etat, les projets de lois ou de décrets et les
 rapports y relatifs dans les matières qui relèvent du département;
@@ -677,10 +600,10 @@ TITRE III
 Responsabilité
 Principe
 
-Art. 4637) Les membres du Conseil d'Etat sont, selon les cas, collectivement
-ou individuellement responsables de leur administration à l'égard de l'Etat, à
+Art. 4638) Les membres du Conseil d'Etat sont, selon les cas, collectivement ou
+individuellement responsables de leur administration à l'égard de l'Etat, à
 l'exclusion des tiers, au sens de la loi sur la responsabilité des collectivités
-publiques et de leurs agents, du 26 juin 198938).
+publiques et de leurs agents, du 26 juin 198939).
 
 Responsabilité
 collective
@@ -693,9 +616,9 @@ Responsabilité
 individuelle
 
 Art. 48 La responsabilité individuelle des membres du Conseil d'Etat
-s'applique aux actes des départements dont ils sont chargés, lorsque ces
-actes sont accomplis par les chefs de départements eux-mêmes ou sur des
-ordres donnés par eux.
+s'applique aux actes des départements dont ils sont chargés, lorsque ces actes
+sont accomplis par les chefs de départements eux-mêmes ou sur des ordres
+donnés par eux.
 
 Action en
 responsabilité
@@ -724,14 +647,12 @@ présents.
 L'autorisation du Grand Conseil est transmise pour exécution à l'autorité
 chargée de mener l'enquête pénale.
 
-37)
 38)
+39)
 
 8
 
-er
-
-Teneur selon L du 26 juin 1989 (RLN XV 232) avec effet au 1 janvier 1991
+Teneur selon L du 26 juin 1989 (RLN XV 232) avec effet au 1er janvier 1991
 RSN 150.10
 
 152.100
@@ -747,10 +668,10 @@ Il n'en est responsable que vis-à-vis de ces autorités.
 TITRE V
 Dispositions finales
 Art. 52 Sont abrogés:
-a) les articles premier à 4 et 6 à 84 de la loi sur l'organisation du Conseil
-d'Etat, du 23 juin 192439);
+a) les articles premier à 4 et 6 à 84 de la loi sur l'organisation du Conseil d'Etat,
+du 23 juin 192440);
 b) toutes autres dispositions contraires.
-Art. 5340)
+Art. 5341)
 Art. 54
 
 1
@@ -763,24 +684,22 @@ Le Conseil d'Etat pourvoit, s'il y a lieu, à sa promulgation et à son exécuti
 
 Loi promulguée par le Conseil d'Etat le 25 mai 1983.
 
-Disposition transitoire à la modification du 2 février 199341)
+Disposition transitoire à la modification du 2 février 199342)
 1
 
-La mention du département compétent dans le texte des lois et des décrets
-de portée générale est supprimée.
+La mention du département compétent dans le texte des lois et des décrets de
+portée générale est supprimée.
 2
 
 Le Conseil d'Etat est chargé de désigner dans chaque cas le département
 compétent.
 
-39)
+40)
 
 RSN 152.100
 Abrogé par L du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013
+42) FO 1993 No 12
 41)
-o
-FO 1993 N 12
-40)
 
 9
 
@@ -793,11 +712,11 @@ TITRE I
 Le Conseil d'Etat
 CHAPITRE 1
 Rôle et composition
+Rôle
+........................................................................................................
+Composition ....................................................................................
 
 Article
-
-Rôle ........................................................................................................
-Composition ............................................................................................
 
 1
 2
@@ -805,23 +724,37 @@ Composition ....................................................................
 CHAPITRE 2
 Compétences et tâches
 Gouvernement
-a) en général ..........................................................................................
-b) programme de législature ...................................................................
+a) en général
+....................................................................................................
+b) programme de législature
+....................................................................................................
 c) institution de commissions; désignation d'experts et de
-représentants ......................................................................................
-d) information ..........................................................................................
-Direction de l'administration cantonale ....................................................
-Législation ...............................................................................................
-Traités .....................................................................................................
-Finances .................................................................................................
-Exécution ................................................................................................
-Surveillance sur les communes ...............................................................
-Autres compétences ...............................................................................
-Pouvoirs exceptionnels en cas de situations extraordinaires ...................
-Force armée ............................................................................................
+représentants
+....................................................................................................
+d) information
+....................................................................................................
+Direction de l'administration cantonale
+........................................................................................................
+Législation
+........................................................................................................
+Traités
+........................................................................................................
+Finances
+........................................................................................................
+Exécution
+........................................................................................................
+Surveillance sur les communes
+........................................................................................................
+Autres compétences
+........................................................................................................
+Pouvoirs exceptionnels en cas de situations extraordinaires
+........................................................................................................
+Force armée
+........................................................................................................
 
 3
 4
+
 5
 6
 7
@@ -836,47 +769,74 @@ Force armée ...................................................................
 
 CHAPITRE 3
 Règles d'organisation
-Entrée en fonction et rang .......................................................................
+Entrée en fonction et rang
+........................................................................................................
+Démission
+........................................................................................................
+Secret de fonction
+........................................................................................................
+
+10
+
 16
-Démission ...............................................................................................
 17
-Secret de fonction ...................................................................................
 18
-Délégation de compétence ......................................................................
+
+152.100
+Délégation de compétence
+........................................................................................................
+Délégations du Conseil d'Etat
+........................................................................................................
+Quorum
+........................................................................................................
+Signatures
+........................................................................................................
+Récusation
+........................................................................................................
+Présidence
+........................................................................................................
+Huis clos
+........................................................................................................
+Opinions
+........................................................................................................
+........................................................................................................
+Procès-verbaux
+........................................................................................................
+........................................................................................................
+Autonomie d'organisation
+........................................................................................................
+
 19
-Délégations du Conseil d'Etat .................................................................
 20
-Quorum ...................................................................................................
 21
-Signatures ...............................................................................................
 22
-Récusation ..............................................................................................
 23
-Présidence ..............................................................................................
 24
-Huis clos .................................................................................................
 25
-Opinions ..................................................................................................
+
 26
-Procès-verbaux ....................................................................................... 26bis
-Autonomie d'organisation ........................................................................
+
+26bis
 27
 
 TITRE II
 Unités administratives
 CHAPITRE 1
 Dispositions générales
-Principes régissant l'organisation et l'activité administratives ..................
-Conflit de compétence .............................................................................
-10
+Principes régissant l'organisation et l'activité administratives
+........................................................................................................
+Conflit de compétence
+........................................................................................................
+Règle
+hiérarchique
+........................................................................................................
+Signature
+........................................................................................................
+Autorité de recours
+........................................................................................................
 
 31
 32
-
-152.100
-Règle hiérarchique ...................................................................................
-Signature .................................................................................................
-Autorité de recours ..................................................................................
 
 33
 34
@@ -884,10 +844,14 @@ Autorité de recours ...........................................................
 
 CHAPITRE 2
 La chancellerie d'Etat
-Nomination du chancelier d'Etat ..............................................................
-Attributions du chancelier d'Etat ..............................................................
-Suppléance du chancelier d'Etat .............................................................
-Organisation et attributions de la chancellerie .........................................
+Nomination du chancelier d'Etat
+........................................................................................................
+Attributions du chancelier d'Etat
+........................................................................................................
+Suppléance du chancelier d'Etat
+........................................................................................................
+Organisation et attributions de la chancellerie
+........................................................................................................
 
 36
 37
@@ -896,14 +860,29 @@ Organisation et attributions de la chancellerie ................................
 
 CHAPITRE 3
 Les départements
-Organisation ............................................................................................
-Répartition des départements .................................................................
-Composition des départements ...............................................................
-Désignation de commissions et d'experts ................................................
-Affaire relevant de plusieurs départements .............................................
-Tâches du chef du département ...............................................................
+Organisation
+........................................................................................................
 
 40
+
+11
+
+152.100
+Changement de dénomination
+........................................................................................................
+Répartition des départements
+........................................................................................................
+Composition des départements
+........................................................................................................
+Désignation de commissions et d'experts
+........................................................................................................
+Affaire relevant de plusieurs départements
+........................................................................................................
+Tâches du chef du
+département
+........................................................................................................
+
+40a
 41
 42
 43
@@ -912,32 +891,43 @@ Tâches du chef du département ................................................
 
 TITRE III
 Responsabilité
-Principe ...................................................................................................
-Responsabilité collective .........................................................................
-Responsabilité individuelle .......................................................................
-Action en responsabilité ..........................................................................
-Poursuite pénale .....................................................................................
+Principe
+........................................................................................................
+Responsabilité collective
+........................................................................................................
+Responsabilité
+individuelle
+........................................................................................................
+Action en responsabilité
+........................................................................................................
+Poursuite pénale
+........................................................................................................
 
 46
 47
 48
+
 49
 50
 
 TITRE IV
 Immunité
-Immunité .................................................................................................
+Immunité
+........................................................................................................
 
 51
 
 TITRE V
 Dispositions finales
-Dispositions abrogées .............................................................................
-Abrogé .....................................................................................................
-Promulgation et exécution .......................................................................
+Dispositions abrogées
+........................................................................................................
+Abrogé
+........................................................................................................
+Promulgation et exécution
+........................................................................................................
+
+12
 
 52
 53
 54
-
-11
