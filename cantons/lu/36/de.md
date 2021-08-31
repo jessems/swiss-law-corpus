@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "36"
 title: "Verordnung über die Organisation, die Führung und die Kontrolle der kantonalen Verwaltung"
 lang: "de"
-version: "2017-09-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/36/versions/3315/show_as_json"
+version: "2021-09-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/36/versions/3814/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10224"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Organisation, die Führung und die Kontrolle der kantona
 
 (Organisationsverordnung, OV)
 
-vom 04.07.2017 (Stand 01.09.2017)
+vom 04.07.2017 (Stand 01.09.2021)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -116,13 +116,42 @@ beschliesst:
 
 <sup>2</sup> Fällt ein Geschäft in den Bereich mehrerer Departemente, sorgt das federführende Departement für den rechtzeitigen Einbezug der übrigen Organisationseinheiten bei der Vorbereitung des Geschäfts. Höchstens zwei Departemente können dem Regierungsrat gemeinsam Antrag stellen.
 
-###### § 13 Informations- und Dokumentationssysteme
+###### § 13 Informations-, Geschäftsverwaltungs- und Dokumentationssysteme \*
 
-<sup>1</sup> Die kantonale Verwaltung führt die zur Nachvollziehbarkeit ihrer Tätigkeit und zur Führung der Geschäftsprozesse notwendigen elektronischen Informations- und Dokumentationssysteme.
+<sup>1</sup> Die Verwaltung führt die zur Nachvollziehbarkeit ihrer Tätigkeit geeigneten elektronischen Informations-, Geschäftsverwaltungs- und Dokumentationssysteme. \*
 
-<sup>2</sup> Die Dienststellen sorgen für die systematische und ordnungsgemässe Aktenführung und Geschäftskontrolle. Insbesondere stellen sie die Erfassung der geschäftsrelevanten Informationen und den sorgfältigen Umgang damit sicher.
+<sup>2</sup> Die Departemente und die Dienststellen sorgen für die systematische und ordnungsgemässe Führung der Geschäfte sowie die Erfassung der geschäftsrelevanten Informationen in den elektronischen Systemen und stellen die laufende Geschäftskontrolle sicher. \*
 
-<sup>3</sup> Im Übrigen gelten die Bestimmungen der Datenschutz-, der Informatik- und der Archivgesetzgebung.
+<sup>3</sup> Sie stellen den sorgfältigen Umgang mit den in den elektronischen Systemen erfassten Informationen sicher und tragen dabei insbesondere der Informations- und Datensicherheit sowie den Anforderungen der Archivierung Rechnung. \*
+
+###### § 13a \* Übertragung von Einsendungen in ein elektronisches Format
+
+<sup>1</sup> Die von der Staatskanzlei bezeichneten Mitarbeiterinnen und Mitarbeiter des Postdienstes sind berechtigt, die bei der Verwaltung auf dem Postweg eintreffenden Einsendungen zu öffnen. Soweit sich die darin enthaltenen Dokumente dafür eignen, werden sie in ein elektronisches Dateiformat übertragen und umgehend in das Geschäftsverwaltungssystem der Verwaltungseinheit übermittelt.
+
+<sup>2</sup> Vom Öffnen ausgenommen sind die als persönlich oder vertraulich bezeichneten Einsendungen sowie Einsendungen mit besonderen Vermerken.
+
+<sup>3</sup> Bei der Übertragung in das elektronische Dateiformat ist nach dem Stand der Technik sicherzustellen, dass das elektronische Dokument mit dem Papierdokument übereinstimmt und dass es nicht verändert werden kann, ohne dass sich dies feststellen lässt. Die bei der Übertragung erfassten Absenderdaten und die elektronischen Dokumente sind von der Staatskanzlei spätestens nach sechs Monaten zu löschen.
+
+<sup>4</sup> Die Staatskanzlei hält die Papierdokumente, die in das elektronische Format übertragen und übermittelt worden sind, während mindestens 20 Arbeitstagen seit dem Posteingang für die Dienststellen zur Verfügung.
+
+<sup>5</sup> Sie regelt das Nähere zur vollständigen Übertragung in das elektronische Format sowie zur vorübergehenden Aufbewahrung und zur Vernichtung der auf dem elektronischen Weg weitergeleiteten Postsendungen durch Weisung.
+
+<sup>6</sup> Die Staatskanzlei kann mit den Dienststellen besondere Vereinbarungen treffen.
+
+###### § 13b \* Physische Aufbewahrung von Geschäftsdokumenten
+
+<sup>1</sup> Die Dienststellen beurteilen bei der Erfassung von Dokumenten in der elektronischen Geschäftsverwaltung, ob diese zusätzlich physisch aufzubewahren sind. Sie haben insbesondere Dokumente physisch aufzubewahren,
+
+- a. bei denen dies rechtlich vorgeschrieben ist,
+- b. die benötigt werden, um einen rechtserheblichen Sachverhalt zu beweisen, insbesondere wegen handschriftlicher Unterschriften,
+- c. deren weitere Verwendung in Verfahren nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^3] erforderlich ist,
+- d. die dem Absender oder der Absenderin der Postsendung zurückzugeben oder einem Dritten auszuhändigen sind, insbesondere Urkunden und ähnliche Nachweise.
+
+###### § 13c \* Datenschutz
+
+<sup>1</sup> Die Bearbeitung von Personendaten und insbesondere die Auskunft über Personendaten richten sich nach dem Kantonalen Datenschutzgesetz vom 2. Juli 1990[^4].
+
+<sup>2</sup> Das berechtigte Organ der juristischen Person und der Personengesellschaft des Handelsrechts kann Auskunft darüber verlangen, ob Angaben über die eigene juristische Person oder Personengesellschaft in der Verwaltung vorhanden sind. § 15 des Kantonalen Datenschutzgesetzes gilt sinngemäss.
 
 ## 5.2 Führung des Departementes
 
@@ -148,7 +177,7 @@ beschliesst:
 
 ###### § 16 Informationspflichten
 
-<sup>1</sup> Die Departementvorsteherinnen und -vorsteher informieren den Regierungsrat rechtzeitig über die Belange gemäss § 28 Absatz 3a und c des Organisationsgesetzes (OG) vom 13. März 1995[^3] und orientieren über den Beginn und den Verlauf von wichtigen Vertragsverhandlungen und von wichtigen Verhandlungen im interkantonalen Bereich.
+<sup>1</sup> Die Departementvorsteherinnen und -vorsteher informieren den Regierungsrat rechtzeitig über die Belange gemäss § 28 Absatz 3a und c des Organisationsgesetzes (OG) vom 13. März 1995[^5] und orientieren über den Beginn und den Verlauf von wichtigen Vertragsverhandlungen und von wichtigen Verhandlungen im interkantonalen Bereich.
 
 <sup>2</sup> Sie ersuchen den Regierungsrat
 
@@ -184,7 +213,7 @@ beschliesst:
 
 <sup>1</sup> Unterliegt eine Dienststelle lediglich der Dienstaufsicht, umfasst diese die Belange des Personal- und des Finanzwesens sowie der Organisation.
 
-<sup>2</sup> Für die Anstalten, die gemäss der Verordnung über die Zuordnung der Anstalten zu den Departementen vom 4. Dezember 2012[^4] den Departementen zugeordnet sind, gilt die Spezialgesetzgebung.
+<sup>2</sup> Für die Anstalten, die gemäss der Verordnung über die Zuordnung der Anstalten zu den Departementen vom 4. Dezember 2012[^6] den Departementen zugeordnet sind, gilt die Spezialgesetzgebung.
 
 <sup>3</sup> Absatz 1 gilt sinngemäss auch für Organisationseinheiten, die der Staatskanzlei administrativ zugeordnet sind.
 
@@ -218,7 +247,7 @@ beschliesst:
 
 ###### § 22
 
-<sup>1</sup> Die Mitarbeiterinnen und Mitarbeiter der Verwaltung können Meldung gemäss § 46a Absatz 1 des Personalgesetzes[^5] erstatten:
+<sup>1</sup> Die Mitarbeiterinnen und Mitarbeiter der Verwaltung können Meldung gemäss § 46a Absatz 1 des Personalgesetzes[^7] erstatten:
 
 - a. ihren Vorgesetzten,
 - b. dem Aufsichtsorgan über das Organ, dem der Mitarbeiter oder die Mitarbeiterin angehört.
@@ -240,15 +269,31 @@ G 2017-086
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 04.07.2017 | 01.09.2017 | Erstfassung | G 2017-086 |
+| § 13 | 23.08.2021 | 01.09.2021 | Titel geändert | G 2021-056 |
+| § 13 Abs. 1 | 23.08.2021 | 01.09.2021 | geändert | G 2021-056 |
+| § 13 Abs. 2 | 23.08.2021 | 01.09.2021 | geändert | G 2021-056 |
+| § 13 Abs. 3 | 23.08.2021 | 01.09.2021 | geändert | G 2021-056 |
+| § 13a | 23.08.2021 | 01.09.2021 | eingefügt | G 2021-056 |
+| § 13b | 23.08.2021 | 01.09.2021 | eingefügt | G 2021-056 |
+| § 13c | 23.08.2021 | 01.09.2021 | eingefügt | G 2021-056 |
 
 # Änderungstabelle - nach Beschlussdatum
 
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 04.07.2017 | 01.09.2017 | Erlass | Erstfassung | G 2017-086 |
+| 23.08.2021 | 01.09.2021 | § 13 | Titel geändert | G 2021-056 |
+| 23.08.2021 | 01.09.2021 | § 13 Abs. 1 | geändert | G 2021-056 |
+| 23.08.2021 | 01.09.2021 | § 13 Abs. 2 | geändert | G 2021-056 |
+| 23.08.2021 | 01.09.2021 | § 13 Abs. 3 | geändert | G 2021-056 |
+| 23.08.2021 | 01.09.2021 | § 13a | eingefügt | G 2021-056 |
+| 23.08.2021 | 01.09.2021 | § 13b | eingefügt | G 2021-056 |
+| 23.08.2021 | 01.09.2021 | § 13c | eingefügt | G 2021-056 |
 
 [^1]: SRL Nr. 20
 [^2]: SRL Nr. 37
-[^3]: SRL Nr. 20
-[^4]: SRL Nr. 37a
-[^5]: SRL Nr. 51
+[^3]: SRL Nr. 40
+[^4]: SRL Nr. 38 in der geänderten Fassung vom 10. Mai 2021 (G 2021-054).
+[^5]: SRL Nr. 20
+[^6]: SRL Nr. 37a
+[^7]: SRL Nr. 51
