@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "432"
 title: "Verordnung zum Gesetz über die Berufsbildung und die Weiterbildung"
 lang: "de"
-version: "2021-08-01"
-source: "https://www.lexfind.ch/tolv/207829/de"
+version: "2021-09-01"
+source: "https://www.lexfind.ch/tolv/208360/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10095"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 432
 Verordnung
 zum Gesetz über die Berufsbildung
 und die Weiterbildung
-vom 6. Juni 2006 (Stand 1. August 2021)
+vom 6. Juni 2006 (Stand 1. September 2021)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 36 Unterabsatz a des Gesetzes über die Berufsbildung und die Weiterbildung vom 12. September 20051,
@@ -31,7 +31,7 @@ Diese Verordnung regelt den Vollzug des Bundesgesetzes über die Berufsbildung v
 2
 
 Die Dienststelle Berufs- und Weiterbildung ist die zuständige Dienststelle gemäss § 38
-des Gesetzes über die Berufsbildung und die Weiterbildung 4. *
+des Gesetzes über die Berufsbildung und die Weiterbildung4. *
 
 § 2
 
@@ -242,14 +242,13 @@ welche den Erfolg der beruflichen Grundbildung gefährden, festzustellen und Mas
 
 2
 
-Werden Ausbildungsmängel festgestellt, für die der Anbieter der Bildung in beruflicher
-Praxis einzustehen hat, werden ihm die Kosten der Zwischenqualifizierung auferlegt.
-Der Entscheid liegt bei der Dienststelle Berufs- und Weiterbildung.
+Werden Ausbildungsmängel festgestellt, für die der Anbieter der Bildung in beruflicher Praxis einzustehen hat, werden ihm die Kosten der Zwischenqualifizierung auferlegt. Der Entscheid liegt bei der Dienststelle Berufs- und Weiterbildung.
 
 § 14
 
 Anordnung von qualitätssichernden Massnahmen
-Die Dienststelle Berufs- und Weiterbildung kann einen Anbieter der Bildung in beruflicher Praxis, dessen Bildungsangebot mangelhaft ist, zum Einsatz qualitätssichernder Instrumente verpflichten oder selber qualitätssichernde Massnahmen treffen. Die entstehenden Kosten können dem Anbieter der Bildung in beruflicher Praxis auferlegt werden.
+Die Dienststelle Berufs- und Weiterbildung kann einen Anbieter der Bildung in beruflicher Praxis, dessen Bildungsangebot mangelhaft ist, zum Einsatz qualitätssichernder
+Instrumente verpflichten oder selber qualitätssichernde Massnahmen treffen. Die entstehenden Kosten können dem Anbieter der Bildung in beruflicher Praxis auferlegt werden.
 1
 
 2
@@ -302,9 +301,8 @@ Berufsbildung und Arbeitsmarkt beteiligten Institutionen arbeiten eng zusammen.
 Ziele, Inhalte, Dauer
 Ziel der Brückenangebote ist es, Lernende mit schulischen oder sozialen Schwächen
 und Lernende, die nach der obligatorischen Schulzeit keinen Ausbildungsplatz gefunden
-haben, auf die Berufsbildung oder eine andere Anschlusslösung vorzubereiten. Gefördert
-werden schulische, methodische, lebenspraktische, persönliche und soziale Schlüsselkompetenzen. Zudem werden die Jugendlichen bei der Berufswahl begleitet und bei der
-Lehrstellensuche oder der Vorbereitung auf eine Prüfung unterstützt.
+haben, auf die Berufsbildung oder eine andere Anschlusslösung vorzubereiten. Gefördert werden schulische, methodische, lebenspraktische, persönliche und soziale Schlüsselkompetenzen. Zudem werden die Jugendlichen bei der Berufswahl begleitet und bei
+der Lehrstellensuche oder der Vorbereitung auf eine Prüfung unterstützt.
 1
 
 2
@@ -409,10 +407,11 @@ und Schüpfheim.
 § 22a *
 
 Leistungs- und Verhaltensbeurteilung
-Die Leistungen der Lernenden werden beurteilt und am Ende jedes Semesters in einem
-Zeugnis festgehalten. Das Zeugnis enthält ausserdem die Beurteilung des Arbeitsverhaltens und des Verhaltens in der Gemeinschaft, die Zahl der Absenzen sowie allfällige Bemerkungen der Klassenlehrperson.
+
 1
 
+Die Leistungen der Lernenden werden beurteilt und am Ende jedes Semesters in einem
+Zeugnis festgehalten. Das Zeugnis enthält ausserdem die Beurteilung des Arbeitsverhaltens und des Verhaltens in der Gemeinschaft, die Zahl der Absenzen sowie allfällige Bemerkungen der Klassenlehrperson.
 2
 
 Leistungsbeurteilungen sind in den folgenden ganzen und in den dazwischenliegenden
@@ -483,7 +482,9 @@ Für die Schulen mit Berufsmaturitätsangebot gilt das Reglement über die Beruf
 § 26a *
 
 Wirtschaftsmittelschulen
-Die Ausbildung an den Wirtschaftsmittelschulen führt zum eidgenössischen Fähigkeitszeugnis Kaufmann / Kauffrau mit integrierter Berufsmaturität. Die Dienststelle Berufsund Weiterbildung kann in Ausnahmefällen den Abschluss ohne Berufsmaturität bewilligen.
+Die Ausbildung an den Wirtschaftsmittelschulen führt zum eidgenössischen Fähigkeitszeugnis Kaufmann / Kauffrau mit integrierter Berufsmaturität. Die Dienststelle
+Berufs- und Weiterbildung kann in Ausnahmefällen den Abschluss ohne Berufsmaturität
+bewilligen.
 1
 
 2
@@ -502,8 +503,8 @@ Nr. 432
 
 Gesundheitsmittelschule
 Die Ausbildung an der Gesundheitsmittelschule führt zum eidgenössischen Fähigkeitszeugnis Fachfrau Gesundheit / Fachmann Gesundheit mit integrierter Berufsmaturität.
-Die Dienststelle Berufs- und Weiterbildung kann in Ausnahmefällen den Abschluss ohne
-Berufsmaturität bewilligen.
+Die Dienststelle Berufs- und Weiterbildung kann in Ausnahmefällen den Abschluss
+ohne Berufsmaturität bewilligen.
 1
 
 2
@@ -678,7 +679,8 @@ Die Schulleitung erlässt dazu Richtlinien.
 Absenzen
 Lernende, die dem Unterricht fernbleiben, ohne vorher Urlaub oder Dispens erhalten
 zu haben, haben ihre Absenz nachträglich schriftlich zu begründen. In der beruflichen
-Grundbildung sind die Anbieter der Bildung in beruflicher Praxis über unbegründete Absenzen umgehend zu informieren. Die Schulleitung erlässt dazu Richtlinien.
+Grundbildung sind die Anbieter der Bildung in beruflicher Praxis über unbegründete
+Absenzen umgehend zu informieren. Die Schulleitung erlässt dazu Richtlinien.
 1
 
 2
@@ -719,7 +721,8 @@ Die Schulleitungen können für die Förderangebote im Rahmen der Schulgeldveror
 § 39
 
 Lernende mit besonderen Begabungen
-Die Schule sorgt dafür, dass Lernende mit besonderen schulischen Fähigkeiten oder besonders hoher Leistungsbereitschaft entsprechend gefördert werden.
+Die Schule sorgt dafür, dass Lernende mit besonderen schulischen Fähigkeiten oder
+besonders hoher Leistungsbereitschaft entsprechend gefördert werden.
 1
 
 8
@@ -923,8 +926,7 @@ Nr. 432
 § 52 *
 
 Kantonales Angebot
-Das Angebot an höheren Fachschulen im Kanton Luzern wird vorwiegend von privaten
-Trägern geführt.
+Das Angebot an höheren Fachschulen im Kanton Luzern wird vorwiegend von privaten Trägern geführt.
 1
 
 2
@@ -946,7 +948,8 @@ Die Dienststelle Berufs- und Weiterbildung sorgt für die Einhaltung der Bundesv
 § 54
 
 Vorbereitungsangebote
-Berufsverbände, weitere Bildungsinstitutionen sowie subsidiär auch kantonale Berufsfachschulen können Vorbereitungsangebote für eidgenössische Berufs- und höhere Fachprüfungen bereitstellen.
+Berufsverbände, weitere Bildungsinstitutionen sowie subsidiär auch kantonale Berufsfachschulen können Vorbereitungsangebote für eidgenössische Berufs- und höhere
+Fachprüfungen bereitstellen.
 1
 
 2
@@ -1240,7 +1243,8 @@ Nr. 432
 
 Sie dürfen ohne ausdrückliche Zustimmung der Ratsuchenden keine Beratungs- und
 Abklärungsergebnisse an Dritte weitergeben. Für die Bearbeitung von Personendaten
-gelten die Bestimmungen des Gesetzes über den Schutz von Personendaten (Datenschutzgesetz) vom 2. Juli 19909.
+gelten die Bestimmungen des Gesetzes über den Schutz von Personendaten (Kantonales
+Datenschutzgesetz) vom 2. Juli 19909. *
 
 § 73
 
@@ -1335,7 +1339,9 @@ oder Dritte mit der Aufsicht über private Anbieterinnen beauftragen. Die privat
 
 2
 
-Die Dienststelle Berufs- und Weiterbildung oder die mit der Aufsicht beauftragten Dritten erstatten dem Bildungs- und Kulturdepartement Bericht und stellen Antrag für zu ergreifende Massnahmen.
+Die Dienststelle Berufs- und Weiterbildung oder die mit der Aufsicht beauftragten
+Dritten erstatten dem Bildungs- und Kulturdepartement Bericht und stellen Antrag für
+zu ergreifende Massnahmen.
 3
 
 Das Bildungs- und Kulturdepartement ordnet nach vorgängiger Anhörung der privaten
@@ -1425,8 +1431,7 @@ Betriebsbeiträge an die höhere Berufsbildung und die Weiterbildung
 Vorbereitungskurse auf eidgenössische Berufsprüfungen und höhere Fachprüfungen,
 die von privaten Trägern bereitgestellt werden, sowie Bildungsgänge an höheren Fachschulen mit privater Trägerschaft können mit Betriebsbeiträgen unterstützt werden. Diese berücksichtigen die interkantonal vereinbarten Ansätze und decken in der Regel
 höchstens 50 Prozent der Kosten eines Bildungsganges. Die Beiträge sind zugunsten der
-Absolventinnen und Absolventen mit stipendienrechtlichem Wohnsitz im Kanton Luzern
-einzusetzen. *
+Absolventinnen und Absolventen mit stipendienrechtlichem Wohnsitz im Kanton Luzern einzusetzen. *
 1
 
 2
@@ -1495,7 +1500,8 @@ Die Projektbeiträge an Dritte decken höchstens 60 Prozent der Kosten.
 
 Übergangsbestimmung
 Für Bildungsangebote, die vom Bund gestützt auf Artikel 73 des Bundesgesetzes über
-die Berufsbildung und die dazugehörigen Vollzugsbestimmungen finanziert werden, gelten bis Ende 2007 die bisherigen kantonalen Finanzierungsregelungen.
+die Berufsbildung und die dazugehörigen Vollzugsbestimmungen finanziert werden,
+gelten bis Ende 2007 die bisherigen kantonalen Finanzierungsregelungen.
 1
 
 9.2 Gebühren und Schulgelder
@@ -1890,6 +1896,7 @@ Element
 Titel 7
 Titel 7.1
 § 71
+§ 72 Abs. 2
 § 73 Abs. 1
 § 73 Abs. 2
 Titel 7.2
@@ -1931,6 +1938,7 @@ Beschlussdatum
 19.06.2009
 19.06.2009
 05.07.2013
+23.08.2021
 04.09.2018
 04.09.2018
 19.06.2009
@@ -1971,6 +1979,7 @@ Inkrafttreten
 01.08.2009
 01.08.2009
 01.01.2014
+01.09.2021
 01.10.2018
 01.10.2018
 01.08.2009
@@ -2013,6 +2022,7 @@ eingefügt
 geändert
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
 geändert
@@ -2051,6 +2061,7 @@ G 2021-036
 G 2009 189
 G 2009 189
 G 2013 305
+G 2021-055
 G 2018-053
 G 2018-053
 G 2009 189
@@ -2423,6 +2434,7 @@ Beschlussdatum
 18.05.2021
 18.05.2021
 18.05.2021
+23.08.2021
 
 Nr. 432
 Inkrafttreten
@@ -2464,6 +2476,7 @@ Inkrafttreten
 01.08.2021
 01.08.2021
 01.08.2021
+01.09.2021
 
 Element
 § 26
@@ -2504,6 +2517,7 @@ Element
 § 68 Abs. 3
 § 69 Abs. 3
 § 87a
+§ 72 Abs. 2
 
 Änderung
 geändert
@@ -2544,6 +2558,7 @@ geändert
 geändert
 geändert
 aufgehoben
+geändert
 
 Fundstelle G
 G 2013 296
@@ -2584,3 +2599,4 @@ G 2020-045
 G 2021-036
 G 2021-036
 G 2021-036
+G 2021-055
