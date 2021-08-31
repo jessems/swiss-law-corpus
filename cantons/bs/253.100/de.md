@@ -3,468 +3,308 @@ jurisdiction: "BS"
 number: "253.100"
 title: "Übertretungsstrafgesetz"
 lang: "de"
-version: "2020-07-01"
-source: "https://www.lexfind.ch/tolv/188874/de"
+version: "2021-09-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/253.100/versions/5887/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3409"
-format: "pdf"
+format: "lexwork"
 ---
 
 253.100
 
-Übertretungsstrafgesetz
+Übertretungsstrafgesetz[^1]
 
-Übertretungsstrafgesetz
 (ÜStG)
 
-1)
+Vom 13. Februar 2019 (Stand 1. September 2021)
 
-Vom 13. Februar 2019 (Stand 1. Juli 2020)
 Der Grosse Rat des Kantons Basel-Stadt,
-gestützt auf Art. 335 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937 2), nach Einsichtnahme in den Ratschlag des Regierungsrates Nr. 17.1336.01 vom 27. März 2018 und den Bericht
-der Justiz-, Sicherheits- und Sportkommission Nr. 17.1336.02 vom 19. Dezember 2018,
+
+gestützt auf Art. 335 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937[^2], nach Einsichtnahme in den Ratschlag des Regierungsrates Nr. 17.1336.01 vom 27. März 2018 und den Bericht der Justiz-, Sicherheits- und Sportkommission Nr. 17.1336.02 vom 19. Dezember 2018,
+
 beschliesst:
 
-1. Allgemeine Bestimmungen
-§ 1
+# 1. Allgemeine Bestimmungen
 
-Geltungsbereich
+###### § 1 Geltungsbereich
 
-Nach diesem Gesetz wird beurteilt, wer eine Handlung oder Unterlassung begeht, die zur Zeit der Tat
-in diesem oder einem anderen kantonalen Gesetz oder einer kantonalen Verordnung mit Busse bedroht
-ist.
-2
-Die allgemeinen Bestimmungen dieses Gesetzes finden auf alle Übertretungen des kantonalen Rechts
-Anwendung, soweit die entsprechenden Erlasse keine abweichenden Vorschriften enthalten.
-1
+<sup>1</sup> Nach diesem Gesetz wird beurteilt, wer eine Handlung oder Unterlassung begeht, die zur Zeit der Tat in diesem oder einem anderen kantonalen Gesetz oder einer kantonalen Verordnung mit Busse bedroht ist.
 
-§ 2
+<sup>2</sup> Die allgemeinen Bestimmungen dieses Gesetzes finden auf alle Übertretungen des kantonalen Rechts Anwendung, soweit die entsprechenden Erlasse keine abweichenden Vorschriften enthalten.
 
-Anwendbares Recht
+###### § 2 Anwendbares Recht
 
-Die allgemeinen Bestimmungen des Schweizerischen Strafgesetzbuches und das Bundesgesetz über
-das Jugendstrafrecht (Jugendstrafgesetz, JStG) vom 20. Juni 2003 finden auf alle Übertretungen des
-kantonalen Rechts entsprechende Anwendung, soweit dieses Gesetz oder andere kantonale Erlasse
-nichts anderes bestimmen.
-2
-Die Bestimmungen der Schweizerischen Strafprozessordnung (Strafprozessordnung, StPO) vom
-5. Oktober 2007, der Schweizerischen Jugendstrafprozessordnung (Jugendstrafprozessordnung, JStPO) vom 20. März 2009 sowie der entsprechenden kantonalen Einführungsgesetze gelten für die Ver folgung und Beurteilung aller Übertretungen des kantonalen Rechts, soweit dieses Gesetz oder andere
-kantonale Erlasse nichts anderes bestimmen.
-1
+<sup>1</sup> Die allgemeinen Bestimmungen des Schweizerischen Strafgesetzbuches und das Bundesgesetz über das Jugendstrafrecht (Jugendstrafgesetz, JStG) vom 20. Juni 2003 finden auf alle Übertretungen des kantonalen Rechts entsprechende Anwendung, soweit dieses Gesetz oder andere kantonale Erlasse nichts anderes bestimmen.
 
-2. Übertretungstatbestände
-§ 3
+<sup>2</sup> Die Bestimmungen der Schweizerischen Strafprozessordnung (Strafprozessordnung, StPO) vom 5. Oktober 2007, der Schweizerischen Jugendstrafprozessordnung (Jugendstrafprozessordnung, JStPO) vom 20. März 2009 sowie der entsprechenden kantonalen Einführungsgesetze gelten für die Verfolgung und Beurteilung aller Übertretungen des kantonalen Rechts, soweit dieses Gesetz oder andere kantonale Erlasse nichts anderes bestimmen.
 
-Ungebührliches Verhalten
+# 2. Übertretungstatbestände
 
-Mit Busse wird bestraft, wer durch ihr oder sein Verhalten andere Personen ernsthaft gefährdet oder
-trotz behördlicher Mahnung in unzumutbarer Weise belästigt oder die öffentliche Sicherheit, Ruhe und
-Ordnung ernsthaft stört, ohne dass eine andere strafbare Handlung vorliegt.
-1
+###### § 3 Ungebührliches Verhalten
 
-§ 4
+<sup>1</sup> Mit Busse wird bestraft, wer durch ihr oder sein Verhalten andere Personen ernsthaft gefährdet oder trotz behördlicher Mahnung in unzumutbarer Weise belästigt oder die öffentliche Sicherheit, Ruhe und Ordnung ernsthaft stört, ohne dass eine andere strafbare Handlung vorliegt.
 
-Diensterschwerung
+###### § 4 Diensterschwerung
 
-Mit Busse wird bestraft, wer Angehörigen der Kantonspolizei oder anderer Organe mit polizeilichen
-Kompetenzen die Ausübung ihres Dienstes erschwert oder ihren Anordnungen oder Aufforderungen
-nicht nachkommt, die sie innerhalb ihrer Befugnisse erlassen, namentlich die Angabe ihrer oder seiner
-Personalien verweigert oder unrichtige Angaben macht.
-1
+<sup>1</sup> Mit Busse wird bestraft, wer Angehörigen der Kantonspolizei oder anderer Organe mit polizeilichen Kompetenzen die Ausübung ihres Dienstes erschwert oder ihren Anordnungen oder Aufforderungen nicht nachkommt, die sie innerhalb ihrer Befugnisse erlassen, namentlich die Angabe ihrer oder seiner Personalien verweigert oder unrichtige Angaben macht.
 
-1)
-2)
+###### § 5 Ruhestörung und Lärm
 
-Angenommen in der Volksabstimmung vom 24. 11. 2019 mit 21'193 Ja-Stimmen gegen 16'581 Nein-Stimmen.
-SR 311.0
+<sup>1</sup> Mit Busse wird bestraft, wer trotz behördlicher Mahnung vorsätzlich oder fahrlässig:
 
-1
+- a) an Ruhetagen oder während der Nachtruhe Lärm verursacht. Die Nachtruhe dauert von 23.00 bis 07.00 Uhr;
+- b) an Ruhetagen oder von 22.00 bis 07.00 Uhr ohne Bewilligung im öffentlichen Raum Lautsprecheranlagen oder in elektronischen Geräten verbaute Lautsprecher benutzt;
+- c) an Werktagen in der Zeit von 19.00 Uhr bis zum Beginn der Nachtruhe und von 12.00 bis 13.00 Uhr Haus- und Gartenarbeiten oder landwirtschaftliche Arbeiten verrichtet, die übermässigen Lärm verursachen;
+- d) Lärm verursacht, der über das üblicherweise zu tolerierende Mass am fraglichen Ort oder zur fraglichen Zeit hinausgeht.
 
-Übertretungsstrafgesetz
+###### § 6 Immissionen
 
-§ 5
-1
+<sup>1</sup> Mit Busse wird bestraft, wer vorsätzlich oder fahrlässig durch vermeidbare Einwirkungen, namentlich Erschütterungen, Staub, Russ, Geruch, Abgase oder Licht, trotz behördlicher Mahnung andere Personen ernsthaft gefährdet oder in unzumutbarer Weise belästigt.
 
-253.100
+###### § 7 Missachtung von Benützungsvorschriften und Verboten
 
-Ruhestörung und Lärm
+<sup>1</sup> Mit Busse wird bestraft, wer:
 
-Mit Busse wird bestraft, wer trotz behördlicher Mahnung vorsätzlich oder fahrlässig:
-a)
-an Ruhetagen oder während der Nachtruhe Lärm verursacht. Die Nachtruhe dauert von 23.00
-bis 07.00 Uhr;
-b) an Ruhetagen oder von 22.00 bis 07.00 Uhr ohne Bewilligung im öffentlichen Raum Lautsprecheranlagen oder in elektronischen Geräten verbaute Lautsprecher benutzt;
-c)
-an Werktagen in der Zeit von 19.00 Uhr bis zum Beginn der Nachtruhe und von 12.00 bis
-13.00 Uhr Haus- und Gartenarbeiten oder landwirtschaftliche Arbeiten verrichtet, die übermässigen Lärm verursachen;
-d) Lärm verursacht, der über das üblicherweise zu tolerierende Mass am fraglichen Ort oder zur
-fraglichen Zeit hinausgeht.
+- a) den behördlichen Vorschriften über das Betreten oder Benützen von allgemein zugänglichen Orten, namentlich Hausordnungen öffentlicher Parkhäuser sowie Haus- und Benützungsordnungen öffentlicher Sport- und Bewegungsanlagen, zuwiderhandelt;
+- b) unbefugt Landungsstege der Schiffe, der Fähren, der Feuerlösch- und Polizeiboote sowie Fischergalgen betritt;
+- c) in öffentlichen Gewässern im Bereich von signalisiertem oder markiertem Badeverbot badet;
+- d) in öffentlichen Gewässern nicht eingelöste Schlauchboote oder Strandboote benutzt oder an Schiffe heranschwimmt;
+- e) von den Brücken in öffentliche Gewässer springt.
 
-§ 6
+###### § 8 Verrichten der Notdurft
 
-Immissionen
+<sup>1</sup> Mit Busse wird bestraft, wer in bewohntem, öffentlichem oder in bewohntem, allgemein zugänglichem Gebiet die Notdurft ausserhalb sanitärer Einrichtungen verrichtet.
 
-Mit Busse wird bestraft, wer vorsätzlich oder fahrlässig durch vermeidbare Einwirkungen, namentlich Erschütterungen, Staub, Russ, Geruch, Abgase oder Licht, trotz behördlicher Mahnung andere
-Personen ernsthaft gefährdet oder in unzumutbarer Weise belästigt.
-1
+###### § 9 Betteln
 
-§ 7
-1
+<sup>1</sup> Mit Busse wird bestraft, wer: \*
 
-Missachtung von Benützungsvorschriften und Verboten
+- a) \* in organisierter Art und Weise bettelt;
+- b) \* andere Personen zum Betteln schickt;
+- c) \* beim Betteln täuschende oder unlautere Methoden anwendet.
 
-Mit Busse wird bestraft, wer:
-a)
-den behördlichen Vorschriften über das Betreten oder Benützen von allgemein zugänglichen
-Orten, namentlich Hausordnungen öffentlicher Parkhäuser sowie Haus- und Benützungsordnungen öffentlicher Sport- und Bewegungsanlagen, zuwiderhandelt;
-b) unbefugt Landungsstege der Schiffe, der Fähren, der Feuerlösch- und Polizeiboote sowie Fischergalgen betritt;
-c)
-in öffentlichen Gewässern im Bereich von signalisiertem oder markiertem Badeverbot badet;
-d) in öffentlichen Gewässern nicht eingelöste Schlauchboote oder Strandboote benutzt oder an
-Schiffe heranschwimmt;
-e)
-von den Brücken in öffentliche Gewässer springt.
+<sup>2</sup> Mit Busse wird bestraft, wer im öffentlichen Raum oder an allgemein zugänglichen Orten bettelt und dabei die öffentliche Sicherheit, Ruhe und Ordnung stört, namentlich wer: \*
 
-§ 8
+- a) \* in aufdringlicher oder aggressiver Art und Weise bettelt;
+- b) \* innerhalb von fünf Metern um Ein- und Ausgänge von Bahnhöfen sowie innerhalb von fünf Metern um Haltestellen des öffentlichen Verkehrs und Schiffsanlegestellen bettelt;
+- c) \* innerhalb von fünf Metern um Geld-, Zahlungs- und Fahrkartenautomaten oder Parkuhren bettelt;
+- d) \* innerhalb von fünf Metern um Ein- und Ausgänge von Ladengeschäften, Banken, Poststellen, Museen, Theatern, Kinos, Wohn- und Bürogebäuden oder öffentlichen Gebäuden und Einrichtungen bettelt;
+- e) \* innerhalb von fünf Metern um Ein- und Ausgänge von Hotels, Restaurants sowie auf oder innerhalb von fünf Metern um deren Boulevardbereiche bettelt;
+- f) \* auf Märkten sowie innerhalb von fünf Metern um Verkaufsstände oder Buvetten bettelt;
+- g) \* in öffentlichen Parks[^3], Gärten, Friedhöfen, Spielplätzen, Schulanlagen, Unterführungen sowie innerhalb von fünf Metern um deren Ein- und Ausgänge bettelt.
 
-Verrichten der Notdurft
+<sup>3</sup> Die durch strafbares Betteln nach Abs. 1 erlangten Vermögenswerte können sichergestellt und eingezogen werden. \*
 
-Mit Busse wird bestraft, wer in bewohntem, öffentlichem oder in bewohntem, allgemein zugänglichem Gebiet die Notdurft ausserhalb sanitärer Einrichtungen verrichtet.
-1
+###### § 10 Strassen- und Salonprostitution
 
-§ 9
+<sup>1</sup> Mit Busse wird bestraft, wer im öffentlichen Raum oder an allgemein zugänglichen Orten ausserhalb der in einer Verordnung bezeichneten Örtlichkeiten (Toleranzzonen):
 
-Betteln
+- a) in der erkennbaren Bereitschaft zur Ausübung der Prostitution potentielle Kundschaft anwirbt oder anzuwerben versucht;
+- b) zum Zweck der Inanspruchnahme von Prostitutionsdienstleistungen mit Personen Kontakt aufnimmt, aufzunehmen versucht oder Prostitutionsdienstleistungen in Anspruch nimmt.
 
-Mit Busse wird bestraft, wer andere Personen zum Betteln schickt oder als Mitglied einer Bande bettelt.
-2
-Die durch Betteln erlangten Vermögenswerte können sichergestellt und eingezogen werden.
-1
+<sup>2</sup> Mit Busse wird bestraft, wer vorsätzlich oder fahrlässig durch den Betrieb eines Salons Anwohnerinnen und Anwohner in unzumutbarer Weise belästigt.
 
-§ 10
+###### § 11 Versammlungen, Demonstrationen und Menschenansammlungen
 
-Strassen- und Salonprostitution
+<sup>1</sup> Mit Busse wird bestraft, wer:
 
-Mit Busse wird bestraft, wer im öffentlichen Raum oder an allgemein zugänglichen Orten ausserhalb
-der in einer Verordnung bezeichneten Örtlichkeiten (Toleranzzonen):
-a)
-in der erkennbaren Bereitschaft zur Ausübung der Prostitution potentielle Kundschaft anwirbt
-oder anzuwerben versucht;
-b) zum Zweck der Inanspruchnahme von Prostitutionsdienstleistungen mit Personen Kontakt
-aufnimmt, aufzunehmen versucht oder Prostitutionsdienstleistungen in Anspruch nimmt.
-1
+- a) ohne Bewilligung oder trotz behördlichem Verbot bewilligungspflichtige Versammlungen oder Demonstrationen im öffentlichen Raum veranlasst oder durchführt;
+- b) eine die öffentliche Sicherheit und Ordnung gefährdende Menschenansammlung im öffentlichen Raum verursacht;
+- c) den behördlichen Auflagen und Anordnungen, die im Interesse der öffentlichen Sicherheit und Ordnung bei Versammlungen, Demonstrationen und sonstigen Menschenansammlungen im öffentlichen Raum getroffen werden, zuwiderhandelt;
+- d) an Versammlungen, Demonstrationen und sonstigen Menschenansammlungen im öffentlichen Raum Waffen oder Gegenstände, die geeignet sind, Menschen zu gefährden oder Sachen zu beschädigen, mit sich führt. Die Waffen und Gegenstände können sichergestellt und eingezogen werden;
+- e) sich bei bewilligungspflichtigen Versammlungen, Demonstrationen und sonstigen Menschenansammlungen im öffentlichen Raum unkenntlich macht. Die zuständige Behörde kann Ausnahmen bewilligen.
 
-Mit Busse wird bestraft, wer vorsätzlich oder fahrlässig durch den Betrieb eines Salons Anwohnerinnen und Anwohner in unzumutbarer Weise belästigt.
-2
+###### § 12 Öffentliche Veranstaltungen
 
-2
+<sup>1</sup> Mit Busse wird bestraft, wer eine bewilligungspflichtige öffentliche Veranstaltung ohne Bewilligung durchführt oder den behördlichen Auflagen und Anordnungen zuwiderhandelt.
 
-Übertretungsstrafgesetz
+###### § 13 Fasnacht
 
-§ 11
-1
+<sup>1</sup> Mit Busse wird bestraft, wer den polizeilichen Vorschriften über die Fasnacht zuwiderhandelt.
 
-253.100
+###### § 14 Beeinträchtigung des öffentlichen Raumes und von öffentlichem und privatem Eigentum
 
-Versammlungen, Demonstrationen und Menschenansammlungen
+<sup>1</sup> Mit Busse wird bestraft, wer:
 
-Mit Busse wird bestraft, wer:
-a)
-ohne Bewilligung oder trotz behördlichem Verbot bewilligungspflichtige Versammlungen
-oder Demonstrationen im öffentlichen Raum veranlasst oder durchführt;
-b) eine die öffentliche Sicherheit und Ordnung gefährdende Menschenansammlung im öffentlichen Raum verursacht;
-c)
-den behördlichen Auflagen und Anordnungen, die im Interesse der öffentlichen Sicherheit
-und Ordnung bei Versammlungen, Demonstrationen und sonstigen Menschenansammlungen
-im öffentlichen Raum getroffen werden, zuwiderhandelt;
-d) an Versammlungen, Demonstrationen und sonstigen Menschenansammlungen im öffentlichen Raum Waffen oder Gegenstände, die geeignet sind, Menschen zu gefährden oder Sachen zu beschädigen, mit sich führt. Die Waffen und Gegenstände können sichergestellt und
-eingezogen werden;
-e)
-sich bei bewilligungspflichtigen Versammlungen, Demonstrationen und sonstigen Menschenansammlungen im öffentlichen Raum unkenntlich macht. Die zuständige Behörde kann Ausnahmen bewilligen.
+- a) den öffentlichen Raum oder öffentliches oder privates Eigentum verunreinigt oder verunstaltet;
+- b) unbefugt im öffentlichen Raum oder an öffentlichem oder privatem Eigentum Werbe- oder Informationsmaterial oder andere Anschläge anbringt oder anbringen lässt oder rechtmässig angebrachte Anschläge beschädigt oder verändert. Versuch und Gehilfenschaft sind strafbar. Das Anschlagmaterial kann sichergestellt und eingezogen werden.
 
-§ 12
+<sup>2</sup> Die Beeinträchtigung privaten Eigentums wird nur auf Antrag verfolgt.
 
-Öffentliche Veranstaltungen
+###### § 15 Beeinträchtigung von Sicherheitsvorrichtungen
 
-Mit Busse wird bestraft, wer eine bewilligungspflichtige öffentliche Veranstaltung ohne Bewilligung
-durchführt oder den behördlichen Auflagen und Anordnungen zuwiderhandelt.
-1
+<sup>1</sup> Mit Busse wird bestraft, wer öffentliche oder behördlich vorgeschriebene Alarm-, Notrufs-, Rettungs- oder Schutzvorrichtungen unbefugt verwendet oder ausser Betrieb setzt, entfernt, unbrauchbar macht oder nicht fachgerecht wartet.
 
-§ 13
-1
+###### § 16 Titelanmassung und unbefugte Berufsausübung
 
-Fasnacht
+<sup>1</sup> Mit Busse wird bestraft, wer:
 
-Mit Busse wird bestraft, wer den polizeilichen Vorschriften über die Fasnacht zuwiderhandelt.
+- a) sich als Inhaberin oder Inhaber eines akademischen Grades oder Titels bezeichnet, ohne diesen rechtmässig erworben zu haben, oder einen Grad oder Titel verwendet, der den Eindruck erweckt, sie oder er habe einen akademischen Grad oder Titel einer anerkannten oder akkreditierten kantonalen oder interkantonalen Hochschule rechtmässig erworben;
+- b) sich öffentlich als Inhaberin oder Inhaber eines Diploms über eine absolvierte Ausbildung oder Befähigung ausgibt, ohne dieses rechtmässig erworben zu haben;
+- c) ohne erforderliche Bewilligung einen Beruf ausübt, ein Gewerbe oder Handelsgeschäft betreibt oder den behördlichen Auflagen und Anordnungen zuwiderhandelt.
 
-§ 14
+###### § 17 Salzregal
 
-Beeinträchtigung des öffentlichen Raumes und von öffentlichem und privatem
-Eigentum
+<sup>1</sup> Mit Busse bis zum Doppelten der hinterzogenen Regalgebühr wird bestraft, wer den Vorschriften über das Salzregal zuwiderhandelt.
 
-1
+<sup>2</sup> Widerrechtlich gewonnenes, eingeführtes oder in den Handel gebrachtes Salz kann sichergestellt und eingezogen werden.
 
-Mit Busse wird bestraft, wer:
-a)
-den öffentlichen Raum oder öffentliches oder privates Eigentum verunreinigt oder verunstaltet;
-b) unbefugt im öffentlichen Raum oder an öffentlichem oder privatem Eigentum Werbe- oder
-Informationsmaterial oder andere Anschläge anbringt oder anbringen lässt oder rechtmässig
-angebrachte Anschläge beschädigt oder verändert. Versuch und Gehilfenschaft sind strafbar.
-Das Anschlagmaterial kann sichergestellt und eingezogen werden.
+###### § 18 Parkieren auf Privatboden
 
-2
+<sup>1</sup> Mit Busse wird bestraft, wer ohne Berechtigung Fahrzeuge auf Privatboden abstellt.
 
-Die Beeinträchtigung privaten Eigentums wird nur auf Antrag verfolgt.
+<sup>2</sup> Parkieren auf Privatboden wird nur auf Antrag verfolgt.
 
-§ 15
+###### § 19 Halten von gefährlichen Tieren
 
-Beeinträchtigung von Sicherheitsvorrichtungen
+<sup>1</sup> Mit Busse wird bestraft, wer:
 
-Mit Busse wird bestraft, wer öffentliche oder behördlich vorgeschriebene Alarm-, Notrufs-, Ret tungs- oder Schutzvorrichtungen unbefugt verwendet oder ausser Betrieb setzt, entfernt, unbrauchbar
-macht oder nicht fachgerecht wartet.
-1
+- a) ohne Bewilligung gefährliche Tiere hält oder den behördlichen Auflagen und Anordnungen zuwiderhandelt;
+- b) vorsätzlich oder fahrlässig gefährliche Tiere nicht angemessen verwahrt oder unter Kontrolle hält oder Vorsichtsmassnahmen unterlässt, zu denen sie oder er nach den Umständen verpflichtet ist, oder nicht sofort Anzeige macht, wenn ihr oder ihm ein solches Tier entwichen ist.
 
-§ 16
-1
+<sup>2</sup> Die urteilende Behörde kann die Einziehung und fachgerechte Unterbringung, Unschädlichmachung oder Tötung des Tieres anordnen.
 
-Titelanmassung und unbefugte Berufsausübung
+###### § 20 Gefährdung und Belästigung durch Tiere
 
-Mit Busse wird bestraft, wer:
-a)
-sich als Inhaberin oder Inhaber eines akademischen Grades oder Titels bezeichnet, ohne diesen rechtmässig erworben zu haben, oder einen Grad oder Titel verwendet, der den Eindruck
-erweckt, sie oder er habe einen akademischen Grad oder Titel einer anerkannten oder akkre ditierten kantonalen oder interkantonalen Hochschule rechtmässig erworben;
-b) sich öffentlich als Inhaberin oder Inhaber eines Diploms über eine absolvierte Ausbildung
-oder Befähigung ausgibt, ohne dieses rechtmässig erworben zu haben;
+<sup>1</sup> Mit Busse wird bestraft, wer vorsätzlich oder fahrlässig:
 
-3
+- a) durch Reizen oder Scheumachen von Tieren eine Gefahr für Menschen, Tiere oder Sachen herbeiführt;
+- b) ein Tier auf Menschen oder andere Tiere hetzt oder pflichtwidrig von einem Angriff auf Menschen oder Tiere nicht abhält;
+- c) als Eigentümerin oder Eigentümer oder als mindestens vorübergehende Halterin oder vorübergehender Halter von Tieren es unterlässt, dafür zu sorgen, dass andere Personen nicht durch Lärm oder anderweitig in unzumutbarer Weise belästigt werden.
 
-Übertretungsstrafgesetz
+###### § 21 Füttern von frei lebenden Tauben
 
-c)
+<sup>1</sup> Mit Busse wird bestraft, wer frei lebende Tauben füttert.
 
-§ 17
+# 3. Ordnungsbussenverfahren
 
-253.100
+###### § 22 Grundsätze
 
-ohne erforderliche Bewilligung einen Beruf ausübt, ein Gewerbe oder Handelsgeschäft betreibt oder den behördlichen Auflagen und Anordnungen zuwiderhandelt.
-Salzregal
+<sup>1</sup> Geringfügige Übertretungen des kantonalen Rechts werden in einem vereinfachten Verfahren mit Ordnungsbussen geahndet, wenn die Voraussetzungen von § 24 erfüllt sind.
 
-Mit Busse bis zum Doppelten der hinterzogenen Regalgebühr wird bestraft, wer den Vorschriften
-über das Salzregal zuwiderhandelt.
-2
-Widerrechtlich gewonnenes, eingeführtes oder in den Handel gebrachtes Salz kann sichergestellt und
-eingezogen werden.
-1
+<sup>2</sup> Der Höchstbetrag für eine Ordnungsbusse beträgt Fr. 300.
 
-§ 18
-1
-2
+<sup>3</sup> Vorleben und persönliche Verhältnisse der fehlbaren Person werden nicht berücksichtigt.
 
-Mit Busse wird bestraft, wer ohne Berechtigung Fahrzeuge auf Privatboden abstellt.
-Parkieren auf Privatboden wird nur auf Antrag verfolgt.
+<sup>4</sup> Das Ordnungsbussenverfahren ist kostenlos.
 
-§ 19
-1
+###### § 23 Zuständige Polizeiorgane
 
-Parkieren auf Privatboden
+<sup>1</sup> Ordnungsbussen werden durch uniformierte Angehörige der Kantonspolizei erhoben.
 
-Halten von gefährlichen Tieren
+<sup>2</sup> Der Regierungsrat kann für bestimmte Übertretungstatbestände Ausnahmen vom Erfordernis der Dienstuniform bestimmen sowie Angehörige von weiteren in einem Gesetz ausdrücklich bezeichneten Organen mit polizeilichen Kompetenzen zur Ordnungsbussenerhebung ermächtigen. Sie haben sich gegenüber der fehlbaren Person unaufgefordert mit einem Dienstausweis zu legitimieren.
 
-Mit Busse wird bestraft, wer:
-a)
-ohne Bewilligung gefährliche Tiere hält oder den behördlichen Auflagen und Anordnungen
-zuwiderhandelt;
-b) vorsätzlich oder fahrlässig gefährliche Tiere nicht angemessen verwahrt oder unter Kontrolle
-hält oder Vorsichtsmassnahmen unterlässt, zu denen sie oder er nach den Umständen verpflichtet ist, oder nicht sofort Anzeige macht, wenn ihr oder ihm ein solches Tier entwichen
-ist.
+###### § 24 Voraussetzungen
 
-Die urteilende Behörde kann die Einziehung und fachgerechte Unterbringung, Unschädlichmachung
-oder Tötung des Tieres anordnen.
-2
+<sup>1</sup> Das Ordnungsbussenverfahren wird angewendet, wenn:
 
-§ 20
-1
+- a) der betreffende Übertretungstatbestand auf der Ordnungsbussenliste aufgeführt ist;
+- b) eine Angehörige oder ein Angehöriger des zuständigen Polizeiorgans die Widerhandlung selbst festgestellt hat;
+- c) der Sachverhalt tatsächlich sowie rechtlich klar ist;
+- d) die fehlbare Person dieser Erledigung zustimmt; und
+- e) keine Ausnahmen nach § 25 vorliegen.
 
-Mit Busse wird bestraft, wer vorsätzlich oder fahrlässig:
-a)
-durch Reizen oder Scheumachen von Tieren eine Gefahr für Menschen, Tiere oder Sachen
-herbeiführt;
-b) ein Tier auf Menschen oder andere Tiere hetzt oder pflichtwidrig von einem Angriff auf
-Menschen oder Tiere nicht abhält;
-c)
-als Eigentümerin oder Eigentümer oder als mindestens vorübergehende Halterin oder vorübergehender Halter von Tieren es unterlässt, dafür zu sorgen, dass andere Personen nicht
-durch Lärm oder anderweitig in unzumutbarer Weise belästigt werden.
+<sup>2</sup> Die Angehörigen des zuständigen Polizeiorgans haben der fehlbaren Person mitzuteilen, dass sie das Ordnungsbussenverfahren ablehnen kann.
 
-§ 21
-1
+###### § 25 Ausnahmen
 
-Gefährdung und Belästigung durch Tiere
+<sup>1</sup> Das Ordnungsbussenverfahren wird nicht angewendet, wenn:
 
-Füttern von frei lebenden Tauben
+- a) die fehlbare Person das 15. Altersjahr nicht vollendet hat;
+- b) die fehlbare Person durch die Widerhandlung andere Personen gefährdet oder verletzt oder Sachschaden verursacht hat;
+- c) der fehlbaren Person zusätzlich eine Widerhandlung vorgeworfen wird, die nicht auf der Ordnungsbussenliste aufgeführt ist;
+- d) die fehlbare Person das Ordnungsbussenverfahren für eine oder mehrere der ihr vorgeworfenen Widerhandlungen ablehnt.
 
-Mit Busse wird bestraft, wer frei lebende Tauben füttert.
+###### § 26 Zusammentreffen mehrerer Übertretungen
 
-3. Ordnungsbussenverfahren
-§ 22
+<sup>1</sup> Erfüllt die fehlbare Person durch eine oder mehrere Widerhandlungen mehrere Ordnungsbussentatbestände, werden die Bussen zusammengezählt, und es wird ihr eine Gesamtbusse auferlegt.
 
-Grundsätze
+<sup>2</sup> Übersteigt die Summe der Gesamtbusse Fr. 600, werden alle Übertretungen im ordentlichen Verfahren beurteilt.
 
-Geringfügige Übertretungen des kantonalen Rechts werden in einem vereinfachten Verfahren mit
-Ordnungsbussen geahndet, wenn die Voraussetzungen von § 24 erfüllt sind.
-2
-Der Höchstbetrag für eine Ordnungsbusse beträgt Fr. 300.
-3
-Vorleben und persönliche Verhältnisse der fehlbaren Person werden nicht berücksichtigt.
-4
-Das Ordnungsbussenverfahren ist kostenlos.
-1
+###### § 27 Bezahlung
 
-§ 23
-1
+<sup>1</sup> Die fehlbare Person kann die Ordnungsbusse sofort oder innert 30 Tagen (Bedenkfrist) bezahlen. Die Ordnungsbusse wird mit der Bezahlung rechtskräftig.
 
-Zuständige Polizeiorgane
+<sup>2</sup> Bezahlt sie sofort, wird ihr eine Quittung ausgestellt, die ihre Personalien nicht nennt.
 
-Ordnungsbussen werden durch uniformierte Angehörige der Kantonspolizei erhoben.
-4
+<sup>3</sup> Bezahlt sie nicht sofort, hat sie ihre Personalien anzugeben und erhält ein Bedenkfristformular mit Einzahlungsschein, von dem eine Kopie beim zuständigen Polizeiorgan verbleibt. Bezahlt sie innert Frist, wird die Kopie des Bedenkfristformulars vernichtet.
 
-Übertretungsstrafgesetz
+<sup>4</sup> Wird die Busse nicht innert 30 Tagen bezahlt, wird das ordentliche Verfahren durchgeführt.
 
-253.100
+###### § 28 Fehlbare Personen ohne Wohnsitz in der Schweiz
 
-Der Regierungsrat kann für bestimmte Übertretungstatbestände Ausnahmen vom Erfordernis der
-Dienstuniform bestimmen sowie Angehörige von weiteren in einem Gesetz ausdrücklich bezeichneten
-Organen mit polizeilichen Kompetenzen zur Ordnungsbussenerhebung ermächtigen. Sie haben sich
-gegenüber der fehlbaren Person unaufgefordert mit einem Dienstausweis zu legitimieren.
-2
+<sup>1</sup> Bezahlt die fehlbare Person, die über keinen Wohnsitz in der Schweiz verfügt, die Ordnungsbusse nicht sofort oder lehnt sie das Ordnungsbussenverfahren ab, hat sie den Bussenbetrag zu hinterlegen oder eine angemessene Sicherheit zu leisten.
 
-§ 24
-1
+<sup>2</sup> Läuft die Bedenkfrist unbenutzt ab oder akzeptiert die fehlbare Person die Ordnungsbusse innerhalb dieser Frist ausdrücklich, wird der hinterlegte Betrag mit der Ordnungsbusse verrechnet. Die Verrechnung gilt als Bezahlung.
 
-Voraussetzungen
+###### § 29 Haftung der Fahrzeughalterin oder des Fahrzeughalters
 
-Das Ordnungsbussenverfahren wird angewendet, wenn:
-a)
-der betreffende Übertretungstatbestand auf der Ordnungsbussenliste aufgeführt ist;
-b) eine Angehörige oder ein Angehöriger des zuständigen Polizeiorgans die Widerhandlung
-selbst festgestellt hat;
-c)
-der Sachverhalt tatsächlich sowie rechtlich klar ist;
-d) die fehlbare Person dieser Erledigung zustimmt; und
-e)
-keine Ausnahmen nach § 25 vorliegen.
+<sup>1</sup> Wird die fehlbare Fahrzeugführerin oder der fehlbare Fahrzeugführer nicht anlässlich einer Widerhandlung, die mit einem Fahrzeug begangen wurde, angetroffen oder angehalten, wird die Ordnungsbusse der oder dem im Fahrzeugausweis eingetragenen Fahrzeughalterin oder Fahrzeughalter auferlegt.
 
-Die Angehörigen des zuständigen Polizeiorgans haben der fehlbaren Person mitzuteilen, dass sie das
-Ordnungsbussenverfahren ablehnen kann.
-2
+<sup>2</sup> Der Fahrzeughalterin oder dem Fahrzeughalter wird die Ordnungsbusse schriftlich eröffnet. Sie oder er kann sie innert 30 Tagen bezahlen. Wird die Busse nicht innert 30 Tagen bezahlt, wird das ordentliche Verfahren durchgeführt.
 
-§ 25
-1
+<sup>3</sup> Nennt die Fahrzeughalterin oder der Fahrzeughalter Name und Adresse der fehlbaren Fahrzeugführerin oder des fehlbaren Fahrzeugführers, wird gegen diese oder diesen das Verfahren nach Abs. 2 eingeleitet.
 
-Ausnahmen
+<sup>4</sup> Kann mit verhältnismässigem Aufwand nicht festgestellt werden, wer die Widerhandlung begangen hat, hat die Fahrzeughalterin oder der Fahrzeughalter die Ordnungsbusse zu bezahlen, es sei denn, sie oder er macht im ordentlichen Strafverfahren glaubhaft, dass das Fahrzeug gegen ihren oder seinen Willen benutzt wurde und dies trotz entsprechender Sorgfalt nicht verhindert werden konnte.
 
-Das Ordnungsbussenverfahren wird nicht angewendet, wenn:
-a)
-die fehlbare Person das 15. Altersjahr nicht vollendet hat;
-b) die fehlbare Person durch die Widerhandlung andere Personen gefährdet oder verletzt oder
-Sachschaden verursacht hat;
-c)
-der fehlbaren Person zusätzlich eine Widerhandlung vorgeworfen wird, die nicht auf der Ordnungsbussenliste aufgeführt ist;
-d) die fehlbare Person das Ordnungsbussenverfahren für eine oder mehrere der ihr vorgeworfenen Widerhandlungen ablehnt.
+###### § 30 Sicherstellung und Einziehung
 
-§ 26
+<sup>1</sup> Mit der Erhebung der Ordnungsbusse werden Gegenstände und Vermögenswerte sichergestellt, die nach diesem Gesetz oder anderen kantonalen Erlassen oder den Art. 69 und 70 des Schweizerischen Strafgesetzbuches eingezogen werden können und mit der betreffenden Widerhandlung in Zusammenhang stehen.
 
-Zusammentreffen mehrerer Übertretungen
+<sup>2</sup> Die sichergestellten Gegenstände und Vermögenswerte gelten mit der Bezahlung der Ordnungsbusse als eingezogen.
 
-Erfüllt die fehlbare Person durch eine oder mehrere Widerhandlungen mehrere Ordnungsbussentatbestände, werden die Bussen zusammengezählt, und es wird ihr eine Gesamtbusse auferlegt.
-2
-Übersteigt die Summe der Gesamtbusse Fr. 600, werden alle Übertretungen im ordentlichen Verfah ren beurteilt.
-1
+###### § 31 Ordnungsbusse im ordentlichen Verfahren
 
-§ 27
+<sup>1</sup> Eine Ordnungsbusse kann auch im ordentlichen Verfahren ausgesprochen werden.
 
-Bezahlung
+###### § 32 Ausführungsbestimmungen
 
-Die fehlbare Person kann die Ordnungsbusse sofort oder innert 30 Tagen (Bedenkfrist) bezahlen. Die
-Ordnungsbusse wird mit der Bezahlung rechtskräftig.
-2
-Bezahlt sie sofort, wird ihr eine Quittung ausgestellt, die ihre Personalien nicht nennt.
-3
-Bezahlt sie nicht sofort, hat sie ihre Personalien anzugeben und erhält ein Bedenkfristformular mit
-Einzahlungsschein, von dem eine Kopie beim zuständigen Polizeiorgan verbleibt. Bezahlt sie innert
-Frist, wird die Kopie des Bedenkfristformulars vernichtet.
-4
-Wird die Busse nicht innert 30 Tagen bezahlt, wird das ordentliche Verfahren durchgeführt.
-1
+<sup>1</sup> Der Regierungsrat regelt die Einzelheiten des Ordnungsbussenverfahrens in einer Verordnung und erstellt namentlich die Liste der Übertretungen, die mit Ordnungsbussen geahndet werden, mit den entsprechenden Bussenbeträgen (Ordnungsbussenliste).
 
-§ 28
+*Schlussbestimmung*
 
-Fehlbare Personen ohne Wohnsitz in der Schweiz
+Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum und der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^4]. Auf den gleichen Zeitpunkt wird das Übertretungsstrafgesetz vom 15. Juni 1978 aufgehoben.
 
-Bezahlt die fehlbare Person, die über keinen Wohnsitz in der Schweiz verfügt, die Ordnungsbusse
-nicht sofort oder lehnt sie das Ordnungsbussenverfahren ab, hat sie den Bussenbetrag zu hinterlegen
-oder eine angemessene Sicherheit zu leisten.
-2
-Läuft die Bedenkfrist unbenutzt ab oder akzeptiert die fehlbare Person die Ordnungsbusse innerhalb
-dieser Frist ausdrücklich, wird der hinterlegte Betrag mit der Ordnungsbusse verrechnet. Die Verrechnung gilt als Bezahlung.
-1
+KB 16.02.2019
 
-5
+# Änderungstabelle - Nach Beschluss
 
-Übertretungsstrafgesetz
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 13.02.2019 | 01.07.2020 | Erlass | Erstfassung | KB 16.02.2019 |
+| 23.06.2021 | 01.09.2021 | § 9 Abs. 1 | geändert | KB 26.06.2021 |
+| 23.06.2021 | 01.09.2021 | § 9 Abs. 1, lit. a) | eingefügt | KB 26.06.2021 |
+| 23.06.2021 | 01.09.2021 | § 9 Abs. 1, lit. b) | eingefügt | KB 26.06.2021 |
+| 23.06.2021 | 01.09.2021 | § 9 Abs. 1, lit. c) | eingefügt | KB 26.06.2021 |
+| 23.06.2021 | 01.09.2021 | § 9 Abs. 2 | geändert | KB 26.06.2021 |
+| 23.06.2021 | 01.09.2021 | § 9 Abs. 2, lit. a) | eingefügt | KB 26.06.2021 |
+| 23.06.2021 | 01.09.2021 | § 9 Abs. 2, lit. b) | eingefügt | KB 26.06.2021 |
+| 23.06.2021 | 01.09.2021 | § 9 Abs. 2, lit. c) | eingefügt | KB 26.06.2021 |
+| 23.06.2021 | 01.09.2021 | § 9 Abs. 2, lit. d) | eingefügt | KB 26.06.2021 |
+| 23.06.2021 | 01.09.2021 | § 9 Abs. 2, lit. e) | eingefügt | KB 26.06.2021 |
+| 23.06.2021 | 01.09.2021 | § 9 Abs. 2, lit. f) | eingefügt | KB 26.06.2021 |
+| 23.06.2021 | 01.09.2021 | § 9 Abs. 2, lit. g) | eingefügt | KB 26.06.2021 |
+| 23.06.2021 | 01.09.2021 | § 9 Abs. 3 | eingefügt | KB 26.06.2021 |
 
-§ 29
+# Änderungstabelle - Nach Artikel
 
-253.100
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 13.02.2019 | 01.07.2020 | Erstfassung | KB 16.02.2019 |
+| § 9 Abs. 1 | 23.06.2021 | 01.09.2021 | geändert | KB 26.06.2021 |
+| § 9 Abs. 1, lit. a) | 23.06.2021 | 01.09.2021 | eingefügt | KB 26.06.2021 |
+| § 9 Abs. 1, lit. b) | 23.06.2021 | 01.09.2021 | eingefügt | KB 26.06.2021 |
+| § 9 Abs. 1, lit. c) | 23.06.2021 | 01.09.2021 | eingefügt | KB 26.06.2021 |
+| § 9 Abs. 2 | 23.06.2021 | 01.09.2021 | geändert | KB 26.06.2021 |
+| § 9 Abs. 2, lit. a) | 23.06.2021 | 01.09.2021 | eingefügt | KB 26.06.2021 |
+| § 9 Abs. 2, lit. b) | 23.06.2021 | 01.09.2021 | eingefügt | KB 26.06.2021 |
+| § 9 Abs. 2, lit. c) | 23.06.2021 | 01.09.2021 | eingefügt | KB 26.06.2021 |
+| § 9 Abs. 2, lit. d) | 23.06.2021 | 01.09.2021 | eingefügt | KB 26.06.2021 |
+| § 9 Abs. 2, lit. e) | 23.06.2021 | 01.09.2021 | eingefügt | KB 26.06.2021 |
+| § 9 Abs. 2, lit. f) | 23.06.2021 | 01.09.2021 | eingefügt | KB 26.06.2021 |
+| § 9 Abs. 2, lit. g) | 23.06.2021 | 01.09.2021 | eingefügt | KB 26.06.2021 |
+| § 9 Abs. 3 | 23.06.2021 | 01.09.2021 | eingefügt | KB 26.06.2021 |
 
-Haftung der Fahrzeughalterin oder des Fahrzeughalters
-
-Wird die fehlbare Fahrzeugführerin oder der fehlbare Fahrzeugführer nicht anlässlich einer Wider handlung, die mit einem Fahrzeug begangen wurde, angetroffen oder angehalten, wird die Ordnungsbusse der oder dem im Fahrzeugausweis eingetragenen Fahrzeughalterin oder Fahrzeughalter auferlegt.
-2
-Der Fahrzeughalterin oder dem Fahrzeughalter wird die Ordnungsbusse schriftlich eröffnet. Sie oder
-er kann sie innert 30 Tagen bezahlen. Wird die Busse nicht innert 30 Tagen bezahlt, wird das ordentli che Verfahren durchgeführt.
-3
-Nennt die Fahrzeughalterin oder der Fahrzeughalter Name und Adresse der fehlbaren Fahrzeugführerin oder des fehlbaren Fahrzeugführers, wird gegen diese oder diesen das Verfahren nach Abs. 2 eingeleitet.
-4
-Kann mit verhältnismässigem Aufwand nicht festgestellt werden, wer die Widerhandlung begangen
-hat, hat die Fahrzeughalterin oder der Fahrzeughalter die Ordnungsbusse zu bezahlen, es sei denn, sie
-oder er macht im ordentlichen Strafverfahren glaubhaft, dass das Fahrzeug gegen ihren oder seinen
-Willen benutzt wurde und dies trotz entsprechender Sorgfalt nicht verhindert werden konnte.
-1
-
-§ 30
-
-Sicherstellung und Einziehung
-
-Mit der Erhebung der Ordnungsbusse werden Gegenstände und Vermögenswerte sichergestellt, die
-nach diesem Gesetz oder anderen kantonalen Erlassen oder den Art. 69 und 70 des Schweizerischen
-Strafgesetzbuches eingezogen werden können und mit der betreffenden Widerhandlung in Zusam menhang stehen.
-2
-Die sichergestellten Gegenstände und Vermögenswerte gelten mit der Bezahlung der Ordnungsbusse
-als eingezogen.
-1
-
-§ 31
-1
-
-Ordnungsbusse im ordentlichen Verfahren
-
-Eine Ordnungsbusse kann auch im ordentlichen Verfahren ausgesprochen werden.
-
-§ 32
-
-Ausführungsbestimmungen
-
-Der Regierungsrat regelt die Einzelheiten des Ordnungsbussenverfahrens in einer Verordnung und
-erstellt namentlich die Liste der Übertretungen, die mit Ordnungsbussen geahndet werden, mit den
-entsprechenden Bussenbeträgen (Ordnungsbussenliste).
-1
-
-Schlussbestimmung
-Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum und der Regierungsrat bestimmt den
-Zeitpunkt des Inkrafttretens 3). Auf den gleichen Zeitpunkt wird das Übertretungsstrafgesetz vom
-15. Juni 1978 aufgehoben.
-
-3)
-
-In Kraft seit 1. 7. 2020.
-
-6
+[^1]: Angenommen in der Volksabstimmung vom 24. 11. 2019 mit 21'193 Ja-Stimmen gegen 16'581 Nein-Stimmen.
+[^2]: SR 311.0
+[^3]: Das Wort «Parks» wurde gemäss Urteil des Bundesgerichts vom 13. März 2023 (1C_537/2021) gestrichen.
+[^4]: In Kraft seit 1. 7. 2020.
