@@ -4,8 +4,8 @@ sr: "0.946.292.492"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/332"
 title: "Accordo di libero scambio del 6 luglio 2013 tra la Confederazione Svizzera e la Repubblica popolare Cinese (con all. e Prot. d'intesa)"
 lang: "it"
-version: "2014-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/332/20140701/it/xml/fedlex-data-admin-ch-eli-cc-2014-332-20140701-it-xml-1.xml"
+version: "2021-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/332/20210901/it/xml/fedlex-data-admin-ch-eli-cc-2014-332-20210901-it-xml-8.xml"
 format: "akn"
 ---
 
@@ -13,17 +13,13 @@ format: "akn"
 
 RU **2014**1783; FF **2013**7031
 
-Traduzione*[^1]*
+Traduzione
 
-Accordo di libero scambio <br>tra la Confederazione Svizzera e la <br>Repubblica popolare Cinese**<sup>[^2]</sup>**
+Accordo di libero scambio <br>tra la Confederazione Svizzera e la <br>Repubblica popolare Cinese<sup>[^1]</sup>
 
-Firmato a Pechino il 6 luglio 2013
+Firmato a Pechino il 6 luglio 2013<br>Approvato dall’Assemblea federale il 20 marzo 2014[^2]<br>Entrato in vigore mediante scambio di note il 1° luglio 2014
 
-Approvato dall’Assemblea federale il 20 marzo 2014[^3]
-
-Entrato in vigore mediante scambio di note il 1° luglio 2014
-
-(Stato 1° luglio 2014)
+(Stato 1° settembre 2021)
 
 *Preambolo*
 
@@ -51,7 +47,7 @@ riconoscendo l’importanza del buon governo societario e della responsabilità 
 
 convinte che il presente Accordo possa rinsaldare i principi dell’economia di mercato e favorire la concorrenza tra le imprese delle Parti sui mercati globali;
 
-concordi sull’importanza del sistema di scambi multilaterale integrato nell’Accordo di Marrakech che istituisce l’Organizzazione mondiale del commercio[^4] (di seguito denominato «Accordo OMC») e determinati a promuoverlo e a rafforzarlo;
+concordi sull’importanza del sistema di scambi multilaterale integrato nell’Accordo di Marrakech che istituisce l’Organizzazione mondiale del commercio[^3] (di seguito denominato «Accordo OMC») e determinati a promuoverlo e a rafforzarlo;
 
 basandosi sui rispettivi diritti e obblighi derivanti dall’Accordo OMC e da altri accordi multilaterali, regionali e bilaterali;
 
@@ -61,7 +57,7 @@ hanno convenuto, al fine di conseguire i suddetti obiettivi, di concludere il pr
 
 ###### Art. 1.1 Obiettivi
 
-<sup>1.</sup> Basandosi sull’articolo XXIV dell’Accordo generale sulle tariffe doganali e il commercio del 1994[^5] (di seguito denominato «GATT 1994») e sull’articolo V dell’Accordo generale sugli scambi di servizi[^6] (di seguito denominato «GATS»), la Cina e la Svizzera istituiscono mediante il presente Accordo una zona di libero scambio al fine di favorire la prosperità e lo sviluppo sostenibile.
+<sup>1.</sup> Basandosi sull’articolo XXIV dell’Accordo generale sulle tariffe doganali e il commercio del 1994[^4] (di seguito denominato «GATT 1994») e sull’articolo V dell’Accordo generale sugli scambi di servizi[^5] (di seguito denominato «GATS»), la Cina e la Svizzera istituiscono mediante il presente Accordo una zona di libero scambio al fine di favorire la prosperità e lo sviluppo sostenibile.
 
 <sup>2.</sup>
 
@@ -99,7 +95,7 @@ Ciascuna Parte provvede affinché i rispettivi governi e autorità regionali e l
 
 <sup>1.</sup> Le Parti pubblicano o rendono altrimenti accessibili al pubblico le proprie leggi e ordinanze, le sentenze giudiziarie, i provvedimenti amministrativi di portata generale nonché i rispettivi accordi internazionali che possono incidere sul funzionamento del presente Accordo.
 
-<sup>2.</sup> Le Parti rispondono, se possibile entro 30 giorni[^7] dalla richiesta, a domande specifiche e, su richiesta, si scambiano informazioni sulle questioni di cui al paragrafo 1.
+<sup>2.</sup> Le Parti rispondono, se possibile entro 30 giorni[^6] dalla richiesta, a domande specifiche e, su richiesta, si scambiano informazioni sulle questioni di cui al paragrafo 1.
 
 <sup>3.</sup> Le informazioni di cui al paragrafo 2 sono considerate fornite se sono state rese accessibili mediante un’apposita notifica all’OMC o messe a disposizione sul sito Internet ufficiale della Parte interessata, gratuitamente accessibile al pubblico.
 
@@ -115,7 +111,7 @@ Nessuna disposizione del presente Accordo obbliga una Parte a divulgare informaz
 
 ###### Art. 2.1 Campo d’applicazione
 
-<sup>1.</sup> Il presente capitolo si applica, come ivi specificato, a ogni prodotto scambiato tra i territori doganali delle Parti. Il territorio doganale della Svizzera include il territorio del Principato del Liechtenstein, fino a quando rimane in vigore il Trattato di unione doganale del 29 marzo 1923[^8] tra la Svizzera e il Principato del Liechtenstein.
+<sup>1.</sup> Il presente capitolo si applica, come ivi specificato, a ogni prodotto scambiato tra i territori doganali delle Parti. Il territorio doganale della Svizzera include il territorio del Principato del Liechtenstein, fino a quando rimane in vigore il Trattato di unione doganale del 29 marzo 1923[^7] tra la Svizzera e il Principato del Liechtenstein.
 
 <sup>2.</sup> I termini «merci» e «prodotti» hanno il medesimo significato, a meno che il contesto non richieda una diversa interpretazione.
 
@@ -130,7 +126,7 @@ Ciascuna Parte applica il trattamento nazionale ai prodotti del territorio dogan
 Per «dazio all’importazione» s’intende qualsiasi diritto o tassa applicata in relazione all’importazione di un prodotto, ad esclusione:
 
 - (a) delle imposizioni equivalenti a tasse interne applicate ai sensi dell’articolo III paragrafo 2 del GATT 1994;
-- (b) dei dazi antidumping o compensativi applicati ai sensi dell’articolo VI del GATT 1994, dell’Accordo dell’OMC sull’attuazione dell’articolo VI del GATT 1994[^9] o dell’Accordo dell’OMC sulle sovvenzioni e sulle misure compensative[^10]; e
+- (b) dei dazi antidumping o compensativi applicati ai sensi dell’articolo VI del GATT 1994, dell’Accordo dell’OMC sull’attuazione dell’articolo VI del GATT 1994[^8] o dell’Accordo dell’OMC sulle sovvenzioni e sulle misure compensative[^9]; e
 - (c) delle tasse o altre imposizioni relative all’importazione commisurate ai costi dei servizi prestati, applicate conformemente alle disposizioni dell’articolo VIII del GATT 1994.
 
 <sup>2.</sup> Salvo altrimenti disposto nel presente Accordo, dall’entrata in vigore del presente Accordo ogni Parte elimina o riduce i dazi che applica all’importazione di prodotti originari dell’altra Parte conformemente ai termini e alle condizioni indicati nell’elenco di cui all’allegato I.
@@ -151,7 +147,7 @@ Le restrizioni all’importazione e all’esportazione sono rette dall’articol
 
 ###### Art. 2.6 Imprese commerciali di Stato
 
-Per quanto riguarda le imprese commerciali di Stato si applicano gli articoli XVII del GATT 1994 e l’Intesa sull’interpretazione dell’articolo XVII del GATT 1994[^11], che sono inseriti nel presente Accordo e ne divengono parte integrante, *mutatis muta**n**dis.*
+Per quanto riguarda le imprese commerciali di Stato si applicano gli articoli XVII del GATT 1994 e l’Intesa sull’interpretazione dell’articolo XVII del GATT 1994[^10], che sono inseriti nel presente Accordo e ne divengono parte integrante, *mutatis mutandis.*
 
 ###### Art. 2.7 Eccezioni
 
@@ -174,9 +170,9 @@ Ai fini del presente capitolo:
 - (c) per «materiali» si intendono gli ingredienti, le parti, le componenti, i prodotti semilavorati e/o i prodotti che sono stati fisicamente incorporati in un altro prodotto o che hanno subito una trasformazione nell’ambito della produzione di un altro prodotto;
 - (d) per «prodotto non originario» o «materiale non originario» s’intende un prodotto o un materiale che non può essere considerato originario ai sensi del presente capitolo;
 - (e) per «prodotto originario» o «materiale originario» s’intende un prodotto o un materiale che può essere considerato originario ai sensi del presente capitolo;
-- (f) per «valore in dogana» s’intende il valore determinato secondo l’Accordo di attuazione dell’articolo VII dell’Accordo generale sulle tariffe doganali e il commercio 1994[^12] (Accordo OMC sul valore in dogana);
+- (f) per «valore in dogana» s’intende il valore determinato secondo l’Accordo di attuazione dell’articolo VII dell’Accordo generale sulle tariffe doganali e il commercio 1994[^11] (Accordo OMC sul valore in dogana);
 - (g) per «prezzo franco fabbrica» s’intende il prezzo del prodotto pagato franco fabbrica al produttore di una Parte e per conto del quale è svolta l’ultima lavorazione o trasformazione, a condizione che tale prezzo comprenda il valore di tutti i materiali usati, i salari e gli altri costi e il ricavo al netto di qualsiasi imposta interna rimborsata o restituita al momento dell’esportazione del prodotto ottenuto;
-- (h) per «Sistema armonizzato» o «SA» s’intende il sistema armonizzato di designazione e di codificazione delle merci[^13];
+- (h) per «Sistema armonizzato» o «SA» s’intende il sistema armonizzato di designazione e di codificazione delle merci[^12];
 - (i) per «capitolo», «voce» e «sottovoce» si intendono un capitolo (codici a due cifre), una voce (codici a quattro cifre) o sottovoce (codici a sei cifre) del Sistema armonizzato; e
 - (j) per «servizio autorizzato» s’intende qualsiasi ente istituito secondo le leggi nazionali di una Parte o dall’autorità governativa di una Parte per rilasciare un certificato d’origine.
 
@@ -185,7 +181,7 @@ Ai fini del presente capitolo:
 Ai fini del presente Accordo e salvo diversamente disposto nel presente capitolo, un prodotto è considerato originario di una Parte se:
 
 - (a) è stato interamente ottenuto in una Parte, in conformità all’articolo 3.3;
-- (b) i materiali non originari usati nella lavorazione o trasformazione di tale prodotto hanno subito una trasformazione sostanziale in una Parte[^14], in conformità all’articolo 3.4, e il prodotto soddisfa le altre disposizioni applicabili del presente capitolo; o
+- (b) i materiali non originari usati nella lavorazione o trasformazione di tale prodotto hanno subito una trasformazione sostanziale in una Parte[^13], in conformità all’articolo 3.4, e il prodotto soddisfa le altre disposizioni applicabili del presente capitolo; o
 - (c) è stato ottenuto in una Parte esclusivamente con materiali originari di una o di entrambe le Parti.
 
 ###### Art. 3.3 Prodotti interamente ottenuti
@@ -320,7 +316,7 @@ Le partite di prodotti originari possono essere suddivise nei Paesi terzi per l�
 
 <sup>3.</sup> Ai fini del paragrafo 1, un prodotto originario può essere trasportato per mezzo di condutture attraverso i territori di Paesi terzi.
 
-<sup>4.</sup> Le autorità doganali della Parte importatrice possono chiedere che l’importatore dei suddetti prodotti esibisca sufficienti prove che confermino, a loro soddisfazione, l’adempimento delle condizioni di cui ai paragrafi 2 e 3.
+<sup>4.</sup> Le autorità doganali della Parte importatrice possono chiedere che l’importatore dei suddetti prodotti esibisca sufficienti prove che confermino, a loro soddisfazione, l’adempimento delle condizioni di cui al paragrafo 2.[^14]
 
 ## Sezione II Procedure di attuazione
 
@@ -1830,20 +1826,20 @@ Fatto a Pechino, il 6 luglio 2013, in due esemplari originali, ciascuno dei qual
 | Per la<br>Confederazione Svizzera: Christian Etter | Per la<br>Repubblica popolare Cinese: Yao Wenliang |
 |---|---|
 
-[^1]: Dal testo originale francese.
-[^2]: Gli all. non sono pubblicati nella RU. I testi originali dell’Acc. e gli all. possono essere ottenuti presso l’Ufficio federale delle costruzioni e della logistica, Vendita di pubblicazioni federali, 3003 Berna, o consultati sul sito Internet della SECO, www.seco.admin.ch.
-[^3]: Art. 1 cpv. 1 lett. a del DF del 20 mar. 2014 (RU 2014 1315).
-[^4]: RS 0.632.20
-[^5]: RS 0.632.20, Allegato 1A.1
-[^6]: RS 0.632.20, Allegato 1B
-[^7]: Ai fini del presente Acc., per «giorni» si intendono i giorni di calendario.
-[^8]: RS 0.631.112.514
-[^9]: RS 0.632.20, Allegato 1A.8
-[^10]: RS 0.632.20, Allegato 1A.13
-[^11]: RS 0.632.20, Allegato 1.b
-[^12]: RS 0.632.20, Allegato 1A.9
-[^13]: RS 0.632.11
-[^14]: All’interno di tale Parte la lavorazione o la trasformazione di tale prodotto può essere svolta in diverse imprese.
+[^1]: Gli all. non sono pubblicati nella RU. I testi originali dell’Acc. e gli all. possono essere ottenuti presso l’Ufficio federale delle costruzioni e della logistica, Vendita di pubblicazioni, 3003 Berna. È inoltre disponibile sul sito Internet del Segretariato di Stato dell’economia: www.seco.admin.ch/seco/it/home/Aussenwirtschaftspolitik_Wirtschaftliche_ Zusammenarbeit/Wirtschaftsbeziehungen/Freihandelsabkommen/partner_fha/ partner_weltweit/china/Abkommenstexte.html.
+[^2]: Art. 1 cpv. 1 lett. a del DF del 20 mar. 2014 (RU 2014 1315).
+[^3]: RS 0.632.20
+[^4]: RS 0.632.20, Allegato 1A.1
+[^5]: RS 0.632.20, Allegato 1B
+[^6]: Ai fini del presente Acc., per «giorni» si intendono i giorni di calendario.
+[^7]: RS 0.631.112.514
+[^8]: RS 0.632.20, Allegato 1A.8
+[^9]: RS 0.632.20, Allegato 1A.13
+[^10]: RS 0.632.20, Allegato 1B
+[^11]: RS 0.632.20, Allegato 1A.9
+[^12]: RS 0.632.11
+[^13]: All’interno di tale Parte la lavorazione o la trasformazione di tale prodotto può essere svolta in diverse imprese.
+[^14]: Nuovo testo giusta la Dec. del Comitato misto Svizzera – Cina del 14 set. 2016, in vigore dal 1° set. 2021 (RU 2021 471).
 [^15]: Per maggiore sicurezza un importatore, esportatore o produttore può presentare richiesta di una decisione anticipata attraverso un rappresentante debitamente autorizzato.
 [^16]: Chi richiede una decisione anticipata alle autorità doganali cinesi viene registrato da queste ultime.
 [^17]: La Svizzera applica dazi in base al peso e alla quantità piuttosto che secondo il principio ad valorem (notifica all’OMC del 28 agosto 1995 G/VAL/N/1/CHE/1).
