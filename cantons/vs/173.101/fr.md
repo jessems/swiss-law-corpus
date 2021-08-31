@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "173.101"
 title: "Reglement der Staatsanwaltschaft des Kantons Wallis"
 lang: "fr"
-version: "2017-06-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/173.101/versions/2318/show_as_json"
+version: "2021-09-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/173.101/versions/2983/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19474"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Règlement<br>du ministère public du canton du Valais
 
-du 03.01.2011 (état 01.06.2017)
+du 03.01.2011 (état 01.09.2021)
 
 Le bureau du ministère public du canton du Valais
 
@@ -71,7 +71,7 @@ arrête:
 
 ###### Art. 2d \* Démission des magistrats
 
-<sup>1</sup> Les procureurs et substituts peuvent présenter leur démission en tout temps auprès de l'autorité de nomination. Ils observent un préavis de six mois pour la fin d'un mois.
+<sup>1</sup> Les procureurs et substituts peuvent présenter leur démission en tout temps auprès de l’autorité de nomination. Ils observent un préavis de 6 mois pour la fin d’un mois. \*
 
 <sup>2</sup> L'autorité de nomination peut réduire ce délai.
 
@@ -100,7 +100,7 @@ arrête:
 
 <sup>3</sup> Le procureur général peut nommer un coordinateur cantonal pour des domaines spécialisés.
 
-<sup>4</sup> Le bureau du ministère public désigne les procureurs qui assument les tâches du ministère public des mineurs (art. 21 de la procédure pénale applicable aux mineurs; art. 26 al. 2 let. c LOJ).
+<sup>4</sup> Le bureau du ministère public désigne les procureurs qui assument les tâches du ministère public des mineurs (art. 21 de la loi fédérale sur la procédure pénale applicable aux mineurs et 26b al. 2 LOJ). \*
 
 ###### Art. 6 Remplacements
 
@@ -128,7 +128,7 @@ arrête:
 
 <sup>1</sup> Le procureur général précise dans des directives les règles relatives à la collaboration des procureurs avec la police.
 
-###### Art. 10 Permanence (Service de piquet)
+###### Art. 10 Permanence (service de piquet) \*
 
 <sup>1</sup> Les procureurs des offices régionaux assument la permanence à tour de rôle. Le procureur général peut également ordonner une permanence de l'office central.
 
@@ -136,11 +136,11 @@ arrête:
 
 ###### Art. 11 Entraide judiciaire internationale
 
-<sup>1</sup> Le procureur général arrête les directives relatives aux exigences prévalant dans les commissions rogatoires en matière d'entraide judiciaire internationale (art. 16 LACP et art. 354 ss CPP).
+<sup>1</sup> Le procureur général arrête les directives relatives aux exigences prévalant dans les commissions rogatoires en matière d'entraide judiciaire internationale (art. 16 LACPP et 54 ss CPP). \*
 
 ###### Art. 12 Entraide judiciaire nationale
 
-<sup>1</sup> Les requêtes d'entraide judiciaire nationales se font en principe par voie de communication directe entre les ministères publics concernés (art. 15 al.1 LACCP et art. 46 CPP).
+<sup>1</sup> Les requêtes d'entraide judiciaire nationales se font en principe par voie de communication directe entre les ministères publics concernés (art. 15 al. 1 LACPP et 46 CPP). \*
 
 <sup>2</sup> Le procureur général arrête des directives spécifiques à ce sujet.
 
@@ -194,11 +194,11 @@ arrête:
 
 <sup>7</sup> Ne sont pas soumis à autorisation la publication d'ouvrages scientifiques, la participation à des projets scientifiques, l'activité de conférencier à l'occasion de manifestations scientifiques, la collaboration à des commissions scientifiques ou à des conférences, les conseils juridiques fournis par complaisance au sein du cercle familial ou au profit de personnes privées ainsi que des activités privées de type artistique ou scientifique. Toutefois, de telles activités ne sauraient entraver le travail de la fonction.
 
-<sup>8</sup> Si l'indemnité annuelle nette provenant des activités accessoires est supérieure au montant représentant les 20 pour cent du revenu annuel de travail, l'excédent devra être versé à la caisse de l'Etat. Cette obligation de cession ne vaut pas pour l'indemnité de travaux qui sont fournis durant le temps libre en cas d'emploi à temps partiel ou durant le congé octroyé ni pour celle provenant de droits d'auteur ou de licence qui découlent d'une activité artistique ou scientifique privée.
+<sup>8</sup> Si l'indemnité annuelle nette provenant des activités accessoires est supérieure au montant représentant les 20 pour cent du revenu annuel net de travail, l'excédent devra être versé à la caisse de l'Etat. Cette obligation de cession ne vaut pas pour l'indemnité de travaux qui sont fournis durant le temps libre en cas d'emploi à temps partiel ou durant le congé octroyé ni pour celle provenant de droits d'auteur ou de licence qui découlent d'une activité artistique ou scientifique privée. \*
 
-###### Art. 18a \* Registre des liens d'intérêt
+###### Art. 18a \* Registre des liens d'intérêts \*
 
-<sup>1</sup> Le registre des liens d'intérêt des magistrats du Ministère public comprend:
+<sup>1</sup> Le registre des liens d'intérêts des magistrats du ministère public comprend: \*
 
 - a) son appartenance aux organes de direction ou de surveillance de corporations, entreprises, établissements ou fondations de droit privé ou de droit public;
 - b) les fonctions qu'il occupe au sein de commissions ou d'autres organes de la Confédération, du canton et des communes;
@@ -250,7 +250,7 @@ arrête:
 
 <sup>1</sup> Afin de garantir une lutte uniforme contre la criminalité, le procureur général émet des recommandations relatives à la fixation de la peine dans le domaine des infractions de masse telles la circulation routière, les stupéfiants, le droit des étrangers, la pornographie sur internet, etc.
 
-<sup>2</sup> Il s'inspire pour ce faire notamment des recommandations relatives à la fixation de la peine de la Conférence des autorités de poursuite pénale de la Suisse (CAPS) et de la Conférence des directeurs de département cantonaux de justice et de police (CCDJP).
+<sup>2</sup> Il s'inspire pour ce faire notamment des recommandations relatives à la fixation de la peine de la Conférence des procureurs de Suisse (CPS) et de la Conférence des directeurs de département cantonaux de justice et de police (CCDJP). \*
 
 <sup>3</sup> Le procureur général peut fixer des priorités en matière de poursuite pénale.
 
@@ -260,7 +260,7 @@ arrête:
 
 <sup>1</sup> Le ministère public peut attirer l'attention des autorités, qui doivent pouvoir accéder au dossier pénal pour exercer leur devoir de surveillance légale, de leur droit de consulter le dossier au sens de l'article 101 alinéa 2 CPP.
 
-<sup>2</sup> La décision relative à la consultation des dossiers (art. 102/108 CPP) ou à l'information d'autorités (art. 75 CPP, art. 22 al. 2 de la loi sur l'information du public, la protection des données et l'archivage du 9 octobre 2008; LIPDA) revêt en règle générale la forme d'une décision sujette à recours (art. 80 et 393 CPP).
+<sup>2</sup> La décision relative à la consultation des dossiers (art. 102 et 108 CPP) ou à l'information d'autorités (art. 75 CPP et 22 al. 3 de la loi sur l'information du public, la protection des données et l'archivage; LIPDA) revêt en règle générale la forme d'une décision sujette à recours (art. 80 et 393 CPP). \*
 
 ###### Art. 24 Information du public
 
@@ -292,25 +292,39 @@ arrête:
 
 - a) contrôle l'application des dispositions relatives à l'archivage;
 - b) arrête les directives nécessaires pour la mise en oeuvre de l'archivage;
-- c) consulte, en cas de besoin, les archives cantonales en leur qualité d'organe spécialisé.
+- c) \* consulte, en cas de besoin, les archives de l'Etat du Valais en leur qualité d'organe spécialisé.
 
-###### Art. 26 Dossiers ayant valeur archivistique et durée de conservation
+###### Art. 26 Durée de conservation des dossiers \*
 
-<sup>1</sup> Les dossiers pénaux suivants sont conservés dans les archives du ministère public pendant dix ans à compter à partir de la liquidation définitive de la procédure (art. 369 CP et 103 al. 1 CPP):
+<sup>1</sup> En principe, les dossiers pénaux sont conservés au moins jusqu'à l'expiration des délais de prescription de l'action pénale et de la peine (art. 103 al. 1 CPP). \*
 
-- a) les dossiers des procédures liquidées par décision de non-entrée en matière, par décision de classement ou par ordonnance pénale, qui ne sont pas restitués aux parties (art. 103 al. 2 CPP);
-- b) les dossiers relatifs aux décisions ultérieures indépendantes (art. 363 al. 2 CPP);
-- c) les dossiers constitués dans des procédures relatives à la délimitation de la compétence et à la fixation du for ainsi qu'en matière d'entraide judiciaire;
+- a) \* …
+- b) \* …
+- c) \* …
 
-<sup>2</sup> Les dossiers administratifs importants pour l'historique et l'évolution du ministère public sont archivés dans la mesure où ils ont valeur archivistique.
+<sup>2</sup> Les dossiers pénaux suivants sont toutefois conservés dans les archives du ministère public pendant 20 ans à compter de la liquidation définitive de la procédure: \*
 
-<sup>3</sup> Les demandes tendant à obtenir la consultation des dossiers sont également archivées.
+- a) \* les dossiers des procédures liquidées par ordonnances de non-entrée en matière, par ordonnances de classement ou par ordonnances pénales, qui ne sont pas restitués aux parties (art. 103 al. 2 CPP);
+- b) \* les dossiers relatifs aux ordonnances ultérieures indépendantes (art. 363 al. 2 CPP);
+- c) \* les dossiers constitués dans des procédures relatives à la délimitation de la compétence et à la fixation du for ainsi qu’en matière d’entraide judiciaire.
 
-###### Art. 27 Destruction ou transfert aux archives cantonales
+<sup>3</sup> Dans la mesure où ils ont une valeur archivistique, les dossiers pénaux présentant un intérêt historique ou scientifique sont conservés pendant 30 ans. Ont une valeur archivistique notamment les dossiers d’homicide, ainsi que ceux dans lesquels la prescription est de 30 ans. \*
 
-<sup>1</sup> Le délai de conservation de l'article 26 alinéa 1 du présent règlement écoulé, le dossier concerné sera détruit.
+<sup>4</sup> Les dossiers imprescriptibles font l’objet d’un traitement archivistique spécifique. Ils ont une durée de conservation indéterminée afin de permettre une éventuelle reprise de la procédure. \*
 
-<sup>2</sup> Les dossiers qui ont une valeur historique ou qui présentent un intérêt scientifique seront proposés, après l'écoulement du délai de conservation, aux archives cantonales (art. 42 LIPDA).
+<sup>5</sup> Les dossiers administratifs importants pour l’historique et l’évolution du ministère public sont archivés dans la mesure où ils ont une valeur archivistique. \*
+
+###### Art. 27 Destruction ou transfert aux archives de l’Etat du Valais \*
+
+<sup>1</sup> Le délai de conservation de l’article 26 écoulé, les dossiers ne devant pas être versés aux archives de l’Etat du Valais sont détruits. \*
+
+<sup>2</sup> A l’exception des dossiers liquidés par ordonnances pénales, ceux qui ont une valeur archivistique sont versés, après l’écoulement du délai de conservation de 30 ans, aux archives de l’Etat du Valais (art. 42 LIPDA). \*
+
+<sup>3</sup> Les dossiers liquidés par ordonnances pénales sont détruits après le délai de conservation de 20 ans pour les cas ordinaires et de 30 ans pour ceux qui ont une valeur archivistique. \*
+
+<sup>4</sup> La destruction de tout dossier est soumise à l’autorisation préalable des archives de l’Etat du Valais. \*
+
+<sup>5</sup> A des fins historiques, un échantillonnage de dossiers est, en outre, versé aux archives de l’Etat du Valais après le délai de conservation de l’article 26. Il comprend les 5 premiers dossiers liquidés chaque mois dans chaque office indépendamment du type d’affaires. Les causes transmises aux tribunaux ne sont pas comprises dans cet échantillonnage. \*
 
 ###### Art. 28 Consultation des dossiers archivés
 
@@ -336,6 +350,35 @@ RCV BO/Abl. 2/2011
 | 01.06.2017 | 01.06.2017 | Art. 2c | introduit | BO/Abl. 24/2017 |
 | 01.06.2017 | 01.06.2017 | Art. 2d | introduit | BO/Abl. 24/2017 |
 | 01.06.2017 | 01.06.2017 | Art. 18a | introduit | BO/Abl. 24/2017 |
+| 01.09.2021 | 01.09.2021 | Art. 2d al. 1 | modifié | RO/AGS 2021-154 |
+| 01.09.2021 | 01.09.2021 | Art. 5 al. 4 | modifié | RO/AGS 2021-154 |
+| 01.09.2021 | 01.09.2021 | Art. 10 | titre modifié | RO/AGS 2021-154 |
+| 01.09.2021 | 01.09.2021 | Art. 11 al. 1 | modifié | RO/AGS 2021-154 |
+| 01.09.2021 | 01.09.2021 | Art. 12 al. 1 | modifié | RO/AGS 2021-154 |
+| 01.09.2021 | 01.09.2021 | Art. 18 al. 8 | modifié | RO/AGS 2021-154 |
+| 01.09.2021 | 01.09.2021 | Art. 18a | titre modifié | RO/AGS 2021-154 |
+| 01.09.2021 | 01.09.2021 | Art. 18a al. 1 | modifié | RO/AGS 2021-154 |
+| 01.09.2021 | 01.09.2021 | Art. 22 al. 2 | modifié | RO/AGS 2021-154 |
+| 01.09.2021 | 01.09.2021 | Art. 23 al. 2 | modifié | RO/AGS 2021-154 |
+| 01.09.2021 | 01.09.2021 | Art. 25 al. 5, c) | modifié | RO/AGS 2021-154 |
+| 01.09.2021 | 01.09.2021 | Art. 26 | titre modifié | RO/AGS 2021-154 |
+| 01.09.2021 | 01.09.2021 | Art. 26 al. 1 | modifié | RO/AGS 2021-154 |
+| 01.09.2021 | 01.09.2021 | Art. 26 al. 1, a) | abrogé | RO/AGS 2021-154 |
+| 01.09.2021 | 01.09.2021 | Art. 26 al. 1, b) | abrogé | RO/AGS 2021-154 |
+| 01.09.2021 | 01.09.2021 | Art. 26 al. 1, c) | abrogé | RO/AGS 2021-154 |
+| 01.09.2021 | 01.09.2021 | Art. 26 al. 2 | modifié | RO/AGS 2021-154 |
+| 01.09.2021 | 01.09.2021 | Art. 26 al. 2, a) | introduit | RO/AGS 2021-154 |
+| 01.09.2021 | 01.09.2021 | Art. 26 al. 2, b) | introduit | RO/AGS 2021-154 |
+| 01.09.2021 | 01.09.2021 | Art. 26 al. 2, c) | introduit | RO/AGS 2021-154 |
+| 01.09.2021 | 01.09.2021 | Art. 26 al. 3 | modifié | RO/AGS 2021-154 |
+| 01.09.2021 | 01.09.2021 | Art. 26 al. 4 | introduit | RO/AGS 2021-154 |
+| 01.09.2021 | 01.09.2021 | Art. 26 al. 5 | introduit | RO/AGS 2021-154 |
+| 01.09.2021 | 01.09.2021 | Art. 27 | titre modifié | RO/AGS 2021-154 |
+| 01.09.2021 | 01.09.2021 | Art. 27 al. 1 | modifié | RO/AGS 2021-154 |
+| 01.09.2021 | 01.09.2021 | Art. 27 al. 2 | modifié | RO/AGS 2021-154 |
+| 01.09.2021 | 01.09.2021 | Art. 27 al. 3 | introduit | RO/AGS 2021-154 |
+| 01.09.2021 | 01.09.2021 | Art. 27 al. 4 | introduit | RO/AGS 2021-154 |
+| 01.09.2021 | 01.09.2021 | Art. 27 al. 5 | introduit | RO/AGS 2021-154 |
 
 # Tableau des modifications par disposition
 
@@ -346,4 +389,33 @@ RCV BO/Abl. 2/2011
 | Art. 2b | 01.06.2017 | 01.06.2017 | introduit | BO/Abl. 24/2017 |
 | Art. 2c | 01.06.2017 | 01.06.2017 | introduit | BO/Abl. 24/2017 |
 | Art. 2d | 01.06.2017 | 01.06.2017 | introduit | BO/Abl. 24/2017 |
+| Art. 2d al. 1 | 01.09.2021 | 01.09.2021 | modifié | RO/AGS 2021-154 |
+| Art. 5 al. 4 | 01.09.2021 | 01.09.2021 | modifié | RO/AGS 2021-154 |
+| Art. 10 | 01.09.2021 | 01.09.2021 | titre modifié | RO/AGS 2021-154 |
+| Art. 11 al. 1 | 01.09.2021 | 01.09.2021 | modifié | RO/AGS 2021-154 |
+| Art. 12 al. 1 | 01.09.2021 | 01.09.2021 | modifié | RO/AGS 2021-154 |
+| Art. 18 al. 8 | 01.09.2021 | 01.09.2021 | modifié | RO/AGS 2021-154 |
 | Art. 18a | 01.06.2017 | 01.06.2017 | introduit | BO/Abl. 24/2017 |
+| Art. 18a | 01.09.2021 | 01.09.2021 | titre modifié | RO/AGS 2021-154 |
+| Art. 18a al. 1 | 01.09.2021 | 01.09.2021 | modifié | RO/AGS 2021-154 |
+| Art. 22 al. 2 | 01.09.2021 | 01.09.2021 | modifié | RO/AGS 2021-154 |
+| Art. 23 al. 2 | 01.09.2021 | 01.09.2021 | modifié | RO/AGS 2021-154 |
+| Art. 25 al. 5, c) | 01.09.2021 | 01.09.2021 | modifié | RO/AGS 2021-154 |
+| Art. 26 | 01.09.2021 | 01.09.2021 | titre modifié | RO/AGS 2021-154 |
+| Art. 26 al. 1 | 01.09.2021 | 01.09.2021 | modifié | RO/AGS 2021-154 |
+| Art. 26 al. 1, a) | 01.09.2021 | 01.09.2021 | abrogé | RO/AGS 2021-154 |
+| Art. 26 al. 1, b) | 01.09.2021 | 01.09.2021 | abrogé | RO/AGS 2021-154 |
+| Art. 26 al. 1, c) | 01.09.2021 | 01.09.2021 | abrogé | RO/AGS 2021-154 |
+| Art. 26 al. 2 | 01.09.2021 | 01.09.2021 | modifié | RO/AGS 2021-154 |
+| Art. 26 al. 2, a) | 01.09.2021 | 01.09.2021 | introduit | RO/AGS 2021-154 |
+| Art. 26 al. 2, b) | 01.09.2021 | 01.09.2021 | introduit | RO/AGS 2021-154 |
+| Art. 26 al. 2, c) | 01.09.2021 | 01.09.2021 | introduit | RO/AGS 2021-154 |
+| Art. 26 al. 3 | 01.09.2021 | 01.09.2021 | modifié | RO/AGS 2021-154 |
+| Art. 26 al. 4 | 01.09.2021 | 01.09.2021 | introduit | RO/AGS 2021-154 |
+| Art. 26 al. 5 | 01.09.2021 | 01.09.2021 | introduit | RO/AGS 2021-154 |
+| Art. 27 | 01.09.2021 | 01.09.2021 | titre modifié | RO/AGS 2021-154 |
+| Art. 27 al. 1 | 01.09.2021 | 01.09.2021 | modifié | RO/AGS 2021-154 |
+| Art. 27 al. 2 | 01.09.2021 | 01.09.2021 | modifié | RO/AGS 2021-154 |
+| Art. 27 al. 3 | 01.09.2021 | 01.09.2021 | introduit | RO/AGS 2021-154 |
+| Art. 27 al. 4 | 01.09.2021 | 01.09.2021 | introduit | RO/AGS 2021-154 |
+| Art. 27 al. 5 | 01.09.2021 | 01.09.2021 | introduit | RO/AGS 2021-154 |
