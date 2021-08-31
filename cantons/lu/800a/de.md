@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "800a"
 title: "Spitalgesetz"
 lang: "de"
-version: "2020-06-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/800a/versions/3577/show_as_json"
+version: "2021-09-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/800a/versions/3798/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11625"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Spitalgesetz
 
-vom 11.09.2006 (Stand 01.06.2020)
+vom 11.09.2006 (Stand 01.09.2021)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -141,7 +141,7 @@ beschliesst:
 
 ###### § 6g \* Datenschutz
 
-<sup>1</sup> Soweit dieses Gesetz keine besonderen Bestimmungen über den Datenschutz enthält, kommen bei der Bearbeitung von Personendaten die Bestimmungen des Datenschutzgesetzes vom 2. Juli 1990[^5] zur Anwendung.
+<sup>1</sup> Soweit dieses Gesetz keine besonderen Bestimmungen über den Datenschutz enthält, kommen bei der Bearbeitung von Personendaten die Bestimmungen des Kantonalen Gesetzes über den Schutz von Personendaten (Kantonales Datenschutzgesetz) vom 2. Juli 1990[^5] zur Anwendung. \*
 
 <sup>2</sup> Das medizinische Personal der Listenspitäler ist in Bezug auf die Datenbekanntgabe nach diesem Gesetz vom Berufsgeheimnis nach Artikel 321 des Schweizerischen Strafgesetzbuches[^6] befreit, soweit es diesem untersteht.
 
@@ -439,6 +439,7 @@ K 2006 2129 | G 2007 95
 | § 6f | 12.09.2011 | 01.01.2012 | eingefügt | G 2011 290 |
 | Titel 2.3 | 12.09.2011 | 01.01.2012 | eingefügt | G 2011 290 |
 | § 6g | 12.09.2011 | 01.01.2012 | eingefügt | G 2011 290 |
+| § 6g Abs. 1 | 10.05.2021 | 01.09.2021 | geändert | G 2021-054 |
 | § 6h | 12.09.2011 | 01.01.2012 | eingefügt | G 2011 290 |
 | § 6i | 12.09.2011 | 01.01.2012 | eingefügt | G 2011 290 |
 | § 6j | 12.09.2011 | 01.01.2012 | eingefügt | G 2011 290 |
@@ -658,6 +659,7 @@ K 2006 2129 | G 2007 95
 | 27.01.2020 | 01.06.2020 | § 36 Abs. 2 | aufgehoben | G 2020-032 |
 | 27.01.2020 | 01.06.2020 | § 36 Abs. 3 | aufgehoben | G 2020-032 |
 | 27.01.2020 | 01.06.2020 | § 39 Abs. 1 | geändert | G 2020-032 |
+| 10.05.2021 | 01.09.2021 | § 6g Abs. 1 | geändert | G 2021-054 |
 
 [^1]: GR 2006 968
 [^2]: SRL Nr. 800. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
