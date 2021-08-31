@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "740.100"
 title: "Legge cantonale sull’energia"
 lang: "it"
-version: "2020-12-04"
-source: "https://www.lexfind.ch/tolv/192162/it"
+version: "2021-09-01"
+source: "https://www.lexfind.ch/tolv/208340/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20546"
 format: "pdf"
 ---
@@ -30,7 +30,7 @@ sufficiente, sicuro, economico e compatibile con le esigenze di protezione dell�
 a) l’impiego parsimonioso e razionale dell’energia;
 b) lo sviluppo e l’utilizzazione delle fonti energetiche rinnovabili;
 c) la riduzione della dipendenza dalle fonti energetiche importate;
-d) il ruolo dell’AET.
+d) il ruolo dell’Azienda elettrica ticinese (AET).3
 Campo di applicazione
 Art. 2
 La legge si applica al campo della produzione, della distribuzione e dell’utilizzazione
@@ -39,13 +39,13 @@ TITOLO II
 Pianificazione energetica
 Politica energetica cantonale e comunale
 1La politica energetica del Cantone è stabilita nel Piano energetico cantonale in modo
-Art. 33
+Art. 34
 coordinato con le altre politiche settoriali.
 2I Comuni possono elaborare dei piani energetici comunali.
 Piano energetico cantonale (PEC)
-a) contenuti4
+a) contenuti5
 1Il PEC:
-Art. 45
+Art. 46
 a) stabilisce gli indirizzi della politica energetica cantonale;
 b) fissa gli obiettivi per ogni settore del sistema energetico (obiettivi settoriali) sulla base di
 specifiche schede;
@@ -54,12 +54,12 @@ gli strumenti atti a raggiungere gli obiettivi settoriali,
 lo scenario energetico determinato dall’adozione di questi strumenti,
 le autorità che sono tenute ad attuarlo e
 i soggetti a cui esso si applica.
-
 Titolo modificato dalla L 5.11.2014; in vigore dal 1.2.2015 - BU 2015, 3.
 RS 730.0
-3 Art. modificato dalla L 29.11.2010; in vigore dal 1.2.2011 - BU 2011, 70.
-4 Nota marginale modificata dalla L 29.11.2010; in vigore dal 1.2.2011 - BU 2011, 70.
-5 Art. modificato dalla L 29.11.2010; in vigore dal 1.2.2011 - BU 2011, 70.
+3 Lett. modificata dalla L 4.5.2021; in vigore dal 1.9.2021 - BU 2021, 254.
+4 Art. modificato dalla L 29.11.2010; in vigore dal 1.2.2011 - BU 2011, 70.
+5 Nota marginale modificata dalla L 29.11.2010; in vigore dal 1.2.2011 - BU 2011, 70.
+6 Art. modificato dalla L 29.11.2010; in vigore dal 1.2.2011 - BU 2011, 70.
 1
 2
 
@@ -70,9 +70,9 @@ RS 730.0
 sull’evoluzione della produzione, dell’approvvigionamento, della distribuzione e dei consumi di
 energia.
 
-b) procedura6
+b) procedura7
 1Il Consiglio di Stato, sentiti i Comuni, gli altri enti pubblici e quelli privati che svolgono
-Art. 57
+Art. 58
 attività rientranti nel campo di applicazione di questa legge nonché le organizzazioni interessate,
 elabora e aggiorna il PEC.
 2Il PEC è sottoposto al Gran Consiglio ogni quattro anni, di regola in occasione della prima
@@ -82,7 +82,7 @@ Stato, che è tenuto a modificarlo nel senso indicato dalla discussione parlamen
 di emendamenti è esclusa.
 4Il PEC è pubblico.
 c) obbligo di collaborare
-Art. 5a8 1Le imprese del settore (produttori, importatori, esportatori, commercianti e distributori di
+Art. 5a9 1Le imprese del settore (produttori, importatori, esportatori, commercianti e distributori di
 energia) che esercitano la loro attività nel Cantone e i consumatori pubblici sono tenuti a fornire le
 informazioni necessarie per l’allestimento e l’aggiornamento del Piano energetico cantonale.
 2Informazioni supplementari possono essere raccolte su un campione di consumatori privati
@@ -90,39 +90,39 @@ disponibili a fornire i dati richiesti; sono garantite la discrezione e la tutel
 e degli affari.
 Indirizzi per la produzione di energia elettrica
 a) fonti rinnovabili
-Art. 5b9 1Il solare fotovoltaico è da promuovere prioritariamente sugli edifici; non sono ammessi
+Art. 5b10 1Il solare fotovoltaico è da promuovere prioritariamente sugli edifici; non sono ammessi
 impianti su superfici lacustri naturali o artificiali.
 2La realizzazione di parchi eolici è possibile laddove l’impatto sul paesaggio sia sostenibile e le
 condizioni di allacciamento alla rete elettrica e le vie d’accesso lo permettano.
 b) idroelettrico
-Art. 5c10 1Le centrali idroelettriche con potenza inferiore ai 10 MW sono da promuovere alle
+Art. 5c11 1Le centrali idroelettriche con potenza inferiore ai 10 MW sono da promuovere alle
 condizioni stabilite nel Piano direttore e prioritariamente sfruttando infrastrutture esistenti.
 2È ammessa unicamente la realizzazione di impianti di pompaggio-turbinaggio di piccola-media
 potenza per la regolazione della rete cantonale e nazionale.
 c) obbligo della cogenerazione
-Art. 5d11 1La produzione di energia elettrica da centrali a legna viene sostenuta solo se sussidiaria
+Art. 5d12 1La produzione di energia elettrica da centrali a legna viene sostenuta solo se sussidiaria
 alla produzione ed allo sfruttamento di energia termica.
 2La produzione di energia elettrica da impianti a biomassa (scarti organici) viene sostenuta solo se
 sussidiaria alla reimmissione nel ciclo naturale della materia organica.
 d) fonti non rinnovabili
-Art. 5e12 La produzione di energia elettrica da fonti non rinnovabili è ammessa solo nel caso di
+Art. 5e13 La produzione di energia elettrica da fonti non rinnovabili è ammessa solo nel caso di
 impianti a gas abbinati alla produzione ed allo sfruttamento di energia termica.
 Indirizzi per l’energia termica
 
 Nota marginale modificata dalla L 29.11.2010; in vigore dal 1.2.2011 - BU 2011, 70.
 Art. modificato dalla L 29.11.2010; in vigore dal 1.2.2011 - BU 2011, 70.
-8 Art. introdotto dalla L 29.11.2010; in vigore dal 1.2.2011 - BU 2011, 70.
-9 Art. introdotto dalla L 5.11.2014; in vigore dal 1.2.2015 - BU 2015, 3.
+9 Art. introdotto dalla L 29.11.2010; in vigore dal 1.2.2011 - BU 2011, 70.
 10 Art. introdotto dalla L 5.11.2014; in vigore dal 1.2.2015 - BU 2015, 3.
 11 Art. introdotto dalla L 5.11.2014; in vigore dal 1.2.2015 - BU 2015, 3.
 12 Art. introdotto dalla L 5.11.2014; in vigore dal 1.2.2015 - BU 2015, 3.
-6
+13 Art. introdotto dalla L 5.11.2014; in vigore dal 1.2.2015 - BU 2015, 3.
 7
+8
 
 2
 
 740.100
-Art. 5f13 Le reti di teleriscaldamento sono da realizzare prioritariamente rispetto ad una rete
+Art. 5f14 Le reti di teleriscaldamento sono da realizzare prioritariamente rispetto ad una rete
 capillare del gas o, a dipendenza dell’idoneità della zona e della situazione della distribuzione del gas,
 in modo complementare.
 TITOLO III
@@ -131,8 +131,8 @@ Informazione e consulenza
 Art. 6
 Il Cantone promuove, singolarmente o in collaborazione con Aziende, Associazioni
 professionali o Comuni, l’informazione, la consulenza e l’aggiornamento professionale.
-Incentivi14
-Art. 715
+Incentivi15
+Art. 716
 Il Cantone, in base agli obiettivi fissati dalla politica energetica definita nel Piano energetico
 cantonale e nei suoi periodici aggiornamenti, promuove mediante aiuti finanziari l’impiego
 parsimonioso e razionale dell’energia (efficienza ed efficacia energetica), in particolare nel parco
@@ -143,18 +143,18 @@ Art. 8
 Il Cantone può favorire lo sviluppo di nuove tecnologie per l’impiego parsimonioso e
 razionale dell’energia e per l’utilizzazione delle fonti energetiche indigene rinnovabili, sostenendo la
 ricerca e la realizzazione di impianti pilota e a scopo dimostrativo.
-Finanziamento16
-Art. 8a17 1I provvedimenti di promozione previsti dalla presente legge, in particolare nel settore
+Finanziamento17
+Art. 8a18 1I provvedimenti di promozione previsti dalla presente legge, in particolare nel settore
 dell’efficienza ed efficacia energetiche negli edifici e della produzione e distribuzione di energia
 termica, sono finanziati mediante un credito quadro di regola quadriennale stanziato dal Gran
-Consiglio con decreto legislativo sottoposto a referendum facoltativo.18
+Consiglio con decreto legislativo sottoposto a referendum facoltativo.19
 2La ripartizione del credito quadro sui singoli anni viene stabilita dal Consiglio di Stato nel Piano
 finanziario degli investimenti.
 3Il Consiglio di Stato, nei limiti del credito quadro stanziato dal Gran Consiglio, è competente per la
 concessione dei singoli contributi o sussidi e per stabilire eventuali ordini di priorità.
 Fondo per le energie rinnovabili (FER)
 a) costituzione e finanziamento
-Art. 8b19 1È costituito un fondo cantonale destinato a favorire la realizzazione di nuovi impianti di
+Art. 8b20 1È costituito un fondo cantonale destinato a favorire la realizzazione di nuovi impianti di
 produzione di energia elettrica da fonte rinnovabile sul territorio cantonale nonché l’efficienza ed il
 risparmio energetici ai sensi della Legge federale sull’energia del 26 giugno 1998 (LEne).
 2Il fondo è alimentato come segue:
@@ -162,21 +162,21 @@ a) per ogni kWh della produzione annua effettiva di energia elettrica provenient
 partecipazione già acquisite da AET in centrali elettriche a carbone, il Cantone, se AET chiude i
 conti dell’anno precedente a quello corrente di prelievo con un risultato ordinario positivo, preleva
 un importo stabilito ogni 4 anni dal Gran Consiglio, non inferiore a 0.6 cts/kWh e non superiore
-alla quota massima stabilita dalle relative disposizioni federali (prelievo sulla produzione);20
+alla quota massima stabilita dalle relative disposizioni federali (prelievo sulla produzione);21
 b) per ogni kWh di energia elettrica erogata al consumatore finale, il Cantone preleva, per il tramite
 del gestore di rete e analogamente al prelievo federale, un importo non inferiore a 0.2 cts/kWh e
 non superiore a 0.5 cts/kWh, la cui entità e messa in vigore è decisa dal Gran Consiglio ogni
 quattro anni (prelievo sul consumo).
 Art. introdotto dalla L 5.11.2014; in vigore dal 1.2.2015 - BU 2015, 3.
 Nota marginale modificata dalla L 5.11.2014; in vigore dal 1.2.2015 - BU 2015, 3.
-15 Art. modificato dalla L 5.11.2014; in vigore dal 1.2.2015 - BU 2015, 3; precedente modifica: BU 2011, 69.
-16 Nota marginale introdotta dalla L 5.11.2014; in vigore dal 1.2.2015 - BU 2015, 3.
-17 Art. introdotto dalla L 29.11.2010; in vigore dal 1.2.2011 - BU 2011, 69.
-18 Cpv. modificato dalla L 5.11.2014; in vigore dal 1.2.2015 - BU 2015, 3.
-19 Art. introdotto dalla L 19.12.2013; in vigore dal 1.3.2014 - BU 2014, 123.
-20 Lett. modificata dalla L 12.12.2016; in vigore dal 1.3.2017 - BU 2017, 15.
-13
+16 Art. modificato dalla L 5.11.2014; in vigore dal 1.2.2015 - BU 2015, 3; precedente modifica: BU 2011, 69.
+17 Nota marginale introdotta dalla L 5.11.2014; in vigore dal 1.2.2015 - BU 2015, 3.
+18 Art. introdotto dalla L 29.11.2010; in vigore dal 1.2.2011 - BU 2011, 69.
+19 Cpv. modificato dalla L 5.11.2014; in vigore dal 1.2.2015 - BU 2015, 3.
+20 Art. introdotto dalla L 19.12.2013; in vigore dal 1.3.2014 - BU 2014, 123.
+21 Lett. modificata dalla L 12.12.2016; in vigore dal 1.3.2017 - BU 2017, 15.
 14
+15
 
 3
 
@@ -191,18 +191,18 @@ ogni singolo Comune.
 4I consumatori finali con un consumo superiore ad una determinata soglia fissata dal Consiglio di
 Stato sono esonerati dal prelievo sul consumo eccedente la soglia stessa.
 b) scopo
-Art. 8c21 Il fondo è destinato a finanziare:
+Art. 8c22 Il fondo è destinato a finanziare:
 a) la costruzione di impianti da parte dell’AET, da sola o in collaborazione con enti di diritto pubblico
 ticinesi;
-b) la costruzione di impianti fotovoltaici di proprietà pubblica o privata, con una potenza massima
-stabilita dal Consiglio di Stato in sede di regolamento;22
-c) l’acquisto di energia rinnovabile proveniente da nuovi impianti siti in Ticino di proprietà di enti di
-diritto pubblico ticinesi o di enti con sede sociale in Ticino, il cui capitale sociale sia detenuto per
-almeno il 50% da uno o più enti di diritto pubblico ticinesi;
-d) l’acquisto di energia rinnovabile da nuovi impianti privati siti in Ticino con una potenza installata
-di principio non superiore a 50 kW;
-e) progetti di ricerca innovativi nel campo energetico svolti da enti con sede in Ticino;
-f) interventi per promuovere l’efficienza e il risparmio energetico in Ticino;
+b) la costruzione di impianti per la produzione di energia elettrica da fonti rinnovabili di proprietà
+pubblica o privata, con le modalità stabilite dal Consiglio di Stato in sede di regolamento;23
+c) …24
+d) …25
+e) la ricerca da parte di enti con sede in Ticino, le analisi nel settore dell’energia e del clima
+contestualizzate al Ticino, gli studi di fattibilità per la valorizzazione delle risorse energetiche
+indigene e la realizzazione di progetti innovativi in territorio ticinese;26
+f) progetti di formazione continua e la consulenza nei settori della produzione di energia da fonti
+rinnovabili e dell’efficacia, dell’efficienza e del risparmio energetici;27
 g) se il supplemento al prelievo di cui all’art. 8b cpv. 3 è applicato, le attività dei Comuni,
 debitamente documentate, nell’ambito dell’efficienza e del risparmio energetico, in particolare
 per il risanamento del proprio parco immobiliare e di quello in comproprietà, per la costruzione di
@@ -211,35 +211,45 @@ costruzione di reti di teleriscaldamento alimentate prevalentemente con energie 
 l’implementazione di reti intelligenti (smartgrid), ivi compreso il sussidio di batterie per l’accumulo
 di energia, per incentivi a favore dei privati, delle aziende e degli enti pubblici e in genere per tutti
 gli altri provvedimenti adottati per promuovere un’utilizzazione più parsimoniosa e razionale
-dell’energia elettrica.23
+dell’energia elettrica.28
 c) rapporti con AET
-Art. 8d24 1Il Cantone acquisisce e cede a titolo gratuito ad AET l’energia elettrica acquistata a costo
-di remunerazione grazie al fondo (art. 8c lettera c e d) e i relativi certificati di origine.
-2AET fornisce il supporto tecnico e amministrativo per la gestione del fondo in relazione alle attività
-legate all’art. 8c lettere a), b), c), d).
+Art. 8d29 1Il Cantone acquisisce e cede a titolo gratuito all’AET l’energia elettrica acquistata a costo
+di remunerazione grazie al fondo e i relativi certificati di origine.30
+2L’AET fornisce il supporto tecnico e amministrativo per la gestione del fondo in relazione alle attività
+legate all’art. 8c lett. a) e b).31
 3AET gestisce fisicamente e commercializza, in proprio o in collaborazione con le aziende distributrici
 ticinesi, l’energia acquisita in base al capoverso 1.
 d) organizzazione
-Art. 8e25 1Le modalità di utilizzo del fondo e le condizioni di accesso ai finanziamenti di cui all’art.
+Art. 8e32 1Le modalità di utilizzo del fondo e le condizioni di accesso ai finanziamenti di cui all’art.
 8c, saranno definite dal Consiglio di Stato mediante apposito regolamento di applicazione.
-2Il Consiglio di Stato istituisce una Commissione consultiva, nella quale siano rappresentati i
+
+Art. introdotto dalla L 19.12.2013; in vigore dal 1.3.2014 - BU 2014, 123.
+Lett. modificata dalla L 4.5.2021; in vigore dal 1.9.2021 - BU 2021, 254; precedente modifica: BU 2017,
+15.
+24 Lett. abrogata dalla L 4.5.2021; in vigore dal 1.9.2021 - BU 2021, 254.
+25 Lett. abrogata dalla L 4.5.2021; in vigore dal 1.9.2021 - BU 2021, 254.
+26 Lett. modificata dalla L 4.5.2021; in vigore dal 1.9.2021 - BU 2021, 254.
+27 Lett. modificata dalla L 4.5.2021; in vigore dal 1.9.2021 - BU 2021, 254.
+28 Lett. modificata dalla L 12.12.2016; in vigore dal 1.3.2017 - BU 2017, 15.
+29 Art. introdotto dalla L 19.12.2013; in vigore dal 1.3.2014 - BU 2014, 123.
+30 Cpv. modificato dalla L 4.5.2021; in vigore dal 1.9.2021 - BU 2021, 254.
+31 Cpv. modificato dalla L 4.5.2021; in vigore dal 1.9.2021 - BU 2021, 254.
+32 Art. introdotto dalla L 19.12.2013; in vigore dal 1.3.2014 - BU 2014, 123.
+22
+23
+
+4
+
+740.100
+2Il
+
+Consiglio di Stato istituisce una Commissione consultiva, nella quale siano rappresentati i
 competenti servizi cantonali, l’AET, i Comuni, i gestori di rete, l’associazione TicinoEnergia, la SUPSI
 ed altri enti interessati.
 3La Commissione ha il compito, in particolare, di valutare e preavvisare i progetti e l’attività dei
 Comuni, nonché i relativi contributi alla costruzione, le remunerazioni dell’energia elettrica prodotta e
 la riversione ai Comuni degli introiti dedicati alla politica energetica comunale.
 TITOLO IV
-Art. introdotto dalla L 19.12.2013; in vigore dal 1.3.2014 - BU 2014, 123.
-Lett. modificata dalla L 12.12.2016; in vigore dal 1.3.2017 - BU 2017, 15.
-23 Lett. modificata dalla L 12.12.2016; in vigore dal 1.3.2017 - BU 2017, 15.
-24 Art. introdotto dalla L 19.12.2013; in vigore dal 1.3.2014 - BU 2014, 123.
-25 Art. introdotto dalla L 19.12.2013; in vigore dal 1.3.2014 - BU 2014, 123.
-21
-22
-
-4
-
-740.100
 Provvedimenti
 CAPITOLO I
 Provvedimenti sull’utilizzazione dell’energia
@@ -269,45 +279,39 @@ Il Consiglio di Stato fissa le norme tecniche, i limiti di potenza, i criteri di
 eventuali deroghe, nonché le procedure di autorizzazione relativi alle norme del presente capitolo.
 CAPITOLO II
 Provvedimenti sulla distribuzione dell’energia in rete
-Art. 13-14 …26
+Art. 13-14 …33
 Art. 15
-…27
+…34
 TITOLO V
 Attuazione
-Disposizioni esecutive28
-Art. 1629 1Il Consiglio di Stato esercita tutti i compiti necessari all’attuazione della presente legge.
+Disposizioni esecutive35
+Art. 1636 1Il Consiglio di Stato esercita tutti i compiti necessari all’attuazione della presente legge.
 Esso emana in particolare le disposizioni necessarie per il rilascio degli incentivi, segnatamente
 definendo le procedure, le autorità competenti e le condizioni per l’ottenimento degli incentivi.
 2Le procedure necessarie al rilascio degli incentivi e le elaborazioni dei dati ivi contenuti possono
 essere eseguite sia in forma elettronica sia in forma cartacea. La copia digitale del documento
+Art. abrogati dalla L 30.11.2009; in vigore dal 1.1.2010 - BU 2010, 17; precedente modifica: BU 2009, 54.
+Art. abrogato dalla L 30.11.2009; in vigore dal 1.1.2010 - BU 2010, 27; precedente modifica: BU 2009,
+54.
+35 Nota marginale modificata dalla L 23.9.2020; in vigore dal 4.12.2020 - BU 2020, 350.
+36 Art. modificato dalla L 23.9.2020; in vigore dal 4.12.2020 - BU 2020, 350.
+33
+34
+
+5
+
+740.100
 cartaceo, con le necessarie misure di sicurezza, è presunta equivalente all’originale cartaceo. In
 seguito l’originale cartaceo può essere distrutto.
 3Il Consiglio di Stato può delegare le proprie competenze alle unità amministrative subordinate e
 anche a enti terzi, in particolare all’AET.
 Municipi
 Art. 17
-
 I Municipi:
-
-Art. abrogati dalla L 30.11.2009; in vigore dal 1.1.2010 - BU 2010, 17; precedente modifica: BU 2009, 54.
-Art. abrogato dalla L 30.11.2009; in vigore dal 1.1.2010 - BU 2010, 27; precedente modifica: BU 2009,
-54.
-28 Nota marginale modificata dalla L 23.9.2020; in vigore dal 4.12.2020 - BU 2020, 350.
-29 Art. modificato dalla L 23.9.2020; in vigore dal 4.12.2020 - BU 2020, 350.
-26
-27
-
-5
-
-740.100
-a)
-b)
-
-allestiscono il catasto degli impianti soggetti alle norme della legislazione federale e cantonale
+a) allestiscono il catasto degli impianti soggetti alle norme della legislazione federale e cantonale
 sull’energia;
-designano le persone autorizzate ad eseguire i controlli secondo le modalità stabilite dal
+b) designano le persone autorizzate ad eseguire i controlli secondo le modalità stabilite dal
 Consiglio di Stato per decreto esecutivo e fissano le relative tasse.
-
 Proprietari
 1I proprietari sono tenuti a gestire i loro edifici e impianti conformemente alle possibilità
 Art. 18
@@ -318,7 +322,7 @@ b) consentire l’esecuzione di eventuali piccoli interventi connessi al control
 c) notificare al Municipio la messa in funzione di ogni nuovo impianto, le modifiche importanti, come
 pure tutti i dati necessari all’allestimento del catasto di cui all’articolo 17 lett. a).
 Ricorsi
-Art. 1930 1Contro le decisioni comunali è dato ricorso al Consiglio di Stato in conformità alla legge
+Art. 1937 1Contro le decisioni comunali è dato ricorso al Consiglio di Stato in conformità alla legge
 organica comunale del 10 marzo 1987.
 2Contro le decisioni del Dipartimento è dato ricorso al Consiglio di Stato.
 3Contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale cantonale amministrativo.
@@ -326,36 +330,49 @@ Disposizioni penali
 1I reati puniti dalla legislazione federale sull’energia sono perseguiti dall’autorità
 Art. 20
 giudiziaria.
-2…31
+2…38
 3Le infrazioni alla presente legge sono perseguite dal Dipartimento competente con la multa fino al
-massimo di fr. 10'000.--, è applicabile la legge del 20 aprile 2010 di procedura per le contravvenzioni.32
+massimo di fr. 10'000.--, è applicabile la legge del 20 aprile 2010 di procedura per le contravvenzioni.39
 TITOLO VI
 Disposizioni transitorie e finali
 Diritto transitorio
+1Le domande di costruzione pendenti al momento dell’entrata in vigore della presente
 Art. 21
-Le domande di costruzione pendenti al momento dell’entrata in vigore della presente legge
-sono trattate secondo il diritto anteriore.
+legge sono trattate secondo il diritto anteriore.
+2Il fondo per le energie rinnovabili (FER) garantisce il finanziamento dell’acquisto di energia
+rinnovabile proveniente da impianti che ne sono già al beneficio prima del 31 dicembre 2020.40
+3L’AET fornisce il supporto tecnico e amministrativo per la gestione del fondo in relazione alle attività
+di cui al cpv. 1.41
 Modifiche e abrogazioni
 1Sono abrogati il Decreto legislativo su alcuni provvedimenti in materia di risparmio
 Art. 22
 energetico del 6 settembre 1982, il relativo Regolamento di applicazione e il decreto legislativo
+Art. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 39; precedente modifica: BU 1997,
+218.
+38 Cpv. abrogato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 259; precedente modifica: BU 2009,
+39.
+39 Cpv. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 261; precedente modifica: BU 2004,
+390.
+40 Cpv. introdotto dalla L 4.5.2021; in vigore dal 1.9.2021 - BU 2021, 254.
+41 Cpv. introdotto dalla L 4.5.2021; in vigore dal 1.9.2021 - BU 2021, 254.
+37
+
+6
+
+740.100
 concernente il controllo delle immissioni di sostanze inquinanti e delle perdite energetiche degli
 impianti di combustione e del loro funzionamento del 6 settembre 1982.
-2…33
+2…42
 Entrata in vigore
 1Decorsi i termini per l’esercizio del diritto di referendum, la presente legge è pubblicata
 Art. 23
 nel Bollettino ufficiale delle leggi e degli atti esecutivi del Cantone.
-2Il Consiglio di Stato ne fissa la data di entrata in vigore.34
+2Il Consiglio di Stato ne fissa la data di entrata in vigore.43
 Pubblicata nel BU 1994, 105.
-Art. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 39; precedente modifica: BU 1997,
-218.
-31 Cpv. abrogato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 259; precedente modifica: BU 2009,
-39.
-32 Cpv. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 261; precedente modifica: BU 2004,
-390.
-33 Cpv. abrogato dalla L 23.9.2020; in vigore dal 4.12.2020 - BU 2020, 350.
-34 Entrata in vigore: 1° aprile 1994 - BU 1994, 105.
-30
 
-6
+42
+43
+
+Cpv. abrogato dalla L 23.9.2020; in vigore dal 4.12.2020 - BU 2020, 350.
+Entrata in vigore: 1° aprile 1994 - BU 1994, 105.
+7
