@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "140.1"
 title: "Gesetz über die Gemeinden"
 lang: "de"
-version: "2021-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/140.1/versions/6681/show_as_json"
+version: "2021-09-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/140.1/versions/6923/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5456"
 format: "lexwork"
 ---
@@ -15,9 +15,9 @@ Gesetz über die Gemeinden
 
 (GG)
 
-vom 25.09.1980 (Fassung in Kraft getreten am 01.01.2021)
+vom 25.09.1980 (Fassung in Kraft getreten am 01.09.2021)
 
-Der Grosse Rat des Kantons Freiburg[^1]
+Der Grosse Rat des Kantons Freiburg
 
 gestützt auf die Verfassung des Kantons Freiburg vom 16. Mai 2004;
 
@@ -102,7 +102,7 @@ beschliesst:
 
 <sup>1</sup> Die Gemeinde kann ihr Wappen im Rahmen der eidgenössischen und kantonalen Gesetzgebung ändern. Die Gemeinden, die fusionieren, wählen das Wappen der neuen Gemeinde im selben Rahmen.
 
-<sup>2</sup> Das Wappen und an ihm vorgenommene Änderungen werden dem Staatsrat nach Stellungnahme des für das Staatsarchiv zuständigen Amts[^2] zur Genehmigung unterbreitet.
+<sup>2</sup> Das Wappen und an ihm vorgenommene Änderungen werden dem Staatsrat nach Stellungnahme des für das Staatsarchiv zuständigen Amts[^1] zur Genehmigung unterbreitet.
 
 <sup>3</sup> Das Gemeindewappen ist gemäss Spezialgesetzgebung geschützt.
 
@@ -279,7 +279,7 @@ beschliesst:
 
 <sup>2<sup>bis</sup></sup> Das Gesuch um freiwillige Einführung nennt die Zahl der Generalräte innerhalb der Grenzen von Artikel 27.
 
-<sup>3</sup> Der Generalrat wird auf den Zeitpunkt der Gesamterneuerung der Gemeindebehörden eingesetzt, die der Abstimmung folgt. Die Einsetzung des Generalrats kann jedoch nur dann erfolgen, wenn die Abstimmung mindestens 6 Monate vor der Gesamterneuerung der Gemeindebehörden stattgefunden hat.[^3]
+<sup>3</sup> Der Generalrat wird auf den Zeitpunkt der Gesamterneuerung der Gemeindebehörden eingesetzt, die der Abstimmung folgt. Die Einsetzung des Generalrats kann jedoch nur dann erfolgen, wenn die Abstimmung mindestens 6 Monate vor der Gesamterneuerung der Gemeindebehörden stattgefunden hat.
 
 ###### Art. 27 Bestand
 
@@ -291,7 +291,7 @@ beschliesst:
 
 <sup>2</sup> Die Gemeinden können die Zahl der Generalräte in Abweichung von Absatz 1 auf 30 bis 80 Mitglieder festlegen.
 
-<sup>3</sup> Jede Änderung der Zahl der Generalräte, die vom Generalrat beschlossen oder durch eine Initiative beantragt wurde, kann nur erfolgen, wenn der Beschluss oder die Initiative mindestens 6 Monate vor der Gesamterneuerung der Gemeindebehörden in Kraft getreten, bzw. in der Volksabstimmung angenommen worden ist.[^4]
+<sup>3</sup> Jede Änderung der Zahl der Generalräte, die vom Generalrat beschlossen oder durch eine Initiative beantragt wurde, kann nur erfolgen, wenn der Beschluss oder die Initiative mindestens 6 Monate vor der Gesamterneuerung der Gemeindebehörden in Kraft getreten, bzw. in der Volksabstimmung angenommen worden ist.
 
 <sup>4</sup> Die Beschlüsse und die Abstimmungsergebnisse über die Zahl der Generalräte müssen dem Oberamtmann und dem Amt für Gemeinden mitgeteilt werden.
 
@@ -333,7 +333,7 @@ beschliesst:
 
 ###### Art. 32 Organisation – Vorsitz
 
-<sup>1</sup> Der Präsident und der Vizepräsident werden für eine Dauer von zwölf Monaten gewählt. Sie sind in der gleichen Legislaturperiode nicht wieder als solche wählbar.[^5]
+<sup>1</sup> Der Präsident und der Vizepräsident werden für eine Dauer von zwölf Monaten gewählt. Sie sind in der gleichen Legislaturperiode nicht wieder als solche wählbar.
 
 <sup>2</sup> Dem Präsidenten obliegen folgende Aufgaben:
 
@@ -523,7 +523,7 @@ unterliegen dem Referendum, wenn ein Zehntel der Aktivbürger der Gemeinde es sc
 
 <sup>2</sup> Die Gemeinden können die Grösse des Gemeinderats in Abweichung von Absatz 1 auf fünf, sieben oder neun Mitglieder festlegen. Die gesetzlichen Bestimmungen im Bereich der Gemeindezusammenschlüsse bleiben vorbehalten.
 
-<sup>3</sup> Jede Änderung der Zahl der Gemeinderäte bedarf eines Beschlusses der Gemeindeversammlung oder des Generalrates, der spätestens sechs Monate vor der Gesamterneuerung der Gemeindebehörden in Kraft treten muss.[^6]
+<sup>3</sup> Jede Änderung der Zahl der Gemeinderäte bedarf eines Beschlusses der Gemeindeversammlung oder des Generalrates, der spätestens sechs Monate vor der Gesamterneuerung der Gemeindebehörden in Kraft treten muss.
 
 <sup>4</sup> Bei einem Gemeindezusammenschluss kann die Fusionsvereinbarung die Zahl der Gemeinderäte der neuen Gemeinde enthalten. Bei einer Änderung der Zahl der Gemeinderäte muss der entsprechende Beschluss mindestens sechs Monate vor der Gesamterneuerung der Gemeindebehörden in Kraft treten.
 
@@ -616,7 +616,7 @@ unterliegen dem Referendum, wenn ein Zehntel der Aktivbürger der Gemeinde es sc
 - e) Er sorgt für die öffentliche Ruhe und Ordnung auf dem Gemeindegebiet und ergreift im Falle eines Notstandes die gebotenen Massnahmen.
 - f) Er stellt das Gemeindepersonal an, setzt dessen Besoldung fest und überwacht seine Tätigkeit.
 - g) Er führt die Prozesse, in denen die Gemeinde als Partei auftritt.
-- h) Er stellt Leumundszeugnisse und die übrigen gesetzlich vorgesehenen Bescheinigungen aus.
+- h) Er stellt die gesetzlich vorgesehenen Bescheinigungen aus.
 - i) Er spricht die in den Gemeindereglementen vorgesehenen Bussen aus.
 - j) Er stellt die Information der Öffentlichkeit sicher.
 - k) Er beschliesst gemäss dem Gesetz über das freiburgische Bürgerrecht über die Erteilung des Gemeindebürgerrechts.
@@ -1081,7 +1081,7 @@ unterliegen dem Referendum, wenn ein Zehntel der Aktivbürger der Gemeinde es sc
 
 <sup>1<sup>bis</sup></sup> Einstimmigkeit ist jedoch erforderlich, wenn der Verband eine neue Aufgabe übernehmen soll. Der Artikel 110 bleibt vorbehalten.
 
-<sup>2</sup> Vor der Genehmigung durch die für die Gemeinden zuständige Direktion[^7] kann die Änderung nicht in Kraft treten.
+<sup>2</sup> Vor der Genehmigung durch die für die Gemeinden zuständige Direktion[^2] kann die Änderung nicht in Kraft treten.
 
 ###### Art. 114 Gemeindeverband – Organe des Verbandes
 
@@ -1253,7 +1253,7 @@ unterliegen dem Referendum, wenn ein Zehntel der Aktivbürger der Gemeinde es sc
 
 ###### Art. 128 Gemeindeverband – Auflösung a) Fälle
 
-<sup>1</sup> Der Verband wird gemäss den Statuten oder durch einstimmigen Beschluss der Mitgliedgemeinden aufgelöst. Der Auflösungsbeschluss ist der für die Gemeinden zuständigen Direktion[^8] zur Genehmigung zu unterbreiten.
+<sup>1</sup> Der Verband wird gemäss den Statuten oder durch einstimmigen Beschluss der Mitgliedgemeinden aufgelöst. Der Auflösungsbeschluss ist der für die Gemeinden zuständigen Direktion[^3] zur Genehmigung zu unterbreiten.
 
 <sup>2</sup> Wenn überwiegende öffentliche Interessen es rechtfertigen, kann der Staatsrat einen Verband auflösen, nachdem er die Beteiligten angehört und die Ansicht des Oberamtmannes eingeholt hat.
 
@@ -1319,7 +1319,7 @@ unterliegen dem Referendum, wenn ein Zehntel der Aktivbürger der Gemeinde es sc
 
 <sup>3</sup> Die Fusionsvereinbarung muss von allen betroffenen Gemeinden gutgeheissen werden.
 
-<sup>4</sup> Die Fusionsvereinbarung wird von den Gemeinderäten der betreffenden Gemeinden innert 30 Tagen nach Unterzeichnung der Vereinbarung im Amtsblatt veröffentlicht. Die Gemeinderäte stellen die Fusionsvereinbarung anschliessend den Personen, die im bezeichneten Perimeter wohnen, gemeinsam vor. Wenn möglich wird eine gemeinsame Veranstaltung durchgeführt.[^9]
+<sup>4</sup> Die Fusionsvereinbarung wird von den Gemeinderäten der betreffenden Gemeinden innert 30 Tagen nach Unterzeichnung der Vereinbarung im Amtsblatt veröffentlicht. Die Gemeinderäte stellen die Fusionsvereinbarung anschliessend den Personen, die im bezeichneten Perimeter wohnen, gemeinsam vor. Wenn möglich wird eine gemeinsame Veranstaltung durchgeführt.
 
 <sup>5</sup> Der Urnengang muss in allen Gemeinden gleichzeitig stattfinden. Die Abstimmung muss innert 90 Tagen nach der Veröffentlichung der Fusionsvereinbarung durchgeführt werden. Ausserdem gilt das Gesetz über die Ausübung der politischen Rechte sinngemäss.
 
@@ -1369,7 +1369,7 @@ unterliegen dem Referendum, wenn ein Zehntel der Aktivbürger der Gemeinde es sc
 
 <sup>3</sup> Die in vorgezogenen Wahlen gewählten Gemeindebehörden treten ihr Amt beim Inkrafttreten des Zusammenschlusses an und bleiben bis zum Ende der betreffenden Legislaturperiode im Amt.
 
-###### Art. 136c Übergangsordnung – Verschiebung der Gesamterneuerungswahlen[^10]
+###### Art. 136c Übergangsordnung – Verschiebung der Gesamterneuerungswahlen
 
 <sup>1</sup> Wird ein Zusammenschluss, der am 1. Januar eines auf eine Gesamterneuerung der Gemeindebehörden folgenden Jahres in Kraft tritt, spätestens am 30. November des Jahres vor dieser Erneuerung promulgiert, so verlängert sich für diese Gemeinden die Legislaturperiode, und ihre gewählten Gemeindebehörden bleiben bis zum Inkrafttreten des Zusammenschlusses im Amt.
 
@@ -1451,7 +1451,7 @@ unterliegen dem Referendum, wenn ein Zehntel der Aktivbürger der Gemeinde es sc
 
 ###### Art. 145 Behörden – Direktion und Amt
 
-<sup>1</sup> Die für die Gemeinden zuständige Direktion[^11] erfüllt alle Aufgaben, die das Gesetz nicht ausdrücklich einer anderen Behörde zuweist.
+<sup>1</sup> Die für die Gemeinden zuständige Direktion[^4] erfüllt alle Aufgaben, die das Gesetz nicht ausdrücklich einer anderen Behörde zuweist.
 
 <sup>2</sup> Das Amt für Gemeinden erfüllt die ihm von der Gesetzgebung oder der Direktion übertragenen Aufgaben. Die Finanzaufsicht wird durch die Gesetzgebung über den Finanzhaushalt der Gemeinden definiert.
 
@@ -1591,7 +1591,7 @@ unterliegen dem Referendum, wenn ein Zehntel der Aktivbürger der Gemeinde es sc
 
 ###### Art. 154 Gemeindeverfügungen – Bürgerbeschwerde
 
-<sup>1</sup> Jeder Beschluss der Gemeindeversammlung, des Generalrates oder deren Büros kann innert dreissig Tagen, durch Beschwerde an den Oberamtmann angefochten werden.[^12]
+<sup>1</sup> Jeder Beschluss der Gemeindeversammlung, des Generalrates oder deren Büros kann innert dreissig Tagen, durch Beschwerde an den Oberamtmann angefochten werden.
 
 <sup>2</sup> Die Beschwerdebefugnis steht den Mitgliedern der Gemeindeversammlung oder des Generalrates sowie dem Gemeinderat zu.
 
@@ -1751,7 +1751,7 @@ unterliegen dem Referendum, wenn ein Zehntel der Aktivbürger der Gemeinde es sc
 
 <sup>1</sup> Der Staatsrat ist mit dem Vollzug dieses Gesetzes beauftragt.
 
-<sup>2</sup> Er setzt das Datum seines Inkrafttretens fest.[^13]
+<sup>2</sup> Er setzt das Datum seines Inkrafttretens fest.[^5]
 
 **Genehmigung**
 
@@ -2237,6 +2237,7 @@ BL/AGS 1980 f 163 / d 165
 | 25.06.2020 | Art. 141 Abs. 4 | eingefügt | 01.07.2020 | 2020_086 |
 | 21.08.2020 | Art. 107 Abs. 2<sup>bis</sup> | aufgehoben | 01.01.2021 | 2020_098 |
 | 21.08.2020 | Art. 107<sup>bis</sup> Abs. 1 | geändert | 01.01.2021 | 2020_098 |
+| 20.05.2021 | Art. 60 Abs. 3, h) | geändert | 01.09.2021 | 2021_053 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -2401,6 +2402,7 @@ BL/AGS 1980 f 163 / d 165
 | Art. 60 | geändert | 07.12.2010 | 01.01.2012 | 2010_149 |
 | Art. 60 | geändert | 10.09.2015 | 01.01.2016 | 2015_088 |
 | Art. 60 Abs. 3, d) | aufgehoben | 22.03.2018 | 01.01.2021 | 2018_021 |
+| Art. 60 Abs. 3, h) | geändert | 20.05.2021 | 01.09.2021 | 2021_053 |
 | Art. 61 | geändert | 27.09.1999 | 01.01.2000 | BL/AGS 1999 f 326 / d 331 |
 | Art. 61 | geändert | 16.03.2006 | 01.10.2006 | 2006_021 |
 | Art. 61a | eingefügt | 16.03.2006 | 01.10.2006 | 2006_021 |
@@ -2717,16 +2719,8 @@ BL/AGS 1980 f 163 / d 165
 | Art. 168 | aufgehoben | 26.09.1990 | 01.01.1998 | BL/AGS 1990 f 413 / d 419 |
 | Art. 168 | geändert | 25.11.1994 | 01.07.1995 | BL/AGS 1994 f 599 / d 604 |
 
-[^1]: Aufgrund des COVID-19 werden bestimmte Fristen dieses Gesetzes durch die Verordnung vom 3. Juni 2020 über eine zeitlich begrenzte Änderung bestimmter Fristen der Gesetzgebung über die Gemeinden, klassifiert unter der Nummer SGF 821.40.52, ergänzt.
-[^2]: Heute: Staatsarchiv.
-[^3]: Abweichung von Art. 26 Abs. 3: siehe SGF 821.40.52.
-[^4]: Abweichung von Art. 27 Abs. 3: siehe SGF 821.40.52.
-[^5]: Abweichung von Art. 32 Abs. 1: siehe SGF 821.40.52.
-[^6]: Abweichung von Art. 54 Abs. 3: siehe SGF 821.40.52.
-[^7]: Heute: Direktion der Institutionen und der Land- und Forstwirtschaft.
-[^8]: Heute: Direktion der Institutionen und der Land- und Forstwirtschaft.
-[^9]: Siehe auch SGF 821.40.52.
-[^10]: Siehe auch SGF 821.40.52.
-[^11]: Heute: Direktion der Institutionen, der Land- und Forstwirtschaft.
-[^12]: Abweichung von Art. 154 Abs. 1: siehe SGF 821.40.52.
-[^13]: Datum des Inkrafttretens: 1. Januar 1982 (StRB 23.06.1981).
+[^1]: Heute: Staatsarchiv.
+[^2]: Heute: Direktion der Institutionen und der Land- und Forstwirtschaft.
+[^3]: Heute: Direktion der Institutionen und der Land- und Forstwirtschaft.
+[^4]: Heute: Direktion der Institutionen und der Land- und Forstwirtschaft.
+[^5]: Datum des Inkrafttretens: 1. Januar 1982 (StRB 23.06.1981).
