@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "5"
 title: "Gesetz über die Niederlassung und den Aufenthalt"
 lang: "de"
-version: "2010-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/5/versions/2236/show_as_json"
+version: "2021-09-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/5/versions/4184/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10060"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Niederlassung und den Aufenthalt \*
 
 (NG)
 
-vom 01.12.1948 (Stand 01.01.2010)
+vom 01.12.1948 (Stand 01.09.2021)
 
 Der Grosse Rat des Kantons Luzern beschliesst:
 
@@ -104,13 +104,13 @@ Der Grosse Rat des Kantons Luzern beschliesst:
 
 <sup>1</sup> Die Gemeinden verwahren die Schriften und führen über deren Ein- und Ausgang und über die ausgestellten Schriftenempfangsscheine genaue chronologische und alphabetische Kontrolle nach einheitlichen, vom Regierungsrat festgelegten Formularen. \*
 
-<sup>2</sup> Das Recht, Auskunft über die Personendaten der Einwohnerkontrolle zu verlangen und in sie Einsicht zu nehmen, richtet sich nach dem Gesetz über den Schutz von Personendaten vom 2. Juli 1990[^5]. \*
+<sup>2</sup> Das Recht, Auskunft über die Personendaten der Einwohnerkontrolle zu verlangen und in sie Einsicht zu nehmen, richtet sich nach dem Kantonalen Datenschutzgesetz vom 2. Juli 1990[^5]. \*
 
 <sup>3</sup> … \*
 
 ###### § 13 \* Einwohnerregister
 
-<sup>1</sup> Die Gemeinden führen gemäss den Vorgaben des Bundesgesetzes über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister (Registerharmonisierungsgesetz) vom 23. Juni 2006 ein Einwohnerregister in elektronischer Form.
+<sup>1</sup> Die Gemeinden führen gemäss den Vorgaben des Bundesgesetzes über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister (Registerharmonisierungsgesetz) vom 23. Juni 2006[^6] ein Einwohnerregister in elektronischer Form.
 
 <sup>2</sup> Im Einwohnerregister sind folgende Merkmale zu führen:
 
@@ -129,13 +129,13 @@ Der Grosse Rat des Kantons Luzern beschliesst:
 
 <sup>5</sup> Die Gemeinden tauschen beim Wegzug und Zuzug von Personen die Daten der Einwohnerregister laufend untereinander aus.
 
-###### § 14 Rückgabe der Ausweisschriften und Pass- oder Schriftensperre[^6]
+###### § 14 Rückgabe der Ausweisschriften und Pass- oder Schriftensperre[^7]
 
 <sup>1</sup> Beim Wegzug aus der Gemeinde sind die Ausweisschriften dem Eigentümer gegen Rückgabe des Empfangsscheines sofort kostenlos auszuhändigen.
 
 <sup>2</sup> Für Ausländer gelten die ausländerrechtlichen Vorschriften. \*
 
-<sup>3</sup> Das Justiz- und Sicherheitsdepartement[^7] und die zuständigen Strafbehörden können gegenüber strafrechtlich Angeschuldigten oder Verdächtigen die Pass- oder Schriftensperre verfügen.
+<sup>3</sup> Das Justiz- und Sicherheitsdepartement[^8] und die zuständigen Strafbehörden können gegenüber strafrechtlich Angeschuldigten oder Verdächtigen die Pass- oder Schriftensperre verfügen.
 
 ###### § 15 Gebühren
 
@@ -177,7 +177,7 @@ Der Grosse Rat des Kantons Luzern beschliesst:
 
 ###### § 19 \* Rechtsmittel
 
-<sup>1</sup> Die in Anwendung dieses Gesetzes erlassenen Entscheide können nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^8] angefochten werden.
+<sup>1</sup> Die in Anwendung dieses Gesetzes erlassenen Entscheide können nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^9] angefochten werden.
 
 ###### § 20 \* Aufsicht
 
@@ -229,9 +229,9 @@ Der Grosse Rat des Kantons Luzern beschliesst:
 
 ###### § 38 \*
 
-<sup>1</sup> Mit diesem Gesetz wird das Gesetz über das Niederlassungswesen vom 30. Mai 1894[^9] aufgehoben. Es ist vom Regierungsrat zu veröffentlichen und zu vollziehen.
+<sup>1</sup> Mit diesem Gesetz wird das Gesetz über das Niederlassungswesen vom 30. Mai 1894[^10] aufgehoben. Es ist vom Regierungsrat zu veröffentlichen und zu vollziehen.
 
-<sup>2</sup> Der Zeitpunkt seines Inkrafttretens wird vom Regierungsrate, nach Genehmigung durch den Bundesrat[^10], festgesetzt.
+<sup>2</sup> Der Zeitpunkt seines Inkrafttretens wird vom Regierungsrate, nach Genehmigung durch den Bundesrat[^11], festgesetzt.
 
 G XIV 115
 
@@ -257,6 +257,7 @@ G XIV 115
 | § 12 | 02.07.1990 | 01.01.1991 | Titel geändert | G 1990 513 |
 | § 12 Abs. 1 | 19.03.2007 | 01.01.2008 | geändert | G 2007 108 |
 | § 12 Abs. 2 | 02.07.1990 | 01.01.1991 | geändert | G 1990 513 |
+| § 12 Abs. 2 | 10.05.2021 | 01.09.2021 | geändert | G 2021-054 |
 | § 12 Abs. 3 | 02.07.1990 | 01.01.1991 | aufgehoben | G 1990 513 |
 | § 13 | 25.05.2009 | 01.08.2009 | geändert | G 2009 253 |
 | § 14 Abs. 2 | 14.09.2009 | 01.01.2010 | geändert | G 2009 349 |
@@ -344,14 +345,16 @@ G XIV 115
 | 14.09.2009 | 01.01.2010 | § 35 | aufgehoben | G 2009 349 |
 | 14.09.2009 | 01.01.2010 | § 36 | aufgehoben | G 2009 349 |
 | 14.09.2009 | 01.01.2010 | § 37 | aufgehoben | G 2009 349 |
+| 10.05.2021 | 01.09.2021 | § 12 Abs. 2 | geändert | G 2021-054 |
 
 [^1]: Durch Änderung vom 22. Mai 1989, in Kraft seit dem 1. September 1989 (G 1989 305) wurden die Randtitel (Marginalien) zu Sachüberschriften. Bei den Sachüberschriften der folgenden Paragraphen wird auf diese Änderung nicht besonders hingewiesen.
 [^2]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die Bezeichnung «Staatsverfassung» durch «Kantonsverfassung» ersetzt.
 [^3]: SR 101
 [^4]: Gemäss Änderung des Organisationsgesetzes vom 5. Juni 2000, in Kraft seit dem 1. Januar 2001 (G 2000 273), wurde in den §§ 10, 15a, 21–26, 29 und 31–35 die Bezeichnung «Fremdenpolizei» durch «Amt für Migration» ersetzt.
 [^5]: SRL Nr. 38
-[^6]: Die aus einem Randtitel hervorgegangene Sachüberschrift «Sperre» vor Absatz 3 wurde 2009 aus publikationstechnischen Gründen mit der Sachüberschrift des Paragrafen zusammengeführt.
-[^7]: Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurde in den §§ 14, 20 und 30 die Bezeichnung «Sicherheitsdepartement» durch «Justiz- und Sicherheitsdepartement» ersetzt.
-[^8]: SRL Nr. 40
-[^9]: G VII 293
-[^10]: Das Gesetz über das Niederlassungswesen wurde am 4. Dezember 1948 im Kantonsblatt veröffentlicht (K 1948 1066). Es wurde am 15. Februar 1949 vom Bundesrat genehmigt und vom Regierungsrat auf den 1. April 1949 in Kraft erklärt. Die Referendumsfrist lief am 13. Januar 1949 unbenützt ab (K 1949 95).
+[^6]: SR 431.02
+[^7]: Die aus einem Randtitel hervorgegangene Sachüberschrift «Sperre» vor Absatz 3 wurde 2009 aus publikationstechnischen Gründen mit der Sachüberschrift des Paragrafen zusammengeführt.
+[^8]: Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurde in den §§ 14, 20 und 30 die Bezeichnung «Sicherheitsdepartement» durch «Justiz- und Sicherheitsdepartement» ersetzt.
+[^9]: SRL Nr. 40
+[^10]: G VII 293
+[^11]: Das Gesetz über das Niederlassungswesen wurde am 4. Dezember 1948 im Kantonsblatt veröffentlicht (K 1948 1066). Es wurde am 15. Februar 1949 vom Bundesrat genehmigt und vom Regierungsrat auf den 1. April 1949 in Kraft erklärt. Die Referendumsfrist lief am 13. Januar 1949 unbenützt ab (K 1949 95).
