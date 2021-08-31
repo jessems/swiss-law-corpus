@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "865"
 title: "Einführungsgesetz zum Bundesgesetz über die Krankenversicherung"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/58367/de"
+version: "2021-09-01"
+source: "https://www.lexfind.ch/tolv/237174/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11035"
 format: "pdf"
 ---
@@ -12,10 +12,10 @@ format: "pdf"
 Nr. 865
 Einführungsgesetz
 zum Bundesgesetz über die Krankenversicherung
-vom 23. März 1998 (Stand 1. Januar 2019)
+vom 23. März 1998 (Stand 1. September 2021)
 
 Der Grosse Rat des Kantons Luzern,
-nach Einsicht in die Botschaft des Regierungsrates vom 27. Mai 1997 1, *
+nach Einsicht in die Botschaft des Regierungsrates vom 27. Mai 19971, *
 beschliesst:
 
 1 Allgemeines
@@ -35,7 +35,7 @@ Für die Kontrolle der obligatorischen Krankenpflegeversicherung im Sinn von Art
 
 Für die Finanzierung der stationären Leistungen der Spitäler und Geburtshäuser gilt
 das Spitalgesetz vom 11. September 20064. *
-Für die Finanzierung der Pflegeleistungen im Sinn von Artikel 25a KVG 5 gilt das
+Für die Finanzierung der Pflegeleistungen im Sinn von Artikel 25a KVG5 gilt das
 Betreuungs- und Pflegegesetz vom 13. September 20106. *
 4
 
@@ -88,7 +88,8 @@ des Regierungsrates (Art. 5l Abs. 1 KVG).
 
 Aufgaben des Regierungsrates
 Der Regierungsrat ist zuständig für alle Aufgaben, die das KVG und die sich darauf
-stützenden Erlasse der Kantonsregierung oder dem Kanton zuweisen. Weist das Bundesrecht eine Aufgabe dem Kanton zu, bleibt die Zuständigkeit anderer Vollzugsorgane aufgrund besonderer Bestimmungen vorbehalten.
+stützenden Erlasse der Kantonsregierung oder dem Kanton zuweisen. Weist das Bundesrecht eine Aufgabe dem Kanton zu, bleibt die Zuständigkeit anderer Vollzugsorgane
+aufgrund besonderer Bestimmungen vorbehalten.
 1
 
 2
@@ -102,7 +103,8 @@ die Erstellung einer Spital- und Pflegeheimliste (Art. 39 Abs. 1e und 3 KVG),
 c.
 die Bezeichnung einer Meldestelle für Leistungserbringer, die es ablehnen, Leistungen nach dem KVG zu erbringen (Art. 44 Abs. 2 KVG),
 d.
-die Sicherstellung der medizinischen Versorgung im Fall des Ausstandes von Leistungserbringern (Art. 45 KVG),
+die Sicherstellung der medizinischen Versorgung im Fall des Ausstandes von
+Leistungserbringern (Art. 45 KVG),
 e.
 die Genehmigung von Tarifverträgen zwischen Leistungserbringern oder deren
 Verbänden und Versicherern oder deren Verbänden (Art. 46 Abs. 4 KVG),
@@ -170,8 +172,7 @@ nimmt die Zahlungen der Versicherer entgegen, die diese von versicherten Persone
 4
 Die Differenz der bezahlten Forderungen gemäss Absatz 3b und der eingegangenen
 Beträge gemäss Absatz 3c sowie die Verwaltungskosten der Stelle werden je zur Hälfte
-vom Kanton und von den Gemeinden getragen. Der Anteil der einzelnen Gemeinden berechnet sich nach der mittleren Wohnbevölkerung des Vorjahres gemäss den Erhebungen
-der Lustat Statistik Luzern.
+vom Kanton und von den Gemeinden getragen. Der Anteil der einzelnen Gemeinden berechnet sich nach der mittleren Wohnbevölkerung des Vorjahres gemäss den Erhebungen der Lustat Statistik Luzern.
 
 4
 
@@ -226,7 +227,8 @@ Verordnung. Er kann das Einsichtsrecht nach Absatz 5 einschränken und die Einsi
 die Liste für kostenpflichtig erklären.
 8
 
-Im Übrigen gelten die §§ 15 und 17–20 des Gesetzes über den Schutz von Personendaten (Datenschutzgesetz) vom 2. Juli 199010.
+Im Übrigen gelten die §§ 15 und 17–20 des Kantonalen Gesetzes über den Schutz von
+Personendaten (Kantonales Datenschutzgesetz) vom 2. Juli 199010. *
 9
 
 Für die Kosten, die aus der Führung der Liste entstehen, gilt sinngemäss der Kostenteiler gemäss § 5 Absatz 4.
@@ -255,8 +257,8 @@ eines nicht auf der kantonalen Spitalliste aufgeführten Spitals aus medizinisch
 
 2
 
-Das Verfahren richtet sich nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 197213, wobei die Anforderungen von Artikel 61 des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 2000
-(ATSG) gewährleistet sein müssen.
+Das Verfahren richtet sich nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 197213, wobei die Anforderungen von Artikel 61 des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober
+2000 (ATSG) gewährleistet sein müssen.
 
 § 7
 
@@ -285,9 +287,7 @@ KVG durch Verordnung.
 12
 13
 
-Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni
-2013 (G 2012 189), wurden in den §§ 6 und 7 die Bezeichnungen «Verwaltungsgericht», «kantonales
-Verwaltungsgericht» und «Verwaltungsrichter» durch «Kantonsgericht» bzw. «Kantonsrichter» ersetzt.
+Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189), wurden in den §§ 6 und 7 die Bezeichnungen «Verwaltungsgericht», «kantonales Verwaltungsgericht» und «Verwaltungsrichter» durch «Kantonsgericht» bzw. «Kantonsrichter» ersetzt.
 SR 830.1. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 SRL Nr. 40
 
@@ -367,6 +367,7 @@ Ingress
 §5
 § 5 Abs. 1
 § 5a
+§ 5a Abs. 8
 §6
 §8
 § 8 Abs. 1
@@ -389,6 +390,7 @@ Beschlussdatum
 07.11.2011
 10.09.2018
 07.11.2011
+10.05.2021
 12.09.2011
 10.05.2010
 07.11.2016
@@ -411,6 +413,7 @@ Inkrafttreten
 01.10.2012
 01.01.2019
 01.10.2012
+01.09.2021
 01.01.2012
 01.01.2011
 01.02.2017
@@ -436,6 +439,7 @@ eingefügt
 geändert
 geändert
 geändert
+geändert
 eingefügt
 
 Fundstelle G
@@ -455,6 +459,7 @@ G 2011 290
 G 2012 85
 G 2018-066
 G 2012 85
+G 2021-054
 G 2011 290
 G 2010 129
 G 2017-008
@@ -486,6 +491,7 @@ Beschlussdatum
 07.11.2016
 07.11.2016
 10.09.2018
+10.05.2021
 
 Inkrafttreten
 01.08.1998
@@ -508,6 +514,7 @@ Inkrafttreten
 01.02.2017
 01.02.2017
 01.01.2019
+01.09.2021
 
 Element
 Erlass
@@ -530,6 +537,7 @@ Ingress
 § 1 Abs. 5
 § 8 Abs. 1
 § 5 Abs. 1
+§ 5a Abs. 8
 
 Änderung
 Erstfassung
@@ -548,6 +556,7 @@ eingefügt
 geändert
 eingefügt
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -574,3 +583,4 @@ G 2017-008
 G 2017-008
 G 2017-008
 G 2018-066
+G 2021-054
