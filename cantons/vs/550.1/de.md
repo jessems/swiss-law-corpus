@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "550.1"
 title: "Gesetz über die Kantonspolizei"
 lang: "de"
-version: "2020-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/550.1/versions/2606/show_as_json"
+version: "2021-09-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/550.1/versions/2934/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19018"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Kantonspolizei
 
 (PolG)
 
-vom 11.11.2016 (Stand 01.01.2020)
+vom 11.11.2016 (Stand 01.09.2021)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -327,7 +327,7 @@ verordnet:[^1]
 
 ###### Art. 31 Überwachung des Post- und Fernmeldeverkehrs
 
-<sup>1</sup> Ausserhalb des Strafverfahrens ist der Dienstoffizier für die Anordnung der Überwachung des Post- und Fernmeldeverkehrs zuständig, die sich auf die Identifizierung der Teilnehmer und auf die Verkehrsdaten zwecks Auffindens einer vermissten Person gemäss Bundesgesetz betreffend die Überwachung des Post- und Fernmeldeverkehrs beschränkt.
+<sup>1</sup> Ausserhalb eines Strafverfahrens ist der Dienstoffizier zuständig, um im Notfall im Sinne des Bundesgesetzes betreffend die Überwachung des Post- und Fernmeldeverkehrs, zwecks Auffindens einer vermissten Person, eine Überwachung anzuordnen. \*
 
 <sup>2</sup> Das Zwangsmassnahmengericht ist für die Bewilligung der Überwachung zuständig.
 
@@ -924,12 +924,14 @@ CSW BO/Abl. 49/2016, 49/2017
 | 09.05.2019 | 01.01.2020 | Art. 71 Abs. 1, f) | geändert | RO/AGS 2020-007, 2020-008 |
 | 09.05.2019 | 01.01.2020 | Titel T1 | eingefügt | RO/AGS 2020-007, 2020-008 |
 | 09.05.2019 | 01.01.2020 | Art. T1-1 | eingefügt | RO/AGS 2020-007, 2020-008 |
+| 08.06.2021 | 01.09.2021 | Art. 31 Abs. 1 | geändert | RO/AGS 2021-101, 2021-102 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 11.11.2016 | 01.01.2018 | Erstfassung | BO/Abl. 49/2016, 49/2017 |
+| Art. 31 Abs. 1 | 08.06.2021 | 01.09.2021 | geändert | RO/AGS 2021-101, 2021-102 |
 | Art. 71 Abs. 1, f) | 09.05.2019 | 01.01.2020 | geändert | RO/AGS 2020-007, 2020-008 |
 | Titel T1 | 09.05.2019 | 01.01.2020 | eingefügt | RO/AGS 2020-007, 2020-008 |
 | Art. T1-1 | 09.05.2019 | 01.01.2020 | eingefügt | RO/AGS 2020-007, 2020-008 |
