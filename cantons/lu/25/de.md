@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "25"
 title: "Gesetz über die Harmonisierung amtlicher Register"
 lang: "de"
-version: "2013-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/25/versions/2553/show_as_json"
+version: "2021-09-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/25/versions/3788/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11754"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Harmonisierung amtlicher Register
 
 (Registergesetz)
 
-vom 25.05.2009 (Stand 01.01.2013)
+vom 25.05.2009 (Stand 01.09.2021)
 
 Der Kantonsrat des Kantons Luzern,
 
@@ -171,13 +171,11 @@ beschliesst:
 
 ###### § 18 Auskunfts- und Einsichtsrecht
 
-<sup>1</sup> Das Recht, Auskunft über die Personendaten der Register gemäss den §§ 8–11 zu verlangen und in sie Einsicht zu nehmen, richtet sich nach dem Datenschutzgesetz vom
-
-2. Juli 1990[^7].
+<sup>1</sup> Das Recht, Auskunft über die Personendaten der Register gemäss den §§ 8–11 zu verlangen und in sie Einsicht zu nehmen, richtet sich nach dem Kantonalen Gesetz über den Schutz von Personendaten (Kantonales Datenschutzgesetz) vom 2. Juli 1990[^7]. \*
 
 ###### § 19 Sperrvermerke
 
-<sup>1</sup> Sperrvermerke im Einwohnerregister der Gemeinde gemäss § 11 Absatz 4 des Datenschutzgesetzes werden auch in die kantonale Einwohnerplattform übernommen.
+<sup>1</sup> Sperrvermerke im Einwohnerregister der Gemeinde gemäss § 11 Absatz 4 des Kantonalen Datenschutzgesetzes werden auch in die kantonale Einwohnerplattform übernommen. \*
 
 ###### § 20 Zugriff auf die kantonalen Register
 
@@ -240,6 +238,8 @@ K 2009 1459 | G 2009 253
 | Erlass | 25.05.2009 | 01.08.2009 | Erstfassung | K 2009 1459 \| G 2009 253 |
 | § 8 Abs. 1 | 14.09.2009 | 01.01.2010 | geändert | G 2009 349 |
 | § 9 Abs. 2 | 14.09.2009 | 01.01.2010 | geändert | G 2009 349 |
+| § 18 Abs. 1 | 10.05.2021 | 01.09.2021 | geändert | G 2021-054 |
+| § 19 Abs. 1 | 10.05.2021 | 01.09.2021 | geändert | G 2021-054 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -248,6 +248,8 @@ K 2009 1459 | G 2009 253
 | 25.05.2009 | 01.08.2009 | Erlass | Erstfassung | K 2009 1459 \| G 2009 253 |
 | 14.09.2009 | 01.01.2010 | § 8 Abs. 1 | geändert | G 2009 349 |
 | 14.09.2009 | 01.01.2010 | § 9 Abs. 2 | geändert | G 2009 349 |
+| 10.05.2021 | 01.09.2021 | § 18 Abs. 1 | geändert | G 2021-054 |
+| 10.05.2021 | 01.09.2021 | § 19 Abs. 1 | geändert | G 2021-054 |
 
 [^1]: Erscheint in den Verhandlungen des Kantonsrates 2009.
 [^2]: SR 431.02 Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
