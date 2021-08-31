@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/468"
 title: "Ordinance of 18 May 2005 on the Placing on the Market and Handling of Biocidal Products (Ordinance on Biocidal Products, OBP)"
 short: "OBP"
 lang: "en"
-version: "2020-12-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20201215/en/xml/fedlex-data-admin-ch-eli-cc-2005-468-20201215-en-xml-1.xml"
+version: "2021-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20210901/en/xml/fedlex-data-admin-ch-eli-cc-2005-468-20210901-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance<br>on the Placing on the Market and Handling of Biocidal Products
 
 (Ordinance on Biocidal Products, OBP)
 
-of 18 May 2005 (Status as of 15 December 2020)
+of 18 May 2005 (Status as of 1 September 2021)
 
 The Swiss Federal Council,
 
@@ -1426,13 +1426,13 @@ This Ordinance comes into force on 1 August 2005.
 
 Annex 1
 
-(Art. 7 para. 1, 8 para. 1, 9 para. 1, 10 para. 1, 11 para. 2 and 3, 11*h* let. a,<br>22, 31 para. 1, 62*c* para. 1, 62*d* para. 3)
+(Art. 7 para. 1, 8 para. 1, 9 para. 1, 10 para. 1, 11 para. 2 and 3, 11*h* let. a,<br>22, 31 para. 1 and 62*c* para. 1)
 
 # List of active substances suitable for the simplified procedure[^249]
 
 Annex 2
 
-(Art. 7 para. 1, 8 para. 1, 9 para. 1 and 3, 10 para. 1, 11 para. 2 and 3,<br>22, 31 para. 1,62 para. 2, 62*a* para. 4 and 62*c* para. 1)
+(Art. 7 para. 1, 8 para. 1, 9 para. 1 and 3, 10 para. 1, 11 para. 2 and 3,<br>22, 31 para. 1, 62 para. 2 and 62*c* para. 1)
 
 # Union list of approved active substances[^250]
 
@@ -2100,8 +2100,8 @@ Products used for the disinfection and preservation of human or animal corpses, 
 [^246]: Amended by No I of the O of 31 Jan. 2018, in force since 1 March 2018 (AS 2018 817).
 [^247]: Inserted by No I of the O of 20 June 2014 (AS 2014 2073). Repealed by No I of the O of 18 Nov. 2020, with effect from 15 Dec. 2020 (AS 2020 5125).
 [^248]: Inserted by No I of the O of 31 Jan. 2018, in force since 1 March 2018 (AS 2018 817).
-[^249]: The list of active substances suitable for the simplified procedure is not published in the Official Compilation. The list may be viewed free of charge at www.anmeldestelle.admin.ch > Topics > Chemicals Legislation and Guidelines > Chemicals Legislation > Ordinance on Biocidal Products > Annex 1. The version of 1 April 2020 applies.
-[^250]: The Union list of approved active substances is not published in the Official Compilation. The Union list may be viewed free of charge at www.anmeldestelle.admin.ch > Topics > Chemicals Legislation and Guidelines > Chemicals Legislation > Ordinance on Biocidal Products > Annex 2. The version of 15 Dec. 2020 applies.
+[^249]: The list of active substances suitable for the simplified procedure is not published in the Official Compilation. The list may be viewed free of charge at www.anmeldestelle.admin.ch > Topics > Chemicals Legislation and Guidelines > Chemicals Legislation > Ordinance on Biocidal Products > Annex 1. The version of 1 Sept. 2021 applies.
+[^250]: The Union list of approved active substances is not published in the Official Compilation. The Union list may be viewed free of charge at www.anmeldestelle.admin.ch > Topics > Chemicals Legislation and Guidelines > Chemicals Legislation > Ordinance on Biocidal Products > Annex 2. The version of 1 Sept. 2021 applies.
 [^251]: See footnote to Art. 1b para. 3.
 [^252]: SR 814.600
 [^253]: SR 814.610

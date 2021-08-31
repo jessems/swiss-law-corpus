@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/468"
 title: "Verordnung vom 18. Mai 2005 über das Inverkehrbringen von und den Umgang mit Biozidprodukten (Biozidprodukteverordnung, VBP)"
 short: "VBP"
 lang: "de"
-version: "2020-12-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20201215/de/xml/fedlex-data-admin-ch-eli-cc-2005-468-20201215-de-xml-1.xml"
+version: "2021-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20210901/de/xml/fedlex-data-admin-ch-eli-cc-2005-468-20210901-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über das Inverkehrbringen von und den Umgang <br>mit Biozidproduk
 
 (Biozidprodukteverordnung, VBP)
 
-vom 18. Mai 2005 (Stand am 15. Dezember 2020) (Stand am 15. Dezember 2020)
+vom 18. Mai 2005 (Stand am 1. September 2021) (Stand am 1. September 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -222,7 +222,7 @@ Für Biozidprodukte gibt es folgende Zulassungsarten:
   - 2. für die ein Antrag nach Artikel 34 der Verordnung (EU) Nr. 528/2012 eingereicht wurde;
 - h. die *Anerkennung einer Unionszulassung*: für Biozidprodukte, für die von der Europäischen Kommission eine Unionszulassung erteilt wurde;
 - i.
-  die *Zulassung gleicher Biozidprodukte*: für Biozidprodukte, die:
+  die *Zulassun**g gleicher Biozidprodukte*: für Biozidprodukte, die:
   - 1. identisch sind wie bereits zugelassene Biozidprodukte, und
   - 2. von der Inhaberin der Zulassung oder von Dritten zu denselben Bedingungen wie die bereits zugelassenen Biozidprodukte in Verkehr gebracht werden;
 - j.[^54]
@@ -868,12 +868,12 @@ Eine Zugangsbescheinigung muss mindestens folgende Angaben enthalten:
 
 Für die nach dieser Verordnung der Anmeldestelle übermittelten Daten gelten folgende Schutzdauern:
 
-- a. *für Daten, die zum Zweck der Genehmigung eines alten Wirkstoffs übermi**t**telt wurden:* 10 Jahre nach dem ersten Tag des Monats, der auf den Zeitpunkt der Genehmigung des betreffenden Wirkstoffs für die betreffende Produktart durch die Europäische Kommission nach Artikel 9 der Verordnung (EU) Nr. 528/2012[^137] folgt;
-- b. *für Daten, die zum Zweck der Genehmigung eines neuen Wirkstoffs übermi**t**telt wurden:* 15 Jahre nach dem ersten Tag des Monats, der auf den Zeitpunkt der Genehmigung des betreffenden Wirkstoffs für die betreffende Produktart durch die Europäische Kommission nach Artikel 9 der Verordnung (EU) Nr. 528/2012 folgt;
+- a. *für Daten, die zum Zweck der Genehmigung eines alten Wirkstoffs übermi**t**telt w**urden:* 10 Jahre nach dem ersten Tag des Monats, der auf den Zeitpunkt der Genehmigung des betreffenden Wirkstoffs für die betreffende Produktart durch die Europäische Kommission nach Artikel 9 der Verordnung (EU) Nr. 528/2012[^137] folgt;
+- b. *für Daten, die zum**Zweck der Genehmigung eines neuen Wirkstoffs übermi**t**telt wurden:* 15 Jahre nach dem ersten Tag des Monats, der auf den Zeitpunkt der Genehmigung des betreffenden Wirkstoffs für die betreffende Produktart durch die Europäische Kommission nach Artikel 9 der Verordnung (EU) Nr. 528/2012 folgt;
 - c. *für Daten, die zum Zweck der Verlängerung oder Überprüfung der Gene**h**migung eines neuen Wirkstoffs übermittelt wurden*: 5 Jahre nach dem ersten Tag des Monats, der auf den Zeitpunkt der Verlängerung oder Überprüfung der Genehmigung durch die Europäische Kommission nach Artikel 14 Absatz 4 der Verordnung (EU) Nr. 528/2012 folgt;
 - d. *für Daten, die zum Zweck einer Zulassung eines Biozidprodukts, das nur a**l**te Wirkstoffe enthält, übermittelt wurden:* 10 Jahre nach dem ersten Tag des Monats, der nach der Zulassung durch die Anmeldestelle oder durch die nach der Verordnung (EU) Nr. 528/2012 zuständige Behörde folgt;
-- e. *für Daten, die zum Zweck einer Zulassung eines Biozidprodukts, das einen neuen Wirkstoff enthält, übermittelt wurden:* 15 Jahre nach dem ersten Tag des Monats, der nach der Zulassung durch die Anmeldestelle oder durch die nach der Verordnung (EU) Nr. 528/2012 zuständige Behörde folgt;
-- f. *für Daten, die zum Zweck der Verlängerung oder Änderung einer Zulassung eines Biozidprodukts übermittelt wurden:* 5 Jahre nach dem ersten Tag des Monats, der auf den Zeitpunkt der Zulassung durch die Anmeldestelle oder auf den Zeitpunkt der Entscheidung über Verlängerung oder Änderung der Zulassung durch die nach der Verordnung (EU) Nr. 528/2012 zuständige Behörde folgt.
+- e. *für Daten, die zum Zweck einer Zulassung eines Biozidprodukts, das einen neuen Wirkstoff enthält, übermittelt wur**den:* 15 Jahre nach dem ersten Tag des Monats, der nach der Zulassung durch die Anmeldestelle oder durch die nach der Verordnung (EU) Nr. 528/2012 zuständige Behörde folgt;
+- f. *für Daten, die zum Zweck der Verlängerung oder Änderung einer Zulassung eines Bio**zidprodukts übermittelt wurden:* 5 Jahre nach dem ersten Tag des Monats, der auf den Zeitpunkt der Zulassung durch die Anmeldestelle oder auf den Zeitpunkt der Entscheidung über Verlängerung oder Änderung der Zulassung durch die nach der Verordnung (EU) Nr. 528/2012 zuständige Behörde folgt.
 
 <sup>2</sup> Der Schutzdauer beginnt mit der erstmaligen Übermittlung der Daten.
 
@@ -1428,13 +1428,13 @@ Diese Verordnung tritt am 1. August 2005 in Kraft.
 
 Anhang 1
 
-(Art. 7 Abs. 1, 8 Abs. 1, 9 Abs. 1, 10 Abs. 1, 11 Abs. 2 und 3, 11*h* Bst. a,<br>22, 31 Abs. 1, 62*c* Abs. 1, 62*d* Abs. 3)
+(Art. 7 Abs. 1, 8 Abs. 1, 9 Abs. 1, 10 Abs. 1, 11 Abs. 2 und 3, 11*h* Bst. a,<br>22, 31 Abs. 1 sowie 62*c* Abs. 1)
 
 # Liste der für das vereinfachte Verfahren geeigneten Wirkstoffe[^249]
 
 Anhang 2
 
-(Art. 7 Abs. 1, 8 Abs. 1, 9 Abs. 1 und 3, 10 Abs. 1, 11 Abs. 2 und 3, 22,<br>31 Abs. 1, 62 Abs. 2, 62*a*Abs. 4 und 62*c*Abs. 1)
+(Art. 7 Abs. 1, 8 Abs. 1, 9 Abs. 1 und 3, 10 Abs. 1, 11 Abs. 2 und 3, 22,<br>31 Abs. 1, 62 Abs. 2 sowie 62*c*Abs. 1)
 
 # Unionsliste genehmigter Wirkstoffe[^250]
 
@@ -2122,8 +2122,8 @@ Produkte zur Desinfektion und Konservierung von Leichen oder Tierkadavern oder v
 [^246]: Fassung gemäss Ziff. I der V vom 31. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 817).
 [^247]: Eingefügt durch Ziff. I der V vom 20. Juni 2014 (AS 2014 2073). Aufgehoben durch Ziff. I der V vom 18. Nov. 2020, mit Wirkung seit 15. Dez. 2020 (AS 2020 5125).
 [^248]: Eingefügt durch Ziff. I der V vom 31. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 817).
-[^249]: Der Inhalt der Liste der für das vereinfachte Verfahren geeigneten Wirkstoffe wird in der AS nicht veröffentlicht. Die Liste kann kostenlos eingesehen werden unter www.anmeldestelle.admin.ch > Themen > Chemikalienrecht und Wegleitungen > Chemikalienrecht > Biozidprodukteverordnung > Anhang 1. Sie gilt in der Fassung vom 1. April 2020.
-[^250]: Der Inhalt der Unionsliste der genehmigten Wirkstoffe wird in der AS nicht veröffentlicht. Die Unionsliste kann kostenlos eingesehen werden unter www.anmeldestelle.admin.ch > Themen > Chemikalienrecht und Wegleitungen > Chemikalienrecht > Biozidprodukteverordnung > Anhang 2. Sie gilt in der Fassung vom 15. Dezember 2020.
+[^249]: Der Inhalt der Liste der für das vereinfachte Verfahren geeigneten Wirkstoffe wird in der AS nicht veröffentlicht. Die Liste kann kostenlos eingesehen werden unter www.anmeldestelle.admin.ch > Themen > Chemikalienrecht und Wegleitungen > Chemikalienrecht > Biozidprodukteverordnung > Anhang 1. Sie gilt in der Fassung vom 1. September 2021.
+[^250]: Der Inhalt der Unionsliste der genehmigten Wirkstoffe wird in der AS nicht veröffentlicht. Die Unionsliste kann kostenlos eingesehen werden unter www.anmeldestelle.admin.ch > Themen > Chemikalienrecht und Wegleitungen > Chemikalienrecht > Biozidprodukteverordnung > Anhang 2. Sie gilt in der Fassung vom 1. September 2021.
 [^251]: Siehe Fussnote zu Art. 1b Abs. 3.
 [^252]: SR 814.600
 [^253]: SR 814.610
