@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "730.01"
 title: "LOI sur l'énergie"
 lang: "fr"
-version: "2020-05-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/3cf8ee74-e956-4f6e-be9d-374bce447605/html"
+version: "2021-09-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/6c5fa4de-be32-4036-90cd-c8a01aec5fcc/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23848"
 format: "portal-html"
 ---
@@ -53,7 +53,7 @@ décrète
 
 <sup>3</sup> Les définitions prévues par le droit fédéral sur l'énergie sont applicables dans le cadre de la présente loi et ses dispositions d'exécution.
 
-<sup>4</sup> On entend par planification énergétique territoriale la prise en compte et la coordination, dans la démarche d'aménagement du territoire, des infrastructures, des bâtiments et des systèmes techniques de manière à permettre un usage des ressources et une satisfaction des besoins correspondant au mieux aux buts de la loi.
+<sup>4</sup> La planification énergétique vise, à l'échelle d'un quartier, d'une commune, d'une agglomération ou d'une région, à créer les conditions propices à une utilisation efficace et rationnelle de l'énergie ainsi qu'à favoriser le recours et une meilleure intégration des énergies renouvelables locales.
 
 ###### Art. 4 Normes applicables
 
@@ -93,7 +93,7 @@ décrète
 
 ###### Art. 11 Renseignements et confidentialité[^10]
 
-<sup>1</sup> L'Etat est habilité à recueillir les informations utiles sur les besoins et l'offre d'énergie dans le canton auprès des personnes susceptibles de les détenir, de préparer, de réaliser les mesures nécessaires et d'en analyser l'efficacité.
+<sup>1</sup> L'Etat est habilité à requérir les informations utiles sur les besoins et l'offre d'énergie dans le canton auprès des personnes susceptibles de les détenir, de préparer, de réaliser les mesures nécessaires et d'en analyser l'efficacité.
 
 <sup>2</sup> Les éléments obtenus dans ce cadre sont confidentiels et soumis au secret de fonction. Les secrets d'affaire et de fabrication sont garantis.
 
@@ -109,7 +109,7 @@ décrète
 
 <sup>1</sup> Les entreprises privées détentrices de concessions collaborent en conformité avec leurs mandats de prestations.
 
-# Titre II Autorités compétentes et planification énergétique[^14]
+# Titre II Autorités compétentes[^14]
 
 ###### Art. 14 Conseil d'Etat[^15]
 
@@ -134,21 +134,21 @@ décrète
 
 <sup>4</sup> Les communes ont l'obligation de solliciter son avis avant de refuser une installation solaire ou un assainissement énergétique.
 
-<sup>5</sup> Elle est constituée de sept membres désignés par le Conseil d'Etat, sur proposition du département en charge de l'énergie (ci-après : le département), pour une durée de 5 ans. Le Conseil d'Etat désigne également le président et le vice-président.
+<sup>5</sup> Elle est constituée de sept membres désignés par le Conseil d'Etat, sur proposition du département en charge de l'énergie (ci-après : le département)[^17], pour une durée de 5 ans. Le Conseil d'Etat désigne également le président et le vice-président.
 
 <sup>6</sup> Les domaines de l'énergie, de l'architecture, de la protection du patrimoine, de l'aménagement du territoire et de l'agriculture sont chacun représentés par un professionnel expérimenté. Les communes sont représentées par deux membres issus des autorités communales.
 
-<sup>7</sup> L'arrêté du 19 octobre 1977 sur les commissions[^17] est applicable par analogie.
+<sup>7</sup> L'arrêté du 19 octobre 1977 sur les commissions[^18] est applicable par analogie.
 
-###### Art. 14b Délégation[^18]
+###### Art. 14b Délégation[^19]
 
 <sup>1</sup> Les autorités en charge de l'application de la présente loi peuvent déléguer l'exécution de certaines tâches. A cet effet, elles peuvent notamment confier des mandats de prestations à des personnes et des organisations privées ou publiques et les charger de l'exécution de certaines de leurs tâches. Elles supervisent leur activité.
 
-###### Art. 15 Communes[^19]
+###### Art. 15 Communes[^20]
 
 <sup>1</sup> Chaque commune, ou groupement de communes, est encouragée à participer à l'application de la politique énergétique par l'élaboration d'un concept énergétique. Dans ce cas, le soutien de l'Etat est envisageable.
 
-<sup>2</sup> Lors de travaux réalisés sur leur territoire et relevant de leurs compétences, en particulier selon l'article 17 LATC[^12], les communes vérifient la conformité des projets avec la présente loi.
+<sup>2</sup> Lors de travaux réalisés sur leur territoire et relevant de leurs compétences, en particulier selon l'article 4, alinéa 4 LATC[^12], les communes requièrent la production d'un rapport des ingénieurs ou des architectes mandatés par le maître de l'ouvrage attestant la conformité des projets avec la présente loi.
 
 ###### Art. 16 Commission cantonale de l'énergie
 
@@ -158,17 +158,72 @@ décrète
 - b. donner son préavis sur les options énergétiques importantes dans lesquelles l'Etat est impliqué en tant que détenteur de la puissance publique, propriétaire ou partenaire financier ;
 - c. donner son préavis au Conseil d'Etat sur des projets d'une certaine importance.
 
-###### Art. 16a Territoire et énergie[^20]
+# Titre IIbis Planification énergétique[^21]
 
-<sup>1</sup> L'Etat et les communes mènent une réflexion de planification énergétique territoriale au sens de l'article 3.
+## Chapitre I Généralités[^22]
 
-<sup>2</sup> Le Conseil d'Etat veille à la coordination des questions énergétiques dans la démarche d'aménagement du territoire en adoptant des directives internes ; celles-ci visent à doter les services concernés de procédures favorisant la réalisation de projets qui valorisent les énergies renouvelables locales et l'efficacité énergétique.
+###### Art. 16a Territoire et énergie[^23]
+
+<sup>1</sup> La planification énergétique incombe à l'Etat et aux communes.
+
+<sup>2</sup> Les services de l'Etat concernés par la planification énergétique se concertent et se coordonnent entre eux et dans leurs relations avec les communes.
 
 <sup>3</sup> Les installations permettant la production d'énergie renouvelable et leur développement revêtent un intérêt prépondérant.
 
-###### Art. 16b Transports[^21]
+###### Art. 16b Transports[^24]
 
 <sup>1</sup> L'Etat et les communes favorisent le recours à la mobilité durable.
+
+###### Art. 16c Études de planification énergétique[^25]
+
+<sup>1</sup> La planification énergétique s'appuie sur des études de base.
+
+<sup>2</sup> Le contenu de ces études est précisé dans le règlement.
+
+## Chapitre II Planification énergétique cantonale[^26]
+
+###### Art. 16d Plans d'affectation cantonaux[^27]
+
+<sup>1</sup> Le canton réalise une planification énergétique dans le cadre de ses plans d'affectation selon les enjeux énergétiques et environnementaux en présence.
+
+<sup>2</sup> Les plans d'affectation cantonaux peuvent contenir dans leur règlement des mesures et des dispositions relatives :
+
+- a. à la valorisation et au recours à un ou plusieurs agents énergétiques renouvelables présents sur le territoire ;
+- b. au recours à des technologies particulièrement efficientes telles que des couplages chaleur-force ou des géostructures énergétiques ;
+- c. à une orientation des nouvelles constructions favorable à l'utilisation de l'énergie solaire ;
+- d. à la construction d'une centrale commune de chauffage ;
+- e. à l'obligation de raccorder des bâtiments à un réseau de chauffage à distance au sens de l'article 25 alinéa 2 ;
+- f. à des mesures conservatoires, telles que la réservation de surfaces pour la pose de conduites, permettant le raccordement ultérieur à un réseau thermique et
+- g. à la mise en œuvre de technologies intelligentes pour l'exploitation énergétique rationnelle des bâtiments et des quartiers.
+
+## Chapitre III Planification énergétique communale et intercommunale[^28]
+
+###### Art. 16e Plans directeurs[^29]
+
+<sup>1</sup> Le plan directeur intercommunal dans un périmètre compact d'agglomération au sens de l'article 20 LATC[^12] doit comprendre une planification énergétique qui en fait partie intégrante.
+
+<sup>2</sup> Les éléments de cette planification énergétique sont précisés dans le règlement.
+
+<sup>3</sup> Les études de planification énergétique pour les plans directeurs intercommunaux au sens de l'article 20 LATC[^12] peuvent faire l'objet d'une subvention.
+
+<sup>4</sup> Dans le cadre de l'élaboration des autres plans directeurs, l'Etat encourage les communes à réaliser une planification énergétique.
+
+###### Art. 16f Plans d'affectation[^30]
+
+<sup>1</sup> Les plans d'affectation communaux qui concernent, même partiellement, un périmètre compact d'agglomération, un centre cantonal ou un centre régional tels que définis dans le plan directeur cantonal font l'objet d'une planification énergétique dans le cadre de leur élaboration.
+
+<sup>2</sup> Les autres plans d'affectation communaux font l'objet d'une planification énergétique dans le cadre de leur élaboration s'ils comprennent une nouvelle surface brute de plancher de plus de 10'000 m<sup>2</sup>.
+
+<sup>3</sup> Une demande de dispense peut être adressée au service en charge de l'énergie (ci-après : le service) dans le cadre de l'examen préliminaire.
+
+<sup>4</sup> Le service peut dispenser les communes de réaliser une planification énergétique :
+
+- a. sur le territoire communal qui fait déjà l'objet d'une planification énergétique ou ;
+- b. si la planification ne comporte pas d'enjeux énergétiques et environnementaux importants.
+
+###### Art. 16g Contenu des plans d'affectation[^31]
+
+<sup>1</sup> Les plans d'affectation des communes qui ont réalisé une planification énergétique peuvent contenir dans leur règlement les mesures et les dispositions prévues à l'article 16d alinéa 2.
 
 # Titre III Production
 
@@ -178,7 +233,7 @@ décrète
 
 <sup>2</sup> Le Conseil d'Etat arrête les mesures appropriées.
 
-###### Art. 18 Rejets thermiques des installations productrices d'électricité[^22]
+###### Art. 18 Rejets thermiques des installations productrices d'électricité[^32]
 
 <sup>1</sup> ...
 
@@ -188,23 +243,23 @@ décrète
 
 <sup>4</sup> Le règlement peut fixer des dérogations pour les installations non reliées au réseau public de distribution d'électricité, les exploitations agricoles et les petites installations. Le règlement prévoit des dérogations pour les installations de secours.
 
-###### Art. 19 Producteurs indépendants[^23]
+###### Art. 19 Producteurs indépendants[^33]
 
 <sup>1</sup> Les distributeurs d'énergie doivent accepter dans leurs réseaux l'énergie renouvelable ou de récupération.
 
-###### Art. 20 Cadastres et données énergétiques[^24]
+###### Art. 20 Cadastres et données énergétiques[^34]
 
-<sup>1</sup> En collaboration avec les services spécialisés et les milieux concernés, le service en charge de l'énergie (ci-après : le service) établit et tient à jour des cadastres publics des rejets de chaleur importants et de leurs possibilités de valorisation, des ressources géothermiques, des possibilités hydrauliques, du potentiel de bois-énergie et des sites adaptés à l'énergie éolienne.
+<sup>1</sup> En collaboration avec les services spécialisés et les milieux concernés, le service en charge de l'énergie (ci-après : le service)[^17] établit et tient à jour des cadastres publics des rejets de chaleur importants et de leurs possibilités de valorisation, des ressources géothermiques, des possibilités hydrauliques, du potentiel de bois-énergie et des sites adaptés à l'énergie éolienne.
 
 <sup>2</sup> Les communes qui sont mises à contribution pour la fourniture des données sont associées à l'établissement du cadastre.
 
-<sup>3</sup> Le service gère les données relatives aux cadastres énergétiques, aux inventaires des zones de dessertes et d'approvisionnement énergétique (ainsi que toute autre donnée relative à la politique énergétique cantonale) conformément à la loi sur la géoinformation (LGéo-VD)[^25].
+<sup>3</sup> Le service gère les données relatives aux cadastres énergétiques, aux inventaires des zones de dessertes et d'approvisionnement énergétique (ainsi que toute autre donnée relative à la politique énergétique cantonale) conformément à la loi sur la géoinformation (LGéo-VD)[^35].
 
 # Titre IV Distribution
 
-###### Art. 21 Conduites de gaz 0 - 5 bar, de combustibles ou de carburants[^26]
+###### Art. 21 Conduites de gaz 0 - 5 bar, de combustibles ou de carburants[^36]
 
-<sup>1</sup> Les conduites de gaz de 0 à 1 bar et celles définies aux articles 41 et 42 de la loi fédérale sur les installations de transport par conduites de combustibles ou carburants liquides ou gazeux[^27] , correspondant à une pression de 1-5 bar, relèvent de la compétence cantonale.
+<sup>1</sup> Les conduites de gaz de 0 à 1 bar et celles définies aux articles 41 et 42 de la loi fédérale sur les installations de transport par conduites de combustibles ou carburants liquides ou gazeux[^37] , correspondant à une pression de 1-5 bar, relèvent de la compétence cantonale.
 
 <sup>2</sup> Un règlement en détermine les modalités.
 
@@ -236,7 +291,7 @@ décrète
 
 # Titre V Consommation
 
-###### Art. 28 Economies d'énergie et énergies renouvelables dans le domaine du bâtiment[^28]
+###### Art. 28 Economies d'énergie et énergies renouvelables dans le domaine du bâtiment[^38]
 
 <sup>1</sup> Les mesures de planification et de construction permettant de réduire la consommation d'énergie et de favoriser l'apport de sources d'énergies renouvelables dans les bâtiments sont déterminées par le règlement d'exécution[^8].
 
@@ -265,7 +320,7 @@ décrète
 
 <sup>5</sup> La chaleur des installations ayant pour buts premiers et équivalents la production d'électricité et d'énergie thermique n'est pas considérée comme un rejet de chaleur.
 
-###### Art. 28a Part minimale d'énergie renouvelable pour les besoins en eau chaude sanitaire des bâtiments[^29]
+###### Art. 28a Part minimale d'énergie renouvelable pour les besoins en eau chaude sanitaire des bâtiments[^39]
 
 <sup>1</sup> Les constructions nouvelles sont équipées de sorte que la production d'eau chaude sanitaire, dans des conditions normales d'utilisation, soit couverte pour au moins 30% par l'une des sources d'énergie suivantes :
 
@@ -280,7 +335,7 @@ décrète
 - c. lorsque les besoins en eau chaude sanitaire sont faibles en raison de l'affectation du bâtiment ;
 - d. lorsque la production d'eau chaude sanitaire peut être couverte pour au moins 70% par des rejets de chaleur produits sur site.
 
-###### Art. 28b Part minimale d'énergie renouvelable pour les besoins en électricité des bâtiments[^30]
+###### Art. 28b Part minimale d'énergie renouvelable pour les besoins en électricité des bâtiments[^40]
 
 <sup>1</sup> Les constructions nouvelles sont équipées de sorte que les besoins d'électricité, dans des conditions normales d'utilisation, soient couverts pour au moins 20% par une source renouvelable. Le règlement[^8] peut prévoir des exceptions, notamment si le bâtiment est mal disposé ou si la surface disponible est insuffisante.
 
@@ -288,9 +343,9 @@ décrète
 
 <sup>3</sup> Les nouvelles installations de confort, pour des besoins de refroidissement et/ou d'humidification, respectivement de déshumidification, alimentées à 100% par une source renouvelable (eaux de surface, eau de la nappe phréatique, etc.) ne sont pas soumises à l'obligation prévue à l'alinéa 2.
 
-###### Art. 28c Grands consommateurs – Définitions[^31]
+###### Art. 28c Grands consommateurs – Définitions[^41]
 
-<sup>1</sup> On entend par "grands consommateurs" les consommateurs finaux, localisés sur un site, dont la consommation annuelle réelle ou prévisible de chaleur est supérieure à 5 GWh ou dont la consommation annuelle réelle ou prévisible d'électricité est supérieure à 0,5 GWh.
+<sup>1</sup> On entend par "grands consommateurs" les consommateurs localisés sur un site, dont la consommation annuelle réelle ou prévisible de chaleur est supérieure à 5 GWh ou dont la consommation annuelle réelle ou prévisible d'électricité est supérieure à 0,5 GWh.
 
 <sup>2</sup> Les mesures que les grands consommateurs peuvent être contraints à prendre sont considérées comme raisonnablement exigibles dès lors qu'elles répondent, cumulativement, aux critères suivants :
 
@@ -298,13 +353,13 @@ décrète
 - b. elles sont rentables sur la durée de l'investissement ;
 - c. il n'en résulte pas d'inconvénient majeur au niveau de l'exploitation.
 
-###### Art. 28d Grands consommateurs – Nouveaux sites de consommation[^32]
+###### Art. 28d Grands consommateurs – Nouveaux sites de consommation[^42]
 
 <sup>1</sup> Les projets entrant dans la catégorie des grands consommateurs font l'objet d'une autorisation spéciale, au sens de l'article 120 LATC[^12], délivrée par le service. Ils doivent comporter une étude analysant plusieurs variantes favorisant l'efficacité énergétique et la part d'énergie renouvelable.
 
 <sup>2</sup> Le service peut imposer la mise en œuvre de l'une des variantes pour autant que cela soit raisonnablement exigible.
 
-###### Art. 28e Grands consommateurs - Sites de consommation existants[^33]
+###### Art. 28e Grands consommateurs - Sites de consommation existants[^43]
 
 <sup>1</sup> Les grands consommateurs s'engagent, individuellement ou en groupe, à poursuivre les objectifs fixés par le service. En contrepartie, ce dernier peut les exempter du respect de certaines exigences techniques en matière d'énergie.
 
@@ -312,17 +367,17 @@ décrète
 
 <sup>3</sup> Le Conseil d'Etat peut accorder des subventions pour des audits énergétiques de grands consommateurs.
 
-###### Art. 29 Energies renouvelables[^34]
+###### Art. 29 Energies renouvelables[^44]
 
 <sup>1</sup> Les communes encouragent l'utilisation des énergies renouvelables Elles créent des conditions favorables à leur exploitation et peuvent accorder des dérogations aux règles communales à cette fin.
 
 <sup>2</sup> ...
 
-###### Art. 30 Gaz, chauffage[^35]
+###### Art. 30 Gaz, chauffage[^45]
 
 <sup>1</sup> Le Conseil d'Etat arrête les dispositions concernant l'installation du gaz et du chauffage dans les constructions.
 
-###### Art. 30a Chauffages électriques[^36]
+###### Art. 30a Chauffages électriques[^46]
 
 <sup>1</sup> Le montage et le renouvellement de chauffages électriques à résistance pour le chauffage :
 
@@ -342,7 +397,7 @@ sont interdits.
 
 <sup>3</sup> Le Conseil d'Etat peut accorder des subventions pour le remplacement des chauffages électriques fixes lorsque le nouveau vecteur énergétique est basé sur une énergie renouvelable.
 
-###### Art. 30b Chauffages au gaz, au mazout ou au charbon[^37]
+###### Art. 30b Chauffages au gaz, au mazout ou au charbon[^47]
 
 <sup>1</sup> Les installations de chauffage au gaz des constructions nouvelles et des extensions ne peuvent couvrir plus du 80% des besoins de chaleur admissibles pour le chauffage. La part d'énergie renouvelable découlant de l'article 28a ne peut pas être prise en compte.
 
@@ -360,9 +415,9 @@ sont interdits.
 
 ###### Art. 31 Véhicules
 
-<sup>1</sup> Dans la législation sur la taxe des véhicules automobiles[^38] , l'Etat tient compte de leur consommation énergétique, ainsi que de leurs émissions.
+<sup>1</sup> Dans la législation sur la taxe des véhicules automobiles[^48] , l'Etat tient compte de leur consommation énergétique, ainsi que de leurs émissions.
 
-###### Art. 32 …[^39]
+###### Art. 32 …[^49]
 
 # Titre VI Conseils, promotion et aides financières
 
@@ -384,17 +439,17 @@ sont interdits.
 
 <sup>1</sup> L'Etat met en oeuvre ou favorise des projets pilotes et de démonstration sur le plan énergétique lorsque ceux-ci apparaissent comme significatifs.
 
-###### Art. 37 …[^40]
+###### Art. 37 …[^50]
 
 ###### Art. 38 Coefficients d'occupation et d'utilisation du sol, distances aux limites et hauteur des bâtiments
 
 <sup>1</sup> Les dispositions plus favorables relatives aux coefficients d'occupation et d'utilisation du sol, aux distances aux limites et à la hauteur des bâtiments dans le cadre d'applications de performances énergétiques sensiblement supérieures aux normes en vigueur sont réglées par la législation sur l'aménagement du territoire et les constructions[^12] .
 
-###### Art. 39 Améliorations énergétiques et loyers[^41]
+###### Art. 39 Améliorations énergétiques et loyers[^51]
 
-<sup>1</sup> En cas de rénovation ou transformation d'un bâtiment permettant une amélioration énergétique dont les avantages sont opportuns par rapport à l'investissement à consentir, l'autorisation est accordée dans le cadre de l'article 13 de la loi sur la préservation et la promotion du parc locatif[^42].
+<sup>1</sup> En cas de rénovation ou transformation d'un bâtiment permettant une amélioration énergétique dont les avantages sont opportuns par rapport à l'investissement à consentir, l'autorisation est accordée dans le cadre de l'article 13 de la loi sur la préservation et la promotion du parc locatif[^52].
 
-###### Art. 39a Certificat énergétique des bâtiments[^43]
+###### Art. 39a Certificat énergétique des bâtiments[^53]
 
 <sup>1</sup> Lors de la vente d'un bâtiment d'habitation, le propriétaire fait établir à ses frais un certificat évaluant la qualité énergétique des bâtiments.
 
@@ -412,7 +467,9 @@ sont interdits.
 
 <sup>8</sup> L'établissement d'un CECB n'est lié à aucune obligation d'assainissement énergétique des bâtiments.
 
-###### Art. 39b Suivi de la qualité énergétique du parc immobilier[^44]
+<sup>9</sup> Le service peut accorder des subventions pour l'établissement d'un CECB Plus, même si ce dernier répond à une obligation légale.
+
+###### Art. 39b Suivi de la qualité énergétique du parc immobilier[^54]
 
 <sup>1</sup> Le Conseil d'Etat évalue la qualité énergétique des bâtiments situés sur territoire vaudois régulièrement, en principe une fois par législature.
 
@@ -420,7 +477,7 @@ sont interdits.
 
 <sup>3</sup> Il peut rendre obligatoire l'établissement du certificat énergétique pour d'autres catégories de bâtiments chauffés ou refroidis.
 
-###### Art. 40 Taxe sur l'électricité[^45]
+###### Art. 40 Taxe sur l'électricité[^55]
 
 <sup>1</sup> Une taxe sur l'électricité est prélevée auprès de tous les consommateurs finaux domiciliés dans le canton. Elle est destinée à un fonds exclusivement affecté à la promotion des mesures prévues par la présente loi.
 
@@ -428,13 +485,13 @@ sont interdits.
 
 <sup>3</sup> Un règlement du Conseil d'Etat[^8] fixe la quotité, les modalités de perception et la gestion du fonds.
 
-# Titre VIbis Subventions[^46]
+# Titre VIbis Subventions[^56]
 
-###### Art. 40a Principe[^47]
+###### Art. 40a Principe[^57]
 
 <sup>1</sup> Le département peut subventionner les activités qui répondent à la politique énergétique cantonale.
 
-###### Art. 40b Activités[^48]
+###### Art. 40b Activités[^58]
 
 <sup>1</sup> Les mesures prises en application de la présente loi peuvent faire l'objet d'une subvention notamment :
 
@@ -446,17 +503,26 @@ sont interdits.
 
 <sup>2</sup> Les subventions sont allouées en fonction des priorités fixées par la politique énergétique cantonale.
 
-<sup>3</sup> Les bâtiments qui sont, de manière directe ou indirecte, majoritairement financés par l'Etat ne peuvent pas recevoir de subvention au sens de la présente loi.
+<sup>3</sup> Ne peuvent pas faire l'objet d'une subvention au sens de la présente loi :
+
+- a. les mesures concernant les bâtiments dont l'Etat est entièrement ou pour une part majoritaire propriétaire ;
+- b. les mesures prises dans le cadre de travaux de construction ou de rénovation majoritairement financés par l'Etat.
+
+<sup>3bis</sup> Lorsque le bénéficiaire touche déjà des subventions d'autres services de l'Etat, le service informe ces derniers de la décision d'octroi de la subvention.
 
 <sup>4</sup> Sauf si une disposition particulière de la présente loi ne le prévoit expressément, aucune aide financière ne peut être allouée pour le respect d'obligations légales.
 
-###### Art. 40c Demande[^49]
+###### Art. 40c Demande[^59]
 
 <sup>1</sup> La procédure de demande de subvention est définie dans le règlement[^8].
 
 <sup>2</sup> Les demandes de subvention sont accompagnées de tous les documents utiles ou requis.
 
-###### Art. 40d Bénéficiaires[^50]
+<sup>3</sup> Le service peut sélectionner au moyen d'une procédure d'appel d'offres public les projets bénéficiant de subventions, notamment ceux portant sur l'utilisation rationnelle et économique de l'énergie, la production d'énergie électrique ou la production d'énergie thermique.
+
+<sup>4</sup> Le Conseil d'Etat fixe le cadre dans lequel les procédures d'appel d'offres public peuvent être mises en place par le service.
+
+###### Art. 40d Bénéficiaires[^60]
 
 <sup>1</sup> Peuvent bénéficier d'une subvention :
 
@@ -464,7 +530,7 @@ sont interdits.
 - b. les particuliers ;
 - c. les entreprises et autres personnes morales.
 
-###### Art. 40e Forme[^51]
+###### Art. 40e Forme[^61]
 
 <sup>1</sup> Les subventions sont octroyées par décision ou convention.
 
@@ -475,7 +541,7 @@ sont interdits.
 - c. prêt sans intérêt ou à taux fixe préférentiel ;
 - d. cautionnement.
 
-###### Art. 40f Conditions[^52]
+###### Art. 40f Conditions[^62]
 
 <sup>1</sup> La décision ou la convention de subventionnement fixe :
 
@@ -486,7 +552,7 @@ sont interdits.
 
 <sup>2</sup> Pour promouvoir des mesures ou des installations spécifiques, le département peut décider de conditions et de montants standardisés. Ces derniers s'appliquent à tous les requérants sans tenir compte du principe de subsidiarité.
 
-###### Art. 40g Durée[^53]
+###### Art. 40g Durée[^63]
 
 <sup>1</sup> L'octroi de la subvention est valable pour une durée de 18 mois dès la notification de la décision ou la signature de la convention.
 
@@ -498,7 +564,7 @@ sont interdits.
 
 <sup>5</sup> Au-delà de ce délai maximal, le renouvellement de la subvention implique le réexamen complet de la demande.
 
-###### Art. 40h Montant[^54]
+###### Art. 40h Montant[^64]
 
 <sup>1</sup> La subvention est fixée sur la base de l'effort financier consenti par le bénéficiaire, de l'impact énergétique de la mesure et de son effet d'exemplarité.
 
@@ -506,13 +572,13 @@ sont interdits.
 
 <sup>3</sup> La subvention peut prendre la forme d'allocations forfaitaires.
 
-###### Art. 40i Moment du versement des prestations pécuniaires[^55]
+###### Art. 40i Moment du versement des prestations pécuniaires[^65]
 
 <sup>1</sup> La subvention accordée sous forme de prestation pécuniaire est payée après réalisation de l'objet subventionné et sur présentation des justificatifs de paiement.
 
 <sup>2</sup> Exceptionnellement, le service peut décider de verser une avance avant ou en cours de réalisation. La demande doit être motivée par le bénéficiaire qui fournit toutes les pièces utiles ou requises par le service.
 
-###### Art. 40j Contrôle[^56]
+###### Art. 40j Contrôle[^66]
 
 <sup>1</sup> Le service effectue le suivi et le contrôle des subventions.
 
@@ -522,37 +588,37 @@ sont interdits.
 
 <sup>4</sup> Le bénéficiaire, de même que les personnes impliquées dans le projet subventionné, sont tenues de fournir au service toutes les informations utiles au contrôle et au suivi de la demande.
 
-<sup>5</sup> L'article 19 de la loi sur les subventions[^57] est au surplus applicable.
+<sup>5</sup> L'article 19 de la loi sur les subventions[^67] est au surplus applicable.
 
-###### Art. 40k Sanction[^58]
+###### Art. 40k Sanction[^68]
 
 <sup>1</sup> Le bénéficiaire qui ne respecte pas les conditions d'octroi de la subvention peut être tenu à la restitution de celle-ci.
 
 <sup>2</sup> Le service lui adresse un avertissement assorti d'un délai pour remédier à la situation. A défaut d'exécution, le département statue sur la restitution de la subvention.
 
-# Titre VIter Procédures et recours[^59]
+# Titre VIter Procédures et recours[^69]
 
-###### Art. 40l Travaux non conformes[^60]
+###### Art. 40l Travaux non conformes[^70]
 
 <sup>1</sup> Les communes, à défaut le département, sont en droit de faire suspendre et, le cas échéant, supprimer ou modifier, aux frais du propriétaire, tous travaux qui ne sont pas conformes aux prescriptions légales et réglementaires.
 
 <sup>2</sup> Le département est en droit de faire suspendre et, le cas échéant, supprimer ou modifier, aux frais du propriétaire ou du distributeur, tous travaux qui ne sont pas conformes aux prescriptions légales et réglementaires en matière de distribution de gaz.
 
-###### Art. 40m Recours[^61]
+###### Art. 40m Recours[^71]
 
-<sup>1</sup> La loi sur la procédure administrative[^62] est applicable aux décisions rendues en vertu de la présente loi, ainsi qu'aux recours contre dites décisions.
+<sup>1</sup> La loi sur la procédure administrative[^72] est applicable aux décisions rendues en vertu de la présente loi, ainsi qu'aux recours contre dites décisions.
 
 <sup>2</sup> Le département peut recourir, dans le délai légal, contre la décision communale refusant l'autorisation d'implantation d'un dispositif permettant la valorisation d'une énergie renouvelable ou d'amélioration de l'efficacité énergétique. La décision de refus communale est notifiée au service en même temps qu'au requérant.
 
-# Titre VII Dispositions pénale et finale[^63]
+# Titre VII Dispositions pénale, transitoire et finale[^73]
 
 ###### Art. 41 Contraventions
 
 <sup>1</sup> Les infractions à la présente loi et ses règlements d'exécution[^8] sont punies d'amende jusqu'à Fr. 50'000.-.
 
-<sup>2</sup> La poursuite a lieu conformément à la loi sur les contraventions[^64] .
+<sup>2</sup> La poursuite a lieu conformément à la loi sur les contraventions[^74] .
 
-###### Art. 42 Emoluments[^65]
+###### Art. 42 Emoluments[^75]
 
 <sup>1</sup> Le service, de même que les communes et la Commission consultative pour la promotion et l'intégration de l'énergie solaire et de l'efficacité énergétique, peuvent percevoir des émoluments, de frs 100.- à frs 10'000.-, pour toute opération ou décision prise en application de la présente loi.
 
@@ -568,6 +634,10 @@ sont interdits.
 
 <sup>7</sup> Le service peut les mettre à la charge d'un tiers si les circonstances le justifient, notamment lorsque celui-ci a rendu nécessaire l'intervention de l'autorité ou a adopté un comportement téméraire ou abusif.
 
+###### Art. 42a Dispositions transitoires de la loi modifiante du 4 mai 2021[^76]
+
+<sup>1</sup> Les plans d'affectation communaux qui ont déjà fait l'objet d'un examen préliminaire au sens de l'article 36 LATC[^12] à l'entrée en vigueur de la loi modifiante du 4 mai 2021 ne sont pas soumis aux obligations des alinéas 1 et 2 de l'article 16f.
+
 ###### Art. 43 Exécution
 
 <sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 84, alinéa 1, lettre a) de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
@@ -577,66 +647,76 @@ sont interdits.
 [^3]: Loi fédérale du 08.10.1999 sur la réduction des émissions de CO2 (RS 641.71)
 [^4]: Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
 [^5]: Historique: Modif. 1 du 29.10.2013 (Modification Al. 1; entrée en vigueur au 01.07.2014)
-[^6]: Historique: Modif. 1 du 29.10.2013 (Introduction Al. 3,4; entrée en vigueur au 01.07.2014; Abrogation Al. 1,2; entrée en vigueur au 01.07.2014) / Modif. 5 du 04.05.2021 (Modification Al. 4; entrée en vigueur au 01.09.2021; Introduction Art. 16c; entrée en vigueur au 01.09.2021; Introduction Art. 16d; entrée en vigueur au 01.09.2021; Introduction Art. 16e; entrée en vigueur au 01.09.2021; Introduction Art. 16f; entrée en vigueur au 01.09.2021; Introduction Art. 16g; entrée en vigueur au 01.09.2021; Introduction Art. 39a, Al. 9; entrée en vigueur au 01.09.2021; Introduction Art. 40b, Al. 3, a-b; entrée en vigueur au 01.09.2021; Introduction Art. 40b, Al. 3bis; entrée en vigueur au 01.09.2021; Introduction Art. 40c, Al. 3-4; entrée en vigueur au 01.09.2021; Introduction Art. 42a; entrée en vigueur au 01.09.2021)
+[^6]: Historique: Modif. 1 du 29.10.2013 (Introduction Al. 3,4; entrée en vigueur au 01.07.2014; Abrogation Al. 1,2; entrée en vigueur au 01.07.2014) / Modif. 5 du 04.05.2021 (Modification Al. 4; entrée en vigueur au 01.09.2021)
 [^7]: Historique: Modif. 1 du 29.10.2013 (Modification Art. 5; entrée en vigueur au 01.07.2014)
 [^8]: Règlement du 04.10.2006 d'application de la loi du 16.05.2006 sur l'énergie (BLV 730.01.1)
 [^9]: Historique: Modif. 1 du 29.10.2013 (Modification Al. 1; entrée en vigueur au 01.07.2014; Introduction Al. 3; entrée en vigueur au 01.07.2014) / Modif. 3 du 19.06.2018 (Introduction Al. 4; entrée en vigueur au 01.10.2018) / Modif. 6 du 14.12.2021 (Introduction Al. 5-6; entrée en vigueur au 01.03.2022)
-[^10]: Historique: Modif. 5 du 04.05.2021 (Modification Al. 1; entrée en vigueur au 01.09.2021; Introduction Art. 16c; entrée en vigueur au 01.09.2021; Introduction Art. 16d; entrée en vigueur au 01.09.2021; Introduction Art. 16e; entrée en vigueur au 01.09.2021; Introduction Art. 16f; entrée en vigueur au 01.09.2021; Introduction Art. 16g; entrée en vigueur au 01.09.2021; Introduction Art. 39a, Al. 9; entrée en vigueur au 01.09.2021; Introduction Art. 40b, Al. 3, a-b; entrée en vigueur au 01.09.2021; Introduction Art. 40b, Al. 3bis; entrée en vigueur au 01.09.2021; Introduction Art. 40c, Al. 3-4; entrée en vigueur au 01.09.2021; Introduction Art. 42a; entrée en vigueur au 01.09.2021)
+[^10]: Historique: Modif. 5 du 04.05.2021 (Modification Al. 1; entrée en vigueur au 01.09.2021)
 [^11]: Historique: Modif. 1 du 29.10.2013 (Introduction Al. 3; entrée en vigueur au 01.07.2014)
 [^12]: Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)
 [^13]: Règlement d'application du 19.09.1986 de la loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11.1)
 [^14]: Historique: Modif. 5 du 04.05.2021 (Modification ; entrée en vigueur au 01.09.2021)
 [^15]: Historique: Modif. 1 du 29.10.2013 (Modification Al. 1 a; entrée en vigueur au 01.07.2014; Introduction Al. 1 h; entrée en vigueur au 01.07.2014)
 [^16]: Historique: Modif. 1 du 29.10.2013 (Introduction Art. 14a; entrée en vigueur au 01.07.2014)
-[^17]: Arrêté du 19.10.1977 sur les commissions (BLV 172.115.5)
-[^18]: Historique: Modif. 1 du 29.10.2013 (Introduction Art. 14b; entrée en vigueur au 01.07.2014)
-[^19]: Historique: Modif. 1 du 29.10.2013 (Modification Al. 1; entrée en vigueur au 01.07.2014; Introduction Al. 2; entrée en vigueur au 01.07.2014) / Modif. 5 du 04.05.2021 (Modification Al. 2; entrée en vigueur au 01.09.2021; Introduction Art. 16c; entrée en vigueur au 01.09.2021; Introduction Art. 16d; entrée en vigueur au 01.09.2021; Introduction Art. 16e; entrée en vigueur au 01.09.2021; Introduction Art. 16f; entrée en vigueur au 01.09.2021; Introduction Art. 16g; entrée en vigueur au 01.09.2021; Introduction Art. 39a, Al. 9; entrée en vigueur au 01.09.2021; Introduction Art. 40b, Al. 3, a-b; entrée en vigueur au 01.09.2021; Introduction Art. 40b, Al. 3bis; entrée en vigueur au 01.09.2021; Introduction Art. 40c, Al. 3-4; entrée en vigueur au 01.09.2021; Introduction Art. 42a; entrée en vigueur au 01.09.2021)
-[^20]: Historique: Modif. 1 du 29.10.2013 (Introduction Art. 16a; entrée en vigueur au 01.07.2014) / Modif. 5 du 04.05.2021 (Modification Al. 1-2; entrée en vigueur au 01.09.2021; Introduction Art. 16c; entrée en vigueur au 01.09.2021; Introduction Art. 16d; entrée en vigueur au 01.09.2021; Introduction Art. 16e; entrée en vigueur au 01.09.2021; Introduction Art. 16f; entrée en vigueur au 01.09.2021; Introduction Art. 16g; entrée en vigueur au 01.09.2021; Introduction Art. 39a, Al. 9; entrée en vigueur au 01.09.2021; Introduction Art. 40b, Al. 3, a-b; entrée en vigueur au 01.09.2021; Introduction Art. 40b, Al. 3bis; entrée en vigueur au 01.09.2021; Introduction Art. 40c, Al. 3-4; entrée en vigueur au 01.09.2021; Introduction Art. 42a; entrée en vigueur au 01.09.2021)
-[^21]: Historique: Modif. 1 du 29.10.2013 (Introduction Art. 16b; entrée en vigueur au 01.07.2014)
-[^22]: Historique: Modif. 1 du 29.10.2013 (Modification Al. t,2; entrée en vigueur au 01.07.2014; Introduction Al. 3-4; entrée en vigueur au 01.07.2014; Abrogation Al. 1; entrée en vigueur au 01.07.2014; Introduction Al. 3-5; entrée en vigueur au 01.07.2014)
-[^23]: Historique: Modif. 1 du 29.10.2013 (Modification Al. 1; entrée en vigueur au 01.07.2014)
-[^24]: Historique: Modif. 1 du 29.10.2013 (Modification Al. t,1; entrée en vigueur au 01.07.2014; Introduction Al. 3; entrée en vigueur au 01.07.2014)
-[^25]: Loi du 08.05.2012 sur la géoinformation (BLV 510.62)
-[^26]: Historique: Modif. 1 du 29.10.2013 (Modification Al. t; entrée en vigueur au 01.07.2014)
-[^27]: Loi fédérale du 04.10.1963 sur les installations de transport par conduites de combustibles ou carburants liquides ou gazeux (RS 746.1)
-[^28]: Historique: Modif. 1 du 29.10.2013 (Modification Al. 1,2 b,j,k; entrée en vigueur au 01.07.2014)
-[^29]: Historique: Modif. 1 du 29.10.2013 (Introduction Art. 28a; entrée en vigueur au 01.07.2014)
-[^30]: Historique: Modif. 1 du 29.10.2013 (Introduction Art. 28b; entrée en vigueur au 01.07.2014)
-[^31]: Historique: Modif. 1 du 29.10.2013 (Introduction Art. 28c; entrée en vigueur au 01.07.2014) / Modif. 5 du 04.05.2021 (Introduction Art. 16c; entrée en vigueur au 01.09.2021; Introduction Art. 16d; entrée en vigueur au 01.09.2021; Introduction Art. 16e; entrée en vigueur au 01.09.2021; Introduction Art. 16f; entrée en vigueur au 01.09.2021; Introduction Art. 16g; entrée en vigueur au 01.09.2021; Modification Al. 1; entrée en vigueur au 01.09.2021; Introduction Art. 39a, Al. 9; entrée en vigueur au 01.09.2021; Introduction Art. 40b, Al. 3, a-b; entrée en vigueur au 01.09.2021; Introduction Art. 40b, Al. 3bis; entrée en vigueur au 01.09.2021; Introduction Art. 40c, Al. 3-4; entrée en vigueur au 01.09.2021; Introduction Art. 42a; entrée en vigueur au 01.09.2021)
-[^32]: Historique: Modif. 1 du 29.10.2013 (Introduction Art. 28d; entrée en vigueur au 01.07.2014)
-[^33]: Historique: Modif. 1 du 29.10.2013 (Introduction Art. 28e; entrée en vigueur au 01.07.2014)
-[^34]: Historique: Modif. 1 du 29.10.2013 (Modification Al. t,1; entrée en vigueur au 01.07.2014; Abrogation Al. 2; entrée en vigueur au 01.07.2014)
-[^35]: Historique: Modif. 1 du 29.10.2013 (Modification Art. 30; entrée en vigueur au 01.07.2014)
-[^36]: Historique: Modif. 1 du 29.10.2013 (Introduction Art. 30a; entrée en vigueur au 01.07.2014) / Modif. 7 du 20.12.2022 (Introduction Al. 2bis; entrée en vigueur au 01.01.2025)
-[^37]: Historique: Modif. 1 du 29.10.2013 (Introduction Art. 30b; entrée en vigueur au 01.07.2014)
-[^38]: Loi du 01.11.2005 sur la taxe des véhicules automobiles et bateaux (BLV 741.11)
-[^39]: Historique: Modif. 1 du 29.10.2013 (Abrogation Art. 32; entrée en vigueur au 01.07.2014)
-[^40]: Historique: Modif. 1 du 29.10.2013 (Abrogation Art. 37; entrée en vigueur au 01.07.2014)
-[^41]: Historique: Modif. 2 du 03.05.2016 (Modification Al. 1; entrée en vigueur au 01.01.2018)
-[^42]: Loi du 10.05.2016 sur la préservation et la promotion du parc locatif (BLV 840.15
-[^43]: Historique: Modif. 1 du 29.10.2013 (Introduction Art. 39a; entrée en vigueur au 01.07.2014) / Modif. 5 du 04.05.2021 (Introduction Art. 16c; entrée en vigueur au 01.09.2021; Introduction Art. 16d; entrée en vigueur au 01.09.2021; Introduction Art. 16e; entrée en vigueur au 01.09.2021; Introduction Art. 16f; entrée en vigueur au 01.09.2021; Introduction Art. 16g; entrée en vigueur au 01.09.2021; Introduction Al. 9; entrée en vigueur au 01.09.2021; Introduction Art. 40b, Al. 3, a-b; entrée en vigueur au 01.09.2021; Introduction Art. 40b, Al. 3bis; entrée en vigueur au 01.09.2021; Introduction Art. 40c, Al. 3-4; entrée en vigueur au 01.09.2021; Introduction Art. 42a; entrée en vigueur au 01.09.2021)
-[^44]: Historique: Modif. 1 du 29.10.2013 (Introduction Art. 39b; entrée en vigueur au 01.07.2014)
-[^45]: Historique: Modif. 4 du 21.01.2020 (Modification Al. 2; entrée en vigueur au 01.05.2020)
-[^46]: Historique: Modif. 1 du 29.10.2013 (Introduction ; entrée en vigueur au 01.07.2014)
-[^47]: Historique: Modif. 1 du 29.10.2013 (Introduction Art. 40a; entrée en vigueur au 01.07.2014)
-[^48]: Historique: Modif. 1 du 29.10.2013 (Introduction Art. 40b; entrée en vigueur au 01.07.2014) / Modif. 5 du 04.05.2021 (Introduction Art. 16c; entrée en vigueur au 01.09.2021; Introduction Art. 16d; entrée en vigueur au 01.09.2021; Introduction Art. 16e; entrée en vigueur au 01.09.2021; Introduction Art. 16f; entrée en vigueur au 01.09.2021; Introduction Art. 16g; entrée en vigueur au 01.09.2021; Introduction Art. 39a, Al. 9; entrée en vigueur au 01.09.2021; Modification Al. 3; entrée en vigueur au 01.09.2021; Introduction Al. 3, a-b; entrée en vigueur au 01.09.2021; Introduction Al. 3bis; entrée en vigueur au 01.09.2021; Introduction Art. 40c, Al. 3-4; entrée en vigueur au 01.09.2021; Introduction Art. 42a; entrée en vigueur au 01.09.2021)
-[^49]: Historique: Modif. 1 du 29.10.2013 (Introduction Art. 40c; entrée en vigueur au 01.07.2014) / Modif. 5 du 04.05.2021 (Introduction Art. 16c; entrée en vigueur au 01.09.2021; Introduction Art. 16d; entrée en vigueur au 01.09.2021; Introduction Art. 16e; entrée en vigueur au 01.09.2021; Introduction Art. 16f; entrée en vigueur au 01.09.2021; Introduction Art. 16g; entrée en vigueur au 01.09.2021; Introduction Art. 39a, Al. 9; entrée en vigueur au 01.09.2021; Introduction Art. 40b, Al. 3, a-b; entrée en vigueur au 01.09.2021; Introduction Art. 40b, Al. 3bis; entrée en vigueur au 01.09.2021; Introduction Al. 3-4; entrée en vigueur au 01.09.2021; Introduction Art. 42a; entrée en vigueur au 01.09.2021)
-[^50]: Historique: Modif. 1 du 29.10.2013 (Introduction Art. 40d; entrée en vigueur au 01.07.2014)
-[^51]: Historique: Modif. 1 du 29.10.2013 (Introduction Art. 40e; entrée en vigueur au 01.07.2014)
-[^52]: Historique: Modif. 1 du 29.10.2013 (Introduction Art. 40f; entrée en vigueur au 01.07.2014)
-[^53]: Historique: Modif. 1 du 29.10.2013 (Introduction Art. 40g; entrée en vigueur au 01.07.2014)
-[^54]: Historique: Modif. 1 du 29.10.2013 (Introduction Art. 40h; entrée en vigueur au 01.07.2014)
-[^55]: Historique: Modif. 1 du 29.10.2013 (Introduction Art. 40i; entrée en vigueur au 01.07.2014)
-[^56]: Historique: Modif. 1 du 29.10.2013 (Introduction Art. 40j; entrée en vigueur au 01.07.2014)
-[^57]: Loi du 22.02.2005 sur les subventions (BLV 610.15)
-[^58]: Historique: Modif. 1 du 29.10.2013 (Introduction Art. 40k; entrée en vigueur au 01.07.2014)
-[^59]: Historique: Modif. 1 du 29.10.2013 (Introduction ; entrée en vigueur au 01.07.2014)
-[^60]: Historique: Modif. 1 du 29.10.2013 (Introduction Art. 40l; entrée en vigueur au 01.07.2014)
-[^61]: Historique: Modif. 1 du 29.10.2013 (Introduction Art. 40m; entrée en vigueur au 01.07.2014)
-[^62]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
-[^63]: Historique: Modif. 5 du 04.05.2021 (Modification ; entrée en vigueur au 01.09.2021)
-[^64]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
-[^65]: Historique: Modif. 1 du 29.10.2013 (Modification Al. 1; entrée en vigueur au 01.07.2014; Introduction Al. 2-7; entrée en vigueur au 01.07.2014)
-[^66]: Loi du 04.03.1985 concernant la démolition, la transformation et la rénovation de maisons d'habitation, ainsi que l'utilisation de logements à d'autres fins que l'habitation (BLV 840.15)
-[^67]: Voir l'organigramme de l'Etat de Vaud
-[^68]: Loi du 10.12.1969 sur la protection de la nature, des monuments et des sites (BLV 450.11)
+[^17]: Voir l'organigramme de l'Etat de Vaud
+[^18]: Arrêté du 19.10.1977 sur les commissions (BLV 172.115.5)
+[^19]: Historique: Modif. 1 du 29.10.2013 (Introduction Art. 14b; entrée en vigueur au 01.07.2014)
+[^20]: Historique: Modif. 1 du 29.10.2013 (Modification Al. 1; entrée en vigueur au 01.07.2014; Introduction Al. 2; entrée en vigueur au 01.07.2014) / Modif. 5 du 04.05.2021 (Modification Al. 2; entrée en vigueur au 01.09.2021)
+[^21]: Historique: Modif. 5 du 04.05.2021 (Introduction ; entrée en vigueur au 01.09.2021)
+[^22]: Historique: Modif. 5 du 04.05.2021 (Introduction ; entrée en vigueur au 01.09.2021)
+[^23]: Historique: Modif. 1 du 29.10.2013 (Introduction Art. 16a; entrée en vigueur au 01.07.2014) / Modif. 5 du 04.05.2021 (Modification Al. 1-2; entrée en vigueur au 01.09.2021)
+[^24]: Historique: Modif. 1 du 29.10.2013 (Introduction Art. 16b; entrée en vigueur au 01.07.2014)
+[^25]: Historique: Modif. 5 du 04.05.2021 (Introduction tArt; entrée en vigueur au 01.09.2021; Introduction Al. 1-2; entrée en vigueur au 01.09.2021; Introduction Art. 16c; entrée en vigueur au 01.09.2021)
+[^26]: Historique: Modif. 5 du 04.05.2021 (Introduction ; entrée en vigueur au 01.09.2021)
+[^27]: Historique: Modif. 5 du 04.05.2021 (Introduction Art. 16d; entrée en vigueur au 01.09.2021)
+[^28]: Historique: Modif. 5 du 04.05.2021 (Introduction ; entrée en vigueur au 01.09.2021)
+[^29]: Historique: Modif. 5 du 04.05.2021 (Introduction Art. 16e; entrée en vigueur au 01.09.2021)
+[^30]: Historique: Modif. 5 du 04.05.2021 (Introduction Art. 16f; entrée en vigueur au 01.09.2021)
+[^31]: Historique: Modif. 5 du 04.05.2021 (Introduction Art. 16g; entrée en vigueur au 01.09.2021)
+[^32]: Historique: Modif. 1 du 29.10.2013 (Modification Al. t,2; entrée en vigueur au 01.07.2014; Introduction Al. 3-4; entrée en vigueur au 01.07.2014; Abrogation Al. 1; entrée en vigueur au 01.07.2014; Introduction Al. 3-5; entrée en vigueur au 01.07.2014)
+[^33]: Historique: Modif. 1 du 29.10.2013 (Modification Al. 1; entrée en vigueur au 01.07.2014)
+[^34]: Historique: Modif. 1 du 29.10.2013 (Modification Al. t,1; entrée en vigueur au 01.07.2014; Introduction Al. 3; entrée en vigueur au 01.07.2014)
+[^35]: Loi du 08.05.2012 sur la géoinformation (BLV 510.62)
+[^36]: Historique: Modif. 1 du 29.10.2013 (Modification Al. t; entrée en vigueur au 01.07.2014)
+[^37]: Loi fédérale du 04.10.1963 sur les installations de transport par conduites de combustibles ou carburants liquides ou gazeux (RS 746.1)
+[^38]: Historique: Modif. 1 du 29.10.2013 (Modification Al. 1,2 b,j,k; entrée en vigueur au 01.07.2014)
+[^39]: Historique: Modif. 1 du 29.10.2013 (Introduction Art. 28a; entrée en vigueur au 01.07.2014)
+[^40]: Historique: Modif. 1 du 29.10.2013 (Introduction Art. 28b; entrée en vigueur au 01.07.2014)
+[^41]: Historique: Modif. 1 du 29.10.2013 (Introduction Art. 28c; entrée en vigueur au 01.07.2014) / Modif. 5 du 04.05.2021 (Modification Al. 1; entrée en vigueur au 01.09.2021)
+[^42]: Historique: Modif. 1 du 29.10.2013 (Introduction Art. 28d; entrée en vigueur au 01.07.2014)
+[^43]: Historique: Modif. 1 du 29.10.2013 (Introduction Art. 28e; entrée en vigueur au 01.07.2014)
+[^44]: Historique: Modif. 1 du 29.10.2013 (Modification Al. t,1; entrée en vigueur au 01.07.2014; Abrogation Al. 2; entrée en vigueur au 01.07.2014)
+[^45]: Historique: Modif. 1 du 29.10.2013 (Modification Art. 30; entrée en vigueur au 01.07.2014)
+[^46]: Historique: Modif. 1 du 29.10.2013 (Introduction Art. 30a; entrée en vigueur au 01.07.2014) / Modif. 7 du 20.12.2022 (Introduction Al. 2bis; entrée en vigueur au 01.01.2025)
+[^47]: Historique: Modif. 1 du 29.10.2013 (Introduction Art. 30b; entrée en vigueur au 01.07.2014)
+[^48]: Loi du 01.11.2005 sur la taxe des véhicules automobiles et bateaux (BLV 741.11)
+[^49]: Historique: Modif. 1 du 29.10.2013 (Abrogation Art. 32; entrée en vigueur au 01.07.2014)
+[^50]: Historique: Modif. 1 du 29.10.2013 (Abrogation Art. 37; entrée en vigueur au 01.07.2014)
+[^51]: Historique: Modif. 2 du 03.05.2016 (Modification Al. 1; entrée en vigueur au 01.01.2018)
+[^52]: Loi du 10.05.2016 sur la préservation et la promotion du parc locatif (BLV 840.15
+[^53]: Historique: Modif. 1 du 29.10.2013 (Introduction Art. 39a; entrée en vigueur au 01.07.2014) / Modif. 5 du 04.05.2021 (Introduction Al. 9; entrée en vigueur au 01.09.2021)
+[^54]: Historique: Modif. 1 du 29.10.2013 (Introduction Art. 39b; entrée en vigueur au 01.07.2014)
+[^55]: Historique: Modif. 4 du 21.01.2020 (Modification Al. 2; entrée en vigueur au 01.05.2020)
+[^56]: Historique: Modif. 1 du 29.10.2013 (Introduction ; entrée en vigueur au 01.07.2014)
+[^57]: Historique: Modif. 1 du 29.10.2013 (Introduction Art. 40a; entrée en vigueur au 01.07.2014)
+[^58]: Historique: Modif. 1 du 29.10.2013 (Introduction Art. 40b; entrée en vigueur au 01.07.2014) / Modif. 5 du 04.05.2021 (Modification Al. 3; entrée en vigueur au 01.09.2021; Introduction Al. 3, a-b; entrée en vigueur au 01.09.2021; Introduction Al. 3bis; entrée en vigueur au 01.09.2021)
+[^59]: Historique: Modif. 1 du 29.10.2013 (Introduction Art. 40c; entrée en vigueur au 01.07.2014) / Modif. 5 du 04.05.2021 (Introduction Al. 3-4; entrée en vigueur au 01.09.2021)
+[^60]: Historique: Modif. 1 du 29.10.2013 (Introduction Art. 40d; entrée en vigueur au 01.07.2014)
+[^61]: Historique: Modif. 1 du 29.10.2013 (Introduction Art. 40e; entrée en vigueur au 01.07.2014)
+[^62]: Historique: Modif. 1 du 29.10.2013 (Introduction Art. 40f; entrée en vigueur au 01.07.2014)
+[^63]: Historique: Modif. 1 du 29.10.2013 (Introduction Art. 40g; entrée en vigueur au 01.07.2014)
+[^64]: Historique: Modif. 1 du 29.10.2013 (Introduction Art. 40h; entrée en vigueur au 01.07.2014)
+[^65]: Historique: Modif. 1 du 29.10.2013 (Introduction Art. 40i; entrée en vigueur au 01.07.2014)
+[^66]: Historique: Modif. 1 du 29.10.2013 (Introduction Art. 40j; entrée en vigueur au 01.07.2014)
+[^67]: Loi du 22.02.2005 sur les subventions (BLV 610.15)
+[^68]: Historique: Modif. 1 du 29.10.2013 (Introduction Art. 40k; entrée en vigueur au 01.07.2014)
+[^69]: Historique: Modif. 1 du 29.10.2013 (Introduction ; entrée en vigueur au 01.07.2014)
+[^70]: Historique: Modif. 1 du 29.10.2013 (Introduction Art. 40l; entrée en vigueur au 01.07.2014)
+[^71]: Historique: Modif. 1 du 29.10.2013 (Introduction Art. 40m; entrée en vigueur au 01.07.2014)
+[^72]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^73]: Historique: Modif. 5 du 04.05.2021 (Modification ; entrée en vigueur au 01.09.2021)
+[^74]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
+[^75]: Historique: Modif. 1 du 29.10.2013 (Modification Al. 1; entrée en vigueur au 01.07.2014; Introduction Al. 2-7; entrée en vigueur au 01.07.2014)
+[^76]: Historique: Modif. 5 du 04.05.2021 (Introduction tArt; entrée en vigueur au 01.09.2021; Introduction Al. 1; entrée en vigueur au 01.09.2021; Introduction Art. 42a; entrée en vigueur au 01.09.2021)
+[^77]: Loi du 04.03.1985 concernant la démolition, la transformation et la rénovation de maisons d'habitation, ainsi que l'utilisation de logements à d'autres fins que l'habitation (BLV 840.15)
+[^78]: Loi du 10.12.1969 sur la protection de la nature, des monuments et des sites (BLV 450.11)
