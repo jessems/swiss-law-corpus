@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "25a"
 title: "Verordnung zum Registergesetz"
 lang: "de"
-version: "2020-07-27"
-source: "https://www.lexfind.ch/tolv/189602/de"
+version: "2021-09-01"
+source: "https://www.lexfind.ch/tolv/208375/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11757"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 25a
 Verordnung
 zum Registergesetz
 (Registerverordnung)
-vom 27. November 2009 (Stand 27. Juli 2020)
+vom 27. November 2009 (Stand 1. September 2021)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 9, 10 Absatz 5, 11 Absatz 4, 20 Absatz 3 und 22 des Registergesetzes
@@ -111,8 +111,7 @@ Abonnement: Berechtigung zum automatischen Bezug von Daten und Ereignismeldungen
 Jeder Stelle wird für jedes einzelne Register eine je spezifische Kombination von Zugriffsberechtigungen gemäss Absatz 2 erteilt.
 4
 
-Die Nutzung von Schnittstellen zum automatischen Datenaustausch (z.B. WebServices)
-setzt die Zugriffsberechtigungen «Export» und «Abonnement» voraus.
+Die Nutzung von Schnittstellen zum automatischen Datenaustausch (z.B. WebServices) setzt die Zugriffsberechtigungen «Export» und «Abonnement» voraus.
 
 Nr. 25a
 
@@ -124,7 +123,7 @@ Die Zugriffsberechtigungen werden individuell für jene Personen vergeben, die i
 6
 
 Die zugriffsberechtigten Stellen tragen für die aus einem kantonalen Register bezogenen Daten die Verantwortung für die Einhaltung der Vorschriften über den Datenschutz,
-insbesondere von § 5a des Datenschutzgesetzes vom 2. Juli 19904, der Informatikgesetzgebung sowie dieser Verordnung hinsichtlich der Zugriffsberechtigungen. *
+insbesondere von § 5a des Kantonalen Datenschutzgesetzes vom 2. Juli 1990 4, der Informatikgesetzgebung sowie dieser Verordnung hinsichtlich der Zugriffsberechtigungen. *
 
 § 5
 
@@ -147,9 +146,10 @@ Die Gemeinden übermitteln der Schweizerischen Post nach den Weisungen der zentr
 § 7
 
 Kosten der Erstzuweisung des EWID
-Die durch die Schweizerische Post in Rechnung gestellten Kosten für die Erstzuweisung des EWID werden gemäss § 22 des Registergesetzes zur Hälfte vom Kanton getragen.
+
 1
 
+Die durch die Schweizerische Post in Rechnung gestellten Kosten für die Erstzuweisung des EWID werden gemäss § 22 des Registergesetzes zur Hälfte vom Kanton getragen.
 2
 
 Der Kanton übernimmt dabei von den durch die Schweizerische Post in Rechnung gestellten Kosten die Grundpauschale für alle Gemeinden sowie variable Kosten in Form
@@ -201,6 +201,7 @@ Erlass
 § 2 Abs. 1, b.
 § 3a
 § 4 Abs. 6
+§ 4 Abs. 6
 § 7a
 Anhang 1
 Anhang 1
@@ -222,6 +223,7 @@ Beschlussdatum
 10.12.2019
 27.11.2018
 01.02.2011
+23.08.2021
 27.11.2018
 11.11.2014
 17.11.2015
@@ -243,6 +245,7 @@ Inkrafttreten
 01.01.2020
 01.01.2019
 01.03.2011
+01.09.2021
 01.01.2019
 01.01.2015
 01.01.2016
@@ -263,6 +266,7 @@ Inkrafttreten
 Erstfassung
 geändert
 eingefügt
+geändert
 geändert
 eingefügt
 Inhalt geändert
@@ -285,6 +289,7 @@ G 2009 431
 G 2019-074
 G 2018-098
 G 2011 56
+G 2021-055
 G 2018-098
 G 2014 374
 G 2015 329
@@ -326,6 +331,7 @@ Beschlussdatum
 10.12.2019
 10.12.2019
 21.07.2020
+23.08.2021
 
 Inkrafttreten
 01.01.2010
@@ -347,6 +353,7 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 27.07.2020
+01.09.2021
 
 Element
 Erlass
@@ -368,6 +375,7 @@ Anhang 1
 Anhang 2
 Anhang 3
 Anhang 1
+§ 4 Abs. 6
 
 Änderung
 Erstfassung
@@ -389,6 +397,7 @@ Inhalt geändert
 Name und Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+geändert
 
 Fundstelle G
 G 2009 431
@@ -410,6 +419,7 @@ G 2019-074
 G 2019-074
 G 2019-074
 G 2020-067
+G 2021-055
 
 Anhang 1
 (Stand 27.07.2020)
