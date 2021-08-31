@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/298"
 title: "Verordnung vom 29. April 2015 über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemienverordnung, EpV)"
 short: "EpV"
 lang: "de"
-version: "2021-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/298/20210601/de/xml/fedlex-data-admin-ch-eli-cc-2015-298-20210601-de-xml-1.xml"
+version: "2021-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/298/20210901/de/xml/fedlex-data-admin-ch-eli-cc-2015-298-20210901-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Bekämpfung übertragbarer Krankheiten<br>des Menschen
 
 (Epidemienverordnung, EpV)
 
-vom 29. April 2015 (Stand am 1. Juni 2021)
+vom 29. April 2015 (Stand am 1. September 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -669,24 +669,25 @@ Insbesondere folgende Personen können prioritär berücksichtigt werden:
 
 <sup>1</sup>
 
-Der Bund übernimmt die Kosten von Covid-19-Impfungen, die von Apothekerinnen und Apothekern bei Personen durchgeführt werden, die einer der folgenden Personenkategorien angehören:[^12]
+Der Bund übernimmt die Kosten von Covid-19-Impfungen, die von Apothekerinnen und Apothekern bei folgenden Personen durchgeführt werden:[^12]
 
 - a. Personen, die nach Artikel 3 des Bundesgesetzes vom 18. März 1994[^13] über die Krankenversicherung (KVG) versichert sind;
 - b. Personen, die nach dem Militärversicherungsgesetz vom 19. Juni 1992[^14] (MVG) gegen Krankheit versichert sind;
-- c.
-  Personen, die keiner der Kategorien nach den Buchstaben a und b angehören, die aber:
-  - 1. ihren Wohnsitz oder ihren gewöhnlichen Aufenthalt in der Schweiz haben, oder
-  - 2. in der Schweiz als Grenzgängerinnen oder Grenzgänger erwerbstätig sind und durch ihre Tätigkeit einer Gefährdung durch Mikroorganismen ausgesetzt sind.[^15]
+- c.[^15]
+  Personen, die weder nach Artikel 3 KVG noch nach dem MVG gegen Krankheit versichert sind, die aber einer der folgenden Personenkategorien angehören:
+  - 1. Personen, die ihren Wohnsitz oder ihren gewöhnlichen Aufenthalt in der Schweiz haben,
+  - 2. Person, die in der Schweiz als Grenzgängerinnen oder Grenzgänger erwerbstätig sind,
+  - 3. Auslandschweizerinnen und Auslandschweizer sowie deren enge Familienangehörige ohne Schweizer Bürgerrecht, die im gleichen Haushalt leben.[^16]
 
 <sup>2</sup>
 
 Die Apothekerinnen und Apotheker müssen:
 
-- a. über einen Fähigkeitsausweis nach dem Fähigkeitsprogramm FPH Impfen und Blutentnahme vom 1. Dezember 2011[^16] verfügen;
+- a. über einen Fähigkeitsausweis nach dem Fähigkeitsprogramm FPH Impfen und Blutentnahme vom 1. Dezember 2011[^17] verfügen;
 - b. vom Kanton mit der Durchführung von Covid-19-Impfungen beauftragt worden sein; und
 - c. die Vorgaben des Kantons hinsichtlich der Verwendung der vorgegebenen Software für die Terminvergabe, die Datenerfassung und die Dokumentation sowie des Reportings für das Impfmonitoring erfüllen.
 
-<sup>3</sup> Der Bund übernimmt für jede Impfung nach Absatz 1 eine Pauschale von Fr. 24.50.[^17]
+<sup>3</sup> Der Bund übernimmt für jede Impfung nach Absatz 1 eine Pauschale von Fr. 24.50.[^18]
 
 <sup>4</sup>
 
@@ -696,9 +697,9 @@ Mit dem Betrag nach Absatz 3 sind sämtliche Leistungen im Zusammenhang mit der 
 - b. die Überprüfung des Impfstatus und die Impfanamnese;
 - c. die Überprüfung von Kontraindikationen;
 - d. die Dokumentation;
-- e.[^18] die Ausstellung der Impfbescheinigung und des Covid-19-Impfzertifikats.
+- e.[^19] die Ausstellung der Impfbescheinigung und des Covid-19-Impfzertifikats.
 
-<sup>4bis</sup> Der Bund übernimmt für bis zum 30. Juni 2021 durchgeführte Impfungen nach Absatz 1 für jedes durch eine Apothekerin oder einen Apotheker nachträglich ausgestellte Covid-19-Impfzertifikat nach der Covid-19-Verordnung Zertifikate vom 4. Juni 2021[^19] eine Pauschale von 8.30 Franken. Mit dem Betrag sind sämtliche Leistungen im Zusammenhang mit der Ausstellung des Zertifikats abgegolten.[^20]
+<sup>4bis</sup> ...[^20]
 
 <sup>5</sup> Die Apothekerinnen und Apotheker dürfen den geimpften Personen im Rahmen der Impfung keine weiteren Kosten verrechnen.
 
@@ -722,7 +723,7 @@ Die Apothekerinnen und Apotheker senden der zuständigen kantonalen Behörde jew
 
 <sup>6</sup> Sie stellt dem BAG quartalsweise ihre Verwaltungskosten nach Aufwand in Rechnung. Der Stundenansatz beträgt 95 Franken und umfasst Lohnkosten, Sozialleistungen und Infrastrukturkosten. Für die in den Verwaltungskosten nicht enthaltenen Aufwendungen für allfällige Revisionen, Systemanpassungen und Negativzinsen werden die tatsächlichen Kosten vergütet.
 
-<sup>7</sup> Für das Verfahren zur Übernahme der Kosten nach Artikel 64*a* Absatz 4<sup>bis</sup> gelten die Absätze 1–6 sinngemäss.[^24]
+<sup>7</sup> ...[^24]
 
 ###### Art. 64c[^25] Übernahme der Kosten von Covid-19-Impfungen bei Personen ohne Krankenversicherung nach dem KVG oder nach dem MVG
 
@@ -731,14 +732,15 @@ Die Apothekerinnen und Apotheker senden der zuständigen kantonalen Behörde jew
 Der Bund übernimmt die Kosten von Covid-19-Impfungen, die bei den folgenden Personen durchgeführt werden:
 
 - a. Personen, die ihren Wohnsitz oder ihren gewöhnlichen Aufenthalt in der Schweiz haben;
-- b. Personen, die in der Schweiz als Grenzgängerinnen oder Grenzgänger erwerbstätig sind und durch ihre Tätigkeit einer Gefährdung durch Mikroorganismen ausgesetzt sind.
+- b. Personen, die in der Schweiz als Grenzgängerinnen oder Grenzgänger erwerbstätig sind;
+- c. Auslandschweizerinnen und Auslandschweizer sowie deren enge Familienangehörige ohne Schweizer Bürgerrecht, die im gleichen Haushalt leben.[^26]
 
 <sup>2</sup>
 
 Er übernimmt die Kosten nur, wenn die Personen nach Absatz 1:
 
-- a. weder nach Artikel 3 KVG[^26] noch nach dem MVG[^27] gegen Krankheit versichert sind; und
-- b.[^28] ...
+- a. weder nach Artikel 3 KVG[^27] noch nach dem MVG[^28] gegen Krankheit versichert sind; und
+- b.[^29] ...
 
 <sup>3</sup>
 
@@ -752,7 +754,7 @@ Er übernimmt die Kosten nur, wenn die Leistungserbringer:
 Er übernimmt für jede Impfung nach Absatz 1 eine der folgenden Pauschalen:
 
 - a. Fr. 14.50 für Impfungen in Impfzentren, in Spitälern und durch mobile Equipen;
-- b. Fr. 24.50 für Impfungen in Arztpraxen.[^29]
+- b. Fr. 24.50 für Impfungen in Arztpraxen.[^30]
 
 <sup>5</sup>
 
@@ -764,7 +766,7 @@ Mit dem Betrag nach Absatz 4 sind sämtliche Leistungen im Zusammenhang mit der 
 - d. die Dokumentation;
 - e. die Ausstellung der Impfbescheinigung.
 
-<sup>5bis</sup> Der Bund übernimmt für bis zum 30. Juni 2021 durchgeführte Impfungen nach Absatz 1 für jedes durch eine Arztpraxis nachträglich ausgestellte Covid-19-Impfzertifikat nach der Covid-19-Verordnung Zertifikate vom 4. Juni 2021[^30] eine Pauschale von 8.30 Franken. Mit dem Betrag sind sämtliche Leistungen im Zusammenhang mit der Ausstellung des Zertifikats abgegolten.[^31]
+<sup>5bis</sup> ...[^31]
 
 <sup>6</sup> Die Leistungserbringer dürfen den geimpften Personen im Rahmen der Impfung keine weiteren Kosten verrechnen.
 
@@ -1228,25 +1230,25 @@ Diese Verordnung tritt am 1. Januar 2016 in Kraft.
 [^9]: SR 0.818.103
 [^10]: SR 0.818.103
 [^11]: Eingefügt durch Ziff. I der V vom 27. Jan. 2021, in Kraft vom 1. Febr. 2021 bis zum 31. Dez. 2021 (AS 2021 53).
-[^12]: Fassung gemäss Ziff. I der V vom 23. Juni 2021, in Kraft seit 1. Juni 2021 (AS 2021 377).
+[^12]: Fassung gemäss Anhang Ziff. 2 der V vom 17. Sept. 2021, in Kraft vom 1. Sept. 2021 bis zum 31. Dez. 2021 (AS 2021 563).
 [^13]: SR 832.10
 [^14]: SR 833.1
-[^15]: Fassung gemäss Ziff. I der V vom 3. Febr. 2021, in Kraft vom 4. Febr. 2021 bis zum 31. Dez. 2021 (AS 2021 66).
-[^16]: Abrufbar unter: www.fphch.org/impfen-und-blutentnahme.
-[^17]: Fassung gemäss Ziff. I der V vom 19. März 2021, in Kraft seit 1. März 2021 (AS 2021 156).
-[^18]: Fassung gemäss Ziff. I der V vom 23. Juni 2021, in Kraft seit 1. Juni 2021 (AS 2021 377).
-[^19]: SR 818.102.2
+[^15]: Fassung gemäss Anhang Ziff. 2 der V vom 17. Sept. 2021, in Kraft vom 1. Sept. 2021 bis zum 31. Dez. 2021 (AS 2021 563).
+[^16]: Fassung gemäss Ziff. I der V vom 3. Febr. 2021, in Kraft vom 4. Febr. 2021 bis zum 31. Dez. 2021 (AS 2021 66).
+[^17]: Abrufbar unter: www.fphch.org/impfen-und-blutentnahme.
+[^18]: Fassung gemäss Ziff. I der V vom 19. März 2021, in Kraft seit 1. März 2021 (AS 2021 156).
+[^19]: Fassung gemäss Ziff. I der V vom 23. Juni 2021, in Kraft seit 1. Juni 2021 (AS 2021 377).
 [^20]: Eingefügt durch Ziff. I der V vom 23. Juni 2021, in Kraft vom 1. Juni 2021 bis zum 31. Aug. 2021 (AS 2021 377).
 [^21]: Eingefügt durch Ziff. I der V vom 27. Jan. 2021, in Kraft vom 1. Febr. 2021 bis zum 31. Dez. 2021 (AS 2021 53).
 [^22]: Fassung gemäss Ziff. I der V vom 23. Juni 2021, in Kraft seit 1. Juni 2021 (AS 2021 377).
 [^23]: SR 832.10
 [^24]: Eingefügt durch Ziff. I der V vom 23. Juni 2021, in Kraft vom 1. Juni 2021 bis zum 31. Aug. 2021 (AS 2021 377).
 [^25]: Eingefügt durch Ziff. I der V vom 3. Febr. 2021, in Kraft vom 4. Jan. 2021 bis zum 31. Dez. 2021, Abs. 7 in Kraft vom 4. Febr. 2021 bis zum 31. Dez. 2021 (AS 2021 66).
-[^26]: SR 832.10
-[^27]: SR 833.1
-[^28]: Aufgehoben durch Ziff. I der V vom 23. Juni 2021, mit Wirkung seit 1. Juni 2021 (AS 2021 377).
-[^29]: Fassung gemäss Ziff. I der V vom 19. März 2021, in Kraft seit 1. März 2021 (AS 2021 156).
-[^30]: SR 818.102.2
+[^26]: Fassung gemäss Ziff. I der V vom 25. Aug. 2021, in Kraft vom 1. Sept. 2021 bis zum 31. Dez. 2021 (AS 2021 506).
+[^27]: SR 832.10
+[^28]: SR 833.1
+[^29]: Aufgehoben durch Ziff. I der V vom 23. Juni 2021, mit Wirkung seit 1. Juni 2021 (AS 2021 377).
+[^30]: Fassung gemäss Ziff. I der V vom 19. März 2021, in Kraft seit 1. März 2021 (AS 2021 156).
 [^31]: Eingefügt durch Ziff. I der V vom 23. Juni 2021, in Kraft vom 1. Juni 2021 bis zum 31. Aug. 2021 (AS 2021 377).
 [^32]: Fassung gemäss Ziff. I der V vom 23. Juni 2021, in Kraft seit 1. Juni 2021 (AS 2021 377).
 [^33]: SR 0.818.61
@@ -1260,7 +1262,7 @@ Diese Verordnung tritt am 1. Januar 2016 in Kraft.
 [^41]: [AS 2005 2137; 2007 2941; 2011 5227 Ziff. I 2.9]
 [^42]: [AS 1974 1102; 2003 4837]
 [^43]: [AS 2005 6643]
-[^44]: [AS 2003 4839, 2009 2805]
+[^44]: [AS 2003 4839; 2009 2805]
 [^45]: [AS 1976 2820]
 [^46]: [AS 1999 1092; 2001 3294 Ziff. II 12; 2003 4841; 2013 3041 Ziff. I 10]
 [^47]: [AS 1985 1997; 2006 4705 Ziff. II 83]
