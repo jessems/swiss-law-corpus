@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "865"
 title: "Einführungsgesetz zum Bundesgesetz über die Krankenversicherung"
 lang: "de"
-version: "2019-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/865/versions/3335/show_as_json"
+version: "2021-09-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/865/versions/3799/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11035"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Einführungsgesetz<br>zum Bundesgesetz über die Krankenversicherung
 
-vom 23.03.1998 (Stand 01.01.2019)
+vom 23.03.1998 (Stand 01.09.2021)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -106,7 +106,7 @@ Die Versicherer geben der Stelle die Daten gemäss den Unterabsätzen a–c im R
 
 <sup>7</sup> Der Regierungsrat regelt das Nähere zur Liste, insbesondere das Zugriffsrecht, durch Verordnung. Er kann das Einsichtsrecht nach Absatz 5 einschränken und die Einsicht in die Liste für kostenpflichtig erklären.
 
-<sup>8</sup> Im Übrigen gelten die §§ 15 und 17–20 des Gesetzes über den Schutz von Personendaten (Datenschutzgesetz) vom 2. Juli 1990[^10].
+<sup>8</sup> Im Übrigen gelten die §§ 15 und 17–20 des Kantonalen Gesetzes über den Schutz von Personendaten (Kantonales Datenschutzgesetz) vom 2. Juli 1990[^10]. \*
 
 <sup>9</sup> Für die Kosten, die aus der Führung der Liste entstehen, gilt sinngemäss der Kostenteiler gemäss § 5 Absatz 4.
 
@@ -173,6 +173,7 @@ K 1998 799 | G 1998 125
 | § 5 | 07.11.2011 | 01.10.2012 | geändert | G 2012 85 |
 | § 5 Abs. 1 | 10.09.2018 | 01.01.2019 | geändert | G 2018-066 |
 | § 5a | 07.11.2011 | 01.10.2012 | eingefügt | G 2012 85 |
+| § 5a Abs. 8 | 10.05.2021 | 01.09.2021 | geändert | G 2021-054 |
 | § 6 | 12.09.2011 | 01.01.2012 | geändert | G 2011 290 |
 | § 8 | 10.05.2010 | 01.01.2011 | geändert | G 2010 129 |
 | § 8 Abs. 1 | 07.11.2016 | 01.02.2017 | geändert | G 2017-008 |
@@ -202,6 +203,7 @@ K 1998 799 | G 1998 125
 | 07.11.2016 | 01.02.2017 | § 1 Abs. 5 | geändert | G 2017-008 |
 | 07.11.2016 | 01.02.2017 | § 8 Abs. 1 | geändert | G 2017-008 |
 | 10.09.2018 | 01.01.2019 | § 5 Abs. 1 | geändert | G 2018-066 |
+| 10.05.2021 | 01.09.2021 | § 5a Abs. 8 | geändert | G 2021-054 |
 
 [^1]: GR 1997 703
 [^2]: SR 832.10, Bundesgesetz über die Krankenversicherung vom 18. März 1994. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
