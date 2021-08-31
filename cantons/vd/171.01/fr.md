@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "171.01"
 title: "LOI sur le Grand Conseil"
 lang: "fr"
-version: "2021-07-01"
-source: "https://www.lexfind.ch/tolv/208148/fr"
+version: "2021-09-01"
+source: "https://www.lexfind.ch/tolv/221541/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19728"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.07.2021 jusqu'au 31.08.2021 (Actuelle)
-Document généré le : 24.08.2021
+Entrée en vigueur dès le 01.09.2021 jusqu'au 31.12.2022 (Actuelle)
+Document généré le : 11.10.2022
 
 LOI
 sur le Grand Conseil
@@ -56,7 +56,7 @@ Election
 
 printemps, conformément à l'article 92 de la Constitution [B] et aux dispositions de la loi sur l'exercice
 des droits politiques [C] .
-[B] Constitution fédérale de la Confédération suisse du 18.04.1999 (RS 101)
+[B] Constitution fédérale de la Confédération suisse du 18.04.1999, RS 101
 [C] Loi du 16.05.1989 sur l'exercice des droits politiques (BLV 160.01)
 
 Art. 4
@@ -132,7 +132,7 @@ en fait la demande écrite.
 2
 
 [A] Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
-[B] Constitution fédérale de la Confédération suisse du 18.04.1999 (RS 101)
+[B] Constitution fédérale de la Confédération suisse du 18.04.1999, RS 101
 
 Chapitre III
 
@@ -188,6 +188,21 @@ Publication et registre des liens d'intérêts
 tenus de les signaler quand ils s'expriment à son sujet lors d'une séance du Grand Conseil ou d'une de
 ses commissions.
 
+Art. 9a
+
+Interdiction d'accepter ou de solliciter des libéralités ou d'autres avantages 19
+
+1 Les membres du Grand Conseil ne doivent ni accepter, ni solliciter, ni se faire promettre des libéralités
+
+ou d'autres avantages directement ou indirectement liés à l'exercice de leur fonction, que ce soit pour
+eux-mêmes ou pour des tiers. Font exception les libéralités ou les avantages usuels et de faible valeur.
+
+19
+
+Modifié par la loi du 18.05.2021 entrée en vigueur le 01.09.2021
+
+3
+
 Art. 10
 
 Droit à l'information des députés 7
@@ -201,13 +216,6 @@ chargées de le faire.
 1bis En cas de refus opposé par un collaborateur de l'administration, le député s'adresse au chef de
 
 service, qui désignera la ou les personnes chargées de donner les informations.
-
-7
-
-Modifié par la loi du 05.04.2011 entrée en vigueur le 01.07.2011
-
-3
-
 2 Un député peut se voir refuser les informations suivantes :
 
 -
@@ -254,6 +262,9 @@ commission.
 2 A ce titre, ils doivent traiter de manière confidentielle tout fait ou renseignement dont ils ont eu
 
 connaissance dans l'exercice de leur mandat et dont la divulgation :
+
+7
+
 a.
 
 est limitée en vertu de la loi ou d'une décision de l'autorité compétente ;
@@ -270,6 +281,10 @@ d.
 
 est prohibée en vertu du huis clos prononcé par le Grand Conseil.
 
+Modifié par la loi du 05.04.2011 entrée en vigueur le 01.07.2011
+
+4
+
 2bis Les députés qui, à titre personnel ou en tant que membres du Bureau ou d'une commission, ont
 
 connaissance d'informations visées par l'article 10, alinéa 2 de la présente loi, ne peuvent les
@@ -278,12 +293,6 @@ communiquer à d'autres députés ou à des tiers.
 3 Lorsqu'il constate que des faits couverts par le secret de fonction ont été divulgués, le Bureau saisit
 
 l'autorité pénale compétente.
-
-7
-
-Modifié par la loi du 05.04.2011 entrée en vigueur le 01.07.2011
-
-4
 
 Art. 13
 
@@ -316,9 +325,9 @@ par le règlement [D] .
 
 l'article 76 de la présente loi.
 
-[D] Règlement du 29.05.2007 d'application de la loi du 08.05.2007 sur le Grand Conseil (
+[D] Règlement du 29.05.2007 d'application de la loi du 08.05.2007 sur le Grand Conseil
 
-BLV 171.01.1)
+(BLV 171.01.1)
 
 Art. 14
 
@@ -331,8 +340,6 @@ Immunité 3
 5…
 6…
 
-[E] Loi du 19.05.2009 d'introduction du Code de procédure pénale suisse ( BLV 312.01)
-
 7
 3
 
@@ -340,6 +347,8 @@ Modifié par la loi du 05.04.2011 entrée en vigueur le 01.07.2011
 Modifié par la loi du 19.05.2009 entrée en vigueur le 01.01.2011
 
 5
+
+[E] Loi du 19.05.2009 d'introduction du Code de procédure pénale suisse ( BLV 312.01)
 
 Art. 15
 
@@ -356,7 +365,7 @@ Constitution [B] , le Grand Conseil constate, après enquête du Conseil d'Etat 
 qu'il ne remplit plus les conditions d'éligibilité.
 4 Il y a lieu à élection complémentaire selon la loi sur l'exercice des droits politiques [C] .
 
-[B] Constitution fédérale de la Confédération suisse du 18.04.1999 (RS 101)
+[B] Constitution fédérale de la Confédération suisse du 18.04.1999, RS 101
 [C] Loi du 16.05.1989 sur l'exercice des droits politiques (BLV 160.01)
 
 Section II
@@ -412,10 +421,11 @@ liée aux frais informatiques.
 
 sociales, l'Etat acquitte la totalité des cotisations.
 
-[D] Règlement du 29.05.2007 d'application de la loi du 08.05.2007 sur le Grand Conseil (
-
-BLV 171.01.1)
 6
+
+[D] Règlement du 29.05.2007 d'application de la loi du 08.05.2007 sur le Grand Conseil
+
+(BLV 171.01.1)
 
 Art. 18
 
@@ -433,9 +443,9 @@ député.
 
 paternité, ou adoption, pour une durée et aux conditions égales aux congés offerts au personnel de
 l'Etat de Vaud soumis à la loi sur le personnel.
-[D] Règlement du 29.05.2007 d'application de la loi du 08.05.2007 sur le Grand Conseil (
+[D] Règlement du 29.05.2007 d'application de la loi du 08.05.2007 sur le Grand Conseil
 
-BLV 171.01.1)
+(BLV 171.01.1)
 
 Art. 19
 
@@ -518,9 +528,9 @@ issu du même groupe politique.
 
 jusqu'au terme du mandat. Il est alors immédiatement éligible à la présidence.
 
-[D] Règlement du 29.05.2007 d'application de la loi du 08.05.2007 sur le Grand Conseil (
+[D] Règlement du 29.05.2007 d'application de la loi du 08.05.2007 sur le Grand Conseil
 
-BLV 171.01.1)
+(BLV 171.01.1)
 
 Art. 23
 
@@ -541,9 +551,9 @@ suisse [E] .
 
 Conseil. Le Bureau exécute en outre les tâches qui ne relèvent pas expressément d'un autre organe du
 Grand Conseil.
-[D] Règlement du 29.05.2007 d'application de la loi du 08.05.2007 sur le Grand Conseil (
+[D] Règlement du 29.05.2007 d'application de la loi du 08.05.2007 sur le Grand Conseil
 
-BLV 171.01.1)
+(BLV 171.01.1)
 [E] Loi du 19.05.2009 d'introduction du Code de procédure pénale suisse ( BLV 312.01)
 
 3
@@ -807,7 +817,7 @@ l'élaboration du projet de budget d'investissement.
 
 du personnel et les moyens à disposition du Secrétariat général pour accomplir ses missions. Il
 propose le budget correspondant au Grand Conseil.
-[H] Voir organigramme de l'Etat de Vaud sur https://www.vd.ch/toutes-les-autorites/
+[H] Voir l'organigramme de l'Etat de Vaud
 
 Art. 36
 
@@ -835,7 +845,7 @@ Modifié par la loi du 05.04.2011 entrée en vigueur le 01.07.2011
 
 12
 
-[H] Voir organigramme de l'Etat de Vaud sur https://www.vd.ch/toutes-les-autorites/
+[H] Voir l'organigramme de l'Etat de Vaud
 [I] Loi du 20.09.2005 sur les finances (BLV 610.11)
 
 Chapitre V
@@ -923,9 +933,9 @@ Vacance et remplacement
 1 Lorsqu'un siège devient vacant, il reste acquis au groupe auquel appartenait le député à remplacer.
 2 Le règlement [D] fixe les conditions de remplacement au sein des commissions.
 
-[D] Règlement du 29.05.2007 d'application de la loi du 08.05.2007 sur le Grand Conseil (
+[D] Règlement du 29.05.2007 d'application de la loi du 08.05.2007 sur le Grand Conseil
 
-BLV 171.01.1)
+(BLV 171.01.1)
 
 Art. 42
 
@@ -1383,9 +1393,9 @@ groupe. Le règlement[D] fixe les modalités du remplacement.
 
 autant qu'ils y aient été nommés par le Grand Conseil.
 
-[D] Règlement du 29.05.2007 d'application de la loi du 08.05.2007 sur le Grand Conseil (
+[D] Règlement du 29.05.2007 d'application de la loi du 08.05.2007 sur le Grand Conseil
 
-BLV 171.01.1)
+(BLV 171.01.1)
 [L] Décret du 29.05.2012 arrêtant la liste des commissions thématiques pour la législature 2012-
 
 2017 (BLV 171.013)
@@ -1414,7 +1424,7 @@ sur le rapport annuel du Conseil d'Etat sur la politique extérieure du canton.
 
 extérieures du canton.
 
-[B] Constitution fédérale de la Confédération suisse du 18.04.1999 (RS 101)
+[B] Constitution fédérale de la Confédération suisse du 18.04.1999, RS 101
 
 9
 
@@ -1900,7 +1910,7 @@ suisse [P] .
 2 Celui qui, sans motif légal, refuse de faire une déclaration ou de remettre des documents encourra les
 
 sanctions prévues à l'article 292 du Code pénal suisse.
-[P] Code pénal suisse du 21.12.1937 (RS 311.0)
+[P] Code pénal suisse du 21.12.1937, RS 311.0
 
 4
 
@@ -2494,9 +2504,9 @@ doit être soutenue par deux tiers des députés présents.
 
 35
 
-[D] Règlement du 29.05.2007 d'application de la loi du 08.05.2007 sur le Grand Conseil (
+[D] Règlement du 29.05.2007 d'application de la loi du 08.05.2007 sur le Grand Conseil
 
-BLV 171.01.1)
+(BLV 171.01.1)
 
 Section III
 Art. 113
@@ -2889,7 +2899,7 @@ Participation du Conseil d'Etat
 
 1 Le Conseil d'Etat a, dans ses relations avec le Grand Conseil, les droits et les devoirs résultant de la
 
-Constitution [Q] et de la présente loi.
+Constitution [A] et de la présente loi.
 
 2 Le Conseil d'Etat doit être représenté lorsque le Grand Conseil siège. Ses membres sont présents lors
 
@@ -2906,7 +2916,7 @@ droit de proposer des amendements et sous-amendements en séance plénière.
 5 Sous réserve de l'article 84, alinéa 2 de la présente loi, l'ordre du jour du Grand Conseil n'est pas
 
 modifié suite à l'absence de l'un ou l'autre des membres du Conseil d'Etat.
-[Q] Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
+[A] Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
 
 Art. 138
 
@@ -3253,12 +3263,12 @@ Election du procureur général 3
 
 Procureur général 3
 
-1 L'élection du procureur général est régie par l'article 7 de la loi sur le Ministère public [R] .
+1 L'élection du procureur général est régie par l'article 7 de la loi sur le Ministère public [Q] .
 2 Les articles 155 et 156 de la présente loi sont applicables par analogie à l'élection du procureur
 
 général.
 
-[R] Loi du 19.05.2009 sur le Ministère public ( BLV 173.21)
+[Q] Loi du 19.05.2009 sur le Ministère public ( BLV 173.21)
 
 Section II
 Art. 157
@@ -3398,9 +3408,9 @@ fonctionnement et qui est publié.
 
 2 Les articles 92 et suivants sont applicables par analogie.
 
-[D] Règlement du 29.05.2007 d'application de la loi du 08.05.2007 sur le Grand Conseil (
+[D] Règlement du 29.05.2007 d'application de la loi du 08.05.2007 sur le Grand Conseil
 
-BLV 171.01.1)
+(BLV 171.01.1)
 
 Art. 166
 
