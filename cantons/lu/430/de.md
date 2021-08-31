@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "430"
 title: "Gesetz über die Berufsbildung und die Weiterbildung"
 lang: "de"
-version: "2016-08-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/430/versions/2872/show_as_json"
+version: "2021-09-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/430/versions/3819/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10104"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Berufsbildung und die Weiterbildung
 
 (BWG)
 
-vom 12.09.2005 (Stand 01.08.2016)
+vom 12.09.2005 (Stand 01.09.2021)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -33,9 +33,9 @@ beschliesst:
 
 ###### § 2 Einbettung der Berufsbildung und der Weiterbildung
 
-<sup>1</sup> Die Berufsbildung und die Weiterbildung sind wie folgt in das Bildungswesen eingebettet:
+<sup>1</sup> Die Berufsbildung und die Weiterbildung sind wie folgt in das Bildungswesen eingebettet: \*
 
-Grafik gemäss Anhang 1 \*
+[Bild]
 
 # 2 Bildungsziele
 
@@ -70,9 +70,9 @@ Grafik gemäss Anhang 1 \*
 
 ###### § 7 Übersicht über die Berufsbildung und die Weiterbildung
 
-<sup>1</sup> Die Berufsbildung und die Weiterbildung gliedern sich wie folgt:
+<sup>1</sup> Die Berufsbildung und die Weiterbildung gliedern sich wie folgt: \*
 
-Grafik gemäss Anhang 2
+[Bild]
 
 <sup>2</sup> Die Inhalte der Brückenangebote, der Berufslehren, der eidgenössischen Berufs- und der höheren Fachprüfungen, der höheren Fachschulen und der berufsorientierten Weiterbildung richten sich nach dem Bundesrecht.
 
@@ -517,8 +517,8 @@ K 2005 2243 | G 2006 97
 
 # Anhänge
 
-- [Anhang 1: Grafik § 2](https://srl.lu.ch/api/annex_document_dictionaries/310)
-- [Anhang 2: Grafik § 7](https://srl.lu.ch/api/annex_document_dictionaries/311)
+- [Anhang 1: Grafik § 2](#)
+- [Anhang 2: Grafik § 7](#)
 
 # Änderungstabelle - nach Paragraf
 
@@ -526,8 +526,12 @@ K 2005 2243 | G 2006 97
 |---|---|---|---|---|
 | Erlass | 12.09.2005 | 01.08.2006 | Erstfassung | K 2005 2243 \| G 2006 97 |
 | § 2 Abs. 1 | 06.11.2007 | 20.01.2008 | geändert | G 2008 3 |
+| § 2 Abs. 1 | 10.05.2021 | 01.09.2021 | geändert | G 2021-054 |
+| § 2 Abs. 1, Bild | 10.05.2021 | 01.09.2021 | eingefügt | G 2021-054 |
 | § 3 Abs. 3 | 10.12.2012 | 01.08.2013 | geändert | G 2013 133 |
 | § 6 | 06.11.2007 | 20.01.2008 | Titel geändert | G 2008 3 |
+| § 7 Abs. 1 | 10.05.2021 | 01.09.2021 | geändert | G 2021-054 |
+| § 7 Abs. 1, Bild | 10.05.2021 | 01.09.2021 | eingefügt | G 2021-054 |
 | § 11 Abs. 1, a. | 06.11.2007 | 20.01.2008 | geändert | G 2008 3 |
 | § 24a | 14.03.2016 | 01.08.2016 | eingefügt | G 2016 73 |
 | § 32 Abs. 1 | 06.11.2007 | 20.01.2008 | geändert | G 2008 3 |
@@ -545,6 +549,8 @@ K 2005 2243 | G 2006 97
 | § 48 Abs. 1 | 11.03.2013 | 01.08.2013 | geändert | G 2013 225 |
 | § 48 Abs. 2 | 11.03.2013 | 01.08.2013 | geändert | G 2013 225 |
 | § 48 Abs. 4 | 11.03.2013 | 01.08.2013 | geändert | G 2013 225 |
+| Anhang 1 | 10.05.2021 | 01.09.2021 | aufgehoben | G 2021-054 |
+| Anhang 2 | 10.05.2021 | 01.09.2021 | aufgehoben | G 2021-054 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -571,6 +577,12 @@ K 2005 2243 | G 2006 97
 | 11.03.2013 | 01.08.2013 | § 48 Abs. 2 | geändert | G 2013 225 |
 | 11.03.2013 | 01.08.2013 | § 48 Abs. 4 | geändert | G 2013 225 |
 | 14.03.2016 | 01.08.2016 | § 24a | eingefügt | G 2016 73 |
+| 10.05.2021 | 01.09.2021 | § 2 Abs. 1 | geändert | G 2021-054 |
+| 10.05.2021 | 01.09.2021 | § 2 Abs. 1, Bild | eingefügt | G 2021-054 |
+| 10.05.2021 | 01.09.2021 | § 7 Abs. 1 | geändert | G 2021-054 |
+| 10.05.2021 | 01.09.2021 | § 7 Abs. 1, Bild | eingefügt | G 2021-054 |
+| 10.05.2021 | 01.09.2021 | Anhang 1 | aufgehoben | G 2021-054 |
+| 10.05.2021 | 01.09.2021 | Anhang 2 | aufgehoben | G 2021-054 |
 
 [^1]: GR 2005 934
 [^2]: SR 412.10. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
